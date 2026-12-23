@@ -20,15 +20,15 @@ const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
 const L = {
-  en: {"hl": ["Hosted AI workspace for papers", "Cited answers, no hallucinated quotes", "Free Base plan, no card needed"], "price": "Price", "priceV": "Free+", "lic": "License", "licV": "AGPL-3.0", "plat": "Platform", "platV": "Web", "footer": "PromptQuorum Guide"},
-  de: {"hl": ["Gehostete KI für Fachartikel", "Antworten mit Quellenangabe", "Gratis Base-Plan, keine Karte"], "price": "Preis", "priceV": "Gratis+", "lic": "Lizenz", "licV": "AGPL-3.0", "plat": "Plattform", "platV": "Web", "footer": "PromptQuorum-Leitfaden"},
-  fr: {"hl": ["IA hébergée pour vos articles", "Réponses sourcées et citées", "Palier Base gratuit, sans CB"], "price": "Prix", "priceV": "Gratuit+", "lic": "Licence", "licV": "AGPL-3.0", "plat": "Plateforme", "platV": "Web", "footer": "Guide PromptQuorum"},
-  es: {"hl": ["IA alojada para tus artículos", "Respuestas citadas con fuente", "Plan Base gratis, sin tarjeta"], "price": "Precio", "priceV": "Gratis+", "lic": "Licencia", "licV": "AGPL-3.0", "plat": "Plataforma", "platV": "Web", "footer": "Guía de PromptQuorum"},
-  pt: {"hl": ["IA hospedada para seus artigos", "Respostas citadas com fonte", "Plano Base grátis, sem cartão"], "price": "Preço", "priceV": "Grátis+", "lic": "Licença", "licV": "AGPL-3.0", "plat": "Plataforma", "platV": "Web", "footer": "Guia PromptQuorum"},
-  ja: {"hl": ["論文向けホスト型AI", "出典付きの引用回答", "無料Baseプラン、カード不要"], "price": "価格", "priceV": "無料+", "lic": "ライセンス", "licV": "AGPL-3.0", "plat": "プラットフォーム", "platV": "Web", "footer": "PromptQuorumガイド"},
-  zh: {"hl": ["面向论文的托管AI", "带引用来源的回答", "免费Base套餐，无需信用卡"], "price": "价格", "priceV": "免费+", "lic": "许可证", "licV": "AGPL-3.0", "plat": "平台", "platV": "Web", "footer": "PromptQuorum 指南"},
-  ar: {"hl": ["ذكاء اصطناعي مستضاف للأوراق", "إجابات مع الاستشهاد بالمصدر", "خطة Base مجانية دون بطاقة"], "price": "السعر", "priceV": "مجاني+", "lic": "الرخصة", "licV": "AGPL-3.0", "plat": "المنصة", "platV": "Web", "footer": "دليل PromptQuorum"},
-  ko: {"hl": ["논문용 호스팅 AI", "출처 인용 답변 제공", "무료 Base 플랜, 카드 불필요"], "price": "가격", "priceV": "무료+", "lic": "라이선스", "licV": "AGPL-3.0", "plat": "플랫폼", "platV": "Web", "footer": "PromptQuorum 가이드"},
+  en: {"hl": ["Hosted AI workspace for papers", "Cited answers from your PDFs", "Free Base plan, $12 Researcher"], "price": "Price", "priceV": "Free+", "lic": "License", "licV": "AGPL-3.0", "plat": "Platform", "platV": "Web", "footer": "PromptQuorum Guide"},
+  de: {"hl": ["Gehostete KI für Fachartikel", "Antworten mit Quellenangabe", "Gratis-Base, Researcher 12 $/Monat"], "price": "Preis", "priceV": "Gratis+", "lic": "Lizenz", "licV": "AGPL-3.0", "plat": "Plattform", "platV": "Web", "footer": "PromptQuorum-Leitfaden"},
+  fr: {"hl": ["IA hébergée pour vos articles", "Réponses sourcées et citées", "Base gratuit, Researcher 12 $/mois"], "price": "Prix", "priceV": "Gratuit+", "lic": "Licence", "licV": "AGPL-3.0", "plat": "Plateforme", "platV": "Web", "footer": "Guide PromptQuorum"},
+  es: {"hl": ["IA alojada para tus artículos", "Respuestas citadas con fuente", "Base gratis, Researcher 12 $/mes"], "price": "Precio", "priceV": "Gratis+", "lic": "Licencia", "licV": "AGPL-3.0", "plat": "Plataforma", "platV": "Web", "footer": "Guía de PromptQuorum"},
+  pt: {"hl": ["IA hospedada para seus artigos", "Respostas citadas com fonte", "Base grátis, Researcher US$ 12/mês"], "price": "Preço", "priceV": "Grátis+", "lic": "Licença", "licV": "AGPL-3.0", "plat": "Plataforma", "platV": "Web", "footer": "Guia PromptQuorum"},
+  ja: {"hl": ["論文向けホスト型AI", "出典付きの引用回答", "Base無料、月額12ドル"], "price": "価格", "priceV": "無料+", "lic": "ライセンス", "licV": "AGPL-3.0", "plat": "プラットフォーム", "platV": "Web", "footer": "PromptQuorumガイド"},
+  zh: {"hl": ["面向论文的托管AI", "带引用来源的回答", "Base免费，月付12美元"], "price": "价格", "priceV": "免费+", "lic": "许可证", "licV": "AGPL-3.0", "plat": "平台", "platV": "Web", "footer": "PromptQuorum 指南"},
+  ar: {"hl": ["ذكاء اصطناعي مستضاف للأوراق", "إجابات مع الاستشهاد بالمصدر", "Base مجانية، Researcher بـ 12 دولارًا"], "price": "السعر", "priceV": "مجاني+", "lic": "الرخصة", "licV": "AGPL-3.0", "plat": "المنصة", "platV": "Web", "footer": "دليل PromptQuorum"},
+  ko: {"hl": ["논문용 호스팅 AI", "출처 인용 답변 제공", "무료 Base, 월 12달러"], "price": "가격", "priceV": "무료+", "lic": "라이선스", "licV": "AGPL-3.0", "plat": "플랫폼", "platV": "Web", "footer": "PromptQuorum 가이드"},
 }
 
 let generated = 0

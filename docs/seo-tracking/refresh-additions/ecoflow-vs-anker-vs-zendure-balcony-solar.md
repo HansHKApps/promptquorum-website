@@ -1,0 +1,1086 @@
+
+## 2026-12-23 (vs origin/main)
+- Zendure SolarFlow 2400 Pro
+- Anker SOLIX Solarbank 4 E5000 Pro
+- These three brands dominate the balcony-solar-with-storage conversation, but they are not interchangeable: they differ in where they sell, in which models can be controlled locally, and in what a local setup requires. PromptQuorum compares what each vendor states on its own pages, read on 23 Decembe
+- EcoFlow STREAM vs. Anker SOLIX vs. Zendure SolarFlow balcony batteries: which models document local control, US and EU store status, listed prices.
+- zendure solarflow vs anker solix
+- anker solix vs ecoflow stream
+- **Vendor pages read on 23 December 2026 document local control only for some models.** In the US, the STREAM Ultra is sold out and Anker\'s storefront lists no Solarbank.
+- It depends on where you live and on the exact model. Per the vendors\' own pages (read on 23 December 2026), Anker documents local Modbus TCP control for the Solarbank 4 E5000 Pro, EcoFlow builds Local Mode into the STREAM 5000 models only, and Zendure publishes a local zenSDK for its SolarFlow line
+- Anker SOLIX: no Solarbank on the US storefront; €1,999 list price in Europe (Notebookcheck)
+- Anker documents an official Home Assistant integration over local Modbus TCP for the Solarbank 4 E5000 Pro, Max AC and Max
+- EcoFlow STREAM Ultra: $1,499 on the US page, sold out; also sold out in the German, French and Spanish stores read
+- EcoFlow Local Mode is built into the STREAM 5000 and AC 5000; the STREAM Ultra can only join a 5000-series session
+- Zendure SolarFlow: zenSDK offers a local HTTP and MQTT interface, but HTTP is off by default and the US kit page returned 404
+- Anker SOLIX: the US storefront at ankersolix.com listed no Solarbank on 23 December 2026.
+- In Europe, the Solarbank 4 E5000 Pro has a list price of €1,999 according to Notebookcheck.
+- Anker documents an official Home Assistant integration (MIT licence) that talks to the Solarbank 4 E5000 Pro, Max AC and Max over local Modbus TCP, without the cloud.
+- EcoFlow builds Local Mode into the STREAM 5000 and STREAM AC 5000 only; the STREAM Ultra, Ultra X, Max, AC and AC Pro can only work inside a Local Mode session of a 5000-series system.
+- Zendure publishes the zenSDK on its own GitHub: a local HTTP REST API, mDNS and MQTT for the SolarFlow 800 to 2400 families, with HTTP off by default.
+- The STREAM Ultra was shown as sold out in the US, German, French and Spanish EcoFlow stores on 23 December 2026; the US page lists $1,499 and no restock date.
+- This comparison covers three brands because they are searched together; it is not an exhaustive market survey.
+- $1,499; sold out (pre-order)
+- €519 (DE store); sold out
+- Only inside a 5000-series Local Mode session
+- Anker (Solarbank 4 E5000 Pro)
+- No Solarbank on US storefront
+- List price €1,999 (Notebookcheck)
+- Modbus TCP; official Home Assistant integration
+- Zendure (SolarFlow 2400 Pro)
+- 2.88 kWh per AB3000L battery
+- From €959, base unit (EU store)
+- Read on 23 December 2026 from the vendors\' own pages and the sources listed below. Store prices change with promotions.
+- **Local control is documented per model, not per brand: the table lists what each vendor states for each family, read on 23 December 2026.**
+- Anker Solarbank 4 E5000 Pro / Max AC / Max
+- Modbus TCP; official Home Assistant integration
+- Switch on Modbus TCP in the Anker app first
+- Anker Solarbank 2 / 3 Pro
+- Not on the official integration\'s device list
+- Ask Anker support about your model
+- EcoFlow STREAM 5000 / AC 5000
+- Built-in Local Mode; official Home Assistant integration
+- Off by default; needs smart meter, Self-powered mode
+- EcoFlow STREAM Ultra / Ultra X / Max / AC / AC Pro
+- Only inside a 5000-series Local Mode session
+- Cannot activate Local Mode on its own
+- Zendure SolarFlow 800 / 1600 / 2400 families
+- zenSDK: local HTTP REST API, mDNS, MQTT
+- HTTP off by default; enable via the HEMS step
+- Zendure-HA (HACS integration)
+- Setup needs a token from the Zendure app
+- **All three brands now document a local path for some models, but not for the same ones: Anker\'s official Home Assistant integration uses Modbus TCP, EcoFlow\'s Local Mode is built into the STREAM 5000 models only, and Zendure\'s zenSDK offers a local HTTP and MQTT interface.**
+- Anker: the [official Home Assistant integration](https://github.com/anker-charging/ha-anker-solix-official) (MIT licence, release 1.6.0 on 21 December 2026, read on 23 December 2026) describes itself as working "via local Modbus TCP. No cloud required." It lists the Solarbank 4 E5000 Pro, Max AC and
+- EcoFlow: its [Local Mode post](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode) (dated 26 November 2026, read on 23 December 2026) says the STREAM 5000 and STREAM AC 5000 have a built-in Local Mode, while the STREAM Ultra, Ultra X, Max, AC and AC Pro can work inside a Local Mode session of a 
+- Zendure: the [zenSDK repository](https://github.com/Zendure/zenSDK) in Zendure\'s GitHub organisation (read on 23 December 2026) documents a local HTTP REST API, mDNS discovery and MQTT for third-party clients such as Home Assistant, covering the SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 
+- **The home page of the US storefront [ankersolix.com](https://ankersolix.com) listed no Solarbank on 23 December 2026, and PromptQuorum found no Anker statement on why.** It showed home battery systems, portable power stations and solar generators, with products such as the E10 and S5000. [BGR](http
+- In Europe, [Notebookcheck](https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html) (published 15 May 2026, revised 5 October 2026) gives the Solarbank 4 E5000 Pro a list price (MSRP) of €1,999 and 5 kWh of storage, expandable to 30 kWh wit
+- **On its [US page](https://us.ecoflow.com/products/stream-ultra) read on 23 December 2026, EcoFlow lists the STREAM Ultra at $1,499 (listed regular price $1,599), shown as sold out with a pre-order note, with a 10-year warranty.** An earlier PromptQuorum reading on 20 November 2026 showed $1,399 and
+- Europe, read on 23 December 2026: EcoFlow\'s [German store](https://de.ecoflow.com/products/stream-ultra-pro) lists the STREAM Ultra option at €519 (regular €1,099) in a Christmas promotion, with 0 % VAT stated for Germany only, marked sold out; the [French](https://fr.ecoflow.com/products/stream-ul
+- Zendure in the US, read on 23 December 2026: the [SolarFlow Kit page](https://us.zendure.com) returned 404 and the store showed a "SolarFlow Kit is launching" banner. The $3,932 figure from Zendure\'s [18 November 2024 press release](https://www.prnewswire.com/news-releases/zendure-expands-solarflow
+- **Which model suits you depends on where you live and on the local interface you need: for local control, the vendors document the Solarbank 4 E5000 Pro and Max AC (Anker), the STREAM 5000 and AC 5000 (EcoFlow) and the SolarFlow 800 to 2400 families (Zendure).**
+- In the US, read on 23 December 2026: the EcoFlow STREAM Ultra was sold out, the Anker storefront listed no Solarbank, and the Zendure SolarFlow Kit page returned 404. In Germany, EcoFlow and Zendure list priced products and Anker lists the Solarbank 4 E5000 Pro on its German page, so the decision th
+- This guide is general information, not legal, tax or electrical advice. Plug-in solar rules and product safety requirements differ by country, state, utility and landlord or HOA; confirm them with your regulator, your utility and, where needed, a licensed electrician before you buy or connect anythi
+- Price, stock status, Q&A and plug-in installation states, read on 23 December 2026
+- https://de.ecoflow.com/products/stream-ultra-pro
+- EcoFlow STREAM Ultra, official German store
+- Prices and stock status, read on 23 December 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Models, conditions and limits of Local Mode, read on 23 December 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow official Home Assistant integration (GitHub)
+- Supported models and Modbus TCP switch, read on 23 December 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker official Home Assistant integration (GitHub)
+- Supported models and setup, read on 23 December 2026
+- Home page product categories, read on 23 December 2026
+- https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank4-ae103
+- Anker SOLIX Solarbank 4 E5000 Pro, German product page
+- Specifications and warranty, read on 23 December 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- List price and capacity, read on 23 December 2026
+- https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/
+- BGR: Anker balcony solar kits Americans cannot buy
+- Secondary source on US certification, read on 23 December 2026
+- https://github.com/Zendure/zenSDK
+- Local HTTP, mDNS and MQTT interface, read on 23 December 2026
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA HACS integration (GitHub)
+- Setup and supported models, read on 23 December 2026
+- https://zendure.com/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro, EU store
+- Price, warranty and product description, read on 23 December 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro review
+- US availability statement, read on 23 December 2026
+- https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h
+- heise: Speicher für Balkonkraftwerk, ohne Cloud lokal steuerbar
+- Statement on MQTT and app control, published 9 November 2026, read on 23 December 2026
+- https://pluginwatt.de/blogs/ratgeber/balkonkraftwerk-speicher-ohne-cloud
+- Plugin Watt: Balkonkraftwerk-Speicher ohne Cloud
+- Retailer table dated 22 December 2026, read on 23 December 2026
+- The home page of Anker\'s US storefront ([ankersolix.com](https://ankersolix.com)) listed no Solarbank on 23 December 2026, only home battery, portable power and solar generator products such as the E10. BGR reported on 11 December 2026 that the Balcony Kit is "apparently not yet certified" for the 
+- Does Anker Solarbank work without the cloud?
+- Anker\'s official Home Assistant integration states that it works "via local Modbus TCP. No cloud required." It lists the Solarbank 4 E5000 Pro, Max AC and Max, and Modbus TCP must first be switched on in the Anker app. The Solarbank 2 and 3 Pro are not on its device list (read on 23 December 2026).
+- Yes for the STREAM 5000 and STREAM AC 5000: EcoFlow\'s official integration uses Modbus TCP, with the switch off by default. EcoFlow\'s Local Mode post says the STREAM Ultra, Ultra X, Max, AC and AC Pro cannot activate Local Mode alone and can only join a session of a 5000-series system (read on 23 
+- Anker SOLIX vs. EcoFlow STREAM 5000 vs. Zendure SolarFlow: which has the best local control?
+- The vendors document different models, so there is no single answer. Anker lists the Solarbank 4 E5000 Pro, Max AC and Max over Modbus TCP, EcoFlow the STREAM 5000 and AC 5000 over Local Mode and Modbus TCP, and Zendure the SolarFlow 800 to 2400 families over a local HTTP and MQTT interface. For a b
+- EcoFlow\'s US page (read on 23 December 2026) states that plug-in installation is currently permitted in Utah, Maryland, Connecticut and Colorado, while its footnotes say sale and plug-and-play installation are available in Utah only (H.B. 340). The two statements differ, and the product was shown a
+- How much do these batteries cost?
+- Read on 23 December 2026: EcoFlow STREAM Ultra $1,499 in the US (sold out) and €519 in Germany in a promotion (sold out); Zendure SolarFlow 2400 Pro base unit €959 in the EU store and €799 in Germany; Anker Solarbank 4 E5000 Pro list price €1,999 in Europe. Promotions and bundles change quickly, so 
+- Which brand depends least on its cloud?
+- None of the three removes the app entirely: Anker needs the app to switch on Modbus TCP, EcoFlow lists a smart meter and Self-powered mode as conditions for Local Mode, and Zendure\'s README requires app steps to enable the local API. heise reports that Zendure\'s MQTT mode stops control through the
+- No. This comparison covers these three because they are searched together, not because it is an exhaustive survey of the market. See PromptQuorum\'s kit, battery and microinverter guides for broader coverage.
+- EcoFlow STREAM vs. Anker SOLIX vs. Zendure SolarFlow balcony batteries: which models document local control, US and EU store status, listed prices.
+- Local Mode built into the STREAM 5000 models only; the Ultra can join a 5000-series session. Sold out in the US page read on 23 December 2026.
+- Local HTTP, mDNS and MQTT interface (zenSDK) for the SolarFlow 800 to 2400 families; HTTP off by default.
+- Official Home Assistant integration over local Modbus TCP for the Solarbank 4 E5000 Pro; no Solarbank on the US storefront on 23 December 2026.
+- Estas tres marcas dominan la conversación sobre solar de balcón con almacenamiento, pero no son intercambiables: difieren en dónde venden, en qué modelos se pueden controlar en local y en lo que exige una instalación local. PromptQuorum compara lo que cada fabricante indica en sus propias páginas, l
+- EcoFlow vs. Anker vs. Zendure en baterías de balcón: qué modelos documentan control local, estado de tienda en EE. UU. y Europa, y precios publicados.
+- Compradores de energía solar de balcón que comparan los ecosistemas de EcoFlow, Anker y Zendure
+- ecoflow stream 5000 vs anker solix 4 pro
+- **Las páginas de los fabricantes (leídas el 23 de diciembre de 2026) documentan control local solo en algunos modelos.** En EE. UU., la STREAM Ultra de EcoFlow está agotada.
+- Depende de dónde vivas y del modelo exacto. Según las páginas de los propios fabricantes (leídas el 23 de diciembre de 2026), Anker documenta control local por Modbus TCP para la Solarbank 4 E5000 Pro, EcoFlow integra el modo local solo en los modelos STREAM 5000 y Zendure publica un zenSDK local pa
+- Anker SOLIX: sin Solarbank en EE. UU.; 1.999 € de lista en Europa (Notebookcheck)
+- Anker documenta una integración oficial de Home Assistant por Modbus TCP local para la Solarbank 4 E5000 Pro, Max AC y Max
+- EcoFlow STREAM Ultra: 1.499 USD en la página de EE. UU., agotada; también agotada en las tiendas de Alemania, Francia y España leídas
+- El modo local de EcoFlow está integrado en la STREAM 5000 y la AC 5000; la STREAM Ultra solo puede unirse a una sesión de un sistema de la serie 5000
+- Zendure SolarFlow: el zenSDK ofrece una interfaz local HTTP y MQTT, pero HTTP viene desactivado de fábrica y la página del kit en EE. UU. devolvió 404
+- Nube frente a local por marca
+- Anker SOLIX: la tienda de EE. UU. ([ankersolix.com](https://ankersolix.com)) no listaba ninguna Solarbank el 23 de diciembre de 2026.
+- En Europa, la Solarbank 4 E5000 Pro tiene un precio de lista de 1.999 € según Notebookcheck.
+- Anker documenta una integración oficial de Home Assistant (licencia MIT) que se comunica con la Solarbank 4 E5000 Pro, Max AC y Max por Modbus TCP local, sin nube.
+- EcoFlow integra el modo local solo en la STREAM 5000 y la STREAM AC 5000; la STREAM Ultra, Ultra X, Max, AC y AC Pro solo funcionan dentro de una sesión de modo local de un sistema de la serie 5000.
+- Zendure publica el zenSDK en su propio GitHub: una API REST HTTP local, mDNS y MQTT para las familias SolarFlow 800 a 2400, con HTTP desactivado de fábrica.
+- La STREAM Ultra figuraba agotada en las tiendas de EcoFlow de EE. UU., Alemania, Francia y España el 23 de diciembre de 2026; la página de EE. UU. indica 1.499 USD y ninguna fecha de reposición.
+- Esta comparativa abarca tres marcas porque se buscan juntas; no es un estudio exhaustivo del mercado.
+- 1.499 USD; agotada (reserva)
+- 659 € (tienda ES); agotada
+- Solo en una sesión de modo local de la serie 5000
+- Anker (Solarbank 4 E5000 Pro)
+- Sin Solarbank en la tienda de EE. UU.
+- Precio de lista 1.999 € (Notebookcheck)
+- Modbus TCP; integración oficial de Home Assistant
+- Zendure (SolarFlow 2400 Pro)
+- 2,88 kWh por batería AB3000L
+- La página del kit devolvió 404
+- Desde 959 €, unidad base (tienda UE)
+- Leído el 23 de diciembre de 2026 en las páginas de los fabricantes y en las fuentes indicadas abajo. Los precios de tienda cambian con las promociones. Los precios en tu país pueden variar según impuestos locales.
+- **El control local se documenta por modelo, no por marca: la tabla recoge lo que indica cada fabricante para cada familia, leído el 23 de diciembre de 2026.**
+- Anker Solarbank 4 E5000 Pro / Max AC / Max
+- Modbus TCP; integración oficial de Home Assistant
+- Activar antes Modbus TCP en la app de Anker
+- Anker Solarbank 2 / 3 Pro
+- No figura en la lista de la integración oficial
+- Consulta al soporte de Anker por tu modelo
+- EcoFlow STREAM 5000 / AC 5000
+- Modo local integrado; integración oficial de Home Assistant
+- Desactivado de fábrica; requiere contador inteligente
+- EcoFlow STREAM Ultra / Ultra X / Max / AC / AC Pro
+- Solo en una sesión de modo local de la serie 5000
+- No pueden activar el modo local por sí solos
+- Zendure SolarFlow, familias 800 / 1600 / 2400
+- zenSDK: API REST HTTP local, mDNS, MQTT
+- HTTP desactivado de fábrica; activar con el paso HEMS
+- Zendure-HA (integración HACS)
+- La configuración requiere un token de la app de Zendure
+- Nube frente a local por marca
+- **Las tres marcas documentan ya una vía local para algunos modelos, pero no para los mismos: la integración oficial de Home Assistant de Anker usa Modbus TCP, el modo local de EcoFlow está integrado solo en los modelos STREAM 5000 y el zenSDK de Zendure ofrece una interfaz local HTTP y MQTT.**
+- Anker: la [integración oficial de Home Assistant](https://github.com/anker-charging/ha-anker-solix-official) (licencia MIT, versión 1.6.0 del 21 de diciembre de 2026, leída el 23 de diciembre de 2026) se describe como una integración que funciona por Modbus TCP local, sin necesidad de nube. Lista la
+- EcoFlow: su [artículo sobre el modo local](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode) (fechado el 26 de noviembre de 2026, leído el 23 de diciembre de 2026) indica que la STREAM 5000 y la STREAM AC 5000 tienen un modo local integrado, mientras que la STREAM Ultra, Ultra X, Max, AC y AC 
+- Zendure: el [repositorio zenSDK](https://github.com/Zendure/zenSDK) de la organización de Zendure en GitHub (leído el 23 de diciembre de 2026) documenta una API REST HTTP local, descubrimiento mDNS y MQTT para clientes de terceros como Home Assistant, para las SolarFlow 800, 800 Plus, 800 Pro, 1600 
+- **La página de inicio de la tienda de EE. UU. [ankersolix.com](https://ankersolix.com) no listaba ninguna Solarbank el 23 de diciembre de 2026, y PromptQuorum no encontró ninguna declaración de Anker sobre el motivo.** Mostraba sistemas de batería doméstica, estaciones de energía portátiles y genera
+- En Europa, [Notebookcheck](https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html) (publicado el 15 de mayo de 2026, actualizado el 5 de octubre de 2026) da a la Solarbank 4 E5000 Pro un precio de lista (MSRP) de 1.999 € y 5 kWh de almacen
+- **En su [página de EE. UU.](https://us.ecoflow.com/products/stream-ultra), leída el 23 de diciembre de 2026, EcoFlow lista la STREAM Ultra a 1.499 USD (precio regular indicado: 1.599 USD), como agotada con una nota de reserva, y con 10 años de garantía.** Una lectura anterior de PromptQuorum, del 20
+- Europa, leído el 23 de diciembre de 2026: la [tienda de EcoFlow en España](https://es.ecoflow.com/products/stream-ultra-pro) lista la STREAM Ultra a 659 € (precio regular 1.299 €), agotada; la [tienda alemana](https://de.ecoflow.com/products/stream-ultra-pro) la lista a 519 € (regular 1.099 €) en un
+- Zendure en EE. UU., leído el 23 de diciembre de 2026: la [página del SolarFlow Kit](https://us.zendure.com) devolvió 404 y la tienda mostraba un banner que anunciaba el lanzamiento del SolarFlow Kit. La cifra de 3.932 USD del [comunicado de prensa de Zendure del 18 de noviembre de 2024](https://www.
+- **Qué modelo te conviene depende de dónde vivas y de la interfaz local que necesites: para control local, los fabricantes documentan la Solarbank 4 E5000 Pro y Max AC (Anker), la STREAM 5000 y AC 5000 (EcoFlow) y las familias SolarFlow 800 a 2400 (Zendure).**
+- En EE. UU., leído el 23 de diciembre de 2026: la EcoFlow STREAM Ultra estaba agotada, la tienda de Anker no listaba ninguna Solarbank y la página del Zendure SolarFlow Kit devolvió 404. En Alemania, EcoFlow y Zendure listan productos con precio y Anker lista la Solarbank 4 E5000 Pro en su página ale
+- Esta guía es información general, no asesoramiento legal, fiscal ni eléctrico. Las normas del solar enchufable y los requisitos de seguridad de los productos varían según el país, la comunidad, la compañía eléctrica y el propietario o la comunidad de vecinos; confírmalos con tu regulador, tu compañí
+- EcoFlow STREAM Ultra, página oficial de EE. UU.
+- Precio, estado de stock, preguntas frecuentes y estados con instalación enchufable, leído el 23 de diciembre de 2026
+- https://es.ecoflow.com/products/stream-ultra-pro
+- EcoFlow STREAM Ultra, tienda oficial de España
+- Precios y estado de stock, leído el 23 de diciembre de 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Artículo de EcoFlow sobre el modo local
+- Modelos, condiciones y límites del modo local, leído el 23 de diciembre de 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- Integración oficial de Home Assistant de EcoFlow (GitHub)
+- Modelos compatibles e interruptor de Modbus TCP, leído el 23 de diciembre de 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Integración oficial de Home Assistant de Anker (GitHub)
+- Modelos compatibles y configuración, leído el 23 de diciembre de 2026
+- Tienda de Anker SOLIX en EE. UU.
+- Categorías de producto de la página de inicio, leído el 23 de diciembre de 2026
+- https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank4-ae103
+- Anker SOLIX Solarbank 4 E5000 Pro, página alemana de producto
+- Especificaciones y garantía, leído el 23 de diciembre de 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Precio de lista y capacidad, leído el 23 de diciembre de 2026
+- https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/
+- BGR: kits de solar de balcón de Anker que los estadounidenses no pueden comprar
+- Fuente secundaria sobre la certificación en EE. UU., leído el 23 de diciembre de 2026
+- https://github.com/Zendure/zenSDK
+- Interfaz local HTTP, mDNS y MQTT, leído el 23 de diciembre de 2026
+- https://github.com/Zendure/Zendure-HA
+- Integración HACS Zendure-HA (GitHub)
+- Configuración y modelos compatibles, leído el 23 de diciembre de 2026
+- https://zendure.com/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro, tienda de la UE
+- Precio, garantía y descripción del producto, leído el 23 de diciembre de 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: reseña de la Zendure SolarFlow 2400 Pro
+- Declaración sobre la disponibilidad en EE. UU., leído el 23 de diciembre de 2026
+- https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h
+- heise: Speicher für Balkonkraftwerk, ohne Cloud lokal steuerbar
+- Declaración sobre MQTT y el control desde la app, publicada el 9 de noviembre de 2026, leída el 23 de diciembre de 2026
+- https://pluginwatt.de/blogs/ratgeber/balkonkraftwerk-speicher-ohne-cloud
+- Plugin Watt: Balkonkraftwerk-Speicher ohne Cloud
+- Tabla de un comercio fechada el 22 de diciembre de 2026, leída el 23 de diciembre de 2026
+- ¿Puedo comprar Anker SOLIX para solar de balcón en EE. UU.?
+- La página de inicio de la tienda de Anker en EE. UU. ([ankersolix.com](https://ankersolix.com)) no listaba ninguna Solarbank el 23 de diciembre de 2026, solo productos de batería doméstica, energía portátil y generadores solares como la E10. BGR informó el 11 de diciembre de 2026 de que el Balcony K
+- ¿Funciona la Anker Solarbank sin la nube?
+- La integración oficial de Home Assistant de Anker indica que funciona por Modbus TCP local, sin necesidad de nube. Lista la Solarbank 4 E5000 Pro, Max AC y Max, y Modbus TCP debe activarse antes en la app de Anker. Las Solarbank 2 y 3 Pro no figuran en su lista de dispositivos (leído el 23 de diciem
+- Sí para la STREAM 5000 y la STREAM AC 5000: la integración oficial de EcoFlow usa Modbus TCP, con el interruptor desactivado de fábrica. El artículo de EcoFlow sobre el modo local indica que la STREAM Ultra, Ultra X, Max, AC y AC Pro no pueden activar el modo local por sí solas y solo pueden unirse 
+- Anker SOLIX vs. EcoFlow STREAM 5000 vs. Zendure SolarFlow: ¿cuál tiene el mejor control local?
+- Los fabricantes documentan modelos distintos, así que no hay una única respuesta: Anker lista la Solarbank 4 E5000 Pro, Max AC y Max por Modbus TCP, EcoFlow la STREAM 5000 y AC 5000 con modo local y Modbus TCP, y Zendure las familias SolarFlow 800 a 2400 con una interfaz local HTTP y MQTT. Cada conf
+- ¿Está la STREAM Ultra de EcoFlow disponible fuera de Utah?
+- La página de EcoFlow en EE. UU. (leída el 23 de diciembre de 2026) indica que la instalación enchufable está permitida actualmente en Utah, Maryland, Connecticut y Colorado, mientras que sus notas al pie dicen que la venta y la instalación plug-and-play solo están disponibles en Utah (H.B. 340). Las
+- ¿Cuánto cuestan estas baterías?
+- Leído el 23 de diciembre de 2026: EcoFlow STREAM Ultra 1.499 USD en EE. UU. (agotada) y 659 € en España (agotada); Zendure SolarFlow 2400 Pro, unidad base, 959 € en la tienda de la UE; Anker Solarbank 4 E5000 Pro, precio de lista de 1.999 € en Europa. Las promociones y los paquetes cambian con rapid
+- ¿Qué marca depende menos de su nube?
+- Ninguna de las tres prescinde por completo de la app: Anker la necesita para activar Modbus TCP, EcoFlow indica un contador inteligente y el modo Self-powered como condiciones del modo local, y el README de Zendure exige pasos en la app para habilitar la API local. heise informa de que el modo MQTT 
+- ¿Son estas las únicas tres marcas de solar de balcón que merece la pena considerar?
+- No. Esta comparativa abarca estas tres porque se buscan juntas, no porque sea un estudio exhaustivo del mercado. Consulta las guías de kits, baterías y microinversores de PromptQuorum para una cobertura más amplia.
+- EcoFlow vs. Anker vs. Zendure en baterías de balcón: qué modelos documentan control local, estado de tienda en EE. UU. y Europa, y precios publicados.
+- Compradores de energía solar de balcón que comparan los ecosistemas de EcoFlow, Anker y Zendure
+- Comparativa de baterías de solar de balcón
+- Modo local integrado solo en los modelos STREAM 5000; la Ultra puede unirse a una sesión de la serie 5000. Agotada en la página de EE. UU. leída el 23 de diciembre de 2026.
+- Interfaz local HTTP, mDNS y MQTT (zenSDK) para las familias SolarFlow 800 a 2400; HTTP desactivado de fábrica.
+- Integración oficial de Home Assistant por Modbus TCP local para la Solarbank 4 E5000 Pro; sin Solarbank en la tienda de EE. UU. el 23 de diciembre de 2026.
+- Essas três marcas dominam a conversa sobre energia solar de varanda com armazenamento, mas não são intercambiáveis: diferem em onde vendem, em quais modelos podem ser controlados localmente e no que uma configuração local exige. A PromptQuorum compara o que cada fabricante informa em suas próprias p
+- EcoFlow vs. Anker vs. Zendure em baterias de varanda: quais modelos documentam controle local, situação das lojas nos EUA e na Europa e preços listados.
+- Compradores de energia solar de varanda comparando os ecossistemas da EcoFlow, Anker e Zendure
+- ecoflow stream 5000 vs anker solix 4 pro
+- **As páginas dos fabricantes (lidas em 23 de dezembro de 2026) documentam controle local só em alguns modelos.** Nos EUA, a STREAM Ultra da EcoFlow está esgotada.
+- Depende de onde você mora e do modelo exato. Segundo as páginas dos próprios fabricantes (lidas em 23 de dezembro de 2026), a Anker documenta controle local por Modbus TCP para a Solarbank 4 E5000 Pro, a EcoFlow integra o modo local apenas nos modelos STREAM 5000 e a Zendure publica um zenSDK local 
+- Anker SOLIX: sem Solarbank nos EUA; € 1.999 de tabela na Europa (Notebookcheck)
+- A Anker documenta uma integração oficial do Home Assistant por Modbus TCP local para a Solarbank 4 E5000 Pro, Max AC e Max
+- EcoFlow STREAM Ultra: US$ 1.499 na página dos EUA, esgotada; também esgotada nas lojas da Alemanha, França e Espanha lidas
+- O modo local da EcoFlow é integrado à STREAM 5000 e à AC 5000; a STREAM Ultra só pode entrar em uma sessão de um sistema da série 5000
+- Zendure SolarFlow: o zenSDK oferece uma interface local HTTP e MQTT, mas o HTTP vem desativado por padrão e a página do kit nos EUA retornou 404
+- Controle local por modelo
+- Anker SOLIX: a loja americana ([ankersolix.com](https://ankersolix.com)) não listava nenhuma Solarbank em 23 de dezembro de 2026.
+- Na Europa, a Solarbank 4 E5000 Pro tem preço de tabela de € 1.999, segundo o Notebookcheck.
+- A Anker documenta uma integração oficial do Home Assistant (licença MIT) que se comunica com a Solarbank 4 E5000 Pro, Max AC e Max por Modbus TCP local, sem nuvem.
+- A EcoFlow integra o modo local apenas na STREAM 5000 e na STREAM AC 5000; a STREAM Ultra, Ultra X, Max, AC e AC Pro só funcionam dentro de uma sessão de modo local de um sistema da série 5000.
+- A Zendure publica o zenSDK em seu próprio GitHub: uma API REST HTTP local, mDNS e MQTT para as famílias SolarFlow 800 a 2400, com HTTP desativado por padrão.
+- A STREAM Ultra aparecia esgotada nas lojas da EcoFlow dos EUA, da Alemanha, da França e da Espanha em 23 de dezembro de 2026; a página dos EUA indica US$ 1.499 e nenhuma data de reposição.
+- Este comparativo cobre três marcas porque elas são buscadas juntas; não é uma pesquisa exaustiva do mercado.
+- US$ 1.499; esgotada (pré-venda)
+- € 519 (loja DE); esgotada
+- Só em sessão de modo local da série 5000
+- Anker (Solarbank 4 E5000 Pro)
+- Sem Solarbank na loja dos EUA
+- Preço de tabela € 1.999 (Notebookcheck)
+- Modbus TCP; integração oficial do Home Assistant
+- Zendure (SolarFlow 2400 Pro)
+- 2,88 kWh por bateria AB3000L
+- Página do kit retornou 404
+- A partir de € 959, unidade base (loja UE)
+- Lido em 23 de dezembro de 2026 nas páginas dos fabricantes e nas fontes listadas abaixo. Os preços das lojas mudam com as promoções. Os preços no Brasil podem variar bastante devido a impostos de importação.
+- Controle local por modelo
+- **O controle local é documentado por modelo, não por marca: a tabela reúne o que cada fabricante informa para cada família, lido em 23 de dezembro de 2026.**
+- Anker Solarbank 4 E5000 Pro / Max AC / Max
+- Modbus TCP; integração oficial do Home Assistant
+- Ativar antes o Modbus TCP no app da Anker
+- Anker Solarbank 2 / 3 Pro
+- Fora da lista da integração oficial
+- Pergunte ao suporte da Anker sobre seu modelo
+- EcoFlow STREAM 5000 / AC 5000
+- Modo local integrado; integração oficial do Home Assistant
+- Desativado por padrão; exige medidor inteligente
+- EcoFlow STREAM Ultra / Ultra X / Max / AC / AC Pro
+- Só em sessão de modo local da série 5000
+- Não ativam o modo local sozinhas
+- Zendure SolarFlow, famílias 800 / 1600 / 2400
+- zenSDK: API REST HTTP local, mDNS, MQTT
+- HTTP desativado por padrão; ativar no passo HEMS
+- Zendure-HA (integração HACS)
+- A configuração exige um token do app da Zendure
+- **As três marcas já documentam um caminho local para alguns modelos, mas não para os mesmos: a integração oficial do Home Assistant da Anker usa Modbus TCP, o modo local da EcoFlow é integrado apenas aos modelos STREAM 5000 e o zenSDK da Zendure oferece uma interface local HTTP e MQTT.**
+- Anker: a [integração oficial do Home Assistant](https://github.com/anker-charging/ha-anker-solix-official) (licença MIT, versão 1.6.0 de 21 de dezembro de 2026, lida em 23 de dezembro de 2026) se descreve como uma integração que funciona por Modbus TCP local, sem necessidade de nuvem. Ela lista a So
+- EcoFlow: o [artigo sobre o modo local](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode) (datado de 26 de novembro de 2026, lido em 23 de dezembro de 2026) diz que a STREAM 5000 e a STREAM AC 5000 têm um modo local integrado, enquanto a STREAM Ultra, Ultra X, Max, AC e AC Pro podem funcionar d
+- Zendure: o [repositório zenSDK](https://github.com/Zendure/zenSDK) na organização da Zendure no GitHub (lido em 23 de dezembro de 2026) documenta uma API REST HTTP local, descoberta mDNS e MQTT para clientes de terceiros como o Home Assistant, para as SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400
+- **A página inicial da loja americana [ankersolix.com](https://ankersolix.com) não listava nenhuma Solarbank em 23 de dezembro de 2026, e a PromptQuorum não encontrou nenhuma declaração da Anker sobre o motivo.** Ela mostrava sistemas de bateria residencial, estações de energia portáteis e geradores 
+- Na Europa, o [Notebookcheck](https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html) (publicado em 15 de maio de 2026, atualizado em 5 de outubro de 2026) atribui à Solarbank 4 E5000 Pro um preço de tabela (MSRP) de € 1.999 e 5 kWh de arma
+- No Brasil, as páginas iniciais da [EcoFlow Brasil](https://br.ecoflow.com/) e da [Anker Brasil](https://www.anker.com/br) (lidas em 23 de dezembro de 2026) não listavam a série STREAM nem a Solarbank.
+- **Em sua [página dos EUA](https://us.ecoflow.com/products/stream-ultra), lida em 23 de dezembro de 2026, a EcoFlow lista a STREAM Ultra por US$ 1.499 (preço regular indicado: US$ 1.599), como esgotada com uma nota de pré-venda, e com 10 anos de garantia.** Uma leitura anterior da PromptQuorum, de 20
+- Europa, lido em 23 de dezembro de 2026: a [loja alemã](https://de.ecoflow.com/products/stream-ultra-pro) da EcoFlow lista a opção STREAM Ultra por € 519 (regular € 1.099) em uma promoção de Natal, com 0 % de IVA indicado apenas para a Alemanha, marcada como esgotada; as lojas [francesa](https://fr.e
+- Zendure nos EUA, lido em 23 de dezembro de 2026: a [página do SolarFlow Kit](https://us.zendure.com) retornou 404 e a loja exibia um banner anunciando o lançamento do SolarFlow Kit. O valor de US$ 3.932 do [comunicado de imprensa da Zendure de 18 de novembro de 2024](https://www.prnewswire.com/news-
+- **Qual modelo serve para você depende de onde você mora e da interface local de que precisa: para controle local, os fabricantes documentam a Solarbank 4 E5000 Pro e Max AC (Anker), a STREAM 5000 e AC 5000 (EcoFlow) e as famílias SolarFlow 800 a 2400 (Zendure).**
+- Nos EUA, lido em 23 de dezembro de 2026: a EcoFlow STREAM Ultra estava esgotada, a loja da Anker não listava nenhuma Solarbank e a página do Zendure SolarFlow Kit retornou 404. Na Alemanha, EcoFlow e Zendure listam produtos com preço e a Anker lista a Solarbank 4 E5000 Pro em sua página alemã, então
+- Este guia traz informações gerais, não aconselhamento jurídico, tributário nem elétrico. As regras de solar plug-in e os requisitos de segurança dos produtos variam conforme o país, o estado, a distribuidora e o condomínio ou proprietário; confirme-os com o órgão regulador, com a distribuidora e, se
+- EcoFlow STREAM Ultra, página oficial dos EUA
+- Preço, estoque, perguntas e respostas e estados com instalação plug-in, lido em 23 de dezembro de 2026
+- https://de.ecoflow.com/products/stream-ultra-pro
+- EcoFlow STREAM Ultra, loja oficial alemã
+- Preços e estoque, lido em 23 de dezembro de 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Artigo da EcoFlow sobre o modo local
+- Modelos, condições e limites do modo local, lido em 23 de dezembro de 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- Integração oficial do Home Assistant da EcoFlow (GitHub)
+- Modelos compatíveis e chave do Modbus TCP, lido em 23 de dezembro de 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Integração oficial do Home Assistant da Anker (GitHub)
+- Modelos compatíveis e configuração, lido em 23 de dezembro de 2026
+- Loja da Anker SOLIX nos EUA
+- Categorias de produtos da página inicial, lido em 23 de dezembro de 2026
+- https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank4-ae103
+- Anker SOLIX Solarbank 4 E5000 Pro, página alemã do produto
+- Especificações e garantia, lido em 23 de dezembro de 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- Preço de tabela e capacidade, lido em 23 de dezembro de 2026
+- https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/
+- BGR: kits de solar de varanda da Anker que americanos não podem comprar
+- Fonte secundária sobre a certificação nos EUA, lido em 23 de dezembro de 2026
+- https://github.com/Zendure/zenSDK
+- Interface local HTTP, mDNS e MQTT, lido em 23 de dezembro de 2026
+- https://github.com/Zendure/Zendure-HA
+- Integração HACS Zendure-HA (GitHub)
+- Configuração e modelos compatíveis, lido em 23 de dezembro de 2026
+- https://zendure.com/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro, loja da UE
+- Preço, garantia e descrição do produto, lido em 23 de dezembro de 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: análise da Zendure SolarFlow 2400 Pro
+- Declaração sobre a disponibilidade nos EUA, lido em 23 de dezembro de 2026
+- https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h
+- heise: Speicher für Balkonkraftwerk, ohne Cloud lokal steuerbar
+- Declaração sobre MQTT e controle pelo app, publicada em 9 de novembro de 2026, lida em 23 de dezembro de 2026
+- https://pluginwatt.de/blogs/ratgeber/balkonkraftwerk-speicher-ohne-cloud
+- Plugin Watt: Balkonkraftwerk-Speicher ohne Cloud
+- Tabela de uma loja datada de 22 de dezembro de 2026, lida em 23 de dezembro de 2026
+- EcoFlow Brasil, página inicial
+- Linha de produtos exibida, lida em 23 de dezembro de 2026
+- Anker Brasil, página inicial
+- Linha de produtos exibida, lida em 23 de dezembro de 2026
+- Posso comprar a Anker SOLIX para solar de varanda nos EUA?
+- A página inicial da loja da Anker nos EUA ([ankersolix.com](https://ankersolix.com)) não listava nenhuma Solarbank em 23 de dezembro de 2026, apenas produtos de bateria residencial, energia portátil e geradores solares como a E10. O BGR informou em 11 de dezembro de 2026 que o Balcony Kit, ao que pa
+- A Anker Solarbank funciona sem a nuvem?
+- A integração oficial do Home Assistant da Anker informa que funciona por Modbus TCP local, sem necessidade de nuvem. Ela lista a Solarbank 4 E5000 Pro, Max AC e Max, e o Modbus TCP precisa ser ativado antes no app da Anker. As Solarbank 2 e 3 Pro não estão na lista de dispositivos (lido em 23 de dez
+- Sim para a STREAM 5000 e a STREAM AC 5000: a integração oficial da EcoFlow usa Modbus TCP, com a chave desativada por padrão. O artigo da EcoFlow sobre o modo local diz que a STREAM Ultra, Ultra X, Max, AC e AC Pro não conseguem ativar o modo local sozinhas e só podem entrar em uma sessão de um sist
+- Anker SOLIX vs. EcoFlow STREAM 5000 vs. Zendure SolarFlow: qual tem o melhor controle local?
+- Os fabricantes documentam modelos diferentes, então não há uma resposta única: a Anker lista a Solarbank 4 E5000 Pro, Max AC e Max por Modbus TCP, a EcoFlow a STREAM 5000 e AC 5000 com modo local e Modbus TCP, e a Zendure as famílias SolarFlow 800 a 2400 com uma interface local HTTP e MQTT. Cada con
+- A STREAM Ultra da EcoFlow está disponível fora de Utah?
+- A página da EcoFlow nos EUA (lida em 23 de dezembro de 2026) informa que a instalação plug-in é atualmente permitida em Utah, Maryland, Connecticut e Colorado, enquanto suas notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340). As duas indicações
+- Quanto custam essas baterias?
+- Lido em 23 de dezembro de 2026: EcoFlow STREAM Ultra US$ 1.499 nos EUA (esgotada) e € 519 na Alemanha em promoção (esgotada); Zendure SolarFlow 2400 Pro, unidade base, € 959 na loja da UE e € 799 na Alemanha; Anker Solarbank 4 E5000 Pro, preço de tabela de € 1.999 na Europa. Promoções e pacotes muda
+- Qual marca depende menos da nuvem?
+- Nenhuma das três dispensa totalmente o app: a Anker precisa dele para ativar o Modbus TCP, a EcoFlow indica medidor inteligente e modo Self-powered como condições do modo local, e o README da Zendure exige etapas no app para habilitar a API local. O heise relata que o modo MQTT da Zendure impede o c
+- Essas são as únicas três marcas de solar de varanda que vale considerar?
+- Não. Este comparativo cobre essas três porque elas são buscadas juntas, não porque seja uma pesquisa exaustiva do mercado. Veja os guias de kits, baterias e microinversores da PromptQuorum para uma cobertura mais ampla.
+- EcoFlow vs. Anker vs. Zendure em baterias de varanda: quais modelos documentam controle local, situação das lojas nos EUA e na Europa e preços listados.
+- Compradores de energia solar de varanda comparando os ecossistemas da EcoFlow, Anker e Zendure
+- Comparativo de baterias de solar de varanda
+- Modo local integrado apenas nos modelos STREAM 5000; a Ultra pode entrar em uma sessão da série 5000. Esgotada na página dos EUA lida em 23 de dezembro de 2026.
+- Interface local HTTP, mDNS e MQTT (zenSDK) para as famílias SolarFlow 800 a 2400; HTTP desativado por padrão.
+- Integração oficial do Home Assistant por Modbus TCP local para a Solarbank 4 E5000 Pro; sem Solarbank na loja dos EUA em 23 de dezembro de 2026.
+- EcoFlow وAnker وZendure لطاقة الشرفة الشمسية (2026)
+- تتصدر هذه العلامات الثلاث الحديث عن الطاقة الشمسية للشرفة مع التخزين، لكنها ليست قابلة للتبادل: فهي تختلف في أماكن البيع، وفي الطرازات التي يمكن التحكم بها محليًا، وفي ما يتطلبه الإعداد المحلي. تقارن PromptQuorum ما تذكره كل شركة في صفحاتها الخاصة (قُرئ في 23 ديسمبر 2026).
+- مقارنة بطاريات الشرفة من EcoFlow وAnker وZendure: الطرازات التي تعلن التحكم المحلي، وحالة المتاجر في الولايات المتحدة وأوروبا، والأسعار المعروضة.
+- مشترو الطاقة الشمسية للشرفة الذين يقارنون أنظمة EcoFlow وAnker وZendure
+- **تعلن صفحات الشركات (قُرئ في 23 ديسمبر 2026) التحكم المحلي لبعض الطرازات فقط.** طراز STREAM Ultra نافد في الولايات المتحدة، ولا يعرض متجر Anker الأمريكي أي Solarbank.
+- يعتمد ذلك على مكان إقامتك وعلى الطراز بالتحديد. وفق صفحات الشركات نفسها (قُرئ في 23 ديسمبر 2026)، تعلن Anker التحكم المحلي عبر Modbus TCP للطراز Solarbank 4 E5000 Pro، وتدمج EcoFlow الوضع المحلي في طرازات STREAM 5000 فقط، وتنشر Zendure حزمة zenSDK محلية لسلسلة SolarFlow. في الولايات المتحدة، طراز Ec
+- Anker SOLIX: لا يعرض المتجر الأمريكي أي Solarbank؛ وفي أوروبا السعر الموصى به 1,999 يورو (Notebookcheck)
+- تعلن Anker تكاملًا رسميًا مع Home Assistant عبر Modbus TCP المحلي لطرازات Solarbank 4 E5000 Pro وMax AC وMax
+- EcoFlow STREAM Ultra: السعر المعروض في الصفحة الأمريكية 1,499 دولار وهو نافد؛ ونافد أيضًا في المتاجر الألمانية والفرنسية والإسبانية التي قُرئت
+- الوضع المحلي لدى EcoFlow مدمج في STREAM 5000 وAC 5000؛ أما STREAM Ultra فيمكنه الانضمام فقط إلى جلسة نظام من سلسلة 5000
+- Zendure SolarFlow: توفر zenSDK واجهة محلية عبر HTTP وMQTT، لكن HTTP متوقف افتراضيًا، وأعادت صفحة الحزمة الأمريكية الخطأ 404
+- السحابة مقابل المحلي لكل علامة
+- الخلاصة حسب حالة الاستخدام
+- Anker SOLIX: لم يعرض المتجر الأمريكي ([ankersolix.com](https://ankersolix.com)) أي Solarbank في 23 ديسمبر 2026.
+- وفي أوروبا السعر الموصى به لطراز Solarbank 4 E5000 Pro هو 1,999 يورو بحسب Notebookcheck.
+- تعلن Anker تكاملًا رسميًا مع Home Assistant (رخصة MIT) يتعامل مع Solarbank 4 E5000 Pro وMax AC وMax عبر Modbus TCP المحلي دون سحابة.
+- يُدمج الوضع المحلي لدى EcoFlow في STREAM 5000 وSTREAM AC 5000 فقط؛ أما STREAM Ultra وUltra X وMax وAC وAC Pro فتعمل فقط داخل جلسة وضع محلي لنظام من سلسلة 5000.
+- تنشر Zendure حزمة zenSDK على GitHub الخاص بها: واجهة REST محلية عبر HTTP مع mDNS وMQTT لعائلات SolarFlow من 800 إلى 2400، وHTTP متوقف افتراضيًا.
+- ظهر طراز STREAM Ultra نافدًا في متاجر EcoFlow في الولايات المتحدة وألمانيا وفرنسا وإسبانيا في 23 ديسمبر 2026؛ وتعرض الصفحة الأمريكية 1,499 دولار دون تاريخ لإعادة التوفر.
+- تغطي هذه المقارنة ثلاث علامات لأنها تُبحث معًا؛ وليست مسحًا شاملًا للسوق.
+- 1,499 دولار؛ نافد (طلب مسبق)
+- 519 يورو (المتجر الألماني)؛ نافد
+- داخل جلسة محلية من سلسلة 5000 فقط
+- Anker (Solarbank 4 E5000 Pro)
+- 5 كيلوواط ساعة، حتى 30 كيلوواط ساعة
+- لا Solarbank في المتجر الأمريكي
+- السعر الموصى به 1,999 يورو (Notebookcheck)
+- Modbus TCP؛ تكامل رسمي مع Home Assistant
+- Zendure (SolarFlow 2400 Pro)
+- 2.88 كيلوواط ساعة لكل بطارية AB3000L
+- من 959 يورو، الوحدة الأساسية (متجر الاتحاد الأوروبي)
+- قُرئ في 23 ديسمبر 2026 من صفحات الشركات ومن المصادر المذكورة أدناه. تتغير أسعار المتاجر مع العروض. الأسعار بالدولار الأمريكي واليورو، وقد تختلف الأسعار المحلية حسب السوق والرسوم والضرائب.
+- **يُعلن التحكم المحلي حسب الطراز لا حسب العلامة: يعرض الجدول ما تذكره كل شركة لكل عائلة (قُرئ في 23 ديسمبر 2026).**
+- Anker Solarbank 4 E5000 Pro / Max AC / Max
+- Modbus TCP؛ تكامل رسمي مع Home Assistant
+- الشروط التي تذكرها الشركة
+- فعّل Modbus TCP أولًا في تطبيق Anker
+- Anker Solarbank 2 / 3 Pro
+- غير مدرجة في قائمة أجهزة التكامل الرسمي
+- الشروط التي تذكرها الشركة
+- EcoFlow STREAM 5000 / AC 5000
+- وضع محلي مدمج؛ تكامل رسمي مع HA
+- الشروط التي تذكرها الشركة
+- متوقف افتراضيًا؛ يتطلب عدادًا ذكيًا
+- EcoFlow STREAM Ultra / Ultra X / Max / AC / AC Pro
+- داخل جلسة محلية من سلسلة 5000 فقط
+- الشروط التي تذكرها الشركة
+- لا تفعّل الوضع المحلي بمفردها
+- Zendure SolarFlow عائلات 800 / 1600 / 2400
+- zenSDK: واجهة REST محلية عبر HTTP وmDNS وMQTT
+- الشروط التي تذكرها الشركة
+- HTTP متوقف افتراضيًا؛ يُفعَّل عبر خطوة HEMS
+- الشروط التي تذكرها الشركة
+- يتطلب الإعداد رمزًا من تطبيق Zendure
+- الشروط التي تذكرها الشركة
+- السحابة مقابل المحلي لكل علامة
+- **أصبحت العلامات الثلاث تعلن مسارًا محليًا لبعض الطرازات، لكن ليس للطرازات نفسها: يستخدم تكامل Anker الرسمي مع Home Assistant بروتوكول Modbus TCP، ويُدمج الوضع المحلي لدى EcoFlow في طرازات STREAM 5000 فقط، وتوفر zenSDK من Zendure واجهة محلية عبر HTTP وMQTT.**
+- Anker: يصف [تكامل Home Assistant الرسمي](https://github.com/anker-charging/ha-anker-solix-official) (رخصة MIT، الإصدار 1.6.0 بتاريخ 21 ديسمبر 2026، قُرئ في 23 ديسمبر 2026) نفسه بأنه يعمل عبر Modbus TCP المحلي دون حاجة إلى سحابة. ويدرج Solarbank 4 E5000 Pro وMax AC وMax، ويجب أولًا تفعيل Modbus TCP ف
+- EcoFlow: يذكر [منشورها عن الوضع المحلي](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode) (بتاريخ 26 نوفمبر 2026، قُرئ في 23 ديسمبر 2026) أن STREAM 5000 وSTREAM AC 5000 فيهما وضع محلي مدمج، بينما يمكن لطرازات STREAM Ultra وUltra X وMax وAC وAC Pro العمل داخل جلسة وضع محلي لنظام من سلسلة 5000 ل
+- Zendure: يوثّق [مستودع zenSDK](https://github.com/Zendure/zenSDK) ضمن منظمة Zendure على GitHub (قُرئ في 23 ديسمبر 2026) واجهة REST محلية عبر HTTP واكتشافًا عبر mDNS وبروتوكول MQTT للعملاء الخارجيين مثل Home Assistant، ويشمل SolarFlow 800 و800 Plus و800 Pro و1600 AC+ و2400 AC و2400 AC+ و2400 Pro. ويش
+- **لم تعرض الصفحة الرئيسية للمتجر الأمريكي [ankersolix.com](https://ankersolix.com) أي Solarbank في 23 ديسمبر 2026، ولم تجد PromptQuorum أي بيان من Anker عن السبب.** عرضت الصفحة أنظمة بطاريات منزلية ومحطات طاقة محمولة ومولدات شمسية، بمنتجات مثل E10 وS5000. وذكرت [BGR](https://www.bgr.com/2339196/anke
+- وفي أوروبا، تذكر [Notebookcheck](https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html) (نُشرت في 15 مايو 2026 وحُدّثت في 5 أكتوبر 2026) أن السعر الموصى به (MSRP) لطراز Solarbank 4 E5000 Pro هو 1,999 يورو مع سعة 5 كيلوواط ساعة قابلة للتوس
+- **في [صفحتها الأمريكية](https://us.ecoflow.com/products/stream-ultra) (قُرئ في 23 ديسمبر 2026) تعرض EcoFlow طراز STREAM Ultra بسعر 1,499 دولار (السعر العادي المعروض 1,599 دولار)، وهو نافد مع ملاحظة طلب مسبق، وبضمان 10 سنوات.** وأظهرت قراءة سابقة لـPromptQuorum في 20 نوفمبر 2026 سعر 1,399 دولار وإعاد
+- أوروبا (قُرئ في 23 ديسمبر 2026): يعرض [المتجر الألماني](https://de.ecoflow.com/products/stream-ultra-pro) لدى EcoFlow خيار STREAM Ultra بسعر 519 يورو (العادي 1,099 يورو) في عرض عيد الميلاد، مع ذكر ضريبة قيمة مضافة 0% لألمانيا فقط، وهو نافد؛ ويعرضه المتجران [الفرنسي](https://fr.ecoflow.com/products/s
+- Zendure في الولايات المتحدة (قُرئ في 23 ديسمبر 2026): أعادت [صفحة SolarFlow Kit](https://us.zendure.com) الخطأ 404، وأظهر المتجر لافتة تعلن قرب إطلاق SolarFlow Kit. أما مبلغ 3,932 دولار الوارد في [بيان Zendure الصحفي بتاريخ 18 نوفمبر 2024](https://www.prnewswire.com/news-releases/zendure-expands-sol
+- الخلاصة حسب حالة الاستخدام
+- **يعتمد الطراز المناسب لك على مكان إقامتك وعلى الواجهة المحلية التي تحتاجها: فبالنسبة إلى التحكم المحلي، تعلن الشركات Solarbank 4 E5000 Pro وMax AC (Anker)، وSTREAM 5000 وAC 5000 (EcoFlow)، وعائلات SolarFlow من 800 إلى 2400 (Zendure).**
+- في الولايات المتحدة (قُرئ في 23 ديسمبر 2026): كان EcoFlow STREAM Ultra نافدًا، ولم يعرض متجر Anker أي Solarbank، وأعادت صفحة Zendure SolarFlow Kit الخطأ 404. وفي ألمانيا تعرض EcoFlow وZendure منتجات بأسعار، وتعرض Anker طراز Solarbank 4 E5000 Pro في صفحتها الألمانية، لذا يعتمد القرار هناك أساسًا على 
+- هذا الدليل معلومات عامة وليس استشارة قانونية أو ضريبية أو كهربائية. تختلف قواعد الطاقة الشمسية القابلة للتوصيل بالمقبس ومتطلبات سلامة المنتجات حسب البلد والولاية وشركة الكهرباء والمالك أو اتحاد الملاك؛ تأكد منها لدى الجهة المنظمة وشركة الكهرباء، ومن كهربائي مرخص عند الحاجة، قبل الشراء أو التوصيل.
+- EcoFlow STREAM Ultra، صفحة المنتج الرسمية الأمريكية
+- السعر وحالة التوفر والأسئلة والولايات المسموح فيها بالتركيب القابل للتوصيل (قُرئ في 23 ديسمبر 2026)
+- https://de.ecoflow.com/products/stream-ultra-pro
+- EcoFlow STREAM Ultra، المتجر الرسمي الألماني
+- الأسعار وحالة التوفر (قُرئ في 23 ديسمبر 2026)
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- منشور EcoFlow عن الوضع المحلي
+- الطرازات والشروط والقيود الخاصة بالوضع المحلي (قُرئ في 23 ديسمبر 2026)
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- تكامل EcoFlow الرسمي مع Home Assistant (GitHub)
+- الطرازات المدعومة ومفتاح Modbus TCP (قُرئ في 23 ديسمبر 2026)
+- https://github.com/anker-charging/ha-anker-solix-official
+- تكامل Anker الرسمي مع Home Assistant (GitHub)
+- الطرازات المدعومة والإعداد (قُرئ في 23 ديسمبر 2026)
+- فئات المنتجات في الصفحة الرئيسية (قُرئ في 23 ديسمبر 2026)
+- https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank4-ae103
+- Anker SOLIX Solarbank 4 E5000 Pro، صفحة المنتج الألمانية
+- المواصفات والضمان (قُرئ في 23 ديسمبر 2026)
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- السعر الموصى به والسعة (قُرئ في 23 ديسمبر 2026)
+- https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/
+- BGR: حزم Anker للشرفة التي لا يستطيع الأمريكيون شراءها
+- مصدر ثانوي عن الاعتماد في الولايات المتحدة (قُرئ في 23 ديسمبر 2026)
+- https://github.com/Zendure/zenSDK
+- واجهة HTTP وmDNS وMQTT المحلية (قُرئ في 23 ديسمبر 2026)
+- https://github.com/Zendure/Zendure-HA
+- تكامل HACS Zendure-HA (GitHub)
+- الإعداد والطرازات المدعومة (قُرئ في 23 ديسمبر 2026)
+- https://zendure.com/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro، متجر الاتحاد الأوروبي
+- السعر والضمان ووصف المنتج (قُرئ في 23 ديسمبر 2026)
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: مراجعة Zendure SolarFlow 2400 Pro
+- بيان عن التوفر في الولايات المتحدة (قُرئ في 23 ديسمبر 2026)
+- https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h
+- heise: Speicher für Balkonkraftwerk, ohne Cloud lokal steuerbar
+- بيان عن MQTT والتحكم عبر التطبيق، نُشر في 9 نوفمبر 2026 (قُرئ في 23 ديسمبر 2026)
+- https://pluginwatt.de/blogs/ratgeber/balkonkraftwerk-speicher-ohne-cloud
+- Plugin Watt: Balkonkraftwerk-Speicher ohne Cloud
+- جدول متجر بتاريخ 22 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026)
+- لم تعرض الصفحة الرئيسية لمتجر Anker الأمريكي ([ankersolix.com](https://ankersolix.com)) أي Solarbank في 23 ديسمبر 2026، بل منتجات بطاريات منزلية وطاقة محمولة ومولدات شمسية مثل E10. وذكرت BGR في 11 ديسمبر 2026 أن Balcony Kit يبدو أنه لم يُعتمد بعد ضمن المسار الأمريكي للطاقة الشمسية القابلة للتوصيل با
+- هل تعمل Anker Solarbank دون سحابة؟
+- يذكر تكامل Anker الرسمي مع Home Assistant أنه يعمل عبر Modbus TCP المحلي دون حاجة إلى سحابة. ويدرج Solarbank 4 E5000 Pro وMax AC وMax، ويجب تفعيل Modbus TCP أولًا في تطبيق Anker. أما Solarbank 2 و3 Pro فليستا في قائمة الأجهزة (قُرئ في 23 ديسمبر 2026).
+- هل لدى EcoFlow واجهة API محلية لـHome Assistant؟
+- نعم لطرازي STREAM 5000 وSTREAM AC 5000: يستخدم تكامل EcoFlow الرسمي بروتوكول Modbus TCP ومفتاحه متوقف افتراضيًا. ويذكر منشور EcoFlow عن الوضع المحلي أن STREAM Ultra وUltra X وMax وAC وAC Pro لا تستطيع تفعيل الوضع المحلي بمفردها ويمكنها فقط الانضمام إلى جلسة نظام من سلسلة 5000 (قُرئ في 23 ديسمبر 2026
+- أي علامة لديها أفضل تحكم محلي؟
+- تعلن الشركات طرازات مختلفة، لذا لا توجد إجابة واحدة: تدرج Anker طرازات Solarbank 4 E5000 Pro وMax AC وMax عبر Modbus TCP، وتدرج EcoFlow طرازي STREAM 5000 وAC 5000 عبر الوضع المحلي وModbus TCP، وتدرج Zendure عائلات SolarFlow من 800 إلى 2400 عبر واجهة محلية بـHTTP وMQTT. ولكل إعداد شروطه الموضحة في ال
+- هل يتوفر EcoFlow STREAM Ultra خارج ولاية يوتا؟
+- تذكر صفحة EcoFlow الأمريكية (قُرئ في 23 ديسمبر 2026) أن التركيب القابل للتوصيل بالمقبس مسموح حاليًا في يوتا وميريلاند وكونيتيكت وكولورادو، بينما تقول حواشيها إن البيع والتركيب الجاهز للتوصيل متاحان في يوتا فقط (H.B. 340). والبيانان مختلفان، وكان المنتج نافدًا. هذه ليست استشارة قانونية.
+- كم تبلغ تكلفة هذه البطاريات؟
+- قُرئ في 23 ديسمبر 2026: سعر EcoFlow STREAM Ultra 1,499 دولار في الولايات المتحدة (نافد) و519 يورو في ألمانيا ضمن عرض (نافد)؛ والوحدة الأساسية لطراز Zendure SolarFlow 2400 Pro بسعر 959 يورو في متجر الاتحاد الأوروبي و799 يورو في ألمانيا؛ والسعر الموصى به لطراز Anker Solarbank 4 E5000 Pro هو 1,999 يورو
+- أي علامة تعتمد أقل على السحابة؟
+- لا تستغني أي من العلامات الثلاث عن التطبيق تمامًا: تحتاجه Anker لتفعيل Modbus TCP، وتذكر EcoFlow العداد الذكي ووضع Self-powered شرطين للوضع المحلي، ويتطلب README الخاص بـZendure خطوات في التطبيق لتفعيل واجهة API المحلية. وتفيد heise بأن وضع MQTT لدى Zendure يوقف التحكم عبر التطبيق (قُرئ في 23 ديسمبر
+- هل هذه العلامات الثلاث هي الوحيدة التي تستحق النظر للطاقة الشمسية للشرفة؟
+- لا. تغطي هذه المقارنة هذه العلامات الثلاث لأنها تُبحث معًا، وليست مسحًا شاملًا للسوق. راجع أدلة PromptQuorum عن الحزم والبطاريات والمحولات الدقيقة لتغطية أوسع.
+- مقارنة بطاريات الشرفة من EcoFlow وAnker وZendure: الطرازات التي تعلن التحكم المحلي، وحالة المتاجر في الولايات المتحدة وأوروبا، والأسعار المعروضة.
+- مشترو الطاقة الشمسية للشرفة الذين يقارنون أنظمة EcoFlow وAnker وZendure
+- مقارنة بطاريات الطاقة الشمسية للشرفة
+- الوضع المحلي مدمج في طرازات STREAM 5000 فقط؛ ويمكن لـUltra الانضمام إلى جلسة من سلسلة 5000. نافد في الصفحة الأمريكية التي قُرئ في 23 ديسمبر 2026.
+- واجهة محلية عبر HTTP وmDNS وMQTT (zenSDK) لعائلات SolarFlow من 800 إلى 2400؛ وHTTP متوقف افتراضيًا.
+- تكامل رسمي مع Home Assistant عبر Modbus TCP المحلي لطراز Solarbank 4 E5000 Pro؛ ولا Solarbank في المتجر الأمريكي في 23 ديسمبر 2026.
+- EcoFlow・Anker・Zendure バルコニー蓄電池比較
+- この3ブランドはバルコニーソーラー用蓄電池の話題の中心ですが、互換性はありません。販売地域、ローカル制御に対応するモデル、ローカル環境に必要な条件がそれぞれ異なります。PromptQuorumは、各メーカーが自社ページで公表している内容を比較しています（2026年12月23日に読み取った）。
+- EcoFlow・Anker・Zendureのバルコニーソーラー用蓄電池を比較。ローカル制御を公表しているモデル、米国と欧州の販売状況、掲載価格を整理します。
+- EcoFlow、Anker、Zendureのエコシステムを比較しているバルコニーソーラーの購入検討者
+- **各メーカーの公式ページ（2026年12月23日に読み取った）では、ローカル制御の公表は一部のモデルのみです。**米国ではSTREAM Ultraが在庫切れで、Anker米国ストアにSolarbankの掲載はありません。
+- お住まいの地域と正確なモデルによって変わります。各メーカーの公式ページ（2026年12月23日に読み取った）によると、AnkerはSolarbank 4 E5000 ProのローカルModbus TCP制御を公表し、EcoFlowのローカルモードはSTREAM 5000シリーズのみに内蔵、ZendureはSolarFlowシリーズ向けのローカルzenSDKを公開しています。米国ではEcoFlow STREAM Ultraが在庫切れで、AnkerのストアにSolarbankの掲載はありません。
+- Anker SOLIX：米国ストアにSolarbankなし。欧州の希望小売価格は1,999ユーロ（Notebookcheck）
+- Ankerは、Solarbank 4 E5000 Pro、Max AC、Max向けにローカルModbus TCP経由の公式Home Assistant連携を公表
+- EcoFlow STREAM Ultra：米国ページの掲載価格は1,499ドルで在庫切れ。読み取ったドイツ、フランス、スペインのストアでも在庫切れ
+- EcoFlowのローカルモードはSTREAM 5000とAC 5000に内蔵。STREAM Ultraは5000シリーズ構成のセッションに参加できるのみ
+- Zendure SolarFlow：zenSDKはローカルHTTPとMQTTのインターフェースを提供するが、HTTPは初期状態でオフ。米国のキットページは404だった
+- Anker SOLIX Solarbankは米国で販売されていますか
+- Anker SOLIX：米国ストア（[ankersolix.com](https://ankersolix.com)）にSolarbankの掲載はありません（2026年12月23日に読み取った）。
+- 欧州ではSolarbank 4 E5000 Proの希望小売価格は1,999ユーロとNotebookcheckは伝えています。
+- Ankerは、Solarbank 4 E5000 Pro、Max AC、MaxをクラウドなしでローカルModbus TCP経由で扱う公式Home Assistant連携（MITライセンス）を公表しています。
+- EcoFlowのローカルモードはSTREAM 5000とSTREAM AC 5000のみに内蔵です。STREAM Ultra、Ultra X、Max、AC、AC Proは、5000シリーズ構成のローカルモードのセッション内でのみ動作します。
+- Zendureは自社のGitHubでzenSDKを公開しています。SolarFlow 800〜2400の各シリーズ向けのローカルHTTP REST API、mDNS、MQTTで、HTTPは初期状態でオフです。
+- 2026年12月23日、STREAM Ultraは米国、ドイツ、フランス、スペインのEcoFlowストアで在庫切れ表示でした。米国ページの掲載価格は1,499ドルで、再入荷日の記載はありません。
+- この比較は、一緒に検索される3ブランドを対象としたもので、市場全体を網羅した調査ではありません。
+- Anker（Solarbank 4 E5000 Pro）
+- 希望小売価格1,999ユーロ（Notebookcheck）
+- Modbus TCP。公式Home Assistant連携
+- Zendure（SolarFlow 2400 Pro）
+- 各メーカーの公式ページと下記の出典を2026年12月23日に読み取った内容です。ストアの価格はキャンペーンで変わります。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。
+- **ローカル制御はブランドごとではなくモデルごとに公表されています。表は、各メーカーがシリーズごとに公表している内容です（2026年12月23日に読み取った）。**
+- Anker Solarbank 4 E5000 Pro / Max AC / Max
+- Modbus TCP。公式Home Assistant連携
+- 先にAnkerアプリでModbus TCPをオンにする
+- Anker Solarbank 2 / 3 Pro
+- EcoFlow STREAM 5000 / AC 5000
+- EcoFlow STREAM Ultra / Ultra X / Max / AC / AC Pro
+- Zendure SolarFlow 800 / 1600 / 2400シリーズ
+- zenSDK：ローカルHTTP REST API、mDNS、MQTT
+- **3ブランドとも一部のモデルでローカル経路を公表していますが、対象モデルは同じではありません。Ankerの公式Home Assistant連携はModbus TCP、EcoFlowのローカルモードはSTREAM 5000モデルのみに内蔵、ZendureのzenSDKはローカルHTTPとMQTTのインターフェースを提供します。**
+- Anker：[公式Home Assistant連携](https://github.com/anker-charging/ha-anker-solix-official)（MITライセンス、2026年12月21日のバージョン1.6.0、2026年12月23日に読み取った）は、ローカルModbus TCP経由で動作し、クラウドは不要と説明しています。対象はSolarbank 4 E5000 Pro、Max AC、Maxで、先にAnkerアプリのサードパーティ制御設定（Three-Party Control Settings）でModbus TCPを有効にする必要があります。Solarbank 2
+- EcoFlow：[ローカルモードの解説記事](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode)（2026年11月26日付、2026年12月23日に読み取った）によると、STREAM 5000とSTREAM AC 5000はローカルモードを内蔵しています。STREAM Ultra、Ultra X、Max、AC、AC Proは、5000シリーズ構成のローカルモードのセッション内では動作しますが、単独では有効にできません。EcoFlowが挙げる条件は、初期状態でオフであること、対応スマートメーター、Self-powered（自家消費）モー
+- Zendure：Zendure公式GitHub組織の[zenSDKリポジトリ](https://github.com/Zendure/zenSDK)（2026年12月23日に読み取った）は、Home Assistantなどサードパーティ向けのローカルHTTP REST API、mDNS検出、MQTTを公開しており、対象はSolarFlow 800、800 Plus、800 Pro、1600 AC+、2400 AC、2400 AC+、2400 Proです。READMEには、EN 18031によりHTTPリクエストは初期状態では非対応とあり、セットアップ手順にHEMSの追加と終了による適用が含まれ
+- Anker SOLIX Solarbankは米国で販売されていますか
+- **米国ストア[ankersolix.com](https://ankersolix.com)のトップページには、2026年12月23日にSolarbankの掲載はなく、その理由についてのAnkerの発言もPromptQuorumは見つけられませんでした。**家庭用蓄電システム、ポータブル電源、ソーラージェネレーターが並び、製品はE10やS5000などでした。[BGR](https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/)は2026年12月11日に、AnkerのBalcony Kitは2026年1月に
+- 欧州では、[Notebookcheck](https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html)（2026年5月15日公開、2026年10月5日更新）がSolarbank 4 E5000 Proの希望小売価格（MSRP）を1,999ユーロ、容量を5kWh（BP5000で最大30kWhまで拡張）としています。2026年5月12日から6月11日までに登録した人には25%引きの早期特典がありました。[Ankerのドイツ語製品
+- 日本では、[Anker Japan](https://www.ankerjapan.com/)のトップページに家庭用蓄電池（Solix XJシリーズ）とポータブル電源が掲載され、Solarbankは見当たりませんでした。[EcoFlow Japan](https://jp.ecoflow.com/)のトップページにもSTREAMシリーズは見当たりませんでした（いずれも2026年12月23日に読み取った）。
+- **EcoFlowの[米国ページ](https://us.ecoflow.com/products/stream-ultra)（2026年12月23日に読み取った）では、STREAM Ultraの掲載価格は1,499ドル（通常価格として表示されている額は1,599ドル）で、在庫切れ、予約扱いの注記があり、保証は10年です。**PromptQuorumが2026年11月20日に読み取った際は1,399ドルで2027年3月再入荷と表示されていましたが、現在のページに再入荷日の記載はありません。
+- 欧州（2026年12月23日に読み取った）：EcoFlowの[ドイツストア](https://de.ecoflow.com/products/stream-ultra-pro)ではSTREAM Ultraのオプションが、クリスマスのキャンペーンで519ユーロ（通常1,099ユーロ）、ドイツのみ付加価値税0%と記載され、在庫切れ表示です。[フランス](https://fr.ecoflow.com/products/stream-ultra-pro)と[スペイン](https://es.ecoflow.com/products/stream-ultra-pro)のストアでは659ユーロ（通常1,2
+- 米国のZendure（2026年12月23日に読み取った）：[SolarFlow Kitのページ](https://us.zendure.com)は404で、ストアにはSolarFlow Kitの発売を知らせるバナーが表示されていました。Zendureの[2024年11月18日付プレスリリース](https://www.prnewswire.com/news-releases/zendure-expands-solarflow-to-north-america-to-deliver-a-new-solution-for-home-energy-independence-302307931.ht
+- **どのモデルが合うかは、お住まいの地域と必要なローカルインターフェースで決まります。ローカル制御については、AnkerはSolarbank 4 E5000 ProとMax AC、EcoFlowはSTREAM 5000とAC 5000、ZendureはSolarFlow 800〜2400シリーズを公表しています。**
+- 米国（2026年12月23日に読み取った）では、EcoFlow STREAM Ultraは在庫切れ、Anker米国ストアにSolarbankの掲載はなく、Zendure SolarFlow Kitのページは404でした。ドイツではEcoFlowとZendureが価格付きで製品を掲載し、Ankerもドイツ語ページにSolarbank 4 E5000 Proを載せているため、判断の中心は対象モデルのローカルインターフェースと在庫になります。
+- このガイドは一般的な情報であり、法律、税務、電気工事に関する助言ではありません。プラグインソーラーの規則や製品の安全要件は、国、州、電力会社、賃貸の貸主や管理組合によって異なります。購入や接続の前に、規制当局、電力会社、必要に応じて有資格の電気工事士に確認してください。
+- 価格、在庫状況、Q&A、プラグイン設置が可能な州（2026年12月23日に読み取った）
+- https://de.ecoflow.com/products/stream-ultra-pro
+- EcoFlow STREAM Ultra、ドイツ公式ストア
+- 価格と在庫状況（2026年12月23日に読み取った）
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- ローカルモードの対象モデル、条件、制限（2026年12月23日に読み取った）
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow公式Home Assistant連携（GitHub）
+- 対応モデルとModbus TCPスイッチ（2026年12月23日に読み取った）
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker公式Home Assistant連携（GitHub）
+- 対応モデルとセットアップ（2026年12月23日に読み取った）
+- トップページの製品カテゴリ（2026年12月23日に読み取った）
+- https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank4-ae103
+- Anker SOLIX Solarbank 4 E5000 Pro、ドイツ語製品ページ
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck：Anker SOLIX Solarbank 4 Pro
+- 希望小売価格と容量（2026年12月23日に読み取った）
+- https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/
+- BGR：米国で買えないAnkerのバルコニーソーラーキット
+- 米国の認証に関する二次情報（2026年12月23日に読み取った）
+- https://github.com/Zendure/zenSDK
+- ローカルHTTP、mDNS、MQTTのインターフェース（2026年12月23日に読み取った）
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA HACS連携（GitHub）
+- セットアップと対応モデル（2026年12月23日に読み取った）
+- https://zendure.com/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro、EUストア
+- 価格、保証、製品説明（2026年12月23日に読み取った）
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck：Zendure SolarFlow 2400 Proレビュー
+- 米国での入手可否に関する記述（2026年12月23日に読み取った）
+- https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h
+- heise：Speicher für Balkonkraftwerk, ohne Cloud lokal steuerbar
+- MQTTとアプリ操作に関する記述（2026年11月9日公開、2026年12月23日に読み取った）
+- https://pluginwatt.de/blogs/ratgeber/balkonkraftwerk-speicher-ohne-cloud
+- Plugin Watt：Balkonkraftwerk-Speicher ohne Cloud
+- 販売店の表（2026年12月22日付、2026年12月23日に読み取った）
+- https://www.ankerjapan.com/
+- 掲載製品カテゴリ（2026年12月23日に読み取った）
+- EcoFlow Japan公式サイト、トップページ
+- 掲載製品カテゴリ（2026年12月23日に読み取った）
+- Anker SOLIXのバルコニーソーラー用製品は米国で買えますか？
+- Anker米国ストア（[ankersolix.com](https://ankersolix.com)）のトップページには、2026年12月23日にSolarbankの掲載はなく、E10などの家庭用蓄電池、ポータブル電源、ソーラージェネレーターのみでした。BGRは2026年12月11日に、Balcony Kitは米国のプラグインソーラー向けの認証をまだ受けていない模様と報じていますが、Ankerの発言は引用していません。Solarbank 4 E5000 Proは欧州で販売されています。
+- Anker SolarbankはクラウドなしでHome Assistantに使えますか？
+- Ankerの公式Home Assistant連携は、ローカルModbus TCP経由で動作し、クラウドは不要と記載しています。対象はSolarbank 4 E5000 Pro、Max AC、Maxで、先にAnkerアプリでModbus TCPをオンにする必要があります。Solarbank 2と3 Proは対応機器リストにありません（2026年12月23日に読み取った）。
+- EcoFlowにHome Assistant用のローカルAPIはありますか？
+- STREAM 5000とSTREAM AC 5000にはあります。EcoFlowの公式連携はModbus TCPを使い、スイッチは初期状態でオフです。EcoFlowのローカルモード解説記事によると、STREAM Ultra、Ultra X、Max、AC、AC Proは単独ではローカルモードを有効にできず、5000シリーズ構成のセッションに参加できるのみです（2026年12月23日に読み取った）。
+- ローカル制御が最も充実しているのはどのブランドですか？
+- 公表されているモデルが異なるため、一つの答えはありません。AnkerはSolarbank 4 E5000 Pro、Max AC、MaxをModbus TCPで、EcoFlowはSTREAM 5000とAC 5000をローカルモードとModbus TCPで、ZendureはSolarFlow 800〜2400シリーズをローカルHTTPとMQTTのインターフェースで公表しています。いずれも条件があり、上の表にまとめています。
+- EcoFlow STREAM Ultraはユタ州以外でも買えますか？
+- EcoFlowの米国ページ（2026年12月23日に読み取った）には、プラグイン設置は現在ユタ州、メリーランド州、コネチカット州、コロラド州で認められていると書かれている一方、脚注には販売とプラグアンドプレイ設置はユタ州のみ（H.B. 340）とあります。2つの記述は食い違っており、製品は在庫切れ表示でした。これは法的助言ではありません。
+- 2026年12月23日に読み取った内容です。EcoFlow STREAM Ultraは米国で1,499ドル（在庫切れ）、ドイツではキャンペーン価格で519ユーロ（在庫切れ）。Zendure SolarFlow 2400 Proの本体はEUストアで959ユーロ、ドイツで799ユーロ。Anker Solarbank 4 E5000 Proの希望小売価格は欧州で1,999ユーロです。キャンペーンやセットは頻繁に変わるため、最新価格はメーカーのページで確認してください。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。
+- クラウドへの依存が最も小さいのはどのブランドですか？
+- 3ブランドともアプリなしでは完結しません。AnkerはModbus TCPをオンにするためにアプリが必要で、EcoFlowはローカルモードの条件にスマートメーターとSelf-poweredモードを挙げ、ZendureのREADMEはローカルAPIの有効化にアプリでの手順を求めています。heiseは、ZendureのMQTTモードではアプリからの操作ができなくなると報じています（2026年12月23日に読み取った）。
+- バルコニーソーラーで検討に値するのはこの3ブランドだけですか？
+- いいえ。この比較は一緒に検索される3ブランドを対象としたもので、市場を網羅した調査ではありません。より広い情報は、PromptQuorumのキット、蓄電池、マイクロインバーターのガイドをご覧ください。
+- EcoFlow・Anker・Zendureのバルコニーソーラー用蓄電池を比較。ローカル制御を公表しているモデル、米国と欧州の販売状況、掲載価格を整理します。
+- EcoFlow、Anker、Zendureのエコシステムを比較しているバルコニーソーラーの購入検討者
+- ローカルモードはSTREAM 5000モデルのみに内蔵。Ultraは5000シリーズのセッションに参加可能。2026年12月23日に読み取った米国ページでは在庫切れ。
+- SolarFlow 800〜2400シリーズ向けのローカルHTTP、mDNS、MQTT（zenSDK）。HTTPは初期状態でオフ。
+- Solarbank 4 E5000 Pro向けのローカルModbus TCP経由の公式Home Assistant連携。2026年12月23日、米国ストアにSolarbankの掲載なし。
+- EcoFlow、Anker、Zendure阳台储能对比
+- 这三个品牌是阳台光伏加储能话题的中心，但并不能互换：它们在销售地区、支持本地控制的型号以及本地部署的前提条件上各不相同。PromptQuorum对比了各厂商在自家页面上公布的内容（2026年12月23日读取）。
+- 对比EcoFlow、Anker和Zendure的阳台光伏储能电池：哪些型号公布了本地控制及其前提条件、美国与欧洲的商店状态，以及各页面上的标价。
+- 正在比较EcoFlow、Anker和Zendure生态系统的阳台光伏买家
+- **各厂商官方页面（2026年12月23日读取）只为部分型号公布了本地控制：Anker的Solarbank 4 E5000 Pro、EcoFlow的STREAM 5000系列和Zendure的SolarFlow系列。**STREAM Ultra在美国和德国已售罄，Anker美国商店未列出任何Solarbank。
+- 这取决于您所在的地区和具体型号。根据各厂商自己的页面（2026年12月23日读取），Anker公布了Solarbank 4 E5000 Pro的本地Modbus TCP控制，EcoFlow的本地模式仅内置于STREAM 5000型号，Zendure为SolarFlow系列公开了本地zenSDK。在美国，EcoFlow STREAM Ultra已售罄，Anker商店未列出任何Solarbank。
+- Anker SOLIX：美国商店未列出Solarbank；在欧洲，Solarbank 4 E5000 Pro的建议零售价为1,999欧元（Notebookcheck）
+- Anker公布了面向Solarbank 4 E5000 Pro、Max AC和Max的官方Home Assistant集成，通过本地Modbus TCP连接
+- EcoFlow STREAM Ultra：美国页面标价$1,499，已售罄；所读取的德国、法国和西班牙商店同样显示售罄
+- EcoFlow本地模式内置于STREAM 5000和AC 5000；STREAM Ultra只能加入5000系列系统的本地会话
+- Zendure SolarFlow：zenSDK提供本地HTTP和MQTT接口，但HTTP默认关闭；美国套装页面返回404
+- Anker SOLIX Solarbank在美国有售吗
+- Anker SOLIX：美国商店（[ankersolix.com](https://ankersolix.com)）在2026年12月23日未列出Solarbank。
+- 据Notebookcheck，Solarbank 4 E5000 Pro在欧洲的建议零售价为1,999欧元。
+- Anker公布了官方Home Assistant集成（MIT许可证），通过本地Modbus TCP连接Solarbank 4 E5000 Pro、Max AC和Max，无需云端。
+- EcoFlow的本地模式仅内置于STREAM 5000和STREAM AC 5000；STREAM Ultra、Ultra X、Max、AC和AC Pro只能在5000系列系统的本地模式会话中工作。
+- Zendure在自家GitHub上公开了zenSDK：面向SolarFlow 800至2400各系列的本地HTTP REST API、mDNS和MQTT，HTTP默认关闭。
+- 2026年12月23日，STREAM Ultra在EcoFlow的美国、德国、法国和西班牙商店均显示售罄；美国页面标价$1,499，未给出补货日期。
+- 本对比只涉及三个经常被一起搜索的品牌，并非对整个市场的全面调查。
+- Anker（Solarbank 4 E5000 Pro）
+- 建议零售价1,999欧元（Notebookcheck）
+- Modbus TCP；官方Home Assistant集成
+- Zendure（SolarFlow 2400 Pro）
+- 内容读取自各厂商官方页面和下列来源（2026年12月23日读取）。商店价格会随促销变动。
+- **本地控制是按型号而非按品牌公布的：下表列出各厂商对每个系列的说明（2026年12月23日读取）。**
+- Anker Solarbank 4 E5000 Pro / Max AC / Max
+- Modbus TCP；官方Home Assistant集成
+- Anker Solarbank 2 / 3 Pro
+- EcoFlow STREAM 5000 / AC 5000
+- EcoFlow STREAM Ultra / Ultra X / Max / AC / AC Pro
+- Zendure SolarFlow 800 / 1600 / 2400系列
+- zenSDK：本地HTTP REST API、mDNS、MQTT
+- **三个品牌如今都为部分型号公布了本地途径，但对应的型号并不相同：Anker的官方Home Assistant集成使用Modbus TCP，EcoFlow的本地模式仅内置于STREAM 5000型号，Zendure的zenSDK提供本地HTTP和MQTT接口。**
+- Anker：[官方Home Assistant集成](https://github.com/anker-charging/ha-anker-solix-official)（MIT许可证，2026年12月21日的1.6.0版，2026年12月23日读取）自述通过本地Modbus TCP工作，无需云端。它列出Solarbank 4 E5000 Pro、Max AC和Max，并且需要先在Anker应用的第三方控制设置（Three-Party Control Settings）中开启Modbus TCP。Solarbank 2和3 Pro不在其设备列表中。
+- EcoFlow：其[本地模式文章](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode)（日期为2026年11月26日，2026年12月23日读取）称STREAM 5000和STREAM AC 5000内置本地模式，而STREAM Ultra、Ultra X、Max、AC和AC Pro可以在5000系列系统的本地模式会话中工作，但无法单独开启。EcoFlow列出的条件是：默认关闭、兼容的智能电表、Self-powered（自发自用）模式，以及手机和设备处于家庭网络中。其列出的限制是：无法远程控制、新数据不上传云端、本地不保存历史记录。另
+- Zendure：Zendure官方GitHub组织中的[zenSDK仓库](https://github.com/Zendure/zenSDK)（2026年12月23日读取）公开了面向Home Assistant等第三方客户端的本地HTTP REST API、mDNS发现和MQTT，覆盖SolarFlow 800、800 Plus、800 Pro、1600 AC+、2400 AC、2400 AC+和2400 Pro。其README说明，依据EN 18031，HTTP请求默认不受支持，并在设置步骤中列出添加HEMS后退出以应用；文中未说明是否需要云端账户。同在Zendure的GitHub组织中的
+- Anker SOLIX Solarbank在美国有售吗
+- **美国商店[ankersolix.com](https://ankersolix.com)的首页在2026年12月23日未列出任何Solarbank，PromptQuorum也没有找到Anker关于原因的说明。**首页展示的是家用储能系统、便携式电源和太阳能发电机，产品如E10和S5000。[BGR](https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/)在2026年12月11日报道称，Anker的Balcony Kit似乎尚未通过UL Solutions于2026年1月推出的美国插拔式光伏认证路径，
+- 在欧洲，[Notebookcheck](https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html)（2026年5月15日发布，2026年10月5日更新）给出Solarbank 4 E5000 Pro的建议零售价（MSRP）为1,999欧元，容量5kWh，加装BP5000模块后可扩展到30kWh；在2026年5月12日至6月11日期间注册的买家可享25%的早鸟优惠。[Anker德国产品页面](https://www.anke
+- **在[美国页面](https://us.ecoflow.com/products/stream-ultra)（2026年12月23日读取）上，EcoFlow将STREAM Ultra标价为$1,499（页面显示的常规价为$1,599），显示售罄并带有预订说明，保修10年。**PromptQuorum在2026年11月20日的较早读取显示为$1,399和2027年3月补货；现在页面已不再显示补货日期。
+- 欧洲（2026年12月23日读取）：EcoFlow[德国商店](https://de.ecoflow.com/products/stream-ultra-pro)的STREAM Ultra选项在圣诞促销中标价519欧元（常规1,099欧元），仅德国标注0%增值税，显示售罄；[法国](https://fr.ecoflow.com/products/stream-ultra-pro)和[西班牙](https://es.ecoflow.com/products/stream-ultra-pro)商店标价659欧元（常规1,299欧元），同样售罄。Zendure的[欧盟商店](https://zend
+- Zendure在美国（2026年12月23日读取）：[SolarFlow Kit页面](https://us.zendure.com)返回404，商店显示一条宣布SolarFlow Kit即将发售的横幅。Zendure[2024年11月18日新闻稿](https://www.prnewswire.com/news-releases/zendure-expands-solarflow-to-north-america-to-deliver-a-new-solution-for-home-energy-independence-302307931.html)中的$3,932是某个套装的发售价，并非
+- **哪个型号合适，取决于您所在的地区和所需的本地接口：就本地控制而言，厂商公布的型号分别是Anker的Solarbank 4 E5000 Pro和Max AC、EcoFlow的STREAM 5000和AC 5000，以及Zendure的SolarFlow 800至2400系列。**
+- 在美国（2026年12月23日读取）：EcoFlow STREAM Ultra已售罄，Anker商店未列出Solarbank，Zendure SolarFlow Kit页面返回404。在德国，EcoFlow和Zendure列出了带价格的产品，Anker也在德国页面列出了Solarbank 4 E5000 Pro，因此决策主要取决于具体型号的本地接口和库存。
+- 本指南为一般性信息，不构成法律、税务或电气方面的建议。插拔式光伏的规定和产品安全要求因国家、州、电力公司以及房东或业主委员会而异；购买或接线前，请向监管机构、电力公司确认，必要时咨询持证电工。
+- EcoFlow STREAM Ultra，美国官方产品页面
+- 价格、库存状态、问答和允许插拔式安装的州（2026年12月23日读取）
+- https://de.ecoflow.com/products/stream-ultra-pro
+- EcoFlow STREAM Ultra，德国官方商店
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- 本地模式的型号、条件和限制（2026年12月23日读取）
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow官方Home Assistant集成（GitHub）
+- 支持的型号和Modbus TCP开关（2026年12月23日读取）
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker官方Home Assistant集成（GitHub）
+- https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank4-ae103
+- Anker SOLIX Solarbank 4 E5000 Pro，德国产品页面
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck：Anker SOLIX Solarbank 4 Pro
+- https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/
+- 关于美国认证的二手来源（2026年12月23日读取）
+- https://github.com/Zendure/zenSDK
+- 本地HTTP、mDNS和MQTT接口（2026年12月23日读取）
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA HACS集成（GitHub）
+- https://zendure.com/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro，欧盟商店
+- 价格、保修和产品说明（2026年12月23日读取）
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck：Zendure SolarFlow 2400 Pro评测
+- 关于美国供货情况的说明（2026年12月23日读取）
+- https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h
+- heise：Speicher für Balkonkraftwerk, ohne Cloud lokal steuerbar
+- 关于MQTT和应用控制的说明（2026年11月9日发布，2026年12月23日读取）
+- https://pluginwatt.de/blogs/ratgeber/balkonkraftwerk-speicher-ohne-cloud
+- Plugin Watt：Balkonkraftwerk-Speicher ohne Cloud
+- 零售商表格（日期为2026年12月22日，2026年12月23日读取）
+- 在美国能买到用于阳台光伏的Anker SOLIX吗？
+- Anker美国商店（[ankersolix.com](https://ankersolix.com)）的首页在2026年12月23日未列出任何Solarbank，只有E10等家用储能、便携式电源和太阳能发电机产品。BGR在2026年12月11日报道称，Balcony Kit似乎尚未通过美国插拔式光伏认证路径，但没有引用Anker的说法。Solarbank 4 E5000 Pro在欧洲销售。
+- Anker官方Home Assistant集成自述通过本地Modbus TCP工作，无需云端。它列出Solarbank 4 E5000 Pro、Max AC和Max，并且需要先在Anker应用中开启Modbus TCP。Solarbank 2和3 Pro不在其设备列表中（2026年12月23日读取）。
+- EcoFlow有用于Home Assistant的本地API吗？
+- STREAM 5000和STREAM AC 5000有：EcoFlow官方集成使用Modbus TCP，开关默认关闭。EcoFlow的本地模式文章称，STREAM Ultra、Ultra X、Max、AC和AC Pro无法单独开启本地模式，只能加入5000系列系统的会话（2026年12月23日读取）。
+- 各厂商公布的型号不同，所以没有唯一答案：Anker通过Modbus TCP列出Solarbank 4 E5000 Pro、Max AC和Max，EcoFlow通过本地模式和Modbus TCP列出STREAM 5000和AC 5000，Zendure通过本地HTTP和MQTT接口列出SolarFlow 800至2400系列。每种方案都有条件，见上表。
+- EcoFlow STREAM Ultra在犹他州以外也能买到吗？
+- EcoFlow美国页面（2026年12月23日读取）写明，目前犹他州、马里兰州、康涅狄格州和科罗拉多州允许插拔式安装，而其脚注称销售和即插即用安装仅限犹他州（H.B. 340）。两处说法不一致，该产品也显示售罄。这不构成法律建议。
+- 2026年12月23日读取：EcoFlow STREAM Ultra在美国标价$1,499（售罄），在德国促销价519欧元（售罄）；Zendure SolarFlow 2400 Pro主机在欧盟商店959欧元，德国799欧元；Anker Solarbank 4 E5000 Pro在欧洲的建议零售价为1,999欧元。促销和套装变化很快，请打开厂商页面查看当前价格。
+- 三者都无法完全摆脱应用：Anker需要用应用开启Modbus TCP，EcoFlow把智能电表和Self-powered模式列为本地模式的条件，Zendure的README要求在应用中完成步骤才能启用本地API。heise报道称，Zendure的MQTT模式会让应用无法控制设备（2026年12月23日读取）。
+- 不是。本对比只涉及这三个经常被一起搜索的品牌，并非对整个市场的全面调查。更广泛的内容请参阅PromptQuorum的套装、储能电池和微型逆变器指南。
+- 对比EcoFlow、Anker和Zendure的阳台光伏储能电池：哪些型号公布了本地控制及其前提条件、美国与欧洲的商店状态，以及各页面上的标价。
+- 正在比较EcoFlow、Anker和Zendure生态系统的阳台光伏买家
+- 本地模式仅内置于STREAM 5000型号；Ultra可加入5000系列的会话。2026年12月23日读取的美国页面显示售罄。
+- 面向SolarFlow 800至2400系列的本地HTTP、mDNS和MQTT接口（zenSDK）；HTTP默认关闭。
+- 面向Solarbank 4 E5000 Pro的官方Home Assistant集成，通过本地Modbus TCP连接；2026年12月23日美国商店未列出Solarbank。
+- Ces trois marques dominent la conversation sur le solaire de balcon avec stockage, mais elles ne sont pas interchangeables : elles diffèrent par les pays où elles vendent, par les modèles pilotables en local et par ce qu\'exige une installation locale. PromptQuorum compare ce que chaque fabricant in
+- EcoFlow vs. Anker vs. Zendure pour batteries de balcon : modèles à pilotage local documenté, état des boutiques aux États-Unis et en Europe, prix.
+- ecoflow stream 5000 vs anker solix 4 pro
+- **Les pages des fabricants (lues le 23 décembre 2026) documentent le pilotage local pour certains modèles.** Aux États-Unis, la STREAM Ultra est en rupture et Anker ne liste aucune Solarbank.
+- Cela dépend de votre pays et du modèle exact. D\'après les pages des fabricants (lues le 23 décembre 2026), Anker documente un pilotage local par Modbus TCP pour la Solarbank 4 E5000 Pro, EcoFlow intègre le mode local uniquement dans les modèles STREAM 5000, et Zendure publie un zenSDK local pour sa
+- Anker SOLIX : aucune Solarbank aux États-Unis ; 1 999 € au catalogue en Europe (Notebookcheck)
+- Anker documente une intégration officielle de Home Assistant par Modbus TCP local pour la Solarbank 4 E5000 Pro, Max AC et Max
+- EcoFlow STREAM Ultra : 1 499 $US sur la page américaine, en rupture ; également en rupture dans les boutiques allemande, française et espagnole lues
+- Le mode local d\'EcoFlow est intégré à la STREAM 5000 et à l\'AC 5000 ; la STREAM Ultra ne peut que rejoindre une session d\'un système de la série 5000
+- Zendure SolarFlow : le zenSDK offre une interface locale HTTP et MQTT, mais HTTP est désactivé par défaut et la page du kit américain a renvoyé 404
+- Tableau comparatif des écosystèmes
+- Pilotage local par modèle
+- Cloud ou local selon la marque
+- Anker SOLIX Solarbank est-elle vendue aux États-Unis ?
+- Anker SOLIX : la boutique américaine ([ankersolix.com](https://ankersolix.com)) ne listait aucune Solarbank le 23 décembre 2026.
+- En Europe, la Solarbank 4 E5000 Pro a un prix catalogue de 1 999 € selon Notebookcheck.
+- Anker documente une intégration officielle de Home Assistant (licence MIT) qui pilote la Solarbank 4 E5000 Pro, Max AC et Max par Modbus TCP local, sans cloud.
+- EcoFlow intègre le mode local uniquement dans la STREAM 5000 et la STREAM AC 5000 ; les STREAM Ultra, Ultra X, Max, AC et AC Pro ne fonctionnent qu\'au sein d\'une session en mode local d\'un système de la série 5000.
+- Zendure publie le zenSDK sur son propre GitHub : une API REST HTTP locale, mDNS et MQTT pour les familles SolarFlow 800 à 2400, avec HTTP désactivé par défaut.
+- La STREAM Ultra était indiquée en rupture dans les boutiques EcoFlow des États-Unis, d\'Allemagne, de France et d\'Espagne le 23 décembre 2026 ; la page américaine affiche 1 499 $US et aucune date de réassort.
+- Ce comparatif couvre trois marques parce qu\'elles sont recherchées ensemble ; ce n\'est pas une étude exhaustive du marché.
+- Tableau comparatif des écosystèmes
+- 1 499 $US ; rupture (précommande)
+- 659 € (boutique FR) ; rupture
+- Seulement en session locale de la série 5000
+- Anker (Solarbank 4 E5000 Pro)
+- Aucune Solarbank dans la boutique US
+- Prix catalogue 1 999 € (Notebookcheck)
+- Modbus TCP ; intégration officielle Home Assistant
+- Zendure (SolarFlow 2400 Pro)
+- 2,88 kWh par batterie AB3000L
+- La page du kit a renvoyé 404
+- Dès 959 €, unité de base (boutique FR)
+- zenSDK : HTTP local, MQTT
+- Lu le 23 décembre 2026 sur les pages des fabricants et dans les sources ci-dessous. Les prix en boutique varient avec les promotions. Prix en dollars US ; les prix en France peuvent varier.
+- Pilotage local par modèle
+- **Le pilotage local est documenté par modèle, pas par marque : le tableau reprend ce que chaque fabricant indique pour chaque famille, lu le 23 décembre 2026.**
+- Anker Solarbank 4 E5000 Pro / Max AC / Max
+- Modbus TCP ; intégration officielle Home Assistant
+- Activer d\'abord Modbus TCP dans l\'appli Anker
+- Anker Solarbank 2 / 3 Pro
+- Absentes de la liste de l\'intégration officielle
+- Interroger le support Anker pour votre modèle
+- EcoFlow STREAM 5000 / AC 5000
+- Mode local intégré ; intégration officielle HA
+- Désactivé par défaut ; compteur intelligent requis
+- EcoFlow STREAM Ultra / Ultra X / Max / AC / AC Pro
+- Seulement en session locale de la série 5000
+- Ne peuvent pas activer le mode local seules
+- Zendure SolarFlow, familles 800 / 1600 / 2400
+- zenSDK : API REST HTTP locale, mDNS, MQTT
+- HTTP désactivé par défaut ; activer via l\'étape HEMS
+- Zendure-HA (intégration HACS)
+- La configuration exige un jeton de l\'appli Zendure
+- Cloud ou local selon la marque
+- **Les trois marques documentent désormais une voie locale pour certains modèles, mais pas les mêmes : l\'intégration officielle de Home Assistant d\'Anker utilise Modbus TCP, le mode local d\'EcoFlow est intégré uniquement aux modèles STREAM 5000, et le zenSDK de Zendure offre une interface locale H
+- Anker : l\'[intégration officielle de Home Assistant](https://github.com/anker-charging/ha-anker-solix-official) (licence MIT, version 1.6.0 du 21 décembre 2026, lue le 23 décembre 2026) se décrit comme fonctionnant par Modbus TCP local, sans cloud. Elle liste la Solarbank 4 E5000 Pro, Max AC et Max
+- EcoFlow : son [article sur le mode local](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode) (daté du 26 novembre 2026, lu le 23 décembre 2026) indique que la STREAM 5000 et la STREAM AC 5000 ont un mode local intégré, tandis que les STREAM Ultra, Ultra X, Max, AC et AC Pro peuvent fonctionner 
+- Zendure : le [dépôt zenSDK](https://github.com/Zendure/zenSDK) de l\'organisation GitHub de Zendure (lu le 23 décembre 2026) documente une API REST HTTP locale, la découverte mDNS et MQTT pour des clients tiers comme Home Assistant, pour les SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 
+- Anker SOLIX Solarbank est-elle vendue aux États-Unis ?
+- **La page d\'accueil de la boutique américaine [ankersolix.com](https://ankersolix.com) ne listait aucune Solarbank le 23 décembre 2026, et PromptQuorum n\'a trouvé aucune déclaration d\'Anker sur la raison.** Elle montrait des systèmes de batterie domestique, des stations d\'énergie portables et de
+- En Europe, [Notebookcheck](https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html) (publié le 15 mai 2026, mis à jour le 5 octobre 2026) donne à la Solarbank 4 E5000 Pro un prix catalogue (MSRP) de 1 999 € et 5 kWh de stockage, extensibles
+- **Sur sa [page américaine](https://us.ecoflow.com/products/stream-ultra), lue le 23 décembre 2026, EcoFlow affiche la STREAM Ultra à 1 499 $US (prix normal indiqué : 1 599 $US), en rupture avec une mention de précommande, et avec 10 ans de garantie.** Une lecture antérieure de PromptQuorum, le 20 no
+- Europe, lu le 23 décembre 2026 : la [boutique française d\'EcoFlow](https://fr.ecoflow.com/products/stream-ultra-pro) affiche l\'option STREAM Ultra à 659 € (prix normal 1 299 €), en rupture ; la [boutique espagnole](https://es.ecoflow.com/products/stream-ultra-pro) l\'affiche aussi à 659 € et la [b
+- Zendure aux États-Unis, lu le 23 décembre 2026 : la [page du SolarFlow Kit](https://us.zendure.com) a renvoyé 404 et la boutique affichait une bannière annonçant le lancement du SolarFlow Kit. Les 3 932 $US du [communiqué de presse de Zendure du 18 novembre 2024](https://www.prnewswire.com/news-rele
+- **Le modèle adapté dépend de votre pays et de l\'interface locale dont vous avez besoin : pour le pilotage local, les fabricants documentent les Solarbank 4 E5000 Pro et Max AC (Anker), les STREAM 5000 et AC 5000 (EcoFlow) et les familles SolarFlow 800 à 2400 (Zendure).**
+- Aux États-Unis, lu le 23 décembre 2026 : la EcoFlow STREAM Ultra était en rupture, la boutique d\'Anker ne listait aucune Solarbank et la page du Zendure SolarFlow Kit a renvoyé 404. En France, EcoFlow et Zendure affichent des produits avec prix ; pour Anker, seule la page allemande de la Solarbank 
+- Ce guide est une information générale, pas un conseil juridique, fiscal ou électrique. Les règles du solaire plug-in et les exigences de sécurité des produits varient selon le pays, le gestionnaire de réseau et le bailleur ou la copropriété ; confirmez-les auprès de votre gestionnaire de réseau et, 
+- EcoFlow STREAM Ultra, page produit officielle (États-Unis)
+- Prix, état du stock, questions-réponses et États autorisant l\'installation plug-in, lu le 23 décembre 2026
+- https://fr.ecoflow.com/products/stream-ultra-pro
+- EcoFlow STREAM Ultra, boutique officielle (France)
+- Prix et état du stock, lu le 23 décembre 2026
+- https://es.ecoflow.com/products/stream-ultra-pro
+- EcoFlow STREAM Ultra, boutique officielle (Espagne)
+- Prix et état du stock, lu le 23 décembre 2026
+- https://de.ecoflow.com/products/stream-ultra-pro
+- EcoFlow STREAM Ultra, boutique officielle (Allemagne)
+- Prix et état du stock, lu le 23 décembre 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- Article d\'EcoFlow sur le mode local
+- Modèles, conditions et limites du mode local, lu le 23 décembre 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- Intégration officielle Home Assistant d\'EcoFlow (GitHub)
+- Modèles pris en charge et interrupteur Modbus TCP, lu le 23 décembre 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Intégration officielle Home Assistant d\'Anker (GitHub)
+- Modèles pris en charge et configuration, lu le 23 décembre 2026
+- Boutique Anker SOLIX (États-Unis)
+- Catégories de produits de la page d\'accueil, lu le 23 décembre 2026
+- https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank4-ae103
+- Anker SOLIX Solarbank 4 E5000 Pro, page produit allemande
+- Caractéristiques et garantie, lu le 23 décembre 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck : Anker SOLIX Solarbank 4 Pro
+- Prix catalogue et capacité, lu le 23 décembre 2026
+- https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/
+- BGR : kits solaires de balcon d\'Anker que les Américains ne peuvent pas acheter
+- Source secondaire sur la certification américaine, lu le 23 décembre 2026
+- https://github.com/Zendure/zenSDK
+- Interface locale HTTP, mDNS et MQTT, lu le 23 décembre 2026
+- https://github.com/Zendure/Zendure-HA
+- Intégration HACS Zendure-HA (GitHub)
+- Configuration et modèles pris en charge, lu le 23 décembre 2026
+- https://zendure.fr/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro, boutique France
+- Prix, lu le 23 décembre 2026
+- https://zendure.com/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro, boutique UE
+- Prix, garantie et description du produit, lu le 23 décembre 2026
+- https://www.zendure.de/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro, boutique Allemagne
+- Prix, lu le 23 décembre 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck : test de la Zendure SolarFlow 2400 Pro
+- Déclaration sur la disponibilité aux États-Unis, lu le 23 décembre 2026
+- https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h
+- heise : Speicher für Balkonkraftwerk, ohne Cloud lokal steuerbar
+- Déclaration sur MQTT et le pilotage par l\'appli, publiée le 9 novembre 2026, lue le 23 décembre 2026
+- https://pluginwatt.de/blogs/ratgeber/balkonkraftwerk-speicher-ohne-cloud
+- Plugin Watt : Balkonkraftwerk-Speicher ohne Cloud
+- Tableau d\'un revendeur daté du 22 décembre 2026, lu le 23 décembre 2026
+- Peut-on acheter Anker SOLIX pour le solaire de balcon aux États-Unis ?
+- La page d\'accueil de la boutique américaine d\'Anker ([ankersolix.com](https://ankersolix.com)) ne listait aucune Solarbank le 23 décembre 2026, seulement des batteries domestiques, des stations portables et des générateurs solaires comme l\'E10. BGR a rapporté le 11 décembre 2026 que le Balcony Ki
+- La Anker Solarbank fonctionne-t-elle sans cloud ?
+- L\'intégration officielle de Home Assistant d\'Anker indique fonctionner par Modbus TCP local, sans cloud. Elle liste la Solarbank 4 E5000 Pro, Max AC et Max, et Modbus TCP doit d\'abord être activé dans l\'appli Anker. Les Solarbank 2 et 3 Pro ne figurent pas dans sa liste d\'appareils (lu le 23 dé
+- EcoFlow propose-t-elle une API locale pour Home Assistant ?
+- Oui pour la STREAM 5000 et la STREAM AC 5000 : l\'intégration officielle d\'EcoFlow utilise Modbus TCP, avec l\'interrupteur désactivé par défaut. L\'article d\'EcoFlow sur le mode local indique que les STREAM Ultra, Ultra X, Max, AC et AC Pro ne peuvent pas activer le mode local seules et ne peuven
+- Quelle marque offre le meilleur pilotage local ?
+- Les fabricants documentent des modèles différents, il n\'y a donc pas de réponse unique : Anker liste la Solarbank 4 E5000 Pro, Max AC et Max par Modbus TCP, EcoFlow la STREAM 5000 et l\'AC 5000 avec le mode local et Modbus TCP, et Zendure les familles SolarFlow 800 à 2400 avec une interface locale 
+- La EcoFlow STREAM Ultra est-elle disponible hors de l\'Utah ?
+- La page américaine d\'EcoFlow (lue le 23 décembre 2026) indique que l\'installation plug-in est actuellement autorisée dans l\'Utah, le Maryland, le Connecticut et le Colorado, alors que ses notes de bas de page disent que la vente et l\'installation plug-and-play ne sont possibles que dans l\'Utah 
+- Combien coûtent ces batteries ?
+- Lu le 23 décembre 2026 : EcoFlow STREAM Ultra 1 499 $US aux États-Unis (rupture) et 659 € en France (rupture) ; Zendure SolarFlow 2400 Pro, unité de base, 959 € dans les boutiques française et UE ; Anker Solarbank 4 E5000 Pro, prix catalogue de 1 999 € en Europe. Les promotions et les packs changent
+- Quelle marque dépend le moins de son cloud ?
+- Aucune des trois ne se passe totalement de l\'appli : Anker en a besoin pour activer Modbus TCP, EcoFlow cite un compteur intelligent et le mode Self-powered comme conditions du mode local, et le README de Zendure exige des étapes dans l\'appli pour activer l\'API locale. heise rapporte que le mode 
+- Non. Ce comparatif couvre ces trois marques parce qu\'elles sont recherchées ensemble, pas parce qu\'il serait une étude exhaustive du marché. Consultez les guides de PromptQuorum sur les kits, les batteries et les micro-onduleurs pour une couverture plus large.
+- EcoFlow vs. Anker vs. Zendure pour batteries de balcon : modèles à pilotage local documenté, état des boutiques aux États-Unis et en Europe, prix.
+- Comparatif de batteries de solaire de balcon
+- Mode local intégré uniquement aux modèles STREAM 5000 ; l\'Ultra peut rejoindre une session de la série 5000. En rupture sur la page américaine lue le 23 décembre 2026.
+- Interface locale HTTP, mDNS et MQTT (zenSDK) pour les familles SolarFlow 800 à 2400 ; HTTP désactivé par défaut.
+- Intégration officielle de Home Assistant par Modbus TCP local pour la Solarbank 4 E5000 Pro ; aucune Solarbank dans la boutique américaine le 23 décembre 2026.
+- EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Speicher im Vergleich
+- EcoFlow vs. Anker vs. Zendure: Balkonspeicher (2026)
+- EcoFlow oder Anker oder Zendure? Die drei Marken dominieren die Suche nach Balkonkraftwerk-Speichern, sind aber nicht austauschbar: Sie unterscheiden sich darin, wo sie verkaufen, welche Modelle sich lokal steuern lassen und was eine lokale Einrichtung voraussetzt. PromptQuorum vergleicht, was jeder
+- EcoFlow, Anker oder Zendure: Welche Balkonspeicher dokumentieren lokale Steuerung ohne Cloud? Modelle, Shop-Status in den USA und Deutschland, Preise.
+- Käufer von Balkonkraftwerk-Speichern, die die Ökosysteme von EcoFlow, Anker und Zendure vergleichen
+- **Die Herstellerseiten (gelesen am 23. Dezember 2026) dokumentieren lokale Steuerung nur für einzelne Modelle.** In den USA ist die STREAM Ultra ausverkauft; Anker listet keine Solarbank.
+- Das hängt vom Wohnort und vom genauen Modell ab. Laut den eigenen Seiten der Hersteller (gelesen am 23. Dezember 2026) dokumentiert Anker lokale Steuerung per Modbus TCP für die Solarbank 4 E5000 Pro, EcoFlow baut den lokalen Modus nur in die STREAM-5000-Modelle ein, und Zendure veröffentlicht ein l
+- Anker SOLIX: Der US-Shop listet keine Solarbank
+- Anker dokumentiert eine offizielle Home-Assistant-Integration über lokales Modbus TCP für Solarbank 4 E5000 Pro, Max AC und Max, ohne Cloud
+- EcoFlow STREAM Ultra: 1.499 US-Dollar auf der US-Seite, ausverkauft; auch im deutschen, französischen und spanischen Shop ausverkauft
+- Der lokale Modus von EcoFlow steckt in STREAM 5000 und AC 5000; die STREAM Ultra kann nur einer Sitzung eines Systems der 5000er-Serie beitreten
+- Zendure SolarFlow: Das zenSDK bietet eine lokale HTTP- und MQTT-Schnittstelle, HTTP ist aber standardmäßig aus; die US-Kit-Seite lieferte 404
+- Vergleichstabelle der Ökosysteme
+- Lokale Steuerung je Modell
+- Wird Anker SOLIX Solarbank in den USA verkauft?
+- Anker SOLIX: Der US-Shop ([ankersolix.com](https://ankersolix.com)) listete am 23. Dezember 2026 keine Solarbank.
+- In Europa hat die Solarbank 4 E5000 Pro laut Notebookcheck eine UVP von 1.999 €.
+- Anker dokumentiert eine offizielle Home-Assistant-Integration (MIT-Lizenz), die die Solarbank 4 E5000 Pro, Max AC und Max über lokales Modbus TCP ohne Cloud anspricht.
+- EcoFlow baut den lokalen Modus nur in STREAM 5000 und STREAM AC 5000 ein; STREAM Ultra, Ultra X, Max, AC und AC Pro funktionieren nur innerhalb einer Sitzung im lokalen Modus eines Systems der 5000er-Serie.
+- Zendure veröffentlicht das zenSDK auf dem eigenen GitHub: eine lokale HTTP-REST-API, mDNS und MQTT für die SolarFlow-Familien 800 bis 2400, HTTP standardmäßig aus.
+- Die STREAM Ultra war am 23. Dezember 2026 in den EcoFlow-Shops der USA, Deutschlands, Frankreichs und Spaniens als ausverkauft markiert; die US-Seite nennt 1.499 US-Dollar und kein Nachlieferdatum.
+- Dieser Vergleich behandelt drei Marken, weil sie zusammen gesucht werden; er ist keine vollständige Marktübersicht.
+- Vergleichstabelle der Ökosysteme
+- 1.499 US-Dollar; ausverkauft (Vorbestellung)
+- Nur in einer lokalen Sitzung der 5000er-Serie
+- Anker (Solarbank 4 E5000 Pro)
+- Keine Solarbank im US-Shop
+- UVP 1.999 € (Notebookcheck)
+- Modbus TCP; offizielle Home-Assistant-Integration
+- Zendure (SolarFlow 2400 Pro)
+- Ab 799 €, Basisgerät (Shop DE)
+- zenSDK: lokales HTTP, MQTT
+- Gelesen am 23. Dezember 2026 auf den Herstellerseiten und in den unten genannten Quellen. Shop-Preise ändern sich mit Aktionen. Preise in US-Dollar; die Preise in Deutschland können abweichen.
+- Lokale Steuerung je Modell
+- **Lokale Steuerung ist je Modell dokumentiert, nicht je Marke: Die Tabelle zeigt, was jeder Hersteller für jede Familie angibt, gelesen am 23. Dezember 2026.**
+- Anker Solarbank 4 E5000 Pro / Max AC / Max
+- Modbus TCP; offizielle Home-Assistant-Integration
+- Modbus TCP zuerst in der Anker-App aktivieren
+- Anker Solarbank 2 / 3 Pro
+- Nicht in der Geräteliste der offiziellen Integration
+- Anker-Support zum eigenen Modell fragen
+- EcoFlow STREAM 5000 / AC 5000
+- Lokaler Modus eingebaut; offizielle HA-Integration
+- Standardmäßig aus; Smart Meter nötig
+- EcoFlow STREAM Ultra / Ultra X / Max / AC / AC Pro
+- Nur in einer lokalen Sitzung der 5000er-Serie
+- Aktivieren den lokalen Modus nicht allein
+- Zendure SolarFlow, Familien 800 / 1600 / 2400
+- zenSDK: lokale HTTP-REST-API, mDNS, MQTT
+- HTTP standardmäßig aus; über HEMS-Schritt aktivieren
+- Zendure-HA (HACS-Integration)
+- Einrichtung braucht Token aus der Zendure-App
+- **Alle drei Marken dokumentieren inzwischen einen lokalen Weg für einzelne Modelle, aber nicht für dieselben: Ankers offizielle Home-Assistant-Integration nutzt Modbus TCP, EcoFlows lokaler Modus steckt nur in den STREAM-5000-Modellen, und Zendures zenSDK bietet eine lokale HTTP- und MQTT-Schnittste
+- Anker: Die [offizielle Home-Assistant-Integration](https://github.com/anker-charging/ha-anker-solix-official) (MIT-Lizenz, Version 1.6.0 vom 21. Dezember 2026, gelesen am 23. Dezember 2026) beschreibt sich als Anbindung über lokales Modbus TCP, ohne Cloud. Sie listet Solarbank 4 E5000 Pro, Max AC un
+- EcoFlow: Der [Beitrag zum lokalen Modus](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode) (datiert 26. November 2026, gelesen am 23. Dezember 2026) nennt für STREAM 5000 und STREAM AC 5000 einen eingebauten lokalen Modus; STREAM Ultra, Ultra X, Max, AC und AC Pro können innerhalb einer Sitzun
+- Zendure: Das [zenSDK-Repository](https://github.com/Zendure/zenSDK) in Zendures GitHub-Organisation (gelesen am 23. Dezember 2026) dokumentiert eine lokale HTTP-REST-API, mDNS-Erkennung und MQTT für Drittclients wie Home Assistant, und zwar für SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 24
+- Wird Anker SOLIX Solarbank in den USA verkauft?
+- **Die Startseite des US-Shops [ankersolix.com](https://ankersolix.com) listete am 23. Dezember 2026 keine Solarbank, und PromptQuorum fand keine Aussage von Anker zum Grund.** Sie zeigte Heimspeichersysteme, tragbare Powerstations und Solargeneratoren, mit Produkten wie der E10 und der S5000. [BGR](
+- In Europa nennt [Notebookcheck](https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html) (veröffentlicht am 15. Mai 2026, aktualisiert am 5. Oktober 2026) für die Solarbank 4 E5000 Pro eine UVP von 1.999 € und 5 kWh Speicher, mit BP5000-Mod
+- **Auf ihrer [US-Seite](https://us.ecoflow.com/products/stream-ultra), gelesen am 23. Dezember 2026, führt EcoFlow die STREAM Ultra mit 1.499 US-Dollar (angegebener regulärer Preis 1.599 US-Dollar), als ausverkauft mit Vorbestellhinweis und mit 10 Jahren Garantie.** Eine frühere Lesung von PromptQuor
+- Deutschland, gelesen am 23. Dezember 2026: Der [deutsche EcoFlow-Shop](https://de.ecoflow.com/products/stream-ultra-pro) führt die Option STREAM Ultra mit 519 € (regulär 1.099 €) in einer Weihnachtsaktion, mit 0 % MwSt. nur für Deutschland, als ausverkauft markiert. Der [Zendure-Shop Deutschland](ht
+- Zendure in den USA, gelesen am 23. Dezember 2026: Die [SolarFlow-Kit-Seite](https://us.zendure.com) lieferte 404, und der Shop zeigte ein Banner, das den Start des SolarFlow Kit ankündigt. Die 3.932 US-Dollar aus [Zendures Pressemitteilung vom 18. November 2024](https://www.prnewswire.com/news-relea
+- **Welches Modell passt, hängt vom Wohnort und von der benötigten lokalen Schnittstelle ab: Für lokale Steuerung dokumentieren die Hersteller Solarbank 4 E5000 Pro und Max AC (Anker), STREAM 5000 und AC 5000 (EcoFlow) sowie die SolarFlow-Familien 800 bis 2400 (Zendure).**
+- In den USA, gelesen am 23. Dezember 2026: Die EcoFlow STREAM Ultra war ausverkauft, der Anker-Shop listete keine Solarbank, und die Seite des Zendure SolarFlow Kit lieferte 404. In Deutschland führen EcoFlow und Zendure Produkte mit Preis, und Anker führt die Solarbank 4 E5000 Pro auf seiner deutsch
+- Dieser Leitfaden ist eine allgemeine Information, keine Rechts-, Steuer- oder Elektroberatung. Regeln für Steckersolar und Produktsicherheit unterscheiden sich je nach Land, Netzbetreiber und Vermieter oder Eigentümergemeinschaft; klären Sie sie vor dem Kauf oder Anschluss mit Ihrem Netzbetreiber un
+- Preis, Lagerstatus, Fragen und Antworten sowie Bundesstaaten für Plug-in-Installation, gelesen am 23. Dezember 2026
+- https://de.ecoflow.com/products/stream-ultra-pro
+- EcoFlow STREAM Ultra, offizieller deutscher Shop
+- Preise und Lagerstatus, gelesen am 23. Dezember 2026
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- EcoFlow-Beitrag zum lokalen Modus
+- Modelle, Bedingungen und Grenzen des lokalen Modus, gelesen am 23. Dezember 2026
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- Offizielle Home-Assistant-Integration von EcoFlow (GitHub)
+- Unterstützte Modelle und Modbus-TCP-Schalter, gelesen am 23. Dezember 2026
+- https://github.com/anker-charging/ha-anker-solix-official
+- Offizielle Home-Assistant-Integration von Anker (GitHub)
+- Unterstützte Modelle und Einrichtung, gelesen am 23. Dezember 2026
+- Produktkategorien der Startseite, gelesen am 23. Dezember 2026
+- https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank4-ae103
+- Anker SOLIX Solarbank 4 E5000 Pro, deutsche Produktseite
+- Technische Daten und Garantie, gelesen am 23. Dezember 2026
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- UVP und Kapazität, gelesen am 23. Dezember 2026
+- https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/
+- BGR: Anker-Balkonkraftwerke, die Amerikaner nicht kaufen können
+- Sekundärquelle zur US-Zertifizierung, gelesen am 23. Dezember 2026
+- https://github.com/Zendure/zenSDK
+- Lokale HTTP-, mDNS- und MQTT-Schnittstelle, gelesen am 23. Dezember 2026
+- https://github.com/Zendure/Zendure-HA
+- HACS-Integration Zendure-HA (GitHub)
+- Einrichtung und unterstützte Modelle, gelesen am 23. Dezember 2026
+- https://www.zendure.de/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro, Shop Deutschland
+- Preise und Produktbeschreibung, gelesen am 23. Dezember 2026
+- https://zendure.com/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro, EU-Shop
+- Preis, Garantie und Produktbeschreibung, gelesen am 23. Dezember 2026
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Test der Zendure SolarFlow 2400 Pro
+- Aussage zur Verfügbarkeit in den USA, gelesen am 23. Dezember 2026
+- https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h
+- heise: Speicher für Balkonkraftwerk, ohne Cloud lokal steuerbar
+- Aussage zu MQTT und App-Steuerung, veröffentlicht am 9. November 2026, gelesen am 23. Dezember 2026
+- https://pluginwatt.de/blogs/ratgeber/balkonkraftwerk-speicher-ohne-cloud
+- Plugin Watt: Balkonkraftwerk-Speicher ohne Cloud
+- Händlertabelle vom 22. Dezember 2026, gelesen am 23. Dezember 2026
+- Kann ich Anker SOLIX für das Balkonkraftwerk in den USA kaufen?
+- Die Startseite von Ankers US-Shop ([ankersolix.com](https://ankersolix.com)) listete am 23. Dezember 2026 keine Solarbank, nur Heimspeicher, tragbare Powerstations und Solargeneratoren wie die E10. BGR berichtete am 11. Dezember 2026, das Balcony Kit sei offenbar noch nicht für den US-Weg für Plug-i
+- Funktioniert Anker Solarbank ohne Cloud?
+- Ankers offizielle Home-Assistant-Integration gibt an, über lokales Modbus TCP zu arbeiten, ohne Cloud. Sie listet Solarbank 4 E5000 Pro, Max AC und Max, und Modbus TCP muss zuerst in der Anker-App aktiviert werden. Solarbank 2 und 3 Pro stehen nicht in der Geräteliste (gelesen am 23. Dezember 2026).
+- Ja für STREAM 5000 und STREAM AC 5000: EcoFlows offizielle Integration nutzt Modbus TCP, der Schalter ist standardmäßig aus. Laut EcoFlows Beitrag zum lokalen Modus können STREAM Ultra, Ultra X, Max, AC und AC Pro den lokalen Modus nicht allein aktivieren und nur einer Sitzung eines Systems der 5000
+- Gibt es eine Alternative zu Anker SOLIX mit lokaler Steuerung?
+- Die Hersteller dokumentieren unterschiedliche Modelle, eine einheitliche Antwort gibt es nicht: Anker listet Solarbank 4 E5000 Pro, Max AC und Max über Modbus TCP, EcoFlow die STREAM 5000 und AC 5000 über lokalen Modus und Modbus TCP, Zendure die SolarFlow-Familien 800 bis 2400 über eine lokale HTTP
+- Ist die EcoFlow STREAM Ultra auch außerhalb von Utah erhältlich?
+- EcoFlows US-Seite (gelesen am 23. Dezember 2026) nennt Plug-in-Installation derzeit für Utah, Maryland, Connecticut und Colorado, während die Fußnoten Verkauf und Plug-and-Play-Installation nur in Utah angeben (H.B. 340). Beide Angaben weichen voneinander ab, und das Produkt war ausverkauft. Dies is
+- Was kosten diese Speicher?
+- Gelesen am 23. Dezember 2026: EcoFlow STREAM Ultra 1.499 US-Dollar in den USA (ausverkauft) und 519 € in Deutschland in einer Aktion (ausverkauft); Zendure SolarFlow 2400 Pro, Basisgerät, 799 € im deutschen Shop und 959 € im EU-Shop; Anker Solarbank 4 E5000 Pro, UVP 1.999 € in Europa. Aktionen und B
+- Welche Marke ist am wenigsten von ihrer Cloud abhängig?
+- Keine der drei verzichtet ganz auf die App: Anker braucht sie, um Modbus TCP zu aktivieren, EcoFlow nennt Smart Meter und Eigenverbrauchsmodus als Bedingungen für den lokalen Modus, und Zendures README verlangt App-Schritte, um die lokale API zu aktivieren. heise berichtet, dass Zendures MQTT-Modus 
+- Wie schneiden EcoFlow, Zendure und Anker im Vergleich zu anderen Balkonkraftwerk-Anbietern ab?
+- Dieser Vergleich behandelt nur diese drei Anbieter, weil sie zusammen gesucht werden; er bewertet keine anderen Marken und ist keine vollständige Marktübersicht. Breitere Übersichten finden Sie in den Ratgebern von PromptQuorum zu Kits, Speichern und Mikrowechselrichtern.
+- EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Speicher im Vergleich
+- EcoFlow, Anker oder Zendure: Welche Balkonspeicher dokumentieren lokale Steuerung ohne Cloud? Modelle, Shop-Status in den USA und Deutschland, Preise.
+- Käufer von Balkonkraftwerk-Speichern, die die Ökosysteme von EcoFlow, Anker und Zendure vergleichen
+- Balkonkraftwerk-Speicher im Vergleich
+- Lokaler Modus nur in den STREAM-5000-Modellen; die Ultra kann einer Sitzung der 5000er-Serie beitreten. Auf der US-Seite am 23. Dezember 2026 ausverkauft.
+- Lokale HTTP-, mDNS- und MQTT-Schnittstelle (zenSDK) für die SolarFlow-Familien 800 bis 2400; HTTP standardmäßig aus.
+- Offizielle Home-Assistant-Integration über lokales Modbus TCP für die Solarbank 4 E5000 Pro; keine Solarbank im US-Shop am 23. Dezember 2026.
+- EcoFlow·Anker·Zendure 발코니 태양광 배터리 비교
+- 이 세 브랜드는 저장 장치를 갖춘 발코니 태양광 논의의 중심이지만 서로 대체할 수 있는 제품은 아닙니다. 판매 지역, 로컬 제어가 가능한 모델, 로컬 환경에 필요한 조건이 각각 다릅니다. PromptQuorum은 각 제조사가 자사 페이지에 밝힌 내용을 비교합니다(2026년 12월 23일에 읽은 페이지 기준).
+- EcoFlow, Anker, Zendure 발코니 태양광 배터리 비교: 로컬 제어를 공개한 모델, 미국과 유럽의 판매 상태, 게재된 가격을 정리했습니다.
+- **제조사 공식 페이지(2026년 12월 23일에 읽은)에서 로컬 제어를 공개한 것은 일부 모델뿐입니다. Anker는 Solarbank 4 E5000 Pro, EcoFlow는 STREAM 5000 시리즈, Zendure는 SolarFlow 시리즈입니다.** STREAM Ultra는 미국과 독일에서 품절이며, Anker 미국 스토어에는 Solarbank가 없습니다.
+- 거주 지역과 정확한 모델에 따라 다릅니다. 제조사 공식 페이지(2026년 12월 23일에 읽은 내용)에 따르면 Anker는 Solarbank 4 E5000 Pro의 로컬 Modbus TCP 제어를 공개했고, EcoFlow의 로컬 모드는 STREAM 5000 모델에만 내장되어 있으며, Zendure는 SolarFlow 시리즈용 로컬 zenSDK를 공개했습니다. 미국에서는 EcoFlow STREAM Ultra가 품절이고 Anker 스토어에는 Solarbank가 없습니다.
+- Anker SOLIX: 미국 스토어에 Solarbank 없음. 유럽에서 Solarbank 4 E5000 Pro의 권장 소비자 가격은 1,999유로(Notebookcheck)
+- Anker는 Solarbank 4 E5000 Pro, Max AC, Max를 로컬 Modbus TCP로 연결하는 공식 Home Assistant 연동을 공개
+- EcoFlow STREAM Ultra: 미국 페이지 게재 가격 1,499달러, 품절. 확인한 독일, 프랑스, 스페인 스토어에서도 품절
+- EcoFlow 로컬 모드는 STREAM 5000과 AC 5000에 내장. STREAM Ultra는 5000 시리즈 시스템의 세션에만 참여 가능
+- Zendure SolarFlow: zenSDK는 로컬 HTTP와 MQTT 인터페이스를 제공하지만 HTTP는 기본적으로 꺼져 있고, 미국 키트 페이지는 404였음
+- Anker SOLIX: 미국 스토어([ankersolix.com](https://ankersolix.com))에는 2026년 12월 23일에 Solarbank가 없었습니다.
+- 유럽에서 Solarbank 4 E5000 Pro의 권장 소비자 가격은 Notebookcheck 기준 1,999유로입니다.
+- Anker는 Solarbank 4 E5000 Pro, Max AC, Max를 클라우드 없이 로컬 Modbus TCP로 다루는 공식 Home Assistant 연동(MIT 라이선스)을 공개했습니다.
+- EcoFlow의 로컬 모드는 STREAM 5000과 STREAM AC 5000에만 내장되어 있습니다. STREAM Ultra, Ultra X, Max, AC, AC Pro는 5000 시리즈 시스템의 로컬 모드 세션 안에서만 동작합니다.
+- Zendure는 자사 GitHub에 zenSDK를 공개했습니다. SolarFlow 800~2400 계열용 로컬 HTTP REST API, mDNS, MQTT이며 HTTP는 기본적으로 꺼져 있습니다.
+- 2026년 12월 23일 기준 STREAM Ultra는 EcoFlow의 미국, 독일, 프랑스, 스페인 스토어에서 품절로 표시되었고, 미국 페이지에는 1,499달러와 재입고 날짜 표기가 없습니다.
+- 이 비교는 함께 검색되는 세 브랜드만 다루며, 시장 전체를 망라한 조사가 아닙니다.
+- Anker(Solarbank 4 E5000 Pro)
+- 권장가 1,999유로(Notebookcheck)
+- Modbus TCP, 공식 Home Assistant 연동
+- Zendure(SolarFlow 2400 Pro)
+- 제조사 공식 페이지와 아래 출처를 2026년 12월 23일에 읽은 내용입니다. 스토어 가격은 프로모션에 따라 바뀝니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.
+- **로컬 제어는 브랜드가 아니라 모델별로 공개되어 있습니다. 표는 각 제조사가 계열별로 밝힌 내용입니다(2026년 12월 23일에 읽은 내용).**
+- Anker Solarbank 4 E5000 Pro / Max AC / Max
+- Modbus TCP, 공식 Home Assistant 연동
+- 먼저 Anker 앱에서 Modbus TCP를 켬
+- Anker Solarbank 2 / 3 Pro
+- EcoFlow STREAM 5000 / AC 5000
+- EcoFlow STREAM Ultra / Ultra X / Max / AC / AC Pro
+- Zendure SolarFlow 800 / 1600 / 2400 계열
+- zenSDK: 로컬 HTTP REST API, mDNS, MQTT
+- HTTP는 기본 꺼짐, HEMS 단계로 활성화
+- **세 브랜드 모두 일부 모델에 대해 로컬 경로를 공개했지만 대상 모델은 서로 다릅니다. Anker의 공식 Home Assistant 연동은 Modbus TCP를 사용하고, EcoFlow의 로컬 모드는 STREAM 5000 모델에만 내장되어 있으며, Zendure의 zenSDK는 로컬 HTTP와 MQTT 인터페이스를 제공합니다.**
+- Anker: [공식 Home Assistant 연동](https://github.com/anker-charging/ha-anker-solix-official)(MIT 라이선스, 2026년 12월 21일 버전 1.6.0, 2026년 12월 23일에 읽은 내용)은 로컬 Modbus TCP로 동작하며 클라우드가 필요 없다고 설명합니다. 대상은 Solarbank 4 E5000 Pro, Max AC, Max이며, 먼저 Anker 앱의 서드파티 제어 설정(Three-Party Control Settings)에서 Modbus TCP를 켜야 합니
+- EcoFlow: [로컬 모드 안내 글](https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode)(2026년 11월 26일자, 2026년 12월 23일에 읽은 내용)에 따르면 STREAM 5000과 STREAM AC 5000에는 로컬 모드가 내장되어 있고, STREAM Ultra, Ultra X, Max, AC, AC Pro는 5000 시리즈 시스템의 로컬 모드 세션 안에서는 동작하지만 단독으로 켤 수는 없습니다. EcoFlow가 밝힌 조건은 기본값 꺼짐, 호환 스마트 미터, Self-pow
+- Zendure: Zendure 공식 GitHub 조직의 [zenSDK 저장소](https://github.com/Zendure/zenSDK)(2026년 12월 23일에 읽은 내용)는 Home Assistant 같은 서드파티 클라이언트를 위한 로컬 HTTP REST API, mDNS 검색, MQTT를 공개하며 대상은 SolarFlow 800, 800 Plus, 800 Pro, 1600 AC+, 2400 AC, 2400 AC+, 2400 Pro입니다. README에는 EN 18031에 따라 HTTP 요청이 기본적으로 지원되지 않는다고 
+- **미국 스토어 [ankersolix.com](https://ankersolix.com)의 첫 화면에는 2026년 12월 23일에 Solarbank가 없었고, 이유에 대한 Anker의 설명도 PromptQuorum은 찾지 못했습니다.** 가정용 배터리 시스템, 휴대용 전원, 솔라 제너레이터가 보였고 제품은 E10, S5000 등이었습니다. [BGR](https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/)은 2026년 12월 11일에 Anker의 Balcon
+- 유럽에서는 [Notebookcheck](https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html)(2026년 5월 15일 게재, 2026년 10월 5일 갱신)가 Solarbank 4 E5000 Pro의 권장 소비자 가격(MSRP)을 1,999유로, 용량을 5 kWh(BP5000으로 최대 30 kWh까지 확장)로 제시합니다. 2026년 5월 12일부터 6월 11일 사이에 등록한 사람에게
+- 한국에서는 [EcoFlow 한국 스토어](https://kr.ecoflow.com/)(2026년 12월 23일에 읽은 내용)에 제품 구매와 고객 서비스가 앞으로 네이버 스토어를 통해 제공된다는 안내가 있고, 첫 화면에서 STREAM 시리즈는 보이지 않았습니다. [한국일보](https://v.daum.net/v/20250626070123012)(2025년 6월 26일자, 2026년 12월 23일에 읽은 내용)는 아파트 베란다 미니 태양광이 전기를 따로 저장하지 않고 바로 가정에 공급하도록 설계되어 있다고 설명합니다.
+- **EcoFlow [미국 페이지](https://us.ecoflow.com/products/stream-ultra)(2026년 12월 23일에 읽은 내용)에서 STREAM Ultra의 게재 가격은 1,499달러(정상가로 표시된 금액은 1,599달러)이고, 품절에 예약 주문 안내가 붙어 있으며 보증은 10년입니다.** PromptQuorum이 2026년 11월 20일에 읽었을 때는 1,399달러에 2027년 3월 재입고로 표시되었으나, 지금 페이지에는 재입고 날짜가 없습니다.
+- 유럽(2026년 12월 23일에 읽은 내용): EcoFlow [독일 스토어](https://de.ecoflow.com/products/stream-ultra-pro)는 STREAM Ultra 옵션을 크리스마스 프로모션으로 519유로(정상가 1,099유로)에 게재하고 독일에 한해 부가가치세 0%로 표기하며 품절로 표시합니다. [프랑스](https://fr.ecoflow.com/products/stream-ultra-pro)와 [스페인](https://es.ecoflow.com/products/stream-ultra-pro) 스토어는 
+- 미국의 Zendure(2026년 12월 23일에 읽은 내용): [SolarFlow Kit 페이지](https://us.zendure.com)는 404였고, 스토어에는 SolarFlow Kit 출시를 알리는 배너가 표시되어 있었습니다. Zendure의 [2024년 11월 18일 보도자료](https://www.prnewswire.com/news-releases/zendure-expands-solarflow-to-north-america-to-deliver-a-new-solution-for-home-energy-independence-
+- **어떤 모델이 맞는지는 거주 지역과 필요한 로컬 인터페이스에 달려 있습니다. 로컬 제어에 대해 제조사가 공개한 모델은 Anker의 Solarbank 4 E5000 Pro와 Max AC, EcoFlow의 STREAM 5000과 AC 5000, Zendure의 SolarFlow 800~2400 계열입니다.**
+- 미국(2026년 12월 23일에 읽은 내용)에서는 EcoFlow STREAM Ultra가 품절이었고, Anker 스토어에는 Solarbank가 없었으며, Zendure SolarFlow Kit 페이지는 404였습니다. 독일에서는 EcoFlow와 Zendure가 가격을 붙여 제품을 게재하고 Anker도 독일어 페이지에 Solarbank 4 E5000 Pro를 올려 두었으므로, 판단은 주로 해당 모델의 로컬 인터페이스와 재고에 달려 있습니다.
+- 이 가이드는 일반 정보이며 법률, 세무, 전기 공사에 관한 조언이 아닙니다. 플러그인 태양광 규정과 제품 안전 요건은 국가, 주, 전력 회사, 임대인이나 관리 단체에 따라 다릅니다. 구매하거나 연결하기 전에 규제 기관, 전력 회사, 필요하면 자격을 갖춘 전기 기술자에게 확인하십시오.
+- 가격, 재고 상태, Q&A, 플러그인 설치 가능 주(2026년 12월 23일에 읽은 내용)
+- https://de.ecoflow.com/products/stream-ultra-pro
+- EcoFlow STREAM Ultra, 독일 공식 스토어
+- 가격과 재고 상태(2026년 12월 23일에 읽은 내용)
+- https://www.ecoflow.com/nl/blog/ecoflow-app-local-mode
+- 로컬 모드의 대상 모델, 조건, 제한(2026년 12월 23일에 읽은 내용)
+- https://github.com/ecoflow-oasis-official/ha-ecoflow-official
+- EcoFlow 공식 Home Assistant 연동(GitHub)
+- 지원 모델과 Modbus TCP 스위치(2026년 12월 23일에 읽은 내용)
+- https://github.com/anker-charging/ha-anker-solix-official
+- Anker 공식 Home Assistant 연동(GitHub)
+- 지원 모델과 설정(2026년 12월 23일에 읽은 내용)
+- 첫 화면의 제품 카테고리(2026년 12월 23일에 읽은 내용)
+- https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank4-ae103
+- Anker SOLIX Solarbank 4 E5000 Pro, 독일어 제품 페이지
+- 사양과 보증(2026년 12월 23일에 읽은 내용)
+- https://www.notebookcheck.net/Anker-Solix-unveils-Solarbank-4-Pro-with-double-the-power-and-capacity.1297713.0.html
+- Notebookcheck: Anker SOLIX Solarbank 4 Pro
+- 권장 소비자 가격과 용량(2026년 12월 23일에 읽은 내용)
+- https://www.bgr.com/2339196/anker-balcony-solar-kits-americans-cant-buy/
+- BGR: 미국인이 살 수 없는 Anker 발코니 태양광 키트
+- 미국 인증에 관한 2차 출처(2026년 12월 23일에 읽은 내용)
+- https://github.com/Zendure/zenSDK
+- 로컬 HTTP, mDNS, MQTT 인터페이스(2026년 12월 23일에 읽은 내용)
+- https://github.com/Zendure/Zendure-HA
+- Zendure-HA HACS 연동(GitHub)
+- 설정과 지원 모델(2026년 12월 23일에 읽은 내용)
+- https://zendure.com/products/zendure-solarflow-2400-pro
+- Zendure SolarFlow 2400 Pro, EU 스토어
+- 가격, 보증, 제품 설명(2026년 12월 23일에 읽은 내용)
+- https://www.notebookcheck.net/Zendure-SolarFlow-2400-Pro-review-Is-the-XXL-balcony-solar-system-with-2-400-W-AI-worth-it.1261424.0.html
+- Notebookcheck: Zendure SolarFlow 2400 Pro 리뷰
+- 미국 판매 여부에 관한 서술(2026년 12월 23일에 읽은 내용)
+- https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h
+- heise: Speicher für Balkonkraftwerk, ohne Cloud lokal steuerbar
+- MQTT와 앱 제어에 관한 서술(2026년 11월 9일 게재, 2026년 12월 23일에 읽은 내용)
+- https://pluginwatt.de/blogs/ratgeber/balkonkraftwerk-speicher-ohne-cloud
+- Plugin Watt: Balkonkraftwerk-Speicher ohne Cloud
+- 판매점 표(2026년 12월 22일자, 2026년 12월 23일에 읽은 내용)
+- 구매 안내와 제품 구성(2026년 12월 23일에 읽은 내용)
+- https://v.daum.net/v/20250626070123012
+- 한국일보: 베란다 미니 태양광 기사(다음 뉴스)
+- 미니 태양광이 전기를 저장하지 않는다는 설명(2025년 6월 26일자, 2026년 12월 23일에 읽은 내용)
+- 미국에서 발코니 태양광용 Anker SOLIX를 살 수 있습니까?
+- Anker 미국 스토어([ankersolix.com](https://ankersolix.com))의 첫 화면에는 2026년 12월 23일에 Solarbank가 없었고, E10 같은 가정용 배터리, 휴대용 전원, 솔라 제너레이터 제품만 있었습니다. BGR은 2026년 12월 11일에 Balcony Kit가 미국 플러그인 태양광 인증 경로에서 아직 인증되지 않은 것으로 보인다고 보도했으나 Anker의 발언은 인용하지 않았습니다. Solarbank 4 E5000 Pro는 유럽에서 판매됩니다.
+- Anker Solarbank는 클라우드 없이 쓸 수 있습니까?
+- Anker의 공식 Home Assistant 연동은 로컬 Modbus TCP로 동작하며 클라우드가 필요 없다고 밝힙니다. 대상은 Solarbank 4 E5000 Pro, Max AC, Max이며, 먼저 Anker 앱에서 Modbus TCP를 켜야 합니다. Solarbank 2와 3 Pro는 지원 기기 목록에 없습니다(2026년 12월 23일에 읽은 내용).
+- EcoFlow에 Home Assistant용 로컬 API가 있습니까?
+- STREAM 5000과 STREAM AC 5000에는 있습니다. EcoFlow의 공식 연동은 Modbus TCP를 사용하며 스위치는 기본적으로 꺼져 있습니다. EcoFlow의 로컬 모드 안내 글에 따르면 STREAM Ultra, Ultra X, Max, AC, AC Pro는 단독으로 로컬 모드를 켤 수 없고 5000 시리즈 시스템의 세션에만 참여할 수 있습니다(2026년 12월 23일에 읽은 내용).
+- 로컬 제어가 가장 잘 갖춰진 브랜드는 어디입니까?
+- 제조사가 공개한 모델이 서로 달라 하나의 답은 없습니다. Anker는 Solarbank 4 E5000 Pro, Max AC, Max를 Modbus TCP로, EcoFlow는 STREAM 5000과 AC 5000을 로컬 모드와 Modbus TCP로, Zendure는 SolarFlow 800~2400 계열을 로컬 HTTP와 MQTT 인터페이스로 공개했습니다. 각각 조건이 있으며 위 표에 정리했습니다.
+- EcoFlow STREAM Ultra는 유타주 밖에서도 살 수 있습니까?
+- EcoFlow 미국 페이지(2026년 12월 23일에 읽은 내용)에는 플러그인 설치가 현재 유타, 메릴랜드, 코네티컷, 콜로라도에서 허용된다고 적혀 있는 한편, 각주에는 판매와 플러그 앤 플레이 설치가 유타주에서만 가능하다고 되어 있습니다(H.B. 340). 두 서술이 서로 다르며 제품은 품절로 표시되었습니다. 이는 법률 자문이 아닙니다.
+- 2026년 12월 23일에 읽은 내용입니다. EcoFlow STREAM Ultra는 미국에서 1,499달러(품절), 독일에서 프로모션가 519유로(품절)입니다. Zendure SolarFlow 2400 Pro 본체는 EU 스토어에서 959유로, 독일에서 799유로입니다. Anker Solarbank 4 E5000 Pro의 권장 소비자 가격은 유럽에서 1,999유로입니다. 프로모션과 번들은 빠르게 바뀌므로 최신 가격은 제조사 페이지에서 확인하십시오. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다
+- 클라우드 의존도가 가장 낮은 브랜드는 어디입니까?
+- 세 브랜드 모두 앱 없이 완결되지는 않습니다. Anker는 Modbus TCP를 켜기 위해 앱이 필요하고, EcoFlow는 로컬 모드의 조건으로 스마트 미터와 Self-powered 모드를 들며, Zendure의 README는 로컬 API를 켜려면 앱에서의 단계를 요구합니다. heise는 Zendure의 MQTT 모드에서는 앱으로 제어할 수 없게 된다고 보도했습니다(2026년 12월 23일에 읽은 내용).
+- 발코니 태양광에서 고려할 만한 브랜드는 이 세 곳뿐입니까?
+- 아닙니다. 이 비교는 함께 검색되는 세 브랜드를 다룬 것이며 시장 전체를 망라한 조사가 아닙니다. 더 넓은 범위는 PromptQuorum의 키트, 배터리, 마이크로인버터 가이드를 참고하십시오.
+- EcoFlow, Anker, Zendure 발코니 태양광 배터리 비교: 로컬 제어를 공개한 모델, 미국과 유럽의 판매 상태, 게재된 가격을 정리했습니다.
+- 로컬 모드는 STREAM 5000 모델에만 내장. Ultra는 5000 시리즈 세션에 참여 가능. 2026년 12월 23일에 읽은 미국 페이지에서 품절.
+- SolarFlow 800~2400 계열용 로컬 HTTP, mDNS, MQTT(zenSDK). HTTP는 기본적으로 꺼져 있음.
+- Solarbank 4 E5000 Pro용 로컬 Modbus TCP 기반 공식 Home Assistant 연동. 2026년 12월 23일 미국 스토어에 Solarbank 없음.

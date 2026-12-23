@@ -1,6 +1,6 @@
 // Local AI App Directory — Askimo (layer: desktop chat client with built-in and external local/cloud AI
 // providers, RAG over indexed files, a coding-agent runner, and MCP tool integration)
-// Added 2026-11-18 at the owner's request. No maker outreach — independent PromptQuorum entry; no
+// Added 2026-11-18 at the owner's request. Re-read 2026-12-23 (batch-5 refresh) against askimo.chat (home, /pricing, /security, /terms, /about, /contact, /download, docs: agents, ollama, localllm, voice, installation guides), github.com/askimo-ai/askimo (README, LICENSE, releases, API) — v1.5.6 published 2026-12-05, repo pushed 2026-12-23, 667 stars. No company/HQ country stated on terms/about/contact/security (GitHub org profile lists 'United States of America' as location, a profile field not a legal statement), so hqCountry stays unset. No maker outreach — independent PromptQuorum entry; no
 // founder-review badge. NOT hands-on tested.
 // Sources read 2026-11-18:
 // - askimo.chat (homepage: desktop app for macOS, Windows, Linux; "no account required"; combines a chat
@@ -68,8 +68,8 @@
 // - hardware: variesByModel — Askimo's own install footprint is small (200MB disk, per the installation
 //   guides), but the actual memory/GPU floor depends entirely on whichever local backend and model the
 //   user connects (built-in local model, Ollama, LM Studio, etc.), not a fixed requirement of Askimo itself.
-// Last upstream update: 2026-11-18 (GitHub API `pushed_at`, same day as this check and newer than the
-// v1.5.5 release tagged 2026-11-10) → NOT stale (0 days before this 2026-11-18 check).
+// Last upstream update: 2026-12-23 (GitHub API `pushed_at` 2026-12-23T06:11:30Z, same day as this read and
+// newer than the v1.5.6 release published 2026-12-05) → NOT stale (0 days before the 2026-12-23 read).
 
 import type { ToolRecord } from './types'
 
@@ -82,10 +82,10 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'],
   worksWith: ['Ollama', 'LM Studio', 'LocalAI', 'Docker AI', 'Claude Code', 'Codex CLI', 'Antigravity CLI', 'LiteLLM'],
   engine: 'both',
-  license: 'AGPL-3.0', // github.com/askimo-ai/askimo license field, checked 2026-11-18
-  price: 'free', // askimo.chat/pricing, checked 2026-11-18: Individual edition free, no account, no usage cap; Team Edition announced but unpriced/unlaunched
+  license: 'AGPL-3.0', // github.com/askimo-ai/askimo license field (LICENSE file: GNU AGPL v3), read 2026-12-23
+  price: 'free', // askimo.chat/pricing, read 2026-12-23: Individual edition free, no account, no usage cap; Team Edition announced but unpriced/unlaunched
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // Askimo's own footprint is ~200MB disk; the real floor depends on whichever local backend/model the user connects, per askimo.chat/docs
-  stars: 551, // github.com/askimo-ai/askimo, checked 2026-11-18
+  stars: 667, // github.com/askimo-ai/askimo, GitHub API read 2026-12-23
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['chat', 'agent', 'docs', 'code'],
@@ -109,15 +109,15 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'askimo-review',
   // Comparison attributes: verified against askimo.chat, askimo.chat/docs, and github.com/askimo-ai/askimo
-  // on 2026-11-18; a missing key means not stated there, never false.
+  // on 2026-11-18 and re-read 2026-12-23; a missing key means not stated there, never false.
   compare: { ollama: true, customEndpoint: true, mcp: true, fileChat: true, builtInEngine: true },
   pqReview: {
-    date: '2026-11-18',
-    version: '1.5.5',
+    date: '2026-12-23',
+    version: '1.5.6',
     versionSourceUrl: 'https://github.com/askimo-ai/askimo/releases',
   },
-  verdict: 'Best for anyone who wants one free, open-source desktop chat app that can switch between a local model and several cloud providers, search their own indexed files, and hand a coding task to an external agent CLI — weaker fit for anyone who wants model inference built directly into the client with no setup of a separate local backend, or who needs a stated company/jurisdiction behind the product.',
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-18', // github.com/askimo-ai/askimo API: pushed_at 2026-11-18T07:52:02Z, newer than the v1.5.5 release tagged 2026-11-10; checked 2026-11-18
+  verdict: 'Best for anyone who wants one free, open-source desktop chat app that can switch between a built-in or self-hosted local model and several cloud providers, search their own indexed files, and hand a coding task to an external agent CLI — weaker fit for anyone who needs a stated company or jurisdiction behind the product, or who wants agents that ask before writing files or running commands (Askimo runs them with approvals bypassed, per its own docs).',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-23', // github.com/askimo-ai/askimo API: pushed_at 2026-12-23T06:11:30Z (latest commit 2026-12-23T01:35Z), newer than the v1.5.6 release published 2026-12-05; read 2026-12-23 -> not stale
   lastUpstreamUpdateSource: 'https://github.com/askimo-ai/askimo',
 }
