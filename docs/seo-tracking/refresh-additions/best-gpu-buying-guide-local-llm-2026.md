@@ -1,12 +1,14 @@
 
 ## 2026-12-23 (vs origin/main)
 - Most local-LLM GPU advice optimizes for the wrong number. Speed in tokens per second decides how fast a model answers, but VRAM decides whether the model runs at all — and a model that does not fit is infinitely slower than one that does. This guide compares ten consumer graphics cards across four p
+- **The best graphics card for local LLMs is the one whose VRAM fits your model, not the fastest: 12 GB runs 7B models, 16 GB handles 14B, 24 GB handles 33B, and only the 32 GB RTX 5090 nears 70B, using aggressive quantization or CPU offload.**
 - Buy for VRAM, then speed. According to BuySellRAM\'s lowest US asking prices (collected 10-11 December 2026), an RTX 3060 12 GB (~$375-430 new, ~$325-360 used) is the budget pick and runs any 7B model. A 16 GB card is the mid-tier pick for 14B models — an RTX 5060 Ti 16 GB (~$840 new, ~$725 used) or
 - Budget: RTX 3060 12 GB, ~$375-430 new or ~$325-360 used (asking prices), runs every 7B model at ~76 tok/s (Llama 2 7B Q4_0, developer-reported)
 - Mid: RTX 5060 Ti 16 GB, ~$840 new or ~$725 used ([MSRP $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), runs 14B models with headroom
 - Enthusiast: RTX 5090 32 GB, ~$7,100 new or ~$5,900 used, the only 32 GB card here; 70B (about 43 GB at Q4) needs aggressive quantization or offload
 - According to BuySellRAM, December 2026 US asking prices ran about 3.55x MSRP on the RTX 5090 and about 2x on the RTX 5060 Ti and RTX 5070 Ti — compare new and used before you buy
 - Enthusiast Tier ($2,800+)
+- **VRAM is the binding constraint.** A model that does not fit in VRAM fails to load or spills to system RAM and runs too slowly. Choose the tier whose VRAM fits your model, then optimize speed within it.
 - **Prices surged in 2026.** According to BuySellRAM\'s December 2026 update, lowest US retailer asking prices ran about 3.55x MSRP on the RTX 5090 and about 2x on the RTX 5060 Ti 16 GB and RTX 5070 Ti. Reported contributors include DRAM/GDDR7 supply, AI-datacenter demand and reported production chang
 - **Budget pick: NVIDIA RTX 3060 12 GB** (~$375-430 new, ~$325-360 used asking) — runs every 7B model (~76 tok/s on Llama 2 7B Q4_0, developer-reported) and most 13B models at Q4.
 - **Mid pick: NVIDIA RTX 5060 Ti 16 GB** (~$840 new, ~$725 used asking) — 16 GB of VRAM clears 14B models with context headroom, and its 448 GB/s memory bandwidth (~91 tok/s, developer-reported) is faster than the older RTX 4060 Ti 16 GB at 288 GB/s (~64 tok/s on the 8 GB card, developer-reported). A 
@@ -54,7 +56,7 @@
 - **Anchoring on MSRP instead of current price.** The 2026 surge means launch prices no longer reflect reality. Budget against the live retailer price, and compare new against used — in the December 2026 asking-price data, used asks were below new on most cards.
 - /images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-en.webp
 - [BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — lowest US new and used asking prices collected 10-11 December 2026 (December edition, read 23 December 2026), with August and October comparisons, used for the prices in this guide 
-- [InsiderLLM: GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — retail and sold-listing ranges for used RTX 3090, RTX 4090 and RTX 5090 cards (updated 2026-11-27, read 23 December 2026), used as a cross-check; the earlier [InsiderLLM price-rise article](https:
+- [InsiderLLM: GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — retail and sold-listing ranges for used RTX 3090, RTX 4090 and RTX 5090 cards (page dated 27 November 2026, read 23 December 2026), used as a cross-check; the earlier [InsiderLLM price-rise articl
 - [NVIDIA — GeForce RTX 3090 and 3090 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/) — 24 GB GDDR6X, 350 W graphics card power and 750 W required system power for the RTX 3090 (read 23 December 2026).
 - [Kakaku.com](https://kakaku.com/) — lowest listed Japanese yen prices for the graphics cards named in the Japan entry (read 23 December 2026; shop stock not checked).
 - [blog.kwt.co.kr — local-LLM GPU price report](https://blog.kwt.co.kr/?p=2956) — a Korean blog (last modified 30 November 2026) quoting Danawa lowest prices and Danggeun used prices; PromptQuorum did not read Danawa or Danggeun directly.
@@ -67,8 +69,10 @@
 - It can be, on the asking prices and developer-reported speed used in this guide: a used RTX 3090 asks about $1,600-1,700, offers 24 GB of VRAM (the same capacity as an RTX 4090, which asks about $2,790 used) and reaches about 158 tokens/s on Llama 2 7B Q4_0. It draws 350 W and NVIDIA lists 750 W req
 - How much electricity does a local-LLM GPU use per year?
 - At the rated graphics-card power and 4 hours of full load per day, an RTX 3060 (170 W) uses about 248 kWh per year, an RTX 5060 Ti (180 W) about 263 kWh, an RTX 4070 Ti Super (285 W) about 416 kWh, an RTX 4090 (450 W) about 657 kWh and an RTX 5090 (575 W) about 839 kWh. Multiply by your own electric
+- [Guia de Compra de GPU para LLM Local 2026 (Português)](/pt/power-local-llm/best-gpu-buying-guide-local-llm) — versão em português deste guia
 - Die meisten GPU-Ratschläge für lokale LLMs optimieren die falsche Zahl. Die Geschwindigkeit in Token pro Sekunde entscheidet, wie schnell ein Modell antwortet, aber der VRAM entscheidet, ob das Modell überhaupt läuft — und ein Modell, das nicht passt, ist unendlich langsamer als eines, das passt. Di
 - Welche Grafikkarte für lokale LLMs? Zehn GPUs im Vergleich: VRAM, Tempo, Leistung, US-Angebotspreise 2026 – günstig bis RTX 5090, GPU-Bedarf je Modell.
+- **Die beste Grafikkarte für lokale LLMs ist die, deren VRAM zu Ihrem Modell passt, nicht die schnellste: 12 GB für 7B, 16 GB für 14B, 24 GB für 33B; nur die RTX 5090 mit 32 GB kommt an 70B heran, mit aggressiver Quantisierung oder CPU-Offloading.**
 - Kaufen Sie nach VRAM, dann nach Tempo. Laut den niedrigsten US-Angebotspreisen von BuySellRAM (erhoben am 10.–11. Dezember 2026) ist eine RTX 3060 12 GB (~375–430 $ neu, ~325–360 $ gebraucht) die Budget-Wahl und führt jedes 7B-Modell aus. Eine 16-GB-Karte ist die Mittelklasse-Wahl für 14B-Modelle — 
 - Budget: RTX 3060 12 GB, ~375–430 $ neu oder ~325–360 $ gebraucht (Angebotspreise), führt jedes 7B-Modell mit ~76 Token/s aus (Llama 2 7B Q4_0, Entwicklerwert)
 - Mittelklasse: RTX 5060 Ti 16 GB, ~840 $ neu oder ~725 $ gebraucht ([UVP 429 $](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), führt 14B-Modelle mit Reserve aus
@@ -77,6 +81,7 @@
 - Budget-Klasse (325–430 $)
 - Oberklasse (1.100–2.000 $)
 - Enthusiast-Klasse (2.800 $+)
+- **VRAM ist die entscheidende Beschränkung.** Passt ein Modell nicht in den VRAM, lädt es nicht oder läuft zu langsam. Wählen Sie die Klasse nach dem Modell, dann optimieren Sie darin das Tempo.
 - **Die Preise sind 2026 stark gestiegen.** Laut dem Dezember-2026-Update von BuySellRAM lagen die niedrigsten US-Händler-Angebotspreise etwa beim 3,55-Fachen der UVP (RTX 5090) und beim etwa 2-Fachen (RTX 5060 Ti 16 GB und RTX 5070 Ti). Genannte Einflussfaktoren sind DRAM-/GDDR7-Angebot, Nachfrage du
 - **Budget-Wahl: NVIDIA RTX 3060 12 GB** (~375–430 $ neu, ~325–360 $ gebraucht angeboten) — führt jedes 7B-Modell aus (~76 Token/s bei Llama 2 7B Q4_0, Entwicklerwert) und die meisten 13B-Modelle bei Q4.
 - **Mittelklasse-Wahl: NVIDIA RTX 5060 Ti 16 GB** (~840 $ neu, ~725 $ gebraucht angeboten) — 16 GB VRAM bewältigen 14B-Modelle mit Kontextreserve, und ihre Speicherbandbreite von 448 GB/s (~91 Token/s, Entwicklerwert) ist höher als die 288 GB/s der älteren RTX 4060 Ti 16 GB (~64 Token/s bei der 8-GB-K
@@ -146,6 +151,7 @@
 - Wie viel Strom verbraucht eine GPU für lokale LLMs pro Jahr?
 - Bei der angegebenen Grafikkartenleistung und 4 Stunden Volllast pro Tag verbraucht eine RTX 3060 (170 W) etwa 248 kWh pro Jahr, eine RTX 5060 Ti (180 W) etwa 263 kWh, eine RTX 4070 Ti Super (285 W) etwa 416 kWh, eine RTX 4090 (450 W) etwa 657 kWh und eine RTX 5090 (575 W) etwa 839 kWh. Multipliziere
 - La plupart des conseils GPU pour les LLM locaux optimisent le mauvais chiffre. La vitesse en tokens par seconde décide de la rapidité de réponse d\'un modèle, mais la VRAM décide s\'il tourne ou non — et un modèle qui ne tient pas est infiniment plus lent qu\'un modèle qui tient. Ce guide compare di
+- **La meilleure carte graphique pour les LLM locaux est celle dont la VRAM convient au modèle, pas la plus rapide : 12 Go pour 7B, 16 Go pour 14B, 24 Go pour 33B ; seule la RTX 5090 de 32 Go approche le 70B, en quantification agressive.**
 - Achetez d\'abord pour la VRAM, puis pour la vitesse. Selon les prix demandés américains les plus bas de BuySellRAM (relevés les 10 et 11 décembre 2026), un RTX 3060 12 Go (env. 375-430 $ neuf, env. 325-360 $ d\'occasion) est le choix économique et exécute tout modèle 7B. Une carte 16 Go est le choix
 - Économique : RTX 3060 12 Go, env. 375-430 $ neuf ou env. 325-360 $ d\'occasion (prix demandés), exécute tout modèle 7B à ~76 tok/s (Llama 2 7B Q4_0, valeur rapportée par des développeurs)
 - Milieu de gamme : RTX 5060 Ti 16 Go, env. 840 $ neuf ou env. 725 $ d\'occasion ([tarif de lancement 429 $](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), exécute les modèles 14B avec de la marge
@@ -155,6 +161,7 @@
 - Milieu de gamme (650-840 $)
 - Haut de gamme (1 100-2 000 $)
 - Gamme enthousiaste (2 800 $+)
+- **La VRAM est la contrainte déterminante.** Un modèle qui ne tient pas en VRAM échoue ou devient trop lent. Choisissez la gamme selon votre modèle, puis optimisez la vitesse dans cette gamme.
 - **Les prix ont flambé en 2026.** Selon la mise à jour de décembre 2026 de BuySellRAM, les prix demandés américains les plus bas chez les revendeurs atteignaient environ 3,55 fois le tarif de lancement pour le RTX 5090 et environ 2 fois pour les RTX 5060 Ti 16 Go et RTX 5070 Ti. Les facteurs cités in
 - **Choix économique : NVIDIA RTX 3060 12 Go** (env. 375-430 $ neuf, env. 325-360 $ d\'occasion demandé) — exécute tout modèle 7B (~76 tok/s en Llama 2 7B Q4_0, valeur rapportée par des développeurs) et la plupart des modèles 13B en Q4.
 - **Choix milieu de gamme : NVIDIA RTX 5060 Ti 16 Go** (env. 840 $ neuf, env. 725 $ d\'occasion demandé) — 16 Go de VRAM dégagent les modèles 14B avec une marge de contexte, et sa bande passante mémoire de 448 Go/s (~91 tok/s, valeur rapportée par des développeurs) est supérieure aux 288 Go/s du RTX 4
@@ -226,6 +233,7 @@
 - ローカルLLM GPUおすすめ2026：低予算〜RTX 5090
 - ローカルLLM向けのGPU選びの助言は、たいてい間違った数字を最適化しています。1秒あたりのトークン数（速度）はモデルの応答の速さを左右しますが、モデルが動くかどうかを決めるのはVRAMです — 収まらないモデルは、収まるモデルより果てしなく遅くなります。このガイドは、購入を実際に左右する数値（VRAM容量、推論速度、消費電力、価格）で、4つの価格帯にわたる10種類の民生用グラフィックカードを比較します。価格に関する注意点：GPU価格は2026年に急騰しました（要因としてメモリ供給とAIデータセンター需要が挙げられていますが、その配分については情報源の見解が分かれます）。BuySellRAMの
 - ローカルLLM向けGPUのおすすめは？10枚をVRAM・速度・消費電力・2026年の米国掲示価格で比較。最安の1枚からRTX 5090まで、モデルサイズ別の要件も解説。
+- **ローカルLLMにとって最良のグラフィックカードは、最速のカードではなく、VRAMがモデルに合うカードです。12 GBは7B、16 GBは14B、24 GBは33Bを扱え、70Bに近づけるのは32 GBのRTX 5090だけで、それも積極的な量子化かCPUへの部分オフロードが前提です。**
 - まずVRAM、次に速度で選んでください。BuySellRAMの米国最低掲示価格（2026年12月10～11日に収集）によると、RTX 3060 12 GB（新品約$375-430、中古約$325-360）は低予算の選択で、あらゆる7Bモデルを動かします。14Bモデル向けの中位の選択は16 GBカードで、RTX 5060 Ti 16 GB（新品約$840、中古約$725）または中古のRTX 4060 Ti 16 GB（約$650）です。RTX 4090 24 GBは33Bモデルを動かし、このガイドのカードの中で70Bに近づけるのはRTX 5090 32 GB（新品約$7,100、中古約$5,90
 - 低予算：RTX 3060 12 GB、新品約$375-430または中古約$325-360（掲示価格）、あらゆる7Bモデルを約76 tok/sで動かします（Llama 2 7B Q4_0、開発者報告値）
 - 中位：RTX 5060 Ti 16 GB、新品約$840または中古約$725（[発売価格$429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)）、14Bモデルに余裕をもって対応
@@ -292,6 +300,7 @@
 - ローカルLLM用GPUの年間電気代はどれくらいですか？
 - 定格のグラフィックスカード電力で1日4時間フル負荷をかけた場合、RTX 3060（170 W）は年間約248 kWh、RTX 5060 Ti（180 W）は約263 kWh、RTX 4070 Ti Super（285 W）は約416 kWh、RTX 4090（450 W）は約657 kWh、RTX 5090（575 W）は約839 kWhです。ご自身の電力料金を掛ければ費用が分かります。これはメーカーの電力値に基づく上限の見積もりで、測定値ではありません。プロンプトの合間にカードがアイドルになる場合、実際の使用量はより少なくなることがあります。
 - 大多数本地大模型的显卡建议优化了错误的数字。每秒 token 数决定模型回答得多快，但决定模型能否运行的是显存——装不下的模型比装得下的模型慢得无穷多。本指南围绕真正决定购买的数据——显存容量、推理速度、功耗和价格——在四个价格档次中比较十款消费级显卡。关于价格有一点提醒：2026 年显卡价格大幅上涨（已报道的因素包括内存供应和 AI 数据中心需求，各来源对占比看法不一）——据 BuySellRAM 2026 年 12 月的更新，RTX 5090 在美国零售商处的最低挂牌价约为建议零售价的 3.55 倍——因此这里的大多数价格是“来源”中链接的 BuySellRAM 数据里的美国最低挂牌价（2
+- **本地大模型最佳显卡是显存与模型相匹配的那一款，而不是最快的那一款：12 GB 能运行 7B，16 GB 能处理 14B，24 GB 能处理 33B，只有 32 GB 的 RTX 5090 接近 70B，且需激进量化或部分 CPU 卸载。**
 - 先看显存，再看速度。据 BuySellRAM 的美国最低挂牌价（2026 年 12 月 10 至 11 日收集），RTX 3060 12 GB（全新约 $375-430，二手约 $325-360）是预算之选，可运行任何 7B 模型。14B 模型的中端之选是 16 GB 显卡——RTX 5060 Ti 16 GB（全新约 $840，二手约 $725）或二手 RTX 4060 Ti 16 GB（约 $650）。RTX 4090 24 GB 可运行 33B 模型，在本指南的显卡中，只有 RTX 5090 32 GB（全新约 $7,100，二手约 $5,900）接近能运行 70B，而且只能靠激进量化或
 - 预算：RTX 3060 12 GB，全新约 $375-430 或二手约 $325-360（挂牌价），可运行所有 7B 模型，约 76 tok/s（Llama 2 7B Q4_0，开发者报告）
 - 中端：RTX 5060 Ti 16 GB，全新约 $840 或二手约 $725（[建议零售价 $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)），可从容运行 14B 模型
@@ -356,6 +365,7 @@
 - 按本指南采用的挂牌价和开发者报告的速度，它可以是不错的选择：二手 RTX 3090 挂牌约 $1,600-1,700，拥有 24 GB 显存（与二手约 $2,790 的 RTX 4090 容量相同），在 Llama 2 7B Q4_0 下约 158 token 每秒。它的功耗为 350 W，NVIDIA 标注所需系统功率为 750 W。二手卡存在成色风险，请优先选择提供退货的卖家；PromptQuorum 未测试过二手卡。
 - 按额定显卡功耗、每天满载 4 小时计算，RTX 3060（170 W）每年约耗电 248 kWh，RTX 5060 Ti（180 W）约 263 kWh，RTX 4070 Ti Super（285 W）约 416 kWh，RTX 4090（450 W）约 657 kWh，RTX 5090（575 W）约 839 kWh。乘以你自己的电价即可得到电费。这是根据厂商功耗数据得出的上限估算，而非实测；显卡在两次提示之间空闲时，实际耗电可能更低。
 - La mayoría de los consejos sobre GPU para LLMs locales optimizan el número equivocado. La velocidad en tokens por segundo decide lo rápido que responde un modelo, pero la VRAM decide si el modelo funciona siquiera — y un modelo que no cabe es infinitamente más lento que uno que sí cabe. Esta guía co
+- **La mejor tarjeta gráfica para LLMs locales es la que tiene VRAM adecuada al modelo, no la más rápida: 12 GB para 7B, 16 GB para 14B, 24 GB para 33B; solo la RTX 5090 de 32 GB se acerca a 70B, con cuantización agresiva.**
 - Compra primero por VRAM y después por velocidad. Según los precios de venta mínimos en EE. UU. de BuySellRAM (recopilados el 10 y 11 de diciembre de 2026), una RTX 3060 12 GB (~$375-430 nueva, ~$325-360 de segunda mano) es la elección de presupuesto y ejecuta cualquier modelo de 7B. Una tarjeta de 1
 - Presupuesto: RTX 3060 12 GB, ~$375-430 nueva o ~$325-360 de segunda mano (precios de venta), ejecuta cualquier modelo de 7B a ~76 tok/s (Llama 2 7B Q4_0, dato reportado por desarrolladores)
 - Gama media: RTX 5060 Ti 16 GB, ~$840 nueva o ~$725 de segunda mano ([precio de lista $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), ejecuta modelos de 14B con margen
@@ -364,6 +374,7 @@
 - Rango de presupuesto ($325-430)
 - Rango alto ($1.100-2.000)
 - Rango entusiasta ($2.800+)
+- **La VRAM es la restricción determinante.** Un modelo que no cabe en VRAM falla o se vuelve demasiado lento. Elige el rango según tu modelo y luego optimiza la velocidad dentro de él.
 - **Los precios se dispararon en 2026.** Según la actualización de diciembre de 2026 de BuySellRAM, los precios de venta mínimos en minoristas de EE. UU. eran de unas 3,55 veces el precio de lista en la RTX 5090 y de unas 2 veces en la RTX 5060 Ti 16 GB y la RTX 5070 Ti. Entre los factores citados est
 - **Elección de presupuesto: NVIDIA RTX 3060 12 GB** (~$375-430 nueva, ~$325-360 de segunda mano en precio de venta) — ejecuta cualquier modelo de 7B (~76 tok/s en Llama 2 7B Q4_0, dato reportado por desarrolladores) y la mayoría de los modelos de 13B en Q4.
 - **Elección de gama media: NVIDIA RTX 5060 Ti 16 GB** (~$840 nueva, ~$725 de segunda mano en precio de venta) — 16 GB de VRAM resuelven los modelos de 14B con margen de contexto, y su ancho de banda de memoria de 448 GB/s (~91 tok/s, dato reportado por desarrolladores) es mayor que los 288 GB/s de la
@@ -433,7 +444,9 @@
 - Puede serlo, según los precios de venta y la velocidad reportada por desarrolladores usados en esta guía: una RTX 3090 de segunda mano se vende por unos $1.600-1.700, ofrece 24 GB de VRAM (la misma capacidad que una RTX 4090, que se vende por unos $2.790 de segunda mano) y alcanza unos 158 tokens po
 - ¿Cuánta electricidad consume al año una GPU para LLMs locales?
 - Con la potencia nominal de la tarjeta gráfica y 4 horas de plena carga al día, una RTX 3060 (170 W) consume unos 248 kWh al año, una RTX 5060 Ti (180 W) unos 263 kWh, una RTX 4070 Ti Super (285 W) unos 416 kWh, una RTX 4090 (450 W) unos 657 kWh y una RTX 5090 (575 W) unos 839 kWh. Multiplica por tu 
+- https://www.promptquorum.com/es/power-local-llm/best-gpu-buying-guide-local-llm
 - A maioria dos conselhos sobre GPU para LLMs locais otimiza o número errado. A velocidade em tokens por segundo decide o quão rápido um modelo responde, mas a VRAM decide se o modelo roda de fato — e um modelo que não cabe é infinitamente mais lento que um que cabe. Este guia compara dez placas de ví
+- **A melhor placa de vídeo para LLMs locais é a que tem VRAM adequada ao modelo, não a mais rápida: 12 GB para 7B, 16 GB para 14B, 24 GB para 33B; só a RTX 5090 de 32 GB chega perto de 70B, com quantização agressiva.**
 - Compre primeiro pela VRAM e depois pela velocidade. Segundo os menores preços pedidos nos EUA da BuySellRAM (coletados em 10 e 11 de dezembro de 2026), uma RTX 3060 12 GB (~$375–430 nova, ~$325–360 usada) é a escolha econômica e executa qualquer modelo 7B. Uma placa de 16 GB é a escolha intermediári
 - Econômica: RTX 3060 12 GB, ~$375–430 nova ou ~$325–360 usada (preços pedidos), executa todo modelo 7B a ~76 tok/s (Llama 2 7B Q4_0, dado relatado por desenvolvedores)
 - Intermediária: RTX 5060 Ti 16 GB, ~$840 nova ou ~$725 usada ([preço de lista $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), executa modelos 14B com folga
@@ -443,6 +456,7 @@
 - Faixa intermediária ($650–840)
 - Faixa alta ($1.100–2.000)
 - Faixa entusiasta ($2.800+)
+- **A VRAM é a restrição determinante.** Um modelo que não cabe na VRAM falha ou fica lento demais. Escolha a faixa conforme o seu modelo e depois otimize a velocidade dentro dela.
 - **Os preços dispararam em 2026.** Segundo a atualização de dezembro de 2026 da BuySellRAM, os menores preços pedidos em varejistas dos EUA estavam em cerca de 3,55 vezes o preço de lista na RTX 5090 e cerca de 2 vezes na RTX 5060 Ti 16 GB e na RTX 5070 Ti. Os fatores citados incluem o fornecimento d
 - **Escolha econômica: NVIDIA RTX 3060 12 GB** (~$375–430 nova, ~$325–360 usada pedida) — executa qualquer modelo 7B (~76 tok/s em Llama 2 7B Q4_0, dado relatado por desenvolvedores) e a maioria dos modelos 13B em Q4.
 - **Escolha intermediária: NVIDIA RTX 5060 Ti 16 GB** (~$840 nova, ~$725 usada pedida) — 16 GB de VRAM lida com modelos 14B com margem de contexto, e sua largura de banda de memória de 448 GB/s (~91 tok/s, dado relatado por desenvolvedores) é maior que os 288 GB/s da RTX 4060 Ti 16 GB mais antiga (~64
@@ -509,7 +523,9 @@
 - Pode valer, segundo os preços pedidos e a velocidade relatada por desenvolvedores usados neste guia: uma RTX 3090 usada é pedida por cerca de $1.600–1.700, oferece 24 GB de VRAM (a mesma capacidade de uma RTX 4090, pedida por cerca de $2.790 usada) e alcança cerca de 158 tokens por segundo em Llama 
 - Quanta eletricidade uma GPU para LLMs locais consome por ano?
 - Na potência nominal da placa de vídeo e com 4 horas de carga total por dia, uma RTX 3060 (170 W) consome cerca de 248 kWh por ano, uma RTX 5060 Ti (180 W) cerca de 263 kWh, uma RTX 4070 Ti Super (285 W) cerca de 416 kWh, uma RTX 4090 (450 W) cerca de 657 kWh e uma RTX 5090 (575 W) cerca de 839 kWh. 
+- https://www.promptquorum.com/pt/power-local-llm/best-gpu-buying-guide-local-llm
 - تُحسِّن معظم نصائح GPU للنماذج اللغوية المحلية الرقم الخطأ. فالسرعة بالرموز في الثانية تحدد مدى سرعة إجابة النموذج، لكن VRAM هي التي تحدد هل يعمل النموذج أصلاً — والنموذج الذي لا يتسع أبطأ بلا حدود من نموذج يتسع. يقارن هذا الدليل عشر بطاقات رسومات استهلاكية في أربع فئات سعرية بحسب الأرقام التي تحكم 
+- **أفضل بطاقة رسومات للنماذج اللغوية المحلية هي التي تناسب VRAM نموذجك، لا الأسرع: 12 جيجابايت لنماذج 7B، و16 جيجابايت لنماذج 14B، و24 جيجابايت لنماذج 33B، ولا تقترب من 70B إلا RTX 5090 بـ32 جيجابايت مع تكمية عدوانية أو نقل جزئي إلى المعالج.**
 - اشترِ بحسب VRAM أولاً ثم السرعة. بحسب أدنى أسعار العرض الأمريكية من BuySellRAM (جُمعت في 10 و11 ديسمبر 2026)، تُعد RTX 3060 12 GB (نحو 375-430 دولاراً جديدة، ونحو 325-360 دولاراً مستعملة) الخيار الاقتصادي وتشغّل أي نموذج 7B. والبطاقة 16 جيجابايت هي الخيار المتوسط لنماذج 14B — RTX 5060 Ti 16 GB (نحو 
 - اقتصادي: RTX 3060 12 GB، نحو 375-430 دولاراً جديدة أو نحو 325-360 دولاراً مستعملة (أسعار عرض)، تشغّل كل نموذج 7B بنحو 76 رمز/ثانية (Llama 2 7B Q4_0، مُبلَّغ من مطوّرين)
 - متوسط: RTX 5060 Ti 16 GB، نحو 840 دولاراً جديدة أو نحو 725 دولاراً مستعملة ([سعر الإطلاق 429 دولاراً](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299))، تشغّل نماذج 14B بهامش مريح
@@ -586,8 +602,10 @@
 - قد تكون كذلك، بحسب أسعار العرض والسرعة المُبلَّغ عنها من مطوّرين المستخدمة في هذا الدليل: تُعرض RTX 3090 المستعملة بنحو 1600-1700 دولار، وتوفر 24 جيجابايت VRAM (السعة نفسها في RTX 4090 التي تُعرض مستعملة بنحو 2790 دولاراً) وتبلغ نحو 158 رمزاً في الثانية على Llama 2 7B Q4_0. تسحب 350 واط وتذكر NVIDIA
 - كم كهرباء تستهلك بطاقة GPU للنماذج اللغوية المحلية في السنة؟
 - عند طاقة بطاقة الرسومات المقنّنة وبحمل كامل 4 ساعات يومياً، تستهلك RTX 3060 (170 واط) نحو 248 كيلوواط ساعة في السنة، وRTX 5060 Ti (180 واط) نحو 263 كيلوواط ساعة، وRTX 4070 Ti Super (285 واط) نحو 416 كيلوواط ساعة، وRTX 4090 (450 واط) نحو 657 كيلوواط ساعة، وRTX 5090 (575 واط) نحو 839 كيلوواط ساعة. اضر
+- https://www.promptquorum.com/ar/power-local-llm/best-gpu-buying-guide-local-llm
 - 로컬 LLM용 GPU 조언의 대부분은 잘못된 숫자를 최적화합니다. 초당 토큰 수로 나타내는 속도는 모델이 얼마나 빨리 답하는지를 정하지만, 모델이 아예 실행되는지를 정하는 것은 VRAM입니다 — 들어가지 않는 모델은 들어가는 모델보다 무한히 느립니다. 이 가이드는 구매를 실제로 좌우하는 수치(VRAM 용량, 추론 속도, 전력 소모, 가격)를 기준으로 네 가지 가격대의 소비자용 그래픽카드 10종을 비교합니다. 가격에 관한 유의점: GPU 가격은 2026년에 급등했습니다(거론되는 요인으로 메모리 공급과 AI 데이터센터 수요가 있으며, 
 - 로컬 LLM용 그래픽카드 추천: GPU 10종을 VRAM, 속도, 전력, 2026년 미국 호가로 비교. 최저가 모델부터 RTX 5090까지, 모델 크기별 GPU 요구 사양 포함.
+- **로컬 LLM용 최고의 그래픽카드는 가장 빠른 카드가 아니라 모델에 맞는 VRAM을 갖춘 카드입니다. 12 GB는 7B, 16 GB는 14B, 24 GB는 33B를 처리하고, 70B에 근접하는 것은 32 GB의 RTX 5090뿐이며 공격적인 양자화나 CPU 오프로드가 필요합니다.**
 - VRAM을 먼저, 그다음 속도를 보고 구매하십시오. BuySellRAM의 미국 최저 호가(2026년 12월 10~11일 수집)에 따르면 RTX 3060 12 GB(신품 ~$375-430, 중고 ~$325-360)는 보급형 추천이며 모든 7B 모델을 실행합니다. 14B 모델에는 16 GB 카드가 중급형 추천입니다 — RTX 5060 Ti 16 GB(신품 ~$840, 중고 ~$725) 또는 중고 RTX 4060 Ti 16 GB(~$650). RTX 4090 24 GB는 33B 모델을 실행하며, 이 가이드의 카드 중 70B에 근접하는 것
 - 보급형: RTX 3060 12 GB, 신품 ~$375-430 또는 중고 ~$325-360(호가), 모든 7B 모델을 ~76 토큰/초로 실행(Llama 2 7B Q4_0, 개발자 보고)
 - 중급형: RTX 5060 Ti 16 GB, 신품 ~$840 또는 중고 ~$725 ([출시 가격 $429](https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-arrives-for-every-gamer-starting-at-299)), 14B 모델을 여유 있게 실행
@@ -655,3 +673,5 @@
 - 로컬 LLM용 GPU는 1년에 전기를 얼마나 사용합니까?
 - 정격 그래픽카드 전력으로 하루 4시간 최대 부하를 가정하면 RTX 3060(170 W)은 연간 약 248 kWh, RTX 5060 Ti(180 W)는 약 263 kWh, RTX 4070 Ti Super(285 W)는 약 416 kWh, RTX 4090(450 W)은 약 657 kWh, RTX 5090(575 W)은 약 839 kWh를 사용합니다. 본인의 전기 요금 단가를 곱하면 비용을 알 수 있습니다. 이는 제조사 전력 수치에 기반한 상한 추정치이며 측정값이 아닙니다. 프롬프트 사이에 카드가 유휴 상태이면 실제 사용량은 더 낮을 수
 - 로컬 LLM용 그래픽카드 추천: GPU 10종을 VRAM, 속도, 전력, 2026년 미국 호가로 비교. 최저가 모델부터 RTX 5090까지, 모델 크기별 GPU 요구 사양 포함.
+- https://www.promptquorum.com/ko/power-local-llm/best-gpu-buying-guide-local-llm
+- https://www.promptquorum.com/ko/power-local-llm/best-gpu-buying-guide-local-llm

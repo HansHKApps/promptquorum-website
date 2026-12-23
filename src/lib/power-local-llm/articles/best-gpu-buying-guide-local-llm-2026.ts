@@ -65,7 +65,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'local llm gpu requirements',
     ],
     leadAnswerBlock:
-      '**The best graphics card for local LLMs is the one whose VRAM fits your model, not the fastest card. An RTX 3060 12 GB runs any 7B model, a 16 GB card (RTX 5060 Ti, RTX 4060 Ti or RTX 5070 Ti) handles 14B models, an RTX 4090 24 GB handles 33B models, and of the cards in this guide only the RTX 5090 32 GB comes close to a 70B model, and only with aggressive quantization or partial CPU offload (70B at Q4 is about 43 GB per Ollama).**',
+      '**The best graphics card for local LLMs is the one whose VRAM fits your model, not the fastest: 12 GB runs 7B models, 16 GB handles 14B, 24 GB handles 33B, and only the 32 GB RTX 5090 nears 70B, using aggressive quantization or CPU offload.**',
     quickAnswerTop: {
       en: {
         question: 'What is the best graphics card for running local LLMs in 2026?',
@@ -104,7 +104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**VRAM is the binding constraint.** A model that does not fit in VRAM either fails to load or spills to system RAM and becomes too slow for interactive use. Choose the tier whose VRAM fits your target model, then optimize for speed within that tier.',
+          '**VRAM is the binding constraint.** A model that does not fit in VRAM fails to load or spills to system RAM and runs too slowly. Choose the tier whose VRAM fits your model, then optimize speed within it.',
           '**Prices surged in 2026.** According to BuySellRAM\'s December 2026 update, lowest US retailer asking prices ran about 3.55x MSRP on the RTX 5090 and about 2x on the RTX 5060 Ti 16 GB and RTX 5070 Ti. Reported contributors include DRAM/GDDR7 supply, AI-datacenter demand and reported production changes, and the sources disagree on how much each contributes. An RTX 5090 lists at ~$7,100 new, not its $1,999 launch price, down from an October peak. Treat the prices here as a snapshot — they are US asking prices collected 10-11 December 2026, PromptQuorum did not verify them, and used asks sit below new on most cards — and compare new against used before you buy.',
           '**Budget pick: NVIDIA RTX 3060 12 GB** (~$375-430 new, ~$325-360 used asking) — runs every 7B model (~76 tok/s on Llama 2 7B Q4_0, developer-reported) and most 13B models at Q4.',
           '**Mid pick: NVIDIA RTX 5060 Ti 16 GB** (~$840 new, ~$725 used asking) — 16 GB of VRAM clears 14B models with context headroom, and its 448 GB/s memory bandwidth (~91 tok/s, developer-reported) is faster than the older RTX 4060 Ti 16 GB at 288 GB/s (~64 tok/s on the 8 GB card, developer-reported). A used RTX 4060 Ti 16 GB asks about $650; BuySellRAM found no retailer listing for it, so its ~$800 new figure is a resale-marketplace asking price.',
@@ -575,7 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[NVIDIA GeForce RTX 40 Series Specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/) — Official VRAM capacity and power (TGP) figures for the RTX 4060 Ti, 4070 Ti Super, 4080 Super, and 4090.',
           '[NVIDIA GeForce RTX 5090 Specifications](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) — Official 32 GB GDDR7 VRAM, 575 W TGP, 1000 W required system power (Ryzen 9 9950X configuration) and 850 W minimum in the PSU checker for the RTX 5090.',
           '[BuySellRAM — NVIDIA Consumer GPU Market Update](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) — lowest US new and used asking prices collected 10-11 December 2026 (December edition, read 23 December 2026), with August and October comparisons, used for the prices in this guide (asking prices, not completed sales).',
-          '[InsiderLLM: GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — retail and sold-listing ranges for used RTX 3090, RTX 4090 and RTX 5090 cards (updated 2026-11-27, read 23 December 2026), used as a cross-check; the earlier [InsiderLLM price-rise article](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (updated 2026-10-15) is cited in the price section.',
+          '[InsiderLLM: GPU Buying Guide for Local AI](https://insiderllm.com/guides/gpu-buying-guide-local-ai/) — retail and sold-listing ranges for used RTX 3090, RTX 4090 and RTX 5090 cards (page dated 27 November 2026, read 23 December 2026), used as a cross-check; the earlier [InsiderLLM price-rise article](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (page dated 15 October 2026) is cited in the price section.',
           '[NVIDIA — GeForce RTX 3090 and 3090 Ti](https://www.nvidia.com/en-us/geforce/graphics-cards/30-series/rtx-3090-3090ti/) — 24 GB GDDR6X, 350 W graphics card power and 750 W required system power for the RTX 3090 (read 23 December 2026).',
           '[Kakaku.com](https://kakaku.com/) — lowest listed Japanese yen prices for the graphics cards named in the Japan entry (read 23 December 2026; shop stock not checked).',
           '[blog.kwt.co.kr — local-LLM GPU price report](https://blog.kwt.co.kr/?p=2956) — a Korean blog (last modified 30 November 2026) quoting Danawa lowest prices and Danggeun used prices; PromptQuorum did not read Danawa or Danggeun directly.',
@@ -712,7 +712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'lokale llm gpu anforderungen',
     ],
     leadAnswerBlock:
-      '**Die beste Grafikkarte für lokale LLMs ist die, deren VRAM zu Ihrem Modell passt — nicht die schnellste Karte. Eine RTX 3060 12 GB führt jedes 7B-Modell aus, eine 16-GB-Karte (RTX 5060 Ti, RTX 4060 Ti oder RTX 5070 Ti) bewältigt 14B-Modelle, eine RTX 4090 24 GB bewältigt 33B-Modelle, und von den Karten in diesem Ratgeber kommt nur die RTX 5090 32 GB an ein 70B-Modell heran, und nur mit aggressiver Quantisierung oder teilweisem CPU-Offloading (70B bei Q4 sind laut Ollama rund 43 GB).**',
+      '**Die beste Grafikkarte für lokale LLMs ist die, deren VRAM zu Ihrem Modell passt, nicht die schnellste: 12 GB für 7B, 16 GB für 14B, 24 GB für 33B; nur die RTX 5090 mit 32 GB kommt an 70B heran, mit aggressiver Quantisierung oder CPU-Offloading.**',
     quickAnswerTop: {
       de: {
         question: 'Welche Grafikkarte ist 2026 die beste für lokale LLMs?',
@@ -751,7 +751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**VRAM ist die entscheidende Beschränkung.** Ein Modell, das nicht in den VRAM passt, lädt entweder nicht oder weicht in den System-RAM aus und wird zu langsam für den interaktiven Einsatz. Wählen Sie die Klasse, deren VRAM zu Ihrem Zielmodell passt, und optimieren Sie dann innerhalb dieser Klasse auf Tempo.',
+          '**VRAM ist die entscheidende Beschränkung.** Passt ein Modell nicht in den VRAM, lädt es nicht oder läuft zu langsam. Wählen Sie die Klasse nach dem Modell, dann optimieren Sie darin das Tempo.',
           '**Die Preise sind 2026 stark gestiegen.** Laut dem Dezember-2026-Update von BuySellRAM lagen die niedrigsten US-Händler-Angebotspreise etwa beim 3,55-Fachen der UVP (RTX 5090) und beim etwa 2-Fachen (RTX 5060 Ti 16 GB und RTX 5070 Ti). Genannte Einflussfaktoren sind DRAM-/GDDR7-Angebot, Nachfrage durch KI-Rechenzentren und gemeldete Produktionsänderungen; die Quellen sind sich uneinig, wie stark jeder Faktor wiegt. Eine RTX 5090 wird mit ~7.100 $ neu gelistet, nicht mit ihrem Einführungspreis von 1.999 $, nach einem Höchststand im Oktober. Betrachten Sie die Preise hier als Momentaufnahme — es sind US-Angebotspreise vom 10.–11. Dezember 2026, PromptQuorum hat sie nicht überprüft, und gebrauchte Angebote liegen bei den meisten Karten unter Neu — und vergleichen Sie vor dem Kauf Neu- und Gebrauchtpreise.',
           '**Budget-Wahl: NVIDIA RTX 3060 12 GB** (~375–430 $ neu, ~325–360 $ gebraucht angeboten) — führt jedes 7B-Modell aus (~76 Token/s bei Llama 2 7B Q4_0, Entwicklerwert) und die meisten 13B-Modelle bei Q4.',
           '**Mittelklasse-Wahl: NVIDIA RTX 5060 Ti 16 GB** (~840 $ neu, ~725 $ gebraucht angeboten) — 16 GB VRAM bewältigen 14B-Modelle mit Kontextreserve, und ihre Speicherbandbreite von 448 GB/s (~91 Token/s, Entwicklerwert) ist höher als die 288 GB/s der älteren RTX 4060 Ti 16 GB (~64 Token/s bei der 8-GB-Karte, Entwicklerwert). Eine gebrauchte RTX 4060 Ti 16 GB wird für etwa 650 $ angeboten; BuySellRAM fand dafür kein Händlerangebot, ihr Neupreis von ~800 $ ist also ein Angebotspreis von einem Wiederverkaufsmarkt.',
@@ -1359,7 +1359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'gpu requis pour llm local',
     ],
     leadAnswerBlock:
-      '**La meilleure carte graphique pour les LLM locaux est celle dont la VRAM correspond à votre modèle, pas la carte la plus rapide. Un RTX 3060 12 Go exécute n\'importe quel modèle 7B, une carte 16 Go (RTX 5060 Ti, RTX 4060 Ti ou RTX 5070 Ti) gère les modèles 14B, un RTX 4090 24 Go gère les modèles 33B, et, parmi les cartes de ce guide, seul le RTX 5090 32 Go s\'approche d\'un modèle 70B, et seulement avec une quantification agressive ou un déchargement partiel sur le CPU (le 70B en Q4 pèse environ 43 Go selon Ollama).**',
+      '**La meilleure carte graphique pour les LLM locaux est celle dont la VRAM convient au modèle, pas la plus rapide : 12 Go pour 7B, 16 Go pour 14B, 24 Go pour 33B ; seule la RTX 5090 de 32 Go approche le 70B, en quantification agressive.**',
     quickAnswerTop: {
       fr: {
         question: 'Quelle est la meilleure carte graphique pour exécuter des LLM locaux en 2026 ?',
@@ -1398,7 +1398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**La VRAM est la contrainte déterminante.** Un modèle qui ne tient pas en VRAM échoue au chargement ou déborde sur la RAM système et devient trop lent pour un usage interactif. Choisissez la gamme dont la VRAM correspond à votre modèle visé, puis optimisez la vitesse à l\'intérieur de cette gamme.',
+          '**La VRAM est la contrainte déterminante.** Un modèle qui ne tient pas en VRAM échoue ou devient trop lent. Choisissez la gamme selon votre modèle, puis optimisez la vitesse dans cette gamme.',
           '**Les prix ont flambé en 2026.** Selon la mise à jour de décembre 2026 de BuySellRAM, les prix demandés américains les plus bas chez les revendeurs atteignaient environ 3,55 fois le tarif de lancement pour le RTX 5090 et environ 2 fois pour les RTX 5060 Ti 16 Go et RTX 5070 Ti. Les facteurs cités incluent l\'offre de DRAM/GDDR7, la demande des centres de données IA et des changements de production rapportés ; les sources divergent sur le poids de chacun. Un RTX 5090 s\'affiche à env. 7 100 $ neuf, pas à son tarif de lancement de 1 999 $, après un pic en octobre. Traitez les prix ici comme un instantané — ce sont des prix demandés américains relevés les 10 et 11 décembre 2026, PromptQuorum ne les a pas vérifiés, et les annonces d\'occasion se situent sous le neuf pour la plupart des cartes — et comparez le neuf et l\'occasion avant d\'acheter.',
           '**Choix économique : NVIDIA RTX 3060 12 Go** (env. 375-430 $ neuf, env. 325-360 $ d\'occasion demandé) — exécute tout modèle 7B (~76 tok/s en Llama 2 7B Q4_0, valeur rapportée par des développeurs) et la plupart des modèles 13B en Q4.',
           '**Choix milieu de gamme : NVIDIA RTX 5060 Ti 16 Go** (env. 840 $ neuf, env. 725 $ d\'occasion demandé) — 16 Go de VRAM dégagent les modèles 14B avec une marge de contexte, et sa bande passante mémoire de 448 Go/s (~91 tok/s, valeur rapportée par des développeurs) est supérieure aux 288 Go/s du RTX 4060 Ti 16 Go, plus ancien (~64 tok/s pour la version 8 Go, valeur rapportée par des développeurs). Un RTX 4060 Ti 16 Go d\'occasion est demandé autour de 650 $ ; BuySellRAM n\'a trouvé aucune annonce de revendeur pour lui, donc son prix neuf d\'env. 800 $ est un prix demandé sur une place de revente.',
@@ -2005,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ローカルllm gpu 要件',
     ],
     leadAnswerBlock:
-      '**ローカルLLMにとって最良のグラフィックカードは、最速のカードではなく、VRAMが自分のモデルに合うカードです。RTX 3060 12 GBはあらゆる7Bモデルを動かし、16 GBカード（RTX 5060 Ti、RTX 4060 Ti、RTX 5070 Ti）は14Bモデルを扱い、RTX 4090 24 GBは33Bモデルを扱い、本ガイドのカードの中で70Bモデルに近づけるのはRTX 5090 32 GBだけで、それも積極的な量子化かCPUへの部分オフロードが前提です（Q4の70BはOllamaによると約43 GBです）。**',
+      '**ローカルLLMにとって最良のグラフィックカードは、最速のカードではなく、VRAMがモデルに合うカードです。12 GBは7B、16 GBは14B、24 GBは33Bを扱え、70Bに近づけるのは32 GBのRTX 5090だけで、それも積極的な量子化かCPUへの部分オフロードが前提です。**',
     quickAnswerTop: {
       ja: {
         question: '2026年にローカルLLMを動かすのに最適なグラフィックカードはどれですか？',
@@ -2651,7 +2651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '本地大模型显卡要求',
     ],
     leadAnswerBlock:
-      '**本地大模型（开源大模型）最佳显卡是显存与你的模型相匹配的那一款，而不是最快的那一款。RTX 3060 12 GB 能运行任何 7B 模型，16 GB 显卡（RTX 5060 Ti、RTX 4060 Ti 或 RTX 5070 Ti）能处理 14B 模型，RTX 4090 24 GB 能处理 33B 模型，在本指南的显卡中，只有 RTX 5090 32 GB 接近能运行 70B 模型，而且只能靠激进量化或部分 CPU 卸载（70B 以 Q4 运行据 Ollama 约为 43 GB）。**',
+      '**本地大模型最佳显卡是显存与模型相匹配的那一款，而不是最快的那一款：12 GB 能运行 7B，16 GB 能处理 14B，24 GB 能处理 33B，只有 32 GB 的 RTX 5090 接近 70B，且需激进量化或部分 CPU 卸载。**',
     quickAnswerTop: {
       zh: {
         question: '2026 年运行本地大模型最好的显卡是哪款？',
@@ -3309,7 +3309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'requisitos de gpu para llm local',
     ],
     leadAnswerBlock:
-      '**La mejor tarjeta gráfica para LLMs locales es la que tiene la VRAM que encaja con tu modelo, no la tarjeta más rápida. Una RTX 3060 12 GB ejecuta cualquier modelo de 7B, una tarjeta de 16 GB (RTX 5060 Ti, RTX 4060 Ti o RTX 5070 Ti) maneja modelos de 14B, una RTX 4090 24 GB maneja modelos de 33B, y, de las tarjetas de esta guía, solo la RTX 5090 32 GB se acerca a un modelo de 70B, y solo con cuantización agresiva o descarga parcial a la CPU (el 70B en Q4 ocupa unos 43 GB según Ollama).**',
+      '**La mejor tarjeta gráfica para LLMs locales es la que tiene VRAM adecuada al modelo, no la más rápida: 12 GB para 7B, 16 GB para 14B, 24 GB para 33B; solo la RTX 5090 de 32 GB se acerca a 70B, con cuantización agresiva.**',
     quickAnswerTop: {
       es: {
         question: '¿Cuál es la mejor tarjeta gráfica para ejecutar LLMs locales en 2026?',
@@ -3348,7 +3348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**La VRAM es la restricción determinante.** Un modelo que no cabe en VRAM falla al cargar o se desborda hacia la RAM del sistema y se vuelve demasiado lento para uso interactivo. Elige el rango cuya VRAM encaje con tu modelo objetivo, luego optimiza la velocidad dentro de ese rango.',
+          '**La VRAM es la restricción determinante.** Un modelo que no cabe en VRAM falla o se vuelve demasiado lento. Elige el rango según tu modelo y luego optimiza la velocidad dentro de él.',
           '**Los precios se dispararon en 2026.** Según la actualización de diciembre de 2026 de BuySellRAM, los precios de venta mínimos en minoristas de EE. UU. eran de unas 3,55 veces el precio de lista en la RTX 5090 y de unas 2 veces en la RTX 5060 Ti 16 GB y la RTX 5070 Ti. Entre los factores citados están el suministro de DRAM/GDDR7, la demanda de los centros de datos de IA y cambios de producción reportados; las fuentes discrepan sobre cuánto aporta cada uno. Una RTX 5090 figura en ~$7.100 nueva, no en su precio de lanzamiento de $1.999, tras un máximo en octubre. Trata los precios de aquí como una instantánea — son precios de venta en EE. UU. recopilados el 10 y 11 de diciembre de 2026, PromptQuorum no los verificó, y los anuncios de segunda mano quedan por debajo de los nuevos en la mayoría de las tarjetas — y compara nuevas con de segunda mano antes de comprar.',
           '**Elección de presupuesto: NVIDIA RTX 3060 12 GB** (~$375-430 nueva, ~$325-360 de segunda mano en precio de venta) — ejecuta cualquier modelo de 7B (~76 tok/s en Llama 2 7B Q4_0, dato reportado por desarrolladores) y la mayoría de los modelos de 13B en Q4.',
           '**Elección de gama media: NVIDIA RTX 5060 Ti 16 GB** (~$840 nueva, ~$725 de segunda mano en precio de venta) — 16 GB de VRAM resuelven los modelos de 14B con margen de contexto, y su ancho de banda de memoria de 448 GB/s (~91 tok/s, dato reportado por desarrolladores) es mayor que los 288 GB/s de la RTX 4060 Ti 16 GB anterior (~64 tok/s en la versión de 8 GB, dato reportado por desarrolladores). Una RTX 4060 Ti 16 GB de segunda mano se vende por unos $650; BuySellRAM no encontró ningún anuncio de minorista para ella, así que su precio nuevo de ~$800 es un precio de venta en un mercado de reventa.',
@@ -3968,7 +3968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'requisitos de gpu para llm local',
     ],
     leadAnswerBlock:
-      '**A melhor placa de vídeo para LLMs locais é aquela cuja VRAM se encaixa no seu modelo, não a placa mais rápida. Uma RTX 3060 12 GB executa qualquer modelo 7B, uma placa de 16 GB (RTX 5060 Ti, RTX 4060 Ti ou RTX 5070 Ti) lida com modelos 14B, uma RTX 4090 24 GB lida com modelos 33B, e, entre as placas deste guia, só a RTX 5090 32 GB chega perto de um modelo 70B, e apenas com quantização agressiva ou descarga parcial para a CPU (o 70B em Q4 tem cerca de 43 GB segundo a Ollama).**',
+      '**A melhor placa de vídeo para LLMs locais é a que tem VRAM adequada ao modelo, não a mais rápida: 12 GB para 7B, 16 GB para 14B, 24 GB para 33B; só a RTX 5090 de 32 GB chega perto de 70B, com quantização agressiva.**',
     quickAnswerTop: {
       pt: {
         question: 'Qual é a melhor placa de vídeo para executar LLMs locais em 2026?',
@@ -4007,7 +4007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**A VRAM é a restrição determinante.** Um modelo que não cabe na VRAM falha ao carregar ou transborda para a RAM do sistema e fica lento demais para uso interativo. Escolha a faixa cuja VRAM se encaixa no seu modelo alvo e depois otimize a velocidade dentro dessa faixa.',
+          '**A VRAM é a restrição determinante.** Um modelo que não cabe na VRAM falha ou fica lento demais. Escolha a faixa conforme o seu modelo e depois otimize a velocidade dentro dela.',
           '**Os preços dispararam em 2026.** Segundo a atualização de dezembro de 2026 da BuySellRAM, os menores preços pedidos em varejistas dos EUA estavam em cerca de 3,55 vezes o preço de lista na RTX 5090 e cerca de 2 vezes na RTX 5060 Ti 16 GB e na RTX 5070 Ti. Os fatores citados incluem o fornecimento de DRAM/GDDR7, a demanda de data centers de IA e mudanças de produção noticiadas; as fontes divergem sobre quanto cada um contribui. Uma RTX 5090 aparece por ~$7.100 nova, não pelo preço de lançamento de $1.999, depois de um pico em outubro. Trate os preços aqui como um retrato do momento — são preços pedidos nos EUA coletados em 10 e 11 de dezembro de 2026, a PromptQuorum não os verificou, e os anúncios de usadas ficam abaixo das novas na maioria das placas — e compare novas e usadas antes de comprar.',
           '**Escolha econômica: NVIDIA RTX 3060 12 GB** (~$375–430 nova, ~$325–360 usada pedida) — executa qualquer modelo 7B (~76 tok/s em Llama 2 7B Q4_0, dado relatado por desenvolvedores) e a maioria dos modelos 13B em Q4.',
           '**Escolha intermediária: NVIDIA RTX 5060 Ti 16 GB** (~$840 nova, ~$725 usada pedida) — 16 GB de VRAM lida com modelos 14B com margem de contexto, e sua largura de banda de memória de 448 GB/s (~91 tok/s, dado relatado por desenvolvedores) é maior que os 288 GB/s da RTX 4060 Ti 16 GB mais antiga (~64 tok/s na versão de 8 GB, dado relatado por desenvolvedores). Uma RTX 4060 Ti 16 GB usada é pedida por cerca de $650; a BuySellRAM não encontrou anúncio de varejista para ela, então o preço novo de ~$800 é um preço pedido em um mercado de revenda.',
@@ -4627,7 +4627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'متطلبات GPU لتشغيل LLM محلياً',
     ],
     leadAnswerBlock:
-      '**أفضل بطاقة رسومات للنماذج اللغوية المحلية هي التي تناسب VRAM نموذجك، لا الأسرع. RTX 3060 بـ12 جيجابايت تُشغّل أي نموذج 7B، وبطاقة 16 جيجابايت (RTX 5060 Ti أو RTX 4060 Ti أو RTX 5070 Ti) تتعامل مع نماذج 14B، وRTX 4090 بـ24 جيجابايت تتعامل مع نماذج 33B، ومن بطاقات هذا الدليل لا تقترب من نموذج 70B إلا RTX 5090 بـ32 جيجابايت، وذلك فقط بتكمية عدوانية أو نقل جزئي إلى المعالج (نموذج 70B بـQ4 نحو 43 جيجابايت وفق Ollama).**',
+      '**أفضل بطاقة رسومات للنماذج اللغوية المحلية هي التي تناسب VRAM نموذجك، لا الأسرع: 12 جيجابايت لنماذج 7B، و16 جيجابايت لنماذج 14B، و24 جيجابايت لنماذج 33B، ولا تقترب من 70B إلا RTX 5090 بـ32 جيجابايت مع تكمية عدوانية أو نقل جزئي إلى المعالج.**',
     quickAnswerTop: {
       ar: {
         question: 'ما أفضل بطاقة رسومات لتشغيل النماذج اللغوية المحلية في 2026؟',
@@ -5287,7 +5287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '로컬 llm gpu 요구 사양',
     ],
     leadAnswerBlock:
-      '**로컬 LLM용 최고의 그래픽카드는 가장 빠른 카드가 아니라 모델에 맞는 VRAM을 갖춘 카드입니다. RTX 3060 12 GB는 7B 모델을 실행하고, 16 GB 카드(RTX 5060 Ti, RTX 4060 Ti 또는 RTX 5070 Ti)는 14B 모델을 처리하며, RTX 4090 24 GB는 33B 모델을 처리하고, 이 가이드의 카드 중 70B 모델에 근접하는 것은 RTX 5090 32 GB뿐이며, 그것도 공격적인 양자화나 CPU로의 부분 오프로드를 전제로 합니다 (Q4의 70B는 Ollama 기준 약 43 GB입니다).**',
+      '**로컬 LLM용 최고의 그래픽카드는 가장 빠른 카드가 아니라 모델에 맞는 VRAM을 갖춘 카드입니다. 12 GB는 7B, 16 GB는 14B, 24 GB는 33B를 처리하고, 70B에 근접하는 것은 32 GB의 RTX 5090뿐이며 공격적인 양자화나 CPU 오프로드가 필요합니다.**',
     quickAnswerTop: {
       ko: {
         question: '2026년 로컬 LLM 실행에 가장 좋은 그래픽카드는 무엇입니까?',
