@@ -1,0 +1,1860 @@
+
+## 2026-12-23 (vs origin/main)
+- Liquid Apollo Review: On-Device Liquid AI Models, Plus Optional Cloud
+- Liquid Apollo App Review: What Is Local, What Is Not
+- Liquid Apollo, made by [Liquid AI, Inc.](https://www.liquid.ai/), is a free chat app for iPhone, iPad, Mac, Apple Vision, and Android. It is not a local-only app: alongside on-device chat with Liquid AI\'s small models, it offers an OpenRouter connection (using your own API key) to hosted models and
+- Liquid Apollo app review: a free hybrid app with on-device Liquid AI models, optional OpenRouter cloud access and self-hosted backends. What stays local.
+- Liquid Apollo review: a free iPhone, Mac and Android app that runs Liquid AI\'s models on-device, and also connects to OpenRouter cloud models and self-hosted backends. See what stays on your device.
+- **Liquid Apollo is a free hybrid chat app, not a local-only one. Its on-device mode runs Liquid AI\'s small models offline once downloaded; its OpenRouter and custom-backend modes send messages over the network by design. Only the on-device mode keeps messages on your device.**
+- Partly. Liquid Apollo\'s on-device mode runs Liquid AI\'s own small models without an internet connection once a model is downloaded; the App Store release notes for version 2.3.0 (November 2, 2026) say these are now the LFM3 generation. The same app also has an OpenRouter mode (your own API key, mo
+- On-device mode: Liquid AI\'s own small models (LFM3 per the version 2.3.0 release notes), offline once downloaded; PromptQuorum did not confirm which sizes the app lists
+- OpenRouter mode: requires your own OpenRouter API key and an internet connection; reaches hosted models such as GPT-6.2 Sol or Llama 4 Scout, depending on OpenRouter\'s catalogue
+- Version 2.3.5 (App Store, released December 21, 2026; Google Play listing updated December 22, 2026), rated 4.5 out of 5 from 703 ratings; both listings read December 23, 2026
+- Local Mode: LFM Models and LEAP
+- Liquid Apollo is a free app for iPhone, iPad, Mac, Apple Vision, and Android that runs Liquid AI\'s own small models on-device, and also — as a headline feature, not a hidden one — connects to cloud models through OpenRouter and to self-hosted LM Studio or Ollama backends, so only its on-device mode
+- On-device mode: Liquid AI\'s own small models (LFM3 per the version 2.3.0 release notes) — offline once downloaded, no account needed
+- OpenRouter mode: reaches hosted models such as GPT-6.2 Sol or Llama 4 Scout — requires your own OpenRouter API key and an internet connection
+- Version 2.3.5 on the App Store (released December 21, 2026), 4.5 out of 5 stars from 703 ratings, 13+ age rating; the Google Play listing was updated December 22, 2026, so no stale-project warning applies
+- Developer: Liquid AI, Inc. (privacy policy address in Cambridge, Massachusetts), which also builds the LFM model family used in the app\'s on-device mode
+- This review draws on Liquid Apollo\'s own App Store and Google Play listings, Liquid AI\'s liquid.ai site, documentation and press materials, and Liquid AI\'s published LFM3 model card, all read on December 23, 2026. PromptQuorum has not independently benchmarked Liquid Apollo\'s on-device inference
+- Local models: Liquid AI\'s own on-device models; the store listings say "powered by LEAP, a Liquid AI product", and the version 2.3.0 release notes name LFM3
+- OpenRouter support: bring your own OpenRouter API key to reach hosted models, for example GPT-6.2 Sol or Llama 4 Scout
+- Versions 2.3.0 to 2.3.5 (App Store release notes, read December 23, 2026): LFM3 models and an upgraded on-device engine in 2.3.0 (November 2, 2026), a larger context window for on-device models and image attachments for vision models on custom backends in 2.3.2, newest LFM models listed first in 2.3
+- Last upstream update: December 22, 2026 (Google Play listing, read December 23, 2026); the App Store lists version 2.3.5 from December 21, 2026. This is less than three months ago, so no stale-project warning applies
+- Liquid AI\'s July 15, 2025 launch press release (read December 23, 2026) describes LEAP as a developer SDK for other app builders and says Liquid AI took over Apollo, the app Aaron Ng designed, and has developed it considerably since; its launch post describes Apollo as a place for developers to "vi
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=en)
+- For on-device use, the setup stops at downloading a model from inside the app. OpenRouter mode additionally requires creating your own account at [OpenRouter](https://openrouter.ai/) and generating an API key; custom-backend mode additionally requires an LM Studio or Ollama server already running an
+- Local Mode: LFM Models and LEAP
+- **Liquid Apollo\'s on-device mode runs small models from Liquid AI\'s LFM family, and its store listings still describe local model support as "powered by LEAP, a Liquid AI product".** The release notes for version 2.3.0 (November 2, 2026) say "Apollo 2.3 brings LFM3" with an upgraded on-device engi
+- **LFM3 is a family of roughly 2B-parameter models, per Liquid AI\'s October 27, 2026 announcement; its text model, LFM3-1.7B, has a 256K-token context window and fits in about 1 GB at 4-bit quantization.** In Liquid AI\'s own comparison against Qwen3.5-9B, LFM3-1.7B scores higher on the BFCL V4 tool
+- Current generation: LFM3 per the version 2.3.0 release notes; which sizes the app\'s model picker lists was not confirmed by PromptQuorum
+- Earlier generation: LFM2-350M, LFM2-700M, LFM2-1.2B, and LFM2-2.6B; Liquid AI\'s deprecations page (read December 23, 2026) lists them as replaced by LFM2.5-350M, LFM2.5-1.2B-Instruct, and LFM3-1.7B, and says deprecated models stay downloadable on Hugging Face but receive no further updates
+- Engine: Liquid AI\'s documentation (read December 23, 2026) lists the LEAP SDK as deprecated, saying it "no longer receives new releases" and that new projects should use llama.cpp; the store listings still say "powered by LEAP", and PromptQuorum found no statement on which engine Apollo\'s current 
+- Footprint: Liquid AI\'s July 2025 launch post said its smallest models run in as little as 300 MB on devices with 4 GB of RAM or more; that figure dates from the LFM2 era, and LFM3\'s text model is described as fitting in about 1 GB at 4-bit
+- Licence: the LFM3-1.7B model card names the LFM Open License v1.0, which is based on Apache 2.0 and, per its text (read December 23, 2026), does not license commercial use by a legal entity with annual revenue of 10 million US dollars or more; see the FAQ below. This concerns the model weights, not 
+- The exact model size and quantization loaded by default, and which variant performs best on a given phone, is decided inside Liquid Apollo\'s own model picker and can change between app updates — check the current model list in the app rather than assuming a specific variant ships by default. Model 
+- Once you paste an OpenRouter API key into Liquid Apollo, the app can reach "nearly every model" available through OpenRouter, per its own listing, which names Meta Llama 3 and OpenAI\'s ChatGPT-4 as examples. OpenRouter\'s own models page (read December 23, 2026) lists current models such as GPT-6.2
+- Reaches hosted models such as GPT-6.2 Sol and Llama 4 Scout, depending on OpenRouter\'s current catalogue; version 2.3.5 added OpenRouter prices and details to the model picker, per its release notes
+- If keeping every message on-device is a hard requirement, do not enable OpenRouter mode — use Liquid Apollo\'s on-device mode only, or choose an app whose listing describes no cloud mode, such as [Private LLM](/power-local-llm/private-llm-review) (its App Store description, read December 23, 2026, d
+- **Liquid Apollo\'s third mode connects to a self-hosted LLM server you run yourself, using tools such as [LM Studio](https://lmstudio.ai/) or [Ollama](https://ollama.com/), and the app\'s own description frames this as building "your own private ChatGPT-like mobile app."** Version 2.2.4 specifically
+- Arbiter\'s App Store listing (read December 23, 2026) describes a similar local-network connection to LM Studio or Ollama for a phone client
+- Listed as compatible; PromptQuorum did not test the Vision Pro experience
+- The Google Play listing (updated December 22, 2026, with 4.8 stars from 165 reviews and 10K+ downloads, read December 23, 2026) describes on-device models, including image input to LFM2-VL models; unlike the App Store listing, it does not mention OpenRouter or custom backends, so confirm which modes
+- Liquid Apollo has no Windows or Linux desktop version. For a custom-backend setup running on a Windows or Linux PC, the LM Studio/Ollama server itself can run on those platforms even though the Liquid Apollo client cannot. The App Store listing offers English as its only language on the US, Japan, K
+- **Liquid Apollo\'s App Store privacy label, as declared by the developer, says Liquid AI does not collect any data from the app, and the Google Play data-safety section likewise lists "No data collected" and "No data shared with third parties" (both read December 23, 2026).** No account is required 
+- Privacy here depends on the mode, not on the app as a whole: by design, per Liquid AI, on-device chat does not send your message content off the device; PromptQuorum has not verified this. OpenRouter mode sends message content to OpenRouter and the model provider you select, governed by their own pr
+- No account required for on-device mode; Liquid AI\'s store labels declare that the app collects no data
+- Liquid AI\'s privacy policy (last updated September 30, 2026, read December 23, 2026) describes data and tools — including Google Analytics, PostHog, and session replay — for its services in general; its text does not name Apollo, so PromptQuorum could not tell which of these apply to the app
+- Version 2.3.5 added folders with their own instructions that sync across devices; the sources PromptQuorum read do not say where that synced data is stored
+- **Liquid Apollo is built by [Liquid AI, Inc.](https://www.liquid.ai/), which also develops the LFM model family used in the app\'s on-device mode and the LEAP SDK, which its documentation now lists as deprecated.** Liquid AI\'s July 15, 2025 press release says the company took over Apollo, the app A
+- Also builds: the LFM model family and the LEAP SDK (listed as deprecated in its documentation)
+- Liquid AI\'s materials position Apollo both as a consumer chat app and as a showcase for its models, so it is worth evaluating it as an end-user app. If you are choosing a toolkit for building your own app, check Liquid AI\'s current documentation first, since the LEAP SDK is listed as deprecated.
+- Liquid AI\'s small models run fully offline once downloaded — no internet needed for local chat.
+- These models are small by design (LFM3\'s text model has 1.7B parameters), and Liquid AI itself says larger models still win on agentic coding and knowledge.
+- Reach models such as GPT-6.2 Sol or Llama 4 Scout from the same interface used for local chat.
+- Hybrid: on-device Liquid AI models + OpenRouter cloud + custom backend
+- Liquid AI\'s own app: on-device models, with OpenRouter and custom backends as headline features, not edge cases
+- No cloud mode in its listing description
+- On-device, offline use per its listing; paid one-time rather than free
+- Local models, plus optional cloud AI with Pro per its listing
+- Free, with an optional Pro subscription
+- Free download; its listing offers optional Cloud AI with Pro, so it is not strictly a no-cloud app
+- Free, with optional tip purchases
+- Closest structural match to Liquid Apollo\'s custom-backend mode; its listing mentions no OpenRouter-style cloud mode
+- Prices are App Store prices from the US storefront, read on December 23, 2026; they change independently of this page. Platform and feature details for third-party apps also change, so verify current specifics on each app\'s own listing before deciding.
+- **Readers who want to try Liquid AI\'s own on-device models on a phone.** Liquid Apollo is a no-code way to try the LFM models before choosing a toolkit for a separate project; check Liquid AI\'s documentation first, since the LEAP SDK is listed as deprecated.
+- **Users comfortable managing an OpenRouter API key.** If you already have an OpenRouter account, Liquid Apollo\'s OpenRouter mode gives access to models such as GPT-6.2 Sol and Llama 4 Scout from a mobile client.
+- **Readers who want a strictly local-only app with zero cloud option.** Liquid Apollo\'s OpenRouter mode is a listed feature of the app whether or not you ever enable it. [Private LLM](/power-local-llm/private-llm-review) may fit better: its App Store description, read December 23, 2026, describes on
+- **Readers who assume "runs on-device" means every mode is offline.** Only the on-device mode is offline; the OpenRouter and custom-backend modes both require a network connection by design.
+- **Readers who want large-model capability without setting up OpenRouter or a self-hosted server.** The on-device models are small (LFM3\'s text model has 1.7B parameters), and Liquid AI itself says larger models still win on agentic coding and knowledge, so those tasks point to OpenRouter mode or yo
+- Liquid Apollo\'s on-device mode is offline, but the same app also ships OpenRouter and custom-backend modes that require a network connection. Check which mode is active before assuming a conversation never left the device.
+- Mistake 3: Treating the on-device models as comparable to GPT-6.2 Sol or Llama 4 Scout
+- Liquid AI\'s own LFM3 announcement says larger models still win on agentic coding and knowledge, where size matters most. The on-device models are built for speed and small size, not as a substitute for the hosted models reachable through OpenRouter mode.
+- Mistake 4: Assuming the Android and iOS listings describe the same features
+- The App Store description mentions OpenRouter and custom backends; the Google Play description, read December 23, 2026, describes on-device models and does not. Confirm which modes your platform\'s build offers before assuming identical behavior.
+- No. In its on-device mode, Liquid Apollo runs Liquid AI\'s small models fully offline once downloaded. But the same app also has an OpenRouter cloud mode and a custom-backend mode, both of which require an internet or network connection. Only the on-device mode is offline.
+- LEAP (Liquid Edge-AI Platform) was Liquid AI\'s developer SDK for running small language models on phones and other edge devices. Liquid AI\'s documentation (read December 23, 2026) lists the LEAP SDK as deprecated and points new projects to llama.cpp, while Liquid Apollo\'s store listings still say
+- Per the App Store release notes for version 2.3.0 (November 2, 2026), Apollo 2.3 adds LFM3, which the notes describe as the latest on-device model generation from Liquid AI; PromptQuorum did not confirm which sizes the in-app list shows. Earlier versions offered LFM2 models (350M, 700M, 1.2B, and 2.
+- It lets you paste your own OpenRouter API key into the app to reach hosted models over the internet, such as GPT-6.2 Sol or Llama 4 Scout (an open-weights model under the Llama 4 Community License Agreement). This mode requires an internet connection and is unrelated to Liquid AI\'s own on-device mo
+- Liquid AI, Inc., which also develops the LFM models used in the on-device mode. Its privacy policy lists an address in Cambridge, Massachusetts, and its July 15, 2025 press release says it acquired Liquid Apollo, designed by Aaron Ng (both read December 23, 2026).
+- Liquid Apollo\'s App Store privacy label (developer-declared) says Liquid AI collects no data from the app, Google Play\'s data-safety section says "No data collected", and local mode needs no account (all read December 23, 2026). That claim covers the app, not OpenRouter or a self-hosted backend, w
+- Not ideally. Liquid Apollo\'s OpenRouter mode is a listed feature even if you never turn it on. [Private LLM](/power-local-llm/private-llm-review) describes on-device, offline use and mentions no cloud mode in its App Store description (read December 23, 2026), so it may match that requirement bette
+- Which licence covers the LFM3 models, and does it limit commercial use?
+- The LFM3-1.7B model card names the LFM Open License v1.0. Per Liquid AI\'s licence text (read December 23, 2026), it is based on Apache 2.0 and does not license commercial use by a legal entity with annual revenue of 10 million US dollars or more, which Liquid AI asks to contact sales@liquid.ai; res
+- Does Liquid Apollo work in Japanese, Korean, or German?
+- The app\'s interface is English only: its App Store listing offers English as the sole language on the US, Japan, Korea, and Germany storefronts (read December 23, 2026). The LFM3-1.7B model card lists 16 languages, including Japanese, Korean, and German, so chatting in them is within the model\'s s
+- When did Liquid Apollo last get an update?
+- Google Play listed it as updated on December 22, 2026, and the App Store lists version 2.3.5 released on December 21, 2026 (both read December 23, 2026). That is less than three months before this page\'s date, so no stale-project warning applies; the 2.3.0 release with LFM3 was November 2, 2026.
+- Liquid Apollo is a hybrid app, and its own App Store description says so by naming the OpenRouter and custom-backend modes as features. Its on-device mode is a free way to run Liquid AI\'s small models offline; the release notes say these are now the LFM3 generation, and the app was updated on Decem
+- [Liquid Apollo on the App Store](https://apps.apple.com/us/app/liquid-apollo/id6448019325) — version 2.3.5, release notes, rating, price, platform requirements, privacy label, and full app description, read December 23, 2026.
+- [Liquid Apollo on Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=en) — Android availability, last-updated date (December 22, 2026), and data-safety section, read December 23, 2026.
+- [Liquid AI](https://www.liquid.ai/) — company site, read December 23, 2026.
+- [LEAP SDK overview](https://docs.liquid.ai/deployment/on-device/sdk/overview) — Liquid AI documentation listing the LEAP SDK as deprecated, read December 23, 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — Liquid AI\'s July 15, 2025 press release, including the acquisition of Liquid Apollo, read December 23, 2026.
+- [Liquid AI privacy policy](https://www.liquid.ai/privacy-policy) — data-handling statement for Liquid AI\'s services (last updated September 30, 2026), read December 23, 2026.
+- [OpenRouter](https://openrouter.ai/) — the third-party service Liquid Apollo\'s OpenRouter mode connects to, including its models page, read December 23, 2026.
+- [LFM3 announcement](https://www.liquid.ai/blog/lfm3) — Liquid AI\'s October 27, 2026 post on the model family, benchmark comparison, and size remarks, read December 23, 2026.
+- [LFM3-1.7B model card](https://huggingface.co/LiquidAI/LFM3-1.7B) — licence name, supported languages, and stated limitations, read December 23, 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) — licence text including the annual-revenue threshold, read December 23, 2026.
+- [Liquid AI deprecations page](https://docs.liquid.ai/lfm/help/deprecations) — deprecated LFM2 models and their replacements, read December 23, 2026.
+- [Liquid AI terms and conditions](https://www.liquid.ai/terms-conditions) — the corporate entity named in the terms (last updated September 30, 2026), read December 23, 2026.
+- App Store listings of [Private LLM](https://apps.apple.com/us/app/id6448106860), [Layla](https://apps.apple.com/us/app/id6456886656), [Enclave AI](https://apps.apple.com/us/app/id6476614556), and [Arbiter](https://apps.apple.com/us/app/id6747954532) — prices and cloud-feature wording for the compari
+- [Private LLM Review](/power-local-llm/private-llm-review) — an on-device alternative whose App Store description mentions no cloud mode.
+- [Enclave AI Review](/power-local-llm/enclave-ai-review) — a free Apple app that, per its listing, offers optional cloud AI with a Pro subscription.
+- Liquid Apollo Rezension: On-Device-Modelle von Liquid AI, plus optionale Cloud
+- Liquid Apollo Rezension: Was lokal läuft, was nicht
+- Liquid Apollo von [Liquid AI, Inc.](https://www.liquid.ai/) ist eine kostenlose Chat-App für iPhone, iPad, Mac, Apple Vision und Android. Sie ist keine reine Lokal-App: Neben dem Chat mit den kleinen Modellen von Liquid AI auf dem Gerät bietet sie eine OpenRouter-Anbindung (mit Ihrem eigenen API-Sch
+- Liquid Apollo Rezension: kostenlose Hybrid-App mit On-Device-Modellen von Liquid AI, optionalem OpenRouter-Zugriff und eigenen Backends. Was lokal bleibt.
+- Liquid Apollo Rezension: kostenlose App für iPhone, Mac und Android, die Modelle von Liquid AI auf dem Gerät ausführt und sich auch mit OpenRouter-Cloud-Modellen und eigenen Backends verbinden kann. Was auf dem Gerät bleibt.
+- **Liquid Apollo ist eine kostenlose Hybrid-Chat-App, keine reine Lokal-App. Der On-Device-Modus führt die kleinen Modelle von Liquid AI nach dem Download offline aus; die Modi OpenRouter und Custom-Backend senden Nachrichten designbedingt über das Netzwerk. Laut den Store-Seiten von Liquid AI hält n
+- Teilweise. Der On-Device-Modus von Liquid Apollo führt die eigenen kleinen Modelle von Liquid AI nach dem Download ohne Internetverbindung aus; die App-Store-Versionshinweise zu 2.3.0 (2. November 2026) nennen dafür jetzt die Generation LFM3. Dieselbe App hat außerdem einen OpenRouter-Modus (eigener
+- On-Device-Modus: eigene kleine Modelle von Liquid AI (laut Versionshinweisen zu 2.3.0 LFM3), nach dem Download offline; welche Größen die App listet, hat PromptQuorum nicht bestätigt
+- OpenRouter-Modus: erfordert Ihren eigenen OpenRouter-API-Schlüssel und eine Internetverbindung; erreicht gehostete Modelle wie GPT-6.2 Sol oder Llama 4 Scout, je nach OpenRouter-Katalog
+- Version 2.3.5 (App Store, veröffentlicht am 21. Dezember 2026; Google-Play-Eintrag aktualisiert am 22. Dezember 2026), 4,5 von 5 Sternen bei 703 Bewertungen; beide Einträge gelesen am 23. Dezember 2026
+- Lokaler Modus: LFM-Modelle und LEAP
+- Liquid Apollo ist eine kostenlose App für iPhone, iPad, Mac, Apple Vision und Android, die die eigenen kleinen Modelle von Liquid AI auf dem Gerät ausführt und sich außerdem – als Hauptfunktion, nicht versteckt – über OpenRouter mit Cloud-Modellen und mit selbst betriebenen LM-Studio- oder Ollama-Ba
+- On-Device-Modus: eigene kleine Modelle von Liquid AI (laut Versionshinweisen zu 2.3.0 LFM3) – nach dem Download offline, kein Konto nötig
+- OpenRouter-Modus: erreicht gehostete Modelle wie GPT-6.2 Sol oder Llama 4 Scout – erfordert Ihren eigenen OpenRouter-API-Schlüssel und eine Internetverbindung
+- Version 2.3.5 im App Store (veröffentlicht am 21. Dezember 2026), 4,5 von 5 Sternen bei 703 Bewertungen, Altersfreigabe ab 13; der Google-Play-Eintrag wurde am 22. Dezember 2026 aktualisiert, daher gilt keine Warnung vor einem verwaisten Projekt
+- Entwickler: Liquid AI, Inc. (Adresse laut Datenschutzerklärung in Cambridge, Massachusetts), die auch die im On-Device-Modus der App genutzte LFM-Modellfamilie entwickelt
+- Diese Rezension stützt sich auf die App-Store- und Google-Play-Einträge von Liquid Apollo, die Website, Dokumentation und Pressematerialien von Liquid AI sowie die veröffentlichte LFM3-Modellkarte von Liquid AI, alle gelesen am 23. Dezember 2026. PromptQuorum hat die On-Device-Inferenzgeschwindigkei
+- Lokale Modelle: eigene On-Device-Modelle von Liquid AI; die Store-Einträge sagen „powered by LEAP, a Liquid AI product“, die Versionshinweise zu 2.3.0 nennen LFM3
+- OpenRouter-Unterstützung: eigenen OpenRouter-API-Schlüssel mitbringen, um gehostete Modelle wie GPT-6.2 Sol oder Llama 4 Scout zu erreichen
+- Versionen 2.3.0 bis 2.3.5 (App-Store-Versionshinweise, gelesen am 23. Dezember 2026): LFM3-Modelle und eine überarbeitete On-Device-Engine in 2.3.0 (2. November 2026), ein größeres Kontextfenster für On-Device-Modelle und Bildanhänge für Vision-Modelle an Custom-Backends in 2.3.2, neueste LFM-Modell
+- Letztes Upstream-Update: 22. Dezember 2026 (Google-Play-Eintrag, gelesen am 23. Dezember 2026); der App Store nennt Version 2.3.5 vom 21. Dezember 2026. Das liegt keine drei Monate zurück, daher gilt keine Warnung vor einem verwaisten Projekt
+- Die Launch-Pressemitteilung von Liquid AI vom 15. Juli 2025 (gelesen am 23. Dezember 2026) beschreibt LEAP als Entwickler-SDK für andere App-Entwickler und sagt, Liquid AI habe Liquid Apollo, entworfen von Aaron Ng, übernommen und erheblich weiterentwickelt; der Launch-Beitrag beschreibt Apollo als 
+- [App Store](https://apps.apple.com/de/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/de/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/de/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=de)
+- Für die reine On-Device-Nutzung endet die Einrichtung beim Herunterladen eines Modells in der App. Der OpenRouter-Modus erfordert zusätzlich ein eigenes Konto bei [OpenRouter](https://openrouter.ai/) und einen API-Schlüssel; der Custom-Backend-Modus erfordert zusätzlich einen bereits laufenden LM-St
+- Lokaler Modus: LFM-Modelle und LEAP
+- **Der On-Device-Modus von Liquid Apollo führt kleine Modelle aus der LFM-Familie von Liquid AI aus, und die Store-Einträge beschreiben die lokale Modellunterstützung weiterhin als „powered by LEAP, a Liquid AI product“.** Die Versionshinweise zu 2.3.0 (2. November 2026) sagen „Apollo 2.3 brings LFM3
+- **LFM3 ist laut Ankündigung von Liquid AI vom 27. Oktober 2026 eine Familie von Modellen mit rund 2 Mrd. Parametern; das Textmodell LFM3-1.7B hat ein Kontextfenster von 256K Token und passt bei 4-Bit-Quantisierung in etwa 1 GB.** Im eigenen Vergleich von Liquid AI mit Qwen3.5-9B erreicht LFM3-1.7B i
+- Aktuelle Generation: LFM3 laut Versionshinweisen zu 2.3.0; welche Größen die Modellauswahl der App listet, hat PromptQuorum nicht bestätigt
+- Frühere Generation: LFM2-350M, LFM2-700M, LFM2-1.2B und LFM2-2.6B; die Deprecation-Seite von Liquid AI (gelesen am 23. Dezember 2026) führt sie als ersetzt durch LFM2.5-350M, LFM2.5-1.2B-Instruct und LFM3-1.7B und sagt, veraltete Modelle blieben auf Hugging Face herunterladbar, erhielten aber keine 
+- Engine: Die Dokumentation von Liquid AI (gelesen am 23. Dezember 2026) führt das LEAP SDK als veraltet, es „no longer receives new releases“, und neue Projekte sollten llama.cpp nutzen; die Store-Einträge sagen weiterhin „powered by LEAP“, und PromptQuorum fand keine Angabe dazu, welche Engine die a
+- Speicherbedarf: Der Launch-Beitrag von Liquid AI vom Juli 2025 nannte für die kleinsten Modelle ab 300 MB auf Geräten mit 4 GB RAM oder mehr; diese Angabe stammt aus der LFM2-Zeit, das LFM3-Textmodell soll bei 4 Bit in etwa 1 GB passen
+- Lizenz: Die Modellkarte von LFM3-1.7B nennt die LFM Open License v1.0; sie basiert auf Apache 2.0 und lizenziert laut ihrem Text (gelesen am 23. Dezember 2026) keine kommerzielle Nutzung durch juristische Personen mit einem Jahresumsatz ab 10 Millionen US-Dollar; siehe die FAQ unten. Das betrifft di
+- Welche Modellgröße und Quantisierung standardmäßig geladen wird und welche Variante auf einem bestimmten Telefon am besten läuft, entscheidet die Modellauswahl in Liquid Apollo selbst und kann sich mit App-Updates ändern – prüfen Sie die aktuelle Modellliste in der App, statt eine bestimmte Variante
+- Sobald Sie einen OpenRouter-API-Schlüssel in Liquid Apollo einfügen, kann die App laut ihrer eigenen Beschreibung „nearly every model“ über OpenRouter erreichen; als Beispiele nennt sie Meta Llama 3 und OpenAIs ChatGPT-4. Die Modellseite von OpenRouter (gelesen am 23. Dezember 2026) führt aktuelle M
+- Erreicht gehostete Modelle wie GPT-6.2 Sol und Llama 4 Scout, je nach aktuellem OpenRouter-Katalog; Version 2.3.5 hat laut Versionshinweisen OpenRouter-Preise und -Details in die Modellauswahl gebracht
+- Wenn es zwingend ist, dass jede Nachricht auf dem Gerät bleibt, aktivieren Sie den OpenRouter-Modus nicht – nutzen Sie nur den On-Device-Modus von Liquid Apollo oder wählen Sie eine App, deren Beschreibung keinen Cloud-Modus nennt, etwa [Private LLM](/de/power-local-llm/private-llm-review) (laut App
+- **Der dritte Modus von Liquid Apollo verbindet sich mit einem selbst betriebenen LLM-Server, etwa mit [LM Studio](https://lmstudio.ai/) oder [Ollama](https://ollama.com/), und die App beschreibt dies selbst als Aufbau einer „your own private ChatGPT-like mobile app“.** Version 2.2.4 brachte gezielt 
+- Die App-Store-Seite von Arbiter (gelesen am 23. Dezember 2026) beschreibt eine ähnliche Verbindung eines Telefon-Clients mit LM Studio oder Ollama im lokalen Netzwerk
+- Lokal (Modelle von Liquid AI)
+- Als kompatibel gelistet; PromptQuorum hat die Vision-Pro-Erfahrung nicht getestet
+- Der Google-Play-Eintrag (aktualisiert am 22. Dezember 2026, 4,8 Sterne bei 165 Bewertungen und 10K+ Downloads, gelesen am 23. Dezember 2026) beschreibt On-Device-Modelle, darunter Bildeingabe für LFM2-VL-Modelle; anders als die App-Store-Seite erwähnt er weder OpenRouter noch Custom-Backends, prüfen
+- Liquid Apollo hat keine Desktop-Version für Windows oder Linux. Für ein Custom-Backend-Setup auf einem Windows- oder Linux-PC kann der LM-Studio- oder Ollama-Server selbst auf diesen Plattformen laufen, auch wenn der Liquid-Apollo-Client es nicht kann. Die App-Store-Seite nennt in den Stores der USA
+- **Das Datenschutzlabel von Liquid Apollo im App Store besagt laut Angabe des Entwicklers, dass Liquid AI keine Daten aus der App erhebt, und der Abschnitt zur Datensicherheit bei Google Play nennt ebenfalls „No data collected“ und „No data shared with third parties“ (beide gelesen am 23. Dezember 20
+- Der Datenschutz hängt hier vom Modus ab, nicht von der App als Ganzes: Laut Liquid AI sendet der On-Device-Chat Ihre Nachrichteninhalte designbedingt nicht vom Gerät; PromptQuorum hat das nicht überprüft. Der OpenRouter-Modus sendet Nachrichteninhalte an OpenRouter und den von Ihnen gewählten Modell
+- Für den On-Device-Modus ist kein Konto nötig; die Store-Labels von Liquid AI geben an, dass die App keine Daten erhebt
+- Die Datenschutzerklärung von Liquid AI (zuletzt aktualisiert am 30. September 2026, gelesen am 23. Dezember 2026) beschreibt Daten und Werkzeuge – darunter Google Analytics, PostHog und Session Replay – für die Dienste allgemein; ihr Text nennt Apollo nicht, PromptQuorum konnte daher nicht erkennen,
+- Version 2.3.5 hat Ordner mit eigenen Anweisungen ergänzt, die geräteübergreifend synchronisiert werden; die von PromptQuorum gelesenen Quellen sagen nicht, wo diese synchronisierten Daten gespeichert werden
+- **Liquid Apollo wird von [Liquid AI, Inc.](https://www.liquid.ai/) entwickelt, die auch die im On-Device-Modus der App genutzte LFM-Modellfamilie sowie das LEAP SDK entwickelt, das ihre Dokumentation inzwischen als veraltet führt.** Die Pressemitteilung von Liquid AI vom 15. Juli 2025 sagt, das Unte
+- Entwickelt außerdem: die LFM-Modellfamilie und das LEAP SDK (in der Dokumentation als veraltet geführt)
+- Liquid AI stellt Apollo sowohl als Chat-App für Endnutzer als auch als Schaufenster für die eigenen Modelle dar; bewerten Sie es daher als Endnutzer-App. Wenn Sie ein Toolkit für eine eigene App auswählen, lesen Sie zuerst die aktuelle Dokumentation von Liquid AI, denn das LEAP SDK ist als veraltet 
+- Die kleinen Modelle von Liquid AI laufen nach dem Download vollständig offline – für den lokalen Chat ist kein Internet nötig.
+- Diese Modelle sind bewusst klein (das LFM3-Textmodell hat 1,7 Mrd. Parameter), und Liquid AI sagt selbst, größere Modelle seien bei agentischem Coding und Wissen weiterhin überlegen.
+- Modelle wie GPT-6.2 Sol oder Llama 4 Scout über dieselbe Oberfläche erreichen wie den lokalen Chat.
+- Hybrid: On-Device-Modelle von Liquid AI + OpenRouter-Cloud + Custom-Backend
+- Eigene App von Liquid AI: On-Device-Modelle, mit OpenRouter und Custom-Backends als Hauptfunktionen statt Randfällen
+- Kein Cloud-Modus in der Beschreibung des Eintrags
+- Laut Eintrag On-Device- und Offline-Nutzung; einmalig bezahlt statt kostenlos
+- Lokale Modelle, laut Eintrag plus optionale Cloud-KI mit Pro
+- Kostenlos, mit optionalem Pro-Abo
+- Kostenloser Download; laut Eintrag optionale Cloud-KI mit Pro, also nicht strikt ohne Cloud
+- 22,99 € einmalig, plus In-App-Käufe
+- Kostenlos, mit optionalen Trinkgeld-Käufen
+- Strukturell am nächsten am Custom-Backend-Modus von Liquid Apollo; der Eintrag nennt keinen Cloud-Modus wie OpenRouter
+- Die Preise sind App-Store-Preise aus dem deutschen Store, gelesen am 23. Dezember 2026; sie ändern sich unabhängig von dieser Seite. Auch Plattform- und Funktionsangaben zu Apps von Dritten ändern sich, prüfen Sie daher vor einer Entscheidung die aktuellen Angaben im jeweiligen Eintrag.
+- **Leser, die die eigenen On-Device-Modelle von Liquid AI auf dem Telefon ausprobieren möchten.** Liquid Apollo ist ein Weg ohne Programmierung, die LFM-Modelle auszuprobieren, bevor Sie ein Toolkit für ein eigenes Projekt wählen; lesen Sie zuerst die Dokumentation von Liquid AI, denn das LEAP SDK is
+- **Nutzer, die mit einem OpenRouter-API-Schlüssel umgehen können.** Wenn Sie bereits ein OpenRouter-Konto haben, gibt Ihnen der OpenRouter-Modus von Liquid Apollo von einem mobilen Client aus Zugriff auf Modelle wie GPT-6.2 Sol und Llama 4 Scout.
+- **Leser, die eine strikt rein lokale App ganz ohne Cloud-Option wollen.** Der OpenRouter-Modus von Liquid Apollo ist ein ausgewiesenes Merkmal der App, ob Sie ihn je aktivieren oder nicht. [Private LLM](/de/power-local-llm/private-llm-review) passt womöglich besser: Die App-Store-Beschreibung (geles
+- **Leser, die annehmen, „läuft auf dem Gerät“ bedeute, dass jeder Modus offline ist.** Nur der On-Device-Modus ist offline; die Modi OpenRouter und Custom-Backend benötigen designbedingt beide eine Netzwerkverbindung.
+- **Leser, die ohne OpenRouter oder eigenen Server die Fähigkeiten großer Modelle wollen.** Die On-Device-Modelle sind klein (das LFM3-Textmodell hat 1,7 Mrd. Parameter), und Liquid AI sagt selbst, größere Modelle seien bei agentischem Coding und Wissen weiterhin überlegen; für solche Aufgaben bleiben
+- Der On-Device-Modus von Liquid Apollo ist offline, aber dieselbe App enthält auch OpenRouter- und Custom-Backend-Modi, die eine Netzwerkverbindung benötigen. Prüfen Sie, welcher Modus aktiv ist, bevor Sie annehmen, dass eine Unterhaltung das Gerät nie verlassen hat.
+- Fehler 3: Die On-Device-Modelle für ebenbürtig mit GPT-6.2 Sol oder Llama 4 Scout halten
+- Die LFM3-Ankündigung von Liquid AI selbst sagt, größere Modelle seien bei agentischem Coding und Wissen weiterhin überlegen, wo es auf die Größe ankommt. Die On-Device-Modelle sind auf Geschwindigkeit und geringe Größe ausgelegt, nicht als Ersatz für die gehosteten Modelle, die der OpenRouter-Modus 
+- Fehler 4: Annehmen, die Android- und iOS-Einträge beschrieben dieselben Funktionen
+- Die App-Store-Beschreibung nennt OpenRouter und Custom-Backends; die Beschreibung bei Google Play (gelesen am 23. Dezember 2026) beschreibt On-Device-Modelle und nennt beides nicht. Prüfen Sie, welche Modi der Build Ihrer Plattform bietet, bevor Sie identisches Verhalten annehmen.
+- Nein. Im On-Device-Modus führt Liquid Apollo die kleinen Modelle von Liquid AI nach dem Download vollständig offline aus. Dieselbe App hat aber auch einen OpenRouter-Cloud-Modus und einen Custom-Backend-Modus, die beide eine Internet- oder Netzwerkverbindung benötigen. Nur der On-Device-Modus ist of
+- LEAP (Liquid Edge-AI Platform) war das Entwickler-SDK von Liquid AI, um kleine Sprachmodelle auf Telefonen und anderen Edge-Geräten auszuführen. Die Dokumentation von Liquid AI (gelesen am 23. Dezember 2026) führt das LEAP SDK als veraltet und verweist neue Projekte auf llama.cpp, während die Store-
+- Laut den App-Store-Versionshinweisen zu 2.3.0 (2. November 2026) bringt Apollo 2.3 LFM3, die neueste Generation der On-Device-Modelle von Liquid AI; welche Größen die Liste in der App zeigt, hat PromptQuorum nicht bestätigt. Frühere Versionen boten LFM2-Modelle (350M, 700M, 1.2B und 2.6B Parameter),
+- Damit fügen Sie Ihren eigenen OpenRouter-API-Schlüssel in die App ein, um über das Internet gehostete Modelle wie GPT-6.2 Sol oder Llama 4 Scout (ein Open-Weights-Modell unter der Llama 4 Community License Agreement) zu erreichen. Dieser Modus erfordert eine Internetverbindung und hat nichts mit den
+- Liquid AI, Inc., die auch die im On-Device-Modus genutzten LFM-Modelle entwickelt. Die Datenschutzerklärung nennt eine Adresse in Cambridge, Massachusetts, und die Pressemitteilung vom 15. Juli 2025 sagt, das Unternehmen habe Liquid Apollo, entworfen von Aaron Ng, übernommen (beides gelesen am 23. D
+- Das Datenschutzlabel von Liquid Apollo im App Store (Angabe des Entwicklers) besagt, dass Liquid AI keine Daten aus der App erhebt, der Abschnitt zur Datensicherheit bei Google Play nennt „No data collected“, und der lokale Modus braucht kein Konto (alles gelesen am 23. Dezember 2026). Diese Angabe 
+- Nicht ideal. Der OpenRouter-Modus von Liquid Apollo ist ein ausgewiesenes Merkmal, auch wenn Sie ihn nie einschalten. [Private LLM](/de/power-local-llm/private-llm-review) beschreibt in der App-Store-Beschreibung (gelesen am 23. Dezember 2026) On-Device- und Offline-Nutzung und nennt keinen Cloud-Mo
+- Wie funktioniert der Zugriff über das Internet vom iPhone auf meinen LM-Studio- oder Ollama-Server, wenn ich nicht zu Hause bin?
+- Welche Lizenz gilt für die LFM3-Modelle, und beschränkt sie die kommerzielle Nutzung?
+- Die Modellkarte von LFM3-1.7B nennt die LFM Open License v1.0. Laut dem Lizenztext von Liquid AI (gelesen am 23. Dezember 2026) basiert sie auf Apache 2.0 und lizenziert keine kommerzielle Nutzung durch juristische Personen mit einem Jahresumsatz ab 10 Millionen US-Dollar, die sich an sales@liquid.a
+- Funktioniert Liquid Apollo auf Japanisch, Koreanisch oder Deutsch?
+- Die Oberfläche der App ist nur auf Englisch: Die App-Store-Seite nennt in den Stores der USA, Japans, Koreas und Deutschlands Englisch als einzige Sprache (gelesen am 23. Dezember 2026). Die Modellkarte von LFM3-1.7B nennt 16 Sprachen, darunter Japanisch, Koreanisch und Deutsch; ein Chat darin liegt
+- Wann hat Liquid Apollo zuletzt ein Update erhalten?
+- Google Play nannte es als aktualisiert am 22. Dezember 2026, und der App Store führt Version 2.3.5 vom 21. Dezember 2026 (beides gelesen am 23. Dezember 2026). Das liegt weniger als drei Monate vor dem Datum dieser Seite, daher gilt keine Warnung vor einem verwaisten Projekt; die Version 2.3.0 mit L
+- Liquid Apollo ist eine Hybrid-App, und die App-Store-Beschreibung sagt das selbst, indem sie OpenRouter und Custom-Backend als Funktionen nennt. Der On-Device-Modus ist ein kostenloser Weg, die kleinen Modelle von Liquid AI offline auszuführen; laut Versionshinweisen sind es jetzt die LFM3-Generatio
+- [Liquid Apollo im App Store](https://apps.apple.com/de/app/liquid-apollo/id6448019325) – Version 2.3.5, Versionshinweise, Bewertung, Preis, Plattformanforderungen, Datenschutzlabel und vollständige App-Beschreibung, gelesen am 23. Dezember 2026.
+- [Liquid Apollo bei Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=de) – Android-Verfügbarkeit, Datum der letzten Aktualisierung (22. Dezember 2026) und Abschnitt zur Datensicherheit, gelesen am 23. Dezember 2026.
+- [Liquid AI](https://www.liquid.ai/) – Unternehmenswebsite, gelesen am 23. Dezember 2026.
+- [LEAP-SDK-Überblick](https://docs.liquid.ai/deployment/on-device/sdk/overview) – Dokumentation von Liquid AI, die das LEAP SDK als veraltet führt, gelesen am 23. Dezember 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) – Pressemitteilung von Liquid AI vom 15. Juli 2025 einschließlich der Übernahme von Liquid Apollo, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung von Liquid AI](https://www.liquid.ai/privacy-policy) – Angaben zur Datenverarbeitung bei den Diensten von Liquid AI (zuletzt aktualisiert am 30. September 2026), gelesen am 23. Dezember 2026.
+- [OpenRouter](https://openrouter.ai/) – der Drittanbieter-Dienst, mit dem der OpenRouter-Modus von Liquid Apollo sich verbindet, einschließlich der Modellseite, gelesen am 23. Dezember 2026.
+- [LFM3-Ankündigung](https://www.liquid.ai/blog/lfm3) – Beitrag von Liquid AI vom 27. Oktober 2026 zur Modellfamilie, zum Benchmark-Vergleich und zu Größenangaben, gelesen am 23. Dezember 2026.
+- [Modellkarte LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) – Lizenzname, unterstützte Sprachen und angegebene Einschränkungen, gelesen am 23. Dezember 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) – Lizenztext einschließlich der Jahresumsatzgrenze, gelesen am 23. Dezember 2026.
+- [Deprecation-Seite von Liquid AI](https://docs.liquid.ai/lfm/help/deprecations) – veraltete LFM2-Modelle und ihre Nachfolger, gelesen am 23. Dezember 2026.
+- [Nutzungsbedingungen von Liquid AI](https://www.liquid.ai/terms-conditions) – die in den Bedingungen genannte Gesellschaft (zuletzt aktualisiert am 30. September 2026), gelesen am 23. Dezember 2026.
+- App-Store-Einträge von [Private LLM](https://apps.apple.com/de/app/id6448106860), [Layla](https://apps.apple.com/de/app/id6456886656), [Enclave AI](https://apps.apple.com/de/app/id6476614556) und [Arbiter](https://apps.apple.com/de/app/id6747954532) – Preise und Angaben zu Cloud-Funktionen für die V
+- [Private LLM Rezension](/de/power-local-llm/private-llm-review) – eine On-Device-Alternative, deren App-Store-Beschreibung keinen Cloud-Modus nennt.
+- [Enclave AI Rezension](/de/power-local-llm/enclave-ai-review) – eine kostenlose Apple-App, die laut Eintrag optionale Cloud-KI mit einem Pro-Abo bietet.
+- Avis sur Liquid Apollo : modèles Liquid AI sur l\'appareil, plus cloud optionnel
+- Avis sur Liquid Apollo : ce qui est vraiment local
+- Liquid Apollo, développée par [Liquid AI, Inc.](https://www.liquid.ai/), est une application de chat gratuite pour iPhone, iPad, Mac, Apple Vision et Android. Elle n\'est pas une application uniquement locale : en plus du chat sur l\'appareil avec les petits modèles de Liquid AI, elle propose une co
+- Avis sur Liquid Apollo : appli hybride gratuite avec modèles Liquid AI sur l\'appareil, cloud OpenRouter optionnel et backends perso. Ce qui reste local.
+- Avis sur Liquid Apollo : appli gratuite pour iPhone, Mac et Android qui exécute les modèles de Liquid AI sur l\'appareil et se connecte aussi à des modèles cloud OpenRouter et à des backends auto-hébergés. Ce qui reste sur l\'appareil.
+- **Liquid Apollo est une appli de chat hybride gratuite, pas uniquement locale. Son mode sur appareil exécute les petits modèles de Liquid AI hors ligne ; ses modes OpenRouter et backend personnalisé envoient les messages par le réseau. Seul le mode sur appareil les garde chez vous.**
+- En partie. Le mode sur appareil de Liquid Apollo exécute les propres petits modèles de Liquid AI sans connexion Internet une fois un modèle téléchargé ; les notes de version 2.3.0 de l\'App Store (2 novembre 2026) indiquent qu\'il s\'agit désormais de la génération LFM3. La même application propose 
+- Mode sur appareil : petits modèles propres à Liquid AI (LFM3 selon les notes de la version 2.3.0), hors ligne une fois téléchargés ; PromptQuorum n\'a pas confirmé quelles tailles l\'application liste
+- Mode OpenRouter : nécessite votre propre clé API OpenRouter et une connexion Internet ; atteint des modèles hébergés comme GPT-6.2 Sol ou Llama 4 Scout, selon le catalogue d\'OpenRouter
+- Version 2.3.5 (App Store, publiée le 21 décembre 2026 ; fiche Google Play mise à jour le 22 décembre 2026), 4,5 sur 5 pour 703 évaluations ; les deux fiches lues le 23 décembre 2026
+- Mode local : modèles LFM et LEAP
+- Liquid Apollo est une application gratuite pour iPhone, iPad, Mac, Apple Vision et Android qui exécute les propres petits modèles de Liquid AI sur l\'appareil et se connecte aussi — comme fonction mise en avant, non cachée — à des modèles cloud via OpenRouter et à des backends LM Studio ou Ollama au
+- Mode sur appareil : petits modèles propres à Liquid AI (LFM3 selon les notes de la version 2.3.0) — hors ligne une fois téléchargés, aucun compte requis
+- Mode OpenRouter : atteint des modèles hébergés comme GPT-6.2 Sol ou Llama 4 Scout — nécessite votre propre clé API OpenRouter et une connexion Internet
+- Version 2.3.5 sur l\'App Store (publiée le 21 décembre 2026), 4,5 sur 5 pour 703 évaluations, âge minimum 13 ans ; la fiche Google Play a été mise à jour le 22 décembre 2026, donc aucun avertissement de projet inactif ne s\'applique
+- Développeur : Liquid AI, Inc. (adresse indiquée dans sa politique de confidentialité : Cambridge, Massachusetts), qui développe aussi la famille de modèles LFM utilisée par le mode sur appareil
+- Cet avis s\'appuie sur les fiches App Store et Google Play de Liquid Apollo, le site, la documentation et les communiqués de Liquid AI, ainsi que la fiche du modèle LFM3 publiée par Liquid AI, le tout lu le 23 décembre 2026. PromptQuorum n\'a pas mesuré de façon indépendante la vitesse d\'inférence 
+- Modèles locaux : modèles sur appareil propres à Liquid AI ; les fiches des stores indiquent « powered by LEAP, a Liquid AI product » et les notes de la version 2.3.0 citent LFM3
+- Prise en charge d\'OpenRouter : apportez votre propre clé API OpenRouter pour atteindre des modèles hébergés, par exemple GPT-6.2 Sol ou Llama 4 Scout
+- Versions 2.3.0 à 2.3.5 (notes de version de l\'App Store, lues le 23 décembre 2026) : modèles LFM3 et moteur sur appareil mis à niveau dans la 2.3.0 (2 novembre 2026), fenêtre de contexte plus large pour les modèles sur appareil et pièces jointes image pour les modèles de vision sur backends personn
+- Dernière mise à jour en amont : 22 décembre 2026 (fiche Google Play, lue le 23 décembre 2026) ; l\'App Store indique la version 2.3.5 du 21 décembre 2026. Cela date de moins de trois mois, donc aucun avertissement de projet inactif ne s\'applique
+- Le communiqué de lancement de Liquid AI du 15 juillet 2025 (lu le 23 décembre 2026) décrit LEAP comme un SDK pour les autres développeurs d\'applications et indique que Liquid AI a acquis Liquid Apollo, conçue par Aaron Ng, et l\'a considérablement fait évoluer ; son article de lancement présente Ap
+- [App Store](https://apps.apple.com/fr/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/fr/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/fr/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=fr)
+- Pour un usage uniquement sur appareil, la configuration s\'arrête au téléchargement d\'un modèle depuis l\'application. Le mode OpenRouter exige en plus de créer votre propre compte sur [OpenRouter](https://openrouter.ai/) et de générer une clé API ; le mode backend personnalisé exige en plus un ser
+- Mode local : modèles LFM et LEAP
+- **Le mode sur appareil de Liquid Apollo exécute de petits modèles de la famille LFM de Liquid AI, et ses fiches de store décrivent toujours la prise en charge locale comme « powered by LEAP, a Liquid AI product ».** Les notes de la version 2.3.0 (2 novembre 2026) indiquent « Apollo 2.3 brings LFM3 »
+- **LFM3 est une famille de modèles d\'environ 2 milliards de paramètres, selon l\'annonce de Liquid AI du 27 octobre 2026 ; son modèle texte, LFM3-1.7B, offre une fenêtre de contexte de 256K tokens et tient dans environ 1 Go en quantification 4 bits.** Dans la comparaison de Liquid AI avec Qwen3.5-9B
+- Génération actuelle : LFM3 selon les notes de la version 2.3.0 ; PromptQuorum n\'a pas confirmé quelles tailles le sélecteur de modèle de l\'application liste
+- Génération précédente : LFM2-350M, LFM2-700M, LFM2-1.2B et LFM2-2.6B ; la page d\'obsolescence de Liquid AI (lue le 23 décembre 2026) les indique comme remplacés par LFM2.5-350M, LFM2.5-1.2B-Instruct et LFM3-1.7B, et précise que les modèles obsolètes restent téléchargeables sur Hugging Face mais ne 
+- Moteur : la documentation de Liquid AI (lue le 23 décembre 2026) classe le SDK LEAP comme obsolète, il « no longer receives new releases », et les nouveaux projets devraient utiliser llama.cpp ; les fiches des stores disent toujours « powered by LEAP », et PromptQuorum n\'a trouvé aucune indication 
+- Empreinte : l\'article de lancement de Liquid AI de juillet 2025 indiquait que ses plus petits modèles tournent avec 300 Mo seulement sur des appareils dotés d\'au moins 4 Go de RAM ; ce chiffre date de l\'ère LFM2, et le modèle texte LFM3 tiendrait dans environ 1 Go en 4 bits
+- Licence : la fiche du modèle LFM3-1.7B cite la LFM Open License v1.0, basée sur Apache 2.0 et qui, d\'après son texte (lu le 23 décembre 2026), ne concède pas l\'usage commercial aux entités juridiques dont le chiffre d\'affaires annuel atteint 10 millions de dollars américains ou plus ; voir la FAQ
+- La taille de modèle et la quantification chargées par défaut, et la variante la plus performante sur un téléphone donné, sont déterminées par le sélecteur de modèle de Liquid Apollo et peuvent changer d\'une mise à jour à l\'autre : consultez la liste actuelle dans l\'application plutôt que de suppo
+- Une fois une clé API OpenRouter collée dans Liquid Apollo, l\'application peut atteindre « nearly every model » disponible via OpenRouter, selon sa propre fiche, qui cite Meta Llama 3 et ChatGPT-4 d\'OpenAI comme exemples. La page des modèles d\'OpenRouter (lue le 23 décembre 2026) liste des modèles
+- Atteint des modèles hébergés comme GPT-6.2 Sol et Llama 4 Scout, selon le catalogue actuel d\'OpenRouter ; la version 2.3.5 a ajouté les prix et détails OpenRouter au sélecteur de modèle, selon ses notes de version
+- Si garder chaque message sur l\'appareil est une exigence stricte, n\'activez pas le mode OpenRouter : utilisez uniquement le mode sur appareil de Liquid Apollo, ou choisissez une application dont la fiche ne décrit aucun mode cloud, comme [Private LLM](/fr/power-local-llm/private-llm-review) (sa de
+- **Le troisième mode de Liquid Apollo se connecte à un serveur LLM auto-hébergé que vous exploitez vous-même, avec des outils comme [LM Studio](https://lmstudio.ai/) ou [Ollama](https://ollama.com/), et la description de l\'application présente cela comme la création de « your own private ChatGPT-lik
+- La fiche App Store d\'Arbiter (lue le 23 décembre 2026) décrit une connexion similaire, sur le réseau local, d\'un client téléphone à LM Studio ou Ollama
+- Local (modèles Liquid AI)
+- Listée comme compatible ; PromptQuorum n\'a pas testé l\'expérience Vision Pro
+- La fiche Google Play (mise à jour le 22 décembre 2026, 4,8 étoiles pour 165 avis et plus de 10 000 téléchargements, lue le 23 décembre 2026) décrit des modèles sur appareil, dont la saisie d\'images pour les modèles LFM2-VL ; contrairement à la fiche App Store, elle ne mentionne ni OpenRouter ni les
+- Liquid Apollo n\'a pas de version de bureau pour Windows ou Linux. Pour une configuration de backend personnalisé sur un PC Windows ou Linux, le serveur LM Studio ou Ollama peut tourner sur ces plateformes même si le client Liquid Apollo ne le peut pas. La fiche App Store propose l\'anglais comme se
+- **L\'étiquette de confidentialité de Liquid Apollo sur l\'App Store, déclarée par le développeur, indique que Liquid AI ne collecte aucune donnée via l\'application, et la section sur la sécurité des données de Google Play indique de même « No data collected » et « No data shared with third parties 
+- La confidentialité dépend ici du mode, non de l\'application dans son ensemble : par conception, selon Liquid AI, le chat sur appareil n\'envoie pas le contenu de vos messages hors de l\'appareil ; PromptQuorum ne l\'a pas vérifié. Le mode OpenRouter envoie le contenu des messages à OpenRouter et au
+- Aucun compte requis pour le mode sur appareil ; les étiquettes de Liquid AI sur les stores déclarent que l\'application ne collecte aucune donnée
+- La politique de confidentialité de Liquid AI (dernière mise à jour le 30 septembre 2026, lue le 23 décembre 2026) décrit des données et des outils — dont Google Analytics, PostHog et la relecture de sessions — pour ses services en général ; son texte ne nomme pas Apollo, PromptQuorum n\'a donc pas p
+- La version 2.3.5 a ajouté des dossiers avec leurs propres instructions, synchronisés entre appareils ; les sources lues par PromptQuorum n\'indiquent pas où ces données synchronisées sont stockées
+- **Liquid Apollo est développée par [Liquid AI, Inc.](https://www.liquid.ai/), qui développe aussi la famille de modèles LFM utilisée par le mode sur appareil et le SDK LEAP, que sa documentation classe désormais comme obsolète.** Le communiqué de Liquid AI du 15 juillet 2025 indique que la société a
+- Développe aussi : la famille de modèles LFM et le SDK LEAP (classé comme obsolète dans sa documentation)
+- Liquid AI présente Apollo à la fois comme une application de chat grand public et comme une vitrine de ses modèles ; il vaut donc la peine de l\'évaluer comme application pour utilisateurs finaux. Si vous choisissez une boîte à outils pour créer votre propre application, consultez d\'abord la docume
+- Les petits modèles de Liquid AI fonctionnent entièrement hors ligne une fois téléchargés : aucun Internet n\'est nécessaire pour le chat local.
+- Ces modèles sont petits par conception (le modèle texte LFM3 compte 1,7 milliard de paramètres), et Liquid AI dit elle-même que les modèles plus grands l\'emportent encore en codage agentique et en connaissances.
+- Atteindre des modèles comme GPT-6.2 Sol ou Llama 4 Scout depuis la même interface que le chat local.
+- Hybride : modèles Liquid AI sur appareil + cloud OpenRouter + backend personnalisé
+- Application de Liquid AI : modèles sur appareil, avec OpenRouter et les backends personnalisés comme fonctions mises en avant, pas comme cas marginaux
+- Aucun mode cloud dans la description de sa fiche
+- Usage sur appareil et hors ligne selon sa fiche ; payant en une fois plutôt que gratuit
+- Modèles locaux, plus IA cloud optionnelle avec Pro selon sa fiche
+- Gratuit, avec abonnement Pro optionnel
+- Téléchargement gratuit ; sa fiche propose une IA cloud optionnelle avec Pro, ce n\'est donc pas strictement une application sans cloud
+- 22,99 € en achat unique, plus achats intégrés
+- Gratuit, avec pourboires optionnels en achat intégré
+- Le plus proche structurellement du mode backend personnalisé de Liquid Apollo ; sa fiche ne mentionne aucun mode cloud de type OpenRouter
+- Les prix sont ceux de l\'App Store français, lus le 23 décembre 2026 ; ils évoluent indépendamment de cette page. Les plateformes et fonctions des applications tierces changent aussi : vérifiez les informations actuelles sur la fiche de chaque application avant de décider.
+- **Les lecteurs qui veulent essayer sur un téléphone les modèles sur appareil de Liquid AI.** Liquid Apollo permet d\'essayer les modèles LFM sans coder, avant de choisir une boîte à outils pour un projet distinct ; consultez d\'abord la documentation de Liquid AI, car le SDK LEAP est classé comme ob
+- **Les utilisateurs à l\'aise avec une clé API OpenRouter.** Si vous avez déjà un compte OpenRouter, le mode OpenRouter de Liquid Apollo donne accès à des modèles comme GPT-6.2 Sol et Llama 4 Scout depuis un client mobile.
+- **Les lecteurs qui veulent une application strictement locale, sans aucune option cloud.** Le mode OpenRouter de Liquid Apollo est une fonction annoncée de l\'application, que vous l\'activiez ou non. [Private LLM](/fr/power-local-llm/private-llm-review) peut mieux convenir : sa description App Stor
+- **Les lecteurs qui supposent que « fonctionne sur l\'appareil » signifie que tous les modes sont hors ligne.** Seul le mode sur appareil est hors ligne ; les modes OpenRouter et backend personnalisé exigent tous deux une connexion réseau par conception.
+- **Les lecteurs qui veulent la puissance de grands modèles sans configurer OpenRouter ni un serveur auto-hébergé.** Les modèles sur appareil sont petits (le modèle texte LFM3 compte 1,7 milliard de paramètres) et Liquid AI dit elle-même que les modèles plus grands l\'emportent encore en codage agenti
+- Le mode sur appareil de Liquid Apollo fonctionne hors ligne, mais la même application propose aussi des modes OpenRouter et backend personnalisé qui exigent une connexion réseau. Vérifiez quel mode est actif avant de supposer qu\'une conversation n\'a jamais quitté l\'appareil.
+- Erreur 3 : traiter les modèles sur appareil comme comparables à GPT-6.2 Sol ou Llama 4 Scout
+- L\'annonce LFM3 de Liquid AI elle-même dit que les modèles plus grands l\'emportent encore en codage agentique et en connaissances, là où la taille compte le plus. Les modèles sur appareil sont conçus pour la vitesse et la petite taille, pas pour remplacer les modèles hébergés accessibles via le mod
+- Erreur 4 : supposer que les fiches Android et iOS décrivent les mêmes fonctions
+- La description de l\'App Store mentionne OpenRouter et les backends personnalisés ; celle de Google Play (lue le 23 décembre 2026) décrit des modèles sur appareil et ne les mentionne pas. Vérifiez quels modes propose la version de votre plateforme avant de supposer un comportement identique.
+- Non. Dans son mode sur appareil, Liquid Apollo exécute les petits modèles de Liquid AI entièrement hors ligne une fois téléchargés. Mais la même application a aussi un mode cloud OpenRouter et un mode backend personnalisé, qui exigent tous deux une connexion Internet ou réseau. Seul le mode sur appa
+- LEAP (Liquid Edge-AI Platform) était le SDK de Liquid AI pour exécuter de petits modèles de langage sur des téléphones et autres appareils edge. La documentation de Liquid AI (lue le 23 décembre 2026) classe le SDK LEAP comme obsolète et oriente les nouveaux projets vers llama.cpp, tandis que les fi
+- Selon les notes de version 2.3.0 de l\'App Store (2 novembre 2026), Apollo 2.3 apporte LFM3, la dernière génération de modèles sur appareil de Liquid AI ; PromptQuorum n\'a pas confirmé quelles tailles la liste dans l\'application affiche. Les versions antérieures proposaient des modèles LFM2 (350M,
+- Il permet de coller votre propre clé API OpenRouter dans l\'application pour atteindre via Internet des modèles hébergés, comme GPT-6.2 Sol ou Llama 4 Scout (un modèle à poids ouverts sous la Llama 4 Community License Agreement). Ce mode exige une connexion Internet et n\'a aucun lien avec les modèl
+- Liquid AI, Inc., qui développe aussi les modèles LFM utilisés par le mode sur appareil. Sa politique de confidentialité indique une adresse à Cambridge, Massachusetts, et son communiqué du 15 juillet 2025 dit qu\'elle a acquis Liquid Apollo, conçue par Aaron Ng (les deux lus le 23 décembre 2026).
+- L\'étiquette de confidentialité de Liquid Apollo sur l\'App Store (déclarée par le développeur) indique que Liquid AI ne collecte aucune donnée via l\'application, la section sur la sécurité des données de Google Play indique « No data collected », et le mode local ne demande aucun compte (le tout l
+- Pas idéalement. Le mode OpenRouter de Liquid Apollo est une fonction annoncée même si vous ne l\'activez jamais. [Private LLM](/fr/power-local-llm/private-llm-review) décrit un usage sur appareil et hors ligne et ne mentionne aucun mode cloud dans sa description App Store (lue le 23 décembre 2026) ;
+- Quelle licence couvre les modèles LFM3, et limite-t-elle l\'usage commercial ?
+- La fiche du modèle LFM3-1.7B cite la LFM Open License v1.0. Selon le texte de licence de Liquid AI (lu le 23 décembre 2026), elle est basée sur Apache 2.0 et ne concède pas l\'usage commercial aux entités juridiques dont le chiffre d\'affaires annuel atteint 10 millions de dollars américains ou plus
+- Liquid Apollo fonctionne-t-elle en japonais, en coréen ou en allemand ?
+- L\'interface de l\'application est uniquement en anglais : sa fiche App Store propose l\'anglais comme seule langue sur les boutiques des États-Unis, du Japon, de Corée et d\'Allemagne (lue le 23 décembre 2026). La fiche du modèle LFM3-1.7B liste 16 langues, dont le japonais, le coréen et l\'alleman
+- Quand Liquid Apollo a-t-elle reçu sa dernière mise à jour ?
+- Google Play indiquait une mise à jour le 22 décembre 2026, et l\'App Store liste la version 2.3.5 publiée le 21 décembre 2026 (les deux lus le 23 décembre 2026). C\'est moins de trois mois avant la date de cette page, donc aucun avertissement de projet inactif ne s\'applique ; la version 2.3.0 avec 
+- Liquid Apollo est une application hybride, et sa propre description App Store le dit en citant les modes OpenRouter et backend personnalisé comme fonctions. Son mode sur appareil est un moyen gratuit d\'exécuter hors ligne les petits modèles de Liquid AI ; selon les notes de version, il s\'agit déso
+- [Liquid Apollo sur l\'App Store](https://apps.apple.com/fr/app/liquid-apollo/id6448019325) — version 2.3.5, notes de version, note, prix, configuration requise, étiquette de confidentialité et description complète, lus le 23 décembre 2026.
+- [Liquid Apollo sur Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=fr) — disponibilité Android, date de dernière mise à jour (22 décembre 2026) et section sur la sécurité des données, lues le 23 décembre 2026.
+- [Liquid AI](https://www.liquid.ai/) — site de l\'entreprise, lu le 23 décembre 2026.
+- [Présentation du SDK LEAP](https://docs.liquid.ai/deployment/on-device/sdk/overview) — documentation de Liquid AI qui classe le SDK LEAP comme obsolète, lue le 23 décembre 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — communiqué de Liquid AI du 15 juillet 2025, dont l\'acquisition de Liquid Apollo, lu le 23 décembre 2026.
+- [Politique de confidentialité de Liquid AI](https://www.liquid.ai/privacy-policy) — traitement des données pour les services de Liquid AI (dernière mise à jour le 30 septembre 2026), lue le 23 décembre 2026.
+- [OpenRouter](https://openrouter.ai/) — le service tiers auquel se connecte le mode OpenRouter de Liquid Apollo, y compris sa page des modèles, lu le 23 décembre 2026.
+- [Annonce LFM3](https://www.liquid.ai/blog/lfm3) — article de Liquid AI du 27 octobre 2026 sur la famille de modèles, la comparaison de benchmarks et les remarques sur la taille, lu le 23 décembre 2026.
+- [Fiche du modèle LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) — nom de la licence, langues prises en charge et limites indiquées, lues le 23 décembre 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) — texte de la licence, y compris le seuil de chiffre d\'affaires annuel, lu le 23 décembre 2026.
+- [Page d\'obsolescence de Liquid AI](https://docs.liquid.ai/lfm/help/deprecations) — modèles LFM2 obsolètes et leurs remplaçants, lue le 23 décembre 2026.
+- [Conditions d\'utilisation de Liquid AI](https://www.liquid.ai/terms-conditions) — la société désignée dans les conditions (dernière mise à jour le 30 septembre 2026), lues le 23 décembre 2026.
+- Fiches App Store de [Private LLM](https://apps.apple.com/fr/app/id6448106860), [Layla](https://apps.apple.com/fr/app/id6456886656), [Enclave AI](https://apps.apple.com/fr/app/id6476614556) et [Arbiter](https://apps.apple.com/fr/app/id6747954532) — prix et mentions des fonctions cloud pour le tableau
+- [Avis sur Private LLM](/fr/power-local-llm/private-llm-review) — une alternative sur appareil dont la description App Store ne mentionne aucun mode cloud.
+- [Avis sur Enclave AI](/fr/power-local-llm/enclave-ai-review) — une application Apple gratuite qui propose, selon sa fiche, une IA cloud optionnelle avec un abonnement Pro.
+- Reseña de Liquid Apollo: modelos de Liquid AI en el dispositivo, más nube opcional
+- Reseña de la app Liquid Apollo: qué es local y qué no
+- Liquid Apollo, creada por [Liquid AI, Inc.](https://www.liquid.ai/), es una app de chat gratuita para iPhone, iPad, Mac, Apple Vision y Android. No es una app solo local: además del chat en el dispositivo con los modelos pequeños de Liquid AI, ofrece una conexión con OpenRouter (con tu propia clave 
+- Reseña de Liquid Apollo: app híbrida gratuita con modelos de Liquid AI en el dispositivo, nube OpenRouter opcional y backends propios. Qué queda en local.
+- Reseña de Liquid Apollo: app gratuita para iPhone, Mac y Android que ejecuta los modelos de Liquid AI en el dispositivo y también se conecta a modelos en la nube de OpenRouter y a backends propios. Qué se queda en tu dispositivo.
+- lfm3 modelo en el dispositivo
+- **Liquid Apollo es una app de chat híbrida y gratuita, no solo local. Su modo en el dispositivo ejecuta los modelos pequeños de Liquid AI sin conexión; sus modos OpenRouter y backend personalizado envían mensajes por la red. Solo el modo en el dispositivo los mantiene contigo.**
+- En parte. El modo en el dispositivo de Liquid Apollo ejecuta los modelos pequeños propios de Liquid AI sin conexión a internet una vez descargado un modelo; las notas de la versión 2.3.0 en la App Store (2 de noviembre de 2026) dicen que ahora son de la generación LFM3. La misma app tiene además un 
+- Modo en el dispositivo: modelos pequeños propios de Liquid AI (LFM3 según las notas de la versión 2.3.0), sin conexión una vez descargados; PromptQuorum no confirmó qué tamaños lista la app
+- Modo OpenRouter: requiere tu propia clave de API de OpenRouter y conexión a internet; llega a modelos alojados como GPT-6.2 Sol o Llama 4 Scout, según el catálogo de OpenRouter
+- Versión 2.3.5 (App Store, publicada el 21 de diciembre de 2026; ficha de Google Play actualizada el 22 de diciembre de 2026), 4,5 de 5 con 703 valoraciones; ambas fichas leídas el 23 de diciembre de 2026
+- Modo local: modelos LFM y LEAP
+- Liquid Apollo es una app gratuita para iPhone, iPad, Mac, Apple Vision y Android que ejecuta en el dispositivo los modelos pequeños propios de Liquid AI y que además —como función destacada, no oculta— se conecta a modelos en la nube mediante OpenRouter y a backends LM Studio u Ollama propios, así q
+- Modo en el dispositivo: modelos pequeños propios de Liquid AI (LFM3 según las notas de la versión 2.3.0): sin conexión una vez descargados, sin cuenta
+- Modo OpenRouter: llega a modelos alojados como GPT-6.2 Sol o Llama 4 Scout; requiere tu propia clave de API de OpenRouter y conexión a internet
+- Versión 2.3.5 en la App Store (publicada el 21 de diciembre de 2026), 4,5 de 5 con 703 valoraciones, clasificación de edad 13+; la ficha de Google Play se actualizó el 22 de diciembre de 2026, así que no corresponde ninguna advertencia de proyecto inactivo
+- Desarrollador: Liquid AI, Inc. (dirección en Cambridge, Massachusetts, según su política de privacidad), que también desarrolla la familia de modelos LFM usada en el modo en el dispositivo
+- Esta reseña se basa en las fichas de Liquid Apollo en la App Store y Google Play, el sitio, la documentación y los comunicados de Liquid AI y la ficha publicada del modelo LFM3 de Liquid AI, todo leído el 23 de diciembre de 2026. PromptQuorum no ha medido de forma independiente la velocidad de infer
+- Modelos locales: modelos propios de Liquid AI en el dispositivo; las fichas de las tiendas dicen «powered by LEAP, a Liquid AI product» y las notas de la versión 2.3.0 mencionan LFM3
+- Compatibilidad con OpenRouter: trae tu propia clave de API de OpenRouter para llegar a modelos alojados, por ejemplo GPT-6.2 Sol o Llama 4 Scout
+- Versiones 2.3.0 a 2.3.5 (notas de versión de la App Store, leídas el 23 de diciembre de 2026): modelos LFM3 y un motor en el dispositivo actualizado en la 2.3.0 (2 de noviembre de 2026), una ventana de contexto mayor para los modelos en el dispositivo y adjuntos de imagen para modelos de visión en b
+- Última actualización del proyecto: 22 de diciembre de 2026 (ficha de Google Play, leída el 23 de diciembre de 2026); la App Store indica la versión 2.3.5 del 21 de diciembre de 2026. Es de hace menos de tres meses, así que no corresponde ninguna advertencia de proyecto inactivo
+- El comunicado de lanzamiento de Liquid AI del 15 de julio de 2025 (leído el 23 de diciembre de 2026) describe LEAP como un SDK para otros desarrolladores de apps y dice que Liquid AI adquirió Liquid Apollo, diseñada por Aaron Ng, y la ha evolucionado sustancialmente; su artículo de lanzamiento descr
+- [App Store](https://apps.apple.com/es/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/es/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/es/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=es)
+- Para usar solo el modo en el dispositivo, la configuración termina al descargar un modelo desde la app. El modo OpenRouter requiere además crear tu propia cuenta en [OpenRouter](https://openrouter.ai/) y generar una clave de API; el modo de backend personalizado requiere además un servidor LM Studio
+- Modo local: modelos LFM y LEAP
+- **El modo en el dispositivo de Liquid Apollo ejecuta modelos pequeños de la familia LFM de Liquid AI, y sus fichas de las tiendas siguen describiendo la compatibilidad local como «powered by LEAP, a Liquid AI product».** Las notas de la versión 2.3.0 (2 de noviembre de 2026) dicen «Apollo 2.3 brings
+- **LFM3 es una familia de modelos de unos 2B de parámetros, según el anuncio de Liquid AI del 27 de octubre de 2026; su modelo de texto, LFM3-1.7B, tiene una ventana de contexto de 256K tokens y cabe en unos 1 GB con cuantización de 4 bits.** En la comparación propia de Liquid AI con Qwen3.5-9B, LFM3
+- Generación actual: LFM3 según las notas de la versión 2.3.0; PromptQuorum no confirmó qué tamaños lista el selector de modelos de la app
+- Generación anterior: LFM2-350M, LFM2-700M, LFM2-1.2B y LFM2-2.6B; la página de obsolescencia de Liquid AI (leída el 23 de diciembre de 2026) los lista como sustituidos por LFM2.5-350M, LFM2.5-1.2B-Instruct y LFM3-1.7B, y dice que los modelos obsoletos siguen descargables en Hugging Face pero no reci
+- Motor: la documentación de Liquid AI (leída el 23 de diciembre de 2026) lista el SDK de LEAP como obsoleto, «no longer receives new releases», y dice que los proyectos nuevos deberían usar llama.cpp; las fichas de las tiendas siguen diciendo «powered by LEAP» y PromptQuorum no encontró ninguna decla
+- Tamaño: el artículo de lanzamiento de Liquid AI de julio de 2025 decía que sus modelos más pequeños funcionan con solo 300 MB en dispositivos con 4 GB de RAM o más; esa cifra es de la era LFM2, y el modelo de texto LFM3 cabría en unos 1 GB a 4 bits
+- Licencia: la ficha del modelo LFM3-1.7B nombra la LFM Open License v1.0, basada en Apache 2.0 y que, según su texto (leído el 23 de diciembre de 2026), no licencia el uso comercial por parte de una entidad legal con ingresos anuales de 10 millones de dólares estadounidenses o más; consulta las pregu
+- El tamaño de modelo y la cuantización que se cargan por defecto, y qué variante rinde mejor en un teléfono concreto, se deciden en el selector de modelos de Liquid Apollo y pueden cambiar entre actualizaciones: consulta la lista actual en la app en lugar de suponer que una variante concreta viene po
+- Cuando pegas una clave de API de OpenRouter en Liquid Apollo, la app puede llegar a «nearly every model» disponible en OpenRouter, según su propia ficha, que nombra Meta Llama 3 y ChatGPT-4 de OpenAI como ejemplos. La página de modelos de OpenRouter (leída el 23 de diciembre de 2026) lista modelos a
+- Llega a modelos alojados como GPT-6.2 Sol y Llama 4 Scout, según el catálogo actual de OpenRouter; la versión 2.3.5 añadió precios y detalles de OpenRouter al selector de modelos, según sus notas de versión
+- Si mantener cada mensaje en el dispositivo es un requisito imprescindible, no actives el modo OpenRouter: usa solo el modo en el dispositivo de Liquid Apollo o elige una app cuya ficha no describa ningún modo en la nube, como [Private LLM](/es/power-local-llm/private-llm-review) (su descripción en l
+- **El tercer modo de Liquid Apollo se conecta a un servidor LLM propio que gestionas tú, con herramientas como [LM Studio](https://lmstudio.ai/) u [Ollama](https://ollama.com/), y la propia descripción de la app lo presenta como crear «your own private ChatGPT-like mobile app».** La versión 2.2.4 aña
+- La ficha de Arbiter en la App Store (leída el 23 de diciembre de 2026) describe una conexión similar en la red local de un cliente de teléfono con LM Studio u Ollama
+- Local (modelos de Liquid AI)
+- Listada como compatible; PromptQuorum no probó la experiencia en Vision Pro
+- La ficha de Google Play (actualizada el 22 de diciembre de 2026, 4,8 estrellas con 165 reseñas y más de 10 000 descargas, leída el 23 de diciembre de 2026) describe modelos en el dispositivo, incluida la entrada de imágenes para modelos LFM2-VL; a diferencia de la ficha de la App Store, no menciona 
+- Liquid Apollo no tiene versión de escritorio para Windows ni Linux. Para una configuración de backend personalizado en un PC con Windows o Linux, el servidor LM Studio u Ollama puede funcionar en esas plataformas aunque el cliente de Liquid Apollo no. La ficha de la App Store ofrece el inglés como ú
+- **La etiqueta de privacidad de Liquid Apollo en la App Store, declarada por el desarrollador, dice que Liquid AI no recopila ningún dato de la app, y la sección de seguridad de los datos de Google Play indica igualmente «No data collected» y «No data shared with third parties» (ambas leídas el 23 de
+- La privacidad depende aquí del modo, no de la app en su conjunto: por diseño, según Liquid AI, el chat en el dispositivo no envía el contenido de tus mensajes fuera del dispositivo; PromptQuorum no lo ha verificado. El modo OpenRouter envía el contenido de los mensajes a OpenRouter y al proveedor de
+- No hace falta cuenta para el modo en el dispositivo; las etiquetas de Liquid AI en las tiendas declaran que la app no recopila datos
+- La política de privacidad de Liquid AI (última actualización el 30 de septiembre de 2026, leída el 23 de diciembre de 2026) describe datos y herramientas —entre ellas Google Analytics, PostHog y reproducción de sesiones— para sus servicios en general; su texto no nombra Apollo, así que PromptQuorum 
+- La versión 2.3.5 añadió carpetas con instrucciones propias que se sincronizan entre dispositivos; las fuentes que leyó PromptQuorum no dicen dónde se almacenan esos datos sincronizados
+- **Liquid Apollo está desarrollada por [Liquid AI, Inc.](https://www.liquid.ai/), que también desarrolla la familia de modelos LFM usada en el modo en el dispositivo y el SDK de LEAP, que su documentación ya lista como obsoleto.** El comunicado de Liquid AI del 15 de julio de 2025 dice que la empresa
+- También desarrolla: la familia de modelos LFM y el SDK de LEAP (listado como obsoleto en su documentación)
+- Liquid AI presenta Apollo a la vez como app de chat para usuarios y como escaparate de sus modelos, así que conviene evaluarla como app para el usuario final. Si estás eligiendo un kit para crear tu propia app, consulta primero la documentación actual de Liquid AI, porque el SDK de LEAP figura como 
+- Los modelos pequeños de Liquid AI funcionan totalmente sin conexión una vez descargados: no hace falta internet para el chat local.
+- Estos modelos son pequeños por diseño (el modelo de texto de LFM3 tiene 1,7B de parámetros), y la propia Liquid AI dice que los modelos más grandes siguen ganando en programación agéntica y en conocimiento.
+- Llegar a modelos como GPT-6.2 Sol o Llama 4 Scout desde la misma interfaz que el chat local.
+- Híbrida: modelos de Liquid AI en el dispositivo + nube OpenRouter + backend personalizado
+- App propia de Liquid AI: modelos en el dispositivo, con OpenRouter y backends personalizados como funciones destacadas, no como casos marginales
+- Ningún modo en la nube en la descripción de su ficha
+- Uso en el dispositivo y sin conexión según su ficha; de pago único en lugar de gratis
+- Modelos locales, más IA en la nube opcional con Pro según su ficha
+- Gratis, con suscripción Pro opcional
+- Descarga gratuita; su ficha ofrece IA en la nube opcional con Pro, así que no es estrictamente una app sin nube
+- 22,99 € de pago único, más compras integradas
+- Gratis, con compras de propina opcionales
+- El más parecido estructuralmente al modo de backend personalizado de Liquid Apollo; su ficha no menciona ningún modo en la nube tipo OpenRouter
+- Los precios son los de la App Store de España, leídos el 23 de diciembre de 2026; cambian de forma independiente de esta página. Las plataformas y funciones de las apps de terceros también cambian, así que verifica los datos actuales en la ficha de cada app antes de decidir.
+- **Lectores que quieran probar en un teléfono los modelos en el dispositivo de Liquid AI.** Liquid Apollo es una forma sin código de probar los modelos LFM antes de elegir un kit para un proyecto aparte; consulta primero la documentación de Liquid AI, porque el SDK de LEAP figura como obsoleto.
+- **Usuarios que se manejan con una clave de API de OpenRouter.** Si ya tienes una cuenta de OpenRouter, el modo OpenRouter de Liquid Apollo da acceso a modelos como GPT-6.2 Sol y Llama 4 Scout desde un cliente móvil.
+- **Lectores que quieren una app estrictamente local, sin ninguna opción en la nube.** El modo OpenRouter de Liquid Apollo es una función anunciada de la app, lo actives o no. [Private LLM](/es/power-local-llm/private-llm-review) puede encajar mejor: su descripción en la App Store (leída el 23 de dici
+- **Lectores que suponen que «funciona en el dispositivo» significa que todos los modos son sin conexión.** Solo el modo en el dispositivo funciona sin conexión; los modos OpenRouter y backend personalizado requieren ambos conexión de red por diseño.
+- **Lectores que quieren la capacidad de un modelo grande sin configurar OpenRouter ni un servidor propio.** Los modelos en el dispositivo son pequeños (el modelo de texto de LFM3 tiene 1,7B de parámetros) y la propia Liquid AI dice que los modelos más grandes siguen ganando en programación agéntica y
+- El modo en el dispositivo de Liquid Apollo funciona sin conexión, pero la misma app incluye también los modos OpenRouter y backend personalizado, que requieren conexión de red. Comprueba qué modo está activo antes de suponer que una conversación nunca salió del dispositivo.
+- Error 3: tratar los modelos en el dispositivo como equivalentes a GPT-6.2 Sol o Llama 4 Scout
+- El propio anuncio de LFM3 de Liquid AI dice que los modelos más grandes siguen ganando en programación agéntica y en conocimiento, donde el tamaño importa más. Los modelos en el dispositivo están pensados para la velocidad y el tamaño reducido, no como sustituto de los modelos alojados a los que se 
+- Error 4: suponer que las fichas de Android y iOS describen las mismas funciones
+- La descripción de la App Store menciona OpenRouter y los backends personalizados; la de Google Play (leída el 23 de diciembre de 2026) describe modelos en el dispositivo y no los menciona. Confirma qué modos ofrece la versión de tu plataforma antes de suponer un comportamiento idéntico.
+- No. En su modo en el dispositivo, Liquid Apollo ejecuta los modelos pequeños de Liquid AI totalmente sin conexión una vez descargados. Pero la misma app tiene también un modo en la nube con OpenRouter y un modo de backend personalizado, que requieren conexión a internet o a la red. Solo el modo en e
+- LEAP (Liquid Edge-AI Platform) era el SDK de Liquid AI para ejecutar modelos de lenguaje pequeños en teléfonos y otros dispositivos edge. La documentación de Liquid AI (leída el 23 de diciembre de 2026) lista el SDK de LEAP como obsoleto y remite los proyectos nuevos a llama.cpp, mientras que las fi
+- Según las notas de la versión 2.3.0 en la App Store (2 de noviembre de 2026), Apollo 2.3 incorpora LFM3, la generación más reciente de modelos en el dispositivo de Liquid AI; PromptQuorum no confirmó qué tamaños muestra la lista dentro de la app. Las versiones anteriores ofrecían modelos LFM2 (350M,
+- Te permite pegar tu propia clave de API de OpenRouter en la app para llegar por internet a modelos alojados, como GPT-6.2 Sol o Llama 4 Scout (un modelo de pesos abiertos bajo la Llama 4 Community License Agreement). Este modo requiere conexión a internet y no tiene relación con los modelos propios 
+- Liquid AI, Inc., que también desarrolla los modelos LFM usados en el modo en el dispositivo. Su política de privacidad indica una dirección en Cambridge, Massachusetts, y su comunicado del 15 de julio de 2025 dice que adquirió Liquid Apollo, diseñada por Aaron Ng (ambos leídos el 23 de diciembre de 
+- La etiqueta de privacidad de Liquid Apollo en la App Store (declarada por el desarrollador) dice que Liquid AI no recopila datos de la app, la sección de seguridad de los datos de Google Play dice «No data collected» y el modo local no necesita cuenta (todo leído el 23 de diciembre de 2026). Esa dec
+- No es lo ideal. El modo OpenRouter de Liquid Apollo es una función anunciada aunque nunca lo actives. [Private LLM](/es/power-local-llm/private-llm-review) describe uso en el dispositivo y sin conexión y no menciona ningún modo en la nube en su descripción de la App Store (leída el 23 de diciembre d
+- ¿Qué licencia cubre los modelos LFM3 y limita el uso comercial?
+- La ficha del modelo LFM3-1.7B nombra la LFM Open License v1.0. Según el texto de licencia de Liquid AI (leído el 23 de diciembre de 2026), está basada en Apache 2.0 y no licencia el uso comercial por parte de una entidad legal con ingresos anuales de 10 millones de dólares estadounidenses o más, a l
+- ¿Funciona Liquid Apollo en japonés, coreano o alemán?
+- La interfaz de la app solo está en inglés: su ficha de la App Store ofrece el inglés como único idioma en las tiendas de EE. UU., Japón, Corea y Alemania (leída el 23 de diciembre de 2026). La ficha del modelo LFM3-1.7B lista 16 idiomas, entre ellos japonés, coreano y alemán, así que chatear en ello
+- ¿Cuándo recibió Liquid Apollo su última actualización?
+- Google Play la mostraba como actualizada el 22 de diciembre de 2026, y la App Store lista la versión 2.3.5 publicada el 21 de diciembre de 2026 (ambas leídas el 23 de diciembre de 2026). Eso es menos de tres meses antes de la fecha de esta página, así que no corresponde ninguna advertencia de proyec
+- Liquid Apollo es una app híbrida, y su propia descripción en la App Store lo dice al nombrar los modos OpenRouter y backend personalizado como funciones. Su modo en el dispositivo es una forma gratuita de ejecutar sin conexión los modelos pequeños de Liquid AI; según las notas de versión, ahora son 
+- [Liquid Apollo en la App Store](https://apps.apple.com/es/app/liquid-apollo/id6448019325) — versión 2.3.5, notas de versión, valoración, precio, requisitos de plataforma, etiqueta de privacidad y descripción completa, leídos el 23 de diciembre de 2026.
+- [Liquid Apollo en Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=es) — disponibilidad en Android, fecha de la última actualización (22 de diciembre de 2026) y sección de seguridad de los datos, leídas el 23 de diciembre de 2026.
+- [Liquid AI](https://www.liquid.ai/) — sitio de la empresa, leído el 23 de diciembre de 2026.
+- [Resumen del SDK de LEAP](https://docs.liquid.ai/deployment/on-device/sdk/overview) — documentación de Liquid AI que lista el SDK de LEAP como obsoleto, leída el 23 de diciembre de 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — comunicado de Liquid AI del 15 de julio de 2025, incluida la adquisición de Liquid Apollo, leído el 23 de diciembre de 2026.
+- [Política de privacidad de Liquid AI](https://www.liquid.ai/privacy-policy) — tratamiento de datos de los servicios de Liquid AI (última actualización el 30 de septiembre de 2026), leída el 23 de diciembre de 2026.
+- [OpenRouter](https://openrouter.ai/) — el servicio de terceros al que se conecta el modo OpenRouter de Liquid Apollo, incluida su página de modelos, leído el 23 de diciembre de 2026.
+- [Anuncio de LFM3](https://www.liquid.ai/blog/lfm3) — artículo de Liquid AI del 27 de octubre de 2026 sobre la familia de modelos, la comparación de benchmarks y las notas sobre tamaño, leído el 23 de diciembre de 2026.
+- [Ficha del modelo LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) — nombre de la licencia, idiomas admitidos y limitaciones indicadas, leídos el 23 de diciembre de 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) — texto de la licencia, incluido el umbral de ingresos anuales, leído el 23 de diciembre de 2026.
+- [Página de obsolescencia de Liquid AI](https://docs.liquid.ai/lfm/help/deprecations) — modelos LFM2 obsoletos y sus sustitutos, leída el 23 de diciembre de 2026.
+- [Términos de uso de Liquid AI](https://www.liquid.ai/terms-conditions) — la entidad que figura en los términos (última actualización el 30 de septiembre de 2026), leídos el 23 de diciembre de 2026.
+- Fichas de la App Store de [Private LLM](https://apps.apple.com/es/app/id6448106860), [Layla](https://apps.apple.com/es/app/id6456886656), [Enclave AI](https://apps.apple.com/es/app/id6476614556) y [Arbiter](https://apps.apple.com/es/app/id6747954532) — precios y menciones de funciones en la nube par
+- [Reseña de Private LLM](/es/power-local-llm/private-llm-review) — una alternativa en el dispositivo cuya descripción en la App Store no menciona ningún modo en la nube.
+- [Reseña de Enclave AI](/es/power-local-llm/enclave-ai-review) — una app de Apple gratuita que, según su ficha, ofrece IA en la nube opcional con una suscripción Pro.
+- Análise do Liquid Apollo: modelos da Liquid AI no dispositivo, mais nuvem opcional
+- Análise do Liquid Apollo: o que é local e o que não é
+- O Liquid Apollo, criado pela [Liquid AI, Inc.](https://www.liquid.ai/), é um app de chat gratuito para iPhone, iPad, Mac, Apple Vision e Android. Ele não é um app só local: além do chat no dispositivo com os modelos pequenos da Liquid AI, oferece uma conexão com o OpenRouter (com a sua própria chave
+- Análise do Liquid Apollo: app híbrido gratuito com modelos da Liquid AI no dispositivo, nuvem OpenRouter opcional e backends próprios. O que fica local.
+- Análise do Liquid Apollo: app gratuito para iPhone, Mac e Android que executa os modelos da Liquid AI no dispositivo e também se conecta a modelos na nuvem do OpenRouter e a backends próprios. O que fica no seu dispositivo.
+- lfm3 modelo no dispositivo
+- **O Liquid Apollo é um app de chat híbrido e gratuito, não só local. Seu modo no dispositivo executa os modelos pequenos da Liquid AI offline; os modos OpenRouter e backend personalizado enviam mensagens pela rede. Só o modo no dispositivo as mantém no aparelho.**
+- Em parte. O modo no dispositivo do Liquid Apollo executa os modelos pequenos próprios da Liquid AI sem conexão com a internet depois de baixado um modelo; as notas da versão 2.3.0 na App Store (2 de novembro de 2026) dizem que agora são da geração LFM3. O mesmo app também tem um modo OpenRouter (sua
+- Modo no dispositivo: modelos pequenos próprios da Liquid AI (LFM3 segundo as notas da versão 2.3.0), offline depois de baixados; a PromptQuorum não confirmou quais tamanhos o app lista
+- Modo OpenRouter: exige a sua própria chave de API do OpenRouter e conexão com a internet; chega a modelos hospedados como GPT-6.2 Sol ou Llama 4 Scout, conforme o catálogo do OpenRouter
+- Versão 2.3.5 (App Store, lançada em 21 de dezembro de 2026; página do Google Play atualizada em 22 de dezembro de 2026), 4,5 de 5 com 703 avaliações; ambas as páginas lidas em 23 de dezembro de 2026
+- Modo local: modelos LFM e LEAP
+- O Liquid Apollo é um app gratuito para iPhone, iPad, Mac, Apple Vision e Android que executa no dispositivo os modelos pequenos próprios da Liquid AI e também — como recurso de destaque, não escondido — se conecta a modelos na nuvem pelo OpenRouter e a backends LM Studio ou Ollama próprios, de modo 
+- Modo no dispositivo: modelos pequenos próprios da Liquid AI (LFM3 segundo as notas da versão 2.3.0): offline depois de baixados, sem conta
+- Modo OpenRouter: chega a modelos hospedados como GPT-6.2 Sol ou Llama 4 Scout; exige a sua própria chave de API do OpenRouter e conexão com a internet
+- Versão 2.3.5 na App Store (lançada em 21 de dezembro de 2026), 4,5 de 5 com 703 avaliações, classificação etária 13+; a página do Google Play foi atualizada em 22 de dezembro de 2026, portanto não há aviso de projeto parado
+- Desenvolvedor: Liquid AI, Inc. (endereço em Cambridge, Massachusetts, na sua política de privacidade), que também desenvolve a família de modelos LFM usada no modo no dispositivo
+- Esta análise se baseia nas páginas do Liquid Apollo na App Store e no Google Play, no site, na documentação e nos comunicados da Liquid AI e na ficha publicada do modelo LFM3 da Liquid AI, tudo lido em 23 de dezembro de 2026. A PromptQuorum não mediu de forma independente a velocidade de inferência 
+- Modelos locais: modelos próprios da Liquid AI no dispositivo; as páginas das lojas dizem "powered by LEAP, a Liquid AI product" e as notas da versão 2.3.0 citam o LFM3
+- Suporte ao OpenRouter: traga a sua própria chave de API do OpenRouter para chegar a modelos hospedados, por exemplo GPT-6.2 Sol ou Llama 4 Scout
+- Versões 2.3.0 a 2.3.5 (notas de versão da App Store, lidas em 23 de dezembro de 2026): modelos LFM3 e um mecanismo no dispositivo atualizado na 2.3.0 (2 de novembro de 2026), uma janela de contexto maior para modelos no dispositivo e anexos de imagem para modelos de visão em backends personalizados 
+- Última atualização do projeto: 22 de dezembro de 2026 (página do Google Play, lida em 23 de dezembro de 2026); a App Store indica a versão 2.3.5 de 21 de dezembro de 2026. Isso foi há menos de três meses, portanto não há aviso de projeto parado
+- O comunicado de lançamento da Liquid AI de 15 de julho de 2025 (lido em 23 de dezembro de 2026) descreve o LEAP como um SDK para outros desenvolvedores de apps e diz que a Liquid AI adquiriu o Liquid Apollo, criado por Aaron Ng, e o evoluiu substancialmente; o texto de lançamento descreve o Apollo c
+- [App Store](https://apps.apple.com/br/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/br/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/br/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=pt-BR)
+- Para usar só o modo no dispositivo, a configuração termina ao baixar um modelo dentro do app. O modo OpenRouter exige, além disso, criar a sua própria conta no [OpenRouter](https://openrouter.ai/) e gerar uma chave de API; o modo de backend personalizado exige, além disso, um servidor LM Studio ou O
+- Modo local: modelos LFM e LEAP
+- **O modo no dispositivo do Liquid Apollo executa modelos pequenos da família LFM da Liquid AI, e as páginas das lojas ainda descrevem o suporte local como "powered by LEAP, a Liquid AI product".** As notas da versão 2.3.0 (2 de novembro de 2026) dizem "Apollo 2.3 brings LFM3", com um mecanismo no di
+- **O LFM3 é uma família de modelos de cerca de 2B de parâmetros, segundo o anúncio da Liquid AI de 27 de outubro de 2026; seu modelo de texto, o LFM3-1.7B, tem janela de contexto de 256K tokens e cabe em cerca de 1 GB com quantização de 4 bits.** Na comparação da própria Liquid AI com o Qwen3.5-9B, o
+- Geração atual: LFM3 segundo as notas da versão 2.3.0; a PromptQuorum não confirmou quais tamanhos o seletor de modelos do app lista
+- Geração anterior: LFM2-350M, LFM2-700M, LFM2-1.2B e LFM2-2.6B; a página de descontinuação da Liquid AI (lida em 23 de dezembro de 2026) os lista como substituídos por LFM2.5-350M, LFM2.5-1.2B-Instruct e LFM3-1.7B e diz que os modelos descontinuados continuam disponíveis para download no Hugging Face
+- Mecanismo: a documentação da Liquid AI (lida em 23 de dezembro de 2026) lista o SDK do LEAP como descontinuado, "no longer receives new releases", e diz que novos projetos devem usar o llama.cpp; as páginas das lojas ainda dizem "powered by LEAP" e a PromptQuorum não encontrou nenhuma declaração sob
+- Tamanho: o texto de lançamento da Liquid AI de julho de 2025 dizia que seus menores modelos rodam com apenas 300 MB em dispositivos com 4 GB de RAM ou mais; esse número é da era LFM2, e o modelo de texto LFM3 caberia em cerca de 1 GB a 4 bits
+- Licença: a ficha do modelo LFM3-1.7B cita a LFM Open License v1.0, baseada na Apache 2.0 e que, segundo o seu texto (lido em 23 de dezembro de 2026), não licencia o uso comercial por uma entidade legal com receita anual de 10 milhões de dólares americanos ou mais; veja as perguntas frequentes abaixo
+- O tamanho de modelo e a quantização carregados por padrão, e qual variante tem melhor desempenho em um celular específico, são definidos no seletor de modelos do Liquid Apollo e podem mudar entre atualizações: consulte a lista atual no app em vez de supor que uma variante específica vem por padrão. 
+- Ao colar uma chave de API do OpenRouter no Liquid Apollo, o app pode chegar a "nearly every model" disponível no OpenRouter, segundo a sua própria página, que cita o Meta Llama 3 e o ChatGPT-4 da OpenAI como exemplos. A página de modelos do OpenRouter (lida em 23 de dezembro de 2026) lista modelos a
+- Chega a modelos hospedados como GPT-6.2 Sol e Llama 4 Scout, conforme o catálogo atual do OpenRouter; a versão 2.3.5 adicionou preços e detalhes do OpenRouter ao seletor de modelos, segundo as notas de versão
+- Se manter cada mensagem no dispositivo é um requisito rígido, não ative o modo OpenRouter: use só o modo no dispositivo do Liquid Apollo ou escolha um app cuja página não descreva nenhum modo na nuvem, como o [Private LLM](/pt/power-local-llm/private-llm-review) (sua descrição na App Store, lida em 
+- **O terceiro modo do Liquid Apollo se conecta a um servidor LLM próprio que você mesmo opera, com ferramentas como [LM Studio](https://lmstudio.ai/) ou [Ollama](https://ollama.com/), e a própria descrição do app apresenta isso como criar "your own private ChatGPT-like mobile app".** A versão 2.2.4 a
+- A página do Arbiter na App Store (lida em 23 de dezembro de 2026) descreve uma conexão semelhante, na rede local, de um cliente de celular com LM Studio ou Ollama
+- Local (modelos da Liquid AI)
+- Listado como compatível; a PromptQuorum não testou a experiência no Vision Pro
+- A página do Google Play (atualizada em 22 de dezembro de 2026, com 4,8 estrelas em 165 avaliações e mais de 10 mil downloads, lida em 23 de dezembro de 2026) descreve modelos no dispositivo, incluindo entrada de imagens para modelos LFM2-VL; ao contrário da página da App Store, não menciona o OpenRo
+- O Liquid Apollo não tem versão para desktop Windows ou Linux. Para uma configuração de backend personalizado em um PC com Windows ou Linux, o servidor LM Studio ou Ollama pode rodar nessas plataformas mesmo que o cliente do Liquid Apollo não possa. A página da App Store oferece o inglês como único i
+- **O rótulo de privacidade do Liquid Apollo na App Store, declarado pelo desenvolvedor, diz que a Liquid AI não coleta nenhum dado do app, e a seção de segurança de dados do Google Play também lista "No data collected" e "No data shared with third parties" (ambas lidas em 23 de dezembro de 2026).** N
+- A privacidade aqui depende do modo, não do app como um todo: por projeto, segundo a Liquid AI, o chat no dispositivo não envia o conteúdo das suas mensagens para fora do dispositivo; a PromptQuorum não verificou isso. O modo OpenRouter envia o conteúdo das mensagens ao OpenRouter e ao provedor de mo
+- Não é preciso conta para o modo no dispositivo; os rótulos da Liquid AI nas lojas declaram que o app não coleta dados
+- A política de privacidade da Liquid AI (última atualização em 30 de setembro de 2026, lida em 23 de dezembro de 2026) descreve dados e ferramentas — entre elas Google Analytics, PostHog e replay de sessão — para os seus serviços em geral; o texto não cita o Apollo, então a PromptQuorum não conseguiu
+- A versão 2.3.5 adicionou pastas com instruções próprias sincronizadas entre dispositivos; as fontes lidas pela PromptQuorum não dizem onde esses dados sincronizados ficam armazenados
+- **O Liquid Apollo é desenvolvido pela [Liquid AI, Inc.](https://www.liquid.ai/), que também desenvolve a família de modelos LFM usada no modo no dispositivo e o SDK do LEAP, que a documentação dela agora lista como descontinuado.** O comunicado da Liquid AI de 15 de julho de 2025 diz que a empresa a
+- Também desenvolve: a família de modelos LFM e o SDK do LEAP (listado como descontinuado na documentação)
+- A Liquid AI apresenta o Apollo ao mesmo tempo como app de chat para o consumidor e como vitrine dos seus modelos, então vale avaliá-lo como app para o usuário final. Se você está escolhendo um kit para criar o seu próprio app, consulte primeiro a documentação atual da Liquid AI, pois o SDK do LEAP e
+- Os modelos pequenos da Liquid AI funcionam totalmente offline depois de baixados: não é preciso internet para o chat local.
+- Esses modelos são pequenos por projeto (o modelo de texto do LFM3 tem 1,7B de parâmetros), e a própria Liquid AI diz que modelos maiores ainda vencem em programação agêntica e em conhecimento.
+- Chegar a modelos como GPT-6.2 Sol ou Llama 4 Scout pela mesma interface do chat local.
+- Híbrido: modelos da Liquid AI no dispositivo + nuvem OpenRouter + backend personalizado
+- App da própria Liquid AI: modelos no dispositivo, com OpenRouter e backends personalizados como recursos de destaque, não casos de borda
+- Nenhum modo na nuvem na descrição da página
+- Uso no dispositivo e offline segundo a página; pago uma vez em vez de gratuito
+- Modelos locais, mais IA na nuvem opcional com Pro segundo a página
+- Grátis, com assinatura Pro opcional
+- Download gratuito; a página oferece IA na nuvem opcional com Pro, então não é estritamente um app sem nuvem
+- R$ 129,90 em compra única, mais compras no app
+- Grátis, com compras opcionais de gorjeta
+- O mais parecido, na estrutura, com o modo de backend personalizado do Liquid Apollo; a página não menciona nenhum modo na nuvem do tipo OpenRouter
+- Os preços são os da App Store do Brasil, lidos em 23 de dezembro de 2026; eles mudam independentemente desta página. As plataformas e os recursos de apps de terceiros também mudam, então confira os dados atuais na página de cada app antes de decidir.
+- **Leitores que querem testar no celular os modelos no dispositivo da própria Liquid AI.** O Liquid Apollo é um jeito sem código de experimentar os modelos LFM antes de escolher um kit para um projeto separado; consulte primeiro a documentação da Liquid AI, pois o SDK do LEAP está listado como descon
+- **Usuários que lidam bem com uma chave de API do OpenRouter.** Se você já tem uma conta no OpenRouter, o modo OpenRouter do Liquid Apollo dá acesso a modelos como GPT-6.2 Sol e Llama 4 Scout a partir de um cliente móvel.
+- **Leitores que querem um app estritamente local, sem nenhuma opção na nuvem.** O modo OpenRouter do Liquid Apollo é um recurso anunciado do app, quer você o ative ou não. O [Private LLM](/pt/power-local-llm/private-llm-review) pode servir melhor: a descrição na App Store (lida em 23 de dezembro de 2
+- **Leitores que supõem que "roda no dispositivo" significa que todos os modos são offline.** Só o modo no dispositivo é offline; os modos OpenRouter e backend personalizado exigem conexão de rede por projeto.
+- **Leitores que querem a capacidade de modelos grandes sem configurar o OpenRouter nem um servidor próprio.** Os modelos no dispositivo são pequenos (o modelo de texto do LFM3 tem 1,7B de parâmetros) e a própria Liquid AI diz que modelos maiores ainda vencem em programação agêntica e em conhecimento,
+- O modo no dispositivo do Liquid Apollo é offline, mas o mesmo app também traz os modos OpenRouter e backend personalizado, que exigem conexão de rede. Confira qual modo está ativo antes de supor que uma conversa nunca saiu do dispositivo.
+- Erro 3: tratar os modelos no dispositivo como equivalentes ao GPT-6.2 Sol ou ao Llama 4 Scout
+- O próprio anúncio do LFM3 pela Liquid AI diz que modelos maiores ainda vencem em programação agêntica e em conhecimento, onde o tamanho mais importa. Os modelos no dispositivo são feitos para velocidade e tamanho reduzido, não para substituir os modelos hospedados acessíveis pelo modo OpenRouter.
+- Erro 4: supor que as páginas de Android e iOS descrevem os mesmos recursos
+- A descrição da App Store menciona o OpenRouter e backends personalizados; a do Google Play (lida em 23 de dezembro de 2026) descreve modelos no dispositivo e não os menciona. Confirme quais modos a versão da sua plataforma oferece antes de supor um comportamento idêntico.
+- Não. No modo no dispositivo, o Liquid Apollo executa os modelos pequenos da Liquid AI totalmente offline depois de baixados. Mas o mesmo app também tem um modo de nuvem com OpenRouter e um modo de backend personalizado, que exigem conexão com a internet ou com a rede. Só o modo no dispositivo é offl
+- O LEAP (Liquid Edge-AI Platform) era o SDK da Liquid AI para executar modelos de linguagem pequenos em celulares e outros dispositivos de borda. A documentação da Liquid AI (lida em 23 de dezembro de 2026) lista o SDK do LEAP como descontinuado e orienta novos projetos a usar o llama.cpp, enquanto a
+- Segundo as notas da versão 2.3.0 na App Store (2 de novembro de 2026), o Apollo 2.3 traz o LFM3, a geração mais recente de modelos no dispositivo da Liquid AI; a PromptQuorum não confirmou quais tamanhos a lista dentro do app mostra. As versões anteriores ofereciam modelos LFM2 (350M, 700M, 1.2B e 2
+- Ele permite colar a sua própria chave de API do OpenRouter no app para chegar pela internet a modelos hospedados, como GPT-6.2 Sol ou Llama 4 Scout (um modelo de pesos abertos sob a Llama 4 Community License Agreement). Este modo exige conexão com a internet e não tem relação com os modelos da própr
+- A Liquid AI, Inc., que também desenvolve os modelos LFM usados no modo no dispositivo. A política de privacidade indica um endereço em Cambridge, Massachusetts, e o comunicado de 15 de julho de 2025 diz que ela adquiriu o Liquid Apollo, criado por Aaron Ng (ambos lidos em 23 de dezembro de 2026).
+- O rótulo de privacidade do Liquid Apollo na App Store (declarado pelo desenvolvedor) diz que a Liquid AI não coleta dados do app, a seção de segurança de dados do Google Play diz "No data collected" e o modo local não precisa de conta (tudo lido em 23 de dezembro de 2026). Essa declaração cobre o ap
+- Não é o ideal. O modo OpenRouter do Liquid Apollo é um recurso anunciado mesmo que você nunca o ative. O [Private LLM](/pt/power-local-llm/private-llm-review) descreve uso no dispositivo e offline e não menciona modo na nuvem na descrição da App Store (lida em 23 de dezembro de 2026), então pode ate
+- Qual licença cobre os modelos LFM3 e ela limita o uso comercial?
+- A ficha do modelo LFM3-1.7B cita a LFM Open License v1.0. Segundo o texto da licença da Liquid AI (lido em 23 de dezembro de 2026), ela é baseada na Apache 2.0 e não licencia o uso comercial por uma entidade legal com receita anual de 10 milhões de dólares americanos ou mais, que a Liquid AI pede qu
+- O Liquid Apollo funciona em japonês, coreano ou alemão?
+- A interface do app é só em inglês: a página da App Store oferece o inglês como único idioma nas lojas dos EUA, do Japão, da Coreia e da Alemanha (lida em 23 de dezembro de 2026). A ficha do modelo LFM3-1.7B lista 16 idiomas, entre eles japonês, coreano e alemão, então conversar neles está dentro do 
+- Quando o Liquid Apollo recebeu a última atualização?
+- O Google Play mostrava a atualização de 22 de dezembro de 2026, e a App Store lista a versão 2.3.5 lançada em 21 de dezembro de 2026 (ambas lidas em 23 de dezembro de 2026). Isso foi há menos de três meses da data desta página, portanto não há aviso de projeto parado; a versão 2.3.0 com LFM3 saiu em
+- O Liquid Apollo é um app híbrido, e a própria descrição na App Store diz isso ao citar os modos OpenRouter e backend personalizado como recursos. O modo no dispositivo é um jeito gratuito de executar offline os modelos pequenos da Liquid AI; segundo as notas de versão, agora são da geração LFM3, e o
+- [Liquid Apollo na App Store](https://apps.apple.com/br/app/liquid-apollo/id6448019325) — versão 2.3.5, notas de versão, avaliação, preço, requisitos de plataforma, rótulo de privacidade e descrição completa, lidos em 23 de dezembro de 2026.
+- [Liquid Apollo no Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=pt-BR) — disponibilidade no Android, data da última atualização (22 de dezembro de 2026) e seção de segurança de dados, lidas em 23 de dezembro de 2026.
+- [Liquid AI](https://www.liquid.ai/) — site da empresa, lido em 23 de dezembro de 2026.
+- [Visão geral do SDK do LEAP](https://docs.liquid.ai/deployment/on-device/sdk/overview) — documentação da Liquid AI que lista o SDK do LEAP como descontinuado, lida em 23 de dezembro de 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — comunicado da Liquid AI de 15 de julho de 2025, incluindo a aquisição do Liquid Apollo, lido em 23 de dezembro de 2026.
+- [Política de privacidade da Liquid AI](https://www.liquid.ai/privacy-policy) — tratamento de dados dos serviços da Liquid AI (última atualização em 30 de setembro de 2026), lida em 23 de dezembro de 2026.
+- [OpenRouter](https://openrouter.ai/) — o serviço de terceiros ao qual o modo OpenRouter do Liquid Apollo se conecta, incluindo a página de modelos, lido em 23 de dezembro de 2026.
+- [Anúncio do LFM3](https://www.liquid.ai/blog/lfm3) — texto da Liquid AI de 27 de outubro de 2026 sobre a família de modelos, a comparação de benchmarks e observações sobre tamanho, lido em 23 de dezembro de 2026.
+- [Ficha do modelo LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) — nome da licença, idiomas suportados e limitações declaradas, lidos em 23 de dezembro de 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) — texto da licença, incluindo o limite de receita anual, lido em 23 de dezembro de 2026.
+- [Página de descontinuação da Liquid AI](https://docs.liquid.ai/lfm/help/deprecations) — modelos LFM2 descontinuados e seus substitutos, lida em 23 de dezembro de 2026.
+- [Termos de uso da Liquid AI](https://www.liquid.ai/terms-conditions) — a entidade indicada nos termos (última atualização em 30 de setembro de 2026), lidos em 23 de dezembro de 2026.
+- Páginas da App Store de [Private LLM](https://apps.apple.com/br/app/id6448106860), [Layla](https://apps.apple.com/br/app/id6456886656), [Enclave AI](https://apps.apple.com/br/app/id6476614556) e [Arbiter](https://apps.apple.com/br/app/id6747954532) — preços e menções a recursos na nuvem para a tabel
+- [Análise do Private LLM](/pt/power-local-llm/private-llm-review) — uma alternativa no dispositivo cuja descrição na App Store não menciona nenhum modo na nuvem.
+- [Análise do Enclave AI](/pt/power-local-llm/enclave-ai-review) — um app da Apple gratuito que, segundo a página, oferece IA na nuvem opcional com uma assinatura Pro.
+- Liquid Apollo の解説:端末内で動く Liquid AI モデルと、任意で使えるクラウド
+- Liquid Apollo 解説:どこまでがローカルか
+- [Liquid AI, Inc.](https://www.liquid.ai/) が提供する Liquid Apollo は、iPhone、iPad、Mac、Apple Vision、Android 向けの無料チャットアプリです。ローカル専用アプリではありません。Liquid AI の小型モデルを端末内で動かすチャットに加えて、自分の API キーで接続する OpenRouter 経由のホスト型モデルと、自分のコンピュータ上の LM Studio や Ollama サーバーに接続するカスタムバックエンドモードも備えています。[App Store のページ](https://apps.appl
+- Liquid Apolloの解説。Liquid AIのモデルを端末内で動かす無料のハイブリッドアプリで、OpenRouterのクラウドや自前サーバーにも接続できます。ローカルに残る範囲を整理します。
+- Liquid Apolloの解説:iPhone、Mac、Android向けの無料アプリで、Liquid AIのモデルを端末内で実行しつつ、OpenRouterのクラウドモデルや自前バックエンドにも接続できます。端末に残る範囲を確認します。
+- **Liquid Apollo はローカル専用ではない、無料のハイブリッド型チャットアプリです。オンデバイスモードは、ダウンロード後に Liquid AI の小型モデルをオフラインで動かします。OpenRouter とカスタムバックエンドのモードは、設計上メッセージをネットワーク経由で送信します。Liquid AI のストア掲載によると、すべてのメッセージを端末内にとどめるのはオンデバイスモードだけです。**
+- 一部だけそうです。Liquid Apollo のオンデバイスモードは、モデルをダウンロードすれば、インターネット接続なしで Liquid AI 自身の小型モデルを実行します。バージョン 2.3.0(2026年11月2日)の App Store リリースノートによると、現在は LFM3 世代です。同じアプリには、自分の API キーでインターネット経由のモデルに接続する OpenRouter モードと、自分で運用する LM Studio や Ollama サーバーと通信するカスタムバックエンドモードもあります。Liquid AI の App Store と Google Play のラベルはデー
+- オンデバイスモード:Liquid AI 自身の小型モデル(バージョン 2.3.0 のリリースノートでは LFM3)。ダウンロード後はオフラインで動作。アプリが一覧に出すサイズは PromptQuorum では確認していません
+- OpenRouter モード:自分の OpenRouter API キーとインターネット接続が必要。OpenRouter のカタログに応じて GPT-6.2 Sol や Llama 4 Scout などのホスト型モデルに接続
+- バージョン 2.3.5(App Store は2026年12月21日リリース、Google Play のページは2026年12月22日更新)、703件の評価で5点満点中4.5。どちらも2026年12月23日に読み取った内容
+- Liquid Apollo は iPhone、iPad、Mac、Apple Vision、Android 向けの無料アプリで、Liquid AI 自身の小型モデルを端末内で実行します。隠れた機能ではなく主要機能として、OpenRouter 経由のクラウドモデルや自前の LM Studio・Ollama バックエンドにも接続できるため、オフラインで動くのはオンデバイスモードだけです。
+- オンデバイスモード:Liquid AI 自身の小型モデル(バージョン 2.3.0 のリリースノートでは LFM3)。ダウンロード後はオフラインで動作し、アカウントは不要
+- OpenRouter モード:GPT-6.2 Sol や Llama 4 Scout などのホスト型モデルに接続。自分の OpenRouter API キーとインターネット接続が必要
+- App Store ではバージョン 2.3.5(2026年12月21日リリース)、703件の評価で5点満点中4.5、対象年齢13歳以上。Google Play のページは2026年12月22日に更新されているため、開発停止の警告は付きません
+- 開発元:Liquid AI, Inc.(プライバシーポリシー記載の所在地はマサチューセッツ州ケンブリッジ)。オンデバイスモードが使う LFM モデルファミリーも開発
+- この解説は、Liquid Apollo の App Store と Google Play のページ、Liquid AI のサイト・ドキュメント・プレス資料、Liquid AI が公開している LFM3 のモデルカードに基づいています(いずれも2026年12月23日に読み取った内容)。PromptQuorum は、Liquid Apollo のオンデバイス推論速度を独自に計測しておらず、オンデバイスモードでデータが端末外に出ないことを確認するためのネットワーク通信の監査も行っていません。これらは開発元が示す設計であり、第三者が検証した保証ではありません。
+- ローカルモデル:Liquid AI 自身のオンデバイスモデル。ストアのページには「powered by LEAP, a Liquid AI product」とあり、バージョン 2.3.0 のリリースノートは LFM3 に言及しています
+- OpenRouter 対応:自分の OpenRouter API キーで、GPT-6.2 Sol や Llama 4 Scout などのホスト型モデルに接続
+- バージョン 2.3.0〜2.3.5(App Store のリリースノート、2026年12月23日に読み取った内容):2.3.0(2026年11月2日)で LFM3 モデルとオンデバイスエンジンの強化、2.3.2 でオンデバイスモデルのコンテキストウィンドウ拡大とカスタムバックエンドのビジョンモデル向け画像添付、2.3.4 で最新の LFM モデルを先頭に表示、2.3.5(2026年12月21日)でデバイス間で同期される専用指示付きフォルダ、モデル選択画面への OpenRouter の価格と詳細の表示、AirPods での読み上げ
+- 最新のアップストリーム更新:2026年12月22日(Google Play のページ、2026年12月23日に読み取った内容)。App Store には2026年12月21日のバージョン 2.3.5 が掲載されています。3か月以内なので、開発停止の警告は付きません
+- Liquid AI の2025年7月15日のローンチ向けプレスリリース(2026年12月23日に読み取った内容)は、LEAP を他のアプリ開発者向け SDK と説明し、Aaron Ng 氏が設計した Liquid Apollo を Liquid AI が買収し、大幅に発展させたと述べています。ローンチ記事は、Apollo を開発者がスマートフォン上でモデルの口調・遅延・挙動を「vibe-check」する場として説明しています。Liquid AI のドキュメントは現在 LEAP SDK を非推奨としているため(ローカルモードの項を参照)、LEAP のショーケースだったというアプリの経緯は、現在の
+- [App Store](https://apps.apple.com/jp/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/jp/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/jp/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ja)
+- オンデバイスだけで使う場合、セットアップはアプリ内でモデルをダウンロードするところまでです。OpenRouter モードでは、さらに [OpenRouter](https://openrouter.ai/) で自分のアカウントを作り API キーを発行する必要があります。カスタムバックエンドモードでは、スマートフォンや Mac から到達できる LM Studio または Ollama サーバーがすでに稼働している必要があります。
+- **Liquid Apollo のオンデバイスモードは Liquid AI の LFM ファミリーの小型モデルを実行します。ストアのページは、ローカルモデル対応を今も「powered by LEAP, a Liquid AI product」と説明しています。** バージョン 2.3.0(2026年11月2日)のリリースノートは「Apollo 2.3 brings LFM3」と述べ、オンデバイスエンジンも強化したとしています。会話が設計上ネットワーク接続なしで端末内にとどまり得るのは、3つのモードのうちこれだけです。Liquid AI の2025年7月15日のプレスリリースは、LFM2 のほか
+- **LFM3 は、Liquid AI の2026年10月27日の発表によると、約 2B パラメータのモデル群です。テキストモデルの LFM3-1.7B はコンテキストウィンドウが 256K トークンで、4ビット量子化で約 1 GB に収まります。** Liquid AI 自身による Qwen3.5-9B との比較では、LFM3-1.7B はツール利用ベンチマーク BFCL V4 で上回り(71.39 対 62.83)、GPQA Diamond では下回ります(63.37 対 80.40)。Liquid AI は「larger models still win on agentic coding
+- 現行世代:バージョン 2.3.0 のリリースノートでは LFM3。アプリのモデル選択画面にどのサイズが並ぶかは PromptQuorum では確認していません
+- 旧世代:LFM2-350M、LFM2-700M、LFM2-1.2B、LFM2-2.6B。Liquid AI の非推奨ページ(2026年12月23日に読み取った内容)は、これらが LFM2.5-350M、LFM2.5-1.2B-Instruct、LFM3-1.7B に置き換えられたとしており、非推奨モデルは Hugging Face からダウンロードできるものの更新は行われないと説明しています
+- エンジン:Liquid AI のドキュメント(2026年12月23日に読み取った内容)は LEAP SDK を非推奨とし、「no longer receives new releases」であり、新規プロジェクトは llama.cpp を使うべきだと述べています。ストアのページは今も「powered by LEAP」とあり、Apollo の現行ビルドがどのエンジンを使うかについての記述は PromptQuorum では見つかりませんでした
+- 必要容量:Liquid AI の2025年7月のローンチ記事は、最小のモデルは 4 GB 以上の RAM を持つ端末で 300 MB ほどで動くと述べていました。この数値は LFM2 時代のもので、LFM3 のテキストモデルは 4 ビットで約 1 GB に収まるとされています
+- ライセンス:LFM3-1.7B のモデルカードは LFM Open License v1.0 を挙げています。これは Apache 2.0 をベースとし、その本文(2026年12月23日に読み取った内容)によれば、年間売上高が 1,000 万米ドル以上の法人による商用利用は許諾されません。下の FAQ を参照してください。これはモデルの重みに関する話でアプリの利用には関係せず、法的助言ではありません
+- デフォルトで読み込まれるモデルサイズと量子化、そして特定のスマートフォンでどのバリアントが最もよく動くかは、Liquid Apollo 自身のモデル選択画面で決まり、アプリの更新で変わる可能性があります。特定のバリアントが標準で入っていると想定せず、アプリ内の最新のモデル一覧を確認してください。上記の品質・速度に関する数値は Liquid AI が公開したもので、PromptQuorum は Liquid Apollo 内での推論速度を独自に計測していません。
+- OpenRouter の API キーを Liquid Apollo に貼り付けると、アプリ自身の説明によれば OpenRouter 経由で「nearly every model」に接続でき、例として Meta Llama 3 と OpenAI の ChatGPT-4 が挙げられています。OpenRouter 自身のモデルページ(2026年12月23日に読み取った内容)には GPT-6.2 Sol などの現行モデルが並び、Llama 4 Community License Agreement のもとで公開されているオープンウェイトの Llama 4 Scout のページもあります。このモードで
+- OpenRouter の現行カタログに応じて GPT-6.2 Sol や Llama 4 Scout などのホスト型モデルに接続。バージョン 2.3.5 では、リリースノートによればモデル選択画面に OpenRouter の価格と詳細が追加されました
+- すべてのメッセージを端末内にとどめることが絶対条件なら、OpenRouter モードを有効にせず、Liquid Apollo のオンデバイスモードだけを使うか、クラウドモードの記載がないアプリを選んでください。たとえば [Private LLM](/ja/power-local-llm/private-llm-review) の App Store の説明(2026年12月23日に読み取った内容)は、オンデバイスでのオフライン利用を説明しています。OpenRouter 側のプライバシーとデータ保持の扱いは Liquid AI ではなく OpenRouter 自身のポリシーに従うため、機密性の高
+- **Liquid Apollo の3つ目のモードは、[LM Studio](https://lmstudio.ai/) や [Ollama](https://ollama.com/) などで自分で運用するセルフホストの LLM サーバーに接続するもので、アプリ自身の説明はこれを「your own private ChatGPT-like mobile app」を作ることと位置づけています。** バージョン 2.2.4 ではこのモード向けにストリーミングの信頼性が改善され、開発者モードのトークン数・時間の統計もここで使えます。バージョン 2.3.2 では、リリースノートによれば、カスタムバックエ
+- Arbiter の App Store のページ(2026年12月23日に読み取った内容)には、スマートフォンのクライアントからローカルネットワーク経由で LM Studio や Ollama に接続する、同様の仕組みが記載されています
+- 対応と記載されていますが、PromptQuorum は Vision Pro での体験を試していません
+- Google Play のページ(2026年12月22日更新、165件のレビューで4.8、ダウンロード数 10K+、2026年12月23日に読み取った内容)は、LFM2-VL モデルへの画像入力を含むオンデバイスモデルを説明しています。App Store のページと異なり OpenRouter やカスタムバックエンドへの言及はないため、Android 版がどのモードに対応するかは利用前に確認してください。必要な OS バージョンはページで確認してください
+- Liquid Apollo には Windows や Linux のデスクトップ版はありません。Windows や Linux の PC でカスタムバックエンドを使う場合、LM Studio や Ollama のサーバー自体はそれらのプラットフォームで動かせますが、Liquid Apollo のクライアントは動きません。App Store のページは、米国・日本・韓国・ドイツのストアで言語として英語のみを挙げており(2026年12月23日に読み取った内容)、アプリ自体の表示は英語です。LFM3-1.7B のモデルカードは日本語、韓国語、ドイツ語を含む16言語を挙げています。
+- **Liquid Apollo の App Store のプライバシーラベルは、開発元の申告として、Liquid AI がアプリからデータを一切収集しないとしており、Google Play のデータセーフティも「No data collected」「No data shared with third parties」と表示しています(どちらも2026年12月23日に読み取った内容)。** オンデバイスモードの利用にアカウントは不要です。これらは開発元の自己申告のラベルで、独立した検証を経たものではなく、OpenRouter やセルフホストのバックエンドに送ったメッセージがどうなるかを示すもので
+- プライバシーはアプリ全体ではなくモードごとに決まります。Liquid AI によれば、設計上オンデバイスのチャットはメッセージ内容を端末の外に送りません。PromptQuorum はこれを検証していません。OpenRouter モードは、メッセージ内容を OpenRouter と選択したモデルプロバイダーに送り、それぞれのプライバシー条件に従います。カスタムバックエンドモードは、設定したサーバーにメッセージ内容を送り、そのサーバーの構成次第になります。
+- オンデバイスモードにアカウントは不要。Liquid AI のストアのラベルは、アプリがデータを収集しないと申告しています
+- Liquid AI のプライバシーポリシー(最終更新2026年9月30日、2026年12月23日に読み取った内容)は、同社サービス全般について Google Analytics、PostHog、セッションリプレイなどのデータとツールを説明していますが、本文に Apollo の名前はなく、そのうちどれがアプリに当てはまるかは PromptQuorum では判断できませんでした
+- バージョン 2.3.5 では、デバイス間で同期される専用指示付きフォルダが追加されましたが、PromptQuorum が読んだ資料には、その同期データの保存先は書かれていません
+- **Liquid Apollo は [Liquid AI, Inc.](https://www.liquid.ai/) が開発しています。同社はオンデバイスモードで使われる LFM モデルファミリーと、ドキュメントで非推奨とされた LEAP SDK も開発しています。** Liquid AI の2025年7月15日のプレスリリースは、Aaron Ng 氏が設計した Liquid Apollo を同社が買収し、大幅に発展させたと述べています。プライバシーポリシーにはマサチューセッツ州ケンブリッジの所在地が記載され、利用規約は Liquid AI, Inc. をデラウェア州法人としています(どちら
+- ほかに開発しているもの:LFM モデルファミリーと LEAP SDK(ドキュメントでは非推奨)
+- Liquid AI は Apollo を、一般ユーザー向けチャットアプリであると同時に自社モデルのショーケースとして位置づけています。そのためエンドユーザー向けアプリとして評価するのが適切です。自分のアプリを作るためのツールキットを選ぶ場合は、LEAP SDK が非推奨とされているので、まず Liquid AI の最新のドキュメントを確認してください。
+- Liquid AI の小型モデルは、ダウンロード後は完全にオフラインで動作し、ローカルチャットにインターネットは不要です。
+- これらのモデルは設計上小さく(LFM3 のテキストモデルは 1.7B パラメータ)、Liquid AI 自身も、エージェント的なコーディングや知識では大きなモデルのほうが依然として優れると述べています。
+- ローカルチャットと同じ画面から GPT-6.2 Sol や Llama 4 Scout などのモデルに接続できます。
+- ハイブリッド:Liquid AI のオンデバイスモデル + OpenRouter クラウド + カスタムバックエンド
+- Liquid AI 自身のアプリ。オンデバイスモデルに加え、OpenRouter とカスタムバックエンドが例外的ではなく主要機能
+- ストアの説明ではオンデバイス・オフライン利用。無料ではなく買い切り
+- ローカルモデルに加え、ストアの説明では Pro でクラウド AI も任意で利用可能
+- 無料でダウンロード可能。ストアの説明では Pro でクラウド AI も任意で使えるため、厳密にはクラウドなしのアプリではありません
+- Liquid Apollo のカスタムバックエンドモードに構造が最も近い。ストアの説明に OpenRouter のようなクラウドモードの記載はなし
+- 価格は日本の App Store のもので、2026年12月23日に読み取った内容です。このページとは無関係に変わります。サードパーティ製アプリの対応プラットフォームや機能も変わるため、判断の前に各アプリのページで最新情報を確認してください。
+- **Liquid AI 自身のオンデバイスモデルをスマートフォンで試したい読者。** Liquid Apollo は、別のプロジェクト用のツールキットを選ぶ前に、コードを書かずに LFM モデルを試せる手段です。LEAP SDK は非推奨とされているので、先に Liquid AI のドキュメントを確認してください。
+- **OpenRouter の API キーの扱いに慣れている人。** すでに OpenRouter のアカウントがあれば、Liquid Apollo の OpenRouter モードで、モバイルクライアントから GPT-6.2 Sol や Llama 4 Scout などのモデルを使えます。
+- **クラウドの選択肢が一切ない、厳密にローカル専用のアプリを求める人。** Liquid Apollo の OpenRouter モードは、有効にするかどうかにかかわらずアプリの掲載機能です。[Private LLM](/ja/power-local-llm/private-llm-review) のほうが合うかもしれません。App Store の説明(2026年12月23日に読み取った内容)はオンデバイスでのオフライン利用を説明し、クラウドモードには触れていません。[Enclave AI](/ja/power-local-llm/enclave-ai-review) はストアの説明では Pr
+- **「端末内で動く」ならすべてのモードがオフラインだと考える人。** オフラインで動くのはオンデバイスモードだけで、OpenRouter とカスタムバックエンドのモードは、設計上どちらもネットワーク接続が必要です。
+- **OpenRouter やセルフホストサーバーを用意せずに大型モデルの性能を求める人。** オンデバイスモデルは小さく(LFM3 のテキストモデルは 1.7B パラメータ)、Liquid AI 自身も、エージェント的なコーディングや知識では大きなモデルが依然として優れると述べています。そうした用途には OpenRouter モードか自分のサーバーが向いています。
+- Liquid Apollo のオンデバイスモードはオフラインですが、同じアプリにはネットワーク接続が必要な OpenRouter モードとカスタムバックエンドモードもあります。会話が端末から出ていないと考える前に、どのモードが有効かを確認してください。
+- 間違い3:オンデバイスモデルを GPT-6.2 Sol や Llama 4 Scout と同等とみなす
+- Liquid AI 自身の LFM3 の発表は、規模が最も効くエージェント的なコーディングや知識では、大きなモデルが依然として優れると述べています。オンデバイスモデルは速度と小ささを重視した設計で、OpenRouter モードで使えるホスト型モデルの代わりにはなりません。
+- 間違い4:Android と iOS のページが同じ機能を説明していると思い込む
+- App Store の説明は OpenRouter とカスタムバックエンドに触れていますが、Google Play の説明(2026年12月23日に読み取った内容)はオンデバイスモデルを説明するのみで、これらには触れていません。同じ動作を想定する前に、お使いのプラットフォーム版がどのモードに対応するか確認してください。
+- いいえ。オンデバイスモードでは、Liquid Apollo は Liquid AI の小型モデルをダウンロード後に完全オフラインで実行します。ただし同じアプリには OpenRouter のクラウドモードとカスタムバックエンドモードもあり、どちらもインターネットまたはネットワーク接続が必要です。オフラインで動くのはオンデバイスモードだけです。
+- LEAP(Liquid Edge-AI Platform)は、スマートフォンなどのエッジデバイスで小型言語モデルを動かすための Liquid AI の開発者向け SDK でした。Liquid AI のドキュメント(2026年12月23日に読み取った内容)は LEAP SDK を非推奨とし、新規プロジェクトには llama.cpp を案内していますが、Liquid Apollo のストアのページは今もローカルモデル対応を「powered by LEAP」と説明しています。
+- バージョン 2.3.0(2026年11月2日)の App Store リリースノートによると、Apollo 2.3 で Liquid AI の最新世代のオンデバイスモデル LFM3 が使えます。アプリ内の一覧にどのサイズが出るかは PromptQuorum では確認していません。以前のバージョンでは LFM2 モデル(350M、700M、1.2B、2.6B パラメータ)が提供されており、Liquid AI の非推奨ページは現在これらを置き換え済みとしています。
+- 自分の OpenRouter API キーをアプリに貼り付け、インターネット経由で GPT-6.2 Sol や Llama 4 Scout(Llama 4 Community License Agreement のもとで公開されているオープンウェイトモデル)などのホスト型モデルに接続するモードです。インターネット接続が必要で、Liquid AI 自身のオンデバイスモデルとは無関係です。
+- Liquid AI, Inc. です。同社はオンデバイスモードで使われる LFM モデルも開発しています。プライバシーポリシーにはマサチューセッツ州ケンブリッジの所在地が記載され、2025年7月15日のプレスリリースは、Aaron Ng 氏が設計した Liquid Apollo を同社が買収したと述べています(どちらも2026年12月23日に読み取った内容)。
+- Liquid Apollo の App Store のプライバシーラベル(開発元の申告)は Liquid AI がアプリからデータを収集しないとしており、Google Play のデータセーフティは「No data collected」と表示し、ローカルモードにはアカウントも不要です(すべて2026年12月23日に読み取った内容)。この申告が対象とするのはアプリであり、OpenRouter やセルフホストのバックエンドは対象外です。それらにデータを送れば、それぞれ独自の取り扱いが適用されます。PromptQuorum はアプリのネットワーク通信を監査していません。
+- あまり向いていません。Liquid Apollo の OpenRouter モードは、一度も有効にしなくても掲載されている機能です。[Private LLM](/ja/power-local-llm/private-llm-review) は App Store の説明(2026年12月23日に読み取った内容)でオンデバイスでのオフライン利用を説明し、クラウドモードには触れていないため、この条件にはより合うかもしれません。[Enclave AI](/ja/power-local-llm/enclave-ai-review) はストアの説明では Pro サブスクリプションで任意のクラウド AI 
+- LFM3 モデルにはどのライセンスが適用され、商用利用は制限されますか?
+- LFM3-1.7B のモデルカードは LFM Open License v1.0 を挙げています。Liquid AI のライセンス本文(2026年12月23日に読み取った内容)によれば、これは Apache 2.0 をベースとし、年間売上高が 1,000 万米ドル以上の法人による商用利用は許諾されず、該当する場合は sales@liquid.ai への連絡が求められます。研究目的の利用と適格な非営利団体による利用は認められており、法人の定義には支配する法人、支配される法人、共通の支配下にある法人が含まれます。これはモデルの重みに関する話で Apollo アプリの利用には関係せず、法的助言ではあ
+- Liquid Apollo は日本語、韓国語、ドイツ語で使えますか?
+- アプリの画面は英語のみです。App Store のページは、米国・日本・韓国・ドイツのストアで言語として英語だけを挙げています(2026年12月23日に読み取った内容)。LFM3-1.7B のモデルカードは日本語、韓国語、ドイツ語を含む16言語を挙げているため、これらの言語でのチャットはモデルの公表範囲内ですが、出力品質は PromptQuorum では試していません。同日のストアの評価は、日本が48件で5点満点中4.5、韓国が9件で4.4、ドイツが96件で4.4です。
+- Liquid Apollo の最終更新はいつですか?
+- Google Play には2026年12月22日の更新と表示され、App Store には2026年12月21日リリースのバージョン 2.3.5 が掲載されています(どちらも2026年12月23日に読み取った内容)。このページの日付から3か月以内なので、開発停止の警告は付きません。LFM3 を導入したバージョン 2.3.0 は2026年11月2日でした。
+- Liquid Apollo はハイブリッドアプリであり、App Store の説明自体が OpenRouter とカスタムバックエンドを機能として挙げることでそれを示しています。オンデバイスモードは Liquid AI の小型モデルを無料でオフライン実行する手段で、リリースノートによれば現在は LFM3 世代であり、アプリは2026年12月21日と22日に更新されました。未解決の点も残ります。ストアのページがなお挙げている LEAP SDK を Liquid AI のドキュメントは非推奨としており、現行ビルドがどのエンジンを使うかの記述は PromptQuorum では見つからず、プライバシー
+- [App Store の Liquid Apollo](https://apps.apple.com/jp/app/liquid-apollo/id6448019325) — バージョン 2.3.5、リリースノート、評価、価格、対応プラットフォーム、プライバシーラベル、アプリの説明全文(2026年12月23日に読み取った内容)。
+- [Google Play の Liquid Apollo](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ja) — Android 版の提供状況、最終更新日(2026年12月22日)、データセーフティの項目(2026年12月23日に読み取った内容)。
+- [Liquid AI](https://www.liquid.ai/) — 企業サイト(2026年12月23日に読み取った内容)。
+- [LEAP SDK の概要](https://docs.liquid.ai/deployment/on-device/sdk/overview) — LEAP SDK を非推奨とする Liquid AI のドキュメント(2026年12月23日に読み取った内容)。
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — Liquid Apollo の買収を含む Liquid AI の2025年7月15日のプレスリリース(2026年12月23日に読み取った内容)。
+- [Liquid AI のプライバシーポリシー](https://www.liquid.ai/privacy-policy) — Liquid AI のサービスにおけるデータの取り扱い(最終更新2026年9月30日、2026年12月23日に読み取った内容)。
+- [OpenRouter](https://openrouter.ai/) — Liquid Apollo の OpenRouter モードが接続するサードパーティのサービス。モデルページを含む(2026年12月23日に読み取った内容)。
+- [LFM3 の発表](https://www.liquid.ai/blog/lfm3) — モデルファミリー、ベンチマーク比較、サイズに関する記述を含む Liquid AI の2026年10月27日の記事(2026年12月23日に読み取った内容)。
+- [LFM3-1.7B のモデルカード](https://huggingface.co/LiquidAI/LFM3-1.7B) — ライセンス名、対応言語、記載された制約(2026年12月23日に読み取った内容)。
+- [LFM Open License](https://www.liquid.ai/lfm-license) — 年間売上高の基準を含むライセンス本文(2026年12月23日に読み取った内容)。
+- [Liquid AI の非推奨ページ](https://docs.liquid.ai/lfm/help/deprecations) — 非推奨の LFM2 モデルと後継モデル(2026年12月23日に読み取った内容)。
+- [Liquid AI の利用規約](https://www.liquid.ai/terms-conditions) — 規約に記載された法人(最終更新2026年9月30日、2026年12月23日に読み取った内容)。
+- [Private LLM](https://apps.apple.com/jp/app/id6448106860)、[Layla](https://apps.apple.com/jp/app/id6456886656)、[Enclave AI](https://apps.apple.com/jp/app/id6476614556)、[Arbiter](https://apps.apple.com/jp/app/id6747954532) の App Store のページ — 比較表の価格とクラウド機能に関する記載(2026年12月23日に読み取った内容)。
+- [Private LLM の解説](/ja/power-local-llm/private-llm-review) — App Store の説明にクラウドモードの記載がない、オンデバイス型の代替アプリ。
+- [Enclave AI の解説](/ja/power-local-llm/enclave-ai-review) — ストアの説明では Pro サブスクリプションで任意のクラウド AI を提供する、無料の Apple 向けアプリ。
+- Liquid Apollo 点评：设备端 Liquid AI 模型，另可选云端
+- Liquid Apollo 点评：哪些本地运行，哪些不是
+- Liquid Apollo 由 [Liquid AI, Inc.](https://www.liquid.ai/) 开发，是一款适用于 iPhone、iPad、Mac、Apple Vision 和 Android 的免费聊天应用。它并非纯本地应用：除了在设备上与 Liquid AI 的小型模型聊天，还提供 OpenRouter 连接（使用你自己的 API 密钥）以访问托管模型，以及连接你自己电脑上自托管 LM Studio 或 Ollama 服务器的自定义后端模式。根据其 [App Store 页面](https://apps.apple.com/us/app/liquid-apollo/id
+- Liquid Apollo点评：免费混合应用，可在设备上运行Liquid AI模型，也可选择通过OpenRouter访问云端模型或连接自托管后端。说明哪些内容留在本地。
+- Liquid Apollo点评：适用于 iPhone、Mac 和 Android 的免费应用，可在设备上运行 Liquid AI 模型，也能连接 OpenRouter 云端模型和自托管后端。看看哪些内容留在设备上。
+- **Liquid Apollo 是免费的混合型聊天应用，而不是纯本地应用。其设备端模式在下载后可离线运行 Liquid AI 的小型模型；OpenRouter 和自定义后端模式按设计会通过网络发送消息。根据 Liquid AI 的商店页面，只有设备端模式会把每条消息保留在你的设备上。**
+- 部分是。Liquid Apollo 的设备端模式在下载模型后，无需联网即可运行 Liquid AI 自己的小型模型；2.3.0 版本（2026年11月2日）的 App Store 更新说明称，现在使用的是 LFM3 这一代。同一应用还有 OpenRouter 模式（使用你自己的 API 密钥，通过互联网访问模型）和自定义后端模式，后者与你自己运行的 LM Studio 或 Ollama 服务器通信。Liquid AI 在 App Store 和 Google Play 上的标签声明应用不收集数据，但这是开发者自行声明，PromptQuorum 并未审计网络流量。如果切换到 OpenRouter
+- 设备端模式：Liquid AI 自己的小型模型（2.3.0 版本说明称为 LFM3），下载后可离线运行；应用列出了哪些规模，PromptQuorum 未确认
+- OpenRouter 模式：需要你自己的 OpenRouter API 密钥和网络连接；可访问 GPT-6.2 Sol、Llama 4 Scout 等托管模型，具体取决于 OpenRouter 的目录
+- 版本 2.3.5（App Store 于2026年12月21日发布，Google Play 页面于2026年12月22日更新），703 个评分，满分 5 星中为 4.5 星；两个页面均于2026年12月23日读取
+- Liquid Apollo 是适用于 iPhone、iPad、Mac、Apple Vision 和 Android 的免费应用，可在设备上运行 Liquid AI 自己的小型模型；同时，作为主打功能而非隐藏选项，它还能通过 OpenRouter 连接云端模型，或连接自托管的 LM Studio、Ollama 后端，因此只有设备端模式是离线的。
+- 设备端模式：Liquid AI 自己的小型模型（2.3.0 版本说明称为 LFM3）——下载后可离线运行，无需账号
+- OpenRouter 模式：可访问 GPT-6.2 Sol、Llama 4 Scout 等托管模型——需要你自己的 OpenRouter API 密钥和网络连接
+- App Store 版本 2.3.5（2026年12月21日发布），703 个评分，满分 5 星中为 4.5 星，年龄分级 13+；Google Play 页面于2026年12月22日更新，因此不适用停更警告
+- 开发者：Liquid AI, Inc.（隐私政策中的地址为马萨诸塞州剑桥），同时也开发应用设备端模式所用的 LFM 模型系列
+- 本点评基于 Liquid Apollo 的 App Store 和 Google Play 页面、Liquid AI 的官网、文档与新闻稿，以及 Liquid AI 公布的 LFM3 模型卡，均于2026年12月23日读取。PromptQuorum 没有独立测量 Liquid Apollo 的设备端推理速度，也没有审计网络流量以确认设备端模式下没有数据离开设备——这些是开发者声明的设计，而非第三方验证的保证。
+- 本地模型：Liquid AI 自己的设备端模型；商店页面写有“powered by LEAP, a Liquid AI product”，2.3.0 版本说明提到 LFM3
+- OpenRouter 支持：带上你自己的 OpenRouter API 密钥，即可访问 GPT-6.2 Sol、Llama 4 Scout 等托管模型
+- 2.3.0 至 2.3.5 版本（App Store 更新说明，2026年12月23日读取）：2.3.0（2026年11月2日）加入 LFM3 模型并升级设备端引擎，2.3.2 扩大了设备端模型的上下文窗口，并支持在自定义后端上为视觉模型添加图片附件，2.3.4 将最新的 LFM 模型排在最前，2.3.5（2026年12月21日）加入可跨设备同步、带专属指令的文件夹，在模型选择器中显示 OpenRouter 价格与详情，并支持通过 AirPods 朗读
+- 最近一次上游更新：2026年12月22日（Google Play 页面，2026年12月23日读取）；App Store 显示 2026年12月21日发布的 2.3.5 版本。距今不到三个月，因此不适用停更警告
+- Liquid AI 在2025年7月15日的发布新闻稿（2026年12月23日读取）中，把 LEAP 描述为面向其他应用开发者的 SDK，并称 Liquid AI 收购了由 Aaron Ng 设计的 Liquid Apollo 并对其进行了大幅改进；发布文章把 Apollo 描述为开发者在手机上“vibe-check”模型语气、延迟和行为的地方。Liquid AI 的文档现已将 LEAP SDK 列为弃用（见本地模式一节），因此该应用曾是 LEAP 展示窗口的历史，已不能说明它如今运行在什么之上。
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=zh-CN)
+- 仅使用设备端模式时，设置到在应用内下载模型为止。OpenRouter 模式还需要在 [OpenRouter](https://openrouter.ai/) 创建你自己的账号并生成 API 密钥；自定义后端模式还需要一台已在运行、且手机或 Mac 能访问到的 LM Studio 或 Ollama 服务器。
+- **Liquid Apollo 的设备端模式运行 Liquid AI LFM 系列的小型模型，其商店页面仍把本地模型支持描述为“powered by LEAP, a Liquid AI product”。** 2.3.0 版本（2026年11月2日）的更新说明写道“Apollo 2.3 brings LFM3”，并升级了设备端引擎。这是三种模式中唯一按设计可让对话在无网络连接下留在设备上的模式。Liquid AI 2025年7月15日的新闻稿还提到，除 LFM2 外，Apollo 还提供“other open-source SLMs”的访问，因此本地列表并不局限于 Liquid AI 自家模型
+- **据 Liquid AI 2026年10月27日的发布，LFM3 是一个约 2B 参数的模型系列；其文本模型 LFM3-1.7B 拥有 256K token 上下文窗口，4 位量化后约占 1 GB。** 在 Liquid AI 自己与 Qwen3.5-9B 的对比中，LFM3-1.7B 在工具调用基准 BFCL V4 上得分更高（71.39 对 62.83），在 GPQA Diamond 上得分更低（63.37 对 80.40）；Liquid AI 写道“larger models still win on agentic coding and knowledge, where size m
+- 当前一代：2.3.0 版本说明称为 LFM3；应用的模型选择器列出了哪些规模，PromptQuorum 未确认
+- 上一代：LFM2-350M、LFM2-700M、LFM2-1.2B 和 LFM2-2.6B；Liquid AI 的弃用页面（2026年12月23日读取）列出它们已被 LFM2.5-350M、LFM2.5-1.2B-Instruct 和 LFM3-1.7B 取代，并称弃用模型仍可在 Hugging Face 下载，但不再更新
+- 引擎：Liquid AI 的文档（2026年12月23日读取）把 LEAP SDK 列为弃用，称其“no longer receives new releases”，新项目应使用 llama.cpp；商店页面仍写着“powered by LEAP”，PromptQuorum 没有找到关于 Apollo 当前版本使用哪种引擎的说明
+- 占用：Liquid AI 2025年7月的发布文章称，其最小模型在 4 GB 或更多内存的设备上只需约 300 MB 即可运行；该数字出自 LFM2 时代，而 LFM3 文本模型 4 位量化后据称约占 1 GB
+- 许可证：LFM3-1.7B 模型卡标明采用 LFM Open License v1.0，该许可证以 Apache 2.0 为基础，据其文本（2026年12月23日读取），年收入达 1000 万美元或以上的法律实体的商业使用不在许可范围内；见下方常见问题。这涉及模型权重而非应用的使用，也不构成法律意见
+- 默认加载的模型规模与量化方式，以及哪种变体在某部手机上表现最好，由 Liquid Apollo 自己的模型选择器决定，并可能随应用更新而变化——请查看应用内当前的模型列表，不要假定默认附带某个特定变体。上述质量和速度说法均为 Liquid AI 公布的数据；PromptQuorum 没有独立测量 Liquid Apollo 内的推理速度。
+- 把 OpenRouter API 密钥粘贴到 Liquid Apollo 后，据其自身页面，应用可访问通过 OpenRouter 提供的“nearly every model”，页面举例提到 Meta Llama 3 和 OpenAI 的 ChatGPT-4。OpenRouter 自己的模型页面（2026年12月23日读取）列有 GPT-6.2 Sol 等当前模型，并有 Llama 4 Scout 的页面，这是在 Llama 4 Community License Agreement 下发布的开放权重模型。此模式下发送的消息会离开你的设备，由你通过 OpenRouter 选择的模型和提供商处理
+- 可访问 GPT-6.2 Sol 和 Llama 4 Scout 等托管模型，具体取决于 OpenRouter 当前的目录；据更新说明，2.3.5 版本在模型选择器中加入了 OpenRouter 的价格与详情
+- 如果必须让每条消息都留在设备上，请不要启用 OpenRouter 模式——只使用 Liquid Apollo 的设备端模式，或选择页面中没有云端模式描述的应用，例如 [Private LLM](/zh/power-local-llm/private-llm-review)（其 App Store 描述，2026年12月23日读取，说明的是设备端离线使用）。OpenRouter 自身的隐私与数据保留做法遵循 OpenRouter 的政策，而非 Liquid AI 的——通过此模式发送敏感内容之前，请直接查阅这些政策。
+- **Liquid Apollo 的第三种模式连接到你自己运行的自托管 LLM 服务器，可使用 [LM Studio](https://lmstudio.ai/) 或 [Ollama](https://ollama.com/) 等工具，应用自己的描述把它说成搭建“your own private ChatGPT-like mobile app”。** 2.2.4 版本专门为此模式加入了流式传输可靠性修复，开发者模式的 token 与耗时统计也适用于此；据更新说明，2.3.2 版本为自定义后端上的视觉模型加入了图片附件。
+- Arbiter 的 App Store 页面（2026年12月23日读取）描述了手机客户端通过局域网连接 LM Studio 或 Ollama 的类似做法
+- 列为兼容；PromptQuorum 没有测试 Vision Pro 上的体验
+- Google Play 页面（2026年12月22日更新，165 条评价 4.8 星，下载量 10K+，2026年12月23日读取）介绍了设备端模型，包括对 LFM2-VL 模型的图片输入；与 App Store 页面不同，它没有提到 OpenRouter 或自定义后端，因此在依赖之前请确认 Android 版提供哪些模式。当前所需的系统版本请查看该页面
+- Liquid Apollo 没有 Windows 或 Linux 桌面版。若在 Windows 或 Linux 电脑上搭建自定义后端，LM Studio 或 Ollama 服务器本身可以在这些平台上运行，尽管 Liquid Apollo 客户端不能。App Store 页面在美国、日本、韩国和德国商店中仅提供英语一种语言（2026年12月23日读取），因此应用自身的文字是英文；LFM3-1.7B 模型卡列出 16 种语言，包括日语、韩语和德语。
+- **Liquid Apollo 在 App Store 上的隐私标签由开发者声明，称 Liquid AI 不从应用收集任何数据，Google Play 的数据安全部分同样标注“No data collected”和“No data shared with third parties”（均于2026年12月23日读取）。** 使用设备端模式无需账号。这些是开发者自行声明的标签，未经独立验证，也无法说明消息一旦发送到 OpenRouter 或自托管后端后会如何处理，因为那些是 Liquid AI 控制之外的独立服务。
+- 隐私取决于模式，而不是整个应用：按 Liquid AI 的说法，设计上设备端聊天不会把你的消息内容发送到设备之外；PromptQuorum 没有验证这一点。OpenRouter 模式会把消息内容发送给 OpenRouter 和你选择的模型提供商，适用其各自的隐私条款。自定义后端模式会把消息内容发送到你配置的服务器，取决于你如何设置该服务器。
+- 设备端模式无需账号；Liquid AI 的商店标签声明应用不收集数据
+- Liquid AI 的隐私政策（最后更新于2026年9月30日，2026年12月23日读取）针对其服务总体描述了数据和工具，包括 Google Analytics、PostHog 和会话回放；正文没有提到 Apollo，因此 PromptQuorum 无法判断其中哪些适用于该应用
+- 2.3.5 版本加入了可跨设备同步、带专属指令的文件夹；PromptQuorum 读取的资料没有说明这些同步数据存放在哪里
+- **Liquid Apollo 由 [Liquid AI, Inc.](https://www.liquid.ai/) 开发，该公司同时开发应用设备端模式使用的 LFM 模型系列，以及其文档现已列为弃用的 LEAP SDK。** Liquid AI 2025年7月15日的新闻稿称，公司收购了由 Aaron Ng 设计的 Liquid Apollo，并对其进行了大幅改进。其隐私政策列出的地址位于马萨诸塞州剑桥，使用条款称 Liquid AI, Inc. 为特拉华州公司（均于2026年12月23日读取）。
+- 同时开发：LFM 模型系列和 LEAP SDK（文档中列为弃用）
+- Liquid AI 的资料把 Apollo 既定位为面向消费者的聊天应用，也定位为其模型的展示窗口，因此适合把它当作终端用户应用来评估。如果你在为自己的应用选择工具包，请先查看 Liquid AI 当前的文档，因为 LEAP SDK 被列为弃用。
+- Liquid AI 的小型模型下载后可完全离线运行，本地聊天无需联网。
+- 这些模型按设计就很小（LFM3 文本模型为 1.7B 参数），Liquid AI 自己也说，在智能体编程和知识方面，更大的模型仍然更强。
+- 在与本地聊天相同的界面中访问 GPT-6.2 Sol 或 Llama 4 Scout 等模型。
+- 混合：Liquid AI 设备端模型 + OpenRouter 云端 + 自定义后端
+- Liquid AI 自家应用：设备端模型，OpenRouter 和自定义后端是主打功能而非边缘情况
+- 本地模型，据商店页面另可通过 Pro 选用云端 AI
+- 免费下载；据商店页面可通过 Pro 选用云端 AI，因此并非严格意义上的无云应用
+- 结构上最接近 Liquid Apollo 的自定义后端模式；其商店页面没有提到类似 OpenRouter 的云端模式
+- 价格为美国 App Store 的价格，2026年12月23日读取，会独立于本页发生变化。第三方应用的平台和功能细节也会变化，决定前请在各应用自己的页面核实最新情况。
+- **想在手机上试用 Liquid AI 自家设备端模型的读者。** 在为独立项目选择工具包之前，Liquid Apollo 是无需编程就能试用 LFM 模型的方式；LEAP SDK 被列为弃用，请先查看 Liquid AI 的文档。
+- **熟悉管理 OpenRouter API 密钥的用户。** 如果你已有 OpenRouter 账号，Liquid Apollo 的 OpenRouter 模式可让你在移动客户端访问 GPT-6.2 Sol、Llama 4 Scout 等模型。
+- **想要完全没有云端选项的严格本地应用的读者。** 无论你是否启用，Liquid Apollo 的 OpenRouter 模式都是该应用页面列出的功能。[Private LLM](/zh/power-local-llm/private-llm-review) 可能更合适：其 App Store 描述（2026年12月23日读取）说明的是设备端离线使用，没有提到云端模式。[Enclave AI](/zh/power-local-llm/enclave-ai-review) 据其页面可通过 Pro 订阅选用云端 AI，因此也不是严格的无云应用（请在各自页面查看当前功能）。
+- **以为“在设备上运行”就意味着所有模式都离线的读者。** 只有设备端模式是离线的；OpenRouter 和自定义后端模式按设计都需要网络连接。
+- **希望不设置 OpenRouter 或自托管服务器就获得大模型能力的读者。** 设备端模型很小（LFM3 文本模型为 1.7B 参数），Liquid AI 自己也说，在智能体编程和知识方面更大的模型仍然更强，所以这类任务应交给 OpenRouter 模式或你自己的服务器。
+- Liquid Apollo 的设备端模式是离线的，但同一应用还带有需要网络连接的 OpenRouter 和自定义后端模式。在假定对话从未离开设备之前，请先确认当前启用的是哪种模式。
+- 误区 3：把设备端模型当作与 GPT-6.2 Sol 或 Llama 4 Scout 相当
+- Liquid AI 自己的 LFM3 发布文章称，在规模最关键的智能体编程和知识方面，更大的模型仍然更强。设备端模型为速度和小体积而设计，并非 OpenRouter 模式所能访问的托管模型的替代品。
+- 误区 4：以为 Android 和 iOS 页面描述的是相同功能
+- App Store 的描述提到了 OpenRouter 和自定义后端；Google Play 的描述（2026年12月23日读取）介绍的是设备端模型，没有提到这两者。在假定行为完全一致之前，请确认你所用平台的版本提供哪些模式。
+- 不是。在设备端模式下，Liquid Apollo 在下载后可完全离线运行 Liquid AI 的小型模型。但同一应用还有 OpenRouter 云端模式和自定义后端模式，两者都需要互联网或网络连接。只有设备端模式是离线的。
+- LEAP（Liquid Edge-AI Platform）曾是 Liquid AI 用于在手机等边缘设备上运行小型语言模型的开发者 SDK。Liquid AI 的文档（2026年12月23日读取）把 LEAP SDK 列为弃用，并让新项目改用 llama.cpp，而 Liquid Apollo 的商店页面仍把本地模型支持写作“powered by LEAP”。
+- 据 2.3.0 版本（2026年11月2日）的 App Store 更新说明，Apollo 2.3 带来了 Liquid AI 最新一代设备端模型 LFM3；应用内列表显示哪些规模，PromptQuorum 未确认。早期版本提供 LFM2 模型（350M、700M、1.2B 和 2.6B 参数），Liquid AI 的弃用页面现已列出它们被取代。
+- 可将你自己的 OpenRouter API 密钥粘贴到应用中，通过互联网访问 GPT-6.2 Sol、Llama 4 Scout（在 Llama 4 Community License Agreement 下发布的开放权重模型）等托管模型。此模式需要网络连接，与 Liquid AI 自己的设备端模型无关。
+- Liquid AI, Inc.，该公司同时开发设备端模式使用的 LFM 模型。其隐私政策列出的地址位于马萨诸塞州剑桥，2025年7月15日的新闻稿称其收购了由 Aaron Ng 设计的 Liquid Apollo（均于2026年12月23日读取）。
+- Liquid Apollo 在 App Store 上的隐私标签（由开发者声明）称 Liquid AI 不从应用收集数据，Google Play 数据安全部分标注“No data collected”，本地模式也无需账号（均于2026年12月23日读取）。这一声明只涵盖应用本身，不涵盖 OpenRouter 或自托管后端，一旦你通过它们发送数据，它们有各自的隐私做法；PromptQuorum 没有审计该应用的网络流量。
+- 不太理想。Liquid Apollo 的 OpenRouter 模式即使你从不启用，也是页面列出的功能。[Private LLM](/zh/power-local-llm/private-llm-review) 在其 App Store 描述（2026年12月23日读取）中说明的是设备端离线使用，没有提到云端模式，因此可能更符合这一要求；[Enclave AI](/zh/power-local-llm/enclave-ai-review) 据其页面可通过 Pro 订阅选用云端 AI。请在各自页面查看当前功能。
+- LFM3-1.7B 模型卡标明采用 LFM Open License v1.0。据 Liquid AI 的许可证文本（2026年12月23日读取），它以 Apache 2.0 为基础，年收入达 1000 万美元或以上的法律实体的商业使用不在许可范围内，Liquid AI 要求这类实体联系 sales@liquid.ai；研究用途和合格非营利组织的使用被允许，法律实体的定义包括受控、控制以及处于共同控制下的实体。这涉及模型权重而非 Apollo 应用的使用，也不构成法律意见：商业使用前请阅读完整许可证。
+- Liquid Apollo 支持日语、韩语或德语吗？
+- 应用界面仅有英文：其 App Store 页面在美国、日本、韩国和德国商店中只提供英语一种语言（2026年12月23日读取）。LFM3-1.7B 模型卡列出 16 种语言，包括日语、韩语和德语，因此用这些语言聊天在模型声明的范围内；PromptQuorum 没有测试输出质量。同日各商店评分：日本 48 个评分为 4.5 星（满分 5 星），韩国 9 个评分为 4.4 星，德国 96 个评分为 4.4 星。
+- Liquid Apollo 最近一次更新是什么时候？
+- Google Play 显示更新于2026年12月22日，App Store 列出的 2.3.5 版本发布于2026年12月21日（均于2026年12月23日读取）。距本页日期不到三个月，因此不适用停更警告；带来 LFM3 的 2.3.0 版本发布于2026年11月2日。
+- Liquid Apollo 是一款混合应用，其 App Store 描述把 OpenRouter 和自定义后端模式列为功能，本身就说明了这一点。其设备端模式是离线运行 Liquid AI 小型模型的免费方式；据更新说明，现在是 LFM3 这一代，应用在2026年12月21日和22日有过更新。仍有未决之处：商店页面仍写着的 LEAP SDK 在 Liquid AI 的文档中被列为弃用，PromptQuorum 没有找到关于当前版本使用哪种引擎的说明，隐私标签也是开发者自行声明。想要没有云端模式的应用的读者，可以阅读 [Private LLM](/zh/power-local-llm/privat
+- [App Store 上的 Liquid Apollo](https://apps.apple.com/us/app/liquid-apollo/id6448019325) — 2.3.5 版本、更新说明、评分、价格、平台要求、隐私标签和完整应用描述，2026年12月23日读取。
+- [Google Play 上的 Liquid Apollo](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=zh-CN) — Android 版提供情况、最后更新日期（2026年12月22日）和数据安全部分，2026年12月23日读取。
+- [Liquid AI](https://www.liquid.ai/) — 公司官网，2026年12月23日读取。
+- [LEAP SDK 概览](https://docs.liquid.ai/deployment/on-device/sdk/overview) — 把 LEAP SDK 列为弃用的 Liquid AI 文档，2026年12月23日读取。
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — Liquid AI 2025年7月15日的新闻稿，含对 Liquid Apollo 的收购，2026年12月23日读取。
+- [Liquid AI 隐私政策](https://www.liquid.ai/privacy-policy) — Liquid AI 各项服务的数据处理说明（最后更新于2026年9月30日），2026年12月23日读取。
+- [OpenRouter](https://openrouter.ai/) — Liquid Apollo 的 OpenRouter 模式所连接的第三方服务，包括其模型页面，2026年12月23日读取。
+- [LFM3 发布文章](https://www.liquid.ai/blog/lfm3) — Liquid AI 2026年10月27日关于模型系列、基准对比和体积说明的文章，2026年12月23日读取。
+- [LFM3-1.7B 模型卡](https://huggingface.co/LiquidAI/LFM3-1.7B) — 许可证名称、支持语言和所述限制，2026年12月23日读取。
+- [LFM Open License](https://www.liquid.ai/lfm-license) — 含年收入门槛的许可证文本，2026年12月23日读取。
+- [Liquid AI 弃用页面](https://docs.liquid.ai/lfm/help/deprecations) — 已弃用的 LFM2 模型及其替代模型，2026年12月23日读取。
+- [Liquid AI 使用条款](https://www.liquid.ai/terms-conditions) — 条款中所列的公司实体（最后更新于2026年9月30日），2026年12月23日读取。
+- [Private LLM](https://apps.apple.com/us/app/id6448106860)、[Layla](https://apps.apple.com/us/app/id6456886656)、[Enclave AI](https://apps.apple.com/us/app/id6476614556) 和 [Arbiter](https://apps.apple.com/us/app/id6747954532) 的 App Store 页面 — 对比表中的价格和云端功能表述，2026年12月23日读取。
+- [Private LLM 点评](/zh/power-local-llm/private-llm-review) — App Store 描述中没有提到云端模式的设备端替代应用。
+- [Enclave AI 点评](/zh/power-local-llm/enclave-ai-review) — 据其页面可通过 Pro 订阅选用云端 AI 的免费 Apple 应用。
+- مراجعة Liquid Apollo: نماذج Liquid AI على الجهاز مع سحابة اختيارية
+- مراجعة تطبيق Liquid Apollo: ما يعمل محلياً وما لا يعمل
+- Liquid Apollo من [Liquid AI, Inc.](https://www.liquid.ai/) تطبيق دردشة مجاني لأجهزة iPhone وiPad وMac وApple Vision وAndroid. وهو ليس تطبيقاً محلياً فقط: فإلى جانب الدردشة على الجهاز مع نماذج Liquid AI الصغيرة، يوفر اتصالاً بـ OpenRouter (بمفتاح API الخاص بك) للوصول إلى نماذج مستضافة، ووضع خادم مخصص
+- مراجعة Liquid Apollo: تطبيق مجاني هجين يشغّل نماذج Liquid AI على الجهاز، مع وصول اختياري إلى OpenRouter وخوادم مستضافة ذاتياً. ما الذي يبقى محلياً.
+- مراجعة Liquid Apollo: تطبيق مجاني لأجهزة iPhone وMac وAndroid يشغّل نماذج Liquid AI على الجهاز، ويتصل أيضاً بنماذج OpenRouter السحابية وبخوادم مستضافة ذاتياً. ما الذي يبقى على جهازك.
+- **Liquid Apollo تطبيق دردشة هجين ومجاني وليس تطبيقاً محلياً فقط. يشغّل وضع الجهاز نماذج Liquid AI الصغيرة دون اتصال بعد تنزيلها، بينما يرسل وضعا OpenRouter والخادم المخصص الرسائل عبر الشبكة بحسب التصميم. وبحسب صفحات Liquid AI في المتاجر، وحده وضع الجهاز يُبقي كل رسالة على جهازك.**
+- جزئياً. يشغّل وضع الجهاز في Liquid Apollo نماذج Liquid AI الصغيرة الخاصة بها دون اتصال بالإنترنت بعد تنزيل النموذج، وتذكر ملاحظات الإصدار 2.3.0 في App Store (2 نوفمبر 2026) أنها صارت من جيل LFM3. ويحتوي التطبيق نفسه أيضاً على وضع OpenRouter (مفتاح API الخاص بك ونماذج عبر الإنترنت) ووضع خادم مخصص يتص
+- وضع الجهاز: نماذج Liquid AI الصغيرة الخاصة بها (LFM3 بحسب ملاحظات الإصدار 2.3.0)، دون اتصال بعد التنزيل؛ ولم تؤكد PromptQuorum الأحجام التي يعرضها التطبيق
+- وضع OpenRouter: يتطلب مفتاح OpenRouter API الخاص بك واتصالاً بالإنترنت؛ ويصل إلى نماذج مستضافة مثل GPT-6.2 Sol أو Llama 4 Scout بحسب كتالوج OpenRouter
+- الإصدار 2.3.5 (App Store: صدر في 21 ديسمبر 2026؛ صفحة Google Play حُدّثت في 22 ديسمبر 2026)، بتقييم 4.5 من 5 من 703 تقييمات؛ وقد قُرئت الصفحتان في 23 ديسمبر 2026
+- الوضع المحلي: نماذج LFM وLEAP
+- Liquid Apollo تطبيق مجاني لأجهزة iPhone وiPad وMac وApple Vision وAndroid يشغّل نماذج Liquid AI الصغيرة الخاصة بها على الجهاز، ويتصل أيضاً — كميزة معلنة لا مخفية — بنماذج سحابية عبر OpenRouter وبخوادم LM Studio أو Ollama مستضافة ذاتياً، لذلك فإن وضع الجهاز وحده يعمل دون اتصال.
+- وضع الجهاز: نماذج Liquid AI الصغيرة الخاصة بها (LFM3 بحسب ملاحظات الإصدار 2.3.0) — دون اتصال بعد التنزيل ولا يلزم حساب
+- وضع OpenRouter: يصل إلى نماذج مستضافة مثل GPT-6.2 Sol أو Llama 4 Scout — يتطلب مفتاح OpenRouter API الخاص بك واتصالاً بالإنترنت
+- الإصدار 2.3.5 في App Store (صدر في 21 ديسمبر 2026)، بتقييم 4.5 من 5 من 703 تقييمات، والتصنيف العمري 13+؛ وحُدّثت صفحة Google Play في 22 ديسمبر 2026، فلا ينطبق تحذير توقف المشروع
+- المطوّر: Liquid AI, Inc. (عنوانها في سياسة الخصوصية في كامبريدج بولاية ماساتشوستس)، وهي تطوّر أيضاً عائلة نماذج LFM المستخدمة في وضع الجهاز
+- تعتمد هذه المراجعة على صفحتي Liquid Apollo في App Store وGoogle Play، وموقع Liquid AI ووثائقها ومواد الصحافة الصادرة عنها، وبطاقة نموذج LFM3 التي نشرتها Liquid AI، وكلها قُرئت في 23 ديسمبر 2026. لم تقِس PromptQuorum سرعة الاستدلال على الجهاز في Liquid Apollo بشكل مستقل، ولم تدقق حركة الشبكة للتأكد م
+- **Liquid Apollo عميل محادثة طورته [Liquid AI, Inc.](https://www.liquid.ai/) يتيح لك التحدث مع نماذج الذكاء الاصطناعي بثلاث طرق مختلفة: نموذج يعمل على جهازك الخاص، أو نموذج مستضاف يُوصَل إليه عبر الإنترنت من خلال OpenRouter، أو نموذج يعمل على خادم تستضيفه أنت بنفسك.** تصفه Liquid AI، في صفحة التطبيق 
+- النماذج المحلية: نماذج Liquid AI الخاصة بها على الجهاز؛ تذكر صفحتا المتجرين «powered by LEAP, a Liquid AI product»، وتذكر ملاحظات الإصدار 2.3.0 نموذج LFM3
+- دعم OpenRouter: أحضر مفتاح OpenRouter API الخاص بك للوصول إلى نماذج مستضافة، مثل GPT-6.2 Sol أو Llama 4 Scout
+- الإصدارات 2.3.0 إلى 2.3.5 (ملاحظات إصدار App Store، قُرئت في 23 ديسمبر 2026): نماذج LFM3 ومحرك محدَّث على الجهاز في 2.3.0 (2 نوفمبر 2026)، ونافذة سياق أكبر للنماذج على الجهاز ومرفقات صور لنماذج الرؤية على الخوادم المخصصة في 2.3.2، وعرض أحدث نماذج LFM أولاً في 2.3.4، وفي 2.3.5 (21 ديسمبر 2026) مجلدات
+- آخر تحديث من المطوّر: 22 ديسمبر 2026 (صفحة Google Play، قُرئت في 23 ديسمبر 2026)؛ ويعرض App Store الإصدار 2.3.5 الصادر في 21 ديسمبر 2026. مضى على ذلك أقل من ثلاثة أشهر، فلا ينطبق تحذير توقف المشروع
+- يصف البيان الصحفي الذي أصدرته Liquid AI عند الإطلاق في 15 يوليو 2025 (قُرئ في 23 ديسمبر 2026) LEAP بأنه SDK لمطوّري التطبيقات الآخرين، ويقول إن Liquid AI استحوذت على Liquid Apollo الذي صممه Aaron Ng وطوّرته تطويراً كبيراً؛ ويصف منشور الإطلاق Apollo بأنه مكان يستطيع فيه المطوّرون «vibe-check» لنبرة ا
+- [App Store](https://apps.apple.com/sa/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/sa/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/sa/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ar)
+- عند استخدام وضع الجهاز فقط، تنتهي عملية الإعداد بتنزيل نموذج من داخل التطبيق. ويتطلب وضع OpenRouter إضافةً إلى ذلك إنشاء حسابك الخاص على [OpenRouter](https://openrouter.ai/) وتوليد مفتاح API؛ ويتطلب وضع الخادم المخصص إضافةً إلى ذلك خادم LM Studio أو Ollama يعمل بالفعل ويمكن الوصول إليه من هاتفك أو M
+- الوضع المحلي: نماذج LFM وLEAP
+- **يشغّل وضع الجهاز في Liquid Apollo نماذج صغيرة من عائلة LFM التابعة لـ Liquid AI، ولا تزال صفحتا المتجرين تصفان دعم النماذج المحلية بعبارة «powered by LEAP, a Liquid AI product».** وتقول ملاحظات الإصدار 2.3.0 (2 نوفمبر 2026): «Apollo 2.3 brings LFM3» مع محرك محدَّث على الجهاز. وهذا هو الوضع الوحيد 
+- **بحسب إعلان Liquid AI في 27 أكتوبر 2026، LFM3 عائلة نماذج بنحو 2 مليار معامل؛ ونموذجها النصي LFM3-1.7B له نافذة سياق بطول 256K رمز ويتسع في نحو 1 غيغابايت بتكميم 4 بت.** وفي مقارنة Liquid AI نفسها مع Qwen3.5-9B، يسجّل LFM3-1.7B درجة أعلى في اختبار استخدام الأدوات BFCL V4 (71.39 مقابل 62.83) ودرجة أ
+- الجيل الحالي: LFM3 بحسب ملاحظات الإصدار 2.3.0؛ ولم تؤكد PromptQuorum الأحجام التي يعرضها منتقي النماذج في التطبيق
+- الجيل السابق: LFM2-350M وLFM2-700M وLFM2-1.2B وLFM2-2.6B؛ وتذكر صفحة الإهمال لدى Liquid AI (قُرئت في 23 ديسمبر 2026) أنها استُبدلت بـ LFM2.5-350M وLFM2.5-1.2B-Instruct وLFM3-1.7B، وتقول إن النماذج المهجورة تبقى قابلة للتنزيل من Hugging Face لكنها لا تتلقى تحديثات
+- المحرك: تصنّف وثائق Liquid AI (قُرئت في 23 ديسمبر 2026) LEAP SDK على أنه مهجور وتقول إنه «no longer receives new releases» وإن المشاريع الجديدة ينبغي أن تستخدم llama.cpp؛ ولا تزال صفحتا المتجرين تذكران «powered by LEAP»، ولم تجد PromptQuorum أي بيان عن المحرك الذي تستخدمه إصدارات Apollo الحالية
+- المساحة: ذكر منشور الإطلاق الصادر عن Liquid AI في يوليو 2025 أن أصغر نماذجها تعمل بنحو 300 ميغابايت على أجهزة بذاكرة 4 غيغابايت أو أكثر؛ وهذا الرقم يعود إلى عهد LFM2، أما نموذج LFM3 النصي فيقال إنه يتسع في نحو 1 غيغابايت بتكميم 4 بت
+- الترخيص: تذكر بطاقة نموذج LFM3-1.7B ترخيص LFM Open License v1.0، وهو مبني على Apache 2.0 ولا يرخّص بحسب نصّه (قُرئ في 23 ديسمبر 2026) الاستخدام التجاري للكيانات القانونية التي يبلغ إيرادها السنوي 10 ملايين دولار أمريكي أو أكثر؛ انظر الأسئلة الشائعة أدناه. وهذا يتعلق بأوزان النموذج لا باستخدام التطبي
+- يُحدَّد حجم النموذج والتكميم المحمَّلان افتراضياً، وأي متغيّر يعمل أفضل على هاتف بعينه، داخل منتقي النماذج في Liquid Apollo نفسه، وقد يتغير بين تحديثات التطبيق؛ فراجع قائمة النماذج الحالية في التطبيق بدلاً من افتراض أن متغيراً معيناً يأتي افتراضياً. وادعاءات الجودة والسرعة أعلاه هي أرقام نشرتها Liqu
+- بعد لصق مفتاح OpenRouter API في Liquid Apollo، يستطيع التطبيق بحسب صفحته الخاصة الوصول إلى «nearly every model» المتاح عبر OpenRouter، وتذكر الصفحة Meta Llama 3 وChatGPT-4 من OpenAI كأمثلة. وتعرض صفحة النماذج في OpenRouter (قُرئت في 23 ديسمبر 2026) نماذج حالية مثل GPT-6.2 Sol، ولدى OpenRouter صفحة ل
+- يصل إلى نماذج مستضافة مثل GPT-6.2 Sol وLlama 4 Scout بحسب كتالوج OpenRouter الحالي؛ وأضاف الإصدار 2.3.5 أسعار OpenRouter وتفاصيله إلى منتقي النماذج بحسب ملاحظات الإصدار
+- إذا كان إبقاء كل رسالة على الجهاز شرطاً صارماً، فلا تفعّل وضع OpenRouter: استخدم وضع الجهاز في Liquid Apollo فقط، أو اختر تطبيقاً لا تصف صفحته أي وضع سحابي، مثل [Private LLM](/ar/power-local-llm/private-llm-review) (يصف وصفه في App Store، المقروء في 23 ديسمبر 2026، الاستخدام على الجهاز ودون اتصال). 
+- **يتصل الوضع الثالث في Liquid Apollo بخادم LLM مستضاف ذاتياً تشغّله بنفسك باستخدام أدوات مثل [LM Studio](https://lmstudio.ai/) أو [Ollama](https://ollama.com/)، ويصف وصف التطبيق نفسه ذلك بأنه بناء «your own private ChatGPT-like mobile app».** وأضاف الإصدار 2.2.4 إصلاحات لموثوقية البث في هذا الوضع، إ
+- تصف صفحة Arbiter في App Store (قُرئت في 23 ديسمبر 2026) اتصالاً مشابهاً عبر الشبكة المحلية بين تطبيق الهاتف وLM Studio أو Ollama
+- مُدرج كمتوافق؛ ولم تختبر PromptQuorum تجربة Vision Pro
+- تصف صفحة Google Play (حُدّثت في 22 ديسمبر 2026، بتقييم 4.8 نجوم من 165 مراجعة وأكثر من 10K تنزيل، قُرئت في 23 ديسمبر 2026) النماذج على الجهاز، ومنها إدخال الصور لنماذج LFM2-VL؛ وعلى خلاف صفحة App Store لا تذكر OpenRouter ولا الخوادم المخصصة، فتأكد من الأوضاع التي توفرها نسخة Android قبل الاعتماد علي
+- لا يوجد إصدار مكتبي من Liquid Apollo لنظامي Windows أو Linux. وعند إعداد خادم مخصص على حاسوب Windows أو Linux، يمكن تشغيل خادم LM Studio أو Ollama نفسه على تلك الأنظمة حتى لو تعذّر تشغيل عميل Liquid Apollo. وتعرض صفحة App Store الإنجليزية لغةً وحيدة في متاجر الولايات المتحدة واليابان وكوريا وألمانيا
+- **تقول ملصقة الخصوصية لتطبيق Liquid Apollo في App Store، بحسب إقرار المطوّر، إن Liquid AI لا تجمع أي بيانات من التطبيق، وكذلك يذكر قسم أمان البيانات في Google Play «No data collected» و«No data shared with third parties» (قُرئ كلاهما في 23 ديسمبر 2026).** ولا يلزم حساب لاستخدام وضع الجهاز. وهذه ملصق
+- تتوقف الخصوصية هنا على الوضع لا على التطبيق ككل: فبحسب Liquid AI، لا ترسل الدردشة على الجهاز محتوى رسائلك خارج الجهاز بحسب التصميم؛ ولم تتحقق PromptQuorum من ذلك. أما وضع OpenRouter فيرسل محتوى الرسائل إلى OpenRouter وإلى مزوّد النموذج الذي تختاره، وتحكمه شروط الخصوصية الخاصة بهما. ويرسل وضع الخادم 
+- لا يلزم حساب لوضع الجهاز؛ وتصرّح ملصقات Liquid AI في المتجرين بأن التطبيق لا يجمع بيانات
+- تصف سياسة خصوصية Liquid AI (آخر تحديث 30 سبتمبر 2026، قُرئت في 23 ديسمبر 2026) بيانات وأدوات — منها Google Analytics وPostHog وإعادة تشغيل الجلسات — لخدماتها بوجه عام؛ ولا يذكر نصها Apollo، فلم تستطع PromptQuorum معرفة أيّ منها ينطبق على التطبيق
+- أضاف الإصدار 2.3.5 مجلدات بتعليمات خاصة تُزامَن بين الأجهزة؛ ولا تذكر المصادر التي قرأتها PromptQuorum أين تُخزَّن هذه البيانات المُزامَنة
+- **يطوّر Liquid Apollo شركة [Liquid AI, Inc.](https://www.liquid.ai/)، وهي التي تطوّر أيضاً عائلة نماذج LFM المستخدمة في وضع الجهاز، وLEAP SDK الذي تصنّفه وثائقها الآن على أنه مهجور.** ويقول بيان Liquid AI الصحفي في 15 يوليو 2025 إن الشركة استحوذت على Liquid Apollo الذي صممه Aaron Ng وطوّرته تطويراً 
+- تطوّر أيضاً: عائلة نماذج LFM وLEAP SDK (المصنَّف في وثائقها على أنه مهجور)
+- تقدّم مواد Liquid AI تطبيق Apollo بوصفه تطبيق دردشة للمستهلكين وواجهة عرض لنماذجها في الوقت نفسه، لذا يحسن تقييمه كتطبيق للمستخدم النهائي. وإذا كنت تختار حزمة أدوات لبناء تطبيقك الخاص، فراجع أولاً وثائق Liquid AI الحالية لأن LEAP SDK مصنَّف على أنه مهجور.
+- تعمل نماذج Liquid AI الصغيرة دون اتصال تماماً بعد تنزيلها، فلا حاجة إلى الإنترنت للدردشة المحلية.
+- هذه النماذج صغيرة بحسب التصميم (نموذج LFM3 النصي بحجم 1.7 مليار معامل)، وتقول Liquid AI نفسها إن النماذج الأكبر لا تزال أفضل في البرمجة الوكيلية وفي المعرفة.
+- الوصول إلى نماذج مثل GPT-6.2 Sol أو Llama 4 Scout من الواجهة نفسها المستخدمة للدردشة المحلية.
+- هجين: نماذج Liquid AI على الجهاز + سحابة OpenRouter + خادم مخصص
+- تطبيق Liquid AI نفسها: نماذج على الجهاز، مع OpenRouter والخوادم المخصصة كميزات معلنة لا حالات هامشية
+- لا يوجد وضع سحابي في وصف صفحته
+- شراء لمرة واحدة بسعر $4.99
+- استخدام على الجهاز ودون اتصال بحسب صفحته؛ مدفوع لمرة واحدة وليس مجانياً
+- نماذج محلية، مع ذكاء اصطناعي سحابي اختياري عبر Pro بحسب صفحته
+- مجاني مع اشتراك Pro اختياري
+- تنزيل مجاني؛ تتيح صفحته ذكاءً اصطناعياً سحابياً اختيارياً عبر Pro، فهو ليس تطبيقاً بلا سحابة بالمعنى الصارم
+- شراء لمرة واحدة بسعر $19.99 مع عمليات شراء داخل التطبيق
+- مجاني مع عمليات شراء اختيارية للإكراميات
+- الأقرب بنيوياً إلى وضع الخادم المخصص في Liquid Apollo؛ ولا تذكر صفحته وضعاً سحابياً من نوع OpenRouter
+- الأسعار هي أسعار App Store الأمريكي، قُرئت في 23 ديسمبر 2026، وتتغير بمعزل عن هذه الصفحة. كما تتغير تفاصيل المنصات والميزات للتطبيقات الخارجية، فتحقق من المعلومات الحالية في صفحة كل تطبيق قبل أن تقرر.
+- **القرّاء الذين يريدون تجربة نماذج Liquid AI الخاصة على الهاتف.** يتيح Liquid Apollo تجربة نماذج LFM دون برمجة قبل اختيار حزمة أدوات لمشروع منفصل؛ وراجع وثائق Liquid AI أولاً لأن LEAP SDK مصنَّف على أنه مهجور.
+- **المستخدمون المرتاحون لإدارة مفتاح OpenRouter API.** إذا كان لديك حساب OpenRouter، فإن وضع OpenRouter في Liquid Apollo يتيح لك الوصول إلى نماذج مثل GPT-6.2 Sol وLlama 4 Scout من عميل محمول.
+- **القرّاء الذين يريدون تطبيقاً محلياً صارماً بلا أي خيار سحابي.** وضع OpenRouter في Liquid Apollo ميزة مدرجة في التطبيق سواء فعّلته أم لا. وقد يناسبك [Private LLM](/ar/power-local-llm/private-llm-review) أكثر: فوصفه في App Store (المقروء في 23 ديسمبر 2026) يصف الاستخدام على الجهاز ودون اتصال ولا يذك
+- **القرّاء الذين يظنون أن «يعمل على الجهاز» يعني أن كل الأوضاع تعمل دون اتصال.** وضع الجهاز وحده يعمل دون اتصال؛ أما وضعا OpenRouter والخادم المخصص فيتطلبان اتصالاً بالشبكة بحسب التصميم.
+- **القرّاء الذين يريدون قدرات النماذج الكبيرة دون إعداد OpenRouter أو خادم مستضاف ذاتياً.** النماذج على الجهاز صغيرة (نموذج LFM3 النصي بحجم 1.7 مليار معامل)، وتقول Liquid AI نفسها إن النماذج الأكبر لا تزال أفضل في البرمجة الوكيلية وفي المعرفة، لذا فإن هذه المهام تتجه إلى وضع OpenRouter أو إلى خادمك ا
+- وضع الجهاز في Liquid Apollo يعمل دون اتصال، لكن التطبيق نفسه يتضمن أيضاً وضعي OpenRouter والخادم المخصص اللذين يتطلبان اتصالاً بالشبكة. تحقق من الوضع النشط قبل أن تفترض أن المحادثة لم تغادر الجهاز قط.
+- الخطأ 3: اعتبار النماذج على الجهاز مماثلة لـ GPT-6.2 Sol أو Llama 4 Scout
+- يقول إعلان LFM3 الصادر عن Liquid AI نفسها إن النماذج الأكبر لا تزال أفضل في البرمجة الوكيلية وفي المعرفة حيث يكون الحجم هو الأهم. والنماذج على الجهاز مصممة للسرعة وصغر الحجم، وليست بديلاً عن النماذج المستضافة التي يصل إليها وضع OpenRouter.
+- الخطأ 4: افتراض أن صفحتي Android وiOS تصفان الميزات نفسها
+- يذكر وصف App Store كلاً من OpenRouter والخوادم المخصصة؛ أما وصف Google Play (المقروء في 23 ديسمبر 2026) فيصف النماذج على الجهاز ولا يذكرهما. تأكد من الأوضاع التي توفرها نسخة منصتك قبل افتراض سلوك مطابق.
+- لا. في وضع الجهاز يشغّل Liquid Apollo نماذج Liquid AI الصغيرة دون اتصال تماماً بعد تنزيلها. لكن التطبيق نفسه فيه أيضاً وضع OpenRouter السحابي ووضع الخادم المخصص، وكلاهما يتطلب اتصالاً بالإنترنت أو بالشبكة. وضع الجهاز وحده يعمل دون اتصال.
+- كان LEAP (Liquid Edge-AI Platform) حزمة تطوير من Liquid AI لتشغيل نماذج لغوية صغيرة على الهواتف وأجهزة الحافة الأخرى. وتصنّف وثائق Liquid AI (قُرئت في 23 ديسمبر 2026) LEAP SDK على أنه مهجور وتوجّه المشاريع الجديدة إلى llama.cpp، بينما لا تزال صفحتا Liquid Apollo في المتجرين تصفان دعم النماذج المحلية
+- بحسب ملاحظات الإصدار 2.3.0 في App Store (2 نوفمبر 2026)، يقدّم Apollo 2.3 نموذج LFM3، أحدث جيل من نماذج Liquid AI العاملة على الجهاز؛ ولم تؤكد PromptQuorum الأحجام التي تعرضها القائمة داخل التطبيق. وكانت الإصدارات الأقدم تقدّم نماذج LFM2 (بأحجام 350M و700M و1.2B و2.6B معامل)، وتذكر صفحة الإهمال لدى 
+- يتيح لك لصق مفتاح OpenRouter API الخاص بك في التطبيق للوصول عبر الإنترنت إلى نماذج مستضافة مثل GPT-6.2 Sol أو Llama 4 Scout (نموذج مفتوح الأوزان بموجب Llama 4 Community License Agreement). ويتطلب هذا الوضع اتصالاً بالإنترنت ولا علاقة له بنماذج Liquid AI العاملة على الجهاز.
+- شركة Liquid AI, Inc.، وهي التي تطوّر أيضاً نماذج LFM المستخدمة في وضع الجهاز. تذكر سياسة خصوصيتها عنواناً في كامبريدج بولاية ماساتشوستس، ويقول بيانها الصحفي في 15 يوليو 2025 إنها استحوذت على Liquid Apollo الذي صممه Aaron Ng (قُرئ كلاهما في 23 ديسمبر 2026).
+- تقول ملصقة الخصوصية لتطبيق Liquid Apollo في App Store (بإقرار المطوّر) إن Liquid AI لا تجمع بيانات من التطبيق، ويذكر قسم أمان البيانات في Google Play «No data collected»، ولا يحتاج الوضع المحلي إلى حساب (كل ذلك قُرئ في 23 ديسمبر 2026). وهذا الإقرار يخص التطبيق لا OpenRouter ولا الخادم المستضاف ذاتيا
+- ليس مثالياً. فوضع OpenRouter في Liquid Apollo ميزة مدرجة حتى لو لم تفعّله قط. أما [Private LLM](/ar/power-local-llm/private-llm-review) فيصف في وصفه على App Store (المقروء في 23 ديسمبر 2026) الاستخدام على الجهاز ودون اتصال ولا يذكر وضعاً سحابياً، فقد يلائم هذا الشرط أكثر؛ بينما يتيح [Enclave AI](/ar
+- ما الترخيص الذي يغطي نماذج LFM3، وهل يقيّد الاستخدام التجاري؟
+- تذكر بطاقة نموذج LFM3-1.7B ترخيص LFM Open License v1.0. وبحسب نص ترخيص Liquid AI (قُرئ في 23 ديسمبر 2026) فهو مبني على Apache 2.0 ولا يرخّص الاستخدام التجاري للكيانات القانونية التي يبلغ إيرادها السنوي 10 ملايين دولار أمريكي أو أكثر، وتطلب Liquid AI منها التواصل عبر sales@liquid.ai؛ ويُسمح بالاستخدا
+- هل يعمل Liquid Apollo باليابانية أو الكورية أو الألمانية؟
+- واجهة التطبيق بالإنجليزية فقط: فصفحته في App Store تعرض الإنجليزية لغةً وحيدة في متاجر الولايات المتحدة واليابان وكوريا وألمانيا (قُرئت في 23 ديسمبر 2026). وتذكر بطاقة نموذج LFM3-1.7B ست عشرة لغة، منها اليابانية والكورية والألمانية، فالدردشة بها ضمن النطاق المعلن للنموذج؛ ولم تختبر PromptQuorum جودة
+- متى تلقّى Liquid Apollo آخر تحديث؟
+- عرضت Google Play تحديثه في 22 ديسمبر 2026، ويعرض App Store الإصدار 2.3.5 الصادر في 21 ديسمبر 2026 (قُرئ كلاهما في 23 ديسمبر 2026). وهذا قبل تاريخ هذه الصفحة بأقل من ثلاثة أشهر، فلا ينطبق تحذير توقف المشروع؛ أما الإصدار 2.3.0 الذي جاء مع LFM3 فكان في 2 نوفمبر 2026.
+- Liquid Apollo تطبيق هجين، ووصفه في App Store يقول ذلك بنفسه إذ يذكر وضعي OpenRouter والخادم المخصص كميزتين. ووضع الجهاز طريقة مجانية لتشغيل نماذج Liquid AI الصغيرة دون اتصال؛ وبحسب ملاحظات الإصدار صارت من جيل LFM3، وقد حُدّث التطبيق في 21 و22 ديسمبر 2026. وتبقى نقاط مفتوحة: فوثائق Liquid AI تصنّف LE
+- [Liquid Apollo في App Store](https://apps.apple.com/sa/app/liquid-apollo/id6448019325) — الإصدار 2.3.5 وملاحظات الإصدار والتقييم والسعر ومتطلبات المنصات وملصقة الخصوصية والوصف الكامل، قُرئت في 23 ديسمبر 2026.
+- [Liquid Apollo في Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ar) — توفره على Android وتاريخ آخر تحديث (22 ديسمبر 2026) وقسم أمان البيانات، قُرئت في 23 ديسمبر 2026.
+- [Liquid AI](https://www.liquid.ai/) — موقع الشركة، قُرئ في 23 ديسمبر 2026.
+- [نظرة عامة على LEAP SDK](https://docs.liquid.ai/deployment/on-device/sdk/overview) — وثائق Liquid AI التي تصنّف LEAP SDK على أنه مهجور، قُرئت في 23 ديسمبر 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — بيان Liquid AI الصحفي في 15 يوليو 2025 متضمناً الاستحواذ على Liquid Apollo، قُرئ في 23 ديسمبر 2026.
+- [سياسة خصوصية Liquid AI](https://www.liquid.ai/privacy-policy) — بيان معالجة البيانات لخدمات Liquid AI (آخر تحديث 30 سبتمبر 2026)، قُرئ في 23 ديسمبر 2026.
+- [OpenRouter](https://openrouter.ai/) — الخدمة الخارجية التي يتصل بها وضع OpenRouter في Liquid Apollo، بما فيها صفحة النماذج، قُرئت في 23 ديسمبر 2026.
+- [إعلان LFM3](https://www.liquid.ai/blog/lfm3) — منشور Liquid AI في 27 أكتوبر 2026 عن عائلة النماذج ومقارنة الاختبارات وملاحظات الحجم، قُرئ في 23 ديسمبر 2026.
+- [بطاقة نموذج LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) — اسم الترخيص واللغات المدعومة والقيود المعلنة، قُرئت في 23 ديسمبر 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) — نص الترخيص بما فيه حد الإيراد السنوي، قُرئ في 23 ديسمبر 2026.
+- [صفحة الإهمال لدى Liquid AI](https://docs.liquid.ai/lfm/help/deprecations) — نماذج LFM2 المهجورة وبدائلها، قُرئت في 23 ديسمبر 2026.
+- [شروط استخدام Liquid AI](https://www.liquid.ai/terms-conditions) — الكيان القانوني المذكور في الشروط (آخر تحديث 30 سبتمبر 2026)، قُرئت في 23 ديسمبر 2026.
+- صفحات App Store لتطبيقات [Private LLM](https://apps.apple.com/sa/app/id6448106860) و[Layla](https://apps.apple.com/sa/app/id6456886656) و[Enclave AI](https://apps.apple.com/sa/app/id6476614556) و[Arbiter](https://apps.apple.com/sa/app/id6747954532) — الأسعار وصياغة الميزات السحابية لجدول المقارنة، ق
+- [مراجعة Private LLM](/ar/power-local-llm/private-llm-review) — بديل يعمل على الجهاز ولا يذكر وصفه في App Store أي وضع سحابي.
+- [مراجعة Enclave AI](/ar/power-local-llm/enclave-ai-review) — تطبيق مجاني لمنصات Apple يتيح بحسب صفحته ذكاءً اصطناعياً سحابياً اختيارياً باشتراك Pro.
+- Liquid Apollo 분석: 기기에서 실행되는 Liquid AI 모델과 선택형 클라우드
+- Liquid Apollo 분석: 로컬로 동작하는 것과 아닌 것
+- [Liquid AI, Inc.](https://www.liquid.ai/)가 만든 Liquid Apollo는 iPhone, iPad, Mac, Apple Vision, Android용 무료 채팅 앱입니다. 로컬 전용 앱이 아닙니다. Liquid AI의 소형 모델을 기기에서 실행하는 채팅 외에도, 본인의 API 키로 연결하는 OpenRouter 기반 호스팅 모델과 본인 컴퓨터의 LM Studio 또는 Ollama 서버에 연결하는 커스텀 백엔드 모드를 제공합니다. [App Store 페이지](https://apps.apple.com/k
+- Liquid Apollo 분석: Liquid AI 모델을 기기에서 실행하는 무료 하이브리드 앱입니다. OpenRouter 클라우드와 자체 호스팅 서버도 쓸 수 있습니다. 로컬 범위를 정리했습니다.
+- Liquid Apollo 분석: iPhone, Mac, Android용 무료 앱으로 Liquid AI 모델을 기기에서 실행하며, OpenRouter 클라우드 모델과 자체 호스팅 백엔드에도 연결할 수 있습니다. 기기에 남는 범위를 확인합니다.
+- **Liquid Apollo는 로컬 전용이 아닌 무료 하이브리드 채팅 앱입니다. 온디바이스 모드는 다운로드 후 Liquid AI의 소형 모델을 오프라인으로 실행하고, OpenRouter와 커스텀 백엔드 모드는 설계상 메시지를 네트워크로 전송합니다. Liquid AI의 스토어 안내에 따르면 모든 메시지를 기기에 남기는 것은 온디바이스 모드뿐입니다.**
+- 부분적으로 그렇습니다. Liquid Apollo의 온디바이스 모드는 모델을 내려받은 뒤 인터넷 연결 없이 Liquid AI 자체의 소형 모델을 실행하며, 버전 2.3.0(2026년 11월 2일) App Store 릴리스 노트는 이 모델이 이제 LFM3 세대라고 밝힙니다. 같은 앱에는 본인의 API 키로 인터넷을 통해 모델에 접속하는 OpenRouter 모드와, 직접 운영하는 LM Studio 또는 Ollama 서버와 통신하는 커스텀 백엔드 모드도 있습니다. Liquid AI의 App Store와 Google Play 라벨은 앱이 데
+- 온디바이스 모드: Liquid AI 자체 소형 모델(버전 2.3.0 릴리스 노트 기준 LFM3), 다운로드 후 오프라인 동작. 앱이 어떤 크기를 나열하는지는 PromptQuorum이 확인하지 않았습니다
+- OpenRouter 모드: 본인의 OpenRouter API 키와 인터넷 연결이 필요하며, OpenRouter 카탈로그에 따라 GPT-6.2 Sol이나 Llama 4 Scout 같은 호스팅 모델에 접속합니다
+- 버전 2.3.5(App Store 2026년 12월 21일 출시, Google Play 페이지 2026년 12월 22일 업데이트), 703개 평가에서 5점 만점에 4.5점, 두 페이지 모두 2026년 12월 23일 읽은 내용
+- Liquid Apollo는 iPhone, iPad, Mac, Apple Vision, Android용 무료 앱으로 Liquid AI 자체의 소형 모델을 기기에서 실행하며, 숨은 기능이 아닌 핵심 기능으로 OpenRouter 클라우드 모델과 자체 호스팅 LM Studio·Ollama 백엔드에도 연결되므로 오프라인으로 동작하는 것은 온디바이스 모드뿐입니다.
+- 온디바이스 모드: Liquid AI 자체 소형 모델(버전 2.3.0 릴리스 노트 기준 LFM3) — 다운로드 후 오프라인 동작, 계정 불필요
+- OpenRouter 모드: GPT-6.2 Sol, Llama 4 Scout 같은 호스팅 모델에 접속 — 본인의 OpenRouter API 키와 인터넷 연결 필요
+- App Store 버전 2.3.5(2026년 12월 21일 출시), 703개 평가에서 5점 만점에 4.5점, 연령 등급 13세 이상. Google Play 페이지가 2026년 12월 22일 업데이트되어 개발 중단 경고는 해당하지 않습니다
+- 개발사: Liquid AI, Inc.(개인정보 처리방침상 주소는 매사추세츠주 케임브리지)로, 앱의 온디바이스 모드가 쓰는 LFM 모델 계열도 개발합니다
+- 이 분석은 Liquid Apollo의 App Store·Google Play 페이지, Liquid AI의 사이트·문서·보도자료, Liquid AI가 공개한 LFM3 모델 카드를 바탕으로 합니다(모두 2026년 12월 23일 읽은 내용). PromptQuorum은 Liquid Apollo의 온디바이스 추론 속도를 독자적으로 측정하지 않았고, 온디바이스 모드에서 데이터가 기기 밖으로 나가지 않는다는 점을 확인하기 위한 네트워크 트래픽 감사도 하지 않았습니다. 이는 개발사가 밝힌 설계이며 제3자가 검증한 보증이 아닙니다.
+- 로컬 모델: Liquid AI 자체 온디바이스 모델. 스토어 페이지에는 "powered by LEAP, a Liquid AI product"라고 적혀 있고, 버전 2.3.0 릴리스 노트는 LFM3를 언급합니다
+- OpenRouter 지원: 본인의 OpenRouter API 키로 GPT-6.2 Sol, Llama 4 Scout 같은 호스팅 모델에 접속
+- 버전 2.3.0~2.3.5(App Store 릴리스 노트, 2026년 12월 23일 읽은 내용): 2.3.0(2026년 11월 2일)에서 LFM3 모델과 개선된 온디바이스 엔진, 2.3.2에서 온디바이스 모델의 더 큰 컨텍스트 윈도우와 커스텀 백엔드 비전 모델용 이미지 첨부, 2.3.4에서 최신 LFM 모델 우선 표시, 2.3.5(2026년 12월 21일)에서 기기 간 동기화되는 자체 지침 폴더, 모델 선택기의 OpenRouter 가격·상세 정보, AirPods 소리 내어 읽기
+- 최근 업스트림 업데이트: 2026년 12월 22일(Google Play 페이지, 2026년 12월 23일 읽은 내용). App Store에는 2026년 12월 21일의 버전 2.3.5가 올라와 있습니다. 3개월이 지나지 않았으므로 개발 중단 경고는 해당하지 않습니다
+- Liquid AI의 2025년 7월 15일 출시 보도자료(2026년 12월 23일 읽은 내용)는 LEAP을 다른 앱 개발자를 위한 SDK로 설명하고, Aaron Ng가 디자인한 Liquid Apollo를 Liquid AI가 인수해 크게 발전시켰다고 밝힙니다. 출시 글은 Apollo를 개발자가 휴대폰에서 모델의 어조·지연 시간·동작을 "vibe-check"하는 곳으로 설명합니다. Liquid AI 문서는 이제 LEAP SDK를 지원 중단으로 표시하므로(로컬 모드 절 참고), LEAP의 쇼케이스였다는 앱의 이력은 오늘날 무엇으로 동작하
+- [App Store](https://apps.apple.com/kr/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/kr/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/kr/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ko)
+- 온디바이스만 쓴다면 설정은 앱 안에서 모델을 내려받는 데서 끝납니다. OpenRouter 모드는 추가로 [OpenRouter](https://openrouter.ai/)에서 본인 계정을 만들고 API 키를 발급받아야 하며, 커스텀 백엔드 모드는 추가로 휴대폰이나 Mac에서 접속할 수 있는 LM Studio 또는 Ollama 서버가 이미 실행 중이어야 합니다.
+- **Liquid Apollo의 온디바이스 모드는 Liquid AI의 LFM 계열 소형 모델을 실행하며, 스토어 페이지는 지금도 로컬 모델 지원을 "powered by LEAP, a Liquid AI product"라고 설명합니다.** 버전 2.3.0(2026년 11월 2일) 릴리스 노트는 "Apollo 2.3 brings LFM3"라고 밝히며 온디바이스 엔진도 개선했다고 합니다. 설계상 네트워크 연결 없이 대화가 기기에 머물 수 있는 것은 세 가지 모드 중 이 모드뿐입니다. Liquid AI의 2025년 7월 15일 보도자료는 LF
+- **Liquid AI의 2026년 10월 27일 발표에 따르면 LFM3는 약 2B 파라미터 모델 계열이며, 텍스트 모델 LFM3-1.7B는 256K 토큰 컨텍스트 윈도우를 갖고 4비트 양자화 시 약 1 GB에 들어갑니다.** Liquid AI가 직접 한 Qwen3.5-9B 비교에서 LFM3-1.7B는 도구 사용 벤치마크 BFCL V4에서 더 높고(71.39 대 62.83) GPQA Diamond에서는 더 낮습니다(63.37 대 80.40). Liquid AI는 "larger models still win on agentic codi
+- 현재 세대: 버전 2.3.0 릴리스 노트 기준 LFM3. 앱의 모델 선택기에 어떤 크기가 나오는지는 PromptQuorum이 확인하지 않았습니다
+- 이전 세대: LFM2-350M, LFM2-700M, LFM2-1.2B, LFM2-2.6B. Liquid AI의 지원 중단 페이지(2026년 12월 23일 읽은 내용)는 이들이 LFM2.5-350M, LFM2.5-1.2B-Instruct, LFM3-1.7B로 대체되었다고 하며, 지원 중단 모델은 Hugging Face에서 내려받을 수 있지만 더 이상 업데이트되지 않는다고 설명합니다
+- 엔진: Liquid AI 문서(2026년 12월 23일 읽은 내용)는 LEAP SDK를 지원 중단으로 표시하며 "no longer receives new releases"라고 하고 새 프로젝트는 llama.cpp를 쓰라고 안내합니다. 스토어 페이지는 여전히 "powered by LEAP"라고 적혀 있고, Apollo의 현재 빌드가 어떤 엔진을 쓰는지에 대한 설명은 PromptQuorum이 찾지 못했습니다
+- 용량: Liquid AI의 2025년 7월 출시 글은 가장 작은 모델이 RAM 4 GB 이상의 기기에서 300 MB 정도로 실행된다고 밝혔습니다. 이 수치는 LFM2 시기의 것이며, LFM3 텍스트 모델은 4비트에서 약 1 GB에 들어간다고 설명됩니다
+- 라이선스: LFM3-1.7B 모델 카드는 LFM Open License v1.0을 명시합니다. 이는 Apache 2.0을 기반으로 하며, 본문(2026년 12월 23일 읽은 내용)에 따르면 연 매출 1,000만 미국 달러 이상인 법인의 상업적 이용은 이 라이선스로 허용되지 않습니다. 아래 FAQ를 참고하세요. 모델 가중치에 관한 내용이며 앱 사용과는 무관하고 법률 자문이 아닙니다
+- 기본으로 불러오는 모델 크기와 양자화, 그리고 특정 휴대폰에서 어떤 변형이 가장 잘 동작하는지는 Liquid Apollo 자체의 모델 선택기에서 정해지며 앱 업데이트마다 달라질 수 있습니다. 특정 변형이 기본으로 제공된다고 가정하지 말고 앱 안의 현재 모델 목록을 확인하세요. 위의 품질·속도 관련 수치는 Liquid AI가 공개한 것이며, PromptQuorum은 Liquid Apollo 내 추론 속도를 독자적으로 측정하지 않았습니다.
+- Liquid Apollo에 OpenRouter API 키를 붙여 넣으면, 앱 자체 설명에 따라 OpenRouter를 통해 이용 가능한 "nearly every model"에 접속할 수 있으며, 설명은 Meta Llama 3와 OpenAI의 ChatGPT-4를 예로 듭니다. OpenRouter의 모델 페이지(2026년 12월 23일 읽은 내용)에는 GPT-6.2 Sol 같은 현행 모델이 올라 있고, Llama 4 Community License Agreement에 따른 오픈 웨이트 모델 Llama 4 Scout 페이지도 있습니다. 이
+- OpenRouter의 현재 카탈로그에 따라 GPT-6.2 Sol, Llama 4 Scout 같은 호스팅 모델에 접속하며, 릴리스 노트에 따르면 버전 2.3.5에서 모델 선택기에 OpenRouter 가격과 상세 정보가 추가되었습니다
+- 모든 메시지를 기기에 두는 것이 필수 조건이라면 OpenRouter 모드를 켜지 말고 Liquid Apollo의 온디바이스 모드만 쓰거나, 클라우드 모드가 설명에 없는 앱을 고르세요. 예를 들어 [Private LLM](/ko/power-local-llm/private-llm-review)의 App Store 설명(2026년 12월 23일 읽은 내용)은 온디바이스 오프라인 사용을 설명합니다. OpenRouter의 개인정보·데이터 보관 방식은 Liquid AI가 아닌 OpenRouter 자체 정책을 따르므로, 민감한 내용을 이 모드로
+- **Liquid Apollo의 세 번째 모드는 [LM Studio](https://lmstudio.ai/)나 [Ollama](https://ollama.com/) 같은 도구로 직접 운영하는 자체 호스팅 LLM 서버에 연결하며, 앱 자체 설명은 이를 "your own private ChatGPT-like mobile app"를 만드는 것으로 소개합니다.** 버전 2.2.4에서 이 모드의 스트리밍 안정성 수정이 추가되었고, 개발자 모드의 토큰·시간 통계도 여기에 적용됩니다. 릴리스 노트에 따르면 버전 2.3.2에서는 커스텀 백엔드의 비
+- Arbiter의 App Store 페이지(2026년 12월 23일 읽은 내용)는 휴대폰 클라이언트가 로컬 네트워크로 LM Studio나 Ollama에 연결하는 비슷한 방식을 설명합니다
+- 호환된다고 등재되어 있으나 PromptQuorum은 Vision Pro 경험을 시험하지 않았습니다
+- Google Play 페이지(2026년 12월 22일 업데이트, 리뷰 165개에서 4.8점, 다운로드 10K+, 2026년 12월 23일 읽은 내용)는 LFM2-VL 모델에 대한 이미지 입력을 포함한 온디바이스 모델을 설명합니다. App Store 페이지와 달리 OpenRouter나 커스텀 백엔드는 언급하지 않으므로 Android 빌드가 어떤 모드를 제공하는지 쓰기 전에 확인하세요. 요구되는 OS 버전은 페이지에서 확인하세요
+- Liquid Apollo에는 Windows나 Linux 데스크톱 버전이 없습니다. Windows나 Linux PC에서 커스텀 백엔드를 구성할 경우 LM Studio·Ollama 서버 자체는 해당 플랫폼에서 실행할 수 있지만 Liquid Apollo 클라이언트는 실행할 수 없습니다. App Store 페이지는 미국·일본·한국·독일 스토어에서 영어만 언어로 제공하므로(2026년 12월 23일 읽은 내용) 앱 자체의 화면 문구는 영어입니다. LFM3-1.7B 모델 카드는 일본어, 한국어, 독일어를 포함해 16개 언어를 나열합니다.
+- **Liquid Apollo의 App Store 개인정보 라벨은 개발사의 신고로 Liquid AI가 앱에서 어떤 데이터도 수집하지 않는다고 밝히며, Google Play의 데이터 보안 항목도 "No data collected"와 "No data shared with third parties"로 표시합니다(둘 다 2026년 12월 23일 읽은 내용).** 온디바이스 모드 사용에는 계정이 필요 없습니다. 이 라벨들은 개발사의 자체 신고이며 독립적으로 검증되지 않았고, OpenRouter나 자체 호스팅 백엔드로 메시지를 보낸 뒤 어떻게 
+- 개인정보 보호는 앱 전체가 아니라 모드별로 달라집니다. Liquid AI에 따르면 설계상 온디바이스 채팅은 메시지 내용을 기기 밖으로 보내지 않으며, PromptQuorum은 이를 검증하지 않았습니다. OpenRouter 모드는 메시지 내용을 OpenRouter와 선택한 모델 제공사에 보내며 각자의 개인정보 조건을 따릅니다. 커스텀 백엔드 모드는 설정한 서버로 메시지 내용을 보내며, 서버를 어떻게 구성했는지에 달려 있습니다.
+- 온디바이스 모드에는 계정이 필요 없으며, Liquid AI의 스토어 라벨은 앱이 데이터를 수집하지 않는다고 신고합니다
+- Liquid AI의 개인정보 처리방침(최종 업데이트 2026년 9월 30일, 2026년 12월 23일 읽은 내용)은 서비스 전반에 대해 Google Analytics, PostHog, 세션 리플레이 등의 데이터와 도구를 설명하지만 본문에 Apollo가 언급되지 않아, 이 중 무엇이 앱에 적용되는지 PromptQuorum은 판단할 수 없었습니다
+- 버전 2.3.5에서 기기 간 동기화되는 자체 지침 폴더가 추가되었으나, PromptQuorum이 읽은 자료에는 동기화된 데이터의 저장 위치가 나와 있지 않습니다
+- **Liquid Apollo는 [Liquid AI, Inc.](https://www.liquid.ai/)가 만들며, 이 회사는 앱의 온디바이스 모드에 쓰이는 LFM 모델 계열과, 문서에서 지원 중단으로 표시한 LEAP SDK도 개발합니다.** Liquid AI의 2025년 7월 15일 보도자료는 Aaron Ng가 디자인한 Liquid Apollo를 회사가 인수해 크게 발전시켰다고 밝힙니다. 개인정보 처리방침에는 매사추세츠주 케임브리지 주소가 적혀 있고, 이용약관은 Liquid AI, Inc.를 델라웨어주 법인으로 표기합니다(둘 다 
+- 그 밖의 개발물: LFM 모델 계열과 LEAP SDK(문서에서 지원 중단으로 표시)
+- Liquid AI는 자료에서 Apollo를 일반 사용자용 채팅 앱이자 자사 모델의 쇼케이스로 소개하므로, 최종 사용자용 앱으로 평가하는 것이 알맞습니다. 직접 앱을 만들기 위한 툴킷을 고르는 경우 LEAP SDK가 지원 중단으로 표시되어 있으니 먼저 Liquid AI의 최신 문서를 확인하세요.
+- Liquid AI의 소형 모델은 다운로드 후 완전히 오프라인으로 동작하며, 로컬 채팅에는 인터넷이 필요 없습니다.
+- 이 모델들은 설계상 작으며(LFM3 텍스트 모델은 1.7B 파라미터), Liquid AI 스스로도 에이전트형 코딩과 지식 분야에서는 더 큰 모델이 여전히 우세하다고 말합니다.
+- 로컬 채팅과 같은 화면에서 GPT-6.2 Sol, Llama 4 Scout 같은 모델에 접속할 수 있습니다.
+- 하이브리드: Liquid AI 온디바이스 모델 + OpenRouter 클라우드 + 커스텀 백엔드
+- Liquid AI의 자체 앱: 온디바이스 모델, 그리고 예외가 아닌 핵심 기능으로 제공되는 OpenRouter와 커스텀 백엔드
+- 스토어 설명상 온디바이스·오프라인 사용. 무료가 아닌 일회성 유료
+- 로컬 모델, 스토어 설명상 Pro에서 선택형 클라우드 AI 제공
+- 무료 다운로드. 스토어 설명상 Pro에서 선택형 클라우드 AI를 제공하므로 엄밀히 클라우드가 없는 앱은 아닙니다
+- ₩55,000 일회성 구매, 앱 내 구매 별도
+- Liquid Apollo의 커스텀 백엔드 모드와 구조가 가장 비슷합니다. 스토어 설명에 OpenRouter 같은 클라우드 모드는 없습니다
+- 가격은 한국 App Store 기준이며 2026년 12월 23일 읽은 내용으로, 이 페이지와 무관하게 바뀝니다. 서드파티 앱의 플랫폼과 기능도 바뀌므로 결정 전에 각 앱의 페이지에서 최신 정보를 확인하세요.
+- **Liquid AI 자체 온디바이스 모델을 휴대폰에서 써 보고 싶은 독자.** Liquid Apollo는 별도 프로젝트용 툴킷을 고르기 전에 코딩 없이 LFM 모델을 써 볼 수 있는 방법입니다. LEAP SDK는 지원 중단으로 표시되어 있으니 먼저 Liquid AI 문서를 확인하세요.
+- **OpenRouter API 키를 다루는 데 익숙한 사용자.** 이미 OpenRouter 계정이 있다면 Liquid Apollo의 OpenRouter 모드로 모바일 클라이언트에서 GPT-6.2 Sol, Llama 4 Scout 같은 모델에 접속할 수 있습니다.
+- **클라우드 선택지가 전혀 없는 엄격한 로컬 전용 앱을 원하는 독자.** Liquid Apollo의 OpenRouter 모드는 켜든 켜지 않든 앱에 명시된 기능입니다. [Private LLM](/ko/power-local-llm/private-llm-review)이 더 맞을 수 있습니다. App Store 설명(2026년 12월 23일 읽은 내용)은 온디바이스 오프라인 사용을 설명하고 클라우드 모드는 언급하지 않습니다. [Enclave AI](/ko/power-local-llm/enclave-ai-review)는 스토어 설명상 Pr
+- **"기기에서 실행된다"는 말이 모든 모드가 오프라인이라는 뜻이라고 생각하는 독자.** 오프라인으로 동작하는 것은 온디바이스 모드뿐이며, OpenRouter와 커스텀 백엔드 모드는 설계상 둘 다 네트워크 연결이 필요합니다.
+- **OpenRouter나 자체 호스팅 서버를 설정하지 않고 대형 모델 수준의 성능을 원하는 독자.** 온디바이스 모델은 작으며(LFM3 텍스트 모델은 1.7B 파라미터), Liquid AI 스스로도 에이전트형 코딩과 지식 분야에서는 더 큰 모델이 여전히 우세하다고 말합니다. 그런 작업에는 OpenRouter 모드나 본인의 서버가 맞습니다.
+- Liquid Apollo의 온디바이스 모드는 오프라인이지만, 같은 앱에는 네트워크 연결이 필요한 OpenRouter와 커스텀 백엔드 모드도 있습니다. 대화가 기기를 떠나지 않았다고 가정하기 전에 어떤 모드가 켜져 있는지 확인하세요.
+- 실수 3: 온디바이스 모델을 GPT-6.2 Sol이나 Llama 4 Scout와 동급으로 보는 것
+- Liquid AI의 LFM3 발표 자체가 크기가 가장 중요한 에이전트형 코딩과 지식 분야에서는 더 큰 모델이 여전히 우세하다고 말합니다. 온디바이스 모델은 속도와 작은 크기를 위해 만들어진 것이며, OpenRouter 모드로 접속하는 호스팅 모델의 대체재가 아닙니다.
+- 실수 4: Android와 iOS 페이지가 같은 기능을 설명한다고 가정하는 것
+- App Store 설명은 OpenRouter와 커스텀 백엔드를 언급하지만, Google Play 설명(2026년 12월 23일 읽은 내용)은 온디바이스 모델만 설명하고 이를 언급하지 않습니다. 동일하게 동작한다고 가정하기 전에 사용 중인 플랫폼 빌드가 어떤 모드를 제공하는지 확인하세요.
+- 아니요. 온디바이스 모드에서 Liquid Apollo는 다운로드 후 Liquid AI의 소형 모델을 완전히 오프라인으로 실행합니다. 하지만 같은 앱에는 OpenRouter 클라우드 모드와 커스텀 백엔드 모드도 있으며, 둘 다 인터넷 또는 네트워크 연결이 필요합니다. 오프라인으로 동작하는 것은 온디바이스 모드뿐입니다.
+- LEAP(Liquid Edge-AI Platform)는 휴대폰 등 엣지 기기에서 소형 언어 모델을 실행하기 위한 Liquid AI의 개발자용 SDK였습니다. Liquid AI 문서(2026년 12월 23일 읽은 내용)는 LEAP SDK를 지원 중단으로 표시하고 새 프로젝트에는 llama.cpp를 안내하지만, Liquid Apollo의 스토어 페이지는 여전히 로컬 모델 지원을 "powered by LEAP"라고 설명합니다.
+- 버전 2.3.0(2026년 11월 2일) App Store 릴리스 노트에 따르면 Apollo 2.3은 Liquid AI의 최신 세대 온디바이스 모델인 LFM3를 제공합니다. 앱 안의 목록에 어떤 크기가 나오는지는 PromptQuorum이 확인하지 않았습니다. 이전 버전은 LFM2 모델(350M, 700M, 1.2B, 2.6B 파라미터)을 제공했고, Liquid AI의 지원 중단 페이지는 지금 이들이 대체되었다고 표시합니다.
+- 앱에 본인의 OpenRouter API 키를 붙여 넣어 인터넷으로 GPT-6.2 Sol이나 Llama 4 Scout(Llama 4 Community License Agreement에 따른 오픈 웨이트 모델) 같은 호스팅 모델에 접속하는 모드입니다. 인터넷 연결이 필요하며 Liquid AI 자체의 온디바이스 모델과는 무관합니다.
+- Liquid AI, Inc.이며, 온디바이스 모드에 쓰이는 LFM 모델도 개발합니다. 개인정보 처리방침에는 매사추세츠주 케임브리지 주소가 적혀 있고, 2025년 7월 15일 보도자료는 Aaron Ng가 디자인한 Liquid Apollo를 인수했다고 밝힙니다(둘 다 2026년 12월 23일 읽은 내용).
+- Liquid Apollo의 App Store 개인정보 라벨(개발사 신고)은 Liquid AI가 앱에서 데이터를 수집하지 않는다고 하고, Google Play의 데이터 보안 항목은 "No data collected"로 표시하며, 로컬 모드에는 계정이 필요 없습니다(모두 2026년 12월 23일 읽은 내용). 이 신고는 앱에 대한 것이지 OpenRouter나 자체 호스팅 백엔드에 대한 것이 아니며, 그곳에 데이터를 보내면 각자의 개인정보 처리 방식이 적용됩니다. PromptQuorum은 앱의 네트워크 트래픽을 감사하지 않았습니다.
+- 이상적이지 않습니다. Liquid Apollo의 OpenRouter 모드는 한 번도 켜지 않더라도 명시된 기능입니다. [Private LLM](/ko/power-local-llm/private-llm-review)은 App Store 설명(2026년 12월 23일 읽은 내용)에서 온디바이스 오프라인 사용을 설명하고 클라우드 모드는 언급하지 않으므로 이 조건에 더 맞을 수 있습니다. [Enclave AI](/ko/power-local-llm/enclave-ai-review)는 스토어 설명상 Pro 구독으로 선택형 클라우드 AI를 제공
+- LFM3 모델에는 어떤 라이선스가 적용되며 상업적 이용이 제한되나요?
+- LFM3-1.7B 모델 카드는 LFM Open License v1.0을 명시합니다. Liquid AI의 라이선스 본문(2026년 12월 23일 읽은 내용)에 따르면 이는 Apache 2.0을 기반으로 하며, 연 매출 1,000만 미국 달러 이상인 법인의 상업적 이용은 허용되지 않고 해당 법인은 sales@liquid.ai로 문의하도록 안내합니다. 연구 목적 이용과 자격을 갖춘 비영리 단체의 이용은 허용되며, 법인의 정의에는 지배·피지배·공동 지배 관계의 법인이 포함됩니다. 모델 가중치에 관한 내용이며 Apollo 앱 사용과는 무관하
+- Liquid Apollo는 일본어, 한국어, 독일어로 쓸 수 있나요?
+- 앱 화면은 영어만 지원합니다. App Store 페이지는 미국·일본·한국·독일 스토어에서 영어만 언어로 제공합니다(2026년 12월 23일 읽은 내용). LFM3-1.7B 모델 카드는 일본어, 한국어, 독일어를 포함해 16개 언어를 나열하므로 이 언어로 채팅하는 것은 모델이 밝힌 범위 안이지만, 출력 품질은 PromptQuorum이 시험하지 않았습니다. 같은 날 스토어 평점은 일본 48개 평가에서 5점 만점에 4.5점, 한국 9개 평가에서 4.4점, 독일 96개 평가에서 4.4점입니다.
+- Liquid Apollo는 마지막으로 언제 업데이트되었나요?
+- Google Play에는 2026년 12월 22일에 업데이트된 것으로 표시되고, App Store에는 2026년 12월 21일 출시된 버전 2.3.5가 올라와 있습니다(둘 다 2026년 12월 23일 읽은 내용). 이 페이지 날짜로부터 3개월이 지나지 않았으므로 개발 중단 경고는 해당하지 않으며, LFM3를 도입한 버전 2.3.0은 2026년 11월 2일이었습니다.
+- Liquid Apollo는 하이브리드 앱이며, App Store 설명도 OpenRouter와 커스텀 백엔드 모드를 기능으로 명시해 이를 밝힙니다. 온디바이스 모드는 Liquid AI의 소형 모델을 무료로 오프라인 실행하는 방법이고, 릴리스 노트에 따르면 이제 LFM3 세대이며 앱은 2026년 12월 21일과 22일에 업데이트되었습니다. 남은 쟁점도 있습니다. 스토어 페이지가 여전히 언급하는 LEAP SDK를 Liquid AI 문서는 지원 중단으로 표시하고, 현재 빌드가 어떤 엔진을 쓰는지는 PromptQuorum이 찾지 못했으며, 
+- [App Store의 Liquid Apollo](https://apps.apple.com/kr/app/liquid-apollo/id6448019325) — 버전 2.3.5, 릴리스 노트, 평점, 가격, 플랫폼 요구 사항, 개인정보 라벨, 앱 설명 전문(2026년 12월 23일 읽은 내용).
+- [Google Play의 Liquid Apollo](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ko) — Android 제공 여부, 최종 업데이트 날짜(2026년 12월 22일), 데이터 보안 항목(2026년 12월 23일 읽은 내용).
+- [Liquid AI](https://www.liquid.ai/) — 회사 사이트(2026년 12월 23일 읽은 내용).
+- [LEAP SDK 개요](https://docs.liquid.ai/deployment/on-device/sdk/overview) — LEAP SDK를 지원 중단으로 표시하는 Liquid AI 문서(2026년 12월 23일 읽은 내용).
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — Liquid Apollo 인수를 포함한 Liquid AI의 2025년 7월 15일 보도자료(2026년 12월 23일 읽은 내용).
+- [Liquid AI 개인정보 처리방침](https://www.liquid.ai/privacy-policy) — Liquid AI 서비스의 데이터 처리 안내(최종 업데이트 2026년 9월 30일, 2026년 12월 23일 읽은 내용).
+- [OpenRouter](https://openrouter.ai/) — Liquid Apollo의 OpenRouter 모드가 연결되는 서드파티 서비스, 모델 페이지 포함(2026년 12월 23일 읽은 내용).
+- [LFM3 발표](https://www.liquid.ai/blog/lfm3) — 모델 계열, 벤치마크 비교, 크기 관련 설명을 담은 Liquid AI의 2026년 10월 27일 글(2026년 12월 23일 읽은 내용).
+- [LFM3-1.7B 모델 카드](https://huggingface.co/LiquidAI/LFM3-1.7B) — 라이선스 이름, 지원 언어, 명시된 한계(2026년 12월 23일 읽은 내용).
+- [LFM Open License](https://www.liquid.ai/lfm-license) — 연 매출 기준을 포함한 라이선스 본문(2026년 12월 23일 읽은 내용).
+- [Liquid AI 지원 중단 페이지](https://docs.liquid.ai/lfm/help/deprecations) — 지원 중단된 LFM2 모델과 대체 모델(2026년 12월 23일 읽은 내용).
+- [Liquid AI 이용약관](https://www.liquid.ai/terms-conditions) — 약관에 표기된 법인(최종 업데이트 2026년 9월 30일, 2026년 12월 23일 읽은 내용).
+- [Private LLM](https://apps.apple.com/kr/app/id6448106860), [Layla](https://apps.apple.com/kr/app/id6456886656), [Enclave AI](https://apps.apple.com/kr/app/id6476614556), [Arbiter](https://apps.apple.com/kr/app/id6747954532)의 App Store 페이지 — 비교 표의 가격과 클라우드 기능 설명(2026년 12월 23일 읽은 내용).
+- [Private LLM 분석](/ko/power-local-llm/private-llm-review) — App Store 설명에 클라우드 모드가 언급되지 않은 온디바이스 대안.
+- [Enclave AI 분석](/ko/power-local-llm/enclave-ai-review) — 스토어 설명상 Pro 구독으로 선택형 클라우드 AI를 제공하는 무료 Apple 앱.
+
+## 2026-12-23 (vs origin/main)
+- Liquid Apollo Review: On-Device Liquid AI Models, Plus Optional Cloud
+- Liquid Apollo App Review: What Is Local, What Is Not
+- Liquid Apollo, made by [Liquid AI, Inc.](https://www.liquid.ai/), is a free chat app for iPhone, iPad, Mac, Apple Vision, and Android. It is not a local-only app: alongside on-device chat with Liquid AI\'s small models, it offers an OpenRouter connection (using your own API key) to hosted models and
+- Liquid Apollo app review: a free hybrid app with on-device Liquid AI models, optional OpenRouter cloud access and self-hosted backends. What stays local.
+- Liquid Apollo review: a free iPhone, Mac and Android app that runs Liquid AI\'s models on-device, and also connects to OpenRouter cloud models and self-hosted backends. See what stays on your device.
+- **Liquid Apollo is a free hybrid chat app, not a local-only one. Its on-device mode runs Liquid AI\'s small models offline once downloaded; its OpenRouter and custom-backend modes send messages over the network by design. Only the on-device mode keeps messages on your device.**
+- Partly. Liquid Apollo\'s on-device mode runs Liquid AI\'s own small models without an internet connection once a model is downloaded; the App Store release notes for version 2.3.0 (November 2, 2026) say these are now the LFM3 generation. The same app also has an OpenRouter mode (your own API key, mo
+- On-device mode: Liquid AI\'s own small models (LFM3 per the version 2.3.0 release notes), offline once downloaded; PromptQuorum did not confirm which sizes the app lists
+- OpenRouter mode: requires your own OpenRouter API key and an internet connection; reaches hosted models such as GPT-6.2 Sol or Llama 4 Scout, depending on OpenRouter\'s catalogue
+- Version 2.3.5 (App Store, released December 21, 2026; Google Play listing updated December 22, 2026), rated 4.5 out of 5 from 703 ratings; both listings read December 23, 2026
+- Local Mode: LFM Models and LEAP
+- Liquid Apollo is a free app for iPhone, iPad, Mac, Apple Vision, and Android that runs Liquid AI\'s own small models on-device, and also — as a headline feature, not a hidden one — connects to cloud models through OpenRouter and to self-hosted LM Studio or Ollama backends, so only its on-device mode
+- On-device mode: Liquid AI\'s own small models (LFM3 per the version 2.3.0 release notes) — offline once downloaded, no account needed
+- OpenRouter mode: reaches hosted models such as GPT-6.2 Sol or Llama 4 Scout — requires your own OpenRouter API key and an internet connection
+- Version 2.3.5 on the App Store (released December 21, 2026), 4.5 out of 5 stars from 703 ratings, 13+ age rating; the Google Play listing was updated December 22, 2026, so no stale-project warning applies
+- Developer: Liquid AI, Inc. (privacy policy address in Cambridge, Massachusetts), which also builds the LFM model family used in the app\'s on-device mode
+- This review draws on Liquid Apollo\'s own App Store and Google Play listings, Liquid AI\'s liquid.ai site, documentation and press materials, and Liquid AI\'s published LFM3 model card, all read on December 23, 2026. PromptQuorum has not independently benchmarked Liquid Apollo\'s on-device inference
+- Local models: Liquid AI\'s own on-device models; the store listings say "powered by LEAP, a Liquid AI product", and the version 2.3.0 release notes name LFM3
+- OpenRouter support: bring your own OpenRouter API key to reach hosted models, for example GPT-6.2 Sol or Llama 4 Scout
+- Versions 2.3.0 to 2.3.5 (App Store release notes, read December 23, 2026): LFM3 models and an upgraded on-device engine in 2.3.0 (November 2, 2026), a larger context window for on-device models and image attachments for vision models on custom backends in 2.3.2, newest LFM models listed first in 2.3
+- Last upstream update: December 22, 2026 (Google Play listing, read December 23, 2026); the App Store lists version 2.3.5 from December 21, 2026. This is less than three months ago, so no stale-project warning applies
+- Liquid AI\'s July 15, 2025 launch press release (read December 23, 2026) describes LEAP as a developer SDK for other app builders and says Liquid AI took over Apollo, the app Aaron Ng designed, and has developed it considerably since; its launch post describes Apollo as a place for developers to "vi
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=en)
+- For on-device use, the setup stops at downloading a model from inside the app. OpenRouter mode additionally requires creating your own account at [OpenRouter](https://openrouter.ai/) and generating an API key; custom-backend mode additionally requires an LM Studio or Ollama server already running an
+- Local Mode: LFM Models and LEAP
+- **Liquid Apollo\'s on-device mode runs small models from Liquid AI\'s LFM family, and its store listings still describe local model support as "powered by LEAP, a Liquid AI product".** The release notes for version 2.3.0 (November 2, 2026) say "Apollo 2.3 brings LFM3" with an upgraded on-device engi
+- **LFM3 is a family of roughly 2B-parameter models, per Liquid AI\'s October 27, 2026 announcement; its text model, LFM3-1.7B, has a 256K-token context window and fits in about 1 GB at 4-bit quantization.** In Liquid AI\'s own comparison against Qwen3.5-9B, LFM3-1.7B scores higher on the BFCL V4 tool
+- Current generation: LFM3 per the version 2.3.0 release notes; which sizes the app\'s model picker lists was not confirmed by PromptQuorum
+- Earlier generation: LFM2-350M, LFM2-700M, LFM2-1.2B, and LFM2-2.6B; Liquid AI\'s deprecations page (read December 23, 2026) lists them as replaced by LFM2.5-350M, LFM2.5-1.2B-Instruct, and LFM3-1.7B, and says deprecated models stay downloadable on Hugging Face but receive no further updates
+- Engine: Liquid AI\'s documentation (read December 23, 2026) lists the LEAP SDK as deprecated, saying it "no longer receives new releases" and that new projects should use llama.cpp; the store listings still say "powered by LEAP", and PromptQuorum found no statement on which engine Apollo\'s current 
+- Footprint: Liquid AI\'s July 2025 launch post said its smallest models run in as little as 300 MB on devices with 4 GB of RAM or more; that figure dates from the LFM2 era, and LFM3\'s text model is described as fitting in about 1 GB at 4-bit
+- Licence: the LFM3-1.7B model card names the LFM Open License v1.0, which is based on Apache 2.0 and, per its text (read December 23, 2026), does not license commercial use by a legal entity with annual revenue of 10 million US dollars or more; see the FAQ below. This concerns the model weights, not 
+- The exact model size and quantization loaded by default, and which variant performs best on a given phone, is decided inside Liquid Apollo\'s own model picker and can change between app updates — check the current model list in the app rather than assuming a specific variant ships by default. Model 
+- Once you paste an OpenRouter API key into Liquid Apollo, the app can reach "nearly every model" available through OpenRouter, per its own listing, which names Meta Llama 3 and OpenAI\'s ChatGPT-4 as examples. OpenRouter\'s own models page (read December 23, 2026) lists current models such as GPT-6.2
+- Reaches hosted models such as GPT-6.2 Sol and Llama 4 Scout, depending on OpenRouter\'s current catalogue; version 2.3.5 added OpenRouter prices and details to the model picker, per its release notes
+- If keeping every message on-device is a hard requirement, do not enable OpenRouter mode — use Liquid Apollo\'s on-device mode only, or choose an app whose listing describes no cloud mode, such as [Private LLM](/power-local-llm/private-llm-review) (its App Store description, read December 23, 2026, d
+- **Liquid Apollo\'s third mode connects to a self-hosted LLM server you run yourself, using tools such as [LM Studio](https://lmstudio.ai/) or [Ollama](https://ollama.com/), and the app\'s own description frames this as building "your own private ChatGPT-like mobile app."** Version 2.2.4 specifically
+- Arbiter\'s App Store listing (read December 23, 2026) describes a similar local-network connection to LM Studio or Ollama for a phone client
+- Listed as compatible; PromptQuorum did not test the Vision Pro experience
+- The Google Play listing (updated December 22, 2026, with 4.8 stars from 165 reviews and 10K+ downloads, read December 23, 2026) describes on-device models, including image input to LFM2-VL models; unlike the App Store listing, it does not mention OpenRouter or custom backends, so confirm which modes
+- Liquid Apollo has no Windows or Linux desktop version. For a custom-backend setup running on a Windows or Linux PC, the LM Studio/Ollama server itself can run on those platforms even though the Liquid Apollo client cannot. The App Store listing offers English as its only language on the US, Japan, K
+- **Liquid Apollo\'s App Store privacy label, as declared by the developer, says Liquid AI does not collect any data from the app, and the Google Play data-safety section likewise lists "No data collected" and "No data shared with third parties" (both read December 23, 2026).** No account is required 
+- Privacy here depends on the mode, not on the app as a whole: by design, per Liquid AI, on-device chat does not send your message content off the device; PromptQuorum has not verified this. OpenRouter mode sends message content to OpenRouter and the model provider you select, governed by their own pr
+- No account required for on-device mode; Liquid AI\'s store labels declare that the app collects no data
+- Liquid AI\'s privacy policy (last updated September 30, 2026, read December 23, 2026) describes data and tools — including Google Analytics, PostHog, and session replay — for its services in general; its text does not name Apollo, so PromptQuorum could not tell which of these apply to the app
+- Version 2.3.5 added folders with their own instructions that sync across devices; the sources PromptQuorum read do not say where that synced data is stored
+- **Liquid Apollo is built by [Liquid AI, Inc.](https://www.liquid.ai/), which also develops the LFM model family used in the app\'s on-device mode and the LEAP SDK, which its documentation now lists as deprecated.** Liquid AI\'s July 15, 2025 press release says the company took over Apollo, the app A
+- Also builds: the LFM model family and the LEAP SDK (listed as deprecated in its documentation)
+- Liquid AI\'s materials position Apollo both as a consumer chat app and as a showcase for its models, so it is worth evaluating it as an end-user app. If you are choosing a toolkit for building your own app, check Liquid AI\'s current documentation first, since the LEAP SDK is listed as deprecated.
+- Liquid AI\'s small models run fully offline once downloaded — no internet needed for local chat.
+- These models are small by design (LFM3\'s text model has 1.7B parameters), and Liquid AI itself says larger models still win on agentic coding and knowledge.
+- Reach models such as GPT-6.2 Sol or Llama 4 Scout from the same interface used for local chat.
+- Hybrid: on-device Liquid AI models + OpenRouter cloud + custom backend
+- Liquid AI\'s own app: on-device models, with OpenRouter and custom backends as headline features, not edge cases
+- No cloud mode in its listing description
+- On-device, offline use per its listing; paid one-time rather than free
+- Local models, plus optional cloud AI with Pro per its listing
+- Free, with an optional Pro subscription
+- Free download; its listing offers optional Cloud AI with Pro, so it is not strictly a no-cloud app
+- Free, with optional tip purchases
+- Closest structural match to Liquid Apollo\'s custom-backend mode; its listing mentions no OpenRouter-style cloud mode
+- Prices are App Store prices from the US storefront, read on December 23, 2026; they change independently of this page. Platform and feature details for third-party apps also change, so verify current specifics on each app\'s own listing before deciding.
+- **Readers who want to try Liquid AI\'s own on-device models on a phone.** Liquid Apollo is a no-code way to try the LFM models before choosing a toolkit for a separate project; check Liquid AI\'s documentation first, since the LEAP SDK is listed as deprecated.
+- **Users comfortable managing an OpenRouter API key.** If you already have an OpenRouter account, Liquid Apollo\'s OpenRouter mode gives access to models such as GPT-6.2 Sol and Llama 4 Scout from a mobile client.
+- **Readers who want a strictly local-only app with zero cloud option.** Liquid Apollo\'s OpenRouter mode is a listed feature of the app whether or not you ever enable it. [Private LLM](/power-local-llm/private-llm-review) may fit better: its App Store description, read December 23, 2026, describes on
+- **Readers who assume "runs on-device" means every mode is offline.** Only the on-device mode is offline; the OpenRouter and custom-backend modes both require a network connection by design.
+- **Readers who want large-model capability without setting up OpenRouter or a self-hosted server.** The on-device models are small (LFM3\'s text model has 1.7B parameters), and Liquid AI itself says larger models still win on agentic coding and knowledge, so those tasks point to OpenRouter mode or yo
+- Liquid Apollo\'s on-device mode is offline, but the same app also ships OpenRouter and custom-backend modes that require a network connection. Check which mode is active before assuming a conversation never left the device.
+- Mistake 3: Treating the on-device models as comparable to GPT-6.2 Sol or Llama 4 Scout
+- Liquid AI\'s own LFM3 announcement says larger models still win on agentic coding and knowledge, where size matters most. The on-device models are built for speed and small size, not as a substitute for the hosted models reachable through OpenRouter mode.
+- Mistake 4: Assuming the Android and iOS listings describe the same features
+- The App Store description mentions OpenRouter and custom backends; the Google Play description, read December 23, 2026, describes on-device models and does not. Confirm which modes your platform\'s build offers before assuming identical behavior.
+- No. In its on-device mode, Liquid Apollo runs Liquid AI\'s small models fully offline once downloaded. But the same app also has an OpenRouter cloud mode and a custom-backend mode, both of which require an internet or network connection. Only the on-device mode is offline.
+- LEAP (Liquid Edge-AI Platform) was Liquid AI\'s developer SDK for running small language models on phones and other edge devices. Liquid AI\'s documentation (read December 23, 2026) lists the LEAP SDK as deprecated and points new projects to llama.cpp, while Liquid Apollo\'s store listings still say
+- Per the App Store release notes for version 2.3.0 (November 2, 2026), Apollo 2.3 adds LFM3, which the notes describe as the latest on-device model generation from Liquid AI; PromptQuorum did not confirm which sizes the in-app list shows. Earlier versions offered LFM2 models (350M, 700M, 1.2B, and 2.
+- It lets you paste your own OpenRouter API key into the app to reach hosted models over the internet, such as GPT-6.2 Sol or Llama 4 Scout (an open-weights model under the Llama 4 Community License Agreement). This mode requires an internet connection and is unrelated to Liquid AI\'s own on-device mo
+- Liquid AI, Inc., which also develops the LFM models used in the on-device mode. Its privacy policy lists an address in Cambridge, Massachusetts, and its July 15, 2025 press release says it acquired Liquid Apollo, designed by Aaron Ng (both read December 23, 2026).
+- Liquid Apollo\'s App Store privacy label (developer-declared) says Liquid AI collects no data from the app, Google Play\'s data-safety section says "No data collected", and local mode needs no account (all read December 23, 2026). That claim covers the app, not OpenRouter or a self-hosted backend, w
+- Not ideally. Liquid Apollo\'s OpenRouter mode is a listed feature even if you never turn it on. [Private LLM](/power-local-llm/private-llm-review) describes on-device, offline use and mentions no cloud mode in its App Store description (read December 23, 2026), so it may match that requirement bette
+- Which licence covers the LFM3 models, and does it limit commercial use?
+- The LFM3-1.7B model card names the LFM Open License v1.0. Per Liquid AI\'s licence text (read December 23, 2026), it is based on Apache 2.0 and does not license commercial use by a legal entity with annual revenue of 10 million US dollars or more, which Liquid AI asks to contact sales@liquid.ai; res
+- Does Liquid Apollo work in Japanese, Korean, or German?
+- The app\'s interface is English only: its App Store listing offers English as the sole language on the US, Japan, Korea, and Germany storefronts (read December 23, 2026). The LFM3-1.7B model card lists 16 languages, including Japanese, Korean, and German, so chatting in them is within the model\'s s
+- When did Liquid Apollo last get an update?
+- Google Play listed it as updated on December 22, 2026, and the App Store lists version 2.3.5 released on December 21, 2026 (both read December 23, 2026). That is less than three months before this page\'s date, so no stale-project warning applies; the 2.3.0 release with LFM3 was November 2, 2026.
+- Liquid Apollo is a hybrid app, and its own App Store description says so by naming the OpenRouter and custom-backend modes as features. Its on-device mode is a free way to run Liquid AI\'s small models offline; the release notes say these are now the LFM3 generation, and the app was updated on Decem
+- [Liquid Apollo on the App Store](https://apps.apple.com/us/app/liquid-apollo/id6448019325) — version 2.3.5, release notes, rating, price, platform requirements, privacy label, and full app description, read December 23, 2026.
+- [Liquid Apollo on Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=en) — Android availability, last-updated date (December 22, 2026), and data-safety section, read December 23, 2026.
+- [Liquid AI](https://www.liquid.ai/) — company site, read December 23, 2026.
+- [LEAP SDK overview](https://docs.liquid.ai/deployment/on-device/sdk/overview) — Liquid AI documentation listing the LEAP SDK as deprecated, read December 23, 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — Liquid AI\'s July 15, 2025 press release, including the acquisition of Liquid Apollo, read December 23, 2026.
+- [Liquid AI privacy policy](https://www.liquid.ai/privacy-policy) — data-handling statement for Liquid AI\'s services (last updated September 30, 2026), read December 23, 2026.
+- [OpenRouter](https://openrouter.ai/) — the third-party service Liquid Apollo\'s OpenRouter mode connects to, including its models page, read December 23, 2026.
+- [LFM3 announcement](https://www.liquid.ai/blog/lfm3) — Liquid AI\'s October 27, 2026 post on the model family, benchmark comparison, and size remarks, read December 23, 2026.
+- [LFM3-1.7B model card](https://huggingface.co/LiquidAI/LFM3-1.7B) — licence name, supported languages, and stated limitations, read December 23, 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) — licence text including the annual-revenue threshold, read December 23, 2026.
+- [Liquid AI deprecations page](https://docs.liquid.ai/lfm/help/deprecations) — deprecated LFM2 models and their replacements, read December 23, 2026.
+- [Liquid AI terms and conditions](https://www.liquid.ai/terms-conditions) — the corporate entity named in the terms (last updated September 30, 2026), read December 23, 2026.
+- App Store listings of [Private LLM](https://apps.apple.com/us/app/id6448106860), [Layla](https://apps.apple.com/us/app/id6456886656), [Enclave AI](https://apps.apple.com/us/app/id6476614556), and [Arbiter](https://apps.apple.com/us/app/id6747954532) — prices and cloud-feature wording for the compari
+- [Private LLM Review](/power-local-llm/private-llm-review) — an on-device alternative whose App Store description mentions no cloud mode.
+- [Enclave AI Review](/power-local-llm/enclave-ai-review) — a free Apple app that, per its listing, offers optional cloud AI with a Pro subscription.
+- Liquid Apollo Rezension: On-Device-Modelle von Liquid AI, plus optionale Cloud
+- Liquid Apollo Rezension: Was lokal läuft, was nicht
+- Liquid Apollo von [Liquid AI, Inc.](https://www.liquid.ai/) ist eine kostenlose Chat-App für iPhone, iPad, Mac, Apple Vision und Android. Sie ist keine reine Lokal-App: Neben dem Chat mit den kleinen Modellen von Liquid AI auf dem Gerät bietet sie eine OpenRouter-Anbindung (mit Ihrem eigenen API-Sch
+- Liquid Apollo Rezension: kostenlose Hybrid-App mit On-Device-Modellen von Liquid AI, optionalem OpenRouter-Zugriff und eigenen Backends. Was lokal bleibt.
+- Liquid Apollo Rezension: kostenlose App für iPhone, Mac und Android, die Modelle von Liquid AI auf dem Gerät ausführt und sich auch mit OpenRouter-Cloud-Modellen und eigenen Backends verbinden kann. Was auf dem Gerät bleibt.
+- **Liquid Apollo ist eine kostenlose Hybrid-Chat-App, keine reine Lokal-App. Der On-Device-Modus führt die kleinen Modelle von Liquid AI nach dem Download offline aus; die Modi OpenRouter und Custom-Backend senden Nachrichten designbedingt über das Netzwerk. Laut den Store-Seiten von Liquid AI hält n
+- Teilweise. Der On-Device-Modus von Liquid Apollo führt die eigenen kleinen Modelle von Liquid AI nach dem Download ohne Internetverbindung aus; die App-Store-Versionshinweise zu 2.3.0 (2. November 2026) nennen dafür jetzt die Generation LFM3. Dieselbe App hat außerdem einen OpenRouter-Modus (eigener
+- On-Device-Modus: eigene kleine Modelle von Liquid AI (laut Versionshinweisen zu 2.3.0 LFM3), nach dem Download offline; welche Größen die App listet, hat PromptQuorum nicht bestätigt
+- OpenRouter-Modus: erfordert Ihren eigenen OpenRouter-API-Schlüssel und eine Internetverbindung; erreicht gehostete Modelle wie GPT-6.2 Sol oder Llama 4 Scout, je nach OpenRouter-Katalog
+- Version 2.3.5 (App Store, veröffentlicht am 21. Dezember 2026; Google-Play-Eintrag aktualisiert am 22. Dezember 2026), 4,5 von 5 Sternen bei 703 Bewertungen; beide Einträge gelesen am 23. Dezember 2026
+- Lokaler Modus: LFM-Modelle und LEAP
+- Liquid Apollo ist eine kostenlose App für iPhone, iPad, Mac, Apple Vision und Android, die die eigenen kleinen Modelle von Liquid AI auf dem Gerät ausführt und sich außerdem – als Hauptfunktion, nicht versteckt – über OpenRouter mit Cloud-Modellen und mit selbst betriebenen LM-Studio- oder Ollama-Ba
+- On-Device-Modus: eigene kleine Modelle von Liquid AI (laut Versionshinweisen zu 2.3.0 LFM3) – nach dem Download offline, kein Konto nötig
+- OpenRouter-Modus: erreicht gehostete Modelle wie GPT-6.2 Sol oder Llama 4 Scout – erfordert Ihren eigenen OpenRouter-API-Schlüssel und eine Internetverbindung
+- Version 2.3.5 im App Store (veröffentlicht am 21. Dezember 2026), 4,5 von 5 Sternen bei 703 Bewertungen, Altersfreigabe ab 13; der Google-Play-Eintrag wurde am 22. Dezember 2026 aktualisiert, daher gilt keine Warnung vor einem verwaisten Projekt
+- Entwickler: Liquid AI, Inc. (Adresse laut Datenschutzerklärung in Cambridge, Massachusetts), die auch die im On-Device-Modus der App genutzte LFM-Modellfamilie entwickelt
+- Diese Rezension stützt sich auf die App-Store- und Google-Play-Einträge von Liquid Apollo, die Website, Dokumentation und Pressematerialien von Liquid AI sowie die veröffentlichte LFM3-Modellkarte von Liquid AI, alle gelesen am 23. Dezember 2026. PromptQuorum hat die On-Device-Inferenzgeschwindigkei
+- Lokale Modelle: eigene On-Device-Modelle von Liquid AI; die Store-Einträge sagen „powered by LEAP, a Liquid AI product“, die Versionshinweise zu 2.3.0 nennen LFM3
+- OpenRouter-Unterstützung: eigenen OpenRouter-API-Schlüssel mitbringen, um gehostete Modelle wie GPT-6.2 Sol oder Llama 4 Scout zu erreichen
+- Versionen 2.3.0 bis 2.3.5 (App-Store-Versionshinweise, gelesen am 23. Dezember 2026): LFM3-Modelle und eine überarbeitete On-Device-Engine in 2.3.0 (2. November 2026), ein größeres Kontextfenster für On-Device-Modelle und Bildanhänge für Vision-Modelle an Custom-Backends in 2.3.2, neueste LFM-Modell
+- Letztes Upstream-Update: 22. Dezember 2026 (Google-Play-Eintrag, gelesen am 23. Dezember 2026); der App Store nennt Version 2.3.5 vom 21. Dezember 2026. Das liegt keine drei Monate zurück, daher gilt keine Warnung vor einem verwaisten Projekt
+- Die Launch-Pressemitteilung von Liquid AI vom 15. Juli 2025 (gelesen am 23. Dezember 2026) beschreibt LEAP als Entwickler-SDK für andere App-Entwickler und sagt, Liquid AI habe Liquid Apollo, entworfen von Aaron Ng, übernommen und erheblich weiterentwickelt; der Launch-Beitrag beschreibt Apollo als 
+- [App Store](https://apps.apple.com/de/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/de/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/de/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=de)
+- Für die reine On-Device-Nutzung endet die Einrichtung beim Herunterladen eines Modells in der App. Der OpenRouter-Modus erfordert zusätzlich ein eigenes Konto bei [OpenRouter](https://openrouter.ai/) und einen API-Schlüssel; der Custom-Backend-Modus erfordert zusätzlich einen bereits laufenden LM-St
+- Lokaler Modus: LFM-Modelle und LEAP
+- **Der On-Device-Modus von Liquid Apollo führt kleine Modelle aus der LFM-Familie von Liquid AI aus, und die Store-Einträge beschreiben die lokale Modellunterstützung weiterhin als „powered by LEAP, a Liquid AI product“.** Die Versionshinweise zu 2.3.0 (2. November 2026) sagen „Apollo 2.3 brings LFM3
+- **LFM3 ist laut Ankündigung von Liquid AI vom 27. Oktober 2026 eine Familie von Modellen mit rund 2 Mrd. Parametern; das Textmodell LFM3-1.7B hat ein Kontextfenster von 256K Token und passt bei 4-Bit-Quantisierung in etwa 1 GB.** Im eigenen Vergleich von Liquid AI mit Qwen3.5-9B erreicht LFM3-1.7B i
+- Aktuelle Generation: LFM3 laut Versionshinweisen zu 2.3.0; welche Größen die Modellauswahl der App listet, hat PromptQuorum nicht bestätigt
+- Frühere Generation: LFM2-350M, LFM2-700M, LFM2-1.2B und LFM2-2.6B; die Deprecation-Seite von Liquid AI (gelesen am 23. Dezember 2026) führt sie als ersetzt durch LFM2.5-350M, LFM2.5-1.2B-Instruct und LFM3-1.7B und sagt, veraltete Modelle blieben auf Hugging Face herunterladbar, erhielten aber keine 
+- Engine: Die Dokumentation von Liquid AI (gelesen am 23. Dezember 2026) führt das LEAP SDK als veraltet, es „no longer receives new releases“, und neue Projekte sollten llama.cpp nutzen; die Store-Einträge sagen weiterhin „powered by LEAP“, und PromptQuorum fand keine Angabe dazu, welche Engine die a
+- Speicherbedarf: Der Launch-Beitrag von Liquid AI vom Juli 2025 nannte für die kleinsten Modelle ab 300 MB auf Geräten mit 4 GB RAM oder mehr; diese Angabe stammt aus der LFM2-Zeit, das LFM3-Textmodell soll bei 4 Bit in etwa 1 GB passen
+- Lizenz: Die Modellkarte von LFM3-1.7B nennt die LFM Open License v1.0; sie basiert auf Apache 2.0 und lizenziert laut ihrem Text (gelesen am 23. Dezember 2026) keine kommerzielle Nutzung durch juristische Personen mit einem Jahresumsatz ab 10 Millionen US-Dollar; siehe die FAQ unten. Das betrifft di
+- Welche Modellgröße und Quantisierung standardmäßig geladen wird und welche Variante auf einem bestimmten Telefon am besten läuft, entscheidet die Modellauswahl in Liquid Apollo selbst und kann sich mit App-Updates ändern – prüfen Sie die aktuelle Modellliste in der App, statt eine bestimmte Variante
+- Sobald Sie einen OpenRouter-API-Schlüssel in Liquid Apollo einfügen, kann die App laut ihrer eigenen Beschreibung „nearly every model“ über OpenRouter erreichen; als Beispiele nennt sie Meta Llama 3 und OpenAIs ChatGPT-4. Die Modellseite von OpenRouter (gelesen am 23. Dezember 2026) führt aktuelle M
+- Erreicht gehostete Modelle wie GPT-6.2 Sol und Llama 4 Scout, je nach aktuellem OpenRouter-Katalog; Version 2.3.5 hat laut Versionshinweisen OpenRouter-Preise und -Details in die Modellauswahl gebracht
+- Wenn es zwingend ist, dass jede Nachricht auf dem Gerät bleibt, aktivieren Sie den OpenRouter-Modus nicht – nutzen Sie nur den On-Device-Modus von Liquid Apollo oder wählen Sie eine App, deren Beschreibung keinen Cloud-Modus nennt, etwa [Private LLM](/de/power-local-llm/private-llm-review) (laut App
+- **Der dritte Modus von Liquid Apollo verbindet sich mit einem selbst betriebenen LLM-Server, etwa mit [LM Studio](https://lmstudio.ai/) oder [Ollama](https://ollama.com/), und die App beschreibt dies selbst als Aufbau einer „your own private ChatGPT-like mobile app“.** Version 2.2.4 brachte gezielt 
+- Die App-Store-Seite von Arbiter (gelesen am 23. Dezember 2026) beschreibt eine ähnliche Verbindung eines Telefon-Clients mit LM Studio oder Ollama im lokalen Netzwerk
+- Lokal (Modelle von Liquid AI)
+- Als kompatibel gelistet; PromptQuorum hat die Vision-Pro-Erfahrung nicht getestet
+- Der Google-Play-Eintrag (aktualisiert am 22. Dezember 2026, 4,8 Sterne bei 165 Bewertungen und 10K+ Downloads, gelesen am 23. Dezember 2026) beschreibt On-Device-Modelle, darunter Bildeingabe für LFM2-VL-Modelle; anders als die App-Store-Seite erwähnt er weder OpenRouter noch Custom-Backends, prüfen
+- Liquid Apollo hat keine Desktop-Version für Windows oder Linux. Für ein Custom-Backend-Setup auf einem Windows- oder Linux-PC kann der LM-Studio- oder Ollama-Server selbst auf diesen Plattformen laufen, auch wenn der Liquid-Apollo-Client es nicht kann. Die App-Store-Seite nennt in den Stores der USA
+- **Das Datenschutzlabel von Liquid Apollo im App Store besagt laut Angabe des Entwicklers, dass Liquid AI keine Daten aus der App erhebt, und der Abschnitt zur Datensicherheit bei Google Play nennt ebenfalls „No data collected“ und „No data shared with third parties“ (beide gelesen am 23. Dezember 20
+- Der Datenschutz hängt hier vom Modus ab, nicht von der App als Ganzes: Laut Liquid AI sendet der On-Device-Chat Ihre Nachrichteninhalte designbedingt nicht vom Gerät; PromptQuorum hat das nicht überprüft. Der OpenRouter-Modus sendet Nachrichteninhalte an OpenRouter und den von Ihnen gewählten Modell
+- Für den On-Device-Modus ist kein Konto nötig; die Store-Labels von Liquid AI geben an, dass die App keine Daten erhebt
+- Die Datenschutzerklärung von Liquid AI (zuletzt aktualisiert am 30. September 2026, gelesen am 23. Dezember 2026) beschreibt Daten und Werkzeuge – darunter Google Analytics, PostHog und Session Replay – für die Dienste allgemein; ihr Text nennt Apollo nicht, PromptQuorum konnte daher nicht erkennen,
+- Version 2.3.5 hat Ordner mit eigenen Anweisungen ergänzt, die geräteübergreifend synchronisiert werden; die von PromptQuorum gelesenen Quellen sagen nicht, wo diese synchronisierten Daten gespeichert werden
+- **Liquid Apollo wird von [Liquid AI, Inc.](https://www.liquid.ai/) entwickelt, die auch die im On-Device-Modus der App genutzte LFM-Modellfamilie sowie das LEAP SDK entwickelt, das ihre Dokumentation inzwischen als veraltet führt.** Die Pressemitteilung von Liquid AI vom 15. Juli 2025 sagt, das Unte
+- Entwickelt außerdem: die LFM-Modellfamilie und das LEAP SDK (in der Dokumentation als veraltet geführt)
+- Liquid AI stellt Apollo sowohl als Chat-App für Endnutzer als auch als Schaufenster für die eigenen Modelle dar; bewerten Sie es daher als Endnutzer-App. Wenn Sie ein Toolkit für eine eigene App auswählen, lesen Sie zuerst die aktuelle Dokumentation von Liquid AI, denn das LEAP SDK ist als veraltet 
+- Die kleinen Modelle von Liquid AI laufen nach dem Download vollständig offline – für den lokalen Chat ist kein Internet nötig.
+- Diese Modelle sind bewusst klein (das LFM3-Textmodell hat 1,7 Mrd. Parameter), und Liquid AI sagt selbst, größere Modelle seien bei agentischem Coding und Wissen weiterhin überlegen.
+- Modelle wie GPT-6.2 Sol oder Llama 4 Scout über dieselbe Oberfläche erreichen wie den lokalen Chat.
+- Hybrid: On-Device-Modelle von Liquid AI + OpenRouter-Cloud + Custom-Backend
+- Eigene App von Liquid AI: On-Device-Modelle, mit OpenRouter und Custom-Backends als Hauptfunktionen statt Randfällen
+- Kein Cloud-Modus in der Beschreibung des Eintrags
+- Laut Eintrag On-Device- und Offline-Nutzung; einmalig bezahlt statt kostenlos
+- Lokale Modelle, laut Eintrag plus optionale Cloud-KI mit Pro
+- Kostenlos, mit optionalem Pro-Abo
+- Kostenloser Download; laut Eintrag optionale Cloud-KI mit Pro, also nicht strikt ohne Cloud
+- 22,99 € einmalig, plus In-App-Käufe
+- Kostenlos, mit optionalen Trinkgeld-Käufen
+- Strukturell am nächsten am Custom-Backend-Modus von Liquid Apollo; der Eintrag nennt keinen Cloud-Modus wie OpenRouter
+- Die Preise sind App-Store-Preise aus dem deutschen Store, gelesen am 23. Dezember 2026; sie ändern sich unabhängig von dieser Seite. Auch Plattform- und Funktionsangaben zu Apps von Dritten ändern sich, prüfen Sie daher vor einer Entscheidung die aktuellen Angaben im jeweiligen Eintrag.
+- **Leser, die die eigenen On-Device-Modelle von Liquid AI auf dem Telefon ausprobieren möchten.** Liquid Apollo ist ein Weg ohne Programmierung, die LFM-Modelle auszuprobieren, bevor Sie ein Toolkit für ein eigenes Projekt wählen; lesen Sie zuerst die Dokumentation von Liquid AI, denn das LEAP SDK is
+- **Nutzer, die mit einem OpenRouter-API-Schlüssel umgehen können.** Wenn Sie bereits ein OpenRouter-Konto haben, gibt Ihnen der OpenRouter-Modus von Liquid Apollo von einem mobilen Client aus Zugriff auf Modelle wie GPT-6.2 Sol und Llama 4 Scout.
+- **Leser, die eine strikt rein lokale App ganz ohne Cloud-Option wollen.** Der OpenRouter-Modus von Liquid Apollo ist ein ausgewiesenes Merkmal der App, ob Sie ihn je aktivieren oder nicht. [Private LLM](/de/power-local-llm/private-llm-review) passt womöglich besser: Die App-Store-Beschreibung (geles
+- **Leser, die annehmen, „läuft auf dem Gerät“ bedeute, dass jeder Modus offline ist.** Nur der On-Device-Modus ist offline; die Modi OpenRouter und Custom-Backend benötigen designbedingt beide eine Netzwerkverbindung.
+- **Leser, die ohne OpenRouter oder eigenen Server die Fähigkeiten großer Modelle wollen.** Die On-Device-Modelle sind klein (das LFM3-Textmodell hat 1,7 Mrd. Parameter), und Liquid AI sagt selbst, größere Modelle seien bei agentischem Coding und Wissen weiterhin überlegen; für solche Aufgaben bleiben
+- Der On-Device-Modus von Liquid Apollo ist offline, aber dieselbe App enthält auch OpenRouter- und Custom-Backend-Modi, die eine Netzwerkverbindung benötigen. Prüfen Sie, welcher Modus aktiv ist, bevor Sie annehmen, dass eine Unterhaltung das Gerät nie verlassen hat.
+- Fehler 3: Die On-Device-Modelle für ebenbürtig mit GPT-6.2 Sol oder Llama 4 Scout halten
+- Die LFM3-Ankündigung von Liquid AI selbst sagt, größere Modelle seien bei agentischem Coding und Wissen weiterhin überlegen, wo es auf die Größe ankommt. Die On-Device-Modelle sind auf Geschwindigkeit und geringe Größe ausgelegt, nicht als Ersatz für die gehosteten Modelle, die der OpenRouter-Modus 
+- Fehler 4: Annehmen, die Android- und iOS-Einträge beschrieben dieselben Funktionen
+- Die App-Store-Beschreibung nennt OpenRouter und Custom-Backends; die Beschreibung bei Google Play (gelesen am 23. Dezember 2026) beschreibt On-Device-Modelle und nennt beides nicht. Prüfen Sie, welche Modi der Build Ihrer Plattform bietet, bevor Sie identisches Verhalten annehmen.
+- Nein. Im On-Device-Modus führt Liquid Apollo die kleinen Modelle von Liquid AI nach dem Download vollständig offline aus. Dieselbe App hat aber auch einen OpenRouter-Cloud-Modus und einen Custom-Backend-Modus, die beide eine Internet- oder Netzwerkverbindung benötigen. Nur der On-Device-Modus ist of
+- LEAP (Liquid Edge-AI Platform) war das Entwickler-SDK von Liquid AI, um kleine Sprachmodelle auf Telefonen und anderen Edge-Geräten auszuführen. Die Dokumentation von Liquid AI (gelesen am 23. Dezember 2026) führt das LEAP SDK als veraltet und verweist neue Projekte auf llama.cpp, während die Store-
+- Laut den App-Store-Versionshinweisen zu 2.3.0 (2. November 2026) bringt Apollo 2.3 LFM3, die neueste Generation der On-Device-Modelle von Liquid AI; welche Größen die Liste in der App zeigt, hat PromptQuorum nicht bestätigt. Frühere Versionen boten LFM2-Modelle (350M, 700M, 1.2B und 2.6B Parameter),
+- Damit fügen Sie Ihren eigenen OpenRouter-API-Schlüssel in die App ein, um über das Internet gehostete Modelle wie GPT-6.2 Sol oder Llama 4 Scout (ein Open-Weights-Modell unter der Llama 4 Community License Agreement) zu erreichen. Dieser Modus erfordert eine Internetverbindung und hat nichts mit den
+- Liquid AI, Inc., die auch die im On-Device-Modus genutzten LFM-Modelle entwickelt. Die Datenschutzerklärung nennt eine Adresse in Cambridge, Massachusetts, und die Pressemitteilung vom 15. Juli 2025 sagt, das Unternehmen habe Liquid Apollo, entworfen von Aaron Ng, übernommen (beides gelesen am 23. D
+- Das Datenschutzlabel von Liquid Apollo im App Store (Angabe des Entwicklers) besagt, dass Liquid AI keine Daten aus der App erhebt, der Abschnitt zur Datensicherheit bei Google Play nennt „No data collected“, und der lokale Modus braucht kein Konto (alles gelesen am 23. Dezember 2026). Diese Angabe 
+- Nicht ideal. Der OpenRouter-Modus von Liquid Apollo ist ein ausgewiesenes Merkmal, auch wenn Sie ihn nie einschalten. [Private LLM](/de/power-local-llm/private-llm-review) beschreibt in der App-Store-Beschreibung (gelesen am 23. Dezember 2026) On-Device- und Offline-Nutzung und nennt keinen Cloud-Mo
+- Wie funktioniert der Zugriff über das Internet vom iPhone auf meinen LM-Studio- oder Ollama-Server, wenn ich nicht zu Hause bin?
+- Welche Lizenz gilt für die LFM3-Modelle, und beschränkt sie die kommerzielle Nutzung?
+- Die Modellkarte von LFM3-1.7B nennt die LFM Open License v1.0. Laut dem Lizenztext von Liquid AI (gelesen am 23. Dezember 2026) basiert sie auf Apache 2.0 und lizenziert keine kommerzielle Nutzung durch juristische Personen mit einem Jahresumsatz ab 10 Millionen US-Dollar, die sich an sales@liquid.a
+- Funktioniert Liquid Apollo auf Japanisch, Koreanisch oder Deutsch?
+- Die Oberfläche der App ist nur auf Englisch: Die App-Store-Seite nennt in den Stores der USA, Japans, Koreas und Deutschlands Englisch als einzige Sprache (gelesen am 23. Dezember 2026). Die Modellkarte von LFM3-1.7B nennt 16 Sprachen, darunter Japanisch, Koreanisch und Deutsch; ein Chat darin liegt
+- Wann hat Liquid Apollo zuletzt ein Update erhalten?
+- Google Play nannte es als aktualisiert am 22. Dezember 2026, und der App Store führt Version 2.3.5 vom 21. Dezember 2026 (beides gelesen am 23. Dezember 2026). Das liegt weniger als drei Monate vor dem Datum dieser Seite, daher gilt keine Warnung vor einem verwaisten Projekt; die Version 2.3.0 mit L
+- Liquid Apollo ist eine Hybrid-App, und die App-Store-Beschreibung sagt das selbst, indem sie OpenRouter und Custom-Backend als Funktionen nennt. Der On-Device-Modus ist ein kostenloser Weg, die kleinen Modelle von Liquid AI offline auszuführen; laut Versionshinweisen sind es jetzt die LFM3-Generatio
+- [Liquid Apollo im App Store](https://apps.apple.com/de/app/liquid-apollo/id6448019325) – Version 2.3.5, Versionshinweise, Bewertung, Preis, Plattformanforderungen, Datenschutzlabel und vollständige App-Beschreibung, gelesen am 23. Dezember 2026.
+- [Liquid Apollo bei Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=de) – Android-Verfügbarkeit, Datum der letzten Aktualisierung (22. Dezember 2026) und Abschnitt zur Datensicherheit, gelesen am 23. Dezember 2026.
+- [Liquid AI](https://www.liquid.ai/) – Unternehmenswebsite, gelesen am 23. Dezember 2026.
+- [LEAP-SDK-Überblick](https://docs.liquid.ai/deployment/on-device/sdk/overview) – Dokumentation von Liquid AI, die das LEAP SDK als veraltet führt, gelesen am 23. Dezember 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) – Pressemitteilung von Liquid AI vom 15. Juli 2025 einschließlich der Übernahme von Liquid Apollo, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung von Liquid AI](https://www.liquid.ai/privacy-policy) – Angaben zur Datenverarbeitung bei den Diensten von Liquid AI (zuletzt aktualisiert am 30. September 2026), gelesen am 23. Dezember 2026.
+- [OpenRouter](https://openrouter.ai/) – der Drittanbieter-Dienst, mit dem der OpenRouter-Modus von Liquid Apollo sich verbindet, einschließlich der Modellseite, gelesen am 23. Dezember 2026.
+- [LFM3-Ankündigung](https://www.liquid.ai/blog/lfm3) – Beitrag von Liquid AI vom 27. Oktober 2026 zur Modellfamilie, zum Benchmark-Vergleich und zu Größenangaben, gelesen am 23. Dezember 2026.
+- [Modellkarte LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) – Lizenzname, unterstützte Sprachen und angegebene Einschränkungen, gelesen am 23. Dezember 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) – Lizenztext einschließlich der Jahresumsatzgrenze, gelesen am 23. Dezember 2026.
+- [Deprecation-Seite von Liquid AI](https://docs.liquid.ai/lfm/help/deprecations) – veraltete LFM2-Modelle und ihre Nachfolger, gelesen am 23. Dezember 2026.
+- [Nutzungsbedingungen von Liquid AI](https://www.liquid.ai/terms-conditions) – die in den Bedingungen genannte Gesellschaft (zuletzt aktualisiert am 30. September 2026), gelesen am 23. Dezember 2026.
+- App-Store-Einträge von [Private LLM](https://apps.apple.com/de/app/id6448106860), [Layla](https://apps.apple.com/de/app/id6456886656), [Enclave AI](https://apps.apple.com/de/app/id6476614556) und [Arbiter](https://apps.apple.com/de/app/id6747954532) – Preise und Angaben zu Cloud-Funktionen für die V
+- [Private LLM Rezension](/de/power-local-llm/private-llm-review) – eine On-Device-Alternative, deren App-Store-Beschreibung keinen Cloud-Modus nennt.
+- [Enclave AI Rezension](/de/power-local-llm/enclave-ai-review) – eine kostenlose Apple-App, die laut Eintrag optionale Cloud-KI mit einem Pro-Abo bietet.
+- Avis sur Liquid Apollo : modèles Liquid AI sur l\'appareil, plus cloud optionnel
+- Avis sur Liquid Apollo : ce qui est vraiment local
+- Liquid Apollo, développée par [Liquid AI, Inc.](https://www.liquid.ai/), est une application de chat gratuite pour iPhone, iPad, Mac, Apple Vision et Android. Elle n\'est pas une application uniquement locale : en plus du chat sur l\'appareil avec les petits modèles de Liquid AI, elle propose une co
+- Avis sur Liquid Apollo : appli hybride gratuite avec modèles Liquid AI sur l\'appareil, cloud OpenRouter optionnel et backends perso. Ce qui reste local.
+- Avis sur Liquid Apollo : appli gratuite pour iPhone, Mac et Android qui exécute les modèles de Liquid AI sur l\'appareil et se connecte aussi à des modèles cloud OpenRouter et à des backends auto-hébergés. Ce qui reste sur l\'appareil.
+- **Liquid Apollo est une appli de chat hybride gratuite, pas uniquement locale. Son mode sur appareil exécute les petits modèles de Liquid AI hors ligne ; ses modes OpenRouter et backend personnalisé envoient les messages par le réseau. Seul le mode sur appareil les garde chez vous.**
+- En partie. Le mode sur appareil de Liquid Apollo exécute les propres petits modèles de Liquid AI sans connexion Internet une fois un modèle téléchargé ; les notes de version 2.3.0 de l\'App Store (2 novembre 2026) indiquent qu\'il s\'agit désormais de la génération LFM3. La même application propose 
+- Mode sur appareil : petits modèles propres à Liquid AI (LFM3 selon les notes de la version 2.3.0), hors ligne une fois téléchargés ; PromptQuorum n\'a pas confirmé quelles tailles l\'application liste
+- Mode OpenRouter : nécessite votre propre clé API OpenRouter et une connexion Internet ; atteint des modèles hébergés comme GPT-6.2 Sol ou Llama 4 Scout, selon le catalogue d\'OpenRouter
+- Version 2.3.5 (App Store, publiée le 21 décembre 2026 ; fiche Google Play mise à jour le 22 décembre 2026), 4,5 sur 5 pour 703 évaluations ; les deux fiches lues le 23 décembre 2026
+- Mode local : modèles LFM et LEAP
+- Liquid Apollo est une application gratuite pour iPhone, iPad, Mac, Apple Vision et Android qui exécute les propres petits modèles de Liquid AI sur l\'appareil et se connecte aussi — comme fonction mise en avant, non cachée — à des modèles cloud via OpenRouter et à des backends LM Studio ou Ollama au
+- Mode sur appareil : petits modèles propres à Liquid AI (LFM3 selon les notes de la version 2.3.0) — hors ligne une fois téléchargés, aucun compte requis
+- Mode OpenRouter : atteint des modèles hébergés comme GPT-6.2 Sol ou Llama 4 Scout — nécessite votre propre clé API OpenRouter et une connexion Internet
+- Version 2.3.5 sur l\'App Store (publiée le 21 décembre 2026), 4,5 sur 5 pour 703 évaluations, âge minimum 13 ans ; la fiche Google Play a été mise à jour le 22 décembre 2026, donc aucun avertissement de projet inactif ne s\'applique
+- Développeur : Liquid AI, Inc. (adresse indiquée dans sa politique de confidentialité : Cambridge, Massachusetts), qui développe aussi la famille de modèles LFM utilisée par le mode sur appareil
+- Cet avis s\'appuie sur les fiches App Store et Google Play de Liquid Apollo, le site, la documentation et les communiqués de Liquid AI, ainsi que la fiche du modèle LFM3 publiée par Liquid AI, le tout lu le 23 décembre 2026. PromptQuorum n\'a pas mesuré de façon indépendante la vitesse d\'inférence 
+- Modèles locaux : modèles sur appareil propres à Liquid AI ; les fiches des stores indiquent « powered by LEAP, a Liquid AI product » et les notes de la version 2.3.0 citent LFM3
+- Prise en charge d\'OpenRouter : apportez votre propre clé API OpenRouter pour atteindre des modèles hébergés, par exemple GPT-6.2 Sol ou Llama 4 Scout
+- Versions 2.3.0 à 2.3.5 (notes de version de l\'App Store, lues le 23 décembre 2026) : modèles LFM3 et moteur sur appareil mis à niveau dans la 2.3.0 (2 novembre 2026), fenêtre de contexte plus large pour les modèles sur appareil et pièces jointes image pour les modèles de vision sur backends personn
+- Dernière mise à jour en amont : 22 décembre 2026 (fiche Google Play, lue le 23 décembre 2026) ; l\'App Store indique la version 2.3.5 du 21 décembre 2026. Cela date de moins de trois mois, donc aucun avertissement de projet inactif ne s\'applique
+- Le communiqué de lancement de Liquid AI du 15 juillet 2025 (lu le 23 décembre 2026) décrit LEAP comme un SDK pour les autres développeurs d\'applications et indique que Liquid AI a acquis Liquid Apollo, conçue par Aaron Ng, et l\'a considérablement fait évoluer ; son article de lancement présente Ap
+- [App Store](https://apps.apple.com/fr/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/fr/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/fr/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=fr)
+- Pour un usage uniquement sur appareil, la configuration s\'arrête au téléchargement d\'un modèle depuis l\'application. Le mode OpenRouter exige en plus de créer votre propre compte sur [OpenRouter](https://openrouter.ai/) et de générer une clé API ; le mode backend personnalisé exige en plus un ser
+- Mode local : modèles LFM et LEAP
+- **Le mode sur appareil de Liquid Apollo exécute de petits modèles de la famille LFM de Liquid AI, et ses fiches de store décrivent toujours la prise en charge locale comme « powered by LEAP, a Liquid AI product ».** Les notes de la version 2.3.0 (2 novembre 2026) indiquent « Apollo 2.3 brings LFM3 »
+- **LFM3 est une famille de modèles d\'environ 2 milliards de paramètres, selon l\'annonce de Liquid AI du 27 octobre 2026 ; son modèle texte, LFM3-1.7B, offre une fenêtre de contexte de 256K tokens et tient dans environ 1 Go en quantification 4 bits.** Dans la comparaison de Liquid AI avec Qwen3.5-9B
+- Génération actuelle : LFM3 selon les notes de la version 2.3.0 ; PromptQuorum n\'a pas confirmé quelles tailles le sélecteur de modèle de l\'application liste
+- Génération précédente : LFM2-350M, LFM2-700M, LFM2-1.2B et LFM2-2.6B ; la page d\'obsolescence de Liquid AI (lue le 23 décembre 2026) les indique comme remplacés par LFM2.5-350M, LFM2.5-1.2B-Instruct et LFM3-1.7B, et précise que les modèles obsolètes restent téléchargeables sur Hugging Face mais ne 
+- Moteur : la documentation de Liquid AI (lue le 23 décembre 2026) classe le SDK LEAP comme obsolète, il « no longer receives new releases », et les nouveaux projets devraient utiliser llama.cpp ; les fiches des stores disent toujours « powered by LEAP », et PromptQuorum n\'a trouvé aucune indication 
+- Empreinte : l\'article de lancement de Liquid AI de juillet 2025 indiquait que ses plus petits modèles tournent avec 300 Mo seulement sur des appareils dotés d\'au moins 4 Go de RAM ; ce chiffre date de l\'ère LFM2, et le modèle texte LFM3 tiendrait dans environ 1 Go en 4 bits
+- Licence : la fiche du modèle LFM3-1.7B cite la LFM Open License v1.0, basée sur Apache 2.0 et qui, d\'après son texte (lu le 23 décembre 2026), ne concède pas l\'usage commercial aux entités juridiques dont le chiffre d\'affaires annuel atteint 10 millions de dollars américains ou plus ; voir la FAQ
+- La taille de modèle et la quantification chargées par défaut, et la variante la plus performante sur un téléphone donné, sont déterminées par le sélecteur de modèle de Liquid Apollo et peuvent changer d\'une mise à jour à l\'autre : consultez la liste actuelle dans l\'application plutôt que de suppo
+- Une fois une clé API OpenRouter collée dans Liquid Apollo, l\'application peut atteindre « nearly every model » disponible via OpenRouter, selon sa propre fiche, qui cite Meta Llama 3 et ChatGPT-4 d\'OpenAI comme exemples. La page des modèles d\'OpenRouter (lue le 23 décembre 2026) liste des modèles
+- Atteint des modèles hébergés comme GPT-6.2 Sol et Llama 4 Scout, selon le catalogue actuel d\'OpenRouter ; la version 2.3.5 a ajouté les prix et détails OpenRouter au sélecteur de modèle, selon ses notes de version
+- Si garder chaque message sur l\'appareil est une exigence stricte, n\'activez pas le mode OpenRouter : utilisez uniquement le mode sur appareil de Liquid Apollo, ou choisissez une application dont la fiche ne décrit aucun mode cloud, comme [Private LLM](/fr/power-local-llm/private-llm-review) (sa de
+- **Le troisième mode de Liquid Apollo se connecte à un serveur LLM auto-hébergé que vous exploitez vous-même, avec des outils comme [LM Studio](https://lmstudio.ai/) ou [Ollama](https://ollama.com/), et la description de l\'application présente cela comme la création de « your own private ChatGPT-lik
+- La fiche App Store d\'Arbiter (lue le 23 décembre 2026) décrit une connexion similaire, sur le réseau local, d\'un client téléphone à LM Studio ou Ollama
+- Local (modèles Liquid AI)
+- Listée comme compatible ; PromptQuorum n\'a pas testé l\'expérience Vision Pro
+- La fiche Google Play (mise à jour le 22 décembre 2026, 4,8 étoiles pour 165 avis et plus de dix mille téléchargements, lue le 23 décembre 2026) décrit des modèles sur appareil, dont la saisie d\'images pour les modèles LFM2-VL ; contrairement à la fiche App Store, elle ne mentionne ni OpenRouter ni 
+- Liquid Apollo n\'a pas de version de bureau pour Windows ou Linux. Pour une configuration de backend personnalisé sur un PC Windows ou Linux, le serveur LM Studio ou Ollama peut tourner sur ces plateformes même si le client Liquid Apollo ne le peut pas. La fiche App Store propose l\'anglais comme se
+- **L\'étiquette de confidentialité de Liquid Apollo sur l\'App Store, déclarée par le développeur, indique que Liquid AI ne collecte aucune donnée via l\'application, et la section sur la sécurité des données de Google Play indique de même « No data collected » et « No data shared with third parties 
+- La confidentialité dépend ici du mode, non de l\'application dans son ensemble : par conception, selon Liquid AI, le chat sur appareil n\'envoie pas le contenu de vos messages hors de l\'appareil ; PromptQuorum ne l\'a pas vérifié. Le mode OpenRouter envoie le contenu des messages à OpenRouter et au
+- Aucun compte requis pour le mode sur appareil ; les étiquettes de Liquid AI sur les stores déclarent que l\'application ne collecte aucune donnée
+- La politique de confidentialité de Liquid AI (dernière mise à jour le 30 septembre 2026, lue le 23 décembre 2026) décrit des données et des outils — dont Google Analytics, PostHog et la relecture de sessions — pour ses services en général ; son texte ne nomme pas Apollo, PromptQuorum n\'a donc pas p
+- La version 2.3.5 a ajouté des dossiers avec leurs propres instructions, synchronisés entre appareils ; les sources lues par PromptQuorum n\'indiquent pas où ces données synchronisées sont stockées
+- **Liquid Apollo est développée par [Liquid AI, Inc.](https://www.liquid.ai/), qui développe aussi la famille de modèles LFM utilisée par le mode sur appareil et le SDK LEAP, que sa documentation classe désormais comme obsolète.** Le communiqué de Liquid AI du 15 juillet 2025 indique que la société a
+- Développe aussi : la famille de modèles LFM et le SDK LEAP (classé comme obsolète dans sa documentation)
+- Liquid AI présente Apollo à la fois comme une application de chat grand public et comme une vitrine de ses modèles ; il vaut donc la peine de l\'évaluer comme application pour utilisateurs finaux. Si vous choisissez une boîte à outils pour créer votre propre application, consultez d\'abord la docume
+- Les petits modèles de Liquid AI fonctionnent entièrement hors ligne une fois téléchargés : aucun Internet n\'est nécessaire pour le chat local.
+- Ces modèles sont petits par conception (le modèle texte LFM3 compte 1,7 milliard de paramètres), et Liquid AI dit elle-même que les modèles plus grands l\'emportent encore en codage agentique et en connaissances.
+- Atteindre des modèles comme GPT-6.2 Sol ou Llama 4 Scout depuis la même interface que le chat local.
+- Hybride : modèles Liquid AI sur appareil + cloud OpenRouter + backend personnalisé
+- Application de Liquid AI : modèles sur appareil, avec OpenRouter et les backends personnalisés comme fonctions mises en avant, pas comme cas marginaux
+- Aucun mode cloud dans la description de sa fiche
+- Usage sur appareil et hors ligne selon sa fiche ; payant en une fois plutôt que gratuit
+- Modèles locaux, plus IA cloud optionnelle avec Pro selon sa fiche
+- Gratuit, avec abonnement Pro optionnel
+- Téléchargement gratuit ; sa fiche propose une IA cloud optionnelle avec Pro, ce n\'est donc pas strictement une application sans cloud
+- 22,99 € en achat unique, plus achats intégrés
+- Gratuit, avec pourboires optionnels en achat intégré
+- Le plus proche structurellement du mode backend personnalisé de Liquid Apollo ; sa fiche ne mentionne aucun mode cloud de type OpenRouter
+- Les prix sont ceux de l\'App Store français, lus le 23 décembre 2026 ; ils évoluent indépendamment de cette page. Les plateformes et fonctions des applications tierces changent aussi : vérifiez les informations actuelles sur la fiche de chaque application avant de décider.
+- **Les lecteurs qui veulent essayer sur un téléphone les modèles sur appareil de Liquid AI.** Liquid Apollo permet d\'essayer les modèles LFM sans coder, avant de choisir une boîte à outils pour un projet distinct ; consultez d\'abord la documentation de Liquid AI, car le SDK LEAP est classé comme ob
+- **Les utilisateurs à l\'aise avec une clé API OpenRouter.** Si vous avez déjà un compte OpenRouter, le mode OpenRouter de Liquid Apollo donne accès à des modèles comme GPT-6.2 Sol et Llama 4 Scout depuis un client mobile.
+- **Les lecteurs qui veulent une application strictement locale, sans aucune option cloud.** Le mode OpenRouter de Liquid Apollo est une fonction annoncée de l\'application, que vous l\'activiez ou non. [Private LLM](/fr/power-local-llm/private-llm-review) peut mieux convenir : sa description App Stor
+- **Les lecteurs qui supposent que « fonctionne sur l\'appareil » signifie que tous les modes sont hors ligne.** Seul le mode sur appareil est hors ligne ; les modes OpenRouter et backend personnalisé exigent tous deux une connexion réseau par conception.
+- **Les lecteurs qui veulent la puissance de grands modèles sans configurer OpenRouter ni un serveur auto-hébergé.** Les modèles sur appareil sont petits (le modèle texte LFM3 compte 1,7 milliard de paramètres) et Liquid AI dit elle-même que les modèles plus grands l\'emportent encore en codage agenti
+- Le mode sur appareil de Liquid Apollo fonctionne hors ligne, mais la même application propose aussi des modes OpenRouter et backend personnalisé qui exigent une connexion réseau. Vérifiez quel mode est actif avant de supposer qu\'une conversation n\'a jamais quitté l\'appareil.
+- Erreur 3 : traiter les modèles sur appareil comme comparables à GPT-6.2 Sol ou Llama 4 Scout
+- L\'annonce LFM3 de Liquid AI elle-même dit que les modèles plus grands l\'emportent encore en codage agentique et en connaissances, là où la taille compte le plus. Les modèles sur appareil sont conçus pour la vitesse et la petite taille, pas pour remplacer les modèles hébergés accessibles via le mod
+- Erreur 4 : supposer que les fiches Android et iOS décrivent les mêmes fonctions
+- La description de l\'App Store mentionne OpenRouter et les backends personnalisés ; celle de Google Play (lue le 23 décembre 2026) décrit des modèles sur appareil et ne les mentionne pas. Vérifiez quels modes propose la version de votre plateforme avant de supposer un comportement identique.
+- Non. Dans son mode sur appareil, Liquid Apollo exécute les petits modèles de Liquid AI entièrement hors ligne une fois téléchargés. Mais la même application a aussi un mode cloud OpenRouter et un mode backend personnalisé, qui exigent tous deux une connexion Internet ou réseau. Seul le mode sur appa
+- LEAP (Liquid Edge-AI Platform) était le SDK de Liquid AI pour exécuter de petits modèles de langage sur des téléphones et autres appareils edge. La documentation de Liquid AI (lue le 23 décembre 2026) classe le SDK LEAP comme obsolète et oriente les nouveaux projets vers llama.cpp, tandis que les fi
+- Selon les notes de version 2.3.0 de l\'App Store (2 novembre 2026), Apollo 2.3 apporte LFM3, la dernière génération de modèles sur appareil de Liquid AI ; PromptQuorum n\'a pas confirmé quelles tailles la liste dans l\'application affiche. Les versions antérieures proposaient des modèles LFM2 (350M,
+- Il permet de coller votre propre clé API OpenRouter dans l\'application pour atteindre via Internet des modèles hébergés, comme GPT-6.2 Sol ou Llama 4 Scout (un modèle à poids ouverts sous la Llama 4 Community License Agreement). Ce mode exige une connexion Internet et n\'a aucun lien avec les modèl
+- Liquid AI, Inc., qui développe aussi les modèles LFM utilisés par le mode sur appareil. Sa politique de confidentialité indique une adresse à Cambridge, Massachusetts, et son communiqué du 15 juillet 2025 dit qu\'elle a acquis Liquid Apollo, conçue par Aaron Ng (les deux lus le 23 décembre 2026).
+- L\'étiquette de confidentialité de Liquid Apollo sur l\'App Store (déclarée par le développeur) indique que Liquid AI ne collecte aucune donnée via l\'application, la section sur la sécurité des données de Google Play indique « No data collected », et le mode local ne demande aucun compte (le tout l
+- Pas idéalement. Le mode OpenRouter de Liquid Apollo est une fonction annoncée même si vous ne l\'activez jamais. [Private LLM](/fr/power-local-llm/private-llm-review) décrit un usage sur appareil et hors ligne et ne mentionne aucun mode cloud dans sa description App Store (lue le 23 décembre 2026) ;
+- Quelle licence couvre les modèles LFM3, et limite-t-elle l\'usage commercial ?
+- La fiche du modèle LFM3-1.7B cite la LFM Open License v1.0. Selon le texte de licence de Liquid AI (lu le 23 décembre 2026), elle est basée sur Apache 2.0 et ne concède pas l\'usage commercial aux entités juridiques dont le chiffre d\'affaires annuel atteint 10 millions de dollars américains ou plus
+- Liquid Apollo fonctionne-t-elle en japonais, en coréen ou en allemand ?
+- L\'interface de l\'application est uniquement en anglais : sa fiche App Store propose l\'anglais comme seule langue sur les boutiques des États-Unis, du Japon, de Corée et d\'Allemagne (lue le 23 décembre 2026). La fiche du modèle LFM3-1.7B liste 16 langues, dont le japonais, le coréen et l\'alleman
+- Quand Liquid Apollo a-t-elle reçu sa dernière mise à jour ?
+- Google Play indiquait une mise à jour le 22 décembre 2026, et l\'App Store liste la version 2.3.5 publiée le 21 décembre 2026 (les deux lus le 23 décembre 2026). C\'est moins de trois mois avant la date de cette page, donc aucun avertissement de projet inactif ne s\'applique ; la version 2.3.0 avec 
+- Liquid Apollo est une application hybride, et sa propre description App Store le dit en citant les modes OpenRouter et backend personnalisé comme fonctions. Son mode sur appareil est un moyen gratuit d\'exécuter hors ligne les petits modèles de Liquid AI ; selon les notes de version, il s\'agit déso
+- [Liquid Apollo sur l\'App Store](https://apps.apple.com/fr/app/liquid-apollo/id6448019325) — version 2.3.5, notes de version, note, prix, configuration requise, étiquette de confidentialité et description complète, lus le 23 décembre 2026.
+- [Liquid Apollo sur Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=fr) — disponibilité Android, date de dernière mise à jour (22 décembre 2026) et section sur la sécurité des données, lues le 23 décembre 2026.
+- [Liquid AI](https://www.liquid.ai/) — site de l\'entreprise, lu le 23 décembre 2026.
+- [Présentation du SDK LEAP](https://docs.liquid.ai/deployment/on-device/sdk/overview) — documentation de Liquid AI qui classe le SDK LEAP comme obsolète, lue le 23 décembre 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — communiqué de Liquid AI du 15 juillet 2025, dont l\'acquisition de Liquid Apollo, lu le 23 décembre 2026.
+- [Politique de confidentialité de Liquid AI](https://www.liquid.ai/privacy-policy) — traitement des données pour les services de Liquid AI (dernière mise à jour le 30 septembre 2026), lue le 23 décembre 2026.
+- [OpenRouter](https://openrouter.ai/) — le service tiers auquel se connecte le mode OpenRouter de Liquid Apollo, y compris sa page des modèles, lu le 23 décembre 2026.
+- [Annonce LFM3](https://www.liquid.ai/blog/lfm3) — article de Liquid AI du 27 octobre 2026 sur la famille de modèles, la comparaison de benchmarks et les remarques sur la taille, lu le 23 décembre 2026.
+- [Fiche du modèle LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) — nom de la licence, langues prises en charge et limites indiquées, lues le 23 décembre 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) — texte de la licence, y compris le seuil de chiffre d\'affaires annuel, lu le 23 décembre 2026.
+- [Page d\'obsolescence de Liquid AI](https://docs.liquid.ai/lfm/help/deprecations) — modèles LFM2 obsolètes et leurs remplaçants, lue le 23 décembre 2026.
+- [Conditions d\'utilisation de Liquid AI](https://www.liquid.ai/terms-conditions) — la société désignée dans les conditions (dernière mise à jour le 30 septembre 2026), lues le 23 décembre 2026.
+- Fiches App Store de [Private LLM](https://apps.apple.com/fr/app/id6448106860), [Layla](https://apps.apple.com/fr/app/id6456886656), [Enclave AI](https://apps.apple.com/fr/app/id6476614556) et [Arbiter](https://apps.apple.com/fr/app/id6747954532) — prix et mentions des fonctions cloud pour le tableau
+- [Avis sur Private LLM](/fr/power-local-llm/private-llm-review) — une alternative sur appareil dont la description App Store ne mentionne aucun mode cloud.
+- [Avis sur Enclave AI](/fr/power-local-llm/enclave-ai-review) — une application Apple gratuite qui propose, selon sa fiche, une IA cloud optionnelle avec un abonnement Pro.
+- Reseña de Liquid Apollo: modelos de Liquid AI en el dispositivo, más nube opcional
+- Reseña de la app Liquid Apollo: qué es local y qué no
+- Liquid Apollo, creada por [Liquid AI, Inc.](https://www.liquid.ai/), es una app de chat gratuita para iPhone, iPad, Mac, Apple Vision y Android. No es una app solo local: además del chat en el dispositivo con los modelos pequeños de Liquid AI, ofrece una conexión con OpenRouter (con tu propia clave 
+- Reseña de Liquid Apollo: app híbrida gratuita con modelos de Liquid AI en el dispositivo, nube OpenRouter opcional y backends propios. Qué queda en local.
+- Reseña de Liquid Apollo: app gratuita para iPhone, Mac y Android que ejecuta los modelos de Liquid AI en el dispositivo y también se conecta a modelos en la nube de OpenRouter y a backends propios. Qué se queda en tu dispositivo.
+- lfm3 modelo en el dispositivo
+- **Liquid Apollo es una app de chat híbrida y gratuita, no solo local. Su modo en el dispositivo ejecuta los modelos pequeños de Liquid AI sin conexión; sus modos OpenRouter y backend personalizado envían mensajes por la red. Solo el modo en el dispositivo los mantiene contigo.**
+- En parte. El modo en el dispositivo de Liquid Apollo ejecuta los modelos pequeños propios de Liquid AI sin conexión a internet una vez descargado un modelo; las notas de la versión 2.3.0 en la App Store (2 de noviembre de 2026) dicen que ahora son de la generación LFM3. La misma app tiene además un 
+- Modo en el dispositivo: modelos pequeños propios de Liquid AI (LFM3 según las notas de la versión 2.3.0), sin conexión una vez descargados; PromptQuorum no confirmó qué tamaños lista la app
+- Modo OpenRouter: requiere tu propia clave de API de OpenRouter y conexión a internet; llega a modelos alojados como GPT-6.2 Sol o Llama 4 Scout, según el catálogo de OpenRouter
+- Versión 2.3.5 (App Store, publicada el 21 de diciembre de 2026; ficha de Google Play actualizada el 22 de diciembre de 2026), 4,5 de 5 con 703 valoraciones; ambas fichas leídas el 23 de diciembre de 2026
+- Modo local: modelos LFM y LEAP
+- Liquid Apollo es una app gratuita para iPhone, iPad, Mac, Apple Vision y Android que ejecuta en el dispositivo los modelos pequeños propios de Liquid AI y que además —como función destacada, no oculta— se conecta a modelos en la nube mediante OpenRouter y a backends LM Studio u Ollama propios, así q
+- Modo en el dispositivo: modelos pequeños propios de Liquid AI (LFM3 según las notas de la versión 2.3.0): sin conexión una vez descargados, sin cuenta
+- Modo OpenRouter: llega a modelos alojados como GPT-6.2 Sol o Llama 4 Scout; requiere tu propia clave de API de OpenRouter y conexión a internet
+- Versión 2.3.5 en la App Store (publicada el 21 de diciembre de 2026), 4,5 de 5 con 703 valoraciones, clasificación de edad 13+; la ficha de Google Play se actualizó el 22 de diciembre de 2026, así que no corresponde ninguna advertencia de proyecto inactivo
+- Desarrollador: Liquid AI, Inc. (dirección en Cambridge, Massachusetts, según su política de privacidad), que también desarrolla la familia de modelos LFM usada en el modo en el dispositivo
+- Esta reseña se basa en las fichas de Liquid Apollo en la App Store y Google Play, el sitio, la documentación y los comunicados de Liquid AI y la ficha publicada del modelo LFM3 de Liquid AI, todo leído el 23 de diciembre de 2026. PromptQuorum no ha medido de forma independiente la velocidad de infer
+- Modelos locales: modelos propios de Liquid AI en el dispositivo; las fichas de las tiendas dicen «powered by LEAP, a Liquid AI product» y las notas de la versión 2.3.0 mencionan LFM3
+- Compatibilidad con OpenRouter: trae tu propia clave de API de OpenRouter para llegar a modelos alojados, por ejemplo GPT-6.2 Sol o Llama 4 Scout
+- Versiones 2.3.0 a 2.3.5 (notas de versión de la App Store, leídas el 23 de diciembre de 2026): modelos LFM3 y un motor en el dispositivo actualizado en la 2.3.0 (2 de noviembre de 2026), una ventana de contexto mayor para los modelos en el dispositivo y adjuntos de imagen para modelos de visión en b
+- Última actualización del proyecto: 22 de diciembre de 2026 (ficha de Google Play, leída el 23 de diciembre de 2026); la App Store indica la versión 2.3.5 del 21 de diciembre de 2026. Es de hace menos de tres meses, así que no corresponde ninguna advertencia de proyecto inactivo
+- El comunicado de lanzamiento de Liquid AI del 15 de julio de 2025 (leído el 23 de diciembre de 2026) describe LEAP como un SDK para otros desarrolladores de apps y dice que Liquid AI adquirió Liquid Apollo, diseñada por Aaron Ng, y la ha evolucionado sustancialmente; su artículo de lanzamiento descr
+- [App Store](https://apps.apple.com/es/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/es/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/es/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=es)
+- Para usar solo el modo en el dispositivo, la configuración termina al descargar un modelo desde la app. El modo OpenRouter requiere además crear tu propia cuenta en [OpenRouter](https://openrouter.ai/) y generar una clave de API; el modo de backend personalizado requiere además un servidor LM Studio
+- Modo local: modelos LFM y LEAP
+- **El modo en el dispositivo de Liquid Apollo ejecuta modelos pequeños de la familia LFM de Liquid AI, y sus fichas de las tiendas siguen describiendo la compatibilidad local como «powered by LEAP, a Liquid AI product».** Las notas de la versión 2.3.0 (2 de noviembre de 2026) dicen «Apollo 2.3 brings
+- **LFM3 es una familia de modelos de unos 2B de parámetros, según el anuncio de Liquid AI del 27 de octubre de 2026; su modelo de texto, LFM3-1.7B, tiene una ventana de contexto de 256K tokens y cabe en unos 1 GB con cuantización de 4 bits.** En la comparación propia de Liquid AI con Qwen3.5-9B, LFM3
+- Generación actual: LFM3 según las notas de la versión 2.3.0; PromptQuorum no confirmó qué tamaños lista el selector de modelos de la app
+- Generación anterior: LFM2-350M, LFM2-700M, LFM2-1.2B y LFM2-2.6B; la página de obsolescencia de Liquid AI (leída el 23 de diciembre de 2026) los lista como sustituidos por LFM2.5-350M, LFM2.5-1.2B-Instruct y LFM3-1.7B, y dice que los modelos obsoletos siguen descargables en Hugging Face pero no reci
+- Motor: la documentación de Liquid AI (leída el 23 de diciembre de 2026) lista el SDK de LEAP como obsoleto, «no longer receives new releases», y dice que los proyectos nuevos deberían usar llama.cpp; las fichas de las tiendas siguen diciendo «powered by LEAP» y PromptQuorum no encontró ninguna decla
+- Tamaño: el artículo de lanzamiento de Liquid AI de julio de 2025 decía que sus modelos más pequeños funcionan con solo 300 MB en dispositivos con 4 GB de RAM o más; esa cifra es de la era LFM2, y el modelo de texto LFM3 cabría en unos 1 GB a 4 bits
+- Licencia: la ficha del modelo LFM3-1.7B nombra la LFM Open License v1.0, basada en Apache 2.0 y que, según su texto (leído el 23 de diciembre de 2026), no licencia el uso comercial por parte de una entidad legal con ingresos anuales de 10 millones de dólares estadounidenses o más; consulta las pregu
+- El tamaño de modelo y la cuantización que se cargan por defecto, y qué variante rinde mejor en un teléfono concreto, se deciden en el selector de modelos de Liquid Apollo y pueden cambiar entre actualizaciones: consulta la lista actual en la app en lugar de suponer que una variante concreta viene po
+- Cuando pegas una clave de API de OpenRouter en Liquid Apollo, la app puede llegar a «nearly every model» disponible en OpenRouter, según su propia ficha, que nombra Meta Llama 3 y ChatGPT-4 de OpenAI como ejemplos. La página de modelos de OpenRouter (leída el 23 de diciembre de 2026) lista modelos a
+- Llega a modelos alojados como GPT-6.2 Sol y Llama 4 Scout, según el catálogo actual de OpenRouter; la versión 2.3.5 añadió precios y detalles de OpenRouter al selector de modelos, según sus notas de versión
+- Si mantener cada mensaje en el dispositivo es un requisito imprescindible, no actives el modo OpenRouter: usa solo el modo en el dispositivo de Liquid Apollo o elige una app cuya ficha no describa ningún modo en la nube, como [Private LLM](/es/power-local-llm/private-llm-review) (su descripción en l
+- **El tercer modo de Liquid Apollo se conecta a un servidor LLM propio que gestionas tú, con herramientas como [LM Studio](https://lmstudio.ai/) u [Ollama](https://ollama.com/), y la propia descripción de la app lo presenta como crear «your own private ChatGPT-like mobile app».** La versión 2.2.4 aña
+- La ficha de Arbiter en la App Store (leída el 23 de diciembre de 2026) describe una conexión similar en la red local de un cliente de teléfono con LM Studio u Ollama
+- Local (modelos de Liquid AI)
+- Listada como compatible; PromptQuorum no probó la experiencia en Vision Pro
+- La ficha de Google Play (actualizada el 22 de diciembre de 2026, 4,8 estrellas con 165 reseñas y más de diez mil descargas, leída el 23 de diciembre de 2026) describe modelos en el dispositivo, incluida la entrada de imágenes para modelos LFM2-VL; a diferencia de la ficha de la App Store, no mencion
+- Liquid Apollo no tiene versión de escritorio para Windows ni Linux. Para una configuración de backend personalizado en un PC con Windows o Linux, el servidor LM Studio u Ollama puede funcionar en esas plataformas aunque el cliente de Liquid Apollo no. La ficha de la App Store ofrece el inglés como ú
+- **La etiqueta de privacidad de Liquid Apollo en la App Store, declarada por el desarrollador, dice que Liquid AI no recopila ningún dato de la app, y la sección de seguridad de los datos de Google Play indica igualmente «No data collected» y «No data shared with third parties» (ambas leídas el 23 de
+- La privacidad depende aquí del modo, no de la app en su conjunto: por diseño, según Liquid AI, el chat en el dispositivo no envía el contenido de tus mensajes fuera del dispositivo; PromptQuorum no lo ha verificado. El modo OpenRouter envía el contenido de los mensajes a OpenRouter y al proveedor de
+- No hace falta cuenta para el modo en el dispositivo; las etiquetas de Liquid AI en las tiendas declaran que la app no recopila datos
+- La política de privacidad de Liquid AI (última actualización el 30 de septiembre de 2026, leída el 23 de diciembre de 2026) describe datos y herramientas —entre ellas Google Analytics, PostHog y reproducción de sesiones— para sus servicios en general; su texto no nombra Apollo, así que PromptQuorum 
+- La versión 2.3.5 añadió carpetas con instrucciones propias que se sincronizan entre dispositivos; las fuentes que leyó PromptQuorum no dicen dónde se almacenan esos datos sincronizados
+- **Liquid Apollo está desarrollada por [Liquid AI, Inc.](https://www.liquid.ai/), que también desarrolla la familia de modelos LFM usada en el modo en el dispositivo y el SDK de LEAP, que su documentación ya lista como obsoleto.** El comunicado de Liquid AI del 15 de julio de 2025 dice que la empresa
+- También desarrolla: la familia de modelos LFM y el SDK de LEAP (listado como obsoleto en su documentación)
+- Liquid AI presenta Apollo a la vez como app de chat para usuarios y como escaparate de sus modelos, así que conviene evaluarla como app para el usuario final. Si estás eligiendo un kit para crear tu propia app, consulta primero la documentación actual de Liquid AI, porque el SDK de LEAP figura como 
+- Los modelos pequeños de Liquid AI funcionan totalmente sin conexión una vez descargados: no hace falta internet para el chat local.
+- Estos modelos son pequeños por diseño (el modelo de texto de LFM3 tiene 1,7B de parámetros), y la propia Liquid AI dice que los modelos más grandes siguen ganando en programación agéntica y en conocimiento.
+- Llegar a modelos como GPT-6.2 Sol o Llama 4 Scout desde la misma interfaz que el chat local.
+- Híbrida: modelos de Liquid AI en el dispositivo + nube OpenRouter + backend personalizado
+- App propia de Liquid AI: modelos en el dispositivo, con OpenRouter y backends personalizados como funciones destacadas, no como casos marginales
+- Ningún modo en la nube en la descripción de su ficha
+- Uso en el dispositivo y sin conexión según su ficha; de pago único en lugar de gratis
+- Modelos locales, más IA en la nube opcional con Pro según su ficha
+- Gratis, con suscripción Pro opcional
+- Descarga gratuita; su ficha ofrece IA en la nube opcional con Pro, así que no es estrictamente una app sin nube
+- 22,99 € de pago único, más compras integradas
+- Gratis, con compras de propina opcionales
+- El más parecido estructuralmente al modo de backend personalizado de Liquid Apollo; su ficha no menciona ningún modo en la nube tipo OpenRouter
+- Los precios son los de la App Store de España, leídos el 23 de diciembre de 2026; cambian de forma independiente de esta página. Las plataformas y funciones de las apps de terceros también cambian, así que verifica los datos actuales en la ficha de cada app antes de decidir.
+- **Lectores que quieran probar en un teléfono los modelos en el dispositivo de Liquid AI.** Liquid Apollo es una forma sin código de probar los modelos LFM antes de elegir un kit para un proyecto aparte; consulta primero la documentación de Liquid AI, porque el SDK de LEAP figura como obsoleto.
+- **Usuarios que se manejan con una clave de API de OpenRouter.** Si ya tienes una cuenta de OpenRouter, el modo OpenRouter de Liquid Apollo da acceso a modelos como GPT-6.2 Sol y Llama 4 Scout desde un cliente móvil.
+- **Lectores que quieren una app estrictamente local, sin ninguna opción en la nube.** El modo OpenRouter de Liquid Apollo es una función anunciada de la app, lo actives o no. [Private LLM](/es/power-local-llm/private-llm-review) puede encajar mejor: su descripción en la App Store (leída el 23 de dici
+- **Lectores que suponen que «funciona en el dispositivo» significa que todos los modos son sin conexión.** Solo el modo en el dispositivo funciona sin conexión; los modos OpenRouter y backend personalizado requieren ambos conexión de red por diseño.
+- **Lectores que quieren la capacidad de un modelo grande sin configurar OpenRouter ni un servidor propio.** Los modelos en el dispositivo son pequeños (el modelo de texto de LFM3 tiene 1,7B de parámetros) y la propia Liquid AI dice que los modelos más grandes siguen ganando en programación agéntica y
+- El modo en el dispositivo de Liquid Apollo funciona sin conexión, pero la misma app incluye también los modos OpenRouter y backend personalizado, que requieren conexión de red. Comprueba qué modo está activo antes de suponer que una conversación nunca salió del dispositivo.
+- Error 3: tratar los modelos en el dispositivo como equivalentes a GPT-6.2 Sol o Llama 4 Scout
+- El propio anuncio de LFM3 de Liquid AI dice que los modelos más grandes siguen ganando en programación agéntica y en conocimiento, donde el tamaño importa más. Los modelos en el dispositivo están pensados para la velocidad y el tamaño reducido, no como sustituto de los modelos alojados a los que se 
+- Error 4: suponer que las fichas de Android y iOS describen las mismas funciones
+- La descripción de la App Store menciona OpenRouter y los backends personalizados; la de Google Play (leída el 23 de diciembre de 2026) describe modelos en el dispositivo y no los menciona. Confirma qué modos ofrece la versión de tu plataforma antes de suponer un comportamiento idéntico.
+- No. En su modo en el dispositivo, Liquid Apollo ejecuta los modelos pequeños de Liquid AI totalmente sin conexión una vez descargados. Pero la misma app tiene también un modo en la nube con OpenRouter y un modo de backend personalizado, que requieren conexión a internet o a la red. Solo el modo en e
+- LEAP (Liquid Edge-AI Platform) era el SDK de Liquid AI para ejecutar modelos de lenguaje pequeños en teléfonos y otros dispositivos edge. La documentación de Liquid AI (leída el 23 de diciembre de 2026) lista el SDK de LEAP como obsoleto y remite los proyectos nuevos a llama.cpp, mientras que las fi
+- Según las notas de la versión 2.3.0 en la App Store (2 de noviembre de 2026), Apollo 2.3 incorpora LFM3, la generación más reciente de modelos en el dispositivo de Liquid AI; PromptQuorum no confirmó qué tamaños muestra la lista dentro de la app. Las versiones anteriores ofrecían modelos LFM2 (350M,
+- Te permite pegar tu propia clave de API de OpenRouter en la app para llegar por internet a modelos alojados, como GPT-6.2 Sol o Llama 4 Scout (un modelo de pesos abiertos bajo la Llama 4 Community License Agreement). Este modo requiere conexión a internet y no tiene relación con los modelos propios 
+- Liquid AI, Inc., que también desarrolla los modelos LFM usados en el modo en el dispositivo. Su política de privacidad indica una dirección en Cambridge, Massachusetts, y su comunicado del 15 de julio de 2025 dice que adquirió Liquid Apollo, diseñada por Aaron Ng (ambos leídos el 23 de diciembre de 
+- La etiqueta de privacidad de Liquid Apollo en la App Store (declarada por el desarrollador) dice que Liquid AI no recopila datos de la app, la sección de seguridad de los datos de Google Play dice «No data collected» y el modo local no necesita cuenta (todo leído el 23 de diciembre de 2026). Esa dec
+- No es lo ideal. El modo OpenRouter de Liquid Apollo es una función anunciada aunque nunca lo actives. [Private LLM](/es/power-local-llm/private-llm-review) describe uso en el dispositivo y sin conexión y no menciona ningún modo en la nube en su descripción de la App Store (leída el 23 de diciembre d
+- ¿Qué licencia cubre los modelos LFM3 y limita el uso comercial?
+- La ficha del modelo LFM3-1.7B nombra la LFM Open License v1.0. Según el texto de licencia de Liquid AI (leído el 23 de diciembre de 2026), está basada en Apache 2.0 y no licencia el uso comercial por parte de una entidad legal con ingresos anuales de 10 millones de dólares estadounidenses o más, a l
+- ¿Funciona Liquid Apollo en japonés, coreano o alemán?
+- La interfaz de la app solo está en inglés: su ficha de la App Store ofrece el inglés como único idioma en las tiendas de EE. UU., Japón, Corea y Alemania (leída el 23 de diciembre de 2026). La ficha del modelo LFM3-1.7B lista 16 idiomas, entre ellos japonés, coreano y alemán, así que chatear en ello
+- ¿Cuándo recibió Liquid Apollo su última actualización?
+- Google Play la mostraba como actualizada el 22 de diciembre de 2026, y la App Store lista la versión 2.3.5 publicada el 21 de diciembre de 2026 (ambas leídas el 23 de diciembre de 2026). Eso es menos de tres meses antes de la fecha de esta página, así que no corresponde ninguna advertencia de proyec
+- Liquid Apollo es una app híbrida, y su propia descripción en la App Store lo dice al nombrar los modos OpenRouter y backend personalizado como funciones. Su modo en el dispositivo es una forma gratuita de ejecutar sin conexión los modelos pequeños de Liquid AI; según las notas de versión, ahora son 
+- [Liquid Apollo en la App Store](https://apps.apple.com/es/app/liquid-apollo/id6448019325) — versión 2.3.5, notas de versión, valoración, precio, requisitos de plataforma, etiqueta de privacidad y descripción completa, leídos el 23 de diciembre de 2026.
+- [Liquid Apollo en Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=es) — disponibilidad en Android, fecha de la última actualización (22 de diciembre de 2026) y sección de seguridad de los datos, leídas el 23 de diciembre de 2026.
+- [Liquid AI](https://www.liquid.ai/) — sitio de la empresa, leído el 23 de diciembre de 2026.
+- [Resumen del SDK de LEAP](https://docs.liquid.ai/deployment/on-device/sdk/overview) — documentación de Liquid AI que lista el SDK de LEAP como obsoleto, leída el 23 de diciembre de 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — comunicado de Liquid AI del 15 de julio de 2025, incluida la adquisición de Liquid Apollo, leído el 23 de diciembre de 2026.
+- [Política de privacidad de Liquid AI](https://www.liquid.ai/privacy-policy) — tratamiento de datos de los servicios de Liquid AI (última actualización el 30 de septiembre de 2026), leída el 23 de diciembre de 2026.
+- [OpenRouter](https://openrouter.ai/) — el servicio de terceros al que se conecta el modo OpenRouter de Liquid Apollo, incluida su página de modelos, leído el 23 de diciembre de 2026.
+- [Anuncio de LFM3](https://www.liquid.ai/blog/lfm3) — artículo de Liquid AI del 27 de octubre de 2026 sobre la familia de modelos, la comparación de benchmarks y las notas sobre tamaño, leído el 23 de diciembre de 2026.
+- [Ficha del modelo LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) — nombre de la licencia, idiomas admitidos y limitaciones indicadas, leídos el 23 de diciembre de 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) — texto de la licencia, incluido el umbral de ingresos anuales, leído el 23 de diciembre de 2026.
+- [Página de obsolescencia de Liquid AI](https://docs.liquid.ai/lfm/help/deprecations) — modelos LFM2 obsoletos y sus sustitutos, leída el 23 de diciembre de 2026.
+- [Términos de uso de Liquid AI](https://www.liquid.ai/terms-conditions) — la entidad que figura en los términos (última actualización el 30 de septiembre de 2026), leídos el 23 de diciembre de 2026.
+- Fichas de la App Store de [Private LLM](https://apps.apple.com/es/app/id6448106860), [Layla](https://apps.apple.com/es/app/id6456886656), [Enclave AI](https://apps.apple.com/es/app/id6476614556) y [Arbiter](https://apps.apple.com/es/app/id6747954532) — precios y menciones de funciones en la nube par
+- [Reseña de Private LLM](/es/power-local-llm/private-llm-review) — una alternativa en el dispositivo cuya descripción en la App Store no menciona ningún modo en la nube.
+- [Reseña de Enclave AI](/es/power-local-llm/enclave-ai-review) — una app de Apple gratuita que, según su ficha, ofrece IA en la nube opcional con una suscripción Pro.
+- Análise do Liquid Apollo: modelos da Liquid AI no dispositivo, mais nuvem opcional
+- Análise do Liquid Apollo: o que é local e o que não é
+- O Liquid Apollo, criado pela [Liquid AI, Inc.](https://www.liquid.ai/), é um app de chat gratuito para iPhone, iPad, Mac, Apple Vision e Android. Ele não é um app só local: além do chat no dispositivo com os modelos pequenos da Liquid AI, oferece uma conexão com o OpenRouter (com a sua própria chave
+- Análise do Liquid Apollo: app híbrido gratuito com modelos da Liquid AI no dispositivo, nuvem OpenRouter opcional e backends próprios. O que fica local.
+- Análise do Liquid Apollo: app gratuito para iPhone, Mac e Android que executa os modelos da Liquid AI no dispositivo e também se conecta a modelos na nuvem do OpenRouter e a backends próprios. O que fica no seu dispositivo.
+- lfm3 modelo no dispositivo
+- **O Liquid Apollo é um app de chat híbrido e gratuito, não só local. Seu modo no dispositivo executa os modelos pequenos da Liquid AI offline; os modos OpenRouter e backend personalizado enviam mensagens pela rede. Só o modo no dispositivo as mantém no aparelho.**
+- Em parte. O modo no dispositivo do Liquid Apollo executa os modelos pequenos próprios da Liquid AI sem conexão com a internet depois de baixado um modelo; as notas da versão 2.3.0 na App Store (2 de novembro de 2026) dizem que agora são da geração LFM3. O mesmo app também tem um modo OpenRouter (sua
+- Modo no dispositivo: modelos pequenos próprios da Liquid AI (LFM3 segundo as notas da versão 2.3.0), offline depois de baixados; a PromptQuorum não confirmou quais tamanhos o app lista
+- Modo OpenRouter: exige a sua própria chave de API do OpenRouter e conexão com a internet; chega a modelos hospedados como GPT-6.2 Sol ou Llama 4 Scout, conforme o catálogo do OpenRouter
+- Versão 2.3.5 (App Store, lançada em 21 de dezembro de 2026; página do Google Play atualizada em 22 de dezembro de 2026), 4,5 de 5 com 703 avaliações; ambas as páginas lidas em 23 de dezembro de 2026
+- Modo local: modelos LFM e LEAP
+- O Liquid Apollo é um app gratuito para iPhone, iPad, Mac, Apple Vision e Android que executa no dispositivo os modelos pequenos próprios da Liquid AI e também — como recurso de destaque, não escondido — se conecta a modelos na nuvem pelo OpenRouter e a backends LM Studio ou Ollama próprios, de modo 
+- Modo no dispositivo: modelos pequenos próprios da Liquid AI (LFM3 segundo as notas da versão 2.3.0): offline depois de baixados, sem conta
+- Modo OpenRouter: chega a modelos hospedados como GPT-6.2 Sol ou Llama 4 Scout; exige a sua própria chave de API do OpenRouter e conexão com a internet
+- Versão 2.3.5 na App Store (lançada em 21 de dezembro de 2026), 4,5 de 5 com 703 avaliações, classificação etária 13+; a página do Google Play foi atualizada em 22 de dezembro de 2026, portanto não há aviso de projeto parado
+- Desenvolvedor: Liquid AI, Inc. (endereço em Cambridge, Massachusetts, na sua política de privacidade), que também desenvolve a família de modelos LFM usada no modo no dispositivo
+- Esta análise se baseia nas páginas do Liquid Apollo na App Store e no Google Play, no site, na documentação e nos comunicados da Liquid AI e na ficha publicada do modelo LFM3 da Liquid AI, tudo lido em 23 de dezembro de 2026. A PromptQuorum não mediu de forma independente a velocidade de inferência 
+- Modelos locais: modelos próprios da Liquid AI no dispositivo; as páginas das lojas dizem "powered by LEAP, a Liquid AI product" e as notas da versão 2.3.0 citam o LFM3
+- Suporte ao OpenRouter: traga a sua própria chave de API do OpenRouter para chegar a modelos hospedados, por exemplo GPT-6.2 Sol ou Llama 4 Scout
+- Versões 2.3.0 a 2.3.5 (notas de versão da App Store, lidas em 23 de dezembro de 2026): modelos LFM3 e um mecanismo no dispositivo atualizado na 2.3.0 (2 de novembro de 2026), uma janela de contexto maior para modelos no dispositivo e anexos de imagem para modelos de visão em backends personalizados 
+- Última atualização do projeto: 22 de dezembro de 2026 (página do Google Play, lida em 23 de dezembro de 2026); a App Store indica a versão 2.3.5 de 21 de dezembro de 2026. Isso foi há menos de três meses, portanto não há aviso de projeto parado
+- O comunicado de lançamento da Liquid AI de 15 de julho de 2025 (lido em 23 de dezembro de 2026) descreve o LEAP como um SDK para outros desenvolvedores de apps e diz que a Liquid AI adquiriu o Liquid Apollo, criado por Aaron Ng, e o evoluiu substancialmente; o texto de lançamento descreve o Apollo c
+- [App Store](https://apps.apple.com/br/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/br/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/br/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=pt-BR)
+- Para usar só o modo no dispositivo, a configuração termina ao baixar um modelo dentro do app. O modo OpenRouter exige, além disso, criar a sua própria conta no [OpenRouter](https://openrouter.ai/) e gerar uma chave de API; o modo de backend personalizado exige, além disso, um servidor LM Studio ou O
+- Modo local: modelos LFM e LEAP
+- **O modo no dispositivo do Liquid Apollo executa modelos pequenos da família LFM da Liquid AI, e as páginas das lojas ainda descrevem o suporte local como "powered by LEAP, a Liquid AI product".** As notas da versão 2.3.0 (2 de novembro de 2026) dizem "Apollo 2.3 brings LFM3", com um mecanismo no di
+- **O LFM3 é uma família de modelos de cerca de 2B de parâmetros, segundo o anúncio da Liquid AI de 27 de outubro de 2026; seu modelo de texto, o LFM3-1.7B, tem janela de contexto de 256K tokens e cabe em cerca de 1 GB com quantização de 4 bits.** Na comparação da própria Liquid AI com o Qwen3.5-9B, o
+- Geração atual: LFM3 segundo as notas da versão 2.3.0; a PromptQuorum não confirmou quais tamanhos o seletor de modelos do app lista
+- Geração anterior: LFM2-350M, LFM2-700M, LFM2-1.2B e LFM2-2.6B; a página de descontinuação da Liquid AI (lida em 23 de dezembro de 2026) os lista como substituídos por LFM2.5-350M, LFM2.5-1.2B-Instruct e LFM3-1.7B e diz que os modelos descontinuados continuam disponíveis para download no Hugging Face
+- Mecanismo: a documentação da Liquid AI (lida em 23 de dezembro de 2026) lista o SDK do LEAP como descontinuado, "no longer receives new releases", e diz que novos projetos devem usar o llama.cpp; as páginas das lojas ainda dizem "powered by LEAP" e a PromptQuorum não encontrou nenhuma declaração sob
+- Tamanho: o texto de lançamento da Liquid AI de julho de 2025 dizia que seus menores modelos rodam com apenas 300 MB em dispositivos com 4 GB de RAM ou mais; esse número é da era LFM2, e o modelo de texto LFM3 caberia em cerca de 1 GB a 4 bits
+- Licença: a ficha do modelo LFM3-1.7B cita a LFM Open License v1.0, baseada na Apache 2.0 e que, segundo o seu texto (lido em 23 de dezembro de 2026), não licencia o uso comercial por uma entidade legal com receita anual de 10 milhões de dólares americanos ou mais; veja as perguntas frequentes abaixo
+- O tamanho de modelo e a quantização carregados por padrão, e qual variante tem melhor desempenho em um celular específico, são definidos no seletor de modelos do Liquid Apollo e podem mudar entre atualizações: consulte a lista atual no app em vez de supor que uma variante específica vem por padrão. 
+- Ao colar uma chave de API do OpenRouter no Liquid Apollo, o app pode chegar a "nearly every model" disponível no OpenRouter, segundo a sua própria página, que cita o Meta Llama 3 e o ChatGPT-4 da OpenAI como exemplos. A página de modelos do OpenRouter (lida em 23 de dezembro de 2026) lista modelos a
+- Chega a modelos hospedados como GPT-6.2 Sol e Llama 4 Scout, conforme o catálogo atual do OpenRouter; a versão 2.3.5 adicionou preços e detalhes do OpenRouter ao seletor de modelos, segundo as notas de versão
+- Se manter cada mensagem no dispositivo é um requisito rígido, não ative o modo OpenRouter: use só o modo no dispositivo do Liquid Apollo ou escolha um app cuja página não descreva nenhum modo na nuvem, como o [Private LLM](/pt/power-local-llm/private-llm-review) (sua descrição na App Store, lida em 
+- **O terceiro modo do Liquid Apollo se conecta a um servidor LLM próprio que você mesmo opera, com ferramentas como [LM Studio](https://lmstudio.ai/) ou [Ollama](https://ollama.com/), e a própria descrição do app apresenta isso como criar "your own private ChatGPT-like mobile app".** A versão 2.2.4 a
+- A página do Arbiter na App Store (lida em 23 de dezembro de 2026) descreve uma conexão semelhante, na rede local, de um cliente de celular com LM Studio ou Ollama
+- Local (modelos da Liquid AI)
+- Listado como compatível; a PromptQuorum não testou a experiência no Vision Pro
+- A página do Google Play (atualizada em 22 de dezembro de 2026, com 4,8 estrelas em 165 avaliações e mais de dez mil downloads, lida em 23 de dezembro de 2026) descreve modelos no dispositivo, incluindo entrada de imagens para modelos LFM2-VL; ao contrário da página da App Store, não menciona o OpenR
+- O Liquid Apollo não tem versão para desktop Windows ou Linux. Para uma configuração de backend personalizado em um PC com Windows ou Linux, o servidor LM Studio ou Ollama pode rodar nessas plataformas mesmo que o cliente do Liquid Apollo não possa. A página da App Store oferece o inglês como único i
+- **O rótulo de privacidade do Liquid Apollo na App Store, declarado pelo desenvolvedor, diz que a Liquid AI não coleta nenhum dado do app, e a seção de segurança de dados do Google Play também lista "No data collected" e "No data shared with third parties" (ambas lidas em 23 de dezembro de 2026).** N
+- A privacidade aqui depende do modo, não do app como um todo: por projeto, segundo a Liquid AI, o chat no dispositivo não envia o conteúdo das suas mensagens para fora do dispositivo; a PromptQuorum não verificou isso. O modo OpenRouter envia o conteúdo das mensagens ao OpenRouter e ao provedor de mo
+- Não é preciso conta para o modo no dispositivo; os rótulos da Liquid AI nas lojas declaram que o app não coleta dados
+- A política de privacidade da Liquid AI (última atualização em 30 de setembro de 2026, lida em 23 de dezembro de 2026) descreve dados e ferramentas — entre elas Google Analytics, PostHog e replay de sessão — para os seus serviços em geral; o texto não cita o Apollo, então a PromptQuorum não conseguiu
+- A versão 2.3.5 adicionou pastas com instruções próprias sincronizadas entre dispositivos; as fontes lidas pela PromptQuorum não dizem onde esses dados sincronizados ficam armazenados
+- **O Liquid Apollo é desenvolvido pela [Liquid AI, Inc.](https://www.liquid.ai/), que também desenvolve a família de modelos LFM usada no modo no dispositivo e o SDK do LEAP, que a documentação dela agora lista como descontinuado.** O comunicado da Liquid AI de 15 de julho de 2025 diz que a empresa a
+- Também desenvolve: a família de modelos LFM e o SDK do LEAP (listado como descontinuado na documentação)
+- A Liquid AI apresenta o Apollo ao mesmo tempo como app de chat para o consumidor e como vitrine dos seus modelos, então vale avaliá-lo como app para o usuário final. Se você está escolhendo um kit para criar o seu próprio app, consulte primeiro a documentação atual da Liquid AI, pois o SDK do LEAP e
+- Os modelos pequenos da Liquid AI funcionam totalmente offline depois de baixados: não é preciso internet para o chat local.
+- Esses modelos são pequenos por projeto (o modelo de texto do LFM3 tem 1,7B de parâmetros), e a própria Liquid AI diz que modelos maiores ainda vencem em programação agêntica e em conhecimento.
+- Chegar a modelos como GPT-6.2 Sol ou Llama 4 Scout pela mesma interface do chat local.
+- Híbrido: modelos da Liquid AI no dispositivo + nuvem OpenRouter + backend personalizado
+- App da própria Liquid AI: modelos no dispositivo, com OpenRouter e backends personalizados como recursos de destaque, não casos de borda
+- Nenhum modo na nuvem na descrição da página
+- Uso no dispositivo e offline segundo a página; pago uma vez em vez de gratuito
+- Modelos locais, mais IA na nuvem opcional com Pro segundo a página
+- Grátis, com assinatura Pro opcional
+- Download gratuito; a página oferece IA na nuvem opcional com Pro, então não é estritamente um app sem nuvem
+- R$ 129,90 em compra única, mais compras no app
+- Grátis, com compras opcionais de gorjeta
+- O mais parecido, na estrutura, com o modo de backend personalizado do Liquid Apollo; a página não menciona nenhum modo na nuvem do tipo OpenRouter
+- Os preços são os da App Store do Brasil, lidos em 23 de dezembro de 2026; eles mudam independentemente desta página. As plataformas e os recursos de apps de terceiros também mudam, então confira os dados atuais na página de cada app antes de decidir.
+- **Leitores que querem testar no celular os modelos no dispositivo da própria Liquid AI.** O Liquid Apollo é um jeito sem código de experimentar os modelos LFM antes de escolher um kit para um projeto separado; consulte primeiro a documentação da Liquid AI, pois o SDK do LEAP está listado como descon
+- **Usuários que lidam bem com uma chave de API do OpenRouter.** Se você já tem uma conta no OpenRouter, o modo OpenRouter do Liquid Apollo dá acesso a modelos como GPT-6.2 Sol e Llama 4 Scout a partir de um cliente móvel.
+- **Leitores que querem um app estritamente local, sem nenhuma opção na nuvem.** O modo OpenRouter do Liquid Apollo é um recurso anunciado do app, quer você o ative ou não. O [Private LLM](/pt/power-local-llm/private-llm-review) pode servir melhor: a descrição na App Store (lida em 23 de dezembro de 2
+- **Leitores que supõem que "roda no dispositivo" significa que todos os modos são offline.** Só o modo no dispositivo é offline; os modos OpenRouter e backend personalizado exigem conexão de rede por projeto.
+- **Leitores que querem a capacidade de modelos grandes sem configurar o OpenRouter nem um servidor próprio.** Os modelos no dispositivo são pequenos (o modelo de texto do LFM3 tem 1,7B de parâmetros) e a própria Liquid AI diz que modelos maiores ainda vencem em programação agêntica e em conhecimento,
+- O modo no dispositivo do Liquid Apollo é offline, mas o mesmo app também traz os modos OpenRouter e backend personalizado, que exigem conexão de rede. Confira qual modo está ativo antes de supor que uma conversa nunca saiu do dispositivo.
+- Erro 3: tratar os modelos no dispositivo como equivalentes ao GPT-6.2 Sol ou ao Llama 4 Scout
+- O próprio anúncio do LFM3 pela Liquid AI diz que modelos maiores ainda vencem em programação agêntica e em conhecimento, onde o tamanho mais importa. Os modelos no dispositivo são feitos para velocidade e tamanho reduzido, não para substituir os modelos hospedados acessíveis pelo modo OpenRouter.
+- Erro 4: supor que as páginas de Android e iOS descrevem os mesmos recursos
+- A descrição da App Store menciona o OpenRouter e backends personalizados; a do Google Play (lida em 23 de dezembro de 2026) descreve modelos no dispositivo e não os menciona. Confirme quais modos a versão da sua plataforma oferece antes de supor um comportamento idêntico.
+- Não. No modo no dispositivo, o Liquid Apollo executa os modelos pequenos da Liquid AI totalmente offline depois de baixados. Mas o mesmo app também tem um modo de nuvem com OpenRouter e um modo de backend personalizado, que exigem conexão com a internet ou com a rede. Só o modo no dispositivo é offl
+- O LEAP (Liquid Edge-AI Platform) era o SDK da Liquid AI para executar modelos de linguagem pequenos em celulares e outros dispositivos de borda. A documentação da Liquid AI (lida em 23 de dezembro de 2026) lista o SDK do LEAP como descontinuado e orienta novos projetos a usar o llama.cpp, enquanto a
+- Segundo as notas da versão 2.3.0 na App Store (2 de novembro de 2026), o Apollo 2.3 traz o LFM3, a geração mais recente de modelos no dispositivo da Liquid AI; a PromptQuorum não confirmou quais tamanhos a lista dentro do app mostra. As versões anteriores ofereciam modelos LFM2 (350M, 700M, 1.2B e 2
+- Ele permite colar a sua própria chave de API do OpenRouter no app para chegar pela internet a modelos hospedados, como GPT-6.2 Sol ou Llama 4 Scout (um modelo de pesos abertos sob a Llama 4 Community License Agreement). Este modo exige conexão com a internet e não tem relação com os modelos da própr
+- A Liquid AI, Inc., que também desenvolve os modelos LFM usados no modo no dispositivo. A política de privacidade indica um endereço em Cambridge, Massachusetts, e o comunicado de 15 de julho de 2025 diz que ela adquiriu o Liquid Apollo, criado por Aaron Ng (ambos lidos em 23 de dezembro de 2026).
+- O rótulo de privacidade do Liquid Apollo na App Store (declarado pelo desenvolvedor) diz que a Liquid AI não coleta dados do app, a seção de segurança de dados do Google Play diz "No data collected" e o modo local não precisa de conta (tudo lido em 23 de dezembro de 2026). Essa declaração cobre o ap
+- Não é o ideal. O modo OpenRouter do Liquid Apollo é um recurso anunciado mesmo que você nunca o ative. O [Private LLM](/pt/power-local-llm/private-llm-review) descreve uso no dispositivo e offline e não menciona modo na nuvem na descrição da App Store (lida em 23 de dezembro de 2026), então pode ate
+- Qual licença cobre os modelos LFM3 e ela limita o uso comercial?
+- A ficha do modelo LFM3-1.7B cita a LFM Open License v1.0. Segundo o texto da licença da Liquid AI (lido em 23 de dezembro de 2026), ela é baseada na Apache 2.0 e não licencia o uso comercial por uma entidade legal com receita anual de 10 milhões de dólares americanos ou mais, que a Liquid AI pede qu
+- O Liquid Apollo funciona em japonês, coreano ou alemão?
+- A interface do app é só em inglês: a página da App Store oferece o inglês como único idioma nas lojas dos EUA, do Japão, da Coreia e da Alemanha (lida em 23 de dezembro de 2026). A ficha do modelo LFM3-1.7B lista 16 idiomas, entre eles japonês, coreano e alemão, então conversar neles está dentro do 
+- Quando o Liquid Apollo recebeu a última atualização?
+- O Google Play mostrava a atualização de 22 de dezembro de 2026, e a App Store lista a versão 2.3.5 lançada em 21 de dezembro de 2026 (ambas lidas em 23 de dezembro de 2026). Isso foi há menos de três meses da data desta página, portanto não há aviso de projeto parado; a versão 2.3.0 com LFM3 saiu em
+- O Liquid Apollo é um app híbrido, e a própria descrição na App Store diz isso ao citar os modos OpenRouter e backend personalizado como recursos. O modo no dispositivo é um jeito gratuito de executar offline os modelos pequenos da Liquid AI; segundo as notas de versão, agora são da geração LFM3, e o
+- [Liquid Apollo na App Store](https://apps.apple.com/br/app/liquid-apollo/id6448019325) — versão 2.3.5, notas de versão, avaliação, preço, requisitos de plataforma, rótulo de privacidade e descrição completa, lidos em 23 de dezembro de 2026.
+- [Liquid Apollo no Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=pt-BR) — disponibilidade no Android, data da última atualização (22 de dezembro de 2026) e seção de segurança de dados, lidas em 23 de dezembro de 2026.
+- [Liquid AI](https://www.liquid.ai/) — site da empresa, lido em 23 de dezembro de 2026.
+- [Visão geral do SDK do LEAP](https://docs.liquid.ai/deployment/on-device/sdk/overview) — documentação da Liquid AI que lista o SDK do LEAP como descontinuado, lida em 23 de dezembro de 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — comunicado da Liquid AI de 15 de julho de 2025, incluindo a aquisição do Liquid Apollo, lido em 23 de dezembro de 2026.
+- [Política de privacidade da Liquid AI](https://www.liquid.ai/privacy-policy) — tratamento de dados dos serviços da Liquid AI (última atualização em 30 de setembro de 2026), lida em 23 de dezembro de 2026.
+- [OpenRouter](https://openrouter.ai/) — o serviço de terceiros ao qual o modo OpenRouter do Liquid Apollo se conecta, incluindo a página de modelos, lido em 23 de dezembro de 2026.
+- [Anúncio do LFM3](https://www.liquid.ai/blog/lfm3) — texto da Liquid AI de 27 de outubro de 2026 sobre a família de modelos, a comparação de benchmarks e observações sobre tamanho, lido em 23 de dezembro de 2026.
+- [Ficha do modelo LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) — nome da licença, idiomas suportados e limitações declaradas, lidos em 23 de dezembro de 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) — texto da licença, incluindo o limite de receita anual, lido em 23 de dezembro de 2026.
+- [Página de descontinuação da Liquid AI](https://docs.liquid.ai/lfm/help/deprecations) — modelos LFM2 descontinuados e seus substitutos, lida em 23 de dezembro de 2026.
+- [Termos de uso da Liquid AI](https://www.liquid.ai/terms-conditions) — a entidade indicada nos termos (última atualização em 30 de setembro de 2026), lidos em 23 de dezembro de 2026.
+- Páginas da App Store de [Private LLM](https://apps.apple.com/br/app/id6448106860), [Layla](https://apps.apple.com/br/app/id6456886656), [Enclave AI](https://apps.apple.com/br/app/id6476614556) e [Arbiter](https://apps.apple.com/br/app/id6747954532) — preços e menções a recursos na nuvem para a tabel
+- [Análise do Private LLM](/pt/power-local-llm/private-llm-review) — uma alternativa no dispositivo cuja descrição na App Store não menciona nenhum modo na nuvem.
+- [Análise do Enclave AI](/pt/power-local-llm/enclave-ai-review) — um app da Apple gratuito que, segundo a página, oferece IA na nuvem opcional com uma assinatura Pro.
+- Liquid Apollo の解説:端末内で動く Liquid AI モデルと、任意で使えるクラウド
+- Liquid Apollo 解説:どこまでがローカルか
+- [Liquid AI, Inc.](https://www.liquid.ai/) が提供する Liquid Apollo は、iPhone、iPad、Mac、Apple Vision、Android 向けの無料チャットアプリです。ローカル専用アプリではありません。Liquid AI の小型モデルを端末内で動かすチャットに加えて、自分の API キーで接続する OpenRouter 経由のホスト型モデルと、自分のコンピュータ上の LM Studio や Ollama サーバーに接続するカスタムバックエンドモードも備えています。[App Store のページ](https://apps.appl
+- Liquid Apolloの解説。Liquid AIのモデルを端末内で動かす無料のハイブリッドアプリで、OpenRouterのクラウドや自前サーバーにも接続できます。ローカルに残る範囲を整理します。
+- Liquid Apolloの解説:iPhone、Mac、Android向けの無料アプリで、Liquid AIのモデルを端末内で実行しつつ、OpenRouterのクラウドモデルや自前バックエンドにも接続できます。端末に残る範囲を確認します。
+- **Liquid Apollo はローカル専用ではない、無料のハイブリッド型チャットアプリです。オンデバイスモードは、ダウンロード後に Liquid AI の小型モデルをオフラインで動かします。OpenRouter とカスタムバックエンドのモードは、設計上メッセージをネットワーク経由で送信します。Liquid AI のストア掲載によると、すべてのメッセージを端末内にとどめるのはオンデバイスモードだけです。**
+- 一部だけそうです。Liquid Apollo のオンデバイスモードは、モデルをダウンロードすれば、インターネット接続なしで Liquid AI 自身の小型モデルを実行します。バージョン 2.3.0(2026年11月2日)の App Store リリースノートによると、現在は LFM3 世代です。同じアプリには、自分の API キーでインターネット経由のモデルに接続する OpenRouter モードと、自分で運用する LM Studio や Ollama サーバーと通信するカスタムバックエンドモードもあります。Liquid AI の App Store と Google Play のラベルはデー
+- オンデバイスモード:Liquid AI 自身の小型モデル(バージョン 2.3.0 のリリースノートでは LFM3)。ダウンロード後はオフラインで動作。アプリが一覧に出すサイズは PromptQuorum では確認していません
+- OpenRouter モード:自分の OpenRouter API キーとインターネット接続が必要。OpenRouter のカタログに応じて GPT-6.2 Sol や Llama 4 Scout などのホスト型モデルに接続
+- バージョン 2.3.5(App Store は2026年12月21日リリース、Google Play のページは2026年12月22日更新)、703件の評価で5点満点中4.5。どちらも2026年12月23日に読み取った内容
+- Liquid Apollo は iPhone、iPad、Mac、Apple Vision、Android 向けの無料アプリで、Liquid AI 自身の小型モデルを端末内で実行します。隠れた機能ではなく主要機能として、OpenRouter 経由のクラウドモデルや自前の LM Studio・Ollama バックエンドにも接続できるため、オフラインで動くのはオンデバイスモードだけです。
+- オンデバイスモード:Liquid AI 自身の小型モデル(バージョン 2.3.0 のリリースノートでは LFM3)。ダウンロード後はオフラインで動作し、アカウントは不要
+- OpenRouter モード:GPT-6.2 Sol や Llama 4 Scout などのホスト型モデルに接続。自分の OpenRouter API キーとインターネット接続が必要
+- App Store ではバージョン 2.3.5(2026年12月21日リリース)、703件の評価で5点満点中4.5、対象年齢13歳以上。Google Play のページは2026年12月22日に更新されているため、開発停止の警告は付きません
+- 開発元:Liquid AI, Inc.(プライバシーポリシー記載の所在地はマサチューセッツ州ケンブリッジ)。オンデバイスモードが使う LFM モデルファミリーも開発
+- この解説は、Liquid Apollo の App Store と Google Play のページ、Liquid AI のサイト・ドキュメント・プレス資料、Liquid AI が公開している LFM3 のモデルカードに基づいています(いずれも2026年12月23日に読み取った内容)。PromptQuorum は、Liquid Apollo のオンデバイス推論速度を独自に計測しておらず、オンデバイスモードでデータが端末外に出ないことを確認するためのネットワーク通信の監査も行っていません。これらは開発元が示す設計であり、第三者が検証した保証ではありません。
+- ローカルモデル:Liquid AI 自身のオンデバイスモデル。ストアのページには「powered by LEAP, a Liquid AI product」とあり、バージョン 2.3.0 のリリースノートは LFM3 に言及しています
+- OpenRouter 対応:自分の OpenRouter API キーで、GPT-6.2 Sol や Llama 4 Scout などのホスト型モデルに接続
+- バージョン 2.3.0〜2.3.5(App Store のリリースノート、2026年12月23日に読み取った内容):2.3.0(2026年11月2日)で LFM3 モデルとオンデバイスエンジンの強化、2.3.2 でオンデバイスモデルのコンテキストウィンドウ拡大とカスタムバックエンドのビジョンモデル向け画像添付、2.3.4 で最新の LFM モデルを先頭に表示、2.3.5(2026年12月21日)でデバイス間で同期される専用指示付きフォルダ、モデル選択画面への OpenRouter の価格と詳細の表示、AirPods での読み上げ
+- 最新のアップストリーム更新:2026年12月22日(Google Play のページ、2026年12月23日に読み取った内容)。App Store には2026年12月21日のバージョン 2.3.5 が掲載されています。3か月以内なので、開発停止の警告は付きません
+- Liquid AI の2025年7月15日のローンチ向けプレスリリース(2026年12月23日に読み取った内容)は、LEAP を他のアプリ開発者向け SDK と説明し、Aaron Ng 氏が設計した Liquid Apollo を Liquid AI が買収し、大幅に発展させたと述べています。ローンチ記事は、Apollo を開発者がスマートフォン上でモデルの口調・遅延・挙動を「vibe-check」する場として説明しています。Liquid AI のドキュメントは現在 LEAP SDK を非推奨としているため(ローカルモードの項を参照)、LEAP のショーケースだったというアプリの経緯は、現在の
+- [App Store](https://apps.apple.com/jp/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/jp/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/jp/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ja)
+- オンデバイスだけで使う場合、セットアップはアプリ内でモデルをダウンロードするところまでです。OpenRouter モードでは、さらに [OpenRouter](https://openrouter.ai/) で自分のアカウントを作り API キーを発行する必要があります。カスタムバックエンドモードでは、スマートフォンや Mac から到達できる LM Studio または Ollama サーバーがすでに稼働している必要があります。
+- **Liquid Apollo のオンデバイスモードは Liquid AI の LFM ファミリーの小型モデルを実行します。ストアのページは、ローカルモデル対応を今も「powered by LEAP, a Liquid AI product」と説明しています。** バージョン 2.3.0(2026年11月2日)のリリースノートは「Apollo 2.3 brings LFM3」と述べ、オンデバイスエンジンも強化したとしています。会話が設計上ネットワーク接続なしで端末内にとどまり得るのは、3つのモードのうちこれだけです。Liquid AI の2025年7月15日のプレスリリースは、LFM2 のほか
+- **LFM3 は、Liquid AI の2026年10月27日の発表によると、約 2B パラメータのモデル群です。テキストモデルの LFM3-1.7B はコンテキストウィンドウが 256K トークンで、4ビット量子化で約 1 GB に収まります。** Liquid AI 自身による Qwen3.5-9B との比較では、LFM3-1.7B はツール利用ベンチマーク BFCL V4 で上回り(71.39 対 62.83)、GPQA Diamond では下回ります(63.37 対 80.40)。Liquid AI は「larger models still win on agentic coding
+- 現行世代:バージョン 2.3.0 のリリースノートでは LFM3。アプリのモデル選択画面にどのサイズが並ぶかは PromptQuorum では確認していません
+- 旧世代:LFM2-350M、LFM2-700M、LFM2-1.2B、LFM2-2.6B。Liquid AI の非推奨ページ(2026年12月23日に読み取った内容)は、これらが LFM2.5-350M、LFM2.5-1.2B-Instruct、LFM3-1.7B に置き換えられたとしており、非推奨モデルは Hugging Face からダウンロードできるものの更新は行われないと説明しています
+- エンジン:Liquid AI のドキュメント(2026年12月23日に読み取った内容)は LEAP SDK を非推奨とし、「no longer receives new releases」であり、新規プロジェクトは llama.cpp を使うべきだと述べています。ストアのページは今も「powered by LEAP」とあり、Apollo の現行ビルドがどのエンジンを使うかについての記述は PromptQuorum では見つかりませんでした
+- 必要容量:Liquid AI の2025年7月のローンチ記事は、最小のモデルは 4 GB 以上の RAM を持つ端末で 300 MB ほどで動くと述べていました。この数値は LFM2 時代のもので、LFM3 のテキストモデルは 4 ビットで約 1 GB に収まるとされています
+- ライセンス:LFM3-1.7B のモデルカードは LFM Open License v1.0 を挙げています。これは Apache 2.0 をベースとし、その本文(2026年12月23日に読み取った内容)によれば、年間売上高が 1,000 万米ドル以上の法人による商用利用は許諾されません。下の FAQ を参照してください。これはモデルの重みに関する話でアプリの利用には関係せず、法的助言ではありません
+- デフォルトで読み込まれるモデルサイズと量子化、そして特定のスマートフォンでどのバリアントが最もよく動くかは、Liquid Apollo 自身のモデル選択画面で決まり、アプリの更新で変わる可能性があります。特定のバリアントが標準で入っていると想定せず、アプリ内の最新のモデル一覧を確認してください。上記の品質・速度に関する数値は Liquid AI が公開したもので、PromptQuorum は Liquid Apollo 内での推論速度を独自に計測していません。
+- OpenRouter の API キーを Liquid Apollo に貼り付けると、アプリ自身の説明によれば OpenRouter 経由で「nearly every model」に接続でき、例として Meta Llama 3 と OpenAI の ChatGPT-4 が挙げられています。OpenRouter 自身のモデルページ(2026年12月23日に読み取った内容)には GPT-6.2 Sol などの現行モデルが並び、Llama 4 Community License Agreement のもとで公開されているオープンウェイトの Llama 4 Scout のページもあります。このモードで
+- OpenRouter の現行カタログに応じて GPT-6.2 Sol や Llama 4 Scout などのホスト型モデルに接続。バージョン 2.3.5 では、リリースノートによればモデル選択画面に OpenRouter の価格と詳細が追加されました
+- すべてのメッセージを端末内にとどめることが絶対条件なら、OpenRouter モードを有効にせず、Liquid Apollo のオンデバイスモードだけを使うか、クラウドモードの記載がないアプリを選んでください。たとえば [Private LLM](/ja/power-local-llm/private-llm-review) の App Store の説明(2026年12月23日に読み取った内容)は、オンデバイスでのオフライン利用を説明しています。OpenRouter 側のプライバシーとデータ保持の扱いは Liquid AI ではなく OpenRouter 自身のポリシーに従うため、機密性の高
+- **Liquid Apollo の3つ目のモードは、[LM Studio](https://lmstudio.ai/) や [Ollama](https://ollama.com/) などで自分で運用するセルフホストの LLM サーバーに接続するもので、アプリ自身の説明はこれを「your own private ChatGPT-like mobile app」を作ることと位置づけています。** バージョン 2.2.4 ではこのモード向けにストリーミングの信頼性が改善され、開発者モードのトークン数・時間の統計もここで使えます。バージョン 2.3.2 では、リリースノートによれば、カスタムバックエ
+- Arbiter の App Store のページ(2026年12月23日に読み取った内容)には、スマートフォンのクライアントからローカルネットワーク経由で LM Studio や Ollama に接続する、同様の仕組みが記載されています
+- 対応と記載されていますが、PromptQuorum は Vision Pro での体験を試していません
+- Google Play のページ(2026年12月22日更新、165件のレビューで4.8、ダウンロード数 10K+、2026年12月23日に読み取った内容)は、LFM2-VL モデルへの画像入力を含むオンデバイスモデルを説明しています。App Store のページと異なり OpenRouter やカスタムバックエンドへの言及はないため、Android 版がどのモードに対応するかは利用前に確認してください。必要な OS バージョンはページで確認してください
+- Liquid Apollo には Windows や Linux のデスクトップ版はありません。Windows や Linux の PC でカスタムバックエンドを使う場合、LM Studio や Ollama のサーバー自体はそれらのプラットフォームで動かせますが、Liquid Apollo のクライアントは動きません。App Store のページは、米国・日本・韓国・ドイツのストアで言語として英語のみを挙げており(2026年12月23日に読み取った内容)、アプリ自体の表示は英語です。LFM3-1.7B のモデルカードは日本語、韓国語、ドイツ語を含む16言語を挙げています。
+- **Liquid Apollo の App Store のプライバシーラベルは、開発元の申告として、Liquid AI がアプリからデータを一切収集しないとしており、Google Play のデータセーフティも「No data collected」「No data shared with third parties」と表示しています(どちらも2026年12月23日に読み取った内容)。** オンデバイスモードの利用にアカウントは不要です。これらは開発元の自己申告のラベルで、独立した検証を経たものではなく、OpenRouter やセルフホストのバックエンドに送ったメッセージがどうなるかを示すもので
+- プライバシーはアプリ全体ではなくモードごとに決まります。Liquid AI によれば、設計上オンデバイスのチャットはメッセージ内容を端末の外に送りません。PromptQuorum はこれを検証していません。OpenRouter モードは、メッセージ内容を OpenRouter と選択したモデルプロバイダーに送り、それぞれのプライバシー条件に従います。カスタムバックエンドモードは、設定したサーバーにメッセージ内容を送り、そのサーバーの構成次第になります。
+- オンデバイスモードにアカウントは不要。Liquid AI のストアのラベルは、アプリがデータを収集しないと申告しています
+- Liquid AI のプライバシーポリシー(最終更新2026年9月30日、2026年12月23日に読み取った内容)は、同社サービス全般について Google Analytics、PostHog、セッションリプレイなどのデータとツールを説明していますが、本文に Apollo の名前はなく、そのうちどれがアプリに当てはまるかは PromptQuorum では判断できませんでした
+- バージョン 2.3.5 では、デバイス間で同期される専用指示付きフォルダが追加されましたが、PromptQuorum が読んだ資料には、その同期データの保存先は書かれていません
+- **Liquid Apollo は [Liquid AI, Inc.](https://www.liquid.ai/) が開発しています。同社はオンデバイスモードで使われる LFM モデルファミリーと、ドキュメントで非推奨とされた LEAP SDK も開発しています。** Liquid AI の2025年7月15日のプレスリリースは、Aaron Ng 氏が設計した Liquid Apollo を同社が買収し、大幅に発展させたと述べています。プライバシーポリシーにはマサチューセッツ州ケンブリッジの所在地が記載され、利用規約は Liquid AI, Inc. をデラウェア州法人としています(どちら
+- ほかに開発しているもの:LFM モデルファミリーと LEAP SDK(ドキュメントでは非推奨)
+- Liquid AI は Apollo を、一般ユーザー向けチャットアプリであると同時に自社モデルのショーケースとして位置づけています。そのためエンドユーザー向けアプリとして評価するのが適切です。自分のアプリを作るためのツールキットを選ぶ場合は、LEAP SDK が非推奨とされているので、まず Liquid AI の最新のドキュメントを確認してください。
+- Liquid AI の小型モデルは、ダウンロード後は完全にオフラインで動作し、ローカルチャットにインターネットは不要です。
+- これらのモデルは設計上小さく(LFM3 のテキストモデルは 1.7B パラメータ)、Liquid AI 自身も、エージェント的なコーディングや知識では大きなモデルのほうが依然として優れると述べています。
+- ローカルチャットと同じ画面から GPT-6.2 Sol や Llama 4 Scout などのモデルに接続できます。
+- ハイブリッド:Liquid AI のオンデバイスモデル + OpenRouter クラウド + カスタムバックエンド
+- Liquid AI 自身のアプリ。オンデバイスモデルに加え、OpenRouter とカスタムバックエンドが例外的ではなく主要機能
+- ストアの説明ではオンデバイス・オフライン利用。無料ではなく買い切り
+- ローカルモデルに加え、ストアの説明では Pro でクラウド AI も任意で利用可能
+- 無料でダウンロード可能。ストアの説明では Pro でクラウド AI も任意で使えるため、厳密にはクラウドなしのアプリではありません
+- Liquid Apollo のカスタムバックエンドモードに構造が最も近い。ストアの説明に OpenRouter のようなクラウドモードの記載はなし
+- 価格は日本の App Store のもので、2026年12月23日に読み取った内容です。このページとは無関係に変わります。サードパーティ製アプリの対応プラットフォームや機能も変わるため、判断の前に各アプリのページで最新情報を確認してください。
+- **Liquid AI 自身のオンデバイスモデルをスマートフォンで試したい読者。** Liquid Apollo は、別のプロジェクト用のツールキットを選ぶ前に、コードを書かずに LFM モデルを試せる手段です。LEAP SDK は非推奨とされているので、先に Liquid AI のドキュメントを確認してください。
+- **OpenRouter の API キーの扱いに慣れている人。** すでに OpenRouter のアカウントがあれば、Liquid Apollo の OpenRouter モードで、モバイルクライアントから GPT-6.2 Sol や Llama 4 Scout などのモデルを使えます。
+- **クラウドの選択肢が一切ない、厳密にローカル専用のアプリを求める人。** Liquid Apollo の OpenRouter モードは、有効にするかどうかにかかわらずアプリの掲載機能です。[Private LLM](/ja/power-local-llm/private-llm-review) のほうが合うかもしれません。App Store の説明(2026年12月23日に読み取った内容)はオンデバイスでのオフライン利用を説明し、クラウドモードには触れていません。[Enclave AI](/ja/power-local-llm/enclave-ai-review) はストアの説明では Pr
+- **「端末内で動く」ならすべてのモードがオフラインだと考える人。** オフラインで動くのはオンデバイスモードだけで、OpenRouter とカスタムバックエンドのモードは、設計上どちらもネットワーク接続が必要です。
+- **OpenRouter やセルフホストサーバーを用意せずに大型モデルの性能を求める人。** オンデバイスモデルは小さく(LFM3 のテキストモデルは 1.7B パラメータ)、Liquid AI 自身も、エージェント的なコーディングや知識では大きなモデルが依然として優れると述べています。そうした用途には OpenRouter モードか自分のサーバーが向いています。
+- Liquid Apollo のオンデバイスモードはオフラインですが、同じアプリにはネットワーク接続が必要な OpenRouter モードとカスタムバックエンドモードもあります。会話が端末から出ていないと考える前に、どのモードが有効かを確認してください。
+- 間違い3:オンデバイスモデルを GPT-6.2 Sol や Llama 4 Scout と同等とみなす
+- Liquid AI 自身の LFM3 の発表は、規模が最も効くエージェント的なコーディングや知識では、大きなモデルが依然として優れると述べています。オンデバイスモデルは速度と小ささを重視した設計で、OpenRouter モードで使えるホスト型モデルの代わりにはなりません。
+- 間違い4:Android と iOS のページが同じ機能を説明していると思い込む
+- App Store の説明は OpenRouter とカスタムバックエンドに触れていますが、Google Play の説明(2026年12月23日に読み取った内容)はオンデバイスモデルを説明するのみで、これらには触れていません。同じ動作を想定する前に、お使いのプラットフォーム版がどのモードに対応するか確認してください。
+- いいえ。オンデバイスモードでは、Liquid Apollo は Liquid AI の小型モデルをダウンロード後に完全オフラインで実行します。ただし同じアプリには OpenRouter のクラウドモードとカスタムバックエンドモードもあり、どちらもインターネットまたはネットワーク接続が必要です。オフラインで動くのはオンデバイスモードだけです。
+- LEAP(Liquid Edge-AI Platform)は、スマートフォンなどのエッジデバイスで小型言語モデルを動かすための Liquid AI の開発者向け SDK でした。Liquid AI のドキュメント(2026年12月23日に読み取った内容)は LEAP SDK を非推奨とし、新規プロジェクトには llama.cpp を案内していますが、Liquid Apollo のストアのページは今もローカルモデル対応を「powered by LEAP」と説明しています。
+- バージョン 2.3.0(2026年11月2日)の App Store リリースノートによると、Apollo 2.3 で Liquid AI の最新世代のオンデバイスモデル LFM3 が使えます。アプリ内の一覧にどのサイズが出るかは PromptQuorum では確認していません。以前のバージョンでは LFM2 モデル(350M、700M、1.2B、2.6B パラメータ)が提供されており、Liquid AI の非推奨ページは現在これらを置き換え済みとしています。
+- 自分の OpenRouter API キーをアプリに貼り付け、インターネット経由で GPT-6.2 Sol や Llama 4 Scout(Llama 4 Community License Agreement のもとで公開されているオープンウェイトモデル)などのホスト型モデルに接続するモードです。インターネット接続が必要で、Liquid AI 自身のオンデバイスモデルとは無関係です。
+- Liquid AI, Inc. です。同社はオンデバイスモードで使われる LFM モデルも開発しています。プライバシーポリシーにはマサチューセッツ州ケンブリッジの所在地が記載され、2025年7月15日のプレスリリースは、Aaron Ng 氏が設計した Liquid Apollo を同社が買収したと述べています(どちらも2026年12月23日に読み取った内容)。
+- Liquid Apollo の App Store のプライバシーラベル(開発元の申告)は Liquid AI がアプリからデータを収集しないとしており、Google Play のデータセーフティは「No data collected」と表示し、ローカルモードにはアカウントも不要です(すべて2026年12月23日に読み取った内容)。この申告が対象とするのはアプリであり、OpenRouter やセルフホストのバックエンドは対象外です。それらにデータを送れば、それぞれ独自の取り扱いが適用されます。PromptQuorum はアプリのネットワーク通信を監査していません。
+- あまり向いていません。Liquid Apollo の OpenRouter モードは、一度も有効にしなくても掲載されている機能です。[Private LLM](/ja/power-local-llm/private-llm-review) は App Store の説明(2026年12月23日に読み取った内容)でオンデバイスでのオフライン利用を説明し、クラウドモードには触れていないため、この条件にはより合うかもしれません。[Enclave AI](/ja/power-local-llm/enclave-ai-review) はストアの説明では Pro サブスクリプションで任意のクラウド AI 
+- LFM3 モデルにはどのライセンスが適用され、商用利用は制限されますか?
+- LFM3-1.7B のモデルカードは LFM Open License v1.0 を挙げています。Liquid AI のライセンス本文(2026年12月23日に読み取った内容)によれば、これは Apache 2.0 をベースとし、年間売上高が 1,000 万米ドル以上の法人による商用利用は許諾されず、該当する場合は sales@liquid.ai への連絡が求められます。研究目的の利用と適格な非営利団体による利用は認められており、法人の定義には支配する法人、支配される法人、共通の支配下にある法人が含まれます。これはモデルの重みに関する話で Apollo アプリの利用には関係せず、法的助言ではあ
+- Liquid Apollo は日本語、韓国語、ドイツ語で使えますか?
+- アプリの画面は英語のみです。App Store のページは、米国・日本・韓国・ドイツのストアで言語として英語だけを挙げています(2026年12月23日に読み取った内容)。LFM3-1.7B のモデルカードは日本語、韓国語、ドイツ語を含む16言語を挙げているため、これらの言語でのチャットはモデルの公表範囲内ですが、出力品質は PromptQuorum では試していません。同日のストアの評価は、日本が48件で5点満点中4.5、韓国が9件で4.4、ドイツが96件で4.4です。
+- Liquid Apollo の最終更新はいつですか?
+- Google Play には2026年12月22日の更新と表示され、App Store には2026年12月21日リリースのバージョン 2.3.5 が掲載されています(どちらも2026年12月23日に読み取った内容)。このページの日付から3か月以内なので、開発停止の警告は付きません。LFM3 を導入したバージョン 2.3.0 は2026年11月2日でした。
+- Liquid Apollo はハイブリッドアプリであり、App Store の説明自体が OpenRouter とカスタムバックエンドを機能として挙げることでそれを示しています。オンデバイスモードは Liquid AI の小型モデルを無料でオフライン実行する手段で、リリースノートによれば現在は LFM3 世代であり、アプリは2026年12月21日と22日に更新されました。未解決の点も残ります。ストアのページがなお挙げている LEAP SDK を Liquid AI のドキュメントは非推奨としており、現行ビルドがどのエンジンを使うかの記述は PromptQuorum では見つからず、プライバシー
+- [App Store の Liquid Apollo](https://apps.apple.com/jp/app/liquid-apollo/id6448019325) — バージョン 2.3.5、リリースノート、評価、価格、対応プラットフォーム、プライバシーラベル、アプリの説明全文(2026年12月23日に読み取った内容)。
+- [Google Play の Liquid Apollo](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ja) — Android 版の提供状況、最終更新日(2026年12月22日)、データセーフティの項目(2026年12月23日に読み取った内容)。
+- [Liquid AI](https://www.liquid.ai/) — 企業サイト(2026年12月23日に読み取った内容)。
+- [LEAP SDK の概要](https://docs.liquid.ai/deployment/on-device/sdk/overview) — LEAP SDK を非推奨とする Liquid AI のドキュメント(2026年12月23日に読み取った内容)。
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — Liquid Apollo の買収を含む Liquid AI の2025年7月15日のプレスリリース(2026年12月23日に読み取った内容)。
+- [Liquid AI のプライバシーポリシー](https://www.liquid.ai/privacy-policy) — Liquid AI のサービスにおけるデータの取り扱い(最終更新2026年9月30日、2026年12月23日に読み取った内容)。
+- [OpenRouter](https://openrouter.ai/) — Liquid Apollo の OpenRouter モードが接続するサードパーティのサービス。モデルページを含む(2026年12月23日に読み取った内容)。
+- [LFM3 の発表](https://www.liquid.ai/blog/lfm3) — モデルファミリー、ベンチマーク比較、サイズに関する記述を含む Liquid AI の2026年10月27日の記事(2026年12月23日に読み取った内容)。
+- [LFM3-1.7B のモデルカード](https://huggingface.co/LiquidAI/LFM3-1.7B) — ライセンス名、対応言語、記載された制約(2026年12月23日に読み取った内容)。
+- [LFM Open License](https://www.liquid.ai/lfm-license) — 年間売上高の基準を含むライセンス本文(2026年12月23日に読み取った内容)。
+- [Liquid AI の非推奨ページ](https://docs.liquid.ai/lfm/help/deprecations) — 非推奨の LFM2 モデルと後継モデル(2026年12月23日に読み取った内容)。
+- [Liquid AI の利用規約](https://www.liquid.ai/terms-conditions) — 規約に記載された法人(最終更新2026年9月30日、2026年12月23日に読み取った内容)。
+- [Private LLM](https://apps.apple.com/jp/app/id6448106860)、[Layla](https://apps.apple.com/jp/app/id6456886656)、[Enclave AI](https://apps.apple.com/jp/app/id6476614556)、[Arbiter](https://apps.apple.com/jp/app/id6747954532) の App Store のページ — 比較表の価格とクラウド機能に関する記載(2026年12月23日に読み取った内容)。
+- [Private LLM の解説](/ja/power-local-llm/private-llm-review) — App Store の説明にクラウドモードの記載がない、オンデバイス型の代替アプリ。
+- [Enclave AI の解説](/ja/power-local-llm/enclave-ai-review) — ストアの説明では Pro サブスクリプションで任意のクラウド AI を提供する、無料の Apple 向けアプリ。
+- Liquid Apollo 点评：设备端 Liquid AI 模型，另可选云端
+- Liquid Apollo 点评：哪些本地运行，哪些不是
+- Liquid Apollo 由 [Liquid AI, Inc.](https://www.liquid.ai/) 开发，是一款适用于 iPhone、iPad、Mac、Apple Vision 和 Android 的免费聊天应用。它并非纯本地应用：除了在设备上与 Liquid AI 的小型模型聊天，还提供 OpenRouter 连接（使用你自己的 API 密钥）以访问托管模型，以及连接你自己电脑上自托管 LM Studio 或 Ollama 服务器的自定义后端模式。根据其 [App Store 页面](https://apps.apple.com/us/app/liquid-apollo/id
+- Liquid Apollo点评：免费混合应用，可在设备上运行Liquid AI模型，也可选择通过OpenRouter访问云端模型或连接自托管后端。说明哪些内容留在本地。
+- Liquid Apollo点评：适用于 iPhone、Mac 和 Android 的免费应用，可在设备上运行 Liquid AI 模型，也能连接 OpenRouter 云端模型和自托管后端。看看哪些内容留在设备上。
+- **Liquid Apollo 是免费的混合型聊天应用，而不是纯本地应用。其设备端模式在下载后可离线运行 Liquid AI 的小型模型；OpenRouter 和自定义后端模式按设计会通过网络发送消息。根据 Liquid AI 的商店页面，只有设备端模式会把每条消息保留在你的设备上。**
+- 部分是。Liquid Apollo 的设备端模式在下载模型后，无需联网即可运行 Liquid AI 自己的小型模型；2.3.0 版本（2026年11月2日）的 App Store 更新说明称，现在使用的是 LFM3 这一代。同一应用还有 OpenRouter 模式（使用你自己的 API 密钥，通过互联网访问模型）和自定义后端模式，后者与你自己运行的 LM Studio 或 Ollama 服务器通信。Liquid AI 在 App Store 和 Google Play 上的标签声明应用不收集数据，但这是开发者自行声明，PromptQuorum 并未审计网络流量。如果切换到 OpenRouter
+- 设备端模式：Liquid AI 自己的小型模型（2.3.0 版本说明称为 LFM3），下载后可离线运行；应用列出了哪些规模，PromptQuorum 未确认
+- OpenRouter 模式：需要你自己的 OpenRouter API 密钥和网络连接；可访问 GPT-6.2 Sol、Llama 4 Scout 等托管模型，具体取决于 OpenRouter 的目录
+- 版本 2.3.5（App Store 于2026年12月21日发布，Google Play 页面于2026年12月22日更新），703 个评分，满分 5 星中为 4.5 星；两个页面均于2026年12月23日读取
+- Liquid Apollo 是适用于 iPhone、iPad、Mac、Apple Vision 和 Android 的免费应用，可在设备上运行 Liquid AI 自己的小型模型；同时，作为主打功能而非隐藏选项，它还能通过 OpenRouter 连接云端模型，或连接自托管的 LM Studio、Ollama 后端，因此只有设备端模式是离线的。
+- 设备端模式：Liquid AI 自己的小型模型（2.3.0 版本说明称为 LFM3）——下载后可离线运行，无需账号
+- OpenRouter 模式：可访问 GPT-6.2 Sol、Llama 4 Scout 等托管模型——需要你自己的 OpenRouter API 密钥和网络连接
+- App Store 版本 2.3.5（2026年12月21日发布），703 个评分，满分 5 星中为 4.5 星，年龄分级 13+；Google Play 页面于2026年12月22日更新，因此不适用停更警告
+- 开发者：Liquid AI, Inc.（隐私政策中的地址为马萨诸塞州剑桥），同时也开发应用设备端模式所用的 LFM 模型系列
+- 本点评基于 Liquid Apollo 的 App Store 和 Google Play 页面、Liquid AI 的官网、文档与新闻稿，以及 Liquid AI 公布的 LFM3 模型卡，均于2026年12月23日读取。PromptQuorum 没有独立测量 Liquid Apollo 的设备端推理速度，也没有审计网络流量以确认设备端模式下没有数据离开设备——这些是开发者声明的设计，而非第三方验证的保证。
+- 本地模型：Liquid AI 自己的设备端模型；商店页面写有“powered by LEAP, a Liquid AI product”，2.3.0 版本说明提到 LFM3
+- OpenRouter 支持：带上你自己的 OpenRouter API 密钥，即可访问 GPT-6.2 Sol、Llama 4 Scout 等托管模型
+- 2.3.0 至 2.3.5 版本（App Store 更新说明，2026年12月23日读取）：2.3.0（2026年11月2日）加入 LFM3 模型并升级设备端引擎，2.3.2 扩大了设备端模型的上下文窗口，并支持在自定义后端上为视觉模型添加图片附件，2.3.4 将最新的 LFM 模型排在最前，2.3.5（2026年12月21日）加入可跨设备同步、带专属指令的文件夹，在模型选择器中显示 OpenRouter 价格与详情，并支持通过 AirPods 朗读
+- 最近一次上游更新：2026年12月22日（Google Play 页面，2026年12月23日读取）；App Store 显示 2026年12月21日发布的 2.3.5 版本。距今不到三个月，因此不适用停更警告
+- Liquid AI 在2025年7月15日的发布新闻稿（2026年12月23日读取）中，把 LEAP 描述为面向其他应用开发者的 SDK，并称 Liquid AI 收购了由 Aaron Ng 设计的 Liquid Apollo 并对其进行了大幅改进；发布文章把 Apollo 描述为开发者在手机上“vibe-check”模型语气、延迟和行为的地方。Liquid AI 的文档现已将 LEAP SDK 列为弃用（见本地模式一节），因此该应用曾是 LEAP 展示窗口的历史，已不能说明它如今运行在什么之上。
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=zh-CN)
+- 仅使用设备端模式时，设置到在应用内下载模型为止。OpenRouter 模式还需要在 [OpenRouter](https://openrouter.ai/) 创建你自己的账号并生成 API 密钥；自定义后端模式还需要一台已在运行、且手机或 Mac 能访问到的 LM Studio 或 Ollama 服务器。
+- **Liquid Apollo 的设备端模式运行 Liquid AI LFM 系列的小型模型，其商店页面仍把本地模型支持描述为“powered by LEAP, a Liquid AI product”。** 2.3.0 版本（2026年11月2日）的更新说明写道“Apollo 2.3 brings LFM3”，并升级了设备端引擎。这是三种模式中唯一按设计可让对话在无网络连接下留在设备上的模式。Liquid AI 2025年7月15日的新闻稿还提到，除 LFM2 外，Apollo 还提供“other open-source SLMs”的访问，因此本地列表并不局限于 Liquid AI 自家模型
+- **据 Liquid AI 2026年10月27日的发布，LFM3 是一个约 2B 参数的模型系列；其文本模型 LFM3-1.7B 拥有 256K token 上下文窗口，4 位量化后约占 1 GB。** 在 Liquid AI 自己与 Qwen3.5-9B 的对比中，LFM3-1.7B 在工具调用基准 BFCL V4 上得分更高（71.39 对 62.83），在 GPQA Diamond 上得分更低（63.37 对 80.40）；Liquid AI 写道“larger models still win on agentic coding and knowledge, where size m
+- 当前一代：2.3.0 版本说明称为 LFM3；应用的模型选择器列出了哪些规模，PromptQuorum 未确认
+- 上一代：LFM2-350M、LFM2-700M、LFM2-1.2B 和 LFM2-2.6B；Liquid AI 的弃用页面（2026年12月23日读取）列出它们已被 LFM2.5-350M、LFM2.5-1.2B-Instruct 和 LFM3-1.7B 取代，并称弃用模型仍可在 Hugging Face 下载，但不再更新
+- 引擎：Liquid AI 的文档（2026年12月23日读取）把 LEAP SDK 列为弃用，称其“no longer receives new releases”，新项目应使用 llama.cpp；商店页面仍写着“powered by LEAP”，PromptQuorum 没有找到关于 Apollo 当前版本使用哪种引擎的说明
+- 占用：Liquid AI 2025年7月的发布文章称，其最小模型在 4 GB 或更多内存的设备上只需约 300 MB 即可运行；该数字出自 LFM2 时代，而 LFM3 文本模型 4 位量化后据称约占 1 GB
+- 许可证：LFM3-1.7B 模型卡标明采用 LFM Open License v1.0，该许可证以 Apache 2.0 为基础，据其文本（2026年12月23日读取），年收入达 1000 万美元或以上的法律实体的商业使用不在许可范围内；见下方常见问题。这涉及模型权重而非应用的使用，也不构成法律意见
+- 默认加载的模型规模与量化方式，以及哪种变体在某部手机上表现最好，由 Liquid Apollo 自己的模型选择器决定，并可能随应用更新而变化——请查看应用内当前的模型列表，不要假定默认附带某个特定变体。上述质量和速度说法均为 Liquid AI 公布的数据；PromptQuorum 没有独立测量 Liquid Apollo 内的推理速度。
+- 把 OpenRouter API 密钥粘贴到 Liquid Apollo 后，据其自身页面，应用可访问通过 OpenRouter 提供的“nearly every model”，页面举例提到 Meta Llama 3 和 OpenAI 的 ChatGPT-4。OpenRouter 自己的模型页面（2026年12月23日读取）列有 GPT-6.2 Sol 等当前模型，并有 Llama 4 Scout 的页面，这是在 Llama 4 Community License Agreement 下发布的开放权重模型。此模式下发送的消息会离开你的设备，由你通过 OpenRouter 选择的模型和提供商处理
+- 可访问 GPT-6.2 Sol 和 Llama 4 Scout 等托管模型，具体取决于 OpenRouter 当前的目录；据更新说明，2.3.5 版本在模型选择器中加入了 OpenRouter 的价格与详情
+- 如果必须让每条消息都留在设备上，请不要启用 OpenRouter 模式——只使用 Liquid Apollo 的设备端模式，或选择页面中没有云端模式描述的应用，例如 [Private LLM](/zh/power-local-llm/private-llm-review)（其 App Store 描述，2026年12月23日读取，说明的是设备端离线使用）。OpenRouter 自身的隐私与数据保留做法遵循 OpenRouter 的政策，而非 Liquid AI 的——通过此模式发送敏感内容之前，请直接查阅这些政策。
+- **Liquid Apollo 的第三种模式连接到你自己运行的自托管 LLM 服务器，可使用 [LM Studio](https://lmstudio.ai/) 或 [Ollama](https://ollama.com/) 等工具，应用自己的描述把它说成搭建“your own private ChatGPT-like mobile app”。** 2.2.4 版本专门为此模式加入了流式传输可靠性修复，开发者模式的 token 与耗时统计也适用于此；据更新说明，2.3.2 版本为自定义后端上的视觉模型加入了图片附件。
+- Arbiter 的 App Store 页面（2026年12月23日读取）描述了手机客户端通过局域网连接 LM Studio 或 Ollama 的类似做法
+- 列为兼容；PromptQuorum 没有测试 Vision Pro 上的体验
+- Google Play 页面（2026年12月22日更新，165 条评价 4.8 星，下载量 10K+，2026年12月23日读取）介绍了设备端模型，包括对 LFM2-VL 模型的图片输入；与 App Store 页面不同，它没有提到 OpenRouter 或自定义后端，因此在依赖之前请确认 Android 版提供哪些模式。当前所需的系统版本请查看该页面
+- Liquid Apollo 没有 Windows 或 Linux 桌面版。若在 Windows 或 Linux 电脑上搭建自定义后端，LM Studio 或 Ollama 服务器本身可以在这些平台上运行，尽管 Liquid Apollo 客户端不能。App Store 页面在美国、日本、韩国和德国商店中仅提供英语一种语言（2026年12月23日读取），因此应用自身的文字是英文；LFM3-1.7B 模型卡列出 16 种语言，包括日语、韩语和德语。
+- **Liquid Apollo 在 App Store 上的隐私标签由开发者声明，称 Liquid AI 不从应用收集任何数据，Google Play 的数据安全部分同样标注“No data collected”和“No data shared with third parties”（均于2026年12月23日读取）。** 使用设备端模式无需账号。这些是开发者自行声明的标签，未经独立验证，也无法说明消息一旦发送到 OpenRouter 或自托管后端后会如何处理，因为那些是 Liquid AI 控制之外的独立服务。
+- 隐私取决于模式，而不是整个应用：按 Liquid AI 的说法，设计上设备端聊天不会把你的消息内容发送到设备之外；PromptQuorum 没有验证这一点。OpenRouter 模式会把消息内容发送给 OpenRouter 和你选择的模型提供商，适用其各自的隐私条款。自定义后端模式会把消息内容发送到你配置的服务器，取决于你如何设置该服务器。
+- 设备端模式无需账号；Liquid AI 的商店标签声明应用不收集数据
+- Liquid AI 的隐私政策（最后更新于2026年9月30日，2026年12月23日读取）针对其服务总体描述了数据和工具，包括 Google Analytics、PostHog 和会话回放；正文没有提到 Apollo，因此 PromptQuorum 无法判断其中哪些适用于该应用
+- 2.3.5 版本加入了可跨设备同步、带专属指令的文件夹；PromptQuorum 读取的资料没有说明这些同步数据存放在哪里
+- **Liquid Apollo 由 [Liquid AI, Inc.](https://www.liquid.ai/) 开发，该公司同时开发应用设备端模式使用的 LFM 模型系列，以及其文档现已列为弃用的 LEAP SDK。** Liquid AI 2025年7月15日的新闻稿称，公司收购了由 Aaron Ng 设计的 Liquid Apollo，并对其进行了大幅改进。其隐私政策列出的地址位于马萨诸塞州剑桥，使用条款称 Liquid AI, Inc. 为特拉华州公司（均于2026年12月23日读取）。
+- 同时开发：LFM 模型系列和 LEAP SDK（文档中列为弃用）
+- Liquid AI 的资料把 Apollo 既定位为面向消费者的聊天应用，也定位为其模型的展示窗口，因此适合把它当作终端用户应用来评估。如果你在为自己的应用选择工具包，请先查看 Liquid AI 当前的文档，因为 LEAP SDK 被列为弃用。
+- Liquid AI 的小型模型下载后可完全离线运行，本地聊天无需联网。
+- 这些模型按设计就很小（LFM3 文本模型为 1.7B 参数），Liquid AI 自己也说，在智能体编程和知识方面，更大的模型仍然更强。
+- 在与本地聊天相同的界面中访问 GPT-6.2 Sol 或 Llama 4 Scout 等模型。
+- 混合：Liquid AI 设备端模型 + OpenRouter 云端 + 自定义后端
+- Liquid AI 自家应用：设备端模型，OpenRouter 和自定义后端是主打功能而非边缘情况
+- 本地模型，据商店页面另可通过 Pro 选用云端 AI
+- 免费下载；据商店页面可通过 Pro 选用云端 AI，因此并非严格意义上的无云应用
+- 结构上最接近 Liquid Apollo 的自定义后端模式；其商店页面没有提到类似 OpenRouter 的云端模式
+- 价格为美国 App Store 的价格，2026年12月23日读取，会独立于本页发生变化。第三方应用的平台和功能细节也会变化，决定前请在各应用自己的页面核实最新情况。
+- **想在手机上试用 Liquid AI 自家设备端模型的读者。** 在为独立项目选择工具包之前，Liquid Apollo 是无需编程就能试用 LFM 模型的方式；LEAP SDK 被列为弃用，请先查看 Liquid AI 的文档。
+- **熟悉管理 OpenRouter API 密钥的用户。** 如果你已有 OpenRouter 账号，Liquid Apollo 的 OpenRouter 模式可让你在移动客户端访问 GPT-6.2 Sol、Llama 4 Scout 等模型。
+- **想要完全没有云端选项的严格本地应用的读者。** 无论你是否启用，Liquid Apollo 的 OpenRouter 模式都是该应用页面列出的功能。[Private LLM](/zh/power-local-llm/private-llm-review) 可能更合适：其 App Store 描述（2026年12月23日读取）说明的是设备端离线使用，没有提到云端模式。[Enclave AI](/zh/power-local-llm/enclave-ai-review) 据其页面可通过 Pro 订阅选用云端 AI，因此也不是严格的无云应用（请在各自页面查看当前功能）。
+- **以为“在设备上运行”就意味着所有模式都离线的读者。** 只有设备端模式是离线的；OpenRouter 和自定义后端模式按设计都需要网络连接。
+- **希望不设置 OpenRouter 或自托管服务器就获得大模型能力的读者。** 设备端模型很小（LFM3 文本模型为 1.7B 参数），Liquid AI 自己也说，在智能体编程和知识方面更大的模型仍然更强，所以这类任务应交给 OpenRouter 模式或你自己的服务器。
+- Liquid Apollo 的设备端模式是离线的，但同一应用还带有需要网络连接的 OpenRouter 和自定义后端模式。在假定对话从未离开设备之前，请先确认当前启用的是哪种模式。
+- 误区 3：把设备端模型当作与 GPT-6.2 Sol 或 Llama 4 Scout 相当
+- Liquid AI 自己的 LFM3 发布文章称，在规模最关键的智能体编程和知识方面，更大的模型仍然更强。设备端模型为速度和小体积而设计，并非 OpenRouter 模式所能访问的托管模型的替代品。
+- 误区 4：以为 Android 和 iOS 页面描述的是相同功能
+- App Store 的描述提到了 OpenRouter 和自定义后端；Google Play 的描述（2026年12月23日读取）介绍的是设备端模型，没有提到这两者。在假定行为完全一致之前，请确认你所用平台的版本提供哪些模式。
+- 不是。在设备端模式下，Liquid Apollo 在下载后可完全离线运行 Liquid AI 的小型模型。但同一应用还有 OpenRouter 云端模式和自定义后端模式，两者都需要互联网或网络连接。只有设备端模式是离线的。
+- LEAP（Liquid Edge-AI Platform）曾是 Liquid AI 用于在手机等边缘设备上运行小型语言模型的开发者 SDK。Liquid AI 的文档（2026年12月23日读取）把 LEAP SDK 列为弃用，并让新项目改用 llama.cpp，而 Liquid Apollo 的商店页面仍把本地模型支持写作“powered by LEAP”。
+- 据 2.3.0 版本（2026年11月2日）的 App Store 更新说明，Apollo 2.3 带来了 Liquid AI 最新一代设备端模型 LFM3；应用内列表显示哪些规模，PromptQuorum 未确认。早期版本提供 LFM2 模型（350M、700M、1.2B 和 2.6B 参数），Liquid AI 的弃用页面现已列出它们被取代。
+- 可将你自己的 OpenRouter API 密钥粘贴到应用中，通过互联网访问 GPT-6.2 Sol、Llama 4 Scout（在 Llama 4 Community License Agreement 下发布的开放权重模型）等托管模型。此模式需要网络连接，与 Liquid AI 自己的设备端模型无关。
+- Liquid AI, Inc.，该公司同时开发设备端模式使用的 LFM 模型。其隐私政策列出的地址位于马萨诸塞州剑桥，2025年7月15日的新闻稿称其收购了由 Aaron Ng 设计的 Liquid Apollo（均于2026年12月23日读取）。
+- Liquid Apollo 在 App Store 上的隐私标签（由开发者声明）称 Liquid AI 不从应用收集数据，Google Play 数据安全部分标注“No data collected”，本地模式也无需账号（均于2026年12月23日读取）。这一声明只涵盖应用本身，不涵盖 OpenRouter 或自托管后端，一旦你通过它们发送数据，它们有各自的隐私做法；PromptQuorum 没有审计该应用的网络流量。
+- 不太理想。Liquid Apollo 的 OpenRouter 模式即使你从不启用，也是页面列出的功能。[Private LLM](/zh/power-local-llm/private-llm-review) 在其 App Store 描述（2026年12月23日读取）中说明的是设备端离线使用，没有提到云端模式，因此可能更符合这一要求；[Enclave AI](/zh/power-local-llm/enclave-ai-review) 据其页面可通过 Pro 订阅选用云端 AI。请在各自页面查看当前功能。
+- LFM3-1.7B 模型卡标明采用 LFM Open License v1.0。据 Liquid AI 的许可证文本（2026年12月23日读取），它以 Apache 2.0 为基础，年收入达 1000 万美元或以上的法律实体的商业使用不在许可范围内，Liquid AI 要求这类实体联系 sales@liquid.ai；研究用途和合格非营利组织的使用被允许，法律实体的定义包括受控、控制以及处于共同控制下的实体。这涉及模型权重而非 Apollo 应用的使用，也不构成法律意见：商业使用前请阅读完整许可证。
+- Liquid Apollo 支持日语、韩语或德语吗？
+- 应用界面仅有英文：其 App Store 页面在美国、日本、韩国和德国商店中只提供英语一种语言（2026年12月23日读取）。LFM3-1.7B 模型卡列出 16 种语言，包括日语、韩语和德语，因此用这些语言聊天在模型声明的范围内；PromptQuorum 没有测试输出质量。同日各商店评分：日本 48 个评分为 4.5 星（满分 5 星），韩国 9 个评分为 4.4 星，德国 96 个评分为 4.4 星。
+- Liquid Apollo 最近一次更新是什么时候？
+- Google Play 显示更新于2026年12月22日，App Store 列出的 2.3.5 版本发布于2026年12月21日（均于2026年12月23日读取）。距本页日期不到三个月，因此不适用停更警告；带来 LFM3 的 2.3.0 版本发布于2026年11月2日。
+- Liquid Apollo 是一款混合应用，其 App Store 描述把 OpenRouter 和自定义后端模式列为功能，本身就说明了这一点。其设备端模式是离线运行 Liquid AI 小型模型的免费方式；据更新说明，现在是 LFM3 这一代，应用在2026年12月21日和22日有过更新。仍有未决之处：商店页面仍写着的 LEAP SDK 在 Liquid AI 的文档中被列为弃用，PromptQuorum 没有找到关于当前版本使用哪种引擎的说明，隐私标签也是开发者自行声明。想要没有云端模式的应用的读者，可以阅读 [Private LLM](/zh/power-local-llm/privat
+- [App Store 上的 Liquid Apollo](https://apps.apple.com/us/app/liquid-apollo/id6448019325) — 2.3.5 版本、更新说明、评分、价格、平台要求、隐私标签和完整应用描述，2026年12月23日读取。
+- [Google Play 上的 Liquid Apollo](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=zh-CN) — Android 版提供情况、最后更新日期（2026年12月22日）和数据安全部分，2026年12月23日读取。
+- [Liquid AI](https://www.liquid.ai/) — 公司官网，2026年12月23日读取。
+- [LEAP SDK 概览](https://docs.liquid.ai/deployment/on-device/sdk/overview) — 把 LEAP SDK 列为弃用的 Liquid AI 文档，2026年12月23日读取。
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — Liquid AI 2025年7月15日的新闻稿，含对 Liquid Apollo 的收购，2026年12月23日读取。
+- [Liquid AI 隐私政策](https://www.liquid.ai/privacy-policy) — Liquid AI 各项服务的数据处理说明（最后更新于2026年9月30日），2026年12月23日读取。
+- [OpenRouter](https://openrouter.ai/) — Liquid Apollo 的 OpenRouter 模式所连接的第三方服务，包括其模型页面，2026年12月23日读取。
+- [LFM3 发布文章](https://www.liquid.ai/blog/lfm3) — Liquid AI 2026年10月27日关于模型系列、基准对比和体积说明的文章，2026年12月23日读取。
+- [LFM3-1.7B 模型卡](https://huggingface.co/LiquidAI/LFM3-1.7B) — 许可证名称、支持语言和所述限制，2026年12月23日读取。
+- [LFM Open License](https://www.liquid.ai/lfm-license) — 含年收入门槛的许可证文本，2026年12月23日读取。
+- [Liquid AI 弃用页面](https://docs.liquid.ai/lfm/help/deprecations) — 已弃用的 LFM2 模型及其替代模型，2026年12月23日读取。
+- [Liquid AI 使用条款](https://www.liquid.ai/terms-conditions) — 条款中所列的公司实体（最后更新于2026年9月30日），2026年12月23日读取。
+- [Private LLM](https://apps.apple.com/us/app/id6448106860)、[Layla](https://apps.apple.com/us/app/id6456886656)、[Enclave AI](https://apps.apple.com/us/app/id6476614556) 和 [Arbiter](https://apps.apple.com/us/app/id6747954532) 的 App Store 页面 — 对比表中的价格和云端功能表述，2026年12月23日读取。
+- [Private LLM 点评](/zh/power-local-llm/private-llm-review) — App Store 描述中没有提到云端模式的设备端替代应用。
+- [Enclave AI 点评](/zh/power-local-llm/enclave-ai-review) — 据其页面可通过 Pro 订阅选用云端 AI 的免费 Apple 应用。
+- مراجعة Liquid Apollo: نماذج Liquid AI على الجهاز مع سحابة اختيارية
+- مراجعة تطبيق Liquid Apollo: ما يعمل محلياً وما لا يعمل
+- Liquid Apollo من [Liquid AI, Inc.](https://www.liquid.ai/) تطبيق دردشة مجاني لأجهزة iPhone وiPad وMac وApple Vision وAndroid. وهو ليس تطبيقاً محلياً فقط: فإلى جانب الدردشة على الجهاز مع نماذج Liquid AI الصغيرة، يوفر اتصالاً بـ OpenRouter (بمفتاح API الخاص بك) للوصول إلى نماذج مستضافة، ووضع خادم مخصص
+- مراجعة Liquid Apollo: تطبيق مجاني هجين يشغّل نماذج Liquid AI على الجهاز، مع وصول اختياري إلى OpenRouter وخوادم مستضافة ذاتياً. ما الذي يبقى محلياً.
+- مراجعة Liquid Apollo: تطبيق مجاني لأجهزة iPhone وMac وAndroid يشغّل نماذج Liquid AI على الجهاز، ويتصل أيضاً بنماذج OpenRouter السحابية وبخوادم مستضافة ذاتياً. ما الذي يبقى على جهازك.
+- **Liquid Apollo تطبيق دردشة هجين ومجاني وليس تطبيقاً محلياً فقط. يشغّل وضع الجهاز نماذج Liquid AI الصغيرة دون اتصال بعد تنزيلها، بينما يرسل وضعا OpenRouter والخادم المخصص الرسائل عبر الشبكة بحسب التصميم. وبحسب صفحات Liquid AI في المتاجر، وحده وضع الجهاز يُبقي كل رسالة على جهازك.**
+- جزئياً. يشغّل وضع الجهاز في Liquid Apollo نماذج Liquid AI الصغيرة الخاصة بها دون اتصال بالإنترنت بعد تنزيل النموذج، وتذكر ملاحظات الإصدار 2.3.0 في App Store (2 نوفمبر 2026) أنها صارت من جيل LFM3. ويحتوي التطبيق نفسه أيضاً على وضع OpenRouter (مفتاح API الخاص بك ونماذج عبر الإنترنت) ووضع خادم مخصص يتص
+- وضع الجهاز: نماذج Liquid AI الصغيرة الخاصة بها (LFM3 بحسب ملاحظات الإصدار 2.3.0)، دون اتصال بعد التنزيل؛ ولم تؤكد PromptQuorum الأحجام التي يعرضها التطبيق
+- وضع OpenRouter: يتطلب مفتاح OpenRouter API الخاص بك واتصالاً بالإنترنت؛ ويصل إلى نماذج مستضافة مثل GPT-6.2 Sol أو Llama 4 Scout بحسب كتالوج OpenRouter
+- الإصدار 2.3.5 (App Store: صدر في 21 ديسمبر 2026؛ صفحة Google Play حُدّثت في 22 ديسمبر 2026)، بتقييم 4.5 من 5 من 703 تقييمات؛ وقد قُرئت الصفحتان في 23 ديسمبر 2026
+- الوضع المحلي: نماذج LFM وLEAP
+- Liquid Apollo تطبيق مجاني لأجهزة iPhone وiPad وMac وApple Vision وAndroid يشغّل نماذج Liquid AI الصغيرة الخاصة بها على الجهاز، ويتصل أيضاً — كميزة معلنة لا مخفية — بنماذج سحابية عبر OpenRouter وبخوادم LM Studio أو Ollama مستضافة ذاتياً، لذلك فإن وضع الجهاز وحده يعمل دون اتصال.
+- وضع الجهاز: نماذج Liquid AI الصغيرة الخاصة بها (LFM3 بحسب ملاحظات الإصدار 2.3.0) — دون اتصال بعد التنزيل ولا يلزم حساب
+- وضع OpenRouter: يصل إلى نماذج مستضافة مثل GPT-6.2 Sol أو Llama 4 Scout — يتطلب مفتاح OpenRouter API الخاص بك واتصالاً بالإنترنت
+- الإصدار 2.3.5 في App Store (صدر في 21 ديسمبر 2026)، بتقييم 4.5 من 5 من 703 تقييمات، والتصنيف العمري 13+؛ وحُدّثت صفحة Google Play في 22 ديسمبر 2026، فلا ينطبق تحذير توقف المشروع
+- المطوّر: Liquid AI, Inc. (عنوانها في سياسة الخصوصية في كامبريدج بولاية ماساتشوستس)، وهي تطوّر أيضاً عائلة نماذج LFM المستخدمة في وضع الجهاز
+- تعتمد هذه المراجعة على صفحتي Liquid Apollo في App Store وGoogle Play، وموقع Liquid AI ووثائقها ومواد الصحافة الصادرة عنها، وبطاقة نموذج LFM3 التي نشرتها Liquid AI، وكلها قُرئت في 23 ديسمبر 2026. لم تقِس PromptQuorum سرعة الاستدلال على الجهاز في Liquid Apollo بشكل مستقل، ولم تدقق حركة الشبكة للتأكد م
+- **Liquid Apollo عميل محادثة طورته [Liquid AI, Inc.](https://www.liquid.ai/) يتيح لك التحدث مع نماذج الذكاء الاصطناعي بثلاث طرق مختلفة: نموذج يعمل على جهازك الخاص، أو نموذج مستضاف يُوصَل إليه عبر الإنترنت من خلال OpenRouter، أو نموذج يعمل على خادم تستضيفه أنت بنفسك.** تصفه Liquid AI، في صفحة التطبيق 
+- النماذج المحلية: نماذج Liquid AI الخاصة بها على الجهاز؛ تذكر صفحتا المتجرين «powered by LEAP, a Liquid AI product»، وتذكر ملاحظات الإصدار 2.3.0 نموذج LFM3
+- دعم OpenRouter: أحضر مفتاح OpenRouter API الخاص بك للوصول إلى نماذج مستضافة، مثل GPT-6.2 Sol أو Llama 4 Scout
+- الإصدارات 2.3.0 إلى 2.3.5 (ملاحظات إصدار App Store، قُرئت في 23 ديسمبر 2026): نماذج LFM3 ومحرك محدَّث على الجهاز في 2.3.0 (2 نوفمبر 2026)، ونافذة سياق أكبر للنماذج على الجهاز ومرفقات صور لنماذج الرؤية على الخوادم المخصصة في 2.3.2، وعرض أحدث نماذج LFM أولاً في 2.3.4، وفي 2.3.5 (21 ديسمبر 2026) مجلدات
+- آخر تحديث من المطوّر: 22 ديسمبر 2026 (صفحة Google Play، قُرئت في 23 ديسمبر 2026)؛ ويعرض App Store الإصدار 2.3.5 الصادر في 21 ديسمبر 2026. مضى على ذلك أقل من ثلاثة أشهر، فلا ينطبق تحذير توقف المشروع
+- يصف البيان الصحفي الذي أصدرته Liquid AI عند الإطلاق في 15 يوليو 2025 (قُرئ في 23 ديسمبر 2026) LEAP بأنه SDK لمطوّري التطبيقات الآخرين، ويقول إن Liquid AI استحوذت على Liquid Apollo الذي صممه Aaron Ng وطوّرته تطويراً كبيراً؛ ويصف منشور الإطلاق Apollo بأنه مكان يستطيع فيه المطوّرون «vibe-check» لنبرة ا
+- [App Store](https://apps.apple.com/sa/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/sa/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/sa/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ar)
+- عند استخدام وضع الجهاز فقط، تنتهي عملية الإعداد بتنزيل نموذج من داخل التطبيق. ويتطلب وضع OpenRouter إضافةً إلى ذلك إنشاء حسابك الخاص على [OpenRouter](https://openrouter.ai/) وتوليد مفتاح API؛ ويتطلب وضع الخادم المخصص إضافةً إلى ذلك خادم LM Studio أو Ollama يعمل بالفعل ويمكن الوصول إليه من هاتفك أو M
+- الوضع المحلي: نماذج LFM وLEAP
+- **يشغّل وضع الجهاز في Liquid Apollo نماذج صغيرة من عائلة LFM التابعة لـ Liquid AI، ولا تزال صفحتا المتجرين تصفان دعم النماذج المحلية بعبارة «powered by LEAP, a Liquid AI product».** وتقول ملاحظات الإصدار 2.3.0 (2 نوفمبر 2026): «Apollo 2.3 brings LFM3» مع محرك محدَّث على الجهاز. وهذا هو الوضع الوحيد 
+- **بحسب إعلان Liquid AI في 27 أكتوبر 2026، LFM3 عائلة نماذج بنحو 2 مليار معامل؛ ونموذجها النصي LFM3-1.7B له نافذة سياق بطول 256K رمز ويتسع في نحو 1 غيغابايت بتكميم 4 بت.** وفي مقارنة Liquid AI نفسها مع Qwen3.5-9B، يسجّل LFM3-1.7B درجة أعلى في اختبار استخدام الأدوات BFCL V4 (71.39 مقابل 62.83) ودرجة أ
+- الجيل الحالي: LFM3 بحسب ملاحظات الإصدار 2.3.0؛ ولم تؤكد PromptQuorum الأحجام التي يعرضها منتقي النماذج في التطبيق
+- الجيل السابق: LFM2-350M وLFM2-700M وLFM2-1.2B وLFM2-2.6B؛ وتذكر صفحة الإهمال لدى Liquid AI (قُرئت في 23 ديسمبر 2026) أنها استُبدلت بـ LFM2.5-350M وLFM2.5-1.2B-Instruct وLFM3-1.7B، وتقول إن النماذج المهجورة تبقى قابلة للتنزيل من Hugging Face لكنها لا تتلقى تحديثات
+- المحرك: تصنّف وثائق Liquid AI (قُرئت في 23 ديسمبر 2026) LEAP SDK على أنه مهجور وتقول إنه «no longer receives new releases» وإن المشاريع الجديدة ينبغي أن تستخدم llama.cpp؛ ولا تزال صفحتا المتجرين تذكران «powered by LEAP»، ولم تجد PromptQuorum أي بيان عن المحرك الذي تستخدمه إصدارات Apollo الحالية
+- المساحة: ذكر منشور الإطلاق الصادر عن Liquid AI في يوليو 2025 أن أصغر نماذجها تعمل بنحو 300 ميغابايت على أجهزة بذاكرة 4 غيغابايت أو أكثر؛ وهذا الرقم يعود إلى عهد LFM2، أما نموذج LFM3 النصي فيقال إنه يتسع في نحو 1 غيغابايت بتكميم 4 بت
+- الترخيص: تذكر بطاقة نموذج LFM3-1.7B ترخيص LFM Open License v1.0، وهو مبني على Apache 2.0 ولا يرخّص بحسب نصّه (قُرئ في 23 ديسمبر 2026) الاستخدام التجاري للكيانات القانونية التي يبلغ إيرادها السنوي 10 ملايين دولار أمريكي أو أكثر؛ انظر الأسئلة الشائعة أدناه. وهذا يتعلق بأوزان النموذج لا باستخدام التطبي
+- يُحدَّد حجم النموذج والتكميم المحمَّلان افتراضياً، وأي متغيّر يعمل أفضل على هاتف بعينه، داخل منتقي النماذج في Liquid Apollo نفسه، وقد يتغير بين تحديثات التطبيق؛ فراجع قائمة النماذج الحالية في التطبيق بدلاً من افتراض أن متغيراً معيناً يأتي افتراضياً. وادعاءات الجودة والسرعة أعلاه هي أرقام نشرتها Liqu
+- بعد لصق مفتاح OpenRouter API في Liquid Apollo، يستطيع التطبيق بحسب صفحته الخاصة الوصول إلى «nearly every model» المتاح عبر OpenRouter، وتذكر الصفحة Meta Llama 3 وChatGPT-4 من OpenAI كأمثلة. وتعرض صفحة النماذج في OpenRouter (قُرئت في 23 ديسمبر 2026) نماذج حالية مثل GPT-6.2 Sol، ولدى OpenRouter صفحة ل
+- يصل إلى نماذج مستضافة مثل GPT-6.2 Sol وLlama 4 Scout بحسب كتالوج OpenRouter الحالي؛ وأضاف الإصدار 2.3.5 أسعار OpenRouter وتفاصيله إلى منتقي النماذج بحسب ملاحظات الإصدار
+- إذا كان إبقاء كل رسالة على الجهاز شرطاً صارماً، فلا تفعّل وضع OpenRouter: استخدم وضع الجهاز في Liquid Apollo فقط، أو اختر تطبيقاً لا تصف صفحته أي وضع سحابي، مثل [Private LLM](/ar/power-local-llm/private-llm-review) (يصف وصفه في App Store، المقروء في 23 ديسمبر 2026، الاستخدام على الجهاز ودون اتصال). 
+- **يتصل الوضع الثالث في Liquid Apollo بخادم LLM مستضاف ذاتياً تشغّله بنفسك باستخدام أدوات مثل [LM Studio](https://lmstudio.ai/) أو [Ollama](https://ollama.com/)، ويصف وصف التطبيق نفسه ذلك بأنه بناء «your own private ChatGPT-like mobile app».** وأضاف الإصدار 2.2.4 إصلاحات لموثوقية البث في هذا الوضع، إ
+- تصف صفحة Arbiter في App Store (قُرئت في 23 ديسمبر 2026) اتصالاً مشابهاً عبر الشبكة المحلية بين تطبيق الهاتف وLM Studio أو Ollama
+- مُدرج كمتوافق؛ ولم تختبر PromptQuorum تجربة Vision Pro
+- تصف صفحة Google Play (حُدّثت في 22 ديسمبر 2026، بتقييم 4.8 نجوم من 165 مراجعة وأكثر من 10K تنزيل، قُرئت في 23 ديسمبر 2026) النماذج على الجهاز، ومنها إدخال الصور لنماذج LFM2-VL؛ وعلى خلاف صفحة App Store لا تذكر OpenRouter ولا الخوادم المخصصة، فتأكد من الأوضاع التي توفرها نسخة Android قبل الاعتماد علي
+- لا يوجد إصدار مكتبي من Liquid Apollo لنظامي Windows أو Linux. وعند إعداد خادم مخصص على حاسوب Windows أو Linux، يمكن تشغيل خادم LM Studio أو Ollama نفسه على تلك الأنظمة حتى لو تعذّر تشغيل عميل Liquid Apollo. وتعرض صفحة App Store الإنجليزية لغةً وحيدة في متاجر الولايات المتحدة واليابان وكوريا وألمانيا
+- **تقول ملصقة الخصوصية لتطبيق Liquid Apollo في App Store، بحسب إقرار المطوّر، إن Liquid AI لا تجمع أي بيانات من التطبيق، وكذلك يذكر قسم أمان البيانات في Google Play «No data collected» و«No data shared with third parties» (قُرئ كلاهما في 23 ديسمبر 2026).** ولا يلزم حساب لاستخدام وضع الجهاز. وهذه ملصق
+- تتوقف الخصوصية هنا على الوضع لا على التطبيق ككل: فبحسب Liquid AI، لا ترسل الدردشة على الجهاز محتوى رسائلك خارج الجهاز بحسب التصميم؛ ولم تتحقق PromptQuorum من ذلك. أما وضع OpenRouter فيرسل محتوى الرسائل إلى OpenRouter وإلى مزوّد النموذج الذي تختاره، وتحكمه شروط الخصوصية الخاصة بهما. ويرسل وضع الخادم 
+- لا يلزم حساب لوضع الجهاز؛ وتصرّح ملصقات Liquid AI في المتجرين بأن التطبيق لا يجمع بيانات
+- تصف سياسة خصوصية Liquid AI (آخر تحديث 30 سبتمبر 2026، قُرئت في 23 ديسمبر 2026) بيانات وأدوات — منها Google Analytics وPostHog وإعادة تشغيل الجلسات — لخدماتها بوجه عام؛ ولا يذكر نصها Apollo، فلم تستطع PromptQuorum معرفة أيّ منها ينطبق على التطبيق
+- أضاف الإصدار 2.3.5 مجلدات بتعليمات خاصة تُزامَن بين الأجهزة؛ ولا تذكر المصادر التي قرأتها PromptQuorum أين تُخزَّن هذه البيانات المُزامَنة
+- **يطوّر Liquid Apollo شركة [Liquid AI, Inc.](https://www.liquid.ai/)، وهي التي تطوّر أيضاً عائلة نماذج LFM المستخدمة في وضع الجهاز، وLEAP SDK الذي تصنّفه وثائقها الآن على أنه مهجور.** ويقول بيان Liquid AI الصحفي في 15 يوليو 2025 إن الشركة استحوذت على Liquid Apollo الذي صممه Aaron Ng وطوّرته تطويراً 
+- تطوّر أيضاً: عائلة نماذج LFM وLEAP SDK (المصنَّف في وثائقها على أنه مهجور)
+- تقدّم مواد Liquid AI تطبيق Apollo بوصفه تطبيق دردشة للمستهلكين وواجهة عرض لنماذجها في الوقت نفسه، لذا يحسن تقييمه كتطبيق للمستخدم النهائي. وإذا كنت تختار حزمة أدوات لبناء تطبيقك الخاص، فراجع أولاً وثائق Liquid AI الحالية لأن LEAP SDK مصنَّف على أنه مهجور.
+- تعمل نماذج Liquid AI الصغيرة دون اتصال تماماً بعد تنزيلها، فلا حاجة إلى الإنترنت للدردشة المحلية.
+- هذه النماذج صغيرة بحسب التصميم (نموذج LFM3 النصي بحجم 1.7 مليار معامل)، وتقول Liquid AI نفسها إن النماذج الأكبر لا تزال أفضل في البرمجة الوكيلية وفي المعرفة.
+- الوصول إلى نماذج مثل GPT-6.2 Sol أو Llama 4 Scout من الواجهة نفسها المستخدمة للدردشة المحلية.
+- هجين: نماذج Liquid AI على الجهاز + سحابة OpenRouter + خادم مخصص
+- تطبيق Liquid AI نفسها: نماذج على الجهاز، مع OpenRouter والخوادم المخصصة كميزات معلنة لا حالات هامشية
+- لا يوجد وضع سحابي في وصف صفحته
+- شراء لمرة واحدة بسعر $4.99
+- استخدام على الجهاز ودون اتصال بحسب صفحته؛ مدفوع لمرة واحدة وليس مجانياً
+- نماذج محلية، مع ذكاء اصطناعي سحابي اختياري عبر Pro بحسب صفحته
+- مجاني مع اشتراك Pro اختياري
+- تنزيل مجاني؛ تتيح صفحته ذكاءً اصطناعياً سحابياً اختيارياً عبر Pro، فهو ليس تطبيقاً بلا سحابة بالمعنى الصارم
+- شراء لمرة واحدة بسعر $19.99 مع عمليات شراء داخل التطبيق
+- مجاني مع عمليات شراء اختيارية للإكراميات
+- الأقرب بنيوياً إلى وضع الخادم المخصص في Liquid Apollo؛ ولا تذكر صفحته وضعاً سحابياً من نوع OpenRouter
+- الأسعار هي أسعار App Store الأمريكي، قُرئت في 23 ديسمبر 2026، وتتغير بمعزل عن هذه الصفحة. كما تتغير تفاصيل المنصات والميزات للتطبيقات الخارجية، فتحقق من المعلومات الحالية في صفحة كل تطبيق قبل أن تقرر.
+- **القرّاء الذين يريدون تجربة نماذج Liquid AI الخاصة على الهاتف.** يتيح Liquid Apollo تجربة نماذج LFM دون برمجة قبل اختيار حزمة أدوات لمشروع منفصل؛ وراجع وثائق Liquid AI أولاً لأن LEAP SDK مصنَّف على أنه مهجور.
+- **المستخدمون المرتاحون لإدارة مفتاح OpenRouter API.** إذا كان لديك حساب OpenRouter، فإن وضع OpenRouter في Liquid Apollo يتيح لك الوصول إلى نماذج مثل GPT-6.2 Sol وLlama 4 Scout من عميل محمول.
+- **القرّاء الذين يريدون تطبيقاً محلياً صارماً بلا أي خيار سحابي.** وضع OpenRouter في Liquid Apollo ميزة مدرجة في التطبيق سواء فعّلته أم لا. وقد يناسبك [Private LLM](/ar/power-local-llm/private-llm-review) أكثر: فوصفه في App Store (المقروء في 23 ديسمبر 2026) يصف الاستخدام على الجهاز ودون اتصال ولا يذك
+- **القرّاء الذين يظنون أن «يعمل على الجهاز» يعني أن كل الأوضاع تعمل دون اتصال.** وضع الجهاز وحده يعمل دون اتصال؛ أما وضعا OpenRouter والخادم المخصص فيتطلبان اتصالاً بالشبكة بحسب التصميم.
+- **القرّاء الذين يريدون قدرات النماذج الكبيرة دون إعداد OpenRouter أو خادم مستضاف ذاتياً.** النماذج على الجهاز صغيرة (نموذج LFM3 النصي بحجم 1.7 مليار معامل)، وتقول Liquid AI نفسها إن النماذج الأكبر لا تزال أفضل في البرمجة الوكيلية وفي المعرفة، لذا فإن هذه المهام تتجه إلى وضع OpenRouter أو إلى خادمك ا
+- وضع الجهاز في Liquid Apollo يعمل دون اتصال، لكن التطبيق نفسه يتضمن أيضاً وضعي OpenRouter والخادم المخصص اللذين يتطلبان اتصالاً بالشبكة. تحقق من الوضع النشط قبل أن تفترض أن المحادثة لم تغادر الجهاز قط.
+- الخطأ 3: اعتبار النماذج على الجهاز مماثلة لـ GPT-6.2 Sol أو Llama 4 Scout
+- يقول إعلان LFM3 الصادر عن Liquid AI نفسها إن النماذج الأكبر لا تزال أفضل في البرمجة الوكيلية وفي المعرفة حيث يكون الحجم هو الأهم. والنماذج على الجهاز مصممة للسرعة وصغر الحجم، وليست بديلاً عن النماذج المستضافة التي يصل إليها وضع OpenRouter.
+- الخطأ 4: افتراض أن صفحتي Android وiOS تصفان الميزات نفسها
+- يذكر وصف App Store كلاً من OpenRouter والخوادم المخصصة؛ أما وصف Google Play (المقروء في 23 ديسمبر 2026) فيصف النماذج على الجهاز ولا يذكرهما. تأكد من الأوضاع التي توفرها نسخة منصتك قبل افتراض سلوك مطابق.
+- لا. في وضع الجهاز يشغّل Liquid Apollo نماذج Liquid AI الصغيرة دون اتصال تماماً بعد تنزيلها. لكن التطبيق نفسه فيه أيضاً وضع OpenRouter السحابي ووضع الخادم المخصص، وكلاهما يتطلب اتصالاً بالإنترنت أو بالشبكة. وضع الجهاز وحده يعمل دون اتصال.
+- كان LEAP (Liquid Edge-AI Platform) حزمة تطوير من Liquid AI لتشغيل نماذج لغوية صغيرة على الهواتف وأجهزة الحافة الأخرى. وتصنّف وثائق Liquid AI (قُرئت في 23 ديسمبر 2026) LEAP SDK على أنه مهجور وتوجّه المشاريع الجديدة إلى llama.cpp، بينما لا تزال صفحتا Liquid Apollo في المتجرين تصفان دعم النماذج المحلية
+- بحسب ملاحظات الإصدار 2.3.0 في App Store (2 نوفمبر 2026)، يقدّم Apollo 2.3 نموذج LFM3، أحدث جيل من نماذج Liquid AI العاملة على الجهاز؛ ولم تؤكد PromptQuorum الأحجام التي تعرضها القائمة داخل التطبيق. وكانت الإصدارات الأقدم تقدّم نماذج LFM2 (بأحجام 350M و700M و1.2B و2.6B معامل)، وتذكر صفحة الإهمال لدى 
+- يتيح لك لصق مفتاح OpenRouter API الخاص بك في التطبيق للوصول عبر الإنترنت إلى نماذج مستضافة مثل GPT-6.2 Sol أو Llama 4 Scout (نموذج مفتوح الأوزان بموجب Llama 4 Community License Agreement). ويتطلب هذا الوضع اتصالاً بالإنترنت ولا علاقة له بنماذج Liquid AI العاملة على الجهاز.
+- شركة Liquid AI, Inc.، وهي التي تطوّر أيضاً نماذج LFM المستخدمة في وضع الجهاز. تذكر سياسة خصوصيتها عنواناً في كامبريدج بولاية ماساتشوستس، ويقول بيانها الصحفي في 15 يوليو 2025 إنها استحوذت على Liquid Apollo الذي صممه Aaron Ng (قُرئ كلاهما في 23 ديسمبر 2026).
+- تقول ملصقة الخصوصية لتطبيق Liquid Apollo في App Store (بإقرار المطوّر) إن Liquid AI لا تجمع بيانات من التطبيق، ويذكر قسم أمان البيانات في Google Play «No data collected»، ولا يحتاج الوضع المحلي إلى حساب (كل ذلك قُرئ في 23 ديسمبر 2026). وهذا الإقرار يخص التطبيق لا OpenRouter ولا الخادم المستضاف ذاتيا
+- ليس مثالياً. فوضع OpenRouter في Liquid Apollo ميزة مدرجة حتى لو لم تفعّله قط. أما [Private LLM](/ar/power-local-llm/private-llm-review) فيصف في وصفه على App Store (المقروء في 23 ديسمبر 2026) الاستخدام على الجهاز ودون اتصال ولا يذكر وضعاً سحابياً، فقد يلائم هذا الشرط أكثر؛ بينما يتيح [Enclave AI](/ar
+- ما الترخيص الذي يغطي نماذج LFM3، وهل يقيّد الاستخدام التجاري؟
+- تذكر بطاقة نموذج LFM3-1.7B ترخيص LFM Open License v1.0. وبحسب نص ترخيص Liquid AI (قُرئ في 23 ديسمبر 2026) فهو مبني على Apache 2.0 ولا يرخّص الاستخدام التجاري للكيانات القانونية التي يبلغ إيرادها السنوي 10 ملايين دولار أمريكي أو أكثر، وتطلب Liquid AI منها التواصل عبر sales@liquid.ai؛ ويُسمح بالاستخدا
+- هل يعمل Liquid Apollo باليابانية أو الكورية أو الألمانية؟
+- واجهة التطبيق بالإنجليزية فقط: فصفحته في App Store تعرض الإنجليزية لغةً وحيدة في متاجر الولايات المتحدة واليابان وكوريا وألمانيا (قُرئت في 23 ديسمبر 2026). وتذكر بطاقة نموذج LFM3-1.7B ست عشرة لغة، منها اليابانية والكورية والألمانية، فالدردشة بها ضمن النطاق المعلن للنموذج؛ ولم تختبر PromptQuorum جودة
+- متى تلقّى Liquid Apollo آخر تحديث؟
+- عرضت Google Play تحديثه في 22 ديسمبر 2026، ويعرض App Store الإصدار 2.3.5 الصادر في 21 ديسمبر 2026 (قُرئ كلاهما في 23 ديسمبر 2026). وهذا قبل تاريخ هذه الصفحة بأقل من ثلاثة أشهر، فلا ينطبق تحذير توقف المشروع؛ أما الإصدار 2.3.0 الذي جاء مع LFM3 فكان في 2 نوفمبر 2026.
+- Liquid Apollo تطبيق هجين، ووصفه في App Store يقول ذلك بنفسه إذ يذكر وضعي OpenRouter والخادم المخصص كميزتين. ووضع الجهاز طريقة مجانية لتشغيل نماذج Liquid AI الصغيرة دون اتصال؛ وبحسب ملاحظات الإصدار صارت من جيل LFM3، وقد حُدّث التطبيق في 21 و22 ديسمبر 2026. وتبقى نقاط مفتوحة: فوثائق Liquid AI تصنّف LE
+- [Liquid Apollo في App Store](https://apps.apple.com/sa/app/liquid-apollo/id6448019325) — الإصدار 2.3.5 وملاحظات الإصدار والتقييم والسعر ومتطلبات المنصات وملصقة الخصوصية والوصف الكامل، قُرئت في 23 ديسمبر 2026.
+- [Liquid Apollo في Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ar) — توفره على Android وتاريخ آخر تحديث (22 ديسمبر 2026) وقسم أمان البيانات، قُرئت في 23 ديسمبر 2026.
+- [Liquid AI](https://www.liquid.ai/) — موقع الشركة، قُرئ في 23 ديسمبر 2026.
+- [نظرة عامة على LEAP SDK](https://docs.liquid.ai/deployment/on-device/sdk/overview) — وثائق Liquid AI التي تصنّف LEAP SDK على أنه مهجور، قُرئت في 23 ديسمبر 2026.
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — بيان Liquid AI الصحفي في 15 يوليو 2025 متضمناً الاستحواذ على Liquid Apollo، قُرئ في 23 ديسمبر 2026.
+- [سياسة خصوصية Liquid AI](https://www.liquid.ai/privacy-policy) — بيان معالجة البيانات لخدمات Liquid AI (آخر تحديث 30 سبتمبر 2026)، قُرئ في 23 ديسمبر 2026.
+- [OpenRouter](https://openrouter.ai/) — الخدمة الخارجية التي يتصل بها وضع OpenRouter في Liquid Apollo، بما فيها صفحة النماذج، قُرئت في 23 ديسمبر 2026.
+- [إعلان LFM3](https://www.liquid.ai/blog/lfm3) — منشور Liquid AI في 27 أكتوبر 2026 عن عائلة النماذج ومقارنة الاختبارات وملاحظات الحجم، قُرئ في 23 ديسمبر 2026.
+- [بطاقة نموذج LFM3-1.7B](https://huggingface.co/LiquidAI/LFM3-1.7B) — اسم الترخيص واللغات المدعومة والقيود المعلنة، قُرئت في 23 ديسمبر 2026.
+- [LFM Open License](https://www.liquid.ai/lfm-license) — نص الترخيص بما فيه حد الإيراد السنوي، قُرئ في 23 ديسمبر 2026.
+- [صفحة الإهمال لدى Liquid AI](https://docs.liquid.ai/lfm/help/deprecations) — نماذج LFM2 المهجورة وبدائلها، قُرئت في 23 ديسمبر 2026.
+- [شروط استخدام Liquid AI](https://www.liquid.ai/terms-conditions) — الكيان القانوني المذكور في الشروط (آخر تحديث 30 سبتمبر 2026)، قُرئت في 23 ديسمبر 2026.
+- صفحات App Store لتطبيقات [Private LLM](https://apps.apple.com/sa/app/id6448106860) و[Layla](https://apps.apple.com/sa/app/id6456886656) و[Enclave AI](https://apps.apple.com/sa/app/id6476614556) و[Arbiter](https://apps.apple.com/sa/app/id6747954532) — الأسعار وصياغة الميزات السحابية لجدول المقارنة، ق
+- [مراجعة Private LLM](/ar/power-local-llm/private-llm-review) — بديل يعمل على الجهاز ولا يذكر وصفه في App Store أي وضع سحابي.
+- [مراجعة Enclave AI](/ar/power-local-llm/enclave-ai-review) — تطبيق مجاني لمنصات Apple يتيح بحسب صفحته ذكاءً اصطناعياً سحابياً اختيارياً باشتراك Pro.
+- Liquid Apollo 분석: 기기에서 실행되는 Liquid AI 모델과 선택형 클라우드
+- Liquid Apollo 분석: 로컬로 동작하는 것과 아닌 것
+- [Liquid AI, Inc.](https://www.liquid.ai/)가 만든 Liquid Apollo는 iPhone, iPad, Mac, Apple Vision, Android용 무료 채팅 앱입니다. 로컬 전용 앱이 아닙니다. Liquid AI의 소형 모델을 기기에서 실행하는 채팅 외에도, 본인의 API 키로 연결하는 OpenRouter 기반 호스팅 모델과 본인 컴퓨터의 LM Studio 또는 Ollama 서버에 연결하는 커스텀 백엔드 모드를 제공합니다. [App Store 페이지](https://apps.apple.com/k
+- Liquid Apollo 분석: Liquid AI 모델을 기기에서 실행하는 무료 하이브리드 앱입니다. OpenRouter 클라우드와 자체 호스팅 서버도 쓸 수 있습니다. 로컬 범위를 정리했습니다.
+- Liquid Apollo 분석: iPhone, Mac, Android용 무료 앱으로 Liquid AI 모델을 기기에서 실행하며, OpenRouter 클라우드 모델과 자체 호스팅 백엔드에도 연결할 수 있습니다. 기기에 남는 범위를 확인합니다.
+- **Liquid Apollo는 로컬 전용이 아닌 무료 하이브리드 채팅 앱입니다. 온디바이스 모드는 다운로드 후 Liquid AI의 소형 모델을 오프라인으로 실행하고, OpenRouter와 커스텀 백엔드 모드는 설계상 메시지를 네트워크로 전송합니다. Liquid AI의 스토어 안내에 따르면 모든 메시지를 기기에 남기는 것은 온디바이스 모드뿐입니다.**
+- 부분적으로 그렇습니다. Liquid Apollo의 온디바이스 모드는 모델을 내려받은 뒤 인터넷 연결 없이 Liquid AI 자체의 소형 모델을 실행하며, 버전 2.3.0(2026년 11월 2일) App Store 릴리스 노트는 이 모델이 이제 LFM3 세대라고 밝힙니다. 같은 앱에는 본인의 API 키로 인터넷을 통해 모델에 접속하는 OpenRouter 모드와, 직접 운영하는 LM Studio 또는 Ollama 서버와 통신하는 커스텀 백엔드 모드도 있습니다. Liquid AI의 App Store와 Google Play 라벨은 앱이 데
+- 온디바이스 모드: Liquid AI 자체 소형 모델(버전 2.3.0 릴리스 노트 기준 LFM3), 다운로드 후 오프라인 동작. 앱이 어떤 크기를 나열하는지는 PromptQuorum이 확인하지 않았습니다
+- OpenRouter 모드: 본인의 OpenRouter API 키와 인터넷 연결이 필요하며, OpenRouter 카탈로그에 따라 GPT-6.2 Sol이나 Llama 4 Scout 같은 호스팅 모델에 접속합니다
+- 버전 2.3.5(App Store 2026년 12월 21일 출시, Google Play 페이지 2026년 12월 22일 업데이트), 703개 평가에서 5점 만점에 4.5점, 두 페이지 모두 2026년 12월 23일 읽은 내용
+- Liquid Apollo는 iPhone, iPad, Mac, Apple Vision, Android용 무료 앱으로 Liquid AI 자체의 소형 모델을 기기에서 실행하며, 숨은 기능이 아닌 핵심 기능으로 OpenRouter 클라우드 모델과 자체 호스팅 LM Studio·Ollama 백엔드에도 연결되므로 오프라인으로 동작하는 것은 온디바이스 모드뿐입니다.
+- 온디바이스 모드: Liquid AI 자체 소형 모델(버전 2.3.0 릴리스 노트 기준 LFM3) — 다운로드 후 오프라인 동작, 계정 불필요
+- OpenRouter 모드: GPT-6.2 Sol, Llama 4 Scout 같은 호스팅 모델에 접속 — 본인의 OpenRouter API 키와 인터넷 연결 필요
+- App Store 버전 2.3.5(2026년 12월 21일 출시), 703개 평가에서 5점 만점에 4.5점, 연령 등급 13세 이상. Google Play 페이지가 2026년 12월 22일 업데이트되어 개발 중단 경고는 해당하지 않습니다
+- 개발사: Liquid AI, Inc.(개인정보 처리방침상 주소는 매사추세츠주 케임브리지)로, 앱의 온디바이스 모드가 쓰는 LFM 모델 계열도 개발합니다
+- 이 분석은 Liquid Apollo의 App Store·Google Play 페이지, Liquid AI의 사이트·문서·보도자료, Liquid AI가 공개한 LFM3 모델 카드를 바탕으로 합니다(모두 2026년 12월 23일 읽은 내용). PromptQuorum은 Liquid Apollo의 온디바이스 추론 속도를 독자적으로 측정하지 않았고, 온디바이스 모드에서 데이터가 기기 밖으로 나가지 않는다는 점을 확인하기 위한 네트워크 트래픽 감사도 하지 않았습니다. 이는 개발사가 밝힌 설계이며 제3자가 검증한 보증이 아닙니다.
+- 로컬 모델: Liquid AI 자체 온디바이스 모델. 스토어 페이지에는 "powered by LEAP, a Liquid AI product"라고 적혀 있고, 버전 2.3.0 릴리스 노트는 LFM3를 언급합니다
+- OpenRouter 지원: 본인의 OpenRouter API 키로 GPT-6.2 Sol, Llama 4 Scout 같은 호스팅 모델에 접속
+- 버전 2.3.0~2.3.5(App Store 릴리스 노트, 2026년 12월 23일 읽은 내용): 2.3.0(2026년 11월 2일)에서 LFM3 모델과 개선된 온디바이스 엔진, 2.3.2에서 온디바이스 모델의 더 큰 컨텍스트 윈도우와 커스텀 백엔드 비전 모델용 이미지 첨부, 2.3.4에서 최신 LFM 모델 우선 표시, 2.3.5(2026년 12월 21일)에서 기기 간 동기화되는 자체 지침 폴더, 모델 선택기의 OpenRouter 가격·상세 정보, AirPods 소리 내어 읽기
+- 최근 업스트림 업데이트: 2026년 12월 22일(Google Play 페이지, 2026년 12월 23일 읽은 내용). App Store에는 2026년 12월 21일의 버전 2.3.5가 올라와 있습니다. 3개월이 지나지 않았으므로 개발 중단 경고는 해당하지 않습니다
+- Liquid AI의 2025년 7월 15일 출시 보도자료(2026년 12월 23일 읽은 내용)는 LEAP을 다른 앱 개발자를 위한 SDK로 설명하고, Aaron Ng가 디자인한 Liquid Apollo를 Liquid AI가 인수해 크게 발전시켰다고 밝힙니다. 출시 글은 Apollo를 개발자가 휴대폰에서 모델의 어조·지연 시간·동작을 "vibe-check"하는 곳으로 설명합니다. Liquid AI 문서는 이제 LEAP SDK를 지원 중단으로 표시하므로(로컬 모드 절 참고), LEAP의 쇼케이스였다는 앱의 이력은 오늘날 무엇으로 동작하
+- [App Store](https://apps.apple.com/kr/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/kr/app/liquid-apollo/id6448019325)
+- [App Store](https://apps.apple.com/kr/app/liquid-apollo/id6448019325)
+- [Google Play](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ko)
+- 온디바이스만 쓴다면 설정은 앱 안에서 모델을 내려받는 데서 끝납니다. OpenRouter 모드는 추가로 [OpenRouter](https://openrouter.ai/)에서 본인 계정을 만들고 API 키를 발급받아야 하며, 커스텀 백엔드 모드는 추가로 휴대폰이나 Mac에서 접속할 수 있는 LM Studio 또는 Ollama 서버가 이미 실행 중이어야 합니다.
+- **Liquid Apollo의 온디바이스 모드는 Liquid AI의 LFM 계열 소형 모델을 실행하며, 스토어 페이지는 지금도 로컬 모델 지원을 "powered by LEAP, a Liquid AI product"라고 설명합니다.** 버전 2.3.0(2026년 11월 2일) 릴리스 노트는 "Apollo 2.3 brings LFM3"라고 밝히며 온디바이스 엔진도 개선했다고 합니다. 설계상 네트워크 연결 없이 대화가 기기에 머물 수 있는 것은 세 가지 모드 중 이 모드뿐입니다. Liquid AI의 2025년 7월 15일 보도자료는 LF
+- **Liquid AI의 2026년 10월 27일 발표에 따르면 LFM3는 약 2B 파라미터 모델 계열이며, 텍스트 모델 LFM3-1.7B는 256K 토큰 컨텍스트 윈도우를 갖고 4비트 양자화 시 약 1 GB에 들어갑니다.** Liquid AI가 직접 한 Qwen3.5-9B 비교에서 LFM3-1.7B는 도구 사용 벤치마크 BFCL V4에서 더 높고(71.39 대 62.83) GPQA Diamond에서는 더 낮습니다(63.37 대 80.40). Liquid AI는 "larger models still win on agentic codi
+- 현재 세대: 버전 2.3.0 릴리스 노트 기준 LFM3. 앱의 모델 선택기에 어떤 크기가 나오는지는 PromptQuorum이 확인하지 않았습니다
+- 이전 세대: LFM2-350M, LFM2-700M, LFM2-1.2B, LFM2-2.6B. Liquid AI의 지원 중단 페이지(2026년 12월 23일 읽은 내용)는 이들이 LFM2.5-350M, LFM2.5-1.2B-Instruct, LFM3-1.7B로 대체되었다고 하며, 지원 중단 모델은 Hugging Face에서 내려받을 수 있지만 더 이상 업데이트되지 않는다고 설명합니다
+- 엔진: Liquid AI 문서(2026년 12월 23일 읽은 내용)는 LEAP SDK를 지원 중단으로 표시하며 "no longer receives new releases"라고 하고 새 프로젝트는 llama.cpp를 쓰라고 안내합니다. 스토어 페이지는 여전히 "powered by LEAP"라고 적혀 있고, Apollo의 현재 빌드가 어떤 엔진을 쓰는지에 대한 설명은 PromptQuorum이 찾지 못했습니다
+- 용량: Liquid AI의 2025년 7월 출시 글은 가장 작은 모델이 RAM 4 GB 이상의 기기에서 300 MB 정도로 실행된다고 밝혔습니다. 이 수치는 LFM2 시기의 것이며, LFM3 텍스트 모델은 4비트에서 약 1 GB에 들어간다고 설명됩니다
+- 라이선스: LFM3-1.7B 모델 카드는 LFM Open License v1.0을 명시합니다. 이는 Apache 2.0을 기반으로 하며, 본문(2026년 12월 23일 읽은 내용)에 따르면 연 매출 1,000만 미국 달러 이상인 법인의 상업적 이용은 이 라이선스로 허용되지 않습니다. 아래 FAQ를 참고하세요. 모델 가중치에 관한 내용이며 앱 사용과는 무관하고 법률 자문이 아닙니다
+- 기본으로 불러오는 모델 크기와 양자화, 그리고 특정 휴대폰에서 어떤 변형이 가장 잘 동작하는지는 Liquid Apollo 자체의 모델 선택기에서 정해지며 앱 업데이트마다 달라질 수 있습니다. 특정 변형이 기본으로 제공된다고 가정하지 말고 앱 안의 현재 모델 목록을 확인하세요. 위의 품질·속도 관련 수치는 Liquid AI가 공개한 것이며, PromptQuorum은 Liquid Apollo 내 추론 속도를 독자적으로 측정하지 않았습니다.
+- Liquid Apollo에 OpenRouter API 키를 붙여 넣으면, 앱 자체 설명에 따라 OpenRouter를 통해 이용 가능한 "nearly every model"에 접속할 수 있으며, 설명은 Meta Llama 3와 OpenAI의 ChatGPT-4를 예로 듭니다. OpenRouter의 모델 페이지(2026년 12월 23일 읽은 내용)에는 GPT-6.2 Sol 같은 현행 모델이 올라 있고, Llama 4 Community License Agreement에 따른 오픈 웨이트 모델 Llama 4 Scout 페이지도 있습니다. 이
+- OpenRouter의 현재 카탈로그에 따라 GPT-6.2 Sol, Llama 4 Scout 같은 호스팅 모델에 접속하며, 릴리스 노트에 따르면 버전 2.3.5에서 모델 선택기에 OpenRouter 가격과 상세 정보가 추가되었습니다
+- 모든 메시지를 기기에 두는 것이 필수 조건이라면 OpenRouter 모드를 켜지 말고 Liquid Apollo의 온디바이스 모드만 쓰거나, 클라우드 모드가 설명에 없는 앱을 고르세요. 예를 들어 [Private LLM](/ko/power-local-llm/private-llm-review)의 App Store 설명(2026년 12월 23일 읽은 내용)은 온디바이스 오프라인 사용을 설명합니다. OpenRouter의 개인정보·데이터 보관 방식은 Liquid AI가 아닌 OpenRouter 자체 정책을 따르므로, 민감한 내용을 이 모드로
+- **Liquid Apollo의 세 번째 모드는 [LM Studio](https://lmstudio.ai/)나 [Ollama](https://ollama.com/) 같은 도구로 직접 운영하는 자체 호스팅 LLM 서버에 연결하며, 앱 자체 설명은 이를 "your own private ChatGPT-like mobile app"를 만드는 것으로 소개합니다.** 버전 2.2.4에서 이 모드의 스트리밍 안정성 수정이 추가되었고, 개발자 모드의 토큰·시간 통계도 여기에 적용됩니다. 릴리스 노트에 따르면 버전 2.3.2에서는 커스텀 백엔드의 비
+- Arbiter의 App Store 페이지(2026년 12월 23일 읽은 내용)는 휴대폰 클라이언트가 로컬 네트워크로 LM Studio나 Ollama에 연결하는 비슷한 방식을 설명합니다
+- 호환된다고 등재되어 있으나 PromptQuorum은 Vision Pro 경험을 시험하지 않았습니다
+- Google Play 페이지(2026년 12월 22일 업데이트, 리뷰 165개에서 4.8점, 다운로드 10K+, 2026년 12월 23일 읽은 내용)는 LFM2-VL 모델에 대한 이미지 입력을 포함한 온디바이스 모델을 설명합니다. App Store 페이지와 달리 OpenRouter나 커스텀 백엔드는 언급하지 않으므로 Android 빌드가 어떤 모드를 제공하는지 쓰기 전에 확인하세요. 요구되는 OS 버전은 페이지에서 확인하세요
+- Liquid Apollo에는 Windows나 Linux 데스크톱 버전이 없습니다. Windows나 Linux PC에서 커스텀 백엔드를 구성할 경우 LM Studio·Ollama 서버 자체는 해당 플랫폼에서 실행할 수 있지만 Liquid Apollo 클라이언트는 실행할 수 없습니다. App Store 페이지는 미국·일본·한국·독일 스토어에서 영어만 언어로 제공하므로(2026년 12월 23일 읽은 내용) 앱 자체의 화면 문구는 영어입니다. LFM3-1.7B 모델 카드는 일본어, 한국어, 독일어를 포함해 16개 언어를 나열합니다.
+- **Liquid Apollo의 App Store 개인정보 라벨은 개발사의 신고로 Liquid AI가 앱에서 어떤 데이터도 수집하지 않는다고 밝히며, Google Play의 데이터 보안 항목도 "No data collected"와 "No data shared with third parties"로 표시합니다(둘 다 2026년 12월 23일 읽은 내용).** 온디바이스 모드 사용에는 계정이 필요 없습니다. 이 라벨들은 개발사의 자체 신고이며 독립적으로 검증되지 않았고, OpenRouter나 자체 호스팅 백엔드로 메시지를 보낸 뒤 어떻게 
+- 개인정보 보호는 앱 전체가 아니라 모드별로 달라집니다. Liquid AI에 따르면 설계상 온디바이스 채팅은 메시지 내용을 기기 밖으로 보내지 않으며, PromptQuorum은 이를 검증하지 않았습니다. OpenRouter 모드는 메시지 내용을 OpenRouter와 선택한 모델 제공사에 보내며 각자의 개인정보 조건을 따릅니다. 커스텀 백엔드 모드는 설정한 서버로 메시지 내용을 보내며, 서버를 어떻게 구성했는지에 달려 있습니다.
+- 온디바이스 모드에는 계정이 필요 없으며, Liquid AI의 스토어 라벨은 앱이 데이터를 수집하지 않는다고 신고합니다
+- Liquid AI의 개인정보 처리방침(최종 업데이트 2026년 9월 30일, 2026년 12월 23일 읽은 내용)은 서비스 전반에 대해 Google Analytics, PostHog, 세션 리플레이 등의 데이터와 도구를 설명하지만 본문에 Apollo가 언급되지 않아, 이 중 무엇이 앱에 적용되는지 PromptQuorum은 판단할 수 없었습니다
+- 버전 2.3.5에서 기기 간 동기화되는 자체 지침 폴더가 추가되었으나, PromptQuorum이 읽은 자료에는 동기화된 데이터의 저장 위치가 나와 있지 않습니다
+- **Liquid Apollo는 [Liquid AI, Inc.](https://www.liquid.ai/)가 만들며, 이 회사는 앱의 온디바이스 모드에 쓰이는 LFM 모델 계열과, 문서에서 지원 중단으로 표시한 LEAP SDK도 개발합니다.** Liquid AI의 2025년 7월 15일 보도자료는 Aaron Ng가 디자인한 Liquid Apollo를 회사가 인수해 크게 발전시켰다고 밝힙니다. 개인정보 처리방침에는 매사추세츠주 케임브리지 주소가 적혀 있고, 이용약관은 Liquid AI, Inc.를 델라웨어주 법인으로 표기합니다(둘 다 
+- 그 밖의 개발물: LFM 모델 계열과 LEAP SDK(문서에서 지원 중단으로 표시)
+- Liquid AI는 자료에서 Apollo를 일반 사용자용 채팅 앱이자 자사 모델의 쇼케이스로 소개하므로, 최종 사용자용 앱으로 평가하는 것이 알맞습니다. 직접 앱을 만들기 위한 툴킷을 고르는 경우 LEAP SDK가 지원 중단으로 표시되어 있으니 먼저 Liquid AI의 최신 문서를 확인하세요.
+- Liquid AI의 소형 모델은 다운로드 후 완전히 오프라인으로 동작하며, 로컬 채팅에는 인터넷이 필요 없습니다.
+- 이 모델들은 설계상 작으며(LFM3 텍스트 모델은 1.7B 파라미터), Liquid AI 스스로도 에이전트형 코딩과 지식 분야에서는 더 큰 모델이 여전히 우세하다고 말합니다.
+- 로컬 채팅과 같은 화면에서 GPT-6.2 Sol, Llama 4 Scout 같은 모델에 접속할 수 있습니다.
+- 하이브리드: Liquid AI 온디바이스 모델 + OpenRouter 클라우드 + 커스텀 백엔드
+- Liquid AI의 자체 앱: 온디바이스 모델, 그리고 예외가 아닌 핵심 기능으로 제공되는 OpenRouter와 커스텀 백엔드
+- 스토어 설명상 온디바이스·오프라인 사용. 무료가 아닌 일회성 유료
+- 로컬 모델, 스토어 설명상 Pro에서 선택형 클라우드 AI 제공
+- 무료 다운로드. 스토어 설명상 Pro에서 선택형 클라우드 AI를 제공하므로 엄밀히 클라우드가 없는 앱은 아닙니다
+- ₩55,000 일회성 구매, 앱 내 구매 별도
+- Liquid Apollo의 커스텀 백엔드 모드와 구조가 가장 비슷합니다. 스토어 설명에 OpenRouter 같은 클라우드 모드는 없습니다
+- 가격은 한국 App Store 기준이며 2026년 12월 23일 읽은 내용으로, 이 페이지와 무관하게 바뀝니다. 서드파티 앱의 플랫폼과 기능도 바뀌므로 결정 전에 각 앱의 페이지에서 최신 정보를 확인하세요.
+- **Liquid AI 자체 온디바이스 모델을 휴대폰에서 써 보고 싶은 독자.** Liquid Apollo는 별도 프로젝트용 툴킷을 고르기 전에 코딩 없이 LFM 모델을 써 볼 수 있는 방법입니다. LEAP SDK는 지원 중단으로 표시되어 있으니 먼저 Liquid AI 문서를 확인하세요.
+- **OpenRouter API 키를 다루는 데 익숙한 사용자.** 이미 OpenRouter 계정이 있다면 Liquid Apollo의 OpenRouter 모드로 모바일 클라이언트에서 GPT-6.2 Sol, Llama 4 Scout 같은 모델에 접속할 수 있습니다.
+- **클라우드 선택지가 전혀 없는 엄격한 로컬 전용 앱을 원하는 독자.** Liquid Apollo의 OpenRouter 모드는 켜든 켜지 않든 앱에 명시된 기능입니다. [Private LLM](/ko/power-local-llm/private-llm-review)이 더 맞을 수 있습니다. App Store 설명(2026년 12월 23일 읽은 내용)은 온디바이스 오프라인 사용을 설명하고 클라우드 모드는 언급하지 않습니다. [Enclave AI](/ko/power-local-llm/enclave-ai-review)는 스토어 설명상 Pr
+- **"기기에서 실행된다"는 말이 모든 모드가 오프라인이라는 뜻이라고 생각하는 독자.** 오프라인으로 동작하는 것은 온디바이스 모드뿐이며, OpenRouter와 커스텀 백엔드 모드는 설계상 둘 다 네트워크 연결이 필요합니다.
+- **OpenRouter나 자체 호스팅 서버를 설정하지 않고 대형 모델 수준의 성능을 원하는 독자.** 온디바이스 모델은 작으며(LFM3 텍스트 모델은 1.7B 파라미터), Liquid AI 스스로도 에이전트형 코딩과 지식 분야에서는 더 큰 모델이 여전히 우세하다고 말합니다. 그런 작업에는 OpenRouter 모드나 본인의 서버가 맞습니다.
+- Liquid Apollo의 온디바이스 모드는 오프라인이지만, 같은 앱에는 네트워크 연결이 필요한 OpenRouter와 커스텀 백엔드 모드도 있습니다. 대화가 기기를 떠나지 않았다고 가정하기 전에 어떤 모드가 켜져 있는지 확인하세요.
+- 실수 3: 온디바이스 모델을 GPT-6.2 Sol이나 Llama 4 Scout와 동급으로 보는 것
+- Liquid AI의 LFM3 발표 자체가 크기가 가장 중요한 에이전트형 코딩과 지식 분야에서는 더 큰 모델이 여전히 우세하다고 말합니다. 온디바이스 모델은 속도와 작은 크기를 위해 만들어진 것이며, OpenRouter 모드로 접속하는 호스팅 모델의 대체재가 아닙니다.
+- 실수 4: Android와 iOS 페이지가 같은 기능을 설명한다고 가정하는 것
+- App Store 설명은 OpenRouter와 커스텀 백엔드를 언급하지만, Google Play 설명(2026년 12월 23일 읽은 내용)은 온디바이스 모델만 설명하고 이를 언급하지 않습니다. 동일하게 동작한다고 가정하기 전에 사용 중인 플랫폼 빌드가 어떤 모드를 제공하는지 확인하세요.
+- 아니요. 온디바이스 모드에서 Liquid Apollo는 다운로드 후 Liquid AI의 소형 모델을 완전히 오프라인으로 실행합니다. 하지만 같은 앱에는 OpenRouter 클라우드 모드와 커스텀 백엔드 모드도 있으며, 둘 다 인터넷 또는 네트워크 연결이 필요합니다. 오프라인으로 동작하는 것은 온디바이스 모드뿐입니다.
+- LEAP(Liquid Edge-AI Platform)는 휴대폰 등 엣지 기기에서 소형 언어 모델을 실행하기 위한 Liquid AI의 개발자용 SDK였습니다. Liquid AI 문서(2026년 12월 23일 읽은 내용)는 LEAP SDK를 지원 중단으로 표시하고 새 프로젝트에는 llama.cpp를 안내하지만, Liquid Apollo의 스토어 페이지는 여전히 로컬 모델 지원을 "powered by LEAP"라고 설명합니다.
+- 버전 2.3.0(2026년 11월 2일) App Store 릴리스 노트에 따르면 Apollo 2.3은 Liquid AI의 최신 세대 온디바이스 모델인 LFM3를 제공합니다. 앱 안의 목록에 어떤 크기가 나오는지는 PromptQuorum이 확인하지 않았습니다. 이전 버전은 LFM2 모델(350M, 700M, 1.2B, 2.6B 파라미터)을 제공했고, Liquid AI의 지원 중단 페이지는 지금 이들이 대체되었다고 표시합니다.
+- 앱에 본인의 OpenRouter API 키를 붙여 넣어 인터넷으로 GPT-6.2 Sol이나 Llama 4 Scout(Llama 4 Community License Agreement에 따른 오픈 웨이트 모델) 같은 호스팅 모델에 접속하는 모드입니다. 인터넷 연결이 필요하며 Liquid AI 자체의 온디바이스 모델과는 무관합니다.
+- Liquid AI, Inc.이며, 온디바이스 모드에 쓰이는 LFM 모델도 개발합니다. 개인정보 처리방침에는 매사추세츠주 케임브리지 주소가 적혀 있고, 2025년 7월 15일 보도자료는 Aaron Ng가 디자인한 Liquid Apollo를 인수했다고 밝힙니다(둘 다 2026년 12월 23일 읽은 내용).
+- Liquid Apollo의 App Store 개인정보 라벨(개발사 신고)은 Liquid AI가 앱에서 데이터를 수집하지 않는다고 하고, Google Play의 데이터 보안 항목은 "No data collected"로 표시하며, 로컬 모드에는 계정이 필요 없습니다(모두 2026년 12월 23일 읽은 내용). 이 신고는 앱에 대한 것이지 OpenRouter나 자체 호스팅 백엔드에 대한 것이 아니며, 그곳에 데이터를 보내면 각자의 개인정보 처리 방식이 적용됩니다. PromptQuorum은 앱의 네트워크 트래픽을 감사하지 않았습니다.
+- 이상적이지 않습니다. Liquid Apollo의 OpenRouter 모드는 한 번도 켜지 않더라도 명시된 기능입니다. [Private LLM](/ko/power-local-llm/private-llm-review)은 App Store 설명(2026년 12월 23일 읽은 내용)에서 온디바이스 오프라인 사용을 설명하고 클라우드 모드는 언급하지 않으므로 이 조건에 더 맞을 수 있습니다. [Enclave AI](/ko/power-local-llm/enclave-ai-review)는 스토어 설명상 Pro 구독으로 선택형 클라우드 AI를 제공
+- LFM3 모델에는 어떤 라이선스가 적용되며 상업적 이용이 제한되나요?
+- LFM3-1.7B 모델 카드는 LFM Open License v1.0을 명시합니다. Liquid AI의 라이선스 본문(2026년 12월 23일 읽은 내용)에 따르면 이는 Apache 2.0을 기반으로 하며, 연 매출 1,000만 미국 달러 이상인 법인의 상업적 이용은 허용되지 않고 해당 법인은 sales@liquid.ai로 문의하도록 안내합니다. 연구 목적 이용과 자격을 갖춘 비영리 단체의 이용은 허용되며, 법인의 정의에는 지배·피지배·공동 지배 관계의 법인이 포함됩니다. 모델 가중치에 관한 내용이며 Apollo 앱 사용과는 무관하
+- Liquid Apollo는 일본어, 한국어, 독일어로 쓸 수 있나요?
+- 앱 화면은 영어만 지원합니다. App Store 페이지는 미국·일본·한국·독일 스토어에서 영어만 언어로 제공합니다(2026년 12월 23일 읽은 내용). LFM3-1.7B 모델 카드는 일본어, 한국어, 독일어를 포함해 16개 언어를 나열하므로 이 언어로 채팅하는 것은 모델이 밝힌 범위 안이지만, 출력 품질은 PromptQuorum이 시험하지 않았습니다. 같은 날 스토어 평점은 일본 48개 평가에서 5점 만점에 4.5점, 한국 9개 평가에서 4.4점, 독일 96개 평가에서 4.4점입니다.
+- Liquid Apollo는 마지막으로 언제 업데이트되었나요?
+- Google Play에는 2026년 12월 22일에 업데이트된 것으로 표시되고, App Store에는 2026년 12월 21일 출시된 버전 2.3.5가 올라와 있습니다(둘 다 2026년 12월 23일 읽은 내용). 이 페이지 날짜로부터 3개월이 지나지 않았으므로 개발 중단 경고는 해당하지 않으며, LFM3를 도입한 버전 2.3.0은 2026년 11월 2일이었습니다.
+- Liquid Apollo는 하이브리드 앱이며, App Store 설명도 OpenRouter와 커스텀 백엔드 모드를 기능으로 명시해 이를 밝힙니다. 온디바이스 모드는 Liquid AI의 소형 모델을 무료로 오프라인 실행하는 방법이고, 릴리스 노트에 따르면 이제 LFM3 세대이며 앱은 2026년 12월 21일과 22일에 업데이트되었습니다. 남은 쟁점도 있습니다. 스토어 페이지가 여전히 언급하는 LEAP SDK를 Liquid AI 문서는 지원 중단으로 표시하고, 현재 빌드가 어떤 엔진을 쓰는지는 PromptQuorum이 찾지 못했으며, 
+- [App Store의 Liquid Apollo](https://apps.apple.com/kr/app/liquid-apollo/id6448019325) — 버전 2.3.5, 릴리스 노트, 평점, 가격, 플랫폼 요구 사항, 개인정보 라벨, 앱 설명 전문(2026년 12월 23일 읽은 내용).
+- [Google Play의 Liquid Apollo](https://play.google.com/store/apps/details?id=ai.liquid.chatapp&hl=ko) — Android 제공 여부, 최종 업데이트 날짜(2026년 12월 22일), 데이터 보안 항목(2026년 12월 23일 읽은 내용).
+- [Liquid AI](https://www.liquid.ai/) — 회사 사이트(2026년 12월 23일 읽은 내용).
+- [LEAP SDK 개요](https://docs.liquid.ai/deployment/on-device/sdk/overview) — LEAP SDK를 지원 중단으로 표시하는 Liquid AI 문서(2026년 12월 23일 읽은 내용).
+- [Liquid AI Launches LEAP and Liquid Apollo](https://www.liquid.ai/press/liquid-ai-launches-leap-and-apollo-a-new-era-for-edge-ai-deployment-begins) — Liquid Apollo 인수를 포함한 Liquid AI의 2025년 7월 15일 보도자료(2026년 12월 23일 읽은 내용).
+- [Liquid AI 개인정보 처리방침](https://www.liquid.ai/privacy-policy) — Liquid AI 서비스의 데이터 처리 안내(최종 업데이트 2026년 9월 30일, 2026년 12월 23일 읽은 내용).
+- [OpenRouter](https://openrouter.ai/) — Liquid Apollo의 OpenRouter 모드가 연결되는 서드파티 서비스, 모델 페이지 포함(2026년 12월 23일 읽은 내용).
+- [LFM3 발표](https://www.liquid.ai/blog/lfm3) — 모델 계열, 벤치마크 비교, 크기 관련 설명을 담은 Liquid AI의 2026년 10월 27일 글(2026년 12월 23일 읽은 내용).
+- [LFM3-1.7B 모델 카드](https://huggingface.co/LiquidAI/LFM3-1.7B) — 라이선스 이름, 지원 언어, 명시된 한계(2026년 12월 23일 읽은 내용).
+- [LFM Open License](https://www.liquid.ai/lfm-license) — 연 매출 기준을 포함한 라이선스 본문(2026년 12월 23일 읽은 내용).
+- [Liquid AI 지원 중단 페이지](https://docs.liquid.ai/lfm/help/deprecations) — 지원 중단된 LFM2 모델과 대체 모델(2026년 12월 23일 읽은 내용).
+- [Liquid AI 이용약관](https://www.liquid.ai/terms-conditions) — 약관에 표기된 법인(최종 업데이트 2026년 9월 30일, 2026년 12월 23일 읽은 내용).
+- [Private LLM](https://apps.apple.com/kr/app/id6448106860), [Layla](https://apps.apple.com/kr/app/id6456886656), [Enclave AI](https://apps.apple.com/kr/app/id6476614556), [Arbiter](https://apps.apple.com/kr/app/id6747954532)의 App Store 페이지 — 비교 표의 가격과 클라우드 기능 설명(2026년 12월 23일 읽은 내용).
+- [Private LLM 분석](/ko/power-local-llm/private-llm-review) — App Store 설명에 클라우드 모드가 언급되지 않은 온디바이스 대안.
+- [Enclave AI 분석](/ko/power-local-llm/enclave-ai-review) — 스토어 설명상 Pro 구독으로 선택형 클라우드 AI를 제공하는 무료 Apple 앱.

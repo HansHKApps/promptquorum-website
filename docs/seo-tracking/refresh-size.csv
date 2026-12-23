@@ -1542,6 +1542,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch5,/power-local-llm/oleafly-review,3119,4032,1003,90,32.2,2.9,6,13f980f41,2efdebc02
 2026-12-23,hubs,/power-local-llm,20639,23894,9854,6599,47.7,32.0,5,ff3a97835,9076e0179
 2026-12-23,hubs,/prompt-bites,6202,6686,1596,1112,25.7,17.9,1,ff3a97835,b53eec04e
+2026-12-23,batch5,https://www.promptquorum.com/power-local-llm/liquid-apollo-review,5343,6502,2363,1204,44.2,22.5,4,242c992bd,53efb0ce8
 2026-12-23,batch5,/power-local-llm/nanobrowser-review,2658,3477,1103,284,41.5,10.7,2,a9afc6638,ed5aeee8a
 2026-12-23,batch5,/power-local-llm/libretranslate-review,2626,3543,1151,234,43.8,8.9,2,e3d76bedd,1beae8de7
 2026-12-23,batch5,/power-local-llm/runpod-review,3872,4639,1295,528,33.4,13.6,4,a9afc6638,474b03046

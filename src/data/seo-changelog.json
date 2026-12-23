@@ -132883,5 +132883,165 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "1d4ed4b2-a9e1-4a37-bca1-cc5ddd5cbdc6",
+    "slug": "/power-local-llm/liquid-apollo-review",
+    "date": "2026-12-23T11:44:35.775Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Liquid Apollo Review: On-Device LFM2 Chat, Plus Optional Cloud",
+        "new": "Liquid Apollo Review: On-Device Liquid AI Models, Plus Optional Cloud"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Liquid Apollo Review: Local + Cloud AI Chat App",
+        "new": "Liquid Apollo App Review: What Is Local, What Is Not"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Liquid Apollo review 2026: a free hybrid app running Liquid AI\\'s on-device LFM2 models via LEAP, plus optional OpenRouter cloud access and self-hosted backend support. What is local, what is not.",
+        "new": "Liquid Apollo app review: a free hybrid app with on-device Liquid AI models, optional OpenRouter cloud access and self-hosted backends. What stays local."
+      },
+      {
+        "field": "de.title",
+        "old": "Liquid Apollo Review: On-Device-LFM2-Chat, plus optionale Cloud",
+        "new": "Liquid Apollo Rezension: On-Device-Modelle von Liquid AI, plus optionale Cloud"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Liquid Apollo Review: Lokal- und Cloud-KI-App",
+        "new": "Liquid Apollo Rezension: Was lokal läuft, was nicht"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Liquid Apollo Review 2026: kostenlose Hybrid-App mit Liquid AIs On-Device-LFM2-Modellen über LEAP, plus optionalem OpenRouter-Cloud-Zugriff und Custom-Backend-Support. Was ist wirklich lokal.",
+        "new": "Liquid Apollo Rezension: kostenlose Hybrid-App mit On-Device-Modellen von Liquid AI, optionalem OpenRouter-Zugriff und eigenen Backends. Was lokal bleibt."
+      },
+      {
+        "field": "fr.title",
+        "old": "Liquid Apollo Review: Chat LFM2 local, plus cloud en option",
+        "new": "Avis sur Liquid Apollo : modèles Liquid AI sur l\\'appareil, plus cloud optionnel"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Liquid Apollo Review: app IA locale et cloud",
+        "new": "Avis sur Liquid Apollo : ce qui est vraiment local"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Liquid Apollo review 2026 : app hybride gratuite exécutant les modèles LFM2 de Liquid AI sur l\\'appareil via LEAP, plus accès cloud OpenRouter optionnel et support de backend auto-hébergé. Ce qui est local, ce qui ne l\\'est pas.",
+        "new": "Avis sur Liquid Apollo : appli hybride gratuite avec modèles Liquid AI sur l\\'appareil, cloud OpenRouter optionnel et backends perso. Ce qui reste local."
+      },
+      {
+        "field": "es.title",
+        "old": "Liquid Apollo Review: Chat LFM2 local, más nube opcional",
+        "new": "Reseña de Liquid Apollo: modelos de Liquid AI en el dispositivo, más nube opcional"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Liquid Apollo Review: app IA local y en la nube",
+        "new": "Reseña de la app Liquid Apollo: qué es local y qué no"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Liquid Apollo review 2026: app híbrida gratuita que ejecuta los modelos LFM2 de Liquid AI en el dispositivo vía LEAP, más acceso opcional a la nube con OpenRouter y soporte de backend autoalojado. Qué es local y qué no.",
+        "new": "Reseña de Liquid Apollo: app híbrida gratuita con modelos de Liquid AI en el dispositivo, nube OpenRouter opcional y backends propios. Qué queda en local."
+      },
+      {
+        "field": "pt.title",
+        "old": "Liquid Apollo Review: Chat LFM2 local, mais nuvem opcional",
+        "new": "Análise do Liquid Apollo: modelos da Liquid AI no dispositivo, mais nuvem opcional"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Liquid Apollo Review: app de IA local e na nuvem",
+        "new": "Análise do Liquid Apollo: o que é local e o que não é"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Liquid Apollo review 2026: app híbrido gratuito que roda os modelos LFM2 da Liquid AI no dispositivo via LEAP, além de acesso opcional à nuvem via OpenRouter e suporte a backend auto-hospedado. O que é local e o que não é.",
+        "new": "Análise do Liquid Apollo: app híbrido gratuito com modelos da Liquid AI no dispositivo, nuvem OpenRouter opcional e backends próprios. O que fica local."
+      },
+      {
+        "field": "ja.title",
+        "old": "Liquid Apollo レビュー：オンデバイスLFM2チャット、プラスオプションのクラウド",
+        "new": "Liquid Apollo の解説:端末内で動く Liquid AI モデルと、任意で使えるクラウド"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Liquid Apollo レビュー：ローカル+クラウドAIチャット",
+        "new": "Liquid Apollo 解説:どこまでがローカルか"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Liquid Apollo レビュー2026：LEAP経由でLiquid AIのLFM2モデルをオンデバイス実行する無料ハイブリッドアプリ。OpenRouterクラウドアクセスとセルフホストバックエンド対応もオプションで提供。何がローカルで何がそうでないか。",
+        "new": "Liquid Apolloの解説。Liquid AIのモデルを端末内で動かす無料のハイブリッドアプリで、OpenRouterのクラウドや自前サーバーにも接続できます。ローカルに残る範囲を整理します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Liquid Apollo 评测：本地LFM2聊天，附带可选云端",
+        "new": "Liquid Apollo 点评：设备端 Liquid AI 模型，另可选云端"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Liquid Apollo 评测：本地+云端AI聊天应用",
+        "new": "Liquid Apollo 点评：哪些本地运行，哪些不是"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Liquid Apollo 评测2026：一款免费混合应用，通过LEAP在设备端运行Liquid AI的LFM2模型，同时提供可选的OpenRouter云端访问和自托管后端支持。哪些是本地的，哪些不是。",
+        "new": "Liquid Apollo点评：免费混合应用，可在设备上运行Liquid AI模型，也可选择通过OpenRouter访问云端模型或连接自托管后端。说明哪些内容留在本地。"
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Liquid Apollo: محادثة LFM2 محلية، بالإضافة إلى سحابة اختيارية",
+        "new": "مراجعة Liquid Apollo: نماذج Liquid AI على الجهاز مع سحابة اختيارية"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Liquid Apollo: تطبيق ذكاء اصطناعي محلي وسحابي",
+        "new": "مراجعة تطبيق Liquid Apollo: ما يعمل محلياً وما لا يعمل"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Liquid Apollo 2026: تطبيق هجين مجاني يشغّل نماذج LFM2 من Liquid AI على الجهاز عبر LEAP، بالإضافة إلى وصول سحابي اختياري عبر OpenRouter ودعم للخوادم المستضافة ذاتياً. ما هو محلي وما ليس كذلك.",
+        "new": "مراجعة Liquid Apollo: تطبيق مجاني هجين يشغّل نماذج Liquid AI على الجهاز، مع وصول اختياري إلى OpenRouter وخوادم مستضافة ذاتياً. ما الذي يبقى محلياً."
+      },
+      {
+        "field": "ko.title",
+        "old": "Liquid Apollo 리뷰: 온디바이스 LFM2 채팅, 선택적 클라우드도 지원",
+        "new": "Liquid Apollo 분석: 기기에서 실행되는 Liquid AI 모델과 선택형 클라우드"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Liquid Apollo 리뷰: 로컬+클라우드 AI 채팅 앱",
+        "new": "Liquid Apollo 분석: 로컬로 동작하는 것과 아닌 것"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Liquid Apollo 리뷰 2026: LEAP을 통해 Liquid AI의 LFM2 모델을 온디바이스에서 실행하는 무료 하이브리드 앱. OpenRouter 클라우드 접속과 자체 호스팅 백엔드 지원도 제공. 무엇이 로컬이고 무엇이 아닌지.",
+        "new": "Liquid Apollo 분석: Liquid AI 모델을 기기에서 실행하는 무료 하이브리드 앱입니다. OpenRouter 클라우드와 자체 호스팅 서버도 쓸 수 있습니다. 로컬 범위를 정리했습니다."
+      }
+    ],
+    "reason": "Refresh: LFM3 (2.3.5), acquisition, licence, language and local-price FAQs, meta budgets, 9 heroes",
+    "queries": [
+      "liquid apollo",
+      "apollo liquid",
+      "apollo liquid ai",
+      "liquid ai apollo",
+      "liquid apollo ai",
+      "liquid apollo app",
+      "liquid ai app"
+    ],
+    "baseline": {
+      "position": 7.37,
+      "impressions": 602,
+      "clicks": 4,
+      "ctr": 0.006644518272425249,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
