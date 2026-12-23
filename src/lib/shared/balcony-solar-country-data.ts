@@ -23,7 +23,8 @@
  */
 
 export type LegalStatus =
-  | 'Explicitly legal — dedicated simplified regime'
+  | 'Simplified regime per ADAC (read 2026-11-20)'
+  | 'Simplified regime per Portuguese govt release (2026-06-24)'
   | 'Legal — falls under general solar rules, no dedicated carve-out'
   | 'No plug-in-specific regime in BOE text (read 2026-12-23)'
   | 'Unregulated / nascent — no explicit permission or prohibition'
@@ -249,9 +250,9 @@ export const COUNTRY_DATA: CountryEntry[] = [
   {
     country: 'Germany',
     code: 'de',
-    legalStatus: 'Explicitly legal — dedicated simplified regime',
+    legalStatus: 'Simplified regime per ADAC (read 2026-11-20)',
     legalStatusNote:
-      'Independently re-verified 2026-07-02 against primary legal text (superseding the earlier reference-market flag). § 8 EEG 2023 (gesetze-im-internet.de) is the governing statute for "Steckersolargeräte." Standard plug-in units (no integrated battery) qualify for the full simplified regime described below; storage-equipped balcony systems remain OUTSIDE this simplified regime and are registered with the grid operator (Netzbetreiber) as well as in MaStR; per the Verbraucherzentrale (checked 2026-11-20) VDE-AR-N 4105 offers a simplified self-filed procedure (form F.1.2) up to 800W, but not every operator accepts it yet and operators may keep the earlier rule version until 1 March 2027 — a material caveat for any BSOL-08/09 content that discusses battery-equipped kits in a German context.',
+      'Read on 2026-07-02 in § 8 EEG 2023 (gesetze-im-internet.de), superseding the earlier reference-market flag. § 8 EEG 2023 is the governing statute for "Steckersolargeräte." Standard plug-in units (no integrated battery) qualify for the full simplified regime described below; storage-equipped balcony systems remain OUTSIDE this simplified regime and are registered with the grid operator (Netzbetreiber) as well as in MaStR; per the Verbraucherzentrale (read 2026-11-20) VDE-AR-N 4105 offers a simplified self-filed procedure (form F.1.2) up to 800W, but not every operator accepts it yet and operators may keep the earlier rule version until 1 March 2027 — a material caveat for any BSOL-08/09 content that discusses battery-equipped kits in a German context.',
     powerLimitW: 800,
     powerLimitNote:
       '800 VA inverter AC output cap, unchanged since the May 2024 Solarpaket I reform. Now dually anchored in two sources: § 8 EEG 2023 (legal ceiling) and DIN VDE V 0126-95 (technical/safety product standard, effective 2025-12-01 — the first dedicated EU product standard for plug-in solar devices). Confirmed current, no further change since 2024.',
@@ -309,7 +310,7 @@ export const COUNTRY_DATA: CountryEntry[] = [
   {
     country: 'Portugal',
     code: 'pt',
-    legalStatus: 'Explicitly legal — dedicated simplified regime',
+    legalStatus: 'Simplified regime per Portuguese govt release (2026-06-24)',
     legalStatusNote:
       'Decreto-Lei n.º 15/2022 (14 Jan 2022) governs UPAC self-consumption units; plug-in kits are treated as UPAC but the law\'s lowest power tier functions as a de facto simplified regime for them. Updated 2026-11-20: Decreto-Lei n.º 130/2026 (published 29 Jun 2026, in force 60 days later, i.e. 28 Aug 2026) raises that tier from 700W to 800W for systems with no grid injection (Portuguese government announcement 24 Jun 2026; CMS Portugal note for publication/entry-into-force dates). The 800W figure is taken from the government press release, not from the decree text itself.',
     powerLimitW: 800,

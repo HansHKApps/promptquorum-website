@@ -134057,5 +134057,61 @@
     "reason": "trim over-budget seoTitle",
     "baseline": null,
     "deployedAt": null
+  },
+  {
+    "id": "25296149-b7d7-4f16-97b5-fdcc636cdcdf",
+    "slug": "balcony-solar/best-balcony-solar-kits-2026",
+    "date": "2026-12-23T15:28:11.087Z",
+    "fields": [
+      {
+        "field": "es.metaDescription",
+        "old": "Kit solar de balcón en EE. UU. (2026): comparamos placas solares enchufables por precio con fecha, control local, batería y disponibilidad por estado.",
+        "new": "Kit solar de balcón en EE. UU. (2026): comparativa de kits enchufables por precio con fecha de lectura, control local, batería y disponibilidad por estado."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Kits solares de varanda nos EUA em 2026: compare preços com data de verificação, controle local, opções com bateria e disponibilidade em cada estado.",
+        "new": "Kits solares de varanda nos EUA em 2026: compare preços com data de leitura, controle local, opções com bateria e disponibilidade em cada estado."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "قارن أطقم الطاقة الشمسية للشرفة في الولايات المتحدة لعام 2026: أسعار بتاريخ التحقق، والتحكم المحلي، والبطاريات، والتوفر والقيود القانونية بكل ولاية.",
+        "new": "قارن أطقم الطاقة الشمسية للشرفة في الولايات المتحدة لعام 2026: أسعار مؤرخة، والتحكم المحلي، والبطاريات، والتوفر والقيود القانونية بكل ولاية."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年におすすめのバルコニーソーラーキットを、価格・ローカル制御対応・現在の米国州別入手可能性で比較。価格と法的制限は確認日付きで掲載しています。",
+        "new": "2026年におすすめのバルコニーソーラーキットを、価格・ローカル制御対応・現在の米国州別入手可能性で比較。価格と法的制限は読み取り日付きで掲載しています。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "对比2026年美国市场的阳台光伏套装:附核查日期的价格、本地控制支持、带电池储能的选项、目前各州能否购买与安装,以及各州插电式光伏的主要法律限制和生效情况。",
+        "new": "对比2026年美国市场的阳台光伏套装:附读取日期的价格、本地控制支持、带电池储能的选项、目前各州能否购买与安装,以及各州插电式光伏的主要法律限制和生效情况。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 최고의 발코니 태양광 키트를 가격, 로컬 제어 지원, 현재 미국 주별 구매 가능 여부를 기준으로 비교했습니다——가격 및 법적 제한은 확인 날짜와 함께 제시합니다.",
+        "new": "2026년 최고의 발코니 태양광 키트를 가격, 로컬 제어 지원, 현재 미국 주별 구매 가능 여부를 기준으로 비교했습니다——가격 및 법적 제한은 읽은 날짜와 함께 제시합니다."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk Sets für die USA 2026 im Vergleich: Preise mit Prüfdatum, lokale Steuerung, Speicher und Verfügbarkeit je Bundesstaat mit Rechtslage.",
+        "new": "Balkonkraftwerk Sets für die USA 2026 im Vergleich: Preise mit Lesedatum, lokale Steuerung, Speicher und Verfügbarkeit je Bundesstaat mit Rechtslage."
+      }
+    ],
+    "reason": "replace verified/we wording in metaDescription with read-form (DE/ES/PT/AR/JA/ZH/KO)",
+    "queries": [
+      "best balcony solar",
+      "balcony solar kit",
+      "best balcony solar system"
+    ],
+    "baseline": {
+      "position": 8.41,
+      "impressions": 4372,
+      "clicks": 66,
+      "ctr": 0.015096065873741994,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

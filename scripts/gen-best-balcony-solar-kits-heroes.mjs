@@ -31,13 +31,15 @@ const HL = {
   ar: ['طقم APsystems EZ1 هو الخيار الأول', 'نفد STREAM Ultra دون موعد لإعادة التوفير', 'تحقق أولًا من قانون ولايتك'],
   ko: ['1순위: EZ1 키트', 'STREAM Ultra: 품절', '먼저 주 법률 확인'],
 }
+// KO: forced line break so the headline does not split the word "플러그인" across lines
+const TITLE_BREAK = { ko: (t) => t.replace(': ', ':\n') }
 const only = process.env.LANGS ? process.env.LANGS.split(',') : null
 let generated = 0
 for (const lang of Object.keys(HL)) {
   if (only && !only.includes(lang)) continue
   // AR: a colon in the title lands at the start of the RTL line, so the hero uses a dash instead
   const title = stripMd(article[lang].title)
-  const spec = { lang, title: lang === 'ar' ? title.replace(/\s*:\s*/, ' — ') : title, highlights: HL[lang] }
+  const spec = { lang, title: lang === 'ar' ? title.replace(/\s*:\s*/, ' — ') : TITLE_BREAK[lang] ? TITLE_BREAK[lang](title) : title, highlights: HL[lang] }
   try {
     const res = await fetch(`${BASE}/api/hero-image`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(spec) })
     if (!res.ok) throw new Error(`HTTP ${res.status}: ${await res.text()}`)

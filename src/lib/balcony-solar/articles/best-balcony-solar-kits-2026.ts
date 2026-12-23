@@ -24,11 +24,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'US buyers shopping for a complete balcony solar kit',
     primaryTerm: 'best balcony solar kits',
     targetKeywords: ['best balcony solar kits 2026', 'plug in solar kit', 'apsystems ez1 kit', 'ecoflow stream ultra', 'balcony solar kit with battery'],
-    leadAnswerBlock: '**The APsystems EZ1-LV-NA 1080W kit ($869 at last check, 2026-07-02) is PromptQuorum\'s top overall pick among the balcony solar kits it compared, for most US buyers — the vendor ships it nationally, but that is separate from whether connecting it is confirmed legal in your state: 10 US states had signed plug-in solar laws as of PromptQuorum\'s 2026-12-11 tracker check, several of them not yet in effect (check the state-by-state guide before buying).** Its EZ1 micro-inverter has a native local API, and APsystems states it is CSA-certified to UL 3700. Buyers wanting battery storage face a harder constraint: EcoFlow\'s STREAM Ultra has the largest storage capacity among the kits listed (1.92–11.52 kWh), but EcoFlow\'s own US page lists it as out of stock (PromptQuorum read no restock date on 23 December 2026) and names only a few states for plug-in installation.',
+    leadAnswerBlock: '**The APsystems EZ1-LV-NA 1080W kit ($869, last read on 2026-07-02) is PromptQuorum\'s top overall pick among the balcony solar kits it compared, for most US buyers — the vendor ships it nationally, but that is separate from whether connecting it is confirmed legal in your state: 10 US states had signed plug-in solar laws per press and tracker reports read on 2026-12-11, several of them not yet in effect (check the state-by-state guide before buying).** Its EZ1 micro-inverter has a native local API, and APsystems states it is CSA-certified to UL 3700. Buyers wanting battery storage face a harder constraint: EcoFlow\'s STREAM Ultra has the largest storage capacity among the kits listed (1.92–11.52 kWh), but EcoFlow\'s own US page lists it as out of stock (PromptQuorum read no restock date on 23 December 2026) and names only a few states for plug-in installation.',
     quickAnswerTop: {
       en: {
         question: 'What is the best balcony solar kit to buy right now?',
-        answer: 'For most US buyers, the APsystems EZ1-LV-NA 1080W kit ($869 at last check on ussolarsupplier.com, 2026-07-02) is the strongest overall pick — nationally shippable, and its EZ1 micro-inverter has a native local API. If you want battery storage, EcoFlow\'s STREAM Ultra has the largest storage capacity among the kits listed (1.92–11.52 kWh), but EcoFlow\'s US page currently lists it as out of stock and names only a few states for plug-in installation. No sub-$400 kit was verifiably found to include a fully certified micro-inverter — treat very cheap complete kits with caution.',
+        answer: 'For most US buyers, the APsystems EZ1-LV-NA 1080W kit ($869, last read on ussolarsupplier.com on 2026-07-02) is the strongest overall pick — nationally shippable, and its EZ1 micro-inverter has a native local API. If you want battery storage, EcoFlow\'s STREAM Ultra has the largest storage capacity among the kits listed (1.92–11.52 kWh), but EcoFlow\'s US page currently lists it as out of stock and names only a few states for plug-in installation. No sub-$400 kit was verifiably found to include a fully certified micro-inverter — treat very cheap complete kits with caution.',
         bullets: [
           'Best overall: APsystems EZ1-LV-NA 1080W kit — $869, ships nationally with no purchase restriction (separate from whether your state confirms it legal to connect — check first)',
           'Best local-control: APsystems EZ1 micro-inverter — native local API and official-style Home Assistant integration',
@@ -75,7 +75,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-overall',
         title: 'Best Overall: APsystems EZ1-LV-NA 1080W Kit',
         content: [
-          '**The APsystems EZ1-LV-NA kit pairs two 540W Talesun bifacial panels with the EZ1-LV micro-inverter for $869 (down from $1,199 MSRP), sold and shipped from a US warehouse.** Because it uses the standalone microinverter route rather than a battery-storage unit, it isn\'t subject to the state-by-state storage restrictions that limit EcoFlow\'s comparable kit — a meaningful practical advantage while state legislation is still catching up across the country. The $869 price was checked on 2026-07-02 and could not be re-verified on 2026-11-20 because the retailer page was unreachable.',
+          '**The APsystems EZ1-LV-NA kit pairs two 540W Talesun bifacial panels with the EZ1-LV micro-inverter for $869 (down from $1,199 MSRP), sold and shipped from a US warehouse.** Because it uses the standalone microinverter route rather than a battery-storage unit, it isn\'t subject to the state-by-state storage restrictions that limit EcoFlow\'s comparable kit — a meaningful practical advantage while state legislation is still catching up across the country. PromptQuorum last read the $869 price on 2026-07-02; the retailer page was unreachable on 2026-11-20, so it has not been read again.',
         ],
         affiliateLinks: [
           { url: 'https://ussolarsupplier.com/products/1080w-plug-in-solar-kit-with-apsystems-ez1-microinverter-plug-in-home-solar-kit', productName: 'APsystems EZ1-LV-NA 1080W Kit', productCategory: 'Complete balcony solar kit', priceRange: '$869', label: 'Check current price' },
@@ -94,7 +94,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Best Budget',
         content: [
           '**PromptQuorum could not verify any complete kit under $400 that includes a certified micro-inverter.** The more defensible budget route is the APsystems EZ1 standalone micro-inverter at $325 (with free lower-48 shipping direct from APsystems), which you pair with your own compatible panels.',
-          'EcoFlow also sells a standalone STREAM Microinverter at $369 on sale, but its own product page states it is sold "only... within the state of Utah" under that state\'s specific legislation — not a nationally viable budget pick despite the attractive price. That price and restriction were checked on 2026-07-02 and have not been re-verified.',
+          'EcoFlow also sells a standalone STREAM Microinverter at $369 on sale, but its own product page states it is sold "only... within the state of Utah" under that state\'s specific legislation — not a nationally viable budget pick despite the attractive price. PromptQuorum read that price and restriction on 2026-07-02 and has not read them again.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'Micro-inverter', priceRange: '$325', label: 'Check current price' },
@@ -160,7 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Which balcony solar kit works best with Home Assistant?', a: 'Kits built around the APsystems EZ1 micro-inverter, which has a native local API and an official-style open-source Home Assistant integration requiring no cloud account.' },
           { q: 'Are balcony solar kit prices rising?', a: 'Not clearly. China removed a PV-component export VAT rebate effective April 1, 2026 and wholesale module prices jumped beforehand, but the OPIS benchmark for Chinese TOPCon modules eased from about $0.119/W to $0.108/W between April 7 and September 22. Retail kit prices were not verified market by market.' },
           { q: 'Can I add a battery to a panel-only kit later?', a: 'This depends on your micro-inverter and battery compatibility — check the specific product\'s expansion options before assuming a panel-only kit can be upgraded with storage later.' },
-          { q: 'Are these kits legal in every US state?', a: 'No — legality and wattage limits vary by state. As of PromptQuorum\'s 2026-12-11 tracker check, 10 states had signed plug-in solar laws (Utah, Maine, Maryland, Colorado, Vermont and Connecticut in effect; Virginia, California, New Hampshire and New Jersey signed but taking effect in 2027) and New York\'s bill was awaiting the governor then; it was vetoed on 2026-12-19. Confirm your state\'s current status before purchasing; see the state-by-state legal guide.' },
+          { q: 'Are these kits legal in every US state?', a: 'No — legality and wattage limits vary by state. Per press and tracker reports read on 2026-12-11, 10 states had signed plug-in solar laws (Utah, Maine, Maryland, Colorado, Vermont and Connecticut in effect; Virginia, California, New Hampshire and New Jersey signed but taking effect in 2027) and New York\'s bill was awaiting the governor then; it was vetoed on 2026-12-19. Confirm your state\'s current status before purchasing; see the state-by-state legal guide.' },
         ],
       },
     },
@@ -202,7 +202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Los Mejores Kits Solares de Balcón (2026): Sistemas Solares Enchufables Completos Comparados',
     seoTitle: 'Kit Solar de Balcón 2026: Placas Enchufables Comparadas',
     intro: 'Un kit solar de balcón completo incluye el panel (o paneles) y el microinversor, así que no tienes que buscar los componentes por separado. En Estados Unidos, la legalidad varía según el estado y actualmente limita qué kits realmente se pueden enviar a cada lugar — la disponibilidad, no solo el precio, es el primer filtro que importa.',
-    metaDescription: 'Kit solar de balcón en EE. UU. (2026): comparamos placas solares enchufables por precio con fecha, control local, batería y disponibilidad por estado.',
+    metaDescription: 'Kit solar de balcón en EE. UU. (2026): comparativa de kits enchufables por precio con fecha de lectura, control local, batería y disponibilidad por estado.',
     publishDate: '2026-07-02',
     dateModified: '2026-12-11',
     readTime: '10 min de lectura',
@@ -210,11 +210,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores en EE. UU. que buscan un kit solar de balcón completo',
     primaryTerm: 'best balcony solar kits',
     targetKeywords: ['mejores kits solares de balcón 2026', 'kit solar enchufable', 'kit apsystems ez1', 'ecoflow stream ultra', 'kit solar de balcón con batería'],
-    leadAnswerBlock: '**El kit APsystems EZ1-LV-NA de 1080W ($869 en la última comprobación, 2026-07-02) es la primera opción general de PromptQuorum entre los kits solares de balcón que comparó, para la mayoría de los compradores de EE. UU. — el vendedor lo envía a todo el país, pero eso es independiente de que conectarlo esté confirmado como legal en tu estado: 10 estados de EE. UU. habían firmado leyes de solar enchufable en la comprobación de PromptQuorum del 2026-12-11, varios todavía sin entrar en vigor (consulta la guía por estados antes de comprar).** Su microinversor EZ1 tiene una API local nativa, y APsystems indica que está certificado por CSA según UL 3700. Quienes quieren almacenamiento con batería se enfrentan a una restricción mayor: el STREAM Ultra de EcoFlow tiene la mayor capacidad de almacenamiento entre los kits listados (1.92–11.52 kWh), pero la propia página de EcoFlow en EE. UU. lo muestra agotado (PromptQuorum no leyó fecha de reposición el 23 de diciembre de 2026) y nombra solo unos pocos estados para la instalación enchufable.',
+    leadAnswerBlock: '**El kit APsystems EZ1-LV-NA de 1080W ($869, leído por última vez el 2026-07-02) es la primera opción general de PromptQuorum entre los kits solares de balcón que comparó, para la mayoría de los compradores de EE. UU. — el vendedor lo envía a todo el país, pero eso es independiente de que conectarlo esté confirmado como legal en tu estado: 10 estados de EE. UU. habían firmado leyes de solar enchufable según informes de prensa y de seguimiento leídos el 2026-12-11, varios todavía sin entrar en vigor (consulta la guía por estados antes de comprar).** Su microinversor EZ1 tiene una API local nativa, y APsystems indica que está certificado por CSA según UL 3700. Quienes quieren almacenamiento con batería se enfrentan a una restricción mayor: el STREAM Ultra de EcoFlow tiene la mayor capacidad de almacenamiento entre los kits listados (1.92–11.52 kWh), pero la propia página de EcoFlow en EE. UU. lo muestra agotado (PromptQuorum no leyó fecha de reposición el 23 de diciembre de 2026) y nombra solo unos pocos estados para la instalación enchufable.',
     quickAnswerTop: {
       es: {
         question: '¿Cuál es el mejor kit solar de balcón para comprar ahora mismo?',
-        answer: 'Para la mayoría de los compradores de EE. UU., el kit APsystems EZ1-LV-NA de 1080W ($869 en la última comprobación en ussolarsupplier.com, 2026-07-02) es la mejor opción general — se envía a todo el país, y su microinversor EZ1 tiene una API local nativa. Si quieres almacenamiento con batería, el STREAM Ultra de EcoFlow tiene la mayor capacidad de almacenamiento entre los kits listados (1.92–11.52 kWh), pero la página de EcoFlow en EE. UU. lo muestra ahora agotado y nombra solo unos pocos estados para la instalación enchufable. No se pudo verificar ningún kit de menos de $400 que incluya un microinversor plenamente certificado — ten cuidado con los kits completos muy baratos.',
+        answer: 'Para la mayoría de los compradores de EE. UU., el kit APsystems EZ1-LV-NA de 1080W ($869, leído por última vez el 2026-07-02 en ussolarsupplier.com) es la mejor opción general — se envía a todo el país, y su microinversor EZ1 tiene una API local nativa. Si quieres almacenamiento con batería, el STREAM Ultra de EcoFlow tiene la mayor capacidad de almacenamiento entre los kits listados (1.92–11.52 kWh), pero la página de EcoFlow en EE. UU. lo muestra ahora agotado y nombra solo unos pocos estados para la instalación enchufable. No se pudo verificar ningún kit de menos de $400 que incluya un microinversor plenamente certificado — ten cuidado con los kits completos muy baratos.',
         bullets: [
           'Mejor en general: kit APsystems EZ1-LV-NA de 1080W — $869, se envía a nivel nacional sin restricción de compra (distinto de si tu estado confirma que es legal conectarlo — verifica primero)',
           'Mejor control local: microinversor APsystems EZ1 — API local nativa e integración con Home Assistant de estilo oficial',
@@ -261,7 +261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-overall',
         title: 'El Mejor en General: Kit APsystems EZ1-LV-NA de 1080W',
         content: [
-          '**El kit APsystems EZ1-LV-NA combina dos paneles bifaciales Talesun de 540W con el microinversor EZ1-LV por $869 (rebajado desde $1,199 de PVP), vendido y enviado desde un almacén en EE. UU.** Como usa la ruta del microinversor independiente en lugar de una unidad de almacenamiento con batería, no está sujeto a las restricciones estado por estado sobre almacenamiento que limitan al kit comparable de EcoFlow — una ventaja práctica importante mientras la legislación estatal todavía se pone al día en todo el país. El precio de $869 se comprobó el 2026-07-02 y no pudo volver a verificarse el 2026-11-20 porque la página del minorista no estaba accesible.',
+          '**El kit APsystems EZ1-LV-NA combina dos paneles bifaciales Talesun de 540W con el microinversor EZ1-LV por $869 (rebajado desde $1,199 de PVP), vendido y enviado desde un almacén en EE. UU.** Como usa la ruta del microinversor independiente en lugar de una unidad de almacenamiento con batería, no está sujeto a las restricciones estado por estado sobre almacenamiento que limitan al kit comparable de EcoFlow — una ventaja práctica importante mientras la legislación estatal todavía se pone al día en todo el país. PromptQuorum leyó el precio de $869 por última vez el 2026-07-02; la página del minorista no estaba accesible el 2026-11-20, así que no se ha vuelto a leer.',
         ],
         affiliateLinks: [
           { url: 'https://ussolarsupplier.com/products/1080w-plug-in-solar-kit-with-apsystems-ez1-microinverter-plug-in-home-solar-kit', productName: 'APsystems EZ1-LV-NA 1080W Kit', productCategory: 'Kit solar de balcón completo', priceRange: '$869', label: 'Ver precio actual' },
@@ -280,7 +280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Mejor Opción Económica',
         content: [
           '**PromptQuorum no pudo verificar ningún kit completo por debajo de $400 que incluya un microinversor certificado.** La ruta económica más defendible es el microinversor independiente APsystems EZ1 a $325 (con envío gratuito a los 48 estados continentales directamente desde APsystems), que se combina con tus propios paneles compatibles.',
-          'EcoFlow también vende un microinversor STREAM independiente a $369 en oferta, pero la propia página del producto indica que se vende "solo... dentro del estado de Utah" bajo la legislación específica de ese estado — no es una opción económica viable a nivel nacional a pesar del precio atractivo. Ese precio y esa restricción se comprobaron el 2026-07-02 y no se han vuelto a verificar.',
+          'EcoFlow también vende un microinversor STREAM independiente a $369 en oferta, pero la propia página del producto indica que se vende "solo... dentro del estado de Utah" bajo la legislación específica de ese estado — no es una opción económica viable a nivel nacional a pesar del precio atractivo. PromptQuorum leyó ese precio y esa restricción el 2026-07-02 y no los ha vuelto a leer.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'Microinversor', priceRange: '$325', label: 'Ver precio actual' },
@@ -346,7 +346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué kit solar de balcón funciona mejor con Home Assistant?', a: 'Los kits construidos alrededor del microinversor APsystems EZ1, que tiene una API local nativa y una integración de Home Assistant de código abierto y estilo oficial que no requiere cuenta en la nube.' },
           { q: '¿Están subiendo los precios de los kits solares de balcón?', a: 'No está claro. China eliminó el reembolso del IVA de exportación de componentes fotovoltaicos el 1 de abril de 2026 y los precios mayoristas de los módulos subieron antes, pero el índice OPIS de módulos TOPCon chinos bajó de unos $0.119/W a $0.108/W entre el 7 de abril y el 22 de septiembre. Los precios minoristas de los kits no se verificaron mercado por mercado.' },
           { q: '¿Puedo añadir una batería a un kit de solo paneles más adelante?', a: 'Esto depende de la compatibilidad de tu microinversor y batería — verifica las opciones de expansión del producto específico antes de asumir que un kit de solo paneles se puede actualizar con almacenamiento más adelante.' },
-          { q: '¿Son legales estos kits en todos los estados de EE. UU.?', a: 'No — la legalidad y los límites de potencia varían según el estado. En la comprobación de PromptQuorum del 2026-12-11, 10 estados habían firmado leyes de solar enchufable (Utah, Maine, Maryland, Colorado, Vermont y Connecticut en vigor; Virginia, California, New Hampshire y Nueva Jersey firmadas pero con efecto en 2027) y el proyecto de Nueva York esperaba entonces a la gobernadora; fue vetado el 2026-12-19. Confirma el estado actual de tu estado antes de comprar; consulta la guía legal por estados.' },
+          { q: '¿Son legales estos kits en todos los estados de EE. UU.?', a: 'No — la legalidad y los límites de potencia varían según el estado. Según informes de prensa y de seguimiento leídos el 2026-12-11, 10 estados habían firmado leyes de solar enchufable (Utah, Maine, Maryland, Colorado, Vermont y Connecticut en vigor; Virginia, California, New Hampshire y Nueva Jersey firmadas pero con efecto en 2027) y el proyecto de Nueva York esperaba entonces a la gobernadora; fue vetado el 2026-12-19. Confirma el estado actual de tu estado antes de comprar; consulta la guía legal por estados.' },
         ],
       },
     },
@@ -396,7 +396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Os Melhores Kits de Energia Solar para Varanda (2026): Sistemas Solares Plug-and-Play Completos Comparados',
     seoTitle: 'Melhores Kits de Energia Solar para Varanda 2026',
     intro: 'Um kit de energia solar para varanda completo já vem com o(s) painel(is) e o microinversor, então você não precisa buscar os componentes separadamente. A legalidade varia por estado nos EUA e atualmente limita quais kits realmente podem ser enviados para cada lugar — a disponibilidade, não só o preço, é o primeiro filtro que importa.',
-    metaDescription: 'Kits solares de varanda nos EUA em 2026: compare preços com data de verificação, controle local, opções com bateria e disponibilidade em cada estado.',
+    metaDescription: 'Kits solares de varanda nos EUA em 2026: compare preços com data de leitura, controle local, opções com bateria e disponibilidade em cada estado.',
     publishDate: '2026-07-02',
     dateModified: '2026-12-11',
     readTime: '10 min de leitura',
@@ -404,11 +404,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores nos EUA em busca de um kit de energia solar para varanda completo',
     primaryTerm: 'best balcony solar kits',
     targetKeywords: ['melhores kits de energia solar para varanda 2026', 'kit solar plug-and-play', 'kit apsystems ez1', 'ecoflow stream ultra', 'kit solar de varanda com bateria'],
-    leadAnswerBlock: '**O kit APsystems EZ1-LV-NA de 1080W ($869 na última verificação, 2026-07-02) é a principal escolha geral da PromptQuorum entre os kits solares de varanda que comparou, para a maioria dos compradores dos EUA — o vendedor o envia para todo o país, mas isso é independente de a conexão estar confirmada como legal no seu estado: 10 estados americanos tinham assinado leis de solar plug-in na verificação da PromptQuorum de 2026-12-11, vários ainda sem vigência (consulte o guia por estados antes de comprar).** O microinversor EZ1 tem API local nativa, e a APsystems informa que ele é certificado pela CSA conforme a UL 3700. Quem quer armazenamento em bateria enfrenta uma restrição maior: o STREAM Ultra da EcoFlow tem a maior capacidade de armazenamento entre os kits listados (1.92–11.52 kWh), mas a própria página da EcoFlow nos EUA o mostra esgotado (a PromptQuorum não leu data de reposição em 23 de dezembro de 2026) e cita apenas poucos estados para a instalação plug-in.',
+    leadAnswerBlock: '**O kit APsystems EZ1-LV-NA de 1080W ($869, lido pela última vez em 2026-07-02) é a principal escolha geral da PromptQuorum entre os kits solares de varanda que comparou, para a maioria dos compradores dos EUA — o vendedor o envia para todo o país, mas isso é independente de a conexão estar confirmada como legal no seu estado: 10 estados americanos tinham assinado leis de solar plug-in segundo relatos da imprensa e de rastreadores lidos em 2026-12-11, vários ainda sem vigência (consulte o guia por estados antes de comprar).** O microinversor EZ1 tem API local nativa, e a APsystems informa que ele é certificado pela CSA conforme a UL 3700. Quem quer armazenamento em bateria enfrenta uma restrição maior: o STREAM Ultra da EcoFlow tem a maior capacidade de armazenamento entre os kits listados (1.92–11.52 kWh), mas a própria página da EcoFlow nos EUA o mostra esgotado (a PromptQuorum não leu data de reposição em 23 de dezembro de 2026) e cita apenas poucos estados para a instalação plug-in.',
     quickAnswerTop: {
       pt: {
         question: 'Qual é o melhor kit de energia solar para varanda para comprar agora?',
-        answer: 'Para a maioria dos compradores dos EUA, o kit APsystems EZ1-LV-NA de 1080W ($869 na última verificação em ussolarsupplier.com, 2026-07-02) é a melhor escolha geral — enviado para todo o país, e seu microinversor EZ1 tem API local nativa. Se você quer armazenamento em bateria, o STREAM Ultra da EcoFlow tem a maior capacidade de armazenamento entre os kits listados (1.92–11.52 kWh), mas a página da EcoFlow nos EUA o mostra atualmente esgotado e cita apenas poucos estados para a instalação plug-in. Nenhum kit abaixo de $400 pôde ser verificado como incluindo um microinversor totalmente certificado — tenha cuidado com kits completos muito baratos.',
+        answer: 'Para a maioria dos compradores dos EUA, o kit APsystems EZ1-LV-NA de 1080W ($869, lido pela última vez em 2026-07-02 em ussolarsupplier.com) é a melhor escolha geral — enviado para todo o país, e seu microinversor EZ1 tem API local nativa. Se você quer armazenamento em bateria, o STREAM Ultra da EcoFlow tem a maior capacidade de armazenamento entre os kits listados (1.92–11.52 kWh), mas a página da EcoFlow nos EUA o mostra atualmente esgotado e cita apenas poucos estados para a instalação plug-in. Nenhum kit abaixo de $400 pôde ser verificado como incluindo um microinversor totalmente certificado — tenha cuidado com kits completos muito baratos.',
         bullets: [
           'Melhor opção geral: kit APsystems EZ1-LV-NA de 1080W — $869, enviado nacionalmente sem restrição de compra (diferente de seu estado confirmar que é legal conectá-lo — confira antes)',
           'Melhor controle local: microinversor APsystems EZ1 — API local nativa e integração com o Home Assistant em estilo oficial',
@@ -455,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-overall',
         title: 'Melhor Opção Geral: Kit APsystems EZ1-LV-NA de 1080W',
         content: [
-          '**O kit APsystems EZ1-LV-NA combina dois painéis bifaciais Talesun de 540W com o microinversor EZ1-LV por $869 (reduzido de $1.199 de preço sugerido), vendido e enviado a partir de um armazém nos EUA.** Como usa a rota do microinversor avulso em vez de uma unidade de armazenamento em bateria, não está sujeito às restrições estaduais de armazenamento que limitam o kit equivalente da EcoFlow — uma vantagem prática relevante enquanto a legislação estadual ainda está se atualizando pelo país. O preço de $869 foi verificado em 2026-07-02 e não pôde ser reverificado em 2026-11-20 porque a página do varejista estava inacessível.',
+          '**O kit APsystems EZ1-LV-NA combina dois painéis bifaciais Talesun de 540W com o microinversor EZ1-LV por $869 (reduzido de $1.199 de preço sugerido), vendido e enviado a partir de um armazém nos EUA.** Como usa a rota do microinversor avulso em vez de uma unidade de armazenamento em bateria, não está sujeito às restrições estaduais de armazenamento que limitam o kit equivalente da EcoFlow — uma vantagem prática relevante enquanto a legislação estadual ainda está se atualizando pelo país. A PromptQuorum leu o preço de $869 pela última vez em 2026-07-02; a página do varejista estava inacessível em 2026-11-20, então ele não foi lido de novo.',
         ],
         affiliateLinks: [
           { url: 'https://ussolarsupplier.com/products/1080w-plug-in-solar-kit-with-apsystems-ez1-microinverter-plug-in-home-solar-kit', productName: 'APsystems EZ1-LV-NA 1080W Kit', productCategory: 'Kit solar de varanda completo', priceRange: '$869', label: 'Ver preço atual' },
@@ -474,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Melhor Opção Econômica',
         content: [
           '**A PromptQuorum não conseguiu verificar nenhum kit completo abaixo de $400 que inclua um microinversor certificado.** A rota econômica mais defensável é o microinversor avulso APsystems EZ1 por $325 (com frete grátis para os 48 estados contíguos direto da APsystems), que você combina com seus próprios painéis compatíveis.',
-          'A EcoFlow também vende um microinversor STREAM avulso por $369 em promoção, mas a própria página do produto informa que ele é vendido "somente... dentro do estado de Utah", sob a legislação específica daquele estado — não é uma opção econômica viável nacionalmente, apesar do preço atrativo. Esse preço e essa restrição foram verificados em 2026-07-02 e não foram reverificados.',
+          'A EcoFlow também vende um microinversor STREAM avulso por $369 em promoção, mas a própria página do produto informa que ele é vendido "somente... dentro do estado de Utah", sob a legislação específica daquele estado — não é uma opção econômica viável nacionalmente, apesar do preço atrativo. A PromptQuorum leu esse preço e essa restrição em 2026-07-02 e não os leu de novo.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'Microinversor', priceRange: '$325', label: 'Ver preço atual' },
@@ -540,7 +540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Qual kit de energia solar para varanda funciona melhor com o Home Assistant?', a: 'Kits construídos em torno do microinversor APsystems EZ1, que tem API local nativa e uma integração de código aberto para Home Assistant em estilo oficial que não exige conta na nuvem.' },
           { q: 'Os preços dos kits de energia solar para varanda estão subindo?', a: 'Não está claro. A China eliminou o reembolso do imposto de exportação de componentes fotovoltaicos em 1º de abril de 2026 e os preços de módulos no atacado subiram antes, mas o índice OPIS de módulos TOPCon chineses caiu de cerca de $0.119/W para $0.108/W entre 7 de abril e 22 de setembro. Os preços de varejo dos kits não foram verificados mercado a mercado.' },
           { q: 'Posso adicionar uma bateria a um kit apenas com painel depois?', a: 'Isso depende da compatibilidade do seu microinversor e da bateria — verifique as opções de expansão do produto específico antes de presumir que um kit apenas com painel pode ser atualizado com armazenamento depois.' },
-          { q: 'Esses kits são legais em todos os estados dos EUA?', a: 'Não — a legalidade e os limites de potência variam por estado. Na verificação da PromptQuorum de 2026-12-11, 10 estados tinham assinado leis de solar plug-in (Utah, Maine, Maryland, Colorado, Vermont e Connecticut em vigor; Virgínia, Califórnia, New Hampshire e Nova Jersey assinadas, mas com efeito em 2027) e o projeto de Nova York aguardava então a governadora; foi vetado em 2026-12-19. Confirme o status atual do seu estado antes de comprar; veja o guia jurídico por estados.' },
+          { q: 'Esses kits são legais em todos os estados dos EUA?', a: 'Não — a legalidade e os limites de potência variam por estado. Segundo relatos da imprensa e de rastreadores lidos em 2026-12-11, 10 estados tinham assinado leis de solar plug-in (Utah, Maine, Maryland, Colorado, Vermont e Connecticut em vigor; Virgínia, Califórnia, New Hampshire e Nova Jersey assinadas, mas com efeito em 2027) e o projeto de Nova York aguardava então a governadora; foi vetado em 2026-12-19. Confirme o status atual do seu estado antes de comprar; veja o guia jurídico por estados.' },
         ],
       },
     },
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'أفضل أطقم الطاقة الشمسية للشرفة (2026): مقارنة كاملة لأنظمة الطاقة الشمسية الجاهزة للتوصيل',
     seoTitle: 'أفضل أطقم الطاقة الشمسية للشرفة 2026 في أمريكا',
     intro: 'يجمع طقم الطاقة الشمسية الكامل للشرفة بين اللوح (أو الألواح) والعاكس الصغير (microinverter) بحيث لا تحتاج إلى شراء المكونات بشكل منفصل. تختلف القوانين حاليًا من ولاية إلى أخرى في الولايات المتحدة، وهذا يحدّ من الأطقم التي يمكن شحنها فعليًا إلى كل مكان — التوفر، وليس السعر فقط، هو أول معيار مهم.',
-    metaDescription: 'قارن أطقم الطاقة الشمسية للشرفة في الولايات المتحدة لعام 2026: أسعار بتاريخ التحقق، والتحكم المحلي، والبطاريات، والتوفر والقيود القانونية بكل ولاية.',
+    metaDescription: 'قارن أطقم الطاقة الشمسية للشرفة في الولايات المتحدة لعام 2026: أسعار مؤرخة، والتحكم المحلي، والبطاريات، والتوفر والقيود القانونية بكل ولاية.',
     publishDate: '2026-07-02',
     dateModified: '2026-12-11',
     readTime: '10 دقائق للقراءة',
@@ -598,15 +598,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'مشترون في الولايات المتحدة يبحثون عن طقم طاقة شمسية كامل للشرفة',
     primaryTerm: 'best balcony solar kits',
     targetKeywords: ['أفضل أطقم الطاقة الشمسية للشرفة 2026', 'طقم طاقة شمسية جاهز للتوصيل', 'طقم APsystems EZ1', 'EcoFlow STREAM Ultra', 'طقم طاقة شمسية للشرفة مع بطارية'],
-    leadAnswerBlock: '**يُعد طقم APsystems EZ1-LV-NA بقدرة 1080W (سعره $869 عند آخر فحص بتاريخ 2026-07-02) الخيار الأول لدى PromptQuorum بشكل عام بين أطقم الطاقة الشمسية للشرفة التي قارنتها لمعظم المشترين في الولايات المتحدة — يشحنه البائع إلى جميع أنحاء البلاد، لكن هذا منفصل عمّا إذا كان توصيله مؤكدًا قانونيًا في ولايتك: ففي فحص المتتبّع لدى PromptQuorum بتاريخ 2026-12-11 كانت 10 ولايات أمريكية قد وقّعت قوانين للطاقة الشمسية القابلة للتوصيل، وبعضها لم يدخل حيز التنفيذ بعد (راجع الدليل حسب الولايات قبل الشراء).** يمتلك عاكسه الصغير EZ1 واجهة برمجة تطبيقات محلية أصلية، وتذكر APsystems أنه حاصل على اعتماد CSA وفق UL 3700. يواجه من يريدون تخزين البطارية قيدًا أشد: STREAM Ultra من EcoFlow يملك أكبر سعة تخزين بين الأطقم المدرجة (1.92–11.52 kWh)، لكن صفحة EcoFlow الأمريكية نفسها تعرضه نافدًا من المخزون (لم تقرأ PromptQuorum موعدًا لإعادة التوفير في 23 ديسمبر 2026) ولا تذكر سوى عدد قليل من الولايات للتركيب القابل للتوصيل.',
+    leadAnswerBlock: '**يُعد طقم APsystems EZ1-LV-NA بقدرة 1080W (سعره $869، قُرئ آخر مرة في 2026-07-02) الخيار الأول لدى PromptQuorum بشكل عام بين أطقم الطاقة الشمسية للشرفة التي قارنتها لمعظم المشترين في الولايات المتحدة — يشحنه البائع إلى جميع أنحاء البلاد، لكن هذا منفصل عمّا إذا كان توصيله مؤكدًا قانونيًا في ولايتك: ففي تقارير الصحافة والمتتبّعات التي قُرئت في 2026-12-11 كانت 10 ولايات أمريكية قد وقّعت قوانين للطاقة الشمسية القابلة للتوصيل، وبعضها لم يدخل حيز التنفيذ بعد (راجع الدليل حسب الولايات قبل الشراء).** يمتلك عاكسه الصغير EZ1 واجهة برمجة تطبيقات محلية أصلية، وتذكر APsystems أنه حاصل على اعتماد CSA وفق UL 3700. يواجه من يريدون تخزين البطارية قيدًا أشد: STREAM Ultra من EcoFlow يملك أكبر سعة تخزين بين الأطقم المدرجة (1.92–11.52 kWh)، لكن صفحة EcoFlow الأمريكية نفسها تعرضه نافدًا من المخزون (لم تقرأ PromptQuorum موعدًا لإعادة التوفير في 23 ديسمبر 2026) ولا تذكر سوى عدد قليل من الولايات للتركيب القابل للتوصيل.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو أفضل طقم طاقة شمسية للشرفة يمكن شراؤه الآن؟',
-        answer: 'بالنسبة لمعظم المشترين في الولايات المتحدة، يُعد طقم APsystems EZ1-LV-NA بقدرة 1080W (سعره $869 عند آخر فحص على ussolarsupplier.com بتاريخ 2026-07-02) الخيار الأقوى بشكل عام — قابل للشحن إلى جميع أنحاء البلاد، ويمتلك عاكسه الصغير EZ1 واجهة برمجة تطبيقات محلية أصلية. وإذا أردت تخزين البطارية، فإن STREAM Ultra من EcoFlow يملك أكبر سعة تخزين بين الأطقم المدرجة (1.92–11.52 kWh)، لكن صفحة EcoFlow الأمريكية تعرضه حاليًا نافدًا من المخزون ولا تذكر سوى عدد قليل من الولايات للتركيب القابل للتوصيل. لم تتمكن PromptQuorum من التحقق من وجود أي طقم بأقل من $400 يتضمن عاكسًا صغيرًا معتمدًا بالكامل — تعامل بحذر مع الأطقم الكاملة الرخيصة جدًا.',
+        answer: 'بالنسبة لمعظم المشترين في الولايات المتحدة، يُعد طقم APsystems EZ1-LV-NA بقدرة 1080W (سعره $869، قُرئ آخر مرة في 2026-07-02 على ussolarsupplier.com) الخيار الأقوى بشكل عام — قابل للشحن إلى جميع أنحاء البلاد، ويمتلك عاكسه الصغير EZ1 واجهة برمجة تطبيقات محلية أصلية. وإذا أردت تخزين البطارية، فإن STREAM Ultra من EcoFlow يملك أكبر سعة تخزين بين الأطقم المدرجة (1.92–11.52 kWh)، لكن صفحة EcoFlow الأمريكية تعرضه حاليًا نافدًا من المخزون ولا تذكر سوى عدد قليل من الولايات للتركيب القابل للتوصيل. لم تتمكن PromptQuorum من التحقق من وجود أي طقم بأقل من $400 يتضمن عاكسًا صغيرًا معتمدًا بالكامل — تعامل بحذر مع الأطقم الكاملة الرخيصة جدًا.',
         bullets: [
           'الأفضل بشكل عام: طقم APsystems EZ1-LV-NA بقدرة 1080W — $869، يُشحن على مستوى البلاد دون قيود على الشراء (يختلف عن تأكيد ولايتك أنه قانوني لتوصيله — تحقق أولًا)',
           'أفضل تحكم محلي: عاكس APsystems EZ1 الصغير — واجهة برمجة تطبيقات محلية أصلية وتكامل شبه رسمي مع Home Assistant',
-          'الأفضل من حيث السعر: عاكس APsystems EZ1 المستقل ($325، يُستخدم مع ألواحك الخاصة) — لم نعثر على طقم كامل بسعر أقل من $400 معتمد بشكل موثَّق',
+          'الأفضل من حيث السعر: عاكس APsystems EZ1 المستقل ($325، يُستخدم مع ألواحك الخاصة) — لم تجد PromptQuorum طقمًا كاملًا بسعر أقل من $400 معتمدًا بشكل موثَّق',
           'الأفضل مع التخزين: EcoFlow STREAM Ultra — 1.92 kWh (قابل للتوسيع إلى 11.52 kWh)، السعر المعروض $1,399 في 2026-11-20 و$1,499 في 23 ديسمبر 2026 (وإعادة التوفير مذكورة حينها لشهر مارس 2027)، نافد من المخزون، ولم يُقرأ موعد لإعادة التوفير في 23 ديسمبر 2026',
           'UL 3700: تذكر APsystems أن جهاز EZ1 لديها حاصل على اعتماد CSA؛ ويُسوَّق HiFlow Pro من Hoymiles على أنه متوافق مع UL 3700، لكن تصحيحًا نشره موقع InsideEVs يفيد بأن UL Solutions لم تعتمده',
         ],
@@ -649,7 +649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-overall',
         title: 'الأفضل بشكل عام: طقم APsystems EZ1-LV-NA بقدرة 1080W',
         content: [
-          '**يجمع طقم APsystems EZ1-LV-NA بين لوحين ثنائيي الوجه من Talesun بقدرة 540W لكل منهما مع العاكس الصغير EZ1-LV بسعر $869 (بعد خصم من السعر المقترح $1,199)، ويُباع ويُشحن من مستودع في الولايات المتحدة.** ولأنه يعتمد مسار العاكس الصغير المستقل بدلًا من وحدة تخزين بالبطارية، فهو لا يخضع لقيود التخزين المختلفة من ولاية إلى أخرى التي تحدّ من الطقم المماثل من EcoFlow — وهي ميزة عملية مهمة في ظل استمرار التشريعات الولائية في اللحاق بالركب في جميع أنحاء البلاد. تم التحقق من سعر $869 في 2026-07-02 ولم نتمكن من إعادة التحقق منه في 2026-11-20 لأن صفحة المتجر كانت غير متاحة.',
+          '**يجمع طقم APsystems EZ1-LV-NA بين لوحين ثنائيي الوجه من Talesun بقدرة 540W لكل منهما مع العاكس الصغير EZ1-LV بسعر $869 (بعد خصم من السعر المقترح $1,199)، ويُباع ويُشحن من مستودع في الولايات المتحدة.** ولأنه يعتمد مسار العاكس الصغير المستقل بدلًا من وحدة تخزين بالبطارية، فهو لا يخضع لقيود التخزين المختلفة من ولاية إلى أخرى التي تحدّ من الطقم المماثل من EcoFlow — وهي ميزة عملية مهمة في ظل استمرار التشريعات الولائية في اللحاق بالركب في جميع أنحاء البلاد. قرأت PromptQuorum سعر $869 آخر مرة في 2026-07-02؛ وكانت صفحة المتجر غير متاحة في 2026-11-20، فلم يُقرأ السعر مجددًا.',
         ],
         affiliateLinks: [
           { url: 'https://ussolarsupplier.com/products/1080w-plug-in-solar-kit-with-apsystems-ez1-microinverter-plug-in-home-solar-kit', productName: 'APsystems EZ1-LV-NA 1080W Kit', productCategory: 'طقم طاقة شمسية كامل للشرفة', priceRange: '$869', label: 'تحقق من السعر الحالي' },
@@ -668,7 +668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأفضل من حيث السعر',
         content: [
           '**لم تتمكن PromptQuorum من التحقق من وجود أي طقم كامل بسعر أقل من $400 يتضمن عاكسًا صغيرًا معتمدًا.** الخيار الاقتصادي الأكثر منطقية هو عاكس APsystems EZ1 المستقل بسعر $325 (مع شحن مجاني إلى الولايات الـ48 المتجاورة مباشرة من APsystems)، والذي تستخدمه مع ألواحك المتوافقة الخاصة.',
-          'تبيع EcoFlow أيضًا عاكسًا صغيرًا مستقلًا من طراز STREAM بسعر $369 ضمن عرض، لكن صفحة المنتج نفسها تذكر أنه يُباع "فقط... داخل ولاية يوتاه" بموجب تشريعات تلك الولاية تحديدًا — وهو ليس خيارًا اقتصاديًا قابلًا للتطبيق على مستوى البلاد رغم سعره الجذاب. تم التحقق من هذا السعر وهذا القيد في 2026-07-02 ولم تتم إعادة التحقق منهما.',
+          'تبيع EcoFlow أيضًا عاكسًا صغيرًا مستقلًا من طراز STREAM بسعر $369 ضمن عرض، لكن صفحة المنتج نفسها تذكر أنه يُباع "فقط... داخل ولاية يوتاه" بموجب تشريعات تلك الولاية تحديدًا — وهو ليس خيارًا اقتصاديًا قابلًا للتطبيق على مستوى البلاد رغم سعره الجذاب. قرأت PromptQuorum هذا السعر وهذا القيد في 2026-07-02 ولم تقرأهما مجددًا.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'عاكس صغير (Micro-inverter)', priceRange: '$325', label: 'تحقق من السعر الحالي' },
@@ -734,7 +734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'أي طقم طاقة شمسية للشرفة يعمل بشكل أفضل مع Home Assistant؟', a: 'الأطقم المبنية حول عاكس APsystems EZ1 الصغير، الذي يتوفر بواجهة برمجة تطبيقات محلية أصلية وتكامل مفتوح المصدر شبه رسمي مع Home Assistant لا يتطلب حساب سحابة.' },
           { q: 'هل ترتفع أسعار أطقم الطاقة الشمسية للشرفة؟', a: 'ليس بوضوح. ألغت الصين استرداد ضريبة القيمة المضافة على تصدير مكونات الخلايا الشمسية اعتبارًا من 1 أبريل 2026 وقفزت أسعار الوحدات بالجملة قبل ذلك، لكن مؤشر OPIS لوحدات TOPCon الصينية انخفض من نحو $0.119/W إلى $0.108/W بين 7 أبريل و22 سبتمبر. ولم يتم التحقق من أسعار الأطقم بالتجزئة سوقًا بسوق.' },
           { q: 'هل يمكنني إضافة بطارية إلى طقم يحتوي على لوح فقط لاحقًا؟', a: 'يعتمد هذا على توافق العاكس الصغير الخاص بك مع البطارية — تحقق من خيارات التوسعة الخاصة بالمنتج قبل افتراض أن طقمًا يحتوي على لوح فقط يمكن ترقيته بإضافة تخزين لاحقًا.' },
-          { q: 'هل هذه الأطقم قانونية في جميع الولايات الأمريكية؟', a: 'لا — تختلف الشرعية وحدود القدرة من ولاية لأخرى. في فحص المتتبّع لدى PromptQuorum بتاريخ 2026-12-11 كانت 10 ولايات قد وقّعت قوانين للطاقة الشمسية القابلة للتوصيل (يوتاه ومين وميريلاند وكولورادو وفيرمونت وكونيتيكت سارية؛ وفيرجينيا وكاليفورنيا ونيوهامبشير ونيوجيرسي موقَّعة لكن تسري في 2027)، وكان مشروع قانون نيويورك حينها بانتظار الحاكمة؛ ثم اعترضت عليه بالفيتو في 2026-12-19. تأكد من الوضع الحالي لولايتك قبل الشراء؛ وراجع الدليل القانوني حسب الولايات.' },
+          { q: 'هل هذه الأطقم قانونية في جميع الولايات الأمريكية؟', a: 'لا — تختلف الشرعية وحدود القدرة من ولاية لأخرى. في تقارير الصحافة والمتتبّعات التي قُرئت في 2026-12-11 كانت 10 ولايات قد وقّعت قوانين للطاقة الشمسية القابلة للتوصيل (يوتاه ومين وميريلاند وكولورادو وفيرمونت وكونيتيكت سارية؛ وفيرجينيا وكاليفورنيا ونيوهامبشير ونيوجيرسي موقَّعة لكن تسري في 2027)، وكان مشروع قانون نيويورك حينها بانتظار الحاكمة؛ ثم اعترضت عليه بالفيتو في 2026-12-19. تأكد من الوضع الحالي لولايتك قبل الشراء؛ وراجع الدليل القانوني حسب الولايات.' },
         ],
       },
     },
@@ -742,7 +742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'أفضل أطقم الطاقة الشمسية للشرفة (2026): مقارنة كاملة لأنظمة الطاقة الشمسية الجاهزة للتوصيل',
-      description: 'أفضل أطقم الطاقة الشمسية للشرفة لعام 2026 في الولايات المتحدة، مقارنة من حيث السعر ودعم التحكم المحلي والتوفر الحالي حسب الولاية — الأسعار والقيود القانونية مع تواريخ التحقق.',
+      description: 'أفضل أطقم الطاقة الشمسية للشرفة لعام 2026 في الولايات المتحدة، مقارنة من حيث السعر ودعم التحكم المحلي والتوفر الحالي حسب الولاية — الأسعار والقيود القانونية مع تواريخ القراءة.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-11',
       author: {
@@ -783,7 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '【2026年】おすすめバルコニーソーラーキット完全比較:プラグイン式太陽光発電システム',
     seoTitle: '2026年版 ベストバルコニーソーラーキット比較',
     intro: '完全なバルコニーソーラーキットには、パネルとマイクロインバーターがセットになっているため、部品を個別に探す必要がありません。米国では州ごとに合法性が異なり、現在どのキットが実際にどこへ発送できるかを左右しています——価格だけでなく入手可能性こそが最初に確認すべき条件です。',
-    metaDescription: '2026年におすすめのバルコニーソーラーキットを、価格・ローカル制御対応・現在の米国州別入手可能性で比較。価格と法的制限は確認日付きで掲載しています。',
+    metaDescription: '2026年におすすめのバルコニーソーラーキットを、価格・ローカル制御対応・現在の米国州別入手可能性で比較。価格と法的制限は読み取り日付きで掲載しています。',
     publishDate: '2026-07-02',
     dateModified: '2026-12-11',
     readTime: '約10分',
@@ -791,11 +791,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'バルコニーソーラーの完全キットを探している米国の購入者',
     primaryTerm: 'best balcony solar kits',
     targetKeywords: ['2026年 おすすめバルコニーソーラーキット', 'プラグイン式ソーラーキット', 'apsystems ez1 キット', 'ecoflow stream ultra', 'バッテリー付きバルコニーソーラーキット'],
-    leadAnswerBlock: '**APsystems EZ1-LV-NA 1080Wキット(前回確認時の価格は$869、2026-07-02)は、比較したバルコニーソーラーキットの中で、ほとんどの米国の購入者にとってPromptQuorumの総合的な第一候補です——販売元は全米に出荷しますが、それはお住まいの州で接続が合法と確認されているかどうかとは別問題です。2026-12-11時点のPromptQuorumの確認では、10の州がプラグイン型太陽光に関する法律に署名済みで、その一部はまだ施行されていません(購入前に州別ガイドをご確認ください)。** EZ1マイクロインバーターにはネイティブのローカルAPIがあり、APsystemsはUL 3700に関するCSA認証を取得していると表明しています。蓄電池を望む購入者にはより厳しい制約があります。EcoFlowのSTREAM Ultraは掲載キットの中で蓄電容量が最大(1.92〜11.52kWh)ですが、EcoFlow自身の米国ページでは在庫切れ(PromptQuorumは2026年12月23日に再入荷日を確認できていません)で、プラグイン設置が可能な州も少数しか記載されていません。',
+    leadAnswerBlock: '**APsystems EZ1-LV-NA 1080Wキット($869、2026-07-02に最後に読み取り)は、比較したバルコニーソーラーキットの中で、ほとんどの米国の購入者にとってPromptQuorumの総合的な第一候補です——販売元は全米に出荷しますが、それはお住まいの州で接続が合法と確認されているかどうかとは別問題です。2026-12-11に読み取った報道とトラッカーの情報では、10の州がプラグイン型太陽光に関する法律に署名済みで、その一部はまだ施行されていません(購入前に州別ガイドをご確認ください)。** EZ1マイクロインバーターにはネイティブのローカルAPIがあり、APsystemsはUL 3700に関するCSA認証を取得していると表明しています。蓄電池を望む購入者にはより厳しい制約があります。EcoFlowのSTREAM Ultraは掲載キットの中で蓄電容量が最大(1.92〜11.52kWh)ですが、EcoFlow自身の米国ページでは在庫切れ(PromptQuorumは2026年12月23日に再入荷日を確認できていません)で、プラグイン設置が可能な州も少数しか記載されていません。',
     quickAnswerTop: {
       ja: {
         question: '今すぐ買うべきベストなバルコニーソーラーキットは?',
-        answer: 'ほとんどの米国の購入者には、APsystems EZ1-LV-NA 1080Wキット(前回確認時の価格は$869、ussolarsupplier.com、2026-07-02)が総合的に最も有力な選択肢です——全米に出荷可能で、EZ1マイクロインバーターにはネイティブのローカルAPIがあります。蓄電池が必要な場合、EcoFlowのSTREAM Ultraは掲載キットの中で蓄電容量が最大(1.92〜11.52kWh)ですが、EcoFlowの米国ページでは現在在庫切れで、プラグイン設置が可能な州も少数しか記載されていません。完全に認証されたマイクロインバーターを含む$400未満のキットは確認できませんでした——非常に安価なフルキットには注意してください。',
+        answer: 'ほとんどの米国の購入者には、APsystems EZ1-LV-NA 1080Wキット($869、ussolarsupplier.comで2026-07-02に最後に読み取り)が総合的に最も有力な選択肢です——全米に出荷可能で、EZ1マイクロインバーターにはネイティブのローカルAPIがあります。蓄電池が必要な場合、EcoFlowのSTREAM Ultraは掲載キットの中で蓄電容量が最大(1.92〜11.52kWh)ですが、EcoFlowの米国ページでは現在在庫切れで、プラグイン設置が可能な州も少数しか記載されていません。完全に認証されたマイクロインバーターを含む$400未満のキットは確認できませんでした——非常に安価なフルキットには注意してください。',
         bullets: [
           '総合ベスト:APsystems EZ1-LV-NA 1080Wキット——$869、購入制限なく全米発送(あなたの州で接続が合法と確認されているかは別問題——まず確認を)',
           'ベストなローカル制御:APsystems EZ1マイクロインバーター——ネイティブローカルAPIと公式スタイルのHome Assistant連携',
@@ -842,7 +842,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-overall',
         title: '総合ベスト:APsystems EZ1-LV-NA 1080Wキット',
         content: [
-          '**APsystems EZ1-LV-NAキットは、540WのTalesunバイフェイシャルパネル2枚とEZ1-LVマイクロインバーターを$869(MSRP $1,199から値下げ)で組み合わせ、米国内の倉庫から販売・発送されます。**バッテリー蓄電ユニットではなく単体マイクロインバーター方式を採用しているため、EcoFlowの同等キットを制限している州ごとの蓄電規制の対象外です——各州の法整備が全国的に追いついていない現状において、実用面での重要な優位性です。$869の価格は2026-07-02に確認したもので、販売店のページにアクセスできなかったため2026-11-20には再確認できませんでした。',
+          '**APsystems EZ1-LV-NAキットは、540WのTalesunバイフェイシャルパネル2枚とEZ1-LVマイクロインバーターを$869(MSRP $1,199から値下げ)で組み合わせ、米国内の倉庫から販売・発送されます。**バッテリー蓄電ユニットではなく単体マイクロインバーター方式を採用しているため、EcoFlowの同等キットを制限している州ごとの蓄電規制の対象外です——各州の法整備が全国的に追いついていない現状において、実用面での重要な優位性です。PromptQuorumが$869の価格を最後に読み取ったのは2026-07-02で、販売店のページにアクセスできなかったため2026-11-20には読み取れていません。',
         ],
         affiliateLinks: [
           { url: 'https://ussolarsupplier.com/products/1080w-plug-in-solar-kit-with-apsystems-ez1-microinverter-plug-in-home-solar-kit', productName: 'APsystems EZ1-LV-NA 1080W Kit', productCategory: '完全バルコニーソーラーキット', priceRange: '$869', label: '現在の価格を確認' },
@@ -861,7 +861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '予算ベスト',
         content: [
           '**認証済みマイクロインバーターを含む400ドル未満の完全キットは検証できませんでした。**より堅実な予算ルートは、APsystems EZ1単体マイクロインバーター($325、APsystemsから米国本土48州への送料無料)で、手持ちの互換パネルと組み合わせて使用します。',
-          'EcoFlowもセール価格$369でSTREAM単体マイクロインバーターを販売していますが、同社の製品ページ自体に、その州固有の法律のもと「ユタ州内でのみ」販売されると記載されています——魅力的な価格にもかかわらず、全米で実用的な予算向け選択肢ではありません。この価格と制限は2026-07-02に確認したもので、再確認していません。',
+          'EcoFlowもセール価格$369でSTREAM単体マイクロインバーターを販売していますが、同社の製品ページ自体に、その州固有の法律のもと「ユタ州内でのみ」販売されると記載されています——魅力的な価格にもかかわらず、全米で実用的な予算向け選択肢ではありません。この価格と制限はPromptQuorumが2026-07-02に読み取ったもので、再度は読み取っていません。',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'マイクロインバーター', priceRange: '$325', label: '現在の価格を確認' },
@@ -927,7 +927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Home Assistantと最も相性の良いバルコニーソーラーキットは?', a: 'ネイティブローカルAPIとクラウドアカウント不要の公式スタイルのオープンソースHome Assistant連携を備えたAPsystems EZ1マイクロインバーターを中心に構成されたキットです。' },
           { q: 'バルコニーソーラーキットの価格は上昇していますか?', a: '明確ではありません。中国は2026年4月1日付で太陽光発電部品の輸出VAT還付を撤廃し、その前にモジュールの卸売価格が急騰しましたが、中国製TOPConモジュールのOPISベンチマークは4月7日から9月22日の間に約$0.119/Wから$0.108/Wに低下しました。キットの小売価格は市場ごとには確認していません。' },
           { q: 'パネルのみのキットに後からバッテリーを追加できますか?', a: 'これはお使いのマイクロインバーターとバッテリーの互換性によります——パネルのみのキットに後から蓄電を追加できると想定する前に、特定の製品の拡張オプションを確認してください。' },
-          { q: 'これらのキットはすべての米国の州で合法ですか?', a: 'いいえ——合法性と出力上限は州によって異なります。2026-12-11時点のPromptQuorumの確認では、10の州がプラグイン型太陽光の法律に署名していました(ユタ州、メイン州、メリーランド州、コロラド州、バーモント州、コネチカット州は施行済み。バージニア州、カリフォルニア州、ニューハンプシャー州、ニュージャージー州は署名済みで2027年に発効)。ニューヨーク州の法案は当時、知事の判断待ちでしたが、2026-12-19に拒否権が行使されました。購入前にお住まいの州の最新状況をご確認ください。州別の法的ガイドもご覧ください。' },
+          { q: 'これらのキットはすべての米国の州で合法ですか?', a: 'いいえ——合法性と出力上限は州によって異なります。2026-12-11に読み取った報道とトラッカーの情報では、10の州がプラグイン型太陽光の法律に署名していました(ユタ州、メイン州、メリーランド州、コロラド州、バーモント州、コネチカット州は施行済み。バージニア州、カリフォルニア州、ニューハンプシャー州、ニュージャージー州は署名済みで2027年に発効)。ニューヨーク州の法案は当時、知事の判断待ちでしたが、2026-12-19に拒否権が行使されました。購入前にお住まいの州の最新状況をご確認ください。州別の法的ガイドもご覧ください。' },
         ],
       },
     },
@@ -935,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: '【2026年】おすすめバルコニーソーラーキット完全比較:プラグイン式太陽光発電システム',
-      description: '2026年におすすめのバルコニーソーラーキットを、価格・ローカル制御対応・現在の米国州別入手可能性で比較。価格と法的制限は確認日付きで掲載しています。',
+      description: '2026年におすすめのバルコニーソーラーキットを、価格・ローカル制御対応・現在の米国州別入手可能性で比較。価格と法的制限は読み取り日付きで掲載しています。',
       datePublished: '2026-07-02',
       dateModified: '2026-12-11',
       author: {
@@ -976,7 +976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026年最佳阳台光伏套装:插电式太阳能系统完整对比',
     seoTitle: '2026年最佳阳台光伏套装对比:美国插电式太阳能',
     intro: '一套完整的阳台光伏套装会把面板和微型逆变器打包在一起,这样你就不用单独采购各个部件。目前美国各州的合法性存在差异,这直接决定了哪些套装实际能发货到你所在的地方——可购买性,而不仅仅是价格,才是首先要考虑的筛选条件。',
-    metaDescription: '对比2026年美国市场的阳台光伏套装:附核查日期的价格、本地控制支持、带电池储能的选项、目前各州能否购买与安装,以及各州插电式光伏的主要法律限制和生效情况。',
+    metaDescription: '对比2026年美国市场的阳台光伏套装:附读取日期的价格、本地控制支持、带电池储能的选项、目前各州能否购买与安装,以及各州插电式光伏的主要法律限制和生效情况。',
     publishDate: '2026-07-02',
     dateModified: '2026-12-11',
     readTime: '约10分钟',
@@ -984,11 +984,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '正在寻找完整阳台光伏套装的美国买家',
     primaryTerm: '阳台光伏',
     targetKeywords: ['2026年最佳阳台光伏套装', '插电式太阳能套装', 'apsystems ez1 套装', 'ecoflow stream ultra', '带电池的阳台光伏套装'],
-    leadAnswerBlock: '**APsystems EZ1-LV-NA 1080W套装(上次核查价格$869,2026-07-02)是PromptQuorum比较的阳台光伏套装中,对大多数美国买家的首选推荐——商家可发货至全美,但这与您所在州是否已确认允许并网是两回事:截至PromptQuorum 2026-12-11的追踪核查,美国已有10个州签署了插电式光伏法案,其中数个尚未生效(购买前请查看分州指南)。**其EZ1微型逆变器带有原生本地API,APsystems声称其已获得CSA的UL 3700认证。需要电池储能的买家面临更严格的限制:EcoFlow STREAM Ultra在所列套装中储能容量最大(1.92–11.52 kWh),但EcoFlow美国官网页面显示其缺货(PromptQuorum于2026年12月23日未读到补货日期),并且仅列出少数几个允许插电式安装的州。',
+    leadAnswerBlock: '**APsystems EZ1-LV-NA 1080W套装(价格$869,最后读取于2026-07-02)是PromptQuorum比较的阳台光伏套装中,对大多数美国买家的首选推荐——商家可发货至全美,但这与您所在州是否已确认允许并网是两回事:据2026-12-11读取的媒体和追踪报道,美国已有10个州签署了插电式光伏法案,其中数个尚未生效(购买前请查看分州指南)。**其EZ1微型逆变器带有原生本地API,APsystems声称其已获得CSA的UL 3700认证。需要电池储能的买家面临更严格的限制:EcoFlow STREAM Ultra在所列套装中储能容量最大(1.92–11.52 kWh),但EcoFlow美国官网页面显示其缺货(PromptQuorum于2026年12月23日未读到补货日期),并且仅列出少数几个允许插电式安装的州。',
     quickAnswerTop: {
       zh: {
         question: '现在应该买哪款最好的阳台光伏套装?',
-        answer: '对大多数美国买家而言,APsystems EZ1-LV-NA 1080W套装(上次在ussolarsupplier.com核查价格$869,2026-07-02)是综合最强的选择——可发货至全美,其EZ1微型逆变器带有原生本地API。如果您需要电池储能,EcoFlow STREAM Ultra在所列套装中储能容量最大(1.92–11.52 kWh),但EcoFlow美国页面目前显示其缺货,且仅列出少数几个允许插电式安装的州。PromptQuorum未能核实任何低于$400且包含完整认证微型逆变器的套装——请谨慎对待价格极低的完整套装。',
+        answer: '对大多数美国买家而言,APsystems EZ1-LV-NA 1080W套装(价格$869,最后读取于2026-07-02,来源ussolarsupplier.com)是综合最强的选择——可发货至全美,其EZ1微型逆变器带有原生本地API。如果您需要电池储能,EcoFlow STREAM Ultra在所列套装中储能容量最大(1.92–11.52 kWh),但EcoFlow美国页面目前显示其缺货,且仅列出少数几个允许插电式安装的州。PromptQuorum未能核实任何低于$400且包含完整认证微型逆变器的套装——请谨慎对待价格极低的完整套装。',
         bullets: [
           '综合最佳:APsystems EZ1-LV-NA 1080W套装——$869,全美发货且无购买限制(这与你所在州是否确认接入合法是两回事——请先自行核实)',
           '本地控制最佳:APsystems EZ1微型逆变器——原生本地API,并提供官方风格的Home Assistant集成',
@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-overall',
         title: '综合最佳:APsystems EZ1-LV-NA 1080W套装',
         content: [
-          '**APsystems EZ1-LV-NA套装将两块540W的Talesun双面面板与EZ1-LV微型逆变器组合在一起,售价$869(建议零售价为$1,199),由美国仓库销售并发货。**由于该套装采用独立微型逆变器方案而非电池储能单元,它不受限制EcoFlow同类套装的各州储能法规约束——在各州立法仍在全国范围内逐步跟进的当下,这是一个具有实际意义的优势。$869的价格核查于2026-07-02,由于零售商页面无法访问,2026-11-20未能再次核实。',
+          '**APsystems EZ1-LV-NA套装将两块540W的Talesun双面面板与EZ1-LV微型逆变器组合在一起,售价$869(建议零售价为$1,199),由美国仓库销售并发货。**由于该套装采用独立微型逆变器方案而非电池储能单元,它不受限制EcoFlow同类套装的各州储能法规约束——在各州立法仍在全国范围内逐步跟进的当下,这是一个具有实际意义的优势。$869的价格PromptQuorum最后读取于2026-07-02;2026-11-20零售商页面无法访问,因此未再次读取。',
         ],
         affiliateLinks: [
           { url: 'https://ussolarsupplier.com/products/1080w-plug-in-solar-kit-with-apsystems-ez1-microinverter-plug-in-home-solar-kit', productName: 'APsystems EZ1-LV-NA 1080W Kit', productCategory: '完整阳台光伏套装', priceRange: '$869', label: '查看当前价格' },
@@ -1054,7 +1054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '预算最佳',
         content: [
           '**PromptQuorum未能验证任何一款低于400美元、且带认证微型逆变器的完整套装。**更稳妥的预算路线是APsystems EZ1独立微型逆变器,售价$325(APsystems直发,美国本土48州免运费),搭配你自己的兼容面板使用。',
-          'EcoFlow也以促销价$369出售独立的STREAM微型逆变器,但其产品页面本身注明该产品"仅在犹他州境内"根据该州专门立法销售——尽管价格颇具吸引力,但并非全国范围内可行的预算选择。该价格和限制核查于2026-07-02,尚未再次核实。',
+          'EcoFlow也以促销价$369出售独立的STREAM微型逆变器,但其产品页面本身注明该产品"仅在犹他州境内"根据该州专门立法销售——尽管价格颇具吸引力,但并非全国范围内可行的预算选择。该价格和限制由PromptQuorum读取于2026-07-02,此后未再次读取。',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: '微型逆变器', priceRange: '$325', label: '查看当前价格' },
@@ -1120,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '哪款阳台光伏套装与Home Assistant配合最好?', a: '围绕APsystems EZ1微型逆变器搭建的套装,该逆变器具备原生本地API,并提供无需云端账号的官方风格开源Home Assistant集成。' },
           { q: '阳台光伏套装价格在上涨吗?', a: '并不明确。中国于2026年4月1日取消光伏组件出口增值税退税,此前组件批发价格曾大幅上涨,但中国TOPCon组件的OPIS基准价在4月7日至9月22日期间从约$0.119/W降至$0.108/W。套装零售价格未逐个市场核实。' },
           { q: '以后能给纯面板套装加装电池吗?', a: '这取决于你的微型逆变器与电池的兼容性——在假设纯面板套装以后可以升级加装储能之前,请先核实具体产品的扩展选项。' },
-          { q: '这些套装在美国所有州都合法吗?', a: '不是——合法性和功率上限因州而异。截至PromptQuorum 2026-12-11的追踪核查,已有10个州签署了插电式光伏法案(犹他州、缅因州、马里兰州、科罗拉多州、佛蒙特州和康涅狄格州已生效;弗吉尼亚州、加利福尼亚州、新罕布什尔州和新泽西州已签署但2027年生效),纽约州的法案当时正等待州长处理,后于2026-12-19被否决。购买前请确认您所在州的最新状态;参见分州法律指南。' },
+          { q: '这些套装在美国所有州都合法吗?', a: '不是——合法性和功率上限因州而异。据2026-12-11读取的媒体和追踪报道,已有10个州签署了插电式光伏法案(犹他州、缅因州、马里兰州、科罗拉多州、佛蒙特州和康涅狄格州已生效;弗吉尼亚州、加利福尼亚州、新罕布什尔州和新泽西州已签署但2027年生效),纽约州的法案当时正等待州长处理,后于2026-12-19被否决。购买前请确认您所在州的最新状态;参见分州法律指南。' },
         ],
       },
     },
@@ -1128,7 +1128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: '2026年最佳阳台光伏套装:插电式太阳能系统完整对比',
-      description: '2026年最佳阳台光伏套装对比,涵盖价格、本地控制支持以及当前美国各州的可购买情况——价格与法律限制均标注核查日期。',
+      description: '2026年最佳阳台光伏套装对比,涵盖价格、本地控制支持以及当前美国各州的可购买情况——价格与法律限制均标注读取日期。',
       datePublished: '2026-07-02',
       dateModified: '2026-12-11',
       author: {
@@ -1177,11 +1177,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: "Acheteurs américains à la recherche d'un kit solaire de balcon complet",
     primaryTerm: 'best balcony solar kits',
     targetKeywords: ['meilleurs kits solaires de balcon 2026', 'kit solaire prêt à brancher', 'kit apsystems ez1', 'ecoflow stream ultra', 'kit solaire de balcon avec batterie'],
-    leadAnswerBlock: "**Le kit APsystems EZ1-LV-NA 1080 W (869 $ lors de la dernière vérification, le 2026-07-02) est le premier choix global de PromptQuorum parmi les kits solaires de balcon comparés, pour la plupart des acheteurs américains — le vendeur le livre dans tout le pays, mais cela ne dit pas si son raccordement est confirmé légal dans votre État : 10 États américains avaient signé des lois sur le solaire enfichable à la date de la vérification de PromptQuorum du 2026-12-11, certaines pas encore en vigueur (consultez le guide État par État avant d'acheter).** Son micro-onduleur EZ1 dispose d'une API locale native, et APsystems indique qu'il est certifié CSA selon UL 3700. Les acheteurs qui veulent du stockage sur batterie se heurtent à une contrainte plus forte : le STREAM Ultra d'EcoFlow offre la plus grande capacité de stockage parmi les kits listés (1,92–11,52 kWh), mais la page américaine d'EcoFlow le signale en rupture de stock (PromptQuorum n'a lu aucune date de réassort le 23 décembre 2026) et ne cite que quelques États pour l'installation enfichable.",
+    leadAnswerBlock: "**Le kit APsystems EZ1-LV-NA 1080 W (869 $, lu pour la dernière fois le 2026-07-02) est le premier choix global de PromptQuorum parmi les kits solaires de balcon comparés, pour la plupart des acheteurs américains — le vendeur le livre dans tout le pays, mais cela ne dit pas si son raccordement est confirmé légal dans votre État : 10 États américains avaient signé des lois sur le solaire enfichable selon des articles de presse et des suivis lus le 2026-12-11, certaines pas encore en vigueur (consultez le guide État par État avant d'acheter).** Son micro-onduleur EZ1 dispose d'une API locale native, et APsystems indique qu'il est certifié CSA selon UL 3700. Les acheteurs qui veulent du stockage sur batterie se heurtent à une contrainte plus forte : le STREAM Ultra d'EcoFlow offre la plus grande capacité de stockage parmi les kits listés (1,92–11,52 kWh), mais la page américaine d'EcoFlow le signale en rupture de stock (PromptQuorum n'a lu aucune date de réassort le 23 décembre 2026) et ne cite que quelques États pour l'installation enfichable.",
     quickAnswerTop: {
       fr: {
         question: "Quel est le meilleur kit solaire de balcon à acheter en ce moment ?",
-        answer: "Pour la plupart des acheteurs américains, le kit APsystems EZ1-LV-NA 1080 W (869 $ lors de la dernière vérification sur ussolarsupplier.com, le 2026-07-02) est le meilleur choix global — livrable dans tout le pays, et son micro-onduleur EZ1 dispose d'une API locale native. Si vous voulez du stockage sur batterie, le STREAM Ultra d'EcoFlow offre la plus grande capacité de stockage parmi les kits listés (1,92–11,52 kWh), mais la page américaine d'EcoFlow le signale actuellement en rupture de stock et ne cite que quelques États pour l'installation enfichable. Aucun kit à moins de 400 $ n'a pu être vérifié comme incluant un micro-onduleur pleinement certifié — méfiez-vous des kits complets très bon marché.",
+        answer: "Pour la plupart des acheteurs américains, le kit APsystems EZ1-LV-NA 1080 W (869 $, lu pour la dernière fois le 2026-07-02 sur ussolarsupplier.com) est le meilleur choix global — livrable dans tout le pays, et son micro-onduleur EZ1 dispose d'une API locale native. Si vous voulez du stockage sur batterie, le STREAM Ultra d'EcoFlow offre la plus grande capacité de stockage parmi les kits listés (1,92–11,52 kWh), mais la page américaine d'EcoFlow le signale actuellement en rupture de stock et ne cite que quelques États pour l'installation enfichable. Aucun kit à moins de 400 $ n'a pu être vérifié comme incluant un micro-onduleur pleinement certifié — méfiez-vous des kits complets très bon marché.",
         bullets: [
           "Meilleur choix global : kit APsystems EZ1-LV-NA 1080W — 869 $, expédié dans tout le pays sans restriction d'achat (ce qui est distinct du fait que votre État confirme la légalité du branchement — vérifiez d'abord)",
           "Meilleur contrôle local : micro-onduleur APsystems EZ1 — API locale native et intégration Home Assistant de style officiel",
@@ -1228,7 +1228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-overall',
         title: 'Meilleur choix global : kit APsystems EZ1-LV-NA 1080W',
         content: [
-          "**Le kit APsystems EZ1-LV-NA associe deux panneaux bifaciaux Talesun de 540 W au micro-onduleur EZ1-LV pour 869 $ (contre un PDSF de 1 199 $), vendu et expédié depuis un entrepôt américain.** Comme il repose sur un micro-onduleur autonome plutôt que sur une unité de stockage par batterie, il n'est pas soumis aux restrictions de stockage variables selon les États qui limitent le kit comparable d'EcoFlow — un avantage pratique important tant que la législation des États continue de se mettre à jour dans tout le pays. Le prix de 869 $ a été vérifié le 2026-07-02 et n'a pas pu l'être à nouveau le 2026-11-20, la page du revendeur étant inaccessible.",
+          "**Le kit APsystems EZ1-LV-NA associe deux panneaux bifaciaux Talesun de 540 W au micro-onduleur EZ1-LV pour 869 $ (contre un PDSF de 1 199 $), vendu et expédié depuis un entrepôt américain.** Comme il repose sur un micro-onduleur autonome plutôt que sur une unité de stockage par batterie, il n'est pas soumis aux restrictions de stockage variables selon les États qui limitent le kit comparable d'EcoFlow — un avantage pratique important tant que la législation des États continue de se mettre à jour dans tout le pays. PromptQuorum a lu le prix de 869 $ pour la dernière fois le 2026-07-02 ; la page du revendeur était inaccessible le 2026-11-20, il n'a donc pas été relu.",
         ],
         affiliateLinks: [
           { url: 'https://ussolarsupplier.com/products/1080w-plug-in-solar-kit-with-apsystems-ez1-microinverter-plug-in-home-solar-kit', productName: 'APsystems EZ1-LV-NA 1080W Kit', productCategory: 'Kit solaire de balcon complet', priceRange: '869 $', label: 'Voir le prix actuel' },
@@ -1247,7 +1247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Meilleur choix économique',
         content: [
           "**PromptQuorum n'a pu vérifier aucun kit complet à moins de 400 $ incluant un micro-onduleur certifié.** La route économique la plus défendable est le micro-onduleur autonome APsystems EZ1 à 325 $ (livraison gratuite dans les 48 États contigus directement depuis APsystems), à associer à vos propres panneaux compatibles.",
-          "EcoFlow vend également un micro-onduleur STREAM autonome à 369 $ en promotion, mais sa propre page produit indique qu'il est vendu « uniquement... dans l'État de l'Utah » en vertu de la législation spécifique de cet État — ce n'est donc pas une option économique viable à l'échelle nationale malgré son prix attractif. Ce prix et cette restriction ont été vérifiés le 2026-07-02 et n'ont pas été revérifiés.",
+          "EcoFlow vend également un micro-onduleur STREAM autonome à 369 $ en promotion, mais sa propre page produit indique qu'il est vendu « uniquement... dans l'État de l'Utah » en vertu de la législation spécifique de cet État — ce n'est donc pas une option économique viable à l'échelle nationale malgré son prix attractif. PromptQuorum a lu ce prix et cette restriction le 2026-07-02 et ne les a pas relus.",
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: 'Micro-onduleur', priceRange: '325 $', label: 'Voir le prix actuel' },
@@ -1313,7 +1313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: "Quel kit solaire de balcon fonctionne le mieux avec Home Assistant ?", a: "Les kits construits autour du micro-onduleur APsystems EZ1, qui dispose d'une API locale native et d'une intégration Home Assistant open source de style officiel ne nécessitant aucun compte cloud." },
           { q: "Les prix des kits solaires de balcon augmentent-ils ?", a: "Pas clairement. La Chine a supprimé le remboursement de TVA à l'exportation des composants photovoltaïques au 1er avril 2026 et les prix de gros des modules ont bondi auparavant, mais l'indice OPIS des modules TOPCon chinois est passé d'environ 0,119 $/W à 0,108 $/W entre le 7 avril et le 22 septembre. Les prix de détail des kits n'ont pas été vérifiés marché par marché." },
           { q: "Puis-je ajouter une batterie à un kit uniquement composé de panneaux plus tard ?", a: "Cela dépend de la compatibilité de votre micro-onduleur avec la batterie — vérifiez les options d'extension du produit spécifique avant de supposer qu'un kit uniquement composé de panneaux pourra être mis à niveau avec du stockage plus tard." },
-          { q: "Ces kits sont-ils légaux dans tous les États américains ?", a: "Non — la légalité et les limites de puissance varient selon l'État. À la date de la vérification de PromptQuorum du 2026-12-11, 10 États avaient signé des lois sur le solaire enfichable (Utah, Maine, Maryland, Colorado, Vermont et Connecticut en vigueur ; Virginie, Californie, New Hampshire et New Jersey signées mais applicables en 2027) et le projet de loi de New York attendait alors la gouverneure ; il a fait l'objet d'un veto le 2026-12-19. Confirmez le statut actuel de votre État avant d'acheter ; consultez le guide juridique État par État." },
+          { q: "Ces kits sont-ils légaux dans tous les États américains ?", a: "Non — la légalité et les limites de puissance varient selon l'État. Selon des articles de presse et des suivis lus le 2026-12-11, 10 États avaient signé des lois sur le solaire enfichable (Utah, Maine, Maryland, Colorado, Vermont et Connecticut en vigueur ; Virginie, Californie, New Hampshire et New Jersey signées mais applicables en 2027) et le projet de loi de New York attendait alors la gouverneure ; il a fait l'objet d'un veto le 2026-12-19. Confirmez le statut actuel de votre État avant d'acheter ; consultez le guide juridique État par État." },
         ],
       },
     },
@@ -1363,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026년 최고의 발코니 태양광 키트: 완전한 플러그인 태양광 시스템 비교',
     seoTitle: '2026년 최고의 발코니 태양광 키트 비교: 미국 플러그인 태양광',
     intro: '완전한 발코니 태양광 키트에는 패널과 마이크로인버터가 함께 포함되어 있어 부품을 따로 찾을 필요가 없습니다. 미국에서는 주(state)마다 합법성이 달라 현재 어떤 키트가 실제로 어디로 배송 가능한지가 결정됩니다——가격뿐 아니라 구매 가능 여부가 가장 먼저 확인해야 할 기준입니다.',
-    metaDescription: '2026년 최고의 발코니 태양광 키트를 가격, 로컬 제어 지원, 현재 미국 주별 구매 가능 여부를 기준으로 비교했습니다——가격 및 법적 제한은 확인 날짜와 함께 제시합니다.',
+    metaDescription: '2026년 최고의 발코니 태양광 키트를 가격, 로컬 제어 지원, 현재 미국 주별 구매 가능 여부를 기준으로 비교했습니다——가격 및 법적 제한은 읽은 날짜와 함께 제시합니다.',
     publishDate: '2026-07-02',
     dateModified: '2026-12-11',
     readTime: '10분 읽기',
@@ -1371,11 +1371,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '완전한 발코니 태양광 키트를 찾는 미국 구매자',
     primaryTerm: 'best balcony solar kits',
     targetKeywords: ['2026년 최고의 발코니 태양광 키트', '플러그인 태양광 키트', 'apsystems ez1 키트', 'ecoflow stream ultra', '배터리 포함 발코니 태양광 키트'],
-    leadAnswerBlock: '**APsystems EZ1-LV-NA 1080W 키트(마지막 확인 시 가격 $869, 2026-07-02)는 비교한 발코니 태양광 키트 중 대부분의 미국 구매자에게 PromptQuorum의 종합 1순위 추천입니다——판매처는 전국에 배송하지만, 이는 거주 주에서 연결이 합법으로 확인되었는지와는 별개입니다. 2026-12-11 기준 PromptQuorum의 확인에서 미국 10개 주가 플러그인 태양광 법안에 서명했으며 일부는 아직 시행 전입니다(구매 전 주별 가이드를 확인하십시오).** EZ1 마이크로인버터에는 네이티브 로컬 API가 있으며, APsystems는 UL 3700과 관련해 CSA 인증을 받았다고 밝히고 있습니다. 배터리 저장을 원하는 구매자는 더 까다로운 제약에 직면합니다. EcoFlow STREAM Ultra는 나열된 키트 중 저장 용량이 가장 크지만(1.92–11.52kWh) EcoFlow 미국 공식 페이지에는 품절(PromptQuorum은 2026년 12월 23일 재입고 일자를 확인하지 못함)로 표시되어 있으며 플러그인 설치 가능 주도 소수만 언급되어 있습니다.',
+    leadAnswerBlock: '**APsystems EZ1-LV-NA 1080W 키트(가격 $869, 2026-07-02에 마지막으로 읽음)는 비교한 발코니 태양광 키트 중 대부분의 미국 구매자에게 PromptQuorum의 종합 1순위 추천입니다——판매처는 전국에 배송하지만, 이는 거주 주에서 연결이 합법으로 확인되었는지와는 별개입니다. 2026-12-11에 읽은 언론 및 트래커 보도에 따르면 미국 10개 주가 플러그인 태양광 법안에 서명했으며 일부는 아직 시행 전입니다(구매 전 주별 가이드를 확인하십시오).** EZ1 마이크로인버터에는 네이티브 로컬 API가 있으며, APsystems는 UL 3700과 관련해 CSA 인증을 받았다고 밝히고 있습니다. 배터리 저장을 원하는 구매자는 더 까다로운 제약에 직면합니다. EcoFlow STREAM Ultra는 나열된 키트 중 저장 용량이 가장 크지만(1.92–11.52kWh) EcoFlow 미국 공식 페이지에는 품절(PromptQuorum은 2026년 12월 23일 재입고 일자를 확인하지 못함)로 표시되어 있으며 플러그인 설치 가능 주도 소수만 언급되어 있습니다.',
     quickAnswerTop: {
       ko: {
         question: '지금 구매하기 가장 좋은 발코니 태양광 키트는 무엇인가요?',
-        answer: '대부분의 미국 구매자에게는 APsystems EZ1-LV-NA 1080W 키트(마지막 확인 시 ussolarsupplier.com 가격 $869, 2026-07-02)가 종합적으로 가장 강력한 선택입니다——전국 배송이 가능하며 EZ1 마이크로인버터에는 네이티브 로컬 API가 있습니다. 배터리 저장을 원한다면 EcoFlow STREAM Ultra는 나열된 키트 중 저장 용량이 가장 크지만(1.92–11.52kWh), EcoFlow 미국 페이지에는 현재 품절로 표시되어 있고 플러그인 설치 가능 주도 소수만 언급되어 있습니다. 완전히 인증된 마이크로인버터를 포함한 $400 미만 키트는 확인하지 못했습니다——매우 저렴한 완제품 키트는 신중하게 접근하십시오.',
+        answer: '대부분의 미국 구매자에게는 APsystems EZ1-LV-NA 1080W 키트(가격 $869, 2026-07-02에 ussolarsupplier.com에서 마지막으로 읽음)가 종합적으로 가장 강력한 선택입니다——전국 배송이 가능하며 EZ1 마이크로인버터에는 네이티브 로컬 API가 있습니다. 배터리 저장을 원한다면 EcoFlow STREAM Ultra는 나열된 키트 중 저장 용량이 가장 크지만(1.92–11.52kWh), EcoFlow 미국 페이지에는 현재 품절로 표시되어 있고 플러그인 설치 가능 주도 소수만 언급되어 있습니다. 완전히 인증된 마이크로인버터를 포함한 $400 미만 키트는 확인하지 못했습니다——매우 저렴한 완제품 키트는 신중하게 접근하십시오.',
         bullets: [
           '종합 최고: APsystems EZ1-LV-NA 1080W 키트——$869, 구매 제한 없이 전국 배송(해당 주에서 연결이 합법으로 확인되는지는 별개——먼저 확인하세요)',
           '최고의 로컬 제어: APsystems EZ1 마이크로인버터——네이티브 로컬 API와 공식 스타일의 Home Assistant 연동',
@@ -1422,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-overall',
         title: '종합 최고: APsystems EZ1-LV-NA 1080W 키트',
         content: [
-          '**APsystems EZ1-LV-NA 키트는 540W Talesun 양면형 패널 2개와 EZ1-LV 마이크로인버터를 $869(MSRP $1,199에서 할인)에 결합하며, 미국 창고에서 판매 및 배송됩니다.** 배터리 저장 장치가 아닌 단독 마이크로인버터 방식을 사용하기 때문에, EcoFlow의 유사 키트를 제한하는 주별 저장 규제의 대상이 아닙니다——전국적으로 주 법률이 아직 따라잡는 중인 상황에서 실질적으로 중요한 장점입니다. $869 가격은 2026-07-02에 확인한 것이며, 판매처 페이지에 접속할 수 없어 2026-11-20에는 다시 확인하지 못했습니다.',
+          '**APsystems EZ1-LV-NA 키트는 540W Talesun 양면형 패널 2개와 EZ1-LV 마이크로인버터를 $869(MSRP $1,199에서 할인)에 결합하며, 미국 창고에서 판매 및 배송됩니다.** 배터리 저장 장치가 아닌 단독 마이크로인버터 방식을 사용하기 때문에, EcoFlow의 유사 키트를 제한하는 주별 저장 규제의 대상이 아닙니다——전국적으로 주 법률이 아직 따라잡는 중인 상황에서 실질적으로 중요한 장점입니다. $869 가격은 PromptQuorum이 2026-07-02에 마지막으로 읽은 값이며, 판매처 페이지에 접속할 수 없어 2026-11-20에는 다시 읽지 못했습니다.',
         ],
         affiliateLinks: [
           { url: 'https://ussolarsupplier.com/products/1080w-plug-in-solar-kit-with-apsystems-ez1-microinverter-plug-in-home-solar-kit', productName: 'APsystems EZ1-LV-NA 1080W Kit', productCategory: '완전한 발코니 태양광 키트', priceRange: '$869', label: '현재 가격 확인' },
@@ -1441,7 +1441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '예산형 최고',
         content: [
           '**PromptQuorum은 인증된 마이크로인버터를 포함한 400달러 미만의 완전한 키트를 검증할 수 없었습니다.** 더 안정적인 예산형 선택지는 APsystems EZ1 단독 마이크로인버터($325, APsystems에서 미국 본토 48개 주로 무료 배송)이며, 자체 호환 패널과 조합해 사용합니다.',
-          'EcoFlow도 세일가 $369에 STREAM 단독 마이크로인버터를 판매하지만, 자사 제품 페이지에서 해당 주의 특별 법률에 따라 "유타주 내에서만" 판매된다고 명시하고 있습니다——가격이 매력적이더라도 전국적으로 실용적인 예산형 선택지는 아닙니다. 이 가격과 제한은 2026-07-02에 확인한 것이며 다시 확인하지 않았습니다.',
+          'EcoFlow도 세일가 $369에 STREAM 단독 마이크로인버터를 판매하지만, 자사 제품 페이지에서 해당 주의 특별 법률에 따라 "유타주 내에서만" 판매된다고 명시하고 있습니다——가격이 매력적이더라도 전국적으로 실용적인 예산형 선택지는 아닙니다. 이 가격과 제한은 PromptQuorum이 2026-07-02에 읽은 값이며 다시 읽지 않았습니다.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (standalone)', productCategory: '마이크로인버터', priceRange: '$325', label: '현재 가격 확인' },
@@ -1507,7 +1507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Home Assistant와 가장 잘 작동하는 발코니 태양광 키트는 무엇인가요?', a: '네이티브 로컬 API와 클라우드 계정이 필요 없는 공식 스타일의 오픈소스 Home Assistant 연동을 갖춘 APsystems EZ1 마이크로인버터를 중심으로 구성된 키트입니다.' },
           { q: '발코니 태양광 키트 가격이 오르고 있습니까?', a: '명확하지 않습니다. 중국은 2026년 4월 1일부로 태양광 부품 수출 부가세 환급을 폐지했고 그 전에 모듈 도매 가격이 급등했지만, 중국산 TOPCon 모듈의 OPIS 벤치마크는 4월 7일부터 9월 22일 사이 약 $0.119/W에서 $0.108/W로 하락했습니다. 키트 소매 가격은 시장별로 확인하지 않았습니다.' },
           { q: '패널만 있는 키트에 나중에 배터리를 추가할 수 있나요?', a: '이는 마이크로인버터와 배터리의 호환성에 따라 다릅니다——패널만 있는 키트에 나중에 저장 기능을 추가할 수 있다고 가정하기 전에 해당 제품의 확장 옵션을 확인하세요.' },
-          { q: '이 키트들은 모든 미국 주에서 합법인가요?', a: '아니요——합법성과 출력 한도는 주마다 다릅니다. 2026-12-11 기준 PromptQuorum의 확인에서 10개 주가 플러그인 태양광 법안에 서명했으며(유타주, 메인주, 메릴랜드주, 콜로라도주, 버몬트주, 코네티컷주는 시행 중. 버지니아주, 캘리포니아주, 뉴햄프셔주, 뉴저지주는 서명했으나 2027년 발효), 뉴욕주 법안은 당시 주지사의 결정을 기다리고 있었으며 2026-12-19 거부권이 행사되었습니다. 구매 전 거주 주의 최신 상태를 확인하십시오. 주별 법률 가이드도 참고하십시오.' },
+          { q: '이 키트들은 모든 미국 주에서 합법인가요?', a: '아니요——합법성과 출력 한도는 주마다 다릅니다. 2026-12-11에 읽은 언론 및 트래커 보도에 따르면 10개 주가 플러그인 태양광 법안에 서명했으며(유타주, 메인주, 메릴랜드주, 콜로라도주, 버몬트주, 코네티컷주는 시행 중. 버지니아주, 캘리포니아주, 뉴햄프셔주, 뉴저지주는 서명했으나 2027년 발효), 뉴욕주 법안은 당시 주지사의 결정을 기다리고 있었으며 2026-12-19 거부권이 행사되었습니다. 구매 전 거주 주의 최신 상태를 확인하십시오. 주별 법률 가이드도 참고하십시오.' },
         ],
       },
     },
@@ -1515,7 +1515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: '2026년 최고의 발코니 태양광 키트: 완전한 플러그인 태양광 시스템 비교',
-      description: '2026년 최고의 발코니 태양광 키트를 가격, 로컬 제어 지원, 현재 미국 주별 구매 가능 여부를 기준으로 비교했습니다——가격 및 법적 제한은 확인 날짜와 함께 제시합니다.',
+      description: '2026년 최고의 발코니 태양광 키트를 가격, 로컬 제어 지원, 현재 미국 주별 구매 가능 여부를 기준으로 비교했습니다——가격 및 법적 제한은 읽은 날짜와 함께 제시합니다.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-11',
       author: {
@@ -1556,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Beste Balkonkraftwerk Sets (2026): Komplette Steckersolar-Systeme im Vergleich',
     seoTitle: 'Beste Balkonkraftwerk Sets 2026 (USA): Im Vergleich',
     intro: 'Ein komplettes Balkonkraftwerk Set bündelt Panel(s) und Wechselrichter, sodass Sie keine Komponenten separat beschaffen müssen. Die Rechtslage in den USA variiert derzeit von Staat zu Staat und bestimmt, welche Sets tatsächlich wohin geliefert werden können — Verfügbarkeit, nicht nur der Preis, ist das erste wichtige Kriterium.',
-    metaDescription: 'Balkonkraftwerk Sets für die USA 2026 im Vergleich: Preise mit Prüfdatum, lokale Steuerung, Speicher und Verfügbarkeit je Bundesstaat mit Rechtslage.',
+    metaDescription: 'Balkonkraftwerk Sets für die USA 2026 im Vergleich: Preise mit Lesedatum, lokale Steuerung, Speicher und Verfügbarkeit je Bundesstaat mit Rechtslage.',
     publishDate: '2026-07-02',
     dateModified: '2026-12-11',
     readTime: '10 Min. Lesezeit',
@@ -1564,11 +1564,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'US-Käufer auf der Suche nach einem kompletten Balkonkraftwerk Set',
     primaryTerm: 'Balkonkraftwerk Set',
     targetKeywords: ['beste Balkonkraftwerk Sets 2026', 'Steckersolar Kit', 'APsystems EZ1 Kit', 'EcoFlow STREAM Ultra', 'Balkonkraftwerk Set mit Speicher'],
-    leadAnswerBlock: '**Das APsystems EZ1-LV-NA 1080-W-Kit (869 $ bei der letzten Prüfung am 2026-07-02) ist für die meisten US-Käufer die Gesamtempfehlung von PromptQuorum unter den verglichenen Balkonkraftwerk Sets — der Händler liefert es bundesweit, was jedoch unabhängig davon ist, ob der Anschluss in Ihrem Bundesstaat rechtlich bestätigt ist: Bei der Tracker-Prüfung von PromptQuorum am 2026-12-11 hatten 10 US-Bundesstaaten Steckersolar-Gesetze unterzeichnet, einige davon noch nicht in Kraft (lesen Sie vor dem Kauf den staatenbezogenen Leitfaden).** Sein EZ1-Mikrowechselrichter hat eine native lokale API, und APsystems gibt an, dass er nach UL 3700 CSA-zertifiziert ist. Käufer, die Batteriespeicher möchten, stoßen auf eine härtere Einschränkung: EcoFlows STREAM Ultra hat unter den aufgeführten Kits die größte Speicherkapazität (1,92–11,52 kWh), wird aber auf EcoFlows eigener US-Seite als nicht lieferbar geführt (PromptQuorum las am 23. Dezember 2026 kein Wiederverfügbarkeitsdatum) und nennt nur wenige Bundesstaaten für die Plug-in-Installation.',
+    leadAnswerBlock: '**Das APsystems EZ1-LV-NA 1080-W-Kit (869 $, zuletzt am 2026-07-02 gelesen) ist für die meisten US-Käufer die Gesamtempfehlung von PromptQuorum unter den verglichenen Balkonkraftwerk Sets — der Händler liefert es bundesweit, was jedoch unabhängig davon ist, ob der Anschluss in Ihrem Bundesstaat rechtlich bestätigt ist: Laut Presse- und Tracker-Berichten, gelesen am 2026-12-11, hatten 10 US-Bundesstaaten Steckersolar-Gesetze unterzeichnet, einige davon noch nicht in Kraft (lesen Sie vor dem Kauf den staatenbezogenen Leitfaden).** Sein EZ1-Mikrowechselrichter hat eine native lokale API, und APsystems gibt an, dass er nach UL 3700 CSA-zertifiziert ist. Käufer, die Batteriespeicher möchten, stoßen auf eine härtere Einschränkung: EcoFlows STREAM Ultra hat unter den aufgeführten Kits die größte Speicherkapazität (1,92–11,52 kWh), wird aber auf EcoFlows eigener US-Seite als nicht lieferbar geführt (PromptQuorum las am 23. Dezember 2026 kein Wiederverfügbarkeitsdatum) und nennt nur wenige Bundesstaaten für die Plug-in-Installation.',
     quickAnswerTop: {
       de: {
         question: 'Welches Balkonkraftwerk Set ist derzeit die beste Wahl?',
-        answer: 'Für die meisten US-Käufer ist das APsystems EZ1-LV-NA 1080-W-Kit (869 $ bei der letzten Prüfung auf ussolarsupplier.com am 2026-07-02) die stärkste Gesamtempfehlung — bundesweit lieferbar, und sein EZ1-Mikrowechselrichter hat eine native lokale API. Wer Batteriespeicher möchte, findet im EcoFlow STREAM Ultra die größte Speicherkapazität unter den aufgeführten Kits (1,92–11,52 kWh), doch EcoFlows US-Seite führt ihn derzeit als nicht lieferbar und nennt nur wenige Bundesstaaten für die Plug-in-Installation. Kein vollständiges Kit unter 400 $ konnte verifiziert mit einem zertifizierten Mikrowechselrichter nachgewiesen werden — sehr günstige Komplettkits sollten mit Vorsicht betrachtet werden.',
+        answer: 'Für die meisten US-Käufer ist das APsystems EZ1-LV-NA 1080-W-Kit (869 $, zuletzt am 2026-07-02 auf ussolarsupplier.com gelesen) die stärkste Gesamtempfehlung — bundesweit lieferbar, und sein EZ1-Mikrowechselrichter hat eine native lokale API. Wer Batteriespeicher möchte, findet im EcoFlow STREAM Ultra die größte Speicherkapazität unter den aufgeführten Kits (1,92–11,52 kWh), doch EcoFlows US-Seite führt ihn derzeit als nicht lieferbar und nennt nur wenige Bundesstaaten für die Plug-in-Installation. Kein vollständiges Kit unter 400 $ konnte verifiziert mit einem zertifizierten Mikrowechselrichter nachgewiesen werden — sehr günstige Komplettkits sollten mit Vorsicht betrachtet werden.',
         bullets: [
           'Insgesamt bestes Set: APsystems EZ1-LV-NA 1080-W-Kit — 869 $, bundesweit ohne Kaufbeschränkung lieferbar (unabhängig davon, ob Ihr Bundesstaat den Anschluss rechtlich bestätigt — vorher prüfen)',
           'Bestes Local-Control-Gerät: APsystems EZ1-Mikrowechselrichter — native lokale API und offiziell anmutende Home Assistant-Integration',
@@ -1615,7 +1615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-overall',
         title: 'Bestes Set insgesamt: APsystems EZ1-LV-NA 1080-W-Kit',
         content: [
-          '**Das APsystems EZ1-LV-NA-Kit kombiniert zwei bifaziale 540-W-Talesun-Module mit dem EZ1-LV-Mikrowechselrichter für 869 $ (reduziert vom UVP 1.199 $), verkauft und versandt aus einem US-Lager.** Da es die Einzelmikrowechselrichter-Route nutzt statt einer Batteriespeichereinheit, unterliegt es nicht den staatenbezogenen Speicherbeschränkungen, die EcoFlows vergleichbares Kit limitieren — ein erheblicher praktischer Vorteil, solange die staatliche Gesetzgebung noch nachzieht. Der Preis von 869 $ wurde am 2026-07-02 geprüft und konnte am 2026-11-20 nicht erneut verifiziert werden, da die Händlerseite nicht erreichbar war.',
+          '**Das APsystems EZ1-LV-NA-Kit kombiniert zwei bifaziale 540-W-Talesun-Module mit dem EZ1-LV-Mikrowechselrichter für 869 $ (reduziert vom UVP 1.199 $), verkauft und versandt aus einem US-Lager.** Da es die Einzelmikrowechselrichter-Route nutzt statt einer Batteriespeichereinheit, unterliegt es nicht den staatenbezogenen Speicherbeschränkungen, die EcoFlows vergleichbares Kit limitieren — ein erheblicher praktischer Vorteil, solange die staatliche Gesetzgebung noch nachzieht. PromptQuorum hat den Preis von 869 $ zuletzt am 2026-07-02 gelesen; am 2026-11-20 war die Händlerseite nicht erreichbar, daher wurde er nicht erneut gelesen.',
         ],
         affiliateLinks: [
           { url: 'https://ussolarsupplier.com/products/1080w-plug-in-solar-kit-with-apsystems-ez1-microinverter-plug-in-home-solar-kit', productName: 'APsystems EZ1-LV-NA 1080W Kit', productCategory: 'Komplettes Balkonkraftwerk Set', priceRange: '869 $', label: 'Aktuellen Preis prüfen' },
@@ -1634,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Bestes Budget-Set',
         content: [
           '**Kein Komplettkit unter 400 $ mit einem zertifizierten Mikrowechselrichter konnte verifiziert werden.** Der defensiblere Budget-Weg ist der APsystems EZ1 als Einzelkomponente für 325 $ (mit kostenlosem Versand in die 48 zusammenhängenden Bundesstaaten direkt von APsystems), den Sie mit kompatiblen eigenen Panels kombinieren.',
-          'EcoFlow verkauft auch einen eigenständigen STREAM-Mikrowechselrichter für 369 $ im Angebot, aber die eigene Produktseite gibt an, dass er "nur... innerhalb des Bundesstaats Utah" unter der dortigen spezifischen Gesetzgebung verkauft wird — kein bundesweit nutzbares Budget-Produkt trotz des attraktiven Preises. Dieser Preis und diese Einschränkung wurden am 2026-07-02 geprüft und nicht erneut verifiziert.',
+          'EcoFlow verkauft auch einen eigenständigen STREAM-Mikrowechselrichter für 369 $ im Angebot, aber die eigene Produktseite gibt an, dass er "nur... innerhalb des Bundesstaats Utah" unter der dortigen spezifischen Gesetzgebung verkauft wird — kein bundesweit nutzbares Budget-Produkt trotz des attraktiven Preises. PromptQuorum hat diesen Preis und diese Einschränkung am 2026-07-02 gelesen und nicht erneut gelesen.',
         ],
         affiliateLinks: [
           { url: 'https://usa.apsystems.com/product/ez1-microinverter/', productName: 'APsystems EZ1 Micro-Inverter (Einzelkomponente)', productCategory: 'Mikrowechselrichter', priceRange: '325 $', label: 'Aktuellen Preis prüfen' },
@@ -1700,7 +1700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Welches Balkonkraftwerk Set funktioniert am besten mit Home Assistant?', a: 'Kits, die auf dem APsystems EZ1-Mikrowechselrichter aufbauen, der eine native lokale API und eine offiziell anmutende Open-Source-Home-Assistant-Integration besitzt, die kein Cloud-Konto benötigt.' },
           { q: 'Steigen die Preise für Balkonkraftwerk Sets?', a: 'Nicht eindeutig. China hat die Umsatzsteuererstattung für PV-Komponentenexporte zum 1. April 2026 gestrichen, und die Großhandelspreise für Module sprangen zuvor an, doch der OPIS-Richtwert für chinesische TOPCon-Module sank zwischen dem 7. April und dem 22. September von etwa 0,119 $/W auf 0,108 $/W. Endkundenpreise für Kits wurden nicht Markt für Markt überprüft.' },
           { q: 'Kann ich einem reinen Panel-Kit später einen Akku hinzufügen?', a: 'Das hängt von der Kompatibilität Ihres Mikrowechselrichters und des Akkus ab — prüfen Sie die Erweiterungsoptionen des jeweiligen Produkts, bevor Sie davon ausgehen, dass ein reines Panel-Kit später mit Speicher aufgerüstet werden kann.' },
-          { q: 'Sind diese Sets in allen US-Bundesstaaten legal?', a: 'Nein — Rechtslage und Watt-Grenzen variieren je nach Bundesstaat. Bei der Tracker-Prüfung von PromptQuorum am 2026-12-11 hatten 10 Bundesstaaten Steckersolar-Gesetze unterzeichnet (Utah, Maine, Maryland, Colorado, Vermont und Connecticut in Kraft; Virginia, Kalifornien, New Hampshire und New Jersey unterzeichnet, aber erst 2027 wirksam), und der Gesetzentwurf von New York wartete damals auf die Gouverneurin; er wurde am 2026-12-19 per Veto gestoppt. Prüfen Sie den aktuellen Status Ihres Bundesstaats vor dem Kauf; lesen Sie den staatenbezogenen Rechtsleitfaden.' },
+          { q: 'Sind diese Sets in allen US-Bundesstaaten legal?', a: 'Nein — Rechtslage und Watt-Grenzen variieren je nach Bundesstaat. Laut Presse- und Tracker-Berichten, gelesen am 2026-12-11, hatten 10 Bundesstaaten Steckersolar-Gesetze unterzeichnet (Utah, Maine, Maryland, Colorado, Vermont und Connecticut in Kraft; Virginia, Kalifornien, New Hampshire und New Jersey unterzeichnet, aber erst 2027 wirksam), und der Gesetzentwurf von New York wartete damals auf die Gouverneurin; er wurde am 2026-12-19 per Veto gestoppt. Prüfen Sie den aktuellen Status Ihres Bundesstaats vor dem Kauf; lesen Sie den staatenbezogenen Rechtsleitfaden.' },
         ],
       },
     },
@@ -1708,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Beste Balkonkraftwerk Sets (2026): Komplette Steckersolar-Systeme im Vergleich',
-      description: 'Die besten Balkonkraftwerk Sets für 2026 in den USA, verglichen nach Preis, Local-Control-Unterstützung und aktueller Verfügbarkeit je Bundesstaat — Preise mit Prüfdatum und rechtliche Einschränkungen.',
+      description: 'Die besten Balkonkraftwerk Sets für 2026 in den USA, verglichen nach Preis, Local-Control-Unterstützung und aktueller Verfügbarkeit je Bundesstaat — Preise mit Lesedatum und rechtliche Einschränkungen.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-11',
       author: {
