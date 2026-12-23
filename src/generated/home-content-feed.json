@@ -74603,7 +74603,7 @@
   {
     "lang": "en",
     "title": "LangBot Review: Self-Hosted AI Bots for Chat Apps",
-    "excerpt": "LangBot is a self-hosted platform that connects AI models to chat apps such as Discord and Telegram. Local models via Ollama; telemetry is on by default.",
+    "excerpt": "LangBot is a self-hosted platform that connects AI models to chat apps like Discord. Local models via Ollama; its docs describe opt-out telemetry.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/power-local-llm/langbot-review",
@@ -74612,7 +74612,7 @@
   {
     "lang": "de",
     "title": "LangBot Test: selbst gehostete KI-Bots für Chat-Apps",
-    "excerpt": "LangBot ist eine selbst gehostete Plattform, die KI-Modelle mit Chat-Apps wie Discord verbindet. Lokale Modelle über Ollama; Telemetrie standardmäßig an.",
+    "excerpt": "LangBot ist eine selbst gehostete Plattform, die KI-Modelle mit Chat-Apps wie Discord verbindet. Lokale Modelle via Ollama; Doku: Opt-out-Telemetrie.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/de/power-local-llm/langbot-review",
@@ -74621,7 +74621,7 @@
   {
     "lang": "fr",
     "title": "Test de LangBot : bots IA auto-hébergés pour applis de chat",
-    "excerpt": "LangBot est une plateforme auto-hébergée qui relie des modèles d’IA aux applis de chat. Modèles locaux via Ollama ; télémétrie active par défaut.",
+    "excerpt": "LangBot est une plateforme auto-hébergée qui relie des modèles d’IA aux applis de chat. Modèles locaux via Ollama ; télémétrie désactivable (doc).",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/fr/power-local-llm/langbot-review",
@@ -74630,7 +74630,7 @@
   {
     "lang": "ja",
     "title": "LangBotレビュー：チャットアプリ向けセルフホストAIボット",
-    "excerpt": "LangBotはDiscordやTelegramなどのチャットアプリにAIモデルをつなぐセルフホスト基盤です。OllamaでローカルモデルもOK。テレメトリは既定でオンです。",
+    "excerpt": "LangBotはDiscordやTelegramなどのチャットアプリにAIモデルをつなぐセルフホスト基盤です。Ollamaでローカルモデルも利用可。文書にはオプトアウト式のテレメトリの記載があります。",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/ja/power-local-llm/langbot-review",
@@ -74639,7 +74639,7 @@
   {
     "lang": "zh",
     "title": "LangBot 评测：面向聊天应用的自托管 AI 机器人",
-    "excerpt": "LangBot 是自托管平台，把 AI 模型接入 Discord、Telegram 等聊天应用。可通过 Ollama 使用本地模型；遥测默认开启，可在配置中关闭。",
+    "excerpt": "LangBot 是自托管平台，把 AI 模型接入 Discord、Telegram 等聊天应用。可通过 Ollama 使用本地模型；其文档介绍了可关闭的遥测。",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/zh/power-local-llm/langbot-review",
@@ -74648,7 +74648,7 @@
   {
     "lang": "es",
     "title": "Reseña de LangBot: bots de IA autoalojados para apps de chat",
-    "excerpt": "LangBot es una plataforma autoalojada que conecta modelos de IA con apps de chat como Discord. Modelos locales con Ollama; telemetría activa por defecto.",
+    "excerpt": "LangBot es una plataforma autoalojada que conecta modelos de IA con apps de chat. Modelos locales con Ollama; su doc describe telemetría desactivable.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/es/power-local-llm/langbot-review",
@@ -74657,7 +74657,7 @@
   {
     "lang": "pt",
     "title": "Análise do LangBot: bots de IA auto-hospedados para apps de chat",
-    "excerpt": "O LangBot é uma plataforma auto-hospedada que conecta modelos de IA a apps de chat como Discord. Modelos locais via Ollama; telemetria ativada por padrão.",
+    "excerpt": "O LangBot é uma plataforma auto-hospedada que conecta modelos de IA a apps de chat. Modelos locais via Ollama; a doc descreve telemetria desativável.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/pt/power-local-llm/langbot-review",
@@ -74666,7 +74666,7 @@
   {
     "lang": "ar",
     "title": "مراجعة LangBot: روبوتات ذكاء اصطناعي ذاتية الاستضافة لتطبيقات الدردشة",
-    "excerpt": "LangBot منصة ذاتية الاستضافة تربط نماذج الذكاء الاصطناعي بتطبيقات الدردشة مثل Discord. النماذج المحلية عبر Ollama؛ والقياس عن بُعد مفعّل افتراضيًا.",
+    "excerpt": "LangBot منصة ذاتية الاستضافة تربط نماذج الذكاء الاصطناعي بتطبيقات الدردشة. النماذج المحلية عبر Ollama؛ وثائقه تصف قياسًا عن بُعد قابلًا للإيقاف.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/ar/power-local-llm/langbot-review",
@@ -74675,7 +74675,7 @@
   {
     "lang": "ko",
     "title": "LangBot 리뷰: 채팅 앱용 자체 호스팅 AI 봇",
-    "excerpt": "LangBot은 Discord, Telegram 같은 채팅 앱에 AI 모델을 연결하는 자체 호스팅 플랫폼입니다. Ollama로 로컬 모델을 쓸 수 있고 텔레메트리는 기본으로 켜져 있습니다.",
+    "excerpt": "LangBot은 채팅 앱에 AI 모델을 연결하는 자체 호스팅 플랫폼입니다. Ollama로 로컬 모델을 쓸 수 있고 문서에 끌 수 있는 텔레메트리가 설명됩니다.",
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/ko/power-local-llm/langbot-review",
