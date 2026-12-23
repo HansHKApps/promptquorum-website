@@ -662,7 +662,7 @@ const HUB_TEMPLATE_COPY: Partial<Record<Lang, HubTemplateCopy>> = {
     pill: '프롬프트 요점',
     title: '로컬 LLM 질문에 대한 빠른 답변',
     titleHighlight: '로컬 LLM',
-    intro: 'Prompt Bites는 로컬 LLM 질문 {count}개에 **60초 이하**로 답합니다. VRAM에 맞는 모델, Ollama와 LM Studio, 양자화, 예산별 GPU부터 한국어에 강한 모델까지 다룹니다.',
+    intro: 'Prompt Bites는 로컬 LLM 질문 {count}개에 **60초 이하**로 답합니다. VRAM에 맞는 모델, Ollama와 LM Studio, 양자화, 예산별 GPU부터 한국어에 강한 모델까지 다룹니다. 각 답변은 더 자세한 심층 가이드로 연결됩니다.',
     primaryCta: 'VRAM 가이드로 시작하기',
     secondaryCta: '모든 주제 보기',
     summary: [
