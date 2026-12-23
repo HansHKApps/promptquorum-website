@@ -1497,3 +1497,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/smart-home/sensor-fusion-smart-home,1866,3554,2071,383,111.0,20.5,0,a144ec88d,b31760a94
 2026-12-22,batch3,/prompt-bites/local-ai-trend-frontier-desktop-ai,2739,3654,1228,313,44.8,11.4,1,a144ec88d,0eaba707c
 2026-12-22,batch3,/prompt-bites/local-ai-trend-hybrid-local-cloud-routing,1621,2535,1238,324,76.4,20.0,1,a144ec88d,f7f95b5c5
+2026-12-23,batch4,/power-local-llm/local-ai-agents-with-mcp,7012,8701,2501,812,35.7,11.6,69,0b4b75a8c,ba8a9d745
