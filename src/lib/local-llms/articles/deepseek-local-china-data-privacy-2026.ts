@@ -110,8 +110,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**When you self-host a DeepSeek open-weight model with cloud features off, there is no DeepSeek server in the loop, so your prompts and outputs are not sent to China.** This is the single change that resolves the data-flow problem: you have removed the service that stored data abroad.',
           'You do not have to take this on trust. Run the model with the network monitored or blocked and confirm that nothing leaves during a session. One catch with Ollama: models with a cloud tag run on Ollama\'s servers, not on your machine. To rule that out, [disable Ollama\'s cloud features](https://docs.ollama.com/faq) with OLLAMA_NO_CLOUD=1 or "disable_ollama_cloud": true in ~/.ollama/server.json, then restart Ollama.',
-          'For the practical, fully offline setup — including how to verify "truly offline" with traffic monitoring — see [Run DeepSeek Offline 2026: Self-Hosted Setup](/power-local-llm/deepseek-offline-china-self-hosted-2026). For choosing which distill to run, see [Best Local Reasoning Model 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
-          'The same data logic applies to newer open weights: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 billion backbone parameters) and [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1.6 trillion parameters) are both MIT-licensed. The practical difference is hardware. Models of this size need multi-GPU servers or very large amounts of memory, not one consumer graphics card, so an R1 distill remains the realistic single-GPU choice. See [Best Local Reasoning Model 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
+          'For the practical, fully offline setup — including how to verify "truly offline" with traffic monitoring — see [Run DeepSeek Offline 2026: Self-Hosted Setup](/power-local-llm/deepseek-offline-china-self-hosted-2026). For choosing which distill to run, see [Best Local Reasoning Model 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
+          'The same data logic applies to newer open weights: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 billion backbone parameters) and [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1.6 trillion parameters) are both MIT-licensed. The practical difference is hardware. Models of this size need multi-GPU servers or very large amounts of memory, not one consumer graphics card, so an R1 distill remains the realistic single-GPU choice. See [Best Local Reasoning Model 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
         ],
         snippetBlocks: [
           {
@@ -223,7 +223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Related Guides',
         items: [
           '[Run DeepSeek Offline 2026: Self-Hosted Setup](/power-local-llm/deepseek-offline-china-self-hosted-2026) — the practical offline deployment and how to verify it',
-          '[Best Local Reasoning Model 2026: DeepSeek-R1 Ranked](/local-llms/best-local-reasoning-model-deepseek-r1-2026) — choose the open-weight distill to self-host',
+          '[Best Local Reasoning Model 2026: DeepSeek-R1 Ranked](/local-llms/best-local-reasoning-model-deepseek-r1) — choose the open-weight distill to self-host',
           '[Is DeepSeek GDPR Safe?](/prompt-bites/is-deepseek-gdpr-safe) — the focused compliance question in brief',
           '[DeepSeek-R1 vs the Distills](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — what the open-weight distills keep and lose versus the full model',
         ],
@@ -365,8 +365,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Wenn Sie ein offenes DeepSeek-Modell mit ausgeschalteten Cloud-Funktionen selbst betreiben, ist kein DeepSeek-Server beteiligt, Ihre Eingaben und Ausgaben werden also nicht nach China gesendet.** Diese eine Änderung löst das Datenfluss-Problem: Der Dienst, der Daten im Ausland gespeichert hat, entfällt.',
           'Sie müssen das nicht auf Vertrauen hinnehmen. Betreiben Sie das Modell mit überwachtem oder gesperrtem Netzwerk und prüfen Sie, dass während einer Sitzung nichts abfließt. Ein Haken bei Ollama: Modelle mit Cloud-Tag laufen auf den Servern von Ollama, nicht auf Ihrem Rechner. Um das auszuschließen, [deaktivieren Sie die Cloud-Funktionen](https://docs.ollama.com/faq) mit OLLAMA_NO_CLOUD=1 oder "disable_ollama_cloud": true in ~/.ollama/server.json und starten Ollama neu.',
-          'Für das praktische, vollständig offline laufende Setup – einschließlich der Überprüfung von „wirklich offline" per Datenverkehrsüberwachung – siehe [DeepSeek offline betreiben 2026: Setup im Selbstbetrieb](/power-local-llm/deepseek-offline-china-self-hosted-2026). Zur Auswahl der zu betreibenden Distillation siehe [Bestes lokales Reasoning-Modell 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
-          'Für neuere offene Gewichte gilt dieselbe Datenlogik: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 Milliarden Backbone-Parameter) und [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 Billionen Parameter) stehen beide unter MIT-Lizenz. Der praktische Unterschied liegt bei der Hardware. Modelle dieser Größe brauchen Multi-GPU-Server oder sehr viel Arbeitsspeicher, nicht eine einzelne Consumer-Grafikkarte; für eine GPU bleibt eine R1-Distillation die realistische Wahl. Siehe [Bestes lokales Reasoning-Modell 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
+          'Für das praktische, vollständig offline laufende Setup – einschließlich der Überprüfung von „wirklich offline" per Datenverkehrsüberwachung – siehe [DeepSeek offline betreiben 2026: Setup im Selbstbetrieb](/power-local-llm/deepseek-offline-china-self-hosted-2026). Zur Auswahl der zu betreibenden Distillation siehe [Bestes lokales Reasoning-Modell 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
+          'Für neuere offene Gewichte gilt dieselbe Datenlogik: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 Milliarden Backbone-Parameter) und [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 Billionen Parameter) stehen beide unter MIT-Lizenz. Der praktische Unterschied liegt bei der Hardware. Modelle dieser Größe brauchen Multi-GPU-Server oder sehr viel Arbeitsspeicher, nicht eine einzelne Consumer-Grafikkarte; für eine GPU bleibt eine R1-Distillation die realistische Wahl. Siehe [Bestes lokales Reasoning-Modell 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
         ],
         snippetBlocks: [
           {
@@ -478,7 +478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verwandte Leitfäden',
         items: [
           '[DeepSeek offline betreiben 2026: Setup im Selbstbetrieb](/power-local-llm/deepseek-offline-china-self-hosted-2026) — die praktische Offline-Bereitstellung und ihre Überprüfung',
-          '[Bestes lokales Reasoning-Modell 2026: DeepSeek-R1 im Ranking](/local-llms/best-local-reasoning-model-deepseek-r1-2026) — die offene Distillation für den Selbstbetrieb wählen',
+          '[Bestes lokales Reasoning-Modell 2026: DeepSeek-R1 im Ranking](/local-llms/best-local-reasoning-model-deepseek-r1) — die offene Distillation für den Selbstbetrieb wählen',
           '[Ist DeepSeek DSGVO-konform?](/prompt-bites/is-deepseek-gdpr-safe) — die fokussierte Compliance-Frage in Kürze',
           '[DeepSeek-R1 vs. die Distillationen](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — was die offenen Distillationen gegenüber dem vollen Modell behalten und verlieren',
         ],
@@ -620,8 +620,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Lorsque vous auto-hébergez un modèle DeepSeek à poids ouverts avec les fonctions cloud désactivées, aucun serveur DeepSeek n\'intervient : vos requêtes et réponses ne sont pas envoyées en Chine.** C\'est le seul changement nécessaire pour régler le problème du flux de données : vous retirez le service qui les stockait à l\'étranger.',
           'Vous n\'avez pas à le croire sur parole. Exécutez le modèle avec le réseau surveillé ou coupé et vérifiez que rien ne sort pendant une session. Attention avec Ollama : les modèles portant un tag cloud tournent sur les serveurs d\'Ollama, pas sur votre machine. Pour l\'exclure, [désactivez les fonctions cloud](https://docs.ollama.com/faq) avec OLLAMA_NO_CLOUD=1 ou "disable_ollama_cloud": true dans ~/.ollama/server.json, puis redémarrez Ollama.',
-          'Pour la configuration pratique, entièrement hors ligne — y compris comment vérifier le « vraiment hors ligne » par surveillance du trafic — voir [Exécuter DeepSeek hors ligne 2026 : configuration auto-hébergée](/power-local-llm/deepseek-offline-china-self-hosted-2026). Pour choisir la distillation à exécuter, voir [Meilleur modèle de raisonnement local 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
-          'La même logique de données vaut pour les poids plus récents : [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 milliards de paramètres de base) et [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 billion de paramètres) sont sous licence MIT. La différence pratique est matérielle. Des modèles de cette taille exigent des serveurs multi-GPU ou énormément de mémoire, pas une carte graphique grand public ; sur un seul GPU, une distillation R1 reste le choix réaliste. Voir [Meilleur modèle de raisonnement local 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
+          'Pour la configuration pratique, entièrement hors ligne — y compris comment vérifier le « vraiment hors ligne » par surveillance du trafic — voir [Exécuter DeepSeek hors ligne 2026 : configuration auto-hébergée](/power-local-llm/deepseek-offline-china-self-hosted-2026). Pour choisir la distillation à exécuter, voir [Meilleur modèle de raisonnement local 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
+          'La même logique de données vaut pour les poids plus récents : [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 milliards de paramètres de base) et [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 billion de paramètres) sont sous licence MIT. La différence pratique est matérielle. Des modèles de cette taille exigent des serveurs multi-GPU ou énormément de mémoire, pas une carte graphique grand public ; sur un seul GPU, une distillation R1 reste le choix réaliste. Voir [Meilleur modèle de raisonnement local 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
         ],
         snippetBlocks: [
           {
@@ -733,7 +733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Guides associés',
         items: [
           '[Exécuter DeepSeek hors ligne 2026 : configuration auto-hébergée](/power-local-llm/deepseek-offline-china-self-hosted-2026) — le déploiement hors ligne pratique et sa vérification',
-          '[Meilleur modèle de raisonnement local 2026 : DeepSeek-R1 classé](/local-llms/best-local-reasoning-model-deepseek-r1-2026) — choisir la distillation à poids ouverts à auto-héberger',
+          '[Meilleur modèle de raisonnement local 2026 : DeepSeek-R1 classé](/local-llms/best-local-reasoning-model-deepseek-r1) — choisir la distillation à poids ouverts à auto-héberger',
           '[DeepSeek est-il conforme au RGPD ?](/prompt-bites/is-deepseek-gdpr-safe) — la question de conformité ciblée en bref',
           '[DeepSeek-R1 vs les distillations](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — ce que les distillations à poids ouverts conservent et perdent face au modèle complet',
         ],
@@ -875,8 +875,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**クラウド機能をオフにしてDeepSeekのオープンウェイトを自己ホストすると、DeepSeekのサーバーは関与せず、プロンプトと出力は中国に送られません。**データの流れの問題はこの一点の変更で解決します。データを国外に保存していたサービスがなくなるためです。',
           'これは信用に頼る必要がありません。ネットワークを監視または遮断した状態でモデルを動かし、セッション中に何も外に出ないことを確認してください。Ollamaには注意点があります。cloudタグの付いたモデルはあなたのマシンではなくOllamaのサーバーで動きます。これを防ぐには、OLLAMA_NO_CLOUD=1または~/.ollama/server.jsonの"disable_ollama_cloud": trueで[クラウド機能を無効化](https://docs.ollama.com/faq)し、Ollamaを再起動します。',
-          '実践的で完全にオフラインの構成（トラフィック監視で「本当にオフライン」かを確認する方法を含む）については、[DeepSeekをオフラインで動かす2026：自己ホスト構成](/power-local-llm/deepseek-offline-china-self-hosted-2026)を参照してください。どの蒸留モデルを動かすか選ぶには、[最良のローカル推論モデル2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026)を参照してください。',
-          '新しいオープンウェイトにも同じデータの考え方が当てはまります。[DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)（バックボーン5520億パラメータ）と[DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)（1.6兆パラメータ）はいずれもMITライセンスです。実質的な違いはハードウェアです。この規模のモデルには複数GPUのサーバーや大量のメモリが必要で、一般向けGPU1枚では足りないため、単一GPUではR1蒸留モデルが現実的な選択です。[最良のローカル推論モデル2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026)も参照してください。',
+          '実践的で完全にオフラインの構成（トラフィック監視で「本当にオフライン」かを確認する方法を含む）については、[DeepSeekをオフラインで動かす2026：自己ホスト構成](/power-local-llm/deepseek-offline-china-self-hosted-2026)を参照してください。どの蒸留モデルを動かすか選ぶには、[最良のローカル推論モデル2026](/local-llms/best-local-reasoning-model-deepseek-r1)を参照してください。',
+          '新しいオープンウェイトにも同じデータの考え方が当てはまります。[DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)（バックボーン5520億パラメータ）と[DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)（1.6兆パラメータ）はいずれもMITライセンスです。実質的な違いはハードウェアです。この規模のモデルには複数GPUのサーバーや大量のメモリが必要で、一般向けGPU1枚では足りないため、単一GPUではR1蒸留モデルが現実的な選択です。[最良のローカル推論モデル2026](/local-llms/best-local-reasoning-model-deepseek-r1)も参照してください。',
         ],
         snippetBlocks: [
           {
@@ -988,7 +988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '関連ガイド',
         items: [
           '[DeepSeekをオフラインで動かす2026：自己ホスト構成](/power-local-llm/deepseek-offline-china-self-hosted-2026) — 実践的なオフラインのデプロイとその検証方法',
-          '[最良のローカル推論モデル2026：DeepSeek-R1ランキング](/local-llms/best-local-reasoning-model-deepseek-r1-2026) — 自己ホストするオープンウェイトの蒸留モデルを選ぶ',
+          '[最良のローカル推論モデル2026：DeepSeek-R1ランキング](/local-llms/best-local-reasoning-model-deepseek-r1) — 自己ホストするオープンウェイトの蒸留モデルを選ぶ',
           '[DeepSeekはGDPR上安全か？](/prompt-bites/is-deepseek-gdpr-safe) — 絞り込んだコンプライアンスの論点を手短に',
           '[DeepSeek-R1対蒸留モデル](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — オープンウェイトの蒸留モデルがフルモデルに対して何を保ち、何を失うか',
         ],
@@ -1130,8 +1130,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**在关闭云功能的情况下自托管 DeepSeek 开放权重模型，链路中没有 DeepSeek 服务器，提示词和输出不会发送到中国。**这一项改变就解决了数据流动问题：你去掉了在境外存储数据的服务。',
           '这一点不必只靠信任。在监控或阻断网络的情况下运行模型，确认会话期间没有任何数据外传。Ollama 有一个需要注意的地方：带 cloud 标签的模型运行在 Ollama 的服务器上，而不是你的电脑上。要排除这种情况，可用 OLLAMA_NO_CLOUD=1 或在 ~/.ollama/server.json 中设置 "disable_ollama_cloud": true 来[关闭云功能](https://docs.ollama.com/faq)，然后重启 Ollama。',
-          '关于实用、完全离线的部署——包括如何用流量监控确认「真正离线」——参见 [离线运行 DeepSeek 2026：自托管部署](/power-local-llm/deepseek-offline-china-self-hosted-2026)。关于选择运行哪个蒸馏模型，参见 [2026 最佳本地推理模型](/local-llms/best-local-reasoning-model-deepseek-r1-2026)。',
-          '更新的开放权重适用同样的数据逻辑：[DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)（主干 5520 亿参数）和 [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)（1.6 万亿参数）均为 MIT 许可。实际差别在硬件。这种规模的模型需要多 GPU 服务器或极大的内存，单张消费级显卡不够；单卡用户仍以 R1 蒸馏模型为现实选择。参见 [2026 最佳本地推理模型](/local-llms/best-local-reasoning-model-deepseek-r1-2026)。',
+          '关于实用、完全离线的部署——包括如何用流量监控确认「真正离线」——参见 [离线运行 DeepSeek 2026：自托管部署](/power-local-llm/deepseek-offline-china-self-hosted-2026)。关于选择运行哪个蒸馏模型，参见 [2026 最佳本地推理模型](/local-llms/best-local-reasoning-model-deepseek-r1)。',
+          '更新的开放权重适用同样的数据逻辑：[DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)（主干 5520 亿参数）和 [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)（1.6 万亿参数）均为 MIT 许可。实际差别在硬件。这种规模的模型需要多 GPU 服务器或极大的内存，单张消费级显卡不够；单卡用户仍以 R1 蒸馏模型为现实选择。参见 [2026 最佳本地推理模型](/local-llms/best-local-reasoning-model-deepseek-r1)。',
         ],
         snippetBlocks: [
           {
@@ -1243,7 +1243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关指南',
         items: [
           '[离线运行 DeepSeek 2026：自托管部署](/power-local-llm/deepseek-offline-china-self-hosted-2026) — 实用的离线部署及其验证方法',
-          '[2026 最佳本地推理模型：DeepSeek-R1 排名](/local-llms/best-local-reasoning-model-deepseek-r1-2026) — 选择要自托管的开放权重蒸馏模型',
+          '[2026 最佳本地推理模型：DeepSeek-R1 排名](/local-llms/best-local-reasoning-model-deepseek-r1) — 选择要自托管的开放权重蒸馏模型',
           '[DeepSeek 是否符合 GDPR？](/prompt-bites/is-deepseek-gdpr-safe) — 聚焦的合规问题简述',
           '[DeepSeek-R1 对比蒸馏模型](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — 开放权重蒸馏模型相比完整模型保留了什么、失去了什么',
         ],
@@ -1385,8 +1385,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Cuando autohospedas un modelo DeepSeek de pesos abiertos con la nube desactivada, no interviene ningún servidor de DeepSeek, así que tus consultas y respuestas no se envían a China.** Ese único cambio resuelve el problema del flujo de datos: quitas el servicio que los guardaba en el extranjero.',
           'No tienes que creerlo sin más. Ejecuta el modelo con la red vigilada o bloqueada y comprueba que no sale nada durante la sesión. Un detalle con Ollama: los modelos con etiqueta cloud se ejecutan en los servidores de Ollama, no en tu equipo. Para descartarlo, [desactiva las funciones en la nube](https://docs.ollama.com/faq) con OLLAMA_NO_CLOUD=1 o "disable_ollama_cloud": true en ~/.ollama/server.json y reinicia Ollama.',
-          'Para la configuración práctica y totalmente sin conexión —incluido cómo verificar el «realmente sin conexión» con monitoreo de tráfico— consulta [Ejecutar DeepSeek sin conexión 2026: configuración autohospedada](/power-local-llm/deepseek-offline-china-self-hosted-2026). Para elegir qué destilación ejecutar, consulta [Mejor modelo de razonamiento local 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
-          'La misma lógica de datos se aplica a los pesos más recientes: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552.000 millones de parámetros base) y [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 billones de parámetros) tienen licencia MIT. La diferencia práctica está en el hardware. Modelos de este tamaño requieren servidores con varias GPU o muchísima memoria, no una tarjeta de consumo; con una sola GPU, una destilación de R1 sigue siendo la opción realista. Consulta [Mejor modelo de razonamiento local 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
+          'Para la configuración práctica y totalmente sin conexión —incluido cómo verificar el «realmente sin conexión» con monitoreo de tráfico— consulta [Ejecutar DeepSeek sin conexión 2026: configuración autohospedada](/power-local-llm/deepseek-offline-china-self-hosted-2026). Para elegir qué destilación ejecutar, consulta [Mejor modelo de razonamiento local 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
+          'La misma lógica de datos se aplica a los pesos más recientes: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552.000 millones de parámetros base) y [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 billones de parámetros) tienen licencia MIT. La diferencia práctica está en el hardware. Modelos de este tamaño requieren servidores con varias GPU o muchísima memoria, no una tarjeta de consumo; con una sola GPU, una destilación de R1 sigue siendo la opción realista. Consulta [Mejor modelo de razonamiento local 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
         ],
         snippetBlocks: [
           {
@@ -1498,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Guías relacionadas',
         items: [
           '[Ejecutar DeepSeek sin conexión 2026: configuración autohospedada](/power-local-llm/deepseek-offline-china-self-hosted-2026) — el despliegue práctico sin conexión y cómo verificarlo',
-          '[Mejor modelo de razonamiento local 2026: DeepSeek-R1 clasificado](/local-llms/best-local-reasoning-model-deepseek-r1-2026) — elige la destilación de pesos abiertos para autohospedar',
+          '[Mejor modelo de razonamiento local 2026: DeepSeek-R1 clasificado](/local-llms/best-local-reasoning-model-deepseek-r1) — elige la destilación de pesos abiertos para autohospedar',
           '[¿Es DeepSeek seguro de cara al RGPD?](/prompt-bites/is-deepseek-gdpr-safe) — la cuestión de cumplimiento enfocada, en breve',
           '[DeepSeek-R1 vs las destilaciones](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — qué conservan y pierden las destilaciones de pesos abiertos frente al modelo completo',
         ],
@@ -1640,8 +1640,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Quando você auto-hospeda um modelo DeepSeek de pesos abertos com a nuvem desligada, nenhum servidor da DeepSeek participa, então seus prompts e respostas não são enviados para a China.** Essa única mudança resolve o problema do fluxo de dados: você remove o serviço que os guardava no exterior.',
           'Você não precisa aceitar isso por confiança. Rode o modelo com a rede monitorada ou bloqueada e confirme que nada sai durante a sessão. Um detalhe no Ollama: modelos com tag cloud rodam nos servidores do Ollama, não na sua máquina. Para descartar isso, [desative os recursos de nuvem](https://docs.ollama.com/faq) com OLLAMA_NO_CLOUD=1 ou "disable_ollama_cloud": true em ~/.ollama/server.json e reinicie o Ollama.',
-          'Para a configuração prática, totalmente offline — incluindo como verificar "realmente offline" com monitoramento de tráfego — veja [Rodar DeepSeek Offline 2026: configuração auto-hospedada](/power-local-llm/deepseek-offline-china-self-hosted-2026). Para escolher qual distilação rodar, veja [Melhor modelo de raciocínio local 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
-          'A mesma lógica de dados vale para os pesos mais novos: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 bilhões de parâmetros base) e [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 trilhão de parâmetros) têm licença MIT. A diferença prática está no hardware. Modelos desse porte exigem servidores com várias GPUs ou muita memória, não uma placa de vídeo comum; em uma única GPU, uma destilação do R1 continua sendo a escolha realista. Veja [Melhor modelo de raciocínio local 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
+          'Para a configuração prática, totalmente offline — incluindo como verificar "realmente offline" com monitoramento de tráfego — veja [Rodar DeepSeek Offline 2026: configuração auto-hospedada](/power-local-llm/deepseek-offline-china-self-hosted-2026). Para escolher qual distilação rodar, veja [Melhor modelo de raciocínio local 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
+          'A mesma lógica de dados vale para os pesos mais novos: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 bilhões de parâmetros base) e [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1,6 trilhão de parâmetros) têm licença MIT. A diferença prática está no hardware. Modelos desse porte exigem servidores com várias GPUs ou muita memória, não uma placa de vídeo comum; em uma única GPU, uma destilação do R1 continua sendo a escolha realista. Veja [Melhor modelo de raciocínio local 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
         ],
         snippetBlocks: [
           {
@@ -1753,7 +1753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Guias relacionados',
         items: [
           '[Rodar DeepSeek Offline 2026: configuração auto-hospedada](/power-local-llm/deepseek-offline-china-self-hosted-2026) — a implantação offline prática e como verificá-la',
-          '[Melhor modelo de raciocínio local 2026: DeepSeek-R1 ranqueado](/local-llms/best-local-reasoning-model-deepseek-r1-2026) — escolha a distilação de pesos abertos para auto-hospedar',
+          '[Melhor modelo de raciocínio local 2026: DeepSeek-R1 ranqueado](/local-llms/best-local-reasoning-model-deepseek-r1) — escolha a distilação de pesos abertos para auto-hospedar',
           '[O DeepSeek é seguro para a LGPD?](/prompt-bites/is-deepseek-gdpr-safe) — a questão focada de conformidade em resumo',
           '[DeepSeek-R1 vs. as distilações](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — o que as distilações de pesos abertos mantêm e perdem em relação ao modelo completo',
         ],
@@ -1895,8 +1895,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**عند استضافة نموذج DeepSeek مفتوح الأوزان ذاتيًا مع تعطيل الميزات السحابية، لا يشارك أي خادم من DeepSeek، فلا تُرسل طلباتك ومخرجاتك إلى الصين.** وهذا التغيير وحده يحل مشكلة تدفق البيانات لأنك أزلت الخدمة التي كانت تخزّنها في الخارج.',
           'لا داعي للتصديق دون تحقّق. شغّل النموذج مع مراقبة الشبكة أو حجبها وتأكد من عدم خروج أي شيء خلال الجلسة. انتبه مع Ollama: النماذج ذات وسم cloud تعمل على خوادم Ollama لا على جهازك. لاستبعاد ذلك [عطّل الميزات السحابية](https://docs.ollama.com/faq) عبر OLLAMA_NO_CLOUD=1 أو "disable_ollama_cloud": true في ~/.ollama/server.json ثم أعد تشغيل Ollama.',
-          'للإعداد العملي غير المتصل بالكامل — بما في ذلك كيفية التحقق من "غير متصل حقًا" بمراقبة حركة المرور — راجع [تشغيل DeepSeek دون اتصال 2026: إعداد الاستضافة الذاتية](/power-local-llm/deepseek-offline-china-self-hosted-2026). ولاختيار التقطير الذي تشغّله، راجع [أفضل نموذج استدلال محلي 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
-          'وينطبق منطق البيانات نفسه على الأوزان الأحدث: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 مليار معامل أساسي) و[DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1.6 تريليون معامل) كلاهما بترخيص MIT. الفرق العملي في العتاد. فنماذج بهذا الحجم تحتاج خوادم متعددة وحدات GPU أو ذاكرة ضخمة، لا بطاقة استهلاكية واحدة، لذا يبقى تقطير R1 الخيار الواقعي على وحدة واحدة. راجع [أفضل نموذج استدلال محلي 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026).',
+          'للإعداد العملي غير المتصل بالكامل — بما في ذلك كيفية التحقق من "غير متصل حقًا" بمراقبة حركة المرور — راجع [تشغيل DeepSeek دون اتصال 2026: إعداد الاستضافة الذاتية](/power-local-llm/deepseek-offline-china-self-hosted-2026). ولاختيار التقطير الذي تشغّله، راجع [أفضل نموذج استدلال محلي 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
+          'وينطبق منطق البيانات نفسه على الأوزان الأحدث: [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) (552 مليار معامل أساسي) و[DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) (1.6 تريليون معامل) كلاهما بترخيص MIT. الفرق العملي في العتاد. فنماذج بهذا الحجم تحتاج خوادم متعددة وحدات GPU أو ذاكرة ضخمة، لا بطاقة استهلاكية واحدة، لذا يبقى تقطير R1 الخيار الواقعي على وحدة واحدة. راجع [أفضل نموذج استدلال محلي 2026](/local-llms/best-local-reasoning-model-deepseek-r1).',
         ],
         snippetBlocks: [
           {
@@ -2008,7 +2008,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'أدلة ذات صلة',
         items: [
           '[تشغيل DeepSeek دون اتصال 2026: إعداد الاستضافة الذاتية](/power-local-llm/deepseek-offline-china-self-hosted-2026) — النشر العملي دون اتصال وكيفية التحقق منه',
-          '[أفضل نموذج استدلال محلي 2026: DeepSeek-R1 مُصنَّفًا](/local-llms/best-local-reasoning-model-deepseek-r1-2026) — اختر تقطير الأوزان المفتوحة للاستضافة الذاتية',
+          '[أفضل نموذج استدلال محلي 2026: DeepSeek-R1 مُصنَّفًا](/local-llms/best-local-reasoning-model-deepseek-r1) — اختر تقطير الأوزان المفتوحة للاستضافة الذاتية',
           '[هل DeepSeek آمن للخصوصية؟](/prompt-bites/is-deepseek-gdpr-safe) — سؤال الامتثال المركّز باختصار',
           '[DeepSeek-R1 مقابل التقطيرات](/power-local-llm/deepseek-r1-vs-distills-explained-2026) — ما الذي تحتفظ به تقطيرات الأوزان المفتوحة وتفقده مقارنة بالنموذج الكامل',
         ],
@@ -2150,8 +2150,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**클라우드 기능을 끈 상태로 DeepSeek 오픈 가중치 모델을 자체 호스팅하면 DeepSeek 서버가 관여하지 않으므로 프롬프트와 출력이 중국으로 전송되지 않습니다.** 데이터 흐름 문제는 이 변화 하나로 해결됩니다. 데이터를 국외에 저장하던 서비스가 빠지기 때문입니다.',
           '이 점은 믿고 넘길 필요가 없습니다. 네트워크를 모니터링하거나 차단한 상태로 모델을 실행해 세션 동안 아무것도 나가지 않는지 확인하십시오. Ollama에는 주의할 점이 있습니다. cloud 태그가 붙은 모델은 내 컴퓨터가 아니라 Ollama 서버에서 실행됩니다. 이를 배제하려면 OLLAMA_NO_CLOUD=1 또는 ~/.ollama/server.json의 "disable_ollama_cloud": true로 [클라우드 기능을 끄고](https://docs.ollama.com/faq) Ollama를 다시 시작하십시오.',
-          '실용적이고 완전히 오프라인인 구성 — 트래픽 모니터링으로 "진정한 오프라인"을 검증하는 방법 포함 — 은 [DeepSeek 오프라인 실행 2026: 자체 호스팅 구성](/ko/power-local-llm/deepseek-offline-china-self-hosted-2026)을 참조하십시오. 어떤 디스틸을 실행할지 선택하려면 [최고의 로컬 추론 모델 2026](/ko/local-llms/best-local-reasoning-model-deepseek-r1-2026)을 참조하십시오.',
-          '더 새로운 오픈 가중치에도 같은 데이터 논리가 적용됩니다. [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)(백본 파라미터 5,520억 개)와 [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)(1.6조 개)는 모두 MIT 라이선스입니다. 실질적 차이는 하드웨어입니다. 이 규모의 모델은 다중 GPU 서버나 매우 큰 메모리가 필요해 소비자용 그래픽카드 한 장으로는 어렵기 때문에, 단일 GPU에서는 R1 디스틸이 현실적인 선택입니다. [최고의 로컬 추론 모델 2026](/local-llms/best-local-reasoning-model-deepseek-r1-2026)을 참조하십시오.',
+          '실용적이고 완전히 오프라인인 구성 — 트래픽 모니터링으로 "진정한 오프라인"을 검증하는 방법 포함 — 은 [DeepSeek 오프라인 실행 2026: 자체 호스팅 구성](/ko/power-local-llm/deepseek-offline-china-self-hosted-2026)을 참조하십시오. 어떤 디스틸을 실행할지 선택하려면 [최고의 로컬 추론 모델 2026](/ko/local-llms/best-local-reasoning-model-deepseek-r1)을 참조하십시오.',
+          '더 새로운 오픈 가중치에도 같은 데이터 논리가 적용됩니다. [DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)(백본 파라미터 5,520억 개)와 [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)(1.6조 개)는 모두 MIT 라이선스입니다. 실질적 차이는 하드웨어입니다. 이 규모의 모델은 다중 GPU 서버나 매우 큰 메모리가 필요해 소비자용 그래픽카드 한 장으로는 어렵기 때문에, 단일 GPU에서는 R1 디스틸이 현실적인 선택입니다. [최고의 로컬 추론 모델 2026](/local-llms/best-local-reasoning-model-deepseek-r1)을 참조하십시오.',
         ],
         snippetBlocks: [
           {
@@ -2263,7 +2263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '관련 가이드',
         items: [
           '[DeepSeek 오프라인 실행 2026: 자체 호스팅 구성](/ko/power-local-llm/deepseek-offline-china-self-hosted-2026) — 실용적 오프라인 배포와 검증 방법',
-          '[최고의 로컬 추론 모델 2026: DeepSeek-R1 순위](/ko/local-llms/best-local-reasoning-model-deepseek-r1-2026) — 자체 호스팅할 오픈 가중치 디스틸 선택',
+          '[최고의 로컬 추론 모델 2026: DeepSeek-R1 순위](/ko/local-llms/best-local-reasoning-model-deepseek-r1) — 자체 호스팅할 오픈 가중치 디스틸 선택',
           '[DeepSeek는 개인정보 보호에 안전합니까?](/ko/prompt-bites/is-deepseek-gdpr-safe) — 규제 준수 질문을 간결하게',
           '[DeepSeek-R1 vs 디스틸](/ko/power-local-llm/deepseek-r1-vs-distills-explained-2026) — 오픈 가중치 디스틸이 전체 모델 대비 무엇을 유지하고 잃는가',
         ],

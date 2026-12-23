@@ -2649,7 +2649,7 @@
     ]
   },
   {
-    "file": "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts",
+    "file": "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts",
     "models": [
       "DeepSeek-R1",
       "DeepSeek-R1-0528-Qwen3-8B",
