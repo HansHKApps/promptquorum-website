@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -130524,6 +130524,159 @@
       "clicks": 2,
       "ctr": 0.012578616352201259,
       "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b5043f8b-a1f7-4e32-ac36-430a75c3ea42",
+    "slug": "/power-local-llm/open-paper-review",
+    "date": "2026-12-23T11:25:28.208Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Open Paper Review: AI Research Paper Workspace",
+        "new": "Open Paper AI Review: Hosted Research Paper Workspace"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Open Paper review: open-source (AGPL-3.0) hosted AI workspace for reading and annotating research papers with cited answers, data tables, and Zotero sync. Cloud AI only.",
+        "new": "Open Paper AI review: open-source (AGPL-3.0) hosted workspace at openpaper.ai for reading research papers with cited answers and Zotero sync. Cloud AI."
+      },
+      {
+        "field": "de.title",
+        "old": "Open Paper Review: KI-Arbeitsbereich für wissenschaftliche Arbeiten",
+        "new": "Open Paper Rezension: KI-Arbeitsbereich zum Lesen wissenschaftlicher Arbeiten"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Open Paper Review: KI für wissenschaftliche Arbeiten",
+        "new": "Open Paper Rezension: KI-Arbeitsbereich für Paper"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Open Paper Review: quelloffener (AGPL-3.0) gehosteter KI-Arbeitsbereich zum Lesen und Annotieren wissenschaftlicher Arbeiten mit Quellenangaben, Datentabellen und Zotero-Sync. Nur Cloud-KI.",
+        "new": "Open Paper Rezension: quelloffener (AGPL-3.0) Cloud-Arbeitsbereich unter openpaper.ai zum Lesen von Fachartikeln mit Quellenangaben und Zotero-Sync."
+      },
+      {
+        "field": "fr.title",
+        "old": "Open Paper : avis sur cet espace de travail IA pour articles de recherche",
+        "new": "Open Paper : avis sur cet espace de travail IA pour lire des articles de recherche"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Open Paper : avis sur l\\'outil IA pour la recherche",
+        "new": "Avis sur Open Paper : espace de travail IA pour articles"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avis Open Paper : espace de travail IA hébergé et open source (AGPL-3.0) pour lire et annoter des articles de recherche avec citations, tableaux de données et sync Zotero. IA cloud uniquement.",
+        "new": "Avis sur Open Paper : espace hébergé open source (AGPL-3.0) sur openpaper.ai pour lire des articles avec réponses sourcées et Zotero. IA cloud."
+      },
+      {
+        "field": "es.title",
+        "old": "Open Paper: reseña de este espacio de trabajo de IA para artículos de investigación",
+        "new": "Open Paper: reseña de este espacio de trabajo de IA para leer artículos de investigación"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Open Paper: reseña de la IA para investigación",
+        "new": "Reseña de Open Paper: espacio de IA para leer papers"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Open Paper: espacio de trabajo de IA alojado y de código abierto (AGPL-3.0) para leer y anotar artículos de investigación con citas, tablas de datos y sync con Zotero. Solo IA en la nube.",
+        "new": "Reseña de Open Paper: espacio alojado de código abierto (AGPL-3.0) en openpaper.ai para leer artículos con respuestas citadas y Zotero. IA en la nube."
+      },
+      {
+        "field": "pt.title",
+        "old": "Open Paper: análise deste espaço de trabalho de IA para artigos de pesquisa",
+        "new": "Open Paper: análise deste espaço de trabalho de IA para ler artigos de pesquisa"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Open Paper: análise da IA para pesquisa",
+        "new": "Análise do Open Paper: espaço de IA para ler artigos"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Open Paper: espaço de trabalho de IA hospedado e de código aberto (AGPL-3.0) para ler e anotar artigos de pesquisa com citações, tabelas de dados e sync com Zotero. Apenas IA em nuvem.",
+        "new": "Análise do Open Paper: espaço hospedado de código aberto (AGPL-3.0) em openpaper.ai para ler artigos com respostas citadas e Zotero. IA na nuvem."
+      },
+      {
+        "field": "ja.title",
+        "old": "Open Paperレビュー：研究論文向けAIワークスペース",
+        "new": "Open Paperレビュー：研究論文を読むためのホスト型AIワークスペース"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Open Paperレビュー：研究論文AIツール",
+        "new": "Open Paperレビュー：論文を読むホスト型AI"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Open Paperレビュー：出典付き回答、データテーブル、Zotero連携を備えた、研究論文を読み注釈を付けるオープンソース（AGPL-3.0）のホスト型AIワークスペース。AIはクラウドのみで動作。",
+        "new": "Open Paperレビュー：openpaper.aiのオープンソース（AGPL-3.0）のホスト型ワークスペース。出典付き回答とZotero連携で論文を読む。AIはクラウド。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Open Paper 评测：用于阅读研究论文的 AI 工作区",
+        "new": "Open Paper 点评：用于阅读研究论文的托管式 AI 工作区"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Open Paper 评测：研究论文 AI 工具",
+        "new": "Open Paper 点评：阅读论文的托管式 AI 工作区"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Open Paper 评测：开源（AGPL-3.0）托管式 AI 工作区，用于阅读和注释研究论文，支持引用来源、数据表提取和 Zotero 同步。AI 功能仅运行于云端。",
+        "new": "Open Paper 点评：openpaper.ai 上的开源（AGPL-3.0）托管式工作区，支持带引用来源的论文阅读问答和 Zotero 同步。AI 在云端运行。"
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Open Paper: مساحة عمل ذكاء اصطناعي لقراءة الأوراق البحثية",
+        "new": "مراجعة Open Paper: مساحة عمل ذكاء اصطناعي مستضافة لقراءة الأوراق البحثية"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Open Paper: أداة ذكاء اصطناعي للأبحاث",
+        "new": "مراجعة Open Paper: مساحة ذكاء اصطناعي للأوراق البحثية"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Open Paper: مساحة عمل ذكاء اصطناعي مستضافة ومفتوحة المصدر (AGPL-3.0) لقراءة الأوراق البحثية وتعليقها مع الاستشهاد بالمصادر وجداول البيانات ومزامنة Zotero. ذكاء اصطناعي سحابي فقط.",
+        "new": "مراجعة Open Paper: مساحة عمل مستضافة مفتوحة المصدر (AGPL-3.0) على openpaper.ai لقراءة الأوراق بإجابات موثّقة ومزامنة Zotero. ذكاء اصطناعي سحابي."
+      },
+      {
+        "field": "ko.title",
+        "old": "Open Paper 리뷰: 연구 논문을 위한 AI 워크스페이스",
+        "new": "Open Paper 리뷰: 연구 논문을 읽는 호스팅형 AI 워크스페이스"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Open Paper 리뷰: 연구용 AI 도구",
+        "new": "Open Paper 리뷰: 논문 읽기용 호스팅형 AI 도구"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Open Paper 리뷰: 출처 표시, 데이터 테이블, Zotero 동기화를 지원하는 연구 논문용 오픈소스(AGPL-3.0) 호스팅형 AI 워크스페이스. AI 기능은 클라우드에서만 동작합니다.",
+        "new": "Open Paper 리뷰: openpaper.ai의 오픈소스(AGPL-3.0) 호스팅형 워크스페이스. 출처 표시 답변과 Zotero 동기화로 논문을 읽습니다. AI는 클라우드에서 동작합니다."
+      }
+    ],
+    "reason": "refresh: Teams per seat, terms page read, AI-training statement, meta rewrite, hero rewrite",
+    "queries": [
+      "open paper ai",
+      "open paper",
+      "openpaper ai",
+      "openpaper",
+      "what is open paper"
+    ],
+    "baseline": {
+      "position": 6.87,
+      "impressions": 778,
+      "clicks": 3,
+      "ctr": 0.0038560411311053984,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   }
