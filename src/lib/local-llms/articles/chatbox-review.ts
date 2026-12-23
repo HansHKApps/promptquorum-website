@@ -231,7 +231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Tool': '**Chatbox**', 'Best for': 'One app across desktop, mobile, and web with an optional paid plan', 'Deployment': 'Native install (Win/Mac/Linux/iOS/Android) + web', 'Price': 'Free (own keys) / paid plans from $3.99mo', 'License': 'GPLv3 (per README)' },
           { 'Tool': '**[Page Assist](/local-llms/page-assist-review)**', 'Best for': 'Chatting with local models and the current webpage, no server', 'Deployment': 'Browser extension (Chrome, Firefox, Edge)', 'Price': 'Free, donation-funded', 'License': 'MIT' },
-          { 'Tool': '**[LobeChat](/local-llms/lobechat-review)**', 'Best for': 'Polished UI, agent builder, plugin marketplace', 'Deployment': 'Self-hosted (Docker/Vercel/Zeabur)', 'Price': 'Free self-hosted / paid Cloud plan', 'License': 'LobeHub Community (Apache-based)' },
+          { 'Tool': '**[LobeChat](/local-llms/lobechat-review)**', 'Best for': 'Configurable agents, community marketplace', 'Deployment': 'Self-hosted (Docker/Vercel/Zeabur)', 'Price': 'Free self-hosted / paid Cloud plan', 'License': 'LobeHub Community (Apache-based)' },
           { 'Tool': '**[Big-AGI](/local-llms/big-agi-review)**', 'Best for': 'Comparing several models on one prompt (Beam)', 'Deployment': 'Self-hosted or hosted', 'Price': 'Free self-hosted / paid Pro plan', 'License': 'MIT' },
           { 'Tool': '**[NextChat](/local-llms/nextchat-review)**', 'Best for': 'Self-hosted chat, one-click Vercel deploy', 'Deployment': 'Self-hosted (Docker/Vercel) or native app', 'Price': 'Free self-hosted', 'License': 'MIT' },
         ],
@@ -246,7 +246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '✅ **You would rather pay a flat monthly fee than manage API keys and billing across multiple providers** -- a paid Chatbox AI plan bundles access behind one subscription.',
           '✅ **You want to bring your own API keys and pay nothing to Chatbox** -- the free app supports this fully, including local Ollama or LM Studio servers.',
           '✅ **You want image generation and formatted output (Markdown, LaTeX, code) in the same window as your chat.**',
-          '❌ **You want a plugin marketplace or agent builder as the primary feature** -- see [LobeChat](/local-llms/lobechat-review) instead.',
+          '❌ **You want a marketplace for community agents and MCP servers or agent builder as the primary feature** -- see [LobeChat](/local-llms/lobechat-review) instead.',
           '**If unsure:** install the free app, connect your own API key or a local Ollama model, and decide whether a paid Chatbox AI plan is worth it once you know your actual usage.',
         ],
       },
@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'When Should You NOT Use Chatbox?',
         content: 'Cross-platform reach is Chatbox\'s main strength, but a few gaps are worth knowing before committing.',
         items: [
-          '**If you want a plugin marketplace or an agent builder as the primary feature:** [LobeChat](/local-llms/lobechat-review)\'s README, as summarized in PromptQuorum\'s review, lists a marketplace for community agents, MCP servers and skills and configurable agents as core features.',
+          '**If you want a marketplace for community agents and MCP servers or an agent builder as the primary feature:** [LobeChat](/local-llms/lobechat-review)\'s README, as summarized in PromptQuorum\'s review, lists a marketplace for community agents, MCP servers and skills and configurable agents among its features.',
           '**If you want to compare multiple models on the same prompt side by side:** [Big-AGI](/local-llms/big-agi-review)\'s Beam feature is built for exactly this; the Chatbox release notes PromptQuorum read on 23 December 2026 (1.25.1 and earlier) do not mention a comparable built-in multi-model compare.',
           '**If you specifically want a plain MIT license with no copyleft terms:** the Chatbox README says GPLv3, which requires releasing modified redistributions under the same license, and the Terms of Service add further conditions -- see [Page Assist](/local-llms/page-assist-review), [Big-AGI](/local-llms/big-agi-review), or [NextChat](/local-llms/nextchat-review) for MIT-licensed alternatives.',
           '**If you want to chat from the browser without a separate native app:** [Page Assist](/local-llms/page-assist-review) runs as a browser extension rather than a separate native app.',
@@ -269,7 +269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Chatbox shares the "Web UIs & Browser Frontends" category in the [Local LLM Software Directory](/directory) with LobeChat, Big-AGI, NextChat, and Page Assist, but the five split into two genuinely different groups. Chatbox and Page Assist are both installable end-user clients -- an app or a browser extension you get directly, with no server to run -- while LobeChat, Big-AGI, and NextChat are self-hosted web apps you deploy yourself. The closest comparison for Chatbox is Page Assist, not the three self-hosted apps.',
         items: [
           '**[Page Assist](/local-llms/page-assist-review)** -- the other genuinely installable client in this group: a free, MIT-licensed browser extension rather than a native app, with no paid tier and no cross-platform mobile app.',
-          '**[LobeChat](/local-llms/lobechat-review)** -- a self-hosted, multi-provider chat interface with a plugin marketplace and agent builder, deployed to Docker or Vercel rather than installed directly.',
+          '**[LobeChat](/local-llms/lobechat-review)** -- a self-hosted, multi-provider chat interface with a community marketplace and agent builder, deployed to Docker or Vercel rather than installed directly.',
           '**[Big-AGI](/local-llms/big-agi-review)** -- a self-hosted or hosted, MIT-licensed interface whose standout feature is comparing multiple models on one prompt at once (Beam).',
           '**[NextChat](/local-llms/nextchat-review)** -- a self-hosted chat interface in the same directory segment, deployable with one click to Vercel.',
         ],
@@ -314,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory](/directory) -- the full catalog of local AI tools this article belongs to, including Chatbox\'s own directory entry.',
           '[Page Assist Review](/local-llms/page-assist-review) -- the other genuinely installable end-user client in the same directory segment, as a free browser extension instead of a native app.',
-          '[LobeChat Review](/local-llms/lobechat-review) -- a self-hosted alternative with a plugin marketplace and agent builder.',
+          '[LobeChat Review](/local-llms/lobechat-review) -- a self-hosted alternative with a community marketplace and agent builder.',
           '[Big-AGI Review](/local-llms/big-agi-review) -- a self-hosted or hosted alternative built around comparing multiple models on one prompt.',
           '[NextChat Review](/local-llms/nextchat-review) -- a self-hosted alternative in the same directory segment.',
           '[How to Install Ollama](/local-llms/how-to-install-ollama) -- the local backend used in this review\'s setup example.',
@@ -569,7 +569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Tool': '**Chatbox**', 'Am besten für': 'Eine App über Desktop, Mobilgerät und Web mit optionalem Bezahlplan', 'Deployment': 'Native Installation (Win/Mac/Linux/iOS/Android) + Web', 'Preis': 'Kostenlos (eigene Schlüssel) / Pläne ab 3,99 $/Mon.', 'Lizenz': 'GPLv3 (laut README)' },
           { 'Tool': '**[Page Assist](/de/local-llms/page-assist-review)**', 'Am besten für': 'Chat mit lokalen Modellen und der aktuellen Webseite, kein Server', 'Deployment': 'Browser-Erweiterung (Chrome, Firefox, Edge)', 'Preis': 'Kostenlos, spendenfinanziert', 'Lizenz': 'MIT' },
-          { 'Tool': '**[LobeChat](/de/local-llms/lobechat-review)**', 'Am besten für': 'Polierte UI, Agent-Builder, Plugin-Marktplatz', 'Deployment': 'Self-hosted (Docker/Vercel/Zeabur)', 'Preis': 'Kostenlos self-hosted / Cloud-Bezahlplan', 'Lizenz': 'LobeHub Community (Apache-basiert)' },
+          { 'Tool': '**[LobeChat](/de/local-llms/lobechat-review)**', 'Am besten für': 'Konfigurierbare Agenten, Community-Marktplatz', 'Deployment': 'Self-hosted (Docker/Vercel/Zeabur)', 'Preis': 'Kostenlos self-hosted / Cloud-Bezahlplan', 'Lizenz': 'LobeHub Community (Apache-basiert)' },
           { 'Tool': '**[Big-AGI](/de/local-llms/big-agi-review)**', 'Am besten für': 'Mehrere Modelle bei einem Prompt vergleichen (Beam)', 'Deployment': 'Self-hosted oder gehostet', 'Preis': 'Kostenlos self-hosted / Pro-Bezahlplan', 'Lizenz': 'MIT' },
           { 'Tool': '**[NextChat](/de/local-llms/nextchat-review)**', 'Am besten für': 'Self-hosted Chat, Ein-Klick-Vercel-Deploy', 'Deployment': 'Self-hosted (Docker/Vercel) oder native App', 'Preis': 'Kostenlos self-hosted', 'Lizenz': 'MIT' },
         ],
@@ -584,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '✅ **Sie zahlen lieber eine feste monatliche Gebühr, statt API-Schlüssel und Abrechnung bei mehreren Anbietern zu verwalten** -- ein bezahlter Chatbox-AI-Plan bündelt den Zugang hinter einem Abo.',
           '✅ **Sie wollen eigene API-Schlüssel mitbringen und Chatbox nichts zahlen** -- die kostenlose App unterstützt das vollständig, einschließlich lokaler Ollama- oder LM-Studio-Server.',
           '✅ **Sie wollen Bildgenerierung und formatierte Ausgabe (Markdown, LaTeX, Code) im selben Fenster wie Ihren Chat.**',
-          '❌ **Sie wollen einen Plugin-Marktplatz oder Agent-Builder als Hauptfunktion** -- siehe stattdessen [LobeChat](/de/local-llms/lobechat-review).',
+          '❌ **Sie wollen einen Marktplatz für Community-Agenten und MCP-Server oder Agent-Builder als Hauptfunktion** -- siehe stattdessen [LobeChat](/de/local-llms/lobechat-review).',
           '**Falls unsicher:** Installieren Sie die kostenlose App, verbinden Sie Ihren eigenen API-Schlüssel oder ein lokales Ollama-Modell, und entscheiden Sie sich für einen bezahlten Chatbox-AI-Plan erst, wenn Sie Ihre tatsächliche Nutzung kennen.',
         ],
       },
@@ -593,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wann sollten Sie Chatbox NICHT verwenden?',
         content: 'Plattformübergreifende Reichweite ist die Kernstärke von Chatbox, doch einige Lücken sollten Sie vorher kennen.',
         items: [
-          '**Wenn Sie einen Plugin-Marktplatz oder Agent-Builder als Hauptfunktion wollen:** Die README von [LobeChat](/de/local-llms/lobechat-review) führt laut der Rezension von PromptQuorum einen Marktplatz für Community-Agenten, MCP-Server und Skills sowie konfigurierbare Agenten als Kernfunktionen auf.',
+          '**Wenn Sie einen Marktplatz für Community-Agenten und MCP-Server oder Agent-Builder als Hauptfunktion wollen:** Die README von [LobeChat](/de/local-llms/lobechat-review) führt laut der Rezension von PromptQuorum einen Marktplatz für Community-Agenten, MCP-Server und Skills sowie konfigurierbare Agenten unter ihren Funktionen auf.',
           '**Wenn Sie mehrere Modelle mit demselben Prompt nebeneinander vergleichen möchten:** Die Beam-Funktion von [Big-AGI](/de/local-llms/big-agi-review) ist genau dafür gebaut; die Chatbox-Release-Notes, die PromptQuorum am 23. Dezember 2026 gelesen hat (1.25.1 und früher), erwähnen keinen vergleichbaren eingebauten Multi-Modell-Vergleich.',
           '**Wenn Sie ausdrücklich eine reine MIT-Lizenz ohne Copyleft-Bedingungen wollen:** Das Chatbox-README nennt GPLv3, das verlangt, geänderte Weitergaben unter derselben Lizenz zu veröffentlichen, und die Nutzungsbedingungen fügen weitere Bedingungen hinzu -- siehe [Page Assist](/de/local-llms/page-assist-review), [Big-AGI](/de/local-llms/big-agi-review) oder [NextChat](/de/local-llms/nextchat-review) für MIT-lizenzierte Alternativen.',
           '**Wenn Sie im Browser chatten wollen, ohne separate native App:** [Page Assist](/de/local-llms/page-assist-review) läuft als Browser-Erweiterung statt als eigenständige native App.',
@@ -607,7 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Chatbox teilt sich die Kategorie "Web UIs & Browser Frontends" im [Local LLM Software Directory](/directory) mit LobeChat, Big-AGI, NextChat und Page Assist, doch die fünf teilen sich in zwei tatsächlich unterschiedliche Gruppen. Chatbox und Page Assist sind beide direkt installierbare Endnutzer-Clients -- eine App oder eine Browser-Erweiterung, die Sie direkt beziehen, ohne Server zu betreiben -- während LobeChat, Big-AGI und NextChat selbst gehostete Webanwendungen sind, die Sie selbst deployen. Der nächste Vergleich für Chatbox ist Page Assist, nicht die drei selbst gehosteten Apps.',
         items: [
           '**[Page Assist](/de/local-llms/page-assist-review)** -- der andere tatsächlich direkt installierbare Client in dieser Gruppe: eine kostenlose, MIT-lizenzierte Browser-Erweiterung statt einer nativen App, ohne kostenpflichtige Stufe und ohne plattformübergreifende Mobil-App.',
-          '**[LobeChat](/de/local-llms/lobechat-review)** -- eine selbst gehostete, Multi-Anbieter-Chat-Oberfläche mit Plugin-Marktplatz und Agent-Builder, deployed auf Docker oder Vercel statt direkt installiert.',
+          '**[LobeChat](/de/local-llms/lobechat-review)** -- eine selbst gehostete, Multi-Anbieter-Chat-Oberfläche mit Community-Marktplatz und Agent-Builder, deployed auf Docker oder Vercel statt direkt installiert.',
           '**[Big-AGI](/de/local-llms/big-agi-review)** -- eine selbst gehostete oder gehostete, MIT-lizenzierte Oberfläche, deren herausragende Funktion der Vergleich mehrerer Modelle bei einem Prompt (Beam) ist.',
           '**[NextChat](/de/local-llms/nextchat-review)** -- eine selbst gehostete Chat-Oberfläche im selben Verzeichnis-Segment, mit einem Klick auf Vercel deploybar.',
         ],
@@ -652,7 +652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory](/directory) -- der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich Chatbox\' eigenem Verzeichniseintrag.',
           '[Page-Assist-Rezension](/de/local-llms/page-assist-review) -- der andere echte, direkt installierbare Endnutzer-Client im selben Verzeichnis-Segment, als kostenlose Browser-Erweiterung statt einer nativen App.',
-          '[LobeChat-Rezension](/de/local-llms/lobechat-review) -- eine selbst gehostete Alternative mit Plugin-Marktplatz und Agent-Builder.',
+          '[LobeChat-Rezension](/de/local-llms/lobechat-review) -- eine selbst gehostete Alternative mit Community-Marktplatz und Agent-Builder.',
           '[Big-AGI-Rezension](/de/local-llms/big-agi-review) -- eine selbst gehostete oder gehostete Alternative, gebaut rund um den Vergleich mehrerer Modelle bei einem Prompt.',
           '[NextChat-Rezension](/de/local-llms/nextchat-review) -- eine selbst gehostete Alternative im selben Verzeichnis-Segment.',
           '[Ollama installieren](/de/local-llms/how-to-install-ollama) -- das lokale Backend aus dem Einrichtungsbeispiel dieser Rezension.',
@@ -907,7 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Outil': '**Chatbox**', 'Idéal pour': 'Une application sur bureau, mobile et web avec offre payante optionnelle', 'Déploiement': 'Installation native (Win/Mac/Linux/iOS/Android) + web', 'Prix': 'Gratuit (clés propres) / offres dès 3,99 $/mois', 'Licence': 'GPLv3 (selon le README)' },
           { 'Outil': '**[Page Assist](/fr/local-llms/page-assist-review)**', 'Idéal pour': 'Chatter avec des modèles locaux et la page web actuelle, sans serveur', 'Déploiement': 'Extension de navigateur (Chrome, Firefox, Edge)', 'Prix': 'Gratuit, financé par des dons', 'Licence': 'MIT' },
-          { 'Outil': '**[LobeChat](/fr/local-llms/lobechat-review)**', 'Idéal pour': 'Interface soignée, agent builder, marketplace de plugins', 'Déploiement': 'Auto-hébergé (Docker/Vercel/Zeabur)', 'Prix': 'Gratuit auto-hébergé / offre Cloud payante', 'Licence': 'LobeHub Community (basée sur Apache)' },
+          { 'Outil': '**[LobeChat](/fr/local-llms/lobechat-review)**', 'Idéal pour': 'Agents configurables, marketplace communautaire', 'Déploiement': 'Auto-hébergé (Docker/Vercel/Zeabur)', 'Prix': 'Gratuit auto-hébergé / offre Cloud payante', 'Licence': 'LobeHub Community (basée sur Apache)' },
           { 'Outil': '**[Big-AGI](/fr/local-llms/big-agi-review)**', 'Idéal pour': 'Comparer plusieurs modèles sur un même prompt (Beam)', 'Déploiement': 'Auto-hébergé ou hébergé', 'Prix': 'Gratuit auto-hébergé / offre Pro payante', 'Licence': 'MIT' },
           { 'Outil': '**[NextChat](/fr/local-llms/nextchat-review)**', 'Idéal pour': 'Chat auto-hébergé, déploiement Vercel en un clic', 'Déploiement': 'Auto-hébergé (Docker/Vercel) ou application native', 'Prix': 'Gratuit auto-hébergé', 'Licence': 'MIT' },
         ],
@@ -922,7 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '✅ **Vous préférez payer un forfait mensuel fixe plutôt que de gérer clés API et facturation sur plusieurs fournisseurs** -- une offre Chatbox AI payante regroupe l\'accès derrière un seul abonnement.',
           '✅ **Vous voulez apporter vos propres clés API et ne rien payer à Chatbox** -- l\'application gratuite le prend entièrement en charge, y compris avec des serveurs Ollama ou LM Studio locaux.',
           '✅ **Vous voulez génération d\'images et sortie formatée (Markdown, LaTeX, code) dans la même fenêtre que votre chat.**',
-          '❌ **Vous voulez une marketplace de plugins ou un agent builder comme fonctionnalité principale** -- voir plutôt [LobeChat](/fr/local-llms/lobechat-review).',
+          '❌ **Vous voulez une marketplace d\'agents communautaires et de serveurs MCP ou un agent builder comme fonctionnalité principale** -- voir plutôt [LobeChat](/fr/local-llms/lobechat-review).',
           '**En cas de doute :** installez l\'application gratuite, connectez votre propre clé API ou un modèle Ollama local, et décidez si une offre Chatbox AI payante en vaut la peine une fois votre usage réel connu.',
         ],
       },
@@ -931,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quand NE PAS utiliser Chatbox ?',
         content: 'La portée multiplateforme est la force principale de Chatbox, mais quelques lacunes méritent d\'être connues avant de s\'engager.',
         items: [
-          '**Si vous voulez une marketplace de plugins ou un agent builder comme fonctionnalité principale :** le README de [LobeChat](/fr/local-llms/lobechat-review) présente, selon l\'avis de PromptQuorum, une marketplace d\'agents communautaires, de serveurs MCP et de skills ainsi que des agents configurables comme fonctionnalités centrales.',
+          '**Si vous voulez une marketplace d\'agents communautaires et de serveurs MCP ou un agent builder comme fonctionnalité principale :** le README de [LobeChat](/fr/local-llms/lobechat-review) présente, selon l\'avis de PromptQuorum, une marketplace d\'agents communautaires, de serveurs MCP et de skills ainsi que des agents configurables parmi ses fonctionnalités.',
           '**Si vous voulez comparer plusieurs modèles côte à côte sur le même prompt :** la fonction Beam de [Big-AGI](/fr/local-llms/big-agi-review) est conçue pour cela ; les notes de version de Chatbox lues par PromptQuorum le 23 décembre 2026 (1.25.1 et antérieures) ne mentionnent pas de comparaison multi-modèles intégrée équivalente.',
           '**Si vous voulez spécifiquement une licence MIT pure sans conditions copyleft :** le README de Chatbox indique GPLv3, qui exige de publier les redistributions modifiées sous la même licence, et les conditions d\'utilisation ajoutent d\'autres conditions -- voir [Page Assist](/fr/local-llms/page-assist-review), [Big-AGI](/fr/local-llms/big-agi-review) ou [NextChat](/fr/local-llms/nextchat-review) pour des alternatives sous licence MIT.',
           '**Si vous voulez discuter depuis le navigateur sans application native distincte :** [Page Assist](/fr/local-llms/page-assist-review) fonctionne comme une extension de navigateur plutôt que comme une application native distincte.',
@@ -945,7 +945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Chatbox partage la catégorie « Web UIs & Browser Frontends » du [Local LLM Software Directory](/directory) avec LobeChat, Big-AGI, NextChat et Page Assist, mais les cinq se répartissent en deux groupes réellement différents. Chatbox et Page Assist sont tous deux de véritables clients installables directement par l\'utilisateur final -- une application ou une extension de navigateur que vous obtenez directement, sans serveur à exécuter -- tandis que LobeChat, Big-AGI et NextChat sont des applications web auto-hébergées que vous déployez vous-même. Le comparatif le plus pertinent pour Chatbox est Page Assist, pas les trois applications auto-hébergées.',
         items: [
           '**[Page Assist](/fr/local-llms/page-assist-review)** -- l\'autre client réellement installable directement dans ce groupe : une extension de navigateur gratuite sous licence MIT plutôt qu\'une application native, sans offre payante ni application mobile multiplateforme.',
-          '**[LobeChat](/fr/local-llms/lobechat-review)** -- une interface de chat multi-fournisseurs auto-hébergée avec marketplace de plugins et agent builder, déployée sur Docker ou Vercel plutôt qu\'installée directement.',
+          '**[LobeChat](/fr/local-llms/lobechat-review)** -- une interface de chat multi-fournisseurs auto-hébergée avec marketplace communautaire et agent builder, déployée sur Docker ou Vercel plutôt qu\'installée directement.',
           '**[Big-AGI](/fr/local-llms/big-agi-review)** -- une interface auto-hébergée ou hébergée sous licence MIT dont la fonctionnalité phare est la comparaison de plusieurs modèles sur un même prompt (Beam).',
           '**[NextChat](/fr/local-llms/nextchat-review)** -- une interface de chat auto-hébergée du même segment de l\'annuaire, déployable en un clic sur Vercel.',
         ],
@@ -990,7 +990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory](/directory) -- le catalogue complet d\'outils d\'IA locale auquel appartient cet article, incluant la fiche propre de Chatbox dans l\'annuaire.',
           '[Avis Page Assist](/fr/local-llms/page-assist-review) -- l\'autre client réellement installable directement dans le même segment de l\'annuaire, sous forme d\'extension de navigateur gratuite plutôt que d\'application native.',
-          '[Avis LobeChat](/fr/local-llms/lobechat-review) -- une alternative auto-hébergée avec marketplace de plugins et agent builder.',
+          '[Avis LobeChat](/fr/local-llms/lobechat-review) -- une alternative auto-hébergée avec marketplace communautaire et agent builder.',
           '[Avis Big-AGI](/fr/local-llms/big-agi-review) -- une alternative auto-hébergée ou hébergée construite autour de la comparaison de plusieurs modèles sur un même prompt.',
           '[Avis NextChat](/fr/local-llms/nextchat-review) -- une alternative auto-hébergée du même segment de l\'annuaire.',
           '[Installer Ollama](/fr/local-llms/how-to-install-ollama) -- le backend local utilisé dans l\'exemple de configuration de cet avis.',
@@ -1245,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Herramienta': '**Chatbox**', 'Ideal para': 'Una app en escritorio, móvil y web con plan de pago opcional', 'Despliegue': 'Instalación nativa (Win/Mac/Linux/iOS/Android) + web', 'Precio': 'Gratis (claves propias) / planes desde 3,99 $/mes', 'Licencia': 'GPLv3 (según el README)' },
           { 'Herramienta': '**[Page Assist](/es/local-llms/page-assist-review)**', 'Ideal para': 'Chatear con modelos locales y la página web actual, sin servidor', 'Despliegue': 'Extensión de navegador (Chrome, Firefox, Edge)', 'Precio': 'Gratis, financiado con donaciones', 'Licencia': 'MIT' },
-          { 'Herramienta': '**[LobeChat](/es/local-llms/lobechat-review)**', 'Ideal para': 'Interfaz pulida, agent builder, marketplace de plugins', 'Despliegue': 'Autoalojado (Docker/Vercel/Zeabur)', 'Precio': 'Gratis autoalojado / plan Cloud de pago', 'Licencia': 'LobeHub Community (basada en Apache)' },
+          { 'Herramienta': '**[LobeChat](/es/local-llms/lobechat-review)**', 'Ideal para': 'Agentes configurables, marketplace de la comunidad', 'Despliegue': 'Autoalojado (Docker/Vercel/Zeabur)', 'Precio': 'Gratis autoalojado / plan Cloud de pago', 'Licencia': 'LobeHub Community (basada en Apache)' },
           { 'Herramienta': '**[Big-AGI](/es/local-llms/big-agi-review)**', 'Ideal para': 'Comparar varios modelos en un mismo prompt (Beam)', 'Despliegue': 'Autoalojado o alojado', 'Precio': 'Gratis autoalojado / plan Pro de pago', 'Licencia': 'MIT' },
           { 'Herramienta': '**[NextChat](/es/local-llms/nextchat-review)**', 'Ideal para': 'Chat autoalojado, despliegue en Vercel con un clic', 'Despliegue': 'Autoalojado (Docker/Vercel) o app nativa', 'Precio': 'Gratis autoalojado', 'Licencia': 'MIT' },
         ],
@@ -1260,7 +1260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '✅ **Prefieres pagar una cuota mensual fija en lugar de gestionar claves API y facturación en varios proveedores** -- un plan Chatbox AI de pago agrupa el acceso bajo una sola suscripción.',
           '✅ **Quieres aportar tus propias claves API y no pagar nada a Chatbox** -- la app gratuita lo admite por completo, incluidos servidores Ollama o LM Studio locales.',
           '✅ **Quieres generación de imágenes y salida con formato (Markdown, LaTeX, código) en la misma ventana que tu chat.**',
-          '❌ **Quieres un marketplace de plugins o un agent builder como función principal** -- consulta [LobeChat](/es/local-llms/lobechat-review) en su lugar.',
+          '❌ **Quieres un marketplace de agentes de la comunidad y servidores MCP o un agent builder como función principal** -- consulta [LobeChat](/es/local-llms/lobechat-review) en su lugar.',
           '**Si tienes dudas:** instala la app gratuita, conecta tu propia clave API o un modelo Ollama local, y decide si merece la pena un plan Chatbox AI de pago una vez conozcas tu uso real.',
         ],
       },
@@ -1269,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Cuándo NO deberías usar Chatbox?',
         content: 'El alcance multiplataforma es la principal fortaleza de Chatbox, pero conviene conocer algunas carencias antes de comprometerte.',
         items: [
-          '**Si quieres un marketplace de plugins o un agent builder como función principal:** el README de [LobeChat](/es/local-llms/lobechat-review) enumera, según el análisis de PromptQuorum, un marketplace de agentes de la comunidad, servidores MCP y skills, además de agentes configurables, como funciones centrales.',
+          '**Si quieres un marketplace de agentes de la comunidad y servidores MCP o un agent builder como función principal:** el README de [LobeChat](/es/local-llms/lobechat-review) enumera, según el análisis de PromptQuorum, un marketplace de agentes de la comunidad, servidores MCP y skills, además de agentes configurables, entre sus funciones.',
           '**Si quieres comparar varios modelos lado a lado con el mismo prompt:** la función Beam de [Big-AGI](/es/local-llms/big-agi-review) está pensada justo para eso; las notas de versión de Chatbox que PromptQuorum leyó el 23 de diciembre de 2026 (1.25.1 y anteriores) no mencionan una comparación multimodelo integrada equivalente.',
           '**Si quieres específicamente una licencia MIT pura sin condiciones copyleft:** el README de Chatbox indica GPLv3, que exige publicar las redistribuciones modificadas bajo la misma licencia, y los términos de servicio añaden otras condiciones -- mira [Page Assist](/es/local-llms/page-assist-review), [Big-AGI](/es/local-llms/big-agi-review) o [NextChat](/es/local-llms/nextchat-review) para alternativas con licencia MIT.',
           '**Si quieres chatear desde el navegador sin una app nativa independiente:** [Page Assist](/es/local-llms/page-assist-review) funciona como extensión de navegador en lugar de una app nativa independiente.',
@@ -1283,7 +1283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Chatbox comparte la categoría "Web UIs & Browser Frontends" del [Local LLM Software Directory](/directory) con LobeChat, Big-AGI, NextChat y Page Assist, pero los cinco se dividen en dos grupos realmente distintos. Chatbox y Page Assist son ambos clientes genuinamente instalables directamente por el usuario final -- una app o una extensión de navegador que obtienes directamente, sin servidor que ejecutar -- mientras que LobeChat, Big-AGI y NextChat son apps web autoalojadas que despliegas tú mismo. La comparación más cercana para Chatbox es Page Assist, no las tres apps autoalojadas.',
         items: [
           '**[Page Assist](/es/local-llms/page-assist-review)** -- el otro cliente genuinamente instalable directamente en este grupo: una extensión de navegador gratuita con licencia MIT en lugar de una app nativa, sin nivel de pago ni app móvil multiplataforma.',
-          '**[LobeChat](/es/local-llms/lobechat-review)** -- una interfaz de chat multi-proveedor autoalojada con marketplace de plugins y agent builder, desplegada en Docker o Vercel en lugar de instalada directamente.',
+          '**[LobeChat](/es/local-llms/lobechat-review)** -- una interfaz de chat multi-proveedor autoalojada con marketplace de la comunidad y agent builder, desplegada en Docker o Vercel en lugar de instalada directamente.',
           '**[Big-AGI](/es/local-llms/big-agi-review)** -- una interfaz autoalojada o alojada con licencia MIT cuya función destacada es comparar varios modelos con un mismo prompt a la vez (Beam).',
           '**[NextChat](/es/local-llms/nextchat-review)** -- una interfaz de chat autoalojada del mismo segmento del directorio, desplegable con un clic en Vercel.',
         ],
@@ -1328,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory](/directory) -- el catálogo completo de herramientas de IA local al que pertenece este artículo, incluida la propia ficha de Chatbox en el directorio.',
           '[Análisis de Page Assist](/es/local-llms/page-assist-review) -- el otro cliente genuinamente instalable directamente en el mismo segmento del directorio, como extensión de navegador gratuita en lugar de app nativa.',
-          '[Análisis de LobeChat](/es/local-llms/lobechat-review) -- una alternativa autoalojada con marketplace de plugins y agent builder.',
+          '[Análisis de LobeChat](/es/local-llms/lobechat-review) -- una alternativa autoalojada con marketplace de la comunidad y agent builder.',
           '[Análisis de Big-AGI](/es/local-llms/big-agi-review) -- una alternativa autoalojada o alojada construida en torno a comparar varios modelos con un mismo prompt.',
           '[Análisis de NextChat](/es/local-llms/nextchat-review) -- una alternativa autoalojada del mismo segmento del directorio.',
           '[Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) -- el backend local usado en el ejemplo de configuración de este análisis.',
@@ -1583,7 +1583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Ferramenta': '**Chatbox**', 'Melhor para': 'Um app em desktop, mobile e web com plano pago opcional', 'Implantação': 'Instalação nativa (Win/Mac/Linux/iOS/Android) + web', 'Preço': 'Gratuito (chaves próprias) / planos a partir de US$ 3,99/mês', 'Licença': 'GPLv3 (segundo o README)' },
           { 'Ferramenta': '**[Page Assist](/pt/local-llms/page-assist-review)**', 'Melhor para': 'Conversar com modelos locais e a página web atual, sem servidor', 'Implantação': 'Extensão de navegador (Chrome, Firefox, Edge)', 'Preço': 'Gratuito, financiado por doações', 'Licença': 'MIT' },
-          { 'Ferramenta': '**[LobeChat](/pt/local-llms/lobechat-review)**', 'Melhor para': 'Interface refinada, agent builder, marketplace de plugins', 'Implantação': 'Auto-hospedado (Docker/Vercel/Zeabur)', 'Preço': 'Gratuito auto-hospedado / plano Cloud pago', 'Licença': 'LobeHub Community (baseada em Apache)' },
+          { 'Ferramenta': '**[LobeChat](/pt/local-llms/lobechat-review)**', 'Melhor para': 'Agentes configuráveis, marketplace da comunidade', 'Implantação': 'Auto-hospedado (Docker/Vercel/Zeabur)', 'Preço': 'Gratuito auto-hospedado / plano Cloud pago', 'Licença': 'LobeHub Community (baseada em Apache)' },
           { 'Ferramenta': '**[Big-AGI](/pt/local-llms/big-agi-review)**', 'Melhor para': 'Comparar vários modelos no mesmo prompt (Beam)', 'Implantação': 'Auto-hospedado ou hospedado', 'Preço': 'Gratuito auto-hospedado / plano Pro pago', 'Licença': 'MIT' },
           { 'Ferramenta': '**[NextChat](/pt/local-llms/nextchat-review)**', 'Melhor para': 'Chat auto-hospedado, implantação na Vercel com um clique', 'Implantação': 'Auto-hospedado (Docker/Vercel) ou app nativo', 'Preço': 'Gratuito auto-hospedado', 'Licença': 'MIT' },
         ],
@@ -1598,7 +1598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '✅ **Você prefere pagar uma taxa mensal fixa em vez de gerenciar chaves de API e faturamento em vários provedores** -- um plano Chatbox AI pago agrupa o acesso em uma única assinatura.',
           '✅ **Você quer usar suas próprias chaves de API e não pagar nada ao Chatbox** -- o app gratuito suporta isso totalmente, inclusive com servidores Ollama ou LM Studio locais.',
           '✅ **Você quer geração de imagens e saída formatada (Markdown, LaTeX, código) na mesma janela do seu chat.**',
-          '❌ **Você quer um marketplace de plugins ou um agent builder como recurso principal** -- veja o [LobeChat](/pt/local-llms/lobechat-review) em vez disso.',
+          '❌ **Você quer um marketplace de agentes da comunidade e servidores MCP ou um agent builder como recurso principal** -- veja o [LobeChat](/pt/local-llms/lobechat-review) em vez disso.',
           '**Se estiver em dúvida:** instale o app gratuito, conecte sua própria chave de API ou um modelo Ollama local, e decida se vale a pena um plano Chatbox AI pago depois de conhecer seu uso real.',
         ],
       },
@@ -1607,7 +1607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quando você NÃO deveria usar o Chatbox?',
         content: 'O alcance multiplataforma é a principal força do Chatbox, mas algumas lacunas valem a pena conhecer antes de se comprometer.',
         items: [
-          '**Se você quer um marketplace de plugins ou um agent builder como recurso principal:** o README do [LobeChat](/pt/local-llms/lobechat-review) lista, segundo a análise da PromptQuorum, um marketplace de agentes da comunidade, servidores MCP e skills, além de agentes configuráveis, como recursos centrais.',
+          '**Se você quer um marketplace de agentes da comunidade e servidores MCP ou um agent builder como recurso principal:** o README do [LobeChat](/pt/local-llms/lobechat-review) lista, segundo a análise da PromptQuorum, um marketplace de agentes da comunidade, servidores MCP e skills, além de agentes configuráveis, entre seus recursos.',
           '**Se você quer comparar vários modelos lado a lado com o mesmo prompt:** o recurso Beam do [Big-AGI](/pt/local-llms/big-agi-review) foi feito exatamente para isso; as notas de versão do Chatbox que a PromptQuorum leu em 23 de dezembro de 2026 (1.25.1 e anteriores) não mencionam uma comparação multimodelo integrada equivalente.',
           '**Se você quer especificamente uma licença MIT pura, sem condições copyleft:** o README do Chatbox indica GPLv3, que exige publicar as redistribuições modificadas sob a mesma licença, e os termos de uso acrescentam outras condições -- veja [Page Assist](/pt/local-llms/page-assist-review), [Big-AGI](/pt/local-llms/big-agi-review) ou [NextChat](/pt/local-llms/nextchat-review) para alternativas com licença MIT.',
           '**Se você quer conversar pelo navegador, sem um app nativo separado:** o [Page Assist](/pt/local-llms/page-assist-review) roda como extensão de navegador em vez de um app nativo separado.',
@@ -1621,7 +1621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'O Chatbox compartilha a categoria "Web UIs & Browser Frontends" no [Local LLM Software Directory](/directory) com LobeChat, Big-AGI, NextChat e Page Assist, mas os cinco se dividem em dois grupos genuinamente diferentes. Chatbox e Page Assist são ambos clientes genuinamente instaláveis diretamente pelo usuário final -- um app ou uma extensão de navegador que você obtém diretamente, sem servidor para rodar -- enquanto LobeChat, Big-AGI e NextChat são apps web auto-hospedados que você mesmo implanta. A comparação mais próxima para o Chatbox é o Page Assist, não os três apps auto-hospedados.',
         items: [
           '**[Page Assist](/pt/local-llms/page-assist-review)** -- o outro cliente genuinamente instalável diretamente neste grupo: uma extensão de navegador gratuita sob licença MIT em vez de um app nativo, sem nível pago e sem app móvel multiplataforma.',
-          '**[LobeChat](/pt/local-llms/lobechat-review)** -- uma interface de chat multi-provedor auto-hospedada com marketplace de plugins e agent builder, implantada no Docker ou na Vercel em vez de instalada diretamente.',
+          '**[LobeChat](/pt/local-llms/lobechat-review)** -- uma interface de chat multi-provedor auto-hospedada com marketplace da comunidade e agent builder, implantada no Docker ou na Vercel em vez de instalada diretamente.',
           '**[Big-AGI](/pt/local-llms/big-agi-review)** -- uma interface auto-hospedada ou hospedada, sob licença MIT, cujo recurso de destaque é comparar vários modelos no mesmo prompt ao mesmo tempo (Beam).',
           '**[NextChat](/pt/local-llms/nextchat-review)** -- uma interface de chat auto-hospedada no mesmo segmento do diretório, implantável com um clique na Vercel.',
         ],
@@ -1666,7 +1666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory](/directory) -- o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo a própria entrada do Chatbox no diretório.',
           '[Análise do Page Assist](/pt/local-llms/page-assist-review) -- o outro cliente genuinamente instalável diretamente no mesmo segmento do diretório, como extensão de navegador gratuita em vez de app nativo.',
-          '[Análise do LobeChat](/pt/local-llms/lobechat-review) -- uma alternativa auto-hospedada com marketplace de plugins e agent builder.',
+          '[Análise do LobeChat](/pt/local-llms/lobechat-review) -- uma alternativa auto-hospedada com marketplace da comunidade e agent builder.',
           '[Análise do Big-AGI](/pt/local-llms/big-agi-review) -- uma alternativa auto-hospedada ou hospedada construída em torno de comparar vários modelos no mesmo prompt.',
           '[Análise do NextChat](/pt/local-llms/nextchat-review) -- uma alternativa auto-hospedada no mesmo segmento do diretório.',
           '[Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- o backend local usado no exemplo de configuração desta análise.',
@@ -1921,7 +1921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'ツール': '**Chatbox**', '最適な用途': 'デスクトップ・モバイル・Webで1つのアプリ、オプションの有料プラン', 'デプロイ方式': 'ネイティブインストール（Win/Mac/Linux/iOS/Android）+Web', '価格': '無料（自分のキー）／プランは月額3.99ドルから', 'ライセンス': 'GPLv3（READMEによる）' },
           { 'ツール': '**[Page Assist](/ja/local-llms/page-assist-review)**', '最適な用途': 'ローカルモデルと現在のWebページとのチャット、サーバー不要', 'デプロイ方式': 'ブラウザ拡張機能（Chrome、Firefox、Edge）', '価格': '無料、寄付で運営', 'ライセンス': 'MIT' },
-          { 'ツール': '**[LobeChat](/ja/local-llms/lobechat-review)**', '最適な用途': '洗練されたUI、エージェントビルダー、プラグインマーケットプレイス', 'デプロイ方式': 'セルフホスト（Docker/Vercel/Zeabur）', '価格': 'セルフホストは無料／有料Cloudプラン', 'ライセンス': 'LobeHub Community（Apacheベース）' },
+          { 'ツール': '**[LobeChat](/ja/local-llms/lobechat-review)**', '最適な用途': '設定可能なエージェント、コミュニティのマーケットプレイス', 'デプロイ方式': 'セルフホスト（Docker/Vercel/Zeabur）', '価格': 'セルフホストは無料／有料Cloudプラン', 'ライセンス': 'LobeHub Community（Apacheベース）' },
           { 'ツール': '**[Big-AGI](/ja/local-llms/big-agi-review)**', '最適な用途': '同一プロンプトで複数モデルを比較（Beam）', 'デプロイ方式': 'セルフホストまたはホスト型', '価格': 'セルフホストは無料／有料Proプラン', 'ライセンス': 'MIT' },
           { 'ツール': '**[NextChat](/ja/local-llms/nextchat-review)**', '最適な用途': 'セルフホスト型チャット、Vercelワンクリックデプロイ', 'デプロイ方式': 'セルフホスト（Docker/Vercel）またはネイティブアプリ', '価格': 'セルフホストは無料', 'ライセンス': 'MIT' },
         ],
@@ -1936,7 +1936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '✅ **複数のプロバイダーでAPIキーと請求を管理するより、固定の月額料金を払いたい** -- 有料のChatbox AIプランは、アクセスを1つのサブスクリプションにまとめます。',
           '✅ **自分のAPIキーを持ち込み、Chatboxに何も払いたくない** -- 無料アプリはこれを完全にサポートしており、ローカルのOllamaやLM Studioサーバーも含まれます。',
           '✅ **チャットと同じウィンドウで、画像生成や整形された出力（Markdown、LaTeX、コード）を使いたい。**',
-          '❌ **プラグインマーケットプレイスやエージェントビルダーを主な機能として求めている** -- 代わりに[LobeChat](/ja/local-llms/lobechat-review)を検討してください。',
+          '❌ **コミュニティのエージェントとMCPサーバーのマーケットプレイスやエージェントビルダーを主な機能として求めている** -- 代わりに[LobeChat](/ja/local-llms/lobechat-review)を検討してください。',
           '**迷ったら：** 無料アプリをインストールし、自分のAPIキーまたはローカルのOllamaモデルを接続して、実際の使用量がわかってから有料のChatbox AIプランが価値があるか判断してください。',
         ],
       },
@@ -1945,7 +1945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chatboxを使うべきでないのはどんな場合か？',
         content: 'クロスプラットフォーム対応はChatboxの主な強みですが、利用前に知っておくべきいくつかのギャップがあります。',
         items: [
-          '**プラグインマーケットプレイスやエージェントビルダーを主な機能として求めている場合：** [LobeChat](/ja/local-llms/lobechat-review)のREADMEは、PromptQuorumのレビューによると、コミュニティのエージェント・MCPサーバー・スキルのマーケットプレイスと設定可能なエージェントを中核機能として挙げています。',
+          '**コミュニティのエージェントとMCPサーバーのマーケットプレイスやエージェントビルダーを主な機能として求めている場合：** [LobeChat](/ja/local-llms/lobechat-review)のREADMEは、PromptQuorumのレビューによると、コミュニティのエージェント・MCPサーバー・スキルのマーケットプレイスと設定可能なエージェントを機能として挙げています。',
           '**同じプロンプトで複数のモデルを並べて比較したい場合：** [Big-AGI](/ja/local-llms/big-agi-review)のBeam機能はまさにそのために作られています。PromptQuorumが2026年12月23日に読み取ったChatboxのリリースノート（1.25.1以前）には、同等の組み込みマルチモデル比較への言及がありません。',
           '**コピーレフト条件のない純粋なMITライセンスを特に求めている場合：** ChatboxのREADMEはGPLv3で、変更した再配布物を同じライセンスで公開することを求め、利用規約にはさらに別の条件があります -- MITライセンスの代替として[Page Assist](/ja/local-llms/page-assist-review)、[Big-AGI](/ja/local-llms/big-agi-review)、[NextChat](/ja/local-llms/nextchat-review)をご覧ください。',
           '**独立したネイティブアプリなしでブラウザからチャットしたい場合：** [Page Assist](/ja/local-llms/page-assist-review)は独立したネイティブアプリではなくブラウザ拡張機能として動作します。',
@@ -1959,7 +1959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Chatboxは[Local LLM Software Directory](/directory)の「Web UIs & Browser Frontends」カテゴリーをLobeChat、Big-AGI、NextChat、Page Assistと共有していますが、5つは実質的に異なる2つのグループに分かれます。ChatboxとPage Assistはどちらも、サーバーを実行する必要がなくエンドユーザーが直接入手できるアプリまたはブラウザ拡張機能として、真にインストール可能なクライアントです。一方、LobeChat、Big-AGI、NextChatは自分でデプロイするセルフホスト型のWebアプリです。Chatboxに最も近い比較対象は、3つのセルフホスト型アプリではなくPage Assistです。',
         items: [
           '**[Page Assist](/ja/local-llms/page-assist-review)** -- このグループのもう1つの真に直接インストール可能なクライアント：ネイティブアプリではなく、有料プランやクロスプラットフォームのモバイルアプリのないMITライセンスの無料ブラウザ拡張機能。',
-          '**[LobeChat](/ja/local-llms/lobechat-review)** -- プラグインマーケットプレイスとエージェントビルダーを備えた、直接インストールではなくDockerやVercelにデプロイするセルフホスト型のマルチプロバイダーチャットインターフェース。',
+          '**[LobeChat](/ja/local-llms/lobechat-review)** -- コミュニティのマーケットプレイスとエージェントビルダーを備えた、直接インストールではなくDockerやVercelにデプロイするセルフホスト型のマルチプロバイダーチャットインターフェース。',
           '**[Big-AGI](/ja/local-llms/big-agi-review)** -- セルフホストまたはホスト型のMITライセンスインターフェースで、同一プロンプトで複数モデルを一度に比較すること（Beam）が特長です。',
           '**[NextChat](/ja/local-llms/nextchat-review)** -- 同じディレクトリセグメントのセルフホスト型チャットインターフェースで、Vercelにワンクリックでデプロイできます。',
         ],
@@ -2004,7 +2004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local LLM Software Directory](/directory) -- この記事が属する、ローカルAIツールの完全なカタログ。Chatbox自身のディレクトリエントリーも含む。',
           '[Page Assistレビュー](/ja/local-llms/page-assist-review) -- 同じディレクトリセグメント内で、ネイティブアプリではなく無料のブラウザ拡張機能として、もう1つの真に直接インストール可能なエンドユーザークライアント。',
-          '[LobeChatレビュー](/ja/local-llms/lobechat-review) -- プラグインマーケットプレイスとエージェントビルダーを備えたセルフホスト型の代替。',
+          '[LobeChatレビュー](/ja/local-llms/lobechat-review) -- コミュニティのマーケットプレイスとエージェントビルダーを備えたセルフホスト型の代替。',
           '[Big-AGIレビュー](/ja/local-llms/big-agi-review) -- 同一プロンプトで複数モデルを比較することを中心に構築された、セルフホストまたはホスト型の代替。',
           '[NextChatレビュー](/ja/local-llms/nextchat-review) -- 同じディレクトリセグメントのセルフホスト型の代替。',
           '[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) -- このレビューのセットアップ例で使うローカルバックエンド。',
@@ -2259,7 +2259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '工具': '**Chatbox**', '最适合': '在桌面、移动端和网页上使用同一款应用，可选付费计划', '部署方式': '原生安装（Win/Mac/Linux/iOS/Android）+网页', '价格': '免费（自带密钥）／计划起价每月3.99美元', '许可证': 'GPLv3（据README）' },
           { '工具': '**[Page Assist](/zh/local-llms/page-assist-review)**', '最适合': '与本地模型及当前网页聊天，无需服务器', '部署方式': '浏览器扩展（Chrome、Firefox、Edge）', '价格': '免费，靠捐赠维持', '许可证': 'MIT' },
-          { '工具': '**[LobeChat](/zh/local-llms/lobechat-review)**', '最适合': '精致的UI、Agent构建器、插件市场', '部署方式': '自托管（Docker/Vercel/Zeabur）', '价格': '自托管免费／付费Cloud计划', '许可证': 'LobeHub Community（基于Apache）' },
+          { '工具': '**[LobeChat](/zh/local-llms/lobechat-review)**', '最适合': '可配置的Agent、社区市场', '部署方式': '自托管（Docker/Vercel/Zeabur）', '价格': '自托管免费／付费Cloud计划', '许可证': 'LobeHub Community（基于Apache）' },
           { '工具': '**[Big-AGI](/zh/local-llms/big-agi-review)**', '最适合': '在同一提示词下比较多个模型（Beam）', '部署方式': '自托管或托管', '价格': '自托管免费／付费Pro计划', '许可证': 'MIT' },
           { '工具': '**[NextChat](/zh/local-llms/nextchat-review)**', '最适合': '自托管聊天，可一键部署到Vercel', '部署方式': '自托管（Docker/Vercel）或原生应用', '价格': '自托管免费', '许可证': 'MIT' },
         ],
@@ -2274,7 +2274,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '✅ **相比在多个服务商之间管理API密钥和账单，你更希望支付固定月费**——付费Chatbox AI计划将访问权限整合到一个订阅中。',
           '✅ **你希望自带API密钥、无需向Chatbox支付任何费用**——免费应用完全支持这一点，包括本地Ollama或LM Studio服务器。',
           '✅ **你希望在与聊天相同的窗口中使用图片生成和格式化输出（Markdown、LaTeX、代码）。**',
-          '❌ **你希望以插件市场或Agent构建器作为主要功能**——请改用[LobeChat](/zh/local-llms/lobechat-review)。',
+          '❌ **你希望以面向社区Agent和MCP服务器的市场或Agent构建器作为主要功能**——请改用[LobeChat](/zh/local-llms/lobechat-review)。',
           '**如果拿不定主意：**先安装免费应用，连接你自己的API密钥或本地Ollama模型，了解实际使用量后再决定付费Chatbox AI计划是否值得。',
         ],
       },
@@ -2283,7 +2283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '什么情况下不应使用Chatbox？',
         content: '跨平台覆盖是Chatbox的主要优势，但在决定使用前，有几点差距值得了解。',
         items: [
-          '**如果你希望以插件市场或Agent构建器作为主要功能：**[LobeChat](/zh/local-llms/lobechat-review)的README据PromptQuorum的评测将面向社区Agent、MCP服务器和技能的市场以及可配置的Agent列为核心功能。',
+          '**如果你希望以面向社区Agent和MCP服务器的市场或Agent构建器作为主要功能：**[LobeChat](/zh/local-llms/lobechat-review)的README据PromptQuorum的评测将面向社区Agent、MCP服务器和技能的市场以及可配置的Agent列为功能。',
           '**如果你想用同一个提示词并排比较多个模型：**[Big-AGI](/zh/local-llms/big-agi-review)的Beam功能正是为此而设计；PromptQuorum在2026年12月23日阅读的Chatbox发布说明（1.25.1及更早版本）未提及同类的内置多模型对比功能。',
           '**如果你特别想要没有copyleft条件的纯MIT许可证：**Chatbox的README标注GPLv3，要求修改后的再分发以相同许可证发布，且服务条款还附加了其他条件 -- MIT许可的替代方案见[Page Assist](/zh/local-llms/page-assist-review)、[Big-AGI](/zh/local-llms/big-agi-review)或[NextChat](/zh/local-llms/nextchat-review)。',
           '**如果你想在浏览器中聊天，而不使用独立的原生应用：**[Page Assist](/zh/local-llms/page-assist-review)以浏览器扩展形式运行，而非独立的原生应用。',
@@ -2297,7 +2297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Chatbox与LobeChat、Big-AGI、NextChat和Page Assist共享[本地LLM软件目录](/directory)中的"Web UIs & Browser Frontends"（网页界面与浏览器前端）类别，但这五款产品实际上分为两个截然不同的群体。Chatbox和Page Assist都是真正可供终端用户直接安装的客户端——一款应用或浏览器扩展，直接获取即可，无需运行服务器；而LobeChat、Big-AGI和NextChat则是需要你自行部署的自托管Web应用。对Chatbox而言，最贴近的对比对象是Page Assist，而非那三款自托管应用。',
         items: [
           '**[Page Assist](/zh/local-llms/page-assist-review)**——此群体中另一款真正可直接安装的客户端：一款采用MIT许可证的免费浏览器扩展，而非原生应用，没有付费层级，也没有跨平台移动应用。',
-          '**[LobeChat](/zh/local-llms/lobechat-review)**——一款自托管的多服务商聊天界面，具备插件市场和Agent构建器，需部署到Docker或Vercel，而非直接安装。',
+          '**[LobeChat](/zh/local-llms/lobechat-review)**——一款自托管的多服务商聊天界面，具备社区市场和Agent构建器，需部署到Docker或Vercel，而非直接安装。',
           '**[Big-AGI](/zh/local-llms/big-agi-review)**——一款自托管或托管的MIT许可证界面，其突出功能是可同时在同一提示词下比较多个模型（Beam）。',
           '**[NextChat](/zh/local-llms/nextchat-review)**——同一目录细分中的自托管聊天界面，可一键部署到Vercel。',
         ],
@@ -2342,7 +2342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[本地LLM软件目录](/directory)——本文所属的本地AI工具完整目录，包括Chatbox自身的目录条目。',
           '[Page Assist评测](/zh/local-llms/page-assist-review)——同一目录细分中另一款真正可直接安装的终端用户客户端，以免费浏览器扩展而非原生应用形式提供。',
-          '[LobeChat评测](/zh/local-llms/lobechat-review)——一款具备插件市场和Agent构建器的自托管替代方案。',
+          '[LobeChat评测](/zh/local-llms/lobechat-review)——一款具备社区市场和Agent构建器的自托管替代方案。',
           '[Big-AGI评测](/zh/local-llms/big-agi-review)——一款围绕在同一提示词下比较多个模型而构建的自托管或托管替代方案。',
           '[NextChat评测](/zh/local-llms/nextchat-review)——同一目录细分中的自托管替代方案。',
           '[如何安装Ollama](/zh/local-llms/how-to-install-ollama)——本评测设置示例中使用的本地后端。',
@@ -2597,7 +2597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'الأداة': '**Chatbox**', 'الأفضل لـ': 'تطبيق واحد على سطح المكتب والجوال والويب مع خطة مدفوعة اختيارية', 'النشر': 'تثبيت أصلي (Win/Mac/Linux/iOS/Android) + ويب', 'السعر': 'مجاني (مفاتيح خاصة) / خطط ابتداءً من 3.99$ شهرياً', 'الرخصة': 'GPLv3 (وفق README)' },
           { 'الأداة': '**[Page Assist](/ar/local-llms/page-assist-review)**', 'الأفضل لـ': 'الدردشة مع النماذج المحلية وصفحة الويب الحالية، دون خادم', 'النشر': 'إضافة متصفح (Chrome، Firefox، Edge)', 'السعر': 'مجاني، يُموَّل بالتبرعات', 'الرخصة': 'MIT' },
-          { 'الأداة': '**[LobeChat](/ar/local-llms/lobechat-review)**', 'الأفضل لـ': 'واجهة أنيقة، أداة بناء وكلاء، سوق إضافات', 'النشر': 'استضافة ذاتية (Docker/Vercel/Zeabur)', 'السعر': 'مجاني ذاتي الاستضافة / خطة Cloud مدفوعة', 'الرخصة': 'LobeHub Community (مبنية على Apache)' },
+          { 'الأداة': '**[LobeChat](/ar/local-llms/lobechat-review)**', 'الأفضل لـ': 'وكلاء قابلون للإعداد، سوق المجتمع', 'النشر': 'استضافة ذاتية (Docker/Vercel/Zeabur)', 'السعر': 'مجاني ذاتي الاستضافة / خطة Cloud مدفوعة', 'الرخصة': 'LobeHub Community (مبنية على Apache)' },
           { 'الأداة': '**[Big-AGI](/ar/local-llms/big-agi-review)**', 'الأفضل لـ': 'مقارنة عدة نماذج على موجّه واحد (Beam)', 'النشر': 'استضافة ذاتية أو مستضافة', 'السعر': 'مجاني ذاتي الاستضافة / خطة Pro مدفوعة', 'الرخصة': 'MIT' },
           { 'الأداة': '**[NextChat](/ar/local-llms/nextchat-review)**', 'الأفضل لـ': 'دردشة ذاتية الاستضافة، نشر على Vercel بنقرة', 'النشر': 'استضافة ذاتية (Docker/Vercel) أو تطبيق أصلي', 'السعر': 'مجاني ذاتي الاستضافة', 'الرخصة': 'MIT' },
         ],
@@ -2612,7 +2612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '✅ **تفضل دفع رسم شهري ثابت بدلاً من إدارة مفاتيح API والفوترة عبر عدة مزودين** -- تجمع خطة Chatbox AI المدفوعة الوصول خلف اشتراك واحد.',
           '✅ **تريد إحضار مفاتيح API الخاصة بك ولا تدفع شيئاً لـ Chatbox** -- يدعم التطبيق المجاني ذلك بالكامل، بما في ذلك خوادم Ollama أو LM Studio المحلية.',
           '✅ **تريد توليد الصور ومخرجات منسَّقة (Markdown، LaTeX، شيفرة) في النافذة نفسها لمحادثتك.**',
-          '❌ **تريد سوق إضافات أو أداة بناء وكلاء كميزة أساسية** -- راجع [LobeChat](/ar/local-llms/lobechat-review) بدلاً من ذلك.',
+          '❌ **تريد سوق لوكلاء المجتمع وخوادم MCP أو أداة بناء وكلاء كميزة أساسية** -- راجع [LobeChat](/ar/local-llms/lobechat-review) بدلاً من ذلك.',
           '**إذا لم تكن متأكداً:** ثبّت التطبيق المجاني، اتصل بمفتاح API الخاص بك أو نموذج Ollama محلي، وقرر ما إذا كانت خطة Chatbox AI المدفوعة تستحق العناء بمجرد معرفة استخدامك الفعلي.',
         ],
       },
@@ -2621,7 +2621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'متى لا يجب استخدام Chatbox؟',
         content: 'الوصول متعدد المنصات هو أكبر نقاط قوة Chatbox، لكن هناك بعض الثغرات يستحق معرفتها قبل الالتزام.',
         items: [
-          '**إذا كنت تريد سوق إضافات أو أداة بناء وكلاء كميزة أساسية:** يذكر ملف README الخاص بـ [LobeChat](/ar/local-llms/lobechat-review)، بحسب مراجعة PromptQuorum، سوقاً لوكلاء المجتمع وخوادم MCP والمهارات إضافة إلى وكلاء قابلين للإعداد بوصفها ميزات أساسية.',
+          '**إذا كنت تريد سوق لوكلاء المجتمع وخوادم MCP أو أداة بناء وكلاء كميزة أساسية:** يذكر ملف README الخاص بـ [LobeChat](/ar/local-llms/lobechat-review)، بحسب مراجعة PromptQuorum، سوقاً لوكلاء المجتمع وخوادم MCP والمهارات إضافة إلى وكلاء قابلين للإعداد ضمن ميزاتها.',
           '**إذا أردت مقارنة عدة نماذج جنباً إلى جنب بالموجّه نفسه:** صُممت ميزة Beam في [Big-AGI](/ar/local-llms/big-agi-review) لهذا الغرض تحديداً؛ وملاحظات إصدار Chatbox التي قرأتها PromptQuorum في 23 ديسمبر 2026 (1.25.1 وما قبله) لا تذكر ميزة مقارنة متعددة النماذج مدمجة مماثلة.',
           '**إذا كنت تريد تحديداً رخصة MIT صرفة بلا شروط copyleft:** يذكر README الخاص بـ Chatbox رخصة GPLv3 التي تشترط نشر إعادة التوزيع المعدّلة بالرخصة نفسها، وتضيف شروط الخدمة شروطاً أخرى -- انظر [Page Assist](/ar/local-llms/page-assist-review) أو [Big-AGI](/ar/local-llms/big-agi-review) أو [NextChat](/ar/local-llms/nextchat-review) كبدائل برخصة MIT.',
           '**إذا كنت تريد الدردشة من المتصفح دون تطبيق أصلي منفصل:** يعمل [Page Assist](/ar/local-llms/page-assist-review) كإضافة متصفح بدلاً من تطبيق أصلي منفصل.',
@@ -2635,7 +2635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'يشترك Chatbox في فئة "واجهات الويب وواجهات المتصفح" ضمن [دليل برمجيات LLM المحلية](/directory) مع LobeChat وBig-AGI وNextChat وPage Assist، لكن الخمسة تنقسم إلى مجموعتين مختلفتين فعلياً. Chatbox وPage Assist كلاهما عميلان قابلان للتثبيت فعلياً مباشرة من قِبل المستخدم النهائي -- تطبيق أو إضافة متصفح تحصل عليها مباشرة، دون خادم لتشغيله -- بينما LobeChat وBig-AGI وNextChat تطبيقات ويب ذاتية الاستضافة تنشرها بنفسك. أقرب مقارنة لـ Chatbox هي Page Assist، وليست التطبيقات الثلاثة ذاتية الاستضافة.',
         items: [
           '**[Page Assist](/ar/local-llms/page-assist-review)** -- العميل الآخر القابل للتثبيت فعلياً مباشرة في هذه المجموعة: إضافة متصفح مجانية برخصة MIT بدلاً من تطبيق أصلي، دون خطة مدفوعة ودون تطبيق جوال متعدد المنصات.',
-          '**[LobeChat](/ar/local-llms/lobechat-review)** -- واجهة دردشة متعددة المزودين ذاتية الاستضافة مع سوق إضافات وأداة بناء وكلاء، تُنشر على Docker أو Vercel بدلاً من التثبيت المباشر.',
+          '**[LobeChat](/ar/local-llms/lobechat-review)** -- واجهة دردشة متعددة المزودين ذاتية الاستضافة مع سوق المجتمع وأداة بناء وكلاء، تُنشر على Docker أو Vercel بدلاً من التثبيت المباشر.',
           '**[Big-AGI](/ar/local-llms/big-agi-review)** -- واجهة ذاتية الاستضافة أو مستضافة برخصة MIT تتمثل ميزتها البارزة في مقارنة عدة نماذج على موجّه واحد في آن واحد (Beam).',
           '**[NextChat](/ar/local-llms/nextchat-review)** -- واجهة دردشة ذاتية الاستضافة في القطاع نفسه من الدليل، قابلة للنشر بنقرة واحدة على Vercel.',
         ],
@@ -2680,7 +2680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[دليل برمجيات LLM المحلية](/directory) -- الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال، بما في ذلك مدخل Chatbox الخاص في الدليل.',
           '[مراجعة Page Assist](/ar/local-llms/page-assist-review) -- العميل الآخر القابل للتثبيت فعلياً مباشرة في القطاع نفسه من الدليل، كإضافة متصفح مجانية بدلاً من تطبيق أصلي.',
-          '[مراجعة LobeChat](/ar/local-llms/lobechat-review) -- بديل ذاتي الاستضافة مع سوق إضافات وأداة بناء وكلاء.',
+          '[مراجعة LobeChat](/ar/local-llms/lobechat-review) -- بديل ذاتي الاستضافة مع سوق المجتمع وأداة بناء وكلاء.',
           '[مراجعة Big-AGI](/ar/local-llms/big-agi-review) -- بديل ذاتي الاستضافة أو مستضاف مبني حول مقارنة عدة نماذج على موجّه واحد.',
           '[مراجعة NextChat](/ar/local-llms/nextchat-review) -- بديل ذاتي الاستضافة في القطاع نفسه من الدليل.',
           '[كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) -- الواجهة الخلفية المحلية المستخدمة في مثال الإعداد في هذه المراجعة.',
@@ -2935,7 +2935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '도구': '**Chatbox**', '적합한 용도': '선택적 유료 플랜이 있는, 데스크톱·모바일·웹에서 쓰는 단일 앱', '배포 방식': '네이티브 설치(Win/Mac/Linux/iOS/Android) + 웹', '가격': '무료(자신의 키) / 플랜은 월 3.99달러부터', '라이선스': 'GPLv3(README 기준)' },
           { '도구': '**[Page Assist](/ko/local-llms/page-assist-review)**', '적합한 용도': '서버 없이 로컬 모델 및 현재 웹페이지와 채팅', '배포 방식': '브라우저 확장 프로그램(Chrome, Firefox, Edge)', '가격': '무료, 후원으로 운영', '라이선스': 'MIT' },
-          { '도구': '**[LobeChat](/ko/local-llms/lobechat-review)**', '적합한 용도': '세련된 UI, 에이전트 빌더, 플러그인 마켓플레이스', '배포 방식': '셀프 호스팅(Docker/Vercel/Zeabur)', '가격': '셀프 호스팅 무료 / 유료 Cloud 플랜', '라이선스': 'LobeHub Community(Apache 기반)' },
+          { '도구': '**[LobeChat](/ko/local-llms/lobechat-review)**', '적합한 용도': '설정 가능한 에이전트, 커뮤니티 마켓플레이스', '배포 방식': '셀프 호스팅(Docker/Vercel/Zeabur)', '가격': '셀프 호스팅 무료 / 유료 Cloud 플랜', '라이선스': 'LobeHub Community(Apache 기반)' },
           { '도구': '**[Big-AGI](/ko/local-llms/big-agi-review)**', '적합한 용도': '하나의 프롬프트로 여러 모델 비교(Beam)', '배포 방식': '셀프 호스팅 또는 호스팅', '가격': '셀프 호스팅 무료 / 유료 Pro 플랜', '라이선스': 'MIT' },
           { '도구': '**[NextChat](/ko/local-llms/nextchat-review)**', '적합한 용도': '셀프 호스팅 채팅, Vercel 원클릭 배포', '배포 방식': '셀프 호스팅(Docker/Vercel) 또는 네이티브 앱', '가격': '셀프 호스팅 무료', '라이선스': 'MIT' },
         ],
@@ -2950,7 +2950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '✅ **여러 제공업체에서 API 키와 청구를 관리하기보다 고정 월 요금을 지불하고 싶다** -- 유료 Chatbox AI 플랜은 접근 권한을 하나의 구독으로 묶어줍니다.',
           '✅ **자신의 API 키를 가져오고 Chatbox에는 아무것도 지불하고 싶지 않다** -- 무료 앱은 로컬 Ollama나 LM Studio 서버를 포함해 이를 완전히 지원합니다.',
           '✅ **채팅과 같은 창에서 이미지 생성과 서식 있는 출력(Markdown, LaTeX, 코드)을 원한다.**',
-          '❌ **플러그인 마켓플레이스나 에이전트 빌더를 주요 기능으로 원한다** -- 대신 [LobeChat](/ko/local-llms/lobechat-review)을 확인하세요.',
+          '❌ **커뮤니티 에이전트와 MCP 서버 마켓플레이스나 에이전트 빌더를 주요 기능으로 원한다** -- 대신 [LobeChat](/ko/local-llms/lobechat-review)을 확인하세요.',
           '**확신이 서지 않는다면:** 무료 앱을 설치하고 자신의 API 키나 로컬 Ollama 모델을 연결한 뒤, 실제 사용량을 파악한 후 유료 Chatbox AI 플랜이 가치가 있는지 판단하세요.',
         ],
       },
@@ -2959,7 +2959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Chatbox를 사용하지 말아야 할 때는?',
         content: '크로스플랫폼 범위는 Chatbox의 주요 강점이지만, 결정하기 전에 알아둘 만한 몇 가지 공백이 있습니다.',
         items: [
-          '**플러그인 마켓플레이스나 에이전트 빌더를 주요 기능으로 원하는 경우:** [LobeChat](/ko/local-llms/lobechat-review)의 README는 PromptQuorum의 리뷰에 따르면 커뮤니티 에이전트·MCP 서버·스킬 마켓플레이스와 설정 가능한 에이전트를 핵심 기능으로 나열합니다.',
+          '**커뮤니티 에이전트와 MCP 서버 마켓플레이스나 에이전트 빌더를 주요 기능으로 원하는 경우:** [LobeChat](/ko/local-llms/lobechat-review)의 README는 PromptQuorum의 리뷰에 따르면 커뮤니티 에이전트·MCP 서버·스킬 마켓플레이스와 설정 가능한 에이전트를 기능으로 나열합니다.',
           '**같은 프롬프트로 여러 모델을 나란히 비교하고 싶다면:** [Big-AGI](/ko/local-llms/big-agi-review)의 Beam 기능이 바로 그 용도로 만들어졌습니다. PromptQuorum이 2026년 12월 23일에 읽은 Chatbox 릴리스 노트(1.25.1 및 이전)에는 이에 견줄 만한 내장 다중 모델 비교 기능에 대한 언급이 없습니다.',
           '**카피레프트 조건이 없는 순수 MIT 라이선스를 특별히 원하는 경우:** Chatbox README는 GPLv3로 표기하며 수정본을 같은 라이선스로 재배포하도록 요구하고, 이용 약관은 다른 조건을 더합니다 -- MIT 라이선스 대안으로는 [Page Assist](/ko/local-llms/page-assist-review), [Big-AGI](/ko/local-llms/big-agi-review), [NextChat](/ko/local-llms/nextchat-review)를 보세요.',
           '**별도 네이티브 앱 없이 브라우저에서 채팅하고 싶은 경우:** [Page Assist](/ko/local-llms/page-assist-review)는 독립된 네이티브 앱이 아니라 브라우저 확장 프로그램으로 작동합니다.',
@@ -2973,7 +2973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Chatbox는 [로컬 LLM 소프트웨어 디렉터리](/directory)의 "웹 UI 및 브라우저 프런트엔드" 카테고리를 LobeChat, Big-AGI, NextChat, Page Assist와 공유하지만, 다섯 개는 실질적으로 서로 다른 두 그룹으로 나뉩니다. Chatbox와 Page Assist는 둘 다 서버를 실행할 필요 없이 최종 사용자가 직접 받는 앱이나 브라우저 확장 프로그램으로, 실제로 직접 설치 가능한 클라이언트입니다. 반면 LobeChat, Big-AGI, NextChat은 직접 배포해야 하는 셀프 호스팅 웹 앱입니다. Chatbox에 가장 가까운 비교 대상은 세 개의 셀프 호스팅 앱이 아니라 Page Assist입니다.',
         items: [
           '**[Page Assist](/ko/local-llms/page-assist-review)** -- 이 그룹에서 실제로 직접 설치 가능한 또 다른 클라이언트: 네이티브 앱이 아닌, 유료 등급이나 크로스플랫폼 모바일 앱이 없는 MIT 라이선스 무료 브라우저 확장 프로그램입니다.',
-          '**[LobeChat](/ko/local-llms/lobechat-review)** -- 직접 설치가 아니라 Docker나 Vercel에 배포하는, 플러그인 마켓플레이스와 에이전트 빌더를 갖춘 셀프 호스팅 다중 제공업체 채팅 인터페이스입니다.',
+          '**[LobeChat](/ko/local-llms/lobechat-review)** -- 직접 설치가 아니라 Docker나 Vercel에 배포하는, 커뮤니티 마켓플레이스와 에이전트 빌더를 갖춘 셀프 호스팅 다중 제공업체 채팅 인터페이스입니다.',
           '**[Big-AGI](/ko/local-llms/big-agi-review)** -- 하나의 프롬프트로 여러 모델을 동시에 비교하는 기능(Beam)이 돋보이는, 셀프 호스팅 또는 호스팅되는 MIT 라이선스 인터페이스입니다.',
           '**[NextChat](/ko/local-llms/nextchat-review)** -- 같은 디렉터리 세그먼트의 셀프 호스팅 채팅 인터페이스로, Vercel에 원클릭으로 배포할 수 있습니다.',
         ],
@@ -3018,7 +3018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[로컬 LLM 소프트웨어 디렉터리](/directory) -- 이 글이 속한 로컬 AI 도구 전체 카탈로그로, Chatbox 자체의 디렉터리 항목도 포함합니다.',
           '[Page Assist 리뷰](/ko/local-llms/page-assist-review) -- 같은 디렉터리 세그먼트에서 네이티브 앱이 아닌 무료 브라우저 확장 프로그램으로 제공되는, 실제로 직접 설치 가능한 또 다른 최종 사용자 클라이언트.',
-          '[LobeChat 리뷰](/ko/local-llms/lobechat-review) -- 플러그인 마켓플레이스와 에이전트 빌더를 갖춘 셀프 호스팅 대안.',
+          '[LobeChat 리뷰](/ko/local-llms/lobechat-review) -- 커뮤니티 마켓플레이스와 에이전트 빌더를 갖춘 셀프 호스팅 대안.',
           '[Big-AGI 리뷰](/ko/local-llms/big-agi-review) -- 하나의 프롬프트로 여러 모델을 비교하는 기능을 중심으로 만들어진 셀프 호스팅 또는 호스팅 대안.',
           '[NextChat 리뷰](/ko/local-llms/nextchat-review) -- 같은 디렉터리 세그먼트의 셀프 호스팅 대안.',
           '[Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) -- 이 리뷰의 설정 예시에서 사용한 로컬 백엔드.',
