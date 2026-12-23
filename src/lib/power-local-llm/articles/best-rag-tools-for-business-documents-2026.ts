@@ -4,10 +4,10 @@ import type { LLMArticle } from '@/lib/local-llms/types'
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-19',
-    last_full_refresh: '2026-11-19',
-    next_seo_review_due: '2026-12-19',
-    last_seo_review: '2026-11-19',
+    next_refresh_due: '2027-01-22',
+    last_full_refresh: '2026-12-23',
+    next_seo_review_due: '2027-01-22',
+    last_seo_review: '2026-12-23',
     current_hardware_mentioned: ['Beelink EQ14', 'GMKtec G3 Plus', 'Minisforum UM890 Pro'],
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
@@ -15,12 +15,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: true,
     affiliatePage: true,
     title: 'Best RAG Tools for Business Documents 2026: Local & Private AI Compared',
-    seoTitle: 'AnythingLLM vs RAGFlow: Best RAG Tools for Business 2026',
+    seoTitle: 'RAGFlow vs AnythingLLM: Best RAG Tools for Business 2026',
     intro:
-      'Compare the best local RAG platforms for PDFs, Word files, Excel, contracts, and internal knowledge bases — which tools work with Ollama, support multiple users, provide citations, and keep private business data off the cloud. This guide sorts nine tools into three real categories (ready-to-use applications, AI workflow builders, and developer frameworks/infrastructure), gives a specific pick per business profile, and shows the hardware a business RAG stack actually needs.',
-    metaDescription: 'Best RAG tools for business documents 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex compared by category, use case and hardware.',
-    twitterDescription: 'Best local RAG tools for business documents 2026 — AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex, sorted by buyer profile, with the hardware stack behind each.',
-    readTime: '14 min read',
+      'Compare the best local RAG platforms for PDFs, Word files, Excel, contracts, and internal knowledge bases — which tools work with Ollama, support multiple users, provide citations, and keep private business data off the cloud. This guide sorts ten tools into three real categories (ready-to-use applications, AI workflow builders, and developer frameworks/infrastructure), gives a specific pick per business profile, and shows the hardware a business RAG stack actually needs.',
+    metaDescription: 'RAGFlow vs AnythingLLM and more: business RAG tools compared by category, licence, permissions and hardware, from each project\'s own documentation.',
+    twitterDescription: 'RAGFlow vs AnythingLLM, Onyx, Open WebUI, Dify, LlamaIndex and PrivateGPT for business documents, sorted by buyer profile, with licences and hardware.',
+    readTime: '16 min read',
     educationalLevel: 'Intermediate',
     audience: 'Business teams and developers choosing local RAG software for private document Q&A',
     primaryTerm: 'best rag tools for business documents',
@@ -28,27 +28,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'best rag tools for business documents',
       'local rag software 2026',
       'anythingllm vs ragflow',
+      'ragflow vs anythingllm',
+      'onyx rag',
       'private rag for business',
       'rag tool comparison',
       'local rag hardware requirements',
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-23',
     leadAnswerBlock:
-      '**AnythingLLM is our top pick for most business teams in 2026: it handles PDF, Word, Excel and web URLs, can run fully local with Ollama, and supports multi-user workspaces without coding.** Based on published documentation and vendor specs, not hands-on lab testing. → [Check AnythingLLM](https://anythingllm.com)',
+      '**In PromptQuorum\'s reading of the documentation, AnythingLLM is the strongest fit for most business teams: it is free, can run fully local with Ollama, and its Docker version adds multi-user workspaces without coding.** Based on documentation read on 23 December 2026, not hands-on testing. → [Check AnythingLLM](https://anythingllm.com)',
     quickAnswerTop: {
       question: 'What is the best RAG tool for business documents?',
       answer:
-        'For most business teams: AnythingLLM (free, local, no-code, multi-user workspaces, runs with Ollama). For document-heavy workflows with tables and scanned pages: RAGFlow. For strict offline/air-gapped environments: PrivateGPT. If you already run Ollama and want RAG without a second app: Open WebUI. For building an AI application where RAG is one component: Dify. For developers who want full pipeline control: LlamaIndex, backed by a vector database like Chroma, Qdrant, or Weaviate.',
+        'For most business teams: AnythingLLM (free, no-code, runs with Ollama, multi-user in its Docker version). For document-heavy workflows with tables and scanned pages: RAGFlow. For connectors to workplace apps with source permissions: Onyx (per its README). If you already run Ollama and want RAG without a second app: Open WebUI. For building an AI application where RAG is one component: Dify. For developers who want full pipeline control: LlamaIndex, backed by a vector database like Chroma, Qdrant, or Weaviate, or PrivateGPT as an API layer over a local model server.',
       bullets: [
-        'Best overall: AnythingLLM — no-code, multi-user, local, free',
+        'Best overall: AnythingLLM — free, no-code, local; multi-user needs the Docker version',
         'Best for complex documents: RAGFlow — tables, scans, citations',
-        'Best for strict privacy: PrivateGPT — designed for offline use; check its telemetry settings',
+        'Best for workplace-app connectors: Onyx — 50+ applications per its README',
         'Best if you already run Ollama: Open WebUI',
         'Best for AI application workflows: Dify — visual builder, agents',
-        'Best developer framework: LlamaIndex — full pipeline control',
+        'Best developer tools: LlamaIndex (framework), PrivateGPT (API layer)',
       ],
-      updatedDate: '2026-08',
     },
     snippetBlocks: [
       {
@@ -83,6 +84,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'RAGFlow', anchor: 'ragflow' },
       { label: 'PrivateGPT', anchor: 'privategpt' },
       { label: 'Open WebUI', anchor: 'open-webui' },
+      { label: 'Onyx', anchor: 'onyx' },
       { label: 'Dify', anchor: 'dify' },
       { label: 'LlamaIndex', anchor: 'llamaindex' },
       { label: 'Vector Databases', anchor: 'vector-databases' },
@@ -90,11 +92,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Hardware Requirements', anchor: 'hardware-guide' },
       { label: 'What Can Business RAG Actually Do?', anchor: 'use-cases' },
       { label: 'When RAG Goes Wrong', anchor: 'when-rag-fails' },
+      { label: 'Pilot on Your Own Documents', anchor: 'pilot' },
       { label: 'Is Local RAG Actually Private?', anchor: 'privacy-security' },
       { label: 'Multilingual Business Documents', anchor: 'multilingual' },
       { label: 'Local vs Cloud Cost', anchor: 'cost-comparison' },
-      { label: 'Our Recommended Stack', anchor: 'recommended-stack' },
-      { label: 'How We Evaluate', anchor: 'methodology' },
+      { label: 'PromptQuorum\'s Starting Stack', anchor: 'recommended-stack' },
+      { label: 'How PromptQuorum Assessed These Tools', anchor: 'methodology' },
       { label: 'FAQ', anchor: 'faq' },
     ],
     sections: {
@@ -102,18 +105,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-verdict',
         title: 'Quick Verdict',
         highlight: true,
-        content: 'One pick per buyer profile, checked November 19, 2026 against each project\'s own documentation and GitHub activity — not a hands-on lab comparison.',
+        content: 'One pick per buyer profile, from each project\'s own documentation and GitHub activity read on 23 December 2026 — not a hands-on lab comparison.',
         items: [
           '**Best overall: AnythingLLM.** Best choice for most businesses that want private document Q&A without building a RAG system from scratch.',
           '**Best for complex documents: RAGFlow.** Best when document structure, table extraction, and retrieval quality matter more than simplicity.',
-          '**Best for strict offline deployments: PrivateGPT.** Best when keeping documents inside a tightly controlled, air-gapped environment is the priority.',
+          '**Best for workplace-app connectors: Onyx.** Best when answers should draw on many connected applications (50+ per its README) and respect the permissions of the source apps.',
           '**Best if you already run Ollama: Open WebUI.** Best when you don\'t want to install a second full application just for document chat.',
           '**Best for AI application workflows: Dify.** Best when RAG is only one component of a larger AI application or agent workflow.',
-          '**Best developer framework: LlamaIndex.** Best when you want to build and control your own custom RAG pipeline.',
+          '**Best developer tools: LlamaIndex and PrivateGPT.** LlamaIndex for building and controlling your own custom RAG pipeline; PrivateGPT as an API layer with citations over a local inference server.',
         ],
         affiliateLinks: [
           { label: 'Check AnythingLLM →', url: 'https://anythingllm.com', productName: 'AnythingLLM', productCategory: 'RAG software' },
           { label: 'Explore RAGFlow →', url: 'https://ragflow.io', productName: 'RAGFlow', productCategory: 'RAG software' },
+          { label: 'Check Onyx →', url: 'https://github.com/onyx-dot-app/onyx', productName: 'Onyx', productCategory: 'RAG software' },
           { label: 'See best mini PCs to run it on →', url: '/local-llms/best-mini-pcs-local-llm', productName: 'Local RAG hardware', productCategory: 'Mini PC' },
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'Check PrivateGPT →' },
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Check Open WebUI →' },
@@ -128,22 +132,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PromptQuorum\'s assessment, based on each project\'s own documentation, GitHub activity, and vendor-published specifications — not a hands-on lab benchmark.** Scores reflect fit for private business document Q&A specifically.',
         columns: ['Tool', 'No-code', 'Multi-user', 'Document handling', 'Best for'],
         rows: [
-          { Tool: '[AnythingLLM](https://anythingllm.com)', 'No-code': 'Yes', 'Multi-user': 'Yes (workspaces)', 'Document handling': '9/10', 'Best for': 'Most business teams' },
+          { Tool: '[AnythingLLM](https://anythingllm.com)', 'No-code': 'Yes', 'Multi-user': 'Yes (Docker version)', 'Document handling': '9/10', 'Best for': 'Most business teams' },
           { Tool: '[RAGFlow](https://ragflow.io)', 'No-code': 'Yes', 'Multi-user': 'Yes', 'Document handling': '9.5/10', 'Best for': 'Tables, scans, complex layouts' },
-          { Tool: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'No-code': 'Basic UI', 'Multi-user': 'No', 'Document handling': '7/10', 'Best for': 'Strict offline/air-gapped use' },
+          { Tool: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'No-code': 'Demo UI only', 'Multi-user': 'No', 'Document handling': '7/10', 'Best for': 'Developers: API layer + citations' },
           { Tool: '[Open WebUI](https://openwebui.com)', 'No-code': 'Yes', 'Multi-user': 'Yes', 'Document handling': '8/10', 'Best for': 'Existing Ollama users' },
           { Tool: '[Dify](https://dify.ai)', 'No-code': 'Yes (visual builder)', 'Multi-user': 'Yes', 'Document handling': '8/10', 'Best for': 'AI application workflows' },
           { Tool: '[LlamaIndex](https://www.llamaindex.ai)', 'No-code': 'No (Python SDK)', 'Multi-user': 'Custom', 'Document handling': '9.5/10', 'Best for': 'Custom developer pipelines' },
         ],
-        note: 'These scores are PromptQuorum\'s editorial assessment derived from published documentation and GitHub project activity (see "How We Evaluate" below) — they are not the result of PromptQuorum running these tools against a benchmark corpus itself.',
+        note: 'These scores are PromptQuorum\'s editorial assessment derived from published documentation and GitHub project activity (see "How PromptQuorum Assessed These Tools" below) — they are not the result of PromptQuorum running these tools against a benchmark corpus itself.',
       },
       tldr: {
         id: 'tldr',
         isTldr: true,
         items: [
-          'In PromptQuorum\'s assessment, AnythingLLM is the strongest all-in-one RAG tool for business teams — no coding, multi-user, runs on Ollama locally',
+          'In PromptQuorum\'s assessment, AnythingLLM is the strongest all-in-one RAG tool for business teams — no coding, multi-user in Docker mode, runs on Ollama locally',
           'RAGFlow is the strongest pick for document-heavy work — tables, scanned pages, footnotes, and citation-heavy retrieval',
-          'PrivateGPT is the simplest option for strict offline/air-gapped single-user deployments',
+          'Onyx suits teams whose knowledge sits in many connected apps and who want source permissions carried over',
+          'PrivateGPT 1.0 is an API layer for developers, not a ready-made team application; its built-in UI is a demonstrator',
           'Open WebUI extends RAG onto infrastructure you may already run if you use Ollama',
           'Dify is a different buyer profile entirely — it builds AI applications and agent workflows, not just document chat',
           'LlamaIndex gives developers full pipeline control; pair it with a vector database like Chroma, Qdrant, or Weaviate',
@@ -154,29 +159,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'disclosure',
         title: 'Disclosure',
         content:
-          'This page contains product and software links, not affiliate links. PromptQuorum has no current affiliate relationship with AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant, or Weaviate, and earns no commission from clicks or purchases through this page. Recommendations are based on each project\'s own documentation, GitHub repository activity, and published feature comparisons, checked November 19, 2026 — not hands-on testing by PromptQuorum against a benchmark document set.',
+          'This page contains product and software links, not affiliate links. PromptQuorum has no current affiliate relationship with AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant, or Weaviate, and earns no commission from clicks or purchases through this page. Recommendations are based on each project\'s own documentation, GitHub repository activity, and published feature comparisons, read on 23 December 2026 — not hands-on testing by PromptQuorum against a benchmark document set.',
       },
       comparison: {
         id: 'comparison',
         title: 'RAG Tools at a Glance',
         content:
-          '**These nine tools are not all the same type of product — sorting them into three categories makes the buying decision much clearer.**',
+          '**These ten tools are not all the same type of product — sorting them into three categories makes the buying decision much clearer.**',
         items: [
-          '**Category A — Ready-to-use RAG applications:** AnythingLLM, RAGFlow, PrivateGPT, Open WebUI. Install, point at your documents, start asking questions.',
+          '**Category A — Ready-to-use RAG applications:** AnythingLLM, RAGFlow, Onyx, Open WebUI. Install, point at your documents, start asking questions.',
           '**Category B — AI application builders:** Dify (and similar visual workflow tools). RAG is one node in a larger application or agent workflow, not the whole product.',
-          '**Category C — Developer frameworks & infrastructure:** LlamaIndex (framework), Chroma, Qdrant, Weaviate (vector databases). You assemble these into your own custom pipeline.',
+          '**Category C — Developer frameworks & infrastructure:** LlamaIndex (framework), PrivateGPT (API layer), Chroma, Qdrant, Weaviate (vector databases). You assemble these into your own custom pipeline.',
+          'The License column was read from each project\'s LICENSE file on 23 December 2026; several projects add conditions to a standard licence.',
         ],
         columns: ['Tool', 'Category', 'No-code UI', 'Multi-user', 'Local LLM', 'License'],
         rows: [
-          { Tool: '[AnythingLLM](https://anythingllm.com)', Category: 'A — Application', 'No-code UI': 'Yes', 'Multi-user': 'Yes (workspaces)', 'Local LLM': 'Ollama, LM Studio', License: 'MIT' },
+          { Tool: '[AnythingLLM](https://anythingllm.com)', Category: 'A — Application', 'No-code UI': 'Yes', 'Multi-user': 'Yes (Docker version)', 'Local LLM': 'Ollama, LM Studio', License: 'MIT' },
           { Tool: '[RAGFlow](https://ragflow.io)', Category: 'A — Application', 'No-code UI': 'Yes', 'Multi-user': 'Yes', 'Local LLM': 'Ollama and others', License: 'Apache 2.0' },
-          { Tool: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', Category: 'A — Application', 'No-code UI': 'Basic UI', 'Multi-user': 'No', 'Local LLM': 'Ollama, llama.cpp', License: 'Apache 2.0' },
+                    { Tool: '[Onyx](https://github.com/onyx-dot-app/onyx)', Category: 'A — Application', 'No-code UI': 'Yes', 'Multi-user': 'Yes', 'Local LLM': 'Ollama, vLLM, LiteLLM and others', License: 'MIT (enterprise code in ee dirs)' },
           { Tool: '[Open WebUI](https://openwebui.com)', Category: 'A — Application', 'No-code UI': 'Yes', 'Multi-user': 'Yes', 'Local LLM': 'Ollama-native', License: 'Open WebUI License (BSD-3 + branding clause)' },
-          { Tool: '[Dify](https://dify.ai)', Category: 'B — App builder', 'No-code UI': 'Yes (visual)', 'Multi-user': 'Yes', 'Local LLM': 'Ollama and others', License: 'Apache 2.0 (partial)' },
+          { Tool: '[Dify](https://dify.ai)', Category: 'B — App builder', 'No-code UI': 'Yes (visual)', 'Multi-user': 'Yes', 'Local LLM': 'Ollama and others', License: 'Apache 2.0 (modified, extra conditions)' },
           { Tool: '[LlamaIndex](https://www.llamaindex.ai)', Category: 'C — Framework', 'No-code UI': 'No (Python SDK)', 'Multi-user': 'Custom', 'Local LLM': 'Ollama, llama.cpp', License: 'MIT' },
+          { Tool: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', Category: 'C — API layer', 'No-code UI': 'Demo UI only', 'Multi-user': 'No', 'Local LLM': 'Ollama and other OpenAI-compatible servers', License: 'Apache 2.0' },
           { Tool: '[Chroma](https://www.trychroma.com)', Category: 'C — Vector DB', 'No-code UI': 'No (API)', 'Multi-user': 'Yes (server mode)', 'Local LLM': 'N/A', License: 'Apache 2.0' },
           { Tool: '[Qdrant](https://qdrant.tech)', Category: 'C — Vector DB', 'No-code UI': 'No (API)', 'Multi-user': 'Yes', 'Local LLM': 'N/A', License: 'Apache 2.0' },
-          { Tool: '[Weaviate](https://weaviate.io)', Category: 'C — Vector DB', 'No-code UI': 'No (API)', 'Multi-user': 'Yes', 'Local LLM': 'N/A', License: 'BSD-3' },
+          { Tool: '[Weaviate](https://weaviate.io)', Category: 'C — Vector DB', 'No-code UI': 'No (API)', 'Multi-user': 'Yes', 'Local LLM': 'N/A', License: 'BSD-3 (enterprise code in wl dir)' },
         ],
       },
       decisionTree: {
@@ -186,24 +193,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**I just want to chat with company PDFs →** AnythingLLM',
           '**I need complex document processing (tables, scans, contracts) →** RAGFlow',
-          '**I need a strict, air-gapped offline deployment →** PrivateGPT',
+          '**I need answers across many connected workplace apps, with their permissions →** Onyx',
           '**I already run Ollama/Open WebUI →** Open WebUI, before installing a second application',
           '**I want to build an AI application, not just a chat tool →** Dify',
-          '**I\'m a developer building my own RAG product →** LlamaIndex',
+          '**I\'m a developer building my own RAG product →** LlamaIndex, or PrivateGPT as an API layer with citations over a local model server',
           '**I need a vector database for a custom stack →** Chroma (simplest), Qdrant (production-scale), or Weaviate (feature-rich)',
-          '**1–5 users →** AnythingLLM. **5–50 users →** AnythingLLM or Open WebUI. **Complex document-heavy workflows →** RAGFlow.',
+          '**1–5 users →** AnythingLLM (Docker version for several users). **5–50 users →** AnythingLLM or Open WebUI. **Complex document-heavy workflows →** RAGFlow.',
         ],
       },
       anythingllm: {
         id: 'anythingllm',
         title: 'AnythingLLM — Best for No-Code Business Teams',
         content:
-          'AnythingLLM provides a full-stack RAG platform with a browser-based UI that non-technical users can operate. You create workspaces (one per department, project, or client), drop in documents, and start chatting. Each workspace maintains its own vector index, so the Legal team\'s NDA library doesn\'t bleed into Engineering\'s architecture docs.\n\nAnythingLLM connects to Ollama, LM Studio, or any OpenAI-compatible API. For local deployment, a mid-size local model in the 14B–30B range (see the model note under "Our Recommended Stack" below) handles most business document Q&A within a 32–64 GB RAM budget. The paid Enterprise edition adds SSO, audit logs, and custom embedding models — the base product is free and self-hostable.\n\n**Installation:** Docker one-liner or desktop app download from anythingllm.com. No command-line configuration required.',
+          'AnythingLLM provides a full-stack RAG platform with a browser-based UI that non-technical users can operate. You create workspaces (one per department, project, or client), drop in documents, and start chatting. In multi-user mode an admin sets which users can see which workspaces and documents.\n\nAnythingLLM connects to Ollama, LM Studio, or any OpenAI-compatible API; which model size works depends on your RAM and VRAM (see the model note under "PromptQuorum\'s Starting Stack" below). Its documentation (read on 23 December 2026) separates two editions: the desktop app is single-user, while the Docker version adds multi-user mode with per-user role-based permissions and embeddable chat widgets. AnythingLLM collects anonymous telemetry unless you disable it. A hosted AnythingLLM Cloud is listed at $50 per month (you bring your own LLM API key) and $99 per month (adds a 72-hour support SLA), read on 23 December 2026 at [anythingllm.com/cloud](https://anythingllm.com/cloud); the base software is MIT-licensed and self-hostable.\n\n**Installation:** Docker or desktop app, per the installation docs; multi-user mode requires the Docker version.',
         affiliateLinks: [
           { productName: 'AnythingLLM', url: 'https://anythingllm.com', productCategory: 'software', label: 'Check AnythingLLM →' },
         ],
-        pros: ['No coding required', 'Multi-user workspaces', 'Supports 25+ document types', 'Desktop app + Docker options', 'Built-in agent tools (web search, SQL)', 'MCP support — works with Claude and other MCP-enabled systems'],
-        cons: ['Enterprise features (SSO, audit logs) require the paid plan', 'Chunking settings require tuning for long or unusually structured documents', 'Table/scanned-document extraction is weaker than RAGFlow\'s'],
+        pros: ['No coding required', 'Multi-user workspaces with role-based permissions (Docker version)', 'Supports PDF, TXT, DOCX and other document types (README)', 'Desktop app + Docker options', 'Built-in agent tools (web search, SQL)', 'MCP support — works with Claude and other MCP-enabled systems'],
+        cons: ['Multi-user mode and chat widgets are Docker-only; the desktop app is single-user', 'Anonymous telemetry is collected unless you switch it off', 'Chunking settings require tuning for long or unusually structured documents', 'Table/scanned-document extraction is weaker than RAGFlow\'s'],
         verdict: 'Best for small to mid-size business teams that want RAG running today without engineering resources. Don\'t buy it if you need a fully custom retrieval pipeline, sophisticated agent orchestration, or heavy scanned-document extraction — move up to RAGFlow, Dify, or a custom LlamaIndex/vector-database stack instead.',
       },
       ragflow: {
@@ -213,31 +220,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Simple text RAG is easy. Business documents aren\'t always simple text — a contract can contain tables, footnotes, headers, scanned pages, and cross-references, and that\'s exactly where RAGFlow is built to help.** RAGFlow is an open-source RAG engine centered on deep document understanding — a layout-aware parser extracts tables, figures, and structure rather than treating a PDF as flat text, and it ships a visual web interface, GraphRAG-style knowledge graphs, and agentic reasoning modes.',
         items: [
           'Best for: contracts, financial reports, technical specs with tables, scanned/OCR\'d documents, citation-heavy retrieval workflows.',
-          'Recent development has added dataset-level knowledge compilation (wiki/graph/timeline-style structuring), a layout-aware OCR parser for tables and figures, multilingual stemming support, and configurable "thinking modes" for agentic retrieval depth — check ragflow.io\'s own changelog for the current feature set before deploying, since this project ships frequently.',
+          'Recent development has added dataset-level knowledge compilation (wiki/graph/timeline-style structuring), a layout-aware OCR parser for tables and figures, multilingual stemming support, and configurable "thinking modes" for agentic retrieval depth — check [RAGFlow\'s GitHub releases](https://github.com/infiniflow/ragflow/releases) for the current feature set before deploying, since this project ships frequently.',
+          'RAGFlow\'s documentation (read on 23 December 2026) gives a recommended starting configuration of 4 CPU cores, 16 GB RAM and 50 GB free disk, and states that actual needs depend on the document engine, data volume, parsing workload and concurrency; running local models needs additional resources, and a chat model and an embedding model must be configured.',
           'RAGFlow should be evaluated against AnythingLLM directly, not against a vector database — they compete for the same "ready to use RAG application" buying decision.',
         ],
         affiliateLinks: [
           { productName: 'RAGFlow', url: 'https://ragflow.io', productCategory: 'software', label: 'Check RAGFlow →' },
         ],
         pros: ['Strong document structure extraction (tables, scans, layouts)', 'Visual web interface, no coding required', 'Active development with frequent releases', 'GraphRAG-style knowledge structuring for complex corpora'],
-        cons: ['More moving parts than AnythingLLM for a simple deployment', 'Rapid release cadence means checking current docs before relying on any specific feature'],
+        cons: ['More moving parts than AnythingLLM for a simple deployment; the recommended starting configuration is 16 GB RAM before any local model', 'Rapid release cadence means checking current docs before relying on any specific feature'],
         verdict: 'Best when document extraction and retrieval quality on genuinely complex files matter more than getting started in five minutes.',
       },
       privategpt: {
         id: 'privategpt',
-        title: 'PrivateGPT — Simplest Single-User Local Setup',
+        title: 'PrivateGPT — Self-Hosted API Layer for Local Models',
         content:
-          'PrivateGPT targets individual users and tightly controlled environments that want a simple "upload PDFs and chat" experience designed to keep processing on your own machine. The open-source version handles the complete stack: document ingestion, local embedding, vector storage, and inference, all self-contained.\n\nSetup is oriented around cloning the repository and running a local install/start sequence rather than a hosted service. The web UI accepts PDF and DOCX uploads and includes source citations, so you can verify which document passage generated each answer.',
+          'PrivateGPT\'s 1.0 README (read on 23 December 2026) describes it as the open-source API layer that turns local models into production AI applications. It does not run models itself: it connects to any OpenAI-compatible inference server, such as Ollama, through the `OPENAI_API_BASE` setting.\n\nThe README lists PDF and document ingestion, retrieval with citations, CSV and tabular analysis, database querying and MCP among its capabilities. A built-in workbench UI lets you upload documents and ask questions with citations, but the README calls that UI a demonstrator, not the core product, and expects developers to build their own applications on the API.',
         items: [
-          'Best for: sensitive documents, offline/air-gapped environments, legal or internal research work, organizations that specifically don\'t want any cloud inference path.',
-          'Weakness: no multi-user support and a more basic UI than AnythingLLM or RAGFlow — less approachable for a mainstream business team, more appropriate for a single controlled deployment.',
+          'Best for: developers and technical teams who want a self-hosted document API with citations in front of a local model server and will build the user interface themselves.',
+          'Weakness: the README marks OAuth and organizations as not available, so it is not a multi-user team product. LDAP/Active Directory, RBAC, SharePoint and Confluence connectors and disconnected (air-gapped) operation are listed in the README for Zylon, a separate commercial platform from the same team, not for PrivateGPT itself.',
         ],
         affiliateLinks: [
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'Check PrivateGPT →' },
         ],
-        pros: ['Designed for offline operation; check its telemetry settings in the documentation', 'Source citations built-in', 'Simple setup for individuals', 'Fast with smaller local models'],
-        cons: ['No multi-user support', 'Narrower document-type support than AnythingLLM/RAGFlow', 'UI is basic compared to the newer application-category tools'],
-        verdict: 'Best for individual professionals — lawyers, researchers, consultants — or a single strictly-controlled deployment, not a multi-person business rollout.',
+        pros: ['Open source under Apache 2.0', 'Source citations built-in', 'CSV and tabular analysis built in, per the README', 'Works with any OpenAI-compatible inference server, including Ollama'],
+        cons: ['No multi-user support (OAuth and organizations are marked unavailable)', 'The built-in UI is a demonstrator; a team interface has to be built', 'RBAC and SharePoint connectors belong to Zylon, not to PrivateGPT'],
+        verdict: 'Best for developers who want an API layer with citations over local models, not for a multi-person business rollout that needs a ready-made interface.',
       },
       openWebui: {
         id: 'open-webui',
@@ -247,6 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Best for: teams that already run Ollama for local chat and want document Q&A added to existing infrastructure rather than a second full application.',
           'A deeper comparison of AnythingLLM vs PrivateGPT vs Open WebUI already exists on PromptQuorum — see the related reading below rather than duplicating that analysis here.',
+          'Its licence (the LICENSE file, read on 23 December 2026) is BSD-style with an added branding clause: you may not alter or remove the "Open WebUI" branding unless you have no more than 50 end users in any rolling 30-day period, have written permission, or hold an enterprise licence.',
         ],
         affiliateLinks: [
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Check Open WebUI →' },
@@ -255,6 +264,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         cons: ['Less purpose-built for business document workflows than AnythingLLM or RAGFlow specifically', 'Knowledge-base permissions/workspace isolation appear less mature than AnythingLLM\'s workspace model, based on published documentation'],
         verdict: 'Best if Ollama is already your local-AI foundation and you want RAG without adding a second application to maintain.',
       },
+      onyx: {
+        id: 'onyx',
+        title: 'Onyx — Best for Connected Workplace Apps and Permissions',
+        content:
+          '**Onyx connects to workplace applications, indexes their content and carries over each source\'s permissions.** Its README (read on 23 December 2026) says it indexes knowledge from 50+ applications and pulls data together with metadata and permissions, offers self-hosted deployments, works with self-hosted LLM runtimes such as Ollama, LiteLLM and vLLM as well as hosted providers, and describes an air-gappable deployment in which the document index, database and processing run within a self-contained set of services.',
+        items: [
+          'Best for: teams whose knowledge sits in many connected applications and who want answers filtered by what each user may see in the source app, rather than uploading files by hand.',
+          'Licence: the Community Edition is MIT-licensed; the LICENSE file (read on 23 December 2026) applies the MIT licence outside the `ee` directories, where the Onyx Enterprise License applies.',
+          'Setup is a multi-container deployment with background workers that sync data from the connectors, so expect more operations work than with a desktop app.',
+        ],
+        affiliateLinks: [
+          { productName: 'Onyx', url: 'https://github.com/onyx-dot-app/onyx', productCategory: 'software', label: 'Check Onyx →' },
+        ],
+        pros: ['Connectors for 50+ applications, per the README', 'Pulls source permissions along with the data', 'Works with Ollama, LiteLLM and vLLM as well as hosted LLM providers', 'MIT-licensed Community Edition'],
+        cons: ['More moving parts than AnythingLLM: several containers and sync workers', 'Enterprise-licensed code sits in the ee directories', 'Connector coverage and permission mapping differ by source; test each connector you rely on'],
+        verdict: 'Best when business knowledge lives in many connected applications and retrieval must respect source permissions; heavier than AnythingLLM for a folder of PDFs.',
+      },
       dify: {
         id: 'dify',
         title: 'Dify — Best RAG Platform for Building AI Applications',
@@ -262,7 +288,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dify isn\'t simply another document-chat app — it\'s a visual workflow platform for building AI applications, where RAG (via a Knowledge Retrieval node) is one component alongside agents, prompt engineering, and model routing.** A typical Dify RAG workflow looks like: business document → RAG retrieval → LLM → business rules → approval workflow → email/CRM/API. That is a different buyer from someone who simply wants to chat with 500 PDFs.',
         items: [
           'Best for: teams building an actual application around document retrieval — approval workflows, customer support agents grounded in internal docs, or multi-step automations — not just a Q&A interface.',
-          'Self-hosting is free under Dify\'s own license (Apache 2.0-based, with additional conditions); Dify also offers a hosted cloud plan for teams that don\'t want to run their own infrastructure.',
+          'Self-hosting is free under Dify\'s own license: Apache 2.0 with two added conditions (LICENSE file, read on 23 December 2026). You may not run a multi-tenant service (one tenant equals one workspace) without written authorization, and you may not remove or modify the logo and copyright in the frontend.',
+          'Dify also offers a hosted cloud plan for teams that don\'t want to run their own infrastructure. Its pricing page (read on 23 December 2026) lists Professional at $590 per workspace per year (annual billing; 500 knowledge documents, 5 GB vector storage, 3 members), Team at $1,590 per workspace per year (50 members), and a free Sandbox plan.',
           'If your actual need is "chat with my PDFs," Dify is more platform than you need — pick AnythingLLM or RAGFlow instead and revisit Dify if the requirement grows into a multi-step workflow.',
         ],
         affiliateLinks: [
@@ -276,11 +303,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llamaindex',
         title: 'LlamaIndex — Best RAG Framework for Developers',
         content:
-          'LlamaIndex is a widely used Python framework for building production RAG systems. Unlike AnythingLLM or RAGFlow, it has no built-in UI — instead it provides composable abstractions: data loaders, index types (vector store, knowledge graph, summary), query engines, and agent workflows. This is the "I want to build my own RAG application" buyer profile, not "I want to upload 500 PDFs."\n\nFor Ollama integration, install the relevant `llama-index-llms-ollama` and embeddings packages. LlamaIndex supports Chroma, Qdrant, Weaviate, and 20+ other vector stores as backends, and handles chunking strategies, metadata filtering, and hybrid search.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader\nfrom llama_index.llms.ollama import Ollama\n\nllm = Ollama(model="qwen3:14b", request_timeout=120)\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine(llm=llm)\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
+          'LlamaIndex is a widely used Python framework for building production RAG systems. Unlike AnythingLLM or RAGFlow, it has no built-in UI — instead it provides composable abstractions: data loaders, index types (vector store, knowledge graph, summary), query engines, and agent workflows. This is the "I want to build my own RAG application" buyer profile, not "I want to upload 500 PDFs."\n\nFor Ollama integration, install the `llama-index-llms-ollama` and `llama-index-embeddings-ollama` packages and set both the LLM and the embedding model; the LlamaIndex documentation\'s local Ollama example does the same, and leaving the embedding model unset can fall back to a cloud default. LlamaIndex supports Chroma, Qdrant, Weaviate, and many other vector stores as backends, and handles chunking strategies, metadata filtering, and hybrid search.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\nSettings.llm = Ollama(model="qwen3.5", request_timeout=120)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text", base_url="http://localhost:11434")\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine()\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
         affiliateLinks: [
           { productName: 'LlamaIndex', url: 'https://www.llamaindex.ai', productCategory: 'software', label: 'Check LlamaIndex →' },
         ],
-        pros: ['Maximum pipeline flexibility — ingestion, chunking, embeddings, retrieval, reranking, evaluation, all controllable', 'Supports all major vector databases', 'Large, active community', 'Production-grade with enterprise support options'],
+        pros: ['Maximum pipeline flexibility — ingestion, chunking, embeddings, retrieval, reranking, evaluation, all controllable', 'Supports many vector databases', 'Large, active community', 'Production-grade with enterprise support options'],
         cons: ['Requires Python knowledge', 'No built-in UI — you build the interface separately', 'More configuration than any turnkey Category A tool'],
         verdict: 'Best for development teams building domain-specific RAG applications that need fine-grained control over chunking, retrieval, and re-ranking — use with a vector database, not as a standalone product.',
       },
@@ -289,9 +316,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Vector Databases: The Infrastructure Layer',
         content: '**You normally don\'t "buy" a vector database as a business user — it\'s a component inside a RAG architecture, used by developers building a custom stack with LlamaIndex or a similar framework, not a product businesses install directly.**',
         items: [
-          '**Chroma** — best for simple, developer-oriented local RAG. Stores embeddings in SQLite for embedded use, or runs as a standalone server for multi-client access; supports metadata filtering. Free and open-source; a managed Chroma Cloud option also exists for teams that want hosted infrastructure.',
+          '**Chroma** — best for simple, developer-oriented local RAG. Stores embeddings in SQLite for embedded use, or runs as a standalone server for multi-client access; supports metadata filtering. Free and open-source (Apache 2.0). Chroma\'s own announcement of 23 October 2026 says the company signed an agreement to join Replit, is winding down its hosted Chroma Cloud service over the following 60 days, and that open-source Chroma continues; plan on self-hosting rather than a managed plan.',
           '**Qdrant** — best for larger production deployments needing performance at scale, with a documented Rust-based engine and both self-hosted and managed options.',
-          '**Weaviate** — best for feature-rich vector infrastructure, including built-in hybrid search and modular integrations.',
+          '**Weaviate** — best for feature-rich vector infrastructure, including built-in hybrid search and modular integrations. The repository is BSD-3 licensed except for the `wl` directory, which carries the Weaviate License.',
           'If you\'re a business buyer, not a developer: you almost certainly want a Category A application (AnythingLLM, RAGFlow) or a Category B builder (Dify), not a standalone vector database.',
         ],
       },
@@ -324,6 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Business size': 'Enterprise', Documents: '100K+', RAM: '128 GB+', GPU: '24 GB+ VRAM', 'Suggested setup': 'Dedicated server / multi-GPU' },
         ],
         items: [
+          'The rows above are PromptQuorum planning estimates, not vendor specifications and not measured. For comparison, RAGFlow\'s documentation (read on 23 December 2026) lists 4 CPU cores, 16 GB RAM and 50 GB free disk as its recommended starting configuration, before any local model.',
           '**Need an inexpensive RAG server?** See the [best mini PCs for local LLMs](/local-llms/best-mini-pcs-local-llm).',
           '**Need GPU acceleration for larger models or more concurrent users?** See the [GPU buying guide for local LLMs](/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
           '**Need a complete workstation build?** See the [local AI workstation build guide](/power-local-llm/local-ai-workstation-build-guide).',
@@ -363,6 +391,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The LLM misunderstood or over-generalized from the retrieved context',
         ],
       },
+      pilot: {
+        id: 'pilot',
+        title: 'How to Pilot a RAG Tool on Your Own Documents',
+        content: '**A pilot on your own files tells you more than any comparison table, including this one.**',
+        items: [
+          '**Pick one task.** For example "answer questions about supplier contracts", not "search everything".',
+          '**Write the questions first.** Collect real questions whose answers you already know from your own documents.',
+          '**Include the hard files.** Add scans, tables, mixed-language pages and very long PDFs, not only clean text.',
+          '**Check every answer against its citation.** Count wrong retrievals separately from wrong wording by the model.',
+          '**Test permissions with two users.** Confirm that a user without access to a document or workspace never sees it in answers.',
+          '**Review network and telemetry settings.** Confirm which external services, if any, the tool calls during ingestion and chat.',
+          '**Run two tools on the same set.** Compare them on the same documents and questions before choosing.',
+        ],
+      },
       privacySecurity: {
         id: 'privacy-security',
         title: 'Is Local RAG Actually Private?',
@@ -370,6 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'A local deployment can still expose data through: cloud APIs called by a plugin or integration, telemetry the tool ships by default, external embedding or OCR services, web search tool-calling, remote backups, or improperly configured network access.',
           'For a sensitive business deployment, check: data stays local, embeddings stay local, LLM inference stays local, no unnecessary external APIs are called, access controls exist per workspace/collection, audit logs are available, storage is encrypted, and a backup/deletion policy exists.',
+          'Germany\'s Datenschutzkonferenz (DSK) published guidance on generative AI systems that use RAG (Version 1.0, October 2025; [PDF](https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/orientierungshilfen/2025-DSK-OH_RAG.pdf), read on 23 December 2026). It says a roles-and-rights concept must restrict access to parts of the vector database and to the reference documents, because access cannot be controlled inside the LLM itself; that personal data in reference documents or the vector database needs a legal basis; and that data-subject rights (Art. 15 ff. GDPR) apply to prompts, outputs, reference documents and the vector database. The guidance calls for a case-by-case assessment. This is general information, not legal advice.',
           'For the full checklist, see [Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist).',
         ],
         affiliateLinks: [
@@ -385,11 +428,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Corpus: 'English only', 'Starting point': 'nomic-embed-text' },
           { Corpus: 'English + German/French', 'Starting point': 'A multilingual embedding model' },
           { Corpus: 'European multilingual', 'Starting point': 'multilingual-e5-large' },
-          { Corpus: 'Chinese/Japanese', 'Starting point': 'Test multilingual embeddings before committing' },
+          { Corpus: 'Chinese/Japanese', 'Starting point': 'bge-m3 or multilingual-e5-large, tested on your files' },
           { Corpus: 'Mixed global corpus', 'Starting point': 'Benchmark 2-3 embedding models before deployment' },
         ],
         items: [
           'See [Best Local Embedding Models for RAG](/power-local-llm/best-embedding-models-local-rag-2026) for a full current comparison rather than treating this table as exhaustive.',
+          'Japanese example: the Ruri v3 model card (cl-nagoya, read on 23 December 2026) describes a Japanese text-embedding model with sequences up to 8,192 tokens and an average JMTEB score of 77.24 for the 310m size; BGE-M3\'s model card lists support for 100+ languages and up to 8,192 tokens.',
+          'Korean example: Allganize\'s RAG-Evaluation-Dataset-KO on Hugging Face (read on 23 December 2026) has 300 rows across five domains (finance, public, medical, law, commerce) under an MIT licence; use it to test retrieval on Korean text before relying on a tool.',
         ],
         affiliateLinks: [
           { label: 'Compare embedding models →', url: '/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
@@ -398,7 +443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       costComparison: {
         id: 'cost-comparison',
         title: 'Local vs Cloud RAG: Cost Comparison',
-        content: '**A rough planning range, not a quote — actual cost depends heavily on document volume, user count, and whether you already own suitable hardware.**',
+        content: '**Vendor-published prices below were read on 23 December 2026. Hardware cost depends heavily on document volume, user count, and whether you already own suitable hardware, so this page quotes no hardware prices.**',
         columns: ['Local RAG', 'Cloud RAG'],
         rows: [
           { 'Local RAG': 'Higher initial cost (hardware)', 'Cloud RAG': 'Lower initial cost' },
@@ -409,8 +454,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Local RAG': 'Scaling is hardware-dependent', 'Cloud RAG': 'Scaling is generally easier' },
         ],
         items: [
-          'Rough planning bands: solo/small business ≈ $300-700 in hardware for free/open-source software; a departmental deployment ≈ $700-2,000; a larger deployment ≈ $2,000-10,000+ depending on GPU, storage, RAM, user count, and redundancy needs.',
-          'Run your own numbers with the [local AI cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) instead of relying on these bands alone.',
+          'Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify and LlamaIndex can be self-hosted at no licence fee, under the conditions in the comparison table. Hosted options read on 23 December 2026: AnythingLLM Cloud at $50 per month (bring your own LLM API key) or $99 per month (72-hour support SLA); Dify Cloud Professional at $590 and Team at $1,590 per workspace per year.',
+          'Run your own numbers with the [local AI cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026), and see the [best mini PCs for local LLMs](/local-llms/best-mini-pcs-local-llm) for hardware options.',
         ],
         affiliateLinks: [
           { label: 'Calculate local vs cloud cost →', url: '/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
@@ -418,19 +463,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       recommendedStack: {
         id: 'recommended-stack',
-        title: 'Our Recommended Local Business RAG Stack',
+        title: 'PromptQuorum\'s Starting Stack for Local Business RAG',
         content: '**This is a configuration target, not a specific product bundle — use it as a starting point and adjust to your document volume and user count.**',
         columns: ['Component', 'Recommendation'],
         rows: [
           { Component: 'Software', Recommendation: 'AnythingLLM' },
-          { Component: 'LLM', Recommendation: 'A mid-size local model (14B–30B class) via Ollama' },
+          { Component: 'LLM', Recommendation: 'A local model sized to your RAM/VRAM, via Ollama' },
           { Component: 'Embeddings', Recommendation: 'nomic-embed-text (English) or a multilingual model (see above)' },
           { Component: 'Runtime', Recommendation: 'Ollama' },
-          { Component: 'Hardware', Recommendation: '32–64 GB RAM mini PC or workstation' },
+          { Component: 'Hardware', Recommendation: 'RAM and VRAM sized to the model and user count' },
           { Component: 'Storage', Recommendation: '2 TB NVMe' },
         ],
         items: [
-          'This is PromptQuorum\'s current starting recommendation for business RAG, not a permanent "best model" claim — local model performance and recommendations change too quickly to state that as a fixed fact. As of this refresh, a mixture-of-experts model in the Qwen3 family (e.g. a 30B-class MoE variant) is a commonly cited sweet spot for RAG workloads because of its long context window and efficient active-parameter count, but check current benchmarks before committing.',
+          'This is PromptQuorum\'s starting recommendation for business RAG, not a permanent "best model" claim — local model releases change too quickly for that. PromptQuorum names no single best model here. Ollama\'s model library (read on 23 December 2026) lists current families such as Qwen (for example qwen3.5 at 6.6–7.6 GB and qwen3.6 at 23 GB), Gemma 4 (6.6–9.5 GB) and gpt-oss (14 GB); pick a size that fits your RAM or VRAM and test it on your own documents.',
           'Why this stack: private document processing, local inference, no mandatory per-token API bill, document citations, expandable storage, and a business knowledge base that stays under your control.',
         ],
         affiliateLinks: [
@@ -440,14 +485,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       methodology: {
         id: 'methodology',
-        title: 'How We Evaluate These RAG Tools',
+        title: 'How PromptQuorum Assessed These Tools',
         content:
-          '**This page has not been built from PromptQuorum running these tools against a benchmark document corpus.** It is built from each project\'s own documentation, GitHub repository activity, and published feature/vendor comparisons, clearly separated below so you know what\'s confirmed versus assessed.',
+          '**This page has not been built from PromptQuorum running these tools against a benchmark document corpus.** It is built from each project\'s own documentation, LICENSE files, GitHub repository activity and published feature/vendor comparisons, read on 23 December 2026 and clearly separated below so you know what\'s confirmed versus assessed.',
         items: [
           '**Project-confirmed:** licensing, supported document types, supported local-LLM runtimes, and headline features — sourced from each tool\'s own documentation and repository.',
           '**Independent observations (third-party reviews and comparisons, not PromptQuorum):** general reputation for document-structure handling, community size/activity, and real-world deployment patterns — cross-referenced from independent write-ups and each project\'s changelog.',
           '**PromptQuorum assessment:** the scorecard, category groupings, buy/skip framing, and decision-tree recommendations — PromptQuorum\'s editorial judgment applied to the confirmed specs and independent findings above, not a new hands-on benchmark.',
-          'We evaluate business RAG tools on: no-code accessibility, multi-user/workspace support, document-type and structure handling, local-LLM compatibility, license terms, and fit for a specific buyer profile rather than a single "best" ranking.',
+          'PromptQuorum assesses business RAG tools on: no-code accessibility, multi-user/workspace support, document-type and structure handling, local-LLM compatibility, license terms, and fit for a specific buyer profile rather than a single "best" ranking.',
         ],
       },
       faq: {
@@ -456,11 +501,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'What is the best RAG tool for business documents?',
-            a: 'For most business teams: AnythingLLM — free, local, no-code, multi-user. For document-heavy work with tables and scanned pages: RAGFlow. For strict offline deployments: PrivateGPT. See the Quick Verdict and decision tree above for the full breakdown by buyer profile.',
+            a: 'For most business teams: AnythingLLM — free, local, no-code, multi-user in its Docker version. For document-heavy work with tables and scanned pages: RAGFlow. For connectors to workplace apps with source permissions: Onyx. For developers who want an API layer over local models: PrivateGPT. See the Quick Verdict and decision tree above for the full breakdown by buyer profile.',
           },
           {
             q: 'Can RAG tools work with SharePoint documents?',
-            a: 'AnythingLLM supports SharePoint as a data source; LlamaIndex has a SharePoint data loader you can wire into a custom pipeline. PrivateGPT and a bare vector database like Chroma require manual document export before ingestion.',
+            a: 'Connector coverage differs by tool, so check each tool\'s own documentation. Onyx\'s README says it indexes content from 50+ applications and pulls permissions along with the data. PromptQuorum did not find a SharePoint connector in the AnythingLLM documentation it read, and did not check LlamaIndex\'s data loaders for this page; PrivateGPT\'s README lists SharePoint connectors for Zylon, its commercial platform, not for PrivateGPT. For tools without a connector, export documents before ingestion.',
           },
           {
             q: 'What embedding model should I use for business documents?',
@@ -468,15 +513,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How many documents can these tools handle?',
-            a: 'This depends heavily on the vector database backend, not just the frontend tool — AnythingLLM and RAGFlow both scale well with Chroma, Qdrant, or Weaviate as backends. PrivateGPT\'s default setup is best suited to smaller collections. LlamaIndex-based custom pipelines can scale to very large corpora depending on the vector database chosen.',
+            a: 'This depends on the vector database backend and on how hard the documents are to parse, not just the frontend tool. PromptQuorum did not find a stated document-count limit for AnythingLLM, RAGFlow or PrivateGPT, so test with a representative sample of your own corpus; RAGFlow\'s documentation says its resource needs depend on the document engine, data volume, parsing workload and concurrency. LlamaIndex-based custom pipelines depend on the vector database chosen.',
           },
           {
             q: 'Do RAG tools work with Excel spreadsheets?',
-            a: 'AnythingLLM ingests XLSX files directly. LlamaIndex has an Excel data loader for custom pipelines. PrivateGPT handles PDF/DOCX/TXT natively — Excel typically needs conversion first.',
+            a: 'AnythingLLM\'s README lists PDF, TXT, DOCX and other document types; PromptQuorum did not find XLSX handling confirmed in the documentation it read. PrivateGPT\'s README lists built-in CSV and tabular analysis. Test your own spreadsheets, or export them to CSV, before relying on any tool.',
           },
           {
             q: 'What LLM should I use for business RAG?',
-            a: 'A mid-size local model in the 14B–30B class via Ollama is the current practical sweet spot for business RAG — strong instruction following and enough context for multi-document retrieval. For 8 GB VRAM, use a smaller 7-8B class model instead. Treat any specific "best model" claim as time-sensitive and check current benchmarks before committing.',
+            a: 'No single model is best for every business RAG setup, and local model releases change quickly. Ollama\'s model library (read on 23 December 2026) lists current families such as Qwen (for example qwen3.5 at 6.6–7.6 GB and qwen3.6 at 23 GB), Gemma 4 (6.6–9.5 GB) and gpt-oss (14 GB). Pick a size that fits your RAM or VRAM and test it on your own documents before committing.',
           },
           {
             q: 'RAGFlow or AnythingLLM — which should I choose?',
@@ -496,7 +541,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How much does a local business RAG setup cost?',
-            a: 'The software (AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex) is free to self-host; licenses differ (see the License column in the comparison table), and Open WebUI and Dify add their own conditions. Hardware ranges roughly from $300-700 for a solo/small deployment to $2,000-10,000+ for a larger multi-user setup — see the cost comparison section above and the linked cost calculator for a number based on your own numbers.',
+            a: 'The software (AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex) can be self-hosted without a licence fee; licenses differ (see the License column in the comparison table), and Open WebUI and Dify add their own conditions. Hosted prices read on 23 December 2026: AnythingLLM Cloud $50 or $99 per month; Dify Cloud $590 or $1,590 per workspace per year. Hardware cost depends on your documents and users; RAGFlow\'s documentation recommends starting at 16 GB RAM. See the cost section above and the linked cost calculator for numbers based on your own setup.',
+          },
+          {
+            q: 'Which RAG tools support per-user access to documents?',
+            a: 'AnythingLLM\'s Docker version has a multi-user mode with role-based permissions (AnythingLLM docs, read on 23 December 2026). Onyx\'s README says it pulls permissions from connected sources along with the data. PrivateGPT\'s README marks OAuth and organizations as not available. Germany\'s DSK guidance on RAG (Version 1.0, October 2025) says access restrictions must be handled in the vector database and the reference documents, because they cannot be controlled inside the LLM. This is general information, not legal advice.',
           },
         ],
       },
@@ -531,7 +580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'What is the best RAG tool for business documents?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'For most business teams: AnythingLLM — free, local, no-code, multi-user. For document-heavy work with tables and scanned pages: RAGFlow. For strict offline deployments: PrivateGPT.',
+            text: 'For most business teams: AnythingLLM — free, local, no-code, multi-user in its Docker version. For document-heavy work with tables and scanned pages: RAGFlow. For connectors to workplace apps with source permissions: Onyx. For developers who want an API layer over local models: PrivateGPT.',
           },
         },
         {
@@ -539,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Can RAG tools work with SharePoint documents?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'AnythingLLM supports SharePoint as a data source; LlamaIndex has a SharePoint data loader for custom pipelines.',
+            text: 'Connector coverage differs by tool, so check each tool\'s own documentation. Onyx\'s README says it indexes content from 50+ applications and pulls permissions along with the data. PromptQuorum did not find a SharePoint connector in the AnythingLLM documentation it read. For tools without a connector, export documents before ingestion.',
           },
         },
         {
@@ -558,29 +607,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'No — local inference is necessary but not sufficient. Check for cloud-calling plugins, telemetry, external embedding/OCR calls, and proper access controls before treating a deployment as private. This is general information, not legal advice; ask your data protection officer or legal counsel about GDPR.',
           },
         },
+        {
+          '@type': 'Question',
+          name: 'Which RAG tools support per-user access to documents?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'AnythingLLM\'s Docker version has a multi-user mode with role-based permissions. Onyx\'s README says it pulls permissions from connected sources along with the data. PrivateGPT\'s README marks OAuth and organizations as not available. This is general information, not legal advice.',
+          },
+        },
       ],
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
       name: 'Best RAG Tools for Business Documents 2026',
-      numberOfItems: 6,
+      numberOfItems: 7,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'AnythingLLM', description: 'Best no-code RAG platform for business teams' },
         { '@type': 'ListItem', position: 2, name: 'RAGFlow', description: 'Best for complex documents — tables, scans, citations' },
-        { '@type': 'ListItem', position: 3, name: 'PrivateGPT', description: 'Simplest single-user offline document chat' },
+        { '@type': 'ListItem', position: 3, name: 'Onyx', description: 'Best for connected workplace apps with source permissions' },
         { '@type': 'ListItem', position: 4, name: 'Open WebUI', description: 'Best RAG add-on for existing Ollama users' },
         { '@type': 'ListItem', position: 5, name: 'Dify', description: 'Best for building AI applications where RAG is one component' },
         { '@type': 'ListItem', position: 6, name: 'LlamaIndex', description: 'Best developer framework for custom RAG pipelines' },
+        { '@type': 'ListItem', position: 7, name: 'PrivateGPT', description: 'Self-hosted API layer with citations for local models' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: 'Best RAG Tools for Business Documents 2026: Local & Private AI Compared',
-      description: 'Compare AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, and LlamaIndex for local business document RAG in 2026, by category and buyer profile.',
+      description: 'Compare AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex, and PrivateGPT for local business document RAG in 2026, by category and buyer profile.',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/power-local-llm/best-rag-tools-for-business-documents-2026',
       inLanguage: 'en',
       'proficiencyLevel': 'Intermediate',
@@ -588,10 +646,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   de: {
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-19',
-    last_full_refresh: '2026-11-19',
-    next_seo_review_due: '2026-12-19',
-    last_seo_review: '2026-11-19',
+    next_refresh_due: '2027-01-22',
+    last_full_refresh: '2026-12-23',
+    next_seo_review_due: '2027-01-22',
+    last_seo_review: '2026-12-23',
     current_hardware_mentioned: ['Beelink EQ14', 'GMKtec G3 Plus', 'Minisforum UM890 Pro'],
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
@@ -600,10 +658,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Beste RAG-Tools für Geschäftsdokumente 2026: Lokale und private KI im Vergleich',
     seoTitle: 'Beste lokale RAG-Tools für Geschäftsdokumente 2026',
     intro:
-      'Vergleichen Sie die besten lokalen RAG-Plattformen für PDFs, Word-Dateien, Excel, Verträge und interne Wissensdatenbanken — welche Tools mit Ollama funktionieren, mehrere Benutzer unterstützen, Quellenangaben liefern und private Geschäftsdaten von der Cloud fernhalten. Dieser Leitfaden sortiert neun Tools in drei tatsächliche Kategorien (einsatzbereite Anwendungen, KI-Workflow-Builder und Entwickler-Frameworks/Infrastruktur), gibt eine konkrete Empfehlung pro Unternehmensprofil und zeigt, welche Hardware ein geschäftlicher RAG-Stack tatsächlich benötigt.',
-    metaDescription: 'Beste RAG-Tools für Geschäftsdokumente 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex nach Kategorie, Einsatz, Hardware.',
-    twitterDescription: 'Beste lokale RAG-Tools für Geschäftsdokumente 2026 — AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex, sortiert nach Unternehmensprofil, mit dem passenden Hardware-Stack.',
-    readTime: '14 Min. Lesezeit',
+      'Vergleichen Sie die besten lokalen RAG-Plattformen für PDFs, Word-Dateien, Excel, Verträge und interne Wissensdatenbanken — welche Tools mit Ollama funktionieren, mehrere Benutzer unterstützen, Quellenangaben liefern und private Geschäftsdaten von der Cloud fernhalten. Dieser Leitfaden sortiert zehn Tools in drei tatsächliche Kategorien (einsatzbereite Anwendungen, KI-Workflow-Builder und Entwickler-Frameworks/Infrastruktur), gibt eine konkrete Empfehlung pro Unternehmensprofil und zeigt, welche Hardware ein geschäftlicher RAG-Stack tatsächlich benötigt.',
+    metaDescription: 'RAG-Tools für Geschäftsdokumente im Vergleich: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex nach Kategorie, Lizenz, Rechten, Hardware.',
+    twitterDescription: 'RAG-Tools für Geschäftsdokumente im Vergleich — AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex und PrivateGPT, sortiert nach Unternehmensprofil, mit Lizenzen und Hardware.',
+    readTime: '16 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Geschäftsteams und Entwickler, die lokale RAG-Software für private Dokumenten-Q&A auswählen',
     primaryTerm: 'best rag tools for business documents',
@@ -611,27 +669,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'beste rag tools für geschäftsdokumente',
       'lokale rag software 2026',
       'anythingllm vs ragflow',
+      'ragflow vs anythingllm',
       'privates rag für unternehmen',
       'rag tool vergleich',
       'lokale rag hardware anforderungen',
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-23',
     leadAnswerBlock:
-      '**AnythingLLM ist unsere Top-Empfehlung für die meisten Geschäftsteams 2026: Es verarbeitet PDF, Word, Excel und Web-URLs, kann mit Ollama lokal laufen und unterstützt Multi-User-Arbeitsbereiche ohne Programmierkenntnisse.** Basis sind veröffentlichte Dokumentation und Herstellerangaben, keine eigenen Labortests. → [AnythingLLM ansehen](https://anythingllm.com)',
+      '**Laut PromptQuorum ist AnythingLLM für die meisten Geschäftsteams die stärkste Wahl: kostenlos, lokal mit Ollama, in der Docker-Version mit Multi-User-Arbeitsbereichen.** Basis: Dokumentation, gelesen am 23. Dezember 2026, keine eigenen Tests. → [AnythingLLM ansehen](https://anythingllm.com)',
     quickAnswerTop: {
       question: 'Welches ist das beste RAG-Tool für Geschäftsdokumente?',
       answer:
-        'Für die meisten Geschäftsteams: AnythingLLM (kostenlos, lokal, ohne Programmierung, Multi-User-Arbeitsbereiche, läuft mit Ollama). Für dokumentenlastige Workflows mit Tabellen und gescannten Seiten: RAGFlow. Für strikt Offline-/Air-Gapped-Umgebungen: PrivateGPT. Wenn Sie bereits Ollama betreiben und RAG ohne eine zweite App wollen: Open WebUI. Für den Aufbau einer KI-Anwendung, bei der RAG nur eine Komponente ist: Dify. Für Entwickler, die volle Pipeline-Kontrolle wollen: LlamaIndex, unterstützt von einer Vektordatenbank wie Chroma, Qdrant oder Weaviate.',
+        'Für die meisten Geschäftsteams: AnythingLLM (kostenlos, ohne Programmierung, läuft mit Ollama, Multi-User in der Docker-Version). Für dokumentenlastige Workflows mit Tabellen und gescannten Seiten: RAGFlow. Für Anbindungen an Arbeitsanwendungen mit den Berechtigungen der Quellen: Onyx (laut README). Wenn Sie bereits Ollama betreiben und RAG ohne eine zweite App wollen: Open WebUI. Für den Aufbau einer KI-Anwendung, bei der RAG nur eine Komponente ist: Dify. Für Entwickler, die volle Pipeline-Kontrolle wollen: LlamaIndex, unterstützt von einer Vektordatenbank wie Chroma, Qdrant oder Weaviate, oder PrivateGPT als API-Schicht über einem lokalen Modellserver.',
       bullets: [
-        'Insgesamt am besten: AnythingLLM — ohne Programmierung, Multi-User, lokal, kostenlos',
+        'Insgesamt am besten: AnythingLLM — kostenlos, ohne Programmierung, lokal; Multi-User erfordert die Docker-Version',
         'Am besten für komplexe Dokumente: RAGFlow — Tabellen, Scans, Quellenangaben',
-        'Am besten für strikten Datenschutz: PrivateGPT — für den Offline-Betrieb konzipiert; Telemetrie-Einstellungen prüfen',
+        'Am besten für Anbindungen an Arbeitsanwendungen: Onyx — laut README 50+ Anwendungen',
         'Am besten bei bestehendem Ollama: Open WebUI',
         'Am besten für KI-Anwendungs-Workflows: Dify — visueller Builder, Agenten',
-        'Bestes Entwickler-Framework: LlamaIndex — volle Pipeline-Kontrolle',
+        'Beste Entwickler-Werkzeuge: LlamaIndex (Framework), PrivateGPT (API-Schicht)',
       ],
-      updatedDate: '2026-08',
     },
     snippetBlocks: [
       {
@@ -666,6 +724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'RAGFlow', anchor: 'ragflow' },
       { label: 'PrivateGPT', anchor: 'privategpt' },
       { label: 'Open WebUI', anchor: 'open-webui' },
+      { label: 'Onyx', anchor: 'onyx' },
       { label: 'Dify', anchor: 'dify' },
       { label: 'LlamaIndex', anchor: 'llamaindex' },
       { label: 'Vektordatenbanken', anchor: 'vector-databases' },
@@ -673,11 +732,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Hardware-Anforderungen', anchor: 'hardware-guide' },
       { label: 'Was kann geschäftliches RAG tatsächlich leisten?', anchor: 'use-cases' },
       { label: 'Wenn RAG fehlschlägt', anchor: 'when-rag-fails' },
+      { label: 'Pilot mit eigenen Dokumenten', anchor: 'pilot' },
       { label: 'Ist lokales RAG wirklich privat?', anchor: 'privacy-security' },
       { label: 'Mehrsprachige Geschäftsdokumente', anchor: 'multilingual' },
       { label: 'Lokale vs. Cloud-Kosten', anchor: 'cost-comparison' },
-      { label: 'Unser empfohlener Stack', anchor: 'recommended-stack' },
-      { label: 'Wie wir bewerten', anchor: 'methodology' },
+      { label: 'Startpunkt-Stack von PromptQuorum', anchor: 'recommended-stack' },
+      { label: 'So hat PromptQuorum bewertet', anchor: 'methodology' },
       { label: 'FAQ', anchor: 'faq' },
     ],
     sections: {
@@ -685,18 +745,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-verdict',
         title: 'Kurzfazit',
         highlight: true,
-        content: 'Eine Empfehlung pro Unternehmensprofil, Stand 19. November 2026, geprüft anhand der eigenen Dokumentation und GitHub-Aktivität jedes Projekts — kein praktischer Labor-Vergleich.',
+        content: 'Eine Empfehlung pro Unternehmensprofil, aus der eigenen Dokumentation und GitHub-Aktivität jedes Projekts, gelesen am 23. Dezember 2026 — kein praktischer Labor-Vergleich.',
         items: [
           '**Insgesamt am besten: AnythingLLM.** Beste Wahl für die meisten Unternehmen, die private Dokumenten-Q&A wollen, ohne ein RAG-System von Grund auf selbst zu bauen.',
           '**Am besten für komplexe Dokumente: RAGFlow.** Am besten, wenn Dokumentstruktur, Tabellenextraktion und Retrieval-Qualität wichtiger sind als Einfachheit.',
-          '**Am besten für strikte Offline-Deployments: PrivateGPT.** Am besten, wenn es Priorität hat, Dokumente in einer streng kontrollierten, air-gapped Umgebung zu halten.',
+          '**Am besten für Anbindungen an Arbeitsanwendungen: Onyx.** Am besten, wenn Antworten aus vielen angebundenen Anwendungen (laut README 50+) stammen und die Berechtigungen der Quellanwendungen berücksichtigen sollen.',
           '**Am besten bei bestehendem Ollama: Open WebUI.** Am besten, wenn Sie keine zweite vollständige Anwendung nur für Dokumenten-Chat installieren möchten.',
           '**Am besten für KI-Anwendungs-Workflows: Dify.** Am besten, wenn RAG nur eine Komponente einer größeren KI-Anwendung oder eines Agenten-Workflows ist.',
-          '**Bestes Entwickler-Framework: LlamaIndex.** Am besten, wenn Sie Ihre eigene, individuelle RAG-Pipeline aufbauen und kontrollieren möchten.',
+          '**Beste Entwickler-Werkzeuge: LlamaIndex und PrivateGPT.** LlamaIndex, wenn Sie Ihre eigene, individuelle RAG-Pipeline aufbauen und kontrollieren möchten; PrivateGPT als API-Schicht mit Quellenangaben über einem lokalen Inferenzserver.',
         ],
         affiliateLinks: [
           { label: 'AnythingLLM ansehen →', url: 'https://anythingllm.com', productName: 'AnythingLLM', productCategory: 'RAG-Software' },
           { label: 'RAGFlow entdecken →', url: 'https://ragflow.io', productName: 'RAGFlow', productCategory: 'RAG-Software' },
+          { label: 'Onyx ansehen →', url: 'https://github.com/onyx-dot-app/onyx', productName: 'Onyx', productCategory: 'RAG-Software' },
           { label: 'Beste Mini-PCs dafür ansehen →', url: '/de/local-llms/best-mini-pcs-local-llm', productName: 'Lokale RAG-Hardware', productCategory: 'Mini-PC' },
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'Software', label: 'PrivateGPT ansehen →' },
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'Software', label: 'Open WebUI ansehen →' },
@@ -711,22 +772,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Einschätzung von PromptQuorum, basierend auf der eigenen Dokumentation jedes Projekts, GitHub-Aktivität und vom Hersteller veröffentlichten Spezifikationen — kein praktischer Labor-Benchmark.** Die Bewertungen spiegeln die Eignung speziell für private, geschäftliche Dokumenten-Q&A wider.',
         columns: ['Tool', 'Ohne Code', 'Multi-User', 'Dokumentenverarbeitung', 'Am besten für'],
         rows: [
-          { Tool: '[AnythingLLM](https://anythingllm.com)', 'Ohne Code': 'Ja', 'Multi-User': 'Ja (Arbeitsbereiche)', Dokumentenverarbeitung: '9/10', 'Am besten für': 'Die meisten Geschäftsteams' },
+          { Tool: '[AnythingLLM](https://anythingllm.com)', 'Ohne Code': 'Ja', 'Multi-User': 'Ja (Docker-Version)', Dokumentenverarbeitung: '9/10', 'Am besten für': 'Die meisten Geschäftsteams' },
           { Tool: '[RAGFlow](https://ragflow.io)', 'Ohne Code': 'Ja', 'Multi-User': 'Ja', Dokumentenverarbeitung: '9,5/10', 'Am besten für': 'Tabellen, Scans, komplexe Layouts' },
-          { Tool: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'Ohne Code': 'Einfache UI', 'Multi-User': 'Nein', Dokumentenverarbeitung: '7/10', 'Am besten für': 'Strikte Offline-/Air-Gapped-Nutzung' },
+          { Tool: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'Ohne Code': 'Nur Demo-UI', 'Multi-User': 'Nein', Dokumentenverarbeitung: '7/10', 'Am besten für': 'Entwickler: API-Schicht + Quellenangaben' },
           { Tool: '[Open WebUI](https://openwebui.com)', 'Ohne Code': 'Ja', 'Multi-User': 'Ja', Dokumentenverarbeitung: '8/10', 'Am besten für': 'Bestehende Ollama-Nutzer' },
           { Tool: '[Dify](https://dify.ai)', 'Ohne Code': 'Ja (visueller Builder)', 'Multi-User': 'Ja', Dokumentenverarbeitung: '8/10', 'Am besten für': 'KI-Anwendungs-Workflows' },
           { Tool: '[LlamaIndex](https://www.llamaindex.ai)', 'Ohne Code': 'Nein (Python SDK)', 'Multi-User': 'Individuell', Dokumentenverarbeitung: '9,5/10', 'Am besten für': 'Individuelle Entwickler-Pipelines' },
         ],
-        note: 'Diese Bewertungen sind die redaktionelle Einschätzung von PromptQuorum, abgeleitet aus veröffentlichter Dokumentation und GitHub-Projektaktivität (siehe „Wie wir bewerten" unten) — sie sind nicht das Ergebnis eigener Tests dieser Tools gegen einen Benchmark-Korpus durch PromptQuorum.',
+        note: 'Diese Bewertungen sind die redaktionelle Einschätzung von PromptQuorum, abgeleitet aus veröffentlichter Dokumentation und GitHub-Projektaktivität (siehe „So hat PromptQuorum diese Tools bewertet" unten) — sie sind nicht das Ergebnis eigener Tests dieser Tools gegen einen Benchmark-Korpus durch PromptQuorum.',
       },
       tldr: {
         id: 'tldr',
         isTldr: true,
         items: [
-          'Nach redaktioneller Einschätzung von PromptQuorum ist AnythingLLM das stärkste All-in-One-RAG-Tool für Geschäftsteams — keine Programmierung, Multi-User, läuft lokal mit Ollama',
+          'Nach redaktioneller Einschätzung von PromptQuorum ist AnythingLLM das stärkste All-in-One-RAG-Tool für Geschäftsteams — keine Programmierung, Multi-User im Docker-Modus, läuft lokal mit Ollama',
           'RAGFlow ist die stärkste Wahl für dokumentenlastige Arbeit — Tabellen, gescannte Seiten, Fußnoten und quellenintensives Retrieval',
-          'PrivateGPT ist die einfachste Option für strikte Offline-/Air-Gapped-Einzelbenutzer-Deployments',
+          'Onyx passt zu Teams, deren Wissen in vielen angebundenen Anwendungen liegt und die Berechtigungen der Quellen übernehmen wollen',
+          'PrivateGPT 1.0 ist eine API-Schicht für Entwickler, keine fertige Team-Anwendung; die integrierte Oberfläche ist ein Demonstrator',
           'Open WebUI erweitert RAG auf Infrastruktur, die Sie möglicherweise bereits mit Ollama betreiben',
           'Dify ist ein völlig anderes Käuferprofil — es baut KI-Anwendungen und Agenten-Workflows, nicht nur Dokumenten-Chat',
           'LlamaIndex gibt Entwicklern volle Pipeline-Kontrolle; kombinieren Sie es mit einer Vektordatenbank wie Chroma, Qdrant oder Weaviate',
@@ -737,29 +799,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'disclosure',
         title: 'Offenlegung',
         content:
-          'Diese Seite enthält Produkt- und Software-Links, keine Affiliate-Links. PromptQuorum hat derzeit keine Affiliate-Beziehung zu AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant oder Weaviate und erzielt keine Provision aus Klicks oder Käufen über diese Seite. Empfehlungen basieren auf der eigenen Dokumentation jedes Projekts, der GitHub-Repository-Aktivität und veröffentlichten Funktionsvergleichen, Stand 19. November 2026 — nicht auf praktischen Tests von PromptQuorum gegen einen Benchmark-Dokumentensatz.',
+          'Diese Seite enthält Produkt- und Software-Links, keine Affiliate-Links. PromptQuorum hat derzeit keine Affiliate-Beziehung zu AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant oder Weaviate und erzielt keine Provision aus Klicks oder Käufen über diese Seite. Empfehlungen basieren auf der eigenen Dokumentation jedes Projekts, der GitHub-Repository-Aktivität und veröffentlichten Funktionsvergleichen, gelesen am 23. Dezember 2026 — nicht auf praktischen Tests von PromptQuorum gegen einen Benchmark-Dokumentensatz.',
       },
       comparison: {
         id: 'comparison',
         title: 'RAG-Tools im Überblick',
         content:
-          '**Diese neun Tools sind nicht alle derselbe Produkttyp — sie in drei Kategorien einzuteilen, macht die Kaufentscheidung deutlich klarer.**',
+          '**Diese zehn Tools sind nicht alle derselbe Produkttyp — sie in drei Kategorien einzuteilen, macht die Kaufentscheidung deutlich klarer.**',
         items: [
-          '**Kategorie A — Einsatzbereite RAG-Anwendungen:** AnythingLLM, RAGFlow, PrivateGPT, Open WebUI. Installieren, auf Ihre Dokumente zeigen, Fragen stellen.',
+          '**Kategorie A — Einsatzbereite RAG-Anwendungen:** AnythingLLM, RAGFlow, Onyx, Open WebUI. Installieren, auf Ihre Dokumente zeigen, Fragen stellen.',
           '**Kategorie B — KI-Anwendungs-Builder:** Dify (und ähnliche visuelle Workflow-Tools). RAG ist ein Baustein in einer größeren Anwendung oder einem Agenten-Workflow, nicht das gesamte Produkt.',
-          '**Kategorie C — Entwickler-Frameworks & Infrastruktur:** LlamaIndex (Framework), Chroma, Qdrant, Weaviate (Vektordatenbanken). Sie setzen diese zu Ihrer eigenen, individuellen Pipeline zusammen.',
+          '**Kategorie C — Entwickler-Frameworks & Infrastruktur:** LlamaIndex (Framework), PrivateGPT (API-Schicht), Chroma, Qdrant, Weaviate (Vektordatenbanken). Sie setzen diese zu Ihrer eigenen, individuellen Pipeline zusammen.',
+          'Die Spalte Lizenz wurde am 23. Dezember 2026 aus der LICENSE-Datei jedes Projekts gelesen; mehrere Projekte ergänzen eine Standardlizenz um Bedingungen.',
         ],
         columns: ['Tool', 'Kategorie', 'Ohne-Code-UI', 'Multi-User', 'Lokales LLM', 'Lizenz'],
         rows: [
-          { Tool: '[AnythingLLM](https://anythingllm.com)', Kategorie: 'A — Anwendung', 'Ohne-Code-UI': 'Ja', 'Multi-User': 'Ja (Arbeitsbereiche)', 'Lokales LLM': 'Ollama, LM Studio', Lizenz: 'MIT' },
+          { Tool: '[AnythingLLM](https://anythingllm.com)', Kategorie: 'A — Anwendung', 'Ohne-Code-UI': 'Ja', 'Multi-User': 'Ja (Docker-Version)', 'Lokales LLM': 'Ollama, LM Studio', Lizenz: 'MIT' },
           { Tool: '[RAGFlow](https://ragflow.io)', Kategorie: 'A — Anwendung', 'Ohne-Code-UI': 'Ja', 'Multi-User': 'Ja', 'Lokales LLM': 'Ollama und andere', Lizenz: 'Apache 2.0' },
-          { Tool: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', Kategorie: 'A — Anwendung', 'Ohne-Code-UI': 'Einfache UI', 'Multi-User': 'Nein', 'Lokales LLM': 'Ollama, llama.cpp', Lizenz: 'Apache 2.0' },
+          { Tool: '[Onyx](https://github.com/onyx-dot-app/onyx)', Kategorie: 'A — Anwendung', 'Ohne-Code-UI': 'Ja', 'Multi-User': 'Ja', 'Lokales LLM': 'Ollama, vLLM, LiteLLM und andere', Lizenz: 'MIT (Enterprise-Code in ee-Ordnern)' },
           { Tool: '[Open WebUI](https://openwebui.com)', Kategorie: 'A — Anwendung', 'Ohne-Code-UI': 'Ja', 'Multi-User': 'Ja', 'Lokales LLM': 'Ollama-nativ', Lizenz: 'Open WebUI License (BSD-3 + Branding-Klausel)' },
-          { Tool: '[Dify](https://dify.ai)', Kategorie: 'B — App-Builder', 'Ohne-Code-UI': 'Ja (visuell)', 'Multi-User': 'Ja', 'Lokales LLM': 'Ollama und andere', Lizenz: 'Apache 2.0 (teilweise)' },
+          { Tool: '[Dify](https://dify.ai)', Kategorie: 'B — App-Builder', 'Ohne-Code-UI': 'Ja (visuell)', 'Multi-User': 'Ja', 'Lokales LLM': 'Ollama und andere', Lizenz: 'Apache 2.0 (modifiziert, Zusatzbedingungen)' },
           { Tool: '[LlamaIndex](https://www.llamaindex.ai)', Kategorie: 'C — Framework', 'Ohne-Code-UI': 'Nein (Python SDK)', 'Multi-User': 'Individuell', 'Lokales LLM': 'Ollama, llama.cpp', Lizenz: 'MIT' },
+          { Tool: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', Kategorie: 'C — API-Schicht', 'Ohne-Code-UI': 'Nur Demo-UI', 'Multi-User': 'Nein', 'Lokales LLM': 'Ollama und andere OpenAI-kompatible Server', Lizenz: 'Apache 2.0' },
           { Tool: '[Chroma](https://www.trychroma.com)', Kategorie: 'C — Vektor-DB', 'Ohne-Code-UI': 'Nein (API)', 'Multi-User': 'Ja (Server-Modus)', 'Lokales LLM': 'N/A', Lizenz: 'Apache 2.0' },
           { Tool: '[Qdrant](https://qdrant.tech)', Kategorie: 'C — Vektor-DB', 'Ohne-Code-UI': 'Nein (API)', 'Multi-User': 'Ja', 'Lokales LLM': 'N/A', Lizenz: 'Apache 2.0' },
-          { Tool: '[Weaviate](https://weaviate.io)', Kategorie: 'C — Vektor-DB', 'Ohne-Code-UI': 'Nein (API)', 'Multi-User': 'Ja', 'Lokales LLM': 'N/A', Lizenz: 'BSD-3' },
+          { Tool: '[Weaviate](https://weaviate.io)', Kategorie: 'C — Vektor-DB', 'Ohne-Code-UI': 'Nein (API)', 'Multi-User': 'Ja', 'Lokales LLM': 'N/A', Lizenz: 'BSD-3 (Enterprise-Code im wl-Ordner)' },
         ],
       },
       decisionTree: {
@@ -769,24 +833,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Ich möchte nur mit Firmen-PDFs chatten →** AnythingLLM',
           '**Ich brauche komplexe Dokumentenverarbeitung (Tabellen, Scans, Verträge) →** RAGFlow',
-          '**Ich brauche ein strikt air-gapped Offline-Deployment →** PrivateGPT',
+          '**Ich brauche Antworten aus vielen angebundenen Arbeitsanwendungen samt ihren Berechtigungen →** Onyx',
           '**Ich betreibe bereits Ollama/Open WebUI →** Open WebUI, bevor Sie eine zweite Anwendung installieren',
           '**Ich möchte eine KI-Anwendung bauen, kein reines Chat-Tool →** Dify',
-          '**Ich bin Entwickler und baue mein eigenes RAG-Produkt →** LlamaIndex',
+          '**Ich bin Entwickler und baue mein eigenes RAG-Produkt →** LlamaIndex, oder PrivateGPT als API-Schicht mit Quellenangaben über einem lokalen Modellserver',
           '**Ich brauche eine Vektordatenbank für einen individuellen Stack →** Chroma (am einfachsten), Qdrant (produktionsreif/skalierbar) oder Weaviate (funktionsreich)',
-          '**1–5 Benutzer →** AnythingLLM. **5–50 Benutzer →** AnythingLLM oder Open WebUI. **Komplexe, dokumentenlastige Workflows →** RAGFlow.',
+          '**1–5 Benutzer →** AnythingLLM (für mehrere Benutzer die Docker-Version). **5–50 Benutzer →** AnythingLLM oder Open WebUI. **Komplexe, dokumentenlastige Workflows →** RAGFlow.',
         ],
       },
       anythingllm: {
         id: 'anythingllm',
         title: 'AnythingLLM — Am besten für Geschäftsteams ohne Programmierkenntnisse',
         content:
-          'AnythingLLM bietet eine vollständige RAG-Plattform mit einer browserbasierten Oberfläche, die auch nicht-technische Nutzer bedienen können. Sie erstellen Arbeitsbereiche (einen pro Abteilung, Projekt oder Kunde), legen Dokumente ab und beginnen zu chatten. Jeder Arbeitsbereich führt einen eigenen Vektorindex, sodass die NDA-Bibliothek der Rechtsabteilung nicht in die Architekturdokumente der Entwicklung übergreift.\n\nAnythingLLM verbindet sich mit Ollama, LM Studio oder jeder OpenAI-kompatiblen API. Für den lokalen Einsatz bewältigt ein mittelgroßes lokales Modell im Bereich 14B–30B (siehe Modellhinweis unter „Unser empfohlener Stack" unten) die meisten geschäftlichen Dokumenten-Q&A-Aufgaben innerhalb eines RAM-Budgets von 32–64 GB. Die kostenpflichtige Enterprise-Edition ergänzt SSO, Audit-Logs und individuelle Embedding-Modelle — das Basisprodukt ist kostenlos und selbst hostbar.\n\n**Installation:** Docker-Einzeiler oder Desktop-App-Download von anythingllm.com. Keine Kommandozeilen-Konfiguration erforderlich.',
+          'AnythingLLM bietet eine vollständige RAG-Plattform mit einer browserbasierten Oberfläche, die auch nicht-technische Nutzer bedienen können. Sie erstellen Arbeitsbereiche (einen pro Abteilung, Projekt oder Kunde), legen Dokumente ab und beginnen zu chatten. Im Multi-User-Modus legt ein Administrator fest, welche Benutzer welche Arbeitsbereiche und Dokumente sehen.\n\nAnythingLLM verbindet sich mit Ollama, LM Studio oder jeder OpenAI-kompatiblen API; welche Modellgröße funktioniert, hängt von Ihrem RAM und VRAM ab (siehe Modellhinweis unter „Startpunkt-Stack von PromptQuorum" unten). Die Dokumentation (gelesen am 23. Dezember 2026) unterscheidet zwei Editionen: Die Desktop-App ist ein Einzelbenutzer-System, die Docker-Version ergänzt einen Multi-User-Modus mit rollenbasierten Berechtigungen pro Benutzer und einbettbare Chat-Widgets. AnythingLLM erhebt anonyme Telemetrie, solange Sie diese nicht abschalten. Ein gehostetes AnythingLLM Cloud wird mit 50 US-Dollar pro Monat (Sie bringen Ihren eigenen LLM-API-Schlüssel mit) und 99 US-Dollar pro Monat (inklusive 72-Stunden-Support-SLA) geführt, gelesen am 23. Dezember 2026 unter [anythingllm.com/cloud](https://anythingllm.com/cloud); die Basissoftware steht unter MIT-Lizenz und lässt sich selbst hosten.\n\n**Installation:** Docker oder Desktop-App, gemäß Installationsdokumentation; der Multi-User-Modus erfordert die Docker-Version.',
         affiliateLinks: [
           { productName: 'AnythingLLM', url: 'https://anythingllm.com', productCategory: 'Software', label: 'AnythingLLM ansehen →' },
         ],
-        pros: ['Keine Programmierung erforderlich', 'Multi-User-Arbeitsbereiche', 'Unterstützt 25+ Dokumenttypen', 'Desktop-App- und Docker-Optionen', 'Integrierte Agenten-Tools (Websuche, SQL)', 'MCP-Unterstützung — funktioniert mit Claude und anderen MCP-fähigen Systemen'],
-        cons: ['Enterprise-Funktionen (SSO, Audit-Logs) erfordern den kostenpflichtigen Plan', 'Chunking-Einstellungen erfordern Feinabstimmung bei langen oder ungewöhnlich strukturierten Dokumenten', 'Tabellen-/Scan-Dokument-Extraktion ist schwächer als bei RAGFlow'],
+        pros: ['Keine Programmierung erforderlich', 'Multi-User-Arbeitsbereiche mit rollenbasierten Berechtigungen (Docker-Version)', 'Unterstützt PDF, TXT, DOCX und weitere Dokumenttypen (README)', 'Desktop-App- und Docker-Optionen', 'Integrierte Agenten-Tools (Websuche, SQL)', 'MCP-Unterstützung — funktioniert mit Claude und anderen MCP-fähigen Systemen'],
+        cons: ['Multi-User-Modus und Chat-Widgets gibt es nur mit Docker; die Desktop-App ist ein Einzelbenutzer-System', 'Anonyme Telemetrie wird erhoben, solange Sie sie nicht abschalten', 'Chunking-Einstellungen erfordern Feinabstimmung bei langen oder ungewöhnlich strukturierten Dokumenten', 'Tabellen-/Scan-Dokument-Extraktion ist schwächer als bei RAGFlow'],
         verdict: 'Am besten für kleine bis mittelgroße Geschäftsteams, die RAG heute einsatzbereit haben wollen, ohne Entwicklungsressourcen. Nicht die richtige Wahl, wenn Sie eine vollständig individuelle Retrieval-Pipeline, ausgefeilte Agenten-Orchestrierung oder umfangreiche Scan-Dokument-Extraktion benötigen — greifen Sie stattdessen zu RAGFlow, Dify oder einem individuellen LlamaIndex-/Vektordatenbank-Stack.',
       },
       ragflow: {
@@ -796,31 +860,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Einfaches Text-RAG ist leicht. Geschäftsdokumente sind nicht immer einfacher Text — ein Vertrag kann Tabellen, Fußnoten, Kopfzeilen, gescannte Seiten und Querverweise enthalten, und genau dort setzt RAGFlow an.** RAGFlow ist eine Open-Source-RAG-Engine mit Fokus auf tiefes Dokumentenverständnis — ein layoutbewusster Parser extrahiert Tabellen, Abbildungen und Struktur, statt ein PDF als reinen Fließtext zu behandeln, und die Software bringt eine visuelle Weboberfläche, GraphRAG-artige Wissensgraphen und agentische Reasoning-Modi mit.',
         items: [
           'Am besten für: Verträge, Finanzberichte, technische Spezifikationen mit Tabellen, gescannte/OCR-erfasste Dokumente, quellenintensive Retrieval-Workflows.',
-          'Die jüngere Entwicklung hat dataset-übergreifende Wissenskompilierung (Wiki-/Graph-/Zeitachsen-artige Strukturierung), einen layoutbewussten OCR-Parser für Tabellen und Abbildungen, mehrsprachige Stemming-Unterstützung und konfigurierbare „Denkmodi" für agentische Retrieval-Tiefe ergänzt — prüfen Sie das Changelog von ragflow.io vor dem Einsatz, da dieses Projekt häufig neue Releases veröffentlicht.',
+          'Die jüngere Entwicklung hat dataset-übergreifende Wissenskompilierung (Wiki-/Graph-/Zeitachsen-artige Strukturierung), einen layoutbewussten OCR-Parser für Tabellen und Abbildungen, mehrsprachige Stemming-Unterstützung und konfigurierbare „Denkmodi" für agentische Retrieval-Tiefe ergänzt — prüfen Sie die [GitHub-Releases von RAGFlow](https://github.com/infiniflow/ragflow/releases) vor dem Einsatz, da dieses Projekt häufig neue Releases veröffentlicht.',
+          'Die Dokumentation von RAGFlow (gelesen am 23. Dezember 2026) nennt als empfohlene Startkonfiguration 4 CPU-Kerne, 16 GB RAM und 50 GB freien Speicherplatz und führt aus, dass der tatsächliche Bedarf von Dokumenten-Engine, Datenmenge, Parsing-Last und Parallelität abhängt; lokale Modelle benötigen zusätzliche Ressourcen, und ein Chat- sowie ein Embedding-Modell müssen konfiguriert werden.',
           'RAGFlow sollte direkt mit AnythingLLM verglichen werden, nicht mit einer Vektordatenbank — beide konkurrieren um dieselbe Kaufentscheidung „einsatzbereite RAG-Anwendung".',
         ],
         affiliateLinks: [
           { productName: 'RAGFlow', url: 'https://ragflow.io', productCategory: 'Software', label: 'RAGFlow ansehen →' },
         ],
         pros: ['Starke Extraktion von Dokumentstruktur (Tabellen, Scans, Layouts)', 'Visuelle Weboberfläche, keine Programmierung nötig', 'Aktive Entwicklung mit häufigen Releases', 'GraphRAG-artige Wissensstrukturierung für komplexe Korpora'],
-        cons: ['Mehr bewegliche Teile als AnythingLLM für ein einfaches Deployment', 'Schnelle Release-Kadenz bedeutet, aktuelle Dokumentation zu prüfen, bevor Sie sich auf ein bestimmtes Feature verlassen'],
+        cons: ['Mehr bewegliche Teile als AnythingLLM für ein einfaches Deployment; die empfohlene Startkonfiguration sind 16 GB RAM, bevor ein lokales Modell läuft', 'Schnelle Release-Kadenz bedeutet, aktuelle Dokumentation zu prüfen, bevor Sie sich auf ein bestimmtes Feature verlassen'],
         verdict: 'Am besten, wenn Dokumentenextraktion und Retrieval-Qualität bei wirklich komplexen Dateien wichtiger sind als ein Start in fünf Minuten.',
       },
       privategpt: {
         id: 'privategpt',
-        title: 'PrivateGPT — Einfachstes Einzelbenutzer-Setup lokal',
+        title: 'PrivateGPT — selbst gehostete API-Schicht für lokale Modelle',
         content:
-          'PrivateGPT richtet sich an Einzelnutzer und streng kontrollierte Umgebungen, die eine einfache „PDFs hochladen und chatten"-Erfahrung wollen, die darauf ausgelegt ist, die Verarbeitung auf dem eigenen Rechner zu halten. Die Open-Source-Version deckt den kompletten Stack ab: Dokumentenaufnahme, lokales Embedding, Vektorspeicherung und Inferenz, alles in sich geschlossen.\n\nDie Einrichtung orientiert sich am Klonen des Repositorys und Ausführen einer lokalen Installations-/Startsequenz statt eines gehosteten Dienstes. Die Weboberfläche akzeptiert PDF- und DOCX-Uploads und enthält Quellenangaben, sodass Sie nachvollziehen können, welche Dokumentpassage welche Antwort erzeugt hat.',
+          'Das README von PrivateGPT 1.0 (gelesen am 23. Dezember 2026) beschreibt es als die Open-Source-API-Schicht, die lokale Modelle zu produktiven KI-Anwendungen macht. Es führt selbst keine Modelle aus: Es verbindet sich über die Einstellung `OPENAI_API_BASE` mit jedem OpenAI-kompatiblen Inferenzserver, etwa Ollama.\n\nDas README nennt unter anderem PDF- und Dokumentenaufnahme, Retrieval mit Quellenangaben, CSV- und Tabellenanalyse, Datenbankabfragen und MCP. Eine integrierte Workbench-Oberfläche erlaubt es, Dokumente hochzuladen und Fragen mit Quellenangaben zu stellen; das README bezeichnet sie jedoch als Demonstrator, nicht als Kernprodukt, und erwartet, dass Entwickler eigene Anwendungen auf der API aufbauen.',
         items: [
-          'Am besten für: sensible Dokumente, Offline-/Air-Gapped-Umgebungen, juristische oder interne Recherchearbeit, Organisationen, die ausdrücklich keinen Cloud-Inferenzpfad wollen.',
-          'Schwäche: keine Multi-User-Unterstützung und eine einfachere Oberfläche als AnythingLLM oder RAGFlow — weniger zugänglich für ein durchschnittliches Geschäftsteam, eher geeignet für ein einzelnes, kontrolliertes Deployment.',
+          'Am besten für: Entwickler und technische Teams, die eine selbst gehostete Dokumenten-API mit Quellenangaben vor einem lokalen Modellserver wollen und die Benutzeroberfläche selbst bauen.',
+          'Schwäche: Das README führt OAuth und Organisationen als nicht verfügbar auf, es ist daher kein Multi-User-Produkt für Teams. LDAP/Active Directory, RBAC, SharePoint- und Confluence-Konnektoren sowie getrennten (Air-Gapped-)Betrieb nennt das README für Zylon, eine separate kommerzielle Plattform desselben Teams, nicht für PrivateGPT selbst.',
         ],
         affiliateLinks: [
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'Software', label: 'PrivateGPT ansehen →' },
         ],
-        pros: ['Für den Offline-Betrieb konzipiert; Telemetrie-Einstellungen in der Dokumentation prüfen', 'Quellenangaben integriert', 'Einfache Einrichtung für Einzelpersonen', 'Schnell mit kleineren lokalen Modellen'],
-        cons: ['Keine Multi-User-Unterstützung', 'Engere Dokumenttyp-Unterstützung als AnythingLLM/RAGFlow', 'Oberfläche ist im Vergleich zu den neueren Anwendungs-Tools einfach gehalten'],
-        verdict: 'Am besten für einzelne Fachleute — Anwälte, Forscher, Berater — oder ein einzelnes, streng kontrolliertes Deployment, nicht für einen mehrköpfigen Geschäftsrollout.',
+        pros: ['Open Source unter Apache 2.0', 'Quellenangaben integriert', 'CSV- und Tabellenanalyse laut README integriert', 'Funktioniert mit jedem OpenAI-kompatiblen Inferenzserver, auch Ollama'],
+        cons: ['Keine Multi-User-Unterstützung (OAuth und Organisationen als nicht verfügbar aufgeführt)', 'Die integrierte Oberfläche ist ein Demonstrator; eine Team-Oberfläche muss gebaut werden', 'RBAC und SharePoint-Konnektoren gehören zu Zylon, nicht zu PrivateGPT'],
+        verdict: 'Am besten für Entwickler, die eine API-Schicht mit Quellenangaben über lokalen Modellen wollen, nicht für einen mehrköpfigen Geschäftsrollout, der eine fertige Oberfläche braucht.',
       },
       openWebui: {
         id: 'open-webui',
@@ -830,6 +895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Am besten für: Teams, die bereits Ollama für lokalen Chat betreiben und Dokumenten-Q&A zur bestehenden Infrastruktur hinzufügen möchten, statt einer zweiten vollständigen Anwendung.',
           'Ein tieferer Vergleich AnythingLLM vs. PrivateGPT vs. Open WebUI existiert bereits bei PromptQuorum — siehe die weiterführenden Artikel unten, statt diese Analyse hier zu duplizieren.',
+          'Die Lizenz (LICENSE-Datei, gelesen am 23. Dezember 2026) ist BSD-artig mit einer zusätzlichen Branding-Klausel: Das Branding „Open WebUI" darf nicht verändert oder entfernt werden, außer Sie haben in einem beliebigen gleitenden Zeitraum von 30 Tagen höchstens 50 Endnutzer, eine schriftliche Genehmigung oder eine Enterprise-Lizenz.',
         ],
         affiliateLinks: [
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'Software', label: 'Open WebUI ansehen →' },
@@ -838,6 +904,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         cons: ['Weniger speziell auf geschäftliche Dokumenten-Workflows zugeschnitten als AnythingLLM oder RAGFlow', 'Berechtigungen/Arbeitsbereichs-Isolation der Wissensdatenbank wirken laut veröffentlichter Dokumentation weniger ausgereift als das Arbeitsbereichsmodell von AnythingLLM'],
         verdict: 'Am besten, wenn Ollama bereits Ihre lokale KI-Grundlage ist und Sie RAG wollen, ohne eine zweite Anwendung pflegen zu müssen.',
       },
+      onyx: {
+        id: 'onyx',
+        title: 'Onyx — Am besten für angebundene Arbeitsanwendungen und Berechtigungen',
+        content:
+          '**Onyx bindet Arbeitsanwendungen an, indexiert deren Inhalte und übernimmt die Berechtigungen der jeweiligen Quelle.** Laut README (gelesen am 23. Dezember 2026) indexiert es Wissen aus 50+ Anwendungen und übernimmt Daten samt Metadaten und Berechtigungen, bietet selbst gehostete Deployments, arbeitet mit selbst gehosteten LLM-Runtimes wie Ollama, LiteLLM und vLLM sowie mit gehosteten Anbietern und beschreibt ein Deployment, das sich vom Netz trennen lässt (air-gappable) und in dem Dokumentenindex, Datenbank und Verarbeitung innerhalb eines in sich geschlossenen Satzes von Diensten laufen.',
+        items: [
+          'Am besten für: Teams, deren Wissen in vielen angebundenen Anwendungen liegt und die Antworten wollen, die danach gefiltert sind, was jeder Nutzer in der Quellanwendung sehen darf, statt Dateien von Hand hochzuladen.',
+          'Lizenz: Die Community Edition steht unter MIT-Lizenz; die LICENSE-Datei (gelesen am 23. Dezember 2026) wendet die MIT-Lizenz außerhalb der `ee`-Ordner an, in denen die Onyx Enterprise License gilt.',
+          'Die Einrichtung ist ein Deployment aus mehreren Containern mit Hintergrund-Workern, die Daten aus den Konnektoren synchronisieren — rechnen Sie mit mehr Betriebsaufwand als bei einer Desktop-App.',
+        ],
+        affiliateLinks: [
+          { productName: 'Onyx', url: 'https://github.com/onyx-dot-app/onyx', productCategory: 'Software', label: 'Onyx ansehen →' },
+        ],
+        pros: ['Konnektoren für 50+ Anwendungen laut README', 'Übernimmt Quellberechtigungen zusammen mit den Daten', 'Arbeitet mit Ollama, LiteLLM und vLLM sowie gehosteten LLM-Anbietern', 'Community Edition unter MIT-Lizenz'],
+        cons: ['Mehr bewegliche Teile als AnythingLLM: mehrere Container und Sync-Worker', 'Code unter Enterprise-Lizenz liegt in den ee-Ordnern', 'Konnektor-Abdeckung und Berechtigungszuordnung unterscheiden sich je nach Quelle; testen Sie jeden Konnektor, auf den Sie sich verlassen'],
+        verdict: 'Am besten, wenn Geschäftswissen in vielen angebundenen Anwendungen liegt und das Retrieval die Quellberechtigungen respektieren muss; für einen Ordner voller PDFs schwerer als AnythingLLM.',
+      },
       dify: {
         id: 'dify',
         title: 'Dify — Beste RAG-Plattform für den Bau von KI-Anwendungen',
@@ -845,7 +928,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dify ist nicht einfach eine weitere Dokumenten-Chat-App — es ist eine visuelle Workflow-Plattform für den Bau von KI-Anwendungen, bei der RAG (über einen Knowledge-Retrieval-Knoten) eine Komponente neben Agenten, Prompt Engineering und Modell-Routing ist.** Ein typischer Dify-RAG-Workflow sieht so aus: Geschäftsdokument → RAG-Retrieval → LLM → Geschäftsregeln → Freigabe-Workflow → E-Mail/CRM/API. Das ist ein anderes Käuferprofil als jemand, der einfach mit 500 PDFs chatten möchte.',
         items: [
           'Am besten für: Teams, die eine tatsächliche Anwendung rund um Dokumenten-Retrieval bauen — Freigabe-Workflows, auf interne Dokumente gestützte Kundensupport-Agenten oder mehrstufige Automatisierungen — nicht nur eine Q&A-Oberfläche.',
-          'Self-Hosting ist kostenlos unter Difys eigener Lizenz (auf Apache 2.0 basierend, mit zusätzlichen Bedingungen); Dify bietet außerdem einen gehosteten Cloud-Plan für Teams, die keine eigene Infrastruktur betreiben möchten.',
+          'Self-Hosting ist kostenlos unter Difys eigener Lizenz: Apache 2.0 mit zwei zusätzlichen Bedingungen (LICENSE-Datei, gelesen am 23. Dezember 2026). Ohne schriftliche Genehmigung dürfen Sie keinen mandantenfähigen Dienst betreiben (ein Mandant entspricht einem Workspace), und Logo und Copyright im Frontend dürfen nicht entfernt oder verändert werden.',
+          'Dify bietet außerdem einen gehosteten Cloud-Plan für Teams, die keine eigene Infrastruktur betreiben möchten. Die Preisseite (gelesen am 23. Dezember 2026) führt Professional mit 590 US-Dollar pro Workspace und Jahr (jährliche Abrechnung; 500 Wissensdokumente, 5 GB Vektorspeicher, 3 Mitglieder), Team mit 1.590 US-Dollar pro Workspace und Jahr (50 Mitglieder) und einen kostenlosen Sandbox-Plan.',
           'Wenn Ihr tatsächlicher Bedarf „mit meinen PDFs chatten" ist, ist Dify mehr Plattform, als Sie brauchen — wählen Sie stattdessen AnythingLLM oder RAGFlow und kommen Sie auf Dify zurück, falls der Bedarf zu einem mehrstufigen Workflow wächst.',
         ],
         affiliateLinks: [
@@ -859,11 +943,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llamaindex',
         title: 'LlamaIndex — Bestes RAG-Framework für Entwickler',
         content:
-          'LlamaIndex ist ein weit verbreitetes Python-Framework für den Bau produktionsreifer RAG-Systeme. Anders als AnythingLLM oder RAGFlow hat es keine eingebaute Oberfläche — stattdessen bietet es komponierbare Abstraktionen: Daten-Loader, Index-Typen (Vector Store, Wissensgraph, Zusammenfassung), Query-Engines und Agenten-Workflows. Das ist das Käuferprofil „ich will meine eigene RAG-Anwendung bauen", nicht „ich will 500 PDFs hochladen".\n\nFür die Ollama-Integration installieren Sie die passenden Pakete `llama-index-llms-ollama` und Embeddings. LlamaIndex unterstützt Chroma, Qdrant, Weaviate und mehr als 20 weitere Vektorspeicher als Backends und übernimmt Chunking-Strategien, Metadaten-Filterung und hybride Suche.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader\nfrom llama_index.llms.ollama import Ollama\n\nllm = Ollama(model="qwen3:14b", request_timeout=120)\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine(llm=llm)\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
+          'LlamaIndex ist ein weit verbreitetes Python-Framework für den Bau produktionsreifer RAG-Systeme. Anders als AnythingLLM oder RAGFlow hat es keine eingebaute Oberfläche — stattdessen bietet es komponierbare Abstraktionen: Daten-Loader, Index-Typen (Vector Store, Wissensgraph, Zusammenfassung), Query-Engines und Agenten-Workflows. Das ist das Käuferprofil „ich will meine eigene RAG-Anwendung bauen", nicht „ich will 500 PDFs hochladen".\n\nFür die Ollama-Integration installieren Sie die Pakete `llama-index-llms-ollama` und `llama-index-embeddings-ollama` und legen Sie sowohl das LLM als auch das Embedding-Modell fest; das lokale Ollama-Beispiel in der LlamaIndex-Dokumentation macht dasselbe, und bleibt das Embedding-Modell ungesetzt, kann ein Cloud-Standard greifen. LlamaIndex unterstützt Chroma, Qdrant, Weaviate und viele weitere Vektorspeicher als Backends und übernimmt Chunking-Strategien, Metadaten-Filterung und hybride Suche.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\nSettings.llm = Ollama(model="qwen3.5", request_timeout=120)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text", base_url="http://localhost:11434")\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine()\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
         affiliateLinks: [
           { productName: 'LlamaIndex', url: 'https://www.llamaindex.ai', productCategory: 'software', label: 'LlamaIndex ansehen →' },
         ],
-        pros: ['Maximale Pipeline-Flexibilität — Ingestion, Chunking, Embeddings, Retrieval, Reranking, Evaluation, alles steuerbar', 'Unterstützt alle wichtigen Vektordatenbanken', 'Große, aktive Community', 'Produktionsreif mit Enterprise-Support-Optionen'],
+        pros: ['Maximale Pipeline-Flexibilität — Ingestion, Chunking, Embeddings, Retrieval, Reranking, Evaluation, alles steuerbar', 'Unterstützt viele Vektordatenbanken', 'Große, aktive Community', 'Produktionsreif mit Enterprise-Support-Optionen'],
         cons: ['Erfordert Python-Kenntnisse', 'Keine eingebaute Oberfläche — Sie bauen die Benutzeroberfläche separat', 'Mehr Konfiguration als jedes einsatzbereite Kategorie-A-Tool'],
         verdict: 'Am besten für Entwicklungsteams, die domänenspezifische RAG-Anwendungen bauen und feingranulare Kontrolle über Chunking, Retrieval und Re-Ranking brauchen — im Zusammenspiel mit einer Vektordatenbank, nicht als eigenständiges Produkt.',
       },
@@ -872,9 +956,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Vektordatenbanken: Die Infrastrukturebene',
         content: '**Als Geschäftsanwender „kaufen" Sie normalerweise keine Vektordatenbank — sie ist eine Komponente innerhalb einer RAG-Architektur, die von Entwicklern genutzt wird, die mit LlamaIndex oder einem ähnlichen Framework einen individuellen Stack aufbauen, kein Produkt, das Unternehmen direkt installieren.**',
         items: [
-          '**Chroma** — am besten für einfaches, entwicklerorientiertes lokales RAG. Speichert Embeddings in SQLite für eingebettete Nutzung oder läuft als eigenständiger Server für Multi-Client-Zugriff; unterstützt Metadaten-Filterung. Kostenlos und Open Source; es existiert auch eine verwaltete Chroma-Cloud-Option für Teams, die gehostete Infrastruktur wollen.',
+          '**Chroma** — am besten für einfaches, entwicklerorientiertes lokales RAG. Speichert Embeddings in SQLite für eingebettete Nutzung oder läuft als eigenständiger Server für Multi-Client-Zugriff; unterstützt Metadaten-Filterung. Kostenlos und Open Source (Apache 2.0). Laut Chromas eigener Ankündigung vom 23. Oktober 2026 hat das Unternehmen eine Vereinbarung zum Beitritt zu Replit unterzeichnet, stellt den gehosteten Dienst Chroma Cloud in den folgenden 60 Tagen ein, und das Open-Source-Chroma wird fortgeführt; planen Sie daher mit Self-Hosting statt mit einem verwalteten Plan.',
           '**Qdrant** — am besten für größere Produktions-Deployments mit hohem Performance-Bedarf, mit einer dokumentierten Rust-basierten Engine und sowohl selbst gehosteten als auch verwalteten Optionen.',
-          '**Weaviate** — am besten für funktionsreiche Vektor-Infrastruktur, einschließlich integrierter hybrider Suche und modularer Integrationen.',
+          '**Weaviate** — am besten für funktionsreiche Vektor-Infrastruktur, einschließlich integrierter hybrider Suche und modularer Integrationen. Das Repository steht unter BSD-3, außer dem Ordner `wl`, für den die Weaviate License gilt.',
           'Wenn Sie Geschäftsanwender sind, kein Entwickler: Sie wollen mit fast an Sicherheit grenzender Wahrscheinlichkeit eine Kategorie-A-Anwendung (AnythingLLM, RAGFlow) oder einen Kategorie-B-Builder (Dify), keine eigenständige Vektordatenbank.',
         ],
       },
@@ -907,6 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Unternehmensgröße: 'Enterprise', Dokumente: '100K+', RAM: '128 GB+', GPU: '24 GB+ VRAM', 'Empfohlenes Setup': 'Dedizierter Server / Multi-GPU' },
         ],
         items: [
+          'Die Zeilen oben sind Planungsschätzungen von PromptQuorum, keine Herstellerangaben und nicht gemessen. Zum Vergleich: Die Dokumentation von RAGFlow (gelesen am 23. Dezember 2026) nennt 4 CPU-Kerne, 16 GB RAM und 50 GB freien Speicherplatz als empfohlene Startkonfiguration, bevor ein lokales Modell läuft.',
           '**Brauchen Sie einen kostengünstigen RAG-Server?** Siehe die [besten Mini-PCs für lokale LLMs](/de/local-llms/best-mini-pcs-local-llm).',
           '**Brauchen Sie GPU-Beschleunigung für größere Modelle oder mehr gleichzeitige Nutzer?** Siehe den [GPU-Kaufratgeber für lokale LLMs](/de/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
           '**Brauchen Sie einen kompletten Workstation-Build?** Siehe den [Leitfaden für den Bau einer lokalen KI-Workstation](/de/power-local-llm/local-ai-workstation-build-guide).',
@@ -946,6 +1031,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Das LLM missverstand den abgerufenen Kontext oder verallgemeinerte ihn übermäßig',
         ],
       },
+      pilot: {
+        id: 'pilot',
+        title: 'So testen Sie ein RAG-Tool mit Ihren eigenen Dokumenten',
+        content: '**Ein Pilot mit Ihren eigenen Dateien sagt mehr als jede Vergleichstabelle, auch diese.**',
+        items: [
+          '**Wählen Sie eine Aufgabe.** Zum Beispiel „Fragen zu Lieferantenverträgen beantworten", nicht „alles durchsuchen".',
+          '**Schreiben Sie zuerst die Fragen.** Sammeln Sie echte Fragen, deren Antworten Sie aus Ihren eigenen Dokumenten bereits kennen.',
+          '**Nehmen Sie die schwierigen Dateien dazu.** Fügen Sie Scans, Tabellen, mehrsprachige Seiten und sehr lange PDFs hinzu, nicht nur sauberen Text.',
+          '**Prüfen Sie jede Antwort gegen ihre Quellenangabe.** Zählen Sie falsches Retrieval getrennt von falscher Formulierung durch das Modell.',
+          '**Testen Sie Berechtigungen mit zwei Nutzern.** Bestätigen Sie, dass ein Nutzer ohne Zugriff auf ein Dokument oder einen Arbeitsbereich es nie in Antworten sieht.',
+          '**Prüfen Sie Netzwerk- und Telemetrie-Einstellungen.** Stellen Sie fest, welche externen Dienste das Tool bei Aufnahme und Chat gegebenenfalls aufruft.',
+          '**Lassen Sie zwei Tools auf demselben Satz laufen.** Vergleichen Sie sie mit denselben Dokumenten und Fragen, bevor Sie sich entscheiden.',
+        ],
+      },
       privacySecurity: {
         id: 'privacy-security',
         title: 'Ist lokales RAG wirklich privat?',
@@ -953,6 +1052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Ein lokales Deployment kann Daten weiterhin preisgeben über: Cloud-APIs, die von einem Plugin oder einer Integration aufgerufen werden, standardmäßig mitgelieferte Telemetrie, externe Embedding- oder OCR-Dienste, Web-Search-Tool-Calling, entfernte Backups oder unsachgemäß konfigurierten Netzwerkzugriff.',
           'Prüfen Sie für ein sensibles geschäftliches Deployment: Daten bleiben lokal, Embeddings bleiben lokal, LLM-Inferenz bleibt lokal, keine unnötigen externen APIs werden aufgerufen, Zugriffskontrollen existieren pro Arbeitsbereich/Sammlung, Audit-Logs sind verfügbar, Speicher ist verschlüsselt, und eine Backup-/Löschrichtlinie existiert.',
+          'Die Datenschutzkonferenz (DSK) hat eine Orientierungshilfe zu generativen KI-Systemen mit RAG-Methode veröffentlicht (Version 1.0, Stand Oktober 2025; [PDF](https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/orientierungshilfen/2025-DSK-OH_RAG.pdf), gelesen am 23. Dezember 2026). Danach muss ein Rechte- und Rollenkonzept den Zugriff auf Bereiche der Vektordatenbank und auf die Referenzdokumente beschränken, weil sich im LLM selbst nicht steuern lässt, wer auf welche Informationen zugreifen darf; personenbezogene Daten in Referenzdokumenten oder der Vektordatenbank brauchen eine Rechtsgrundlage; und die Betroffenenrechte (Art. 15 ff. DSGVO) gelten für Prompts, Ausgaben, Referenzdokumente und die Vektordatenbank. Die Orientierungshilfe verlangt eine Beurteilung im Einzelfall. Dies ist eine allgemeine Information und keine Rechtsberatung.',
           'Die vollständige Checkliste finden Sie unter [Sicherheits- und Datenschutz-Checkliste für lokale LLMs](/de/local-llms/local-llm-security-privacy-checklist).',
         ],
         affiliateLinks: [
@@ -968,11 +1068,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Korpus: 'Nur Englisch', Ausgangspunkt: 'nomic-embed-text' },
           { Korpus: 'Englisch + Deutsch/Französisch', Ausgangspunkt: 'Ein mehrsprachiges Embedding-Modell' },
           { Korpus: 'Europäisch mehrsprachig', Ausgangspunkt: 'multilingual-e5-large' },
-          { Korpus: 'Chinesisch/Japanisch', Ausgangspunkt: 'Mehrsprachige Embeddings vor dem Festlegen testen' },
+          { Korpus: 'Chinesisch/Japanisch', Ausgangspunkt: 'bge-m3 oder multilingual-e5-large, an Ihren Dateien getestet' },
           { Korpus: 'Gemischter globaler Korpus', Ausgangspunkt: '2-3 Embedding-Modelle vor dem Einsatz benchmarken' },
         ],
         items: [
           'Für einen vollständigen aktuellen Vergleich siehe [Beste lokale Embedding-Modelle für RAG](/de/power-local-llm/best-embedding-models-local-rag-2026), statt diese Tabelle als erschöpfend zu betrachten.',
+          'Japanisches Beispiel: Die Modellkarte von Ruri v3 (cl-nagoya, gelesen am 23. Dezember 2026) beschreibt ein japanisches Text-Embedding-Modell mit Sequenzen bis 8.192 Token und einem durchschnittlichen JMTEB-Wert von 77,24 für die Größe 310m; die Modellkarte von BGE-M3 nennt Unterstützung für über 100 Sprachen und bis zu 8.192 Token.',
+          'Koreanisches Beispiel: Der Datensatz RAG-Evaluation-Dataset-KO von Allganize auf Hugging Face (gelesen am 23. Dezember 2026) hat 300 Zeilen aus fünf Bereichen (Finanzen, öffentlicher Sektor, Medizin, Recht, Handel) unter MIT-Lizenz; testen Sie damit das Retrieval auf koreanischem Text, bevor Sie sich auf ein Tool verlassen.',
         ],
         affiliateLinks: [
           { label: 'Embedding-Modelle vergleichen →', url: '/de/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding-Modelle', productCategory: 'Leitfaden' },
@@ -981,7 +1083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       costComparison: {
         id: 'cost-comparison',
         title: 'Lokales vs. Cloud-RAG: Kostenvergleich',
-        content: '**Eine grobe Planungsspanne, kein Angebot — die tatsächlichen Kosten hängen stark vom Dokumentenvolumen, der Nutzerzahl und davon ab, ob Sie bereits geeignete Hardware besitzen.**',
+        content: '**Die folgenden Herstellerpreise wurden am 23. Dezember 2026 gelesen. Die Hardwarekosten hängen stark vom Dokumentenvolumen, der Nutzerzahl und davon ab, ob Sie bereits geeignete Hardware besitzen; diese Seite nennt daher keine Hardwarepreise.**',
         columns: ['Lokales RAG', 'Cloud-RAG'],
         rows: [
           { 'Lokales RAG': 'Höhere Anfangskosten (Hardware)', 'Cloud-RAG': 'Niedrigere Anfangskosten' },
@@ -992,8 +1094,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Lokales RAG': 'Skalierung ist hardwareabhängig', 'Cloud-RAG': 'Skalierung ist in der Regel einfacher' },
         ],
         items: [
-          'Grobe Planungsspannen (informativ, keine Angebote): Solo/Kleinunternehmen ca. $300–700 (grob ca. 280–650 €) an Hardware bei kostenloser Open-Source-Software; ein Abteilungs-Deployment ca. $700–2.000 (ca. 650–1.850 €); ein größeres Deployment ca. $2.000–10.000+ (ca. 1.850–9.250 €+), abhängig von GPU, Speicher, RAM, Nutzerzahl und Redundanzanforderungen. Diese EUR-Werte sind grobe Umrechnungen zur Orientierung, keine recherchierten Einzelhandelspreise.',
-          'Berechnen Sie Ihre eigenen Zahlen mit dem [lokalen KI-Kostenrechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026), statt sich allein auf diese Spannen zu verlassen.',
+          'Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify und LlamaIndex lassen sich ohne Lizenzgebühr selbst hosten, unter den Bedingungen der Vergleichstabelle. Gehostete Optionen, gelesen am 23. Dezember 2026: AnythingLLM Cloud für 50 US-Dollar pro Monat (eigener LLM-API-Schlüssel) oder 99 US-Dollar pro Monat (72-Stunden-Support-SLA); Dify Cloud Professional mit 590 US-Dollar und Team mit 1.590 US-Dollar pro Workspace und Jahr.',
+          'Berechnen Sie Ihre eigenen Zahlen mit dem [lokalen KI-Kostenrechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) und sehen Sie sich die [besten Mini-PCs für lokale LLMs](/de/local-llms/best-mini-pcs-local-llm) für Hardware-Optionen an.',
         ],
         affiliateLinks: [
           { label: 'Lokale vs. Cloud-Kosten berechnen →', url: '/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Kostenrechner', productCategory: 'Werkzeug' },
@@ -1001,19 +1103,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       recommendedStack: {
         id: 'recommended-stack',
-        title: 'Unser empfohlener lokaler geschäftlicher RAG-Stack',
+        title: 'Startpunkt-Stack von PromptQuorum für lokales geschäftliches RAG',
         content: '**Dies ist ein Konfigurationsziel, kein spezifisches Produktbündel — nutzen Sie es als Ausgangspunkt und passen Sie es an Ihr Dokumentenvolumen und Ihre Nutzerzahl an.**',
         columns: ['Komponente', 'Empfehlung'],
         rows: [
           { Komponente: 'Software', Empfehlung: 'AnythingLLM' },
-          { Komponente: 'LLM', Empfehlung: 'Ein mittelgroßes lokales Modell (14B–30B-Klasse) über Ollama' },
+          { Komponente: 'LLM', Empfehlung: 'Ein lokales Modell passend zu RAM/VRAM, über Ollama' },
           { Komponente: 'Embeddings', Empfehlung: 'nomic-embed-text (Englisch) oder ein mehrsprachiges Modell (siehe oben)' },
           { Komponente: 'Runtime', Empfehlung: 'Ollama' },
-          { Komponente: 'Hardware', Empfehlung: 'Mini-PC oder Workstation mit 32–64 GB RAM' },
+          { Komponente: 'Hardware', Empfehlung: 'RAM und VRAM passend zu Modell und Nutzerzahl' },
           { Komponente: 'Speicher', Empfehlung: '2 TB NVMe' },
         ],
         items: [
-          'Dies ist die aktuelle Startempfehlung von PromptQuorum für geschäftliches RAG, kein dauerhafter „bestes Modell"-Anspruch — die Leistung und die Empfehlungen für lokale Modelle ändern sich zu schnell, um das als feste Tatsache zu formulieren. Stand dieser Aktualisierung ist ein Mixture-of-Experts-Modell aus der Qwen3-Familie (z. B. eine 30B-Klasse-MoE-Variante) ein häufig genannter Sweet Spot für RAG-Workloads wegen seines langen Kontextfensters und effizienten Anteils aktiver Parameter — prüfen Sie aber aktuelle Benchmarks, bevor Sie sich festlegen.',
+          'Dies ist die Startempfehlung von PromptQuorum für geschäftliches RAG, kein dauerhafter „bestes Modell"-Anspruch — lokale Modelle ändern sich dafür zu schnell. PromptQuorum nennt hier kein einzelnes bestes Modell. Die Modellbibliothek von Ollama (gelesen am 23. Dezember 2026) führt aktuelle Familien wie Qwen (zum Beispiel qwen3.5 mit 6,6–7,6 GB und qwen3.6 mit 23 GB), Gemma 4 (6,6–9,5 GB) und gpt-oss (14 GB); wählen Sie eine Größe, die zu Ihrem RAM oder VRAM passt, und testen Sie sie mit Ihren eigenen Dokumenten.',
           'Warum dieser Stack: private Dokumentenverarbeitung, lokale Inferenz, keine zwingende Pro-Token-API-Rechnung, Dokumenten-Quellenangaben, erweiterbarer Speicher und eine geschäftliche Wissensdatenbank, die unter Ihrer eigenen Kontrolle bleibt.',
         ],
         affiliateLinks: [
@@ -1023,14 +1125,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       methodology: {
         id: 'methodology',
-        title: 'Wie wir diese RAG-Tools bewerten',
+        title: 'So hat PromptQuorum diese Tools bewertet',
         content:
-          '**Diese Seite wurde nicht durch eigene Tests dieser Tools von PromptQuorum gegen einen Benchmark-Dokumentenkorpus erstellt.** Sie basiert auf der eigenen Dokumentation jedes Projekts, GitHub-Repository-Aktivität und veröffentlichten Funktions-/Herstellervergleichen, unten klar getrennt, damit Sie wissen, was bestätigt und was eingeschätzt ist.',
+          '**Diese Seite wurde nicht durch eigene Tests dieser Tools von PromptQuorum gegen einen Benchmark-Dokumentenkorpus erstellt.** Sie basiert auf der eigenen Dokumentation jedes Projekts, den LICENSE-Dateien, der GitHub-Repository-Aktivität und veröffentlichten Funktions-/Herstellervergleichen, gelesen am 23. Dezember 2026 und unten klar getrennt, damit Sie wissen, was bestätigt und was eingeschätzt ist.',
         items: [
           '**Projekt-bestätigt:** Lizenzierung, unterstützte Dokumenttypen, unterstützte lokale LLM-Runtimes und Hauptfunktionen — aus der eigenen Dokumentation und dem Repository jedes Tools.',
           '**Unabhängige Beobachtungen (Reviews und Vergleiche Dritter, nicht von PromptQuorum):** allgemeiner Ruf bei der Verarbeitung von Dokumentstruktur, Community-Größe/-Aktivität und reale Einsatzmuster — abgeglichen mit unabhängigen Beiträgen und dem Changelog jedes Projekts.',
           '**Einschätzung von PromptQuorum:** die Scorecard, Kategorie-Einteilung, Kauf-/Verzicht-Einordnung und Empfehlungen des Entscheidungsbaums — redaktionelles Urteil von PromptQuorum, angewendet auf die bestätigten Spezifikationen und unabhängigen Erkenntnisse oben, kein neuer praktischer Benchmark.',
-          'Wir bewerten geschäftliche RAG-Tools nach: Zugänglichkeit ohne Code, Multi-User-/Arbeitsbereich-Unterstützung, Dokumenttyp- und Strukturverarbeitung, Kompatibilität mit lokalen LLMs, Lizenzbedingungen und Eignung für ein bestimmtes Käuferprofil, statt nach einem einzigen „besten" Ranking.',
+          'PromptQuorum bewertet geschäftliche RAG-Tools nach: Zugänglichkeit ohne Code, Multi-User-/Arbeitsbereich-Unterstützung, Dokumenttyp- und Strukturverarbeitung, Kompatibilität mit lokalen LLMs, Lizenzbedingungen und Eignung für ein bestimmtes Käuferprofil, statt nach einem einzigen „besten" Ranking.',
         ],
       },
       faq: {
@@ -1039,11 +1141,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Was ist das beste RAG-Tool für Geschäftsdokumente?',
-            a: 'Für die meisten Geschäftsteams: AnythingLLM — kostenlos, lokal, ohne Programmierung, Multi-User. Für dokumentenlastige Arbeit mit Tabellen und gescannten Seiten: RAGFlow. Für strikte Offline-Deployments: PrivateGPT. Die vollständige Aufschlüsselung nach Käuferprofil finden Sie oben im Kurzfazit und Entscheidungsbaum.',
+            a: 'Für die meisten Geschäftsteams: AnythingLLM — kostenlos, lokal, ohne Programmierung, Multi-User in der Docker-Version. Für dokumentenlastige Arbeit mit Tabellen und gescannten Seiten: RAGFlow. Für Anbindungen an Arbeitsanwendungen mit Quellberechtigungen: Onyx. Für Entwickler, die eine API-Schicht über lokalen Modellen wollen: PrivateGPT. Die vollständige Aufschlüsselung nach Käuferprofil finden Sie oben im Kurzfazit und Entscheidungsbaum.',
           },
           {
             q: 'Können RAG-Tools mit SharePoint-Dokumenten arbeiten?',
-            a: 'AnythingLLM unterstützt SharePoint als Datenquelle; LlamaIndex verfügt über einen SharePoint-Daten-Loader, den Sie in eine individuelle Pipeline einbinden können. PrivateGPT und eine reine Vektordatenbank wie Chroma erfordern einen manuellen Dokumentenexport vor der Aufnahme.',
+            a: 'Die Abdeckung von Konnektoren unterscheidet sich je nach Tool, prüfen Sie daher die jeweilige Dokumentation. Laut README indexiert Onyx Inhalte aus 50+ Anwendungen und übernimmt Berechtigungen zusammen mit den Daten. PromptQuorum hat in der gelesenen AnythingLLM-Dokumentation keinen SharePoint-Konnektor gefunden und die Daten-Loader von LlamaIndex für diese Seite nicht geprüft; das README von PrivateGPT nennt SharePoint-Konnektoren für Zylon, die kommerzielle Plattform, nicht für PrivateGPT. Für Tools ohne Konnektor exportieren Sie Dokumente vor der Aufnahme.',
           },
           {
             q: 'Welches Embedding-Modell sollte ich für Geschäftsdokumente verwenden?',
@@ -1051,15 +1153,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie viele Dokumente können diese Tools verarbeiten?',
-            a: 'Das hängt stark vom Vektordatenbank-Backend ab, nicht nur vom Frontend-Tool — AnythingLLM und RAGFlow skalieren beide gut mit Chroma, Qdrant oder Weaviate als Backend. Das Standard-Setup von PrivateGPT eignet sich am besten für kleinere Sammlungen. Individuelle LlamaIndex-Pipelines können je nach gewählter Vektordatenbank auf sehr große Korpora skalieren.',
+            a: 'Das hängt vom Vektordatenbank-Backend und davon ab, wie schwer die Dokumente zu parsen sind, nicht nur vom Frontend-Tool. PromptQuorum hat für AnythingLLM, RAGFlow oder PrivateGPT keine angegebene Obergrenze der Dokumentenzahl gefunden; testen Sie daher mit einer repräsentativen Stichprobe Ihres eigenen Korpus. Laut Dokumentation von RAGFlow hängt dessen Ressourcenbedarf von Dokumenten-Engine, Datenmenge, Parsing-Last und Parallelität ab. Individuelle LlamaIndex-Pipelines hängen von der gewählten Vektordatenbank ab.',
           },
           {
             q: 'Funktionieren RAG-Tools mit Excel-Tabellen?',
-            a: 'AnythingLLM verarbeitet XLSX-Dateien direkt. LlamaIndex bietet einen Excel-Daten-Loader für individuelle Pipelines. PrivateGPT verarbeitet PDF/DOCX/TXT nativ — Excel muss in der Regel zuerst konvertiert werden.',
+            a: 'Das README von AnythingLLM nennt PDF, TXT, DOCX und weitere Dokumenttypen; PromptQuorum hat die Verarbeitung von XLSX in der gelesenen Dokumentation nicht bestätigt gefunden. Das README von PrivateGPT nennt eine integrierte CSV- und Tabellenanalyse. Testen Sie Ihre eigenen Tabellen oder exportieren Sie sie als CSV, bevor Sie sich auf ein Tool verlassen.',
           },
           {
             q: 'Welches LLM sollte ich für geschäftliches RAG verwenden?',
-            a: 'Ein mittelgroßes lokales Modell der 14B–30B-Klasse über Ollama ist derzeit der praktische Sweet Spot für geschäftliches RAG — starke Befolgung von Anweisungen und genug Kontext für Multi-Dokument-Retrieval. Bei 8 GB VRAM verwenden Sie stattdessen ein kleineres Modell der 7-8B-Klasse. Behandeln Sie jeden konkreten „bestes Modell"-Anspruch als zeitlich begrenzt gültig und prüfen Sie aktuelle Benchmarks, bevor Sie sich festlegen.',
+            a: 'Kein einzelnes Modell ist für jedes geschäftliche RAG-Setup das beste, und lokale Modelle ändern sich schnell. Die Modellbibliothek von Ollama (gelesen am 23. Dezember 2026) führt aktuelle Familien wie Qwen (zum Beispiel qwen3.5 mit 6,6–7,6 GB und qwen3.6 mit 23 GB), Gemma 4 (6,6–9,5 GB) und gpt-oss (14 GB). Wählen Sie eine Größe, die zu Ihrem RAM oder VRAM passt, und testen Sie sie vor der Festlegung mit Ihren eigenen Dokumenten.',
           },
           {
             q: 'RAGFlow oder AnythingLLM — was sollte ich wählen?',
@@ -1079,7 +1181,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie viel kostet ein lokales geschäftliches RAG-Setup?',
-            a: 'Die Software (AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex) lässt sich kostenlos selbst hosten. Die Lizenzen unterscheiden sich (siehe Spalte Lizenz in der Vergleichstabelle); Open WebUI und Dify haben eigene Zusatzbedingungen. Die Hardwarekosten liegen grob zwischen $300–700 (ca. 280–650 €) für ein Solo-/Kleinunternehmen-Deployment und $2.000–10.000+ (ca. 1.850–9.250 €+) für ein größeres Multi-User-Setup — siehe den Kostenvergleichsabschnitt oben und den verlinkten Kostenrechner für eine Zahl basierend auf Ihren eigenen Werten.',
+            a: 'Die Software (AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex) lässt sich ohne Lizenzgebühr selbst hosten. Die Lizenzen unterscheiden sich (siehe Spalte Lizenz in der Vergleichstabelle); Open WebUI und Dify haben eigene Zusatzbedingungen. Gehostete Preise, gelesen am 23. Dezember 2026: AnythingLLM Cloud 50 oder 99 US-Dollar pro Monat; Dify Cloud 590 oder 1.590 US-Dollar pro Workspace und Jahr. Die Hardwarekosten hängen von Ihren Dokumenten und Nutzern ab; die Dokumentation von RAGFlow empfiehlt als Start 16 GB RAM. Siehe den Kostenabschnitt oben und den verlinkten Kostenrechner für Zahlen zu Ihrem eigenen Setup.',
+          },
+          {
+            q: 'Welche RAG-Tools unterstützen Zugriff pro Benutzer auf Dokumente?',
+            a: 'Die Docker-Version von AnythingLLM hat einen Multi-User-Modus mit rollenbasierten Berechtigungen (AnythingLLM-Dokumentation, gelesen am 23. Dezember 2026). Laut README übernimmt Onyx Berechtigungen aus angebundenen Quellen zusammen mit den Daten. Das README von PrivateGPT führt OAuth und Organisationen als nicht verfügbar auf. Die DSK-Orientierungshilfe zu RAG (Version 1.0, Oktober 2025) verlangt, Zugriffsbeschränkungen in der Vektordatenbank und bei den Referenzdokumenten umzusetzen, weil sie sich im LLM nicht steuern lassen. Dies ist eine allgemeine Information und keine Rechtsberatung.',
           },
           {
             q: 'Muss ich bei der Verwendung dieser RAG-Tools die DSGVO beachten?',
@@ -1122,7 +1228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Was ist das beste RAG-Tool für Geschäftsdokumente?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Für die meisten Geschäftsteams: AnythingLLM — kostenlos, lokal, ohne Programmierung, Multi-User. Für dokumentenlastige Arbeit mit Tabellen und gescannten Seiten: RAGFlow. Für strikte Offline-Deployments: PrivateGPT.',
+            text: 'Für die meisten Geschäftsteams: AnythingLLM — kostenlos, lokal, ohne Programmierung, Multi-User in der Docker-Version. Für dokumentenlastige Arbeit mit Tabellen und gescannten Seiten: RAGFlow. Für Anbindungen an Arbeitsanwendungen mit Quellberechtigungen: Onyx. Für Entwickler, die eine API-Schicht über lokalen Modellen wollen: PrivateGPT.',
           },
         },
         {
@@ -1130,7 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Können RAG-Tools mit SharePoint-Dokumenten arbeiten?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'AnythingLLM unterstützt SharePoint als Datenquelle; LlamaIndex bietet einen SharePoint-Daten-Loader für individuelle Pipelines.',
+            text: 'Die Abdeckung von Konnektoren unterscheidet sich je nach Tool, prüfen Sie daher die jeweilige Dokumentation. Laut README indexiert Onyx Inhalte aus 50+ Anwendungen und übernimmt Berechtigungen zusammen mit den Daten. PromptQuorum hat in der gelesenen AnythingLLM-Dokumentation keinen SharePoint-Konnektor gefunden. Für Tools ohne Konnektor exportieren Sie Dokumente vor der Aufnahme.',
           },
         },
         {
@@ -1149,29 +1255,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Nein — lokale Inferenz ist notwendig, aber nicht hinreichend. Prüfen Sie auf Cloud-aufrufende Plugins, Telemetrie, externe Embedding-/OCR-Aufrufe und angemessene Zugriffskontrollen, bevor Sie ein Deployment als privat einstufen. Dies ist eine allgemeine Information und keine Rechtsberatung; klären Sie DSGVO-Fragen mit Ihrem Datenschutzbeauftragten oder Ihrer Rechtsberatung.',
           },
         },
+        {
+          '@type': 'Question',
+          name: 'Welche RAG-Tools unterstützen Zugriff pro Benutzer auf Dokumente?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Die Docker-Version von AnythingLLM hat einen Multi-User-Modus mit rollenbasierten Berechtigungen. Laut README übernimmt Onyx Berechtigungen aus angebundenen Quellen zusammen mit den Daten. Das README von PrivateGPT führt OAuth und Organisationen als nicht verfügbar auf. Dies ist eine allgemeine Information und keine Rechtsberatung.',
+          },
+        },
       ],
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
       name: 'Beste RAG-Tools für Geschäftsdokumente 2026',
-      numberOfItems: 6,
+      numberOfItems: 7,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'AnythingLLM', description: 'Beste No-Code-RAG-Plattform für Geschäftsteams' },
         { '@type': 'ListItem', position: 2, name: 'RAGFlow', description: 'Am besten für komplexe Dokumente — Tabellen, Scans, Quellenangaben' },
-        { '@type': 'ListItem', position: 3, name: 'PrivateGPT', description: 'Einfachster Einzelbenutzer-Offline-Dokumenten-Chat' },
+        { '@type': 'ListItem', position: 3, name: 'Onyx', description: 'Am besten für angebundene Arbeitsanwendungen mit Quellberechtigungen' },
         { '@type': 'ListItem', position: 4, name: 'Open WebUI', description: 'Bestes RAG-Add-on für bestehende Ollama-Nutzer' },
         { '@type': 'ListItem', position: 5, name: 'Dify', description: 'Am besten für den Bau von KI-Anwendungen, bei denen RAG eine Komponente ist' },
         { '@type': 'ListItem', position: 6, name: 'LlamaIndex', description: 'Bestes Entwickler-Framework für individuelle RAG-Pipelines' },
+        { '@type': 'ListItem', position: 7, name: 'PrivateGPT', description: 'Selbst gehostete API-Schicht mit Quellenangaben für lokale Modelle' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: 'Beste RAG-Tools für Geschäftsdokumente 2026: Lokale und private KI im Vergleich',
-      description: 'Vergleichen Sie AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify und LlamaIndex für lokales geschäftliches Dokumenten-RAG 2026, nach Kategorie und Käuferprofil.',
+      description: 'Vergleichen Sie AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex und PrivateGPT für lokales geschäftliches Dokumenten-RAG 2026, nach Kategorie und Käuferprofil.',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/de/power-local-llm/best-rag-tools-for-business-documents-2026',
       inLanguage: 'de',
       'proficiencyLevel': 'Intermediate',
@@ -1179,10 +1294,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   fr: {
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-19',
-    last_full_refresh: '2026-11-19',
-    next_seo_review_due: '2026-12-19',
-    last_seo_review: '2026-11-19',
+    next_refresh_due: '2027-01-22',
+    last_full_refresh: '2026-12-23',
+    next_seo_review_due: '2027-01-22',
+    last_seo_review: '2026-12-23',
     current_hardware_mentioned: ['Beelink EQ14', 'GMKtec G3 Plus', 'Minisforum UM890 Pro'],
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
@@ -1191,10 +1306,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Meilleurs outils RAG pour documents professionnels 2026 : IA locale et privée comparée',
     seoTitle: 'Meilleurs outils RAG locaux pour documents pro 2026',
     intro:
-      'Comparez les meilleures plateformes RAG locales pour PDF, fichiers Word, Excel, contrats et bases de connaissances internes — quels outils fonctionnent avec Ollama, prennent en charge plusieurs utilisateurs, fournissent des citations et gardent les données professionnelles privées hors du cloud. Ce guide répartit neuf outils en trois catégories réelles (applications prêtes à l\'emploi, créateurs de workflows IA, et frameworks/infrastructure développeur), donne un choix précis par profil d\'entreprise, et montre le matériel dont une stack RAG professionnelle a réellement besoin.',
-    metaDescription: 'Meilleurs outils RAG pour documents pro 2026 : AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex comparés par catégorie, usage et matériel.',
-    twitterDescription: 'Meilleurs outils RAG locaux pour documents professionnels 2026 — AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex, triés par profil d\'acheteur, avec la stack matérielle derrière chacun.',
-    readTime: '14 min de lecture',
+      'Comparez les meilleures plateformes RAG locales pour PDF, fichiers Word, Excel, contrats et bases de connaissances internes — quels outils fonctionnent avec Ollama, prennent en charge plusieurs utilisateurs, fournissent des citations et gardent les données professionnelles privées hors du cloud. Ce guide répartit dix outils en trois catégories réelles (applications prêtes à l\'emploi, créateurs de workflows IA, et frameworks/infrastructure développeur), donne un choix précis par profil d\'entreprise, et montre le matériel dont une stack RAG professionnelle a réellement besoin.',
+    metaDescription: 'Outils RAG pour documents pro comparés : AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex par catégorie, licence, droits d\'accès et matériel.',
+    twitterDescription: 'Outils RAG pour documents professionnels — AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex et PrivateGPT, triés par profil d\'acheteur, avec licences et matériel.',
+    readTime: '16 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Équipes professionnelles et développeurs qui choisissent un logiciel RAG local pour le Q&A documentaire privé',
     primaryTerm: 'meilleurs outils rag documents professionnels',
@@ -1202,27 +1317,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'meilleurs outils rag documents professionnels',
       'logiciel rag local 2026',
       'anythingllm vs ragflow',
+      'ragflow vs anythingllm',
       'rag privé pour entreprise',
       'comparatif outils rag',
       'configuration matérielle rag local',
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-23',
     leadAnswerBlock:
-      '**AnythingLLM est notre premier choix pour la plupart des équipes en 2026 : il gère PDF, Word, Excel et URL web, peut tourner en local avec Ollama et propose des espaces multi-utilisateurs sans code.** Basé sur la documentation et les spécifications éditeurs, sans test en laboratoire. → [Découvrir AnythingLLM](https://anythingllm.com)',
+      '**Selon PromptQuorum, AnythingLLM est le choix le plus solide pour la plupart des équipes : gratuit, local avec Ollama, avec espaces multi-utilisateurs dans la version Docker.** Basé sur la documentation lue le 23 décembre 2026, sans test pratique. → [Découvrir AnythingLLM](https://anythingllm.com)',
     quickAnswerTop: {
       question: 'Quel est le meilleur outil RAG pour les documents professionnels ?',
       answer:
-        'Pour la plupart des équipes professionnelles : AnythingLLM (gratuit, local, sans code, espaces de travail multi-utilisateurs, fonctionne avec Ollama). Pour les workflows fortement documentaires avec tableaux et pages scannées : RAGFlow. Pour les environnements strictement hors ligne/isolés : PrivateGPT. Si vous utilisez déjà Ollama et voulez du RAG sans seconde application : Open WebUI. Pour construire une application IA où le RAG est un composant : Dify. Pour les développeurs qui veulent un contrôle total du pipeline : LlamaIndex, associé à une base vectorielle comme Chroma, Qdrant ou Weaviate.',
+        'Pour la plupart des équipes professionnelles : AnythingLLM (gratuit, sans code, fonctionne avec Ollama, multi-utilisateurs dans sa version Docker). Pour les workflows fortement documentaires avec tableaux et pages scannées : RAGFlow. Pour des connecteurs vers les applications de travail avec les droits d\'accès des sources : Onyx (d\'après son README). Si vous utilisez déjà Ollama et voulez du RAG sans seconde application : Open WebUI. Pour construire une application IA où le RAG est un composant : Dify. Pour les développeurs qui veulent un contrôle total du pipeline : LlamaIndex, associé à une base vectorielle comme Chroma, Qdrant ou Weaviate, ou PrivateGPT comme couche API au-dessus d\'un serveur de modèles local.',
       bullets: [
-        'Meilleur choix global : AnythingLLM — sans code, multi-utilisateurs, local, gratuit',
+        'Meilleur choix global : AnythingLLM — gratuit, sans code, local ; le multi-utilisateurs exige la version Docker',
         'Meilleur pour documents complexes : RAGFlow — tableaux, scans, citations',
-        'Meilleur pour confidentialité stricte : PrivateGPT — conçu pour un usage hors ligne ; vérifiez ses réglages de télémétrie',
+        'Meilleur pour les connecteurs d\'applications de travail : Onyx — plus de 50 applications d\'après son README',
         'Meilleur si vous utilisez déjà Ollama : Open WebUI',
         'Meilleur pour les workflows applicatifs IA : Dify — constructeur visuel, agents',
-        'Meilleur framework développeur : LlamaIndex — contrôle total du pipeline',
+        'Meilleurs outils pour développeurs : LlamaIndex (framework), PrivateGPT (couche API)',
       ],
-      updatedDate: '2026-08',
     },
     snippetBlocks: [
       {
@@ -1257,6 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'RAGFlow', anchor: 'ragflow' },
       { label: 'PrivateGPT', anchor: 'privategpt' },
       { label: 'Open WebUI', anchor: 'open-webui' },
+      { label: 'Onyx', anchor: 'onyx' },
       { label: 'Dify', anchor: 'dify' },
       { label: 'LlamaIndex', anchor: 'llamaindex' },
       { label: 'Bases de données vectorielles', anchor: 'vector-databases' },
@@ -1264,11 +1380,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Configuration matérielle requise', anchor: 'hardware-guide' },
       { label: 'Ce que le RAG professionnel permet', anchor: 'use-cases' },
       { label: 'Quand le RAG échoue', anchor: 'when-rag-fails' },
+      { label: 'Test pilote sur vos documents', anchor: 'pilot' },
       { label: 'Le RAG local est-il vraiment privé ?', anchor: 'privacy-security' },
       { label: 'Documents professionnels multilingues', anchor: 'multilingual' },
       { label: 'Coût local vs cloud', anchor: 'cost-comparison' },
-      { label: 'Notre stack recommandée', anchor: 'recommended-stack' },
-      { label: 'Notre méthode d\'évaluation', anchor: 'methodology' },
+      { label: 'Stack de départ de PromptQuorum', anchor: 'recommended-stack' },
+      { label: 'Méthode d\'évaluation de PromptQuorum', anchor: 'methodology' },
       { label: 'FAQ', anchor: 'faq' },
     ],
     sections: {
@@ -1276,18 +1393,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-verdict',
         title: 'Verdict rapide',
         highlight: true,
-        content: 'Un choix par profil d\'acheteur, vérifié le 19 novembre 2026 dans la documentation et l\'activité GitHub de chaque projet — pas un comparatif pratique en laboratoire.',
+        content: 'Un choix par profil d\'acheteur, d\'après la documentation et l\'activité GitHub de chaque projet, lues le 23 décembre 2026 — pas un comparatif pratique en laboratoire.',
         items: [
           '**Meilleur choix global : AnythingLLM.** Idéal pour la plupart des entreprises qui veulent un Q&A documentaire privé sans construire un système RAG depuis zéro.',
           '**Meilleur pour documents complexes : RAGFlow.** Idéal quand la structure documentaire, l\'extraction de tableaux et la qualité de récupération priment sur la simplicité.',
-          '**Meilleur pour déploiements strictement hors ligne : PrivateGPT.** Idéal quand garder les documents dans un environnement isolé et contrôlé est la priorité.',
+          '**Meilleur pour les connecteurs d\'applications de travail : Onyx.** Idéal quand les réponses doivent s\'appuyer sur de nombreuses applications connectées (plus de 50 d\'après son README) et respecter les droits d\'accès des applications sources.',
           '**Meilleur si vous utilisez déjà Ollama : Open WebUI.** Idéal pour éviter d\'installer une seconde application complète juste pour le chat documentaire.',
           '**Meilleur pour les workflows applicatifs IA : Dify.** Idéal quand le RAG n\'est qu\'un composant d\'une application ou d\'un workflow d\'agents plus large.',
-          '**Meilleur framework développeur : LlamaIndex.** Idéal pour construire et contrôler votre propre pipeline RAG.',
+          '**Meilleurs outils pour développeurs : LlamaIndex et PrivateGPT.** LlamaIndex pour construire et contrôler votre propre pipeline RAG ; PrivateGPT comme couche API avec citations au-dessus d\'un serveur d\'inférence local.',
         ],
         affiliateLinks: [
           { label: 'Découvrir AnythingLLM →', url: 'https://anythingllm.com', productName: 'AnythingLLM', productCategory: 'RAG software' },
           { label: 'Explorer RAGFlow →', url: 'https://ragflow.io', productName: 'RAGFlow', productCategory: 'RAG software' },
+          { label: 'Découvrir Onyx →', url: 'https://github.com/onyx-dot-app/onyx', productName: 'Onyx', productCategory: 'RAG software' },
           { label: 'Voir les meilleurs mini PC pour l\'exécuter →', url: '/fr/local-llms/best-mini-pcs-local-llm', productName: 'Local RAG hardware', productCategory: 'Mini PC' },
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'Découvrir PrivateGPT →' },
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Découvrir Open WebUI →' },
@@ -1302,22 +1420,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Évaluation de PromptQuorum, fondée sur la documentation de chaque projet, son activité GitHub et les spécifications publiées par l\'éditeur — pas un benchmark pratique en laboratoire.** Les scores reflètent l\'adéquation avec le Q&A documentaire professionnel privé, spécifiquement.',
         columns: ['Outil', 'Sans code', 'Multi-utilisateurs', 'Gestion documentaire', 'Idéal pour'],
         rows: [
-          { Outil: '[AnythingLLM](https://anythingllm.com)', 'Sans code': 'Oui', 'Multi-utilisateurs': 'Oui (espaces)', 'Gestion documentaire': '9/10', 'Idéal pour': 'La plupart des équipes' },
+          { Outil: '[AnythingLLM](https://anythingllm.com)', 'Sans code': 'Oui', 'Multi-utilisateurs': 'Oui (version Docker)', 'Gestion documentaire': '9/10', 'Idéal pour': 'La plupart des équipes' },
           { Outil: '[RAGFlow](https://ragflow.io)', 'Sans code': 'Oui', 'Multi-utilisateurs': 'Oui', 'Gestion documentaire': '9.5/10', 'Idéal pour': 'Tableaux, scans, mises en page' },
-          { Outil: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'Sans code': 'UI basique', 'Multi-utilisateurs': 'Non', 'Gestion documentaire': '7/10', 'Idéal pour': 'Usage hors ligne strict' },
+          { Outil: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'Sans code': 'UI de démo seule', 'Multi-utilisateurs': 'Non', 'Gestion documentaire': '7/10', 'Idéal pour': 'Développeurs : couche API + citations' },
           { Outil: '[Open WebUI](https://openwebui.com)', 'Sans code': 'Oui', 'Multi-utilisateurs': 'Oui', 'Gestion documentaire': '8/10', 'Idéal pour': 'Utilisateurs Ollama existants' },
           { Outil: '[Dify](https://dify.ai)', 'Sans code': 'Oui (visuel)', 'Multi-utilisateurs': 'Oui', 'Gestion documentaire': '8/10', 'Idéal pour': 'Workflows applicatifs IA' },
           { Outil: '[LlamaIndex](https://www.llamaindex.ai)', 'Sans code': 'Non (SDK Python)', 'Multi-utilisateurs': 'Sur mesure', 'Gestion documentaire': '9.5/10', 'Idéal pour': 'Pipelines développeur sur mesure' },
         ],
-        note: 'Ces scores sont l\'évaluation éditoriale de PromptQuorum, dérivée de la documentation publiée et de l\'activité GitHub des projets (voir « Notre méthode d\'évaluation » plus bas) — ils ne résultent pas de tests de ces outils par PromptQuorum sur un corpus de référence.',
+        note: 'Ces scores sont l\'évaluation éditoriale de PromptQuorum, dérivée de la documentation publiée et de l\'activité GitHub des projets (voir « Comment PromptQuorum a évalué ces outils » plus bas) — ils ne résultent pas de tests de ces outils par PromptQuorum sur un corpus de référence.',
       },
       tldr: {
         id: 'tldr',
         isTldr: true,
         items: [
-          'Selon l\'évaluation de PromptQuorum, AnythingLLM est le RAG tout-en-un le plus solide pour les équipes professionnelles — sans code, multi-utilisateurs, fonctionne sur Ollama en local',
+          'Selon l\'évaluation de PromptQuorum, AnythingLLM est le RAG tout-en-un le plus solide pour les équipes professionnelles — sans code, multi-utilisateurs en mode Docker, fonctionne sur Ollama en local',
           'RAGFlow est le choix le plus solide pour le travail documentaire complexe — tableaux, pages scannées, notes de bas de page, récupération riche en citations',
-          'PrivateGPT est l\'option la plus simple pour les déploiements mono-utilisateur strictement hors ligne',
+          'Onyx convient aux équipes dont les connaissances sont réparties dans de nombreuses applications connectées et qui veulent reprendre les droits d\'accès des sources',
+          'PrivateGPT 1.0 est une couche API pour développeurs, pas une application d\'équipe prête à l\'emploi ; son interface intégrée est une démonstration',
           'Open WebUI étend le RAG à une infrastructure que vous utilisez peut-être déjà si vous tournez sous Ollama',
           'Dify s\'adresse à un profil d\'acheteur entièrement différent — il construit des applications IA et des workflows d\'agents, pas seulement du chat documentaire',
           'LlamaIndex donne aux développeurs un contrôle total du pipeline ; associez-le à une base vectorielle comme Chroma, Qdrant ou Weaviate',
@@ -1328,29 +1447,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'disclosure',
         title: 'Transparence',
         content:
-          'Cette page contient des liens produits et logiciels, pas des liens d\'affiliation. PromptQuorum n\'a actuellement aucune relation d\'affiliation avec AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant ou Weaviate, et ne perçoit aucune commission sur les clics ou achats effectués via cette page. Les recommandations reposent sur la documentation de chaque projet, l\'activité de son dépôt GitHub et des comparatifs de fonctionnalités publiés, vérifiés le 19 novembre 2026 — et non sur des tests pratiques menés par PromptQuorum sur un corpus de documents de référence.',
+          'Cette page contient des liens produits et logiciels, pas des liens d\'affiliation. PromptQuorum n\'a actuellement aucune relation d\'affiliation avec AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant ou Weaviate, et ne perçoit aucune commission sur les clics ou achats effectués via cette page. Les recommandations reposent sur la documentation de chaque projet, l\'activité de son dépôt GitHub et des comparatifs de fonctionnalités publiés, lus le 23 décembre 2026 — et non sur des tests pratiques menés par PromptQuorum sur un corpus de documents de référence.',
       },
       comparison: {
         id: 'comparison',
         title: 'Les outils RAG en un coup d\'œil',
         content:
-          '**Ces neuf outils ne sont pas tous le même type de produit — les répartir en trois catégories clarifie nettement la décision d\'achat.**',
+          '**Ces dix outils ne sont pas tous le même type de produit — les répartir en trois catégories clarifie nettement la décision d\'achat.**',
         items: [
-          '**Catégorie A — Applications RAG prêtes à l\'emploi :** AnythingLLM, RAGFlow, PrivateGPT, Open WebUI. Installez, pointez vers vos documents, posez vos questions.',
+          '**Catégorie A — Applications RAG prêtes à l\'emploi :** AnythingLLM, RAGFlow, Onyx, Open WebUI. Installez, pointez vers vos documents, posez vos questions.',
           '**Catégorie B — Créateurs d\'applications IA :** Dify (et outils visuels similaires). Le RAG n\'est qu\'un nœud dans une application ou un workflow d\'agents plus large, pas le produit entier.',
-          '**Catégorie C — Frameworks et infrastructure développeur :** LlamaIndex (framework), Chroma, Qdrant, Weaviate (bases vectorielles). Vous les assemblez vous-même en un pipeline sur mesure.',
+          '**Catégorie C — Frameworks et infrastructure développeur :** LlamaIndex (framework), PrivateGPT (couche API), Chroma, Qdrant, Weaviate (bases vectorielles). Vous les assemblez vous-même en un pipeline sur mesure.',
+          'La colonne Licence a été lue dans le fichier LICENSE de chaque projet le 23 décembre 2026 ; plusieurs projets ajoutent des conditions à une licence standard.',
         ],
         columns: ['Outil', 'Catégorie', 'UI sans code', 'Multi-utilisateurs', 'LLM local', 'Licence'],
         rows: [
-          { Outil: '[AnythingLLM](https://anythingllm.com)', Catégorie: 'A — Application', 'UI sans code': 'Oui', 'Multi-utilisateurs': 'Oui (espaces)', 'LLM local': 'Ollama, LM Studio', Licence: 'MIT' },
+          { Outil: '[AnythingLLM](https://anythingllm.com)', Catégorie: 'A — Application', 'UI sans code': 'Oui', 'Multi-utilisateurs': 'Oui (version Docker)', 'LLM local': 'Ollama, LM Studio', Licence: 'MIT' },
           { Outil: '[RAGFlow](https://ragflow.io)', Catégorie: 'A — Application', 'UI sans code': 'Oui', 'Multi-utilisateurs': 'Oui', 'LLM local': 'Ollama et autres', Licence: 'Apache 2.0' },
-          { Outil: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', Catégorie: 'A — Application', 'UI sans code': 'UI basique', 'Multi-utilisateurs': 'Non', 'LLM local': 'Ollama, llama.cpp', Licence: 'Apache 2.0' },
+          { Outil: '[Onyx](https://github.com/onyx-dot-app/onyx)', Catégorie: 'A — Application', 'UI sans code': 'Oui', 'Multi-utilisateurs': 'Oui', 'LLM local': 'Ollama, vLLM, LiteLLM et autres', Licence: 'MIT (code entreprise dans ee)' },
           { Outil: '[Open WebUI](https://openwebui.com)', Catégorie: 'A — Application', 'UI sans code': 'Oui', 'Multi-utilisateurs': 'Oui', 'LLM local': 'Natif Ollama', Licence: 'Open WebUI License (BSD-3 + clause de marque)' },
-          { Outil: '[Dify](https://dify.ai)', Catégorie: 'B — Créateur d\'app', 'UI sans code': 'Oui (visuel)', 'Multi-utilisateurs': 'Oui', 'LLM local': 'Ollama et autres', Licence: 'Apache 2.0 (partielle)' },
+          { Outil: '[Dify](https://dify.ai)', Catégorie: 'B — Créateur d\'app', 'UI sans code': 'Oui (visuel)', 'Multi-utilisateurs': 'Oui', 'LLM local': 'Ollama et autres', Licence: 'Apache 2.0 (modifiée, conditions en plus)' },
           { Outil: '[LlamaIndex](https://www.llamaindex.ai)', Catégorie: 'C — Framework', 'UI sans code': 'Non (SDK Python)', 'Multi-utilisateurs': 'Sur mesure', 'LLM local': 'Ollama, llama.cpp', Licence: 'MIT' },
+          { Outil: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', Catégorie: 'C — Couche API', 'UI sans code': 'UI de démo seule', 'Multi-utilisateurs': 'Non', 'LLM local': 'Ollama et autres serveurs compatibles OpenAI', Licence: 'Apache 2.0' },
           { Outil: '[Chroma](https://www.trychroma.com)', Catégorie: 'C — Base vectorielle', 'UI sans code': 'Non (API)', 'Multi-utilisateurs': 'Oui (mode serveur)', 'LLM local': 'N/A', Licence: 'Apache 2.0' },
           { Outil: '[Qdrant](https://qdrant.tech)', Catégorie: 'C — Base vectorielle', 'UI sans code': 'Non (API)', 'Multi-utilisateurs': 'Oui', 'LLM local': 'N/A', Licence: 'Apache 2.0' },
-          { Outil: '[Weaviate](https://weaviate.io)', Catégorie: 'C — Base vectorielle', 'UI sans code': 'Non (API)', 'Multi-utilisateurs': 'Oui', 'LLM local': 'N/A', Licence: 'BSD-3' },
+          { Outil: '[Weaviate](https://weaviate.io)', Catégorie: 'C — Base vectorielle', 'UI sans code': 'Non (API)', 'Multi-utilisateurs': 'Oui', 'LLM local': 'N/A', Licence: 'BSD-3 (code entreprise dans wl)' },
         ],
       },
       decisionTree: {
@@ -1360,24 +1481,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Je veux juste discuter avec les PDF de l\'entreprise →** AnythingLLM',
           '**J\'ai besoin d\'un traitement documentaire complexe (tableaux, scans, contrats) →** RAGFlow',
-          '**J\'ai besoin d\'un déploiement hors ligne strict et isolé →** PrivateGPT',
+          '**J\'ai besoin de réponses issues de nombreuses applications de travail connectées, avec leurs droits d\'accès →** Onyx',
           '**J\'utilise déjà Ollama/Open WebUI →** Open WebUI, avant d\'installer une seconde application',
           '**Je veux construire une application IA, pas seulement un outil de chat →** Dify',
-          '**Je suis développeur et je construis mon propre produit RAG →** LlamaIndex',
+          '**Je suis développeur et je construis mon propre produit RAG →** LlamaIndex, ou PrivateGPT comme couche API avec citations au-dessus d\'un serveur de modèles local',
           '**J\'ai besoin d\'une base vectorielle pour une stack sur mesure →** Chroma (la plus simple), Qdrant (échelle production) ou Weaviate (riche en fonctionnalités)',
-          '**1 à 5 utilisateurs →** AnythingLLM. **5 à 50 utilisateurs →** AnythingLLM ou Open WebUI. **Workflows documentaires complexes →** RAGFlow.',
+          '**1 à 5 utilisateurs →** AnythingLLM (version Docker pour plusieurs utilisateurs). **5 à 50 utilisateurs →** AnythingLLM ou Open WebUI. **Workflows documentaires complexes →** RAGFlow.',
         ],
       },
       anythingllm: {
         id: 'anythingllm',
         title: 'AnythingLLM — Idéal pour les équipes professionnelles sans code',
         content:
-          'AnythingLLM propose une plateforme RAG complète avec une interface web que des utilisateurs non techniques peuvent exploiter. Vous créez des espaces de travail (un par service, projet ou client), y déposez des documents et commencez à discuter. Chaque espace conserve son propre index vectoriel, si bien que la bibliothèque de NDA du service juridique ne se mélange pas avec les documents d\'architecture de l\'ingénierie.\n\nAnythingLLM se connecte à Ollama, LM Studio ou toute API compatible OpenAI. Pour un déploiement local, un modèle local de taille moyenne (classe 14B–30B, voir la note sur les modèles dans « Notre stack recommandée » ci-dessous) traite la plupart des questions documentaires professionnelles dans un budget de 32 à 64 Go de RAM. La version Enterprise payante ajoute le SSO, les journaux d\'audit et des modèles d\'embedding personnalisés — le produit de base est gratuit et auto-hébergeable.\n\n**Installation :** commande Docker unique ou téléchargement de l\'application bureau depuis anythingllm.com. Aucune configuration en ligne de commande requise.',
+          'AnythingLLM propose une plateforme RAG complète avec une interface web que des utilisateurs non techniques peuvent exploiter. Vous créez des espaces de travail (un par service, projet ou client), y déposez des documents et commencez à discuter. En mode multi-utilisateurs, un administrateur définit quels utilisateurs voient quels espaces de travail et quels documents.\n\nAnythingLLM se connecte à Ollama, LM Studio ou toute API compatible OpenAI ; la taille de modèle qui convient dépend de votre RAM et de votre VRAM (voir la note sur les modèles dans « Stack de départ de PromptQuorum » ci-dessous). Sa documentation (lue le 23 décembre 2026) distingue deux éditions : l\'application bureau est mono-utilisateur, tandis que la version Docker ajoute un mode multi-utilisateurs avec des droits par rôle pour chaque utilisateur et des widgets de chat intégrables. AnythingLLM collecte une télémétrie anonyme tant que vous ne la désactivez pas. Un AnythingLLM Cloud hébergé est proposé à 50 dollars US par mois (vous apportez votre propre clé API de LLM) et à 99 dollars US par mois (avec un SLA de support sous 72 heures), lu le 23 décembre 2026 sur [anythingllm.com/cloud](https://anythingllm.com/cloud) ; le logiciel de base est sous licence MIT et auto-hébergeable.\n\n**Installation :** Docker ou application bureau, selon la documentation d\'installation ; le mode multi-utilisateurs exige la version Docker.',
         affiliateLinks: [
           { productName: 'AnythingLLM', url: 'https://anythingllm.com', productCategory: 'software', label: 'Découvrir AnythingLLM →' },
         ],
-        pros: ['Aucun code requis', 'Espaces de travail multi-utilisateurs', 'Prend en charge plus de 25 types de documents', 'Application bureau + options Docker', 'Outils d\'agent intégrés (recherche web, SQL)', 'Support MCP — fonctionne avec Claude et d\'autres systèmes compatibles MCP'],
-        cons: ['Les fonctionnalités Enterprise (SSO, journaux d\'audit) nécessitent le plan payant', 'Les réglages de découpage nécessitent un ajustement pour les documents longs ou de structure inhabituelle', 'L\'extraction de tableaux/documents scannés est plus faible que celle de RAGFlow'],
+        pros: ['Aucun code requis', 'Espaces de travail multi-utilisateurs avec droits par rôle (version Docker)', 'Prend en charge PDF, TXT, DOCX et d\'autres types de documents (README)', 'Application bureau + options Docker', 'Outils d\'agent intégrés (recherche web, SQL)', 'Support MCP — fonctionne avec Claude et d\'autres systèmes compatibles MCP'],
+        cons: ['Le mode multi-utilisateurs et les widgets de chat n\'existent que dans la version Docker ; l\'application bureau est mono-utilisateur', 'La télémétrie anonyme est collectée tant qu\'on ne la désactive pas', 'Les réglages de découpage nécessitent un ajustement pour les documents longs ou de structure inhabituelle', 'L\'extraction de tableaux/documents scannés est plus faible que celle de RAGFlow'],
         verdict: 'Idéal pour les petites et moyennes équipes qui veulent un RAG opérationnel dès aujourd\'hui sans ressources d\'ingénierie. À éviter si vous avez besoin d\'un pipeline de récupération entièrement sur mesure, d\'une orchestration d\'agents sophistiquée ou d\'une extraction poussée de documents scannés — préférez alors RAGFlow, Dify ou une stack LlamaIndex/base vectorielle sur mesure.',
       },
       ragflow: {
@@ -1387,31 +1508,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Le RAG textuel simple est facile. Les documents professionnels ne sont pas toujours du texte simple — un contrat peut contenir des tableaux, notes de bas de page, en-têtes, pages scannées et renvois, et c\'est exactement là que RAGFlow est conçu pour aider.** RAGFlow est un moteur RAG open source centré sur la compréhension documentaire approfondie — un analyseur sensible à la mise en page extrait tableaux, figures et structure au lieu de traiter un PDF comme du texte plat, et il propose une interface web visuelle, des graphes de connaissances façon GraphRAG et des modes de raisonnement agentique.',
         items: [
           'Idéal pour : contrats, rapports financiers, spécifications techniques avec tableaux, documents scannés/OCRisés, workflows de récupération riches en citations.',
-          'Les développements récents ont ajouté une compilation de connaissances au niveau du jeu de données (structuration façon wiki/graphe/chronologie), un analyseur OCR sensible à la mise en page pour tableaux et figures, un support du stemming multilingue, et des « modes de réflexion » configurables pour la profondeur de récupération agentique — consultez le changelog de ragflow.io pour l\'ensemble des fonctionnalités actuelles avant tout déploiement, ce projet évoluant rapidement.',
+          'Les développements récents ont ajouté une compilation de connaissances au niveau du jeu de données (structuration façon wiki/graphe/chronologie), un analyseur OCR sensible à la mise en page pour tableaux et figures, un support du stemming multilingue, et des « modes de réflexion » configurables pour la profondeur de récupération agentique — consultez les [versions GitHub de RAGFlow](https://github.com/infiniflow/ragflow/releases) pour l\'ensemble des fonctionnalités actuelles avant tout déploiement, ce projet évoluant rapidement.',
+          'La documentation de RAGFlow (lue le 23 décembre 2026) indique comme configuration de départ recommandée 4 cœurs de processeur, 16 Go de RAM et 50 Go d\'espace disque libre, et précise que les besoins réels dépendent du moteur documentaire, du volume de données, de la charge d\'analyse et de la concurrence ; les modèles locaux demandent des ressources supplémentaires, et un modèle de chat ainsi qu\'un modèle d\'embedding doivent être configurés.',
           'RAGFlow doit être comparé directement à AnythingLLM, pas à une base vectorielle — ils se disputent la même décision d\'achat : « application RAG prête à l\'emploi ».',
         ],
         affiliateLinks: [
           { productName: 'RAGFlow', url: 'https://ragflow.io', productCategory: 'software', label: 'Découvrir RAGFlow →' },
         ],
         pros: ['Forte extraction de la structure documentaire (tableaux, scans, mises en page)', 'Interface web visuelle, aucun code requis', 'Développement actif avec publications fréquentes', 'Structuration de connaissances façon GraphRAG pour corpus complexes'],
-        cons: ['Plus de composants qu\'AnythingLLM pour un déploiement simple', 'Le rythme rapide des versions impose de vérifier la documentation actuelle avant de s\'appuyer sur une fonctionnalité précise'],
+        cons: ['Plus de composants qu\'AnythingLLM pour un déploiement simple ; la configuration de départ recommandée est de 16 Go de RAM avant tout modèle local', 'Le rythme rapide des versions impose de vérifier la documentation actuelle avant de s\'appuyer sur une fonctionnalité précise'],
         verdict: 'Idéal quand l\'extraction documentaire et la qualité de récupération sur des fichiers réellement complexes comptent plus qu\'un démarrage en cinq minutes.',
       },
       privategpt: {
         id: 'privategpt',
-        title: 'PrivateGPT — Configuration locale mono-utilisateur la plus simple',
+        title: 'PrivateGPT — Couche API auto-hébergée pour modèles locaux',
         content:
-          'PrivateGPT cible les utilisateurs individuels et les environnements strictement contrôlés qui veulent une expérience simple « importer des PDF et discuter » conçue pour garder le traitement sur votre propre machine. La version open source gère l\'ensemble de la chaîne : ingestion des documents, embedding local, stockage vectoriel et inférence, tout en autonomie.\n\nLa configuration s\'articule autour du clonage du dépôt et de l\'exécution d\'une séquence d\'installation/démarrage locale plutôt qu\'un service hébergé. L\'interface web accepte les imports PDF et DOCX et inclut des citations sources, ce qui permet de vérifier quel passage du document a généré chaque réponse.',
+          'Le README de PrivateGPT 1.0 (lu le 23 décembre 2026) le décrit comme la couche API open source qui transforme des modèles locaux en applications d\'IA de production. Il n\'exécute pas lui-même de modèles : il se connecte à tout serveur d\'inférence compatible OpenAI, comme Ollama, via le paramètre `OPENAI_API_BASE`.\n\nLe README cite notamment l\'ingestion de PDF et de documents, la récupération avec citations, l\'analyse de CSV et de données tabulaires, l\'interrogation de bases de données et MCP. Une interface de travail intégrée permet d\'importer des documents et de poser des questions avec citations, mais le README la présente comme une démonstration, pas comme le produit principal, et attend des développeurs qu\'ils construisent leurs propres applications sur l\'API.',
         items: [
-          'Idéal pour : documents sensibles, environnements hors ligne/isolés, travail juridique ou de recherche interne, organisations qui refusent explicitement toute inférence dans le cloud.',
-          'Faiblesse : pas de support multi-utilisateurs et une interface plus basique qu\'AnythingLLM ou RAGFlow — moins accessible pour une équipe professionnelle classique, plus adapté à un déploiement unique et contrôlé.',
+          'Idéal pour : les développeurs et équipes techniques qui veulent une API documentaire auto-hébergée avec citations devant un serveur de modèles local et qui construiront eux-mêmes l\'interface.',
+          'Faiblesse : le README indique que OAuth et les organisations ne sont pas disponibles ; ce n\'est donc pas un produit multi-utilisateurs pour équipes. LDAP/Active Directory, RBAC, connecteurs SharePoint et Confluence et fonctionnement déconnecté (isolé) sont cités dans le README pour Zylon, une plateforme commerciale distincte de la même équipe, pas pour PrivateGPT lui-même.',
         ],
         affiliateLinks: [
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'Découvrir PrivateGPT →' },
         ],
-        pros: ['Conçu pour fonctionner hors ligne ; vérifiez les réglages de télémétrie dans la documentation', 'Citations sources intégrées', 'Configuration simple pour un usage individuel', 'Rapide avec des modèles locaux plus petits'],
-        cons: ['Pas de support multi-utilisateurs', 'Prise en charge de types de documents plus restreinte qu\'AnythingLLM/RAGFlow', 'Interface basique comparée aux outils plus récents de la catégorie applications'],
-        verdict: 'Idéal pour les professionnels individuels — avocats, chercheurs, consultants — ou un déploiement unique strictement contrôlé, pas pour un déploiement multi-utilisateurs en entreprise.',
+        pros: ['Open source sous licence Apache 2.0', 'Citations sources intégrées', 'Analyse de CSV et de données tabulaires intégrée, d\'après le README', 'Fonctionne avec tout serveur d\'inférence compatible OpenAI, Ollama compris'],
+        cons: ['Pas de support multi-utilisateurs (OAuth et organisations indiqués comme non disponibles)', 'L\'interface intégrée est une démonstration ; une interface d\'équipe reste à construire', 'RBAC et connecteurs SharePoint relèvent de Zylon, pas de PrivateGPT'],
+        verdict: 'Idéal pour les développeurs qui veulent une couche API avec citations au-dessus de modèles locaux, pas pour un déploiement multi-utilisateurs en entreprise qui exige une interface prête à l\'emploi.',
       },
       openWebui: {
         id: 'open-webui',
@@ -1421,6 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Idéal pour : les équipes qui utilisent déjà Ollama pour le chat local et veulent ajouter le Q&A documentaire à leur infrastructure existante plutôt qu\'une seconde application complète.',
           'Une comparaison plus approfondie AnythingLLM vs PrivateGPT vs Open WebUI existe déjà sur PromptQuorum — voir les lectures complémentaires ci-dessous plutôt que dupliquer cette analyse ici.',
+          'Sa licence (fichier LICENSE, lu le 23 décembre 2026) est de type BSD avec une clause de marque supplémentaire : il est interdit de modifier ou de retirer la marque « Open WebUI », sauf si vous avez au plus 50 utilisateurs finaux sur toute période glissante de 30 jours, une autorisation écrite ou une licence entreprise.',
         ],
         affiliateLinks: [
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Découvrir Open WebUI →' },
@@ -1429,6 +1552,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         cons: ['Moins spécifiquement conçu pour les workflows documentaires professionnels qu\'AnythingLLM ou RAGFlow', 'Les permissions/isolation des espaces de la base de connaissances semblent moins matures, d\'après la documentation publiée, que le modèle d\'espaces de travail d\'AnythingLLM'],
         verdict: 'Idéal si Ollama est déjà votre fondation IA locale et que vous voulez du RAG sans ajouter une seconde application à maintenir.',
       },
+      onyx: {
+        id: 'onyx',
+        title: 'Onyx — Idéal pour les applications de travail connectées et leurs droits d\'accès',
+        content:
+          '**Onyx se connecte aux applications de travail, indexe leur contenu et reprend les droits d\'accès de chaque source.** Son README (lu le 23 décembre 2026) indique qu\'il indexe les connaissances de plus de 50 applications et récupère les données avec leurs métadonnées et droits d\'accès, propose des déploiements auto-hébergés, fonctionne avec des environnements LLM auto-hébergés comme Ollama, LiteLLM et vLLM ainsi qu\'avec des fournisseurs hébergés, et décrit un déploiement pouvant être isolé du réseau (air-gapped) où l\'index documentaire, la base de données et le traitement s\'exécutent dans un ensemble de services autonome.',
+        items: [
+          'Idéal pour : les équipes dont les connaissances sont réparties dans de nombreuses applications connectées et qui veulent des réponses filtrées selon ce que chaque utilisateur peut voir dans l\'application source, plutôt que d\'importer des fichiers à la main.',
+          'Licence : l\'édition Community est sous licence MIT ; le fichier LICENSE (lu le 23 décembre 2026) applique la licence MIT en dehors des dossiers `ee`, où s\'applique l\'Onyx Enterprise License.',
+          'L\'installation est un déploiement multi-conteneurs avec des workers en arrière-plan qui synchronisent les données depuis les connecteurs ; prévoyez plus de travail d\'exploitation qu\'avec une application bureau.',
+        ],
+        affiliateLinks: [
+          { productName: 'Onyx', url: 'https://github.com/onyx-dot-app/onyx', productCategory: 'software', label: 'Découvrir Onyx →' },
+        ],
+        pros: ['Connecteurs pour plus de 50 applications, d\'après le README', 'Reprend les droits d\'accès des sources avec les données', 'Fonctionne avec Ollama, LiteLLM et vLLM ainsi qu\'avec des fournisseurs de LLM hébergés', 'Édition Community sous licence MIT'],
+        cons: ['Plus de composants qu\'AnythingLLM : plusieurs conteneurs et workers de synchronisation', 'Le code sous licence entreprise se trouve dans les dossiers ee', 'La couverture des connecteurs et la reprise des droits varient selon la source ; testez chaque connecteur dont vous dépendez'],
+        verdict: 'Idéal quand les connaissances de l\'entreprise sont réparties dans de nombreuses applications connectées et que la récupération doit respecter les droits d\'accès des sources ; plus lourd qu\'AnythingLLM pour un dossier de PDF.',
+      },
       dify: {
         id: 'dify',
         title: 'Dify — Meilleure plateforme RAG pour construire des applications IA',
@@ -1436,7 +1576,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dify n\'est pas simplement une autre application de chat documentaire — c\'est une plateforme de workflow visuel pour construire des applications IA, où le RAG (via un nœud de récupération de connaissances) n\'est qu\'un composant aux côtés des agents, du prompt engineering et du routage de modèles.** Un workflow RAG Dify typique ressemble à : document professionnel → récupération RAG → LLM → règles métier → workflow d\'approbation → e-mail/CRM/API. C\'est un acheteur différent de quelqu\'un qui veut simplement discuter avec 500 PDF.',
         items: [
           'Idéal pour : les équipes qui construisent une véritable application autour de la récupération documentaire — workflows d\'approbation, agents de support client ancrés dans la documentation interne, ou automatisations multi-étapes — pas seulement une interface de questions-réponses.',
-          'L\'auto-hébergement est gratuit sous la licence propre à Dify (basée sur Apache 2.0, avec des conditions supplémentaires) ; Dify propose aussi un plan cloud hébergé pour les équipes qui ne veulent pas gérer leur propre infrastructure.',
+          'L\'auto-hébergement est gratuit sous la licence propre à Dify : Apache 2.0 avec deux conditions supplémentaires (fichier LICENSE, lu le 23 décembre 2026). Il est interdit d\'exploiter un service multi-locataires (un locataire correspond à un espace de travail) sans autorisation écrite, et de retirer ou modifier le logo et le copyright dans l\'interface.',
+          'Dify propose aussi un plan cloud hébergé pour les équipes qui ne veulent pas gérer leur propre infrastructure. Sa page de tarifs (lue le 23 décembre 2026) indique Professional à 590 dollars US par espace de travail et par an (facturation annuelle ; 500 documents de connaissances, 5 Go de stockage vectoriel, 3 membres), Team à 1 590 dollars US par espace de travail et par an (50 membres) et un plan Sandbox gratuit.',
           'Si votre besoin réel est « discuter avec mes PDF », Dify est plus de plateforme que nécessaire — préférez AnythingLLM ou RAGFlow, et revenez à Dify si le besoin évolue vers un workflow multi-étapes.',
         ],
         affiliateLinks: [
@@ -1450,11 +1591,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llamaindex',
         title: 'LlamaIndex — Meilleur framework RAG pour développeurs',
         content:
-          'LlamaIndex est un framework Python largement utilisé pour construire des systèmes RAG en production. Contrairement à AnythingLLM ou RAGFlow, il n\'a pas d\'interface intégrée — il fournit à la place des abstractions composables : chargeurs de données, types d\'index (base vectorielle, graphe de connaissances, résumé), moteurs de requête et workflows d\'agents. C\'est le profil « je veux construire ma propre application RAG », pas « je veux importer 500 PDF ».\n\nPour l\'intégration Ollama, installez les paquets `llama-index-llms-ollama` et embeddings correspondants. LlamaIndex prend en charge Chroma, Qdrant, Weaviate et plus de 20 autres bases vectorielles comme backends, et gère les stratégies de découpage, le filtrage par métadonnées et la recherche hybride.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader\nfrom llama_index.llms.ollama import Ollama\n\nllm = Ollama(model="qwen3:14b", request_timeout=120)\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine(llm=llm)\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
+          'LlamaIndex est un framework Python largement utilisé pour construire des systèmes RAG en production. Contrairement à AnythingLLM ou RAGFlow, il n\'a pas d\'interface intégrée — il fournit à la place des abstractions composables : chargeurs de données, types d\'index (base vectorielle, graphe de connaissances, résumé), moteurs de requête et workflows d\'agents. C\'est le profil « je veux construire ma propre application RAG », pas « je veux importer 500 PDF ».\n\nPour l\'intégration Ollama, installez les paquets `llama-index-llms-ollama` et `llama-index-embeddings-ollama` et définissez à la fois le LLM et le modèle d\'embedding ; l\'exemple Ollama local de la documentation de LlamaIndex fait de même, et laisser le modèle d\'embedding non défini peut faire retomber sur une valeur par défaut dans le cloud. LlamaIndex prend en charge Chroma, Qdrant, Weaviate et de nombreuses autres bases vectorielles comme backends, et gère les stratégies de découpage, le filtrage par métadonnées et la recherche hybride.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\nSettings.llm = Ollama(model="qwen3.5", request_timeout=120)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text", base_url="http://localhost:11434")\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine()\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
         affiliateLinks: [
           { productName: 'LlamaIndex', url: 'https://www.llamaindex.ai', productCategory: 'software', label: 'Découvrir LlamaIndex →' },
         ],
-        pros: ['Flexibilité de pipeline maximale — ingestion, découpage, embeddings, récupération, reclassement, évaluation, tout est configurable', 'Prend en charge toutes les principales bases vectorielles', 'Communauté large et active', 'Qualité production avec options de support entreprise'],
+        pros: ['Flexibilité de pipeline maximale — ingestion, découpage, embeddings, récupération, reclassement, évaluation, tout est configurable', 'Prend en charge de nombreuses bases vectorielles', 'Communauté large et active', 'Qualité production avec options de support entreprise'],
         cons: ['Nécessite des connaissances Python', 'Pas d\'interface intégrée — vous construisez l\'interface séparément', 'Plus de configuration que n\'importe quel outil clé en main de catégorie A'],
         verdict: 'Idéal pour les équipes de développement qui construisent des applications RAG spécifiques à un domaine et ont besoin d\'un contrôle fin du découpage, de la récupération et du reclassement — à utiliser avec une base vectorielle, pas comme produit autonome.',
       },
@@ -1463,9 +1604,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Bases de données vectorielles : la couche d\'infrastructure',
         content: '**En tant qu\'utilisateur professionnel, vous n\'« achetez » normalement pas une base de données vectorielle — c\'est un composant à l\'intérieur d\'une architecture RAG, utilisé par les développeurs qui construisent une stack sur mesure avec LlamaIndex ou un framework similaire, pas un produit que les entreprises installent directement.**',
         items: [
-          '**Chroma** — idéal pour un RAG local simple, orienté développeur. Stocke les embeddings dans SQLite pour un usage embarqué, ou fonctionne comme serveur autonome pour un accès multi-client ; prend en charge le filtrage par métadonnées. Gratuit et open source ; une offre managée Chroma Cloud existe aussi pour les équipes qui veulent une infrastructure hébergée.',
+          '**Chroma** — idéal pour un RAG local simple, orienté développeur. Stocke les embeddings dans SQLite pour un usage embarqué, ou fonctionne comme serveur autonome pour un accès multi-client ; prend en charge le filtrage par métadonnées. Gratuit et open source (Apache 2.0). Selon l\'annonce de Chroma du 23 octobre 2026, l\'entreprise a signé un accord pour rejoindre Replit, met fin à son service hébergé Chroma Cloud dans les 60 jours suivants, et le Chroma open source continue ; prévoyez donc l\'auto-hébergement plutôt qu\'un plan managé.',
           '**Qdrant** — idéal pour les déploiements de production plus larges nécessitant des performances à l\'échelle, avec un moteur documenté en Rust et des options auto-hébergées comme managées.',
-          '**Weaviate** — idéal pour une infrastructure vectorielle riche en fonctionnalités, incluant recherche hybride intégrée et intégrations modulaires.',
+          '**Weaviate** — idéal pour une infrastructure vectorielle riche en fonctionnalités, incluant recherche hybride intégrée et intégrations modulaires. Le dépôt est sous licence BSD-3, sauf le dossier `wl`, qui relève de la Weaviate License.',
           'Si vous êtes acheteur professionnel, pas développeur : vous voulez presque certainement une application de catégorie A (AnythingLLM, RAGFlow) ou un créateur de catégorie B (Dify), pas une base vectorielle autonome.',
         ],
       },
@@ -1498,6 +1639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Taille d\'entreprise': 'Entreprise', Documents: '100K+', RAM: '128 Go+', GPU: '24 Go+ VRAM', 'Config. suggérée': 'Serveur dédié / multi-GPU' },
         ],
         items: [
+          'Les lignes ci-dessus sont des estimations de planification de PromptQuorum, pas des spécifications de fabricant ni des mesures. À titre de comparaison, la documentation de RAGFlow (lue le 23 décembre 2026) indique 4 cœurs de processeur, 16 Go de RAM et 50 Go d\'espace disque libre comme configuration de départ recommandée, avant tout modèle local.',
           '**Besoin d\'un serveur RAG abordable ?** Voir les [meilleurs mini PC pour LLM locaux](/fr/local-llms/best-mini-pcs-local-llm).',
           '**Besoin d\'accélération GPU pour de plus grands modèles ou plus d\'utilisateurs simultanés ?** Voir le [guide d\'achat GPU pour LLM locaux](/fr/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
           '**Besoin d\'une station de travail complète ?** Voir le [guide de construction d\'une station de travail IA locale](/fr/power-local-llm/local-ai-workstation-build-guide).',
@@ -1537,6 +1679,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le LLM a mal compris ou trop généralisé à partir du contexte récupéré',
         ],
       },
+      pilot: {
+        id: 'pilot',
+        title: 'Tester un outil RAG sur vos propres documents',
+        content: '**Un test pilote sur vos propres fichiers en apprend plus que n\'importe quel tableau comparatif, y compris celui-ci.**',
+        items: [
+          '**Choisissez une seule tâche.** Par exemple « répondre aux questions sur les contrats fournisseurs », pas « tout rechercher ».',
+          '**Écrivez d\'abord les questions.** Rassemblez de vraies questions dont vous connaissez déjà les réponses grâce à vos propres documents.',
+          '**Incluez les fichiers difficiles.** Ajoutez des scans, des tableaux, des pages multilingues et de très longs PDF, pas seulement du texte propre.',
+          '**Vérifiez chaque réponse par rapport à sa citation.** Comptez séparément les mauvaises récupérations et les erreurs de formulation du modèle.',
+          '**Testez les droits d\'accès avec deux utilisateurs.** Vérifiez qu\'un utilisateur sans accès à un document ou à un espace de travail ne le voit jamais dans les réponses.',
+          '**Examinez les réglages réseau et de télémétrie.** Vérifiez quels services externes l\'outil appelle, le cas échéant, pendant l\'ingestion et le chat.',
+          '**Faites tourner deux outils sur le même jeu.** Comparez-les sur les mêmes documents et les mêmes questions avant de choisir.',
+        ],
+      },
       privacySecurity: {
         id: 'privacy-security',
         title: 'Le RAG local est-il vraiment privé ?',
@@ -1544,6 +1700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Un déploiement local peut quand même exposer des données via : des API cloud appelées par un plugin ou une intégration, la télémétrie que l\'outil active par défaut, des services externes d\'embedding ou d\'OCR, l\'appel d\'outils de recherche web, des sauvegardes distantes, ou un accès réseau mal configuré.',
           'Pour un déploiement professionnel sensible, vérifiez que : les données restent locales, les embeddings restent locaux, l\'inférence LLM reste locale, aucune API externe non nécessaire n\'est appelée, des contrôles d\'accès existent par espace de travail/collection, des journaux d\'audit sont disponibles, le stockage est chiffré, et une politique de sauvegarde/suppression existe. Pour les données professionnelles sensibles (financières, médicales, juridiques), une IA locale permet de mieux maîtriser les flux de données qu\'un service cloud tiers ; l\'analyse de conformité au RGPD reste à mener au cas par cas, avec votre DPO ou un conseil juridique.',
+          'La Conférence allemande de protection des données (DSK) a publié des recommandations sur les systèmes d\'IA générative utilisant la méthode RAG (version 1.0, octobre 2025 ; [PDF](https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/orientierungshilfen/2025-DSK-OH_RAG.pdf), lu le 23 décembre 2026, en allemand). Elles indiquent qu\'un concept de droits et de rôles doit restreindre l\'accès à des parties de la base vectorielle et aux documents de référence, car l\'accès ne peut pas être contrôlé dans le LLM lui-même ; que les données personnelles présentes dans les documents de référence ou la base vectorielle exigent une base juridique ; et que les droits des personnes concernées (art. 15 et suivants du RGPD) s\'appliquent aux prompts, aux sorties, aux documents de référence et à la base vectorielle. Elles demandent une appréciation au cas par cas. Ceci est une information générale et ne constitue pas un conseil juridique.',
           'Pour la liste de contrôle complète, voir la [Checklist sécurité et confidentialité des LLM locaux](/fr/local-llms/local-llm-security-privacy-checklist).',
         ],
         affiliateLinks: [
@@ -1559,11 +1716,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Corpus: 'Anglais uniquement', 'Point de départ': 'nomic-embed-text' },
           { Corpus: 'Anglais + allemand/français', 'Point de départ': 'Un modèle d\'embedding multilingue' },
           { Corpus: 'Multilingue européen', 'Point de départ': 'multilingual-e5-large' },
-          { Corpus: 'Chinois/japonais', 'Point de départ': 'Tester les embeddings multilingues avant de s\'engager' },
+          { Corpus: 'Chinois/japonais', 'Point de départ': 'bge-m3 ou multilingual-e5-large, testé sur vos fichiers' },
           { Corpus: 'Corpus mondial mixte', 'Point de départ': 'Comparer 2-3 modèles d\'embedding avant déploiement' },
         ],
         items: [
           'Voir les [meilleurs modèles d\'embedding locaux pour le RAG](/fr/power-local-llm/best-embedding-models-local-rag-2026) pour un comparatif actuel complet plutôt que de considérer ce tableau comme exhaustif.',
+          'Exemple japonais : la fiche du modèle Ruri v3 (cl-nagoya, lue le 23 décembre 2026) décrit un modèle d\'embedding de texte japonais acceptant des séquences jusqu\'à 8 192 jetons, avec un score JMTEB moyen de 77,24 pour la taille 310m ; la fiche de BGE-M3 indique la prise en charge de plus de 100 langues et jusqu\'à 8 192 jetons.',
+          'Exemple coréen : le jeu RAG-Evaluation-Dataset-KO d\'Allganize sur Hugging Face (lu le 23 décembre 2026) compte 300 lignes réparties sur cinq domaines (finance, secteur public, médecine, droit, commerce) sous licence MIT ; utilisez-le pour tester la récupération sur du texte coréen avant de vous fier à un outil.',
         ],
         affiliateLinks: [
           { label: 'Comparer les modèles d\'embedding →', url: '/fr/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
@@ -1572,7 +1731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       costComparison: {
         id: 'cost-comparison',
         title: 'RAG local vs cloud : comparaison des coûts',
-        content: '**Une fourchette de planification approximative, pas un devis — le coût réel dépend fortement du volume de documents, du nombre d\'utilisateurs et du fait que vous possédiez déjà ou non un matériel adapté.**',
+        content: '**Les prix éditeurs ci-dessous ont été lus le 23 décembre 2026. Le coût du matériel dépend fortement du volume de documents, du nombre d\'utilisateurs et du fait que vous possédiez déjà ou non un matériel adapté ; cette page ne cite donc aucun prix de matériel.**',
         columns: ['RAG local', 'RAG cloud'],
         rows: [
           { 'RAG local': 'Coût initial plus élevé (matériel)', 'RAG cloud': 'Coût initial plus faible' },
@@ -1583,8 +1742,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'RAG local': 'Montée en charge liée au matériel', 'RAG cloud': 'Montée en charge plus simple' },
         ],
         items: [
-          'Fourchettes indicatives : solo/petite entreprise ≈ 300-700 $ de matériel pour un logiciel gratuit/open source ; un déploiement de service ≈ 700-2 000 $ ; un déploiement plus large ≈ 2 000-10 000 $+ selon le GPU, le stockage, la RAM, le nombre d\'utilisateurs et les besoins de redondance.',
-          'Calculez vos propres chiffres avec le [calculateur de coût IA locale](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) plutôt que de vous fier uniquement à ces fourchettes.',
+          'Logiciel : AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify et LlamaIndex peuvent être auto-hébergés sans frais de licence, aux conditions du tableau comparatif. Options hébergées, lues le 23 décembre 2026 : AnythingLLM Cloud à 50 dollars US par mois (vous apportez votre clé API de LLM) ou 99 dollars US par mois (SLA de support sous 72 heures) ; Dify Cloud Professional à 590 dollars US et Team à 1 590 dollars US par espace de travail et par an.',
+          'Calculez vos propres chiffres avec le [calculateur de coût IA locale](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) et consultez les [meilleurs mini PC pour LLM locaux](/fr/local-llms/best-mini-pcs-local-llm) pour les options matérielles.',
         ],
         affiliateLinks: [
           { label: 'Calculer le coût local vs cloud →', url: '/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
@@ -1592,19 +1751,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       recommendedStack: {
         id: 'recommended-stack',
-        title: 'Notre stack RAG professionnelle locale recommandée',
+        title: 'Stack de départ de PromptQuorum pour le RAG professionnel local',
         content: '**C\'est un objectif de configuration, pas un pack produit précis — utilisez-le comme point de départ et ajustez-le à votre volume de documents et votre nombre d\'utilisateurs.**',
         columns: ['Composant', 'Recommandation'],
         rows: [
           { Composant: 'Logiciel', Recommandation: 'AnythingLLM' },
-          { Composant: 'LLM', Recommandation: 'Un modèle local de taille moyenne (classe 14B–30B) via Ollama' },
+          { Composant: 'LLM', Recommandation: 'Un modèle local adapté à votre RAM/VRAM, via Ollama' },
           { Composant: 'Embeddings', Recommandation: 'nomic-embed-text (anglais) ou un modèle multilingue (voir ci-dessus)' },
           { Composant: 'Runtime', Recommandation: 'Ollama' },
-          { Composant: 'Matériel', Recommandation: 'Mini PC ou station de travail, 32–64 Go de RAM' },
+          { Composant: 'Matériel', Recommandation: 'RAM et VRAM adaptées au modèle et au nombre d\'utilisateurs' },
           { Composant: 'Stockage', Recommandation: '2 To NVMe' },
         ],
         items: [
-          'Il s\'agit de la recommandation de départ actuelle de PromptQuorum pour le RAG professionnel, pas d\'une affirmation permanente du « meilleur modèle » — les performances et recommandations de modèles locaux évoluent trop vite pour l\'énoncer comme un fait figé. À la date de cette actualisation, un modèle à mélange d\'experts de la famille Qwen3 (par exemple une variante MoE de classe 30B) est souvent cité comme un point d\'équilibre pour les charges RAG grâce à sa longue fenêtre de contexte et son nombre efficace de paramètres actifs, mais vérifiez les benchmarks actuels avant de vous engager.',
+          'Il s\'agit de la recommandation de départ de PromptQuorum pour le RAG professionnel, pas d\'une affirmation permanente du « meilleur modèle » — les modèles locaux évoluent trop vite pour cela. PromptQuorum ne désigne ici aucun modèle unique comme le meilleur. La bibliothèque de modèles d\'Ollama (lue le 23 décembre 2026) liste des familles actuelles comme Qwen (par exemple qwen3.5 à 6,6–7,6 Go et qwen3.6 à 23 Go), Gemma 4 (6,6–9,5 Go) et gpt-oss (14 Go) ; choisissez une taille adaptée à votre RAM ou VRAM et testez-la sur vos propres documents.',
           'Pourquoi cette stack : traitement documentaire privé, inférence locale, aucune facturation obligatoire à l\'API par token, citations documentaires, stockage extensible, et une base de connaissances professionnelle qui reste sous votre contrôle.',
         ],
         affiliateLinks: [
@@ -1614,14 +1773,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       methodology: {
         id: 'methodology',
-        title: 'Comment nous évaluons ces outils RAG',
+        title: 'Comment PromptQuorum a évalué ces outils',
         content:
-          '**Cette page n\'a pas été construite à partir de tests de ces outils par PromptQuorum sur un corpus de documents de référence.** Elle est construite à partir de la documentation de chaque projet, de l\'activité de son dépôt GitHub et de comparatifs de fonctionnalités/fournisseurs publiés, clairement séparés ci-dessous afin que vous sachiez ce qui est confirmé et ce qui relève de l\'évaluation.',
+          '**Cette page n\'a pas été construite à partir de tests de ces outils par PromptQuorum sur un corpus de documents de référence.** Elle est construite à partir de la documentation de chaque projet, de ses fichiers LICENSE, de l\'activité de son dépôt GitHub et de comparatifs de fonctionnalités/fournisseurs publiés, lus le 23 décembre 2026 et clairement séparés ci-dessous afin que vous sachiez ce qui est confirmé et ce qui relève de l\'évaluation.',
         items: [
           '**Confirmé par le projet :** licence, types de documents pris en charge, runtimes LLM locaux pris en charge, et fonctionnalités phares — sourcé depuis la documentation et le dépôt propres à chaque outil.',
           '**Observations indépendantes (avis et comparatifs tiers, pas PromptQuorum) :** réputation générale pour la gestion de la structure documentaire, taille/activité de la communauté, et schémas de déploiement réels — recoupés à partir d\'articles indépendants et du changelog de chaque projet.',
           '**Évaluation PromptQuorum :** la grille d\'évaluation, les regroupements par catégorie, le cadrage achat/à éviter et les recommandations de l\'arbre de décision — le jugement éditorial de PromptQuorum appliqué aux spécifications confirmées et aux observations indépendantes ci-dessus, pas un nouveau benchmark pratique.',
-          'Nous évaluons les outils RAG professionnels sur : l\'accessibilité sans code, le support multi-utilisateurs/espaces de travail, la gestion des types et de la structure documentaire, la compatibilité LLM local, les conditions de licence, et l\'adéquation à un profil d\'acheteur précis plutôt qu\'un classement unique du « meilleur ».',
+          'PromptQuorum évalue les outils RAG professionnels sur : l\'accessibilité sans code, le support multi-utilisateurs/espaces de travail, la gestion des types et de la structure documentaire, la compatibilité LLM local, les conditions de licence, et l\'adéquation à un profil d\'acheteur précis plutôt qu\'un classement unique du « meilleur ».',
         ],
       },
       faq: {
@@ -1630,11 +1789,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quel est le meilleur outil RAG pour les documents professionnels ?',
-            a: 'Pour la plupart des équipes professionnelles : AnythingLLM — gratuit, local, sans code, multi-utilisateurs. Pour un travail documentaire dense avec tableaux et pages scannées : RAGFlow. Pour les déploiements strictement hors ligne : PrivateGPT. Voir le verdict rapide et l\'arbre de décision ci-dessus pour le détail complet par profil d\'acheteur.',
+            a: 'Pour la plupart des équipes professionnelles : AnythingLLM — gratuit, local, sans code, multi-utilisateurs dans sa version Docker. Pour un travail documentaire dense avec tableaux et pages scannées : RAGFlow. Pour des connecteurs vers les applications de travail avec droits d\'accès des sources : Onyx. Pour les développeurs qui veulent une couche API au-dessus de modèles locaux : PrivateGPT. Voir le verdict rapide et l\'arbre de décision ci-dessus pour le détail complet par profil d\'acheteur.',
           },
           {
             q: 'Les outils RAG fonctionnent-ils avec les documents SharePoint ?',
-            a: 'AnythingLLM prend en charge SharePoint comme source de données ; LlamaIndex dispose d\'un loader SharePoint à intégrer dans un pipeline sur mesure. PrivateGPT et une base vectorielle brute comme Chroma nécessitent un export manuel des documents avant ingestion.',
+            a: 'La couverture des connecteurs varie selon l\'outil ; consultez donc la documentation de chacun. D\'après son README, Onyx indexe le contenu de plus de 50 applications et récupère les droits d\'accès avec les données. PromptQuorum n\'a pas trouvé de connecteur SharePoint dans la documentation d\'AnythingLLM qu\'il a lue, et n\'a pas examiné les loaders de LlamaIndex pour cette page ; le README de PrivateGPT cite des connecteurs SharePoint pour Zylon, sa plateforme commerciale, pas pour PrivateGPT. Pour les outils sans connecteur, exportez les documents avant l\'ingestion.',
           },
           {
             q: 'Quel modèle d\'embedding utiliser pour des documents professionnels ?',
@@ -1642,15 +1801,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Combien de documents ces outils peuvent-ils gérer ?',
-            a: 'Cela dépend fortement de la base vectorielle utilisée en arrière-plan, pas seulement de l\'outil frontal — AnythingLLM et RAGFlow s\'adaptent bien avec Chroma, Qdrant ou Weaviate comme backends. La configuration par défaut de PrivateGPT convient mieux aux petites collections. Les pipelines sur mesure basés sur LlamaIndex peuvent monter en charge vers de très grands corpus selon la base vectorielle choisie.',
+            a: 'Cela dépend de la base vectorielle utilisée en arrière-plan et de la difficulté d\'analyse des documents, pas seulement de l\'outil frontal. PromptQuorum n\'a pas trouvé de limite de nombre de documents indiquée pour AnythingLLM, RAGFlow ou PrivateGPT ; testez donc avec un échantillon représentatif de votre propre corpus. Selon la documentation de RAGFlow, ses besoins en ressources dépendent du moteur documentaire, du volume de données, de la charge d\'analyse et de la concurrence. Les pipelines sur mesure basés sur LlamaIndex dépendent de la base vectorielle choisie.',
           },
           {
             q: 'Les outils RAG fonctionnent-ils avec les feuilles Excel ?',
-            a: 'AnythingLLM importe directement les fichiers XLSX. LlamaIndex dispose d\'un loader Excel pour les pipelines sur mesure. PrivateGPT gère nativement PDF/DOCX/TXT — Excel nécessite généralement une conversion préalable.',
+            a: 'Le README d\'AnythingLLM cite PDF, TXT, DOCX et d\'autres types de documents ; PromptQuorum n\'a pas trouvé la prise en charge de XLSX confirmée dans la documentation qu\'il a lue. Le README de PrivateGPT cite une analyse de CSV et de données tabulaires intégrée. Testez vos propres feuilles de calcul, ou exportez-les en CSV, avant de vous fier à un outil.',
           },
           {
             q: 'Quel LLM utiliser pour le RAG professionnel ?',
-            a: 'Un modèle local de taille moyenne, classe 14B–30B, via Ollama, est actuellement le point d\'équilibre pratique pour le RAG professionnel — bon suivi des instructions et contexte suffisant pour la récupération multi-documents. Avec 8 Go de VRAM, préférez un modèle plus petit, classe 7-8B. Considérez toute affirmation précise de « meilleur modèle » comme sensible au temps et vérifiez les benchmarks actuels avant de vous engager.',
+            a: 'Aucun modèle n\'est le meilleur pour toutes les configurations RAG professionnelles, et les modèles locaux évoluent vite. La bibliothèque de modèles d\'Ollama (lue le 23 décembre 2026) liste des familles actuelles comme Qwen (par exemple qwen3.5 à 6,6–7,6 Go et qwen3.6 à 23 Go), Gemma 4 (6,6–9,5 Go) et gpt-oss (14 Go). Choisissez une taille adaptée à votre RAM ou VRAM et testez-la sur vos propres documents avant de vous engager.',
           },
           {
             q: 'RAGFlow ou AnythingLLM — lequel choisir ?',
@@ -1670,7 +1829,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Combien coûte une configuration RAG professionnelle locale ?',
-            a: 'Le logiciel (AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex) est gratuit à auto-héberger ; les licences diffèrent (voir la colonne Licence du tableau comparatif), et Open WebUI et Dify ajoutent leurs propres conditions. Le matériel varie approximativement de 300-700 $ pour un déploiement solo/petite structure à 2 000-10 000 $+ pour une configuration multi-utilisateurs plus large — voir la section comparaison des coûts ci-dessus et le calculateur de coût associé pour un chiffre basé sur vos propres données.',
+            a: 'Le logiciel (AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex) peut être auto-hébergé sans frais de licence ; les licences diffèrent (voir la colonne Licence du tableau comparatif), et Open WebUI et Dify ajoutent leurs propres conditions. Prix hébergés lus le 23 décembre 2026 : AnythingLLM Cloud 50 ou 99 dollars US par mois ; Dify Cloud 590 ou 1 590 dollars US par espace de travail et par an. Le coût du matériel dépend de vos documents et de vos utilisateurs ; la documentation de RAGFlow recommande de démarrer à 16 Go de RAM. Voir la section coûts ci-dessus et le calculateur associé pour des chiffres basés sur votre propre configuration.',
+          },
+          {
+            q: 'Quels outils RAG gèrent l\'accès par utilisateur aux documents ?',
+            a: 'La version Docker d\'AnythingLLM propose un mode multi-utilisateurs avec droits par rôle (documentation d\'AnythingLLM, lue le 23 décembre 2026). D\'après son README, Onyx récupère les droits d\'accès des sources connectées avec les données. Le README de PrivateGPT indique que OAuth et les organisations ne sont pas disponibles. Les recommandations de la DSK sur le RAG (version 1.0, octobre 2025) demandent de traiter les restrictions d\'accès dans la base vectorielle et les documents de référence, car elles ne peuvent pas être contrôlées dans le LLM. Ceci est une information générale et ne constitue pas un conseil juridique.',
           },
         ],
       },
@@ -1705,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Quel est le meilleur outil RAG pour les documents professionnels ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Pour la plupart des équipes professionnelles : AnythingLLM — gratuit, local, sans code, multi-utilisateurs. Pour un travail documentaire dense avec tableaux et pages scannées : RAGFlow. Pour les déploiements strictement hors ligne : PrivateGPT.',
+            text: 'Pour la plupart des équipes professionnelles : AnythingLLM — gratuit, local, sans code, multi-utilisateurs dans sa version Docker. Pour un travail documentaire dense avec tableaux et pages scannées : RAGFlow. Pour des connecteurs vers les applications de travail avec droits d\'accès des sources : Onyx. Pour les développeurs qui veulent une couche API au-dessus de modèles locaux : PrivateGPT.',
           },
         },
         {
@@ -1713,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Les outils RAG fonctionnent-ils avec les documents SharePoint ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'AnythingLLM prend en charge SharePoint comme source de données ; LlamaIndex dispose d\'un loader SharePoint pour les pipelines sur mesure.',
+            text: 'La couverture des connecteurs varie selon l\'outil ; consultez donc la documentation de chacun. D\'après son README, Onyx indexe le contenu de plus de 50 applications et récupère les droits d\'accès avec les données. PromptQuorum n\'a pas trouvé de connecteur SharePoint dans la documentation d\'AnythingLLM qu\'il a lue. Pour les outils sans connecteur, exportez les documents avant l\'ingestion.',
           },
         },
         {
@@ -1732,29 +1895,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Non — l\'inférence locale est nécessaire mais pas suffisante. Vérifiez l\'absence de plugins appelant le cloud, de télémétrie, d\'appels externes d\'embedding/OCR, et la présence de contrôles d\'accès appropriés avant de considérer un déploiement comme privé. Ceci est une information générale et ne constitue pas un conseil juridique ; consultez votre DPO ou un conseil juridique pour les questions RGPD.',
           },
         },
+        {
+          '@type': 'Question',
+          name: 'Quels outils RAG gèrent l\'accès par utilisateur aux documents ?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'La version Docker d\'AnythingLLM propose un mode multi-utilisateurs avec droits par rôle. D\'après son README, Onyx récupère les droits d\'accès des sources connectées avec les données. Le README de PrivateGPT indique que OAuth et les organisations ne sont pas disponibles. Ceci est une information générale et ne constitue pas un conseil juridique.',
+          },
+        },
       ],
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
       name: 'Meilleurs outils RAG pour documents professionnels 2026',
-      numberOfItems: 6,
+      numberOfItems: 7,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'AnythingLLM', description: 'Meilleure plateforme RAG sans code pour équipes professionnelles' },
         { '@type': 'ListItem', position: 2, name: 'RAGFlow', description: 'Idéal pour documents complexes — tableaux, scans, citations' },
-        { '@type': 'ListItem', position: 3, name: 'PrivateGPT', description: 'Chat documentaire hors ligne mono-utilisateur le plus simple' },
+        { '@type': 'ListItem', position: 3, name: 'Onyx', description: 'Idéal pour les applications de travail connectées avec droits d\'accès des sources' },
         { '@type': 'ListItem', position: 4, name: 'Open WebUI', description: 'Meilleur ajout RAG pour utilisateurs Ollama existants' },
         { '@type': 'ListItem', position: 5, name: 'Dify', description: 'Idéal pour construire des applications IA où le RAG est un composant' },
         { '@type': 'ListItem', position: 6, name: 'LlamaIndex', description: 'Meilleur framework développeur pour pipelines RAG sur mesure' },
+        { '@type': 'ListItem', position: 7, name: 'PrivateGPT', description: 'Couche API auto-hébergée avec citations pour modèles locaux' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: 'Meilleurs outils RAG pour documents professionnels 2026 : IA locale et privée comparée',
-      description: 'Comparez AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify et LlamaIndex pour le RAG documentaire professionnel local en 2026, par catégorie et profil d\'acheteur.',
+      description: 'Comparez AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex et PrivateGPT pour le RAG documentaire professionnel local en 2026, par catégorie et profil d\'acheteur.',
       author: { '@type': 'Person', name: 'Hans Kuepper' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-rag-tools-for-business-documents-2026',
       inLanguage: 'fr',
       'proficiencyLevel': 'Intermediate',
@@ -1762,10 +1934,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   ja: {
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-19',
-    last_full_refresh: '2026-11-19',
-    next_seo_review_due: '2026-12-19',
-    last_seo_review: '2026-11-19',
+    next_refresh_due: '2027-01-22',
+    last_full_refresh: '2026-12-23',
+    next_seo_review_due: '2027-01-22',
+    last_seo_review: '2026-12-23',
     current_hardware_mentioned: ['Beelink EQ14', 'GMKtec G3 Plus', 'Minisforum UM890 Pro'],
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
@@ -1774,10 +1946,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'ビジネス文書向けベストRAGツール2026年版：ローカル・プライベートAI比較',
     seoTitle: 'ビジネス文書向けベストローカルRAGツール比較2026',
     intro:
-      'PDF、Wordファイル、Excel、契約書、社内ナレッジベース向けに、ベストなローカルRAGプラットフォームを比較します。Ollamaと連携するか、マルチユーザーに対応しているか、引用元を表示できるか、機密性の高いビジネスデータをクラウドに送らずに済むかを基準に評価します。本ガイドでは9つのツールを3つの実践的なカテゴリー（すぐに使えるアプリケーション、AIワークフロービルダー、開発者向けフレームワーク／インフラ）に分類し、ビジネスプロファイルごとに具体的な推奨を示し、実際にビジネス向けRAGスタックに必要なハードウェアを解説します。',
-    metaDescription: 'ビジネス文書向けRAGツール2026年版：AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndexをカテゴリー・用途・必要ハードウェア別に比較。',
-    twitterDescription: 'ビジネス文書向けベストなローカルRAGツール2026年版 — AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndexを購入プロファイル別に整理し、それぞれを支えるハードウェア構成も解説。',
-    readTime: '14分で読める',
+      'PDF、Wordファイル、Excel、契約書、社内ナレッジベース向けに、ベストなローカルRAGプラットフォームを比較します。Ollamaと連携するか、マルチユーザーに対応しているか、引用元を表示できるか、機密性の高いビジネスデータをクラウドに送らずに済むかを基準に評価します。本ガイドでは10のツールを3つの実践的なカテゴリー（すぐに使えるアプリケーション、AIワークフロービルダー、開発者向けフレームワーク／インフラ）に分類し、ビジネスプロファイルごとに具体的な推奨を示し、実際にビジネス向けRAGスタックに必要なハードウェアを解説します。',
+    metaDescription: 'ビジネス文書向けRAGツール比較：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndexをカテゴリー・ライセンス・権限管理・必要ハードウェア別に整理。',
+    twitterDescription: 'ビジネス文書向けRAGツール比較 — AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndex、PrivateGPTを購入プロファイル別に整理し、ライセンスとハードウェアも解説。',
+    readTime: '16分で読める',
     educationalLevel: 'Intermediate',
     audience: 'プライベートな文書Q&A向けにローカルRAGソフトウェアを選定するビジネスチームと開発者',
     primaryTerm: 'best rag tools for business documents',
@@ -1785,27 +1957,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ビジネス文書 RAGツール おすすめ',
       'ローカルRAG ソフトウェア 2026',
       'AnythingLLM RAGFlow 比較',
+      'RAGFlow AnythingLLM 違い',
       'ビジネス向け プライベートRAG',
       'RAGツール 比較',
       'ローカルRAG ハードウェア 要件',
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-23',
     leadAnswerBlock:
-      '**ほとんどのビジネスチームには、まずAnythingLLMがおすすめです（2026年）。PDF・Word・Excel・URLを扱え、Ollamaでローカル動作し、コーディング不要で複数ユーザーに対応します。** 公開資料とベンダー仕様に基づく評価で、実機テストではありません。→ [AnythingLLMを確認](https://anythingllm.com)',
+      '**PromptQuorumがドキュメントを読んだ限り、ほとんどのビジネスチームにはAnythingLLMが最有力です。無料で、Ollamaで完全ローカル動作が可能で、Docker版ならコーディング不要でマルチユーザーのワークスペースに対応します。** 2026年12月23日に読み取ったドキュメントに基づく評価で、実機テストではありません。→ [AnythingLLMを確認](https://anythingllm.com)',
     quickAnswerTop: {
       question: 'ビジネス文書向けに最適なRAGツールは何ですか？',
       answer:
-        'ほとんどのビジネスチームには：AnythingLLM（無料、ローカル、コーディング不要、マルチユーザーのワークスペース、Ollamaで動作）。表やスキャンページが多い文書中心のワークフローには：RAGFlow。厳格なオフライン／エアギャップ環境には：PrivateGPT。すでにOllamaを利用しており2つ目のアプリを増やしたくない場合は：Open WebUI。RAGを1つの要素とするAIアプリケーションを構築する場合は：Dify。パイプライン全体を自分で制御したい開発者には：LlamaIndex（Chroma、Qdrant、Weaviateなどのベクターデータベースと組み合わせる）。',
+        'ほとんどのビジネスチームには：AnythingLLM（無料、コーディング不要、Ollamaで動作、マルチユーザーはDocker版）。表やスキャンページが多い文書中心のワークフローには：RAGFlow。業務アプリとの連携と元アプリの権限の引き継ぎには：Onyx（README記載）。すでにOllamaを利用しており2つ目のアプリを増やしたくない場合は：Open WebUI。RAGを1つの要素とするAIアプリケーションを構築する場合は：Dify。パイプライン全体を自分で制御したい開発者には：LlamaIndex（Chroma、Qdrant、Weaviateなどのベクターデータベースと組み合わせる）、またはローカルのモデルサーバー上のAPI層としてPrivateGPT。',
       bullets: [
-        '総合ベスト：AnythingLLM — コーディング不要、マルチユーザー、ローカル、無料',
+        '総合ベスト：AnythingLLM — 無料、コーディング不要、ローカル。マルチユーザーにはDocker版が必要',
         '複雑な文書に最適：RAGFlow — 表、スキャン、引用元表示',
-        '厳格なプライバシーに最適：PrivateGPT — オフライン運用向けの設計。テレメトリ設定は要確認',
+        '業務アプリ連携に最適：Onyx — README記載で50以上のアプリケーション',
         'すでにOllamaを利用している場合に最適：Open WebUI',
         'AIアプリケーションのワークフローに最適：Dify — ビジュアルビルダー、エージェント',
-        '開発者向けベストフレームワーク：LlamaIndex — パイプライン全体を制御可能',
+        '開発者向けベストツール：LlamaIndex（フレームワーク）、PrivateGPT（API層）',
       ],
-      updatedDate: '2026-08',
     },
     snippetBlocks: [
       {
@@ -1840,6 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'RAGFlow', anchor: 'ragflow' },
       { label: 'PrivateGPT', anchor: 'privategpt' },
       { label: 'Open WebUI', anchor: 'open-webui' },
+      { label: 'Onyx', anchor: 'onyx' },
       { label: 'Dify', anchor: 'dify' },
       { label: 'LlamaIndex', anchor: 'llamaindex' },
       { label: 'ベクターデータベース', anchor: 'vector-databases' },
@@ -1847,11 +2020,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'ハードウェア要件', anchor: 'hardware-guide' },
       { label: 'ビジネスRAGでできること', anchor: 'use-cases' },
       { label: 'RAGが失敗するとき', anchor: 'when-rag-fails' },
+      { label: '自社文書でのパイロット', anchor: 'pilot' },
       { label: 'ローカルRAGは本当にプライベートか？', anchor: 'privacy-security' },
       { label: '多言語ビジネス文書とRAG', anchor: 'multilingual' },
       { label: 'ローカルとクラウドのコスト比較', anchor: 'cost-comparison' },
-      { label: '推奨スタック', anchor: 'recommended-stack' },
-      { label: '評価方法', anchor: 'methodology' },
+      { label: 'PromptQuorumの出発点スタック', anchor: 'recommended-stack' },
+      { label: 'PromptQuorumによる評価方法', anchor: 'methodology' },
       { label: 'よくある質問', anchor: 'faq' },
     ],
     sections: {
@@ -1859,18 +2033,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-verdict',
         title: 'クイック結論',
         highlight: true,
-        content: '購入プロファイルごとの推奨は1つずつ。2026年11月19日時点で各プロジェクト自身のドキュメントとGitHubの活動状況を確認したものであり、実機によるラボ比較ではありません。',
+        content: '購入プロファイルごとの推奨は1つずつ。2026年12月23日に読み取った各プロジェクト自身のドキュメントとGitHubの活動状況に基づくもので、実機によるラボ比較ではありません。',
         items: [
           '**総合ベスト：AnythingLLM。** 独自にRAGシステムを構築せずにプライベートな文書Q&Aを利用したいほとんどの企業に最適です。',
           '**複雑な文書に最適：RAGFlow。** シンプルさよりも、文書構造、表の抽出、検索精度が重要な場合に最適です。',
-          '**厳格なオフライン展開に最適：PrivateGPT。** 文書を厳密に管理されたエアギャップ環境内に留めることが優先事項の場合に最適です。',
+          '**業務アプリ連携に最適：Onyx。** 多数の連携アプリ（README記載で50以上）から回答を引き出し、元アプリの権限を尊重したい場合に最適です。',
           '**すでにOllamaを利用している場合に最適：Open WebUI。** 文書チャットのためだけに2つ目のフルアプリケーションを導入したくない場合に最適です。',
           '**AIアプリケーションのワークフローに最適：Dify。** RAGがより大規模なAIアプリケーションやエージェントワークフローの一要素に過ぎない場合に最適です。',
-          '**開発者向けベストフレームワーク：LlamaIndex。** 独自のカスタムRAGパイプラインを構築・制御したい場合に最適です。',
+          '**開発者向けベストツール：LlamaIndexとPrivateGPT。** 独自のカスタムRAGパイプラインを構築・制御するならLlamaIndex、ローカルの推論サーバー上で引用付きのAPI層が欲しいならPrivateGPTです。',
         ],
         affiliateLinks: [
           { label: 'AnythingLLMを確認する →', url: 'https://anythingllm.com', productName: 'AnythingLLM', productCategory: 'RAG software' },
           { label: 'RAGFlowを見る →', url: 'https://ragflow.io', productName: 'RAGFlow', productCategory: 'RAG software' },
+          { label: 'Onyxを確認する →', url: 'https://github.com/onyx-dot-app/onyx', productName: 'Onyx', productCategory: 'RAG software' },
           { label: '実行に適したミニPCを見る →', url: '/ja/local-llms/best-mini-pcs-local-llm', productName: 'Local RAG hardware', productCategory: 'Mini PC' },
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'PrivateGPTを確認する →' },
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Open WebUIを確認する →' },
@@ -1885,22 +2060,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PromptQuorumによる評価であり、各プロジェクト自身のドキュメント、GitHubの活動状況、ベンダーが公開する仕様に基づいています。実機によるラボベンチマークではありません。** スコアは、プライベートなビジネス文書Q&Aへの適合度を具体的に反映したものです。',
         columns: ['ツール', 'ノーコード', 'マルチユーザー', '文書処理', '最適な用途'],
         rows: [
-          { 'ツール': '[AnythingLLM](https://anythingllm.com)', 'ノーコード': 'あり', 'マルチユーザー': 'あり（ワークスペース）', '文書処理': '9/10', '最適な用途': 'ほとんどのビジネスチーム' },
+          { 'ツール': '[AnythingLLM](https://anythingllm.com)', 'ノーコード': 'あり', 'マルチユーザー': 'あり（Docker版）', '文書処理': '9/10', '最適な用途': 'ほとんどのビジネスチーム' },
           { 'ツール': '[RAGFlow](https://ragflow.io)', 'ノーコード': 'あり', 'マルチユーザー': 'あり', '文書処理': '9.5/10', '最適な用途': '表、スキャン、複雑なレイアウト' },
-          { 'ツール': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'ノーコード': '基本的なUI', 'マルチユーザー': 'なし', '文書処理': '7/10', '最適な用途': '厳格なオフライン／エアギャップ利用' },
+          { 'ツール': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'ノーコード': 'デモ用UIのみ', 'マルチユーザー': 'なし', '文書処理': '7/10', '最適な用途': '開発者向け：API層＋引用元表示' },
           { 'ツール': '[Open WebUI](https://openwebui.com)', 'ノーコード': 'あり', 'マルチユーザー': 'あり', '文書処理': '8/10', '最適な用途': '既存のOllamaユーザー' },
           { 'ツール': '[Dify](https://dify.ai)', 'ノーコード': 'あり（ビジュアルビルダー）', 'マルチユーザー': 'あり', '文書処理': '8/10', '最適な用途': 'AIアプリケーションワークフロー' },
           { 'ツール': '[LlamaIndex](https://www.llamaindex.ai)', 'ノーコード': 'なし（Python SDK）', 'マルチユーザー': 'カスタム', '文書処理': '9.5/10', '最適な用途': 'カスタム開発者パイプライン' },
         ],
-        note: 'これらのスコアはPromptQuorumの編集上の評価であり、公開されているドキュメントとGitHubプロジェクトの活動状況から導き出したものです（下記の「評価方法」を参照）。PromptQuorum自身がベンチマークコーパスに対してこれらのツールを実行した結果ではありません。',
+        note: 'これらのスコアはPromptQuorumの編集上の評価であり、公開されているドキュメントとGitHubプロジェクトの活動状況から導き出したものです（下記の「PromptQuorumによる評価方法」を参照）。PromptQuorum自身がベンチマークコーパスに対してこれらのツールを実行した結果ではありません。',
       },
       tldr: {
         id: 'tldr',
         isTldr: true,
         items: [
-          'PromptQuorumの評価では、AnythingLLMはビジネスチーム向けの有力なオールインワンRAGツールです — コーディング不要、マルチユーザー、Ollamaでローカル動作',
+          'PromptQuorumの評価では、AnythingLLMはビジネスチーム向けの有力なオールインワンRAGツールです — コーディング不要、Docker版でマルチユーザー、Ollamaでローカル動作',
           'RAGFlowは文書量の多い作業に最も強力な選択肢です — 表、スキャンページ、脚注、引用元重視の検索に対応',
-          'PrivateGPTは厳格なオフライン／エアギャップ・シングルユーザー展開に最もシンプルな選択肢です',
+          'Onyxは、ナレッジが多数の連携アプリに分散し、元アプリの権限を引き継ぎたいチームに向いています',
+          'PrivateGPT 1.0は開発者向けのAPI層であり、すぐに使えるチーム向けアプリケーションではありません。内蔵UIはデモ用です',
           'Open WebUIは、すでにOllamaを利用している場合に手持ちのインフラ上でRAGを拡張できます',
           'Difyはまったく異なる購入プロファイルです — 文書チャットだけでなく、AIアプリケーションとエージェントワークフローを構築します',
           'LlamaIndexは開発者にパイプライン全体の制御を与えます。Chroma、Qdrant、Weaviateなどのベクターデータベースと組み合わせて使用してください',
@@ -1911,29 +2087,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'disclosure',
         title: '開示事項',
         content:
-          'このページには製品・ソフトウェアへのリンクが含まれていますが、アフィリエイトリンクではありません。PromptQuorumは、AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndex、Chroma、Qdrant、Weaviateとの間に現時点でアフィリエイト関係はなく、このページ経由のクリックや購入から報酬を得ることはありません。推奨内容は、各プロジェクト自身のドキュメント、GitHubリポジトリの活動状況、公開されている機能比較に基づいており（2026年11月19日確認）、PromptQuorumがベンチマーク文書セットに対して実機テストを行った結果ではありません。',
+          'このページには製品・ソフトウェアへのリンクが含まれていますが、アフィリエイトリンクではありません。PromptQuorumは、AnythingLLM、RAGFlow、Onyx、PrivateGPT、Open WebUI、Dify、LlamaIndex、Chroma、Qdrant、Weaviateとの間に現時点でアフィリエイト関係はなく、このページ経由のクリックや購入から報酬を得ることはありません。推奨内容は、各プロジェクト自身のドキュメント、GitHubリポジトリの活動状況、公開されている機能比較に基づいており（2026年12月23日に読み取り）、PromptQuorumがベンチマーク文書セットに対して実機テストを行った結果ではありません。',
       },
       comparison: {
         id: 'comparison',
         title: 'RAGツール概要比較',
         content:
-          '**これら9つのツールはすべて同じ種類の製品ではありません。3つのカテゴリーに分類することで、購入の意思決定がはるかに明確になります。**',
+          '**これら10のツールはすべて同じ種類の製品ではありません。3つのカテゴリーに分類することで、購入の意思決定がはるかに明確になります。**',
         items: [
-          '**カテゴリーA — すぐに使えるRAGアプリケーション：** AnythingLLM、RAGFlow、PrivateGPT、Open WebUI。インストールして文書を指定するだけで、すぐに質問を開始できます。',
+          '**カテゴリーA — すぐに使えるRAGアプリケーション：** AnythingLLM、RAGFlow、Onyx、Open WebUI。インストールして文書を指定するだけで、すぐに質問を開始できます。',
           '**カテゴリーB — AIアプリケーションビルダー：** Dify（および類似のビジュアルワークフローツール）。RAGはより大きなアプリケーションやエージェントワークフローの中の1つのノードであり、製品全体ではありません。',
-          '**カテゴリーC — 開発者向けフレームワーク＆インフラ：** LlamaIndex（フレームワーク）、Chroma、Qdrant、Weaviate（ベクターデータベース）。これらを組み合わせて独自のカスタムパイプラインを構築します。',
+          '**カテゴリーC — 開発者向けフレームワーク＆インフラ：** LlamaIndex（フレームワーク）、PrivateGPT（API層）、Chroma、Qdrant、Weaviate（ベクターデータベース）。これらを組み合わせて独自のカスタムパイプラインを構築します。',
+          'ライセンス列は2026年12月23日に各プロジェクトのLICENSEファイルから読み取ったものです。標準ライセンスに条件を追加しているプロジェクトもあります。',
         ],
         columns: ['ツール', 'カテゴリー', 'ノーコードUI', 'マルチユーザー', 'ローカルLLM', 'ライセンス'],
         rows: [
-          { 'ツール': '[AnythingLLM](https://anythingllm.com)', 'カテゴリー': 'A — アプリケーション', 'ノーコードUI': 'あり', 'マルチユーザー': 'あり（ワークスペース）', 'ローカルLLM': 'Ollama, LM Studio', 'ライセンス': 'MIT' },
+          { 'ツール': '[AnythingLLM](https://anythingllm.com)', 'カテゴリー': 'A — アプリケーション', 'ノーコードUI': 'あり', 'マルチユーザー': 'あり（Docker版）', 'ローカルLLM': 'Ollama, LM Studio', 'ライセンス': 'MIT' },
           { 'ツール': '[RAGFlow](https://ragflow.io)', 'カテゴリー': 'A — アプリケーション', 'ノーコードUI': 'あり', 'マルチユーザー': 'あり', 'ローカルLLM': 'Ollamaほか', 'ライセンス': 'Apache 2.0' },
-          { 'ツール': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'カテゴリー': 'A — アプリケーション', 'ノーコードUI': '基本的なUI', 'マルチユーザー': 'なし', 'ローカルLLM': 'Ollama, llama.cpp', 'ライセンス': 'Apache 2.0' },
+          { 'ツール': '[Onyx](https://github.com/onyx-dot-app/onyx)', 'カテゴリー': 'A — アプリケーション', 'ノーコードUI': 'あり', 'マルチユーザー': 'あり', 'ローカルLLM': 'Ollama, vLLM, LiteLLMほか', 'ライセンス': 'MIT（eeフォルダは企業向け）' },
           { 'ツール': '[Open WebUI](https://openwebui.com)', 'カテゴリー': 'A — アプリケーション', 'ノーコードUI': 'あり', 'マルチユーザー': 'あり', 'ローカルLLM': 'Ollamaネイティブ', 'ライセンス': 'Open WebUI License（BSD-3＋ブランディング条項）' },
-          { 'ツール': '[Dify](https://dify.ai)', 'カテゴリー': 'B — アプリビルダー', 'ノーコードUI': 'あり（ビジュアル）', 'マルチユーザー': 'あり', 'ローカルLLM': 'Ollamaほか', 'ライセンス': 'Apache 2.0（一部）' },
+          { 'ツール': '[Dify](https://dify.ai)', 'カテゴリー': 'B — アプリビルダー', 'ノーコードUI': 'あり（ビジュアル）', 'マルチユーザー': 'あり', 'ローカルLLM': 'Ollamaほか', 'ライセンス': 'Apache 2.0（改変版、追加条件あり）' },
           { 'ツール': '[LlamaIndex](https://www.llamaindex.ai)', 'カテゴリー': 'C — フレームワーク', 'ノーコードUI': 'なし（Python SDK）', 'マルチユーザー': 'カスタム', 'ローカルLLM': 'Ollama, llama.cpp', 'ライセンス': 'MIT' },
+          { 'ツール': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'カテゴリー': 'C — API層', 'ノーコードUI': 'デモ用UIのみ', 'マルチユーザー': 'なし', 'ローカルLLM': 'Ollamaほか、OpenAI互換サーバー', 'ライセンス': 'Apache 2.0' },
           { 'ツール': '[Chroma](https://www.trychroma.com)', 'カテゴリー': 'C — ベクターDB', 'ノーコードUI': 'なし（API）', 'マルチユーザー': 'あり（サーバーモード）', 'ローカルLLM': 'N/A', 'ライセンス': 'Apache 2.0' },
           { 'ツール': '[Qdrant](https://qdrant.tech)', 'カテゴリー': 'C — ベクターDB', 'ノーコードUI': 'なし（API）', 'マルチユーザー': 'あり', 'ローカルLLM': 'N/A', 'ライセンス': 'Apache 2.0' },
-          { 'ツール': '[Weaviate](https://weaviate.io)', 'カテゴリー': 'C — ベクターDB', 'ノーコードUI': 'なし（API）', 'マルチユーザー': 'あり', 'ローカルLLM': 'N/A', 'ライセンス': 'BSD-3' },
+          { 'ツール': '[Weaviate](https://weaviate.io)', 'カテゴリー': 'C — ベクターDB', 'ノーコードUI': 'なし（API）', 'マルチユーザー': 'あり', 'ローカルLLM': 'N/A', 'ライセンス': 'BSD-3（wlフォルダは企業向け）' },
         ],
       },
       decisionTree: {
@@ -1943,24 +2121,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**社内PDFとチャットしたいだけ →** AnythingLLM',
           '**複雑な文書処理（表、スキャン、契約書）が必要 →** RAGFlow',
-          '**厳格なエアギャップ・オフライン展開が必要 →** PrivateGPT',
+          '**多数の業務アプリとその権限をまたいで回答させたい →** Onyx',
           '**すでにOllama／Open WebUIを利用している →** 2つ目のアプリをインストールする前にOpen WebUIを検討',
           '**チャットツールではなくAIアプリケーションを構築したい →** Dify',
-          '**独自のRAG製品を構築する開発者 →** LlamaIndex',
+          '**独自のRAG製品を構築する開発者 →** LlamaIndex、またはローカルのモデルサーバー上で引用付きのAPI層を使うPrivateGPT',
           '**カスタムスタック用のベクターデータベースが必要 →** Chroma（最もシンプル）、Qdrant（本番規模）、Weaviate（機能豊富）',
-          '**1～5ユーザー →** AnythingLLM。**5～50ユーザー →** AnythingLLMまたはOpen WebUI。**複雑な文書中心のワークフロー →** RAGFlow。',
+          '**1～5ユーザー →** AnythingLLM（複数ユーザーはDocker版）。**5～50ユーザー →** AnythingLLMまたはOpen WebUI。**複雑な文書中心のワークフロー →** RAGFlow。',
         ],
       },
       anythingllm: {
         id: 'anythingllm',
         title: 'AnythingLLM — コーディング不要のビジネスチームに最適',
         content:
-          'AnythingLLMは、非技術者でも操作できるブラウザベースのUIを備えたフルスタックRAGプラットフォームです。ワークスペース（部門、プロジェクト、クライアントごとに1つ）を作成し、文書をドロップして、すぐにチャットを開始できます。各ワークスペースは独自のベクターインデックスを保持するため、法務部門のNDAライブラリがエンジニアリング部門のアーキテクチャ文書と混ざることはありません。\n\nAnythingLLMはOllama、LM Studio、またはOpenAI互換の任意のAPIに接続できます。ローカル展開の場合、14B～30Bクラスの中規模ローカルモデル（下記「推奨スタック」の注記を参照）で、32～64GBのRAM予算内でほとんどのビジネス文書Q&Aに対応できます。有料のEnterprise版はSSO、監査ログ、カスタム埋め込みモデルを追加します。基本製品は無料でセルフホスト可能です。\n\n**インストール：** anythingllm.comからのDockerワンライナーまたはデスクトップアプリのダウンロード。コマンドライン設定は不要です。',
+          'AnythingLLMは、非技術者でも操作できるブラウザベースのUIを備えたフルスタックRAGプラットフォームです。ワークスペース（部門、プロジェクト、クライアントごとに1つ）を作成し、文書をドロップして、すぐにチャットを開始できます。マルチユーザーモードでは、管理者がどのユーザーにどのワークスペースと文書を見せるかを設定します。\n\nAnythingLLMはOllama、LM Studio、またはOpenAI互換の任意のAPIに接続できます。どの規模のモデルが動くかはRAMとVRAM次第です（下記「PromptQuorumの出発点スタック」の注記を参照）。公式ドキュメント（2026年12月23日に読み取り）は2つのエディションを区別しています。デスクトップアプリはシングルユーザーで、Docker版はユーザーごとのロールベース権限を持つマルチユーザーモードと、埋め込み可能なチャットウィジェットを追加します。AnythingLLMは無効にしない限り匿名のテレメトリを収集します。ホスティング版のAnythingLLM Cloudは月額50米ドル（自分のLLM APIキーを持ち込む）と月額99米ドル（72時間サポートSLA付き）で掲載されています（2026年12月23日に[anythingllm.com/cloud](https://anythingllm.com/cloud)で読み取り）。基本ソフトウェアはMITライセンスでセルフホスト可能です。\n\n**インストール：** Dockerまたはデスクトップアプリ（インストールドキュメントによる）。マルチユーザーモードにはDocker版が必要です。',
         affiliateLinks: [
           { productName: 'AnythingLLM', url: 'https://anythingllm.com', productCategory: 'software', label: 'AnythingLLMを確認する →' },
         ],
-        pros: ['コーディング不要', 'マルチユーザーのワークスペース', '25種類以上の文書形式に対応', 'デスクトップアプリとDockerの両方に対応', '組み込みエージェントツール（Web検索、SQL）', 'MCP対応 — ClaudeなどMCP対応システムと連携可能'],
-        cons: ['エンタープライズ機能（SSO、監査ログ）は有料プランが必要', '長文や特殊な構造の文書ではチャンク設定の調整が必要', '表やスキャン文書の抽出はRAGFlowより弱い'],
+        pros: ['コーディング不要', 'ロールベース権限付きのマルチユーザーワークスペース（Docker版）', 'PDF、TXT、DOCXなど複数の文書形式に対応（README記載）', 'デスクトップアプリとDockerの両方に対応', '組み込みエージェントツール（Web検索、SQL）', 'MCP対応 — ClaudeなどMCP対応システムと連携可能'],
+        cons: ['マルチユーザーモードとチャットウィジェットはDocker版のみで、デスクトップアプリはシングルユーザー', '匿名テレメトリは無効にしない限り収集される', '長文や特殊な構造の文書ではチャンク設定の調整が必要', '表やスキャン文書の抽出はRAGFlowより弱い'],
         verdict: 'エンジニアリングリソースをかけずに今すぐRAGを稼働させたい中小規模のビジネスチームに最適です。完全にカスタムな検索パイプライン、高度なエージェントオーケストレーション、重いスキャン文書の抽出が必要な場合は、代わりにRAGFlow、Dify、またはカスタムのLlamaIndex／ベクターデータベーススタックを検討してください。',
       },
       ragflow: {
@@ -1970,31 +2148,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**シンプルなテキストRAGは簡単です。しかしビジネス文書は常にシンプルなテキストとは限りません。契約書には表、脚注、見出し、スキャンページ、相互参照が含まれることがあり、まさにそこがRAGFlowの支援対象です。** RAGFlowは、深い文書理解を中心に据えたオープンソースのRAGエンジンです。レイアウトを認識するパーサーがPDFをフラットなテキストとして扱うのではなく、表、図、構造を抽出します。ビジュアルなWebインターフェース、GraphRAGスタイルのナレッジグラフ、エージェント的な推論モードも備えています。',
         items: [
           '最適な用途：契約書、財務報告書、表を含む技術仕様書、スキャン／OCR済み文書、引用元重視の検索ワークフロー。',
-          '直近の開発では、データセットレベルのナレッジ集約（wiki／グラフ／タイムライン形式の構造化）、表や図に対応したレイアウト認識OCRパーサー、多言語対応のステミング、エージェント的な検索深度を調整可能な「thinking modes」が追加されています。このプロジェクトは頻繁にリリースされるため、導入前にragflow.io自身の変更履歴で現在の機能セットを確認してください。',
+          '直近の開発では、データセットレベルのナレッジ集約（wiki／グラフ／タイムライン形式の構造化）、表や図に対応したレイアウト認識OCRパーサー、多言語対応のステミング、エージェント的な検索深度を調整可能な「thinking modes」が追加されています。このプロジェクトは頻繁にリリースされるため、導入前に[RAGFlowのGitHubリリース](https://github.com/infiniflow/ragflow/releases)で現在の機能セットを確認してください。',
+          'RAGFlowのドキュメント（2026年12月23日に読み取り）は、推奨される開始構成としてCPU 4コア、RAM 16GB、空きディスク50GBを挙げ、実際の要件はドキュメントエンジン、データ量、パース負荷、同時実行数によって変わると述べています。ローカルモデルには追加のリソースが必要で、チャットモデルと埋め込みモデルの設定が必要です。',
           'RAGFlowはベクターデータベースではなく、AnythingLLMと直接比較して評価すべきです。両者は同じ「すぐに使えるRAGアプリケーション」という購入判断で競合しています。',
         ],
         affiliateLinks: [
           { productName: 'RAGFlow', url: 'https://ragflow.io', productCategory: 'software', label: 'RAGFlowを確認する →' },
         ],
         pros: ['文書構造の抽出が強力（表、スキャン、レイアウト）', 'ビジュアルなWebインターフェース、コーディング不要', '活発な開発と頻繁なリリース', '複雑なコーパス向けのGraphRAGスタイルのナレッジ構造化'],
-        cons: ['シンプルな導入であればAnythingLLMより可動部分が多い', 'リリースの頻度が高いため、特定機能に依存する前に最新のドキュメント確認が必要'],
+        cons: ['シンプルな導入であればAnythingLLMより可動部分が多い。推奨開始構成はローカルモデルを除いてRAM 16GB', 'リリースの頻度が高いため、特定機能に依存する前に最新のドキュメント確認が必要'],
         verdict: '5分で始められることよりも、真に複雑なファイルでの抽出と検索精度が重要な場合に最適です。',
       },
       privategpt: {
         id: 'privategpt',
-        title: 'PrivateGPT — 最もシンプルなシングルユーザー・ローカル構成',
+        title: 'PrivateGPT — ローカルモデル向けのセルフホスト型API層',
         content:
-          'PrivateGPTは、個人ユーザーと厳密に管理された環境を対象としており、処理を自分のマシン上に留める設計の「PDFをアップロードしてチャットする」というシンプルな体験を提供します。オープンソース版は、文書の取り込み、ローカル埋め込み、ベクターストレージ、推論という全スタックを自己完結的に処理します。\n\nセットアップは、ホスティングされたサービスではなく、リポジトリをクローンしてローカルのインストール／起動シーケンスを実行することを前提としています。WebのUIはPDFとDOCXのアップロードに対応し、引用元表示機能も含まれているため、どの文書のどの箇所から各回答が生成されたかを確認できます。',
+          'PrivateGPT 1.0のREADME（2026年12月23日に読み取り）は、ローカルモデルを本番のAIアプリケーションに変えるオープンソースのAPI層と説明しています。モデル自体は実行せず、`OPENAI_API_BASE`の設定でOllamaなどOpenAI互換の任意の推論サーバーに接続します。\n\nREADMEは機能として、PDF・文書の取り込み、引用付きの検索、CSVと表形式データの分析、データベース照会、MCPなどを挙げています。内蔵のワークベンチUIでは文書をアップロードして引用付きで質問できますが、READMEはこのUIをデモ用でありコア製品ではないとし、開発者がAPIの上に自分のアプリケーションを構築することを想定しています。',
         items: [
-          '最適な用途：機密文書、オフライン／エアギャップ環境、法務や社内リサーチ業務、クラウド推論経路を一切望まない組織。',
-          '弱点：マルチユーザー対応がなく、AnythingLLMやRAGFlowよりUIが基本的です。主流のビジネスチームには扱いにくく、単一の厳密に管理された展開に向いています。',
+          '最適な用途：ローカルのモデルサーバーの前段に、引用付きのセルフホスト型文書APIを置きたく、ユーザーインターフェースは自分で構築する開発者や技術チーム。',
+          '弱点：READMEはOAuthと組織機能を非対応としており、チーム向けのマルチユーザー製品ではありません。LDAP／Active Directory、RBAC、SharePointとConfluenceのコネクター、切り離された（エアギャップ）運用は、READMEでは同じチームの別の商用プラットフォームZylonの機能として挙げられており、PrivateGPT自体の機能ではありません。',
         ],
         affiliateLinks: [
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'PrivateGPTを確認する →' },
         ],
-        pros: ['オフライン運用を想定した設計（テレメトリ設定はドキュメントで確認）', '引用元表示を標準搭載', '個人向けのシンプルなセットアップ', '小型ローカルモデルでも高速'],
-        cons: ['マルチユーザー非対応', 'AnythingLLM／RAGFlowより対応文書形式が少ない', 'UIは新しいアプリケーションカテゴリーのツールと比べると基本的'],
-        verdict: '弁護士、研究者、コンサルタントなどの個人プロフェッショナル、または単一の厳密に管理された展開に最適です。複数人でのビジネス導入には向きません。',
+        pros: ['Apache 2.0のオープンソース', '引用元表示を標準搭載', 'READMEによればCSVと表形式データの分析を内蔵', 'Ollamaを含むOpenAI互換の任意の推論サーバーと連携'],
+        cons: ['マルチユーザー非対応（OAuthと組織機能は非対応と記載）', '内蔵UIはデモ用で、チーム向けのインターフェースは自分で構築する必要がある', 'RBACやSharePointコネクターはPrivateGPTではなくZylonの機能'],
+        verdict: 'ローカルモデルの上に引用付きのAPI層が欲しい開発者に最適です。すぐに使えるインターフェースが必要な複数人のビジネス導入には向きません。',
       },
       openWebui: {
         id: 'open-webui',
@@ -2004,6 +2183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '最適な用途：すでにOllamaでローカルチャットを利用しており、2つ目のフルアプリケーションではなく、既存インフラに文書Q&Aを追加したいチーム。',
           'AnythingLLM対PrivateGPT対Open WebUIのより詳しい比較はPromptQuorum上にすでに存在します。ここで同じ分析を繰り返すのではなく、下記の関連記事を参照してください。',
+          'ライセンス（LICENSEファイル、2026年12月23日に読み取り）はBSD系に追加のブランディング条項を加えたものです。直近30日間のエンドユーザーが50人以下の場合、書面による許可がある場合、またはエンタープライズライセンスがある場合を除き、「Open WebUI」のブランディングを変更・削除できません。',
         ],
         affiliateLinks: [
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Open WebUIを確認する →' },
@@ -2012,6 +2192,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         cons: ['AnythingLLMやRAGFlowほどビジネス文書ワークフローに特化していない', 'ナレッジベースの権限／ワークスペース分離は、公開ドキュメントを見る限りAnythingLLMのワークスペースモデルほど成熟していないようです'],
         verdict: 'すでにOllamaがローカルAIの基盤になっており、維持管理するアプリケーションを増やさずにRAGを追加したい場合に最適です。',
       },
+      onyx: {
+        id: 'onyx',
+        title: 'Onyx — 連携する業務アプリと権限管理に最適',
+        content:
+          '**Onyxは業務アプリケーションに接続してコンテンツをインデックス化し、各ソースの権限を引き継ぎます。** README（2026年12月23日に読み取り）によれば、50以上のアプリケーションからナレッジをインデックス化し、メタデータと権限ごとデータを取り込みます。セルフホスト展開を提供し、Ollama、LiteLLM、vLLMなどのセルフホスト型LLMランタイムとホスティング型プロバイダーの両方に対応し、ドキュメントインデックス、データベース、処理を自己完結したサービス群の中で動かす、エアギャップ可能な展開も説明しています。',
+        items: [
+          '最適な用途：ナレッジが多数の連携アプリに分散しており、ファイルを手作業でアップロードするのではなく、各ユーザーが元アプリで見られる範囲に絞った回答を得たいチーム。',
+          'ライセンス：Community EditionはMITライセンスです。LICENSEファイル（2026年12月23日に読み取り）では、`ee`ディレクトリの外にMITライセンスが適用され、`ee`ディレクトリ内にはOnyx Enterprise Licenseが適用されます。',
+          'セットアップは複数コンテナ構成で、コネクターからデータを同期するバックグラウンドワーカーが動きます。デスクトップアプリより運用の手間がかかると見込んでください。',
+        ],
+        affiliateLinks: [
+          { productName: 'Onyx', url: 'https://github.com/onyx-dot-app/onyx', productCategory: 'software', label: 'Onyxを確認する →' },
+        ],
+        pros: ['README記載で50以上のアプリケーション用コネクター', 'データと一緒に元ソースの権限を取り込む', 'Ollama、LiteLLM、vLLMおよびホスティング型LLMプロバイダーと連携', 'MITライセンスのCommunity Edition'],
+        cons: ['AnythingLLMより可動部分が多い：複数のコンテナと同期ワーカー', 'エンタープライズライセンスのコードはeeディレクトリにある', 'コネクターの対応範囲と権限のマッピングはソースごとに異なるため、依存するコネクターは個別に検証が必要'],
+        verdict: 'ビジネスナレッジが多数の連携アプリに散らばっており、検索で元ソースの権限を守る必要がある場合に最適です。PDFフォルダだけならAnythingLLMより重い選択です。',
+      },
       dify: {
         id: 'dify',
         title: 'Dify — AIアプリケーション構築に最適なRAGプラットフォーム',
@@ -2019,7 +2216,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Difyは単なる文書チャットアプリではありません。エージェント、プロンプトエンジニアリング、モデルルーティングと並んで、RAG（ナレッジ検索ノード経由）が1つの構成要素となる、AIアプリケーションを構築するためのビジュアルワークフロープラットフォームです。** 典型的なDifyのRAGワークフローは次のようになります：ビジネス文書 → RAG検索 → LLM → ビジネスルール → 承認ワークフロー → メール／CRM／API。これは、単に500件のPDFとチャットしたいだけのユーザーとは異なる購入層です。',
         items: [
           '最適な用途：単なるQ&Aインターフェースではなく、文書検索を中心とした実際のアプリケーションを構築するチーム — 承認ワークフロー、社内文書に基づくカスタマーサポートエージェント、マルチステップの自動化など。',
-          'セルフホストはDify独自のライセンス（Apache 2.0ベース、追加条件あり）の下で無料です。Difyは、自社インフラを運用したくないチーム向けにホスティングされたクラウドプランも提供しています。',
+          'セルフホストはDify独自のライセンスの下で無料です。Apache 2.0に2つの条件が追加されています（LICENSEファイル、2026年12月23日に読み取り）。書面による許可なしにマルチテナントのサービス（1テナント＝1ワークスペース）を運用してはならず、フロントエンドのロゴと著作権表示を削除・変更してはなりません。',
+          'Difyは、自社インフラを運用したくないチーム向けにホスティングされたクラウドプランも提供しています。料金ページ（2026年12月23日に読み取り）には、Professionalがワークスペース1つにつき年額590米ドル（年払い、ナレッジ文書500件、ベクターストレージ5GB、メンバー3人）、Teamが年額1,590米ドル（メンバー50人）、無料のSandboxプランが掲載されています。',
           '実際のニーズが「PDFとチャットしたい」だけであれば、Difyは必要以上のプラットフォームです。代わりにAnythingLLMかRAGFlowを選び、要件がマルチステップのワークフローに拡大した時点でDifyを再検討してください。',
         ],
         affiliateLinks: [
@@ -2033,11 +2231,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llamaindex',
         title: 'LlamaIndex — 開発者向けベストRAGフレームワーク',
         content:
-          'LlamaIndexは、本番運用のRAGシステムを構築するために広く使われているPythonフレームワークです。AnythingLLMやRAGFlowと異なり、組み込みのUIはありません。その代わりに、データローダー、インデックスの種類（ベクターストア、ナレッジグラフ、サマリー）、クエリエンジン、エージェントワークフローといった組み合わせ可能な抽象化を提供します。これは「500件のPDFをアップロードしたい」ではなく「独自のRAGアプリケーションを構築したい」という購入層です。\n\nOllamaとの連携には、対応する`llama-index-llms-ollama`と埋め込みパッケージをインストールします。LlamaIndexはChroma、Qdrant、Weaviateをはじめ20種類以上のベクターストアをバックエンドとしてサポートし、チャンク戦略、メタデータフィルタリング、ハイブリッド検索も処理します。\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader\nfrom llama_index.llms.ollama import Ollama\n\nllm = Ollama(model="qwen3:14b", request_timeout=120)\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine(llm=llm)\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
+          'LlamaIndexは、本番運用のRAGシステムを構築するために広く使われているPythonフレームワークです。AnythingLLMやRAGFlowと異なり、組み込みのUIはありません。その代わりに、データローダー、インデックスの種類（ベクターストア、ナレッジグラフ、サマリー）、クエリエンジン、エージェントワークフローといった組み合わせ可能な抽象化を提供します。これは「500件のPDFをアップロードしたい」ではなく「独自のRAGアプリケーションを構築したい」という購入層です。\n\nOllamaとの連携には、`llama-index-llms-ollama`と`llama-index-embeddings-ollama`をインストールし、LLMと埋め込みモデルの両方を設定します。LlamaIndexドキュメントのローカルOllamaの例も同じ手順で、埋め込みモデルを未設定のままにするとクラウド側の既定値に切り替わる場合があります。LlamaIndexはChroma、Qdrant、Weaviateをはじめ多数のベクターストアをバックエンドとしてサポートし、チャンク戦略、メタデータフィルタリング、ハイブリッド検索も処理します。\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\nSettings.llm = Ollama(model="qwen3.5", request_timeout=120)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text", base_url="http://localhost:11434")\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine()\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
         affiliateLinks: [
           { productName: 'LlamaIndex', url: 'https://www.llamaindex.ai', productCategory: 'software', label: 'LlamaIndexを確認する →' },
         ],
-        pros: ['最大限のパイプライン柔軟性 — 取り込み、チャンク化、埋め込み、検索、再ランキング、評価まですべて制御可能', '主要なベクターデータベースすべてに対応', '大規模で活発なコミュニティ', 'エンタープライズサポートオプションのある本番グレード'],
+        pros: ['最大限のパイプライン柔軟性 — 取り込み、チャンク化、埋め込み、検索、再ランキング、評価まですべて制御可能', '多数のベクターデータベースに対応', '大規模で活発なコミュニティ', 'エンタープライズサポートオプションのある本番グレード'],
         cons: ['Pythonの知識が必要', '組み込みUIがなく、インターフェースは別途構築が必要', 'あらゆるターンキー型カテゴリーAツールより設定項目が多い'],
         verdict: 'チャンク化、検索、再ランキングをきめ細かく制御する必要がある、ドメイン特化型RAGアプリケーションを構築する開発チームに最適です。単体の製品としてではなく、ベクターデータベースと組み合わせて使用してください。',
       },
@@ -2046,9 +2244,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ベクターデータベース：インフラストラクチャ層',
         content: '**通常、ビジネスユーザーがベクターデータベースを直接「購入」することはありません。これはRAGアーキテクチャ内の一構成要素であり、LlamaIndexなどのフレームワークでカスタムスタックを構築する開発者が使うものであって、企業が直接導入する製品ではありません。**',
         items: [
-          '**Chroma** — シンプルで開発者向けのローカルRAGに最適。埋め込みを組み込み用にSQLiteへ保存するか、マルチクライアントアクセス向けにスタンドアロンサーバーとして稼働し、メタデータフィルタリングにも対応。無料でオープンソース。ホスティングされたインフラを求めるチーム向けにマネージドのChroma Cloudオプションも存在します。',
+          '**Chroma** — シンプルで開発者向けのローカルRAGに最適。埋め込みを組み込み用にSQLiteへ保存するか、マルチクライアントアクセス向けにスタンドアロンサーバーとして稼働し、メタデータフィルタリングにも対応。無料でオープンソース（Apache 2.0）。Chroma自身の2026年10月23日付の発表によると、同社はReplitに参画する契約に署名し、ホスティングサービスのChroma Cloudを以後60日で終了する予定で、オープンソースのChromaは継続します。マネージドプランではなくセルフホストを前提に計画してください。',
           '**Qdrant** — 大規模な本番展開でのパフォーマンスが必要な場合に最適。ドキュメント化されたRustベースのエンジンを持ち、セルフホストとマネージドの両方のオプションがあります。',
-          '**Weaviate** — 機能豊富なベクターインフラに最適で、組み込みのハイブリッド検索とモジュール式の統合を備えています。',
+          '**Weaviate** — 機能豊富なベクターインフラに最適で、組み込みのハイブリッド検索とモジュール式の統合を備えています。リポジトリはBSD-3ライセンスですが、`wl`ディレクトリにはWeaviate Licenseが適用されます。',
           'ビジネス側の購入者であって開発者ではない場合：ほぼ確実に、単体のベクターデータベースではなく、カテゴリーAのアプリケーション（AnythingLLM、RAGFlow）かカテゴリーBのビルダー（Dify）が必要です。',
         ],
       },
@@ -2081,6 +2279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '事業規模': 'エンタープライズ', '文書数': '100,000以上', 'RAM': '128GB以上', 'GPU': '24GB以上のVRAM', '推奨構成': '専用サーバー／マルチGPU' },
         ],
         items: [
+          '上の表はPromptQuorumの計画用の目安であり、ベンダーの仕様でも実測値でもありません。比較のため、RAGFlowのドキュメント（2026年12月23日に読み取り）はローカルモデルを除いた推奨の開始構成としてCPU 4コア、RAM 16GB、空きディスク50GBを挙げています。',
           '**手頃な価格のRAGサーバーが必要ですか？** [ローカルLLM向けベストミニPC](/ja/local-llms/best-mini-pcs-local-llm)をご覧ください。',
           '**より大きなモデルや同時接続ユーザーが多い場合のGPUアクセラレーションが必要ですか？** [ローカルLLM向けGPU購入ガイド](/ja/power-local-llm/best-gpu-buying-guide-local-llm-2026)をご覧ください。',
           '**完全なワークステーション構築が必要ですか？** [ローカルAIワークステーション構築ガイド](/ja/power-local-llm/local-ai-workstation-build-guide)をご覧ください。',
@@ -2120,6 +2319,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'LLMが検索されたコンテキストを誤解した、または過度に一般化した',
         ],
       },
+      pilot: {
+        id: 'pilot',
+        title: '自社の文書でRAGツールを試す手順',
+        content: '**自社のファイルで試すパイロットは、この記事を含むどの比較表よりも多くのことを教えてくれます。**',
+        items: [
+          '**タスクを1つに絞る。** 「サプライヤー契約への質問に答える」のように、「すべてを検索する」ではなく具体的に決めます。',
+          '**先に質問を書く。** 自社の文書から答えがすでにわかっている実際の質問を集めます。',
+          '**難しいファイルも入れる。** きれいなテキストだけでなく、スキャン、表、多言語ページ、非常に長いPDFを加えます。',
+          '**回答を引用元と照らして確認する。** 検索の誤りと、モデルの言い回しの誤りを別々に数えます。',
+          '**2人のユーザーで権限を試す。** 文書やワークスペースにアクセスできないユーザーの回答にそれが現れないことを確認します。',
+          '**ネットワークとテレメトリの設定を確認する。** 取り込みとチャットの間にツールが外部サービスを呼び出していないか確認します。',
+          '**同じ質問集で2つのツールを比べる。** 選ぶ前に、同じ文書と質問で比較します。',
+        ],
+      },
       privacySecurity: {
         id: 'privacy-security',
         title: 'ローカルRAGは本当にプライベートなのか？',
@@ -2127,6 +2340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'ローカル展開でも、次のような経路でデータが漏れる可能性があります：プラグインや統合機能が呼び出すクラウドAPI、ツールが標準搭載するテレメトリ、外部の埋め込みまたはOCRサービス、Web検索のツール呼び出し、リモートバックアップ、不適切に設定されたネットワークアクセスなど。',
           '機密性の高いビジネス展開では、以下を確認してください：データがローカルに留まっているか、埋め込みがローカルに留まっているか、LLM推論がローカルに留まっているか、不要な外部APIが呼び出されていないか、ワークスペース／コレクションごとにアクセス制御があるか、監査ログが利用可能か、ストレージが暗号化されているか、バックアップ／削除ポリシーが存在するか。',
+          'ドイツのデータ保護会議（DSK）は、RAG方式を使う生成AIシステムに関する指針を公表しています（バージョン1.0、2025年10月。[PDF](https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/orientierungshilfen/2025-DSK-OH_RAG.pdf)、2026年12月23日に読み取り、ドイツ語）。指針によれば、LLM自体ではどのユーザーがどの情報にアクセスできるかを制御できないため、ベクターデータベースの各領域と参照文書へのアクセスを権限・ロール設計で制限する必要があります。参照文書やベクターデータベース内の個人データには法的根拠が必要で、データ主体の権利（GDPR第15条以下）はプロンプト、出力、参照文書、ベクターデータベースに及びます。指針は個別事案ごとの評価を求めています。これは一般的な情報であり、法的助言ではありません。',
           '完全なチェックリストは[ローカルLLMセキュリティ＆プライバシーチェックリスト](/ja/local-llms/local-llm-security-privacy-checklist)を参照してください。',
         ],
         affiliateLinks: [
@@ -2142,11 +2356,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'コーパス': '英語のみ', '出発点': 'nomic-embed-text' },
           { 'コーパス': '英語＋ドイツ語／フランス語', '出発点': '多言語対応の埋め込みモデル' },
           { 'コーパス': 'ヨーロッパの多言語', '出発点': 'multilingual-e5-large' },
-          { 'コーパス': '中国語／日本語', '出発点': '採用前に多言語埋め込みをテストする' },
+          { 'コーパス': '中国語／日本語', '出発点': 'bge-m3かmultilingual-e5-large、自社ファイルで検証' },
           { 'コーパス': '混合されたグローバルコーパス', '出発点': '導入前に2～3個の埋め込みモデルをベンチマークする' },
         ],
         items: [
           'このテーブルを網羅的なものとして扱わず、最新の全体比較については[ローカル埋め込みモデルRAG向けベスト](/ja/power-local-llm/best-embedding-models-local-rag-2026)を参照してください。',
+          '日本語の例：Ruri v3のモデルカード（cl-nagoya、2026年12月23日に読み取り）は、最大8,192トークンの系列長を扱える日本語テキスト埋め込みモデルで、310mサイズのJMTEB平均スコアは77.24と説明しています。BGE-M3のモデルカードは100以上の言語と最大8,192トークンへの対応を記載しています。',
+          '韓国語の例：HuggingFace上のAllganizeのRAG-Evaluation-Dataset-KOは、金融・公共・医療・法律・商取引の5分野300行で、MITライセンスです。ツールを信頼する前に、韓国語テキストでの検索を試すために使えます。',
         ],
         affiliateLinks: [
           { label: '埋め込みモデルを比較する →', url: '/ja/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
@@ -2155,7 +2371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       costComparison: {
         id: 'cost-comparison',
         title: 'ローカルRAG対クラウドRAG：コスト比較',
-        content: '**あくまで大まかな計画目安であり、見積もりではありません。実際のコストは、文書量、ユーザー数、すでに適切なハードウェアを所有しているかどうかに大きく左右されます。**',
+        content: '**以下のベンダー公表価格は2026年12月23日に読み取ったものです。ハードウェアのコストは文書量、ユーザー数、すでに適切なハードウェアを所有しているかどうかに大きく左右されるため、このページではハードウェア価格を掲載しません。**',
         columns: ['ローカルRAG', 'クラウドRAG'],
         rows: [
           { 'ローカルRAG': '初期コストが高い（ハードウェア）', 'クラウドRAG': '初期コストが低い' },
@@ -2166,8 +2382,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'ローカルRAG': 'スケーリングはハードウェア依存', 'クラウドRAG': '一般的にスケーリングが容易' },
         ],
         items: [
-          '大まかな計画目安：個人／小規模事業 ≈ ハードウェア$300～700（ソフトウェアは無料／オープンソース）。部門展開 ≈ $700～2,000。大規模展開 ≈ $2,000～10,000以上（GPU、ストレージ、RAM、ユーザー数、冗長性の要件に応じて変動）。',
-          'これらの目安だけに頼らず、[ローカルAIコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)で自社の数値を計算してください。',
+          'ソフトウェア：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndexはライセンス料なしでセルフホストできます（比較表の条件に従う）。ホスティング版は2026年12月23日に読み取った時点で、AnythingLLM Cloudが月額50米ドル（自分のLLM APIキーを持ち込む）または月額99米ドル（72時間サポートSLA）、Dify CloudはProfessionalがワークスペース1つにつき年額590米ドル、Teamが年額1,590米ドルです。',
+          '[ローカルAIコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)で自社の数値を計算し、ハードウェアの選択肢は[ローカルLLM向けベストミニPC](/ja/local-llms/best-mini-pcs-local-llm)を参照してください。',
         ],
         affiliateLinks: [
           { label: 'ローカル対クラウドのコストを計算する →', url: '/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
@@ -2175,19 +2391,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       recommendedStack: {
         id: 'recommended-stack',
-        title: '推奨するローカルビジネスRAGスタック',
+        title: 'PromptQuorumの出発点スタック：ローカルビジネスRAG',
         content: '**これは特定の製品バンドルではなく、設定の目標値です。出発点として利用し、自社の文書量とユーザー数に応じて調整してください。**',
         columns: ['構成要素', '推奨'],
         rows: [
           { '構成要素': 'ソフトウェア', '推奨': 'AnythingLLM' },
-          { '構成要素': 'LLM', '推奨': 'Ollama経由の中規模ローカルモデル（14B～30Bクラス）' },
+          { '構成要素': 'LLM', '推奨': 'RAM/VRAMに合ったローカルモデル（Ollama経由）' },
           { '構成要素': '埋め込み', '推奨': 'nomic-embed-text（英語）または多言語モデル（上記参照）' },
           { '構成要素': 'ランタイム', '推奨': 'Ollama' },
-          { '構成要素': 'ハードウェア', '推奨': '32～64GB RAMのミニPCまたはワークステーション' },
+          { '構成要素': 'ハードウェア', '推奨': 'モデルとユーザー数に合ったRAMとVRAM' },
           { '構成要素': 'ストレージ', '推奨': '2TB NVMe' },
         ],
         items: [
-          'これはビジネスRAGに関するPromptQuorumの現時点での出発点としての推奨であり、恒久的な「最良モデル」の主張ではありません。ローカルモデルの性能や推奨は変化が速いため、それを固定的な事実として述べることはできません。この更新時点では、Qwen3ファミリーのMixture-of-Expertsモデル（例：30BクラスのMoEバリアント）が、長いコンテキストウィンドウと効率的な有効パラメータ数から、RAGワークロードの一般的なスイートスポットとしてよく挙げられていますが、採用前に最新のベンチマークを確認してください。',
+          'これはビジネスRAGに関するPromptQuorumの出発点としての推奨であり、恒久的な「最良モデル」の主張ではありません。ローカルモデルは変化が速いためです。PromptQuorumはここで単一のベストモデルを挙げません。Ollamaのモデルライブラリ（2026年12月23日に読み取り）には、Qwen（例：qwen3.5が6.6～7.6GB、qwen3.6が23GB）、Gemma 4（6.6～9.5GB）、gpt-oss（14GB）といった現行ファミリーが載っています。RAMまたはVRAMに収まるサイズを選び、自社の文書で試してください。',
           'このスタックを推奨する理由：プライベートな文書処理、ローカル推論、トークン単位の必須API課金なし、文書の引用元表示、拡張可能なストレージ、そして自社の管理下に留まるビジネスナレッジベース。',
         ],
         affiliateLinks: [
@@ -2197,14 +2413,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       methodology: {
         id: 'methodology',
-        title: 'これらのRAGツールをどのように評価しているか',
+        title: 'PromptQuorumによる評価方法',
         content:
-          '**このページは、PromptQuorumがベンチマーク文書コーパスに対してこれらのツールを実行した結果から作られたものではありません。** 各プロジェクト自身のドキュメント、GitHubリポジトリの活動状況、公開されている機能・ベンダー比較から作成されており、何が確認済みで何が評価によるものかを明確に区別しています。',
+          '**このページは、PromptQuorumがベンチマーク文書コーパスに対してこれらのツールを実行した結果から作られたものではありません。** 各プロジェクト自身のドキュメント、LICENSEファイル、GitHubリポジトリの活動状況、公開されている機能・ベンダー比較（2026年12月23日に読み取り）から作成されており、何が確認済みで何が評価によるものかを明確に区別しています。',
         items: [
           '**プロジェクトで確認済み：** ライセンス、対応する文書形式、対応するローカルLLMランタイム、主要機能 — 各ツール自身のドキュメントとリポジトリを情報源としています。',
           '**独立した観察（PromptQuorumではなく、サードパーティのレビューや比較）：** 文書構造の扱いに関する一般的な評判、コミュニティの規模／活動度、実際の導入パターン — 独立系のレビュー記事や各プロジェクトの変更履歴を相互参照しています。',
           '**PromptQuorumによる評価：** スコアカード、カテゴリー分類、採用／見送りの枠組み、決定木の推奨 — 確認済みの仕様と上記の独立した知見に対するPromptQuorumの編集上の判断であり、新たな実機ベンチマークではありません。',
-          'ビジネスRAGツールは次の観点で評価しています：ノーコードでの利用しやすさ、マルチユーザー／ワークスペース対応、文書形式・構造の扱い、ローカルLLMとの互換性、ライセンス条項、そして単一の「ベスト」ランキングではなく特定の購入プロファイルへの適合度。',
+          'PromptQuorumはビジネスRAGツールを次の観点で評価しています：ノーコードでの利用しやすさ、マルチユーザー／ワークスペース対応、文書形式・構造の扱い、ローカルLLMとの互換性、ライセンス条項、そして単一の「ベスト」ランキングではなく特定の購入プロファイルへの適合度。',
         ],
       },
       faq: {
@@ -2213,11 +2429,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ビジネス文書に最適なRAGツールは何ですか？',
-            a: 'ほとんどのビジネスチームには：AnythingLLM — 無料、ローカル、コーディング不要、マルチユーザー。表やスキャンページが多い文書中心の作業には：RAGFlow。厳格なオフライン展開には：PrivateGPT。購入プロファイル別の詳細な内訳は上記のクイック結論と決定木を参照してください。',
+            a: 'ほとんどのビジネスチームには：AnythingLLM — 無料、ローカル、コーディング不要、Docker版でマルチユーザー。表やスキャンページが多い文書中心の作業には：RAGFlow。元ソースの権限を引き継ぐ業務アプリ連携には：Onyx。ローカルモデルの上のAPI層が欲しい開発者には：PrivateGPT。購入プロファイル別の詳細な内訳は上記のクイック結論と決定木を参照してください。',
           },
           {
             q: 'RAGツールはSharePoint文書に対応していますか？',
-            a: 'AnythingLLMはSharePointをデータソースとして直接サポートしています。LlamaIndexにはカスタムパイプラインに組み込めるSharePointデータローダーがあります。PrivateGPTと単体のベクターデータベース（Chromaなど）は、取り込み前に手動での文書エクスポートが必要です。',
+            a: 'コネクターの対応範囲はツールごとに異なるため、各ツールの公式ドキュメントを確認してください。OnyxのREADMEは50以上のアプリケーションの内容をインデックス化し、データと一緒に権限も取り込むと説明しています。PromptQuorumが読んだAnythingLLMのドキュメントにはSharePointコネクターが見当たらず、LlamaIndexのデータローダーはこのページでは確認していません。PrivateGPTのREADMEがSharePointコネクターを挙げているのは商用プラットフォームZylonであり、PrivateGPTではありません。コネクターのないツールでは、取り込み前に文書をエクスポートしてください。',
           },
           {
             q: 'ビジネス文書にはどの埋め込みモデルを使うべきですか？',
@@ -2225,15 +2441,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'これらのツールはどれくらいの文書数を処理できますか？',
-            a: 'これはフロントエンドのツールだけでなく、ベクターデータベースのバックエンドに大きく依存します。AnythingLLMとRAGFlowはどちらも、Chroma、Qdrant、Weaviateをバックエンドとして良好にスケールします。PrivateGPTの標準構成は、より小規模なコレクションに適しています。LlamaIndexベースのカスタムパイプラインは、選択したベクターデータベース次第で非常に大規模なコーパスにもスケールできます。',
+            a: 'これはフロントエンドのツールだけでなく、ベクターデータベースのバックエンドと、文書のパースの難しさに左右されます。PromptQuorumは、AnythingLLM、RAGFlow、PrivateGPTについて文書数の上限が明記されたものを見つけていないため、自社コーパスの代表的なサンプルで試してください。RAGFlowのドキュメントによれば、リソース要件はドキュメントエンジン、データ量、パース負荷、同時実行数によって変わります。LlamaIndexベースのカスタムパイプラインは、選択したベクターデータベース次第です。',
           },
           {
             q: 'RAGツールはExcelスプレッドシートに対応していますか？',
-            a: 'AnythingLLMはXLSXファイルを直接取り込みます。LlamaIndexにはカスタムパイプライン向けのExcelデータローダーがあります。PrivateGPTはPDF／DOCX／TXTをネイティブに処理しますが、Excelは通常、事前の変換が必要です。',
+            a: 'AnythingLLMのREADMEはPDF、TXT、DOCXなどの文書形式を挙げています。PromptQuorumが読んだドキュメントでは、XLSXの扱いは確認できませんでした。PrivateGPTのREADMEはCSVと表形式データの分析を内蔵していると記載しています。どのツールでも、頼る前に自社のスプレッドシートで試すか、CSVにエクスポートしてください。',
           },
           {
             q: 'ビジネスRAGにはどのLLMを使うべきですか？',
-            a: 'Ollama経由の14B～30BクラスのミドルサイズのローカルモデルがビジネスRAGにおける現時点での実用的なスイートスポットです。指示追従性が高く、複数文書検索に十分なコンテキストがあります。VRAM 8GBの場合は、より小型の7～8Bクラスのモデルを使用してください。特定の「最良モデル」の主張は時間の経過とともに変化するため、採用前に最新のベンチマークを確認してください。',
+            a: 'すべてのビジネスRAG構成に最適な単一のモデルはなく、ローカルモデルは変化が速いです。Ollamaのモデルライブラリ（2026年12月23日に読み取り）には、Qwen（例：qwen3.5が6.6～7.6GB、qwen3.6が23GB）、Gemma 4（6.6～9.5GB）、gpt-oss（14GB）といった現行ファミリーが載っています。RAMまたはVRAMに収まるサイズを選び、採用前に自社の文書で試してください。',
           },
           {
             q: 'RAGFlowとAnythingLLM — どちらを選ぶべきですか？',
@@ -2253,7 +2469,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ローカルビジネスRAGの導入にはどれくらいの費用がかかりますか？',
-            a: 'ソフトウェア（AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndex）はセルフホストなら無料ですが、ライセンスは異なり（比較表のライセンス列を参照）、Open WebUIとDifyには独自の追加条件があります。ハードウェアは、個人／小規模展開ではおおよそ$300～700、大規模なマルチユーザー展開では$2,000～10,000以上の範囲です。詳しくは上記のコスト比較セクションと、自社の数値に基づいたリンク先のコスト計算ツールを参照してください。',
+            a: 'ソフトウェア（AnythingLLM、RAGFlow、Onyx、PrivateGPT、Open WebUI、Dify、LlamaIndex）はライセンス料なしでセルフホストできますが、ライセンスは異なり（比較表のライセンス列を参照）、Open WebUIとDifyには独自の追加条件があります。ホスティング版の価格は2026年12月23日に読み取った時点で、AnythingLLM Cloudが月額50または99米ドル、Dify Cloudがワークスペース1つにつき年額590または1,590米ドルです。ハードウェアのコストは文書とユーザー数次第で、RAGFlowのドキュメントはRAM 16GBからの開始を推奨しています。自社の構成での数値は、上記のコストのセクションとリンク先のコスト計算ツールを参照してください。',
+          },
+          {
+            q: 'ユーザーごとの文書アクセスに対応しているRAGツールはどれですか？',
+            a: 'AnythingLLMのDocker版には、ロールベース権限を持つマルチユーザーモードがあります（AnythingLLMドキュメント、2026年12月23日に読み取り）。OnyxのREADMEは、接続元の権限をデータと一緒に取り込むと説明しています。PrivateGPTのREADMEはOAuthと組織機能を非対応としています。DSKのRAG指針（バージョン1.0、2025年10月）は、LLM内では制御できないため、アクセス制限はベクターデータベースと参照文書で扱うよう求めています。これは一般的な情報であり、法的助言ではありません。',
           },
         ],
       },
@@ -2288,7 +2508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'ビジネス文書に最適なRAGツールは何ですか？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'ほとんどのビジネスチームには：AnythingLLM — 無料、ローカル、コーディング不要、マルチユーザー。表やスキャンページが多い文書中心の作業には：RAGFlow。厳格なオフライン展開には：PrivateGPT。',
+            text: 'ほとんどのビジネスチームには：AnythingLLM — 無料、ローカル、コーディング不要、Docker版でマルチユーザー。表やスキャンページが多い文書中心の作業には：RAGFlow。元ソースの権限を引き継ぐ業務アプリ連携には：Onyx。ローカルモデルの上のAPI層が欲しい開発者には：PrivateGPT。',
           },
         },
         {
@@ -2296,7 +2516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'RAGツールはSharePoint文書に対応していますか？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'AnythingLLMはSharePointをデータソースとして直接サポートしています。LlamaIndexにはカスタムパイプライン向けのSharePointデータローダーがあります。',
+            text: 'コネクターの対応範囲はツールごとに異なるため、各ツールの公式ドキュメントを確認してください。OnyxのREADMEは50以上のアプリケーションの内容をインデックス化し、データと一緒に権限も取り込むと説明しています。PromptQuorumが読んだAnythingLLMのドキュメントにはSharePointコネクターが見当たりませんでした。コネクターのないツールでは、取り込み前に文書をエクスポートしてください。',
           },
         },
         {
@@ -2315,29 +2535,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'いいえ — ローカル推論は必要条件であって十分条件ではありません。展開をプライベートとみなす前に、クラウド呼び出しを行うプラグイン、テレメトリ、外部の埋め込み／OCR呼び出し、適切なアクセス制御を確認してください。これは一般的な情報であり、法的助言ではありません。GDPRに関する事項は、データ保護責任者または法律専門家にご相談ください。',
           },
         },
+        {
+          '@type': 'Question',
+          name: 'ユーザーごとの文書アクセスに対応しているRAGツールはどれですか？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'AnythingLLMのDocker版には、ロールベース権限を持つマルチユーザーモードがあります。OnyxのREADMEは、接続元の権限をデータと一緒に取り込むと説明しています。PrivateGPTのREADMEはOAuthと組織機能を非対応としています。これは一般的な情報であり、法的助言ではありません。',
+          },
+        },
       ],
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
       name: 'ビジネス文書向けベストRAGツール2026年版',
-      numberOfItems: 6,
+      numberOfItems: 7,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'AnythingLLM', description: 'ビジネスチーム向けの最良のノーコードRAGプラットフォーム' },
         { '@type': 'ListItem', position: 2, name: 'RAGFlow', description: '複雑な文書に最適 — 表、スキャン、引用元表示' },
-        { '@type': 'ListItem', position: 3, name: 'PrivateGPT', description: '最もシンプルなシングルユーザー向けオフライン文書チャット' },
+        { '@type': 'ListItem', position: 3, name: 'Onyx', description: '連携する業務アプリと元ソースの権限管理に最適' },
         { '@type': 'ListItem', position: 4, name: 'Open WebUI', description: '既存のOllamaユーザー向けの最良のRAGアドオン' },
         { '@type': 'ListItem', position: 5, name: 'Dify', description: 'RAGが一構成要素となるAIアプリケーション構築に最適' },
         { '@type': 'ListItem', position: 6, name: 'LlamaIndex', description: 'カスタムRAGパイプライン向けの最良の開発者フレームワーク' },
+        { '@type': 'ListItem', position: 7, name: 'PrivateGPT', description: '引用付きでローカルモデルを使うセルフホスト型API層' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: 'ビジネス文書向けベストRAGツール2026年版：ローカル・プライベートAI比較',
-      description: 'AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndexを、カテゴリーと購入プロファイル別にローカルビジネス文書RAGとして2026年版で比較。',
+      description: 'AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndex、PrivateGPTを、カテゴリーと購入プロファイル別にローカルビジネス文書RAGとして2026年版で比較。',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-rag-tools-for-business-documents-2026',
       inLanguage: 'ja',
       'proficiencyLevel': 'Intermediate',
@@ -2345,10 +2574,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   zh: {
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-19',
-    last_full_refresh: '2026-11-19',
-    next_seo_review_due: '2026-12-19',
-    last_seo_review: '2026-11-19',
+    next_refresh_due: '2027-01-22',
+    last_full_refresh: '2026-12-23',
+    next_seo_review_due: '2027-01-22',
+    last_seo_review: '2026-12-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     heroImage: '/images/best-rag-tools-for-business-documents-2026-overview-hero-zh.webp',
@@ -2356,29 +2585,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026年商业文档最佳RAG工具：本地与私有AI工具对比',
     seoTitle: '2026年企业商业文档最佳本地RAG工具排名与对比',
     intro:
-      '对比适用于PDF、Word、Excel、合同和内部知识库的最佳本地RAG平台——哪些工具支持Ollama、支持多用户、提供引用来源，并让企业私有数据不出云端。本指南将九款工具归入三个真实类别（开箱即用应用、AI工作流构建平台、开发者框架/基础设施），针对每种企业画像给出具体推荐，并说明企业级RAG技术栈实际需要什么硬件。',
-    metaDescription: '2026年商业文档最佳RAG工具对比：AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndex按类别、使用场景与所需硬件全面比较。',
-    twitterDescription: '2026年商业文档本地RAG工具对比——AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndex，按买家画像分类，附对应硬件方案。',
-    readTime: '阅读约14分钟',
+      '对比适用于PDF、Word、Excel、合同和内部知识库的最佳本地RAG平台——哪些工具支持Ollama、支持多用户、提供引用来源，并让企业私有数据不出云端。本指南将十款工具归入三个真实类别（开箱即用应用、AI工作流构建平台、开发者框架/基础设施），针对每种企业画像给出具体推荐，并说明企业级RAG技术栈实际需要什么硬件。',
+    metaDescription: '商业文档RAG工具对比：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndex按类别、许可证、权限管理与所需硬件比较。',
+    twitterDescription: '商业文档RAG工具对比——AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndex和PrivateGPT，按买家画像分类，附许可证与硬件信息。',
+    readTime: '阅读约16分钟',
     educationalLevel: 'Intermediate',
     audience: '为私有文档问答选择本地RAG软件的企业团队与开发者',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-23',
     leadAnswerBlock:
-      '**2026年，大多数企业团队首推AnythingLLM：支持PDF、Word、Excel和网页链接，可通过Ollama本地运行，并提供无需编程的多用户工作区。** 依据官方文档和厂商规格，非实验室测试。→ [查看AnythingLLM](https://anythingllm.com)',
+      '**据PromptQuorum对官方文档的解读，大多数企业团队最适合AnythingLLM：免费，可通过Ollama完全本地运行，其Docker版本提供无需编程的多用户工作区。** 依据2026年12月23日读取的文档，非实验室测试。→ [查看AnythingLLM](https://anythingllm.com)',
     quickAnswerTop: {
       question: '商业文档最好用的RAG工具是哪个？',
       answer:
-        '对大多数企业团队而言：AnythingLLM（免费、本地、无代码、多用户工作区，支持Ollama）。对表格和扫描页面较多的文档密集型工作：RAGFlow。对严格离线/物理隔离环境：PrivateGPT。如果你已经在用Ollama、不想再装第二款应用做RAG：Open WebUI。要构建以RAG为一个组件的AI应用：Dify。需要完全掌控管道的开发者：LlamaIndex，搭配Chroma、Qdrant或Weaviate等向量数据库。',
+        '对大多数企业团队而言：AnythingLLM（免费、无代码、支持Ollama，多用户需Docker版本）。对表格和扫描页面较多的文档密集型工作：RAGFlow。需要连接办公应用并沿用来源权限：Onyx（据其README）。如果你已经在用Ollama、不想再装第二款应用做RAG：Open WebUI。要构建以RAG为一个组件的AI应用：Dify。需要完全掌控管道的开发者：LlamaIndex，搭配Chroma、Qdrant或Weaviate等向量数据库，或用PrivateGPT作为本地模型服务之上的API层。',
       bullets: [
-        '综合最佳：AnythingLLM——无代码、多用户、本地部署、免费',
+        '综合最佳：AnythingLLM——免费、无代码、本地部署；多用户需Docker版本',
         '复杂文档最佳：RAGFlow——表格、扫描件、引用来源',
-        '严格隐私首选：PrivateGPT——为离线运行设计，请核实其遥测设置',
+        '办公应用连接器最佳：Onyx——据其README支持50多个应用',
         '已用Ollama时最佳：Open WebUI',
         'AI应用工作流最佳：Dify——可视化构建器、智能体',
-        '开发者框架最佳：LlamaIndex——完全掌控管道',
+        '开发者工具最佳：LlamaIndex（框架）、PrivateGPT（API层）',
       ],
-      updatedDate: '2026-08',
     },
     snippetBlocks: [
       {
@@ -2413,6 +2641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'RAGFlow', anchor: 'ragflow' },
       { label: 'PrivateGPT', anchor: 'privategpt' },
       { label: 'Open WebUI', anchor: 'open-webui' },
+      { label: 'Onyx', anchor: 'onyx' },
       { label: 'Dify', anchor: 'dify' },
       { label: 'LlamaIndex', anchor: 'llamaindex' },
       { label: '向量数据库', anchor: 'vector-databases' },
@@ -2420,11 +2649,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '硬件要求', anchor: 'hardware-guide' },
       { label: '企业RAG实际能做什么', anchor: 'use-cases' },
       { label: 'RAG出错的原因', anchor: 'when-rag-fails' },
+      { label: '用自己的文档试点', anchor: 'pilot' },
       { label: '本地RAG真的私密吗？', anchor: 'privacy-security' },
       { label: '多语言商业文档', anchor: 'multilingual' },
       { label: '本地与云端成本对比', anchor: 'cost-comparison' },
-      { label: '我们推荐的技术栈', anchor: 'recommended-stack' },
-      { label: '我们如何评测', anchor: 'methodology' },
+      { label: 'PromptQuorum的起步技术栈', anchor: 'recommended-stack' },
+      { label: 'PromptQuorum如何评估这些工具', anchor: 'methodology' },
       { label: '常见问题', anchor: 'faq' },
     ],
     sections: {
@@ -2432,18 +2662,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-verdict',
         title: '快速结论',
         highlight: true,
-        content: '每种买家画像对应一个推荐，核对于2026年11月19日，依据各项目自身文档与GitHub活跃度——并非动手实验室对比测试。',
+        content: '每种买家画像对应一个推荐，依据2026年12月23日读取的各项目自身文档与GitHub活跃度——并非动手实验室对比测试。',
         items: [
           '**综合最佳：AnythingLLM。** 大多数希望无需从零搭建RAG系统即可实现私有文档问答的企业首选。',
           '**复杂文档最佳：RAGFlow。** 当文档结构、表格提取和检索质量比易用性更重要时的最佳选择。',
-          '**严格离线部署最佳：PrivateGPT。** 优先考虑将文档保留在严格受控、完全隔离网络环境中时的首选。',
+          '**办公应用连接器最佳：Onyx。** 希望答案来自众多已连接应用（据其README超过50个），并遵循来源应用权限时的首选。',
           '**已在使用Ollama时最佳：Open WebUI。** 不想为文档问答再安装第二款完整应用时的选择。',
           '**AI应用工作流最佳：Dify。** RAG只是更大AI应用或智能体工作流中一个环节时的选择。',
-          '**开发者框架最佳：LlamaIndex。** 想要自行构建并完全掌控定制RAG管道时的选择。',
+          '**开发者工具最佳：LlamaIndex与PrivateGPT。** 想自行构建并掌控定制RAG管道选LlamaIndex；想在本地推理服务之上获得带引用的API层选PrivateGPT。',
         ],
         affiliateLinks: [
           { label: '查看AnythingLLM →', url: 'https://anythingllm.com', productName: 'AnythingLLM', productCategory: 'RAG software' },
           { label: '了解RAGFlow →', url: 'https://ragflow.io', productName: 'RAGFlow', productCategory: 'RAG software' },
+          { label: '查看Onyx →', url: 'https://github.com/onyx-dot-app/onyx', productName: 'Onyx', productCategory: 'RAG software' },
           { label: '查看运行它的最佳迷你主机 →', url: '/zh/local-llms/best-mini-pcs-local-llm', productName: '本地RAG硬件', productCategory: 'Mini PC' },
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: '查看PrivateGPT →' },
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: '查看Open WebUI →' },
@@ -2458,22 +2689,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**PromptQuorum基于各项目自身文档、GitHub活跃度和厂商公开规格给出的评估——并非动手实验室基准测试。** 评分专门针对私有企业文档问答场景的适配度。',
         columns: ['工具', '无代码', '多用户', '文档处理能力', '最适合'],
         rows: [
-          { '工具': '[AnythingLLM](https://anythingllm.com)', '无代码': '是', '多用户': '是（工作区）', '文档处理能力': '9/10', '最适合': '大多数企业团队' },
+          { '工具': '[AnythingLLM](https://anythingllm.com)', '无代码': '是', '多用户': '是（Docker版本）', '文档处理能力': '9/10', '最适合': '大多数企业团队' },
           { '工具': '[RAGFlow](https://ragflow.io)', '无代码': '是', '多用户': '是', '文档处理能力': '9.5/10', '最适合': '表格、扫描件、复杂排版' },
-          { '工具': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', '无代码': '基础界面', '多用户': '否', '文档处理能力': '7/10', '最适合': '严格离线/隔离网络场景' },
+          { '工具': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', '无代码': '仅演示界面', '多用户': '否', '文档处理能力': '7/10', '最适合': '开发者：API层+引用' },
           { '工具': '[Open WebUI](https://openwebui.com)', '无代码': '是', '多用户': '是', '文档处理能力': '8/10', '最适合': '现有Ollama用户' },
           { '工具': '[Dify](https://dify.ai)', '无代码': '是（可视化构建器）', '多用户': '是', '文档处理能力': '8/10', '最适合': 'AI应用工作流' },
           { '工具': '[LlamaIndex](https://www.llamaindex.ai)', '无代码': '否（Python SDK）', '多用户': '自定义', '文档处理能力': '9.5/10', '最适合': '定制开发者管道' },
         ],
-        note: '以上评分是PromptQuorum基于公开文档和GitHub项目活跃度得出的编辑评估（详见下方"我们如何评测"）——并非PromptQuorum亲自将这些工具跑一遍基准语料库得出的结果。',
+        note: '以上评分是PromptQuorum基于公开文档和GitHub项目活跃度得出的编辑评估（详见下方"PromptQuorum如何评估这些工具"）——并非PromptQuorum亲自将这些工具跑一遍基准语料库得出的结果。',
       },
       tldr: {
         id: 'tldr',
         isTldr: true,
         items: [
-          '按PromptQuorum的评估，AnythingLLM是企业团队较强的一体化RAG工具——无需编程、支持多用户，本地运行于Ollama之上',
+          '按PromptQuorum的评估，AnythingLLM是企业团队较强的一体化RAG工具——无需编程、Docker模式支持多用户，本地运行于Ollama之上',
           'RAGFlow是文档密集型工作的最强选择——擅长表格、扫描页面、脚注和引用密集的检索',
-          'PrivateGPT是严格离线/单用户隔离部署场景中最简单的选择',
+          'Onyx适合知识分散在众多已连接应用、并希望沿用来源权限的团队',
+          'PrivateGPT 1.0是面向开发者的API层，而非开箱即用的团队应用；其内置界面只是演示',
           'Open WebUI可以扩展到你可能已经在运行的Ollama基础设施上',
           'Dify面向完全不同的买家画像——它构建的是AI应用和智能体工作流，而不只是文档问答',
           'LlamaIndex让开发者完全掌控管道；可搭配Chroma、Qdrant或Weaviate等向量数据库使用',
@@ -2484,29 +2716,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'disclosure',
         title: '信息披露',
         content:
-          '本页面包含产品和软件链接，但不是联盟营销链接。PromptQuorum目前与AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndex、Chroma、Qdrant或Weaviate均无联盟合作关系，本页面的点击或购买不会为PromptQuorum带来任何佣金。所有推荐均基于各项目自身文档、GitHub仓库活跃度和公开的功能对比，核对于2026年11月19日——并非PromptQuorum对基准文档集进行的动手测试结果。',
+          '本页面包含产品和软件链接，但不是联盟营销链接。PromptQuorum目前与AnythingLLM、RAGFlow、Onyx、PrivateGPT、Open WebUI、Dify、LlamaIndex、Chroma、Qdrant或Weaviate均无联盟合作关系，本页面的点击或购买不会为PromptQuorum带来任何佣金。所有推荐均基于各项目自身文档、GitHub仓库活跃度和公开的功能对比，读取于2026年12月23日——并非PromptQuorum对基准文档集进行的动手测试结果。',
       },
       comparison: {
         id: 'comparison',
         title: 'RAG工具速览',
         content:
-          '**这九款工具并非同一类产品——将它们归入三个类别能让选购决策清晰得多。**',
+          '**这十款工具并非同一类产品——将它们归入三个类别能让选购决策清晰得多。**',
         items: [
-          '**A类——开箱即用RAG应用：** AnythingLLM、RAGFlow、PrivateGPT、Open WebUI。安装、指向你的文档、即可开始提问。',
+          '**A类——开箱即用RAG应用：** AnythingLLM、RAGFlow、Onyx、Open WebUI。安装、指向你的文档、即可开始提问。',
           '**B类——AI应用构建平台：** Dify（以及类似的可视化工作流工具）。RAG只是更大应用或智能体工作流中的一个节点，而非整个产品。',
-          '**C类——开发者框架与基础设施：** LlamaIndex（框架）、Chroma、Qdrant、Weaviate（向量数据库）。你需要自行组装成定制管道。',
+          '**C类——开发者框架与基础设施：** LlamaIndex（框架）、PrivateGPT（API层）、Chroma、Qdrant、Weaviate（向量数据库）。你需要自行组装成定制管道。',
+          '许可证一列读取自各项目的LICENSE文件（2026年12月23日）；多个项目在标准许可证之上附加了条件。',
         ],
         columns: ['工具', '类别', '无代码界面', '多用户', '本地LLM', '许可证'],
         rows: [
-          { '工具': '[AnythingLLM](https://anythingllm.com)', '类别': 'A——应用', '无代码界面': '是', '多用户': '是（工作区）', '本地LLM': 'Ollama、LM Studio', '许可证': 'MIT' },
+          { '工具': '[AnythingLLM](https://anythingllm.com)', '类别': 'A——应用', '无代码界面': '是', '多用户': '是（Docker版本）', '本地LLM': 'Ollama、LM Studio', '许可证': 'MIT' },
           { '工具': '[RAGFlow](https://ragflow.io)', '类别': 'A——应用', '无代码界面': '是', '多用户': '是', '本地LLM': 'Ollama及其他', '许可证': 'Apache 2.0' },
-          { '工具': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', '类别': 'A——应用', '无代码界面': '基础界面', '多用户': '否', '本地LLM': 'Ollama、llama.cpp', '许可证': 'Apache 2.0' },
+          { '工具': '[Onyx](https://github.com/onyx-dot-app/onyx)', '类别': 'A——应用', '无代码界面': '是', '多用户': '是', '本地LLM': 'Ollama、vLLM、LiteLLM等', '许可证': 'MIT（ee目录含企业代码）' },
           { '工具': '[Open WebUI](https://openwebui.com)', '类别': 'A——应用', '无代码界面': '是', '多用户': '是', '本地LLM': 'Ollama原生', '许可证': 'Open WebUI License（BSD-3 + 品牌条款）' },
-          { '工具': '[Dify](https://dify.ai)', '类别': 'B——应用构建平台', '无代码界面': '是（可视化）', '多用户': '是', '本地LLM': 'Ollama及其他', '许可证': 'Apache 2.0（部分）' },
+          { '工具': '[Dify](https://dify.ai)', '类别': 'B——应用构建平台', '无代码界面': '是（可视化）', '多用户': '是', '本地LLM': 'Ollama及其他', '许可证': 'Apache 2.0（修改版，附加条件）' },
           { '工具': '[LlamaIndex](https://www.llamaindex.ai)', '类别': 'C——框架', '无代码界面': '否（Python SDK）', '多用户': '自定义', '本地LLM': 'Ollama、llama.cpp', '许可证': 'MIT' },
+          { '工具': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', '类别': 'C——API层', '无代码界面': '仅演示界面', '多用户': '否', '本地LLM': 'Ollama及其他OpenAI兼容服务', '许可证': 'Apache 2.0' },
           { '工具': '[Chroma](https://www.trychroma.com)', '类别': 'C——向量数据库', '无代码界面': '否（API）', '多用户': '是（服务器模式）', '本地LLM': '不适用', '许可证': 'Apache 2.0' },
           { '工具': '[Qdrant](https://qdrant.tech)', '类别': 'C——向量数据库', '无代码界面': '否（API）', '多用户': '是', '本地LLM': '不适用', '许可证': 'Apache 2.0' },
-          { '工具': '[Weaviate](https://weaviate.io)', '类别': 'C——向量数据库', '无代码界面': '否（API）', '多用户': '是', '本地LLM': '不适用', '许可证': 'BSD-3' },
+          { '工具': '[Weaviate](https://weaviate.io)', '类别': 'C——向量数据库', '无代码界面': '否（API）', '多用户': '是', '本地LLM': '不适用', '许可证': 'BSD-3（wl目录含企业代码）' },
         ],
       },
       decisionTree: {
@@ -2516,24 +2750,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**只想和公司PDF聊天 →** AnythingLLM',
           '**需要处理复杂文档（表格、扫描件、合同）→** RAGFlow',
-          '**需要严格的物理隔离离线部署 →** PrivateGPT',
+          '**需要跨众多办公应用检索，并沿用各自权限 →** Onyx',
           '**已经在用Ollama/Open WebUI →** 先用Open WebUI，再考虑装第二款应用',
           '**想构建AI应用，而不只是聊天工具 →** Dify',
-          '**是自建RAG产品的开发者 →** LlamaIndex',
+          '**是自建RAG产品的开发者 →** LlamaIndex，或在本地模型服务之上使用带引用的API层PrivateGPT',
           '**需要为定制技术栈选向量数据库 →** Chroma（最简单）、Qdrant（生产级规模）或Weaviate（功能最丰富）',
-          '**1–5名用户 →** AnythingLLM。**5–50名用户 →** AnythingLLM或Open WebUI。**复杂文档密集型工作流 →** RAGFlow。',
+          '**1–5名用户 →** AnythingLLM（多人使用需Docker版本）。**5–50名用户 →** AnythingLLM或Open WebUI。**复杂文档密集型工作流 →** RAGFlow。',
         ],
       },
       anythingllm: {
         id: 'anythingllm',
         title: 'AnythingLLM——无代码企业团队最佳选择',
         content:
-          'AnythingLLM提供一套完整的RAG平台，其基于浏览器的界面即使非技术用户也能操作。你可以创建工作区（每个部门、项目或客户对应一个），导入文档，然后开始对话。每个工作区维护独立的向量索引，因此法务部门的NDA文档库不会与工程部门的架构文档混在一起。\n\nAnythingLLM可连接Ollama、LM Studio或任何兼容OpenAI API的服务。对于本地部署，14B–30B级别的中型本地模型（见下方"我们推荐的技术栈"中的说明）在32–64 GB内存预算内即可处理大多数企业文档问答。付费的Enterprise版本增加了SSO单点登录、审计日志和自定义嵌入模型——基础产品免费且可自行托管。\n\n**安装方式：** 从anythingllm.com下载桌面应用，或使用一条Docker命令即可完成安装，无需命令行配置。',
+          'AnythingLLM提供一套完整的RAG平台，其基于浏览器的界面即使非技术用户也能操作。你可以创建工作区（每个部门、项目或客户对应一个），导入文档，然后开始对话。在多用户模式下，管理员设定哪些用户可以看到哪些工作区和文档。\n\nAnythingLLM可连接Ollama、LM Studio或任何兼容OpenAI API的服务；适用的模型规模取决于你的内存和显存（见下方"PromptQuorum的起步技术栈"中的说明）。其文档（2026年12月23日读取）区分两个版本：桌面应用为单用户，Docker版本增加了带按用户角色权限的多用户模式和可嵌入的聊天组件。AnythingLLM默认收集匿名遥测数据，除非你将其关闭。托管版AnythingLLM Cloud列为每月50美元（自带LLM API密钥）和每月99美元（含72小时支持SLA），2026年12月23日读取自[anythingllm.com/cloud](https://anythingllm.com/cloud)；基础软件采用MIT许可证，可自行托管。\n\n**安装方式：** Docker或桌面应用，见官方安装文档；多用户模式需要Docker版本。',
         affiliateLinks: [
           { productName: 'AnythingLLM', url: 'https://anythingllm.com', productCategory: 'software', label: '查看AnythingLLM →' },
         ],
-        pros: ['无需编程', '多用户工作区', '支持25种以上文档类型', '桌面应用+Docker两种安装方式', '内置智能体工具（网页搜索、SQL）', '支持MCP协议——可与Claude及其他MCP系统协作'],
-        cons: ['SSO、审计日志等企业功能需要付费方案', '长文档或结构特殊的文档需要手动调整分块设置', '表格/扫描文档提取能力弱于RAGFlow'],
+        pros: ['无需编程', '带角色权限的多用户工作区（Docker版本）', '支持PDF、TXT、DOCX等多种文档类型（据README）', '桌面应用+Docker两种安装方式', '内置智能体工具（网页搜索、SQL）', '支持MCP协议——可与Claude及其他MCP系统协作'],
+        cons: ['多用户模式和聊天组件仅限Docker版本，桌面应用为单用户', '匿名遥测默认收集，需自行关闭', '长文档或结构特殊的文档需要手动调整分块设置', '表格/扫描文档提取能力弱于RAGFlow'],
         verdict: '最适合希望今天就能用上RAG、且没有工程资源投入的中小企业团队。如果你需要完全定制的检索管道、复杂的智能体编排，或强大的扫描文档提取能力，请改用RAGFlow、Dify，或自建LlamaIndex/向量数据库技术栈。',
       },
       ragflow: {
@@ -2543,31 +2777,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**简单文本的RAG很容易做好。但商业文档往往并不简单——一份合同可能包含表格、脚注、页眉和交叉引用，也可能是扫描页面，而这恰恰是RAGFlow着力解决的问题。** RAGFlow是一款以深度文档理解为核心的开源RAG引擎——其版面感知解析器会提取表格、图表和结构信息，而不是把PDF当作纯文本处理，并提供可视化网页界面、GraphRAG风格的知识图谱和智能体式推理模式。RAGFlow由infiniflow开发，是一个源自中国的开源项目，拥有活跃的中文开发者社区。',
         items: [
           '最适合：合同、财务报告、带表格的技术规格书、扫描/OCR文档、引用密集型检索工作流。',
-          '近期开发新增了数据集级知识编译（wiki/图谱/时间线式结构化）、面向表格与图表的版面感知OCR解析器、多语言词干处理支持，以及可配置的智能体检索"思考模式"深度——由于该项目发布节奏很快，部署前请查看ragflow.io自己的更新日志以确认当前功能集。',
+          '近期开发新增了数据集级知识编译（wiki/图谱/时间线式结构化）、面向表格与图表的版面感知OCR解析器、多语言词干处理支持，以及可配置的智能体检索"思考模式"深度——由于该项目发布节奏很快，部署前请查看[RAGFlow的GitHub发布页](https://github.com/infiniflow/ragflow/releases)以确认当前功能集。',
+          'RAGFlow文档（2026年12月23日读取）给出的推荐起步配置为4个CPU核心、16 GB内存和50 GB可用磁盘，并说明实际需求取决于文档引擎、数据量、解析负载和并发；运行本地模型需要额外资源，还需配置聊天模型和嵌入模型。',
           'RAGFlow应该直接与AnythingLLM对比评估，而不是与向量数据库对比——它们争夺的是同一类"开箱即用RAG应用"的采购决策。',
         ],
         affiliateLinks: [
           { productName: 'RAGFlow', url: 'https://ragflow.io', productCategory: 'software', label: '查看RAGFlow →' },
         ],
         pros: ['文档结构提取能力强（表格、扫描件、版面）', '可视化网页界面，无需编程', '开发活跃、版本更新频繁', 'GraphRAG风格的知识结构化，适合复杂语料库'],
-        cons: ['相比AnythingLLM，简单部署时涉及的组件更多', '发布节奏快，使用具体功能前需核对最新文档'],
+        cons: ['相比AnythingLLM，简单部署时涉及的组件更多；推荐起步配置在运行任何本地模型之前就需要16 GB内存', '发布节奏快，使用具体功能前需核对最新文档'],
         verdict: '当真正复杂文件的文档提取质量和检索质量比五分钟快速上手更重要时，是最佳选择。',
       },
       privategpt: {
         id: 'privategpt',
-        title: 'PrivateGPT——最简单的单用户本地方案',
+        title: 'PrivateGPT——面向本地模型的自托管API层',
         content:
-          'PrivateGPT面向个人用户和严格受控环境，提供简单的"上传PDF即可对话"体验，设计目标是把处理保留在本机。开源版本自带完整技术栈：文档摄取、本地嵌入、向量存储和推理，全部自包含。\n\n其安装流程围绕克隆代码仓库、执行本地安装/启动命令展开，而非托管服务。Web界面支持上传PDF和DOCX文件，并内置来源引用，方便你核实每个答案具体来自哪段文档。',
+          'PrivateGPT 1.0的README（2026年12月23日读取）将其描述为把本地模型变成生产级AI应用的开源API层。它自身不运行模型：而是通过`OPENAI_API_BASE`设置连接任何兼容OpenAI的推理服务，例如Ollama。\n\nREADME列出的能力包括PDF与文档摄取、带引用的检索、CSV与表格数据分析、数据库查询和MCP。内置的工作台界面可上传文档并提问、返回带引用的答案，但README称该界面只是演示，而非核心产品，并期望开发者在API之上构建自己的应用。',
         items: [
-          '最适合：敏感文档、离线/物理隔离环境、法律或内部研究工作，以及明确不希望走任何云端推理路径的组织。',
-          '弱点：不支持多用户，界面也比AnythingLLM或RAGFlow更基础——对主流企业团队而言不够友好，更适合单一受控部署场景。',
+          '最适合：希望在本地模型服务之前放置带引用的自托管文档API、并自行构建用户界面的开发者和技术团队。',
+          '弱点：README将OAuth和组织功能标为不可用，因此它不是面向团队的多用户产品。LDAP/Active Directory、RBAC、SharePoint和Confluence连接器以及断网（物理隔离）运行，在README中属于同一团队的另一款商业平台Zylon，而不属于PrivateGPT本身。',
         ],
         affiliateLinks: [
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: '查看PrivateGPT →' },
         ],
-        pros: ['专为离线运行设计，请在文档中核实遥测设置', '内置来源引用', '个人用户安装简单', '搭配较小的本地模型速度快'],
-        cons: ['不支持多用户', '支持的文档类型少于AnythingLLM/RAGFlow', '界面比新一代应用类工具更基础'],
-        verdict: '最适合个人专业人士——律师、研究人员、顾问——或单一严格受控部署，而非面向多人的企业级上线。',
+        pros: ['Apache 2.0开源许可证', '内置来源引用', '据README内置CSV与表格数据分析', '兼容包括Ollama在内的任何OpenAI兼容推理服务'],
+        cons: ['不支持多用户（OAuth和组织功能标为不可用）', '内置界面只是演示，团队界面需要自行构建', 'RBAC和SharePoint连接器属于Zylon，而非PrivateGPT'],
+        verdict: '最适合希望在本地模型之上获得带引用API层的开发者，而不适合需要开箱即用界面的多人企业级上线。',
       },
       openWebui: {
         id: 'open-webui',
@@ -2577,6 +2812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '最适合：已经在用Ollama做本地对话、希望在现有基础设施上增加文档问答、而不是再部署一套完整应用的团队。',
           'PromptQuorum已发布AnythingLLM、PrivateGPT与Open WebUI的深度对比，详见下方相关阅读，此处不再重复展开。',
+          '其许可证（LICENSE文件，2026年12月23日读取）为BSD风格并附加品牌条款：除非在任意连续30天内终端用户不超过50人、获得书面许可或持有企业许可证，否则不得修改或移除"Open WebUI"品牌标识。',
         ],
         affiliateLinks: [
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: '查看Open WebUI →' },
@@ -2585,6 +2821,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         cons: ['相比AnythingLLM或RAGFlow，并非专为企业文档工作流打造', '知识库权限/工作区隔离机制根据公开文档，似乎不如AnythingLLM的工作区模型成熟'],
         verdict: '如果Ollama已经是你的本地AI基础设施，且你希望在不新增第二款应用维护成本的情况下获得RAG能力，这是最佳选择。',
       },
+      onyx: {
+        id: 'onyx',
+        title: 'Onyx——连接办公应用并沿用权限的最佳选择',
+        content:
+          '**Onyx连接办公应用、为其内容建立索引，并沿用各来源的权限。** 其README（2026年12月23日读取）称，它为50多个应用的知识建立索引，连同元数据和权限一并拉取数据，提供自托管部署，可配合Ollama、LiteLLM、vLLM等自托管LLM运行时以及托管服务商使用，并描述了可断网（air-gapped）的部署：文档索引、数据库和处理都运行在一组自包含的服务中。',
+        items: [
+          '最适合：知识分散在众多已连接应用中、希望答案按每位用户在来源应用中可见的范围过滤，而不是手动上传文件的团队。',
+          '许可证：社区版采用MIT许可证；LICENSE文件（2026年12月23日读取）规定`ee`目录之外适用MIT许可证，`ee`目录内适用Onyx Enterprise License。',
+          '部署由多个容器组成，后台工作进程负责从连接器同步数据，运维工作量会高于桌面应用。',
+        ],
+        affiliateLinks: [
+          { productName: 'Onyx', url: 'https://github.com/onyx-dot-app/onyx', productCategory: 'software', label: '查看Onyx →' },
+        ],
+        pros: ['据README提供50多个应用的连接器', '连同数据一起拉取来源权限', '兼容Ollama、LiteLLM、vLLM及托管LLM服务商', '社区版采用MIT许可证'],
+        cons: ['比AnythingLLM组件更多：多个容器和同步工作进程', '企业许可证的代码位于ee目录', '连接器覆盖范围和权限映射因来源而异，请逐一测试你依赖的连接器'],
+        verdict: '当企业知识分散在众多已连接应用、且检索必须遵循来源权限时是最佳选择；对于一个PDF文件夹而言，比AnythingLLM更重。',
+      },
       dify: {
         id: 'dify',
         title: 'Dify——构建AI应用的最佳RAG平台',
@@ -2592,7 +2845,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dify不只是又一款文档对话应用——它是用于构建AI应用的可视化工作流平台，其中RAG（通过知识检索节点）只是与智能体、提示词工程、模型路由并列的一个组件。** 典型的Dify RAG工作流是这样的：商业文档→RAG检索→LLM→业务规则→审批流程→邮件/CRM/API。这与只想和500份PDF聊天的用户是完全不同的买家画像。',
         items: [
           '最适合：围绕文档检索构建实际应用的团队——审批流程、基于内部文档的客服智能体，或多步骤自动化——而不只是一个问答界面。',
-          '自行托管在Dify自有许可证（基于Apache 2.0，附加条件）下免费；Dify也提供托管云服务方案，适合不想自行运维基础设施的团队。',
+          '自行托管在Dify自有许可证下免费：Apache 2.0并附加两项条件（LICENSE文件，2026年12月23日读取）。未经书面授权，不得运营多租户服务（一个租户对应一个工作区），也不得移除或修改前端中的标志和版权信息。',
+          'Dify也提供托管云服务方案，适合不想自行运维基础设施的团队。其定价页（2026年12月23日读取）列出：Professional为每工作区每年590美元（按年计费；500份知识文档、5 GB向量存储、3名成员），Team为每工作区每年1,590美元（50名成员），另有免费的Sandbox方案。',
           '如果你的实际需求就是"和我的PDF聊天"，Dify对你来说功能过剩——请改选AnythingLLM或RAGFlow，等需求发展成多步骤工作流时再考虑Dify。',
         ],
         affiliateLinks: [
@@ -2606,11 +2860,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llamaindex',
         title: 'LlamaIndex——开发者最佳RAG框架',
         content:
-          'LlamaIndex是一款被广泛使用的Python框架，用于构建生产级RAG系统。与AnythingLLM或RAGFlow不同，它没有内置界面——而是提供可组合的抽象层：数据加载器、索引类型（向量存储、知识图谱、摘要）、查询引擎和智能体工作流。这是"我要自己构建RAG应用"的买家画像，而不是"我要上传500份PDF"。\n\n若要接入Ollama，安装对应的`llama-index-llms-ollama`和嵌入模型包即可。LlamaIndex支持Chroma、Qdrant、Weaviate及20多种其他向量存储作为后端，并处理分块策略、元数据过滤和混合搜索。\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader\nfrom llama_index.llms.ollama import Ollama\n\nllm = Ollama(model="qwen3:14b", request_timeout=120)\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine(llm=llm)\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
+          'LlamaIndex是一款被广泛使用的Python框架，用于构建生产级RAG系统。与AnythingLLM或RAGFlow不同，它没有内置界面——而是提供可组合的抽象层：数据加载器、索引类型（向量存储、知识图谱、摘要）、查询引擎和智能体工作流。这是"我要自己构建RAG应用"的买家画像，而不是"我要上传500份PDF"。\n\n若要接入Ollama，安装`llama-index-llms-ollama`和`llama-index-embeddings-ollama`，并同时设置LLM和嵌入模型；LlamaIndex文档中的本地Ollama示例也是这样做的，如果不设置嵌入模型，可能回退到云端默认值。LlamaIndex支持Chroma、Qdrant、Weaviate及众多其他向量存储作为后端，并处理分块策略、元数据过滤和混合搜索。\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\nSettings.llm = Ollama(model="qwen3.5", request_timeout=120)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text", base_url="http://localhost:11434")\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine()\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
         affiliateLinks: [
           { productName: 'LlamaIndex', url: 'https://www.llamaindex.ai', productCategory: 'software', label: '查看LlamaIndex →' },
         ],
-        pros: ['管道灵活性最高——摄取、分块、嵌入、检索、重排序、评估均可控制', '支持所有主流向量数据库', '社区规模大且活跃', '生产级可用，提供企业支持选项'],
+        pros: ['管道灵活性最高——摄取、分块、嵌入、检索、重排序、评估均可控制', '支持众多向量数据库', '社区规模大且活跃', '生产级可用，提供企业支持选项'],
         cons: ['需要Python知识', '没有内置界面——需要自行搭建', '相比任何开箱即用的A类工具，配置更复杂'],
         verdict: '最适合需要对分块、检索和重排序进行精细控制、构建特定领域RAG应用的开发团队——需搭配向量数据库使用，而非作为独立产品。',
       },
@@ -2619,9 +2873,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '向量数据库：基础设施层',
         content: '**通常企业用户不会直接"购买"向量数据库——它是RAG架构中的一个组件，供使用LlamaIndex等框架自建技术栈的开发者使用，而不是企业直接安装的产品。**',
         items: [
-          '**Chroma**——最适合简单、面向开发者的本地RAG。可将嵌入向量存储在SQLite中供嵌入式使用，也可作为独立服务器运行以支持多客户端访问；支持元数据过滤。免费开源，也有托管的Chroma Cloud方案可供需要托管基础设施的团队使用。',
+          '**Chroma**——最适合简单、面向开发者的本地RAG。可将嵌入向量存储在SQLite中供嵌入式使用，也可作为独立服务器运行以支持多客户端访问；支持元数据过滤。免费开源（Apache 2.0）。据Chroma 2026年10月23日的官方公告，公司已签署加入Replit的协议，将在随后60天内关停托管服务Chroma Cloud，开源版Chroma将继续；请按自托管而非托管方案来规划。',
           '**Qdrant**——最适合需要大规模生产性能的部署，拥有文档完备的Rust引擎，同时提供自托管和托管两种方案。',
-          '**Weaviate**——最适合功能丰富的向量基础设施，内置混合搜索和模块化集成。',
+          '**Weaviate**——最适合功能丰富的向量基础设施，内置混合搜索和模块化集成。其代码仓库采用BSD-3许可证，但`wl`目录适用Weaviate License。',
           '如果你是企业买家而非开发者：你几乎肯定需要的是A类应用（AnythingLLM、RAGFlow）或B类构建平台（Dify），而不是独立的向量数据库。',
         ],
       },
@@ -2654,6 +2908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '企业规模': '企业级', '文档量': '100K+', '内存': '128 GB+', 'GPU': '24 GB+显存', '建议配置': '专用服务器/多GPU' },
         ],
         items: [
+          '上表是PromptQuorum的规划估算，不是厂商规格，也不是实测值。作为对照，RAGFlow文档（2026年12月23日读取）给出的推荐起步配置为4个CPU核心、16 GB内存和50 GB可用磁盘，且未计入任何本地模型。',
           '**想要一台经济实惠的RAG服务器？** 参见[本地LLM最佳迷你主机推荐](/zh/local-llms/best-mini-pcs-local-llm)。',
           '**需要为更大模型或更多并发用户提供GPU加速？** 参见[本地LLM最佳GPU购买指南](/zh/power-local-llm/best-gpu-buying-guide-local-llm-2026)。',
           '**需要完整的工作站构建方案？** 参见[本地AI工作站构建指南](/zh/power-local-llm/local-ai-workstation-build-guide)。',
@@ -2693,6 +2948,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'LLM对检索到的上下文理解有误或过度概括',
         ],
       },
+      pilot: {
+        id: 'pilot',
+        title: '如何用你自己的文档试用RAG工具',
+        content: '**用你自己的文件做一次试点，比任何对比表（包括本页）都更能说明问题。**',
+        items: [
+          '**只选一项任务。** 例如"回答关于供应商合同的问题"，而不是"检索一切"。',
+          '**先写好问题。** 收集你已经从自己的文档中知道答案的真实问题。',
+          '**加入难处理的文件。** 加入扫描件、表格、多语言页面和超长PDF，而不只是干净的文本。',
+          '**对照引用检查每个答案。** 把检索错误和模型措辞错误分开统计。',
+          '**用两个用户测试权限。** 确认无权访问某份文档或工作区的用户在答案中永远看不到它。',
+          '**检查网络和遥测设置。** 确认工具在摄取和对话期间是否调用了外部服务。',
+          '**让两款工具跑同一组题目。** 在做决定之前，用相同的文档和问题进行对比。',
+        ],
+      },
       privacySecurity: {
         id: 'privacy-security',
         title: '本地RAG真的私密吗？',
@@ -2700,6 +2969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '本地部署仍可能通过以下途径暴露数据：插件或集成调用的云端API、工具默认启用的遥测、外部嵌入或OCR服务、网页搜索工具调用、远程备份，或配置不当的网络访问权限。',
           '对于敏感的企业部署，请核查：数据是否留在本地、嵌入是否留在本地、LLM推理是否留在本地、是否调用了不必要的外部API、是否按工作区/文档集设置了访问控制、是否提供审计日志、存储是否加密，以及是否存在备份/删除策略。',
+          '德国数据保护会议（DSK）发布了关于使用RAG方法的生成式AI系统的指引（1.0版，2025年10月；[PDF](https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/orientierungshilfen/2025-DSK-OH_RAG.pdf)，2026年12月23日读取，德语）。指引指出：由于无法在LLM内部控制谁能访问哪些信息，必须通过权限与角色方案限制对向量数据库各部分和参考文档的访问；参考文档或向量数据库中的个人数据需要法律依据；数据主体权利（GDPR第15条及以下）适用于提示词、输出、参考文档和向量数据库。指引要求逐案评估。以上为一般性信息，不构成法律建议。',
           '完整清单请见[本地LLM安全与隐私检查清单](/zh/local-llms/local-llm-security-privacy-checklist)。',
         ],
         affiliateLinks: [
@@ -2715,11 +2985,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '语料类型': '纯英语', '起点推荐': 'nomic-embed-text' },
           { '语料类型': '英语+德语/法语', '起点推荐': '多语言嵌入模型' },
           { '语料类型': '欧洲多语言', '起点推荐': 'multilingual-e5-large' },
-          { '语料类型': '中文/日语', '起点推荐': '部署前先测试多语言嵌入模型' },
+          { '语料类型': '中文/日语', '起点推荐': 'bge-m3或multilingual-e5-large，用你的文件测试' },
           { '语料类型': '混合全球语料', '起点推荐': '部署前基准测试2–3款嵌入模型' },
         ],
         items: [
           '不要把此表当作详尽清单，完整对比参见[本地RAG最佳嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag-2026)。',
+          '日语示例：Ruri v3模型卡（cl-nagoya，2026年12月23日读取）介绍了一款日语文本嵌入模型，序列长度最多8,192个token，310m规模的JMTEB平均得分为77.24；BGE-M3模型卡列出支持100多种语言和最多8,192个token。',
+          '韩语示例：Allganize在Hugging Face上的RAG-Evaluation-Dataset-KO（2026年12月23日读取）包含300行数据，覆盖金融、公共、医疗、法律、商业五个领域，采用MIT许可证；可用它在依赖某款工具之前测试韩语文本的检索效果。',
         ],
         affiliateLinks: [
           { label: '对比嵌入模型 →', url: '/zh/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
@@ -2728,7 +3000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       costComparison: {
         id: 'cost-comparison',
         title: '本地与云端RAG成本对比',
-        content: '**这只是大致的规划区间，并非报价——实际成本很大程度上取决于文档量、用户数，以及你是否已经拥有合适的硬件。**',
+        content: '**以下厂商公布的价格读取于2026年12月23日。硬件成本很大程度上取决于文档量、用户数，以及你是否已经拥有合适的硬件，因此本页不列出硬件价格。**',
         columns: ['本地RAG', '云端RAG'],
         rows: [
           { '本地RAG': '初期成本较高（硬件）', '云端RAG': '初期成本较低' },
@@ -2739,8 +3011,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '本地RAG': '扩展受硬件限制', '云端RAG': '通常扩展更容易' },
         ],
         items: [
-          '大致规划区间：个人/小型企业硬件成本约300–700美元（软件免费开源）；部门级部署约700–2,000美元；更大规模部署约2,000–10,000美元以上，具体取决于GPU、存储、内存、用户数和冗余需求。',
-          '不要只依赖这些区间，使用[本地AI成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)算出你自己的数字。',
+          '软件：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify和LlamaIndex可免许可费自行托管，但须遵守对比表中的条件。托管选项（2026年12月23日读取）：AnythingLLM Cloud每月50美元（自带LLM API密钥）或每月99美元（72小时支持SLA）；Dify Cloud的Professional为每工作区每年590美元，Team为每工作区每年1,590美元。',
+          '使用[本地AI成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)算出你自己的数字，硬件选项参见[本地LLM最佳迷你主机推荐](/zh/local-llms/best-mini-pcs-local-llm)。',
         ],
         affiliateLinks: [
           { label: '计算本地与云端成本 →', url: '/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
@@ -2748,19 +3020,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       recommendedStack: {
         id: 'recommended-stack',
-        title: '我们推荐的本地企业RAG技术栈',
+        title: 'PromptQuorum的本地企业RAG起步技术栈',
         content: '**这是一个配置目标，不是具体的产品套装——把它当作起点，再根据你的文档量和用户数调整。**',
         columns: ['组件', '推荐方案'],
         rows: [
           { '组件': '软件', '推荐方案': 'AnythingLLM' },
-          { '组件': 'LLM', '推荐方案': '通过Ollama运行的中型本地模型（14B–30B级别）' },
+          { '组件': 'LLM', '推荐方案': '通过Ollama运行、与内存/显存相匹配的本地模型' },
           { '组件': '嵌入模型', '推荐方案': 'nomic-embed-text（英语）或多语言模型（见上文）' },
           { '组件': '运行时', '推荐方案': 'Ollama' },
-          { '组件': '硬件', '推荐方案': '32–64 GB内存的迷你主机或工作站' },
+          { '组件': '硬件', '推荐方案': '内存和显存与模型及用户数相匹配' },
           { '组件': '存储', '推荐方案': '2 TB NVMe固态硬盘' },
         ],
         items: [
-          '这是PromptQuorum当前给出的企业RAG入门推荐，而非永久性的"最佳模型"结论——本地模型的表现和推荐变化太快，不宜当作固定事实来陈述。截至本次更新，Qwen3系列中的混合专家（MoE）模型（例如30B级别的MoE变体）因其长上下文窗口和高效的激活参数量，常被认为是RAG工作负载的理想选择，但落地前请核对最新基准数据。',
+          '这是PromptQuorum给出的企业RAG入门推荐，而非永久性的"最佳模型"结论——本地模型变化太快。PromptQuorum在此不指定唯一的最佳模型。Ollama模型库（2026年12月23日读取）列出了当前的系列，例如Qwen（如qwen3.5为6.6–7.6 GB，qwen3.6为23 GB）、Gemma 4（6.6–9.5 GB）和gpt-oss（14 GB）；请选择与你的内存或显存相匹配的规模，并用你自己的文档测试。',
           '选择这套技术栈的原因：私有文档处理、本地推理、无强制按token计费的API账单、文档引用支持、可扩展存储，以及始终掌握在自己手中的企业知识库。',
         ],
         affiliateLinks: [
@@ -2770,14 +3042,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       methodology: {
         id: 'methodology',
-        title: '我们如何评测这些RAG工具',
+        title: 'PromptQuorum如何评估这些工具',
         content:
-          '**本页面并非PromptQuorum把这些工具跑一遍基准文档语料库得出的结果。** 而是基于各项目自身的文档、GitHub仓库活跃度和公开的功能/厂商对比整理而成，下方明确区分了哪些是确认信息、哪些是评估判断。',
+          '**本页面并非PromptQuorum把这些工具跑一遍基准文档语料库得出的结果。** 而是基于各项目自身的文档、LICENSE文件、GitHub仓库活跃度和公开的功能/厂商对比整理而成（读取于2026年12月23日），下方明确区分了哪些是确认信息、哪些是评估判断。',
         items: [
           '**项目自证信息：** 许可协议、支持的文档类型、支持的本地LLM运行时和主打功能——来源于各工具自身的文档和代码仓库。',
           '**独立观察（第三方评测与对比，非PromptQuorum本身）：** 文档结构处理能力的整体口碑、社区规模/活跃度，以及真实部署模式——交叉参考自独立评测文章和各项目自己的更新日志。',
           '**PromptQuorum评估：** 评分卡、类别分组、推荐/跳过判断和决策树建议——这是PromptQuorum基于上述确认规格和独立发现所做出的编辑判断，而非新的动手基准测试。',
-          '我们评测企业RAG工具的维度包括：无代码易用性、多用户/工作区支持、文档类型与结构处理能力、本地LLM兼容性、许可条款，以及是否适合特定买家画像，而非给出单一的"最佳"排名。',
+          'PromptQuorum评估企业RAG工具的维度包括：无代码易用性、多用户/工作区支持、文档类型与结构处理能力、本地LLM兼容性、许可条款，以及是否适合特定买家画像，而非给出单一的"最佳"排名。',
         ],
       },
       faq: {
@@ -2786,11 +3058,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '商业文档最好用的RAG工具是哪个？',
-            a: '对大多数企业团队而言：AnythingLLM——免费、本地、无代码、多用户。对带表格和扫描页面的文档密集型工作：RAGFlow。对严格离线部署：PrivateGPT。完整的分买家画像细分见上方快速结论和决策树。',
+            a: '对大多数企业团队而言：AnythingLLM——免费、本地、无代码、Docker版本支持多用户。对带表格和扫描页面的文档密集型工作：RAGFlow。需要连接办公应用并沿用来源权限：Onyx。希望在本地模型之上获得API层的开发者：PrivateGPT。完整的分买家画像细分见上方快速结论和决策树。',
           },
           {
             q: 'RAG工具能处理SharePoint文档吗？',
-            a: 'AnythingLLM支持将SharePoint作为数据源；LlamaIndex提供SharePoint数据加载器，可接入定制管道。PrivateGPT和纯向量数据库（如Chroma）需要在导入前手动导出文档。',
+            a: '连接器覆盖范围因工具而异，请查阅各工具自己的文档。据Onyx的README，它为50多个应用的内容建立索引，并连同数据一并拉取权限。PromptQuorum在所读的AnythingLLM文档中没有找到SharePoint连接器，也没有为本页检查LlamaIndex的数据加载器；PrivateGPT的README列出SharePoint连接器的对象是其商业平台Zylon，而非PrivateGPT。对没有连接器的工具，请在导入前先导出文档。',
           },
           {
             q: '商业文档应该用哪种嵌入模型？',
@@ -2798,15 +3070,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '这些工具能处理多少文档？',
-            a: '这很大程度上取决于向量数据库后端，而不只是前端工具本身——AnythingLLM和RAGFlow搭配Chroma、Qdrant或Weaviate作为后端时都能很好地扩展。PrivateGPT的默认配置更适合较小的文档集合。基于LlamaIndex的定制管道可以扩展到非常大的语料库，具体取决于选用的向量数据库。',
+            a: '这取决于向量数据库后端和文档解析的难度，而不只是前端工具本身。PromptQuorum没有找到AnythingLLM、RAGFlow或PrivateGPT明确给出的文档数量上限，因此请用你自己语料库的代表性样本来测试；RAGFlow文档称其资源需求取决于文档引擎、数据量、解析负载和并发。基于LlamaIndex的定制管道取决于选用的向量数据库。',
           },
           {
             q: 'RAG工具支持Excel表格吗？',
-            a: 'AnythingLLM可直接导入XLSX文件。LlamaIndex提供Excel数据加载器，可用于定制管道。PrivateGPT原生支持PDF/DOCX/TXT——Excel通常需要先转换格式。',
+            a: 'AnythingLLM的README列出PDF、TXT、DOCX等文档类型；PromptQuorum在所读文档中没有找到对XLSX的确认。PrivateGPT的README列出内置的CSV与表格数据分析。在依赖任何工具之前，请先用你自己的表格测试，或导出为CSV。',
           },
           {
             q: '企业RAG应该用哪个LLM？',
-            a: '目前实用的最佳选择是通过Ollama运行的14B–30B级别中型本地模型——指令遵循能力强，上下文窗口足以支撑多文档检索。如果显存只有8 GB，请改用7-8B级别的更小模型。请把任何具体的"最佳模型"说法都视为时效性信息，落地前核对最新基准数据。',
+            a: '没有哪一个模型对所有企业RAG配置都是最佳，而且本地模型变化很快。Ollama模型库（2026年12月23日读取）列出了当前的系列，例如Qwen（如qwen3.5为6.6–7.6 GB，qwen3.6为23 GB）、Gemma 4（6.6–9.5 GB）和gpt-oss（14 GB）。请选择与你的内存或显存相匹配的规模，并在做决定前用你自己的文档测试。',
           },
           {
             q: 'RAGFlow和AnythingLLM该选哪个？',
@@ -2826,7 +3098,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '本地企业RAG方案大概要花多少钱？',
-            a: '软件本身（AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndex）可免费自行托管；各项目许可证不同（见对比表的许可证列），Open WebUI和Dify带有各自的附加条件。硬件成本大致从个人/小型部署的300–700美元，到大型多用户部署的2,000–10,000美元以上不等——详见上方成本对比部分，并使用链接中的成本计算器算出属于你自己的数字。',
+            a: '软件本身（AnythingLLM、RAGFlow、Onyx、PrivateGPT、Open WebUI、Dify、LlamaIndex）可免许可费自行托管；各项目许可证不同（见对比表的许可证列），Open WebUI和Dify带有各自的附加条件。托管价格（2026年12月23日读取）：AnythingLLM Cloud每月50或99美元；Dify Cloud每工作区每年590或1,590美元。硬件成本取决于你的文档和用户数；RAGFlow文档建议从16 GB内存起步。请参阅上方成本部分和链接中的成本计算器，按你自己的配置算出数字。',
+          },
+          {
+            q: '哪些RAG工具支持按用户控制文档访问？',
+            a: 'AnythingLLM的Docker版本提供带角色权限的多用户模式（AnythingLLM文档，2026年12月23日读取）。据Onyx的README，它连同数据一并拉取已连接来源的权限。PrivateGPT的README将OAuth和组织功能标为不可用。DSK关于RAG的指引（1.0版，2025年10月）要求在向量数据库和参考文档中处理访问限制，因为在LLM内部无法控制。以上为一般性信息，不构成法律建议。',
           },
         ],
       },
@@ -2835,7 +3111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[AnythingLLM vs PrivateGPT vs Open WebUI对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) —— 本指南延伸链接到的深度对比文章',
-          '[RAGFlow：深度文档理解与引用](/zh/power-local-llm/ragflow-document-understanding-rag-review) —— 详细评测版面感知解析与引用可追溯性,这正是RAGFlow适合处理复杂文档的原因。',
+          '[RAGFlow：深度文档理解与引用](/zh/power-local-llm/ragflow-document-understanding-rag-review) —— 详细评测版面感知解析与引用可追溯性，这正是RAGFlow适合处理复杂文档的原因。',
           '[2026年本地AI最佳工作站配置：三档预算方案](/zh/power-local-llm/best-workstation-build-local-ai-2026) —— 本地运行大型RAG模型的硬件基础',
           '[本地AI工作站构建指南](/zh/power-local-llm/local-ai-workstation-build-guide) —— 面向部门/企业级RAG的完整定制构建方案',
           '[本地LLM最佳迷你主机推荐](/zh/local-llms/best-mini-pcs-local-llm) —— 运行个人/小团队RAG服务器最省钱的方式',
@@ -2846,9 +3122,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[2026年本地LLM软件目录](/zh/directory) —— 包含RAG就绪选项的本地LLM工具完整目录',
           '[Qwen本地部署完整生产指南](/zh/power-local-llm/qwen-local-deployment-complete-guide-2026) —— 将Qwen系列模型部署为你RAG技术栈的LLM后端',
           '[txtai 2026评测:无需服务器的嵌入式向量数据库](/zh/power-local-llm/txtai-embedded-vector-database-review) —— 为希望将RAG内置于单一Python库、而非独立文档聊天平台的开发者准备。',
-          '[Flowise评测：可视化LangChain构建工具即将停止服务](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review) — 如果你正在评估将 Flowise 用于 RAG 或智能体原型开发，停止服务意味着什么。',
+          '[Flowise评测：可视化LangChain构建工具即将停止服务](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review) — 如果你正在评估将Flowise用于RAG或智能体原型开发，停止服务意味着什么。',
           '[Haystack RAG框架评测：deepset出品的Python生产级检索管道](/zh/power-local-llm/haystack-deepset-rag-framework-review) — 一个基于显式Pipeline/Component架构的code-first Python框架，适合需要可衡量RAG质量的团队。',
-          '[Dify 评测：开源 LLMOps 平台](/zh/power-local-llm/dify-ai-workflow-builder-review) — 集工作流构建器、RAG 流水线和智能体框架于一体，以及其许可证与纯 Apache 2.0 的区别。',
+          '[Dify评测：开源LLMOps平台](/zh/power-local-llm/dify-ai-workflow-builder-review) — 集工作流构建器、RAG流水线和智能体框架于一体，以及其许可证与纯Apache 2.0的区别。',
         ],
       },
     },
@@ -2862,7 +3138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '商业文档最好用的RAG工具是哪个？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '对大多数企业团队而言：AnythingLLM——免费、本地、无代码、多用户。对带表格和扫描页面的文档密集型工作：RAGFlow。对严格离线部署：PrivateGPT。',
+            text: '对大多数企业团队而言：AnythingLLM——免费、本地、无代码、Docker版本支持多用户。对带表格和扫描页面的文档密集型工作：RAGFlow。需要连接办公应用并沿用来源权限：Onyx。希望在本地模型之上获得API层的开发者：PrivateGPT。',
           },
         },
         {
@@ -2870,7 +3146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'RAG工具能处理SharePoint文档吗？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'AnythingLLM支持将SharePoint作为数据源；LlamaIndex提供SharePoint数据加载器，可用于定制管道。',
+            text: '连接器覆盖范围因工具而异，请查阅各工具自己的文档。据Onyx的README，它为50多个应用的内容建立索引，并连同数据一并拉取权限。PromptQuorum在所读的AnythingLLM文档中没有找到SharePoint连接器。对没有连接器的工具，请在导入前先导出文档。',
           },
         },
         {
@@ -2889,6 +3165,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: '不是——本地推理是必要条件，但不是充分条件。请检查是否存在调用云端的插件、遥测、外部嵌入/OCR调用，以及是否设置了恰当的访问控制。以上为一般性信息，不构成法律建议；涉及GDPR的问题请咨询数据保护官或法律顾问。',
           },
         },
+        {
+          '@type': 'Question',
+          name: '哪些RAG工具支持按用户控制文档访问？',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'AnythingLLM的Docker版本提供带角色权限的多用户模式。据Onyx的README，它连同数据一并拉取已连接来源的权限。PrivateGPT的README将OAuth和组织功能标为不可用。以上为一般性信息，不构成法律建议。',
+          },
+        },
       ],
     },
     itemListSchema: {
@@ -2896,23 +3180,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'ItemList',
       inLanguage: 'zh',
       name: '2026年商业文档最佳RAG工具',
-      numberOfItems: 6,
+      numberOfItems: 7,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'AnythingLLM', description: '面向企业团队的最佳无代码RAG平台' },
         { '@type': 'ListItem', position: 2, name: 'RAGFlow', description: '复杂文档最佳选择——表格、扫描件、引用来源' },
-        { '@type': 'ListItem', position: 3, name: 'PrivateGPT', description: '最简单的单用户离线文档问答方案' },
+        { '@type': 'ListItem', position: 3, name: 'Onyx', description: '连接办公应用并沿用来源权限的最佳选择' },
         { '@type': 'ListItem', position: 4, name: 'Open WebUI', description: '现有Ollama用户的最佳RAG扩展方案' },
         { '@type': 'ListItem', position: 5, name: 'Dify', description: '最适合将RAG作为一个组件构建AI应用' },
         { '@type': 'ListItem', position: 6, name: 'LlamaIndex', description: '最佳的定制RAG管道开发者框架' },
+        { '@type': 'ListItem', position: 7, name: 'PrivateGPT', description: '面向本地模型、带引用的自托管API层' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: '2026年商业文档最佳RAG工具：本地与私有AI工具对比',
-      description: '对比AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify和LlamaIndex在2026年本地企业文档RAG场景中的表现，按类别与买家画像分类。',
+      description: '对比AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndex和PrivateGPT在2026年本地企业文档RAG场景中的表现，按类别与买家画像分类。',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-rag-tools-for-business-documents-2026',
       inLanguage: 'zh',
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
@@ -2922,10 +3207,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   es: {
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-19',
-    last_full_refresh: '2026-11-19',
-    next_seo_review_due: '2026-12-19',
-    last_seo_review: '2026-11-19',
+    next_refresh_due: '2027-01-22',
+    last_full_refresh: '2026-12-23',
+    next_seo_review_due: '2027-01-22',
+    last_seo_review: '2026-12-23',
     current_hardware_mentioned: ['Beelink EQ14', 'GMKtec G3 Plus', 'Minisforum UM890 Pro'],
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
@@ -2934,10 +3219,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Mejores herramientas RAG para documentos empresariales 2026: IA local y privada comparada',
     seoTitle: 'Mejores herramientas RAG locales para documentos 2026',
     intro:
-      'Compara las mejores plataformas RAG locales para PDF, archivos Word, Excel, contratos y bases de conocimiento internas — qué herramientas funcionan con Ollama, admiten varios usuarios, ofrecen citas y mantienen los datos empresariales privados fuera de la nube. Esta guía clasifica nueve herramientas en tres categorías reales (aplicaciones listas para usar, constructores de flujos de trabajo de IA y frameworks/infraestructura para desarrolladores), da una recomendación concreta por perfil empresarial y muestra el hardware que realmente necesita un stack RAG empresarial.',
-    metaDescription: 'Mejores herramientas RAG para documentos empresariales 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex por categoría, uso y hardware.',
-    twitterDescription: 'Mejores herramientas RAG locales para documentos empresariales 2026 — AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex, clasificadas por perfil de comprador, con el stack de hardware detrás de cada una.',
-    readTime: '14 min de lectura',
+      'Compara las mejores plataformas RAG locales para PDF, archivos Word, Excel, contratos y bases de conocimiento internas — qué herramientas funcionan con Ollama, admiten varios usuarios, ofrecen citas y mantienen los datos empresariales privados fuera de la nube. Esta guía clasifica diez herramientas en tres categorías reales (aplicaciones listas para usar, constructores de flujos de trabajo de IA y frameworks/infraestructura para desarrolladores), da una recomendación concreta por perfil empresarial y muestra el hardware que realmente necesita un stack RAG empresarial.',
+    metaDescription: 'Herramientas RAG para documentos empresariales: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify y LlamaIndex comparadas por categoría, licencia y hardware.',
+    twitterDescription: 'Herramientas RAG para documentos empresariales — AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex y PrivateGPT, clasificadas por perfil de comprador, con licencias y hardware.',
+    readTime: '16 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Equipos empresariales y desarrolladores que eligen software RAG local para consultas privadas de documentos',
     primaryTerm: 'best rag tools for business documents',
@@ -2945,27 +3230,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'mejores herramientas rag para documentos empresariales',
       'software rag local 2026',
       'anythingllm vs ragflow',
+      'ragflow vs anythingllm',
       'rag privado para empresas',
       'comparativa de herramientas rag',
       'requisitos de hardware rag local',
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-23',
     leadAnswerBlock:
-      '**AnythingLLM es nuestra primera opción para la mayoría de los equipos empresariales en 2026: gestiona PDF, Word, Excel y URL, puede funcionar en local con Ollama y ofrece espacios multiusuario sin programar.** Basado en documentación publicada y especificaciones de proveedores, no en pruebas de laboratorio. → [Consulta AnythingLLM](https://anythingllm.com)',
+      '**Según PromptQuorum, AnythingLLM es la opción más sólida para la mayoría de los equipos: es gratuito, funciona en local con Ollama y su versión Docker añade espacios multiusuario.** Basado en documentación leída el 23 de diciembre de 2026, sin pruebas prácticas. → [Consulta AnythingLLM](https://anythingllm.com)',
     quickAnswerTop: {
       question: '¿Cuál es la mejor herramienta RAG para documentos empresariales?',
       answer:
-        'Para la mayoría de los equipos empresariales: AnythingLLM (gratis, local, sin código, espacios de trabajo multiusuario, funciona con Ollama). Para flujos de trabajo intensivos en documentos con tablas y páginas escaneadas: RAGFlow. Para entornos offline/air-gapped estrictos: PrivateGPT. Si ya usas Ollama y quieres RAG sin una segunda aplicación: Open WebUI. Para construir una aplicación de IA donde RAG es un componente: Dify. Para desarrolladores que quieren control total del pipeline: LlamaIndex, respaldado por una base de datos vectorial como Chroma, Qdrant o Weaviate.',
+        'Para la mayoría de los equipos empresariales: AnythingLLM (gratis, sin código, funciona con Ollama, multiusuario en su versión Docker). Para flujos de trabajo intensivos en documentos con tablas y páginas escaneadas: RAGFlow. Para conectores a aplicaciones de trabajo con los permisos de acceso de cada fuente: Onyx (según su README). Si ya usas Ollama y quieres RAG sin una segunda aplicación: Open WebUI. Para construir una aplicación de IA donde RAG es un componente: Dify. Para desarrolladores que quieren control total del pipeline: LlamaIndex, respaldado por una base de datos vectorial como Chroma, Qdrant o Weaviate, o PrivateGPT como capa API sobre un servidor de modelos local.',
       bullets: [
-        'Mejor en general: AnythingLLM — sin código, multiusuario, local, gratis',
+        'Mejor en general: AnythingLLM — gratis, sin código, local; el modo multiusuario requiere la versión Docker',
         'Mejor para documentos complejos: RAGFlow — tablas, escaneos, citas',
-        'Mejor para privacidad estricta: PrivateGPT — diseñado para uso offline; revisa sus ajustes de telemetría',
+        'Mejor para conectores de aplicaciones de trabajo: Onyx — más de 50 aplicaciones según su README',
         'Mejor si ya usas Ollama: Open WebUI',
         'Mejor para flujos de trabajo de aplicaciones IA: Dify — constructor visual, agentes',
-        'Mejor framework para desarrolladores: LlamaIndex — control total del pipeline',
+        'Mejores herramientas para desarrolladores: LlamaIndex (framework), PrivateGPT (capa API)',
       ],
-      updatedDate: '2026-08',
     },
     snippetBlocks: [
       {
@@ -3000,6 +3285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'RAGFlow', anchor: 'ragflow' },
       { label: 'PrivateGPT', anchor: 'privategpt' },
       { label: 'Open WebUI', anchor: 'open-webui' },
+      { label: 'Onyx', anchor: 'onyx' },
       { label: 'Dify', anchor: 'dify' },
       { label: 'LlamaIndex', anchor: 'llamaindex' },
       { label: 'Bases de datos vectoriales', anchor: 'vector-databases' },
@@ -3007,11 +3293,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Requisitos de hardware', anchor: 'hardware-guide' },
       { label: '¿Qué puede hacer realmente el RAG empresarial?', anchor: 'use-cases' },
       { label: 'Cuándo falla el RAG', anchor: 'when-rag-fails' },
+      { label: 'Piloto con tus documentos', anchor: 'pilot' },
       { label: '¿Es realmente privado el RAG local?', anchor: 'privacy-security' },
       { label: 'Documentos empresariales multilingües', anchor: 'multilingual' },
       { label: 'Coste local frente a nube', anchor: 'cost-comparison' },
-      { label: 'Nuestro stack recomendado', anchor: 'recommended-stack' },
-      { label: 'Cómo evaluamos', anchor: 'methodology' },
+      { label: 'Punto de partida de PromptQuorum', anchor: 'recommended-stack' },
+      { label: 'Método de evaluación de PromptQuorum', anchor: 'methodology' },
       { label: 'Preguntas frecuentes', anchor: 'faq' },
     ],
     sections: {
@@ -3019,18 +3306,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-verdict',
         title: 'Veredicto rápido',
         highlight: true,
-        content: 'Una recomendación por perfil de comprador, verificada el 19 de noviembre de 2026 con la documentación propia de cada proyecto y su actividad en GitHub — no es una comparativa práctica de laboratorio.',
+        content: 'Una recomendación por perfil de comprador, según la documentación propia de cada proyecto y su actividad en GitHub, leídas el 23 de diciembre de 2026 — no es una comparativa práctica de laboratorio.',
         items: [
           '**Mejor en general: AnythingLLM.** La mejor opción para la mayoría de las empresas que quieren consultar documentos privados sin construir un sistema RAG desde cero.',
           '**Mejor para documentos complejos: RAGFlow.** La mejor opción cuando la estructura del documento, la extracción de tablas y la calidad de recuperación importan más que la simplicidad.',
-          '**Mejor para despliegues offline estrictos: PrivateGPT.** La mejor opción cuando mantener los documentos dentro de un entorno cerrado y air-gapped es la prioridad.',
+          '**Mejor para conectores de aplicaciones de trabajo: Onyx.** La mejor opción cuando las respuestas deben basarse en muchas aplicaciones conectadas (más de 50 según su README) y respetar los permisos de acceso de las aplicaciones de origen.',
           '**Mejor si ya usas Ollama: Open WebUI.** La mejor opción cuando no quieres instalar una segunda aplicación completa solo para chatear con documentos.',
           '**Mejor para flujos de trabajo de aplicaciones IA: Dify.** La mejor opción cuando RAG es solo un componente de una aplicación de IA o flujo de trabajo con agentes más amplio.',
-          '**Mejor framework para desarrolladores: LlamaIndex.** La mejor opción cuando quieres construir y controlar tu propio pipeline RAG personalizado.',
+          '**Mejores herramientas para desarrolladores: LlamaIndex y PrivateGPT.** LlamaIndex para construir y controlar tu propio pipeline RAG personalizado; PrivateGPT como capa API con citas sobre un servidor de inferencia local.',
         ],
         affiliateLinks: [
           { label: 'Consulta AnythingLLM →', url: 'https://anythingllm.com', productName: 'AnythingLLM', productCategory: 'RAG software' },
           { label: 'Explora RAGFlow →', url: 'https://ragflow.io', productName: 'RAGFlow', productCategory: 'RAG software' },
+          { label: 'Consulta Onyx →', url: 'https://github.com/onyx-dot-app/onyx', productName: 'Onyx', productCategory: 'RAG software' },
           { label: 'Ver los mejores mini PC para ejecutarlo →', url: '/es/local-llms/best-mini-pcs-local-llm', productName: 'Local RAG hardware', productCategory: 'Mini PC' },
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'Consulta PrivateGPT →' },
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Consulta Open WebUI →' },
@@ -3045,22 +3333,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Evaluación de PromptQuorum, basada en la documentación propia de cada proyecto, su actividad en GitHub y las especificaciones publicadas por cada proveedor — no es un benchmark práctico de laboratorio.** Las puntuaciones reflejan la idoneidad específica para consultas privadas de documentos empresariales.',
         columns: ['Herramienta', 'Sin código', 'Multiusuario', 'Gestión de documentos', 'Ideal para'],
         rows: [
-          { Herramienta: '[AnythingLLM](https://anythingllm.com)', 'Sin código': 'Sí', Multiusuario: 'Sí (espacios de trabajo)', 'Gestión de documentos': '9/10', 'Ideal para': 'La mayoría de equipos empresariales' },
+          { Herramienta: '[AnythingLLM](https://anythingllm.com)', 'Sin código': 'Sí', Multiusuario: 'Sí (versión Docker)', 'Gestión de documentos': '9/10', 'Ideal para': 'La mayoría de equipos empresariales' },
           { Herramienta: '[RAGFlow](https://ragflow.io)', 'Sin código': 'Sí', Multiusuario: 'Sí', 'Gestión de documentos': '9.5/10', 'Ideal para': 'Tablas, escaneos, diseños complejos' },
-          { Herramienta: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'Sin código': 'Interfaz básica', Multiusuario: 'No', 'Gestión de documentos': '7/10', 'Ideal para': 'Uso offline/air-gapped estricto' },
+          { Herramienta: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'Sin código': 'Solo interfaz de demostración', Multiusuario: 'No', 'Gestión de documentos': '7/10', 'Ideal para': 'Desarrolladores: capa API + citas' },
           { Herramienta: '[Open WebUI](https://openwebui.com)', 'Sin código': 'Sí', Multiusuario: 'Sí', 'Gestión de documentos': '8/10', 'Ideal para': 'Usuarios existentes de Ollama' },
           { Herramienta: '[Dify](https://dify.ai)', 'Sin código': 'Sí (constructor visual)', Multiusuario: 'Sí', 'Gestión de documentos': '8/10', 'Ideal para': 'Flujos de trabajo de aplicaciones IA' },
           { Herramienta: '[LlamaIndex](https://www.llamaindex.ai)', 'Sin código': 'No (SDK de Python)', Multiusuario: 'Personalizable', 'Gestión de documentos': '9.5/10', 'Ideal para': 'Pipelines personalizados para desarrolladores' },
         ],
-        note: 'Estas puntuaciones son la evaluación editorial de PromptQuorum derivada de la documentación publicada y la actividad del proyecto en GitHub (ver "Cómo evaluamos" más abajo) — no son el resultado de que PromptQuorum haya ejecutado estas herramientas contra un corpus de referencia.',
+        note: 'Estas puntuaciones son la evaluación editorial de PromptQuorum derivada de la documentación publicada y la actividad del proyecto en GitHub (ver "Cómo PromptQuorum evaluó estas herramientas" más abajo) — no son el resultado de que PromptQuorum haya ejecutado estas herramientas contra un corpus de referencia.',
       },
       tldr: {
         id: 'tldr',
         isTldr: true,
         items: [
-          'Según la evaluación de PromptQuorum, AnythingLLM es la herramienta RAG todo en uno más sólida para equipos empresariales — sin código, multiusuario, funciona con Ollama en local',
+          'Según la evaluación de PromptQuorum, AnythingLLM es la herramienta RAG todo en uno más sólida para equipos empresariales — sin código, multiusuario en modo Docker, funciona con Ollama en local',
           'RAGFlow es la opción más sólida para trabajo intensivo en documentos — tablas, páginas escaneadas, notas al pie y recuperación centrada en citas',
-          'PrivateGPT es la opción más sencilla para despliegues offline/air-gapped estrictos de un solo usuario',
+          'Onyx encaja con equipos cuyo conocimiento está repartido en muchas aplicaciones conectadas y que quieren heredar los permisos de acceso de las fuentes',
+          'PrivateGPT 1.0 es una capa API para desarrolladores, no una aplicación de equipo lista para usar; su interfaz integrada es una demostración',
           'Open WebUI extiende RAG a la infraestructura que quizá ya uses si trabajas con Ollama',
           'Dify pertenece a un perfil de comprador totalmente distinto — construye aplicaciones de IA y flujos de trabajo con agentes, no solo chat de documentos',
           'LlamaIndex da a los desarrolladores control total del pipeline; combínalo con una base de datos vectorial como Chroma, Qdrant o Weaviate',
@@ -3071,29 +3360,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'disclosure',
         title: 'Divulgación',
         content:
-          'Esta página contiene enlaces a productos y software, no enlaces de afiliados. PromptQuorum no tiene ninguna relación de afiliación actual con AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant ni Weaviate, y no obtiene ninguna comisión por los clics o compras realizados a través de esta página. Las recomendaciones se basan en la documentación propia de cada proyecto, la actividad de su repositorio en GitHub y comparativas de funciones publicadas, verificadas el 19 de noviembre de 2026 — no en pruebas prácticas realizadas por PromptQuorum sobre un conjunto de documentos de referencia.',
+          'Esta página contiene enlaces a productos y software, no enlaces de afiliados. PromptQuorum no tiene ninguna relación de afiliación actual con AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant ni Weaviate, y no obtiene ninguna comisión por los clics o compras realizados a través de esta página. Las recomendaciones se basan en la documentación propia de cada proyecto, la actividad de su repositorio en GitHub y comparativas de funciones publicadas, leídas el 23 de diciembre de 2026 — no en pruebas prácticas realizadas por PromptQuorum sobre un conjunto de documentos de referencia.',
       },
       comparison: {
         id: 'comparison',
         title: 'Herramientas RAG de un vistazo',
         content:
-          '**Estas nueve herramientas no son el mismo tipo de producto — agruparlas en tres categorías aclara mucho la decisión de compra.**',
+          '**Estas diez herramientas no son el mismo tipo de producto — agruparlas en tres categorías aclara mucho la decisión de compra.**',
         items: [
-          '**Categoría A — Aplicaciones RAG listas para usar:** AnythingLLM, RAGFlow, PrivateGPT, Open WebUI. Instálalas, apúntalas a tus documentos y empieza a hacer preguntas.',
+          '**Categoría A — Aplicaciones RAG listas para usar:** AnythingLLM, RAGFlow, Onyx, Open WebUI. Instálalas, apúntalas a tus documentos y empieza a hacer preguntas.',
           '**Categoría B — Constructores de aplicaciones de IA:** Dify (y herramientas visuales de flujo de trabajo similares). RAG es un nodo más dentro de una aplicación o flujo de trabajo con agentes más amplio, no el producto completo.',
-          '**Categoría C — Frameworks e infraestructura para desarrolladores:** LlamaIndex (framework), Chroma, Qdrant, Weaviate (bases de datos vectoriales). Tú ensamblas estas piezas en tu propio pipeline personalizado.',
+          '**Categoría C — Frameworks e infraestructura para desarrolladores:** LlamaIndex (framework), PrivateGPT (capa API), Chroma, Qdrant, Weaviate (bases de datos vectoriales). Tú ensamblas estas piezas en tu propio pipeline personalizado.',
+          'La columna Licencia se leyó en el archivo LICENSE de cada proyecto el 23 de diciembre de 2026; varios proyectos añaden condiciones a una licencia estándar.',
         ],
         columns: ['Herramienta', 'Categoría', 'Interfaz sin código', 'Multiusuario', 'LLM local', 'Licencia'],
         rows: [
-          { Herramienta: '[AnythingLLM](https://anythingllm.com)', Categoría: 'A — Aplicación', 'Interfaz sin código': 'Sí', Multiusuario: 'Sí (espacios de trabajo)', 'LLM local': 'Ollama, LM Studio', Licencia: 'MIT' },
+          { Herramienta: '[AnythingLLM](https://anythingllm.com)', Categoría: 'A — Aplicación', 'Interfaz sin código': 'Sí', Multiusuario: 'Sí (versión Docker)', 'LLM local': 'Ollama, LM Studio', Licencia: 'MIT' },
           { Herramienta: '[RAGFlow](https://ragflow.io)', Categoría: 'A — Aplicación', 'Interfaz sin código': 'Sí', Multiusuario: 'Sí', 'LLM local': 'Ollama y otros', Licencia: 'Apache 2.0' },
-          { Herramienta: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', Categoría: 'A — Aplicación', 'Interfaz sin código': 'Interfaz básica', Multiusuario: 'No', 'LLM local': 'Ollama, llama.cpp', Licencia: 'Apache 2.0' },
+          { Herramienta: '[Onyx](https://github.com/onyx-dot-app/onyx)', Categoría: 'A — Aplicación', 'Interfaz sin código': 'Sí', Multiusuario: 'Sí', 'LLM local': 'Ollama, vLLM, LiteLLM y otros', Licencia: 'MIT (código enterprise en ee)' },
           { Herramienta: '[Open WebUI](https://openwebui.com)', Categoría: 'A — Aplicación', 'Interfaz sin código': 'Sí', Multiusuario: 'Sí', 'LLM local': 'Nativo de Ollama', Licencia: 'Open WebUI License (BSD-3 + cláusula de marca)' },
-          { Herramienta: '[Dify](https://dify.ai)', Categoría: 'B — Constructor de apps', 'Interfaz sin código': 'Sí (visual)', Multiusuario: 'Sí', 'LLM local': 'Ollama y otros', Licencia: 'Apache 2.0 (parcial)' },
+          { Herramienta: '[Dify](https://dify.ai)', Categoría: 'B — Constructor de apps', 'Interfaz sin código': 'Sí (visual)', Multiusuario: 'Sí', 'LLM local': 'Ollama y otros', Licencia: 'Apache 2.0 (modificada, condiciones extra)' },
           { Herramienta: '[LlamaIndex](https://www.llamaindex.ai)', Categoría: 'C — Framework', 'Interfaz sin código': 'No (SDK de Python)', Multiusuario: 'Personalizable', 'LLM local': 'Ollama, llama.cpp', Licencia: 'MIT' },
+          { Herramienta: '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', Categoría: 'C — Capa API', 'Interfaz sin código': 'Solo interfaz de demostración', Multiusuario: 'No', 'LLM local': 'Ollama y otros servidores compatibles con OpenAI', Licencia: 'Apache 2.0' },
           { Herramienta: '[Chroma](https://www.trychroma.com)', Categoría: 'C — Base de datos vectorial', 'Interfaz sin código': 'No (API)', Multiusuario: 'Sí (modo servidor)', 'LLM local': 'N/D', Licencia: 'Apache 2.0' },
           { Herramienta: '[Qdrant](https://qdrant.tech)', Categoría: 'C — Base de datos vectorial', 'Interfaz sin código': 'No (API)', Multiusuario: 'Sí', 'LLM local': 'N/D', Licencia: 'Apache 2.0' },
-          { Herramienta: '[Weaviate](https://weaviate.io)', Categoría: 'C — Base de datos vectorial', 'Interfaz sin código': 'No (API)', Multiusuario: 'Sí', 'LLM local': 'N/D', Licencia: 'BSD-3' },
+          { Herramienta: '[Weaviate](https://weaviate.io)', Categoría: 'C — Base de datos vectorial', 'Interfaz sin código': 'No (API)', Multiusuario: 'Sí', 'LLM local': 'N/D', Licencia: 'BSD-3 (código enterprise en wl)' },
         ],
       },
       decisionTree: {
@@ -3103,24 +3394,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Solo quiero chatear con los PDF de la empresa →** AnythingLLM',
           '**Necesito procesamiento complejo de documentos (tablas, escaneos, contratos) →** RAGFlow',
-          '**Necesito un despliegue offline estricto y air-gapped →** PrivateGPT',
+          '**Necesito respuestas basadas en muchas aplicaciones de trabajo conectadas, con sus permisos de acceso →** Onyx',
           '**Ya uso Ollama/Open WebUI →** Open WebUI, antes de instalar una segunda aplicación',
           '**Quiero construir una aplicación de IA, no solo una herramienta de chat →** Dify',
-          '**Soy desarrollador y construyo mi propio producto RAG →** LlamaIndex',
+          '**Soy desarrollador y construyo mi propio producto RAG →** LlamaIndex, o PrivateGPT como capa API con citas sobre un servidor de modelos local',
           '**Necesito una base de datos vectorial para un stack personalizado →** Chroma (la más sencilla), Qdrant (escala de producción) o Weaviate (rica en funciones)',
-          '**1–5 usuarios →** AnythingLLM. **5–50 usuarios →** AnythingLLM u Open WebUI. **Flujos de trabajo intensivos en documentos complejos →** RAGFlow.',
+          '**1–5 usuarios →** AnythingLLM (versión Docker para varios usuarios). **5–50 usuarios →** AnythingLLM u Open WebUI. **Flujos de trabajo intensivos en documentos complejos →** RAGFlow.',
         ],
       },
       anythingllm: {
         id: 'anythingllm',
         title: 'AnythingLLM — La mejor opción para equipos empresariales sin código',
         content:
-          'AnythingLLM ofrece una plataforma RAG completa con una interfaz web que pueden usar personas sin conocimientos técnicos. Creas espacios de trabajo (uno por departamento, proyecto o cliente), añades documentos y empiezas a chatear. Cada espacio de trabajo mantiene su propio índice vectorial, así que la biblioteca de NDA del equipo legal no se mezcla con la documentación de arquitectura de ingeniería.\n\nAnythingLLM se conecta a Ollama, LM Studio o cualquier API compatible con OpenAI. Para el despliegue local, un modelo local de tamaño medio en el rango de 14B–30B (consulta la nota sobre modelos en "Nuestro stack recomendado" más abajo) gestiona la mayoría de las consultas sobre documentos empresariales con un presupuesto de 32–64 GB de RAM. La edición Enterprise de pago añade SSO, registros de auditoría y modelos de embedding personalizados — el producto base es gratuito y se puede autoalojar.\n\n**Instalación:** un solo comando de Docker o la app de escritorio descargada desde anythingllm.com. No requiere configuración por línea de comandos.',
+          'AnythingLLM ofrece una plataforma RAG completa con una interfaz web que pueden usar personas sin conocimientos técnicos. Creas espacios de trabajo (uno por departamento, proyecto o cliente), añades documentos y empiezas a chatear. En el modo multiusuario, un administrador define qué usuarios ven qué espacios de trabajo y qué documentos.\n\nAnythingLLM se conecta a Ollama, LM Studio o cualquier API compatible con OpenAI. El tamaño de modelo adecuado depende de tu RAM y tu VRAM (consulta la nota sobre modelos en "Punto de partida de PromptQuorum" más abajo). Su documentación (leída el 23 de diciembre de 2026) distingue dos ediciones: la app de escritorio es de un solo usuario, mientras que la versión Docker añade un modo multiusuario con permisos por rol para cada usuario y widgets de chat incrustables. AnythingLLM recoge telemetría anónima mientras no la desactives. Existe además AnythingLLM Cloud alojado, a 50 dólares estadounidenses al mes (con tu propia clave de API de LLM) y a 99 dólares estadounidenses al mes (con SLA de soporte de 72 horas), leído el 23 de diciembre de 2026 en [anythingllm.com/cloud](https://anythingllm.com/cloud); el software base tiene licencia MIT y se puede autoalojar.\n\n**Instalación:** Docker o app de escritorio, según su documentación de instalación; el modo multiusuario requiere la versión Docker.',
         affiliateLinks: [
           { productName: 'AnythingLLM', url: 'https://anythingllm.com', productCategory: 'software', label: 'Consulta AnythingLLM →' },
         ],
-        pros: ['No requiere programación', 'Espacios de trabajo multiusuario', 'Compatible con más de 25 tipos de documentos', 'App de escritorio + opción Docker', 'Herramientas de agente integradas (búsqueda web, SQL)', 'Compatible con MCP — funciona con Claude y otros sistemas habilitados para MCP'],
-        cons: ['Las funciones Enterprise (SSO, registros de auditoría) requieren el plan de pago', 'La configuración de chunking necesita ajuste en documentos largos o con estructuras poco habituales', 'La extracción de tablas/documentos escaneados es más débil que la de RAGFlow'],
+        pros: ['No requiere programación', 'Espacios de trabajo multiusuario con permisos por rol (versión Docker)', 'Admite PDF, TXT, DOCX y otros tipos de documentos (README)', 'App de escritorio + opción Docker', 'Herramientas de agente integradas (búsqueda web, SQL)', 'Compatible con MCP — funciona con Claude y otros sistemas habilitados para MCP'],
+        cons: ['El modo multiusuario y los widgets de chat solo existen en la versión Docker; la app de escritorio es de un solo usuario', 'La telemetría anónima se recoge mientras no se desactive', 'La configuración de chunking necesita ajuste en documentos largos o con estructuras poco habituales', 'La extracción de tablas/documentos escaneados es más débil que la de RAGFlow'],
         verdict: 'La mejor opción para equipos de empresas pequeñas y medianas que quieren tener RAG funcionando hoy mismo sin recursos de ingeniería. No la elijas si necesitas un pipeline de recuperación totalmente personalizado, una orquestación de agentes sofisticada o una extracción intensiva de documentos escaneados — en ese caso, opta por RAGFlow, Dify o un stack personalizado con LlamaIndex/base de datos vectorial.',
       },
       ragflow: {
@@ -3130,31 +3421,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**El RAG de texto simple es fácil. Los documentos empresariales no siempre son texto simple — un contrato puede contener tablas, notas al pie, encabezados, páginas escaneadas y referencias cruzadas, y ahí es exactamente donde RAGFlow está diseñado para ayudar.** RAGFlow es un motor RAG de código abierto centrado en la comprensión profunda de documentos — un analizador consciente del diseño extrae tablas, figuras y estructura en lugar de tratar un PDF como texto plano, e incluye una interfaz web visual, grafos de conocimiento al estilo GraphRAG y modos de razonamiento con agentes.',
         items: [
           'Ideal para: contratos, informes financieros, especificaciones técnicas con tablas, documentos escaneados/con OCR, flujos de trabajo de recuperación centrados en citas.',
-          'El desarrollo reciente ha añadido compilación de conocimiento a nivel de conjunto de datos (estructuración estilo wiki/grafo/línea temporal), un analizador OCR consciente del diseño para tablas y figuras, soporte de stemming multilingüe y "modos de pensamiento" configurables para la profundidad de recuperación con agentes — consulta el propio changelog de ragflow.io para conocer el conjunto de funciones actual antes de desplegarlo, ya que este proyecto publica actualizaciones con mucha frecuencia.',
+          'El desarrollo reciente ha añadido compilación de conocimiento a nivel de conjunto de datos (estructuración estilo wiki/grafo/línea temporal), un analizador OCR consciente del diseño para tablas y figuras, soporte de stemming multilingüe y "modos de pensamiento" configurables para la profundidad de recuperación con agentes — consulta las [versiones de RAGFlow en GitHub](https://github.com/infiniflow/ragflow/releases) para conocer el conjunto de funciones actual antes de desplegarlo, ya que este proyecto publica actualizaciones con mucha frecuencia.',
+          'La documentación de RAGFlow (leída el 23 de diciembre de 2026) indica como configuración de partida recomendada 4 núcleos de CPU, 16 GB de RAM y 50 GB de disco libre, y aclara que las necesidades reales dependen del motor de documentos, el volumen de datos, la carga de análisis y la concurrencia; los modelos locales exigen recursos adicionales y hay que configurar un modelo de chat y un modelo de embedding.',
           'RAGFlow debe evaluarse directamente frente a AnythingLLM, no frente a una base de datos vectorial — compiten por la misma decisión de compra de "aplicación RAG lista para usar".',
         ],
         affiliateLinks: [
           { productName: 'RAGFlow', url: 'https://ragflow.io', productCategory: 'software', label: 'Consulta RAGFlow →' },
         ],
         pros: ['Fuerte extracción de estructura de documentos (tablas, escaneos, diseños)', 'Interfaz web visual, sin necesidad de programar', 'Desarrollo activo con lanzamientos frecuentes', 'Estructuración de conocimiento al estilo GraphRAG para corpus complejos'],
-        cons: ['Más piezas en movimiento que AnythingLLM para un despliegue sencillo', 'El ritmo rápido de lanzamientos obliga a revisar la documentación actual antes de confiar en cualquier función concreta'],
+        cons: ['Más piezas en movimiento que AnythingLLM para un despliegue sencillo; la configuración de partida recomendada es de 16 GB de RAM antes de cualquier modelo local', 'El ritmo rápido de lanzamientos obliga a revisar la documentación actual antes de confiar en cualquier función concreta'],
         verdict: 'La mejor opción cuando la extracción de documentos y la calidad de recuperación en archivos genuinamente complejos importan más que empezar en cinco minutos.',
       },
       privategpt: {
         id: 'privategpt',
-        title: 'PrivateGPT — La configuración local más sencilla para un solo usuario',
+        title: 'PrivateGPT — Capa API autoalojada para modelos locales',
         content:
-          'PrivateGPT está dirigido a usuarios individuales y entornos estrictamente controlados que quieren una experiencia simple de "sube PDF y chatea" diseñada para mantener el procesamiento en tu propia máquina. La versión de código abierto gestiona todo el stack: ingesta de documentos, embedding local, almacenamiento vectorial e inferencia, todo autocontenido.\n\nLa configuración se orienta a clonar el repositorio y ejecutar una secuencia local de instalación/inicio en lugar de un servicio alojado. La interfaz web acepta cargas de PDF y DOCX e incluye citas de fuentes, para que puedas verificar qué pasaje del documento generó cada respuesta.',
+          'El README de PrivateGPT 1.0 (leído el 23 de diciembre de 2026) lo describe como la capa API de código abierto que convierte modelos locales en aplicaciones de IA de producción. No ejecuta modelos por sí mismo: se conecta a cualquier servidor de inferencia compatible con OpenAI, como Ollama, mediante el ajuste `OPENAI_API_BASE`.\n\nEl README menciona, entre otras cosas, ingesta de PDF y documentos, recuperación con citas, análisis de CSV y datos tabulares, consulta de bases de datos y MCP. Una interfaz de trabajo integrada permite subir documentos y hacer preguntas con citas, pero el README la presenta como una demostración, no como el producto principal, y espera que los desarrolladores construyan sus propias aplicaciones sobre la API.',
         items: [
-          'Ideal para: documentos sensibles, entornos offline/air-gapped, trabajo legal o de investigación interna, organizaciones que específicamente no quieren ninguna ruta de inferencia en la nube.',
-          'Punto débil: sin soporte multiusuario y una interfaz más básica que AnythingLLM o RAGFlow — menos accesible para un equipo empresarial convencional, más adecuada para un único despliegue controlado.',
+          'Ideal para: desarrolladores y equipos técnicos que quieren una API documental autoalojada con citas delante de un servidor de modelos local y que construirán ellos mismos la interfaz.',
+          'Punto débil: el README indica que OAuth y las organizaciones no están disponibles, así que no es un producto multiusuario para equipos. LDAP/Active Directory, RBAC, conectores de SharePoint y Confluence y funcionamiento desconectado (air-gapped) se citan en el README para Zylon, una plataforma comercial distinta del mismo equipo, no para PrivateGPT en sí.',
         ],
         affiliateLinks: [
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'Consulta PrivateGPT →' },
         ],
-        pros: ['Diseñado para funcionar offline; revisa los ajustes de telemetría en la documentación', 'Citas de fuentes integradas', 'Configuración sencilla para particulares', 'Rápido con modelos locales más pequeños'],
-        cons: ['Sin soporte multiusuario', 'Soporte de tipos de documento más limitado que AnythingLLM/RAGFlow', 'Interfaz básica en comparación con las herramientas más recientes de la categoría de aplicaciones'],
-        verdict: 'La mejor opción para profesionales individuales — abogados, investigadores, consultores — o un único despliegue estrictamente controlado, no para un lanzamiento empresarial con varias personas.',
+        pros: ['Código abierto con licencia Apache 2.0', 'Citas de fuentes integradas', 'Análisis de CSV y datos tabulares integrado, según el README', 'Funciona con cualquier servidor de inferencia compatible con OpenAI, Ollama incluido'],
+        cons: ['Sin soporte multiusuario (OAuth y organizaciones indicados como no disponibles)', 'La interfaz integrada es una demostración; la interfaz de equipo queda por construir', 'RBAC y conectores de SharePoint corresponden a Zylon, no a PrivateGPT'],
+        verdict: 'La mejor opción para desarrolladores que quieren una capa API con citas sobre modelos locales, no para un despliegue empresarial multiusuario que necesite una interfaz lista para usar.',
       },
       openWebui: {
         id: 'open-webui',
@@ -3164,6 +3456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Ideal para: equipos que ya usan Ollama para el chat local y quieren añadir consultas de documentos a la infraestructura existente en lugar de instalar una segunda aplicación completa.',
           'Ya existe en PromptQuorum una comparativa más profunda de AnythingLLM frente a PrivateGPT frente a Open WebUI — consulta la lectura relacionada más abajo en lugar de duplicar ese análisis aquí.',
+          'Su licencia (archivo LICENSE, leído el 23 de diciembre de 2026) es de tipo BSD con una cláusula de marca adicional: no se puede modificar ni retirar la marca "Open WebUI", salvo que tengas como máximo 50 usuarios finales en cualquier período móvil de 30 días, un permiso por escrito o una licencia enterprise.',
         ],
         affiliateLinks: [
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Consulta Open WebUI →' },
@@ -3172,6 +3465,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         cons: ['Menos orientado específicamente a flujos de trabajo de documentos empresariales que AnythingLLM o RAGFlow', 'Los permisos de la base de conocimiento/aislamiento de espacios de trabajo parecen menos maduros, según la documentación publicada, que el modelo de espacios de trabajo de AnythingLLM'],
         verdict: 'La mejor opción si Ollama ya es tu base de IA local y quieres RAG sin añadir una segunda aplicación que mantener.',
       },
+      onyx: {
+        id: 'onyx',
+        title: 'Onyx — La mejor opción para aplicaciones de trabajo conectadas y sus permisos de acceso',
+        content:
+          '**Onyx se conecta a las aplicaciones de trabajo, indexa su contenido y hereda los permisos de acceso de cada fuente.** Su README (leído el 23 de diciembre de 2026) indica que indexa el conocimiento de más de 50 aplicaciones y recupera los datos con sus metadatos y permisos de acceso, ofrece despliegues autoalojados, funciona con entornos de LLM autoalojados como Ollama, LiteLLM y vLLM y con proveedores alojados, y describe un despliegue que puede aislarse de la red (air-gapped) en el que el índice documental, la base de datos y el procesamiento se ejecutan en un conjunto de servicios autónomo.',
+        items: [
+          'Ideal para: equipos con el conocimiento repartido en muchas aplicaciones conectadas que quieren respuestas filtradas según lo que cada usuario puede ver en la aplicación de origen, en lugar de subir archivos a mano.',
+          'Licencia: la edición Community tiene licencia MIT; el archivo LICENSE (leído el 23 de diciembre de 2026) aplica la licencia MIT fuera de los directorios `ee`, donde rige la Onyx Enterprise License.',
+          'La instalación es un despliegue de varios contenedores con workers en segundo plano que sincronizan los datos desde los conectores; prevé más trabajo de operación que con una app de escritorio.',
+        ],
+        affiliateLinks: [
+          { productName: 'Onyx', url: 'https://github.com/onyx-dot-app/onyx', productCategory: 'software', label: 'Consulta Onyx →' },
+        ],
+        pros: ['Conectores para más de 50 aplicaciones, según el README', 'Hereda los permisos de acceso de las fuentes junto con los datos', 'Funciona con Ollama, LiteLLM y vLLM y con proveedores de LLM alojados', 'Edición Community con licencia MIT'],
+        cons: ['Más componentes que AnythingLLM: varios contenedores y workers de sincronización', 'El código con licencia enterprise está en los directorios ee', 'La cobertura de conectores y la herencia de permisos varían según la fuente; prueba cada conector del que dependas'],
+        verdict: 'La mejor opción cuando el conocimiento de la empresa está repartido en muchas aplicaciones conectadas y la recuperación debe respetar los permisos de acceso de las fuentes; más pesada que AnythingLLM para una carpeta de PDF.',
+      },
       dify: {
         id: 'dify',
         title: 'Dify — La mejor plataforma RAG para construir aplicaciones de IA',
@@ -3179,7 +3489,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dify no es simplemente otra aplicación de chat con documentos — es una plataforma visual de flujos de trabajo para construir aplicaciones de IA, donde RAG (mediante un nodo de Recuperación de conocimiento) es un componente más junto a agentes, ingeniería de prompts y enrutamiento de modelos.** Un flujo de trabajo RAG típico en Dify se ve así: documento empresarial → recuperación RAG → LLM → reglas de negocio → flujo de aprobación → email/CRM/API. Ese es un perfil de comprador distinto al de alguien que simplemente quiere chatear con 500 PDF.',
         items: [
           'Ideal para: equipos que construyen una aplicación real en torno a la recuperación de documentos — flujos de aprobación, agentes de atención al cliente basados en documentos internos o automatizaciones de varios pasos — no solo una interfaz de preguntas y respuestas.',
-          'El autoalojamiento es gratuito bajo la licencia propia de Dify (basada en Apache 2.0, con condiciones adicionales); Dify también ofrece un plan en la nube para equipos que no quieren gestionar su propia infraestructura.',
+          'El autoalojamiento es gratuito bajo la licencia propia de Dify: Apache 2.0 con dos condiciones adicionales (archivo LICENSE, leído el 23 de diciembre de 2026). No se permite operar un servicio multiinquilino (un inquilino equivale a un espacio de trabajo) sin autorización por escrito, ni retirar o modificar el logotipo y el copyright de la interfaz.',
+          'Dify también ofrece un plan en la nube para equipos que no quieren gestionar su propia infraestructura. Su página de precios (leída el 23 de diciembre de 2026) indica Professional a 590 dólares estadounidenses por espacio de trabajo y año (facturación anual; 500 documentos de conocimiento, 5 GB de almacenamiento vectorial, 3 miembros), Team a 1.590 dólares estadounidenses por espacio de trabajo y año (50 miembros) y un plan Sandbox gratuito.',
           'Si tu necesidad real es "chatear con mis PDF", Dify es más plataforma de la que necesitas — elige AnythingLLM o RAGFlow en su lugar y vuelve a considerar Dify si el requisito crece hasta convertirse en un flujo de trabajo de varios pasos.',
         ],
         affiliateLinks: [
@@ -3193,11 +3504,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llamaindex',
         title: 'LlamaIndex — El mejor framework RAG para desarrolladores',
         content:
-          'LlamaIndex es un framework de Python ampliamente utilizado para construir sistemas RAG en producción. A diferencia de AnythingLLM o RAGFlow, no tiene interfaz integrada — en su lugar ofrece abstracciones componibles: cargadores de datos, tipos de índice (almacén vectorial, grafo de conocimiento, resumen), motores de consulta y flujos de trabajo con agentes. Este es el perfil de comprador de "quiero construir mi propia aplicación RAG", no de "quiero subir 500 PDF".\n\nPara la integración con Ollama, instala los paquetes `llama-index-llms-ollama` y de embeddings correspondientes. LlamaIndex admite Chroma, Qdrant, Weaviate y más de 20 bases de datos vectoriales como backend, y gestiona estrategias de chunking, filtrado de metadatos y búsqueda híbrida.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader\nfrom llama_index.llms.ollama import Ollama\n\nllm = Ollama(model="qwen3:14b", request_timeout=120)\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine(llm=llm)\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
+          'LlamaIndex es un framework de Python ampliamente utilizado para construir sistemas RAG en producción. A diferencia de AnythingLLM o RAGFlow, no tiene interfaz integrada — en su lugar ofrece abstracciones componibles: cargadores de datos, tipos de índice (almacén vectorial, grafo de conocimiento, resumen), motores de consulta y flujos de trabajo con agentes. Este es el perfil de comprador de "quiero construir mi propia aplicación RAG", no de "quiero subir 500 PDF".\n\nPara la integración con Ollama, instala los paquetes `llama-index-llms-ollama` y `llama-index-embeddings-ollama` y define tanto el LLM como el modelo de embedding; el ejemplo de Ollama local de la documentación de LlamaIndex hace lo mismo, y dejar sin definir el modelo de embedding puede hacer que se use un valor por defecto en la nube. LlamaIndex admite Chroma, Qdrant, Weaviate y muchas otras bases de datos vectoriales como backend, y gestiona estrategias de chunking, filtrado de metadatos y búsqueda híbrida.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\nSettings.llm = Ollama(model="qwen3.5", request_timeout=120)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text", base_url="http://localhost:11434")\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine()\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
         affiliateLinks: [
           { productName: 'LlamaIndex', url: 'https://www.llamaindex.ai', productCategory: 'software', label: 'Consulta LlamaIndex →' },
         ],
-        pros: ['Máxima flexibilidad de pipeline — ingesta, chunking, embeddings, recuperación, reordenamiento, evaluación, todo controlable', 'Compatible con todas las principales bases de datos vectoriales', 'Comunidad grande y activa', 'Nivel de producción con opciones de soporte empresarial'],
+        pros: ['Máxima flexibilidad de pipeline — ingesta, chunking, embeddings, recuperación, reordenamiento, evaluación, todo controlable', 'Compatible con muchas bases de datos vectoriales', 'Comunidad grande y activa', 'Nivel de producción con opciones de soporte empresarial'],
         cons: ['Requiere conocimientos de Python', 'Sin interfaz integrada — tienes que construir la interfaz por separado', 'Más configuración que cualquier herramienta llave en mano de la categoría A'],
         verdict: 'La mejor opción para equipos de desarrollo que construyen aplicaciones RAG específicas de su dominio y necesitan control detallado sobre el chunking, la recuperación y el reordenamiento — úsalo con una base de datos vectorial, no como producto independiente.',
       },
@@ -3206,9 +3517,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Bases de datos vectoriales: la capa de infraestructura',
         content: '**Normalmente no "compras" una base de datos vectorial como usuario empresarial — es un componente dentro de una arquitectura RAG, usado por desarrolladores que construyen un stack personalizado con LlamaIndex o un framework similar, no un producto que las empresas instalan directamente.**',
         items: [
-          '**Chroma** — la mejor opción para RAG local simple orientado a desarrolladores. Almacena embeddings en SQLite para uso embebido, o funciona como servidor independiente para acceso multicliente; admite filtrado por metadatos. Gratuita y de código abierto; también existe una opción gestionada, Chroma Cloud, para equipos que quieren infraestructura alojada.',
+          '**Chroma** — la mejor opción para RAG local simple orientado a desarrolladores. Almacena embeddings en SQLite para uso embebido, o funciona como servidor independiente para acceso multicliente; admite filtrado por metadatos. Gratuita y de código abierto (Apache 2.0). Según el anuncio de Chroma del 23 de octubre de 2026, la empresa acordó unirse a Replit, cerrará en un plazo de 60 días su servicio alojado Chroma Cloud y el Chroma de código abierto continúa; planifica por tanto el autoalojamiento en lugar de un plan gestionado.',
           '**Qdrant** — la mejor opción para despliegues de producción más grandes que necesitan rendimiento a escala, con un motor documentado basado en Rust y opciones tanto autoalojadas como gestionadas.',
-          '**Weaviate** — la mejor opción para infraestructura vectorial rica en funciones, incluyendo búsqueda híbrida integrada e integraciones modulares.',
+          '**Weaviate** — la mejor opción para infraestructura vectorial rica en funciones, incluyendo búsqueda híbrida integrada e integraciones modulares. El repositorio tiene licencia BSD-3, salvo el directorio `wl`, que se rige por la Weaviate License.',
           'Si eres un comprador empresarial, no un desarrollador: casi con toda seguridad quieres una aplicación de la categoría A (AnythingLLM, RAGFlow) o un constructor de la categoría B (Dify), no una base de datos vectorial independiente.',
         ],
       },
@@ -3241,6 +3552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tamaño de empresa': 'Empresa grande', Documentos: '100K+', RAM: '128 GB+', GPU: '24 GB+ VRAM', 'Configuración sugerida': 'Servidor dedicado / multi-GPU' },
         ],
         items: [
+          'Las filas anteriores son estimaciones de planificación de PromptQuorum, no especificaciones de fabricante ni mediciones. Como referencia, la documentación de RAGFlow (leída el 23 de diciembre de 2026) indica 4 núcleos de CPU, 16 GB de RAM y 50 GB de disco libre como configuración de partida recomendada, antes de cualquier modelo local.',
           '**¿Necesitas un servidor RAG económico?** Consulta los [mejores mini PC para LLM locales](/es/local-llms/best-mini-pcs-local-llm).',
           '**¿Necesitas aceleración por GPU para modelos más grandes o más usuarios simultáneos?** Consulta la [guía de compra de GPU para LLM locales](/es/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
           '**¿Necesitas una estación de trabajo completa?** Consulta la [guía de construcción de estaciones de trabajo de IA local](/es/power-local-llm/local-ai-workstation-build-guide).',
@@ -3280,6 +3592,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El LLM malinterpretó o generalizó en exceso a partir del contexto recuperado',
         ],
       },
+      pilot: {
+        id: 'pilot',
+        title: 'Prueba una herramienta RAG con tus propios documentos',
+        content: '**Un piloto con tus propios archivos enseña más que cualquier tabla comparativa, incluida esta.**',
+        items: [
+          '**Elige una sola tarea.** Por ejemplo "responder preguntas sobre contratos de proveedores", no "buscarlo todo".',
+          '**Escribe primero las preguntas.** Reúne preguntas reales cuya respuesta ya conoces gracias a tus propios documentos.',
+          '**Incluye los archivos difíciles.** Añade escaneos, tablas, páginas multilingües y PDF muy largos, no solo texto limpio.',
+          '**Comprueba cada respuesta con su cita.** Cuenta por separado las recuperaciones erróneas y los fallos de redacción del modelo.',
+          '**Prueba los permisos con dos usuarios.** Verifica que un usuario sin acceso a un documento o espacio de trabajo nunca lo vea en las respuestas.',
+          '**Revisa los ajustes de red y telemetría.** Comprueba qué servicios externos llama la herramienta, si llama alguno, durante la ingesta y el chat.',
+          '**Ejecuta dos herramientas sobre el mismo conjunto.** Compáralas con los mismos documentos y las mismas preguntas antes de decidir.',
+        ],
+      },
       privacySecurity: {
         id: 'privacy-security',
         title: '¿Es realmente privado el RAG local?',
@@ -3287,6 +3613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Un despliegue local puede seguir exponiendo datos a través de: API en la nube llamadas por un plugin o integración, telemetría que la herramienta envía por defecto, servicios externos de embedding u OCR, llamadas a herramientas de búsqueda web, copias de seguridad remotas o acceso de red mal configurado.',
           'Para un despliegue empresarial sensible, verifica: que los datos permanezcan en local, que los embeddings permanezcan en local, que la inferencia del LLM permanezca en local, que no se llame a ninguna API externa innecesaria, que existan controles de acceso por espacio de trabajo/colección, que haya registros de auditoría disponibles, que el almacenamiento esté cifrado y que exista una política de copia de seguridad/eliminación.',
+          'La Conferencia alemana de protección de datos (DSK) publicó una guía sobre sistemas de IA generativa con RAG (versión 1.0, octubre de 2025; [PDF](https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/orientierungshilfen/2025-DSK-OH_RAG.pdf), leído el 23 de diciembre de 2026, en alemán). Indica que un concepto de derechos y roles debe restringir el acceso a partes de la base de datos vectorial y a los documentos de referencia, porque el acceso no se puede controlar dentro del propio LLM; que los datos personales en los documentos de referencia o en la base vectorial necesitan una base jurídica; y que los derechos de los interesados (art. 15 y siguientes del RGPD) se aplican a los prompts, las salidas, los documentos de referencia y la base vectorial. Pide una valoración caso por caso. Esto es información general y no constituye asesoramiento legal.',
           'Para la lista de verificación completa, consulta la [Lista de verificación de seguridad y privacidad de LLM locales](/es/local-llms/local-llm-security-privacy-checklist).',
         ],
         affiliateLinks: [
@@ -3302,11 +3629,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Corpus: 'Solo inglés', 'Punto de partida': 'nomic-embed-text' },
           { Corpus: 'Inglés + alemán/francés', 'Punto de partida': 'Un modelo de embedding multilingüe' },
           { Corpus: 'Multilingüe europeo', 'Punto de partida': 'multilingual-e5-large' },
-          { Corpus: 'Chino/japonés', 'Punto de partida': 'Prueba embeddings multilingües antes de comprometerte' },
+          { Corpus: 'Chino/japonés', 'Punto de partida': 'bge-m3 o multilingual-e5-large, probado con tus archivos' },
           { Corpus: 'Corpus global mixto', 'Punto de partida': 'Compara 2-3 modelos de embedding antes del despliegue' },
         ],
         items: [
           'Consulta los [mejores modelos de embedding local para RAG](/es/power-local-llm/best-embedding-models-local-rag-2026) para una comparativa completa y actualizada en lugar de tratar esta tabla como exhaustiva.',
+          'Ejemplo japonés: la ficha del modelo Ruri v3 (cl-nagoya, leída el 23 de diciembre de 2026) describe un modelo de embedding de texto japonés que admite secuencias de hasta 8.192 tokens, con una puntuación media JMTEB de 77,24 para el tamaño 310m; la ficha de BGE-M3 indica compatibilidad con más de 100 idiomas y hasta 8.192 tokens.',
+          'Ejemplo coreano: el conjunto RAG-Evaluation-Dataset-KO de Allganize en Hugging Face (leído el 23 de diciembre de 2026) tiene 300 filas repartidas en cinco ámbitos (finanzas, sector público, medicina, derecho, comercio) con licencia MIT; úsalo para probar la recuperación en texto coreano antes de fiarte de una herramienta.',
         ],
         affiliateLinks: [
           { label: 'Comparar modelos de embedding →', url: '/es/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
@@ -3315,7 +3644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       costComparison: {
         id: 'cost-comparison',
         title: 'RAG local frente a RAG en la nube: comparación de costes',
-        content: '**Un rango aproximado de planificación, no un presupuesto — el coste real depende en gran medida del volumen de documentos, el número de usuarios y si ya cuentas con hardware adecuado.**',
+        content: '**Los precios de proveedor siguientes se leyeron el 23 de diciembre de 2026. El coste del hardware depende en gran medida del volumen de documentos, el número de usuarios y si ya cuentas con hardware adecuado, así que esta página no cita precios de hardware.**',
         columns: ['RAG local', 'RAG en la nube'],
         rows: [
           { 'RAG local': 'Coste inicial más alto (hardware)', 'RAG en la nube': 'Coste inicial más bajo' },
@@ -3326,8 +3655,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'RAG local': 'El escalado depende del hardware', 'RAG en la nube': 'El escalado suele ser más sencillo' },
         ],
         items: [
-          'Bandas orientativas de planificación: individual/pequeña empresa ≈ $300-700 en hardware para software gratuito/de código abierto; un despliegue departamental ≈ $700-2.000; un despliegue más grande ≈ $2.000-10.000+ según GPU, almacenamiento, RAM, número de usuarios y necesidades de redundancia.',
-          'Calcula tus propias cifras con la [calculadora de costes de IA local](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) en lugar de basarte solo en estas bandas.',
+          'Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify y LlamaIndex se pueden autoalojar sin coste de licencia, con las condiciones de la tabla comparativa. Opciones alojadas, leídas el 23 de diciembre de 2026: AnythingLLM Cloud a 50 dólares estadounidenses al mes (con tu clave de API de LLM) o 99 dólares estadounidenses al mes (SLA de soporte de 72 horas); Dify Cloud Professional a 590 dólares estadounidenses y Team a 1.590 dólares estadounidenses por espacio de trabajo y año.',
+          'Calcula tus propias cifras con la [calculadora de costes de IA local](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) y consulta los [mejores mini PC para LLM locales](/es/local-llms/best-mini-pcs-local-llm) para las opciones de hardware.',
         ],
         affiliateLinks: [
           { label: 'Calcular el coste local frente al de la nube →', url: '/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
@@ -3335,19 +3664,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       recommendedStack: {
         id: 'recommended-stack',
-        title: 'Nuestro stack recomendado de RAG empresarial local',
+        title: 'Punto de partida de PromptQuorum para RAG empresarial local',
         content: '**Este es un objetivo de configuración, no un paquete de productos específico — úsalo como punto de partida y ajústalo a tu volumen de documentos y número de usuarios.**',
         columns: ['Componente', 'Recomendación'],
         rows: [
           { Componente: 'Software', Recomendación: 'AnythingLLM' },
-          { Componente: 'LLM', Recomendación: 'Un modelo local de tamaño medio (clase 14B–30B) a través de Ollama' },
+          { Componente: 'LLM', Recomendación: 'Un modelo local acorde con tu RAM/VRAM, a través de Ollama' },
           { Componente: 'Embeddings', Recomendación: 'nomic-embed-text (inglés) o un modelo multilingüe (ver arriba)' },
           { Componente: 'Runtime', Recomendación: 'Ollama' },
-          { Componente: 'Hardware', Recomendación: 'Mini PC o estación de trabajo con 32–64 GB de RAM' },
+          { Componente: 'Hardware', Recomendación: 'RAM y VRAM acordes con el modelo y los usuarios' },
           { Componente: 'Almacenamiento', Recomendación: '2 TB NVMe' },
         ],
         items: [
-          'Esta es la recomendación de partida actual de PromptQuorum para RAG empresarial, no una afirmación permanente sobre el "mejor modelo" — el rendimiento y las recomendaciones de los modelos locales cambian demasiado rápido como para plantearlo como un hecho fijo. En esta actualización, un modelo de mezcla de expertos de la familia Qwen3 (por ejemplo, una variante MoE de clase 30B) se cita habitualmente como un punto óptimo para cargas de trabajo RAG por su ventana de contexto larga y su recuento eficiente de parámetros activos, pero comprueba los benchmarks actuales antes de decidirte.',
+          'Esta es la recomendación de partida de PromptQuorum para RAG empresarial, no una afirmación permanente sobre el "mejor modelo" — los modelos locales cambian demasiado rápido para ello. PromptQuorum no señala aquí ningún modelo concreto como el mejor. La biblioteca de modelos de Ollama (leída el 23 de diciembre de 2026) lista familias actuales como Qwen (por ejemplo, qwen3.5 de 6,6–7,6 GB y qwen3.6 de 23 GB), Gemma 4 (6,6–9,5 GB) y gpt-oss (14 GB); elige un tamaño acorde con tu RAM o VRAM y pruébalo con tus propios documentos.',
           'Por qué este stack: procesamiento privado de documentos, inferencia local, sin factura obligatoria por token de API, citas de documentos, almacenamiento ampliable y una base de conocimiento empresarial que permanece bajo tu control.',
         ],
         affiliateLinks: [
@@ -3357,14 +3686,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       methodology: {
         id: 'methodology',
-        title: 'Cómo evaluamos estas herramientas RAG',
+        title: 'Cómo PromptQuorum evaluó estas herramientas',
         content:
-          '**Esta página no se ha elaborado a partir de que PromptQuorum ejecutara estas herramientas contra un corpus de documentos de referencia.** Se ha elaborado a partir de la documentación propia de cada proyecto, la actividad de su repositorio en GitHub y comparativas de funciones/proveedores publicadas, claramente diferenciadas más abajo para que sepas qué está confirmado y qué está evaluado.',
+          '**Esta página no se ha elaborado a partir de que PromptQuorum ejecutara estas herramientas contra un corpus de documentos de referencia.** Se ha elaborado a partir de la documentación propia de cada proyecto, sus archivos LICENSE, la actividad de su repositorio en GitHub y comparativas de funciones/proveedores publicadas, leídos el 23 de diciembre de 2026 y claramente diferenciados más abajo para que sepas qué está confirmado y qué está evaluado.',
         items: [
           '**Confirmado por el proyecto:** licencias, tipos de documentos compatibles, runtimes de LLM local compatibles y funciones principales — obtenido de la propia documentación y repositorio de cada herramienta.',
           '**Observaciones independientes (reseñas y comparativas de terceros, no de PromptQuorum):** reputación general en el manejo de la estructura de documentos, tamaño/actividad de la comunidad y patrones de despliegue en el mundo real — contrastado con artículos independientes y el changelog de cada proyecto.',
           '**Evaluación de PromptQuorum:** la tabla comparativa, las agrupaciones por categoría, el enfoque de comprar/evitar y las recomendaciones del árbol de decisión — el juicio editorial de PromptQuorum aplicado a las especificaciones confirmadas y los hallazgos independientes anteriores, no un nuevo benchmark práctico.',
-          'Evaluamos las herramientas RAG empresariales en: accesibilidad sin código, soporte multiusuario/de espacios de trabajo, manejo del tipo y la estructura de documentos, compatibilidad con LLM local, condiciones de licencia y adecuación a un perfil de comprador específico, en lugar de un único ranking de "la mejor".',
+          'PromptQuorum evalúa las herramientas RAG empresariales en: accesibilidad sin código, soporte multiusuario/de espacios de trabajo, manejo del tipo y la estructura de documentos, compatibilidad con LLM local, condiciones de licencia y adecuación a un perfil de comprador específico, en lugar de un único ranking de "la mejor".',
         ],
       },
       faq: {
@@ -3373,11 +3702,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Cuál es la mejor herramienta RAG para documentos empresariales?',
-            a: 'Para la mayoría de los equipos empresariales: AnythingLLM — gratis, local, sin código, multiusuario. Para trabajo intensivo en documentos con tablas y páginas escaneadas: RAGFlow. Para despliegues offline estrictos: PrivateGPT. Consulta el veredicto rápido y el árbol de decisión más arriba para el desglose completo por perfil de comprador.',
+            a: 'Para la mayoría de los equipos empresariales: AnythingLLM — gratis, local, sin código, multiusuario en su versión Docker. Para trabajo intensivo en documentos con tablas y páginas escaneadas: RAGFlow. Para conectores a aplicaciones de trabajo con los permisos de acceso de las fuentes: Onyx. Para desarrolladores que quieren una capa API sobre modelos locales: PrivateGPT. Consulta el veredicto rápido y el árbol de decisión más arriba para el desglose completo por perfil de comprador.',
           },
           {
             q: '¿Pueden las herramientas RAG trabajar con documentos de SharePoint?',
-            a: 'AnythingLLM admite SharePoint como fuente de datos; LlamaIndex tiene un cargador de datos de SharePoint que puedes integrar en un pipeline personalizado. PrivateGPT y una base de datos vectorial simple como Chroma requieren exportar los documentos manualmente antes de la ingesta.',
+            a: 'La cobertura de conectores varía según la herramienta, así que consulta la documentación de cada una. Según su README, Onyx indexa el contenido de más de 50 aplicaciones y recupera los permisos de acceso junto con los datos. PromptQuorum no encontró un conector de SharePoint en la documentación de AnythingLLM que leyó y no revisó los cargadores de LlamaIndex para esta página; el README de PrivateGPT cita conectores de SharePoint para Zylon, su plataforma comercial, no para PrivateGPT. Para las herramientas sin conector, exporta los documentos antes de la ingesta.',
           },
           {
             q: '¿Qué modelo de embedding debería usar para documentos empresariales?',
@@ -3385,15 +3714,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuántos documentos pueden gestionar estas herramientas?',
-            a: 'Esto depende en gran medida de la base de datos vectorial que uses como backend, no solo de la herramienta frontal — AnythingLLM y RAGFlow escalan bien con Chroma, Qdrant o Weaviate como backend. La configuración por defecto de PrivateGPT es más adecuada para colecciones pequeñas. Los pipelines personalizados basados en LlamaIndex pueden escalar a corpus muy grandes según la base de datos vectorial elegida.',
+            a: 'Esto depende de la base de datos vectorial que uses como backend y de lo difíciles que sean los documentos de analizar, no solo de la herramienta frontal. PromptQuorum no encontró un límite de documentos indicado para AnythingLLM, RAGFlow ni PrivateGPT; prueba por tanto con una muestra representativa de tu propio corpus. Según la documentación de RAGFlow, sus necesidades de recursos dependen del motor de documentos, el volumen de datos, la carga de análisis y la concurrencia. Los pipelines personalizados basados en LlamaIndex dependen de la base de datos vectorial elegida.',
           },
           {
             q: '¿Funcionan las herramientas RAG con hojas de cálculo de Excel?',
-            a: 'AnythingLLM ingiere archivos XLSX directamente. LlamaIndex tiene un cargador de datos de Excel para pipelines personalizados. PrivateGPT gestiona PDF/DOCX/TXT de forma nativa — Excel normalmente necesita conversión previa.',
+            a: 'El README de AnythingLLM cita PDF, TXT, DOCX y otros tipos de documentos; PromptQuorum no encontró confirmada la compatibilidad con XLSX en la documentación que leyó. El README de PrivateGPT cita análisis de CSV y datos tabulares integrado. Prueba tus propias hojas de cálculo, o expórtalas a CSV, antes de fiarte de una herramienta.',
           },
           {
             q: '¿Qué LLM debería usar para RAG empresarial?',
-            a: 'Un modelo local de tamaño medio de la clase 14B–30B a través de Ollama es actualmente el punto óptimo práctico para RAG empresarial — buen seguimiento de instrucciones y contexto suficiente para recuperación multidocumento. Para 8 GB de VRAM, usa en su lugar un modelo más pequeño de la clase 7-8B. Trata cualquier afirmación concreta sobre el "mejor modelo" como algo sensible al tiempo y comprueba los benchmarks actuales antes de decidirte.',
+            a: 'Ningún modelo es el mejor para todas las configuraciones RAG empresariales, y los modelos locales cambian rápido. La biblioteca de modelos de Ollama (leída el 23 de diciembre de 2026) lista familias actuales como Qwen (por ejemplo, qwen3.5 de 6,6–7,6 GB y qwen3.6 de 23 GB), Gemma 4 (6,6–9,5 GB) y gpt-oss (14 GB). Elige un tamaño acorde con tu RAM o VRAM y pruébalo con tus propios documentos antes de decidirte.',
           },
           {
             q: '¿RAGFlow o AnythingLLM — cuál debería elegir?',
@@ -3413,7 +3742,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuánto cuesta una configuración RAG empresarial local?',
-            a: 'El software (AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex) es gratuito de autoalojar; las licencias difieren (consulta la columna Licencia de la tabla comparativa), y Open WebUI y Dify añaden condiciones propias. El hardware ronda entre $300-700 para un despliegue individual/pequeño y $2.000-10.000+ para una configuración más grande con varios usuarios — consulta la sección de comparación de costes más arriba y la calculadora de costes enlazada para obtener una cifra basada en tus propios números.',
+            a: 'El software (AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex) se puede autoalojar sin coste de licencia; las licencias difieren (consulta la columna Licencia de la tabla comparativa), y Open WebUI y Dify añaden condiciones propias. Precios alojados leídos el 23 de diciembre de 2026: AnythingLLM Cloud 50 o 99 dólares estadounidenses al mes; Dify Cloud 590 o 1.590 dólares estadounidenses por espacio de trabajo y año. El coste del hardware depende de tus documentos y tus usuarios; la documentación de RAGFlow recomienda partir de 16 GB de RAM. Consulta la sección de costes más arriba y la calculadora enlazada para obtener cifras basadas en tu propia configuración.',
+          },
+          {
+            q: '¿Qué herramientas RAG admiten acceso por usuario a los documentos?',
+            a: 'La versión Docker de AnythingLLM ofrece un modo multiusuario con permisos por rol (documentación de AnythingLLM, leída el 23 de diciembre de 2026). Según su README, Onyx recupera los permisos de acceso de las fuentes conectadas junto con los datos. El README de PrivateGPT indica que OAuth y las organizaciones no están disponibles. La guía de la DSK sobre RAG (versión 1.0, octubre de 2025) pide tratar las restricciones de acceso en la base de datos vectorial y en los documentos de referencia, porque no se pueden controlar dentro del LLM. Esto es información general y no constituye asesoramiento legal.',
           },
         ],
       },
@@ -3448,7 +3781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Cuál es la mejor herramienta RAG para documentos empresariales?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Para la mayoría de los equipos empresariales: AnythingLLM — gratis, local, sin código, multiusuario. Para trabajo intensivo en documentos con tablas y páginas escaneadas: RAGFlow. Para despliegues offline estrictos: PrivateGPT.',
+            text: 'Para la mayoría de los equipos empresariales: AnythingLLM — gratis, local, sin código, multiusuario en su versión Docker. Para trabajo intensivo en documentos con tablas y páginas escaneadas: RAGFlow. Para conectores a aplicaciones de trabajo con los permisos de acceso de las fuentes: Onyx. Para desarrolladores que quieren una capa API sobre modelos locales: PrivateGPT.',
           },
         },
         {
@@ -3456,7 +3789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Pueden las herramientas RAG trabajar con documentos de SharePoint?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'AnythingLLM admite SharePoint como fuente de datos; LlamaIndex tiene un cargador de datos de SharePoint para pipelines personalizados.',
+            text: 'La cobertura de conectores varía según la herramienta, así que consulta la documentación de cada una. Según su README, Onyx indexa el contenido de más de 50 aplicaciones y recupera los permisos de acceso junto con los datos. PromptQuorum no encontró un conector de SharePoint en la documentación de AnythingLLM que leyó. Para las herramientas sin conector, exporta los documentos antes de la ingesta.',
           },
         },
         {
@@ -3475,29 +3808,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'No — la inferencia local es necesaria pero no suficiente. Comprueba si hay plugins que llaman a la nube, telemetría, llamadas externas de embedding/OCR y controles de acceso adecuados antes de considerar un despliegue como privado. Esto es información general y no constituye asesoramiento legal; consulta con tu delegado de protección de datos o un asesor jurídico sobre el RGPD.',
           },
         },
+        {
+          '@type': 'Question',
+          name: '¿Qué herramientas RAG admiten acceso por usuario a los documentos?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'La versión Docker de AnythingLLM ofrece un modo multiusuario con permisos por rol. Según su README, Onyx recupera los permisos de acceso de las fuentes conectadas junto con los datos. El README de PrivateGPT indica que OAuth y las organizaciones no están disponibles. Esto es información general y no constituye asesoramiento legal.',
+          },
+        },
       ],
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
       name: 'Mejores herramientas RAG para documentos empresariales 2026',
-      numberOfItems: 6,
+      numberOfItems: 7,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'AnythingLLM', description: 'La mejor plataforma RAG sin código para equipos empresariales' },
         { '@type': 'ListItem', position: 2, name: 'RAGFlow', description: 'La mejor opción para documentos complejos — tablas, escaneos, citas' },
-        { '@type': 'ListItem', position: 3, name: 'PrivateGPT', description: 'El chat de documentos offline más sencillo para un solo usuario' },
+        { '@type': 'ListItem', position: 3, name: 'Onyx', description: 'La mejor opción para aplicaciones de trabajo conectadas con permisos de acceso de las fuentes' },
         { '@type': 'ListItem', position: 4, name: 'Open WebUI', description: 'El mejor complemento RAG para usuarios existentes de Ollama' },
         { '@type': 'ListItem', position: 5, name: 'Dify', description: 'La mejor opción para construir aplicaciones de IA donde RAG es un componente' },
         { '@type': 'ListItem', position: 6, name: 'LlamaIndex', description: 'El mejor framework para desarrolladores con pipelines RAG personalizados' },
+        { '@type': 'ListItem', position: 7, name: 'PrivateGPT', description: 'Capa API autoalojada con citas para modelos locales' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: 'Mejores herramientas RAG para documentos empresariales 2026: IA local y privada comparada',
-      description: 'Compara AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify y LlamaIndex para RAG local de documentos empresariales en 2026, por categoría y perfil de comprador.',
+      description: 'Compara AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex y PrivateGPT para RAG local de documentos empresariales en 2026, por categoría y perfil de comprador.',
       author: { '@type': 'Person', name: 'Hans Kuepper' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/es/power-local-llm/best-rag-tools-for-business-documents-2026',
       inLanguage: 'es',
       'proficiencyLevel': 'Intermediate',
@@ -3505,10 +3847,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   pt: {
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-19',
-    last_full_refresh: '2026-11-19',
-    next_seo_review_due: '2026-12-19',
-    last_seo_review: '2026-11-19',
+    next_refresh_due: '2027-01-22',
+    last_full_refresh: '2026-12-23',
+    next_seo_review_due: '2027-01-22',
+    last_seo_review: '2026-12-23',
     current_hardware_mentioned: ['Beelink EQ14', 'GMKtec G3 Plus', 'Minisforum UM890 Pro'],
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
@@ -3517,10 +3859,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Melhores Ferramentas RAG para Documentos Corporativos 2026: IA Local e Privada Comparada',
     seoTitle: 'Melhores Ferramentas RAG Locais para Documentos 2026',
     intro:
-      'Compare as melhores plataformas RAG locais para PDFs, arquivos do Word, Excel, contratos e bases de conhecimento internas — quais ferramentas funcionam com o Ollama, suportam vários usuários, fornecem citações e mantêm os dados corporativos privados fora da nuvem. Este guia organiza nove ferramentas em três categorias reais (aplicações prontas para uso, construtores de fluxo de trabalho de IA e frameworks/infraestrutura para desenvolvedores), indica uma escolha específica por perfil de empresa e mostra o hardware que um stack de RAG corporativo realmente exige.',
-    metaDescription: 'Melhores ferramentas RAG para documentos corporativos: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI e Dify comparados por categoria e hardware necessário.',
-    twitterDescription: 'Melhores ferramentas RAG locais para documentos corporativos 2026 — AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify e LlamaIndex, organizados por perfil de comprador, com o stack de hardware por trás de cada um.',
-    readTime: '14 min de leitura',
+      'Compare as melhores plataformas RAG locais para PDFs, arquivos do Word, Excel, contratos e bases de conhecimento internas — quais ferramentas funcionam com o Ollama, suportam vários usuários, fornecem citações e mantêm os dados corporativos privados fora da nuvem. Este guia organiza dez ferramentas em três categorias reais (aplicações prontas para uso, construtores de fluxo de trabalho de IA e frameworks/infraestrutura para desenvolvedores), indica uma escolha específica por perfil de empresa e mostra o hardware que um stack de RAG corporativo realmente exige.',
+    metaDescription: 'Ferramentas RAG para documentos corporativos comparadas: AnythingLLM, RAGFlow, Onyx, Open WebUI e Dify por categoria, licença, permissões e hardware.',
+    twitterDescription: 'Ferramentas RAG para documentos corporativos — AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex e PrivateGPT, organizados por perfil de comprador, com licenças e hardware.',
+    readTime: '16 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Equipes corporativas e desenvolvedores escolhendo software de RAG local para perguntas e respostas privadas sobre documentos',
     primaryTerm: 'melhores ferramentas rag para documentos corporativos',
@@ -3528,27 +3870,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'melhores ferramentas rag para documentos corporativos',
       'software rag local 2026',
       'anythingllm vs ragflow',
+      'ragflow vs anythingllm',
       'rag privado para empresas',
       'comparação de ferramentas rag',
       'requisitos de hardware para rag local',
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-23',
     leadAnswerBlock:
-      '**O AnythingLLM é nossa principal recomendação para a maioria das equipes em 2026: lida com PDF, Word, Excel e URLs, pode rodar localmente com o Ollama e oferece espaços multiusuário sem programar.** Baseado em documentação publicada e especificações de fornecedores, sem testes de laboratório. → [Conheça o AnythingLLM](https://anythingllm.com)',
+      '**Segundo o PromptQuorum, o AnythingLLM é a opção mais sólida para a maioria das equipes: é gratuito, roda localmente com o Ollama e sua versão Docker adiciona espaços multiusuário.** Baseado em documentação lida em 23 de dezembro de 2026, sem testes práticos. → [Conheça o AnythingLLM](https://anythingllm.com)',
     quickAnswerTop: {
       question: 'Qual é a melhor ferramenta RAG para documentos corporativos?',
       answer:
-        'Para a maioria das equipes corporativas: AnythingLLM (gratuito, local, sem código, espaços de trabalho multiusuário, roda com o Ollama). Para fluxos de trabalho com muitos documentos, tabelas e páginas digitalizadas: RAGFlow. Para ambientes offline/isolados rigorosos: PrivateGPT. Se você já usa o Ollama e quer RAG sem um segundo aplicativo: Open WebUI. Para construir uma aplicação de IA na qual o RAG é um componente: Dify. Para desenvolvedores que querem controle total do pipeline: LlamaIndex, combinado com um banco de dados vetorial como Chroma, Qdrant ou Weaviate.',
+        'Para a maioria das equipes corporativas: AnythingLLM (gratuito, sem código, roda com o Ollama, multiusuário na versão Docker). Para fluxos de trabalho com muitos documentos, tabelas e páginas digitalizadas: RAGFlow. Para conectores com aplicativos de trabalho e as permissões de acesso de cada fonte: Onyx (segundo o README). Se você já usa o Ollama e quer RAG sem um segundo aplicativo: Open WebUI. Para construir uma aplicação de IA na qual o RAG é um componente: Dify. Para desenvolvedores que querem controle total do pipeline: LlamaIndex, combinado com um banco de dados vetorial como Chroma, Qdrant ou Weaviate, ou o PrivateGPT como camada de API sobre um servidor de modelos local.',
       bullets: [
-        'Melhor no geral: AnythingLLM — sem código, multiusuário, local, gratuito',
+        'Melhor no geral: AnythingLLM — gratuito, sem código, local; o modo multiusuário exige a versão Docker',
         'Melhor para documentos complexos: RAGFlow — tabelas, digitalizações, citações',
-        'Melhor para privacidade rigorosa: PrivateGPT — projetado para uso offline; confira as configurações de telemetria',
+        'Melhor para conectores de aplicativos de trabalho: Onyx — mais de 50 aplicativos, segundo o README',
         'Melhor se você já usa o Ollama: Open WebUI',
         'Melhor para fluxos de trabalho de aplicações de IA: Dify — construtor visual, agentes',
-        'Melhor framework para desenvolvedores: LlamaIndex — controle total do pipeline',
+        'Melhores ferramentas para desenvolvedores: LlamaIndex (framework), PrivateGPT (camada de API)',
       ],
-      updatedDate: '2026-08',
     },
     snippetBlocks: [
       {
@@ -3583,6 +3925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'RAGFlow', anchor: 'ragflow' },
       { label: 'PrivateGPT', anchor: 'privategpt' },
       { label: 'Open WebUI', anchor: 'open-webui' },
+      { label: 'Onyx', anchor: 'onyx' },
       { label: 'Dify', anchor: 'dify' },
       { label: 'LlamaIndex', anchor: 'llamaindex' },
       { label: 'Bancos de Dados Vetoriais', anchor: 'vector-databases' },
@@ -3590,11 +3933,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Requisitos de Hardware', anchor: 'hardware-guide' },
       { label: 'O Que o RAG Corporativo Pode Fazer?', anchor: 'use-cases' },
       { label: 'Quando o RAG Dá Errado', anchor: 'when-rag-fails' },
+      { label: 'Piloto com Seus Documentos', anchor: 'pilot' },
       { label: 'O RAG Local É Realmente Privado?', anchor: 'privacy-security' },
       { label: 'Documentos Corporativos Multilíngues', anchor: 'multilingual' },
       { label: 'Custo Local vs. Nuvem', anchor: 'cost-comparison' },
-      { label: 'Nosso Stack Recomendado', anchor: 'recommended-stack' },
-      { label: 'Como Avaliamos', anchor: 'methodology' },
+      { label: 'Stack Inicial do PromptQuorum', anchor: 'recommended-stack' },
+      { label: 'Método de Avaliação do PromptQuorum', anchor: 'methodology' },
       { label: 'Perguntas Frequentes', anchor: 'faq' },
     ],
     sections: {
@@ -3602,18 +3946,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-verdict',
         title: 'Veredito Rápido',
         highlight: true,
-        content: 'Uma escolha por perfil de comprador, verificada em 19 de novembro de 2026 com base na documentação e na atividade no GitHub de cada projeto — não uma comparação prática em laboratório.',
+        content: 'Uma escolha por perfil de comprador, com base na documentação e na atividade no GitHub de cada projeto, lidas em 23 de dezembro de 2026 — não uma comparação prática em laboratório.',
         items: [
           '**Melhor no geral: AnythingLLM.** A melhor escolha para a maioria das empresas que querem consultar documentos de forma privada sem construir um sistema RAG do zero.',
           '**Melhor para documentos complexos: RAGFlow.** A melhor opção quando estrutura do documento, extração de tabelas e qualidade de recuperação importam mais do que simplicidade.',
-          '**Melhor para implantações estritamente offline: PrivateGPT.** A melhor opção quando manter os documentos em um ambiente rigorosamente controlado e isolado da rede é a prioridade.',
+          '**Melhor para conectores de aplicativos de trabalho: Onyx.** A melhor opção quando as respostas precisam vir de muitos aplicativos conectados (mais de 50, segundo o README) e respeitar as permissões de acesso dos aplicativos de origem.',
           '**Melhor se você já usa o Ollama: Open WebUI.** A melhor opção quando você não quer instalar um segundo aplicativo completo só para conversar com documentos.',
           '**Melhor para fluxos de trabalho de aplicações de IA: Dify.** A melhor opção quando o RAG é apenas um componente de uma aplicação de IA ou fluxo de agentes maior.',
-          '**Melhor framework para desenvolvedores: LlamaIndex.** A melhor opção quando você quer construir e controlar seu próprio pipeline RAG personalizado.',
+          '**Melhores ferramentas para desenvolvedores: LlamaIndex e PrivateGPT.** O LlamaIndex para construir e controlar seu próprio pipeline RAG personalizado; o PrivateGPT como camada de API com citações sobre um servidor de inferência local.',
         ],
         affiliateLinks: [
           { label: 'Conheça o AnythingLLM →', url: 'https://anythingllm.com', productName: 'AnythingLLM', productCategory: 'RAG software' },
           { label: 'Explore o RAGFlow →', url: 'https://ragflow.io', productName: 'RAGFlow', productCategory: 'RAG software' },
+          { label: 'Conheça o Onyx →', url: 'https://github.com/onyx-dot-app/onyx', productName: 'Onyx', productCategory: 'RAG software' },
           { label: 'Veja os melhores mini PCs para rodar →', url: '/pt/local-llms/best-mini-pcs-local-llm', productName: 'Local RAG hardware', productCategory: 'Mini PC' },
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'Conheça o PrivateGPT →' },
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Conheça o Open WebUI →' },
@@ -3628,22 +3973,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Avaliação do PromptQuorum, baseada na documentação de cada projeto, na atividade no GitHub e nas especificações publicadas pelos fornecedores — não um benchmark prático em laboratório.** As pontuações refletem a adequação especificamente para consultas privadas em documentos corporativos.',
         columns: ['Ferramenta', 'Sem código', 'Multiusuário', 'Manuseio de documentos', 'Melhor para'],
         rows: [
-          { 'Ferramenta': '[AnythingLLM](https://anythingllm.com)', 'Sem código': 'Sim', 'Multiusuário': 'Sim (espaços de trabalho)', 'Manuseio de documentos': '9/10', 'Melhor para': 'A maioria das equipes corporativas' },
+          { 'Ferramenta': '[AnythingLLM](https://anythingllm.com)', 'Sem código': 'Sim', 'Multiusuário': 'Sim (versão Docker)', 'Manuseio de documentos': '9/10', 'Melhor para': 'A maioria das equipes corporativas' },
           { 'Ferramenta': '[RAGFlow](https://ragflow.io)', 'Sem código': 'Sim', 'Multiusuário': 'Sim', 'Manuseio de documentos': '9.5/10', 'Melhor para': 'Tabelas, digitalizações, layouts complexos' },
-          { 'Ferramenta': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'Sem código': 'Interface básica', 'Multiusuário': 'Não', 'Manuseio de documentos': '7/10', 'Melhor para': 'Uso offline/isolado rigoroso' },
+          { 'Ferramenta': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'Sem código': 'Somente interface de demonstração', 'Multiusuário': 'Não', 'Manuseio de documentos': '7/10', 'Melhor para': 'Desenvolvedores: camada de API + citações' },
           { 'Ferramenta': '[Open WebUI](https://openwebui.com)', 'Sem código': 'Sim', 'Multiusuário': 'Sim', 'Manuseio de documentos': '8/10', 'Melhor para': 'Quem já usa Ollama' },
           { 'Ferramenta': '[Dify](https://dify.ai)', 'Sem código': 'Sim (construtor visual)', 'Multiusuário': 'Sim', 'Manuseio de documentos': '8/10', 'Melhor para': 'Fluxos de aplicações de IA' },
           { 'Ferramenta': '[LlamaIndex](https://www.llamaindex.ai)', 'Sem código': 'Não (SDK Python)', 'Multiusuário': 'Personalizável', 'Manuseio de documentos': '9.5/10', 'Melhor para': 'Pipelines personalizados' },
         ],
-        note: 'Essas pontuações são a avaliação editorial do PromptQuorum, derivada da documentação publicada e da atividade dos projetos no GitHub (veja "Como Avaliamos" abaixo) — elas não são resultado de o PromptQuorum ter rodado essas ferramentas contra um corpus de benchmark.',
+        note: 'Essas pontuações são a avaliação editorial do PromptQuorum, derivada da documentação publicada e da atividade dos projetos no GitHub (veja "Como o PromptQuorum Avaliou Estas Ferramentas" abaixo) — elas não são resultado de o PromptQuorum ter rodado essas ferramentas contra um corpus de benchmark.',
       },
       tldr: {
         id: 'tldr',
         isTldr: true,
         items: [
-          'Segundo a avaliação do PromptQuorum, o AnythingLLM é a ferramenta RAG completa mais sólida para equipes corporativas — sem código, multiusuário, roda com o Ollama localmente',
+          'Segundo a avaliação do PromptQuorum, o AnythingLLM é a ferramenta RAG completa mais sólida para equipes corporativas — sem código, multiusuário no modo Docker, roda com o Ollama localmente',
           'O RAGFlow é a escolha mais forte para trabalho pesado em documentos — tabelas, páginas digitalizadas, notas de rodapé e recuperação com muitas citações',
-          'O PrivateGPT é a opção mais simples para implantações offline/isoladas de usuário único',
+          'O Onyx serve a equipes cujo conhecimento está espalhado por muitos aplicativos conectados e que querem herdar as permissões de acesso das fontes',
+          'O PrivateGPT 1.0 é uma camada de API para desenvolvedores, não um aplicativo de equipe pronto para uso; sua interface integrada é uma demonstração',
           'O Open WebUI estende o RAG a uma infraestrutura que você talvez já use, se roda o Ollama',
           'O Dify é um perfil de comprador totalmente diferente — ele constrói aplicações de IA e fluxos de agentes, não apenas conversa com documentos',
           'O LlamaIndex dá aos desenvolvedores controle total do pipeline; combine-o com um banco de dados vetorial como Chroma, Qdrant ou Weaviate',
@@ -3654,29 +4000,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'disclosure',
         title: 'Divulgação',
         content:
-          'Esta página contém links de produtos e software, não links de afiliados. O PromptQuorum não tem nenhuma relação de afiliado atual com AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant ou Weaviate, e não recebe comissão por cliques ou compras feitas por meio desta página. As recomendações são baseadas na documentação de cada projeto, na atividade de seus repositórios no GitHub e em comparações de recursos publicadas, verificadas em 19 de novembro de 2026 — não em testes práticos do PromptQuorum com um conjunto de documentos de benchmark.',
+          'Esta página contém links de produtos e software, não links de afiliados. O PromptQuorum não tem nenhuma relação de afiliado atual com AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant ou Weaviate, e não recebe comissão por cliques ou compras feitas por meio desta página. As recomendações são baseadas na documentação de cada projeto, na atividade de seus repositórios no GitHub e em comparações de recursos publicadas, lidas em 23 de dezembro de 2026 — não em testes práticos do PromptQuorum com um conjunto de documentos de benchmark.',
       },
       comparison: {
         id: 'comparison',
         title: 'Ferramentas RAG em Resumo',
         content:
-          '**Essas nove ferramentas não são todas o mesmo tipo de produto — separá-las em três categorias deixa a decisão de compra muito mais clara.**',
+          '**Essas dez ferramentas não são todas o mesmo tipo de produto — separá-las em três categorias deixa a decisão de compra muito mais clara.**',
         items: [
-          '**Categoria A — Aplicações RAG prontas para uso:** AnythingLLM, RAGFlow, PrivateGPT, Open WebUI. Instale, aponte para seus documentos e comece a fazer perguntas.',
+          '**Categoria A — Aplicações RAG prontas para uso:** AnythingLLM, RAGFlow, Onyx, Open WebUI. Instale, aponte para seus documentos e comece a fazer perguntas.',
           '**Categoria B — Construtores de aplicações de IA:** Dify (e ferramentas visuais de fluxo de trabalho semelhantes). O RAG é um nó dentro de uma aplicação ou fluxo de agentes maior, não o produto inteiro.',
-          '**Categoria C — Frameworks e infraestrutura para desenvolvedores:** LlamaIndex (framework), Chroma, Qdrant, Weaviate (bancos de dados vetoriais). Você monta essas peças no seu próprio pipeline personalizado.',
+          '**Categoria C — Frameworks e infraestrutura para desenvolvedores:** LlamaIndex (framework), PrivateGPT (camada de API), Chroma, Qdrant, Weaviate (bancos de dados vetoriais). Você monta essas peças no seu próprio pipeline personalizado.',
+          'A coluna Licença foi lida no arquivo LICENSE de cada projeto em 23 de dezembro de 2026; vários projetos acrescentam condições a uma licença padrão.',
         ],
         columns: ['Ferramenta', 'Categoria', 'Interface sem código', 'Multiusuário', 'LLM local', 'Licença'],
         rows: [
-          { 'Ferramenta': '[AnythingLLM](https://anythingllm.com)', 'Categoria': 'A — Aplicação', 'Interface sem código': 'Sim', 'Multiusuário': 'Sim (espaços de trabalho)', 'LLM local': 'Ollama, LM Studio', 'Licença': 'MIT' },
+          { 'Ferramenta': '[AnythingLLM](https://anythingllm.com)', 'Categoria': 'A — Aplicação', 'Interface sem código': 'Sim', 'Multiusuário': 'Sim (versão Docker)', 'LLM local': 'Ollama, LM Studio', 'Licença': 'MIT' },
           { 'Ferramenta': '[RAGFlow](https://ragflow.io)', 'Categoria': 'A — Aplicação', 'Interface sem código': 'Sim', 'Multiusuário': 'Sim', 'LLM local': 'Ollama e outros', 'Licença': 'Apache 2.0' },
-          { 'Ferramenta': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'Categoria': 'A — Aplicação', 'Interface sem código': 'Interface básica', 'Multiusuário': 'Não', 'LLM local': 'Ollama, llama.cpp', 'Licença': 'Apache 2.0' },
+          { 'Ferramenta': '[Onyx](https://github.com/onyx-dot-app/onyx)', 'Categoria': 'A — Aplicação', 'Interface sem código': 'Sim', 'Multiusuário': 'Sim', 'LLM local': 'Ollama, vLLM, LiteLLM e outros', 'Licença': 'MIT (código enterprise em ee)' },
           { 'Ferramenta': '[Open WebUI](https://openwebui.com)', 'Categoria': 'A — Aplicação', 'Interface sem código': 'Sim', 'Multiusuário': 'Sim', 'LLM local': 'Nativo do Ollama', 'Licença': 'Open WebUI License (BSD-3 + cláusula de marca)' },
-          { 'Ferramenta': '[Dify](https://dify.ai)', 'Categoria': 'B — Construtor de apps', 'Interface sem código': 'Sim (visual)', 'Multiusuário': 'Sim', 'LLM local': 'Ollama e outros', 'Licença': 'Apache 2.0 (parcial)' },
+          { 'Ferramenta': '[Dify](https://dify.ai)', 'Categoria': 'B — Construtor de apps', 'Interface sem código': 'Sim (visual)', 'Multiusuário': 'Sim', 'LLM local': 'Ollama e outros', 'Licença': 'Apache 2.0 (modificada, condições extras)' },
           { 'Ferramenta': '[LlamaIndex](https://www.llamaindex.ai)', 'Categoria': 'C — Framework', 'Interface sem código': 'Não (SDK Python)', 'Multiusuário': 'Personalizável', 'LLM local': 'Ollama, llama.cpp', 'Licença': 'MIT' },
+          { 'Ferramenta': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'Categoria': 'C — Camada de API', 'Interface sem código': 'Somente interface de demonstração', 'Multiusuário': 'Não', 'LLM local': 'Ollama e outros servidores compatíveis com OpenAI', 'Licença': 'Apache 2.0' },
           { 'Ferramenta': '[Chroma](https://www.trychroma.com)', 'Categoria': 'C — Banco vetorial', 'Interface sem código': 'Não (API)', 'Multiusuário': 'Sim (modo servidor)', 'LLM local': 'N/A', 'Licença': 'Apache 2.0' },
           { 'Ferramenta': '[Qdrant](https://qdrant.tech)', 'Categoria': 'C — Banco vetorial', 'Interface sem código': 'Não (API)', 'Multiusuário': 'Sim', 'LLM local': 'N/A', 'Licença': 'Apache 2.0' },
-          { 'Ferramenta': '[Weaviate](https://weaviate.io)', 'Categoria': 'C — Banco vetorial', 'Interface sem código': 'Não (API)', 'Multiusuário': 'Sim', 'LLM local': 'N/A', 'Licença': 'BSD-3' },
+          { 'Ferramenta': '[Weaviate](https://weaviate.io)', 'Categoria': 'C — Banco vetorial', 'Interface sem código': 'Não (API)', 'Multiusuário': 'Sim', 'LLM local': 'N/A', 'Licença': 'BSD-3 (código enterprise em wl)' },
         ],
       },
       decisionTree: {
@@ -3686,24 +4034,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Só quero conversar com PDFs da empresa →** AnythingLLM',
           '**Preciso de processamento complexo de documentos (tabelas, digitalizações, contratos) →** RAGFlow',
-          '**Preciso de uma implantação offline rigorosa e isolada da rede →** PrivateGPT',
+          '**Preciso de respostas vindas de muitos aplicativos de trabalho conectados, com suas permissões de acesso →** Onyx',
           '**Já uso Ollama/Open WebUI →** Open WebUI, antes de instalar um segundo aplicativo',
           '**Quero construir uma aplicação de IA, não apenas uma ferramenta de chat →** Dify',
-          '**Sou desenvolvedor e estou construindo meu próprio produto de RAG →** LlamaIndex',
+          '**Sou desenvolvedor e estou construindo meu próprio produto de RAG →** LlamaIndex, ou PrivateGPT como camada de API com citações sobre um servidor de modelos local',
           '**Preciso de um banco de dados vetorial para um stack personalizado →** Chroma (mais simples), Qdrant (escala de produção) ou Weaviate (rico em recursos)',
-          '**1–5 usuários →** AnythingLLM. **5–50 usuários →** AnythingLLM ou Open WebUI. **Fluxos de trabalho com muitos documentos complexos →** RAGFlow.',
+          '**1–5 usuários →** AnythingLLM (versão Docker para vários usuários). **5–50 usuários →** AnythingLLM ou Open WebUI. **Fluxos de trabalho com muitos documentos complexos →** RAGFlow.',
         ],
       },
       anythingllm: {
         id: 'anythingllm',
         title: 'AnythingLLM — Melhor para Equipes Corporativas Sem Código',
         content:
-          'O AnythingLLM oferece uma plataforma RAG completa com uma interface no navegador que usuários sem conhecimento técnico conseguem operar. Você cria espaços de trabalho (um por departamento, projeto ou cliente), adiciona documentos e começa a conversar. Cada espaço de trabalho mantém seu próprio índice vetorial, então a biblioteca de NDAs do Jurídico não se mistura com a documentação de arquitetura da Engenharia.\n\nO AnythingLLM se conecta ao Ollama, ao LM Studio ou a qualquer API compatível com OpenAI. Para implantação local, um modelo local de porte médio na faixa de 14B a 30B (veja a observação sobre modelos em "Nosso Stack Recomendado" abaixo) lida com a maior parte das perguntas e respostas sobre documentos corporativos dentro de um orçamento de 32–64 GB de RAM. A edição Enterprise paga adiciona SSO, registros de auditoria e modelos de embedding personalizados — o produto básico é gratuito e pode ser hospedado por você mesmo.\n\n**Instalação:** um único comando Docker ou download do aplicativo de desktop em anythingllm.com. Nenhuma configuração por linha de comando é necessária.',
+          'O AnythingLLM oferece uma plataforma RAG completa com uma interface no navegador que usuários sem conhecimento técnico conseguem operar. Você cria espaços de trabalho (um por departamento, projeto ou cliente), adiciona documentos e começa a conversar. No modo multiusuário, um administrador define quais usuários veem quais espaços de trabalho e quais documentos.\n\nO AnythingLLM se conecta ao Ollama, ao LM Studio ou a qualquer API compatível com OpenAI. O porte de modelo adequado depende da sua RAM e da sua VRAM (veja a observação sobre modelos em "Stack Inicial do PromptQuorum" abaixo). A documentação (lida em 23 de dezembro de 2026) distingue duas edições: o aplicativo de desktop é para um único usuário, enquanto a versão Docker adiciona um modo multiusuário com permissões por função para cada usuário e widgets de chat incorporáveis. O AnythingLLM coleta telemetria anônima enquanto você não a desativa. Existe também o AnythingLLM Cloud hospedado, a US$ 50 por mês (com sua própria chave de API de LLM) e a US$ 99 por mês (com SLA de suporte de 72 horas), lido em 23 de dezembro de 2026 em [anythingllm.com/cloud](https://anythingllm.com/cloud); o software básico tem licença MIT e pode ser hospedado por você mesmo.\n\n**Instalação:** Docker ou aplicativo de desktop, conforme a documentação de instalação; o modo multiusuário exige a versão Docker.',
         affiliateLinks: [
           { productName: 'AnythingLLM', url: 'https://anythingllm.com', productCategory: 'software', label: 'Conheça o AnythingLLM →' },
         ],
-        pros: ['Não requer programação', 'Espaços de trabalho multiusuário', 'Suporta mais de 25 tipos de documentos', 'App de desktop + opções Docker', 'Ferramentas de agente integradas (busca na web, SQL)', 'Suporte a MCP — funciona com Claude e outros sistemas habilitados para MCP'],
-        cons: ['Recursos Enterprise (SSO, registros de auditoria) exigem o plano pago', 'As configurações de chunking exigem ajuste para documentos longos ou com estrutura incomum', 'A extração de tabelas/documentos digitalizados é mais fraca do que a do RAGFlow'],
+        pros: ['Não requer programação', 'Espaços de trabalho multiusuário com permissões por função (versão Docker)', 'Suporta PDF, TXT, DOCX e outros tipos de documento (README)', 'App de desktop + opções Docker', 'Ferramentas de agente integradas (busca na web, SQL)', 'Suporte a MCP — funciona com Claude e outros sistemas habilitados para MCP'],
+        cons: ['O modo multiusuário e os widgets de chat existem apenas na versão Docker; o aplicativo de desktop é para um único usuário', 'A telemetria anônima é coletada enquanto não for desativada', 'As configurações de chunking exigem ajuste para documentos longos ou com estrutura incomum', 'A extração de tabelas/documentos digitalizados é mais fraca do que a do RAGFlow'],
         verdict: 'Melhor para equipes corporativas de pequeno e médio porte que querem o RAG funcionando hoje, sem recursos de engenharia. Não escolha se você precisa de um pipeline de recuperação totalmente personalizado, orquestração sofisticada de agentes ou extração pesada de documentos digitalizados — nesses casos, prefira RAGFlow, Dify ou um stack personalizado com LlamaIndex/banco de dados vetorial.',
       },
       ragflow: {
@@ -3713,31 +4061,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**RAG simples com texto é fácil. Documentos corporativos nem sempre são texto simples — um contrato pode conter tabelas, notas de rodapé, cabeçalhos, páginas digitalizadas e referências cruzadas, e é exatamente aí que o RAGFlow foi feito para ajudar.** O RAGFlow é um mecanismo RAG de código aberto centrado em compreensão profunda de documentos — um analisador consciente do layout extrai tabelas, figuras e estrutura em vez de tratar um PDF como texto plano, e ele traz uma interface web visual, grafos de conhecimento no estilo GraphRAG e modos de raciocínio com agentes.',
         items: [
           'Melhor para: contratos, relatórios financeiros, especificações técnicas com tabelas, documentos digitalizados/com OCR, fluxos de recuperação com muitas citações.',
-          'Desenvolvimentos recentes adicionaram compilação de conhecimento no nível do conjunto de dados (estruturação no estilo wiki/grafo/linha do tempo), um analisador de OCR consciente do layout para tabelas e figuras, suporte a stemming multilíngue e "modos de pensamento" configuráveis para profundidade de recuperação com agentes — consulte o próprio changelog do ragflow.io para o conjunto de recursos atual antes de implantar, já que este projeto lança versões com frequência.',
+          'Desenvolvimentos recentes adicionaram compilação de conhecimento no nível do conjunto de dados (estruturação no estilo wiki/grafo/linha do tempo), um analisador de OCR consciente do layout para tabelas e figuras, suporte a stemming multilíngue e "modos de pensamento" configuráveis para profundidade de recuperação com agentes — consulte as [versões do RAGFlow no GitHub](https://github.com/infiniflow/ragflow/releases) para o conjunto de recursos atual antes de implantar, já que este projeto lança versões com frequência.',
+          'A documentação do RAGFlow (lida em 23 de dezembro de 2026) indica como configuração inicial recomendada 4 núcleos de CPU, 16 GB de RAM e 50 GB de disco livre, e esclarece que as necessidades reais dependem do mecanismo de documentos, do volume de dados, da carga de análise e da concorrência; modelos locais exigem recursos adicionais, e é preciso configurar um modelo de chat e um modelo de embedding.',
           'O RAGFlow deve ser avaliado diretamente contra o AnythingLLM, não contra um banco de dados vetorial — eles competem pela mesma decisão de compra de "aplicação RAG pronta para uso".',
         ],
         affiliateLinks: [
           { productName: 'RAGFlow', url: 'https://ragflow.io', productCategory: 'software', label: 'Conheça o RAGFlow →' },
         ],
         pros: ['Forte extração de estrutura de documentos (tabelas, digitalizações, layouts)', 'Interface web visual, sem necessidade de programação', 'Desenvolvimento ativo com lançamentos frequentes', 'Estruturação de conhecimento no estilo GraphRAG para corpora complexos'],
-        cons: ['Mais partes móveis do que o AnythingLLM para uma implantação simples', 'O ritmo acelerado de lançamentos exige checar a documentação atual antes de confiar em algum recurso específico'],
+        cons: ['Mais partes móveis do que o AnythingLLM para uma implantação simples; a configuração inicial recomendada é de 16 GB de RAM antes de qualquer modelo local', 'O ritmo acelerado de lançamentos exige checar a documentação atual antes de confiar em algum recurso específico'],
         verdict: 'Melhor quando a extração de documentos e a qualidade de recuperação em arquivos genuinamente complexos importam mais do que começar em cinco minutos.',
       },
       privategpt: {
         id: 'privategpt',
-        title: 'PrivateGPT — Configuração Local Mais Simples para Usuário Único',
+        title: 'PrivateGPT — Camada de API Auto-hospedada para Modelos Locais',
         content:
-          'O PrivateGPT é voltado para usuários individuais e ambientes rigorosamente controlados que querem uma experiência simples de "enviar PDFs e conversar", projetada para manter o processamento na sua própria máquina. A versão de código aberto lida com o stack completo: ingestão de documentos, embedding local, armazenamento vetorial e inferência, tudo autocontido.\n\nA configuração gira em torno de clonar o repositório e executar uma sequência local de instalação/inicialização, em vez de um serviço hospedado. A interface web aceita uploads de PDF e DOCX e inclui citações de fonte, para que você possa verificar qual trecho do documento gerou cada resposta.',
+          'O README do PrivateGPT 1.0 (lido em 23 de dezembro de 2026) o descreve como a camada de API de código aberto que transforma modelos locais em aplicações de IA de produção. Ele não executa modelos por conta própria: conecta-se a qualquer servidor de inferência compatível com OpenAI, como o Ollama, por meio da configuração `OPENAI_API_BASE`.\n\nO README menciona, entre outros recursos, ingestão de PDFs e documentos, recuperação com citações, análise de CSV e dados tabulares, consulta a bancos de dados e MCP. Uma interface de trabalho integrada permite enviar documentos e fazer perguntas com citações, mas o README a apresenta como uma demonstração, não como o produto principal, e espera que os desenvolvedores construam suas próprias aplicações sobre a API.',
         items: [
-          'Melhor para: documentos sensíveis, ambientes offline/isolados da rede, trabalho jurídico ou de pesquisa interna, organizações que especificamente não querem nenhum caminho de inferência na nuvem.',
-          'Ponto fraco: sem suporte multiusuário e uma interface mais básica do que a do AnythingLLM ou do RAGFlow — menos acessível para uma equipe corporativa comum, mais apropriado para uma única implantação rigorosamente controlada.',
+          'Melhor para: desenvolvedores e equipes técnicas que querem uma API de documentos auto-hospedada com citações na frente de um servidor de modelos local e que construirão a interface por conta própria.',
+          'Ponto fraco: o README indica que OAuth e organizações não estão disponíveis, então não é um produto multiusuário para equipes. LDAP/Active Directory, RBAC, conectores de SharePoint e Confluence e operação desconectada (air-gapped) são citados no README para o Zylon, uma plataforma comercial separada da mesma equipe, não para o PrivateGPT em si.',
         ],
         affiliateLinks: [
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'Conheça o PrivateGPT →' },
         ],
-        pros: ['Projetado para operação offline; confira as configurações de telemetria na documentação', 'Citações de fonte integradas', 'Configuração simples para indivíduos', 'Rápido com modelos locais menores'],
-        cons: ['Sem suporte multiusuário', 'Suporte a tipos de documento mais limitado do que AnythingLLM/RAGFlow', 'Interface básica comparada às ferramentas mais novas da categoria de aplicações'],
-        verdict: 'Melhor para profissionais individuais — advogados, pesquisadores, consultores — ou uma única implantação rigorosamente controlada, não para um rollout corporativo com várias pessoas.',
+        pros: ['Código aberto sob licença Apache 2.0', 'Citações de fonte integradas', 'Análise de CSV e dados tabulares integrada, segundo o README', 'Funciona com qualquer servidor de inferência compatível com OpenAI, inclusive o Ollama'],
+        cons: ['Sem suporte multiusuário (OAuth e organizações indicados como indisponíveis)', 'A interface integrada é uma demonstração; a interface de equipe ainda precisa ser construída', 'RBAC e conectores de SharePoint pertencem ao Zylon, não ao PrivateGPT'],
+        verdict: 'Melhor para desenvolvedores que querem uma camada de API com citações sobre modelos locais, não para um rollout corporativo multiusuário que precise de uma interface pronta para uso.',
       },
       openWebui: {
         id: 'open-webui',
@@ -3747,6 +4096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Melhor para: equipes que já usam Ollama para chat local e querem adicionar perguntas e respostas sobre documentos à infraestrutura existente, em vez de uma segunda aplicação completa.',
           'Já existe uma comparação mais aprofundada entre AnythingLLM, PrivateGPT e Open WebUI no PromptQuorum — veja a leitura relacionada abaixo, em vez de duplicar essa análise aqui.',
+          'A licença (arquivo LICENSE, lido em 23 de dezembro de 2026) é do tipo BSD com uma cláusula de marca adicional: não é permitido modificar ou remover a marca "Open WebUI", a menos que você tenha no máximo 50 usuários finais em qualquer período móvel de 30 dias, uma permissão por escrito ou uma licença enterprise.',
         ],
         affiliateLinks: [
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Conheça o Open WebUI →' },
@@ -3755,6 +4105,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         cons: ['Menos voltado especificamente para fluxos de trabalho de documentos corporativos do que AnythingLLM ou RAGFlow', 'As permissões de base de conhecimento/isolamento de espaço de trabalho parecem menos maduras, segundo a documentação publicada, do que o modelo de espaços de trabalho do AnythingLLM'],
         verdict: 'Melhor se o Ollama já é a base da sua IA local e você quer RAG sem adicionar uma segunda aplicação para manter.',
       },
+      onyx: {
+        id: 'onyx',
+        title: 'Onyx — Melhor para Aplicativos de Trabalho Conectados e Suas Permissões de Acesso',
+        content:
+          '**O Onyx se conecta a aplicativos de trabalho, indexa seu conteúdo e herda as permissões de acesso de cada fonte.** O README (lido em 23 de dezembro de 2026) informa que ele indexa o conhecimento de mais de 50 aplicativos e recupera os dados com seus metadados e permissões de acesso, oferece implantações auto-hospedadas, funciona com ambientes de LLM auto-hospedados como Ollama, LiteLLM e vLLM e com provedores hospedados, e descreve uma implantação que pode ser isolada da rede (air-gapped), na qual o índice de documentos, o banco de dados e o processamento rodam em um conjunto de serviços autônomo.',
+        items: [
+          'Melhor para: equipes com o conhecimento espalhado por muitos aplicativos conectados que querem respostas filtradas pelo que cada usuário pode ver no aplicativo de origem, em vez de enviar arquivos manualmente.',
+          'Licença: a edição Community tem licença MIT; o arquivo LICENSE (lido em 23 de dezembro de 2026) aplica a licença MIT fora dos diretórios `ee`, onde vale a Onyx Enterprise License.',
+          'A instalação é uma implantação com vários contêineres e workers em segundo plano que sincronizam os dados dos conectores; planeje mais trabalho de operação do que com um aplicativo de desktop.',
+        ],
+        affiliateLinks: [
+          { productName: 'Onyx', url: 'https://github.com/onyx-dot-app/onyx', productCategory: 'software', label: 'Conheça o Onyx →' },
+        ],
+        pros: ['Conectores para mais de 50 aplicativos, segundo o README', 'Herda as permissões de acesso das fontes junto com os dados', 'Funciona com Ollama, LiteLLM e vLLM e com provedores de LLM hospedados', 'Edição Community com licença MIT'],
+        cons: ['Mais componentes do que o AnythingLLM: vários contêineres e workers de sincronização', 'O código sob licença enterprise fica nos diretórios ee', 'A cobertura de conectores e a herança de permissões variam por fonte; teste cada conector do qual você depende'],
+        verdict: 'Melhor quando o conhecimento da empresa está espalhado por muitos aplicativos conectados e a recuperação precisa respeitar as permissões de acesso das fontes; mais pesado que o AnythingLLM para uma pasta de PDFs.',
+      },
       dify: {
         id: 'dify',
         title: 'Dify — Melhor Plataforma RAG para Construir Aplicações de IA',
@@ -3762,7 +4129,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O Dify não é simplesmente mais um app de conversa com documentos — é uma plataforma visual de fluxo de trabalho para construir aplicações de IA, na qual o RAG (por meio de um nó de Recuperação de Conhecimento) é um componente ao lado de agentes, engenharia de prompt e roteamento de modelos.** Um fluxo de trabalho RAG típico no Dify se parece com: documento corporativo → recuperação RAG → LLM → regras de negócio → fluxo de aprovação → e-mail/CRM/API. Esse é um comprador diferente de alguém que simplesmente quer conversar com 500 PDFs.',
         items: [
           'Melhor para: equipes que constroem uma aplicação de verdade em torno da recuperação de documentos — fluxos de aprovação, agentes de suporte ao cliente fundamentados em documentos internos, ou automações de várias etapas — não apenas uma interface de perguntas e respostas.',
-          'A auto-hospedagem é gratuita sob a licença própria do Dify (baseada na Apache 2.0, com condições adicionais); o Dify também oferece um plano em nuvem hospedado para equipes que não querem rodar sua própria infraestrutura.',
+          'A auto-hospedagem é gratuita sob a licença própria do Dify: Apache 2.0 com duas condições adicionais (arquivo LICENSE, lido em 23 de dezembro de 2026). Não é permitido operar um serviço multilocatário (um locatário equivale a um espaço de trabalho) sem autorização por escrito, nem remover ou alterar o logotipo e o copyright da interface.',
+          'O Dify também oferece um plano em nuvem hospedado para equipes que não querem rodar sua própria infraestrutura. A página de preços (lida em 23 de dezembro de 2026) indica Professional a US$ 590 por espaço de trabalho por ano (cobrança anual; 500 documentos de conhecimento, 5 GB de armazenamento vetorial, 3 membros), Team a US$ 1.590 por espaço de trabalho por ano (50 membros) e um plano Sandbox gratuito. Os valores são os preços em dólares cobrados pelo fornecedor, sem conversão para reais.',
           'Se sua necessidade real é "conversar com meus PDFs", o Dify é mais plataforma do que você precisa — escolha AnythingLLM ou RAGFlow e reconsidere o Dify se o requisito crescer para um fluxo de trabalho de várias etapas.',
         ],
         affiliateLinks: [
@@ -3776,11 +4144,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llamaindex',
         title: 'LlamaIndex — Melhor Framework RAG para Desenvolvedores',
         content:
-          'O LlamaIndex é um framework Python amplamente usado para construir sistemas RAG em produção. Diferente do AnythingLLM ou do RAGFlow, ele não tem interface integrada — em vez disso, oferece abstrações combináveis: carregadores de dados, tipos de índice (armazenamento vetorial, grafo de conhecimento, resumo), motores de consulta e fluxos de trabalho de agentes. Esse é o perfil de comprador "quero construir minha própria aplicação RAG", não "quero enviar 500 PDFs".\n\nPara integração com o Ollama, instale os pacotes `llama-index-llms-ollama` e de embeddings correspondentes. O LlamaIndex suporta Chroma, Qdrant, Weaviate e mais de 20 outros bancos de dados vetoriais como backends, e lida com estratégias de chunking, filtragem de metadados e busca híbrida.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader\nfrom llama_index.llms.ollama import Ollama\n\nllm = Ollama(model="qwen3:14b", request_timeout=120)\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine(llm=llm)\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
+          'O LlamaIndex é um framework Python amplamente usado para construir sistemas RAG em produção. Diferente do AnythingLLM ou do RAGFlow, ele não tem interface integrada — em vez disso, oferece abstrações combináveis: carregadores de dados, tipos de índice (armazenamento vetorial, grafo de conhecimento, resumo), motores de consulta e fluxos de trabalho de agentes. Esse é o perfil de comprador "quero construir minha própria aplicação RAG", não "quero enviar 500 PDFs".\n\nPara integração com o Ollama, instale os pacotes `llama-index-llms-ollama` e `llama-index-embeddings-ollama` e defina tanto o LLM quanto o modelo de embedding; o exemplo de Ollama local da documentação do LlamaIndex faz o mesmo, e deixar o modelo de embedding sem definir pode fazer o sistema recorrer a um padrão na nuvem. O LlamaIndex suporta Chroma, Qdrant, Weaviate e muitos outros bancos de dados vetoriais como backends, e lida com estratégias de chunking, filtragem de metadados e busca híbrida.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\nSettings.llm = Ollama(model="qwen3.5", request_timeout=120)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text", base_url="http://localhost:11434")\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine()\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
         affiliateLinks: [
           { productName: 'LlamaIndex', url: 'https://www.llamaindex.ai', productCategory: 'software', label: 'Conheça o LlamaIndex →' },
         ],
-        pros: ['Flexibilidade máxima de pipeline — ingestão, chunking, embeddings, recuperação, reordenação, avaliação, tudo controlável', 'Suporta todos os principais bancos de dados vetoriais', 'Comunidade grande e ativa', 'Nível de produção com opções de suporte corporativo'],
+        pros: ['Flexibilidade máxima de pipeline — ingestão, chunking, embeddings, recuperação, reordenação, avaliação, tudo controlável', 'Suporta muitos bancos de dados vetoriais', 'Comunidade grande e ativa', 'Nível de produção com opções de suporte corporativo'],
         cons: ['Requer conhecimento de Python', 'Sem interface integrada — você constrói a interface separadamente', 'Mais configuração do que qualquer ferramenta pronta para uso da Categoria A'],
         verdict: 'Melhor para equipes de desenvolvimento que constroem aplicações RAG específicas de domínio e precisam de controle refinado sobre chunking, recuperação e reordenação — use com um banco de dados vetorial, não como um produto independente.',
       },
@@ -3789,9 +4157,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Bancos de Dados Vetoriais: A Camada de Infraestrutura',
         content: '**Normalmente você não "compra" um banco de dados vetorial como usuário corporativo — é um componente dentro de uma arquitetura RAG, usado por desenvolvedores que constroem um stack personalizado com LlamaIndex ou um framework semelhante, não um produto que as empresas instalam diretamente.**',
         items: [
-          '**Chroma** — melhor para RAG local simples, voltado para desenvolvedores. Armazena embeddings em SQLite para uso incorporado, ou roda como um servidor independente para acesso multicliente; suporta filtragem por metadados. Gratuito e de código aberto; também existe uma opção gerenciada, o Chroma Cloud, para equipes que querem infraestrutura hospedada.',
+          '**Chroma** — melhor para RAG local simples, voltado para desenvolvedores. Armazena embeddings em SQLite para uso incorporado, ou roda como um servidor independente para acesso multicliente; suporta filtragem por metadados. Gratuito e de código aberto (Apache 2.0). Segundo o anúncio da Chroma de 23 de outubro de 2026, a empresa fechou acordo para se juntar à Replit, encerrará em 60 dias o serviço hospedado Chroma Cloud, e o Chroma de código aberto continua; planeje, portanto, a auto-hospedagem em vez de um plano gerenciado.',
           '**Qdrant** — melhor para implantações de produção maiores que precisam de desempenho em escala, com um mecanismo documentado em Rust e opções tanto auto-hospedadas quanto gerenciadas.',
-          '**Weaviate** — melhor para infraestrutura vetorial rica em recursos, incluindo busca híbrida integrada e integrações modulares.',
+          '**Weaviate** — melhor para infraestrutura vetorial rica em recursos, incluindo busca híbrida integrada e integrações modulares. O repositório tem licença BSD-3, exceto o diretório `wl`, regido pela Weaviate License.',
           'Se você é um comprador corporativo, não um desenvolvedor: quase certamente você quer uma aplicação da Categoria A (AnythingLLM, RAGFlow) ou um construtor da Categoria B (Dify), não um banco de dados vetorial independente.',
         ],
       },
@@ -3824,6 +4192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Porte da empresa': 'Corporativo', 'Documentos': '100 mil+', 'RAM': '128 GB+', 'GPU': '24 GB+ VRAM', 'Configuração sugerida': 'Servidor dedicado / múltiplas GPUs' },
         ],
         items: [
+          'As linhas acima são estimativas de planejamento do PromptQuorum, não especificações de fabricante nem medições. Como referência, a documentação do RAGFlow (lida em 23 de dezembro de 2026) indica 4 núcleos de CPU, 16 GB de RAM e 50 GB de disco livre como configuração inicial recomendada, antes de qualquer modelo local.',
           '**Precisa de um servidor RAG de baixo custo?** Veja os [melhores mini PCs para LLMs locais](/pt/local-llms/best-mini-pcs-local-llm).',
           '**Precisa de aceleração por GPU para modelos maiores ou mais usuários simultâneos?** Veja o [guia de compra de GPU para LLMs locais](/pt/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
           '**Precisa de uma estação de trabalho completa?** Veja o [guia de montagem de estação de trabalho de IA local](/pt/power-local-llm/local-ai-workstation-build-guide).',
@@ -3863,6 +4232,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O LLM entendeu mal ou generalizou demais a partir do contexto recuperado',
         ],
       },
+      pilot: {
+        id: 'pilot',
+        title: 'Teste uma Ferramenta RAG com Seus Próprios Documentos',
+        content: '**Um piloto com seus próprios arquivos ensina mais do que qualquer tabela comparativa, inclusive esta.**',
+        items: [
+          '**Escolha uma única tarefa.** Por exemplo, "responder perguntas sobre contratos com fornecedores", não "buscar tudo".',
+          '**Escreva as perguntas primeiro.** Reúna perguntas reais cujas respostas você já conhece pelos seus próprios documentos.',
+          '**Inclua os arquivos difíceis.** Adicione digitalizações, tabelas, páginas multilíngues e PDFs muito longos, não apenas texto limpo.',
+          '**Confira cada resposta com sua citação.** Conte separadamente as recuperações erradas e os erros de redação do modelo.',
+          '**Teste as permissões com dois usuários.** Verifique se um usuário sem acesso a um documento ou espaço de trabalho nunca o vê nas respostas.',
+          '**Revise as configurações de rede e telemetria.** Verifique quais serviços externos a ferramenta chama, se chamar algum, durante a ingestão e o chat.',
+          '**Rode duas ferramentas sobre o mesmo conjunto.** Compare-as com os mesmos documentos e as mesmas perguntas antes de decidir.',
+        ],
+      },
       privacySecurity: {
         id: 'privacy-security',
         title: 'O RAG Local É Realmente Privado?',
@@ -3870,6 +4253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Uma implantação local ainda pode expor dados por meio de: APIs de nuvem chamadas por um plugin ou integração, telemetria que a ferramenta envia por padrão, serviços externos de embedding ou OCR, chamadas de ferramentas de busca na web, backups remotos ou acesso de rede configurado incorretamente.',
           'Para uma implantação corporativa sensível, verifique: os dados permanecem locais, os embeddings permanecem locais, a inferência do LLM permanece local, nenhuma API externa desnecessária é chamada, existem controles de acesso por espaço de trabalho/coleção, há registros de auditoria disponíveis, o armazenamento é criptografado e existe uma política de backup/exclusão.',
+          'A Conferência alemã de proteção de dados (DSK) publicou orientações sobre sistemas de IA generativa com RAG (versão 1.0, outubro de 2025; [PDF](https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/orientierungshilfen/2025-DSK-OH_RAG.pdf), lido em 23 de dezembro de 2026, em alemão). Elas indicam que um conceito de direitos e funções deve restringir o acesso a partes do banco de dados vetorial e aos documentos de referência, porque o acesso não pode ser controlado dentro do próprio LLM; que dados pessoais nos documentos de referência ou no banco vetorial exigem base jurídica; e que os direitos dos titulares (art. 15 e seguintes do GDPR) se aplicam a prompts, saídas, documentos de referência e ao banco vetorial. Pedem uma avaliação caso a caso. Esta é uma informação geral e não constitui aconselhamento jurídico.',
           'Para a lista de verificação completa, veja a [Lista de Verificação de Segurança e Privacidade de LLMs Locais](/pt/local-llms/local-llm-security-privacy-checklist).',
         ],
         affiliateLinks: [
@@ -3885,11 +4269,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Corpus': 'Somente inglês', 'Ponto de partida': 'nomic-embed-text' },
           { 'Corpus': 'Inglês + alemão/francês', 'Ponto de partida': 'Um modelo de embedding multilíngue' },
           { 'Corpus': 'Multilíngue europeu', 'Ponto de partida': 'multilingual-e5-large' },
-          { 'Corpus': 'Chinês/japonês', 'Ponto de partida': 'Teste embeddings multilíngues antes de decidir' },
+          { 'Corpus': 'Chinês/japonês', 'Ponto de partida': 'bge-m3 ou multilingual-e5-large, testado nos seus arquivos' },
           { 'Corpus': 'Corpus global misto', 'Ponto de partida': 'Faça benchmark de 2–3 modelos de embedding antes de implantar' },
         ],
         items: [
           'Veja [Melhores Modelos de Embedding Locais para RAG](/pt/power-local-llm/best-embedding-models-local-rag-2026) para uma comparação atual completa, em vez de tratar esta tabela como definitiva.',
+          'Exemplo japonês: a ficha do modelo Ruri v3 (cl-nagoya, lida em 23 de dezembro de 2026) descreve um modelo de embedding de texto japonês que aceita sequências de até 8.192 tokens, com pontuação média JMTEB de 77,24 no tamanho 310m; a ficha do BGE-M3 indica suporte a mais de 100 idiomas e até 8.192 tokens.',
+          'Exemplo coreano: o conjunto RAG-Evaluation-Dataset-KO da Allganize no Hugging Face (lido em 23 de dezembro de 2026) tem 300 linhas distribuídas em cinco áreas (finanças, setor público, medicina, direito, comércio) com licença MIT; use-o para testar a recuperação em texto coreano antes de confiar em uma ferramenta.',
         ],
         affiliateLinks: [
           { label: 'Compare modelos de embedding →', url: '/pt/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
@@ -3898,7 +4284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       costComparison: {
         id: 'cost-comparison',
         title: 'RAG Local vs. RAG na Nuvem: Comparação de Custos',
-        content: '**Uma faixa aproximada de planejamento, não um orçamento fechado — o custo real depende muito do volume de documentos, do número de usuários e de você já ter ou não o hardware adequado.**',
+        content: '**Os preços de fornecedor abaixo foram lidos em 23 de dezembro de 2026, em dólares dos EUA, como cobrados pelos fornecedores. O custo do hardware depende muito do volume de documentos, do número de usuários e de você já ter ou não o hardware adequado, então esta página não cita preços de hardware.**',
         columns: ['RAG local', 'RAG na nuvem'],
         rows: [
           { 'RAG local': 'Custo inicial mais alto (hardware)', 'RAG na nuvem': 'Custo inicial mais baixo' },
@@ -3909,8 +4295,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'RAG local': 'A escala depende do hardware', 'RAG na nuvem': 'Escalar é geralmente mais fácil' },
         ],
         items: [
-          'Faixas aproximadas de planejamento: implantação individual/pequena empresa ≈ US$ 300–700 em hardware, já que o software é gratuito e de código aberto; uma implantação departamental ≈ US$ 700–2.000; uma implantação maior ≈ US$ 2.000–10.000+, dependendo da GPU, do armazenamento, da RAM, do número de usuários e das necessidades de redundância. No Brasil, o imposto de importação normalmente empurra os preços de hardware para cima em relação a essas faixas em dólar — pesquise o preço no varejo nacional antes de fechar um orçamento.',
-          'Calcule seus próprios números com a [calculadora de custo de IA local](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) em vez de confiar apenas nessas faixas.',
+          'Software: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify e LlamaIndex podem ser auto-hospedados sem custo de licença, nas condições da tabela comparativa. Opções hospedadas, lidas em 23 de dezembro de 2026: AnythingLLM Cloud a US$ 50 por mês (com sua chave de API de LLM) ou US$ 99 por mês (SLA de suporte de 72 horas); Dify Cloud Professional a US$ 590 e Team a US$ 1.590 por espaço de trabalho por ano. Esses valores não foram convertidos para reais; o valor final depende do câmbio e da cobrança do fornecedor.',
+          'Calcule seus próprios números com a [calculadora de custo de IA local](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) e veja os [melhores mini PCs para LLMs locais](/pt/local-llms/best-mini-pcs-local-llm) para as opções de hardware. No Brasil, o imposto de importação normalmente encarece o hardware; pesquise o preço no varejo nacional antes de fechar um orçamento.',
         ],
         affiliateLinks: [
           { label: 'Calcule o custo local vs. nuvem →', url: '/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
@@ -3918,19 +4304,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       recommendedStack: {
         id: 'recommended-stack',
-        title: 'Nosso Stack Recomendado de RAG Corporativo Local',
+        title: 'Stack Inicial do PromptQuorum para RAG Corporativo Local',
         content: '**Isso é um alvo de configuração, não um pacote de produtos específico — use como ponto de partida e ajuste ao seu volume de documentos e número de usuários.**',
         columns: ['Componente', 'Recomendação'],
         rows: [
           { 'Componente': 'Software', 'Recomendação': 'AnythingLLM' },
-          { 'Componente': 'LLM', 'Recomendação': 'Um modelo local de porte médio (classe 14B–30B) via Ollama' },
+          { 'Componente': 'LLM', 'Recomendação': 'Um modelo local adequado à sua RAM/VRAM, via Ollama' },
           { 'Componente': 'Embeddings', 'Recomendação': 'nomic-embed-text (inglês) ou um modelo multilíngue (veja acima)' },
           { 'Componente': 'Runtime', 'Recomendação': 'Ollama' },
-          { 'Componente': 'Hardware', 'Recomendação': 'Mini PC ou estação de trabalho com 32–64 GB de RAM' },
+          { 'Componente': 'Hardware', 'Recomendação': 'RAM e VRAM adequadas ao modelo e aos usuários' },
           { 'Componente': 'Armazenamento', 'Recomendação': '2 TB NVMe' },
         ],
         items: [
-          'Esta é a recomendação inicial atual do PromptQuorum para RAG corporativo, não uma afirmação permanente de "melhor modelo" — o desempenho e as recomendações de modelos locais mudam rápido demais para tratar isso como um fato fixo. Nesta atualização, um modelo de mistura de especialistas (MoE) da família Qwen3 (por exemplo, uma variante MoE da classe 30B) costuma ser citado como um bom equilíbrio para cargas de trabalho de RAG, por causa da janela de contexto longa e do uso eficiente de parâmetros ativos — mas verifique os benchmarks atuais antes de decidir.',
+          'Esta é a recomendação inicial do PromptQuorum para RAG corporativo, não uma afirmação permanente de "melhor modelo" — os modelos locais mudam rápido demais para isso. O PromptQuorum não indica aqui nenhum modelo específico como o melhor. A biblioteca de modelos do Ollama (lida em 23 de dezembro de 2026) lista famílias atuais como Qwen (por exemplo, qwen3.5 com 6,6–7,6 GB e qwen3.6 com 23 GB), Gemma 4 (6,6–9,5 GB) e gpt-oss (14 GB); escolha um porte adequado à sua RAM ou VRAM e teste-o nos seus próprios documentos.',
           'Por que este stack: processamento privado de documentos, inferência local, sem cobrança obrigatória por token via API, citações de documentos, armazenamento expansível e uma base de conhecimento corporativa que continua sob seu controle.',
         ],
         affiliateLinks: [
@@ -3940,14 +4326,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       methodology: {
         id: 'methodology',
-        title: 'Como Avaliamos Estas Ferramentas RAG',
+        title: 'Como o PromptQuorum Avaliou Estas Ferramentas',
         content:
-          '**Esta página não foi construída a partir do PromptQuorum rodando essas ferramentas contra um corpus de documentos de benchmark.** Ela foi construída a partir da documentação de cada projeto, da atividade de seus repositórios no GitHub e de comparações de recursos/fornecedores publicadas, claramente separadas abaixo para que você saiba o que é confirmado versus avaliado.',
+          '**Esta página não foi construída a partir do PromptQuorum rodando essas ferramentas contra um corpus de documentos de benchmark.** Ela foi construída a partir da documentação de cada projeto, de seus arquivos LICENSE, da atividade de seus repositórios no GitHub e de comparações de recursos/fornecedores publicadas, lidos em 23 de dezembro de 2026 e claramente separados abaixo para que você saiba o que é confirmado versus avaliado.',
         items: [
           '**Confirmado pelo projeto:** licenciamento, tipos de documento suportados, runtimes de LLM local suportados e recursos principais — obtidos da própria documentação e do repositório de cada ferramenta.',
           '**Observações independentes (avaliações e comparações de terceiros, não do PromptQuorum):** reputação geral para manuseio da estrutura de documentos, tamanho/atividade da comunidade e padrões de implantação no mundo real — cruzados a partir de análises independentes e do changelog de cada projeto.',
           '**Avaliação do PromptQuorum:** o placar, os agrupamentos por categoria, a estrutura de comprar/evitar e as recomendações da árvore de decisão — julgamento editorial do PromptQuorum aplicado às especificações confirmadas e às observações independentes acima, não um novo benchmark prático.',
-          'Avaliamos ferramentas de RAG corporativo com base em: acessibilidade sem código, suporte a multiusuário/espaço de trabalho, manuseio de tipo e estrutura de documento, compatibilidade com LLM local, termos de licença e adequação a um perfil de comprador específico, em vez de um único ranking "melhor".',
+          'O PromptQuorum avalia ferramentas de RAG corporativo com base em: acessibilidade sem código, suporte a multiusuário/espaço de trabalho, manuseio de tipo e estrutura de documento, compatibilidade com LLM local, termos de licença e adequação a um perfil de comprador específico, em vez de um único ranking "melhor".',
         ],
       },
       faq: {
@@ -3956,11 +4342,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Qual é a melhor ferramenta RAG para documentos corporativos?',
-            a: 'Para a maioria das equipes corporativas: AnythingLLM — gratuito, local, sem código, multiusuário. Para trabalho pesado em documentos com tabelas e páginas digitalizadas: RAGFlow. Para implantações offline rigorosas: PrivateGPT. Veja o Veredito Rápido e a árvore de decisão acima para o detalhamento completo por perfil de comprador.',
+            a: 'Para a maioria das equipes corporativas: AnythingLLM — gratuito, local, sem código, multiusuário na versão Docker. Para trabalho pesado em documentos com tabelas e páginas digitalizadas: RAGFlow. Para conectores com aplicativos de trabalho e as permissões de acesso das fontes: Onyx. Para desenvolvedores que querem uma camada de API sobre modelos locais: PrivateGPT. Veja o Veredito Rápido e a árvore de decisão acima para o detalhamento completo por perfil de comprador.',
           },
           {
             q: 'As ferramentas RAG funcionam com documentos do SharePoint?',
-            a: 'O AnythingLLM suporta o SharePoint como fonte de dados; o LlamaIndex tem um carregador de dados para SharePoint que você pode conectar a um pipeline personalizado. O PrivateGPT e um banco de dados vetorial isolado, como o Chroma, exigem exportação manual dos documentos antes da ingestão.',
+            a: 'A cobertura de conectores varia por ferramenta, então consulte a documentação de cada uma. Segundo o README, o Onyx indexa o conteúdo de mais de 50 aplicativos e recupera as permissões de acesso junto com os dados. O PromptQuorum não encontrou um conector de SharePoint na documentação do AnythingLLM que leu e não revisou os carregadores do LlamaIndex para esta página; o README do PrivateGPT cita conectores de SharePoint para o Zylon, sua plataforma comercial, não para o PrivateGPT. Para ferramentas sem conector, exporte os documentos antes da ingestão.',
           },
           {
             q: 'Qual modelo de embedding devo usar para documentos corporativos?',
@@ -3968,15 +4354,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quantos documentos essas ferramentas conseguem lidar?',
-            a: 'Isso depende muito do backend de banco de dados vetorial, não apenas da ferramenta em si — AnythingLLM e RAGFlow escalam bem com Chroma, Qdrant ou Weaviate como backends. A configuração padrão do PrivateGPT é mais adequada para coleções menores. Pipelines personalizados baseados em LlamaIndex podem escalar para corpora muito grandes, dependendo do banco de dados vetorial escolhido.',
+            a: 'Isso depende do banco de dados vetorial usado como backend e da dificuldade de analisar os documentos, não apenas da ferramenta em si. O PromptQuorum não encontrou um limite de documentos indicado para AnythingLLM, RAGFlow ou PrivateGPT; teste, portanto, com uma amostra representativa do seu próprio corpus. Segundo a documentação do RAGFlow, as necessidades de recursos dependem do mecanismo de documentos, do volume de dados, da carga de análise e da concorrência. Pipelines personalizados baseados em LlamaIndex dependem do banco de dados vetorial escolhido.',
           },
           {
             q: 'As ferramentas RAG funcionam com planilhas do Excel?',
-            a: 'O AnythingLLM ingere arquivos XLSX diretamente. O LlamaIndex tem um carregador de dados para Excel voltado a pipelines personalizados. O PrivateGPT lida nativamente com PDF/DOCX/TXT — o Excel normalmente precisa ser convertido antes.',
+            a: 'O README do AnythingLLM cita PDF, TXT, DOCX e outros tipos de documento; o PromptQuorum não encontrou o suporte a XLSX confirmado na documentação que leu. O README do PrivateGPT cita análise de CSV e dados tabulares integrada. Teste suas próprias planilhas, ou exporte-as para CSV, antes de confiar em uma ferramenta.',
           },
           {
             q: 'Qual LLM devo usar para RAG corporativo?',
-            a: 'Um modelo local de porte médio na classe 14B–30B via Ollama é o ponto ideal prático atual para RAG corporativo — boa aderência a instruções e contexto suficiente para recuperação com vários documentos. Para 8 GB de VRAM, use um modelo menor da classe 7-8B. Trate qualquer afirmação específica de "melhor modelo" como algo sensível ao tempo e verifique os benchmarks atuais antes de decidir.',
+            a: 'Nenhum modelo é o melhor para todas as configurações de RAG corporativo, e os modelos locais mudam rápido. A biblioteca de modelos do Ollama (lida em 23 de dezembro de 2026) lista famílias atuais como Qwen (por exemplo, qwen3.5 com 6,6–7,6 GB e qwen3.6 com 23 GB), Gemma 4 (6,6–9,5 GB) e gpt-oss (14 GB). Escolha um porte adequado à sua RAM ou VRAM e teste-o nos seus próprios documentos antes de decidir.',
           },
           {
             q: 'RAGFlow ou AnythingLLM — qual devo escolher?',
@@ -3996,7 +4382,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quanto custa uma configuração local de RAG corporativo?',
-            a: 'O software (AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex) é gratuito para auto-hospedar; as licenças variam (veja a coluna Licença na tabela comparativa), e o Open WebUI e o Dify adicionam condições próprias. O hardware varia aproximadamente de US$ 300–700 para uma implantação individual/pequena a US$ 2.000–10.000+ para uma configuração maior com vários usuários — veja a seção de comparação de custos acima e a calculadora vinculada para chegar a um número baseado nos seus próprios dados. No Brasil, considere que impostos de importação normalmente elevam esses valores em relação ao preço em dólar dos EUA.',
+            a: 'O software (AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex) pode ser auto-hospedado sem custo de licença; as licenças variam (veja a coluna Licença na tabela comparativa), e o Open WebUI e o Dify adicionam condições próprias. Preços hospedados lidos em 23 de dezembro de 2026, em dólares dos EUA: AnythingLLM Cloud US$ 50 ou US$ 99 por mês; Dify Cloud US$ 590 ou US$ 1.590 por espaço de trabalho por ano. O custo do hardware depende dos seus documentos e usuários; a documentação do RAGFlow recomenda começar com 16 GB de RAM. Veja a seção de custos acima e a calculadora vinculada para chegar a números baseados na sua própria configuração. No Brasil, impostos de importação normalmente encarecem o hardware.',
+          },
+          {
+            q: 'Quais ferramentas RAG oferecem acesso por usuário aos documentos?',
+            a: 'A versão Docker do AnythingLLM oferece um modo multiusuário com permissões por função (documentação do AnythingLLM, lida em 23 de dezembro de 2026). Segundo o README, o Onyx recupera as permissões de acesso das fontes conectadas junto com os dados. O README do PrivateGPT indica que OAuth e organizações não estão disponíveis. As orientações da DSK sobre RAG (versão 1.0, outubro de 2025) pedem que as restrições de acesso sejam tratadas no banco de dados vetorial e nos documentos de referência, porque não podem ser controladas dentro do LLM. Esta é uma informação geral e não constitui aconselhamento jurídico.',
           },
         ],
       },
@@ -4032,7 +4422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Qual é a melhor ferramenta RAG para documentos corporativos?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Para a maioria das equipes corporativas: AnythingLLM — gratuito, local, sem código, multiusuário. Para trabalho pesado em documentos com tabelas e páginas digitalizadas: RAGFlow. Para implantações offline rigorosas: PrivateGPT.',
+            text: 'Para a maioria das equipes corporativas: AnythingLLM — gratuito, local, sem código, multiusuário na versão Docker. Para trabalho pesado em documentos com tabelas e páginas digitalizadas: RAGFlow. Para conectores com aplicativos de trabalho e as permissões de acesso das fontes: Onyx. Para desenvolvedores que querem uma camada de API sobre modelos locais: PrivateGPT.',
           },
         },
         {
@@ -4040,7 +4430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'As ferramentas RAG funcionam com documentos do SharePoint?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'O AnythingLLM suporta o SharePoint como fonte de dados; o LlamaIndex tem um carregador de dados para SharePoint voltado a pipelines personalizados.',
+            text: 'A cobertura de conectores varia por ferramenta, então consulte a documentação de cada uma. Segundo o README, o Onyx indexa o conteúdo de mais de 50 aplicativos e recupera as permissões de acesso junto com os dados. O PromptQuorum não encontrou um conector de SharePoint na documentação do AnythingLLM que leu. Para ferramentas sem conector, exporte os documentos antes da ingestão.',
           },
         },
         {
@@ -4059,6 +4449,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Não — a inferência local é necessária, mas não suficiente. Verifique plugins que chamam a nuvem, telemetria, chamadas externas de embedding/OCR e controles de acesso adequados antes de considerar uma implantação privada. Esta é uma informação geral e não constitui aconselhamento jurídico; consulte seu encarregado de proteção de dados (DPO) ou um advogado sobre a LGPD.',
           },
         },
+        {
+          '@type': 'Question',
+          name: 'Quais ferramentas RAG oferecem acesso por usuário aos documentos?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'A versão Docker do AnythingLLM oferece um modo multiusuário com permissões por função. Segundo o README, o Onyx recupera as permissões de acesso das fontes conectadas junto com os dados. O README do PrivateGPT indica que OAuth e organizações não estão disponíveis. Esta é uma informação geral e não constitui aconselhamento jurídico.',
+          },
+        },
       ],
     },
     itemListSchema: {
@@ -4066,24 +4464,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'ItemList',
       inLanguage: 'pt-BR',
       name: 'Melhores Ferramentas RAG para Documentos Corporativos 2026',
-      numberOfItems: 6,
+      numberOfItems: 7,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'AnythingLLM', description: 'Melhor plataforma RAG sem código para equipes corporativas' },
         { '@type': 'ListItem', position: 2, name: 'RAGFlow', description: 'Melhor para documentos complexos — tabelas, digitalizações, citações' },
-        { '@type': 'ListItem', position: 3, name: 'PrivateGPT', description: 'Conversa com documentos local mais simples para usuário único' },
+        { '@type': 'ListItem', position: 3, name: 'Onyx', description: 'Melhor para aplicativos de trabalho conectados com permissões de acesso das fontes' },
         { '@type': 'ListItem', position: 4, name: 'Open WebUI', description: 'Melhor complemento de RAG para quem já usa Ollama' },
         { '@type': 'ListItem', position: 5, name: 'Dify', description: 'Melhor para construir aplicações de IA nas quais o RAG é um componente' },
         { '@type': 'ListItem', position: 6, name: 'LlamaIndex', description: 'Melhor framework de desenvolvedor para pipelines RAG personalizados' },
+        { '@type': 'ListItem', position: 7, name: 'PrivateGPT', description: 'Camada de API auto-hospedada com citações para modelos locais' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: 'Melhores Ferramentas RAG para Documentos Corporativos 2026: IA Local e Privada Comparada',
-      description: 'Compare AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify e LlamaIndex para RAG local de documentos corporativos em 2026, por categoria e perfil de comprador.',
+      description: 'Compare AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex e PrivateGPT para RAG local de documentos corporativos em 2026, por categoria e perfil de comprador.',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-rag-tools-for-business-documents-2026',
       inLanguage: 'pt-BR',
       'proficiencyLevel': 'Intermediate',
@@ -4092,10 +4491,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 
   ar: {
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-19',
-    last_full_refresh: '2026-11-19',
-    next_seo_review_due: '2026-12-19',
-    last_seo_review: '2026-11-19',
+    next_refresh_due: '2027-01-22',
+    last_full_refresh: '2026-12-23',
+    next_seo_review_due: '2027-01-22',
+    last_seo_review: '2026-12-23',
     current_hardware_mentioned: ['Beelink EQ14', 'GMKtec G3 Plus', 'Minisforum UM890 Pro'],
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
@@ -4104,10 +4503,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'أفضل أدوات RAG لوثائق الشركات 2026: مقارنة الذكاء الاصطناعي المحلي والخاص',
     seoTitle: 'أفضل أدوات RAG المحلية لوثائق الشركات 2026',
     intro:
-      'قارن أفضل منصات RAG المحلية لملفات PDF وWord وExcel والعقود وقواعد المعرفة الداخلية — أي الأدوات تعمل مع Ollama، وتدعم عدة مستخدمين، وتوفر استشهادات بالمصادر، وتُبقي بيانات الشركة الحساسة بعيداً عن السحابة. يُصنّف هذا الدليل تسع أدوات في ثلاث فئات حقيقية (تطبيقات جاهزة للاستخدام، وأدوات بناء سير عمل الذكاء الاصطناعي، وأطر عمل/بنية تحتية للمطورين)، ويُقدّم اختياراً محدداً لكل ملف تعريف أعمال، ويوضح الأجهزة التي يحتاجها مكدس RAG للشركات فعلياً.',
-    metaDescription: 'أفضل أدوات RAG لوثائق الشركات 2026: مقارنة AnythingLLM وRAGFlow وPrivateGPT وOpen WebUI وDify وLlamaIndex حسب الفئة وحالة الاستخدام والأجهزة المطلوبة.',
-    twitterDescription: 'أفضل أدوات RAG المحلية لوثائق الشركات 2026 — AnythingLLM وRAGFlow وPrivateGPT وOpen WebUI وDify وLlamaIndex، مُصنّفة حسب ملف تعريف المشتري، مع مكدس الأجهزة وراء كل خيار.',
-    readTime: '14 دقيقة للقراءة',
+      'قارن أفضل منصات RAG المحلية لملفات PDF وWord وExcel والعقود وقواعد المعرفة الداخلية — أي الأدوات تعمل مع Ollama، وتدعم عدة مستخدمين، وتوفر استشهادات بالمصادر، وتُبقي بيانات الشركة الحساسة بعيداً عن السحابة. يُصنّف هذا الدليل عشر أدوات في ثلاث فئات حقيقية (تطبيقات جاهزة للاستخدام، وأدوات بناء سير عمل الذكاء الاصطناعي، وأطر عمل/بنية تحتية للمطورين)، ويُقدّم اختياراً محدداً لكل ملف تعريف أعمال، ويوضح الأجهزة التي يحتاجها مكدس RAG للشركات فعلياً.',
+    metaDescription: 'مقارنة أدوات RAG لوثائق الشركات: AnythingLLM وRAGFlow وOnyx وOpen WebUI وDify وLlamaIndex حسب الفئة والترخيص وأذونات الوصول والأجهزة المطلوبة.',
+    twitterDescription: 'أدوات RAG لوثائق الشركات — AnythingLLM وRAGFlow وOnyx وOpen WebUI وDify وLlamaIndex وPrivateGPT، مُصنّفة حسب ملف تعريف المشتري، مع التراخيص والأجهزة.',
+    readTime: '16 دقيقة للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'فرق الأعمال والمطورون الذين يختارون برامج RAG محلية للإجابة الخاصة على أسئلة الوثائق',
     primaryTerm: 'best rag tools for business documents',
@@ -4115,27 +4514,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'أفضل أدوات RAG لوثائق الشركات',
       'برامج RAG محلية 2026',
       'AnythingLLM مقابل RAGFlow',
+      'RAGFlow مقابل AnythingLLM',
       'RAG خاص للشركات',
       'مقارنة أدوات RAG',
       'متطلبات أجهزة RAG المحلي',
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-23',
     leadAnswerBlock:
-      '**AnythingLLM هو اختيارنا الأول لمعظم فرق الأعمال في 2026: يتعامل مع PDF وWord وExcel وروابط الويب، ويمكن تشغيله محليًا مع Ollama، ويدعم مساحات عمل متعددة المستخدمين دون برمجة.** يستند إلى الوثائق المنشورة ومواصفات الموردين، وليس إلى اختبارات مخبرية. ← [تحقق من AnythingLLM](https://anythingllm.com)',
+      '**بحسب تقييم PromptQuorum، AnythingLLM هو الخيار الأقوى لمعظم فرق الأعمال: مجاني، ويعمل محلياً مع Ollama، وتضيف نسخة Docker منه مساحات عمل متعددة المستخدمين.** بناءً على وثائق قُرئت في 23 ديسمبر 2026، دون اختبار عملي. ← [تحقق من AnythingLLM](https://anythingllm.com)',
     quickAnswerTop: {
       question: 'ما هي أفضل أداة RAG لوثائق الشركات؟',
       answer:
-        'لمعظم فرق الأعمال: AnythingLLM (مجانية، محلية، بدون برمجة، مساحات عمل متعددة المستخدمين، تعمل مع Ollama). لسير العمل الكثيف بالوثائق مع الجداول والصفحات الممسوحة ضوئياً: RAGFlow. للبيئات الصارمة دون اتصال بالإنترنت أو المعزولة: PrivateGPT. إذا كنت تُشغّل Ollama بالفعل وتريد RAG دون تطبيق ثانٍ: Open WebUI. لبناء تطبيق ذكاء اصطناعي يكون فيه RAG مكوناً واحداً: Dify. للمطورين الذين يريدون تحكماً كاملاً في خط الأنابيب: LlamaIndex، مدعومة بقاعدة بيانات متجهة مثل Chroma أو Qdrant أو Weaviate.',
+        'لمعظم فرق الأعمال: AnythingLLM (مجانية، بدون برمجة، تعمل مع Ollama، ومتعددة المستخدمين في نسخة Docker). لسير العمل الكثيف بالوثائق مع الجداول والصفحات الممسوحة ضوئياً: RAGFlow. للموصّلات مع تطبيقات العمل وأذونات الوصول الخاصة بكل مصدر: Onyx (بحسب ملف README). إذا كنت تُشغّل Ollama بالفعل وتريد RAG دون تطبيق ثانٍ: Open WebUI. لبناء تطبيق ذكاء اصطناعي يكون فيه RAG مكوناً واحداً: Dify. للمطورين الذين يريدون تحكماً كاملاً في خط الأنابيب: LlamaIndex، مدعومة بقاعدة بيانات متجهة مثل Chroma أو Qdrant أو Weaviate، أو PrivateGPT كطبقة API فوق خادم نماذج محلي.',
       bullets: [
-        'الأفضل عموماً: AnythingLLM — بدون برمجة، متعددة المستخدمين، محلية، مجانية',
+        'الأفضل عموماً: AnythingLLM — مجانية، بدون برمجة، محلية؛ وضع تعدد المستخدمين يتطلب نسخة Docker',
         'الأفضل للوثائق المعقدة: RAGFlow — جداول، مسح ضوئي، استشهادات',
-        'الأفضل للخصوصية الصارمة: PrivateGPT — مصمم للاستخدام دون اتصال؛ راجع إعدادات القياس عن بُعد',
+        'الأفضل لموصّلات تطبيقات العمل: Onyx — أكثر من 50 تطبيقاً بحسب ملف README',
         'الأفضل إذا كنت تُشغّل Ollama بالفعل: Open WebUI',
         'الأفضل لسير عمل تطبيقات الذكاء الاصطناعي: Dify — أداة بناء مرئية، وكلاء',
-        'أفضل إطار عمل للمطورين: LlamaIndex — تحكم كامل في خط الأنابيب',
+        'أفضل أدوات للمطورين: LlamaIndex (إطار عمل)، وPrivateGPT (طبقة API)',
       ],
-      updatedDate: '2026-08',
     },
     snippetBlocks: [
       {
@@ -4170,6 +4569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'RAGFlow', anchor: 'ragflow' },
       { label: 'PrivateGPT', anchor: 'privategpt' },
       { label: 'Open WebUI', anchor: 'open-webui' },
+      { label: 'Onyx', anchor: 'onyx' },
       { label: 'Dify', anchor: 'dify' },
       { label: 'LlamaIndex', anchor: 'llamaindex' },
       { label: 'قواعد البيانات المتجهة', anchor: 'vector-databases' },
@@ -4177,11 +4577,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'متطلبات الأجهزة', anchor: 'hardware-guide' },
       { label: 'ماذا يمكن لـRAG الشركات أن يفعل فعلياً؟', anchor: 'use-cases' },
       { label: 'عندما يفشل RAG', anchor: 'when-rag-fails' },
+      { label: 'تجربة على وثائقك الخاصة', anchor: 'pilot' },
       { label: 'هل RAG المحلي خاص فعلياً؟', anchor: 'privacy-security' },
       { label: 'الوثائق التجارية متعددة اللغات', anchor: 'multilingual' },
       { label: 'التكلفة: محلي مقابل سحابي', anchor: 'cost-comparison' },
-      { label: 'المكدس الموصى به', anchor: 'recommended-stack' },
-      { label: 'كيف نُقيّم', anchor: 'methodology' },
+      { label: 'مكدس البداية من PromptQuorum', anchor: 'recommended-stack' },
+      { label: 'كيف قيّمت PromptQuorum الأدوات', anchor: 'methodology' },
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
     ],
     sections: {
@@ -4189,18 +4590,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-verdict',
         title: 'الحكم السريع',
         highlight: true,
-        content: 'اختيار واحد لكل فئة مشترين، تم التحقق منه في 19 نوفمبر 2026 مقابل وثائق كل مشروع الخاصة ونشاط GitHub — وليس مقارنة عملية في المختبر.',
+        content: 'اختيار واحد لكل فئة مشترين، بحسب وثائق كل مشروع ونشاطه على GitHub التي قُرئت في 23 ديسمبر 2026 — وليس مقارنة عملية في المختبر.',
         items: [
           '**الأفضل عموماً: AnythingLLM.** أفضل خيار لمعظم الشركات التي تريد الإجابة الخاصة على أسئلة الوثائق دون بناء نظام RAG من الصفر.',
           '**الأفضل للوثائق المعقدة: RAGFlow.** أفضل خيار عندما تكون بنية الوثائق واستخراج الجداول وجودة الاسترجاع أهم من البساطة.',
-          '**الأفضل للنشر الصارم دون اتصال بالإنترنت: PrivateGPT.** أفضل خيار عندما تكون الأولوية إبقاء الوثائق داخل بيئة معزولة ومحكومة بإحكام.',
+          '**الأفضل لموصّلات تطبيقات العمل: Onyx.** أفضل خيار عندما يجب أن تستند الإجابات إلى تطبيقات عمل متصلة كثيرة (أكثر من 50 بحسب ملف README) وأن تحترم أذونات الوصول في التطبيقات المصدرية.',
           '**الأفضل إذا كنت تُشغّل Ollama بالفعل: Open WebUI.** أفضل خيار عندما لا تريد تثبيت تطبيق كامل ثانٍ فقط للدردشة مع الوثائق.',
           '**الأفضل لسير عمل تطبيقات الذكاء الاصطناعي: Dify.** أفضل خيار عندما يكون RAG مكوناً واحداً فقط من تطبيق ذكاء اصطناعي أو سير عمل وكيل أكبر.',
-          '**أفضل إطار عمل للمطورين: LlamaIndex.** أفضل خيار عندما تريد بناء والتحكم في خط أنابيب RAG مخصص خاص بك.',
+          '**أفضل أدوات للمطورين: LlamaIndex وPrivateGPT.** LlamaIndex لبناء خط أنابيب RAG مخصص والتحكم فيه؛ وPrivateGPT كطبقة API مع استشهادات فوق خادم استدلال محلي.',
         ],
         affiliateLinks: [
           { label: 'تحقق من AnythingLLM ←', url: 'https://anythingllm.com', productName: 'AnythingLLM', productCategory: 'RAG software' },
           { label: 'استكشف RAGFlow ←', url: 'https://ragflow.io', productName: 'RAGFlow', productCategory: 'RAG software' },
+          { label: 'تحقق من Onyx ←', url: 'https://github.com/onyx-dot-app/onyx', productName: 'Onyx', productCategory: 'RAG software' },
           { label: 'شاهد أفضل أجهزة الكمبيوتر المصغرة لتشغيله ←', url: '/ar/local-llms/best-mini-pcs-local-llm', productName: 'Local RAG hardware', productCategory: 'Mini PC' },
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'تحقق من PrivateGPT ←' },
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'تحقق من Open WebUI ←' },
@@ -4215,22 +4617,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تقييم PromptQuorum، استناداً إلى وثائق كل مشروع ونشاط GitHub والمواصفات المنشورة من الموردين — وليس اختباراً عملياً في المختبر.** تعكس الدرجات مدى الملاءمة للإجابة الخاصة على أسئلة وثائق الشركات تحديداً.',
         columns: ['الأداة', 'بدون برمجة', 'متعدد المستخدمين', 'التعامل مع الوثائق', 'الأفضل لـ'],
         rows: [
-          { 'الأداة': '[AnythingLLM](https://anythingllm.com)', 'بدون برمجة': 'نعم', 'متعدد المستخدمين': 'نعم (مساحات عمل)', 'التعامل مع الوثائق': '9/10', 'الأفضل لـ': 'معظم فرق الأعمال' },
+          { 'الأداة': '[AnythingLLM](https://anythingllm.com)', 'بدون برمجة': 'نعم', 'متعدد المستخدمين': 'نعم (نسخة Docker)', 'التعامل مع الوثائق': '9/10', 'الأفضل لـ': 'معظم فرق الأعمال' },
           { 'الأداة': '[RAGFlow](https://ragflow.io)', 'بدون برمجة': 'نعم', 'متعدد المستخدمين': 'نعم', 'التعامل مع الوثائق': '9.5/10', 'الأفضل لـ': 'الجداول والمسح الضوئي والتخطيطات المعقدة' },
-          { 'الأداة': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'بدون برمجة': 'واجهة أساسية', 'متعدد المستخدمين': 'لا', 'التعامل مع الوثائق': '7/10', 'الأفضل لـ': 'الاستخدام الصارم دون اتصال / المعزول' },
+          { 'الأداة': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'بدون برمجة': 'واجهة تجريبية فقط', 'متعدد المستخدمين': 'لا', 'التعامل مع الوثائق': '7/10', 'الأفضل لـ': 'المطورون: طبقة API + استشهادات' },
           { 'الأداة': '[Open WebUI](https://openwebui.com)', 'بدون برمجة': 'نعم', 'متعدد المستخدمين': 'نعم', 'التعامل مع الوثائق': '8/10', 'الأفضل لـ': 'مستخدمي Ollama الحاليين' },
           { 'الأداة': '[Dify](https://dify.ai)', 'بدون برمجة': 'نعم (أداة بناء مرئية)', 'متعدد المستخدمين': 'نعم', 'التعامل مع الوثائق': '8/10', 'الأفضل لـ': 'سير عمل تطبيقات الذكاء الاصطناعي' },
           { 'الأداة': '[LlamaIndex](https://www.llamaindex.ai)', 'بدون برمجة': 'لا (Python SDK)', 'متعدد المستخدمين': 'مخصص', 'التعامل مع الوثائق': '9.5/10', 'الأفضل لـ': 'خطوط أنابيب المطورين المخصصة' },
         ],
-        note: 'هذه الدرجات هي تقييم PromptQuorum التحريري المُستمد من الوثائق المنشورة ونشاط مشاريع GitHub (انظر "كيف نُقيّم" أدناه) — وهي ليست نتيجة تشغيل PromptQuorum لهذه الأدوات مقابل مجموعة اختبار مرجعية بنفسه.',
+        note: 'هذه الدرجات هي تقييم PromptQuorum التحريري المُستمد من الوثائق المنشورة ونشاط مشاريع GitHub (انظر "كيف قيّمت PromptQuorum هذه الأدوات" أدناه) — وهي ليست نتيجة تشغيل PromptQuorum لهذه الأدوات مقابل مجموعة اختبار مرجعية بنفسه.',
       },
       tldr: {
         id: 'tldr',
         isTldr: true,
         items: [
-          'بحسب تقييم PromptQuorum، AnythingLLM هي أقوى أداة RAG شاملة لفرق الأعمال — بدون برمجة، متعددة المستخدمين، تعمل على Ollama محلياً',
+          'بحسب تقييم PromptQuorum، AnythingLLM هي أقوى أداة RAG شاملة لفرق الأعمال — بدون برمجة، متعددة المستخدمين في وضع Docker، تعمل على Ollama محلياً',
           'RAGFlow هي الخيار الأقوى للعمل الكثيف بالوثائق — الجداول والصفحات الممسوحة ضوئياً والحواشي والاسترجاع الغني بالاستشهادات',
-          'PrivateGPT هي الخيار الأبسط للنشر الصارم دون اتصال بالإنترنت لمستخدم واحد',
+          'Onyx مناسبة للفرق التي تتوزع معرفتها على تطبيقات عمل متصلة كثيرة وتريد وراثة أذونات الوصول من المصادر',
+          'PrivateGPT 1.0 طبقة API للمطورين، وليست تطبيقاً جاهزاً للفرق؛ وواجهتها المدمجة تجريبية',
           'Open WebUI يُوسّع RAG على البنية التحتية التي قد تُشغّلها بالفعل إذا كنت تستخدم Ollama',
           'Dify فئة مشترين مختلفة تماماً — إذ يبني تطبيقات ذكاء اصطناعي وسير عمل وكلاء، وليس مجرد دردشة مع الوثائق',
           'LlamaIndex يمنح المطورين تحكماً كاملاً في خط الأنابيب؛ اقرنه بقاعدة بيانات متجهة مثل Chroma أو Qdrant أو Weaviate',
@@ -4241,29 +4644,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'disclosure',
         title: 'إفصاح',
         content:
-          'تحتوي هذه الصفحة على روابط منتجات وبرامج، وليست روابط تسويق بالعمولة. لا تربط PromptQuorum حالياً أي علاقة تسويق بالعمولة مع AnythingLLM أو RAGFlow أو PrivateGPT أو Open WebUI أو Dify أو LlamaIndex أو Chroma أو Qdrant أو Weaviate، ولا تحصل على أي عمولة من النقرات أو المشتريات عبر هذه الصفحة. تستند التوصيات إلى وثائق كل مشروع ونشاط مستودع GitHub الخاص به والمقارنات المنشورة للميزات، تم التحقق منها في 19 نوفمبر 2026 — وليست اختباراً عملياً أجرته PromptQuorum مقابل مجموعة وثائق مرجعية.',
+          'تحتوي هذه الصفحة على روابط منتجات وبرامج، وليست روابط تسويق بالعمولة. لا تربط PromptQuorum حالياً أي علاقة تسويق بالعمولة مع AnythingLLM أو RAGFlow أو Onyx أو PrivateGPT أو Open WebUI أو Dify أو LlamaIndex أو Chroma أو Qdrant أو Weaviate، ولا تحصل على أي عمولة من النقرات أو المشتريات عبر هذه الصفحة. تستند التوصيات إلى وثائق كل مشروع ونشاط مستودع GitHub الخاص به والمقارنات المنشورة للميزات، قُرئت في 23 ديسمبر 2026 — وليست اختباراً عملياً أجرته PromptQuorum مقابل مجموعة وثائق مرجعية.',
       },
       comparison: {
         id: 'comparison',
         title: 'أدوات RAG في لمحة',
         content:
-          '**هذه الأدوات التسع ليست جميعها من نفس نوع المنتج — تصنيفها إلى ثلاث فئات يجعل قرار الشراء أوضح بكثير.**',
+          '**هذه الأدوات العشر ليست جميعها من نفس نوع المنتج — تصنيفها إلى ثلاث فئات يجعل قرار الشراء أوضح بكثير.**',
         items: [
-          '**الفئة أ — تطبيقات RAG جاهزة للاستخدام:** AnythingLLM وRAGFlow وPrivateGPT وOpen WebUI. ثبّت، ووجّه نحو وثائقك، وابدأ بطرح الأسئلة.',
+          '**الفئة أ — تطبيقات RAG جاهزة للاستخدام:** AnythingLLM وRAGFlow وOnyx وOpen WebUI. ثبّت، ووجّه نحو وثائقك، وابدأ بطرح الأسئلة.',
           '**الفئة ب — أدوات بناء تطبيقات الذكاء الاصطناعي:** Dify (وأدوات سير عمل مرئية مشابهة). RAG هنا عقدة واحدة في تطبيق أو سير عمل وكيل أكبر، وليس المنتج بأكمله.',
-          '**الفئة ج — أطر عمل وبنية تحتية للمطورين:** LlamaIndex (إطار عمل)، وChroma وQdrant وWeaviate (قواعد بيانات متجهة). تُجمّع هذه في خط أنابيب مخصص خاص بك.',
+          '**الفئة ج — أطر عمل وبنية تحتية للمطورين:** LlamaIndex (إطار عمل)، وPrivateGPT (طبقة API)، وChroma وQdrant وWeaviate (قواعد بيانات متجهة). تُجمّع هذه في خط أنابيب مخصص خاص بك.',
+          'قُرئ عمود الترخيص من ملف LICENSE لكل مشروع في 23 ديسمبر 2026؛ وتضيف عدة مشاريع شروطاً إلى ترخيص قياسي.',
         ],
         columns: ['الأداة', 'الفئة', 'واجهة بدون برمجة', 'متعدد المستخدمين', 'LLM محلي', 'الترخيص'],
         rows: [
-          { 'الأداة': '[AnythingLLM](https://anythingllm.com)', 'الفئة': 'أ — تطبيق', 'واجهة بدون برمجة': 'نعم', 'متعدد المستخدمين': 'نعم (مساحات عمل)', 'LLM محلي': 'Ollama، LM Studio', 'الترخيص': 'MIT' },
+          { 'الأداة': '[AnythingLLM](https://anythingllm.com)', 'الفئة': 'أ — تطبيق', 'واجهة بدون برمجة': 'نعم', 'متعدد المستخدمين': 'نعم (نسخة Docker)', 'LLM محلي': 'Ollama، LM Studio', 'الترخيص': 'MIT' },
           { 'الأداة': '[RAGFlow](https://ragflow.io)', 'الفئة': 'أ — تطبيق', 'واجهة بدون برمجة': 'نعم', 'متعدد المستخدمين': 'نعم', 'LLM محلي': 'Ollama وغيره', 'الترخيص': 'Apache 2.0' },
-          { 'الأداة': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'الفئة': 'أ — تطبيق', 'واجهة بدون برمجة': 'واجهة أساسية', 'متعدد المستخدمين': 'لا', 'LLM محلي': 'Ollama، llama.cpp', 'الترخيص': 'Apache 2.0' },
+          { 'الأداة': '[Onyx](https://github.com/onyx-dot-app/onyx)', 'الفئة': 'أ — تطبيق', 'واجهة بدون برمجة': 'نعم', 'متعدد المستخدمين': 'نعم', 'LLM محلي': 'Ollama وvLLM وLiteLLM وغيرها', 'الترخيص': 'MIT (شيفرة المؤسسات في ee)' },
           { 'الأداة': '[Open WebUI](https://openwebui.com)', 'الفئة': 'أ — تطبيق', 'واجهة بدون برمجة': 'نعم', 'متعدد المستخدمين': 'نعم', 'LLM محلي': 'أصلي لـOllama', 'الترخيص': 'Open WebUI License (BSD-3 + بند العلامة التجارية)' },
-          { 'الأداة': '[Dify](https://dify.ai)', 'الفئة': 'ب — أداة بناء تطبيقات', 'واجهة بدون برمجة': 'نعم (مرئية)', 'متعدد المستخدمين': 'نعم', 'LLM محلي': 'Ollama وغيره', 'الترخيص': 'Apache 2.0 (جزئي)' },
+          { 'الأداة': '[Dify](https://dify.ai)', 'الفئة': 'ب — أداة بناء تطبيقات', 'واجهة بدون برمجة': 'نعم (مرئية)', 'متعدد المستخدمين': 'نعم', 'LLM محلي': 'Ollama وغيره', 'الترخيص': 'Apache 2.0 (معدّل، بشروط إضافية)' },
           { 'الأداة': '[LlamaIndex](https://www.llamaindex.ai)', 'الفئة': 'ج — إطار عمل', 'واجهة بدون برمجة': 'لا (Python SDK)', 'متعدد المستخدمين': 'مخصص', 'LLM محلي': 'Ollama، llama.cpp', 'الترخيص': 'MIT' },
+          { 'الأداة': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', 'الفئة': 'ج — طبقة API', 'واجهة بدون برمجة': 'واجهة تجريبية فقط', 'متعدد المستخدمين': 'لا', 'LLM محلي': 'Ollama وخوادم متوافقة مع OpenAI', 'الترخيص': 'Apache 2.0' },
           { 'الأداة': '[Chroma](https://www.trychroma.com)', 'الفئة': 'ج — قاعدة بيانات متجهة', 'واجهة بدون برمجة': 'لا (API)', 'متعدد المستخدمين': 'نعم (وضع الخادم)', 'LLM محلي': 'غير متاح', 'الترخيص': 'Apache 2.0' },
           { 'الأداة': '[Qdrant](https://qdrant.tech)', 'الفئة': 'ج — قاعدة بيانات متجهة', 'واجهة بدون برمجة': 'لا (API)', 'متعدد المستخدمين': 'نعم', 'LLM محلي': 'غير متاح', 'الترخيص': 'Apache 2.0' },
-          { 'الأداة': '[Weaviate](https://weaviate.io)', 'الفئة': 'ج — قاعدة بيانات متجهة', 'واجهة بدون برمجة': 'لا (API)', 'متعدد المستخدمين': 'نعم', 'LLM محلي': 'غير متاح', 'الترخيص': 'BSD-3' },
+          { 'الأداة': '[Weaviate](https://weaviate.io)', 'الفئة': 'ج — قاعدة بيانات متجهة', 'واجهة بدون برمجة': 'لا (API)', 'متعدد المستخدمين': 'نعم', 'LLM محلي': 'غير متاح', 'الترخيص': 'BSD-3 (شيفرة المؤسسات في wl)' },
         ],
       },
       decisionTree: {
@@ -4273,24 +4678,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**أريد فقط الدردشة مع ملفات PDF الخاصة بالشركة ←** AnythingLLM',
           '**أحتاج معالجة وثائق معقدة (جداول، مسح ضوئي، عقود) ←** RAGFlow',
-          '**أحتاج نشراً صارماً معزولاً دون اتصال بالإنترنت ←** PrivateGPT',
+          '**أحتاج إجابات من تطبيقات عمل متصلة كثيرة مع أذونات الوصول الخاصة بها ←** Onyx',
           '**أُشغّل بالفعل Ollama/Open WebUI ←** Open WebUI، قبل تثبيت تطبيق ثانٍ',
           '**أريد بناء تطبيق ذكاء اصطناعي، لا مجرد أداة دردشة ←** Dify',
-          '**أنا مطوّر أبني منتج RAG خاصاً بي ←** LlamaIndex',
+          '**أنا مطوّر أبني منتج RAG خاصاً بي ←** LlamaIndex، أو PrivateGPT كطبقة API مع استشهادات فوق خادم نماذج محلي',
           '**أحتاج قاعدة بيانات متجهة لمكدس مخصص ←** Chroma (الأبسط)، أو Qdrant (بحجم الإنتاج)، أو Weaviate (غنية بالميزات)',
-          '**1–5 مستخدمين ←** AnythingLLM. **5–50 مستخدماً ←** AnythingLLM أو Open WebUI. **سير عمل كثيف بالوثائق المعقدة ←** RAGFlow.',
+          '**1–5 مستخدمين ←** AnythingLLM (نسخة Docker لعدة مستخدمين). **5–50 مستخدماً ←** AnythingLLM أو Open WebUI. **سير عمل كثيف بالوثائق المعقدة ←** RAGFlow.',
         ],
       },
       anythingllm: {
         id: 'anythingllm',
         title: 'AnythingLLM — الأفضل لفرق الأعمال بدون برمجة',
         content:
-          'توفر AnythingLLM منصة RAG كاملة مع واجهة تعمل عبر المتصفح يمكن للمستخدمين غير التقنيين تشغيلها. تُنشئ مساحات عمل (واحدة لكل قسم أو مشروع أو عميل)، وتُضيف الوثائق، وتبدأ بالدردشة. تحتفظ كل مساحة عمل بفهرسها المتجه الخاص بها، لذا لا تختلط مكتبة اتفاقيات عدم الإفصاح لفريق الشؤون القانونية بوثائق بنية الهندسة.\n\nتتصل AnythingLLM بـ Ollama أو LM Studio أو أي واجهة برمجية متوافقة مع OpenAI. للنشر المحلي، يتعامل نموذج محلي متوسط الحجم في نطاق 14B–30B (انظر ملاحظة النموذج ضمن "المكدس الموصى به" أدناه) مع معظم استفسارات وثائق الأعمال ضمن ميزانية RAM تتراوح بين 32 و64 جيجابايت. تُضيف نسخة Enterprise المدفوعة تسجيل الدخول الموحد وسجلات التدقيق ونماذج تضمين مخصصة — أما المنتج الأساسي فمجاني وقابل للاستضافة الذاتية.\n\n**التثبيت:** أمر Docker واحد أو تنزيل تطبيق سطح المكتب من anythingllm.com. لا حاجة لأي إعداد عبر سطر الأوامر.',
+          'توفر AnythingLLM منصة RAG كاملة مع واجهة تعمل عبر المتصفح يمكن للمستخدمين غير التقنيين تشغيلها. تُنشئ مساحات عمل (واحدة لكل قسم أو مشروع أو عميل)، وتُضيف الوثائق، وتبدأ بالدردشة. في وضع تعدد المستخدمين، يحدد المسؤول أي المستخدمين يرون أي مساحات عمل وأي وثائق.\n\nتتصل AnythingLLM بـ Ollama أو LM Studio أو أي واجهة برمجية متوافقة مع OpenAI. يعتمد حجم النموذج المناسب على ذاكرة RAM وVRAM لديك (انظر ملاحظة النماذج ضمن "مكدس البداية من PromptQuorum" أدناه). تميّز وثائقها (قُرئت في 23 ديسمبر 2026) بين نسختين: تطبيق سطح المكتب لمستخدم واحد، بينما تضيف نسخة Docker وضعاً متعدد المستخدمين بأذونات حسب الدور لكل مستخدم وعناصر دردشة قابلة للتضمين. تجمع AnythingLLM قياساً عن بُعد مجهول الهوية ما لم تعطّله. وتتوفر أيضاً AnythingLLM Cloud المُستضافة بسعر 50 دولاراً أمريكياً شهرياً (مع مفتاح API خاص بك للنموذج اللغوي) و99 دولاراً أمريكياً شهرياً (مع اتفاقية مستوى خدمة للدعم خلال 72 ساعة)، قُرئ في 23 ديسمبر 2026 على [anythingllm.com/cloud](https://anythingllm.com/cloud)؛ أما البرنامج الأساسي فبترخيص MIT وقابل للاستضافة الذاتية.\n\n**التثبيت:** Docker أو تطبيق سطح المكتب بحسب وثائق التثبيت؛ ويتطلب وضع تعدد المستخدمين نسخة Docker.',
         affiliateLinks: [
           { productName: 'AnythingLLM', url: 'https://anythingllm.com', productCategory: 'software', label: 'تحقق من AnythingLLM ←' },
         ],
-        pros: ['لا تتطلب برمجة', 'مساحات عمل متعددة المستخدمين', 'تدعم أكثر من 25 نوعاً من الوثائق', 'خيارات تطبيق سطح مكتب + Docker', 'أدوات وكيل مدمجة (بحث الويب، SQL)', 'دعم MCP — تعمل مع Claude وأنظمة أخرى مدعومة بـ MCP'],
-        cons: ['ميزات Enterprise (تسجيل الدخول الموحد، سجلات التدقيق) تتطلب الخطة المدفوعة', 'إعدادات التقطيع تحتاج إلى ضبط للوثائق الطويلة أو ذات البنية غير المعتادة', 'استخراج الجداول/الوثائق الممسوحة ضوئياً أضعف من RAGFlow'],
+        pros: ['لا تتطلب برمجة', 'مساحات عمل متعددة المستخدمين بأذونات حسب الدور (نسخة Docker)', 'تدعم PDF وTXT وDOCX وأنواعاً أخرى من الوثائق (README)', 'خيارات تطبيق سطح مكتب + Docker', 'أدوات وكيل مدمجة (بحث الويب، SQL)', 'دعم MCP — تعمل مع Claude وأنظمة أخرى مدعومة بـ MCP'],
+        cons: ['وضع تعدد المستخدمين وعناصر الدردشة متاحة في نسخة Docker فقط؛ وتطبيق سطح المكتب لمستخدم واحد', 'يُجمع القياس عن بُعد مجهول الهوية ما لم يُعطَّل', 'إعدادات التقطيع تحتاج إلى ضبط للوثائق الطويلة أو ذات البنية غير المعتادة', 'استخراج الجداول/الوثائق الممسوحة ضوئياً أضعف من RAGFlow'],
         verdict: 'الأفضل لفرق الأعمال الصغيرة إلى المتوسطة التي تريد تشغيل RAG اليوم دون موارد هندسية. لا تختارها إذا كنت تحتاج خط أنابيب استرجاع مخصصاً بالكامل، أو تنسيق وكلاء متطوراً، أو استخراجاً ثقيلاً للوثائق الممسوحة ضوئياً — انتقل إلى RAGFlow أو Dify أو مكدس LlamaIndex/قاعدة بيانات متجهة مخصص بدلاً من ذلك.',
       },
       ragflow: {
@@ -4300,31 +4705,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**نظام RAG النصي البسيط سهل. لكن وثائق الأعمال ليست بسيطة دائماً — فقد يحتوي العقد على جداول وحواشي وعناوين وصفحات ممسوحة ضوئياً وإحالات مرجعية، وهذا بالضبط ما بُنيت RAGFlow للمساعدة فيه.** RAGFlow محرك RAG مفتوح المصدر يتمحور حول فهم عميق للوثائق — يستخرج مُحلّل واعٍ بالتخطيط الجداول والأشكال والبنية بدلاً من معاملة ملف PDF كنص مسطح، ويُقدّم واجهة ويب مرئية ورسوماً بيانية للمعرفة على طراز GraphRAG وأوضاع استدلال وكيلي.',
         items: [
           'الأفضل لـ: العقود والتقارير المالية والمواصفات التقنية ذات الجداول، والوثائق الممسوحة ضوئياً/بتقنية OCR، وسير عمل الاسترجاع الغني بالاستشهادات.',
-          'أضافت التطورات الأخيرة تجميعاً للمعرفة على مستوى مجموعة البيانات (بنية على طراز ويكي/رسم بياني/جدول زمني)، ومُحلّل OCR واعٍ بالتخطيط للجداول والأشكال، ودعماً لاشتقاق الجذور متعدد اللغات، و"أوضاع تفكير" قابلة للتهيئة لعمق الاسترجاع الوكيلي — راجع سجل تغييرات ragflow.io نفسه لمعرفة مجموعة الميزات الحالية قبل النشر، لأن هذا المشروع يصدر تحديثات بشكل متكرر.',
+          'أضافت التطورات الأخيرة تجميعاً للمعرفة على مستوى مجموعة البيانات (بنية على طراز ويكي/رسم بياني/جدول زمني)، ومُحلّل OCR واعٍ بالتخطيط للجداول والأشكال، ودعماً لاشتقاق الجذور متعدد اللغات، و"أوضاع تفكير" قابلة للتهيئة لعمق الاسترجاع الوكيلي — راجع [إصدارات RAGFlow على GitHub](https://github.com/infiniflow/ragflow/releases) لمعرفة مجموعة الميزات الحالية قبل النشر، لأن هذا المشروع يصدر تحديثات بشكل متكرر.',
+          'تذكر وثائق RAGFlow (قُرئت في 23 ديسمبر 2026) أن الإعداد الأولي الموصى به هو 4 أنوية معالج و16 جيجابايت RAM و50 جيجابايت من مساحة القرص الحرة، وتوضح أن الاحتياجات الفعلية تعتمد على محرك الوثائق وحجم البيانات وحمل التحليل والتزامن؛ وتحتاج النماذج المحلية إلى موارد إضافية، ويجب ضبط نموذج دردشة ونموذج تضمين.',
           'ينبغي تقييم RAGFlow مقابل AnythingLLM مباشرة، لا مقابل قاعدة بيانات متجهة — فهما يتنافسان على نفس قرار الشراء لـ"تطبيق RAG جاهز للاستخدام".',
         ],
         affiliateLinks: [
           { productName: 'RAGFlow', url: 'https://ragflow.io', productCategory: 'software', label: 'تحقق من RAGFlow ←' },
         ],
         pros: ['استخراج قوي لبنية الوثائق (جداول، مسح ضوئي، تخطيطات)', 'واجهة ويب مرئية، بدون برمجة', 'تطوير نشط بإصدارات متكررة', 'بنية معرفية على طراز GraphRAG للمجموعات المعقدة'],
-        cons: ['أجزاء متحركة أكثر من AnythingLLM لنشر بسيط', 'وتيرة إصدار سريعة تعني ضرورة مراجعة الوثائق الحالية قبل الاعتماد على أي ميزة محددة'],
+        cons: ['أجزاء متحركة أكثر من AnythingLLM لنشر بسيط؛ والإعداد الأولي الموصى به هو 16 جيجابايت RAM قبل أي نموذج محلي', 'وتيرة إصدار سريعة تعني ضرورة مراجعة الوثائق الحالية قبل الاعتماد على أي ميزة محددة'],
         verdict: 'الأفضل عندما يكون استخراج الوثائق وجودة الاسترجاع في ملفات معقدة فعلياً أهم من البدء خلال خمس دقائق.',
       },
       privategpt: {
         id: 'privategpt',
-        title: 'PrivateGPT — أبسط إعداد محلي لمستخدم واحد',
+        title: 'PrivateGPT — طبقة API مستضافة ذاتياً للنماذج المحلية',
         content:
-          'تستهدف PrivateGPT المستخدمين الأفراد والبيئات المحكومة بإحكام التي تريد تجربة بسيطة من نوع "ارفع ملفات PDF ودردش" مصممة لإبقاء المعالجة على جهازك الخاص. تتعامل النسخة مفتوحة المصدر مع المكدس الكامل: استيعاب الوثائق والتضمين المحلي والتخزين المتجه والاستدلال، وكل ذلك مكتفٍ ذاتياً.\n\nيتمحور الإعداد حول استنساخ المستودع وتشغيل تسلسل تثبيت/تشغيل محلي بدلاً من خدمة مُستضافة. تقبل واجهة الويب رفع ملفات PDF وDOCX وتتضمن استشهادات بالمصادر، حتى تتمكن من التحقق من الجزء المستندي الذي أنتج كل إجابة.',
+          'يصف ملف README الخاص بـ PrivateGPT 1.0 (قُرئ في 23 ديسمبر 2026) المشروع بأنه طبقة API مفتوحة المصدر تحوّل النماذج المحلية إلى تطبيقات ذكاء اصطناعي إنتاجية. وهو لا يشغّل النماذج بنفسه: بل يتصل بأي خادم استدلال متوافق مع OpenAI، مثل Ollama، عبر الإعداد `OPENAI_API_BASE`.\n\nيذكر README، من بين أمور أخرى، استيعاب ملفات PDF والوثائق، والاسترجاع مع الاستشهادات، وتحليل CSV والبيانات الجدولية، والاستعلام عن قواعد البيانات، وMCP. تتيح واجهة عمل مدمجة رفع الوثائق وطرح الأسئلة مع الاستشهادات، لكن README يقدّمها كعرض تجريبي لا كمنتج رئيسي، ويتوقع من المطورين بناء تطبيقاتهم الخاصة فوق الـ API.',
         items: [
-          'الأفضل لـ: الوثائق الحساسة، البيئات دون اتصال بالإنترنت/المعزولة، العمل القانوني أو البحثي الداخلي، والمؤسسات التي لا تريد تحديداً أي مسار استدلال سحابي.',
-          'نقطة ضعف: لا يوجد دعم لمتعدد المستخدمين وواجهة أبسط من AnythingLLM أو RAGFlow — أقل ملاءمة لفريق أعمال عام، وأنسب لنشر واحد محكوم بإحكام.',
+          'الأفضل لـ: المطورين والفرق التقنية الذين يريدون API وثائق مستضافة ذاتياً مع استشهادات أمام خادم نماذج محلي ويبنون الواجهة بأنفسهم.',
+          'نقطة ضعف: يذكر README أن OAuth والمؤسسات غير متاحين، فهو ليس منتجاً متعدد المستخدمين للفرق. أما LDAP/Active Directory وRBAC وموصّلات SharePoint وConfluence والتشغيل المعزول (air-gapped) فيذكرها README لمنصة Zylon التجارية المنفصلة من الفريق نفسه، لا لـ PrivateGPT ذاته.',
         ],
         affiliateLinks: [
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'تحقق من PrivateGPT ←' },
         ],
-        pros: ['مصمم للعمل دون اتصال بالإنترنت؛ راجع إعدادات القياس عن بُعد في الوثائق', 'استشهادات بالمصادر مدمجة', 'إعداد بسيط للأفراد', 'سريع مع النماذج المحلية الأصغر'],
-        cons: ['لا دعم لمتعدد المستخدمين', 'دعم أضيق لأنواع الوثائق مقارنةً بـ AnythingLLM/RAGFlow', 'الواجهة أساسية مقارنةً بأدوات فئة التطبيقات الأحدث'],
-        verdict: 'الأفضل للمهنيين الأفراد — المحامون والباحثون والاستشاريون — أو نشر واحد محكوم بإحكام، وليس طرحاً لعدة أشخاص في شركة.',
+        pros: ['مفتوح المصدر بترخيص Apache 2.0', 'استشهادات بالمصادر مدمجة', 'تحليل CSV والبيانات الجدولية مدمج، بحسب README', 'يعمل مع أي خادم استدلال متوافق مع OpenAI، بما في ذلك Ollama'],
+        cons: ['لا دعم لمتعدد المستخدمين (OAuth والمؤسسات مذكوران كغير متاحين)', 'الواجهة المدمجة تجريبية؛ وتبقى واجهة الفريق بحاجة إلى بناء', 'RBAC وموصّلات SharePoint تخص Zylon لا PrivateGPT'],
+        verdict: 'الأفضل للمطورين الذين يريدون طبقة API مع استشهادات فوق النماذج المحلية، وليس لطرح مؤسسي متعدد المستخدمين يحتاج إلى واجهة جاهزة.',
       },
       openWebui: {
         id: 'open-webui',
@@ -4334,6 +4740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'الأفضل لـ: الفرق التي تُشغّل بالفعل Ollama للدردشة المحلية وتريد إضافة الإجابة على أسئلة الوثائق إلى بنيتها التحتية الحالية بدلاً من تطبيق كامل ثانٍ.',
           'توجد مقارنة أعمق بين AnythingLLM وPrivateGPT وOpen WebUI بالفعل على PromptQuorum — انظر القراءة ذات الصلة أدناه بدلاً من تكرار ذلك التحليل هنا.',
+          'ترخيصها (ملف LICENSE، قُرئ في 23 ديسمبر 2026) من نوع BSD مع بند علامة تجارية إضافي: لا يجوز تعديل علامة "Open WebUI" أو إزالتها، إلا إذا كان لديك 50 مستخدماً نهائياً على الأكثر خلال أي فترة متحركة من 30 يوماً، أو إذن كتابي، أو ترخيص للمؤسسات.',
         ],
         affiliateLinks: [
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'تحقق من Open WebUI ←' },
@@ -4342,6 +4749,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         cons: ['أقل تخصصاً لسير عمل وثائق الأعمال تحديداً مقارنةً بـ AnythingLLM أو RAGFlow', 'أذونات/عزل مساحات قاعدة المعرفة تبدو أقل نضجاً، بحسب الوثائق المنشورة، من نموذج مساحات عمل AnythingLLM'],
         verdict: 'الأفضل إذا كان Ollama بالفعل أساس الذكاء الاصطناعي المحلي لديك وتريد RAG دون إضافة تطبيق ثانٍ للصيانة.',
       },
+      onyx: {
+        id: 'onyx',
+        title: 'Onyx — الأفضل لتطبيقات العمل المتصلة وأذونات الوصول الخاصة بها',
+        content:
+          '**تتصل Onyx بتطبيقات العمل وتفهرس محتواها وترث أذونات الوصول من كل مصدر.** يذكر README الخاص بها (قُرئ في 23 ديسمبر 2026) أنها تفهرس معرفة أكثر من 50 تطبيقاً وتسترجع البيانات مع بياناتها الوصفية وأذونات الوصول، وتوفر نشراً مستضافاً ذاتياً، وتعمل مع بيئات نماذج لغوية مستضافة ذاتياً مثل Ollama وLiteLLM وvLLM ومع مزودين مستضافين، وتصف نشراً يمكن عزله عن الشبكة (air-gapped) تعمل فيه فهرسة الوثائق وقاعدة البيانات والمعالجة ضمن مجموعة خدمات مستقلة.',
+        items: [
+          'الأفضل لـ: الفرق التي تتوزع معرفتها على تطبيقات عمل متصلة كثيرة وتريد إجابات مفلترة بحسب ما يستطيع كل مستخدم رؤيته في التطبيق المصدري، بدلاً من رفع الملفات يدوياً.',
+          'الترخيص: إصدار Community بترخيص MIT؛ ويطبّق ملف LICENSE (قُرئ في 23 ديسمبر 2026) ترخيص MIT خارج المجلدات `ee`، حيث يسري Onyx Enterprise License.',
+          'التثبيت نشر متعدد الحاويات مع عمليات خلفية تزامن البيانات من الموصّلات؛ فخطط لجهد تشغيلي أكبر مما يتطلبه تطبيق سطح مكتب.',
+        ],
+        affiliateLinks: [
+          { productName: 'Onyx', url: 'https://github.com/onyx-dot-app/onyx', productCategory: 'software', label: 'تحقق من Onyx ←' },
+        ],
+        pros: ['موصّلات لأكثر من 50 تطبيقاً، بحسب README', 'ترث أذونات الوصول من المصادر مع البيانات', 'تعمل مع Ollama وLiteLLM وvLLM ومع مزودي نماذج لغوية مستضافين', 'إصدار Community بترخيص MIT'],
+        cons: ['مكونات أكثر من AnythingLLM: عدة حاويات وعمليات مزامنة', 'الشيفرة بترخيص المؤسسات موجودة في المجلدات ee', 'تختلف تغطية الموصّلات ووراثة الأذونات بحسب المصدر؛ اختبر كل موصّل تعتمد عليه'],
+        verdict: 'الأفضل عندما تتوزع معرفة الشركة على تطبيقات عمل متصلة كثيرة ويجب أن يحترم الاسترجاع أذونات الوصول في المصادر؛ وهي أثقل من AnythingLLM لمجلد ملفات PDF.',
+      },
       dify: {
         id: 'dify',
         title: 'Dify — أفضل منصة RAG لبناء تطبيقات الذكاء الاصطناعي',
@@ -4349,7 +4773,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dify ليست مجرد تطبيق دردشة وثائق آخر — إنها منصة سير عمل مرئية لبناء تطبيقات ذكاء اصطناعي، حيث يكون RAG (عبر عقدة استرجاع المعرفة) مكوناً واحداً إلى جانب الوكلاء وهندسة الأوامر وتوجيه النماذج.** يبدو سير عمل RAG النموذجي في Dify كالتالي: وثيقة أعمال ← استرجاع RAG ← نموذج لغوي ← قواعد أعمال ← سير عمل موافقة ← بريد إلكتروني/CRM/API. هذا مشترٍ مختلف عن شخص يريد فقط الدردشة مع 500 ملف PDF.',
         items: [
           'الأفضل لـ: الفرق التي تبني تطبيقاً فعلياً حول استرجاع الوثائق — سير عمل الموافقات، وكلاء دعم العملاء المستندون إلى الوثائق الداخلية، أو أتمتة متعددة الخطوات — وليس مجرد واجهة أسئلة وأجوبة.',
-          'الاستضافة الذاتية مجانية بموجب ترخيص Dify الخاص (المبني على Apache 2.0 مع شروط إضافية)؛ تُقدّم Dify أيضاً خطة سحابية مُستضافة للفرق التي لا تريد تشغيل بنيتها التحتية الخاصة.',
+          'الاستضافة الذاتية مجانية بموجب ترخيص Dify الخاص: Apache 2.0 مع شرطين إضافيين (ملف LICENSE، قُرئ في 23 ديسمبر 2026). لا يجوز تشغيل خدمة متعددة المستأجرين (المستأجر يعادل مساحة عمل) دون إذن كتابي، ولا إزالة الشعار وحقوق النشر من الواجهة أو تعديلهما.',
+          'تُقدّم Dify أيضاً خطة سحابية مُستضافة للفرق التي لا تريد تشغيل بنيتها التحتية الخاصة. تذكر صفحة الأسعار (قُرئت في 23 ديسمبر 2026) خطة Professional بسعر 590 دولاراً أمريكياً لكل مساحة عمل سنوياً (فوترة سنوية؛ 500 وثيقة معرفة، 5 جيجابايت من التخزين المتجه، 3 أعضاء)، وخطة Team بسعر 1,590 دولاراً أمريكياً لكل مساحة عمل سنوياً (50 عضواً)، وخطة Sandbox مجانية.',
           'إذا كانت حاجتك الفعلية هي "الدردشة مع ملفات PDF الخاصة بي"، فإن Dify منصة أكبر مما تحتاج — اختر AnythingLLM أو RAGFlow بدلاً من ذلك وأعد النظر في Dify إذا نما المتطلب إلى سير عمل متعدد الخطوات.',
         ],
         affiliateLinks: [
@@ -4363,11 +4788,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llamaindex',
         title: 'LlamaIndex — أفضل إطار عمل RAG للمطورين',
         content:
-          'LlamaIndex إطار عمل Python واسع الاستخدام لبناء أنظمة RAG في بيئة الإنتاج. على عكس AnythingLLM أو RAGFlow، ليس لديه واجهة مستخدم مدمجة — بدلاً من ذلك يُقدّم تجريدات قابلة للتركيب: محمّلات بيانات، وأنواع فهرسة (قاعدة بيانات متجهة، رسم بياني معرفي، ملخص)، ومحركات استعلام، وسير عمل وكلاء. هذا ملف تعريف مشترٍ من نوع "أريد بناء تطبيق RAG خاص بي"، لا "أريد رفع 500 ملف PDF".\n\nللتكامل مع Ollama، ثبّت حزمتي `llama-index-llms-ollama` والتضمين المرتبطة بها. يدعم LlamaIndex Chroma وQdrant وWeaviate وأكثر من 20 قاعدة بيانات متجهة أخرى كخلفيات، ويتعامل مع استراتيجيات التقطيع وتصفية البيانات الوصفية والبحث الهجين.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader\nfrom llama_index.llms.ollama import Ollama\n\nllm = Ollama(model="qwen3:14b", request_timeout=120)\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine(llm=llm)\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
+          'LlamaIndex إطار عمل Python واسع الاستخدام لبناء أنظمة RAG في بيئة الإنتاج. على عكس AnythingLLM أو RAGFlow، ليس لديه واجهة مستخدم مدمجة — بدلاً من ذلك يُقدّم تجريدات قابلة للتركيب: محمّلات بيانات، وأنواع فهرسة (قاعدة بيانات متجهة، رسم بياني معرفي، ملخص)، ومحركات استعلام، وسير عمل وكلاء. هذا ملف تعريف مشترٍ من نوع "أريد بناء تطبيق RAG خاص بي"، لا "أريد رفع 500 ملف PDF".\n\nللتكامل مع Ollama، ثبّت حزمتي `llama-index-llms-ollama` و`llama-index-embeddings-ollama` وحدّد النموذج اللغوي ونموذج التضمين معاً؛ ويفعل مثال Ollama المحلي في وثائق LlamaIndex الشيء نفسه، وقد يؤدي ترك نموذج التضمين دون تحديد إلى الرجوع إلى إعداد افتراضي سحابي. يدعم LlamaIndex Chroma وQdrant وWeaviate وقواعد بيانات متجهة كثيرة أخرى كخلفيات، ويتعامل مع استراتيجيات التقطيع وتصفية البيانات الوصفية والبحث الهجين.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\nSettings.llm = Ollama(model="qwen3.5", request_timeout=120)\nSettings.embed_model = OllamaEmbedding(model_name="nomic-embed-text", base_url="http://localhost:11434")\ndocs = SimpleDirectoryReader("/path/to/docs").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine()\nresponse = query_engine.query("What are the payment terms in the MSA?")\n```',
         affiliateLinks: [
           { productName: 'LlamaIndex', url: 'https://www.llamaindex.ai', productCategory: 'software', label: 'تحقق من LlamaIndex ←' },
         ],
-        pros: ['أقصى مرونة في خط الأنابيب — الاستيعاب، التقطيع، التضمين، الاسترجاع، إعادة الترتيب، التقييم، كلها قابلة للتحكم', 'يدعم جميع قواعد البيانات المتجهة الرئيسية', 'مجتمع كبير ونشط', 'جاهز للإنتاج مع خيارات دعم للشركات'],
+        pros: ['أقصى مرونة في خط الأنابيب — الاستيعاب، التقطيع، التضمين، الاسترجاع، إعادة الترتيب، التقييم، كلها قابلة للتحكم', 'يدعم قواعد بيانات متجهة كثيرة', 'مجتمع كبير ونشط', 'جاهز للإنتاج مع خيارات دعم للشركات'],
         cons: ['يتطلب معرفة بلغة Python', 'لا توجد واجهة مستخدم مدمجة — تبني الواجهة بشكل منفصل', 'إعداد أكثر من أي أداة جاهزة من الفئة أ'],
         verdict: 'الأفضل لفرق التطوير التي تبني تطبيقات RAG خاصة بمجال معين وتحتاج إلى تحكم دقيق في التقطيع والاسترجاع وإعادة الترتيب — استخدمه مع قاعدة بيانات متجهة، لا كمنتج مستقل.',
       },
@@ -4376,9 +4801,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'قواعد البيانات المتجهة: طبقة البنية التحتية',
         content: '**عادةً لا "تشتري" قاعدة بيانات متجهة كمستخدم أعمال — إنها مكوّن داخل بنية RAG، يستخدمه المطورون الذين يبنون مكدساً مخصصاً باستخدام LlamaIndex أو إطار عمل مشابه، وليست منتجاً تُثبّته الشركات مباشرة.**',
         items: [
-          '**Chroma** — الأفضل لـ RAG محلي بسيط موجّه للمطورين. تُخزّن التضمينات في SQLite للاستخدام المضمّن، أو تعمل كخادم مستقل للوصول من عملاء متعددين؛ تدعم تصفية البيانات الوصفية. مجانية ومفتوحة المصدر؛ يوجد أيضاً خيار Chroma Cloud مُدار للفرق التي تريد بنية تحتية مُستضافة.',
+          '**Chroma** — الأفضل لـ RAG محلي بسيط موجّه للمطورين. تُخزّن التضمينات في SQLite للاستخدام المضمّن، أو تعمل كخادم مستقل للوصول من عملاء متعددين؛ تدعم تصفية البيانات الوصفية. مجانية ومفتوحة المصدر (Apache 2.0). بحسب إعلان Chroma في 23 أكتوبر 2026، اتفقت الشركة على الانضمام إلى Replit وستنهي خدمتها المُستضافة Chroma Cloud خلال 60 يوماً، ويستمر Chroma مفتوح المصدر؛ لذا خطط للاستضافة الذاتية بدلاً من خطة مُدارة.',
           '**Qdrant** — الأفضل للنشر الإنتاجي الأكبر الذي يحتاج أداءً على نطاق واسع، بمحرك موثّق مبني بلغة Rust وخيارات استضافة ذاتية ومُدارة.',
-          '**Weaviate** — الأفضل لبنية تحتية متجهة غنية بالميزات، بما في ذلك بحث هجين مدمج وتكاملات معيارية.',
+          '**Weaviate** — الأفضل لبنية تحتية متجهة غنية بالميزات، بما في ذلك بحث هجين مدمج وتكاملات معيارية. المستودع بترخيص BSD-3 باستثناء المجلد `wl` الخاضع لـ Weaviate License.',
           'إذا كنت مشتري أعمال، لا مطوراً: فأنت شبه مؤكد تريد تطبيقاً من الفئة أ (AnythingLLM، RAGFlow) أو أداة بناء من الفئة ب (Dify)، وليس قاعدة بيانات متجهة مستقلة.',
         ],
       },
@@ -4411,6 +4836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'حجم الشركة': 'مؤسسة كبيرة', 'الوثائق': '100K+', 'RAM': '128 جيجابايت+', 'GPU': '24 جيجابايت+ VRAM', 'الإعداد المقترح': 'خادم مخصص / GPU متعدد' },
         ],
         items: [
+          'الصفوف أعلاه تقديرات تخطيطية من PromptQuorum، وليست مواصفات من الشركات المصنعة ولا قياسات. وللمقارنة، تذكر وثائق RAGFlow (قُرئت في 23 ديسمبر 2026) 4 أنوية معالج و16 جيجابايت RAM و50 جيجابايت من مساحة القرص الحرة كإعداد أولي موصى به، قبل أي نموذج محلي.',
           '**تحتاج خادم RAG غير مكلف؟** انظر [أفضل أجهزة الكمبيوتر المصغرة للنماذج اللغوية المحلية](/ar/local-llms/best-mini-pcs-local-llm).',
           '**تحتاج تسريع GPU لنماذج أكبر أو مزيد من المستخدمين المتزامنين؟** انظر [دليل شراء GPU للنماذج اللغوية المحلية](/ar/power-local-llm/best-gpu-buying-guide-local-llm-2026).',
           '**تحتاج بناء محطة عمل كاملة؟** انظر [دليل بناء محطة عمل ذكاء اصطناعي محلي](/ar/power-local-llm/local-ai-workstation-build-guide).',
@@ -4450,6 +4876,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'أساء النموذج اللغوي فهم السياق المسترجع أو عمّمه بشكل مفرط',
         ],
       },
+      pilot: {
+        id: 'pilot',
+        title: 'جرّب أداة RAG على وثائقك الخاصة',
+        content: '**تجربة تجريبية على ملفاتك الخاصة تعلّمك أكثر من أي جدول مقارنة، بما في ذلك هذا الجدول.**',
+        items: [
+          '**اختر مهمة واحدة.** مثلاً "الإجابة عن أسئلة عقود الموردين"، لا "البحث في كل شيء".',
+          '**اكتب الأسئلة أولاً.** اجمع أسئلة حقيقية تعرف إجاباتها مسبقاً من وثائقك الخاصة.',
+          '**أدرج الملفات الصعبة.** أضف ملفات ممسوحة ضوئياً وجداول وصفحات متعددة اللغات وملفات PDF طويلة جداً، لا النص النظيف فقط.',
+          '**تحقق من كل إجابة بمقارنتها باستشهادها.** احسب الاسترجاعات الخاطئة وأخطاء صياغة النموذج كلاً على حدة.',
+          '**اختبر أذونات الوصول بمستخدمين اثنين.** تأكد من أن مستخدماً لا يملك حق الوصول إلى وثيقة أو مساحة عمل لا يراها في الإجابات أبداً.',
+          '**راجع إعدادات الشبكة والقياس عن بُعد.** تحقق من الخدمات الخارجية التي تستدعيها الأداة، إن وُجدت، أثناء الاستيعاب والدردشة.',
+          '**شغّل أداتين على المجموعة نفسها.** قارن بينهما بالوثائق والأسئلة نفسها قبل أن تقرر.',
+        ],
+      },
       privacySecurity: {
         id: 'privacy-security',
         title: 'هل RAG المحلي خاص فعلياً؟',
@@ -4457,6 +4897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'يمكن للنشر المحلي أن يُعرّض البيانات عبر: واجهات برمجية سحابية يستدعيها إضافة أو تكامل، القياس عن بُعد الذي تشحنه الأداة افتراضياً، خدمات تضمين أو OCR خارجية، استدعاء أدوات البحث في الويب، النسخ الاحتياطي عن بُعد، أو إعدادات وصول للشبكة غير صحيحة.',
           'لنشر حساس في بيئة الأعمال، تحقق من: بقاء البيانات محلية، وبقاء التضمينات محلية، وبقاء استدلال النموذج اللغوي محلياً، وعدم استدعاء أي واجهات برمجية خارجية غير ضرورية، ووجود ضوابط وصول لكل مساحة عمل/مجموعة، وتوفر سجلات تدقيق، وتشفير التخزين، ووجود سياسة نسخ احتياطي/حذف.',
+          'نشر مؤتمر حماية البيانات الألماني (DSK) إرشادات حول أنظمة الذكاء الاصطناعي التوليدي بتقنية RAG (الإصدار 1.0، أكتوبر 2025؛ [PDF](https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/orientierungshilfen/2025-DSK-OH_RAG.pdf)، قُرئ في 23 ديسمبر 2026، باللغة الألمانية). تذكر أن مفهوماً للحقوق والأدوار يجب أن يقيّد الوصول إلى أجزاء من قاعدة البيانات المتجهة والوثائق المرجعية، لأن الوصول لا يمكن التحكم فيه داخل النموذج اللغوي نفسه؛ وأن البيانات الشخصية في الوثائق المرجعية أو قاعدة البيانات المتجهة تتطلب أساساً قانونياً؛ وأن حقوق أصحاب البيانات (المادة 15 وما بعدها من اللائحة العامة لحماية البيانات GDPR) تنطبق على الأوامر والمخرجات والوثائق المرجعية وقاعدة البيانات المتجهة. وتدعو إلى تقييم كل حالة على حدة. هذه معلومات عامة وليست استشارة قانونية.',
           'للاطلاع على القائمة الكاملة، انظر [قائمة التحقق من أمان وخصوصية النماذج اللغوية المحلية](/ar/local-llms/local-llm-security-privacy-checklist).',
         ],
         affiliateLinks: [
@@ -4472,11 +4913,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المجموعة': 'إنجليزية فقط', 'نقطة البداية': 'nomic-embed-text' },
           { 'المجموعة': 'إنجليزية + ألمانية/فرنسية', 'نقطة البداية': 'نموذج تضمين متعدد اللغات' },
           { 'المجموعة': 'أوروبية متعددة اللغات', 'نقطة البداية': 'multilingual-e5-large' },
-          { 'المجموعة': 'صينية/يابانية', 'نقطة البداية': 'اختبر تضمينات متعددة اللغات قبل الالتزام' },
+          { 'المجموعة': 'صينية/يابانية', 'نقطة البداية': 'bge-m3 أو multilingual-e5-large، يُختبر على ملفاتك' },
           { 'المجموعة': 'مجموعة عالمية مختلطة', 'نقطة البداية': 'قارن بين 2-3 نماذج تضمين قبل النشر' },
         ],
         items: [
           'انظر [أفضل نماذج التضمين المحلية لـ RAG](/ar/power-local-llm/best-embedding-models-local-rag-2026) لمقارنة شاملة وحديثة بدلاً من التعامل مع هذا الجدول كقائمة نهائية.',
+          'مثال ياباني: تصف بطاقة نموذج Ruri v3 (cl-nagoya، قُرئت في 23 ديسمبر 2026) نموذج تضمين نصوص يابانية يقبل تسلسلات حتى 8,192 رمزاً، بمتوسط درجة JMTEB قدره 77.24 للحجم 310m؛ وتذكر بطاقة BGE-M3 دعم أكثر من 100 لغة وحتى 8,192 رمزاً.',
+          'مثال كوري: تضم مجموعة RAG-Evaluation-Dataset-KO من Allganize على Hugging Face (قُرئت في 23 ديسمبر 2026) 300 صف موزعة على خمسة مجالات (المالية، القطاع العام، الطب، القانون، التجارة) بترخيص MIT؛ استخدمها لاختبار الاسترجاع على نص كوري قبل الاعتماد على أداة.',
         ],
         affiliateLinks: [
           { label: 'قارن نماذج التضمين ←', url: '/ar/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
@@ -4485,7 +4928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       costComparison: {
         id: 'cost-comparison',
         title: 'RAG المحلي مقابل السحابي: مقارنة التكلفة',
-        content: '**نطاق تخطيطي تقريبي، وليس عرض سعر — تعتمد التكلفة الفعلية بشكل كبير على حجم الوثائق وعدد المستخدمين وما إذا كنت تمتلك بالفعل أجهزة مناسبة.**',
+        content: '**قُرئت أسعار الموردين أدناه في 23 ديسمبر 2026، بالدولار الأمريكي كما يفوترها الموردون. تعتمد تكلفة الأجهزة بشكل كبير على حجم الوثائق وعدد المستخدمين وما إذا كنت تمتلك بالفعل أجهزة مناسبة، لذا لا تذكر هذه الصفحة أسعار أجهزة.**',
         columns: ['RAG محلي', 'RAG سحابي'],
         rows: [
           { 'RAG محلي': 'تكلفة أولية أعلى (الأجهزة)', 'RAG سحابي': 'تكلفة أولية أقل' },
@@ -4496,8 +4939,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'RAG محلي': 'التوسّع يعتمد على الأجهزة', 'RAG سحابي': 'التوسّع أسهل عموماً' },
         ],
         items: [
-          'نطاقات تخطيطية تقريبية: فردي/شركة صغيرة ≈ 300-700 دولار في الأجهزة مقابل برنامج مجاني/مفتوح المصدر؛ نشر على مستوى قسم ≈ 700-2,000 دولار؛ نشر أكبر ≈ 2,000-10,000+ دولار حسب GPU والتخزين وRAM وعدد المستخدمين واحتياجات التكرار.',
-          'احسب أرقامك الخاصة باستخدام [حاسبة تكلفة الذكاء الاصطناعي المحلي](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) بدلاً من الاعتماد على هذه النطاقات وحدها.',
+          'البرنامج: يمكن استضافة AnythingLLM وRAGFlow وOnyx وOpen WebUI وDify وLlamaIndex ذاتياً دون رسوم ترخيص، بشروط جدول المقارنة. الخيارات المُستضافة، قُرئت في 23 ديسمبر 2026: AnythingLLM Cloud بسعر 50 دولاراً أمريكياً شهرياً (مع مفتاح API الخاص بك للنموذج اللغوي) أو 99 دولاراً أمريكياً شهرياً (اتفاقية مستوى خدمة للدعم خلال 72 ساعة)؛ وDify Cloud خطة Professional بسعر 590 دولاراً أمريكياً وخطة Team بسعر 1,590 دولاراً أمريكياً لكل مساحة عمل سنوياً.',
+          'احسب أرقامك الخاصة باستخدام [حاسبة تكلفة الذكاء الاصطناعي المحلي](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026)، وانظر [أفضل أجهزة الكمبيوتر المصغرة للنماذج اللغوية المحلية](/ar/local-llms/best-mini-pcs-local-llm) لخيارات الأجهزة.',
         ],
         affiliateLinks: [
           { label: 'احسب تكلفة محلي مقابل سحابي ←', url: '/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
@@ -4505,19 +4948,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       recommendedStack: {
         id: 'recommended-stack',
-        title: 'مكدس RAG المحلي الموصى به للشركات',
+        title: 'مكدس البداية من PromptQuorum لـ RAG المحلي للشركات',
         content: '**هذا هدف تهيئة، لا حزمة منتج محددة — استخدمه كنقطة بداية وعدّله وفق حجم وثائقك وعدد مستخدميك.**',
         columns: ['المكوّن', 'التوصية'],
         rows: [
           { 'المكوّن': 'البرنامج', 'التوصية': 'AnythingLLM' },
-          { 'المكوّن': 'النموذج اللغوي', 'التوصية': 'نموذج محلي متوسط الحجم (فئة 14B–30B) عبر Ollama' },
+          { 'المكوّن': 'النموذج اللغوي', 'التوصية': 'نموذج محلي يناسب ذاكرة RAM/VRAM لديك عبر Ollama' },
           { 'المكوّن': 'التضمينات', 'التوصية': 'nomic-embed-text (إنجليزي) أو نموذج متعدد اللغات (انظر أعلاه)' },
           { 'المكوّن': 'بيئة التشغيل', 'التوصية': 'Ollama' },
-          { 'المكوّن': 'الأجهزة', 'التوصية': 'كمبيوتر مصغّر أو محطة عمل بذاكرة 32–64 جيجابايت' },
+          { 'المكوّن': 'الأجهزة', 'التوصية': 'RAM وVRAM تناسب النموذج وعدد المستخدمين' },
           { 'المكوّن': 'التخزين', 'التوصية': '2 تيرابايت NVMe' },
         ],
         items: [
-          'هذه توصية PromptQuorum الحالية كنقطة بداية لـ RAG الشركات، وليست ادعاءً دائماً بـ"أفضل نموذج" — يتغير أداء النماذج المحلية والتوصيات بسرعة كبيرة بحيث لا يمكن ذكر ذلك كحقيقة ثابتة. اعتباراً من هذا التحديث، يُعدّ نموذج مزيج خبراء (MoE) ضمن عائلة Qwen3 (مثل نسخة MoE من فئة 30B) نقطة توازن يستشهد بها كثيرون لأعمال RAG بسبب نافذة سياقه الطويلة وكفاءة عدد المعاملات النشطة، لكن تحقق من المعايير الحالية قبل الالتزام.',
+          'هذه توصية PromptQuorum كنقطة بداية لـ RAG الشركات، وليست ادعاءً دائماً بـ"أفضل نموذج" — فالنماذج المحلية تتغير بسرعة كبيرة لذلك. لا تحدد PromptQuorum هنا أي نموذج بعينه على أنه الأفضل. تدرج مكتبة نماذج Ollama (قُرئت في 23 ديسمبر 2026) عائلات حالية مثل Qwen (مثلاً qwen3.5 بحجم 6.6–7.6 جيجابايت وqwen3.6 بحجم 23 جيجابايت) وGemma 4 (6.6–9.5 جيجابايت) وgpt-oss (14 جيجابايت)؛ اختر حجماً يناسب ذاكرة RAM أو VRAM لديك واختبره على وثائقك الخاصة.',
           'لماذا هذا المكدس: معالجة خاصة للوثائق، استدلال محلي، بدون فاتورة إلزامية لكل رمز عبر واجهة برمجية، استشهادات بالوثائق، تخزين قابل للتوسيع، وقاعدة معرفة للشركة تبقى تحت سيطرتك.',
         ],
         affiliateLinks: [
@@ -4527,14 +4970,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       methodology: {
         id: 'methodology',
-        title: 'كيف نُقيّم أدوات RAG هذه',
+        title: 'كيف قيّمت PromptQuorum هذه الأدوات',
         content:
-          '**لم تُبنَ هذه الصفحة من تشغيل PromptQuorum لهذه الأدوات مقابل مجموعة وثائق مرجعية.** بل بُنيت من وثائق كل مشروع الخاصة، ونشاط مستودع GitHub الخاص به، والمقارنات المنشورة للميزات/الموردين، مفصولة بوضوح أدناه حتى تعرف ما هو مؤكد مقابل ما هو مُقيَّم.',
+          '**لم تُبنَ هذه الصفحة من تشغيل PromptQuorum لهذه الأدوات مقابل مجموعة وثائق مرجعية.** بل بُنيت من وثائق كل مشروع، وملفات LICENSE الخاصة به، ونشاط مستودع GitHub الخاص به، والمقارنات المنشورة للميزات/الموردين، التي قُرئت في 23 ديسمبر 2026 ومفصولة بوضوح أدناه حتى تعرف ما هو مؤكد مقابل ما هو مُقيَّم.',
         items: [
           '**مؤكد من المشروع:** الترخيص، أنواع الوثائق المدعومة، بيئات تشغيل النماذج اللغوية المحلية المدعومة، والميزات الرئيسية — مصدرها وثائق كل أداة ومستودعها الخاص.',
           '**ملاحظات مستقلة (مراجعات ومقارنات من طرف ثالث، وليست من PromptQuorum):** السمعة العامة للتعامل مع بنية الوثائق، وحجم/نشاط المجتمع، وأنماط النشر في العالم الفعلي — تمت مقارنتها من مقالات مستقلة وسجل تغييرات كل مشروع.',
           '**تقييم PromptQuorum:** بطاقة التقييم، وتصنيفات الفئات، وإطار الشراء/التخطي، وتوصيات شجرة القرار — حكم PromptQuorum التحريري المُطبّق على المواصفات المؤكدة والنتائج المستقلة أعلاه، وليس معياراً عملياً جديداً.',
-          'نُقيّم أدوات RAG للشركات على أساس: سهولة الوصول بدون برمجة، ودعم متعدد المستخدمين/مساحات العمل، والتعامل مع نوع الوثيقة وبنيتها، والتوافق مع النماذج اللغوية المحلية، وشروط الترخيص، والملاءمة لملف تعريف مشترٍ محدد بدلاً من تصنيف واحد "أفضل".',
+          'تُقيّم PromptQuorum أدوات RAG للشركات على أساس: سهولة الوصول بدون برمجة، ودعم متعدد المستخدمين/مساحات العمل، والتعامل مع نوع الوثيقة وبنيتها، والتوافق مع النماذج اللغوية المحلية، وشروط الترخيص، والملاءمة لملف تعريف مشترٍ محدد بدلاً من تصنيف واحد "أفضل".',
         ],
       },
       faq: {
@@ -4543,11 +4986,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ما هي أفضل أداة RAG لوثائق الشركات؟',
-            a: 'لمعظم فرق الأعمال: AnythingLLM — مجانية، محلية، بدون برمجة، متعددة المستخدمين. للعمل الكثيف بالوثائق مع الجداول والصفحات الممسوحة ضوئياً: RAGFlow. للنشر الصارم دون اتصال بالإنترنت: PrivateGPT. انظر الحكم السريع وشجرة القرار أعلاه للتفصيل الكامل حسب ملف تعريف المشتري.',
+            a: 'لمعظم فرق الأعمال: AnythingLLM — مجانية، محلية، بدون برمجة، متعددة المستخدمين في نسخة Docker. للعمل الكثيف بالوثائق مع الجداول والصفحات الممسوحة ضوئياً: RAGFlow. للموصّلات مع تطبيقات العمل وأذونات الوصول في المصادر: Onyx. للمطورين الذين يريدون طبقة API فوق النماذج المحلية: PrivateGPT. انظر الحكم السريع وشجرة القرار أعلاه للتفصيل الكامل حسب ملف تعريف المشتري.',
           },
           {
             q: 'هل يمكن لأدوات RAG العمل مع وثائق SharePoint؟',
-            a: 'تدعم AnythingLLM SharePoint كمصدر بيانات؛ ولدى LlamaIndex محمّل بيانات لـ SharePoint يمكن دمجه في خط أنابيب مخصص. تتطلب PrivateGPT وقاعدة بيانات متجهة بسيطة مثل Chroma تصدير الوثائق يدوياً قبل الاستيعاب.',
+            a: 'تختلف تغطية الموصّلات من أداة إلى أخرى، لذا راجع وثائق كل أداة. بحسب README، تفهرس Onyx محتوى أكثر من 50 تطبيقاً وتسترجع أذونات الوصول مع البيانات. لم تجد PromptQuorum موصّل SharePoint في وثائق AnythingLLM التي قرأتها، ولم تراجع محمّلات LlamaIndex لهذه الصفحة؛ ويذكر README الخاص بـ PrivateGPT موصّلات SharePoint لمنصة Zylon التجارية، لا لـ PrivateGPT. وللأدوات التي لا تملك موصّلاً، صدّر الوثائق قبل الاستيعاب.',
           },
           {
             q: 'أي نموذج تضمين يجب أن أستخدمه لوثائق الأعمال؟',
@@ -4555,15 +4998,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم عدد الوثائق التي تستطيع هذه الأدوات التعامل معها؟',
-            a: 'يعتمد هذا بشكل كبير على خلفية قاعدة البيانات المتجهة، وليس فقط على الأداة الأمامية — تتوسّع كل من AnythingLLM وRAGFlow جيداً مع Chroma أو Qdrant أو Weaviate كخلفيات. إعداد PrivateGPT الافتراضي مناسب أكثر للمجموعات الأصغر. يمكن لخطوط أنابيب LlamaIndex المخصصة التوسّع إلى مجموعات ضخمة جداً حسب قاعدة البيانات المتجهة المختارة.',
+            a: 'يعتمد هذا على قاعدة البيانات المتجهة المستخدمة كخلفية وعلى مدى صعوبة تحليل الوثائق، وليس فقط على الأداة الأمامية. لم تجد PromptQuorum حداً معلناً لعدد الوثائق في AnythingLLM أو RAGFlow أو PrivateGPT؛ لذا اختبر على عيّنة تمثيلية من مجموعتك الخاصة. وبحسب وثائق RAGFlow، تعتمد احتياجاتها من الموارد على محرك الوثائق وحجم البيانات وحمل التحليل والتزامن. وتعتمد خطوط أنابيب LlamaIndex المخصصة على قاعدة البيانات المتجهة المختارة.',
           },
           {
             q: 'هل تعمل أدوات RAG مع جداول بيانات Excel؟',
-            a: 'تستوعب AnythingLLM ملفات XLSX مباشرة. لدى LlamaIndex محمّل بيانات لملفات Excel لخطوط الأنابيب المخصصة. تتعامل PrivateGPT بشكل أصلي مع PDF/DOCX/TXT فقط — يحتاج Excel عادةً إلى تحويل أولاً.',
+            a: 'يذكر README الخاص بـ AnythingLLM ملفات PDF وTXT وDOCX وأنواعاً أخرى من الوثائق؛ ولم تجد PromptQuorum دعم XLSX مؤكداً في الوثائق التي قرأتها. ويذكر README الخاص بـ PrivateGPT تحليل CSV والبيانات الجدولية مدمجاً. اختبر جداول بياناتك الخاصة، أو صدّرها إلى CSV، قبل الاعتماد على أداة.',
           },
           {
             q: 'أي نموذج لغوي يجب أن أستخدمه لـ RAG الشركات؟',
-            a: 'نموذج محلي متوسط الحجم من فئة 14B–30B عبر Ollama هو نقطة التوازن العملية الحالية لـ RAG الشركات — اتباع تعليمات قوي وسياق كافٍ للاسترجاع متعدد الوثائق. لذاكرة VRAM بسعة 8 جيجابايت، استخدم نموذجاً أصغر من فئة 7-8B بدلاً من ذلك. تعامل مع أي ادعاء محدد بـ"أفضل نموذج" كأمر حساس للوقت وتحقق من المعايير الحالية قبل الالتزام.',
+            a: 'لا يوجد نموذج هو الأفضل لكل إعدادات RAG للشركات، والنماذج المحلية تتغير بسرعة. تدرج مكتبة نماذج Ollama (قُرئت في 23 ديسمبر 2026) عائلات حالية مثل Qwen (مثلاً qwen3.5 بحجم 6.6–7.6 جيجابايت وqwen3.6 بحجم 23 جيجابايت) وGemma 4 (6.6–9.5 جيجابايت) وgpt-oss (14 جيجابايت). اختر حجماً يناسب ذاكرة RAM أو VRAM لديك واختبره على وثائقك الخاصة قبل أن تقرر.',
           },
           {
             q: 'RAGFlow أم AnythingLLM — أيهما أختار؟',
@@ -4583,7 +5026,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم تكلف إعدادات RAG المحلي للشركات؟',
-            a: 'البرنامج (AnythingLLM وRAGFlow وPrivateGPT وOpen WebUI وDify وLlamaIndex) مجاني للاستضافة الذاتية؛ وتختلف التراخيص (انظر عمود الترخيص في جدول المقارنة)، ويضيف Open WebUI وDify شروطاً خاصة بهما. تتراوح تكلفة الأجهزة تقريباً من 300-700 دولار لنشر فردي/صغير إلى 2,000-10,000+ دولار لإعداد أكبر متعدد المستخدمين — انظر قسم مقارنة التكلفة أعلاه وحاسبة التكلفة المرتبطة للحصول على رقم مبني على أرقامك الخاصة.',
+            a: 'يمكن استضافة البرنامج (AnythingLLM وRAGFlow وOnyx وPrivateGPT وOpen WebUI وDify وLlamaIndex) ذاتياً دون رسوم ترخيص؛ وتختلف التراخيص (انظر عمود الترخيص في جدول المقارنة)، ويضيف Open WebUI وDify شروطاً خاصة بهما. الأسعار المُستضافة التي قُرئت في 23 ديسمبر 2026: AnythingLLM Cloud بسعر 50 أو 99 دولاراً أمريكياً شهرياً؛ وDify Cloud بسعر 590 أو 1,590 دولاراً أمريكياً لكل مساحة عمل سنوياً. وتعتمد تكلفة الأجهزة على وثائقك ومستخدميك؛ وتوصي وثائق RAGFlow بالبدء بـ 16 جيجابايت RAM. انظر قسم التكلفة أعلاه وحاسبة التكلفة المرتبطة للحصول على أرقام مبنية على إعدادك الخاص.',
+          },
+          {
+            q: 'أي أدوات RAG تدعم وصولاً لكل مستخدم إلى الوثائق؟',
+            a: 'تقدّم نسخة Docker من AnythingLLM وضعاً متعدد المستخدمين بأذونات حسب الدور (وثائق AnythingLLM، قُرئت في 23 ديسمبر 2026). وبحسب README، تسترجع Onyx أذونات الوصول من المصادر المتصلة مع البيانات. ويذكر README الخاص بـ PrivateGPT أن OAuth والمؤسسات غير متاحين. وتدعو إرشادات DSK حول RAG (الإصدار 1.0، أكتوبر 2025) إلى معالجة قيود الوصول في قاعدة البيانات المتجهة والوثائق المرجعية، لأنها لا يمكن التحكم فيها داخل النموذج اللغوي. هذه معلومات عامة وليست استشارة قانونية.',
           },
         ],
       },
@@ -4618,7 +5065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'ما هي أفضل أداة RAG لوثائق الشركات؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'لمعظم فرق الأعمال: AnythingLLM — مجانية، محلية، بدون برمجة، متعددة المستخدمين. للعمل الكثيف بالوثائق مع الجداول والصفحات الممسوحة ضوئياً: RAGFlow. للنشر الصارم دون اتصال بالإنترنت: PrivateGPT.',
+            text: 'لمعظم فرق الأعمال: AnythingLLM — مجانية، محلية، بدون برمجة، متعددة المستخدمين في نسخة Docker. للعمل الكثيف بالوثائق مع الجداول والصفحات الممسوحة ضوئياً: RAGFlow. للموصّلات مع تطبيقات العمل وأذونات الوصول في المصادر: Onyx. للمطورين الذين يريدون طبقة API فوق النماذج المحلية: PrivateGPT.',
           },
         },
         {
@@ -4626,7 +5073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل يمكن لأدوات RAG العمل مع وثائق SharePoint؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'تدعم AnythingLLM SharePoint كمصدر بيانات؛ ولدى LlamaIndex محمّل بيانات لـ SharePoint لخطوط الأنابيب المخصصة.',
+            text: 'تختلف تغطية الموصّلات من أداة إلى أخرى، لذا راجع وثائق كل أداة. بحسب README، تفهرس Onyx محتوى أكثر من 50 تطبيقاً وتسترجع أذونات الوصول مع البيانات. لم تجد PromptQuorum موصّل SharePoint في وثائق AnythingLLM التي قرأتها. وللأدوات التي لا تملك موصّلاً، صدّر الوثائق قبل الاستيعاب.',
           },
         },
         {
@@ -4645,29 +5092,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'لا — الاستدلال المحلي ضروري لكنه غير كافٍ. تحقق من الإضافات التي تستدعي السحابة، والقياس عن بُعد، واستدعاءات التضمين/OCR الخارجية، وضوابط الوصول الصحيحة قبل اعتبار النشر خاصاً. هذه معلومات عامة وليست استشارة قانونية؛ استشر مسؤول حماية البيانات أو مستشارًا قانونيًا بشأن اللائحة العامة لحماية البيانات (GDPR).',
           },
         },
+        {
+          '@type': 'Question',
+          name: 'أي أدوات RAG تدعم وصولاً لكل مستخدم إلى الوثائق؟',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'تقدّم نسخة Docker من AnythingLLM وضعاً متعدد المستخدمين بأذونات حسب الدور. وبحسب README، تسترجع Onyx أذونات الوصول من المصادر المتصلة مع البيانات. ويذكر README الخاص بـ PrivateGPT أن OAuth والمؤسسات غير متاحين. هذه معلومات عامة وليست استشارة قانونية.',
+          },
+        },
       ],
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
       name: 'أفضل أدوات RAG لوثائق الشركات 2026',
-      numberOfItems: 6,
+      numberOfItems: 7,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'AnythingLLM', description: 'أفضل منصة RAG بدون برمجة لفرق الأعمال' },
         { '@type': 'ListItem', position: 2, name: 'RAGFlow', description: 'الأفضل للوثائق المعقدة — جداول، مسح ضوئي، استشهادات' },
-        { '@type': 'ListItem', position: 3, name: 'PrivateGPT', description: 'أبسط دردشة وثائق محلية لمستخدم واحد دون اتصال' },
+        { '@type': 'ListItem', position: 3, name: 'Onyx', description: 'الأفضل لتطبيقات العمل المتصلة مع أذونات الوصول في المصادر' },
         { '@type': 'ListItem', position: 4, name: 'Open WebUI', description: 'أفضل إضافة RAG لمستخدمي Ollama الحاليين' },
         { '@type': 'ListItem', position: 5, name: 'Dify', description: 'الأفضل لبناء تطبيقات الذكاء الاصطناعي حيث يكون RAG مكوناً واحداً' },
         { '@type': 'ListItem', position: 6, name: 'LlamaIndex', description: 'أفضل إطار عمل للمطورين لخطوط أنابيب RAG المخصصة' },
+        { '@type': 'ListItem', position: 7, name: 'PrivateGPT', description: 'طبقة API مستضافة ذاتياً مع استشهادات للنماذج المحلية' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: 'أفضل أدوات RAG لوثائق الشركات 2026: مقارنة الذكاء الاصطناعي المحلي والخاص',
-      description: 'قارن AnythingLLM وRAGFlow وPrivateGPT وOpen WebUI وDify وLlamaIndex لـ RAG المحلي لوثائق الشركات في 2026، حسب الفئة وملف تعريف المشتري.',
+      description: 'قارن AnythingLLM وRAGFlow وOnyx وOpen WebUI وDify وLlamaIndex وPrivateGPT لـ RAG المحلي لوثائق الشركات في 2026، حسب الفئة وملف تعريف المشتري.',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-rag-tools-for-business-documents-2026',
       inLanguage: 'ar',
       'proficiencyLevel': 'Intermediate',
@@ -4675,10 +5131,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   ko: {
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-19',
-    last_full_refresh: '2026-11-19',
-    next_seo_review_due: '2026-12-19',
-    last_seo_review: '2026-11-19',
+    next_refresh_due: '2027-01-22',
+    last_full_refresh: '2026-12-23',
+    next_seo_review_due: '2027-01-22',
+    last_seo_review: '2026-12-23',
     current_hardware_mentioned: ['Beelink EQ14', 'GMKtec G3 Plus', 'Minisforum UM890 Pro'],
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
@@ -4687,10 +5143,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026년 기업 문서를 위한 최고의 RAG 도구: 로컬 및 프라이빗 AI 비교',
     seoTitle: '2026년 기업 문서용 최고의 로컬 RAG 도구 비교 순위',
     intro:
-      'PDF, Word 파일, Excel, 계약서, 내부 지식 베이스를 위한 최고의 로컬 RAG 플랫폼을 비교합니다 — 어떤 도구가 Ollama와 함께 작동하고, 멀티 사용자를 지원하며, 인용을 제공하고, 프라이빗한 기업 데이터를 클라우드 밖에 유지하는지 살펴봅니다. 이 가이드는 아홉 가지 도구를 세 가지 실제 범주(즉시 사용 가능한 애플리케이션, AI 워크플로우 빌더, 개발자 프레임워크/인프라)로 분류하고, 각 기업 프로필에 맞는 구체적인 선택을 제시하며, 기업 RAG 스택에 실제로 필요한 하드웨어를 보여줍니다.',
-    metaDescription: '2026년 기업 문서용 RAG 도구 비교: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex를 범주·사용 사례·하드웨어별로 비교합니다.',
-    twitterDescription: '2026년 기업 문서용 최고의 로컬 RAG 도구 — AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex를 구매자 프로필별로 정리하고, 각각에 필요한 하드웨어 스택도 함께 소개합니다.',
-    readTime: '14분 읽기',
+      'PDF, Word 파일, Excel, 계약서, 내부 지식 베이스를 위한 최고의 로컬 RAG 플랫폼을 비교합니다 — 어떤 도구가 Ollama와 함께 작동하고, 멀티 사용자를 지원하며, 인용을 제공하고, 프라이빗한 기업 데이터를 클라우드 밖에 유지하는지 살펴봅니다. 이 가이드는 열 가지 도구를 세 가지 실제 범주(즉시 사용 가능한 애플리케이션, AI 워크플로우 빌더, 개발자 프레임워크/인프라)로 분류하고, 각 기업 프로필에 맞는 구체적인 선택을 제시하며, 기업 RAG 스택에 실제로 필요한 하드웨어를 보여줍니다.',
+    metaDescription: '기업 문서용 RAG 도구 비교: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex를 범주·라이선스·접근 권한·하드웨어별로 비교합니다.',
+    twitterDescription: '기업 문서용 RAG 도구 — AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex, PrivateGPT를 구매자 프로필별로 정리하고, 라이선스와 하드웨어도 함께 소개합니다.',
+    readTime: '16분 읽기',
     educationalLevel: 'Intermediate',
     audience: '프라이빗 문서 Q&A를 위한 로컬 RAG 소프트웨어를 선택하는 기업 팀 및 개발자',
     primaryTerm: '기업 문서용 최고의 RAG 도구',
@@ -4698,27 +5154,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '기업 문서용 최고의 RAG 도구',
       '2026 로컬 RAG 소프트웨어',
       'AnythingLLM vs RAGFlow',
+      'RAGFlow vs AnythingLLM',
       '기업용 프라이빗 RAG',
       'RAG 도구 비교',
       '로컬 RAG 하드웨어 요구사항',
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-23',
     leadAnswerBlock:
-      '**AnythingLLM은 2026년 대부분의 기업 팀에 우선 추천하는 RAG 도구입니다. PDF·Word·Excel·웹 URL을 처리하고 Ollama로 로컬 실행이 가능하며 코딩이 필요 없습니다.** 공개 문서와 공급업체 사양 기반이며 직접 테스트가 아닙니다. → [AnythingLLM 확인](https://anythingllm.com)',
+      '**PromptQuorum의 문서 기반 평가에서 AnythingLLM은 대부분의 기업 팀에 가장 적합한 선택입니다. 무료이고 Ollama로 로컬 실행이 가능하며, Docker 버전은 코딩 없이 멀티 사용자 워크스페이스를 추가합니다.** 2026년 12월 23일에 읽은 문서 기반이며 직접 테스트가 아닙니다. → [AnythingLLM 확인](https://anythingllm.com)',
     quickAnswerTop: {
       question: '기업 문서에 가장 적합한 RAG 도구는 무엇입니까?',
       answer:
-        '대부분의 기업 팀에는 AnythingLLM(무료, 로컬, 코드 불필요, 멀티 사용자 워크스페이스, Ollama와 함께 실행)이 적합합니다. 표와 스캔 페이지가 많은 문서 중심 워크플로우에는 RAGFlow가 적합합니다. 엄격한 오프라인/에어갭 환경에는 PrivateGPT가 적합합니다. 이미 Ollama를 운영 중이며 별도 앱 없이 RAG를 원한다면 Open WebUI를 사용하십시오. RAG가 하나의 구성 요소인 AI 애플리케이션을 구축하려면 Dify를 사용하십시오. 전체 파이프라인을 직접 제어하려는 개발자에게는 Chroma, Qdrant, Weaviate와 같은 벡터 데이터베이스를 함께 사용하는 LlamaIndex가 적합합니다.',
+        '대부분의 기업 팀에는 AnythingLLM(무료, 코드 불필요, Ollama와 함께 실행, Docker 버전에서 멀티 사용자)이 적합합니다. 표와 스캔 페이지가 많은 문서 중심 워크플로우에는 RAGFlow가 적합합니다. 업무용 앱 연동과 원본 앱의 접근 권한이 필요하다면 Onyx(README 기준)가 적합합니다. 이미 Ollama를 운영 중이며 별도 앱 없이 RAG를 원한다면 Open WebUI를 사용하십시오. RAG가 하나의 구성 요소인 AI 애플리케이션을 구축하려면 Dify를 사용하십시오. 전체 파이프라인을 직접 제어하려는 개발자에게는 Chroma, Qdrant, Weaviate와 같은 벡터 데이터베이스를 함께 사용하는 LlamaIndex, 또는 로컬 모델 서버 위의 API 계층인 PrivateGPT가 적합합니다.',
       bullets: [
-        '종합 최고: AnythingLLM — 코드 불필요, 멀티 사용자, 로컬, 무료',
+        '종합 최고: AnythingLLM — 무료, 코드 불필요, 로컬, 멀티 사용자는 Docker 버전 필요',
         '복잡한 문서에 최적: RAGFlow — 표, 스캔, 인용',
-        '엄격한 프라이버시에 최적: PrivateGPT — 오프라인 사용을 염두에 둔 설계, 원격 측정 설정은 확인 필요',
+        '업무용 앱 연동에 최적: Onyx — README 기준 50개 이상의 앱',
         '이미 Ollama를 운영 중이라면: Open WebUI',
         'AI 애플리케이션 워크플로우에 최적: Dify — 시각적 빌더, 에이전트',
-        '최고의 개발자 프레임워크: LlamaIndex — 전체 파이프라인 제어',
+        '개발자용 도구: LlamaIndex(프레임워크), PrivateGPT(API 계층)',
       ],
-      updatedDate: '2026-08',
     },
     snippetBlocks: [
       {
@@ -4753,6 +5209,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'RAGFlow', anchor: 'ragflow' },
       { label: 'PrivateGPT', anchor: 'privategpt' },
       { label: 'Open WebUI', anchor: 'open-webui' },
+      { label: 'Onyx', anchor: 'onyx' },
       { label: 'Dify', anchor: 'dify' },
       { label: 'LlamaIndex', anchor: 'llamaindex' },
       { label: '벡터 데이터베이스', anchor: 'vector-databases' },
@@ -4760,11 +5217,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '하드웨어 요구사항', anchor: 'hardware-guide' },
       { label: '기업 RAG로 실제로 할 수 있는 일', anchor: 'use-cases' },
       { label: 'RAG가 실패하는 경우', anchor: 'when-rag-fails' },
+      { label: '내 문서로 파일럿 해 보기', anchor: 'pilot' },
       { label: '로컬 RAG는 실제로 프라이빗한가?', anchor: 'privacy-security' },
       { label: '다국어 기업 문서', anchor: 'multilingual' },
       { label: '로컬 vs 클라우드 비용', anchor: 'cost-comparison' },
-      { label: '권장 스택', anchor: 'recommended-stack' },
-      { label: '평가 방법', anchor: 'methodology' },
+      { label: 'PromptQuorum의 시작 스택', anchor: 'recommended-stack' },
+      { label: 'PromptQuorum의 평가 방법', anchor: 'methodology' },
       { label: 'FAQ', anchor: 'faq' },
     ],
     sections: {
@@ -4772,18 +5230,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-verdict',
         title: '빠른 결론',
         highlight: true,
-        content: '2026년 11월 19일 기준으로 각 프로젝트 자체 문서와 GitHub 활동을 참고하여 확인한, 구매자 프로필별 추천입니다 — 직접 실습 비교가 아닙니다.',
+        content: '2026년 12월 23일에 읽은 각 프로젝트 자체 문서와 GitHub 활동을 바탕으로 한 구매자 프로필별 추천입니다 — 직접 실습 비교가 아닙니다.',
         items: [
           '**종합 최고: AnythingLLM.** 처음부터 RAG 시스템을 직접 구축하지 않고 프라이빗 문서 Q&A를 원하는 대부분의 기업에 가장 적합한 선택입니다.',
           '**복잡한 문서에 최적: RAGFlow.** 문서 구조, 표 추출, 검색 품질이 단순함보다 중요할 때 가장 적합합니다.',
-          '**엄격한 오프라인 배포에 최적: PrivateGPT.** 문서를 엄격하게 통제된 에어갭 환경 안에 유지하는 것이 우선일 때 가장 적합합니다.',
+          '**업무용 앱 연동에 최적: Onyx.** 답변이 연결된 많은 앱(README 기준 50개 이상)에서 나와야 하고 원본 앱의 접근 권한을 따라야 할 때 가장 적합합니다.',
           '**이미 Ollama를 운영 중이라면 최적: Open WebUI.** 문서 채팅만을 위해 별도의 전체 애플리케이션을 설치하고 싶지 않을 때 가장 적합합니다.',
           '**AI 애플리케이션 워크플로우에 최적: Dify.** RAG가 더 큰 AI 애플리케이션이나 에이전트 워크플로우의 한 구성 요소일 뿐일 때 가장 적합합니다.',
-          '**최고의 개발자 프레임워크: LlamaIndex.** 자신만의 맞춤형 RAG 파이프라인을 구축하고 제어하고 싶을 때 가장 적합합니다.',
+          '**개발자용 도구: LlamaIndex와 PrivateGPT.** 맞춤형 RAG 파이프라인을 직접 구축하고 제어하려면 LlamaIndex, 로컬 추론 서버 위에 인용을 제공하는 API 계층이 필요하면 PrivateGPT가 적합합니다.',
         ],
         affiliateLinks: [
           { label: 'AnythingLLM 확인하기 →', url: 'https://anythingllm.com', productName: 'AnythingLLM', productCategory: 'RAG software' },
           { label: 'RAGFlow 살펴보기 →', url: 'https://ragflow.io', productName: 'RAGFlow', productCategory: 'RAG software' },
+          { label: 'Onyx 확인하기 →', url: 'https://github.com/onyx-dot-app/onyx', productName: 'Onyx', productCategory: 'RAG software' },
           { label: '실행할 최고의 미니 PC 보기 →', url: '/ko/local-llms/best-mini-pcs-local-llm', productName: 'Local RAG hardware', productCategory: 'Mini PC' },
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'PrivateGPT 확인하기 →' },
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Open WebUI 확인하기 →' },
@@ -4798,22 +5257,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PromptQuorum의 평가는 각 프로젝트 자체 문서, GitHub 활동, 공급업체가 공개한 사양을 기반으로 한 것이며 — 직접 실습 벤치마크가 아닙니다.** 점수는 특히 프라이빗 기업 문서 Q&A에 대한 적합성을 반영합니다.",
         columns: ['도구', '코드 불필요', '멀티 사용자', '문서 처리', '적합 대상'],
         rows: [
-          { '도구': '[AnythingLLM](https://anythingllm.com)', '코드 불필요': '예', '멀티 사용자': '예 (워크스페이스)', '문서 처리': '9/10', '적합 대상': '대부분의 기업 팀' },
+          { '도구': '[AnythingLLM](https://anythingllm.com)', '코드 불필요': '예', '멀티 사용자': '예 (Docker 버전)', '문서 처리': '9/10', '적합 대상': '대부분의 기업 팀' },
           { '도구': '[RAGFlow](https://ragflow.io)', '코드 불필요': '예', '멀티 사용자': '예', '문서 처리': '9.5/10', '적합 대상': '표, 스캔, 복잡한 레이아웃' },
-          { '도구': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', '코드 불필요': '기본 UI', '멀티 사용자': '아니요', '문서 처리': '7/10', '적합 대상': '엄격한 오프라인/에어갭 환경' },
+          { '도구': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', '코드 불필요': '데모 UI만', '멀티 사용자': '아니요', '문서 처리': '7/10', '적합 대상': '개발자: API 계층 + 인용' },
           { '도구': '[Open WebUI](https://openwebui.com)', '코드 불필요': '예', '멀티 사용자': '예', '문서 처리': '8/10', '적합 대상': '기존 Ollama 사용자' },
           { '도구': '[Dify](https://dify.ai)', '코드 불필요': '예 (시각적 빌더)', '멀티 사용자': '예', '문서 처리': '8/10', '적합 대상': 'AI 애플리케이션 워크플로우' },
           { '도구': '[LlamaIndex](https://www.llamaindex.ai)', '코드 불필요': '아니요 (Python SDK)', '멀티 사용자': '맞춤 설정', '문서 처리': '9.5/10', '적합 대상': '맞춤형 개발자 파이프라인' },
         ],
-        note: "이 점수는 PromptQuorum의 편집 평가로, 공개된 문서와 GitHub 프로젝트 활동(아래 '평가 방법' 참고)에서 도출한 것입니다 — PromptQuorum이 이 도구들을 직접 벤치마크 코퍼스에 대해 실행한 결과가 아닙니다.",
+        note: "이 점수는 PromptQuorum의 편집 평가로, 공개된 문서와 GitHub 프로젝트 활동(아래 'PromptQuorum의 평가 방법' 참고)에서 도출한 것입니다 — PromptQuorum이 이 도구들을 직접 벤치마크 코퍼스에 대해 실행한 결과가 아닙니다.",
       },
       tldr: {
         id: 'tldr',
         isTldr: true,
         items: [
-          'PromptQuorum의 평가로 AnythingLLM은 기업 팀을 위한 유력한 올인원 RAG 도구입니다 — 코딩 불필요, 멀티 사용자, Ollama와 함께 로컬로 실행됩니다',
+          'PromptQuorum의 평가로 AnythingLLM은 기업 팀을 위한 유력한 올인원 RAG 도구입니다 — 코딩 불필요, Docker 모드에서 멀티 사용자, Ollama와 함께 로컬로 실행됩니다',
           'RAGFlow는 문서 중심 작업에 가장 강력한 선택입니다 — 표, 스캔 페이지, 각주, 인용 중심 검색',
-          'PrivateGPT는 엄격한 오프라인/에어갭 단일 사용자 배포에 가장 간단한 옵션입니다',
+          'Onyx는 지식이 여러 연결 앱에 흩어져 있고 원본 앱의 접근 권한을 이어받으려는 팀에 적합합니다',
+          'PrivateGPT 1.0은 개발자용 API 계층이며, 바로 쓰는 팀용 앱이 아닙니다. 내장 UI는 데모입니다',
           'Open WebUI는 이미 Ollama를 운영 중이라면 기존 인프라 위에 RAG를 확장합니다',
           'Dify는 완전히 다른 구매자 프로필입니다 — 단순한 문서 채팅이 아니라 AI 애플리케이션과 에이전트 워크플로우를 구축합니다',
           'LlamaIndex는 개발자에게 전체 파이프라인 제어권을 제공합니다. Chroma, Qdrant, Weaviate 같은 벡터 데이터베이스와 함께 사용하십시오',
@@ -4824,29 +5284,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'disclosure',
         title: '공개 정보',
         content:
-          '이 페이지에는 제품 및 소프트웨어 링크가 포함되어 있으며, 제휴 링크가 아닙니다. PromptQuorum은 AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant, Weaviate와 현재 제휴 관계가 없으며, 이 페이지를 통한 클릭이나 구매로부터 수수료를 받지 않습니다. 추천 내용은 각 프로젝트 자체 문서, GitHub 저장소 활동, 공개된 기능 비교를 기반으로 하며(2026년 11월 19일 기준 확인) — PromptQuorum이 벤치마크 문서 세트를 대상으로 직접 실습 테스트를 수행한 결과가 아닙니다.',
+          '이 페이지에는 제품 및 소프트웨어 링크가 포함되어 있으며, 제휴 링크가 아닙니다. PromptQuorum은 AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex, Chroma, Qdrant, Weaviate와 현재 제휴 관계가 없으며, 이 페이지를 통한 클릭이나 구매로부터 수수료를 받지 않습니다. 추천 내용은 각 프로젝트 자체 문서, GitHub 저장소 활동, 공개된 기능 비교를 기반으로 하며(2026년 12월 23일에 읽은 자료) — PromptQuorum이 벤치마크 문서 세트를 대상으로 직접 실습 테스트를 수행한 결과가 아닙니다.',
       },
       comparison: {
         id: 'comparison',
         title: 'RAG 도구 한눈에 보기',
         content:
-          '**이 아홉 가지 도구는 모두 같은 유형의 제품이 아닙니다 — 세 가지 범주로 분류하면 구매 결정이 훨씬 명확해집니다.**',
+          '**이 열 가지 도구는 모두 같은 유형의 제품이 아닙니다 — 세 가지 범주로 분류하면 구매 결정이 훨씬 명확해집니다.**',
         items: [
-          '**범주 A — 즉시 사용 가능한 RAG 애플리케이션:** AnythingLLM, RAGFlow, PrivateGPT, Open WebUI. 설치하고, 문서를 지정하고, 바로 질문을 시작하십시오.',
+          '**범주 A — 즉시 사용 가능한 RAG 애플리케이션:** AnythingLLM, RAGFlow, Onyx, Open WebUI. 설치하고, 문서를 지정하고, 바로 질문을 시작하십시오.',
           '**범주 B — AI 애플리케이션 빌더:** Dify(및 유사한 시각적 워크플로우 도구). RAG는 전체 제품이 아니라 더 큰 애플리케이션이나 에이전트 워크플로우 안의 한 노드입니다.',
-          '**범주 C — 개발자 프레임워크 및 인프라:** LlamaIndex(프레임워크), Chroma, Qdrant, Weaviate(벡터 데이터베이스). 이들을 조합하여 직접 맞춤형 파이프라인을 구성합니다.',
+          '**범주 C — 개발자 프레임워크 및 인프라:** LlamaIndex(프레임워크), PrivateGPT(API 계층), Chroma, Qdrant, Weaviate(벡터 데이터베이스). 이들을 조합하여 직접 맞춤형 파이프라인을 구성합니다.',
+          '라이선스 열은 2026년 12월 23일에 각 프로젝트의 LICENSE 파일에서 읽은 내용입니다. 일부 프로젝트는 표준 라이선스에 조건을 추가합니다.',
         ],
         columns: ['도구', '범주', '코드 불필요 UI', '멀티 사용자', '로컬 LLM', '라이선스'],
         rows: [
-          { '도구': '[AnythingLLM](https://anythingllm.com)', '범주': 'A — 애플리케이션', '코드 불필요 UI': '예', '멀티 사용자': '예 (워크스페이스)', '로컬 LLM': 'Ollama, LM Studio', '라이선스': 'MIT' },
+          { '도구': '[AnythingLLM](https://anythingllm.com)', '범주': 'A — 애플리케이션', '코드 불필요 UI': '예', '멀티 사용자': '예 (Docker 버전)', '로컬 LLM': 'Ollama, LM Studio', '라이선스': 'MIT' },
           { '도구': '[RAGFlow](https://ragflow.io)', '범주': 'A — 애플리케이션', '코드 불필요 UI': '예', '멀티 사용자': '예', '로컬 LLM': 'Ollama 외', '라이선스': 'Apache 2.0' },
-          { '도구': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', '범주': 'A — 애플리케이션', '코드 불필요 UI': '기본 UI', '멀티 사용자': '아니요', '로컬 LLM': 'Ollama, llama.cpp', '라이선스': 'Apache 2.0' },
+          { '도구': '[Onyx](https://github.com/onyx-dot-app/onyx)', '범주': 'A — 애플리케이션', '코드 불필요 UI': '예', '멀티 사용자': '예', '로컬 LLM': 'Ollama, vLLM, LiteLLM 외', '라이선스': 'MIT (엔터프라이즈 코드는 ee)' },
           { '도구': '[Open WebUI](https://openwebui.com)', '범주': 'A — 애플리케이션', '코드 불필요 UI': '예', '멀티 사용자': '예', '로컬 LLM': 'Ollama 네이티브', '라이선스': 'Open WebUI License (BSD-3 + 브랜딩 조항)' },
-          { '도구': '[Dify](https://dify.ai)', '범주': 'B — 앱 빌더', '코드 불필요 UI': '예 (시각적)', '멀티 사용자': '예', '로컬 LLM': 'Ollama 외', '라이선스': 'Apache 2.0 (부분)' },
+          { '도구': '[Dify](https://dify.ai)', '범주': 'B — 앱 빌더', '코드 불필요 UI': '예 (시각적)', '멀티 사용자': '예', '로컬 LLM': 'Ollama 외', '라이선스': 'Apache 2.0 (수정판, 추가 조건)' },
           { '도구': '[LlamaIndex](https://www.llamaindex.ai)', '범주': 'C — 프레임워크', '코드 불필요 UI': '아니요 (Python SDK)', '멀티 사용자': '맞춤 설정', '로컬 LLM': 'Ollama, llama.cpp', '라이선스': 'MIT' },
+          { '도구': '[PrivateGPT](https://github.com/zylon-ai/private-gpt)', '범주': 'C — API 계층', '코드 불필요 UI': '데모 UI만', '멀티 사용자': '아니요', '로컬 LLM': 'Ollama 등 OpenAI 호환 서버', '라이선스': 'Apache 2.0' },
           { '도구': '[Chroma](https://www.trychroma.com)', '범주': 'C — 벡터 DB', '코드 불필요 UI': '아니요 (API)', '멀티 사용자': '예 (서버 모드)', '로컬 LLM': 'N/A', '라이선스': 'Apache 2.0' },
           { '도구': '[Qdrant](https://qdrant.tech)', '범주': 'C — 벡터 DB', '코드 불필요 UI': '아니요 (API)', '멀티 사용자': '예', '로컬 LLM': 'N/A', '라이선스': 'Apache 2.0' },
-          { '도구': '[Weaviate](https://weaviate.io)', '범주': 'C — 벡터 DB', '코드 불필요 UI': '아니요 (API)', '멀티 사용자': '예', '로컬 LLM': 'N/A', '라이선스': 'BSD-3' },
+          { '도구': '[Weaviate](https://weaviate.io)', '범주': 'C — 벡터 DB', '코드 불필요 UI': '아니요 (API)', '멀티 사용자': '예', '로컬 LLM': 'N/A', '라이선스': 'BSD-3 (엔터프라이즈 코드는 wl)' },
         ],
       },
       decisionTree: {
@@ -4856,24 +5318,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**회사 PDF와 대화만 하고 싶다면 →** AnythingLLM',
           '**복잡한 문서 처리(표, 스캔, 계약서)가 필요하다면 →** RAGFlow',
-          '**엄격한 에어갭 오프라인 배포가 필요하다면 →** PrivateGPT',
+          '**연결된 많은 업무용 앱에서, 해당 앱의 접근 권한을 유지한 채 답변이 필요하다면 →** Onyx',
           '**이미 Ollama/Open WebUI를 운영 중이라면 →** 두 번째 애플리케이션을 설치하기 전에 Open WebUI',
           '**단순 채팅 도구가 아니라 AI 애플리케이션을 구축하고 싶다면 →** Dify',
-          '**직접 RAG 제품을 개발하는 개발자라면 →** LlamaIndex',
+          '**직접 RAG 제품을 개발하는 개발자라면 →** LlamaIndex, 또는 로컬 모델 서버 위에 인용을 제공하는 API 계층으로 PrivateGPT',
           '**맞춤형 스택에 벡터 데이터베이스가 필요하다면 →** Chroma(가장 단순함), Qdrant(프로덕션 규모), Weaviate(기능이 풍부함) 중에서 선택하십시오',
-          '**1~5명 사용자 →** AnythingLLM. **5~50명 사용자 →** AnythingLLM 또는 Open WebUI. **복잡한 문서 중심 워크플로우 →** RAGFlow.',
+          '**1~5명 사용자 →** AnythingLLM(여러 사용자는 Docker 버전). **5~50명 사용자 →** AnythingLLM 또는 Open WebUI. **복잡한 문서 중심 워크플로우 →** RAGFlow.',
         ],
       },
       anythingllm: {
         id: 'anythingllm',
         title: 'AnythingLLM — 코드가 필요 없는 기업 팀에 최적',
         content:
-          "AnythingLLM은 비기술 사용자도 사용할 수 있는 브라우저 기반 UI를 갖춘 완전한 RAG 플랫폼을 제공합니다. 워크스페이스(부서, 프로젝트, 고객마다 하나씩)를 만들고, 문서를 넣고, 바로 채팅을 시작할 수 있습니다. 각 워크스페이스는 자체 벡터 인덱스를 유지하므로 법무팀의 NDA 라이브러리가 엔지니어링팀의 아키텍처 문서와 섞이지 않습니다.\n\nAnythingLLM은 Ollama, LM Studio 또는 모든 OpenAI 호환 API에 연결됩니다. 로컬 배포의 경우 14B~30B 범위의 중형 로컬 모델(아래 '권장 스택' 섹션의 모델 참고 참조)이 32~64GB RAM 예산 내에서 대부분의 기업 문서 Q&A를 처리합니다. 유료 Enterprise 에디션은 SSO, 감사 로그, 맞춤형 임베딩 모델을 추가합니다 — 기본 제품은 무료이며 자체 호스팅이 가능합니다.\n\n**설치:** anythingllm.com에서 Docker 한 줄 명령 또는 데스크톱 앱을 다운로드하십시오. 명령줄 설정이 필요하지 않습니다.",
+          "AnythingLLM은 비기술 사용자도 사용할 수 있는 브라우저 기반 UI를 갖춘 완전한 RAG 플랫폼을 제공합니다. 워크스페이스(부서, 프로젝트, 고객마다 하나씩)를 만들고, 문서를 넣고, 바로 채팅을 시작할 수 있습니다. 멀티 사용자 모드에서는 관리자가 어떤 사용자가 어떤 워크스페이스와 문서를 볼 수 있는지 정합니다.\n\nAnythingLLM은 Ollama, LM Studio 또는 모든 OpenAI 호환 API에 연결됩니다. 적합한 모델 크기는 RAM과 VRAM에 따라 달라집니다(아래 'PromptQuorum의 시작 스택' 섹션의 모델 참고 참조). 문서(2026년 12월 23일에 읽음)는 두 가지 에디션을 구분합니다. 데스크톱 앱은 단일 사용자용이며, Docker 버전은 사용자별 역할 기반 권한이 있는 멀티 사용자 모드와 삽입형 채팅 위젯을 추가합니다. AnythingLLM은 끄지 않으면 익명 원격 측정을 수집합니다. 호스팅형 AnythingLLM Cloud는 월 50 미국 달러(직접 LLM API 키 사용)와 월 99 미국 달러(72시간 지원 SLA 포함)로 제공되며, 2026년 12월 23일에 [anythingllm.com/cloud](https://anythingllm.com/cloud)에서 읽은 가격입니다. 기본 소프트웨어는 MIT 라이선스이며 자체 호스팅이 가능합니다.\n\n**설치:** 설치 문서에 따라 Docker 또는 데스크톱 앱을 사용합니다. 멀티 사용자 모드에는 Docker 버전이 필요합니다.",
         affiliateLinks: [
           { productName: 'AnythingLLM', url: 'https://anythingllm.com', productCategory: 'software', label: 'AnythingLLM 확인하기 →' },
         ],
-        pros: ['코딩 불필요', '멀티 사용자 워크스페이스', '25개 이상의 문서 형식 지원', '데스크톱 앱 + Docker 옵션', '내장 에이전트 도구 (웹 검색, SQL)', 'MCP 지원 — Claude 및 기타 MCP 지원 시스템과 연동'],
-        cons: ['Enterprise 기능(SSO, 감사 로그)은 유료 플랜 필요', '길거나 구조가 특이한 문서는 청킹 설정 조정 필요', '표/스캔 문서 추출은 RAGFlow보다 약함'],
+        pros: ['코딩 불필요', '역할 기반 권한이 있는 멀티 사용자 워크스페이스(Docker 버전)', 'PDF, TXT, DOCX 등 여러 문서 형식 지원(README)', '데스크톱 앱 + Docker 옵션', '내장 에이전트 도구 (웹 검색, SQL)', 'MCP 지원 — Claude 및 기타 MCP 지원 시스템과 연동'],
+        cons: ['멀티 사용자 모드와 채팅 위젯은 Docker 버전에서만 제공되며 데스크톱 앱은 단일 사용자용', '익명 원격 측정은 끄기 전까지 수집됨', '길거나 구조가 특이한 문서는 청킹 설정 조정 필요', '표/스캔 문서 추출은 RAGFlow보다 약함'],
         verdict: '엔지니어링 리소스 없이 오늘 당장 RAG를 실행하고 싶은 중소 규모 기업 팀에 가장 적합합니다. 완전히 맞춤화된 검색 파이프라인, 정교한 에이전트 오케스트레이션, 강력한 스캔 문서 추출이 필요하다면 구매하지 마십시오 — 대신 RAGFlow, Dify, 또는 맞춤형 LlamaIndex/벡터 데이터베이스 스택으로 넘어가십시오.',
       },
       ragflow: {
@@ -4883,31 +5345,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**단순 텍스트 RAG는 쉽습니다. 하지만 기업 문서는 항상 단순 텍스트가 아닙니다 — 계약서에는 표, 각주, 헤더, 스캔 페이지, 상호 참조가 포함될 수 있으며, 바로 이 지점에서 RAGFlow가 도움이 되도록 설계되었습니다.** RAGFlow는 심층적인 문서 이해에 중점을 둔 오픈소스 RAG 엔진입니다 — 레이아웃 인식 파서가 PDF를 단순한 평면 텍스트로 취급하는 대신 표, 그림, 구조를 추출하며, 시각적 웹 인터페이스, GraphRAG 스타일 지식 그래프, 에이전틱 추론 모드를 제공합니다.',
         items: [
           '적합 대상: 계약서, 재무 보고서, 표가 포함된 기술 사양서, 스캔/OCR 문서, 인용 중심 검색 워크플로우.',
-          "최근 개발에서는 데이터셋 수준의 지식 컴파일(위키/그래프/타임라인 형태의 구조화), 표와 그림을 위한 레이아웃 인식 OCR 파서, 다국어 스테밍 지원, 에이전틱 검색 깊이를 설정할 수 있는 '사고 모드'가 추가되었습니다 — 이 프로젝트는 자주 업데이트되므로 배포 전에 ragflow.io의 최신 변경 로그를 확인하십시오.",
+          "최근 개발에서는 데이터셋 수준의 지식 컴파일(위키/그래프/타임라인 형태의 구조화), 표와 그림을 위한 레이아웃 인식 OCR 파서, 다국어 스테밍 지원, 에이전틱 검색 깊이를 설정할 수 있는 '사고 모드'가 추가되었습니다 — 이 프로젝트는 자주 업데이트되므로 배포 전에 [RAGFlow GitHub 릴리스](https://github.com/infiniflow/ragflow/releases)에서 최신 기능을 확인하십시오.",
+          'RAGFlow 문서(2026년 12월 23일에 읽음)는 권장 시작 사양으로 CPU 4코어, RAM 16GB, 여유 디스크 50GB를 제시하며, 실제 요구 사항은 문서 엔진, 데이터 규모, 파싱 부하, 동시 사용량에 따라 달라진다고 설명합니다. 로컬 모델에는 추가 자원이 필요하고, 채팅 모델과 임베딩 모델을 설정해야 합니다.',
           "RAGFlow는 벡터 데이터베이스가 아니라 AnythingLLM과 직접 비교해서 평가해야 합니다 — 두 도구는 동일한 '즉시 사용 가능한 RAG 애플리케이션' 구매 결정을 두고 경쟁합니다.",
         ],
         affiliateLinks: [
           { productName: 'RAGFlow', url: 'https://ragflow.io', productCategory: 'software', label: 'RAGFlow 확인하기 →' },
         ],
         pros: ['강력한 문서 구조 추출(표, 스캔, 레이아웃)', '시각적 웹 인터페이스, 코딩 불필요', '활발한 개발과 잦은 릴리스', '복잡한 코퍼스를 위한 GraphRAG 스타일 지식 구조화'],
-        cons: ['단순 배포에는 AnythingLLM보다 구성 요소가 많음', '빠른 릴리스 주기로 인해 특정 기능에 의존하기 전 최신 문서 확인 필요'],
+        cons: ['단순 배포에는 AnythingLLM보다 구성 요소가 많음. 로컬 모델 이전에 권장 시작 사양이 RAM 16GB', '빠른 릴리스 주기로 인해 특정 기능에 의존하기 전 최신 문서 확인 필요'],
         verdict: '5분 만에 시작하는 것보다 실제로 복잡한 파일에서의 문서 추출과 검색 품질이 더 중요할 때 가장 적합합니다.',
       },
       privategpt: {
         id: 'privategpt',
-        title: 'PrivateGPT — 가장 단순한 단일 사용자 로컬 설정',
+        title: 'PrivateGPT — 로컬 모델용 자체 호스팅 API 계층',
         content:
-          "PrivateGPT는 개인 사용자와 엄격하게 통제된 환경을 대상으로 하며, 처리를 자신의 기기에 두도록 설계된 단순한 'PDF 업로드 후 대화' 경험을 제공합니다. 오픈소스 버전은 문서 수집, 로컬 임베딩, 벡터 저장, 추론까지 전체 스택을 자체적으로 처리합니다.\n\n설정은 호스팅 서비스가 아니라 저장소를 복제하고 로컬 설치/시작 시퀀스를 실행하는 방식으로 이루어집니다. 웹 UI는 PDF 및 DOCX 업로드를 지원하며 출처 인용을 포함하므로 각 답변이 어떤 문서 구절에서 생성되었는지 확인할 수 있습니다.",
+          "PrivateGPT 1.0 README(2026년 12월 23일에 읽음)는 이 프로젝트를 로컬 모델을 프로덕션 AI 애플리케이션으로 바꾸는 오픈소스 API 계층으로 설명합니다. 자체적으로 모델을 실행하지 않고, `OPENAI_API_BASE` 설정을 통해 Ollama 같은 OpenAI 호환 추론 서버에 연결합니다.\n\nREADME는 PDF와 문서 수집, 인용을 포함한 검색, CSV 및 표 형식 데이터 분석, 데이터베이스 질의, MCP 등을 언급합니다. 내장 작업 UI로 문서를 올리고 인용이 달린 질문을 할 수 있지만, README는 이를 핵심 제품이 아닌 데모로 설명하며 개발자가 API 위에 자체 애플리케이션을 만들 것을 전제로 합니다.",
         items: [
-          '적합 대상: 민감한 문서, 오프라인/에어갭 환경, 법률 또는 내부 조사 업무, 클라우드 추론 경로를 원하지 않는 조직.',
-          '약점: 멀티 사용자를 지원하지 않고 AnythingLLM이나 RAGFlow보다 UI가 기본적입니다 — 일반적인 기업 팀보다는 단일 통제 배포에 더 적합합니다.',
+          '적합 대상: 로컬 모델 서버 앞에 인용을 제공하는 자체 호스팅 문서 API가 필요하고 UI를 직접 만들 개발자와 기술 팀.',
+          '약점: README는 OAuth와 조직 기능이 제공되지 않는다고 밝히므로 팀용 멀티 사용자 제품이 아닙니다. LDAP/Active Directory, RBAC, SharePoint·Confluence 커넥터, 폐쇄망(에어갭) 운영은 README에서 같은 팀의 별도 상용 플랫폼 Zylon에 대해 언급되며 PrivateGPT 자체에 대한 내용이 아닙니다.',
         ],
         affiliateLinks: [
           { productName: 'PrivateGPT', url: 'https://github.com/zylon-ai/private-gpt', productCategory: 'software', label: 'PrivateGPT 확인하기 →' },
         ],
-        pros: ['오프라인 운영을 염두에 둔 설계(원격 측정 설정은 문서에서 확인)', '내장 출처 인용', '개인 사용자를 위한 간단한 설정', '소형 로컬 모델에서 빠른 속도'],
-        cons: ['멀티 사용자 미지원', 'AnythingLLM/RAGFlow보다 좁은 문서 유형 지원', '최신 애플리케이션 범주 도구에 비해 기본적인 UI'],
-        verdict: '변호사, 연구원, 컨설턴트 등 개인 전문가나 엄격하게 통제된 단일 배포에 가장 적합하며, 다인원 기업 배포에는 적합하지 않습니다.',
+        pros: ['Apache 2.0 라이선스의 오픈소스', '내장 출처 인용', 'README 기준 CSV 및 표 형식 데이터 분석 내장', 'Ollama를 포함한 모든 OpenAI 호환 추론 서버와 연동'],
+        cons: ['멀티 사용자 미지원(OAuth와 조직 기능은 제공되지 않는다고 표기)', '내장 UI는 데모이며 팀용 UI는 직접 만들어야 함', 'RBAC와 SharePoint 커넥터는 PrivateGPT가 아니라 Zylon에 해당'],
+        verdict: '로컬 모델 위에 인용을 제공하는 API 계층이 필요한 개발자에게 가장 적합하며, 바로 쓸 수 있는 UI가 필요한 다인원 기업 배포에는 적합하지 않습니다.',
       },
       openWebui: {
         id: 'open-webui',
@@ -4917,6 +5380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '적합 대상: 이미 로컬 채팅을 위해 Ollama를 운영 중이며, 두 번째 전체 애플리케이션이 아니라 기존 인프라에 문서 Q&A를 추가하고 싶은 팀.',
           'AnythingLLM 대 PrivateGPT 대 Open WebUI에 대한 더 심층적인 비교는 이미 PromptQuorum에 게재되어 있습니다 — 여기서 분석을 중복하는 대신 아래 관련 자료를 참고하십시오.',
+          '라이선스(LICENSE 파일, 2026년 12월 23일에 읽음)는 BSD 계열에 브랜딩 조항이 추가된 형태입니다. 최근 30일 이내 최종 사용자가 50명 이하이거나, 서면 허가 또는 엔터프라이즈 라이선스가 있는 경우를 제외하고 Open WebUI 브랜딩을 수정하거나 제거할 수 없습니다.',
         ],
         affiliateLinks: [
           { productName: 'Open WebUI', url: 'https://openwebui.com', productCategory: 'software', label: 'Open WebUI 확인하기 →' },
@@ -4925,6 +5389,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         cons: ['AnythingLLM이나 RAGFlow만큼 기업 문서 워크플로우에 특화되지 않음', '지식 베이스 권한/워크스페이스 격리가 공개된 문서를 보면 AnythingLLM의 워크스페이스 모델만큼 성숙하지 않은 것으로 보임'],
         verdict: 'Ollama가 이미 로컬 AI 기반이며 두 번째 애플리케이션을 유지 관리하지 않고 RAG를 추가하고 싶다면 가장 적합합니다.',
       },
+      onyx: {
+        id: 'onyx',
+        title: 'Onyx — 연결된 업무용 앱과 접근 권한에 최적',
+        content:
+          '**Onyx는 업무용 앱에 연결해 콘텐츠를 인덱싱하고 각 원본의 접근 권한을 이어받습니다.** README(2026년 12월 23일에 읽음)에 따르면 50개 이상의 앱에서 지식을 인덱싱하고 메타데이터와 접근 권한을 함께 가져오며, 자체 호스팅 배포를 제공하고, Ollama·LiteLLM·vLLM 같은 자체 호스팅 LLM 환경과 호스팅 제공업체 모두와 연동됩니다. 또한 문서 인덱스, 데이터베이스, 처리가 독립된 서비스 묶음 안에서 실행되는 폐쇄망(에어갭) 배포도 설명합니다.',
+        items: [
+          '적합 대상: 지식이 여러 연결된 앱에 흩어져 있고, 파일을 수동으로 올리는 대신 각 사용자가 원본 앱에서 볼 수 있는 범위에 맞춰 답변을 받고 싶은 팀.',
+          '라이선스: Community 에디션은 MIT 라이선스입니다. LICENSE 파일(2026년 12월 23일에 읽음)은 `ee` 디렉터리 밖에는 MIT를 적용하고, `ee` 디렉터리에는 Onyx Enterprise License가 적용됩니다.',
+          '설치는 커넥터에서 데이터를 동기화하는 백그라운드 워커가 포함된 다중 컨테이너 배포입니다. 데스크톱 앱보다 운영 작업이 더 필요합니다.',
+        ],
+        affiliateLinks: [
+          { productName: 'Onyx', url: 'https://github.com/onyx-dot-app/onyx', productCategory: 'software', label: 'Onyx 확인하기 →' },
+        ],
+        pros: ['README 기준 50개 이상의 앱 커넥터', '데이터와 함께 원본의 접근 권한을 이어받음', 'Ollama, LiteLLM, vLLM 및 호스팅 LLM 제공업체와 연동', 'MIT 라이선스의 Community 에디션'],
+        cons: ['AnythingLLM보다 구성 요소가 많음: 여러 컨테이너와 동기화 워커', '엔터프라이즈 라이선스 코드는 ee 디렉터리에 있음', '커넥터 범위와 권한 상속은 원본에 따라 다르므로 의존하는 커넥터는 각각 테스트해야 함'],
+        verdict: '회사의 지식이 여러 연결된 앱에 흩어져 있고 검색이 원본의 접근 권한을 따라야 할 때 가장 적합합니다. PDF 폴더 하나에는 AnythingLLM보다 무겁습니다.',
+      },
       dify: {
         id: 'dify',
         title: 'Dify — AI 애플리케이션 구축에 최고의 RAG 플랫폼',
@@ -4932,7 +5413,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dify는 단순한 또 다른 문서 채팅 앱이 아닙니다 — RAG(지식 검색 노드를 통해)가 에이전트, 프롬프트 엔지니어링, 모델 라우팅과 함께 하나의 구성 요소인 AI 애플리케이션을 구축하는 시각적 워크플로우 플랫폼입니다.** 일반적인 Dify RAG 워크플로우는 다음과 같습니다: 기업 문서 → RAG 검색 → LLM → 비즈니스 규칙 → 승인 워크플로우 → 이메일/CRM/API. 이는 단순히 500개의 PDF와 대화하고 싶은 사용자와는 다른 구매자입니다.',
         items: [
           '적합 대상: 승인 워크플로우, 내부 문서를 기반으로 한 고객 지원 에이전트, 다단계 자동화 등 문서 검색을 중심으로 실제 애플리케이션을 구축하는 팀 — 단순한 Q&A 인터페이스가 아닙니다.',
-          '자체 호스팅은 Dify 고유 라이선스(Apache 2.0 기반, 추가 조건 포함)에 따라 무료이며, 자체 인프라를 운영하고 싶지 않은 팀을 위해 Dify는 호스팅 클라우드 플랜도 제공합니다.',
+          '자체 호스팅은 Dify 고유 라이선스에 따라 무료입니다. Apache 2.0에 두 가지 추가 조건이 붙습니다(LICENSE 파일, 2026년 12월 23일에 읽음). 서면 허가 없이 멀티 테넌트 서비스(테넌트 하나는 워크스페이스 하나에 해당)를 운영할 수 없고, 인터페이스의 로고와 저작권 표시를 제거하거나 수정할 수 없습니다.',
+          '자체 인프라를 운영하고 싶지 않은 팀을 위해 Dify는 호스팅 클라우드 플랜도 제공합니다. 가격 페이지(2026년 12월 23일에 읽음)에는 Professional이 워크스페이스당 연 590 미국 달러(연 결제, 지식 문서 500개, 벡터 저장 5GB, 멤버 3명), Team이 워크스페이스당 연 1,590 미국 달러(멤버 50명), 무료 Sandbox 플랜이 표기되어 있습니다. 이 금액은 공급업체가 청구하는 미국 달러 가격이며 원화로 환산하지 않았습니다.',
           "실제 필요가 'PDF와 대화하기'라면 Dify는 필요 이상의 플랫폼입니다 — 대신 AnythingLLM이나 RAGFlow를 선택하고, 요구 사항이 다단계 워크플로우로 확장될 때 Dify를 다시 검토하십시오.",
         ],
         affiliateLinks: [
@@ -4946,11 +5428,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llamaindex',
         title: 'LlamaIndex — 개발자를 위한 최고의 RAG 프레임워크',
         content:
-          "LlamaIndex는 프로덕션 RAG 시스템을 구축하기 위해 널리 사용되는 Python 프레임워크입니다. AnythingLLM이나 RAGFlow와 달리 내장 UI가 없습니다 — 대신 데이터 로더, 인덱스 유형(벡터 스토어, 지식 그래프, 요약), 쿼리 엔진, 에이전트 워크플로우 등 조합 가능한 추상화를 제공합니다. 이는 '내가 직접 RAG 애플리케이션을 구축하고 싶다'는 구매자 프로필이지, '500개의 PDF를 업로드하고 싶다'는 프로필이 아닙니다.\n\nOllama 통합을 위해서는 관련 `llama-index-llms-ollama` 및 임베딩 패키지를 설치하십시오. LlamaIndex는 Chroma, Qdrant, Weaviate 등 20개 이상의 벡터 스토어를 백엔드로 지원하며, 청킹 전략, 메타데이터 필터링, 하이브리드 검색을 처리합니다.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader\nfrom llama_index.llms.ollama import Ollama\n\nllm = Ollama(model=\"qwen3:14b\", request_timeout=120)\ndocs = SimpleDirectoryReader(\"/path/to/docs\").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine(llm=llm)\nresponse = query_engine.query(\"What are the payment terms in the MSA?\")\n```",
+          "LlamaIndex는 프로덕션 RAG 시스템을 구축하기 위해 널리 사용되는 Python 프레임워크입니다. AnythingLLM이나 RAGFlow와 달리 내장 UI가 없습니다 — 대신 데이터 로더, 인덱스 유형(벡터 스토어, 지식 그래프, 요약), 쿼리 엔진, 에이전트 워크플로우 등 조합 가능한 추상화를 제공합니다. 이는 '내가 직접 RAG 애플리케이션을 구축하고 싶다'는 구매자 프로필이지, '500개의 PDF를 업로드하고 싶다'는 프로필이 아닙니다.\n\nOllama 통합을 위해서는 `llama-index-llms-ollama`와 `llama-index-embeddings-ollama` 패키지를 설치하고 LLM과 임베딩 모델을 모두 지정하십시오. LlamaIndex 문서의 로컬 Ollama 예제도 같은 방식이며, 임베딩 모델을 지정하지 않으면 클라우드 기본값으로 돌아갈 수 있습니다. LlamaIndex는 Chroma, Qdrant, Weaviate 등 많은 벡터 스토어를 백엔드로 지원하며, 청킹 전략, 메타데이터 필터링, 하이브리드 검색을 처리합니다.\n\n```python\nfrom llama_index.core import VectorStoreIndex, SimpleDirectoryReader, Settings\nfrom llama_index.llms.ollama import Ollama\nfrom llama_index.embeddings.ollama import OllamaEmbedding\n\nSettings.llm = Ollama(model=\"qwen3.5\", request_timeout=120)\nSettings.embed_model = OllamaEmbedding(model_name=\"nomic-embed-text\", base_url=\"http://localhost:11434\")\ndocs = SimpleDirectoryReader(\"/path/to/docs\").load_data()\nindex = VectorStoreIndex.from_documents(docs)\nquery_engine = index.as_query_engine()\nresponse = query_engine.query(\"What are the payment terms in the MSA?\")\n```",
         affiliateLinks: [
           { productName: 'LlamaIndex', url: 'https://www.llamaindex.ai', productCategory: 'software', label: 'LlamaIndex 확인하기 →' },
         ],
-        pros: ['수집, 청킹, 임베딩, 검색, 재순위, 평가까지 모두 제어 가능한 최대의 파이프라인 유연성', '모든 주요 벡터 데이터베이스 지원', '규모가 크고 활발한 커뮤니티', '엔터프라이즈 지원 옵션을 갖춘 프로덕션 수준'],
+        pros: ['수집, 청킹, 임베딩, 검색, 재순위, 평가까지 모두 제어 가능한 최대의 파이프라인 유연성', '많은 벡터 데이터베이스 지원', '규모가 크고 활발한 커뮤니티', '엔터프라이즈 지원 옵션을 갖춘 프로덕션 수준'],
         cons: ['Python 지식 필요', '내장 UI 없음 — 인터페이스는 별도로 구축해야 함', '즉시 사용 가능한 범주 A 도구보다 설정이 많음'],
         verdict: '청킹, 검색, 재순위에 대한 세밀한 제어가 필요한 도메인 특화 RAG 애플리케이션을 구축하는 개발팀에 가장 적합합니다 — 독립형 제품이 아니라 벡터 데이터베이스와 함께 사용하십시오.',
       },
@@ -4959,9 +5441,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '벡터 데이터베이스: 인프라 계층',
         content: "**일반적으로 벡터 데이터베이스는 기업 사용자가 직접 '구매'하는 것이 아닙니다 — LlamaIndex 같은 프레임워크로 맞춤형 스택을 구축하는 개발자가 사용하는 RAG 아키텍처 내부의 구성 요소이며, 기업이 직접 설치하는 제품이 아닙니다.**",
         items: [
-          '**Chroma** — 단순하고 개발자 친화적인 로컬 RAG에 가장 적합합니다. 임베딩된 사용을 위해 SQLite에 임베딩을 저장하거나 다중 클라이언트 접근을 위해 독립형 서버로 실행되며, 메타데이터 필터링을 지원합니다. 무료 오픈소스이며, 호스팅 인프라를 원하는 팀을 위한 관리형 Chroma Cloud 옵션도 있습니다.',
+          '**Chroma** — 단순하고 개발자 친화적인 로컬 RAG에 가장 적합합니다. 임베딩된 사용을 위해 SQLite에 임베딩을 저장하거나 다중 클라이언트 접근을 위해 독립형 서버로 실행되며, 메타데이터 필터링을 지원합니다. 무료 오픈소스입니다(Apache 2.0). 2026년 10월 23일 Chroma 발표에 따르면 회사는 Replit에 합류하기로 합의했고 60일 안에 호스팅 서비스 Chroma Cloud를 종료하며 오픈소스 Chroma는 계속됩니다. 따라서 관리형 플랜 대신 자체 호스팅을 계획하십시오.',
           '**Qdrant** — 문서화된 Rust 기반 엔진과 자체 호스팅 및 관리형 옵션을 모두 갖추어, 대규모 성능이 필요한 더 큰 프로덕션 배포에 가장 적합합니다.',
-          '**Weaviate** — 내장 하이브리드 검색과 모듈식 통합을 포함한 기능이 풍부한 벡터 인프라에 가장 적합합니다.',
+          '**Weaviate** — 내장 하이브리드 검색과 모듈식 통합을 포함한 기능이 풍부한 벡터 인프라에 가장 적합합니다. 저장소는 `wl` 디렉터리를 제외하고 BSD-3 라이선스이며, `wl`은 Weaviate License를 따릅니다.',
           '개발자가 아니라 기업 구매자라면: 거의 확실히 독립형 벡터 데이터베이스가 아니라 범주 A 애플리케이션(AnythingLLM, RAGFlow) 또는 범주 B 빌더(Dify)가 필요합니다.',
         ],
       },
@@ -4994,6 +5476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '기업 규모': '엔터프라이즈', '문서 수': '10만개 이상', 'RAM': '128GB 이상', 'GPU': '24GB+ VRAM', '권장 구성': '전용 서버 / 멀티 GPU' },
         ],
         items: [
+          '위 행은 PromptQuorum의 계획용 추정치이며 제조사 사양이나 측정값이 아닙니다. 참고로 RAGFlow 문서(2026년 12월 23일에 읽음)는 로컬 모델 이전의 권장 시작 사양으로 CPU 4코어, RAM 16GB, 여유 디스크 50GB를 제시합니다.',
           '**저렴한 RAG 서버가 필요하십니까?** [로컬 LLM용 최고의 미니 PC](/ko/local-llms/best-mini-pcs-local-llm)를 참고하십시오.',
           '**더 큰 모델이나 더 많은 동시 사용자를 위한 GPU 가속이 필요하십니까?** [로컬 LLM용 GPU 구매 가이드](/ko/power-local-llm/best-gpu-buying-guide-local-llm-2026)를 참고하십시오.',
           '**완전한 워크스테이션 구성이 필요하십니까?** [로컬 AI 워크스테이션 구축 가이드](/ko/power-local-llm/local-ai-workstation-build-guide)를 참고하십시오.',
@@ -5033,6 +5516,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'LLM이 검색된 맥락을 잘못 이해했거나 과도하게 일반화함',
         ],
       },
+      pilot: {
+        id: 'pilot',
+        title: '내 문서로 RAG 도구 시험해 보기',
+        content: '**내 파일로 해 보는 파일럿은 이 표를 포함해 어떤 비교표보다 많은 것을 알려 줍니다.**',
+        items: [
+          '**하나의 작업만 고르십시오.** 예를 들어 모든 것을 검색하기가 아니라 공급업체 계약에 대한 질문에 답하기처럼 정하십시오.',
+          '**질문을 먼저 작성하십시오.** 자사 문서로 이미 답을 아는 실제 질문을 모으십시오.',
+          '**어려운 파일을 포함하십시오.** 깨끗한 텍스트만이 아니라 스캔본, 표, 다국어 페이지, 매우 긴 PDF를 추가하십시오.',
+          '**모든 답변을 인용과 대조하십시오.** 잘못된 검색과 모델의 표현 오류를 따로 세십시오.',
+          '**사용자 두 명으로 접근 권한을 테스트하십시오.** 문서나 워크스페이스에 접근할 수 없는 사용자에게 그 내용이 답변에 나타나지 않는지 확인하십시오.',
+          '**네트워크와 원격 측정 설정을 점검하십시오.** 수집과 채팅 중에 도구가 어떤 외부 서비스를 호출하는지 확인하십시오.',
+          '**같은 세트로 두 도구를 돌려 보십시오.** 결정하기 전에 같은 문서와 같은 질문으로 비교하십시오.',
+        ],
+      },
       privacySecurity: {
         id: 'privacy-security',
         title: '로컬 RAG는 실제로 프라이빗합니까?',
@@ -5040,6 +5537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '로컬 배포라 하더라도 다음 경로로 데이터가 노출될 수 있습니다: 플러그인이나 통합이 호출하는 클라우드 API, 도구가 기본으로 전송하는 원격 측정, 외부 임베딩 또는 OCR 서비스, 웹 검색 도구 호출, 원격 백업, 잘못 구성된 네트워크 접근.',
           '민감한 기업 배포의 경우 다음을 확인하십시오: 데이터가 로컬에 유지되는가, 임베딩이 로컬에 유지되는가, LLM 추론이 로컬에서 실행되는가, 불필요한 외부 API가 호출되지 않는가, 워크스페이스/컬렉션별 접근 제어가 있는가, 감사 로그를 사용할 수 있는가, 저장소가 암호화되어 있는가, 백업/삭제 정책이 존재하는가.',
+          '독일 데이터보호 감독기관 협의회(DSK)는 RAG를 사용하는 생성형 AI 시스템에 대한 지침을 발표했습니다(버전 1.0, 2025년 10월, [PDF](https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/publikationen/DSK/orientierungshilfen/2025-DSK-OH_RAG.pdf), 2026년 12월 23일에 읽음, 독일어). 접근은 LLM 자체에서 통제할 수 없으므로 권한·역할 체계로 벡터 데이터베이스의 일부와 참조 문서에 대한 접근을 제한해야 하고, 참조 문서나 벡터 데이터베이스의 개인정보에는 법적 근거가 필요하며, 정보주체의 권리(GDPR 제15조 이하)는 프롬프트, 출력, 참조 문서, 벡터 데이터베이스에 적용된다고 설명합니다. 개별 사안별 평가를 요구합니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
           '전체 체크리스트는 [로컬 LLM 보안 및 프라이버시 체크리스트](/ko/local-llms/local-llm-security-privacy-checklist)를 참고하십시오.',
         ],
         affiliateLinks: [
@@ -5055,11 +5553,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '코퍼스': '영어만', '시작점': 'nomic-embed-text' },
           { '코퍼스': '영어 + 독일어/프랑스어', '시작점': '다국어 임베딩 모델' },
           { '코퍼스': '유럽 다국어', '시작점': 'multilingual-e5-large' },
-          { '코퍼스': '중국어/일본어', '시작점': '적용 전 다국어 임베딩 테스트' },
+          { '코퍼스': '중국어/일본어', '시작점': 'bge-m3 또는 multilingual-e5-large, 내 파일로 테스트' },
           { '코퍼스': '혼합 글로벌 코퍼스', '시작점': '배포 전 임베딩 모델 2~3개 벤치마크' },
         ],
         items: [
           '이 표를 완전한 목록으로 간주하지 말고, 최신 전체 비교는 [로컬 RAG용 최고의 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026)을 참고하십시오.',
+          '한국어 예시: Hugging Face의 Allganize RAG-Evaluation-Dataset-KO(2026년 12월 23일에 읽음)는 금융, 공공, 의료, 법률, 상거래 5개 도메인에 걸친 300개 행으로 구성되며 MIT 라이선스입니다. 도구를 신뢰하기 전에 한국어 텍스트의 검색 품질을 시험하는 데 사용하십시오.',
+          '일본어 예시: Ruri v3(cl-nagoya)의 모델 카드(2026년 12월 23일에 읽음)는 최대 8,192토큰 시퀀스를 받는 일본어 텍스트 임베딩 모델로 설명하며, 310m 크기의 JMTEB 평균 점수는 77.24입니다. BGE-M3 모델 카드는 100개 이상의 언어와 최대 8,192토큰을 지원한다고 밝힙니다.',
         ],
         affiliateLinks: [
           { label: '임베딩 모델 비교하기 →', url: '/ko/power-local-llm/best-embedding-models-local-rag-2026', productName: 'Embedding models', productCategory: 'Guide' },
@@ -5068,7 +5568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       costComparison: {
         id: 'cost-comparison',
         title: '로컬 vs 클라우드 RAG: 비용 비교',
-        content: '**정확한 견적이 아니라 대략적인 계획 범위입니다 — 실제 비용은 문서량, 사용자 수, 이미 적합한 하드웨어를 보유하고 있는지 여부에 크게 좌우됩니다.**',
+        content: '**아래 공급업체 가격은 2026년 12월 23일에 읽은 것이며, 공급업체가 청구하는 미국 달러 기준입니다. 하드웨어 비용은 문서량, 사용자 수, 이미 적합한 하드웨어를 보유하고 있는지 여부에 크게 좌우되므로 이 페이지는 하드웨어 가격을 제시하지 않습니다.**',
         columns: ['로컬 RAG', '클라우드 RAG'],
         rows: [
           { '로컬 RAG': '초기 비용이 높음(하드웨어)', '클라우드 RAG': '초기 비용이 낮음' },
@@ -5079,8 +5579,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '로컬 RAG': '확장성이 하드웨어에 의존', '클라우드 RAG': '일반적으로 확장이 더 쉬움' },
         ],
         items: [
-          '대략적인 계획 범위: 개인/소규모 기업 ≈ 무료·오픈소스 소프트웨어에 하드웨어 300~700달러; 부서 단위 배포 ≈ 700~2,000달러; 대규모 배포 ≈ GPU, 스토리지, RAM, 사용자 수, 이중화 요구사항에 따라 2,000~10,000달러 이상.',
-          '이 범위에만 의존하지 말고 [로컬 AI 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)로 직접 계산해 보십시오.',
+          '소프트웨어: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex는 비교표의 조건에 따라 라이선스 비용 없이 자체 호스팅할 수 있습니다. 호스팅 옵션(2026년 12월 23일에 읽음): AnythingLLM Cloud 월 50 미국 달러(직접 LLM API 키 사용) 또는 월 99 미국 달러(72시간 지원 SLA), Dify Cloud Professional 590 미국 달러와 Team 1,590 미국 달러(워크스페이스당 연). 원화로 환산하지 않은 공급업체 청구 가격입니다.',
+          '[로컬 AI 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)로 직접 계산해 보고, 하드웨어 옵션은 [로컬 LLM용 최고의 미니 PC](/ko/local-llms/best-mini-pcs-local-llm)를 참고하십시오.',
         ],
         affiliateLinks: [
           { label: '로컬 vs 클라우드 비용 계산하기 →', url: '/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026', productName: 'Cost calculator', productCategory: 'Tool' },
@@ -5088,19 +5588,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       recommendedStack: {
         id: 'recommended-stack',
-        title: '권장 로컬 기업 RAG 스택',
+        title: 'PromptQuorum의 로컬 기업 RAG 시작 스택',
         content: '**이는 특정 제품 묶음이 아니라 구성 목표입니다 — 출발점으로 활용하고 문서량과 사용자 수에 맞게 조정하십시오.**',
         columns: ['구성 요소', '권장 사항'],
         rows: [
           { '구성 요소': '소프트웨어', '권장 사항': 'AnythingLLM' },
-          { '구성 요소': 'LLM', '권장 사항': 'Ollama를 통한 중형 로컬 모델(14B–30B급)' },
+          { '구성 요소': 'LLM', '권장 사항': 'Ollama를 통해 RAM/VRAM에 맞는 로컬 모델' },
           { '구성 요소': '임베딩', '권장 사항': 'nomic-embed-text(영어) 또는 다국어 모델(위 참고)' },
           { '구성 요소': '런타임', '권장 사항': 'Ollama' },
-          { '구성 요소': '하드웨어', '권장 사항': '32–64GB RAM 미니 PC 또는 워크스테이션' },
+          { '구성 요소': '하드웨어', '권장 사항': '모델과 사용자 수에 맞는 RAM·VRAM' },
           { '구성 요소': '스토리지', '권장 사항': '2TB NVMe' },
         ],
         items: [
-          "이는 기업 RAG에 대한 PromptQuorum의 현재 출발 추천이며, 영구적인 '최고 모델' 주장이 아닙니다 — 로컬 모델 성능과 추천은 너무 빠르게 변화하여 고정된 사실로 단정할 수 없습니다. 이번 갱신 시점 기준으로 Qwen3 계열의 전문가 혼합(MoE) 모델(예: 30B급 MoE 변형)이 긴 컨텍스트 창과 효율적인 활성 파라미터 수 덕분에 RAG 워크로드에 흔히 언급되는 최적점이지만, 결정하기 전에 최신 벤치마크를 확인하십시오.",
+          "이는 기업 RAG에 대한 PromptQuorum의 출발 추천이며, 영구적인 '최고 모델' 주장이 아닙니다 — 로컬 모델은 너무 빠르게 변합니다. PromptQuorum은 여기서 특정 모델을 최고로 지목하지 않습니다. Ollama 모델 라이브러리(2026년 12월 23일에 읽음)에는 Qwen(예: qwen3.5는 6.6~7.6GB, qwen3.6은 23GB), Gemma 4(6.6~9.5GB), gpt-oss(14GB) 같은 최신 계열이 올라 있습니다. RAM이나 VRAM에 맞는 크기를 고르고 자사 문서로 테스트하십시오.",
           '이 스택을 권장하는 이유: 프라이빗 문서 처리, 로컬 추론, 필수 토큰당 API 비용 없음, 문서 인용, 확장 가능한 스토리지, 그리고 여러분이 통제할 수 있는 기업 지식 베이스.',
         ],
         affiliateLinks: [
@@ -5110,14 +5610,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       methodology: {
         id: 'methodology',
-        title: '이 RAG 도구를 평가하는 방법',
+        title: 'PromptQuorum이 이 도구들을 평가한 방법',
         content:
-          '**이 페이지는 PromptQuorum이 벤치마크 문서 코퍼스에 대해 이 도구들을 직접 실행한 결과로 작성된 것이 아닙니다.** 각 프로젝트 자체 문서, GitHub 저장소 활동, 공개된 기능/공급업체 비교를 기반으로 작성되었으며, 확인된 사실과 평가된 내용을 명확히 구분하여 아래에 정리했습니다.',
+          '**이 페이지는 PromptQuorum이 벤치마크 문서 코퍼스에 대해 이 도구들을 직접 실행한 결과로 작성된 것이 아닙니다.** 각 프로젝트 자체 문서, LICENSE 파일, GitHub 저장소 활동, 공개된 기능/공급업체 비교(2026년 12월 23일에 읽음)를 기반으로 작성되었으며, 확인된 사실과 평가된 내용을 명확히 구분하여 아래에 정리했습니다.',
         items: [
           '**프로젝트에서 확인된 사실:** 라이선스, 지원되는 문서 유형, 지원되는 로컬 LLM 런타임, 주요 기능 — 각 도구 자체 문서와 저장소에서 확인.',
           '**독립적인 관찰(PromptQuorum이 아닌 제3자 리뷰 및 비교):** 문서 구조 처리에 대한 일반적인 평판, 커뮤니티 규모/활동, 실제 배포 패턴 — 독립적인 리뷰와 각 프로젝트의 변경 로그를 교차 참조.',
           '**PromptQuorum의 평가:** 평가표, 범주 구분, 구매/보류 프레이밍, 결정 트리 추천 — 확인된 사양과 위의 독립적인 조사 결과에 PromptQuorum의 편집 판단을 적용한 것이며, 새로운 실습 벤치마크가 아닙니다.',
-          "기업 RAG 도구를 평가하는 기준: 코드 불필요 접근성, 멀티 사용자/워크스페이스 지원, 문서 유형 및 구조 처리, 로컬 LLM 호환성, 라이선스 조건, 단일 '최고' 순위가 아니라 특정 구매자 프로필과의 적합성.",
+          "PromptQuorum이 기업 RAG 도구를 평가하는 기준: 코드 불필요 접근성, 멀티 사용자/워크스페이스 지원, 문서 유형 및 구조 처리, 로컬 LLM 호환성, 라이선스 조건, 단일 '최고' 순위가 아니라 특정 구매자 프로필과의 적합성.",
         ],
       },
       faq: {
@@ -5126,27 +5626,27 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '기업 문서에 가장 적합한 RAG 도구는 무엇입니까?',
-            a: '대부분의 기업 팀에는 AnythingLLM이 적합합니다 — 무료, 로컬, 코드 불필요, 멀티 사용자입니다. 표와 스캔 페이지가 많은 문서 중심 작업에는 RAGFlow가 적합합니다. 엄격한 오프라인 배포에는 PrivateGPT가 적합합니다. 구매자 프로필별 전체 분류는 위의 빠른 결론과 결정 트리를 참고하십시오.',
+            a: '대부분의 기업 팀에는 AnythingLLM이 적합합니다 — 무료, 로컬, 코드 불필요, Docker 버전에서 멀티 사용자입니다. 표와 스캔 페이지가 많은 문서 중심 작업에는 RAGFlow가 적합합니다. 업무용 앱 연동과 원본의 접근 권한이 필요하면 Onyx가 적합합니다. 로컬 모델 위의 API 계층이 필요한 개발자에게는 PrivateGPT가 적합합니다. 구매자 프로필별 전체 분류는 위의 빠른 결론과 결정 트리를 참고하십시오.',
           },
           {
             q: 'RAG 도구는 SharePoint 문서와 함께 작동합니까?',
-            a: 'AnythingLLM은 SharePoint를 데이터 소스로 지원합니다. LlamaIndex에는 맞춤형 파이프라인에 연결할 수 있는 SharePoint 데이터 로더가 있습니다. PrivateGPT와 Chroma 같은 단순 벡터 데이터베이스는 수집 전에 수동으로 문서를 내보내야 합니다.',
+            a: '커넥터 범위는 도구마다 다르므로 각 도구의 문서를 확인하십시오. README에 따르면 Onyx는 50개 이상의 앱 콘텐츠를 인덱싱하고 접근 권한을 데이터와 함께 가져옵니다. PromptQuorum은 읽은 AnythingLLM 문서에서 SharePoint 커넥터를 찾지 못했고, 이 페이지를 위해 LlamaIndex 로더를 검토하지 않았습니다. PrivateGPT README는 SharePoint 커넥터를 PrivateGPT가 아니라 상용 플랫폼 Zylon에 대해 언급합니다. 커넥터가 없는 도구는 수집 전에 문서를 내보내십시오.',
           },
           {
             q: '기업 문서에는 어떤 임베딩 모델을 사용해야 합니까?',
-            a: '영어 기업 문서에는 nomic-embed-text(Ollama를 통해)가 확실한 기본값입니다. 다국어 코퍼스에는 multilingual-e5-large 같은 다국어 임베딩 모델을 사용하십시오 — 언어 조합별 자세한 분류는 위의 다국어 섹션을 참고하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다. GDPR 관련 사항은 개인정보 보호책임자 또는 법률 전문가와 상담하십시오.',
+            a: '영어 기업 문서에는 nomic-embed-text(Ollama를 통해)가 확실한 기본값입니다. 다국어 코퍼스에는 multilingual-e5-large 같은 다국어 임베딩 모델을 사용하십시오 — 언어 조합별 자세한 분류는 위의 다국어 섹션을 참고하십시오.',
           },
           {
             q: '이 도구들은 얼마나 많은 문서를 처리할 수 있습니까?',
-            a: '이는 프런트엔드 도구뿐 아니라 벡터 데이터베이스 백엔드에 크게 좌우됩니다 — AnythingLLM과 RAGFlow 모두 Chroma, Qdrant, Weaviate를 백엔드로 사용할 때 잘 확장됩니다. PrivateGPT의 기본 설정은 소규모 컬렉션에 가장 적합합니다. LlamaIndex 기반 맞춤형 파이프라인은 선택한 벡터 데이터베이스에 따라 매우 큰 코퍼스로 확장될 수 있습니다.',
+            a: '이는 프런트엔드 도구뿐 아니라 백엔드 벡터 데이터베이스와 문서 파싱의 난이도에 좌우됩니다. PromptQuorum은 AnythingLLM, RAGFlow, PrivateGPT에 대해 명시된 문서 수 한도를 찾지 못했으므로 자사 코퍼스의 대표 표본으로 테스트하십시오. RAGFlow 문서에 따르면 자원 요구량은 문서 엔진, 데이터 규모, 파싱 부하, 동시 사용량에 따라 달라집니다. LlamaIndex 기반 맞춤형 파이프라인은 선택한 벡터 데이터베이스에 따라 달라집니다.',
           },
           {
             q: 'RAG 도구는 Excel 스프레드시트와 함께 작동합니까?',
-            a: 'AnythingLLM은 XLSX 파일을 직접 수집합니다. LlamaIndex에는 맞춤형 파이프라인용 Excel 데이터 로더가 있습니다. PrivateGPT는 PDF/DOCX/TXT를 기본으로 처리하며 — Excel은 일반적으로 먼저 변환이 필요합니다.',
+            a: 'AnythingLLM README는 PDF, TXT, DOCX 등 여러 문서 형식을 언급하며, PromptQuorum은 읽은 문서에서 XLSX 지원이 확인된 것을 찾지 못했습니다. PrivateGPT README는 CSV 및 표 형식 데이터 분석 내장을 언급합니다. 도구를 신뢰하기 전에 자사 스프레드시트를 테스트하거나 CSV로 내보내십시오.',
           },
           {
             q: '기업 RAG에는 어떤 LLM을 사용해야 합니까?',
-            a: "Ollama를 통한 14B~30B급 중형 로컬 모델이 현재 기업 RAG의 실질적인 최적점입니다 — 강력한 지시 이행 능력과 다중 문서 검색에 충분한 컨텍스트를 제공합니다. 8GB VRAM에서는 더 작은 7~8B급 모델을 대신 사용하십시오. 특정 '최고 모델' 주장은 시간이 지나면 달라질 수 있으므로 결정하기 전에 최신 벤치마크를 확인하십시오.",
+            a: "모든 기업 RAG 구성에 최고인 단일 모델은 없으며, 로컬 모델은 빠르게 바뀝니다. Ollama 모델 라이브러리(2026년 12월 23일에 읽음)에는 Qwen(예: qwen3.5는 6.6~7.6GB, qwen3.6은 23GB), Gemma 4(6.6~9.5GB), gpt-oss(14GB) 같은 최신 계열이 올라 있습니다. RAM이나 VRAM에 맞는 크기를 고르고 결정하기 전에 자사 문서로 테스트하십시오.",
           },
           {
             q: 'RAGFlow와 AnythingLLM 중 무엇을 선택해야 합니까?',
@@ -5162,11 +5662,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '로컬 RAG는 자동으로 프라이빗하고 GDPR을 준수합니까?',
-            a: "아닙니다 — 로컬 추론은 필요조건이지 충분조건이 아닙니다. 배포를 프라이빗하다고 간주하기 전에 클라우드 호출 플러그인, 원격 측정, 외부 임베딩/OCR 호출, 적절한 접근 제어 여부를 확인하십시오. 전체 체크리스트는 위의 '로컬 RAG는 실제로 프라이빗합니까?' 섹션을 참고하십시오.",
+            a: "아닙니다 — 로컬 추론은 필요조건이지 충분조건이 아닙니다. 배포를 프라이빗하다고 간주하기 전에 클라우드 호출 플러그인, 원격 측정, 외부 임베딩/OCR 호출, 적절한 접근 제어 여부를 확인하십시오. 전체 체크리스트는 위의 '로컬 RAG는 실제로 프라이빗합니까?' 섹션을 참고하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다. GDPR 관련 사항은 개인정보 보호책임자 또는 법률 전문가와 상담하십시오.",
           },
           {
             q: '로컬 기업 RAG 구축 비용은 얼마입니까?',
-            a: '소프트웨어(AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex)는 자체 호스팅이 무료이지만 라이선스는 서로 다르며(비교표의 라이선스 열 참고), Open WebUI와 Dify에는 각자의 추가 조건이 있습니다. 하드웨어 비용은 개인/소규모 배포의 경우 약 300~700달러부터 대규모 멀티 사용자 배포의 경우 2,000~10,000달러 이상까지 다양합니다 — 위의 비용 비교 섹션과 연결된 비용 계산기에서 여러분의 상황에 맞는 수치를 확인하십시오.',
+            a: '소프트웨어(AnythingLLM, RAGFlow, Onyx, PrivateGPT, Open WebUI, Dify, LlamaIndex)는 라이선스 비용 없이 자체 호스팅할 수 있지만 라이선스는 서로 다르며(비교표의 라이선스 열 참고), Open WebUI와 Dify에는 각자의 추가 조건이 있습니다. 2026년 12월 23일에 읽은 호스팅 가격은 미국 달러 기준으로 AnythingLLM Cloud 월 50 또는 99 미국 달러, Dify Cloud 워크스페이스당 연 590 또는 1,590 미국 달러입니다. 하드웨어 비용은 문서와 사용자에 따라 달라지며, RAGFlow 문서는 RAM 16GB에서 시작하라고 권장합니다. 위의 비용 섹션과 연결된 비용 계산기에서 여러분의 구성에 맞는 수치를 확인하십시오.',
+          },
+          {
+            q: '어떤 RAG 도구가 사용자별 문서 접근을 지원합니까?',
+            a: 'AnythingLLM의 Docker 버전은 역할 기반 권한이 있는 멀티 사용자 모드를 제공합니다(AnythingLLM 문서, 2026년 12월 23일에 읽음). README에 따르면 Onyx는 연결된 원본의 접근 권한을 데이터와 함께 가져옵니다. PrivateGPT README는 OAuth와 조직 기능이 제공되지 않는다고 밝힙니다. RAG에 대한 DSK 지침(버전 1.0, 2025년 10월)은 접근을 LLM 안에서 통제할 수 없으므로 벡터 데이터베이스와 참조 문서에서 접근 제한을 다루라고 요구합니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
           },
         ],
       },
@@ -5201,7 +5705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '기업 문서에 가장 적합한 RAG 도구는 무엇입니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '대부분의 기업 팀에는 AnythingLLM이 적합합니다 — 무료, 로컬, 코드 불필요, 멀티 사용자입니다. 표와 스캔 페이지가 많은 문서 중심 작업에는 RAGFlow가 적합합니다. 엄격한 오프라인 배포에는 PrivateGPT가 적합합니다.',
+            text: '대부분의 기업 팀에는 AnythingLLM이 적합합니다 — 무료, 로컬, 코드 불필요, Docker 버전에서 멀티 사용자입니다. 표와 스캔 페이지가 많은 문서 중심 작업에는 RAGFlow가 적합합니다. 업무용 앱 연동과 원본의 접근 권한이 필요하면 Onyx가 적합합니다. 로컬 모델 위의 API 계층이 필요한 개발자에게는 PrivateGPT가 적합합니다.',
           },
         },
         {
@@ -5209,7 +5713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'RAG 도구는 SharePoint 문서와 함께 작동합니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'AnythingLLM은 SharePoint를 데이터 소스로 지원합니다. LlamaIndex에는 맞춤형 파이프라인용 SharePoint 데이터 로더가 있습니다.',
+            text: '커넥터 범위는 도구마다 다르므로 각 도구의 문서를 확인하십시오. README에 따르면 Onyx는 50개 이상의 앱 콘텐츠를 인덱싱하고 접근 권한을 데이터와 함께 가져옵니다. PromptQuorum은 읽은 AnythingLLM 문서에서 SharePoint 커넥터를 찾지 못했습니다. 커넥터가 없는 도구는 수집 전에 문서를 내보내십시오.',
           },
         },
         {
@@ -5228,29 +5732,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: '아닙니다 — 로컬 추론은 필요조건이지 충분조건이 아닙니다. 배포를 프라이빗하다고 간주하기 전에 클라우드 호출 플러그인, 원격 측정, 외부 임베딩/OCR 호출, 적절한 접근 제어 여부를 확인하십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다. GDPR 관련 사항은 개인정보 보호책임자 또는 법률 전문가와 상담하십시오.',
           },
         },
+        {
+          '@type': 'Question',
+          name: '어떤 RAG 도구가 사용자별 문서 접근을 지원합니까?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'AnythingLLM의 Docker 버전은 역할 기반 권한이 있는 멀티 사용자 모드를 제공합니다. README에 따르면 Onyx는 연결된 원본의 접근 권한을 데이터와 함께 가져옵니다. PrivateGPT README는 OAuth와 조직 기능이 제공되지 않는다고 밝힙니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
+          },
+        },
       ],
     },
     itemListSchema: {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
       name: '2026년 기업 문서용 최고의 RAG 도구',
-      numberOfItems: 6,
+      numberOfItems: 7,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'AnythingLLM', description: '기업 팀을 위한 최고의 코드 불필요 RAG 플랫폼' },
         { '@type': 'ListItem', position: 2, name: 'RAGFlow', description: '복잡한 문서에 최적 — 표, 스캔, 인용' },
-        { '@type': 'ListItem', position: 3, name: 'PrivateGPT', description: '단일 사용자를 위한 가장 간단한 오프라인 문서 채팅' },
+        { '@type': 'ListItem', position: 3, name: 'Onyx', description: '연결된 업무용 앱과 원본 접근 권한에 최적' },
         { '@type': 'ListItem', position: 4, name: 'Open WebUI', description: '기존 Ollama 사용자를 위한 최고의 RAG 애드온' },
         { '@type': 'ListItem', position: 5, name: 'Dify', description: 'RAG가 하나의 구성 요소인 AI 애플리케이션 구축에 최적' },
         { '@type': 'ListItem', position: 6, name: 'LlamaIndex', description: '맞춤형 RAG 파이프라인을 위한 최고의 개발자 프레임워크' },
+        { '@type': 'ListItem', position: 7, name: 'PrivateGPT', description: '로컬 모델용 인용 제공 자체 호스팅 API 계층' },
       ],
     },
     schema: {
       '@type': 'TechArticle',
       headline: '2026년 기업 문서를 위한 최고의 RAG 도구: 로컬 및 프라이빗 AI 비교',
-      description: '2026년 기업 문서의 로컬 RAG를 위해 AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex를 범주와 구매자 프로필별로 비교합니다.',
+      description: '2026년 기업 문서의 로컬 RAG를 위해 AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex, PrivateGPT를 범주와 구매자 프로필별로 비교합니다.',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       datePublished: '2026-05-26',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-rag-tools-for-business-documents-2026',
       inLanguage: 'ko',
       'proficiencyLevel': 'Intermediate',
