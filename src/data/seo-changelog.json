@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -137077,6 +137077,52 @@
       "impressions": 3206,
       "clicks": 9,
       "ctr": 0.0028072364316905803,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "62375638-d6c4-4736-bd30-74d284c1d485",
+    "slug": "power-local-llm/local-llm-knowledge-retrieval-compared",
+    "date": "2026-12-23T17:53:35.121Z",
+    "fields": [
+      {
+        "field": "es.title",
+        "old": "Herramientas locales de conocimiento y recuperación comparadas (2026): RAG, chat con documentos, bases de datos vectoriales, notas y búsqueda",
+        "new": "Herramientas locales de recuperación comparadas (2026): RAG, documentos, bases vectoriales, notas y búsqueda"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "本地RAG、文档对话与向量数据库对比2026",
+        "new": "本地RAG、文档对话与向量数据库工具对比2026"
+      },
+      {
+        "field": "pt.title",
+        "old": "Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, chat com documentos, bancos de dados vetoriais, notas e busca",
+        "new": "Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, documentos, bancos vetoriais, notas e busca"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 RAG·문서 채팅·벡터 DB 비교 2026",
+        "new": "로컬 RAG·문서 채팅·벡터 DB 도구 비교 2026"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: lead and metas rewritten to budget in 9 locales, quiet GitHub projects list, retrieval basics, license section, attributed claims, new FAQs",
+    "queries": [
+      "custom rag vs packaged tools",
+      "graphrag alternatives for complex regulatory documents",
+      "best local llm for document analysis",
+      "best vector database for llamaindex rag applications",
+      "open source rag chat ui with search integration",
+      "best sota self-hosted knowledge graph graphrag service",
+      "ragチャットボット 導入 比較",
+      "ローカル rag"
+    ],
+    "baseline": {
+      "position": 25.03,
+      "impressions": 616,
+      "clicks": 0,
+      "ctr": 0,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
