@@ -1,0 +1,661 @@
+{
+  "generatedAt": "2026-12-23T11:57:43.004Z",
+  "scope": "EN articles: local-llms, prompt-engineering, power-local-llm, smart-home, balcony-solar, blog",
+  "unweighted": {
+    "n": 1193,
+    "meanDays": 13.5,
+    "medianDays": 10,
+    "buckets": [
+      {
+        "label": "0-5",
+        "count": 392,
+        "pct": 32.9
+      },
+      {
+        "label": "6-15",
+        "count": 593,
+        "pct": 49.7
+      },
+      {
+        "label": "16-30",
+        "count": 72,
+        "pct": 6
+      },
+      {
+        "label": "31-60",
+        "count": 95,
+        "pct": 8
+      },
+      {
+        "label": "61-120",
+        "count": 40,
+        "pct": 3.4
+      },
+      {
+        "label": "121+",
+        "count": 1,
+        "pct": 0.1
+      }
+    ]
+  },
+  "articlesAged90to120": [
+    {
+      "cluster": "prompt-bites",
+      "slug": "best-local-llm-benchmarking-tool",
+      "urlPath": "/prompt-bites/best-local-llm-benchmarking-tool",
+      "ageDays": 119,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "blog",
+      "slug": "quorum",
+      "urlPath": "/blog/quorum",
+      "ageDays": 118,
+      "dateSource": "last_full_refresh"
+    },
+    {
+      "cluster": "blog",
+      "slug": "prompt-optimization-market-overview-2026",
+      "urlPath": "/blog/prompt-optimization-market-overview-2026",
+      "ageDays": 118,
+      "dateSource": "last_full_refresh"
+    },
+    {
+      "cluster": "local-llms",
+      "slug": "run-first-local-llm",
+      "urlPath": "/local-llms/run-first-local-llm",
+      "ageDays": 117,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "local-llms",
+      "slug": "multilingual-local-llms",
+      "urlPath": "/local-llms/multilingual-local-llms",
+      "ageDays": 117,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "local-llms",
+      "slug": "ollama-vs-lm-studio",
+      "urlPath": "/local-llms/ollama-vs-lm-studio",
+      "ageDays": 117,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "blog",
+      "slug": "local-ai-vs-cloud",
+      "urlPath": "/blog/local-ai-vs-cloud",
+      "ageDays": 117,
+      "dateSource": "last_full_refresh"
+    },
+    {
+      "cluster": "blog",
+      "slug": "enterprise-data-privacy",
+      "urlPath": "/blog/enterprise-data-privacy",
+      "ageDays": 117,
+      "dateSource": "last_full_refresh"
+    },
+    {
+      "cluster": "blog",
+      "slug": "research-prompt-optimization-impact",
+      "urlPath": "/blog/research-prompt-optimization-impact",
+      "ageDays": 117,
+      "dateSource": "last_full_refresh"
+    },
+    {
+      "cluster": "blog",
+      "slug": "frontier-models-prompt-library",
+      "urlPath": "/blog/frontier-models-prompt-library",
+      "ageDays": 117,
+      "dateSource": "last_full_refresh"
+    },
+    {
+      "cluster": "prompt-engineering",
+      "slug": "googles-prompting-guide",
+      "urlPath": "/prompt-engineering/googles-prompting-guide",
+      "ageDays": 116,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "blog",
+      "slug": "ai-model-comparison",
+      "urlPath": "/blog/ai-model-comparison",
+      "ageDays": 116,
+      "dateSource": "last_full_refresh"
+    },
+    {
+      "cluster": "blog",
+      "slug": "prompt-optimization",
+      "urlPath": "/blog/prompt-optimization",
+      "ageDays": 116,
+      "dateSource": "last_full_refresh"
+    },
+    {
+      "cluster": "smart-home",
+      "slug": "local-voice-assistant-smart-home",
+      "urlPath": "/smart-home/local-voice-assistant-smart-home",
+      "ageDays": 112,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "locally-ai-review",
+      "urlPath": "/power-local-llm/locally-ai-review",
+      "ageDays": 110,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "xtts-v2-review",
+      "urlPath": "/power-local-llm/xtts-v2-review",
+      "ageDays": 109,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "tabby-review",
+      "urlPath": "/power-local-llm/tabby-review",
+      "ageDays": 109,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "aider-review",
+      "urlPath": "/power-local-llm/aider-review",
+      "ageDays": 109,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "boltai-review",
+      "urlPath": "/power-local-llm/boltai-review",
+      "ageDays": 108,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "jan-review",
+      "urlPath": "/power-local-llm/jan-review",
+      "ageDays": 108,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "rikkahub-review",
+      "urlPath": "/power-local-llm/rikkahub-review",
+      "ageDays": 108,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "leon-ai-review",
+      "urlPath": "/power-local-llm/leon-ai-review",
+      "ageDays": 103,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "copilot-for-obsidian-review",
+      "urlPath": "/power-local-llm/copilot-for-obsidian-review",
+      "ageDays": 102,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "nvidia-g-assist-review",
+      "urlPath": "/power-local-llm/nvidia-g-assist-review",
+      "ageDays": 102,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "blog",
+      "slug": "local-ai-hardware-compatibility-check",
+      "urlPath": "/blog/local-ai-hardware-compatibility-check",
+      "ageDays": 101,
+      "dateSource": "last_full_refresh"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "vane-review",
+      "urlPath": "/power-local-llm/vane-review",
+      "ageDays": 100,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "langfuse-review",
+      "urlPath": "/power-local-llm/langfuse-review",
+      "ageDays": 96,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "baserow-review",
+      "urlPath": "/power-local-llm/baserow-review",
+      "ageDays": 95,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "power-local-llm",
+      "slug": "rapid-mlx-review",
+      "urlPath": "/power-local-llm/rapid-mlx-review",
+      "ageDays": 95,
+      "dateSource": "dateModified"
+    },
+    {
+      "cluster": "local-llms",
+      "slug": "cherry-studio-ai-desktop-client",
+      "urlPath": "/local-llms/cherry-studio-ai-desktop-client",
+      "ageDays": 94,
+      "dateSource": "dateModified"
+    }
+  ],
+  "warnings": [],
+  "locales": {
+    "lagThresholdDays": 30,
+    "stats": {
+      "de": {
+        "withDate": 1174,
+        "noDate": 17,
+        "missing": 2,
+        "lagging": 8,
+        "meanDays": 14,
+        "medianDays": 10
+      },
+      "fr": {
+        "withDate": 1174,
+        "noDate": 18,
+        "missing": 1,
+        "lagging": 5,
+        "meanDays": 13.6,
+        "medianDays": 10
+      },
+      "es": {
+        "withDate": 1177,
+        "noDate": 15,
+        "missing": 1,
+        "lagging": 4,
+        "meanDays": 13.5,
+        "medianDays": 10
+      },
+      "ja": {
+        "withDate": 1171,
+        "noDate": 19,
+        "missing": 3,
+        "lagging": 7,
+        "meanDays": 14,
+        "medianDays": 10
+      },
+      "zh": {
+        "withDate": 1173,
+        "noDate": 18,
+        "missing": 2,
+        "lagging": 5,
+        "meanDays": 13.6,
+        "medianDays": 10
+      },
+      "pt": {
+        "withDate": 1175,
+        "noDate": 17,
+        "missing": 1,
+        "lagging": 9,
+        "meanDays": 14.6,
+        "medianDays": 10
+      },
+      "ar": {
+        "withDate": 1173,
+        "noDate": 19,
+        "missing": 1,
+        "lagging": 4,
+        "meanDays": 13.4,
+        "medianDays": 10
+      },
+      "ko": {
+        "withDate": 1182,
+        "noDate": 11,
+        "missing": 0,
+        "lagging": 14,
+        "meanDays": 15.7,
+        "medianDays": 10
+      }
+    },
+    "lagging": [
+      {
+        "urlPath": "/local-llms/local-llms-with-vscode-cursor",
+        "locale": "de",
+        "lagDays": 251,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/multimodal-local-llms",
+        "locale": "de",
+        "lagDays": 252,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/best-ai-coding-assistant-local-llm",
+        "locale": "de",
+        "lagDays": 217,
+        "localeAgeDays": 220
+      },
+      {
+        "urlPath": "/local-llms/best-7b-models-consumer-hardware",
+        "locale": "de",
+        "lagDays": 73,
+        "localeAgeDays": 117
+      },
+      {
+        "urlPath": "/local-llms/apple-silicon-m5-local-llm",
+        "locale": "de",
+        "lagDays": 209,
+        "localeAgeDays": 219
+      },
+      {
+        "urlPath": "/prompt-engineering/prompt-security-tools-injection-testing",
+        "locale": "de",
+        "lagDays": 225,
+        "localeAgeDays": 235
+      },
+      {
+        "urlPath": "/blog/research-prompt-optimization-impact",
+        "locale": "de",
+        "lagDays": 166,
+        "localeAgeDays": 284
+      },
+      {
+        "urlPath": "/blog/geopolitics-and-ai",
+        "locale": "de",
+        "lagDays": 224,
+        "localeAgeDays": 258
+      },
+      {
+        "urlPath": "/local-llms/local-llms-with-vscode-cursor",
+        "locale": "fr",
+        "lagDays": 251,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/multimodal-local-llms",
+        "locale": "fr",
+        "lagDays": 252,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/best-ai-coding-assistant-local-llm",
+        "locale": "fr",
+        "lagDays": 217,
+        "localeAgeDays": 220
+      },
+      {
+        "urlPath": "/prompt-engineering/prompt-security-tools-injection-testing",
+        "locale": "fr",
+        "lagDays": 225,
+        "localeAgeDays": 235
+      },
+      {
+        "urlPath": "/blog/research-prompt-optimization-impact",
+        "locale": "fr",
+        "lagDays": 166,
+        "localeAgeDays": 284
+      },
+      {
+        "urlPath": "/local-llms/local-llms-with-vscode-cursor",
+        "locale": "es",
+        "lagDays": 251,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/prompt-engineering/prompt-security-tools-injection-testing",
+        "locale": "es",
+        "lagDays": 225,
+        "localeAgeDays": 235
+      },
+      {
+        "urlPath": "/blog/research-prompt-optimization-impact",
+        "locale": "es",
+        "lagDays": 166,
+        "localeAgeDays": 284
+      },
+      {
+        "urlPath": "/blog/ai-consensus-scoring",
+        "locale": "es",
+        "lagDays": 158,
+        "localeAgeDays": 283
+      },
+      {
+        "urlPath": "/local-llms/local-llms-with-vscode-cursor",
+        "locale": "ja",
+        "lagDays": 251,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/multimodal-local-llms",
+        "locale": "ja",
+        "lagDays": 252,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/on-prem-air-gapped-local-llm",
+        "locale": "ja",
+        "lagDays": 253,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/best-ai-coding-assistant-local-llm",
+        "locale": "ja",
+        "lagDays": 217,
+        "localeAgeDays": 220
+      },
+      {
+        "urlPath": "/local-llms/apple-silicon-m5-local-llm",
+        "locale": "ja",
+        "lagDays": 209,
+        "localeAgeDays": 219
+      },
+      {
+        "urlPath": "/prompt-engineering/prompt-security-tools-injection-testing",
+        "locale": "ja",
+        "lagDays": 225,
+        "localeAgeDays": 235
+      },
+      {
+        "urlPath": "/blog/research-prompt-optimization-impact",
+        "locale": "ja",
+        "lagDays": 166,
+        "localeAgeDays": 284
+      },
+      {
+        "urlPath": "/local-llms/local-llms-with-vscode-cursor",
+        "locale": "zh",
+        "lagDays": 251,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/multimodal-local-llms",
+        "locale": "zh",
+        "lagDays": 252,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/apple-silicon-m5-local-llm",
+        "locale": "zh",
+        "lagDays": 209,
+        "localeAgeDays": 219
+      },
+      {
+        "urlPath": "/prompt-engineering/prompt-security-tools-injection-testing",
+        "locale": "zh",
+        "lagDays": 225,
+        "localeAgeDays": 235
+      },
+      {
+        "urlPath": "/blog/research-prompt-optimization-impact",
+        "locale": "zh",
+        "lagDays": 166,
+        "localeAgeDays": 284
+      },
+      {
+        "urlPath": "/local-llms/top-open-source-models-ollama",
+        "locale": "pt",
+        "lagDays": 252,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/local-llms-with-vscode-cursor",
+        "locale": "pt",
+        "lagDays": 251,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/on-prem-air-gapped-local-llm",
+        "locale": "pt",
+        "lagDays": 253,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/best-7b-models-consumer-hardware",
+        "locale": "pt",
+        "lagDays": 218,
+        "localeAgeDays": 262
+      },
+      {
+        "urlPath": "/prompt-engineering/risen-framework",
+        "locale": "pt",
+        "lagDays": 264,
+        "localeAgeDays": 274
+      },
+      {
+        "urlPath": "/prompt-engineering/negative-prompting",
+        "locale": "pt",
+        "lagDays": 262,
+        "localeAgeDays": 272
+      },
+      {
+        "urlPath": "/prompt-engineering/build-a-prompt-library",
+        "locale": "pt",
+        "lagDays": 264,
+        "localeAgeDays": 274
+      },
+      {
+        "urlPath": "/prompt-engineering/prompt-security-tools-injection-testing",
+        "locale": "pt",
+        "lagDays": 225,
+        "localeAgeDays": 235
+      },
+      {
+        "urlPath": "/prompt-engineering/prompt-engineering-setup-small-teams",
+        "locale": "pt",
+        "lagDays": 228,
+        "localeAgeDays": 238
+      },
+      {
+        "urlPath": "/local-llms/top-open-source-models-ollama",
+        "locale": "ar",
+        "lagDays": 252,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/local-llms-with-vscode-cursor",
+        "locale": "ar",
+        "lagDays": 251,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/prompt-engineering/prompt-security-tools-injection-testing",
+        "locale": "ar",
+        "lagDays": 225,
+        "localeAgeDays": 235
+      },
+      {
+        "urlPath": "/blog/enterprise-data-privacy",
+        "locale": "ar",
+        "lagDays": 166,
+        "localeAgeDays": 284
+      },
+      {
+        "urlPath": "/local-llms/top-open-source-models-ollama",
+        "locale": "ko",
+        "lagDays": 252,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/local-llm-model-updates-2026",
+        "locale": "ko",
+        "lagDays": 252,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/local-llms-with-vscode-cursor",
+        "locale": "ko",
+        "lagDays": 251,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/multimodal-local-llms",
+        "locale": "ko",
+        "lagDays": 252,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/on-prem-air-gapped-local-llm",
+        "locale": "ko",
+        "lagDays": 253,
+        "localeAgeDays": 263
+      },
+      {
+        "urlPath": "/local-llms/vpn-for-local-llm-users",
+        "locale": "ko",
+        "lagDays": 252,
+        "localeAgeDays": 262
+      },
+      {
+        "urlPath": "/prompt-engineering/prompt-security-tools-injection-testing",
+        "locale": "ko",
+        "lagDays": 225,
+        "localeAgeDays": 235
+      },
+      {
+        "urlPath": "/blog/local-ai-vs-cloud",
+        "locale": "ko",
+        "lagDays": 167,
+        "localeAgeDays": 285
+      },
+      {
+        "urlPath": "/blog/quorum",
+        "locale": "ko",
+        "lagDays": 166,
+        "localeAgeDays": 285
+      },
+      {
+        "urlPath": "/blog/prompt-optimization",
+        "locale": "ko",
+        "lagDays": 168,
+        "localeAgeDays": 285
+      },
+      {
+        "urlPath": "/blog/enterprise-data-privacy",
+        "locale": "ko",
+        "lagDays": 166,
+        "localeAgeDays": 284
+      },
+      {
+        "urlPath": "/blog/research-prompt-optimization-impact",
+        "locale": "ko",
+        "lagDays": 166,
+        "localeAgeDays": 284
+      },
+      {
+        "urlPath": "/blog/ai-consensus-scoring",
+        "locale": "ko",
+        "lagDays": 158,
+        "localeAgeDays": 283
+      },
+      {
+        "urlPath": "/blog/frontier-models-prompt-library",
+        "locale": "ko",
+        "lagDays": 157,
+        "localeAgeDays": 275
+      }
+    ]
+  }
+}
