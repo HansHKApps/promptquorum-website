@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -130524,6 +130524,147 @@
       "clicks": 2,
       "ctr": 0.012578616352201259,
       "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "168cfb48-215f-4a33-9968-984391b2b023",
+    "slug": "/prompt-bites/best-structured-json-output-local-llm",
+    "date": "2026-12-23T11:10:32.960Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Best Local LLM for Structured JSON Output | Prompt Bites",
+        "new": "Best Local LLM for Structured JSON 2026 | Prompt Bites"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "How to get reliable JSON from a local LLM: grammar-constrained decoding in Ollama, llama.cpp and LM Studio, plus its limits and when prompting is enough.",
+        "new": "Reliable JSON from a local LLM: schema-constrained decoding in Ollama, llama.cpp, LM Studio and vLLM, documented limits, and when prompting is enough."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lokales LLM für strukturierte JSON-Ausgabe | Prompt Bites",
+        "new": "Lokales LLM für strukturiertes JSON 2026 | Prompt Bites"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Zuverlässiges JSON von einem lokalen LLM: beschränktes Dekodieren in Ollama, llama.cpp und LM Studio, mit Grenzen und wann Prompting reicht.",
+        "new": "Zuverlässiges JSON aus lokalem LLM: schemabeschränktes Dekodieren in Ollama, llama.cpp, LM Studio und vLLM, dokumentierte Grenzen, wann Prompting reicht."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "LLM local pour une sortie JSON structurée | Prompt Bites",
+        "new": "LLM local et sortie JSON structurée 2026 | Prompt Bites"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Obtenir un JSON fiable avec un LLM local : décodage contraint dans Ollama, llama.cpp et LM Studio, avec ses limites et les cas où le prompting suffit.",
+        "new": "JSON fiable avec un LLM local : décodage contraint par schéma dans Ollama, llama.cpp, LM Studio et vLLM, limites documentées et cas où le prompting suffit."
+      },
+      {
+        "field": "ja.title",
+        "old": "信頼性の高い構造化JSON出力に最適なローカルLLMは？",
+        "new": "ローカルLLMで安定したJSON出力を得るには？"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "JSON出力向けローカルLLM | Prompt Bites",
+        "new": "ローカルLLMでJSON出力を安定させる方法 2026"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ローカルLLMで信頼できるJSONを得る方法。Ollama・llama.cpp・LM Studioでの制約付きデコーディングと、その限界、プロンプトだけで足りる場面を解説します。",
+        "new": "ローカルLLMから安定したJSONを得る方法。Ollama・llama.cpp・LM Studio・vLLMのスキーマ制約付きデコーディング、文書化された制限、プロンプトで足りる場合を解説。"
+      },
+      {
+        "field": "zh.title",
+        "old": "哪种本地LLM能可靠输出结构化JSON？",
+        "new": "本地LLM如何输出稳定的结构化JSON？"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "结构化JSON输出的本地LLM | Prompt Bites",
+        "new": "本地LLM稳定输出结构化JSON的方法指南 2026"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "如何让本地LLM稳定输出JSON：在Ollama、llama.cpp和LM Studio中启用约束解码，了解其局限，以及仅靠提示词就够用的场景。",
+        "new": "如何从本地LLM获得稳定的JSON：Ollama、llama.cpp、LM Studio和vLLM的JSON Schema约束解码、文档记载的限制，以及仅靠提示词何时够用。"
+      },
+      {
+        "field": "es.title",
+        "old": "¿Qué LLM local ofrece salida JSON estructurada fiable?",
+        "new": "¿Qué LLM local da una salida JSON estructurada fiable?"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "LLM local para salida JSON estructurada | Prompt Bites",
+        "new": "LLM local para JSON estructurado 2026 | Prompt Bites"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Cómo obtener JSON fiable de un LLM local: decodificación restringida en Ollama, llama.cpp y LM Studio, con sus límites y cuándo basta con el prompting.",
+        "new": "JSON fiable con un LLM local: decodificación restringida por esquema en Ollama, llama.cpp, LM Studio y vLLM, límites documentados y cuándo basta el prompt."
+      },
+      {
+        "field": "pt.title",
+        "old": "Qual LLM local oferece saída JSON estruturada confiável?",
+        "new": "Qual LLM local entrega uma saída JSON estruturada confiável?"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "LLM local para saída JSON estruturada | Prompt Bites",
+        "new": "LLM local para JSON estruturado 2026 | Prompt Bites"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Como obter JSON confiável de um LLM local: decodificação restrita no Ollama, llama.cpp e LM Studio, com seus limites e quando só o prompt já basta.",
+        "new": "JSON confiável com um LLM local: decodificação restrita por esquema no Ollama, llama.cpp, LM Studio e vLLM, limites documentados e quando o prompt basta."
+      },
+      {
+        "field": "ar.title",
+        "old": "ما هو أفضل نموذج لغوي محلي لإخراج JSON منظم وموثوق؟",
+        "new": "أي نموذج LLM محلي يعطي مخرجات JSON منظمة موثوقة؟"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "نموذج لغوي محلي لإخراج JSON منظم | Prompt Bites",
+        "new": "نموذج LLM محلي لمخرجات JSON المنظمة 2026 | Prompt Bites"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "كيف تحصل على JSON موثوق من نموذج لغوي محلي: فك التشفير المقيّد في Ollama وllama.cpp وLM Studio، مع حدوده ومتى يكفي الموجّه وحده.",
+        "new": "مخرجات JSON موثوقة من نموذج LLM محلي: فك ترميز مقيّد بمخطط في Ollama وllama.cpp وLM Studio وvLLM، والحدود الموثقة، ومتى يكفي الـ prompt وحده."
+      },
+      {
+        "field": "ko.title",
+        "old": "신뢰할 수 있는 구조화된 JSON 출력에 가장 좋은 로컬 LLM은?",
+        "new": "안정적인 JSON 구조화 출력을 내는 로컬 LLM은?"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "JSON 출력에 적합한 로컬 LLM | Prompt Bites",
+        "new": "로컬 LLM JSON 구조화 출력 2026 | Prompt Bites"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "로컬 LLM에서 안정적인 JSON을 얻는 방법: Ollama, llama.cpp, LM Studio의 제약 디코딩과 그 한계, 프롬프트만으로 충분한 경우를 설명합니다.",
+        "new": "로컬 LLM에서 안정적인 JSON을 얻는 방법: Ollama, llama.cpp, LM Studio, vLLM의 스키마 제약 디코딩, 문서화된 한계, 프롬프트만으로 충분한 경우를 정리합니다."
+      }
+    ],
+    "reason": "refresh: seoTitle and meta rewritten in all 9 locales (2026 in seoTitle, vLLM named, sourced wording, no guarantee claims)",
+    "queries": [
+      "best llm for structured output",
+      "best models for structured output",
+      "structured output lm studio"
+    ],
+    "baseline": {
+      "position": 22.95,
+      "impressions": 735,
+      "clicks": 4,
+      "ctr": 0.005442176870748299,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   }
