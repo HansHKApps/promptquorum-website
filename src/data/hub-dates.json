@@ -1,7 +1,7 @@
 {
   "_note": "Date each hub's own text was last changed. Shown on the hub and read by `npm run freshness`. Bump it in the same commit as a hub text change.",
   "local-llms": "2026-12-23",
-  "prompt-engineering": "2026-10-19",
+  "prompt-engineering": "2026-12-23",
   "power-local-llm": "2026-11-01",
   "prompt-bites": "2026-10-18",
   "smart-home": "2026-10-18",
