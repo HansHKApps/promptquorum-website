@@ -10,8 +10,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-22',
-    dateModified: '2026-11-18',
-    next_refresh_due: '2027-05-08',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/loci-ai-review-hero-en.webp',
     title: 'Loci AI Review (2026): Offline AI for iPhone, Android, iPad, Mac and Windows',
@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Loci, built by Loci AI, Inc., is designed to make local AI feel like a normal assistant rather than a model-management project. It runs AI on iPhone, iPad, Android, Mac, and Windows, can work offline after setup, and positions itself as a privacy-first alternative to cloud AI services. The app automatically selects the best inference runtime (llama.cpp or MLX) for each model on your hardware, implements thermal management to keep your phone stable, syncs memory across conversations, and can link to a desktop for access to more powerful models. The practical question is not whether local inference is possible — it is whether Loci gives you enough quality and control without the model downloads, storage use, and technical configuration (manually selecting GGUF files, tuning quantizations, calculating VRAM) that more advanced local-LLM tools require.',
     metaDescription:
-      'Loci AI review: a free private AI app for iPhone, Android, iPad, Mac and Windows. Offline use, App Store privacy label and comparison with Private LLM.',
+      'Is Loci AI safe? Review of the free offline AI app for iPhone, Android, iPad, Mac and Windows: privacy policy, store labels and rivals compared.',
     twitterDescription:
       'Loci AI review 2026: offline AI that just works on iPhone, Android, iPad, Mac and Windows. Privacy, pricing, setup, and comparisons with Private LLM and Google AI Edge Gallery.',
     audience:
@@ -45,7 +45,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android', 'Mac', 'Windows PC'],
     leadAnswerBlock:
-      '**Loci is most compelling if your priority is low-friction, on-device AI rather than manual model management.** It runs on iPhone, iPad, Android, Mac, and Windows, picks a model that fits your hardware automatically, and lets you download others afterwards. Loci AI describes Gemma 4 E2B/E4B as the strongest reasoning available on a phone and says desktop is now a first-class platform with much larger models on Mac and Windows (both statements are maker-stated and untested by PromptQuorum; see From the Maker). On Mac, the Loci website also documents an agent interface that lets coding agents such as Claude Code and Codex use Loci\'s local models. Advanced users can also pair their phone to a Mac or PC (Loci Link) to run those models from mobile. Users who want to select quantizations, import models, or run larger model libraries should compare it with more technical alternatives like Private LLM or PocketPal AI.',
+      '**Loci is a free app that runs AI on iPhone, iPad, Android, Mac and Windows and picks a model that fits your hardware. Per Loci AI, chat works offline after setup; web search needs internet. Check its privacy policy and store labels before sharing sensitive data.**',
     quickAnswerTop: {
       en: {
         question: 'Should I use Loci for private, offline AI?',
@@ -55,10 +55,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Free, no subscription, works on 5 platforms (iPhone/iPad/Android/Mac/Windows).',
           'Per Loci AI, offline-capable after app and model download/setup (the Mac offline run was not tested).',
           'No account; chat stays on-device per Loci AI. The App Store label lists identifiers, usage data and location as linked to you.',
-          'Optional features (web search via DuckDuckGo, Windows voice input) require internet.',
+          'Optional features (web search, online speech services on Android and Windows) require internet.',
           'Quality and model selection less flexible than Private LLM or PocketPal AI.',
         ],
-        updatedDate: '2026-11-08',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -84,12 +84,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Loci is a free on-device AI app for iPhone, iPad, Android, Mac, and Windows, built by Loci AI, Inc.',
-          'Loci picks a model that fits your hardware automatically, and you can download others afterwards (Gemma, Qwen, Llama, Phi). On Apple devices it can also use Apple\'s system foundation model where supported.',
+          'Loci picks a model that fits your hardware automatically, and you can download others afterwards (Gemma, Qwen, Llama, Phi). Loci\'s current pages no longer mention Apple\'s system foundation model (read December 23, 2026), so check in the app whether your device offers it.',
           'Setup is minimal — no GGUF files, no quantization choices, just download and chat. Loci selects the best runtime (llama.cpp or MLX) for your hardware.',
           'Privacy claim: conversations stay on-device; optional features (web RAG, voice) require internet. Web RAG grounds answers in live sources when online and falls back cleanly to on-device when offline.',
           'Standout features, as described by Loci AI: Loci Link (desktop/phone pairing for powerful models), global memory across conversations, thermal management, background downloads, and crash resilience.',
-          'According to Loci AI: Mac and Windows run much larger models, Loci has its own inference engine with speedups of up to 7× versus llama.cpp on certain models, its agent harness adds web research, file tools, image and video models and browser control, and Loci connects to Discord, Slack, iMessage, Telegram, WhatsApp and more.',
-          'Documented on the Loci website (read November 8, 2026): a Mac agent interface with MCP tools and a local OpenAI-compatible endpoint, so coding agents such as Claude Code, Codex and Cursor can send tasks to Loci\'s local models. It needs Apple silicon and macOS 26.2 or later.',
+          'According to Loci AI: Mac and Windows run much larger models, Loci has its own inference engine with speedups of up to 7× versus llama.cpp on certain models, its agent harness adds web research, file tools, image and video models and browser control, and Loci connects to Discord, Slack, iMessage, Telegram, WhatsApp and more (Loci\'s messaging page, read December 23, 2026, describes these connections as coming and offers a waitlist).',
+          'Documented on the Loci website (read December 23, 2026): a Mac agent interface with MCP tools and a local OpenAI-compatible endpoint, so coding agents such as Claude Code, Codex and Cursor can send tasks to Loci\'s local models. It needs Apple silicon and macOS 26.2 or later.',
+          'Store status read on December 23, 2026: Google Play lists an update on December 21, 2026; the iOS app is at version 1.3.45 and the Mac App Store build at 2.1.9, both released on November 25, 2026. Loci\'s [About page](https://askloci.ai/about/) says the Mac and Windows apps are in beta.',
           'PromptQuorum\'s dated first-hand record is the [hands-on test of 11 November 2026](/power-local-llm/loci-ai-hands-on-test) (Mac app, Android phone link, MCP server); the Windows build, iPhone and iPad apps, inference engine, agent features, messaging integrations and full model lineup were not tested.',
           'Not ideal for users needing live web knowledge offline, deep GGUF/quantization control, or fully documented voice stacks.',
         ],
@@ -98,11 +99,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-loci',
         title: 'What Loci Is',
         content: [
-          'Loci is a consumer-focused, on-device AI assistant available on iPhone (iOS 18.0+), iPad (iPadOS 18.0+), Android, Mac, and Windows; the App Store listing also lists visionOS 2.0+. Built by Loci AI, Inc., the app is free with no subscription, ads or account requirement, according to Loci AI. The iOS App Store listing shows version 1.3.40 as released on November 5, 2026, and a separate [Mac App Store listing](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) shows version 2.0.0, released on October 29, 2026 (macOS 26.2 or later), so the app is updated frequently; the [Windows download page](https://askloci.ai/windows/) labels the Windows build beta.',
-          'Model architecture: Loci can use "Apple\'s built-in foundation model or download from 10+ curated open-source models, including Gemma, Qwen, Llama, and Phi — all running locally on your device." This means inference happens on-device after setup, not in the cloud.',
-          'Privacy positioning: The official claim is "Chat is processed on your device and is not uploaded. There is no account, no server-side copy of your conversations, and no training on your words." The developer\'s terms are in its [privacy policy](https://askloci.ai/privacy/), and the website says search queries go directly to third-party providers when web search is used. The App Store privacy label, which PromptQuorum read on October 23, 2026, is more detailed than that claim: under "Data Linked to You" it lists Location, Identifiers, Usage Data and Diagnostics, with purposes that include analytics, app functionality and "Developer\'s Advertising or Marketing". The developer supplies this label itself. An earlier version of this review described the data as not linked to your identity; the label now says otherwise.',
-          'Optional features include photo analysis, voice mode, calendar/reminders integration, and web search via DuckDuckGo. The caveat: web search and Windows voice input require an internet connection, which alters the "offline" story if used.',
-          'Messaging apps (per Loci AI): Michael Waldman told PromptQuorum in November 2026 that Loci connects to Discord, Slack, iMessage, Telegram, WhatsApp and more, with model and agent processing running on your own Mac, while web requests and messages still travel through the websites and messaging services you use.',
+          'Loci is a consumer-focused, on-device AI assistant available on iPhone (iOS 18.0+), iPad (iPadOS 18.0+), Android, Mac, and Windows; the App Store listing also lists visionOS 2.0+. Built by Loci AI, Inc., the app is free with no subscription, ads or account requirement, according to Loci AI. PromptQuorum read the store listings on December 23, 2026: the iOS App Store listing ("Loci: Unlimited, Private AI") shows version 1.3.45, released on November 25, 2026; a separate [Mac App Store listing](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) ("Private & Local AI: Loci") shows version 2.1.9, also released on November 25, 2026 (macOS 26.2 or later); and the [Google Play listing](https://play.google.com/store/apps/details?id=app.lociai.loci) ("Loci - Private, Offline AI") shows an update on December 21, 2026. The [Windows download page](https://askloci.ai/windows/) labels the Windows build beta, and Loci\'s [About page](https://askloci.ai/about/) says the Mac and Windows apps are in beta. The stores also show 100K+ downloads and 4.8 stars from 10.7K reviews on Google Play, and 4.9 stars from 247 ratings on the US App Store; these figures change daily.',
+          'Model architecture: Loci\'s website lists Gemma, Qwen, Llama and Phi among the models you can download, and the iOS App Store description names Gemma 4, Qwen 3.5 and Llama and says "Loci only offers models your phone can actually run." Inference happens on-device after setup, not in the cloud. The website and store descriptions that PromptQuorum read on December 23, 2026 no longer mention Apple\'s system foundation model, so check in the app whether your device offers it.',
+          'Privacy positioning: The official claim on the Loci website, read on December 23, 2026, is "Local chat is processed on your device and is not uploaded. There is no account, no server-side copy of your conversations, and no training on your words." The developer\'s terms are in its [privacy policy](https://askloci.ai/privacy/) (dated December 13, 2026), which says a web search sends a query drawn from your question and relevant context directly to the search provider. The US App Store privacy label, which PromptQuorum read on December 23, 2026, is more detailed than that claim: under "Data Linked to You" it lists coarse location, user ID, device ID, product interaction, and crash, performance and other diagnostic data, with the purposes advertising or marketing, analytics and app functionality. The developer supplies this label itself.',
+          'Privacy policy details (policy dated December 13, 2026, read on December 23, 2026): with an on-device model, questions, answers, chat history, attachments, memories and custom instructions stay on your device unless you use a feature that shares them. The policy says diagnostic sharing is on by default in most versions and can be turned off, which also stops ad measurement in the app; the Microsoft Store edition keeps it off until you turn it on. Android and App Store versions use Google Analytics for Firebase for ad measurement, with advertising IDs and ad personalization off and chat content excluded. Named providers include PostHog (analytics), Supabase (storage), Vercel (hosting), Cloudflare (Loci Link) and Google Cloud (connected assistants). Loci AI says it deletes diagnostics after 12 months and feedback after 90 days, stores data in the United States, and offers Loci to people aged 16 and over. Google Play\'s data safety section says the app may share location, app activity and device or other IDs with third parties; the developer provides that information.',
+          'Optional features include photo analysis, voice mode and dictation, calendar/reminders integration, and web search; the privacy policy names Bing, DuckDuckGo, Exa, Google, Mojeek and Wikipedia among the services Loci can reach. The caveat: web search requires an internet connection, and the privacy policy says that on Android and Windows the system\'s speech service may process audio online, depending on your settings, which alters the "offline" story if used.',
+          'Messaging apps (per Loci AI): Michael Waldman told PromptQuorum in November 2026 that Loci connects to Discord, Slack, iMessage, Telegram, WhatsApp and more, with model and agent processing running on your own Mac, while web requests and messages still travel through the websites and messaging services you use. Loci\'s [messaging page](https://askloci.ai/chat/), read on December 23, 2026, says Loci is coming to iMessage, Discord, Slack, Telegram, WhatsApp and more and offers a waitlist, so treat availability as unconfirmed.',
           'Agent interface on Mac (documented by Loci AI): the [Loci agents page](https://askloci.ai/agents) says coding agents (it lists Claude Code, Codex, Cursor, Gemini CLI, Antigravity and Copilot CLI) can call Loci through MCP tools and a local OpenAI-compatible endpoint, so selected tasks run on a local model on your Mac. It lists Apple silicon, macOS 26.2 or later and 8 GB of memory as requirements, says some tools need Loci 0.1.28 or later, offers Intel Macs only the App Store build without the agent interface, and lists Windows as later. The page also states that tool inputs and returned results enter your coding agent\'s conversation and follow that service\'s data policies. PromptQuorum has read the page but has not tested the interface.',
           'Features on the website (maker-stated): the [Loci website](https://askloci.ai) also describes a document library for asking questions about your files, local meeting notes (transcription and summaries of main points, decisions and next steps), local dictation, writing help and image description, plus encrypted pairing between your own devices for Loci Link. PromptQuorum has not tested these features.',
         ],
@@ -114,14 +116,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Loci offers two possible paths to on-device AI:',
         ],
         items: [
-          '**Apple system foundation model** — on supported Apple devices (iPhone, iPad, Mac with recent iOS/macOS versions), Loci can use a built-in on-device foundation model provided by Apple. This path requires no model download, minimal setup friction, and is the simplest on Apple platforms.',
+          '**Apple system foundation model (unconfirmed)** — Loci has described using Apple\'s on-device foundation model on supported iPhone, iPad and Mac, but PromptQuorum found no mention of it on Loci\'s website or store descriptions on December 23, 2026. If your device offers it, it avoids a model download; check in the app.',
           '**Downloadable open-weights models** — Loci recommends the model that best fits your hardware when you first set up, and you can download others afterwards (Gemma, Qwen, Llama, Phi). Loci AI lists Gemma 4 E2B/E4B and Qwen3.8 in its current lineup (maker-stated). Phone-sized model files typically range from 1–5 GB. After download, inference runs on-device; internet is not required for chat. New models land continuously and are integrated once verified to run on phone hardware.',
           '**Runtime flexibility** — Loci intelligently selects the best inference runtime for each model and device: llama.cpp for GGUF models and Apple\'s MLX for optimal performance on Apple silicon. This means the simple interface masks sophisticated tuning beneath the surface — the app picks the fastest path for that model on your specific hardware (measuring time-to-first-token and tokens-per-second), rather than forcing users to understand runtimes.',
           '**Desktop models (maker-stated)** — Loci AI says Mac and Windows now run much larger models than phones can. Its website cites the [Artificial Analysis](https://artificialanalysis.ai) Intelligence Index v4.3.2 (October 14, 2026): Qwen3.8 27B running on a Mac scores 34, ahead of Claude Opus 4.6 (32) and GPT-5.2 (30), both marked as estimated by Loci AI. PromptQuorum has not independently verified these figures, and an index score does not predict how a model performs on your own tasks.',
           '**Inference engine and agent harness (per Loci AI)** — Loci AI says it built its own Loci Inference Engine, with speedups of up to 7× compared with llama.cpp on certain models. Its agent harness combines local models with web retrieval and a research agent, tool calling and coding (creating and editing files, working with folders), image and video models, and local control of several separate browser instances at once. "Up to 7×" is the best result Loci AI reports, on certain models.',
         ],
         note:
-          'The exact device/OS thresholds for which platforms get Apple foundation-model support vs. must download a model are not publicly documented. Assume that support varies by device, OS version, app version, storage, and region — do not expect identical behavior across your devices. Last verified against the Loci website and App Store listings on 2026-11-08.',
+          'The exact device/OS thresholds for which platforms get Apple foundation-model support vs. must download a model are not publicly documented. Assume that support varies by device, OS version, app version, storage, and region — do not expect identical behavior across your devices. PromptQuorum read the Loci website and store listings on December 23, 2026.',
       },
       testingNotes: {
         id: 'testing-notes',
@@ -146,7 +148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Benefit': 'Privacy',
             'What it means in real use': 'Per Loci AI, chat is processed on your device (developer claim).',
-            'Limitation / caveat': 'Optional features (DuckDuckGo web search, Windows voice input) require connectivity and may leave data trails.',
+            'Limitation / caveat': 'Optional features (web search, and online speech services on Android and Windows) require connectivity and may leave data trails.',
           },
           {
             'Benefit': 'Offline-capable after setup',
@@ -166,7 +168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Benefit': 'Minimal setup friction',
             'What it means in real use': 'No GGUF file selection, no quantization tuning, no VRAM calculations.',
-            'Limitation / caveat': 'Model choice is curated and limited (10+ models). Cannot import your own GGUF files.',
+            'Limitation / caveat': 'Loci lists Gemma, Qwen, Llama and Phi models; PromptQuorum found no page describing import of your own GGUF files (read December 23, 2026).',
           },
           {
             'Benefit': 'Device performance ceiling is your only limit',
@@ -223,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Platform': 'iPhone',
-            'What to expect': 'Loci works on iOS 18.0+. Can use Apple\'s on-device foundation model or download a compact open-weights model (Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB). Chat, photo analysis, voice mode, and calendar integration available.',
+            'What to expect': 'Loci works on iOS 18.0+. Downloads a compact open-weights model (Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB); Apple\'s system foundation model is unconfirmed (see How Local AI Works in Loci). Chat, photo analysis, voice mode, and calendar integration available. The App Store listing ("Loci: Unlimited, Private AI") is free and lists English, German and Spanish as app languages in the US, German, Japanese and Korean storefronts (read December 23, 2026).',
             'Important note': 'iOS 18+ requirement excludes iPhone X, iPhone 8 and older. Exact device/chip thresholds for Apple foundation-model support are not publicly documented.',
           },
           {
@@ -233,17 +235,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Platform': 'Android',
-            'What to expect': 'Available on Google Play. Can download open-weights models (Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, ~2–5 GB). No built-in system model equivalent to Apple\'s foundation model.',
+            'What to expect': 'Available on Google Play. Can download open-weights models (Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, ~2–5 GB). No built-in system model equivalent to Apple\'s foundation model. The Google Play listing ("Loci - Private, Offline AI") shows an update on December 21, 2026, 100K+ downloads and 4.8 stars from 10.7K reviews (read December 23, 2026).',
             'Important note': 'Performance varies widely across Android devices due to chipset, RAM, and OS version fragmentation. High-end phones (Snapdragon 8 series, 8+ GB RAM) handle models better.',
           },
           {
             'Platform': 'Mac',
-            'What to expect': 'Download from [askloci.ai](https://askloci.ai) or the [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) (version 2.0.0, October 29, 2026, macOS 26.2 or later). Can use Apple\'s on-device foundation model, download open-weights models, or connect to Ollama running on the same Mac for access to a broader model library. Loci AI documents an agent interface for coding agents on Mac.',
-            'Important note': 'The agent interface lists Apple silicon, macOS 26.2 or later and 8 GB of memory; Intel Macs get the App Store build without it. Mac-specific Apple foundation-model support is undocumented. Advanced users can run Ollama locally and plug models into Loci for expanded model access.',
+            'What to expect': 'Download from [askloci.ai](https://askloci.ai) or the [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) ("Private & Local AI: Loci", version 2.1.9, November 25, 2026, macOS 26.2 or later). The maker\'s [Homebrew cask](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) lists the direct download as version 2.3.4 and requires Apple silicon (read December 23, 2026). Downloads open-weights models (Apple\'s system foundation model is unconfirmed); the Mac App Store description says Loci helps you use the models already on your Mac. Loci AI documents an agent interface for coding agents on Mac.',
+            'Important note': 'The agent interface lists Apple silicon, macOS 26.2 or later and 8 GB of memory; the agents page says the App Store build has no agent API. Mac-specific Apple foundation-model support is undocumented.',
           },
           {
             'Platform': 'Windows',
-            'What to expect': 'Download from [askloci.ai](https://askloci.ai/windows/); the page labels the build beta and offers x64 and ARM64 installers. Can download open-weights models (same families as Android: Gemma, Qwen, Llama, Phi). Voice input requires internet connection (unlike other platforms). The Loci agents page lists the agent interface for Windows as later.',
+            'What to expect': 'Download from [askloci.ai](https://askloci.ai/windows/); the page labels the build beta and offers x64 and ARM64 installers. Can download open-weights models (same families as Android: Gemma, Qwen, Llama, Phi). Loci\'s site says Windows voice input is online; its privacy policy says the Windows system speech service may process audio online depending on your settings, and that the Microsoft Store edition keeps diagnostic sharing off until you turn it on. The Loci agents page lists the agent interface for Windows as later.',
             'Important note': 'Windows support is the least documented of the five platforms. Performance depends on GPU/CPU; requires sufficient disk space for model storage (~2–5 GB).',
           },
         ],
@@ -258,9 +260,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'App': 'Loci',
             'Best for': 'Low-friction cross-platform private chat',
             'Setup level': 'Minimal (download, chat)',
-            'Model flexibility': 'Curated library (~10 models); cannot import GGUF',
+            'Model flexibility': 'Gemma, Qwen, Llama and Phi families; no GGUF import page found (read December 23, 2026)',
             'Platform focus': 'iPhone/iPad/Android/Mac/Windows (5 platforms)',
-            'Key limitation': 'Model choice is limited to curated library (~10 models); no GGUF import',
+            'Key limitation': 'Model choice is limited to the families Loci lists; PromptQuorum found no page on GGUF import',
           },
           {
             'App': 'Private LLM',
@@ -286,6 +288,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Platform focus': 'Android-first (iOS, macOS also supported)',
             'Key limitation': 'More experimental/technical; not a straightforward Loci replacement',
           },
+          {
+            'App': 'Ollama / LM Studio',
+            'Best for': 'Choosing and running your own models on a computer',
+            'Setup level': 'Medium (you choose and manage models)',
+            'Model flexibility': 'You pick models and runtimes; LM Studio names MLX and llama.cpp',
+            'Platform focus': 'Ollama: macOS, Linux, Windows downloads. LM Studio: Windows download and "Bionic for iOS" on its home page',
+            'Key limitation': 'Both document OpenAI-compatible endpoints (Ollama, LM Studio); Loci documents one for the Mac direct build',
+          },
+          {
+            'App': '[Locally AI](/power-local-llm/locally-ai-review)',
+            'Best for': 'Free offline chat on iPhone and iPad with Apple MLX',
+            'Setup level': 'Low (no login, model download)',
+            'Model flexibility': 'Llama, Gemma, Qwen, DeepSeek and more (App Store listing)',
+            'Platform focus': 'iPhone/iPad (Element Labs Inc, version 1.67.0, November 4, 2026)',
+            'Key limitation': 'Apple devices only; the listing offers ten app languages including Japanese, Korean and German, against English, German and Spanish for Loci',
+          },
         ],
       },
       whoShouldUse: {
@@ -306,11 +324,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Who Should Not Use Loci',
         items: [
-          '**User expecting frontier reasoning on a phone, or live web integration.** Phone-sized models face a parameter-count ceiling that the largest cloud models exceed, even with Loci\'s context management. Loci AI says Mac and Windows can now run much larger models (maker-stated, not tested by PromptQuorum); for high-stakes analysis, complex multi-step reasoning, code generation, or live web grounding, check that claim against your own tasks first. In our assessment, Loci is a strong fit for personal assistant tasks, drafting, and reasoning within its design envelope.',
-          '**User needing live web knowledge offline.** Loci has optional DuckDuckGo web search, but it requires internet. The local models have no concept of "today" or current events.',
+          '**User expecting frontier reasoning on a phone, or live web integration.** Phone-sized models face a parameter-count ceiling that the largest cloud models exceed, even with Loci\'s context management. Loci AI says Mac and Windows can now run much larger models (maker-stated, not tested by PromptQuorum); for high-stakes analysis, complex multi-step reasoning, code generation, or live web grounding, check that claim against your own tasks first. In PromptQuorum\'s assessment, Loci is a strong fit for personal assistant tasks, drafting, and reasoning within its design envelope.',
+          '**User needing live web knowledge offline.** Loci has optional web search, but it requires internet. The local models have no concept of "today" or current events.',
           '**Developer wanting comprehensive model/inference control.** If you need to benchmark different quantizations, compare token/second speeds, or tune sampling parameters, Private LLM or PocketPal AI offer more depth.',
-          '**User building a fully documented voice assistant stack.** Loci has a "voice mode" feature, but whether it uses local speech models or operating-system speech APIs is not publicly documented, and PromptQuorum has not tested it. If you need a fully documented, sourced voice stack with Whisper STT + local LLM + TTS, see [Build a Local Voice Assistant on Your Phone](/power-local-llm/voice-assistant-local-mobile-offline) for the recommended open-weights pipeline.',
-          '**User handling highly sensitive information.** Before using Loci for private/confidential work, review the current privacy policy and privacy nutrition label on the App Store. The App Store label lists Location, Identifiers, Usage Data and Diagnostics as data linked to you, with advertising/marketing and analytics among the purposes, so read the full policy first.',
+          '**User building a fully documented voice assistant stack.** Loci\'s privacy policy says Loci can transcribe speech on your device and that, on Android and Windows, the system\'s speech service may process audio online depending on your settings. PromptQuorum has not tested voice on iPhone, iPad, Android or Windows. If you need a fully documented, sourced voice stack with Whisper STT + local LLM + TTS, see [Build a Local Voice Assistant on Your Phone](/power-local-llm/voice-assistant-local-mobile-offline) for the recommended open-weights pipeline.',
+          '**User handling highly sensitive information.** Before using Loci for private/confidential work, review the current privacy policy and privacy nutrition label on the App Store. The US App Store label lists coarse location, identifiers, product interaction and diagnostic data as data linked to you, with advertising or marketing and analytics among the purposes, so read the full policy first.',
         ],
       },
       faq: {
@@ -319,27 +337,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Does Loci include an AI model automatically?',
-            a: 'Not always. On supported Apple devices (iPhone, iPad, Mac), Loci can use Apple\'s on-device foundation model at no extra step. On Android and Windows, or if the Apple system model is not available on your device, you must download a model the first time you chat (Gemma, Qwen, Llama, or Phi — about 2–4 GB depending on the model). After the one-time download, the model stays on your device.',
+            a: 'Not always. Plan on downloading a model the first time you chat. Loci\'s current pages no longer mention Apple\'s system foundation model on iPhone, iPad and Mac (read December 23, 2026), so check in the app whether your device offers it; on Android and Windows, a download is needed (Gemma, Qwen, Llama, or Phi — about 2–4 GB depending on the model). After the one-time download, the model stays on your device.',
           },
           {
             q: 'Is Loci completely private?',
-            a: 'Loci\'s official claim is that "Chat is processed on your device and is not uploaded." However: (1) optional features like DuckDuckGo web search and Windows voice input require internet and may create data trails; (2) the App Store privacy label lists Location, Identifiers, Usage Data and Diagnostics as "Data Linked to You", with analytics, app functionality and the developer\'s advertising or marketing among the declared purposes (self-reported by the developer); (3) app updates and model downloads require internet; (4) when a coding agent or connected assistant uses Loci, the inputs and results enter that service\'s conversation and follow its data policy, and the privacy policy (updated November 5, 2026) says results for connected assistants on Mac pass through a connection service that keeps them for no more than an hour and that diagnostic sharing is on by default in most versions unless you turn it off. For maximum privacy assurance, verify the current privacy policy and disable optional online features if privacy is critical.',
+            a: 'Loci\'s official claim is that "Local chat is processed on your device and is not uploaded." However: (1) optional features like web search and the online speech services on Android and Windows require internet and may create data trails; (2) the US App Store privacy label lists coarse location, identifiers, product interaction and diagnostic data as "Data Linked to You", with analytics, app functionality and advertising or marketing among the declared purposes (self-reported by the developer); (3) app updates and model downloads require internet; (4) when a coding agent or connected assistant uses Loci, the inputs and results enter that service\'s conversation and follow its data policy, and the privacy policy (dated December 13, 2026) says results for connected assistants on Mac pass through a connection service that keeps them for no more than an hour and that diagnostic sharing is on by default in most versions unless you turn it off. For maximum privacy assurance, verify the current privacy policy and disable optional online features if privacy is critical.',
+          },
+          {
+            q: 'Is Loci AI safe?',
+            a: 'PromptQuorum has not audited Loci and found no independent security audit of it (searched December 23, 2026). According to its privacy policy (December 13, 2026), chats stay on your device with an on-device model, and diagnostic sharing is on by default in most versions but can be turned off. The US App Store label lists linked identifiers and diagnostics. Read both before sharing sensitive material.',
           },
           {
             q: 'Can I use Loci without Wi-Fi?',
-            a: 'Yes, for chat, according to Loci AI: once the app and a model are installed, on-device inference does not need an internet connection. PromptQuorum\'s August phone notes found chat responsive in airplane mode (an impression; no device or version was recorded). However, web search, Windows voice input, model downloads, app updates, and any cloud-connected features require internet. If you enable DuckDuckGo web search and use it, that feature will need connectivity.',
+            a: 'Yes, for chat, according to Loci AI: once the app and a model are installed, on-device inference does not need an internet connection. PromptQuorum\'s August phone notes found chat responsive in airplane mode (an impression; no device or version was recorded). However, web search, online speech services on Android and Windows, model downloads, app updates, and any cloud-connected features require internet. If you enable web search and use it, that feature will need connectivity.',
           },
           {
             q: 'Does Loci work on older phones?',
-            a: 'iOS: Loci requires iOS 18.0+, which excludes iPhone X, iPhone 8 and older. Android: Loci works on most modern Android phones (exact minimum OS version not specified by Loci AI), but performance depends on available RAM and the selected model. Mac: requires a recent macOS version supporting the system foundation model. Windows: generally works on modern Windows 10/11 machines with sufficient disk space for a model.',
+            a: 'iOS: Loci requires iOS 18.0+, which excludes iPhone X, iPhone 8 and older. Android: Loci works on most modern Android phones (exact minimum OS version not specified by Loci AI), but performance depends on available RAM and the selected model. Mac: the Mac App Store listing requires macOS 26.2 or later, and the Homebrew cask for the direct download requires Apple silicon and macOS 26 (Tahoe). Windows: generally works on modern Windows 10/11 machines with sufficient disk space for a model.',
           },
           {
             q: 'Can I import my own models (GGUF files) into Loci?',
-            a: 'No. Loci limits you to its curated library of ~10 models (Gemma, Qwen, Llama, Phi, etc.). If you want to import custom GGUF files from Hugging Face or elsewhere, Private LLM or PocketPal AI are better choices.',
+            a: 'PromptQuorum found no page on askloci.ai describing import of your own GGUF files (read December 23, 2026); Loci\'s pages list Gemma, Qwen, Llama and Phi models. If you want to import custom GGUF files from Hugging Face or elsewhere, compare PocketPal AI and Private LLM in the table above.',
           },
           {
             q: 'What is the difference between Loci and Private LLM?',
-            a: 'Loci: free, 5 platforms (iPhone/iPad/Android/Mac/Windows), curated ~10-model library, minimal setup. Private LLM: iPhone/iPad/Mac (see its store page for other platforms), one-time purchase, 140+ models, more quantization/flexibility, more configuration. Private LLM is for users who want maximum model control on Apple devices; Loci is for users who want simplicity across platforms.',
+            a: 'Loci: free, 5 platforms (iPhone/iPad/Android/Mac/Windows), a model list Loci chooses from (Gemma, Qwen, Llama, Phi), minimal setup. Private LLM: iPhone/iPad/Mac (see its store page for other platforms), one-time purchase, 140+ models, more quantization/flexibility, more configuration. Private LLM is for users who want maximum model control on Apple devices; Loci is for users who want simplicity across platforms.',
           },
           {
             q: 'Can Loci replace ChatGPT or Claude?',
@@ -351,7 +373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Loci have an API?',
-            a: 'On Mac, yes. The Loci agents page documents an agent interface with MCP tools and a local OpenAI-compatible endpoint, so coding agents such as Claude Code and Codex can send selected tasks to Loci\'s local models; it lists Apple silicon and macOS 26.2 or later, and Windows as later. The mobile apps and the Windows build document no public API. Loci AI also says Loci connects to messaging apps such as iMessage, Telegram, Discord, Slack and WhatsApp. If you need a local OpenAI-compatible endpoint today on any platform, Ollama and LM Studio provide one.',
+            a: 'On Mac, yes. The Loci agents page documents an agent interface with MCP tools and a local OpenAI-compatible endpoint, so coding agents such as Claude Code and Codex can send selected tasks to Loci\'s local models; it lists Apple silicon and macOS 26.2 or later, and Windows as later. The mobile apps and the Windows build document no public API. Loci AI also says Loci connects to messaging apps such as iMessage, Telegram, Discord, Slack and WhatsApp, while Loci\'s messaging page (read December 23, 2026) describes them as coming, with a waitlist. The agents page says the App Store build has no agent API. If you need a local OpenAI-compatible endpoint on other platforms, the [Ollama](https://docs.ollama.com/api/openai-compatibility) and [LM Studio](https://lmstudio.ai/docs/developer/openai-compat) documentation both list OpenAI-compatible endpoints (read December 23, 2026).',
           },
           {
             q: 'What is the Loci Inference Engine?',
@@ -359,7 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is "Loci Private AI" the same as Loci from askloci.ai?',
-            a: 'Yes. The app is listed on the App Store as "Loci - Private, Local AI" and is made by Loci AI, Inc.; its website is [askloci.ai](https://askloci.ai). Other, unrelated projects also use the name Loci, for example a local memory tool for AI agents, so check the developer name and domain before installing.',
+            a: 'Yes. The iOS app is listed on the App Store as "Loci: Unlimited, Private AI", the Mac app as "Private & Local AI: Loci" and the Android app as "Loci - Private, Offline AI" (read December 23, 2026); all are published by Loci AI, Inc., whose website is [askloci.ai](https://askloci.ai). Other, unrelated projects also use the name Loci, for example a local memory tool for AI agents, so check the developer name and domain before installing.',
           },
           {
             q: 'Can Loci answer questions about my documents or transcribe meetings?',
@@ -382,26 +404,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Loci is most compelling if your priority is low-friction, on-device AI rather than maximum model control. Several features stand out: automatic model selection for your hardware; Loci Link (desktop/phone linking to run powerful models from your phone via a connected Mac or PC); global memory across conversations and model switches; thermal management for extended sessions; and app stability that Loci AI attributes to its OS memory handling. In PromptQuorum\'s August mobile notes, the tester\'s impressions were that a compact model download completed without visible problems, offline chat in airplane mode stayed responsive and, in his experience, the app crashed less than competing local-LLM apps; the device, OS version and app version were not recorded, so these are impressions, not measurements. The web RAG implementation is also distinctive: when online, answers ground in live sources; when offline, it falls back to on-device knowledge — and you control the behavior in settings. For users who want private offline chat without technical model-management friction, Loci is, in our assessment, a strong fit. For users who want advanced model control and quantization flexibility, Private LLM (Apple) and PocketPal AI offer more depth; for Android users exploring experimental on-device options, Google AI Edge Gallery offers additional model discovery. What changed since August, according to Loci AI: desktop as a first-class platform running larger models, a benchmark result for Qwen3.8 27B on a Mac, the Loci Inference Engine (up to 7× faster than llama.cpp on certain models), an agent harness with web research, tool calling, image and video models and browser control, and connections to messaging apps. A Mac agent interface that lets coding agents use Loci\'s local models is also documented on the Loci website. The honest assessment: the tester found Loci simple to use on mobile; its stability and cross-platform consistency rest on his impressions and on Loci AI\'s statements, not on measurements; the desktop and agent features are described here as Loci AI presents them, and PromptQuorum\'s own testing covered the Mac app and an Android phone link (11 November) and, in the August notes, mobile.',
+          'Loci is most compelling if your priority is low-friction, on-device AI rather than maximum model control. Several features stand out: automatic model selection for your hardware; Loci Link (desktop/phone linking to run powerful models from your phone via a connected Mac or PC); global memory across conversations and model switches; thermal management for extended sessions; and app stability that Loci AI attributes to its OS memory handling. In PromptQuorum\'s August mobile notes, the tester\'s impressions were that a compact model download completed without visible problems, offline chat in airplane mode stayed responsive and, in his experience, the app crashed less than competing local-LLM apps; the device, OS version and app version were not recorded, so these are impressions, not measurements. The web RAG implementation is also distinctive: when online, answers ground in live sources; when offline, it falls back to on-device knowledge — and you control the behavior in settings. For users who want private offline chat without technical model-management friction, Loci is, in PromptQuorum\'s assessment, a strong fit. For users who want advanced model control and quantization flexibility, Private LLM (Apple) and PocketPal AI offer more depth; for Android users exploring experimental on-device options, Google AI Edge Gallery offers additional model discovery. What changed since August, according to Loci AI: desktop as a first-class platform running larger models, a benchmark result for Qwen3.8 27B on a Mac, the Loci Inference Engine (up to 7× faster than llama.cpp on certain models), an agent harness with web research, tool calling, image and video models and browser control, and connections to messaging apps (which Loci\'s messaging page describes as coming, with a waitlist). A Mac agent interface that lets coding agents use Loci\'s local models is also documented on the Loci website. In short: the tester found Loci simple to use on mobile; its stability and cross-platform consistency rest on his impressions and on Loci AI\'s statements, not on measurements; the desktop and agent features are described here as Loci AI presents them, and PromptQuorum\'s own testing covered the Mac app and an Android phone link (11 November) and, in the August notes, mobile.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Loci official site](https://askloci.ai) — product overview, platform downloads, model-selection FAQ, and the benchmark claim cited above (read October 23, 2026).',
+          '[Loci official site](https://askloci.ai) — product overview, platform downloads, model-selection FAQ, and the benchmark claim cited above (read December 23, 2026).',
           '[Loci Windows download page](https://askloci.ai/windows/) — beta label, x64 and ARM64 builds.',
-          '[Loci agents page](https://askloci.ai/agents) — Mac agent interface, supported coding agents, requirements and data-handling notes (read November 8, 2026).',
-          '[Loci messaging page](https://askloci.ai/chat/) — messaging-app integrations (read November 8, 2026).',
+          '[Loci agents page](https://askloci.ai/agents) — Mac agent interface, supported coding agents, requirements and data-handling notes (read December 23, 2026).',
+          '[Loci messaging page](https://askloci.ai/chat/) — says messaging-app integrations are coming and offers a waitlist (read December 23, 2026).',
           '[Loci speed methodology](https://askloci.ai/speed/research/) — how Loci\'s speed observations are collected and what they do not establish.',
-          '[Loci on the Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — Mac listing, version 2.0.0 (October 29, 2026), macOS 26.2 or later.',
-          '[Loci privacy policy](https://askloci.ai/privacy/) — the developer\'s privacy terms.',
-          '[Loci on the App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — iOS availability, version history (1.3.40, November 5, 2026), privacy label, minimum OS requirements.',
-          '[Loci on Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) — Android availability.',
+          '[Loci on the Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — Mac listing, version 2.1.9 (November 25, 2026), macOS 26.2 or later (read December 23, 2026).',
+          '[Loci privacy policy](https://askloci.ai/privacy/) — the developer\'s privacy terms (dated December 13, 2026, read December 23, 2026).',
+          '[Loci on the App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — iOS availability, version history (1.3.45, November 25, 2026), privacy label, minimum OS requirements (read December 23, 2026).',
+          '[Loci on Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) — Android availability, update date (December 21, 2026), downloads, rating and data safety section (read December 23, 2026).',
           '[Artificial Analysis](https://artificialanalysis.ai) — publisher of the Intelligence Index that Loci AI cites; PromptQuorum did not independently check the scores.',
           '[Google AI Edge Gallery on GitHub](https://github.com/google-ai-edge/gallery) — feature list, supported models, cross-platform availability.',
           '[Google AI Edge Gallery announcement blog post](https://developers.googleblog.com/google-ai-edge-gallery-now-with-audio-and-on-google-play/) — September 9, 2025 announcement of audio support and Google Play availability.',
           '[Private LLM official site](https://privatellm.app/en) — pricing, privacy claims, Shortcuts integration, platform support.',
           '[Private LLM model library](https://privatellm.app/models) — available models and quantization formats.',
+          '[Loci About page](https://askloci.ai/about/) — publisher, platforms, Mac and Windows beta status (read December 23, 2026).',
+          '[Loci Homebrew cask](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) — direct Mac download version and requirements (read December 23, 2026).',
+          '[Ollama download page](https://ollama.com/download) and [Ollama OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility) — platforms and local OpenAI-compatible endpoint (read December 23, 2026).',
+          '[LM Studio](https://lmstudio.ai) and [LM Studio OpenAI compatibility](https://lmstudio.ai/docs/developer/openai-compat) — runtime, iOS app announcement and local OpenAI-compatible endpoint (read December 23, 2026).',
+          '[Locally AI on the App Store](https://apps.apple.com/us/app/id6741426692) — version, publisher and app languages (read December 23, 2026).',
         ],
       },
       relatedReading: {
@@ -414,6 +441,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Run a Local LLM on Your Tablet: iPad and Android (2026)](/power-local-llm/run-ai-on-tablet-ipad-android) — device-focused guide for on-device and remote inference on tablets.',
           '[Best Mobile LLM Models in 2026: Phi-4 Mini vs Gemma 4 vs SmolLM](/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — model-layer companion; benchmarks and quality trade-offs on mobile.',
           '[Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud)](/power-local-llm/voice-assistant-local-mobile-offline) — full offline voice pipeline (STT + LLM + TTS) with measured latency and battery data.',
+          '[Locally AI Review: Private Offline LLMs on iPhone, iPad and Mac](/power-local-llm/locally-ai-review) — a free Apple-only alternative that lists ten app languages, including Japanese, Korean and German.',
+          '[Ollama vs LM Studio 2026: CLI vs GUI — Speed, API, Privacy & Setup Compared](/local-llms/ollama-vs-lm-studio) — the two desktop model runners compared.',
           '[Local LLM Software Directory 2026](/directory) — comprehensive app and tool directory for all platforms.',
         ],
       },
@@ -423,8 +452,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-22',
-    dateModified: '2026-11-18',
-    next_refresh_due: '2027-05-08',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/loci-ai-review-hero-ar.webp',
     title: 'مراجعة Loci AI (2026): ذكاء اصطناعي خاص دون إنترنت عبر iPhone و Android و iPad و Mac و Windows',
@@ -432,7 +461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'تم تصميم Loci، الذي طورته Loci AI, Inc.، لجعل الذكاء الاصطناعي المحلي يشعر مثل مساعد عادي بدلاً من مشروع إدارة نموذج. يعمل على iPhone و iPad و Android و Mac و Windows، ويمكن أن يعمل دون إنترنت بعد الإعداد، ويوضع نفسه كبديل يركز على الخصوصية لخدمات الذكاء الاصطناعي السحابية. التطبيق يختار تلقائياً أفضل بيئة استدلال (llama.cpp أو MLX) لكل نموذج على أجهزتك، ينفذ إدارة حرارية لإبقاء هاتفك مستقراً، يزامن الذاكرة عبر المحادثات، ويمكن أن يربط نفسه بجهاز كمبيوتر مكتبي للوصول إلى نماذج أقوى. السؤال العملي ليس ما إذا كان الاستدلال المحلي ممكناً — بل ما إذا كان Loci يعطيك جودة وتحكماً كافياً دون تنزيلات النماذج واستخدام التخزين والتكوين التقني (اختيار ملفات GGUF يدويًا، ضبط التقادير، حساب VRAM) الذي تتطلبه أدوات الذكاء الاصطناعي المحلية الأكثر تقدماً.',
     metaDescription:
-      'مراجعة Loci AI: تطبيق ذكاء اصطناعي خاص ومجاني لأجهزة iPhone وAndroid وiPad وMac وWindows. الاستخدام دون إنترنت وملصق الخصوصية والمقارنة.',
+      'هل Loci AI آمن؟ مراجعة تطبيق الذكاء الاصطناعي المجاني دون إنترنت لأجهزة iPhone وAndroid وMac وWindows: الخصوصية وملصقات المتاجر والمقارنة.',
     twitterDescription:
       'مراجعة Loci AI 2026: ذكاء اصطناعي محلي يعمل ببساطة على iPhone و Android و iPad و Mac و Windows. الخصوصية والتسعير والإعداد والمقارنات مع Private LLM و Google AI Edge Gallery.',
     audience:
@@ -457,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android', 'Mac', 'Windows PC'],
     leadAnswerBlock:
-      '**يكون Loci الأكثر جاذبية إذا كانت أولويتك ذكاءً اصطناعياً على الجهاز بأقل قدر من العناء بدلاً من إدارة النماذج يدوياً.** يعمل على iPhone وiPad وAndroid وMac وWindows، ويختار تلقائياً نموذجاً يناسب عتادك، ويتيح لك تنزيل نماذج أخرى لاحقاً. تصف Loci AI نموذج Gemma 4 E2B/E4B بأنه أقوى استدلال متاح على الهاتف وتذكر أن سطح المكتب أصبح الآن منصة من الدرجة الأولى مع نماذج أكبر بكثير على Mac وWindows (كلا الادعاءين من المطوّر ولم تختبرهما PromptQuorum؛ انظر «من صانع الأداة»). وعلى Mac يوثّق موقع Loci أيضاً واجهة وكلاء تتيح لوكلاء البرمجة مثل Claude Code وCodex استخدام النماذج المحلية في Loci. ويمكن للمستخدمين المتقدمين أيضاً إقران هاتفهم بجهاز Mac أو PC (Loci Link) لتشغيل هذه النماذج من الهاتف. أما من يريد اختيار أنواع التكميم أو استيراد النماذج أو استخدام مكتبات نماذج أكبر، فعليه المقارنة ببدائل أكثر تقنية مثل Private LLM أو PocketPal AI.',
+      '**Loci تطبيق مجاني يشغّل الذكاء الاصطناعي على iPhone وiPad وAndroid وMac وWindows ويختار نموذجاً يناسب عتادك. بحسب Loci AI، تعمل المحادثة دون إنترنت بعد الإعداد، بينما يحتاج البحث على الويب إلى الإنترنت. راجع سياسة الخصوصية وملصقات المتاجر قبل مشاركة بيانات حساسة.**',
     quickAnswerTop: {
       en: {
         question: 'Should I use Loci for private, offline AI?',
@@ -467,10 +496,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Free, no subscription, works on 5 platforms (iPhone/iPad/Android/Mac/Windows).',
           'Per Loci AI, offline-capable after app and model download/setup (the Mac offline run was not tested).',
           'No account; chat stays on-device per Loci AI. The App Store label lists identifiers, usage data and location as linked to you.',
-          'Optional features (web search via DuckDuckGo, Windows voice input) require internet.',
+          'Optional features (web search, online speech services on Android and Windows) require internet.',
           'Quality and model selection less flexible than Private LLM or PocketPal AI.',
         ],
-        updatedDate: '2026-11-08',
+        updatedDate: '2026-12-23',
       },
       ar: {
         question: 'هل يجب أن أستخدم Loci للذكاء الاصطناعي الخاص والمحلي؟',
@@ -480,10 +509,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مجاني، لا اشتراك، يعمل على 5 منصات (iPhone/iPad/Android/Mac/Windows).',
           'بحسب Loci AI، قابل للعمل بدون إنترنت بعد تنزيل التطبيق والنموذج والإعداد (لم يُختبر التشغيل دون اتصال على Mac).',
           'لا حساب؛ تبقى المحادثات على الجهاز وفقاً لـ Loci AI. يُدرج ملصق App Store الموقع والمعرفات وبيانات الاستخدام كبيانات مرتبطة بك.',
-          'الميزات الاختيارية (البحث عن الويب عبر DuckDuckGo، إدخال الصوت على Windows) تتطلب الإنترنت.',
+          'الميزات الاختيارية (البحث عن الويب، خدمات الصوت عبر الإنترنت على Android وWindows) تتطلب الإنترنت.',
           'الجودة واختيار النموذج أقل مرونة من Private LLM أو PocketPal AI.',
         ],
-        updatedDate: '2026-11-08',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -509,12 +538,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Loci تطبيق ذكاء اصطناعي مجاني يعمل على الجهاز لأجهزة iPhone وiPad وAndroid وMac وWindows، من تطوير Loci AI, Inc.',
-          'يختار Loci تلقائياً نموذجاً يناسب عتادك، ويمكنك تنزيل نماذج أخرى لاحقاً (Gemma وQwen وLlama وPhi). وعلى أجهزة Apple يمكنه أيضاً استخدام النموذج الأساسي للنظام من Apple حيثما كان مدعوماً.',
+          'يختار Loci تلقائياً نموذجاً يناسب عتادك، ويمكنك تنزيل نماذج أخرى لاحقاً (Gemma وQwen وLlama وPhi). ولم تعد صفحات Loci الحالية تذكر النموذج الأساسي للنظام من Apple (قُرئ في 23 ديسمبر 2026)؛ تحقق في التطبيق مما إذا كان جهازك يوفره.',
           'الإعداد بسيط — لا ملفات GGUF ولا خيارات تكميم، فقط نزّل وابدأ المحادثة. يختار Loci أفضل بيئة تشغيل (llama.cpp أو MLX) لعتادك.',
           'ادعاء الخصوصية: تبقى المحادثات على الجهاز؛ والميزات الاختيارية (RAG عبر الويب، الصوت) تتطلب الإنترنت. يستند RAG عبر الويب في إجاباته إلى مصادر حية عند الاتصال، ويعود بسلاسة إلى النموذج المحلي عند عدم الاتصال.',
           'الميزات البارزة كما تصفها Loci AI: Loci Link (إقران سطح المكتب والهاتف لتشغيل نماذج قوية)، وذاكرة عامة عبر المحادثات، وإدارة حرارية، وتنزيلات في الخلفية، ومقاومة للانهيار.',
-          'بحسب Loci AI: يشغّل Mac وWindows نماذج أكبر بكثير، ولدى Loci محرك استدلال خاص به بتسريع يصل إلى 7× مقارنةً بـ llama.cpp على نماذج معينة، وتضيف حزمة الوكلاء لديه البحث على الويب وأدوات الملفات ونماذج الصور والفيديو والتحكم في المتصفح، ويتصل Loci بـ Discord وSlack وiMessage وTelegram وWhatsApp وغيرها.',
-          'موثّق على موقع Loci (اطُّلع عليه في 8 نوفمبر 2026): واجهة وكلاء على Mac مع أدوات MCP ونقطة اتصال محلية متوافقة مع OpenAI، بحيث يمكن لوكلاء البرمجة مثل Claude Code وCodex وCursor إرسال مهام إلى نماذج Loci المحلية. وهي تتطلب Apple silicon وmacOS 26.2 أو أحدث.',
+          'بحسب Loci AI: يشغّل Mac وWindows نماذج أكبر بكثير، ولدى Loci محرك استدلال خاص به بتسريع يصل إلى 7× مقارنةً بـ llama.cpp على نماذج معينة، وتضيف حزمة الوكلاء لديه البحث على الويب وأدوات الملفات ونماذج الصور والفيديو والتحكم في المتصفح، ويتصل Loci بـ Discord وSlack وiMessage وTelegram وWhatsApp وغيرها (تصف صفحة المراسلة في Loci هذه الاتصالات بأنها قادمة وتعرض قائمة انتظار؛ قُرئ في 23 ديسمبر 2026).',
+          'موثّق على موقع Loci (قُرئ في 23 ديسمبر 2026): واجهة وكلاء على Mac مع أدوات MCP ونقطة اتصال محلية متوافقة مع OpenAI، بحيث يمكن لوكلاء البرمجة مثل Claude Code وCodex وCursor إرسال مهام إلى نماذج Loci المحلية. وهي تتطلب Apple silicon وmacOS 26.2 أو أحدث.',
+          'حالة المتاجر (قُرئ في 23 ديسمبر 2026): يعرض Google Play تحديثاً بتاريخ 21 ديسمبر 2026؛ ويبلغ إصدار تطبيق iOS 1.3.45 وإصدار Mac App Store 2.1.9، وكلاهما صدر في 25 نوفمبر 2026. وبحسب [صفحة «حول»](https://askloci.ai/about/) في Loci، فإن تطبيقي Mac وWindows في مرحلة Beta.',
           'السجل الأول المؤرَّخ لدى PromptQuorum هو [اختبار عملي بتاريخ 11 نوفمبر 2026](/ar/power-local-llm/loci-ai-hands-on-test) (تطبيق Mac، ربط هاتف Android، خادم MCP)؛ ولم تُختبر نسخة Windows وتطبيقات iPhone وiPad ومحرك الاستدلال وميزات الوكلاء وتكاملات المراسلة وتشكيلة النماذج الكاملة.',
           'غير مناسب لمن يحتاج إلى معرفة ويب حية دون اتصال، أو تحكم عميق في GGUF/التكميم، أو حزم صوتية موثقة بالكامل.',
         ],
@@ -523,11 +553,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-loci',
         title: 'ما هو Loci',
         content: [
-          'Loci مساعد ذكاء اصطناعي موجّه للمستهلكين يعمل على الجهاز، ومتاح على iPhone (iOS 18.0+) وiPad (iPadOS 18.0+) وAndroid وMac وWindows؛ وتذكر صفحة App Store أيضاً visionOS 2.0+. طوّرته Loci AI, Inc.، وهو مجاني بلا اشتراك ولا إعلانات ولا حاجة إلى حساب بحسب Loci AI. تُظهر صفحة App Store على iOS الإصدار 1.3.40 الذي صدر في 5 نوفمبر 2026، وتُظهر [صفحة Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) المنفصلة الإصدار 2.0.0 الذي صدر في 29 أكتوبر 2026 (يتطلب macOS 26.2 أو أحدث)، أي أن التطبيق يُحدَّث بشكل متكرر؛ وتصنّف [صفحة تنزيل Windows](https://askloci.ai/windows/) نسخة Windows على أنها تجريبية (Beta). وشروط المطوّر موجودة في [سياسة الخصوصية](https://askloci.ai/privacy/).',
-          'بنية النموذج: يمكن لـ Loci استخدام نموذج الأساس المدمج من Apple أو التنزيل من 10+ نماذج مفتوحة المصدر منسقة، بما في ذلك Gemma و Qwen و Llama و Phi — جميعها تعمل محلياً على جهازك. هذا يعني أن الاستدلال يحدث على الجهاز بعد الإعداد وليس في السحابة.',
-          'موضع الخصوصية: الادعاء الرسمي هو "تتم معالجة المحادثة على جهازك وليست محملة. لا يوجد حساب، لا نسخة من جانب الخادم من محادثاتك، وليس التدريب على كلماتك." بحسب الموقع، تُرسل استعلامات البحث مباشرة إلى جهات خارجية عند استخدام البحث على الويب. أما ملصق الخصوصية في App Store، الذي قرأته PromptQuorum في 23 أكتوبر 2026، فهو أكثر تفصيلاً من هذا الادعاء: ففي قسم "بيانات مرتبطة بك" يُدرج الموقع والمعرفات وبيانات الاستخدام والتشخيص، وتشمل الأغراض التحليلات ووظائف التطبيق و"إعلانات المطوّر أو تسويقه". والملصق مُصرَّح به من المطوّر نفسه. وكانت نسخة سابقة من هذه المراجعة تصف البيانات بأنها غير مرتبطة بهويتك؛ أما الملصق الآن فيذكر خلاف ذلك.',
-          'تتضمن الميزات الاختيارية تحليل الصور وأسلوب الصوت والتكامل مع التقويم والتذكيرات والبحث عن الويب عبر DuckDuckGo. التحذير: يتطلب البحث عن الويب وإدخال الصوت على Windows اتصالاً بالإنترنت، مما يغير قصة "المحلي" إذا تم استخدامها.',
-          'تطبيقات المراسلة (بحسب Loci AI): أبلغ Michael Waldman شركة PromptQuorum في نوفمبر 2026 أن Loci يتصل بـ Discord وSlack وiMessage وTelegram وWhatsApp وغيرها، مع تشغيل معالجة النموذج والوكيل على جهاز Mac الخاص بك، بينما تظل طلبات الويب والرسائل تمر عبر المواقع وخدمات المراسلة التي تستخدمها.',
+          'Loci مساعد ذكاء اصطناعي موجّه للمستهلكين يعمل على الجهاز، ومتاح على iPhone (iOS 18.0+) وiPad (iPadOS 18.0+) وAndroid وMac وWindows؛ وتذكر صفحة App Store أيضاً visionOS 2.0+. طوّرته Loci AI, Inc.، وهو مجاني بلا اشتراك ولا إعلانات ولا حاجة إلى حساب بحسب Loci AI. قرأت PromptQuorum صفحات المتاجر في 23 ديسمبر 2026: تُظهر صفحة App Store على iOS («Loci: Unlimited, Private AI») الإصدار 1.3.45 الذي صدر في 25 نوفمبر 2026، وتُظهر [صفحة Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) المنفصلة («Private & Local AI: Loci») الإصدار 2.1.9 الذي صدر أيضاً في 25 نوفمبر 2026 (يتطلب macOS 26.2 أو أحدث)، وتعرض [صفحة Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) («Loci - Private, Offline AI») تحديثاً بتاريخ 21 ديسمبر 2026. وتصنّف [صفحة تنزيل Windows](https://askloci.ai/windows/) نسخة Windows على أنها تجريبية (Beta)، وتصف [صفحة «حول»](https://askloci.ai/about/) في Loci تطبيقي Mac وWindows بأنهما Beta. كما تعرض المتاجر أكثر من 100 ألف عملية تنزيل وتقييماً 4.8 نجمة من 10.7 ألف مراجعة على Google Play، و4.9 نجمة من 247 تقييماً على App Store الأمريكي؛ وهذه الأرقام تتغير يومياً. وشروط المطوّر موجودة في [سياسة الخصوصية](https://askloci.ai/privacy/).',
+          'بنية النموذج: يذكر موقع Loci نماذج Gemma وQwen وLlama وPhi ضمن النماذج القابلة للتنزيل، ويذكر وصف صفحة iOS نماذج Gemma 4 وQwen 3.5 وLlama ويقول إن Loci يقدّم فقط النماذج التي يستطيع هاتفك تشغيلها فعلاً. وبعد الإعداد يحدث الاستدلال على الجهاز وليس في السحابة. ولم يعد الموقع ولا أوصاف المتاجر التي قرأتها PromptQuorum في 23 ديسمبر 2026 تذكر النموذج الأساسي للنظام من Apple؛ تحقق في التطبيق مما إذا كان جهازك يوفره.',
+          'موضع الخصوصية: الادعاء الرسمي على موقع Loci (قُرئ في 23 ديسمبر 2026) هو، باختصار، أن المحادثة المحلية تُعالَج على جهازك ولا تُرفع؛ لا حساب، ولا نسخة من محادثاتك على الخادم، ولا تدريب على كلماتك. وشروط المطوّر موجودة في [سياسة الخصوصية](https://askloci.ai/privacy/) (بتاريخ 13 ديسمبر 2026)، وتذكر أن البحث على الويب يرسل استعلاماً مشتقاً من سؤالك والسياق ذي الصلة مباشرة إلى مزوّد البحث. أما ملصق الخصوصية في App Store الأمريكي، الذي قرأته PromptQuorum في 23 ديسمبر 2026، فهو أكثر تفصيلاً من هذا الادعاء: ففي قسم «بيانات مرتبطة بك» يُدرج الموقع التقريبي ومعرّف المستخدم ومعرّف الجهاز والتفاعل مع المنتج وبيانات الانهيار والأداء وبيانات تشخيصية أخرى، والأغراض هي الإعلان أو التسويق والتحليلات ووظائف التطبيق. والملصق مُصرَّح به من المطوّر نفسه.',
+          'تفاصيل سياسة الخصوصية (بتاريخ 13 ديسمبر 2026، قُرئ في 23 ديسمبر 2026): مع نموذج على الجهاز تبقى الأسئلة والإجابات وسجل المحادثة والمرفقات والذكريات والتعليمات المخصصة على جهازك، ما لم تستخدم ميزة تشاركها. وبحسب السياسة تكون مشاركة بيانات التشخيص مفعّلة افتراضياً في معظم الإصدارات ويمكن إيقافها، وهذا يوقف أيضاً قياس الإعلانات داخل التطبيق؛ وفي إصدار Microsoft Store تبقى معطّلة إلى أن تفعّلها. ويستخدم إصدارا Android وApp Store خدمة Google Analytics for Firebase لقياس الإعلانات، مع تعطيل معرّفات الإعلانات وتخصيص الإعلانات ودون محتوى المحادثات. ومن مزوّدي الخدمة المذكورين PostHog (التحليلات) وSupabase (التخزين) وVercel (الاستضافة) وCloudflare (Loci Link) وGoogle Cloud (المساعدات المتصلة). وتقول Loci AI إنها تحذف بيانات التشخيص بعد 12 شهراً والملاحظات بعد 90 يوماً، وتخزّن البيانات في الولايات المتحدة، وتقدّم Loci لمن بلغ 16 عاماً فأكثر فقط. ويذكر قسم «أمان البيانات» في Google Play أن التطبيق قد يشارك الموقع ونشاط التطبيق ومعرّفات الجهاز أو غيرها مع أطراف ثالثة؛ وهذه التصريحات من المطوّر نفسه.',
+          'تتضمن الميزات الاختيارية تحليل الصور وأسلوب الصوت والإملاء والتكامل مع التقويم والتذكيرات والبحث عن الويب؛ وبحسب سياسة الخصوصية يمكن لـ Loci الوصول إلى Bing وDuckDuckGo وExa وGoogle وMojeek وWikipedia وغيرها. التحذير: يتطلب البحث عن الويب اتصالاً بالإنترنت، وبحسب سياسة الخصوصية قد تعالج خدمة الصوت في النظام على Android وWindows الصوتَ عبر الإنترنت وفق إعداداتك، مما يغير قصة "المحلي" إذا تم استخدامها.',
+          'تطبيقات المراسلة (بحسب Loci AI): أبلغ Michael Waldman شركة PromptQuorum في نوفمبر 2026 أن Loci يتصل بـ Discord وSlack وiMessage وTelegram وWhatsApp وغيرها، مع تشغيل معالجة النموذج والوكيل على جهاز Mac الخاص بك، بينما تظل طلبات الويب والرسائل تمر عبر المواقع وخدمات المراسلة التي تستخدمها. وتقول [صفحة المراسلة](https://askloci.ai/chat/) في Loci (قُرئ في 23 ديسمبر 2026) إن Loci سيصل قريباً إلى iMessage وDiscord وSlack وTelegram وWhatsApp وغيرها، وتعرض قائمة انتظار؛ لذا فالتوفر غير مؤكد.',
           'واجهة الوكلاء على Mac (موثّقة لدى Loci AI): تذكر [صفحة الوكلاء في Loci](https://askloci.ai/agents) أن وكلاء البرمجة (وتسرد Claude Code وCodex وCursor وGemini CLI وAntigravity وCopilot CLI) يمكنهم استدعاء Loci عبر أدوات MCP ونقطة اتصال محلية متوافقة مع OpenAI، فتُنفَّذ مهام مختارة على نموذج محلي على جهاز Mac الخاص بك. وتسرد المتطلبات: Apple silicon وmacOS 26.2 أو أحدث وذاكرة 8 GB، وتذكر أن بعض الأدوات تحتاج إلى Loci 0.1.28 أو أحدث، وأن أجهزة Mac بمعالج Intel لا تحصل إلا على نسخة App Store دون واجهة الوكلاء، وتدرج Windows على أنه لاحقاً. وتنص الصفحة أيضاً على أن مدخلات الأدوات والنتائج المُرجَعة تدخل في محادثة وكيل البرمجة لديك وتخضع لسياسات بيانات تلك الخدمة. قرأت PromptQuorum الصفحة لكنها لم تختبر الواجهة.',
           'الميزات بحسب الموقع (بحسب المطوّر): يصف [موقع Loci](https://askloci.ai) أيضاً مكتبة مستندات لطرح أسئلة عن ملفاتك، وملاحظات اجتماعات محلية (نسخ وتلخيص للنقاط الرئيسية والقرارات والخطوات التالية)، وإملاءً محلياً، ومساعدة في الكتابة ووصف الصور، إضافة إلى اقتران مشفّر بين أجهزتك لميزة Loci Link. لم تختبر PromptQuorum هذه الميزات.',
         ],
@@ -539,14 +570,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يوفر Loci مسارين محتملين للذكاء الاصطناعي على الجهاز:',
         ],
         items: [
-          '**نموذج أساس نظام Apple** — على أجهزة Apple المدعومة (iPhone و iPad و Mac مع إصدارات iOS/macOS حديثة)، يمكن لـ Loci استخدام نموذج أساس مدمج على الجهاز يوفره Apple. هذا المسار لا يتطلب تنزيل نموذج أو احتكاك إعداد بسيط جداً وهو الأبسط على منصات Apple.',
+          '**نموذج أساس نظام Apple (غير مؤكد)** — وصفت Loci سابقاً استخدام نموذج الأساس المدمج على الجهاز من Apple على أجهزة iPhone وiPad وMac المدعومة، لكن PromptQuorum لم تجد أي ذكر له في موقع Loci أو في أوصاف المتاجر في 23 ديسمبر 2026. وإذا كان جهازك يوفره فلا حاجة إلى تنزيل نموذج؛ تحقق في التطبيق.',
           '**نماذج مفتوحة الأوزان قابلة للتنزيل** — يوصي Loci بالنموذج الأنسب لعتادك عند الإعداد الأول، ويمكنك تنزيل نماذج أخرى لاحقاً (Gemma وQwen وLlama وPhi). تذكر Loci AI أن تشكيلتها الحالية تشمل Gemma 4 E2B/E4B وQwen3.8 (بحسب المطوّر). وتتراوح ملفات النماذج بحجم الهاتف عادةً بين 1 و5 GB. بعد التنزيل يعمل الاستدلال على الجهاز؛ ولا حاجة إلى الإنترنت للمحادثة. وتُضاف النماذج الجديدة باستمرار بعد التحقق من تشغيلها على عتاد الهاتف.',
           '**مرونة بيئة التشغيل** — يختار Loci أفضل بيئة استدلال لكل نموذج وجهاز: llama.cpp لنماذج GGUF وMLX من Apple لأفضل أداء على Apple silicon. أي أن الواجهة البسيطة تخفي ضبطاً دقيقاً؛ إذ يختار التطبيق أسرع مسار لذلك النموذج على عتادك (بقياس زمن أول رمز وعدد الرموز في الثانية) بدلاً من إجبار المستخدم على فهم بيئات التشغيل.',
           '**نماذج سطح المكتب (بحسب المطوّر)** — تقول Loci AI إن Mac وWindows يشغّلان الآن نماذج أكبر بكثير مما تستطيعه الهواتف. ويستشهد موقعها بمؤشر Intelligence Index الإصدار v4.3.2 من [Artificial Analysis](https://artificialanalysis.ai) (14 أكتوبر 2026): يحقق Qwen3.8 27B على Mac نتيجة 34، متقدماً على Claude Opus 4.6 (32) وGPT-5.2 (30)، وكلتا القيمتين تصفهما Loci AI بأنهما تقديريتان. لم تتحقق PromptQuorum من هذه الأرقام بشكل مستقل، ولا تتنبأ نتيجة المؤشر بأداء النموذج في مهامك أنت.',
           '**محرك الاستدلال وحزمة الوكلاء (بحسب Loci AI)** — تقول Loci AI إنها بنت محرك الاستدلال الخاص بها Loci Inference Engine، وتذكر تسريعاً يصل إلى 7× مقارنةً بـ llama.cpp على نماذج معينة. وتقول أيضاً إن حزمة الوكلاء لديها تجمع النماذج المحلية مع استرجاع المعلومات من الويب ووكيل بحث، واستدعاء الأدوات والبرمجة (إنشاء الملفات وتحريرها والعمل مع المجلدات)، ونماذج الصور والفيديو، والتحكم المحلي في عدة نسخ منفصلة من المتصفح في وقت واحد. وعبارة «يصل إلى 7×» هي أفضل نتيجة تذكرها Loci AI، على نماذج معينة.',
         ],
         note:
-          'عتبات الجهاز/نظام التشغيل الدقيقة التي تحدد المنصات التي تحصل على دعم النموذج الأساسي من Apple والتي يجب أن تنزّل نموذجاً غير موثقة علناً. افترض أن الدعم يختلف حسب الجهاز وإصدار النظام وإصدار التطبيق والتخزين والمنطقة — ولا تتوقع سلوكاً متطابقاً على جميع أجهزتك. آخر تحقق مقابل موقع Loci وصفحات App Store بتاريخ 2026-11-08.',
+          'عتبات الجهاز/نظام التشغيل الدقيقة التي تحدد المنصات التي تحصل على دعم النموذج الأساسي من Apple والتي يجب أن تنزّل نموذجاً غير موثقة علناً. افترض أن الدعم يختلف حسب الجهاز وإصدار النظام وإصدار التطبيق والتخزين والمنطقة — ولا تتوقع سلوكاً متطابقاً على جميع أجهزتك. قرأت PromptQuorum موقع Loci وصفحات المتاجر في 23 ديسمبر 2026.',
       },
       testingNotes: {
         id: 'testing-notes',
@@ -571,7 +602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الفائدة': 'الخصوصية',
             'ما تعنيه في الاستخدام الفعلي': 'بحسب Loci AI، تتم معالجة المحادثة على جهازك (ادعاء المطور).',
-            'القيد / التحذير': 'الميزات الاختيارية (بحث الويب عبر DuckDuckGo وإدخال الصوت على Windows) تتطلب الاتصال وقد تترك آثار بيانات.',
+            'القيد / التحذير': 'الميزات الاختيارية (بحث الويب وخدمات الصوت عبر الإنترنت على Android وWindows) تتطلب الاتصال وقد تترك آثار بيانات.',
           },
           {
             'الفائدة': 'قابل للعمل بدون إنترنت بعد الإعداد',
@@ -591,7 +622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الفائدة': 'احتكاك إعداد بسيط',
             'ما تعنيه في الاستخدام الفعلي': 'اختيار ملف GGUF لا ضبط التقدير لا حسابات VRAM.',
-            'القيد / التحذير': 'اختيار النموذج منسق ومحدود (10+ نماذج). لا يمكن استيراد ملفات GGUF الخاصة بك.',
+            'القيد / التحذير': 'يذكر Loci نماذج Gemma وQwen وLlama وPhi؛ ولم تجد PromptQuorum صفحة تصف استيراد ملفات GGUF الخاصة (23 ديسمبر 2026).',
           },
           {
             'الفائدة': 'حد الأداء الجهاز هو الحد الوحيد الخاص بك',
@@ -648,7 +679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'المنصة': 'iPhone',
-            'ما يمكن توقعه': 'يعمل Loci على iOS 18.0+. يمكن استخدام نموذج أساس Apple على الجهاز أو تنزيل نموذج مدمج مفتوح المصدر (Gemma 4 E4B و Llama 3.2 3B ~2–4 GB). المحادثة وتحليل الصور وأسلوب الصوت والتكامل مع التقويم متاح.',
+            'ما يمكن توقعه': 'يعمل Loci على iOS 18.0+. ينزّل نموذجاً مدمجاً مفتوح الأوزان (Gemma 4 E4B و Llama 3.2 3B ~2–4 GB)؛ ونموذج Apple الأساسي غير مؤكد (انظر «كيف يعمل الذكاء الاصطناعي المحلي في Loci»). المحادثة وتحليل الصور وأسلوب الصوت والتكامل مع التقويم متاح. صفحة App Store مجانية وتعرض الواجهة بالإنجليزية والألمانية والإسبانية (متاجر الولايات المتحدة وألمانيا واليابان وكوريا؛ قُرئ في 23 ديسمبر 2026).',
             'ملاحظة مهمة': 'متطلب iOS 18+ يستبعد iPhone X وiPhone 8 والأقدم. حدود الجهاز/الشريحة الدقيقة لدعم نموذج أساس Apple ليست موثقة بشكل علني.',
           },
           {
@@ -658,17 +689,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'المنصة': 'Android',
-            'ما يمكن توقعه': 'متاح على Google Play. يمكن تنزيل نماذج مفتوحة الأوزان (Gemma 4 E4B وQwen وLlama 3.2 3B وPhi-4 ~2–5 GB). لا يوجد نموذج نظام مدمج معادل للنموذج الأساسي من Apple.',
+            'ما يمكن توقعه': 'متاح على Google Play. يمكن تنزيل نماذج مفتوحة الأوزان (Gemma 4 E4B وQwen وLlama 3.2 3B وPhi-4 ~2–5 GB). لا يوجد نموذج نظام مدمج معادل للنموذج الأساسي من Apple. وتعرض صفحة Google Play («Loci - Private, Offline AI») تحديثاً بتاريخ 21 ديسمبر 2026 وأكثر من 100 ألف عملية تنزيل وتقييماً 4.8 نجمة من 10.7 ألف مراجعة (قُرئ في 23 ديسمبر 2026).',
             'ملاحظة مهمة': 'الأداء تختلف على نطاق واسع عبر أجهزة Android بسبب تجزئة رقاقة و RAM وإصدار نظام التشغيل. الهواتف الذكية عالية الأداء (Snapdragon 8 سلسلة 8+ GB RAM) تتعامل مع النماذج بشكل أفضل.',
           },
           {
             'المنصة': 'Mac',
-            'ما يمكن توقعه': 'التنزيل من [askloci.ai](https://askloci.ai) أو من [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) (الإصدار 2.0.0، 29 أكتوبر 2026، يتطلب macOS 26.2 أو أحدث). يمكن استخدام النموذج الأساسي من Apple على الجهاز، أو تنزيل نماذج مفتوحة الأوزان، أو الاتصال بـ Ollama على جهاز Mac نفسه للوصول إلى مكتبة نماذج أوسع. توثّق Loci AI واجهة وكلاء لوكلاء البرمجة على Mac.',
-            'ملاحظة مهمة': 'تسرد واجهة الوكلاء Apple silicon وmacOS 26.2 أو أحدث وذاكرة 8 GB؛ وتحصل أجهزة Mac بمعالج Intel على نسخة App Store دون الواجهة. دعم نموذج أساس خاص بـ Mac غير موثق. ويمكن للمستخدمين المتقدمين تشغيل Ollama محلياً وربط النماذج بـ Loci للوصول إلى نماذج أوسع.',
+            'ما يمكن توقعه': 'التنزيل من [askloci.ai](https://askloci.ai) أو من [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) («Private & Local AI: Loci»، الإصدار 2.1.9، 25 نوفمبر 2026، يتطلب macOS 26.2 أو أحدث). ويذكر [Homebrew cask](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) الخاص بالمطوّر الإصدار 2.3.4 للتنزيل المباشر ويتطلب Apple silicon (قُرئ في 23 ديسمبر 2026). ينزّل نماذج مفتوحة الأوزان (ونموذج Apple الأساسي غير مؤكد). توثّق Loci AI واجهة وكلاء لوكلاء البرمجة على Mac.',
+            'ملاحظة مهمة': 'تسرد واجهة الوكلاء Apple silicon وmacOS 26.2 أو أحدث وذاكرة 8 GB؛ وتحصل أجهزة Mac بمعالج Intel على نسخة App Store دون الواجهة، وبحسب صفحة الوكلاء لا تحتوي نسخة App Store على واجهة برمجة للوكلاء. دعم نموذج أساس خاص بـ Mac غير موثق.',
           },
           {
             'المنصة': 'Windows',
-            'ما يمكن توقعه': 'التنزيل من [askloci.ai](https://askloci.ai/windows/)؛ وتصنّف الصفحة النسخة على أنها تجريبية (Beta) وتوفر مثبّتات x64 وARM64. يمكن تنزيل نماذج مفتوحة الأوزان (العائلات نفسها كما في Android: Gemma وQwen وLlama وPhi). إدخال الصوت يتطلب اتصالاً بالإنترنت (على عكس المنصات الأخرى). تدرج صفحة الوكلاء في Loci واجهة الوكلاء على Windows على أنها لاحقاً.',
+            'ما يمكن توقعه': 'التنزيل من [askloci.ai](https://askloci.ai/windows/)؛ وتصنّف الصفحة النسخة على أنها تجريبية (Beta) وتوفر مثبّتات x64 وARM64. يمكن تنزيل نماذج مفتوحة الأوزان (العائلات نفسها كما في Android: Gemma وQwen وLlama وPhi). بحسب موقع Loci فإن إدخال الصوت على Windows يتم عبر الإنترنت؛ وبحسب سياسة الخصوصية قد تعالج خدمة الصوت في Windows الصوتَ عبر الإنترنت وفق إعداداتك، وتُبقي نسخة Microsoft Store مشاركة بيانات التشخيص معطّلة إلى أن تفعّلها. تدرج صفحة الوكلاء في Loci واجهة الوكلاء على Windows على أنها لاحقاً.',
             'ملاحظة مهمة': 'دعم Windows هو الأقل توثيقاً من بين المنصات الخمس. تعتمد الأداء على GPU/CPU؛ تتطلب مساحة قرص كافية لتخزين النموذج (~2–5 GB).',
           },
         ],
@@ -683,9 +714,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'التطبيق': 'Loci',
             'الأفضل لـ': 'محادثة خاصة متعددة المنصات منخفضة الاحتكاك',
             'مستوى الإعداد': 'بسيط (تنزيل محادثة)',
-            'مرونة النموذج': 'مكتبة منسقة (~10 نماذج)؛ لا يمكن استيراد GGUF',
+            'مرونة النموذج': 'عائلات Gemma وQwen وLlama وPhi؛ لا صفحة لاستيراد GGUF (قُرئ في 23 ديسمبر 2026)',
             'تركيز المنصة': 'iPhone/iPad/Android/Mac/Windows (5 منصات)',
-            'القيد الرئيسي': 'اختيار النموذج محدود؛ لا استيراد GGUF؛ النماذج الصغيرة تظهر حدود الجودة على المواضيع الدقيقة',
+            'القيد الرئيسي': 'الاختيار محدود بالعائلات التي يذكرها Loci؛ لم تجد PromptQuorum استيراد GGUF؛ النماذج الصغيرة تظهر حدود الجودة على المواضيع الدقيقة',
           },
           {
             'التطبيق': 'Private LLM',
@@ -711,6 +742,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'تركيز المنصة': 'Android أولاً (iOS و macOS أيضاً مدعومة)',
             'القيد الرئيسي': 'أكثر تجريباً/تقنية؛ ليس بديلاً مباشراً لـ Loci',
           },
+          {
+            'التطبيق': 'Ollama / LM Studio',
+            'الأفضل لـ': 'اختيار نماذجك وتشغيلها على حاسوب',
+            'مستوى الإعداد': 'متوسط (تختار النماذج وتديرها بنفسك)',
+            'مرونة النموذج': 'تختار النماذج وبيئات التشغيل؛ يذكر LM Studio كلاً من MLX وllama.cpp',
+            'تركيز المنصة': 'Ollama: تنزيلات لـ macOS وLinux وWindows. LM Studio: تنزيل لـ Windows و«Bionic for iOS» في صفحته الرئيسية',
+            'القيد الرئيسي': 'كلاهما يوثّق نقاط اتصال متوافقة مع OpenAI (Ollama وLM Studio)؛ بينما يوثّق Loci نقطة واحدة لنسخة Mac للتنزيل المباشر',
+          },
+          {
+            'التطبيق': '[Locally AI](/ar/power-local-llm/locally-ai-review)',
+            'الأفضل لـ': 'محادثة مجانية دون إنترنت على iPhone وiPad عبر Apple MLX',
+            'مستوى الإعداد': 'منخفض (بلا تسجيل دخول، مع تنزيل نموذج)',
+            'مرونة النموذج': 'Llama وGemma وQwen وDeepSeek وغيرها (صفحة App Store)',
+            'تركيز المنصة': 'iPhone/iPad (Element Labs Inc، الإصدار 1.67.0، 4 نوفمبر 2026)',
+            'القيد الرئيسي': 'أجهزة Apple فقط؛ تعرض صفحته عشر لغات للتطبيق (EN وFR وDE وID وIT وJA وKO وPT وZH وES)',
+          },
         ],
       },
       whoShouldUse: {
@@ -731,11 +778,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'من لا يجب أن يستخدم Loci',
         items: [
-          '**مستخدم يتوقع استدلالاً متقدماً على الهاتف أو تكاملاً مع الويب الحي.** تواجه النماذج بحجم الهاتف سقفاً في عدد المعاملات تتجاوزه أكبر النماذج السحابية، حتى مع إدارة السياق في Loci. تقول Loci AI إن Mac وWindows يشغّلان الآن نماذج أكبر بكثير (بحسب المطوّر، ولم تختبره PromptQuorum)؛ وللتحليل عالي المخاطر أو الاستدلال المعقد متعدد الخطوات أو توليد الشيفرة أو الربط بالويب الحي، تحقق أولاً من هذا الادعاء على مهامك الخاصة. في تقديرنا، يُعدّ Loci مناسباً جداً لمهام المساعد الشخصي وكتابة المسودات والاستدلال ضمن نطاق تصميمه.',
-          '**مستخدم يحتاج إلى معرفة ويب مباشرة محلية.** لدى Loci بحث ويب اختياري عبر DuckDuckGo ولكنه يتطلب الإنترنت. النماذج المحلية ليس لديها مفهوم "اليوم" أو الأحداث الجارية.',
+          '**مستخدم يتوقع استدلالاً متقدماً على الهاتف أو تكاملاً مع الويب الحي.** تواجه النماذج بحجم الهاتف سقفاً في عدد المعاملات تتجاوزه أكبر النماذج السحابية، حتى مع إدارة السياق في Loci. تقول Loci AI إن Mac وWindows يشغّلان الآن نماذج أكبر بكثير (بحسب المطوّر، ولم تختبره PromptQuorum)؛ وللتحليل عالي المخاطر أو الاستدلال المعقد متعدد الخطوات أو توليد الشيفرة أو الربط بالويب الحي، تحقق أولاً من هذا الادعاء على مهامك الخاصة. بحسب تقدير PromptQuorum، يُعدّ Loci مناسباً جداً لمهام المساعد الشخصي وكتابة المسودات والاستدلال ضمن نطاق تصميمه.',
+          '**مستخدم يحتاج إلى معرفة ويب مباشرة محلية.** لدى Loci بحث ويب اختياري ولكنه يتطلب الإنترنت. النماذج المحلية ليس لديها مفهوم "اليوم" أو الأحداث الجارية.',
           '**مطور يريد تحكم شامل في النموذج/الاستدلال.** إذا كنت تريد معايرة التقادير المختلفة ومقارنة سرعات التوكن الثانية أو ضبط معاملات العينات فإن Private LLM أو PocketPal AI توفران عمقاً أكثر.',
-          '**مستخدم يبني مساعد صوت محلي كامل.** لدى Loci ميزة "أسلوب الصوت" لكن التنفيذ (ما إذا كان الاستدلال المحلي أو واجهات برمجية نظام Apple) ليس موثقاً بشكل علني، ولم تختبره PromptQuorum. للحصول على كومة صوت محلية المصدر كاملة اطلع على [بناء مساعد صوت محلي على هاتفك](/ar/power-local-llm/voice-assistant-local-mobile-offline) للحصول على خط أنابيب Whisper + LLM + TTS الموصى به.',
-          '**مستخدم يتعامل مع معلومات حساسة جداً.** قبل استخدام Loci للعمل الخاص/السري راجع سياسة الخصوصية الحالية وملصق التغذية الغذائية للخصوصية على App Store. يُدرج ملصق App Store الموقع والمعرفات وبيانات الاستخدام والتشخيص كبيانات مرتبطة بك، وتشمل الأغراض الإعلان/التسويق والتحليلات، لذا اقرأ السياسة الكاملة أولاً.',
+          '**مستخدم يبني مساعد صوت محلي كامل.** بحسب سياسة الخصوصية في Loci، يمكن لـ Loci تفريغ الصوت نصياً على الجهاز، وعلى Android وWindows قد تعالج خدمة الصوت في النظام الصوتَ عبر الإنترنت وفق إعداداتك. ولم تختبر PromptQuorum الصوت على iPhone أو iPad أو Android أو Windows. للحصول على كومة صوت محلية المصدر كاملة اطلع على [بناء مساعد صوت محلي على هاتفك](/ar/power-local-llm/voice-assistant-local-mobile-offline) للحصول على خط أنابيب Whisper + LLM + TTS الموصى به.',
+          '**مستخدم يتعامل مع معلومات حساسة جداً.** قبل استخدام Loci للعمل الخاص/السري راجع سياسة الخصوصية الحالية وملصق التغذية الغذائية للخصوصية على App Store. يُدرج ملصق App Store الأمريكي الموقع التقريبي والمعرفات والتفاعل مع المنتج والتشخيص كبيانات مرتبطة بك، وتشمل الأغراض الإعلان أو التسويق والتحليلات، لذا اقرأ السياسة الكاملة أولاً.',
         ],
       },
       faq: {
@@ -744,27 +791,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل يتضمن Loci نموذج ذكاء اصطناعي تلقائياً؟',
-            a: 'ليس دائماً. على أجهزة Apple المدعومة (iPhone و iPad و Mac) يمكن لـ Loci استخدام نموذج أساس Apple على الجهاز بدون خطوة إضافية. على Android و Windows أو إذا لم يكن نموذج النظام Apple متاحاً على جهازك يجب عليك تنزيل نموذج المرة الأولى التي تتحدث (Gemma أو Qwen أو Llama أو Phi — حوالي 2–4 GB اعتماداً على النموذج). بعد التنزيل لمرة واحدة يبقى النموذج على جهازك.',
+            a: 'ليس دائماً. توقّع أن تنزّل نموذجاً عند أول محادثة. ولم تعد صفحات Loci الحالية تذكر النموذج الأساسي للنظام من Apple على iPhone وiPad وMac (قُرئ في 23 ديسمبر 2026)، لذا تحقق في التطبيق مما إذا كان جهازك يوفره. وعلى Android وWindows يجب تنزيل نموذج عند أول محادثة (Gemma أو Qwen أو Llama أو Phi — حوالي 2–4 GB اعتماداً على النموذج). بعد التنزيل لمرة واحدة يبقى النموذج على جهازك.',
           },
           {
             q: 'هل Loci خاص تماماً؟',
-            a: 'الادعاء الرسمي لـ Loci هو "تتم معالجة المحادثة على جهازك وليست محملة." ومع ذلك: (1) الميزات الاختيارية مثل بحث الويب عبر DuckDuckGo وإدخال الصوت على Windows تتطلب الإنترنت وقد تنشئ آثار بيانات؛ (2) يُدرج ملصق الخصوصية في App Store الموقع والمعرفات وبيانات الاستخدام والتشخيص ضمن "بيانات مرتبطة بك"، وتشمل الأغراض المعلنة التحليلات ووظائف التطبيق وإعلانات المطوّر أو تسويقه (تصريح ذاتي من المطوّر)؛ (3) تحديثات التطبيق وتنزيلات النموذج تتطلب الإنترنت؛ (4) عندما يستخدم وكيل برمجة أو مساعد متصل Loci، تدخل المدخلات والنتائج في محادثة تلك الخدمة وتخضع لسياسة بياناتها، وتذكر سياسة الخصوصية (المحدّثة في 5 نوفمبر 2026) أن النتائج الخاصة بالمساعدات المتصلة على Mac تمر عبر خدمة اتصال تحتفظ بها مدة لا تتجاوز ساعة، وأن مشاركة بيانات التشخيص مفعّلة افتراضياً في معظم الإصدارات ما لم تعطّلها. لمزيد من الطمأنينة بشأن الخصوصية تحقق من سياسة الخصوصية الحالية وعطّل الميزات الاختيارية عبر الإنترنت إذا كانت الخصوصية حرجة.',
+            a: 'الادعاء الرسمي لـ Loci هو، باختصار، أن المحادثة المحلية تُعالَج على جهازك ولا تُرفع. ومع ذلك: (1) الميزات الاختيارية مثل بحث الويب وخدمات الصوت عبر الإنترنت على Android وWindows تتطلب الإنترنت وقد تنشئ آثار بيانات؛ (2) يُدرج ملصق الخصوصية في App Store الأمريكي الموقع التقريبي والمعرفات والتفاعل مع المنتج والتشخيص ضمن "بيانات مرتبطة بك"، وتشمل الأغراض المعلنة التحليلات ووظائف التطبيق والإعلان أو التسويق (تصريح ذاتي من المطوّر)؛ (3) تحديثات التطبيق وتنزيلات النموذج تتطلب الإنترنت؛ (4) عندما يستخدم وكيل برمجة أو مساعد متصل Loci، تدخل المدخلات والنتائج في محادثة تلك الخدمة وتخضع لسياسة بياناتها، وتذكر سياسة الخصوصية (بتاريخ 13 ديسمبر 2026) أن النتائج الخاصة بالمساعدات المتصلة على Mac تمر عبر خدمة اتصال تحتفظ بها مدة لا تتجاوز ساعة، وأن مشاركة بيانات التشخيص مفعّلة افتراضياً في معظم الإصدارات ما لم تعطّلها. لمزيد من الطمأنينة بشأن الخصوصية تحقق من سياسة الخصوصية الحالية وعطّل الميزات الاختيارية عبر الإنترنت إذا كانت الخصوصية حرجة.',
+          },
+          {
+            q: 'هل Loci AI آمن؟',
+            a: 'لم تُجرِ PromptQuorum تدقيقاً لـ Loci ولم تجد مراجعة أمنية مستقلة (بحث في 23 ديسمبر 2026). وبحسب سياسة الخصوصية (13 ديسمبر 2026) تبقى المحادثات مع نموذج على الجهاز على جهازك، وتكون مشاركة بيانات التشخيص مفعّلة افتراضياً في معظم الإصدارات لكن يمكن إيقافها. ويُدرج ملصق App Store الأمريكي معرّفات وبيانات تشخيص مرتبطة بك. اقرأ الاثنين قبل إدخال محتوى حساس.',
           },
           {
             q: 'هل يمكنني استخدام Loci بدون WiFi؟',
-            a: 'نعم للمحادثة، بحسب Loci AI: بعد تثبيت التطبيق والنموذج لا يحتاج الاستدلال على الجهاز إلى اتصال بالإنترنت. وفي ملاحظات PromptQuorum على الهاتف في أغسطس بقيت المحادثة مستجيبة في وضع الطائرة (انطباع فقط؛ لم يُسجَّل الجهاز ولا الإصدارات). ومع ذلك يتطلب البحث عن الويب وإدخال الصوت على Windows وتنزيلات النموذج وتحديثات التطبيق وأي ميزات متصلة بالسحابة الإنترنت. إذا قمت بتمكين بحث ويب DuckDuckGo واستخدامه فستحتاج هذه الميزة إلى الاتصال.',
+            a: 'نعم للمحادثة، بحسب Loci AI: بعد تثبيت التطبيق والنموذج لا يحتاج الاستدلال على الجهاز إلى اتصال بالإنترنت. وفي ملاحظات PromptQuorum على الهاتف في أغسطس بقيت المحادثة مستجيبة في وضع الطائرة (انطباع فقط؛ لم يُسجَّل الجهاز ولا الإصدارات). ومع ذلك يتطلب البحث عن الويب وخدمات الصوت عبر الإنترنت على Android وWindows وتنزيلات النموذج وتحديثات التطبيق وأي ميزات متصلة بالسحابة الإنترنت. إذا قمت بتمكين البحث على الويب واستخدامه فستحتاج هذه الميزة إلى الاتصال.',
           },
           {
             q: 'هل يعمل Loci على الهواتف الأقدم؟',
-            a: 'iOS: يتطلب Loci iOS 18.0+ وهو يستبعد iPhone X وiPhone 8 والأقدم. Android: يعمل Loci على معظم هواتف Android الحديثة (لم يحدد المطور أدنى إصدار نظام تشغيل) ولكن الأداء تعتمد على RAM المتاح والنموذج المحدد. Mac: يتطلب إصدار macOS حديث يدعم نموذج أساس النظام. Windows: يعمل بشكل عام على أجهزة Windows 10/11 الحديثة مع مساحة قرص كافية للنموذج.',
+            a: 'iOS: يتطلب Loci iOS 18.0+ وهو يستبعد iPhone X وiPhone 8 والأقدم. Android: يعمل Loci على معظم هواتف Android الحديثة (لم يحدد المطور أدنى إصدار نظام تشغيل) ولكن الأداء تعتمد على RAM المتاح والنموذج المحدد. Mac: تتطلب صفحة Mac App Store نظام macOS 26.2 أو أحدث، ويتطلب Homebrew cask الخاص بالتنزيل المباشر Apple silicon ونظام macOS 26 (Tahoe). Windows: يعمل بشكل عام على أجهزة Windows 10/11 الحديثة مع مساحة قرص كافية للنموذج.',
           },
           {
             q: 'هل يمكنني استيراد نماذجي الخاصة (ملفات GGUF) إلى Loci؟',
-            a: 'لا. يحدك Loci لمكتبته المنسقة من ~10 نماذج (Gemma و Qwen و Llama و Phi إلخ). إذا كنت تريد استيراد ملفات GGUF مخصصة من Hugging Face أو أي مكان آخر فإن Private LLM أو PocketPal AI خيارات أفضل.',
+            a: 'لم تجد PromptQuorum في askloci.ai صفحة تصف استيراد ملفات GGUF الخاصة في 23 ديسمبر 2026؛ وتذكر صفحات Loci نماذج Gemma وQwen وLlama وPhi. إذا كنت تريد استيراد ملفات GGUF مخصصة من Hugging Face أو أي مكان آخر فقارن بين PocketPal AI وPrivate LLM في الجدول أعلاه.',
           },
           {
             q: 'ما الفرق بين Loci و Private LLM؟',
-            a: 'Loci: مجاني 5 منصات (iPhone/iPad/Android/Mac/Windows) مكتبة ~10 نماذج منسقة إعداد بسيط. Private LLM: iPhone/iPad/Mac (راجع صفحة المتجر للمنصات الأخرى) شراء لمرة واحدة 140+ نماذج تقدير/مرونة أكثر تكوين أكثر. Private LLM لمستخدمي Apple الذين يريدون التحكم الأقصى في النموذج؛ Loci لمستخدمي من يريدون البساطة عبر المنصات.',
+            a: 'Loci: مجاني 5 منصات (iPhone/iPad/Android/Mac/Windows) قائمة نماذج يختار منها Loci (Gemma وQwen وLlama وPhi) إعداد بسيط. Private LLM: iPhone/iPad/Mac (راجع صفحة المتجر للمنصات الأخرى) شراء لمرة واحدة 140+ نماذج تقدير/مرونة أكثر تكوين أكثر. Private LLM لمستخدمي Apple الذين يريدون التحكم الأقصى في النموذج؛ Loci لمستخدمي من يريدون البساطة عبر المنصات.',
           },
           {
             q: 'هل يمكن لـ Loci استبدال ChatGPT أو Claude؟',
@@ -776,7 +827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل لدى Loci واجهة برمجة تطبيقات (API)؟',
-            a: 'على Mac، نعم. توثّق صفحة الوكلاء في Loci واجهة وكلاء مع أدوات MCP ونقطة اتصال محلية متوافقة مع OpenAI، بحيث يمكن لوكلاء البرمجة مثل Claude Code وCodex إرسال مهام مختارة إلى نماذج Loci المحلية؛ وتذكر Apple silicon وmacOS 26.2 أو أحدث، وWindows على أنه لاحقاً. أما تطبيقات الهاتف ونسخة Windows فلا توثّق واجهة برمجة عامة. وتقول Loci AI أيضاً إن Loci يتصل بتطبيقات المراسلة مثل iMessage وTelegram وDiscord وSlack وWhatsApp. وإذا كنت بحاجة إلى نقطة اتصال محلية متوافقة مع OpenAI اليوم على أي منصة فإن Ollama وLM Studio توفّران ذلك.',
+            a: 'على Mac، نعم. توثّق صفحة الوكلاء في Loci واجهة وكلاء مع أدوات MCP ونقطة اتصال محلية متوافقة مع OpenAI، بحيث يمكن لوكلاء البرمجة مثل Claude Code وCodex إرسال مهام مختارة إلى نماذج Loci المحلية؛ وتذكر Apple silicon وmacOS 26.2 أو أحدث، وWindows على أنه لاحقاً. أما تطبيقات الهاتف ونسخة Windows فلا توثّق واجهة برمجة عامة. وتقول Loci AI أيضاً إن Loci يتصل بتطبيقات المراسلة مثل iMessage وTelegram وDiscord وSlack وWhatsApp. وتصف صفحة المراسلة في Loci (قُرئ في 23 ديسمبر 2026) هذه الاتصالات بأنها قادمة مع قائمة انتظار، وبحسب صفحة الوكلاء لا تحتوي نسخة App Store على واجهة برمجة للوكلاء. وإذا كنت بحاجة إلى نقطة اتصال محلية متوافقة مع OpenAI على منصات أخرى فإن وثائق [Ollama](https://docs.ollama.com/api/openai-compatibility) و[LM Studio](https://lmstudio.ai/docs/developer/openai-compat) تذكر كلتاهما نقاط اتصال متوافقة مع OpenAI (قُرئ في 23 ديسمبر 2026).',
           },
           {
             q: 'ما هو Loci Inference Engine؟',
@@ -784,7 +835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل "Loci Private AI" هو نفسه Loci من askloci.ai؟',
-            a: 'نعم. يظهر التطبيق في App Store باسم "Loci - Private, Local AI" وتطوّره Loci AI, Inc.؛ وموقعه [askloci.ai](https://askloci.ai). وهناك مشاريع أخرى غير مرتبطة تستخدم اسم Loci أيضاً، مثل أداة ذاكرة محلية لوكلاء الذكاء الاصطناعي، لذا تحقق من اسم المطوّر والنطاق قبل التثبيت.',
+            a: 'نعم. يظهر تطبيق iOS في App Store باسم «Loci: Unlimited, Private AI» وتطبيق Mac باسم «Private & Local AI: Loci» وتطبيق Android باسم «Loci - Private, Offline AI» (قُرئ في 23 ديسمبر 2026)؛ وجميعها من تطوير Loci AI, Inc. وموقعها [askloci.ai](https://askloci.ai). وهناك مشاريع أخرى غير مرتبطة تستخدم اسم Loci أيضاً، مثل أداة ذاكرة محلية لوكلاء الذكاء الاصطناعي، لذا تحقق من اسم المطوّر والنطاق قبل التثبيت.',
           },
           {
             q: 'هل يستطيع Loci الإجابة عن أسئلة حول مستنداتي أو نسخ الاجتماعات؟',
@@ -807,26 +858,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم',
         content:
-          'يكون Loci الأكثر جاذبية إذا كانت أولويتك ذكاءً اصطناعياً على الجهاز بأقل قدر من العناء بدلاً من أقصى تحكم في النماذج. تبرز عدة ميزات: الاختيار التلقائي للنموذج لعتادك؛ وLoci Link (ربط سطح المكتب بالهاتف لتشغيل نماذج قوية من هاتفك عبر Mac أو PC متصل)؛ والذاكرة العامة عبر المحادثات وتبديل النماذج؛ والإدارة الحرارية للجلسات الطويلة؛ واستقرار التطبيق الذي تعزوه Loci AI إلى معالجتها لذاكرة نظام التشغيل. وفي ملاحظات PromptQuorum على الهاتف في أغسطس، وصف المختبِر كانطباعات أن تنزيل نموذج مدمج اكتمل دون مشكلات ظاهرة، وأن المحادثة دون اتصال بقيت مستجيبة في وضع الطائرة، وأن التطبيق، بحسب تجربته، انهار أقل من تطبيقات LLM المحلية المنافسة؛ ولم يُسجَّل الجهاز ولا إصدارات نظام التشغيل والتطبيق، لذا فهذه انطباعات وليست قياسات. كما أن تنفيذ RAG عبر الويب مميز: عند الاتصال تستند الإجابات إلى مصادر حية، وعند عدم الاتصال يعود إلى المعرفة المحلية — وأنت تتحكم في هذا السلوك من الإعدادات. لمن يريد محادثة خاصة دون اتصال وبلا عناء تقني في إدارة النماذج، يُعدّ Loci في تقديرنا خياراً مناسباً جداً. ولمن يريد تحكماً متقدماً في النماذج ومرونة في التكميم، يقدّم Private LLM (لأجهزة Apple) وPocketPal AI عمقاً أكبر؛ ولمستخدمي Android الذين يستكشفون خيارات تجريبية على الجهاز، يقدّم Google AI Edge Gallery اكتشافاً إضافياً للنماذج. ما تغيّر منذ أغسطس، بحسب Loci AI: سطح المكتب منصةً من الدرجة الأولى بنماذج أكبر، ونتيجة اختبار أداء لـ Qwen3.8 27B على Mac، ومحرك Loci Inference Engine (أسرع بما يصل إلى 7× من llama.cpp على نماذج معينة)، وحزمة وكلاء مع بحث على الويب واستدعاء الأدوات ونماذج الصور والفيديو والتحكم في المتصفح، واتصالات مع تطبيقات المراسلة. كما أن واجهة وكلاء على Mac تتيح لوكلاء البرمجة استخدام نماذج Loci المحلية موثّقة على موقع Loci. التقييم الصريح: وجد المختبِر أن Loci بسيط الاستخدام على الهاتف؛ واستقراره واتساقه بين المنصات يستندان إلى انطباعاته وإلى أقوال Loci AI لا إلى قياسات؛ أما ميزات سطح المكتب والوكلاء فتُعرض هنا كما تقدمها Loci AI، وقد غطّى اختبار PromptQuorum الخاص تطبيق Mac واتصال هاتف Android (11 نوفمبر)، وفي ملاحظات أغسطس الهاتف.',
+          'يكون Loci الأكثر جاذبية إذا كانت أولويتك ذكاءً اصطناعياً على الجهاز بأقل قدر من العناء بدلاً من أقصى تحكم في النماذج. تبرز عدة ميزات: الاختيار التلقائي للنموذج لعتادك؛ وLoci Link (ربط سطح المكتب بالهاتف لتشغيل نماذج قوية من هاتفك عبر Mac أو PC متصل)؛ والذاكرة العامة عبر المحادثات وتبديل النماذج؛ والإدارة الحرارية للجلسات الطويلة؛ واستقرار التطبيق الذي تعزوه Loci AI إلى معالجتها لذاكرة نظام التشغيل. وفي ملاحظات PromptQuorum على الهاتف في أغسطس، وصف المختبِر كانطباعات أن تنزيل نموذج مدمج اكتمل دون مشكلات ظاهرة، وأن المحادثة دون اتصال بقيت مستجيبة في وضع الطائرة، وأن التطبيق، بحسب تجربته، انهار أقل من تطبيقات LLM المحلية المنافسة؛ ولم يُسجَّل الجهاز ولا إصدارات نظام التشغيل والتطبيق، لذا فهذه انطباعات وليست قياسات. كما أن تنفيذ RAG عبر الويب مميز: عند الاتصال تستند الإجابات إلى مصادر حية، وعند عدم الاتصال يعود إلى المعرفة المحلية — وأنت تتحكم في هذا السلوك من الإعدادات. لمن يريد محادثة خاصة دون اتصال وبلا عناء تقني في إدارة النماذج، يُعدّ Loci بحسب تقدير PromptQuorum خياراً مناسباً جداً. ولمن يريد تحكماً متقدماً في النماذج ومرونة في التكميم، يقدّم Private LLM (لأجهزة Apple) وPocketPal AI عمقاً أكبر؛ ولمستخدمي Android الذين يستكشفون خيارات تجريبية على الجهاز، يقدّم Google AI Edge Gallery اكتشافاً إضافياً للنماذج. ما تغيّر منذ أغسطس، بحسب Loci AI: سطح المكتب منصةً من الدرجة الأولى بنماذج أكبر، ونتيجة اختبار أداء لـ Qwen3.8 27B على Mac، ومحرك Loci Inference Engine (أسرع بما يصل إلى 7× من llama.cpp على نماذج معينة)، وحزمة وكلاء مع بحث على الويب واستدعاء الأدوات ونماذج الصور والفيديو والتحكم في المتصفح، واتصالات مع تطبيقات المراسلة (تصفها صفحة المراسلة في Loci بأنها قادمة مع قائمة انتظار). كما أن واجهة وكلاء على Mac تتيح لوكلاء البرمجة استخدام نماذج Loci المحلية موثّقة على موقع Loci. باختصار: وجد المختبِر أن Loci بسيط الاستخدام على الهاتف؛ واستقراره واتساقه بين المنصات يستندان إلى انطباعاته وإلى أقوال Loci AI لا إلى قياسات؛ أما ميزات سطح المكتب والوكلاء فتُعرض هنا كما تقدمها Loci AI، وقد غطّى اختبار PromptQuorum الخاص تطبيق Mac واتصال هاتف Android (11 نوفمبر)، وفي ملاحظات أغسطس الهاتف.',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[موقع Loci الرسمي](https://askloci.ai) — نظرة عامة على المنتج، وتنزيلات المنصات، والأسئلة الشائعة حول اختيار النموذج، وادعاء اختبار الأداء المذكور أعلاه (اطُّلع عليه في 23 أكتوبر 2026).',
+          '[موقع Loci الرسمي](https://askloci.ai) — نظرة عامة على المنتج، وتنزيلات المنصات، والأسئلة الشائعة حول اختيار النموذج، وادعاء اختبار الأداء المذكور أعلاه (قُرئ في 23 ديسمبر 2026).',
           '[صفحة تنزيل Loci لنظام Windows](https://askloci.ai/windows/) — وسم Beta، ونسختا x64 وARM64.',
-          '[صفحة الوكلاء في Loci](https://askloci.ai/agents) — واجهة الوكلاء على Mac، ووكلاء البرمجة المدعومون، والمتطلبات، وملاحظات التعامل مع البيانات (اطُّلع عليها في 8 نوفمبر 2026).',
-          '[صفحة المراسلة في Loci](https://askloci.ai/chat/) — تكاملات تطبيقات المراسلة (اطُّلع عليها في 8 نوفمبر 2026).',
+          '[صفحة الوكلاء في Loci](https://askloci.ai/agents) — واجهة الوكلاء على Mac، ووكلاء البرمجة المدعومون، والمتطلبات، وملاحظات التعامل مع البيانات (قُرئ في 23 ديسمبر 2026).',
+          '[صفحة المراسلة في Loci](https://askloci.ai/chat/) — تكاملات تطبيقات المراسلة، موصوفة بأنها قادمة مع قائمة انتظار (قُرئ في 23 ديسمبر 2026).',
           '[منهجية السرعة في Loci](https://askloci.ai/speed/research/) — كيف تُجمع ملاحظات السرعة لدى Loci وما لا تثبته.',
-          '[Loci على Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — صفحة Mac، الإصدار 2.0.0 (29 أكتوبر 2026)، يتطلب macOS 26.2 أو أحدث.',
-          '[سياسة خصوصية Loci](https://askloci.ai/privacy/) — شروط الخصوصية لدى المطوّر.',
-          '[Loci على App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — التوفر على iOS، وسجل الإصدارات (1.3.40، 5 نوفمبر 2026)، وملصق الخصوصية، والحد الأدنى لمتطلبات النظام.',
-          '[Loci على Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) — التوفر على Android.',
+          '[Loci على Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — صفحة Mac، الإصدار 2.1.9 (25 نوفمبر 2026)، يتطلب macOS 26.2 أو أحدث (قُرئ في 23 ديسمبر 2026).',
+          '[سياسة خصوصية Loci](https://askloci.ai/privacy/) — شروط الخصوصية لدى المطوّر (بتاريخ 13 ديسمبر 2026، قُرئ في 23 ديسمبر 2026).',
+          '[Loci على App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — التوفر على iOS، وسجل الإصدارات (1.3.45، 25 نوفمبر 2026)، وملصق الخصوصية، والحد الأدنى لمتطلبات النظام (قُرئ في 23 ديسمبر 2026).',
+          '[Loci على Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) — التوفر على Android، وتاريخ التحديث (21 ديسمبر 2026)، وعدد التنزيلات والتقييم، وقسم «أمان البيانات» (قُرئ في 23 ديسمبر 2026).',
           '[Artificial Analysis](https://artificialanalysis.ai) — ناشر مؤشر Intelligence Index الذي تستشهد به Loci AI؛ ولم تتحقق PromptQuorum من النتائج بشكل مستقل.',
           '[Google AI Edge Gallery على GitHub](https://github.com/google-ai-edge/gallery) — قائمة الميزات، والنماذج المدعومة، والتوفر عبر المنصات.',
           '[مقال إعلان Google AI Edge Gallery](https://developers.googleblog.com/google-ai-edge-gallery-now-with-audio-and-on-google-play/) — إعلان 9 سبتمبر 2025 عن دعم الصوت والتوفر على Google Play.',
           '[موقع Private LLM الرسمي](https://privatellm.app/en) — الأسعار، وادعاءات الخصوصية، وتكامل الاختصارات، ودعم المنصات.',
           '[مكتبة نماذج Private LLM](https://privatellm.app/models) — النماذج المتاحة وصيغ التكميم.',
+          '[صفحة «حول» في Loci](https://askloci.ai/about/) — الناشر والمنصات وحالة Beta لنظامي Mac وWindows (قُرئ في 23 ديسمبر 2026).',
+          '[Homebrew cask الخاص بـ Loci](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) — إصدار التنزيل المباشر لنظام Mac ومتطلباته (قُرئ في 23 ديسمبر 2026).',
+          '[صفحة تنزيل Ollama](https://ollama.com/download) و[توافق Ollama مع OpenAI](https://docs.ollama.com/api/openai-compatibility) — المنصات ونقطة الاتصال المحلية المتوافقة مع OpenAI (قُرئ في 23 ديسمبر 2026).',
+          '[LM Studio](https://lmstudio.ai) و[توافق LM Studio مع OpenAI](https://lmstudio.ai/docs/developer/openai-compat) — بيئة التشغيل وإعلان تطبيق iOS ونقطة الاتصال المحلية المتوافقة مع OpenAI (قُرئ في 23 ديسمبر 2026).',
+          '[Locally AI على App Store](https://apps.apple.com/us/app/id6741426692) — الإصدار والناشر ولغات التطبيق (قُرئ في 23 ديسمبر 2026).',
         ],
       },
       relatedReading: {
@@ -839,6 +895,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[تشغيل Llm محلي على جهازك اللوحي: iPad و Android (2026)](/ar/power-local-llm/run-ai-on-tablet-ipad-android) — دليل يركز على الجهاز للاستدلال على الجهاز والاستدلال البعيد على الأجهزة اللوحية.',
           '[أفضل نماذج Llm محمولة في 2026: Phi-4 Mini مقابل Gemma 4 مقابل SmolLM](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — مرافق طبقة النموذج؛ المعايير والمقايضات الجودة على الهاتف المحمول.',
           '[بناء مساعد صوت محلي على هاتفك: Whisper + Llm محلي (لا سحابة)](/ar/power-local-llm/voice-assistant-local-mobile-offline) — خط أنابيب صوت محلي كامل (STT + LLM + TTS) مع البيانات الكامنة والبطارية المقاسة.',
+          '[مراجعة Locally AI: نماذج لغوية خاصة تعمل دون اتصال على iPhone وiPad وMac](/ar/power-local-llm/locally-ai-review) — بديل مجاني لأجهزة Apple فقط.',
+          '[Ollama مقابل LM Studio 2026: CLI مقابل GUI — السرعة وAPI والخصوصية والإعداد](/ar/local-llms/ollama-vs-lm-studio) — مقارنة بين أداتين لتشغيل النماذج على سطح المكتب.',
           '[دليل برمجيات Llm المحلي 2026](/ar/directory) — دليل تطبيقات وأدوات شامل لجميع المنصات.',
         ],
       },
@@ -848,8 +906,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-22',
-    dateModified: '2026-11-18',
-    next_refresh_due: '2027-05-08',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/loci-ai-review-hero-de.webp',
     title: 'Loci AI Review (2026): Private Offline-KI für iPhone, Android, iPad, Mac und Windows',
@@ -857,7 +915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Loci, entwickelt von Loci AI, Inc., ist darauf ausgelegt, lokale KI wie einen normalen Assistenten wirken zu lassen, anstatt als Modell-Management-Projekt. Es läuft auf iPhone, iPad, Android, Mac und Windows, kann nach der Einrichtung offline arbeiten und positioniert sich als datenschutzorientierte Alternative zu Cloud-KI-Services. Die App wählt automatisch die beste Inferenz-Laufzeit (llama.cpp oder MLX) für jedes Modell auf Ihrer Hardware aus, implementiert Thermal Management zur Stabilisierung Ihres Telefons, synchronisiert Speicher über Gespräche hinweg und kann sich mit einem Desktop verbinden, um stärkere Modelle zu nutzen. Die praktische Frage lautet nicht, ob lokale Inferenz möglich ist — sondern ob Loci Ihnen genügend Qualität und Kontrolle bietet, ohne die Modell-Downloads, Speichernutzung und technische Konfiguration (manuelles Auswählen von GGUF-Dateien, Quantisierungs-Tuning, VRAM-Berechnungen) zu erfordern, die fortgeschrittenere Tools verlangen.',
     metaDescription:
-      'Loci AI Review: kostenlose private KI-App für iPhone, Android, iPad, Mac und Windows. Offline-Nutzung, Datenschutzlabel, Vergleich mit Private LLM.',
+      'Ist Loci AI sicher? Review der kostenlosen Offline-KI-App für iPhone, Android, iPad, Mac und Windows: Datenschutzerklärung, Store-Labels und Vergleich.',
     twitterDescription:
       'Loci AI Review 2026: Offline-KI, die einfach auf iPhone, Android, iPad, Mac und Windows funktioniert. Datenschutz, Preisgestaltung, Einrichtung und Vergleiche mit Private LLM und Google AI Edge Gallery.',
     audience:
@@ -882,7 +940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android', 'Mac', 'Windows PC'],
     leadAnswerBlock:
-      '**Loci ist am überzeugendsten, wenn Ihre Priorität reibungslose, lokale KI statt manueller Modellverwaltung ist.** Die App läuft auf iPhone, iPad, Android, Mac und Windows, wählt automatisch ein zu Ihrer Hardware passendes Modell und lässt Sie anschließend weitere Modelle herunterladen. Loci AI bezeichnet Gemma 4 E2B/E4B als das stärkste Reasoning auf einem Smartphone und gibt an, der Desktop sei jetzt eine vollwertige Plattform mit deutlich größeren Modellen auf Mac und Windows (beide Aussagen stammen vom Hersteller und wurden von PromptQuorum nicht getestet; siehe „Vom Entwickler“). Auf dem Mac dokumentiert die Loci-Website außerdem eine Agent-Schnittstelle, über die Coding-Agenten wie Claude Code und Codex die lokalen Modelle von Loci nutzen können. Fortgeschrittene Nutzer können ihr Smartphone außerdem mit einem Mac oder PC koppeln (Loci Link), um diese Modelle vom Handy aus zu nutzen. Wer Quantisierungen auswählen, eigene Modelle importieren oder größere Modellbibliotheken nutzen möchte, sollte technischere Alternativen wie Private LLM oder PocketPal AI vergleichen.',
+      '**Loci ist eine kostenlose App, die KI auf iPhone, iPad, Android, Mac und Windows ausführt und ein zu Ihrer Hardware passendes Modell wählt. Laut Loci AI funktioniert der Chat nach der Einrichtung offline; die Websuche braucht Internet. Prüfen Sie Datenschutzerklärung und Store-Labels, bevor Sie sensible Daten eingeben.**',
     quickAnswerTop: {
       de: {
         question: 'Sollte ich Loci für private, offline KI nutzen?',
@@ -892,10 +950,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Kostenlos, kein Abonnement, funktioniert auf 5 Plattformen (iPhone/iPad/Android/Mac/Windows).',
           'Laut Loci AI offline-fähig nach App- und Modell-Download/Einrichtung (der Offline-Betrieb auf dem Mac wurde nicht getestet).',
           'Kein Konto; Gespräche bleiben laut Loci AI auf dem Gerät. Das App-Store-Label führt Location, Identifiers und Usage Data als mit Ihnen verknüpft auf.',
-          'Optionale Funktionen (Web-Suche via DuckDuckGo, Windows-Spracheingabe) erfordern Internet.',
+          'Optionale Funktionen (Web-Suche, Online-Sprachdienste unter Android und Windows) erfordern Internet.',
           'Qualität und Modellauswahl weniger flexibel als Private LLM oder PocketPal AI.',
         ],
-        updatedDate: '2026-11-08',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -921,12 +979,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Loci ist eine kostenlose KI-App für iPhone, iPad, Android, Mac und Windows, die auf dem Gerät läuft, entwickelt von Loci AI, Inc.',
-          'Loci wählt automatisch ein zu Ihrer Hardware passendes Modell; weitere können Sie anschließend herunterladen (Gemma, Qwen, Llama, Phi). Auf Apple-Geräten kann es zusätzlich Apples System-Foundation-Modell nutzen, sofern unterstützt.',
+          'Loci wählt automatisch ein zu Ihrer Hardware passendes Modell; weitere können Sie anschließend herunterladen (Gemma, Qwen, Llama, Phi). Die aktuellen Seiten von Loci erwähnen Apples System-Foundation-Modell nicht mehr (gelesen am 23. Dezember 2026); prüfen Sie in der App, ob Ihr Gerät es anbietet.',
           'Minimaler Einrichtungsaufwand – keine GGUF-Dateien, keine Quantisierungsauswahl, einfach herunterladen und chatten. Loci wählt die beste Laufzeitumgebung (llama.cpp oder MLX) für Ihre Hardware.',
           'Datenschutzangabe: Gespräche bleiben auf dem Gerät; optionale Funktionen (Web-RAG, Sprache) benötigen Internet. Web-RAG stützt Antworten online auf Live-Quellen und fällt offline sauber auf das lokale Modell zurück.',
           'Herausragende Funktionen laut Loci AI: Loci Link (Desktop-/Handy-Kopplung für leistungsstarke Modelle), globaler Speicher über Gespräche hinweg, Thermal Management, Hintergrund-Downloads und Absturzsicherheit.',
-          'Laut Loci AI: Mac und Windows führen deutlich größere Modelle aus, Loci hat eine eigene Inferenz-Engine mit Beschleunigungen von bis zu 7× gegenüber llama.cpp bei bestimmten Modellen, der Agent-Harness ergänzt Web-Recherche, Datei-Werkzeuge, Bild- und Videomodelle sowie Browsersteuerung, und Loci verbindet sich mit Discord, Slack, iMessage, Telegram, WhatsApp und weiteren Diensten.',
-          'Auf der Loci-Website dokumentiert (gelesen am 8. November 2026): eine Agent-Schnittstelle für den Mac mit MCP-Tools und einem lokalen OpenAI-kompatiblen Endpunkt, sodass Coding-Agenten wie Claude Code, Codex und Cursor Aufgaben an die lokalen Modelle von Loci senden können. Voraussetzung sind Apple silicon und macOS 26.2 oder neuer.',
+          'Laut Loci AI: Mac und Windows führen deutlich größere Modelle aus, Loci hat eine eigene Inferenz-Engine mit Beschleunigungen von bis zu 7× gegenüber llama.cpp bei bestimmten Modellen, der Agent-Harness ergänzt Web-Recherche, Datei-Werkzeuge, Bild- und Videomodelle sowie Browsersteuerung, und Loci verbindet sich mit Discord, Slack, iMessage, Telegram, WhatsApp und weiteren Diensten (die Messaging-Seite von Loci beschreibt diese Verbindungen am 23. Dezember 2026 als kommend und bietet eine Warteliste an).',
+          'Auf der Loci-Website dokumentiert (gelesen am 23. Dezember 2026): eine Agent-Schnittstelle für den Mac mit MCP-Tools und einem lokalen OpenAI-kompatiblen Endpunkt, sodass Coding-Agenten wie Claude Code, Codex und Cursor Aufgaben an die lokalen Modelle von Loci senden können. Voraussetzung sind Apple silicon und macOS 26.2 oder neuer.',
+          'Store-Stand, gelesen am 23. Dezember 2026: Google Play zeigt ein Update vom 21. Dezember 2026; die iOS-App steht bei Version 1.3.45 und die Mac-App-Store-Version bei 2.1.9, beide am 25. November 2026 veröffentlicht. Laut der [About-Seite](https://askloci.ai/about/) von Loci befinden sich die Mac- und die Windows-App in der Beta.',
           'Der datierte Erstbefund von PromptQuorum ist der [Praxistest vom 11. November 2026](/de/power-local-llm/loci-ai-hands-on-test) (Mac-App, Android-Handy-Verbindung, MCP-Server); die Windows-Version, die iPhone- und iPad-Apps, die Inferenz-Engine, die Agent-Funktionen, die Messaging-Integrationen und das vollständige Modellangebot wurden nicht getestet.',
           'Weniger geeignet für Nutzer, die Live-Webwissen offline, tiefe GGUF-/Quantisierungskontrolle oder vollständig dokumentierte Sprach-Stacks benötigen.',
         ],
@@ -935,11 +994,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-loci',
         title: 'Was ist Loci',
         content: [
-          'Loci ist ein verbraucherorientierter KI-Assistent, der auf dem Gerät läuft, für iPhone (iOS 18.0+), iPad (iPadOS 18.0+), Android, Mac und Windows; der App-Store-Eintrag nennt zusätzlich visionOS 2.0+. Die App von Loci AI, Inc. ist laut Loci AI kostenlos, ohne Abonnement, ohne Werbung und ohne Kontopflicht. Der iOS-App-Store-Eintrag nennt Version 1.3.40 als am 5. November 2026 veröffentlicht, und ein separater [Mac-App-Store-Eintrag](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) nennt Version 2.0.0, veröffentlicht am 29. Oktober 2026 (macOS 26.2 oder neuer); die App wird also häufig aktualisiert; die [Windows-Download-Seite](https://askloci.ai/windows/) kennzeichnet die Windows-Version als Beta. Die Bedingungen des Entwicklers stehen in der [Datenschutzerklärung](https://askloci.ai/privacy/).',
-          'Modell-Architektur: Loci kann „Apples eingebautes Grundmodell oder Downloads von 10+ kuratierten Open-Source-Modellen, einschließlich Gemma, Qwen, Llama und Phi — alle lokal auf Ihrem Gerät ausgeführt" verwenden. Dies bedeutet, dass die Inferenz nach der Einrichtung auf dem Gerät stattfindet, nicht in der Cloud.',
-          'Datenschutz-Positionierung: Der offizielle Anspruch lautet: „Chat wird auf Ihrem Gerät verarbeitet und nicht hochgeladen. Es gibt kein Konto, keine serverseitige Kopie Ihrer Gespräche und kein Training an Ihren Worten." Laut Website gehen Suchanfragen bei der Websuche direkt an Drittanbieter. Das App-Store-Datenschutzlabel, das PromptQuorum am 23. Oktober 2026 gelesen hat, ist detaillierter als diese Aussage: Unter „Data Linked to You" nennt es Location, Identifiers, Usage Data und Diagnostics, mit Zwecken wie Analytics, App-Funktionalität und „Developer\'s Advertising or Marketing" (Eigenwerbung des Entwicklers). Das Label stammt vom Entwickler selbst. Eine frühere Fassung dieser Rezension beschrieb die Daten als nicht mit Ihrer Identität verknüpft; das Label sagt inzwischen etwas anderes.',
-          'Optionale Funktionen umfassen Fotoanalyse, Sprachmodus, Kalender/Erinnerungen-Integration und Web-Suche via DuckDuckGo. Der Vorbehalt: Web-Suche und Windows-Spracheingabe erfordern eine Internetverbindung, die die „Offline"-Story bei Verwendung verändert.',
-          'Messaging-Apps (laut Loci AI): Michael Waldman teilte PromptQuorum im November 2026 mit, dass sich Loci mit Discord, Slack, iMessage, Telegram, WhatsApp und weiteren Diensten verbinden lässt, wobei die Modell- und Agentenverarbeitung auf Ihrem eigenen Mac läuft, während Webanfragen und Nachrichten weiterhin über die von Ihnen genutzten Websites und Messaging-Dienste laufen.',
+          'Loci ist ein verbraucherorientierter KI-Assistent, der auf dem Gerät läuft, für iPhone (iOS 18.0+), iPad (iPadOS 18.0+), Android, Mac und Windows; der App-Store-Eintrag nennt zusätzlich visionOS 2.0+. Die App von Loci AI, Inc. ist laut Loci AI kostenlos, ohne Abonnement, ohne Werbung und ohne Kontopflicht. PromptQuorum hat die Store-Einträge am 23. Dezember 2026 gelesen: Der iOS-App-Store-Eintrag („Loci: Unlimited, Private AI“; im deutschen Store „Loci: Private & Unlimited AI“) nennt Version 1.3.45, veröffentlicht am 25. November 2026; ein separater [Mac-App-Store-Eintrag](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) („Private & Local AI: Loci“) nennt Version 2.1.9, ebenfalls veröffentlicht am 25. November 2026 (macOS 26.2 oder neuer); und der [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=app.lociai.loci) („Loci - Private, Offline AI“) zeigt ein Update vom 21. Dezember 2026. Die [Windows-Download-Seite](https://askloci.ai/windows/) kennzeichnet die Windows-Version als Beta, und die [About-Seite](https://askloci.ai/about/) von Loci nennt die Mac- und die Windows-App Beta. Außerdem zeigen die Stores 100K+ Downloads und 4,8 Sterne aus 10,7K Bewertungen bei Google Play sowie 4,9 Sterne aus 247 Bewertungen im US-App-Store; diese Zahlen ändern sich täglich. Die Bedingungen des Entwicklers stehen in der [Datenschutzerklärung](https://askloci.ai/privacy/).',
+          'Modell-Architektur: Die Loci-Website nennt Gemma, Qwen, Llama und Phi unter den herunterladbaren Modellen, und die iOS-App-Store-Beschreibung nennt Gemma 4, Qwen 3.5 und Llama und sagt, Loci biete nur Modelle an, die Ihr Telefon tatsächlich ausführen kann. Nach der Einrichtung findet die Inferenz auf dem Gerät statt, nicht in der Cloud. Website und Store-Beschreibungen, die PromptQuorum am 23. Dezember 2026 gelesen hat, erwähnen Apples System-Foundation-Modell nicht mehr; prüfen Sie in der App, ob Ihr Gerät es anbietet.',
+          'Datenschutz-Positionierung: Der offizielle Anspruch auf der Loci-Website (gelesen am 23. Dezember 2026) lautet sinngemäß: Der lokale Chat wird auf Ihrem Gerät verarbeitet und nicht hochgeladen; es gibt kein Konto, keine serverseitige Kopie Ihrer Gespräche und kein Training mit Ihren Worten. Die Bedingungen des Entwicklers stehen in der [Datenschutzerklärung](https://askloci.ai/privacy/) (Stand 13. Dezember 2026); danach sendet eine Websuche eine aus Ihrer Frage und dem relevanten Kontext abgeleitete Anfrage direkt an den Suchanbieter. Das US-App-Store-Datenschutzlabel, das PromptQuorum am 23. Dezember 2026 gelesen hat, ist detaillierter als diese Aussage: Unter „Data Linked to You“ nennt es grobe Standortdaten, User-ID, Geräte-ID, Produktinteraktion sowie Absturz-, Leistungs- und sonstige Diagnosedaten, mit den Zwecken Werbung oder Marketing, Analytics und App-Funktionalität. Das Label stammt vom Entwickler selbst.',
+          'Details der Datenschutzerklärung (Stand 13. Dezember 2026, gelesen am 23. Dezember 2026): Mit einem Modell auf dem Gerät bleiben Fragen, Antworten, Chatverlauf, Anhänge, Erinnerungen und benutzerdefinierte Anweisungen auf Ihrem Gerät, sofern Sie keine Funktion nutzen, die sie weitergibt. Laut Erklärung ist die Diagnosefreigabe in den meisten Versionen standardmäßig aktiviert und lässt sich ausschalten, was auch die Werbemessung in der App stoppt; in der Microsoft-Store-Version bleibt sie ausgeschaltet, bis Sie sie einschalten. Die Android- und die App-Store-Version nutzen für die Werbemessung Google Analytics for Firebase, wobei Werbe-IDs und Anzeigenpersonalisierung ausgeschaltet sind und Chat-Inhalte ausgenommen bleiben. Genannte Dienstleister sind unter anderem PostHog (Analytics), Supabase (Speicher), Vercel (Hosting), Cloudflare (Loci Link) und Google Cloud (verbundene Assistenten). Loci AI gibt an, Diagnosedaten nach 12 Monaten und Feedback nach 90 Tagen zu löschen, Daten in den USA zu speichern und Loci nur Personen ab 16 Jahren anzubieten. Der Abschnitt „Data safety“ bei Google Play besagt, dass die App Standort, App-Aktivität sowie Geräte- oder sonstige IDs mit Dritten teilen kann; diese Angaben macht der Entwickler selbst.',
+          'Optionale Funktionen umfassen Fotoanalyse, Sprachmodus und Diktierfunktion, Kalender/Erinnerungen-Integration und Web-Suche; laut Datenschutzerklärung kann Loci unter anderem Bing, DuckDuckGo, Exa, Google, Mojeek und Wikipedia erreichen. Der Vorbehalt: Die Web-Suche erfordert eine Internetverbindung, und laut Datenschutzerklärung kann der System-Sprachdienst unter Android und Windows Audio je nach Einstellung online verarbeiten, was die „Offline“-Story bei Verwendung verändert.',
+          'Messaging-Apps (laut Loci AI): Michael Waldman teilte PromptQuorum im November 2026 mit, dass sich Loci mit Discord, Slack, iMessage, Telegram, WhatsApp und weiteren Diensten verbinden lässt, wobei die Modell- und Agentenverarbeitung auf Ihrem eigenen Mac läuft, während Webanfragen und Nachrichten weiterhin über die von Ihnen genutzten Websites und Messaging-Dienste laufen. Die [Messaging-Seite](https://askloci.ai/chat/) von Loci (gelesen am 23. Dezember 2026) sagt, Loci komme bald zu iMessage, Discord, Slack, Telegram, WhatsApp und weiteren Diensten, und bietet eine Warteliste an; die Verfügbarkeit ist daher unbestätigt.',
           'Agent-Schnittstelle auf dem Mac (von Loci AI dokumentiert): Die [Loci-Agents-Seite](https://askloci.ai/agents) nennt Coding-Agenten (aufgeführt sind Claude Code, Codex, Cursor, Gemini CLI, Antigravity und Copilot CLI), die Loci über MCP-Tools und einen lokalen OpenAI-kompatiblen Endpunkt aufrufen können, sodass ausgewählte Aufgaben auf einem lokalen Modell auf Ihrem Mac laufen. Als Voraussetzungen nennt sie Apple silicon, macOS 26.2 oder neuer und 8 GB Speicher, weist darauf hin, dass manche Tools Loci 0.1.28 oder neuer benötigen, bietet Intel-Macs nur die App-Store-Version ohne Agent-Schnittstelle an und führt Windows als „später“ auf. Die Seite gibt außerdem an, dass Tool-Eingaben und zurückgelieferte Ergebnisse in die Unterhaltung Ihres Coding-Agenten gelangen und den Datenrichtlinien dieses Dienstes folgen. PromptQuorum hat die Seite gelesen, die Schnittstelle aber nicht getestet.',
           'Funktionen laut Website (Herstellerangabe): Die [Loci-Website](https://askloci.ai) beschreibt außerdem eine Dokumentenbibliothek für Fragen zu Ihren Dateien, lokale Meeting-Notizen (Transkription und Zusammenfassung von Kernpunkten, Entscheidungen und nächsten Schritten), lokales Diktieren, Schreibhilfe und Bildbeschreibung sowie eine verschlüsselte Kopplung Ihrer eigenen Geräte für Loci Link. PromptQuorum hat diese Funktionen nicht getestet.',
         ],
@@ -951,14 +1011,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Loci bietet zwei mögliche Wege zu lokaler KI:',
         ],
         items: [
-          '**Apples System-Grundmodell** — auf unterstützten Apple-Geräten (iPhone, iPad, Mac mit neueren iOS/macOS-Versionen) kann Loci ein auf dem Gerät integriertes Grundmodell verwenden, das von Apple bereitgestellt wird. Dieser Weg erfordert keinen Modell-Download, minimale Einrichtungs-Reibung und ist am einfachsten auf Apple-Plattformen.',
+          '**Apples System-Grundmodell (unbestätigt)** — Loci hat beschrieben, auf unterstützten iPhones, iPads und Macs Apples Foundation-Modell auf dem Gerät zu nutzen; PromptQuorum fand am 23. Dezember 2026 jedoch keinen Hinweis darauf auf der Website oder in den Store-Beschreibungen von Loci. Falls Ihr Gerät es anbietet, entfällt ein Modell-Download; prüfen Sie dies in der App.',
           '**Herunterladbare Open-Weights-Modelle** – Loci empfiehlt bei der Einrichtung das Modell, das am besten zu Ihrer Hardware passt, und Sie können anschließend weitere herunterladen (Gemma, Qwen, Llama, Phi). Loci AI nennt Gemma 4 E2B/E4B und Qwen3.8 in seinem aktuellen Angebot (Herstellerangabe). Modelldateien für Smartphones liegen typischerweise bei 1–5 GB. Nach dem Download läuft die Inferenz auf dem Gerät; für den Chat ist kein Internet nötig. Neue Modelle kommen laufend hinzu, sobald sie auf Smartphone-Hardware verifiziert sind.',
           '**Flexible Laufzeitumgebung** – Loci wählt für jedes Modell und Gerät die beste Inferenz-Laufzeit: llama.cpp für GGUF-Modelle und Apples MLX für optimale Leistung auf Apple Silicon. Die einfache Oberfläche verbirgt also eine ausgefeilte Abstimmung im Hintergrund – die App wählt den schnellsten Weg für dieses Modell auf Ihrer Hardware (durch Messung von Time-to-First-Token und Tokens pro Sekunde), statt Nutzer zu zwingen, Laufzeiten zu verstehen.',
           '**Desktop-Modelle (Herstellerangabe)** – Loci AI gibt an, dass Mac und Windows jetzt deutlich größere Modelle ausführen als Smartphones. Die Website verweist auf den Intelligence Index v4.3.2 von [Artificial Analysis](https://artificialanalysis.ai) (14. Oktober 2026): Qwen3.8 27B auf einem Mac erreicht 34 Punkte, vor Claude Opus 4.6 (32) und GPT-5.2 (30); beide Werte kennzeichnet Loci AI als Schätzung. PromptQuorum hat diese Zahlen nicht unabhängig überprüft, und ein Indexwert sagt nicht voraus, wie ein Modell bei Ihren eigenen Aufgaben abschneidet.',
           '**Inferenz-Engine und Agent-Harness (laut Loci AI)** — Loci AI gibt an, eine eigene Loci Inference Engine entwickelt zu haben, und nennt Beschleunigungen von bis zu 7× gegenüber llama.cpp bei bestimmten Modellen. Der Agent-Harness verbinde lokale Modelle außerdem mit Web-Abruf und einem Recherche-Agenten, Tool-Aufrufen und Coding (Dateien erstellen und bearbeiten, mit Ordnern arbeiten), Bild- und Videomodellen sowie lokaler Steuerung mehrerer getrennter Browser-Instanzen gleichzeitig. „Bis zu 7×“ ist das beste Ergebnis, das Loci AI nennt, bei bestimmten Modellen.',
         ],
         note:
-          'Die genauen Geräte-/OS-Schwellen, ab denen Plattformen Apples Foundation-Modell unterstützen oder ein Modell heruntergeladen werden muss, sind nicht öffentlich dokumentiert. Gehen Sie davon aus, dass die Unterstützung je nach Gerät, OS-Version, App-Version, Speicher und Region variiert – erwarten Sie kein identisches Verhalten auf allen Geräten. Zuletzt geprüft anhand der Loci-Website und der App-Store-Einträge am 2026-11-08.',
+          'Die genauen Geräte-/OS-Schwellen, ab denen Plattformen Apples Foundation-Modell unterstützen oder ein Modell heruntergeladen werden muss, sind nicht öffentlich dokumentiert. Gehen Sie davon aus, dass die Unterstützung je nach Gerät, OS-Version, App-Version, Speicher und Region variiert – erwarten Sie kein identisches Verhalten auf allen Geräten. PromptQuorum hat die Loci-Website und die Store-Einträge am 23. Dezember 2026 gelesen.',
       },
       testingNotes: {
         id: 'testing-notes',
@@ -983,7 +1043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Vorteil': 'Datenschutz',
             'Was es in der Praxis bedeutet': 'Laut Loci AI wird der Chat auf Ihrem Gerät verarbeitet (Entwicklerangabe).',
-            'Einschränkung / Vorbehalt': 'Optionale Funktionen (DuckDuckGo Web-Suche, Windows-Spracheingabe) erfordern Konnektivität und können Datenspuren hinterlassen.',
+            'Einschränkung / Vorbehalt': 'Optionale Funktionen (Web-Suche und Online-Sprachdienste unter Android und Windows) erfordern Konnektivität und können Datenspuren hinterlassen.',
           },
           {
             'Vorteil': 'Offline-fähig nach Einrichtung',
@@ -1003,7 +1063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Vorteil': 'Minimale Einrichtungs-Reibung',
             'Was es in der Praxis bedeutet': 'Keine GGUF-Datei-Auswahl, kein Quantisierungs-Tuning, keine VRAM-Berechnungen.',
-            'Einschränkung / Vorbehalt': 'Modellauswahl ist kuratiert und begrenzt (10+ Modelle). Kann keine eigenen GGUF-Dateien importieren.',
+            'Einschränkung / Vorbehalt': 'Loci nennt Gemma-, Qwen-, Llama- und Phi-Modelle; PromptQuorum fand am 23. Dezember 2026 keine Seite, die den Import eigener GGUF-Dateien beschreibt.',
           },
           {
             'Vorteil': 'Geräte-Performance-Obergrenze ist Ihre einzige Grenze',
@@ -1060,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plattform': 'iPhone',
-            'Was zu erwarten ist': 'Loci funktioniert auf iOS 18.0+. Kann Apples auf dem Gerät integriertes Grundmodell verwenden oder ein kompaktes Open-Weights-Modell herunterladen (Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB). Chat, Fotoanalyse, Sprachmodus und Kalender-Integration verfügbar.',
+            'Was zu erwarten ist': 'Loci funktioniert auf iOS 18.0+. Lädt ein kompaktes Open-Weights-Modell herunter (Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB); Apples System-Foundation-Modell ist unbestätigt (siehe „Wie lokale KI in Loci funktioniert“). Chat, Fotoanalyse, Sprachmodus und Kalender-Integration verfügbar. Der App-Store-Eintrag ist kostenlos, heißt im deutschen Store „Loci: Private & Unlimited AI“ und nennt Englisch, Deutsch und Spanisch als App-Sprachen (im US-, deutschen, japanischen und koreanischen Store; gelesen am 23. Dezember 2026).',
             'Wichtige Notiz': 'iOS 18+ Anforderung schließt iPhone X, iPhone 8 und älter aus. Exakte Geräte/Chip-Schwellwerte für Apple Foundation-Model-Unterstützung sind nicht öffentlich dokumentiert.',
           },
           {
@@ -1070,17 +1130,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Plattform': 'Android',
-            'Was zu erwarten ist': 'Verfügbar auf Google Play. Kann Open-Weights-Modelle herunterladen (Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, ~2–5 GB). Kein integriertes Systemmodell wie Apples Foundation-Modell.',
+            'Was zu erwarten ist': 'Verfügbar auf Google Play. Kann Open-Weights-Modelle herunterladen (Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, ~2–5 GB). Kein integriertes Systemmodell wie Apples Foundation-Modell. Der Google-Play-Eintrag („Loci - Private, Offline AI“) zeigt ein Update vom 21. Dezember 2026, 100K+ Downloads und 4,8 Sterne aus 10,7K Bewertungen (gelesen am 23. Dezember 2026).',
             'Wichtige Notiz': 'Die Performance variiert stark über Android-Geräte aufgrund von Chipset-, RAM- und OS-Versions-Fragmentierung. High-End-Telefone (Snapdragon 8 Serie, 8+ GB RAM) handhaben Modelle besser.',
           },
           {
             'Plattform': 'Mac',
-            'Was zu erwarten ist': 'Download über [askloci.ai](https://askloci.ai) oder den [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) (Version 2.0.0, 29. Oktober 2026, macOS 26.2 oder neuer). Kann Apples Foundation-Modell auf dem Gerät nutzen, Open-Weights-Modelle herunterladen oder sich mit Ollama auf demselben Mac verbinden, um eine größere Modellbibliothek zu nutzen. Loci AI dokumentiert eine Agent-Schnittstelle für Coding-Agenten auf dem Mac.',
-            'Wichtige Notiz': 'Die Agent-Schnittstelle nennt Apple silicon, macOS 26.2 oder neuer und 8 GB Speicher; Intel-Macs erhalten die App-Store-Version ohne sie. Mac-spezifische Apple Foundation-Model-Unterstützung ist nicht dokumentiert. Fortgeschrittene Nutzer können Ollama lokal ausführen und dessen Modelle in Loci einbinden, um mehr Modelle zu nutzen.',
+            'Was zu erwarten ist': 'Download über [askloci.ai](https://askloci.ai) oder den [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) („Private & Local AI: Loci“, Version 2.1.9, 25. November 2026, macOS 26.2 oder neuer). Der [Homebrew-Cask](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) des Herstellers nennt für den direkten Download Version 2.3.4 und verlangt Apple silicon (gelesen am 23. Dezember 2026). Lädt Open-Weights-Modelle herunter (Apples System-Foundation-Modell ist unbestätigt); laut Beschreibung im Mac App Store hilft Loci dabei, die bereits auf Ihrem Mac vorhandenen Modelle zu nutzen. Loci AI dokumentiert eine Agent-Schnittstelle für Coding-Agenten auf dem Mac.',
+            'Wichtige Notiz': 'Die Agent-Schnittstelle nennt Apple silicon, macOS 26.2 oder neuer und 8 GB Speicher; laut der Agents-Seite hat die App-Store-Version keine Agent-API. Mac-spezifische Apple Foundation-Model-Unterstützung ist nicht dokumentiert.',
           },
           {
             'Plattform': 'Windows',
-            'Was zu erwarten ist': 'Download über [askloci.ai](https://askloci.ai/windows/); die Seite kennzeichnet die Version als Beta und bietet x64- und ARM64-Installer an. Kann Open-Weights-Modelle herunterladen (gleiche Familien wie Android: Gemma, Qwen, Llama, Phi). Spracheingabe erfordert Internetverbindung (anders als andere Plattformen). Die Loci-Agents-Seite führt die Agent-Schnittstelle für Windows als „später“ auf.',
+            'Was zu erwarten ist': 'Download über [askloci.ai](https://askloci.ai/windows/); die Seite kennzeichnet die Version als Beta und bietet x64- und ARM64-Installer an. Kann Open-Weights-Modelle herunterladen (gleiche Familien wie Android: Gemma, Qwen, Llama, Phi). Laut der Loci-Website ist die Windows-Spracheingabe online; laut Datenschutzerklärung kann der Windows-Sprachdienst Audio je nach Einstellung online verarbeiten, und die Microsoft-Store-Version lässt die Diagnosefreigabe ausgeschaltet, bis Sie sie einschalten. Die Loci-Agents-Seite führt die Agent-Schnittstelle für Windows als „später“ auf.',
             'Wichtige Notiz': 'Windows-Unterstützung ist am wenigsten dokumentiert der fünf Plattformen. Performance hängt von GPU/CPU ab; erfordert ausreichend Festplattenspeicher für Modell-Speicherung (~2–5 GB).',
           },
         ],
@@ -1095,9 +1155,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'App': 'Loci',
             'Am besten für': 'Reibungslose, plattformübergreifende private Chat',
             'Einrichtungs-Level': 'Minimal (herunterladen, chatten)',
-            'Modell-Flexibilität': 'Kuratierte Bibliothek (~10 Modelle); kann GGUF nicht importieren',
+            'Modell-Flexibilität': 'Gemma-, Qwen-, Llama- und Phi-Familien; keine Seite zum GGUF-Import gefunden (gelesen am 23. Dezember 2026)',
             'Plattform-Fokus': 'iPhone/iPad/Android/Mac/Windows (5 Plattformen)',
-            'Wichtige Einschränkung': 'Modellauswahl ist begrenzt; kein GGUF-Import; kleine Modelle zeigen Qualitätsgrenzen bei differenzierten Themen',
+            'Wichtige Einschränkung': 'Modellauswahl auf die von Loci genannten Familien begrenzt; PromptQuorum fand keine Seite zum GGUF-Import; kleine Modelle zeigen Qualitätsgrenzen bei differenzierten Themen',
           },
           {
             'App': 'Private LLM',
@@ -1123,6 +1183,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Plattform-Fokus': 'Android-first (iOS, macOS auch unterstützt)',
             'Wichtige Einschränkung': 'Mehr experimentell/technisch; keine unkomplizierte Loci-Ersatz',
           },
+          {
+            'App': 'Ollama / LM Studio',
+            'Am besten für': 'Eigene Modelle auf einem Computer auswählen und ausführen',
+            'Einrichtungs-Level': 'Mittel (Modelle wählen und verwalten Sie selbst)',
+            'Modell-Flexibilität': 'Sie wählen Modelle und Laufzeiten; LM Studio nennt MLX und llama.cpp',
+            'Plattform-Fokus': 'Ollama: Downloads für macOS, Linux, Windows. LM Studio: Windows-Download und „Bionic for iOS“ auf der Startseite',
+            'Wichtige Einschränkung': 'Beide dokumentieren OpenAI-kompatible Endpunkte (Ollama, LM Studio); Loci dokumentiert einen für den direkten Mac-Download',
+          },
+          {
+            'App': '[Locally AI](/de/power-local-llm/locally-ai-review)',
+            'Am besten für': 'Kostenloser Offline-Chat auf iPhone und iPad mit Apple MLX',
+            'Einrichtungs-Level': 'Niedrig (ohne Login, Modell-Download)',
+            'Modell-Flexibilität': 'Llama, Gemma, Qwen, DeepSeek und weitere (App-Store-Eintrag)',
+            'Plattform-Fokus': 'iPhone/iPad (Element Labs Inc, Version 1.67.0, 4. November 2026)',
+            'Wichtige Einschränkung': 'Nur Apple-Geräte; der Eintrag bietet zehn App-Sprachen, darunter Deutsch, Japanisch und Koreanisch, Loci dagegen Englisch, Deutsch und Spanisch',
+          },
         ],
       },
       whoShouldUse: {
@@ -1143,11 +1219,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Für wen ist Loci nicht geeignet',
         items: [
-          '**Nutzer, der Spitzen-Reasoning auf dem Smartphone oder Live-Web-Anbindung erwartet.** Modelle in Smartphone-Größe stoßen an eine Parameter-Grenze, die die größten Cloud-Modelle übertreffen – auch mit Locis Kontextmanagement. Loci AI gibt an, Mac und Windows führten jetzt deutlich größere Modelle aus (Herstellerangabe, von PromptQuorum nicht getestet); prüfen Sie diese Aussage bei folgenreichen Analysen, komplexem mehrstufigem Reasoning, Code-Generierung oder Live-Web-Anbindung zuerst an Ihren eigenen Aufgaben. Nach unserer Einschätzung eignet sich Loci gut für Assistenzaufgaben, Entwürfe und Reasoning innerhalb seines Einsatzbereichs.',
-          '**Nutzer, der Live-Web-Wissen offline benötigt.** Loci hat optionale DuckDuckGo Web-Suche, aber sie erfordert Internet. Die lokalen Modelle haben kein Konzept vom „Heute" oder aktuellen Events.',
+          '**Nutzer, der Spitzen-Reasoning auf dem Smartphone oder Live-Web-Anbindung erwartet.** Modelle in Smartphone-Größe stoßen an eine Parameter-Grenze, die die größten Cloud-Modelle übertreffen – auch mit Locis Kontextmanagement. Loci AI gibt an, Mac und Windows führten jetzt deutlich größere Modelle aus (Herstellerangabe, von PromptQuorum nicht getestet); prüfen Sie diese Aussage bei folgenreichen Analysen, komplexem mehrstufigem Reasoning, Code-Generierung oder Live-Web-Anbindung zuerst an Ihren eigenen Aufgaben. Nach Einschätzung von PromptQuorum eignet sich Loci gut für Assistenzaufgaben, Entwürfe und Reasoning innerhalb seines Einsatzbereichs.',
+          '**Nutzer, der Live-Web-Wissen offline benötigt.** Loci hat eine optionale Web-Suche, aber sie erfordert Internet. Die lokalen Modelle haben kein Konzept vom „Heute" oder aktuellen Events.',
           '**Entwickler, der umfangreiche Modell/Inferenz-Kontrolle wünscht.** Wenn Sie verschiedene Quantisierungen benchmarken, Token/Sekunde-Geschwindigkeiten vergleichen oder Sampling-Parameter tunen müssen, bieten Private LLM oder PocketPal AI mehr Tiefe.',
-          '**Nutzer, der einen vollständigen Offline-Sprachassistenten baut.** Loci hat eine „Sprachmodus"-Funktion, aber die Implementierung (ob lokale ASR/TTS oder Apple-System-APIs) ist nicht öffentlich dokumentiert, und PromptQuorum hat sie nicht getestet. Für einen vollständig dokumentierten, Offline-Sprachstack, siehe [Bauen Sie einen lokalen Sprachassistenten auf Ihrem Telefon](/de/power-local-llm/voice-assistant-local-mobile-offline) für die empfohlene Whisper + LLM + TTS Pipeline.',
-          '**Nutzer, der hochsensible Informationen verarbeitet.** Bevor Sie Loci für private/vertrauliche Arbeit verwenden, überprüfen Sie die aktuelle Datenschutzrichtlinie und Privacy Nutrition Label auf dem App Store. Das App-Store-Label führt Location, Identifiers, Usage Data und Diagnostics als mit Ihnen verknüpfte Daten auf, mit Werbung/Marketing und Analytics unter den Zwecken – lesen Sie daher zuerst die vollständige Richtlinie.',
+          '**Nutzer, der einen vollständigen Offline-Sprachassistenten baut.** Laut Datenschutzerklärung von Loci kann Loci Sprache auf dem Gerät transkribieren, und unter Android und Windows kann der System-Sprachdienst Audio je nach Einstellung online verarbeiten. PromptQuorum hat Sprache auf iPhone, iPad, Android und Windows nicht getestet. Für einen vollständig dokumentierten, Offline-Sprachstack, siehe [Bauen Sie einen lokalen Sprachassistenten auf Ihrem Telefon](/de/power-local-llm/voice-assistant-local-mobile-offline) für die empfohlene Whisper + LLM + TTS Pipeline.',
+          '**Nutzer, der hochsensible Informationen verarbeitet.** Bevor Sie Loci für private/vertrauliche Arbeit verwenden, überprüfen Sie die aktuelle Datenschutzrichtlinie und Privacy Nutrition Label auf dem App Store. Das US-App-Store-Label führt grobe Standortdaten, Kennungen, Produktinteraktion und Diagnosedaten als mit Ihnen verknüpfte Daten auf, mit Werbung oder Marketing und Analytics unter den Zwecken – lesen Sie daher zuerst die vollständige Richtlinie.',
         ],
       },
       faq: {
@@ -1156,27 +1232,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Enthält Loci ein KI-Modell automatisch?',
-            a: 'Nicht immer. Auf unterstützten Apple-Geräten (iPhone, iPad, Mac) kann Loci Apples auf dem Gerät integriertes Grundmodell ohne zusätzliche Schritte verwenden. Auf Android und Windows oder wenn Apples Systemmodell auf Ihrem Gerät nicht verfügbar ist, müssen Sie beim ersten Chat ein Modell herunterladen (Gemma, Qwen, Llama oder Phi — etwa 2–4 GB je nach Modell). Nach dem einmaligen Download bleibt das Modell auf Ihrem Gerät.',
+            a: 'Nicht immer. Rechnen Sie damit, beim ersten Chat ein Modell herunterzuladen. Die aktuellen Seiten von Loci erwähnen Apples System-Foundation-Modell auf iPhone, iPad und Mac nicht mehr (gelesen am 23. Dezember 2026); prüfen Sie daher in der App, ob Ihr Gerät es anbietet. Auf Android und Windows ist ein Download nötig (Gemma, Qwen, Llama oder Phi — etwa 2–4 GB je nach Modell). Nach dem einmaligen Download bleibt das Modell auf Ihrem Gerät.',
           },
           {
             q: 'Ist Loci völlig privat?',
-            a: 'Locis offizielle Angabe lautet: „Chat wird auf Ihrem Gerät verarbeitet und nicht hochgeladen." Allerdings: (1) optionale Funktionen wie DuckDuckGo Web-Suche und Windows-Spracheingabe erfordern Internet und können Datenspuren hinterlassen; (2) das App-Store-Datenschutzlabel führt Location, Identifiers, Usage Data und Diagnostics als „Data Linked to You" auf, mit Analytics, App-Funktionalität und Eigenwerbung/Marketing des Entwicklers unter den angegebenen Zwecken (Selbstauskunft des Entwicklers); (3) App-Updates und Modell-Downloads erfordern Internet; (4) wenn ein Coding-Agent oder ein verbundener Assistent Loci nutzt, gelangen die Eingaben und Ergebnisse in die Unterhaltung dieses Dienstes und folgen dessen Datenrichtlinie, und die Datenschutzerklärung (aktualisiert am 5. November 2026) besagt, dass Ergebnisse für verbundene Assistenten auf dem Mac über einen Verbindungsdienst laufen, der sie höchstens eine Stunde speichert, und dass die Diagnosefreigabe in den meisten Versionen standardmäßig aktiviert ist, sofern Sie sie nicht ausschalten. Für größtmögliche Datenschutzgewissheit überprüfen Sie die aktuelle Datenschutzrichtlinie und deaktivieren Sie optionale Online-Funktionen, falls Datenschutz kritisch ist.',
+            a: 'Locis offizielle Angabe lautet sinngemäß: Der lokale Chat wird auf Ihrem Gerät verarbeitet und nicht hochgeladen. Allerdings: (1) optionale Funktionen wie die Web-Suche und die Online-Sprachdienste unter Android und Windows erfordern Internet und können Datenspuren hinterlassen; (2) das US-App-Store-Datenschutzlabel führt grobe Standortdaten, Kennungen, Produktinteraktion und Diagnosedaten als „Data Linked to You“ auf, mit Analytics, App-Funktionalität und Werbung oder Marketing unter den angegebenen Zwecken (Selbstauskunft des Entwicklers); (3) App-Updates und Modell-Downloads erfordern Internet; (4) wenn ein Coding-Agent oder ein verbundener Assistent Loci nutzt, gelangen die Eingaben und Ergebnisse in die Unterhaltung dieses Dienstes und folgen dessen Datenrichtlinie, und die Datenschutzerklärung (Stand 13. Dezember 2026) besagt, dass Ergebnisse für verbundene Assistenten auf dem Mac über einen Verbindungsdienst laufen, der sie höchstens eine Stunde speichert, und dass die Diagnosefreigabe in den meisten Versionen standardmäßig aktiviert ist, sofern Sie sie nicht ausschalten. Für größtmögliche Datenschutzgewissheit überprüfen Sie die aktuelle Datenschutzrichtlinie und deaktivieren Sie optionale Online-Funktionen, falls Datenschutz kritisch ist.',
+          },
+          {
+            q: 'Ist Loci AI sicher?',
+            a: 'PromptQuorum hat Loci nicht geprüft und fand keine unabhängige Sicherheitsprüfung (gesucht am 23. Dezember 2026). Laut Datenschutzerklärung (13. Dezember 2026) bleiben Chats mit einem Modell auf dem Gerät auf Ihrem Gerät, und die Diagnosefreigabe ist in den meisten Versionen standardmäßig aktiviert, lässt sich aber ausschalten. Das US-App-Store-Label führt verknüpfte Kennungen und Diagnosedaten auf. Lesen Sie beides, bevor Sie sensible Inhalte eingeben.',
           },
           {
             q: 'Kann ich Loci ohne WLAN verwenden?',
-            a: 'Ja, für Chat, laut Loci AI: Sobald die App und ein Modell installiert sind, braucht die lokale Inferenz keine Internetverbindung. In den Notizen von PromptQuorum zur mobilen Nutzung im August blieb der Chat im Flugzeugmodus reaktionsschnell (ein Eindruck; Gerät und Versionen wurden nicht erfasst). Allerdings erfordern Web-Suche, Windows-Spracheingabe, Modell-Downloads, App-Updates und alle Cloud-verbundenen Funktionen Internet. Wenn Sie DuckDuckGo Web-Suche aktivieren und verwenden, benötigt diese Funktion Konnektivität.',
+            a: 'Ja, für Chat, laut Loci AI: Sobald die App und ein Modell installiert sind, braucht die lokale Inferenz keine Internetverbindung. In den Notizen von PromptQuorum zur mobilen Nutzung im August blieb der Chat im Flugzeugmodus reaktionsschnell (ein Eindruck; Gerät und Versionen wurden nicht erfasst). Allerdings erfordern Web-Suche, Online-Sprachdienste unter Android und Windows, Modell-Downloads, App-Updates und alle Cloud-verbundenen Funktionen Internet. Wenn Sie die Web-Suche aktivieren und verwenden, benötigt diese Funktion Konnektivität.',
           },
           {
             q: 'Funktioniert Loci auf älteren Telefonen?',
-            a: 'iOS: Loci erfordert iOS 18.0+, was iPhone X, iPhone 8 und älter ausschließt. Android: Loci funktioniert auf den meisten modernen Android-Telefonen (exakte Mindest-OS-Version nicht vom Entwickler angegeben), aber die Performance hängt von verfügbarem RAM und ausgewähltem Modell ab. Mac: erfordert eine neue macOS-Version, die Systemgründmodell unterstützt. Windows: funktioniert im Allgemeinen auf modernen Windows 10/11 Maschinen mit ausreichend Speicherplatz für ein Modell.',
+            a: 'iOS: Loci erfordert iOS 18.0+, was iPhone X, iPhone 8 und älter ausschließt. Android: Loci funktioniert auf den meisten modernen Android-Telefonen (exakte Mindest-OS-Version nicht vom Entwickler angegeben), aber die Performance hängt von verfügbarem RAM und ausgewähltem Modell ab. Mac: Der Mac-App-Store-Eintrag verlangt macOS 26.2 oder neuer, und der Homebrew-Cask für den direkten Download verlangt Apple silicon und macOS 26 (Tahoe). Windows: funktioniert im Allgemeinen auf modernen Windows 10/11 Maschinen mit ausreichend Speicherplatz für ein Modell.',
           },
           {
             q: 'Kann ich meine eigenen Modelle (GGUF-Dateien) in Loci importieren?',
-            a: 'Nein. Loci beschränkt Sie auf seine kuratierte Bibliothek von ~10 Modellen (Gemma, Qwen, Llama, Phi, usw.). Wenn Sie benutzerdefinierte GGUF-Dateien von Hugging Face oder anderswo importieren möchten, sind Private LLM oder PocketPal AI bessere Wahlen.',
+            a: 'PromptQuorum fand am 23. Dezember 2026 auf askloci.ai keine Seite, die den Import eigener GGUF-Dateien beschreibt; die Seiten von Loci nennen Gemma-, Qwen-, Llama- und Phi-Modelle. Wenn Sie benutzerdefinierte GGUF-Dateien von Hugging Face oder anderswo importieren möchten, vergleichen Sie PocketPal AI und Private LLM in der Tabelle oben.',
           },
           {
             q: 'Was ist der Unterschied zwischen Loci und Private LLM?',
-            a: 'Loci: kostenlos, 5 Plattformen (iPhone/iPad/Android/Mac/Windows), kuratierte ~10-Modell-Bibliothek, minimale Einrichtung. Private LLM: iPhone/iPad/Mac (weitere Plattformen siehe Store-Seite), einmaliger Kauf, 140+ Modelle, mehr Quantisierungs/Flexibilität, mehr Konfiguration. Private LLM ist für Nutzer, die maximale Modellkontrolle auf Apple-Geräten wünschen; Loci ist für Nutzer, die Einfachheit über Plattformen wünschen.',
+            a: 'Loci: kostenlos, 5 Plattformen (iPhone/iPad/Android/Mac/Windows), eine Modellliste, aus der Loci auswählt (Gemma, Qwen, Llama, Phi), minimale Einrichtung. Private LLM: iPhone/iPad/Mac (weitere Plattformen siehe Store-Seite), einmaliger Kauf, 140+ Modelle, mehr Quantisierungs/Flexibilität, mehr Konfiguration. Private LLM ist für Nutzer, die maximale Modellkontrolle auf Apple-Geräten wünschen; Loci ist für Nutzer, die Einfachheit über Plattformen wünschen.',
           },
           {
             q: 'Kann Loci ChatGPT oder Claude ersetzen?',
@@ -1196,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Hat Loci eine API?',
-            a: 'Auf dem Mac ja. Die Loci-Agents-Seite dokumentiert eine Agent-Schnittstelle mit MCP-Tools und einem lokalen OpenAI-kompatiblen Endpunkt, sodass Coding-Agenten wie Claude Code und Codex ausgewählte Aufgaben an die lokalen Modelle von Loci senden können; sie nennt Apple silicon und macOS 26.2 oder neuer und führt Windows als „später“ auf. Für die mobilen Apps und die Windows-Version ist keine öffentliche API dokumentiert. Loci AI gibt außerdem an, dass sich Loci mit Messaging-Apps wie iMessage, Telegram, Discord, Slack und WhatsApp verbinden lässt. Wenn Sie heute auf einer beliebigen Plattform einen lokalen OpenAI-kompatiblen Endpunkt brauchen, bieten Ollama und LM Studio einen.',
+            a: 'Auf dem Mac ja. Die Loci-Agents-Seite dokumentiert eine Agent-Schnittstelle mit MCP-Tools und einem lokalen OpenAI-kompatiblen Endpunkt, sodass Coding-Agenten wie Claude Code und Codex ausgewählte Aufgaben an die lokalen Modelle von Loci senden können; sie nennt Apple silicon und macOS 26.2 oder neuer und führt Windows als „später“ auf. Für die mobilen Apps und die Windows-Version ist keine öffentliche API dokumentiert. Loci AI gibt außerdem an, dass sich Loci mit Messaging-Apps wie iMessage, Telegram, Discord, Slack und WhatsApp verbinden lässt, während die Messaging-Seite von Loci (gelesen am 23. Dezember 2026) sie als kommend mit Warteliste beschreibt. Laut der Agents-Seite hat die App-Store-Version keine Agent-API. Wenn Sie auf anderen Plattformen einen lokalen OpenAI-kompatiblen Endpunkt brauchen, nennen die Dokumentationen von [Ollama](https://docs.ollama.com/api/openai-compatibility) und [LM Studio](https://lmstudio.ai/docs/developer/openai-compat) beide OpenAI-kompatible Endpunkte (gelesen am 23. Dezember 2026).',
           },
           {
             q: 'Was ist die Loci Inference Engine?',
@@ -1204,7 +1284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist „Loci Private AI" dasselbe wie Loci von askloci.ai?',
-            a: 'Ja. Die App heißt im App Store „Loci - Private, Local AI" und stammt von Loci AI, Inc.; die Website ist [askloci.ai](https://askloci.ai). Auch andere, nicht verwandte Projekte tragen den Namen Loci, etwa ein lokales Gedächtnis-Tool für KI-Agenten – prüfen Sie daher vor der Installation Entwicklername und Domain.',
+            a: 'Ja. Die iOS-App heißt im App Store „Loci: Unlimited, Private AI“ (im deutschen Store „Loci: Private & Unlimited AI“), die Mac-App „Private & Local AI: Loci“ und die Android-App „Loci - Private, Offline AI“ (gelesen am 23. Dezember 2026); alle stammen von Loci AI, Inc., deren Website [askloci.ai](https://askloci.ai) ist. Auch andere, nicht verwandte Projekte tragen den Namen Loci, etwa ein lokales Gedächtnis-Tool für KI-Agenten – prüfen Sie daher vor der Installation Entwicklername und Domain.',
           },
           {
             q: 'Kann Loci Fragen zu meinen Dokumenten beantworten oder Meetings transkribieren?',
@@ -1227,26 +1307,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Loci ist am überzeugendsten, wenn Ihre Priorität reibungslose, lokale KI statt maximaler Modellkontrolle ist. Mehrere Funktionen stechen hervor: automatische Modellauswahl für Ihre Hardware; Loci Link (Desktop-/Handy-Kopplung, um leistungsstarke Modelle über einen verbundenen Mac oder PC vom Handy aus zu nutzen); globaler Speicher über Gespräche und Modellwechsel hinweg; Thermal Management für lange Sitzungen; und App-Stabilität, die Loci AI seinem OS-Memory-Handling zuschreibt. In den Notizen von PromptQuorum zur mobilen Nutzung im August beschrieb der Tester als Eindrücke, dass der Download eines kompakten Modells ohne sichtbare Probleme abgeschlossen wurde, der Offline-Chat im Flugzeugmodus reaktionsschnell blieb und die App nach seiner Erfahrung weniger abstürzte als konkurrierende lokale LLM-Apps; Gerät sowie Betriebssystem- und App-Version wurden nicht erfasst, es handelt sich also um Eindrücke, nicht um Messungen. Auch die Web-RAG-Umsetzung ist besonders: online stützen sich Antworten auf Live-Quellen, offline fällt sie auf das lokale Wissen zurück – und Sie steuern das Verhalten in den Einstellungen. Für Nutzer, die privaten Offline-Chat ohne technische Modellverwaltung wollen, ist Loci nach unserer Einschätzung gut geeignet. Wer fortgeschrittene Modellkontrolle und Quantisierungsflexibilität sucht, findet bei Private LLM (Apple) und PocketPal AI mehr Tiefe; Android-Nutzer, die experimentelle Optionen auf dem Gerät erkunden, finden in Google AI Edge Gallery zusätzliche Modelle. Was sich seit August geändert hat, laut Loci AI: der Desktop als vollwertige Plattform mit größeren Modellen, eine Benchmark-Angabe für Qwen3.8 27B auf einem Mac, die Loci Inference Engine (bei bestimmten Modellen bis zu 7× schneller als llama.cpp), ein Agent-Harness mit Web-Recherche, Tool-Aufrufen, Bild- und Videomodellen und Browsersteuerung sowie Verbindungen zu Messaging-Apps. Eine Agent-Schnittstelle für den Mac, über die Coding-Agenten die lokalen Modelle von Loci nutzen können, ist zudem auf der Loci-Website dokumentiert. Das ehrliche Fazit: Der Tester empfand Loci auf dem Smartphone als einfach in der Bedienung; Stabilität und plattformübergreifende Konsistenz beruhen auf seinen Eindrücken und auf Aussagen von Loci AI, nicht auf Messungen; die Desktop- und Agent-Funktionen werden hier so beschrieben, wie Loci AI sie darstellt, und die eigenen Tests von PromptQuorum betrafen die Mac-App und eine Android-Telefonverbindung (11. November) sowie, in den August-Notizen, die mobilen Versionen.',
+          'Loci ist am überzeugendsten, wenn Ihre Priorität reibungslose, lokale KI statt maximaler Modellkontrolle ist. Mehrere Funktionen stechen hervor: automatische Modellauswahl für Ihre Hardware; Loci Link (Desktop-/Handy-Kopplung, um leistungsstarke Modelle über einen verbundenen Mac oder PC vom Handy aus zu nutzen); globaler Speicher über Gespräche und Modellwechsel hinweg; Thermal Management für lange Sitzungen; und App-Stabilität, die Loci AI seinem OS-Memory-Handling zuschreibt. In den Notizen von PromptQuorum zur mobilen Nutzung im August beschrieb der Tester als Eindrücke, dass der Download eines kompakten Modells ohne sichtbare Probleme abgeschlossen wurde, der Offline-Chat im Flugzeugmodus reaktionsschnell blieb und die App nach seiner Erfahrung weniger abstürzte als konkurrierende lokale LLM-Apps; Gerät sowie Betriebssystem- und App-Version wurden nicht erfasst, es handelt sich also um Eindrücke, nicht um Messungen. Auch die Web-RAG-Umsetzung ist besonders: online stützen sich Antworten auf Live-Quellen, offline fällt sie auf das lokale Wissen zurück – und Sie steuern das Verhalten in den Einstellungen. Für Nutzer, die privaten Offline-Chat ohne technische Modellverwaltung wollen, ist Loci nach Einschätzung von PromptQuorum gut geeignet. Wer fortgeschrittene Modellkontrolle und Quantisierungsflexibilität sucht, findet bei Private LLM (Apple) und PocketPal AI mehr Tiefe; Android-Nutzer, die experimentelle Optionen auf dem Gerät erkunden, finden in Google AI Edge Gallery zusätzliche Modelle. Was sich seit August geändert hat, laut Loci AI: der Desktop als vollwertige Plattform mit größeren Modellen, eine Benchmark-Angabe für Qwen3.8 27B auf einem Mac, die Loci Inference Engine (bei bestimmten Modellen bis zu 7× schneller als llama.cpp), ein Agent-Harness mit Web-Recherche, Tool-Aufrufen, Bild- und Videomodellen und Browsersteuerung sowie Verbindungen zu Messaging-Apps (die die Messaging-Seite von Loci als kommend mit Warteliste beschreibt). Eine Agent-Schnittstelle für den Mac, über die Coding-Agenten die lokalen Modelle von Loci nutzen können, ist zudem auf der Loci-Website dokumentiert. Kurz gesagt: Der Tester empfand Loci auf dem Smartphone als einfach in der Bedienung; Stabilität und plattformübergreifende Konsistenz beruhen auf seinen Eindrücken und auf Aussagen von Loci AI, nicht auf Messungen; die Desktop- und Agent-Funktionen werden hier so beschrieben, wie Loci AI sie darstellt, und die eigenen Tests von PromptQuorum betrafen die Mac-App und eine Android-Telefonverbindung (11. November) sowie, in den August-Notizen, die mobilen Versionen.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Offizielle Loci-Website](https://askloci.ai) – Produktübersicht, Plattform-Downloads, FAQ zur Modellauswahl und die oben genannte Benchmark-Angabe (abgerufen am 23. Oktober 2026).',
-          '[Loci-Agents-Seite](https://askloci.ai/agents) – Agent-Schnittstelle für den Mac, unterstützte Coding-Agenten, Voraussetzungen und Hinweise zur Datenverarbeitung (gelesen am 8. November 2026).',
-          '[Loci-Messaging-Seite](https://askloci.ai/chat/) – Messaging-Integrationen (gelesen am 8. November 2026).',
+          '[Offizielle Loci-Website](https://askloci.ai) – Produktübersicht, Plattform-Downloads, FAQ zur Modellauswahl und die oben genannte Benchmark-Angabe (gelesen am 23. Dezember 2026).',
+          '[Loci-Agents-Seite](https://askloci.ai/agents) – Agent-Schnittstelle für den Mac, unterstützte Coding-Agenten, Voraussetzungen und Hinweise zur Datenverarbeitung (gelesen am 23. Dezember 2026).',
+          '[Loci-Messaging-Seite](https://askloci.ai/chat/) – nennt Messaging-Integrationen als kommend und bietet eine Warteliste an (gelesen am 23. Dezember 2026).',
           '[Loci-Geschwindigkeitsmethodik](https://askloci.ai/speed/research/) – wie Locis Geschwindigkeitsbeobachtungen erhoben werden und was sie nicht belegen.',
-          '[Loci im Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) – Mac-Eintrag, Version 2.0.0 (29. Oktober 2026), macOS 26.2 oder neuer.',
+          '[Loci im Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) – Mac-Eintrag, Version 2.1.9 (25. November 2026), macOS 26.2 oder neuer (gelesen am 23. Dezember 2026).',
           '[Loci-Download-Seite für Windows](https://askloci.ai/windows/) – Beta-Kennzeichnung, x64- und ARM64-Versionen.',
-          '[Loci-Datenschutzerklärung](https://askloci.ai/privacy/) – die Datenschutzbedingungen des Entwicklers.',
-          '[Loci im App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) – iOS-Verfügbarkeit, Versionsverlauf (1.3.40, 5. November 2026), Datenschutz-Nährwertkennzeichnung, Mindest-OS-Anforderungen.',
-          '[Loci bei Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) – Android-Verfügbarkeit.',
+          '[Loci-Datenschutzerklärung](https://askloci.ai/privacy/) – die Datenschutzbedingungen des Entwicklers (Stand 13. Dezember 2026, gelesen am 23. Dezember 2026).',
+          '[Loci im App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) – iOS-Verfügbarkeit, Versionsverlauf (1.3.45, 25. November 2026), Datenschutz-Nährwertkennzeichnung, Mindest-OS-Anforderungen (gelesen am 23. Dezember 2026).',
+          '[Loci bei Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) – Android-Verfügbarkeit, Update-Datum (21. Dezember 2026), Downloads, Bewertung und Abschnitt „Data safety“ (gelesen am 23. Dezember 2026).',
           '[Artificial Analysis](https://artificialanalysis.ai) – Herausgeber des Intelligence Index, den Loci AI zitiert; PromptQuorum hat die Werte nicht unabhängig überprüft.',
           '[Google AI Edge Gallery auf GitHub](https://github.com/google-ai-edge/gallery) – Funktionsliste, unterstützte Modelle, plattformübergreifende Verfügbarkeit.',
           '[Ankündigungs-Blogbeitrag zu Google AI Edge Gallery](https://developers.googleblog.com/google-ai-edge-gallery-now-with-audio-and-on-google-play/) – Ankündigung vom 9. September 2025 zu Audio-Unterstützung und Verfügbarkeit bei Google Play.',
           '[Offizielle Private-LLM-Website](https://privatellm.app/en) – Preise, Datenschutzangaben, Shortcuts-Integration, Plattform-Unterstützung.',
           '[Private-LLM-Modellbibliothek](https://privatellm.app/models) – verfügbare Modelle und Quantisierungsformate.',
+          '[Loci-About-Seite](https://askloci.ai/about/) – Herausgeber, Plattformen, Beta-Status von Mac und Windows (gelesen am 23. Dezember 2026).',
+          '[Loci-Homebrew-Cask](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) – Version und Voraussetzungen des direkten Mac-Downloads (gelesen am 23. Dezember 2026).',
+          '[Ollama-Download-Seite](https://ollama.com/download) und [Ollama-OpenAI-Kompatibilität](https://docs.ollama.com/api/openai-compatibility) – Plattformen und lokaler OpenAI-kompatibler Endpunkt (gelesen am 23. Dezember 2026).',
+          '[LM Studio](https://lmstudio.ai) und [LM-Studio-OpenAI-Kompatibilität](https://lmstudio.ai/docs/developer/openai-compat) – Laufzeit, Ankündigung der iOS-App und lokaler OpenAI-kompatibler Endpunkt (gelesen am 23. Dezember 2026).',
+          '[Locally AI im App Store](https://apps.apple.com/us/app/id6741426692) – Version, Herausgeber und App-Sprachen (gelesen am 23. Dezember 2026).',
         ],
       },
       relatedReading: {
@@ -1259,6 +1344,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Lokale KI auf Ihrem Tablet ausführen: iPad und Android (2026)](/de/power-local-llm/run-ai-on-tablet-ipad-android) — gerätezentrierter Leitfaden für lokale und entfernte Inferenz auf Tablets.',
           '[Beste Mobile-LLM-Modelle in 2026: Phi-4 Mini vs Gemma 4 vs SmolLM](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — Modell-Ebenen-Companion; Benchmarks und Qualitäts-Kompromisse auf mobil.',
           '[Bauen Sie einen lokalen Sprachassistenten auf Ihrem Telefon: Whisper + Lokale KI (Kein Cloud)](/de/power-local-llm/voice-assistant-local-mobile-offline) — vollständig Offline-Sprachpipeline (STT + LLM + TTS) mit gemessener Latenz und Akku-Daten.',
+          '[Locally AI Review: Private Offline-LLMs auf iPhone, iPad und Mac](/de/power-local-llm/locally-ai-review) — eine kostenlose Alternative nur für Apple-Geräte, die zehn App-Sprachen nennt, darunter Deutsch, Japanisch und Koreanisch.',
+          '[Ollama vs LM Studio 2026: Geschwindigkeit, Features & Setup Vergleich](/de/local-llms/ollama-vs-lm-studio) — die beiden Desktop-Modell-Runner im Vergleich.',
           '[Lokale LLM-Softwareverzeichnis 2026](/de/directory) — umfassendes App- und Tool-Verzeichnis für alle Plattformen.',
         ],
       },
@@ -1268,8 +1355,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-22',
-    dateModified: '2026-11-18',
-    next_refresh_due: '2027-05-08',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/loci-ai-review-hero-es.webp',
     title: 'Reseña de Loci AI (2026): IA privada sin conexión para iPhone, Android, iPad, Mac y Windows',
@@ -1277,7 +1364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Loci, desarrollado por Loci AI, Inc., está diseñado para que la IA local se sienta como un asistente normal en lugar de un proyecto de gestión de modelos. Se ejecuta en iPhone, iPad, Android, Mac y Windows, puede funcionar sin conexión después de la configuración, y se posiciona como una alternativa centrada en la privacidad a los servicios de IA en la nube. La app selecciona automáticamente la mejor infraestructura de inferencia (llama.cpp o MLX) para cada modelo en tu hardware, implementa gestión térmica para mantener tu teléfono estable, sincroniza memoria entre conversaciones y puede vincularse a una computadora de escritorio para acceder a modelos más potentes. La pregunta práctica no es si la inferencia local es posible — es si Loci te ofrece suficiente calidad y control sin las descargas de modelos, el uso de almacenamiento y la configuración técnica (seleccionar archivos GGUF manualmente, ajustar cuantizaciones, calcular VRAM) que requieren herramientas más avanzadas de IA local.',
     metaDescription:
-      'Reseña de Loci AI: app de IA privada y gratuita para iPhone, Android, iPad, Mac y Windows. Uso sin conexión, etiqueta de privacidad y comparativa.',
+      '¿Es seguro Loci AI? Reseña de la app de IA gratuita sin conexión para iPhone, Android, iPad, Mac y Windows: privacidad, etiquetas y rivales.',
     twitterDescription:
       'Reseña de Loci AI 2026: IA sin conexión que simplemente funciona en iPhone, Android, iPad, Mac y Windows. Privacidad, precios, configuración y comparativas con Private LLM y Google AI Edge Gallery.',
     audience:
@@ -1302,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android', 'Mac', 'Windows PC'],
     leadAnswerBlock:
-      '**Loci es más atractivo si tu prioridad es una IA en el dispositivo con poca fricción en lugar de gestionar modelos a mano.** Funciona en iPhone, iPad, Android, Mac y Windows, elige automáticamente un modelo adecuado para tu hardware y te deja descargar otros después. Loci AI describe Gemma 4 E2B/E4B como el mejor razonamiento disponible en un teléfono y afirma que el escritorio es ahora una plataforma de primera clase, con modelos mucho más grandes en Mac y Windows (ambas afirmaciones son declaraciones del creador y PromptQuorum no las ha probado; consulta «La voz del creador»). En Mac, el sitio web de Loci documenta además una interfaz de agentes que permite a agentes de programación como Claude Code y Codex usar los modelos locales de Loci. Los usuarios avanzados también pueden vincular su teléfono a un Mac o PC (Loci Link) para ejecutar esos modelos desde el móvil. Quienes quieran elegir cuantizaciones, importar modelos o usar bibliotecas más grandes deberían comparar con alternativas más técnicas como Private LLM o PocketPal AI.',
+      '**Loci es una app gratuita que ejecuta IA en iPhone, iPad, Android, Mac y Windows y elige un modelo para tu hardware. Según Loci AI, el chat funciona sin conexión tras configurarla; la búsqueda web necesita internet. Revisa su política de privacidad antes de compartir datos sensibles.**',
     quickAnswerTop: {
       es: {
         question: '¿Debería usar Loci para IA privada sin conexión?',
@@ -1312,10 +1399,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratis, sin suscripción, funciona en 5 plataformas (iPhone/iPad/Android/Mac/Windows).',
           'Según Loci AI, puede funcionar sin conexión después de descargar la aplicación y el modelo (no se probó el uso sin conexión en el Mac).',
           'Sin cuenta; el chat permanece en el dispositivo según Loci AI. La etiqueta de la App Store indica ubicación, identificadores y datos de uso como vinculados a ti.',
-          'Las funciones opcionales (búsqueda web a través de DuckDuckGo, entrada de voz en Windows) requieren internet.',
+          'Las funciones opcionales (búsqueda web, servicios de voz en línea en Android y Windows) requieren internet.',
           'La calidad y selección de modelos es menos flexible que Private LLM o PocketPal AI.',
         ],
-        updatedDate: '2026-11-08',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1341,12 +1428,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Loci es una app de IA gratuita que funciona en el dispositivo para iPhone, iPad, Android, Mac y Windows, creada por Loci AI, Inc.',
-          'Loci elige automáticamente un modelo adecuado para tu hardware y puedes descargar otros después (Gemma, Qwen, Llama, Phi). En dispositivos Apple también puede usar el modelo fundacional del sistema de Apple donde esté disponible.',
+          'Loci elige automáticamente un modelo adecuado para tu hardware y puedes descargar otros después (Gemma, Qwen, Llama, Phi). Las páginas actuales de Loci ya no mencionan el modelo fundacional del sistema de Apple (leído el 23 de diciembre de 2026); comprueba en la app si tu dispositivo lo ofrece.',
           'Configuración mínima: sin archivos GGUF ni elección de cuantización, solo descarga y chatea. Loci selecciona el mejor entorno de ejecución (llama.cpp o MLX) para tu hardware.',
           'Declaración de privacidad: las conversaciones permanecen en el dispositivo; las funciones opcionales (RAG web, voz) requieren internet. El RAG web fundamenta las respuestas en fuentes en vivo cuando hay conexión y vuelve limpiamente al modelo local sin conexión.',
           'Funciones destacadas según Loci AI: Loci Link (vinculación escritorio/teléfono para modelos potentes), memoria global entre conversaciones, gestión térmica, descargas en segundo plano y resistencia a cierres inesperados.',
-          'Según Loci AI: Mac y Windows ejecutan modelos mucho más grandes, Loci tiene su propio motor de inferencia con mejoras de velocidad de hasta 7× frente a llama.cpp en ciertos modelos, su arnés de agentes añade investigación web, herramientas de archivos, modelos de imagen y vídeo y control del navegador, y Loci se conecta con Discord, Slack, iMessage, Telegram, WhatsApp y más.',
-          'Documentado en el sitio web de Loci (consultado el 8 de noviembre de 2026): una interfaz de agentes para Mac con herramientas MCP y un endpoint local compatible con OpenAI, de modo que agentes de programación como Claude Code, Codex y Cursor pueden enviar tareas a los modelos locales de Loci. Requiere Apple silicon y macOS 26.2 o posterior.',
+          'Según Loci AI: Mac y Windows ejecutan modelos mucho más grandes, Loci tiene su propio motor de inferencia con mejoras de velocidad de hasta 7× frente a llama.cpp en ciertos modelos, su arnés de agentes añade investigación web, herramientas de archivos, modelos de imagen y vídeo y control del navegador, y Loci se conecta con Discord, Slack, iMessage, Telegram, WhatsApp y más (la página de mensajería de Loci describe esas conexiones como próximas y ofrece una lista de espera el 23 de diciembre de 2026).',
+          'Documentado en el sitio web de Loci (leído el 23 de diciembre de 2026): una interfaz de agentes para Mac con herramientas MCP y un endpoint local compatible con OpenAI, de modo que agentes de programación como Claude Code, Codex y Cursor pueden enviar tareas a los modelos locales de Loci. Requiere Apple silicon y macOS 26.2 o posterior.',
+          'Estado de las tiendas, leído el 23 de diciembre de 2026: Google Play muestra una actualización del 21 de diciembre de 2026; la app de iOS está en la versión 1.3.45 y la de la Mac App Store en la 2.1.9, ambas publicadas el 25 de noviembre de 2026. Según la [página Acerca de](https://askloci.ai/about/) de Loci, las apps de Mac y Windows están en beta.',
           'El registro fechado de primera mano de PromptQuorum es la [prueba práctica del 11 de noviembre de 2026](/es/power-local-llm/loci-ai-hands-on-test) (app de Mac, enlace con un teléfono Android, servidor MCP); la versión de Windows, las apps de iPhone y iPad, el motor de inferencia, las funciones de agentes, las integraciones de mensajería y la gama completa de modelos no se probaron.',
           'No es lo ideal para quienes necesitan conocimiento web en vivo sin conexión, control profundo de GGUF/cuantización o pilas de voz totalmente documentadas.',
         ],
@@ -1355,13 +1443,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-loci',
         title: 'Qué es Loci',
         content: [
-          'Loci es un asistente de IA orientado al consumidor que funciona en el dispositivo y está disponible en iPhone (iOS 18.0+), iPad (iPadOS 18.0+), Android, Mac y Windows; la ficha de la App Store indica además visionOS 2.0+. Creada por Loci AI, Inc., la app es gratuita, sin suscripción, sin anuncios y sin necesidad de cuenta, según Loci AI. La ficha de la App Store de iOS indica la versión 1.3.40 como publicada el 5 de noviembre de 2026, y una [ficha independiente de la Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) indica la versión 2.0.0, publicada el 29 de octubre de 2026 (macOS 26.2 o posterior), por lo que la app se actualiza con frecuencia; la [página de descarga de Windows](https://askloci.ai/windows/) marca la versión de Windows como beta. Las condiciones del desarrollador están en su [política de privacidad](https://askloci.ai/privacy/).',
-          'Arquitectura del modelo: Loci puede usar "el modelo de fundación integrado de Apple o descargar de 10+ modelos de código abierto curados, incluyendo Gemma, Qwen, Llama y Phi — todos ejecutándose localmente en tu dispositivo." Esto significa que la inferencia ocurre en el dispositivo después de la configuración, no en la nube.',
-          'Posicionamiento de privacidad: la afirmación oficial es "El chat se procesa en tu dispositivo y no se carga. No hay cuenta, no hay copia en el servidor de tus conversaciones, y no se entrena con tus palabras." Según el sitio web, las consultas de búsqueda van directamente a proveedores externos cuando usas la búsqueda web. La etiqueta de privacidad de la App Store, que PromptQuorum leyó el 23 de octubre de 2026, es más detallada que esa afirmación: bajo "Datos vinculados a ti" enumera Ubicación, Identificadores, Datos de uso y Diagnósticos, con finalidades que incluyen análisis, funcionalidad de la app y "publicidad o marketing del desarrollador". La etiqueta la rellena el propio desarrollador. Una versión anterior de esta reseña describía los datos como no vinculados a tu identidad; la etiqueta ahora indica lo contrario.',
-          'Las funciones opcionales incluyen análisis de fotos, modo de voz, integración de calendario/recordatorios y búsqueda web a través de DuckDuckGo. La advertencia: la búsqueda web y la entrada de voz en Windows requieren conexión a internet, lo que cambia la historia de "sin conexión" si se usan.',
-          'Apps de mensajería (según Loci AI): en noviembre de 2026, Michael Waldman comunicó a PromptQuorum que Loci puede conectarse con Discord, Slack, iMessage, Telegram, WhatsApp y más, y que el procesamiento del modelo y del agente se ejecuta en tu propio Mac, mientras que las solicitudes web y los mensajes siguen pasando por los sitios web y los servicios de mensajería que uses.',
-          'Interfaz de agentes en Mac (documentada por Loci AI): la [página de agentes de Loci](https://askloci.ai/agents) indica que los agentes de programación (cita Claude Code, Codex, Cursor, Gemini CLI, Antigravity y Copilot CLI) pueden llamar a Loci mediante herramientas MCP y un endpoint local compatible con OpenAI, de modo que tareas seleccionadas se ejecutan en un modelo local en tu Mac. Indica como requisitos Apple silicon, macOS 26.2 o posterior y 8 GB de memoria, señala que algunas herramientas necesitan Loci 0.1.28 o posterior, ofrece a los Mac Intel solo la versión de la App Store sin la interfaz de agentes y menciona Windows como una fase posterior. La página también señala que las entradas de las herramientas y los resultados devueltos pasan a la conversación de tu agente de programación y se rigen por las políticas de datos de ese servicio. PromptQuorum ha leído la página, pero no ha probado la interfaz.',
-          'Funciones según el sitio web (declaración del creador): el [sitio web de Loci](https://askloci.ai) describe además una biblioteca de documentos para hacer preguntas sobre tus archivos, notas de reuniones locales (transcripción y resúmenes de puntos principales, decisiones y próximos pasos), dictado local, ayuda para escribir y descripción de imágenes, además de un emparejamiento cifrado entre tus propios dispositivos para Loci Link. PromptQuorum no ha probado estas funciones.',
+          'Loci es un asistente de IA orientado al consumidor que funciona en el dispositivo y está disponible en iPhone (iOS 18.0+), iPad (iPadOS 18.0+), Android, Mac y Windows; la ficha de la App Store indica además visionOS 2.0+. Creada por Loci AI, Inc., la app es gratuita, sin suscripción, sin anuncios y sin necesidad de cuenta, según Loci AI. PromptQuorum leyó las fichas de las tiendas el 23 de diciembre de 2026: la ficha de la App Store de iOS («Loci: Unlimited, Private AI») indica la versión 1.3.45, publicada el 25 de noviembre de 2026; una [ficha independiente de la Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) («Private & Local AI: Loci») indica la versión 2.1.9, publicada también el 25 de noviembre de 2026 (macOS 26.2 o posterior); y la [ficha de Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) («Loci - Private, Offline AI») muestra una actualización del 21 de diciembre de 2026. La [página de descarga de Windows](https://askloci.ai/es/windows/) marca la versión de Windows como beta, y la [página Acerca de](https://askloci.ai/about/) de Loci llama beta a las apps de Mac y Windows. Las tiendas muestran además más de 100 000 descargas y una nota de 4,8 con 10,7 mil valoraciones en Google Play, y una nota de 4,9 con 247 valoraciones en la App Store de EE. UU.; esas cifras cambian a diario. Las condiciones del desarrollador están en su [política de privacidad](https://askloci.ai/privacy/).',
+          'Arquitectura del modelo: el sitio web de Loci cita Gemma, Qwen, Llama y Phi entre los modelos descargables, y la descripción de la ficha de iOS cita Gemma 4, Qwen 3.5 y Llama y dice que Loci solo ofrece modelos que tu teléfono puede ejecutar de verdad. Tras la configuración, la inferencia ocurre en el dispositivo, no en la nube. El sitio web y las descripciones de las tiendas que PromptQuorum leyó el 23 de diciembre de 2026 ya no mencionan el modelo fundacional del sistema de Apple; comprueba en la app si tu dispositivo lo ofrece.',
+          'Posicionamiento de privacidad: la afirmación oficial del sitio web de Loci (leído el 23 de diciembre de 2026) es, en síntesis, que el chat local se procesa en tu dispositivo y no se sube; no hay cuenta, ni copia de tus conversaciones en el servidor, ni entrenamiento con tus palabras. Las condiciones del desarrollador están en su [política de privacidad](https://askloci.ai/privacy/) (con fecha 13 de diciembre de 2026), que indica que una búsqueda web envía una consulta derivada de tu pregunta y del contexto relevante directamente al proveedor de búsqueda. La etiqueta de privacidad de la App Store de EE. UU., que PromptQuorum leyó el 23 de diciembre de 2026, es más detallada que esa afirmación: bajo «Datos vinculados a ti» enumera ubicación aproximada, ID de usuario, ID de dispositivo, interacción con el producto y datos de fallos, rendimiento y otros diagnósticos, con finalidades de publicidad o marketing, análisis y funcionalidad de la app. La etiqueta la rellena el propio desarrollador.',
+          'Detalles de la política de privacidad (con fecha 13 de diciembre de 2026, leída el 23 de diciembre de 2026): con un modelo en el dispositivo, las preguntas, respuestas, el historial de chat, los adjuntos, los recuerdos y las instrucciones personalizadas permanecen en tu dispositivo, salvo que uses una función que los comparta. Según la política, el envío de diagnósticos está activado por defecto en la mayoría de las versiones y se puede desactivar, lo que también detiene la medición de anuncios dentro de la app; en la versión de Microsoft Store permanece desactivado hasta que lo actives. Las versiones de Android y de la App Store usan Google Analytics for Firebase para medir anuncios, con los ID de publicidad y la personalización de anuncios desactivados y sin contenido de chat. Entre los proveedores citados figuran PostHog (análisis), Supabase (almacenamiento), Vercel (alojamiento), Cloudflare (Loci Link) y Google Cloud (asistentes conectados). Loci AI indica que elimina los diagnósticos a los 12 meses y los comentarios a los 90 días, que almacena los datos en Estados Unidos y que ofrece Loci solo a personas de 16 años o más. La sección «Seguridad de los datos» de Google Play dice que la app puede compartir ubicación, actividad en la app e ID de dispositivo u otros ID con terceros; esas declaraciones las hace el propio desarrollador.',
+          'Las funciones opcionales incluyen análisis de fotos, modo de voz y dictado, integración de calendario/recordatorios y búsqueda web; según la política de privacidad, Loci puede llegar a Bing, DuckDuckGo, Exa, Google, Mojeek y Wikipedia, entre otros. La advertencia: la búsqueda web requiere conexión a internet y, según la política de privacidad, en Android y Windows el servicio de voz del sistema puede procesar el audio en línea según tu configuración, lo que cambia la historia de «sin conexión» si se usan.',
+          'Apps de mensajería (según Loci AI): en noviembre de 2026, Michael Waldman comunicó a PromptQuorum que Loci puede conectarse con Discord, Slack, iMessage, Telegram, WhatsApp y más, y que el procesamiento del modelo y del agente se ejecuta en tu propio Mac, mientras que las solicitudes web y los mensajes siguen pasando por los sitios web y los servicios de mensajería que uses. La [página de mensajería](https://askloci.ai/chat/) de Loci (leída el 23 de diciembre de 2026) dice que Loci llegará pronto a iMessage, Discord, Slack, Telegram, WhatsApp y más, y ofrece una lista de espera; por eso la disponibilidad no está confirmada.',
+          'Interfaz de agentes en Mac (documentada por Loci AI): la [página de agentes de Loci](https://askloci.ai/es/agents) indica que los agentes de programación (cita Claude Code, Codex, Cursor, Gemini CLI, Antigravity y Copilot CLI) pueden llamar a Loci mediante herramientas MCP y un endpoint local compatible con OpenAI, de modo que tareas seleccionadas se ejecutan en un modelo local en tu Mac. Indica como requisitos Apple silicon, macOS 26.2 o posterior y 8 GB de memoria, señala que algunas herramientas necesitan Loci 0.1.28 o posterior, ofrece a los Mac Intel solo la versión de la App Store sin la interfaz de agentes y menciona Windows como una fase posterior. La página también señala que las entradas de las herramientas y los resultados devueltos pasan a la conversación de tu agente de programación y se rigen por las políticas de datos de ese servicio. PromptQuorum ha leído la página, pero no ha probado la interfaz.',
+          'Funciones según el sitio web (declaración del creador): el [sitio web de Loci](https://askloci.ai/es/) describe además una biblioteca de documentos para hacer preguntas sobre tus archivos, notas de reuniones locales (transcripción y resúmenes de puntos principales, decisiones y próximos pasos), dictado local, ayuda para escribir y descripción de imágenes, además de un emparejamiento cifrado entre tus propios dispositivos para Loci Link. PromptQuorum no ha probado estas funciones.',
         ],
       },
       howLocalAiWorks: {
@@ -1371,14 +1460,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Loci ofrece dos posibles caminos para la IA en el dispositivo:',
         ],
         items: [
-          '**Modelo de fundación del sistema Apple** — en dispositivos Apple compatibles (iPhone, iPad, Mac con versiones recientes de iOS/macOS), Loci puede usar un modelo de fundación integrado en el dispositivo proporcionado por Apple. Este camino no requiere descarga de modelo, fricción mínima de configuración, y es el más simple en plataformas Apple.',
+          '**Modelo de fundación del sistema Apple (no confirmado)** — Loci ha descrito el uso del modelo de fundación en el dispositivo de Apple en iPhone, iPad y Mac compatibles, pero PromptQuorum no encontró ninguna mención en el sitio web ni en las descripciones de las tiendas de Loci el 23 de diciembre de 2026. Si tu dispositivo lo ofrece, no hay descarga de modelo; compruébalo en la app.',
           '**Modelos de pesos abiertos descargables**: Loci recomienda el modelo que mejor se ajusta a tu hardware cuando lo configuras por primera vez, y puedes descargar otros después (Gemma, Qwen, Llama, Phi). Loci AI incluye Gemma 4 E2B/E4B y Qwen3.8 en su gama actual (declaración del creador). Los archivos de modelos del tamaño de un teléfono suelen ocupar entre 1 y 5 GB. Tras la descarga, la inferencia se ejecuta en el dispositivo; no hace falta internet para chatear. Llegan modelos nuevos de forma continua, una vez verificados en hardware de teléfono.',
           '**Flexibilidad de entorno de ejecución**: Loci elige el mejor entorno de inferencia para cada modelo y dispositivo: llama.cpp para modelos GGUF y MLX de Apple para un rendimiento óptimo en Apple silicon. Es decir, la interfaz sencilla oculta un ajuste sofisticado: la app elige el camino más rápido para ese modelo en tu hardware (midiendo el tiempo hasta el primer token y los tokens por segundo), en lugar de obligar al usuario a entender los entornos de ejecución.',
           '**Modelos de escritorio (declaración del creador)**: Loci AI afirma que Mac y Windows ejecutan ahora modelos mucho más grandes que los teléfonos. Su sitio web cita el Intelligence Index v4.3.2 de [Artificial Analysis](https://artificialanalysis.ai) (14 de octubre de 2026): Qwen3.8 27B en un Mac obtiene 34, por delante de Claude Opus 4.6 (32) y GPT-5.2 (30), valores que Loci AI marca como estimados. PromptQuorum no ha verificado estas cifras de forma independiente, y la puntuación de un índice no predice cómo rendirá un modelo en tus propias tareas.',
           '**Motor de inferencia y arnés de agentes (según Loci AI)**: Loci AI dice haber creado su propio Loci Inference Engine y comunica mejoras de velocidad de hasta 7× frente a llama.cpp en ciertos modelos. Su arnés de agentes combina modelos locales con recuperación web y un agente de investigación, llamadas a herramientas y programación (crear y editar archivos, trabajar con carpetas), modelos de imagen y vídeo, y control local de varias instancias de navegador independientes a la vez. «Hasta 7×» es el mejor resultado que comunica Loci AI, en ciertos modelos.',
         ],
         note:
-          'Los umbrales exactos de dispositivo/SO que determinan qué plataformas reciben el modelo fundacional de Apple y cuáles deben descargar un modelo no están documentados públicamente. Asume que la compatibilidad varía según el dispositivo, la versión del SO, la versión de la app, el almacenamiento y la región; no esperes un comportamiento idéntico en todos tus dispositivos. Última verificación con el sitio web de Loci y las fichas de la App Store el 2026-11-08.',
+          'Los umbrales exactos de dispositivo/SO que determinan qué plataformas reciben el modelo fundacional de Apple y cuáles deben descargar un modelo no están documentados públicamente. Asume que la compatibilidad varía según el dispositivo, la versión del SO, la versión de la app, el almacenamiento y la región; no esperes un comportamiento idéntico en todos tus dispositivos. PromptQuorum leyó el sitio web de Loci y las fichas de las tiendas el 23 de diciembre de 2026.',
       },
       testingNotes: {
         id: 'testing-notes',
@@ -1403,7 +1492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Beneficio': 'Privacidad',
             'Qué significa en uso real': 'Según Loci AI, el chat se procesa en tu dispositivo (afirmación del desarrollador).',
-            'Limitación / salvedad': 'Las funciones opcionales (búsqueda web de DuckDuckGo, entrada de voz de Windows) requieren conectividad y pueden dejar rastros de datos.',
+            'Limitación / salvedad': 'Las funciones opcionales (búsqueda web, servicios de voz en línea en Android y Windows) requieren conectividad y pueden dejar rastros de datos.',
           },
           {
             'Beneficio': 'Capaz de funcionar sin conexión después de configuración',
@@ -1423,7 +1512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Beneficio': 'Fricción mínima de configuración',
             'Qué significa en uso real': 'Sin selección de archivos GGUF, sin ajuste de cuantización, sin cálculos de VRAM.',
-            'Limitación / salvedad': 'La selección de modelo es curada y limitada (10+ modelos). No puedes importar tus propios archivos GGUF.',
+            'Limitación / salvedad': 'Loci cita modelos Gemma, Qwen, Llama y Phi; PromptQuorum no encontró ninguna página que describa la importación de archivos GGUF propios (23 de diciembre de 2026).',
           },
           {
             'Beneficio': 'El límite de rendimiento del dispositivo es tu único límite',
@@ -1480,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Plataforma': 'iPhone',
-            'Qué esperar': 'Loci funciona en iOS 18.0+. Puede usar el modelo de fundación en el dispositivo de Apple o descargar un modelo compacto de pesos abiertos (Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB). Chat, análisis de fotos, modo de voz e integración de calendario disponibles.',
+            'Qué esperar': 'Loci funciona en iOS 18.0+. Descarga un modelo compacto de pesos abiertos (Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB); el modelo de fundación de Apple no está confirmado (consulta «Cómo funciona la IA local en Loci»). Chat, análisis de fotos, modo de voz e integración de calendario disponibles. La ficha de la App Store es gratuita y ofrece la interfaz en inglés, alemán y español (tiendas de EE. UU., Alemania, Japón y Corea; leído el 23 de diciembre de 2026).',
             'Nota importante': 'El requisito de iOS 18+ excluye iPhone X, iPhone 8 y anteriores. Los umbrales exactos de dispositivo/chip para compatibilidad con modelo de fundación Apple no están documentados públicamente.',
           },
           {
@@ -1490,17 +1579,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Plataforma': 'Android',
-            'Qué esperar': 'Disponible en Google Play. Puede descargar modelos de pesos abiertos (Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, ~2–5 GB). No hay un modelo de sistema integrado equivalente al modelo fundacional de Apple.',
+            'Qué esperar': 'Disponible en Google Play. Puede descargar modelos de pesos abiertos (Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, ~2–5 GB). No hay un modelo de sistema integrado equivalente al modelo fundacional de Apple. La ficha de Google Play («Loci - Private, Offline AI») muestra una actualización del 21 de diciembre de 2026, más de 100 000 descargas y una nota de 4,8 con 10,7 mil valoraciones (leído el 23 de diciembre de 2026).',
             'Nota importante': 'El rendimiento varía ampliamente entre dispositivos Android debido a fragmentación de chipset, RAM y versión del SO. Los teléfonos de gama alta (serie Snapdragon 8, 8+ GB RAM) manejan mejor los modelos.',
           },
           {
             'Plataforma': 'Mac',
-            'Qué esperar': 'Descarga desde [askloci.ai](https://askloci.ai) o desde la [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) (versión 2.0.0, 29 de octubre de 2026, macOS 26.2 o posterior). Puede usar el modelo fundacional de Apple en el dispositivo, descargar modelos de pesos abiertos o conectarse a Ollama en el mismo Mac para acceder a una biblioteca más amplia. Loci AI documenta una interfaz de agentes para agentes de programación en Mac.',
-            'Nota importante': 'La interfaz de agentes indica como requisitos Apple silicon, macOS 26.2 o posterior y 8 GB de memoria; los Mac Intel reciben la versión de la App Store sin ella. El soporte del modelo de fundación específico de Mac de Apple no está documentado. Los usuarios avanzados pueden ejecutar Ollama localmente y conectar sus modelos a Loci para ampliar el acceso a modelos.',
+            'Qué esperar': 'Descarga desde [askloci.ai](https://askloci.ai/es/) o desde la [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) («Private & Local AI: Loci», versión 2.1.9, 25 de noviembre de 2026, macOS 26.2 o posterior). El [cask de Homebrew](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) del fabricante indica la versión 2.3.4 para la descarga directa y exige Apple silicon (leído el 23 de diciembre de 2026). Descarga modelos de pesos abiertos (el modelo fundacional de Apple no está confirmado). Loci AI documenta una interfaz de agentes para agentes de programación en Mac.',
+            'Nota importante': 'La interfaz de agentes indica como requisitos Apple silicon, macOS 26.2 o posterior y 8 GB de memoria; los Mac Intel reciben la versión de la App Store sin ella, y según la página de agentes la versión de la App Store no tiene API para agentes. El soporte del modelo de fundación específico de Mac de Apple no está documentado.',
           },
           {
             'Plataforma': 'Windows',
-            'Qué esperar': 'Descarga desde [askloci.ai](https://askloci.ai/windows/); la página marca la versión como beta y ofrece instaladores x64 y ARM64. Puede descargar modelos de pesos abiertos (mismas familias que Android: Gemma, Qwen, Llama, Phi). La entrada de voz requiere conexión a internet (a diferencia de otras plataformas). La página de agentes de Loci indica la interfaz de agentes para Windows como una fase posterior.',
+            'Qué esperar': 'Descarga desde [askloci.ai](https://askloci.ai/es/windows/); la página marca la versión como beta y ofrece instaladores x64 y ARM64. Puede descargar modelos de pesos abiertos (mismas familias que Android: Gemma, Qwen, Llama, Phi). Según el sitio web de Loci, la entrada de voz en Windows es en línea; según la política de privacidad, el servicio de voz de Windows puede procesar el audio en línea según tu configuración, y la versión de Microsoft Store mantiene desactivado el envío de diagnósticos hasta que lo actives. La página de agentes de Loci indica la interfaz de agentes para Windows como una fase posterior.',
             'Nota importante': 'El soporte de Windows es el menos documentado de las cinco plataformas. El rendimiento depende de GPU/CPU; requiere suficiente espacio en disco para almacenamiento de modelos (~2–5 GB).',
           },
         ],
@@ -1515,9 +1604,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Aplicación': 'Loci',
             'Mejor para': 'Chat privado multiplataforma sin fricción',
             'Nivel de configuración': 'Mínimo (descarga, usa)',
-            'Flexibilidad de modelo': 'Biblioteca curada (~10 modelos); no puedes importar GGUF',
+            'Flexibilidad de modelo': 'Familias Gemma, Qwen, Llama y Phi; sin página de importación GGUF (leído el 23 de diciembre de 2026)',
             'Enfoque de plataforma': 'iPhone/iPad/Android/Mac/Windows (5 plataformas)',
-            'Limitación clave': 'La selección de modelo es limitada; sin importación de GGUF; modelos pequeños muestran límites de calidad en temas matizados',
+            'Limitación clave': 'Selección limitada a las familias que cita Loci; PromptQuorum no encontró importación de GGUF; modelos pequeños muestran límites de calidad en temas matizados',
           },
           {
             'Aplicación': 'Private LLM',
@@ -1543,6 +1632,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Enfoque de plataforma': 'Primero Android (iOS, macOS también soportados)',
             'Limitación clave': 'Más experimental/técnico; no es un reemplazo directo de Loci',
           },
+          {
+            'Aplicación': 'Ollama / LM Studio',
+            'Mejor para': 'Elegir y ejecutar tus propios modelos en un ordenador',
+            'Nivel de configuración': 'Medio (eliges y gestionas los modelos tú mismo)',
+            'Flexibilidad de modelo': 'Tú eliges modelos y motores; LM Studio cita MLX y llama.cpp',
+            'Enfoque de plataforma': 'Ollama: descargas para macOS, Linux y Windows. LM Studio: descarga para Windows y «Bionic for iOS» en su página principal',
+            'Limitación clave': 'Ambos documentan endpoints compatibles con OpenAI (Ollama, LM Studio); Loci documenta uno solo para la descarga directa de Mac',
+          },
+          {
+            'Aplicación': '[Locally AI](/es/power-local-llm/locally-ai-review)',
+            'Mejor para': 'Chat gratuito sin conexión en iPhone y iPad con Apple MLX',
+            'Nivel de configuración': 'Bajo (sin inicio de sesión, descarga de modelo)',
+            'Flexibilidad de modelo': 'Llama, Gemma, Qwen, DeepSeek y más (ficha de la App Store)',
+            'Enfoque de plataforma': 'iPhone/iPad (Element Labs Inc, versión 1.67.0, 4 de noviembre de 2026)',
+            'Limitación clave': 'Solo dispositivos Apple; su ficha ofrece diez idiomas de interfaz, entre ellos español, japonés y coreano, frente a inglés, alemán y español en Loci',
+          },
         ],
       },
       whoShouldUse: {
@@ -1563,11 +1668,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Quién no debería usar Loci',
         items: [
-          '**Usuario que espera razonamiento de frontera en un teléfono o integración web en vivo.** Los modelos del tamaño de un teléfono tienen un techo de parámetros que superan los modelos más grandes de la nube, incluso con la gestión de contexto de Loci. Loci AI afirma que Mac y Windows ejecutan ahora modelos mucho más grandes (declaración del creador, no probada por PromptQuorum); para análisis de alto riesgo, razonamiento complejo de varios pasos, generación de código o conexión web en vivo, comprueba antes esa afirmación con tus propias tareas. En nuestra valoración, Loci encaja muy bien en tareas de asistente personal, borradores y razonamiento dentro de su ámbito de diseño.',
-          '**Usuario que necesita conocimiento web en vivo sin conexión.** Loci tiene búsqueda web de DuckDuckGo opcional, pero requiere internet. Los modelos locales no tienen concepto de "hoy" o eventos actuales.',
+          '**Usuario que espera razonamiento de frontera en un teléfono o integración web en vivo.** Los modelos del tamaño de un teléfono tienen un techo de parámetros que superan los modelos más grandes de la nube, incluso con la gestión de contexto de Loci. Loci AI afirma que Mac y Windows ejecutan ahora modelos mucho más grandes (declaración del creador, no probada por PromptQuorum); para análisis de alto riesgo, razonamiento complejo de varios pasos, generación de código o conexión web en vivo, comprueba antes esa afirmación con tus propias tareas. Según la valoración de PromptQuorum, Loci encaja muy bien en tareas de asistente personal, borradores y razonamiento dentro de su ámbito de diseño.',
+          '**Usuario que necesita conocimiento web en vivo sin conexión.** Loci tiene búsqueda web opcional, pero requiere internet. Los modelos locales no tienen concepto de "hoy" o eventos actuales.',
           '**Desarrollador que quiere control integral de modelo/inferencia.** Si necesitas hacer benchmark de cuantizaciones diferentes, comparar velocidades de token/segundo o ajustar parámetros de muestreo, Private LLM o PocketPal AI ofrecen más profundidad.',
-          '**Usuario construyendo un asistente de voz completo sin conexión.** Loci tiene una característica de "modo de voz", pero la implementación (si es ASR/TTS local o APIs del sistema Apple) no está documentada públicamente y PromptQuorum no la ha probado. Para una pila de voz completa sin conexión y documentada, ve a [Construye un asistente de voz local en tu teléfono](/es/power-local-llm/voice-assistant-local-mobile-offline) para la tubería Whisper + LLM + TTS recomendada.',
-          '**Usuario manejando información altamente sensible.** Antes de usar Loci para trabajo privado/confidencial, revisa la política de privacidad actual y etiqueta de nutrición de privacidad en la App Store. La etiqueta de la App Store enumera Ubicación, Identificadores, Datos de uso y Diagnósticos como datos vinculados a ti, con publicidad/marketing y análisis entre las finalidades, así que lee primero la política completa.',
+          '**Usuario construyendo un asistente de voz completo sin conexión.** Según la política de privacidad de Loci, Loci puede transcribir la voz en el dispositivo, y en Android y Windows el servicio de voz del sistema puede procesar el audio en línea según tu configuración. PromptQuorum no ha probado la voz en iPhone, iPad, Android ni Windows. Para una pila de voz completa sin conexión y documentada, ve a [Construye un asistente de voz local en tu teléfono](/es/power-local-llm/voice-assistant-local-mobile-offline) para la tubería Whisper + LLM + TTS recomendada.',
+          '**Usuario manejando información altamente sensible.** Antes de usar Loci para trabajo privado/confidencial, revisa la política de privacidad actual y etiqueta de nutrición de privacidad en la App Store. La etiqueta de la App Store de EE. UU. enumera ubicación aproximada, identificadores, interacción con el producto y diagnósticos como datos vinculados a ti, con publicidad o marketing y análisis entre las finalidades, así que lee primero la política completa.',
         ],
       },
       faq: {
@@ -1576,27 +1681,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Incluye Loci un modelo de IA automáticamente?',
-            a: 'No siempre. En dispositivos Apple compatibles (iPhone, iPad, Mac), Loci puede usar el modelo de fundación en el dispositivo de Apple sin pasos adicionales. En Android y Windows, o si el modelo del sistema Apple no está disponible en tu dispositivo, debes descargar un modelo la primera vez que uses chat (Gemma, Qwen, Llama o Phi — aproximadamente 2–4 GB dependiendo del modelo). Después de la descarga única, el modelo permanece en tu dispositivo.',
+            a: 'No siempre. Cuenta con descargar un modelo la primera vez que uses el chat. Las páginas actuales de Loci ya no mencionan el modelo fundacional del sistema de Apple en iPhone, iPad y Mac (leído el 23 de diciembre de 2026), así que comprueba en la app si tu dispositivo lo ofrece. En Android y Windows hay que descargar un modelo (Gemma, Qwen, Llama o Phi — aproximadamente 2–4 GB dependiendo del modelo). Después de la descarga única, el modelo permanece en tu dispositivo.',
           },
           {
             q: '¿Es Loci completamente privado?',
-            a: 'La afirmación oficial de Loci es que "El chat se procesa en tu dispositivo y no se carga." Sin embargo: (1) las funciones opcionales como búsqueda web de DuckDuckGo y entrada de voz de Windows requieren internet y pueden crear rastros de datos; (2) la etiqueta de privacidad de la App Store enumera Ubicación, Identificadores, Datos de uso y Diagnósticos como "Datos vinculados a ti", con análisis, funcionalidad de la app y publicidad o marketing del desarrollador entre las finalidades declaradas (autodeclarado por el desarrollador); (3) las actualizaciones de aplicaciones y descargas de modelos requieren internet; (4) cuando un agente de programación o un asistente conectado usa Loci, las entradas y los resultados pasan a la conversación de ese servicio y se rigen por su política de datos, y la política de privacidad (actualizada el 5 de noviembre de 2026) indica que los resultados para asistentes conectados en Mac pasan por un servicio de conexión que los conserva como máximo una hora y que el envío de diagnósticos está activado por defecto en la mayoría de las versiones, salvo que lo desactives. Para máxima seguridad de privacidad, verifica la política de privacidad actual e inhabilita funciones en línea opcionales si la privacidad es crítica.',
+            a: 'La afirmación oficial de Loci es, en síntesis, que el chat local se procesa en tu dispositivo y no se sube. Sin embargo: (1) las funciones opcionales como la búsqueda web y los servicios de voz en línea en Android y Windows requieren internet y pueden crear rastros de datos; (2) la etiqueta de privacidad de la App Store de EE. UU. enumera ubicación aproximada, identificadores, interacción con el producto y diagnósticos como «Datos vinculados a ti», con análisis, funcionalidad de la app y publicidad o marketing entre las finalidades declaradas (autodeclarado por el desarrollador); (3) las actualizaciones de aplicaciones y descargas de modelos requieren internet; (4) cuando un agente de programación o un asistente conectado usa Loci, las entradas y los resultados pasan a la conversación de ese servicio y se rigen por su política de datos, y la política de privacidad (con fecha 13 de diciembre de 2026) indica que los resultados para asistentes conectados en Mac pasan por un servicio de conexión que los conserva como máximo una hora y que el envío de diagnósticos está activado por defecto en la mayoría de las versiones, salvo que lo desactives. Para máxima seguridad de privacidad, verifica la política de privacidad actual e inhabilita funciones en línea opcionales si la privacidad es crítica.',
+          },
+          {
+            q: '¿Es seguro Loci AI?',
+            a: 'PromptQuorum no ha auditado Loci y no encontró ninguna revisión de seguridad independiente (búsqueda del 23 de diciembre de 2026). Según la política de privacidad (13 de diciembre de 2026), los chats con un modelo en el dispositivo permanecen en tu dispositivo, y el envío de diagnósticos está activado por defecto en la mayoría de las versiones, aunque se puede desactivar. La etiqueta de la App Store de EE. UU. enumera identificadores y diagnósticos vinculados a ti. Lee ambos antes de introducir contenido sensible.',
           },
           {
             q: '¿Puedo usar Loci sin Wi-Fi?',
-            a: 'Sí, para chat, según Loci AI: una vez que la aplicación y un modelo estén instalados, la inferencia en el dispositivo no necesita conexión a internet. En las notas móviles de agosto de PromptQuorum, el chat se mantuvo receptivo en modo de avión (una impresión; no se registraron dispositivo ni versiones). Sin embargo, búsqueda web, entrada de voz de Windows, descargas de modelos, actualizaciones de aplicaciones y cualquier característica conectada a la nube requieren internet. Si habilitas búsqueda web de DuckDuckGo y la usas, esa característica necesitará conectividad.',
+            a: 'Sí, para chat, según Loci AI: una vez que la aplicación y un modelo estén instalados, la inferencia en el dispositivo no necesita conexión a internet. En las notas móviles de agosto de PromptQuorum, el chat se mantuvo receptivo en modo de avión (una impresión; no se registraron dispositivo ni versiones). Sin embargo, la búsqueda web, los servicios de voz en línea en Android y Windows, las descargas de modelos, actualizaciones de aplicaciones y cualquier característica conectada a la nube requieren internet. Si habilitas la búsqueda web y la usas, esa característica necesitará conectividad.',
           },
           {
             q: '¿Funciona Loci en teléfonos antiguos?',
-            a: 'iOS: Loci requiere iOS 18.0+, lo que excluye iPhone X, iPhone 8 y anteriores. Android: Loci funciona en la mayoría de teléfonos Android modernos (la versión mínima exacta del SO no está especificada por el desarrollador), pero el rendimiento depende de RAM disponible y modelo seleccionado. Mac: requiere una versión reciente de macOS que soporte el modelo de fundación del sistema. Windows: generalmente funciona en máquinas Windows 10/11 modernas con suficiente espacio en disco para un modelo.',
+            a: 'iOS: Loci requiere iOS 18.0+, lo que excluye iPhone X, iPhone 8 y anteriores. Android: Loci funciona en la mayoría de teléfonos Android modernos (la versión mínima exacta del SO no está especificada por el desarrollador), pero el rendimiento depende de RAM disponible y modelo seleccionado. Mac: la ficha de la Mac App Store exige macOS 26.2 o posterior, y el cask de Homebrew de la descarga directa exige Apple silicon y macOS 26 (Tahoe). Windows: generalmente funciona en máquinas Windows 10/11 modernas con suficiente espacio en disco para un modelo.',
           },
           {
             q: '¿Puedo importar mis propios modelos (archivos GGUF) en Loci?',
-            a: 'No. Loci te limita a su biblioteca curada de ~10 modelos (Gemma, Qwen, Llama, Phi, etc.). Si quieres importar archivos GGUF personalizados de Hugging Face u otro lugar, Private LLM o PocketPal AI son mejores opciones.',
+            a: 'PromptQuorum no encontró en askloci.ai ninguna página que describa la importación de archivos GGUF propios el 23 de diciembre de 2026; las páginas de Loci citan modelos Gemma, Qwen, Llama y Phi. Si quieres importar archivos GGUF personalizados de Hugging Face u otro lugar, compara PocketPal AI y Private LLM en la tabla anterior.',
           },
           {
             q: '¿Cuál es la diferencia entre Loci y Private LLM?',
-            a: 'Loci: gratis, 5 plataformas (iPhone/iPad/Android/Mac/Windows), biblioteca curada de ~10 modelos, configuración mínima. Private LLM: iPhone/iPad/Mac (otras plataformas en su página de la tienda), compra única, 140+ modelos, más cuantización/flexibilidad, más configuración. Private LLM es para usuarios que quieren máximo control de modelo en dispositivos Apple; Loci es para usuarios que quieren simplicidad en plataformas.',
+            a: 'Loci: gratis, 5 plataformas (iPhone/iPad/Android/Mac/Windows), una lista de modelos entre los que Loci elige (Gemma, Qwen, Llama, Phi), configuración mínima. Private LLM: iPhone/iPad/Mac (otras plataformas en su página de la tienda), compra única, 140+ modelos, más cuantización/flexibilidad, más configuración. Private LLM es para usuarios que quieren máximo control de modelo en dispositivos Apple; Loci es para usuarios que quieren simplicidad en plataformas.',
           },
           {
             q: '¿Puede Loci reemplazar ChatGPT o Claude?',
@@ -1608,7 +1717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Tiene Loci una API?',
-            a: 'En Mac, sí. La página de agentes de Loci documenta una interfaz de agentes con herramientas MCP y un endpoint local compatible con OpenAI, de modo que agentes de programación como Claude Code y Codex pueden enviar tareas seleccionadas a los modelos locales de Loci; indica Apple silicon y macOS 26.2 o posterior, y Windows como una fase posterior. Las apps móviles y la versión de Windows no documentan ninguna API pública. Loci AI también dice que Loci se conecta con apps de mensajería como iMessage, Telegram, Discord, Slack y WhatsApp. Si necesitas hoy un endpoint local compatible con OpenAI en cualquier plataforma, Ollama y LM Studio ofrecen uno.',
+            a: 'En Mac, sí. La página de agentes de Loci documenta una interfaz de agentes con herramientas MCP y un endpoint local compatible con OpenAI, de modo que agentes de programación como Claude Code y Codex pueden enviar tareas seleccionadas a los modelos locales de Loci; indica Apple silicon y macOS 26.2 o posterior, y Windows como una fase posterior. Las apps móviles y la versión de Windows no documentan ninguna API pública. Loci AI también dice que Loci se conecta con apps de mensajería como iMessage, Telegram, Discord, Slack y WhatsApp. La página de mensajería de Loci (leída el 23 de diciembre de 2026) describe esas conexiones como próximas, con lista de espera, y según la página de agentes la versión de la App Store no tiene API para agentes. Si necesitas un endpoint local compatible con OpenAI en otras plataformas, la documentación de [Ollama](https://docs.ollama.com/api/openai-compatibility) y la de [LM Studio](https://lmstudio.ai/docs/developer/openai-compat) citan ambas endpoints compatibles con OpenAI (leído el 23 de diciembre de 2026).',
           },
           {
             q: '¿Qué es el Loci Inference Engine?',
@@ -1616,7 +1725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿"Loci Private AI" es lo mismo que Loci de askloci.ai?',
-            a: 'Sí. La app figura en la App Store como "Loci - Private, Local AI" y es de Loci AI, Inc.; su sitio web es [askloci.ai](https://askloci.ai). Otros proyectos no relacionados también usan el nombre Loci, por ejemplo una herramienta de memoria local para agentes de IA, así que comprueba el nombre del desarrollador y el dominio antes de instalar.',
+            a: 'Sí. La app de iOS figura en la App Store como «Loci: Unlimited, Private AI», la de Mac como «Private & Local AI: Loci» y la de Android como «Loci - Private, Offline AI» (leído el 23 de diciembre de 2026); todas son de Loci AI, Inc., cuyo sitio web es [askloci.ai](https://askloci.ai/es/). Otros proyectos no relacionados también usan el nombre Loci, por ejemplo una herramienta de memoria local para agentes de IA, así que comprueba el nombre del desarrollador y el dominio antes de instalar.',
           },
           {
             q: '¿Puede Loci responder preguntas sobre mis documentos o transcribir reuniones?',
@@ -1631,7 +1740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Michael Waldman, fundador y CEO de Loci AI, Inc., envió a PromptQuorum la siguiente declaración para esta reseña en octubre de 2026. Se presenta como palabras del propio creador, divididas en párrafos para facilitar la lectura, y no como valoración editorial independiente de PromptQuorum; PromptQuorum no ha verificado las afirmaciones que contiene (traducido del inglés):',
           '«Creamos Loci porque creemos que una IA capaz debería ser un bien público, no una suscripción que envía cada palabra a un centro de datos. La mayor sorpresa del último año es lo lejos que han llegado los modelos abiertos. En un Mac, Loci ejecuta ahora modelos que puntúan por encima de los modelos de nube de vanguardia en benchmarks independientes, gratis y totalmente sin conexión.',
           'La mayor parte de nuestro trabajo consiste en que eso resulte sencillo: elegir el modelo adecuado para tu hardware, mantener estables las sesiones largas y dejar que tu teléfono use la potencia de tu escritorio. Nos entusiasma especialmente nuestro arnés universal, centrado en mejorar el rendimiento de los modelos más pequeños. Lo más importante: Loci trabaja en un motor de inferencia, que nos da control total de la ejecución local y seguirá empujando la frontera de la IA local.»',
-          'Novedades del creador (noviembre de 2026): en un mensaje posterior, Michael Waldman comunicó a PromptQuorum que Loci ha crecido desde la reseña de agosto. Describe el Loci Inference Engine, con mejoras de velocidad de hasta 7× frente a llama.cpp en ciertos modelos; el arnés de agentes propio de Loci, con un agente local de recuperación web e investigación, llamadas a herramientas y programación (crear y editar archivos, trabajar con carpetas), modelos de imagen y vídeo, y control local de varias instancias de navegador independientes a la vez; una forma de que los agentes de programación se conecten en [askloci.ai/agents](https://askloci.ai/agents) y deleguen tareas seleccionadas en modelos locales de tu Mac; y conexiones con Discord, Slack, iMessage, Telegram, WhatsApp y más, donde el procesamiento del modelo y del agente se ejecuta en tu propio Mac mientras que las solicitudes web y los mensajes siguen pasando por los sitios web y los servicios de mensajería que uses. Invitó a PromptQuorum a probar la última beta para Mac y a considerar Loci para su comparativa de Mac. Este párrafo es el resumen que hace PromptQuorum de las declaraciones de Michael Waldman.',
+          'Novedades del creador (noviembre de 2026): en un mensaje posterior, Michael Waldman comunicó a PromptQuorum que Loci ha crecido desde la reseña de agosto. Describe el Loci Inference Engine, con mejoras de velocidad de hasta 7× frente a llama.cpp en ciertos modelos; el arnés de agentes propio de Loci, con un agente local de recuperación web e investigación, llamadas a herramientas y programación (crear y editar archivos, trabajar con carpetas), modelos de imagen y vídeo, y control local de varias instancias de navegador independientes a la vez; una forma de que los agentes de programación se conecten en [askloci.ai/agents](https://askloci.ai/es/agents) y deleguen tareas seleccionadas en modelos locales de tu Mac; y conexiones con Discord, Slack, iMessage, Telegram, WhatsApp y más, donde el procesamiento del modelo y del agente se ejecuta en tu propio Mac mientras que las solicitudes web y los mensajes siguen pasando por los sitios web y los servicios de mensajería que uses. Invitó a PromptQuorum a probar la última beta para Mac y a considerar Loci para su comparativa de Mac. Este párrafo es el resumen que hace PromptQuorum de las declaraciones de Michael Waldman.',
         ],
         note: '— Michael Waldman, fundador y CEO, Loci AI, Inc.',
       },
@@ -1639,26 +1748,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Loci es más atractivo si tu prioridad es una IA en el dispositivo con poca fricción en lugar de un control máximo de los modelos. Destacan varias funciones: la selección automática de modelo para tu hardware; Loci Link (vinculación escritorio/teléfono para ejecutar modelos potentes desde tu teléfono mediante un Mac o PC conectado); la memoria global entre conversaciones y cambios de modelo; la gestión térmica para sesiones largas; y una estabilidad que Loci AI atribuye a su gestión de memoria del SO. En las notas móviles de agosto de PromptQuorum, el probador describe como impresiones que la descarga de un modelo compacto terminó sin problemas visibles, que el chat sin conexión se mantuvo receptivo en modo de avión y que, según su experiencia, la app se cerró de forma inesperada menos que las apps de IA local de la competencia; no se registraron el dispositivo ni las versiones del sistema operativo y de la app, así que son impresiones, no mediciones. La implementación del RAG web también es distintiva: con conexión, las respuestas se apoyan en fuentes en vivo; sin conexión, vuelve al conocimiento local, y controlas ese comportamiento en los ajustes. Para quienes quieren chat privado sin conexión sin la fricción técnica de gestionar modelos, Loci encaja muy bien en nuestra valoración. Para quienes quieren control avanzado de modelos y flexibilidad de cuantización, Private LLM (Apple) y PocketPal AI ofrecen más profundidad; para usuarios de Android que exploran opciones experimentales en el dispositivo, Google AI Edge Gallery ofrece más descubrimiento de modelos. Lo que ha cambiado desde agosto, según Loci AI: el escritorio como plataforma de primera clase con modelos más grandes, una afirmación de benchmark para Qwen3.8 27B en un Mac, el Loci Inference Engine (hasta 7× más rápido que llama.cpp en ciertos modelos, según Loci AI), un arnés de agentes con control del navegador y conexiones con apps de mensajería. Una novedad sí está documentada en el propio sitio web de Loci: una interfaz de agentes para Mac que permite a los agentes de programación usar los modelos locales de Loci. La valoración honesta: el probador encontró Loci sencilla de usar en móvil; su estabilidad y coherencia multiplataforma se basan en sus impresiones y en las afirmaciones de Loci AI, no en mediciones; las funciones de escritorio y de agentes se describen aquí tal como las presenta Loci AI, y las pruebas propias de PromptQuorum cubrieron la app para Mac y un enlace con un teléfono Android (11 de noviembre) y, en las notas de agosto, el móvil.',
+          'Loci es más atractivo si tu prioridad es una IA en el dispositivo con poca fricción en lugar de un control máximo de los modelos. Destacan varias funciones: la selección automática de modelo para tu hardware; Loci Link (vinculación escritorio/teléfono para ejecutar modelos potentes desde tu teléfono mediante un Mac o PC conectado); la memoria global entre conversaciones y cambios de modelo; la gestión térmica para sesiones largas; y una estabilidad que Loci AI atribuye a su gestión de memoria del SO. En las notas móviles de agosto de PromptQuorum, el probador describe como impresiones que la descarga de un modelo compacto terminó sin problemas visibles, que el chat sin conexión se mantuvo receptivo en modo de avión y que, según su experiencia, la app se cerró de forma inesperada menos que las apps de IA local de la competencia; no se registraron el dispositivo ni las versiones del sistema operativo y de la app, así que son impresiones, no mediciones. La implementación del RAG web también es distintiva: con conexión, las respuestas se apoyan en fuentes en vivo; sin conexión, vuelve al conocimiento local, y controlas ese comportamiento en los ajustes. Para quienes quieren chat privado sin conexión sin la fricción técnica de gestionar modelos, Loci encaja muy bien según la valoración de PromptQuorum. Para quienes quieren control avanzado de modelos y flexibilidad de cuantización, Private LLM (Apple) y PocketPal AI ofrecen más profundidad; para usuarios de Android que exploran opciones experimentales en el dispositivo, Google AI Edge Gallery ofrece más descubrimiento de modelos. Lo que ha cambiado desde agosto, según Loci AI: el escritorio como plataforma de primera clase con modelos más grandes, una afirmación de benchmark para Qwen3.8 27B en un Mac, el Loci Inference Engine (hasta 7× más rápido que llama.cpp en ciertos modelos, según Loci AI), un arnés de agentes con control del navegador y conexiones con apps de mensajería (que la página de mensajería de Loci describe como próximas, con lista de espera). Una novedad sí está documentada en el propio sitio web de Loci: una interfaz de agentes para Mac que permite a los agentes de programación usar los modelos locales de Loci. En resumen: el probador encontró Loci sencilla de usar en móvil; su estabilidad y coherencia multiplataforma se basan en sus impresiones y en las afirmaciones de Loci AI, no en mediciones; las funciones de escritorio y de agentes se describen aquí tal como las presenta Loci AI, y las pruebas propias de PromptQuorum cubrieron la app para Mac y un enlace con un teléfono Android (11 de noviembre) y, en las notas de agosto, el móvil.',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Sitio oficial de Loci](https://askloci.ai): descripción del producto, descargas por plataforma, preguntas frecuentes sobre la selección de modelos y la afirmación de benchmark citada arriba (consultado el 23 de octubre de 2026).',
-          '[Página de descarga de Loci para Windows](https://askloci.ai/windows/): indicación de beta, versiones x64 y ARM64.',
-          '[Página de agentes de Loci](https://askloci.ai/agents): interfaz de agentes para Mac, agentes de programación compatibles, requisitos y notas sobre el tratamiento de datos (consultada el 8 de noviembre de 2026).',
-          '[Página de mensajería de Loci](https://askloci.ai/chat/): integraciones con apps de mensajería (consultada el 8 de noviembre de 2026).',
+          '[Sitio oficial de Loci](https://askloci.ai): descripción del producto, descargas por plataforma, preguntas frecuentes sobre la selección de modelos y la afirmación de benchmark citada arriba (leído el 23 de diciembre de 2026).',
+          '[Página de descarga de Loci para Windows](https://askloci.ai/es/windows/): indicación de beta, versiones x64 y ARM64.',
+          '[Página de agentes de Loci](https://askloci.ai/es/agents): interfaz de agentes para Mac, agentes de programación compatibles, requisitos y notas sobre el tratamiento de datos (leída el 23 de diciembre de 2026).',
+          '[Página de mensajería de Loci](https://askloci.ai/chat/): integraciones con apps de mensajería, descritas como próximas con lista de espera (leída el 23 de diciembre de 2026).',
           '[Metodología de velocidad de Loci](https://askloci.ai/speed/research/): cómo recoge Loci sus observaciones de velocidad y qué no permiten establecer.',
-          '[Loci en la Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318): ficha para Mac, versión 2.0.0 (29 de octubre de 2026), macOS 26.2 o posterior.',
-          '[Política de privacidad de Loci](https://askloci.ai/privacy/): las condiciones de privacidad del desarrollador.',
-          '[Loci en la App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748): disponibilidad en iOS, historial de versiones (1.3.40, 5 de noviembre de 2026), etiqueta de privacidad, requisitos mínimos de SO.',
-          '[Loci en Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci): disponibilidad en Android.',
+          '[Loci en la Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318): ficha para Mac, versión 2.1.9 (25 de noviembre de 2026), macOS 26.2 o posterior (leída el 23 de diciembre de 2026).',
+          '[Política de privacidad de Loci](https://askloci.ai/privacy/): las condiciones de privacidad del desarrollador (con fecha 13 de diciembre de 2026, leída el 23 de diciembre de 2026).',
+          '[Loci en la App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748): disponibilidad en iOS, historial de versiones (1.3.45, 25 de noviembre de 2026), etiqueta de privacidad, requisitos mínimos de SO (leída el 23 de diciembre de 2026).',
+          '[Loci en Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci): disponibilidad en Android, fecha de actualización (21 de diciembre de 2026), descargas, valoración y sección «Seguridad de los datos» (leída el 23 de diciembre de 2026).',
           '[Artificial Analysis](https://artificialanalysis.ai): editor del Intelligence Index que cita Loci AI; PromptQuorum no verificó las puntuaciones de forma independiente.',
           '[Google AI Edge Gallery en GitHub](https://github.com/google-ai-edge/gallery): lista de funciones, modelos compatibles, disponibilidad multiplataforma.',
           '[Entrada del blog de anuncio de Google AI Edge Gallery](https://developers.googleblog.com/google-ai-edge-gallery-now-with-audio-and-on-google-play/): anuncio del 9 de septiembre de 2025 sobre compatibilidad con audio y disponibilidad en Google Play.',
           '[Sitio oficial de Private LLM](https://privatellm.app/en): precios, declaraciones de privacidad, integración con Atajos, plataformas compatibles.',
           '[Biblioteca de modelos de Private LLM](https://privatellm.app/models): modelos disponibles y formatos de cuantización.',
+          '[Página Acerca de de Loci](https://askloci.ai/about/): editor, plataformas, estado beta de Mac y Windows (leída el 23 de diciembre de 2026).',
+          '[Cask de Homebrew de Loci](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb): versión y requisitos de la descarga directa para Mac (leído el 23 de diciembre de 2026).',
+          '[Página de descarga de Ollama](https://ollama.com/download) y [compatibilidad de Ollama con OpenAI](https://docs.ollama.com/api/openai-compatibility): plataformas y endpoint local compatible con OpenAI (leídas el 23 de diciembre de 2026).',
+          '[LM Studio](https://lmstudio.ai) y [compatibilidad de LM Studio con OpenAI](https://lmstudio.ai/docs/developer/openai-compat): motor, anuncio de la app para iOS y endpoint local compatible con OpenAI (leídos el 23 de diciembre de 2026).',
+          '[Locally AI en la App Store](https://apps.apple.com/us/app/id6741426692): versión, editor e idiomas de la app (leída el 23 de diciembre de 2026).',
         ],
       },
       relatedReading: {
@@ -1671,6 +1785,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ejecuta una IA local en tu tableta: iPad y Android (2026)](/es/power-local-llm/run-ai-on-tablet-ipad-android) — guía enfocada en dispositivo para inferencia en el dispositivo y remota en tabletas.',
           '[Mejores modelos de IA móvil en 2026: Phi-4 Mini vs Gemma 4 vs SmolLM](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — complemento en la capa de modelo; benchmarks y compromisos de calidad en móvil.',
           '[Construye un asistente de voz local en tu teléfono: Whisper + IA local (sin nube)](/es/power-local-llm/voice-assistant-local-mobile-offline) — tubería de voz sin conexión completa (STT + LLM + TTS) con datos de latencia y batería medidos.',
+          '[Locally AI Review: LLM privados sin conexión en iPhone, iPad y Mac](/es/power-local-llm/locally-ai-review) — una alternativa gratuita solo para dispositivos Apple que lista diez idiomas de app, entre ellos español, japonés y coreano.',
+          '[Ollama vs LM Studio 2026: CLI vs GUI — Velocidad, API, Privacidad y Configuración](/es/local-llms/ollama-vs-lm-studio) — los dos ejecutores de modelos de escritorio comparados.',
           '[Directorio de software de IA local 2026](/es/directory) — directorio de aplicaciones y herramientas comprensivo para todas las plataformas.',
         ],
       },
@@ -1680,8 +1796,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
   freshness_tier: 'semi_annual',
   publishDate: '2026-08-22',
-  dateModified: '2026-11-18',
-  next_refresh_due: '2027-05-08',
+  dateModified: '2026-12-23',
+  next_refresh_due: '2027-06-23',
   theme: 'Mobile & Edge LLMs',
   heroImage: '/images/loci-ai-review-hero-fr.webp',
   title: 'Critique de Loci AI (2026) : IA hors ligne privée sur iPhone, Android, iPad, Mac et Windows',
@@ -1689,7 +1805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   intro:
     'Loci, développé par Loci AI, Inc., est conçu pour rendre l\'IA locale aussi naturelle qu\'un assistant ordinaire, sans gestion technique de modèles. Il s\'exécute sur iPhone, iPad, Android, Mac et Windows, fonctionne hors ligne après la configuration, et se positionne comme alternative sans cloud aux services IA propriétaires. L\'app sélectionne automatiquement le meilleur environnement d\'inférence (llama.cpp ou MLX) pour chaque modèle sur votre matériel, implémente la gestion thermique pour stabiliser votre téléphone, synchronise la mémoire entre conversations et peut se connecter à un ordinateur de bureau pour accéder à des modèles plus puissants. La vraie question n\'est pas si l\'inférence locale est possible — elle existe. C\'est si Loci offre assez de qualité et de contrôle sans les téléchargements, l\'espace disque et la configuration technique (sélection manuelle de fichiers GGUF, ajustement des quantifications, calcul de VRAM) que les outils IA locaux plus avancés imposent.',
   metaDescription:
-    'Critique de Loci AI : appli d\'IA privée gratuite pour iPhone, Android, iPad, Mac et Windows. Usage hors ligne, étiquette de confidentialité, comparaison.',
+    'Loci AI est-il sûr ? Critique de l\'appli d\'IA hors ligne gratuite pour iPhone, Android, iPad, Mac et Windows : confidentialité, étiquettes, rivales.',
   twitterDescription:
     'Critique Loci AI 2026 : IA hors ligne qui fonctionne sur iPhone, Android, iPad, Mac et Windows. Confidentialité, tarification, installation et comparaisons.',
   audience:
@@ -1714,7 +1830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   current_models_mentioned: [],
   current_hardware_mentioned: ['iPhone', 'iPad', 'Android', 'Mac', 'Windows PC'],
   leadAnswerBlock:
-    '**Loci est le plus attrayant si votre priorité est une IA sur appareil sans friction plutôt qu\'une gestion manuelle des modèles.** L\'application fonctionne sur iPhone, iPad, Android, Mac et Windows, choisit automatiquement un modèle adapté à votre matériel et vous laisse en télécharger d\'autres ensuite. Loci AI décrit Gemma 4 E2B/E4B comme le meilleur raisonnement disponible sur un téléphone et affirme que le bureau est désormais une plateforme à part entière, avec des modèles bien plus grands sur Mac et Windows (ces deux affirmations émanent de l\'éditeur et n\'ont pas été testées par PromptQuorum ; voir « Le mot du développeur »). Sur Mac, le site de Loci documente aussi une interface d\'agents qui permet à des agents de programmation comme Claude Code et Codex d\'utiliser les modèles locaux de Loci. Les utilisateurs avancés peuvent aussi associer leur téléphone à un Mac ou un PC (Loci Link) pour exécuter ces modèles depuis le mobile. Ceux qui veulent choisir les quantifications, importer des modèles ou exploiter de plus grandes bibliothèques devraient comparer avec des alternatives plus techniques comme Private LLM ou PocketPal AI.',
+    '**Loci est une appli gratuite qui exécute l\'IA sur iPhone, iPad, Android, Mac et Windows et choisit un modèle pour votre matériel. Selon Loci AI, le chat fonctionne hors ligne après l\'installation, la recherche web non. Lisez sa politique de confidentialité avant de partager des données sensibles.**',
   quickAnswerTop: {
     fr: {
       question: 'Dois-je utiliser Loci pour une IA privée hors ligne ?',
@@ -1724,10 +1840,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Gratuit, pas d\'abonnement, fonctionne sur 5 plates-formes (iPhone/iPad/Android/Mac/Windows).',
         'Selon Loci AI, capable de fonctionner hors ligne après téléchargement et configuration de l\'application et du modèle (le fonctionnement hors ligne sur le Mac n\'a pas été testé).',
         'Pas de compte ; le chat reste sur l\'appareil selon Loci AI. L\'étiquette de l\'App Store indique Localisation, Identifiants et Données d\'utilisation comme liés à vous.',
-        'Fonctionnalités optionnelles (recherche web via DuckDuckGo, entrée vocale Windows) nécessitent une connexion Internet.',
+        'Fonctionnalités optionnelles (recherche web, services vocaux en ligne sur Android et Windows) nécessitent une connexion Internet.',
         'Qualité et flexibilité de sélection des modèles inférieures à Private LLM ou PocketPal AI.',
       ],
-      updatedDate: '2026-11-08',
+      updatedDate: '2026-12-23',
     },
   },
   toc: [
@@ -1753,12 +1869,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       isTldr: true,
       items: [
         'Loci est une application d\'IA gratuite fonctionnant sur l\'appareil pour iPhone, iPad, Android, Mac et Windows, développée par Loci AI, Inc.',
-        'Loci choisit automatiquement un modèle adapté à votre matériel, et vous pouvez en télécharger d\'autres ensuite (Gemma, Qwen, Llama, Phi). Sur les appareils Apple, elle peut aussi utiliser le modèle de fondation du système Apple lorsqu\'il est pris en charge.',
+        'Loci choisit automatiquement un modèle adapté à votre matériel, et vous pouvez en télécharger d\'autres ensuite (Gemma, Qwen, Llama, Phi). Les pages actuelles de Loci ne mentionnent plus le modèle de fondation du système Apple (lu le 23 décembre 2026) ; vérifiez dans l\'application si votre appareil le propose.',
         'Installation minimale — pas de fichiers GGUF, pas de choix de quantification : téléchargez et discutez. Loci sélectionne le meilleur moteur d\'exécution (llama.cpp ou MLX) pour votre matériel.',
         'Affirmation de confidentialité : les conversations restent sur l\'appareil ; les fonctions optionnelles (RAG web, voix) nécessitent Internet. Le RAG web appuie les réponses sur des sources en direct en ligne et revient proprement au modèle local hors ligne.',
         'Points forts décrits par Loci AI : Loci Link (association bureau/téléphone pour des modèles puissants), mémoire globale entre les conversations, gestion thermique, téléchargements en arrière-plan et résistance aux plantages.',
-        'Selon Loci AI : Mac et Windows exécutent des modèles bien plus grands, Loci dispose de son propre moteur d\'inférence avec des accélérations pouvant atteindre 7× par rapport à llama.cpp sur certains modèles, son harnais d\'agents ajoute la recherche web, des outils de fichiers, des modèles d\'image et de vidéo et le contrôle du navigateur, et Loci se connecte à Discord, Slack, iMessage, Telegram, WhatsApp et d\'autres services.',
-        'Documenté sur le site de Loci (consulté le 8 novembre 2026) : une interface d\'agents pour Mac avec des outils MCP et un point d\'accès local compatible OpenAI, afin que des agents de programmation comme Claude Code, Codex et Cursor puissent confier des tâches aux modèles locaux de Loci. Elle nécessite Apple silicon et macOS 26.2 ou version ultérieure.',
+        'Selon Loci AI : Mac et Windows exécutent des modèles bien plus grands, Loci dispose de son propre moteur d\'inférence avec des accélérations pouvant atteindre 7× par rapport à llama.cpp sur certains modèles, son harnais d\'agents ajoute la recherche web, des outils de fichiers, des modèles d\'image et de vidéo et le contrôle du navigateur, et Loci se connecte à Discord, Slack, iMessage, Telegram, WhatsApp et d\'autres services (la page de messagerie de Loci décrit ces connexions comme à venir et propose une liste d\'attente au 23 décembre 2026).',
+        'Documenté sur le site de Loci (lu le 23 décembre 2026) : une interface d\'agents pour Mac avec des outils MCP et un point d\'accès local compatible OpenAI, afin que des agents de programmation comme Claude Code, Codex et Cursor puissent confier des tâches aux modèles locaux de Loci. Elle nécessite Apple silicon et macOS 26.2 ou version ultérieure.',
+        'État des boutiques, lu le 23 décembre 2026 : Google Play affiche une mise à jour du 21 décembre 2026 ; l\'application iOS est en version 1.3.45 et celle du Mac App Store en version 2.1.9, toutes deux publiées le 25 novembre 2026. Selon la [page À propos](https://askloci.ai/about/) de Loci, les applications Mac et Windows sont en bêta.',
         'Le relevé daté de première main de PromptQuorum est le [test pratique du 11 novembre 2026](/fr/power-local-llm/loci-ai-hands-on-test) (application Mac, lien avec un téléphone Android, serveur MCP) ; la version Windows, les applications iPhone et iPad, le moteur d\'inférence, les fonctions d\'agents, les intégrations de messagerie et la gamme complète de modèles n\'ont pas été testés.',
         'Peu adapté aux utilisateurs qui ont besoin de connaissances web en direct hors ligne, d\'un contrôle poussé de GGUF/quantification ou de piles vocales entièrement documentées.',
       ],
@@ -1767,11 +1884,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       id: 'what-is-loci',
       title: 'Ce qu\'est Loci',
       content: [
-        'Loci est un assistant d\'IA grand public fonctionnant sur l\'appareil, disponible sur iPhone (iOS 18.0+), iPad (iPadOS 18.0+), Android, Mac et Windows ; la fiche de l\'App Store mentionne aussi visionOS 2.0+. Développée par Loci AI, Inc., l\'application est gratuite, sans abonnement, sans publicité et sans compte obligatoire, selon Loci AI. La fiche iOS de l\'App Store indique la version 1.3.40 comme publiée le 5 novembre 2026, et une [fiche distincte du Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) indique la version 2.0.0, publiée le 29 octobre 2026 (macOS 26.2 ou version ultérieure), ce qui montre que l\'application est mise à jour fréquemment ; la [page de téléchargement Windows](https://askloci.ai/windows/) indique que la version Windows est en bêta. Les conditions de l\'éditeur figurent dans sa [politique de confidentialité](https://askloci.ai/privacy/).',
-        'Architecture des modèles : Loci peut utiliser « le modèle fondation intégré Apple ou télécharger parmi 10+ modèles open-source organisés, incluant Gemma, Qwen, Llama et Phi — tous s\'exécutant localement sur votre appareil ». Cela signifie que l\'inférence se fait sur appareil après configuration, pas dans le cloud.',
-        'Positionnement en matière de confidentialité : l\'affirmation officielle est « Le chat est traité sur votre appareil et n\'est pas téléchargé. Il n\'y a pas de compte, pas de copie serveur de vos conversations, pas d\'entraînement sur vos mots. » Selon le site web, les requêtes de recherche vont directement à des fournisseurs tiers lorsque vous utilisez la recherche web. L\'étiquette de confidentialité de l\'App Store, lue par PromptQuorum le 23 octobre 2026, est plus détaillée que cette affirmation : sous « Données liées à vous », elle indique Localisation, Identifiants, Données d\'utilisation et Diagnostics, avec des finalités incluant l\'analyse, les fonctionnalités de l\'application et « la publicité ou le marketing du développeur ». Cette étiquette est déclarée par le développeur lui-même. Une version précédente de cette critique décrivait ces données comme non liées à votre identité ; l\'étiquette indique désormais le contraire.',
-        'Les fonctionnalités optionnelles incluent l\'analyse de photos, le mode voix, l\'intégration calendrier/rappels et la recherche web via DuckDuckGo. Le point faible : la recherche web et l\'entrée vocale Windows nécessitent une connexion Internet, ce qui modifie l\'histoire « hors ligne » si utilisés.',
-        'Applications de messagerie (selon Loci AI) : Michael Waldman a indiqué à PromptQuorum en novembre 2026 que Loci se connecte à Discord, Slack, iMessage, Telegram, WhatsApp et d\'autres services, le traitement du modèle et de l\'agent s\'exécutant sur votre propre Mac, tandis que les requêtes web et les messages transitent toujours par les sites web et les services de messagerie que vous utilisez.',
+        'Loci est un assistant d\'IA grand public fonctionnant sur l\'appareil, disponible sur iPhone (iOS 18.0+), iPad (iPadOS 18.0+), Android, Mac et Windows ; la fiche de l\'App Store mentionne aussi visionOS 2.0+. Développée par Loci AI, Inc., l\'application est gratuite, sans abonnement, sans publicité et sans compte obligatoire, selon Loci AI. PromptQuorum a lu les fiches des boutiques le 23 décembre 2026 : la fiche iOS de l\'App Store (« Loci: Unlimited, Private AI ») indique la version 1.3.45, publiée le 25 novembre 2026 ; une [fiche distincte du Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) (« Private & Local AI: Loci ») indique la version 2.1.9, publiée aussi le 25 novembre 2026 (macOS 26.2 ou version ultérieure) ; et la [fiche Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) (« Loci - Private, Offline AI ») affiche une mise à jour du 21 décembre 2026. La [page de téléchargement Windows](https://askloci.ai/windows/) indique que la version Windows est en bêta, et la [page À propos](https://askloci.ai/about/) de Loci qualifie de bêta les applications Mac et Windows. Les boutiques affichent en outre plus de 100 000 téléchargements et une note de 4,8 sur 10,7 mille avis sur Google Play, et une note de 4,9 sur 247 notes sur l\'App Store américain ; ces chiffres changent chaque jour. Les conditions de l\'éditeur figurent dans sa [politique de confidentialité](https://askloci.ai/privacy/).',
+        'Architecture des modèles : le site de Loci cite Gemma, Qwen, Llama et Phi parmi les modèles téléchargeables, et la description de la fiche iOS cite Gemma 4, Qwen 3.5 et Llama et indique que Loci ne propose que des modèles que votre téléphone peut réellement exécuter. Après la configuration, l\'inférence se fait sur appareil, pas dans le cloud. Le site et les descriptions des boutiques que PromptQuorum a lus le 23 décembre 2026 ne mentionnent plus le modèle de fondation du système Apple ; vérifiez dans l\'application si votre appareil le propose.',
+        'Positionnement en matière de confidentialité : l\'affirmation officielle du site de Loci (lu le 23 décembre 2026) est, en substance, que le chat local est traité sur votre appareil et n\'est pas envoyé ; il n\'y a ni compte, ni copie serveur de vos conversations, ni entraînement sur vos mots. Les conditions de l\'éditeur figurent dans sa [politique de confidentialité](https://askloci.ai/privacy/) (datée du 13 décembre 2026), qui précise qu\'une recherche web envoie une requête dérivée de votre question et du contexte pertinent directement au fournisseur de recherche. L\'étiquette de confidentialité de l\'App Store américain, lue par PromptQuorum le 23 décembre 2026, est plus détaillée que cette affirmation : sous « Données liées à vous », elle indique la localisation approximative, l\'identifiant utilisateur, l\'identifiant d\'appareil, l\'interaction avec le produit et les données de plantage, de performance et d\'autres diagnostics, avec pour finalités la publicité ou le marketing, l\'analyse et les fonctionnalités de l\'application. Cette étiquette est déclarée par le développeur lui-même.',
+        'Détails de la politique de confidentialité (datée du 13 décembre 2026, lue le 23 décembre 2026) : avec un modèle sur l\'appareil, les questions, réponses, l\'historique de chat, les pièces jointes, les souvenirs et les instructions personnalisées restent sur votre appareil, sauf si vous utilisez une fonction qui les partage. Selon la politique, le partage des diagnostics est activé par défaut dans la plupart des versions et peut être désactivé, ce qui arrête aussi la mesure publicitaire dans l\'application ; dans la version Microsoft Store, il reste désactivé tant que vous ne l\'activez pas. Les versions Android et App Store utilisent Google Analytics for Firebase pour la mesure publicitaire, avec les identifiants publicitaires et la personnalisation des annonces désactivés et sans contenu de chat. Les prestataires cités incluent PostHog (analyse), Supabase (stockage), Vercel (hébergement), Cloudflare (Loci Link) et Google Cloud (assistants connectés). Loci AI indique supprimer les diagnostics après 12 mois et les retours après 90 jours, stocker les données aux États-Unis et réserver Loci aux personnes de 16 ans ou plus. La section « Sécurité des données » de Google Play indique que l\'application peut partager la position, l\'activité dans l\'application et les identifiants d\'appareil ou autres avec des tiers ; ces déclarations émanent du développeur lui-même.',
+        'Les fonctionnalités optionnelles incluent l\'analyse de photos, le mode voix et la dictée, l\'intégration calendrier/rappels et la recherche web ; selon la politique de confidentialité, Loci peut interroger notamment Bing, DuckDuckGo, Exa, Google, Mojeek et Wikipédia. Le point faible : la recherche web nécessite une connexion Internet et, selon la politique de confidentialité, le service vocal du système peut traiter l\'audio en ligne sur Android et Windows selon vos réglages, ce qui modifie l\'histoire « hors ligne » si utilisés.',
+        'Applications de messagerie (selon Loci AI) : Michael Waldman a indiqué à PromptQuorum en novembre 2026 que Loci se connecte à Discord, Slack, iMessage, Telegram, WhatsApp et d\'autres services, le traitement du modèle et de l\'agent s\'exécutant sur votre propre Mac, tandis que les requêtes web et les messages transitent toujours par les sites web et les services de messagerie que vous utilisez. La [page de messagerie](https://askloci.ai/chat/) de Loci (lue le 23 décembre 2026) indique que Loci arrive bientôt sur iMessage, Discord, Slack, Telegram, WhatsApp et d\'autres services et propose une liste d\'attente ; la disponibilité n\'est donc pas confirmée.',
         'Interface d\'agents sur Mac (documentée par Loci AI) : la [page des agents de Loci](https://askloci.ai/agents) indique que des agents de programmation (elle cite Claude Code, Codex, Cursor, Gemini CLI, Antigravity et Copilot CLI) peuvent appeler Loci via des outils MCP et un point d\'accès local compatible OpenAI, de sorte que des tâches choisies s\'exécutent sur un modèle local de votre Mac. Elle indique comme prérequis Apple silicon, macOS 26.2 ou version ultérieure et 8 Go de mémoire, précise que certains outils nécessitent Loci 0.1.28 ou version ultérieure, ne propose aux Mac Intel que la version de l\'App Store sans l\'interface d\'agents, et place Windows plus tard. La page précise aussi que les entrées des outils et les résultats renvoyés entrent dans la conversation de votre agent de programmation et suivent les politiques de données de ce service. PromptQuorum a lu la page mais n\'a pas testé l\'interface.',
         'Fonctionnalités selon le site web (déclaration de l\'éditeur) : le [site web de Loci](https://askloci.ai) décrit aussi une bibliothèque de documents pour poser des questions sur vos fichiers, des notes de réunion locales (transcription et résumés des points principaux, décisions et prochaines étapes), la dictée locale, une aide à la rédaction et la description d\'images, ainsi qu\'un appairage chiffré entre vos propres appareils pour Loci Link. PromptQuorum n\'a pas testé ces fonctionnalités.',
       ],
@@ -1783,14 +1901,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Loci offre deux voies possibles pour l\'IA sur appareil :',
       ],
       items: [
-        '**Modèle fondation système Apple** — sur les appareils Apple pris en charge (iPhone, iPad, Mac avec versions récentes d\'iOS/macOS), Loci peut utiliser un modèle fondation intégré fourni par Apple. Cette voie n\'exige aucun téléchargement de modèle, une friction minimale, et est la plus simple sur plateformes Apple.',
+        '**Modèle fondation système Apple (non confirmé)** — Loci a décrit l\'usage du modèle fondation sur appareil d\'Apple sur les iPhone, iPad et Mac pris en charge, mais PromptQuorum n\'en a trouvé aucune mention sur le site ni dans les descriptions des boutiques de Loci le 23 décembre 2026. Si votre appareil le propose, aucun téléchargement de modèle n\'est nécessaire ; vérifiez dans l\'application.',
         '**Modèles à poids ouverts téléchargeables** — Loci recommande, lors de la configuration, le modèle le mieux adapté à votre matériel, et vous pouvez en télécharger d\'autres ensuite (Gemma, Qwen, Llama, Phi). Loci AI cite Gemma 4 E2B/E4B et Qwen3.8 dans sa gamme actuelle (déclaration de l\'éditeur). Les fichiers de modèles de taille smartphone font en général 1 à 5 Go. Après le téléchargement, l\'inférence s\'exécute sur l\'appareil ; Internet n\'est pas nécessaire pour discuter. De nouveaux modèles arrivent en continu, une fois vérifiés sur du matériel de téléphone.',
         '**Flexibilité du moteur d\'exécution** — Loci choisit pour chaque modèle et chaque appareil le meilleur moteur d\'inférence : llama.cpp pour les modèles GGUF et MLX d\'Apple pour des performances optimales sur Apple silicon. L\'interface simple masque donc un réglage sophistiqué : l\'application retient le chemin le plus rapide pour ce modèle sur votre matériel (en mesurant le temps avant le premier jeton et le nombre de jetons par seconde), au lieu d\'obliger l\'utilisateur à comprendre les moteurs d\'exécution.',
         '**Modèles de bureau (déclaration de l\'éditeur)** — Loci AI affirme que Mac et Windows exécutent désormais des modèles bien plus grands que les téléphones. Son site cite l\'Intelligence Index v4.3.2 d\'[Artificial Analysis](https://artificialanalysis.ai) (14 octobre 2026) : Qwen3.8 27B sur un Mac obtient 34, devant Claude Opus 4.6 (32) et GPT-5.2 (30), deux valeurs que Loci AI qualifie d\'estimées. PromptQuorum n\'a pas vérifié ces chiffres de façon indépendante, et un score d\'indice ne prédit pas les performances d\'un modèle sur vos propres tâches.',
         '**Moteur d\'inférence et harnais d\'agents (selon Loci AI)** — Loci AI affirme avoir créé son propre Loci Inference Engine et annonce des accélérations pouvant atteindre 7× par rapport à llama.cpp sur certains modèles. Elle indique aussi que son harnais d\'agents associe les modèles locaux à la recherche web et à un agent de recherche, à l\'appel d\'outils et à la programmation (création et modification de fichiers, travail avec des dossiers), à des modèles d\'image et de vidéo, et au contrôle local de plusieurs instances de navigateur distinctes en même temps. « Jusqu\'à 7× » est le meilleur résultat annoncé par Loci AI, sur certains modèles.',
       ],
       note:
-        'Les seuils exacts d\'appareil/OS déterminant quelles plateformes bénéficient du modèle de fondation Apple ou doivent télécharger un modèle ne sont pas documentés publiquement. Supposez que la prise en charge varie selon l\'appareil, la version de l\'OS, la version de l\'application, le stockage et la région — n\'attendez pas un comportement identique sur tous vos appareils. Dernière vérification auprès du site de Loci et des fiches App Store le 2026-11-08.',
+        'Les seuils exacts d\'appareil/OS déterminant quelles plateformes bénéficient du modèle de fondation Apple ou doivent télécharger un modèle ne sont pas documentés publiquement. Supposez que la prise en charge varie selon l\'appareil, la version de l\'OS, la version de l\'application, le stockage et la région — n\'attendez pas un comportement identique sur tous vos appareils. PromptQuorum a lu le site de Loci et les fiches des boutiques le 23 décembre 2026.',
     },
     testingNotes: {
       id: 'testing-notes',
@@ -1815,7 +1933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           'Avantage': 'Confidentialité',
           'Ce que cela signifie en pratique': 'Selon Loci AI, le chat est traité sur votre appareil (déclaration de l\'éditeur).',
-          'Limitation / avertissement': 'Les fonctionnalités optionnelles (recherche web DuckDuckGo, entrée vocale Windows) nécessitent la connectivité et peuvent laisser des traces.',
+          'Limitation / avertissement': 'Les fonctionnalités optionnelles (recherche web, services vocaux en ligne sur Android et Windows) nécessitent la connectivité et peuvent laisser des traces.',
         },
         {
           'Avantage': 'Capable hors ligne après configuration',
@@ -1835,7 +1953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           'Avantage': 'Friction de configuration minimale',
           'Ce que cela signifie en pratique': 'Pas de sélection de fichiers GGUF, pas d\'ajustement de quantification, pas de calculs VRAM.',
-          'Limitation / avertissement': 'Le choix de modèles est organisé et limité (10+ modèles). Impossible d\'importer vos propres fichiers GGUF.',
+          'Limitation / avertissement': 'Loci cite des modèles Gemma, Qwen, Llama et Phi ; PromptQuorum n\'a trouvé aucune page décrivant l\'import de fichiers GGUF personnels (23 décembre 2026).',
         },
         {
           'Avantage': 'Le plafond de performance de l\'appareil est votre seule limite',
@@ -1892,7 +2010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       rows: [
         {
           'Plateforme': 'iPhone',
-          'À quoi s\'attendre': 'Loci fonctionne sur iOS 18.0+. Peut utiliser le modèle fondation sur appareil d\'Apple ou télécharger un modèle compact à poids ouverts (Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB). Chat, analyse de photos, mode voix et intégration calendrier disponibles.',
+          'À quoi s\'attendre': 'Loci fonctionne sur iOS 18.0+. Télécharge un modèle compact à poids ouverts (Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB) ; le modèle fondation d\'Apple n\'est pas confirmé (voir « Fonctionnement de l\'IA locale dans Loci »). Chat, analyse de photos, mode voix et intégration calendrier disponibles. La fiche App Store est gratuite et propose l\'interface en anglais, allemand et espagnol (boutiques des États-Unis, d\'Allemagne, du Japon et de Corée ; lu le 23 décembre 2026).',
           'Note importante': 'Le besoin iOS 18+ exclut iPhone X, iPhone 8 et plus ancien. Les seuils exacts appareil/chip pour la prise en charge du modèle fondation Apple ne sont pas documentés publiquement.',
         },
         {
@@ -1902,17 +2020,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           'Plateforme': 'Android',
-          'À quoi s\'attendre': 'Disponible sur Google Play. Peut télécharger des modèles à poids ouverts (Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, ~2–5 Go). Pas de modèle système intégré équivalent au modèle de fondation d\'Apple.',
+          'À quoi s\'attendre': 'Disponible sur Google Play. Peut télécharger des modèles à poids ouverts (Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, ~2–5 Go). Pas de modèle système intégré équivalent au modèle de fondation d\'Apple. La fiche Google Play (« Loci - Private, Offline AI ») affiche une mise à jour du 21 décembre 2026, plus de 100 000 téléchargements et une note de 4,8 sur 10,7 mille avis (lu le 23 décembre 2026).',
           'Note importante': 'La performance varie largement entre appareils Android en raison de la fragmentation chipset, RAM et version OS. Les téléphones haut de gamme (Snapdragon 8 series, 8+ GB RAM) gèrent mieux les modèles.',
         },
         {
           'Plateforme': 'Mac',
-          'À quoi s\'attendre': 'Téléchargement sur [askloci.ai](https://askloci.ai) ou sur le [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) (version 2.0.0, 29 octobre 2026, macOS 26.2 ou version ultérieure). Peut utiliser le modèle de fondation d\'Apple sur l\'appareil, télécharger des modèles à poids ouverts ou se connecter à Ollama sur le même Mac pour accéder à une bibliothèque plus large. Loci AI documente une interface d\'agents pour les agents de programmation sur Mac.',
-          'Note importante': 'L\'interface d\'agents indique Apple silicon, macOS 26.2 ou version ultérieure et 8 Go de mémoire ; les Mac Intel reçoivent la version de l\'App Store sans elle. La prise en charge du modèle fondation spécifique à Mac n\'est pas documentée. Les utilisateurs avancés peuvent exécuter Ollama en local et brancher ses modèles dans Loci pour élargir l\'accès aux modèles.',
+          'À quoi s\'attendre': 'Téléchargement sur [askloci.ai](https://askloci.ai) ou sur le [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) (« Private & Local AI: Loci », version 2.1.9, 25 novembre 2026, macOS 26.2 ou version ultérieure). Le [cask Homebrew](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) de l\'éditeur indique la version 2.3.4 pour le téléchargement direct et exige Apple silicon (lu le 23 décembre 2026). Télécharge des modèles à poids ouverts (le modèle de fondation d\'Apple n\'est pas confirmé). Loci AI documente une interface d\'agents pour les agents de programmation sur Mac.',
+          'Note importante': 'L\'interface d\'agents indique Apple silicon, macOS 26.2 ou version ultérieure et 8 Go de mémoire ; les Mac Intel reçoivent la version de l\'App Store sans elle, et selon la page des agents la version de l\'App Store n\'a pas d\'API pour agents. La prise en charge du modèle fondation spécifique à Mac n\'est pas documentée.',
         },
         {
           'Plateforme': 'Windows',
-          'À quoi s\'attendre': 'Téléchargement sur [askloci.ai](https://askloci.ai/windows/) ; la page indique que la version est en bêta et propose des installateurs x64 et ARM64. Peut télécharger des modèles à poids ouverts (mêmes familles qu\'Android : Gemma, Qwen, Llama, Phi). La saisie vocale nécessite une connexion Internet (contrairement aux autres plateformes). La page des agents de Loci place l\'interface d\'agents pour Windows plus tard.',
+          'À quoi s\'attendre': 'Téléchargement sur [askloci.ai](https://askloci.ai/windows/) ; la page indique que la version est en bêta et propose des installateurs x64 et ARM64. Peut télécharger des modèles à poids ouverts (mêmes familles qu\'Android : Gemma, Qwen, Llama, Phi). Selon le site de Loci, la saisie vocale Windows est en ligne ; selon la politique de confidentialité, le service vocal de Windows peut traiter l\'audio en ligne selon vos réglages, et la version Microsoft Store laisse le partage des diagnostics désactivé tant que vous ne l\'activez pas. La page des agents de Loci place l\'interface d\'agents pour Windows plus tard.',
           'Note importante': 'La prise en charge Windows est la moins documentée des cinq plates-formes. La performance dépend du GPU/CPU ; exige suffisamment d\'espace disque pour le stockage de modèles (~2–5 GB).',
         },
       ],
@@ -1927,9 +2045,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Application': 'Loci',
           'Meilleur pour': 'Chat privé multiplateforme sans friction',
           'Niveau de configuration': 'Minimal (téléchargez, discutez)',
-          'Flexibilité des modèles': 'Bibliothèque organisée (~10 modèles) ; impossible d\'importer GGUF',
+          'Flexibilité des modèles': 'Familles Gemma, Qwen, Llama et Phi ; pas de page d\'import GGUF (lu le 23 décembre 2026)',
           'Focus plateforme': 'iPhone/iPad/Android/Mac/Windows (5 plates-formes)',
-          'Limitation clé': 'Le choix de modèles est limité ; pas d\'import GGUF ; les petits modèles montrent des limitations de qualité sur sujets nuancés',
+          'Limitation clé': 'Choix limité aux familles citées par Loci ; PromptQuorum n\'a trouvé aucun import GGUF ; les petits modèles montrent des limitations de qualité sur sujets nuancés',
         },
         {
           'Application': 'Private LLM',
@@ -1955,6 +2073,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Focus plateforme': 'Android-first (iOS, macOS aussi pris en charge)',
           'Limitation clé': 'Plus expérimental/technique ; pas un simple remplaçant Loci',
         },
+        {
+          'Application': 'Ollama / LM Studio',
+          'Meilleur pour': 'Choisir et exécuter vos propres modèles sur un ordinateur',
+          'Niveau de configuration': 'Moyen (vous choisissez et gérez les modèles)',
+          'Flexibilité des modèles': 'Vous choisissez modèles et moteurs ; LM Studio cite MLX et llama.cpp',
+          'Focus plateforme': 'Ollama : téléchargements macOS, Linux, Windows. LM Studio : téléchargement Windows et « Bionic for iOS » sur sa page d\'accueil',
+          'Limitation clé': 'Les deux documentent des points d\'accès compatibles OpenAI (Ollama, LM Studio) ; Loci en documente un seul, pour le téléchargement direct Mac',
+        },
+        {
+          'Application': '[Locally AI](/fr/power-local-llm/locally-ai-review)',
+          'Meilleur pour': 'Chat gratuit hors ligne sur iPhone et iPad avec Apple MLX',
+          'Niveau de configuration': 'Faible (sans connexion, téléchargement de modèle)',
+          'Flexibilité des modèles': 'Llama, Gemma, Qwen, DeepSeek et plus (fiche App Store)',
+          'Focus plateforme': 'iPhone/iPad (Element Labs Inc, version 1.67.0, 4 novembre 2026)',
+          'Limitation clé': 'Appareils Apple uniquement ; sa fiche propose dix langues d\'interface, dont le français, le japonais et le coréen, contre anglais, allemand et espagnol pour Loci',
+        },
       ],
     },
     whoShouldUse: {
@@ -1975,11 +2109,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       id: 'who-should-not-use',
       title: 'Pour qui Loci n\'est pas adapté',
       items: [
-        '**Utilisateur qui attend un raisonnement de pointe sur téléphone ou une intégration web en direct.** Les modèles de taille smartphone se heurtent à un plafond de paramètres que dépassent les plus grands modèles cloud, même avec la gestion du contexte de Loci. Loci AI affirme que Mac et Windows exécutent désormais des modèles bien plus grands (déclaration de l\'éditeur, non testée par PromptQuorum) ; pour l\'analyse à enjeux élevés, le raisonnement complexe en plusieurs étapes, la génération de code ou l\'ancrage web en direct, vérifiez d\'abord cette affirmation sur vos propres tâches. Selon notre évaluation, Loci convient très bien aux tâches d\'assistant personnel, à la rédaction de brouillons et au raisonnement dans son périmètre de conception.',
-        '**Utilisateur nécessitant connaissances web en direct hors ligne.** Loci a une recherche web DuckDuckGo optionnelle, mais elle exige Internet. Les modèles locaux n\'ont aucun concept « d\'aujourd\'hui » ou d\'événements actuels.',
+        '**Utilisateur qui attend un raisonnement de pointe sur téléphone ou une intégration web en direct.** Les modèles de taille smartphone se heurtent à un plafond de paramètres que dépassent les plus grands modèles cloud, même avec la gestion du contexte de Loci. Loci AI affirme que Mac et Windows exécutent désormais des modèles bien plus grands (déclaration de l\'éditeur, non testée par PromptQuorum) ; pour l\'analyse à enjeux élevés, le raisonnement complexe en plusieurs étapes, la génération de code ou l\'ancrage web en direct, vérifiez d\'abord cette affirmation sur vos propres tâches. Selon l\'évaluation de PromptQuorum, Loci convient très bien aux tâches d\'assistant personnel, à la rédaction de brouillons et au raisonnement dans son périmètre de conception.',
+        '**Utilisateur nécessitant connaissances web en direct hors ligne.** Loci a une recherche web optionnelle, mais elle exige Internet. Les modèles locaux n\'ont aucun concept « d\'aujourd\'hui » ou d\'événements actuels.',
         '**Développeur voulant contrôle complet de modèle/inférence.** Si vous avez besoin de comparer différentes quantifications, comparer vitesses token/seconde ou ajuster paramètres d\'échantillonnage, Private LLM ou PocketPal AI offrent plus de profondeur.',
-        '**Utilisateur construisant assistant vocal hors ligne complet.** Loci a une fonctionnalité « mode voix », mais l\'implémentation (ASR/TTS local ou APIs système Apple) n\'est pas documentée publiquement, et PromptQuorum ne l\'a pas testée. Pour une pile vocale complète et vérifiée hors ligne, consultez [Construire un assistant vocal local sur votre téléphone](/fr/power-local-llm/voice-assistant-local-mobile-offline) pour le pipeline Whisper + LLM + TTS recommandé.',
-        '**Utilisateur gérant informations hautement sensibles.** Avant d\'utiliser Loci pour travail privé/confidentiel, consultez la politique de confidentialité actuelle et l\'étiquette de nutrition sur la confidentialité de l\'App Store. L\'étiquette de l\'App Store indique Localisation, Identifiants, Données d\'utilisation et Diagnostics comme données liées à vous, avec la publicité/le marketing et l\'analyse parmi les finalités ; lisez donc d\'abord la politique complète. Vérifiez que Loci satisfait votre cadre de conformité avant utilisation.',
+        '**Utilisateur construisant assistant vocal hors ligne complet.** Selon la politique de confidentialité de Loci, Loci peut transcrire la voix sur l\'appareil, et sur Android et Windows le service vocal du système peut traiter l\'audio en ligne selon vos réglages. PromptQuorum n\'a pas testé la voix sur iPhone, iPad, Android ni Windows. Pour une pile vocale complète et vérifiée hors ligne, consultez [Construire un assistant vocal local sur votre téléphone](/fr/power-local-llm/voice-assistant-local-mobile-offline) pour le pipeline Whisper + LLM + TTS recommandé.',
+        '**Utilisateur gérant informations hautement sensibles.** Avant d\'utiliser Loci pour travail privé/confidentiel, consultez la politique de confidentialité actuelle et l\'étiquette de nutrition sur la confidentialité de l\'App Store. L\'étiquette de l\'App Store américain indique la localisation approximative, les identifiants, l\'interaction avec le produit et les diagnostics comme données liées à vous, avec la publicité ou le marketing et l\'analyse parmi les finalités ; lisez donc d\'abord la politique complète. Vérifiez que Loci satisfait votre cadre de conformité avant utilisation.',
       ],
     },
     faq: {
@@ -1988,27 +2122,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       faqs: [
         {
           q: 'Loci inclut-il automatiquement un modèle IA ?',
-          a: 'Pas toujours. Sur les appareils Apple pris en charge (iPhone, iPad, Mac), Loci peut utiliser le modèle fondation sur appareil d\'Apple sans étape supplémentaire. Sur Android et Windows, ou si le modèle système Apple n\'est pas disponible sur votre appareil, vous devez télécharger un modèle la première fois que vous discutez (Gemma, Qwen, Llama ou Phi — environ 2–4 GB selon le modèle). Après le téléchargement unique, le modèle reste sur votre appareil.',
+          a: 'Pas toujours. Prévoyez de télécharger un modèle lors de votre premier chat. Les pages actuelles de Loci ne mentionnent plus le modèle de fondation du système Apple sur iPhone, iPad et Mac (lu le 23 décembre 2026) ; vérifiez donc dans l\'application si votre appareil le propose. Sur Android et Windows, un modèle est à télécharger (Gemma, Qwen, Llama ou Phi — environ 2–4 GB selon le modèle). Après le téléchargement unique, le modèle reste sur votre appareil.',
         },
         {
           q: 'Loci est-il complètement privé ?',
-          a: 'L\'affirmation officielle de Loci est que « Le chat est traité sur votre appareil et n\'est pas téléchargé. » Toutefois : (1) les fonctionnalités optionnelles comme la recherche web DuckDuckGo et l\'entrée vocale Windows exigent Internet et peuvent créer des traces ; (2) l\'étiquette de confidentialité de l\'App Store indique Localisation, Identifiants, Données d\'utilisation et Diagnostics comme « Données liées à vous », avec l\'analyse, les fonctionnalités de l\'application et la publicité ou le marketing du développeur parmi les finalités déclarées (déclaration du développeur) ; (3) mises à jour d\'applications et téléchargements de modèles exigent Internet ; (4) lorsqu\'un agent de programmation ou un assistant connecté utilise Loci, les entrées et les résultats entrent dans la conversation de ce service et suivent sa politique de données, et la politique de confidentialité (mise à jour le 5 novembre 2026) indique que les résultats destinés aux assistants connectés sur Mac transitent par un service de connexion qui les conserve au plus une heure, et que le partage des diagnostics est activé par défaut dans la plupart des versions, sauf si vous le désactivez. Pour assurance maximale de confidentialité, vérifiez la politique de confidentialité actuelle et désactivez les fonctionnalités en ligne optionnelles si la confidentialité est critique.',
+          a: 'L\'affirmation officielle de Loci est, en substance, que le chat local est traité sur votre appareil et n\'est pas envoyé. Toutefois : (1) les fonctionnalités optionnelles comme la recherche web et les services vocaux en ligne sur Android et Windows exigent Internet et peuvent créer des traces ; (2) l\'étiquette de confidentialité de l\'App Store américain indique la localisation approximative, les identifiants, l\'interaction avec le produit et les diagnostics comme « Données liées à vous », avec l\'analyse, les fonctionnalités de l\'application et la publicité ou le marketing parmi les finalités déclarées (déclaration du développeur) ; (3) mises à jour d\'applications et téléchargements de modèles exigent Internet ; (4) lorsqu\'un agent de programmation ou un assistant connecté utilise Loci, les entrées et les résultats entrent dans la conversation de ce service et suivent sa politique de données, et la politique de confidentialité (datée du 13 décembre 2026) indique que les résultats destinés aux assistants connectés sur Mac transitent par un service de connexion qui les conserve au plus une heure, et que le partage des diagnostics est activé par défaut dans la plupart des versions, sauf si vous le désactivez. Pour assurance maximale de confidentialité, vérifiez la politique de confidentialité actuelle et désactivez les fonctionnalités en ligne optionnelles si la confidentialité est critique.',
+        },
+        {
+          q: 'Loci AI est-il sûr ?',
+          a: 'PromptQuorum n\'a pas audité Loci et n\'a trouvé aucun examen de sécurité indépendant (recherche du 23 décembre 2026). Selon la politique de confidentialité (13 décembre 2026), les chats avec un modèle sur l\'appareil restent sur votre appareil, et le partage des diagnostics est activé par défaut dans la plupart des versions, mais peut être désactivé. L\'étiquette de l\'App Store américain indique des identifiants et des diagnostics liés à vous. Lisez les deux avant de saisir du contenu sensible.',
         },
         {
           q: 'Puis-je utiliser Loci sans Wi-Fi ?',
-          a: 'Oui, pour le chat, selon Loci AI : une fois l\'application et un modèle installés, l\'inférence sur appareil n\'a pas besoin de connexion Internet. Dans les notes mobiles d\'août de PromptQuorum, le chat est resté réactif en mode avion (une impression ; ni l\'appareil ni les versions n\'ont été consignés). Cependant, recherche web, entrée vocale Windows, téléchargements de modèles, mises à jour d\'applications et toute fonctionnalité connectée cloud exigent Internet. Si vous activez la recherche web DuckDuckGo et l\'utilisez, cette fonctionnalité aura besoin de connectivité.',
+          a: 'Oui, pour le chat, selon Loci AI : une fois l\'application et un modèle installés, l\'inférence sur appareil n\'a pas besoin de connexion Internet. Dans les notes mobiles d\'août de PromptQuorum, le chat est resté réactif en mode avion (une impression ; ni l\'appareil ni les versions n\'ont été consignés). Cependant, la recherche web, les services vocaux en ligne sur Android et Windows, les téléchargements de modèles, mises à jour d\'applications et toute fonctionnalité connectée cloud exigent Internet. Si vous activez la recherche web et l\'utilisez, cette fonctionnalité aura besoin de connectivité.',
         },
         {
           q: 'Loci fonctionne-t-il sur les anciens téléphones ?',
-          a: 'iOS : Loci nécessite iOS 18.0+, qui exclut iPhone X, iPhone 8 et plus ancien. Android : Loci fonctionne sur la plupart des téléphones Android modernes (version OS minimale exacte non spécifiée par le développeur), mais la performance dépend de la RAM disponible et du modèle sélectionné. Mac : nécessite une version récente de macOS prenant en charge le modèle fondation système. Windows : fonctionne généralement sur machines Windows 10/11 modernes avec espace disque suffisant pour un modèle.',
+          a: 'iOS : Loci nécessite iOS 18.0+, qui exclut iPhone X, iPhone 8 et plus ancien. Android : Loci fonctionne sur la plupart des téléphones Android modernes (version OS minimale exacte non spécifiée par le développeur), mais la performance dépend de la RAM disponible et du modèle sélectionné. Mac : la fiche du Mac App Store exige macOS 26.2 ou version ultérieure, et le cask Homebrew du téléchargement direct exige Apple silicon et macOS 26 (Tahoe). Windows : fonctionne généralement sur machines Windows 10/11 modernes avec espace disque suffisant pour un modèle.',
         },
         {
           q: 'Puis-je importer mes propres modèles (fichiers GGUF) dans Loci ?',
-          a: 'Non. Loci vous limite à sa bibliothèque organisée d\'environ 10 modèles (Gemma, Qwen, Llama, Phi, etc.). Si vous voulez importer fichiers GGUF personnalisés de Hugging Face ou ailleurs, Private LLM ou PocketPal AI sont de meilleurs choix.',
+          a: 'PromptQuorum n\'a trouvé sur askloci.ai aucune page décrivant l\'import de fichiers GGUF personnels le 23 décembre 2026 ; les pages de Loci citent des modèles Gemma, Qwen, Llama et Phi. Si vous voulez importer des fichiers GGUF personnalisés de Hugging Face ou ailleurs, comparez PocketPal AI et Private LLM dans le tableau ci-dessus.',
         },
         {
           q: 'Quelle est la différence entre Loci et Private LLM ?',
-          a: 'Loci : gratuit, 5 plates-formes (iPhone/iPad/Android/Mac/Windows), bibliothèque organisée ~10 modèles, configuration minimale. Private LLM : iPhone/iPad/Mac (autres plateformes sur sa page de store), achat ponctuel, 140+ modèles, plus quantification/flexibilité, plus configuration. Private LLM est pour utilisateurs voulant contrôle maximal des modèles sur appareils Apple ; Loci est pour utilisateurs voulant simplicité sur plates-formes.',
+          a: 'Loci : gratuit, 5 plates-formes (iPhone/iPad/Android/Mac/Windows), une liste de modèles parmi lesquels Loci choisit (Gemma, Qwen, Llama, Phi), configuration minimale. Private LLM : iPhone/iPad/Mac (autres plateformes sur sa page de store), achat ponctuel, 140+ modèles, plus quantification/flexibilité, plus configuration. Private LLM est pour utilisateurs voulant contrôle maximal des modèles sur appareils Apple ; Loci est pour utilisateurs voulant simplicité sur plates-formes.',
         },
         {
           q: 'Loci peut-il remplacer ChatGPT ou Claude ?',
@@ -2020,7 +2158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'Loci propose-t-il une API ?',
-          a: 'Sur Mac, oui. La page des agents de Loci documente une interface d\'agents avec des outils MCP et un point d\'accès local compatible OpenAI, afin que des agents de programmation comme Claude Code et Codex puissent confier des tâches choisies aux modèles locaux de Loci ; elle indique Apple silicon et macOS 26.2 ou version ultérieure, et place Windows plus tard. Les applications mobiles et la version Windows ne documentent aucune API publique. Loci AI indique aussi que Loci se connecte à des applications de messagerie comme iMessage, Telegram, Discord, Slack et WhatsApp. Si vous avez besoin dès aujourd\'hui d\'un point d\'accès local compatible OpenAI sur n\'importe quelle plateforme, Ollama et LM Studio en proposent un.',
+          a: 'Sur Mac, oui. La page des agents de Loci documente une interface d\'agents avec des outils MCP et un point d\'accès local compatible OpenAI, afin que des agents de programmation comme Claude Code et Codex puissent confier des tâches choisies aux modèles locaux de Loci ; elle indique Apple silicon et macOS 26.2 ou version ultérieure, et place Windows plus tard. Les applications mobiles et la version Windows ne documentent aucune API publique. Loci AI indique aussi que Loci se connecte à des applications de messagerie comme iMessage, Telegram, Discord, Slack et WhatsApp. La page de messagerie de Loci (lue le 23 décembre 2026) décrit ces connexions comme à venir, avec liste d\'attente, et selon la page des agents la version de l\'App Store n\'a pas d\'API pour agents. Si vous avez besoin d\'un point d\'accès local compatible OpenAI sur d\'autres plateformes, les documentations d\'[Ollama](https://docs.ollama.com/api/openai-compatibility) et de [LM Studio](https://lmstudio.ai/docs/developer/openai-compat) citent toutes deux des points d\'accès compatibles OpenAI (lu le 23 décembre 2026).',
         },
         {
           q: 'Qu\'est-ce que le Loci Inference Engine ?',
@@ -2028,7 +2166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: '« Loci Private AI » est-il la même chose que Loci d\'askloci.ai ?',
-          a: 'Oui. L\'application figure sur l\'App Store sous le nom « Loci - Private, Local AI » et est éditée par Loci AI, Inc. ; son site web est [askloci.ai](https://askloci.ai). D\'autres projets sans rapport portent aussi le nom Loci, par exemple un outil de mémoire locale pour agents d\'IA ; vérifiez donc le nom du développeur et le domaine avant d\'installer.',
+          a: 'Oui. L\'application iOS figure sur l\'App Store sous le nom « Loci: Unlimited, Private AI », celle du Mac sous « Private & Local AI: Loci » et celle d\'Android sous « Loci - Private, Offline AI » (lu le 23 décembre 2026) ; toutes sont éditées par Loci AI, Inc., dont le site web est [askloci.ai](https://askloci.ai). D\'autres projets sans rapport portent aussi le nom Loci, par exemple un outil de mémoire locale pour agents d\'IA ; vérifiez donc le nom du développeur et le domaine avant d\'installer.',
         },
         {
           q: 'Loci peut-il répondre à des questions sur mes documents ou transcrire des réunions ?',
@@ -2051,26 +2189,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       id: 'verdict',
       title: 'Verdict',
       content:
-        'Loci est le plus attrayant si votre priorité est une IA sur appareil sans friction plutôt qu\'un contrôle maximal des modèles. Plusieurs fonctions se distinguent : la sélection automatique du modèle pour votre matériel ; Loci Link (association bureau/téléphone pour exécuter des modèles puissants depuis votre téléphone via un Mac ou un PC connecté) ; la mémoire globale entre les conversations et les changements de modèle ; la gestion thermique pour les longues sessions ; et une stabilité que Loci AI attribue à sa gestion de la mémoire de l\'OS. Dans les notes mobiles d\'août de PromptQuorum, le testeur décrit comme impressions que le téléchargement d\'un modèle compact s\'est terminé sans problème visible, que le chat hors ligne est resté réactif en mode avion et que, d\'après son expérience, l\'application a moins planté que les applications d\'IA locale concurrentes ; l\'appareil et les versions de l\'OS et de l\'application n\'ont pas été consignés : ce sont des impressions, pas des mesures. L\'implémentation du RAG web est aussi distinctive : en ligne, les réponses s\'appuient sur des sources en direct ; hors ligne, elle revient aux connaissances locales — et vous contrôlez ce comportement dans les paramètres. Pour ceux qui veulent un chat privé hors ligne sans friction technique de gestion de modèles, Loci convient très bien selon notre évaluation. Pour ceux qui veulent un contrôle avancé des modèles et de la quantification, Private LLM (Apple) et PocketPal AI offrent plus de profondeur ; pour les utilisateurs Android qui explorent des options expérimentales sur l\'appareil, Google AI Edge Gallery propose une découverte de modèles supplémentaire. Ce qui a changé depuis août, selon Loci AI : le bureau comme plateforme à part entière avec des modèles plus grands, un résultat de benchmark pour Qwen3.8 27B sur un Mac, le Loci Inference Engine (jusqu\'à 7× plus rapide que llama.cpp sur certains modèles), un harnais d\'agents avec recherche web, appel d\'outils, modèles d\'image et de vidéo et contrôle du navigateur, et des connexions à des applications de messagerie. Une interface d\'agents pour Mac qui permet à des agents de programmation d\'utiliser les modèles locaux de Loci est aussi documentée sur le site de Loci. Le bilan honnête : le testeur a trouvé Loci simple à utiliser sur mobile ; sa stabilité et sa cohérence multiplateforme reposent sur ses impressions et sur les déclarations de Loci AI, pas sur des mesures ; les fonctionnalités de bureau et d\'agents sont présentées ici telles que Loci AI les décrit, et les tests propres de PromptQuorum ont porté sur l\'application Mac et une liaison avec un téléphone Android (11 novembre) et, dans les notes d\'août, sur le mobile.',
+        'Loci est le plus attrayant si votre priorité est une IA sur appareil sans friction plutôt qu\'un contrôle maximal des modèles. Plusieurs fonctions se distinguent : la sélection automatique du modèle pour votre matériel ; Loci Link (association bureau/téléphone pour exécuter des modèles puissants depuis votre téléphone via un Mac ou un PC connecté) ; la mémoire globale entre les conversations et les changements de modèle ; la gestion thermique pour les longues sessions ; et une stabilité que Loci AI attribue à sa gestion de la mémoire de l\'OS. Dans les notes mobiles d\'août de PromptQuorum, le testeur décrit comme impressions que le téléchargement d\'un modèle compact s\'est terminé sans problème visible, que le chat hors ligne est resté réactif en mode avion et que, d\'après son expérience, l\'application a moins planté que les applications d\'IA locale concurrentes ; l\'appareil et les versions de l\'OS et de l\'application n\'ont pas été consignés : ce sont des impressions, pas des mesures. L\'implémentation du RAG web est aussi distinctive : en ligne, les réponses s\'appuient sur des sources en direct ; hors ligne, elle revient aux connaissances locales — et vous contrôlez ce comportement dans les paramètres. Pour ceux qui veulent un chat privé hors ligne sans friction technique de gestion de modèles, Loci convient très bien selon l\'évaluation de PromptQuorum. Pour ceux qui veulent un contrôle avancé des modèles et de la quantification, Private LLM (Apple) et PocketPal AI offrent plus de profondeur ; pour les utilisateurs Android qui explorent des options expérimentales sur l\'appareil, Google AI Edge Gallery propose une découverte de modèles supplémentaire. Ce qui a changé depuis août, selon Loci AI : le bureau comme plateforme à part entière avec des modèles plus grands, un résultat de benchmark pour Qwen3.8 27B sur un Mac, le Loci Inference Engine (jusqu\'à 7× plus rapide que llama.cpp sur certains modèles), un harnais d\'agents avec recherche web, appel d\'outils, modèles d\'image et de vidéo et contrôle du navigateur, et des connexions à des applications de messagerie (que la page de messagerie de Loci décrit comme à venir, avec liste d\'attente). Une interface d\'agents pour Mac qui permet à des agents de programmation d\'utiliser les modèles locaux de Loci est aussi documentée sur le site de Loci. En résumé : le testeur a trouvé Loci simple à utiliser sur mobile ; sa stabilité et sa cohérence multiplateforme reposent sur ses impressions et sur les déclarations de Loci AI, pas sur des mesures ; les fonctionnalités de bureau et d\'agents sont présentées ici telles que Loci AI les décrit, et les tests propres de PromptQuorum ont porté sur l\'application Mac et une liaison avec un téléphone Android (11 novembre) et, dans les notes d\'août, sur le mobile.',
     },
     sources: {
       id: 'sources',
       title: 'Sources',
       items: [
-        '[Site officiel de Loci](https://askloci.ai) — présentation du produit, téléchargements par plateforme, FAQ sur le choix des modèles et l\'affirmation de benchmark citée ci-dessus (consulté le 23 octobre 2026).',
+        '[Site officiel de Loci](https://askloci.ai) — présentation du produit, téléchargements par plateforme, FAQ sur le choix des modèles et l\'affirmation de benchmark citée ci-dessus (lu le 23 décembre 2026).',
         '[Page de téléchargement Windows de Loci](https://askloci.ai/windows/) — mention bêta, versions x64 et ARM64.',
-        '[Politique de confidentialité de Loci](https://askloci.ai/privacy/) — les conditions de confidentialité de l\'éditeur.',
-        '[Page des agents de Loci](https://askloci.ai/agents) — interface d\'agents pour Mac, agents de programmation pris en charge, prérequis et notes sur le traitement des données (consulté le 8 novembre 2026).',
-        '[Page de messagerie de Loci](https://askloci.ai/chat/) — intégrations de messagerie (consulté le 8 novembre 2026).',
+        '[Politique de confidentialité de Loci](https://askloci.ai/privacy/) — les conditions de confidentialité de l\'éditeur (datée du 13 décembre 2026, lue le 23 décembre 2026).',
+        '[Page des agents de Loci](https://askloci.ai/agents) — interface d\'agents pour Mac, agents de programmation pris en charge, prérequis et notes sur le traitement des données (lu le 23 décembre 2026).',
+        '[Page de messagerie de Loci](https://askloci.ai/chat/) — intégrations de messagerie, décrites comme à venir avec liste d\'attente (lu le 23 décembre 2026).',
         '[Méthodologie de vitesse de Loci](https://askloci.ai/speed/research/) — comment les observations de vitesse de Loci sont recueillies et ce qu\'elles n\'établissent pas.',
-        '[Loci sur le Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — fiche Mac, version 2.0.0 (29 octobre 2026), macOS 26.2 ou version ultérieure.',
-        '[Loci sur l\'App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — disponibilité iOS, historique des versions (1.3.40, 5 novembre 2026), étiquette de confidentialité, versions minimales de l\'OS.',
-        '[Loci sur Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) — disponibilité Android.',
+        '[Loci sur le Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — fiche Mac, version 2.1.9 (25 novembre 2026), macOS 26.2 ou version ultérieure (lu le 23 décembre 2026).',
+        '[Loci sur l\'App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — disponibilité iOS, historique des versions (1.3.45, 25 novembre 2026), étiquette de confidentialité, versions minimales de l\'OS (lu le 23 décembre 2026).',
+        '[Loci sur Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) — disponibilité Android, date de mise à jour (21 décembre 2026), téléchargements, note et section « Sécurité des données » (lu le 23 décembre 2026).',
         '[Artificial Analysis](https://artificialanalysis.ai) — éditeur de l\'Intelligence Index cité par Loci AI ; PromptQuorum n\'a pas vérifié les scores de façon indépendante.',
         '[Google AI Edge Gallery sur GitHub](https://github.com/google-ai-edge/gallery) — liste des fonctionnalités, modèles pris en charge, disponibilité multiplateforme.',
         '[Annonce blog Google AI Edge Gallery](https://developers.googleblog.com/google-ai-edge-gallery-now-with-audio-and-on-google-play/) — annonce du 9 septembre 2025 : prise en charge audio et disponibilité sur Google Play.',
         '[Site officiel de Private LLM](https://privatellm.app/en) — tarification, affirmations de confidentialité, intégration Shortcuts, plateformes prises en charge.',
         '[Bibliothèque de modèles Private LLM](https://privatellm.app/models) — modèles disponibles et formats de quantification.',
+        '[Page À propos de Loci](https://askloci.ai/about/) — éditeur, plateformes, statut bêta de Mac et Windows (lu le 23 décembre 2026).',
+        '[Cask Homebrew de Loci](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) — version et prérequis du téléchargement direct Mac (lu le 23 décembre 2026).',
+        '[Page de téléchargement d\'Ollama](https://ollama.com/download) et [compatibilité OpenAI d\'Ollama](https://docs.ollama.com/api/openai-compatibility) — plateformes et point d\'accès local compatible OpenAI (lu le 23 décembre 2026).',
+        '[LM Studio](https://lmstudio.ai) et [compatibilité OpenAI de LM Studio](https://lmstudio.ai/docs/developer/openai-compat) — moteur, annonce de l\'application iOS et point d\'accès local compatible OpenAI (lu le 23 décembre 2026).',
+        '[Locally AI sur l\'App Store](https://apps.apple.com/us/app/id6741426692) — version, éditeur et langues de l\'application (lu le 23 décembre 2026).',
       ],
     },
     relatedReading: {
@@ -2083,6 +2226,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         '[Exécuter un LLM local sur votre tablette : iPad et Android (2026)](/fr/power-local-llm/run-ai-on-tablet-ipad-android) — guide axé sur appareil pour inférence sur appareil et distante sur tablettes.',
         '[Meilleurs modèles LLM mobiles 2026 : Phi-4 Mini vs Gemma 4 vs SmolLM](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — compagnon couche modèle ; benchmarks et compromis de qualité sur mobile.',
         '[Construire un assistant vocal local sur votre téléphone : Whisper + LLM local (sans cloud)](/fr/power-local-llm/voice-assistant-local-mobile-offline) — pipeline vocal complet hors ligne (STT + LLM + TTS) avec latence mesurée et données batterie.',
+        '[Locally AI Review: LLM privés hors ligne sur iPhone, iPad et Mac](/fr/power-local-llm/locally-ai-review) — une alternative gratuite réservée aux appareils Apple, qui liste dix langues d\'application, dont le français, le japonais et le coréen.',
+        '[Ollama vs LM Studio 2026 : Vitesse, Fonctionnalités & Configuration comparées](/fr/local-llms/ollama-vs-lm-studio) — les deux exécuteurs de modèles de bureau comparés.',
         '[Répertoire logiciel LLM local 2026](/fr/directory) — répertoire d\'applications et outils complet pour toutes plates-formes.',
       ],
     },
@@ -2092,8 +2237,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-22',
-    dateModified: '2026-11-18',
-    next_refresh_due: '2027-05-08',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/loci-ai-review-hero-ja.webp',
     title: 'Loci AI レビュー (2026): iPhone、Android、iPad、Mac、Windows 対応のオフラインAI',
@@ -2101,7 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Loci（Loci AI, Inc. 開発）は、ローカルAIをモデル管理プロジェクトではなく、通常のアシスタントのように感じさせるように設計されています。iPhone、iPad、Android、Mac、Windowsで動作し、セットアップ後はオフラインで動作でき、クラウドAIサービスのプライバシー重視の代替手段として位置づけています。アプリはハードウェア上の各モデルに最適な推論ランタイム（llama.cpp または MLX）を自動選択し、スマートフォン安定化の熱管理を実装し、会話間でメモリを同期し、デスクトップに接続してより強力なモデルにアクセスできます。実際の質問は、ローカル推論が可能かどうかではなく、Lociが、より高度なローカルLLMツールが必要とするモデルダウンロード、ストレージ使用、技術設定（GGUF ファイルの手動選択、量子化チューニング、VRAM計算）なしに、十分な品質と制御をもたらすかどうかです。',
     metaDescription:
-      'Loci AI レビュー: iPhone・Android・iPad・Mac・Windows対応の無料プライベートAIアプリ。オフライン利用、プライバシーラベル、Private LLMとの比較。',
+      'Loci AIは安全?iPhone・Android・Mac・Windows対応の無料オフラインAIアプリを解説。プライバシーポリシー、ストア表示、競合との比較。',
     twitterDescription:
       'Loci AI レビュー 2026: iPhone、Android、iPad、Mac、Windows で動作するオフラインAI。プライバシー、価格、セットアップ、Private LLM や Google AI Edge Gallery との比較。',
     audience:
@@ -2126,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android', 'Mac', 'Windows PC'],
     leadAnswerBlock:
-      '**Lociは、モデルを手動で管理するよりも、手間の少ないオンデバイスAIを重視する方に最も向いています。** iPhone、iPad、Android、Mac、Windowsで動作し、お使いのハードウェアに合ったモデルを自動で選び、あとから他のモデルをダウンロードできます。Loci AIは、Gemma 4 E2B/E4Bをスマートフォンで利用できる最も強力な推論と位置づけ、デスクトップが第一級のプラットフォームになり、MacとWindowsではるかに大きなモデルが動くと述べています(いずれも開発元の主張で、PromptQuorumは未テストです。「開発者から」を参照)。Macでは、Lociのウェブサイトが、Claude CodeやCodexなどのコーディングエージェントからLociのローカルモデルを使えるエージェントインターフェースも説明しています。上級ユーザーは、スマートフォンをMacやPCとペアリング(Loci Link)して、それらのモデルをモバイルから使うこともできます。量子化の選択、モデルのインポート、より大きなモデルライブラリを求める方は、Private LLMやPocketPal AIなど、より技術的な代替アプリと比較してください。',
+      '**Lociは、iPhone・iPad・Android・Mac・Windowsで動く無料のAIアプリで、端末に合うモデルを自動で選びます。Loci AIによれば、設定後のチャットはオフラインで動作し、ウェブ検索にはインターネットが必要です。機密データを入力する前に、プライバシーポリシーとストア表示を確認してください。**',
     quickAnswerTop: {
       ja: {
         question: 'プライベート・オフラインAIに Loci を使うべきか。',
@@ -2136,10 +2281,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '無料、サブスクリプションなし、5プラットフォーム対応（iPhone/iPad/Android/Mac/Windows）。',
           'Loci AIによれば、アプリとモデルのダウンロード/セットアップ後はオフラインで動作可能(Macでのオフライン動作は未テスト)。',
           'アカウント不要。Loci AIによると、チャットはデバイス上に残ります。App Storeのラベルでは、位置情報・識別子・使用データが「あなたにリンクされたデータ」として記載されています。',
-          'オプション機能（DuckDuckGo経由のウェブ検索、Windows音声入力）はインターネット接続が必要。',
+          'オプション機能（ウェブ検索、AndroidとWindowsのオンライン音声サービス）はインターネット接続が必要。',
           'Private LLM や PocketPal AI よりも品質とモデル選択の柔軟性が低い。',
         ],
-        updatedDate: '2026-11-08',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2165,12 +2310,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Lociは、Loci AI, Inc.が開発した、iPhone、iPad、Android、Mac、Windows向けの無料のオンデバイスAIアプリです。',
-          'Lociはお使いのハードウェアに合ったモデルを自動で選び、あとから他のモデル(Gemma、Qwen、Llama、Phi)をダウンロードできます。Apple端末では、対応していればAppleのシステム基盤モデルも利用できます。',
+          'Lociはお使いのハードウェアに合ったモデルを自動で選び、あとから他のモデル(Gemma、Qwen、Llama、Phi)をダウンロードできます。Lociの現在のページはAppleのシステム基盤モデルに触れていません(2026年12月23日に読み取った)。お使いの端末で使えるかはアプリで確認してください。',
           'セットアップは最小限です。GGUFファイルも量子化の選択も不要で、ダウンロードしてチャットするだけです。Lociはハードウェアに最適なランタイム(llama.cppまたはMLX)を選びます。',
           'プライバシーに関する主張:会話はデバイス上に留まります。オプション機能(Web RAG、音声)にはインターネットが必要です。Web RAGはオンライン時にライブの情報源で回答を裏付け、オフライン時はローカルモデルにきれいに切り替わります。',
           'Loci AIが説明する主な特長:Loci Link(強力なモデルのためのデスクトップとスマートフォンのペアリング)、会話をまたぐグローバルメモリ、温度管理、バックグラウンドダウンロード、クラッシュへの耐性。',
-          'Loci AIによると、MacとWindowsではるかに大きなモデルが動作し、Lociには独自の推論エンジンがあって特定のモデルでllama.cppと比べて最大7倍の高速化が得られ、エージェントハーネスによりWebリサーチ、ファイルツール、画像・動画モデル、ブラウザ操作が加わり、LociはDiscord、Slack、iMessage、Telegram、WhatsAppなどに接続します。',
-          'Lociのウェブサイトに記載(2026年11月8日に確認):MCPツールとローカルのOpenAI互換エンドポイントを備えたMac向けエージェントインターフェースにより、Claude Code、Codex、Cursorなどのコーディングエージェントが、Lociのローカルモデルにタスクを送れます。Apple siliconとmacOS 26.2以降が必要です。',
+          'Loci AIによると、MacとWindowsではるかに大きなモデルが動作し、Lociには独自の推論エンジンがあって特定のモデルでllama.cppと比べて最大7倍の高速化が得られ、エージェントハーネスによりWebリサーチ、ファイルツール、画像・動画モデル、ブラウザ操作が加わり、LociはDiscord、Slack、iMessage、Telegram、WhatsAppなどに接続します(Lociのメッセージングページは、これらの連携を近日対応と説明し、順番待ちリストを案内しています。2026年12月23日に読み取った)。',
+          'Lociのウェブサイトに記載(2026年12月23日に読み取った):MCPツールとローカルのOpenAI互換エンドポイントを備えたMac向けエージェントインターフェースにより、Claude Code、Codex、Cursorなどのコーディングエージェントが、Lociのローカルモデルにタスクを送れます。Apple siliconとmacOS 26.2以降が必要です。',
+          'ストアの状況(2026年12月23日に読み取った):Google Playは2026年12月21日の更新を表示し、iOSアプリはバージョン1.3.45、Mac App Store版は2.1.9で、どちらも2026年11月25日にリリースされています。Lociの[Aboutページ](https://askloci.ai/about/)によると、MacアプリとWindowsアプリはベータ版です。',
           'PromptQuorumが日付付きで一次確認した記録は[2026年11月11日の実機テスト](/ja/power-local-llm/loci-ai-hands-on-test)(Macアプリ、Androidスマートフォン連携、MCPサーバー)で、Windows版、iPhone・iPadアプリ、推論エンジン、エージェント機能、メッセージング連携、全モデルラインアップはテストしていません。',
           'オフラインでのライブWeb情報、GGUF/量子化の細かな制御、十分に文書化された音声スタックが必要な方には向きません。',
         ],
@@ -2179,11 +2325,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-loci',
         title: 'Loci の概要',
         content: [
-          'Lociは、iPhone(iOS 18.0以降)、iPad(iPadOS 18.0以降)、Android、Mac、Windowsで利用できる、一般ユーザー向けのオンデバイスAIアシスタントです。App Storeの掲載情報にはvisionOS 2.0以降も記載されています。Loci AI, Inc.が開発し、Loci AIによると無料で、サブスクリプションも広告もアカウント登録も不要です。iOSのApp Storeの掲載情報ではバージョン1.3.40が2026年11月5日にリリースされており、別の[Mac App Storeの掲載情報](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)ではバージョン2.0.0が2026年10月29日にリリースされています(macOS 26.2以降)。このためアプリは頻繁に更新されています。[Windowsのダウンロードページ](https://askloci.ai/windows/)では、Windows版はベータ版と表示されています。開発元の条件は[プライバシーポリシー](https://askloci.ai/privacy/)に記載されています。',
-          'モデルアーキテクチャ: Loci は「Apple の組み込みファンデーションモデルまたは Gemma、Qwen、Llama、Phi を含む 10+ のキュレートされたオープンソースモデルからダウンロード可能」とします。これはセットアップ後の推論がデバイス上で発生し、クラウドではないことを意味します。',
-          'プライバシー位置付け: 公式の主張は「チャットはデバイス上で処理され、アップロードされません。アカウントなし、サーバー側のチャットコピーなし、言葉でのトレーニングなし」です。ウェブサイトによると、ウェブ検索を使うと検索クエリは第三者のプロバイダーに直接送られます。PromptQuorumが2026年10月23日に確認したApp Storeのプライバシーラベルは、この主張より詳細です。「あなたにリンクされたデータ」として位置情報、識別子、使用データ、診断を挙げ、目的には分析、アプリの機能、「デベロッパの広告またはマーケティング」が含まれます。このラベルは開発元による自己申告です。このレビューの以前の版ではこれらのデータを身元にリンクされないものと説明していましたが、現在のラベルは異なる内容を示しています。',
-          'オプション機能には、写真分析、音声モード、カレンダー/リマインダー統合、DuckDuckGo経由のウェブ検索が含まれます。注意事項: ウェブ検索と Windows 音声入力にはインターネット接続が必要であり、「オフライン」ストーリーを変更します。',
-          'メッセージングアプリ(Loci AIによる):2026年11月、Michael Waldman氏はPromptQuorumに、LociをDiscord、Slack、iMessage、Telegram、WhatsAppなどに接続でき、モデルとエージェントの処理はお使いのMac上で動作する一方、Webリクエストとメッセージは、ご利用のウェブサイトやメッセージングサービスを経由して送受信されると伝えました。',
+          'Lociは、iPhone(iOS 18.0以降)、iPad(iPadOS 18.0以降)、Android、Mac、Windowsで利用できる、一般ユーザー向けのオンデバイスAIアシスタントです。App Storeの掲載情報にはvisionOS 2.0以降も記載されています。Loci AI, Inc.が開発し、Loci AIによると無料で、サブスクリプションも広告もアカウント登録も不要です。PromptQuorumは2026年12月23日にストアの掲載情報を読み取りました。iOSのApp Storeの掲載情報(「Loci: Unlimited, Private AI」)ではバージョン1.3.45が2026年11月25日にリリースされており、別の[Mac App Storeの掲載情報](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)(「Private & Local AI: Loci」)ではバージョン2.1.9が同じく2026年11月25日にリリースされています(macOS 26.2以降)。[Google Playの掲載情報](https://play.google.com/store/apps/details?id=app.lociai.loci)(「Loci - Private, Offline AI」)は2026年12月21日の更新を表示しています。[Windowsのダウンロードページ](https://askloci.ai/windows/)ではWindows版はベータ版と表示され、Lociの[Aboutページ](https://askloci.ai/about/)もMacアプリとWindowsアプリをベータ版としています。各ストアは、Google Playで10万回以上のダウンロードと1万700件のレビューに基づく評価4.8、米国App Storeで247件の評価に基づく評価4.9も表示しています。これらの数値は毎日変わります。開発元の条件は[プライバシーポリシー](https://askloci.ai/privacy/)に記載されています。',
+          'モデルアーキテクチャ: Lociのウェブサイトはダウンロード可能なモデルとしてGemma、Qwen、Llama、Phiを挙げ、iOSの掲載情報の説明はGemma 4、Qwen 3.5、Llamaを挙げて、お使いのスマートフォンで実際に動くモデルだけを提供すると述べています。セットアップ後の推論はデバイス上で行われ、クラウドではありません。PromptQuorumが2026年12月23日に読み取ったウェブサイトとストアの説明には、Appleのシステム基盤モデルへの言及がもうありません。お使いの端末で使えるかはアプリで確認してください。',
+          'プライバシー位置付け: Lociのウェブサイト(2026年12月23日に読み取った)での公式の主張は、要約すると、ローカルチャットはデバイス上で処理されてアップロードされず、アカウントもサーバー側のチャットコピーも、ユーザーの言葉を使った学習もない、というものです。開発元の条件は[プライバシーポリシー](https://askloci.ai/privacy/)(2026年12月13日付)にあり、ウェブ検索ではご質問と関連する文脈から作られたクエリが検索プロバイダーに直接送られると記載されています。PromptQuorumが2026年12月23日に読み取った米国App Storeのプライバシーラベルは、この主張より詳細です。「あなたにリンクされたデータ」として、おおよその位置情報、ユーザーID、デバイスID、製品の操作、クラッシュ・パフォーマンス・その他の診断データを挙げ、目的は広告またはマーケティング、分析、アプリの機能です。このラベルは開発元による自己申告です。',
+          'プライバシーポリシーの詳細(2026年12月13日付、2026年12月23日に読み取った):オンデバイスのモデルを使う場合、質問、回答、チャット履歴、添付ファイル、メモリ、カスタム指示は、共有する機能を使わない限りデバイス上に留まります。ポリシーによると、診断の共有はほとんどのバージョンで既定でオンで、オフにでき、アプリ内の広告測定も止まります。Microsoft Store版では、オンにするまでオフのままです。AndroidとApp Store版は広告測定にGoogle Analytics for Firebaseを使い、広告IDと広告のパーソナライズはオフで、チャットの内容は含まれません。挙げられているサービス提供者には、PostHog(分析)、Supabase(ストレージ)、Vercel(ホスティング)、Cloudflare(Loci Link)、Google Cloud(接続したアシスタント)があります。Loci AIは、診断データを12か月後、フィードバックを90日後に削除し、データを米国に保存し、Lociを16歳以上の方に限って提供するとしています。Google Playの「データ セーフティ」は、アプリが位置情報、アプリのアクティビティ、デバイスIDなどのIDを第三者と共有する場合があるとしています。これらは開発元自身の申告です。',
+          'オプション機能には、写真分析、音声モードとディクテーション、カレンダー/リマインダー統合、ウェブ検索が含まれます。プライバシーポリシーによると、Lociは検索にBing、DuckDuckGo、Exa、Google、Mojeek、Wikipediaなどを利用できます。注意事項: ウェブ検索にはインターネット接続が必要で、プライバシーポリシーによると、AndroidとWindowsではシステムの音声サービスが設定に応じて音声をオンラインで処理する場合があり、使うと「オフライン」の前提が変わります。',
+          'メッセージングアプリ(Loci AIによる):2026年11月、Michael Waldman氏はPromptQuorumに、LociをDiscord、Slack、iMessage、Telegram、WhatsAppなどに接続でき、モデルとエージェントの処理はお使いのMac上で動作する一方、Webリクエストとメッセージは、ご利用のウェブサイトやメッセージングサービスを経由して送受信されると伝えました。Lociの[メッセージングページ](https://askloci.ai/chat/)(2026年12月23日に読み取った)は、iMessage、Discord、Slack、Telegram、WhatsAppなどへの対応を近日提供と説明し、順番待ちリストを案内しています。そのため提供状況は未確認です。',
           'Macのエージェントインターフェース(Loci AIが文書化):[Lociのエージェントページ](https://askloci.ai/agents)によると、コーディングエージェント(Claude Code、Codex、Cursor、Gemini CLI、Antigravity、Copilot CLIが挙げられています)はMCPツールとローカルのOpenAI互換エンドポイントを通じてLociを呼び出せ、選んだタスクがお使いのMac上のローカルモデルで実行されます。要件として、Apple silicon、macOS 26.2以降、8 GBのメモリが挙げられ、一部のツールにはLoci 0.1.28以降が必要とされています。Intel MacにはエージェントインターフェースのないApp Store版のみが提供され、Windowsは「後日」とされています。同ページは、ツールへの入力と返される結果がコーディングエージェントの会話に入り、そのサービスのデータポリシーに従うとも記載しています。PromptQuorumはこのページを読みましたが、インターフェースはテストしていません。',
           '公式サイトの機能(開発元の主張): [Lociのウェブサイト](https://askloci.ai)には、ファイルについて質問できるドキュメントライブラリ、ローカルの会議メモ(文字起こしと、要点・決定事項・次のステップの要約)、ローカルのディクテーション、文章作成支援、画像の説明、そしてLoci Link用の自分のデバイス間の暗号化ペアリングも記載されています。PromptQuorumはこれらの機能をテストしていません。',
         ],
@@ -2195,14 +2342,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Loci はオンデバイス AI への2つの可能なパスを提供します:',
         ],
         items: [
-          '**Apple システムファンデーションモデル** — サポートされている Apple デバイス（iPhone、iPad、最新 iOS/macOS のMac）では、Loci は Apple が提供する組み込みオンデバイスファンデーションモデルを使用できます。このパスはモデルダウンロード不要、最小限のセットアップ摩擦、Apple プラットフォームで最もシンプル。',
+          '**Apple システムファンデーションモデル(未確認)** — Lociはかつて、対応するiPhone、iPad、MacでAppleのオンデバイス基盤モデルを使えると説明していましたが、PromptQuorumは2026年12月23日にLociのウェブサイトとストアの説明でこれに触れた箇所を見つけられませんでした。お使いの端末で使える場合はモデルのダウンロードは不要です。アプリで確認してください。',
           '**ダウンロード可能なオープンウェイトモデル** — 初回セットアップ時に、Lociはハードウェアに最も合うモデルを推奨し、あとから他のモデル(Gemma、Qwen、Llama、Phi)をダウンロードできます。Loci AIは、現在のラインアップにGemma 4 E2B/E4BとQwen3.8を挙げています(開発元の主張)。スマートフォン向けのモデルファイルは通常1〜5 GBです。ダウンロード後はデバイス上で推論が実行され、チャットにインターネットは不要です。新しいモデルは、スマートフォンのハードウェアでの動作が確認され次第、随時追加されます。',
           '**ランタイムの柔軟性** — Lociは、モデルとデバイスごとに最適な推論ランタイムを選びます。GGUFモデルにはllama.cpp、Apple siliconで最高の性能を出すにはAppleのMLXです。シンプルな画面の裏には高度なチューニングがあり、ユーザーにランタイムを理解させるのではなく、お使いのハードウェアでそのモデルが最も速く動く経路を(最初のトークンまでの時間と毎秒トークン数を測定して)アプリが選びます。',
           '**デスクトップ向けモデル(開発元の主張)** — Loci AIは、MacとWindowsでスマートフォンよりはるかに大きなモデルが動作すると述べています。同社のウェブサイトは、[Artificial Analysis](https://artificialanalysis.ai)のIntelligence Index v4.3.2(2026年10月14日)を引用しており、Mac上で動作するQwen3.8 27Bは34で、Claude Opus 4.6(32)とGPT-5.2(30)を上回るとしています。後者2つはLoci AIが推定値と表記しています。PromptQuorumはこれらの数値を独自に検証しておらず、指数のスコアはご自身のタスクでのモデルの性能を予測するものではありません。',
           '**推論エンジンとエージェントハーネス(Loci AIによる)** —Loci AIは、独自のLoci Inference Engineを開発し、特定のモデルでllama.cppと比べて最大7倍の高速化が得られたと述べています。また、エージェントハーネスがローカルモデルに、Web検索とリサーチエージェント、ツール呼び出しとコーディング(ファイルの作成と編集、フォルダの操作)、画像・動画モデル、複数の独立したブラウザインスタンスのローカル制御を組み合わせるとしています。「最大7倍」は、Loci AIが特定のモデルで報告している最良の結果です。',
         ],
         note:
-          'どのプラットフォームでAppleの基盤モデルが使え、どこでモデルのダウンロードが必要かを分けるデバイス/OSの正確なしきい値は、公開されていません。対応状況はデバイス、OSバージョン、アプリバージョン、ストレージ、地域によって異なると考え、すべてのデバイスで同じ動作を期待しないでください。LociのウェブサイトとApp Storeの各掲載情報で2026-11-08に最終確認しました。',
+          'どのプラットフォームでAppleの基盤モデルが使え、どこでモデルのダウンロードが必要かを分けるデバイス/OSの正確なしきい値は、公開されていません。対応状況はデバイス、OSバージョン、アプリバージョン、ストレージ、地域によって異なると考え、すべてのデバイスで同じ動作を期待しないでください。PromptQuorumは2026年12月23日にLociのウェブサイトとストアの各掲載情報を読み取りました。',
       },
       testingNotes: {
         id: 'testing-notes',
@@ -2227,7 +2374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'メリット': 'プライバシー',
             '実使用での意味': 'Loci AIによれば、チャットはデバイス上で処理されます（開発者の主張）。',
-            'デメリット/注意事項': 'オプション機能（DuckDuckGo ウェブ検索、Windows 音声入力）は接続が必要で、データ痕跡を残す可能性があります。',
+            'デメリット/注意事項': 'オプション機能（ウェブ検索、AndroidとWindowsのオンライン音声サービス）は接続が必要で、データ痕跡を残す可能性があります。',
           },
           {
             'メリット': 'セットアップ後オフライン対応',
@@ -2247,7 +2394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'メリット': '最小限のセットアップ摩擦',
             '実使用での意味': 'GGUF ファイル選択なし、量子化チューニングなし、VRAM 計算なし。',
-            'デメリット/注意事項': 'モデル選択はキュレートされ制限済み（10+ モデル）。独自の GGUF ファイルはインポート不可。',
+            'デメリット/注意事項': 'LociはGemma、Qwen、Llama、Phiのモデルを挙げています。独自のGGUFファイルのインポートを説明するページは、PromptQuorumは見つけられませんでした(2026年12月23日)。',
           },
           {
             'メリット': 'デバイス性能の上限のみが制限',
@@ -2304,7 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'プラットフォーム': 'iPhone',
-            '期待される内容': 'Loci は iOS 18.0+ で動作。Apple のオンデバイスファンデーションモデルまたはコンパクトなオープンウェイトモデル（Gemma 4 E4B、Llama 3.2 3B、~2–4 GB）をダウンロード可能。チャット、写真分析、音声モード、カレンダー統合が利用可能。',
+            '期待される内容': 'Loci は iOS 18.0+ で動作。コンパクトなオープンウェイトモデル（Gemma 4 E4B、Llama 3.2 3B、~2–4 GB）をダウンロードします。Appleのファンデーションモデルは未確認です(「Loci でのローカルAI動作方式」を参照)。チャット、写真分析、音声モード、カレンダー統合が利用可能。日本のApp Storeの掲載情報は無料で、アプリの表示言語は英語、ドイツ語、スペイン語で、日本語と韓国語のインターフェースは含まれません(米国、ドイツ、日本、韓国のストア。2026年12月23日に読み取った)。',
             '重要な注意事項': 'iOS 18+ 要件は iPhone X、iPhone 8 以前を除外。Apple ファンデーションモデルサポートの正確なデバイス/チップ閾値は公開されていません。',
           },
           {
@@ -2314,17 +2461,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'プラットフォーム': 'Android',
-            '期待される内容': 'Google Playで入手できます。オープンウェイトモデル(Gemma 4 E4B、Qwen、Llama 3.2 3B、Phi-4、約2〜5 GB)をダウンロードできます。Appleの基盤モデルに相当するシステム内蔵モデルはありません。',
+            '期待される内容': 'Google Playで入手できます。オープンウェイトモデル(Gemma 4 E4B、Qwen、Llama 3.2 3B、Phi-4、約2〜5 GB)をダウンロードできます。Appleの基盤モデルに相当するシステム内蔵モデルはありません。Google Playの掲載情報(「Loci - Private, Offline AI」)は2026年12月21日の更新、10万回以上のダウンロード、1万700件のレビューに基づく評価4.8を表示しています(2026年12月23日に読み取った)。',
             '重要な注意事項': '性能はチップセット、RAM、OS バージョンの断片化のため Android デバイス間で大きく異なります。高性能スマートフォン（Snapdragon 8 シリーズ、8+ GB RAM）がモデルを扱いやすくします。',
           },
           {
             'プラットフォーム': 'Mac',
-            '期待される内容': '[askloci.ai](https://askloci.ai)または[Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)からダウンロードします(バージョン2.0.0、2026年10月29日、macOS 26.2以降)。Appleのオンデバイス基盤モデルの利用、オープンウェイトモデルのダウンロード、同じMac上のOllamaへの接続によるより幅広いモデルライブラリの利用が可能です。Loci AIは、Mac向けにコーディングエージェント用のエージェントインターフェースを文書化しています。',
-            '重要な注意事項': 'エージェントインターフェースの要件はApple silicon、macOS 26.2以降、8 GBのメモリで、Intel MacにはエージェントインターフェースのないApp Store版が提供されます。Mac固有のAppleファンデーションモデルのサポートは文書化されていません。上級ユーザーはOllamaをローカルで実行し、そのモデルをLociに接続して、利用できるモデルを広げることもできます。',
+            '期待される内容': '[askloci.ai](https://askloci.ai)または[Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)からダウンロードします(「Private & Local AI: Loci」、バージョン2.1.9、2026年11月25日、macOS 26.2以降)。開発元の[Homebrew cask](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)は、直接ダウンロード版をバージョン2.3.4とし、Apple siliconを要件としています(2026年12月23日に読み取った)。オープンウェイトモデルをダウンロードします(Appleの基盤モデルは未確認)。Loci AIは、Mac向けにコーディングエージェント用のエージェントインターフェースを文書化しています。',
+            '重要な注意事項': 'エージェントインターフェースの要件はApple silicon、macOS 26.2以降、8 GBのメモリで、Intel MacにはエージェントインターフェースのないApp Store版が提供され、エージェントページによるとApp Store版にはエージェント用APIがありません。Mac固有のAppleファンデーションモデルのサポートは文書化されていません。',
           },
           {
             'プラットフォーム': 'Windows',
-            '期待される内容': '[askloci.ai](https://askloci.ai/windows/)からダウンロードします。ページにはベータ版と表示され、x64とARM64のインストーラーが提供されています。オープンウェイトモデル(Androidと同じ系統:Gemma、Qwen、Llama、Phi)をダウンロードできます。音声入力にはインターネット接続が必要です(他のプラットフォームとは異なります)。Lociのエージェントページは、Windows向けのエージェントインターフェースを「後日」としています。',
+            '期待される内容': '[askloci.ai](https://askloci.ai/windows/)からダウンロードします。ページにはベータ版と表示され、x64とARM64のインストーラーが提供されています。オープンウェイトモデル(Androidと同じ系統:Gemma、Qwen、Llama、Phi)をダウンロードできます。Lociのウェブサイトによると、Windowsの音声入力はオンラインです。プライバシーポリシーによると、Windowsの音声サービスは設定に応じて音声をオンラインで処理する場合があり、Microsoft Store版は診断の共有をオンにするまでオフのままにします。Lociのエージェントページは、Windows向けのエージェントインターフェースを「後日」としています。',
             '重要な注意事項': 'Windows サポートは 5 つのプラットフォームで最も文書化されていません。性能は GPU/CPU に依存。モデルストレージのための十分なディスク空き容量が必要（~2–5 GB）。',
           },
         ],
@@ -2339,9 +2486,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'アプリ': 'Loci',
             '最適な用途': '低摩擦なクロスプラットフォーム・プライベートチャット',
             'セットアップレベル': '最小限（ダウンロード、チャット）',
-            'モデルの柔軟性': 'キュレートライブラリ（~10 モデル）; GGUF インポート不可',
+            'モデルの柔軟性': 'Gemma、Qwen、Llama、Phi系統。GGUFインポートのページなし(2026年12月23日に読み取った)',
             'プラットフォームフォーカス': 'iPhone/iPad/Android/Mac/Windows（5 プラットフォーム）',
-            '主な制限': 'モデル選択は制限済み。GGUF インポートなし。小規模モデルはニュアンスのあるトピックで品質制限を示す',
+            '主な制限': '選択肢はLociが挙げる系統に限られ、PromptQuorumはGGUFインポートを見つけられませんでした。小規模モデルはニュアンスのあるトピックで品質制限を示す',
           },
           {
             'アプリ': 'Private LLM',
@@ -2367,6 +2514,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'プラットフォームフォーカス': 'Android ファースト（iOS、macOS もサポート）',
             '主な制限': 'より実験的/技術的。Loci の直前の置き換えではありません',
           },
+          {
+            'アプリ': 'Ollama / LM Studio',
+            '最適な用途': 'コンピューターで自分のモデルを選んで実行する',
+            'セットアップレベル': '中(モデルを自分で選び管理)',
+            'モデルの柔軟性': 'モデルとランタイムを自分で選ぶ。LM StudioはMLXとllama.cppを挙げる',
+            'プラットフォームフォーカス': 'Ollama: macOS、Linux、Windows向けダウンロード。LM Studio: Windows向けダウンロードと、トップページの「Bionic for iOS」',
+            '主な制限': '両方ともOpenAI互換エンドポイントを文書化(Ollama、LM Studio)。LociはMacの直接ダウンロード版向けに1つを文書化',
+          },
+          {
+            'アプリ': '[Locally AI](/ja/power-local-llm/locally-ai-review)',
+            '最適な用途': 'iPhoneとiPadでApple MLXを使う無料のオフラインチャット',
+            'セットアップレベル': '低(ログイン不要、モデルのダウンロード)',
+            'モデルの柔軟性': 'Llama、Gemma、Qwen、DeepSeekなど(App Storeの掲載情報)',
+            'プラットフォームフォーカス': 'iPhone/iPad(Element Labs Inc、バージョン1.67.0、2026年11月4日)',
+            '主な制限': 'Apple端末のみ。掲載情報は日本語と韓国語を含む10のアプリ言語を挙げ、Lociは英語、ドイツ語、スペイン語',
+          },
         ],
       },
       whoShouldUse: {
@@ -2387,11 +2550,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Loci を使うべきではないユーザー',
         items: [
-          '**スマートフォンで最先端の推論やライブWeb連携を期待する方。** スマートフォンサイズのモデルには、Lociのコンテキスト管理があっても、最大級のクラウドモデルが上回るパラメータ数の上限があります。Loci AIは、MacとWindowsではるかに大きなモデルが動作すると述べています(開発元の主張で、PromptQuorumは未テスト)。重大な分析、複数段階の複雑な推論、コード生成、ライブWeb連携では、まずご自身のタスクでこの主張を確かめてください。私たちの評価では、Lociはパーソナルアシスタント的な作業、下書き、設計の想定範囲内での推論に適しています。',
-          '**ライブウェブ知識をオフラインで必要とするユーザー。** Loci には DuckDuckGo ウェブ検索オプションがありますが、インターネットが必要。ローカルモデルは「今日」や現在のイベントについて概念がありません。',
+          '**スマートフォンで最先端の推論やライブWeb連携を期待する方。** スマートフォンサイズのモデルには、Lociのコンテキスト管理があっても、最大級のクラウドモデルが上回るパラメータ数の上限があります。Loci AIは、MacとWindowsではるかに大きなモデルが動作すると述べています(開発元の主張で、PromptQuorumは未テスト)。重大な分析、複数段階の複雑な推論、コード生成、ライブWeb連携では、まずご自身のタスクでこの主張を確かめてください。PromptQuorumの評価では、Lociはパーソナルアシスタント的な作業、下書き、設計の想定範囲内での推論に適しています。',
+          '**ライブウェブ知識をオフラインで必要とするユーザー。** Loci にはウェブ検索のオプションがありますが、インターネットが必要。ローカルモデルは「今日」や現在のイベントについて概念がありません。',
           '**包括的なモデル/推論制御を望む開発者。** 異なる量子化のベンチマーク、トークン/秒速度の比較、サンプリングパラメータのチューニングが必要な場合、Private LLM や PocketPal AI はより深さを提供。',
-          '**完全なオフラインボイスアシスタントを構築するユーザー。** Loci には「音声モード」機能がありますが、実装（ローカル ASR/TTS か Apple システム API か）は公開されておらず、PromptQuorumもテストしていません。ソース化済みの完全オフラインボイススタックについては、[スマートフォンでのローカルボイスアシスタント構築](/ja/power-local-llm/voice-assistant-local-mobile-offline) を参照。',
-          '**極度に機密な情報を扱うユーザー。** Loci をプライベート/機密の作業に使う前に、App Store の現在のプライバシーポリシーとプライバシー栄養ラベルを確認してください。App Store のラベルは、位置情報・識別子・使用データ・診断を「あなたにリンクされたデータ」として挙げ、目的に広告/マーケティングと分析を含めているため、まず完全なポリシーを読んでください。',
+          '**完全なオフラインボイスアシスタントを構築するユーザー。** Lociのプライバシーポリシーによると、Lociはデバイス上で音声を文字起こしでき、AndroidとWindowsではシステムの音声サービスが設定に応じて音声をオンラインで処理する場合があります。PromptQuorumはiPhone、iPad、Android、Windowsで音声をテストしていません。ソース化済みの完全オフラインボイススタックについては、[スマートフォンでのローカルボイスアシスタント構築](/ja/power-local-llm/voice-assistant-local-mobile-offline) を参照。',
+          '**極度に機密な情報を扱うユーザー。** Loci をプライベート/機密の作業に使う前に、App Store の現在のプライバシーポリシーとプライバシー栄養ラベルを確認してください。米国App Storeのラベルは、おおよその位置情報・識別子・製品の操作・診断を「あなたにリンクされたデータ」として挙げ、目的に広告/マーケティングと分析を含めているため、まず完全なポリシーを読んでください。',
         ],
       },
       faq: {
@@ -2400,27 +2563,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Loci には自動的に AI モデルが含まれていますか?',
-            a: 'いつもとは限りません。サポートされている Apple デバイス（iPhone、iPad、Mac）では、Loci は Apple のオンデバイスファンデーションモデルを追加ステップなしで使用できます。Android と Windows では、またはデバイスで Apple システムモデルが利用できない場合、最初にチャットするときにモデルをダウンロードする必要があります（Gemma、Qwen、Llama、または Phi — モデルによって約 2–4 GB）。1 回限りのダウンロード後、モデルはデバイスに残ります。',
+            a: 'いつもとは限りません。最初のチャットでモデルをダウンロードするものと考えてください。Lociの現在のページは、iPhone、iPad、MacでのAppleのシステム基盤モデルに触れていません(2026年12月23日に読み取った)。お使いの端末で使えるかはアプリで確認してください。AndroidとWindowsではモデルのダウンロードが必要です（Gemma、Qwen、Llama、または Phi — モデルによって約 2–4 GB）。1 回限りのダウンロード後、モデルはデバイスに残ります。',
           },
           {
             q: 'Loci は完全にプライベートですか?',
-            a: 'Loci の公式の主張は「チャットはデバイス上で処理されアップロードされません」。ただし: (1) DuckDuckGo ウェブ検索と Windows 音声入力などのオプション機能にはインターネットが必要で、データ痕跡を作成する可能性があります。(2) App Store のプライバシーラベルは、位置情報・識別子・使用データ・診断を「あなたにリンクされたデータ」として挙げ、宣言された目的に分析、アプリの機能、開発元の広告またはマーケティングが含まれます（開発元の自己申告）。(3) アプリ更新とモデルダウンロードにはインターネットが必要。(4) コーディングエージェントや接続したアシスタントがLociを使う場合、入力と結果はそのサービスの会話に入り、そのデータポリシーに従います。また、プライバシーポリシー(2026年11月5日更新)は、Macで接続したアシスタントに返される結果は接続サービスを経由して最大1時間保持され、診断情報の共有はほとんどのバージョンでデフォルトでオンであり、オフにしない限り有効だと述べています。プライバシーに関する確かな安心感を得るには、現在のプライバシーポリシーを検証し、プライバシーが重要な場合はオプションのオンライン機能を無効にしてください。',
+            a: 'Loci の公式の主張は、要約すると、ローカルチャットはデバイス上で処理されアップロードされない、というものです。ただし: (1) ウェブ検索や、AndroidとWindowsのオンライン音声サービスなどのオプション機能にはインターネットが必要で、データ痕跡を作成する可能性があります。(2) 米国App Storeのプライバシーラベルは、おおよその位置情報・識別子・製品の操作・診断を「あなたにリンクされたデータ」として挙げ、宣言された目的に分析、アプリの機能、広告またはマーケティングが含まれます（開発元の自己申告）。(3) アプリ更新とモデルダウンロードにはインターネットが必要。(4) コーディングエージェントや接続したアシスタントがLociを使う場合、入力と結果はそのサービスの会話に入り、そのデータポリシーに従います。また、プライバシーポリシー(2026年12月13日付)は、Macで接続したアシスタントに返される結果は接続サービスを経由して最大1時間保持され、診断情報の共有はほとんどのバージョンでデフォルトでオンであり、オフにしない限り有効だと述べています。プライバシーに関する確かな安心感を得るには、現在のプライバシーポリシーを検証し、プライバシーが重要な場合はオプションのオンライン機能を無効にしてください。',
+          },
+          {
+            q: 'Loci AI は安全ですか?',
+            a: 'PromptQuorumはLociの監査を行っておらず、独立したセキュリティ評価も見つけられませんでした(2026年12月23日に検索)。プライバシーポリシー(2026年12月13日付)によると、オンデバイスのモデルでのチャットはデバイス上に留まり、診断の共有はほとんどのバージョンで既定でオンですが、オフにできます。米国App Storeのラベルは、あなたにリンクされた識別子と診断データを挙げています。機密性の高い内容を入力する前に、両方をお読みください。',
           },
           {
             q: 'Loci を WiFi なしで使用できますか?',
-            a: 'はい、チャットについては、Loci AIによれば、アプリとモデルがインストールされた後、オンデバイス推論にインターネット接続は不要です。PromptQuorumの8月のモバイルメモでは、機内モードでもチャットの応答性は保たれていました(体感であり、端末とバージョンは記録していません)。ただし、ウェブ検索、Windows 音声入力、モデルダウンロード、アプリ更新、クラウド接続機能にはインターネットが必要です。DuckDuckGo ウェブ検索を有効にして使用する場合、その機能は接続が必要です。',
+            a: 'はい、チャットについては、Loci AIによれば、アプリとモデルがインストールされた後、オンデバイス推論にインターネット接続は不要です。PromptQuorumの8月のモバイルメモでは、機内モードでもチャットの応答性は保たれていました(体感であり、端末とバージョンは記録していません)。ただし、ウェブ検索、AndroidとWindowsのオンライン音声サービス、モデルダウンロード、アプリ更新、クラウド接続機能にはインターネットが必要です。ウェブ検索を有効にして使用する場合、その機能は接続が必要です。',
           },
           {
             q: 'Loci は古いスマートフォンで動作しますか?',
-            a: 'iOS: Loci は iOS 18.0+ が必要。iPhone X、iPhone 8 以前を除外。Android: Loci はほとんどの最新 Android スマートフォン（開発者が指定した正確な最小 OS バージョンなし）で動作しますが、パフォーマンスは利用可能な RAM と選択されたモデルに依存します。Mac: 最新の macOS （システムファンデーションモデルをサポート）が必要。Windows: 通常、モデル用の十分なディスク空き容量を持つ最新の Windows 10/11 マシンで動作。',
+            a: 'iOS: Loci は iOS 18.0+ が必要。iPhone X、iPhone 8 以前を除外。Android: Loci はほとんどの最新 Android スマートフォン（開発者が指定した正確な最小 OS バージョンなし）で動作しますが、パフォーマンスは利用可能な RAM と選択されたモデルに依存します。Mac: Mac App Storeの掲載情報はmacOS 26.2以降を要件とし、直接ダウンロード版のHomebrew caskはApple siliconとmacOS 26(Tahoe)を要件としています。Windows: 通常、モデル用の十分なディスク空き容量を持つ最新の Windows 10/11 マシンで動作。',
           },
           {
             q: '独自のモデル（GGUF ファイル）を Loci にインポートできますか?',
-            a: 'いいえ。Loci はキュレートライブラリ（~10 モデル: Gemma、Qwen、Llama、Phi など）に制限されます。Hugging Face またはその他からのカスタム GGUF ファイルをインポートしたい場合、Private LLM または PocketPal AI がより良い選択肢。',
+            a: 'PromptQuorumは2026年12月23日にaskloci.aiで、独自のGGUFファイルのインポートを説明するページを見つけられませんでした。Lociのページが挙げるのはGemma、Qwen、Llama、Phiのモデルです。Hugging Faceなどからカスタム GGUF ファイルをインポートしたい場合は、上の表でPocketPal AIとPrivate LLMを比較してください。',
           },
           {
             q: 'Loci と Private LLM の違いは何ですか?',
-            a: 'Loci: 無料、5 プラットフォーム（iPhone/iPad/Android/Mac/Windows）、キュレート ~10 モデルライブラリ、最小限のセットアップ。Private LLM: iPhone/iPad/Mac（その他のプラットフォームはストアページを参照）、1 回限りの購入、140+ モデル、より多くの量子化/柔軟性、より多くの設定。Private LLM はプラットフォーム上で最大モデル制御を望む Apple ユーザー向け。Loci はプラットフォーム全体でシンプルさを望むユーザー向け。',
+            a: 'Loci: 無料、5 プラットフォーム（iPhone/iPad/Android/Mac/Windows）、Lociが選ぶモデルの一覧(Gemma、Qwen、Llama、Phi)、最小限のセットアップ。Private LLM: iPhone/iPad/Mac（その他のプラットフォームはストアページを参照）、1 回限りの購入、140+ モデル、より多くの量子化/柔軟性、より多くの設定。Private LLM はプラットフォーム上で最大モデル制御を望む Apple ユーザー向け。Loci はプラットフォーム全体でシンプルさを望むユーザー向け。',
           },
           {
             q: 'Loci は ChatGPT や Claude に代わることができますか?',
@@ -2432,7 +2599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Loci にAPIはありますか?',
-            a: 'Macではあります。Lociのエージェントページには、MCPツールとローカルのOpenAI互換エンドポイントを備えたエージェントインターフェースが記載されており、Claude CodeやCodexなどのコーディングエージェントが、選んだタスクをLociのローカルモデルに送れます。Apple siliconとmacOS 26.2以降が必要で、Windowsは「後日」とされています。モバイルアプリとWindows版には公開APIのドキュメントがありません。Loci AIは、LociがiMessage、Telegram、Discord、Slack、WhatsAppなどのメッセージングアプリにも接続すると述べています。現時点で、どのプラットフォームでもローカルのOpenAI互換エンドポイントが必要な場合は、OllamaやLM Studioが提供しています。',
+            a: 'Macではあります。Lociのエージェントページには、MCPツールとローカルのOpenAI互換エンドポイントを備えたエージェントインターフェースが記載されており、Claude CodeやCodexなどのコーディングエージェントが、選んだタスクをLociのローカルモデルに送れます。Apple siliconとmacOS 26.2以降が必要で、Windowsは「後日」とされています。モバイルアプリとWindows版には公開APIのドキュメントがありません。Loci AIは、LociがiMessage、Telegram、Discord、Slack、WhatsAppなどのメッセージングアプリにも接続すると述べています。Lociのメッセージングページ(2026年12月23日に読み取った)はこれらの連携を近日対応で順番待ちリスト付きと説明し、エージェントページによるとApp Store版にはエージェント用APIがありません。他のプラットフォームでローカルのOpenAI互換エンドポイントが必要な場合、[Ollama](https://docs.ollama.com/api/openai-compatibility)と[LM Studio](https://lmstudio.ai/docs/developer/openai-compat)のドキュメントはどちらもOpenAI互換エンドポイントを挙げています(2026年12月23日に読み取った)。',
           },
           {
             q: 'Loci Inference Engineとは何ですか?',
@@ -2440,7 +2607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '「Loci Private AI」は askloci.ai の Loci と同じですか?',
-            a: 'はい。このアプリは App Store では「Loci - Private, Local AI」として掲載され、Loci AI, Inc.が開発しています。ウェブサイトは[askloci.ai](https://askloci.ai)です。Lociという名前は、AIエージェント向けのローカルなメモリツールなど、無関係な別のプロジェクトでも使われているため、インストール前に開発元名とドメインを確認してください。',
+            a: 'はい。iOSアプリはApp Storeでは「Loci: Unlimited, Private AI」、Macアプリは「Private & Local AI: Loci」、Androidアプリは「Loci - Private, Offline AI」として掲載され(2026年12月23日に読み取った)、いずれもLoci AI, Inc.が開発しています。ウェブサイトは[askloci.ai](https://askloci.ai)です。Lociという名前は、AIエージェント向けのローカルなメモリツールなど、無関係な別のプロジェクトでも使われているため、インストール前に開発元名とドメインを確認してください。',
           },
           {
             q: 'Loci は自分のドキュメントについての質問に答えたり、会議を文字起こししたりできますか?',
@@ -2463,26 +2630,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'Lociは、モデルを最大限に制御することよりも、手間の少ないオンデバイスAIを重視する方に最も向いています。際立つ機能は、ハードウェアに合わせた自動モデル選択、Loci Link(接続したMacやPC経由で強力なモデルをスマートフォンから実行するデスクトップとスマートフォンのリンク)、会話やモデルの切り替えをまたぐグローバルメモリ、長時間セッション向けの温度管理、そしてLoci AIがOSメモリ処理によるものとする安定性です。PromptQuorumの8月のモバイルメモでは、テスターの体感として、コンパクトモデルのダウンロードは目立った問題なく完了し、オフラインチャットは機内モードでも応答性を保ち、競合するローカルLLMアプリよりクラッシュが少なかったとされています。端末とOS、アプリのバージョンは記録していないため、これは測定ではなく体感です。Web RAGの実装も特徴的で、オンラインではライブの情報源に基づいて回答し、オフラインではローカルの知識に戻り、その動作は設定で制御できます。技術的なモデル管理の手間なしにプライベートなオフラインチャットを使いたい方には、私たちの評価ではLociが相性のよい選択肢です。高度なモデル制御や量子化の柔軟性を求める方には、Private LLM(Apple)とPocketPal AIのほうが奥深く、実験的なオンデバイスの選択肢を探すAndroidユーザーには、Google AI Edge Galleryがモデル探索の幅を広げます。8月以降の変更点(Loci AIによる):より大きなモデルが動く第一級のプラットフォームとしてのデスクトップ、Mac上のQwen3.8 27Bに関するベンチマーク結果、Loci Inference Engine(特定のモデルでllama.cppより最大7倍高速)、Webリサーチ、ツール呼び出し、画像・動画モデル、ブラウザ操作を備えたエージェントハーネス、そしてメッセージングアプリへの接続です。コーディングエージェントがLociのローカルモデルを使えるMac向けエージェントインターフェースも、Lociのウェブサイトに記載されています。率直な評価:テスターはLociをモバイルでシンプルに使えると感じました。安定性とプラットフォーム間の一貫性は、測定ではなく、テスターの体感とLoci AIの説明に基づいています。デスクトップとエージェントの機能は、Loci AIの説明のとおりここに記載したもので、PromptQuorum自身のテストの対象は、Macアプリ、およびAndroidスマートフォンとのリンク(11月11日)と、8月のメモにおけるモバイルでした。',
+          'Lociは、モデルを最大限に制御することよりも、手間の少ないオンデバイスAIを重視する方に最も向いています。際立つ機能は、ハードウェアに合わせた自動モデル選択、Loci Link(接続したMacやPC経由で強力なモデルをスマートフォンから実行するデスクトップとスマートフォンのリンク)、会話やモデルの切り替えをまたぐグローバルメモリ、長時間セッション向けの温度管理、そしてLoci AIがOSメモリ処理によるものとする安定性です。PromptQuorumの8月のモバイルメモでは、テスターの体感として、コンパクトモデルのダウンロードは目立った問題なく完了し、オフラインチャットは機内モードでも応答性を保ち、競合するローカルLLMアプリよりクラッシュが少なかったとされています。端末とOS、アプリのバージョンは記録していないため、これは測定ではなく体感です。Web RAGの実装も特徴的で、オンラインではライブの情報源に基づいて回答し、オフラインではローカルの知識に戻り、その動作は設定で制御できます。技術的なモデル管理の手間なしにプライベートなオフラインチャットを使いたい方には、PromptQuorumの評価ではLociが相性のよい選択肢です。高度なモデル制御や量子化の柔軟性を求める方には、Private LLM(Apple)とPocketPal AIのほうが奥深く、実験的なオンデバイスの選択肢を探すAndroidユーザーには、Google AI Edge Galleryがモデル探索の幅を広げます。8月以降の変更点(Loci AIによる):より大きなモデルが動く第一級のプラットフォームとしてのデスクトップ、Mac上のQwen3.8 27Bに関するベンチマーク結果、Loci Inference Engine(特定のモデルでllama.cppより最大7倍高速)、Webリサーチ、ツール呼び出し、画像・動画モデル、ブラウザ操作を備えたエージェントハーネス、そしてメッセージングアプリへの接続です(Lociのメッセージングページは近日対応で順番待ちリスト付きと説明しています)。コーディングエージェントがLociのローカルモデルを使えるMac向けエージェントインターフェースも、Lociのウェブサイトに記載されています。要点:テスターはLociをモバイルでシンプルに使えると感じました。安定性とプラットフォーム間の一貫性は、測定ではなく、テスターの体感とLoci AIの説明に基づいています。デスクトップとエージェントの機能は、Loci AIの説明のとおりここに記載したもので、PromptQuorum自身のテストの対象は、Macアプリ、およびAndroidスマートフォンとのリンク(11月11日)と、8月のメモにおけるモバイルでした。',
       },
       sources: {
         id: 'sources',
         title: 'ソース',
         items: [
-          '[Loci公式サイト](https://askloci.ai) — 製品概要、プラットフォーム別ダウンロード、モデル選択に関するFAQ、上記のベンチマークの主張(2026年10月23日に確認)。',
+          '[Loci公式サイト](https://askloci.ai) — 製品概要、プラットフォーム別ダウンロード、モデル選択に関するFAQ、上記のベンチマークの主張(2026年12月23日に読み取った)。',
           '[LociのWindowsダウンロードページ](https://askloci.ai/windows/) — ベータ表示、x64とARM64版。',
-          '[Lociのエージェントページ](https://askloci.ai/agents) — Mac向けエージェントインターフェース、対応コーディングエージェント、要件、データの扱いに関する注記(2026年11月8日に確認)。',
-          '[Lociのメッセージングページ](https://askloci.ai/chat/) — メッセージングアプリとの連携(2026年11月8日に確認)。',
+          '[Lociのエージェントページ](https://askloci.ai/agents) — Mac向けエージェントインターフェース、対応コーディングエージェント、要件、データの扱いに関する注記(2026年12月23日に読み取った)。',
+          '[Lociのメッセージングページ](https://askloci.ai/chat/) — メッセージングアプリとの連携。近日対応で順番待ちリスト付きと説明されています(2026年12月23日に読み取った)。',
           '[Lociの速度の方法論](https://askloci.ai/speed/research/) — Lociの速度に関する観察がどのように収集されるか、およびそこから分からないこと。',
-          '[Mac App StoreのLoci](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — Macの掲載情報、バージョン2.0.0(2026年10月29日)、macOS 26.2以降。',
-          '[Lociのプライバシーポリシー](https://askloci.ai/privacy/) — 開発元のプライバシー条件。',
-          '[App StoreのLoci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — iOSでの提供状況、バージョン履歴(1.3.40、2026年11月5日)、プライバシーラベル、最低OS要件。',
-          '[Google PlayのLoci](https://play.google.com/store/apps/details?id=app.lociai.loci) — Androidでの提供状況。',
+          '[Mac App StoreのLoci](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — Macの掲載情報、バージョン2.1.9(2026年11月25日)、macOS 26.2以降(2026年12月23日に読み取った)。',
+          '[Lociのプライバシーポリシー](https://askloci.ai/privacy/) — 開発元のプライバシー条件(2026年12月13日付、2026年12月23日に読み取った)。',
+          '[App StoreのLoci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — iOSでの提供状況、バージョン履歴(1.3.45、2026年11月25日)、プライバシーラベル、最低OS要件(2026年12月23日に読み取った)。',
+          '[Google PlayのLoci](https://play.google.com/store/apps/details?id=app.lociai.loci) — Androidでの提供状況、更新日(2026年12月21日)、ダウンロード数、評価、「データ セーフティ」(2026年12月23日に読み取った)。',
           '[Artificial Analysis](https://artificialanalysis.ai) — Loci AIが引用するIntelligence Indexの発行元。PromptQuorumはスコアを独自に確認していません。',
           '[GitHubのGoogle AI Edge Gallery](https://github.com/google-ai-edge/gallery) — 機能一覧、対応モデル、クロスプラットフォームでの提供状況。',
           '[Google AI Edge Galleryの発表ブログ記事](https://developers.googleblog.com/google-ai-edge-gallery-now-with-audio-and-on-google-play/) — 2025年9月9日の音声サポートとGoogle Play提供開始の発表。',
           '[Private LLM公式サイト](https://privatellm.app/en) — 価格、プライバシーに関する主張、ショートカット連携、対応プラットフォーム。',
           '[Private LLMモデルライブラリ](https://privatellm.app/models) — 利用可能なモデルと量子化形式。',
+          '[LociのAboutページ](https://askloci.ai/about/) — 発行元、プラットフォーム、MacとWindowsのベータ表示(2026年12月23日に読み取った)。',
+          '[LociのHomebrew cask](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) — Mac直接ダウンロード版のバージョンと要件(2026年12月23日に読み取った)。',
+          '[Ollamaのダウンロードページ](https://ollama.com/download)と[OllamaのOpenAI互換性](https://docs.ollama.com/api/openai-compatibility) — 対応プラットフォームとローカルのOpenAI互換エンドポイント(2026年12月23日に読み取った)。',
+          '[LM Studio](https://lmstudio.ai)と[LM StudioのOpenAI互換性](https://lmstudio.ai/docs/developer/openai-compat) — ランタイム、iOSアプリの告知、ローカルのOpenAI互換エンドポイント(2026年12月23日に読み取った)。',
+          '[App StoreのLocally AI](https://apps.apple.com/us/app/id6741426692) — バージョン、発行元、アプリの対応言語(2026年12月23日に読み取った)。',
         ],
       },
       relatedReading: {
@@ -2495,6 +2667,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[タブレットでローカルLLMを実行: iPad と Android (2026)](/ja/power-local-llm/run-ai-on-tablet-ipad-android) — タブレット上のオンデバイスとリモート推論に対するデバイスフォーカスガイド。',
           '[2026年のベストモバイルLLMモデル: Phi-4 Mini vs Gemma 4 vs SmolLM](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — モデル層のコンパニオン。モバイルのベンチマークと品質トレードオフ。',
           '[スマートフォンでローカルボイスアシスタントを構築: Whisper + ローカルLLM（クラウドなし）](/ja/power-local-llm/voice-assistant-local-mobile-offline) — 完全なオフラインボイスパイプライン（STT + LLM + TTS）と測定レイテンシー、バッテリーデータ。',
+          '[Locally AIレビュー:iPhone・iPad・Macで動くプライベートなオフラインLLM](/ja/power-local-llm/locally-ai-review) — Apple端末専用の無料の代替アプリで、日本語と韓国語を含む10のアプリ言語を挙げています。',
+          '[Ollama vs LM Studio 2026: 速度、機能 & セットアップ完全比較](/ja/local-llms/ollama-vs-lm-studio) — 2つのデスクトップ向けモデル実行ツールの比較。',
           '[ローカルLLMソフトウェアディレクトリ2026](/ja/directory) — すべてのプラットフォーム向けの包括的なアプリとツールディレクトリ。',
         ],
       },
@@ -2504,8 +2678,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-22',
-    dateModified: '2026-11-18',
-    next_refresh_due: '2027-05-08',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/loci-ai-review-hero-ko.webp',
     title: 'Loci AI 리뷰 (2026): iPhone, Android, iPad, Mac, Windows용 오프라인 AI',
@@ -2513,7 +2687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Loci(Loci AI, Inc.에서 개발)는 로컬 AI를 일반적인 비서 역할처럼 느끼게 하려고 설계되었습니다. iPhone, iPad, Android, Mac, Windows에서 AI를 실행할 수 있고, 설정 후 오프라인으로 작동하며, 클라우드 AI 서비스에 대한 프라이버시 중심의 대안으로 자리 잡았습니다. 앱은 하드웨어의 각 모델에 대해 최적의 추론 런타임(llama.cpp 또는 MLX)을 자동으로 선택하고, 휴대폰 안정성을 위해 열 관리를 구현하며, 대화 간에 메모리를 동기화하고, 데스크톱에 연결하여 더 강력한 모델에 접근할 수 있습니다. 실질적인 질문은 로컬 추론이 가능한가가 아니라, Loci가 더 고급 로컬 LLM 도구가 요구하는 모델 다운로드, 스토리지 사용, 기술적 설정(GGUF 파일 직접 선택, 양자화 조정, VRAM 계산) 없이 충분한 품질과 제어를 제공하는가입니다.',
     metaDescription:
-      'Loci AI 리뷰: iPhone, Android, iPad, Mac, Windows용 무료 프라이빗 AI 앱. 오프라인 사용, 개인정보 라벨, Private LLM 비교.',
+      'Loci AI는 안전할까? iPhone·Android·Mac·Windows용 무료 오프라인 AI 앱의 개인정보 처리방침, 스토어 표시, 경쟁 앱 비교.',
     twitterDescription:
       'Loci AI 리뷰 2026: iPhone, Android, iPad, Mac, Windows에서 작동하는 오프라인 AI. 프라이버시, 요금, 설정, Private LLM 및 Google AI Edge Gallery와의 비교.',
     audience:
@@ -2538,7 +2712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android', 'Mac', 'Windows PC'],
     leadAnswerBlock:
-      '**Loci는 모델을 직접 관리하기보다 번거로움 없는 온디바이스 AI를 우선하는 분께 가장 잘 맞습니다.** iPhone, iPad, Android, Mac, Windows에서 실행되며, 하드웨어에 맞는 모델을 자동으로 선택하고 이후 다른 모델을 내려받을 수 있습니다. Loci AI는 Gemma 4 E2B/E4B를 휴대폰에서 쓸 수 있는 가장 강력한 추론으로 소개하고 데스크톱이 이제 일급 플랫폼이 되어 Mac과 Windows에서는 훨씬 큰 모델이 실행된다고 밝힙니다(두 내용 모두 제작사가 밝힌 것이며 PromptQuorum은 테스트하지 않았습니다. \'제작자로부터\' 참조). Mac에서는 Loci 웹사이트가 Claude Code, Codex 같은 코딩 에이전트가 Loci의 로컬 모델을 사용할 수 있게 하는 에이전트 인터페이스도 문서화하고 있습니다. 고급 사용자는 휴대폰을 Mac이나 PC와 페어링(Loci Link)하여 해당 모델을 모바일에서 사용할 수도 있습니다. 양자화를 직접 고르거나 모델을 가져오거나 더 큰 모델 라이브러리를 쓰려는 분은 Private LLM이나 PocketPal AI 같은 더 기술적인 대안과 비교해 보시기 바랍니다.',
+      '**Loci는 iPhone, iPad, Android, Mac, Windows에서 AI를 실행하는 무료 앱으로, 기기에 맞는 모델을 자동으로 고릅니다. Loci AI에 따르면 설정 후 채팅은 오프라인으로 작동하고 웹 검색은 인터넷이 필요합니다. 민감한 데이터를 넣기 전에 개인정보 처리방침과 스토어 표시를 확인하세요.**',
     quickAnswerTop: {
       ko: {
         question: '프라이빗 오프라인 AI를 위해 Loci를 사용해야 할까요?',
@@ -2548,10 +2722,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '무료, 구독 없음, 5개 플랫폼(iPhone/iPad/Android/Mac/Windows)에서 작동합니다.',
           'Loci AI에 따르면 앱과 모델 다운로드/설정 후 오프라인 사용이 가능합니다(Mac에서의 오프라인 실행은 테스트하지 않았습니다).',
           '계정 없음, Loci AI에 따르면 채팅은 디바이스에 남습니다. App Store 라벨은 위치, 식별자, 사용 데이터를 사용자와 연결된 데이터로 표시합니다.',
-          '선택적 기능(DuckDuckGo 웹 검색, Windows 음성 입력)은 인터넷이 필요합니다.',
+          '선택적 기능(웹 검색, Android와 Windows의 온라인 음성 서비스)은 인터넷이 필요합니다.',
           'Private LLM 또는 PocketPal AI보다 품질 및 모델 선택이 유연하지 않습니다.',
         ],
-        updatedDate: '2026-11-08',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2577,12 +2751,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Loci는 Loci AI, Inc.가 만든 iPhone, iPad, Android, Mac, Windows용 무료 온디바이스 AI 앱입니다.',
-          'Loci는 하드웨어에 맞는 모델을 자동으로 선택하며, 이후 다른 모델(Gemma, Qwen, Llama, Phi)을 내려받을 수 있습니다. Apple 기기에서는 지원되는 경우 Apple의 시스템 파운데이션 모델도 사용할 수 있습니다.',
+          'Loci는 하드웨어에 맞는 모델을 자동으로 선택하며, 이후 다른 모델(Gemma, Qwen, Llama, Phi)을 내려받을 수 있습니다. Loci의 현재 페이지는 Apple의 시스템 파운데이션 모델을 더 이상 언급하지 않습니다(2026년 12월 23일에 읽은 내용). 기기에서 사용할 수 있는지는 앱에서 확인하세요.',
           '설정이 최소화되어 있습니다. GGUF 파일도 양자화 선택도 필요 없이 내려받아 채팅하면 됩니다. Loci는 하드웨어에 가장 적합한 런타임(llama.cpp 또는 MLX)을 선택합니다.',
           '개인정보 보호 주장: 대화는 기기에 남아 있으며, 선택 기능(웹 RAG, 음성)은 인터넷이 필요합니다. 웹 RAG는 온라인일 때 실시간 출처로 답변의 근거를 제시하고, 오프라인일 때는 온디바이스 모델로 매끄럽게 전환됩니다.',
           'Loci AI가 설명하는 주요 기능: Loci Link(강력한 모델을 위한 데스크톱/휴대폰 페어링), 대화 전반의 글로벌 메모리, 발열 관리, 백그라운드 다운로드, 비정상 종료 방지.',
-          'Loci AI에 따르면 Mac과 Windows에서 훨씬 큰 모델이 실행되고, Loci는 자체 추론 엔진을 갖추고 있어 일부 모델에서 llama.cpp 대비 최대 7배의 속도 향상을 보이며, 에이전트 하니스는 웹 리서치, 파일 도구, 이미지 및 비디오 모델, 브라우저 제어를 더하고, Loci는 Discord, Slack, iMessage, Telegram, WhatsApp 등에 연결됩니다.',
-          'Loci 웹사이트에 문서화된 내용(2026년 11월 8일 확인): MCP 도구와 로컬 OpenAI 호환 엔드포인트를 갖춘 Mac 에이전트 인터페이스로, Claude Code, Codex, Cursor 같은 코딩 에이전트가 Loci의 로컬 모델에 작업을 보낼 수 있습니다. Apple silicon과 macOS 26.2 이상이 필요합니다.',
+          'Loci AI에 따르면 Mac과 Windows에서 훨씬 큰 모델이 실행되고, Loci는 자체 추론 엔진을 갖추고 있어 일부 모델에서 llama.cpp 대비 최대 7배의 속도 향상을 보이며, 에이전트 하니스는 웹 리서치, 파일 도구, 이미지 및 비디오 모델, 브라우저 제어를 더하고, Loci는 Discord, Slack, iMessage, Telegram, WhatsApp 등에 연결됩니다(Loci의 메시징 페이지는 이 연동을 곧 제공될 기능으로 설명하며 대기자 명단을 안내합니다. 2026년 12월 23일에 읽은 내용).',
+          'Loci 웹사이트에 문서화된 내용(2026년 12월 23일에 읽은 내용): MCP 도구와 로컬 OpenAI 호환 엔드포인트를 갖춘 Mac 에이전트 인터페이스로, Claude Code, Codex, Cursor 같은 코딩 에이전트가 Loci의 로컬 모델에 작업을 보낼 수 있습니다. Apple silicon과 macOS 26.2 이상이 필요합니다.',
+          '스토어 현황(2026년 12월 23일에 읽은 내용): Google Play는 2026년 12월 21일 업데이트를 표시하고, iOS 앱은 버전 1.3.45, Mac App Store 앱은 2.1.9로 둘 다 2026년 11월 25일에 출시되었습니다. Loci의 [소개 페이지](https://askloci.ai/about/)에 따르면 Mac 앱과 Windows 앱은 베타입니다.',
           'PromptQuorum이 날짜를 명시해 직접 확인한 기록은 [2026년 11월 11일 실사용 테스트](/ko/power-local-llm/loci-ai-hands-on-test)(Mac 앱, Android 휴대폰 연결, MCP 서버)이며, Windows 버전, iPhone 및 iPad 앱, 추론 엔진, 에이전트 기능, 메시징 연동, 전체 모델 라인업은 테스트하지 않았습니다.',
           '오프라인 실시간 웹 지식, 세밀한 GGUF/양자화 제어, 충분히 문서화된 음성 스택이 필요한 분께는 적합하지 않습니다.',
         ],
@@ -2591,11 +2766,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-loci',
         title: 'Loci란',
         content: [
-          'Loci는 iPhone(iOS 18.0 이상), iPad(iPadOS 18.0 이상), Android, Mac, Windows에서 사용할 수 있는 일반 사용자용 온디바이스 AI 어시스턴트이며, App Store 목록에는 visionOS 2.0 이상도 표시됩니다. Loci AI, Inc.가 만들었으며 Loci AI에 따르면 무료이고 구독, 광고, 계정이 필요 없습니다. iOS App Store 목록에는 버전 1.3.40이 2026년 11월 5일에 출시된 것으로 표시되며, 별도의 [Mac App Store 목록](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)에는 버전 2.0.0이 2026년 10월 29일에 출시된 것으로(macOS 26.2 이상) 표시되어 앱은 자주 업데이트되고 있습니다. [Windows 다운로드 페이지](https://askloci.ai/windows/)는 Windows 버전을 베타로 표시합니다. 개발사의 약관은 [개인정보 처리방침](https://askloci.ai/privacy/)에 있습니다.',
-          '모델 아키텍처: Loci는 "Apple의 기본 제공 기반 모델을 사용하거나 Gemma, Qwen, Llama, Phi를 포함한 10개 이상의 큐레이션된 오픈소스 모델에서 다운로드할 수 있습니다. 모두 디바이스에서 로컬로 실행됩니다." 이는 설정 후 추론이 클라우드가 아닌 온디바이스에서 발생함을 의미합니다.',
-          '프라이버시 위치 지정: 공식 주장은 "채팅이 디바이스에서 처리되며 업로드되지 않습니다. 계정이 없고, 대화의 서버 측 사본이 없으며, 당신의 말로 학습하지 않습니다." 웹사이트에 따르면 웹 검색을 사용할 때 검색어는 서드파티 제공업체로 직접 전송됩니다. PromptQuorum이 2026년 10월 23일에 확인한 App Store 개인정보 라벨은 이 주장보다 더 자세합니다. "사용자와 연결된 데이터" 아래에 위치, 식별자, 사용 데이터, 진단을 나열하며, 목적에는 분석, 앱 기능, "개발자의 광고 또는 마케팅"이 포함됩니다. 이 라벨은 개발사가 직접 신고한 내용입니다. 이 리뷰의 이전 버전은 이 데이터가 신원과 연결되지 않는다고 설명했지만, 현재 라벨은 다르게 표시합니다.',
-          '선택적 기능은 사진 분석, 음성 모드, 캘린더/알림 통합, DuckDuckGo를 통한 웹 검색을 포함합니다. 주의: 웹 검색 및 Windows 음성 입력은 인터넷 연결이 필요하며, 사용하는 경우 "오프라인" 스토리를 변경합니다.',
-          '메시징 앱(Loci AI에 따름): Michael Waldman은 2026년 11월 PromptQuorum에 Loci가 Discord, Slack, iMessage, Telegram, WhatsApp 등에 연결되며 모델 및 에이전트 처리는 사용자의 Mac에서 실행되지만 웹 요청과 메시지는 여전히 사용자가 쓰는 웹사이트와 메시징 서비스를 거친다고 전했습니다.',
+          'Loci는 iPhone(iOS 18.0 이상), iPad(iPadOS 18.0 이상), Android, Mac, Windows에서 사용할 수 있는 일반 사용자용 온디바이스 AI 어시스턴트이며, App Store 목록에는 visionOS 2.0 이상도 표시됩니다. Loci AI, Inc.가 만들었으며 Loci AI에 따르면 무료이고 구독, 광고, 계정이 필요 없습니다. PromptQuorum은 2026년 12월 23일에 스토어 목록을 읽었습니다. iOS App Store 목록("Loci: Unlimited, Private AI")에는 버전 1.3.45가 2026년 11월 25일에 출시된 것으로 표시되며, 별도의 [Mac App Store 목록](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)("Private & Local AI: Loci")에는 버전 2.1.9가 같은 2026년 11월 25일에 출시된 것으로(macOS 26.2 이상) 표시됩니다. [Google Play 목록](https://play.google.com/store/apps/details?id=app.lociai.loci)("Loci - Private, Offline AI")은 2026년 12월 21일 업데이트를 표시합니다. [Windows 다운로드 페이지](https://askloci.ai/windows/)는 Windows 버전을 베타로 표시하고, Loci의 [소개 페이지](https://askloci.ai/about/)도 Mac 앱과 Windows 앱을 베타라고 합니다. 스토어에는 Google Play에서 10만 회 이상 다운로드와 리뷰 1만 700건 기준 별 4.8, 미국 App Store에서 평가 247건 기준 별 4.9도 표시됩니다. 이 수치는 매일 바뀝니다. 개발사의 약관은 [개인정보 처리방침](https://askloci.ai/privacy/)에 있습니다.',
+          '모델 아키텍처: Loci 웹사이트는 내려받을 수 있는 모델로 Gemma, Qwen, Llama, Phi를 들고, iOS 목록 설명은 Gemma 4, Qwen 3.5, Llama를 들면서 휴대폰이 실제로 실행할 수 있는 모델만 제공한다고 밝힙니다. 설정 후 추론은 클라우드가 아닌 온디바이스에서 이루어집니다. PromptQuorum이 2026년 12월 23일에 읽은 웹사이트와 스토어 설명에는 Apple 시스템 파운데이션 모델에 대한 언급이 더 이상 없습니다. 기기에서 사용할 수 있는지는 앱에서 확인하세요.',
+          '프라이버시 위치 지정: Loci 웹사이트(2026년 12월 23일에 읽은 내용)의 공식 주장은 요약하면 로컬 채팅이 기기에서 처리되어 업로드되지 않으며, 계정도, 대화의 서버 측 사본도, 사용자의 말을 이용한 학습도 없다는 것입니다. 개발사의 약관은 [개인정보 처리방침](https://askloci.ai/privacy/)(2026년 12월 13일자)에 있으며, 웹 검색은 질문과 관련 맥락에서 만든 쿼리를 검색 제공업체로 직접 보낸다고 설명합니다. PromptQuorum이 2026년 12월 23일에 읽은 미국 App Store 개인정보 라벨은 이 주장보다 더 자세합니다. "사용자와 연결된 데이터" 아래에 대략적인 위치, 사용자 ID, 기기 ID, 제품 상호작용, 비정상 종료·성능·기타 진단 데이터를 나열하며, 목적은 광고 또는 마케팅, 분석, 앱 기능입니다. 이 라벨은 개발사가 직접 신고한 내용입니다.',
+          '개인정보 처리방침 세부 내용(2026년 12월 13일자, 2026년 12월 23일에 읽은 내용): 온디바이스 모델을 사용하면 질문, 답변, 채팅 기록, 첨부 파일, 메모리, 사용자 지정 지침은 이를 공유하는 기능을 쓰지 않는 한 기기에 남습니다. 방침에 따르면 진단 정보 공유는 대부분의 버전에서 기본적으로 켜져 있고 끌 수 있으며, 끄면 앱 내 광고 측정도 중단됩니다. Microsoft Store 버전에서는 사용자가 켤 때까지 꺼져 있습니다. Android 및 App Store 버전은 광고 측정에 Google Analytics for Firebase를 사용하며, 광고 ID와 광고 개인 맞춤화는 꺼져 있고 채팅 내용은 포함되지 않습니다. 명시된 서비스 제공업체에는 PostHog(분석), Supabase(저장소), Vercel(호스팅), Cloudflare(Loci Link), Google Cloud(연결된 어시스턴트)가 있습니다. Loci AI는 진단 데이터를 12개월 뒤, 피드백을 90일 뒤에 삭제하고, 데이터를 미국에 저장하며, Loci를 만 16세 이상에게만 제공한다고 밝힙니다. Google Play의 "데이터 보안" 섹션은 앱이 위치, 앱 활동, 기기 ID 등을 제3자와 공유할 수 있다고 표시합니다. 이는 개발사 자신의 신고입니다.',
+          '선택적 기능은 사진 분석, 음성 모드와 받아쓰기, 캘린더/알림 통합, 웹 검색을 포함합니다. 개인정보 처리방침에 따르면 Loci는 검색에 Bing, DuckDuckGo, Exa, Google, Mojeek, Wikipedia 등을 사용할 수 있습니다. 주의: 웹 검색은 인터넷 연결이 필요하며, 개인정보 처리방침에 따르면 Android와 Windows에서는 시스템 음성 서비스가 설정에 따라 오디오를 온라인으로 처리할 수 있어 사용하면 "오프라인" 전제가 달라집니다.',
+          '메시징 앱(Loci AI에 따름): Michael Waldman은 2026년 11월 PromptQuorum에 Loci가 Discord, Slack, iMessage, Telegram, WhatsApp 등에 연결되며 모델 및 에이전트 처리는 사용자의 Mac에서 실행되지만 웹 요청과 메시지는 여전히 사용자가 쓰는 웹사이트와 메시징 서비스를 거친다고 전했습니다. Loci의 [메시징 페이지](https://askloci.ai/chat/)(2026년 12월 23일에 읽은 내용)는 iMessage, Discord, Slack, Telegram, WhatsApp 등에 곧 제공된다고 설명하며 대기자 명단을 안내합니다. 따라서 제공 여부는 확인되지 않았습니다.',
           'Mac의 에이전트 인터페이스(Loci AI가 문서화): [Loci 에이전트 페이지](https://askloci.ai/agents)는 코딩 에이전트(Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Copilot CLI를 나열)가 MCP 도구와 로컬 OpenAI 호환 엔드포인트를 통해 Loci를 호출할 수 있어, 선택한 작업이 사용자 Mac의 로컬 모델에서 실행된다고 설명합니다. 요구 사항으로 Apple silicon, macOS 26.2 이상, 8 GB 메모리를 나열하고, 일부 도구에는 Loci 0.1.28 이상이 필요하다고 하며, Intel Mac에는 에이전트 인터페이스가 없는 App Store 빌드만 제공하고, Windows는 추후 지원으로 표시합니다. 또한 이 페이지는 도구 입력과 반환된 결과가 코딩 에이전트의 대화에 들어가며 해당 서비스의 데이터 정책을 따른다고 명시합니다. PromptQuorum은 이 페이지를 읽었지만 인터페이스를 테스트하지 않았습니다.',
           '웹사이트의 기능(제작자 주장): [Loci 웹사이트](https://askloci.ai)는 파일에 대해 질문할 수 있는 문서 라이브러리, 로컬 회의 노트(핵심 내용, 결정 사항, 다음 단계의 전사 및 요약), 로컬 받아쓰기, 글쓰기 지원, 이미지 설명, 그리고 Loci Link를 위한 본인 기기 간 암호화된 페어링도 설명합니다. PromptQuorum은 이 기능들을 테스트하지 않았습니다.',
         ],
@@ -2607,14 +2783,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Loci는 온디바이스 AI에 두 가지 가능한 경로를 제공합니다:',
         ],
         items: [
-          '**Apple 시스템 기반 모델** — 지원되는 Apple 디바이스(최신 iOS/macOS 버전이 있는 iPhone, iPad, Mac)에서 Loci는 Apple에서 제공하는 기본 제공 온디바이스 기반 모델을 사용할 수 있습니다. 이 경로는 모델 다운로드가 필요하지 않고, 최소 설정 마찰이 필요하며, Apple 플랫폼에서 가장 간단합니다.',
+          '**Apple 시스템 기반 모델(미확인)** — Loci는 과거에 지원되는 iPhone, iPad, Mac에서 Apple의 온디바이스 기반 모델을 쓸 수 있다고 설명했지만, PromptQuorum은 2026년 12월 23일에 Loci 웹사이트와 스토어 설명에서 이에 대한 언급을 찾지 못했습니다. 기기에서 사용할 수 있다면 모델 다운로드는 필요 없습니다. 앱에서 확인하세요.',
           '**내려받을 수 있는 오픈 웨이트 모델** — 처음 설정할 때 Loci는 하드웨어에 가장 잘 맞는 모델을 추천하고, 이후 다른 모델(Gemma, Qwen, Llama, Phi)을 내려받을 수 있습니다. Loci AI는 현재 라인업에 Gemma 4 E2B/E4B와 Qwen3.8을 포함한다고 밝힙니다(제작사 주장). 휴대폰 크기의 모델 파일은 보통 1~5 GB입니다. 내려받은 뒤에는 추론이 기기에서 실행되며, 채팅에는 인터넷이 필요하지 않습니다. 새 모델은 휴대폰 하드웨어에서 동작이 확인되는 대로 계속 추가됩니다.',
           '**런타임 유연성** — Loci는 모델과 기기마다 최적의 추론 런타임을 선택합니다. GGUF 모델에는 llama.cpp, Apple silicon에서 최적 성능을 내려면 Apple의 MLX를 사용합니다. 즉 단순한 화면 뒤에는 정교한 튜닝이 있으며, 사용자가 런타임을 이해하도록 요구하는 대신 앱이 해당 모델을 하드웨어에서 가장 빠르게 실행하는 경로를(첫 토큰까지의 시간과 초당 토큰 수를 측정해) 고릅니다.',
           '**데스크톱 모델(제작사 주장)** — Loci AI는 Mac과 Windows에서 이제 휴대폰보다 훨씬 큰 모델이 실행된다고 밝힙니다. 웹사이트는 [Artificial Analysis](https://artificialanalysis.ai)의 Intelligence Index v4.3.2(2026년 10월 14일)를 인용하며, Mac에서 실행되는 Qwen3.8 27B가 34점으로 Claude Opus 4.6(32점)과 GPT-5.2(30점)를 앞선다고 합니다. 후자 두 값은 Loci AI가 추정치로 표시했습니다. PromptQuorum은 이 수치를 독립적으로 검증하지 않았으며, 지수 점수는 사용자의 실제 작업에서 모델이 얼마나 잘 작동할지를 예측하지 못합니다.',
           '**추론 엔진과 에이전트 하니스(Loci AI에 따름)** — Loci AI는 자체 Loci Inference Engine을 만들었으며 일부 모델에서 llama.cpp 대비 최대 7배의 속도 향상을 보인다고 밝힙니다. 또한 에이전트 하니스가 로컬 모델에 웹 검색과 리서치 에이전트, 도구 호출과 코딩(파일 생성 및 편집, 폴더 작업), 이미지 및 비디오 모델, 여러 개의 별도 브라우저 인스턴스에 대한 로컬 제어를 결합한다고 밝힙니다. "최대 7배"는 Loci AI가 일부 모델에서 보고하는 최선의 결과입니다.',
         ],
         note:
-          '어떤 플랫폼이 Apple 파운데이션 모델을 지원하고 어디서 모델을 내려받아야 하는지를 가르는 정확한 기기/OS 기준은 공개적으로 문서화되어 있지 않습니다. 지원 여부는 기기, OS 버전, 앱 버전, 저장 공간, 지역에 따라 다를 수 있으므로 모든 기기에서 동일하게 동작하리라고 기대하지 마십시오. 2026-11-08에 Loci 웹사이트와 App Store 목록을 기준으로 마지막으로 확인했습니다.',
+          '어떤 플랫폼이 Apple 파운데이션 모델을 지원하고 어디서 모델을 내려받아야 하는지를 가르는 정확한 기기/OS 기준은 공개적으로 문서화되어 있지 않습니다. 지원 여부는 기기, OS 버전, 앱 버전, 저장 공간, 지역에 따라 다를 수 있으므로 모든 기기에서 동일하게 동작하리라고 기대하지 마십시오. PromptQuorum은 2026년 12월 23일에 Loci 웹사이트와 스토어 목록을 읽었습니다.',
       },
       testingNotes: {
         id: 'testing-notes',
@@ -2639,7 +2815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '장점': '프라이버시',
             '실제 사용에서의 의미': 'Loci AI에 따르면 채팅은 디바이스에서 처리됩니다(개발자 주장).',
-            '제한사항 / 주의사항': '선택적 기능(DuckDuckGo 웹 검색, Windows 음성 입력)은 연결성이 필요하며 데이터 흔적을 남길 수 있습니다.',
+            '제한사항 / 주의사항': '선택적 기능(웹 검색, Android와 Windows의 온라인 음성 서비스)은 연결성이 필요하며 데이터 흔적을 남길 수 있습니다.',
           },
           {
             '장점': '설정 후 오프라인 가능',
@@ -2659,7 +2835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '장점': '최소한의 설정 복잡도',
             '실제 사용에서의 의미': 'GGUF 파일 선택 없음, 양자화 조정 없음, VRAM 계산 없음.',
-            '제한사항 / 주의사항': '모델 선택이 큐레이션되고 제한됩니다(10개 이상의 모델). 자신의 GGUF 파일을 가져올 수 없습니다.',
+            '제한사항 / 주의사항': 'Loci는 Gemma, Qwen, Llama, Phi 모델을 들고 있으며, PromptQuorum은 자신의 GGUF 파일 가져오기를 설명하는 페이지를 찾지 못했습니다(2026년 12월 23일).',
           },
           {
             '장점': '디바이스 성능 상한이 유일한 한계',
@@ -2716,7 +2892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '플랫폼': 'iPhone',
-            '예상되는 것': 'Loci는 iOS 18.0+에서 작동합니다. Apple의 온디바이스 기반 모델을 사용하거나 컴팩트 오픈 웨이트 모델(Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB)을 다운로드할 수 있습니다. 채팅, 사진 분석, 음성 모드, 캘린더 통합 가능합니다.',
+            '예상되는 것': 'Loci는 iOS 18.0+에서 작동합니다. 컴팩트 오픈 웨이트 모델(Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB)을 다운로드합니다. Apple 기반 모델은 확인되지 않았습니다("Loci에서 로컬 AI 작동 원리" 참조). 채팅, 사진 분석, 음성 모드, 캘린더 통합 가능합니다. 한국 App Store 목록은 무료이고 앱 표시 언어는 영어, 독일어, 스페인어이며 한국어 인터페이스는 없습니다(미국, 독일, 일본, 한국 스토어. 2026년 12월 23일에 읽은 내용).',
             '중요한 참고사항': 'iOS 18+ 요구사항은 iPhone X, iPhone 8 및 이전 모델을 제외합니다. Apple 기반 모델 지원의 정확한 디바이스/칩 임계값은 공개적으로 문서화되지 않았습니다.',
           },
           {
@@ -2726,17 +2902,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '플랫폼': 'Android',
-            '예상되는 것': 'Google Play에서 받을 수 있습니다. 오픈 웨이트 모델(Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, 약 2~5 GB)을 내려받을 수 있습니다. Apple 파운데이션 모델에 해당하는 내장 시스템 모델은 없습니다.',
+            '예상되는 것': 'Google Play에서 받을 수 있습니다. 오픈 웨이트 모델(Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, 약 2~5 GB)을 내려받을 수 있습니다. Apple 파운데이션 모델에 해당하는 내장 시스템 모델은 없습니다. Google Play 목록("Loci - Private, Offline AI")은 2026년 12월 21일 업데이트, 10만 회 이상 다운로드, 리뷰 1만 700건 기준 별 4.8을 표시합니다(2026년 12월 23일에 읽은 내용).',
             '중요한 참고사항': '칩셋, RAM, OS 버전 파편화로 인해 성능이 Android 디바이스 전체에서 매우 다릅니다. 고급 전화(Snapdragon 8 시리즈, 8GB 이상 RAM)가 모델을 더 잘 처리합니다.',
           },
           {
             '플랫폼': 'Mac',
-            '예상되는 것': '[askloci.ai](https://askloci.ai) 또는 [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)에서 내려받습니다(버전 2.0.0, 2026년 10월 29일, macOS 26.2 이상). Apple의 온디바이스 파운데이션 모델을 쓰거나, 오픈 웨이트 모델을 내려받거나, 같은 Mac에서 실행 중인 Ollama에 연결해 더 넓은 모델 라이브러리를 사용할 수 있습니다. Loci AI는 Mac에서 코딩 에이전트용 에이전트 인터페이스를 문서화하고 있습니다.',
-            '중요한 참고사항': '에이전트 인터페이스는 Apple silicon, macOS 26.2 이상, 8 GB 메모리를 요구하며, Intel Mac에는 이 인터페이스가 없는 App Store 빌드가 제공됩니다. Mac 특정 Apple 기반 모델 지원은 문서화되지 않았습니다. 고급 사용자는 Ollama를 로컬에서 실행하고 그 모델을 Loci에 연결해 더 넓은 모델 접근을 사용할 수 있습니다.',
+            '예상되는 것': '[askloci.ai](https://askloci.ai) 또는 [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)에서 내려받습니다("Private & Local AI: Loci", 버전 2.1.9, 2026년 11월 25일, macOS 26.2 이상). 제작사의 [Homebrew cask](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb)는 직접 다운로드 버전을 2.3.4로 표시하고 Apple silicon을 요구합니다(2026년 12월 23일에 읽은 내용). 오픈 웨이트 모델을 내려받습니다(Apple 파운데이션 모델은 확인되지 않음). Loci AI는 Mac에서 코딩 에이전트용 에이전트 인터페이스를 문서화하고 있습니다.',
+            '중요한 참고사항': '에이전트 인터페이스는 Apple silicon, macOS 26.2 이상, 8 GB 메모리를 요구하며, Intel Mac에는 이 인터페이스가 없는 App Store 빌드가 제공되며, 에이전트 페이지에 따르면 App Store 빌드에는 에이전트용 API가 없습니다. Mac 특정 Apple 기반 모델 지원은 문서화되지 않았습니다.',
           },
           {
             '플랫폼': 'Windows',
-            '예상되는 것': '[askloci.ai](https://askloci.ai/windows/)에서 내려받습니다. 해당 페이지는 이 버전을 베타로 표시하며 x64와 ARM64 설치 프로그램을 제공합니다. 오픈 웨이트 모델(Android와 같은 계열: Gemma, Qwen, Llama, Phi)을 내려받을 수 있습니다. 음성 입력에는 인터넷 연결이 필요합니다(다른 플랫폼과 다릅니다). Loci 에이전트 페이지는 Windows용 에이전트 인터페이스를 추후 지원으로 표시합니다.',
+            '예상되는 것': '[askloci.ai](https://askloci.ai/windows/)에서 내려받습니다. 해당 페이지는 이 버전을 베타로 표시하며 x64와 ARM64 설치 프로그램을 제공합니다. 오픈 웨이트 모델(Android와 같은 계열: Gemma, Qwen, Llama, Phi)을 내려받을 수 있습니다. Loci 웹사이트에 따르면 Windows 음성 입력은 온라인이며, 개인정보 처리방침에 따르면 Windows 음성 서비스는 설정에 따라 오디오를 온라인으로 처리할 수 있고 Microsoft Store 버전은 사용자가 켤 때까지 진단 공유를 꺼 둡니다. Loci 에이전트 페이지는 Windows용 에이전트 인터페이스를 추후 지원으로 표시합니다.',
             '중요한 참고사항': 'Windows 지원은 5개 플랫폼 중 가장 덜 문서화되어 있습니다. 성능은 GPU/CPU에 따라 달라집니다; 모델 스토리지를 위해 충분한 디스크 공간이 필요합니다(~2–5 GB).',
           },
         ],
@@ -2751,9 +2927,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '앱': 'Loci',
             '최적의 용도': '낮은 마찰의 크로스플랫폼 프라이빗 채팅',
             '설정 수준': '최소(다운로드, 채팅)',
-            '모델 유연성': '큐레이션된 라이브러리(~10개 모델); GGUF 가져오기 불가',
+            '모델 유연성': 'Gemma, Qwen, Llama, Phi 계열; GGUF 가져오기 페이지 없음(2026년 12월 23일에 읽은 내용)',
             '플랫폼 중심': 'iPhone/iPad/Android/Mac/Windows(5개 플랫폼)',
-            '핵심 제한사항': '모델 선택이 제한됨; GGUF 가져오기 불가; 소형 모델은 미묘한 주제에서 품질 한계를 보임',
+            '핵심 제한사항': 'Loci가 든 계열로 선택이 제한되며 PromptQuorum은 GGUF 가져오기를 찾지 못함; 소형 모델은 미묘한 주제에서 품질 한계를 보임',
           },
           {
             '앱': 'Private LLM',
@@ -2779,6 +2955,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '플랫폼 중심': 'Android 중심(iOS, macOS도 지원)',
             '핵심 제한사항': '더 실험적/기술적; Loci의 직접적인 대체재 아님',
           },
+          {
+            '앱': 'Ollama / LM Studio',
+            '최적의 용도': '컴퓨터에서 원하는 모델을 직접 골라 실행',
+            '설정 수준': '중간(모델을 직접 고르고 관리)',
+            '모델 유연성': '모델과 런타임을 직접 선택. LM Studio는 MLX와 llama.cpp를 언급',
+            '플랫폼 중심': 'Ollama: macOS, Linux, Windows 다운로드. LM Studio: Windows 다운로드와 홈페이지의 "Bionic for iOS"',
+            '핵심 제한사항': '둘 다 OpenAI 호환 엔드포인트를 문서화(Ollama, LM Studio). Loci는 Mac 직접 다운로드 버전용 하나만 문서화',
+          },
+          {
+            '앱': '[Locally AI](/ko/power-local-llm/locally-ai-review)',
+            '최적의 용도': 'iPhone과 iPad에서 Apple MLX로 쓰는 무료 오프라인 채팅',
+            '설정 수준': '낮음(로그인 없음, 모델 다운로드)',
+            '모델 유연성': 'Llama, Gemma, Qwen, DeepSeek 등(App Store 목록)',
+            '플랫폼 중심': 'iPhone/iPad(Element Labs Inc, 버전 1.67.0, 2026년 11월 4일)',
+            '핵심 제한사항': 'Apple 기기 전용. 목록은 한국어와 일본어를 포함한 10개 앱 언어를 표시하며, Loci는 영어, 독일어, 스페인어',
+          },
         ],
       },
       whoShouldUse: {
@@ -2799,11 +2991,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'Loci를 사용하지 말아야 할 사람',
         items: [
-          '**휴대폰에서 최첨단 추론이나 실시간 웹 연동을 기대하는 사용자.** 휴대폰 크기의 모델에는 Loci의 컨텍스트 관리를 더해도 가장 큰 클라우드 모델이 넘어서는 파라미터 수의 한계가 있습니다. Loci AI는 Mac과 Windows에서 이제 훨씬 큰 모델이 실행된다고 밝힙니다(제작사 주장이며 PromptQuorum은 테스트하지 않았습니다). 중대한 분석, 복잡한 다단계 추론, 코드 생성, 실시간 웹 연동에는 먼저 이 주장을 직접 하는 작업으로 확인해 보십시오. 저희 평가로는 Loci는 개인 비서형 작업, 초안 작성, 설계 범위 안의 추론에 잘 맞습니다.',
-          '**라이브 웹 지식이 필요한 사용자.** Loci는 선택적 DuckDuckGo 웹 검색을 가지고 있지만 인터넷이 필요합니다. 로컬 모델은 "오늘" 또는 현재 이벤트의 개념이 없습니다.',
+          '**휴대폰에서 최첨단 추론이나 실시간 웹 연동을 기대하는 사용자.** 휴대폰 크기의 모델에는 Loci의 컨텍스트 관리를 더해도 가장 큰 클라우드 모델이 넘어서는 파라미터 수의 한계가 있습니다. Loci AI는 Mac과 Windows에서 이제 훨씬 큰 모델이 실행된다고 밝힙니다(제작사 주장이며 PromptQuorum은 테스트하지 않았습니다). 중대한 분석, 복잡한 다단계 추론, 코드 생성, 실시간 웹 연동에는 먼저 이 주장을 직접 하는 작업으로 확인해 보십시오. PromptQuorum의 평가로는 Loci는 개인 비서형 작업, 초안 작성, 설계 범위 안의 추론에 잘 맞습니다.',
+          '**라이브 웹 지식이 필요한 사용자.** Loci는 선택적 웹 검색을 가지고 있지만 인터넷이 필요합니다. 로컬 모델은 "오늘" 또는 현재 이벤트의 개념이 없습니다.',
           '**포괄적인 모델/추론 제어를 원하는 개발자.** 다양한 양자화를 벤치마크하고, 토큰/초 속도를 비교하거나, 샘플링 매개변수를 조정하려면 Private LLM 또는 PocketPal AI가 더 깊이를 제공합니다.',
-          '**완전한 오프라인 음성 보조를 구축하는 사용자.** Loci는 "음성 모드" 기능을 가지고 있지만 구현(로컬 ASR/TTS 또는 Apple 시스템 API인지)은 공개적으로 문서화되지 않았으며 PromptQuorum은 이를 테스트하지 않았습니다. 소싱되고 완전히 오프라인인 음성 스택의 경우 [전화에서 로컬 음성 보조 구축](/ko/power-local-llm/voice-assistant-local-mobile-offline)을 참조하세요 권장되는 Whisper + LLM + TTS 파이프라인의 경우.',
-          '**매우 민감한 정보를 처리하는 사용자.** Loci를 프라이빗/기밀 작업에 사용하기 전에 현재 개인정보보호방침과 App Store의 개인정보보호 영양 레이블을 검토하세요. App Store 라벨은 위치, 식별자, 사용 데이터, 진단을 사용자와 연결된 데이터로 나열하고 목적에 광고/마케팅과 분석을 포함하므로 전체 정책을 먼저 읽으세요.',
+          '**완전한 오프라인 음성 보조를 구축하는 사용자.** Loci의 개인정보 처리방침에 따르면 Loci는 기기에서 음성을 텍스트로 변환할 수 있고, Android와 Windows에서는 시스템 음성 서비스가 설정에 따라 오디오를 온라인으로 처리할 수 있습니다. PromptQuorum은 iPhone, iPad, Android, Windows에서 음성을 테스트하지 않았습니다. 소싱되고 완전히 오프라인인 음성 스택의 경우 [전화에서 로컬 음성 보조 구축](/ko/power-local-llm/voice-assistant-local-mobile-offline)을 참조하세요 권장되는 Whisper + LLM + TTS 파이프라인의 경우.',
+          '**매우 민감한 정보를 처리하는 사용자.** Loci를 프라이빗/기밀 작업에 사용하기 전에 현재 개인정보보호방침과 App Store의 개인정보보호 영양 레이블을 검토하세요. 미국 App Store 라벨은 대략적인 위치, 식별자, 제품 상호작용, 진단을 사용자와 연결된 데이터로 나열하고 목적에 광고/마케팅과 분석을 포함하므로 전체 정책을 먼저 읽으세요.',
         ],
       },
       faq: {
@@ -2812,27 +3004,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Loci에 AI 모델이 자동으로 포함되어 있나요?',
-            a: '항상은 아닙니다. 지원되는 Apple 디바이스(iPhone, iPad, Mac)에서 Loci는 Apple의 온디바이스 기반 모델을 추가 단계 없이 사용할 수 있습니다. Android 및 Windows에서 또는 Apple 시스템 모델이 디바이스에서 사용 가능하지 않은 경우, 처음 채팅할 때 모델을 다운로드해야 합니다(Gemma, Qwen, Llama 또는 Phi — 모델에 따라 약 2–4 GB). 일회성 다운로드 후 모델이 디바이스에 남습니다.',
+            a: '항상은 아닙니다. 처음 채팅할 때 모델을 다운로드하는 것으로 생각하세요. Loci의 현재 페이지는 iPhone, iPad, Mac에서 Apple 시스템 파운데이션 모델을 더 이상 언급하지 않습니다(2026년 12월 23일에 읽은 내용). 기기에서 사용할 수 있는지는 앱에서 확인하세요. Android와 Windows에서는 모델을 다운로드해야 합니다(Gemma, Qwen, Llama 또는 Phi — 모델에 따라 약 2–4 GB). 일회성 다운로드 후 모델이 디바이스에 남습니다.',
           },
           {
             q: 'Loci는 완전히 프라이빗인가요?',
-            a: 'Loci의 공식 주장은 "채팅이 디바이스에서 처리되며 업로드되지 않습니다." 그러나: (1) DuckDuckGo 웹 검색 및 Windows 음성 입력과 같은 선택적 기능은 인터넷이 필요하며 데이터 흔적을 남길 수 있습니다; (2) App Store 개인정보 라벨은 위치, 식별자, 사용 데이터, 진단을 "사용자와 연결된 데이터"로 나열하며, 신고된 목적에는 분석, 앱 기능, 개발자의 광고 또는 마케팅이 포함됩니다(개발사의 자체 신고); (3) 앱 업데이트 및 모델 다운로드에는 인터넷이 필요합니다; (4) 코딩 에이전트나 연결된 어시스턴트가 Loci를 사용하면 입력과 결과가 해당 서비스의 대화에 들어가며 그 서비스의 데이터 정책을 따르고, 개인정보 처리방침(2026년 11월 5일 업데이트)에 따르면 Mac에서 연결된 어시스턴트의 결과는 최대 1시간 동안만 보관하는 연결 서비스를 거치며 진단 정보 공유는 끄지 않는 한 대부분의 버전에서 기본적으로 켜져 있습니다. 프라이버시에 대한 더 큰 안심을 위해 현재 개인정보보호방침을 확인하고 프라이버시가 중요한 경우 선택적 온라인 기능을 비활성화하세요.',
+            a: 'Loci의 공식 주장은 요약하면 로컬 채팅이 디바이스에서 처리되며 업로드되지 않는다는 것입니다. 그러나: (1) 웹 검색 및 Android와 Windows의 온라인 음성 서비스와 같은 선택적 기능은 인터넷이 필요하며 데이터 흔적을 남길 수 있습니다; (2) 미국 App Store 개인정보 라벨은 대략적인 위치, 식별자, 제품 상호작용, 진단을 "사용자와 연결된 데이터"로 나열하며, 신고된 목적에는 분석, 앱 기능, 광고 또는 마케팅이 포함됩니다(개발사의 자체 신고); (3) 앱 업데이트 및 모델 다운로드에는 인터넷이 필요합니다; (4) 코딩 에이전트나 연결된 어시스턴트가 Loci를 사용하면 입력과 결과가 해당 서비스의 대화에 들어가며 그 서비스의 데이터 정책을 따르고, 개인정보 처리방침(2026년 12월 13일자)에 따르면 Mac에서 연결된 어시스턴트의 결과는 최대 1시간 동안만 보관하는 연결 서비스를 거치며 진단 정보 공유는 끄지 않는 한 대부분의 버전에서 기본적으로 켜져 있습니다. 프라이버시에 대한 더 큰 안심을 위해 현재 개인정보보호방침을 확인하고 프라이버시가 중요한 경우 선택적 온라인 기능을 비활성화하세요.',
+          },
+          {
+            q: 'Loci AI는 안전한가요?',
+            a: 'PromptQuorum은 Loci를 감사하지 않았고 독립적인 보안 검토도 찾지 못했습니다(2026년 12월 23일 검색). 개인정보 처리방침(2026년 12월 13일자)에 따르면 온디바이스 모델로 하는 채팅은 기기에 남고, 진단 정보 공유는 대부분의 버전에서 기본적으로 켜져 있지만 끌 수 있습니다. 미국 App Store 라벨은 사용자와 연결된 식별자와 진단 데이터를 나열합니다. 민감한 내용을 입력하기 전에 둘 다 읽어 보세요.',
           },
           {
             q: 'Wi-Fi 없이 Loci를 사용할 수 있나요?',
-            a: '네, 채팅의 경우 Loci AI에 따르면 앱과 모델이 설치된 뒤에는 온디바이스 추론에 인터넷 연결이 필요하지 않습니다. PromptQuorum의 8월 모바일 메모에서는 비행기 모드에서도 채팅 반응이 유지되었습니다(인상이며 기기와 버전은 기록하지 않았습니다). 그러나 웹 검색, Windows 음성 입력, 모델 다운로드, 앱 업데이트, 클라우드 연결 기능은 인터넷이 필요합니다. DuckDuckGo 웹 검색을 활성화하고 사용하는 경우 해당 기능에 연결성이 필요합니다.',
+            a: '네, 채팅의 경우 Loci AI에 따르면 앱과 모델이 설치된 뒤에는 온디바이스 추론에 인터넷 연결이 필요하지 않습니다. PromptQuorum의 8월 모바일 메모에서는 비행기 모드에서도 채팅 반응이 유지되었습니다(인상이며 기기와 버전은 기록하지 않았습니다). 그러나 웹 검색, Android와 Windows의 온라인 음성 서비스, 모델 다운로드, 앱 업데이트, 클라우드 연결 기능은 인터넷이 필요합니다. 웹 검색을 활성화하고 사용하는 경우 해당 기능에 연결성이 필요합니다.',
           },
           {
             q: 'Loci는 구형 전화에서 작동하나요?',
-            a: 'iOS: Loci는 iOS 18.0+을 요구하며, 이는 iPhone X, iPhone 8 및 이전 모델을 제외합니다. Android: Loci는 대부분의 현대 Android 전화에서 작동합니다(개발자가 지정한 정확한 최소 OS 버전 없음), 하지만 성능은 사용 가능한 RAM과 선택한 모델에 따라 다릅니다. Mac: 시스템 기반 모델을 지원하는 최신 macOS 버전이 필요합니다. Windows: 일반적으로 최신 Windows 10/11 컴퓨터에서 모델을 위한 충분한 디스크 공간으로 작동합니다.',
+            a: 'iOS: Loci는 iOS 18.0+을 요구하며, 이는 iPhone X, iPhone 8 및 이전 모델을 제외합니다. Android: Loci는 대부분의 현대 Android 전화에서 작동합니다(개발자가 지정한 정확한 최소 OS 버전 없음), 하지만 성능은 사용 가능한 RAM과 선택한 모델에 따라 다릅니다. Mac: Mac App Store 목록은 macOS 26.2 이상을 요구하고, 직접 다운로드 버전의 Homebrew cask는 Apple silicon과 macOS 26(Tahoe)을 요구합니다. Windows: 일반적으로 최신 Windows 10/11 컴퓨터에서 모델을 위한 충분한 디스크 공간으로 작동합니다.',
           },
           {
             q: '자신의 모델(GGUF 파일)을 Loci로 가져올 수 있나요?',
-            a: '아니요. Loci는 자신의 큐레이션된 라이브러리 약 10개 모델(Gemma, Qwen, Llama, Phi 등)로 제한합니다. Hugging Face 또는 다른 곳에서 사용자 정의 GGUF 파일을 가져오려면 Private LLM 또는 PocketPal AI가 더 나은 선택입니다.',
+            a: 'PromptQuorum은 2026년 12월 23일에 askloci.ai에서 자신의 GGUF 파일 가져오기를 설명하는 페이지를 찾지 못했습니다. Loci의 페이지가 드는 것은 Gemma, Qwen, Llama, Phi 모델입니다. Hugging Face 등에서 사용자 정의 GGUF 파일을 가져오려면 위 표에서 PocketPal AI와 Private LLM을 비교해 보세요.',
           },
           {
             q: 'Loci와 Private LLM의 차이는 무엇인가요?',
-            a: 'Loci: 무료, 5개 플랫폼(iPhone/iPad/Android/Mac/Windows), 큐레이션된 약 10개 모델 라이브러리, 최소 설정. Private LLM: iPhone/iPad/Mac(다른 플랫폼은 스토어 페이지 참조), 일회성 구매, 140개 이상의 모델, 더 많은 양자화/유연성, 더 많은 설정. Private LLM은 Apple 디바이스에서 최대 모델 제어를 원하는 사용자를 위함; Loci는 플랫폼 전체에서 단순성을 원하는 사용자를 위함입니다.',
+            a: 'Loci: 무료, 5개 플랫폼(iPhone/iPad/Android/Mac/Windows), Loci가 고르는 모델 목록(Gemma, Qwen, Llama, Phi), 최소 설정. Private LLM: iPhone/iPad/Mac(다른 플랫폼은 스토어 페이지 참조), 일회성 구매, 140개 이상의 모델, 더 많은 양자화/유연성, 더 많은 설정. Private LLM은 Apple 디바이스에서 최대 모델 제어를 원하는 사용자를 위함; Loci는 플랫폼 전체에서 단순성을 원하는 사용자를 위함입니다.',
           },
           {
             q: 'Loci가 ChatGPT 또는 Claude를 대체할 수 있나요?',
@@ -2844,7 +3040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Loci에 API가 있나요?',
-            a: 'Mac에서는 있습니다. Loci 에이전트 페이지는 MCP 도구와 로컬 OpenAI 호환 엔드포인트를 갖춘 에이전트 인터페이스를 문서화하고 있어, Claude Code, Codex 같은 코딩 에이전트가 선택한 작업을 Loci의 로컬 모델에 보낼 수 있습니다. 이 페이지는 Apple silicon과 macOS 26.2 이상을 요구하며 Windows는 추후 지원으로 표시합니다. 모바일 앱과 Windows 버전에는 문서화된 공개 API가 없습니다. Loci AI는 Loci가 iMessage, Telegram, Discord, Slack, WhatsApp 같은 메시징 앱에 연결된다고도 밝힙니다. 지금 어떤 플랫폼에서든 로컬 OpenAI 호환 엔드포인트가 필요하다면 Ollama와 LM Studio가 제공합니다.',
+            a: 'Mac에서는 있습니다. Loci 에이전트 페이지는 MCP 도구와 로컬 OpenAI 호환 엔드포인트를 갖춘 에이전트 인터페이스를 문서화하고 있어, Claude Code, Codex 같은 코딩 에이전트가 선택한 작업을 Loci의 로컬 모델에 보낼 수 있습니다. 이 페이지는 Apple silicon과 macOS 26.2 이상을 요구하며 Windows는 추후 지원으로 표시합니다. 모바일 앱과 Windows 버전에는 문서화된 공개 API가 없습니다. Loci AI는 Loci가 iMessage, Telegram, Discord, Slack, WhatsApp 같은 메시징 앱에 연결된다고도 밝힙니다. Loci의 메시징 페이지(2026년 12월 23일에 읽은 내용)는 이 연동을 곧 제공될 기능으로 설명하며 대기자 명단을 안내하고, 에이전트 페이지에 따르면 App Store 빌드에는 에이전트용 API가 없습니다. 다른 플랫폼에서 로컬 OpenAI 호환 엔드포인트가 필요하다면 [Ollama](https://docs.ollama.com/api/openai-compatibility)와 [LM Studio](https://lmstudio.ai/docs/developer/openai-compat) 문서가 둘 다 OpenAI 호환 엔드포인트를 설명합니다(2026년 12월 23일에 읽은 내용).',
           },
           {
             q: 'Loci Inference Engine이란 무엇인가요?',
@@ -2852,7 +3048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '"Loci Private AI"는 askloci.ai의 Loci와 같은 앱인가요?',
-            a: '네. 이 앱은 App Store에 "Loci - Private, Local AI"로 등록되어 있으며 Loci AI, Inc.가 만들었습니다. 웹사이트는 [askloci.ai](https://askloci.ai)입니다. AI 에이전트용 로컬 메모리 도구처럼 관련 없는 다른 프로젝트도 Loci라는 이름을 쓰므로 설치 전에 개발사 이름과 도메인을 확인하세요.',
+            a: '네. iOS 앱은 App Store에 "Loci: Unlimited, Private AI", Mac 앱은 "Private & Local AI: Loci", Android 앱은 "Loci - Private, Offline AI"로 등록되어 있으며(2026년 12월 23일에 읽은 내용) 모두 Loci AI, Inc.가 만들었습니다. 웹사이트는 [askloci.ai](https://askloci.ai)입니다. AI 에이전트용 로컬 메모리 도구처럼 관련 없는 다른 프로젝트도 Loci라는 이름을 쓰므로 설치 전에 개발사 이름과 도메인을 확인하세요.',
           },
           {
             q: 'Loci가 내 문서에 대한 질문에 답하거나 회의를 전사할 수 있나요?',
@@ -2875,26 +3071,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '평가',
         content:
-          'Loci는 모델을 최대한 제어하기보다 번거로움 없는 온디바이스 AI를 우선하는 분께 가장 잘 맞습니다. 하드웨어에 맞춘 자동 모델 선택, Loci Link(연결된 Mac이나 PC를 통해 휴대폰에서 강력한 모델을 실행하는 데스크톱/휴대폰 연결), 대화와 모델 전환을 가로지르는 글로벌 메모리, 긴 세션을 위한 발열 관리, 그리고 Loci AI가 OS 메모리 처리 덕분이라고 설명하는 앱 안정성이 눈에 띕니다. PromptQuorum의 8월 모바일 메모에서 테스터는 인상으로, 컴팩트 모델 다운로드가 눈에 띄는 문제 없이 끝났고, 오프라인 채팅이 비행기 모드에서도 반응을 유지했으며, 자신의 경험상 경쟁 로컬 LLM 앱보다 비정상 종료가 적었다고 전했습니다. 기기와 OS·앱 버전은 기록하지 않았으므로 이는 측정값이 아니라 인상입니다. 웹 RAG 구현도 독특합니다. 온라인일 때는 실시간 출처를 근거로 답하고, 오프라인일 때는 온디바이스 지식으로 돌아가며, 그 동작은 설정에서 제어할 수 있습니다. 기술적인 모델 관리 없이 비공개 오프라인 채팅을 원하는 분께는 저희 평가로 Loci가 잘 맞습니다. 고급 모델 제어와 양자화 유연성을 원한다면 Private LLM(Apple)과 PocketPal AI가 더 깊이가 있고, 실험적인 온디바이스 옵션을 탐색하는 Android 사용자에게는 Google AI Edge Gallery가 더 많은 모델 탐색을 제공합니다. Loci AI에 따른 8월 이후의 변경 사항은 다음과 같습니다. 더 큰 모델을 실행하는 일급 플랫폼으로서의 데스크톱, Mac에서의 Qwen3.8 27B 벤치마크 결과, Loci Inference Engine(일부 모델에서 llama.cpp보다 최대 7배 빠름), 웹 리서치, 도구 호출, 이미지 및 비디오 모델, 브라우저 제어를 갖춘 에이전트 하니스, 그리고 메시징 앱 연동입니다. 코딩 에이전트가 Loci의 로컬 모델을 사용할 수 있게 하는 Mac 에이전트 인터페이스도 Loci 웹사이트에 문서화되어 있습니다. 솔직한 평가: 테스터는 Loci가 모바일에서 사용하기 간단하다고 느꼈습니다. 안정성과 플랫폼 간 일관성은 측정값이 아니라 테스터의 인상과 Loci AI의 설명에 근거합니다. 데스크톱과 에이전트 기능은 Loci AI가 소개하는 대로 여기에 설명했으며, PromptQuorum의 자체 테스트는 Mac 앱과 Android 휴대폰 연결(11월 11일), 그리고 8월 메모에서는 모바일을 대상으로 했습니다.',
+          'Loci는 모델을 최대한 제어하기보다 번거로움 없는 온디바이스 AI를 우선하는 분께 가장 잘 맞습니다. 하드웨어에 맞춘 자동 모델 선택, Loci Link(연결된 Mac이나 PC를 통해 휴대폰에서 강력한 모델을 실행하는 데스크톱/휴대폰 연결), 대화와 모델 전환을 가로지르는 글로벌 메모리, 긴 세션을 위한 발열 관리, 그리고 Loci AI가 OS 메모리 처리 덕분이라고 설명하는 앱 안정성이 눈에 띕니다. PromptQuorum의 8월 모바일 메모에서 테스터는 인상으로, 컴팩트 모델 다운로드가 눈에 띄는 문제 없이 끝났고, 오프라인 채팅이 비행기 모드에서도 반응을 유지했으며, 자신의 경험상 경쟁 로컬 LLM 앱보다 비정상 종료가 적었다고 전했습니다. 기기와 OS·앱 버전은 기록하지 않았으므로 이는 측정값이 아니라 인상입니다. 웹 RAG 구현도 독특합니다. 온라인일 때는 실시간 출처를 근거로 답하고, 오프라인일 때는 온디바이스 지식으로 돌아가며, 그 동작은 설정에서 제어할 수 있습니다. 기술적인 모델 관리 없이 비공개 오프라인 채팅을 원하는 분께는 PromptQuorum의 평가로 Loci가 잘 맞습니다. 고급 모델 제어와 양자화 유연성을 원한다면 Private LLM(Apple)과 PocketPal AI가 더 깊이가 있고, 실험적인 온디바이스 옵션을 탐색하는 Android 사용자에게는 Google AI Edge Gallery가 더 많은 모델 탐색을 제공합니다. Loci AI에 따른 8월 이후의 변경 사항은 다음과 같습니다. 더 큰 모델을 실행하는 일급 플랫폼으로서의 데스크톱, Mac에서의 Qwen3.8 27B 벤치마크 결과, Loci Inference Engine(일부 모델에서 llama.cpp보다 최대 7배 빠름), 웹 리서치, 도구 호출, 이미지 및 비디오 모델, 브라우저 제어를 갖춘 에이전트 하니스, 그리고 메시징 앱 연동입니다(Loci의 메시징 페이지는 곧 제공될 기능으로 설명하며 대기자 명단을 안내합니다). 코딩 에이전트가 Loci의 로컬 모델을 사용할 수 있게 하는 Mac 에이전트 인터페이스도 Loci 웹사이트에 문서화되어 있습니다. 요점: 테스터는 Loci가 모바일에서 사용하기 간단하다고 느꼈습니다. 안정성과 플랫폼 간 일관성은 측정값이 아니라 테스터의 인상과 Loci AI의 설명에 근거합니다. 데스크톱과 에이전트 기능은 Loci AI가 소개하는 대로 여기에 설명했으며, PromptQuorum의 자체 테스트는 Mac 앱과 Android 휴대폰 연결(11월 11일), 그리고 8월 메모에서는 모바일을 대상으로 했습니다.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[Loci 에이전트 페이지](https://askloci.ai/agents) — Mac 에이전트 인터페이스, 지원되는 코딩 에이전트, 요구 사항, 데이터 처리 안내(2026년 11월 8일 확인).',
-          '[Loci 메시징 페이지](https://askloci.ai/chat/) — 메시징 앱 연동(2026년 11월 8일 확인).',
+          '[Loci 에이전트 페이지](https://askloci.ai/agents) — Mac 에이전트 인터페이스, 지원되는 코딩 에이전트, 요구 사항, 데이터 처리 안내(2026년 12월 23일에 읽은 내용).',
+          '[Loci 메시징 페이지](https://askloci.ai/chat/) — 메시징 앱 연동, 곧 제공될 기능으로 설명되며 대기자 명단 안내(2026년 12월 23일에 읽은 내용).',
           '[Loci 속도 방법론](https://askloci.ai/speed/research/) — Loci의 속도 관찰이 수집되는 방식과 그것이 입증하지 못하는 것.',
-          '[Mac App Store의 Loci](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — Mac 목록, 버전 2.0.0(2026년 10월 29일), macOS 26.2 이상.',
-          '[Loci 공식 사이트](https://askloci.ai) — 제품 개요, 플랫폼별 다운로드, 모델 선택 FAQ, 위에서 인용한 벤치마크 주장(2026년 10월 23일 확인).',
+          '[Mac App Store의 Loci](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — Mac 목록, 버전 2.1.9(2026년 11월 25일), macOS 26.2 이상(2026년 12월 23일에 읽은 내용).',
+          '[Loci 공식 사이트](https://askloci.ai) — 제품 개요, 플랫폼별 다운로드, 모델 선택 FAQ, 위에서 인용한 벤치마크 주장(2026년 12월 23일에 읽은 내용).',
           '[Loci Windows 다운로드 페이지](https://askloci.ai/windows/) — 베타 표시, x64 및 ARM64 빌드.',
-          '[Loci 개인정보 처리방침](https://askloci.ai/privacy/) — 개발사의 개인정보 약관.',
-          '[App Store의 Loci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — iOS 제공 여부, 버전 기록(1.3.40, 2026년 11월 5일), 개인정보 보호 라벨, 최소 OS 요구 사항.',
-          '[Google Play의 Loci](https://play.google.com/store/apps/details?id=app.lociai.loci) — Android 제공 여부.',
+          '[Loci 개인정보 처리방침](https://askloci.ai/privacy/) — 개발사의 개인정보 약관(2026년 12월 13일자, 2026년 12월 23일에 읽은 내용).',
+          '[App Store의 Loci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — iOS 제공 여부, 버전 기록(1.3.45, 2026년 11월 25일), 개인정보 보호 라벨, 최소 OS 요구 사항(2026년 12월 23일에 읽은 내용).',
+          '[Google Play의 Loci](https://play.google.com/store/apps/details?id=app.lociai.loci) — Android 제공 여부, 업데이트 날짜(2026년 12월 21일), 다운로드 수, 평점, "데이터 보안" 섹션(2026년 12월 23일에 읽은 내용).',
           '[Artificial Analysis](https://artificialanalysis.ai) — Loci AI가 인용하는 Intelligence Index의 발행처. PromptQuorum은 점수를 독립적으로 확인하지 않았습니다.',
           '[GitHub의 Google AI Edge Gallery](https://github.com/google-ai-edge/gallery) — 기능 목록, 지원 모델, 크로스 플랫폼 제공 여부.',
           '[Google AI Edge Gallery 발표 블로그 글](https://developers.googleblog.com/google-ai-edge-gallery-now-with-audio-and-on-google-play/) — 2025년 9월 9일 오디오 지원 및 Google Play 제공 발표.',
           '[Private LLM 공식 사이트](https://privatellm.app/en) — 가격, 개인정보 보호 관련 주장, 단축어 연동, 지원 플랫폼.',
           '[Private LLM 모델 라이브러리](https://privatellm.app/models) — 사용 가능한 모델과 양자화 형식.',
+          '[Loci 소개 페이지](https://askloci.ai/about/) — 발행처, 플랫폼, Mac과 Windows 베타 표시(2026년 12월 23일에 읽은 내용).',
+          '[Loci Homebrew cask](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) — Mac 직접 다운로드 버전의 버전과 요구 사항(2026년 12월 23일에 읽은 내용).',
+          '[Ollama 다운로드 페이지](https://ollama.com/download)와 [Ollama OpenAI 호환성](https://docs.ollama.com/api/openai-compatibility) — 지원 플랫폼과 로컬 OpenAI 호환 엔드포인트(2026년 12월 23일에 읽은 내용).',
+          '[LM Studio](https://lmstudio.ai)와 [LM Studio OpenAI 호환성](https://lmstudio.ai/docs/developer/openai-compat) — 런타임, iOS 앱 공지, 로컬 OpenAI 호환 엔드포인트(2026년 12월 23일에 읽은 내용).',
+          '[App Store의 Locally AI](https://apps.apple.com/us/app/id6741426692) — 버전, 발행처, 앱 언어(2026년 12월 23일에 읽은 내용).',
         ],
       },
       relatedReading: {
@@ -2907,6 +3108,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[태블릿에서 로컬 LLM 실행: iPad 및 Android(2026)](/ko/power-local-llm/run-ai-on-tablet-ipad-android) — 태블릿의 온디바이스 및 원격 추론을 위한 디바이스 중심 가이드.',
           '[2026년 최고의 모바일 LLM 모델: Phi-4 Mini vs Gemma 4 vs SmolLM](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 모델 계층 동료; 모바일 벤치마크 및 품질 트레이드오프.',
           '[전화에서 로컬 음성 보조 구축: Whisper + 로컬 LLM(클라우드 없음)](/ko/power-local-llm/voice-assistant-local-mobile-offline) — 측정된 지연 시간 및 배터리 데이터를 포함한 완전한 오프라인 음성 파이프라인(STT + LLM + TTS).',
+          '[Locally AI 리뷰: iPhone·iPad·Mac에서 쓰는 프라이빗 오프라인 LLM](/ko/power-local-llm/locally-ai-review) — 한국어와 일본어를 포함한 10개 앱 언어를 표시하는 Apple 기기 전용 무료 대안.',
+          '[Ollama vs LM Studio 2026: CLI vs GUI — 속도, API, 프라이버시 및 설정 비교](/ko/local-llms/ollama-vs-lm-studio) — 데스크톱용 모델 실행 도구 두 가지 비교.',
           '[로컬 LLM 소프트웨어 디렉토리 2026](/ko/directory) — 모든 플랫폼을 위한 포괄적인 앱 및 도구 디렉토리.',
         ],
       },
@@ -2916,8 +3119,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
   freshness_tier: 'semi_annual',
   publishDate: '2026-08-22',
-  dateModified: '2026-11-18',
-  next_refresh_due: '2027-05-08',
+  dateModified: '2026-12-23',
+  next_refresh_due: '2027-06-23',
   theme: 'Mobile & Edge LLMs',
   heroImage: '/images/loci-ai-review-hero-pt.webp',
   title: 'Revisão do Loci AI (2026): IA Offline para iPhone, Android, iPad, Mac e Windows',
@@ -2925,7 +3128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   intro:
     'Loci, desenvolvido pela Loci AI, Inc., foi projetado para tornar a IA local como um assistente normal em vez de um projeto de gerenciamento de modelos. Funciona em iPhone, iPad, Android, Mac e Windows, pode funcionar offline após a configuração e se posiciona como uma alternativa focada em privacidade aos serviços de IA em nuvem. O app seleciona automaticamente o melhor tempo de execução de inferência (llama.cpp ou MLX) para cada modelo no seu hardware, implementa gerenciamento térmico para manter seu telefone estável, sincroniza memória entre conversas e pode se conectar a um desktop para acessar modelos mais poderosos. A pergunta prática não é se a inferência local é possível — é se Loci oferece qualidade e controle suficientes sem os downloads de modelo, uso de armazenamento e configuração técnica (seleção manual de arquivos GGUF, ajuste de quantizações, cálculo de VRAM) que ferramentas mais avançadas de IA local exigem.',
   metaDescription:
-    'Revisão do Loci AI: app de IA privada e gratuito para iPhone, Android, iPad, Mac e Windows. Uso offline, rótulo de privacidade e comparação.',
+    'O Loci AI é seguro? Revisão do app de IA offline e gratuito para iPhone, Android, iPad, Mac e Windows: privacidade, rótulos das lojas e rivais.',
   twitterDescription:
     'Revisão do Loci AI 2026: IA offline que simplesmente funciona em iPhone, Android, iPad, Mac e Windows. Privacidade, preços, configuração e comparações com Private LLM e Google AI Edge Gallery.',
   audience:
@@ -2950,7 +3153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   current_models_mentioned: [],
   current_hardware_mentioned: ['iPhone', 'iPad', 'Android', 'Mac', 'Windows PC'],
   leadAnswerBlock:
-    '**O Loci é mais atraente se a sua prioridade é uma IA no dispositivo com pouca fricção, em vez de gerenciar modelos manualmente.** Ele roda em iPhone, iPad, Android, Mac e Windows, escolhe automaticamente um modelo adequado ao seu hardware e permite baixar outros depois. A Loci AI descreve o Gemma 4 E2B/E4B como o melhor raciocínio disponível em um celular e afirma que o desktop agora é uma plataforma de primeira classe, com modelos bem maiores no Mac e no Windows (ambas as afirmações são declarações do criador e não foram testadas pela PromptQuorum; veja "A palavra do criador"). No Mac, o site do Loci também documenta uma interface de agentes que permite que agentes de programação, como Claude Code e Codex, usem os modelos locais do Loci. Usuários avançados também podem parear o celular com um Mac ou PC (Loci Link) para executar esses modelos a partir do celular. Quem quer escolher quantizações, importar modelos ou usar bibliotecas maiores deve comparar com alternativas mais técnicas, como Private LLM ou PocketPal AI.',
+    '**O Loci é um app gratuito que roda IA em iPhone, iPad, Android, Mac e Windows e escolhe um modelo para seu hardware. Segundo a Loci AI, o chat funciona offline após configurar, a pesquisa web não. Leia a política de privacidade antes de compartilhar dados sensíveis.**',
   quickAnswerTop: {
     pt: {
       question: 'Devo usar Loci para IA privada e offline?',
@@ -2960,10 +3163,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Gratuito, sem assinatura, funciona em 5 plataformas (iPhone/iPad/Android/Mac/Windows).',
         'Segundo a Loci AI, compatível com uso offline após download do app e do modelo/configuração (o uso offline no Mac não foi testado).',
         'Sem conta; o chat permanece no dispositivo segundo a Loci AI. O rótulo da App Store lista localização, identificadores e dados de uso como vinculados a você.',
-        'Recursos opcionais (pesquisa web via DuckDuckGo, entrada de voz no Windows) requerem internet.',
+        'Recursos opcionais (pesquisa web, serviços de voz online no Android e no Windows) requerem internet.',
         'Qualidade e seleção de modelo menos flexíveis que Private LLM ou PocketPal AI.',
       ],
-      updatedDate: '2026-11-08',
+      updatedDate: '2026-12-23',
     },
   },
   toc: [
@@ -2989,12 +3192,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       isTldr: true,
       items: [
         'O Loci é um app de IA gratuito que roda no dispositivo, para iPhone, iPad, Android, Mac e Windows, criado pela Loci AI, Inc.',
-        'O Loci escolhe automaticamente um modelo adequado ao seu hardware, e você pode baixar outros depois (Gemma, Qwen, Llama, Phi). Em dispositivos Apple, ele também pode usar o modelo de fundação do sistema da Apple, onde houver suporte.',
+        'O Loci escolhe automaticamente um modelo adequado ao seu hardware, e você pode baixar outros depois (Gemma, Qwen, Llama, Phi). As páginas atuais do Loci não mencionam mais o modelo de fundação do sistema da Apple (lido em 23 de dezembro de 2026); confira no app se o seu dispositivo o oferece.',
         'Configuração mínima — sem arquivos GGUF, sem escolha de quantização: baixe e converse. O Loci seleciona o melhor ambiente de execução (llama.cpp ou MLX) para o seu hardware.',
         'Declaração de privacidade: as conversas ficam no dispositivo; recursos opcionais (RAG web, voz) exigem internet. O RAG web fundamenta as respostas em fontes ao vivo quando online e volta com segurança ao modelo local quando offline.',
         'Destaques descritos pela Loci AI: Loci Link (pareamento desktop/celular para modelos potentes), memória global entre conversas, gerenciamento térmico, downloads em segundo plano e resistência a travamentos.',
-        'Segundo a Loci AI: Mac e Windows executam modelos bem maiores, o Loci tem um mecanismo de inferência próprio com ganhos de velocidade de até 7× em relação ao llama.cpp em certos modelos, seu arcabouço de agentes acrescenta pesquisa na web, ferramentas de arquivos, modelos de imagem e vídeo e controle de navegador, e o Loci se conecta a Discord, Slack, iMessage, Telegram, WhatsApp e outros.',
-        'Documentado no site do Loci (consultado em 8 de novembro de 2026): uma interface de agentes para Mac com ferramentas MCP e um endpoint local compatível com OpenAI, para que agentes de programação como Claude Code, Codex e Cursor enviem tarefas aos modelos locais do Loci. Exige Apple silicon e macOS 26.2 ou posterior.',
+        'Segundo a Loci AI: Mac e Windows executam modelos bem maiores, o Loci tem um mecanismo de inferência próprio com ganhos de velocidade de até 7× em relação ao llama.cpp em certos modelos, seu arcabouço de agentes acrescenta pesquisa na web, ferramentas de arquivos, modelos de imagem e vídeo e controle de navegador, e o Loci se conecta a Discord, Slack, iMessage, Telegram, WhatsApp e outros (a página de mensagens do Loci descreve essas conexões como em breve e oferece uma lista de espera em 23 de dezembro de 2026).',
+        'Documentado no site do Loci (lido em 23 de dezembro de 2026): uma interface de agentes para Mac com ferramentas MCP e um endpoint local compatível com OpenAI, para que agentes de programação como Claude Code, Codex e Cursor enviem tarefas aos modelos locais do Loci. Exige Apple silicon e macOS 26.2 ou posterior.',
+        'Situação nas lojas, lida em 23 de dezembro de 2026: o Google Play mostra uma atualização de 21 de dezembro de 2026; o app para iOS está na versão 1.3.45 e o da Mac App Store na 2.1.9, ambas lançadas em 25 de novembro de 2026. Segundo a [página Sobre](https://askloci.ai/about/) do Loci, os apps para Mac e Windows estão em beta.',
         'O registro datado de primeira mão da PromptQuorum é o [teste prático de 11 de novembro de 2026](/pt/power-local-llm/loci-ai-hands-on-test) (app para Mac, link com um celular Android, servidor MCP); a versão para Windows, os apps para iPhone e iPad, o mecanismo de inferência, os recursos de agentes, as integrações de mensagens e a linha completa de modelos não foram testados.',
         'Não é ideal para quem precisa de conhecimento da web em tempo real offline, controle profundo de GGUF/quantização ou pilhas de voz totalmente documentadas.',
       ],
@@ -3003,11 +3207,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       id: 'what-is-loci',
       title: 'O Que é Loci',
       content: [
-        'O Loci é um assistente de IA voltado ao consumidor, que roda no dispositivo e está disponível para iPhone (iOS 18.0+), iPad (iPadOS 18.0+), Android, Mac e Windows; a página da App Store lista também o visionOS 2.0+. Criado pela Loci AI, Inc., o app é gratuito, sem assinatura, sem anúncios e sem exigência de conta, segundo a Loci AI. A página do iOS na App Store mostra a versão 1.3.40 como lançada em 5 de novembro de 2026, e uma [página separada na Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) mostra a versão 2.0.0, lançada em 29 de outubro de 2026 (macOS 26.2 ou posterior), o que indica que o app é atualizado com frequência; a [página de download para Windows](https://askloci.ai/windows/) marca a versão para Windows como beta. Os termos do desenvolvedor estão na [política de privacidade](https://askloci.ai/privacy/).',
-        'Arquitetura de modelo: Loci pode usar "modelo de fundação integrado do Apple ou baixar de 10+ modelos open-source curados, incluindo Gemma, Qwen, Llama e Phi — todos funcionando localmente em seu dispositivo." Isso significa que a inferência acontece no dispositivo após a configuração, não na nuvem.',
-        'Posicionamento de privacidade: A afirmação oficial é "O chat é processado em seu dispositivo e não é enviado. Não há conta, sem cópia no servidor de suas conversas e nenhum treinamento com suas palavras." Segundo o site, as consultas de pesquisa vão diretamente para provedores terceiros quando você usa a pesquisa web. O rótulo de privacidade da App Store, lido pela PromptQuorum em 23 de outubro de 2026, é mais detalhado do que essa afirmação: em "Dados Vinculados a Você", ele lista Localização, Identificadores, Dados de Uso e Diagnósticos, com finalidades que incluem análise, funcionalidade do app e "publicidade ou marketing do desenvolvedor". O rótulo é autodeclarado pelo desenvolvedor. Uma versão anterior desta revisão descrevia os dados como não vinculados à sua identidade; o rótulo agora indica o contrário.',
-        'Recursos opcionais incluem análise de foto, modo de voz, integração de calendário/lembretes e pesquisa web via DuckDuckGo. A ressalva: pesquisa web e entrada de voz do Windows requerem uma conexão com a internet, o que altera a história "offline" se usada.',
-        'Apps de mensagens (segundo a Loci AI): em novembro de 2026, Michael Waldman informou à PromptQuorum que o Loci se conecta a Discord, Slack, iMessage, Telegram, WhatsApp e outros, com o processamento do modelo e dos agentes rodando no seu próprio Mac, enquanto as solicitações web e as mensagens continuam passando pelos sites e serviços de mensagens que você usa.',
+        'O Loci é um assistente de IA voltado ao consumidor, que roda no dispositivo e está disponível para iPhone (iOS 18.0+), iPad (iPadOS 18.0+), Android, Mac e Windows; a página da App Store lista também o visionOS 2.0+. Criado pela Loci AI, Inc., o app é gratuito, sem assinatura, sem anúncios e sem exigência de conta, segundo a Loci AI. A PromptQuorum leu as páginas das lojas em 23 de dezembro de 2026: a página do iOS na App Store ("Loci: Unlimited, Private AI") mostra a versão 1.3.45, lançada em 25 de novembro de 2026; uma [página separada na Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) ("Private & Local AI: Loci") mostra a versão 2.1.9, também lançada em 25 de novembro de 2026 (macOS 26.2 ou posterior); e a [página do Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) ("Loci - Private, Offline AI") mostra uma atualização de 21 de dezembro de 2026. A [página de download para Windows](https://askloci.ai/windows/) marca a versão para Windows como beta, e a [página Sobre](https://askloci.ai/about/) do Loci chama os apps para Mac e Windows de beta. As lojas também mostram mais de 100 mil downloads e nota 4,8 em 10,7 mil avaliações no Google Play, e nota 4,9 em 247 avaliações na App Store dos EUA; esses números mudam todos os dias. Os termos do desenvolvedor estão na [política de privacidade](https://askloci.ai/privacy/).',
+        'Arquitetura de modelo: o site do Loci cita Gemma, Qwen, Llama e Phi entre os modelos para download, e a descrição da página do iOS cita Gemma 4, Qwen 3.5 e Llama e diz que o Loci só oferece modelos que o seu celular consegue de fato executar. Após a configuração, a inferência acontece no dispositivo, não na nuvem. O site e as descrições das lojas que a PromptQuorum leu em 23 de dezembro de 2026 não mencionam mais o modelo de fundação do sistema da Apple; confira no app se o seu dispositivo o oferece.',
+        'Posicionamento de privacidade: a afirmação oficial no site do Loci (lido em 23 de dezembro de 2026) é, em resumo, que o chat local é processado no seu dispositivo e não é enviado; não há conta, cópia das conversas em servidor nem treinamento com as suas palavras. Os termos do desenvolvedor estão na [política de privacidade](https://askloci.ai/privacy/) (datada de 13 de dezembro de 2026), que diz que uma pesquisa web envia uma consulta derivada da sua pergunta e do contexto relevante diretamente ao provedor de busca. O rótulo de privacidade da App Store dos EUA, lido pela PromptQuorum em 23 de dezembro de 2026, é mais detalhado do que essa afirmação: em "Dados Vinculados a Você", ele lista localização aproximada, ID de usuário, ID de dispositivo, interação com o produto e dados de falhas, desempenho e outros diagnósticos, com finalidades de publicidade ou marketing, análise e funcionalidade do app. O rótulo é autodeclarado pelo desenvolvedor.',
+        'Detalhes da política de privacidade (datada de 13 de dezembro de 2026, lida em 23 de dezembro de 2026): com um modelo no dispositivo, perguntas, respostas, histórico de chat, anexos, memórias e instruções personalizadas ficam no seu dispositivo, a menos que você use um recurso que os compartilhe. Segundo a política, o compartilhamento de diagnósticos vem ativado por padrão na maioria das versões e pode ser desativado, o que também interrompe a medição de anúncios no app; na versão da Microsoft Store ele fica desativado até você ativá-lo. As versões para Android e da App Store usam o Google Analytics for Firebase para medir anúncios, com IDs de publicidade e personalização de anúncios desativados e sem conteúdo de chat. Entre os provedores citados estão PostHog (análise), Supabase (armazenamento), Vercel (hospedagem), Cloudflare (Loci Link) e Google Cloud (assistentes conectados). A Loci AI diz excluir diagnósticos após 12 meses e feedback após 90 dias, armazenar dados nos Estados Unidos e oferecer o Loci apenas a pessoas com 16 anos ou mais. A seção "Segurança dos dados" do Google Play diz que o app pode compartilhar localização, atividade no app e IDs de dispositivo ou outros com terceiros; essas declarações são do próprio desenvolvedor.',
+        'Recursos opcionais incluem análise de foto, modo de voz e ditado, integração de calendário/lembretes e pesquisa web; segundo a política de privacidade, o Loci pode acessar Bing, DuckDuckGo, Exa, Google, Mojeek e Wikipédia, entre outros. A ressalva: a pesquisa web requer conexão com a internet e, segundo a política de privacidade, no Android e no Windows o serviço de voz do sistema pode processar o áudio online conforme as suas configurações, o que altera a história "offline" se usados.',
+        'Apps de mensagens (segundo a Loci AI): em novembro de 2026, Michael Waldman informou à PromptQuorum que o Loci se conecta a Discord, Slack, iMessage, Telegram, WhatsApp e outros, com o processamento do modelo e dos agentes rodando no seu próprio Mac, enquanto as solicitações web e as mensagens continuam passando pelos sites e serviços de mensagens que você usa. A [página de mensagens](https://askloci.ai/chat/) do Loci (lida em 23 de dezembro de 2026) diz que o Loci chegará em breve a iMessage, Discord, Slack, Telegram, WhatsApp e outros e oferece uma lista de espera; por isso a disponibilidade não está confirmada.',
         'Interface de agentes no Mac (documentada pela Loci AI): a [página de agentes do Loci](https://askloci.ai/agents) diz que agentes de programação (ela cita Claude Code, Codex, Cursor, Gemini CLI, Antigravity e Copilot CLI) podem chamar o Loci por meio de ferramentas MCP e de um endpoint local compatível com OpenAI, de modo que tarefas selecionadas rodem em um modelo local no seu Mac. A página lista como requisitos Apple silicon, macOS 26.2 ou posterior e 8 GB de memória, diz que algumas ferramentas exigem o Loci 0.1.28 ou posterior, oferece aos Macs Intel apenas a versão da App Store sem a interface de agentes e lista o Windows como "mais tarde". Ela também afirma que as entradas das ferramentas e os resultados devolvidos entram na conversa do seu agente de programação e seguem as políticas de dados desse serviço. A PromptQuorum leu a página, mas não testou a interface.',
         'Recursos segundo o site (declaração do criador): o [site do Loci](https://askloci.ai) também descreve uma biblioteca de documentos para fazer perguntas sobre seus arquivos, notas de reunião locais (transcrição e resumos de pontos principais, decisões e próximos passos), ditado local, ajuda para escrever e descrição de imagens, além do pareamento criptografado entre seus próprios dispositivos para o Loci Link. A PromptQuorum não testou esses recursos.',
       ],
@@ -3019,14 +3224,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         'Loci oferece dois possíveis caminhos para IA no dispositivo:',
       ],
       items: [
-        '**Modelo de fundação do sistema Apple** — em dispositivos Apple suportados (iPhone, iPad, Mac com versões recentes de iOS/macOS), Loci pode usar um modelo de fundação no dispositivo integrado fornecido pela Apple. Este caminho não requer download de modelo, fricção mínima de configuração e é o mais simples em plataformas Apple.',
+        '**Modelo de fundação do sistema Apple (não confirmado)** — o Loci já descreveu o uso do modelo de fundação no dispositivo da Apple em iPhone, iPad e Mac compatíveis, mas a PromptQuorum não encontrou nenhuma menção a ele no site nem nas descrições das lojas do Loci em 23 de dezembro de 2026. Se o seu dispositivo o oferece, não há download de modelo; confira no app.',
         '**Modelos de pesos abertos para download** — o Loci recomenda o modelo que melhor se adapta ao seu hardware na primeira configuração, e você pode baixar outros depois (Gemma, Qwen, Llama, Phi). A Loci AI cita o Gemma 4 E2B/E4B e o Qwen3.8 em sua linha atual (declaração do criador). Os arquivos de modelos do tamanho de um celular costumam ter de 1 a 5 GB. Após o download, a inferência roda no dispositivo; não é preciso internet para conversar. Novos modelos chegam continuamente, depois de verificados em hardware de celular.',
         '**Flexibilidade de ambiente de execução** — o Loci escolhe o melhor ambiente de inferência para cada modelo e dispositivo: llama.cpp para modelos GGUF e MLX da Apple para desempenho ideal em Apple silicon. Ou seja, a interface simples esconde um ajuste sofisticado: o app escolhe o caminho mais rápido para aquele modelo no seu hardware (medindo o tempo até o primeiro token e os tokens por segundo), em vez de obrigar o usuário a entender ambientes de execução.',
         '**Modelos para desktop (declaração do criador)** — a Loci AI afirma que Mac e Windows agora executam modelos bem maiores do que os celulares. O site cita o Intelligence Index v4.3.2 da [Artificial Analysis](https://artificialanalysis.ai) (14 de outubro de 2026): o Qwen3.8 27B rodando em um Mac marca 34, à frente do Claude Opus 4.6 (32) e do GPT-5.2 (30), valores que a Loci AI marca como estimados. A PromptQuorum não verificou esses números de forma independente, e a pontuação de um índice não prevê o desempenho de um modelo nas suas próprias tarefas.',
         '**Mecanismo de inferência e arcabouço de agentes (segundo a Loci AI)** — a Loci AI diz ter criado o próprio Loci Inference Engine e relata ganhos de velocidade de até 7× em relação ao llama.cpp em certos modelos. Também diz que seu arcabouço de agentes combina modelos locais com recuperação de dados da web e um agente de pesquisa, chamada de ferramentas e programação (criar e editar arquivos, trabalhar com pastas), modelos de imagem e vídeo e controle local de várias instâncias separadas de navegador ao mesmo tempo. "Até 7×" é o melhor resultado que a Loci AI relata, em certos modelos.',
       ],
       note:
-        'Os limites exatos de dispositivo/SO que definem quais plataformas recebem o modelo de fundação da Apple e quais precisam baixar um modelo não são documentados publicamente. Presuma que o suporte varia conforme dispositivo, versão do SO, versão do app, armazenamento e região — não espere comportamento idêntico em todos os seus dispositivos. Última verificação no site do Loci e nas páginas da App Store em 2026-11-08.',
+        'Os limites exatos de dispositivo/SO que definem quais plataformas recebem o modelo de fundação da Apple e quais precisam baixar um modelo não são documentados publicamente. Presuma que o suporte varia conforme dispositivo, versão do SO, versão do app, armazenamento e região — não espere comportamento idêntico em todos os seus dispositivos. A PromptQuorum leu o site do Loci e as páginas das lojas em 23 de dezembro de 2026.',
     },
     testingNotes: {
       id: 'testing-notes',
@@ -3051,7 +3256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           'Benefício': 'Privacidade',
           'O que significa no uso real': 'Segundo a Loci AI, o chat é processado no seu dispositivo (declaração do desenvolvedor).',
-          'Limitação / ressalva': 'Recursos opcionais (pesquisa web DuckDuckGo, entrada de voz do Windows) requerem conectividade e podem deixar rastros de dados.',
+          'Limitação / ressalva': 'Recursos opcionais (pesquisa web, serviços de voz online no Android e no Windows) requerem conectividade e podem deixar rastros de dados.',
         },
         {
           'Benefício': 'Compatível com offline após configuração',
@@ -3071,7 +3276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           'Benefício': 'Fricção de configuração mínima',
           'O que significa no uso real': 'Nenhuma seleção de arquivo GGUF, nenhum ajuste de quantização, nenhum cálculo de VRAM.',
-          'Limitação / ressalva': 'Escolha de modelo é curada e limitada (10+ modelos). Não pode importar seus próprios arquivos GGUF.',
+          'Limitação / ressalva': 'O Loci cita modelos Gemma, Qwen, Llama e Phi; a PromptQuorum não encontrou nenhuma página que descreva a importação de arquivos GGUF próprios (23 de dezembro de 2026).',
         },
         {
           'Benefício': 'Limite de desempenho do dispositivo é seu único limite',
@@ -3128,7 +3333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       rows: [
         {
           'Plataforma': 'iPhone',
-          'O que esperar': 'Loci funciona em iOS 18.0+. Pode usar modelo de fundação no dispositivo da Apple ou baixar um modelo compacto de pesos abertos (Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB). Chat, análise de foto, modo de voz e integração de calendário disponíveis.',
+          'O que esperar': 'Loci funciona em iOS 18.0+. Baixa um modelo compacto de pesos abertos (Gemma 4 E4B, Llama 3.2 3B, ~2–4 GB); o modelo de fundação da Apple não está confirmado (veja "Como a IA Local Funciona em Loci"). Chat, análise de foto, modo de voz e integração de calendário disponíveis. A página da App Store é gratuita e oferece a interface em inglês, alemão e espanhol (lojas dos EUA, da Alemanha, do Japão e da Coreia; lido em 23 de dezembro de 2026).',
           'Observação importante': 'Requisito iOS 18+ exclui iPhone X, iPhone 8 e anteriores. Limites exatos de dispositivo/chip para suporte de modelo de fundação Apple não são documentados publicamente.',
         },
         {
@@ -3138,17 +3343,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           'Plataforma': 'Android',
-          'O que esperar': 'Disponível no Google Play. Pode baixar modelos de pesos abertos (Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, ~2–5 GB). Sem modelo de sistema integrado equivalente ao modelo de fundação da Apple.',
+          'O que esperar': 'Disponível no Google Play. Pode baixar modelos de pesos abertos (Gemma 4 E4B, Qwen, Llama 3.2 3B, Phi-4, ~2–5 GB). Sem modelo de sistema integrado equivalente ao modelo de fundação da Apple. A página do Google Play ("Loci - Private, Offline AI") mostra uma atualização de 21 de dezembro de 2026, mais de 100 mil downloads e nota 4,8 em 10,7 mil avaliações (lido em 23 de dezembro de 2026).',
           'Observação importante': 'Desempenho varia amplamente entre dispositivos Android devido a fragmentação de chipset, RAM e versão de SO. Telefones de ponta (série Snapdragon 8, 8+ GB RAM) lidam melhor com modelos.',
         },
         {
           'Plataforma': 'Mac',
-          'O que esperar': 'Download em [askloci.ai](https://askloci.ai) ou na [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) (versão 2.0.0, 29 de outubro de 2026, macOS 26.2 ou posterior). Pode usar o modelo de fundação da Apple no dispositivo, baixar modelos de pesos abertos ou se conectar ao Ollama no mesmo Mac para acessar uma biblioteca maior. A Loci AI documenta uma interface de agentes para agentes de programação no Mac.',
-          'Observação importante': 'A interface de agentes lista Apple silicon, macOS 26.2 ou posterior e 8 GB de memória; os Macs Intel recebem a versão da App Store sem ela. O suporte de modelo de fundação específico do Mac não é documentado. Usuários avançados podem rodar o Ollama localmente e conectar modelos ao Loci para ampliar o acesso a modelos.',
+          'O que esperar': 'Download em [askloci.ai](https://askloci.ai) ou na [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) ("Private & Local AI: Loci", versão 2.1.9, 25 de novembro de 2026, macOS 26.2 ou posterior). O [cask do Homebrew](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) do fabricante lista a versão 2.3.4 para o download direto e exige Apple silicon (lido em 23 de dezembro de 2026). Baixa modelos de pesos abertos (o modelo de fundação da Apple não está confirmado). A Loci AI documenta uma interface de agentes para agentes de programação no Mac.',
+          'Observação importante': 'A interface de agentes lista Apple silicon, macOS 26.2 ou posterior e 8 GB de memória; os Macs Intel recebem a versão da App Store sem ela, e segundo a página de agentes a versão da App Store não tem API para agentes. O suporte de modelo de fundação específico do Mac não é documentado.',
         },
         {
           'Plataforma': 'Windows',
-          'O que esperar': 'Download em [askloci.ai](https://askloci.ai/windows/); a página marca a versão como beta e oferece instaladores x64 e ARM64. Pode baixar modelos de pesos abertos (mesmas famílias do Android: Gemma, Qwen, Llama, Phi). A entrada de voz exige conexão com a internet (diferente das outras plataformas). A página de agentes do Loci lista a interface de agentes para Windows como "mais tarde".',
+          'O que esperar': 'Download em [askloci.ai](https://askloci.ai/windows/); a página marca a versão como beta e oferece instaladores x64 e ARM64. Pode baixar modelos de pesos abertos (mesmas famílias do Android: Gemma, Qwen, Llama, Phi). Segundo o site do Loci, a entrada de voz no Windows é online; segundo a política de privacidade, o serviço de voz do Windows pode processar o áudio online conforme as suas configurações, e a versão da Microsoft Store mantém o compartilhamento de diagnósticos desativado até você ativá-lo. A página de agentes do Loci lista a interface de agentes para Windows como "mais tarde".',
           'Observação importante': 'Suporte do Windows é o menos documentado das cinco plataformas. Desempenho depende de GPU/CPU; requer espaço em disco suficiente para armazenamento de modelo (~2–5 GB).',
         },
       ],
@@ -3163,9 +3368,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'App': 'Loci',
           'Melhor para': 'Chat privado multiplataforma com baixa fricção',
           'Nível de configuração': 'Mínimo (baixar, conversar)',
-          'Flexibilidade de modelo': 'Biblioteca curada (~10 modelos); não pode importar GGUF',
+          'Flexibilidade de modelo': 'Famílias Gemma, Qwen, Llama e Phi; sem página de importação de GGUF (lido em 23 de dezembro de 2026)',
           'Foco de plataforma': 'iPhone/iPad/Android/Mac/Windows (5 plataformas)',
-          'Limitação chave': 'Escolha de modelo é limitada; sem importação de GGUF; modelos pequenos mostram limitações de qualidade em tópicos nuançados',
+          'Limitação chave': 'Escolha limitada às famílias citadas pelo Loci; a PromptQuorum não encontrou importação de GGUF; modelos pequenos mostram limitações de qualidade em tópicos nuançados',
         },
         {
           'App': 'Private LLM',
@@ -3191,6 +3396,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Foco de plataforma': 'Android-primeiro (iOS, macOS também suportados)',
           'Limitação chave': 'Mais experimental/técnico; não é uma substituição direta de Loci',
         },
+        {
+          'App': 'Ollama / LM Studio',
+          'Melhor para': 'Escolher e executar seus próprios modelos em um computador',
+          'Nível de configuração': 'Médio (você escolhe e gerencia os modelos)',
+          'Flexibilidade de modelo': 'Você escolhe modelos e motores; o LM Studio cita MLX e llama.cpp',
+          'Foco de plataforma': 'Ollama: downloads para macOS, Linux e Windows. LM Studio: download para Windows e "Bionic for iOS" na página inicial',
+          'Limitação chave': 'Ambos documentam endpoints compatíveis com OpenAI (Ollama, LM Studio); o Loci documenta um só, para o download direto do Mac',
+        },
+        {
+          'App': '[Locally AI](/pt/power-local-llm/locally-ai-review)',
+          'Melhor para': 'Chat offline gratuito no iPhone e no iPad com Apple MLX',
+          'Nível de configuração': 'Baixo (sem login, download de modelo)',
+          'Flexibilidade de modelo': 'Llama, Gemma, Qwen, DeepSeek e mais (página da App Store)',
+          'Foco de plataforma': 'iPhone/iPad (Element Labs Inc, versão 1.67.0, 4 de novembro de 2026)',
+          'Limitação chave': 'Apenas dispositivos Apple; a página lista dez idiomas de interface, incluindo português, japonês e coreano, contra inglês, alemão e espanhol no Loci',
+        },
       ],
     },
     whoShouldUse: {
@@ -3211,11 +3432,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       id: 'who-should-not-use',
       title: 'Quem Não Deveria Usar Loci',
       items: [
-        '**Usuário que espera raciocínio de ponta em um celular ou integração web em tempo real.** Modelos do tamanho de um celular enfrentam um teto de parâmetros que os maiores modelos de nuvem superam, mesmo com o gerenciamento de contexto do Loci. A Loci AI afirma que Mac e Windows agora executam modelos bem maiores (declaração do criador, não testada pela PromptQuorum); para análises de alto risco, raciocínio complexo em várias etapas, geração de código ou busca na web em tempo real, confira antes essa afirmação nas suas próprias tarefas. Na nossa avaliação, o Loci se encaixa bem em tarefas de assistente pessoal, rascunhos e raciocínio dentro do seu escopo de projeto.',
-        '**Usuário precisando de conhecimento web ao vivo offline.** Loci tem pesquisa web DuckDuckGo opcional, mas requer internet. Os modelos locais não têm conceito de "hoje" ou eventos atuais.',
+        '**Usuário que espera raciocínio de ponta em um celular ou integração web em tempo real.** Modelos do tamanho de um celular enfrentam um teto de parâmetros que os maiores modelos de nuvem superam, mesmo com o gerenciamento de contexto do Loci. A Loci AI afirma que Mac e Windows agora executam modelos bem maiores (declaração do criador, não testada pela PromptQuorum); para análises de alto risco, raciocínio complexo em várias etapas, geração de código ou busca na web em tempo real, confira antes essa afirmação nas suas próprias tarefas. Segundo a avaliação da PromptQuorum, o Loci se encaixa bem em tarefas de assistente pessoal, rascunhos e raciocínio dentro do seu escopo de projeto.',
+        '**Usuário precisando de conhecimento web ao vivo offline.** Loci tem pesquisa web opcional, mas requer internet. Os modelos locais não têm conceito de "hoje" ou eventos atuais.',
         '**Desenvolvedor querendo controle abrangente de modelo/inferência.** Se você precisa avaliar diferentes quantizações, comparar velocidades token/segundo ou ajustar parâmetros de amostragem, Private LLM ou PocketPal AI oferecem mais profundidade.',
-        '**Usuário construindo um assistente de voz offline completo.** Loci tem um recurso "modo de voz", mas a implementação (se ASR/TTS local ou APIs do sistema Apple) não é documentada publicamente, e a PromptQuorum não a testou. Para uma pilha de voz offline totalmente originada, veja [Construir um Assistente de Voz Local em Seu Telefone](/pt/power-local-llm/voice-assistant-local-mobile-offline) para o pipeline Whisper + LLM + TTS recomendado.',
-        '**Usuário lidando com informações altamente sensíveis.** Antes de usar Loci para trabalho privado/confidencial, revise a política de privacidade atual e rótulo de nutrição de privacidade na App Store. O rótulo da App Store lista Localização, Identificadores, Dados de Uso e Diagnósticos como dados vinculados a você, com publicidade/marketing e análise entre as finalidades; por isso, leia a política completa primeiro.',
+        '**Usuário construindo um assistente de voz offline completo.** Segundo a política de privacidade do Loci, o Loci pode transcrever voz no dispositivo, e no Android e no Windows o serviço de voz do sistema pode processar o áudio online conforme as suas configurações. A PromptQuorum não testou a voz em iPhone, iPad, Android nem Windows. Para uma pilha de voz offline totalmente originada, veja [Construir um Assistente de Voz Local em Seu Telefone](/pt/power-local-llm/voice-assistant-local-mobile-offline) para o pipeline Whisper + LLM + TTS recomendado.',
+        '**Usuário lidando com informações altamente sensíveis.** Antes de usar Loci para trabalho privado/confidencial, revise a política de privacidade atual e rótulo de nutrição de privacidade na App Store. O rótulo da App Store dos EUA lista localização aproximada, identificadores, interação com o produto e diagnósticos como dados vinculados a você, com publicidade ou marketing e análise entre as finalidades; por isso, leia a política completa primeiro.',
       ],
     },
     faq: {
@@ -3224,27 +3445,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       faqs: [
         {
           q: 'Loci inclui um modelo de IA automaticamente?',
-          a: 'Nem sempre. Em dispositivos Apple suportados (iPhone, iPad, Mac), Loci pode usar o modelo de fundação no dispositivo da Apple sem etapa extra. Em Android e Windows, ou se o modelo do sistema Apple não estiver disponível em seu dispositivo, você deve baixar um modelo na primeira vez que conversa (Gemma, Qwen, Llama ou Phi — cerca de 2–4 GB dependendo do modelo). Após o download único, o modelo permanece em seu dispositivo.',
+          a: 'Nem sempre. Conte com baixar um modelo na primeira vez que conversar. As páginas atuais do Loci não mencionam mais o modelo de fundação do sistema da Apple em iPhone, iPad e Mac (lido em 23 de dezembro de 2026); por isso, confira no app se o seu dispositivo o oferece. No Android e no Windows é preciso baixar um modelo (Gemma, Qwen, Llama ou Phi — cerca de 2–4 GB dependendo do modelo). Após o download único, o modelo permanece em seu dispositivo.',
         },
         {
           q: 'Loci é completamente privado?',
-          a: 'A afirmação oficial de Loci é que "O chat é processado em seu dispositivo e não é enviado." No entanto: (1) recursos opcionais como pesquisa web DuckDuckGo e entrada de voz do Windows requerem internet e podem criar rastros de dados; (2) o rótulo de privacidade da App Store lista Localização, Identificadores, Dados de Uso e Diagnósticos como "Dados Vinculados a Você", com análise, funcionalidade do app e publicidade ou marketing do desenvolvedor entre as finalidades declaradas (autodeclarado pelo desenvolvedor); (3) atualizações de app e downloads de modelo requerem internet; (4) quando um agente de programação ou um assistente conectado usa o Loci, as entradas e os resultados entram na conversa desse serviço e seguem a política de dados dele, e a política de privacidade (atualizada em 5 de novembro de 2026) diz que, para assistentes conectados no Mac, os resultados passam por um serviço de conexão que os mantém por no máximo uma hora, e que o compartilhamento de diagnósticos vem ativado por padrão na maioria das versões, a menos que você o desative. Para a máxima segurança em relação à privacidade, verifique a política de privacidade atual e desabilite recursos online opcionais se a privacidade for crítica.',
+          a: 'A afirmação oficial de Loci é, em resumo, que o chat local é processado no seu dispositivo e não é enviado. No entanto: (1) recursos opcionais como a pesquisa web e os serviços de voz online no Android e no Windows requerem internet e podem criar rastros de dados; (2) o rótulo de privacidade da App Store dos EUA lista localização aproximada, identificadores, interação com o produto e diagnósticos como "Dados Vinculados a Você", com análise, funcionalidade do app e publicidade ou marketing entre as finalidades declaradas (autodeclarado pelo desenvolvedor); (3) atualizações de app e downloads de modelo requerem internet; (4) quando um agente de programação ou um assistente conectado usa o Loci, as entradas e os resultados entram na conversa desse serviço e seguem a política de dados dele, e a política de privacidade (datada de 13 de dezembro de 2026) diz que, para assistentes conectados no Mac, os resultados passam por um serviço de conexão que os mantém por no máximo uma hora, e que o compartilhamento de diagnósticos vem ativado por padrão na maioria das versões, a menos que você o desative. Para a máxima segurança em relação à privacidade, verifique a política de privacidade atual e desabilite recursos online opcionais se a privacidade for crítica.',
+        },
+        {
+          q: 'O Loci AI é seguro?',
+          a: 'A PromptQuorum não auditou o Loci e não encontrou nenhuma avaliação de segurança independente (busca em 23 de dezembro de 2026). Segundo a política de privacidade (13 de dezembro de 2026), os chats com um modelo no dispositivo ficam no seu dispositivo, e o compartilhamento de diagnósticos vem ativado por padrão na maioria das versões, mas pode ser desativado. O rótulo da App Store dos EUA lista identificadores e diagnósticos vinculados a você. Leia ambos antes de inserir conteúdo sensível.',
         },
         {
           q: 'Posso usar Loci sem WiFi?',
-          a: 'Sim, para conversar, segundo a Loci AI: depois que o app e um modelo estão instalados, a inferência no dispositivo não precisa de conexão com a internet. Nas notas móveis de agosto da PromptQuorum, o chat permaneceu responsivo em modo avião (uma impressão; dispositivo e versões não foram registrados). No entanto, pesquisa web, entrada de voz do Windows, downloads de modelo, atualizações de app e qualquer recurso conectado à nuvem requerem internet. Se você habilitar pesquisa web DuckDuckGo e usá-la, esse recurso precisará de conectividade.',
+          a: 'Sim, para conversar, segundo a Loci AI: depois que o app e um modelo estão instalados, a inferência no dispositivo não precisa de conexão com a internet. Nas notas móveis de agosto da PromptQuorum, o chat permaneceu responsivo em modo avião (uma impressão; dispositivo e versões não foram registrados). No entanto, a pesquisa web, os serviços de voz online no Android e no Windows, os downloads de modelo, atualizações de app e qualquer recurso conectado à nuvem requerem internet. Se você habilitar a pesquisa web e usá-la, esse recurso precisará de conectividade.',
         },
         {
           q: 'Loci funciona em telefones antigos?',
-          a: 'iOS: Loci requer iOS 18.0+, o que exclui iPhone X, iPhone 8 e anteriores. Android: Loci funciona na maioria dos telefones Android modernos (versão mínima exata do SO não especificada pelo desenvolvedor), mas o desempenho depende da RAM disponível e do modelo selecionado. Mac: requer versão recente do macOS suportando o modelo de fundação do sistema. Windows: geralmente funciona em máquinas Windows 10/11 modernas com espaço em disco suficiente para um modelo.',
+          a: 'iOS: Loci requer iOS 18.0+, o que exclui iPhone X, iPhone 8 e anteriores. Android: Loci funciona na maioria dos telefones Android modernos (versão mínima exata do SO não especificada pelo desenvolvedor), mas o desempenho depende da RAM disponível e do modelo selecionado. Mac: a página da Mac App Store exige macOS 26.2 ou posterior, e o cask do Homebrew do download direto exige Apple silicon e macOS 26 (Tahoe). Windows: geralmente funciona em máquinas Windows 10/11 modernas com espaço em disco suficiente para um modelo.',
         },
         {
           q: 'Posso importar meus próprios modelos (arquivos GGUF) em Loci?',
-          a: 'Não. Loci o limita à sua biblioteca curada de ~10 modelos (Gemma, Qwen, Llama, Phi, etc.). Se você quiser importar arquivos GGUF personalizados de Hugging Face ou outro lugar, Private LLM ou PocketPal AI são escolhas melhores.',
+          a: 'A PromptQuorum não encontrou em askloci.ai nenhuma página que descreva a importação de arquivos GGUF próprios em 23 de dezembro de 2026; as páginas do Loci citam modelos Gemma, Qwen, Llama e Phi. Se você quiser importar arquivos GGUF personalizados de Hugging Face ou outro lugar, compare PocketPal AI e Private LLM na tabela acima.',
         },
         {
           q: 'Qual é a diferença entre Loci e Private LLM?',
-          a: 'Loci: gratuito, 5 plataformas (iPhone/iPad/Android/Mac/Windows), biblioteca curada ~10 modelos, configuração mínima. Private LLM: iPhone/iPad/Mac (outras plataformas na página da loja), compra única, 140+ modelos, mais quantização/flexibilidade, mais configuração. Private LLM é para usuários que desejam controle máximo de modelo em dispositivos Apple; Loci é para usuários que desejam simplicidade em plataformas.',
+          a: 'Loci: gratuito, 5 plataformas (iPhone/iPad/Android/Mac/Windows), uma lista de modelos entre os quais o Loci escolhe (Gemma, Qwen, Llama, Phi), configuração mínima. Private LLM: iPhone/iPad/Mac (outras plataformas na página da loja), compra única, 140+ modelos, mais quantização/flexibilidade, mais configuração. Private LLM é para usuários que desejam controle máximo de modelo em dispositivos Apple; Loci é para usuários que desejam simplicidade em plataformas.',
         },
         {
           q: 'Loci pode substituir ChatGPT ou Claude?',
@@ -3256,7 +3481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'O Loci tem uma API?',
-          a: 'No Mac, sim. A página de agentes do Loci documenta uma interface de agentes com ferramentas MCP e um endpoint local compatível com OpenAI, para que agentes de programação como Claude Code e Codex enviem tarefas selecionadas aos modelos locais do Loci; ela lista Apple silicon e macOS 26.2 ou posterior, e o Windows como "mais tarde". Os apps móveis e a versão para Windows não documentam nenhuma API pública. A Loci AI também diz que o Loci se conecta a apps de mensagens como iMessage, Telegram, Discord, Slack e WhatsApp. Se você precisa hoje de um endpoint local compatível com OpenAI em qualquer plataforma, o Ollama e o LM Studio oferecem um.',
+          a: 'No Mac, sim. A página de agentes do Loci documenta uma interface de agentes com ferramentas MCP e um endpoint local compatível com OpenAI, para que agentes de programação como Claude Code e Codex enviem tarefas selecionadas aos modelos locais do Loci; ela lista Apple silicon e macOS 26.2 ou posterior, e o Windows como "mais tarde". Os apps móveis e a versão para Windows não documentam nenhuma API pública. A Loci AI também diz que o Loci se conecta a apps de mensagens como iMessage, Telegram, Discord, Slack e WhatsApp. A página de mensagens do Loci (lida em 23 de dezembro de 2026) descreve essas conexões como em breve, com lista de espera, e segundo a página de agentes a versão da App Store não tem API para agentes. Se você precisa de um endpoint local compatível com OpenAI em outras plataformas, a documentação do [Ollama](https://docs.ollama.com/api/openai-compatibility) e a do [LM Studio](https://lmstudio.ai/docs/developer/openai-compat) citam endpoints compatíveis com OpenAI (lido em 23 de dezembro de 2026).',
         },
         {
           q: 'O que é o Loci Inference Engine?',
@@ -3264,7 +3489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         {
           q: 'O "Loci Private AI" é o mesmo que o Loci de askloci.ai?',
-          a: 'Sim. O app aparece na App Store como "Loci - Private, Local AI" e é da Loci AI, Inc.; o site é [askloci.ai](https://askloci.ai). Outros projetos sem relação também usam o nome Loci, por exemplo uma ferramenta de memória local para agentes de IA; por isso, confira o nome do desenvolvedor e o domínio antes de instalar.',
+          a: 'Sim. O app para iOS aparece na App Store como "Loci: Unlimited, Private AI", o do Mac como "Private & Local AI: Loci" e o do Android como "Loci - Private, Offline AI" (lido em 23 de dezembro de 2026); todos são da Loci AI, Inc., cujo site é [askloci.ai](https://askloci.ai). Outros projetos sem relação também usam o nome Loci, por exemplo uma ferramenta de memória local para agentes de IA; por isso, confira o nome do desenvolvedor e o domínio antes de instalar.',
         },
         {
           q: 'O Loci consegue responder perguntas sobre meus documentos ou transcrever reuniões?',
@@ -3286,26 +3511,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       id: 'verdict',
       title: 'Veredicto',
       content:
-        'O Loci é mais atraente se a sua prioridade é uma IA no dispositivo com pouca fricção, em vez de controle máximo sobre os modelos. Vários recursos se destacam: a seleção automática de modelo para o seu hardware; o Loci Link (pareamento desktop/celular para executar modelos potentes a partir do celular por meio de um Mac ou PC conectado); a memória global entre conversas e trocas de modelo; o gerenciamento térmico para sessões longas; e uma estabilidade que a Loci AI atribui ao seu tratamento de memória do SO. Nas notas móveis de agosto da PromptQuorum, o testador descreve como impressões que o download de um modelo compacto foi concluído sem problemas visíveis, que o chat offline permaneceu responsivo em modo avião e que, na experiência dele, o app travou menos do que os apps de IA local concorrentes; dispositivo e versões do SO e do app não foram registrados, então são impressões, não medições. A implementação do RAG web também é diferenciada: online, as respostas se apoiam em fontes ao vivo; offline, volta ao conhecimento local — e você controla esse comportamento nas configurações. Para quem quer chat privado offline sem a fricção técnica de gerenciar modelos, o Loci se encaixa bem na nossa avaliação. Para quem quer controle avançado de modelos e flexibilidade de quantização, Private LLM (Apple) e PocketPal AI oferecem mais profundidade; para usuários de Android que exploram opções experimentais no dispositivo, o Google AI Edge Gallery oferece mais descoberta de modelos. O que mudou desde agosto, segundo a Loci AI: o desktop como plataforma de primeira classe com modelos maiores, um resultado de benchmark para o Qwen3.8 27B em um Mac, o Loci Inference Engine (até 7× mais rápido que o llama.cpp em certos modelos), um arcabouço de agentes com pesquisa na web, chamada de ferramentas, modelos de imagem e vídeo e controle de navegador, e conexões com apps de mensagens. Uma interface de agentes para Mac que permite que agentes de programação usem os modelos locais do Loci também está documentada no site do Loci. A avaliação honesta: o testador achou o Loci simples de usar no celular; a estabilidade e a consistência entre plataformas se baseiam nas impressões dele e em afirmações da Loci AI, não em medições; os recursos de desktop e de agentes são descritos aqui como a Loci AI os apresenta, e os testes próprios da PromptQuorum cobriram o app para Mac e um link com um celular Android (11 de novembro) e, nas notas de agosto, o celular.',
+        'O Loci é mais atraente se a sua prioridade é uma IA no dispositivo com pouca fricção, em vez de controle máximo sobre os modelos. Vários recursos se destacam: a seleção automática de modelo para o seu hardware; o Loci Link (pareamento desktop/celular para executar modelos potentes a partir do celular por meio de um Mac ou PC conectado); a memória global entre conversas e trocas de modelo; o gerenciamento térmico para sessões longas; e uma estabilidade que a Loci AI atribui ao seu tratamento de memória do SO. Nas notas móveis de agosto da PromptQuorum, o testador descreve como impressões que o download de um modelo compacto foi concluído sem problemas visíveis, que o chat offline permaneceu responsivo em modo avião e que, na experiência dele, o app travou menos do que os apps de IA local concorrentes; dispositivo e versões do SO e do app não foram registrados, então são impressões, não medições. A implementação do RAG web também é diferenciada: online, as respostas se apoiam em fontes ao vivo; offline, volta ao conhecimento local — e você controla esse comportamento nas configurações. Para quem quer chat privado offline sem a fricção técnica de gerenciar modelos, o Loci se encaixa bem segundo a avaliação da PromptQuorum. Para quem quer controle avançado de modelos e flexibilidade de quantização, Private LLM (Apple) e PocketPal AI oferecem mais profundidade; para usuários de Android que exploram opções experimentais no dispositivo, o Google AI Edge Gallery oferece mais descoberta de modelos. O que mudou desde agosto, segundo a Loci AI: o desktop como plataforma de primeira classe com modelos maiores, um resultado de benchmark para o Qwen3.8 27B em um Mac, o Loci Inference Engine (até 7× mais rápido que o llama.cpp em certos modelos), um arcabouço de agentes com pesquisa na web, chamada de ferramentas, modelos de imagem e vídeo e controle de navegador, e conexões com apps de mensagens (que a página de mensagens do Loci descreve como em breve, com lista de espera). Uma interface de agentes para Mac que permite que agentes de programação usem os modelos locais do Loci também está documentada no site do Loci. Em resumo: o testador achou o Loci simples de usar no celular; a estabilidade e a consistência entre plataformas se baseiam nas impressões dele e em afirmações da Loci AI, não em medições; os recursos de desktop e de agentes são descritos aqui como a Loci AI os apresenta, e os testes próprios da PromptQuorum cobriram o app para Mac e um link com um celular Android (11 de novembro) e, nas notas de agosto, o celular.',
     },
     sources: {
       id: 'sources',
       title: 'Fontes',
       items: [
-        '[Site oficial do Loci](https://askloci.ai) — visão geral do produto, downloads por plataforma, FAQ sobre a escolha de modelos e a afirmação de benchmark citada acima (consultado em 23 de outubro de 2026).',
-        '[Página de agentes do Loci](https://askloci.ai/agents) — interface de agentes para Mac, agentes de programação compatíveis, requisitos e notas sobre o tratamento de dados (consultado em 8 de novembro de 2026).',
-        '[Página de mensagens do Loci](https://askloci.ai/chat/) — integrações com apps de mensagens (consultado em 8 de novembro de 2026).',
+        '[Site oficial do Loci](https://askloci.ai) — visão geral do produto, downloads por plataforma, FAQ sobre a escolha de modelos e a afirmação de benchmark citada acima (lido em 23 de dezembro de 2026).',
+        '[Página de agentes do Loci](https://askloci.ai/agents) — interface de agentes para Mac, agentes de programação compatíveis, requisitos e notas sobre o tratamento de dados (lido em 23 de dezembro de 2026).',
+        '[Página de mensagens do Loci](https://askloci.ai/chat/) — integrações com apps de mensagens, descritas como em breve com lista de espera (lido em 23 de dezembro de 2026).',
         '[Metodologia de velocidade do Loci](https://askloci.ai/speed/research/) — como as observações de velocidade do Loci são coletadas e o que elas não comprovam.',
-        '[Loci na Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — página do Mac, versão 2.0.0 (29 de outubro de 2026), macOS 26.2 ou posterior.',
+        '[Loci na Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — página do Mac, versão 2.1.9 (25 de novembro de 2026), macOS 26.2 ou posterior (lido em 23 de dezembro de 2026).',
         '[Página de download do Loci para Windows](https://askloci.ai/windows/) — indicação de beta, versões x64 e ARM64.',
-        '[Política de privacidade do Loci](https://askloci.ai/privacy/) — os termos de privacidade do desenvolvedor.',
-        '[Loci na App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — disponibilidade no iOS, histórico de versões (1.3.40, 5 de novembro de 2026), rótulo de privacidade, requisitos mínimos de SO.',
-        '[Loci no Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) — disponibilidade no Android.',
+        '[Política de privacidade do Loci](https://askloci.ai/privacy/) — os termos de privacidade do desenvolvedor (datada de 13 de dezembro de 2026, lida em 23 de dezembro de 2026).',
+        '[Loci na App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — disponibilidade no iOS, histórico de versões (1.3.45, 25 de novembro de 2026), rótulo de privacidade, requisitos mínimos de SO (lido em 23 de dezembro de 2026).',
+        '[Loci no Google Play](https://play.google.com/store/apps/details?id=app.lociai.loci) — disponibilidade no Android, data de atualização (21 de dezembro de 2026), downloads, nota e seção "Segurança dos dados" (lido em 23 de dezembro de 2026).',
         '[Artificial Analysis](https://artificialanalysis.ai) — editora do Intelligence Index citado pela Loci AI; a PromptQuorum não verificou as pontuações de forma independente.',
         '[Google AI Edge Gallery no GitHub](https://github.com/google-ai-edge/gallery) — lista de recursos, modelos compatíveis, disponibilidade multiplataforma.',
         '[Post de anúncio do Google AI Edge Gallery](https://developers.googleblog.com/google-ai-edge-gallery-now-with-audio-and-on-google-play/) — anúncio de 9 de setembro de 2025 sobre suporte a áudio e disponibilidade no Google Play.',
         '[Site oficial do Private LLM](https://privatellm.app/en) — preços, declarações de privacidade, integração com Atalhos, plataformas compatíveis.',
         '[Biblioteca de modelos do Private LLM](https://privatellm.app/models) — modelos disponíveis e formatos de quantização.',
+        '[Página Sobre do Loci](https://askloci.ai/about/) — editora, plataformas, status beta do Mac e do Windows (lido em 23 de dezembro de 2026).',
+        '[Cask do Homebrew do Loci](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) — versão e requisitos do download direto para Mac (lido em 23 de dezembro de 2026).',
+        '[Página de download do Ollama](https://ollama.com/download) e [compatibilidade do Ollama com OpenAI](https://docs.ollama.com/api/openai-compatibility) — plataformas e endpoint local compatível com OpenAI (lido em 23 de dezembro de 2026).',
+        '[LM Studio](https://lmstudio.ai) e [compatibilidade do LM Studio com OpenAI](https://lmstudio.ai/docs/developer/openai-compat) — motor, anúncio do app para iOS e endpoint local compatível com OpenAI (lido em 23 de dezembro de 2026).',
+        '[Locally AI na App Store](https://apps.apple.com/us/app/id6741426692) — versão, editora e idiomas do app (lido em 23 de dezembro de 2026).',
       ],
     },
     relatedReading: {
@@ -3318,6 +3548,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         '[Execute uma IA Local em Seu Tablet: iPad e Android (2026)](/pt/power-local-llm/run-ai-on-tablet-ipad-android) — guia focado em dispositivo para inferência no dispositivo e remota em tablets.',
         '[Melhores Modelos de IA Local para Mobile em 2026: Phi-4 Mini vs Gemma 4 vs SmolLM](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — companheiro de camada de modelo; benchmarks e trade-offs de qualidade em mobile.',
         '[Construir um Assistente de Voz Local em Seu Telefone: Whisper + IA Local (Sem Nuvem)](/pt/power-local-llm/voice-assistant-local-mobile-offline) — pipeline de voz offline completo (STT + LLM + TTS) com latência medida e dados de bateria.',
+        '[Locally AI Review: LLMs privados offline no iPhone, iPad e Mac](/pt/power-local-llm/locally-ai-review) — uma alternativa gratuita apenas para dispositivos Apple, que lista dez idiomas de app, incluindo português, japonês e coreano.',
+        '[Ollama vs LM Studio 2026: CLI vs GUI — Velocidade, API, Privacidade e Configuração](/pt/local-llms/ollama-vs-lm-studio) — os dois executores de modelos de desktop comparados.',
         '[Diretório de Software de IA Local 2026](/pt/directory) — diretório abrangente de app e ferramenta para todas as plataformas.',
       ],
     },
@@ -3327,8 +3559,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-08-22',
-    dateModified: '2026-11-18',
-    next_refresh_due: '2027-05-08',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/loci-ai-review-hero-zh.webp',
     title: 'Loci AI 评测（2026）：iPhone、Android、iPad、Mac 和 Windows 上的离线 AI',
@@ -3336,7 +3568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Loci（由 Loci AI, Inc. 开发）的设计目标是让本地 AI 感觉像一个常规助手，而不是一个模型管理项目。它可以在 iPhone、iPad、Android、Mac 和 Windows 上运行 AI，设置后可以离线工作，并将自己定位为云 AI 服务的隐私优先替代方案。应用会自动为硬件上的每个模型选择最佳推理运行时（llama.cpp 或 MLX），实现热管理以保持手机稳定，跨对话同步记忆，并可以连接到台式电脑以访问更强大的模型。实际问题不是本地推理是否可能——而是 Loci 是否能在不需要模型下载、存储占用和技术配置（手动选择 GGUF 文件、调整量化、计算 VRAM）的情况下为你提供足够的质量和控制，这些是更高级本地 LLM 工具的要求。',
     metaDescription:
-      'Loci AI 评测：iPhone、Android、iPad、Mac 和 Windows 上的免费私密 AI 应用。离线使用、隐私标签以及与 Private LLM 的比较。',
+      'Loci AI 安全吗?免费离线 AI 应用在 iPhone、Android、iPad、Mac、Windows 上的隐私政策、商店标签、版本信息与同类应用对比。',
     twitterDescription:
       'Loci AI 评测 2026：离线 AI，可在 iPhone、Android、iPad、Mac 和 Windows 上直接使用。隐私、定价、设置和与 Private LLM、Google AI Edge Gallery 的比较。',
     audience:
@@ -3361,7 +3593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android', 'Mac', 'Windows PC'],
     leadAnswerBlock:
-      '**如果您更看重省心的设备端 AI,而不是手动管理模型,Loci 最值得考虑。** 它可在 iPhone、iPad、Android、Mac 和 Windows 上运行,会自动选择适合您硬件的模型,并允许您之后下载其他模型。Loci AI 称 Gemma 4 E2B/E4B 是手机上可用的最强推理能力,并表示桌面端现已成为一等平台,Mac 和 Windows 可运行大得多的模型(这两项说法均为开发者自述,PromptQuorum 未测试;见“来自开发者”)。在 Mac 上,Loci 网站还介绍了一个智能体接口,可让 Claude Code 和 Codex 等编码智能体使用 Loci 的本地模型。高级用户还可以将手机与 Mac 或 PC 配对(Loci Link),从手机上使用这些模型。如果您想自行选择量化方式、导入模型或使用更大的模型库,应将其与 Private LLM 或 PocketPal AI 等技术性更强的替代方案进行比较。',
+      '**Loci 是一款免费应用,可在 iPhone、iPad、Android、Mac 和 Windows 上运行 AI,并自动选择适合您硬件的模型。据 Loci AI 称,设置后聊天可离线使用,网络搜索需要联网。输入敏感数据前,请先查看其隐私政策和商店标签。**',
     quickAnswerTop: {
       zh: {
         question: '我应该使用 Loci 来实现私密的离线 AI 吗?',
@@ -3371,10 +3603,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '免费,无订阅,支持 5 个平台(iPhone/iPad/Android/Mac/Windows)。',
           '据 Loci AI 称，下载应用和模型并完成设置后可离线使用（Mac 上的离线运行未经测试）。',
           '无需账户;据 Loci AI 称,聊天保留在设备上。App Store 标签将位置、标识符和使用数据列为与你关联的数据。',
-          '可选功能(通过 DuckDuckGo 的网络搜索、Windows 语音输入)需要联网。',
+          '可选功能(网络搜索、Android 和 Windows 上的在线语音服务)需要联网。',
           '质量和模型选择的灵活性不如 Private LLM 或 PocketPal AI。',
         ],
-        updatedDate: '2026-11-08',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -3400,12 +3632,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Loci 是由 Loci AI, Inc. 开发的免费设备端 AI 应用,支持 iPhone、iPad、Android、Mac 和 Windows。',
-          'Loci 会自动选择适合您硬件的模型,您之后可下载其他模型(Gemma、Qwen、Llama、Phi)。在 Apple 设备上,它还可在支持时使用 Apple 的系统基础模型。',
+          'Loci 会自动选择适合您硬件的模型,您之后可下载其他模型(Gemma、Qwen、Llama、Phi)。Loci 当前的页面已不再提到 Apple 的系统基础模型(读取于 2026 年 12 月 23 日);请在应用中确认您的设备是否提供。',
           '设置极简:无需 GGUF 文件,无需选择量化,下载即可聊天。Loci 会为您的硬件选择最佳运行时(llama.cpp 或 MLX)。',
           '隐私声明:对话保留在设备上;可选功能(网络 RAG、语音)需要联网。联网时网络 RAG 会以实时来源为回答提供依据,离线时则平稳回退到本地模型。',
           'Loci AI 所述的突出功能:Loci Link(桌面与手机配对以运行强大模型)、跨对话的全局记忆、温控管理、后台下载和抗崩溃能力。',
-          '据 Loci AI 称:Mac 和 Windows 可运行大得多的模型,Loci 拥有自研推理引擎,在某些模型上相比 llama.cpp 速度提升最高可达 7×,其智能体框架还增加了网络研究、文件工具、图像和视频模型以及浏览器控制,并且 Loci 可连接 Discord、Slack、iMessage、Telegram、WhatsApp 等。',
-          'Loci 网站已有文档说明(2026 年 11 月 8 日查阅):Mac 智能体接口,提供 MCP 工具和本地 OpenAI-compatible 端点,使 Claude Code、Codex 和 Cursor 等编码智能体可将任务发送给 Loci 的本地模型。需要 Apple silicon 和 macOS 26.2 或更高版本。',
+          '据 Loci AI 称:Mac 和 Windows 可运行大得多的模型,Loci 拥有自研推理引擎,在某些模型上相比 llama.cpp 速度提升最高可达 7×,其智能体框架还增加了网络研究、文件工具、图像和视频模型以及浏览器控制,并且 Loci 可连接 Discord、Slack、iMessage、Telegram、WhatsApp 等(Loci 的消息页面将这些连接描述为即将推出,并提供候补名单;读取于 2026 年 12 月 23 日)。',
+          'Loci 网站已有文档说明(读取于 2026 年 12 月 23 日):Mac 智能体接口,提供 MCP 工具和本地 OpenAI-compatible 端点,使 Claude Code、Codex 和 Cursor 等编码智能体可将任务发送给 Loci 的本地模型。需要 Apple silicon 和 macOS 26.2 或更高版本。',
+          '商店状态(读取于 2026 年 12 月 23 日):Google Play 显示 2026 年 12 月 21 日的更新;iOS 应用为 1.3.45 版本,Mac App Store 版本为 2.1.9,两者均于 2026 年 11 月 25 日发布。据 Loci 的[关于页面](https://askloci.ai/about/),Mac 应用和 Windows 应用处于 Beta 阶段。',
           'PromptQuorum 有日期的第一手记录是[2026 年 11 月 11 日的实测](/zh/power-local-llm/loci-ai-hands-on-test)(Mac 应用、Android 手机连接、MCP 服务器);Windows 版、iPhone 和 iPad 应用、推理引擎、智能体功能、消息集成和完整模型阵容均未测试。',
           '不适合需要离线实时网络知识、深度 GGUF/量化控制或完整文档化语音方案的用户。',
         ],
@@ -3414,11 +3647,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-loci',
         title: 'Loci 是什么',
         content: [
-          'Loci 是面向普通用户的设备端 AI 助手,支持 iPhone(iOS 18.0+)、iPad(iPadOS 18.0+)、Android、Mac 和 Windows;App Store 页面还列出 visionOS 2.0+。该应用由 Loci AI, Inc. 开发,据 Loci AI 称免费,无订阅、无广告,也无需账户。iOS App Store 页面显示 1.3.40 版本于 2026 年 11 月 5 日发布,另有独立的 [Mac App Store 页面](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)显示 2.0.0 版本于 2026 年 10 月 29 日发布(需要 macOS 26.2 或更高版本),说明应用更新频繁;[Windows 下载页面](https://askloci.ai/windows/)将 Windows 版标注为 Beta。开发者的条款见其[隐私政策](https://askloci.ai/privacy/)。',
-          '模型架构：Loci 可以使用"Apple 内置基础模型或从 10 多个精选开源模型中下载，包括 Gemma、Qwen、Llama 和 Phi——所有这些都在你的设备上本地运行。" 这意味着设置后推理在设备上进行，不在云中。',
-          '隐私定位：官方声称是"聊天在你的设备上处理，不上传。没有账户，没有服务器端你对话的副本，没有对你的词语的训练。" 据网站称，使用网络搜索时，搜索查询会直接发送给第三方提供商。PromptQuorum 于 2026 年 10 月 23 日读取的 App Store 隐私标签比上述声称更详细：在"与你关联的数据"下，它列出位置、标识符、使用数据和诊断，用途包括分析、应用功能和"开发者的广告或营销"。该标签由开发者自行申报。本评测的早期版本曾将这些数据描述为与你的身份无关；标签现在显示的内容不同。',
-          '可选功能包括照片分析、语音模式、日历/提醒集成和通过 DuckDuckGo 的网络搜索。注意：网络搜索和 Windows 语音输入需要互联网连接，这改变了"离线"的故事（如果使用）。',
-          '消息应用(据 Loci AI 称):Michael Waldman 于 2026 年 11 月告知 PromptQuorum,Loci 可连接 Discord、Slack、iMessage、Telegram、WhatsApp 等,模型和智能体的处理在您自己的 Mac 上运行,而网络请求和消息仍会经由您所使用的网站和消息服务传输。',
+          'Loci 是面向普通用户的设备端 AI 助手,支持 iPhone(iOS 18.0+)、iPad(iPadOS 18.0+)、Android、Mac 和 Windows;App Store 页面还列出 visionOS 2.0+。该应用由 Loci AI, Inc. 开发,据 Loci AI 称免费,无订阅、无广告,也无需账户。PromptQuorum 于 2026 年 12 月 23 日读取了各商店页面:iOS App Store 页面(“Loci: Unlimited, Private AI”)显示 1.3.45 版本于 2026 年 11 月 25 日发布;另有独立的 [Mac App Store 页面](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318)(“Private & Local AI: Loci”)显示 2.1.9 版本同样于 2026 年 11 月 25 日发布(需要 macOS 26.2 或更高版本);[Google Play 页面](https://play.google.com/store/apps/details?id=app.lociai.loci)(“Loci - Private, Offline AI”)显示 2026 年 12 月 21 日的更新。[Windows 下载页面](https://askloci.ai/windows/)将 Windows 版标注为 Beta,Loci 的[关于页面](https://askloci.ai/about/)也称 Mac 应用和 Windows 应用为 Beta。各商店还显示:Google Play 下载量超过 10 万次、1.07 万条评价的平均评分 4.8;美国 App Store 247 条评分的平均 4.9。这些数字每天都在变化。开发者的条款见其[隐私政策](https://askloci.ai/privacy/)。',
+          '模型架构：Loci 网站将 Gemma、Qwen、Llama 和 Phi 列为可下载模型,iOS 页面的说明提到 Gemma 4、Qwen 3.5 和 Llama,并称 Loci 只提供您的手机真正能运行的模型。设置后推理在设备上进行,不在云中。PromptQuorum 于 2026 年 12 月 23 日读取的网站和商店说明已不再提到 Apple 的系统基础模型;请在应用中确认您的设备是否提供。',
+          '隐私定位：Loci 网站(读取于 2026 年 12 月 23 日)上的官方说法概括起来是:本地聊天在您的设备上处理,不会上传;没有账户,没有服务器端的对话副本,也不会用您的话语进行训练。开发者的条款见其[隐私政策](https://askloci.ai/privacy/)(2026 年 12 月 13 日),其中说明网络搜索会把由您的问题和相关上下文生成的查询直接发送给搜索提供商。PromptQuorum 于 2026 年 12 月 23 日读取的美国 App Store 隐私标签比上述说法更详细:在“与你关联的数据”下,它列出大致位置、用户 ID、设备 ID、产品交互,以及崩溃、性能和其他诊断数据,用途包括广告或营销、分析和应用功能。该标签由开发者自行申报。',
+          '隐私政策细节(2026 年 12 月 13 日,读取于 2026 年 12 月 23 日):使用设备端模型时,问题、回答、聊天记录、附件、记忆和自定义指令会留在您的设备上,除非您使用会共享它们的功能。据该政策,诊断信息共享在大多数版本中默认开启且可以关闭,关闭后应用内的广告衡量也会停止;Microsoft Store 版本在您开启之前保持关闭。Android 和 App Store 版本使用 Google Analytics for Firebase 进行广告衡量,广告 ID 和广告个性化均已关闭,且不含聊天内容。列出的服务提供商包括 PostHog(分析)、Supabase(存储)、Vercel(托管)、Cloudflare(Loci Link)和 Google Cloud(已连接的助手)。Loci AI 称诊断数据保留 12 个月、反馈保留 90 天,数据存储在美国,并且仅向 16 岁及以上的人提供 Loci。Google Play 的“数据安全”部分称,应用可能与第三方共享位置、应用活动以及设备或其他 ID;这些说明均由开发者自行提供。',
+          '可选功能包括照片分析、语音模式和听写、日历/提醒集成和网络搜索;据隐私政策,Loci 可访问 Bing、DuckDuckGo、Exa、Google、Mojeek 和 Wikipedia 等。注意：网络搜索需要互联网连接,而且据隐私政策,在 Android 和 Windows 上系统语音服务可能按您的设置在线处理音频,这会改变“离线”的前提（如果使用）。',
+          '消息应用(据 Loci AI 称):Michael Waldman 于 2026 年 11 月告知 PromptQuorum,Loci 可连接 Discord、Slack、iMessage、Telegram、WhatsApp 等,模型和智能体的处理在您自己的 Mac 上运行,而网络请求和消息仍会经由您所使用的网站和消息服务传输。Loci 的[消息页面](https://askloci.ai/chat/)(读取于 2026 年 12 月 23 日)称 Loci 即将支持 iMessage、Discord、Slack、Telegram、WhatsApp 等,并提供候补名单;因此其可用性尚未得到确认。',
           'Mac 上的智能体接口(Loci AI 文档说明):[Loci 智能体页面](https://askloci.ai/agents)称,编码智能体(页面列出 Claude Code、Codex、Cursor、Gemini CLI、Antigravity 和 Copilot CLI)可通过 MCP 工具和本地 OpenAI-compatible 端点调用 Loci,使选定任务在您 Mac 上的本地模型中运行。页面列出的要求为 Apple silicon、macOS 26.2 或更高版本以及 8 GB 内存,并称部分工具需要 Loci 0.1.28 或更高版本;Intel Mac 只能使用不含智能体接口的 App Store 版本,Windows 则列为以后支持。该页面还说明,工具的输入和返回的结果会进入您的编码智能体的对话,并遵循该服务的数据政策。PromptQuorum 已阅读该页面,但未测试该接口。',
           '网站所述功能（开发者声称）：[Loci 网站](https://askloci.ai)还介绍了可就你的文件提问的文档库、本地会议笔记（转录并总结要点、决定和后续步骤）、本地听写、写作辅助和图像描述，以及用于 Loci Link 的自有设备间加密配对。PromptQuorum 尚未测试这些功能。',
         ],
@@ -3430,14 +3664,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Loci 提供两条可能的设备上 AI 路径：',
         ],
         items: [
-          '**Apple 系统基础模型**——在支持的 Apple 设备上（iPhone、iPad、带有最新 iOS/macOS 版本的 Mac），Loci 可以使用 Apple 提供的内置设备基础模型。这个路径不需要模型下载，设置摩擦最小，在 Apple 平台上最简单。',
+          '**Apple 系统基础模型(未确认)**——Loci 曾描述在受支持的 iPhone、iPad 和 Mac 上使用 Apple 的设备端基础模型,但 PromptQuorum 于 2026 年 12 月 23 日在 Loci 的网站和商店说明中没有找到相关提及。如果您的设备提供该模型,则无需下载模型;请在应用中确认。',
           '**可下载的开放权重模型** — 首次设置时,Loci 会推荐最适合您硬件的模型,您之后可下载其他模型(Gemma、Qwen、Llama、Phi)。Loci AI 在其当前阵容中列出 Gemma 4 E2B/E4B 和 Qwen3.8(开发者自述)。手机级模型文件通常为 1–5 GB。下载后推理在设备上运行;聊天无需联网。新模型在验证可在手机硬件上运行后会陆续加入。',
           '**运行时灵活性** — Loci 会为每个模型和设备选择最佳推理运行时:GGUF 模型使用 llama.cpp,Apple silicon 上则使用 Apple 的 MLX 以获得最佳性能。也就是说,简洁的界面背后是精细的调优:应用会为该模型在您的硬件上选择最快的路径(测量首个 token 时间和每秒 token 数),而无需用户理解运行时。',
           '**桌面模型(开发者自述)** — Loci AI 称,Mac 和 Windows 现可运行比手机大得多的模型。其网站引用了 [Artificial Analysis](https://artificialanalysis.ai) 的 Intelligence Index v4.3.2(2026 年 10 月 14 日):在 Mac 上运行的 Qwen3.8 27B 得分 34,高于 Claude Opus 4.6(32)和 GPT-5.2(30),后两者均被 Loci AI 标注为估计值。PromptQuorum 未独立核实这些数字,指数得分也无法预测模型在您自己任务上的表现。',
           '**推理引擎和智能体框架(开发者自述)** — Loci AI 称其自研了 Loci Inference Engine,并报告在某些模型上相比 llama.cpp 速度提升最高可达 7×。它还称其智能体框架将本地模型与网络检索和研究智能体、工具调用和编码(创建和编辑文件、处理文件夹)、图像和视频模型,以及同时对多个独立浏览器实例的本地控制结合在一起。“最高可达 7×”是 Loci AI 报告的最佳结果,适用于某些模型。',
         ],
         note:
-          '哪些平台可使用 Apple 基础模型、哪些必须下载模型,其确切的设备/操作系统门槛并未公开记录。请假定支持情况因设备、操作系统版本、应用版本、存储和地区而异,不要期望所有设备行为一致。最后一次对照 Loci 网站和 App Store 页面核实日期为 2026-11-08。',
+          '哪些平台可使用 Apple 基础模型、哪些必须下载模型,其确切的设备/操作系统门槛并未公开记录。请假定支持情况因设备、操作系统版本、应用版本、存储和地区而异,不要期望所有设备行为一致。PromptQuorum 于 2026 年 12 月 23 日读取了 Loci 网站和各商店页面。',
       },
       testingNotes: {
         id: 'testing-notes',
@@ -3462,7 +3696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '优点': '隐私',
             '在实际使用中的含义': '据 Loci AI 称，聊天在你的设备上处理（开发者自述）。',
-            '局限 / 注意': '可选功能（DuckDuckGo 网络搜索、Windows 语音输入）需要连接，可能会留下数据痕迹。',
+            '局限 / 注意': '可选功能（网络搜索、Android 和 Windows 上的在线语音服务）需要连接，可能会留下数据痕迹。',
           },
           {
             '优点': '设置后离线可行',
@@ -3482,7 +3716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '优点': '最少设置摩擦',
             '在实际使用中的含义': '无 GGUF 文件选择，无量化调整，无 VRAM 计算。',
-            '局限 / 注意': '模型选择是精选的，有限（10+ 个模型）。无法导入你自己的 GGUF 文件。',
+            '局限 / 注意': 'Loci 列出 Gemma、Qwen、Llama 和 Phi 模型;PromptQuorum 没有找到介绍导入自有 GGUF 文件的页面(2026 年 12 月 23 日)。',
           },
           {
             '优点': '设备性能上限是你唯一的限制',
@@ -3539,7 +3773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '平台': 'iPhone',
-            '期望功能': 'Loci 适用于 iOS 18.0+。可以使用 Apple 的设备基础模型或下载紧凑的开放权重模型（Gemma 4 E4B、Llama 3.2 3B、~2–4 GB）。聊天、照片分析、语音模式和日历集成可用。',
+            '期望功能': 'Loci 适用于 iOS 18.0+。下载紧凑的开放权重模型（Gemma 4 E4B、Llama 3.2 3B、~2–4 GB）;Apple 基础模型未得到确认(见“Loci 中的本地 AI 如何工作”)。聊天、照片分析、语音模式和日历集成可用。App Store 页面免费,界面语言为英语、德语和西班牙语(美国、德国、日本和韩国商店;读取于 2026 年 12 月 23 日)。',
             '重要说明': 'iOS 18+ 要求排除 iPhone X、iPhone 8 及更早版本。Apple 基础模型支持的确切设备/芯片阈值没有公开记录。',
           },
           {
@@ -3549,17 +3783,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '平台': 'Android',
-            '期望功能': '可在 Google Play 获取。可下载开放权重模型(Gemma 4 E4B、Qwen、Llama 3.2 3B、Phi-4,约 2–5 GB)。没有相当于 Apple 基础模型的内置系统模型。',
+            '期望功能': '可在 Google Play 获取。可下载开放权重模型(Gemma 4 E4B、Qwen、Llama 3.2 3B、Phi-4,约 2–5 GB)。没有相当于 Apple 基础模型的内置系统模型。Google Play 页面(“Loci - Private, Offline AI”)显示 2026 年 12 月 21 日的更新、10 万次以上下载,以及 1.07 万条评价的平均评分 4.8(读取于 2026 年 12 月 23 日)。',
             '重要说明': '由于芯片集、RAM 和系统版本碎片化，性能在 Android 设备之间差异很大。高端手机（Snapdragon 8 系列、8+ GB RAM）处理模型更好。',
           },
           {
             '平台': 'Mac',
-            '期望功能': '从 [askloci.ai](https://askloci.ai) 或 [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) 下载(2.0.0 版本,2026 年 10 月 29 日,需要 macOS 26.2 或更高版本)。可使用 Apple 的设备端基础模型、下载开放权重模型,或连接同一台 Mac 上运行的 Ollama 以使用更大的模型库。Loci AI 记录了面向 Mac 上编码智能体的智能体接口。',
-            '重要说明': '智能体接口列出的要求为 Apple silicon、macOS 26.2 或更高版本以及 8 GB 内存;Intel Mac 使用不含该接口的 App Store 版本。Mac 特定的 Apple 基础模型支持没有记录。高级用户可以在本地运行 Ollama 并将模型接入 Loci,以获得更多模型选择。',
+            '期望功能': '从 [askloci.ai](https://askloci.ai) 或 [Mac App Store](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) 下载(“Private & Local AI: Loci”,2.1.9 版本,2026 年 11 月 25 日,需要 macOS 26.2 或更高版本)。厂商的 [Homebrew cask](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) 将直接下载版列为 2.3.4 版本,并要求 Apple silicon(读取于 2026 年 12 月 23 日)。下载开放权重模型(Apple 基础模型未得到确认)。Loci AI 记录了面向 Mac 上编码智能体的智能体接口。',
+            '重要说明': '智能体接口列出的要求为 Apple silicon、macOS 26.2 或更高版本以及 8 GB 内存;Intel Mac 使用不含该接口的 App Store 版本,且据智能体页面,App Store 版本没有面向智能体的 API。Mac 特定的 Apple 基础模型支持没有记录。',
           },
           {
             '平台': 'Windows',
-            '期望功能': '从 [askloci.ai](https://askloci.ai/windows/) 下载;该页面将此版本标注为 Beta,并提供 x64 和 ARM64 安装程序。可下载开放权重模型(与 Android 相同的系列:Gemma、Qwen、Llama、Phi)。语音输入需要联网(与其他平台不同)。Loci 智能体页面将 Windows 的智能体接口列为以后支持。',
+            '期望功能': '从 [askloci.ai](https://askloci.ai/windows/) 下载;该页面将此版本标注为 Beta,并提供 x64 和 ARM64 安装程序。可下载开放权重模型(与 Android 相同的系列:Gemma、Qwen、Llama、Phi)。据 Loci 网站,Windows 语音输入是在线的;据隐私政策,Windows 语音服务可能按您的设置在线处理音频,且 Microsoft Store 版本在您开启之前保持诊断共享关闭。Loci 智能体页面将 Windows 的智能体接口列为以后支持。',
             '重要说明': 'Windows 支持是五个平台中文档最少的。性能取决于 GPU/CPU；需要足够的磁盘空间用于模型存储（~2–5 GB）。',
           },
         ],
@@ -3574,9 +3808,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '应用': 'Loci',
             '最适合': '低摩擦跨平台私密聊天',
             '设置级别': '最少（下载、聊天）',
-            '模型灵活性': '精选库（~10 个模型）；无法导入 GGUF',
+            '模型灵活性': 'Gemma、Qwen、Llama 和 Phi 系列;未找到 GGUF 导入页面(读取于 2026 年 12 月 23 日)',
             '平台焦点': 'iPhone/iPad/Android/Mac/Windows（5 个平台）',
-            '关键局限': '模型选择有限；无 GGUF 导入；小型模型在微妙主题上质量局限',
+            '关键局限': '选择限于 Loci 所列系列;PromptQuorum 未找到 GGUF 导入;小型模型在微妙主题上质量局限',
           },
           {
             '应用': 'Private LLM',
@@ -3602,6 +3836,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '平台焦点': 'Android 优先（也支持 iOS、macOS）',
             '关键局限': '更实验性/技术性；不是 Loci 的直接替代品',
           },
+          {
+            '应用': 'Ollama / LM Studio',
+            '最适合': '在电脑上自行选择并运行模型',
+            '设置级别': '中等(自行选择和管理模型)',
+            '模型灵活性': '自选模型和运行时;LM Studio 提到 MLX 和 llama.cpp',
+            '平台焦点': 'Ollama:macOS、Linux、Windows 下载。LM Studio:Windows 下载,首页提到“Bionic for iOS”',
+            '关键局限': '两者均记录了 OpenAI-compatible 端点(Ollama、LM Studio);Loci 仅为 Mac 直接下载版记录了一个',
+          },
+          {
+            '应用': '[Locally AI](/zh/power-local-llm/locally-ai-review)',
+            '最适合': '在 iPhone 和 iPad 上用 Apple MLX 免费离线聊天',
+            '设置级别': '低(无需登录,需下载模型)',
+            '模型灵活性': 'Llama、Gemma、Qwen、DeepSeek 等(App Store 页面)',
+            '平台焦点': 'iPhone/iPad(Element Labs Inc,1.67.0 版本,2026 年 11 月 4 日)',
+            '关键局限': '仅限 Apple 设备;其页面列出包括中文在内的十种应用语言,Loci 为英语、德语和西班牙语',
+          },
         ],
       },
       whoShouldUse: {
@@ -3622,11 +3872,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: '谁不应该使用 Loci',
         items: [
-          '**期望在手机上获得前沿推理或实时网络集成的用户。** 手机级模型存在参数量上限,即使有 Loci 的上下文管理,最大的云端模型仍会超过它。Loci AI 称 Mac 和 Windows 现可运行大得多的模型(开发者自述,PromptQuorum 未测试);对于高风险分析、复杂多步推理、代码生成或实时网络检索,请先用您自己的任务验证这一说法。在我们的评估中，Loci 很适合个人助理类任务、起草以及其设计范围内的推理。',
-          '**需要实时网络知识离线的用户。** Loci 有可选的 DuckDuckGo 网络搜索，但它需要互联网。本地模型对"今天"或当前事件没有概念。',
+          '**期望在手机上获得前沿推理或实时网络集成的用户。** 手机级模型存在参数量上限,即使有 Loci 的上下文管理,最大的云端模型仍会超过它。Loci AI 称 Mac 和 Windows 现可运行大得多的模型(开发者自述,PromptQuorum 未测试);对于高风险分析、复杂多步推理、代码生成或实时网络检索,请先用您自己的任务验证这一说法。据 PromptQuorum 的评估，Loci 很适合个人助理类任务、起草以及其设计范围内的推理。',
+          '**需要实时网络知识离线的用户。** Loci 有可选的网络搜索，但它需要互联网。本地模型对"今天"或当前事件没有概念。',
           '**想要综合模型/推理控制的开发者。** 如果你需要对比不同量化、比较令牌/秒速度或调整采样参数，Private LLM 或 PocketPal AI 提供更多深度。',
-          '**构建完整离线语音助手的用户。** Loci 有一个"语音模式"功能，但实现（是本地 ASR/TTS 还是 Apple 系统 API）没有公开记录，PromptQuorum 也未测试。对于有源的完全离线语音堆栈，请参阅[在你的手机上构建本地语音助手](/zh/power-local-llm/voice-assistant-local-mobile-offline)了解推荐的 Whisper + LLM + TTS 管道。',
-          '**处理高度敏感信息的用户。** 在将 Loci 用于私密/机密工作之前，查阅当前隐私政策和 App Store 上的隐私营养标签。App Store 标签将位置、标识符、使用数据和诊断列为与你关联的数据，用途包括广告/营销和分析，因此请先阅读完整政策。',
+          '**构建完整离线语音助手的用户。** 据 Loci 的隐私政策,Loci 可以在设备上转写语音,而在 Android 和 Windows 上系统语音服务可能按您的设置在线处理音频。PromptQuorum 未在 iPhone、iPad、Android 或 Windows 上测试语音。对于有源的完全离线语音堆栈，请参阅[在你的手机上构建本地语音助手](/zh/power-local-llm/voice-assistant-local-mobile-offline)了解推荐的 Whisper + LLM + TTS 管道。',
+          '**处理高度敏感信息的用户。** 在将 Loci 用于私密/机密工作之前，查阅当前隐私政策和 App Store 上的隐私营养标签。美国 App Store 标签将大致位置、标识符、产品交互和诊断列为与你关联的数据，用途包括广告或营销和分析，因此请先阅读完整政策。',
         ],
       },
       faq: {
@@ -3635,27 +3885,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Loci 自动包含 AI 模型吗？',
-            a: '不总是。在支持的 Apple 设备（iPhone、iPad、Mac）上，Loci 可以使用 Apple 的设备基础模型，无需额外步骤。在 Android 和 Windows 上，或者如果 Apple 系统模型在你的设备上不可用，你必须在首次聊天时下载一个模型（Gemma、Qwen、Llama 或 Phi——根据模型约 2–4 GB）。一次下载后，模型保持在你的设备上。',
+            a: '不总是。请预期在首次聊天时下载一个模型。Loci 当前的页面已不再提到 iPhone、iPad 和 Mac 上的 Apple 系统基础模型(读取于 2026 年 12 月 23 日);请在应用中确认您的设备是否提供。在 Android 和 Windows 上必须下载一个模型（Gemma、Qwen、Llama 或 Phi——根据模型约 2–4 GB）。一次下载后，模型保持在你的设备上。',
           },
           {
             q: 'Loci 完全私密吗？',
-            a: 'Loci 的官方声称是"聊天在你的设备上处理，不上传。" 然而：（1）像 DuckDuckGo 网络搜索和 Windows 语音输入这样的可选功能需要互联网，可能会创建数据痕迹；（2）App Store 隐私标签将位置、标识符、使用数据和诊断列为"与你关联的数据"，已申报的用途包括分析、应用功能以及开发者的广告或营销（开发者自行申报）；（3）应用更新和模型下载需要互联网；（4）当编码智能体或已连接的助手使用 Loci 时,输入和结果会进入该服务的对话并遵循其数据政策,而隐私政策(2026 年 11 月 5 日更新)称,Mac 上已连接助手的结果会经过一项连接服务,该服务保留时间不超过一小时,并且在大多数版本中诊断信息共享默认开启,除非您将其关闭。为了在隐私方面更有把握，请验证当前隐私政策并禁用可选在线功能（如果隐私至关重要）。',
+            a: 'Loci 的官方说法概括起来是:本地聊天在你的设备上处理，不上传。然而：（1）像网络搜索和 Android、Windows 上的在线语音服务这样的可选功能需要互联网，可能会创建数据痕迹；（2）美国 App Store 隐私标签将大致位置、标识符、产品交互和诊断列为"与你关联的数据"，已申报的用途包括分析、应用功能以及广告或营销（开发者自行申报）；（3）应用更新和模型下载需要互联网；（4）当编码智能体或已连接的助手使用 Loci 时,输入和结果会进入该服务的对话并遵循其数据政策,而隐私政策(2026 年 12 月 13 日)称,Mac 上已连接助手的结果会经过一项连接服务,该服务保留时间不超过一小时,并且在大多数版本中诊断信息共享默认开启,除非您将其关闭。为了在隐私方面更有把握，请验证当前隐私政策并禁用可选在线功能（如果隐私至关重要）。',
+          },
+          {
+            q: 'Loci AI 安全吗?',
+            a: 'PromptQuorum 没有审计过 Loci,也没有找到独立的安全评估(2026 年 12 月 23 日检索)。据隐私政策(2026 年 12 月 13 日),使用设备端模型的聊天会留在您的设备上,诊断信息共享在大多数版本中默认开启,但可以关闭。美国 App Store 标签列出了与你关联的标识符和诊断数据。输入敏感内容之前,请两者都读一遍。',
           },
           {
             q: '我可以在没有 Wi-Fi 的情况下使用 Loci 吗？',
-            a: '是的，聊天可以。据 Loci AI 称，应用和模型安装后，设备上的推理无需互联网连接。在 PromptQuorum 的 8 月移动端笔记中，聊天在飞行模式下保持响应（仅为印象，未记录设备和版本）。然而，网络搜索、Windows 语音输入、模型下载、应用更新和任何云连接功能需要互联网。如果你启用 DuckDuckGo 网络搜索并使用它，该功能将需要连接。',
+            a: '是的，聊天可以。据 Loci AI 称，应用和模型安装后，设备上的推理无需互联网连接。在 PromptQuorum 的 8 月移动端笔记中，聊天在飞行模式下保持响应（仅为印象，未记录设备和版本）。然而，网络搜索、Android 和 Windows 上的在线语音服务、模型下载、应用更新和任何云连接功能需要互联网。如果你启用网络搜索并使用它，该功能将需要连接。',
           },
           {
             q: 'Loci 在旧手机上工作吗？',
-            a: 'iOS：Loci 需要 iOS 18.0+，排除 iPhone X、iPhone 8 及更早版本。Android：Loci 适用于大多数现代 Android 手机（开发者未指定确切的最低系统版本），但性能取决于可用 RAM 和选定的模型。Mac：需要支持系统基础模型的最近 macOS 版本。Windows：通常在具有足够磁盘空间以用于模型的现代 Windows 10/11 机器上工作。',
+            a: 'iOS：Loci 需要 iOS 18.0+，排除 iPhone X、iPhone 8 及更早版本。Android：Loci 适用于大多数现代 Android 手机（开发者未指定确切的最低系统版本），但性能取决于可用 RAM 和选定的模型。Mac：Mac App Store 页面要求 macOS 26.2 或更高版本，直接下载版的 Homebrew cask 要求 Apple silicon 和 macOS 26（Tahoe）。Windows：通常在具有足够磁盘空间以用于模型的现代 Windows 10/11 机器上工作。',
           },
           {
             q: '我可以将我自己的模型（GGUF 文件）导入 Loci 吗？',
-            a: '不。Loci 限制你使用其精选库中的 ~10 个模型（Gemma、Qwen、Llama、Phi 等）。如果你想从 Hugging Face 或其他地方导入自定义 GGUF 文件，Private LLM 或 PocketPal AI 是更好的选择。',
+            a: 'PromptQuorum 于 2026 年 12 月 23 日在 askloci.ai 上没有找到介绍导入自有 GGUF 文件的页面;Loci 的页面列出的是 Gemma、Qwen、Llama 和 Phi 模型。如果你想从 Hugging Face 或其他地方导入自定义 GGUF 文件，请在上表中比较 PocketPal AI 和 Private LLM。',
           },
           {
             q: 'Loci 和 Private LLM 之间有什么区别？',
-            a: 'Loci：免费，5 个平台（iPhone/iPad/Android/Mac/Windows），精选 ~10 个模型库，最少设置。Private LLM：iPhone/iPad/Mac（其他平台见其商店页面），一次购买，140+ 个模型，更多量化/灵活性，更多配置。Private LLM 适合想要 Apple 设备上最大模型控制的用户；Loci 适合想要跨平台简洁性的用户。',
+            a: 'Loci：免费，5 个平台（iPhone/iPad/Android/Mac/Windows），Loci 从中选择的模型列表（Gemma、Qwen、Llama、Phi），最少设置。Private LLM：iPhone/iPad/Mac（其他平台见其商店页面），一次购买，140+ 个模型，更多量化/灵活性，更多配置。Private LLM 适合想要 Apple 设备上最大模型控制的用户；Loci 适合想要跨平台简洁性的用户。',
           },
           {
             q: 'Loci 可以替代 ChatGPT 或 Claude 吗？',
@@ -3667,7 +3921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Loci 有 API 吗?',
-            a: '在 Mac 上有。Loci 智能体页面记录了一个带有 MCP 工具和本地 OpenAI-compatible 端点的智能体接口,使 Claude Code 和 Codex 等编码智能体可将选定任务发送给 Loci 的本地模型;页面列出 Apple silicon 和 macOS 26.2 或更高版本,Windows 则列为以后支持。移动应用和 Windows 版没有记录任何公开 API。Loci AI 还称 Loci 可连接 iMessage、Telegram、Discord、Slack 和 WhatsApp 等消息应用。如果你现在需要在任何平台上使用本地的 OpenAI-compatible 端点,Ollama 和 LM Studio 提供此功能。',
+            a: '在 Mac 上有。Loci 智能体页面记录了一个带有 MCP 工具和本地 OpenAI-compatible 端点的智能体接口,使 Claude Code 和 Codex 等编码智能体可将选定任务发送给 Loci 的本地模型;页面列出 Apple silicon 和 macOS 26.2 或更高版本,Windows 则列为以后支持。移动应用和 Windows 版没有记录任何公开 API。Loci AI 还称 Loci 可连接 iMessage、Telegram、Discord、Slack 和 WhatsApp 等消息应用。Loci 的消息页面(读取于 2026 年 12 月 23 日)将这些连接描述为即将推出并提供候补名单,且据智能体页面,App Store 版本没有面向智能体的 API。如果你需要在其他平台上使用本地的 OpenAI-compatible 端点,[Ollama](https://docs.ollama.com/api/openai-compatibility) 和 [LM Studio](https://lmstudio.ai/docs/developer/openai-compat) 的文档都列出了 OpenAI-compatible 端点(读取于 2026 年 12 月 23 日)。',
           },
           {
             q: 'Loci Inference Engine 是什么?',
@@ -3675,7 +3929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '"Loci Private AI"和 askloci.ai 上的 Loci 是同一个应用吗?',
-            a: '是的。该应用在 App Store 中名为"Loci - Private, Local AI",由 Loci AI, Inc. 开发;网站是 [askloci.ai](https://askloci.ai)。也有其他无关的项目使用 Loci 这个名称,例如一个面向 AI 智能体的本地记忆工具,因此安装前请核对开发者名称和域名。',
+            a: '是的。iOS 应用在 App Store 中名为“Loci: Unlimited, Private AI”,Mac 应用名为“Private & Local AI: Loci”,Android 应用名为“Loci - Private, Offline AI”(读取于 2026 年 12 月 23 日),均由 Loci AI, Inc. 开发;网站是 [askloci.ai](https://askloci.ai)。也有其他无关的项目使用 Loci 这个名称,例如一个面向 AI 智能体的本地记忆工具,因此安装前请核对开发者名称和域名。',
           },
           {
             q: 'Loci 能回答关于我文档的问题或转录会议吗?',
@@ -3698,26 +3952,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          '如果您更看重省心的设备端 AI,而不是对模型的最大控制,Loci 最值得考虑。几项功能尤为突出:针对您硬件的自动模型选择;Loci Link(桌面与手机联动,通过相连的 Mac 或 PC 在手机上运行强大模型);跨对话和模型切换的全局记忆;适合长时间会话的温控管理;以及 Loci AI 归功于其操作系统内存处理的应用稳定性。PromptQuorum 8 月的移动端笔记中，测试者的印象是：紧凑模型的下载顺利完成，离线聊天在飞行模式下保持响应，且据其体验，应用崩溃次数少于竞争的本地 LLM 应用；设备、操作系统版本和应用版本均未记录，因此这些是印象，而非测量结果。其网络 RAG 实现也很有特色:联网时回答以实时来源为依据,离线时回退到本地知识,并且您可在设置中控制该行为。对于想要私密离线聊天、又不想承担技术性模型管理的用户,在我们的评估中 Loci 很适合。对于想要高级模型控制和量化灵活性的用户,Private LLM(Apple)和 PocketPal AI 更深入;对于探索实验性设备端选项的 Android 用户,Google AI Edge Gallery 提供更多模型探索。据 Loci AI 称,自 8 月以来的变化包括:桌面端成为运行更大模型的一等平台、Qwen3.8 27B 在 Mac 上的基准测试结果、Loci Inference Engine(在某些模型上比 llama.cpp 快最高 7×)、带有网络研究、工具调用、图像和视频模型以及浏览器控制的智能体框架,以及与消息应用的连接。让编码智能体使用 Loci 本地模型的 Mac 智能体接口,Loci 网站上也有记录。坦率的评价：测试者觉得 Loci 在移动端使用简单；其稳定性和跨平台一致性来自测试者的印象和 Loci AI 的说明，而非测量结果；桌面端和智能体功能在此按 Loci AI 的介绍呈现,PromptQuorum 自己的测试覆盖了 Mac 应用和 Android 手机链接（11 月 11 日），以及 8 月笔记中的移动端。',
+          '如果您更看重省心的设备端 AI,而不是对模型的最大控制,Loci 最值得考虑。几项功能尤为突出:针对您硬件的自动模型选择;Loci Link(桌面与手机联动,通过相连的 Mac 或 PC 在手机上运行强大模型);跨对话和模型切换的全局记忆;适合长时间会话的温控管理;以及 Loci AI 归功于其操作系统内存处理的应用稳定性。PromptQuorum 8 月的移动端笔记中，测试者的印象是：紧凑模型的下载顺利完成，离线聊天在飞行模式下保持响应，且据其体验，应用崩溃次数少于竞争的本地 LLM 应用；设备、操作系统版本和应用版本均未记录，因此这些是印象，而非测量结果。其网络 RAG 实现也很有特色:联网时回答以实时来源为依据,离线时回退到本地知识,并且您可在设置中控制该行为。对于想要私密离线聊天、又不想承担技术性模型管理的用户,据 PromptQuorum 的评估 Loci 很适合。对于想要高级模型控制和量化灵活性的用户,Private LLM(Apple)和 PocketPal AI 更深入;对于探索实验性设备端选项的 Android 用户,Google AI Edge Gallery 提供更多模型探索。据 Loci AI 称,自 8 月以来的变化包括:桌面端成为运行更大模型的一等平台、Qwen3.8 27B 在 Mac 上的基准测试结果、Loci Inference Engine(在某些模型上比 llama.cpp 快最高 7×)、带有网络研究、工具调用、图像和视频模型以及浏览器控制的智能体框架,以及与消息应用的连接(Loci 的消息页面将其描述为即将推出并提供候补名单)。让编码智能体使用 Loci 本地模型的 Mac 智能体接口,Loci 网站上也有记录。简而言之：测试者觉得 Loci 在移动端使用简单；其稳定性和跨平台一致性来自测试者的印象和 Loci AI 的说明，而非测量结果；桌面端和智能体功能在此按 Loci AI 的介绍呈现,PromptQuorum 自己的测试覆盖了 Mac 应用和 Android 手机链接（11 月 11 日），以及 8 月笔记中的移动端。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
-          '[Loci 官方网站](https://askloci.ai) — 产品概述、各平台下载、模型选择常见问题,以及上文引用的基准测试说法(2026 年 10 月 23 日查阅)。',
+          '[Loci 官方网站](https://askloci.ai) — 产品概述、各平台下载、模型选择常见问题,以及上文引用的基准测试说法(读取于 2026 年 12 月 23 日)。',
           '[Loci Windows 下载页面](https://askloci.ai/windows/) — Beta 标注、x64 和 ARM64 版本。',
-          '[Loci 智能体页面](https://askloci.ai/agents) — Mac 智能体接口、支持的编码智能体、系统要求和数据处理说明(2026 年 11 月 8 日查阅)。',
-          '[Loci 消息页面](https://askloci.ai/chat/) — 消息应用集成(2026 年 11 月 8 日查阅)。',
+          '[Loci 智能体页面](https://askloci.ai/agents) — Mac 智能体接口、支持的编码智能体、系统要求和数据处理说明(读取于 2026 年 12 月 23 日)。',
+          '[Loci 消息页面](https://askloci.ai/chat/) — 消息应用集成,描述为即将推出并提供候补名单(读取于 2026 年 12 月 23 日)。',
           '[Loci 速度方法说明](https://askloci.ai/speed/research/) — Loci 的速度观察如何收集,以及这些观察不能证明什么。',
-          '[Mac App Store 上的 Loci](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — Mac 页面,2.0.0 版本(2026 年 10 月 29 日),需要 macOS 26.2 或更高版本。',
-          '[Loci 隐私政策](https://askloci.ai/privacy/) — 开发者的隐私条款。',
-          '[App Store 上的 Loci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — iOS 可用性、版本历史(1.3.40,2026 年 11 月 5 日)、隐私标签、最低系统要求。',
-          '[Google Play 上的 Loci](https://play.google.com/store/apps/details?id=app.lociai.loci) — Android 可用性。',
+          '[Mac App Store 上的 Loci](https://apps.apple.com/us/app/private-local-ai-loci/id6768186318) — Mac 页面,2.1.9 版本(2026 年 11 月 25 日),需要 macOS 26.2 或更高版本(读取于 2026 年 12 月 23 日)。',
+          '[Loci 隐私政策](https://askloci.ai/privacy/) — 开发者的隐私条款(2026 年 12 月 13 日,读取于 2026 年 12 月 23 日)。',
+          '[App Store 上的 Loci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) — iOS 可用性、版本历史(1.3.45,2026 年 11 月 25 日)、隐私标签、最低系统要求(读取于 2026 年 12 月 23 日)。',
+          '[Google Play 上的 Loci](https://play.google.com/store/apps/details?id=app.lociai.loci) — Android 可用性、更新日期(2026 年 12 月 21 日)、下载量、评分和“数据安全”部分(读取于 2026 年 12 月 23 日)。',
           '[Artificial Analysis](https://artificialanalysis.ai) — Loci AI 所引用的 Intelligence Index 的发布方;PromptQuorum 未独立核实这些分数。',
           '[GitHub 上的 Google AI Edge Gallery](https://github.com/google-ai-edge/gallery) — 功能列表、支持的模型、跨平台可用性。',
           '[Google AI Edge Gallery 发布博客文章](https://developers.googleblog.com/google-ai-edge-gallery-now-with-audio-and-on-google-play/) — 2025 年 9 月 9 日关于音频支持和 Google Play 上架的公告。',
           '[Private LLM 官方网站](https://privatellm.app/en) — 定价、隐私说明、快捷指令集成、平台支持。',
           '[Private LLM 模型库](https://privatellm.app/models) — 可用模型和量化格式。',
+          '[Loci 关于页面](https://askloci.ai/about/) — 发布方、平台、Mac 和 Windows 的 Beta 标注(读取于 2026 年 12 月 23 日)。',
+          '[Loci Homebrew cask](https://github.com/askloci/homebrew-tap/blob/main/Casks/loci.rb) — Mac 直接下载版的版本和要求(读取于 2026 年 12 月 23 日)。',
+          '[Ollama 下载页面](https://ollama.com/download)和 [Ollama OpenAI 兼容性](https://docs.ollama.com/api/openai-compatibility) — 支持的平台和本地 OpenAI-compatible 端点(读取于 2026 年 12 月 23 日)。',
+          '[LM Studio](https://lmstudio.ai)和 [LM Studio OpenAI 兼容性](https://lmstudio.ai/docs/developer/openai-compat) — 运行时、iOS 应用公告和本地 OpenAI-compatible 端点(读取于 2026 年 12 月 23 日)。',
+          '[App Store 上的 Locally AI](https://apps.apple.com/us/app/id6741426692) — 版本、发布方和应用语言(读取于 2026 年 12 月 23 日)。',
         ],
       },
       relatedReading: {
@@ -3730,6 +3989,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[在你的平板电脑上运行本地 LLM：iPad 和 Android（2026）](/zh/power-local-llm/run-ai-on-tablet-ipad-android) — 平板电脑上的设备和远程推理的设备专用指南。',
           '[2026 年最佳移动 LLM 模型：Phi-4 Mini vs Gemma 4 vs SmolLM](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm) — 模型层伴随；移动上的基准和质量权衡。',
           '[在你的手机上构建本地语音助手：Whisper + 本地 LLM（无云）](/zh/power-local-llm/voice-assistant-local-mobile-offline) — 完整的离线语音管道（STT + LLM + TTS），有测量延迟和电池数据。',
+          '[Locally AI评测:在iPhone、iPad和Mac上运行私密离线LLM](/zh/power-local-llm/locally-ai-review) — 仅限 Apple 设备的免费替代方案,列出包括中文在内的十种应用语言。',
+          '[Ollama vs LM Studio 2026: 速度、功能 & 设置完整对比](/zh/local-llms/ollama-vs-lm-studio) — 两款桌面端模型运行工具的对比。',
           '[本地 LLM 软件目录 2026](/zh/directory) — 所有平台的综合应用和工具目录。',
         ],
       },
