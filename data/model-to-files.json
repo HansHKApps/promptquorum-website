@@ -112,7 +112,7 @@
     "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
     "src/lib/power-local-llm/articles/screenpipe-review.ts",
     "src/lib/local-llms/articles/gdpr-llm-risk-comparison-2026.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "GPT-6.2 Sol": [
     "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
@@ -120,7 +120,7 @@
     "src/lib/prompt-engineering/articles/temperature-and-top-p.ts",
     "src/lib/prompt-engineering/articles/gpt-claude-gemini-which-model.ts",
     "src/lib/prompt-bites/articles/ai-model-knowledge-cutoff-dates.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "Gemini 3.5 Flash-Lite": [
     "src/lib/prompt-engineering/articles/tokens-costs-limits.ts",
@@ -374,7 +374,7 @@
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
     "src/lib/local-llms/articles/deepseek-local-china-data-privacy-2026.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts",
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts",
     "src/lib/local-llms/articles/qwen-vs-llama-vs-mistral.ts",
     "src/lib/local-llms/articles/local-llm-hardware-guide.ts"
   ],
@@ -817,7 +817,7 @@
     "src/lib/prompt-bites/articles/best-deepseek-distill-for-your-gpu.ts",
     "src/lib/power-local-llm/articles/deepseek-offline-china-self-hosted-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "DeepSeek-R1-Distill-Llama-70B": [
     "src/lib/prompt-bites/articles/best-deepseek-distill-for-your-gpu.ts",
@@ -825,7 +825,7 @@
     "src/lib/power-local-llm/articles/deepseek-offline-china-self-hosted-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
     "src/lib/local-llms/articles/running-70b-models-apple-silicon-m5-max.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "DeepSeek-R1-Distill-Qwen-14B": [
     "src/lib/prompt-bites/articles/best-deepseek-distill-for-your-gpu.ts",
@@ -833,7 +833,7 @@
     "src/lib/power-local-llm/articles/deepseek-offline-china-self-hosted-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
     "src/lib/local-llms/articles/deepseek-local-china-data-privacy-2026.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "DeepSeek-R1-Distill-Qwen-32B": [
     "src/lib/prompt-bites/articles/best-deepseek-distill-for-your-gpu.ts",
@@ -841,14 +841,14 @@
     "src/lib/power-local-llm/articles/deepseek-offline-china-self-hosted-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
     "src/lib/local-llms/articles/deepseek-local-china-data-privacy-2026.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "DeepSeek-R1-Distill-Qwen-7B": [
     "src/lib/prompt-bites/articles/best-deepseek-distill-for-your-gpu.ts",
     "src/lib/prompt-bites/articles/deepseek-r1-distill-vram-cheatsheet.ts",
     "src/lib/power-local-llm/articles/deepseek-offline-china-self-hosted-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "DeepSeek-V3": [
     "src/lib/prompt-bites/articles/best-deepseek-distill-for-your-gpu.ts",
@@ -1035,12 +1035,12 @@
   "DeepSeek-R1-Distill-Llama-8B": [
     "src/lib/prompt-bites/articles/deepseek-r1-distill-vram-cheatsheet.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "DeepSeek-R1-Distill-Qwen-1.5B": [
     "src/lib/prompt-bites/articles/deepseek-r1-distill-vram-cheatsheet.ts",
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "GLM-4.7-Flash": [
     "src/lib/prompt-bites/articles/best-moe-models-local-coding.ts"
@@ -1973,13 +1973,13 @@
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
     "src/lib/local-llms/articles/deepseek-local-china-data-privacy-2026.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "DeepSeek-V4-Pro": [
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts",
     "src/lib/power-local-llm/articles/deepseek-vs-qwen-coding-local-2026.ts",
     "src/lib/local-llms/articles/deepseek-local-china-data-privacy-2026.ts",
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "Qwen2.5-Math": [
     "src/lib/power-local-llm/articles/deepseek-r1-vs-distills-explained-2026.ts"
@@ -2416,7 +2416,7 @@
     "src/lib/local-llms/articles/how-much-vram-local-llm.ts"
   ],
   "OpenAI o1-mini": [
-    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1-2026.ts"
+    "src/lib/local-llms/articles/best-local-reasoning-model-deepseek-r1.ts"
   ],
   "Mixtral 8x7B": [
     "src/lib/local-llms/articles/best-models-apple-silicon-2026.ts"

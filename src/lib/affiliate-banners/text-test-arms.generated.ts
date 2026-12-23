@@ -22,7 +22,7 @@ export const BANNER_TEXT_TEST_ARMS: Readonly<Record<string, string>> = {
   '/local-llms/best-llm-evaluation-tools': 'P1',
   '/local-llms/best-llm-fine-tuning-framework': 'T2',
   '/local-llms/best-llm-observability-tools': 'P1',
-  '/local-llms/best-local-reasoning-model-deepseek-r1-2026': 'P1',
+  '/local-llms/best-local-reasoning-model-deepseek-r1': 'P1',
   '/local-llms/best-mini-pcs-local-llm': 'P1',
   '/local-llms/best-nas-storage-local-llm': 'T3',
   '/local-llms/best-vector-database': 'C',

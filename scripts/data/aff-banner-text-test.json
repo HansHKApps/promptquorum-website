@@ -24,7 +24,7 @@
    "cluster": "local-llms",
    "tier": "medium"
   },
-  "/local-llms/best-local-reasoning-model-deepseek-r1-2026": {
+  "/local-llms/best-local-reasoning-model-deepseek-r1": {
    "arm": "P1",
    "cluster": "local-llms",
    "tier": "medium"

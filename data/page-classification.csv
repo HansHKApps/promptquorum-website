@@ -135,7 +135,7 @@ path,cluster,role,format,size,warnings,paid_links,notes,overridden
 "/local-llms/best-local-llms-for-creative-writing","local-llms","content","ranking","full","","false","","false"
 "/local-llms/best-local-llms-portuguese-language-2026","local-llms","content","ranking","full","","false","","false"
 "/local-llms/best-local-rag-tools","local-llms","content","ranking","full","","false","","false"
-"/local-llms/best-local-reasoning-model-deepseek-r1-2026","local-llms","affiliate","ranking","full","article warning","false","","false"
+"/local-llms/best-local-reasoning-model-deepseek-r1","local-llms","affiliate","ranking","full","article warning","false","","false"
 "/local-llms/best-mini-pcs-local-llm","local-llms","affiliate","ranking","full","article warning","false","","false"
 "/local-llms/best-models-apple-silicon-2026","local-llms","content","ranking","full","","false","","false"
 "/local-llms/best-nas-storage-local-llm","local-llms","affiliate","ranking","full","article warning; ad banner link notice","false","","false"

@@ -178,7 +178,7 @@ export const llmThemes: LLMTheme[] = [
       'best-local-llms-portuguese-language-2026',
       'qwen-vs-claude-vs-deepseek-local-2026',
       'qwen-coder-vs-deepseek-mistral-local-2026',
-      'best-local-reasoning-model-deepseek-r1-2026',
+      'best-local-reasoning-model-deepseek-r1',
     ],
   },
   {

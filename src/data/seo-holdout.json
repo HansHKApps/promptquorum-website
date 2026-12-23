@@ -211,7 +211,7 @@
     {
       "wave": 2,
       "cluster": "local-llms",
-      "edit": "/local-llms/best-local-reasoning-model-deepseek-r1-2026",
+      "edit": "/local-llms/best-local-reasoning-model-deepseek-r1",
       "hold": "/local-llms/enterprise-gpu-server-buying-guide",
       "editImpr28d": 6582,
       "holdImpr28d": 6745,
