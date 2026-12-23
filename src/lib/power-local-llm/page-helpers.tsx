@@ -1142,6 +1142,7 @@ const HUB_THEMES: Array<{
       'openwork-review',
       'paperclip-review',
       'qwenpaw-review',
+      'cindy-review',
       'lobsterai-review',
     ],
   },
