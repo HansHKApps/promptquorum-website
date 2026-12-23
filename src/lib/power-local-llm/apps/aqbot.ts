@@ -1,14 +1,14 @@
 // Local AI App Directory — AQBot (layer: free, open-source AGPL-3.0 desktop AI client; multi-provider chat, chat Agent mode, ACP agent workbench, MCP client, sqlite-vec knowledge base, local API gateway for coding tools)
 // Added 2026-11-18 at the owner's request (ranked list). No maker outreach — independent PromptQuorum entry; no founder-review badge. NOT hands-on tested.
-// Sources read 2026-11-18: app.aqbot.top (home page, /download, /faq, /guide/getting-started, /guide/providers; /privacy, /terms, /about, /imprint, /contact, /legal and /privacy-policy return 404),
-// GitHub repository AQBot-Desktop/AQBot (API metadata, README (Chinese original), releases v0.0.163 to v0.0.165 with asset lists, commits, organization profile: type Organization, no location, no email).
+// Sources read 2026-11-18 and again 2026-12-23: app.aqbot.top (home page, /download, /faq, /guide/getting-started, /guide/providers, /guide/gateway; /privacy, /terms, /about, /imprint, /contact, /legal and /privacy-policy return 404),
+// GitHub repository AQBot-Desktop/AQBot (API metadata, README (Chinese original), releases v0.0.163 to v0.0.167 with asset lists, commits, organization profile: type Organization, no location, no email).
 // Notes:
-// - Stars: GitHub API 927 on 2026-11-18 (owner's list said 923). Repo created 2026-03-24, owner is the organization AQBot-Desktop.
+// - Stars: GitHub API 966 on 2026-12-23 (927 on 2026-11-18). Repo created 2026-03-24, owner is the organization AQBot-Desktop.
 // - License: AGPL-3.0 (GitHub API; README; website FAQ).
-// - Version: v0.0.165, published 2026-10-26 (non-prerelease); v0.0.164 on 2026-10-19, v0.0.163 on 2026-10-09. Last commit on main 2026-10-31T14:11Z (repository pushed_at 2026-10-31T14:59Z).
-// - Install: v0.0.165 ships AQBot_0.0.165_aarch64.dmg and _x64.dmg (macOS), _x64-setup.exe, _arm64-setup.exe, _x64_en-US.msi, _arm64_en-US.msi and windows-x64/arm64-portable.zip (Windows),
-//   AQBot_0.0.165_amd64.AppImage, _amd64.deb, _arm64.deb, AQBot-0.0.165-1.x86_64.rpm and .aarch64.rpm (Linux); the download page links the same files. Maker statement (website FAQ and download page, README):
-//   the macOS build is signed with the project's own certificate, not an Apple Developer ID, so macOS may report it as damaged or from an unverified developer; workaround Control-click Open or System Settings → Privacy & Security.
+// - Version: v0.0.167, published 2026-11-30T11:54Z (non-prerelease); v0.0.166 the same day, v0.0.165 on 2026-10-26, v0.0.164 on 2026-10-19, v0.0.163 on 2026-10-09. Last commit on main 2026-11-30T10:18Z ("bump version to v0.0.167"; repository pushed_at 2026-11-30T10:18Z).
+// - Install: v0.0.167 ships AQBot_0.0.167_aarch64.dmg and _x64.dmg (macOS), _x64-setup.exe, _arm64-setup.exe, _x64_en-US.msi, _arm64_en-US.msi and windows-x64/arm64-portable.zip (Windows),
+//   AQBot_0.0.167_amd64.AppImage, _amd64.deb, _arm64.deb, AQBot-0.0.167-1.x86_64.rpm and .aarch64.rpm (Linux); the download page links the same files. The getting-started guide also lists an ARM64 AppImage that the v0.0.167 assets do not contain. Maker statement (website FAQ, download page, README, v0.0.166 release notes, read 2026-12-23):
+//   the macOS installers are signed with an Apple Developer ID certificate and notarized by Apple and open without changing Gatekeeper settings (earlier statement about the project's own certificate no longer on the site). PromptQuorum did not check the signature.
 //   How the Windows and Linux packages are signed was NOT checked (the .sig files in the release are updater signatures).
 // - engine = 'external': AQBot is described as a client; it connects to cloud providers and to OpenAI-compatible local servers such as Ollama (website FAQ); no built-in model runner found in the sources read.
 // - locality 'hybrid': cloud providers (OpenAI, Claude, Gemini, DeepSeek, Qwen, Zhipu AI, xAI, AWS Bedrock, OpenAI-compatible endpoints) or local servers such as Ollama. Maker statement: app data lives in ~/.aqbot and
@@ -20,7 +20,7 @@
 //   and routers-gateways (local API gateway for Claude Code, Codex, OpenCode, Gemini CLI, Cursor). Owner's list: coding agents, desktop chat, document chat.
 // - Compare (desktop-chat segment): ollama, customEndpoint, mcp and fileChat are set from the website FAQ and README. builtInEngine and voice are not set: no built-in model runner and no voice feature are documented.
 // - Mobile: README and website list macOS, Windows and Linux only; no iPhone or Android build, so no platform-roundup entry.
-// Last upstream update: 2026-10-31 (last commit on main, GitHub API 2026-11-18; latest release v0.0.165 on 2026-10-26) → NOT stale (3-month rule; 18 days).
+// Last upstream update: 2026-11-30 (last commit on main and release v0.0.167, GitHub API 2026-12-23) → NOT stale (3-month rule; 23 days).
 
 import type { ToolRecord } from './types'
 
@@ -36,7 +36,7 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0', // GitHub API, README and website FAQ
   price: 'free', // website FAQ: free to download and use; providers billed separately
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // no memory or GPU floor published; depends on the provider or local server
-  stars: 927,
+  stars: 966,
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['chat', 'docs', 'agent', 'code', 'serve'],
@@ -46,7 +46,7 @@ export const app: ToolRecord = {
     web: 'https://app.aqbot.top',
   },
   installEffort: 'installer',
-  installEvidence: 'On 2026-11-18 the GitHub release v0.0.165 listed AQBot_0.0.165_aarch64.dmg and AQBot_0.0.165_x64.dmg (macOS), AQBot_0.0.165_x64-setup.exe, AQBot_0.0.165_arm64-setup.exe, two MSI installers and two portable ZIP files (Windows), plus AQBot_0.0.165_amd64.AppImage, DEB and RPM packages (Linux); the website download page links the same files. The macOS build is signed with the project\'s own certificate, not an Apple Developer ID (maker statement), so macOS may show a warning on first launch.',
+  installEvidence: 'On 2026-12-23 the GitHub release v0.0.167 listed AQBot_0.0.167_aarch64.dmg and AQBot_0.0.167_x64.dmg (macOS), AQBot_0.0.167_x64-setup.exe, AQBot_0.0.167_arm64-setup.exe, two MSI installers and two portable ZIP files (Windows), plus AQBot_0.0.167_amd64.AppImage, DEB and RPM packages (Linux); the website download page links the same files. According to the maker, the macOS installers are signed with an Apple Developer ID certificate and notarized by Apple; PromptQuorum did not check the signature.',
   tagline: {
     en: 'Free, open-source desktop AI client for macOS, Windows and Linux with multi-provider chat, agents, MCP tools, a document knowledge base and a local API gateway for coding tools. According to the maker, the app is free (AGPL-3.0); model providers are billed separately',
     de: 'Kostenloser, quelloffener Desktop-KI-Client für macOS, Windows und Linux mit Chat für mehrere Anbieter, Agenten, MCP-Werkzeugen, Dokumenten-Wissensbasis und lokalem API-Gateway für Coding-Tools. Laut Hersteller ist die App kostenlos (AGPL-3.0); Modellanbieter werden separat abgerechnet',
@@ -60,13 +60,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'aqbot-review',
   pqReview: {
-    date: '2026-11-18',
-    version: '0.0.165',
-    versionSourceUrl: 'https://github.com/AQBot-Desktop/AQBot/releases/tag/v0.0.165',
+    date: '2026-12-23',
+    version: '0.0.167',
+    versionSourceUrl: 'https://github.com/AQBot-Desktop/AQBot/releases/tag/v0.0.167',
   },
-  // Comparison attributes: each value verified against the project's website FAQ and README on 2026-11-18; a missing key = not stated there, never false.
+  // Comparison attributes: each value read in the project's website FAQ and README on 2026-11-18 and again on 2026-12-23; a missing key = not stated there, never false.
   compare: { ollama: true, customEndpoint: true, mcp: true, fileChat: true }, // FAQ: local servers such as Ollama and any OpenAI-compatible endpoint; MCP client over stdio/SSE/StreamableHTTP; README: sqlite-vec knowledge base
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-10-31', // last commit on main 2026-10-31T14:11:20Z (GitHub API 2026-11-18); latest release v0.0.165 published 2026-10-26
-  lastUpstreamUpdateSource: 'https://github.com/AQBot-Desktop/AQBot (last commit 2026-10-31; latest release v0.0.165, 2026-10-26)',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-11-30', // last commit on main 2026-11-30T10:18:35Z (GitHub API 2026-12-23); latest release v0.0.167 published 2026-11-30T11:54Z
+  lastUpstreamUpdateSource: 'https://github.com/AQBot-Desktop/AQBot/releases/tag/v0.0.167',
 }

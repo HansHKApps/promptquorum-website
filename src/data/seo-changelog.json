@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -135296,6 +135296,1117 @@
       "impressions": 446,
       "clicks": 2,
       "ctr": 0.004484304932735426,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fd10f708-63f0-4522-a205-5691d8a6821c",
+    "slug": "power-local-llm/papersgpt-review",
+    "date": "2026-12-23T15:31:25.653Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "PapersGPT is an AGPL-3.0 Zotero plugin for PDF chat, library-wide search and paper tracking with cloud or local models and MCP. Install, privacy, limits.",
+        "new": "PapersGPT is an AGPL-3.0 Zotero plugin for PDF chat, library search and Deep Research with cloud or local models and MCP. Plans, privacy, limits."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "PapersGPT: AGPL-3.0-Zotero-Plugin für PDF-Chat, Bibliothekssuche und Paper-Tracking mit Cloud- oder lokalen Modellen und MCP. Installation, Datenschutz.",
+        "new": "PapersGPT: AGPL-3.0-Zotero-KI-Plugin für PDF-Chat, Bibliothekssuche und Deep Research mit Cloud- oder lokalen Modellen und MCP. Tarife, Datenschutz."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Plugin AGPL-3.0 de Zotero para chatear con PDF, buscar en la biblioteca y seguir artículos con modelos locales o en la nube y MCP. Instalación, privacidad.",
+        "new": "PapersGPT, plugin de Zotero AGPL-3.0: chat con PDF, búsqueda en la biblioteca y Deep Research con modelos en la nube o locales y MCP. Planes y privacidad."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Plugin Zotero AGPL-3.0 : chat PDF, recherche dans la bibliothèque, suivi d\\'articles, modèles cloud ou locaux et MCP. Installation et confidentialité.",
+        "new": "PapersGPT, plugin Zotero AGPL-3.0 : chat PDF, recherche dans la bibliothèque et Deep Research avec modèles cloud ou locaux et MCP. Offres, confidentialité."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "PapersGPTはPDFチャット、ライブラリ全体検索、論文追跡ができるAGPL-3.0のZoteroプラグイン。クラウド／ローカルモデルとMCPに対応。導入方法とプライバシーを解説。",
+        "new": "PapersGPTはPDFチャット、ライブラリ検索、Deep Researchができる、AGPL-3.0のZotero用AIプラグイン。クラウド／ローカルモデルとMCPに対応。料金とプライバシーを解説。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Plugin AGPL-3.0 do Zotero para conversar com PDFs, buscar na biblioteca e acompanhar artigos com modelos na nuvem ou locais e MCP. Instalação, privacidade.",
+        "new": "Plugin AGPL-3.0 do Zotero: chat com PDFs, busca na biblioteca e Deep Research com modelos na nuvem ou locais e MCP. Planos, privacidade e pontos em aberto."
+      },
+      {
+        "field": "zh.title",
+        "old": "PapersGPT 解读：支持 PDF 对话、文献库搜索与 MCP 的 Zotero AI 插件",
+        "new": "PapersGPT 点评：支持 PDF 对话、文献库搜索与 MCP 的 Zotero AI 插件"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "PapersGPT 解读：Zotero AI 插件与 MCP",
+        "new": "PapersGPT 点评：Zotero AI 插件与 MCP"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "PapersGPT 是 AGPL-3.0 的 Zotero 插件，支持 PDF 对话、整库搜索和论文追踪，可用云端或本地模型并支持 MCP。安装、隐私与限制。",
+        "new": "PapersGPT 是 AGPL-3.0 的 Zotero 插件，支持 PDF 对话、整库搜索和 Deep Research，可用云端或本地模型并支持 MCP。含价格方案、隐私与未核实事项。"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "PapersGPT إضافة AGPL-3.0 لـ Zotero للدردشة مع PDF والبحث في المكتبة وتتبّع الأوراق بنماذج سحابية أو محلية، مع MCP. التثبيت والخصوصية والقيود.",
+        "new": "PapersGPT إضافة AGPL-3.0 لـ Zotero للدردشة مع PDF والبحث في المكتبة وDeep Research بنماذج سحابية أو محلية مع MCP. الأسعار والخصوصية وما لم يُتحقق منه."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "PapersGPT는 PDF 채팅, 라이브러리 전체 검색, 논문 추적을 제공하는 AGPL-3.0 Zotero 플러그인입니다. 클라우드·로컬 모델과 MCP 지원, 설치와 개인정보를 정리했습니다.",
+        "new": "PapersGPT는 PDF 채팅, 라이브러리 검색, Deep Research를 제공하는 AGPL-3.0 Zotero 플러그인입니다. 클라우드·로컬 모델과 MCP를 지원하고 요금을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh to v5.1.0 (read 23 Dec 2026): ZH title to dianping, new FR/ZH/AR heroes, Deep Research, v5 features, data-flow table, attributed read-form dates; meta reviewed data-free (brand queries only)",
+    "queries": [
+      "papersgpt",
+      "papers gpt",
+      "papersgpt for zotero",
+      "zotero ki",
+      "zotero claude 連携",
+      "zotero mcp"
+    ],
+    "baseline": {
+      "position": 7.3,
+      "impressions": 430,
+      "clicks": 6,
+      "ctr": 0.013953488372093023,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "40a9c5bb-fc77-4a7d-b991-58aac76545f7",
+    "slug": "power-local-llm/labelme-review",
+    "date": "2026-12-23T15:33:33.805Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Labelme Review: Image Annotation App, Offline AI, MCP",
+        "new": "Labelme Review: Image Annotation Tool, Offline AI, MCP"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Labelme-Rezension: Annotations-App, Offline-KI, MCP",
+        "new": "Labelme-Rezension: Annotations-Tool, Offline-KI, MCP"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña de Labelme: app de anotación, IA offline, MCP",
+        "new": "Reseña de Labelme: anotación de imágenes, IA offline, MCP"
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Labelme : annotation d\\'images avec modèles d\\'IA hors ligne et accès pour agents IA",
+        "new": "Avis sur Labelme : annotation d\\'images avec modèles d\\'IA hors ligne et accès pour agents IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Labelme : annotation d\\'images, IA hors ligne, MCP",
+        "new": "Avis sur Labelme : annotation d\\'images, IA hors ligne, MCP"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Labelmeレビュー：画像アノテーションとオフラインAI",
+        "new": "Labelmeとは？レビュー・インストール・料金"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LabelmeはオフラインのSAM AIとAIエージェント向けMCP連携を備えた画像アノテーションツールです。オープンソース版と有料アプリのライセンス、価格、プライバシーを解説します。",
+        "new": "Labelmeとは何かを解説するレビュー。画像アノテーションツールのインストール方法（pipまたはアプリ）、JSON出力、料金、プライバシーを開発元の情報から整理します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Labelme 评测：支持离线 AI 模型和 AI 智能体接入的图像标注工具",
+        "new": "Labelme 点评：支持离线 AI 模型和 AI 智能体接入的图像标注工具"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Labelme 评测：图像标注工具、离线 AI 与 MCP",
+        "new": "Labelme 点评：图像标注工具、离线 AI 与 MCP"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Labelme 是支持离线 SAM AI 和 AI 智能体 MCP 接入的图像标注工具。本文解读开源包与付费应用两种形式的许可证、价格、隐私政策和已知局限。",
+        "new": "Labelme 点评：支持 Windows、macOS、Linux 的图像标注工具。介绍 pip 与应用安装方式、JSON 输出、开发者称的离线 AI 与 MCP 接入、价格和隐私政策，未实测。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Labelme: تعليق الصور، ذكاء اصطناعي دون اتصال، MCP",
+        "new": "مراجعة Labelme: تعليق الصور، ذكاء اصطناعي دون اتصال"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Labelme 리뷰: 이미지 어노테이션, 오프라인 AI",
+        "new": "Labelme 리뷰: 이미지 어노테이션, 설치, 오프라인 AI"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Labelme는 오프라인 SAM AI와 AI 에이전트용 MCP 연동을 갖춘 이미지 어노테이션 도구입니다. 오픈소스 패키지와 유료 앱의 라이선스, 가격, 개인정보를 정리했습니다.",
+        "new": "Labelme 리뷰: 이미지 어노테이션 도구의 pip·앱 설치, JSON 출력, 제작사가 밝힌 오프라인 AI, 가격, 개인정보. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "Meta and title review (read-form dates, per-maker attribution, JA Labelmeとは title/meta, FR/ZH Test->Avis/点评), 3 new FAQs for install/JSON/COCO queries, V7 limits paragraph",
+    "queries": [
+      "labelme",
+      "label me",
+      "labelme software",
+      "labelme dataset",
+      "labelme annotation tool",
+      "pip install labelme",
+      "labelme json",
+      "labelme python",
+      "labelme windows"
+    ],
+    "baseline": {
+      "position": 16.56,
+      "impressions": 799,
+      "clicks": 1,
+      "ctr": 0.0012515644555694619,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b0ae78b3-4c92-4ee3-81fc-83814218f335",
+    "slug": "balcony-solar/best-balcony-solar-home-battery-us-2026",
+    "date": "2026-12-23T13:51:46.443Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Best Home Battery US 2026: EcoFlow, Bluetti, Jackery, Anker",
+        "new": "Best Home Battery US 2026: EcoFlow, Bluetti, Jackery"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Best home batteries and portable power stations for US solar buyers in 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, local control, verified US availability.",
+        "new": "Best home batteries and portable power stations for US solar buyers 2026: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs NMC, local control."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Bester Heimspeicher USA 2026: EcoFlow, Bluetti, Jackery, Anker",
+        "new": "Bester Heimspeicher USA 2026: EcoFlow, Bluetti, Jackery"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Beste Heimspeicher und tragbare Powerstations für US-Solarkäufer 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs. NMC, lokale Steuerung, geprüfte US-Verfügbarkeit.",
+        "new": "Beste Heimspeicher und Powerstations für US-Solarkäufer 2026: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs. NMC, lokale Steuerung, US-Verfügbarkeit."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Meilleure batterie domestique US 2026 : EcoFlow, Bluetti, Jackery, Anker",
+        "new": "Meilleure batterie maison US 2026 : EcoFlow, Bluetti"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Meilleures batteries domestiques et stations électriques portables pour les acheteurs solaires aux États-Unis en 2026 : EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, contrôle local, disponibilité US vérifiée.",
+        "new": "Meilleures batteries domestiques et stations portables pour le solaire aux États-Unis 2026 : EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs NMC."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "米国ベスト家庭用バッテリー2026：EcoFlow・Bluetti・Jackery・Anker",
+        "new": "米国の家庭用バッテリー2026：EcoFlow他"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年の米国ソーラー購入者向けベスト家庭用バッテリー＆ポータブル電源：EcoFlow Delta Pro、Bluetti AC300、Jackery Explorer、Anker SOLIX。LFP対NMC、ローカル制御、米国での入手性を検証。",
+        "new": "米国ソーラー向け家庭用バッテリーとポータブル電源2026：EcoFlow、Bluetti、Jackery、Anker SOLIXを比較。LFPとNMC、ローカル制御、米国での入手性。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "2026 美国最佳家用电池：EcoFlow、Bluetti、Jackery、Anker",
+        "new": "2026美国家用电池：EcoFlow、Bluetti等"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "2026 年面向美国太阳能买家的最佳家用电池与便携式电源：EcoFlow Delta Pro、Bluetti AC300、Jackery Explorer、Anker SOLIX——LFP 与 NMC 对比、本地控制、经核实的美国可购性。",
+        "new": "2026年美国太阳能买家的家用电池与便携电源：EcoFlow、Bluetti、Jackery、Anker SOLIX对比。LFP与NMC、本地控制、美国可购性。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Mejor batería doméstica EE. UU. 2026: EcoFlow, Bluetti, Jackery",
+        "new": "Mejor batería doméstica EE. UU. 2026: EcoFlow, Bluetti"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Las mejores baterías domésticas y estaciones de energía portátiles para compradores de solar en EE. UU. en 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, control local, disponibilidad verificada en EE. UU.",
+        "new": "Mejores baterías domésticas y estaciones portátiles para solar en EE. UU. 2026: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs NMC, control local."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Melhor Bateria Doméstica EUA 2026: EcoFlow, Bluetti, Jackery, Anker",
+        "new": "Melhor bateria doméstica EUA 2026: EcoFlow, Bluetti"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Melhores baterias domésticas e estações portáteis de energia para compradores de solar nos EUA em 2026: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP vs NMC, controle local, disponibilidade verificada nos EUA.",
+        "new": "Melhores baterias domésticas e estações portáteis para solar nos EUA em 2026: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP vs NMC, controle local."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "أفضل بطارية منزلية في الولايات المتحدة 2026: EcoFlow، Bluetti، Jackery، Anker",
+        "new": "أفضل بطارية منزلية بأمريكا 2026: EcoFlow وBluetti"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أفضل بطاريات المنازل ومحطات الطاقة المحمولة لمشتري الطاقة الشمسية في الولايات المتحدة 2026: EcoFlow Delta Pro، Bluetti AC300، Jackery Explorer، Anker SOLIX — مقارنة LFP مقابل NMC، التحكم المحلي، والتوافر المؤكد في الولايات المتحدة.",
+        "new": "أفضل بطاريات المنازل ومحطات الطاقة المحمولة لمشتري الطاقة الشمسية في أمريكا 2026: EcoFlow وBluetti وJackery وAnker SOLIX، LFP مقابل NMC."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "미국 홈 배터리 2026: EcoFlow, Bluetti, Jackery, Anker",
+        "new": "미국 홈 배터리 2026: EcoFlow, Bluetti"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 미국 태양광 구매자를 위한 최고의 홈 배터리 및 포터블 파워 스테이션: EcoFlow Delta Pro, Bluetti AC300, Jackery Explorer, Anker SOLIX — LFP 대 NMC, 로컬 제어, 검증된 미국 판매 여부.",
+        "new": "2026년 미국 태양광 구매자를 위한 홈 배터리와 포터블 파워 스테이션: EcoFlow, Bluetti, Jackery, Anker SOLIX. LFP 대 NMC, 로컬 제어, 미국 판매 여부."
+      },
+      {
+        "field": "fr.title",
+        "old": "Meilleures batteries domestiques et stations électriques portables pour le solaire aux États-Unis (2026) : EcoFlow, Bluetti et plus",
+        "new": "Meilleures batteries et stations portables pour le solaire aux États-Unis (2026) : EcoFlow, Bluetti"
+      },
+      {
+        "field": "es.title",
+        "old": "Mejor batería doméstica y estaciones de energía portátiles para solar en EE. UU. (2026): EcoFlow, Bluetti y más",
+        "new": "Mejor batería doméstica y estaciones portátiles para solar en EE. UU. (2026): EcoFlow, Bluetti"
+      },
+      {
+        "field": "pt.title",
+        "old": "Melhores Baterias Domésticas e Estações Portáteis de Energia para Solar nos EUA (2026): EcoFlow, Bluetti e Outras",
+        "new": "Melhores Baterias Domésticas e Estações Portáteis para Solar nos EUA (2026): EcoFlow, Bluetti"
+      }
+    ],
+    "reason": "trim over-budget titles/metas in all 9 locales, drop verified wording; shorten fr/es/pt H1 titles so the first bullet fits above the fold",
+    "queries": [
+      "best home battery us, portable power station solar, 便携储能"
+    ],
+    "baseline": {
+      "position": 7,
+      "impressions": 391,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "363c2f12-9657-41ed-9ed2-4b41444e11d2",
+    "slug": "balcony-solar/how-to-register-balcony-solar",
+    "date": "2026-12-23T13:51:46.614Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar registration requirements by country, plus plug type and typical hardware cost per market — verified against primary regulatory sources.",
+        "new": "Balcony solar registration requirements by country, plus plug type and typical hardware cost per market, with the source named for each rule."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Requisitos de registro de energía solar de balcón por país (2026)",
+        "new": "Registro de energía solar de balcón por país (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Requisitos de registro de energía solar de balcón por país, además del tipo de enchufe y el costo típico del equipo por mercado, verificados con fuentes regulatorias primarias a julio de 2026.",
+        "new": "Requisitos de registro de solar de balcón por país, con tipo de enchufe y costo típico del equipo por mercado, con la fuente indicada para cada regla."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Requisitos de registro de energia solar de varanda por país (2026)",
+        "new": "Registro de energia solar de varanda por país (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Requisitos de registro de energia solar de varanda por país, além do tipo de plugue e custo típico do equipamento por mercado — verificados com fontes regulatórias primárias em julho de 2026.",
+        "new": "Requisitos de registro de energia solar de varanda por país, com tipo de plugue e custo típico do equipamento, com a fonte indicada para cada regra."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "متطلبات تسجيل الطاقة الشمسية للشرفة حسب الدولة، إضافة إلى نوع القابس والتكلفة النموذجية للمعدات حسب السوق — تم التحقق منها مقابل مصادر تنظيمية أولية حتى يوليو 2026.",
+        "new": "متطلبات تسجيل الطاقة الشمسية للشرفة حسب الدولة، مع نوع القابس وتكلفة المعدات النموذجية لكل سوق، مع ذكر المصدر لكل قاعدة."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "国別のバルコニーソーラー登録要件に加え、市場ごとのプラグの種類と一般的な機材価格を、一次規制情報源に基づいて検証。",
+        "new": "国別のバルコニーソーラー登録要件に加え、市場ごとのプラグの種類と一般的な機材価格を、ルールごとに出典を明記して整理した詳しい解説ガイドです。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "各国阳台光伏注册要求指南(2026年)",
+        "new": "各国阳台光伏注册要求指南:插头与价格(2026年)"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "各国阳台光伏注册要求,以及各市场的插头类型和典型硬件价格——已核对一手监管资料来源。",
+        "new": "各国阳台光伏注册要求,以及各市场的插头类型和典型硬件价格——每条规则均注明来源,并按国家逐项整理成表,便于逐一对照查看各国的注册流程和费用。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Exigences d\\'enregistrement du solaire de balcon par pays (2026)",
+        "new": "Enregistrement du solaire de balcon par pays (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Exigences d\\'enregistrement du solaire de balcon par pays, ainsi que le type de prise et le coût matériel habituel par marché — vérifiés auprès de sources réglementaires primaires en juillet 2026.",
+        "new": "Exigences d\\'enregistrement du solaire de balcon par pays, avec type de prise et coût matériel habituel par marché, source indiquée pour chaque règle."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "국가별 발코니 태양광 등록 요건과 시장별 플러그 유형 및 일반적인 하드웨어 비용을 2026년 7월 기준 1차 규제 자료를 근거로 검증했습니다.",
+        "new": "국가별 발코니 태양광 등록 요건과 시장별 플러그 유형, 일반적인 하드웨어 비용을 규칙마다 출처를 밝혀 정리한 가이드입니다."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Anmeldepflicht für Balkonkraftwerke nach Land: Steckertypen und typische Hardware-Preise je Markt — geprüft anhand primärer Regulierungsquellen.",
+        "new": "Anmeldepflicht für Balkonkraftwerke nach Land: Steckertypen und typische Hardware-Preise je Markt, mit genannter Quelle je Regel."
+      }
+    ],
+    "reason": "trim over-budget titles/metas in all 9 locales, drop verified/month stamp wording",
+    "queries": [
+      "balkonkraftwerk anmelden, anmeldung balkonkraftwerk, anmeldepflicht balkonkraftwerk"
+    ],
+    "baseline": {
+      "position": 28,
+      "impressions": 637,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7e48857e-f972-4d67-ae05-4dae4222c532",
+    "slug": "balcony-solar/is-balcony-solar-legal-country-guide",
+    "date": "2026-12-23T13:51:46.781Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "Ist Balkonkraftwerk legal? Globaler Status-Leitfaden (2026)",
+        "new": "Ist Balkonkraftwerk legal? Globaler Leitfaden (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Es legal la energía solar de balcón en tu país? Seguimiento global del estado legal en Estados Unidos, Alemania, España, Portugal, Brasil, México y la región del Golfo/MENA.",
+        "new": "¿Es legal la energía solar de balcón en tu país? Seguimiento del estado legal en EE. UU., Alemania, España, Portugal, Brasil, México y Golfo/MENA."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Energia solar de varanda é legal? Guia global de status (2026)",
+        "new": "Energia solar de varanda é legal? Guia global (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A energia solar de varanda é legal no seu país? Painel global de status cobrindo Estados Unidos, Alemanha, Espanha, Portugal, Brasil, México e a região do Golfo/MENA.",
+        "new": "A energia solar de varanda é legal no seu país? Painel de status: Estados Unidos, Alemanha, Espanha, Portugal, Brasil, México e região do Golfo/MENA."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "هل الطاقة الشمسية للشرفة قانونية؟ دليل الوضع العالمي (2026)",
+        "new": "هل الطاقة الشمسية للشرفة قانونية؟ دليل عالمي (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "هل الطاقة الشمسية للشرفة قانونية في بلدك؟ متتبّع عالمي للوضع القانوني يغطي الولايات المتحدة وألمانيا وإسبانيا والبرتغال والبرازيل والمكسيك ومنطقة الخليج وشمال أفريقيا (MENA)، تم.",
+        "new": "هل الطاقة الشمسية للشرفة قانونية في بلدك؟ متتبّع عالمي للوضع القانوني: الولايات المتحدة وألمانيا وإسبانيا والبرتغال والبرازيل والمكسيك والخليج."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラーは合法か? グローバルステータスガイド (2026年)",
+        "new": "バルコニーソーラーは合法か?国別ガイド(2026年)"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "あなたの国でバルコニーソーラーは合法ですか? アメリカ、ドイツ、スペイン、ポルトガル、ブラジル、メキシコ、湾岸・中東北アフリカ(MENA)地域の法的ステータスをカバーするグローバルトラッカー。",
+        "new": "あなたの国でバルコニーソーラーは合法ですか? アメリカ、ドイツ、スペイン、ポルトガル、ブラジル、メキシコ、湾岸・中東北アフリカ地域の法的ステータスを一覧。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏合法吗?全球状态指南(2026年)",
+        "new": "阳台光伏合法吗?全球各国法律状态指南(2026年)"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "你所在的国家阳台光伏合法吗?全球状态追踪,涵盖美国、德国、西班牙、葡萄牙、巴西、墨西哥以及海湾/中东北非(MENA)地区。",
+        "new": "你所在的国家阳台光伏合法吗?全球状态追踪,涵盖美国、德国、西班牙、葡萄牙、巴西、墨西哥以及海湾/中东北非(MENA)地区,按国家逐一说明现状。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "L'énergie solaire de balcon est-elle légale ? Guide mondial (2026)",
+        "new": "L\\'énergie solaire de balcon est-elle légale ? (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "L'énergie solaire de balcon est-elle légale dans votre pays ? Suivi mondial du statut couvrant les États-Unis, l'Allemagne, l'Espagne, le Portugal, le Brésil, le Mexique et la région du Golfe/MENA.",
+        "new": "Le solaire de balcon est-il légal dans votre pays ? Suivi mondial : États-Unis, Allemagne, Espagne, Portugal, Brésil, Mexique et Golfe/MENA."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "당신의 국가에서 베란다 태양광 발전은 합법인가요? 미국, 독일, 스페인, 포르투갈, 브라질, 멕시코, 걸프/MENA 지역을 다루는 글로벌 현황 추적, 2026년 7월 기준 검증됨.",
+        "new": "당신의 국가에서 베란다 태양광 발전은 합법인가요? 미국, 독일, 스페인, 포르투갈, 브라질, 멕시코, 걸프/MENA 지역의 글로벌 현황을 정리했습니다."
+      }
+    ],
+    "reason": "trim over-budget titles/metas in all 9 locales, drop verified wording (KO)",
+    "queries": [
+      "legal balcony, plug in solar mexico, is it legal in mexico"
+    ],
+    "baseline": {
+      "position": 8,
+      "impressions": 203,
+      "clicks": 2,
+      "ctr": 0.009852216748768473,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6e7b1777-98be-4632-bc17-29fcb78d52d2",
+    "slug": "balcony-solar/connect-balcony-solar-home-assistant-local",
+    "date": "2026-12-23T13:51:46.951Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Connect balcony solar to Home Assistant without cloud: verified Modbus TCP, MQTT and local API paths for Anker SOLIX, Hoymiles, Zendure, Victron and more.",
+        "new": "Connect balcony solar to Home Assistant without cloud: Modbus TCP, MQTT and local API paths for Anker SOLIX, Hoymiles, Zendure, Victron and more."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk ohne Cloud in Home Assistant: geprüfte Wege über Modbus TCP, MQTT und lokale API für Anker SOLIX, Hoymiles, Zendure, Victron und mehr.",
+        "new": "Balkonkraftwerk ohne Cloud in Home Assistant: Modbus TCP, MQTT und lokale API für Anker SOLIX, Hoymiles, Zendure, Victron und mehr im Überblick."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Reliez votre solaire de balcon à Home Assistant sans cloud : Modbus TCP, MQTT et API locale vérifiés pour Anker SOLIX, Hoymiles, Zendure, Victron et plus.",
+        "new": "Reliez votre solaire de balcon à Home Assistant sans cloud : Modbus TCP, MQTT et API locale pour Anker SOLIX, Hoymiles, Zendure, Victron et plus."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "无需云端把阳台光伏接入Home Assistant：逐一核对Anker SOLIX、Hoymiles、Zendure、Victron等品牌的Modbus TCP、MQTT和本地API接入路径。",
+        "new": "无需云端把阳台光伏接入Home Assistant：按品牌整理Anker SOLIX、Hoymiles、Zendure、Victron等的Modbus TCP、MQTT和本地API接入路径。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Conecta tu solar de balcón a Home Assistant sin nube: rutas Modbus TCP, MQTT y API local verificadas para Anker SOLIX, Hoymiles, Zendure, Victron y más.",
+        "new": "Conecta tu solar de balcón a Home Assistant sin nube: rutas Modbus TCP, MQTT y API local para Anker SOLIX, Hoymiles, Zendure, Victron y más."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Conecte a solar de varanda ao Home Assistant sem nuvem: rotas Modbus TCP, MQTT e API local verificadas para Anker SOLIX, Hoymiles, Zendure, Victron e mais.",
+        "new": "Conecte a solar de varanda ao Home Assistant sem nuvem: rotas Modbus TCP, MQTT e API local para Anker SOLIX, Hoymiles, Zendure, Victron e mais."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "اربط الطاقة الشمسية للشرفة بـ Home Assistant دون سحابة: مسارات Modbus TCP وMQTT وAPI محلي موثقة لـ Anker SOLIX وHoymiles وZendure وVictron وغيرها.",
+        "new": "اربط الطاقة الشمسية للشرفة بـ Home Assistant دون سحابة: مسارات Modbus TCP وMQTT وAPI محلي لـ Anker SOLIX وHoymiles وZendure وVictron وغيرها."
+      }
+    ],
+    "reason": "replace verified metaDescription wording with read-form in 7 locales",
+    "queries": [
+      "home assistant hacs, balkonkraftwerk home assistant, anker solix home assistant"
+    ],
+    "baseline": {
+      "position": 7,
+      "impressions": 1322,
+      "clicks": 25,
+      "ctr": 0.018910741301059002,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "64e18bc3-971d-4579-8ce7-d608374f2ccc",
+    "slug": "/es/balcony-solar/balcony-solar-sizing-yield-payback",
+    "date": "2026-12-23T15:13:29.450Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Dimensionamiento, rendimiento y amortización de la energía solar de balcón por país: límites de panel e inversor, ejemplos de rendimiento con PVGIS y precios fechados.",
+        "new": "Dimensionamiento, rendimiento y amortización de la energía solar de balcón por país: límites de panel e inversor, ejemplos con PVGIS y precios fechados."
+      }
+    ],
+    "reason": "trim over-budget meta description; Spain price-flag wording in body",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "b198114f-fe0b-49a8-a1e5-128f60feb1f3",
+    "slug": "/fr/balcony-solar/balcony-solar-sizing-yield-payback",
+    "date": "2026-12-23T15:13:29.502Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Calculateur de dimensionnement et amortissement solaire de balcon (2026)",
+        "new": "Calculateur d'amortissement solaire de balcon (2026)"
+      }
+    ],
+    "reason": "trim over-budget seoTitle",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "25296149-b7d7-4f16-97b5-fdcc636cdcdf",
+    "slug": "balcony-solar/best-balcony-solar-kits-2026",
+    "date": "2026-12-23T15:28:11.087Z",
+    "fields": [
+      {
+        "field": "es.metaDescription",
+        "old": "Kit solar de balcón en EE. UU. (2026): comparamos placas solares enchufables por precio con fecha, control local, batería y disponibilidad por estado.",
+        "new": "Kit solar de balcón en EE. UU. (2026): comparativa de kits enchufables por precio con fecha de lectura, control local, batería y disponibilidad por estado."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Kits solares de varanda nos EUA em 2026: compare preços com data de verificação, controle local, opções com bateria e disponibilidade em cada estado.",
+        "new": "Kits solares de varanda nos EUA em 2026: compare preços com data de leitura, controle local, opções com bateria e disponibilidade em cada estado."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "قارن أطقم الطاقة الشمسية للشرفة في الولايات المتحدة لعام 2026: أسعار بتاريخ التحقق، والتحكم المحلي، والبطاريات، والتوفر والقيود القانونية بكل ولاية.",
+        "new": "قارن أطقم الطاقة الشمسية للشرفة في الولايات المتحدة لعام 2026: أسعار مؤرخة، والتحكم المحلي، والبطاريات، والتوفر والقيود القانونية بكل ولاية."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年におすすめのバルコニーソーラーキットを、価格・ローカル制御対応・現在の米国州別入手可能性で比較。価格と法的制限は確認日付きで掲載しています。",
+        "new": "2026年におすすめのバルコニーソーラーキットを、価格・ローカル制御対応・現在の米国州別入手可能性で比較。価格と法的制限は読み取り日付きで掲載しています。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "对比2026年美国市场的阳台光伏套装:附核查日期的价格、本地控制支持、带电池储能的选项、目前各州能否购买与安装,以及各州插电式光伏的主要法律限制和生效情况。",
+        "new": "对比2026年美国市场的阳台光伏套装:附读取日期的价格、本地控制支持、带电池储能的选项、目前各州能否购买与安装,以及各州插电式光伏的主要法律限制和生效情况。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 최고의 발코니 태양광 키트를 가격, 로컬 제어 지원, 현재 미국 주별 구매 가능 여부를 기준으로 비교했습니다——가격 및 법적 제한은 확인 날짜와 함께 제시합니다.",
+        "new": "2026년 최고의 발코니 태양광 키트를 가격, 로컬 제어 지원, 현재 미국 주별 구매 가능 여부를 기준으로 비교했습니다——가격 및 법적 제한은 읽은 날짜와 함께 제시합니다."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk Sets für die USA 2026 im Vergleich: Preise mit Prüfdatum, lokale Steuerung, Speicher und Verfügbarkeit je Bundesstaat mit Rechtslage.",
+        "new": "Balkonkraftwerk Sets für die USA 2026 im Vergleich: Preise mit Lesedatum, lokale Steuerung, Speicher und Verfügbarkeit je Bundesstaat mit Rechtslage."
+      }
+    ],
+    "reason": "replace verified/we wording in metaDescription with read-form (DE/ES/PT/AR/JA/ZH/KO)",
+    "queries": [
+      "best balcony solar",
+      "balcony solar kit",
+      "best balcony solar system"
+    ],
+    "baseline": {
+      "position": 8.41,
+      "impressions": 4372,
+      "clicks": 66,
+      "ctr": 0.015096065873741994,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a0e3c3e8-f241-4c4a-b36e-2968d57b53d2",
+    "slug": "power-local-llm/lexora-review",
+    "date": "2026-12-23T15:46:46.691Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Lexora Review: The Open-Source Desktop AI Agent",
+        "new": "Lexora Review: Open-Source Desktop AI Agent"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Lexora Review: Open-Source Desktop AI Agent",
+        "new": "Lexora Review: Open-Source Desktop AI Agent (AGPL-3.0)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Lexora is a free, open-source (AGPL-3.0) desktop AI agent for Windows, macOS, and Linux that chats and carries out tasks using your own model service or local models.",
+        "new": "Lexora review from its website, README and release notes: AGPL-3.0-only desktop AI agent, Android client, own or local models, optional relay. Not tested."
+      },
+      {
+        "field": "de.title",
+        "old": "Lexora Review: Der quelloffene Desktop-KI-Agent",
+        "new": "Lexora Rezension: Quelloffener Desktop-KI-Agent"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lexora Review: Quelloffener Desktop-KI-Agent",
+        "new": "Lexora Rezension: Quelloffener KI-Agent für den Desktop"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Lexora ist ein kostenloser, quelloffener (AGPL-3.0) Desktop-KI-Agent für Windows, macOS und Linux, der chattet und Aufgaben mit Ihrem Modelldienst oder lokalen Modellen übernimmt.",
+        "new": "Lexora-Rezension nach Website, README und Release-Notes: Desktop-KI-Agent (AGPL-3.0-only), Android-Client, eigene oder lokale Modelle. Ungetestet."
+      },
+      {
+        "field": "fr.title",
+        "old": "Lexora : l\\'agent IA de bureau open source",
+        "new": "Avis sur Lexora : agent IA de bureau open source"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Lexora : agent IA de bureau open source",
+        "new": "Avis sur Lexora : agent IA de bureau open source"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Lexora est un agent IA de bureau gratuit et open source (AGPL-3.0) pour Windows, macOS et Linux, qui discute et exécute des tâches avec votre service de modèle ou des modèles locaux.",
+        "new": "Avis sur Lexora d\\'après son site, son README et ses notes de version : agent IA de bureau (AGPL-3.0-only), client Android, modèles locaux. Non testé."
+      },
+      {
+        "field": "es.title",
+        "old": "Lexora: el agente de IA de escritorio de código abierto",
+        "new": "Reseña de Lexora: agente de IA de escritorio de código abierto"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Lexora: agente de IA de escritorio open source",
+        "new": "Reseña de Lexora: agente de IA de escritorio open source"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Lexora es un agente de IA de escritorio gratuito y de código abierto (AGPL-3.0) para Windows, macOS y Linux que conversa y realiza tareas con tu servicio de modelo o modelos locales.",
+        "new": "Reseña de Lexora según su web, README y notas de versión: agente de IA de escritorio (AGPL-3.0-only), cliente Android, modelos locales. No probado."
+      },
+      {
+        "field": "pt.title",
+        "old": "Lexora: o agente de IA de desktop de código aberto",
+        "new": "Resenha do Lexora: agente de IA de desktop de código aberto"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Lexora: agente de IA de desktop open source",
+        "new": "Resenha do Lexora: agente de IA de desktop open source"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Lexora é um agente de IA de desktop gratuito e de código aberto (AGPL-3.0) para Windows, macOS e Linux, que conversa e executa tarefas com seu serviço de modelo ou modelos locais.",
+        "new": "Resenha do Lexora conforme site, README e notas de versão: agente de IA de desktop (AGPL-3.0-only), cliente Android, modelos locais. Não testado."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Lexora: وكيل الذكاء الاصطناعي المكتبي مفتوح المصدر",
+        "new": "مراجعة Lexora: وكيل ذكاء اصطناعي مكتبي مفتوح المصدر"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Lexora وكيل ذكاء اصطناعي مكتبي مجاني ومفتوح المصدر (AGPL-3.0) لأنظمة Windows و macOS و Linux، يتحدث وينفذ مهامًا باستخدام خدمة نموذجك أو نماذج محلية.",
+        "new": "مراجعة Lexora وفق موقعه وREADME وملاحظات الإصدارات: وكيل ذكاء اصطناعي مكتبي (AGPL-3.0-only)، عميل Android، نماذج خاصة أو محلية، ومرحّل اختياري."
+      },
+      {
+        "field": "ja.title",
+        "old": "Lexoraレビュー：オープンソースのデスクトップAIエージェント",
+        "new": "Lexoraとは？オープンソースのデスクトップAIエージェントをレビュー"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Lexoraレビュー：オープンソースAIエージェント",
+        "new": "Lexoraとは？デスクトップAIエージェントのレビュー"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LexoraはWindows・macOS・Linux向けの無料でオープンソース（AGPL-3.0）のデスクトップAIエージェント。自分のモデルサービスやローカルモデルでチャットとタスク実行を行える。",
+        "new": "Lexoraとは？公式サイト・README・リリースノートに基づくレビュー。AGPL-3.0-onlyのデスクトップAIエージェント、Androidクライアント、自前またはローカルのモデル、任意のリレー。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Lexora 评测：开源桌面 AI 智能体",
+        "new": "Lexora 点评：开源桌面 AI 智能体"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Lexora 评测：开源桌面 AI 智能体",
+        "new": "Lexora 点评：开源桌面 AI 智能体（AGPL-3.0）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Lexora 是一款面向 Windows、macOS 和 Linux 的免费开源（AGPL-3.0）桌面 AI 智能体，可用你自己的模型服务或本地模型聊天并完成任务。",
+        "new": "Lexora 点评，依据官网、README 和发布说明：AGPL-3.0-only 桌面 AI 智能体、Android 客户端、自选或本地模型、可选中继。未经实测。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Lexora는 Windows, macOS, Linux용 무료 오픈소스(AGPL-3.0) 데스크톱 AI 에이전트로, 자신의 모델 서비스나 로컬 모델로 대화하고 작업을 수행할 수 있습니다.",
+        "new": "공식 사이트와 릴리스 노트 기준 Lexora 리뷰: AGPL-3.0-only 데스크톱 AI 에이전트, Android 클라이언트. 직접 테스트하지 않음."
+      }
+    ],
+    "reason": "Refresh: new titles and meta in 9 locales, sourced read-date wording, Android client and relay section, JA FAQ for the meaning query",
+    "queries": [
+      "lexora",
+      "lexora app",
+      "lexora 意味",
+      "lexora ai"
+    ],
+    "baseline": {
+      "position": 10.17,
+      "impressions": 231,
+      "clicks": 3,
+      "ctr": 0.012987012987012988,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2467f000-eae3-44ba-be61-1e8786aa9507",
+    "slug": "power-local-llm/kition-review",
+    "date": "2026-12-23T15:54:02.456Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Kition Review: The Open Pro Suite for AI Agents",
+        "new": "Kition Review: 16 Editors for You and Your AI Agent"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Kition Review: Open-Source MCP Editors for AI Agents",
+        "new": "Kition AI Review: 16 Open-Source Editors for Agents"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Kition review: free, open-source (Apache-2.0) workspace giving AI agents MCP access to 16 editor kits. Beta, no installer yet, builds from source.",
+        "new": "Kition AI review from its GitHub, site and docs: Apache-2.0 desktop app, 16 editors for agents, 0.2.9 installers, optional paid AI. Not hands-on tested."
+      },
+      {
+        "field": "de.title",
+        "old": "Kition Review: Die offene Profi-Suite für KI-Agenten",
+        "new": "Kition Rezension: 16 Editoren für Sie und Ihren KI-Agenten"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Kition Review: Offene MCP-Editoren für KI-Agenten",
+        "new": "Kition AI Rezension: 16 Open-Source-Editoren für Agenten"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Kition Review: kostenloser, quelloffener (Apache-2.0) Arbeitsbereich, der KI-Agenten per MCP Zugriff auf 16 Editor-Kits gibt. Beta, noch kein Installer, Build aus Quellcode.",
+        "new": "Kition AI Rezension nach GitHub, Website und Doku: Apache-2.0, 16 Editoren für KI-Agenten, Installer 0.2.9, optional bezahlte KI. Nicht getestet."
+      },
+      {
+        "field": "fr.title",
+        "old": "Kition : la suite pro ouverte pour les agents IA",
+        "new": "Avis sur Kition : 16 éditeurs pour vous et votre agent IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Kition : éditeurs MCP open source pour agents IA",
+        "new": "Avis sur Kition AI : 16 éditeurs open source pour agents"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avis Kition : espace de travail gratuit et open source (Apache-2.0) donnant aux agents IA, via MCP, l'accès à 16 kits d'édition. Bêta, pas encore d'installeur, build depuis les sources.",
+        "new": "Avis sur Kition AI d\\'après GitHub, son site et sa doc : app Apache-2.0, 16 éditeurs pour agents, installateurs 0.2.9, IA payante en option. Non testée."
+      },
+      {
+        "field": "ja.title",
+        "old": "Kitionレビュー：AIエージェント向けオープンなプロ向けスイート",
+        "new": "Kitionレビュー：あなたとAIエージェントのための16のエディター"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Kitionレビュー：AI向けMCPエディタ",
+        "new": "Kition AIレビュー：16のOSSエディター"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Kitionレビュー：MCP経由で16種のエディタキットにアクセスできる無料オープンソース（Apache-2.0）ワークスペース。ベータ版でインストーラーなし、ソースからビルド。",
+        "new": "Kition AIのレビュー。GitHub・公式サイト・ドキュメントに基づき、Apache-2.0のデスクトップアプリ、エージェント向け16エディター、0.2.9のインストーラーを整理。実際には試していません。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Kition 点评：面向 AI 智能体的开放专业套件",
+        "new": "Kition 点评：为您和 AI 智能体准备的 16 个编辑器"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Kition 点评：面向智能体的开源 MCP 编辑器",
+        "new": "Kition AI 点评：16 个开源智能体编辑器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Kition 点评：免费开源（Apache-2.0）工作区，通过 MCP 让 AI 智能体访问 16 款编辑套件。仍是测试版，尚无安装程序，需从源码构建。",
+        "new": "Kition AI 点评：依据 GitHub、官网和文档，介绍 Apache-2.0 桌面应用、面向智能体的 16 个编辑器、0.2.9 安装包与可选的付费 AI。PromptQuorum 未实测。"
+      },
+      {
+        "field": "es.title",
+        "old": "Kition: la suite pro abierta para agentes de IA",
+        "new": "Reseña de Kition: 16 editores para ti y tu agente de IA"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Kition: editores MCP open source para IA",
+        "new": "Reseña de Kition AI: 16 editores de código abierto"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Análisis de Kition: espacio de trabajo gratuito y de código abierto (Apache-2.0) que da a agentes de IA acceso vía MCP a 16 kits de edición. Aún en beta, sin instalador, se compila desde el código fuente.",
+        "new": "Reseña de Kition AI según GitHub y su web: app de escritorio Apache-2.0, 16 editores para agentes, instaladores 0.2.9, IA de pago opcional. Sin probar."
+      },
+      {
+        "field": "pt.title",
+        "old": "Kition: o pacote profissional aberto para agentes de IA",
+        "new": "Análise do Kition: 16 editores para você e seu agente de IA"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Kition: editores MCP open source para IA",
+        "new": "Análise do Kition AI: 16 editores de código aberto"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Kition: workspace gratuito e de código aberto (Apache-2.0) que dá a agentes de IA acesso via MCP a 16 kits de edição. Ainda em beta, sem instalador, compila a partir do código-fonte.",
+        "new": "Análise do Kition AI segundo o GitHub, o site e a doc: app Apache-2.0, 16 editores para agentes, instaladores 0.2.9, IA paga opcional. Sem teste prático."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Kition: الحزمة المهنية المفتوحة لوكلاء الذكاء الاصطناعي",
+        "new": "مراجعة Kition — 16 محررًا لك ولوكيل الذكاء الاصطناعي"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Kition: محررات MCP مفتوحة للوكلاء",
+        "new": "مراجعة Kition AI — 16 محررًا مفتوح المصدر للوكلاء"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Kition: بيئة عمل مجانية مفتوحة المصدر (Apache-2.0) تمنح وكلاء الذكاء الاصطناعي عبر MCP وصولاً إلى 16 حزمة تحرير. لا يزال beta، لا يوجد مثبّت، يُبنى من الكود المصدري.",
+        "new": "مراجعة Kition AI من GitHub والموقع والوثائق: تطبيق سطح مكتب برخصة Apache-2.0، و16 محررًا للوكلاء، ومثبّتات 0.2.9، وذكاء اصطناعي مدفوع اختياري."
+      },
+      {
+        "field": "ko.title",
+        "old": "Kition 리뷰: AI 에이전트를 위한 오픈 프로 스위트",
+        "new": "Kition 리뷰: 사용자와 AI 에이전트의 편집기 16개"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Kition 리뷰: 에이전트용 오픈소스 MCP 편집기",
+        "new": "Kition AI 리뷰: AI 에이전트용 오픈소스 편집기 16개"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Kition 리뷰: MCP를 통해 AI 에이전트에게 16개 편집 키트 접근 권한을 주는 무료 오픈소스(Apache-2.0) 워크스페이스. 아직 베타, 설치 프로그램 없음, 소스에서 빌드.",
+        "new": "Kition AI 리뷰: GitHub·공식 사이트·문서 기준 Apache-2.0 데스크톱 앱, 에이전트용 편집기 16개, 0.2.9 설치 파일, 선택형 유료 AI. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "Full refresh: v0.2.9 installers, attributed claims, Kition AI/GitHub/download intent in titles and metas",
+    "queries": [
+      "kition ai",
+      "kition",
+      "kition github",
+      "how to download"
+    ],
+    "baseline": {
+      "position": 6.09,
+      "impressions": 162,
+      "clicks": 1,
+      "ctr": 0.006172839506172839,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "deba6ebb-7eec-44aa-a635-6c6d35b807af",
+    "slug": "power-local-llm/inbox-zero-review",
+    "date": "2026-12-23T15:56:13.690Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Inbox Zero Review: AI Email Assistant, Pricing, License",
+        "new": "Inbox Zero Review: AI Email Assistant, GitHub, Pricing"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Inbox Zero sorts Gmail and Outlook mail and drafts replies in your tone, hosted or self-hosted. Pricing, AGPL license terms, privacy and limits.",
+        "new": "Inbox Zero AI email assistant for Gmail and Outlook: GitHub code, hosted pricing, AGPL license terms, self-hosting and data flow. Not tested hands-on."
+      },
+      {
+        "field": "de.title",
+        "old": "Inbox Zero im Test: KI-E-Mail-Assistent für Gmail und Outlook",
+        "new": "Inbox Zero Rezension: KI-E-Mail-Assistent für Gmail und Outlook"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Inbox Zero Rezension: KI-E-Mail-Assistent, Preise, Lizenz",
+        "new": "Inbox Zero Rezension: KI-E-Mail-Assistent, GitHub, Preise"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Inbox Zero sortiert Gmail- und Outlook-Mails und entwirft Antworten in Ihrem Ton, gehostet oder selbst betrieben. Preise, AGPL-Lizenz, Datenschutz.",
+        "new": "Inbox Zero, KI-E-Mail-Assistent für Gmail und Outlook: GitHub-Code, Preise des gehosteten Dienstes, AGPL-Lizenzbedingungen, Self-Hosting und Datenfluss."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña de Inbox Zero: asistente de correo con IA y precios",
+        "new": "Reseña de Inbox Zero: asistente de correo con IA, GitHub"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Inbox Zero ordena el correo de Gmail y Outlook y redacta respuestas con tu tono, alojado o autoalojado. Precios, licencia AGPL y privacidad.",
+        "new": "Inbox Zero, asistente de correo con IA para Gmail y Outlook: código en GitHub, precios, licencia AGPL, autoalojamiento y flujo de datos. Sin probar."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test d\\'Inbox Zero : assistant e-mail IA pour Gmail et Outlook",
+        "new": "Avis sur Inbox Zero : assistant e-mail IA pour Gmail et Outlook"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Avis Inbox Zero : assistant e-mail IA, tarifs et licence",
+        "new": "Avis Inbox Zero : assistant e-mail IA, GitHub, tarifs"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Inbox Zero trie le courrier Gmail et Outlook et prérédige des réponses dans votre style, hébergé ou auto-hébergé. Tarifs, licence AGPL, confidentialité.",
+        "new": "Inbox Zero, assistant e-mail IA pour Gmail et Outlook : code GitHub, tarifs, licence AGPL, auto-hébergement et flux de données. Non testé en pratique."
+      },
+      {
+        "field": "ja.title",
+        "old": "Inbox Zeroレビュー：GmailとOutlook向けAIメールアシスタント",
+        "new": "Inbox Zeroレビュー:Gmail・Outlook向けAIメール"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Inbox Zeroレビュー：AIメール整理、料金、ライセンス",
+        "new": "Inbox Zeroレビュー:AIメール、GitHub、料金"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Inbox ZeroはGmailとOutlookのメールを仕分け、あなたの文体で返信を下書きします。ホスト型とセルフホスト型。料金、AGPLの追加条件、プライバシーを解説。",
+        "new": "Inbox ZeroはGmailとOutlook向けのAIメールアシスタントです。GitHubのコード、ホスト版の料金、AGPLライセンスの条件、セルフホスト、データの流れを解説します。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do Inbox Zero: e-mail com IA, preços e licença",
+        "new": "Análise do Inbox Zero: assistente de e-mail com IA, GitHub"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Inbox Zero organiza e-mails do Gmail e do Outlook e redige respostas no seu tom, hospedado ou auto-hospedado. Preços, licença AGPL e privacidade.",
+        "new": "Inbox Zero, assistente de e-mail com IA para Gmail e Outlook: código no GitHub, preços, licença AGPL, auto-hospedagem e fluxo de dados. Não testado."
+      },
+      {
+        "field": "zh.title",
+        "old": "Inbox Zero 评测：适用于 Gmail 和 Outlook 的 AI 邮件助手",
+        "new": "Inbox Zero点评:Gmail和Outlook的AI邮件助手"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Inbox Zero 评测：AI 邮件助手、价格与许可证",
+        "new": "Inbox Zero点评:AI邮件助手、GitHub、价格"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Inbox Zero 整理 Gmail 和 Outlook 邮件，并按您的语气起草回复，可托管或自建。价格、AGPL 许可证附加条款与隐私要点。",
+        "new": "Inbox Zero 是面向 Gmail 和 Outlook 的 AI 邮件助手:GitHub 代码、托管版价格、AGPL 许可条款、自托管与数据流向。PromptQuorum 未实测。"
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Inbox Zero: مساعد بريد إلكتروني بالذكاء الاصطناعي لـ Gmail وOutlook",
+        "new": "مراجعة Inbox Zero: مساعد بريد بالذكاء الاصطناعي"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Inbox Zero: مساعد بريد بالذكاء الاصطناعي والأسعار",
+        "new": "مراجعة Inbox Zero: مساعد بريد ذكي وGitHub والأسعار"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "يرتّب Inbox Zero بريد Gmail وOutlook ويجهّز ردودًا بنبرتك، مستضافًا أو ذاتي الاستضافة. الأسعار وشروط رخصة AGPL والخصوصية والحدود وما لم نتحقق منه.",
+        "new": "Inbox Zero مساعد بريد بالذكاء الاصطناعي لـ Gmail وOutlook — شيفرة GitHub وأسعار النسخة المستضافة وشروط رخصة AGPL والاستضافة الذاتية وتدفق البيانات."
+      },
+      {
+        "field": "ko.title",
+        "old": "Inbox Zero 리뷰: Gmail·Outlook용 AI 이메일 어시스턴트",
+        "new": "Inbox Zero 리뷰: Gmail·Outlook용 AI 메일 비서"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Inbox Zero 리뷰: AI 메일 정리, 요금, 라이선스",
+        "new": "Inbox Zero 리뷰: AI 메일 비서, GitHub, 요금"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Inbox Zero는 Gmail·Outlook 메일을 분류하고 사용자 말투로 답장 초안을 작성합니다. 호스팅과 자체 호스팅. 요금, AGPL 추가 조건, 개인정보를 정리했습니다.",
+        "new": "Gmail과 Outlook용 AI 메일 비서 Inbox Zero의 GitHub 코드, 호스팅 요금, AGPL 라이선스 조건, 셀프 호스팅, 데이터 흐름을 정리했습니다. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "Refresh: GitHub and open-source query coverage in title, meta and FAQ; Rezension/Avis/点评 wording; prices and license re-read 23 Dec 2026",
+    "queries": [
+      "inbox zero github",
+      "inbox zero ai",
+      "inbox zero app",
+      "inbox zero self hosted",
+      "inbox zero open source"
+    ],
+    "baseline": {
+      "position": 12.79,
+      "impressions": 820,
+      "clicks": 2,
+      "ctr": 0.0024390243902439024,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4bd2239f-1717-4314-a3f9-8d7dc83c8ed7",
+    "slug": "power-local-llm/aqbot-review",
+    "date": "2026-12-23T16:08:14.811Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "AQBot is an open-source desktop AI client with agents, MCP, document chat and a local API gateway for macOS, Windows and Linux. What is confirmed.",
+        "new": "AQBot is an open-source desktop AI client with agents, MCP, document chat and a local API gateway for macOS, Windows and Linux. What the maker states."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "AQBot ist ein quelloffener Desktop-KI-Client mit Agenten, MCP, Dokumenten-Chat und lokalem API-Gateway für macOS, Windows und Linux. Was belegt ist.",
+        "new": "AQBot ist ein quelloffener Desktop-KI-Client mit Agenten, MCP, Dokumenten-Chat und lokalem API-Gateway für macOS, Windows, Linux. Laut Hersteller."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "AQBot est un client IA de bureau open source avec agents, MCP, discussion sur documents et passerelle API locale. Ce qui est confirmé, ou non.",
+        "new": "AQBot est un client IA de bureau open source avec agents, MCP, discussion sur documents et passerelle API locale. Ce que l’éditeur indique, sans test."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "AQBot es un cliente de IA de escritorio de código abierto con agentes, MCP, chat con documentos y pasarela API local. Qué está confirmado y qué no.",
+        "new": "AQBot es un cliente de IA de escritorio de código abierto con agentes, MCP, chat con documentos y pasarela API local. Lo que indica el desarrollador."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O AQBot é um cliente de IA para desktop de código aberto com agentes, MCP, chat com documentos e gateway de API local. O que está confirmado.",
+        "new": "O AQBot é um cliente de IA para desktop de código aberto com agentes, MCP, chat com documentos e gateway de API local. O que o desenvolvedor informa."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "AQBotは、エージェント、MCP、ドキュメントチャット、ローカルAPIゲートウェイを備えたオープンソースのデスクトップAIクライアントです。確認できたことと、できなかったことをまとめました。",
+        "new": "AQBotは、エージェント、MCP、ドキュメントチャット、ローカルAPIゲートウェイを備えたオープンソースのデスクトップAIクライアントです。開発元の説明と、確認できなかったことをまとめました。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "AQBot 是支持 macOS、Windows 和 Linux 的开源桌面 AI 客户端，带智能体、MCP、文档对话和本地 API 网关。已确认和未确认的内容一览。",
+        "new": "AQBot 是支持 macOS、Windows 和 Linux 的开源桌面 AI 客户端，带智能体、MCP、文档对话和本地 API 网关。开发者的说明与未核实的内容一览。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "AQBot은 에이전트, MCP, 문서 채팅, 로컬 API 게이트웨이를 갖춘 오픈소스 데스크톱 AI 클라이언트입니다. 확인된 내용과 확인되지 않은 내용을 정리했습니다.",
+        "new": "AQBot은 에이전트, MCP, 문서 채팅, 로컬 API 게이트웨이를 갖춘 오픈소스 데스크톱 AI 클라이언트입니다. 개발사의 설명과 확인하지 못한 내용을 정리했습니다."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "AQBot عميل ذكاء اصطناعي مفتوح المصدر لسطح المكتب مع وكلاء وMCP ودردشة مع المستندات وبوابة API محلية. ما الذي تأكد وما الذي لم يتأكد.",
+        "new": "AQBot عميل ذكاء اصطناعي مفتوح المصدر لسطح المكتب مع وكلاء وMCP ودردشة مع المستندات وبوابة API محلية. ما يقوله المطوّر وما لم يتأكد."
+      }
+    ],
+    "reason": "Refresh: meta descriptions now attribute to the maker (was 'what is confirmed'); no GSC data beyond brand queries",
+    "queries": [
+      "aqbot",
+      "abqtbot",
+      "aq bot"
+    ],
+    "baseline": {
+      "position": 9.3,
+      "impressions": 225,
+      "clicks": 2,
+      "ctr": 0.008888888888888889,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null

@@ -15,16 +15,18 @@
  *  - certification.available === false means the standard exists on paper but no product
  *    has actually been certified under it yet — do not let article prose imply otherwise.
  *
+ * Spain legal-status, power-threshold and registration fields: re-read from the BOE text of RD 244/2019 on 2026-12-23 (price and yield fields not re-checked).
  * Last fact-checked: 2026-07-02 (country rows). Partial re-check 2026-11-20, ONLY: Portugal (800 W tier per Decreto-Lei 130/2026,
  * figure taken from the government press release; decree text on dre.pt not retrieved), Germany (registration, limits, storage note per ADAC /
- * Verbraucherzentrale), UL 3700 note, and the US state block (re-verified 2026-10-19). Spain, Brazil, Mexico, Gulf/MENA and the US row are
+ * Verbraucherzentrale), UL 3700 note, and the US state block (re-verified 2026-10-19). Brazil, Mexico, Gulf/MENA and the US row (and Spain's price and yield fields) are
  * NOT re-verified since 2026-07-02 (a 2026-11-20 news check found no plug-in rules for Spain/Mexico/Brazil, but sources were not re-read).
  */
 
 export type LegalStatus =
-  | 'Explicitly legal — dedicated simplified regime'
+  | 'Simplified regime per ADAC (read 2026-11-20)'
+  | 'Simplified regime per Portuguese govt release (2026-06-24)'
   | 'Legal — falls under general solar rules, no dedicated carve-out'
-  | 'Ambiguous / gray area'
+  | 'No plug-in-specific regime in BOE text (read 2026-12-23)'
   | 'Unregulated / nascent — no explicit permission or prohibition'
   | 'Varies by state/emirate/region';
 
@@ -248,9 +250,9 @@ export const COUNTRY_DATA: CountryEntry[] = [
   {
     country: 'Germany',
     code: 'de',
-    legalStatus: 'Explicitly legal — dedicated simplified regime',
+    legalStatus: 'Simplified regime per ADAC (read 2026-11-20)',
     legalStatusNote:
-      'Independently re-verified 2026-07-02 against primary legal text (superseding the earlier reference-market flag). § 8 EEG 2023 (gesetze-im-internet.de) is the governing statute for "Steckersolargeräte." Standard plug-in units (no integrated battery) qualify for the full simplified regime described below; storage-equipped balcony systems remain OUTSIDE this simplified regime and are registered with the grid operator (Netzbetreiber) as well as in MaStR; per the Verbraucherzentrale (checked 2026-11-20) VDE-AR-N 4105 offers a simplified self-filed procedure (form F.1.2) up to 800W, but not every operator accepts it yet and operators may keep the earlier rule version until 1 March 2027 — a material caveat for any BSOL-08/09 content that discusses battery-equipped kits in a German context.',
+      'Read on 2026-07-02 in § 8 EEG 2023 (gesetze-im-internet.de), superseding the earlier reference-market flag. § 8 EEG 2023 is the governing statute for "Steckersolargeräte." Standard plug-in units (no integrated battery) qualify for the full simplified regime described below; storage-equipped balcony systems remain OUTSIDE this simplified regime and are registered with the grid operator (Netzbetreiber) as well as in MaStR; per the Verbraucherzentrale (read 2026-11-20) VDE-AR-N 4105 offers a simplified self-filed procedure (form F.1.2) up to 800W, but not every operator accepts it yet and operators may keep the earlier rule version until 1 March 2027 — a material caveat for any BSOL-08/09 content that discusses battery-equipped kits in a German context.',
     powerLimitW: 800,
     powerLimitNote:
       '800 VA inverter AC output cap, unchanged since the May 2024 Solarpaket I reform. Now dually anchored in two sources: § 8 EEG 2023 (legal ceiling) and DIN VDE V 0126-95 (technical/safety product standard, effective 2025-12-01 — the first dedicated EU product standard for plug-in solar devices). Confirmed current, no further change since 2024.',
@@ -283,12 +285,12 @@ export const COUNTRY_DATA: CountryEntry[] = [
   {
     country: 'Spain',
     code: 'es',
-    legalStatus: 'Ambiguous / gray area',
+    legalStatus: 'No plug-in-specific regime in BOE text (read 2026-12-23)',
     legalStatusNote:
-      'RD 244/2019 legalized self-consumption broadly and "vertido cero" (zero-export) self-consumption is exempt from access/connection permits, but sources conflict on whether small plug-in kits get a genuine simplified exemption. Vendor/press sources claim ≤800W plug-in kits need no project/installer certificate/registration; a detailed legal-focused source says Spain has NOT adopted a dedicated balcony-solar regime like Germany/Austria/NL and full formalities (CIE certificate, REBT compliance, Comunidad Autónoma registry, distributor notification) still apply. Do not assert a codified 800W exemption as settled fact.',
-    powerLimitW: 800,
-    powerLimitNote: 'Commonly cited but UNCERTAIN — appears EU/marketing-derived rather than a codified Spanish statutory threshold (unlike Portugal\'s codified 800W tier).',
-    registrationRequired: 'UNCERTAIN — conflicting sources; treat as "may require full RD 244/2019 formalities" until confirmed otherwise per installation.',
+      'The BOE text of RD 244/2019 (read by PromptQuorum on 23 December 2026, https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089) contains no plug-in-specific regime and does not use the words balcony or plug-in. It requires an anti-spill device for zero-export self-consumption (art. 4.1.a), exempts such generation from access and connection permits (art. 7.1.b.i) and sets 800 VA as the threshold above which zero-export generators connect through a dedicated circuit (ITC-BT-40 amendment). Art. 20.1 makes the autonomous communities responsible for registering installations. The text does not say whether a kit needs an installer certificate or a registry entry. General information, not legal advice.',
+    powerLimitW: null,
+    powerLimitNote: '800 VA: above it, a dedicated circuit is needed',
+    registrationRequired: 'Not stated in RD 244/2019; ask your autonomous community',
     certification: {
       standard: 'VDE-AR-N 4105-certified microinverter + CE marking (no distinct Spanish-specific standard found)',
       available: true,
@@ -296,8 +298,9 @@ export const COUNTRY_DATA: CountryEntry[] = [
     avgYieldKwhPerKwp: null,
     avgYieldNote: 'Spain-specific figure not obtained this pass; broader Mediterranean/southern Europe range (1,200–1,700 kWh/kWp) is a regional estimate, not Spain-specific — do not present as a precise Spain figure.',
     typicalPrice: '€589–€999 for a 600–800W kit',
-    typicalPriceVerified: true,
+    typicalPriceVerified: false, // price not re-checked since 2026-07-02 (header note); flag corrected 2026-12-23
     sourceUrls: [
+      'https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089',
       'https://wwwhatsnew.com',
       'https://elvecinosolar.es',
       'https://mejorkitsolares.com',
@@ -307,7 +310,7 @@ export const COUNTRY_DATA: CountryEntry[] = [
   {
     country: 'Portugal',
     code: 'pt',
-    legalStatus: 'Explicitly legal — dedicated simplified regime',
+    legalStatus: 'Simplified regime per Portuguese govt release (2026-06-24)',
     legalStatusNote:
       'Decreto-Lei n.º 15/2022 (14 Jan 2022) governs UPAC self-consumption units; plug-in kits are treated as UPAC but the law\'s lowest power tier functions as a de facto simplified regime for them. Updated 2026-11-20: Decreto-Lei n.º 130/2026 (published 29 Jun 2026, in force 60 days later, i.e. 28 Aug 2026) raises that tier from 700W to 800W for systems with no grid injection (Portuguese government announcement 24 Jun 2026; CMS Portugal note for publication/entry-into-force dates). The 800W figure is taken from the government press release, not from the decree text itself.',
     powerLimitW: 800,
