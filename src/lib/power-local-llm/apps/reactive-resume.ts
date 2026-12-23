@@ -50,7 +50,7 @@ export const app: ToolRecord = {
     googlePlay: 'https://play.google.com/store/apps/details?id=me.rxresu',
   },
   installEffort: 'hosted',
-  installEvidence: 'On 2026-12-23 rxresu.me offered the full web app in the browser (free account needed to build and download a resume; the ATS checker works without sign-in). The same site links a free iOS app (App Store listing, US storefront, v1.0.3) and an Android app (Google Play, id me.rxresu). Self-hosting (Docker, Vercel, Cloudflare Workers) is optional and needs PostgreSQL plus upload storage, so it is not the easiest path.',
+  installEvidence: 'According to rxresu.me and its docs, read on 23 December 2026, the full web app runs in the browser (the docs say a free account is needed to build and download a resume; the ATS checker works without sign-in). The same site links a free iOS app (App Store listing, US storefront, v1.0.3) and an Android app (Google Play, id me.rxresu). Self-hosting (Docker, Vercel, Cloudflare Workers) is optional and needs PostgreSQL plus upload storage, so it is not the easiest path.',
   mcpSupport: true,
   tagline: {
     en: 'Free, open-source (MIT) resume and cover-letter builder with job-application tracking and an optional AI assistant that uses a provider you connect; use it online or self-host it',
@@ -69,7 +69,7 @@ export const app: ToolRecord = {
     version: '6.1.3',
     versionSourceUrl: 'https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3',
   },
-  verdict: 'Best for job seekers who want a free, open-source resume and cover-letter builder with PDF, Word, Markdown and JSON export that they can use online or self-host; the AI assistant is optional and sends your document to the provider you connect, an account is needed to build and download, and PromptQuorum has not tested it.',
+  verdict: 'Best for job seekers who want a free, open-source resume and cover-letter builder with PDF, Word, Markdown and JSON export that they can use online or self-host; according to its privacy policy, the optional AI assistant sends your document content to the provider you connect, an account is needed to build and download, and PromptQuorum has not tested it.',
   hqCountry: 'DE',
   hqCountrySource: 'https://docs.rxresu.me/legal/terms-of-service',
   lastVerifiedDate: '2026-12-23',

@@ -29,7 +29,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Reactive Resume',
     title: 'Reactive Resume Review: Free Open-Source Resume Builder',
     seoTitle: 'Reactive Resume Review: Open-Source Resume Builder',
-    intro: 'Reactive Resume ([rxresu.me](https://rxresu.me), source code at [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) is a free, open-source web app for writing resumes and cover letters, checking them, and tracking job applications. You can use the hosted service, install the iOS or Android app, or run the whole application on your own server. This review covers what it does, how to get it, its license, pricing and privacy statements, and where it sits next to other writing tools in the directory. PromptQuorum has not tested the app hands-on; every statement comes from the maker\'s pages, the GitHub repository and the store listings, read on 23 December 2026.',
+    intro: 'Reactive Resume ([rxresu.me](https://rxresu.me), source code at [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) is a free, open-source web app for writing resumes and cover letters, checking them, and tracking job applications. You can use the hosted service, install the iOS or Android app, or run the whole application on your own server. This review covers what it does, how to get it, its license, pricing and privacy statements, and where it sits next to other writing tools in the directory. PromptQuorum has not tested the app hands-on; every statement comes from the pages named in Sources, read on 23 December 2026.',
     metaDescription: 'Reactive Resume review from its README, docs and privacy policy: MIT resume builder, Docker self-hosting, ATS checker, optional AI. Not hands-on tested.',
     readTime: '8 min read',
     targetKeywords: [
@@ -40,7 +40,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Reactive Resume AI',
       'Reactive Resume privacy',
     ],
-    leadAnswerBlock: `**According to its README (read on 23 December 2026), the free, MIT-licensed Reactive Resume builds resumes and cover letters online at [rxresu.me](https://rxresu.me), on iOS and Android, or on your own server.** AI features use a provider you connect, so privacy depends on switching them on.`,
+    leadAnswerBlock: `**According to its README (read on 23 December 2026), the free, MIT-licensed Reactive Resume builds resumes and cover letters online, on iOS and Android, or self-hosted.** Per its privacy policy, AI features send prompts and document content to your connected provider; the hosted service stores documents regardless.`,
     quickAnswerTop: {
       en: {
         question: 'What is Reactive Resume and what does it cost?',
@@ -75,7 +75,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'You write your resume next to a live preview of the finished page, pick a template, and download it as a file or share a link. According to the README, the AI helper is optional and uses a provider you connect yourself.' },
         ],
         items: [
-          'Export formats are PDF, Word, Markdown and JSON; import accepts Reactive Resume JSON, JSON Resume, LinkedIn data exports, PDF and Word',
+          'According to the README, export formats are PDF, Word, Markdown and JSON; import accepts Reactive Resume JSON, JSON Resume, LinkedIn data exports, PDF and Word',
           'Beyond resumes it covers standalone cover letters, readability and job-posting keyword checks, and an application tracker',
           'Self-hosting needs PostgreSQL and upload storage; the project documents Docker, Vercel, Cloudflare Workers and a Hostinger template',
           'The AI assistant proposes edits you accept or reject, and can use OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama or compatible endpoints',
@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Source code (GitHub)', 'How to get it': '[reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)' },
           { 'Option': 'Service status', 'How to get it': '[status.rxresu.me](https://status.rxresu.me)' },
         ],
-        note: 'The latest release is **6.1.3**, published on 17 December 2026, and the last upstream update was the latest commit on 23 December 2026, per [GitHub](https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3), read on 23 December 2026. The App Store listing (US storefront) shows the iOS app at version 1.0.3, released on 18 December 2026, and requires iOS or iPadOS 17.4 or later; the Google Play listing (US storefront, English) shows an update on 18 December 2026. According to the v6.1.1 release notes, native updates ship as separate store builds.',
+        note: 'The latest release is **6.1.3**, published on 17 December 2026, and the last upstream update was the latest commit on 23 December 2026, per [GitHub](https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3), read on 23 December 2026. The App Store listing (US storefront) shows the iOS app at version 1.0.3, dated 18 December 2026, and requires iOS or iPadOS 17.4 or later; the Google Play listing (US storefront, English) shows an update on 18 December 2026. According to the v6.1.1 release notes, native updates ship as separate store builds.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -135,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Build and start the stack', whyItMatters: 'Run `docker compose up -d --build`, which builds the app and starts PostgreSQL, Redis and SeaweedFS.' },
           { title: 'Open the app', whyItMatters: 'Browse to `http://localhost:3000`.' },
         ],
-        note: 'According to the [Docker guide](https://docs.rxresu.me/self-hosting/docker), a setup with published images needs two containers (the app and PostgreSQL) and three required settings (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), at least 1 vCPU and 1 GB of memory (2 GB with PostgreSQL on the same host) and 10 GB of disk to start. Images are listed for linux/amd64 and linux/arm64, and beyond local tests the guide recommends a domain with an HTTPS reverse proxy. Its compose example publishes port 3000, and Docker publishes a port on all network interfaces unless you bind it to an address, so check who can reach it; the guide says to keep port 3000 private behind the proxy. `FLAG_DISABLE_SIGNUPS="true"` turns off new sign-ups. According to the v6.1.3 notes, new Compose volumes use PostgreSQL 19, and existing volumes should keep the major version that created them.',
+        note: 'According to the [Docker guide](https://docs.rxresu.me/self-hosting/docker), a setup with published images needs two containers (the app and PostgreSQL) and three required settings (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), at least 1 vCPU and 1 GB of memory (2 GB with PostgreSQL on the same host) and 10 GB of disk to start. Images are listed for linux/amd64 and linux/arm64, and beyond local tests the guide recommends a domain with an HTTPS reverse proxy. Its compose example publishes port 3000, and according to Docker\'s documentation a published port listens on all network interfaces unless it is bound to an address, so check who can reach it; the guide says to keep port 3000 private behind the proxy. `FLAG_DISABLE_SIGNUPS="true"` turns off new sign-ups. According to the v6.1.3 notes, new Compose volumes use PostgreSQL 19, and existing volumes should keep the major version that created them.',
       },
       pricingLicense: {
         id: 'reactive-resume-pricing-license',
@@ -214,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { url: 'https://docs.rxresu.me/getting-started', title: 'Reactive Resume docs', description: 'Getting started guide and account requirement.' },
           { url: 'https://docs.rxresu.me/legal/privacy-policy', title: 'Privacy policy', description: 'Data handling, AI provider and retention statements, last revised 23 December 2026.' },
           { url: 'https://docs.rxresu.me/legal/terms-of-service', title: 'Terms of service', description: 'Operator, governing law and warranty terms.' },
-          { url: 'https://apps.apple.com/us/app/reactive-resume/id6823975835', title: 'Reactive Resume on the App Store', description: 'iOS listing (US storefront): free, version 1.0.3, released 18 December 2026, iOS 17.4 or later.' },
+          { url: 'https://apps.apple.com/us/app/reactive-resume/id6823975835', title: 'Reactive Resume on the App Store', description: 'iOS listing (US storefront): free, version 1.0.3, dated 18 December 2026, iOS 17.4 or later.' },
           { url: 'https://play.google.com/store/apps/details?id=me.rxresu', title: 'Reactive Resume on Google Play', description: 'Android listing (US storefront, English): update dated 18 December 2026.' },
           { url: 'https://docs.rxresu.me/self-hosting/docker', title: 'Self-hosting with Docker', description: 'Requirements, required settings, ports and the sign-up flag.' },
           { url: 'https://docs.rxresu.me/guides/using-the-ats-checker', title: 'ATS checker guide', description: 'What the score means, file limits and the in-browser check.' },
@@ -248,7 +248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Reactive Resume',
     title: 'Reactive Resume Rezension: Kostenloser Open-Source-Lebenslauf-Baukasten',
     seoTitle: 'Reactive Resume Rezension: Open-Source-Lebenslauf-Tool',
-    intro: 'Reactive Resume ([rxresu.me](https://rxresu.me), Quellcode unter [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) ist eine kostenlose, quelloffene Web-App, um Lebensläufe und Anschreiben zu schreiben, zu prüfen und Bewerbungen zu verwalten. Sie können den gehosteten Dienst nutzen, die iOS- oder Android-App installieren oder die gesamte Anwendung auf einem eigenen Server betreiben. Diese Review behandelt Funktionen, Bezugswege, Lizenz sowie Preis- und Datenschutzangaben und die Einordnung neben anderen Schreibwerkzeugen im Verzeichnis. PromptQuorum hat die App nicht praktisch getestet; alle Aussagen stammen aus den Seiten des Herstellers, dem GitHub-Repository und den Store-Einträgen, gelesen am 23. Dezember 2026.',
+    intro: 'Reactive Resume ([rxresu.me](https://rxresu.me), Quellcode unter [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) ist eine kostenlose, quelloffene Web-App, um Lebensläufe und Anschreiben zu schreiben, zu prüfen und Bewerbungen zu verwalten. Sie können den gehosteten Dienst nutzen, die iOS- oder Android-App installieren oder die gesamte Anwendung auf einem eigenen Server betreiben. Diese Review behandelt Funktionen, Bezugswege, Lizenz sowie Preis- und Datenschutzangaben und die Einordnung neben anderen Schreibwerkzeugen im Verzeichnis. PromptQuorum hat die App nicht praktisch getestet; alle Aussagen stammen aus den unter Quellen genannten Seiten, gelesen am 23. Dezember 2026.',
     metaDescription: 'Reactive Resume Rezension nach README, Doku und Datenschutzerklärung: MIT-Lebenslauf-Tool, Docker-Self-Hosting, ATS-Checker, optionale KI. Nicht getestet.',
     readTime: '8 Min. Lesezeit',
     targetKeywords: [
@@ -258,7 +258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Reactive Resume KI',
       'Reactive Resume Datenschutz',
     ],
-    leadAnswerBlock: `**Laut README (gelesen am 23. Dezember 2026) ist Reactive Resume ein kostenloser, MIT-lizenzierter Baukasten für Lebenslauf und Anschreiben, nutzbar online unter [rxresu.me](https://rxresu.me), als iOS- und Android-App oder auf einem eigenen Server.** KI-Funktionen nutzen einen Anbieter, den Sie verbinden; der Datenschutz hängt davon ab, ob Sie sie einschalten.`,
+    leadAnswerBlock: `**Laut README (gelesen am 23. Dezember 2026) ist Reactive Resume ein kostenloser, MIT-lizenzierter Baukasten für Lebenslauf und Anschreiben, nutzbar online, als iOS- und Android-App oder selbst gehostet.** Laut Datenschutzerklärung gehen bei eingeschalteten KI-Funktionen Prompts und Dokumentinhalte an den verbundenen Anbieter; der gehostete Dienst speichert Dokumente ohnehin.`,
     quickAnswerTop: {
       de: {
         question: 'Was ist Reactive Resume und was kostet es?',
@@ -293,7 +293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Sie schreiben Ihren Lebenslauf neben einer Live-Vorschau der fertigen Seite, wählen eine Vorlage und laden ihn als Datei herunter oder teilen einen Link. Laut README ist der KI-Helfer optional und nutzt einen Anbieter, den Sie selbst verbinden.' },
         ],
         items: [
-          'Exportformate sind PDF, Word, Markdown und JSON; importiert werden Reactive-Resume-JSON, JSON Resume, LinkedIn-Datenexporte, PDF und Word',
+          'Laut README sind die Exportformate PDF, Word, Markdown und JSON; importiert werden Reactive-Resume-JSON, JSON Resume, LinkedIn-Datenexporte, PDF und Word',
           'Über den Lebenslauf hinaus gibt es eigenständige Anschreiben, Lesbarkeits- und Stellenanzeigen-Keyword-Prüfungen sowie einen Bewerbungs-Tracker',
           'Self-Hosting braucht PostgreSQL und Speicher für Uploads; das Projekt dokumentiert Docker, Vercel, Cloudflare Workers und eine Hostinger-Vorlage',
           'Der KI-Assistent schlägt Änderungen vor, die Sie annehmen oder ablehnen, und kann OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama oder kompatible Endpunkte nutzen',
@@ -353,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Stack bauen und starten', whyItMatters: 'Führen Sie `docker compose up -d --build` aus; das baut die App und startet PostgreSQL, Redis und SeaweedFS.' },
           { title: 'App öffnen', whyItMatters: 'Rufen Sie `http://localhost:3000` im Browser auf.' },
         ],
-        note: 'Laut [Docker-Anleitung](https://docs.rxresu.me/self-hosting/docker) braucht ein Setup mit veröffentlichten Images zwei Container (App und PostgreSQL) und drei Pflichteinstellungen (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), mindestens 1 vCPU und 1 GB Arbeitsspeicher (2 GB, wenn PostgreSQL auf demselben Host läuft) sowie 10 GB Speicherplatz zum Start. Genannt werden Images für linux/amd64 und linux/arm64; über lokale Tests hinaus empfiehlt die Anleitung eine Domain mit HTTPS-Reverse-Proxy. Das Compose-Beispiel veröffentlicht Port 3000, und Docker veröffentlicht einen Port auf allen Netzwerkschnittstellen, sofern Sie ihn nicht an eine Adresse binden; prüfen Sie daher, wer ihn erreichen kann, denn die Anleitung rät, Port 3000 hinter dem Proxy privat zu halten. `FLAG_DISABLE_SIGNUPS="true"` schaltet neue Registrierungen ab. Laut den Hinweisen zu v6.1.3 verwenden neue Compose-Volumes PostgreSQL 19; bestehende Volumes sollten die Hauptversion behalten, mit der sie angelegt wurden.',
+        note: 'Laut [Docker-Anleitung](https://docs.rxresu.me/self-hosting/docker) braucht ein Setup mit veröffentlichten Images zwei Container (App und PostgreSQL) und drei Pflichteinstellungen (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), mindestens 1 vCPU und 1 GB Arbeitsspeicher (2 GB, wenn PostgreSQL auf demselben Host läuft) sowie 10 GB Speicherplatz zum Start. Genannt werden Images für linux/amd64 und linux/arm64; über lokale Tests hinaus empfiehlt die Anleitung eine Domain mit HTTPS-Reverse-Proxy. Das Compose-Beispiel veröffentlicht Port 3000, und laut Docker-Dokumentation lauscht ein veröffentlichter Port auf allen Netzwerkschnittstellen, sofern er nicht an eine Adresse gebunden ist; prüfen Sie daher, wer ihn erreichen kann, denn die Anleitung rät, Port 3000 hinter dem Proxy privat zu halten. `FLAG_DISABLE_SIGNUPS="true"` schaltet neue Registrierungen ab. Laut den Hinweisen zu v6.1.3 verwenden neue Compose-Volumes PostgreSQL 19; bestehende Volumes sollten die Hauptversion behalten, mit der sie angelegt wurden.',
       },
       pricingLicense: {
         id: 'reactive-resume-pricing-license',
@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Reactive Resume',
     title: 'Avis sur Reactive Resume : créateur de CV gratuit et open source',
     seoTitle: 'Avis sur Reactive Resume : créateur de CV open source',
-    intro: 'Reactive Resume ([rxresu.me](https://rxresu.me), code source sur [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) est une application web gratuite et open source pour rédiger des CV et des lettres de motivation, les vérifier et suivre vos candidatures. Vous pouvez utiliser le service hébergé, installer l\'application iOS ou Android, ou faire tourner toute l\'application sur votre propre serveur. Ce test présente ses fonctions, les moyens de l\'obtenir, sa licence, ses déclarations sur le prix et la confidentialité, et sa place parmi les autres outils d\'écriture de l\'annuaire. PromptQuorum n\'a pas testé l\'application en pratique ; chaque affirmation provient des pages du créateur, du dépôt GitHub et des fiches des boutiques, lus le 23 décembre 2026.',
+    intro: 'Reactive Resume ([rxresu.me](https://rxresu.me), code source sur [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) est une application web gratuite et open source pour rédiger des CV et des lettres de motivation, les vérifier et suivre vos candidatures. Vous pouvez utiliser le service hébergé, installer l\'application iOS ou Android, ou faire tourner toute l\'application sur votre propre serveur. Cet avis présente ses fonctions, les moyens de l\'obtenir, sa licence, ses déclarations sur le prix et la confidentialité, et sa place parmi les autres outils d\'écriture de l\'annuaire. PromptQuorum n\'a pas testé l\'application en pratique ; chaque affirmation provient des pages citées dans Sources, lues le 23 décembre 2026.',
     metaDescription: 'Avis sur Reactive Resume d\'après son README, sa doc et sa politique de confidentialité : CV MIT, Docker, vérificateur ATS, IA facultative. Non testé.',
     readTime: '8 min de lecture',
     targetKeywords: [
@@ -476,7 +476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Reactive Resume IA',
       'Reactive Resume confidentialité',
     ],
-    leadAnswerBlock: `**Selon son README (lu le 23 décembre 2026), Reactive Resume est un créateur de CV et de lettres gratuit (licence MIT), utilisable en ligne sur [rxresu.me](https://rxresu.me), sur iOS, Android ou votre serveur.** L'IA passe par un fournisseur que vous connectez ; la confidentialité dépend de son activation.`,
+    leadAnswerBlock: `**Selon son README (lu le 23 décembre 2026), Reactive Resume, gratuit sous licence MIT, crée CV et lettres en ligne, sur iOS, Android ou auto-hébergé.** Selon sa politique de confidentialité, l\'IA envoie prompts et documents au fournisseur connecté ; le service hébergé stocke de toute façon vos documents.`,
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que Reactive Resume et combien coûte-t-il ?',
@@ -511,7 +511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Vous rédigez votre CV à côté d\'un aperçu en direct de la page finale, choisissez un modèle, puis le téléchargez comme fichier ou partagez un lien. Selon le README, l\'assistant d\'IA est facultatif et passe par un fournisseur que vous connectez vous-même.' },
         ],
         items: [
-          'Les formats d\'export sont PDF, Word, Markdown et JSON ; l\'import accepte le JSON Reactive Resume, JSON Resume, les exports de données LinkedIn, le PDF et Word',
+          'Selon le README, les formats d\'export sont PDF, Word, Markdown et JSON ; l\'import accepte le JSON Reactive Resume, JSON Resume, les exports de données LinkedIn, le PDF et Word',
           'Au-delà du CV, l\'outil propose des lettres de motivation autonomes, des contrôles de lisibilité et de mots-clés d\'offre d\'emploi, et un suivi des candidatures',
           'L\'auto-hébergement exige PostgreSQL et un stockage pour les fichiers ; le projet documente Docker, Vercel, Cloudflare Workers et un modèle Hostinger',
           'L\'assistant IA propose des modifications que vous acceptez ou refusez, et peut utiliser OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama ou des points d\'accès compatibles',
@@ -571,7 +571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Construire et démarrer la pile', whyItMatters: 'Exécutez `docker compose up -d --build`, qui construit l\'application et démarre PostgreSQL, Redis et SeaweedFS.' },
           { title: 'Ouvrir l\'application', whyItMatters: 'Allez sur `http://localhost:3000`.' },
         ],
-        note: 'Selon le [guide Docker](https://docs.rxresu.me/self-hosting/docker), une installation avec les images publiées demande deux conteneurs (l\'application et PostgreSQL) et trois réglages obligatoires (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), au moins 1 vCPU et 1 Go de mémoire (2 Go si PostgreSQL tourne sur le même hôte) et 10 Go de disque pour démarrer. Des images sont indiquées pour linux/amd64 et linux/arm64 ; au-delà d\'un test local, le guide recommande un domaine avec un proxy inverse HTTPS. L\'exemple Compose publie le port 3000, et Docker publie un port sur toutes les interfaces réseau sauf si vous le liez à une adresse : vérifiez donc qui peut l\'atteindre, car le guide conseille de garder le port 3000 privé derrière le proxy. `FLAG_DISABLE_SIGNUPS="true"` désactive les nouvelles inscriptions. Selon les notes de la v6.1.3, les nouveaux volumes Compose utilisent PostgreSQL 19 ; les volumes existants doivent garder la version majeure qui les a créés.',
+        note: 'Selon le [guide Docker](https://docs.rxresu.me/self-hosting/docker), une installation avec les images publiées demande deux conteneurs (l\'application et PostgreSQL) et trois réglages obligatoires (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), au moins 1 vCPU et 1 Go de mémoire (2 Go si PostgreSQL tourne sur le même hôte) et 10 Go de disque pour démarrer. Des images sont indiquées pour linux/amd64 et linux/arm64 ; au-delà d\'un test local, le guide recommande un domaine avec un proxy inverse HTTPS. L\'exemple Compose publie le port 3000, et, selon la documentation de Docker, un port publié écoute sur toutes les interfaces réseau sauf s\'il est lié à une adresse : vérifiez donc qui peut l\'atteindre, car le guide conseille de garder le port 3000 privé derrière le proxy. `FLAG_DISABLE_SIGNUPS="true"` désactive les nouvelles inscriptions. Selon les notes de la v6.1.3, les nouveaux volumes Compose utilisent PostgreSQL 19 ; les volumes existants doivent garder la version majeure qui les a créés.',
       },
       pricingLicense: {
         id: 'reactive-resume-pricing-license',
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Avec quels fournisseurs d\'IA fonctionne-t-il ?', a: 'Le README cite OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama et d\'autres points d\'accès compatibles ; les notes de la v6.1.1 ajoutent que des fournisseurs comme LM Studio peuvent se connecter sans clé API.' },
           { q: 'Puis-je l\'essayer sans compte ?', a: 'En partie seulement. Selon la documentation, vous pouvez parcourir les modèles et utiliser le vérificateur ATS sans connexion, mais créer et télécharger un CV exige un compte.' },
           { q: 'L\'application iOS remplace-t-elle l\'application web ?', a: 'La fiche de la boutique la décrit comme un outil pour créer et modifier CV et lettres, avec un compte nécessaire pour enregistrer les documents ; elle suit un numéro de version distinct de la version web.' },
-          { q: 'Reactive Resume vend-il les données de mon CV ?', a: 'Les sources ne contiennent pas de réponse globale par oui ou par non. Le README indique « no tracking, no ads, and no paid tier » (pas de traçage, pas de publicité, pas d\'offre payante) ; selon la politique de confidentialité, le service hébergé n\'inclut par défaut aucune publicité comportementale ni analyse tierce, et pour les données reçues par des applications d\'IA connectées elle indique « The Service does not sell this data or use it for advertising ». Selon la documentation, les pages web demandent aux moteurs de recherche de ne pas lister un CV tant que vous n\'activez pas « Show in search engines ». PromptQuorum n\'a pas testé le service ; lisez vous-même la [politique de confidentialité](https://docs.rxresu.me/legal/privacy-policy) avant d\'y déposer des données sensibles.' },
+          { q: 'Reactive Resume vend-il les données de mon CV ?', a: 'Les sources ne contiennent pas de réponse globale par oui ou par non. Le README indique « no tracking, no ads, and no paid tier » (pas de traçage, pas de publicité, pas d\'offre payante) ; selon la politique de confidentialité, le service hébergé n\'inclut par défaut aucune publicité comportementale ni analyse tierce, et pour les données reçues par des applications d\'IA connectées elle indique « The Service does not sell this data or use it for advertising ». Selon la documentation, les pages publiques demandent aux moteurs de recherche de ne pas lister un CV tant que vous n\'activez pas « Show in search engines ». PromptQuorum n\'a pas testé le service ; lisez vous-même la [politique de confidentialité](https://docs.rxresu.me/legal/privacy-policy) avant d\'y déposer des données sensibles.' },
           { q: 'Un score élevé au vérificateur ATS garantit-il que mon CV passe les logiciels de recrutement ?', a: 'Selon la documentation, le score reflète la fiabilité avec laquelle le texte sort du fichier, pas vos chances d\'obtenir le poste. Le vérificateur s\'exécute dans le navigateur, accepte des PDF jusqu\'à 25 Mo et ne peut pas vérifier les PDF protégés par mot de passe ; selon la documentation, le fichier n\'est pas envoyé. Un score d\'au moins 80 sans problème noté porte la mention « Reads cleanly ».' },
           { q: 'Reactive Resume fonctionne-t-il pour le japonais, le coréen, l\'arabe ou d\'autres écritures ?', a: 'Selon la documentation, des polices pour le chinois, le japonais, le coréen, l\'arabe, l\'hébreu et d\'autres écritures sont incluses, les caractères manquants basculent vers une police Noto adaptée, et le réglage de langue inverse la mise en page pour les langues s\'écrivant de droite à gauche comme l\'arabe et l\'hébreu et fixe les règles de la césure facultative, utile pour les langues à longs mots composés comme l\'allemand. L\'interface existe dans plus de 50 langues, et le dépôt contient des fichiers de langue pour l\'allemand, le japonais et le coréen. Dans le README et la documentation lus par PromptQuorum le 23 décembre 2026, aucun modèle Europass n\'est mentionné ; PromptQuorum n\'a rien testé de tout cela.' },
         ],
@@ -684,7 +684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Reactive Resume',
     title: 'Reactive Resumeレビュー：無料のオープンソース履歴書作成ツール',
     seoTitle: 'Reactive Resumeレビュー：OSSの履歴書作成ツール',
-    intro: 'Reactive Resume（[rxresu.me](https://rxresu.me)、ソースコードは[github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)）は、履歴書とカバーレターの作成、チェック、応募管理ができる無料のオープンソースWebアプリです。ホスト型サービスの利用、iOS／Androidアプリのインストール、自分のサーバーでの運用のいずれも選べます。このレビューでは、機能、入手方法、ライセンス、価格とプライバシーに関する記載、ディレクトリ内の他の文章作成ツールとの位置づけを扱います。PromptQuorumはこのアプリを実際には試していません。内容はすべて、開発元のページ、GitHubリポジトリ、ストアの掲載情報に基づき、2026年12月23日に読み取ったものです。',
+    intro: 'Reactive Resume（[rxresu.me](https://rxresu.me)、ソースコードは[github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)）は、履歴書とカバーレターの作成、チェック、応募管理ができる無料のオープンソースWebアプリです。ホスト型サービスの利用、iOS／Androidアプリのインストール、自分のサーバーでの運用のいずれも選べます。このレビューでは、機能、入手方法、ライセンス、価格とプライバシーに関する記載、ディレクトリ内の他の文章作成ツールとの位置づけを扱います。PromptQuorumはこのアプリを実際には試していません。内容はすべて、出典に挙げたページに基づき、2026年12月23日に読み取ったものです。',
     metaDescription: 'Reactive ResumeのレビューをREADME・ドキュメント・プライバシーポリシーから作成。MITの履歴書作成ツール、Docker、ATSチェッカー、任意のAI。実際には試していません。',
     readTime: '8分で読める',
     targetKeywords: [
@@ -694,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Reactive Resume AI',
       'Reactive Resume プライバシー',
     ],
-    leadAnswerBlock: `**READMEによると（2026年12月23日に読み取った内容）、Reactive Resumeは、[rxresu.me](https://rxresu.me)でのオンライン利用、iOS／Androidアプリ、自分のサーバーでの運用のいずれでも使える、MITライセンスの無料の履歴書・カバーレター作成ツールです。** AI機能は自分で接続したプロバイダーを使うため、プライバシーはAIを有効にするかどうかで変わります。`,
+    leadAnswerBlock: `**READMEによると（2026年12月23日に読み取った内容）、Reactive Resumeは、[rxresu.me](https://rxresu.me)でのオンライン利用、iOS／Androidアプリ、自分のサーバーでの運用のいずれでも使える、MITライセンスの無料の履歴書・カバーレター作成ツールです。** プライバシーポリシーによると、AIを有効にするとプロンプトと文書の内容が自分で接続したプロバイダーに送られます。ホスト型サービスは、AIの有無にかかわらず書類を保存します。`,
     quickAnswerTop: {
       ja: {
         question: 'Reactive Resumeとは何ですか？ 費用はかかりますか？',
@@ -729,7 +729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '完成ページのライブプレビューを見ながら履歴書を書き、テンプレートを選び、ファイルとしてダウンロードするかリンクで共有します。READMEによると、AIアシスタントは任意で、自分で接続したプロバイダーを使います。' },
         ],
         items: [
-          '出力形式はPDF、Word、Markdown、JSONです。取り込みはReactive Resume JSON、JSON Resume、LinkedInのデータエクスポート、PDF、Wordに対応します',
+          'READMEによると、出力形式はPDF、Word、Markdown、JSONです。取り込みはReactive Resume JSON、JSON Resume、LinkedInのデータエクスポート、PDF、Wordに対応します',
           '履歴書のほかに、単独のカバーレター、読みやすさや求人キーワードのチェック、応募管理も備えています',
           'セルフホストにはPostgreSQLとアップロード用ストレージが必要で、Docker、Vercel、Cloudflare Workers、Hostingerのテンプレートが文書化されています',
           'AIアシスタントは修正案を提示し、受け入れるか却下するかを選べます。OpenAI、Anthropic、Google Gemini、OpenRouter、Ollama、互換エンドポイントを使えます',
@@ -789,7 +789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'スタックをビルドして起動する', whyItMatters: '`docker compose up -d --build`を実行すると、アプリをビルドし、PostgreSQL、Redis、SeaweedFSを起動します。' },
           { title: 'アプリを開く', whyItMatters: 'ブラウザで`http://localhost:3000`にアクセスします。' },
         ],
-        note: '[Dockerガイド](https://docs.rxresu.me/self-hosting/docker)によると、公開済みイメージでの構成には2つのコンテナ（アプリとPostgreSQL）と3つの必須設定（`APP_URL`、`DATABASE_URL`、`AUTH_SECRET`）、1 vCPU以上、メモリ1 GB以上（PostgreSQLを同じホストで動かす場合は2 GB）、起動時のディスク10 GBが必要です。イメージはlinux/amd64とlinux/arm64向けが挙げられており、ローカルでの試用を超える場合はドメインとHTTPSのリバースプロキシが推奨されています。Composeの例はポート3000を公開し、Dockerはアドレスに限定しない限りすべてのネットワークインターフェースでポートを公開するため、誰が到達できるかを確認してください。ガイドはポート3000をプロキシの背後で非公開にするよう述べています。`FLAG_DISABLE_SIGNUPS="true"`で新規登録を無効にできます。v6.1.3のリリースノートによると、新しいComposeボリュームはPostgreSQL 19を使い、既存のボリュームは作成時のメジャーバージョンを維持する必要があります。',
+        note: '[Dockerガイド](https://docs.rxresu.me/self-hosting/docker)によると、公開済みイメージでの構成には2つのコンテナ（アプリとPostgreSQL）と3つの必須設定（`APP_URL`、`DATABASE_URL`、`AUTH_SECRET`）、1 vCPU以上、メモリ1 GB以上（PostgreSQLを同じホストで動かす場合は2 GB）、起動時のディスク10 GBが必要です。イメージはlinux/amd64とlinux/arm64向けが挙げられており、ローカルでの試用を超える場合はドメインとHTTPSのリバースプロキシが推奨されています。Composeの例はポート3000を公開し、Dockerのドキュメントによると、公開されたポートはアドレスに限定しない限りすべてのネットワークインターフェースで待ち受けるため、誰が到達できるかを確認してください。ガイドはポート3000をプロキシの背後で非公開にするよう述べています。`FLAG_DISABLE_SIGNUPS="true"`で新規登録を無効にできます。v6.1.3のリリースノートによると、新しいComposeボリュームはPostgreSQL 19を使い、既存のボリュームは作成時のメジャーバージョンを維持する必要があります。',
       },
       pricingLicense: {
         id: 'reactive-resume-pricing-license',
@@ -902,7 +902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Reactive Resume',
     title: 'Reactive Resume 点评：免费开源的简历制作工具',
     seoTitle: 'Reactive Resume 点评：免费开源的简历制作工具',
-    intro: 'Reactive Resume（[rxresu.me](https://rxresu.me)，源代码见 [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)）是一款免费开源的网页应用，可用于撰写简历和求职信、检查内容并跟踪求职申请。您可以使用托管服务、安装 iOS 或 Android 应用，也可以在自己的服务器上运行整个应用。本评测涵盖它的功能、获取方式、许可证、价格与隐私说明，以及它在目录中与其他写作工具的位置。PromptQuorum 没有亲自实测该应用；所有内容均来自开发者页面、GitHub 仓库和应用商店页面，读取于 2026 年 12 月 23 日。',
+    intro: 'Reactive Resume（[rxresu.me](https://rxresu.me)，源代码见 [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)）是一款免费开源的网页应用，可用于撰写简历和求职信、检查内容并跟踪求职申请。您可以使用托管服务、安装 iOS 或 Android 应用，也可以在自己的服务器上运行整个应用。本点评涵盖它的功能、获取方式、许可证、价格与隐私说明，以及它在目录中与其他写作工具的位置。PromptQuorum 没有亲自实测该应用；所有内容均来自参考来源中列出的页面，读取于 2026 年 12 月 23 日。',
     metaDescription: 'Reactive Resume 点评：依据 README、文档和隐私政策，介绍 MIT 许可的简历制作工具、Docker 自托管、ATS 检查器与可选 AI。PromptQuorum 未实测。',
     readTime: '阅读约8分钟',
     targetKeywords: [
@@ -912,7 +912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Reactive Resume AI',
       'Reactive Resume 隐私',
     ],
-    leadAnswerBlock: `**根据其 README（读取于 2026 年 12 月 23 日），Reactive Resume 是一款免费、采用 MIT 许可的简历与求职信制作工具，可通过 [rxresu.me](https://rxresu.me) 在线使用，也可用 iOS 和 Android 应用，或部署在您自己的服务器上。** 其 AI 功能使用您自行连接的服务商，因此隐私情况取决于您是否启用。`,
+    leadAnswerBlock: `**根据其 README（读取于 2026 年 12 月 23 日），Reactive Resume 是一款免费、采用 MIT 许可的简历与求职信制作工具，可通过 [rxresu.me](https://rxresu.me) 在线使用，也可用 iOS 和 Android 应用，或部署在您自己的服务器上。** 根据隐私政策，启用 AI 后，提示词和文档内容会发送给您连接的服务商；托管服务无论是否启用 AI 都会保存您的文档。`,
     quickAnswerTop: {
       zh: {
         question: 'Reactive Resume 是什么？需要付费吗？',
@@ -947,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '您在成品页面的实时预览旁撰写简历，选择模板，然后下载为文件或分享链接。根据 README，AI 助手为可选功能，使用您自行连接的服务商。' },
         ],
         items: [
-          '导出格式为 PDF、Word、Markdown 和 JSON；导入支持 Reactive Resume JSON、JSON Resume、LinkedIn 数据导出、PDF 和 Word',
+          '根据 README，导出格式为 PDF、Word、Markdown 和 JSON；导入支持 Reactive Resume JSON、JSON Resume、LinkedIn 数据导出、PDF 和 Word',
           '除简历外，还提供独立的求职信、可读性和职位关键词检查，以及申请跟踪',
           '自托管需要 PostgreSQL 和上传存储；项目提供 Docker、Vercel、Cloudflare Workers 和 Hostinger 模板的文档',
           'AI 助手会提出修改建议，由您接受或拒绝，可使用 OpenAI、Anthropic、Google Gemini、OpenRouter、Ollama 或兼容端点',
@@ -1007,7 +1007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: '构建并启动服务栈', whyItMatters: '运行 `docker compose up -d --build`，它会构建应用并启动 PostgreSQL、Redis 和 SeaweedFS。' },
           { title: '打开应用', whyItMatters: '在浏览器中访问 `http://localhost:3000`。' },
         ],
-        note: '根据 [Docker 指南](https://docs.rxresu.me/self-hosting/docker)，使用已发布镜像的部署需要两个容器（应用和 PostgreSQL）、三项必填设置（`APP_URL`、`DATABASE_URL`、`AUTH_SECRET`），至少 1 个 vCPU 和 1 GB 内存（PostgreSQL 与应用在同一主机时为 2 GB），起步需要 10 GB 磁盘。指南列出了 linux/amd64 和 linux/arm64 镜像；超出本地试用时，建议使用域名并配置 HTTPS 反向代理。Compose 示例发布了 3000 端口，而 Docker 除非您将端口绑定到特定地址，否则会在所有网络接口上发布，因此请确认谁能访问它；指南建议把 3000 端口保持在代理后面、不对外开放。`FLAG_DISABLE_SIGNUPS="true"` 可关闭新用户注册。根据 v6.1.3 的发布说明，新的 Compose 卷使用 PostgreSQL 19；已有的卷应保持创建它们时的主版本。',
+        note: '根据 [Docker 指南](https://docs.rxresu.me/self-hosting/docker)，使用已发布镜像的部署需要两个容器（应用和 PostgreSQL）、三项必填设置（`APP_URL`、`DATABASE_URL`、`AUTH_SECRET`），至少 1 个 vCPU 和 1 GB 内存（PostgreSQL 与应用在同一主机时为 2 GB），起步需要 10 GB 磁盘。指南列出了 linux/amd64 和 linux/arm64 镜像；超出本地试用时，建议使用域名并配置 HTTPS 反向代理。Compose 示例发布了 3000 端口，而根据 Docker 文档，已发布的端口除非绑定到特定地址，否则会在所有网络接口上监听，因此请确认谁能访问它；指南建议把 3000 端口保持在代理后面、不对外开放。`FLAG_DISABLE_SIGNUPS="true"` 可关闭新用户注册。根据 v6.1.3 的发布说明，新的 Compose 卷使用 PostgreSQL 19；已有的卷应保持创建它们时的主版本。',
       },
       pricingLicense: {
         id: 'reactive-resume-pricing-license',
@@ -1073,7 +1073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'iOS 应用能取代网页应用吗？', a: '商店页面将其描述为用于创建和编辑简历与求职信的工具，保存文档需要账号；其版本号与网页版本分开编号。' },
           { q: 'Reactive Resume 会出售我的简历数据吗？', a: '资料中没有笼统的“是”或“否”的表述。README 写有“no tracking, no ads, and no paid tier”（无追踪、无广告、无付费档）；根据隐私政策，托管服务默认不内置行为广告或第三方分析，并就已连接 AI 应用收到的数据写明“The Service does not sell this data or use it for advertising”。根据文档，除非您开启“Show in search engines”，公开页面会请求搜索引擎不要收录简历。PromptQuorum 未测试该服务；上传敏感数据前，请自行阅读[隐私政策](https://docs.rxresu.me/legal/privacy-policy)。' },
           { q: 'ATS 检查器得分高，是否意味着我的简历能通过招聘软件？', a: '根据文档，分数反映的是文本能多可靠地从文件中提取出来，而不是您获得职位的机会。检查器在浏览器中运行，接受最大 25 MB 的 PDF，无法检查受密码保护的 PDF；根据文档，文件不会被上传。得分不低于 80 且没有计分问题时，会显示“Reads cleanly”。' },
-          { q: 'Reactive Resume 支持日文、韩文、阿拉伯文等文字吗？', a: '根据文档，其中包含中文、日文、韩文、阿拉伯文、希伯来文等文字的字体，缺失的字符会回退到合适的 Noto 字体；语言设置会为阿拉伯语、希伯来语等从右到左的语言镜像版面，并决定可选连字符断词的规则（适用于德语等复合词较长的语言）。界面提供 50 多种语言，仓库中有德语、日语和韩语的语言文件。PromptQuorum 于 2026 年 12 月 23 日读取的 README 和文档中，没有提及 Europass 等地区格式模板；PromptQuorum 未测试上述任何内容。' },
+          { q: 'Reactive Resume 支持日文、韩文、阿拉伯文等文字吗？', a: '根据文档，其中包含中文、日文、韩文、阿拉伯文、希伯来文等文字的字体，缺失的字符会回退到合适的 Noto 字体；语言设置会为阿拉伯语、希伯来语等从右到左的语言镜像版面，并决定可选连字符断词的规则（适用于德语等复合词较长的语言）。界面提供 50 多种语言，仓库中有德语、日语和韩语的语言文件。PromptQuorum 于 2026 年 12 月 23 日读取的 README 和文档中，没有提及 Europass 模板；PromptQuorum 未测试上述任何内容。' },
         ],
       },
       sources: {
@@ -1120,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Reactive Resume',
     title: 'Reseña de Reactive Resume: creador de CV gratuito y de código abierto',
     seoTitle: 'Reseña de Reactive Resume: creador de CV open source',
-    intro: 'Reactive Resume ([rxresu.me](https://rxresu.me), código fuente en [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) es una aplicación web gratuita y de código abierto para redactar currículos y cartas de presentación, revisarlos y hacer seguimiento de tus candidaturas. Puedes usar el servicio alojado, instalar la app de iOS o Android, o ejecutar toda la aplicación en tu propio servidor. Esta reseña cubre qué hace, cómo conseguirla, su licencia, lo que dice sobre precio y privacidad, y su lugar junto a otras herramientas de escritura del directorio. PromptQuorum no ha probado la app en la práctica; todo proviene de las páginas del creador, el repositorio de GitHub y las fichas de las tiendas, leídos el 23 de diciembre de 2026.',
+    intro: 'Reactive Resume ([rxresu.me](https://rxresu.me), código fuente en [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) es una aplicación web gratuita y de código abierto para redactar currículos y cartas de presentación, revisarlos y hacer seguimiento de tus candidaturas. Puedes usar el servicio alojado, instalar la app de iOS o Android, o ejecutar toda la aplicación en tu propio servidor. Esta reseña cubre qué hace, cómo conseguirla, su licencia, lo que dice sobre precio y privacidad, y su lugar junto a otras herramientas de escritura del directorio. PromptQuorum no ha probado la app en la práctica; todo proviene de las páginas citadas en Fuentes, leídas el 23 de diciembre de 2026.',
     metaDescription: 'Reseña de Reactive Resume según su README, docs y política de privacidad: creador de CV MIT, Docker, comprobador ATS, IA opcional. Sin probar.',
     readTime: '8 min de lectura',
     targetKeywords: [
@@ -1130,7 +1130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Reactive Resume IA',
       'Reactive Resume privacidad',
     ],
-    leadAnswerBlock: `**Según su README (leído el 23 de diciembre de 2026), Reactive Resume es un creador de CV y cartas gratuito con licencia MIT, usable en línea en [rxresu.me](https://rxresu.me), en iOS, Android o tu servidor.** Su IA usa un proveedor que conectas; la privacidad depende de activarla.`,
+    leadAnswerBlock: `**Según su README (leído el 23 de diciembre de 2026), Reactive Resume, gratuito y con licencia MIT, crea CV y cartas en línea, en iOS, Android o autoalojado.** Según su política de privacidad, la IA envía prompts y documentos al proveedor conectado; el servicio alojado guarda tus documentos igualmente.`,
     quickAnswerTop: {
       es: {
         question: '¿Qué es Reactive Resume y cuánto cuesta?',
@@ -1165,7 +1165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Escribes tu CV junto a una vista previa en vivo de la página final, eliges una plantilla y lo descargas como archivo o compartes un enlace. Según el README, el asistente de IA es opcional y usa un proveedor que conectas tú.' },
         ],
         items: [
-          'Los formatos de exportación son PDF, Word, Markdown y JSON; la importación acepta JSON de Reactive Resume, JSON Resume, exportaciones de datos de LinkedIn, PDF y Word',
+          'Según el README, los formatos de exportación son PDF, Word, Markdown y JSON; la importación acepta JSON de Reactive Resume, JSON Resume, exportaciones de datos de LinkedIn, PDF y Word',
           'Además del currículo, ofrece cartas de presentación independientes, revisiones de legibilidad y de palabras clave de ofertas de empleo, y un seguimiento de candidaturas',
           'El autoalojamiento necesita PostgreSQL y almacenamiento para archivos; el proyecto documenta Docker, Vercel, Cloudflare Workers y una plantilla de Hostinger',
           'El asistente de IA propone cambios que aceptas o rechazas, y puede usar OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama o endpoints compatibles',
@@ -1225,7 +1225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Compila e inicia el stack', whyItMatters: 'Ejecuta `docker compose up -d --build`, que compila la app e inicia PostgreSQL, Redis y SeaweedFS.' },
           { title: 'Abre la app', whyItMatters: 'Entra en `http://localhost:3000`.' },
         ],
-        note: 'Según la [guía de Docker](https://docs.rxresu.me/self-hosting/docker), una instalación con imágenes publicadas necesita dos contenedores (la app y PostgreSQL) y tres ajustes obligatorios (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), al menos 1 vCPU y 1 GB de memoria (2 GB si PostgreSQL está en el mismo host) y 10 GB de disco para empezar. Se indican imágenes para linux/amd64 y linux/arm64; más allá de las pruebas locales, la guía recomienda un dominio con proxy inverso HTTPS. El ejemplo de Compose publica el puerto 3000, y Docker publica un puerto en todas las interfaces de red salvo que lo enlaces a una dirección: comprueba quién puede alcanzarlo, porque la guía aconseja mantener el puerto 3000 privado tras el proxy. `FLAG_DISABLE_SIGNUPS="true"` desactiva los registros nuevos. Según las notas de la v6.1.3, los volúmenes nuevos de Compose usan PostgreSQL 19; los volúmenes existentes deben mantener la versión principal con la que se crearon.',
+        note: 'Según la [guía de Docker](https://docs.rxresu.me/self-hosting/docker), una instalación con imágenes publicadas necesita dos contenedores (la app y PostgreSQL) y tres ajustes obligatorios (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), al menos 1 vCPU y 1 GB de memoria (2 GB si PostgreSQL está en el mismo host) y 10 GB de disco para empezar. Se indican imágenes para linux/amd64 y linux/arm64; más allá de las pruebas locales, la guía recomienda un dominio con proxy inverso HTTPS. El ejemplo de Compose publica el puerto 3000, y, según la documentación de Docker, un puerto publicado escucha en todas las interfaces de red salvo que se enlace a una dirección: comprueba quién puede alcanzarlo, porque la guía aconseja mantener el puerto 3000 privado tras el proxy. `FLAG_DISABLE_SIGNUPS="true"` desactiva los registros nuevos. Según las notas de la v6.1.3, los volúmenes nuevos de Compose usan PostgreSQL 19; los volúmenes existentes deben mantener la versión principal con la que se crearon.',
       },
       pricingLicense: {
         id: 'reactive-resume-pricing-license',
@@ -1289,7 +1289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Con qué proveedores de IA funciona?', a: 'El README cita OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama y otros endpoints compatibles; las notas de la v6.1.1 añaden que proveedores como LM Studio pueden conectarse sin clave de API.' },
           { q: '¿Puedo probarlo sin cuenta?', a: 'Solo en parte. Según la documentación, puedes ver plantillas y usar el verificador ATS sin iniciar sesión, pero crear y descargar un currículo requiere una cuenta.' },
           { q: '¿La app de iOS sustituye a la app web?', a: 'La ficha de la tienda la describe como una herramienta para crear y editar currículos y cartas que necesita una cuenta para guardar documentos; tiene un número de versión distinto del de la versión web.' },
-          { q: '¿Vende Reactive Resume los datos de mi CV?', a: 'Las fuentes no contienen una respuesta global de sí o no. El README dice "no tracking, no ads, and no paid tier" (sin rastreo, sin anuncios, sin plan de pago); según la política de privacidad, el servicio alojado no incluye por defecto publicidad conductual integrada ni analítica de terceros, y sobre los datos que reciben las apps de IA conectadas dice "The Service does not sell this data or use it for advertising". Según la documentación, las páginas web piden a los buscadores que no listen un CV salvo que actives "Show in search engines". PromptQuorum no ha probado el servicio; lee tú mismo la [política de privacidad](https://docs.rxresu.me/legal/privacy-policy) antes de subir datos sensibles.' },
+          { q: '¿Vende Reactive Resume los datos de mi CV?', a: 'Las fuentes no contienen una respuesta global de sí o no. El README dice "no tracking, no ads, and no paid tier" (sin rastreo, sin anuncios, sin plan de pago); según la política de privacidad, el servicio alojado no incluye por defecto publicidad conductual integrada ni analítica de terceros, y sobre los datos que reciben las apps de IA conectadas dice "The Service does not sell this data or use it for advertising". Según la documentación, las páginas públicas piden a los buscadores que no listen un CV salvo que actives "Show in search engines". PromptQuorum no ha probado el servicio; lee tú mismo la [política de privacidad](https://docs.rxresu.me/legal/privacy-policy) antes de subir datos sensibles.' },
           { q: '¿Una puntuación alta en el comprobador ATS significa que mi CV supera el software de selección?', a: 'Según la documentación, la puntuación refleja con qué fiabilidad se extrae el texto del archivo, no tus posibilidades de conseguir el puesto. El comprobador se ejecuta en el navegador, acepta PDF de hasta 25 MB y no puede comprobar PDF protegidos con contraseña; según la documentación, el archivo no se sube. Una puntuación de 80 o más sin problemas puntuados se etiqueta "Reads cleanly".' },
           { q: '¿Funciona Reactive Resume con japonés, coreano, árabe u otras escrituras?', a: 'Según la documentación, se incluyen fuentes para chino, japonés, coreano, árabe, hebreo y otras escrituras, los caracteres que faltan recurren a una fuente Noto adecuada, y el ajuste de idioma refleja el diseño en los idiomas de derecha a izquierda como el árabe y el hebreo y fija las reglas de la separación silábica opcional, útil en idiomas con palabras compuestas largas como el alemán. La interfaz está en más de 50 idiomas, y el repositorio contiene archivos de idioma para alemán, japonés y coreano. En el README y la documentación que PromptQuorum leyó el 23 de diciembre de 2026 no se menciona ninguna plantilla Europass; PromptQuorum no ha probado nada de esto.' },
         ],
@@ -1338,7 +1338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Reactive Resume',
     title: 'Análise do Reactive Resume: criador de currículos gratuito e open source',
     seoTitle: 'Análise do Reactive Resume: criador de CV open source',
-    intro: 'O Reactive Resume ([rxresu.me](https://rxresu.me), código-fonte em [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) é um aplicativo web gratuito e de código aberto para escrever currículos e cartas de apresentação, revisá-los e acompanhar candidaturas. Você pode usar o serviço hospedado, instalar o app para iOS ou Android, ou rodar toda a aplicação no seu próprio servidor. Esta análise cobre o que ele faz, como obtê-lo, a licença, o que diz sobre preço e privacidade, e seu lugar ao lado de outras ferramentas de escrita do diretório. A PromptQuorum não testou o app na prática; tudo vem das páginas do criador, do repositório no GitHub e das páginas das lojas, lidos em 23 de dezembro de 2026.',
+    intro: 'O Reactive Resume ([rxresu.me](https://rxresu.me), código-fonte em [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) é um aplicativo web gratuito e de código aberto para escrever currículos e cartas de apresentação, revisá-los e acompanhar candidaturas. Você pode usar o serviço hospedado, instalar o app para iOS ou Android, ou rodar toda a aplicação no seu próprio servidor. Esta análise cobre o que ele faz, como obtê-lo, a licença, o que diz sobre preço e privacidade, e seu lugar ao lado de outras ferramentas de escrita do diretório. A PromptQuorum não testou o app na prática; tudo vem das páginas citadas em Fontes, lidas em 23 de dezembro de 2026.',
     metaDescription: 'Análise do Reactive Resume pelo README, docs e política de privacidade: criador de CV com licença MIT, Docker, verificador ATS, IA opcional. Não testado.',
     readTime: '8 min de leitura',
     targetKeywords: [
@@ -1348,7 +1348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Reactive Resume IA',
       'Reactive Resume privacidade',
     ],
-    leadAnswerBlock: `**Segundo o README (lido em 23 de dezembro de 2026), o Reactive Resume é um criador de currículos e cartas gratuito, sob licença MIT, usável via [rxresu.me](https://rxresu.me), no iOS, Android ou no seu servidor.** A IA usa um provedor que você conecta; a privacidade depende de ativá-la.`,
+    leadAnswerBlock: `**Segundo o README (lido em 23 de dezembro de 2026), o Reactive Resume, gratuito e sob licença MIT, cria currículos e cartas online, no iOS, Android ou auto-hospedado.** Segundo a política de privacidade, a IA envia prompts e documentos ao provedor conectado; o serviço hospedado armazena seus documentos igualmente.`,
     quickAnswerTop: {
       pt: {
         question: 'O que é o Reactive Resume e quanto custa?',
@@ -1383,7 +1383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Você escreve o currículo ao lado de uma prévia ao vivo da página final, escolhe um modelo e o baixa como arquivo ou compartilha um link. Segundo o README, o assistente de IA é opcional e usa um provedor que você mesmo conecta.' },
         ],
         items: [
-          'Os formatos de exportação são PDF, Word, Markdown e JSON; a importação aceita JSON do Reactive Resume, JSON Resume, exportações de dados do LinkedIn, PDF e Word',
+          'Segundo o README, os formatos de exportação são PDF, Word, Markdown e JSON; a importação aceita JSON do Reactive Resume, JSON Resume, exportações de dados do LinkedIn, PDF e Word',
           'Além do currículo, há cartas de apresentação independentes, verificações de legibilidade e de palavras-chave de vagas, e um acompanhamento de candidaturas',
           'A auto-hospedagem exige PostgreSQL e armazenamento para arquivos; o projeto documenta Docker, Vercel, Cloudflare Workers e um modelo da Hostinger',
           'O assistente de IA propõe edições que você aceita ou rejeita, e pode usar OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama ou endpoints compatíveis',
@@ -1443,7 +1443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'Construa e inicie a stack', whyItMatters: 'Execute `docker compose up -d --build`, que constrói o app e inicia PostgreSQL, Redis e SeaweedFS.' },
           { title: 'Abra o app', whyItMatters: 'Acesse `http://localhost:3000` no navegador.' },
         ],
-        note: 'Segundo o [guia do Docker](https://docs.rxresu.me/self-hosting/docker), uma instalação com imagens publicadas precisa de dois contêineres (o app e o PostgreSQL) e de três configurações obrigatórias (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), de pelo menos 1 vCPU e 1 GB de memória (2 GB se o PostgreSQL estiver no mesmo host) e de 10 GB de disco para começar. Há imagens para linux/amd64 e linux/arm64; além de testes locais, o guia recomenda um domínio com proxy reverso HTTPS. O exemplo de Compose publica a porta 3000, e o Docker publica uma porta em todas as interfaces de rede, a menos que você a vincule a um endereço: verifique quem consegue alcançá-la, pois o guia aconselha manter a porta 3000 privada atrás do proxy. `FLAG_DISABLE_SIGNUPS="true"` desativa novos cadastros. Segundo as notas da v6.1.3, os novos volumes do Compose usam PostgreSQL 19; os volumes existentes devem manter a versão principal com que foram criados.',
+        note: 'Segundo o [guia do Docker](https://docs.rxresu.me/self-hosting/docker), uma instalação com imagens publicadas precisa de dois contêineres (o app e o PostgreSQL) e de três configurações obrigatórias (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), de pelo menos 1 vCPU e 1 GB de memória (2 GB se o PostgreSQL estiver no mesmo host) e de 10 GB de disco para começar. Há imagens para linux/amd64 e linux/arm64; além de testes locais, o guia recomenda um domínio com proxy reverso HTTPS. O exemplo de Compose publica a porta 3000, e, segundo a documentação do Docker, uma porta publicada escuta em todas as interfaces de rede, a menos que seja vinculada a um endereço: verifique quem consegue alcançá-la, pois o guia aconselha manter a porta 3000 privada atrás do proxy. `FLAG_DISABLE_SIGNUPS="true"` desativa novos cadastros. Segundo as notas da v6.1.3, os novos volumes do Compose usam PostgreSQL 19; os volumes existentes devem manter a versão principal com que foram criados.',
       },
       pricingLicense: {
         id: 'reactive-resume-pricing-license',
@@ -1507,7 +1507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Com quais provedores de IA ele funciona?', a: 'O README cita OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama e outros endpoints compatíveis; as notas da v6.1.1 acrescentam que provedores como o LM Studio podem se conectar sem chave de API.' },
           { q: 'Posso testar sem conta?', a: 'Só em parte. Segundo a documentação, você pode ver modelos e usar o verificador ATS sem login, mas criar e baixar um currículo exige uma conta.' },
           { q: 'O app para iOS substitui o app web?', a: 'A página da loja o descreve como uma ferramenta para criar e editar currículos e cartas que precisa de uma conta para salvar documentos; ele tem numeração de versão separada da versão web.' },
-          { q: 'O Reactive Resume vende os dados do meu currículo?', a: 'As fontes não trazem uma resposta global de sim ou não. O README diz "no tracking, no ads, and no paid tier" (sem rastreamento, sem anúncios, sem plano pago); segundo a política de privacidade, o serviço hospedado não inclui, por padrão, publicidade comportamental integrada nem análise de terceiros, e sobre os dados recebidos por apps de IA conectados ela diz "The Service does not sell this data or use it for advertising". Segundo a documentação, as páginas web pedem aos buscadores que não listem um currículo, a menos que você ative "Show in search engines". A PromptQuorum não testou o serviço; leia você mesmo a [política de privacidade](https://docs.rxresu.me/legal/privacy-policy) antes de enviar dados sensíveis.' },
+          { q: 'O Reactive Resume vende os dados do meu currículo?', a: 'As fontes não trazem uma resposta global de sim ou não. O README diz "no tracking, no ads, and no paid tier" (sem rastreamento, sem anúncios, sem plano pago); segundo a política de privacidade, o serviço hospedado não inclui, por padrão, publicidade comportamental integrada nem análise de terceiros, e sobre os dados recebidos por apps de IA conectados ela diz "The Service does not sell this data or use it for advertising". Segundo a documentação, as páginas públicas pedem aos buscadores que não listem um currículo, a menos que você ative "Show in search engines". A PromptQuorum não testou o serviço; leia você mesmo a [política de privacidade](https://docs.rxresu.me/legal/privacy-policy) antes de enviar dados sensíveis.' },
           { q: 'Uma pontuação alta no verificador ATS significa que meu currículo passa no software de recrutamento?', a: 'Segundo a documentação, a pontuação reflete a confiabilidade com que o texto é extraído do arquivo, não as suas chances de conseguir a vaga. O verificador roda no navegador, aceita PDFs de até 25 MB e não consegue verificar PDFs protegidos por senha; segundo a documentação, o arquivo não é enviado. Uma pontuação de 80 ou mais sem problemas pontuados recebe o rótulo "Reads cleanly".' },
           { q: 'O Reactive Resume funciona com japonês, coreano, árabe ou outras escritas?', a: 'Segundo a documentação, há fontes para chinês, japonês, coreano, árabe, hebraico e outras escritas, os caracteres ausentes recorrem a uma fonte Noto adequada, e a configuração de idioma espelha o layout nos idiomas escritos da direita para a esquerda, como árabe e hebraico, e define as regras da hifenização opcional, útil para idiomas com palavras compostas longas, como o alemão. A interface está disponível em mais de 50 idiomas, e o repositório contém arquivos de idioma para alemão, japonês e coreano. No README e na documentação que a PromptQuorum leu em 23 de dezembro de 2026, nenhum modelo Europass é mencionado; a PromptQuorum não testou nada disso.' },
         ],
@@ -1556,7 +1556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Reactive Resume',
     title: 'مراجعة Reactive Resume — أداة مجانية مفتوحة المصدر لإنشاء السيرة الذاتية',
     seoTitle: 'مراجعة Reactive Resume — أداة سيرة ذاتية مفتوحة المصدر',
-    intro: 'Reactive Resume ([rxresu.me](https://rxresu.me)، والشفرة المصدرية على [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) تطبيق ويب مجاني ومفتوح المصدر لكتابة السير الذاتية ورسائل التقديم ومراجعتها وتتبّع طلبات التوظيف. يمكنك استخدام الخدمة المستضافة، أو تثبيت تطبيق iOS أو Android، أو تشغيل التطبيق كاملًا على خادمك الخاص. تغطي هذه المراجعة ما يفعله، وطرق الحصول عليه، ورخصته، وما يُذكر عن السعر والخصوصية، وموقعه بين أدوات الكتابة الأخرى في الدليل. لم تجرّب PromptQuorum التطبيق عمليًا؛ كل ما ورد مأخوذ من صفحات المطوّر ومستودع GitHub وصفحات المتجرين، وقُرئ ذلك كله في 23 ديسمبر 2026.',
+    intro: 'Reactive Resume ([rxresu.me](https://rxresu.me)، والشفرة المصدرية على [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) تطبيق ويب مجاني ومفتوح المصدر لكتابة السير الذاتية ورسائل التقديم ومراجعتها وتتبّع طلبات التوظيف. يمكنك استخدام الخدمة المستضافة، أو تثبيت تطبيق iOS أو Android، أو تشغيل التطبيق كاملًا على خادمك الخاص. تغطي هذه المراجعة ما يفعله، وطرق الحصول عليه، ورخصته، وما يُذكر عن السعر والخصوصية، وموقعه بين أدوات الكتابة الأخرى في الدليل. لم تجرّب PromptQuorum التطبيق عمليًا؛ كل ما ورد مأخوذ من الصفحات المذكورة في المصادر، وقُرئت في 23 ديسمبر 2026.',
     metaDescription: 'مراجعة Reactive Resume من README والوثائق وسياسة الخصوصية: سيرة ذاتية برخصة MIT، استضافة Docker، فاحص ATS، ذكاء اصطناعي اختياري. لم تُجرَّب.',
     readTime: '8 دقائق للقراءة',
     targetKeywords: [
@@ -1566,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Reactive Resume ذكاء اصطناعي',
       'Reactive Resume الخصوصية',
     ],
-    leadAnswerBlock: `**بحسب ملف README (قُرئ في 23 ديسمبر 2026)، Reactive Resume أداة مجانية برخصة MIT لإنشاء السيرة الذاتية وخطابات التقديم، تُستخدم عبر الإنترنت على [rxresu.me](https://rxresu.me) أو كتطبيق iOS وAndroid أو على خادمك الخاص.** تستخدم ميزات الذكاء الاصطناعي مزوّدًا تربطه بنفسك، فتتوقف الخصوصية على تفعيلها.`,
+    leadAnswerBlock: `**بحسب ملف README (قُرئ في 23 ديسمبر 2026)، Reactive Resume أداة مجانية برخصة MIT لإنشاء السيرة الذاتية وخطابات التقديم، تُستخدم عبر الإنترنت أو كتطبيق iOS وAndroid أو على خادمك.** بحسب سياسة الخصوصية، عند تفعيل الذكاء الاصطناعي تُرسل الأوامر والمستندات إلى المزوّد الذي تربطه؛ وتخزّن الخدمة المستضافة مستنداتك أيضًا.`,
     quickAnswerTop: {
       ar: {
         question: 'ما هو Reactive Resume وكم تبلغ تكلفته؟',
@@ -1601,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'تكتب سيرتك الذاتية بجانب معاينة حيّة للصفحة النهائية، وتختار قالبًا، ثم تنزّلها ملفًا أو تشارك رابطًا. بحسب README، مساعد الذكاء الاصطناعي اختياري ويستخدم مزوّدًا تربطه بنفسك.' },
         ],
         items: [
-          'صيغ التصدير هي PDF وWord وMarkdown وJSON؛ ويقبل الاستيراد ملفات Reactive Resume JSON وJSON Resume وتصدير بيانات LinkedIn وPDF وWord',
+          'بحسب README، صيغ التصدير هي PDF وWord وMarkdown وJSON؛ ويقبل الاستيراد ملفات Reactive Resume JSON وJSON Resume وتصدير بيانات LinkedIn وPDF وWord',
           'إلى جانب السيرة الذاتية، توجد رسائل تقديم مستقلة وفحوص للقراءة ولكلمات الوظيفة المفتاحية ومتتبّع للطلبات',
           'تحتاج الاستضافة الذاتية إلى PostgreSQL ومساحة لتخزين الملفات المرفوعة؛ ويوثّق المشروع Docker وVercel وCloudflare Workers وقالبًا من Hostinger',
           'يقترح مساعد الذكاء الاصطناعي تعديلات تقبلها أو ترفضها، ويمكنه استخدام OpenAI أو Anthropic أو Google Gemini أو OpenRouter أو Ollama أو نقاط نهاية متوافقة',
@@ -1661,7 +1661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: 'ابنِ الحزمة وشغّلها', whyItMatters: 'شغّل `docker compose up -d --build` الذي يبني التطبيق ويشغّل PostgreSQL وRedis وSeaweedFS.' },
           { title: 'افتح التطبيق', whyItMatters: 'انتقل إلى `http://localhost:3000` في المتصفح.' },
         ],
-        note: 'بحسب [دليل Docker](https://docs.rxresu.me/self-hosting/docker)، يحتاج الإعداد بالصور المنشورة إلى حاويتين (التطبيق وPostgreSQL) وثلاثة إعدادات إلزامية (`APP_URL` و`DATABASE_URL` و`AUTH_SECRET`)، ومعالجًا افتراضيًا واحدًا (vCPU) على الأقل و1 جيجابايت من الذاكرة (2 جيجابايت إذا كان PostgreSQL على المضيف نفسه) و10 جيجابايت من القرص للبدء. وتُذكر صور لمنصتي linux/amd64 وlinux/arm64؛ وبعد الاختبارات المحلية يوصي الدليل بنطاق مع وكيل عكسي HTTPS. يعرض مثال Compose نشر المنفذ 3000، ويفتح Docker المنفذ على جميع واجهات الشبكة ما لم تربطه بعنوان محدد، فتحقق ممن يستطيع الوصول إليه؛ فالدليل ينصح بإبقاء المنفذ 3000 خاصًا خلف الوكيل. ويعطّل `FLAG_DISABLE_SIGNUPS="true"` التسجيلات الجديدة. وبحسب ملاحظات v6.1.3 تستخدم وحدات Compose الجديدة PostgreSQL 19، وينبغي أن تحتفظ الوحدات الموجودة بالإصدار الرئيسي الذي أُنشئت به.',
+        note: 'بحسب [دليل Docker](https://docs.rxresu.me/self-hosting/docker)، يحتاج الإعداد بالصور المنشورة إلى حاويتين (التطبيق وPostgreSQL) وثلاثة إعدادات إلزامية (`APP_URL` و`DATABASE_URL` و`AUTH_SECRET`)، ومعالجًا افتراضيًا واحدًا (vCPU) على الأقل و1 جيجابايت من الذاكرة (2 جيجابايت إذا كان PostgreSQL على المضيف نفسه) و10 جيجابايت من القرص للبدء. وتُذكر صور لمنصتي linux/amd64 وlinux/arm64؛ وبعد الاختبارات المحلية يوصي الدليل بنطاق مع وكيل عكسي HTTPS. يعرض مثال Compose نشر المنفذ 3000، وبحسب وثائق Docker يستمع المنفذ المنشور على جميع واجهات الشبكة ما لم يُربط بعنوان محدد، فتحقق ممن يستطيع الوصول إليه؛ فالدليل ينصح بإبقاء المنفذ 3000 خاصًا خلف الوكيل. ويعطّل `FLAG_DISABLE_SIGNUPS="true"` التسجيلات الجديدة. وبحسب ملاحظات v6.1.3 تستخدم وحدات Compose الجديدة PostgreSQL 19، وينبغي أن تحتفظ الوحدات الموجودة بالإصدار الرئيسي الذي أُنشئت به.',
       },
       pricingLicense: {
         id: 'reactive-resume-pricing-license',
@@ -1774,7 +1774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Reactive Resume',
     title: 'Reactive Resume 리뷰: 무료 오픈소스 이력서 작성 도구',
     seoTitle: 'Reactive Resume 리뷰: 오픈소스 이력서 도구',
-    intro: 'Reactive Resume([rxresu.me](https://rxresu.me), 소스 코드는 [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume))는 이력서와 자기소개서를 작성하고 점검하며 지원 현황을 관리할 수 있는 무료 오픈소스 웹 앱입니다. 호스팅 서비스를 쓰거나, iOS 또는 Android 앱을 설치하거나, 전체 애플리케이션을 직접 운영하는 서버에서 실행할 수 있습니다. 이 리뷰는 기능, 입수 방법, 라이선스, 가격과 프라이버시에 관한 설명, 디렉터리 내 다른 글쓰기 도구와의 위치를 다룹니다. PromptQuorum은 이 앱을 직접 테스트하지 않았으며, 모든 내용은 개발사 페이지, GitHub 저장소, 스토어 페이지를 바탕으로 2026년 12월 23일에 읽은 내용입니다.',
+    intro: 'Reactive Resume([rxresu.me](https://rxresu.me), 소스 코드는 [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume))는 이력서와 자기소개서를 작성하고 점검하며 지원 현황을 관리할 수 있는 무료 오픈소스 웹 앱입니다. 호스팅 서비스를 쓰거나, iOS 또는 Android 앱을 설치하거나, 전체 애플리케이션을 직접 운영하는 서버에서 실행할 수 있습니다. 이 리뷰는 기능, 입수 방법, 라이선스, 가격과 프라이버시에 관한 설명, 디렉터리 내 다른 글쓰기 도구와의 위치를 다룹니다. PromptQuorum은 이 앱을 직접 테스트하지 않았으며, 모든 내용은 출처에 나열된 페이지를 바탕으로 2026년 12월 23일에 읽은 내용입니다.',
     metaDescription: 'Reactive Resume 리뷰: README·문서·개인정보처리방침 기준 MIT 이력서 도구, Docker 셀프 호스팅, ATS 검사기, 선택형 AI. 직접 테스트하지 않았습니다.',
     readTime: '8분 읽기',
     targetKeywords: [
@@ -1784,7 +1784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Reactive Resume AI',
       'Reactive Resume 프라이버시',
     ],
-    leadAnswerBlock: `**README에 따르면(2026년 12월 23일에 읽은 내용), Reactive Resume는 [rxresu.me](https://rxresu.me)에서 온라인으로, iOS·Android 앱으로, 또는 직접 운영하는 서버에서 쓸 수 있는 MIT 라이선스의 무료 이력서·자기소개서 작성 도구입니다.** AI 기능은 직접 연결한 제공업체를 사용하므로, 개인정보 측면의 답은 AI를 켜는지에 따라 달라집니다.`,
+    leadAnswerBlock: `**README에 따르면(2026년 12월 23일에 읽은 내용), Reactive Resume는 [rxresu.me](https://rxresu.me)에서 온라인으로, iOS·Android 앱으로, 또는 직접 운영하는 서버에서 쓸 수 있는 MIT 라이선스의 무료 이력서·자기소개서 작성 도구입니다.** 개인정보처리방침에 따르면 AI 기능을 켜면 프롬프트와 문서 내용이 연결한 제공업체로 전송되며, 호스팅 서비스는 AI 사용 여부와 관계없이 문서를 저장합니다.`,
     quickAnswerTop: {
       ko: {
         question: 'Reactive Resume란 무엇이며 비용은 얼마입니까?',
@@ -1819,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '완성될 페이지의 실시간 미리보기를 보며 이력서를 쓰고, 템플릿을 고른 뒤 파일로 내려받거나 링크로 공유합니다. README에 따르면 AI 도우미는 선택 사항이며 직접 연결한 제공업체를 사용합니다.' },
         ],
         items: [
-          '내보내기 형식은 PDF, Word, Markdown, JSON이며, 가져오기는 Reactive Resume JSON, JSON Resume, LinkedIn 데이터 내보내기, PDF, Word를 지원합니다',
+          'README에 따르면 내보내기 형식은 PDF, Word, Markdown, JSON이며, 가져오기는 Reactive Resume JSON, JSON Resume, LinkedIn 데이터 내보내기, PDF, Word를 지원합니다',
           '이력서 외에 독립형 자기소개서, 가독성 및 채용 공고 키워드 점검, 지원 현황 트래커를 제공합니다',
           '셀프 호스팅에는 PostgreSQL과 업로드 저장소가 필요하며, 프로젝트는 Docker, Vercel, Cloudflare Workers, Hostinger 템플릿을 문서화하고 있습니다',
           'AI 어시스턴트는 수정안을 제안하고 사용자가 수락하거나 거절하며, OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama 또는 호환 엔드포인트를 사용할 수 있습니다',
@@ -1879,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { title: '스택 빌드 및 시작', whyItMatters: '`docker compose up -d --build`를 실행하면 앱을 빌드하고 PostgreSQL, Redis, SeaweedFS를 시작합니다.' },
           { title: '앱 열기', whyItMatters: '브라우저에서 `http://localhost:3000`에 접속합니다.' },
         ],
-        note: '[Docker 가이드](https://docs.rxresu.me/self-hosting/docker)에 따르면 공개된 이미지를 쓰는 구성에는 컨테이너 두 개(앱과 PostgreSQL), 필수 설정 세 가지(`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), 1 vCPU 이상, 메모리 1 GB 이상(PostgreSQL을 같은 호스트에서 실행하면 2 GB), 시작용 디스크 10 GB가 필요합니다. 이미지는 linux/amd64와 linux/arm64용이 안내되어 있으며, 로컬 시험을 넘어서면 도메인과 HTTPS 리버스 프록시를 권장합니다. Compose 예시는 3000번 포트를 공개하고, Docker는 특정 주소에 묶지 않으면 모든 네트워크 인터페이스에서 포트를 공개하므로 누가 접근할 수 있는지 확인하십시오. 가이드는 3000번 포트를 프록시 뒤에서 비공개로 유지하라고 안내합니다. `FLAG_DISABLE_SIGNUPS="true"`로 신규 가입을 끌 수 있습니다. v6.1.3 릴리스 노트에 따르면 새 Compose 볼륨은 PostgreSQL 19를 사용하며, 기존 볼륨은 만들어질 때의 메이저 버전을 유지해야 합니다.',
+        note: '[Docker 가이드](https://docs.rxresu.me/self-hosting/docker)에 따르면 공개된 이미지를 쓰는 구성에는 컨테이너 두 개(앱과 PostgreSQL), 필수 설정 세 가지(`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), 1 vCPU 이상, 메모리 1 GB 이상(PostgreSQL을 같은 호스트에서 실행하면 2 GB), 시작용 디스크 10 GB가 필요합니다. 이미지는 linux/amd64와 linux/arm64용이 안내되어 있으며, 로컬 시험을 넘어서면 도메인과 HTTPS 리버스 프록시를 권장합니다. Compose 예시는 3000번 포트를 공개하고, Docker 문서에 따르면 공개된 포트는 특정 주소에 묶지 않으면 모든 네트워크 인터페이스에서 수신하므로 누가 접근할 수 있는지 확인하십시오. 가이드는 3000번 포트를 프록시 뒤에서 비공개로 유지하라고 안내합니다. `FLAG_DISABLE_SIGNUPS="true"`로 신규 가입을 끌 수 있습니다. v6.1.3 릴리스 노트에 따르면 새 Compose 볼륨은 PostgreSQL 19를 사용하며, 기존 볼륨은 만들어질 때의 메이저 버전을 유지해야 합니다.',
       },
       pricingLicense: {
         id: 'reactive-resume-pricing-license',
