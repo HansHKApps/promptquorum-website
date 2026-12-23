@@ -254,7 +254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy and Data Flow',
         content: [
           '**Per its privacy policy, the app uploads none of your images or annotations, but several features use the network.**',
-          'The policy, last updated 3 December 2026, says the app checks the license key offline and does not check for updates. It does go online to download the AI models you choose. The files come from a Cloudflare-hosted Labelme server or, as a fallback, from GitHub or Hugging Face, which see your IP address.',
+          'The policy, dated 3 December 2026, says the app checks the license key offline and does not check for updates. It does go online to download the AI models you choose. The files come from a Cloudflare-hosted Labelme server or, as a fallback, from GitHub or Hugging Face, which see your IP address.',
           'If you connect an AI agent, the policy says the agent receives the open image, its file path, the annotation file path, the labels, and each shape\'s label, points, flags and description. The agent\'s provider governs that data, while an agent that runs locally keeps it on your computer.',
           'According to the policy, application telemetry is opt-in. It covers app opens, trial status, Buy clicks, license activation and unexpected errors, goes to PostHog under a random ID, and can be switched off from the app menu. The website uses Google Analytics and PostHog, and sign-up stores referral details. Paddle processes payments as merchant of record. The policy says the operator is based in Japan and that its providers process data in other countries, including the United States.',
         ],
@@ -375,7 +375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which training tools read Labelme JSON files?',
-            a: 'Ultralytics says its Platform reads Labelme JSON files directly from a zipped folder, as long as each JSON file\'s imagePath points at an image inside the zip. Roboflow\'s guide describes uploading Labelme annotations and exporting them as COCO or Pascal VOC. PromptQuorum did not try either.',
+            a: 'According to Ultralytics, its Platform can import a zip of Labelme JSON files without conversion, provided the imagePath field in each JSON names an image that sits in the same zip. Roboflow\'s guide describes uploading Labelme annotations and exporting them as COCO or Pascal VOC. PromptQuorum did not try either.',
           },
         ],
       },
@@ -397,7 +397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Download page](https://labelme.io/download) — per-OS downloads, version 7.11.1 and Windows notice, read on 23 December 2026.',
           '[Installation guide](https://www.labelme.io/docs/install-labelme-app) — install steps, sign-in, trial and license key, read on 23 December 2026.',
           '[Changelog](https://labelme.io/changelog) — Pro AI-agent feature, shape tools and the 7.10.0 and 7.11.0 entries, read on 23 December 2026.',
-          '[Privacy policy](https://labelme.io/privacy-policy) — data flow, telemetry, agents, operator based in Japan; last updated 3 December 2026, read on 23 December 2026.',
+          '[Privacy policy](https://labelme.io/privacy-policy) — data flow, telemetry, agents, operator based in Japan; dated 3 December 2026, read on 23 December 2026.',
           '[License agreement](https://labelme.io/eula) — license scope, restrictions, model licenses and governing law; dated 22 December 2026, read on 23 December 2026.',
           '[About page](https://labelme.io/about) — maker background and open-source history, read on 23 December 2026.',
           '[Labelme GitHub repository](https://github.com/wkentaro/labelme) — project description, GPL-3.0 license, last commit, README and example scripts, read on 23 December 2026.',
@@ -784,7 +784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Trainingswerkzeuge lesen Labelme-JSON-Dateien?',
-            a: 'Laut Ultralytics liest die Ultralytics Platform Labelme-JSON-Dateien direkt aus einem gezippten Ordner, solange der imagePath jeder JSON-Datei auf ein Bild im ZIP zeigt. Die Anleitung von Roboflow beschreibt, wie man Labelme-Annotationen hochlädt und als COCO oder Pascal VOC exportiert. PromptQuorum hat keines von beiden ausprobiert.',
+            a: 'Laut Ultralytics kann die Ultralytics Platform ein ZIP mit Labelme-JSON-Dateien ohne Umwandlung importieren, sofern das Feld imagePath in jeder JSON-Datei ein Bild nennt, das im selben ZIP liegt. Die Anleitung von Roboflow beschreibt, wie man Labelme-Annotationen hochlädt und als COCO oder Pascal VOC exportiert. PromptQuorum hat keines von beiden ausprobiert.',
           },
         ],
       },
