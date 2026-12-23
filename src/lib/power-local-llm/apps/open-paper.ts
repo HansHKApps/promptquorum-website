@@ -2,71 +2,48 @@
 // literature-review workspace; open-source codebase, cloud-only AI, not self-hosting-optimized)
 // Added 2026-11-18 at the owner's request. No maker outreach — independent PromptQuorum entry; no
 // founder-review badge. NOT hands-on tested.
-// Sources read 2026-11-18:
-// - openpaper.ai (homepage: nav only shows Home/Library/Projects/Ask/Discover/Sign In — the product
-//   itself is behind sign-in, so feature detail comes from the marketing pages below, not the app shell);
-// - openpaper.ai/pricing (three tiers — Base: $0/month; Researcher: $12/month, marked "Recommended";
-//   Teams: price "TBD," listed as "Coming Soon." Per-tier limits: paper uploads 10 / 500 / unlimited;
-//   knowledge-base size 200 MB / 3 GB / 50 GB; chat credits per week 5,000 / 150,000 / unlimited; audio
-//   overviews per week 5 / 100 / unlimited; projects 2 / 100 / 500 ["Coming Soon" on Base]; data tables
-//   2 / 50 / 100; annotations listed with no stated per-tier limit. No AI model/provider named on this page);
-// - openpaper.ai/privacy (operator named as "Khoj Inc.", address "1111B S Governors Ave #6322, Dover, DE
-//   19904" [United States]; states "we transfer the data to the United States and process it there"; no
-//   governing-law clause found. A separate /terms page returned 404 at the time of this check);
-// - github.com/khoj-ai/openpaper (About: "Open Paper is a workbench for managing your research library.
-//   Read, annotate, and understand your papers all in one place. Use an AI assistant to conduct your
-//   literature review." License: AGPL-3.0. 524 stars, 78 forks, 2 open issues, checked 2026-11-18. README
-//   describes: upload/annotate papers with an AI assistant that answers with clickable citations; project
-//   organization for cross-paper questions; data-table extraction with custom schemas, exported to CSV;
-//   open-access paper discovery/search; Zotero import and library sync; audio overviews of papers. Repo
-//   layout: Next.js client/, FastAPI server/, and a Celery jobs/ worker, with Docker Compose files. README
-//   states the project "isn't optimized for self-hosting" and is built primarily as a hosted service,
-//   pointing to DEVELOPMENT.md for setup);
-// - api.github.com/repos/khoj-ai/openpaper (pushed_at 2026-10-31T06:05:06Z; license.spdx_id "AGPL-3.0";
-//   no Releases, no Tags);
-// - api.github.com/repos/khoj-ai/openpaper/commits/master (latest commit cad4a819, authored
-//   2026-10-30T17:19:58Z, "index zotero imports so agent search can find them");
-// - raw DEVELOPMENT.md on github.com/khoj-ai/openpaper (the "Required for a minimal local stack" table
-//   lists only cloud LLM API keys — `GEMINI_API_KEY`, `OPENAI_API_KEY`, `ANTHROPIC_API_KEY` — plus
-//   Postgres, S3-compatible storage, Celery/Redis, Google OAuth, and domain settings; it states "every
-//   provider initializes at startup" so all three keys are needed regardless of which model is actually
-//   used; Ollama and local-model inference are NOT mentioned anywhere in this file);
-// - client/package.json and server/pyproject.toml on github.com/khoj-ai/openpaper (both report
-//   `"version": "0.1.0"` / `version = "0.1.0"`, checked 2026-11-18 — no GitHub Release or tag exists, so
-//   this is the only version signal found);
-// - openpaper.ai/about (team: started by Saba Imran and Debanjum, who also built Khoj, an open-source
-//   ChatGPT alternative; states the code is public on GitHub, the product is offered as a hosted service
-//   at openpaper.ai, and the team has chosen not to focus on self-hosting; first version launched June 2025).
+// Sources read 2026-12-23 (first read 2026-11-18):
+// - openpaper.ai (homepage: the product itself is behind sign-in, so feature detail comes from the
+//   marketing pages below, not the app shell);
+// - openpaper.ai/pricing (Base: $0/month; Researcher: $12/month, marked "Recommended"; Teams is now a
+//   per-seat plan with a "Set up a team" button and NO price amount shown — the earlier "TBD / Coming
+//   Soon" wording is gone. Limits Base / Researcher / Teams per seat: uploads 10 / 500 / 1,500; storage
+//   200 MB / 3 GB / 10 GB; chat credits per week 5,000 / 150,000 / 300,000; audio per week 5 / 100 / 150;
+//   projects 2 ["Coming Soon" in the Base card] / 100 / 300; data tables 2 / 50 / 75; annotations with no
+//   stated limit);
+// - openpaper.ai/privacy (dated 2025-05-15; operator "Khoj Inc.", 1111B S Governors Ave #6322, Dover, DE
+//   19904; "we transfer the data to the United States and process it there"; no retention periods);
+// - openpaper.ai/terms (now exists, dated 2026-12-04: Khoj Inc "a Delaware corporation" at the same Dover
+//   address; Delaware governing law and binding AAA arbitration in Delaware; §2.1 "requires a monthly
+//   subscription fee" (conflicts with the free Base plan); §4.2 user responsible for lawful upload rights
+//   incl. institutional/publisher license terms; §4.3 maker states it does not use user content to train
+//   AI models and uses providers under commercial API terms that prohibit training — maker's own
+//   statement, not verified);
+// - openpaper.ai/about (founders also built Khoj; "we decided not to optimize heavily on the self-hosting
+//   experience this time around"; first version June 2025);
+// - github.com/khoj-ai/openpaper (AGPL-3.0, 539 stars, 83 forks, 1 open issue; README: hosted service,
+//   "isn't optimized for self-hosting"; features list unchanged: cited AI assistant, Projects, data
+//   tables with CSV export, open-access discovery, Zotero import/sync, audio overviews);
+// - api.github.com/repos/khoj-ai/openpaper and /commits/master (latest commit b3ecfe25, authored
+//   2026-12-11T21:41:50Z; pushed_at 2026-12-11T22:14:50Z; no Releases, no Tags);
+// - DEVELOPMENT.md and server/.env.example (smart / medium (optional) / lite model tiers as
+//   provider:model; Gemini, OpenAI and Anthropic keys; any other provider through an OpenAI Responses API
+//   base URL; E2B sandbox key; S3-compatible storage; no mention of Ollama or local models. The older
+//   "every provider initializes at startup" wording is no longer in the file);
+// - client/package.json and server/pyproject.toml (both version 0.1.0 — the only version signal).
 // Notes:
-// - License: AGPL-3.0, confirmed via the GitHub repository's license field, checked 2026-11-18.
-// - locality 'cloud': Open Paper is built and marketed as a hosted service (openpaper.ai), and every AI
-//   feature runs on cloud providers (Gemini, OpenAI, Anthropic) per DEVELOPMENT.md — no Ollama/local-model
-//   path is documented anywhere checked. The source is open (AGPL-3.0) and the README describes a
-//   Docker-Compose self-hosting path, but the project explicitly states it "isn't optimized for
-//   self-hosting," so 'cloud' (not 'hybrid') reflects how the product is actually used.
-// - engine 'external': Open Paper runs no inference of its own; the server calls Gemini, OpenAI, and
-//   Anthropic APIs via keys configured at startup.
-// - price 'freemium': Base tier is $0/month with real feature access (paper uploads, chat credits, audio
-//   overviews); Researcher is $12/month; Teams is announced but unpriced ("TBD") and marked "Coming Soon,"
-//   per openpaper.ai/pricing, checked 2026-11-18.
-// - worksWith: left null — DEVELOPMENT.md documents only cloud LLM provider keys (Gemini, OpenAI,
-//   Anthropic) that the server itself calls; there is no local inference server or third-party app
-//   integration named besides Zotero (captured in the review body, not this field, since it is a library
-//   import/sync feature rather than a local-AI backend).
-// - hardware: null — Open Paper is a hosted web app; a user's own device never runs model inference.
-// - interfaces/platforms: web only. The homepage nav (Library/Projects/Ask/Discover) and every page
-//   checked show no desktop, mobile, or CLI client — 'web' only, checked 2026-11-18.
-// - installEffort 'hosted': openpaper.ai requires no download — sign in and use it in a browser, per the
-//   homepage, checked 2026-11-18. The AGPL-3.0 source on GitHub is a `terminal-setup` self-hosting path
-//   (Docker Compose, Postgres, S3-compatible storage, three cloud LLM keys, per DEVELOPMENT.md) that the
-//   project itself says is not the optimized or primary path — tile tier reflects the easiest path a
-//   newcomer is pointed to, the hosted web app.
-// - hqCountry 'US': openpaper.ai/privacy names the operator "Khoj Inc." with a Dover, Delaware address
-//   (1111B S Governors Ave #6322, Dover, DE 19904) and states data is processed in the United States —
-//   per the Company HQ flag rule, a company address stated in the privacy policy is sufficient. No
-//   separate impressum/terms page was found (openpaper.ai/terms returned 404 at the time of this check).
-// Last upstream update: 2026-10-30 (latest commit on the GitHub `master` branch; no Releases or Tags
-// exist on this repository) → NOT stale (19 days before this 2026-11-18 check).
+// - locality 'cloud': hosted service; every AI feature calls cloud providers per DEVELOPMENT.md and
+//   .env.example; no Ollama/local-model path documented. 'cloud' (not 'hybrid') reflects actual use.
+// - engine 'external': Open Paper runs no inference of its own.
+// - price 'freemium': Base $0/month with real feature access; Researcher $12/month; Teams per seat,
+//   price amount not shown on the pricing page.
+// - worksWith null, hardware null: hosted web app; Zotero sync is covered in the review body.
+// - interfaces/platforms: web only. installEffort 'hosted'.
+// - hqCountry 'US': the privacy policy and the terms both name Khoj Inc at a Dover, Delaware address
+//   (the terms call it a Delaware corporation) and the data is processed in the United States; source
+//   stays the privacy policy URL.
+// Last upstream update: 2026-12-11 (latest commit on the GitHub `master` branch; no Releases or Tags
+// exist) → NOT stale (12 days before the 2026-12-23 reading).
 
 import type { ToolRecord } from './types'
 
@@ -79,10 +56,10 @@ export const app: ToolRecord = {
   platforms: ['web'],
   worksWith: null, // only cloud LLM provider keys are documented as server-side configuration, not a user-facing integration list; Zotero import/sync is covered in the review body
   engine: 'external',
-  license: 'AGPL-3.0', // github.com/khoj-ai/openpaper license field, checked 2026-11-18
-  price: 'freemium', // openpaper.ai/pricing, checked 2026-11-18: Base $0/month, Researcher $12/month, Teams unpriced ("TBD," "Coming Soon")
+  license: 'AGPL-3.0', // github.com/khoj-ai/openpaper license field, read 2026-12-23
+  price: 'freemium', // openpaper.ai/pricing, read 2026-12-23: Base $0/month, Researcher $12/month, Teams per seat (price amount not shown)
   hardware: null, // hosted web app; no local inference, no device requirement
-  stars: 524, // github.com/khoj-ai/openpaper, checked 2026-11-18
+  stars: 539, // github.com/khoj-ai/openpaper, read 2026-12-23
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['docs'],
@@ -92,7 +69,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/khoj-ai/openpaper',
   },
   installEffort: 'hosted',
-  installEvidence: 'openpaper.ai, checked 2026-11-18: the product is used entirely in the browser after signing in, with no download. The AGPL-3.0 source at github.com/khoj-ai/openpaper documents a Docker-Compose self-hosting path (Postgres, S3-compatible storage, three cloud LLM API keys, per DEVELOPMENT.md), but the README states the project "isn\'t optimized for self-hosting" and is built primarily as a hosted service — terminal-setup tier for that path, not the one a newcomer is pointed to.',
+  installEvidence: 'openpaper.ai, read 2026-12-23: the product is used entirely in the browser after signing in, with no download. The AGPL-3.0 source at github.com/khoj-ai/openpaper documents a Docker-based self-hosting path (S3-compatible storage, cloud model-provider keys and an E2B sandbox key, per DEVELOPMENT.md and server/.env.example), but the README states the project "isn\'t optimized for self-hosting" and is built primarily as a hosted service — terminal-setup tier for that path, not the one a newcomer is pointed to.',
   hqCountry: 'US',
   hqCountrySource: 'https://openpaper.ai/privacy',
   tagline: {
@@ -107,16 +84,16 @@ export const app: ToolRecord = {
     ko: '오픈소스(AGPL-3.0) 호스팅형 AI 워크스페이스로, 연구 논문을 읽고 주석을 달고 출처가 표시된 답변으로 질문할 수 있음 — 무료 Base 플랜과 월 12달러 Researcher 플랜 제공. AI 기능은 클라우드 모델에서만 동작하며 로컬 추론은 지원하지 않음',
   },
   reviewSlug: 'open-paper-review',
-  // Comparison attributes (document-chat segment): verified against openpaper.ai/pricing, openpaper.ai/about,
-  // DEVELOPMENT.md, and github.com/khoj-ai/openpaper on 2026-11-18; a missing key means not stated there, never false.
+  // Comparison attributes (document-chat segment): read from openpaper.ai/pricing, openpaper.ai/about,
+  // DEVELOPMENT.md, and github.com/khoj-ai/openpaper on 2026-12-23; a missing key means not stated there, never false.
   compare: { localLlm: false, multiFormat: false, citations: true, desktopApp: false, dockerDeploy: true },
   pqReview: {
-    date: '2026-11-18',
+    date: '2026-12-23',
     version: '0.1.0',
     versionSourceUrl: 'https://github.com/khoj-ai/openpaper/blob/master/client/package.json',
   },
-  verdict: 'Best for a researcher who wants one hosted workspace to read, annotate, and ask cited questions across a paper library, with Zotero sync and CSV-exportable data tables — weaker fit for anyone who needs local or offline inference, since every AI feature in Open Paper calls a cloud provider and the project itself says it is not built for self-hosting.',
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-10-30', // github.com/khoj-ai/openpaper, latest commit on master (no Releases/Tags exist), checked 2026-11-18
+  verdict: 'A fit for a researcher who wants one hosted workspace to read, annotate, and ask cited questions across a paper library, with Zotero sync and CSV-exportable data tables — weaker fit for anyone who needs local or offline inference, since every AI feature in Open Paper calls a cloud provider and the project itself says it is not built for self-hosting.',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-11', // github.com/khoj-ai/openpaper, latest commit on master (no Releases/Tags exist), read 2026-12-23
   lastUpstreamUpdateSource: 'https://github.com/khoj-ai/openpaper/commits/master',
 }

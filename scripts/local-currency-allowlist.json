@@ -100,6 +100,11 @@
     "src/lib/power-local-llm/articles/activepieces-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan prices on the Activepieces pricing page: Free $0, Plus $20 a month and Team $200 a month, set by Activepieces Inc. in USD only; no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/open-paper-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD plan prices on the Open Paper pricing page: Base $0 and Researcher $12 a month, set by Khoj Inc. in USD only (Teams has no price amount shown); no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
+
