@@ -100,7 +100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Is Open Paper?',
         content: 'Open Paper\'s own [homepage](https://openpaper.ai) and [About page](https://openpaper.ai/about) position it as a research-library workbench built around an AI assistant, rather than a general chatbot with file upload.',
         items: [
-          'Built by Khoj Inc, whose founders, Saba Imran and Debanjum, also built [Khoj](https://khoj.dev), a separate open-source "second brain" AI assistant; the [About page](https://openpaper.ai/about) says the idea came from wanting better annotation tools and AI help without hallucinations or data concerns during Saba\'s own AI-safety reading',
+          'Built by Khoj Inc, whose founders, Saba and Debanjum, also built [Khoj](https://khoj.dev), a separate open-source "second brain" AI assistant; the [About page](https://openpaper.ai/about) says the idea came from wanting better annotation tools and AI help without hallucinations or data concerns during Saba\'s own AI-safety reading',
           'First version launched June 2025, per [openpaper.ai/about](https://openpaper.ai/about)',
           `Maturity: the GitHub repository has roughly ${ST.en('open-paper')} stars (read on 23 December 2026) and has published no formal Release or Tag, so the version in [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) and [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) (0.1.0) is the only version number this review could find`,
           'Last upstream update: the latest commit on the repository\'s master branch is dated 11 December 2026, per the [GitHub commit history](https://github.com/khoj-ai/openpaper/commits/master) read on 23 December 2026, 12 days earlier',
@@ -164,7 +164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plan': 'Researcher', 'Price': '$12/month', 'Uploads / storage': '500 / 3 GB', 'Weekly chat / audio': '150,000 / 100', 'Projects / tables': '100 / 50' },
           { 'Plan': 'Teams', 'Price': 'Per seat/month, amount not shown', 'Uploads / storage': '1,500 / 10 GB per seat', 'Weekly chat / audio': '300,000 / 150 per seat', 'Projects / tables': '300 / 75 per seat' },
         ],
-        note: 'Chat limits are counted in credits and audio in overviews. The pricing page marks Researcher "Recommended", shows a "Set up a team" button on the Teams card, lists Annotations with no limit per plan, and shows "Coming Soon" beside Projects in the Base plan card. Prices are set by Khoj Inc. in US dollars. License: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE), per the repository LICENSE file and GitHub license field, read on 23 December 2026. AGPL-3.0 is a copyleft license; its section 13 requires a modified version that users reach over a network to offer them the Corresponding Source. This summarizes the maker\'s license choice and is not legal advice; read the license text before reusing the code.',
+        note: 'Chat limits are counted in credits and audio in overviews. The pricing page marks Researcher "Recommended", shows a "Set up a team" button on the Teams card, marks Annotations with a check mark in every plan and states no limit, and shows "Coming Soon" beside Projects in the Base plan card. Prices are set by Khoj Inc. in US dollars. License: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE), per the repository LICENSE file and GitHub license field, read on 23 December 2026. AGPL-3.0 is a copyleft license; its section 13 requires a modified version that users reach over a network to offer them the Corresponding Source. This summarizes the maker\'s license choice and is not legal advice; read the license text before reusing the code.',
       },
       whoShouldUse: {
         id: 'who-should-use-open-paper',
@@ -207,7 +207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           { q: 'Is Open Paper free?', a: 'The Base plan is free with limited paper uploads (10), storage (200 MB), and weekly chat and audio credits. A $12/month Researcher plan raises those limits, and the pricing page also shows a per-seat Teams plan without a price amount, per openpaper.ai/pricing read on 23 December 2026.' },
-          { q: 'Can Open Paper run without an internet connection?', a: 'No. Open Paper is a hosted web app, and its own DEVELOPMENT.md and server/.env.example describe cloud AI providers (Gemini, OpenAI, Anthropic, or another provider reached through an OpenAI Responses API base URL) plus an E2B cloud sandbox. PromptQuorum found no Ollama or local-model setup in the documents read on 23 December 2026.' },
+          { q: 'Can Open Paper run without an internet connection?', a: 'Not the hosted openpaper.ai. Open Paper is a hosted web app, and its own DEVELOPMENT.md and server/.env.example describe cloud AI providers (Gemini, OpenAI, Anthropic, or another provider reached through an OpenAI Responses API base URL) plus an E2B cloud sandbox. PromptQuorum found no Ollama or local-model setup in the documents read on 23 December 2026.' },
           { q: 'Is Open Paper open source?', a: 'Yes. The code at github.com/khoj-ai/openpaper is licensed AGPL-3.0, per the repository LICENSE file. The README says it is "built primarily as a hosted service and isn\'t optimized for self-hosting", though DEVELOPMENT.md describes a Docker-based setup for anyone who supplies their own model-provider keys, sandbox key and storage.' },
           { q: 'Is Open Paper the same product as Khoj?', a: 'No. According to Open Paper\'s About page, the founders behind Open Paper also built Khoj, an open-source personal AI app whose README lists local-model support through Ollama, LM Studio and vLLM; Open Paper is a narrower, paper-specific workspace whose documents name cloud providers.' },
           { q: 'Does Open Paper support Zotero?', a: 'Yes. A user can connect a Zotero account to import an existing library into Open Paper and keep it synced, per the GitHub README.' },
@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local AI Directory](/directory) — the full catalog of local AI tools this article belongs to, including Open Paper\'s directory entry alongside other research and document-chat tools covered above.',
           '[PapersGPT Review](/power-local-llm/papersgpt-review) — an open-source Zotero plugin that chats with PDFs and can run on local or cloud models.',
           '[Khoj Review](/power-local-llm/khoj-ai-second-brain-review) — an open-source personal-knowledge assistant, with local-model support.',
-          '[SurfSense Review](/power-local-llm/surfsense-review) — an open-source, air-gapped desktop research agent that keeps its index on your own machine.',
+          '[SurfSense Review](/power-local-llm/surfsense-review) — an open-source desktop research agent that keeps its index on your own machine (per its README, the model can be local or remote).',
         ],
       },
     },
@@ -317,7 +317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was ist Open Paper?',
         content: 'Open Papers eigene [Homepage](https://openpaper.ai) und [About-Seite](https://openpaper.ai/about) positionieren es als Workbench für die eigene Forschungsbibliothek rund um einen KI-Assistenten, statt als allgemeinen Chatbot mit Datei-Upload.',
         items: [
-          'Entwickelt von Khoj Inc, deren Gründer Saba Imran und Debanjum auch [Khoj](https://khoj.dev) gebaut haben, einen separaten quelloffenen „Second Brain"-KI-Assistenten; die [About-Seite](https://openpaper.ai/about) erklärt, die Idee sei aus Sabas eigener KI-Sicherheits-Lektüre entstanden, bei der bessere Annotationswerkzeuge und KI-Hilfe ohne Halluzinationen oder Datenbedenken gewünscht waren',
+          'Entwickelt von Khoj Inc, deren Gründer Saba und Debanjum auch [Khoj](https://khoj.dev) gebaut haben, einen separaten quelloffenen „Second Brain"-KI-Assistenten; die [About-Seite](https://openpaper.ai/about) erklärt, die Idee sei aus Sabas eigener KI-Sicherheits-Lektüre entstanden, bei der bessere Annotationswerkzeuge und KI-Hilfe ohne Halluzinationen oder Datenbedenken gewünscht waren',
           'Erste Version im Juni 2025 gestartet, laut [openpaper.ai/about](https://openpaper.ai/about)',
           `Reifegrad: Das GitHub-Repository hat rund ${ST.de('open-paper')} Stars (gelesen am 23. Dezember 2026) und hat kein formelles Release oder Tag veröffentlicht, sodass die Version in [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) und [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) (0.1.0) das einzige Versionssignal ist, das diese Rezension finden konnte`,
           'Letztes Upstream-Update: Der jüngste Commit auf dem master-Branch des Repositorys trägt das Datum 11. Dezember 2026, laut [GitHub-Commit-Verlauf](https://github.com/khoj-ai/openpaper/commits/master), gelesen am 23. Dezember 2026, also 12 Tage früher',
@@ -381,12 +381,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tarif': 'Researcher', 'Preis': '12 $/Monat', 'Uploads / Speicher': '500 / 3 GB', 'Wöchentlich Chat / Audio': '150.000 / 100', 'Projects / Tabellen': '100 / 50' },
           { 'Tarif': 'Teams', 'Preis': 'Pro Platz/Monat, Betrag nicht gezeigt', 'Uploads / Speicher': '1.500 / 10 GB pro Platz', 'Wöchentlich Chat / Audio': '300.000 / 150 pro Platz', 'Projects / Tabellen': '300 / 75 pro Platz' },
         ],
-        note: 'Chat-Limits werden in Guthaben gezählt, Audio in Zusammenfassungen. Die Preisseite markiert Researcher als „Recommended“, zeigt auf der Teams-Karte eine Schaltfläche „Set up a team“, listet Annotationen ohne Limit pro Tarif und zeigt „Coming Soon“ neben Projects in der Base-Karte. Die Preise setzt Khoj Inc. in US-Dollar. Lizenz: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE), laut LICENSE-Datei des Repositorys und GitHub-Lizenzfeld, gelesen am 23. Dezember 2026. AGPL-3.0 ist eine Copyleft-Lizenz; ihr Abschnitt 13 verlangt, dass eine veränderte Version, die Nutzer über ein Netzwerk erreichen, ihnen den Corresponding Source anbietet. Das fasst die Lizenzwahl des Herstellers zusammen und ist keine Rechtsberatung; lesen Sie den Lizenztext, bevor Sie den Code weiterverwenden.',
+        note: 'Chat-Limits werden in Guthaben gezählt, Audio in Zusammenfassungen. Die Preisseite markiert Researcher als „Recommended“, zeigt auf der Teams-Karte eine Schaltfläche „Set up a team“, kennzeichnet Annotationen in jedem Tarif mit einem Häkchen und nennt kein Limit und zeigt „Coming Soon“ neben Projects in der Base-Karte. Die Preise setzt Khoj Inc. in US-Dollar. Lizenz: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE), laut LICENSE-Datei des Repositorys und GitHub-Lizenzfeld, gelesen am 23. Dezember 2026. AGPL-3.0 ist eine Copyleft-Lizenz; ihr Abschnitt 13 verlangt, dass eine veränderte Version, die Nutzer über ein Netzwerk erreichen, ihnen den Corresponding Source anbietet. Das fasst die Lizenzwahl des Herstellers zusammen und ist keine Rechtsberatung; lesen Sie den Lizenztext, bevor Sie den Code weiterverwenden.',
       },
       whoShouldUse: {
         id: 'who-should-use-open-paper',
         title: 'Für wen ist Open Paper geeignet?',
-        content: 'Ob Open Paper passt, hängt vor allem davon ab, ob Sie einen gehosteten, Cloud-KI-Arbeitsbereich für eine Arbeiten-Bibliothek brauchen, statt ein lokales oder offline nutzbares Werkzeug.',
+        content: 'Ob Open Paper passt, hängt vor allem davon ab, ob Sie einen gehosteten, Cloud-KI-Arbeitsbereich für eine Bibliothek wissenschaftlicher Arbeiten brauchen, statt ein lokales oder offline nutzbares Werkzeug.',
         subsections: [
           {
             title: 'Nutzen Sie Open Paper, wenn',
@@ -414,7 +414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Open Paper ist eines von mehreren KI-Tools für die Arbeit mit wissenschaftlichen Arbeiten. Jeder Vergleich unten ist dem README des jeweiligen Projekts zugeordnet, gelesen am 23. Dezember 2026; PromptQuorum hat diese Tools für diese Rezension nicht getestet. Den vollständigen Katalog finden Sie im [Local AI Directory](/de/directory).',
         items: [
           '**[PapersGPT](https://papersgpt.com)**: laut [GitHub-README](https://github.com/papersgpt/papersgpt-for-zotero) ein quelloffenes (AGPL-3.0) Zotero-Plugin zum Chatten mit PDFs und der ganzen Zotero-Bibliothek, mit Zotero-MCP-Server für Tools wie Claude Desktop, Claude Code und Cursor; es nennt eingebaute lokale Modelle, Ollama und Cloud-Modelle als Optionen, während die Dokumente von Open Paper Cloud-Anbieter nennen. Siehe die [PapersGPT-Rezension](/de/power-local-llm/papersgpt-review).',
-          '**[Khoj](https://khoj.dev)**: laut [GitHub-README](https://github.com/khoj-ai/khoj) eine quelloffene (AGPL-3.0) persönliche KI-App; sie indexiert Markdown, PDF, Notion und weitere Dateien, ist per Browser, Obsidian oder Emacs nutzbar und läuft mit Cloud-Modellen oder lokalen Modellen über Ollama, LM Studio, vLLM oder eine OpenAI-kompatible API; das README sagt, Khoj sei nur selbst gehostet verfügbar. Laut Open Papers [About-Seite](https://openpaper.ai/about) haben Open Papers Gründer auch Khoj gebaut. Open Paper ist enger gefasst und arbeitsspezifisch. Siehe die [Khoj-Rezension](/de/power-local-llm/khoj-ai-second-brain-review).',
+          '**[Khoj](https://khoj.dev)**: laut [GitHub-README](https://github.com/khoj-ai/khoj) eine quelloffene (AGPL-3.0) persönliche KI-App; sie indexiert Markdown, PDF, Notion und weitere Dateien, ist per Browser, Obsidian oder Emacs nutzbar und läuft mit Cloud-Modellen oder lokalen Modellen über Ollama, LM Studio, vLLM oder eine OpenAI-kompatible API; das README sagt, Khoj sei nur selbst gehostet verfügbar. Laut Open Papers [About-Seite](https://openpaper.ai/about) haben Open Papers Gründer auch Khoj gebaut. Open Paper ist enger gefasst und auf wissenschaftliche Arbeiten spezialisiert. Siehe die [Khoj-Rezension](/de/power-local-llm/khoj-ai-second-brain-review).',
           '**[SurfSense](https://www.surfsense.com)**: laut [GitHub-README](https://github.com/MODSetter/SurfSense) eine quelloffene (Apache-2.0) Desktop-App, beschrieben als „air-gapped, private AI for confidential documents“ und als Agent im NotebookLM-Stil; laut README bleibt der Index auf der Festplatte des Nutzers, und der Nutzer wählt das Modell, lokal oder entfernt. Siehe die [SurfSense-Rezension](/de/power-local-llm/surfsense-review).',
         ],
         note: 'Dies ist keine vollständige Liste von KI-Tools für wissenschaftliche Arbeiten — siehe das [Local AI Directory](/de/directory) für den vollständigen, regelmäßig aktualisierten Katalog, einschließlich Open Papers eigenem Verzeichniseintrag.',
@@ -424,7 +424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
           { q: 'Ist Open Paper kostenlos?', a: 'Der Base-Tarif ist kostenlos mit begrenzten Uploads (10), Speicher (200 MB) und wöchentlichen Chat- und Audio-Guthaben. Ein Researcher-Tarif für 12 $/Monat hebt diese Limits an, und die Preisseite zeigt außerdem einen Teams-Tarif pro Platz ohne Preisbetrag, laut openpaper.ai/pricing, gelesen am 23. Dezember 2026.' },
-          { q: 'Kann Open Paper ohne Internetverbindung laufen?', a: 'Nein. Open Paper ist eine gehostete Web-App, und die eigenen Dateien DEVELOPMENT.md und server/.env.example beschreiben Cloud-KI-Anbieter (Gemini, OpenAI, Anthropic oder ein anderer Anbieter über eine OpenAI-Responses-API-Basis-URL) sowie eine E2B-Cloud-Sandbox. PromptQuorum fand in den am 23. Dezember 2026 gelesenen Dokumenten keine Ollama- oder Lokalmodell-Einrichtung.' },
+          { q: 'Kann Open Paper ohne Internetverbindung laufen?', a: 'Nicht das gehostete openpaper.ai. Open Paper ist eine gehostete Web-App, und die eigenen Dateien DEVELOPMENT.md und server/.env.example beschreiben Cloud-KI-Anbieter (Gemini, OpenAI, Anthropic oder ein anderer Anbieter über eine OpenAI-Responses-API-Basis-URL) sowie eine E2B-Cloud-Sandbox. PromptQuorum fand in den am 23. Dezember 2026 gelesenen Dokumenten keine Ollama- oder Lokalmodell-Einrichtung.' },
           { q: 'Ist Open Paper quelloffen?', a: 'Ja. Der Code unter github.com/khoj-ai/openpaper ist laut LICENSE-Datei des Repositorys AGPL-3.0-lizenziert. Das README sagt, es sei „built primarily as a hosted service and isn\'t optimized for self-hosting“, obwohl DEVELOPMENT.md ein Docker-basiertes Setup für alle beschreibt, die eigene Schlüssel für Modellanbieter, einen Sandbox-Schlüssel und eigenen Speicher mitbringen.' },
           { q: 'Ist Open Paper dasselbe Produkt wie Khoj?', a: 'Nein. Laut Open Papers About-Seite haben die Gründer hinter Open Paper auch Khoj gebaut, eine quelloffene persönliche KI-App, deren README lokale Modelle über Ollama, LM Studio und vLLM nennt; Open Paper ist ein enger gefasster, arbeitsspezifischer Arbeitsbereich, dessen Dokumente Cloud-Anbieter nennen.' },
           { q: 'Unterstützt Open Paper Zotero?', a: 'Ja. Ein Nutzer kann laut GitHub-README ein Zotero-Konto verbinden, um eine bestehende Bibliothek in Open Paper zu importieren und synchron zu halten.' },
@@ -456,9 +456,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Weiterführende Inhalte',
         items: [
           '[Local AI Directory](/de/directory) — der vollständige Katalog lokaler KI-Tools, zu dem dieser Artikel gehört, einschließlich Open Papers Verzeichniseintrag neben anderen oben besprochenen Forschungs- und Dokument-Chat-Tools.',
-          '[PapersGPT-Review](/de/power-local-llm/papersgpt-review) — ein quelloffenes Zotero-Plugin, das mit PDFs chattet und auf lokalen oder Cloud-Modellen laufen kann.',
+          '[PapersGPT-Rezension](/de/power-local-llm/papersgpt-review) — ein quelloffenes Zotero-Plugin, das mit PDFs chattet und auf lokalen oder Cloud-Modellen laufen kann.',
           '[Khoj-Rezension](/de/power-local-llm/khoj-ai-second-brain-review) — ein quelloffener persönlicher Wissensassistent mit Unterstützung für lokale Modelle.',
-          '[SurfSense-Review](/de/power-local-llm/surfsense-review) — ein quelloffener, air-gapped Desktop-Forschungsagent, der seinen Index auf dem eigenen Rechner behält.',
+          '[SurfSense-Rezension](/de/power-local-llm/surfsense-review) — ein quelloffener Desktop-Forschungsagent, der seinen Index auf dem eigenen Rechner behält (laut README wahlweise lokales oder entferntes Modell).',
         ],
       },
     },
@@ -534,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qu\'est-ce qu\'Open Paper ?',
         content: 'La [page d\'accueil](https://openpaper.ai) et la [page À propos](https://openpaper.ai/about) d\'Open Paper le présentent comme un espace de travail pour bibliothèque de recherche construit autour d\'un assistant IA, plutôt que comme un chatbot généraliste avec téléversement de fichiers.',
         items: [
-          'Conçu par Khoj Inc, dont les fondateurs, Saba Imran et Debanjum, ont aussi créé [Khoj](https://khoj.dev), un assistant IA « second cerveau » distinct et open source ; la [page À propos](https://openpaper.ai/about) explique que l\'idée est née des lectures personnelles de Saba sur la sécurité de l\'IA, où de meilleurs outils d\'annotation et une aide IA sans hallucinations ni problèmes de données étaient recherchés',
+          'Conçu par Khoj Inc, dont les fondateurs, Saba et Debanjum, ont aussi créé [Khoj](https://khoj.dev), un assistant IA « second cerveau » distinct et open source ; la [page À propos](https://openpaper.ai/about) explique que l\'idée est née des lectures personnelles de Saba sur la sécurité de l\'IA, où de meilleurs outils d\'annotation et une aide IA sans hallucinations ni problèmes de données étaient recherchés',
           'Première version lancée en juin 2025, selon [openpaper.ai/about](https://openpaper.ai/about)',
           `Maturité : le dépôt GitHub compte environ ${ST.fr('open-paper')} étoiles (lu le 23 décembre 2026) et n'a publié aucune version ni aucun tag officiel ; la version de [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) et de [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) (0.1.0) est le seul numéro de version que cet avis a pu trouver`,
           'Dernière mise à jour amont : le dernier commit de la branche master du dépôt date du 11 décembre 2026, selon l\'[historique des commits GitHub](https://github.com/khoj-ai/openpaper/commits/master) lu le 23 décembre 2026, soit 12 jours plus tôt',
@@ -598,7 +598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Forfait': 'Researcher', 'Prix': '12 $/mois', 'Téléversements / stockage': '500 / 3 Go', 'Chat / audio par semaine': '150 000 / 100', 'Projects / tableaux': '100 / 50' },
           { 'Forfait': 'Teams', 'Prix': 'Par siège/mois, montant non affiché', 'Téléversements / stockage': '1 500 / 10 Go par siège', 'Chat / audio par semaine': '300 000 / 150 par siège', 'Projects / tableaux': '300 / 75 par siège' },
         ],
-        note: 'Les limites de chat sont comptées en crédits et l\'audio en résumés. La page tarifs marque Researcher « Recommended », affiche un bouton « Set up a team » sur la carte Teams, liste les annotations sans limite par forfait et affiche « Coming Soon » à côté de Projects dans la carte Base. Les prix sont fixés par Khoj Inc. en dollars américains. Licence : [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE), selon le fichier LICENSE du dépôt et le champ de licence GitHub, lus le 23 décembre 2026. L\'AGPL-3.0 est une licence copyleft ; sa section 13 exige qu\'une version modifiée à laquelle des utilisateurs accèdent par réseau leur propose le Corresponding Source. Ceci résume le choix de licence du fabricant et ne constitue pas un conseil juridique ; lisez le texte de la licence avant de réutiliser le code.',
+        note: 'Les limites de chat sont comptées en crédits et l\'audio en résumés. La page tarifs marque Researcher « Recommended », affiche un bouton « Set up a team » sur la carte Teams, marque les annotations d\'une coche dans chaque forfait sans indiquer de limite et affiche « Coming Soon » à côté de Projects dans la carte Base. Les prix sont fixés par Khoj Inc. en dollars américains. Licence : [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE), selon le fichier LICENSE du dépôt et le champ de licence GitHub, lus le 23 décembre 2026. L\'AGPL-3.0 est une licence copyleft ; sa section 13 exige qu\'une version modifiée à laquelle des utilisateurs accèdent par réseau leur propose le Corresponding Source. Ceci résume le choix de licence du fabricant et ne constitue pas un conseil juridique ; lisez le texte de la licence avant de réutiliser le code.',
       },
       whoShouldUse: {
         id: 'who-should-use-open-paper',
@@ -641,7 +641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions fréquentes',
         faqs: [
           { q: 'Open Paper est-il gratuit ?', a: 'Le forfait Base est gratuit avec des téléversements limités (10), un stockage limité (200 Mo) et des crédits chat et audio hebdomadaires limités. Un forfait Researcher à 12 $/mois relève ces limites, et la page tarifs affiche aussi un forfait Teams par siège sans montant, selon openpaper.ai/pricing lu le 23 décembre 2026.' },
-          { q: 'Open Paper peut-il fonctionner sans connexion internet ?', a: 'Non. Open Paper est une application web hébergée, et ses propres fichiers DEVELOPMENT.md et server/.env.example décrivent des fournisseurs IA cloud (Gemini, OpenAI, Anthropic, ou un autre fournisseur via une URL de base de l\'API OpenAI Responses) et un bac à sable cloud E2B. PromptQuorum n\'a trouvé aucune installation Ollama ou modèle local dans les documents lus le 23 décembre 2026.' },
+          { q: 'Open Paper peut-il fonctionner sans connexion internet ?', a: 'Pas le service hébergé openpaper.ai. Open Paper est une application web hébergée, et ses propres fichiers DEVELOPMENT.md et server/.env.example décrivent des fournisseurs IA cloud (Gemini, OpenAI, Anthropic, ou un autre fournisseur via une URL de base de l\'API OpenAI Responses) et un bac à sable cloud E2B. PromptQuorum n\'a trouvé aucune installation Ollama ou modèle local dans les documents lus le 23 décembre 2026.' },
           { q: 'Open Paper est-il open source ?', a: 'Oui. Le code sur github.com/khoj-ai/openpaper est sous licence AGPL-3.0, selon le fichier LICENSE du dépôt. Le README dit qu\'il est « built primarily as a hosted service and isn\'t optimized for self-hosting », même si DEVELOPMENT.md décrit une installation basée sur Docker pour qui apporte ses propres clés de fournisseur de modèles, sa clé de bac à sable et son stockage.' },
           { q: 'Open Paper est-il le même produit que Khoj ?', a: 'Non. Selon la page À propos d\'Open Paper, les fondateurs d\'Open Paper ont aussi créé Khoj, une application IA personnelle open source dont le README cite la prise en charge de modèles locaux via Ollama, LM Studio et vLLM ; Open Paper est un espace de travail plus étroit, propre aux articles, dont les documents citent des fournisseurs cloud.' },
           { q: 'Open Paper prend-il en charge Zotero ?', a: 'Oui. Un utilisateur peut connecter un compte Zotero pour importer une bibliothèque existante dans Open Paper et la garder synchronisée, selon le README GitHub.' },
@@ -674,8 +674,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local AI Directory](/fr/directory) — le catalogue complet d\'outils IA locaux auquel cet article appartient, incluant la fiche d\'Open Paper aux côtés d\'autres outils de recherche et de chat sur documents évoqués ci-dessus.',
           '[Avis PapersGPT](/fr/power-local-llm/papersgpt-review) — un plugin Zotero open source qui discute avec des PDF et peut fonctionner sur des modèles locaux ou cloud.',
-          '[Avis sur Khoj](/fr/power-local-llm/khoj-ai-second-brain-review) : un assistant personnel de connaissances open source avec prise en charge des modèles locaux.',
-          '[Avis SurfSense](/fr/power-local-llm/surfsense-review) — un agent de recherche de bureau open source et utilisable hors ligne qui garde son index sur votre propre machine.',
+          '[Avis sur Khoj](/fr/power-local-llm/khoj-ai-second-brain-review) — un assistant personnel de connaissances open source avec prise en charge des modèles locaux.',
+          '[Avis SurfSense](/fr/power-local-llm/surfsense-review) — un agent de recherche de bureau open source qui garde son index sur votre propre machine (selon son README, le modèle peut être local ou distant).',
         ],
       },
     },
@@ -751,7 +751,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué es Open Paper?',
         content: 'La propia [página de inicio](https://openpaper.ai) y la [página Acerca de](https://openpaper.ai/about) de Open Paper lo presentan como un banco de trabajo para una biblioteca de investigación construido alrededor de un asistente de IA, en lugar de un chatbot genérico con subida de archivos.',
         items: [
-          'Creado por Khoj Inc, cuyos fundadores, Saba Imran y Debanjum, también crearon [Khoj](https://khoj.dev), un asistente de IA de "segundo cerebro" independiente y de código abierto; la [página Acerca de](https://openpaper.ai/about) dice que la idea surgió de las propias lecturas de Saba sobre seguridad de la IA, donde se querían mejores herramientas de anotación y ayuda de IA sin alucinaciones ni preocupaciones de datos',
+          'Creado por Khoj Inc, cuyos fundadores, Saba y Debanjum, también crearon [Khoj](https://khoj.dev), un asistente de IA de "segundo cerebro" independiente y de código abierto; la [página Acerca de](https://openpaper.ai/about) dice que la idea surgió de las propias lecturas de Saba sobre seguridad de la IA, donde se querían mejores herramientas de anotación y ayuda de IA sin alucinaciones ni preocupaciones de datos',
           'Primera versión lanzada en junio de 2025, según [openpaper.ai/about](https://openpaper.ai/about)',
           `Madurez: el repositorio de GitHub tiene unas ${ST.es('open-paper')} estrellas (leído el 23 de diciembre de 2026) y no ha publicado ninguna versión ni etiqueta formal, por lo que la versión de [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) y [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) (0.1.0) es el único número de versión que esta reseña pudo encontrar`,
           'Última actualización upstream: el último commit de la rama master del repositorio es del 11 de diciembre de 2026, según el [historial de commits de GitHub](https://github.com/khoj-ai/openpaper/commits/master) leído el 23 de diciembre de 2026, 12 días antes',
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plan': 'Researcher', 'Precio': '12 $/mes', 'Subidas / almacenamiento': '500 / 3 GB', 'Chat / audio semanal': '150.000 / 100', 'Projects / tablas': '100 / 50' },
           { 'Plan': 'Teams', 'Precio': 'Por puesto/mes, importe no mostrado', 'Subidas / almacenamiento': '1.500 / 10 GB por puesto', 'Chat / audio semanal': '300.000 / 150 por puesto', 'Projects / tablas': '300 / 75 por puesto' },
         ],
-        note: 'Los límites de chat se cuentan en créditos y el audio en resúmenes. La página de precios marca Researcher como «Recommended», muestra un botón «Set up a team» en la tarjeta de Teams, lista las anotaciones sin límite en cada plan y muestra «Coming Soon» junto a Projects en la tarjeta Base. Khoj Inc. fija los precios en dólares estadounidenses. Licencia: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE), según el archivo LICENSE del repositorio y el campo de licencia de GitHub, leídos el 23 de diciembre de 2026. La AGPL-3.0 es una licencia copyleft; su sección 13 exige que una versión modificada a la que los usuarios acceden por red les ofrezca el Corresponding Source. Esto resume la elección de licencia del fabricante y no es asesoramiento jurídico; lee el texto de la licencia antes de reutilizar el código.',
+        note: 'Los límites de chat se cuentan en créditos y el audio en resúmenes. La página de precios marca Researcher como «Recommended», muestra un botón «Set up a team» en la tarjeta de Teams, marca las anotaciones con una marca de verificación en cada plan y no indica ningún límite y muestra «Coming Soon» junto a Projects en la tarjeta Base. Khoj Inc. fija los precios en dólares estadounidenses. Licencia: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE), según el archivo LICENSE del repositorio y el campo de licencia de GitHub, leídos el 23 de diciembre de 2026. La AGPL-3.0 es una licencia copyleft; su sección 13 exige que una versión modificada a la que los usuarios acceden por red les ofrezca el Corresponding Source. Esto resume la elección de licencia del fabricante y no es asesoramiento jurídico; lee el texto de la licencia antes de reutilizar el código.',
       },
       whoShouldUse: {
         id: 'who-should-use-open-paper',
@@ -858,7 +858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: '¿Open Paper es gratis?', a: 'El plan Base es gratuito, con subidas limitadas (10), almacenamiento limitado (200 MB) y créditos semanales de chat y audio limitados. Un plan Researcher de 12 $/mes eleva esos límites, y la página de precios muestra además un plan Teams por puesto sin importe, según openpaper.ai/pricing leída el 23 de diciembre de 2026.' },
-          { q: '¿Open Paper puede funcionar sin conexión a internet?', a: 'No. Open Paper es una aplicación web alojada, y sus propios archivos DEVELOPMENT.md y server/.env.example describen proveedores de IA en la nube (Gemini, OpenAI, Anthropic u otro proveedor mediante una URL base de la API OpenAI Responses) y un sandbox en la nube de E2B. PromptQuorum no encontró ninguna configuración con Ollama ni modelos locales en los documentos leídos el 23 de diciembre de 2026.' },
+          { q: '¿Open Paper puede funcionar sin conexión a internet?', a: 'El servicio alojado openpaper.ai no. Open Paper es una aplicación web alojada, y sus propios archivos DEVELOPMENT.md y server/.env.example describen proveedores de IA en la nube (Gemini, OpenAI, Anthropic u otro proveedor mediante una URL base de la API OpenAI Responses) y un sandbox en la nube de E2B. PromptQuorum no encontró ninguna configuración con Ollama ni modelos locales en los documentos leídos el 23 de diciembre de 2026.' },
           { q: '¿Open Paper es de código abierto?', a: 'Sí. El código en github.com/khoj-ai/openpaper tiene licencia AGPL-3.0, según el archivo LICENSE del repositorio. El README dice que está «built primarily as a hosted service and isn\'t optimized for self-hosting», aunque DEVELOPMENT.md describe una instalación basada en Docker para quien aporte sus propias claves de proveedor de modelos, su clave de sandbox y su almacenamiento.' },
           { q: '¿Open Paper es el mismo producto que Khoj?', a: 'No. Según la página Acerca de de Open Paper, los fundadores de Open Paper también crearon Khoj, una aplicación de IA personal de código abierto cuyo README cita compatibilidad con modelos locales mediante Ollama, LM Studio y vLLM; Open Paper es un espacio de trabajo más acotado y específico para artículos, cuyos documentos citan proveedores en la nube.' },
           { q: '¿Open Paper admite Zotero?', a: 'Sí. Un usuario puede conectar una cuenta de Zotero para importar una biblioteca existente a Open Paper y mantenerla sincronizada, según el README de GitHub.' },
@@ -892,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local AI Directory](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluida la entrada de Open Paper junto a otras herramientas de investigación y chat con documentos mencionadas arriba.',
           '[Reseña de PapersGPT](/es/power-local-llm/papersgpt-review) — un plugin de Zotero de código abierto que chatea con PDF y puede funcionar con modelos locales o en la nube.',
           '[Reseña de Khoj](/es/power-local-llm/khoj-ai-second-brain-review) — un asistente personal de conocimiento de código abierto con soporte para modelos locales.',
-          '[Reseña de SurfSense](/es/power-local-llm/surfsense-review) — un agente de investigación de escritorio de código abierto y sin conexión que mantiene su índice en tu propio equipo.',
+          '[Reseña de SurfSense](/es/power-local-llm/surfsense-review) — un agente de investigación de escritorio de código abierto que mantiene su índice en tu propio equipo (según su README, el modelo puede ser local o remoto).',
         ],
       },
     },
@@ -968,7 +968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o Open Paper?',
         content: 'A própria [página inicial](https://openpaper.ai) e a [página Sobre](https://openpaper.ai/about) do Open Paper o apresentam como um workbench para uma biblioteca de pesquisa construído em torno de um assistente de IA, em vez de um chatbot genérico com envio de arquivos.',
         items: [
-          'Criado pela Khoj Inc, cujos fundadores, Saba Imran e Debanjum, também criaram o [Khoj](https://khoj.dev), um assistente de IA de "segundo cérebro" separado e de código aberto; a [página Sobre](https://openpaper.ai/about) diz que a ideia surgiu das próprias leituras de Saba sobre segurança em IA, nas quais se queriam melhores ferramentas de anotação e ajuda de IA sem alucinações ou preocupações com dados',
+          'Criado pela Khoj Inc, cujos fundadores, Saba e Debanjum, também criaram o [Khoj](https://khoj.dev), um assistente de IA de "segundo cérebro" separado e de código aberto; a [página Sobre](https://openpaper.ai/about) diz que a ideia surgiu das próprias leituras de Saba sobre segurança em IA, nas quais se queriam melhores ferramentas de anotação e ajuda de IA sem alucinações ou preocupações com dados',
           'Primeira versão lançada em junho de 2025, segundo [openpaper.ai/about](https://openpaper.ai/about)',
           `Maturidade: o repositório do GitHub tem cerca de ${ST.pt('open-paper')} estrelas (lido em 23 de dezembro de 2026) e não publicou nenhuma versão nem tag formal, então a versão em [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) e [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) (0.1.0) é o único número de versão que esta análise encontrou`,
           'Última atualização upstream: o commit mais recente na branch master do repositório é de 11 de dezembro de 2026, segundo o [histórico de commits do GitHub](https://github.com/khoj-ai/openpaper/commits/master) lido em 23 de dezembro de 2026, 12 dias antes',
@@ -1002,7 +1002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Caminho': 'Preços e limites dos planos', 'Como obter': '[openpaper.ai/pricing](https://openpaper.ai/pricing)' },
           { 'Caminho': 'Política de privacidade', 'Como obter': '[openpaper.ai/privacy](https://openpaper.ai/privacy)' },
           { 'Caminho': 'Termos de serviço', 'Como obter': '[openpaper.ai/terms](https://openpaper.ai/terms)' },
-          { 'Caminho': 'Autoinospedar o código (AGPL-3.0)', 'Como obter': 'Docker Compose, ver [GitHub](https://github.com/khoj-ai/openpaper)' },
+          { 'Caminho': 'Auto-hospedar o código (AGPL-3.0)', 'Como obter': 'Docker Compose, ver [GitHub](https://github.com/khoj-ai/openpaper)' },
         ],
         note: 'O número de versão do Open Paper é **0.1.0**: [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) e [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) indicam ambos 0.1.0 em 23 de dezembro de 2026, e o repositório não lista Releases nem Tags. O site não informa número de versão.',
       },
@@ -1032,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plano': 'Researcher', 'Preço': 'US$ 12/mês', 'Envios / armazenamento': '500 / 3 GB', 'Chat / áudio semanal': '150.000 / 100', 'Projects / tabelas': '100 / 50' },
           { 'Plano': 'Teams', 'Preço': 'Por assento/mês, valor não mostrado', 'Envios / armazenamento': '1.500 / 10 GB por assento', 'Chat / áudio semanal': '300.000 / 150 por assento', 'Projects / tabelas': '300 / 75 por assento' },
         ],
-        note: 'Os limites de chat são contados em créditos e o áudio em resumos. A página de preços marca o Researcher como "Recommended", mostra um botão "Set up a team" no cartão do Teams, lista as anotações sem limite em cada plano e mostra "Coming Soon" ao lado de Projects no cartão Base. Os preços são definidos pela Khoj Inc. em dólares americanos. Licença: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE), segundo o arquivo LICENSE do repositório e o campo de licença do GitHub, lidos em 23 de dezembro de 2026. A AGPL-3.0 é uma licença copyleft; sua seção 13 exige que uma versão modificada acessada por usuários pela rede ofereça a eles o Corresponding Source. Isto resume a escolha de licença do fabricante e não é aconselhamento jurídico; leia o texto da licença antes de reutilizar o código.',
+        note: 'Os limites de chat são contados em créditos e o áudio em resumos. A página de preços marca o Researcher como "Recommended", mostra um botão "Set up a team" no cartão do Teams, marca as anotações com um visto em cada plano e não informa nenhum limite e mostra "Coming Soon" ao lado de Projects no cartão Base. Os preços são definidos pela Khoj Inc. em dólares americanos. Licença: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE), segundo o arquivo LICENSE do repositório e o campo de licença do GitHub, lidos em 23 de dezembro de 2026. A AGPL-3.0 é uma licença copyleft; sua seção 13 exige que uma versão modificada acessada por usuários pela rede ofereça a eles o Corresponding Source. Isto resume a escolha de licença do fabricante e não é aconselhamento jurídico; leia o texto da licença antes de reutilizar o código.',
       },
       whoShouldUse: {
         id: 'who-should-use-open-paper',
@@ -1075,7 +1075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'O Open Paper é gratuito?', a: 'O plano Base é gratuito, com envios limitados (10), armazenamento limitado (200 MB) e créditos semanais de chat e áudio limitados. Um plano Researcher de US$ 12/mês aumenta esses limites, e a página de preços também mostra um plano Teams por assento sem valor, segundo openpaper.ai/pricing lida em 23 de dezembro de 2026.' },
-          { q: 'O Open Paper funciona sem conexão com a internet?', a: 'Não. O Open Paper é um aplicativo web hospedado, e seus próprios arquivos DEVELOPMENT.md e server/.env.example descrevem provedores de IA na nuvem (Gemini, OpenAI, Anthropic ou outro provedor por meio de uma URL base da API OpenAI Responses) e um sandbox na nuvem do E2B. A PromptQuorum não encontrou nenhuma configuração com Ollama nem modelos locais nos documentos lidos em 23 de dezembro de 2026.' },
+          { q: 'O Open Paper funciona sem conexão com a internet?', a: 'O serviço hospedado openpaper.ai não. O Open Paper é um aplicativo web hospedado, e seus próprios arquivos DEVELOPMENT.md e server/.env.example descrevem provedores de IA na nuvem (Gemini, OpenAI, Anthropic ou outro provedor por meio de uma URL base da API OpenAI Responses) e um sandbox na nuvem do E2B. A PromptQuorum não encontrou nenhuma configuração com Ollama nem modelos locais nos documentos lidos em 23 de dezembro de 2026.' },
           { q: 'O Open Paper é de código aberto?', a: 'Sim. O código em github.com/khoj-ai/openpaper tem licença AGPL-3.0, conforme o arquivo LICENSE do repositório. O README diz que ele é "built primarily as a hosted service and isn\'t optimized for self-hosting", embora o DEVELOPMENT.md descreva uma instalação baseada em Docker para quem fornecer as próprias chaves de provedor de modelos, a chave de sandbox e o armazenamento.' },
           { q: 'O Open Paper é o mesmo produto que o Khoj?', a: 'Não. Segundo a página Sobre do Open Paper, os fundadores do Open Paper também criaram o Khoj, um aplicativo de IA pessoal de código aberto cujo README cita suporte a modelos locais via Ollama, LM Studio e vLLM; o Open Paper é um espaço de trabalho mais restrito e específico para artigos, cujos documentos citam provedores na nuvem.' },
           { q: 'O Open Paper oferece suporte ao Zotero?', a: 'Sim. Um usuário pode conectar uma conta do Zotero para importar uma biblioteca existente para o Open Paper e mantê-la sincronizada, segundo o README do GitHub.' },
@@ -1109,7 +1109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local AI Directory](/pt/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo a entrada do Open Paper ao lado de outras ferramentas de pesquisa e chat com documentos abordadas acima.',
           '[Análise do PapersGPT](/pt/power-local-llm/papersgpt-review) — um plugin do Zotero de código aberto que conversa com PDFs e pode funcionar com modelos locais ou em nuvem.',
           '[Análise do Khoj](/pt/power-local-llm/khoj-ai-second-brain-review) — um assistente pessoal de conhecimento de código aberto com suporte a modelos locais.',
-          '[Análise do SurfSense](/pt/power-local-llm/surfsense-review) — um agente de pesquisa de desktop de código aberto e offline que mantém seu índice na sua própria máquina.',
+          '[Análise do SurfSense](/pt/power-local-llm/surfsense-review) — um agente de pesquisa de desktop de código aberto que mantém seu índice na sua própria máquina (segundo o README, o modelo pode ser local ou remoto).',
         ],
       },
     },
@@ -1185,7 +1185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Open Paperとは？',
         content: 'Open Paper自身の[ホームページ](https://openpaper.ai)と[Aboutページ](https://openpaper.ai/about)では、ファイルアップロード機能付きの汎用チャットボットではなく、AIアシスタントを中心に構築された研究ライブラリ用のワークベンチとして位置づけられている。',
         items: [
-          'Khoj Incが開発。創業者のSaba ImranとDebanjumは、別のオープンソース「セカンドブレイン」AIアシスタント[Khoj](https://khoj.dev)も開発している。[Aboutページ](https://openpaper.ai/about)によると、このアイデアはSaba自身のAI安全性に関する読書から生まれ、幻覚やデータへの不安なしに使える注釈ツールとAIの助けを求めたことがきっかけだという',
+          'Khoj Incが開発。創業者のSabaとDebanjumは、別のオープンソース「セカンドブレイン」AIアシスタント[Khoj](https://khoj.dev)も開発している。[Aboutページ](https://openpaper.ai/about)によると、このアイデアはSaba自身のAI安全性に関する読書から生まれ、幻覚やデータへの不安なしに使える注釈ツールとAIの助けを求めたことがきっかけだという',
           '[openpaper.ai/about](https://openpaper.ai/about)によると、最初のバージョンは2025年6月にローンチされた',
           `成熟度：GitHubリポジトリのスターは約${ST.ja('open-paper')}（2026年12月23日に読み取り）で、正式なリリースやタグは公開されていません。[client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json)と[server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml)のバージョン（0.1.0）が、このレビューで見つかった唯一のバージョン番号です`,
           '最後の上流更新：リポジトリのmasterブランチの最新コミットは2026年12月11日付で、2026年12月23日に読み取った[GitHubのコミット履歴](https://github.com/khoj-ai/openpaper/commits/master)によると、その12日前です',
@@ -1249,7 +1249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラン': 'Researcher', '価格': '月額12ドル', 'アップロード / 容量': '500件 / 3GB', '週のチャット / 音声': '150,000 / 100', 'プロジェクト / テーブル': '100 / 50' },
           { 'プラン': 'Teams', '価格': '1席あたり月額、金額は非表示', 'アップロード / 容量': '1,500件 / 10GB（1席）', '週のチャット / 音声': '300,000 / 150（1席）', 'プロジェクト / テーブル': '300 / 75（1席）' },
         ],
-        note: 'チャットの上限はクレジット、音声は要約の件数で数えます。料金ページはResearcherに「Recommended」と表示し、Teamsカードに「Set up a team」ボタンを置き、注釈はどのプランでも上限なしとし、Baseカードのプロジェクトの横に「Coming Soon」と表示しています。価格はKhoj Inc.が米ドルで設定しています。ライセンス：[AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE)（リポジトリのLICENSEファイルとGitHubのライセンス欄による、2026年12月23日に読み取り）。AGPL-3.0はコピーレフトライセンスで、第13条は、ネットワーク経由でユーザーが利用する改変版にCorresponding Sourceの提供を求めています。これは開発元のライセンス選択をまとめたもので、法的助言ではありません。コードを再利用する前にライセンス本文をお読みください。',
+        note: 'チャットの上限はクレジット、音声は要約の件数で数えます。料金ページはResearcherに「Recommended」と表示し、Teamsカードに「Set up a team」ボタンを置き、注釈はどのプランにもチェックマークを付け、上限は示さず、Baseカードのプロジェクトの横に「Coming Soon」と表示しています。価格はKhoj Inc.が米ドルで設定しています。ライセンス：[AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE)（リポジトリのLICENSEファイルとGitHubのライセンス欄による、2026年12月23日に読み取り）。AGPL-3.0はコピーレフトライセンスで、第13条は、ネットワーク経由でユーザーが利用する改変版にCorresponding Sourceの提供を求めています。これは開発元のライセンス選択をまとめたもので、法的助言ではありません。コードを再利用する前にライセンス本文をお読みください。',
       },
       whoShouldUse: {
         id: 'who-should-use-open-paper',
@@ -1292,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
           { q: 'Open Paperは無料ですか？', a: 'Baseプランは無料ですが、論文アップロード（10件）、容量（200MB）、週ごとのチャット・音声クレジットに制限があります。月額12ドルのResearcherプランではこれらの上限が上がり、料金ページには金額のない席ごとのTeamsプランも載っています（openpaper.ai/pricing、2026年12月23日に読み取り）。' },
-          { q: 'Open Paperはインターネット接続なしで動作しますか？', a: 'いいえ。Open Paperはホスト型Webアプリで、自身のDEVELOPMENT.mdとserver/.env.exampleにはクラウドのAIプロバイダー（Gemini、OpenAI、Anthropic、またはOpenAI Responses APIのベースURL経由の別のプロバイダー）とE2Bのクラウドサンドボックスが記載されています。PromptQuorumは、2026年12月23日に読み取った資料にOllamaやローカルモデルのセットアップを見つけられませんでした。' },
+          { q: 'Open Paperはインターネット接続なしで動作しますか？', a: 'ホスト型のopenpaper.aiはできません。Open Paperはホスト型Webアプリで、自身のDEVELOPMENT.mdとserver/.env.exampleにはクラウドのAIプロバイダー（Gemini、OpenAI、Anthropic、またはOpenAI Responses APIのベースURL経由の別のプロバイダー）とE2Bのクラウドサンドボックスが記載されています。PromptQuorumは、2026年12月23日に読み取った資料にOllamaやローカルモデルのセットアップを見つけられませんでした。' },
           { q: 'Open Paperはオープンソースですか？', a: 'はい。github.com/khoj-ai/openpaperのコードは、リポジトリのLICENSEファイルによるとAGPL-3.0でライセンスされています。READMEは「built primarily as a hosted service and isn\'t optimized for self-hosting」と述べていますが、DEVELOPMENT.mdには、自分のモデルプロバイダーキー、サンドボックスキー、ストレージを用意する人向けのDockerベースのセットアップが記載されています。' },
           { q: 'Open PaperはKhojと同じ製品ですか？', a: 'いいえ。Open PaperのAboutページによると、Open Paperの創業者はKhojも開発しています。KhojはREADMEがOllama、LM Studio、vLLMによるローカルモデル対応を挙げているオープンソースの個人向けAIアプリです。Open Paperはより範囲が狭く論文に特化したワークスペースで、資料にはクラウドプロバイダーが挙がっています。' },
           { q: 'Open PaperはZoteroに対応していますか？', a: 'はい。GitHubのREADMEによると、ユーザーはZoteroアカウントを接続して既存のライブラリをOpen Paperにインポートし、同期を保つことができます。' },
@@ -1325,8 +1325,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local AI Directory](/ja/directory) — この記事が属するローカルAIツールの全カタログ。上記で紹介した他の研究・文書チャットツールとともに、Open Paperのディレクトリ項目も含まれる。',
           '[PapersGPTレビュー](/ja/power-local-llm/papersgpt-review) — PDFとチャットでき、ローカルまたはクラウドモデルで動作できるオープンソースのZoteroプラグイン。',
-          '[Khojレビュー](/ja/power-local-llm/khoj-ai-second-brain-review)：オープンソースの個人向けナレッジアシスタントで、ローカルモデルに対応しています。',
-          '[SurfSenseレビュー](/ja/power-local-llm/surfsense-review) — インデックスを自分のマシンに保持する、オープンソースのエアギャップ対応デスクトップ研究エージェント。',
+          '[Khojレビュー](/ja/power-local-llm/khoj-ai-second-brain-review) — オープンソースの個人向けナレッジアシスタントで、ローカルモデルに対応しています。',
+          '[SurfSenseレビュー](/ja/power-local-llm/surfsense-review) — インデックスを自分のマシンに保持する、オープンソースのデスクトップ研究エージェント（READMEによるとモデルはローカルまたはリモートを選べる）。',
         ],
       },
     },
@@ -1402,7 +1402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Open Paper 是什么？',
         content: 'Open Paper 的[官网](https://openpaper.ai)和[关于页面](https://openpaper.ai/about)将其定位为围绕 AI 助手构建的研究文献工作台，而不是带文件上传功能的通用聊天机器人。',
         items: [
-          '由 Khoj Inc 开发，其创始人 Saba Imran 和 Debanjum 也开发了另一款开源「第二大脑」AI 助手 [Khoj](https://khoj.dev)；[关于页面](https://openpaper.ai/about)称，这个想法源自 Saba 自己在 AI 安全方面的阅读经历，当时他们希望有更好的注释工具和不产生幻觉、不涉及数据顾虑的 AI 帮助',
+          '由 Khoj Inc 开发，其创始人 Saba 和 Debanjum 也开发了另一款开源「第二大脑」AI 助手 [Khoj](https://khoj.dev)；[关于页面](https://openpaper.ai/about)称，这个想法源自 Saba 自己在 AI 安全方面的阅读经历，当时他们希望有更好的注释工具和不产生幻觉、不涉及数据顾虑的 AI 帮助',
           '根据 [openpaper.ai/about](https://openpaper.ai/about)，首个版本于2025年6月上线',
           `成熟度：GitHub 仓库约有 ${ST.zh('open-paper')} 个星标（2026年12月23日阅读），未发布任何正式版本或标签，因此 [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) 和 [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) 中的版本号（0.1.0）是本点评能找到的唯一版本号`,
           '最近一次上游更新：仓库 master 分支的最新提交日期为2026年12月11日，据[GitHub 提交历史](https://github.com/khoj-ai/openpaper/commits/master)（2026年12月23日阅读），比阅读日早 12 天',
@@ -1466,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '套餐': 'Researcher', '价格': '12美元/月', '上传 / 存储': '500篇 / 3GB', '每周聊天 / 音频': '150,000 / 100', '项目 / 数据表': '100 / 50' },
           { '套餐': 'Teams', '价格': '每席位每月，价格未显示', '上传 / 存储': '1,500篇 / 10GB（每席位）', '每周聊天 / 音频': '300,000 / 150（每席位）', '项目 / 数据表': '300 / 75（每席位）' },
         ],
-        note: '聊天限额按额度计算，音频按概述数量计算。定价页将 Researcher 标为「Recommended」，在 Teams 卡片上显示「Set up a team」按钮，各套餐均列出注释且不限量，并在 Base 卡片的 Projects 旁标有「Coming Soon」。价格由 Khoj Inc. 以美元设定。许可证：[AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE)，来自仓库 LICENSE 文件和 GitHub 许可证字段（2026年12月23日阅读）。AGPL-3.0 是 copyleft 许可证；其第 13 条要求，用户通过网络访问的修改版须向用户提供 Corresponding Source。这只是对开发方许可证选择的概述，不是法律意见；复用代码前请阅读许可证全文。',
+        note: '聊天限额按额度计算，音频按概述数量计算。定价页将 Researcher 标为「Recommended」，在 Teams 卡片上显示「Set up a team」按钮，各套餐的注释一栏只标有对勾，未标明限额，并在 Base 卡片的 Projects 旁标有「Coming Soon」。价格由 Khoj Inc. 以美元设定。许可证：[AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE)，来自仓库 LICENSE 文件和 GitHub 许可证字段（2026年12月23日阅读）。AGPL-3.0 是 copyleft 许可证；其第 13 条要求，用户通过网络访问的修改版须向用户提供 Corresponding Source。这只是对开发方许可证选择的概述，不是法律意见；复用代码前请阅读许可证全文。',
       },
       whoShouldUse: {
         id: 'who-should-use-open-paper',
@@ -1496,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       competitors: {
         id: 'open-paper-competitors',
         title: 'Open Paper 与其他研究论文工具对比',
-        content: 'Open Paper 是处理研究论文的多种 AI 工具之一。下面的每项对比都归于该项目自己的 README（2026年12月23日阅读）；PromptQuorum 没有为本点点评试这些工具。完整目录见 [Local AI Directory](/zh/directory)。',
+        content: 'Open Paper 是处理研究论文的多种 AI 工具之一。下面的每项对比都归于该项目自己的 README（2026年12月23日阅读）；PromptQuorum 没有为本点评测试这些工具。完整目录见 [Local AI Directory](/zh/directory)。',
         items: [
           '**[PapersGPT](https://papersgpt.com)**：根据其 [GitHub README](https://github.com/papersgpt/papersgpt-for-zotero)，是一款开源（AGPL-3.0）的 Zotero 插件，可与 PDF 及整个 Zotero 库对话，并带有面向 Claude Desktop、Claude Code 和 Cursor 等工具的 Zotero MCP 服务器；它把内置本地模型、Ollama 和云端模型列为选项，而 Open Paper 的文档提到的是云端提供商。见 [PapersGPT 点评](/zh/power-local-llm/papersgpt-review)。',
           '**[Khoj](https://khoj.dev)**：根据其 [GitHub README](https://github.com/khoj-ai/khoj)，是一款开源（AGPL-3.0）个人 AI 应用，可索引 Markdown、PDF、Notion 等文件，可通过浏览器、Obsidian 或 Emacs 连接，并可使用云端模型，或通过 Ollama、LM Studio、vLLM 或兼容 OpenAI 的 API 使用本地模型；README 称 Khoj 仅支持自托管。根据 Open Paper 的[关于页面](https://openpaper.ai/about)，Open Paper 的创始人也开发了 Khoj。Open Paper 范围更窄，专注于论文。见 [Khoj 点评](/zh/power-local-llm/khoj-ai-second-brain-review)。',
@@ -1509,7 +1509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           { q: 'Open Paper 免费吗？', a: 'Base 套餐免费，但论文上传数量（10篇）、存储空间（200MB）以及每周聊天和音频额度均有限制。每月 12 美元的 Researcher 套餐提高了这些限额，定价页还列出了未显示价格的按席位计费 Teams 套餐（openpaper.ai/pricing，2026年12月23日阅读）。' },
-          { q: 'Open Paper 能在没有网络连接的情况下运行吗？', a: '不能。Open Paper 是一款托管式网页应用，其自身的 DEVELOPMENT.md 和 server/.env.example 描述的是云端 AI 提供商（Gemini、OpenAI、Anthropic，或通过 OpenAI Responses API 基础 URL 接入的其他提供商）以及 E2B 云端沙箱。PromptQuorum 在2026年12月23日阅读的文档中没有找到 Ollama 或本地模型的设置。' },
+          { q: 'Open Paper 能在没有网络连接的情况下运行吗？', a: '托管版 openpaper.ai 不能。Open Paper 是一款托管式网页应用，其自身的 DEVELOPMENT.md 和 server/.env.example 描述的是云端 AI 提供商（Gemini、OpenAI、Anthropic，或通过 OpenAI Responses API 基础 URL 接入的其他提供商）以及 E2B 云端沙箱。PromptQuorum 在2026年12月23日阅读的文档中没有找到 Ollama 或本地模型的设置。' },
           { q: 'Open Paper 是开源的吗？', a: '是。github.com/khoj-ai/openpaper 上的代码依据仓库 LICENSE 文件采用 AGPL-3.0 许可证。README 称它「built primarily as a hosted service and isn\'t optimized for self-hosting」，不过 DEVELOPMENT.md 为自备模型提供商密钥、沙箱密钥和存储的人描述了基于 Docker 的部署方式。' },
           { q: 'Open Paper 和 Khoj 是同一个产品吗？', a: '不是。根据 Open Paper 的关于页面，Open Paper 的创始人也开发了 Khoj，这是一款开源个人 AI 应用，其 README 列出通过 Ollama、LM Studio 和 vLLM 支持本地模型；Open Paper 是范围更窄、专注于论文的工作区，其文档提到的是云端提供商。' },
           { q: 'Open Paper 支持 Zotero 吗？', a: '是的。根据 GitHub README，用户可以连接 Zotero 账户，将现有文献库导入 Open Paper 并保持同步。' },
@@ -1542,8 +1542,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Local AI Directory](/zh/directory) —— 本文所属的本地 AI 工具完整目录，其中包括 Open Paper 的目录条目，以及上文提到的其他研究与文档对话类工具。',
           '[PapersGPT 点评](/zh/power-local-llm/papersgpt-review) —— 一款可与 PDF 对话、支持本地或云端模型的开源 Zotero 插件。',
-          '[Khoj 点评](/zh/power-local-llm/khoj-ai-second-brain-review)：开源个人知识助手，支持本地模型。',
-          '[SurfSense 点评](/zh/power-local-llm/surfsense-review) —— 一款开源、可离线使用的桌面研究智能体，索引保存在你自己的设备上。',
+          '[Khoj 点评](/zh/power-local-llm/khoj-ai-second-brain-review) —— 开源个人知识助手，支持本地模型。',
+          '[SurfSense 点评](/zh/power-local-llm/surfsense-review) —— 一款开源桌面研究智能体（据其 README，模型可选本地或远程），索引保存在你自己的设备上。',
         ],
       },
     },
@@ -1619,7 +1619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو Open Paper؟',
         content: 'تصف [الصفحة الرئيسية](https://openpaper.ai) و[صفحة حول](https://openpaper.ai/about) الخاصتان بـ Open Paper الأداة كمنصة عمل لمكتبة بحثية مبنية حول مساعد ذكاء اصطناعي، لا كروبوت محادثة عام مع إمكانية رفع الملفات.',
         items: [
-          'طوّرتها شركة Khoj Inc، التي أسسها Saba Imran وDebanjum، وهما من طوّر أيضًا [Khoj](https://khoj.dev)، وهو مساعد ذكاء اصطناعي مستقل مفتوح المصدر بنمط "العقل الثاني"؛ تذكر [صفحة حول](https://openpaper.ai/about) أن الفكرة نشأت من قراءات Saba الشخصية في سلامة الذكاء الاصطناعي، حيث كانت الرغبة في أدوات تعليق أفضل ومساعدة ذكاء اصطناعي دون هلوسات أو مخاوف بيانات',
+          'طوّرتها شركة Khoj Inc، التي أسسها Saba وDebanjum، وهما من طوّر أيضًا [Khoj](https://khoj.dev)، وهو مساعد ذكاء اصطناعي مستقل مفتوح المصدر بنمط "العقل الثاني"؛ تذكر [صفحة حول](https://openpaper.ai/about) أن الفكرة نشأت من قراءات Saba الشخصية في سلامة الذكاء الاصطناعي، حيث كانت الرغبة في أدوات تعليق أفضل ومساعدة ذكاء اصطناعي دون هلوسات أو مخاوف بيانات',
           'انطلق الإصدار الأول في يونيو 2025، وفقًا لـ [openpaper.ai/about](https://openpaper.ai/about)',
           `النضج: يضم مستودع GitHub نحو ${ST.ar('open-paper')} نجمة (قُرئ في 23 ديسمبر 2026) ولم ينشر أي إصدار أو علامة رسمية، لذا يُعدّ رقم الإصدار في [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) و[server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) (0.1.0) الرقم الوحيد الذي وجدته هذه المراجعة`,
           'آخر تحديث للمصدر: أحدث إيداع في فرع master بالمستودع مؤرَّخ 11 ديسمبر 2026، وفق [سجل إيداعات GitHub](https://github.com/khoj-ai/openpaper/commits/master) (قُرئ في 23 ديسمبر 2026)، أي قبل 12 يومًا',
@@ -1683,7 +1683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخطة': 'Researcher', 'السعر': '12 دولارًا/شهر', 'الرفع / التخزين': '500 / 3 جيجابايت', 'محادثة / صوت أسبوعيًا': '150,000 / 100', 'مشاريع / جداول': '100 / 50' },
           { 'الخطة': 'Teams', 'السعر': 'لكل مقعد/شهر، المبلغ غير معروض', 'الرفع / التخزين': '1,500 / 10 جيجابايت لكل مقعد', 'محادثة / صوت أسبوعيًا': '300,000 / 150 لكل مقعد', 'مشاريع / جداول': '300 / 75 لكل مقعد' },
         ],
-        note: 'تُحسب حدود المحادثة بالحصص ويُحسب الصوت بالملخصات. تضع صفحة الأسعار علامة "Recommended" على Researcher، وتعرض زر "Set up a team" على بطاقة Teams، وتدرج التعليقات دون حد في كل خطة، وتعرض "Coming Soon" بجوار Projects في بطاقة Base. الأسعار من تحديد Khoj Inc. بالدولار الأمريكي. الترخيص: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE)، وفق ملف LICENSE في المستودع وحقل الترخيص في GitHub (قُرئا في 23 ديسمبر 2026). AGPL-3.0 ترخيص copyleft؛ ويشترط بندها 13 على أي نسخة معدّلة يصل إليها المستخدمون عبر الشبكة أن تتيح لهم Corresponding Source. هذا تلخيص لاختيار الجهة المطوِّرة للترخيص وليس استشارة قانونية؛ اقرأ نص الترخيص قبل إعادة استخدام الشيفرة.',
+        note: 'تُحسب حدود المحادثة بالحصص ويُحسب الصوت بالملخصات. تضع صفحة الأسعار علامة "Recommended" على Researcher، وتعرض زر "Set up a team" على بطاقة Teams، وتضع علامة صح أمام التعليقات في كل خطة دون ذكر أي حد، وتعرض "Coming Soon" بجوار Projects في بطاقة Base. الأسعار من تحديد Khoj Inc. بالدولار الأمريكي. الترخيص: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE)، وفق ملف LICENSE في المستودع وحقل الترخيص في GitHub (قُرئا في 23 ديسمبر 2026). AGPL-3.0 ترخيص copyleft؛ ويشترط بندها 13 على أي نسخة معدّلة يصل إليها المستخدمون عبر الشبكة أن تتيح لهم Corresponding Source. هذا تلخيص لاختيار الجهة المطوِّرة للترخيص وليس استشارة قانونية؛ اقرأ نص الترخيص قبل إعادة استخدام الشيفرة.',
       },
       whoShouldUse: {
         id: 'who-should-use-open-paper',
@@ -1726,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: 'هل Open Paper مجاني؟', a: 'خطة Base مجانية مع حدود على رفع الأوراق (10) والتخزين (200 ميجابايت) وحصص المحادثة والصوت الأسبوعية. ترفع خطة Researcher بسعر 12 دولارًا شهريًا هذه الحدود، وتعرض صفحة الأسعار أيضًا خطة Teams لكل مقعد دون مبلغ، وفق openpaper.ai/pricing (قُرئت في 23 ديسمبر 2026).' },
-          { q: 'هل يمكن تشغيل Open Paper دون اتصال بالإنترنت؟', a: 'لا. Open Paper تطبيق ويب مستضاف، وتصف ملفاته DEVELOPMENT.md وserver/.env.example مزودي ذكاء اصطناعي سحابيين (Gemini أو OpenAI أو Anthropic أو مزودًا آخر عبر عنوان أساسي لـ OpenAI Responses API) وبيئة E2B سحابية معزولة. ولم تجد PromptQuorum أي إعداد Ollama أو نماذج محلية في المستندات المقروءة في 23 ديسمبر 2026.' },
+          { q: 'هل يمكن تشغيل Open Paper دون اتصال بالإنترنت؟', a: 'الخدمة المستضافة openpaper.ai لا تعمل دون اتصال. Open Paper تطبيق ويب مستضاف، وتصف ملفاته DEVELOPMENT.md وserver/.env.example مزودي ذكاء اصطناعي سحابيين (Gemini أو OpenAI أو Anthropic أو مزودًا آخر عبر عنوان أساسي لـ OpenAI Responses API) وبيئة E2B سحابية معزولة. ولم تجد PromptQuorum أي إعداد Ollama أو نماذج محلية في المستندات المقروءة في 23 ديسمبر 2026.' },
           { q: 'هل Open Paper مفتوح المصدر؟', a: 'نعم. الشيفرة على github.com/khoj-ai/openpaper مرخّصة بـ AGPL-3.0 وفق ملف LICENSE في المستودع. ويقول README إنه "built primarily as a hosted service and isn\'t optimized for self-hosting"، مع أن DEVELOPMENT.md يصف إعدادًا قائمًا على Docker لمن يوفر مفاتيح مزود النماذج الخاصة به ومفتاح البيئة المعزولة والتخزين.' },
           { q: 'هل Open Paper هو المنتج نفسه Khoj؟', a: 'لا. وفق صفحة حول الخاصة بـ Open Paper، طوّر مؤسسو Open Paper أيضًا Khoj، وهو تطبيق ذكاء اصطناعي شخصي مفتوح المصدر يذكر README الخاص به دعم النماذج المحلية عبر Ollama وLM Studio وvLLM؛ أما Open Paper فمساحة عمل أضيق نطاقًا ومخصّصة للأوراق وتذكر مستنداتها مزودين سحابيين.' },
           { q: 'هل يدعم Open Paper خدمة Zotero؟', a: 'نعم. يمكن للمستخدم ربط حساب Zotero لاستيراد مكتبة موجودة إلى Open Paper والحفاظ على مزامنتها، وفقًا لملف README على GitHub.' },
@@ -1760,7 +1760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local AI Directory](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال، بما في ذلك مدخل Open Paper إلى جانب أدوات البحث والمحادثة مع المستندات الأخرى المذكورة أعلاه.',
           '[مراجعة PapersGPT](/ar/power-local-llm/papersgpt-review) — إضافة Zotero مفتوحة المصدر تتيح المحادثة مع ملفات PDF ويمكنها العمل بنماذج محلية أو سحابية.',
           '[مراجعة Khoj](/ar/power-local-llm/khoj-ai-second-brain-review) — مساعد معرفي شخصي مفتوح المصدر مع دعم للنماذج المحلية.',
-          '[مراجعة SurfSense](/ar/power-local-llm/surfsense-review) — عميل بحث مكتبي مفتوح المصدر ويعمل بعزل عن الشبكة، يحتفظ بفهرسه على جهازك الخاص.',
+          '[مراجعة SurfSense](/ar/power-local-llm/surfsense-review) — عميل بحث مكتبي مفتوح المصدر يحتفظ بفهرسه على جهازك الخاص (وفق README يختار المستخدم نموذجًا محليًا أو بعيدًا).',
         ],
       },
     },
@@ -1836,7 +1836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Open Paper란 무엇인가?',
         content: 'Open Paper 자체의 [홈페이지](https://openpaper.ai)와 [About 페이지](https://openpaper.ai/about)는 이를 파일 업로드 기능이 있는 범용 챗봇이 아니라, AI 어시스턴트를 중심으로 구축된 연구 라이브러리 작업대로 소개합니다.',
         items: [
-          'Khoj Inc가 만들었으며, 창업자인 Saba Imran과 Debanjum은 로컬 모델을 지원하는 별도의 오픈소스 "제2의 뇌" AI 어시스턴트인 [Khoj](https://khoj.dev)도 만들었습니다. [About 페이지](https://openpaper.ai/about)에 따르면, 이 아이디어는 Saba가 AI 안전성에 관한 자료를 직접 읽으면서 환각이나 데이터 우려 없이 더 나은 주석 도구와 AI 도움을 원했던 경험에서 나왔습니다',
+          'Khoj Inc가 만들었으며, 창업자인 Saba와 Debanjum은 로컬 모델을 지원하는 별도의 오픈소스 "제2의 뇌" AI 어시스턴트인 [Khoj](https://khoj.dev)도 만들었습니다. [About 페이지](https://openpaper.ai/about)에 따르면, 이 아이디어는 Saba가 AI 안전성에 관한 자료를 직접 읽으면서 환각이나 데이터 우려 없이 더 나은 주석 도구와 AI 도움을 원했던 경험에서 나왔습니다',
           '[openpaper.ai/about](https://openpaper.ai/about)에 따르면 첫 버전은 2025년 6월에 출시되었습니다',
           `성숙도: GitHub 저장소의 스타는 약 ${ST.ko('open-paper')}개(2026년 12월 23일에 읽음)이며 정식 릴리스나 태그는 공개되지 않았습니다. [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json)과 [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml)의 버전(0.1.0)이 이 리뷰에서 찾은 유일한 버전 번호입니다`,
           '마지막 업스트림 업데이트: 저장소 master 브랜치의 최신 커밋은 2026년 12월 11일자이며, [GitHub 커밋 기록](https://github.com/khoj-ai/openpaper/commits/master)(2026년 12월 23일에 읽음)에 따르면 12일 전입니다',
@@ -1900,7 +1900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랜': 'Researcher', '가격': '월 12달러', '업로드 / 저장공간': '500편 / 3GB', '주간 채팅 / 오디오': '150,000 / 100', '프로젝트 / 테이블': '100 / 50' },
           { '플랜': 'Teams', '가격': '좌석당 월, 금액 미표시', '업로드 / 저장공간': '1,500편 / 10GB(좌석당)', '주간 채팅 / 오디오': '300,000 / 150(좌석당)', '프로젝트 / 테이블': '300 / 75(좌석당)' },
         ],
-        note: '채팅 한도는 크레딧으로, 오디오는 요약 횟수로 셉니다. 가격 페이지는 Researcher에 "Recommended"를 표시하고, Teams 카드에 "Set up a team" 버튼을 두며, 주석은 모든 플랜에서 한도 없이 나열하고, Base 카드의 프로젝트 옆에 "Coming Soon"을 표시합니다. 가격은 Khoj Inc.가 미국 달러로 정합니다. 라이선스: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE)(저장소 LICENSE 파일과 GitHub 라이선스 항목에 따름, 2026년 12월 23일에 읽음). AGPL-3.0은 카피레프트 라이선스이며, 제13조는 네트워크로 사용자가 접근하는 수정본이 사용자에게 Corresponding Source를 제공하도록 요구합니다. 이는 제작사의 라이선스 선택을 요약한 것이며 법률 자문이 아닙니다. 코드를 재사용하기 전에 라이선스 전문을 읽어 보세요.',
+        note: '채팅 한도는 크레딧으로, 오디오는 요약 횟수로 셉니다. 가격 페이지는 Researcher에 "Recommended"를 표시하고, Teams 카드에 "Set up a team" 버튼을 두며, 주석 항목에는 모든 플랜에서 체크 표시만 있고 한도는 명시하지 않으며, Base 카드의 프로젝트 옆에 "Coming Soon"을 표시합니다. 가격은 Khoj Inc.가 미국 달러로 정합니다. 라이선스: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE)(저장소 LICENSE 파일과 GitHub 라이선스 항목에 따름, 2026년 12월 23일에 읽음). AGPL-3.0은 카피레프트 라이선스이며, 제13조는 네트워크로 사용자가 접근하는 수정본이 사용자에게 Corresponding Source를 제공하도록 요구합니다. 이는 제작사의 라이선스 선택을 요약한 것이며 법률 자문이 아닙니다. 코드를 재사용하기 전에 라이선스 전문을 읽어 보세요.',
       },
       whoShouldUse: {
         id: 'who-should-use-open-paper',
@@ -1943,7 +1943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: 'Open Paper는 무료입니까?', a: 'Base 플랜은 무료이지만 논문 업로드(10편), 저장공간(200MB), 주간 채팅·오디오 크레딧에 제한이 있습니다. 월 12달러 Researcher 플랜은 이 한도를 높이며, 가격 페이지에는 금액이 없는 좌석당 Teams 플랜도 나옵니다(openpaper.ai/pricing, 2026년 12월 23일에 읽음).' },
-          { q: 'Open Paper는 인터넷 연결 없이 작동할 수 있습니까?', a: '아니요. Open Paper는 호스팅형 웹 앱이며, 자체 DEVELOPMENT.md와 server/.env.example에는 클라우드 AI 제공업체(Gemini, OpenAI, Anthropic, 또는 OpenAI Responses API 기본 URL을 통한 다른 제공업체)와 E2B 클라우드 샌드박스가 설명되어 있습니다. PromptQuorum은 2026년 12월 23일에 읽은 문서에서 Ollama나 로컬 모델 설정을 찾지 못했습니다.' },
+          { q: 'Open Paper는 인터넷 연결 없이 작동할 수 있습니까?', a: '호스팅형 openpaper.ai는 불가능합니다. Open Paper는 호스팅형 웹 앱이며, 자체 DEVELOPMENT.md와 server/.env.example에는 클라우드 AI 제공업체(Gemini, OpenAI, Anthropic, 또는 OpenAI Responses API 기본 URL을 통한 다른 제공업체)와 E2B 클라우드 샌드박스가 설명되어 있습니다. PromptQuorum은 2026년 12월 23일에 읽은 문서에서 Ollama나 로컬 모델 설정을 찾지 못했습니다.' },
           { q: 'Open Paper는 오픈소스입니까?', a: '예. github.com/khoj-ai/openpaper의 코드는 저장소 LICENSE 파일에 따르면 AGPL-3.0 라이선스입니다. README는 "built primarily as a hosted service and isn\'t optimized for self-hosting"이라고 밝히지만, DEVELOPMENT.md에는 자신의 모델 제공업체 키, 샌드박스 키, 스토리지를 마련하는 사람을 위한 Docker 기반 설정이 설명되어 있습니다.' },
           { q: 'Open Paper는 Khoj와 같은 제품입니까?', a: '아니요. Open Paper의 About 페이지에 따르면 Open Paper의 창업자들은 Khoj도 만들었습니다. Khoj는 README가 Ollama, LM Studio, vLLM을 통한 로컬 모델 지원을 나열하는 오픈소스 개인용 AI 앱입니다. Open Paper는 범위가 더 좁고 논문에 특화된 워크스페이스이며 문서에는 클라우드 제공업체가 언급됩니다.' },
           { q: 'Open Paper는 Zotero를 지원합니까?', a: '예. GitHub README에 따르면 사용자는 Zotero 계정을 연결하여 기존 라이브러리를 Open Paper로 가져오고 동기화 상태를 유지할 수 있습니다.' },
@@ -1977,7 +1977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Local AI Directory](/ko/directory) — 이 글이 속한 로컬 AI 도구의 전체 카탈로그로, 위에서 다룬 다른 연구 및 문서 채팅 도구들과 함께 Open Paper의 디렉터리 항목도 포함됩니다.',
           '[PapersGPT 리뷰](/ko/power-local-llm/papersgpt-review) — PDF와 대화할 수 있고 로컬 또는 클라우드 모델로 실행할 수 있는 오픈소스 Zotero 플러그인입니다.',
           '[Khoj 리뷰](/ko/power-local-llm/khoj-ai-second-brain-review) — 오픈소스 개인 지식 어시스턴트로, 로컬 모델을 지원합니다.',
-          '[SurfSense 리뷰](/ko/power-local-llm/surfsense-review) — 자신의 기기에 색인을 보관하는, 오프라인에서 사용 가능한 오픈소스 데스크톱 연구 에이전트입니다.',
+          '[SurfSense 리뷰](/ko/power-local-llm/surfsense-review) — 자신의 기기에 색인을 보관하는 오픈소스 데스크톱 연구 에이전트입니다(README에 따르면 모델은 로컬 또는 원격으로 선택할 수 있습니다).',
         ],
       },
     },
