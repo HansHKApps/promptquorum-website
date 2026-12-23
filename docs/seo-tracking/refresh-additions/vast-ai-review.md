@@ -1,0 +1,1413 @@
+
+## 2026-12-23 (vs origin/main)
+- Vast.ai is a GPU marketplace: independent hosts and vetted datacenters list machines, and you rent them by the second. This review is one entry in our overview of the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), and it covers how the marketplace works, what Vast.ai itself d
+- Vast.ai review 2026: is it legit and safe? A documentation-based look at prices, the $5 minimum deposit, host security, SOC 2 audit and refund rules.
+- **Vast.ai is a per-second GPU rental marketplace whose price depends on the host you pick, which suits cost-sensitive work that tolerates interruptions. Vast.ai says hosts can technically access files on their machines, so keep sensitive data off non-Secure Cloud hosts.** → [Check Vast.ai GPU prices
+- Yes for experiments, batch jobs and fine-tuning where an interruption is acceptable and the data is not sensitive. Vast.ai is a marketplace, so prices and quality vary by host, and its own docs say individual hosts may have less formal security measures. Billing is per second with on-demand, interru
+- Vast.ai states it has completed an independent SOC 2 Type II examination (report under NDA)
+- SOC 2 Type II claim; hosts differ by tier
+- Vast.ai is a GPU marketplace billed per second; it states "No minimum hours, no rounding up" (read on 23 December 2026)
+- Vast.ai states it has completed an independent SOC 2 Type II examination; the report is available under NDA
+- The quickstart FAQ states a minimum deposit of $5 (read on 23 December 2026)
+- Per the instance docs, hosts can technically access files on their machines; use Secure Cloud for sensitive data
+- **Other products:** the Vast.ai home page also lists Clusters (multi-node, with InfiniBand), Serverless (autoscaling, pay only for compute time) and Hosting (read on 23 December 2026).
+- **Billing is per second for actual usage, and credits must be added before any instance starts.** Read on 23 December 2026. Per-GPU hourly rates are live marketplace values that change by host and were not verified in this review, so the only per-GPU figures here are third-party and dated.
+- The $0.14/hr and $0.50/hr figures are Vast.ai\'s advertised "from" floors on [its CLI page](https://vast.ai/developers/cli) (read on 23 December 2026), not the price of a specific GPU.
+- The quickstart FAQ states a minimum deposit of $5 ([quickstart](https://docs.vast.ai/documentation/get-started/quickstart), read on 23 December 2026).
+- Bandwidth is billed per byte in $/TB and varies by machine; the [billing docs](https://docs.vast.ai/documentation/reference/billing) say it is charged regardless of instance state. Hovering over an offer\'s price shows the storage and bandwidth breakdown (read on 23 December 2026).
+- Third-party snapshot, not a PromptQuorum measurement: [aliteq](https://aliteq.com/vast-ai-review) reported a typical on-demand RTX 4090 offer at $0.45/hr and an interruptible median of $0.39/hr in its hourly feed of 18 December 2026 (read on 23 December 2026). Live offers differ by host.
+- **Vast.ai is a marketplace, so the party running the hardware depends on the offer you choose.** Statements below are from Vast.ai\'s own pages, read on 23 December 2026.
+- Independent SOC 2 Type II examination; report under NDA
+- Hosts can technically access files on their machines
+- **Hosts can technically access files on their machines:** the [instance management docs](https://docs.vast.ai/documentation/instances/managing-instances) say so and advise verified datacenters and encryption for sensitive data (read on 23 December 2026). Treat hosts outside Secure Cloud as untrusted
+- **Compliance limits:** the [compliance page](https://vast.ai/compliance) says Vast.ai completed an independent SOC 2 Type II examination (report under NDA), offers a SOC 3 report on request, positions verified hosts for non-regulated workloads and states that HIPAA compliance is not currently availa
+- **Restarts and deletion:** the [instance docs](https://docs.vast.ai/documentation/instances/managing-instances) say a restart stuck in scheduling for more than 30 seconds likely means another user has rented the GPU, and that expired instances may be deleted 48 hours after expiration (read on 23 Dec
+- **Independent view:** SemiAnalysis lists Vast.ai in the Bronze tier of its [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) cloud ratings and describes it as a GPU marketplace, not a direct provider (page dated December 2026, read on 23 December 2026).
+- Vast.ai\'s SOC 2 Type II statement concerns the company\'s controls, not a guarantee about any individual host. This is not legal or compliance advice.
+- Stated SOC 2 Type II examination
+- **This review has not been hands-on tested by PromptQuorum.** It is built from Vast.ai\'s own pages, read on 23 December 2026.
+- **Not verified:** per-GPU hourly prices, uptime and speed.
+- **Third-party figures:** the price snapshot (aliteq) and the ClusterMAX tier (SemiAnalysis) are cited as reported by those sites; PromptQuorum did not measure them.
+- Compute is billed by the second for actual usage and credits must be added before starting any instance. Storage is billed while the instance exists, even when stopped (read on 23 December 2026).
+- Vast.ai states it has completed an independent SOC 2 Type II examination and that each workload runs in an unprivileged Docker container. Its own docs also say individual hosts may have less formal security measures. Vast.ai positions Secure Cloud for sensitive data; confirm its DPA and certificatio
+- Per the billing docs, spent credits are not refundable, while unspent credits can usually be refunded by contacting support through the website chat. The billing FAQ adds that unspent credits paid by credit card can be refunded, while credits bought with crypto are not refunded. Legacy Coinbase Comm
+- The quickstart FAQ in the Vast.ai docs states a minimum deposit of $5, payable by credit card, BitPay or Crypto.com (read on 23 December 2026). Credits must be added before any instance starts.
+- Vast.ai is a GPU rental marketplace whose own pages document a SOC 2 Type II examination, a data processing agreement and refund rules (read on 23 December 2026). PromptQuorum has not hands-on tested it, and quality differs by host. Use the official [vast.ai](https://vast.ai/) domain: [GroundUp](htt
+- Can I rent out my own GPU on Vast.ai?
+- According to the [hosting docs](https://docs.vast.ai/host/hosting-overview), yes: hosts list their own machines and are responsible for setup and testing, and Vast.ai does not offer support for getting a machine working. The public docs read on 23 December 2026 state no earnings figures, so PromptQu
+- Does Vast.ai offer a GDPR data processing agreement?
+- Vast.ai publishes a [data processing agreement](https://vast.ai/data-processing-agreement) in English in which Vast.ai Inc. acts as processor and the customer as controller, with the EU standard contractual clauses incorporated where no adequacy decision applies (read on 23 December 2026). PromptQuo
+- Vast.ai is a per-second GPU rental marketplace with on-demand, interruptible and reserved pricing, a Secure Cloud tier and verified hosts. It states an independent SOC 2 Type II examination, while its docs note that individual hosts may have less formal security measures. PromptQuorum assessment: 7.
+- Vast.ai ist ein GPU-Marktplatz: Unabhängige Hosts und geprüfte Rechenzentren listen Maschinen, die Sie sekundengenau mieten. Diese Rezension ist ein Eintrag in unserem Überblick über die [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers). Sie behandelt, wie der Marktplatz funk
+- **Vast.ai ist ein GPU-Mietmarktplatz mit Abrechnung pro Sekunde; der Preis hängt vom Host ab. Laut Vast.ai können Hosts technisch auf Dateien zugreifen; keine sensiblen Daten außerhalb der Secure Cloud.** → [Vast.ai-Preise ansehen](https://vast.ai/pricing)
+- Ja für Experimente, Batch-Jobs und Fine-Tuning, bei denen eine Unterbrechung akzeptabel ist und die Daten nicht sensibel sind. Vast.ai ist ein Marktplatz, daher variieren Preise und Qualität je nach Host, und die eigene Doku sagt, dass einzelne Hosts weniger formale Sicherheitsmaßnahmen haben können
+- Modell: Marktplatz aus Hosts und Rechenzentren, pro Sekunde gemietet
+- Vast.ai gibt an, eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen zu haben (Bericht unter NDA)
+- SOC-2-Type-II-Angabe; Hosts unterscheiden sich je Stufe
+- Vast.ai ist ein GPU-Marktplatz mit Abrechnung pro Sekunde; er nennt „No minimum hours, no rounding up“ (keine Mindeststunden, kein Aufrunden) (gelesen am 23. Dezember 2026)
+- Vast.ai gibt an, eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen zu haben; der Bericht ist unter NDA erhältlich
+- Die Quickstart-FAQ nennt eine Mindesteinzahlung von 5 $ (gelesen am 23. Dezember 2026)
+- Laut Instanz-Docs können Hosts technisch auf Dateien ihrer Maschinen zugreifen; nutzen Sie für sensible Daten die Secure Cloud
+- **Weitere Produkte:** Die Vast.ai-Startseite führt außerdem Clusters (Multi-Node, mit InfiniBand), Serverless (Autoskalierung, Abrechnung nur der Rechenzeit) und Hosting auf (gelesen am 23. Dezember 2026).
+- **Abgerechnet wird pro Sekunde für die tatsächliche Nutzung, und Guthaben muss aufgeladen werden, bevor eine Instanz startet.** Gelesen am 23. Dezember 2026. Stundenpreise pro GPU sind Live-Marktplatzwerte, die sich je Host ändern und in dieser Rezension nicht verifiziert wurden; daher sind die einz
+- Die Werte 0,14 $/Std. und 0,50 $/Std. sind die beworbenen „ab“-Untergrenzen von Vast.ai auf [seiner CLI-Seite](https://vast.ai/developers/cli) (gelesen am 23. Dezember 2026), nicht der Preis einer bestimmten GPU.
+- Die Quickstart-FAQ nennt eine Mindesteinzahlung von 5 $ ([Quickstart](https://docs.vast.ai/documentation/get-started/quickstart), gelesen am 23. Dezember 2026).
+- Bandbreite wird pro Byte in $/TB abgerechnet und variiert je Maschine; laut [Abrechnungsdoku](https://docs.vast.ai/documentation/reference/billing) fällt sie unabhängig vom Instanzstatus an. Der Mauszeiger über dem Angebotspreis zeigt die Aufschlüsselung von Speicher und Bandbreite (gelesen am 23. D
+- Momentaufnahme eines Dritten, keine Messung von PromptQuorum: [aliteq](https://aliteq.com/vast-ai-review) nannte in seinem Stundenfeed vom 18. Dezember 2026 ein typisches On-Demand-Angebot für eine RTX 4090 mit 0,45 $/Std. und einen unterbrechbaren Median von 0,39 $/Std. (gelesen am 23. Dezember 202
+- **Vast.ai ist ein Marktplatz, daher hängt es vom gewählten Angebot ab, wer die Hardware betreibt.** Die Angaben unten stammen von Vast.ai-eigenen Seiten, gelesen am 23. Dezember 2026.
+- Unabhängige SOC-2-Type-II-Prüfung; Bericht unter NDA
+- Hosts können technisch auf Dateien zugreifen
+- **Hosts können technisch auf Dateien ihrer Maschinen zugreifen:** Das sagen die [Docs zur Instanzverwaltung](https://docs.vast.ai/documentation/instances/managing-instances), die für sensible Daten verifizierte Rechenzentren und Verschlüsselung empfehlen (gelesen am 23. Dezember 2026). Betrachten Si
+- **Grenzen der Compliance:** Laut [Compliance-Seite](https://vast.ai/compliance) hat Vast.ai eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen (Bericht unter NDA), bietet auf Anfrage einen SOC-3-Bericht an, sieht verifizierte Hosts für nicht regulierte Workloads vor und gibt an, dass HIPAA-Konform
+- **Neustart und Löschung:** Laut den [Instanz-Docs](https://docs.vast.ai/documentation/instances/managing-instances) deutet ein Neustart, der länger als 30 Sekunden im Status „Scheduling“ hängt, wahrscheinlich darauf hin, dass ein anderer Nutzer die GPU gemietet hat; abgelaufene Instanzen können 48 S
+- **Unabhängige Einordnung:** SemiAnalysis führt Vast.ai in der Bronze-Stufe seiner [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)-Cloud-Bewertungen und beschreibt es als GPU-Marktplatz, nicht als direkten Anbieter (Seite vom Dezember 2026, gelesen am 23. Dezember 2026).
+- Vast.ais SOC-2-Type-II-Angabe betrifft die Kontrollen des Unternehmens, nicht eine Garantie für einen einzelnen Host. Das ist keine Rechts- oder Compliance-Beratung.
+- Angegebene SOC-2-Type-II-Prüfung
+- **Diese Rezension wurde von PromptQuorum nicht praktisch getestet.** Sie basiert auf Vast.ai-eigenen Seiten, gelesen am 23. Dezember 2026.
+- **Nicht verifiziert:** Stundenpreise pro GPU, Verfügbarkeit und Geschwindigkeit.
+- **Angaben Dritter:** Preis-Momentaufnahme (aliteq) und ClusterMAX-Stufe (SemiAnalysis) werden so zitiert, wie die jeweiligen Seiten sie berichten; PromptQuorum hat sie nicht gemessen.
+- Compute wird sekundengenau für die tatsächliche Nutzung abgerechnet, und vor dem Start jeder Instanz muss Guthaben aufgeladen werden. Speicher wird abgerechnet, solange die Instanz existiert, auch wenn sie gestoppt ist (gelesen am 23. Dezember 2026).
+- Vast.ai gibt an, dass es eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen hat und dass jeder Workload in einem unprivilegierten Docker-Container läuft. Die eigene Doku sagt aber auch, dass einzelne Hosts weniger formale Sicherheitsmaßnahmen haben können. Vast.ai positioniert Secure Cloud für sen
+- Laut Abrechnungsdoku ist verbrauchtes Guthaben nicht erstattbar, nicht verbrauchtes lässt sich in der Regel über den Support-Chat auf der Website erstatten. Die Abrechnungs-FAQ ergänzt, dass sich nicht verbrauchtes Guthaben bei Kreditkartenzahlung erstatten lässt, mit Krypto gekauftes Guthaben jedoc
+- Die Quickstart-FAQ in der Vast.ai-Doku nennt eine Mindesteinzahlung von 5 $, zahlbar per Kreditkarte, BitPay oder Crypto.com (gelesen am 23. Dezember 2026). Guthaben muss aufgeladen werden, bevor eine Instanz startet.
+- Vast.ai ist ein GPU-Mietmarktplatz; auf seinen eigenen Seiten sind eine SOC-2-Type-II-Prüfung, ein Auftragsverarbeitungsvertrag und Erstattungsregeln dokumentiert (gelesen am 23. Dezember 2026). PromptQuorum hat ihn nicht praktisch getestet, und die Qualität unterscheidet sich je Host. Nutzen Sie di
+- Kann ich meine eigene GPU bei Vast.ai vermieten?
+- Laut den [Hosting-Docs](https://docs.vast.ai/host/hosting-overview) ja: Hosts listen ihre eigenen Maschinen und sind für Einrichtung und Tests selbst verantwortlich; Vast.ai bietet keinen Support, um eine Maschine zum Laufen zu bringen. Die öffentlichen Docs (gelesen am 23. Dezember 2026) nennen kei
+- Bietet Vast.ai einen DSGVO-Auftragsverarbeitungsvertrag an?
+- Vast.ai veröffentlicht einen [Auftragsverarbeitungsvertrag](https://vast.ai/data-processing-agreement) auf Englisch, in dem Vast.ai Inc. als Auftragsverarbeiter und der Kunde als Verantwortlicher auftritt; die EU-Standardvertragsklauseln sind einbezogen, soweit kein Angemessenheitsbeschluss gilt (ge
+- Vast.ai ist ein GPU-Mietmarktplatz mit Abrechnung pro Sekunde, mit On-Demand-, unterbrechbaren und reservierten Preisen, einer Secure-Cloud-Stufe und verifizierten Hosts. Er gibt eine unabhängige SOC-2-Type-II-Prüfung an, während seine Doku vermerkt, dass einzelne Hosts weniger formale Sicherheitsma
+- Avis sur Vast.ai (2026) : prix de la place de marché et fiabilité
+- Avis Vast.ai 2026 : prix de la place de marché, fiabilité
+- Vast.ai est une place de marché de GPU : des hôtes indépendants et des centres de données sélectionnés y listent des machines, que vous louez à la seconde. Cet avis est l\'une des entrées de notre vue d\'ensemble des [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers)
+- Avis Vast.ai 2026 : place de marché GPU, tarifs à la demande vs interruptibles, Secure Cloud vs hôtes vérifiés, SOC 2 et pour qui il ne convient pas.
+- Avis Vast.ai (2026) : place de marché GPU à la seconde, à la demande vs interruptible, Secure Cloud vs hôtes vérifiés, et ce que sa documentation dit des données. Faits tirés des pages officielles.
+- **Vast.ai est une place de marché de GPU à la seconde dont le prix dépend de l\'hôte. Selon Vast.ai, les hôtes peuvent accéder aux fichiers de leurs machines ; pas de données sensibles hors Secure Cloud.** → [Prix GPU Vast.ai](https://vast.ai/pricing)
+- Oui pour les expériences, les traitements par lots et le fine-tuning, quand une interruption est acceptable et que les données ne sont pas sensibles. Vast.ai est une place de marché : les prix et la qualité varient selon l\'hôte, et sa propre documentation indique que les hôtes individuels peuvent a
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant (rapport sous accord de confidentialité)
+- Déclaration SOC 2 Type II ; les hôtes diffèrent selon le niveau
+- Vast.ai est une place de marché de GPU facturée à la seconde ; elle indique « No minimum hours, no rounding up » (pas d\'heures minimales, pas d\'arrondi supérieur) (lu le 23 décembre 2026)
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant ; le rapport est disponible sous accord de confidentialité
+- La FAQ de démarrage indique un dépôt minimum de 5 $ (lue le 23 décembre 2026)
+- Selon la documentation des instances, les hôtes peuvent techniquement accéder aux fichiers de leurs machines ; utilisez Secure Cloud pour les données sensibles
+- **Louez sur Vast.ai quand le prix et le choix de GPU comptent plus que l\'uniformité, et qu\'une interruption ou un hôte plus lent vous coûte peu.** Il convient au fine-tuning avec checkpoints, aux traitements par lots, aux benchmarks et à l\'essai d\'un modèle avant d\'acheter une carte. Si vous hé
+- **Autres produits :** la page d\'accueil de Vast.ai liste aussi Clusters (multi-nœuds, avec InfiniBand), Serverless (mise à l\'échelle automatique, paiement du seul temps de calcul) et Hosting (lue le 23 décembre 2026).
+- **La facturation se fait à la seconde sur l\'usage réel, et des crédits doivent être ajoutés avant qu\'une instance ne démarre.** Lu le 23 décembre 2026. Les tarifs horaires par GPU sont des valeurs de marché en direct, qui changent selon l\'hôte et n\'ont pas été vérifiées dans cet avis : les seuls
+- Les montants de 0.14 $/h et 0.50 $/h sont les prix d\'appel « dès » affichés par Vast.ai sur [sa page CLI](https://vast.ai/developers/cli) (lue le 23 décembre 2026), et non le prix d\'un GPU précis.
+- La FAQ de démarrage indique un dépôt minimum de 5 $ ([démarrage rapide](https://docs.vast.ai/documentation/get-started/quickstart), lue le 23 décembre 2026).
+- La bande passante est facturée à l\'octet en $/To et varie selon la machine ; selon la [documentation de facturation](https://docs.vast.ai/documentation/reference/billing), elle est facturée quel que soit l\'état de l\'instance. Survoler le prix d\'une offre affiche le détail du stockage et de la ba
+- Instantané d\'un tiers, pas une mesure de PromptQuorum : [aliteq](https://aliteq.com/vast-ai-review) a relevé, dans son flux horaire du 18 décembre 2026, une offre à la demande typique de RTX 4090 à 0,45 $/h et une médiane interruptible à 0,39 $/h (lu le 23 décembre 2026). Les offres en direct varie
+- **Vast.ai est une place de marché : la partie qui exploite le matériel dépend de l\'offre choisie.** Les déclarations ci-dessous proviennent des pages de Vast.ai, lues le 23 décembre 2026.
+- Audit SOC 2 Type II indépendant ; rapport sous NDA
+- Pas disponible actuellement
+- Accès des hôtes aux fichiers
+- Les hôtes peuvent techniquement accéder aux fichiers
+- **Les hôtes peuvent techniquement accéder aux fichiers de leurs machines :** la [documentation de gestion des instances](https://docs.vast.ai/documentation/instances/managing-instances) l\'indique et conseille des centres de données vérifiés et le chiffrement pour les données sensibles (lue le 23 dé
+- **Limites de conformité :** selon la [page de conformité](https://vast.ai/compliance), Vast.ai a achevé un audit SOC 2 Type II indépendant (rapport sous NDA), propose un rapport SOC 3 sur demande, destine les hôtes vérifiés aux charges non réglementées et indique que la conformité HIPAA n\'est pas d
+- **Redémarrage et suppression :** selon la [documentation des instances](https://docs.vast.ai/documentation/instances/managing-instances), un redémarrage bloqué plus de 30 secondes en planification signifie probablement qu\'un autre utilisateur a loué le GPU, et les instances expirées peuvent être su
+- **Évaluation indépendante :** SemiAnalysis classe Vast.ai dans le niveau Bronze de ses évaluations cloud [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) et le décrit comme une place de marché de GPU, et non comme un fournisseur direct (page datée de décembre 2026, lue le 23 déce
+- La déclaration SOC 2 Type II de Vast.ai concerne les contrôles de l\'entreprise, et non une garantie sur un hôte donné. Ceci ne constitue pas un conseil juridique ni de conformité.
+- Audit SOC 2 Type II déclaré
+- **Pods gérés avec séparation Secure/Community :** [avis sur Runpod](/fr/power-local-llm/runpod-review).
+- **Autre place de marché de GPU communautaire :** [avis sur Clore.ai](/fr/power-local-llm/clore-ai-review), libellée en crypto.
+- Des fournisseurs plus grands comme [Lambda](https://lambda.ai/) et [CoreWeave](https://www.coreweave.com/) sont des clouds à opérateur unique ; cet avis n\'a pas vérifié leurs prix.
+- **Cet avis n\'a pas été réalisé en conditions réelles par PromptQuorum.** Il repose sur les pages de Vast.ai, lues le 23 décembre 2026.
+- **Non vérifié :** tarifs horaires par GPU, disponibilité et vitesse.
+- **Chiffres de tiers :** l\'instantané de prix (aliteq) et le niveau ClusterMAX (SemiAnalysis) sont cités tels que ces sites les rapportent ; PromptQuorum ne les a pas mesurés.
+- Le calcul est facturé à la seconde sur l\'usage réel, et des crédits doivent être ajoutés avant de démarrer une instance. Le stockage est facturé tant que l\'instance existe, même arrêtée (lu le 23 décembre 2026).
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant et que chaque charge s\'exécute dans un conteneur Docker non privilégié. Sa documentation précise aussi que les hôtes individuels peuvent avoir des mesures de sécurité moins formelles. Vast.ai positionne Secure Cloud pour les données se
+- Selon la documentation de facturation, les crédits dépensés ne sont pas remboursables, tandis que les crédits non dépensés peuvent généralement être remboursés en contactant le support via le chat du site. La FAQ de facturation précise que les crédits non dépensés payés par carte bancaire peuvent êt
+- La FAQ de démarrage de la documentation Vast.ai indique un dépôt minimum de 5 $, payable par carte bancaire, BitPay ou Crypto.com (lue le 23 décembre 2026). Des crédits doivent être ajoutés avant le démarrage d\'une instance.
+- Vast.ai est une place de marché de location de GPU dont les propres pages documentent un audit SOC 2 Type II, un contrat de traitement des données et des règles de remboursement (lues le 23 décembre 2026). PromptQuorum ne l\'a pas testé en conditions réelles, et la qualité varie selon l\'hôte. Utili
+- Puis-je louer mon propre GPU sur Vast.ai ?
+- Selon la [documentation d\'hébergement](https://docs.vast.ai/host/hosting-overview), oui : les hôtes listent leurs propres machines et sont responsables de la configuration et des tests, et Vast.ai n\'offre pas de support pour mettre une machine en état de marche. La documentation publique (lue le 2
+- Vast.ai propose-t-il un contrat de traitement des données conforme au RGPD ?
+- Vast.ai publie un [contrat de traitement des données](https://vast.ai/data-processing-agreement) en anglais, où Vast.ai Inc. agit comme sous-traitant et le client comme responsable du traitement ; les clauses contractuelles types de l\'UE y sont intégrées lorsqu\'aucune décision d\'adéquation ne s\'
+- [Meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) : la vue d\'ensemble dont fait partie cet avis
+- [Avis sur Runpod](/fr/power-local-llm/runpod-review) : les pods gérés comparés
+- [Avis sur Clore.ai](/fr/power-local-llm/clore-ai-review) : une autre place de marché de GPU
+- Avis sur Vast.ai (2026) : prix de la place de marché et fiabilité
+- Vast.ai est une place de marché de location de GPU facturée à la seconde, avec des tarifs à la demande, interruptibles et réservés, un niveau Secure Cloud et des hôtes vérifiés. Elle indique avoir achevé un audit SOC 2 Type II indépendant, tandis que sa documentation précise que les hôtes individuel
+- Vast.ai es un marketplace de GPUs: hosts independientes y centros de datos verificados listan máquinas y tú las alquilas por segundos. Este análisis es una entrada de nuestra guía de los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) y cubre cómo funciona el ma
+- **Vast.ai es un marketplace de GPUs por segundo cuyo precio depende del host. Según Vast.ai, los hosts pueden acceder a los archivos de sus máquinas; no pongas datos sensibles fuera de Secure Cloud.** → [Precios en Vast.ai](https://vast.ai/pricing)
+- Sí, para experimentos, trabajos por lotes y fine-tuning donde una interrupción es aceptable y los datos no son sensibles. Vast.ai es un marketplace, así que los precios y la calidad varían según el host, y sus propios docs dicen que los hosts individuales pueden tener medidas de seguridad menos form
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente (informe bajo NDA)
+- Afirma SOC 2 Type II; los hosts difieren según el nivel
+- Vast.ai es un marketplace de GPUs facturado por segundo; afirma "No minimum hours, no rounding up" (leído el 23 de diciembre de 2026)
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente; el informe está disponible bajo NDA
+- La FAQ de inicio rápido indica un depósito mínimo de 5 $ (leído el 23 de diciembre de 2026)
+- Según los docs de instancias, los hosts pueden acceder técnicamente a los archivos de sus máquinas; usa Secure Cloud para datos sensibles
+- **Otros productos:** la página de inicio de Vast.ai también lista Clusters (multinodo, con InfiniBand), Serverless (escalado automático, pagas solo el tiempo de cómputo) y Hosting (leído el 23 de diciembre de 2026).
+- **La facturación es por segundo según el uso real, y hay que añadir créditos antes de que arranque cualquier instancia.** Leído el 23 de diciembre de 2026. Las tarifas por hora de cada GPU son valores de marketplace en vivo que cambian según el host y no se verificaron en este análisis, así que las 
+- 5 $ (FAQ de inicio rápido)
+- Las cifras de 0,14 $/h y 0,50 $/h son los mínimos "desde" anunciados por Vast.ai en [su página de la CLI](https://vast.ai/developers/cli) (leída el 23 de diciembre de 2026), no el precio de una GPU concreta.
+- La FAQ de inicio rápido indica un depósito mínimo de 5 $ ([inicio rápido](https://docs.vast.ai/documentation/get-started/quickstart), leído el 23 de diciembre de 2026).
+- El ancho de banda se factura por byte en $/TB y varía según la máquina; según los [docs de facturación](https://docs.vast.ai/documentation/reference/billing), se cobra sea cual sea el estado de la instancia. Al pasar el cursor sobre el precio de una oferta aparece el desglose de almacenamiento y anc
+- Instantánea de un tercero, no una medición de PromptQuorum: [aliteq](https://aliteq.com/vast-ai-review) informó, en su feed horario del 18 de diciembre de 2026, de una oferta on-demand típica de RTX 4090 a 0,45 $/h y una mediana interrumpible de 0,39 $/h (leído el 23 de diciembre de 2026). Las ofert
+- **Vast.ai es un marketplace, así que quién opera el hardware depende de la oferta que elijas.** Las declaraciones de abajo proceden de las propias páginas de Vast.ai, leídas el 23 de diciembre de 2026.
+- Auditoría SOC 2 Type II independiente; informe bajo NDA
+- No disponible actualmente
+- Acceso de hosts a archivos
+- Los hosts pueden acceder técnicamente a los archivos
+- **Los hosts pueden acceder técnicamente a los archivos de sus máquinas:** lo dicen los [docs de gestión de instancias](https://docs.vast.ai/documentation/instances/managing-instances), que aconsejan centros de datos verificados y cifrado para datos sensibles (leído el 23 de diciembre de 2026). Trata
+- **Límites de cumplimiento:** según la [página de cumplimiento](https://vast.ai/compliance), Vast.ai completó una auditoría SOC 2 Type II independiente (informe bajo NDA), ofrece un informe SOC 3 si se solicita, destina los hosts verificados a cargas no reguladas y afirma que el cumplimiento de HIPAA
+- **Reinicio y borrado:** según los [docs de instancias](https://docs.vast.ai/documentation/instances/managing-instances), un reinicio atascado más de 30 segundos en programación probablemente indica que otro usuario alquiló la GPU, y las instancias caducadas pueden borrarse 48 horas después de la cad
+- **Valoración independiente:** SemiAnalysis sitúa a Vast.ai en el nivel Bronze de sus valoraciones de nube [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) y lo describe como un marketplace de GPUs, no un proveedor directo (página de diciembre de 2026, leída el 23 de diciembre de 
+- La declaración SOC 2 Type II de Vast.ai se refiere a los controles de la empresa, no es una garantía sobre ningún host concreto. Esto no es asesoramiento legal ni de cumplimiento.
+- Auditoría SOC 2 Type II declarada
+- **PromptQuorum no ha probado Vast.ai en la práctica.** Este análisis se basa en las propias páginas de Vast.ai, leídas el 23 de diciembre de 2026.
+- **No verificado:** precios por hora de cada GPU, tiempo de actividad y velocidad.
+- **Cifras de terceros:** la instantánea de precios (aliteq) y el nivel ClusterMAX (SemiAnalysis) se citan tal como los informan esos sitios; PromptQuorum no los midió.
+- El cómputo se factura por segundo según el uso real y hay que añadir créditos antes de iniciar cualquier instancia. El almacenamiento se factura mientras la instancia exista, incluso detenida (leído el 23 de diciembre de 2026).
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente y que cada carga se ejecuta en un contenedor Docker sin privilegios. Sus propios docs también dicen que los hosts individuales pueden tener medidas de seguridad menos formales. Vast.ai posiciona Secure Cloud para datos sensibl
+- Según los docs de facturación, los créditos gastados no son reembolsables, mientras que los no gastados normalmente se pueden reembolsar contactando con soporte mediante el chat del sitio web. La FAQ de facturación añade que los créditos no gastados pagados con tarjeta de crédito pueden reembolsarse
+- La FAQ de inicio rápido de los docs de Vast.ai indica un depósito mínimo de 5 $, pagadero con tarjeta de crédito, BitPay o Crypto.com (leído el 23 de diciembre de 2026). Hay que añadir créditos antes de que arranque cualquier instancia.
+- Vast.ai es un marketplace de alquiler de GPUs cuyas propias páginas documentan una auditoría SOC 2 Type II, un acuerdo de tratamiento de datos y reglas de reembolso (leídas el 23 de diciembre de 2026). PromptQuorum no lo ha probado en la práctica y la calidad varía según el host. Usa el dominio ofic
+- ¿Puedo alquilar mi propia GPU en Vast.ai?
+- Según los [docs de hosting](https://docs.vast.ai/host/hosting-overview), sí: los hosts listan sus propias máquinas y son responsables de la configuración y las pruebas, y Vast.ai no ofrece soporte para poner en marcha una máquina. Los docs públicos (leídos el 23 de diciembre de 2026) no indican cifr
+- ¿Ofrece Vast.ai un acuerdo de tratamiento de datos conforme al RGPD?
+- Vast.ai publica un [acuerdo de tratamiento de datos](https://vast.ai/data-processing-agreement) en inglés, en el que Vast.ai Inc. actúa como encargado y el cliente como responsable; incorpora las cláusulas contractuales tipo de la UE cuando no se aplica una decisión de adecuación (leído el 23 de dic
+- Vast.ai es un marketplace de alquiler de GPUs por segundo con precios on-demand, interrumpible y reservado, un nivel Secure Cloud y hosts verificados. Afirma haber completado una auditoría SOC 2 Type II independiente, mientras que sus docs señalan que los hosts individuales pueden tener medidas de s
+- Vast.aiはGPUマーケットプレイスです。独立したホストや審査済みのデータセンターがマシンを出品し、利用者は秒単位で借ります。このレビューは、[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)の比較記事に属する1本で、マーケットプレイスの仕組み、Vast.ai自身が公開している料金、ホスト階層、データの扱い、そして低価格とホスト品質のばらつきとのトレードオフを解説します。以下の価格とセキュリティに関する記述はすべてVast.aiの公式ページ（2026年12月23日に読み取り）によるもので、確認できなかった数値は
+- **Vast.aiは、選ぶホストによって価格が変わる秒単位のGPUレンタルマーケットプレイスで、コスト重視で中断を許容できる作業に向いています。Vast.aiによると、ホストは自分のマシン上のファイルに技術的にアクセスできるため、Secure Cloud以外のホストに機微なデータを置かないでください。** → [Vast.aiのGPU料金を確認](https://vast.ai/pricing)
+- 中断が許容でき、データが機微でない実験、バッチ処理、ファインチューニングには適しています。Vast.aiはマーケットプレイスのため、価格と品質はホストによって異なり、公式ドキュメントにも個々のホストはセキュリティ対策が形式的でない場合があると記載されています。課金は秒単位で、オンデマンド、中断可能、リザーブドの選択肢があります（2026年12月23日に読み取り）。規制対象や機密のデータには、Secure Cloud階層か別のプロバイダーを使ってください。
+- Vast.aiは独立したSOC 2 Type II監査を完了済みと述べています（レポートはNDAのもと提供）
+- SOC 2 Type IIの記載あり。ホストは階層で異なる
+- Vast.aiは秒単位課金のGPUマーケットプレイスで、「No minimum hours, no rounding up」と述べています（2026年12月23日に読み取り）
+- Vast.aiは独立したSOC 2 Type II監査を完了済みと述べており、レポートはNDAのもとで入手できます
+- クイックスタートFAQに、最低入金額は5ドルと記載されています（2026年12月23日に読み取り）
+- インスタンスのドキュメントによると、ホストは自分のマシン上のファイルに技術的にアクセスできます。機微なデータにはSecure Cloudを使ってください
+- **ほかの製品：** Vast.aiのトップページには、Clusters（InfiniBand対応のマルチノード）、Serverless（オートスケール、計算時間分のみ課金）、Hostingも掲載されています（2026年12月23日に読み取り）。
+- **課金は実際の使用量に対する秒単位で、インスタンスを起動する前にクレジットの追加が必要です。** 2026年12月23日に読み取り。GPUごとの時間単価はホストによって変わるリアルタイムのマーケットプレイス価格で、このレビューでは確認していないため、GPU別の数値は第三者の日付付きの値のみ記載します。
+- 0.14ドル/hrと0.50ドル/hrは、[CLIページ](https://vast.ai/developers/cli)（2026年12月23日に読み取り）にVast.aiが掲載している「から」の下限であり、特定のGPUの価格ではありません。
+- クイックスタートFAQに、最低入金額は5ドルと記載されています（[クイックスタート](https://docs.vast.ai/documentation/get-started/quickstart)、2026年12月23日に読み取り）。
+- 帯域はTBあたりの米ドルでバイト単位に課金され、マシンごとに異なります。[課金ドキュメント](https://docs.vast.ai/documentation/reference/billing)によると、インスタンスの状態に関係なく課金されます。オファーの価格にカーソルを合わせると、ストレージと帯域の内訳が表示されます（2026年12月23日に読み取り）。
+- 第三者のスナップショットで、PromptQuorumの測定ではありません。[aliteq](https://aliteq.com/vast-ai-review)は2026年12月18日の毎時フィードで、RTX 4090のオンデマンドの標準的なオファーを0.45ドル/hr、中断可能の中央値を0.39ドル/hrと報告しています（2026年12月23日に読み取り）。リアルタイムのオファーはホストごとに異なります。
+- 日本語のnote記事（[note](https://note.com/ai_0049/n/n852fb12676ce)、2026年8月14日付）には、106 GBのダウンロードで4.14ドルが課金された例（ダウンロード単価0.04ドル/GB、ホストごとに設定）が報告されています。PromptQuorumが読み取ったVast.aiのドキュメントは英語版でした（2026年12月23日に読み取り）。
+- **Vast.aiはマーケットプレイスのため、ハードウェアを運用する主体は、選ぶオファーによって異なります。** 以下の記述はVast.aiの公式ページ（2026年12月23日に読み取り）によるものです。
+- 独立したSOC 2 Type II監査。レポートはNDAのもと
+- **ホストは自分のマシン上のファイルに技術的にアクセスできます：** [インスタンス管理のドキュメント](https://docs.vast.ai/documentation/instances/managing-instances)にそう記載があり、機微なデータには検証済みデータセンターと暗号化を勧めています（2026年12月23日に読み取り）。機密データについては、Secure Cloud以外のホストを信頼できないものとして扱ってください。
+- **コンプライアンスの範囲：** [コンプライアンスページ](https://vast.ai/compliance)によると、Vast.aiは独立したSOC 2 Type II監査を完了しており（レポートはNDAのもと）、SOC 3レポートは請求により入手でき、検証済みホストは規制対象外のワークロード向けで、HIPAA準拠は現時点では利用できません（2026年12月23日に読み取り）。
+- **再起動と削除：** [インスタンスのドキュメント](https://docs.vast.ai/documentation/instances/managing-instances)によると、再起動が30秒を超えてスケジューリングのままの場合は、別のユーザーがGPUを借りた可能性が高く、期限切れのインスタンスは期限から48時間後に削除されることがあります（2026年12月23日に読み取り）。
+- **第三者の評価：** SemiAnalysisは、クラウド評価[ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)でVast.aiをBronze階層に分類し、直接のプロバイダーではなくGPUマーケットプレイスと説明しています（2026年12月付のページ。2026年12月23日に読み取り）。
+- Vast.aiのSOC 2 Type IIに関する記述は、同社の管理体制についてのものであり、個々のホストを保証するものではありません。これは法的・コンプライアンス上の助言ではありません。
+- **このレビューは、PromptQuorumが実機で検証したものではありません。** 2026年12月23日に読み取ったVast.aiの公式ページに基づいています。
+- **未確認：** GPUごとの時間単価、稼働率、速度。
+- **第三者の数値：** 価格のスナップショット（aliteq）とClusterMAXの階層（SemiAnalysis）は、各サイトの報告のまま引用しており、PromptQuorumは測定していません。
+- コンピュートは実際の使用量に対して秒単位で課金され、インスタンスを起動する前にクレジットの追加が必要です。ストレージはインスタンスがある間、停止中も課金されます（2026年12月23日に読み取り）。このページの価格は米ドルで記載しています。
+- Vast.aiは独立したSOC 2 Type II監査を完了済みであり、各ワークロードは非特権のDockerコンテナで動作すると述べています。一方、公式ドキュメントには個々のホストはセキュリティ対策が形式的でない場合があるとも書かれているため、Vast.aiは機微なデータ向けにSecure Cloudを位置づけています。ご自身のケースについて、DPAと認証を確認してください。
+- 課金ドキュメントによると、使用済みのクレジットは返金不可ですが、未使用のクレジットは通常、ウェブサイトのチャットでサポートに連絡すれば返金できます。課金FAQには、クレジットカードで支払った未使用クレジットは返金でき、暗号資産で購入したクレジットは返金されないとも記載されています。旧Coinbase Commerceのクレジットは返金できません。
+- Vast.aiのドキュメントのクイックスタートFAQには、最低入金額は5ドルで、クレジットカード、BitPay、Crypto.comで支払えると記載されています（2026年12月23日に読み取り）。インスタンスを起動する前にクレジットを追加する必要があります。
+- Vast.aiはGPUレンタルのマーケットプレイスで、自社ページにSOC 2 Type II監査、データ処理契約、返金ルールが記載されています（2026年12月23日に読み取り）。PromptQuorumは実機で検証しておらず、品質はホストによって異なります。公式の[vast.ai](https://vast.ai/)ドメインをご利用ください。[GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/)は2026年11月2日に、「VAST 
+- [ホスティングのドキュメント](https://docs.vast.ai/host/hosting-overview)によると、可能です。ホストは自分のマシンを出品し、セットアップとテストに責任を負い、Vast.aiはマシンを動かすためのサポートを提供しません。公開ドキュメント（2026年12月23日に読み取り）には収益の数値が記載されていないため、PromptQuorumは数値を示しません。
+- Vast.aiはGDPR対応のデータ処理契約を提供していますか？
+- Vast.aiは、Vast.ai Inc.が処理者、顧客が管理者となる[データ処理契約](https://vast.ai/data-processing-agreement)（英語）を公開しており、十分性認定などが適用されない場合にEU標準契約条項を組み込んでいます（2026年12月23日に読み取り）。PromptQuorumは、個々のホストを対象とする記述を見つけていません。これは法的助言ではありません。データ保護担当者に確認してもらってください。
+- Vast.aiは、オンデマンド、中断可能、リザーブドの料金、Secure Cloud階層、検証済みホストを備えた、秒単位のGPUレンタルマーケットプレイスです。独立したSOC 2 Type II監査の完了を述べる一方、個々のホストはセキュリティ対策が形式的でない場合があるとドキュメントに記載しています。PromptQuorumの評価：総合7.6/10。Vast.aiの公式ページ（2026年12月23日に読み取り）に基づくもので、実機テストではありません。
+- Vast.ai 是一个 GPU 市场：独立主机方和经审核的数据中心挂出机器，你按秒租用。本评测是我们[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)总览中的一篇，涵盖市场的运作方式、Vast.ai 自己对价格、主机层级和数据处理的说明，以及低廉的市场价格与参差不齐的主机质量之间的取舍。下文的每个价格和安全声明都来自 Vast.ai 自己的页面（读取于 2026年12月23日）；无法核实的数字，页面中会明确说明。
+- **Vast.ai 是按秒计费的 GPU 租用市场，价格取决于你选择的主机，适合对成本敏感、能容忍中断的工作。据 Vast.ai 称，主机方在技术上可以访问其机器上的文件，因此请勿把敏感数据放在非 Secure Cloud 的主机上。** → [查看 Vast.ai GPU 价格](https://vast.ai/pricing)
+- 适合：用于实验、批处理任务和微调，前提是中断可以接受且数据不敏感。Vast.ai 是一个市场，价格和质量因主机而异，其官方文档也说个别主机的安全措施可能不够正式。计费按秒，提供按需、可中断和预留选项（读取于 2026年12月23日）。对于受监管或机密数据，请使用其 Secure Cloud 层级或改用其他服务商。
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计（报告需签署保密协议后提供）
+- Vast.ai 是按秒计费的 GPU 市场；它声明“No minimum hours, no rounding up”（无最低小时数，不向上取整）（读取于 2026年12月23日）
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计；报告需签署保密协议后提供
+- 快速入门 FAQ 给出的最低充值金额为 $5（读取于 2026年12月23日）
+- 据实例文档，主机方在技术上可以访问其机器上的文件；敏感数据请使用 Secure Cloud
+- **其他产品：** Vast.ai 首页还列出 Clusters（多节点，含 InfiniBand）、Serverless（自动扩缩，仅按计算时间付费）和 Hosting（读取于 2026年12月23日）。
+- **按实际用量按秒计费，任何实例启动之前都必须先充值。** 读取于 2026年12月23日。各 GPU 的每小时费率是市场实时数值，因主机而异，本评测未核实，因此这里仅引用带日期的第三方单卡价格。
+- $0.14/小时和 $0.50/小时是 Vast.ai 在[其 CLI 页面](https://vast.ai/developers/cli)上宣传的“起”价（读取于 2026年12月23日），并非某款具体 GPU 的价格。
+- 快速入门 FAQ 给出的最低充值金额为 $5（[快速入门](https://docs.vast.ai/documentation/get-started/quickstart)，读取于 2026年12月23日）。
+- 带宽按字节以 $/TB 计费，因机器而异；据[计费文档](https://docs.vast.ai/documentation/reference/billing)，无论实例处于何种状态都会计费。把鼠标悬停在报价上可看到存储和带宽的明细（读取于 2026年12月23日）。
+- 第三方快照，不是 PromptQuorum 的测量：[aliteq](https://aliteq.com/vast-ai-review) 在 2026 年 12 月 18 日的每小时数据中报告，RTX 4090 的典型按需报价为 $0.45/小时，可中断中位价为 $0.39/小时（读取于 2026年12月23日）。实时报价因主机而异。
+- **Vast.ai 是一个市场，因此运行硬件的一方取决于你选择的报价。** 以下说明来自 Vast.ai 自己的页面，读取于 2026年12月23日。
+- 独立的 SOC 2 Type II 审计；报告需签 NDA
+- **主机在技术上可以访问其机器上的文件：**[实例管理文档](https://docs.vast.ai/documentation/instances/managing-instances)这样说明，并建议敏感数据使用经审核的数据中心并加密（读取于 2026年12月23日）。对于机密数据，应把非 Secure Cloud 的主机视为不可信。
+- **合规的边界：**据[合规页面](https://vast.ai/compliance)，Vast.ai 已完成独立的 SOC 2 Type II 审计（报告需签署保密协议），可按要求提供 SOC 3 报告，已验证主机面向非受监管工作负载，并称 HIPAA 合规目前不可用（读取于 2026年12月23日）。
+- **重启与删除：**据[实例文档](https://docs.vast.ai/documentation/instances/managing-instances)，重启在调度状态卡住超过 30 秒，很可能是 GPU 已被其他用户租走；已过期的实例可能在过期 48 小时后被删除（读取于 2026年12月23日）。
+- **第三方评价：**SemiAnalysis 在其云评级 [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) 中将 Vast.ai 列入 Bronze 层级，并称其为 GPU 市场而非直接服务商（页面标注 2026 年 12 月，读取于 2026年12月23日）。
+- Vast.ai 的 SOC 2 Type II 声明涉及公司自身的控制措施，并不保证任何单个主机的情况。这不是法律或合规建议。
+- 声明已完成独立的 SOC 2 Type II 审计
+- **本评测未经 PromptQuorum 实机测试。** 内容基于 Vast.ai 自己的页面，读取于 2026年12月23日。
+- **未核实：** 各 GPU 的每小时价格、正常运行时间和速度。
+- **第三方数据：** 价格快照（aliteq）和 ClusterMAX 层级（SemiAnalysis）按这些网站的报告引用，PromptQuorum 未对其进行测量。
+- 计算按实际用量按秒计费，启动任何实例前都必须先充值。存储在实例存在期间计费，即使已停止（读取于 2026年12月23日）。
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计，并称每个工作负载都运行在无特权的 Docker 容器中。其官方文档同时也说个别主机的安全措施可能不够正式。Vast.ai 将 Secure Cloud 定位于敏感数据；请根据自身情况确认其 DPA 和认证。
+- 据计费文档，已花费的额度不可退款，而未花费的额度通常可通过网站聊天联系客服退款。计费 FAQ 还说明，以信用卡支付的未花费额度可以退款，用加密货币购买的额度不退款。旧版 Coinbase Commerce 额度无法退款。
+- Vast.ai 文档中的快速入门 FAQ 给出的最低充值金额为 $5，可用信用卡、BitPay 或 Crypto.com 支付（读取于 2026年12月23日）。启动任何实例前都必须先充值。
+- Vast.ai 是 GPU 租用市场，其自身页面记载了 SOC 2 Type II 审计、数据处理协议和退款规则（读取于 2026年12月23日）。PromptQuorum 未对其进行实机测试，质量因主机而异。请使用官方域名 [vast.ai](https://vast.ai/)：[GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/) 于 2026 年 11 月 2 日报道了南非一项名为“VAST AI”的投资计划，PromptQuo
+- 据[托管文档](https://docs.vast.ai/host/hosting-overview)，可以：主机方自行挂出机器，并负责配置和测试，Vast.ai 不提供让机器正常运行的支持。所读取的公开文档（2026年12月23日）没有给出收益数字，因此 PromptQuorum 不引用任何收益数字。
+- Vast.ai 提供符合 GDPR 的数据处理协议吗？
+- Vast.ai 公布了一份[数据处理协议](https://vast.ai/data-processing-agreement)（英文），其中 Vast.ai Inc. 为处理者、客户为控制者，并在没有充分性认定的情况下纳入欧盟标准合同条款（读取于 2026年12月23日）。PromptQuorum 未在其中找到涵盖单个主机的说明。这不是法律建议；请让你的数据保护负责人审阅。
+- Vast.ai 是按秒计费的 GPU 租用市场，提供按需、可中断和预留定价，以及 Secure Cloud 层级和已验证主机。它声明已完成独立的 SOC 2 Type II 审计，而其文档也指出个别主机的安全措施可能不够正式。PromptQuorum 评估：综合 7.6/10，依据 Vast.ai 自己的页面（读取于 2026年12月23日），并非实机测试。
+- Vast.ai는 GPU 마켓플레이스입니다. 독립 호스트와 검증된 데이터 센터가 머신을 등록하고, 사용자는 이를 초 단위로 대여합니다. 이 리뷰는 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) 개요에 포함된 항목 중 하나로, 마켓플레이스의 작동 방식, Vast.ai가 가격·호스트 등급·데이터 처리에 대해 직접 문서화한 내용, 그리고 낮은 마켓플레이스 가격과 고르지 않은 호스트 품질 사이의 절충점을 다룹니다. 아래의 모든 가격과 보안 관련 설명은 Vast.ai의 공
+- Vast.ai 후기가 궁금하다면: 직접 사용기가 아닌 문서 기반 리뷰입니다. 초 단위 가격, 최소 충전 $5, 호스트 보안, 환불 규정을 정리했습니다.
+- **Vast.ai는 선택한 호스트에 따라 가격이 달라지는 초 단위 GPU 대여 마켓플레이스로, 비용에 민감하고 중단을 감수할 수 있는 작업에 적합합니다. Vast.ai에 따르면 호스트는 자기 머신의 파일에 기술적으로 접근할 수 있으므로, Secure Cloud가 아닌 호스트에는 민감한 데이터를 두지 마십시오.** → [Vast.ai GPU 가격 확인](https://vast.ai/pricing)
+- 중단이 허용되고 데이터가 민감하지 않은 실험, 배치 작업, 파인튜닝에는 적합합니다. Vast.ai는 마켓플레이스이므로 가격과 품질이 호스트마다 다르며, 자체 문서도 개별 호스트는 공식적인 보안 조치가 덜 갖춰져 있을 수 있다고 밝힙니다. 과금은 초 단위이며 온디맨드, 인터럽터블, 예약 옵션이 있습니다(2026년 12월 23일 읽음). 규제 대상이거나 기밀인 데이터에는 Secure Cloud 등급이나 다른 제공업체를 사용하십시오.
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했다고 밝힘(보고서는 NDA 하에 제공)
+- SOC 2 Type II 주장, 호스트는 등급별로 다름
+- Vast.ai는 초 단위로 과금하는 GPU 마켓플레이스이며, "No minimum hours, no rounding up" (최소 이용 시간 없음, 올림 없음)이라고 밝힙니다(2026년 12월 23일 읽음)
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했다고 밝히며, 보고서는 NDA 하에 제공됩니다
+- 빠른 시작 FAQ는 최소 충전액을 $5로 밝힙니다(2026년 12월 23일 읽음)
+- 인스턴스 문서에 따르면 호스트는 자기 머신의 파일에 기술적으로 접근할 수 있으므로, 민감한 데이터에는 Secure Cloud를 사용하십시오
+- **다른 제품:** Vast.ai 홈페이지에는 Clusters(InfiniBand 기반 멀티 노드), Serverless(자동 확장, 컴퓨팅 시간만 과금), Hosting도 소개되어 있습니다(2026년 12월 23일 읽음).
+- **과금은 실제 사용량에 대해 초 단위로 이루어지며, 인스턴스를 시작하기 전에 크레딧을 먼저 충전해야 합니다.** 2026년 12월 23일에 읽었습니다. GPU별 시간당 요금은 호스트에 따라 변하는 실시간 마켓플레이스 값이며 이 리뷰에서 확인하지 않았으므로 GPU별 수치는 날짜를 밝힌 제3자 수치만 기재했습니다.
+- $0.14/hr와 $0.50/hr는 특정 GPU의 가격이 아니라 [Vast.ai CLI 페이지](https://vast.ai/developers/cli)(2026년 12월 23일 읽음)에 안내된 부터 최저가입니다.
+- 빠른 시작 FAQ는 최소 충전액을 $5로 밝힙니다([빠른 시작](https://docs.vast.ai/documentation/get-started/quickstart), 2026년 12월 23일 읽음).
+- 대역폭은 TB당 달러로 바이트 단위 과금되며 머신마다 다릅니다. [과금 문서](https://docs.vast.ai/documentation/reference/billing)에 따르면 인스턴스 상태와 관계없이 부과됩니다. 오퍼 가격에 마우스를 올리면 스토리지와 대역폭 내역이 표시됩니다(2026년 12월 23일 읽음).
+- 제3자 스냅샷이며 PromptQuorum의 측정이 아닙니다. [aliteq](https://aliteq.com/vast-ai-review)는 2026년 12월 18일 시간별 피드에서 RTX 4090의 일반적인 온디맨드 오퍼를 $0.45/hr, 인터럽터블 중앙값을 $0.39/hr로 보고했습니다(2026년 12월 23일 읽음). 실시간 오퍼는 호스트마다 다릅니다.
+- 한국어 velog 가이드([velog](https://velog.io/@dlsdud9098/vast.ai-%EC%82%AC%EC%9A%A9%EB%B2%95), 2025년 7월 6일자)는 SSD 저장과 데이터 전송에 추가 요금이 붙으니 다운로드 비용에 주의하고 사용 후 인스턴스를 삭제하라고 안내합니다. 다른 velog 글([velog](https://velog.io/@zxxzx1515/Vast.ai-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95), 2023년 5월 10일자)은 Stop과 Destroy의 차이를 설
+- **Vast.ai는 마켓플레이스이므로 하드웨어를 운영하는 주체는 선택한 오퍼에 따라 달라집니다.** 아래 설명은 2026년 12월 23일에 읽은 Vast.ai 자체 페이지에서 가져왔습니다.
+- 독립 SOC 2 Type II 감사, 보고서는 NDA 하에 제공
+- **호스트는 자기 머신의 파일에 기술적으로 접근할 수 있습니다:** [인스턴스 관리 문서](https://docs.vast.ai/documentation/instances/managing-instances)가 이를 밝히며, 민감한 데이터에는 검증된 데이터 센터와 암호화를 권합니다(2026년 12월 23일 읽음). 기밀 데이터라면 Secure Cloud가 아닌 호스트는 신뢰할 수 없는 것으로 취급하십시오.
+- **규정 준수의 한계:** [규정 준수 페이지](https://vast.ai/compliance)에 따르면 Vast.ai는 독립 SOC 2 Type II 감사를 완료했고(보고서는 NDA 하에 제공), 요청 시 SOC 3 보고서를 제공하며, 검증 호스트는 비규제 워크로드용이고, HIPAA 준수는 현재 제공되지 않는다고 밝힙니다(2026년 12월 23일 읽음).
+- **재시작과 삭제:** [인스턴스 문서](https://docs.vast.ai/documentation/instances/managing-instances)에 따르면 재시작이 30초 넘게 스케줄링 상태에 머물면 다른 사용자가 GPU를 빌렸을 가능성이 높고, 만료된 인스턴스는 만료 48시간 후 삭제될 수 있습니다(2026년 12월 23일 읽음).
+- **제3자 평가:** SemiAnalysis는 클라우드 평가 [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)에서 Vast.ai를 Bronze 등급에 올리고 직접 제공자가 아닌 GPU 마켓플레이스로 설명합니다(2026년 12월자 페이지, 2026년 12월 23일 읽음).
+- Vast.ai의 SOC 2 Type II 설명은 회사의 통제에 관한 것이며 개별 호스트에 대한 보증이 아닙니다. 이는 법률 또는 규정 준수 자문이 아닙니다.
+- **이 리뷰는 PromptQuorum이 직접 테스트한 것이 아닙니다.** 2026년 12월 23일에 읽은 Vast.ai의 공식 페이지를 근거로 작성했습니다.
+- **확인하지 못한 항목:** GPU별 시간당 가격, 가동률과 속도.
+- **제3자 수치:** 가격 스냅샷(aliteq)과 ClusterMAX 등급(SemiAnalysis)은 각 사이트가 보고한 대로 인용했으며 PromptQuorum이 측정한 것이 아닙니다.
+- 컴퓨팅은 실제 사용량에 대해 초 단위로 과금되며, 인스턴스를 시작하기 전에 크레딧을 충전해야 합니다. 스토리지는 인스턴스가 존재하는 동안 중지된 상태에서도 과금됩니다(2026년 12월 23일 읽음).
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했으며 각 워크로드가 권한 없는 Docker 컨테이너에서 실행된다고 밝힙니다. 자체 문서는 개별 호스트가 공식적인 보안 조치가 덜 갖춰져 있을 수 있다고도 밝힙니다. Vast.ai는 Secure Cloud를 민감한 데이터용으로 내세우고 있으니, 본인의 경우에 해당하는 DPA와 인증을 확인하십시오.
+- 과금 문서에 따르면 사용한 크레딧은 환불되지 않으며, 사용하지 않은 크레딧은 보통 웹사이트 채팅으로 지원팀에 문의해 환불받을 수 있습니다. 과금 FAQ는 신용카드로 결제한 미사용 크레딧은 환불할 수 있고 암호화폐로 구매한 크레딧은 환불되지 않는다고도 밝힙니다. 예전 Coinbase Commerce 크레딧은 환불할 수 없습니다.
+- Vast.ai 문서의 빠른 시작 FAQ는 최소 충전액을 $5로 밝히며, 신용카드, BitPay, Crypto.com으로 결제할 수 있다고 안내합니다(2026년 12월 23일 읽음). 인스턴스를 시작하기 전에 크레딧을 충전해야 합니다.
+- Vast.ai는 GPU 대여 마켓플레이스로, 자체 페이지에 SOC 2 Type II 감사, 데이터 처리 계약, 환불 규정이 명시되어 있습니다(2026년 12월 23일 읽음). PromptQuorum은 직접 테스트하지 않았으며 품질은 호스트마다 다릅니다. 공식 도메인 [vast.ai](https://vast.ai/)를 이용하십시오. [GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/)은 2026
+- Vast.ai에서 내 GPU를 빌려줄 수 있습니까?
+- [호스팅 문서](https://docs.vast.ai/host/hosting-overview)에 따르면 가능합니다. 호스트는 자기 머신을 등록하고 설정과 테스트를 직접 책임지며, Vast.ai는 머신을 작동시키기 위한 지원을 제공하지 않습니다. 공개 문서(2026년 12월 23일 읽음)에는 수익 수치가 없으므로 PromptQuorum도 수치를 제시하지 않습니다.
+- Vast.ai는 GDPR 데이터 처리 계약을 제공합니까?
+- Vast.ai는 Vast.ai Inc.가 처리자, 고객이 관리자인 [데이터 처리 계약](https://vast.ai/data-processing-agreement)(영문)을 공개하며, 적정성 결정이 적용되지 않는 경우 EU 표준계약조항을 포함합니다(2026년 12월 23일 읽음). PromptQuorum은 개별 호스트를 대상으로 하는 내용을 찾지 못했습니다. 법률 자문이 아니므로 개인정보 보호 담당자의 검토를 받으십시오.
+- Vast.ai는 온디맨드, 인터럽터블, 예약 가격과 Secure Cloud 등급, 검증 호스트를 갖춘 초 단위 GPU 대여 마켓플레이스입니다. 독립 SOC 2 Type II 감사를 밝히는 한편, 문서에서는 개별 호스트의 보안 조치가 덜 공식적일 수 있다고 설명합니다. PromptQuorum 평가: 직접 테스트가 아닌 2026년 12월 23일에 읽은 Vast.ai 자체 페이지를 근거로 종합 7.6/10점입니다.
+- A Vast.ai é um marketplace de GPUs: hosts independentes e data centers selecionados listam máquinas, e você as aluga por segundo. Esta análise é uma das entradas do nosso panorama dos [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) e cobre como o marketplace funci
+- **A Vast.ai é um marketplace de GPUs por segundo, cujo preço varia por host. Segundo a Vast.ai, hosts podem acessar os arquivos de suas máquinas; não coloque dados sensíveis fora do Secure Cloud.** → [Ver preços da Vast.ai](https://vast.ai/pricing)
+- Sim, para experimentos, jobs em lote e fine-tuning em que uma interrupção é aceitável e os dados não são sensíveis. A Vast.ai é um marketplace, então preços e qualidade variam conforme o host, e a própria documentação diz que hosts individuais podem ter medidas de segurança menos formais. A cobrança
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente (relatório sob NDA)
+- Declaração de SOC 2 Type II; hosts variam por nível
+- A Vast.ai é um marketplace de GPUs cobrado por segundo; declara "No minimum hours, no rounding up" (Sem horas mínimas, sem arredondamento para cima) (lido em 23 de dezembro de 2026)
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente; o relatório está disponível sob NDA
+- O FAQ de início rápido informa um depósito mínimo de US$ 5 (lido em 23 de dezembro de 2026)
+- Segundo os docs de instâncias, os hosts podem acessar tecnicamente os arquivos de suas máquinas; use o Secure Cloud para dados sensíveis
+- **Outros produtos:** a página inicial da Vast.ai também lista Clusters (multinó, com InfiniBand), Serverless (escalonamento automático, paga-se só o tempo de computação) e Hosting (lido em 23 de dezembro de 2026).
+- **A cobrança é por segundo de uso real, e os créditos precisam ser adicionados antes de qualquer instância iniciar.** Lido em 23 de dezembro de 2026. As tarifas por hora de cada GPU são valores ao vivo do marketplace, mudam por host e não foram verificadas nesta análise, então os únicos valores por 
+- A partir de US$ 0,14/h spot e US$ 0,50/h sob demanda (CLI)
+- US$ 5 (FAQ de início rápido)
+- Os valores de US$ 0,14/h e US$ 0,50/h são os pisos "a partir de" anunciados pela Vast.ai em [sua página da CLI](https://vast.ai/developers/cli) (lida em 23 de dezembro de 2026), e não o preço de uma GPU específica.
+- O FAQ de início rápido informa um depósito mínimo de US$ 5 ([início rápido](https://docs.vast.ai/documentation/get-started/quickstart), lido em 23 de dezembro de 2026).
+- A banda é cobrada por byte em US$/TB e varia por máquina; segundo os [docs de cobrança](https://docs.vast.ai/documentation/reference/billing), é cobrada independentemente do estado da instância. Passar o cursor sobre o preço de uma oferta mostra o detalhamento de armazenamento e banda (lido em 23 de
+- Retrato de terceiros, não uma medição do PromptQuorum: a [aliteq](https://aliteq.com/vast-ai-review) informou, no feed por hora de 18 de dezembro de 2026, uma oferta sob demanda típica de RTX 4090 a US$ 0,45/h e uma mediana interruptível de US$ 0,39/h (lido em 23 de dezembro de 2026). As ofertas ao 
+- **A Vast.ai é um marketplace, então quem opera o hardware depende da oferta que você escolher.** As declarações abaixo vêm das páginas da própria Vast.ai, lidas em 23 de dezembro de 2026.
+- Auditoria SOC 2 Type II independente; relatório sob NDA
+- Não disponível atualmente
+- Acesso dos hosts a arquivos
+- Hosts podem acessar tecnicamente os arquivos
+- **Hosts podem acessar tecnicamente os arquivos de suas máquinas:** é o que dizem os [docs de gerenciamento de instâncias](https://docs.vast.ai/documentation/instances/managing-instances), que recomendam data centers verificados e criptografia para dados sensíveis (lido em 23 de dezembro de 2026). Tr
+- **Limites de conformidade:** segundo a [página de conformidade](https://vast.ai/compliance), a Vast.ai concluiu uma auditoria SOC 2 Type II independente (relatório sob NDA), oferece um relatório SOC 3 sob solicitação, destina hosts verificados a cargas não regulamentadas e afirma que a conformidade 
+- **Reinício e exclusão:** segundo os [docs de instâncias](https://docs.vast.ai/documentation/instances/managing-instances), um reinício preso em agendamento por mais de 30 segundos provavelmente indica que outro usuário alugou a GPU, e instâncias expiradas podem ser excluídas 48 horas após a expiraçã
+- **Avaliação independente:** a SemiAnalysis coloca a Vast.ai no nível Bronze das suas avaliações de nuvem [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) e a descreve como um marketplace de GPUs, não um provedor direto (página de dezembro de 2026, lida em 23 de dezembro de 2026).
+- A declaração de SOC 2 Type II da Vast.ai diz respeito aos controles da empresa, e não é uma garantia sobre nenhum host individual. Isto não é aconselhamento jurídico nem de conformidade.
+- Auditoria SOC 2 Type II declarada
+- **Esta análise não foi testada na prática pelo PromptQuorum.** Ela se baseia nas próprias páginas da Vast.ai, lidas em 23 de dezembro de 2026.
+- **Não verificado:** tarifas por hora de cada GPU, tempo de atividade e velocidade.
+- **Números de terceiros:** o retrato de preços (aliteq) e o nível ClusterMAX (SemiAnalysis) são citados como esses sites os relatam; o PromptQuorum não os mediu.
+- A computação é cobrada por segundo de uso real e os créditos precisam ser adicionados antes de iniciar qualquer instância. O armazenamento é cobrado enquanto a instância existir, mesmo parada (lido em 23 de dezembro de 2026).
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente e que cada carga roda em um contêiner Docker sem privilégios. Sua própria documentação também diz que hosts individuais podem ter medidas de segurança menos formais. A Vast.ai posiciona o Secure Cloud para dados sensíveis; conf
+- Segundo a documentação de cobrança, créditos gastos não são reembolsáveis, enquanto créditos não gastos geralmente podem ser reembolsados entrando em contato com o suporte pelo chat do site. O FAQ de cobrança acrescenta que créditos não gastos pagos com cartão de crédito podem ser reembolsados, enqu
+- O FAQ de início rápido da documentação da Vast.ai informa um depósito mínimo de US$ 5, pago com cartão de crédito, BitPay ou Crypto.com (lido em 23 de dezembro de 2026). Os créditos devem ser adicionados antes de iniciar qualquer instância.
+- A Vast.ai é um marketplace de aluguel de GPUs cujas próprias páginas documentam uma auditoria SOC 2 Type II, um acordo de processamento de dados e regras de reembolso (lidas em 23 de dezembro de 2026). O PromptQuorum não a testou na prática, e a qualidade varia por host. Use o domínio oficial [vast.
+- Posso alugar minha própria GPU na Vast.ai?
+- Segundo os [docs de hospedagem](https://docs.vast.ai/host/hosting-overview), sim: os hosts listam suas próprias máquinas e são responsáveis pela configuração e pelos testes, e a Vast.ai não oferece suporte para colocar uma máquina em funcionamento. Os docs públicos (lidos em 23 de dezembro de 2026) 
+- A Vast.ai oferece um acordo de processamento de dados (DPA)?
+- A Vast.ai publica um [acordo de processamento de dados](https://vast.ai/data-processing-agreement) em inglês, em que a Vast.ai Inc. atua como operadora e o cliente como controlador; ele incorpora as cláusulas contratuais padrão da UE quando nenhuma decisão de adequação se aplica (lido em 23 de dezem
+- A Vast.ai é um marketplace de aluguel de GPUs cobrado por segundo, com preços sob demanda, interruptível e reservado, um nível Secure Cloud e hosts verificados. Declara ter concluído uma auditoria SOC 2 Type II independente, enquanto sua documentação observa que hosts individuais podem ter medidas d
+- Vast.ai سوق لتأجير وحدات GPU: يعرض مضيفون مستقلون ومراكز بيانات موثوقة أجهزتهم، وتستأجرها بالثانية. هذه المراجعة إحدى المواد ضمن نظرتنا العامة إلى [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، وتشرح كيف يعمل السوق، وما توثّقه Vast.ai نفسها عن الأسعار ومستويات المضيفين والت
+- **Vast.ai سوق لتأجير GPU بالثانية يعتمد سعره على المضيف الذي تختاره، ويناسب الأعمال الحساسة للتكلفة والتي تتحمل الانقطاع. تذكر Vast.ai أن المضيفين يستطيعون تقنيًا الوصول إلى ملفات أجهزتهم، فلا تضع بيانات حساسة على مضيف خارج Secure Cloud.** → [تحقق من أسعار GPU في Vast.ai](https://vast.ai/pricing)
+- نعم للتجارب والمهام الدفعية والضبط الدقيق حيث يكون الانقطاع مقبولًا والبيانات غير حساسة. Vast.ai سوق، لذا تختلف الأسعار والجودة بحسب المضيف، وتذكر وثائقها نفسها أن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. الفوترة بالثانية مع خيارات عند الطلب وقابلة للمقاطعة ومحجوزة (قُرئ في 23 ديسمبر
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا (التقرير متاح بموجب اتفاقية سرية)
+- ادعاء SOC 2 Type II؛ والمضيفون يختلفون بحسب المستوى
+- Vast.ai سوق GPU بفوترة بالثانية؛ وتذكر «No minimum hours, no rounding up» (قُرئ في 23 ديسمبر 2026)
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا؛ والتقرير متاح بموجب اتفاقية سرية
+- تذكر أسئلة البدء السريع حدًا أدنى للإيداع قدره $5 (قُرئت في 23 ديسمبر 2026)
+- بحسب وثائق النسخ، يستطيع المضيفون تقنيًا الوصول إلى ملفات أجهزتهم؛ فاستخدم Secure Cloud للبيانات الحساسة
+- **منتجات أخرى:** تُدرج الصفحة الرئيسية لـ Vast.ai أيضًا Clusters (متعددة العقد مع InfiniBand) وServerless (توسع تلقائي ودفع مقابل وقت الحوسبة فقط) وHosting (قُرئت في 23 ديسمبر 2026).
+- **الفوترة بالثانية عن الاستخدام الفعلي، ويجب إضافة رصيد قبل بدء أي نسخة.** قُرئ في 23 ديسمبر 2026. أسعار الساعة لكل GPU قيم حية في السوق تتغير بحسب المضيف ولم يُتحقق منها في هذه المراجعة، لذا فإن أرقام GPU الوحيدة هنا مصدرها طرف ثالث ومؤرخة.
+- رقما $0.14/ساعة و$0.50/ساعة هما الحدان الأدنيان المعلنان «من» لدى Vast.ai في [صفحة CLI الخاصة بها](https://vast.ai/developers/cli) (قُرئ في 23 ديسمبر 2026)، وليسا سعر وحدة GPU بعينها.
+- تذكر أسئلة البدء السريع حدًا أدنى للإيداع قدره $5 ([البدء السريع](https://docs.vast.ai/documentation/get-started/quickstart)، قُرئت في 23 ديسمبر 2026).
+- يُفوتر النطاق الترددي لكل بايت بالدولار لكل TB ويختلف بحسب الجهاز؛ وبحسب [وثائق الفوترة](https://docs.vast.ai/documentation/reference/billing) يُحتسب بغض النظر عن حالة النسخة. وعند تمرير المؤشر فوق سعر العرض يظهر تفصيل التخزين والنطاق الترددي (قُرئت في 23 ديسمبر 2026).
+- لقطة من طرف ثالث، وليست قياسًا من PromptQuorum: أوردت [aliteq](https://aliteq.com/vast-ai-review) في تغذيتها الساعية بتاريخ 18 ديسمبر 2026 عرضًا نموذجيًا عند الطلب لـ RTX 4090 بسعر $0.45/ساعة ووسيطًا للقابل للمقاطعة بسعر $0.39/ساعة (قُرئت في 23 ديسمبر 2026). وتختلف العروض الحية بحسب المضيف.
+- **Vast.ai سوق، لذا فإن الجهة التي تشغّل العتاد تعتمد على العرض الذي تختاره.** البيانات أدناه من صفحات Vast.ai نفسها، وقُرئت في 23 ديسمبر 2026.
+- تدقيق SOC 2 Type II مستقل؛ التقرير بموجب NDA
+- يستطيع المضيفون تقنيًا الوصول إلى الملفات
+- **يستطيع المضيفون تقنيًا الوصول إلى ملفات أجهزتهم:** تذكر ذلك [وثائق إدارة النسخ](https://docs.vast.ai/documentation/instances/managing-instances) وتنصح بمراكز بيانات موثوقة وبالتشفير للبيانات الحساسة (قُرئت في 23 ديسمبر 2026). عامل المضيفين خارج Secure Cloud على أنهم غير موثوقين للبيانات السرية.
+- **حدود الامتثال:** بحسب [صفحة الامتثال](https://vast.ai/compliance)، أتمّت Vast.ai تدقيق SOC 2 Type II مستقلًا (التقرير بموجب اتفاقية سرية)، وتتيح تقرير SOC 3 عند الطلب، وتخصص المضيفين الموثقين للأعمال غير المنظَّمة، وتذكر أن الامتثال لـ HIPAA غير متاح حاليًا (قُرئت في 23 ديسمبر 2026).
+- **إعادة التشغيل والحذف:** بحسب [وثائق النسخ](https://docs.vast.ai/documentation/instances/managing-instances)، إذا بقيت إعادة التشغيل في حالة الجدولة أكثر من 30 ثانية فالأرجح أن مستخدمًا آخر استأجر GPU، وقد تُحذف النسخ المنتهية بعد 48 ساعة من انتهائها (قُرئت في 23 ديسمبر 2026).
+- **رأي مستقل:** تدرج SemiAnalysis Vast.ai في فئة Bronze ضمن تقييمات السحابة [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) وتصفها بأنها سوق GPU لا مزوّد مباشر (صفحة بتاريخ ديسمبر 2026، قُرئت في 23 ديسمبر 2026).
+- بيان SOC 2 Type II لدى Vast.ai يخص ضوابط الشركة، وليس ضمانًا بشأن أي مضيف بعينه. وهذا ليس استشارة قانونية أو استشارة امتثال.
+- تدقيق SOC 2 Type II المعلن
+- **لم تُختبر هذه المراجعة عمليًا من PromptQuorum.** هي مبنية على صفحات Vast.ai نفسها، التي قُرئت في 23 ديسمبر 2026.
+- **لم يُتحقق منه:** أسعار الساعة لكل GPU، وزمن التشغيل، والسرعة.
+- **أرقام الأطراف الثالثة:** لقطة الأسعار (aliteq) وفئة ClusterMAX (SemiAnalysis) مقتبسة كما أوردها هذان الموقعان؛ ولم تقسها PromptQuorum.
+- تُفوتر الحوسبة بالثانية عن الاستخدام الفعلي، ويجب إضافة رصيد قبل بدء أي نسخة. ويُفوتر التخزين ما دامت النسخة موجودة، حتى عند إيقافها (قُرئ في 23 ديسمبر 2026).
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا وأن كل حمل يعمل في حاوية Docker غير مميزة الصلاحيات. وتقول وثائقها أيضًا إن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. وتضع Vast.ai مستوى Secure Cloud للبيانات الحساسة؛ فتأكد من اتفاقية معالجة البيانات (DPA) والشهادات في حالتك.
+- بحسب وثائق الفوترة، الرصيد المُنفَق غير قابل للاسترداد، بينما يمكن عادةً استرداد الرصيد غير المُنفَق بالتواصل مع الدعم عبر دردشة الموقع. وتضيف أسئلة الفوترة أن الرصيد غير المُنفَق المدفوع ببطاقة ائتمان يمكن استرداده، وأن الرصيد المشترى بعملات مشفرة لا يُسترد. ولا يمكن استرداد رصيد Coinbase Commerce 
+- تذكر أسئلة البدء السريع في وثائق Vast.ai حدًا أدنى للإيداع قدره $5، يمكن دفعه ببطاقة ائتمان أو BitPay أو Crypto.com (قُرئت في 23 ديسمبر 2026). ويجب إضافة رصيد قبل بدء أي نسخة.
+- Vast.ai سوق لتأجير GPU، وتوثّق صفحاتها نفسها تدقيق SOC 2 Type II واتفاقية معالجة بيانات وقواعد استرداد (قُرئت في 23 ديسمبر 2026). لم تختبرها PromptQuorum عمليًا، وتختلف الجودة بحسب المضيف. استخدم النطاق الرسمي [vast.ai](https://vast.ai/): فقد نشرت [GroundUp](https://groundup.org.za/article/vast-ai-i
+- هل يمكنني تأجير وحدة GPU الخاصة بي على Vast.ai؟
+- بحسب [وثائق الاستضافة](https://docs.vast.ai/host/hosting-overview)، نعم: يعرض المضيفون أجهزتهم الخاصة ويتحملون مسؤولية إعدادها واختبارها، ولا تقدم Vast.ai دعمًا لتشغيل جهاز لا يعمل. ولا تذكر الوثائق العامة (قُرئت في 23 ديسمبر 2026) أرقام أرباح، لذا لا تذكر PromptQuorum أي رقم.
+- هل تقدم Vast.ai اتفاقية معالجة بيانات متوافقة مع GDPR؟
+- تنشر Vast.ai [اتفاقية معالجة بيانات](https://vast.ai/data-processing-agreement) (بالإنجليزية) تعمل فيها Vast.ai Inc. معالِجًا ويكون العميل مسؤول التحكم، وتتضمن البنود التعاقدية النموذجية للاتحاد الأوروبي حين لا ينطبق قرار كفاية (قُرئت في 23 ديسمبر 2026). ولم تجد PromptQuorum فيها بيانًا يشمل المضيفي
+- Vast.ai سوق لتأجير GPU بالثانية بتسعير عند الطلب وقابل للمقاطعة ومحجوز، ومستوى Secure Cloud ومضيفين موثقين. تذكر إتمامها تدقيق SOC 2 Type II مستقلًا، بينما تشير وثائقها إلى أن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. تقييم PromptQuorum: 7.6/10 إجمالًا، بناءً على صفحات Vast.ai نفسها ا
+
+## 2026-12-23 (vs origin/main)
+- Vast.ai is a GPU marketplace: independent hosts and vetted datacenters list machines, and you rent them by the second. This review is one entry in our overview of the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), and it covers how the marketplace works, what Vast.ai itself d
+- Vast.ai review 2026: is it legit and safe? A documentation-based look at prices, the $5 minimum deposit, host security, SOC 2 audit and refund rules.
+- **Vast.ai is a per-second GPU rental marketplace whose price depends on the host you pick, which suits cost-sensitive work that tolerates interruptions. Vast.ai says hosts can technically access files on their machines, so keep sensitive data off non-Secure Cloud hosts.** → [Check Vast.ai GPU prices
+- Yes for experiments, batch jobs and fine-tuning where an interruption is acceptable and the data is not sensitive. Vast.ai is a marketplace, so prices and quality vary by host, and its own docs say individual hosts may have less formal security measures. Billing is per second with on-demand, interru
+- Vast.ai states it has completed an independent SOC 2 Type II examination (report under NDA)
+- SOC 2 Type II claim; hosts differ by tier
+- Vast.ai is a GPU marketplace billed per second; it states "No minimum hours, no rounding up" (read on 23 December 2026)
+- Vast.ai states it has completed an independent SOC 2 Type II examination; the report is available under NDA
+- The quickstart FAQ states a minimum deposit of $5 (read on 23 December 2026)
+- Per the instance docs, hosts can technically access files on their machines; use Secure Cloud for sensitive data
+- **Other products:** the Vast.ai home page also lists Clusters (multi-node, with InfiniBand), Serverless (autoscaling, pay only for compute time) and Hosting (read on 23 December 2026).
+- **Billing is per second for actual usage, and credits must be added before any instance starts.** Read on 23 December 2026. Per-GPU hourly rates are live marketplace values that change by host and were not verified in this review, so the only per-GPU figures here are third-party and dated.
+- The $0.14/hr and $0.50/hr figures are Vast.ai\'s advertised "from" floors on [its CLI page](https://vast.ai/developers/cli) (read on 23 December 2026), not the price of a specific GPU.
+- The quickstart FAQ states a minimum deposit of $5 ([quickstart](https://docs.vast.ai/documentation/get-started/quickstart), read on 23 December 2026).
+- Bandwidth is billed per byte in $/TB and varies by machine; the [billing docs](https://docs.vast.ai/documentation/reference/billing) say it is charged regardless of instance state. Hovering over an offer\'s price shows the storage and bandwidth breakdown (read on 23 December 2026).
+- Third-party snapshot, not a PromptQuorum measurement: [aliteq](https://aliteq.com/vast-ai-review) reported a typical on-demand RTX 4090 offer at $0.45/hr and an interruptible median of $0.39/hr in its hourly feed of 18 December 2026 (read on 23 December 2026). Live offers differ by host.
+- **Vast.ai is a marketplace, so the party running the hardware depends on the offer you choose.** Statements below are from Vast.ai\'s own pages, read on 23 December 2026.
+- Independent SOC 2 Type II examination; report under NDA
+- Hosts can technically access files on their machines
+- **Hosts can technically access files on their machines:** the [instance management docs](https://docs.vast.ai/documentation/instances/managing-instances) say so and advise verified datacenters and encryption for sensitive data (read on 23 December 2026). Treat hosts outside Secure Cloud as untrusted
+- **Compliance limits:** the [compliance page](https://vast.ai/compliance) says Vast.ai completed an independent SOC 2 Type II examination (report under NDA), offers a SOC 3 report on request, positions verified hosts for non-regulated workloads and states that HIPAA compliance is not currently availa
+- **Restarts and deletion:** the [instance docs](https://docs.vast.ai/documentation/instances/managing-instances) say a restart stuck in scheduling for more than 30 seconds likely means another user has rented the GPU, and that expired instances may be deleted 48 hours after expiration (read on 23 Dec
+- **Independent view:** SemiAnalysis lists Vast.ai in the Bronze tier of its [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) cloud ratings and describes it as a GPU marketplace, not a direct provider (page dated December 2026, read on 23 December 2026).
+- Vast.ai\'s SOC 2 Type II statement concerns the company\'s controls, not a guarantee about any individual host. This is not legal or compliance advice.
+- Stated SOC 2 Type II examination
+- **This review has not been hands-on tested by PromptQuorum.** It is built from Vast.ai\'s own pages, read on 23 December 2026.
+- **Not verified:** per-GPU hourly prices, uptime and speed.
+- **Third-party figures:** the price snapshot (aliteq) and the ClusterMAX tier (SemiAnalysis) are cited as reported by those sites; PromptQuorum did not measure them.
+- Compute is billed by the second for actual usage and credits must be added before starting any instance. Storage is billed while the instance exists, even when stopped (read on 23 December 2026).
+- Vast.ai states it has completed an independent SOC 2 Type II examination and that each workload runs in an unprivileged Docker container. Its own docs also say individual hosts may have less formal security measures. Vast.ai positions Secure Cloud for sensitive data; confirm its DPA and certificatio
+- Per the billing docs, spent credits are not refundable, while unspent credits can usually be refunded by contacting support through the website chat. The billing FAQ adds that unspent credits paid by credit card can be refunded, while credits bought with crypto are not refunded. Legacy Coinbase Comm
+- The quickstart FAQ in the Vast.ai docs states a minimum deposit of $5, payable by credit card, BitPay or Crypto.com (read on 23 December 2026). Credits must be added before any instance starts.
+- Vast.ai is a GPU rental marketplace whose own pages document a SOC 2 Type II examination, a data processing agreement and refund rules (read on 23 December 2026). PromptQuorum has not hands-on tested it, and quality differs by host. Use the official [vast.ai](https://vast.ai/) domain: [GroundUp](htt
+- Can I rent out my own GPU on Vast.ai?
+- According to the [hosting docs](https://docs.vast.ai/host/hosting-overview), yes: hosts list their own machines and are responsible for setup and testing, and Vast.ai does not offer support for getting a machine working. The public docs read on 23 December 2026 state no earnings figures, so PromptQu
+- Does Vast.ai offer a GDPR data processing agreement?
+- Vast.ai publishes a [data processing agreement](https://vast.ai/data-processing-agreement) in English in which Vast.ai Inc. acts as processor and the customer as controller, with the EU standard contractual clauses incorporated where no adequacy decision applies (read on 23 December 2026). PromptQuo
+- Vast.ai is a per-second GPU rental marketplace with on-demand, interruptible and reserved pricing, a Secure Cloud tier and verified hosts. It states an independent SOC 2 Type II examination, while its docs note that individual hosts may have less formal security measures. PromptQuorum assessment: 7.
+- Vast.ai ist ein GPU-Marktplatz: Unabhängige Hosts und geprüfte Rechenzentren listen Maschinen, die Sie sekundengenau mieten. Diese Rezension ist ein Eintrag in unserem Überblick über die [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers). Sie behandelt, wie der Marktplatz funk
+- **Vast.ai ist ein GPU-Mietmarktplatz mit Abrechnung pro Sekunde; der Preis hängt vom Host ab. Laut Vast.ai können Hosts technisch auf Dateien zugreifen; keine sensiblen Daten außerhalb der Secure Cloud.** → [Vast.ai-Preise ansehen](https://vast.ai/pricing)
+- Ja für Experimente, Batch-Jobs und Fine-Tuning, bei denen eine Unterbrechung akzeptabel ist und die Daten nicht sensibel sind. Vast.ai ist ein Marktplatz, daher variieren Preise und Qualität je nach Host, und die eigene Doku sagt, dass einzelne Hosts weniger formale Sicherheitsmaßnahmen haben können
+- Modell: Marktplatz aus Hosts und Rechenzentren, pro Sekunde gemietet
+- Vast.ai gibt an, eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen zu haben (Bericht unter NDA)
+- SOC-2-Type-II-Angabe; Hosts unterscheiden sich je Stufe
+- Vast.ai ist ein GPU-Marktplatz mit Abrechnung pro Sekunde; er nennt „No minimum hours, no rounding up“ (keine Mindeststunden, kein Aufrunden) (gelesen am 23. Dezember 2026)
+- Vast.ai gibt an, eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen zu haben; der Bericht ist unter NDA erhältlich
+- Die Quickstart-FAQ nennt eine Mindesteinzahlung von 5 $ (gelesen am 23. Dezember 2026)
+- Laut Instanz-Docs können Hosts technisch auf Dateien ihrer Maschinen zugreifen; nutzen Sie für sensible Daten die Secure Cloud
+- **Weitere Produkte:** Die Vast.ai-Startseite führt außerdem Clusters (Multi-Node, mit InfiniBand), Serverless (Autoskalierung, Abrechnung nur der Rechenzeit) und Hosting auf (gelesen am 23. Dezember 2026).
+- **Abgerechnet wird pro Sekunde für die tatsächliche Nutzung, und Guthaben muss aufgeladen werden, bevor eine Instanz startet.** Gelesen am 23. Dezember 2026. Stundenpreise pro GPU sind Live-Marktplatzwerte, die sich je Host ändern und in dieser Rezension nicht verifiziert wurden; daher sind die einz
+- Die Werte 0,14 $/Std. und 0,50 $/Std. sind die beworbenen „ab“-Untergrenzen von Vast.ai auf [seiner CLI-Seite](https://vast.ai/developers/cli) (gelesen am 23. Dezember 2026), nicht der Preis einer bestimmten GPU.
+- Die Quickstart-FAQ nennt eine Mindesteinzahlung von 5 $ ([Quickstart](https://docs.vast.ai/documentation/get-started/quickstart), gelesen am 23. Dezember 2026).
+- Bandbreite wird pro Byte in $/TB abgerechnet und variiert je Maschine; laut [Abrechnungsdoku](https://docs.vast.ai/documentation/reference/billing) fällt sie unabhängig vom Instanzstatus an. Der Mauszeiger über dem Angebotspreis zeigt die Aufschlüsselung von Speicher und Bandbreite (gelesen am 23. D
+- Momentaufnahme eines Dritten, keine Messung von PromptQuorum: [aliteq](https://aliteq.com/vast-ai-review) nannte in seinem Stundenfeed vom 18. Dezember 2026 ein typisches On-Demand-Angebot für eine RTX 4090 mit 0,45 $/Std. und einen unterbrechbaren Median von 0,39 $/Std. (gelesen am 23. Dezember 202
+- **Vast.ai ist ein Marktplatz, daher hängt es vom gewählten Angebot ab, wer die Hardware betreibt.** Die Angaben unten stammen von Vast.ai-eigenen Seiten, gelesen am 23. Dezember 2026.
+- Unabhängige SOC-2-Type-II-Prüfung; Bericht unter NDA
+- Hosts können technisch auf Dateien zugreifen
+- **Hosts können technisch auf Dateien ihrer Maschinen zugreifen:** Das sagen die [Docs zur Instanzverwaltung](https://docs.vast.ai/documentation/instances/managing-instances), die für sensible Daten verifizierte Rechenzentren und Verschlüsselung empfehlen (gelesen am 23. Dezember 2026). Betrachten Si
+- **Grenzen der Compliance:** Laut [Compliance-Seite](https://vast.ai/compliance) hat Vast.ai eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen (Bericht unter NDA), bietet auf Anfrage einen SOC-3-Bericht an, sieht verifizierte Hosts für nicht regulierte Workloads vor und gibt an, dass HIPAA-Konform
+- **Neustart und Löschung:** Laut den [Instanz-Docs](https://docs.vast.ai/documentation/instances/managing-instances) deutet ein Neustart, der länger als 30 Sekunden im Status „Scheduling“ hängt, wahrscheinlich darauf hin, dass ein anderer Nutzer die GPU gemietet hat; abgelaufene Instanzen können 48 S
+- **Unabhängige Einordnung:** SemiAnalysis führt Vast.ai in der Bronze-Stufe seiner [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)-Cloud-Bewertungen und beschreibt es als GPU-Marktplatz, nicht als direkten Anbieter (Seite vom Dezember 2026, gelesen am 23. Dezember 2026).
+- Vast.ais SOC-2-Type-II-Angabe betrifft die Kontrollen des Unternehmens, nicht eine Garantie für einen einzelnen Host. Das ist keine Rechts- oder Compliance-Beratung.
+- Angegebene SOC-2-Type-II-Prüfung
+- **Diese Rezension wurde von PromptQuorum nicht praktisch getestet.** Sie basiert auf Vast.ai-eigenen Seiten, gelesen am 23. Dezember 2026.
+- **Nicht verifiziert:** Stundenpreise pro GPU, Verfügbarkeit und Geschwindigkeit.
+- **Angaben Dritter:** Preis-Momentaufnahme (aliteq) und ClusterMAX-Stufe (SemiAnalysis) werden so zitiert, wie die jeweiligen Seiten sie berichten; PromptQuorum hat sie nicht gemessen.
+- Compute wird sekundengenau für die tatsächliche Nutzung abgerechnet, und vor dem Start jeder Instanz muss Guthaben aufgeladen werden. Speicher wird abgerechnet, solange die Instanz existiert, auch wenn sie gestoppt ist (gelesen am 23. Dezember 2026).
+- Vast.ai gibt an, dass es eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen hat und dass jeder Workload in einem unprivilegierten Docker-Container läuft. Die eigene Doku sagt aber auch, dass einzelne Hosts weniger formale Sicherheitsmaßnahmen haben können. Vast.ai positioniert Secure Cloud für sen
+- Laut Abrechnungsdoku ist verbrauchtes Guthaben nicht erstattbar, nicht verbrauchtes lässt sich in der Regel über den Support-Chat auf der Website erstatten. Die Abrechnungs-FAQ ergänzt, dass sich nicht verbrauchtes Guthaben bei Kreditkartenzahlung erstatten lässt, mit Krypto gekauftes Guthaben jedoc
+- Die Quickstart-FAQ in der Vast.ai-Doku nennt eine Mindesteinzahlung von 5 $, zahlbar per Kreditkarte, BitPay oder Crypto.com (gelesen am 23. Dezember 2026). Guthaben muss aufgeladen werden, bevor eine Instanz startet.
+- Vast.ai ist ein GPU-Mietmarktplatz; auf seinen eigenen Seiten sind eine SOC-2-Type-II-Prüfung, ein Auftragsverarbeitungsvertrag und Erstattungsregeln dokumentiert (gelesen am 23. Dezember 2026). PromptQuorum hat ihn nicht praktisch getestet, und die Qualität unterscheidet sich je Host. Nutzen Sie di
+- Kann ich meine eigene GPU bei Vast.ai vermieten?
+- Laut den [Hosting-Docs](https://docs.vast.ai/host/hosting-overview) ja: Hosts listen ihre eigenen Maschinen und sind für Einrichtung und Tests selbst verantwortlich; Vast.ai bietet keinen Support, um eine Maschine zum Laufen zu bringen. Die öffentlichen Docs (gelesen am 23. Dezember 2026) nennen kei
+- Bietet Vast.ai einen DSGVO-Auftragsverarbeitungsvertrag an?
+- Vast.ai veröffentlicht einen [Auftragsverarbeitungsvertrag](https://vast.ai/data-processing-agreement) auf Englisch, in dem Vast.ai Inc. als Auftragsverarbeiter und der Kunde als Verantwortlicher auftritt; die EU-Standardvertragsklauseln sind einbezogen, soweit kein Angemessenheitsbeschluss gilt (ge
+- Vast.ai ist ein GPU-Mietmarktplatz mit Abrechnung pro Sekunde, mit On-Demand-, unterbrechbaren und reservierten Preisen, einer Secure-Cloud-Stufe und verifizierten Hosts. Er gibt eine unabhängige SOC-2-Type-II-Prüfung an, während seine Doku vermerkt, dass einzelne Hosts weniger formale Sicherheitsma
+- Avis sur Vast.ai (2026) : prix de la place de marché et fiabilité
+- Avis Vast.ai 2026 : prix de la place de marché, fiabilité
+- Vast.ai est une place de marché de GPU : des hôtes indépendants et des centres de données sélectionnés y listent des machines, que vous louez à la seconde. Cet avis est l\'une des entrées de notre vue d\'ensemble des [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers)
+- Avis Vast.ai 2026 : place de marché GPU, tarifs à la demande vs interruptibles, Secure Cloud vs hôtes vérifiés, SOC 2 et pour qui il ne convient pas.
+- Avis Vast.ai (2026) : place de marché GPU à la seconde, à la demande vs interruptible, Secure Cloud vs hôtes vérifiés, et ce que sa documentation dit des données. Faits tirés des pages officielles.
+- **Vast.ai est une place de marché de GPU à la seconde dont le prix dépend de l\'hôte. Selon Vast.ai, les hôtes peuvent accéder aux fichiers de leurs machines ; pas de données sensibles hors Secure Cloud.** → [Prix GPU Vast.ai](https://vast.ai/pricing)
+- Oui pour les expériences, les traitements par lots et le fine-tuning, quand une interruption est acceptable et que les données ne sont pas sensibles. Vast.ai est une place de marché : les prix et la qualité varient selon l\'hôte, et sa propre documentation indique que les hôtes individuels peuvent a
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant (rapport sous accord de confidentialité)
+- Déclaration SOC 2 Type II ; les hôtes diffèrent selon le niveau
+- Vast.ai est une place de marché de GPU facturée à la seconde ; elle indique « No minimum hours, no rounding up » (pas d\'heures minimales, pas d\'arrondi supérieur) (lu le 23 décembre 2026)
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant ; le rapport est disponible sous accord de confidentialité
+- La FAQ de démarrage indique un dépôt minimum de 5 $ (lue le 23 décembre 2026)
+- Selon la documentation des instances, les hôtes peuvent techniquement accéder aux fichiers de leurs machines ; utilisez Secure Cloud pour les données sensibles
+- **Louez sur Vast.ai quand le prix et le choix de GPU comptent plus que l\'uniformité, et qu\'une interruption ou un hôte plus lent vous coûte peu.** Il convient au fine-tuning avec checkpoints, aux traitements par lots, aux benchmarks et à l\'essai d\'un modèle avant d\'acheter une carte. Si vous hé
+- **Autres produits :** la page d\'accueil de Vast.ai liste aussi Clusters (multi-nœuds, avec InfiniBand), Serverless (mise à l\'échelle automatique, paiement du seul temps de calcul) et Hosting (lue le 23 décembre 2026).
+- **La facturation se fait à la seconde sur l\'usage réel, et des crédits doivent être ajoutés avant qu\'une instance ne démarre.** Lu le 23 décembre 2026. Les tarifs horaires par GPU sont des valeurs de marché en direct, qui changent selon l\'hôte et n\'ont pas été vérifiées dans cet avis : les seuls
+- Les montants de 0.14 $/h et 0.50 $/h sont les prix d\'appel « dès » affichés par Vast.ai sur [sa page CLI](https://vast.ai/developers/cli) (lue le 23 décembre 2026), et non le prix d\'un GPU précis.
+- La FAQ de démarrage indique un dépôt minimum de 5 $ ([démarrage rapide](https://docs.vast.ai/documentation/get-started/quickstart), lue le 23 décembre 2026).
+- La bande passante est facturée à l\'octet en $/To et varie selon la machine ; selon la [documentation de facturation](https://docs.vast.ai/documentation/reference/billing), elle est facturée quel que soit l\'état de l\'instance. Survoler le prix d\'une offre affiche le détail du stockage et de la ba
+- Instantané d\'un tiers, pas une mesure de PromptQuorum : [aliteq](https://aliteq.com/vast-ai-review) a relevé, dans son flux horaire du 18 décembre 2026, une offre à la demande typique de RTX 4090 à 0,45 $/h et une médiane interruptible à 0,39 $/h (lu le 23 décembre 2026). Les offres en direct varie
+- **Vast.ai est une place de marché : la partie qui exploite le matériel dépend de l\'offre choisie.** Les déclarations ci-dessous proviennent des pages de Vast.ai, lues le 23 décembre 2026.
+- Audit SOC 2 Type II indépendant ; rapport sous NDA
+- Pas disponible actuellement
+- Accès des hôtes aux fichiers
+- Les hôtes peuvent techniquement accéder aux fichiers
+- **Les hôtes peuvent techniquement accéder aux fichiers de leurs machines :** la [documentation de gestion des instances](https://docs.vast.ai/documentation/instances/managing-instances) l\'indique et conseille des centres de données vérifiés et le chiffrement pour les données sensibles (lue le 23 dé
+- **Limites de conformité :** selon la [page de conformité](https://vast.ai/compliance), Vast.ai a achevé un audit SOC 2 Type II indépendant (rapport sous NDA), propose un rapport SOC 3 sur demande, destine les hôtes vérifiés aux charges non réglementées et indique que la conformité HIPAA n\'est pas d
+- **Redémarrage et suppression :** selon la [documentation des instances](https://docs.vast.ai/documentation/instances/managing-instances), un redémarrage bloqué plus de 30 secondes en planification signifie probablement qu\'un autre utilisateur a loué le GPU, et les instances expirées peuvent être su
+- **Évaluation indépendante :** SemiAnalysis classe Vast.ai dans le niveau Bronze de ses évaluations cloud [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) et le décrit comme une place de marché de GPU, et non comme un fournisseur direct (page datée de décembre 2026, lue le 23 déce
+- La déclaration SOC 2 Type II de Vast.ai concerne les contrôles de l\'entreprise, et non une garantie sur un hôte donné. Ceci ne constitue pas un conseil juridique ni de conformité.
+- Audit SOC 2 Type II déclaré
+- **Pods gérés avec séparation Secure/Community :** [avis sur Runpod](/fr/power-local-llm/runpod-review).
+- **Autre place de marché de GPU communautaire :** [avis sur Clore.ai](/fr/power-local-llm/clore-ai-review), libellée en crypto.
+- Des fournisseurs plus grands comme [Lambda](https://lambda.ai/) et [CoreWeave](https://www.coreweave.com/) sont des clouds à opérateur unique ; cet avis n\'a pas vérifié leurs prix.
+- **Cet avis n\'a pas été réalisé en conditions réelles par PromptQuorum.** Il repose sur les pages de Vast.ai, lues le 23 décembre 2026.
+- **Non vérifié :** tarifs horaires par GPU, disponibilité et vitesse.
+- **Chiffres de tiers :** l\'instantané de prix (aliteq) et le niveau ClusterMAX (SemiAnalysis) sont cités tels que ces sites les rapportent ; PromptQuorum ne les a pas mesurés.
+- Le calcul est facturé à la seconde sur l\'usage réel, et des crédits doivent être ajoutés avant de démarrer une instance. Le stockage est facturé tant que l\'instance existe, même arrêtée (lu le 23 décembre 2026).
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant et que chaque charge s\'exécute dans un conteneur Docker non privilégié. Sa documentation précise aussi que les hôtes individuels peuvent avoir des mesures de sécurité moins formelles. Vast.ai positionne Secure Cloud pour les données se
+- Selon la documentation de facturation, les crédits dépensés ne sont pas remboursables, tandis que les crédits non dépensés peuvent généralement être remboursés en contactant le support via le chat du site. La FAQ de facturation précise que les crédits non dépensés payés par carte bancaire peuvent êt
+- La FAQ de démarrage de la documentation Vast.ai indique un dépôt minimum de 5 $, payable par carte bancaire, BitPay ou Crypto.com (lue le 23 décembre 2026). Des crédits doivent être ajoutés avant le démarrage d\'une instance.
+- Vast.ai est une place de marché de location de GPU dont les propres pages documentent un audit SOC 2 Type II, un contrat de traitement des données et des règles de remboursement (lues le 23 décembre 2026). PromptQuorum ne l\'a pas testé en conditions réelles, et la qualité varie selon l\'hôte. Utili
+- Puis-je louer mon propre GPU sur Vast.ai ?
+- Selon la [documentation d\'hébergement](https://docs.vast.ai/host/hosting-overview), oui : les hôtes listent leurs propres machines et sont responsables de la configuration et des tests, et Vast.ai n\'offre pas de support pour mettre une machine en état de marche. La documentation publique (lue le 2
+- Vast.ai propose-t-il un contrat de traitement des données conforme au RGPD ?
+- Vast.ai publie un [contrat de traitement des données](https://vast.ai/data-processing-agreement) en anglais, où Vast.ai Inc. agit comme sous-traitant et le client comme responsable du traitement ; les clauses contractuelles types de l\'UE y sont intégrées lorsqu\'aucune décision d\'adéquation ne s\'
+- [Meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) : la vue d\'ensemble dont fait partie cet avis
+- [Avis sur Runpod](/fr/power-local-llm/runpod-review) : les pods gérés comparés
+- [Avis sur Clore.ai](/fr/power-local-llm/clore-ai-review) : une autre place de marché de GPU
+- Avis sur Vast.ai (2026) : prix de la place de marché et fiabilité
+- Vast.ai est une place de marché de location de GPU facturée à la seconde, avec des tarifs à la demande, interruptibles et réservés, un niveau Secure Cloud et des hôtes vérifiés. Elle indique avoir achevé un audit SOC 2 Type II indépendant, tandis que sa documentation précise que les hôtes individuel
+- Vast.ai es un marketplace de GPUs: hosts independientes y centros de datos verificados listan máquinas y tú las alquilas por segundos. Este análisis es una entrada de nuestra guía de los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) y cubre cómo funciona el ma
+- **Vast.ai es un marketplace de GPUs por segundo cuyo precio depende del host. Según Vast.ai, los hosts pueden acceder a los archivos de sus máquinas; no pongas datos sensibles fuera de Secure Cloud.** → [Precios en Vast.ai](https://vast.ai/pricing)
+- Sí, para experimentos, trabajos por lotes y fine-tuning donde una interrupción es aceptable y los datos no son sensibles. Vast.ai es un marketplace, así que los precios y la calidad varían según el host, y sus propios docs dicen que los hosts individuales pueden tener medidas de seguridad menos form
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente (informe bajo NDA)
+- Afirma SOC 2 Type II; los hosts difieren según el nivel
+- Vast.ai es un marketplace de GPUs facturado por segundo; afirma "No minimum hours, no rounding up" (leído el 23 de diciembre de 2026)
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente; el informe está disponible bajo NDA
+- La FAQ de inicio rápido indica un depósito mínimo de 5 $ (leído el 23 de diciembre de 2026)
+- Según los docs de instancias, los hosts pueden acceder técnicamente a los archivos de sus máquinas; usa Secure Cloud para datos sensibles
+- **Otros productos:** la página de inicio de Vast.ai también lista Clusters (multinodo, con InfiniBand), Serverless (escalado automático, pagas solo el tiempo de cómputo) y Hosting (leído el 23 de diciembre de 2026).
+- **La facturación es por segundo según el uso real, y hay que añadir créditos antes de que arranque cualquier instancia.** Leído el 23 de diciembre de 2026. Las tarifas por hora de cada GPU son valores de marketplace en vivo que cambian según el host y no se verificaron en este análisis, así que las 
+- 5 $ (FAQ de inicio rápido)
+- Las cifras de 0,14 $/h y 0,50 $/h son los mínimos "desde" anunciados por Vast.ai en [su página de la CLI](https://vast.ai/developers/cli) (leída el 23 de diciembre de 2026), no el precio de una GPU concreta.
+- La FAQ de inicio rápido indica un depósito mínimo de 5 $ ([inicio rápido](https://docs.vast.ai/documentation/get-started/quickstart), leído el 23 de diciembre de 2026).
+- El ancho de banda se factura por byte en $/TB y varía según la máquina; según los [docs de facturación](https://docs.vast.ai/documentation/reference/billing), se cobra sea cual sea el estado de la instancia. Al pasar el cursor sobre el precio de una oferta aparece el desglose de almacenamiento y anc
+- Instantánea de un tercero, no una medición de PromptQuorum: [aliteq](https://aliteq.com/vast-ai-review) informó, en su feed horario del 18 de diciembre de 2026, de una oferta on-demand típica de RTX 4090 a 0,45 $/h y una mediana interrumpible de 0,39 $/h (leído el 23 de diciembre de 2026). Las ofert
+- **Vast.ai es un marketplace, así que quién opera el hardware depende de la oferta que elijas.** Las declaraciones de abajo proceden de las propias páginas de Vast.ai, leídas el 23 de diciembre de 2026.
+- Auditoría SOC 2 Type II independiente; informe bajo NDA
+- No disponible actualmente
+- Acceso de hosts a archivos
+- Los hosts pueden acceder técnicamente a los archivos
+- **Los hosts pueden acceder técnicamente a los archivos de sus máquinas:** lo dicen los [docs de gestión de instancias](https://docs.vast.ai/documentation/instances/managing-instances), que aconsejan centros de datos verificados y cifrado para datos sensibles (leído el 23 de diciembre de 2026). Trata
+- **Límites de cumplimiento:** según la [página de cumplimiento](https://vast.ai/compliance), Vast.ai completó una auditoría SOC 2 Type II independiente (informe bajo NDA), ofrece un informe SOC 3 si se solicita, destina los hosts verificados a cargas no reguladas y afirma que el cumplimiento de HIPAA
+- **Reinicio y borrado:** según los [docs de instancias](https://docs.vast.ai/documentation/instances/managing-instances), un reinicio atascado más de 30 segundos en programación probablemente indica que otro usuario alquiló la GPU, y las instancias caducadas pueden borrarse 48 horas después de la cad
+- **Valoración independiente:** SemiAnalysis sitúa a Vast.ai en el nivel Bronze de sus valoraciones de nube [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) y lo describe como un marketplace de GPUs, no un proveedor directo (página de diciembre de 2026, leída el 23 de diciembre de 
+- La declaración SOC 2 Type II de Vast.ai se refiere a los controles de la empresa, no es una garantía sobre ningún host concreto. Esto no es asesoramiento legal ni de cumplimiento.
+- Auditoría SOC 2 Type II declarada
+- **PromptQuorum no ha probado Vast.ai en la práctica.** Este análisis se basa en las propias páginas de Vast.ai, leídas el 23 de diciembre de 2026.
+- **No verificado:** precios por hora de cada GPU, tiempo de actividad y velocidad.
+- **Cifras de terceros:** la instantánea de precios (aliteq) y el nivel ClusterMAX (SemiAnalysis) se citan tal como los informan esos sitios; PromptQuorum no los midió.
+- El cómputo se factura por segundo según el uso real y hay que añadir créditos antes de iniciar cualquier instancia. El almacenamiento se factura mientras la instancia exista, incluso detenida (leído el 23 de diciembre de 2026).
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente y que cada carga se ejecuta en un contenedor Docker sin privilegios. Sus propios docs también dicen que los hosts individuales pueden tener medidas de seguridad menos formales. Vast.ai posiciona Secure Cloud para datos sensibl
+- Según los docs de facturación, los créditos gastados no son reembolsables, mientras que los no gastados normalmente se pueden reembolsar contactando con soporte mediante el chat del sitio web. La FAQ de facturación añade que los créditos no gastados pagados con tarjeta de crédito pueden reembolsarse
+- La FAQ de inicio rápido de los docs de Vast.ai indica un depósito mínimo de 5 $, pagadero con tarjeta de crédito, BitPay o Crypto.com (leído el 23 de diciembre de 2026). Hay que añadir créditos antes de que arranque cualquier instancia.
+- Vast.ai es un marketplace de alquiler de GPUs cuyas propias páginas documentan una auditoría SOC 2 Type II, un acuerdo de tratamiento de datos y reglas de reembolso (leídas el 23 de diciembre de 2026). PromptQuorum no lo ha probado en la práctica y la calidad varía según el host. Usa el dominio ofic
+- ¿Puedo alquilar mi propia GPU en Vast.ai?
+- Según los [docs de hosting](https://docs.vast.ai/host/hosting-overview), sí: los hosts listan sus propias máquinas y son responsables de la configuración y las pruebas, y Vast.ai no ofrece soporte para poner en marcha una máquina. Los docs públicos (leídos el 23 de diciembre de 2026) no indican cifr
+- ¿Ofrece Vast.ai un acuerdo de tratamiento de datos conforme al RGPD?
+- Vast.ai publica un [acuerdo de tratamiento de datos](https://vast.ai/data-processing-agreement) en inglés, en el que Vast.ai Inc. actúa como encargado y el cliente como responsable; incorpora las cláusulas contractuales tipo de la UE cuando no se aplica una decisión de adecuación (leído el 23 de dic
+- Vast.ai es un marketplace de alquiler de GPUs por segundo con precios on-demand, interrumpible y reservado, un nivel Secure Cloud y hosts verificados. Afirma haber completado una auditoría SOC 2 Type II independiente, mientras que sus docs señalan que los hosts individuales pueden tener medidas de s
+- Vast.aiはGPUマーケットプレイスです。独立したホストや審査済みのデータセンターがマシンを出品し、利用者は秒単位で借ります。このレビューは、[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)の比較記事に属する1本で、マーケットプレイスの仕組み、Vast.ai自身が公開している料金、ホスト階層、データの扱い、そして低価格とホスト品質のばらつきとのトレードオフを解説します。以下の価格とセキュリティに関する記述はすべてVast.aiの公式ページ（2026年12月23日に読み取り）によるもので、確認できなかった数値は
+- **Vast.aiは、選ぶホストによって価格が変わる秒単位のGPUレンタルマーケットプレイスで、コスト重視で中断を許容できる作業に向いています。Vast.aiによると、ホストは自分のマシン上のファイルに技術的にアクセスできるため、Secure Cloud以外のホストに機微なデータを置かないでください。** → [Vast.aiのGPU料金を確認](https://vast.ai/pricing)
+- 中断が許容でき、データが機微でない実験、バッチ処理、ファインチューニングには適しています。Vast.aiはマーケットプレイスのため、価格と品質はホストによって異なり、公式ドキュメントにも個々のホストはセキュリティ対策が形式的でない場合があると記載されています。課金は秒単位で、オンデマンド、中断可能、リザーブドの選択肢があります（2026年12月23日に読み取り）。規制対象や機密のデータには、Secure Cloud階層か別のプロバイダーを使ってください。
+- Vast.aiは独立したSOC 2 Type II監査を完了済みと述べています（レポートはNDAのもと提供）
+- SOC 2 Type IIの記載あり。ホストは階層で異なる
+- Vast.aiは秒単位課金のGPUマーケットプレイスで、「No minimum hours, no rounding up」と述べています（2026年12月23日に読み取り）
+- Vast.aiは独立したSOC 2 Type II監査を完了済みと述べており、レポートはNDAのもとで入手できます
+- クイックスタートFAQに、最低入金額は5ドルと記載されています（2026年12月23日に読み取り）
+- インスタンスのドキュメントによると、ホストは自分のマシン上のファイルに技術的にアクセスできます。機微なデータにはSecure Cloudを使ってください
+- **ほかの製品：** Vast.aiのトップページには、Clusters（InfiniBand対応のマルチノード）、Serverless（オートスケール、計算時間分のみ課金）、Hostingも掲載されています（2026年12月23日に読み取り）。
+- **課金は実際の使用量に対する秒単位で、インスタンスを起動する前にクレジットの追加が必要です。** 2026年12月23日に読み取り。GPUごとの時間単価はホストによって変わるリアルタイムのマーケットプレイス価格で、このレビューでは確認していないため、GPU別の数値は第三者の日付付きの値のみ記載します。
+- 0.14ドル/hrと0.50ドル/hrは、[CLIページ](https://vast.ai/developers/cli)（2026年12月23日に読み取り）にVast.aiが掲載している「から」の下限であり、特定のGPUの価格ではありません。
+- クイックスタートFAQに、最低入金額は5ドルと記載されています（[クイックスタート](https://docs.vast.ai/documentation/get-started/quickstart)、2026年12月23日に読み取り）。
+- 帯域はTBあたりの米ドルでバイト単位に課金され、マシンごとに異なります。[課金ドキュメント](https://docs.vast.ai/documentation/reference/billing)によると、インスタンスの状態に関係なく課金されます。オファーの価格にカーソルを合わせると、ストレージと帯域の内訳が表示されます（2026年12月23日に読み取り）。
+- 第三者のスナップショットで、PromptQuorumの測定ではありません。[aliteq](https://aliteq.com/vast-ai-review)は2026年12月18日の毎時フィードで、RTX 4090のオンデマンドの標準的なオファーを0.45ドル/hr、中断可能の中央値を0.39ドル/hrと報告しています（2026年12月23日に読み取り）。リアルタイムのオファーはホストごとに異なります。
+- 日本語のnote記事（[note](https://note.com/ai_0049/n/n852fb12676ce)、2026年8月14日付）には、106 GBのダウンロードで4.14ドルが課金された例（ダウンロード単価0.04ドル/GB、ホストごとに設定）が報告されています。PromptQuorumが読み取ったVast.aiのドキュメントは英語版でした（2026年12月23日に読み取り）。
+- **Vast.aiはマーケットプレイスのため、ハードウェアを運用する主体は、選ぶオファーによって異なります。** 以下の記述はVast.aiの公式ページ（2026年12月23日に読み取り）によるものです。
+- 独立したSOC 2 Type II監査。レポートはNDAのもと
+- **ホストは自分のマシン上のファイルに技術的にアクセスできます：** [インスタンス管理のドキュメント](https://docs.vast.ai/documentation/instances/managing-instances)にそう記載があり、機微なデータには検証済みデータセンターと暗号化を勧めています（2026年12月23日に読み取り）。機密データについては、Secure Cloud以外のホストを信頼できないものとして扱ってください。
+- **コンプライアンスの範囲：** [コンプライアンスページ](https://vast.ai/compliance)によると、Vast.aiは独立したSOC 2 Type II監査を完了しており（レポートはNDAのもと）、SOC 3レポートは請求により入手でき、検証済みホストは規制対象外のワークロード向けで、HIPAA準拠は現時点では利用できません（2026年12月23日に読み取り）。
+- **再起動と削除：** [インスタンスのドキュメント](https://docs.vast.ai/documentation/instances/managing-instances)によると、再起動が30秒を超えてスケジューリングのままの場合は、別のユーザーがGPUを借りた可能性が高く、期限切れのインスタンスは期限から48時間後に削除されることがあります（2026年12月23日に読み取り）。
+- **第三者の評価：** SemiAnalysisは、クラウド評価[ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)でVast.aiをBronze階層に分類し、直接のプロバイダーではなくGPUマーケットプレイスと説明しています（2026年12月付のページ。2026年12月23日に読み取り）。
+- Vast.aiのSOC 2 Type IIに関する記述は、同社の管理体制についてのものであり、個々のホストを保証するものではありません。これは法的・コンプライアンス上の助言ではありません。
+- **このレビューは、PromptQuorumが実機で検証したものではありません。** 2026年12月23日に読み取ったVast.aiの公式ページに基づいています。
+- **未確認：** GPUごとの時間単価、稼働率、速度。
+- **第三者の数値：** 価格のスナップショット（aliteq）とClusterMAXの階層（SemiAnalysis）は、各サイトの報告のまま引用しており、PromptQuorumは測定していません。
+- コンピュートは実際の使用量に対して秒単位で課金され、インスタンスを起動する前にクレジットの追加が必要です。ストレージはインスタンスがある間、停止中も課金されます（2026年12月23日に読み取り）。このページの価格は米ドルで記載しています。
+- Vast.aiは独立したSOC 2 Type II監査を完了済みであり、各ワークロードは非特権のDockerコンテナで動作すると述べています。一方、公式ドキュメントには個々のホストはセキュリティ対策が形式的でない場合があるとも書かれているため、Vast.aiは機微なデータ向けにSecure Cloudを位置づけています。ご自身のケースについて、DPAと認証を確認してください。
+- 課金ドキュメントによると、使用済みのクレジットは返金不可ですが、未使用のクレジットは通常、ウェブサイトのチャットでサポートに連絡すれば返金できます。課金FAQには、クレジットカードで支払った未使用クレジットは返金でき、暗号資産で購入したクレジットは返金されないとも記載されています。旧Coinbase Commerceのクレジットは返金できません。
+- Vast.aiのドキュメントのクイックスタートFAQには、最低入金額は5ドルで、クレジットカード、BitPay、Crypto.comで支払えると記載されています（2026年12月23日に読み取り）。インスタンスを起動する前にクレジットを追加する必要があります。
+- Vast.aiはGPUレンタルのマーケットプレイスで、自社ページにSOC 2 Type II監査、データ処理契約、返金ルールが記載されています（2026年12月23日に読み取り）。PromptQuorumは実機で検証しておらず、品質はホストによって異なります。公式の[vast.ai](https://vast.ai/)ドメインをご利用ください。[GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/)は2026年11月2日に、「VAST 
+- [ホスティングのドキュメント](https://docs.vast.ai/host/hosting-overview)によると、可能です。ホストは自分のマシンを出品し、セットアップとテストに責任を負い、Vast.aiはマシンを動かすためのサポートを提供しません。公開ドキュメント（2026年12月23日に読み取り）には収益の数値が記載されていないため、PromptQuorumは数値を示しません。
+- Vast.aiはGDPR対応のデータ処理契約を提供していますか？
+- Vast.aiは、Vast.ai Inc.が処理者、顧客が管理者となる[データ処理契約](https://vast.ai/data-processing-agreement)（英語）を公開しており、十分性認定などが適用されない場合にEU標準契約条項を組み込んでいます（2026年12月23日に読み取り）。PromptQuorumは、個々のホストを対象とする記述を見つけていません。これは法的助言ではありません。データ保護担当者に確認してもらってください。
+- Vast.aiは、オンデマンド、中断可能、リザーブドの料金、Secure Cloud階層、検証済みホストを備えた、秒単位のGPUレンタルマーケットプレイスです。独立したSOC 2 Type II監査の完了を述べる一方、個々のホストはセキュリティ対策が形式的でない場合があるとドキュメントに記載しています。PromptQuorumの評価：総合7.6/10。Vast.aiの公式ページ（2026年12月23日に読み取り）に基づくもので、実機テストではありません。
+- Vast.ai 是一个 GPU 市场：独立主机方和经审核的数据中心挂出机器，你按秒租用。本评测是我们[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)总览中的一篇，涵盖市场的运作方式、Vast.ai 自己对价格、主机层级和数据处理的说明，以及低廉的市场价格与参差不齐的主机质量之间的取舍。下文的每个价格和安全声明都来自 Vast.ai 自己的页面（读取于 2026年12月23日）；无法核实的数字，页面中会明确说明。
+- **Vast.ai 是按秒计费的 GPU 租用市场，价格取决于你选择的主机，适合对成本敏感、能容忍中断的工作。据 Vast.ai 称，主机方在技术上可以访问其机器上的文件，因此请勿把敏感数据放在非 Secure Cloud 的主机上。** → [查看 Vast.ai GPU 价格](https://vast.ai/pricing)
+- 适合：用于实验、批处理任务和微调，前提是中断可以接受且数据不敏感。Vast.ai 是一个市场，价格和质量因主机而异，其官方文档也说个别主机的安全措施可能不够正式。计费按秒，提供按需、可中断和预留选项（读取于 2026年12月23日）。对于受监管或机密数据，请使用其 Secure Cloud 层级或改用其他服务商。
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计（报告需签署保密协议后提供）
+- Vast.ai 是按秒计费的 GPU 市场；它声明“No minimum hours, no rounding up”（无最低小时数，不向上取整）（读取于 2026年12月23日）
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计；报告需签署保密协议后提供
+- 快速入门 FAQ 给出的最低充值金额为 $5（读取于 2026年12月23日）
+- 据实例文档，主机方在技术上可以访问其机器上的文件；敏感数据请使用 Secure Cloud
+- **其他产品：** Vast.ai 首页还列出 Clusters（多节点，含 InfiniBand）、Serverless（自动扩缩，仅按计算时间付费）和 Hosting（读取于 2026年12月23日）。
+- **按实际用量按秒计费，任何实例启动之前都必须先充值。** 读取于 2026年12月23日。各 GPU 的每小时费率是市场实时数值，因主机而异，本评测未核实，因此这里仅引用带日期的第三方单卡价格。
+- $0.14/小时和 $0.50/小时是 Vast.ai 在[其 CLI 页面](https://vast.ai/developers/cli)上宣传的“起”价（读取于 2026年12月23日），并非某款具体 GPU 的价格。
+- 快速入门 FAQ 给出的最低充值金额为 $5（[快速入门](https://docs.vast.ai/documentation/get-started/quickstart)，读取于 2026年12月23日）。
+- 带宽按字节以 $/TB 计费，因机器而异；据[计费文档](https://docs.vast.ai/documentation/reference/billing)，无论实例处于何种状态都会计费。把鼠标悬停在报价上可看到存储和带宽的明细（读取于 2026年12月23日）。
+- 第三方快照，不是 PromptQuorum 的测量：[aliteq](https://aliteq.com/vast-ai-review) 在 2026 年 12 月 18 日的每小时数据中报告，RTX 4090 的典型按需报价为 $0.45/小时，可中断中位价为 $0.39/小时（读取于 2026年12月23日）。实时报价因主机而异。
+- **Vast.ai 是一个市场，因此运行硬件的一方取决于你选择的报价。** 以下说明来自 Vast.ai 自己的页面，读取于 2026年12月23日。
+- 独立的 SOC 2 Type II 审计；报告需签 NDA
+- **主机在技术上可以访问其机器上的文件：**[实例管理文档](https://docs.vast.ai/documentation/instances/managing-instances)这样说明，并建议敏感数据使用经审核的数据中心并加密（读取于 2026年12月23日）。对于机密数据，应把非 Secure Cloud 的主机视为不可信。
+- **合规的边界：**据[合规页面](https://vast.ai/compliance)，Vast.ai 已完成独立的 SOC 2 Type II 审计（报告需签署保密协议），可按要求提供 SOC 3 报告，已验证主机面向非受监管工作负载，并称 HIPAA 合规目前不可用（读取于 2026年12月23日）。
+- **重启与删除：**据[实例文档](https://docs.vast.ai/documentation/instances/managing-instances)，重启在调度状态卡住超过 30 秒，很可能是 GPU 已被其他用户租走；已过期的实例可能在过期 48 小时后被删除（读取于 2026年12月23日）。
+- **第三方评价：**SemiAnalysis 在其云评级 [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) 中将 Vast.ai 列入 Bronze 层级，并称其为 GPU 市场而非直接服务商（页面标注 2026 年 12 月，读取于 2026年12月23日）。
+- Vast.ai 的 SOC 2 Type II 声明涉及公司自身的控制措施，并不保证任何单个主机的情况。这不是法律或合规建议。
+- 声明已完成独立的 SOC 2 Type II 审计
+- **本评测未经 PromptQuorum 实机测试。** 内容基于 Vast.ai 自己的页面，读取于 2026年12月23日。
+- **未核实：** 各 GPU 的每小时价格、正常运行时间和速度。
+- **第三方数据：** 价格快照（aliteq）和 ClusterMAX 层级（SemiAnalysis）按这些网站的报告引用，PromptQuorum 未对其进行测量。
+- 计算按实际用量按秒计费，启动任何实例前都必须先充值。存储在实例存在期间计费，即使已停止（读取于 2026年12月23日）。
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计，并称每个工作负载都运行在无特权的 Docker 容器中。其官方文档同时也说个别主机的安全措施可能不够正式。Vast.ai 将 Secure Cloud 定位于敏感数据；请根据自身情况确认其 DPA 和认证。
+- 据计费文档，已花费的额度不可退款，而未花费的额度通常可通过网站聊天联系客服退款。计费 FAQ 还说明，以信用卡支付的未花费额度可以退款，用加密货币购买的额度不退款。旧版 Coinbase Commerce 额度无法退款。
+- Vast.ai 文档中的快速入门 FAQ 给出的最低充值金额为 $5，可用信用卡、BitPay 或 Crypto.com 支付（读取于 2026年12月23日）。启动任何实例前都必须先充值。
+- Vast.ai 是 GPU 租用市场，其自身页面记载了 SOC 2 Type II 审计、数据处理协议和退款规则（读取于 2026年12月23日）。PromptQuorum 未对其进行实机测试，质量因主机而异。请使用官方域名 [vast.ai](https://vast.ai/)：[GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/) 于 2026 年 11 月 2 日报道了南非一项名为“VAST AI”的投资计划，PromptQuo
+- 据[托管文档](https://docs.vast.ai/host/hosting-overview)，可以：主机方自行挂出机器，并负责配置和测试，Vast.ai 不提供让机器正常运行的支持。所读取的公开文档（2026年12月23日）没有给出收益数字，因此 PromptQuorum 不引用任何收益数字。
+- Vast.ai 提供符合 GDPR 的数据处理协议吗？
+- Vast.ai 公布了一份[数据处理协议](https://vast.ai/data-processing-agreement)（英文），其中 Vast.ai Inc. 为处理者、客户为控制者，并在没有充分性认定的情况下纳入欧盟标准合同条款（读取于 2026年12月23日）。PromptQuorum 未在其中找到涵盖单个主机的说明。这不是法律建议；请让你的数据保护负责人审阅。
+- Vast.ai 是按秒计费的 GPU 租用市场，提供按需、可中断和预留定价，以及 Secure Cloud 层级和已验证主机。它声明已完成独立的 SOC 2 Type II 审计，而其文档也指出个别主机的安全措施可能不够正式。PromptQuorum 评估：综合 7.6/10，依据 Vast.ai 自己的页面（读取于 2026年12月23日），并非实机测试。
+- Vast.ai는 GPU 마켓플레이스입니다. 독립 호스트와 검증된 데이터 센터가 머신을 등록하고, 사용자는 이를 초 단위로 대여합니다. 이 리뷰는 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) 개요에 포함된 항목 중 하나로, 마켓플레이스의 작동 방식, Vast.ai가 가격·호스트 등급·데이터 처리에 대해 직접 문서화한 내용, 그리고 낮은 마켓플레이스 가격과 고르지 않은 호스트 품질 사이의 절충점을 다룹니다. 아래의 모든 가격과 보안 관련 설명은 Vast.ai의 공
+- Vast.ai 후기가 궁금하다면: 직접 사용기가 아닌 문서 기반 리뷰입니다. 초 단위 가격, 최소 충전 $5, 호스트 보안, 환불 규정을 정리했습니다.
+- **Vast.ai는 선택한 호스트에 따라 가격이 달라지는 초 단위 GPU 대여 마켓플레이스로, 비용에 민감하고 중단을 감수할 수 있는 작업에 적합합니다. Vast.ai에 따르면 호스트는 자기 머신의 파일에 기술적으로 접근할 수 있으므로, Secure Cloud가 아닌 호스트에는 민감한 데이터를 두지 마십시오.** → [Vast.ai GPU 가격 확인](https://vast.ai/pricing)
+- 중단이 허용되고 데이터가 민감하지 않은 실험, 배치 작업, 파인튜닝에는 적합합니다. Vast.ai는 마켓플레이스이므로 가격과 품질이 호스트마다 다르며, 자체 문서도 개별 호스트는 공식적인 보안 조치가 덜 갖춰져 있을 수 있다고 밝힙니다. 과금은 초 단위이며 온디맨드, 인터럽터블, 예약 옵션이 있습니다(2026년 12월 23일 읽음). 규제 대상이거나 기밀인 데이터에는 Secure Cloud 등급이나 다른 제공업체를 사용하십시오.
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했다고 밝힘(보고서는 NDA 하에 제공)
+- SOC 2 Type II 주장, 호스트는 등급별로 다름
+- Vast.ai는 초 단위로 과금하는 GPU 마켓플레이스이며, "No minimum hours, no rounding up" (최소 이용 시간 없음, 올림 없음)이라고 밝힙니다(2026년 12월 23일 읽음)
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했다고 밝히며, 보고서는 NDA 하에 제공됩니다
+- 빠른 시작 FAQ는 최소 충전액을 $5로 밝힙니다(2026년 12월 23일 읽음)
+- 인스턴스 문서에 따르면 호스트는 자기 머신의 파일에 기술적으로 접근할 수 있으므로, 민감한 데이터에는 Secure Cloud를 사용하십시오
+- **다른 제품:** Vast.ai 홈페이지에는 Clusters(InfiniBand 기반 멀티 노드), Serverless(자동 확장, 컴퓨팅 시간만 과금), Hosting도 소개되어 있습니다(2026년 12월 23일 읽음).
+- **과금은 실제 사용량에 대해 초 단위로 이루어지며, 인스턴스를 시작하기 전에 크레딧을 먼저 충전해야 합니다.** 2026년 12월 23일에 읽었습니다. GPU별 시간당 요금은 호스트에 따라 변하는 실시간 마켓플레이스 값이며 이 리뷰에서 확인하지 않았으므로 GPU별 수치는 날짜를 밝힌 제3자 수치만 기재했습니다.
+- $0.14/hr와 $0.50/hr는 특정 GPU의 가격이 아니라 [Vast.ai CLI 페이지](https://vast.ai/developers/cli)(2026년 12월 23일 읽음)에 안내된 부터 최저가입니다.
+- 빠른 시작 FAQ는 최소 충전액을 $5로 밝힙니다([빠른 시작](https://docs.vast.ai/documentation/get-started/quickstart), 2026년 12월 23일 읽음).
+- 대역폭은 TB당 달러로 바이트 단위 과금되며 머신마다 다릅니다. [과금 문서](https://docs.vast.ai/documentation/reference/billing)에 따르면 인스턴스 상태와 관계없이 부과됩니다. 오퍼 가격에 마우스를 올리면 스토리지와 대역폭 내역이 표시됩니다(2026년 12월 23일 읽음).
+- 제3자 스냅샷이며 PromptQuorum의 측정이 아닙니다. [aliteq](https://aliteq.com/vast-ai-review)는 2026년 12월 18일 시간별 피드에서 RTX 4090의 일반적인 온디맨드 오퍼를 $0.45/hr, 인터럽터블 중앙값을 $0.39/hr로 보고했습니다(2026년 12월 23일 읽음). 실시간 오퍼는 호스트마다 다릅니다.
+- 한국어 velog 가이드([velog](https://velog.io/@dlsdud9098/vast.ai-%EC%82%AC%EC%9A%A9%EB%B2%95), 2025년 7월 6일자)는 SSD 저장과 데이터 전송에 추가 요금이 붙으니 다운로드 비용에 주의하고 사용 후 인스턴스를 삭제하라고 안내합니다. 다른 velog 글([velog](https://velog.io/@zxxzx1515/Vast.ai-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95), 2023년 5월 10일자)은 Stop과 Destroy의 차이를 설
+- **Vast.ai는 마켓플레이스이므로 하드웨어를 운영하는 주체는 선택한 오퍼에 따라 달라집니다.** 아래 설명은 2026년 12월 23일에 읽은 Vast.ai 자체 페이지에서 가져왔습니다.
+- 독립 SOC 2 Type II 감사, 보고서는 NDA 하에 제공
+- **호스트는 자기 머신의 파일에 기술적으로 접근할 수 있습니다:** [인스턴스 관리 문서](https://docs.vast.ai/documentation/instances/managing-instances)가 이를 밝히며, 민감한 데이터에는 검증된 데이터 센터와 암호화를 권합니다(2026년 12월 23일 읽음). 기밀 데이터라면 Secure Cloud가 아닌 호스트는 신뢰할 수 없는 것으로 취급하십시오.
+- **규정 준수의 한계:** [규정 준수 페이지](https://vast.ai/compliance)에 따르면 Vast.ai는 독립 SOC 2 Type II 감사를 완료했고(보고서는 NDA 하에 제공), 요청 시 SOC 3 보고서를 제공하며, 검증 호스트는 비규제 워크로드용이고, HIPAA 준수는 현재 제공되지 않는다고 밝힙니다(2026년 12월 23일 읽음).
+- **재시작과 삭제:** [인스턴스 문서](https://docs.vast.ai/documentation/instances/managing-instances)에 따르면 재시작이 30초 넘게 스케줄링 상태에 머물면 다른 사용자가 GPU를 빌렸을 가능성이 높고, 만료된 인스턴스는 만료 48시간 후 삭제될 수 있습니다(2026년 12월 23일 읽음).
+- **제3자 평가:** SemiAnalysis는 클라우드 평가 [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)에서 Vast.ai를 Bronze 등급에 올리고 직접 제공자가 아닌 GPU 마켓플레이스로 설명합니다(2026년 12월자 페이지, 2026년 12월 23일 읽음).
+- Vast.ai의 SOC 2 Type II 설명은 회사의 통제에 관한 것이며 개별 호스트에 대한 보증이 아닙니다. 이는 법률 또는 규정 준수 자문이 아닙니다.
+- **이 리뷰는 PromptQuorum이 직접 테스트한 것이 아닙니다.** 2026년 12월 23일에 읽은 Vast.ai의 공식 페이지를 근거로 작성했습니다.
+- **확인하지 못한 항목:** GPU별 시간당 가격, 가동률과 속도.
+- **제3자 수치:** 가격 스냅샷(aliteq)과 ClusterMAX 등급(SemiAnalysis)은 각 사이트가 보고한 대로 인용했으며 PromptQuorum이 측정한 것이 아닙니다.
+- 컴퓨팅은 실제 사용량에 대해 초 단위로 과금되며, 인스턴스를 시작하기 전에 크레딧을 충전해야 합니다. 스토리지는 인스턴스가 존재하는 동안 중지된 상태에서도 과금됩니다(2026년 12월 23일 읽음).
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했으며 각 워크로드가 권한 없는 Docker 컨테이너에서 실행된다고 밝힙니다. 자체 문서는 개별 호스트가 공식적인 보안 조치가 덜 갖춰져 있을 수 있다고도 밝힙니다. Vast.ai는 Secure Cloud를 민감한 데이터용으로 내세우고 있으니, 본인의 경우에 해당하는 DPA와 인증을 확인하십시오.
+- 과금 문서에 따르면 사용한 크레딧은 환불되지 않으며, 사용하지 않은 크레딧은 보통 웹사이트 채팅으로 지원팀에 문의해 환불받을 수 있습니다. 과금 FAQ는 신용카드로 결제한 미사용 크레딧은 환불할 수 있고 암호화폐로 구매한 크레딧은 환불되지 않는다고도 밝힙니다. 예전 Coinbase Commerce 크레딧은 환불할 수 없습니다.
+- Vast.ai 문서의 빠른 시작 FAQ는 최소 충전액을 $5로 밝히며, 신용카드, BitPay, Crypto.com으로 결제할 수 있다고 안내합니다(2026년 12월 23일 읽음). 인스턴스를 시작하기 전에 크레딧을 충전해야 합니다.
+- Vast.ai는 GPU 대여 마켓플레이스로, 자체 페이지에 SOC 2 Type II 감사, 데이터 처리 계약, 환불 규정이 명시되어 있습니다(2026년 12월 23일 읽음). PromptQuorum은 직접 테스트하지 않았으며 품질은 호스트마다 다릅니다. 공식 도메인 [vast.ai](https://vast.ai/)를 이용하십시오. [GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/)은 2026
+- Vast.ai에서 내 GPU를 빌려줄 수 있습니까?
+- [호스팅 문서](https://docs.vast.ai/host/hosting-overview)에 따르면 가능합니다. 호스트는 자기 머신을 등록하고 설정과 테스트를 직접 책임지며, Vast.ai는 머신을 작동시키기 위한 지원을 제공하지 않습니다. 공개 문서(2026년 12월 23일 읽음)에는 수익 수치가 없으므로 PromptQuorum도 수치를 제시하지 않습니다.
+- Vast.ai는 GDPR 데이터 처리 계약을 제공합니까?
+- Vast.ai는 Vast.ai Inc.가 처리자, 고객이 관리자인 [데이터 처리 계약](https://vast.ai/data-processing-agreement)(영문)을 공개하며, 적정성 결정이 적용되지 않는 경우 EU 표준계약조항을 포함합니다(2026년 12월 23일 읽음). PromptQuorum은 개별 호스트를 대상으로 하는 내용을 찾지 못했습니다. 법률 자문이 아니므로 개인정보 보호 담당자의 검토를 받으십시오.
+- Vast.ai는 온디맨드, 인터럽터블, 예약 가격과 Secure Cloud 등급, 검증 호스트를 갖춘 초 단위 GPU 대여 마켓플레이스입니다. 독립 SOC 2 Type II 감사를 밝히는 한편, 문서에서는 개별 호스트의 보안 조치가 덜 공식적일 수 있다고 설명합니다. PromptQuorum 평가: 직접 테스트가 아닌 2026년 12월 23일에 읽은 Vast.ai 자체 페이지를 근거로 종합 7.6/10점입니다.
+- A Vast.ai é um marketplace de GPUs: hosts independentes e data centers selecionados listam máquinas, e você as aluga por segundo. Esta análise é uma das entradas do nosso panorama dos [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) e cobre como o marketplace funci
+- **A Vast.ai é um marketplace de GPUs por segundo, cujo preço varia por host. Segundo a Vast.ai, hosts podem acessar os arquivos de suas máquinas; não coloque dados sensíveis fora do Secure Cloud.** → [Ver preços da Vast.ai](https://vast.ai/pricing)
+- Sim, para experimentos, jobs em lote e fine-tuning em que uma interrupção é aceitável e os dados não são sensíveis. A Vast.ai é um marketplace, então preços e qualidade variam conforme o host, e a própria documentação diz que hosts individuais podem ter medidas de segurança menos formais. A cobrança
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente (relatório sob NDA)
+- Declaração de SOC 2 Type II; hosts variam por nível
+- A Vast.ai é um marketplace de GPUs cobrado por segundo; declara "No minimum hours, no rounding up" (Sem horas mínimas, sem arredondamento para cima) (lido em 23 de dezembro de 2026)
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente; o relatório está disponível sob NDA
+- O FAQ de início rápido informa um depósito mínimo de US$ 5 (lido em 23 de dezembro de 2026)
+- Segundo os docs de instâncias, os hosts podem acessar tecnicamente os arquivos de suas máquinas; use o Secure Cloud para dados sensíveis
+- **Outros produtos:** a página inicial da Vast.ai também lista Clusters (multinó, com InfiniBand), Serverless (escalonamento automático, paga-se só o tempo de computação) e Hosting (lido em 23 de dezembro de 2026).
+- **A cobrança é por segundo de uso real, e os créditos precisam ser adicionados antes de qualquer instância iniciar.** Lido em 23 de dezembro de 2026. As tarifas por hora de cada GPU são valores ao vivo do marketplace, mudam por host e não foram verificadas nesta análise, então os únicos valores por 
+- A partir de US$ 0,14/h spot e US$ 0,50/h sob demanda (CLI)
+- US$ 5 (FAQ de início rápido)
+- Os valores de US$ 0,14/h e US$ 0,50/h são os pisos "a partir de" anunciados pela Vast.ai em [sua página da CLI](https://vast.ai/developers/cli) (lida em 23 de dezembro de 2026), e não o preço de uma GPU específica.
+- O FAQ de início rápido informa um depósito mínimo de US$ 5 ([início rápido](https://docs.vast.ai/documentation/get-started/quickstart), lido em 23 de dezembro de 2026).
+- A banda é cobrada por byte em US$/TB e varia por máquina; segundo os [docs de cobrança](https://docs.vast.ai/documentation/reference/billing), é cobrada independentemente do estado da instância. Passar o cursor sobre o preço de uma oferta mostra o detalhamento de armazenamento e banda (lido em 23 de
+- Retrato de terceiros, não uma medição do PromptQuorum: a [aliteq](https://aliteq.com/vast-ai-review) informou, no feed por hora de 18 de dezembro de 2026, uma oferta sob demanda típica de RTX 4090 a US$ 0,45/h e uma mediana interruptível de US$ 0,39/h (lido em 23 de dezembro de 2026). As ofertas ao 
+- **A Vast.ai é um marketplace, então quem opera o hardware depende da oferta que você escolher.** As declarações abaixo vêm das páginas da própria Vast.ai, lidas em 23 de dezembro de 2026.
+- Auditoria SOC 2 Type II independente; relatório sob NDA
+- Não disponível atualmente
+- Acesso dos hosts a arquivos
+- Hosts podem acessar tecnicamente os arquivos
+- **Hosts podem acessar tecnicamente os arquivos de suas máquinas:** é o que dizem os [docs de gerenciamento de instâncias](https://docs.vast.ai/documentation/instances/managing-instances), que recomendam data centers verificados e criptografia para dados sensíveis (lido em 23 de dezembro de 2026). Tr
+- **Limites de conformidade:** segundo a [página de conformidade](https://vast.ai/compliance), a Vast.ai concluiu uma auditoria SOC 2 Type II independente (relatório sob NDA), oferece um relatório SOC 3 sob solicitação, destina hosts verificados a cargas não regulamentadas e afirma que a conformidade 
+- **Reinício e exclusão:** segundo os [docs de instâncias](https://docs.vast.ai/documentation/instances/managing-instances), um reinício preso em agendamento por mais de 30 segundos provavelmente indica que outro usuário alugou a GPU, e instâncias expiradas podem ser excluídas 48 horas após a expiraçã
+- **Avaliação independente:** a SemiAnalysis coloca a Vast.ai no nível Bronze das suas avaliações de nuvem [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) e a descreve como um marketplace de GPUs, não um provedor direto (página de dezembro de 2026, lida em 23 de dezembro de 2026).
+- A declaração de SOC 2 Type II da Vast.ai diz respeito aos controles da empresa, e não é uma garantia sobre nenhum host individual. Isto não é aconselhamento jurídico nem de conformidade.
+- Auditoria SOC 2 Type II declarada
+- **Esta análise não foi testada na prática pelo PromptQuorum.** Ela se baseia nas próprias páginas da Vast.ai, lidas em 23 de dezembro de 2026.
+- **Não verificado:** tarifas por hora de cada GPU, tempo de atividade e velocidade.
+- **Números de terceiros:** o retrato de preços (aliteq) e o nível ClusterMAX (SemiAnalysis) são citados como esses sites os relatam; o PromptQuorum não os mediu.
+- A computação é cobrada por segundo de uso real e os créditos precisam ser adicionados antes de iniciar qualquer instância. O armazenamento é cobrado enquanto a instância existir, mesmo parada (lido em 23 de dezembro de 2026).
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente e que cada carga roda em um contêiner Docker sem privilégios. Sua própria documentação também diz que hosts individuais podem ter medidas de segurança menos formais. A Vast.ai posiciona o Secure Cloud para dados sensíveis; conf
+- Segundo a documentação de cobrança, créditos gastos não são reembolsáveis, enquanto créditos não gastos geralmente podem ser reembolsados entrando em contato com o suporte pelo chat do site. O FAQ de cobrança acrescenta que créditos não gastos pagos com cartão de crédito podem ser reembolsados, enqu
+- O FAQ de início rápido da documentação da Vast.ai informa um depósito mínimo de US$ 5, pago com cartão de crédito, BitPay ou Crypto.com (lido em 23 de dezembro de 2026). Os créditos devem ser adicionados antes de iniciar qualquer instância.
+- A Vast.ai é um marketplace de aluguel de GPUs cujas próprias páginas documentam uma auditoria SOC 2 Type II, um acordo de processamento de dados e regras de reembolso (lidas em 23 de dezembro de 2026). O PromptQuorum não a testou na prática, e a qualidade varia por host. Use o domínio oficial [vast.
+- Posso alugar minha própria GPU na Vast.ai?
+- Segundo os [docs de hospedagem](https://docs.vast.ai/host/hosting-overview), sim: os hosts listam suas próprias máquinas e são responsáveis pela configuração e pelos testes, e a Vast.ai não oferece suporte para colocar uma máquina em funcionamento. Os docs públicos (lidos em 23 de dezembro de 2026) 
+- A Vast.ai oferece um acordo de processamento de dados (DPA)?
+- A Vast.ai publica um [acordo de processamento de dados](https://vast.ai/data-processing-agreement) em inglês, em que a Vast.ai Inc. atua como operadora e o cliente como controlador; ele incorpora as cláusulas contratuais padrão da UE quando nenhuma decisão de adequação se aplica (lido em 23 de dezem
+- A Vast.ai é um marketplace de aluguel de GPUs cobrado por segundo, com preços sob demanda, interruptível e reservado, um nível Secure Cloud e hosts verificados. Declara ter concluído uma auditoria SOC 2 Type II independente, enquanto sua documentação observa que hosts individuais podem ter medidas d
+- Vast.ai سوق لتأجير وحدات GPU: يعرض مضيفون مستقلون ومراكز بيانات موثوقة أجهزتهم، وتستأجرها بالثانية. هذه المراجعة إحدى المواد ضمن نظرتنا العامة إلى [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، وتشرح كيف يعمل السوق، وما توثّقه Vast.ai نفسها عن الأسعار ومستويات المضيفين والت
+- **Vast.ai سوق لتأجير GPU بالثانية يعتمد سعره على المضيف الذي تختاره، ويناسب الأعمال الحساسة للتكلفة والتي تتحمل الانقطاع. تذكر Vast.ai أن المضيفين يستطيعون تقنيًا الوصول إلى ملفات أجهزتهم، فلا تضع بيانات حساسة على مضيف خارج Secure Cloud.** → [تحقق من أسعار GPU في Vast.ai](https://vast.ai/pricing)
+- نعم للتجارب والمهام الدفعية والضبط الدقيق حيث يكون الانقطاع مقبولًا والبيانات غير حساسة. Vast.ai سوق، لذا تختلف الأسعار والجودة بحسب المضيف، وتذكر وثائقها نفسها أن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. الفوترة بالثانية مع خيارات عند الطلب وقابلة للمقاطعة ومحجوزة (قُرئ في 23 ديسمبر
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا (التقرير متاح بموجب اتفاقية سرية)
+- ادعاء SOC 2 Type II؛ والمضيفون يختلفون بحسب المستوى
+- Vast.ai سوق GPU بفوترة بالثانية؛ وتذكر «No minimum hours, no rounding up» (قُرئ في 23 ديسمبر 2026)
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا؛ والتقرير متاح بموجب اتفاقية سرية
+- تذكر أسئلة البدء السريع حدًا أدنى للإيداع قدره $5 (قُرئت في 23 ديسمبر 2026)
+- بحسب وثائق النسخ، يستطيع المضيفون تقنيًا الوصول إلى ملفات أجهزتهم؛ فاستخدم Secure Cloud للبيانات الحساسة
+- **منتجات أخرى:** تُدرج الصفحة الرئيسية لـ Vast.ai أيضًا Clusters (متعددة العقد مع InfiniBand) وServerless (توسع تلقائي ودفع مقابل وقت الحوسبة فقط) وHosting (قُرئت في 23 ديسمبر 2026).
+- **الفوترة بالثانية عن الاستخدام الفعلي، ويجب إضافة رصيد قبل بدء أي نسخة.** قُرئ في 23 ديسمبر 2026. أسعار الساعة لكل GPU قيم حية في السوق تتغير بحسب المضيف ولم يُتحقق منها في هذه المراجعة، لذا فإن أرقام GPU الوحيدة هنا مصدرها طرف ثالث ومؤرخة.
+- رقما $0.14/ساعة و$0.50/ساعة هما الحدان الأدنيان المعلنان «من» لدى Vast.ai في [صفحة CLI الخاصة بها](https://vast.ai/developers/cli) (قُرئ في 23 ديسمبر 2026)، وليسا سعر وحدة GPU بعينها.
+- تذكر أسئلة البدء السريع حدًا أدنى للإيداع قدره $5 ([البدء السريع](https://docs.vast.ai/documentation/get-started/quickstart)، قُرئت في 23 ديسمبر 2026).
+- يُفوتر النطاق الترددي لكل بايت بالدولار لكل TB ويختلف بحسب الجهاز؛ وبحسب [وثائق الفوترة](https://docs.vast.ai/documentation/reference/billing) يُحتسب بغض النظر عن حالة النسخة. وعند تمرير المؤشر فوق سعر العرض يظهر تفصيل التخزين والنطاق الترددي (قُرئت في 23 ديسمبر 2026).
+- لقطة من طرف ثالث، وليست قياسًا من PromptQuorum: أوردت [aliteq](https://aliteq.com/vast-ai-review) في تغذيتها الساعية بتاريخ 18 ديسمبر 2026 عرضًا نموذجيًا عند الطلب لـ RTX 4090 بسعر $0.45/ساعة ووسيطًا للقابل للمقاطعة بسعر $0.39/ساعة (قُرئت في 23 ديسمبر 2026). وتختلف العروض الحية بحسب المضيف.
+- **Vast.ai سوق، لذا فإن الجهة التي تشغّل العتاد تعتمد على العرض الذي تختاره.** البيانات أدناه من صفحات Vast.ai نفسها، وقُرئت في 23 ديسمبر 2026.
+- تدقيق SOC 2 Type II مستقل؛ التقرير بموجب NDA
+- يستطيع المضيفون تقنيًا الوصول إلى الملفات
+- **يستطيع المضيفون تقنيًا الوصول إلى ملفات أجهزتهم:** تذكر ذلك [وثائق إدارة النسخ](https://docs.vast.ai/documentation/instances/managing-instances) وتنصح بمراكز بيانات موثوقة وبالتشفير للبيانات الحساسة (قُرئت في 23 ديسمبر 2026). عامل المضيفين خارج Secure Cloud على أنهم غير موثوقين للبيانات السرية.
+- **حدود الامتثال:** بحسب [صفحة الامتثال](https://vast.ai/compliance)، أتمّت Vast.ai تدقيق SOC 2 Type II مستقلًا (التقرير بموجب اتفاقية سرية)، وتتيح تقرير SOC 3 عند الطلب، وتخصص المضيفين الموثقين للأعمال غير المنظَّمة، وتذكر أن الامتثال لـ HIPAA غير متاح حاليًا (قُرئت في 23 ديسمبر 2026).
+- **إعادة التشغيل والحذف:** بحسب [وثائق النسخ](https://docs.vast.ai/documentation/instances/managing-instances)، إذا بقيت إعادة التشغيل في حالة الجدولة أكثر من 30 ثانية فالأرجح أن مستخدمًا آخر استأجر GPU، وقد تُحذف النسخ المنتهية بعد 48 ساعة من انتهائها (قُرئت في 23 ديسمبر 2026).
+- **رأي مستقل:** تدرج SemiAnalysis Vast.ai في فئة Bronze ضمن تقييمات السحابة [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) وتصفها بأنها سوق GPU لا مزوّد مباشر (صفحة بتاريخ ديسمبر 2026، قُرئت في 23 ديسمبر 2026).
+- بيان SOC 2 Type II لدى Vast.ai يخص ضوابط الشركة، وليس ضمانًا بشأن أي مضيف بعينه. وهذا ليس استشارة قانونية أو استشارة امتثال.
+- تدقيق SOC 2 Type II المعلن
+- **لم تُختبر هذه المراجعة عمليًا من PromptQuorum.** هي مبنية على صفحات Vast.ai نفسها، التي قُرئت في 23 ديسمبر 2026.
+- **لم يُتحقق منه:** أسعار الساعة لكل GPU، وزمن التشغيل، والسرعة.
+- **أرقام الأطراف الثالثة:** لقطة الأسعار (aliteq) وفئة ClusterMAX (SemiAnalysis) مقتبسة كما أوردها هذان الموقعان؛ ولم تقسها PromptQuorum.
+- تُفوتر الحوسبة بالثانية عن الاستخدام الفعلي، ويجب إضافة رصيد قبل بدء أي نسخة. ويُفوتر التخزين ما دامت النسخة موجودة، حتى عند إيقافها (قُرئ في 23 ديسمبر 2026).
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا وأن كل حمل يعمل في حاوية Docker غير مميزة الصلاحيات. وتقول وثائقها أيضًا إن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. وتضع Vast.ai مستوى Secure Cloud للبيانات الحساسة؛ فتأكد من اتفاقية معالجة البيانات (DPA) والشهادات في حالتك.
+- بحسب وثائق الفوترة، الرصيد المُنفَق غير قابل للاسترداد، بينما يمكن عادةً استرداد الرصيد غير المُنفَق بالتواصل مع الدعم عبر دردشة الموقع. وتضيف أسئلة الفوترة أن الرصيد غير المُنفَق المدفوع ببطاقة ائتمان يمكن استرداده، وأن الرصيد المشترى بعملات مشفرة لا يُسترد. ولا يمكن استرداد رصيد Coinbase Commerce 
+- تذكر أسئلة البدء السريع في وثائق Vast.ai حدًا أدنى للإيداع قدره $5، يمكن دفعه ببطاقة ائتمان أو BitPay أو Crypto.com (قُرئت في 23 ديسمبر 2026). ويجب إضافة رصيد قبل بدء أي نسخة.
+- Vast.ai سوق لتأجير GPU، وتوثّق صفحاتها نفسها تدقيق SOC 2 Type II واتفاقية معالجة بيانات وقواعد استرداد (قُرئت في 23 ديسمبر 2026). لم تختبرها PromptQuorum عمليًا، وتختلف الجودة بحسب المضيف. استخدم النطاق الرسمي [vast.ai](https://vast.ai/): فقد نشرت [GroundUp](https://groundup.org.za/article/vast-ai-i
+- هل يمكنني تأجير وحدة GPU الخاصة بي على Vast.ai؟
+- بحسب [وثائق الاستضافة](https://docs.vast.ai/host/hosting-overview)، نعم: يعرض المضيفون أجهزتهم الخاصة ويتحملون مسؤولية إعدادها واختبارها، ولا تقدم Vast.ai دعمًا لتشغيل جهاز لا يعمل. ولا تذكر الوثائق العامة (قُرئت في 23 ديسمبر 2026) أرقام أرباح، لذا لا تذكر PromptQuorum أي رقم.
+- هل تقدم Vast.ai اتفاقية معالجة بيانات متوافقة مع GDPR؟
+- تنشر Vast.ai [اتفاقية معالجة بيانات](https://vast.ai/data-processing-agreement) (بالإنجليزية) تعمل فيها Vast.ai Inc. معالِجًا ويكون العميل مسؤول التحكم، وتتضمن البنود التعاقدية النموذجية للاتحاد الأوروبي حين لا ينطبق قرار كفاية (قُرئت في 23 ديسمبر 2026). ولم تجد PromptQuorum فيها بيانًا يشمل المضيفي
+- Vast.ai سوق لتأجير GPU بالثانية بتسعير عند الطلب وقابل للمقاطعة ومحجوز، ومستوى Secure Cloud ومضيفين موثقين. تذكر إتمامها تدقيق SOC 2 Type II مستقلًا، بينما تشير وثائقها إلى أن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. تقييم PromptQuorum: 7.6/10 إجمالًا، بناءً على صفحات Vast.ai نفسها ا
+
+## 2026-12-23 (vs origin/main)
+- Vast.ai is a GPU marketplace: independent hosts and vetted datacenters list machines, and you rent them by the second. This review is one entry in our overview of the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), and it covers how the marketplace works, what Vast.ai itself d
+- Vast.ai review 2026: is it legit and safe? A documentation-based look at prices, the $5 minimum deposit, host security, SOC 2 audit and refund rules.
+- **Vast.ai is a per-second GPU rental marketplace whose price depends on the host you pick, which suits cost-sensitive work that tolerates interruptions. Vast.ai says hosts can technically access files on their machines, so keep sensitive data off non-Secure Cloud hosts.** → [Check Vast.ai GPU prices
+- Yes for experiments, batch jobs and fine-tuning where an interruption is acceptable and the data is not sensitive. Vast.ai is a marketplace, so prices and quality vary by host, and its own docs say individual hosts may have less formal security measures. Billing is per second with on-demand, interru
+- Vast.ai states it has completed an independent SOC 2 Type II examination (report under NDA)
+- SOC 2 Type II claim; hosts differ by tier
+- Vast.ai is a GPU marketplace billed per second; it states "No minimum hours, no rounding up" (read on 23 December 2026)
+- Vast.ai states it has completed an independent SOC 2 Type II examination; the report is available under NDA
+- The quickstart FAQ states a minimum deposit of $5 (read on 23 December 2026)
+- Per the instance docs, hosts can technically access files on their machines; use Secure Cloud for sensitive data
+- **Other products:** the Vast.ai home page also lists Clusters (multi-node, with InfiniBand), Serverless (autoscaling, pay only for compute time) and Hosting (read on 23 December 2026).
+- **Billing is per second for actual usage, and credits must be added before any instance starts.** Read on 23 December 2026. Per-GPU hourly rates are live marketplace values that change by host and were not verified in this review, so the only per-GPU figures here are third-party and dated.
+- The $0.14/hr and $0.50/hr figures are Vast.ai\'s advertised "from" floors on [its CLI page](https://vast.ai/developers/cli) (read on 23 December 2026), not the price of a specific GPU.
+- The quickstart FAQ states a minimum deposit of $5 ([quickstart](https://docs.vast.ai/documentation/get-started/quickstart), read on 23 December 2026).
+- Bandwidth is billed per byte in $/TB and varies by machine; the [billing docs](https://docs.vast.ai/documentation/reference/billing) say it is charged regardless of instance state. Hovering over an offer\'s price shows the storage and bandwidth breakdown (read on 23 December 2026).
+- Third-party snapshot, not a PromptQuorum measurement: [aliteq](https://aliteq.com/vast-ai-review) reported a typical on-demand RTX 4090 offer at $0.45/hr and an interruptible median of $0.39/hr in its hourly feed of 18 December 2026 (read on 23 December 2026). Live offers differ by host.
+- **Vast.ai is a marketplace, so the party running the hardware depends on the offer you choose.** Statements below are from Vast.ai\'s own pages, read on 23 December 2026.
+- Independent SOC 2 Type II examination; report under NDA
+- Hosts can technically access files on their machines
+- **Hosts can technically access files on their machines:** the [instance management docs](https://docs.vast.ai/documentation/instances/managing-instances) say so and advise verified datacenters and encryption for sensitive data (read on 23 December 2026). Treat hosts outside Secure Cloud as untrusted
+- **Compliance limits:** the [compliance page](https://vast.ai/compliance) says Vast.ai completed an independent SOC 2 Type II examination (report under NDA), offers a SOC 3 report on request, positions verified hosts for non-regulated workloads and states that HIPAA compliance is not currently availa
+- **Restarts and deletion:** the [instance docs](https://docs.vast.ai/documentation/instances/managing-instances) say a restart stuck in scheduling for more than 30 seconds likely means another user has rented the GPU, and that expired instances may be deleted 48 hours after expiration (read on 23 Dec
+- **Independent view:** SemiAnalysis lists Vast.ai in the Bronze tier of its [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) cloud ratings (page dated December 2026, read on 23 December 2026).
+- Vast.ai\'s SOC 2 Type II statement concerns the company\'s controls, not a guarantee about any individual host. This is not legal or compliance advice.
+- Stated SOC 2 Type II examination
+- **This review has not been hands-on tested by PromptQuorum.** It is built from Vast.ai\'s own pages, read on 23 December 2026.
+- **Not verified:** per-GPU hourly prices, uptime and speed.
+- **Third-party figures:** the price snapshot (aliteq) and the ClusterMAX tier (SemiAnalysis) are cited as reported by those sites; PromptQuorum did not measure them.
+- Compute is billed by the second for actual usage and credits must be added before starting any instance. Storage is billed while the instance exists, even when stopped (read on 23 December 2026).
+- Vast.ai states it has completed an independent SOC 2 Type II examination and that each workload runs in an unprivileged Docker container. Its own docs also say individual hosts may have less formal security measures. Vast.ai positions Secure Cloud for sensitive data; confirm its DPA and certificatio
+- Per the billing docs, spent credits are not refundable, while unspent credits can usually be refunded by contacting support through the website chat. The billing FAQ adds that unspent credits paid by credit card can be refunded, while credits bought with crypto are not refunded. Legacy Coinbase Comm
+- The quickstart FAQ in the Vast.ai docs states a minimum deposit of $5, payable by credit card, BitPay or Crypto.com (read on 23 December 2026). Credits must be added before any instance starts.
+- Vast.ai is a GPU rental marketplace whose own pages document a SOC 2 Type II examination, a data processing agreement and refund rules (read on 23 December 2026). PromptQuorum has not hands-on tested it, and quality differs by host. Use the official [vast.ai](https://vast.ai/) domain: [GroundUp](htt
+- Can I rent out my own GPU on Vast.ai?
+- According to the [hosting docs](https://docs.vast.ai/host/hosting-overview), yes: hosts list their own machines and are responsible for setup and testing, and Vast.ai does not offer support for getting a machine working. The public docs read on 23 December 2026 state no earnings figures, so PromptQu
+- Does Vast.ai offer a GDPR data processing agreement?
+- Vast.ai publishes a [data processing agreement](https://vast.ai/data-processing-agreement) in English in which Vast.ai Inc. acts as processor and the customer as controller, with the EU standard contractual clauses incorporated where no adequacy decision applies (read on 23 December 2026). PromptQuo
+- Vast.ai is a per-second GPU rental marketplace with on-demand, interruptible and reserved pricing, a Secure Cloud tier and verified hosts. It states an independent SOC 2 Type II examination, while its docs note that individual hosts may have less formal security measures. PromptQuorum assessment: 7.
+- Vast.ai ist ein GPU-Marktplatz: Unabhängige Hosts und geprüfte Rechenzentren listen Maschinen, die Sie sekundengenau mieten. Diese Rezension ist ein Eintrag in unserem Überblick über die [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers). Sie behandelt, wie der Marktplatz funk
+- **Vast.ai ist ein GPU-Mietmarktplatz mit Abrechnung pro Sekunde; der Preis hängt vom Host ab. Laut Vast.ai können Hosts technisch auf Dateien zugreifen; keine sensiblen Daten außerhalb der Secure Cloud.** → [Vast.ai-Preise ansehen](https://vast.ai/pricing)
+- Ja für Experimente, Batch-Jobs und Fine-Tuning, bei denen eine Unterbrechung akzeptabel ist und die Daten nicht sensibel sind. Vast.ai ist ein Marktplatz, daher variieren Preise und Qualität je nach Host, und die eigene Doku sagt, dass einzelne Hosts weniger formale Sicherheitsmaßnahmen haben können
+- Modell: Marktplatz aus Hosts und Rechenzentren, pro Sekunde gemietet
+- Vast.ai gibt an, eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen zu haben (Bericht unter NDA)
+- SOC-2-Type-II-Angabe; Hosts unterscheiden sich je Stufe
+- Vast.ai ist ein GPU-Marktplatz mit Abrechnung pro Sekunde; er nennt „No minimum hours, no rounding up“ (keine Mindeststunden, kein Aufrunden) (gelesen am 23. Dezember 2026)
+- Vast.ai gibt an, eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen zu haben; der Bericht ist unter NDA erhältlich
+- Die Quickstart-FAQ nennt eine Mindesteinzahlung von 5 $ (gelesen am 23. Dezember 2026)
+- Laut Instanz-Docs können Hosts technisch auf Dateien ihrer Maschinen zugreifen; nutzen Sie für sensible Daten die Secure Cloud
+- **Weitere Produkte:** Die Vast.ai-Startseite führt außerdem Clusters (Multi-Node, mit InfiniBand), Serverless (Autoskalierung, Abrechnung nur der Rechenzeit) und Hosting auf (gelesen am 23. Dezember 2026).
+- **Abgerechnet wird pro Sekunde für die tatsächliche Nutzung, und Guthaben muss aufgeladen werden, bevor eine Instanz startet.** Gelesen am 23. Dezember 2026. Stundenpreise pro GPU sind Live-Marktplatzwerte, die sich je Host ändern und in dieser Rezension nicht verifiziert wurden; daher sind die einz
+- Die Werte 0,14 $/Std. und 0,50 $/Std. sind die beworbenen „ab“-Untergrenzen von Vast.ai auf [seiner CLI-Seite](https://vast.ai/developers/cli) (gelesen am 23. Dezember 2026), nicht der Preis einer bestimmten GPU.
+- Die Quickstart-FAQ nennt eine Mindesteinzahlung von 5 $ ([Quickstart](https://docs.vast.ai/documentation/get-started/quickstart), gelesen am 23. Dezember 2026).
+- Bandbreite wird pro Byte in $/TB abgerechnet und variiert je Maschine; laut [Abrechnungsdoku](https://docs.vast.ai/documentation/reference/billing) fällt sie unabhängig vom Instanzstatus an. Der Mauszeiger über dem Angebotspreis zeigt die Aufschlüsselung von Speicher und Bandbreite (gelesen am 23. D
+- Momentaufnahme eines Dritten, keine Messung von PromptQuorum: [aliteq](https://aliteq.com/vast-ai-review) nannte in seinem Stundenfeed vom 18. Dezember 2026 ein typisches On-Demand-Angebot für eine RTX 4090 mit 0,45 $/Std. und einen unterbrechbaren Median von 0,39 $/Std. (gelesen am 23. Dezember 202
+- **Vast.ai ist ein Marktplatz, daher hängt es vom gewählten Angebot ab, wer die Hardware betreibt.** Die Angaben unten stammen von Vast.ai-eigenen Seiten, gelesen am 23. Dezember 2026.
+- Unabhängige SOC-2-Type-II-Prüfung; Bericht unter NDA
+- Hosts können technisch auf Dateien zugreifen
+- **Hosts können technisch auf Dateien ihrer Maschinen zugreifen:** Das sagen die [Docs zur Instanzverwaltung](https://docs.vast.ai/documentation/instances/managing-instances), die für sensible Daten verifizierte Rechenzentren und Verschlüsselung empfehlen (gelesen am 23. Dezember 2026). Betrachten Si
+- **Grenzen der Compliance:** Laut [Compliance-Seite](https://vast.ai/compliance) hat Vast.ai eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen (Bericht unter NDA), bietet auf Anfrage einen SOC-3-Bericht an, sieht verifizierte Hosts für nicht regulierte Workloads vor und gibt an, dass HIPAA-Konform
+- **Neustart und Löschung:** Laut den [Instanz-Docs](https://docs.vast.ai/documentation/instances/managing-instances) deutet ein Neustart, der länger als 30 Sekunden im Status „Scheduling“ hängt, wahrscheinlich darauf hin, dass ein anderer Nutzer die GPU gemietet hat; abgelaufene Instanzen können 48 S
+- **Unabhängige Einordnung:** SemiAnalysis führt Vast.ai in der Bronze-Stufe seiner [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)-Cloud-Bewertungen (Seite vom Dezember 2026, gelesen am 23. Dezember 2026).
+- Vast.ais SOC-2-Type-II-Angabe betrifft die Kontrollen des Unternehmens, nicht eine Garantie für einen einzelnen Host. Das ist keine Rechts- oder Compliance-Beratung.
+- Angegebene SOC-2-Type-II-Prüfung
+- **Diese Rezension wurde von PromptQuorum nicht praktisch getestet.** Sie basiert auf Vast.ai-eigenen Seiten, gelesen am 23. Dezember 2026.
+- **Nicht verifiziert:** Stundenpreise pro GPU, Verfügbarkeit und Geschwindigkeit.
+- **Angaben Dritter:** Preis-Momentaufnahme (aliteq) und ClusterMAX-Stufe (SemiAnalysis) werden so zitiert, wie die jeweiligen Seiten sie berichten; PromptQuorum hat sie nicht gemessen.
+- Compute wird sekundengenau für die tatsächliche Nutzung abgerechnet, und vor dem Start jeder Instanz muss Guthaben aufgeladen werden. Speicher wird abgerechnet, solange die Instanz existiert, auch wenn sie gestoppt ist (gelesen am 23. Dezember 2026).
+- Vast.ai gibt an, dass es eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen hat und dass jeder Workload in einem unprivilegierten Docker-Container läuft. Die eigene Doku sagt aber auch, dass einzelne Hosts weniger formale Sicherheitsmaßnahmen haben können. Vast.ai positioniert Secure Cloud für sen
+- Laut Abrechnungsdoku ist verbrauchtes Guthaben nicht erstattbar, nicht verbrauchtes lässt sich in der Regel über den Support-Chat auf der Website erstatten. Die Abrechnungs-FAQ ergänzt, dass sich nicht verbrauchtes Guthaben bei Kreditkartenzahlung erstatten lässt, mit Krypto gekauftes Guthaben jedoc
+- Die Quickstart-FAQ in der Vast.ai-Doku nennt eine Mindesteinzahlung von 5 $, zahlbar per Kreditkarte, BitPay oder Crypto.com (gelesen am 23. Dezember 2026). Guthaben muss aufgeladen werden, bevor eine Instanz startet.
+- Vast.ai ist ein GPU-Mietmarktplatz; auf seinen eigenen Seiten sind eine SOC-2-Type-II-Prüfung, ein Auftragsverarbeitungsvertrag und Erstattungsregeln dokumentiert (gelesen am 23. Dezember 2026). PromptQuorum hat ihn nicht praktisch getestet, und die Qualität unterscheidet sich je Host. Nutzen Sie di
+- Kann ich meine eigene GPU bei Vast.ai vermieten?
+- Laut den [Hosting-Docs](https://docs.vast.ai/host/hosting-overview) ja: Hosts listen ihre eigenen Maschinen und sind für Einrichtung und Tests selbst verantwortlich; Vast.ai bietet keinen Support, um eine Maschine zum Laufen zu bringen. Die öffentlichen Docs (gelesen am 23. Dezember 2026) nennen kei
+- Bietet Vast.ai einen DSGVO-Auftragsverarbeitungsvertrag an?
+- Vast.ai veröffentlicht einen [Auftragsverarbeitungsvertrag](https://vast.ai/data-processing-agreement) auf Englisch, in dem Vast.ai Inc. als Auftragsverarbeiter und der Kunde als Verantwortlicher auftritt; die EU-Standardvertragsklauseln sind einbezogen, soweit kein Angemessenheitsbeschluss gilt (ge
+- Vast.ai ist ein GPU-Mietmarktplatz mit Abrechnung pro Sekunde, mit On-Demand-, unterbrechbaren und reservierten Preisen, einer Secure-Cloud-Stufe und verifizierten Hosts. Er gibt eine unabhängige SOC-2-Type-II-Prüfung an, während seine Doku vermerkt, dass einzelne Hosts weniger formale Sicherheitsma
+- Avis sur Vast.ai (2026) : prix de la place de marché et fiabilité
+- Avis Vast.ai 2026 : prix de la place de marché, fiabilité
+- Vast.ai est une place de marché de GPU : des hôtes indépendants et des centres de données sélectionnés y listent des machines, que vous louez à la seconde. Cet avis est l\'une des entrées de notre vue d\'ensemble des [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers)
+- Avis Vast.ai 2026 : place de marché GPU, tarifs à la demande vs interruptibles, Secure Cloud vs hôtes vérifiés, SOC 2 et pour qui il ne convient pas.
+- Avis Vast.ai (2026) : place de marché GPU à la seconde, à la demande vs interruptible, Secure Cloud vs hôtes vérifiés, et ce que sa documentation dit des données. Faits tirés des pages officielles.
+- **Vast.ai est une place de marché de GPU à la seconde dont le prix dépend de l\'hôte. Selon Vast.ai, les hôtes peuvent accéder aux fichiers de leurs machines ; pas de données sensibles hors Secure Cloud.** → [Prix GPU Vast.ai](https://vast.ai/pricing)
+- Oui pour les expériences, les traitements par lots et le fine-tuning, quand une interruption est acceptable et que les données ne sont pas sensibles. Vast.ai est une place de marché : les prix et la qualité varient selon l\'hôte, et sa propre documentation indique que les hôtes individuels peuvent a
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant (rapport sous accord de confidentialité)
+- Déclaration SOC 2 Type II ; les hôtes diffèrent selon le niveau
+- Vast.ai est une place de marché de GPU facturée à la seconde ; elle indique « No minimum hours, no rounding up » (pas d\'heures minimales, pas d\'arrondi supérieur) (lu le 23 décembre 2026)
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant ; le rapport est disponible sous accord de confidentialité
+- La FAQ de démarrage indique un dépôt minimum de 5 $ (lue le 23 décembre 2026)
+- Selon la documentation des instances, les hôtes peuvent techniquement accéder aux fichiers de leurs machines ; utilisez Secure Cloud pour les données sensibles
+- **Louez sur Vast.ai quand le prix et le choix de GPU comptent plus que l\'uniformité, et qu\'une interruption ou un hôte plus lent vous coûte peu.** Il convient au fine-tuning avec checkpoints, aux traitements par lots, aux benchmarks et à l\'essai d\'un modèle avant d\'acheter une carte. Si vous hé
+- **Autres produits :** la page d\'accueil de Vast.ai liste aussi Clusters (multi-nœuds, avec InfiniBand), Serverless (mise à l\'échelle automatique, paiement du seul temps de calcul) et Hosting (lue le 23 décembre 2026).
+- **La facturation se fait à la seconde sur l\'usage réel, et des crédits doivent être ajoutés avant qu\'une instance ne démarre.** Lu le 23 décembre 2026. Les tarifs horaires par GPU sont des valeurs de marché en direct, qui changent selon l\'hôte et n\'ont pas été vérifiées dans cet avis : les seuls
+- Les montants de 0.14 $/h et 0.50 $/h sont les prix d\'appel « dès » affichés par Vast.ai sur [sa page CLI](https://vast.ai/developers/cli) (lue le 23 décembre 2026), et non le prix d\'un GPU précis.
+- La FAQ de démarrage indique un dépôt minimum de 5 $ ([démarrage rapide](https://docs.vast.ai/documentation/get-started/quickstart), lue le 23 décembre 2026).
+- La bande passante est facturée à l\'octet en $/To et varie selon la machine ; selon la [documentation de facturation](https://docs.vast.ai/documentation/reference/billing), elle est facturée quel que soit l\'état de l\'instance. Survoler le prix d\'une offre affiche le détail du stockage et de la ba
+- Instantané d\'un tiers, pas une mesure de PromptQuorum : [aliteq](https://aliteq.com/vast-ai-review) a relevé, dans son flux horaire du 18 décembre 2026, une offre à la demande typique de RTX 4090 à 0,45 $/h et une médiane interruptible à 0,39 $/h (lu le 23 décembre 2026). Les offres en direct varie
+- **Vast.ai est une place de marché : la partie qui exploite le matériel dépend de l\'offre choisie.** Les déclarations ci-dessous proviennent des pages de Vast.ai, lues le 23 décembre 2026.
+- Audit SOC 2 Type II indépendant ; rapport sous NDA
+- Pas disponible actuellement
+- Accès des hôtes aux fichiers
+- Les hôtes peuvent techniquement accéder aux fichiers
+- **Les hôtes peuvent techniquement accéder aux fichiers de leurs machines :** la [documentation de gestion des instances](https://docs.vast.ai/documentation/instances/managing-instances) l\'indique et conseille des centres de données vérifiés et le chiffrement pour les données sensibles (lue le 23 dé
+- **Limites de conformité :** selon la [page de conformité](https://vast.ai/compliance), Vast.ai a achevé un audit SOC 2 Type II indépendant (rapport sous NDA), propose un rapport SOC 3 sur demande, destine les hôtes vérifiés aux charges non réglementées et indique que la conformité HIPAA n\'est pas d
+- **Redémarrage et suppression :** selon la [documentation des instances](https://docs.vast.ai/documentation/instances/managing-instances), un redémarrage bloqué plus de 30 secondes en planification signifie probablement qu\'un autre utilisateur a loué le GPU, et les instances expirées peuvent être su
+- **Évaluation indépendante :** SemiAnalysis classe Vast.ai dans le niveau Bronze de ses évaluations cloud [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) (page datée de décembre 2026, lue le 23 décembre 2026).
+- La déclaration SOC 2 Type II de Vast.ai concerne les contrôles de l\'entreprise, et non une garantie sur un hôte donné. Ceci ne constitue pas un conseil juridique ni de conformité.
+- Audit SOC 2 Type II déclaré
+- **Pods gérés avec séparation Secure/Community :** [avis sur Runpod](/fr/power-local-llm/runpod-review).
+- **Autre place de marché de GPU communautaire :** [avis sur Clore.ai](/fr/power-local-llm/clore-ai-review), libellée en crypto.
+- Des fournisseurs plus grands comme [Lambda](https://lambda.ai/) et [CoreWeave](https://www.coreweave.com/) sont des clouds à opérateur unique ; cet avis n\'a pas vérifié leurs prix.
+- **Cet avis n\'a pas été réalisé en conditions réelles par PromptQuorum.** Il repose sur les pages de Vast.ai, lues le 23 décembre 2026.
+- **Non vérifié :** tarifs horaires par GPU, disponibilité et vitesse.
+- **Chiffres de tiers :** l\'instantané de prix (aliteq) et le niveau ClusterMAX (SemiAnalysis) sont cités tels que ces sites les rapportent ; PromptQuorum ne les a pas mesurés.
+- Le calcul est facturé à la seconde sur l\'usage réel, et des crédits doivent être ajoutés avant de démarrer une instance. Le stockage est facturé tant que l\'instance existe, même arrêtée (lu le 23 décembre 2026).
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant et que chaque charge s\'exécute dans un conteneur Docker non privilégié. Sa documentation précise aussi que les hôtes individuels peuvent avoir des mesures de sécurité moins formelles. Vast.ai positionne Secure Cloud pour les données se
+- Selon la documentation de facturation, les crédits dépensés ne sont pas remboursables, tandis que les crédits non dépensés peuvent généralement être remboursés en contactant le support via le chat du site. La FAQ de facturation précise que les crédits non dépensés payés par carte bancaire peuvent êt
+- La FAQ de démarrage de la documentation Vast.ai indique un dépôt minimum de 5 $, payable par carte bancaire, BitPay ou Crypto.com (lue le 23 décembre 2026). Des crédits doivent être ajoutés avant le démarrage d\'une instance.
+- Vast.ai est une place de marché de location de GPU dont les propres pages documentent un audit SOC 2 Type II, un contrat de traitement des données et des règles de remboursement (lues le 23 décembre 2026). PromptQuorum ne l\'a pas testé en conditions réelles, et la qualité varie selon l\'hôte. Utili
+- Puis-je louer mon propre GPU sur Vast.ai ?
+- Selon la [documentation d\'hébergement](https://docs.vast.ai/host/hosting-overview), oui : les hôtes listent leurs propres machines et sont responsables de la configuration et des tests, et Vast.ai n\'offre pas de support pour mettre une machine en état de marche. La documentation publique (lue le 2
+- Vast.ai propose-t-il un contrat de traitement des données conforme au RGPD ?
+- Vast.ai publie un [contrat de traitement des données](https://vast.ai/data-processing-agreement) en anglais, où Vast.ai Inc. agit comme sous-traitant et le client comme responsable du traitement ; les clauses contractuelles types de l\'UE y sont intégrées lorsqu\'aucune décision d\'adéquation ne s\'
+- [Meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) : la vue d\'ensemble dont fait partie cet avis
+- [Avis sur Runpod](/fr/power-local-llm/runpod-review) : les pods gérés comparés
+- [Avis sur Clore.ai](/fr/power-local-llm/clore-ai-review) : une autre place de marché de GPU
+- Avis sur Vast.ai (2026) : prix de la place de marché et fiabilité
+- Vast.ai est une place de marché de location de GPU facturée à la seconde, avec des tarifs à la demande, interruptibles et réservés, un niveau Secure Cloud et des hôtes vérifiés. Elle indique avoir achevé un audit SOC 2 Type II indépendant, tandis que sa documentation précise que les hôtes individuel
+- Vast.ai es un marketplace de GPUs: hosts independientes y centros de datos verificados listan máquinas y tú las alquilas por segundos. Este análisis es una entrada de nuestra guía de los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) y cubre cómo funciona el ma
+- **Vast.ai es un marketplace de GPUs por segundo cuyo precio depende del host. Según Vast.ai, los hosts pueden acceder a los archivos de sus máquinas; no pongas datos sensibles fuera de Secure Cloud.** → [Precios en Vast.ai](https://vast.ai/pricing)
+- Sí, para experimentos, trabajos por lotes y fine-tuning donde una interrupción es aceptable y los datos no son sensibles. Vast.ai es un marketplace, así que los precios y la calidad varían según el host, y sus propios docs dicen que los hosts individuales pueden tener medidas de seguridad menos form
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente (informe bajo NDA)
+- Afirma SOC 2 Type II; los hosts difieren según el nivel
+- Vast.ai es un marketplace de GPUs facturado por segundo; afirma "No minimum hours, no rounding up" (leído el 23 de diciembre de 2026)
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente; el informe está disponible bajo NDA
+- La FAQ de inicio rápido indica un depósito mínimo de 5 $ (leído el 23 de diciembre de 2026)
+- Según los docs de instancias, los hosts pueden acceder técnicamente a los archivos de sus máquinas; usa Secure Cloud para datos sensibles
+- **Otros productos:** la página de inicio de Vast.ai también lista Clusters (multinodo, con InfiniBand), Serverless (escalado automático, pagas solo el tiempo de cómputo) y Hosting (leído el 23 de diciembre de 2026).
+- **La facturación es por segundo según el uso real, y hay que añadir créditos antes de que arranque cualquier instancia.** Leído el 23 de diciembre de 2026. Las tarifas por hora de cada GPU son valores de marketplace en vivo que cambian según el host y no se verificaron en este análisis, así que las 
+- 5 $ (FAQ de inicio rápido)
+- Las cifras de 0,14 $/h y 0,50 $/h son los mínimos "desde" anunciados por Vast.ai en [su página de la CLI](https://vast.ai/developers/cli) (leída el 23 de diciembre de 2026), no el precio de una GPU concreta.
+- La FAQ de inicio rápido indica un depósito mínimo de 5 $ ([inicio rápido](https://docs.vast.ai/documentation/get-started/quickstart), leído el 23 de diciembre de 2026).
+- El ancho de banda se factura por byte en $/TB y varía según la máquina; según los [docs de facturación](https://docs.vast.ai/documentation/reference/billing), se cobra sea cual sea el estado de la instancia. Al pasar el cursor sobre el precio de una oferta aparece el desglose de almacenamiento y anc
+- Instantánea de un tercero, no una medición de PromptQuorum: [aliteq](https://aliteq.com/vast-ai-review) informó, en su feed horario del 18 de diciembre de 2026, de una oferta on-demand típica de RTX 4090 a 0,45 $/h y una mediana interrumpible de 0,39 $/h (leído el 23 de diciembre de 2026). Las ofert
+- **Vast.ai es un marketplace, así que quién opera el hardware depende de la oferta que elijas.** Las declaraciones de abajo proceden de las propias páginas de Vast.ai, leídas el 23 de diciembre de 2026.
+- Auditoría SOC 2 Type II independiente; informe bajo NDA
+- No disponible actualmente
+- Acceso de hosts a archivos
+- Los hosts pueden acceder técnicamente a los archivos
+- **Los hosts pueden acceder técnicamente a los archivos de sus máquinas:** lo dicen los [docs de gestión de instancias](https://docs.vast.ai/documentation/instances/managing-instances), que aconsejan centros de datos verificados y cifrado para datos sensibles (leído el 23 de diciembre de 2026). Trata
+- **Límites de cumplimiento:** según la [página de cumplimiento](https://vast.ai/compliance), Vast.ai completó una auditoría SOC 2 Type II independiente (informe bajo NDA), ofrece un informe SOC 3 si se solicita, destina los hosts verificados a cargas no reguladas y afirma que el cumplimiento de HIPAA
+- **Reinicio y borrado:** según los [docs de instancias](https://docs.vast.ai/documentation/instances/managing-instances), un reinicio atascado más de 30 segundos en programación probablemente indica que otro usuario alquiló la GPU, y las instancias caducadas pueden borrarse 48 horas después de la cad
+- **Valoración independiente:** SemiAnalysis sitúa a Vast.ai en el nivel Bronze de sus valoraciones de nube [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) (página de diciembre de 2026, leída el 23 de diciembre de 2026).
+- La declaración SOC 2 Type II de Vast.ai se refiere a los controles de la empresa, no es una garantía sobre ningún host concreto. Esto no es asesoramiento legal ni de cumplimiento.
+- Auditoría SOC 2 Type II declarada
+- **PromptQuorum no ha probado Vast.ai en la práctica.** Este análisis se basa en las propias páginas de Vast.ai, leídas el 23 de diciembre de 2026.
+- **No verificado:** precios por hora de cada GPU, tiempo de actividad y velocidad.
+- **Cifras de terceros:** la instantánea de precios (aliteq) y el nivel ClusterMAX (SemiAnalysis) se citan tal como los informan esos sitios; PromptQuorum no los midió.
+- El cómputo se factura por segundo según el uso real y hay que añadir créditos antes de iniciar cualquier instancia. El almacenamiento se factura mientras la instancia exista, incluso detenida (leído el 23 de diciembre de 2026).
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente y que cada carga se ejecuta en un contenedor Docker sin privilegios. Sus propios docs también dicen que los hosts individuales pueden tener medidas de seguridad menos formales. Vast.ai posiciona Secure Cloud para datos sensibl
+- Según los docs de facturación, los créditos gastados no son reembolsables, mientras que los no gastados normalmente se pueden reembolsar contactando con soporte mediante el chat del sitio web. La FAQ de facturación añade que los créditos no gastados pagados con tarjeta de crédito pueden reembolsarse
+- La FAQ de inicio rápido de los docs de Vast.ai indica un depósito mínimo de 5 $, pagadero con tarjeta de crédito, BitPay o Crypto.com (leído el 23 de diciembre de 2026). Hay que añadir créditos antes de que arranque cualquier instancia.
+- Vast.ai es un marketplace de alquiler de GPUs cuyas propias páginas documentan una auditoría SOC 2 Type II, un acuerdo de tratamiento de datos y reglas de reembolso (leídas el 23 de diciembre de 2026). PromptQuorum no lo ha probado en la práctica y la calidad varía según el host. Usa el dominio ofic
+- ¿Puedo alquilar mi propia GPU en Vast.ai?
+- Según los [docs de hosting](https://docs.vast.ai/host/hosting-overview), sí: los hosts listan sus propias máquinas y son responsables de la configuración y las pruebas, y Vast.ai no ofrece soporte para poner en marcha una máquina. Los docs públicos (leídos el 23 de diciembre de 2026) no indican cifr
+- ¿Ofrece Vast.ai un acuerdo de tratamiento de datos conforme al RGPD?
+- Vast.ai publica un [acuerdo de tratamiento de datos](https://vast.ai/data-processing-agreement) en inglés, en el que Vast.ai Inc. actúa como encargado y el cliente como responsable; incorpora las cláusulas contractuales tipo de la UE cuando no se aplica una decisión de adecuación (leído el 23 de dic
+- Vast.ai es un marketplace de alquiler de GPUs por segundo con precios on-demand, interrumpible y reservado, un nivel Secure Cloud y hosts verificados. Afirma haber completado una auditoría SOC 2 Type II independiente, mientras que sus docs señalan que los hosts individuales pueden tener medidas de s
+- Vast.aiはGPUマーケットプレイスです。独立したホストや審査済みのデータセンターがマシンを出品し、利用者は秒単位で借ります。このレビューは、[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)の比較記事に属する1本で、マーケットプレイスの仕組み、Vast.ai自身が公開している料金、ホスト階層、データの扱い、そして低価格とホスト品質のばらつきとのトレードオフを解説します。以下の価格とセキュリティに関する記述はすべてVast.aiの公式ページ（2026年12月23日に読み取り）によるもので、確認できなかった数値は
+- **Vast.aiは、選ぶホストによって価格が変わる秒単位のGPUレンタルマーケットプレイスで、コスト重視で中断を許容できる作業に向いています。Vast.aiによると、ホストは自分のマシン上のファイルに技術的にアクセスできるため、Secure Cloud以外のホストに機微なデータを置かないでください。** → [Vast.aiのGPU料金を確認](https://vast.ai/pricing)
+- 中断が許容でき、データが機微でない実験、バッチ処理、ファインチューニングには適しています。Vast.aiはマーケットプレイスのため、価格と品質はホストによって異なり、公式ドキュメントにも個々のホストはセキュリティ対策が形式的でない場合があると記載されています。課金は秒単位で、オンデマンド、中断可能、リザーブドの選択肢があります（2026年12月23日に読み取り）。規制対象や機密のデータには、Secure Cloud階層か別のプロバイダーを使ってください。
+- Vast.aiは独立したSOC 2 Type II監査を完了済みと述べています（レポートはNDAのもと提供）
+- SOC 2 Type IIの記載あり。ホストは階層で異なる
+- Vast.aiは秒単位課金のGPUマーケットプレイスで、「No minimum hours, no rounding up」と述べています（2026年12月23日に読み取り）
+- Vast.aiは独立したSOC 2 Type II監査を完了済みと述べており、レポートはNDAのもとで入手できます
+- クイックスタートFAQに、最低入金額は5ドルと記載されています（2026年12月23日に読み取り）
+- インスタンスのドキュメントによると、ホストは自分のマシン上のファイルに技術的にアクセスできます。機微なデータにはSecure Cloudを使ってください
+- **ほかの製品：** Vast.aiのトップページには、Clusters（InfiniBand対応のマルチノード）、Serverless（オートスケール、計算時間分のみ課金）、Hostingも掲載されています（2026年12月23日に読み取り）。
+- **課金は実際の使用量に対する秒単位で、インスタンスを起動する前にクレジットの追加が必要です。** 2026年12月23日に読み取り。GPUごとの時間単価はホストによって変わるリアルタイムのマーケットプレイス価格で、このレビューでは確認していないため、GPU別の数値は第三者の日付付きの値のみ記載します。
+- 0.14ドル/hrと0.50ドル/hrは、[CLIページ](https://vast.ai/developers/cli)（2026年12月23日に読み取り）にVast.aiが掲載している「から」の下限であり、特定のGPUの価格ではありません。
+- クイックスタートFAQに、最低入金額は5ドルと記載されています（[クイックスタート](https://docs.vast.ai/documentation/get-started/quickstart)、2026年12月23日に読み取り）。
+- 帯域はTBあたりの米ドルでバイト単位に課金され、マシンごとに異なります。[課金ドキュメント](https://docs.vast.ai/documentation/reference/billing)によると、インスタンスの状態に関係なく課金されます。オファーの価格にカーソルを合わせると、ストレージと帯域の内訳が表示されます（2026年12月23日に読み取り）。
+- 第三者のスナップショットで、PromptQuorumの測定ではありません。[aliteq](https://aliteq.com/vast-ai-review)は2026年12月18日の毎時フィードで、RTX 4090のオンデマンドの標準的なオファーを0.45ドル/hr、中断可能の中央値を0.39ドル/hrと報告しています（2026年12月23日に読み取り）。リアルタイムのオファーはホストごとに異なります。
+- 日本語のnote記事（[note](https://note.com/ai_0049/n/n852fb12676ce)、2026年8月14日付）には、106 GBのダウンロードで4.14ドルが課金された例（ダウンロード単価0.04ドル/GB、ホストごとに設定）が報告されています。PromptQuorumが読み取ったVast.aiのドキュメントは英語版でした（2026年12月23日に読み取り）。
+- **Vast.aiはマーケットプレイスのため、ハードウェアを運用する主体は、選ぶオファーによって異なります。** 以下の記述はVast.aiの公式ページ（2026年12月23日に読み取り）によるものです。
+- 独立したSOC 2 Type II監査。レポートはNDAのもと
+- **ホストは自分のマシン上のファイルに技術的にアクセスできます：** [インスタンス管理のドキュメント](https://docs.vast.ai/documentation/instances/managing-instances)にそう記載があり、機微なデータには検証済みデータセンターと暗号化を勧めています（2026年12月23日に読み取り）。機密データについては、Secure Cloud以外のホストを信頼できないものとして扱ってください。
+- **コンプライアンスの範囲：** [コンプライアンスページ](https://vast.ai/compliance)によると、Vast.aiは独立したSOC 2 Type II監査を完了しており（レポートはNDAのもと）、SOC 3レポートは請求により入手でき、検証済みホストは規制対象外のワークロード向けで、HIPAA準拠は現時点では利用できません（2026年12月23日に読み取り）。
+- **再起動と削除：** [インスタンスのドキュメント](https://docs.vast.ai/documentation/instances/managing-instances)によると、再起動が30秒を超えてスケジューリングのままの場合は、別のユーザーがGPUを借りた可能性が高く、期限切れのインスタンスは期限から48時間後に削除されることがあります（2026年12月23日に読み取り）。
+- **第三者の評価：** SemiAnalysisは、クラウド評価[ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)でVast.aiをBronze階層に分類しています（2026年12月付のページ。2026年12月23日に読み取り）。
+- Vast.aiのSOC 2 Type IIに関する記述は、同社の管理体制についてのものであり、個々のホストを保証するものではありません。これは法的・コンプライアンス上の助言ではありません。
+- **このレビューは、PromptQuorumが実機で検証したものではありません。** 2026年12月23日に読み取ったVast.aiの公式ページに基づいています。
+- **未確認：** GPUごとの時間単価、稼働率、速度。
+- **第三者の数値：** 価格のスナップショット（aliteq）とClusterMAXの階層（SemiAnalysis）は、各サイトの報告のまま引用しており、PromptQuorumは測定していません。
+- コンピュートは実際の使用量に対して秒単位で課金され、インスタンスを起動する前にクレジットの追加が必要です。ストレージはインスタンスがある間、停止中も課金されます（2026年12月23日に読み取り）。このページの価格は米ドルで記載しています。
+- Vast.aiは独立したSOC 2 Type II監査を完了済みであり、各ワークロードは非特権のDockerコンテナで動作すると述べています。一方、公式ドキュメントには個々のホストはセキュリティ対策が形式的でない場合があるとも書かれているため、Vast.aiは機微なデータ向けにSecure Cloudを位置づけています。ご自身のケースについて、DPAと認証を確認してください。
+- 課金ドキュメントによると、使用済みのクレジットは返金不可ですが、未使用のクレジットは通常、ウェブサイトのチャットでサポートに連絡すれば返金できます。課金FAQには、クレジットカードで支払った未使用クレジットは返金でき、暗号資産で購入したクレジットは返金されないとも記載されています。旧Coinbase Commerceのクレジットは返金できません。
+- Vast.aiのドキュメントのクイックスタートFAQには、最低入金額は5ドルで、クレジットカード、BitPay、Crypto.comで支払えると記載されています（2026年12月23日に読み取り）。インスタンスを起動する前にクレジットを追加する必要があります。
+- Vast.aiはGPUレンタルのマーケットプレイスで、自社ページにSOC 2 Type II監査、データ処理契約、返金ルールが記載されています（2026年12月23日に読み取り）。PromptQuorumは実機で検証しておらず、品質はホストによって異なります。公式の[vast.ai](https://vast.ai/)ドメインをご利用ください。[GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/)は2026年11月2日に、「VAST 
+- [ホスティングのドキュメント](https://docs.vast.ai/host/hosting-overview)によると、可能です。ホストは自分のマシンを出品し、セットアップとテストに責任を負い、Vast.aiはマシンを動かすためのサポートを提供しません。公開ドキュメント（2026年12月23日に読み取り）には収益の数値が記載されていないため、PromptQuorumは数値を示しません。
+- Vast.aiはGDPR対応のデータ処理契約を提供していますか？
+- Vast.aiは、Vast.ai Inc.が処理者、顧客が管理者となる[データ処理契約](https://vast.ai/data-processing-agreement)（英語）を公開しており、十分性認定などが適用されない場合にEU標準契約条項を組み込んでいます（2026年12月23日に読み取り）。PromptQuorumは、個々のホストを対象とする記述を見つけていません。これは法的助言ではありません。データ保護担当者に確認してもらってください。
+- Vast.aiは、オンデマンド、中断可能、リザーブドの料金、Secure Cloud階層、検証済みホストを備えた、秒単位のGPUレンタルマーケットプレイスです。独立したSOC 2 Type II監査の完了を述べる一方、個々のホストはセキュリティ対策が形式的でない場合があるとドキュメントに記載しています。PromptQuorumの評価：総合7.6/10。Vast.aiの公式ページ（2026年12月23日に読み取り）に基づくもので、実機テストではありません。
+- Vast.ai 是一个 GPU 市场：独立主机方和经审核的数据中心挂出机器，你按秒租用。本评测是我们[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)总览中的一篇，涵盖市场的运作方式、Vast.ai 自己对价格、主机层级和数据处理的说明，以及低廉的市场价格与参差不齐的主机质量之间的取舍。下文的每个价格和安全声明都来自 Vast.ai 自己的页面（读取于 2026年12月23日）；无法核实的数字，页面中会明确说明。
+- **Vast.ai 是按秒计费的 GPU 租用市场，价格取决于你选择的主机，适合对成本敏感、能容忍中断的工作。据 Vast.ai 称，主机方在技术上可以访问其机器上的文件，因此请勿把敏感数据放在非 Secure Cloud 的主机上。** → [查看 Vast.ai GPU 价格](https://vast.ai/pricing)
+- 适合：用于实验、批处理任务和微调，前提是中断可以接受且数据不敏感。Vast.ai 是一个市场，价格和质量因主机而异，其官方文档也说个别主机的安全措施可能不够正式。计费按秒，提供按需、可中断和预留选项（读取于 2026年12月23日）。对于受监管或机密数据，请使用其 Secure Cloud 层级或改用其他服务商。
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计（报告需签署保密协议后提供）
+- Vast.ai 是按秒计费的 GPU 市场；它声明“No minimum hours, no rounding up”（无最低小时数，不向上取整）（读取于 2026年12月23日）
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计；报告需签署保密协议后提供
+- 快速入门 FAQ 给出的最低充值金额为 $5（读取于 2026年12月23日）
+- 据实例文档，主机方在技术上可以访问其机器上的文件；敏感数据请使用 Secure Cloud
+- **其他产品：** Vast.ai 首页还列出 Clusters（多节点，含 InfiniBand）、Serverless（自动扩缩，仅按计算时间付费）和 Hosting（读取于 2026年12月23日）。
+- **按实际用量按秒计费，任何实例启动之前都必须先充值。** 读取于 2026年12月23日。各 GPU 的每小时费率是市场实时数值，因主机而异，本评测未核实，因此这里仅引用带日期的第三方单卡价格。
+- $0.14/小时和 $0.50/小时是 Vast.ai 在[其 CLI 页面](https://vast.ai/developers/cli)上宣传的“起”价（读取于 2026年12月23日），并非某款具体 GPU 的价格。
+- 快速入门 FAQ 给出的最低充值金额为 $5（[快速入门](https://docs.vast.ai/documentation/get-started/quickstart)，读取于 2026年12月23日）。
+- 带宽按字节以 $/TB 计费，因机器而异；据[计费文档](https://docs.vast.ai/documentation/reference/billing)，无论实例处于何种状态都会计费。把鼠标悬停在报价上可看到存储和带宽的明细（读取于 2026年12月23日）。
+- 第三方快照，不是 PromptQuorum 的测量：[aliteq](https://aliteq.com/vast-ai-review) 在 2026 年 12 月 18 日的每小时数据中报告，RTX 4090 的典型按需报价为 $0.45/小时，可中断中位价为 $0.39/小时（读取于 2026年12月23日）。实时报价因主机而异。
+- **Vast.ai 是一个市场，因此运行硬件的一方取决于你选择的报价。** 以下说明来自 Vast.ai 自己的页面，读取于 2026年12月23日。
+- 独立的 SOC 2 Type II 审计；报告需签 NDA
+- **主机在技术上可以访问其机器上的文件：**[实例管理文档](https://docs.vast.ai/documentation/instances/managing-instances)这样说明，并建议敏感数据使用经审核的数据中心并加密（读取于 2026年12月23日）。对于机密数据，应把非 Secure Cloud 的主机视为不可信。
+- **合规的边界：**据[合规页面](https://vast.ai/compliance)，Vast.ai 已完成独立的 SOC 2 Type II 审计（报告需签署保密协议），可按要求提供 SOC 3 报告，已验证主机面向非受监管工作负载，并称 HIPAA 合规目前不可用（读取于 2026年12月23日）。
+- **重启与删除：**据[实例文档](https://docs.vast.ai/documentation/instances/managing-instances)，重启在调度状态卡住超过 30 秒，很可能是 GPU 已被其他用户租走；已过期的实例可能在过期 48 小时后被删除（读取于 2026年12月23日）。
+- **第三方评价：**SemiAnalysis 在其云评级 [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) 中将 Vast.ai 列入 Bronze 层级（页面标注 2026 年 12 月，读取于 2026年12月23日）。
+- Vast.ai 的 SOC 2 Type II 声明涉及公司自身的控制措施，并不保证任何单个主机的情况。这不是法律或合规建议。
+- 声明已完成独立的 SOC 2 Type II 审计
+- **本评测未经 PromptQuorum 实机测试。** 内容基于 Vast.ai 自己的页面，读取于 2026年12月23日。
+- **未核实：** 各 GPU 的每小时价格、正常运行时间和速度。
+- **第三方数据：** 价格快照（aliteq）和 ClusterMAX 层级（SemiAnalysis）按这些网站的报告引用，PromptQuorum 未对其进行测量。
+- 计算按实际用量按秒计费，启动任何实例前都必须先充值。存储在实例存在期间计费，即使已停止（读取于 2026年12月23日）。
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计，并称每个工作负载都运行在无特权的 Docker 容器中。其官方文档同时也说个别主机的安全措施可能不够正式。Vast.ai 将 Secure Cloud 定位于敏感数据；请根据自身情况确认其 DPA 和认证。
+- 据计费文档，已花费的额度不可退款，而未花费的额度通常可通过网站聊天联系客服退款。计费 FAQ 还说明，以信用卡支付的未花费额度可以退款，用加密货币购买的额度不退款。旧版 Coinbase Commerce 额度无法退款。
+- Vast.ai 文档中的快速入门 FAQ 给出的最低充值金额为 $5，可用信用卡、BitPay 或 Crypto.com 支付（读取于 2026年12月23日）。启动任何实例前都必须先充值。
+- Vast.ai 是 GPU 租用市场，其自身页面记载了 SOC 2 Type II 审计、数据处理协议和退款规则（读取于 2026年12月23日）。PromptQuorum 未对其进行实机测试，质量因主机而异。请使用官方域名 [vast.ai](https://vast.ai/)：[GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/) 于 2026 年 11 月 2 日报道了南非一项名为“VAST AI”的投资计划，PromptQuo
+- 据[托管文档](https://docs.vast.ai/host/hosting-overview)，可以：主机方自行挂出机器，并负责配置和测试，Vast.ai 不提供让机器正常运行的支持。所读取的公开文档（2026年12月23日）没有给出收益数字，因此 PromptQuorum 不引用任何收益数字。
+- Vast.ai 提供符合 GDPR 的数据处理协议吗？
+- Vast.ai 公布了一份[数据处理协议](https://vast.ai/data-processing-agreement)（英文），其中 Vast.ai Inc. 为处理者、客户为控制者，并在没有充分性认定的情况下纳入欧盟标准合同条款（读取于 2026年12月23日）。PromptQuorum 未在其中找到涵盖单个主机的说明。这不是法律建议；请让你的数据保护负责人审阅。
+- Vast.ai 是按秒计费的 GPU 租用市场，提供按需、可中断和预留定价，以及 Secure Cloud 层级和已验证主机。它声明已完成独立的 SOC 2 Type II 审计，而其文档也指出个别主机的安全措施可能不够正式。PromptQuorum 评估：综合 7.6/10，依据 Vast.ai 自己的页面（读取于 2026年12月23日），并非实机测试。
+- Vast.ai는 GPU 마켓플레이스입니다. 독립 호스트와 검증된 데이터 센터가 머신을 등록하고, 사용자는 이를 초 단위로 대여합니다. 이 리뷰는 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) 개요에 포함된 항목 중 하나로, 마켓플레이스의 작동 방식, Vast.ai가 가격·호스트 등급·데이터 처리에 대해 직접 문서화한 내용, 그리고 낮은 마켓플레이스 가격과 고르지 않은 호스트 품질 사이의 절충점을 다룹니다. 아래의 모든 가격과 보안 관련 설명은 Vast.ai의 공
+- Vast.ai 후기가 궁금하다면: 직접 사용기가 아닌 문서 기반 리뷰입니다. 초 단위 가격, 최소 충전 $5, 호스트 보안, 환불 규정을 정리했습니다.
+- **Vast.ai는 선택한 호스트에 따라 가격이 달라지는 초 단위 GPU 대여 마켓플레이스로, 비용에 민감하고 중단을 감수할 수 있는 작업에 적합합니다. Vast.ai에 따르면 호스트는 자기 머신의 파일에 기술적으로 접근할 수 있으므로, Secure Cloud가 아닌 호스트에는 민감한 데이터를 두지 마십시오.** → [Vast.ai GPU 가격 확인](https://vast.ai/pricing)
+- 중단이 허용되고 데이터가 민감하지 않은 실험, 배치 작업, 파인튜닝에는 적합합니다. Vast.ai는 마켓플레이스이므로 가격과 품질이 호스트마다 다르며, 자체 문서도 개별 호스트는 공식적인 보안 조치가 덜 갖춰져 있을 수 있다고 밝힙니다. 과금은 초 단위이며 온디맨드, 인터럽터블, 예약 옵션이 있습니다(2026년 12월 23일 읽음). 규제 대상이거나 기밀인 데이터에는 Secure Cloud 등급이나 다른 제공업체를 사용하십시오.
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했다고 밝힘(보고서는 NDA 하에 제공)
+- SOC 2 Type II 주장, 호스트는 등급별로 다름
+- Vast.ai는 초 단위로 과금하는 GPU 마켓플레이스이며, "No minimum hours, no rounding up" (최소 이용 시간 없음, 올림 없음)이라고 밝힙니다(2026년 12월 23일 읽음)
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했다고 밝히며, 보고서는 NDA 하에 제공됩니다
+- 빠른 시작 FAQ는 최소 충전액을 $5로 밝힙니다(2026년 12월 23일 읽음)
+- 인스턴스 문서에 따르면 호스트는 자기 머신의 파일에 기술적으로 접근할 수 있으므로, 민감한 데이터에는 Secure Cloud를 사용하십시오
+- **다른 제품:** Vast.ai 홈페이지에는 Clusters(InfiniBand 기반 멀티 노드), Serverless(자동 확장, 컴퓨팅 시간만 과금), Hosting도 소개되어 있습니다(2026년 12월 23일 읽음).
+- **과금은 실제 사용량에 대해 초 단위로 이루어지며, 인스턴스를 시작하기 전에 크레딧을 먼저 충전해야 합니다.** 2026년 12월 23일에 읽었습니다. GPU별 시간당 요금은 호스트에 따라 변하는 실시간 마켓플레이스 값이며 이 리뷰에서 확인하지 않았으므로 GPU별 수치는 날짜를 밝힌 제3자 수치만 기재했습니다.
+- $0.14/hr와 $0.50/hr는 특정 GPU의 가격이 아니라 [Vast.ai CLI 페이지](https://vast.ai/developers/cli)(2026년 12월 23일 읽음)에 안내된 부터 최저가입니다.
+- 빠른 시작 FAQ는 최소 충전액을 $5로 밝힙니다([빠른 시작](https://docs.vast.ai/documentation/get-started/quickstart), 2026년 12월 23일 읽음).
+- 대역폭은 TB당 달러로 바이트 단위 과금되며 머신마다 다릅니다. [과금 문서](https://docs.vast.ai/documentation/reference/billing)에 따르면 인스턴스 상태와 관계없이 부과됩니다. 오퍼 가격에 마우스를 올리면 스토리지와 대역폭 내역이 표시됩니다(2026년 12월 23일 읽음).
+- 제3자 스냅샷이며 PromptQuorum의 측정이 아닙니다. [aliteq](https://aliteq.com/vast-ai-review)는 2026년 12월 18일 시간별 피드에서 RTX 4090의 일반적인 온디맨드 오퍼를 $0.45/hr, 인터럽터블 중앙값을 $0.39/hr로 보고했습니다(2026년 12월 23일 읽음). 실시간 오퍼는 호스트마다 다릅니다.
+- 한국어 velog 가이드([velog](https://velog.io/@dlsdud9098/vast.ai-%EC%82%AC%EC%9A%A9%EB%B2%95), 2025년 7월 6일자)는 SSD 저장과 데이터 전송에 추가 요금이 붙으니 다운로드 비용에 주의하고 사용 후 인스턴스를 삭제하라고 안내합니다. 다른 velog 글([velog](https://velog.io/@zxxzx1515/Vast.ai-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95), 2023년 5월 10일자)은 Stop과 Destroy의 차이를 설
+- **Vast.ai는 마켓플레이스이므로 하드웨어를 운영하는 주체는 선택한 오퍼에 따라 달라집니다.** 아래 설명은 2026년 12월 23일에 읽은 Vast.ai 자체 페이지에서 가져왔습니다.
+- 독립 SOC 2 Type II 감사, 보고서는 NDA 하에 제공
+- **호스트는 자기 머신의 파일에 기술적으로 접근할 수 있습니다:** [인스턴스 관리 문서](https://docs.vast.ai/documentation/instances/managing-instances)가 이를 밝히며, 민감한 데이터에는 검증된 데이터 센터와 암호화를 권합니다(2026년 12월 23일 읽음). 기밀 데이터라면 Secure Cloud가 아닌 호스트는 신뢰할 수 없는 것으로 취급하십시오.
+- **규정 준수의 한계:** [규정 준수 페이지](https://vast.ai/compliance)에 따르면 Vast.ai는 독립 SOC 2 Type II 감사를 완료했고(보고서는 NDA 하에 제공), 요청 시 SOC 3 보고서를 제공하며, 검증 호스트는 비규제 워크로드용이고, HIPAA 준수는 현재 제공되지 않는다고 밝힙니다(2026년 12월 23일 읽음).
+- **재시작과 삭제:** [인스턴스 문서](https://docs.vast.ai/documentation/instances/managing-instances)에 따르면 재시작이 30초 넘게 스케줄링 상태에 머물면 다른 사용자가 GPU를 빌렸을 가능성이 높고, 만료된 인스턴스는 만료 48시간 후 삭제될 수 있습니다(2026년 12월 23일 읽음).
+- **제3자 평가:** SemiAnalysis는 클라우드 평가 [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)에서 Vast.ai를 Bronze 등급에 올렸습니다(2026년 12월자 페이지, 2026년 12월 23일 읽음).
+- Vast.ai의 SOC 2 Type II 설명은 회사의 통제에 관한 것이며 개별 호스트에 대한 보증이 아닙니다. 이는 법률 또는 규정 준수 자문이 아닙니다.
+- **이 리뷰는 PromptQuorum이 직접 테스트한 것이 아닙니다.** 2026년 12월 23일에 읽은 Vast.ai의 공식 페이지를 근거로 작성했습니다.
+- **확인하지 못한 항목:** GPU별 시간당 가격, 가동률과 속도.
+- **제3자 수치:** 가격 스냅샷(aliteq)과 ClusterMAX 등급(SemiAnalysis)은 각 사이트가 보고한 대로 인용했으며 PromptQuorum이 측정한 것이 아닙니다.
+- 컴퓨팅은 실제 사용량에 대해 초 단위로 과금되며, 인스턴스를 시작하기 전에 크레딧을 충전해야 합니다. 스토리지는 인스턴스가 존재하는 동안 중지된 상태에서도 과금됩니다(2026년 12월 23일 읽음).
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했으며 각 워크로드가 권한 없는 Docker 컨테이너에서 실행된다고 밝힙니다. 자체 문서는 개별 호스트가 공식적인 보안 조치가 덜 갖춰져 있을 수 있다고도 밝힙니다. Vast.ai는 Secure Cloud를 민감한 데이터용으로 내세우고 있으니, 본인의 경우에 해당하는 DPA와 인증을 확인하십시오.
+- 과금 문서에 따르면 사용한 크레딧은 환불되지 않으며, 사용하지 않은 크레딧은 보통 웹사이트 채팅으로 지원팀에 문의해 환불받을 수 있습니다. 과금 FAQ는 신용카드로 결제한 미사용 크레딧은 환불할 수 있고 암호화폐로 구매한 크레딧은 환불되지 않는다고도 밝힙니다. 예전 Coinbase Commerce 크레딧은 환불할 수 없습니다.
+- Vast.ai 문서의 빠른 시작 FAQ는 최소 충전액을 $5로 밝히며, 신용카드, BitPay, Crypto.com으로 결제할 수 있다고 안내합니다(2026년 12월 23일 읽음). 인스턴스를 시작하기 전에 크레딧을 충전해야 합니다.
+- Vast.ai는 GPU 대여 마켓플레이스로, 자체 페이지에 SOC 2 Type II 감사, 데이터 처리 계약, 환불 규정이 명시되어 있습니다(2026년 12월 23일 읽음). PromptQuorum은 직접 테스트하지 않았으며 품질은 호스트마다 다릅니다. 공식 도메인 [vast.ai](https://vast.ai/)를 이용하십시오. [GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/)은 2026
+- Vast.ai에서 내 GPU를 빌려줄 수 있습니까?
+- [호스팅 문서](https://docs.vast.ai/host/hosting-overview)에 따르면 가능합니다. 호스트는 자기 머신을 등록하고 설정과 테스트를 직접 책임지며, Vast.ai는 머신을 작동시키기 위한 지원을 제공하지 않습니다. 공개 문서(2026년 12월 23일 읽음)에는 수익 수치가 없으므로 PromptQuorum도 수치를 제시하지 않습니다.
+- Vast.ai는 GDPR 데이터 처리 계약을 제공합니까?
+- Vast.ai는 Vast.ai Inc.가 처리자, 고객이 관리자인 [데이터 처리 계약](https://vast.ai/data-processing-agreement)(영문)을 공개하며, 적정성 결정이 적용되지 않는 경우 EU 표준계약조항을 포함합니다(2026년 12월 23일 읽음). PromptQuorum은 개별 호스트를 대상으로 하는 내용을 찾지 못했습니다. 법률 자문이 아니므로 개인정보 보호 담당자의 검토를 받으십시오.
+- Vast.ai는 온디맨드, 인터럽터블, 예약 가격과 Secure Cloud 등급, 검증 호스트를 갖춘 초 단위 GPU 대여 마켓플레이스입니다. 독립 SOC 2 Type II 감사를 밝히는 한편, 문서에서는 개별 호스트의 보안 조치가 덜 공식적일 수 있다고 설명합니다. PromptQuorum 평가: 직접 테스트가 아닌 2026년 12월 23일에 읽은 Vast.ai 자체 페이지를 근거로 종합 7.6/10점입니다.
+- A Vast.ai é um marketplace de GPUs: hosts independentes e data centers selecionados listam máquinas, e você as aluga por segundo. Esta análise é uma das entradas do nosso panorama dos [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) e cobre como o marketplace funci
+- **A Vast.ai é um marketplace de GPUs por segundo, cujo preço varia por host. Segundo a Vast.ai, hosts podem acessar os arquivos de suas máquinas; não coloque dados sensíveis fora do Secure Cloud.** → [Ver preços da Vast.ai](https://vast.ai/pricing)
+- Sim, para experimentos, jobs em lote e fine-tuning em que uma interrupção é aceitável e os dados não são sensíveis. A Vast.ai é um marketplace, então preços e qualidade variam conforme o host, e a própria documentação diz que hosts individuais podem ter medidas de segurança menos formais. A cobrança
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente (relatório sob NDA)
+- Declaração de SOC 2 Type II; hosts variam por nível
+- A Vast.ai é um marketplace de GPUs cobrado por segundo; declara "No minimum hours, no rounding up" (Sem horas mínimas, sem arredondamento para cima) (lido em 23 de dezembro de 2026)
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente; o relatório está disponível sob NDA
+- O FAQ de início rápido informa um depósito mínimo de US$ 5 (lido em 23 de dezembro de 2026)
+- Segundo os docs de instâncias, os hosts podem acessar tecnicamente os arquivos de suas máquinas; use o Secure Cloud para dados sensíveis
+- **Outros produtos:** a página inicial da Vast.ai também lista Clusters (multinó, com InfiniBand), Serverless (escalonamento automático, paga-se só o tempo de computação) e Hosting (lido em 23 de dezembro de 2026).
+- **A cobrança é por segundo de uso real, e os créditos precisam ser adicionados antes de qualquer instância iniciar.** Lido em 23 de dezembro de 2026. As tarifas por hora de cada GPU são valores ao vivo do marketplace, mudam por host e não foram verificadas nesta análise, então os únicos valores por 
+- A partir de US$ 0,14/h spot e US$ 0,50/h sob demanda (CLI)
+- US$ 5 (FAQ de início rápido)
+- Os valores de US$ 0,14/h e US$ 0,50/h são os pisos "a partir de" anunciados pela Vast.ai em [sua página da CLI](https://vast.ai/developers/cli) (lida em 23 de dezembro de 2026), e não o preço de uma GPU específica.
+- O FAQ de início rápido informa um depósito mínimo de US$ 5 ([início rápido](https://docs.vast.ai/documentation/get-started/quickstart), lido em 23 de dezembro de 2026).
+- A banda é cobrada por byte em US$/TB e varia por máquina; segundo os [docs de cobrança](https://docs.vast.ai/documentation/reference/billing), é cobrada independentemente do estado da instância. Passar o cursor sobre o preço de uma oferta mostra o detalhamento de armazenamento e banda (lido em 23 de
+- Retrato de terceiros, não uma medição do PromptQuorum: a [aliteq](https://aliteq.com/vast-ai-review) informou, no feed por hora de 18 de dezembro de 2026, uma oferta sob demanda típica de RTX 4090 a US$ 0,45/h e uma mediana interruptível de US$ 0,39/h (lido em 23 de dezembro de 2026). As ofertas ao 
+- **A Vast.ai é um marketplace, então quem opera o hardware depende da oferta que você escolher.** As declarações abaixo vêm das páginas da própria Vast.ai, lidas em 23 de dezembro de 2026.
+- Auditoria SOC 2 Type II independente; relatório sob NDA
+- Não disponível atualmente
+- Acesso dos hosts a arquivos
+- Hosts podem acessar tecnicamente os arquivos
+- **Hosts podem acessar tecnicamente os arquivos de suas máquinas:** é o que dizem os [docs de gerenciamento de instâncias](https://docs.vast.ai/documentation/instances/managing-instances), que recomendam data centers verificados e criptografia para dados sensíveis (lido em 23 de dezembro de 2026). Tr
+- **Limites de conformidade:** segundo a [página de conformidade](https://vast.ai/compliance), a Vast.ai concluiu uma auditoria SOC 2 Type II independente (relatório sob NDA), oferece um relatório SOC 3 sob solicitação, destina hosts verificados a cargas não regulamentadas e afirma que a conformidade 
+- **Reinício e exclusão:** segundo os [docs de instâncias](https://docs.vast.ai/documentation/instances/managing-instances), um reinício preso em agendamento por mais de 30 segundos provavelmente indica que outro usuário alugou a GPU, e instâncias expiradas podem ser excluídas 48 horas após a expiraçã
+- **Avaliação independente:** a SemiAnalysis coloca a Vast.ai no nível Bronze das suas avaliações de nuvem [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) (página de dezembro de 2026, lida em 23 de dezembro de 2026).
+- A declaração de SOC 2 Type II da Vast.ai diz respeito aos controles da empresa, e não é uma garantia sobre nenhum host individual. Isto não é aconselhamento jurídico nem de conformidade.
+- Auditoria SOC 2 Type II declarada
+- **Esta análise não foi testada na prática pelo PromptQuorum.** Ela se baseia nas próprias páginas da Vast.ai, lidas em 23 de dezembro de 2026.
+- **Não verificado:** tarifas por hora de cada GPU, tempo de atividade e velocidade.
+- **Números de terceiros:** o retrato de preços (aliteq) e o nível ClusterMAX (SemiAnalysis) são citados como esses sites os relatam; o PromptQuorum não os mediu.
+- A computação é cobrada por segundo de uso real e os créditos precisam ser adicionados antes de iniciar qualquer instância. O armazenamento é cobrado enquanto a instância existir, mesmo parada (lido em 23 de dezembro de 2026).
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente e que cada carga roda em um contêiner Docker sem privilégios. Sua própria documentação também diz que hosts individuais podem ter medidas de segurança menos formais. A Vast.ai posiciona o Secure Cloud para dados sensíveis; conf
+- Segundo a documentação de cobrança, créditos gastos não são reembolsáveis, enquanto créditos não gastos geralmente podem ser reembolsados entrando em contato com o suporte pelo chat do site. O FAQ de cobrança acrescenta que créditos não gastos pagos com cartão de crédito podem ser reembolsados, enqu
+- O FAQ de início rápido da documentação da Vast.ai informa um depósito mínimo de US$ 5, pago com cartão de crédito, BitPay ou Crypto.com (lido em 23 de dezembro de 2026). Os créditos devem ser adicionados antes de iniciar qualquer instância.
+- A Vast.ai é um marketplace de aluguel de GPUs cujas próprias páginas documentam uma auditoria SOC 2 Type II, um acordo de processamento de dados e regras de reembolso (lidas em 23 de dezembro de 2026). O PromptQuorum não a testou na prática, e a qualidade varia por host. Use o domínio oficial [vast.
+- Posso alugar minha própria GPU na Vast.ai?
+- Segundo os [docs de hospedagem](https://docs.vast.ai/host/hosting-overview), sim: os hosts listam suas próprias máquinas e são responsáveis pela configuração e pelos testes, e a Vast.ai não oferece suporte para colocar uma máquina em funcionamento. Os docs públicos (lidos em 23 de dezembro de 2026) 
+- A Vast.ai oferece um acordo de processamento de dados (DPA)?
+- A Vast.ai publica um [acordo de processamento de dados](https://vast.ai/data-processing-agreement) em inglês, em que a Vast.ai Inc. atua como operadora e o cliente como controlador; ele incorpora as cláusulas contratuais padrão da UE quando nenhuma decisão de adequação se aplica (lido em 23 de dezem
+- A Vast.ai é um marketplace de aluguel de GPUs cobrado por segundo, com preços sob demanda, interruptível e reservado, um nível Secure Cloud e hosts verificados. Declara ter concluído uma auditoria SOC 2 Type II independente, enquanto sua documentação observa que hosts individuais podem ter medidas d
+- Vast.ai سوق لتأجير وحدات GPU: يعرض مضيفون مستقلون ومراكز بيانات موثوقة أجهزتهم، وتستأجرها بالثانية. هذه المراجعة إحدى المواد ضمن نظرتنا العامة إلى [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، وتشرح كيف يعمل السوق، وما توثّقه Vast.ai نفسها عن الأسعار ومستويات المضيفين والت
+- **Vast.ai سوق لتأجير GPU بالثانية يعتمد سعره على المضيف الذي تختاره، ويناسب الأعمال الحساسة للتكلفة والتي تتحمل الانقطاع. تذكر Vast.ai أن المضيفين يستطيعون تقنيًا الوصول إلى ملفات أجهزتهم، فلا تضع بيانات حساسة على مضيف خارج Secure Cloud.** → [تحقق من أسعار GPU في Vast.ai](https://vast.ai/pricing)
+- نعم للتجارب والمهام الدفعية والضبط الدقيق حيث يكون الانقطاع مقبولًا والبيانات غير حساسة. Vast.ai سوق، لذا تختلف الأسعار والجودة بحسب المضيف، وتذكر وثائقها نفسها أن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. الفوترة بالثانية مع خيارات عند الطلب وقابلة للمقاطعة ومحجوزة (قُرئ في 23 ديسمبر
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا (التقرير متاح بموجب اتفاقية سرية)
+- ادعاء SOC 2 Type II؛ والمضيفون يختلفون بحسب المستوى
+- Vast.ai سوق GPU بفوترة بالثانية؛ وتذكر «No minimum hours, no rounding up» (قُرئ في 23 ديسمبر 2026)
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا؛ والتقرير متاح بموجب اتفاقية سرية
+- تذكر أسئلة البدء السريع حدًا أدنى للإيداع قدره $5 (قُرئت في 23 ديسمبر 2026)
+- بحسب وثائق النسخ، يستطيع المضيفون تقنيًا الوصول إلى ملفات أجهزتهم؛ فاستخدم Secure Cloud للبيانات الحساسة
+- **منتجات أخرى:** تُدرج الصفحة الرئيسية لـ Vast.ai أيضًا Clusters (متعددة العقد مع InfiniBand) وServerless (توسع تلقائي ودفع مقابل وقت الحوسبة فقط) وHosting (قُرئت في 23 ديسمبر 2026).
+- **الفوترة بالثانية عن الاستخدام الفعلي، ويجب إضافة رصيد قبل بدء أي نسخة.** قُرئ في 23 ديسمبر 2026. أسعار الساعة لكل GPU قيم حية في السوق تتغير بحسب المضيف ولم يُتحقق منها في هذه المراجعة، لذا فإن أرقام GPU الوحيدة هنا مصدرها طرف ثالث ومؤرخة.
+- رقما $0.14/ساعة و$0.50/ساعة هما الحدان الأدنيان المعلنان «من» لدى Vast.ai في [صفحة CLI الخاصة بها](https://vast.ai/developers/cli) (قُرئ في 23 ديسمبر 2026)، وليسا سعر وحدة GPU بعينها.
+- تذكر أسئلة البدء السريع حدًا أدنى للإيداع قدره $5 ([البدء السريع](https://docs.vast.ai/documentation/get-started/quickstart)، قُرئت في 23 ديسمبر 2026).
+- يُفوتر النطاق الترددي لكل بايت بالدولار لكل TB ويختلف بحسب الجهاز؛ وبحسب [وثائق الفوترة](https://docs.vast.ai/documentation/reference/billing) يُحتسب بغض النظر عن حالة النسخة. وعند تمرير المؤشر فوق سعر العرض يظهر تفصيل التخزين والنطاق الترددي (قُرئت في 23 ديسمبر 2026).
+- لقطة من طرف ثالث، وليست قياسًا من PromptQuorum: أوردت [aliteq](https://aliteq.com/vast-ai-review) في تغذيتها الساعية بتاريخ 18 ديسمبر 2026 عرضًا نموذجيًا عند الطلب لـ RTX 4090 بسعر $0.45/ساعة ووسيطًا للقابل للمقاطعة بسعر $0.39/ساعة (قُرئت في 23 ديسمبر 2026). وتختلف العروض الحية بحسب المضيف.
+- **Vast.ai سوق، لذا فإن الجهة التي تشغّل العتاد تعتمد على العرض الذي تختاره.** البيانات أدناه من صفحات Vast.ai نفسها، وقُرئت في 23 ديسمبر 2026.
+- تدقيق SOC 2 Type II مستقل؛ التقرير بموجب NDA
+- يستطيع المضيفون تقنيًا الوصول إلى الملفات
+- **يستطيع المضيفون تقنيًا الوصول إلى ملفات أجهزتهم:** تذكر ذلك [وثائق إدارة النسخ](https://docs.vast.ai/documentation/instances/managing-instances) وتنصح بمراكز بيانات موثوقة وبالتشفير للبيانات الحساسة (قُرئت في 23 ديسمبر 2026). عامل المضيفين خارج Secure Cloud على أنهم غير موثوقين للبيانات السرية.
+- **حدود الامتثال:** بحسب [صفحة الامتثال](https://vast.ai/compliance)، أتمّت Vast.ai تدقيق SOC 2 Type II مستقلًا (التقرير بموجب اتفاقية سرية)، وتتيح تقرير SOC 3 عند الطلب، وتخصص المضيفين الموثقين للأعمال غير المنظَّمة، وتذكر أن الامتثال لـ HIPAA غير متاح حاليًا (قُرئت في 23 ديسمبر 2026).
+- **إعادة التشغيل والحذف:** بحسب [وثائق النسخ](https://docs.vast.ai/documentation/instances/managing-instances)، إذا بقيت إعادة التشغيل في حالة الجدولة أكثر من 30 ثانية فالأرجح أن مستخدمًا آخر استأجر GPU، وقد تُحذف النسخ المنتهية بعد 48 ساعة من انتهائها (قُرئت في 23 ديسمبر 2026).
+- **رأي مستقل:** تدرج SemiAnalysis Vast.ai في فئة Bronze ضمن تقييمات السحابة [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) (صفحة بتاريخ ديسمبر 2026، قُرئت في 23 ديسمبر 2026).
+- بيان SOC 2 Type II لدى Vast.ai يخص ضوابط الشركة، وليس ضمانًا بشأن أي مضيف بعينه. وهذا ليس استشارة قانونية أو استشارة امتثال.
+- تدقيق SOC 2 Type II المعلن
+- **لم تُختبر هذه المراجعة عمليًا من PromptQuorum.** هي مبنية على صفحات Vast.ai نفسها، التي قُرئت في 23 ديسمبر 2026.
+- **لم يُتحقق منه:** أسعار الساعة لكل GPU، وزمن التشغيل، والسرعة.
+- **أرقام الأطراف الثالثة:** لقطة الأسعار (aliteq) وفئة ClusterMAX (SemiAnalysis) مقتبسة كما أوردها هذان الموقعان؛ ولم تقسها PromptQuorum.
+- تُفوتر الحوسبة بالثانية عن الاستخدام الفعلي، ويجب إضافة رصيد قبل بدء أي نسخة. ويُفوتر التخزين ما دامت النسخة موجودة، حتى عند إيقافها (قُرئ في 23 ديسمبر 2026).
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا وأن كل حمل يعمل في حاوية Docker غير مميزة الصلاحيات. وتقول وثائقها أيضًا إن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. وتضع Vast.ai مستوى Secure Cloud للبيانات الحساسة؛ فتأكد من اتفاقية معالجة البيانات (DPA) والشهادات في حالتك.
+- بحسب وثائق الفوترة، الرصيد المُنفَق غير قابل للاسترداد، بينما يمكن عادةً استرداد الرصيد غير المُنفَق بالتواصل مع الدعم عبر دردشة الموقع. وتضيف أسئلة الفوترة أن الرصيد غير المُنفَق المدفوع ببطاقة ائتمان يمكن استرداده، وأن الرصيد المشترى بعملات مشفرة لا يُسترد. ولا يمكن استرداد رصيد Coinbase Commerce 
+- تذكر أسئلة البدء السريع في وثائق Vast.ai حدًا أدنى للإيداع قدره $5، يمكن دفعه ببطاقة ائتمان أو BitPay أو Crypto.com (قُرئت في 23 ديسمبر 2026). ويجب إضافة رصيد قبل بدء أي نسخة.
+- Vast.ai سوق لتأجير GPU، وتوثّق صفحاتها نفسها تدقيق SOC 2 Type II واتفاقية معالجة بيانات وقواعد استرداد (قُرئت في 23 ديسمبر 2026). لم تختبرها PromptQuorum عمليًا، وتختلف الجودة بحسب المضيف. استخدم النطاق الرسمي [vast.ai](https://vast.ai/): فقد نشرت [GroundUp](https://groundup.org.za/article/vast-ai-i
+- هل يمكنني تأجير وحدة GPU الخاصة بي على Vast.ai؟
+- بحسب [وثائق الاستضافة](https://docs.vast.ai/host/hosting-overview)، نعم: يعرض المضيفون أجهزتهم الخاصة ويتحملون مسؤولية إعدادها واختبارها، ولا تقدم Vast.ai دعمًا لتشغيل جهاز لا يعمل. ولا تذكر الوثائق العامة (قُرئت في 23 ديسمبر 2026) أرقام أرباح، لذا لا تذكر PromptQuorum أي رقم.
+- هل تقدم Vast.ai اتفاقية معالجة بيانات متوافقة مع GDPR؟
+- تنشر Vast.ai [اتفاقية معالجة بيانات](https://vast.ai/data-processing-agreement) (بالإنجليزية) تعمل فيها Vast.ai Inc. معالِجًا ويكون العميل مسؤول التحكم، وتتضمن البنود التعاقدية النموذجية للاتحاد الأوروبي حين لا ينطبق قرار كفاية (قُرئت في 23 ديسمبر 2026). ولم تجد PromptQuorum فيها بيانًا يشمل المضيفي
+- Vast.ai سوق لتأجير GPU بالثانية بتسعير عند الطلب وقابل للمقاطعة ومحجوز، ومستوى Secure Cloud ومضيفين موثقين. تذكر إتمامها تدقيق SOC 2 Type II مستقلًا، بينما تشير وثائقها إلى أن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. تقييم PromptQuorum: 7.6/10 إجمالًا، بناءً على صفحات Vast.ai نفسها ا
+
+## 2026-12-23 (vs origin/main)
+- Vast.ai is a GPU marketplace: independent hosts and vetted datacenters list machines, and you rent them by the second. This review is one entry in our overview of the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), and it covers how the marketplace works, what Vast.ai itself d
+- Vast.ai review 2026: is it legit and safe? A documentation-based look at prices, the $5 minimum deposit, host security, SOC 2 audit and refund rules.
+- **Vast.ai is a per-second GPU rental marketplace whose price depends on the host you pick, which suits cost-sensitive work that tolerates interruptions. Vast.ai says hosts can technically access files on their machines, so keep sensitive data off non-Secure Cloud hosts.** → [Check Vast.ai GPU prices
+- Yes for experiments, batch jobs and fine-tuning where an interruption is acceptable and the data is not sensitive. Vast.ai is a marketplace, so prices and quality vary by host, and its own docs say hosts run by individuals may follow looser security practices. Billing is per second with on-demand, i
+- Vast.ai states it has completed an independent SOC 2 Type II examination (report under NDA)
+- SOC 2 Type II claim; hosts differ by tier
+- Vast.ai is a GPU marketplace billed per second; it states "No minimum hours, no rounding up" (read on 23 December 2026)
+- Vast.ai states it has completed an independent SOC 2 Type II examination; the report is available under NDA
+- The quickstart FAQ states a minimum deposit of $5 (read on 23 December 2026)
+- Per the instance docs, hosts can technically access files on their machines; use Secure Cloud for sensitive data
+- **Rent on Vast.ai when price and GPU choice matter more than uniformity, and when an interruption or a slower host costs you little.** It fits fine-tuning with checkpoints, batch jobs, benchmarking and trying a model before buying a card. If you are weighing renting against owning, the [local LLM co
+- **Other products:** the Vast.ai home page also lists Clusters (multi-node, with InfiniBand), Serverless (autoscaling, pay only for compute time) and Hosting (read on 23 December 2026).
+- **Billing is per second for actual usage, and credits must be added before any instance starts.** Read on 23 December 2026. Per-GPU hourly rates are live marketplace values that change by host and were not verified in this review, so the only per-GPU figures here are third-party and dated.
+- The $0.14/hr and $0.50/hr figures are Vast.ai\'s advertised "from" floors on [its CLI page](https://vast.ai/developers/cli) (read on 23 December 2026), not the price of a specific GPU.
+- The quickstart FAQ states a minimum deposit of $5 ([quickstart](https://docs.vast.ai/documentation/get-started/quickstart), read on 23 December 2026).
+- Bandwidth is billed per byte in $/TB and varies by machine; the [billing docs](https://docs.vast.ai/documentation/reference/billing) say it is charged regardless of instance state. Hovering over an offer\'s price shows the storage and bandwidth breakdown (read on 23 December 2026).
+- Third-party snapshot, not a PromptQuorum measurement: [aliteq](https://aliteq.com/vast-ai-review) reported a typical on-demand RTX 4090 offer at $0.45/hr and an interruptible median of $0.39/hr in its hourly feed of 18 December 2026 (read on 23 December 2026). Live offers differ by host.
+- **Vast.ai is a marketplace, so the party running the hardware depends on the offer you choose.** Statements below are from Vast.ai\'s own pages, read on 23 December 2026.
+- Independent SOC 2 Type II examination; report under NDA
+- Hosts can technically access files on their machines
+- **Hosts can technically access files on their machines:** the [instance management docs](https://docs.vast.ai/documentation/instances/managing-instances) say so and advise verified datacenters and encryption for sensitive data (read on 23 December 2026). Treat hosts outside Secure Cloud as untrusted
+- **Compliance limits:** the [compliance page](https://vast.ai/compliance) says Vast.ai completed an independent SOC 2 Type II examination (report under NDA), offers a SOC 3 report on request, positions verified hosts for non-regulated workloads and states that HIPAA compliance is not currently availa
+- **Restarts and deletion:** the [instance docs](https://docs.vast.ai/documentation/instances/managing-instances) say a restart stuck in scheduling for more than 30 seconds likely means another user has rented the GPU, and that expired instances may be deleted 48 hours after expiration (read on 23 Dec
+- **Independent view:** SemiAnalysis lists Vast.ai in the Bronze tier of its [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) cloud ratings (page dated December 2026, read on 23 December 2026).
+- Vast.ai\'s SOC 2 Type II statement concerns the company\'s controls, not a guarantee about any individual host. This is not legal or compliance advice.
+- Stated SOC 2 Type II examination
+- **This review has not been hands-on tested by PromptQuorum.** It is built from Vast.ai\'s own pages, read on 23 December 2026.
+- **Not verified:** per-GPU hourly prices, uptime and speed.
+- **Third-party figures:** the price snapshot (aliteq) and the ClusterMAX tier (SemiAnalysis) are cited as reported by those sites; PromptQuorum did not measure them.
+- Compute is billed by the second for actual usage and credits must be added before starting any instance. Storage is billed while the instance exists, even when stopped (read on 23 December 2026).
+- Vast.ai states it has completed an independent SOC 2 Type II examination and that each workload runs in an unprivileged Docker container. Its own docs also say hosts run by individuals may follow looser security practices. Vast.ai positions Secure Cloud for sensitive data; confirm its DPA and certif
+- Per the billing docs, spent credits are not refundable, while unspent credits can usually be refunded by contacting support through the website chat. The billing FAQ adds that unspent credits paid by credit card can be refunded, while credits bought with crypto are not refunded. Legacy Coinbase Comm
+- The quickstart FAQ in the Vast.ai docs states a minimum deposit of $5, payable by credit card, BitPay or Crypto.com (read on 23 December 2026). Credits must be added before any instance starts.
+- Vast.ai is a GPU rental marketplace whose own pages document a SOC 2 Type II examination, a data processing agreement and refund rules (read on 23 December 2026). PromptQuorum has not hands-on tested it, and quality differs by host. Use the official [vast.ai](https://vast.ai/) domain: [GroundUp](htt
+- Can I rent out my own GPU on Vast.ai?
+- According to the [hosting docs](https://docs.vast.ai/host/hosting-overview), yes: hosts list their own machines and are responsible for setup and testing, and Vast.ai does not offer support for getting a machine working. The public docs read on 23 December 2026 state no earnings figures, so PromptQu
+- Does Vast.ai offer a GDPR data processing agreement?
+- Vast.ai publishes a [data processing agreement](https://vast.ai/data-processing-agreement) in English in which Vast.ai Inc. acts as processor and the customer as controller, with the EU standard contractual clauses incorporated where no adequacy decision applies (read on 23 December 2026). PromptQuo
+- Vast.ai is a per-second GPU rental marketplace with on-demand, interruptible and reserved pricing, a Secure Cloud tier and verified hosts. It states an independent SOC 2 Type II examination, while its docs note that hosts run by individuals may follow looser security practices. PromptQuorum assessme
+- Vast.ai ist ein GPU-Marktplatz: Unabhängige Hosts und geprüfte Rechenzentren listen Maschinen, die Sie sekundengenau mieten. Diese Rezension ist ein Eintrag in unserem Überblick über die [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers). Sie behandelt, wie der Marktplatz funk
+- **Vast.ai ist ein GPU-Mietmarktplatz mit Abrechnung pro Sekunde; der Preis hängt vom Host ab. Laut Vast.ai können Hosts technisch auf Dateien zugreifen; keine sensiblen Daten außerhalb der Secure Cloud.** → [Vast.ai-Preise ansehen](https://vast.ai/pricing)
+- Ja für Experimente, Batch-Jobs und Fine-Tuning, bei denen eine Unterbrechung akzeptabel ist und die Daten nicht sensibel sind. Vast.ai ist ein Marktplatz, daher variieren Preise und Qualität je nach Host, und die eigene Doku sagt, dass einzelne Hosts weniger formale Sicherheitsmaßnahmen haben können
+- Modell: Marktplatz aus Hosts und Rechenzentren, pro Sekunde gemietet
+- Vast.ai gibt an, eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen zu haben (Bericht unter NDA)
+- SOC-2-Type-II-Angabe; Hosts unterscheiden sich je Stufe
+- Vast.ai ist ein GPU-Marktplatz mit Abrechnung pro Sekunde; er nennt „No minimum hours, no rounding up“ (keine Mindeststunden, kein Aufrunden) (gelesen am 23. Dezember 2026)
+- Vast.ai gibt an, eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen zu haben; der Bericht ist unter NDA erhältlich
+- Die Quickstart-FAQ nennt eine Mindesteinzahlung von 5 $ (gelesen am 23. Dezember 2026)
+- Laut Instanz-Docs können Hosts technisch auf Dateien ihrer Maschinen zugreifen; nutzen Sie für sensible Daten die Secure Cloud
+- **Weitere Produkte:** Die Vast.ai-Startseite führt außerdem Clusters (Multi-Node, mit InfiniBand), Serverless (Autoskalierung, Abrechnung nur der Rechenzeit) und Hosting auf (gelesen am 23. Dezember 2026).
+- **Abgerechnet wird pro Sekunde für die tatsächliche Nutzung, und Guthaben muss aufgeladen werden, bevor eine Instanz startet.** Gelesen am 23. Dezember 2026. Stundenpreise pro GPU sind Live-Marktplatzwerte, die sich je Host ändern und in dieser Rezension nicht verifiziert wurden; daher sind die einz
+- Die Werte 0,14 $/Std. und 0,50 $/Std. sind die beworbenen „ab“-Untergrenzen von Vast.ai auf [seiner CLI-Seite](https://vast.ai/developers/cli) (gelesen am 23. Dezember 2026), nicht der Preis einer bestimmten GPU.
+- Die Quickstart-FAQ nennt eine Mindesteinzahlung von 5 $ ([Quickstart](https://docs.vast.ai/documentation/get-started/quickstart), gelesen am 23. Dezember 2026).
+- Bandbreite wird pro Byte in $/TB abgerechnet und variiert je Maschine; laut [Abrechnungsdoku](https://docs.vast.ai/documentation/reference/billing) fällt sie unabhängig vom Instanzstatus an. Der Mauszeiger über dem Angebotspreis zeigt die Aufschlüsselung von Speicher und Bandbreite (gelesen am 23. D
+- Momentaufnahme eines Dritten, keine Messung von PromptQuorum: [aliteq](https://aliteq.com/vast-ai-review) nannte in seinem Stundenfeed vom 18. Dezember 2026 ein typisches On-Demand-Angebot für eine RTX 4090 mit 0,45 $/Std. und einen unterbrechbaren Median von 0,39 $/Std. (gelesen am 23. Dezember 202
+- **Vast.ai ist ein Marktplatz, daher hängt es vom gewählten Angebot ab, wer die Hardware betreibt.** Die Angaben unten stammen von Vast.ai-eigenen Seiten, gelesen am 23. Dezember 2026.
+- Unabhängige SOC-2-Type-II-Prüfung; Bericht unter NDA
+- Hosts können technisch auf Dateien zugreifen
+- **Hosts können technisch auf Dateien ihrer Maschinen zugreifen:** Das sagen die [Docs zur Instanzverwaltung](https://docs.vast.ai/documentation/instances/managing-instances), die für sensible Daten verifizierte Rechenzentren und Verschlüsselung empfehlen (gelesen am 23. Dezember 2026). Betrachten Si
+- **Grenzen der Compliance:** Laut [Compliance-Seite](https://vast.ai/compliance) hat Vast.ai eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen (Bericht unter NDA), bietet auf Anfrage einen SOC-3-Bericht an, sieht verifizierte Hosts für nicht regulierte Workloads vor und gibt an, dass HIPAA-Konform
+- **Neustart und Löschung:** Laut den [Instanz-Docs](https://docs.vast.ai/documentation/instances/managing-instances) deutet ein Neustart, der länger als 30 Sekunden im Status „Scheduling“ hängt, wahrscheinlich darauf hin, dass ein anderer Nutzer die GPU gemietet hat; abgelaufene Instanzen können 48 S
+- **Unabhängige Einordnung:** SemiAnalysis führt Vast.ai in der Bronze-Stufe seiner [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)-Cloud-Bewertungen (Seite vom Dezember 2026, gelesen am 23. Dezember 2026).
+- Vast.ais SOC-2-Type-II-Angabe betrifft die Kontrollen des Unternehmens, nicht eine Garantie für einen einzelnen Host. Das ist keine Rechts- oder Compliance-Beratung.
+- Angegebene SOC-2-Type-II-Prüfung
+- **Diese Rezension wurde von PromptQuorum nicht praktisch getestet.** Sie basiert auf Vast.ai-eigenen Seiten, gelesen am 23. Dezember 2026.
+- **Nicht verifiziert:** Stundenpreise pro GPU, Verfügbarkeit und Geschwindigkeit.
+- **Angaben Dritter:** Preis-Momentaufnahme (aliteq) und ClusterMAX-Stufe (SemiAnalysis) werden so zitiert, wie die jeweiligen Seiten sie berichten; PromptQuorum hat sie nicht gemessen.
+- Compute wird sekundengenau für die tatsächliche Nutzung abgerechnet, und vor dem Start jeder Instanz muss Guthaben aufgeladen werden. Speicher wird abgerechnet, solange die Instanz existiert, auch wenn sie gestoppt ist (gelesen am 23. Dezember 2026).
+- Vast.ai gibt an, dass es eine unabhängige SOC-2-Type-II-Prüfung abgeschlossen hat und dass jeder Workload in einem unprivilegierten Docker-Container läuft. Die eigene Doku sagt aber auch, dass einzelne Hosts weniger formale Sicherheitsmaßnahmen haben können. Vast.ai positioniert Secure Cloud für sen
+- Laut Abrechnungsdoku ist verbrauchtes Guthaben nicht erstattbar, nicht verbrauchtes lässt sich in der Regel über den Support-Chat auf der Website erstatten. Die Abrechnungs-FAQ ergänzt, dass sich nicht verbrauchtes Guthaben bei Kreditkartenzahlung erstatten lässt, mit Krypto gekauftes Guthaben jedoc
+- Die Quickstart-FAQ in der Vast.ai-Doku nennt eine Mindesteinzahlung von 5 $, zahlbar per Kreditkarte, BitPay oder Crypto.com (gelesen am 23. Dezember 2026). Guthaben muss aufgeladen werden, bevor eine Instanz startet.
+- Vast.ai ist ein GPU-Mietmarktplatz; auf seinen eigenen Seiten sind eine SOC-2-Type-II-Prüfung, ein Auftragsverarbeitungsvertrag und Erstattungsregeln dokumentiert (gelesen am 23. Dezember 2026). PromptQuorum hat ihn nicht praktisch getestet, und die Qualität unterscheidet sich je Host. Nutzen Sie di
+- Kann ich meine eigene GPU bei Vast.ai vermieten?
+- Laut den [Hosting-Docs](https://docs.vast.ai/host/hosting-overview) ja: Hosts listen ihre eigenen Maschinen und sind für Einrichtung und Tests selbst verantwortlich; Vast.ai bietet keinen Support, um eine Maschine zum Laufen zu bringen. Die öffentlichen Docs (gelesen am 23. Dezember 2026) nennen kei
+- Bietet Vast.ai einen DSGVO-Auftragsverarbeitungsvertrag an?
+- Vast.ai veröffentlicht einen [Auftragsverarbeitungsvertrag](https://vast.ai/data-processing-agreement) auf Englisch, in dem Vast.ai Inc. als Auftragsverarbeiter und der Kunde als Verantwortlicher auftritt; die EU-Standardvertragsklauseln sind einbezogen, soweit kein Angemessenheitsbeschluss gilt (ge
+- Vast.ai ist ein GPU-Mietmarktplatz mit Abrechnung pro Sekunde, mit On-Demand-, unterbrechbaren und reservierten Preisen, einer Secure-Cloud-Stufe und verifizierten Hosts. Er gibt eine unabhängige SOC-2-Type-II-Prüfung an, während seine Doku vermerkt, dass einzelne Hosts weniger formale Sicherheitsma
+- Avis sur Vast.ai (2026) : prix de la place de marché et fiabilité
+- Avis Vast.ai 2026 : prix de la place de marché, fiabilité
+- Vast.ai est une place de marché de GPU : des hôtes indépendants et des centres de données sélectionnés y listent des machines, que vous louez à la seconde. Cet avis est l\'une des entrées de notre vue d\'ensemble des [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers)
+- Avis Vast.ai 2026 : place de marché GPU, tarifs à la demande vs interruptibles, Secure Cloud vs hôtes vérifiés, SOC 2 et pour qui il ne convient pas.
+- Avis Vast.ai (2026) : place de marché GPU à la seconde, à la demande vs interruptible, Secure Cloud vs hôtes vérifiés, et ce que sa documentation dit des données. Faits tirés des pages officielles.
+- **Vast.ai est une place de marché de GPU à la seconde dont le prix dépend de l\'hôte. Selon Vast.ai, les hôtes peuvent accéder aux fichiers de leurs machines ; pas de données sensibles hors Secure Cloud.** → [Prix GPU Vast.ai](https://vast.ai/pricing)
+- Oui pour les expériences, les traitements par lots et le fine-tuning, quand une interruption est acceptable et que les données ne sont pas sensibles. Vast.ai est une place de marché : les prix et la qualité varient selon l\'hôte, et sa propre documentation indique que les hôtes individuels peuvent a
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant (rapport sous accord de confidentialité)
+- Déclaration SOC 2 Type II ; les hôtes diffèrent selon le niveau
+- Vast.ai est une place de marché de GPU facturée à la seconde ; elle indique « No minimum hours, no rounding up » (pas d\'heures minimales, pas d\'arrondi supérieur) (lu le 23 décembre 2026)
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant ; le rapport est disponible sous accord de confidentialité
+- La FAQ de démarrage indique un dépôt minimum de 5 $ (lue le 23 décembre 2026)
+- Selon la documentation des instances, les hôtes peuvent techniquement accéder aux fichiers de leurs machines ; utilisez Secure Cloud pour les données sensibles
+- **Louez sur Vast.ai quand le prix et le choix de GPU comptent plus que l\'uniformité, et qu\'une interruption ou un hôte plus lent vous coûte peu.** Il convient au fine-tuning avec checkpoints, aux traitements par lots, aux benchmarks et à l\'essai d\'un modèle avant d\'acheter une carte. Si vous hé
+- **Autres produits :** la page d\'accueil de Vast.ai liste aussi Clusters (multi-nœuds, avec InfiniBand), Serverless (mise à l\'échelle automatique, paiement du seul temps de calcul) et Hosting (lue le 23 décembre 2026).
+- **La facturation se fait à la seconde sur l\'usage réel, et des crédits doivent être ajoutés avant qu\'une instance ne démarre.** Lu le 23 décembre 2026. Les tarifs horaires par GPU sont des valeurs de marché en direct, qui changent selon l\'hôte et n\'ont pas été vérifiées dans cet avis : les seuls
+- Les montants de 0.14 $/h et 0.50 $/h sont les prix d\'appel « dès » affichés par Vast.ai sur [sa page CLI](https://vast.ai/developers/cli) (lue le 23 décembre 2026), et non le prix d\'un GPU précis.
+- La FAQ de démarrage indique un dépôt minimum de 5 $ ([démarrage rapide](https://docs.vast.ai/documentation/get-started/quickstart), lue le 23 décembre 2026).
+- La bande passante est facturée à l\'octet en $/To et varie selon la machine ; selon la [documentation de facturation](https://docs.vast.ai/documentation/reference/billing), elle est facturée quel que soit l\'état de l\'instance. Survoler le prix d\'une offre affiche le détail du stockage et de la ba
+- Instantané d\'un tiers, pas une mesure de PromptQuorum : [aliteq](https://aliteq.com/vast-ai-review) a relevé, dans son flux horaire du 18 décembre 2026, une offre à la demande typique de RTX 4090 à 0,45 $/h et une médiane interruptible à 0,39 $/h (lu le 23 décembre 2026). Les offres en direct varie
+- **Vast.ai est une place de marché : la partie qui exploite le matériel dépend de l\'offre choisie.** Les déclarations ci-dessous proviennent des pages de Vast.ai, lues le 23 décembre 2026.
+- Audit SOC 2 Type II indépendant ; rapport sous NDA
+- Pas disponible actuellement
+- Accès des hôtes aux fichiers
+- Les hôtes peuvent techniquement accéder aux fichiers
+- **Les hôtes peuvent techniquement accéder aux fichiers de leurs machines :** la [documentation de gestion des instances](https://docs.vast.ai/documentation/instances/managing-instances) l\'indique et conseille des centres de données vérifiés et le chiffrement pour les données sensibles (lue le 23 dé
+- **Limites de conformité :** selon la [page de conformité](https://vast.ai/compliance), Vast.ai a achevé un audit SOC 2 Type II indépendant (rapport sous NDA), propose un rapport SOC 3 sur demande, destine les hôtes vérifiés aux charges non réglementées et indique que la conformité HIPAA n\'est pas d
+- **Redémarrage et suppression :** selon la [documentation des instances](https://docs.vast.ai/documentation/instances/managing-instances), un redémarrage bloqué plus de 30 secondes en planification signifie probablement qu\'un autre utilisateur a loué le GPU, et les instances expirées peuvent être su
+- **Évaluation indépendante :** SemiAnalysis classe Vast.ai dans le niveau Bronze de ses évaluations cloud [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) (page datée de décembre 2026, lue le 23 décembre 2026).
+- La déclaration SOC 2 Type II de Vast.ai concerne les contrôles de l\'entreprise, et non une garantie sur un hôte donné. Ceci ne constitue pas un conseil juridique ni de conformité.
+- Audit SOC 2 Type II déclaré
+- **Pods gérés avec séparation Secure/Community :** [avis sur Runpod](/fr/power-local-llm/runpod-review).
+- **Autre place de marché de GPU communautaire :** [avis sur Clore.ai](/fr/power-local-llm/clore-ai-review), libellée en crypto.
+- Des fournisseurs plus grands comme [Lambda](https://lambda.ai/) et [CoreWeave](https://www.coreweave.com/) sont des clouds à opérateur unique ; cet avis n\'a pas vérifié leurs prix.
+- **Cet avis n\'a pas été réalisé en conditions réelles par PromptQuorum.** Il repose sur les pages de Vast.ai, lues le 23 décembre 2026.
+- **Non vérifié :** tarifs horaires par GPU, disponibilité et vitesse.
+- **Chiffres de tiers :** l\'instantané de prix (aliteq) et le niveau ClusterMAX (SemiAnalysis) sont cités tels que ces sites les rapportent ; PromptQuorum ne les a pas mesurés.
+- Le calcul est facturé à la seconde sur l\'usage réel, et des crédits doivent être ajoutés avant de démarrer une instance. Le stockage est facturé tant que l\'instance existe, même arrêtée (lu le 23 décembre 2026).
+- Vast.ai indique avoir achevé un audit SOC 2 Type II indépendant et que chaque charge s\'exécute dans un conteneur Docker non privilégié. Sa documentation précise aussi que les hôtes individuels peuvent avoir des mesures de sécurité moins formelles. Vast.ai positionne Secure Cloud pour les données se
+- Selon la documentation de facturation, les crédits dépensés ne sont pas remboursables, tandis que les crédits non dépensés peuvent généralement être remboursés en contactant le support via le chat du site. La FAQ de facturation précise que les crédits non dépensés payés par carte bancaire peuvent êt
+- La FAQ de démarrage de la documentation Vast.ai indique un dépôt minimum de 5 $, payable par carte bancaire, BitPay ou Crypto.com (lue le 23 décembre 2026). Des crédits doivent être ajoutés avant le démarrage d\'une instance.
+- Vast.ai est une place de marché de location de GPU dont les propres pages documentent un audit SOC 2 Type II, un contrat de traitement des données et des règles de remboursement (lues le 23 décembre 2026). PromptQuorum ne l\'a pas testé en conditions réelles, et la qualité varie selon l\'hôte. Utili
+- Puis-je louer mon propre GPU sur Vast.ai ?
+- Selon la [documentation d\'hébergement](https://docs.vast.ai/host/hosting-overview), oui : les hôtes listent leurs propres machines et sont responsables de la configuration et des tests, et Vast.ai n\'offre pas de support pour mettre une machine en état de marche. La documentation publique (lue le 2
+- Vast.ai propose-t-il un contrat de traitement des données conforme au RGPD ?
+- Vast.ai publie un [contrat de traitement des données](https://vast.ai/data-processing-agreement) en anglais, où Vast.ai Inc. agit comme sous-traitant et le client comme responsable du traitement ; les clauses contractuelles types de l\'UE y sont intégrées lorsqu\'aucune décision d\'adéquation ne s\'
+- [Meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) : la vue d\'ensemble dont fait partie cet avis
+- [Avis sur Runpod](/fr/power-local-llm/runpod-review) : les pods gérés comparés
+- [Avis sur Clore.ai](/fr/power-local-llm/clore-ai-review) : une autre place de marché de GPU
+- Avis sur Vast.ai (2026) : prix de la place de marché et fiabilité
+- Vast.ai est une place de marché de location de GPU facturée à la seconde, avec des tarifs à la demande, interruptibles et réservés, un niveau Secure Cloud et des hôtes vérifiés. Elle indique avoir achevé un audit SOC 2 Type II indépendant, tandis que sa documentation précise que les hôtes individuel
+- Vast.ai es un marketplace de GPUs: hosts independientes y centros de datos verificados listan máquinas y tú las alquilas por segundos. Este análisis es una entrada de nuestra guía de los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) y cubre cómo funciona el ma
+- **Vast.ai es un marketplace de GPUs por segundo cuyo precio depende del host. Según Vast.ai, los hosts pueden acceder a los archivos de sus máquinas; no pongas datos sensibles fuera de Secure Cloud.** → [Precios en Vast.ai](https://vast.ai/pricing)
+- Sí, para experimentos, trabajos por lotes y fine-tuning donde una interrupción es aceptable y los datos no son sensibles. Vast.ai es un marketplace, así que los precios y la calidad varían según el host, y sus propios docs dicen que los hosts individuales pueden tener medidas de seguridad menos form
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente (informe bajo NDA)
+- Afirma SOC 2 Type II; los hosts difieren según el nivel
+- Vast.ai es un marketplace de GPUs facturado por segundo; afirma "No minimum hours, no rounding up" (leído el 23 de diciembre de 2026)
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente; el informe está disponible bajo NDA
+- La FAQ de inicio rápido indica un depósito mínimo de 5 $ (leído el 23 de diciembre de 2026)
+- Según los docs de instancias, los hosts pueden acceder técnicamente a los archivos de sus máquinas; usa Secure Cloud para datos sensibles
+- **Otros productos:** la página de inicio de Vast.ai también lista Clusters (multinodo, con InfiniBand), Serverless (escalado automático, pagas solo el tiempo de cómputo) y Hosting (leído el 23 de diciembre de 2026).
+- **La facturación es por segundo según el uso real, y hay que añadir créditos antes de que arranque cualquier instancia.** Leído el 23 de diciembre de 2026. Las tarifas por hora de cada GPU son valores de marketplace en vivo que cambian según el host y no se verificaron en este análisis, así que las 
+- 5 $ (FAQ de inicio rápido)
+- Las cifras de 0,14 $/h y 0,50 $/h son los mínimos "desde" anunciados por Vast.ai en [su página de la CLI](https://vast.ai/developers/cli) (leída el 23 de diciembre de 2026), no el precio de una GPU concreta.
+- La FAQ de inicio rápido indica un depósito mínimo de 5 $ ([inicio rápido](https://docs.vast.ai/documentation/get-started/quickstart), leído el 23 de diciembre de 2026).
+- El ancho de banda se factura por byte en $/TB y varía según la máquina; según los [docs de facturación](https://docs.vast.ai/documentation/reference/billing), se cobra sea cual sea el estado de la instancia. Al pasar el cursor sobre el precio de una oferta aparece el desglose de almacenamiento y anc
+- Instantánea de un tercero, no una medición de PromptQuorum: [aliteq](https://aliteq.com/vast-ai-review) informó, en su feed horario del 18 de diciembre de 2026, de una oferta on-demand típica de RTX 4090 a 0,45 $/h y una mediana interrumpible de 0,39 $/h (leído el 23 de diciembre de 2026). Las ofert
+- **Vast.ai es un marketplace, así que quién opera el hardware depende de la oferta que elijas.** Las declaraciones de abajo proceden de las propias páginas de Vast.ai, leídas el 23 de diciembre de 2026.
+- Auditoría SOC 2 Type II independiente; informe bajo NDA
+- No disponible actualmente
+- Acceso de hosts a archivos
+- Los hosts pueden acceder técnicamente a los archivos
+- **Los hosts pueden acceder técnicamente a los archivos de sus máquinas:** lo dicen los [docs de gestión de instancias](https://docs.vast.ai/documentation/instances/managing-instances), que aconsejan centros de datos verificados y cifrado para datos sensibles (leído el 23 de diciembre de 2026). Trata
+- **Límites de cumplimiento:** según la [página de cumplimiento](https://vast.ai/compliance), Vast.ai completó una auditoría SOC 2 Type II independiente (informe bajo NDA), ofrece un informe SOC 3 si se solicita, destina los hosts verificados a cargas no reguladas y afirma que el cumplimiento de HIPAA
+- **Reinicio y borrado:** según los [docs de instancias](https://docs.vast.ai/documentation/instances/managing-instances), un reinicio atascado más de 30 segundos en programación probablemente indica que otro usuario alquiló la GPU, y las instancias caducadas pueden borrarse 48 horas después de la cad
+- **Valoración independiente:** SemiAnalysis sitúa a Vast.ai en el nivel Bronze de sus valoraciones de nube [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) (página de diciembre de 2026, leída el 23 de diciembre de 2026).
+- La declaración SOC 2 Type II de Vast.ai se refiere a los controles de la empresa, no es una garantía sobre ningún host concreto. Esto no es asesoramiento legal ni de cumplimiento.
+- Auditoría SOC 2 Type II declarada
+- **PromptQuorum no ha probado Vast.ai en la práctica.** Este análisis se basa en las propias páginas de Vast.ai, leídas el 23 de diciembre de 2026.
+- **No verificado:** precios por hora de cada GPU, tiempo de actividad y velocidad.
+- **Cifras de terceros:** la instantánea de precios (aliteq) y el nivel ClusterMAX (SemiAnalysis) se citan tal como los informan esos sitios; PromptQuorum no los midió.
+- El cómputo se factura por segundo según el uso real y hay que añadir créditos antes de iniciar cualquier instancia. El almacenamiento se factura mientras la instancia exista, incluso detenida (leído el 23 de diciembre de 2026).
+- Vast.ai afirma haber completado una auditoría SOC 2 Type II independiente y que cada carga se ejecuta en un contenedor Docker sin privilegios. Sus propios docs también dicen que los hosts individuales pueden tener medidas de seguridad menos formales. Vast.ai posiciona Secure Cloud para datos sensibl
+- Según los docs de facturación, los créditos gastados no son reembolsables, mientras que los no gastados normalmente se pueden reembolsar contactando con soporte mediante el chat del sitio web. La FAQ de facturación añade que los créditos no gastados pagados con tarjeta de crédito pueden reembolsarse
+- La FAQ de inicio rápido de los docs de Vast.ai indica un depósito mínimo de 5 $, pagadero con tarjeta de crédito, BitPay o Crypto.com (leído el 23 de diciembre de 2026). Hay que añadir créditos antes de que arranque cualquier instancia.
+- Vast.ai es un marketplace de alquiler de GPUs cuyas propias páginas documentan una auditoría SOC 2 Type II, un acuerdo de tratamiento de datos y reglas de reembolso (leídas el 23 de diciembre de 2026). PromptQuorum no lo ha probado en la práctica y la calidad varía según el host. Usa el dominio ofic
+- ¿Puedo alquilar mi propia GPU en Vast.ai?
+- Según los [docs de hosting](https://docs.vast.ai/host/hosting-overview), sí: los hosts listan sus propias máquinas y son responsables de la configuración y las pruebas, y Vast.ai no ofrece soporte para poner en marcha una máquina. Los docs públicos (leídos el 23 de diciembre de 2026) no indican cifr
+- ¿Ofrece Vast.ai un acuerdo de tratamiento de datos conforme al RGPD?
+- Vast.ai publica un [acuerdo de tratamiento de datos](https://vast.ai/data-processing-agreement) en inglés, en el que Vast.ai Inc. actúa como encargado y el cliente como responsable; incorpora las cláusulas contractuales tipo de la UE cuando no se aplica una decisión de adecuación (leído el 23 de dic
+- Vast.ai es un marketplace de alquiler de GPUs por segundo con precios on-demand, interrumpible y reservado, un nivel Secure Cloud y hosts verificados. Afirma haber completado una auditoría SOC 2 Type II independiente, mientras que sus docs señalan que los hosts individuales pueden tener medidas de s
+- Vast.aiはGPUマーケットプレイスです。独立したホストや審査済みのデータセンターがマシンを出品し、利用者は秒単位で借ります。このレビューは、[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)の比較記事に属する1本で、マーケットプレイスの仕組み、Vast.ai自身が公開している料金、ホスト階層、データの扱い、そして低価格とホスト品質のばらつきとのトレードオフを解説します。以下の価格とセキュリティに関する記述はすべてVast.aiの公式ページ（2026年12月23日に読み取り）によるもので、確認できなかった数値は
+- **Vast.aiは、選ぶホストによって価格が変わる秒単位のGPUレンタルマーケットプレイスで、コスト重視で中断を許容できる作業に向いています。Vast.aiによると、ホストは自分のマシン上のファイルに技術的にアクセスできるため、Secure Cloud以外のホストに機微なデータを置かないでください。** → [Vast.aiのGPU料金を確認](https://vast.ai/pricing)
+- 中断が許容でき、データが機微でない実験、バッチ処理、ファインチューニングには適しています。Vast.aiはマーケットプレイスのため、価格と品質はホストによって異なり、公式ドキュメントにも個々のホストはセキュリティ対策が形式的でない場合があると記載されています。課金は秒単位で、オンデマンド、中断可能、リザーブドの選択肢があります（2026年12月23日に読み取り）。規制対象や機密のデータには、Secure Cloud階層か別のプロバイダーを使ってください。
+- Vast.aiは独立したSOC 2 Type II監査を完了済みと述べています（レポートはNDAのもと提供）
+- SOC 2 Type IIの記載あり。ホストは階層で異なる
+- Vast.aiは秒単位課金のGPUマーケットプレイスで、「No minimum hours, no rounding up」と述べています（2026年12月23日に読み取り）
+- Vast.aiは独立したSOC 2 Type II監査を完了済みと述べており、レポートはNDAのもとで入手できます
+- クイックスタートFAQに、最低入金額は5ドルと記載されています（2026年12月23日に読み取り）
+- インスタンスのドキュメントによると、ホストは自分のマシン上のファイルに技術的にアクセスできます。機微なデータにはSecure Cloudを使ってください
+- **ほかの製品：** Vast.aiのトップページには、Clusters（InfiniBand対応のマルチノード）、Serverless（オートスケール、計算時間分のみ課金）、Hostingも掲載されています（2026年12月23日に読み取り）。
+- **課金は実際の使用量に対する秒単位で、インスタンスを起動する前にクレジットの追加が必要です。** 2026年12月23日に読み取り。GPUごとの時間単価はホストによって変わるリアルタイムのマーケットプレイス価格で、このレビューでは確認していないため、GPU別の数値は第三者の日付付きの値のみ記載します。
+- 0.14ドル/hrと0.50ドル/hrは、[CLIページ](https://vast.ai/developers/cli)（2026年12月23日に読み取り）にVast.aiが掲載している「から」の下限であり、特定のGPUの価格ではありません。
+- クイックスタートFAQに、最低入金額は5ドルと記載されています（[クイックスタート](https://docs.vast.ai/documentation/get-started/quickstart)、2026年12月23日に読み取り）。
+- 帯域はTBあたりの米ドルでバイト単位に課金され、マシンごとに異なります。[課金ドキュメント](https://docs.vast.ai/documentation/reference/billing)によると、インスタンスの状態に関係なく課金されます。オファーの価格にカーソルを合わせると、ストレージと帯域の内訳が表示されます（2026年12月23日に読み取り）。
+- 第三者のスナップショットで、PromptQuorumの測定ではありません。[aliteq](https://aliteq.com/vast-ai-review)は2026年12月18日の毎時フィードで、RTX 4090のオンデマンドの標準的なオファーを0.45ドル/hr、中断可能の中央値を0.39ドル/hrと報告しています（2026年12月23日に読み取り）。リアルタイムのオファーはホストごとに異なります。
+- 日本語のnote記事（[note](https://note.com/ai_0049/n/n852fb12676ce)、2026年8月14日付）には、106 GBのダウンロードで4.14ドルが課金された例（ダウンロード単価0.04ドル/GB、ホストごとに設定）が報告されています。PromptQuorumが読み取ったVast.aiのドキュメントは英語版でした（2026年12月23日に読み取り）。
+- **Vast.aiはマーケットプレイスのため、ハードウェアを運用する主体は、選ぶオファーによって異なります。** 以下の記述はVast.aiの公式ページ（2026年12月23日に読み取り）によるものです。
+- 独立したSOC 2 Type II監査。レポートはNDAのもと
+- **ホストは自分のマシン上のファイルに技術的にアクセスできます：** [インスタンス管理のドキュメント](https://docs.vast.ai/documentation/instances/managing-instances)にそう記載があり、機微なデータには検証済みデータセンターと暗号化を勧めています（2026年12月23日に読み取り）。機密データについては、Secure Cloud以外のホストを信頼できないものとして扱ってください。
+- **コンプライアンスの範囲：** [コンプライアンスページ](https://vast.ai/compliance)によると、Vast.aiは独立したSOC 2 Type II監査を完了しており（レポートはNDAのもと）、SOC 3レポートは請求により入手でき、検証済みホストは規制対象外のワークロード向けで、HIPAA準拠は現時点では利用できません（2026年12月23日に読み取り）。
+- **再起動と削除：** [インスタンスのドキュメント](https://docs.vast.ai/documentation/instances/managing-instances)によると、再起動が30秒を超えてスケジューリングのままの場合は、別のユーザーがGPUを借りた可能性が高く、期限切れのインスタンスは期限から48時間後に削除されることがあります（2026年12月23日に読み取り）。
+- **第三者の評価：** SemiAnalysisは、クラウド評価[ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)でVast.aiをBronze階層に分類しています（2026年12月付のページ。2026年12月23日に読み取り）。
+- Vast.aiのSOC 2 Type IIに関する記述は、同社の管理体制についてのものであり、個々のホストを保証するものではありません。これは法的・コンプライアンス上の助言ではありません。
+- **このレビューは、PromptQuorumが実機で検証したものではありません。** 2026年12月23日に読み取ったVast.aiの公式ページに基づいています。
+- **未確認：** GPUごとの時間単価、稼働率、速度。
+- **第三者の数値：** 価格のスナップショット（aliteq）とClusterMAXの階層（SemiAnalysis）は、各サイトの報告のまま引用しており、PromptQuorumは測定していません。
+- コンピュートは実際の使用量に対して秒単位で課金され、インスタンスを起動する前にクレジットの追加が必要です。ストレージはインスタンスがある間、停止中も課金されます（2026年12月23日に読み取り）。このページの価格は米ドルで記載しています。
+- Vast.aiは独立したSOC 2 Type II監査を完了済みであり、各ワークロードは非特権のDockerコンテナで動作すると述べています。一方、公式ドキュメントには個々のホストはセキュリティ対策が形式的でない場合があるとも書かれているため、Vast.aiは機微なデータ向けにSecure Cloudを位置づけています。ご自身のケースについて、DPAと認証を確認してください。
+- 課金ドキュメントによると、使用済みのクレジットは返金不可ですが、未使用のクレジットは通常、ウェブサイトのチャットでサポートに連絡すれば返金できます。課金FAQには、クレジットカードで支払った未使用クレジットは返金でき、暗号資産で購入したクレジットは返金されないとも記載されています。旧Coinbase Commerceのクレジットは返金できません。
+- Vast.aiのドキュメントのクイックスタートFAQには、最低入金額は5ドルで、クレジットカード、BitPay、Crypto.comで支払えると記載されています（2026年12月23日に読み取り）。インスタンスを起動する前にクレジットを追加する必要があります。
+- Vast.aiはGPUレンタルのマーケットプレイスで、自社ページにSOC 2 Type II監査、データ処理契約、返金ルールが記載されています（2026年12月23日に読み取り）。PromptQuorumは実機で検証しておらず、品質はホストによって異なります。公式の[vast.ai](https://vast.ai/)ドメインをご利用ください。[GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/)は2026年11月2日に、「VAST 
+- [ホスティングのドキュメント](https://docs.vast.ai/host/hosting-overview)によると、可能です。ホストは自分のマシンを出品し、セットアップとテストに責任を負い、Vast.aiはマシンを動かすためのサポートを提供しません。公開ドキュメント（2026年12月23日に読み取り）には収益の数値が記載されていないため、PromptQuorumは数値を示しません。
+- Vast.aiはGDPR対応のデータ処理契約を提供していますか？
+- Vast.aiは、Vast.ai Inc.が処理者、顧客が管理者となる[データ処理契約](https://vast.ai/data-processing-agreement)（英語）を公開しており、十分性認定などが適用されない場合にEU標準契約条項を組み込んでいます（2026年12月23日に読み取り）。PromptQuorumは、個々のホストを対象とする記述を見つけていません。これは法的助言ではありません。データ保護担当者に確認してもらってください。
+- Vast.aiは、オンデマンド、中断可能、リザーブドの料金、Secure Cloud階層、検証済みホストを備えた、秒単位のGPUレンタルマーケットプレイスです。独立したSOC 2 Type II監査の完了を述べる一方、個々のホストはセキュリティ対策が形式的でない場合があるとドキュメントに記載しています。PromptQuorumの評価：総合7.6/10。Vast.aiの公式ページ（2026年12月23日に読み取り）に基づくもので、実機テストではありません。
+- Vast.ai 是一个 GPU 市场：独立主机方和经审核的数据中心挂出机器，你按秒租用。本评测是我们[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)总览中的一篇，涵盖市场的运作方式、Vast.ai 自己对价格、主机层级和数据处理的说明，以及低廉的市场价格与参差不齐的主机质量之间的取舍。下文的每个价格和安全声明都来自 Vast.ai 自己的页面（读取于 2026年12月23日）；无法核实的数字，页面中会明确说明。
+- **Vast.ai 是按秒计费的 GPU 租用市场，价格取决于你选择的主机，适合对成本敏感、能容忍中断的工作。据 Vast.ai 称，主机方在技术上可以访问其机器上的文件，因此请勿把敏感数据放在非 Secure Cloud 的主机上。** → [查看 Vast.ai GPU 价格](https://vast.ai/pricing)
+- 适合：用于实验、批处理任务和微调，前提是中断可以接受且数据不敏感。Vast.ai 是一个市场，价格和质量因主机而异，其官方文档也说个别主机的安全措施可能不够正式。计费按秒，提供按需、可中断和预留选项（读取于 2026年12月23日）。对于受监管或机密数据，请使用其 Secure Cloud 层级或改用其他服务商。
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计（报告需签署保密协议后提供）
+- Vast.ai 是按秒计费的 GPU 市场；它声明“No minimum hours, no rounding up”（无最低小时数，不向上取整）（读取于 2026年12月23日）
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计；报告需签署保密协议后提供
+- 快速入门 FAQ 给出的最低充值金额为 $5（读取于 2026年12月23日）
+- 据实例文档，主机方在技术上可以访问其机器上的文件；敏感数据请使用 Secure Cloud
+- **其他产品：** Vast.ai 首页还列出 Clusters（多节点，含 InfiniBand）、Serverless（自动扩缩，仅按计算时间付费）和 Hosting（读取于 2026年12月23日）。
+- **按实际用量按秒计费，任何实例启动之前都必须先充值。** 读取于 2026年12月23日。各 GPU 的每小时费率是市场实时数值，因主机而异，本评测未核实，因此这里仅引用带日期的第三方单卡价格。
+- $0.14/小时和 $0.50/小时是 Vast.ai 在[其 CLI 页面](https://vast.ai/developers/cli)上宣传的“起”价（读取于 2026年12月23日），并非某款具体 GPU 的价格。
+- 快速入门 FAQ 给出的最低充值金额为 $5（[快速入门](https://docs.vast.ai/documentation/get-started/quickstart)，读取于 2026年12月23日）。
+- 带宽按字节以 $/TB 计费，因机器而异；据[计费文档](https://docs.vast.ai/documentation/reference/billing)，无论实例处于何种状态都会计费。把鼠标悬停在报价上可看到存储和带宽的明细（读取于 2026年12月23日）。
+- 第三方快照，不是 PromptQuorum 的测量：[aliteq](https://aliteq.com/vast-ai-review) 在 2026 年 12 月 18 日的每小时数据中报告，RTX 4090 的典型按需报价为 $0.45/小时，可中断中位价为 $0.39/小时（读取于 2026年12月23日）。实时报价因主机而异。
+- **Vast.ai 是一个市场，因此运行硬件的一方取决于你选择的报价。** 以下说明来自 Vast.ai 自己的页面，读取于 2026年12月23日。
+- 独立的 SOC 2 Type II 审计；报告需签 NDA
+- **主机在技术上可以访问其机器上的文件：**[实例管理文档](https://docs.vast.ai/documentation/instances/managing-instances)这样说明，并建议敏感数据使用经审核的数据中心并加密（读取于 2026年12月23日）。对于机密数据，应把非 Secure Cloud 的主机视为不可信。
+- **合规的边界：**据[合规页面](https://vast.ai/compliance)，Vast.ai 已完成独立的 SOC 2 Type II 审计（报告需签署保密协议），可按要求提供 SOC 3 报告，已验证主机面向非受监管工作负载，并称 HIPAA 合规目前不可用（读取于 2026年12月23日）。
+- **重启与删除：**据[实例文档](https://docs.vast.ai/documentation/instances/managing-instances)，重启在调度状态卡住超过 30 秒，很可能是 GPU 已被其他用户租走；已过期的实例可能在过期 48 小时后被删除（读取于 2026年12月23日）。
+- **第三方评价：**SemiAnalysis 在其云评级 [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) 中将 Vast.ai 列入 Bronze 层级（页面标注 2026 年 12 月，读取于 2026年12月23日）。
+- Vast.ai 的 SOC 2 Type II 声明涉及公司自身的控制措施，并不保证任何单个主机的情况。这不是法律或合规建议。
+- 声明已完成独立的 SOC 2 Type II 审计
+- **本评测未经 PromptQuorum 实机测试。** 内容基于 Vast.ai 自己的页面，读取于 2026年12月23日。
+- **未核实：** 各 GPU 的每小时价格、正常运行时间和速度。
+- **第三方数据：** 价格快照（aliteq）和 ClusterMAX 层级（SemiAnalysis）按这些网站的报告引用，PromptQuorum 未对其进行测量。
+- 计算按实际用量按秒计费，启动任何实例前都必须先充值。存储在实例存在期间计费，即使已停止（读取于 2026年12月23日）。
+- Vast.ai 声明已完成独立的 SOC 2 Type II 审计，并称每个工作负载都运行在无特权的 Docker 容器中。其官方文档同时也说个别主机的安全措施可能不够正式。Vast.ai 将 Secure Cloud 定位于敏感数据；请根据自身情况确认其 DPA 和认证。
+- 据计费文档，已花费的额度不可退款，而未花费的额度通常可通过网站聊天联系客服退款。计费 FAQ 还说明，以信用卡支付的未花费额度可以退款，用加密货币购买的额度不退款。旧版 Coinbase Commerce 额度无法退款。
+- Vast.ai 文档中的快速入门 FAQ 给出的最低充值金额为 $5，可用信用卡、BitPay 或 Crypto.com 支付（读取于 2026年12月23日）。启动任何实例前都必须先充值。
+- Vast.ai 是 GPU 租用市场，其自身页面记载了 SOC 2 Type II 审计、数据处理协议和退款规则（读取于 2026年12月23日）。PromptQuorum 未对其进行实机测试，质量因主机而异。请使用官方域名 [vast.ai](https://vast.ai/)：[GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/) 于 2026 年 11 月 2 日报道了南非一项名为“VAST AI”的投资计划，PromptQuo
+- 据[托管文档](https://docs.vast.ai/host/hosting-overview)，可以：主机方自行挂出机器，并负责配置和测试，Vast.ai 不提供让机器正常运行的支持。所读取的公开文档（2026年12月23日）没有给出收益数字，因此 PromptQuorum 不引用任何收益数字。
+- Vast.ai 提供符合 GDPR 的数据处理协议吗？
+- Vast.ai 公布了一份[数据处理协议](https://vast.ai/data-processing-agreement)（英文），其中 Vast.ai Inc. 为处理者、客户为控制者，并在没有充分性认定的情况下纳入欧盟标准合同条款（读取于 2026年12月23日）。PromptQuorum 未在其中找到涵盖单个主机的说明。这不是法律建议；请让你的数据保护负责人审阅。
+- Vast.ai 是按秒计费的 GPU 租用市场，提供按需、可中断和预留定价，以及 Secure Cloud 层级和已验证主机。它声明已完成独立的 SOC 2 Type II 审计，而其文档也指出个别主机的安全措施可能不够正式。PromptQuorum 评估：综合 7.6/10，依据 Vast.ai 自己的页面（读取于 2026年12月23日），并非实机测试。
+- Vast.ai는 GPU 마켓플레이스입니다. 독립 호스트와 검증된 데이터 센터가 머신을 등록하고, 사용자는 이를 초 단위로 대여합니다. 이 리뷰는 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) 개요에 포함된 항목 중 하나로, 마켓플레이스의 작동 방식, Vast.ai가 가격·호스트 등급·데이터 처리에 대해 직접 문서화한 내용, 그리고 낮은 마켓플레이스 가격과 고르지 않은 호스트 품질 사이의 절충점을 다룹니다. 아래의 모든 가격과 보안 관련 설명은 Vast.ai의 공
+- Vast.ai 후기가 궁금하다면: 직접 사용기가 아닌 문서 기반 리뷰입니다. 초 단위 가격, 최소 충전 $5, 호스트 보안, 환불 규정을 정리했습니다.
+- **Vast.ai는 선택한 호스트에 따라 가격이 달라지는 초 단위 GPU 대여 마켓플레이스로, 비용에 민감하고 중단을 감수할 수 있는 작업에 적합합니다. Vast.ai에 따르면 호스트는 자기 머신의 파일에 기술적으로 접근할 수 있으므로, Secure Cloud가 아닌 호스트에는 민감한 데이터를 두지 마십시오.** → [Vast.ai GPU 가격 확인](https://vast.ai/pricing)
+- 중단이 허용되고 데이터가 민감하지 않은 실험, 배치 작업, 파인튜닝에는 적합합니다. Vast.ai는 마켓플레이스이므로 가격과 품질이 호스트마다 다르며, 자체 문서도 개별 호스트는 공식적인 보안 조치가 덜 갖춰져 있을 수 있다고 밝힙니다. 과금은 초 단위이며 온디맨드, 인터럽터블, 예약 옵션이 있습니다(2026년 12월 23일 읽음). 규제 대상이거나 기밀인 데이터에는 Secure Cloud 등급이나 다른 제공업체를 사용하십시오.
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했다고 밝힘(보고서는 NDA 하에 제공)
+- SOC 2 Type II 주장, 호스트는 등급별로 다름
+- Vast.ai는 초 단위로 과금하는 GPU 마켓플레이스이며, "No minimum hours, no rounding up" (최소 이용 시간 없음, 올림 없음)이라고 밝힙니다(2026년 12월 23일 읽음)
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했다고 밝히며, 보고서는 NDA 하에 제공됩니다
+- 빠른 시작 FAQ는 최소 충전액을 $5로 밝힙니다(2026년 12월 23일 읽음)
+- 인스턴스 문서에 따르면 호스트는 자기 머신의 파일에 기술적으로 접근할 수 있으므로, 민감한 데이터에는 Secure Cloud를 사용하십시오
+- **다른 제품:** Vast.ai 홈페이지에는 Clusters(InfiniBand 기반 멀티 노드), Serverless(자동 확장, 컴퓨팅 시간만 과금), Hosting도 소개되어 있습니다(2026년 12월 23일 읽음).
+- **과금은 실제 사용량에 대해 초 단위로 이루어지며, 인스턴스를 시작하기 전에 크레딧을 먼저 충전해야 합니다.** 2026년 12월 23일에 읽었습니다. GPU별 시간당 요금은 호스트에 따라 변하는 실시간 마켓플레이스 값이며 이 리뷰에서 확인하지 않았으므로 GPU별 수치는 날짜를 밝힌 제3자 수치만 기재했습니다.
+- $0.14/hr와 $0.50/hr는 특정 GPU의 가격이 아니라 [Vast.ai CLI 페이지](https://vast.ai/developers/cli)(2026년 12월 23일 읽음)에 안내된 부터 최저가입니다.
+- 빠른 시작 FAQ는 최소 충전액을 $5로 밝힙니다([빠른 시작](https://docs.vast.ai/documentation/get-started/quickstart), 2026년 12월 23일 읽음).
+- 대역폭은 TB당 달러로 바이트 단위 과금되며 머신마다 다릅니다. [과금 문서](https://docs.vast.ai/documentation/reference/billing)에 따르면 인스턴스 상태와 관계없이 부과됩니다. 오퍼 가격에 마우스를 올리면 스토리지와 대역폭 내역이 표시됩니다(2026년 12월 23일 읽음).
+- 제3자 스냅샷이며 PromptQuorum의 측정이 아닙니다. [aliteq](https://aliteq.com/vast-ai-review)는 2026년 12월 18일 시간별 피드에서 RTX 4090의 일반적인 온디맨드 오퍼를 $0.45/hr, 인터럽터블 중앙값을 $0.39/hr로 보고했습니다(2026년 12월 23일 읽음). 실시간 오퍼는 호스트마다 다릅니다.
+- 한국어 velog 가이드([velog](https://velog.io/@dlsdud9098/vast.ai-%EC%82%AC%EC%9A%A9%EB%B2%95), 2025년 7월 6일자)는 SSD 저장과 데이터 전송에 추가 요금이 붙으니 다운로드 비용에 주의하고 사용 후 인스턴스를 삭제하라고 안내합니다. 다른 velog 글([velog](https://velog.io/@zxxzx1515/Vast.ai-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95), 2023년 5월 10일자)은 Stop과 Destroy의 차이를 설
+- **Vast.ai는 마켓플레이스이므로 하드웨어를 운영하는 주체는 선택한 오퍼에 따라 달라집니다.** 아래 설명은 2026년 12월 23일에 읽은 Vast.ai 자체 페이지에서 가져왔습니다.
+- 독립 SOC 2 Type II 감사, 보고서는 NDA 하에 제공
+- **호스트는 자기 머신의 파일에 기술적으로 접근할 수 있습니다:** [인스턴스 관리 문서](https://docs.vast.ai/documentation/instances/managing-instances)가 이를 밝히며, 민감한 데이터에는 검증된 데이터 센터와 암호화를 권합니다(2026년 12월 23일 읽음). 기밀 데이터라면 Secure Cloud가 아닌 호스트는 신뢰할 수 없는 것으로 취급하십시오.
+- **규정 준수의 한계:** [규정 준수 페이지](https://vast.ai/compliance)에 따르면 Vast.ai는 독립 SOC 2 Type II 감사를 완료했고(보고서는 NDA 하에 제공), 요청 시 SOC 3 보고서를 제공하며, 검증 호스트는 비규제 워크로드용이고, HIPAA 준수는 현재 제공되지 않는다고 밝힙니다(2026년 12월 23일 읽음).
+- **재시작과 삭제:** [인스턴스 문서](https://docs.vast.ai/documentation/instances/managing-instances)에 따르면 재시작이 30초 넘게 스케줄링 상태에 머물면 다른 사용자가 GPU를 빌렸을 가능성이 높고, 만료된 인스턴스는 만료 48시간 후 삭제될 수 있습니다(2026년 12월 23일 읽음).
+- **제3자 평가:** SemiAnalysis는 클라우드 평가 [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai)에서 Vast.ai를 Bronze 등급에 올렸습니다(2026년 12월자 페이지, 2026년 12월 23일 읽음).
+- Vast.ai의 SOC 2 Type II 설명은 회사의 통제에 관한 것이며 개별 호스트에 대한 보증이 아닙니다. 이는 법률 또는 규정 준수 자문이 아닙니다.
+- **이 리뷰는 PromptQuorum이 직접 테스트한 것이 아닙니다.** 2026년 12월 23일에 읽은 Vast.ai의 공식 페이지를 근거로 작성했습니다.
+- **확인하지 못한 항목:** GPU별 시간당 가격, 가동률과 속도.
+- **제3자 수치:** 가격 스냅샷(aliteq)과 ClusterMAX 등급(SemiAnalysis)은 각 사이트가 보고한 대로 인용했으며 PromptQuorum이 측정한 것이 아닙니다.
+- 컴퓨팅은 실제 사용량에 대해 초 단위로 과금되며, 인스턴스를 시작하기 전에 크레딧을 충전해야 합니다. 스토리지는 인스턴스가 존재하는 동안 중지된 상태에서도 과금됩니다(2026년 12월 23일 읽음).
+- Vast.ai는 독립 SOC 2 Type II 감사를 완료했으며 각 워크로드가 권한 없는 Docker 컨테이너에서 실행된다고 밝힙니다. 자체 문서는 개별 호스트가 공식적인 보안 조치가 덜 갖춰져 있을 수 있다고도 밝힙니다. Vast.ai는 Secure Cloud를 민감한 데이터용으로 내세우고 있으니, 본인의 경우에 해당하는 DPA와 인증을 확인하십시오.
+- 과금 문서에 따르면 사용한 크레딧은 환불되지 않으며, 사용하지 않은 크레딧은 보통 웹사이트 채팅으로 지원팀에 문의해 환불받을 수 있습니다. 과금 FAQ는 신용카드로 결제한 미사용 크레딧은 환불할 수 있고 암호화폐로 구매한 크레딧은 환불되지 않는다고도 밝힙니다. 예전 Coinbase Commerce 크레딧은 환불할 수 없습니다.
+- Vast.ai 문서의 빠른 시작 FAQ는 최소 충전액을 $5로 밝히며, 신용카드, BitPay, Crypto.com으로 결제할 수 있다고 안내합니다(2026년 12월 23일 읽음). 인스턴스를 시작하기 전에 크레딧을 충전해야 합니다.
+- Vast.ai는 GPU 대여 마켓플레이스로, 자체 페이지에 SOC 2 Type II 감사, 데이터 처리 계약, 환불 규정이 명시되어 있습니다(2026년 12월 23일 읽음). PromptQuorum은 직접 테스트하지 않았으며 품질은 호스트마다 다릅니다. 공식 도메인 [vast.ai](https://vast.ai/)를 이용하십시오. [GroundUp](https://groundup.org.za/article/vast-ai-investment-scheme-collapses-leaving-victims-in-the-dark/)은 2026
+- Vast.ai에서 내 GPU를 빌려줄 수 있습니까?
+- [호스팅 문서](https://docs.vast.ai/host/hosting-overview)에 따르면 가능합니다. 호스트는 자기 머신을 등록하고 설정과 테스트를 직접 책임지며, Vast.ai는 머신을 작동시키기 위한 지원을 제공하지 않습니다. 공개 문서(2026년 12월 23일 읽음)에는 수익 수치가 없으므로 PromptQuorum도 수치를 제시하지 않습니다.
+- Vast.ai는 GDPR 데이터 처리 계약을 제공합니까?
+- Vast.ai는 Vast.ai Inc.가 처리자, 고객이 관리자인 [데이터 처리 계약](https://vast.ai/data-processing-agreement)(영문)을 공개하며, 적정성 결정이 적용되지 않는 경우 EU 표준계약조항을 포함합니다(2026년 12월 23일 읽음). PromptQuorum은 개별 호스트를 대상으로 하는 내용을 찾지 못했습니다. 법률 자문이 아니므로 개인정보 보호 담당자의 검토를 받으십시오.
+- Vast.ai는 온디맨드, 인터럽터블, 예약 가격과 Secure Cloud 등급, 검증 호스트를 갖춘 초 단위 GPU 대여 마켓플레이스입니다. 독립 SOC 2 Type II 감사를 밝히는 한편, 문서에서는 개별 호스트의 보안 조치가 덜 공식적일 수 있다고 설명합니다. PromptQuorum 평가: 직접 테스트가 아닌 2026년 12월 23일에 읽은 Vast.ai 자체 페이지를 근거로 종합 7.6/10점입니다.
+- A Vast.ai é um marketplace de GPUs: hosts independentes e data centers selecionados listam máquinas, e você as aluga por segundo. Esta análise é uma das entradas do nosso panorama dos [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) e cobre como o marketplace funci
+- **A Vast.ai é um marketplace de GPUs por segundo, cujo preço varia por host. Segundo a Vast.ai, hosts podem acessar os arquivos de suas máquinas; não coloque dados sensíveis fora do Secure Cloud.** → [Ver preços da Vast.ai](https://vast.ai/pricing)
+- Sim, para experimentos, jobs em lote e fine-tuning em que uma interrupção é aceitável e os dados não são sensíveis. A Vast.ai é um marketplace, então preços e qualidade variam conforme o host, e a própria documentação diz que hosts individuais podem ter medidas de segurança menos formais. A cobrança
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente (relatório sob NDA)
+- Declaração de SOC 2 Type II; hosts variam por nível
+- A Vast.ai é um marketplace de GPUs cobrado por segundo; declara "No minimum hours, no rounding up" (Sem horas mínimas, sem arredondamento para cima) (lido em 23 de dezembro de 2026)
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente; o relatório está disponível sob NDA
+- O FAQ de início rápido informa um depósito mínimo de US$ 5 (lido em 23 de dezembro de 2026)
+- Segundo os docs de instâncias, os hosts podem acessar tecnicamente os arquivos de suas máquinas; use o Secure Cloud para dados sensíveis
+- **Outros produtos:** a página inicial da Vast.ai também lista Clusters (multinó, com InfiniBand), Serverless (escalonamento automático, paga-se só o tempo de computação) e Hosting (lido em 23 de dezembro de 2026).
+- **A cobrança é por segundo de uso real, e os créditos precisam ser adicionados antes de qualquer instância iniciar.** Lido em 23 de dezembro de 2026. As tarifas por hora de cada GPU são valores ao vivo do marketplace, mudam por host e não foram verificadas nesta análise, então os únicos valores por 
+- A partir de US$ 0,14/h spot e US$ 0,50/h sob demanda (CLI)
+- US$ 5 (FAQ de início rápido)
+- Os valores de US$ 0,14/h e US$ 0,50/h são os pisos "a partir de" anunciados pela Vast.ai em [sua página da CLI](https://vast.ai/developers/cli) (lida em 23 de dezembro de 2026), e não o preço de uma GPU específica.
+- O FAQ de início rápido informa um depósito mínimo de US$ 5 ([início rápido](https://docs.vast.ai/documentation/get-started/quickstart), lido em 23 de dezembro de 2026).
+- A banda é cobrada por byte em US$/TB e varia por máquina; segundo os [docs de cobrança](https://docs.vast.ai/documentation/reference/billing), é cobrada independentemente do estado da instância. Passar o cursor sobre o preço de uma oferta mostra o detalhamento de armazenamento e banda (lido em 23 de
+- Retrato de terceiros, não uma medição do PromptQuorum: a [aliteq](https://aliteq.com/vast-ai-review) informou, no feed por hora de 18 de dezembro de 2026, uma oferta sob demanda típica de RTX 4090 a US$ 0,45/h e uma mediana interruptível de US$ 0,39/h (lido em 23 de dezembro de 2026). As ofertas ao 
+- **A Vast.ai é um marketplace, então quem opera o hardware depende da oferta que você escolher.** As declarações abaixo vêm das páginas da própria Vast.ai, lidas em 23 de dezembro de 2026.
+- Auditoria SOC 2 Type II independente; relatório sob NDA
+- Não disponível atualmente
+- Acesso dos hosts a arquivos
+- Hosts podem acessar tecnicamente os arquivos
+- **Hosts podem acessar tecnicamente os arquivos de suas máquinas:** é o que dizem os [docs de gerenciamento de instâncias](https://docs.vast.ai/documentation/instances/managing-instances), que recomendam data centers verificados e criptografia para dados sensíveis (lido em 23 de dezembro de 2026). Tr
+- **Limites de conformidade:** segundo a [página de conformidade](https://vast.ai/compliance), a Vast.ai concluiu uma auditoria SOC 2 Type II independente (relatório sob NDA), oferece um relatório SOC 3 sob solicitação, destina hosts verificados a cargas não regulamentadas e afirma que a conformidade 
+- **Reinício e exclusão:** segundo os [docs de instâncias](https://docs.vast.ai/documentation/instances/managing-instances), um reinício preso em agendamento por mais de 30 segundos provavelmente indica que outro usuário alugou a GPU, e instâncias expiradas podem ser excluídas 48 horas após a expiraçã
+- **Avaliação independente:** a SemiAnalysis coloca a Vast.ai no nível Bronze das suas avaliações de nuvem [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) (página de dezembro de 2026, lida em 23 de dezembro de 2026).
+- A declaração de SOC 2 Type II da Vast.ai diz respeito aos controles da empresa, e não é uma garantia sobre nenhum host individual. Isto não é aconselhamento jurídico nem de conformidade.
+- Auditoria SOC 2 Type II declarada
+- **Esta análise não foi testada na prática pelo PromptQuorum.** Ela se baseia nas próprias páginas da Vast.ai, lidas em 23 de dezembro de 2026.
+- **Não verificado:** tarifas por hora de cada GPU, tempo de atividade e velocidade.
+- **Números de terceiros:** o retrato de preços (aliteq) e o nível ClusterMAX (SemiAnalysis) são citados como esses sites os relatam; o PromptQuorum não os mediu.
+- A computação é cobrada por segundo de uso real e os créditos precisam ser adicionados antes de iniciar qualquer instância. O armazenamento é cobrado enquanto a instância existir, mesmo parada (lido em 23 de dezembro de 2026).
+- A Vast.ai declara ter concluído uma auditoria SOC 2 Type II independente e que cada carga roda em um contêiner Docker sem privilégios. Sua própria documentação também diz que hosts individuais podem ter medidas de segurança menos formais. A Vast.ai posiciona o Secure Cloud para dados sensíveis; conf
+- Segundo a documentação de cobrança, créditos gastos não são reembolsáveis, enquanto créditos não gastos geralmente podem ser reembolsados entrando em contato com o suporte pelo chat do site. O FAQ de cobrança acrescenta que créditos não gastos pagos com cartão de crédito podem ser reembolsados, enqu
+- O FAQ de início rápido da documentação da Vast.ai informa um depósito mínimo de US$ 5, pago com cartão de crédito, BitPay ou Crypto.com (lido em 23 de dezembro de 2026). Os créditos devem ser adicionados antes de iniciar qualquer instância.
+- A Vast.ai é um marketplace de aluguel de GPUs cujas próprias páginas documentam uma auditoria SOC 2 Type II, um acordo de processamento de dados e regras de reembolso (lidas em 23 de dezembro de 2026). O PromptQuorum não a testou na prática, e a qualidade varia por host. Use o domínio oficial [vast.
+- Posso alugar minha própria GPU na Vast.ai?
+- Segundo os [docs de hospedagem](https://docs.vast.ai/host/hosting-overview), sim: os hosts listam suas próprias máquinas e são responsáveis pela configuração e pelos testes, e a Vast.ai não oferece suporte para colocar uma máquina em funcionamento. Os docs públicos (lidos em 23 de dezembro de 2026) 
+- A Vast.ai oferece um acordo de processamento de dados (DPA)?
+- A Vast.ai publica um [acordo de processamento de dados](https://vast.ai/data-processing-agreement) em inglês, em que a Vast.ai Inc. atua como operadora e o cliente como controlador; ele incorpora as cláusulas contratuais padrão da UE quando nenhuma decisão de adequação se aplica (lido em 23 de dezem
+- A Vast.ai é um marketplace de aluguel de GPUs cobrado por segundo, com preços sob demanda, interruptível e reservado, um nível Secure Cloud e hosts verificados. Declara ter concluído uma auditoria SOC 2 Type II independente, enquanto sua documentação observa que hosts individuais podem ter medidas d
+- Vast.ai سوق لتأجير وحدات GPU: يعرض مضيفون مستقلون ومراكز بيانات موثوقة أجهزتهم، وتستأجرها بالثانية. هذه المراجعة إحدى المواد ضمن نظرتنا العامة إلى [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، وتشرح كيف يعمل السوق، وما توثّقه Vast.ai نفسها عن الأسعار ومستويات المضيفين والت
+- **Vast.ai سوق لتأجير GPU بالثانية يعتمد سعره على المضيف الذي تختاره، ويناسب الأعمال الحساسة للتكلفة والتي تتحمل الانقطاع. تذكر Vast.ai أن المضيفين يستطيعون تقنيًا الوصول إلى ملفات أجهزتهم، فلا تضع بيانات حساسة على مضيف خارج Secure Cloud.** → [تحقق من أسعار GPU في Vast.ai](https://vast.ai/pricing)
+- نعم للتجارب والمهام الدفعية والضبط الدقيق حيث يكون الانقطاع مقبولًا والبيانات غير حساسة. Vast.ai سوق، لذا تختلف الأسعار والجودة بحسب المضيف، وتذكر وثائقها نفسها أن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. الفوترة بالثانية مع خيارات عند الطلب وقابلة للمقاطعة ومحجوزة (قُرئ في 23 ديسمبر
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا (التقرير متاح بموجب اتفاقية سرية)
+- ادعاء SOC 2 Type II؛ والمضيفون يختلفون بحسب المستوى
+- Vast.ai سوق GPU بفوترة بالثانية؛ وتذكر «No minimum hours, no rounding up» (قُرئ في 23 ديسمبر 2026)
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا؛ والتقرير متاح بموجب اتفاقية سرية
+- تذكر أسئلة البدء السريع حدًا أدنى للإيداع قدره $5 (قُرئت في 23 ديسمبر 2026)
+- بحسب وثائق النسخ، يستطيع المضيفون تقنيًا الوصول إلى ملفات أجهزتهم؛ فاستخدم Secure Cloud للبيانات الحساسة
+- **منتجات أخرى:** تُدرج الصفحة الرئيسية لـ Vast.ai أيضًا Clusters (متعددة العقد مع InfiniBand) وServerless (توسع تلقائي ودفع مقابل وقت الحوسبة فقط) وHosting (قُرئت في 23 ديسمبر 2026).
+- **الفوترة بالثانية عن الاستخدام الفعلي، ويجب إضافة رصيد قبل بدء أي نسخة.** قُرئ في 23 ديسمبر 2026. أسعار الساعة لكل GPU قيم حية في السوق تتغير بحسب المضيف ولم يُتحقق منها في هذه المراجعة، لذا فإن أرقام GPU الوحيدة هنا مصدرها طرف ثالث ومؤرخة.
+- رقما $0.14/ساعة و$0.50/ساعة هما الحدان الأدنيان المعلنان «من» لدى Vast.ai في [صفحة CLI الخاصة بها](https://vast.ai/developers/cli) (قُرئ في 23 ديسمبر 2026)، وليسا سعر وحدة GPU بعينها.
+- تذكر أسئلة البدء السريع حدًا أدنى للإيداع قدره $5 ([البدء السريع](https://docs.vast.ai/documentation/get-started/quickstart)، قُرئت في 23 ديسمبر 2026).
+- يُفوتر النطاق الترددي لكل بايت بالدولار لكل TB ويختلف بحسب الجهاز؛ وبحسب [وثائق الفوترة](https://docs.vast.ai/documentation/reference/billing) يُحتسب بغض النظر عن حالة النسخة. وعند تمرير المؤشر فوق سعر العرض يظهر تفصيل التخزين والنطاق الترددي (قُرئت في 23 ديسمبر 2026).
+- لقطة من طرف ثالث، وليست قياسًا من PromptQuorum: أوردت [aliteq](https://aliteq.com/vast-ai-review) في تغذيتها الساعية بتاريخ 18 ديسمبر 2026 عرضًا نموذجيًا عند الطلب لـ RTX 4090 بسعر $0.45/ساعة ووسيطًا للقابل للمقاطعة بسعر $0.39/ساعة (قُرئت في 23 ديسمبر 2026). وتختلف العروض الحية بحسب المضيف.
+- **Vast.ai سوق، لذا فإن الجهة التي تشغّل العتاد تعتمد على العرض الذي تختاره.** البيانات أدناه من صفحات Vast.ai نفسها، وقُرئت في 23 ديسمبر 2026.
+- تدقيق SOC 2 Type II مستقل؛ التقرير بموجب NDA
+- يستطيع المضيفون تقنيًا الوصول إلى الملفات
+- **يستطيع المضيفون تقنيًا الوصول إلى ملفات أجهزتهم:** تذكر ذلك [وثائق إدارة النسخ](https://docs.vast.ai/documentation/instances/managing-instances) وتنصح بمراكز بيانات موثوقة وبالتشفير للبيانات الحساسة (قُرئت في 23 ديسمبر 2026). عامل المضيفين خارج Secure Cloud على أنهم غير موثوقين للبيانات السرية.
+- **حدود الامتثال:** بحسب [صفحة الامتثال](https://vast.ai/compliance)، أتمّت Vast.ai تدقيق SOC 2 Type II مستقلًا (التقرير بموجب اتفاقية سرية)، وتتيح تقرير SOC 3 عند الطلب، وتخصص المضيفين الموثقين للأعمال غير المنظَّمة، وتذكر أن الامتثال لـ HIPAA غير متاح حاليًا (قُرئت في 23 ديسمبر 2026).
+- **إعادة التشغيل والحذف:** بحسب [وثائق النسخ](https://docs.vast.ai/documentation/instances/managing-instances)، إذا بقيت إعادة التشغيل في حالة الجدولة أكثر من 30 ثانية فالأرجح أن مستخدمًا آخر استأجر GPU، وقد تُحذف النسخ المنتهية بعد 48 ساعة من انتهائها (قُرئت في 23 ديسمبر 2026).
+- **رأي مستقل:** تدرج SemiAnalysis Vast.ai في فئة Bronze ضمن تقييمات السحابة [ClusterMAX](https://clustermax.semianalysis.com/cloudreview/vastai) (صفحة بتاريخ ديسمبر 2026، قُرئت في 23 ديسمبر 2026).
+- بيان SOC 2 Type II لدى Vast.ai يخص ضوابط الشركة، وليس ضمانًا بشأن أي مضيف بعينه. وهذا ليس استشارة قانونية أو استشارة امتثال.
+- تدقيق SOC 2 Type II المعلن
+- **لم تُختبر هذه المراجعة عمليًا من PromptQuorum.** هي مبنية على صفحات Vast.ai نفسها، التي قُرئت في 23 ديسمبر 2026.
+- **لم يُتحقق منه:** أسعار الساعة لكل GPU، وزمن التشغيل، والسرعة.
+- **أرقام الأطراف الثالثة:** لقطة الأسعار (aliteq) وفئة ClusterMAX (SemiAnalysis) مقتبسة كما أوردها هذان الموقعان؛ ولم تقسها PromptQuorum.
+- تُفوتر الحوسبة بالثانية عن الاستخدام الفعلي، ويجب إضافة رصيد قبل بدء أي نسخة. ويُفوتر التخزين ما دامت النسخة موجودة، حتى عند إيقافها (قُرئ في 23 ديسمبر 2026).
+- تذكر Vast.ai أنها أتمّت تدقيق SOC 2 Type II مستقلًا وأن كل حمل يعمل في حاوية Docker غير مميزة الصلاحيات. وتقول وثائقها أيضًا إن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. وتضع Vast.ai مستوى Secure Cloud للبيانات الحساسة؛ فتأكد من اتفاقية معالجة البيانات (DPA) والشهادات في حالتك.
+- بحسب وثائق الفوترة، الرصيد المُنفَق غير قابل للاسترداد، بينما يمكن عادةً استرداد الرصيد غير المُنفَق بالتواصل مع الدعم عبر دردشة الموقع. وتضيف أسئلة الفوترة أن الرصيد غير المُنفَق المدفوع ببطاقة ائتمان يمكن استرداده، وأن الرصيد المشترى بعملات مشفرة لا يُسترد. ولا يمكن استرداد رصيد Coinbase Commerce 
+- تذكر أسئلة البدء السريع في وثائق Vast.ai حدًا أدنى للإيداع قدره $5، يمكن دفعه ببطاقة ائتمان أو BitPay أو Crypto.com (قُرئت في 23 ديسمبر 2026). ويجب إضافة رصيد قبل بدء أي نسخة.
+- Vast.ai سوق لتأجير GPU، وتوثّق صفحاتها نفسها تدقيق SOC 2 Type II واتفاقية معالجة بيانات وقواعد استرداد (قُرئت في 23 ديسمبر 2026). لم تختبرها PromptQuorum عمليًا، وتختلف الجودة بحسب المضيف. استخدم النطاق الرسمي [vast.ai](https://vast.ai/): فقد نشرت [GroundUp](https://groundup.org.za/article/vast-ai-i
+- هل يمكنني تأجير وحدة GPU الخاصة بي على Vast.ai؟
+- بحسب [وثائق الاستضافة](https://docs.vast.ai/host/hosting-overview)، نعم: يعرض المضيفون أجهزتهم الخاصة ويتحملون مسؤولية إعدادها واختبارها، ولا تقدم Vast.ai دعمًا لتشغيل جهاز لا يعمل. ولا تذكر الوثائق العامة (قُرئت في 23 ديسمبر 2026) أرقام أرباح، لذا لا تذكر PromptQuorum أي رقم.
+- هل تقدم Vast.ai اتفاقية معالجة بيانات متوافقة مع GDPR؟
+- تنشر Vast.ai [اتفاقية معالجة بيانات](https://vast.ai/data-processing-agreement) (بالإنجليزية) تعمل فيها Vast.ai Inc. معالِجًا ويكون العميل مسؤول التحكم، وتتضمن البنود التعاقدية النموذجية للاتحاد الأوروبي حين لا ينطبق قرار كفاية (قُرئت في 23 ديسمبر 2026). ولم تجد PromptQuorum فيها بيانًا يشمل المضيفي
+- Vast.ai سوق لتأجير GPU بالثانية بتسعير عند الطلب وقابل للمقاطعة ومحجوز، ومستوى Secure Cloud ومضيفين موثقين. تذكر إتمامها تدقيق SOC 2 Type II مستقلًا، بينما تشير وثائقها إلى أن المضيفين الأفراد قد تكون إجراءات الأمان لديهم أقل رسمية. تقييم PromptQuorum: 7.6/10 إجمالًا، بناءً على صفحات Vast.ai نفسها ا

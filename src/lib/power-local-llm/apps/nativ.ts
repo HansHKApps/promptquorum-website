@@ -2,18 +2,20 @@
 // Added 2026-11-18 at the owner's request (ranked list). No maker outreach — independent PromptQuorum entry; no founder-review badge. NOT hands-on tested.
 // Sources read 2026-11-18: runnativ.ai (home page, FAQ, privacy policy, terms of use, contact), GitHub repository Neywa-Labs/nativ (API metadata, README,
 // releases v0.4.3–v0.4.6 with asset list, commits), the Homebrew cask API entry for nativ (version 0.4.6).
+// Re-read 2026-12-23 (review refresh): same pages plus repository Docs, releases v1.0.0–v1.1.0 with notes, the Homebrew cask (1.0.2), the mlx-vlm README and Simon Willison's 2026-07-21 post.
 // Notes:
-// - Stars: GitHub API 1598 on 2026-11-18 (owner's list said 1,592).
+// - Stars: GitHub API 1644 on 2026-12-23 (1598 on 2026-11-18).
 // - License: GitHub API MIT; the terms of use say Nativ and Engine are MIT-licensed.
 // - Price: free. FAQ: no account, no subscription. The terms of use add that if paid plans such as "Nativ Pro" are offered later, their terms will be shown before purchase.
-// - Version: GitHub release v0.4.6 (2026-11-16), asset Nativ-0.4.6.dmg; Homebrew cask also 0.4.6.
+// - Version: newest GitHub release v1.1.0 (2026-12-16, lists no assets); newest release with a download is v1.0.2 (2026-12-07, Nativ-1.0.2.dmg); website and Homebrew cask show 1.0.2.
+//   The repository's project.yml still says 0.4.8 (2026-11-23) and its README still describes the 0.4 feature set, so 1.x source availability is not confirmed.
 // - Platforms: Mac only — Apple silicon (M1 or later), macOS 26 or newer. The FAQ states MLX does not run on Intel Macs.
-// - Privacy: privacy policy (last updated 2026-11-16) says prompts, files and outputs are not collected; diagnostic data is opt-in via a first-launch consent; update checks and Hugging Face
-//   downloads go online. The policy still contains template text ("[PAYMENT PROCESSOR NAME]") and covers accounts, licences and purchases although the app is free with no account;
-//   reported as an observation in the review, not reconciled.
+// - Privacy: privacy policy (last updated 2026-11-27, read 2026-12-23) says prompts, files and outputs are not stored or used; diagnostic data is opt-in via a first-launch consent and now
+//   includes the model name; update checks, Hugging Face downloads and Firebase Remote Config go online; Nativ Connect (early access) relays content via AWS Frankfurt, encrypted in
+//   transit but not end-to-end. The "[PAYMENT PROCESSOR NAME]" placeholder is gone.
 // - HQ country: PL. The terms of use name the provider as Neywa Labs sp. z o.o., Aleja Pokoju 18D, 31-564 Kraków, Poland, KRS 0001261513, and set Polish law with courts in Kraków.
 // - Categories: general-chat-clients first (desktop chat), then runtimes-managers (local API server + model library), image-generation (Images tab) and dictation (audio extension).
-// Last upstream update: 2026-11-17 (last commit on main; latest release v0.4.6 on 2026-11-16) → NOT stale (3-month rule).
+// Last upstream update: 2026-12-16 (GitHub release v1.1.0; later commits on main are automated download/star-history updates) → NOT stale (3-month rule). Checked 2026-12-23.
 
 import type { ToolRecord } from './types'
 
@@ -29,7 +31,7 @@ export const app: ToolRecord = {
   license: 'MIT', // GitHub API + terms of use
   price: 'free', // FAQ: free, no account, no subscription
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // unified memory needed depends on the model; no app-level floor is published
-  stars: 1598,
+  stars: 1644,
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['chat', 'image', 'audio', 'serve'],
@@ -39,7 +41,7 @@ export const app: ToolRecord = {
     web: 'https://runnativ.ai',
   },
   installEffort: 'installer',
-  installEvidence: 'On 2026-11-18 the GitHub release v0.4.6 (2026-11-16) ships Nativ-0.4.6.dmg; the README says to drag Nativ to Applications and launch it, or run brew install --cask nativ, and notes Sparkle in-app updates. No terminal step is required for the DMG route.',
+  installEvidence: 'On 2026-12-23 the GitHub release v1.0.2 (2026-12-07) ships Nativ-1.0.2.dmg (the newer v1.1.0 lists no file); the README says to drag Nativ to Applications and launch it, or run brew install --cask nativ, and notes Sparkle in-app updates. No terminal step is required for the DMG route.',
   hqCountry: 'PL',
   hqCountrySource: 'https://runnativ.ai/terms',
   tagline: {
@@ -60,11 +62,11 @@ export const app: ToolRecord = {
   compare: { builtInEngine: true, mcp: true, voice: true, openaiApi: true, desktopApp: true, modelLibrary: true, apiServer: true },
   reviewSlug: 'nativ-review',
   pqReview: {
-    date: '2026-11-18',
-    version: '0.4.6',
-    versionSourceUrl: 'https://github.com/Neywa-Labs/nativ/releases/tag/v0.4.6',
+    date: '2026-12-23',
+    version: '1.1.0',
+    versionSourceUrl: 'https://github.com/Neywa-Labs/nativ/releases/tag/v1.1.0',
   },
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-17', // last commit on main 2026-11-17T07:58Z (GitHub API 2026-11-18); latest release v0.4.6 published 2026-11-16
-  lastUpstreamUpdateSource: 'https://github.com/Neywa-Labs/nativ (last commit 2026-11-17; latest release v0.4.6, 2026-11-16)',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-16', // GitHub release v1.1.0 published 2026-12-16 (checked 2026-12-23); newer commits on main are automated download/star-history updates
+  lastUpstreamUpdateSource: 'https://github.com/Neywa-Labs/nativ/releases/tag/v1.1.0',
 }

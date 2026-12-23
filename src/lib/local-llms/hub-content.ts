@@ -5,11 +5,11 @@
 export const HUB_HERO_TITLE: Record<string, string> = {
   en: 'Best Local LLMs by VRAM Tier 2026: Ollama, LM Studio & Hardware Guide',
   de: 'Beste lokale LLMs 2026: Modelle, Hardware, Ollama & LM Studio im Vergleich',
-  fr: 'Meilleurs LLMs Locaux par Palier VRAM 2026 : Ollama, LM Studio & Guide Matériel',
-  ja: 'VRAM別ベストローカルLLM 2026：Ollama・LM Studio・ハードウェアガイド',
-  zh: '按VRAM档位划分的最佳本地LLM 2026：Ollama、LM Studio与硬件指南',
-  es: 'Mejores LLMs Locales por Nivel de VRAM 2026: Ollama, LM Studio y Guía de Hardware',
-  pt: 'Melhores LLMs Locais por Nível de VRAM 2026: Ollama, LM Studio e Guia de Hardware',
+  fr: 'LLM local 2026 : meilleurs modèles par palier de VRAM, Ollama, LM Studio et matériel',
+  ja: 'ローカルLLM性能ランキング2026：VRAM別最強モデル・Ollama・LM Studio・ハードウェア',
+  zh: '本地大模型推荐2026：按VRAM档位选择本地LLM、Ollama、LM Studio与硬件',
+  es: 'Mejores modelos de IA local y LLMs 2026 por VRAM: Ollama, LM Studio y hardware',
+  pt: 'Melhor IA local 2026: os melhores LLMs por nível de VRAM, Ollama, LM Studio e hardware',
   ko: '로컬 LLM 순위·추천 2026: 모델 성능 비교, Ollama, LM Studio 및 하드웨어 가이드',
   ar: 'أفضل ⁨LLM⁩ محلي حسب مستوى ⁨VRAM⁩ ⁨2026⁩: ⁨Ollama⁩ وLM Studio ودليل الأجهزة',
 }
@@ -315,15 +315,15 @@ export const HUB_VRAM_TIER_HEADING: Record<string, string> = {
 }
 
 export const HUB_VRAM_TIER_INTRO: Record<string, string> = {
-  en: 'Already know your GPU\'s VRAM? Find your tier below for the best-fit model — for the full formula, quantization math, and MoE exceptions, see the [complete VRAM guide](/local-llms/how-much-vram-local-llm#by-vram-tier).',
-  de: 'Kennen Sie den VRAM Ihrer GPU bereits? Finden Sie unten Ihr Tier und das passende Modell — die vollständige Formel, Quantisierungs-Rechnung und MoE-Ausnahmen finden Sie im [vollständigen VRAM-Guide](/local-llms/how-much-vram-local-llm#by-vram-tier).',
-  fr: 'Vous connaissez déjà la VRAM de votre GPU ? Trouvez votre palier ci-dessous pour le modèle le mieux adapté — pour la formule complète, le calcul de quantification et les exceptions MoE, consultez le [guide VRAM complet](/local-llms/how-much-vram-local-llm#by-vram-tier).',
-  ja: 'GPUのVRAM容量が分かっている方は、下の表からご自身のティアと最適なモデルを確認してください。計算式や量子化の詳細、MoEモデルの例外については[VRAM完全ガイド](/local-llms/how-much-vram-local-llm#by-vram-tier)をご覧ください。',
-  zh: '已经知道你的GPU显存大小？在下表中找到对应档位和最合适的模型——完整公式、量化换算和MoE模型的例外情况，请查看[完整VRAM指南](/local-llms/how-much-vram-local-llm#by-vram-tier)。',
-  es: '¿Ya sabes cuánta VRAM tiene tu GPU? Busca tu nivel abajo para ver el modelo que mejor encaja — para la fórmula completa, el cálculo de cuantización y las excepciones MoE, consulta la [guía completa de VRAM](/local-llms/how-much-vram-local-llm#by-vram-tier).',
-  pt: 'Já sabe quanta VRAM sua GPU tem? Encontre seu nível abaixo para o modelo mais adequado — para a fórmula completa, o cálculo de quantização e as exceções MoE, veja o [guia completo de VRAM](/local-llms/how-much-vram-local-llm#by-vram-tier).',
-  ko: 'GPU의 VRAM 용량을 이미 알고 계신가요? 아래에서 등급을 찾아 가장 적합한 모델을 확인하세요 — 전체 공식과 양자화 계산, MoE 모델의 예외 사항은 [전체 VRAM 가이드](/local-llms/how-much-vram-local-llm#by-vram-tier)를 참고하세요.',
-  ar: 'هل تعرف بالفعل سعة ⁨VRAM⁩ في ⁨GPU⁩؟ ابحث عن مستواك أدناه لأفضل نموذج مناسب — للمعادلة الكاملة وحساب التكميم واستثناءات نماذج ⁨MoE⁩، راجع [دليل ⁨VRAM⁩ الكامل](/local-llms/how-much-vram-local-llm#by-vram-tier).',
+  en: 'Already know your GPU\'s VRAM? Find your tier below for the best-fit model — for the full formula, quantization math, and MoE exceptions, see the [complete VRAM guide](/local-llms/how-much-vram-local-llm#by-vram-tier). On a Mac with Apple Silicon, macOS lets the GPU use roughly two-thirds to three-quarters of unified memory by default (estimate based on Metal\'s default working-set limit), so a 16 GB Mac sits in the 8 GB tier, a 32 GB Mac in the 24 GB tier and a 64 GB Mac in the 48 GB tier.',
+  de: 'Kennen Sie den VRAM Ihrer GPU bereits? Finden Sie unten Ihr Tier und das passende Modell — die vollständige Formel, Quantisierungs-Rechnung und MoE-Ausnahmen finden Sie im [vollständigen VRAM-Guide](/local-llms/how-much-vram-local-llm#by-vram-tier). Auf einem Mac mit Apple Silicon darf die GPU unter macOS standardmäßig etwa zwei Drittel bis drei Viertel des gemeinsamen Arbeitsspeichers nutzen (Schätzung auf Basis des Standard-Limits von Metal): Ein Mac mit 16 GB entspricht damit dem 8-GB-Tier, einer mit 32 GB dem 24-GB-Tier und einer mit 64 GB dem 48-GB-Tier.',
+  fr: 'Vous connaissez déjà la VRAM de votre GPU ? Trouvez votre palier ci-dessous pour le modèle le mieux adapté — pour la formule complète, le calcul de quantification et les exceptions MoE, consultez le [guide VRAM complet](/local-llms/how-much-vram-local-llm#by-vram-tier). Sur un Mac Apple Silicon, macOS laisse le GPU utiliser par défaut environ deux tiers à trois quarts de la mémoire unifiée (estimation fondée sur la limite par défaut de Metal) : un Mac de 16 Go correspond au palier 8 Go, un Mac de 32 Go au palier 24 Go et un Mac de 64 Go au palier 48 Go.',
+  ja: 'GPUのVRAM容量が分かっている方は、下の表からご自身のティアと最適なモデルを確認してください。計算式や量子化の詳細、MoEモデルの例外については[VRAM完全ガイド](/local-llms/how-much-vram-local-llm#by-vram-tier)をご覧ください。 Apple Silicon搭載のMacでは、macOSが既定でユニファイドメモリの約3分の2～4分の3をGPUに割り当てます（Metalの既定の上限に基づく推定）。そのため16 GBのMacは8 GB帯、32 GBのMacは24 GB帯、64 GBのMacは48 GB帯が目安です。',
+  zh: '已经知道你的GPU显存大小？在下表中找到对应档位和最合适的模型——完整公式、量化换算和MoE模型的例外情况，请查看[完整VRAM指南](/local-llms/how-much-vram-local-llm#by-vram-tier)。 在Apple Silicon Mac上，macOS默认允许GPU使用约三分之二到四分之三的统一内存（基于Metal默认上限的估算）：16 GB的Mac相当于8 GB档位，32 GB的Mac相当于24 GB档位，64 GB的Mac相当于48 GB档位。',
+  es: '¿Ya sabes cuánta VRAM tiene tu GPU? Busca tu nivel abajo para ver el modelo que mejor encaja — para la fórmula completa, el cálculo de cuantización y las excepciones MoE, consulta la [guía completa de VRAM](/local-llms/how-much-vram-local-llm#by-vram-tier). En un Mac con Apple Silicon, macOS deja que la GPU use por defecto entre dos tercios y tres cuartos de la memoria unificada (estimación basada en el límite predeterminado de Metal): un Mac de 16 GB equivale al nivel de 8 GB, uno de 32 GB al de 24 GB y uno de 64 GB al de 48 GB.',
+  pt: 'Já sabe quanta VRAM sua GPU tem? Encontre seu nível abaixo para o modelo mais adequado — para a fórmula completa, o cálculo de quantização e as exceções MoE, veja o [guia completo de VRAM](/local-llms/how-much-vram-local-llm#by-vram-tier). Em um Mac com Apple Silicon, o macOS deixa a GPU usar por padrão cerca de dois terços a três quartos da memória unificada (estimativa baseada no limite padrão do Metal): um Mac de 16 GB fica no nível de 8 GB, um de 32 GB no de 24 GB e um de 64 GB no de 48 GB.',
+  ko: 'GPU의 VRAM 용량을 이미 알고 계신가요? 아래에서 등급을 찾아 가장 적합한 모델을 확인하세요 — 전체 공식과 양자화 계산, MoE 모델의 예외 사항은 [전체 VRAM 가이드](/local-llms/how-much-vram-local-llm#by-vram-tier)를 참고하세요. Apple Silicon Mac에서는 macOS가 기본적으로 통합 메모리의 약 3분의 2~4분의 3을 GPU에 할당합니다(Metal 기본 한도 기준 추정). 따라서 16 GB Mac은 8 GB 등급, 32 GB Mac은 24 GB 등급, 64 GB Mac은 48 GB 등급에 해당합니다.',
+  ar: 'هل تعرف بالفعل سعة ⁨VRAM⁩ في ⁨GPU⁩؟ ابحث عن مستواك أدناه لأفضل نموذج مناسب — للمعادلة الكاملة وحساب التكميم واستثناءات نماذج ⁨MoE⁩، راجع [دليل ⁨VRAM⁩ الكامل](/local-llms/how-much-vram-local-llm#by-vram-tier). وعلى أجهزة ⁨Mac⁩ بمعالجات ⁨Apple Silicon⁩ يتيح ⁨macOS⁩ افتراضيًا للمعالج الرسومي استخدام نحو الثلثين إلى ثلاثة أرباع الذاكرة الموحّدة (تقدير مبني على الحدّ الافتراضي في ⁨Metal⁩)، لذا يقع جهاز ⁨Mac⁩ بذاكرة 16 GB في مستوى 8 GB، وجهاز 32 GB في مستوى 24 GB، وجهاز 64 GB في مستوى 48 GB.',
 }
 
 export const HUB_VRAM_TIER_COLS: Record<string, string[]> = {
@@ -1260,7 +1260,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: 'Was sind die besten Budget-GPUs für lokale LLMs 2026?',
-      a: 'Laut unserem Budget-GPU-Guide ist unsere Gebraucht-Wahl die RTX 3060 12 GB: in abgeschlossenen US-eBay-Verkäufen vom 17. bis 26. November 2026 für 310–350 $ verkauft (Median 330 $). Bei Neukarten wählen wir die RTX 5060 Ti 16 GB; ihr Preis hängt von der Quelle ab, in US-Angeboten von Oktober und November 2026 zwischen 617,99 und 849,99 $. Das sind redaktionelle Einschätzungen, keine Benchmark-Ergebnisse; Quellen und aktuelle Preise stehen im Guide. Für sinnvolle 7B-Inferenz sollten Sie mindestens 8 GB VRAM einplanen.'
+      a: 'Laut unserem Budget-GPU-Guide ist unsere Gebraucht-Wahl die RTX 3060 12 GB: in abgeschlossenen US-eBay-Verkäufen vom 17. bis 26. November 2026 für 310–350 $ verkauft (Median 330 $). Bei Neukarten wählen wir die RTX 5060 Ti 16 GB; ihr Preis hängt von der Quelle ab, in US-Angeboten von Oktober und November 2026 zwischen 617,99 und 849,99 $. In Deutschland listete Geizhals die RTX 5060 Ti 16 GB am 7. Dezember 2026 ab 914,99 € (ASUS Dual OC). Das sind redaktionelle Einschätzungen, keine Benchmark-Ergebnisse; Quellen und aktuelle Preise stehen im Guide. Für sinnvolle 7B-Inferenz sollten Sie mindestens 8 GB VRAM einplanen.'
     },
   ],
   fr: [
@@ -1318,7 +1318,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: 'Quels sont les meilleurs GPU économiques pour LLMs locaux en 2026 ?',
-      a: 'Selon notre guide des GPU économiques, notre choix d\'occasion est la RTX 3060 12 Go, vendue 310–350 $ (médiane 330 $) dans les ventes conclues sur eBay États-Unis du 17 au 26 novembre 2026. Pour le neuf, nous choisissons la RTX 5060 Ti 16 Go ; son prix varie selon la source, de 617,99 $ à 849,99 $ dans les annonces américaines d\'octobre et novembre 2026. Ce sont des choix éditoriaux, pas des résultats de benchmark ; les sources et les prix actuels sont dans le guide. Pour une inférence 7B utile, prévoyez au moins 8 Go de VRAM.'
+      a: 'Selon notre guide des GPU économiques, notre choix d\'occasion est la RTX 3060 12 Go, vendue 310–350 $ (médiane 330 $) dans les ventes conclues sur eBay États-Unis du 17 au 26 novembre 2026. Pour le neuf, nous choisissons la RTX 5060 Ti 16 Go ; son prix varie selon la source, de 617,99 $ à 849,99 $ dans les annonces américaines d\'octobre et novembre 2026. En France, LDLC affichait la MSI RTX 5060 Ti 16G Ventus 2X OC Plus à 1 049,95 € (en stock) le 23 décembre 2026. Ce sont des choix éditoriaux, pas des résultats de benchmark ; les sources et les prix actuels sont dans le guide. Pour une inférence 7B utile, prévoyez au moins 8 Go de VRAM.'
     },
   ],
   ja: [
@@ -1376,7 +1376,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: '2026年ローカルLLM向けのベスト予算GPUは？',
-      a: '当サイトの予算GPUガイドでは、中古の選択はRTX 3060 12 GBです。2026年11月17～26日のeBay米国の成約価格は$310〜350（中央値$330）でした。新品ではRTX 5060 Ti 16 GBを選びます。価格は情報源により異なり、2026年10～11月の米国の掲載では$617.99〜849.99でした。これらは編集上の判断で、ベンチマーク結果ではありません。出典と最新価格はガイドをご確認ください。実用的な7B推論には、少なくとも8 GBのVRAMを見込んでください。'
+      a: '当サイトの予算GPUガイドでは、中古の選択はRTX 3060 12 GBです。2026年11月17～26日のeBay米国の成約価格は$310〜350（中央値$330）でした。新品ではRTX 5060 Ti 16 GBを選びます。価格は情報源により異なり、2026年10～11月の米国の掲載では$617.99〜849.99でした。日本では、本ページ更新時点の価格.comでの最安値は¥143,980（PNY製16GBモデル）でした。これらは編集上の判断で、ベンチマーク結果ではありません。出典と最新価格はガイドをご確認ください。実用的な7B推論には、少なくとも8 GBのVRAMを見込んでください。'
     },
   ],
   zh: [
@@ -1492,7 +1492,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: '¿Cuáles son las mejores GPU económicas para LLMs locales en 2026?',
-      a: 'Según nuestra guía de GPU económicas, nuestra elección de segunda mano es la RTX 3060 de 12 GB, vendida por $310–350 (mediana $330) en ventas completadas en eBay EE. UU. del 17 al 26 de noviembre de 2026. Entre las nuevas elegimos la RTX 5060 Ti de 16 GB; su precio depende de la fuente, de $617.99 a $849.99 en anuncios de EE. UU. de octubre y noviembre de 2026. Son elecciones editoriales, no resultados de benchmarks; consulta las fuentes y los precios actuales en la guía. Para una inferencia 7B útil, cuenta con al menos 8 GB de VRAM.'
+      a: 'Según nuestra guía de GPU económicas, nuestra elección de segunda mano es la RTX 3060 de 12 GB, vendida por $310–350 (mediana $330) en ventas completadas en eBay EE. UU. del 17 al 26 de noviembre de 2026. Entre las nuevas elegimos la RTX 5060 Ti de 16 GB; su precio depende de la fuente, de $617.99 a $849.99 en anuncios de EE. UU. de octubre y noviembre de 2026. En España, PcComponentes listaba la RTX 5060 Ti de 16 GB desde 879,99 € (PNY Overclocked Dual Fan) el 23 de diciembre de 2026. Los precios en tu país pueden variar según impuestos locales. Son elecciones editoriales, no resultados de benchmarks; consulta las fuentes y los precios actuales en la guía. Para una inferencia 7B útil, cuenta con al menos 8 GB de VRAM.'
     },
   ],
   pt: [
@@ -1608,7 +1608,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: '2026년 로컬 LLM에 적합한 가성비 GPU는 무엇입니까?',
-      a: '당사의 가성비 GPU 가이드에서 중고 선택은 RTX 3060 12 GB입니다. 2026년 11월 17~26일 eBay 미국 낙찰가는 $310~350(중앙값 $330)이었습니다. 신품은 RTX 5060 Ti 16 GB를 선택합니다. 가격은 출처마다 다르며, 2026년 10~11월 미국 매물 기준 $617.99~849.99였습니다. 이는 편집부의 판단이며 벤치마크 결과가 아닙니다. 출처와 최신 가격은 가이드에서 확인하십시오. 실용적인 7B 추론에는 최소 8 GB VRAM을 권합니다.'
+      a: '당사의 가성비 GPU 가이드에서 중고 선택은 RTX 3060 12 GB입니다. 2026년 11월 17~26일 eBay 미국 낙찰가는 $310~350(중앙값 $330)이었습니다. 신품은 RTX 5060 Ti 16 GB를 선택합니다. 가격은 출처마다 다르며, 2026년 10~11월 미국 매물 기준 $617.99~849.99였습니다. 국내에서는 2026년 12월 23일 다나와 검색 기준 최저가가 ₩1,213,160(COLORFUL RTX 5060 Ti GAMING DUO V2 16GB)이었습니다. 이는 편집부의 판단이며 벤치마크 결과가 아닙니다. 출처와 최신 가격은 가이드에서 확인하십시오. 실용적인 7B 추론에는 최소 8 GB VRAM을 권합니다.'
     },
   ],
   ar: [
@@ -1700,7 +1700,7 @@ export const HUB_REGIONAL_ITEMS: Record<string, {region:string, text:string}[]> 
   de: [
     {
       region: 'EU / DSGVO',
-      text: 'Lokale LLMs verarbeiten Daten vor Ort. Mit Festplattenverschlüsselung und Zugriffsprotokollierung bleiben personenbezogene Daten bei lokaler Inferenz in Ihren eigenen Systemen. Wenn kein Dritter auf die Daten zugreifen kann, ist für den Inferenzschritt kein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO nötig; Ihre übrigen Pflichten (Rechtsgrundlage, Sicherheit, Verzeichnis der Verarbeitungstätigkeiten) bleiben bestehen. Ollama bindet standardmäßig an `localhost` — keine externe Erreichbarkeit.'
+      text: 'Lokale LLMs verarbeiten Daten vor Ort. Mit Festplattenverschlüsselung und Zugriffsprotokollierung bleiben personenbezogene Daten bei lokaler Inferenz in Ihren eigenen Systemen. Wenn kein Dritter auf die Daten zugreifen kann, ist für den Inferenzschritt kein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO nötig; Ihre übrigen Pflichten (Rechtsgrundlage, Sicherheit, Verzeichnis der Verarbeitungstätigkeiten) bleiben bestehen. Ollama bindet standardmäßig an `localhost` — keine externe Erreichbarkeit. Für Härtung, Protokollierung und Zugriffskontrolle im Betrieb bietet der IT-Grundschutz des Bundesamts für Sicherheit in der Informationstechnik (BSI) einen anerkannten Rahmen.'
     },
     {
       region: 'Japan / APPI',
@@ -1714,7 +1714,7 @@ export const HUB_REGIONAL_ITEMS: Record<string, {region:string, text:string}[]> 
   fr: [
     {
       region: 'EU / RGPD',
-      text: 'Les LLMs locaux traitent les données sur site. Avec un chiffrement complet du disque et une journalisation des accès, l\'inférence sur site garde les données personnelles dans vos propres systèmes. Si aucun tiers ne peut accéder aux données, aucun contrat de sous-traitance au titre de l\'article 28 du RGPD n\'est nécessaire pour l\'étape d\'inférence ; vos autres obligations (base légale, sécurité, registre des traitements) restent applicables. Ollama écoute par défaut sur `localhost` — aucune exposition externe.'
+      text: 'Les LLMs locaux traitent les données sur site. Avec un chiffrement complet du disque et une journalisation des accès, l\'inférence sur site garde les données personnelles dans vos propres systèmes. Si aucun tiers ne peut accéder aux données, aucun contrat de sous-traitance au titre de l\'article 28 du RGPD n\'est nécessaire pour l\'étape d\'inférence ; vos autres obligations (base légale, sécurité, registre des traitements) restent applicables. Ollama écoute par défaut sur `localhost` — aucune exposition externe. La CNIL publie des recommandations pour développer et utiliser des systèmes d\'IA conformes au RGPD ; pour des données professionnelles sensibles (santé, finance, juridique), garder l\'inférence sur vos propres machines limite le nombre de destinataires des données.'
     },
     {
       region: 'Japan / APPI',
@@ -1728,11 +1728,11 @@ export const HUB_REGIONAL_ITEMS: Record<string, {region:string, text:string}[]> 
   ja: [
     {
       region: 'Japan / APPI',
-      text: 'ローカルLLMはデータをオンプレミスで処理します。ディスク全体の暗号化とアクセスログを組み合わせれば、ローカル推論で個人データを自社システム内にとどめられます。第三者がデータにアクセスできない場合、推論の段階ではGDPR第28条に基づく処理者契約は不要です。ただし、適法な根拠、セキュリティ、処理活動の記録といったその他の義務は引き続き適用されます。Ollamaは既定で`localhost`にのみバインドされ、外部には公開されません。'
+      text: '日本の個人情報保護法（APPI）第28条は、外国にある第三者へ個人データを提供する場合、原則として本人の同意か、APPIと同等の措置を継続的に講じる体制の整備を求めています。モデルをローカルで実行すれば、推論の段階で外国の事業者へプロンプトのデータを提供することはありません。2025年に成立したAI推進法（人工知能関連技術の研究開発及び活用の推進に関する法律）には罰則がなく、総務省・経済産業省の「AI事業者ガイドライン」（2024年）と併せて、事業者に自主的なリスク対応を求めています。'
     },
     {
       region: 'EU / GDPR',
-      text: '日本の個人情報保護法（APPI）は、個人データの国外移転を制限しています。モデルをローカルで実行すれば、推論の段階で国外移転は生じません。経済産業省の2024年のAIガバナンス指針はプライバシーを守るAIを後押ししており、ローカル運用はその方向と合致します。'
+      text: 'ローカルLLMはデータをオンプレミスで処理します。ディスク全体の暗号化とアクセスログを組み合わせれば、ローカル推論で個人データを自社システム内にとどめられます。第三者がデータにアクセスできない場合、推論の段階ではGDPR第28条に基づく処理者契約は不要です。ただし、適法な根拠、セキュリティ、処理活動の記録といったその他の義務は引き続き適用されます。Ollamaは既定で`localhost`にのみバインドされ、外部には公開されません。'
     },
     {
       region: 'China / CAC',
@@ -1741,22 +1741,22 @@ export const HUB_REGIONAL_ITEMS: Record<string, {region:string, text:string}[]> 
   ],
   zh: [
     {
-      region: 'China / CAC',
-      text: '本地LLM在本地处理数据。配合全盘加密和访问日志，本地推理可让个人数据留在您自己的系统内。如果没有第三方能访问这些数据，推理环节无需依据GDPR第28条签订数据处理协议；您的其他义务（合法性基础、安全措施、处理活动记录）仍然适用。Ollama默认仅绑定`localhost`，不对外暴露。'
+      region: 'China / PIPL · CAC',
+      text: '《个人信息保护法》（PIPL）第38条规定，向境外提供个人信息须具备安全评估、个人信息保护认证或标准合同等条件之一。在本地运行模型，推理环节不会向境外提供提示词数据。国家互联网信息办公室（CAC）的《生成式人工智能服务管理暂行办法》（2023年）要求面向公众提供生成式AI服务的提供者履行备案等义务；自2025年9月1日起施行的《人工智能生成合成内容标识办法》要求服务提供者为生成内容添加标识。仅在自有场所内部使用的模型通常不属于面向公众的服务，但具体适用取决于使用场景——请在依赖这一判断之前咨询法律顾问。'
     },
     {
       region: 'EU / GDPR',
-      text: '日本《个人信息保护法》（APPI）限制个人数据的跨境传输。在本地运行模型可避免推理环节的跨境传输。日本经济产业省（METI）2024年的AI治理指南鼓励保护隐私的AI，本地部署与这一方向一致。'
+      text: '本地LLM在本地处理数据。配合全盘加密和访问日志，本地推理可让个人数据留在您自己的系统内。如果没有第三方能访问这些数据，推理环节无需依据GDPR第28条签订数据处理协议；您的其他义务（合法性基础、安全措施、处理活动记录）仍然适用。Ollama默认仅绑定`localhost`，不对外暴露。'
     },
     {
       region: 'Japan / APPI',
-      text: '中国国家互联网信息办公室（CAC）的《生成式人工智能服务管理暂行办法》（2023年）要求面向公众提供生成式AI服务的提供者进行备案。仅在自有场所内部使用的模型，通常不属于面向公众的服务，但具体适用取决于使用场景——请在依赖这一判断之前咨询法律顾问。'
+      text: '日本《个人信息保护法》（APPI）限制个人数据的跨境传输。在本地运行模型可避免推理环节的跨境传输。日本经济产业省（METI）2024年的AI治理指南鼓励保护隐私的AI，本地部署与这一方向一致。'
     },
   ],
   es: [
     {
-      region: 'EU / GDPR',
-      text: 'Los LLMs locales procesan los datos en tus propias instalaciones. Con cifrado de disco completo y registro de accesos, la inferencia local mantiene los datos personales dentro de tus sistemas. Si ningún tercero puede acceder a los datos, no hace falta un contrato de encargado del tratamiento conforme al artículo 28 del RGPD para el paso de inferencia; el resto de tus obligaciones (base jurídica, seguridad, registro de actividades) sigue vigente. Ollama escucha por defecto en `localhost`, sin exposición externa.'
+      region: 'UE / RGPD',
+      text: 'Los LLMs locales procesan los datos en tus propias instalaciones. Con cifrado de disco completo y registro de accesos, la inferencia local mantiene los datos personales dentro de tus sistemas. Si ningún tercero puede acceder a los datos, no hace falta un contrato de encargado del tratamiento conforme al artículo 28 del RGPD para el paso de inferencia; el resto de tus obligaciones (base jurídica, seguridad, registro de actividades) sigue vigente. Ollama escucha por defecto en `localhost`, sin exposición externa. En España, la autoridad de control del RGPD es la Agencia Española de Protección de Datos (AEPD). En Latinoamérica rigen leyes propias, como la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (México), la Ley 25.326 (Argentina) o la Ley 1581 de 2012 (Colombia); la inferencia local evita enviar los datos de los prompts a un proveedor externo, pero las demás obligaciones de cada ley siguen aplicándose.'
     },
     {
       region: 'Japan / APPI',
@@ -1770,10 +1770,10 @@ export const HUB_REGIONAL_ITEMS: Record<string, {region:string, text:string}[]> 
   pt: [
     {
       region: 'Brasil / LGPD',
-      text: 'Os LLMs locais processam os dados nas suas próprias instalações. Com criptografia de disco completa e registro de acessos, a inferência local mantém os dados pessoais dentro dos seus sistemas. Se nenhum terceiro puder acessar os dados, não é necessário um contrato de operador nos moldes do artigo 28 do GDPR para a etapa de inferência; as demais obrigações (base legal, segurança, registro das operações) continuam valendo. O Ollama escuta por padrão em `localhost`, sem exposição externa.'
+      text: 'A LGPD (Lei nº 13.709/2018) é fiscalizada pela ANPD. Com criptografia de disco completa e registro de acessos, a inferência local mantém os dados pessoais dentro dos seus sistemas. Se nenhum terceiro puder acessar os dados, a etapa de inferência não envolve um operador externo nem uma transferência internacional. As transferências internacionais são reguladas pelos artigos 33 a 36 da LGPD e pela Resolução CD/ANPD nº 19/2024, que prevê cláusulas-padrão contratuais. As demais obrigações (base legal, segurança, registro das operações de tratamento) continuam valendo. Por padrão, o Ollama se vincula apenas a `localhost` e não fica exposto à rede.'
     },
     {
-      region: 'EU / GDPR',
+      region: 'Japão / APPI',
       text: 'A Lei de Proteção de Informações Pessoais do Japão (APPI) restringe a transferência internacional de dados pessoais. Rodar um modelo localmente evita uma transferência internacional na etapa de inferência. As diretrizes de governança de IA do METI de 2024 incentivam uma IA que proteja a privacidade, e a implantação local é coerente com essa orientação.'
     },
     {
@@ -1784,10 +1784,10 @@ export const HUB_REGIONAL_ITEMS: Record<string, {region:string, text:string}[]> 
   ar: [
     {
       region: 'الخليج / ⁨PDPL⁩',
-      text: 'تعالج النماذج اللغوية المحلية البيانات داخل منشأتك. ومع تشفير القرص الكامل وسجلّ الوصول، يُبقي الاستدلال المحلي البيانات الشخصية داخل أنظمتك. وإذا لم يكن بوسع أي طرف ثالث الوصول إلى البيانات، فلا حاجة إلى اتفاقية معالجة بموجب المادة 28 من ⁨GDPR⁩ في خطوة الاستدلال؛ أما التزاماتك الأخرى (الأساس القانوني، والأمن، وسجلّ أنشطة المعالجة) فتبقى سارية. يرتبط ⁨Ollama⁩ افتراضيًا بـ`localhost` فقط، فلا يتعرّض للشبكة الخارجية.'
+      text: 'في السعودية، أصبح نظام حماية البيانات الشخصية (⁨PDPL⁩) نافذًا بالكامل منذ 14 سبتمبر 2024، وتنظّم الهيئة السعودية للبيانات والذكاء الاصطناعي (⁨SDAIA⁩) نقل البيانات الشخصية إلى خارج المملكة بلائحة خاصة. وفي الإمارات يسري المرسوم بقانون اتحادي رقم 45 لسنة 2021 بشأن حماية البيانات الشخصية. ومع الاستدلال المحلي لا تُرسَل بيانات المطالبات إلى مزوّد خارجي ولا تُنقل خارج أنظمتك في خطوة الاستدلال؛ أما الالتزامات الأخرى (الأساس النظامي، والأمن، والسجلات) فتبقى سارية. ويرتبط ⁨Ollama⁩ افتراضيًا بـ ⁨localhost⁩ فقط ولا يُتاح على الشبكة.'
     },
     {
-      region: 'الاتحاد الأوروبي / ⁨GDPR⁩',
+      region: 'اليابان / ⁨APPI⁩',
       text: 'يقيّد قانون حماية المعلومات الشخصية في اليابان (⁨APPI⁩) نقل البيانات الشخصية عبر الحدود. وتشغيل النموذج محليًا يتجنّب هذا النقل في خطوة الاستدلال. وتشجّع إرشادات الحوكمة للذكاء الاصطناعي الصادرة عن وزارة الاقتصاد والتجارة والصناعة اليابانية (⁨METI⁩) عام 2024 الذكاء الاصطناعي الحافظ للخصوصية، والنشر المحلي ينسجم مع هذا التوجّه.'
     },
     {

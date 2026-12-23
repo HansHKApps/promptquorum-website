@@ -1,16 +1,17 @@
 // Local AI App Directory — Rin Chat: free desktop app (Windows, Linux) for AI roleplay and character chat; connects to local backends (Ollama, KoboldCpp, LM Studio) or any OpenAI-compatible API (layer: desktop roleplay frontend)
 // Added 2026-11-21 after an email from the maker (Route404, Rin Chat LLC); the maker asked for no link or sponsored post. Facts verified 2026-11-21 against rin.chat
 // (home, download, changelog, features, quickstart, choosing-a-provider, privacy policy, terms of service effective 2026-11-12, license effective 2026-10-24, contact).
-// Latest version 1.0.4, dated 20 November 2026 in the changelog; the download links /updates/{windows,linux-appimage,linux-deb}-latest redirect to RinChat_1.0.4_* files whose
-// Last-Modified header is 2026-11-20 (checked 2026-11-21), so the download page text "Current beta build: 0.5.7" is stale. The site calls the app an "open beta". Stale warning OFF.
+// 2026-12-23 refresh: latest version 1.1.9, dated 23 December 2026 in the changelog (seven releases 10-23 December); the download page lists Current version 1.1.9 and no longer
+// carries the "open beta" label. Stale warning OFF (lastUpstreamUpdate 2026-12-23). Earlier state: 1.0.4, dated 20 November 2026.
 // Platforms: Windows 10/11 64-bit installer (.exe, NOT code-signed: SmartScreen warns), Linux x86-64 AppImage and .deb. macOS "in progress, no date". Android is mentioned in the privacy
-// policy and terms ("for computers and Android phones") but the maker's email says "coming soon" and no Android download or store listing exists, so it is NOT listed in platforms.
+// policy and terms ("for computers and Android phones") but the download page (read 2026-12-23) lists no Android build and the maker's SillyTavern comparison page says the Android app is
+// "in testing, not public yet", so it is still NOT listed in platforms.
 // License: proprietary, "free of charge for personal, non-commercial use" (rin.chat/license). Price: homepage says free with every feature unlocked; the changelog and privacy policy also
-// mention an optional "Rin Chat subscription" (fast hosted model) with no price or pricing page found, so the review hedges.
+// mention an optional "Rin Chat subscription" (hosted models Fast/Balanced/Smart, shown to signed-in accounts with a plan; the homepage still says no subscription); no price or pricing page found, so the review hedges.
 // Data: AES-256-GCM encrypted cards and chats on the user's machine (features/privacy). Usage statistics (random installation ID, version, OS, architecture, package format, language)
 // are sent at install and launch and, per the terms, "cannot be switched off"; further statistics are optional. Prompts go straight from the device to the chosen provider.
 // Source code: none public (no GitHub repo found). Not independently checked: encryption, traffic, any feature. No hands-on test by PromptQuorum.
-// HQ country: US. Rin Chat LLC, 7533 S Center View Ct #6256, West Jordan, UT 84084 (contact page, privacy policy, terms section 13: laws of the State of Utah). Hosting is in the Netherlands.
+// HQ country: US. Rin Chat LLC, 7533 S Center View Ct #6256, West Jordan, UT 84084 (contact page, privacy policy, terms section 13: laws of the State of Utah). Hosting is in the Netherlands (privacy policy effective 2026-12-13: Consul Hosting NL; relay server in New York).
 
 // 2026-11-22 maker round (first founder review): the maker (no name given) read the finished review, called it fair and careful and sent corrections + a note.
 // Applied one-to-one, attributed (owner rule: believe the developer): optional subscription = hosted-model service, not publicly announced, likely ~1 month away, never paywalls
@@ -42,7 +43,7 @@ export const app: ToolRecord = {
     web: 'https://rin.chat',
   },
   installEffort: 'installer',
-  installEvidence: 'rin.chat/download checked 2026-11-21: Windows installer (RinChat_1.0.4_x64-setup.exe, not code-signed, SmartScreen warns), Linux AppImage (RinChat_1.0.4_amd64.AppImage) and .deb (RinChat_1.0.4_amd64.deb) via the /updates/*-latest links; app updates itself; a model backend is set up separately or installed from inside the app',
+  installEvidence: 'rin.chat/download read 2026-12-23: Windows 10/11 64-bit installer (.exe, about 55 MB, not code-signed, SmartScreen warns), Linux AppImage (about 160 MB) and .deb (about 72 MB), current version 1.1.9; app updates itself; a model backend is set up separately, or since 1.1.7 the app can download KoboldCpp and a model for the graphics card',
   tagline: {
     en: 'Free desktop roleplay app with game-master dice and stats and a built-in card forge, using local backends or any OpenAI-compatible API',
     de: 'Kostenlose Desktop-App für Rollenspiel mit Würfeln und Werten für Spielleiter und einer integrierten Karten-Schmiede, mit lokalen Backends oder jeder OpenAI-kompatiblen API',
@@ -58,12 +59,12 @@ export const app: ToolRecord = {
   compare: { lorebooks: true, groupChats: true },
   reviewSlug: 'rin-chat-review',
   pqReview: {
-    date: '2026-11-21',
-    version: '1.0.4',
+    date: '2026-12-23',
+    version: '1.1.9',
     versionSourceUrl: 'https://rin.chat/changelog',
   },
-  verdict: 'Best for Windows and Linux roleplayers who want a ready-made desktop app that opens SillyTavern and AI Character Cards character cards, and adds game-master dice, stats and a card forge, with, per the maker, encrypted storage on the PC and local backends or any OpenAI-compatible API; limited by closed source, mandatory usage statistics, an unsigned Windows installer, no macOS build, an Android app that the maker says is still in closed testing, an open-beta label and claims PromptQuorum could not verify.',
-  lastVerifiedDate: '2026-11-21',
+  verdict: 'Best for Windows and Linux roleplayers who want a ready-made desktop app that opens SillyTavern and AI Character Cards character cards, and adds game-master dice, stats and a card forge, with, per the maker, encrypted storage on the PC and local backends or any OpenAI-compatible API; limited by closed source, mandatory usage statistics, an unsigned Windows installer, no macOS build, an Android app that the maker\'s comparison page says is in testing and not public yet, and claims PromptQuorum could not verify.',
+  lastVerifiedDate: '2026-12-23',
   hqCountry: 'US', // Rin Chat LLC, West Jordan, Utah (contact page, privacy policy); terms: laws of the State of Utah
   hqCountrySource: 'https://rin.chat/terms/',
   founderReviewedDate: '2026-11-22', // the maker read the finished review, called it fair and careful and sent corrections plus a note for the page on 2026-11-22 (owner asked for the badge); drives the Founder-reviewed banner + star
@@ -150,6 +151,6 @@ export const app: ToolRecord = {
       ],
     },
   },
-  lastUpstreamUpdate: '2026-11-20', // changelog "Version 1.0.4 ... 20 November 2026"; installer files Last-Modified 2026-11-20 (read 2026-11-21)
+  lastUpstreamUpdate: '2026-12-23', // changelog "Version 1.1.9 ... 23 December 2026"; download page "Current version: 1.1.9" (read 2026-12-23)
   lastUpstreamUpdateSource: 'https://rin.chat/changelog',
 }
