@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 491,
+    "totalCount": 492,
     "capped": true
   },
   "llama.cpp": {
@@ -183,6 +183,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "bambooai-review",
+        "title": "BambooAI Review: Verifiable Data Analysis Workbench with Local Models",
+        "url": "/power-local-llm/bambooai-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-models-tool-calling",
         "title": "Best Local Models for Tool Calling in 2026: Benchmarks & Comparison",
         "url": "/power-local-llm/best-local-models-tool-calling",
@@ -244,17 +252,9 @@
         "url": "/power-local-llm/kilo-code-review",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-ai-engines-compared",
-        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
-        "url": "/local-llms/local-ai-engines-compared",
-        "dateModified": "2026-12-19",
-        "tier": "about"
       }
     ],
-    "totalCount": 134,
+    "totalCount": 135,
     "capped": true
   },
   "LocalAI": {
@@ -12802,7 +12802,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 116,
+    "totalCount": 117,
     "capped": true
   },
   "Sokuji": {
@@ -21303,6 +21303,28 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "BambooAI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "bambooai-review",
+        "title": "BambooAI Review: Verifiable Data Analysis Workbench with Local Models",
+        "url": "/power-local-llm/bambooai-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "AIPOCH Open-Science": {

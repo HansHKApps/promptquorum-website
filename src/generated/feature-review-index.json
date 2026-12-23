@@ -2649,6 +2649,11 @@
     "urlSlug": "snapotter-review",
     "url": "/power-local-llm/snapotter-review"
   },
+  "bambooai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bambooai-review",
+    "url": "/power-local-llm/bambooai-review"
+  },
   "aipoch-open-science": {
     "cluster": "power-local-llm",
     "urlSlug": "aipoch-open-science-review",

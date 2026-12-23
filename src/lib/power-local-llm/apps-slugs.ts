@@ -463,6 +463,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'thunai-edge':                            'thunai-edge',
   'loyal-ai':                               'loyal-ai',
   'snapotter': 'snapotter',
+  'bambooai': 'bambooai',
   'aipoch-open-science': 'aipoch-open-science',
   'photonix': 'photonix',
   'subwave': 'subwave',

@@ -650,6 +650,7 @@ import { article as a_remynd_review } from './articles/remynd-review'
 import { article as a_rowboat_review } from './articles/rowboat-review'
 import { article as a_pyvideotrans_review } from './articles/pyvideotrans-review'
 import { article as a_snapotter_review } from './articles/snapotter-review'
+import { article as a_bambooai_review } from './articles/bambooai-review'
 import { article as a_aipoch_open_science_review } from './articles/aipoch-open-science-review'
 import { article as a_photonix_review } from './articles/photonix-review'
 import { article as a_subwave_review } from './articles/subwave-review'
@@ -1363,6 +1364,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'rowboat-review':                                      a_rowboat_review,
   'pyvideotrans-review':                                 a_pyvideotrans_review,
   'snapotter-review': a_snapotter_review,
+  'bambooai-review': a_bambooai_review,
   'aipoch-open-science-review': a_aipoch_open_science_review,
   'photonix-review': a_photonix_review,
   'subwave-review': a_subwave_review,
