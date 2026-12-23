@@ -1,0 +1,638 @@
+
+## 2026-12-23 (vs origin/main)
+- Paperclip ([paperclip.ing](https://paperclip.ing), source code at [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip)) is a free, open-source Node.js server with a React interface that organizes AI agents into a company: an org chart, goals, tasks, budgets and approval steps
+- Paperclip review: free MIT-licensed, self-hosted manager for AI agent teams. Install, running cost, local LLM use, telemetry and privacy, per the maker.
+- Requirement: Node.js 24.11 or newer and a terminal; no official desktop installer exists
+- Running cost: the maker\'s docs plan on $5 to $20 to try it and $20 to $100 a month for an active company, paid to model providers
+- It runs agents you bring: the README lists OpenClaw, Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi, Hermes, Grok Build, Kimi Code, GitHub Copilot and Google Antigravity, and ships no model
+- The README says anonymous usage telemetry is on by default and can be switched off with `PAPERCLIP_TELEMETRY_DISABLED=1` or `DO_NOT_TRACK=1`; the terms describe richer opt-in telemetry
+- Local models: the docs describe a "Local endpoint" connection such as `http://localhost:11434/v1`, but name no native Ollama adapter; PromptQuorum has not tested it
+- Maker: the [About page](https://paperclip.ing/about/), the website footer and the [terms of service](https://paperclip.ing/terms/) name Paperclip Labs, Inc.; the project is MIT-licensed on GitHub
+- Latest release: [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), whose notes list attempted-run caps over rolling 24-hour, 72-hour and 7-day windows, an Emergency STOP control, a subscription-only AI billing policy and ten more connectors
+- **Budgets** — spend tracking by company, agent, project and model, with warning thresholds and hard stops; the README notes that enforcement uses recorded spend, so reporting delays and in-flight work can postpone a stop, and the [costs guide](https://docs.paperclip.ing/guides/day-to-day/costs/) say
+- **Connections and skills** — services such as GitHub, Notion and Railway or your own MCP server, with actions set to Allowed, Ask first or Off (the [docs](https://docs.paperclip.ing/connectors/action-permissions/) say new actions start as Allowed, including writes), plus shared skills in a Skill Stu
+- The README marks the chat and email connectors for Slack, Discord, Telegram and AgentMail, and Record Databases, as experimental, and sandbox availability depends on the environment you configure.
+- **There is no official installer or desktop app: the easiest path is one terminal command, `npx paperclipai@latest onboard --yes`, with Node.js 24.11 or newer installed.** A terminal and a developer-style setup are required.
+- [VPS and Fly.io guide](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)
+- The latest release is **2026.1221.0**, published on 22 December 2026, and the last upstream update was the latest commit on 23 December 2026, per [GitHub](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), read on 23 December 2026. The release lists no installer files, and the READ
+- These steps follow the README quickstart, the [installation guide](https://docs.paperclip.ing/reference/cli/installation/) and the [five-minute quickstart](https://docs.paperclip.ing/guides/getting-started/five-minute-path/), read on 23 December 2026; PromptQuorum has not run them.
+- Create a company and hire a first agent
+- The quickstart creates a company, hires a CEO agent and has you approve its first strategy before tasks appear on the board; it advises setting budgets before enabling heartbeats.
+- Optional: run it on a server
+- The [installation guide](https://docs.paperclip.ing/guides/getting-started/installation/) says a Linux VPS with 1 vCPU and 2 GB of RAM is enough to get started and warns against running onboarding as root; the [VPS and Fly.io guide](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) deploys on
+- The README says Paperclip is open source, self-hosted and needs no Paperclip account; the agents and model providers you connect bill you separately, and the [quickstart](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) plans on $5 to $20 to try it and $20 to $100 a month for an 
+- Hosted version: the website, the README and the [waitlist page](https://paperclip.ing/waitlist/) offer a Paperclip Cloud beta waitlist and show no price
+- Operator and contacts: the [About page](https://paperclip.ing/about/), the [terms](https://paperclip.ing/terms/) and the [privacy policy](https://paperclip.ing/privacy/) name Paperclip Labs, Inc. and give email contacts, and none of these three pages shows a postal address; the terms are governed by
+- Telemetry: the README says anonymous usage telemetry is enabled by default, collects no personal information, issue content, prompts, file paths or secrets, and can be disabled with `PAPERCLIP_TELEMETRY_DISABLED=1`, `DO_NOT_TRACK=1`, `CI=true` or `telemetry.enabled: false`; the [terms](https://paper
+- Hosted-service and website data: the [privacy policy](https://paperclip.ing/privacy/) says Paperclip Cloud collects account identifiers, usage data and session recordings that may include visible workspace content, that the website uses Google Analytics, X pixels and PostHog (with consent where requ
+- Agents run code and call services with the permissions you grant, and each connected provider applies its own data terms. The maker\'s docs say the Claude Code adapter skips permission prompts by default and new connector actions start as Allowed, so review budgets, governance and connection permiss
+- The [docs](https://docs.paperclip.ing/guides/welcome/what-is-paperclip/) list Node.js 24 or later on macOS, Linux or Windows, and the website\'s [install script](https://paperclip.ing/install.sh) describes itself as installing Paperclip on macOS, Linux or WSL2. PromptQuorum has not run it on any of 
+- The README lists "Mobile Ready" and a `pnpm dev:mobile` script that serves a prebuilt interface for phones and tablets; the README and the home page describe no separate mobile app.
+- Can Paperclip use local models such as Ollama?
+- Through a "Local endpoint" connection, according to the [custom model providers docs](https://docs.paperclip.ing/connectors/custom-model-providers/). It points an agent at a model server in the agent\'s environment, for example `http://localhost:11434/v1`, and the API format must match the agent: Re
+- Is Paperclip free, and what does it cost to run?
+- The software is MIT-licensed and free, and the README says no Paperclip account is needed. Running costs come from the agents you connect: the [quickstart](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) says to plan on $5 to $20 to try the product and $20 to $100 a month for an
+- Is it safe to leave Paperclip agents running unattended?
+- It depends on the settings you change. The [Claude Code adapter docs](https://docs.paperclip.ing/reference/adapters/claude-code/) say permission prompts are skipped by default, the [security page](https://paperclip.ing/product/security/) says normal new connector actions start as Allowed and that sp
+- Where can I host Paperclip, and does it run on a Raspberry Pi?
+- The [VPS and Fly.io guide](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) deploys one Docker image with persistent data, and the [installation guide](https://docs.paperclip.ing/guides/getting-started/installation/) says a Linux VPS with 1 vCPU and 2 GB of RAM is enough to get started. On a
+- What are Paperclip use cases?
+- The README says Paperclip fits people who coordinate many agents such as OpenClaw, Codex, Claude and Cursor toward a common goal, have around 20 Claude Code terminals open and lose track, want agents running around the clock while they audit the work, or want to monitor costs and enforce budgets.
+- https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0
+- https://paperclip.ing/about/
+- Company name and contact options.
+- https://paperclip.ing/waitlist/
+- Beta invite sign-up for Paperclip Cloud.
+- https://paperclip.ing/product/security/
+- Data boundary, defaults and spend-cap limits.
+- https://paperclip.ing/blog/run-ai-agents-unattended-overnight/
+- The maker\'s guide to unattended runs.
+- https://paperclip.ing/install.sh
+- Script for macOS, Linux and WSL2.
+- https://docs.paperclip.ing/guides/welcome/what-is-paperclip/
+- Supported operating systems and the cost estimate.
+- https://docs.paperclip.ing/guides/getting-started/five-minute-path/
+- First company, first agent and the spend estimate.
+- https://docs.paperclip.ing/guides/getting-started/installation/
+- Local and server install, server sizing.
+- https://docs.paperclip.ing/guides/day-to-day/costs/
+- Spend tracking, unpriced usage and budget stops.
+- https://docs.paperclip.ing/connectors/custom-model-providers/
+- Gateways and local endpoints.
+- https://docs.paperclip.ing/connectors/action-permissions/
+- Allowed, Ask first and Off for connector actions.
+- https://docs.paperclip.ing/reference/adapters/claude-code/
+- Permission-prompt default for headless runs.
+- https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/
+- Docker deployment on a server.
+- https://docs.paperclip.ing/how-to/community-desktop-app/
+- https://github.com/paperclipai/paperclip/issues/15250
+- Raspberry Pi 5 database error.
+- https://github.com/paperclipai/paperclip/pull/10260
+- Native Ollama adapter, closed without merging.
+- https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten
+- Paperclip on a Raspberry Pi
+- Third-party German tutorial, tested on version 2026.1023.0.
+- Paperclip ([paperclip.ing](https://paperclip.ing), Quellcode unter [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip)) ist ein kostenloser, quelloffener Node.js-Server mit React-Oberfläche, der KI-Agenten wie ein Unternehmen organisiert: mit Organigramm, Zielen, Aufgaben, B
+- Paperclip Review: kostenlose, selbst gehostete MIT-Steuerzentrale für KI-Agenten-Teams. Einrichtung, Kosten, lokales LLM, Telemetrie und Datenschutz.
+- Voraussetzung: Node.js 24.11 oder neuer und ein Terminal; einen offiziellen Desktop-Installer gibt es nicht
+- Betriebskosten: Die Dokumentation des Herstellers rechnet mit 5 bis 20 US-Dollar für erste Tests und 20 bis 100 US-Dollar monatlich für ein aktives Unternehmen, gezahlt an Modellanbieter
+- Paperclip einrichten mit npx
+- Es steuert mitgebrachte Agenten: Das README nennt OpenClaw, Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi, Hermes, Grok Build, Kimi Code, GitHub Copilot und Google Antigravity und liefert kein Modell mit
+- Laut README ist anonyme Nutzungstelemetrie standardmäßig aktiv und lässt sich mit `PAPERCLIP_TELEMETRY_DISABLED=1` oder `DO_NOT_TRACK=1` abschalten; die Nutzungsbedingungen beschreiben zusätzlich umfangreichere, optionale Telemetrie
+- Lokale Modelle: Die Dokumentation beschreibt eine Verbindung „Local endpoint“ wie `http://localhost:11434/v1`, nennt aber keinen nativen Ollama-Adapter; PromptQuorum hat das nicht getestet
+- Hersteller: [Über-uns-Seite](https://paperclip.ing/about/), Fußzeile der Website und [Nutzungsbedingungen](https://paperclip.ing/terms/) nennen Paperclip Labs, Inc.; das Projekt steht auf GitHub unter der MIT-Lizenz
+- Aktuelles Release: [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0); die Hinweise nennen Obergrenzen für versuchte Läufe in gleitenden Fenstern von 24 Stunden, 72 Stunden und 7 Tagen, eine Not-Stopp-Funktion („Emergency STOP“), eine KI-Abrechnungsrichtlinie „subscri
+- **Budgets** — Ausgabenerfassung nach Unternehmen, Agent, Projekt und Modell, mit Warnschwellen und harten Stopps; laut README nutzt die Durchsetzung erfasste Ausgaben, sodass verzögerte Meldungen und laufende Arbeit einen Stopp verschieben können, und laut [Kostenanleitung](https://docs.paperclip.in
+- **Verbindungen und Skills** — Dienste wie GitHub, Notion und Railway oder ein eigener MCP-Server, mit Aktionen auf „Allowed“, „Ask first“ oder „Off“ (laut [Dokumentation](https://docs.paperclip.ing/connectors/action-permissions/) starten neue Aktionen auf „Allowed“, auch schreibende), dazu gemeinsam
+- Das README markiert die Chat- und E-Mail-Konnektoren für Slack, Discord, Telegram und AgentMail sowie Record Databases als experimentell, und die Verfügbarkeit von Sandboxes hängt von der Umgebung ab, die Sie konfigurieren.
+- **Es gibt keinen offiziellen Installer und keine Desktop-App: Der einfachste Weg ist ein Terminal-Befehl, `npx paperclipai@latest onboard --yes`, bei installiertem Node.js 24.11 oder neuer.** Ein Terminal und eine Entwickler-Einrichtung sind nötig.
+- [Anleitung für VPS und Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)
+- Das aktuelle Release ist **2026.1221.0**, veröffentlicht am 22. Dezember 2026; das letzte Upstream-Update war der jüngste Commit am 23. Dezember 2026, laut [GitHub](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), gelesen am 23. Dezember 2026. Das Release listet keine Installatio
+- Paperclip einrichten mit npx
+- Diese Schritte folgen der README-Schnellstart-Anleitung, der [Installationsanleitung](https://docs.paperclip.ing/reference/cli/installation/) und dem [Fünf-Minuten-Schnellstart](https://docs.paperclip.ing/guides/getting-started/five-minute-path/), gelesen am 23. Dezember 2026; PromptQuorum hat sie n
+- Unternehmen anlegen und ersten Agenten einstellen
+- Der Schnellstart legt ein Unternehmen an, stellt einen CEO-Agenten ein und lässt Sie dessen erste Strategie freigeben, bevor Aufgaben auf dem Board erscheinen; er rät, Budgets vor dem Aktivieren der Heartbeats zu setzen.
+- Optional: auf einem Server betreiben
+- Laut [Installationsanleitung](https://docs.paperclip.ing/guides/getting-started/installation/) reicht ein Linux-VPS mit 1 vCPU und 2 GB RAM für den Anfang, und das Onboarding soll nicht als root ausgeführt werden; die [Anleitung für VPS und Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-
+- Laut README ist Paperclip Open Source, selbst gehostet und braucht kein Paperclip-Konto; die verbundenen Agenten und Modellanbieter berechnen Ihnen separate Kosten, und der [Schnellstart](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) rechnet mit 5 bis 20 US-Dollar für erste Te
+- Gehostete Version: Website, README und [Wartelistenseite](https://paperclip.ing/waitlist/) bieten eine Warteliste für die Paperclip-Cloud-Beta und nennen keinen Preis
+- Betreiber und Kontakt: [Über-uns-Seite](https://paperclip.ing/about/), [Nutzungsbedingungen](https://paperclip.ing/terms/) und [Datenschutzerklärung](https://paperclip.ing/privacy/) nennen Paperclip Labs, Inc. und geben E-Mail-Kontakte an; keine dieser drei Seiten zeigt eine Postanschrift. Die Bedin
+- Telemetrie: Laut README ist anonyme Nutzungstelemetrie standardmäßig aktiv, erfasst keine personenbezogenen Daten, Issue-Inhalte, Prompts, Dateipfade oder Geheimnisse und lässt sich mit `PAPERCLIP_TELEMETRY_DISABLED=1`, `DO_NOT_TRACK=1`, `CI=true` oder `telemetry.enabled: false` abschalten; laut [Nu
+- Daten des gehosteten Dienstes und der Website: Laut [Datenschutzerklärung](https://paperclip.ing/privacy/) erfasst Paperclip Cloud Kontokennungen, Nutzungsdaten und Sitzungsaufzeichnungen, die sichtbare Arbeitsbereichsinhalte enthalten können; die Website nutzt Google Analytics, X-Pixel und PostHog 
+- Agenten führen Code aus und rufen Dienste mit den Rechten auf, die Sie ihnen geben, und jeder verbundene Anbieter wendet eigene Datenbedingungen an. Laut Dokumentation des Herstellers überspringt der Claude-Code-Adapter standardmäßig Rückfragen zu Berechtigungen, und neue Konnektor-Aktionen starten 
+- Die [Dokumentation](https://docs.paperclip.ing/guides/welcome/what-is-paperclip/) nennt Node.js 24 oder neuer unter macOS, Linux oder Windows, und das [Installationsskript](https://paperclip.ing/install.sh) der Website beschreibt sich als Installation von Paperclip unter macOS, Linux oder WSL2. Prom
+- Das README nennt „Mobile Ready“ und ein Skript `pnpm dev:mobile`, das eine vorgebaute Oberfläche für Smartphones und Tablets ausliefert; README und Startseite beschreiben keine eigene Mobil-App.
+- Kann Paperclip lokale Modelle wie Ollama nutzen?
+- Über eine Verbindung „Local endpoint“, laut [Dokumentation zu eigenen Modellanbietern](https://docs.paperclip.ing/connectors/custom-model-providers/). Sie richtet einen Agenten auf einen Modellserver in dessen Umgebung aus, zum Beispiel `http://localhost:11434/v1`, und das API-Format muss zum Agente
+- Ist Paperclip kostenlos, und was kostet der Betrieb?
+- Die Software steht unter der MIT-Lizenz und ist kostenlos; laut README ist kein Paperclip-Konto nötig. Die Betriebskosten entstehen bei den verbundenen Agenten: Der [Schnellstart](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) rechnet mit 5 bis 20 US-Dollar für erste Tests und 
+- Ist es sicher, Paperclip-Agenten unbeaufsichtigt laufen zu lassen?
+- Das hängt von den Einstellungen ab, die Sie ändern. Laut [Dokumentation zum Claude-Code-Adapter](https://docs.paperclip.ing/reference/adapters/claude-code/) werden Rückfragen zu Berechtigungen standardmäßig übersprungen; die [Sicherheitsseite](https://paperclip.ing/product/security/) sagt, dass norm
+- Wo kann ich Paperclip hosten, und läuft es auf einem Raspberry Pi?
+- Die [Anleitung für VPS und Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) setzt ein Docker-Image mit dauerhaften Daten ein, und laut [Installationsanleitung](https://docs.paperclip.ing/guides/getting-started/installation/) reicht ein Linux-VPS mit 1 vCPU und 2 GB RAM für den Anfang
+- Wofür lässt sich Paperclip einsetzen?
+- Laut README passt Paperclip zu Menschen, die viele Agenten wie OpenClaw, Codex, Claude und Cursor auf ein gemeinsames Ziel hin koordinieren, rund 20 Claude-Code-Terminals offen haben und den Überblick verlieren, Agenten rund um die Uhr arbeiten lassen und die Arbeit prüfen wollen oder Kosten überwac
+- https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0
+- Release-Hinweise zur gelesenen Version.
+- https://paperclip.ing/about/
+- Firmenname und Kontaktmöglichkeiten.
+- https://paperclip.ing/waitlist/
+- Anmeldung für eine Beta-Einladung zu Paperclip Cloud.
+- https://paperclip.ing/product/security/
+- Datengrenze, Standardwerte und Grenzen der Ausgabenlimits.
+- https://paperclip.ing/blog/run-ai-agents-unattended-overnight/
+- Agenten über Nacht laufen lassen
+- Leitfaden des Herstellers zu unbeaufsichtigten Läufen.
+- https://paperclip.ing/install.sh
+- Skript für macOS, Linux und WSL2.
+- https://docs.paperclip.ing/guides/welcome/what-is-paperclip/
+- Unterstützte Betriebssysteme und Kostenschätzung.
+- https://docs.paperclip.ing/guides/getting-started/five-minute-path/
+- Erstes Unternehmen, erster Agent und Ausgabenschätzung.
+- https://docs.paperclip.ing/guides/getting-started/installation/
+- Lokale und Server-Installation, Serverausstattung.
+- https://docs.paperclip.ing/guides/day-to-day/costs/
+- Ausgabenerfassung, Nutzung ohne Preis und Budgetstopps.
+- https://docs.paperclip.ing/connectors/custom-model-providers/
+- Gateways und lokale Endpunkte.
+- https://docs.paperclip.ing/connectors/action-permissions/
+- Allowed, Ask first und Off für Konnektor-Aktionen.
+- https://docs.paperclip.ing/reference/adapters/claude-code/
+- Standard für Berechtigungsabfragen bei Läufen ohne Aufsicht.
+- https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/
+- Anleitung für VPS und Fly.io
+- Docker-Betrieb auf einem Server.
+- https://docs.paperclip.ing/how-to/community-desktop-app/
+- https://github.com/paperclipai/paperclip/issues/15250
+- Datenbankfehler auf dem Raspberry Pi 5.
+- https://github.com/paperclipai/paperclip/pull/10260
+- Nativer Ollama-Adapter, ohne Merge geschlossen.
+- https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten
+- Paperclip auf dem Raspberry Pi
+- Deutschsprachige Anleitung eines Dritten, getestet mit Version 2026.1023.0.
+- Paperclip ([paperclip.ing](https://paperclip.ing), code source sur [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip)) est un serveur Node.js gratuit et open source, doté d\'une interface React, qui organise des agents IA comme une entreprise : organigramme, objectifs, tâch
+- Test de Paperclip : gestionnaire gratuit, auto-hébergé, licence MIT, pour équipes d\'agents IA. Installation, coût, LLM local, télémétrie, confidentialité.
+- **Paperclip est un plan de contrôle gratuit, sous licence MIT et auto-hébergé, qui gère les équipes d'agents IA que vous apportez, installé par une commande npx depuis [paperclip.ing](https://paperclip.ing).** C'est un gestionnaire, pas un modèle : coût et données dépendent des agents connectés.
+- Prérequis : Node.js 24.11 ou plus récent et un terminal ; il n\'existe pas d\'installeur de bureau officiel
+- Coût d\'exploitation : la documentation de l\'éditeur prévoit 5 à 20 dollars pour essayer et 20 à 100 dollars par mois pour une entreprise active, versés aux fournisseurs de modèles
+- Qu\'est-ce que Paperclip AI ?
+- Configurer Paperclip avec npx
+- Il pilote des agents que vous apportez : le README cite OpenClaw, Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi, Hermes, Grok Build, Kimi Code, GitHub Copilot et Google Antigravity, et ne fournit aucun modèle
+- Selon le README, la télémétrie d\'usage anonyme est activée par défaut et peut être coupée avec `PAPERCLIP_TELEMETRY_DISABLED=1` ou `DO_NOT_TRACK=1` ; les conditions d\'utilisation décrivent en plus une télémétrie détaillée optionnelle
+- Modèles locaux : la documentation décrit une connexion « Local endpoint » comme `http://localhost:11434/v1`, mais ne nomme aucun adaptateur Ollama natif ; PromptQuorum ne l\'a pas testé
+- Qu\'est-ce que Paperclip AI ?
+- Éditeur : la [page À propos](https://paperclip.ing/about/), le pied de page du site et les [conditions d\'utilisation](https://paperclip.ing/terms/) nomment Paperclip Labs, Inc. ; le projet est sous licence MIT sur GitHub
+- Dernière version : [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), dont les notes citent des plafonds d\'exécutions tentées sur des fenêtres glissantes de 24 heures, 72 heures et 7 jours, une commande d\'arrêt d\'urgence (« Emergency STOP »), une politique de fact
+- **Budgets** — suivi des dépenses par entreprise, agent, projet et modèle, avec seuils d\'alerte et arrêts stricts ; le README précise que l\'application s\'appuie sur les dépenses enregistrées, si bien que des retards de déclaration et le travail en cours peuvent repousser un arrêt, et le [guide des
+- **Connexions et skills** — des services comme GitHub, Notion et Railway ou votre propre serveur MCP, avec des actions réglées sur « Allowed », « Ask first » ou « Off » (selon la [documentation](https://docs.paperclip.ing/connectors/action-permissions/), les nouvelles actions démarrent sur « Allowed 
+- Le README marque comme expérimentaux les connecteurs de chat et d\'e-mail pour Slack, Discord, Telegram et AgentMail ainsi que Record Databases, et la disponibilité des sandboxes dépend de l\'environnement que vous configurez.
+- **Il n\'existe ni installeur officiel ni application de bureau : le chemin le plus simple est une commande de terminal, `npx paperclipai@latest onboard --yes`, avec Node.js 24.11 ou plus récent installé.** Un terminal et une installation de type développeur sont nécessaires.
+- [Guide VPS et Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)
+- La dernière version est la **2026.1221.0**, publiée le 22 décembre 2026, et la dernière mise à jour en amont est le commit le plus récent du 23 décembre 2026, selon [GitHub](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), lu le 23 décembre 2026. La version ne liste aucun fichier
+- Configurer Paperclip avec npx
+- Ces étapes suivent le démarrage rapide du README, le [guide d\'installation](https://docs.paperclip.ing/reference/cli/installation/) et le [démarrage en cinq minutes](https://docs.paperclip.ing/guides/getting-started/five-minute-path/), lus le 23 décembre 2026 ; PromptQuorum ne les a pas exécutés.
+- Créer une entreprise et recruter un premier agent
+- Le démarrage rapide crée une entreprise, recrute un agent CEO et vous fait valider sa première stratégie avant que des tâches apparaissent sur le tableau ; il conseille de fixer des budgets avant d\'activer les heartbeats.
+- Facultatif : l\'exécuter sur un serveur
+- Selon le [guide d\'installation](https://docs.paperclip.ing/guides/getting-started/installation/), un VPS Linux avec 1 vCPU et 2 Go de RAM suffit pour commencer, et l\'intégration ne doit pas être lancée en root ; le [guide VPS et Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) dépl
+- Selon le README, Paperclip est open source, auto-hébergé et ne demande aucun compte Paperclip ; les agents et fournisseurs de modèles que vous connectez vous facturent séparément, et le [démarrage rapide](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) prévoit 5 à 20 dollars pou
+- Version hébergée : le site, le README et la [page de liste d\'attente](https://paperclip.ing/waitlist/) proposent une liste d\'attente pour la bêta de Paperclip Cloud et n\'affichent aucun prix
+- Exploitant et contacts : la [page À propos](https://paperclip.ing/about/), les [conditions d\'utilisation](https://paperclip.ing/terms/) et la [politique de confidentialité](https://paperclip.ing/privacy/) nomment Paperclip Labs, Inc. et donnent des contacts par e-mail ; aucune de ces trois pages n\
+- Télémétrie : selon le README, la télémétrie d\'usage anonyme est activée par défaut, ne collecte ni informations personnelles, ni contenu de tickets, ni prompts, ni chemins de fichiers, ni secrets, et peut être désactivée avec `PAPERCLIP_TELEMETRY_DISABLED=1`, `DO_NOT_TRACK=1`, `CI=true` ou `telemet
+- Données du service hébergé et du site : selon la [politique de confidentialité](https://paperclip.ing/privacy/), Paperclip Cloud collecte des identifiants de compte, des données d\'usage et des enregistrements de session pouvant inclure le contenu visible de l\'espace de travail ; le site utilise Go
+- Les agents exécutent du code et appellent des services avec les permissions que vous leur accordez, et chaque fournisseur connecté applique ses propres conditions de données. Selon la documentation de l\'éditeur, l\'adaptateur Claude Code saute par défaut les demandes de permission et les nouvelles 
+- La [documentation](https://docs.paperclip.ing/guides/welcome/what-is-paperclip/) indique Node.js 24 ou plus récent sous macOS, Linux ou Windows, et le [script d\'installation](https://paperclip.ing/install.sh) du site se décrit comme installant Paperclip sous macOS, Linux ou WSL2. PromptQuorum ne l\
+- Peut-on le gérer depuis un téléphone ?
+- Le README affiche « Mobile Ready » et un script `pnpm dev:mobile` qui sert une interface précompilée pour téléphones et tablettes ; le README et la page d\'accueil ne décrivent aucune application mobile distincte.
+- Paperclip peut-il utiliser des modèles locaux comme Ollama ?
+- Par une connexion « Local endpoint », selon la [documentation sur les fournisseurs de modèles personnalisés](https://docs.paperclip.ing/connectors/custom-model-providers/). Elle dirige un agent vers un serveur de modèles de son environnement, par exemple `http://localhost:11434/v1`, et le format d\'
+- Paperclip est-il gratuit, et combien coûte son exploitation ?
+- Le logiciel est sous licence MIT et gratuit, et le README indique qu\'aucun compte Paperclip n\'est nécessaire. Les coûts d\'exploitation viennent des agents connectés : le [démarrage rapide](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) prévoit 5 à 20 dollars pour essayer et 
+- Peut-on laisser des agents Paperclip tourner sans surveillance ?
+- Cela dépend des réglages que vous modifiez. Selon la [documentation de l\'adaptateur Claude Code](https://docs.paperclip.ing/reference/adapters/claude-code/), les demandes de permission sont sautées par défaut ; la [page sécurité](https://paperclip.ing/product/security/) indique que les nouvelles ac
+- Quels hébergeurs la documentation décrit-elle pour Paperclip, et fonctionne-t-il sur un Raspberry Pi ?
+- Le [guide VPS et Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) déploie une image Docker avec des données persistantes, et selon le [guide d\'installation](https://docs.paperclip.ing/guides/getting-started/installation/), un VPS Linux avec 1 vCPU et 2 Go de RAM suffit pour commence
+- Quels sont les cas d\'utilisation de Paperclip ?
+- Selon le README, Paperclip convient aux personnes qui coordonnent de nombreux agents comme OpenClaw, Codex, Claude et Cursor vers un objectif commun, ont une vingtaine de terminaux Claude Code ouverts et perdent le fil, veulent des agents qui travaillent en continu tout en auditant leur travail, ou 
+- https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0
+- https://paperclip.ing/about/
+- Nom de l\'entreprise et moyens de contact.
+- https://paperclip.ing/waitlist/
+- Inscription à la bêta de Paperclip Cloud.
+- https://paperclip.ing/product/security/
+- Frontière des données, valeurs par défaut et limites des plafonds de dépenses.
+- https://paperclip.ing/blog/run-ai-agents-unattended-overnight/
+- Agents en exécution de nuit
+- Guide de l\'éditeur sur les exécutions sans surveillance.
+- https://paperclip.ing/install.sh
+- Script pour macOS, Linux et WSL2.
+- https://docs.paperclip.ing/guides/welcome/what-is-paperclip/
+- Systèmes pris en charge et estimation des coûts.
+- https://docs.paperclip.ing/guides/getting-started/five-minute-path/
+- Première entreprise, premier agent et estimation des dépenses.
+- https://docs.paperclip.ing/guides/getting-started/installation/
+- Installation locale et serveur, dimensionnement du serveur.
+- https://docs.paperclip.ing/guides/day-to-day/costs/
+- Suivi des dépenses, usage sans prix et arrêts de budget.
+- https://docs.paperclip.ing/connectors/custom-model-providers/
+- Fournisseurs de modèles personnalisés
+- Passerelles et points d\'accès locaux.
+- https://docs.paperclip.ing/connectors/action-permissions/
+- Allowed, Ask first et Off pour les actions de connecteur.
+- https://docs.paperclip.ing/reference/adapters/claude-code/
+- Valeur par défaut des demandes de permission en exécution sans surveillance.
+- https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/
+- Déploiement Docker sur un serveur.
+- https://docs.paperclip.ing/how-to/community-desktop-app/
+- Application de bureau communautaire
+- Application macOS non officielle.
+- https://github.com/paperclipai/paperclip/issues/15250
+- Erreur de base de données sur Raspberry Pi 5.
+- https://github.com/paperclipai/paperclip/pull/10260
+- Adaptateur Ollama natif, fermé sans fusion.
+- https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten
+- Paperclip sur Raspberry Pi
+- Tutoriel allemand d\'un tiers, testé avec la version 2026.1023.0.
+- Paperclip（[paperclip.ing](https://paperclip.ing)、ソースコードは[github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip)）は、AIエージェントを会社のように組織する無料のオープンソースNode.jsサーバーで、React製のUIを備えています。組織図、目標、タスク、予算、承認ステップを提供しますが、モデルは含まれず、すでに使っているエージェントを接続して使います。このレビューでは、機能、インストール方法、運用コスト、ローカルモデルの利用可否、ライセンス
+- Paperclipレビュー：MITライセンスの無料セルフホスト型管理基盤で、AIエージェントチームに目標・予算・承認を提供。導入、運用コスト、ローカルLLM、テレメトリー。
+- 要件：Node.js 24.11以降とターミナル。公式のデスクトップ用インストーラーはありません
+- 運用コスト：提供元のドキュメントは、試用で5〜20ドル、稼働中の会社で月20〜100ドルを見込んでおり、支払先はモデルプロバイダーです
+- 持ち込んだエージェントを動かします。READMEにはOpenClaw、Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Pi、Hermes、Grok Build、Kimi Code、GitHub Copilot、Google Antigravityが挙がっており、モデルは同梱されません
+- READMEによると、匿名の利用テレメトリーは既定で有効で、`PAPERCLIP_TELEMETRY_DISABLED=1`または`DO_NOT_TRACK=1`で無効にできます。規約には、オプトインのより詳細なテレメトリーも記載されています
+- ローカルモデル：ドキュメントには`http://localhost:11434/v1`のような「Local endpoint」接続がありますが、ネイティブのOllamaアダプターは挙がっていません。PromptQuorumは試していません
+- 提供元：[会社概要ページ](https://paperclip.ing/about/)、サイトのフッター、[利用規約](https://paperclip.ing/terms/)がPaperclip Labs, Inc.を挙げています。プロジェクトはGitHubでMITライセンスです
+- 最新リリース：[v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)。リリースノートには、24時間・72時間・7日間のローリング期間での試行実行の上限、緊急停止（Emergency STOP）、AI課金ポリシー「subscription-only」、さらに10種のコネクターが記載されています
+- **予算** — 会社・エージェント・プロジェクト・モデル別の支出追跡と、警告しきい値・ハードストップ。READMEによると、強制は記録済みの支出に基づくため、報告の遅れや実行中の作業で停止が遅れることがあります。また[コストガイド](https://docs.paperclip.ing/guides/day-to-day/costs/)によると、価格が不明な利用は不明なコストとして記録され、ゼロにはなりません
+- **接続とスキル** — GitHub、Notion、Railwayなどのサービスや独自のMCPサーバーを接続し、アクションを「Allowed」「Ask first」「Off」で設定できます（[ドキュメント](https://docs.paperclip.ing/connectors/action-permissions/)によると、新しいアクションは書き込みを含めて「Allowed」で始まります）。Skill Studioで共有スキルも扱えます
+- READMEは、Slack、Discord、Telegram、AgentMail向けのチャット・メールコネクターとRecord Databasesを実験的としており、サンドボックスの利用可否は設定する環境によって異なります。
+- **公式のインストーラーやデスクトップアプリはありません。最も簡単な方法は、Node.js 24.11以降を入れた上で、ターミナルのコマンド`npx paperclipai@latest onboard --yes`を実行することです。** ターミナルと開発者向けのセットアップが必要です。
+- [VPS・Fly.ioガイド](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)
+- 最新リリースは**2026.1221.0**で、2026年12月22日に公開されました。最後のアップストリーム更新は2026年12月23日の最新コミットで、[GitHub](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)に基づき、2026年12月23日に読み取りました。リリースにインストーラーのファイルはなく、READMEのロードマップではデスクトップアプリは未着手です。ドキュメントには非公式の[コミュニティ製macOSアプリ](https://docs.paperclip.ing/how-to/commu
+- この手順はREADMEのクイックスタート、[インストールガイド](https://docs.paperclip.ing/reference/cli/installation/)、[5分クイックスタート](https://docs.paperclip.ing/guides/getting-started/five-minute-path/)に沿ったもので、2026年12月23日に読み取りました。PromptQuorumは実行していません。
+- クイックスタートでは、会社を作成してCEOエージェントを採用し、最初の戦略を承認すると、ボードにタスクが並びます。ハートビートを有効にする前に予算を設定するよう勧めています。
+- [インストールガイド](https://docs.paperclip.ing/guides/getting-started/installation/)によると、1 vCPU・2 GB RAMのLinux VPSがあれば始められ、オンボーディングをrootで実行しないよう注意しています。[VPS・Fly.ioガイド](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)では、永続データ付きの1つのDockerイメージをデプロイします。
+- READMEによると、Paperclipはオープンソースでセルフホスト型、Paperclipアカウントは不要です。接続するエージェントやモデルプロバイダーの料金は別にかかり、[クイックスタート](https://docs.paperclip.ing/guides/getting-started/five-minute-path/)は試用で5〜20ドル、稼働中の会社で月20〜100ドルを見込んでいます。
+- ホスト版：サイト、README、[ウェイトリストのページ](https://paperclip.ing/waitlist/)にPaperclip Cloudベータのウェイトリストがあり、料金は表示されていません
+- 運営元と連絡先：[会社概要ページ](https://paperclip.ing/about/)、[利用規約](https://paperclip.ing/terms/)、[プライバシーポリシー](https://paperclip.ing/privacy/)がPaperclip Labs, Inc.を挙げ、メールの連絡先を示していますが、この3ページのいずれにも郵便の住所は載っていません。規約はデラウェア州法に準拠し、American Arbitration Associationの規則による仲裁とされています
+- テレメトリー：READMEによると、匿名の利用テレメトリーは既定で有効で、個人情報、イシューの内容、プロンプト、ファイルパス、シークレットは収集されず、`PAPERCLIP_TELEMETRY_DISABLED=1`、`DO_NOT_TRACK=1`、`CI=true`、`telemetry.enabled: false`で無効にできます。[規約](https://paperclip.ing/terms/)によると、セルフホスト型のインストールは匿名化された利用・性能・エラーデータを収集し、オプトインの詳細テレメトリー（スタックトレース、実行ログ、設定）は、サービスの運営・改善・商用化に関する
+- ホスト型サービスとサイトのデータ：[プライバシーポリシー](https://paperclip.ing/privacy/)によると、Paperclip Cloudはアカウント識別子、利用データ、画面上のワークスペース内容を含み得るセッション録画を収集します。サイトはGoogle Analytics、Xのピクセル、PostHogを（必要な場合は同意のうえで）使用し、データは米国で処理される場合があります
+- エージェントは、ユーザーが与えた権限でコードを実行しサービスを呼び出し、接続した各プロバイダーは独自のデータ条件を適用します。提供元のドキュメントによると、Claude Codeアダプターは既定で権限の確認をスキップし、新しいコネクターのアクションは「Allowed」で始まります。実際のアカウントを連携する前に、予算、ガバナンス、接続の権限を確認してください。
+- [ドキュメント](https://docs.paperclip.ing/guides/welcome/what-is-paperclip/)はmacOS、Linux、WindowsでのNode.js 24以降を挙げており、サイトの[インストールスクリプト](https://paperclip.ing/install.sh)は、macOS、Linux、WSL2にPaperclipをインストールするものと自己説明しています。PromptQuorumはこれらのいずれでも実行していません。
+- READMEには「Mobile Ready」と、スマートフォンやタブレット向けにビルド済みのUIを配信する`pnpm dev:mobile`スクリプトの記載があります。READMEとトップページには、独立したモバイルアプリの説明はありません。
+- PaperclipでOllamaなどのローカルモデルを使えますか？
+- [カスタムモデルプロバイダーのドキュメント](https://docs.paperclip.ing/connectors/custom-model-providers/)によると、「Local endpoint」接続で使えます。エージェントの実行環境内にあるモデルサーバー（例：`http://localhost:11434/v1`）を指定し、APIの形式はエージェントに合わせます。CodexはResponses、ClaudeはMessages、OpenCodeやHermesはChat Completionsです。アドレスはエージェントが動く場所から見た相対的なもので、サンドボックス内では「lo
+- Paperclipは無料ですか？運用にいくらかかりますか？
+- ソフトウェアはMITライセンスで無料で、READMEによるとPaperclipアカウントは不要です。運用コストは接続したエージェント側で発生します。[クイックスタート](https://docs.paperclip.ing/guides/getting-started/five-minute-path/)は、試用で5〜20ドル、稼働中の会社で月20〜100ドルを見込んでおり、予算の100%に達したエージェントはPaperclipが一時停止します。Paperclip Cloudのウェイトリストに料金は表示されていません。
+- Paperclipのエージェントを無人で動かし続けて安全ですか？
+- 変更する設定しだいです。[Claude Codeアダプターのドキュメント](https://docs.paperclip.ing/reference/adapters/claude-code/)によると、権限の確認は既定でスキップされます。[セキュリティのページ](https://paperclip.ing/product/security/)は、通常の新しいコネクターアクションは「Allowed」で始まり、支出上限は記録済みの支出に基づくため実行中の処理が超過し得ると説明しています。提供元の[夜間実行ガイド](https://paperclip.ing/blog/run-ai-agents-
+- Paperclipはどこでホストできますか？Raspberry Piで動きますか？
+- [VPS・Fly.ioガイド](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)は、永続データ付きの1つのDockerイメージをデプロイします。[インストールガイド](https://docs.paperclip.ing/guides/getting-started/installation/)によると、1 vCPU・2 GB RAMのLinux VPSがあれば始められます。Raspberry Pi 5では、[GitHubのイシュー15250](https://github.com/paperclipai/paperclip/is
+- READMEによると、Paperclipは、OpenClaw、Codex、Claude、Cursorなど多くのエージェントを共通の目標に向けて調整する人、約20個のClaude Codeターミナルを開いて状況を見失う人、エージェントを24時間動かしつつ作業を監査したい人、コストを監視して予算を強制したい人に向いています。
+- https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0
+- https://paperclip.ing/about/
+- https://paperclip.ing/waitlist/
+- https://paperclip.ing/product/security/
+- https://paperclip.ing/blog/run-ai-agents-unattended-overnight/
+- https://paperclip.ing/install.sh
+- macOS、Linux、WSL2向けのスクリプト。
+- https://docs.paperclip.ing/guides/welcome/what-is-paperclip/
+- https://docs.paperclip.ing/guides/getting-started/five-minute-path/
+- https://docs.paperclip.ing/guides/getting-started/installation/
+- ローカルとサーバーへのインストール、サーバーの規模。
+- https://docs.paperclip.ing/guides/day-to-day/costs/
+- https://docs.paperclip.ing/connectors/custom-model-providers/
+- https://docs.paperclip.ing/connectors/action-permissions/
+- コネクターのアクションのAllowed・Ask first・Off。
+- https://docs.paperclip.ing/reference/adapters/claude-code/
+- https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/
+- https://docs.paperclip.ing/how-to/community-desktop-app/
+- https://github.com/paperclipai/paperclip/issues/15250
+- Raspberry Pi 5のデータベースエラー。
+- https://github.com/paperclipai/paperclip/pull/10260
+- ネイティブOllamaアダプター。マージされず閉じられた。
+- https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten
+- 第三者によるドイツ語の解説。バージョン2026.1023.0で検証。
+- Paperclip（[paperclip.ing](https://paperclip.ing)，源代码在 [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip)）是一个免费开源的 Node.js 服务器，带有 React 界面，把 AI 智能体像公司一样组织起来：组织架构图、目标、任务、预算和审批步骤。它不包含模型，需要您接入已在使用的智能体。本评测涵盖它的功能、安装方式、运行成本、能否使用本地模型、许可证、遥测与隐私声明，以及它与目录中其他智能体工具的区别。PromptQuorum 没有实际测
+- Paperclip 评测：MIT 许可的免费自托管管理平台，为 AI 智能体团队提供目标、预算和审批。含安装方式、运行成本、本地 LLM、遥测与隐私说明。
+- 要求：Node.js 24.11 或更新版本和终端；没有官方桌面安装程序
+- 运行成本：厂商文档预计试用需 5 至 20 美元，活跃的公司每月 20 至 100 美元，付给模型提供商
+- 它运行您自带的智能体：README 列出 OpenClaw、Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Pi、Hermes、Grok Build、Kimi Code、GitHub Copilot 和 Google Antigravity，并且不附带模型
+- README 称匿名使用遥测默认开启，可用 `PAPERCLIP_TELEMETRY_DISABLED=1` 或 `DO_NOT_TRACK=1` 关闭；服务条款另外描述了更详细的可选遥测
+- 本地模型：文档介绍了类似 `http://localhost:11434/v1` 的 “Local endpoint” 连接，但没有列出原生 Ollama 适配器；PromptQuorum 未测试
+- 厂商：[关于页面](https://paperclip.ing/about/)、网站页脚和[服务条款](https://paperclip.ing/terms/)都写明 Paperclip Labs, Inc.；项目在 GitHub 上采用 MIT 许可证
+- 最新版本：[v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)，发布说明列出了 24 小时、72 小时和 7 天滚动窗口内的尝试运行上限、紧急停止（Emergency STOP）控制、“subscription-only” AI 计费策略，以及另外十个连接器
+- **预算** — 按公司、智能体、项目和模型追踪支出，带有警告阈值和硬性停止；README 指出强制执行依据已记录的支出，因此上报延迟和进行中的工作可能推迟停止；[成本指南](https://docs.paperclip.ing/guides/day-to-day/costs/)称没有已知价格的用量会记为未知成本，而不是零
+- **连接与技能** — 接入 GitHub、Notion、Railway 等服务或您自己的 MCP 服务器，可把操作设为 Allowed、Ask first 或 Off（[文档](https://docs.paperclip.ing/connectors/action-permissions/)称新操作默认为 Allowed，包括写入操作），另有 Skill Studio 中的共享技能
+- README 将 Slack、Discord、Telegram 和 AgentMail 的聊天与邮件连接器以及 Record Databases 标为实验性，沙盒是否可用取决于您配置的环境。
+- **没有官方安装程序或桌面应用：最简单的方式是在已安装 Node.js 24.11 或更新版本的情况下运行一条终端命令 `npx paperclipai@latest onboard --yes`。** 需要终端和开发者式的设置。
+- [VPS 与 Fly.io 指南](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)
+- 最新版本为 **2026.1221.0**，发布于 2026 年 12 月 22 日；最近一次上游更新是 2026 年 12 月 23 日的最新提交，依据 [GitHub](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)，读取于 2026 年 12 月 23 日。该版本未列出安装程序文件，README 路线图将桌面应用列为尚未开始；文档介绍了一款非官方的[社区 macOS 应用](https://docs.paperclip.ing/how-to/community-desktop-app/)。[文档](h
+- 以下步骤依据 README 快速开始、[安装指南](https://docs.paperclip.ing/reference/cli/installation/)和[五分钟快速开始](https://docs.paperclip.ing/guides/getting-started/five-minute-path/)，读取于 2026 年 12 月 23 日；PromptQuorum 未实际运行。
+- 快速开始会创建一家公司、聘用一个 CEO 智能体，并让您批准它的第一份战略，之后任务才会出现在看板上；文档建议在启用心跳之前先设置预算。
+- [安装指南](https://docs.paperclip.ing/guides/getting-started/installation/)称 1 vCPU、2 GB 内存的 Linux VPS 即可起步，并提醒不要以 root 身份运行入门流程；[VPS 与 Fly.io 指南](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)部署一个带持久数据的 Docker 镜像。
+- README 称 Paperclip 开源、自托管，且不需要 Paperclip 账户；您接入的智能体和模型提供商另行收费，[快速开始](https://docs.paperclip.ing/guides/getting-started/five-minute-path/)预计试用需 5 至 20 美元，活跃的公司每月 20 至 100 美元。
+- 托管版本：网站、README 和[候补名单页面](https://paperclip.ing/waitlist/)提供 Paperclip Cloud 测试版候补名单，未显示价格
+- 运营方与联系方式：[关于页面](https://paperclip.ing/about/)、[服务条款](https://paperclip.ing/terms/)和[隐私政策](https://paperclip.ing/privacy/)都写明 Paperclip Labs, Inc. 并给出电子邮件联系方式，这三个页面均未显示邮寄地址；条款适用特拉华州法律，仲裁按美国仲裁协会规则进行
+- 遥测：README 称匿名使用遥测默认开启，不收集个人信息、议题内容、提示词、文件路径或密钥，可用 `PAPERCLIP_TELEMETRY_DISABLED=1`、`DO_NOT_TRACK=1`、`CI=true` 或 `telemetry.enabled: false` 关闭；[服务条款](https://paperclip.ing/terms/)称自托管安装会收集匿名化的使用、性能和错误数据，可选的详细遥测（堆栈跟踪、运行日志、配置）可用于与服务的运营、改进和商业化相关的任何目的，包括训练机器学习模型
+- 托管服务与网站数据：[隐私政策](https://paperclip.ing/privacy/)称 Paperclip Cloud 会收集账户标识符、使用数据和可能包含可见工作区内容的会话录制；网站使用 Google Analytics、X 像素和 PostHog（需要时经同意），数据可能在美国处理
+- 智能体会以您授予的权限运行代码并调用服务，每个已连接的提供商适用各自的数据条款。厂商文档称 Claude Code 适配器默认跳过权限提示，新的连接器操作默认为 Allowed，因此在关联真实账户之前请检查预算、治理和连接权限。
+- [文档](https://docs.paperclip.ing/guides/welcome/what-is-paperclip/)写明需要 macOS、Linux 或 Windows 上的 Node.js 24 或更新版本，网站的[安装脚本](https://paperclip.ing/install.sh)自称用于在 macOS、Linux 或 WSL2 上安装 Paperclip。PromptQuorum 没有在其中任何一个系统上运行过。
+- README 标注了 "Mobile Ready"，并提到 `pnpm dev:mobile` 脚本，用于向手机和平板提供预构建界面；README 和首页都没有介绍独立的移动应用。
+- Paperclip 能使用 Ollama 等本地模型吗？
+- 可以通过 “Local endpoint” 连接，依据[自定义模型提供商文档](https://docs.paperclip.ing/connectors/custom-model-providers/)。它把智能体指向其运行环境中的模型服务器，例如 `http://localhost:11434/v1`，API 格式必须与智能体匹配：Codex 用 Responses，Claude 用 Messages，OpenCode 或 Hermes 用 Chat Completions。该地址相对于智能体的运行位置，因此在沙盒内 “localhost” 指的是沙盒本身。所读文档没有列出 Ollama 
+- 软件采用 MIT 许可证，免费；README 称不需要 Paperclip 账户。运行成本来自您接入的智能体：[快速开始](https://docs.paperclip.ing/guides/getting-started/five-minute-path/)预计试用需 5 至 20 美元，活跃的公司每月 20 至 100 美元，智能体用完预算的 100% 时 Paperclip 会将其暂停。Paperclip Cloud 候补名单未显示价格。
+- 可以让 Paperclip 智能体无人值守地运行吗？
+- 这取决于您更改的设置。[Claude Code 适配器文档](https://docs.paperclip.ing/reference/adapters/claude-code/)称默认跳过权限提示；[安全页面](https://paperclip.ing/product/security/)称正常的新连接器操作默认为 Allowed，支出上限依据已记录的支出，因此正在运行的任务可能超出上限；厂商的[夜间运行指南](https://paperclip.ing/blog/run-ai-agents-unattended-overnight/)称其审核关卡作用于任务，而不是每条命令。请先收紧写入权
+- Paperclip 可以托管在哪里？能在树莓派上运行吗？
+- [VPS 与 Fly.io 指南](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)部署一个带持久数据的 Docker 镜像，[安装指南](https://docs.paperclip.ing/guides/getting-started/installation/)称 1 vCPU、2 GB 内存的 Linux VPS 即可起步。在 Raspberry Pi 5 上，[GitHub 议题 15250](https://github.com/paperclipai/paperclip/issues/15250)（内置 Postgr
+- README 称 Paperclip 适合这样的人：围绕共同目标协调 OpenClaw、Codex、Claude、Cursor 等许多智能体，开着约 20 个 Claude Code 终端而难以掌握全局，希望智能体全天候工作同时审计成果，或想监控成本并强制执行预算。
+- https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0
+- https://paperclip.ing/about/
+- https://paperclip.ing/waitlist/
+- https://paperclip.ing/product/security/
+- https://paperclip.ing/blog/run-ai-agents-unattended-overnight/
+- https://paperclip.ing/install.sh
+- 适用于 macOS、Linux 和 WSL2 的脚本。
+- https://docs.paperclip.ing/guides/welcome/what-is-paperclip/
+- https://docs.paperclip.ing/guides/getting-started/five-minute-path/
+- https://docs.paperclip.ing/guides/getting-started/installation/
+- https://docs.paperclip.ing/guides/day-to-day/costs/
+- https://docs.paperclip.ing/connectors/custom-model-providers/
+- https://docs.paperclip.ing/connectors/action-permissions/
+- 连接器操作的 Allowed、Ask first 和 Off。
+- https://docs.paperclip.ing/reference/adapters/claude-code/
+- https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/
+- https://docs.paperclip.ing/how-to/community-desktop-app/
+- https://github.com/paperclipai/paperclip/issues/15250
+- https://github.com/paperclipai/paperclip/pull/10260
+- https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten
+- 第三方德语教程，基于 2026.1023.0 版测试。
+- Paperclip ([paperclip.ing](https://paperclip.ing), código fuente en [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip)) es un servidor Node.js gratuito y de código abierto con interfaz React que organiza agentes de IA como una empresa: organigrama, objetivos, tareas, presup
+- Reseña de Paperclip: gestor gratuito, autoalojado, licencia MIT, para equipos de agentes de IA. Instalación, coste, LLM local, telemetría y privacidad.
+- orquestación de agentes de IA código abierto
+- **Paperclip es un plano de control gratuito, con licencia MIT y autoalojado, que gestiona los equipos de agentes de IA que traes, instalado con un comando npx desde [paperclip.ing](https://paperclip.ing).** Es un gestor, no un modelo: coste y datos dependen de los agentes conectados.
+- Requisito: Node.js 24.11 o posterior y una terminal; no existe un instalador de escritorio oficial
+- Coste de uso: la documentación del fabricante calcula de 5 a 20 dólares para probarlo y de 20 a 100 dólares al mes para una empresa activa, que se pagan a los proveedores de modelos
+- Ejecuta agentes que traes tú: el README cita OpenClaw, Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi, Hermes, Grok Build, Kimi Code, GitHub Copilot y Google Antigravity, y no incluye ningún modelo
+- Según el README, la telemetría de uso anónima está activada por defecto y se puede desactivar con `PAPERCLIP_TELEMETRY_DISABLED=1` o `DO_NOT_TRACK=1`; los términos describen además una telemetría más detallada y opcional
+- Modelos locales: la documentación describe una conexión «Local endpoint» como `http://localhost:11434/v1`, pero no nombra un adaptador nativo de Ollama; PromptQuorum no lo ha probado
+- Fabricante: la [página Acerca de](https://paperclip.ing/about/), el pie del sitio web y los [términos de servicio](https://paperclip.ing/terms/) nombran a Paperclip Labs, Inc.; el proyecto tiene licencia MIT en GitHub
+- Última versión: [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), cuyas notas citan límites de ejecuciones intentadas en ventanas móviles de 24 horas, 72 horas y 7 días, un control de parada de emergencia («Emergency STOP»), una política de facturación de IA «subscr
+- **Presupuestos** — seguimiento del gasto por empresa, agente, proyecto y modelo, con umbrales de aviso y paradas estrictas; el README señala que la aplicación usa el gasto registrado, así que los retrasos en los informes y el trabajo en curso pueden retrasar una parada, y la [guía de costes](https:/
+- **Conexiones y skills** — servicios como GitHub, Notion y Railway o tu propio servidor MCP, con acciones en «Allowed», «Ask first» u «Off» (según la [documentación](https://docs.paperclip.ing/connectors/action-permissions/), las acciones nuevas empiezan en «Allowed», incluidas las de escritura), ade
+- El README marca como experimentales los conectores de chat y correo para Slack, Discord, Telegram y AgentMail, así como Record Databases, y la disponibilidad de los sandboxes depende del entorno que configures.
+- **No existe un instalador oficial ni una aplicación de escritorio: el camino más sencillo es un comando de terminal, `npx paperclipai@latest onboard --yes`, con Node.js 24.11 o posterior instalado.** Hacen falta una terminal y una configuración de tipo desarrollador.
+- [Guía de VPS y Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)
+- La última versión es la **2026.1221.0**, publicada el 22 de diciembre de 2026, y la última actualización upstream fue el commit más reciente del 23 de diciembre de 2026, según [GitHub](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), leído el 23 de diciembre de 2026. La versión n
+- Estos pasos siguen el inicio rápido del README, la [guía de instalación](https://docs.paperclip.ing/reference/cli/installation/) y el [inicio rápido de cinco minutos](https://docs.paperclip.ing/guides/getting-started/five-minute-path/), leídos el 23 de diciembre de 2026; PromptQuorum no los ha ejecu
+- Crear una empresa y contratar al primer agente
+- El inicio rápido crea una empresa, contrata a un agente CEO y te hace aprobar su primera estrategia antes de que aparezcan tareas en el tablero; aconseja fijar presupuestos antes de activar los heartbeats.
+- Opcional: ejecutarlo en un servidor
+- Según la [guía de instalación](https://docs.paperclip.ing/guides/getting-started/installation/), un VPS Linux con 1 vCPU y 2 GB de RAM basta para empezar, y no se debe ejecutar la incorporación como root; la [guía de VPS y Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) despliega un
+- Según el README, Paperclip es de código abierto, autoalojado y no requiere cuenta de Paperclip; los agentes y proveedores de modelos que conectes te facturan por separado, y el [inicio rápido](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) calcula de 5 a 20 dólares para probarl
+- Versión alojada: el sitio web, el README y la [página de lista de espera](https://paperclip.ing/waitlist/) ofrecen una lista de espera para la beta de Paperclip Cloud y no muestran ningún precio
+- Operador y contactos: la [página Acerca de](https://paperclip.ing/about/), los [términos](https://paperclip.ing/terms/) y la [política de privacidad](https://paperclip.ing/privacy/) nombran a Paperclip Labs, Inc. y dan contactos por correo electrónico; ninguna de estas tres páginas muestra una direc
+- Telemetría: según el README, la telemetría de uso anónima está activada por defecto, no recoge información personal, contenido de issues, prompts, rutas de archivos ni secretos, y se puede desactivar con `PAPERCLIP_TELEMETRY_DISABLED=1`, `DO_NOT_TRACK=1`, `CI=true` o `telemetry.enabled: false`; segú
+- Datos del servicio alojado y del sitio web: según la [política de privacidad](https://paperclip.ing/privacy/), Paperclip Cloud recoge identificadores de cuenta, datos de uso y grabaciones de sesión que pueden incluir contenido visible del espacio de trabajo; el sitio web usa Google Analytics, píxele
+- Los agentes ejecutan código y llaman a servicios con los permisos que les des, y cada proveedor conectado aplica sus propias condiciones de datos. Según la documentación del fabricante, el adaptador de Claude Code omite por defecto las solicitudes de permiso y las acciones nuevas de los conectores e
+- La [documentación](https://docs.paperclip.ing/guides/welcome/what-is-paperclip/) indica Node.js 24 o posterior en macOS, Linux o Windows, y el [script de instalación](https://paperclip.ing/install.sh) del sitio se describe como instalador de Paperclip en macOS, Linux o WSL2. PromptQuorum no lo ha ej
+- El README indica «Mobile Ready» y un script `pnpm dev:mobile` que sirve una interfaz precompilada para móviles y tabletas; el README y la página de inicio no describen una aplicación móvil independiente.
+- ¿Puede Paperclip usar modelos locales como Ollama?
+- Mediante una conexión «Local endpoint», según la [documentación de proveedores de modelos personalizados](https://docs.paperclip.ing/connectors/custom-model-providers/). Apunta un agente a un servidor de modelos de su entorno, por ejemplo `http://localhost:11434/v1`, y el formato de API debe coincid
+- ¿Es gratis Paperclip y cuánto cuesta ejecutarlo?
+- El software tiene licencia MIT y es gratuito, y el README indica que no hace falta una cuenta de Paperclip. Los costes de uso vienen de los agentes que conectes: el [inicio rápido](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) calcula de 5 a 20 dólares para probarlo y de 20 a 
+- ¿Es seguro dejar agentes de Paperclip funcionando sin supervisión?
+- Depende de los ajustes que cambies. Según la [documentación del adaptador de Claude Code](https://docs.paperclip.ing/reference/adapters/claude-code/), las solicitudes de permiso se omiten por defecto; la [página de seguridad](https://paperclip.ing/product/security/) indica que las acciones nuevas no
+- ¿Dónde puedo alojar Paperclip y funciona en una Raspberry Pi?
+- La [guía de VPS y Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) despliega una imagen de Docker con datos persistentes, y según la [guía de instalación](https://docs.paperclip.ing/guides/getting-started/installation/), un VPS Linux con 1 vCPU y 2 GB de RAM basta para empezar. En un
+- ¿Cuáles son los casos de uso de Paperclip?
+- Según el README, Paperclip encaja con quienes coordinan muchos agentes como OpenClaw, Codex, Claude y Cursor hacia un objetivo común, tienen unos 20 terminales de Claude Code abiertos y pierden el hilo, quieren agentes trabajando las 24 horas mientras auditan el trabajo, o quieren vigilar costes y a
+- https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0
+- https://paperclip.ing/about/
+- Nombre de la empresa y formas de contacto.
+- https://paperclip.ing/waitlist/
+- Registro para la invitación a la beta de Paperclip Cloud.
+- https://paperclip.ing/product/security/
+- Límite de los datos, valores por defecto y límites de los topes de gasto.
+- https://paperclip.ing/blog/run-ai-agents-unattended-overnight/
+- Agentes en ejecución nocturna
+- Guía del fabricante sobre ejecuciones sin supervisión.
+- https://paperclip.ing/install.sh
+- Script para macOS, Linux y WSL2.
+- https://docs.paperclip.ing/guides/welcome/what-is-paperclip/
+- Sistemas operativos compatibles y estimación de costes.
+- https://docs.paperclip.ing/guides/getting-started/five-minute-path/
+- Primera empresa, primer agente y estimación de gasto.
+- https://docs.paperclip.ing/guides/getting-started/installation/
+- Instalación local y en servidor, tamaño del servidor.
+- https://docs.paperclip.ing/guides/day-to-day/costs/
+- Seguimiento del gasto, uso sin precio y paradas de presupuesto.
+- https://docs.paperclip.ing/connectors/custom-model-providers/
+- Proveedores de modelos personalizados
+- Pasarelas y endpoints locales.
+- https://docs.paperclip.ing/connectors/action-permissions/
+- Allowed, Ask first y Off para acciones de conectores.
+- https://docs.paperclip.ing/reference/adapters/claude-code/
+- Valor por defecto de las solicitudes de permiso en ejecuciones sin supervisión.
+- https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/
+- Despliegue con Docker en un servidor.
+- https://docs.paperclip.ing/how-to/community-desktop-app/
+- Aplicación de escritorio comunitaria
+- Aplicación no oficial para macOS.
+- https://github.com/paperclipai/paperclip/issues/15250
+- Error de base de datos en Raspberry Pi 5.
+- https://github.com/paperclipai/paperclip/pull/10260
+- Adaptador nativo de Ollama, cerrado sin fusionar.
+- https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten
+- Paperclip en Raspberry Pi
+- Tutorial alemán de un tercero, probado con la versión 2026.1023.0.
+- O Paperclip ([paperclip.ing](https://paperclip.ing), código-fonte em [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip)) é um servidor Node.js gratuito e de código aberto, com interface React, que organiza agentes de IA como uma empresa: organograma, metas, tarefas, orçamen
+- Análise do Paperclip: gerenciador gratuito, auto-hospedado, licença MIT, para equipes de agentes de IA. Instalação, custo, LLM local, telemetria e dados.
+- orquestração de agentes de IA código aberto
+- **O Paperclip é um plano de controle gratuito, com licença MIT e auto-hospedado, que gerencia as equipes de agentes de IA que você traz, instalado com um comando npx a partir de [paperclip.ing](https://paperclip.ing).** É um gerenciador, não um modelo: custo e dados dependem dos agentes conectados.
+- Requisito: Node.js 24.11 ou mais recente e um terminal; não existe instalador oficial para desktop
+- Custo de uso: a documentação do fabricante prevê de 5 a 20 dólares para experimentar e de 20 a 100 dólares por mês para uma empresa ativa, pagos aos provedores de modelos
+- Ele roda agentes que você traz: o README cita OpenClaw, Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi, Hermes, Grok Build, Kimi Code, GitHub Copilot e Google Antigravity, e não inclui nenhum modelo
+- Segundo o README, a telemetria de uso anônima vem ativada por padrão e pode ser desligada com `PAPERCLIP_TELEMETRY_DISABLED=1` ou `DO_NOT_TRACK=1`; os termos descrevem ainda uma telemetria mais detalhada e opcional
+- Modelos locais: a documentação descreve uma conexão «Local endpoint» como `http://localhost:11434/v1`, mas não cita um adaptador nativo do Ollama; a PromptQuorum não testou
+- Fabricante: a [página Sobre](https://paperclip.ing/about/), o rodapé do site e os [termos de serviço](https://paperclip.ing/terms/) citam a Paperclip Labs, Inc.; o projeto tem licença MIT no GitHub
+- Versão mais recente: [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), cujas notas citam limites de execuções tentadas em janelas móveis de 24 horas, 72 horas e 7 dias, um controle de parada de emergência («Emergency STOP»), uma política de cobrança de IA «subscript
+- **Orçamentos** — acompanhamento de gastos por empresa, agente, projeto e modelo, com limites de aviso e paradas rígidas; o README observa que a aplicação usa os gastos registrados, então atrasos nos relatórios e trabalho em andamento podem adiar uma parada, e o [guia de custos](https://docs.papercli
+- **Conexões e skills** — serviços como GitHub, Notion e Railway ou seu próprio servidor MCP, com ações em «Allowed», «Ask first» ou «Off» (segundo a [documentação](https://docs.paperclip.ing/connectors/action-permissions/), as ações novas começam em «Allowed», inclusive as de escrita), além de skills
+- O README marca como experimentais os conectores de chat e e-mail para Slack, Discord, Telegram e AgentMail, além do Record Databases, e a disponibilidade dos sandboxes depende do ambiente que você configurar.
+- **Não existe instalador oficial nem aplicativo para desktop: o caminho mais simples é um comando de terminal, `npx paperclipai@latest onboard --yes`, com o Node.js 24.11 ou mais recente instalado.** São necessários um terminal e uma configuração de perfil desenvolvedor.
+- [Guia de VPS e Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)
+- A versão mais recente é a **2026.1221.0**, publicada em 22 de dezembro de 2026, e a última atualização upstream foi o commit mais recente de 23 de dezembro de 2026, segundo o [GitHub](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), lido em 23 de dezembro de 2026. A versão não li
+- Estes passos seguem o início rápido do README, o [guia de instalação](https://docs.paperclip.ing/reference/cli/installation/) e o [início rápido de cinco minutos](https://docs.paperclip.ing/guides/getting-started/five-minute-path/), lidos em 23 de dezembro de 2026; a PromptQuorum não os executou.
+- Criar uma empresa e contratar o primeiro agente
+- O início rápido cria uma empresa, contrata um agente CEO e pede que você aprove a primeira estratégia dele antes de as tarefas aparecerem no quadro; ele recomenda definir orçamentos antes de ativar os heartbeats.
+- Opcional: rodar em um servidor
+- Segundo o [guia de instalação](https://docs.paperclip.ing/guides/getting-started/installation/), um VPS Linux com 1 vCPU e 2 GB de RAM basta para começar, e a integração inicial não deve ser executada como root; o [guia de VPS e Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) implan
+- Segundo o README, o Paperclip é de código aberto, auto-hospedado e dispensa conta no Paperclip; os agentes e provedores de modelos que você conecta cobram separadamente, e o [início rápido](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) prevê de 5 a 20 dólares para experimentar
+- Versão hospedada: o site, o README e a [página da lista de espera](https://paperclip.ing/waitlist/) oferecem uma lista de espera para o beta do Paperclip Cloud e não mostram preço
+- Operadora e contatos: a [página Sobre](https://paperclip.ing/about/), os [termos](https://paperclip.ing/terms/) e a [política de privacidade](https://paperclip.ing/privacy/) citam a Paperclip Labs, Inc. e informam contatos por e-mail; nenhuma dessas três páginas mostra endereço postal. Os termos são
+- Telemetria: segundo o README, a telemetria de uso anônima vem ativada por padrão, não coleta informações pessoais, conteúdo de issues, prompts, caminhos de arquivos nem segredos, e pode ser desativada com `PAPERCLIP_TELEMETRY_DISABLED=1`, `DO_NOT_TRACK=1`, `CI=true` ou `telemetry.enabled: false`; se
+- Dados do serviço hospedado e do site: segundo a [política de privacidade](https://paperclip.ing/privacy/), o Paperclip Cloud coleta identificadores de conta, dados de uso e gravações de sessão que podem incluir conteúdo visível do espaço de trabalho; o site usa Google Analytics, pixels do X e PostHo
+- Os agentes executam código e chamam serviços com as permissões que você der, e cada provedor conectado aplica seus próprios termos de dados. Segundo a documentação do fabricante, o adaptador do Claude Code pula por padrão os pedidos de permissão e as ações novas dos conectores começam em «Allowed»; 
+- A [documentação](https://docs.paperclip.ing/guides/welcome/what-is-paperclip/) cita Node.js 24 ou mais recente em macOS, Linux ou Windows, e o [script de instalação](https://paperclip.ing/install.sh) do site se descreve como instalador do Paperclip em macOS, Linux ou WSL2. A PromptQuorum não o execu
+- O README menciona «Mobile Ready» e um script `pnpm dev:mobile` que serve uma interface pré-compilada para celulares e tablets; o README e a página inicial não descrevem um aplicativo móvel separado.
+- O Paperclip pode usar modelos locais como o Ollama?
+- Por meio de uma conexão «Local endpoint», segundo a [documentação de provedores de modelos personalizados](https://docs.paperclip.ing/connectors/custom-model-providers/). Ela aponta um agente para um servidor de modelos no ambiente dele, por exemplo `http://localhost:11434/v1`, e o formato de API pr
+- O Paperclip é gratuito e quanto custa rodá-lo?
+- O software tem licença MIT e é gratuito, e o README diz que não é preciso conta no Paperclip. Os custos de uso vêm dos agentes que você conecta: o [início rápido](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) prevê de 5 a 20 dólares para experimentar e de 20 a 100 dólares por 
+- É seguro deixar agentes do Paperclip rodando sem supervisão?
+- Depende das configurações que você alterar. Segundo a [documentação do adaptador do Claude Code](https://docs.paperclip.ing/reference/adapters/claude-code/), os pedidos de permissão são pulados por padrão; a [página de segurança](https://paperclip.ing/product/security/) diz que as ações novas normai
+- Quais hospedagens a documentação descreve para o Paperclip, e ele roda em um Raspberry Pi?
+- O [guia de VPS e Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) implanta uma imagem Docker com dados persistentes, e segundo o [guia de instalação](https://docs.paperclip.ing/guides/getting-started/installation/), um VPS Linux com 1 vCPU e 2 GB de RAM basta para começar. Em um Rasp
+- Quais são os casos de uso do Paperclip?
+- Segundo o README, o Paperclip serve a quem coordena muitos agentes, como OpenClaw, Codex, Claude e Cursor, em direção a um objetivo comum, tem cerca de 20 terminais do Claude Code abertos e perde o controle, quer agentes trabalhando o tempo todo enquanto audita o trabalho, ou quer acompanhar custos 
+- https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0
+- https://paperclip.ing/about/
+- Nome da empresa e formas de contato.
+- https://paperclip.ing/waitlist/
+- Cadastro para o convite do beta do Paperclip Cloud.
+- https://paperclip.ing/product/security/
+- Limite dos dados, padrões e limites dos tetos de gasto.
+- https://paperclip.ing/blog/run-ai-agents-unattended-overnight/
+- Guia do fabricante sobre execuções sem supervisão.
+- https://paperclip.ing/install.sh
+- Script para macOS, Linux e WSL2.
+- https://docs.paperclip.ing/guides/welcome/what-is-paperclip/
+- Sistemas compatíveis e estimativa de custos.
+- https://docs.paperclip.ing/guides/getting-started/five-minute-path/
+- Primeira empresa, primeiro agente e estimativa de gastos.
+- https://docs.paperclip.ing/guides/getting-started/installation/
+- Instalação local e em servidor, porte do servidor.
+- https://docs.paperclip.ing/guides/day-to-day/costs/
+- Acompanhamento de gastos, uso sem preço e paradas de orçamento.
+- https://docs.paperclip.ing/connectors/custom-model-providers/
+- Provedores de modelos personalizados
+- Gateways e endpoints locais.
+- https://docs.paperclip.ing/connectors/action-permissions/
+- Allowed, Ask first e Off para ações de conectores.
+- https://docs.paperclip.ing/reference/adapters/claude-code/
+- Padrão dos pedidos de permissão em execuções sem supervisão.
+- https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/
+- Implantação com Docker em um servidor.
+- https://docs.paperclip.ing/how-to/community-desktop-app/
+- Aplicativo desktop comunitário
+- Aplicativo não oficial para macOS.
+- https://github.com/paperclipai/paperclip/issues/15250
+- Erro de banco de dados no Raspberry Pi 5.
+- https://github.com/paperclipai/paperclip/pull/10260
+- Adaptador nativo do Ollama, fechado sem merge.
+- https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten
+- Paperclip no Raspberry Pi
+- Tutorial alemão de terceiros, testado na versão 2026.1023.0.
+- Paperclip ([paperclip.ing](https://paperclip.ing)، والشيفرة المصدرية على [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip)) خادم Node.js مجاني ومفتوح المصدر بواجهة React ينظّم وكلاء الذكاء الاصطناعي كما تُنظَّم الشركة: هيكل تنظيمي وأهداف ومهام وميزانيات وخطوات موافقة. لا ي
+- مراجعة Paperclip: مدير مجاني ومستضاف ذاتيًا برخصة MIT لفرق وكلاء الذكاء الاصطناعي. التثبيت وتكلفة التشغيل ونموذج LLM محلي والتتبع والخصوصية.
+- المتطلب: Node.js 24.11 أو أحدث وطرفية؛ ولا يوجد مثبّت رسمي لسطح المكتب
+- تكلفة التشغيل: تتوقع وثائق الجهة المطوّرة من 5 إلى 20 دولارًا للتجربة ومن 20 إلى 100 دولار شهريًا لشركة نشطة، تُدفع لمزوّدي النماذج
+- يشغّل وكلاء تحضرهم بنفسك: يسرد README الوكلاء OpenClaw وClaude Code وCodex وCursor وGemini CLI وOpenCode وPi وHermes وGrok Build وKimi Code وGitHub Copilot وGoogle Antigravity، ولا يتضمن نموذجًا
+- يذكر README أن القياس عن بُعد المجهول للاستخدام مفعّل افتراضيًا ويمكن إيقافه بـ `PAPERCLIP_TELEMETRY_DISABLED=1` أو `DO_NOT_TRACK=1`؛ وتصف الشروط قياسًا أكثر تفصيلًا اختياريًا
+- النماذج المحلية: تصف الوثائق اتصال «Local endpoint» مثل `http://localhost:11434/v1`، لكنها لا تذكر محوّلًا أصليًا لـ Ollama؛ ولم تختبر PromptQuorum ذلك
+- الجهة المطوّرة: تذكر [صفحة «حول»](https://paperclip.ing/about/) وتذييل الموقع و[شروط الخدمة](https://paperclip.ing/terms/) شركة Paperclip Labs, Inc.؛ والمشروع برخصة MIT على GitHub
+- أحدث إصدار: [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)، وتذكر ملاحظاته حدودًا لعمليات التشغيل المحاولة ضمن نوافذ متحركة مدتها 24 ساعة و72 ساعة و7 أيام، وأداة إيقاف طارئ (Emergency STOP)، وسياسة فوترة للذكاء الاصطناعي باسم «subscription-only»، وعشرة موصّلات إضا
+- **الميزانيات** — تتبّع الإنفاق حسب الشركة والوكيل والمشروع والنموذج، مع عتبات تحذير وإيقاف صارم؛ ويشير README إلى أن التطبيق يعتمد على الإنفاق المسجَّل، فقد يؤخر تأخر التقارير والعمل الجاري الإيقاف، ويذكر [دليل التكاليف](https://docs.paperclip.ing/guides/day-to-day/costs/) أن الاستخدام الذي لا يُعرف
+- **الاتصالات والمهارات** — خدمات مثل GitHub وNotion وRailway أو خادم MCP خاص بك، مع ضبط الإجراءات على Allowed أو Ask first أو Off (تذكر [الوثائق](https://docs.paperclip.ing/connectors/action-permissions/) أن الإجراءات الجديدة تبدأ على Allowed، بما فيها إجراءات الكتابة)، إضافة إلى مهارات مشتركة في Ski
+- يصنّف README موصّلات الدردشة والبريد لـ Slack وDiscord وTelegram وAgentMail، وكذلك Record Databases، على أنها تجريبية، ويعتمد توفر بيئات sandbox على البيئة التي تضبطها.
+- **لا يوجد مثبّت رسمي ولا تطبيق لسطح المكتب: أسهل طريق هو أمر طرفية واحد، `npx paperclipai@latest onboard --yes`، مع تثبيت Node.js 24.11 أو أحدث.** يلزم وجود طرفية وإعداد بأسلوب المطوّرين.
+- [دليل VPS وFly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)
+- أحدث إصدار هو **2026.1221.0**، نُشر في 22 ديسمبر 2026، وكان آخر تحديث من المصدر هو أحدث إيداع (commit) في 23 ديسمبر 2026، بحسب [GitHub](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)، وقُرئ في 23 ديسمبر 2026. لا يسرد الإصدار ملفات تثبيت، وتدرج خريطة طريق README تطبيق سطح المكتب 
+- تتبع هذه الخطوات البدء السريع في README و[دليل التثبيت](https://docs.paperclip.ing/reference/cli/installation/) و[البدء السريع في خمس دقائق](https://docs.paperclip.ing/guides/getting-started/five-minute-path/)، وقُرئت في 23 ديسمبر 2026؛ ولم تنفّذها PromptQuorum.
+- ينشئ البدء السريع شركة ويوظّف وكيلًا بدور CEO ويطلب منك الموافقة على أول استراتيجية له قبل ظهور المهام على اللوحة؛ وينصح بضبط الميزانيات قبل تفعيل heartbeats.
+- اختياري: التشغيل على خادم
+- يذكر [دليل التثبيت](https://docs.paperclip.ing/guides/getting-started/installation/) أن خادم Linux افتراضيًا (VPS) بمعالج واحد و2 GB من الذاكرة يكفي للبدء، ويحذّر من تشغيل الإعداد الأولي بصلاحيات root؛ ويطلق [دليل VPS وFly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) صورة Docker واحد
+- يذكر README أن Paperclip مفتوح المصدر ومستضاف ذاتيًا ولا يحتاج حسابًا في Paperclip؛ أما الوكلاء ومزوّدو النماذج الذين تربطهم فيحاسبونك بشكل منفصل، ويتوقع [البدء السريع](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) من 5 إلى 20 دولارًا للتجربة ومن 20 إلى 100 دولار شهريًا لشركة 
+- النسخة المستضافة: يعرض الموقع وREADME و[صفحة قائمة الانتظار](https://paperclip.ing/waitlist/) قائمة انتظار لنسخة Paperclip Cloud التجريبية دون إظهار سعر
+- الجهة المشغّلة وجهات الاتصال: تذكر [صفحة «حول»](https://paperclip.ing/about/) و[الشروط](https://paperclip.ing/terms/) و[سياسة الخصوصية](https://paperclip.ing/privacy/) شركة Paperclip Labs, Inc. وتعطي جهات اتصال بالبريد الإلكتروني، ولا تعرض أي من هذه الصفحات الثلاث عنوانًا بريديًا. وتخضع الشروط لقانو
+- القياس عن بُعد: يذكر README أن القياس المجهول للاستخدام مفعّل افتراضيًا ولا يجمع معلومات شخصية أو محتوى القضايا أو الموجّهات أو مسارات الملفات أو الأسرار، ويمكن إيقافه بـ `PAPERCLIP_TELEMETRY_DISABLED=1` أو `DO_NOT_TRACK=1` أو `CI=true` أو `telemetry.enabled: false`؛ وتذكر [الشروط](https://paperclip
+- بيانات الخدمة المستضافة والموقع: تذكر [سياسة الخصوصية](https://paperclip.ing/privacy/) أن Paperclip Cloud يجمع معرّفات الحساب وبيانات الاستخدام وتسجيلات الجلسات التي قد تتضمن محتوى مساحة العمل المرئي، وأن الموقع يستخدم Google Analytics وبكسلات X وPostHog (بموافقة المستخدم حيث يلزم)، وأن البيانات قد 
+- ينفّذ الوكلاء شيفرة ويستدعون خدمات بالصلاحيات التي تمنحها لهم، ويطبّق كل مزوّد مرتبط شروط بياناته الخاصة. وتذكر وثائق الجهة المطوّرة أن محوّل Claude Code يتجاوز طلبات الإذن افتراضيًا وأن إجراءات الموصّلات الجديدة تبدأ على Allowed؛ فراجع الميزانيات والحوكمة وأذونات الاتصال قبل ربط حسابات حقيقية.
+- تذكر [الوثائق](https://docs.paperclip.ing/guides/welcome/what-is-paperclip/) Node.js 24 أو أحدث على macOS أو Linux أو Windows، ويصف [سكربت التثبيت](https://paperclip.ing/install.sh) في الموقع نفسه بأنه يثبّت Paperclip على macOS أو Linux أو WSL2. ولم تشغّله PromptQuorum على أي منها.
+- يذكر README عبارة "Mobile Ready" وسكربت `pnpm dev:mobile` الذي يقدّم واجهة مبنية مسبقًا للهواتف والأجهزة اللوحية؛ ولا يصف README ولا الصفحة الرئيسية تطبيق جوال مستقلًا.
+- هل يستطيع Paperclip استخدام نماذج محلية مثل Ollama؟
+- عبر اتصال «Local endpoint»، بحسب [وثائق مزوّدي النماذج المخصّصين](https://docs.paperclip.ing/connectors/custom-model-providers/). فهو يوجّه الوكيل إلى خادم نماذج في بيئته، مثل `http://localhost:11434/v1`، ويجب أن يطابق تنسيق API الوكيل: Responses لـ Codex، وMessages لـ Claude، وChat Completions لـ O
+- هل Paperclip مجاني، وكم تكلفة تشغيله؟
+- البرنامج برخصة MIT ومجاني، ويذكر README أنه لا حاجة إلى حساب في Paperclip. وتأتي تكاليف التشغيل من الوكلاء الذين تربطهم: يتوقع [البدء السريع](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) من 5 إلى 20 دولارًا للتجربة ومن 20 إلى 100 دولار شهريًا لشركة نشطة، ويوقف Paperclip مؤقتً
+- هل من الآمن ترك وكلاء Paperclip يعملون دون إشراف؟
+- يتوقف ذلك على الإعدادات التي تغيّرها. تذكر [وثائق محوّل Claude Code](https://docs.paperclip.ing/reference/adapters/claude-code/) أن طلبات الإذن تُتجاوز افتراضيًا؛ وتذكر [صفحة الأمان](https://paperclip.ing/product/security/) أن إجراءات الموصّلات الجديدة العادية تبدأ على Allowed وأن حدود الإنفاق تعتمد
+- أين يمكنني استضافة Paperclip، وهل يعمل على Raspberry Pi؟
+- يطلق [دليل VPS وFly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) صورة Docker واحدة مع بيانات دائمة، ويذكر [دليل التثبيت](https://docs.paperclip.ing/guides/getting-started/installation/) أن خادم Linux افتراضيًا بمعالج واحد و2 GB من الذاكرة يكفي للبدء. وعلى Raspberry Pi 5 كانت [المسألة
+- يذكر README أن Paperclip يناسب من ينسّقون وكلاء كثيرين مثل OpenClaw وCodex وClaude وCursor نحو هدف مشترك، ولديهم نحو 20 طرفية Claude Code مفتوحة ويفقدون التتبع، ويريدون وكلاء يعملون على مدار الساعة مع تدقيق العمل، أو يريدون مراقبة التكاليف وفرض الميزانيات.
+- https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0
+- ملاحظات الإصدار الذي قُرئ.
+- https://paperclip.ing/about/
+- https://paperclip.ing/waitlist/
+- التسجيل لدعوة النسخة التجريبية من Paperclip Cloud.
+- https://paperclip.ing/product/security/
+- حدود البيانات والإعدادات الافتراضية وقيود حدود الإنفاق.
+- https://paperclip.ing/blog/run-ai-agents-unattended-overnight/
+- دليل الجهة المطوّرة للتشغيل دون إشراف.
+- https://paperclip.ing/install.sh
+- سكربت لأنظمة macOS وLinux وWSL2.
+- https://docs.paperclip.ing/guides/welcome/what-is-paperclip/
+- أنظمة التشغيل المدعومة وتقدير التكلفة.
+- https://docs.paperclip.ing/guides/getting-started/five-minute-path/
+- أول شركة وأول وكيل وتقدير الإنفاق.
+- https://docs.paperclip.ing/guides/getting-started/installation/
+- التثبيت المحلي وعلى الخادم وحجم الخادم.
+- https://docs.paperclip.ing/guides/day-to-day/costs/
+- تتبّع الإنفاق والاستخدام بلا سعر وإيقاف الميزانية.
+- https://docs.paperclip.ing/connectors/custom-model-providers/
+- البوابات ونقاط الاتصال المحلية.
+- https://docs.paperclip.ing/connectors/action-permissions/
+- Allowed وAsk first وOff لإجراءات الموصّلات.
+- https://docs.paperclip.ing/reference/adapters/claude-code/
+- الإعداد الافتراضي لطلبات الإذن في التشغيل دون إشراف.
+- https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/
+- النشر عبر Docker على خادم.
+- https://docs.paperclip.ing/how-to/community-desktop-app/
+- https://github.com/paperclipai/paperclip/issues/15250
+- خطأ قاعدة بيانات على Raspberry Pi 5.
+- https://github.com/paperclipai/paperclip/pull/10260
+- محوّل Ollama أصلي، أُغلق دون دمج.
+- https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten
+- Paperclip على Raspberry Pi
+- شرح ألماني من طرف ثالث، اختُبر على الإصدار 2026.1023.0.
+- Paperclip 후기: 오픈소스 AI 에이전트 팀 관리
+- Paperclip([paperclip.ing](https://paperclip.ing), 소스 코드는 [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip))은 AI 에이전트를 회사처럼 조직하는 무료 오픈소스 Node.js 서버로, React 인터페이스를 갖추고 있습니다. 조직도, 목표, 작업, 예산, 승인 단계를 제공하지만 모델은 포함되지 않으며, 이미 사용 중인 에이전트를 연결해 씁니다. 이 리뷰는 기능, 설치 방법, 운영 비용, 로컬 모델 사용 
+- Paperclip 후기: MIT 라이선스의 무료 자체 호스팅 도구로 AI 에이전트 팀에 목표·예산·승인을 제공합니다. 설치, 운영 비용, 로컬 LLM, 개인정보.
+- 요구 사항: Node.js 24.11 이상과 터미널이며, 공식 데스크톱 설치 프로그램은 없습니다
+- 운영 비용: 제작사 문서는 체험에 5~20달러, 활발히 운영하는 회사에 월 20~100달러를 예상하며, 이는 모델 제공업체에 지불합니다
+- 직접 가져온 에이전트를 운영합니다. README에는 OpenClaw, Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi, Hermes, Grok Build, Kimi Code, GitHub Copilot, Google Antigravity가 나열되어 있으며 모델은 포함되지 않습니다
+- README에 따르면 익명 사용 텔레메트리는 기본으로 켜져 있으며 `PAPERCLIP_TELEMETRY_DISABLED=1` 또는 `DO_NOT_TRACK=1`로 끌 수 있습니다. 약관에는 더 자세한 선택형 텔레메트리도 기재되어 있습니다
+- 로컬 모델: 문서에는 `http://localhost:11434/v1` 같은 \'Local endpoint\' 연결이 있지만 네이티브 Ollama 어댑터는 나와 있지 않습니다. PromptQuorum은 테스트하지 않았습니다
+- 제작사: [회사 소개 페이지](https://paperclip.ing/about/), 웹사이트 하단, [서비스 약관](https://paperclip.ing/terms/)이 Paperclip Labs, Inc.를 밝히고 있으며, 프로젝트는 GitHub에서 MIT 라이선스입니다
+- 최신 릴리스: [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0). 릴리스 노트에는 24시간·72시간·7일 단위 롤링 구간의 시도 실행 한도, 긴급 정지(Emergency STOP) 제어, \'subscription-only\' AI 과금 정책, 커넥터 10개 추가가 적혀 있습니다
+- **예산** — 회사, 에이전트, 프로젝트, 모델별 지출 추적과 경고 임계값, 하드 스톱을 제공합니다. README에 따르면 집행은 기록된 지출을 기준으로 하므로 보고 지연이나 진행 중인 작업 때문에 정지가 늦어질 수 있으며, [비용 가이드](https://docs.paperclip.ing/guides/day-to-day/costs/)에 따르면 가격을 알 수 없는 사용량은 0이 아니라 알 수 없는 비용으로 기록됩니다
+- **연결과 스킬** — GitHub, Notion, Railway 같은 서비스나 직접 만든 MCP 서버를 연결하고 동작을 Allowed, Ask first, Off로 설정합니다([문서](https://docs.paperclip.ing/connectors/action-permissions/)에 따르면 새 동작은 쓰기 동작을 포함해 Allowed로 시작합니다). Skill Studio에서 공유 스킬도 다룹니다
+- README는 Slack, Discord, Telegram, AgentMail용 채팅·이메일 커넥터와 Record Databases를 실험적 기능으로 표시하며, 샌드박스 사용 가능 여부는 설정하는 환경에 따라 다릅니다.
+- **공식 설치 프로그램이나 데스크톱 앱은 없습니다. 가장 쉬운 방법은 Node.js 24.11 이상을 설치한 상태에서 터미널 명령 `npx paperclipai@latest onboard --yes`를 실행하는 것입니다.** 터미널과 개발자용 설정이 필요합니다.
+- [VPS·Fly.io 가이드](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)
+- 최신 릴리스는 **2026.1221.0**이며 2026년 12월 22일에 공개되었습니다. 마지막 업스트림 업데이트는 2026년 12월 23일의 최신 커밋입니다([GitHub](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0), 2026년 12월 23일에 읽음). 릴리스에는 설치 파일이 없고 README 로드맵은 데스크톱 앱을 시작 전으로 표시하며, 문서에는 비공식 [커뮤니티 macOS 앱](https://docs.paperclip.ing/how-to/commun
+- 이 단계는 README 빠른 시작, [설치 가이드](https://docs.paperclip.ing/reference/cli/installation/), [5분 빠른 시작](https://docs.paperclip.ing/guides/getting-started/five-minute-path/)을 따른 것이며 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 직접 실행하지 않았습니다.
+- 빠른 시작은 회사를 만들고 CEO 에이전트를 채용한 뒤 첫 전략을 승인하게 하며, 그 후에 보드에 작업이 나타납니다. 하트비트를 켜기 전에 예산을 설정하라고 권합니다.
+- [설치 가이드](https://docs.paperclip.ing/guides/getting-started/installation/)에 따르면 1 vCPU, 2 GB RAM의 Linux VPS면 시작할 수 있고 온보딩을 root로 실행하지 말라고 안내합니다. [VPS·Fly.io 가이드](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)는 영구 데이터가 있는 Docker 이미지 하나를 배포합니다.
+- README에 따르면 Paperclip은 오픈소스이며 자체 호스팅이고 Paperclip 계정이 필요 없습니다. 연결하는 에이전트와 모델 제공업체는 별도로 요금을 청구하며, [빠른 시작](https://docs.paperclip.ing/guides/getting-started/five-minute-path/)은 체험에 5~20달러, 활발히 운영하는 회사에 월 20~100달러를 예상합니다.
+- 호스팅 버전: 웹사이트, README, [대기자 명단 페이지](https://paperclip.ing/waitlist/)에 Paperclip Cloud 베타 대기자 명단이 있으며 가격은 표시되지 않습니다
+- 운영사와 연락처: [회사 소개 페이지](https://paperclip.ing/about/), [약관](https://paperclip.ing/terms/), [개인정보 처리방침](https://paperclip.ing/privacy/)이 Paperclip Labs, Inc.를 밝히고 이메일 연락처를 제공하지만, 이 세 페이지 어디에도 우편 주소는 없습니다. 약관은 델라웨어주 법을 따르며 American Arbitration Association 규칙에 따른 중재를 규정합니다
+- 텔레메트리: README에 따르면 익명 사용 텔레메트리는 기본으로 켜져 있으며 개인 정보, 이슈 내용, 프롬프트, 파일 경로, 비밀 값을 수집하지 않고, `PAPERCLIP_TELEMETRY_DISABLED=1`, `DO_NOT_TRACK=1`, `CI=true`, `telemetry.enabled: false`로 끌 수 있습니다. [약관](https://paperclip.ing/terms/)에 따르면 자체 호스팅 설치는 익명화된 사용·성능·오류 데이터를 수집하며, 선택형 상세 텔레메트리(스택 트레이스, 실행 로그, 설정)는 서비스
+- 호스팅 서비스와 웹사이트 데이터: [개인정보 처리방침](https://paperclip.ing/privacy/)에 따르면 Paperclip Cloud는 계정 식별자, 사용 데이터, 화면에 보이는 작업 공간 내용을 포함할 수 있는 세션 녹화를 수집합니다. 웹사이트는 Google Analytics, X 픽셀, PostHog를 사용하고(필요한 경우 동의를 받아), 데이터는 미국에서 처리될 수 있습니다
+- 에이전트는 부여한 권한으로 코드를 실행하고 서비스를 호출하며, 연결한 각 제공업체는 자체 데이터 조건을 적용합니다. 제작사 문서에 따르면 Claude Code 어댑터는 기본으로 권한 확인을 건너뛰고 새 커넥터 동작은 Allowed로 시작하므로, 실제 계정을 연결하기 전에 예산, 거버넌스, 연결 권한을 검토하십시오.
+- [문서](https://docs.paperclip.ing/guides/welcome/what-is-paperclip/)는 macOS, Linux, Windows에서 Node.js 24 이상을 요구한다고 밝히며, 웹사이트의 [설치 스크립트](https://paperclip.ing/install.sh)는 macOS, Linux, WSL2에 Paperclip을 설치한다고 스스로 설명합니다. PromptQuorum은 이 중 어느 환경에서도 실행해 보지 않았습니다.
+- README에는 "Mobile Ready"와, 휴대폰과 태블릿용으로 미리 빌드된 인터페이스를 제공하는 `pnpm dev:mobile` 스크립트가 적혀 있습니다. README와 홈페이지에는 별도의 모바일 앱에 대한 설명이 없습니다.
+- Paperclip에서 Ollama 같은 로컬 모델을 쓸 수 있나요?
+- [사용자 지정 모델 제공업체 문서](https://docs.paperclip.ing/connectors/custom-model-providers/)에 따르면 \'Local endpoint\' 연결로 가능합니다. 에이전트의 실행 환경 안에 있는 모델 서버(예: `http://localhost:11434/v1`)를 가리키며, API 형식은 에이전트에 맞아야 합니다. Codex는 Responses, Claude는 Messages, OpenCode와 Hermes는 Chat Completions입니다. 주소는 에이전트가 실행되는 위치를 기준
+- Paperclip은 무료인가요? 운영에는 얼마가 드나요?
+- 소프트웨어는 MIT 라이선스로 무료이며, README에 따르면 Paperclip 계정이 필요 없습니다. 운영 비용은 연결하는 에이전트에서 발생합니다. [빠른 시작](https://docs.paperclip.ing/guides/getting-started/five-minute-path/)은 체험에 5~20달러, 활발히 운영하는 회사에 월 20~100달러를 예상하며, 예산의 100%에 도달한 에이전트는 Paperclip이 일시 중지합니다. Paperclip Cloud 대기자 명단에는 가격이 표시되지 않습니다.
+- Paperclip 에이전트를 무인으로 계속 돌려도 안전한가요?
+- 변경하는 설정에 달려 있습니다. [Claude Code 어댑터 문서](https://docs.paperclip.ing/reference/adapters/claude-code/)에 따르면 권한 확인은 기본으로 건너뜁니다. [보안 페이지](https://paperclip.ing/product/security/)는 일반적인 새 커넥터 동작이 Allowed로 시작하고 지출 한도는 기록된 지출을 기준으로 하므로 진행 중인 실행이 한도를 넘을 수 있다고 설명합니다. 제작사의 [야간 실행 가이드](https://paperclip.ing/blog
+- Paperclip은 어디에 호스팅할 수 있나요? 라즈베리 파이에서 실행되나요?
+- [VPS·Fly.io 가이드](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/)는 영구 데이터가 있는 Docker 이미지 하나를 배포하며, [설치 가이드](https://docs.paperclip.ing/guides/getting-started/installation/)에 따르면 1 vCPU, 2 GB RAM의 Linux VPS면 시작할 수 있습니다. Raspberry Pi 5에서는 [GitHub 이슈 15250](https://github.com/paperclipai/paperc
+- README에 따르면 Paperclip은 OpenClaw, Codex, Claude, Cursor 같은 많은 에이전트를 공통 목표로 조율하는 사람, Claude Code 터미널을 약 20개 열어 두고 상황을 놓치는 사람, 에이전트를 24시간 돌리면서 작업을 감사하려는 사람, 비용을 모니터링하고 예산을 강제하려는 사람에게 맞습니다.
+- https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0
+- https://paperclip.ing/about/
+- https://paperclip.ing/waitlist/
+- Paperclip Cloud 베타 초대 신청.
+- https://paperclip.ing/product/security/
+- https://paperclip.ing/blog/run-ai-agents-unattended-overnight/
+- https://paperclip.ing/install.sh
+- macOS, Linux, WSL2용 스크립트.
+- https://docs.paperclip.ing/guides/welcome/what-is-paperclip/
+- https://docs.paperclip.ing/guides/getting-started/five-minute-path/
+- https://docs.paperclip.ing/guides/getting-started/installation/
+- https://docs.paperclip.ing/guides/day-to-day/costs/
+- https://docs.paperclip.ing/connectors/custom-model-providers/
+- https://docs.paperclip.ing/connectors/action-permissions/
+- 커넥터 동작의 Allowed, Ask first, Off.
+- https://docs.paperclip.ing/reference/adapters/claude-code/
+- https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/
+- https://docs.paperclip.ing/how-to/community-desktop-app/
+- https://github.com/paperclipai/paperclip/issues/15250
+- Raspberry Pi 5의 데이터베이스 오류.
+- https://github.com/paperclipai/paperclip/pull/10260
+- 네이티브 Ollama 어댑터, 병합 없이 닫힘.
+- https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten
+- 제3자의 독일어 튜토리얼, 2026.1023.0 버전으로 테스트.

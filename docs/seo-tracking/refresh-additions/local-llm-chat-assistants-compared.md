@@ -1,0 +1,726 @@
+
+## 2026-12-23 (vs origin/main)
+- Local AI Chat Apps & Assistants Compared (2026 Guide)
+- Compare ${CA_TOTAL} local chat apps and assistants by kind: desktop, mobile, self-hosted web, assistants, roleplay. MCP, Ollama, offline use from official docs.
+- **PromptQuorum's directory lists ${CA_TOTAL} local chat apps and assistants, compared in five kinds: desktop (${CA_DESKTOP}), mobile (${CA_MOBILE}), web and CLI (${CA_WEB_CLI}), personal assistants (${CA_PERSONAL_ASSISTANTS}) and roleplay (${CA_ROLEPLAY}).** Some tools appear in several kinds. Pick 
+- How PromptQuorum Compared
+- Installed Locally Is Not the Same as Processed Locally
+- The table is generated from each tool\'s record and based on its official README or site; a dash means "not stated in the documentation", never "no". Phone apps are documented mostly by store listings, so their cells are the sparsest.
+- Among the desktop apps, ${CATA['desktop-chat'].mcp} document MCP support and ${CATA['desktop-chat'].ollama} document Ollama; among the phone apps, ${CATA['mobile-chat'].offline} document fully offline use; among the web clients, ${CATA['web-chat'].dockerDeploy} document Docker deployment.
+- How PromptQuorum Compared
+- Category-specific attributes (for example MCP support or offline use) were taken from each project\'s official README or website and compared with the exact wording there. Where the documentation is silent, the table shows a dash rather than guessing; where a claim is qualified (roadmap only, a paid
+- Only tools with their own PromptQuorum review are in the table. For a few apps (AI on Device, Chatty-mini and LocalAI: Offline AI Chat LLM) the directory has recorded no category-specific attributes, so their cells are dashes. The comparison does not rank the tools, because the right one depends on 
+- Installed Locally Is Not the Same as Processed Locally
+- **The app and the model are separate choices.** In the desktop table, the "Runs models itself" column shows which apps ship their own engine; the others connect to Ollama or to an endpoint you supply. The Open WebUI README (read on 23 December 2026) describes connecting local models through Ollama a
+- **Some apps can also reach cloud providers.** The Jan README (read on 23 December 2026) lists connections to GPT models through OpenAI, Claude models through Anthropic, Mistral, Groq, MiniMax and others, and states that everything runs locally when you want it to. Where a prompt goes depends on the 
+- **Search, sync and embeddings are separate switches.** Web search, cloud-synced folders and hosted embedding services can send text off the device even when the chat model runs locally. Read the tool's review and the maker's privacy policy for each feature you turn on.
+- **Language ability comes from the model.** How well an app answers in Japanese, Korean or German depends largely on the model you load, so read the model card. PromptQuorum has not measured answer quality in any language for the listed tools.
+- Dashes are gaps in the documentation PromptQuorum read, not negative findings. Some tools may support a feature their README or store listing does not mention.
+- Tools change quickly. Each tool\'s review states the version it covers, and this guide is refreshed when a review is.
+- Does a local chat app keep all my data on my device?
+- Not automatically. A local chat app keeps prompts on the device only while it uses a local model and no cloud feature. The Jan README (read on 23 December 2026) lists connections to cloud providers such as OpenAI and Anthropic, and the Open WebUI README (read on 23 December 2026) describes OpenAI-co
+- Can a local chat app replace ChatGPT?
+- This comparison measures documented features, not answer quality or speed, so it cannot say. Quality depends mainly on the model you run and on your hardware. Try a small real task with a local model before you rely on it.
+- What is the difference between a chat app and a model runner like Ollama?
+- A chat app is the interface you type into. A model runner such as Ollama loads the model and serves it to other programs. Some chat apps include their own runner, which the Runs models itself column shows in the desktop table, and others connect to Ollama or another endpoint.
+- [Jan README on GitHub](https://github.com/janhq/jan) — cloud integration and local-run statements, read on 23 December 2026.
+- [Open WebUI README on GitHub](https://github.com/open-webui/open-webui) — Ollama and OpenAI-compatible API connections, read on 23 December 2026.
+- Chat-Apps, die Sprachmodelle auf der eigenen Hardware ausführen, sind keine einheitliche Produktkategorie: Eine Desktop-App, eine Smartphone-App, eine selbst gehostete Weboberfläche, ein persönlicher Assistent und ein Rollenspiel-Tool lösen unterschiedliche Probleme, und keine einzelne Funktionslist
+- ${CA_TOTAL} lokale Chat-Apps und KI-Assistenten nach Art verglichen: Desktop, Handy, Self-Hosted-Web, Assistenten, Rollenspiel. MCP, Ollama, Offline laut Doku.
+- chatgpt alternative lokal
+- **Das PromptQuorum-Verzeichnis führt ${CA_TOTAL} lokale Chat-Apps und Assistenten, verglichen in fünf Arten: Desktop (${CA_DESKTOP}), Mobil (${CA_MOBILE}), Web und CLI (${CA_WEB_CLI}), persönliche Assistenten (${CA_PERSONAL_ASSISTANTS}) und Rollenspiel (${CA_ROLEPLAY}).** Manche Tools erscheinen in 
+- So hat PromptQuorum verglichen
+- Lokal installiert heißt nicht lokal verarbeitet
+- Lokale Chat-Apps sind fünf verschiedene Arten von Produkten – Desktop-Apps, Smartphone-Apps, selbst gehostete Weboberflächen, persönliche Assistenten und Rollenspiel-Tools –, weshalb die ${CA_TOTAL} Tools im PromptQuorum-Verzeichnis jeweils innerhalb ihrer Art verglichen werden, anhand einer Tabelle
+- Unter den Desktop-Apps dokumentieren ${CATA['desktop-chat'].mcp} MCP-Unterstützung und ${CATA['desktop-chat'].ollama} Ollama; unter den Smartphone-Apps dokumentieren ${CATA['mobile-chat'].offline} die vollständige Offline-Nutzung; unter den Web-Clients dokumentieren ${CATA['web-chat'].dockerDeploy} 
+- Jeder Tool-Name in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in dem Installationsschritte und Grenzen behandelt werden.
+- So hat PromptQuorum verglichen
+- Die Fakten jedes Tools – Preis, Lizenz, Plattformen, Hardwarebedarf und kategoriespezifische Merkmale – werden einmal im Verzeichnis-Datensatz dieses Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Datensätzen erzeugt, und die Rezension des jeweiligen Tools stützt sich auf denselben D
+- Kategoriespezifische Merkmale (zum Beispiel MCP-Unterstützung oder Offline-Nutzung) wurden der offiziellen README oder Website jedes Projekts entnommen und mit dem dortigen Wortlaut abgeglichen. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt einer Vermutung; wo eine Aussage eing
+- In der Tabelle stehen nur Tools mit eigener PromptQuorum-Rezension. Bei einigen Apps (AI on Device, Chatty-mini und LocalAI: Offline AI Chat LLM) hat das Verzeichnis keine kategoriespezifischen Merkmale erfasst, daher bestehen ihre Zellen aus Strichen. Der Vergleich erstellt keine Rangliste der Tool
+- Wählen Sie unten eine Art von Tool und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Tool-Namen, um die vollständige PromptQuorum-Rezension zu öffnen.
+- **Preis.** Von den ${DESK.count} Desktop-Apps sind ${DESK.price.free} kostenlos, ${DESK.price.freemium} Freemium und ${DESK.price.paid} kostenpflichtig. Was die kostenpflichtige Stufe jeweils bietet, steht in der jeweiligen Rezension.
+- **Abdeckung.** In dieser Gruppe sind ${CA_ROLEPLAY} Tools, und mehrere Rollenspiel-Funktionen (etwa Charakterkarten) werden von Projekt zu Projekt unterschiedlich beschrieben; sie werden daher in der Rezension des jeweiligen Tools behandelt und nicht in der Tabelle.
+- Lokal installiert heißt nicht lokal verarbeitet
+- **App und Modell sind getrennte Entscheidungen.** In der Desktop-Tabelle zeigt die Spalte „Führt Modelle selbst aus“, welche Apps eine eigene Engine mitbringen; andere verbinden sich mit Ollama oder einem Endpunkt, den Sie angeben. Die README von Open WebUI (gelesen am 23. Dezember 2026) beschreibt 
+- **Manche Apps erreichen auch Cloud-Anbieter.** Die Jan-README (gelesen am 23. Dezember 2026) nennt Verbindungen zu GPT-Modellen über OpenAI, zu Claude-Modellen über Anthropic sowie zu Mistral, Groq, MiniMax und weiteren und gibt an, dass alles lokal läuft, wenn Sie das wollen. Wohin ein Prompt geht,
+- **Suche, Synchronisierung und Embeddings sind eigene Schalter.** Websuche, Cloud-synchronisierte Ordner und gehostete Embedding-Dienste können Text auch dann vom Gerät senden, wenn das Chatmodell lokal läuft. Lesen Sie für jede aktivierte Funktion die Rezension des Tools und die Datenschutzerklärung
+- **Die Sprachfähigkeit kommt vom Modell.** Wie gut eine App auf Japanisch, Koreanisch oder Deutsch antwortet, hängt weitgehend vom geladenen Modell ab; lesen Sie deshalb die Modellkarte. PromptQuorum hat die Antwortqualität der aufgeführten Tools in keiner Sprache gemessen.
+- Striche sind Lücken in der von PromptQuorum gelesenen Dokumentation, keine negativen Befunde. Manche Tools unterstützen möglicherweise eine Funktion, die ihre README oder ihr Store-Eintrag nicht erwähnt.
+- Smartphone-Apps ändern sich häufig und werden hauptsächlich durch ihre Store-Einträge beschrieben; prüfen Sie daher vor der Installation den aktuellen Eintrag und die Rezension des Tools.
+- Tools ändern sich schnell. Die Rezension jedes Tools nennt die Version, auf die sie sich bezieht, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.
+- Er bedeutet, dass die eigene Dokumentation des Projekts dieses Merkmal nicht angibt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Tools oder dessen Repository.
+- Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Tools aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.
+- Behält eine lokale Chat-App alle meine Daten auf dem Gerät?
+- Nicht automatisch. Eine lokale Chat-App behält Prompts nur dann auf dem Gerät, wenn sie ein lokales Modell nutzt und keine Cloud-Funktion aktiv ist. Die Jan-README (gelesen am 23. Dezember 2026) nennt Verbindungen zu Cloud-Anbietern wie OpenAI und Anthropic, und die Open-WebUI-README (gelesen am 23.
+- Kann eine lokale Chat-App ChatGPT ersetzen?
+- Dieser Vergleich misst dokumentierte Funktionen, nicht Antwortqualität oder Geschwindigkeit, und kann das deshalb nicht beantworten. Die Qualität hängt vor allem vom ausgeführten Modell und Ihrer Hardware ab. Probieren Sie eine kleine echte Aufgabe mit einem lokalen Modell aus, bevor Sie sich darauf
+- Was ist der Unterschied zwischen einer Chat-App und einem Modell-Runner wie Ollama?
+- Eine Chat-App ist die Oberfläche, in die Sie tippen. Ein Modell-Runner wie Ollama lädt das Modell und stellt es anderen Programmen bereit. Manche Chat-Apps bringen einen eigenen Runner mit, was die Spalte „Führt Modelle selbst aus“ in der Desktop-Tabelle zeigt; andere verbinden sich mit Ollama oder 
+- Die offizielle README, Website oder der Store-Eintrag jedes Tools, aufgeführt in der PromptQuorum-Rezension des jeweiligen Tools (verlinkt aus der Vergleichstabelle).
+- [Jan-README auf GitHub](https://github.com/janhq/jan) – Aussagen zur Cloud-Anbindung und zum lokalen Betrieb, gelesen am 23. Dezember 2026.
+- [Open-WebUI-README auf GitHub](https://github.com/open-webui/open-webui) – Anbindung über Ollama und OpenAI-kompatible APIs, gelesen am 23. Dezember 2026.
+- Chat IA local et assistants : comparatif par type 2026
+- Comparez ${CA_TOTAL} applications de chat IA locales et assistants par type : bureau, mobile, web auto-hébergé, assistants, jeu de rôle. MCP, Ollama, hors ligne.
+- **Le répertoire PromptQuorum recense ${CA_TOTAL} applications de chat locales et assistants, en cinq types : bureau (${CA_DESKTOP}), mobile (${CA_MOBILE}), web et CLI (${CA_WEB_CLI}), assistants personnels (${CA_PERSONAL_ASSISTANTS}) et jeu de rôle (${CA_ROLEPLAY}).** Certains outils figurent dans p
+- Méthode de comparaison de PromptQuorum
+- Installé en local ne veut pas dire traité en local
+- Le tableau est généré à partir de la fiche de chaque outil, établie d\'après son README ou son site officiel ; un tiret signifie « non mentionné dans la documentation », jamais « non ». Les applications pour téléphone sont surtout documentées par leurs pages de boutique, leurs cellules sont donc les
+- Parmi les applications de bureau, ${CATA['desktop-chat'].mcp} documentent la prise en charge de MCP et ${CATA['desktop-chat'].ollama} celle d'Ollama ; parmi les applications pour téléphone, ${CATA['mobile-chat'].offline} documentent un usage entièrement hors ligne ; parmi les clients web, ${CATA['we
+- Méthode de comparaison de PromptQuorum
+- Les attributs propres à la catégorie (par exemple la prise en charge de MCP ou l\'usage hors ligne) ont été relevés dans le README ou le site officiel de chaque projet et comparés à la formulation exacte qui s\'y trouve. Lorsque la documentation reste muette, le tableau affiche un tiret plutôt que d
+- Seuls les outils disposant de leur propre avis PromptQuorum figurent dans le tableau. Pour quelques applications (AI on Device, Chatty-mini et LocalAI: Offline AI Chat LLM), le répertoire n\'a enregistré aucun attribut propre à la catégorie : leurs cellules sont donc des tirets. La comparaison ne cl
+- Installé en local ne veut pas dire traité en local
+- **L'application et le modèle sont deux choix distincts.** Dans le tableau de bureau, la colonne « Exécute les modèles lui-même » indique quelles applications embarquent leur propre moteur ; les autres se connectent à Ollama ou à un point d'accès que vous fournissez. Le README d'Open WebUI (lu le 23 
+- **Certaines applications peuvent aussi joindre des fournisseurs cloud.** Le README de Jan (lu le 23 décembre 2026) mentionne des connexions aux modèles GPT via OpenAI, aux modèles Claude via Anthropic, à Mistral, Groq, MiniMax et d'autres, et indique que tout s'exécute en local quand vous le souhait
+- **Recherche, synchronisation et embeddings sont des réglages distincts.** La recherche web, les dossiers synchronisés dans le cloud et les services d'embeddings hébergés peuvent envoyer du texte hors de l'appareil même si le modèle de chat tourne en local. Lisez l'avis de l'outil et la politique de 
+- **La maîtrise des langues vient du modèle.** La qualité des réponses en japonais, en coréen ou en allemand dépend largement du modèle chargé : consultez sa fiche. PromptQuorum n'a mesuré la qualité des réponses des outils listés dans aucune langue.
+- Les tirets sont des lacunes dans la documentation que PromptQuorum a lue, pas des constats négatifs. Certains outils peuvent prendre en charge une fonctionnalité que leur README ou leur page de boutique ne mentionne pas.
+- Les outils évoluent rapidement. L\'avis de chaque outil indique la version qu\'il couvre, et ce guide est actualisé lorsqu\'un avis l\'est.
+- Une application de chat locale garde-t-elle toutes mes données sur mon appareil ?
+- Pas automatiquement. Une application de chat locale garde les requêtes sur l'appareil seulement si elle utilise un modèle local et aucune fonction cloud. Le README de Jan (lu le 23 décembre 2026) mentionne des connexions à des fournisseurs cloud comme OpenAI et Anthropic, et le README d'Open WebUI (
+- Une application de chat locale peut-elle remplacer ChatGPT ?
+- Cette comparaison mesure des fonctions documentées, pas la qualité ni la vitesse des réponses : elle ne peut donc pas le dire. La qualité dépend surtout du modèle exécuté et de votre matériel. Essayez une petite tâche réelle avec un modèle local avant de vous y fier.
+- Quelle différence entre une application de chat et un exécuteur de modèles comme Ollama ?
+- Une application de chat est l'interface dans laquelle vous écrivez. Un exécuteur de modèles comme Ollama charge le modèle et le met à disposition d'autres programmes. Certaines applications de chat embarquent leur propre exécuteur, ce que montre la colonne « Exécute les modèles lui-même » du tableau
+- [README de Jan sur GitHub](https://github.com/janhq/jan) — déclarations sur l'intégration cloud et l'exécution locale, lu le 23 décembre 2026.
+- [README d'Open WebUI sur GitHub](https://github.com/open-webui/open-webui) — connexions Ollama et API compatibles OpenAI, lu le 23 décembre 2026.
+- Apps de chat y asistentes de IA locales: comparativa 2026
+- Compara ${CA_TOTAL} apps de chat y asistentes de IA locales por tipo: escritorio, móvil, web autoalojada, asistentes y rol. MCP, Ollama y offline según la doc.
+- **El directorio de PromptQuorum recoge ${CA_TOTAL} apps de chat y asistentes locales, en cinco tipos: escritorio (${CA_DESKTOP}), móvil (${CA_MOBILE}), web y CLI (${CA_WEB_CLI}), asistentes personales (${CA_PERSONAL_ASSISTANTS}) y rol (${CA_ROLEPLAY}).** Algunas herramientas aparecen en varios tipos
+- Cómo compara PromptQuorum
+- Instalado en local no significa procesado en local
+- La tabla se genera a partir del registro de cada herramienta y se basa en su README o sitio oficial; un guion significa "no indicado en la documentación", nunca "no". Las apps de móvil están documentadas sobre todo por sus fichas de la tienda, así que sus celdas son las más escasas.
+- Entre las apps de escritorio, ${CATA['desktop-chat'].mcp} documentan compatibilidad con MCP y ${CATA['desktop-chat'].ollama} con Ollama; entre las apps de móvil, ${CATA['mobile-chat'].offline} documentan el uso totalmente offline; entre los clientes web, ${CATA['web-chat'].dockerDeploy} documentan e
+- Cómo compara PromptQuorum
+- Los atributos propios de cada categoría (por ejemplo, compatibilidad con MCP o uso offline) se tomaron del README o del sitio web oficial de cada proyecto y se compararon con la redacción exacta que aparece allí. Cuando la documentación guarda silencio, la tabla muestra un guion en lugar de suponer;
+- Solo las herramientas con su propio análisis en PromptQuorum figuran en la tabla. En unas pocas apps (AI on Device, Chatty-mini y LocalAI: Offline AI Chat LLM) el directorio no ha registrado atributos propios de la categoría, por lo que sus celdas son guiones. La comparativa no clasifica las herrami
+- Instalado en local no significa procesado en local
+- **La app y el modelo son decisiones separadas.** En la tabla de escritorio, la columna «Ejecuta los modelos por sí mismo» muestra qué apps traen su propio motor; las demás se conectan a Ollama o a un endpoint que tú indicas. El README de Open WebUI (leído el 23 de diciembre de 2026) describe la cone
+- **Algunas apps también pueden llegar a proveedores en la nube.** El README de Jan (leído el 23 de diciembre de 2026) menciona conexiones con modelos GPT a través de OpenAI, con modelos Claude a través de Anthropic, y con Mistral, Groq, MiniMax y otros, e indica que todo se ejecuta en local cuando tú
+- **Búsqueda, sincronización y embeddings son interruptores aparte.** La búsqueda web, las carpetas sincronizadas en la nube y los servicios de embeddings alojados pueden enviar texto fuera del dispositivo aunque el modelo de chat sea local. Lee el análisis de la herramienta y la política de privacida
+- **La capacidad en cada idioma viene del modelo.** Lo bien que una app responde en japonés, coreano o alemán depende en gran medida del modelo que cargues, así que consulta su ficha. PromptQuorum no ha medido la calidad de las respuestas de las herramientas listadas en ningún idioma.
+- Los guiones son lagunas en la documentación que PromptQuorum leyó, no hallazgos negativos. Algunas herramientas pueden admitir una función que su README o su ficha de la tienda no menciona.
+- Las herramientas cambian rápido. El análisis de cada herramienta indica la versión que cubre, y esta guía se actualiza cuando se actualiza un análisis.
+- ¿Una app de chat local guarda todos mis datos en mi dispositivo?
+- No automáticamente. Una app de chat local mantiene los prompts en el dispositivo solo si usa un modelo local y ninguna función en la nube. El README de Jan (leído el 23 de diciembre de 2026) menciona conexiones con proveedores en la nube como OpenAI y Anthropic, y el README de Open WebUI (leído el 2
+- ¿Puede una app de chat local sustituir a ChatGPT?
+- Esta comparativa mide funciones documentadas, no calidad ni velocidad de las respuestas, así que no puede decirlo. La calidad depende sobre todo del modelo que ejecutes y de tu hardware. Prueba una tarea real pequeña con un modelo local antes de confiar en él.
+- ¿Qué diferencia hay entre una app de chat y un ejecutor de modelos como Ollama?
+- Una app de chat es la interfaz en la que escribes. Un ejecutor de modelos como Ollama carga el modelo y lo ofrece a otros programas. Algunas apps de chat traen su propio ejecutor, como muestra la columna «Ejecuta los modelos por sí mismo» de la tabla de escritorio; otras se conectan a Ollama o a otr
+- [README de Jan en GitHub](https://github.com/janhq/jan) — declaraciones sobre integración en la nube y ejecución local, leído el 23 de diciembre de 2026.
+- [README de Open WebUI en GitHub](https://github.com/open-webui/open-webui) — conexiones con Ollama y API compatibles con OpenAI, leído el 23 de diciembre de 2026.
+- ローカルAIチャットアプリとアシスタント${CA_TOTAL}種を種類別に比較:デスクトップ、スマホ、セルフホストWeb、コンパニオン。MCP、Ollama、オフライン対応を公式ドキュメントで整理。
+- **PromptQuorumのディレクトリには、ローカルのチャットアプリとアシスタントが${CA_TOTAL}件あり、デスクトップ(${CA_DESKTOP}件)、モバイル(${CA_MOBILE}件)、WebとCLI(${CA_WEB_CLI}件)、パーソナルアシスタント(${CA_PERSONAL_ASSISTANTS}件)、ロールプレイ(${CA_ROLEPLAY}件)の5種類で比較しています。**複数の種類に載るツールもあります。まず種類を選び、次に比較表と各ツールのレビューを読んでください。
+- ローカルにインストールしても処理がローカルとは限らない
+- 表は各ツールのレコードから生成し、公式のREADMEまたはサイトに基づいています。ダッシュは「ドキュメントに記載なし」を意味し、「非対応」を意味することはありません。スマホアプリは主にストアの掲載情報しかドキュメントがないため、セルの空白が最も多くなります。
+- デスクトップアプリのうち${CATA['desktop-chat'].mcp}件がMCP対応、${CATA['desktop-chat'].ollama}件がOllama対応をドキュメントに記載しています。スマホアプリでは${CATA['mobile-chat'].offline}件が完全オフライン動作、Webクライアントでは${CATA['web-chat'].dockerDeploy}件がDockerでのデプロイを記載しています。
+- カテゴリ固有の属性(たとえばMCP対応やオフライン動作)は、各プロジェクトの公式READMEまたはWebサイトから取得し、そこに書かれた文言と比較しています。ドキュメントに記載がない場合、表は推測せずダッシュを表示します。主張に条件が付く場合(ロードマップのみ、有料プラン、別サーバーが必要などの要件)は、その属性を表から外し、ツールのレビューで扱います。
+- 表に載っているのは、専用のPromptQuorumレビューがあるツールだけです。一部のアプリ(AI on Device、Chatty-mini、LocalAI: Offline AI Chat LLM)は、ディレクトリにカテゴリ固有の属性が記録されていないため、セルはダッシュです。最適なツールは重視する条件によって変わるため、この比較ではツールに順位を付けません。
+- ローカルにインストールしても処理がローカルとは限らない
+- **アプリとモデルは別々の選択です。** デスクトップ表の「モデルを自前で実行」列は、独自のエンジンを内蔵するアプリを示します。それ以外のアプリはOllamaや、利用者が指定するエンドポイントに接続します。Open WebUIのREADME(2026年12月23日に読み取り)には、Ollama経由でローカルモデルに接続できること、ローカルとクラウド両方のモデルにOpenAI互換APIを使えることが記載されています。
+- **クラウド事業者にも接続できるアプリがあります。** JanのREADME(2026年12月23日に読み取り)には、OpenAI経由のGPTモデル、Anthropic経由のClaudeモデル、Mistral、Groq、MiniMaxなどへの接続が記載され、利用者が望むときはすべてローカルで動作するとも記載されています。プロンプトの送信先は、選んだモデルによって決まります。
+- **検索、同期、埋め込みは別のスイッチです。** Web検索、クラウド同期フォルダ、ホスト型の埋め込みサービスは、チャットモデルがローカルで動いていても、テキストを端末の外へ送ることがあります。有効にする機能ごとに、ツールのレビューと提供元のプライバシーポリシーを読んでください。
+- **日本語の力はモデルで決まります。** アプリが日本語、韓国語、ドイツ語でどれだけ自然に答えるかは、アプリよりも読み込むモデルに大きく左右されるため、モデルカードを確認してください。PromptQuorumは、掲載ツールの回答品質をどの言語でも測定していません。
+- ダッシュは、PromptQuorumが読んだドキュメントにある記載の空白であり、否定的な結果ではありません。READMEやストアの掲載情報に書かれていなくても、その機能に対応しているツールはあるかもしれません。
+- ツールは急速に変化します。各ツールのレビューには対象としたバージョンを明記しており、このガイドはレビューが更新されるたびに更新されます。
+- ローカルチャットアプリは、すべてのデータを端末内に保持しますか?
+- 自動的にはそうなりません。ローカルチャットアプリがプロンプトを端末内に留めるのは、ローカルモデルを使い、クラウド機能を使わない場合に限られます。JanのREADME(2026年12月23日に読み取り)にはOpenAIやAnthropicなどクラウド事業者への接続が記載され、Open WebUIのREADME(2026年12月23日に読み取り)にはローカルとクラウド両方のモデルに使えるOpenAI互換APIが記載されています。どのモデルと、Web検索などのどの追加機能をそのツールが使うかを確認してください。
+- ローカルチャットアプリでChatGPTの代わりになりますか?
+- この比較が測るのは文書に記載された機能であり、回答の品質や速度ではないため、代わりになるかどうかは判断できません。品質は主に実行するモデルとお使いのハードウェアで決まります。頼る前に、ローカルモデルで小さな実作業を試してください。
+- チャットアプリとOllamaのようなモデル実行ツールの違いは何ですか?
+- チャットアプリは入力する画面です。Ollamaのようなモデル実行ツールはモデルを読み込み、他のプログラムに提供します。独自の実行機能を内蔵するチャットアプリもあり、デスクトップ表の「モデルを自前で実行」列で確認できます。それ以外はOllamaや別のエンドポイントに接続します。
+- [GitHubのJan README](https://github.com/janhq/jan) — クラウド連携とローカル動作に関する記述。2026年12月23日に読み取り。
+- [GitHubのOpen WebUI README](https://github.com/open-webui/open-webui) — OllamaおよびOpenAI互換APIへの接続。2026年12月23日に読み取り。
+- 本地AI聊天应用与助手对比:桌面、手机与自托管(2026)
+- 在你自己的硬件上运行语言模型的聊天应用并不是单一的产品类别:桌面应用、手机应用、自托管的网页界面、个人助手和角色扮演工具解决的是不同的问题,没有哪一份功能清单能公平地对它们做统一比较。本指南按类型逐一比较${CA_TOTAL}款免费和付费工具,所用对比表与各工具自己的PromptQuorum点评出自同一份数据生成,因此表格与点评不会相互矛盾。
+- 按类型对比${CA_TOTAL}款本地聊天应用与AI助手:桌面、手机、自托管网页、个人助手与角色扮演,涵盖MCP、Ollama和离线使用,依据各项目官方文档整理。
+- **PromptQuorum目录收录了${CA_TOTAL}款本地聊天应用与助手,分五种类型比较:桌面(${CA_DESKTOP}款)、手机(${CA_MOBILE}款)、网页与CLI(${CA_WEB_CLI}款)、个人助手(${CA_PERSONAL_ASSISTANTS}款)和角色扮演(${CA_ROLEPLAY}款)。**部分工具会出现在多种类型中。请先选类型,再阅读对比表和各工具的点评。
+- 本地聊天应用其实是五种不同类型的产品——桌面应用、手机应用、自托管网页界面、个人助手和角色扮演工具——因此PromptQuorum目录中的${CA_TOTAL}款工具按类型分别比较,所用表格与各工具自己的点评出自同一份工具数据生成。
+- 该表由每款工具的记录生成,并以其官方README或网站为依据;破折号表示“文档中未说明”,并不表示“没有”。手机应用主要依靠应用商店页面来说明,因此它们的单元格最为稀疏。
+- 桌面应用中,有${CATA['desktop-chat'].mcp}款在文档中说明支持MCP,${CATA['desktop-chat'].ollama}款说明支持Ollama;手机应用中,有${CATA['mobile-chat'].offline}款说明可完全离线使用;网页客户端中,有${CATA['web-chat'].dockerDeploy}款说明支持Docker部署。
+- 表中的每个工具名称都链接到它自己的PromptQuorum点评,安装步骤和局限都在那里介绍。
+- 每款工具的事实——价格、许可证、平台、硬件需求以及特定类别的属性——只在该工具的目录记录中存储一次。下方的对比表由这些记录生成,该工具自己的点评也取自同一条记录,因此两者不会给出不同的数值。
+- 特定类别的属性(例如MCP支持或离线使用)取自各项目的官方README或网站,并与其中的确切措辞比对。文档没有说明的地方,表格显示破折号而不是猜测;某项声明带有限定条件(仅在路线图中、付费方案,或需要单独的服务器等前提)时,该属性不放入表格,而在该工具的点评中介绍。
+- 只有拥有自己PromptQuorum点评的工具才会出现在表中。对于少数应用(AI on Device、Chatty-mini和LocalAI: Offline AI Chat LLM),目录中没有记录特定类别的属性,因此它们的单元格为破折号。这份对比不对工具排名,因为合适的工具取决于你的限制条件。
+- 先在下方选择一种工具类型,再横向阅读某一行。点击工具名称即可打开它完整的PromptQuorum点评。
+- **价格。** 在${DESK.count}款桌面应用中,${DESK.price.free}款免费,${DESK.price.freemium}款为免费增值(freemium),${DESK.price.paid}款付费。请查看各自的点评,了解付费方案增加了什么。
+- **覆盖范围。** 这一组有${CA_ROLEPLAY}款工具,而且若干角色扮演功能(例如角色卡)在不同项目中的描述方式各不相同,因此这些内容放在各工具的点评中介绍,而不放入表格。
+- **应用和模型是两个独立的选择。** 在桌面表中,“自带模型运行引擎”一列显示哪些应用自带引擎;其他应用则连接到Ollama或你自行指定的端点。Open WebUI的README(2026年12月23日阅读)说明可通过Ollama连接本地模型,并可用兼容OpenAI的API连接本地和云端模型。
+- **有些应用也能连接云服务商。** Jan的README(2026年12月23日阅读)列出了通过OpenAI连接GPT模型、通过Anthropic连接Claude模型,以及连接Mistral、Groq、MiniMax等,并说明在你希望时一切都在本地运行。提示词发往何处,取决于你选择的模型。
+- **搜索、同步和嵌入是各自独立的开关。** 即使聊天模型在本地运行,网页搜索、云同步文件夹和托管的嵌入服务也可能把文本发送到设备之外。请针对每个开启的功能,阅读该工具的点评和开发者的隐私政策。
+- **语言能力来自模型。** 应用用日语、韩语或德语回答得好不好,很大程度上取决于你加载的模型而非应用本身,请查看模型卡。PromptQuorum没有在任何语言中测量所列工具的回答质量。
+- 破折号是PromptQuorum读取的文档中的空白,不是否定性结论。有些工具可能支持某项功能,只是其README或应用商店页面没有提及。
+- 手机应用变化频繁,主要依靠应用商店页面来说明,因此安装前请查看当前的商店页面和该工具的点评。
+- 工具更新很快。每款工具的点评都注明了所涵盖的版本,点评更新时本指南也会随之更新。
+- 它表示该项目自己的文档没有说明这一属性,并不表示该功能缺失;请查看该工具的点评或其代码仓库。
+- 每年更新两次,并且每当所列工具之一的点评更新时也会更新,因为该表与这些点评出自同一份数据生成。
+- 不会自动如此。只有在使用本地模型且不使用任何云功能时,本地聊天应用才会把提示词留在设备上。Jan的README(2026年12月23日阅读)列出了与OpenAI、Anthropic等云服务商的连接,Open WebUI的README(2026年12月23日阅读)说明可用兼容OpenAI的API连接本地和云端模型。请确认工具使用的是哪个模型,以及网页搜索等哪些附加功能。
+- 这份对比衡量的是文档中记载的功能,而不是回答质量或速度,因此无法回答这个问题。质量主要取决于你运行的模型和你的硬件。在依赖它之前,请先用本地模型试做一个小型的真实任务。
+- 聊天应用是你输入文字的界面。Ollama这类模型运行器负责加载模型,并把它提供给其他程序。有些聊天应用自带运行器,桌面表中的“自带模型运行引擎”一列即显示这一点;其他应用则连接到Ollama或别的端点。
+- 每款工具的官方README、网站或应用商店页面,列在该工具的PromptQuorum点评中(可从对比表链接进入)。
+- [GitHub上的Jan README](https://github.com/janhq/jan) — 关于云集成和本地运行的说明,2026年12月23日阅读。
+- [GitHub上的Open WebUI README](https://github.com/open-webui/open-webui) — 关于连接Ollama和兼容OpenAI的API,2026年12月23日阅读。
+- Apps de chat locais e assistentes de IA: comparação 2026
+- Compare ${CA_TOTAL} apps de chat locais e assistentes de IA por tipo: desktop, celular, web self-hosted, assistentes e roleplay. MCP, Ollama e uso offline.
+- **O diretório da PromptQuorum reúne ${CA_TOTAL} apps de chat e assistentes locais, em cinco tipos: desktop (${CA_DESKTOP}), celular (${CA_MOBILE}), web e CLI (${CA_WEB_CLI}), assistentes pessoais (${CA_PERSONAL_ASSISTANTS}) e roleplay (${CA_ROLEPLAY}).** Algumas ferramentas aparecem em vários tipos.
+- Como a PromptQuorum compara
+- Instalado localmente não é o mesmo que processado localmente
+- A tabela é gerada a partir do registro de cada ferramenta e baseada no README ou no site oficial; um traço significa "não informado na documentação", nunca "não". Os apps de celular são documentados principalmente por páginas de loja, então suas células são as mais esparsas.
+- Entre os apps de desktop, ${CATA['desktop-chat'].mcp} documentam suporte a MCP e ${CATA['desktop-chat'].ollama} ao Ollama; entre os apps de celular, ${CATA['mobile-chat'].offline} documentam uso totalmente offline; entre os clientes web, ${CATA['web-chat'].dockerDeploy} documentam implantação com Do
+- Como a PromptQuorum compara
+- Os atributos específicos da categoria (por exemplo, suporte a MCP ou uso offline) foram retirados do README ou do site oficial de cada projeto e comparados com a redação exata ali presente. Onde a documentação é omissa, a tabela mostra um traço em vez de adivinhar; onde uma afirmação vem com ressalv
+- Apenas ferramentas com análise própria na PromptQuorum estão na tabela. Para alguns apps (AI on Device, Chatty-mini e LocalAI: Offline AI Chat LLM), o diretório não registrou atributos específicos da categoria, então suas células são traços. A comparação não classifica as ferramentas em ranking, por
+- Instalado localmente não é o mesmo que processado localmente
+- **O app e o modelo são escolhas separadas.** Na tabela de desktop, a coluna "Executa os modelos por conta própria" mostra quais apps trazem o próprio motor; os outros se conectam ao Ollama ou a um endpoint que você informa. O README do Open WebUI (lido em 23 de dezembro de 2026) descreve a conexão d
+- **Alguns apps também podem alcançar provedores na nuvem.** O README do Jan (lido em 23 de dezembro de 2026) menciona conexões com modelos GPT via OpenAI, com modelos Claude via Anthropic, com Mistral, Groq, MiniMax e outros, e afirma que tudo roda localmente quando você quiser. Para onde vai um prom
+- **Busca, sincronização e embeddings são chaves separadas.** Busca na web, pastas sincronizadas na nuvem e serviços de embeddings hospedados podem enviar texto para fora do dispositivo mesmo quando o modelo de chat roda localmente. Leia a análise da ferramenta e a política de privacidade do fabricant
+- **A capacidade em cada idioma vem do modelo.** A qualidade das respostas em japonês, coreano ou alemão depende em grande parte do modelo que você carrega, então consulte o cartão do modelo. A PromptQuorum não mediu a qualidade das respostas das ferramentas listadas em nenhum idioma.
+- Os traços são lacunas na documentação que a PromptQuorum leu, não constatações negativas. Algumas ferramentas podem oferecer um recurso que seu README ou página de loja não menciona.
+- As ferramentas mudam rápido. A análise de cada ferramenta informa a versão que ela cobre, e este guia é atualizado quando uma análise é atualizada.
+- Um app de chat local mantém todos os meus dados no dispositivo?
+- Não automaticamente. Um app de chat local mantém os prompts no dispositivo apenas se usar um modelo local e nenhum recurso na nuvem. O README do Jan (lido em 23 de dezembro de 2026) menciona conexões com provedores na nuvem como OpenAI e Anthropic, e o README do Open WebUI (lido em 23 de dezembro de
+- Um app de chat local pode substituir o ChatGPT?
+- Esta comparação mede recursos documentados, não a qualidade nem a velocidade das respostas, então não consegue dizer isso. A qualidade depende principalmente do modelo que você executa e do seu hardware. Teste uma tarefa real pequena com um modelo local antes de depender dele.
+- Qual é a diferença entre um app de chat e um executor de modelos como o Ollama?
+- Um app de chat é a interface em que você digita. Um executor de modelos como o Ollama carrega o modelo e o disponibiliza para outros programas. Alguns apps de chat trazem o próprio executor, como mostra a coluna "Executa os modelos por conta própria" da tabela de desktop; outros se conectam ao Ollam
+- [README do Jan no GitHub](https://github.com/janhq/jan) — afirmações sobre integração com a nuvem e execução local, lido em 23 de dezembro de 2026.
+- [README do Open WebUI no GitHub](https://github.com/open-webui/open-webui) — conexões com Ollama e APIs compatíveis com OpenAI, lido em 23 de dezembro de 2026.
+- قارن ${CA_TOTAL} تطبيق دردشة محليًا ومساعدًا حسب النوع: سطح المكتب والجوال والويب المستضاف ذاتيًا والمساعدات ولعب الأدوار، مع MCP وOllama ودون اتصال.
+- **يضم دليل PromptQuorum ${CA_TOTAL} تطبيق دردشة ومساعدًا محليًا، تُقارَن في خمسة أنواع: سطح المكتب (${CA_DESKTOP})، والجوال (${CA_MOBILE})، والويب وسطر الأوامر (${CA_WEB_CLI})، والمساعدات الشخصية (${CA_PERSONAL_ASSISTANTS})، ولعب الأدوار (${CA_ROLEPLAY}).** تظهر بعض الأدوات في أكثر من نوع. اختر النو
+- التثبيت محليًا لا يعني المعالجة محليًا
+- يُولَّد الجدول من سجل كل أداة ويستند إلى ملف README أو الموقع الرسمي لها؛ والشرطة تعني «غير مذكور في الوثائق»، ولا تعني «لا» أبدًا. وتوثَّق تطبيقات الهاتف في الغالب عبر صفحاتها في المتاجر، لذا فخلاياها هي الأقل امتلاءً.
+- من بين تطبيقات سطح المكتب، توثّق ${CATA['desktop-chat'].mcp} دعم MCP وتوثّق ${CATA['desktop-chat'].ollama} دعم Ollama؛ ومن بين تطبيقات الهاتف توثّق ${CATA['mobile-chat'].offline} العمل دون اتصال بالكامل؛ ومن بين عملاء الويب توثّق ${CATA['web-chat'].dockerDeploy} النشر عبر Docker.
+- أُخذت السمات الخاصة بالفئة (مثل دعم MCP أو العمل دون اتصال) من ملف README الرسمي لكل مشروع أو موقعه، وقورنت بالصياغة الدقيقة هناك. وحيث تصمت الوثائق يعرض الجدول شرطة بدل التخمين؛ وحيث يكون الادعاء مقيّدًا (خارطة طريق فقط، أو خطة مدفوعة، أو شرط مثل خادم منفصل) تُستبعد السمة من الجدول وتُعالَج في مراج
+- لا يظهر في الجدول إلا الأدوات التي لها مراجعة خاصة في PromptQuorum. وبالنسبة إلى بعض التطبيقات (AI on Device وChatty-mini وLocalAI: Offline AI Chat LLM) لم يسجّل الدليل سمات خاصة بالفئة، لذا فخلاياها شرطات. ولا تصنّف المقارنة الأدوات، لأن الأداة المناسبة تعتمد على القيد الذي يهمك.
+- التثبيت محليًا لا يعني المعالجة محليًا
+- **التطبيق والنموذج خياران منفصلان.** في جدول سطح المكتب يبيّن عمود «يشغّل النماذج بنفسه» أيّ التطبيقات تأتي بمحركها الخاص؛ أما الباقي فيتصل بـ Ollama أو بنقطة نهاية تحددها أنت. ويصف ملف README الخاص بـ Open WebUI (قُرئ في 23 ديسمبر 2026) الاتصال بالنماذج المحلية عبر Ollama واستخدام واجهات برمجة متوا
+- **بعض التطبيقات يستطيع الوصول إلى مزوّدي السحابة أيضًا.** يذكر ملف README الخاص بـ Jan (قُرئ في 23 ديسمبر 2026) اتصالات بنماذج GPT عبر OpenAI وبنماذج Claude عبر Anthropic وبـ Mistral وGroq وMiniMax وغيرها، ويذكر أن كل شيء يعمل محليًا حين ترغب في ذلك. ووجهة الطلب تتوقف على النموذج الذي تختاره.
+- **البحث والمزامنة والتضمينات مفاتيح منفصلة.** قد يرسل البحث على الويب والمجلدات المتزامنة سحابيًا وخدمات التضمين المستضافة نصًا خارج الجهاز حتى حين يعمل نموذج الدردشة محليًا. اقرأ مراجعة الأداة وسياسة الخصوصية لدى الجهة المطوِّرة لكل ميزة تفعّلها.
+- **القدرة اللغوية تأتي من النموذج.** تتوقف جودة إجابات التطبيق باليابانية أو الكورية أو الألمانية إلى حد كبير على النموذج الذي تحمّله، فراجع بطاقة النموذج. ولم تقس PromptQuorum جودة الإجابات للأدوات المدرجة بأي لغة.
+- الشرطات فجوات في الوثائق التي قرأتها PromptQuorum، لا نتائج سلبية. فقد تدعم بعض الأدوات ميزة لا يذكرها ملف README الخاص بها أو صفحتها في المتجر.
+- تتغير الأدوات بسرعة. وتذكر مراجعة كل أداة الإصدار الذي تغطيه، ويُحدَّث هذا الدليل عند تحديث أي مراجعة.
+- هل يُبقي تطبيق الدردشة المحلي كل بياناتي على جهازي؟
+- ليس تلقائيًا. يُبقي تطبيق الدردشة المحلي الطلبات على الجهاز فقط إذا استخدم نموذجًا محليًا ولم يستخدم أي ميزة سحابية. يذكر ملف README الخاص بـ Jan (قُرئ في 23 ديسمبر 2026) اتصالات بمزوّدي سحابة مثل OpenAI وAnthropic، ويصف ملف README الخاص بـ Open WebUI (قُرئ في 23 ديسمبر 2026) واجهات برمجة متوافقة مع
+- هل يمكن لتطبيق دردشة محلي أن يحل محل ChatGPT؟
+- تقيس هذه المقارنة ميزات موثَّقة لا جودة الإجابات ولا سرعتها، لذا لا تستطيع الإجابة عن ذلك. وتتوقف الجودة أساسًا على النموذج الذي تشغّله وعلى عتادك. جرّب مهمة حقيقية صغيرة بنموذج محلي قبل أن تعتمد عليه.
+- ما الفرق بين تطبيق دردشة ومشغّل نماذج مثل Ollama؟
+- تطبيق الدردشة هو الواجهة التي تكتب فيها. أما مشغّل النماذج مثل Ollama فيحمّل النموذج ويتيحه لبرامج أخرى. وبعض تطبيقات الدردشة تأتي بمشغّلها الخاص، وهذا ما يبيّنه عمود «يشغّل النماذج بنفسه» في جدول سطح المكتب؛ وبعضها الآخر يتصل بـ Ollama أو بنقطة نهاية أخرى.
+- [ملف README الخاص بـ Jan على GitHub](https://github.com/janhq/jan) — عبارات عن التكامل السحابي والتشغيل المحلي، قُرئ في 23 ديسمبر 2026.
+- [ملف README الخاص بـ Open WebUI على GitHub](https://github.com/open-webui/open-webui) — الاتصال بـ Ollama وواجهات برمجة متوافقة مع OpenAI، قُرئ في 23 ديسمبر 2026.
+- 로컬 AI 채팅 앱·어시스턴트 종류별 비교 2026
+- 로컬 채팅 앱과 AI 어시스턴트 ${CA_TOTAL}개를 종류별로 비교합니다. 데스크톱, 모바일, 셀프 호스팅 웹, 롤플레이와 MCP, Ollama, 오프라인 사용을 공식 문서 기준으로 정리했습니다.
+- **PromptQuorum 디렉터리에는 로컬 채팅 앱과 어시스턴트 ${CA_TOTAL}개가 있으며, 데스크톱(${CA_DESKTOP}개), 모바일(${CA_MOBILE}개), 웹·CLI(${CA_WEB_CLI}개), 개인 어시스턴트(${CA_PERSONAL_ASSISTANTS}개), 롤플레이(${CA_ROLEPLAY}개)의 다섯 종류로 비교합니다.** 여러 종류에 나오는 도구도 있습니다. 먼저 종류를 고른 뒤 비교표와 각 도구의 리뷰를 읽으십시오.
+- 로컬에 설치했다고 로컬에서 처리되는 것은 아닙니다
+- 표는 각 도구의 레코드로 생성하고 공식 README나 사이트를 바탕으로 하며, 대시는 "문서에 명시되어 있지 않음"을 뜻하고 "아니오"를 뜻하지 않습니다. 휴대폰 앱은 대부분 스토어 설명으로만 문서화되어 있어 해당 칸이 가장 듬성듬성합니다.
+- 데스크톱 앱 중 ${CATA['desktop-chat'].mcp}개가 MCP 지원을, ${CATA['desktop-chat'].ollama}개가 Ollama 지원을 문서에 명시하고, 휴대폰 앱 중 ${CATA['mobile-chat'].offline}개가 완전한 오프라인 사용을, 웹 클라이언트 중 ${CATA['web-chat'].dockerDeploy}개가 Docker 배포를 명시합니다.
+- 종류별 속성(예: MCP 지원이나 오프라인 사용)은 각 프로젝트의 공식 README나 웹사이트에서 가져와 그곳의 정확한 표현과 비교했습니다. 문서에 언급이 없는 경우 표는 추측하지 않고 대시로 표시하며, 조건이 붙은 주장(로드맵에만 있는 경우, 유료 등급, 별도 서버 같은 요구 사항)은 표에서 해당 속성을 제외하고 도구의 리뷰에서 다룹니다.
+- 자체 PromptQuorum 리뷰가 있는 도구만 표에 포함됩니다. 일부 앱(AI on Device, Chatty-mini, LocalAI: Offline AI Chat LLM)은 디렉터리에 종류별 속성이 기록되어 있지 않아 해당 칸이 대시입니다. 어떤 도구가 맞는지는 사용자의 조건에 달려 있으므로, 이 비교는 도구의 순위를 매기지 않습니다.
+- 로컬에 설치했다고 로컬에서 처리되는 것은 아닙니다
+- **앱과 모델은 별개의 선택입니다.** 데스크톱 표의 "모델을 자체 실행" 열은 자체 엔진을 내장한 앱을 보여 주며, 나머지 앱은 Ollama나 사용자가 지정하는 엔드포인트에 연결합니다. Open WebUI README(2026년 12월 23일에 읽은 내용)는 Ollama를 통한 로컬 모델 연결과, 로컬 및 클라우드 모델에 OpenAI 호환 API를 사용하는 방법을 설명합니다.
+- **클라우드 제공업체에 연결할 수 있는 앱도 있습니다.** Jan README(2026년 12월 23일에 읽은 내용)에는 OpenAI를 통한 GPT 모델, Anthropic을 통한 Claude 모델, Mistral, Groq, MiniMax 등과의 연결이 나열되어 있으며, 사용자가 원할 때는 모든 것이 로컬에서 실행된다고 적혀 있습니다. 프롬프트가 어디로 가는지는 선택한 모델에 따라 달라집니다.
+- **검색, 동기화, 임베딩은 별도의 스위치입니다.** 채팅 모델이 로컬에서 실행되더라도 웹 검색, 클라우드 동기화 폴더, 호스팅 임베딩 서비스는 텍스트를 기기 밖으로 보낼 수 있습니다. 켜는 기능마다 해당 도구의 리뷰와 제작사의 개인정보 처리방침을 읽으십시오.
+- **언어 능력은 모델에서 나옵니다.** 앱이 일본어, 한국어, 독일어로 얼마나 잘 답하는지는 앱보다 불러오는 모델에 크게 좌우되므로 모델 카드를 확인하십시오. PromptQuorum은 나열된 도구의 답변 품질을 어떤 언어로도 측정하지 않았습니다.
+- 대시는 PromptQuorum이 읽은 문서의 공백이지 부정적인 결과가 아닙니다. 일부 도구는 README나 스토어 설명에 언급되지 않은 기능을 지원할 수도 있습니다.
+- 도구는 빠르게 바뀝니다. 각 도구의 리뷰에는 다루는 버전이 명시되어 있으며, 이 가이드는 리뷰가 갱신될 때 함께 갱신됩니다.
+- 로컬 채팅 앱은 모든 데이터를 내 기기에만 보관합니까?
+- 자동으로 그렇지는 않습니다. 로컬 채팅 앱은 로컬 모델을 쓰고 클라우드 기능을 쓰지 않을 때에 한해 프롬프트를 기기 안에 둡니다. Jan README(2026년 12월 23일에 읽은 내용)에는 OpenAI, Anthropic 같은 클라우드 제공업체와의 연결이 나열되어 있고, Open WebUI README(2026년 12월 23일에 읽은 내용)에는 로컬 및 클라우드 모델에 쓸 수 있는 OpenAI 호환 API가 설명되어 있습니다. 도구가 어떤 모델과 어떤 추가 기능(예: 웹 검색)을 쓰는지 확인하십시오.
+- 로컬 채팅 앱이 ChatGPT를 대체할 수 있습니까?
+- 이 비교가 측정하는 것은 문서화된 기능이지 답변 품질이나 속도가 아니므로 대체 가능 여부는 알 수 없습니다. 품질은 주로 실행하는 모델과 하드웨어에 달려 있습니다. 의존하기 전에 로컬 모델로 작은 실제 작업을 먼저 시험해 보십시오.
+- 채팅 앱과 Ollama 같은 모델 실행기는 무엇이 다릅니까?
+- 채팅 앱은 사용자가 입력하는 화면입니다. Ollama 같은 모델 실행기는 모델을 불러와 다른 프로그램에 제공합니다. 자체 실행기를 내장한 채팅 앱도 있으며 데스크톱 표의 "모델을 자체 실행" 열에서 확인할 수 있고, 나머지는 Ollama나 다른 엔드포인트에 연결합니다.
+- [GitHub의 Jan README](https://github.com/janhq/jan) — 클라우드 연동과 로컬 실행에 관한 설명, 2026년 12월 23일에 읽은 내용.
+- [GitHub의 Open WebUI README](https://github.com/open-webui/open-webui) — Ollama 및 OpenAI 호환 API 연결, 2026년 12월 23일에 읽은 내용.
+
+## 2026-12-23 (vs origin/main)
+- Local AI Chat Apps & Assistants Compared (2026 Guide)
+- Compare ${CA_TOTAL} local chat apps and assistants by kind: desktop, mobile, self-hosted web, assistants, roleplay. MCP, Ollama, offline use from official docs.
+- **PromptQuorum's directory lists ${CA_TOTAL} local chat apps and assistants, compared in five kinds: desktop (${CA_DESKTOP}), mobile (${CA_MOBILE}), web and CLI (${CA_WEB_CLI}), personal assistants (${CA_PERSONAL_ASSISTANTS}) and roleplay (${CA_ROLEPLAY}).** Some tools appear in several kinds. Pick 
+- How PromptQuorum Compared
+- Installed Locally Is Not the Same as Processed Locally
+- The table is generated from each tool\'s record and based on its official README or site; a dash means "not stated in the documentation", never "no". Phone apps are documented mostly by store listings, so their cells are the sparsest.
+- Among the desktop apps, ${CATA['desktop-chat'].mcp} document MCP support and ${CATA['desktop-chat'].ollama} document Ollama; among the phone apps, ${CATA['mobile-chat'].offline} document fully offline use; among the web clients, ${CATA['web-chat'].dockerDeploy} document Docker deployment.
+- How PromptQuorum Compared
+- Category-specific attributes (for example MCP support or offline use) were taken from each project\'s official README or website and compared with the exact wording there. Where the documentation is silent, the table shows a dash rather than guessing; where a claim is qualified (roadmap only, a paid
+- Only tools with their own PromptQuorum review are in the table. For a few apps (AI on Device, Chatty-mini and LocalAI: Offline AI Chat LLM) the directory has recorded no category-specific attributes, so their cells are dashes. The comparison does not rank the tools, because the right one depends on 
+- Installed Locally Is Not the Same as Processed Locally
+- **The app and the model are separate choices.** In the desktop table, the "Runs models itself" column shows which apps ship their own engine; the others connect to Ollama or to an endpoint you supply. The Open WebUI README (read on 23 December 2026) describes connecting local models through Ollama a
+- **Some apps can also reach cloud providers.** The Jan README (read on 23 December 2026) lists connections to GPT models through OpenAI, Claude models through Anthropic, Mistral, Groq, MiniMax and others, and states that everything runs locally when you want it to. Where a prompt goes depends on the 
+- **Search, sync and embeddings are separate switches.** Web search, cloud-synced folders and hosted embedding services can send text off the device even when the chat model runs locally. Read the tool's review and the maker's privacy policy for each feature you turn on.
+- **Language ability comes from the model.** How well an app answers in Japanese, Korean or German depends largely on the model you load, so read the model card. PromptQuorum has not measured answer quality in any language for the listed tools.
+- Dashes are gaps in the documentation PromptQuorum read, not negative findings. Some tools may support a feature their README or store listing does not mention.
+- Tools change quickly. Each tool\'s review states the version it covers, and this guide is refreshed when a review is.
+- Does a local chat app keep all my data on my device?
+- Not automatically. A local chat app keeps prompts on the device only while it uses a local model and no cloud feature. The Jan README (read on 23 December 2026) lists connections to cloud providers such as OpenAI and Anthropic, and the Open WebUI README (read on 23 December 2026) describes OpenAI-co
+- Can a local chat app replace ChatGPT?
+- This comparison measures documented features, not answer quality or speed, so it cannot say. Quality depends mainly on the model you run and on your hardware. Try a small real task with a local model before you rely on it.
+- What is the difference between a chat app and a model runner like Ollama?
+- A chat app is the interface you type into. A model runner such as Ollama loads the model and serves it to other programs. Some chat apps include their own runner, which the Runs models itself column shows in the desktop table, and others connect to Ollama or another endpoint.
+- [Jan README on GitHub](https://github.com/janhq/jan) — cloud integration and local-run statements, read on 23 December 2026.
+- [Open WebUI README on GitHub](https://github.com/open-webui/open-webui) — Ollama and OpenAI-compatible API connections, read on 23 December 2026.
+- Chat-Apps, die Sprachmodelle auf der eigenen Hardware ausführen, sind keine einheitliche Produktkategorie: Eine Desktop-App, eine Smartphone-App, eine selbst gehostete Weboberfläche, ein persönlicher Assistent und ein Rollenspiel-Tool lösen unterschiedliche Probleme, und keine einzelne Funktionslist
+- ${CA_TOTAL} lokale Chat-Apps und KI-Assistenten nach Art verglichen: Desktop, Handy, Self-Hosted-Web, Assistenten, Rollenspiel. MCP, Ollama, Offline laut Doku.
+- chatgpt alternative lokal
+- **Das PromptQuorum-Verzeichnis führt ${CA_TOTAL} lokale Chat-Apps und Assistenten, verglichen in fünf Arten: Desktop (${CA_DESKTOP}), Mobil (${CA_MOBILE}), Web und CLI (${CA_WEB_CLI}), persönliche Assistenten (${CA_PERSONAL_ASSISTANTS}) und Rollenspiel (${CA_ROLEPLAY}).** Manche Tools erscheinen in 
+- So hat PromptQuorum verglichen
+- Lokal installiert heißt nicht lokal verarbeitet
+- Lokale Chat-Apps sind fünf verschiedene Arten von Produkten – Desktop-Apps, Smartphone-Apps, selbst gehostete Weboberflächen, persönliche Assistenten und Rollenspiel-Tools –, weshalb die ${CA_TOTAL} Tools im PromptQuorum-Verzeichnis jeweils innerhalb ihrer Art verglichen werden, anhand einer Tabelle
+- Unter den Desktop-Apps dokumentieren ${CATA['desktop-chat'].mcp} MCP-Unterstützung und ${CATA['desktop-chat'].ollama} Ollama; unter den Smartphone-Apps dokumentieren ${CATA['mobile-chat'].offline} die vollständige Offline-Nutzung; unter den Web-Clients dokumentieren ${CATA['web-chat'].dockerDeploy} 
+- Jeder Tool-Name in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in dem Installationsschritte und Grenzen behandelt werden.
+- So hat PromptQuorum verglichen
+- Die Fakten jedes Tools – Preis, Lizenz, Plattformen, Hardwarebedarf und kategoriespezifische Merkmale – werden einmal im Verzeichnis-Datensatz dieses Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Datensätzen erzeugt, und die Rezension des jeweiligen Tools stützt sich auf denselben D
+- Kategoriespezifische Merkmale (zum Beispiel MCP-Unterstützung oder Offline-Nutzung) wurden der offiziellen README oder Website jedes Projekts entnommen und mit dem dortigen Wortlaut abgeglichen. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt einer Vermutung; wo eine Aussage eing
+- In der Tabelle stehen nur Tools mit eigener PromptQuorum-Rezension. Bei einigen Apps (AI on Device, Chatty-mini und LocalAI: Offline AI Chat LLM) hat das Verzeichnis keine kategoriespezifischen Merkmale erfasst, daher bestehen ihre Zellen aus Strichen. Der Vergleich erstellt keine Rangliste der Tool
+- Wählen Sie unten eine Art von Tool und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Tool-Namen, um die vollständige PromptQuorum-Rezension zu öffnen.
+- **Preis.** Von den ${DESK.count} Desktop-Apps sind ${DESK.price.free} kostenlos, ${DESK.price.freemium} Freemium und ${DESK.price.paid} kostenpflichtig. Was die kostenpflichtige Stufe jeweils bietet, steht in der jeweiligen Rezension.
+- **Abdeckung.** In dieser Gruppe sind ${CA_ROLEPLAY} Tools, und mehrere Rollenspiel-Funktionen (etwa Charakterkarten) werden von Projekt zu Projekt unterschiedlich beschrieben; sie werden daher in der Rezension des jeweiligen Tools behandelt und nicht in der Tabelle.
+- Lokal installiert heißt nicht lokal verarbeitet
+- **App und Modell sind getrennte Entscheidungen.** In der Desktop-Tabelle zeigt die Spalte „Führt Modelle selbst aus“, welche Apps eine eigene Engine mitbringen; andere verbinden sich mit Ollama oder einem Endpunkt, den Sie angeben. Die README von Open WebUI (gelesen am 23. Dezember 2026) beschreibt 
+- **Manche Apps erreichen auch Cloud-Anbieter.** Die Jan-README (gelesen am 23. Dezember 2026) nennt Verbindungen zu GPT-Modellen über OpenAI, zu Claude-Modellen über Anthropic sowie zu Mistral, Groq, MiniMax und weiteren und gibt an, dass alles lokal läuft, wenn Sie das wollen. Wohin ein Prompt geht,
+- **Suche, Synchronisierung und Embeddings sind eigene Schalter.** Websuche, Cloud-synchronisierte Ordner und gehostete Embedding-Dienste können Text auch dann vom Gerät senden, wenn das Chatmodell lokal läuft. Lesen Sie für jede aktivierte Funktion die Rezension des Tools und die Datenschutzerklärung
+- **Die Sprachfähigkeit kommt vom Modell.** Wie gut eine App auf Japanisch, Koreanisch oder Deutsch antwortet, hängt weitgehend vom geladenen Modell ab; lesen Sie deshalb die Modellkarte. PromptQuorum hat die Antwortqualität der aufgeführten Tools in keiner Sprache gemessen.
+- Striche sind Lücken in der von PromptQuorum gelesenen Dokumentation, keine negativen Befunde. Manche Tools unterstützen möglicherweise eine Funktion, die ihre README oder ihr Store-Eintrag nicht erwähnt.
+- Smartphone-Apps ändern sich häufig und werden hauptsächlich durch ihre Store-Einträge beschrieben; prüfen Sie daher vor der Installation den aktuellen Eintrag und die Rezension des Tools.
+- Tools ändern sich schnell. Die Rezension jedes Tools nennt die Version, auf die sie sich bezieht, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.
+- Er bedeutet, dass die eigene Dokumentation des Projekts dieses Merkmal nicht angibt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Tools oder dessen Repository.
+- Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Tools aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.
+- Behält eine lokale Chat-App alle meine Daten auf dem Gerät?
+- Nicht automatisch. Eine lokale Chat-App behält Prompts nur dann auf dem Gerät, wenn sie ein lokales Modell nutzt und keine Cloud-Funktion aktiv ist. Die Jan-README (gelesen am 23. Dezember 2026) nennt Verbindungen zu Cloud-Anbietern wie OpenAI und Anthropic, und die Open-WebUI-README (gelesen am 23.
+- Kann eine lokale Chat-App ChatGPT ersetzen?
+- Dieser Vergleich misst dokumentierte Funktionen, nicht Antwortqualität oder Geschwindigkeit, und kann das deshalb nicht beantworten. Die Qualität hängt vor allem vom ausgeführten Modell und Ihrer Hardware ab. Probieren Sie eine kleine echte Aufgabe mit einem lokalen Modell aus, bevor Sie sich darauf
+- Was ist der Unterschied zwischen einer Chat-App und einem Modell-Runner wie Ollama?
+- Eine Chat-App ist die Oberfläche, in die Sie tippen. Ein Modell-Runner wie Ollama lädt das Modell und stellt es anderen Programmen bereit. Manche Chat-Apps bringen einen eigenen Runner mit, was die Spalte „Führt Modelle selbst aus“ in der Desktop-Tabelle zeigt; andere verbinden sich mit Ollama oder 
+- Die offizielle README, Website oder der Store-Eintrag jedes Tools, aufgeführt in der PromptQuorum-Rezension des jeweiligen Tools (verlinkt aus der Vergleichstabelle).
+- [Jan-README auf GitHub](https://github.com/janhq/jan) – Aussagen zur Cloud-Anbindung und zum lokalen Betrieb, gelesen am 23. Dezember 2026.
+- [Open-WebUI-README auf GitHub](https://github.com/open-webui/open-webui) – Anbindung über Ollama und OpenAI-kompatible APIs, gelesen am 23. Dezember 2026.
+- Chat IA local et assistants : comparatif par type 2026
+- Comparez ${CA_TOTAL} applications de chat IA locales et assistants par type : bureau, mobile, web auto-hébergé, assistants, jeu de rôle. MCP, Ollama, hors ligne.
+- **Le répertoire PromptQuorum recense ${CA_TOTAL} applications de chat locales et assistants, en cinq types : bureau (${CA_DESKTOP}), mobile (${CA_MOBILE}), web et CLI (${CA_WEB_CLI}), assistants personnels (${CA_PERSONAL_ASSISTANTS}) et jeu de rôle (${CA_ROLEPLAY}).** Certains outils figurent dans p
+- Méthode de comparaison de PromptQuorum
+- Installé en local ne veut pas dire traité en local
+- Le tableau est généré à partir de la fiche de chaque outil, établie d\'après son README ou son site officiel ; un tiret signifie « non mentionné dans la documentation », jamais « non ». Les applications pour téléphone sont surtout documentées par leurs pages de boutique, leurs cellules sont donc les
+- Parmi les applications de bureau, ${CATA['desktop-chat'].mcp} documentent la prise en charge de MCP et ${CATA['desktop-chat'].ollama} celle d'Ollama ; parmi les applications pour téléphone, ${CATA['mobile-chat'].offline} documentent un usage entièrement hors ligne ; parmi les clients web, ${CATA['we
+- Méthode de comparaison de PromptQuorum
+- Les attributs propres à la catégorie (par exemple la prise en charge de MCP ou l\'usage hors ligne) ont été relevés dans le README ou le site officiel de chaque projet et comparés à la formulation exacte qui s\'y trouve. Lorsque la documentation reste muette, le tableau affiche un tiret plutôt que d
+- Seuls les outils disposant de leur propre avis PromptQuorum figurent dans le tableau. Pour quelques applications (AI on Device, Chatty-mini et LocalAI: Offline AI Chat LLM), le répertoire n\'a enregistré aucun attribut propre à la catégorie : leurs cellules sont donc des tirets. La comparaison ne cl
+- Installé en local ne veut pas dire traité en local
+- **L'application et le modèle sont deux choix distincts.** Dans le tableau de bureau, la colonne « Exécute les modèles lui-même » indique quelles applications embarquent leur propre moteur ; les autres se connectent à Ollama ou à un point d'accès que vous fournissez. Le README d'Open WebUI (lu le 23 
+- **Certaines applications peuvent aussi joindre des fournisseurs cloud.** Le README de Jan (lu le 23 décembre 2026) mentionne des connexions aux modèles GPT via OpenAI, aux modèles Claude via Anthropic, à Mistral, Groq, MiniMax et d'autres, et indique que tout s'exécute en local quand vous le souhait
+- **Recherche, synchronisation et embeddings sont des réglages distincts.** La recherche web, les dossiers synchronisés dans le cloud et les services d'embeddings hébergés peuvent envoyer du texte hors de l'appareil même si le modèle de chat tourne en local. Lisez l'avis de l'outil et la politique de 
+- **La maîtrise des langues vient du modèle.** La qualité des réponses en japonais, en coréen ou en allemand dépend largement du modèle chargé : consultez sa fiche. PromptQuorum n'a mesuré la qualité des réponses des outils listés dans aucune langue.
+- Les tirets sont des lacunes dans la documentation que PromptQuorum a lue, pas des constats négatifs. Certains outils peuvent prendre en charge une fonctionnalité que leur README ou leur page de boutique ne mentionne pas.
+- Les outils évoluent rapidement. L\'avis de chaque outil indique la version qu\'il couvre, et ce guide est actualisé lorsqu\'un avis l\'est.
+- Une application de chat locale garde-t-elle toutes mes données sur mon appareil ?
+- Pas automatiquement. Une application de chat locale garde les requêtes sur l'appareil seulement si elle utilise un modèle local et aucune fonction cloud. Le README de Jan (lu le 23 décembre 2026) mentionne des connexions à des fournisseurs cloud comme OpenAI et Anthropic, et le README d'Open WebUI (
+- Une application de chat locale peut-elle remplacer ChatGPT ?
+- Cette comparaison mesure des fonctions documentées, pas la qualité ni la vitesse des réponses : elle ne peut donc pas le dire. La qualité dépend surtout du modèle exécuté et de votre matériel. Essayez une petite tâche réelle avec un modèle local avant de vous y fier.
+- Quelle différence entre une application de chat et un exécuteur de modèles comme Ollama ?
+- Une application de chat est l'interface dans laquelle vous écrivez. Un exécuteur de modèles comme Ollama charge le modèle et le met à disposition d'autres programmes. Certaines applications de chat embarquent leur propre exécuteur, ce que montre la colonne « Exécute les modèles lui-même » du tableau
+- [README de Jan sur GitHub](https://github.com/janhq/jan) — déclarations sur l'intégration cloud et l'exécution locale, lu le 23 décembre 2026.
+- [README d'Open WebUI sur GitHub](https://github.com/open-webui/open-webui) — connexions Ollama et API compatibles OpenAI, lu le 23 décembre 2026.
+- Apps de chat y asistentes de IA locales: comparativa 2026
+- Compara ${CA_TOTAL} apps de chat y asistentes de IA locales por tipo: escritorio, móvil, web autoalojada, asistentes y rol. MCP, Ollama y offline según la doc.
+- **El directorio de PromptQuorum recoge ${CA_TOTAL} apps de chat y asistentes locales, en cinco tipos: escritorio (${CA_DESKTOP}), móvil (${CA_MOBILE}), web y CLI (${CA_WEB_CLI}), asistentes personales (${CA_PERSONAL_ASSISTANTS}) y rol (${CA_ROLEPLAY}).** Algunas herramientas aparecen en varios tipos
+- Cómo compara PromptQuorum
+- Instalado en local no significa procesado en local
+- La tabla se genera a partir del registro de cada herramienta y se basa en su README o sitio oficial; un guion significa "no indicado en la documentación", nunca "no". Las apps de móvil están documentadas sobre todo por sus fichas de la tienda, así que sus celdas son las más escasas.
+- Entre las apps de escritorio, ${CATA['desktop-chat'].mcp} documentan compatibilidad con MCP y ${CATA['desktop-chat'].ollama} con Ollama; entre las apps de móvil, ${CATA['mobile-chat'].offline} documentan el uso totalmente offline; entre los clientes web, ${CATA['web-chat'].dockerDeploy} documentan e
+- Cómo compara PromptQuorum
+- Los atributos propios de cada categoría (por ejemplo, compatibilidad con MCP o uso offline) se tomaron del README o del sitio web oficial de cada proyecto y se compararon con la redacción exacta que aparece allí. Cuando la documentación guarda silencio, la tabla muestra un guion en lugar de suponer;
+- Solo las herramientas con su propio análisis en PromptQuorum figuran en la tabla. En unas pocas apps (AI on Device, Chatty-mini y LocalAI: Offline AI Chat LLM) el directorio no ha registrado atributos propios de la categoría, por lo que sus celdas son guiones. La comparativa no clasifica las herrami
+- Instalado en local no significa procesado en local
+- **La app y el modelo son decisiones separadas.** En la tabla de escritorio, la columna «Ejecuta los modelos por sí mismo» muestra qué apps traen su propio motor; las demás se conectan a Ollama o a un endpoint que tú indicas. El README de Open WebUI (leído el 23 de diciembre de 2026) describe la cone
+- **Algunas apps también pueden llegar a proveedores en la nube.** El README de Jan (leído el 23 de diciembre de 2026) menciona conexiones con modelos GPT a través de OpenAI, con modelos Claude a través de Anthropic, y con Mistral, Groq, MiniMax y otros, e indica que todo se ejecuta en local cuando tú
+- **Búsqueda, sincronización y embeddings son interruptores aparte.** La búsqueda web, las carpetas sincronizadas en la nube y los servicios de embeddings alojados pueden enviar texto fuera del dispositivo aunque el modelo de chat sea local. Lee el análisis de la herramienta y la política de privacida
+- **La capacidad en cada idioma viene del modelo.** Lo bien que una app responde en japonés, coreano o alemán depende en gran medida del modelo que cargues, así que consulta su ficha. PromptQuorum no ha medido la calidad de las respuestas de las herramientas listadas en ningún idioma.
+- Los guiones son lagunas en la documentación que PromptQuorum leyó, no hallazgos negativos. Algunas herramientas pueden admitir una función que su README o su ficha de la tienda no menciona.
+- Las herramientas cambian rápido. El análisis de cada herramienta indica la versión que cubre, y esta guía se actualiza cuando se actualiza un análisis.
+- ¿Una app de chat local guarda todos mis datos en mi dispositivo?
+- No automáticamente. Una app de chat local mantiene los prompts en el dispositivo solo si usa un modelo local y ninguna función en la nube. El README de Jan (leído el 23 de diciembre de 2026) menciona conexiones con proveedores en la nube como OpenAI y Anthropic, y el README de Open WebUI (leído el 2
+- ¿Puede una app de chat local sustituir a ChatGPT?
+- Esta comparativa mide funciones documentadas, no calidad ni velocidad de las respuestas, así que no puede decirlo. La calidad depende sobre todo del modelo que ejecutes y de tu hardware. Prueba una tarea real pequeña con un modelo local antes de confiar en él.
+- ¿Qué diferencia hay entre una app de chat y un ejecutor de modelos como Ollama?
+- Una app de chat es la interfaz en la que escribes. Un ejecutor de modelos como Ollama carga el modelo y lo ofrece a otros programas. Algunas apps de chat traen su propio ejecutor, como muestra la columna «Ejecuta los modelos por sí mismo» de la tabla de escritorio; otras se conectan a Ollama o a otr
+- [README de Jan en GitHub](https://github.com/janhq/jan) — declaraciones sobre integración en la nube y ejecución local, leído el 23 de diciembre de 2026.
+- [README de Open WebUI en GitHub](https://github.com/open-webui/open-webui) — conexiones con Ollama y API compatibles con OpenAI, leído el 23 de diciembre de 2026.
+- ローカルAIチャットアプリとアシスタント${CA_TOTAL}種を種類別に比較:デスクトップ、スマホ、セルフホストWeb、コンパニオン。MCP、Ollama、オフライン対応を公式ドキュメントで整理。
+- **PromptQuorumのディレクトリには、ローカルのチャットアプリとアシスタントが${CA_TOTAL}件あり、デスクトップ(${CA_DESKTOP}件)、モバイル(${CA_MOBILE}件)、WebとCLI(${CA_WEB_CLI}件)、パーソナルアシスタント(${CA_PERSONAL_ASSISTANTS}件)、ロールプレイ(${CA_ROLEPLAY}件)の5種類で比較しています。**複数の種類に載るツールもあります。まず種類を選び、次に比較表と各ツールのレビューを読んでください。
+- ローカルにインストールしても処理がローカルとは限らない
+- 表は各ツールのレコードから生成し、公式のREADMEまたはサイトに基づいています。ダッシュは「ドキュメントに記載なし」を意味し、「非対応」を意味することはありません。スマホアプリは主にストアの掲載情報しかドキュメントがないため、セルの空白が最も多くなります。
+- デスクトップアプリのうち${CATA['desktop-chat'].mcp}件がMCP対応、${CATA['desktop-chat'].ollama}件がOllama対応をドキュメントに記載しています。スマホアプリでは${CATA['mobile-chat'].offline}件が完全オフライン動作、Webクライアントでは${CATA['web-chat'].dockerDeploy}件がDockerでのデプロイを記載しています。
+- カテゴリ固有の属性(たとえばMCP対応やオフライン動作)は、各プロジェクトの公式READMEまたはWebサイトから取得し、そこに書かれた文言と比較しています。ドキュメントに記載がない場合、表は推測せずダッシュを表示します。主張に条件が付く場合(ロードマップのみ、有料プラン、別サーバーが必要などの要件)は、その属性を表から外し、ツールのレビューで扱います。
+- 表に載っているのは、専用のPromptQuorumレビューがあるツールだけです。一部のアプリ(AI on Device、Chatty-mini、LocalAI: Offline AI Chat LLM)は、ディレクトリにカテゴリ固有の属性が記録されていないため、セルはダッシュです。最適なツールは重視する条件によって変わるため、この比較ではツールに順位を付けません。
+- ローカルにインストールしても処理がローカルとは限らない
+- **アプリとモデルは別々の選択です。** デスクトップ表の「モデルを自前で実行」列は、独自のエンジンを内蔵するアプリを示します。それ以外のアプリはOllamaや、利用者が指定するエンドポイントに接続します。Open WebUIのREADME(2026年12月23日に読み取り)には、Ollama経由でローカルモデルに接続できること、ローカルとクラウド両方のモデルにOpenAI互換APIを使えることが記載されています。
+- **クラウド事業者にも接続できるアプリがあります。** JanのREADME(2026年12月23日に読み取り)には、OpenAI経由のGPTモデル、Anthropic経由のClaudeモデル、Mistral、Groq、MiniMaxなどへの接続が記載され、利用者が望むときはすべてローカルで動作するとも記載されています。プロンプトの送信先は、選んだモデルによって決まります。
+- **検索、同期、埋め込みは別のスイッチです。** Web検索、クラウド同期フォルダ、ホスト型の埋め込みサービスは、チャットモデルがローカルで動いていても、テキストを端末の外へ送ることがあります。有効にする機能ごとに、ツールのレビューと提供元のプライバシーポリシーを読んでください。
+- **日本語の力はモデルで決まります。** アプリが日本語、韓国語、ドイツ語でどれだけ自然に答えるかは、アプリよりも読み込むモデルに大きく左右されるため、モデルカードを確認してください。PromptQuorumは、掲載ツールの回答品質をどの言語でも測定していません。
+- ダッシュは、PromptQuorumが読んだドキュメントにある記載の空白であり、否定的な結果ではありません。READMEやストアの掲載情報に書かれていなくても、その機能に対応しているツールはあるかもしれません。
+- ツールは急速に変化します。各ツールのレビューには対象としたバージョンを明記しており、このガイドはレビューが更新されるたびに更新されます。
+- ローカルチャットアプリは、すべてのデータを端末内に保持しますか?
+- 自動的にはそうなりません。ローカルチャットアプリがプロンプトを端末内に留めるのは、ローカルモデルを使い、クラウド機能を使わない場合に限られます。JanのREADME(2026年12月23日に読み取り)にはOpenAIやAnthropicなどクラウド事業者への接続が記載され、Open WebUIのREADME(2026年12月23日に読み取り)にはローカルとクラウド両方のモデルに使えるOpenAI互換APIが記載されています。どのモデルと、Web検索などのどの追加機能をそのツールが使うかを確認してください。
+- ローカルチャットアプリでChatGPTの代わりになりますか?
+- この比較が測るのは文書に記載された機能であり、回答の品質や速度ではないため、代わりになるかどうかは判断できません。品質は主に実行するモデルとお使いのハードウェアで決まります。頼る前に、ローカルモデルで小さな実作業を試してください。
+- チャットアプリとOllamaのようなモデル実行ツールの違いは何ですか?
+- チャットアプリは入力する画面です。Ollamaのようなモデル実行ツールはモデルを読み込み、他のプログラムに提供します。独自の実行機能を内蔵するチャットアプリもあり、デスクトップ表の「モデルを自前で実行」列で確認できます。それ以外はOllamaや別のエンドポイントに接続します。
+- [GitHubのJan README](https://github.com/janhq/jan) — クラウド連携とローカル動作に関する記述。2026年12月23日に読み取り。
+- [GitHubのOpen WebUI README](https://github.com/open-webui/open-webui) — OllamaおよびOpenAI互換APIへの接続。2026年12月23日に読み取り。
+- 本地AI聊天应用与助手对比:桌面、手机与自托管(2026)
+- 在你自己的硬件上运行语言模型的聊天应用并不是单一的产品类别:桌面应用、手机应用、自托管的网页界面、个人助手和角色扮演工具解决的是不同的问题,没有哪一份功能清单能公平地对它们做统一比较。本指南按类型逐一比较${CA_TOTAL}款免费和付费工具,所用对比表与各工具自己的PromptQuorum点评出自同一份数据生成,因此表格与点评不会相互矛盾。
+- 按类型对比${CA_TOTAL}款本地聊天应用与AI助手:桌面、手机、自托管网页、个人助手与角色扮演,涵盖MCP、Ollama和离线使用,依据各项目官方文档整理。
+- **PromptQuorum目录收录了${CA_TOTAL}款本地聊天应用与助手,分五种类型比较:桌面(${CA_DESKTOP}款)、手机(${CA_MOBILE}款)、网页与CLI(${CA_WEB_CLI}款)、个人助手(${CA_PERSONAL_ASSISTANTS}款)和角色扮演(${CA_ROLEPLAY}款)。**部分工具会出现在多种类型中。请先选类型,再阅读对比表和各工具的点评。
+- 本地聊天应用其实是五种不同类型的产品——桌面应用、手机应用、自托管网页界面、个人助手和角色扮演工具——因此PromptQuorum目录中的${CA_TOTAL}款工具按类型分别比较,所用表格与各工具自己的点评出自同一份工具数据生成。
+- 该表由每款工具的记录生成,并以其官方README或网站为依据;破折号表示“文档中未说明”,并不表示“没有”。手机应用主要依靠应用商店页面来说明,因此它们的单元格最为稀疏。
+- 桌面应用中,有${CATA['desktop-chat'].mcp}款在文档中说明支持MCP,${CATA['desktop-chat'].ollama}款说明支持Ollama;手机应用中,有${CATA['mobile-chat'].offline}款说明可完全离线使用;网页客户端中,有${CATA['web-chat'].dockerDeploy}款说明支持Docker部署。
+- 表中的每个工具名称都链接到它自己的PromptQuorum点评,安装步骤和局限都在那里介绍。
+- 每款工具的事实——价格、许可证、平台、硬件需求以及特定类别的属性——只在该工具的目录记录中存储一次。下方的对比表由这些记录生成,该工具自己的点评也取自同一条记录,因此两者不会给出不同的数值。
+- 特定类别的属性(例如MCP支持或离线使用)取自各项目的官方README或网站,并与其中的确切措辞比对。文档没有说明的地方,表格显示破折号而不是猜测;某项声明带有限定条件(仅在路线图中、付费方案,或需要单独的服务器等前提)时,该属性不放入表格,而在该工具的点评中介绍。
+- 只有拥有自己PromptQuorum点评的工具才会出现在表中。对于少数应用(AI on Device、Chatty-mini和LocalAI: Offline AI Chat LLM),目录中没有记录特定类别的属性,因此它们的单元格为破折号。这份对比不对工具排名,因为合适的工具取决于你的限制条件。
+- 先在下方选择一种工具类型,再横向阅读某一行。点击工具名称即可打开它完整的PromptQuorum点评。
+- **价格。** 在${DESK.count}款桌面应用中,${DESK.price.free}款免费,${DESK.price.freemium}款为免费增值(freemium),${DESK.price.paid}款付费。请查看各自的点评,了解付费方案增加了什么。
+- **覆盖范围。** 这一组有${CA_ROLEPLAY}款工具,而且若干角色扮演功能(例如角色卡)在不同项目中的描述方式各不相同,因此这些内容放在各工具的点评中介绍,而不放入表格。
+- **应用和模型是两个独立的选择。** 在桌面表中,“自带模型运行引擎”一列显示哪些应用自带引擎;其他应用则连接到Ollama或你自行指定的端点。Open WebUI的README(2026年12月23日阅读)说明可通过Ollama连接本地模型,并可用兼容OpenAI的API连接本地和云端模型。
+- **有些应用也能连接云服务商。** Jan的README(2026年12月23日阅读)列出了通过OpenAI连接GPT模型、通过Anthropic连接Claude模型,以及连接Mistral、Groq、MiniMax等,并说明在你希望时一切都在本地运行。提示词发往何处,取决于你选择的模型。
+- **搜索、同步和嵌入是各自独立的开关。** 即使聊天模型在本地运行,网页搜索、云同步文件夹和托管的嵌入服务也可能把文本发送到设备之外。请针对每个开启的功能,阅读该工具的点评和开发者的隐私政策。
+- **语言能力来自模型。** 应用用日语、韩语或德语回答得好不好,很大程度上取决于你加载的模型而非应用本身,请查看模型卡。PromptQuorum没有在任何语言中测量所列工具的回答质量。
+- 破折号是PromptQuorum读取的文档中的空白,不是否定性结论。有些工具可能支持某项功能,只是其README或应用商店页面没有提及。
+- 手机应用变化频繁,主要依靠应用商店页面来说明,因此安装前请查看当前的商店页面和该工具的点评。
+- 工具更新很快。每款工具的点评都注明了所涵盖的版本,点评更新时本指南也会随之更新。
+- 它表示该项目自己的文档没有说明这一属性,并不表示该功能缺失;请查看该工具的点评或其代码仓库。
+- 每年更新两次,并且每当所列工具之一的点评更新时也会更新,因为该表与这些点评出自同一份数据生成。
+- 不会自动如此。只有在使用本地模型且不使用任何云功能时,本地聊天应用才会把提示词留在设备上。Jan的README(2026年12月23日阅读)列出了与OpenAI、Anthropic等云服务商的连接,Open WebUI的README(2026年12月23日阅读)说明可用兼容OpenAI的API连接本地和云端模型。请确认工具使用的是哪个模型,以及网页搜索等哪些附加功能。
+- 这份对比衡量的是文档中记载的功能,而不是回答质量或速度,因此无法回答这个问题。质量主要取决于你运行的模型和你的硬件。在依赖它之前,请先用本地模型试做一个小型的真实任务。
+- 聊天应用是你输入文字的界面。Ollama这类模型运行器负责加载模型,并把它提供给其他程序。有些聊天应用自带运行器,桌面表中的“自带模型运行引擎”一列即显示这一点;其他应用则连接到Ollama或别的端点。
+- 每款工具的官方README、网站或应用商店页面,列在该工具的PromptQuorum点评中(可从对比表链接进入)。
+- [GitHub上的Jan README](https://github.com/janhq/jan) — 关于云集成和本地运行的说明,2026年12月23日阅读。
+- [GitHub上的Open WebUI README](https://github.com/open-webui/open-webui) — 关于连接Ollama和兼容OpenAI的API,2026年12月23日阅读。
+- Apps de chat locais e assistentes de IA: comparação 2026
+- Compare ${CA_TOTAL} apps de chat locais e assistentes de IA por tipo: desktop, celular, web self-hosted, assistentes e roleplay. MCP, Ollama e uso offline.
+- **O diretório da PromptQuorum reúne ${CA_TOTAL} apps de chat e assistentes locais, em cinco tipos: desktop (${CA_DESKTOP}), celular (${CA_MOBILE}), web e CLI (${CA_WEB_CLI}), assistentes pessoais (${CA_PERSONAL_ASSISTANTS}) e roleplay (${CA_ROLEPLAY}).** Algumas ferramentas aparecem em vários tipos.
+- Como a PromptQuorum compara
+- Instalado localmente não é o mesmo que processado localmente
+- A tabela é gerada a partir do registro de cada ferramenta e baseada no README ou no site oficial; um traço significa "não informado na documentação", nunca "não". Os apps de celular são documentados principalmente por páginas de loja, então suas células são as mais esparsas.
+- Entre os apps de desktop, ${CATA['desktop-chat'].mcp} documentam suporte a MCP e ${CATA['desktop-chat'].ollama} ao Ollama; entre os apps de celular, ${CATA['mobile-chat'].offline} documentam uso totalmente offline; entre os clientes web, ${CATA['web-chat'].dockerDeploy} documentam implantação com Do
+- Como a PromptQuorum compara
+- Os atributos específicos da categoria (por exemplo, suporte a MCP ou uso offline) foram retirados do README ou do site oficial de cada projeto e comparados com a redação exata ali presente. Onde a documentação é omissa, a tabela mostra um traço em vez de adivinhar; onde uma afirmação vem com ressalv
+- Apenas ferramentas com análise própria na PromptQuorum estão na tabela. Para alguns apps (AI on Device, Chatty-mini e LocalAI: Offline AI Chat LLM), o diretório não registrou atributos específicos da categoria, então suas células são traços. A comparação não classifica as ferramentas em ranking, por
+- Instalado localmente não é o mesmo que processado localmente
+- **O app e o modelo são escolhas separadas.** Na tabela de desktop, a coluna "Executa os modelos por conta própria" mostra quais apps trazem o próprio motor; os outros se conectam ao Ollama ou a um endpoint que você informa. O README do Open WebUI (lido em 23 de dezembro de 2026) descreve a conexão d
+- **Alguns apps também podem alcançar provedores na nuvem.** O README do Jan (lido em 23 de dezembro de 2026) menciona conexões com modelos GPT via OpenAI, com modelos Claude via Anthropic, com Mistral, Groq, MiniMax e outros, e afirma que tudo roda localmente quando você quiser. Para onde vai um prom
+- **Busca, sincronização e embeddings são chaves separadas.** Busca na web, pastas sincronizadas na nuvem e serviços de embeddings hospedados podem enviar texto para fora do dispositivo mesmo quando o modelo de chat roda localmente. Leia a análise da ferramenta e a política de privacidade do fabricant
+- **A capacidade em cada idioma vem do modelo.** A qualidade das respostas em japonês, coreano ou alemão depende em grande parte do modelo que você carrega, então consulte o cartão do modelo. A PromptQuorum não mediu a qualidade das respostas das ferramentas listadas em nenhum idioma.
+- Os traços são lacunas na documentação que a PromptQuorum leu, não constatações negativas. Algumas ferramentas podem oferecer um recurso que seu README ou página de loja não menciona.
+- As ferramentas mudam rápido. A análise de cada ferramenta informa a versão que ela cobre, e este guia é atualizado quando uma análise é atualizada.
+- Um app de chat local mantém todos os meus dados no dispositivo?
+- Não automaticamente. Um app de chat local mantém os prompts no dispositivo apenas se usar um modelo local e nenhum recurso na nuvem. O README do Jan (lido em 23 de dezembro de 2026) menciona conexões com provedores na nuvem como OpenAI e Anthropic, e o README do Open WebUI (lido em 23 de dezembro de
+- Um app de chat local pode substituir o ChatGPT?
+- Esta comparação mede recursos documentados, não a qualidade nem a velocidade das respostas, então não consegue dizer isso. A qualidade depende principalmente do modelo que você executa e do seu hardware. Teste uma tarefa real pequena com um modelo local antes de depender dele.
+- Qual é a diferença entre um app de chat e um executor de modelos como o Ollama?
+- Um app de chat é a interface em que você digita. Um executor de modelos como o Ollama carrega o modelo e o disponibiliza para outros programas. Alguns apps de chat trazem o próprio executor, como mostra a coluna "Executa os modelos por conta própria" da tabela de desktop; outros se conectam ao Ollam
+- [README do Jan no GitHub](https://github.com/janhq/jan) — afirmações sobre integração com a nuvem e execução local, lido em 23 de dezembro de 2026.
+- [README do Open WebUI no GitHub](https://github.com/open-webui/open-webui) — conexões com Ollama e APIs compatíveis com OpenAI, lido em 23 de dezembro de 2026.
+- قارن ${CA_TOTAL} تطبيق دردشة محليًا ومساعدًا حسب النوع: سطح المكتب والجوال والويب المستضاف ذاتيًا والمساعدات ولعب الأدوار، مع MCP وOllama ودون اتصال.
+- **يضم دليل PromptQuorum ${CA_TOTAL} تطبيق دردشة ومساعدًا محليًا، تُقارَن في خمسة أنواع: سطح المكتب (${CA_DESKTOP})، والجوال (${CA_MOBILE})، والويب وسطر الأوامر (${CA_WEB_CLI})، والمساعدات الشخصية (${CA_PERSONAL_ASSISTANTS})، ولعب الأدوار (${CA_ROLEPLAY}).** تظهر بعض الأدوات في أكثر من نوع. اختر النو
+- التثبيت محليًا لا يعني المعالجة محليًا
+- يُولَّد الجدول من سجل كل أداة ويستند إلى ملف README أو الموقع الرسمي لها؛ والشرطة تعني «غير مذكور في الوثائق»، ولا تعني «لا» أبدًا. وتوثَّق تطبيقات الهاتف في الغالب عبر صفحاتها في المتاجر، لذا فخلاياها هي الأقل امتلاءً.
+- من بين تطبيقات سطح المكتب، توثّق ${CATA['desktop-chat'].mcp} دعم MCP وتوثّق ${CATA['desktop-chat'].ollama} دعم Ollama؛ ومن بين تطبيقات الهاتف توثّق ${CATA['mobile-chat'].offline} العمل دون اتصال بالكامل؛ ومن بين عملاء الويب توثّق ${CATA['web-chat'].dockerDeploy} النشر عبر Docker.
+- أُخذت السمات الخاصة بالفئة (مثل دعم MCP أو العمل دون اتصال) من ملف README الرسمي لكل مشروع أو موقعه، وقورنت بالصياغة الدقيقة هناك. وحيث تصمت الوثائق يعرض الجدول شرطة بدل التخمين؛ وحيث يكون الادعاء مقيّدًا (خارطة طريق فقط، أو خطة مدفوعة، أو شرط مثل خادم منفصل) تُستبعد السمة من الجدول وتُعالَج في مراج
+- لا يظهر في الجدول إلا الأدوات التي لها مراجعة خاصة في PromptQuorum. وبالنسبة إلى بعض التطبيقات (AI on Device وChatty-mini وLocalAI: Offline AI Chat LLM) لم يسجّل الدليل سمات خاصة بالفئة، لذا فخلاياها شرطات. ولا تصنّف المقارنة الأدوات، لأن الأداة المناسبة تعتمد على القيد الذي يهمك.
+- التثبيت محليًا لا يعني المعالجة محليًا
+- **التطبيق والنموذج خياران منفصلان.** في جدول سطح المكتب يبيّن عمود «يشغّل النماذج بنفسه» أيّ التطبيقات تأتي بمحركها الخاص؛ أما الباقي فيتصل بـ Ollama أو بنقطة نهاية تحددها أنت. ويصف ملف README الخاص بـ Open WebUI (قُرئ في 23 ديسمبر 2026) الاتصال بالنماذج المحلية عبر Ollama واستخدام واجهات برمجة متوا
+- **بعض التطبيقات يستطيع الوصول إلى مزوّدي السحابة أيضًا.** يذكر ملف README الخاص بـ Jan (قُرئ في 23 ديسمبر 2026) اتصالات بنماذج GPT عبر OpenAI وبنماذج Claude عبر Anthropic وبـ Mistral وGroq وMiniMax وغيرها، ويذكر أن كل شيء يعمل محليًا حين ترغب في ذلك. ووجهة الطلب تتوقف على النموذج الذي تختاره.
+- **البحث والمزامنة والتضمينات مفاتيح منفصلة.** قد يرسل البحث على الويب والمجلدات المتزامنة سحابيًا وخدمات التضمين المستضافة نصًا خارج الجهاز حتى حين يعمل نموذج الدردشة محليًا. اقرأ مراجعة الأداة وسياسة الخصوصية لدى الجهة المطوِّرة لكل ميزة تفعّلها.
+- **القدرة اللغوية تأتي من النموذج.** تتوقف جودة إجابات التطبيق باليابانية أو الكورية أو الألمانية إلى حد كبير على النموذج الذي تحمّله، فراجع بطاقة النموذج. ولم تقس PromptQuorum جودة الإجابات للأدوات المدرجة بأي لغة.
+- الشرطات فجوات في الوثائق التي قرأتها PromptQuorum، لا نتائج سلبية. فقد تدعم بعض الأدوات ميزة لا يذكرها ملف README الخاص بها أو صفحتها في المتجر.
+- تتغير الأدوات بسرعة. وتذكر مراجعة كل أداة الإصدار الذي تغطيه، ويُحدَّث هذا الدليل عند تحديث أي مراجعة.
+- هل يُبقي تطبيق الدردشة المحلي كل بياناتي على جهازي؟
+- ليس تلقائيًا. يُبقي تطبيق الدردشة المحلي الطلبات على الجهاز فقط إذا استخدم نموذجًا محليًا ولم يستخدم أي ميزة سحابية. يذكر ملف README الخاص بـ Jan (قُرئ في 23 ديسمبر 2026) اتصالات بمزوّدي سحابة مثل OpenAI وAnthropic، ويصف ملف README الخاص بـ Open WebUI (قُرئ في 23 ديسمبر 2026) واجهات برمجة متوافقة مع
+- هل يمكن لتطبيق دردشة محلي أن يحل محل ChatGPT؟
+- تقيس هذه المقارنة ميزات موثَّقة لا جودة الإجابات ولا سرعتها، لذا لا تستطيع الإجابة عن ذلك. وتتوقف الجودة أساسًا على النموذج الذي تشغّله وعلى عتادك. جرّب مهمة حقيقية صغيرة بنموذج محلي قبل أن تعتمد عليه.
+- ما الفرق بين تطبيق دردشة ومشغّل نماذج مثل Ollama؟
+- تطبيق الدردشة هو الواجهة التي تكتب فيها. أما مشغّل النماذج مثل Ollama فيحمّل النموذج ويتيحه لبرامج أخرى. وبعض تطبيقات الدردشة تأتي بمشغّلها الخاص، وهذا ما يبيّنه عمود «يشغّل النماذج بنفسه» في جدول سطح المكتب؛ وبعضها الآخر يتصل بـ Ollama أو بنقطة نهاية أخرى.
+- [ملف README الخاص بـ Jan على GitHub](https://github.com/janhq/jan) — عبارات عن التكامل السحابي والتشغيل المحلي، قُرئ في 23 ديسمبر 2026.
+- [ملف README الخاص بـ Open WebUI على GitHub](https://github.com/open-webui/open-webui) — الاتصال بـ Ollama وواجهات برمجة متوافقة مع OpenAI، قُرئ في 23 ديسمبر 2026.
+- 로컬 AI 채팅 앱·어시스턴트 종류별 비교 2026
+- 로컬 채팅 앱과 AI 어시스턴트 ${CA_TOTAL}개를 종류별로 비교합니다. 데스크톱, 모바일, 셀프 호스팅 웹, 롤플레이와 MCP, Ollama, 오프라인 사용을 공식 문서 기준으로 정리했습니다.
+- **PromptQuorum 디렉터리에는 로컬 채팅 앱과 어시스턴트 ${CA_TOTAL}개가 있으며, 데스크톱(${CA_DESKTOP}개), 모바일(${CA_MOBILE}개), 웹·CLI(${CA_WEB_CLI}개), 개인 어시스턴트(${CA_PERSONAL_ASSISTANTS}개), 롤플레이(${CA_ROLEPLAY}개)의 다섯 종류로 비교합니다.** 여러 종류에 나오는 도구도 있습니다. 먼저 종류를 고른 뒤 비교표와 각 도구의 리뷰를 읽으십시오.
+- 로컬에 설치했다고 로컬에서 처리되는 것은 아닙니다
+- 표는 각 도구의 레코드로 생성하고 공식 README나 사이트를 바탕으로 하며, 대시는 "문서에 명시되어 있지 않음"을 뜻하고 "아니오"를 뜻하지 않습니다. 휴대폰 앱은 대부분 스토어 설명으로만 문서화되어 있어 해당 칸이 가장 듬성듬성합니다.
+- 데스크톱 앱 중 ${CATA['desktop-chat'].mcp}개가 MCP 지원을, ${CATA['desktop-chat'].ollama}개가 Ollama 지원을 문서에 명시하고, 휴대폰 앱 중 ${CATA['mobile-chat'].offline}개가 완전한 오프라인 사용을, 웹 클라이언트 중 ${CATA['web-chat'].dockerDeploy}개가 Docker 배포를 명시합니다.
+- 종류별 속성(예: MCP 지원이나 오프라인 사용)은 각 프로젝트의 공식 README나 웹사이트에서 가져와 그곳의 정확한 표현과 비교했습니다. 문서에 언급이 없는 경우 표는 추측하지 않고 대시로 표시하며, 조건이 붙은 주장(로드맵에만 있는 경우, 유료 등급, 별도 서버 같은 요구 사항)은 표에서 해당 속성을 제외하고 도구의 리뷰에서 다룹니다.
+- 자체 PromptQuorum 리뷰가 있는 도구만 표에 포함됩니다. 일부 앱(AI on Device, Chatty-mini, LocalAI: Offline AI Chat LLM)은 디렉터리에 종류별 속성이 기록되어 있지 않아 해당 칸이 대시입니다. 어떤 도구가 맞는지는 사용자의 조건에 달려 있으므로, 이 비교는 도구의 순위를 매기지 않습니다.
+- 로컬에 설치했다고 로컬에서 처리되는 것은 아닙니다
+- **앱과 모델은 별개의 선택입니다.** 데스크톱 표의 "모델을 자체 실행" 열은 자체 엔진을 내장한 앱을 보여 주며, 나머지 앱은 Ollama나 사용자가 지정하는 엔드포인트에 연결합니다. Open WebUI README(2026년 12월 23일에 읽은 내용)는 Ollama를 통한 로컬 모델 연결과, 로컬 및 클라우드 모델에 OpenAI 호환 API를 사용하는 방법을 설명합니다.
+- **클라우드 제공업체에 연결할 수 있는 앱도 있습니다.** Jan README(2026년 12월 23일에 읽은 내용)에는 OpenAI를 통한 GPT 모델, Anthropic을 통한 Claude 모델, Mistral, Groq, MiniMax 등과의 연결이 나열되어 있으며, 사용자가 원할 때는 모든 것이 로컬에서 실행된다고 적혀 있습니다. 프롬프트가 어디로 가는지는 선택한 모델에 따라 달라집니다.
+- **검색, 동기화, 임베딩은 별도의 스위치입니다.** 채팅 모델이 로컬에서 실행되더라도 웹 검색, 클라우드 동기화 폴더, 호스팅 임베딩 서비스는 텍스트를 기기 밖으로 보낼 수 있습니다. 켜는 기능마다 해당 도구의 리뷰와 제작사의 개인정보 처리방침을 읽으십시오.
+- **언어 능력은 모델에서 나옵니다.** 앱이 일본어, 한국어, 독일어로 얼마나 잘 답하는지는 앱보다 불러오는 모델에 크게 좌우되므로 모델 카드를 확인하십시오. PromptQuorum은 나열된 도구의 답변 품질을 어떤 언어로도 측정하지 않았습니다.
+- 대시는 PromptQuorum이 읽은 문서의 공백이지 부정적인 결과가 아닙니다. 일부 도구는 README나 스토어 설명에 언급되지 않은 기능을 지원할 수도 있습니다.
+- 도구는 빠르게 바뀝니다. 각 도구의 리뷰에는 다루는 버전이 명시되어 있으며, 이 가이드는 리뷰가 갱신될 때 함께 갱신됩니다.
+- 로컬 채팅 앱은 모든 데이터를 내 기기에만 보관합니까?
+- 자동으로 그렇지는 않습니다. 로컬 채팅 앱은 로컬 모델을 쓰고 클라우드 기능을 쓰지 않을 때에 한해 프롬프트를 기기 안에 둡니다. Jan README(2026년 12월 23일에 읽은 내용)에는 OpenAI, Anthropic 같은 클라우드 제공업체와의 연결이 나열되어 있고, Open WebUI README(2026년 12월 23일에 읽은 내용)에는 로컬 및 클라우드 모델에 쓸 수 있는 OpenAI 호환 API가 설명되어 있습니다. 도구가 어떤 모델과 어떤 추가 기능(예: 웹 검색)을 쓰는지 확인하십시오.
+- 로컬 채팅 앱이 ChatGPT를 대체할 수 있습니까?
+- 이 비교가 측정하는 것은 문서화된 기능이지 답변 품질이나 속도가 아니므로 대체 가능 여부는 알 수 없습니다. 품질은 주로 실행하는 모델과 하드웨어에 달려 있습니다. 의존하기 전에 로컬 모델로 작은 실제 작업을 먼저 시험해 보십시오.
+- 채팅 앱과 Ollama 같은 모델 실행기는 무엇이 다릅니까?
+- 채팅 앱은 사용자가 입력하는 화면입니다. Ollama 같은 모델 실행기는 모델을 불러와 다른 프로그램에 제공합니다. 자체 실행기를 내장한 채팅 앱도 있으며 데스크톱 표의 "모델을 자체 실행" 열에서 확인할 수 있고, 나머지는 Ollama나 다른 엔드포인트에 연결합니다.
+- [GitHub의 Jan README](https://github.com/janhq/jan) — 클라우드 연동과 로컬 실행에 관한 설명, 2026년 12월 23일에 읽은 내용.
+- [GitHub의 Open WebUI README](https://github.com/open-webui/open-webui) — Ollama 및 OpenAI 호환 API 연결, 2026년 12월 23일에 읽은 내용.
+
+## 2026-12-23 (vs origin/main)
+- Local AI Chat Apps & Assistants Compared (2026 Guide)
+- Compare ${CA_TOTAL} local chat apps and assistants by kind: desktop, mobile, self-hosted web, assistants, roleplay. MCP, Ollama, offline use from official docs.
+- **PromptQuorum's directory lists ${CA_TOTAL} local chat apps and assistants, compared in five kinds: desktop (${CA_DESKTOP}), mobile (${CA_MOBILE}), web and CLI (${CA_WEB_CLI}), personal assistants (${CA_PERSONAL_ASSISTANTS}) and roleplay (${CA_ROLEPLAY}).** Some tools appear in several kinds. Pick 
+- It depends on where you want to chat, so compare within one kind at a time. Pick by your main constraint — device, offline use, MCP, Ollama or file chat — and use the table below.
+- Desktop chat apps: ${SEG['desktop-chat']} tools, compared on own engine, Ollama, MCP, file chat and voice.
+- How PromptQuorum Compared
+- Installed Locally Is Not the Same as Processed Locally
+- ${CA_TOTAL} tools, five kinds: desktop chat apps (${CA_DESKTOP}), mobile chat apps (${CA_MOBILE}), web and CLI chat clients (${CA_WEB_CLI}), personal assistants (${CA_PERSONAL_ASSISTANTS}) and roleplay and companion apps (${CA_ROLEPLAY}).
+- The table is generated from each tool\'s record and based on its official README or site; a dash means "not stated in the documentation", never "no". Phone apps are documented mostly by store listings, so their cells are the sparsest.
+- Among the desktop apps, ${CATA['desktop-chat'].mcp} document MCP support and ${CATA['desktop-chat'].ollama} document Ollama; among the phone apps, ${CATA['mobile-chat'].offline} document fully offline use; among the web clients, ${CATA['web-chat'].dockerDeploy} document Docker deployment.
+- How PromptQuorum Compared
+- Category-specific attributes (for example MCP support or offline use) were taken from each project\'s official README or website and compared with the exact wording there. Where the documentation is silent, the table shows a dash rather than guessing; where a claim is qualified (roadmap only, a paid
+- Only tools with their own PromptQuorum review are in the table. For a few apps (AI on Device, Chatty-mini and LocalAI: Offline AI Chat LLM) the directory has recorded no category-specific attributes, so their cells are dashes. The comparison does not rank the tools, because the right one depends on 
+- Installed Locally Is Not the Same as Processed Locally
+- **The app and the model are separate choices.** In the desktop table, the "Runs models itself" column shows which apps ship their own engine; the others connect to Ollama or to an endpoint you supply. The Open WebUI README (read on 23 December 2026) describes connecting local models through Ollama a
+- **Some apps can also reach cloud providers.** The Jan README (read on 23 December 2026) lists connections to GPT models through OpenAI, Claude models through Anthropic, Mistral, Groq, MiniMax and others, and states that everything runs locally when you want it to. Where a prompt goes depends on the 
+- **Search, sync and embeddings are separate switches.** Web search, cloud-synced folders and hosted embedding services can send text off the device even when the chat model runs locally. Read the tool's review and the maker's privacy policy for each feature you turn on.
+- **Language ability comes from the model.** How well an app answers in Japanese, Korean or German depends largely on the model you load, so read the model card. PromptQuorum has not measured answer quality in any language for the listed tools.
+- Dashes are gaps in the documentation PromptQuorum read, not negative findings. Some tools may support a feature their README or store listing does not mention.
+- Tools change quickly. Each tool\'s review states the version it covers, and this guide is refreshed when a review is.
+- Does a local chat app keep all my data on my device?
+- Not automatically. A local chat app keeps prompts on the device only while it uses a local model and no cloud feature. The Jan README (read on 23 December 2026) lists connections to cloud providers such as OpenAI and Anthropic, and the Open WebUI README (read on 23 December 2026) describes OpenAI-co
+- Can a local chat app replace ChatGPT?
+- This comparison measures documented features, not answer quality or speed, so it cannot say. Quality depends mainly on the model you run and on your hardware. Try a small real task with a local model before you rely on it.
+- What is the difference between a chat app and a model runner like Ollama?
+- A chat app is the interface you type into. A model runner such as Ollama loads the model and serves it to other programs. Some chat apps include their own runner, which the Runs models itself column shows in the desktop table, and others connect to Ollama or another endpoint.
+- [Jan README on GitHub](https://github.com/janhq/jan) — cloud integration and local-run statements, read on 23 December 2026.
+- [Open WebUI README on GitHub](https://github.com/open-webui/open-webui) — Ollama and OpenAI-compatible API connections, read on 23 December 2026.
+- Chat-Apps, die Sprachmodelle auf der eigenen Hardware ausführen, sind keine einheitliche Produktkategorie: Eine Desktop-App, eine Smartphone-App, eine selbst gehostete Weboberfläche, ein persönlicher Assistent und ein Rollenspiel-Tool lösen unterschiedliche Probleme, und keine einzelne Funktionslist
+- ${CA_TOTAL} lokale Chat-Apps und KI-Assistenten nach Art verglichen: Desktop, Handy, Self-Hosted-Web, Assistenten, Rollenspiel. MCP, Ollama, Offline laut Doku.
+- chatgpt alternative lokal
+- **Das PromptQuorum-Verzeichnis führt ${CA_TOTAL} lokale Chat-Apps und Assistenten, verglichen in fünf Arten: Desktop (${CA_DESKTOP}), Mobil (${CA_MOBILE}), Web und CLI (${CA_WEB_CLI}), persönliche Assistenten (${CA_PERSONAL_ASSISTANTS}) und Rollenspiel (${CA_ROLEPLAY}).** Manche Tools erscheinen in 
+- Das hängt davon ab, wo Sie chatten möchten – vergleichen Sie daher jeweils innerhalb einer Art. Wählen Sie nach Ihrer wichtigsten Einschränkung – Gerät, Offline-Betrieb, MCP, Ollama oder Datei-Chat – und nutzen Sie die Tabelle unten.
+- Desktop-Chat-Apps: ${SEG['desktop-chat']} Tools, verglichen bei eigener Engine, Ollama, MCP, Datei-Chat und Sprache.
+- So hat PromptQuorum verglichen
+- Lokal installiert heißt nicht lokal verarbeitet
+- Lokale Chat-Apps sind fünf verschiedene Arten von Produkten – Desktop-Apps, Smartphone-Apps, selbst gehostete Weboberflächen, persönliche Assistenten und Rollenspiel-Tools –, weshalb die ${CA_TOTAL} Tools im PromptQuorum-Verzeichnis jeweils innerhalb ihrer Art verglichen werden, anhand einer Tabelle
+- ${CA_TOTAL} Tools, fünf Arten: Desktop-Chat-Apps (${CA_DESKTOP}), mobile Chat-Apps (${CA_MOBILE}), Web- und CLI-Chat-Clients (${CA_WEB_CLI}), persönliche Assistenten (${CA_PERSONAL_ASSISTANTS}) sowie Rollenspiel- und Companion-Apps (${CA_ROLEPLAY}).
+- Unter den Desktop-Apps dokumentieren ${CATA['desktop-chat'].mcp} MCP-Unterstützung und ${CATA['desktop-chat'].ollama} Ollama; unter den Smartphone-Apps dokumentieren ${CATA['mobile-chat'].offline} die vollständige Offline-Nutzung; unter den Web-Clients dokumentieren ${CATA['web-chat'].dockerDeploy} 
+- Jeder Tool-Name in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in dem Installationsschritte und Grenzen behandelt werden.
+- So hat PromptQuorum verglichen
+- Die Fakten jedes Tools – Preis, Lizenz, Plattformen, Hardwarebedarf und kategoriespezifische Merkmale – werden einmal im Verzeichnis-Datensatz dieses Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Datensätzen erzeugt, und die Rezension des jeweiligen Tools stützt sich auf denselben D
+- Kategoriespezifische Merkmale (zum Beispiel MCP-Unterstützung oder Offline-Nutzung) wurden der offiziellen README oder Website jedes Projekts entnommen und mit dem dortigen Wortlaut abgeglichen. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt einer Vermutung; wo eine Aussage eing
+- In der Tabelle stehen nur Tools mit eigener PromptQuorum-Rezension. Bei einigen Apps (AI on Device, Chatty-mini und LocalAI: Offline AI Chat LLM) hat das Verzeichnis keine kategoriespezifischen Merkmale erfasst, daher bestehen ihre Zellen aus Strichen. Der Vergleich erstellt keine Rangliste der Tool
+- Wählen Sie unten eine Art von Tool und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Tool-Namen, um die vollständige PromptQuorum-Rezension zu öffnen.
+- **Preis.** Von den ${DESK.count} Desktop-Apps sind ${DESK.price.free} kostenlos, ${DESK.price.freemium} Freemium und ${DESK.price.paid} kostenpflichtig. Was die kostenpflichtige Stufe jeweils bietet, steht in der jeweiligen Rezension.
+- **Abdeckung.** In dieser Gruppe sind ${CA_ROLEPLAY} Tools, und mehrere Rollenspiel-Funktionen (etwa Charakterkarten) werden von Projekt zu Projekt unterschiedlich beschrieben; sie werden daher in der Rezension des jeweiligen Tools behandelt und nicht in der Tabelle.
+- Lokal installiert heißt nicht lokal verarbeitet
+- **App und Modell sind getrennte Entscheidungen.** In der Desktop-Tabelle zeigt die Spalte „Führt Modelle selbst aus“, welche Apps eine eigene Engine mitbringen; andere verbinden sich mit Ollama oder einem Endpunkt, den Sie angeben. Die README von Open WebUI (gelesen am 23. Dezember 2026) beschreibt 
+- **Manche Apps erreichen auch Cloud-Anbieter.** Die Jan-README (gelesen am 23. Dezember 2026) nennt Verbindungen zu GPT-Modellen über OpenAI, zu Claude-Modellen über Anthropic sowie zu Mistral, Groq, MiniMax und weiteren und gibt an, dass alles lokal läuft, wenn Sie das wollen. Wohin ein Prompt geht,
+- **Suche, Synchronisierung und Embeddings sind eigene Schalter.** Websuche, Cloud-synchronisierte Ordner und gehostete Embedding-Dienste können Text auch dann vom Gerät senden, wenn das Chatmodell lokal läuft. Lesen Sie für jede aktivierte Funktion die Rezension des Tools und die Datenschutzerklärung
+- **Die Sprachfähigkeit kommt vom Modell.** Wie gut eine App auf Japanisch, Koreanisch oder Deutsch antwortet, hängt weitgehend vom geladenen Modell ab; lesen Sie deshalb die Modellkarte. PromptQuorum hat die Antwortqualität der aufgeführten Tools in keiner Sprache gemessen.
+- Striche sind Lücken in der von PromptQuorum gelesenen Dokumentation, keine negativen Befunde. Manche Tools unterstützen möglicherweise eine Funktion, die ihre README oder ihr Store-Eintrag nicht erwähnt.
+- Smartphone-Apps ändern sich häufig und werden hauptsächlich durch ihre Store-Einträge beschrieben; prüfen Sie daher vor der Installation den aktuellen Eintrag und die Rezension des Tools.
+- Tools ändern sich schnell. Die Rezension jedes Tools nennt die Version, auf die sie sich bezieht, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.
+- Er bedeutet, dass die eigene Dokumentation des Projekts dieses Merkmal nicht angibt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Tools oder dessen Repository.
+- Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Tools aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.
+- Behält eine lokale Chat-App alle meine Daten auf dem Gerät?
+- Nicht automatisch. Eine lokale Chat-App behält Prompts nur dann auf dem Gerät, wenn sie ein lokales Modell nutzt und keine Cloud-Funktion aktiv ist. Die Jan-README (gelesen am 23. Dezember 2026) nennt Verbindungen zu Cloud-Anbietern wie OpenAI und Anthropic, und die Open-WebUI-README (gelesen am 23.
+- Kann eine lokale Chat-App ChatGPT ersetzen?
+- Dieser Vergleich misst dokumentierte Funktionen, nicht Antwortqualität oder Geschwindigkeit, und kann das deshalb nicht beantworten. Die Qualität hängt vor allem vom ausgeführten Modell und Ihrer Hardware ab. Probieren Sie eine kleine echte Aufgabe mit einem lokalen Modell aus, bevor Sie sich darauf
+- Was ist der Unterschied zwischen einer Chat-App und einem Modell-Runner wie Ollama?
+- Eine Chat-App ist die Oberfläche, in die Sie tippen. Ein Modell-Runner wie Ollama lädt das Modell und stellt es anderen Programmen bereit. Manche Chat-Apps bringen einen eigenen Runner mit, was die Spalte „Führt Modelle selbst aus“ in der Desktop-Tabelle zeigt; andere verbinden sich mit Ollama oder 
+- Die offizielle README, Website oder der Store-Eintrag jedes Tools, aufgeführt in der PromptQuorum-Rezension des jeweiligen Tools (verlinkt aus der Vergleichstabelle).
+- [Jan-README auf GitHub](https://github.com/janhq/jan) – Aussagen zur Cloud-Anbindung und zum lokalen Betrieb, gelesen am 23. Dezember 2026.
+- [Open-WebUI-README auf GitHub](https://github.com/open-webui/open-webui) – Anbindung über Ollama und OpenAI-kompatible APIs, gelesen am 23. Dezember 2026.
+- Chat IA local et assistants : comparatif par type 2026
+- Comparez ${CA_TOTAL} applications de chat IA locales et assistants par type : bureau, mobile, web auto-hébergé, assistants, jeu de rôle. MCP, Ollama, hors ligne.
+- **Le répertoire PromptQuorum recense ${CA_TOTAL} applications de chat locales et assistants, en cinq types : bureau (${CA_DESKTOP}), mobile (${CA_MOBILE}), web et CLI (${CA_WEB_CLI}), assistants personnels (${CA_PERSONAL_ASSISTANTS}) et jeu de rôle (${CA_ROLEPLAY}).** Certains outils figurent dans p
+- Cela dépend de l\'endroit où vous voulez discuter : comparez donc un seul type à la fois. Choisissez selon votre contrainte principale — appareil, usage hors ligne, MCP, Ollama ou chat avec fichiers — et appuyez-vous sur le tableau ci-dessous.
+- Applications de chat de bureau : ${SEG['desktop-chat']} outils comparés (moteur propre, Ollama, MCP, fichiers, voix).
+- Méthode de comparaison de PromptQuorum
+- Installé en local ne veut pas dire traité en local
+- ${CA_TOTAL} outils, cinq types : applications de chat de bureau (${CA_DESKTOP}), applications de chat mobiles (${CA_MOBILE}), clients de chat web et en ligne de commande (${CA_WEB_CLI}), assistants personnels (${CA_PERSONAL_ASSISTANTS}) et applications de jeu de rôle et de compagnie (${CA_ROLEPLAY})
+- Le tableau est généré à partir de la fiche de chaque outil, établie d\'après son README ou son site officiel ; un tiret signifie « non mentionné dans la documentation », jamais « non ». Les applications pour téléphone sont surtout documentées par leurs pages de boutique, leurs cellules sont donc les
+- Parmi les applications de bureau, ${CATA['desktop-chat'].mcp} documentent la prise en charge de MCP et ${CATA['desktop-chat'].ollama} celle d'Ollama ; parmi les applications pour téléphone, ${CATA['mobile-chat'].offline} documentent un usage entièrement hors ligne ; parmi les clients web, ${CATA['we
+- Méthode de comparaison de PromptQuorum
+- Les attributs propres à la catégorie (par exemple la prise en charge de MCP ou l\'usage hors ligne) ont été relevés dans le README ou le site officiel de chaque projet et comparés à la formulation exacte qui s\'y trouve. Lorsque la documentation reste muette, le tableau affiche un tiret plutôt que d
+- Seuls les outils disposant de leur propre avis PromptQuorum figurent dans le tableau. Pour quelques applications (AI on Device, Chatty-mini et LocalAI: Offline AI Chat LLM), le répertoire n\'a enregistré aucun attribut propre à la catégorie : leurs cellules sont donc des tirets. La comparaison ne cl
+- Installé en local ne veut pas dire traité en local
+- **L'application et le modèle sont deux choix distincts.** Dans le tableau de bureau, la colonne « Exécute les modèles lui-même » indique quelles applications embarquent leur propre moteur ; les autres se connectent à Ollama ou à un point d'accès que vous fournissez. Le README d'Open WebUI (lu le 23 
+- **Certaines applications peuvent aussi joindre des fournisseurs cloud.** Le README de Jan (lu le 23 décembre 2026) mentionne des connexions aux modèles GPT via OpenAI, aux modèles Claude via Anthropic, à Mistral, Groq, MiniMax et d'autres, et indique que tout s'exécute en local quand vous le souhait
+- **Recherche, synchronisation et embeddings sont des réglages distincts.** La recherche web, les dossiers synchronisés dans le cloud et les services d'embeddings hébergés peuvent envoyer du texte hors de l'appareil même si le modèle de chat tourne en local. Lisez l'avis de l'outil et la politique de 
+- **La maîtrise des langues vient du modèle.** La qualité des réponses en japonais, en coréen ou en allemand dépend largement du modèle chargé : consultez sa fiche. PromptQuorum n'a mesuré la qualité des réponses des outils listés dans aucune langue.
+- Les tirets sont des lacunes dans la documentation que PromptQuorum a lue, pas des constats négatifs. Certains outils peuvent prendre en charge une fonctionnalité que leur README ou leur page de boutique ne mentionne pas.
+- Les outils évoluent rapidement. L\'avis de chaque outil indique la version qu\'il couvre, et ce guide est actualisé lorsqu\'un avis l\'est.
+- Une application de chat locale garde-t-elle toutes mes données sur mon appareil ?
+- Pas automatiquement. Une application de chat locale garde les requêtes sur l'appareil seulement si elle utilise un modèle local et aucune fonction cloud. Le README de Jan (lu le 23 décembre 2026) mentionne des connexions à des fournisseurs cloud comme OpenAI et Anthropic, et le README d'Open WebUI (
+- Une application de chat locale peut-elle remplacer ChatGPT ?
+- Cette comparaison mesure des fonctions documentées, pas la qualité ni la vitesse des réponses : elle ne peut donc pas le dire. La qualité dépend surtout du modèle exécuté et de votre matériel. Essayez une petite tâche réelle avec un modèle local avant de vous y fier.
+- Quelle différence entre une application de chat et un exécuteur de modèles comme Ollama ?
+- Une application de chat est l'interface dans laquelle vous écrivez. Un exécuteur de modèles comme Ollama charge le modèle et le met à disposition d'autres programmes. Certaines applications de chat embarquent leur propre exécuteur, ce que montre la colonne « Exécute les modèles lui-même » du tableau
+- [README de Jan sur GitHub](https://github.com/janhq/jan) — déclarations sur l'intégration cloud et l'exécution locale, lu le 23 décembre 2026.
+- [README d'Open WebUI sur GitHub](https://github.com/open-webui/open-webui) — connexions Ollama et API compatibles OpenAI, lu le 23 décembre 2026.
+- Apps de chat y asistentes de IA locales: comparativa 2026
+- Compara ${CA_TOTAL} apps de chat y asistentes de IA locales por tipo: escritorio, móvil, web autoalojada, asistentes y rol. MCP, Ollama y offline según la doc.
+- **El directorio de PromptQuorum recoge ${CA_TOTAL} apps de chat y asistentes locales, en cinco tipos: escritorio (${CA_DESKTOP}), móvil (${CA_MOBILE}), web y CLI (${CA_WEB_CLI}), asistentes personales (${CA_PERSONAL_ASSISTANTS}) y rol (${CA_ROLEPLAY}).** Algunas herramientas aparecen en varios tipos
+- Depende de dónde quieras chatear, así que compara dentro de un solo tipo cada vez. Elige según tu restricción principal — dispositivo, uso offline, MCP, Ollama o chat con archivos — y usa la tabla de abajo.
+- Apps de chat de escritorio: ${SEG['desktop-chat']} herramientas comparadas en motor propio, Ollama, MCP, archivos y voz.
+- Cómo compara PromptQuorum
+- Instalado en local no significa procesado en local
+- ${CA_TOTAL} herramientas, cinco tipos: apps de chat de escritorio (${CA_DESKTOP}), apps de chat para móvil (${CA_MOBILE}), clientes de chat web y de línea de comandos (${CA_WEB_CLI}), asistentes personales (${CA_PERSONAL_ASSISTANTS}) y apps de rol y compañía (${CA_ROLEPLAY}).
+- La tabla se genera a partir del registro de cada herramienta y se basa en su README o sitio oficial; un guion significa "no indicado en la documentación", nunca "no". Las apps de móvil están documentadas sobre todo por sus fichas de la tienda, así que sus celdas son las más escasas.
+- Entre las apps de escritorio, ${CATA['desktop-chat'].mcp} documentan compatibilidad con MCP y ${CATA['desktop-chat'].ollama} con Ollama; entre las apps de móvil, ${CATA['mobile-chat'].offline} documentan el uso totalmente offline; entre los clientes web, ${CATA['web-chat'].dockerDeploy} documentan e
+- Cómo compara PromptQuorum
+- Los atributos propios de cada categoría (por ejemplo, compatibilidad con MCP o uso offline) se tomaron del README o del sitio web oficial de cada proyecto y se compararon con la redacción exacta que aparece allí. Cuando la documentación guarda silencio, la tabla muestra un guion en lugar de suponer;
+- Solo las herramientas con su propio análisis en PromptQuorum figuran en la tabla. En unas pocas apps (AI on Device, Chatty-mini y LocalAI: Offline AI Chat LLM) el directorio no ha registrado atributos propios de la categoría, por lo que sus celdas son guiones. La comparativa no clasifica las herrami
+- Instalado en local no significa procesado en local
+- **La app y el modelo son decisiones separadas.** En la tabla de escritorio, la columna «Ejecuta los modelos por sí mismo» muestra qué apps traen su propio motor; las demás se conectan a Ollama o a un endpoint que tú indicas. El README de Open WebUI (leído el 23 de diciembre de 2026) describe la cone
+- **Algunas apps también pueden llegar a proveedores en la nube.** El README de Jan (leído el 23 de diciembre de 2026) menciona conexiones con modelos GPT a través de OpenAI, con modelos Claude a través de Anthropic, y con Mistral, Groq, MiniMax y otros, e indica que todo se ejecuta en local cuando tú
+- **Búsqueda, sincronización y embeddings son interruptores aparte.** La búsqueda web, las carpetas sincronizadas en la nube y los servicios de embeddings alojados pueden enviar texto fuera del dispositivo aunque el modelo de chat sea local. Lee el análisis de la herramienta y la política de privacida
+- **La capacidad en cada idioma viene del modelo.** Lo bien que una app responde en japonés, coreano o alemán depende en gran medida del modelo que cargues, así que consulta su ficha. PromptQuorum no ha medido la calidad de las respuestas de las herramientas listadas en ningún idioma.
+- Los guiones son lagunas en la documentación que PromptQuorum leyó, no hallazgos negativos. Algunas herramientas pueden admitir una función que su README o su ficha de la tienda no menciona.
+- Las herramientas cambian rápido. El análisis de cada herramienta indica la versión que cubre, y esta guía se actualiza cuando se actualiza un análisis.
+- ¿Una app de chat local guarda todos mis datos en mi dispositivo?
+- No automáticamente. Una app de chat local mantiene los prompts en el dispositivo solo si usa un modelo local y ninguna función en la nube. El README de Jan (leído el 23 de diciembre de 2026) menciona conexiones con proveedores en la nube como OpenAI y Anthropic, y el README de Open WebUI (leído el 2
+- ¿Puede una app de chat local sustituir a ChatGPT?
+- Esta comparativa mide funciones documentadas, no calidad ni velocidad de las respuestas, así que no puede decirlo. La calidad depende sobre todo del modelo que ejecutes y de tu hardware. Prueba una tarea real pequeña con un modelo local antes de confiar en él.
+- ¿Qué diferencia hay entre una app de chat y un ejecutor de modelos como Ollama?
+- Una app de chat es la interfaz en la que escribes. Un ejecutor de modelos como Ollama carga el modelo y lo ofrece a otros programas. Algunas apps de chat traen su propio ejecutor, como muestra la columna «Ejecuta los modelos por sí mismo» de la tabla de escritorio; otras se conectan a Ollama o a otr
+- [README de Jan en GitHub](https://github.com/janhq/jan) — declaraciones sobre integración en la nube y ejecución local, leído el 23 de diciembre de 2026.
+- [README de Open WebUI en GitHub](https://github.com/open-webui/open-webui) — conexiones con Ollama y API compatibles con OpenAI, leído el 23 de diciembre de 2026.
+- ローカルAIチャットアプリとアシスタント${CA_TOTAL}種を種類別に比較:デスクトップ、スマホ、セルフホストWeb、コンパニオン。MCP、Ollama、オフライン対応を公式ドキュメントで整理。
+- **PromptQuorumのディレクトリには、ローカルのチャットアプリとアシスタントが${CA_TOTAL}件あり、デスクトップ(${CA_DESKTOP}件)、モバイル(${CA_MOBILE}件)、WebとCLI(${CA_WEB_CLI}件)、パーソナルアシスタント(${CA_PERSONAL_ASSISTANTS}件)、ロールプレイ(${CA_ROLEPLAY}件)の5種類で比較しています。**複数の種類に載るツールもあります。まず種類を選び、次に比較表と各ツールのレビューを読んでください。
+- どこでチャットしたいかによって変わるため、種類ごとに比較してください。最も重視する条件(デバイス、オフライン動作、MCP、Ollama、ファイルとのチャット)で選び、下の表を活用してください。
+- デスクトップチャットアプリ:${SEG['desktop-chat']}ツールを、独自エンジン、Ollama、MCP、ファイルチャット、音声で比較。
+- ローカルにインストールしても処理がローカルとは限らない
+- ${CA_TOTAL}ツール、5種類:デスクトップチャットアプリ(${CA_DESKTOP})、モバイルチャットアプリ(${CA_MOBILE})、WebおよびCLIチャットクライアント(${CA_WEB_CLI})、パーソナルアシスタント(${CA_PERSONAL_ASSISTANTS})、ロールプレイ・コンパニオンアプリ(${CA_ROLEPLAY})。
+- 表は各ツールのレコードから生成し、公式のREADMEまたはサイトに基づいています。ダッシュは「ドキュメントに記載なし」を意味し、「非対応」を意味することはありません。スマホアプリは主にストアの掲載情報しかドキュメントがないため、セルの空白が最も多くなります。
+- デスクトップアプリのうち${CATA['desktop-chat'].mcp}件がMCP対応、${CATA['desktop-chat'].ollama}件がOllama対応をドキュメントに記載しています。スマホアプリでは${CATA['mobile-chat'].offline}件が完全オフライン動作、Webクライアントでは${CATA['web-chat'].dockerDeploy}件がDockerでのデプロイを記載しています。
+- カテゴリ固有の属性(たとえばMCP対応やオフライン動作)は、各プロジェクトの公式READMEまたはWebサイトから取得し、そこに書かれた文言と比較しています。ドキュメントに記載がない場合、表は推測せずダッシュを表示します。主張に条件が付く場合(ロードマップのみ、有料プラン、別サーバーが必要などの要件)は、その属性を表から外し、ツールのレビューで扱います。
+- 表に載っているのは、専用のPromptQuorumレビューがあるツールだけです。一部のアプリ(AI on Device、Chatty-mini、LocalAI: Offline AI Chat LLM)は、ディレクトリにカテゴリ固有の属性が記録されていないため、セルはダッシュです。最適なツールは重視する条件によって変わるため、この比較ではツールに順位を付けません。
+- ローカルにインストールしても処理がローカルとは限らない
+- **アプリとモデルは別々の選択です。** デスクトップ表の「モデルを自前で実行」列は、独自のエンジンを内蔵するアプリを示します。それ以外のアプリはOllamaや、利用者が指定するエンドポイントに接続します。Open WebUIのREADME(2026年12月23日に読み取り)には、Ollama経由でローカルモデルに接続できること、ローカルとクラウド両方のモデルにOpenAI互換APIを使えることが記載されています。
+- **クラウド事業者にも接続できるアプリがあります。** JanのREADME(2026年12月23日に読み取り)には、OpenAI経由のGPTモデル、Anthropic経由のClaudeモデル、Mistral、Groq、MiniMaxなどへの接続が記載され、利用者が望むときはすべてローカルで動作するとも記載されています。プロンプトの送信先は、選んだモデルによって決まります。
+- **検索、同期、埋め込みは別のスイッチです。** Web検索、クラウド同期フォルダ、ホスト型の埋め込みサービスは、チャットモデルがローカルで動いていても、テキストを端末の外へ送ることがあります。有効にする機能ごとに、ツールのレビューと提供元のプライバシーポリシーを読んでください。
+- **日本語の力はモデルで決まります。** アプリが日本語、韓国語、ドイツ語でどれだけ自然に答えるかは、アプリよりも読み込むモデルに大きく左右されるため、モデルカードを確認してください。PromptQuorumは、掲載ツールの回答品質をどの言語でも測定していません。
+- ダッシュは、PromptQuorumが読んだドキュメントにある記載の空白であり、否定的な結果ではありません。READMEやストアの掲載情報に書かれていなくても、その機能に対応しているツールはあるかもしれません。
+- ツールは急速に変化します。各ツールのレビューには対象としたバージョンを明記しており、このガイドはレビューが更新されるたびに更新されます。
+- ローカルチャットアプリは、すべてのデータを端末内に保持しますか?
+- 自動的にはそうなりません。ローカルチャットアプリがプロンプトを端末内に留めるのは、ローカルモデルを使い、クラウド機能を使わない場合に限られます。JanのREADME(2026年12月23日に読み取り)にはOpenAIやAnthropicなどクラウド事業者への接続が記載され、Open WebUIのREADME(2026年12月23日に読み取り)にはローカルとクラウド両方のモデルに使えるOpenAI互換APIが記載されています。どのモデルと、Web検索などのどの追加機能をそのツールが使うかを確認してください。
+- ローカルチャットアプリでChatGPTの代わりになりますか?
+- この比較が測るのは文書に記載された機能であり、回答の品質や速度ではないため、代わりになるかどうかは判断できません。品質は主に実行するモデルとお使いのハードウェアで決まります。頼る前に、ローカルモデルで小さな実作業を試してください。
+- チャットアプリとOllamaのようなモデル実行ツールの違いは何ですか?
+- チャットアプリは入力する画面です。Ollamaのようなモデル実行ツールはモデルを読み込み、他のプログラムに提供します。独自の実行機能を内蔵するチャットアプリもあり、デスクトップ表の「モデルを自前で実行」列で確認できます。それ以外はOllamaや別のエンドポイントに接続します。
+- [GitHubのJan README](https://github.com/janhq/jan) — クラウド連携とローカル動作に関する記述。2026年12月23日に読み取り。
+- [GitHubのOpen WebUI README](https://github.com/open-webui/open-webui) — OllamaおよびOpenAI互換APIへの接続。2026年12月23日に読み取り。
+- 本地AI聊天应用与助手对比:桌面、手机与自托管(2026)
+- 在你自己的硬件上运行语言模型的聊天应用并不是单一的产品类别:桌面应用、手机应用、自托管的网页界面、个人助手和角色扮演工具解决的是不同的问题,没有哪一份功能清单能公平地对它们做统一比较。本指南按类型逐一比较${CA_TOTAL}款免费和付费工具,所用对比表与各工具自己的PromptQuorum点评出自同一份数据生成,因此表格与点评不会相互矛盾。
+- 按类型对比${CA_TOTAL}款本地聊天应用与AI助手:桌面、手机、自托管网页、个人助手与角色扮演,涵盖MCP、Ollama和离线使用,依据各项目官方文档整理。
+- **PromptQuorum目录收录了${CA_TOTAL}款本地聊天应用与助手,分五种类型比较:桌面(${CA_DESKTOP}款)、手机(${CA_MOBILE}款)、网页与CLI(${CA_WEB_CLI}款)、个人助手(${CA_PERSONAL_ASSISTANTS}款)和角色扮演(${CA_ROLEPLAY}款)。**部分工具会出现在多种类型中。请先选类型,再阅读对比表和各工具的点评。
+- 这取决于你想在哪里聊天,所以请一次只在一种类型内比较。按最重要的限制条件来选——设备、离线使用、MCP、Ollama或文件对话——然后使用下方的表格。
+- 桌面聊天应用:比较${SEG['desktop-chat']}款工具的自带引擎、Ollama、MCP、文件对话和语音。
+- 本地聊天应用其实是五种不同类型的产品——桌面应用、手机应用、自托管网页界面、个人助手和角色扮演工具——因此PromptQuorum目录中的${CA_TOTAL}款工具按类型分别比较,所用表格与各工具自己的点评出自同一份工具数据生成。
+- ${CA_TOTAL}款工具,五种类型:桌面聊天应用(${CA_DESKTOP}款)、手机聊天应用(${CA_MOBILE}款)、网页与CLI聊天客户端(${CA_WEB_CLI}款)、个人助手(${CA_PERSONAL_ASSISTANTS}款)以及角色扮演与陪伴应用(${CA_ROLEPLAY}款)。
+- 该表由每款工具的记录生成,并以其官方README或网站为依据;破折号表示“文档中未说明”,并不表示“没有”。手机应用主要依靠应用商店页面来说明,因此它们的单元格最为稀疏。
+- 桌面应用中,有${CATA['desktop-chat'].mcp}款在文档中说明支持MCP,${CATA['desktop-chat'].ollama}款说明支持Ollama;手机应用中,有${CATA['mobile-chat'].offline}款说明可完全离线使用;网页客户端中,有${CATA['web-chat'].dockerDeploy}款说明支持Docker部署。
+- 表中的每个工具名称都链接到它自己的PromptQuorum点评,安装步骤和局限都在那里介绍。
+- 每款工具的事实——价格、许可证、平台、硬件需求以及特定类别的属性——只在该工具的目录记录中存储一次。下方的对比表由这些记录生成,该工具自己的点评也取自同一条记录,因此两者不会给出不同的数值。
+- 特定类别的属性(例如MCP支持或离线使用)取自各项目的官方README或网站,并与其中的确切措辞比对。文档没有说明的地方,表格显示破折号而不是猜测;某项声明带有限定条件(仅在路线图中、付费方案,或需要单独的服务器等前提)时,该属性不放入表格,而在该工具的点评中介绍。
+- 只有拥有自己PromptQuorum点评的工具才会出现在表中。对于少数应用(AI on Device、Chatty-mini和LocalAI: Offline AI Chat LLM),目录中没有记录特定类别的属性,因此它们的单元格为破折号。这份对比不对工具排名,因为合适的工具取决于你的限制条件。
+- 先在下方选择一种工具类型,再横向阅读某一行。点击工具名称即可打开它完整的PromptQuorum点评。
+- **价格。** 在${DESK.count}款桌面应用中,${DESK.price.free}款免费,${DESK.price.freemium}款为免费增值(freemium),${DESK.price.paid}款付费。请查看各自的点评,了解付费方案增加了什么。
+- **覆盖范围。** 这一组有${CA_ROLEPLAY}款工具,而且若干角色扮演功能(例如角色卡)在不同项目中的描述方式各不相同,因此这些内容放在各工具的点评中介绍,而不放入表格。
+- **应用和模型是两个独立的选择。** 在桌面表中,“自带模型运行引擎”一列显示哪些应用自带引擎;其他应用则连接到Ollama或你自行指定的端点。Open WebUI的README(2026年12月23日阅读)说明可通过Ollama连接本地模型,并可用兼容OpenAI的API连接本地和云端模型。
+- **有些应用也能连接云服务商。** Jan的README(2026年12月23日阅读)列出了通过OpenAI连接GPT模型、通过Anthropic连接Claude模型,以及连接Mistral、Groq、MiniMax等,并说明在你希望时一切都在本地运行。提示词发往何处,取决于你选择的模型。
+- **搜索、同步和嵌入是各自独立的开关。** 即使聊天模型在本地运行,网页搜索、云同步文件夹和托管的嵌入服务也可能把文本发送到设备之外。请针对每个开启的功能,阅读该工具的点评和开发者的隐私政策。
+- **语言能力来自模型。** 应用用日语、韩语或德语回答得好不好,很大程度上取决于你加载的模型而非应用本身,请查看模型卡。PromptQuorum没有在任何语言中测量所列工具的回答质量。
+- 破折号是PromptQuorum读取的文档中的空白,不是否定性结论。有些工具可能支持某项功能,只是其README或应用商店页面没有提及。
+- 手机应用变化频繁,主要依靠应用商店页面来说明,因此安装前请查看当前的商店页面和该工具的点评。
+- 工具更新很快。每款工具的点评都注明了所涵盖的版本,点评更新时本指南也会随之更新。
+- 它表示该项目自己的文档没有说明这一属性,并不表示该功能缺失;请查看该工具的点评或其代码仓库。
+- 每年更新两次,并且每当所列工具之一的点评更新时也会更新,因为该表与这些点评出自同一份数据生成。
+- 不会自动如此。只有在使用本地模型且不使用任何云功能时,本地聊天应用才会把提示词留在设备上。Jan的README(2026年12月23日阅读)列出了与OpenAI、Anthropic等云服务商的连接,Open WebUI的README(2026年12月23日阅读)说明可用兼容OpenAI的API连接本地和云端模型。请确认工具使用的是哪个模型,以及网页搜索等哪些附加功能。
+- 这份对比衡量的是文档中记载的功能,而不是回答质量或速度,因此无法回答这个问题。质量主要取决于你运行的模型和你的硬件。在依赖它之前,请先用本地模型试做一个小型的真实任务。
+- 聊天应用是你输入文字的界面。Ollama这类模型运行器负责加载模型,并把它提供给其他程序。有些聊天应用自带运行器,桌面表中的“自带模型运行引擎”一列即显示这一点;其他应用则连接到Ollama或别的端点。
+- 每款工具的官方README、网站或应用商店页面,列在该工具的PromptQuorum点评中(可从对比表链接进入)。
+- [GitHub上的Jan README](https://github.com/janhq/jan) — 关于云集成和本地运行的说明,2026年12月23日阅读。
+- [GitHub上的Open WebUI README](https://github.com/open-webui/open-webui) — 关于连接Ollama和兼容OpenAI的API,2026年12月23日阅读。
+- Apps de chat locais e assistentes de IA: comparação 2026
+- Compare ${CA_TOTAL} apps de chat locais e assistentes de IA por tipo: desktop, celular, web self-hosted, assistentes e roleplay. MCP, Ollama e uso offline.
+- **O diretório da PromptQuorum reúne ${CA_TOTAL} apps de chat e assistentes locais, em cinco tipos: desktop (${CA_DESKTOP}), celular (${CA_MOBILE}), web e CLI (${CA_WEB_CLI}), assistentes pessoais (${CA_PERSONAL_ASSISTANTS}) e roleplay (${CA_ROLEPLAY}).** Algumas ferramentas aparecem em vários tipos.
+- Depende de onde você quer conversar, então compare um tipo por vez. Escolha pela restrição principal — dispositivo, uso offline, MCP, Ollama ou chat com arquivos — e use a tabela abaixo.
+- Apps de chat para desktop: ${SEG['desktop-chat']} ferramentas comparadas em motor próprio, Ollama, MCP, arquivos e voz.
+- Como a PromptQuorum compara
+- Instalado localmente não é o mesmo que processado localmente
+- ${CA_TOTAL} ferramentas, cinco tipos: apps de chat para desktop (${CA_DESKTOP}), apps de chat para celular (${CA_MOBILE}), clientes de chat web e CLI (${CA_WEB_CLI}), assistentes pessoais (${CA_PERSONAL_ASSISTANTS}) e apps de roleplay e companhia (${CA_ROLEPLAY}).
+- A tabela é gerada a partir do registro de cada ferramenta e baseada no README ou no site oficial; um traço significa "não informado na documentação", nunca "não". Os apps de celular são documentados principalmente por páginas de loja, então suas células são as mais esparsas.
+- Entre os apps de desktop, ${CATA['desktop-chat'].mcp} documentam suporte a MCP e ${CATA['desktop-chat'].ollama} ao Ollama; entre os apps de celular, ${CATA['mobile-chat'].offline} documentam uso totalmente offline; entre os clientes web, ${CATA['web-chat'].dockerDeploy} documentam implantação com Do
+- Como a PromptQuorum compara
+- Os atributos específicos da categoria (por exemplo, suporte a MCP ou uso offline) foram retirados do README ou do site oficial de cada projeto e comparados com a redação exata ali presente. Onde a documentação é omissa, a tabela mostra um traço em vez de adivinhar; onde uma afirmação vem com ressalv
+- Apenas ferramentas com análise própria na PromptQuorum estão na tabela. Para alguns apps (AI on Device, Chatty-mini e LocalAI: Offline AI Chat LLM), o diretório não registrou atributos específicos da categoria, então suas células são traços. A comparação não classifica as ferramentas em ranking, por
+- Instalado localmente não é o mesmo que processado localmente
+- **O app e o modelo são escolhas separadas.** Na tabela de desktop, a coluna "Executa os modelos por conta própria" mostra quais apps trazem o próprio motor; os outros se conectam ao Ollama ou a um endpoint que você informa. O README do Open WebUI (lido em 23 de dezembro de 2026) descreve a conexão d
+- **Alguns apps também podem alcançar provedores na nuvem.** O README do Jan (lido em 23 de dezembro de 2026) menciona conexões com modelos GPT via OpenAI, com modelos Claude via Anthropic, com Mistral, Groq, MiniMax e outros, e afirma que tudo roda localmente quando você quiser. Para onde vai um prom
+- **Busca, sincronização e embeddings são chaves separadas.** Busca na web, pastas sincronizadas na nuvem e serviços de embeddings hospedados podem enviar texto para fora do dispositivo mesmo quando o modelo de chat roda localmente. Leia a análise da ferramenta e a política de privacidade do fabricant
+- **A capacidade em cada idioma vem do modelo.** A qualidade das respostas em japonês, coreano ou alemão depende em grande parte do modelo que você carrega, então consulte o cartão do modelo. A PromptQuorum não mediu a qualidade das respostas das ferramentas listadas em nenhum idioma.
+- Os traços são lacunas na documentação que a PromptQuorum leu, não constatações negativas. Algumas ferramentas podem oferecer um recurso que seu README ou página de loja não menciona.
+- As ferramentas mudam rápido. A análise de cada ferramenta informa a versão que ela cobre, e este guia é atualizado quando uma análise é atualizada.
+- Um app de chat local mantém todos os meus dados no dispositivo?
+- Não automaticamente. Um app de chat local mantém os prompts no dispositivo apenas se usar um modelo local e nenhum recurso na nuvem. O README do Jan (lido em 23 de dezembro de 2026) menciona conexões com provedores na nuvem como OpenAI e Anthropic, e o README do Open WebUI (lido em 23 de dezembro de
+- Um app de chat local pode substituir o ChatGPT?
+- Esta comparação mede recursos documentados, não a qualidade nem a velocidade das respostas, então não consegue dizer isso. A qualidade depende principalmente do modelo que você executa e do seu hardware. Teste uma tarefa real pequena com um modelo local antes de depender dele.
+- Qual é a diferença entre um app de chat e um executor de modelos como o Ollama?
+- Um app de chat é a interface em que você digita. Um executor de modelos como o Ollama carrega o modelo e o disponibiliza para outros programas. Alguns apps de chat trazem o próprio executor, como mostra a coluna "Executa os modelos por conta própria" da tabela de desktop; outros se conectam ao Ollam
+- [README do Jan no GitHub](https://github.com/janhq/jan) — afirmações sobre integração com a nuvem e execução local, lido em 23 de dezembro de 2026.
+- [README do Open WebUI no GitHub](https://github.com/open-webui/open-webui) — conexões com Ollama e APIs compatíveis com OpenAI, lido em 23 de dezembro de 2026.
+- قارن ${CA_TOTAL} تطبيق دردشة محليًا ومساعدًا حسب النوع: سطح المكتب والجوال والويب المستضاف ذاتيًا والمساعدات ولعب الأدوار، مع MCP وOllama ودون اتصال.
+- **يضم دليل PromptQuorum ${CA_TOTAL} تطبيق دردشة ومساعدًا محليًا، تُقارَن في خمسة أنواع: سطح المكتب (${CA_DESKTOP})، والجوال (${CA_MOBILE})، والويب وسطر الأوامر (${CA_WEB_CLI})، والمساعدات الشخصية (${CA_PERSONAL_ASSISTANTS})، ولعب الأدوار (${CA_ROLEPLAY}).** تظهر بعض الأدوات في أكثر من نوع. اختر النو
+- يعتمد ذلك على المكان الذي تريد الدردشة منه، لذا قارن ضمن نوع واحد في كل مرة. اختر وفق القيد الأهم لك — الجهاز أو العمل دون اتصال أو MCP أو Ollama أو الدردشة مع الملفات — واستعن بالجدول أدناه.
+- تطبيقات دردشة سطح المكتب: ${SEG['desktop-chat']} أداة تُقارَن من حيث المحرّك الخاص وOllama وMCP والدردشة مع الملفات والصوت.
+- التثبيت محليًا لا يعني المعالجة محليًا
+- ${CA_TOTAL} أداة في خمسة أنواع: تطبيقات دردشة سطح المكتب (${CA_DESKTOP})، وتطبيقات دردشة الجوال (${CA_MOBILE})، وعملاء الدردشة عبر الويب وسطر الأوامر (${CA_WEB_CLI})، والمساعدات الشخصية (${CA_PERSONAL_ASSISTANTS})، وتطبيقات لعب الأدوار والرفقة (${CA_ROLEPLAY}).
+- يُولَّد الجدول من سجل كل أداة ويستند إلى ملف README أو الموقع الرسمي لها؛ والشرطة تعني «غير مذكور في الوثائق»، ولا تعني «لا» أبدًا. وتوثَّق تطبيقات الهاتف في الغالب عبر صفحاتها في المتاجر، لذا فخلاياها هي الأقل امتلاءً.
+- من بين تطبيقات سطح المكتب، توثّق ${CATA['desktop-chat'].mcp} دعم MCP وتوثّق ${CATA['desktop-chat'].ollama} دعم Ollama؛ ومن بين تطبيقات الهاتف توثّق ${CATA['mobile-chat'].offline} العمل دون اتصال بالكامل؛ ومن بين عملاء الويب توثّق ${CATA['web-chat'].dockerDeploy} النشر عبر Docker.
+- أُخذت السمات الخاصة بالفئة (مثل دعم MCP أو العمل دون اتصال) من ملف README الرسمي لكل مشروع أو موقعه، وقورنت بالصياغة الدقيقة هناك. وحيث تصمت الوثائق يعرض الجدول شرطة بدل التخمين؛ وحيث يكون الادعاء مقيّدًا (خارطة طريق فقط، أو خطة مدفوعة، أو شرط مثل خادم منفصل) تُستبعد السمة من الجدول وتُعالَج في مراج
+- لا يظهر في الجدول إلا الأدوات التي لها مراجعة خاصة في PromptQuorum. وبالنسبة إلى بعض التطبيقات (AI on Device وChatty-mini وLocalAI: Offline AI Chat LLM) لم يسجّل الدليل سمات خاصة بالفئة، لذا فخلاياها شرطات. ولا تصنّف المقارنة الأدوات، لأن الأداة المناسبة تعتمد على القيد الذي يهمك.
+- التثبيت محليًا لا يعني المعالجة محليًا
+- **التطبيق والنموذج خياران منفصلان.** في جدول سطح المكتب يبيّن عمود «يشغّل النماذج بنفسه» أيّ التطبيقات تأتي بمحركها الخاص؛ أما الباقي فيتصل بـ Ollama أو بنقطة نهاية تحددها أنت. ويصف ملف README الخاص بـ Open WebUI (قُرئ في 23 ديسمبر 2026) الاتصال بالنماذج المحلية عبر Ollama واستخدام واجهات برمجة متوا
+- **بعض التطبيقات يستطيع الوصول إلى مزوّدي السحابة أيضًا.** يذكر ملف README الخاص بـ Jan (قُرئ في 23 ديسمبر 2026) اتصالات بنماذج GPT عبر OpenAI وبنماذج Claude عبر Anthropic وبـ Mistral وGroq وMiniMax وغيرها، ويذكر أن كل شيء يعمل محليًا حين ترغب في ذلك. ووجهة الطلب تتوقف على النموذج الذي تختاره.
+- **البحث والمزامنة والتضمينات مفاتيح منفصلة.** قد يرسل البحث على الويب والمجلدات المتزامنة سحابيًا وخدمات التضمين المستضافة نصًا خارج الجهاز حتى حين يعمل نموذج الدردشة محليًا. اقرأ مراجعة الأداة وسياسة الخصوصية لدى الجهة المطوِّرة لكل ميزة تفعّلها.
+- **القدرة اللغوية تأتي من النموذج.** تتوقف جودة إجابات التطبيق باليابانية أو الكورية أو الألمانية إلى حد كبير على النموذج الذي تحمّله، فراجع بطاقة النموذج. ولم تقس PromptQuorum جودة الإجابات للأدوات المدرجة بأي لغة.
+- الشرطات فجوات في الوثائق التي قرأتها PromptQuorum، لا نتائج سلبية. فقد تدعم بعض الأدوات ميزة لا يذكرها ملف README الخاص بها أو صفحتها في المتجر.
+- تتغير الأدوات بسرعة. وتذكر مراجعة كل أداة الإصدار الذي تغطيه، ويُحدَّث هذا الدليل عند تحديث أي مراجعة.
+- هل يُبقي تطبيق الدردشة المحلي كل بياناتي على جهازي؟
+- ليس تلقائيًا. يُبقي تطبيق الدردشة المحلي الطلبات على الجهاز فقط إذا استخدم نموذجًا محليًا ولم يستخدم أي ميزة سحابية. يذكر ملف README الخاص بـ Jan (قُرئ في 23 ديسمبر 2026) اتصالات بمزوّدي سحابة مثل OpenAI وAnthropic، ويصف ملف README الخاص بـ Open WebUI (قُرئ في 23 ديسمبر 2026) واجهات برمجة متوافقة مع
+- هل يمكن لتطبيق دردشة محلي أن يحل محل ChatGPT؟
+- تقيس هذه المقارنة ميزات موثَّقة لا جودة الإجابات ولا سرعتها، لذا لا تستطيع الإجابة عن ذلك. وتتوقف الجودة أساسًا على النموذج الذي تشغّله وعلى عتادك. جرّب مهمة حقيقية صغيرة بنموذج محلي قبل أن تعتمد عليه.
+- ما الفرق بين تطبيق دردشة ومشغّل نماذج مثل Ollama؟
+- تطبيق الدردشة هو الواجهة التي تكتب فيها. أما مشغّل النماذج مثل Ollama فيحمّل النموذج ويتيحه لبرامج أخرى. وبعض تطبيقات الدردشة تأتي بمشغّلها الخاص، وهذا ما يبيّنه عمود «يشغّل النماذج بنفسه» في جدول سطح المكتب؛ وبعضها الآخر يتصل بـ Ollama أو بنقطة نهاية أخرى.
+- [ملف README الخاص بـ Jan على GitHub](https://github.com/janhq/jan) — عبارات عن التكامل السحابي والتشغيل المحلي، قُرئ في 23 ديسمبر 2026.
+- [ملف README الخاص بـ Open WebUI على GitHub](https://github.com/open-webui/open-webui) — الاتصال بـ Ollama وواجهات برمجة متوافقة مع OpenAI، قُرئ في 23 ديسمبر 2026.
+- 로컬 AI 채팅 앱·어시스턴트 종류별 비교 2026
+- 로컬 채팅 앱과 AI 어시스턴트 ${CA_TOTAL}개를 종류별로 비교합니다. 데스크톱, 모바일, 셀프 호스팅 웹, 롤플레이와 MCP, Ollama, 오프라인 사용을 공식 문서 기준으로 정리했습니다.
+- **PromptQuorum 디렉터리에는 로컬 채팅 앱과 어시스턴트 ${CA_TOTAL}개가 있으며, 데스크톱(${CA_DESKTOP}개), 모바일(${CA_MOBILE}개), 웹·CLI(${CA_WEB_CLI}개), 개인 어시스턴트(${CA_PERSONAL_ASSISTANTS}개), 롤플레이(${CA_ROLEPLAY}개)의 다섯 종류로 비교합니다.** 여러 종류에 나오는 도구도 있습니다. 먼저 종류를 고른 뒤 비교표와 각 도구의 리뷰를 읽으십시오.
+- 어디에서 채팅하고 싶은지에 따라 달라지므로, 한 번에 한 종류 안에서 비교하십시오. 가장 중요한 조건 — 기기, 오프라인 작동, MCP, Ollama, 파일과의 채팅 — 을 기준으로 고르고 아래 표를 활용하십시오.
+- 데스크톱 채팅 앱: 도구 ${SEG['desktop-chat']}개를 자체 엔진, Ollama, MCP, 파일 채팅, 음성 기준으로 비교.
+- 로컬에 설치했다고 로컬에서 처리되는 것은 아닙니다
+- 도구 ${CA_TOTAL}개, 다섯 종류: 데스크톱 채팅 앱(${CA_DESKTOP}개), 모바일 채팅 앱(${CA_MOBILE}개), 웹 및 CLI 채팅 클라이언트(${CA_WEB_CLI}개), 개인 어시스턴트(${CA_PERSONAL_ASSISTANTS}개), 롤플레이 및 컴패니언 앱(${CA_ROLEPLAY}개).
+- 표는 각 도구의 레코드로 생성하고 공식 README나 사이트를 바탕으로 하며, 대시는 "문서에 명시되어 있지 않음"을 뜻하고 "아니오"를 뜻하지 않습니다. 휴대폰 앱은 대부분 스토어 설명으로만 문서화되어 있어 해당 칸이 가장 듬성듬성합니다.
+- 데스크톱 앱 중 ${CATA['desktop-chat'].mcp}개가 MCP 지원을, ${CATA['desktop-chat'].ollama}개가 Ollama 지원을 문서에 명시하고, 휴대폰 앱 중 ${CATA['mobile-chat'].offline}개가 완전한 오프라인 사용을, 웹 클라이언트 중 ${CATA['web-chat'].dockerDeploy}개가 Docker 배포를 명시합니다.
+- 종류별 속성(예: MCP 지원이나 오프라인 사용)은 각 프로젝트의 공식 README나 웹사이트에서 가져와 그곳의 정확한 표현과 비교했습니다. 문서에 언급이 없는 경우 표는 추측하지 않고 대시로 표시하며, 조건이 붙은 주장(로드맵에만 있는 경우, 유료 등급, 별도 서버 같은 요구 사항)은 표에서 해당 속성을 제외하고 도구의 리뷰에서 다룹니다.
+- 자체 PromptQuorum 리뷰가 있는 도구만 표에 포함됩니다. 일부 앱(AI on Device, Chatty-mini, LocalAI: Offline AI Chat LLM)은 디렉터리에 종류별 속성이 기록되어 있지 않아 해당 칸이 대시입니다. 어떤 도구가 맞는지는 사용자의 조건에 달려 있으므로, 이 비교는 도구의 순위를 매기지 않습니다.
+- 로컬에 설치했다고 로컬에서 처리되는 것은 아닙니다
+- **앱과 모델은 별개의 선택입니다.** 데스크톱 표의 "모델을 자체 실행" 열은 자체 엔진을 내장한 앱을 보여 주며, 나머지 앱은 Ollama나 사용자가 지정하는 엔드포인트에 연결합니다. Open WebUI README(2026년 12월 23일에 읽은 내용)는 Ollama를 통한 로컬 모델 연결과, 로컬 및 클라우드 모델에 OpenAI 호환 API를 사용하는 방법을 설명합니다.
+- **클라우드 제공업체에 연결할 수 있는 앱도 있습니다.** Jan README(2026년 12월 23일에 읽은 내용)에는 OpenAI를 통한 GPT 모델, Anthropic을 통한 Claude 모델, Mistral, Groq, MiniMax 등과의 연결이 나열되어 있으며, 사용자가 원할 때는 모든 것이 로컬에서 실행된다고 적혀 있습니다. 프롬프트가 어디로 가는지는 선택한 모델에 따라 달라집니다.
+- **검색, 동기화, 임베딩은 별도의 스위치입니다.** 채팅 모델이 로컬에서 실행되더라도 웹 검색, 클라우드 동기화 폴더, 호스팅 임베딩 서비스는 텍스트를 기기 밖으로 보낼 수 있습니다. 켜는 기능마다 해당 도구의 리뷰와 제작사의 개인정보 처리방침을 읽으십시오.
+- **언어 능력은 모델에서 나옵니다.** 앱이 일본어, 한국어, 독일어로 얼마나 잘 답하는지는 앱보다 불러오는 모델에 크게 좌우되므로 모델 카드를 확인하십시오. PromptQuorum은 나열된 도구의 답변 품질을 어떤 언어로도 측정하지 않았습니다.
+- 대시는 PromptQuorum이 읽은 문서의 공백이지 부정적인 결과가 아닙니다. 일부 도구는 README나 스토어 설명에 언급되지 않은 기능을 지원할 수도 있습니다.
+- 도구는 빠르게 바뀝니다. 각 도구의 리뷰에는 다루는 버전이 명시되어 있으며, 이 가이드는 리뷰가 갱신될 때 함께 갱신됩니다.
+- 로컬 채팅 앱은 모든 데이터를 내 기기에만 보관합니까?
+- 자동으로 그렇지는 않습니다. 로컬 채팅 앱은 로컬 모델을 쓰고 클라우드 기능을 쓰지 않을 때에 한해 프롬프트를 기기 안에 둡니다. Jan README(2026년 12월 23일에 읽은 내용)에는 OpenAI, Anthropic 같은 클라우드 제공업체와의 연결이 나열되어 있고, Open WebUI README(2026년 12월 23일에 읽은 내용)에는 로컬 및 클라우드 모델에 쓸 수 있는 OpenAI 호환 API가 설명되어 있습니다. 도구가 어떤 모델과 어떤 추가 기능(예: 웹 검색)을 쓰는지 확인하십시오.
+- 로컬 채팅 앱이 ChatGPT를 대체할 수 있습니까?
+- 이 비교가 측정하는 것은 문서화된 기능이지 답변 품질이나 속도가 아니므로 대체 가능 여부는 알 수 없습니다. 품질은 주로 실행하는 모델과 하드웨어에 달려 있습니다. 의존하기 전에 로컬 모델로 작은 실제 작업을 먼저 시험해 보십시오.
+- 채팅 앱과 Ollama 같은 모델 실행기는 무엇이 다릅니까?
+- 채팅 앱은 사용자가 입력하는 화면입니다. Ollama 같은 모델 실행기는 모델을 불러와 다른 프로그램에 제공합니다. 자체 실행기를 내장한 채팅 앱도 있으며 데스크톱 표의 "모델을 자체 실행" 열에서 확인할 수 있고, 나머지는 Ollama나 다른 엔드포인트에 연결합니다.
+- [GitHub의 Jan README](https://github.com/janhq/jan) — 클라우드 연동과 로컬 실행에 관한 설명, 2026년 12월 23일에 읽은 내용.
+- [GitHub의 Open WebUI README](https://github.com/open-webui/open-webui) — Ollama 및 OpenAI 호환 API 연결, 2026년 12월 23일에 읽은 내용.
