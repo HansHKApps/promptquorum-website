@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 491,
+    "totalCount": 492,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 134,
+    "totalCount": 135,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 236,
+    "totalCount": 237,
     "capped": true
   },
   "Atomic Chat": {
@@ -15584,7 +15584,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 332,
+    "totalCount": 333,
     "capped": true
   },
   "Qdrant": {
@@ -21762,6 +21762,28 @@
         "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "NocoDB": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "nocodb-review",
+        "title": "NocoDB Review: No-Code Database with Self-Hosted AI Options",
+        "url": "/power-local-llm/nocodb-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
     "totalCount": 2,

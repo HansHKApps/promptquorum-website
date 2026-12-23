@@ -2753,5 +2753,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "trailsnap-review",
     "url": "/power-local-llm/trailsnap-review"
+  },
+  "nocodb": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nocodb-review",
+    "url": "/power-local-llm/nocodb-review"
   }
 }

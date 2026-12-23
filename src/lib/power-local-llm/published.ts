@@ -980,6 +980,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'morphic-review',
 
   'trailsnap-review',
+  'nocodb-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

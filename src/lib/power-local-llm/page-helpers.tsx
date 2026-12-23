@@ -1315,6 +1315,7 @@ const HUB_THEMES: Array<{
       'blinko-review',
       'tolaria-review',
       'baserow-review',
+      'nocodb-review',
       'surf-review',
       'translate-books-with-llms-review',
       'argos-translate-review',

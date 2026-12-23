@@ -566,6 +566,7 @@ import { app as app_agenvoy } from './apps/agenvoy'
 import { app as app_laya } from './apps/laya'
 import { app as app_super_agent_party } from './apps/super-agent-party'
 import { app as app_trailsnap } from './apps/trailsnap'
+import { app as app_nocodb } from './apps/nocodb'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1122,6 +1123,7 @@ export const localAiApps: ToolRecord[] = [
   app_laya,
   app_super_agent_party,
   app_trailsnap,
+  app_nocodb,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
