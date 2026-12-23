@@ -37,7 +37,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Balcony solar buyers needing to confirm registration requirements for their specific country',
     primaryTerm: 'balcony solar registration',
     targetKeywords: ['balcony solar registration', 'do i need to register balcony solar', 'marktstammdatenregister balkonkraftwerk', 'balcony solar registration by country'],
-    leadAnswerBlock: '**Registration requirements for balcony solar range from none at all (Portugal, for systems under 800W with no grid export) to a full standard interconnection process with no small-system exemption (Brazil, Mexico) — there is no universal rule, so check your specific country before assuming either extreme.** This page also covers plug type and typical hardware pricing by market, since both vary enough by country that a single global figure would be misleading.',
+    leadAnswerBlock: '**Registration requirements for balcony solar range from none (Portugal, under 800 W with no grid export) to a full interconnection process with no small-system exemption (Brazil, Mexico). Check your own country first.** This page also covers plug type and typical hardware prices by market.',
     quickAnswerTop: {
       en: {
         question: 'Do I need to register my balcony solar system?',
@@ -193,7 +193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores de energía solar de balcón que necesitan confirmar los requisitos de registro en su país',
     primaryTerm: 'registro de energía solar de balcón',
     targetKeywords: ['registro de energía solar de balcón', '¿necesito registrar mi energía solar de balcón?', 'marktstammdatenregister balkonkraftwerk', 'registro de energía solar de balcón por país'],
-    leadAnswerBlock: '**Los requisitos de registro para la energía solar de balcón van desde ningún registro en absoluto (Portugal, para sistemas de menos de 800W sin exportación a la red) hasta un proceso de interconexión estándar completo sin exención para sistemas pequeños (Brasil, México) — no existe una regla universal, así que verifica tu país específico antes de asumir cualquiera de los dos extremos.** Esta página también cubre el tipo de enchufe y el precio típico del equipo por mercado, ya que ambos varían lo suficiente entre países como para que una cifra global única resulte engañosa.',
+    leadAnswerBlock: '**Los requisitos de registro de la solar de balcón van de ninguno (Portugal, menos de 800 W sin vertido) a una interconexión completa sin exención para sistemas pequeños (Brasil, México). Verifica tu país.** La página cubre también el tipo de enchufe y el precio típico del equipo por mercado.',
     quickAnswerTop: {
       es: {
         question: '¿Necesito registrar mi sistema de energía solar de balcón?',
@@ -350,7 +350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores de energia solar de varanda que precisam confirmar os requisitos de registro para o seu país',
     primaryTerm: 'registro de energia solar de varanda',
     targetKeywords: ['registro de energia solar de varanda', 'preciso registrar minha energia solar de varanda', 'marktstammdatenregister balkonkraftwerk', 'registro de energia solar de varanda por país'],
-    leadAnswerBlock: '**Os requisitos de registro para energia solar de varanda variam de nenhum registro (Portugal, para sistemas abaixo de 800W sem exportação para a rede) a um processo completo de interconexão padrão sem isenção para sistemas pequenos (Brasil, México) — não existe uma regra universal, então verifique o seu país específico antes de presumir qualquer um dos dois extremos.** Esta página também cobre o tipo de plugue e o preço típico do equipamento por mercado, já que ambos variam o suficiente entre países para que um número global único seja enganoso.',
+    leadAnswerBlock: '**Os requisitos de registro da energia solar de varanda vão de nenhum (Portugal, abaixo de 800 W sem injeção) a uma interconexão completa sem isenção para sistemas pequenos (Brasil, México). Confira o seu país.** A página cobre também o tipo de plugue e o preço típico do equipamento por mercado.',
     quickAnswerTop: {
       pt: {
         question: 'Eu preciso registrar meu sistema de energia solar de varanda?',
@@ -507,7 +507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'مشترو أنظمة الطاقة الشمسية للشرفة الذين يحتاجون إلى تأكيد متطلبات التسجيل الخاصة بدولتهم',
     primaryTerm: 'تسجيل الطاقة الشمسية للشرفة',
     targetKeywords: ['تسجيل الطاقة الشمسية للشرفة', 'هل أحتاج إلى تسجيل نظام الطاقة الشمسية للشرفة', 'marktstammdatenregister balkonkraftwerk', 'تسجيل الطاقة الشمسية للشرفة حسب الدولة'],
-    leadAnswerBlock: '**تتراوح متطلبات تسجيل الطاقة الشمسية للشرفة من عدم وجود أي تسجيل على الإطلاق (البرتغال، للأنظمة أقل من 800W بدون تصدير إلى الشبكة) إلى عملية ربط شبكي قياسية كاملة بدون أي إعفاء للأنظمة الصغيرة (البرازيل، المكسيك) — لا توجد قاعدة عامة موحدة، لذا تحقق من دولتك المحددة قبل افتراض أي من الحالتين المتطرفتين.** تغطي هذه الصفحة أيضًا نوع القابس والسعر النموذجي للمعدات حسب السوق، لأن كليهما يتفاوتان بشكل كافٍ بين الدول بحيث يكون الرقم العالمي الموحد مضللاً.',
+    leadAnswerBlock: '**تتراوح متطلبات تسجيل الطاقة الشمسية للشرفة من عدم التسجيل (البرتغال، أقل من 800W دون تصدير للشبكة) إلى ربط شبكي كامل دون إعفاء للأنظمة الصغيرة (البرازيل، المكسيك). تحقق من دولتك أولاً.** وتغطي الصفحة أيضًا نوع القابس والسعر النموذجي للمعدات حسب السوق.',
     quickAnswerTop: {
       ar: {
         question: 'هل أحتاج إلى تسجيل نظام الطاقة الشمسية للشرفة الخاص بي؟',
@@ -664,7 +664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '自国の登録要件を確認する必要があるバルコニーソーラー購入者',
     primaryTerm: 'バルコニーソーラーの登録',
     targetKeywords: ['バルコニーソーラー 登録', 'バルコニーソーラー 登録 必要', 'marktstammdatenregister balkonkraftwerk', '国別 バルコニーソーラー 登録'],
-    leadAnswerBlock: '**バルコニーソーラーの登録要件は、まったく登録不要(ポルトガル、系統への逆潮流なしで800W未満のシステム)から、小規模システムの免除が一切ない完全な標準連系プロセス(ブラジル、メキシコ)まで幅広く、統一されたルールは存在しません。どちらかの極端な例を前提にせず、必ず自国の状況を確認してください。** このページでは、プラグの種類と市場ごとの一般的な機材価格も扱います。これらは国によって十分に異なるため、単一の世界共通の数値を示すと誤解を招くためです。',
+    leadAnswerBlock: '**バルコニーソーラーの登録要件は、登録不要(ポルトガル、逆潮流なしで800W未満)から、小規模の免除がない完全な連系手続き(ブラジル、メキシコ)まで幅広くあります。まず自国の状況を確認してください。** プラグの種類と市場別の機材価格も扱います。',
     quickAnswerTop: {
       ja: {
         question: 'バルコニーソーラーシステムの登録は必要ですか?',
@@ -821,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '需要确认所在国家阳台光伏注册要求的购买者',
     primaryTerm: '阳台光伏注册',
     targetKeywords: ['阳台光伏 注册', '阳台光伏 需要注册吗', 'marktstammdatenregister balkonkraftwerk', '各国阳台光伏注册要求'],
-    leadAnswerBlock: '**阳台光伏的注册要求跨度很大:葡萄牙对不并网上传电网的800W以下系统完全免注册,而巴西、墨西哥则没有任何小型系统豁免,一律适用完整的标准并网流程——并不存在统一规则,因此在假设属于任一极端之前,请务必核实所在国家的具体规定。** 本页还涵盖了各市场的插头类型和典型硬件价格,因为这两项在各国之间差异也足够大,单一的全球统一数字容易造成误导。',
+    leadAnswerBlock: '**阳台光伏的注册要求从免注册(葡萄牙,不并网上传、800W以下)到没有小型系统豁免的完整并网流程(巴西、墨西哥)不等。请先核实所在国家的规定。** 本页还涵盖各市场的插头类型和典型硬件价格。',
     quickAnswerTop: {
       zh: {
         question: '我的阳台光伏系统需要注册吗?',
@@ -978,7 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Acheteurs de solaire de balcon devant confirmer les exigences d\'enregistrement de leur pays',
     primaryTerm: 'enregistrement du solaire de balcon',
     targetKeywords: ['enregistrement solaire de balcon', 'dois-je enregistrer mon solaire de balcon', 'marktstammdatenregister balkonkraftwerk', 'enregistrement solaire de balcon par pays'],
-    leadAnswerBlock: '**Les exigences d\'enregistrement pour le solaire de balcon vont d\'aucun enregistrement (Portugal, pour les systèmes de moins de 800 W sans injection sur le réseau) à une procédure de raccordement standard complète sans exemption pour les petits systèmes (Brésil, Mexique) — il n\'existe pas de règle universelle, vérifiez donc votre pays spécifique avant de présumer l\'un ou l\'autre de ces extrêmes.** Cette page couvre également le type de prise et le prix matériel habituel par marché, car ces deux éléments varient suffisamment d\'un pays à l\'autre pour qu\'un chiffre mondial unique soit trompeur.',
+    leadAnswerBlock: '**Les exigences d\'enregistrement du solaire de balcon vont de l\'absence d\'enregistrement (Portugal, moins de 800 W sans injection) à un raccordement complet sans exemption pour petits systèmes (Brésil, Mexique). Vérifiez d\'abord votre pays.** La page couvre aussi le type de prise et le prix matériel habituel par marché.',
     quickAnswerTop: {
       fr: {
         question: 'Dois-je enregistrer mon système solaire de balcon ?',
@@ -1135,7 +1135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '자국의 등록 요건을 확인해야 하는 발코니 태양광 구매자',
     primaryTerm: '발코니 태양광 등록',
     targetKeywords: ['발코니 태양광 등록', '발코니 태양광 등록 필요한가요', 'marktstammdatenregister balkonkraftwerk', '국가별 발코니 태양광 등록'],
-    leadAnswerBlock: '**발코니 태양광 등록 요건은 전혀 등록이 필요 없는 경우(포르투갈, 계통 역송전이 없는 800W 미만 시스템)부터 소규모 시스템 예외가 전혀 없는 완전한 표준 계통연계 절차(브라질, 멕시코)까지 다양합니다. 보편적인 규칙은 존재하지 않으므로 두 극단 중 어느 쪽도 가정하지 말고 반드시 해당 국가를 확인하세요.** 이 페이지는 시장별 플러그 유형과 일반적인 하드웨어 가격도 다루는데, 두 항목 모두 국가마다 차이가 커서 단일한 전 세계 공통 수치를 제시하면 오해를 부를 수 있기 때문입니다.',
+    leadAnswerBlock: '**발코니 태양광 등록 요건은 등록이 필요 없는 경우(포르투갈, 역송전 없는 800W 미만)부터 소규모 예외가 없는 완전한 계통연계 절차(브라질, 멕시코)까지 다양합니다. 먼저 해당 국가를 확인하세요.** 시장별 플러그 유형과 일반적인 하드웨어 가격도 다룹니다.',
     quickAnswerTop: {
       ko: {
         question: '발코니 태양광 시스템을 등록해야 하나요?',
@@ -1292,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Balkonkraftwerk-Käufer, die die Anmeldepflicht für ihr jeweiliges Land bestätigen möchten',
     primaryTerm: 'Balkonkraftwerk anmelden',
     targetKeywords: ['balkonkraftwerk anmelden', 'balkonkraftwerk anmeldung pflicht', 'marktstammdatenregister balkonkraftwerk', 'balkonkraftwerk anmeldung nach land'],
-    leadAnswerBlock: '**Die Anmeldepflicht für Balkonkraftwerke reicht von keinerlei Anmeldung (Portugal, Systeme unter 800 W ohne Netzeinspeisung) bis hin zum vollständigen Standard-Netzanschlussverfahren ohne Kleinanlagenausnahme (Brasilien, Mexiko) — eine einheitliche Regel existiert nicht. Prüfen Sie deshalb Ihr jeweiliges Land, bevor Sie eine der beiden Extremsituationen als gegeben annehmen.** Diese Seite behandelt außerdem Steckertypen und typische Hardware-Preise je Markt, da beide Angaben je nach Land so stark variieren, dass ein einzelner globaler Richtwert irreführend wäre.',
+    leadAnswerBlock: '**Die Anmeldepflicht für Balkonkraftwerke reicht von keiner Anmeldung (Portugal, unter 800 W ohne Netzeinspeisung) bis zum vollständigen Netzanschlussverfahren ohne Kleinanlagenausnahme (Brasilien, Mexiko). Prüfen Sie zuerst Ihr eigenes Land.**',
     quickAnswerTop: {
       de: {
         question: 'Muss ich mein Balkonkraftwerk anmelden?',
