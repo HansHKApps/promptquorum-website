@@ -1571,3 +1571,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,https://www.promptquorum.com/power-local-llm/reactive-resume-review,1949,2800,988,137,50.7,7.0,5,dacd4955a,75803134b
 2026-12-23,batch6,/power-local-llm/pooled-review,2528,4000,1957,485,77.4,19.2,1,dacd4955a,6a29af999
 2026-12-23,batch6,/power-local-llm/labelme-review,2598,3231,807,174,31.1,6.7,1,5d4b84e2e,b01874e14
+2026-12-23,batch6,/power-local-llm/aqbot-review,3300,3619,576,257,17.5,7.8,2,b03b151ea,ad8fb6f9f
