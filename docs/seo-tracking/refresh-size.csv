@@ -1526,6 +1526,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch4,/power-local-llm/cozyclay-review,3103,4307,1618,414,52.1,13.3,20,48032d5e5,2d10a0460
 2026-12-23,batch4,/power-local-llm/best-rag-tools-for-business-documents-2026,5470,7140,2374,704,43.4,12.9,16,414274e99,242c0c99b
 2026-12-23,batch4,/power-local-llm/alpaca-review,2143,2836,1803,1110,84.1,51.8,17,414274e99,e5808bc03
+2026-12-23,batch5,/power-local-llm/animatediff-video-generation-guide,4256,5182,1138,212,26.7,5.0,36,9f205858e,5e3e4ead5
 2026-12-23,batch5,/power-local-llm/stratosort-review,3078,4128,1221,171,39.7,5.6,7,9f205858e,5ea80c383
 2026-12-23,batch5,/power-local-llm/nativ-review,3117,4190,1495,422,48.0,13.5,7,9f205858e,a6d7957aa
 2026-12-23,batch5,/power-local-llm/best-cloud-gpu-providers,3841,4407,1007,441,26.2,11.5,24,9f205858e,8a3f151d5
