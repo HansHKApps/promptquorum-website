@@ -27,6 +27,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "best-cpu-only-llm",
+        "title": "Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed",
+        "url": "/local-llms/best-cpu-only-llm",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "best-local-llms-business-writing",
         "title": "Best Local LLMs for Writing Emails and Business Documents in 2026",
         "url": "/local-llms/best-local-llms-business-writing",
@@ -72,14 +80,6 @@
         "url": "/power-local-llm/best-local-models-tool-calling",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-rag-tools-for-business-documents",
-        "title": "Best RAG Tools for Business Documents 2026: Local & Private AI Compared",
-        "url": "/power-local-llm/best-rag-tools-for-business-documents",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
     "totalCount": 487,
@@ -93,6 +93,14 @@
         "title": "llama.cpp: What It Is, How to Install, First Command",
         "url": "/power-local-llm/llama-cpp-explained",
         "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-cpu-only-llm",
+        "title": "Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed",
+        "url": "/local-llms/best-cpu-only-llm",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -156,14 +164,6 @@
         "slug": "idefics-review",
         "title": "Idefics Review: HuggingFace's Open Vision-Language Models, Compared from the Model Cards",
         "url": "/power-local-llm/idefics-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "iimagine-desktop-review",
-        "title": "IIMAGINE Desktop Review: Open-Source Local AI Chat App",
-        "url": "/power-local-llm/iimagine-desktop-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
@@ -12706,6 +12706,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-cpu-only-llm",
+        "title": "Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed",
+        "url": "/local-llms/best-cpu-only-llm",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
@@ -12766,14 +12774,6 @@
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
-        "dateModified": "2026-12-18",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-coding-llm-without-internet",
-        "title": "Local Coding LLM Without Internet: Fully Offline Dev Setup (2026)",
-        "url": "/power-local-llm/local-coding-llm-without-internet",
         "dateModified": "2026-12-18",
         "tier": "about"
       }
@@ -21582,9 +21582,25 @@
         "url": "/power-local-llm/agenvoy-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 3,
     "capped": false
   },
   "Laya": {
