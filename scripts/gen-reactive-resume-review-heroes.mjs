@@ -18,6 +18,9 @@ new Function('module', 'exports', 'require', js)(mod, mod.exports, () => ({ star
 const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
+// Explicit line break so the Korean title does not split the word 이력서 across two lines.
+const TITLE_BREAK = { ko: 'Reactive Resume 리뷰:\n무료 오픈소스 이력서 작성 도구' }
+
 const L = {
   en: { hl: ['MIT-licensed open-source code', 'PDF, Word and Markdown export', 'Use online or self-host'], price: 'Price', priceV: 'Free', lic: 'License', licV: 'MIT', plat: 'Platforms', platV: 'Web · iOS · Android', footer: 'PromptQuorum Guide' },
   de: { hl: ['Quelloffen unter MIT-Lizenz', 'Export als PDF, Word und Markdown', 'Online nutzen oder selbst hosten'], price: 'Preis', priceV: 'Kostenlos', lic: 'Lizenz', licV: 'MIT', plat: 'Plattformen', platV: 'Web · iOS · Android', footer: 'PromptQuorum-Leitfaden' },
@@ -26,8 +29,8 @@ const L = {
   ja: { hl: ['MITライセンスのOSS', 'PDF・Word・Markdown出力', 'オンラインまたは自前運用'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'MIT', plat: '対応プラットフォーム', platV: 'Web · iOS · Android', footer: 'PromptQuorumガイド' },
   zh: { hl: ['MIT 许可的开源代码', '导出 PDF、Word、Markdown', '在线使用或自托管'], price: '价格', priceV: '免费', lic: '许可证', licV: 'MIT', plat: '支持平台', platV: 'Web · iOS · Android', footer: 'PromptQuorum 指南' },
   pt: { hl: ['Código aberto sob licença MIT', 'Exporta em PDF, Word e Markdown', 'Online ou auto-hospedado'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'MIT', plat: 'Plataformas', platV: 'Web · iOS · Android', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['شفرة مفتوحة برخصة MIT', 'تصدير PDF وWord وMarkdown', 'عبر الإنترنت أو استضافة ذاتية'], price: 'السعر', priceV: 'مجاني', lic: 'الترخيص', licV: 'MIT', plat: 'المنصات', platV: 'Web · iOS · Android', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['MIT 라이선스 오픈소스', 'PDF·Word·Markdown 내보내기', '온라인 또는 직접 호스팅'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'MIT', plat: '플랫폼', platV: 'Web · iOS · Android', footer: 'PromptQuorum 가이드' },
+  ar: { hl: ['شفرة مفتوحة برخصة MIT', 'تصدير PDF / Word / Markdown', 'عبر الإنترنت أو استضافة ذاتية'], price: 'السعر', priceV: 'مجاني', lic: 'الترخيص', licV: 'MIT', plat: 'المنصات', platV: 'Web · iOS · Android', footer: 'دليل PromptQuorum' },
+  ko: { hl: ['MIT 라이선스 오픈소스', 'PDF·Word 내보내기', '온라인 또는 직접 호스팅'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'MIT', plat: '플랫폼', platV: 'Web · iOS · Android', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0
@@ -38,7 +41,7 @@ for (const lang of Object.keys(L)) {
   const t = L[lang]
   const spec = {
     lang,
-    title: stripMd(article[lang].title),
+    title: process.env['TITLE_' + lang.toUpperCase()] || TITLE_BREAK[lang] || stripMd(article[lang].title),
     highlights: t.hl,
     facts: [
       { label: t.price, value: t.priceV },

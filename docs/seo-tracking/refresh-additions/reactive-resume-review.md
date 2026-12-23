@@ -1,0 +1,459 @@
+
+## 2026-12-23 (vs origin/main)
+- Reactive Resume ([rxresu.me](https://rxresu.me), source code at [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) is a free, open-source web app for writing resumes and cover letters, checking them, and tracking job applications. You can use the hosted
+- Reactive Resume review from its README, docs and privacy policy: MIT resume builder, Docker self-hosting, ATS checker, optional AI. Not hands-on tested.
+- **According to its README (read on 23 December 2026), the free, MIT-licensed Reactive Resume builds resumes and cover letters online at [rxresu.me](https://rxresu.me), on iOS and Android, or on your own server.** AI features use a provider you connect, so privacy depends on switching them on.
+- According to its README, Reactive Resume is a free, open-source resume and cover-letter builder with job-application tracking, with no tracking, no ads and no paid tier; hosting and AI provider usage may have their own costs.
+- The GitHub repository has roughly ${ST.en('reactive-resume')} stars; its latest release is v6.1.3 (17 December 2026)
+- According to its README, Reactive Resume is a free resume and cover-letter builder under the MIT license, with job-application tracking, that you can use online, on iOS and Android, or on your own server.
+- You write your resume next to a live preview of the finished page, pick a template, and download it as a file or share a link. According to the README, the AI helper is optional and uses a provider you connect yourself.
+- Current line: the project is on version 6; the latest GitHub release is v6.1.3 from 17 December 2026, and its notes describe reviewing jobs from a saved search, web research in Career chats and more reliable PDF export
+- AI model: according to the docs, Reactive Resume includes no built-in AI model; the assistant uses a provider you connect
+- **Career chats** — the v6.1.3 notes describe chats with optional web research, where you review the search query before it is sent, and job reviews from a saved search; per the README, job keyword search can use Firecrawl, Tavily or Exa if you configure one
+- [status.rxresu.me](https://status.rxresu.me)
+- The latest release is **6.1.3**, published on 17 December 2026, and the last upstream update was the latest commit on 23 December 2026, per [GitHub](https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3), read on 23 December 2026. The App Store listing (US storefront) shows the iOS 
+- These steps follow the Quick Start in the [README](https://github.com/reactive-resume/reactive-resume), read on 23 December 2026; PromptQuorum has not run them. For published images use the [Docker guide](https://docs.rxresu.me/self-hosting/docker) instead.
+- According to the [Docker guide](https://docs.rxresu.me/self-hosting/docker), a setup with published images needs two containers (the app and PostgreSQL) and three required settings (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), at least 1 vCPU and 1 GB of memory (2 GB with PostgreSQL on the same host) 
+- Operator: the [privacy policy](https://docs.rxresu.me/legal/privacy-policy) (last revised on 23 December 2026) lists "Service Operator: Amruth Pillai" for the hosted service and gives no postal address; the [terms](https://docs.rxresu.me/legal/terms-of-service) say they are governed by the laws of t
+- Regulator: the terms name the Berlin Commissioner for Data Protection and Freedom of Information for data-protection matters; the privacy policy text PromptQuorum read names no regulator or data-protection law
+- Connected AI apps: the policy says agents and apps you connect through MCP or the API, such as Claude, ChatGPT, Codex or Cursor, receive the data their permissions cover and process it under their own providers\' terms; it adds "The Service does not sell this data or use it for advertising"
+- Mobile app: the policy says PDF previews and exports render on the device, other exports and checks can send content to the server you selected, and the app asks permission before AI operations
+- Your data: the [docs](https://docs.rxresu.me/guides/exporting-your-data) describe a zip export of documents, job applications and Career data, and the policy says you can delete your account under Settings → Account
+- The directory has no other resume builder, so the closest directory comparisons are other writing and email assistants. Two open-source projects outside the directory, described from their own pages, cover resumes directly. See the [Local AI Directory](/directory) for the full catalog.
+- **[JSON Resume](https://jsonresume.org)** — per its site, an open resume standard that is free and open source; the Reactive Resume README lists JSON Resume among its import formats. PromptQuorum has not tested it.
+- **[RenderCV](https://rendercv.com)** — per its [GitHub README](https://github.com/rendercv/rendercv), you write a CV or resume as YAML and run RenderCV to get a PDF; an MIT-licensed, file-based route instead of a web editor. PromptQuorum has not tested it.
+- According to the README, AI is optional: JSON, LinkedIn and readable PDF imports work without AI, while Word imports need a connected provider.
+- Does Reactive Resume sell my resume data?
+- The sources contain no blanket yes-or-no statement. The README says "no tracking, no ads, and no paid tier"; the privacy policy says the hosted service has no built-in behavioral advertising or third-party analytics by default, and for data that connected AI apps receive it says "The Service does no
+- Does a high ATS-checker score mean my resume passes hiring software?
+- According to the docs, the score reflects how reliably text comes out of the file, not your chances of getting the job. The checker runs in your browser, accepts PDFs up to 25 MB and cannot check password-protected PDFs; per the docs, the file is not uploaded. A score of 80 or more with no scored is
+- Does Reactive Resume work for Japanese, Korean, Arabic or other scripts?
+- According to the docs, fonts for Chinese, Japanese, Korean, Arabic, Hebrew and other scripts are included, missing characters fall back to a matching Noto font, and the language setting mirrors the layout for right-to-left languages such as Arabic and Hebrew and sets the rules for optional hyphenati
+- https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3
+- Release notes for the latest release read, published 17 December 2026.
+- Data handling, AI provider and retention statements, last revised 23 December 2026.
+- iOS listing (US storefront): free, version 1.0.3, released 18 December 2026, iOS 17.4 or later.
+- https://play.google.com/store/apps/details?id=me.rxresu
+- Reactive Resume on Google Play
+- Android listing (US storefront, English): update dated 18 December 2026.
+- https://docs.rxresu.me/self-hosting/docker
+- Requirements, required settings, ports and the sign-up flag.
+- https://docs.rxresu.me/guides/using-the-ats-checker
+- What the score means, file limits and the in-browser check.
+- https://docs.rxresu.me/guides/customizing-typography
+- Fonts for non-Latin scripts and hyphenation.
+- https://docs.rxresu.me/use-cases/privacy-focused-resume-builder
+- Privacy-focused resume builder
+- Statements on private documents, search engines and AI with your own provider.
+- https://github.com/rendercv/rendercv
+- README: CV as YAML, PDF output; MIT license.
+- Open resume standard, described on its own site.
+- Reactive Resume Rezension: Kostenloser Open-Source-Lebenslauf-Baukasten
+- Reactive Resume Rezension: Open-Source-Lebenslauf-Tool
+- Reactive Resume ([rxresu.me](https://rxresu.me), Quellcode unter [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) ist eine kostenlose, quelloffene Web-App, um Lebensläufe und Anschreiben zu schreiben, zu prüfen und Bewerbungen zu verwalten. Sie können
+- Reactive Resume Rezension nach README, Doku und Datenschutzerklärung: MIT-Lebenslauf-Tool, Docker-Self-Hosting, ATS-Checker, optionale KI. Nicht getestet.
+- Reactive Resume Rezension
+- **Laut README (gelesen am 23. Dezember 2026) ist Reactive Resume ein kostenloser, MIT-lizenzierter Baukasten für Lebenslauf und Anschreiben, nutzbar online unter [rxresu.me](https://rxresu.me), als iOS- und Android-App oder auf einem eigenen Server.** KI-Funktionen nutzen einen Anbieter, den Sie ver
+- Laut README ist Reactive Resume ein kostenloser, quelloffener Baukasten für Lebenslauf und Anschreiben mit Bewerbungsverwaltung, ohne Tracking, ohne Werbung und ohne Bezahltarif; Hosting und die Nutzung eines KI-Anbieters können eigene Kosten verursachen.
+- Das GitHub-Repository hat rund ${ST.de('reactive-resume')} Sterne; das neueste Release ist v6.1.3 (17. Dezember 2026)
+- Laut README ist Reactive Resume ein kostenloser, MIT-lizenzierter Baukasten für Lebenslauf und Anschreiben mit Bewerbungsverwaltung, den Sie online, unter iOS und Android oder auf einem eigenen Server nutzen können.
+- Sie schreiben Ihren Lebenslauf neben einer Live-Vorschau der fertigen Seite, wählen eine Vorlage und laden ihn als Datei herunter oder teilen einen Link. Laut README ist der KI-Helfer optional und nutzt einen Anbieter, den Sie selbst verbinden.
+- Aktuelle Linie: Das Projekt ist bei Version 6; das neueste GitHub-Release ist v6.1.3 vom 17. Dezember 2026, dessen Hinweise das Prüfen von Stellen aus einer gespeicherten Suche, Web-Recherche in Career-Chats und einen zuverlässigeren PDF-Export beschreiben
+- KI-Modell: Laut Dokumentation enthält Reactive Resume kein eingebautes KI-Modell; der Assistent nutzt einen Anbieter, den Sie verbinden
+- **Career-Chats** — laut den Hinweisen zu v6.1.3 Chats mit optionaler Web-Recherche, bei denen Sie die Suchanfrage vor dem Senden prüfen, sowie das Prüfen von Stellen aus einer gespeicherten Suche; laut README kann die Stichwortsuche für Stellen Firecrawl, Tavily oder Exa nutzen, sofern Sie sie konfi
+- [status.rxresu.me](https://status.rxresu.me)
+- Das neueste Release ist **6.1.3**, veröffentlicht am 17. Dezember 2026; das letzte Upstream-Update war der jüngste Commit am 23. Dezember 2026, laut [GitHub](https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3), gelesen am 23. Dezember 2026. Der App-Store-Eintrag (US-Storefront) z
+- Diese Schritte folgen dem Quick Start im [README](https://github.com/reactive-resume/reactive-resume), gelesen am 23. Dezember 2026; PromptQuorum hat sie nicht ausgeführt. Für veröffentlichte Images nutzen Sie stattdessen die [Docker-Anleitung](https://docs.rxresu.me/self-hosting/docker).
+- Laut [Docker-Anleitung](https://docs.rxresu.me/self-hosting/docker) braucht ein Setup mit veröffentlichten Images zwei Container (App und PostgreSQL) und drei Pflichteinstellungen (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), mindestens 1 vCPU und 1 GB Arbeitsspeicher (2 GB, wenn PostgreSQL auf demsel
+- Betreiber: Die [Datenschutzerklärung](https://docs.rxresu.me/legal/privacy-policy) (zuletzt aktualisiert am 23. Dezember 2026) nennt für den gehosteten Dienst "Service Operator: Amruth Pillai" und gibt keine Postanschrift an; die [Nutzungsbedingungen](https://docs.rxresu.me/legal/terms-of-service) u
+- Aufsicht: Die Nutzungsbedingungen nennen für Datenschutzfragen den Berliner Beauftragten für Datenschutz und Informationsfreiheit; der Text der Datenschutzerklärung, den PromptQuorum gelesen hat, nennt weder eine Aufsichtsbehörde noch ein Datenschutzgesetz
+- Verbundene KI-Apps: Laut Erklärung erhalten Agenten und Apps, die Sie über MCP oder die API verbinden (etwa Claude, ChatGPT, Codex oder Cursor), die Daten, die ihre Berechtigungen abdecken, und verarbeiten sie nach den Bedingungen ihrer eigenen Anbieter; weiter heißt es "The Service does not sell th
+- Mobile App: Laut Erklärung werden PDF-Vorschauen und -Exporte auf dem Gerät erstellt, andere Exporte und Prüfungen können Inhalte an den gewählten Server senden, und die App fragt vor KI-Vorgängen um Erlaubnis
+- Ihre Daten: Die [Dokumentation](https://docs.rxresu.me/guides/exporting-your-data) beschreibt einen Zip-Export von Dokumenten, Bewerbungen und Career-Daten; laut Erklärung können Sie Ihr Konto unter Settings → Account löschen
+- Das Verzeichnis enthält keinen weiteren Lebenslauf-Baukasten; die nächsten Vergleiche im Verzeichnis sind daher andere Schreib- und E-Mail-Assistenten. Zwei Open-Source-Projekte außerhalb des Verzeichnisses, hier nach ihren eigenen Seiten beschrieben, behandeln Lebensläufe direkt. Den vollständigen 
+- **[Oleafly](https://oleafly.com)** — ein kostenloser Desktop-Editor für LaTeX-, Typst- und Markdown-Arbeiten mit optionalen KI-Agenten; für wissenschaftliches Schreiben statt für Lebensläufe. Siehe die [Oleafly-Rezension](/de/power-local-llm/oleafly-review).
+- **Local AI Mail** — ein früher Android-E-Mail-Client, der mit KI auf dem Gerät zusammenfasst, übersetzt und Antworten entwirft; ein Mail-Tool, kein Dokumenten-Baukasten. Siehe die [Local-AI-Mail-Rezension](/de/power-local-llm/local-ai-mail-review).
+- **Agentic Inbox** — ein selbst gehosteter E-Mail-Client mit einem KI-Agenten, der Antworten entwirft; wie Reactive Resume kann er auf einer Infrastruktur laufen, die Sie kontrollieren. Siehe die [Agentic-Inbox-Rezension](/de/power-local-llm/agentic-inbox-review).
+- **[JSON Resume](https://jsonresume.org)** — laut eigener Website ein offener Lebenslauf-Standard, kostenlos und quelloffen; das Reactive-Resume-README nennt JSON Resume als Importformat. PromptQuorum hat es nicht getestet.
+- **[RenderCV](https://rendercv.com)** — laut [GitHub-README](https://github.com/rendercv/rendercv) schreiben Sie einen Lebenslauf als YAML und führen RenderCV aus, um ein PDF zu erhalten; ein dateibasierter, MIT-lizenzierter Weg statt eines Web-Editors. PromptQuorum hat es nicht getestet.
+- Laut README ist KI optional: JSON-, LinkedIn- und lesbare PDF-Importe funktionieren ohne KI, während Word-Importe einen verbundenen Anbieter brauchen.
+- Verkauft Reactive Resume meine Lebenslaufdaten?
+- Die Quellen enthalten keine pauschale Ja-oder-Nein-Aussage. Das README nennt "no tracking, no ads, and no paid tier" (kein Tracking, keine Werbung, keinen Bezahltarif); laut Datenschutzerklärung hat der gehostete Dienst standardmäßig keine eingebaute verhaltensbasierte Werbung und keine Analysediens
+- Bedeutet ein hoher ATS-Checker-Wert, dass mein Lebenslauf die Bewerbersoftware besteht?
+- Laut Dokumentation spiegelt der Wert wider, wie zuverlässig sich Text aus der Datei auslesen lässt, nicht Ihre Chancen auf die Stelle. Der Checker läuft im Browser, nimmt PDFs bis 25 MB an und kann passwortgeschützte PDFs nicht prüfen; die Datei wird laut Dokumentation nicht hochgeladen. Ein Wert ab
+- Funktioniert Reactive Resume mit Japanisch, Koreanisch, Arabisch oder anderen Schriften?
+- Laut Dokumentation sind Schriften für Chinesisch, Japanisch, Koreanisch, Arabisch, Hebräisch und weitere Schriftsysteme enthalten, fehlende Zeichen fallen auf eine passende Noto-Schrift zurück, und die Spracheinstellung spiegelt das Layout für Rechts-nach-links-Sprachen wie Arabisch und Hebräisch un
+- https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3
+- Release-Hinweise zum zuletzt gelesenen Release vom 17. Dezember 2026.
+- Angaben zu Datenverarbeitung, KI-Anbieter und Aufbewahrung, zuletzt aktualisiert am 23. Dezember 2026.
+- iOS-Eintrag (US-Storefront): kostenlos, Version 1.0.3, aktualisiert am 18. Dezember 2026, iOS 17.4 oder neuer.
+- https://play.google.com/store/apps/details?id=me.rxresu
+- Reactive Resume bei Google Play
+- Android-Eintrag (US-Storefront, englisch): aktualisiert am 18. Dezember 2026.
+- https://docs.rxresu.me/self-hosting/docker
+- Anforderungen, Pflichteinstellungen, Ports und Registrierungs-Schalter.
+- https://docs.rxresu.me/guides/using-the-ats-checker
+- Anleitung zum ATS-Checker
+- Bedeutung des Wertes, Dateigrenzen und Prüfung im Browser.
+- https://docs.rxresu.me/guides/customizing-typography
+- Schriften für nicht-lateinische Schriftsysteme und Silbentrennung.
+- https://docs.rxresu.me/use-cases/privacy-focused-resume-builder
+- Datenschutzorientierter Lebenslauf-Baukasten
+- Aussagen zu privaten Dokumenten, Suchmaschinen und KI mit eigenem Anbieter.
+- https://github.com/rendercv/rendercv
+- README: Lebenslauf als YAML, PDF-Ausgabe; MIT-Lizenz.
+- Offener Lebenslauf-Standard, beschrieben auf der eigenen Website.
+- [Oleafly-Rezension](/de/power-local-llm/oleafly-review) — ein kostenloser Desktop-Editor für Arbeiten mit optionalen KI-Agenten.
+- [Agentic-Inbox-Rezension](/de/power-local-llm/agentic-inbox-review) — ein selbst gehosteter E-Mail-Client mit KI-Agent.
+- Avis sur Reactive Resume : créateur de CV gratuit et open source
+- Avis sur Reactive Resume : créateur de CV open source
+- Reactive Resume ([rxresu.me](https://rxresu.me), code source sur [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) est une application web gratuite et open source pour rédiger des CV et des lettres de motivation, les vérifier et suivre vos candidatures
+- Avis sur Reactive Resume d\'après son README, sa doc et sa politique de confidentialité : CV MIT, Docker, vérificateur ATS, IA facultative. Non testé.
+- **Selon son README (lu le 23 décembre 2026), Reactive Resume est un créateur de CV et de lettres gratuit (licence MIT), utilisable en ligne sur [rxresu.me](https://rxresu.me), sur iOS, Android ou votre serveur.** L'IA passe par un fournisseur que vous connectez ; la confidentialité dépend de son act
+- Selon son README, Reactive Resume est un créateur de CV et de lettres de motivation gratuit et open source, avec suivi des candidatures, sans traçage, sans publicité et sans offre payante ; l\'hébergement et l\'usage d\'un fournisseur d\'IA peuvent avoir leurs propres coûts.
+- Le dépôt GitHub compte environ ${ST.fr('reactive-resume')} étoiles ; sa dernière version est la v6.1.3 (17 décembre 2026)
+- Selon son README, Reactive Resume est un créateur de CV et de lettres de motivation gratuit, sous licence MIT, avec suivi des candidatures, utilisable en ligne, sur iOS et Android ou sur votre propre serveur.
+- Vous rédigez votre CV à côté d\'un aperçu en direct de la page finale, choisissez un modèle, puis le téléchargez comme fichier ou partagez un lien. Selon le README, l\'assistant d\'IA est facultatif et passe par un fournisseur que vous connectez vous-même.
+- Version actuelle : le projet en est à la version 6 ; la dernière version publiée sur GitHub est la v6.1.3 du 17 décembre 2026, dont les notes décrivent l\'examen d\'offres à partir d\'une recherche enregistrée, la recherche web dans les discussions Career et un export PDF plus fiable
+- Modèle d\'IA : selon la documentation, Reactive Resume n\'inclut pas de modèle d\'IA intégré ; l\'assistant passe par un fournisseur que vous connectez
+- **Discussions Career** — selon les notes de la v6.1.3, des discussions avec recherche web facultative, où vous relisez la requête avant son envoi, et l\'examen d\'offres à partir d\'une recherche enregistrée ; selon le README, la recherche d\'offres par mots-clés peut passer par Firecrawl, Tavily ou
+- [status.rxresu.me](https://status.rxresu.me)
+- La dernière version est la **6.1.3**, publiée le 17 décembre 2026, et la dernière mise à jour en amont est le dernier commit du 23 décembre 2026, selon [GitHub](https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3), lu le 23 décembre 2026. La fiche App Store (boutique des États-Uni
+- Ces étapes suivent le Quick Start du [README](https://github.com/reactive-resume/reactive-resume), lu le 23 décembre 2026 ; PromptQuorum ne les a pas exécutées. Pour des images publiées, utilisez plutôt le [guide Docker](https://docs.rxresu.me/self-hosting/docker).
+- Selon le [guide Docker](https://docs.rxresu.me/self-hosting/docker), une installation avec les images publiées demande deux conteneurs (l\'application et PostgreSQL) et trois réglages obligatoires (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), au moins 1 vCPU et 1 Go de mémoire (2 Go si PostgreSQL tour
+- Exploitant : la [politique de confidentialité](https://docs.rxresu.me/legal/privacy-policy) (dernière mise à jour le 23 décembre 2026) mentionne « Service Operator: Amruth Pillai » pour le service hébergé et n\'indique aucune adresse postale ; les [conditions d\'utilisation](https://docs.rxresu.me/l
+- Autorité : les conditions désignent le Commissaire berlinois à la protection des données et à la liberté d\'information pour les questions de protection des données ; le texte de la politique de confidentialité lu par PromptQuorum ne mentionne pas d\'autorité de contrôle ni de loi sur la protection 
+- Applications d\'IA connectées : selon la politique, les agents et applications que vous connectez via MCP ou l\'API, comme Claude, ChatGPT, Codex ou Cursor, reçoivent les données couvertes par leurs autorisations et les traitent selon les conditions de leurs propres fournisseurs ; elle ajoute « The 
+- Application mobile : selon la politique, les aperçus et exports PDF sont générés sur l\'appareil, d\'autres exports et vérifications peuvent envoyer du contenu au serveur choisi, et l\'application demande l\'autorisation avant les opérations d\'IA
+- Vos données : la [documentation](https://docs.rxresu.me/guides/exporting-your-data) décrit un export zip des documents, candidatures et données Career ; selon la politique, vous pouvez supprimer votre compte sous Settings → Account
+- L\'annuaire ne contient aucun autre créateur de CV ; les comparaisons les plus proches dans l\'annuaire sont donc d\'autres assistants d\'écriture et de messagerie. Deux projets open source hors de l\'annuaire, décrits d\'après leurs propres pages, traitent directement des CV. Voir l\'[Annuaire IA l
+- **[Oleafly](https://oleafly.com)** — un éditeur de bureau gratuit pour articles LaTeX, Typst et Markdown avec agents IA optionnels ; pour l\'écriture scientifique plutôt que les CV. Voir l\'[avis sur Oleafly](/fr/power-local-llm/oleafly-review).
+- **Local AI Mail** — un client e-mail Android encore très récent qui résume, traduit et rédige des réponses avec une IA sur l\'appareil ; un outil de messagerie, pas un créateur de documents. Voir l\'[avis sur Local AI Mail](/fr/power-local-llm/local-ai-mail-review).
+- **Agentic Inbox** — un client e-mail auto-hébergé avec un agent IA qui rédige des réponses ; comme Reactive Resume, il peut tourner sur une infrastructure que vous maîtrisez. Voir l\'[avis sur Agentic Inbox](/fr/power-local-llm/agentic-inbox-review).
+- **[JSON Resume](https://jsonresume.org)** — selon son propre site, un standard ouvert de CV, gratuit et open source ; le README de Reactive Resume cite JSON Resume parmi les formats d\'import. PromptQuorum ne l\'a pas testé.
+- **[RenderCV](https://rendercv.com)** — selon son [README GitHub](https://github.com/rendercv/rendercv), vous écrivez un CV en YAML puis lancez RenderCV pour obtenir un PDF ; une approche par fichier sous licence MIT plutôt qu\'un éditeur web. PromptQuorum ne l\'a pas testé.
+- Selon le README, l\'IA est facultative : les imports JSON, LinkedIn et PDF lisibles fonctionnent sans IA, tandis que les imports Word nécessitent un fournisseur connecté.
+- Reactive Resume vend-il les données de mon CV ?
+- Les sources ne contiennent pas de réponse globale par oui ou par non. Le README indique « no tracking, no ads, and no paid tier » (pas de traçage, pas de publicité, pas d\'offre payante) ; selon la politique de confidentialité, le service hébergé n\'inclut par défaut aucune publicité comportementale
+- Un score élevé au vérificateur ATS garantit-il que mon CV passe les logiciels de recrutement ?
+- Selon la documentation, le score reflète la fiabilité avec laquelle le texte sort du fichier, pas vos chances d\'obtenir le poste. Le vérificateur s\'exécute dans le navigateur, accepte des PDF jusqu\'à 25 Mo et ne peut pas vérifier les PDF protégés par mot de passe ; selon la documentation, le fich
+- Reactive Resume fonctionne-t-il pour le japonais, le coréen, l\'arabe ou d\'autres écritures ?
+- Selon la documentation, des polices pour le chinois, le japonais, le coréen, l\'arabe, l\'hébreu et d\'autres écritures sont incluses, les caractères manquants basculent vers une police Noto adaptée, et le réglage de langue inverse la mise en page pour les langues s\'écrivant de droite à gauche comm
+- https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3
+- Notes de version de la dernière version lue, publiée le 17 décembre 2026.
+- Déclarations sur le traitement des données, le fournisseur d\'IA et la conservation, dernière mise à jour le 23 décembre 2026.
+- Fiche iOS (boutique des États-Unis) : gratuite, version 1.0.3, mise à jour le 18 décembre 2026, iOS 17.4 ou plus récent.
+- https://play.google.com/store/apps/details?id=me.rxresu
+- Reactive Resume sur Google Play
+- Fiche Android (boutique des États-Unis, en anglais) : mise à jour le 18 décembre 2026.
+- https://docs.rxresu.me/self-hosting/docker
+- Auto-hébergement avec Docker
+- Prérequis, réglages obligatoires, ports et option d\'inscription.
+- https://docs.rxresu.me/guides/using-the-ats-checker
+- Guide du vérificateur ATS
+- Sens du score, limites de fichier et vérification dans le navigateur.
+- https://docs.rxresu.me/guides/customizing-typography
+- Polices pour les écritures non latines et césure.
+- https://docs.rxresu.me/use-cases/privacy-focused-resume-builder
+- Créateur de CV axé sur la confidentialité
+- Déclarations sur les documents privés, les moteurs de recherche et l\'IA avec votre propre fournisseur.
+- https://github.com/rendercv/rendercv
+- README : CV en YAML, sortie PDF ; licence MIT.
+- Standard ouvert de CV, décrit sur son propre site.
+- [Avis sur Agentic Inbox](/fr/power-local-llm/agentic-inbox-review) — un client e-mail auto-hébergé avec agent IA.
+- Reactive Resume（[rxresu.me](https://rxresu.me)、ソースコードは[github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)）は、履歴書とカバーレターの作成、チェック、応募管理ができる無料のオープンソースWebアプリです。ホスト型サービスの利用、iOS／Androidアプリのインストール、自分のサーバーでの運用のいずれも選べます。このレビューでは、機能、入手方法、ライセンス、価格とプライバシーに関する記載、ディレクトリ内
+- Reactive ResumeのレビューをREADME・ドキュメント・プライバシーポリシーから作成。MITの履歴書作成ツール、Docker、ATSチェッカー、任意のAI。実際には試していません。
+- **READMEによると（2026年12月23日に読み取った内容）、Reactive Resumeは、[rxresu.me](https://rxresu.me)でのオンライン利用、iOS／Androidアプリ、自分のサーバーでの運用のいずれでも使える、MITライセンスの無料の履歴書・カバーレター作成ツールです。** AI機能は自分で接続したプロバイダーを使うため、プライバシーはAIを有効にするかどうかで変わります。
+- READMEによると、Reactive Resumeは応募管理機能を備えた無料のオープンソースの履歴書・カバーレター作成ツールで、トラッキングも広告も有料プランもないとされています。ホスティングやAIプロバイダーの利用には別途費用がかかる場合があります。
+- GitHubリポジトリのスターは約${ST.ja('reactive-resume')}で、最新リリースはv6.1.3（2026年12月17日）です
+- READMEによると、Reactive Resumeは応募管理機能を備えたMITライセンスの無料の履歴書・カバーレター作成ツールで、オンライン、iOS／Android、または自分のサーバーで使えます。
+- 完成ページのライブプレビューを見ながら履歴書を書き、テンプレートを選び、ファイルとしてダウンロードするかリンクで共有します。READMEによると、AIアシスタントは任意で、自分で接続したプロバイダーを使います。
+- 最新の系統：プロジェクトはバージョン6で、GitHubの最新リリースは2026年12月17日公開のv6.1.3です。リリースノートには、保存した検索からの求人レビュー、Careerチャットでのウェブ調査、より確実なPDF出力が記載されています
+- AIモデル：ドキュメントによると、Reactive Resumeは組み込みのAIモデルを含みません。アシスタントは自分で接続したプロバイダーを使います
+- **Careerチャット** — v6.1.3のリリースノートによると、送信前に検索クエリを確認できる任意のウェブ調査付きチャットと、保存した検索からの求人レビューがあります。READMEによると、求人のキーワード検索は設定すればFirecrawl、Tavily、Exaを使えます
+- [status.rxresu.me](https://status.rxresu.me)
+- 最新リリースは**6.1.3**で、2026年12月17日に公開されました。上流の最終更新は2026年12月23日の最新コミットです（[GitHub](https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3)、2026年12月23日に読み取った内容）。App Storeの掲載（米国ストア）ではiOSアプリはバージョン1.0.3で、2026年12月18日に更新され、iOSまたはiPadOS 17.4以降が必要です。Google Playの掲載（米国ストア、英語）にも2026年12月18日の更新が表示されています
+- 以下の手順は[README](https://github.com/reactive-resume/reactive-resume)のQuick Start（2026年12月23日に読み取った内容）に沿っています。PromptQuorumは実行していません。公開済みイメージを使う場合は、代わりに[Dockerガイド](https://docs.rxresu.me/self-hosting/docker)を参照してください。
+- [Dockerガイド](https://docs.rxresu.me/self-hosting/docker)によると、公開済みイメージでの構成には2つのコンテナ（アプリとPostgreSQL）と3つの必須設定（`APP_URL`、`DATABASE_URL`、`AUTH_SECRET`）、1 vCPU以上、メモリ1 GB以上（PostgreSQLを同じホストで動かす場合は2 GB）、起動時のディスク10 GBが必要です。イメージはlinux/amd64とlinux/arm64向けが挙げられており、ローカルでの試用を超える場合はドメインとHTTPSのリバースプロキシが推奨されています。Comp
+- 運営者：[プライバシーポリシー](https://docs.rxresu.me/legal/privacy-policy)（2026年12月23日最終更新）は、ホスト型サービスについて「Service Operator: Amruth Pillai」と記載し、住所は記載していません。[利用規約](https://docs.rxresu.me/legal/terms-of-service)は、ドイツ連邦共和国の法律に準拠すると述べています
+- 監督機関：利用規約はデータ保護に関する事項についてベルリンのデータ保護・情報自由コミッショナーを挙げています。PromptQuorumが読んだプライバシーポリシーの本文には、監督機関やデータ保護法の記載はありません
+- 接続したAIアプリ：ポリシーによると、MCPやAPIで接続したエージェントやアプリ（Claude、ChatGPT、Codex、Cursorなど）は、権限の範囲のデータを受け取り、それぞれのプロバイダーの規約に従って処理します。ポリシーは「The Service does not sell this data or use it for advertising」（サービスはこのデータを販売せず、広告にも使わない）と付け加えています
+- モバイルアプリ：ポリシーによると、PDFのプレビューと出力は端末上で生成され、その他の出力やチェックでは選択したサーバーにコンテンツが送られることがあり、AI処理の前にはアプリが許可を求めます
+- データ：[ドキュメント](https://docs.rxresu.me/guides/exporting-your-data)には、書類・応募・Careerデータをzipで書き出す機能が記載されており、ポリシーによると、Settings → Accountからアカウントを削除できます
+- ディレクトリには他の履歴書作成ツールがないため、ディレクトリ内で最も近い比較対象は他の文章作成・メール支援ツールです。ディレクトリ外では、履歴書を直接扱う2つのオープンソースプロジェクトを、それぞれの公式ページに基づいて紹介します。全カタログは[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- **[JSON Resume](https://jsonresume.org)** — 公式サイトによると、無料でオープンソースの履歴書オープン標準です。Reactive ResumeのREADMEはインポート形式としてJSON Resumeを挙げています。PromptQuorumは試していません。
+- **[RenderCV](https://rendercv.com)** — [GitHubのREADME](https://github.com/rendercv/rendercv)によると、履歴書をYAMLで書いてRenderCVを実行するとPDFが得られます。MITライセンスの、Webエディタではなくファイルベースの方法です。PromptQuorumは試していません。
+- Reactive ResumeはAIプロバイダーなしで使えますか？
+- READMEによると、AIは任意です。JSON、LinkedIn、読み取れるPDFのインポートはAIなしで動作し、Wordのインポートには接続済みのプロバイダーが必要です。
+- Reactive Resumeは履歴書のデータを販売しますか？
+- 情報源に、はい・いいえで一括して答える記述はありません。READMEには「no tracking, no ads, and no paid tier」（トラッキングなし、広告なし、有料プランなし）とあります。プライバシーポリシーによると、ホスト型サービスには標準では行動ターゲティング広告や第三者分析が組み込まれておらず、接続したAIアプリが受け取るデータについては「The Service does not sell this data or use it for advertising」と記載されています。ドキュメントによると、公開ページは「Show in search engines」をオン
+- ATSチェッカーのスコアが高ければ、採用ソフトを通過できますか？
+- ドキュメントによると、スコアはファイルからテキストをどれだけ確実に取り出せるかを示すもので、採用の可能性を示すものではありません。チェッカーはブラウザー内で動作し、25 MBまでのPDFを受け付け、パスワード保護されたPDFはチェックできません。ドキュメントによると、ファイルはアップロードされません。スコア80以上で減点対象の問題がない場合は「Reads cleanly」と表示されます。
+- Reactive Resumeは日本語や韓国語、アラビア語などの文字に対応していますか？
+- ドキュメントによると、中国語、日本語、韓国語、アラビア語、ヘブライ語などの文字用フォントが含まれ、足りない文字は適切なNotoフォントに切り替わります。また、言語設定はアラビア語やヘブライ語のような右から左に書く言語でレイアウトを反転し、任意のハイフネーションの規則も決めます（ドイツ語のように長い複合語のある言語向け）。画面は50以上の言語で提供され、リポジトリにはドイツ語・日本語・韓国語の言語ファイルがあります。日本の就職活動で使う履歴書や職務経歴書の様式については、PromptQuorumが2026年12月23日に読み取ったREADMEとドキュメントに、専用テンプレートの記載は見つかりませ
+- https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3
+- 読み取った最新リリースのリリースノート（2026年12月17日公開）。
+- データの扱い、AIプロバイダー、保持に関する記載。2026年12月23日最終更新。
+- iOSの掲載（米国ストア）：無料、バージョン1.0.3、2026年12月18日更新、iOS 17.4以降。
+- https://play.google.com/store/apps/details?id=me.rxresu
+- Google PlayのReactive Resume
+- Androidの掲載（米国ストア、英語）：2026年12月18日更新。
+- https://docs.rxresu.me/self-hosting/docker
+- https://docs.rxresu.me/guides/using-the-ats-checker
+- スコアの意味、ファイルの制限、ブラウザー内でのチェック。
+- https://docs.rxresu.me/guides/customizing-typography
+- https://docs.rxresu.me/use-cases/privacy-focused-resume-builder
+- 非公開が標準であることや検索エンジン、独自プロバイダーのAIに関する記載。
+- https://github.com/rendercv/rendercv
+- README：YAMLで書く履歴書、PDF出力。MITライセンス。
+- Reactive Resume 点评：免费开源的简历制作工具
+- Reactive Resume 点评：免费开源的简历制作工具
+- Reactive Resume（[rxresu.me](https://rxresu.me)，源代码见 [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)）是一款免费开源的网页应用，可用于撰写简历和求职信、检查内容并跟踪求职申请。您可以使用托管服务、安装 iOS 或 Android 应用，也可以在自己的服务器上运行整个应用。本评测涵盖它的功能、获取方式、许可证、价格与隐私说明，以及它在目录中与其他写作工具的位置。PromptQuorum 没有亲自实测该应
+- Reactive Resume 点评：依据 README、文档和隐私政策，介绍 MIT 许可的简历制作工具、Docker 自托管、ATS 检查器与可选 AI。PromptQuorum 未实测。
+- **根据其 README（读取于 2026 年 12 月 23 日），Reactive Resume 是一款免费、采用 MIT 许可的简历与求职信制作工具，可通过 [rxresu.me](https://rxresu.me) 在线使用，也可用 iOS 和 Android 应用，或部署在您自己的服务器上。** 其 AI 功能使用您自行连接的服务商，因此隐私情况取决于您是否启用。
+- 根据其 README，Reactive Resume 是一款免费开源的简历与求职信制作工具，带有求职申请管理；README 称其无用户追踪、无广告、无付费档，托管和 AI 服务商的使用可能另有费用。
+- GitHub 仓库约有 ${ST.zh('reactive-resume')} 个星标，最新版本为 v6.1.3（2026 年 12 月 17 日）
+- 根据其 README，Reactive Resume 是一款免费、采用 MIT 许可、带求职申请管理的简历与求职信制作工具，可在线使用、用于 iOS 和 Android，或部署在您自己的服务器上。
+- 您在成品页面的实时预览旁撰写简历，选择模板，然后下载为文件或分享链接。根据 README，AI 助手为可选功能，使用您自行连接的服务商。
+- 当前版本线：项目处于第 6 版；GitHub 最新发布为 2026 年 12 月 17 日的 v6.1.3，其发布说明提到了基于已保存搜索的职位复核、Career 聊天中的网络调研，以及更可靠的 PDF 导出
+- AI 模型：根据文档，Reactive Resume 不包含内置 AI 模型；助手使用您自行连接的服务商
+- **Career 聊天** — 根据 v6.1.3 发布说明，可进行带可选网络调研的聊天（发送前您可复核搜索查询），并可基于已保存的搜索复核职位；根据 README，职位关键词搜索可使用 Firecrawl、Tavily 或 Exa（需自行配置）
+- [status.rxresu.me](https://status.rxresu.me)
+- 最新版本为 **6.1.3**，发布于 2026 年 12 月 17 日；上游最近一次更新是 2026 年 12 月 23 日的最新提交，来源 [GitHub](https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3)，读取于 2026 年 12 月 23 日。App Store 页面（美国区）显示 iOS 应用版本为 1.0.3，更新于 2026 年 12 月 18 日，要求 iOS 或 iPadOS 17.4 及以上；Google Play 页面（美国区，英文）显示更新于 2026 年 12 月 18 日
+- 以下步骤依据 [README](https://github.com/reactive-resume/reactive-resume) 的 Quick Start（读取于 2026 年 12 月 23 日）；PromptQuorum 未运行过这些步骤。如需使用已发布的镜像，请改看 [Docker 指南](https://docs.rxresu.me/self-hosting/docker)。
+- 根据 [Docker 指南](https://docs.rxresu.me/self-hosting/docker)，使用已发布镜像的部署需要两个容器（应用和 PostgreSQL）、三项必填设置（`APP_URL`、`DATABASE_URL`、`AUTH_SECRET`），至少 1 个 vCPU 和 1 GB 内存（PostgreSQL 与应用在同一主机时为 2 GB），起步需要 10 GB 磁盘。指南列出了 linux/amd64 和 linux/arm64 镜像；超出本地试用时，建议使用域名并配置 HTTPS 反向代理。Compose 示例发布了 3000 端口，而 Docker 除非
+- 运营方：[隐私政策](https://docs.rxresu.me/legal/privacy-policy)（最近更新于 2026 年 12 月 23 日）为托管服务列出“Service Operator: Amruth Pillai”，未给出邮寄地址；[服务条款](https://docs.rxresu.me/legal/terms-of-service)称其受德意志联邦共和国法律管辖
+- 监管机构：服务条款就数据保护事宜提到柏林数据保护与信息自由专员；PromptQuorum 读取的隐私政策文本中未提及监管机构或数据保护法律
+- 已连接的 AI 应用：根据政策，您通过 MCP 或 API 连接的智能体和应用（如 Claude、ChatGPT、Codex 或 Cursor）会收到其权限所涵盖的数据，并按各自服务商的条款处理；政策补充称“The Service does not sell this data or use it for advertising”（该服务不出售这些数据，也不将其用于广告）
+- 移动应用：根据政策，PDF 预览和导出在设备上生成，其他导出和检查可能把内容发送到您选择的服务器，应用在 AI 操作前会请求许可
+- 您的数据：[文档](https://docs.rxresu.me/guides/exporting-your-data)介绍了可将文档、求职申请和 Career 数据导出为 zip；根据政策，您可在 Settings → Account 中删除账户
+- 目录中没有其他简历制作工具，因此目录内最接近的对比对象是其他写作和邮件助手。目录之外有两个直接处理简历的开源项目，以下依据它们各自的页面介绍。完整目录见[本地 AI 目录](/zh/directory)。
+- **Local AI Mail** — 一款处于早期阶段的 Android 邮件客户端，用设备端 AI 总结、翻译并起草回复；是邮件工具，不是文档制作工具。参见 [Local AI Mail 点评](/zh/power-local-llm/local-ai-mail-review)。
+- **Agentic Inbox** — 带 AI 智能体起草回复的自托管邮件客户端；和 Reactive Resume 一样，可以运行在您掌控的基础设施上。参见 [Agentic Inbox 点评](/zh/power-local-llm/agentic-inbox-review)。
+- **[JSON Resume](https://jsonresume.org)** — 根据其官网，是一个免费开源的简历开放标准；Reactive Resume 的 README 将 JSON Resume 列为导入格式。PromptQuorum 未测试过。
+- **[RenderCV](https://rendercv.com)** — 根据其 [GitHub README](https://github.com/rendercv/rendercv)，您用 YAML 编写简历，再运行 RenderCV 生成 PDF；这是一种采用 MIT 许可、基于文件而非网页编辑器的方式。PromptQuorum 未测试过。
+- Reactive Resume 可以不连接任何 AI 服务商使用吗？
+- 根据 README，AI 是可选的：JSON、LinkedIn 和可读 PDF 的导入无需 AI，而 Word 导入需要已连接的服务商。
+- Reactive Resume 会出售我的简历数据吗？
+- 资料中没有笼统的“是”或“否”的表述。README 写有“no tracking, no ads, and no paid tier”（无追踪、无广告、无付费档）；根据隐私政策，托管服务默认不内置行为广告或第三方分析，并就已连接 AI 应用收到的数据写明“The Service does not sell this data or use it for advertising”。根据文档，除非您开启“Show in search engines”，公开页面会请求搜索引擎不要收录简历。PromptQuorum 未测试该服务；上传敏感数据前，请自行阅读[隐私政策](https://docs.rxr
+- ATS 检查器得分高，是否意味着我的简历能通过招聘软件？
+- 根据文档，分数反映的是文本能多可靠地从文件中提取出来，而不是您获得职位的机会。检查器在浏览器中运行，接受最大 25 MB 的 PDF，无法检查受密码保护的 PDF；根据文档，文件不会被上传。得分不低于 80 且没有计分问题时，会显示“Reads cleanly”。
+- Reactive Resume 支持日文、韩文、阿拉伯文等文字吗？
+- 根据文档，其中包含中文、日文、韩文、阿拉伯文、希伯来文等文字的字体，缺失的字符会回退到合适的 Noto 字体；语言设置会为阿拉伯语、希伯来语等从右到左的语言镜像版面，并决定可选连字符断词的规则（适用于德语等复合词较长的语言）。界面提供 50 多种语言，仓库中有德语、日语和韩语的语言文件。PromptQuorum 于 2026 年 12 月 23 日读取的 README 和文档中，没有提及 Europass 等地区格式模板；PromptQuorum 未测试上述任何内容。
+- https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3
+- 所读取最新版本的发布说明，发布于 2026 年 12 月 17 日。
+- 数据处理、AI 服务商和保留期限的说明，最近更新于 2026 年 12 月 23 日。
+- iOS 页面（美国区）：免费，版本 1.0.3，更新于 2026 年 12 月 18 日，要求 iOS 17.4 及以上。
+- https://play.google.com/store/apps/details?id=me.rxresu
+- Google Play 上的 Reactive Resume
+- Android 页面（美国区，英文）：更新于 2026 年 12 月 18 日。
+- https://docs.rxresu.me/self-hosting/docker
+- https://docs.rxresu.me/guides/using-the-ats-checker
+- https://docs.rxresu.me/guides/customizing-typography
+- https://docs.rxresu.me/use-cases/privacy-focused-resume-builder
+- 关于默认私密、搜索引擎及自带服务商 AI 的说明。
+- https://github.com/rendercv/rendercv
+- README：用 YAML 编写简历，输出 PDF；MIT 许可。
+- [Agentic Inbox 点评](/zh/power-local-llm/agentic-inbox-review) — 带 AI 智能体的自托管邮件客户端。
+- Reactive Resume ([rxresu.me](https://rxresu.me), código fuente en [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) es una aplicación web gratuita y de código abierto para redactar currículos y cartas de presentación, revisarlos y hacer seguimiento de 
+- Reseña de Reactive Resume según su README, docs y política de privacidad: creador de CV MIT, Docker, comprobador ATS, IA opcional. Sin probar.
+- **Según su README (leído el 23 de diciembre de 2026), Reactive Resume es un creador de CV y cartas gratuito con licencia MIT, usable en línea en [rxresu.me](https://rxresu.me), en iOS, Android o tu servidor.** Su IA usa un proveedor que conectas; la privacidad depende de activarla.
+- Según su README, Reactive Resume es un creador de CV y cartas de presentación gratuito y de código abierto, con seguimiento de candidaturas, sin rastreo, sin anuncios y sin plan de pago; el alojamiento y el uso de un proveedor de IA pueden tener sus propios costes.
+- El repositorio de GitHub tiene unas ${ST.es('reactive-resume')} estrellas; su última versión es la v6.1.3 (17 de diciembre de 2026)
+- Según su README, Reactive Resume es un creador de CV y cartas de presentación gratuito con licencia MIT y seguimiento de candidaturas que puedes usar en línea, en iOS y Android o en tu propio servidor.
+- Escribes tu CV junto a una vista previa en vivo de la página final, eliges una plantilla y lo descargas como archivo o compartes un enlace. Según el README, el asistente de IA es opcional y usa un proveedor que conectas tú.
+- Versión actual: el proyecto está en la versión 6; la última versión en GitHub es la v6.1.3 del 17 de diciembre de 2026, cuyas notas describen la revisión de ofertas a partir de una búsqueda guardada, la investigación web en los chats de Career y una exportación a PDF más fiable
+- Modelo de IA: según la documentación, Reactive Resume no incluye un modelo de IA integrado; el asistente usa un proveedor que conectas
+- **Chats de Career** — según las notas de la v6.1.3, chats con investigación web opcional en los que revisas la consulta antes de enviarla, y revisión de ofertas a partir de una búsqueda guardada; según el README, la búsqueda de ofertas por palabras clave puede usar Firecrawl, Tavily o Exa, si la con
+- [status.rxresu.me](https://status.rxresu.me)
+- La última versión es la **6.1.3**, publicada el 17 de diciembre de 2026, y la última actualización upstream fue el último commit del 23 de diciembre de 2026, según [GitHub](https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3), leído el 23 de diciembre de 2026. La ficha de App Stor
+- Estos pasos siguen el Quick Start del [README](https://github.com/reactive-resume/reactive-resume), leído el 23 de diciembre de 2026; PromptQuorum no los ha ejecutado. Para imágenes publicadas, usa en su lugar la [guía de Docker](https://docs.rxresu.me/self-hosting/docker).
+- Según la [guía de Docker](https://docs.rxresu.me/self-hosting/docker), una instalación con imágenes publicadas necesita dos contenedores (la app y PostgreSQL) y tres ajustes obligatorios (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), al menos 1 vCPU y 1 GB de memoria (2 GB si PostgreSQL está en el mism
+- Operador: la [política de privacidad](https://docs.rxresu.me/legal/privacy-policy) (última actualización el 23 de diciembre de 2026) indica "Service Operator: Amruth Pillai" para el servicio alojado y no da dirección postal; los [términos](https://docs.rxresu.me/legal/terms-of-service) dicen que se 
+- Autoridad: los términos nombran al Comisionado de Berlín para la Protección de Datos y la Libertad de Información en materia de protección de datos; el texto de la política de privacidad que leyó PromptQuorum no cita ninguna autoridad de control ni ley de protección de datos
+- IA conectada: según la política, los agentes y las apps que conectas mediante MCP o la API, como Claude, ChatGPT, Codex o Cursor, reciben los datos que cubren sus permisos y los tratan según las condiciones de sus propios proveedores; añade "The Service does not sell this data or use it for advertis
+- App móvil: según la política, las vistas previas y exportaciones en PDF se generan en el dispositivo, otras exportaciones y comprobaciones pueden enviar contenido al servidor que elijas, y la app pide permiso antes de las operaciones de IA
+- Tus datos: la [documentación](https://docs.rxresu.me/guides/exporting-your-data) describe una exportación en zip de documentos, candidaturas y datos de Career; según la política, puedes eliminar tu cuenta en Settings → Account
+- El directorio no incluye otro creador de CV, así que las comparaciones más cercanas dentro del directorio son otros asistentes de escritura y correo. Dos proyectos de código abierto fuera del directorio, descritos según sus propias páginas, tratan directamente los CV. Consulta el [Directorio de IA l
+- **[JSON Resume](https://jsonresume.org)** — según su propio sitio, un estándar abierto de currículos, gratuito y de código abierto; el README de Reactive Resume lista JSON Resume entre los formatos de importación. PromptQuorum no lo ha probado.
+- **[RenderCV](https://rendercv.com)** — según su [README en GitHub](https://github.com/rendercv/rendercv), escribes un CV en YAML y ejecutas RenderCV para obtener un PDF; una vía basada en archivos con licencia MIT en lugar de un editor web. PromptQuorum no lo ha probado.
+- Según el README, la IA es opcional: las importaciones de JSON, LinkedIn y PDF legible funcionan sin IA, mientras que las de Word necesitan un proveedor conectado.
+- ¿Vende Reactive Resume los datos de mi CV?
+- Las fuentes no contienen una respuesta global de sí o no. El README dice "no tracking, no ads, and no paid tier" (sin rastreo, sin anuncios, sin plan de pago); según la política de privacidad, el servicio alojado no incluye por defecto publicidad conductual integrada ni analítica de terceros, y sobr
+- ¿Una puntuación alta en el comprobador ATS significa que mi CV supera el software de selección?
+- Según la documentación, la puntuación refleja con qué fiabilidad se extrae el texto del archivo, no tus posibilidades de conseguir el puesto. El comprobador se ejecuta en el navegador, acepta PDF de hasta 25 MB y no puede comprobar PDF protegidos con contraseña; según la documentación, el archivo no
+- ¿Funciona Reactive Resume con japonés, coreano, árabe u otras escrituras?
+- Según la documentación, se incluyen fuentes para chino, japonés, coreano, árabe, hebreo y otras escrituras, los caracteres que faltan recurren a una fuente Noto adecuada, y el ajuste de idioma refleja el diseño en los idiomas de derecha a izquierda como el árabe y el hebreo y fija las reglas de la s
+- https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3
+- Notas de la última versión leída, publicada el 17 de diciembre de 2026.
+- Declaraciones sobre tratamiento de datos, proveedor de IA y conservación, última actualización el 23 de diciembre de 2026.
+- Ficha de iOS (tienda de EE. UU.): gratis, versión 1.0.3, actualizada el 18 de diciembre de 2026, iOS 17.4 o posterior.
+- https://play.google.com/store/apps/details?id=me.rxresu
+- Reactive Resume en Google Play
+- Ficha de Android (tienda de EE. UU., en inglés): actualizada el 18 de diciembre de 2026.
+- https://docs.rxresu.me/self-hosting/docker
+- Autoalojamiento con Docker
+- Requisitos, ajustes obligatorios, puertos y opción de registros.
+- https://docs.rxresu.me/guides/using-the-ats-checker
+- Significado de la puntuación, límites de archivo y comprobación en el navegador.
+- https://docs.rxresu.me/guides/customizing-typography
+- Fuentes para escrituras no latinas y separación silábica.
+- https://docs.rxresu.me/use-cases/privacy-focused-resume-builder
+- Creador de CV centrado en la privacidad
+- Declaraciones sobre documentos privados, buscadores e IA con tu propio proveedor.
+- https://github.com/rendercv/rendercv
+- README: CV en YAML, salida en PDF; licencia MIT.
+- Estándar abierto de currículos, descrito en su propio sitio.
+- O Reactive Resume ([rxresu.me](https://rxresu.me), código-fonte em [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) é um aplicativo web gratuito e de código aberto para escrever currículos e cartas de apresentação, revisá-los e acompanhar candidaturas
+- Análise do Reactive Resume pelo README, docs e política de privacidade: criador de CV com licença MIT, Docker, verificador ATS, IA opcional. Não testado.
+- **Segundo o README (lido em 23 de dezembro de 2026), o Reactive Resume é um criador de currículos e cartas gratuito, sob licença MIT, usável via [rxresu.me](https://rxresu.me), no iOS, Android ou no seu servidor.** A IA usa um provedor que você conecta; a privacidade depende de ativá-la.
+- Segundo o README, o Reactive Resume é um criador de currículos e cartas de apresentação gratuito e de código aberto, com acompanhamento de candidaturas, sem rastreamento, sem anúncios e sem plano pago; a hospedagem e o uso de um provedor de IA podem ter custos próprios.
+- O repositório no GitHub tem cerca de ${ST.pt('reactive-resume')} estrelas; a versão mais recente é a v6.1.3 (17 de dezembro de 2026)
+- Segundo o README, o Reactive Resume é um criador de currículos e cartas de apresentação gratuito, sob licença MIT, com acompanhamento de candidaturas, que você pode usar online, no iOS e no Android ou no seu próprio servidor.
+- Você escreve o currículo ao lado de uma prévia ao vivo da página final, escolhe um modelo e o baixa como arquivo ou compartilha um link. Segundo o README, o assistente de IA é opcional e usa um provedor que você mesmo conecta.
+- Versão atual: o projeto está na versão 6; a versão mais recente no GitHub é a v6.1.3, de 17 de dezembro de 2026, cujas notas descrevem a revisão de vagas a partir de uma busca salva, a pesquisa na web nos chats do Career e uma exportação em PDF mais confiável
+- Modelo de IA: segundo a documentação, o Reactive Resume não inclui um modelo de IA integrado; o assistente usa um provedor que você conecta
+- **Chats do Career** — segundo as notas da v6.1.3, chats com pesquisa web opcional em que você revisa a consulta antes do envio, e revisão de vagas a partir de uma busca salva; segundo o README, a busca de vagas por palavras-chave pode usar Firecrawl, Tavily ou Exa, se você a configurar
+- [status.rxresu.me](https://status.rxresu.me)
+- A versão mais recente é a **6.1.3**, publicada em 17 de dezembro de 2026, e a última atualização upstream foi o commit mais recente, de 23 de dezembro de 2026, segundo o [GitHub](https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3), lido em 23 de dezembro de 2026. A página da App 
+- Estes passos seguem o Quick Start do [README](https://github.com/reactive-resume/reactive-resume), lido em 23 de dezembro de 2026; a PromptQuorum não os executou. Para imagens publicadas, use o [guia do Docker](https://docs.rxresu.me/self-hosting/docker).
+- Segundo o [guia do Docker](https://docs.rxresu.me/self-hosting/docker), uma instalação com imagens publicadas precisa de dois contêineres (o app e o PostgreSQL) e de três configurações obrigatórias (`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), de pelo menos 1 vCPU e 1 GB de memória (2 GB se o PostgreS
+- Operador: a [política de privacidade](https://docs.rxresu.me/legal/privacy-policy) (última atualização em 23 de dezembro de 2026) indica "Service Operator: Amruth Pillai" para o serviço hospedado e não traz endereço postal; os [termos](https://docs.rxresu.me/legal/terms-of-service) dizem que são reg
+- Autoridade: os termos citam o Comissário de Berlim para a Proteção de Dados e a Liberdade de Informação em questões de proteção de dados; o texto da política de privacidade que a PromptQuorum leu não cita autoridade de controle nem lei de proteção de dados
+- IA conectada: segundo a política, agentes e apps que você conecta por MCP ou pela API, como Claude, ChatGPT, Codex ou Cursor, recebem os dados que suas permissões cobrem e os tratam sob os termos dos seus próprios provedores; ela acrescenta "The Service does not sell this data or use it for advertis
+- App móvel: segundo a política, as prévias e exportações em PDF são geradas no aparelho, outras exportações e verificações podem enviar conteúdo ao servidor escolhido, e o app pede permissão antes de operações de IA
+- Seus dados: a [documentação](https://docs.rxresu.me/guides/exporting-your-data) descreve uma exportação em zip de documentos, candidaturas e dados do Career; segundo a política, você pode excluir sua conta em Settings → Account
+- O diretório não inclui outro criador de currículos, então as comparações mais próximas no diretório são outros assistentes de escrita e de e-mail. Dois projetos de código aberto fora do diretório, descritos com base em suas próprias páginas, tratam diretamente de currículos. Veja o [Diretório de IA 
+- **[JSON Resume](https://jsonresume.org)** — segundo o próprio site, um padrão aberto de currículos, gratuito e de código aberto; o README do Reactive Resume lista o JSON Resume entre os formatos de importação. A PromptQuorum não o testou.
+- **[RenderCV](https://rendercv.com)** — segundo o [README no GitHub](https://github.com/rendercv/rendercv), você escreve um currículo em YAML e executa o RenderCV para obter um PDF; um caminho baseado em arquivos, com licença MIT, em vez de um editor web. A PromptQuorum não o testou.
+- Segundo o README, a IA é opcional: as importações de JSON, LinkedIn e PDF legível funcionam sem IA, enquanto as de Word precisam de um provedor conectado.
+- O Reactive Resume vende os dados do meu currículo?
+- As fontes não trazem uma resposta global de sim ou não. O README diz "no tracking, no ads, and no paid tier" (sem rastreamento, sem anúncios, sem plano pago); segundo a política de privacidade, o serviço hospedado não inclui, por padrão, publicidade comportamental integrada nem análise de terceiros,
+- Uma pontuação alta no verificador ATS significa que meu currículo passa no software de recrutamento?
+- Segundo a documentação, a pontuação reflete a confiabilidade com que o texto é extraído do arquivo, não as suas chances de conseguir a vaga. O verificador roda no navegador, aceita PDFs de até 25 MB e não consegue verificar PDFs protegidos por senha; segundo a documentação, o arquivo não é enviado. 
+- O Reactive Resume funciona com japonês, coreano, árabe ou outras escritas?
+- Segundo a documentação, há fontes para chinês, japonês, coreano, árabe, hebraico e outras escritas, os caracteres ausentes recorrem a uma fonte Noto adequada, e a configuração de idioma espelha o layout nos idiomas escritos da direita para a esquerda, como árabe e hebraico, e define as regras da hif
+- https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3
+- Notas da versão mais recente lida, publicada em 17 de dezembro de 2026.
+- Declarações sobre tratamento de dados, provedor de IA e retenção, última atualização em 23 de dezembro de 2026.
+- Página do iOS (loja dos EUA): grátis, versão 1.0.3, atualizada em 18 de dezembro de 2026, iOS 17.4 ou superior.
+- https://play.google.com/store/apps/details?id=me.rxresu
+- Reactive Resume no Google Play
+- Página do Android (loja dos EUA, em inglês): atualizada em 18 de dezembro de 2026.
+- https://docs.rxresu.me/self-hosting/docker
+- Auto-hospedagem com Docker
+- Requisitos, configurações obrigatórias, portas e opção de cadastro.
+- https://docs.rxresu.me/guides/using-the-ats-checker
+- Significado da pontuação, limites de arquivo e verificação no navegador.
+- https://docs.rxresu.me/guides/customizing-typography
+- Fontes para escritas não latinas e hifenização.
+- https://docs.rxresu.me/use-cases/privacy-focused-resume-builder
+- Criador de currículos focado em privacidade
+- Declarações sobre documentos privados, buscadores e IA com seu próprio provedor.
+- https://github.com/rendercv/rendercv
+- README: currículo em YAML, saída em PDF; licença MIT.
+- Padrão aberto de currículos, descrito no próprio site.
+- Reactive Resume ([rxresu.me](https://rxresu.me)، والشفرة المصدرية على [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume)) تطبيق ويب مجاني ومفتوح المصدر لكتابة السير الذاتية ورسائل التقديم ومراجعتها وتتبّع طلبات التوظيف. يمكنك استخدام الخدمة المستضافة، أو
+- مراجعة Reactive Resume من README والوثائق وسياسة الخصوصية: سيرة ذاتية برخصة MIT، استضافة Docker، فاحص ATS، ذكاء اصطناعي اختياري. لم تُجرَّب.
+- **بحسب ملف README (قُرئ في 23 ديسمبر 2026)، Reactive Resume أداة مجانية برخصة MIT لإنشاء السيرة الذاتية وخطابات التقديم، تُستخدم عبر الإنترنت على [rxresu.me](https://rxresu.me) أو كتطبيق iOS وAndroid أو على خادمك الخاص.** تستخدم ميزات الذكاء الاصطناعي مزوّدًا تربطه بنفسك، فتتوقف الخصوصية على تفعيلها
+- بحسب README، Reactive Resume أداة مجانية مفتوحة المصدر لإنشاء السيرة الذاتية وخطابات التقديم مع تتبّع طلبات العمل، ويذكر README أنها بلا تتبّع وبلا إعلانات وبلا خطة مدفوعة، وأن الاستضافة واستخدام مزوّد الذكاء الاصطناعي قد تكون لهما تكاليف خاصة.
+- يضم مستودع GitHub نحو ${ST.ar('reactive-resume')} نجمة، وأحدث إصدار فيه v6.1.3 (17 ديسمبر 2026)
+- بحسب README، Reactive Resume أداة مجانية برخصة MIT لإنشاء السيرة الذاتية وخطابات التقديم مع تتبّع طلبات العمل، ويمكن استخدامها عبر الإنترنت أو على iOS وAndroid أو على خادمك الخاص.
+- تكتب سيرتك الذاتية بجانب معاينة حيّة للصفحة النهائية، وتختار قالبًا، ثم تنزّلها ملفًا أو تشارك رابطًا. بحسب README، مساعد الذكاء الاصطناعي اختياري ويستخدم مزوّدًا تربطه بنفسك.
+- الخط الحالي: المشروع في الإصدار 6؛ وأحدث إصدار على GitHub هو v6.1.3 بتاريخ 17 ديسمبر 2026، وتصف ملاحظاته مراجعة الوظائف من بحث محفوظ، والبحث على الويب في محادثات Career، وتصديرًا أكثر موثوقية إلى PDF
+- نموذج الذكاء الاصطناعي: بحسب الوثائق، لا يتضمن Reactive Resume نموذج ذكاء اصطناعي مدمجًا؛ ويستخدم المساعد مزوّدًا تربطه بنفسك
+- **محادثات Career** — بحسب ملاحظات v6.1.3، محادثات مع بحث اختياري على الويب تراجع فيها استعلام البحث قبل إرساله، ومراجعة الوظائف من بحث محفوظ؛ وبحسب README يمكن أن يستخدم البحث بالكلمات المفتاحية عن الوظائف Firecrawl أو Tavily أو Exa إذا أعددته
+- [status.rxresu.me](https://status.rxresu.me)
+- أحدث إصدار هو **6.1.3** وقد صدر في 17 ديسمبر 2026، وآخر تحديث في المصدر الأصلي كان أحدث commit في 23 ديسمبر 2026، بحسب [GitHub](https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3)، وقُرئ في 23 ديسمبر 2026. تعرض صفحة App Store (المتجر الأمريكي) تطبيق iOS بالإصدار 1.0.3 المحدَّث في
+- تتبع هذه الخطوات قسم Quick Start في [README](https://github.com/reactive-resume/reactive-resume)، وقد قُرئ في 23 ديسمبر 2026؛ ولم تشغّلها PromptQuorum. وللصور المنشورة استخدم بدلًا منها [دليل Docker](https://docs.rxresu.me/self-hosting/docker).
+- بحسب [دليل Docker](https://docs.rxresu.me/self-hosting/docker)، يحتاج الإعداد بالصور المنشورة إلى حاويتين (التطبيق وPostgreSQL) وثلاثة إعدادات إلزامية (`APP_URL` و`DATABASE_URL` و`AUTH_SECRET`)، ومعالجًا افتراضيًا واحدًا (vCPU) على الأقل و1 جيجابايت من الذاكرة (2 جيجابايت إذا كان PostgreSQL على المض
+- المشغّل: تذكر [سياسة الخصوصية](https://docs.rxresu.me/legal/privacy-policy) (آخر تحديث في 23 ديسمبر 2026) "Service Operator: Amruth Pillai" للخدمة المستضافة ولا تعطي عنوانًا بريديًا؛ وتقول [شروط الخدمة](https://docs.rxresu.me/legal/terms-of-service) إنها تخضع لقوانين جمهورية ألمانيا الاتحادية
+- الجهة الرقابية: تذكر شروط الخدمة مفوّض برلين لحماية البيانات وحرية المعلومات في مسائل حماية البيانات؛ ولا يذكر نص سياسة الخصوصية الذي قرأته PromptQuorum جهة رقابية ولا قانونًا لحماية البيانات
+- تطبيقات الذكاء الاصطناعي المتصلة: بحسب السياسة، تتلقى الوكلاء والتطبيقات التي تربطها عبر MCP أو API (مثل Claude وChatGPT وCodex وCursor) البيانات التي تغطيها صلاحياتها وتعالجها وفق شروط مزوّديها؛ وتضيف السياسة "The Service does not sell this data or use it for advertising" (الخدمة لا تبيع هذه البيان
+- تطبيق الجوال: بحسب السياسة، تُنشأ معاينات PDF وتصديراتها على الجهاز، وقد ترسل تصديرات وفحوصات أخرى المحتوى إلى الخادم الذي تختاره، ويطلب التطبيق إذنًا قبل عمليات الذكاء الاصطناعي
+- بياناتك: تصف [الوثائق](https://docs.rxresu.me/guides/exporting-your-data) تصديرًا بصيغة zip للمستندات وطلبات العمل وبيانات Career؛ وبحسب السياسة يمكنك حذف حسابك من Settings → Account
+- لا يضم الدليل أداة أخرى لإنشاء السيرة الذاتية، لذا فأقرب المقارنات داخل الدليل هي مساعدات الكتابة والبريد الأخرى. وهناك مشروعان مفتوحا المصدر خارج الدليل يتناولان السير الذاتية مباشرة، ويُوصفان هنا بحسب صفحاتهما الخاصة. راجع [دليل الذكاء الاصطناعي المحلي](/ar/directory) للاطلاع على الكتالوج الكامل.
+- **[JSON Resume](https://jsonresume.org)** — بحسب موقعه، معيار مفتوح للسير الذاتية، مجاني ومفتوح المصدر؛ ويذكر README الخاص بـ Reactive Resume أن JSON Resume من صيغ الاستيراد. لم تجرّبه PromptQuorum.
+- **[RenderCV](https://rendercv.com)** — بحسب [README على GitHub](https://github.com/rendercv/rendercv)، تكتب سيرتك الذاتية بصيغة YAML ثم تشغّل RenderCV لتحصل على ملف PDF؛ طريقة قائمة على الملفات برخصة MIT بدل محرر ويب. لم تجرّبه PromptQuorum.
+- هل يعمل Reactive Resume بدون أي مزوّد ذكاء اصطناعي؟
+- بحسب README، الذكاء الاصطناعي اختياري: يعمل استيراد JSON وLinkedIn وملفات PDF المقروءة بدونه، بينما يحتاج استيراد Word إلى مزوّد متصل.
+- هل يبيع Reactive Resume بيانات سيرتي الذاتية؟
+- لا تتضمن المصادر عبارة شاملة بنعم أو لا. يذكر README عبارة "no tracking, no ads, and no paid tier" (بلا تتبّع ولا إعلانات ولا خطة مدفوعة)؛ وبحسب سياسة الخصوصية لا تتضمن الخدمة المستضافة افتراضيًا إعلانات سلوكية مدمجة ولا تحليلات من أطراف ثالثة، وبشأن البيانات التي تتلقاها تطبيقات الذكاء الاصطناعي ال
+- هل تعني النتيجة العالية في فاحص ATS أن سيرتي ستجتاز برامج التوظيف؟
+- بحسب الوثائق، تعكس النتيجة مدى موثوقية استخراج النص من الملف، لا فرصك في الحصول على الوظيفة. يعمل الفاحص في المتصفح ويقبل ملفات PDF حتى 25 ميغابايت ولا يستطيع فحص الملفات المحمية بكلمة مرور؛ وبحسب الوثائق لا يُرفع الملف. وتحمل النتيجة 80 فأكثر دون مشكلات محتسبة وصف "Reads cleanly".
+- هل يعمل Reactive Resume مع اليابانية والكورية والعربية وغيرها من الأنظمة الكتابية؟
+- بحسب الوثائق، تتضمن الخطوط الصينية واليابانية والكورية والعربية والعبرية وغيرها، وتعود الأحرف الناقصة إلى خط Noto مناسب، ويعكس إعداد اللغة التخطيط في اللغات المكتوبة من اليمين إلى اليسار مثل العربية والعبرية ويحدد قواعد الفصل بالواصلة الاختياري، المفيد للغات ذات الكلمات المركبة الطويلة مثل الألمانية
+- https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3
+- ملاحظات أحدث إصدار قُرئ، صدر في 17 ديسمبر 2026.
+- بيانات حول معالجة البيانات ومزوّد الذكاء الاصطناعي والاحتفاظ، آخر تحديث في 23 ديسمبر 2026.
+- صفحة iOS (المتجر الأمريكي): مجاني، الإصدار 1.0.3، حُدّث في 18 ديسمبر 2026، iOS 17.4 أو أحدث.
+- https://play.google.com/store/apps/details?id=me.rxresu
+- Reactive Resume على Google Play
+- صفحة Android (المتجر الأمريكي، بالإنجليزية): حُدّثت في 18 ديسمبر 2026.
+- https://docs.rxresu.me/self-hosting/docker
+- الاستضافة الذاتية باستخدام Docker
+- المتطلبات والإعدادات الإلزامية والمنافذ وخيار التسجيل.
+- https://docs.rxresu.me/guides/using-the-ats-checker
+- معنى النتيجة وحدود الملفات والفحص داخل المتصفح.
+- https://docs.rxresu.me/guides/customizing-typography
+- خطوط الأنظمة غير اللاتينية والفصل بالواصلة.
+- https://docs.rxresu.me/use-cases/privacy-focused-resume-builder
+- أداة سيرة ذاتية تركز على الخصوصية
+- عبارات عن المستندات الخاصة ومحركات البحث والذكاء الاصطناعي بمزوّدك الخاص.
+- https://github.com/rendercv/rendercv
+- README: سيرة ذاتية بصيغة YAML وإخراج PDF؛ رخصة MIT.
+- معيار مفتوح للسير الذاتية موصوف على موقعه.
+- Reactive Resume([rxresu.me](https://rxresu.me), 소스 코드는 [github.com/reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume))는 이력서와 자기소개서를 작성하고 점검하며 지원 현황을 관리할 수 있는 무료 오픈소스 웹 앱입니다. 호스팅 서비스를 쓰거나, iOS 또는 Android 앱을 설치하거나, 전체 애플리케이션을 직접 운영하는 서버에서 실행할 수 있습니다. 이 리뷰는 기능, 입수 방법, 
+- Reactive Resume 리뷰: README·문서·개인정보처리방침 기준 MIT 이력서 도구, Docker 셀프 호스팅, ATS 검사기, 선택형 AI. 직접 테스트하지 않았습니다.
+- **README에 따르면(2026년 12월 23일에 읽은 내용), Reactive Resume는 [rxresu.me](https://rxresu.me)에서 온라인으로, iOS·Android 앱으로, 또는 직접 운영하는 서버에서 쓸 수 있는 MIT 라이선스의 무료 이력서·자기소개서 작성 도구입니다.** AI 기능은 직접 연결한 제공업체를 사용하므로, 개인정보 측면의 답은 AI를 켜는지에 따라 달라집니다.
+- README에 따르면 Reactive Resume는 지원 현황 관리 기능이 있는 무료 오픈소스 이력서·자기소개서 작성 도구이며, README는 추적도 광고도 유료 요금제도 없다고 밝힙니다. 호스팅과 AI 제공업체 사용에는 별도 비용이 들 수 있습니다.
+- GitHub 저장소의 스타는 약 ${ST.ko('reactive-resume')}개이며, 최신 릴리스는 v6.1.3(2026년 12월 17일)입니다
+- Reactive Resume가 할 수 있는 것
+- Reactive Resume는 누구에게 적합합니까?
+- Reactive Resume와 다른 글쓰기 도구 비교
+- README에 따르면 Reactive Resume는 지원 현황 관리 기능이 있는 MIT 라이선스의 무료 이력서·자기소개서 작성 도구로, 온라인, iOS·Android, 또는 직접 운영하는 서버에서 쓸 수 있습니다.
+- 완성될 페이지의 실시간 미리보기를 보며 이력서를 쓰고, 템플릿을 고른 뒤 파일로 내려받거나 링크로 공유합니다. README에 따르면 AI 도우미는 선택 사항이며 직접 연결한 제공업체를 사용합니다.
+- 현재 버전: 프로젝트는 버전 6이며, GitHub 최신 릴리스는 2026년 12월 17일의 v6.1.3입니다. 릴리스 노트에는 저장한 검색에서 채용 공고를 검토하는 기능, Career 채팅의 웹 조사, 더 안정적인 PDF 내보내기가 적혀 있습니다
+- AI 모델: 문서에 따르면 Reactive Resume에는 내장 AI 모델이 없으며, 도우미는 직접 연결한 제공업체를 사용합니다
+- Reactive Resume가 할 수 있는 것
+- **Career 채팅** — v6.1.3 릴리스 노트에 따르면 전송 전에 검색어를 검토하는 선택형 웹 조사 채팅과, 저장한 검색에서 채용 공고를 검토하는 기능이 있습니다. README에 따르면 채용 공고 키워드 검색은 설정하면 Firecrawl, Tavily 또는 Exa를 사용할 수 있습니다
+- [status.rxresu.me](https://status.rxresu.me)
+- 최신 릴리스는 **6.1.3**이며 2026년 12월 17일에 릴리스되었습니다. 업스트림의 마지막 업데이트는 2026년 12월 23일의 최신 커밋입니다([GitHub](https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3), 2026년 12월 23일에 읽은 내용). App Store 페이지(미국 스토어)에는 iOS 앱이 버전 1.0.3, 2026년 12월 18일 업데이트로 표시되며 iOS 또는 iPadOS 17.4 이상이 필요합니다. Google Play 페이
+- 아래 단계는 [README](https://github.com/reactive-resume/reactive-resume)의 Quick Start(2026년 12월 23일에 읽은 내용)를 따른 것이며 PromptQuorum은 실행해 보지 않았습니다. 공개된 이미지를 쓰려면 대신 [Docker 가이드](https://docs.rxresu.me/self-hosting/docker)를 따르십시오.
+- [Docker 가이드](https://docs.rxresu.me/self-hosting/docker)에 따르면 공개된 이미지를 쓰는 구성에는 컨테이너 두 개(앱과 PostgreSQL), 필수 설정 세 가지(`APP_URL`, `DATABASE_URL`, `AUTH_SECRET`), 1 vCPU 이상, 메모리 1 GB 이상(PostgreSQL을 같은 호스트에서 실행하면 2 GB), 시작용 디스크 10 GB가 필요합니다. 이미지는 linux/amd64와 linux/arm64용이 안내되어 있으며, 로컬 시험을 넘어서면 도메인과 HTTPS
+- 운영자: [개인정보처리방침](https://docs.rxresu.me/legal/privacy-policy)(2026년 12월 23일 최종 업데이트)은 호스팅 서비스에 대해 "Service Operator: Amruth Pillai"라고 적고 우편 주소는 제시하지 않습니다. [이용약관](https://docs.rxresu.me/legal/terms-of-service)은 독일연방공화국 법률의 적용을 받는다고 밝힙니다
+- 감독기관: 이용약관은 데이터 보호 사안에 대해 베를린 데이터 보호 및 정보자유 위원을 언급합니다. PromptQuorum이 읽은 개인정보처리방침 본문에는 감독기관이나 데이터 보호법에 대한 언급이 없습니다
+- 연결한 AI 앱: 방침에 따르면 MCP나 API로 연결한 에이전트와 앱(Claude, ChatGPT, Codex, Cursor 등)은 권한이 허용하는 데이터를 받아 각 제공업체의 약관에 따라 처리합니다. 방침은 "The Service does not sell this data or use it for advertising"(서비스는 이 데이터를 판매하지 않으며 광고에도 쓰지 않는다)라고 덧붙입니다
+- 모바일 앱: 방침에 따르면 PDF 미리보기와 내보내기는 기기에서 생성되고, 다른 내보내기와 검사는 선택한 서버로 콘텐츠를 보낼 수 있으며, AI 작업 전에는 앱이 허가를 요청합니다
+- 내 데이터: [문서](https://docs.rxresu.me/guides/exporting-your-data)에는 문서, 지원 내역, Career 데이터를 zip으로 내보내는 기능이 설명되어 있으며, 방침에 따르면 Settings → Account에서 계정을 삭제할 수 있습니다
+- Reactive Resume는 누구에게 적합합니까?
+- Reactive Resume는 이력서 파일을 직접 관리하고 싶으며 계정을 만들거나 서버를 운영하는 데 거부감이 없는 분에게 맞습니다.
+- 다음과 같다면 Reactive Resume를 사용하세요
+- Reactive Resume와 다른 글쓰기 도구 비교
+- 디렉터리에는 다른 이력서 작성 도구가 없으므로 디렉터리 안에서 가장 가까운 비교 대상은 다른 글쓰기·메일 도구입니다. 디렉터리 밖에는 이력서를 직접 다루는 오픈소스 프로젝트 두 가지가 있으며, 각 프로젝트의 자체 페이지를 바탕으로 소개합니다. 전체 카탈로그는 [로컬 AI 디렉터리](/ko/directory)를 참조하십시오.
+- **[JSON Resume](https://jsonresume.org)** — 공식 사이트에 따르면 무료 오픈소스인 이력서 개방형 표준이며, Reactive Resume의 README가 가져오기 형식으로 든 표준입니다. PromptQuorum은 테스트하지 않았습니다.
+- **[RenderCV](https://rendercv.com)** — [GitHub README](https://github.com/rendercv/rendercv)에 따르면 이력서를 YAML로 작성한 뒤 RenderCV를 실행해 PDF를 얻습니다. 웹 편집기가 아닌 파일 기반의 MIT 라이선스 방식입니다. PromptQuorum은 테스트하지 않았습니다.
+- Reactive Resume는 AI 제공업체 없이도 쓸 수 있습니까?
+- README에 따르면 AI는 선택 사항입니다. JSON, LinkedIn, 읽을 수 있는 PDF 가져오기는 AI 없이 동작하고, Word 가져오기에는 연결된 제공업체가 필요합니다.
+- Reactive Resume는 이력서 데이터를 판매합니까?
+- 출처에는 예·아니요로 일괄 답하는 문장이 없습니다. README에는 "no tracking, no ads, and no paid tier"(추적 없음, 광고 없음, 유료 요금제 없음)라고 되어 있습니다. 개인정보처리방침에 따르면 호스팅 서비스에는 기본적으로 행동 기반 광고나 제3자 분석이 내장되어 있지 않으며, 연결된 AI 앱이 받는 데이터에 대해서는 "The Service does not sell this data or use it for advertising"라고 적혀 있습니다. 문서에 따르면 공개 페이지는 "Show in se
+- ATS 검사기 점수가 높으면 채용 소프트웨어를 통과합니까?
+- 문서에 따르면 점수는 파일에서 텍스트가 얼마나 안정적으로 추출되는지를 나타내며, 채용 가능성을 뜻하지 않습니다. 검사기는 브라우저에서 실행되고 최대 25 MB의 PDF를 받으며 비밀번호로 보호된 PDF는 검사할 수 없습니다. 문서에 따르면 파일은 업로드되지 않습니다. 80점 이상이고 점수에 반영되는 문제가 없으면 "Reads cleanly"로 표시됩니다.
+- Reactive Resume는 일본어, 한국어, 아랍어 등 다른 문자도 지원합니까?
+- 문서에 따르면 중국어, 일본어, 한국어, 아랍어, 히브리어 등의 문자용 글꼴이 포함되어 있고 빠진 글자는 알맞은 Noto 글꼴로 대체됩니다. 언어 설정은 아랍어·히브리어처럼 오른쪽에서 왼쪽으로 쓰는 언어에서 레이아웃을 반전하고 선택형 하이픈 넣기 규칙을 정합니다(독일어처럼 복합어가 긴 언어에 유용). 화면은 50개 이상의 언어로 제공되며 저장소에는 독일어·일본어·한국어 언어 파일이 있습니다. PromptQuorum이 2026년 12월 23일에 읽은 README와 문서에서는 한국식 이력서 양식을 따로 내세운 템플릿 설명을 찾지 못했습
+- https://github.com/reactive-resume/reactive-resume/releases/tag/v6.1.3
+- 읽은 최신 릴리스의 릴리스 노트(2026년 12월 17일 공개).
+- 데이터 처리, AI 제공업체, 보관에 관한 설명. 2026년 12월 23일 최종 업데이트.
+- iOS 페이지(미국 스토어): 무료, 버전 1.0.3, 2026년 12월 18일 업데이트, iOS 17.4 이상.
+- https://play.google.com/store/apps/details?id=me.rxresu
+- Google Play의 Reactive Resume
+- Android 페이지(미국 스토어, 영어): 2026년 12월 18일 업데이트.
+- https://docs.rxresu.me/self-hosting/docker
+- https://docs.rxresu.me/guides/using-the-ats-checker
+- 점수의 의미, 파일 한도, 브라우저 내 검사.
+- https://docs.rxresu.me/guides/customizing-typography
+- https://docs.rxresu.me/use-cases/privacy-focused-resume-builder
+- 기본 비공개, 검색엔진, 자체 제공업체 AI에 관한 설명.
+- https://github.com/rendercv/rendercv
+- README: YAML로 쓰는 이력서, PDF 출력. MIT 라이선스.
+- 공식 사이트에서 설명하는 이력서 개방형 표준.
