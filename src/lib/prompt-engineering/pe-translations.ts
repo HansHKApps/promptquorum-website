@@ -142,7 +142,7 @@ export const systemPromptTranslations = {
         title: 'Weiterführende Lektüre',
         items: [
           '[Was ist Prompt Engineering?](/prompt-engineering/what-is-prompt-engineering) — die grundlegende Definition von Prompt Engineering',
-          '[Wie man einen System-Prompt schreibt](/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference) — Schritt-für-Schritt-Anleitung zur Gestaltung effektiver System-Prompts',
+          '[Wie man einen System-Prompt schreibt](/prompt-engineering/how-to-write-a-system-prompt) — Schritt-für-Schritt-Anleitung zur Gestaltung effektiver System-Prompts',
           '[Prompt-Engineering-Geschichte](/prompt-engineering/how-prompt-engineering-evolved) — wie Prompt Engineering sich von GPT-3 zu GPT-4o und Claude Opus 5 entwickelt hat',
         ],
       },
@@ -284,7 +284,7 @@ export const systemPromptTranslations = {
         title: 'Lectures Complémentaires',
         items: [
           '[Qu\'est-ce que l\'ingénierie des prompts ?](/prompt-engineering/what-is-prompt-engineering) — la définition fondamentale de l\'ingénierie des prompts',
-          '[Comment écrire un prompt système](/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference) — guide étape par étape pour concevoir des prompts système efficaces',
+          '[Comment écrire un prompt système](/prompt-engineering/how-to-write-a-system-prompt) — guide étape par étape pour concevoir des prompts système efficaces',
           '[Histoire de l\'ingénierie des prompts](/prompt-engineering/how-prompt-engineering-evolved) — comment l\'ingénierie des prompts a évolué de GPT-3 à GPT-4o et Claude Opus 5',
         ],
       },
@@ -426,7 +426,7 @@ export const systemPromptTranslations = {
         title: '関連読書',
         items: [
           '[プロンプトエンジニアリングとは何か](/prompt-engineering/what-is-prompt-engineering)—プロンプトエンジニアリングの基本定義',
-          '[システムプロンプトを書く方法](/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)—効果的なシステムプロンプトを設計するステップバイステップガイド',
+          '[システムプロンプトを書く方法](/prompt-engineering/how-to-write-a-system-prompt)—効果的なシステムプロンプトを設計するステップバイステップガイド',
           '[プロンプトエンジニアリングの歴史](/prompt-engineering/how-prompt-engineering-evolved)—プロンプトエンジニアリングがGPT-3からGPT-4oとClaude Opus 5へどのように進化したか',
         ],
       },
@@ -568,7 +568,7 @@ export const systemPromptTranslations = {
         title: '相关阅读',
         items: [
           '[什么是提示工程？](/prompt-engineering/what-is-prompt-engineering)——提示工程的基本定义',
-          '[如何写系统提示](/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)——设计有效系统提示的分步指南',
+          '[如何写系统提示](/prompt-engineering/how-to-write-a-system-prompt)——设计有效系统提示的分步指南',
           '[提示工程历史](/prompt-engineering/how-prompt-engineering-evolved)——提示工程如何从 GPT-3 演变到 GPT-4o 和 Claude Opus 5',
         ],
       },
