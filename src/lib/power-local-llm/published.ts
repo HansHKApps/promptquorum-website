@@ -10,6 +10,9 @@
 
 export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'moltis-review',
+  'agenvoy-review',
+  'laya-review',
+  'super-agent-party-review',
   'openagent-review',
   'cindy-review',
   // Cat 0 — Overview & Reference (1)

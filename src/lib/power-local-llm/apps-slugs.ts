@@ -480,6 +480,9 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'cindy': 'cindy',
   'openagent': 'openagent',
   'moltis': 'moltis',
+  'agenvoy': 'agenvoy',
+  'laya': 'laya',
+  'super-agent-party': 'super-agent-party',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
