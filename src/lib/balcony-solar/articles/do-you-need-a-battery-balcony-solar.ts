@@ -104,7 +104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ["Cycles a year (assumed)", "Saving a year", "Simple payback"],
         tableFormat: true,
-        note: "A small kit seldom has enough surplus to fill a battery every day, least of all in winter, so the cycle count is the first input to check. The 100-cycle case pays back at about the end of the 10 to 15 years of life the ADAC gives; PromptQuorum's reading of the ADAC and Vattenfall examples is roughly 200 cycles a year.",
+        note: "A small kit seldom has enough surplus to fill a battery every day, least of all in winter, so the cycle count is the first input to check. The 100-cycle case pays back after about 11 years, inside the 10 to 15 years of life the ADAC gives; PromptQuorum's reading of the ADAC and Vattenfall examples is roughly 200 cycles a year.",
       },
       costsCapacity: {
         id: 'costs-capacity',
@@ -326,7 +326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ["Ciclos al año (supuesto)", "Ahorro al año", "Amortización simple"],
         tableFormat: true,
-        note: "Un equipo pequeño rara vez tiene excedente suficiente para llenar una batería cada día, y menos en invierno, así que el número de ciclos es el primer dato que conviene comprobar. El caso de 100 ciclos se amortiza hacia el final de los 10 a 15 años de vida que da el ADAC; la lectura de PromptQuorum de los ejemplos del ADAC y de Vattenfall es de unos 200 ciclos al año.",
+        note: "Un equipo pequeño rara vez tiene excedente suficiente para llenar una batería cada día, y menos en invierno, así que el número de ciclos es el primer dato que conviene comprobar. El caso de 100 ciclos se amortiza tras unos 11 años, dentro de los 10 a 15 años de vida que da el ADAC; la lectura de PromptQuorum de los ejemplos del ADAC y de Vattenfall es de unos 200 ciclos al año.",
       },
       costsCapacity: {
         id: 'costs-capacity',
@@ -549,7 +549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ["Ciclos por ano (suposto)", "Economia por ano", "Retorno simples"],
         tableFormat: true,
-        note: "Um kit pequeno raramente tem excedente suficiente para encher a bateria todos os dias, menos ainda no inverno; por isso o número de ciclos é o primeiro dado a conferir. O caso de 100 ciclos se paga perto do fim da vida de 10 a 15 anos que o ADAC indica; a leitura da PromptQuorum dos exemplos do ADAC e da Vattenfall é de cerca de 200 ciclos por ano.",
+        note: "Um kit pequeno raramente tem excedente suficiente para encher a bateria todos os dias, menos ainda no inverno; por isso o número de ciclos é o primeiro dado a conferir. O caso de 100 ciclos se paga após cerca de 11 anos, dentro da vida de 10 a 15 anos que o ADAC indica; a leitura da PromptQuorum dos exemplos do ADAC e da Vattenfall é de cerca de 200 ciclos por ano.",
       },
       costsCapacity: {
         id: 'costs-capacity',
@@ -772,7 +772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ["الدورات سنويًا (مفترضة)", "التوفير سنويًا", "فترة الاسترداد البسيطة"],
         tableFormat: true,
-        note: "نادرًا ما تنتج مجموعة صغيرة فائضًا يكفي لملء بطارية كل يوم، وبخاصة في الشتاء، لذا فعدد الدورات هو أول مدخل ينبغي التحقق منه. تسترد حالة 100 دورة كلفتها قرب نهاية العمر البالغ 10 إلى 15 سنة الذي تذكره ADAC؛ وقراءة PromptQuorum لمثالَي ADAC وVattenfall هي نحو 200 دورة في السنة.",
+        note: "نادرًا ما تنتج مجموعة صغيرة فائضًا يكفي لملء بطارية كل يوم، وبخاصة في الشتاء، لذا فعدد الدورات هو أول مدخل ينبغي التحقق منه. تسترد حالة 100 دورة كلفتها بعد نحو 11 سنة، ضمن العمر البالغ 10 إلى 15 سنة الذي تذكره ADAC؛ وقراءة PromptQuorum لمثالَي ADAC وVattenfall هي نحو 200 دورة في السنة.",
       },
       costsCapacity: {
         id: 'costs-capacity',
@@ -995,7 +995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ["年間の満充放電回数（仮定）", "年間の節約額", "単純回収年数"],
         tableFormat: true,
-        note: "小型キットでは毎日バッテリーを満たせるほど余剰が出ることはまれで、冬はなおさらです。そのため充放電回数が最初に確認すべき入力です。100回のケースでは、回収はADACが示す10〜15年の寿命の終わり近くになります。ADACとVattenfallの例からのPromptQuorumの読みでは、年間約200サイクルです。",
+        note: "小型キットでは毎日バッテリーを満たせるほど余剰が出ることはまれで、冬はなおさらです。そのため充放電回数が最初に確認すべき入力です。100回のケースでは、回収に約11年かかり、ADACが示す10〜15年の寿命の範囲内です。ADACとVattenfallの例からのPromptQuorumの読みでは、年間約200サイクルです。",
       },
       costsCapacity: {
         id: 'costs-capacity',
@@ -1003,7 +1003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**独立した解説では、蓄電だけで容量1kWhあたり約200〜400ユーロ、1台あたり約300〜1,000ユーロとされています。** Verbraucherzentrale Niedersachsen（2026年7月1日付のページ）は、蓄電は1kWhあたり200〜400ユーロのことが多いとし、簡易モデルは300ユーロ未満から始まるとしています。ADAC（2026年12月2日）は、直流側の後付け機種（0.96〜2.24kWh）を約300〜750ユーロ、一体型のコンパクト機種（1.024〜2.7kWh）を約350〜1,000ユーロ、交流側の後付け機種（1.6〜2.4kWh）を約450〜750ユーロとしています。価格は変わりやすいので、最新の提示を確認してください。",
           "ADAC（2026年12月2日付のページ）は蓄電機器の寿命を10〜15年とし、交流側の蓄電にはスマートメーターまたは読み取りヘッドも必要で、セットに含まれない場合は約70〜100ユーロの追加になるとしています。",
-          "採算性については、Verbraucherzentrale Niedersachsen（2026年7月1日）が、モジュール2枚の小型キットでは採算性はあまり魅力的でなく、特に大きめのプラグイン型システムで蓄電が元を取れることがあると述べています。Verbraucherzentrale（2026年7月24日）は、消費量が多く機器が大きいほど蓄電は経済的に有利になると述べています。500〜1,000ユーロは追加費用として示されており、PromptQuorumはこれを蓄電なしのキットに対する上乗せと読んでいます。",
+          "採算性については、Verbraucherzentrale Niedersachsen（2026年7月1日）が、モジュール2枚の小型キットでは採算性はあまり魅力的でなく、特に大きめのプラグイン型システムで蓄電が元を取れることがあると述べています。Verbraucherzentrale（2026年7月24日）は、消費量が多く機器が大きいほど蓄電は経済的により興味深くなると述べています。500〜1,000ユーロは追加費用として示されており、PromptQuorumはこれを蓄電なしのキットに対する上乗せと読んでいます。",
           "ADAC自身の例は、HTWベルリンのシミュレーターで880Wのシステムを35セント/kWh、15年間で計算したもので、システム価格は蓄電なしで350ユーロ、2,000Whの蓄電ありで950ユーロです。回収は1人世帯（年1,200kWh）で蓄電なしが約4年、ありが約5年、3人世帯（年2,400kWh）で約3年対約4年です。",
           "容量については、ADACがHTWベルリンの目安として、モジュール1kWpあたり使用可能容量1.5kWh以下（モジュール2枚なら通常1〜1.5kWh）を挙げています。Verbraucherzentrale Niedersachsenは年間消費1,000kWhあたり約1kWhを勧めています。Vattenfall（2026年12月23日に読み取った）は、2.5kWhの機器を800Wで満たすには1日に3時間強の日照が必要で、これより大きい機器は利用率がわずかに上がるだけで満充電の頻度が下がるとしています。",
           "バッテリーはエネルギーを作れません。パネルがその時点で家の使用量を超えて作った分だけを蓄えます。Vattenfallが引用するHTWベルリンの計算（年3,500kWh、450Wのモジュール3枚を南向き）では、太陽光発電の利用率が蓄電なしの61%から、2.5kWhの機器ありで92%に上がります。",
@@ -1201,7 +1201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ["上网结算价（假设）", "存下1千瓦时的价值"],
         tableFormat: true,
         snippetBlocks: [
-          { type: 'one-sentence', text: "对多余的光伏电而言，扣除损耗后的购电价高于上网结算价时，电池才可能回本。" },
+          { type: 'one-sentence', text: "对多余的光伏电而言，扣除损耗后的购电价高于上网结算价时，电池可能回本。" },
           { type: 'plain-terms', text: "如果多余的光伏电几乎按全价结算，电池解决的就是你并不存在的问题。" },
         ],
       },
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ["每年完整循环次数（假设）", "每年节省", "简单回本期"],
         tableFormat: true,
-        note: "小型套装很少有足够的余电每天充满电池，冬天尤其如此，所以循环次数是第一个要核对的输入值。100次循环的情形大约在ADAC给出的10至15年寿命将尽时才回本；PromptQuorum对ADAC和Vattenfall示例的解读是每年约200次循环。",
+        note: "小型套装很少有足够的余电每天充满电池，冬天尤其如此，所以循环次数是第一个要核对的输入值。100次循环的情形大约需要11年回本，处于ADAC给出的10至15年寿命范围内；PromptQuorum对ADAC和Vattenfall示例的解读是每年约200次循环。",
       },
       costsCapacity: {
         id: 'costs-capacity',
@@ -1664,7 +1664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ["연간 완전 충방전 횟수(가정)", "연간 절약액", "단순 회수 기간"],
         tableFormat: true,
-        note: "소형 키트는 매일 배터리를 채울 만큼 남는 전력이 나오는 일이 드물고 겨울에는 더욱 그렇습니다. 그래서 충방전 횟수가 가장 먼저 확인할 입력값입니다. 100회 사례는 ADAC가 제시하는 10~15년 수명이 끝날 무렵에야 회수됩니다. ADAC와 Vattenfall 예시에 대한 PromptQuorum의 해석은 연 약 200회 사이클입니다.",
+        note: "소형 키트는 매일 배터리를 채울 만큼 남는 전력이 나오는 일이 드물고 겨울에는 더욱 그렇습니다. 그래서 충방전 횟수가 가장 먼저 확인할 입력값입니다. 100회 사례는 회수에 약 11년이 걸리며, ADAC가 제시하는 10~15년 수명 범위 안입니다. ADAC와 Vattenfall 예시에 대한 PromptQuorum의 해석은 연 약 200회 사이클입니다.",
       },
       costsCapacity: {
         id: 'costs-capacity',
@@ -1672,7 +1672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**독립적인 안내서는 저장 장치만으로 용량 1kWh당 약 200~400유로, 한 대당 약 300~1,000유로로 봅니다.** Verbraucherzentrale Niedersachsen(2026년 7월 1일자 페이지)은 저장 장치가 kWh당 200~400유로인 경우가 많다고 하며 간단한 모델은 300유로 미만에서 시작한다고 합니다. ADAC(2026년 12월 2일)는 직류 방식 추가형 0.96~2.24kWh를 약 300~750유로, 일체형 소형 1.024~2.7kWh를 약 350~1,000유로, 교류 방식 추가형 1.6~2.4kWh를 약 450~750유로로 제시합니다. 가격은 빨리 바뀌므로 최신 제시가를 확인하세요.",
           "ADAC(2026년 12월 2일자 페이지)는 저장 장치의 수명을 10~15년으로 보고, 교류 방식 저장 장치에는 스마트 미터나 판독 헤드도 필요하며, 세트에 없으면 약 70~100유로가 추가된다고 합니다.",
-          "경제성에 대해 Verbraucherzentrale Niedersachsen(2026년 7월 1일)은 모듈 2장짜리 소형 키트는 경제성이 그리 매력적이지 않고, 특히 더 큰 플러그인 시스템에서 저장 장치가 이득이 될 수 있다고 합니다. Verbraucherzentrale(2026년 7월 24일)는 소비량이 많고 기기가 클수록 저장 장치가 재정적으로 더 유리해진다고 합니다. 500~1,000유로는 추가 비용으로 제시되며, PromptQuorum은 이를 저장 장치 없는 키트에 대한 추가분으로 해석합니다.",
+          "경제성에 대해 Verbraucherzentrale Niedersachsen(2026년 7월 1일)은 모듈 2장짜리 소형 키트는 경제성이 그리 매력적이지 않고, 특히 더 큰 플러그인 시스템에서 저장 장치가 이득이 될 수 있다고 합니다. Verbraucherzentrale(2026년 7월 24일)는 소비량이 많고 기기가 클수록 저장 장치가 재정적으로 더 흥미로워진다고 합니다. 500~1,000유로는 추가 비용으로 제시되며, PromptQuorum은 이를 저장 장치 없는 키트에 대한 추가분으로 해석합니다.",
           "ADAC 자체 예시는 HTW 베를린 시뮬레이터로 880W 시스템을 35센트/kWh, 15년 기준으로 계산한 것으로, 시스템 가격은 저장 장치 없이 350유로, 2,000Wh 저장 장치와 함께 950유로입니다. 투자 회수는 1인 가구(연 1,200kWh)에서 저장 장치 없이 약 4년, 있으면 약 5년이고, 3인 가구(연 2,400kWh)에서는 약 3년 대 약 4년입니다.",
           "크기에 대해 ADAC는 HTW 베를린의 경험칙으로 모듈 1kWp당 사용 가능 용량 최대 1.5kWh를 들며, 모듈 두 장이면 보통 1~1.5kWh입니다. Verbraucherzentrale Niedersachsen은 연간 소비 1,000kWh당 약 1kWh의 용량을 권합니다. Vattenfall(2026년 12월 23일에 읽음)은 2.5kWh 장치를 800W로 채우려면 하루 3시간 남짓의 일조가 필요하고, 더 큰 장치는 활용률을 조금만 높이며 가득 차는 횟수가 줄어든다고 합니다.",
           "배터리는 에너지를 만들 수 없습니다. 그 순간 집이 쓰는 양을 넘어 패널이 만든 전력만 저장합니다. Vattenfall이 인용한 HTW 베를린 계산(연 3,500kWh, 450W 모듈 3장 남향)에서 태양광 발전량의 활용률은 저장 장치가 없을 때 61%에서 2.5kWh 장치가 있을 때 92%로 오릅니다.",
@@ -1887,7 +1887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ["Zyklen/Jahr (angenommen)", "Ersparnis pro Jahr", "Einfache Amortisation"],
         tableFormat: true,
-        note: "Ein kleines Set erzeugt selten genug Überschuss, um den Speicher täglich zu füllen, im Winter schon gar nicht; die Zyklenzahl ist daher die erste Größe, die Sie prüfen sollten. Der Fall mit 100 Zyklen amortisiert sich etwa am Ende der vom ADAC genannten Lebensdauer von 10 bis 15 Jahren; PromptQuorums Lesart der Beispiele von ADAC und Vattenfall liegt bei etwa 200 Zyklen pro Jahr.",
+        note: "Ein kleines Set erzeugt selten genug Überschuss, um den Speicher täglich zu füllen, im Winter schon gar nicht; die Zyklenzahl ist daher die erste Größe, die Sie prüfen sollten. Der Fall mit 100 Zyklen amortisiert sich nach etwa 11 Jahren, innerhalb der vom ADAC genannten Lebensdauer von 10 bis 15 Jahren; PromptQuorums Lesart der Beispiele von ADAC und Vattenfall liegt bei etwa 200 Zyklen pro Jahr.",
       },
       costsCapacity: {
         id: 'costs-capacity',
