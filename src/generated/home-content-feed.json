@@ -7940,81 +7940,81 @@
   {
     "lang": "en",
     "title": "Best CPU-Only Local LLM 2026: 5 Models, No GPU Needed",
-    "excerpt": "Best CPU-only LLMs with no GPU: Phi-4 Mini at an estimated 15-25 tok/s, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B and DeepSeek-R1 7B. RAM needs included.",
+    "excerpt": "Best CPU-only LLMs with no GPU: Phi-4 Mini at an estimated 15-32 tok/s, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B and DeepSeek-R1 7B. RAM needs included.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/local-llms/best-cpu-only-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Bestes reines CPU-LLM 2026: 5 Modelle, keine GPU nötig",
-    "excerpt": "Beste CPU-only-LLMs ohne GPU: Phi-4 Mini mit geschätzt 15–25 Tok/s, dazu Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B und DeepSeek-R1 7B. Inkl. RAM-Bedarf.",
+    "excerpt": "Beste CPU-only-LLMs ohne GPU: Phi-4 Mini mit geschätzt 15–32 Tok/s, dazu Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B und DeepSeek-R1 7B. Inkl. RAM-Bedarf.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/de/local-llms/best-cpu-only-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Meilleur LLM local sur CPU seul 2026 : 5 modèles, sans GPU",
-    "excerpt": "Les meilleurs LLM sans GPU : Phi-4 Mini à environ 15-25 tok/s estimés, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B et DeepSeek-R1 7B. RAM requise incluse.",
+    "excerpt": "Les meilleurs LLM sans GPU : Phi-4 Mini à environ 15-32 tok/s estimés, plus Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B et DeepSeek-R1 7B. RAM requise incluse.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/fr/local-llms/best-cpu-only-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "CPU のみで動く最適なローカル LLM 2026：GPU 不要の 5 モデル",
-    "excerpt": "GPU不要のCPU専用LLMを比較。Phi-4 Miniは推定15～25トークン/秒。Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B、DeepSeek-R1 7Bも掲載し、必要なRAMも示します。",
+    "excerpt": "GPU不要のCPU専用LLMを比較。Phi-4 Miniは推定15～32トークン/秒。Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B、DeepSeek-R1 7Bも掲載し、必要なRAMも示します。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/ja/local-llms/best-cpu-only-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "2026年最佳纯CPU本地LLM：5款模型，无需GPU",
-    "excerpt": "无需GPU也能跑大模型：Phi-4 Mini估算15-25 tok/s，另有Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B与DeepSeek-R1 7B，附内存需求。",
+    "excerpt": "无需GPU也能跑大模型：Phi-4 Mini估算15-32 tok/s，另有Llama 3.2 3B、Gemma 4 E2B、Qwen3 8B与DeepSeek-R1 7B，附内存需求。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/zh/local-llms/best-cpu-only-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Mejor LLM local solo CPU 2026: 5 modelos, sin GPU",
-    "excerpt": "Mejores LLM solo CPU sin GPU: Phi-4 Mini a unos 15-25 tok/s estimados, más Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B y DeepSeek-R1 7B. Con requisitos de RAM.",
+    "excerpt": "Mejores LLM solo CPU sin GPU: Phi-4 Mini a unos 15-32 tok/s estimados, más Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B y DeepSeek-R1 7B. Con requisitos de RAM.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/es/local-llms/best-cpu-only-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "Melhor LLM Local Só com CPU 2026: 5 Modelos, Sem GPU",
-    "excerpt": "Melhores LLMs só com CPU, sem GPU: Phi-4 Mini a 15-25 tok/s estimados, além de Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B e DeepSeek-R1 7B. Com a RAM necessária.",
+    "excerpt": "Melhores LLMs só com CPU, sem GPU: Phi-4 Mini a 15-32 tok/s estimados, além de Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B e DeepSeek-R1 7B. Com a RAM necessária.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/pt/local-llms/best-cpu-only-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "أفضل LLM محلي على CPU فقط 2026: 5 نماذج بلا GPU",
-    "excerpt": "أفضل نماذج LLM على CPU فقط بلا GPU: Phi-4 Mini بسرعة مقدّرة 15-25 tok/s، مع Llama 3.2 3B وGemma 4 E2B وQwen3 8B وDeepSeek-R1 7B، ومتطلبات RAM.",
+    "excerpt": "أفضل نماذج LLM على CPU فقط بلا GPU: Phi-4 Mini بسرعة مقدّرة 15-32 tok/s، مع Llama 3.2 3B وGemma 4 E2B وQwen3 8B وDeepSeek-R1 7B، ومتطلبات RAM.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/ar/local-llms/best-cpu-only-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "2026년 최고의 CPU 전용 로컬 LLM: GPU 없이 쓰는 5개 모델",
-    "excerpt": "GPU 불필요한 CPU 전용 LLM: Phi-4 Mini 추정 15–25 tok/s, Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B, DeepSeek-R1 7B. RAM 안내.",
+    "excerpt": "GPU 불필요한 CPU 전용 LLM: Phi-4 Mini 추정 15–32 tok/s, Llama 3.2 3B, Gemma 4 E2B, Qwen3 8B, DeepSeek-R1 7B. RAM 안내.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-22",
+    "dateModified": "2026-12-23",
     "url": "/ko/local-llms/best-cpu-only-llm",
     "cluster": "local-llms"
   },
@@ -22924,8 +22924,8 @@
   },
   {
     "lang": "en",
-    "title": "Local LLM Apps & Software Directory: 547 Tools for Running AI Locally",
-    "excerpt": "Compare 547 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
+    "title": "Local LLM Apps & Software Directory: 553 Tools for Running AI Locally",
+    "excerpt": "Compare 553 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/directory",
@@ -22933,8 +22933,8 @@
   },
   {
     "lang": "de",
-    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 547 Apps zum lokalen Ausführen",
-    "excerpt": "Lokale KI Software im Vergleich: 547 LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
+    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 553 Apps zum lokalen Ausführen",
+    "excerpt": "Lokale KI Software im Vergleich: 553 LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/de/directory",
@@ -22942,8 +22942,8 @@
   },
   {
     "lang": "fr",
-    "title": "Répertoire des logiciels et outils LLM locaux : 547 apps pour exécuter l'IA en local",
-    "excerpt": "Comparez 547 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
+    "title": "Répertoire des logiciels et outils LLM locaux : 553 apps pour exécuter l'IA en local",
+    "excerpt": "Comparez 553 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/fr/directory",
@@ -22951,8 +22951,8 @@
   },
   {
     "lang": "ja",
-    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす547のアプリ＆ツール",
-    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを547件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
+    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす553のアプリ＆ツール",
+    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを553件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/ja/directory",
@@ -22960,8 +22960,8 @@
   },
   {
     "lang": "zh",
-    "title": "本地AI工具与LLM应用目录：547款软件，在本地运行AI",
-    "excerpt": "想知道本地AI有哪些工具？对比547款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。",
+    "title": "本地AI工具与LLM应用目录：553款软件，在本地运行AI",
+    "excerpt": "想知道本地AI有哪些工具？对比553款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/zh/directory",
@@ -22969,8 +22969,8 @@
   },
   {
     "lang": "es",
-    "title": "Directorio de herramientas y software de LLM local: 547 apps para ejecutar IA en local",
-    "excerpt": "Compara 547 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
+    "title": "Directorio de herramientas y software de LLM local: 553 apps para ejecutar IA en local",
+    "excerpt": "Compara 553 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/es/directory",
@@ -22978,8 +22978,8 @@
   },
   {
     "lang": "pt",
-    "title": "O diretório completo de software de IA e LLM local: 547 apps e ferramentas para executar IA localmente",
-    "excerpt": "Explore 547 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
+    "title": "O diretório completo de software de IA e LLM local: 553 apps e ferramentas para executar IA localmente",
+    "excerpt": "Explore 553 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/pt/directory",
@@ -22987,8 +22987,8 @@
   },
   {
     "lang": "ar",
-    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 547 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً",
-    "excerpt": "تصفّح 547 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
+    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 553 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً",
+    "excerpt": "تصفّح 553 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/ar/directory",
@@ -22996,8 +22996,8 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 547개 앱과 도구",
-    "excerpt": "로컬 LLM 프로그램과 로컬 AI 앱 547개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.",
+    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 553개 앱과 도구",
+    "excerpt": "로컬 LLM 프로그램과 로컬 AI 앱 553개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-23",
     "url": "/ko/directory",
@@ -35723,7 +35723,7 @@
   {
     "lang": "en",
     "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-    "excerpt": "Compare 181 local chat apps and assistants by kind: desktop, mobile, self-hosted web, assistants, roleplay. MCP, Ollama, offline use from official docs.",
+    "excerpt": "Compare 185 local chat apps and assistants by kind: desktop, mobile, self-hosted web, assistants, roleplay. MCP, Ollama, offline use from official docs.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -35732,7 +35732,7 @@
   {
     "lang": "de",
     "title": "Lokale Chat-Apps und Assistenten im Vergleich (2026): Desktop, Mobil, Self-Hosted, Assistenten und Rollenspiel",
-    "excerpt": "181 lokale Chat-Apps und KI-Assistenten nach Art verglichen: Desktop, Handy, Self-Hosted-Web, Assistenten, Rollenspiel. MCP, Ollama, Offline laut Doku.",
+    "excerpt": "185 lokale Chat-Apps und KI-Assistenten nach Art verglichen: Desktop, Handy, Self-Hosted-Web, Assistenten, Rollenspiel. MCP, Ollama, Offline laut Doku.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/de/power-local-llm/local-llm-chat-assistants-compared",
@@ -35741,7 +35741,7 @@
   {
     "lang": "fr",
     "title": "Applications de chat IA locales et assistants : comparatif (2026) — bureau, mobile, auto-hébergé, assistants et jeu de rôle",
-    "excerpt": "Comparez 181 applications de chat IA locales et assistants par type : bureau, mobile, web auto-hébergé, assistants, jeu de rôle. MCP, Ollama, hors ligne.",
+    "excerpt": "Comparez 185 applications de chat IA locales et assistants par type : bureau, mobile, web auto-hébergé, assistants, jeu de rôle. MCP, Ollama, hors ligne.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/fr/power-local-llm/local-llm-chat-assistants-compared",
@@ -35750,7 +35750,7 @@
   {
     "lang": "ja",
     "title": "ローカルチャットアプリとAIアシスタント比較(2026):デスクトップ、モバイル、セルフホスト、アシスタント、ロールプレイ",
-    "excerpt": "ローカルAIチャットアプリとアシスタント181種を種類別に比較:デスクトップ、スマホ、セルフホストWeb、コンパニオン。MCP、Ollama、オフライン対応を公式ドキュメントで整理。",
+    "excerpt": "ローカルAIチャットアプリとアシスタント185種を種類別に比較:デスクトップ、スマホ、セルフホストWeb、コンパニオン。MCP、Ollama、オフライン対応を公式ドキュメントで整理。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/ja/power-local-llm/local-llm-chat-assistants-compared",
@@ -35759,7 +35759,7 @@
   {
     "lang": "zh",
     "title": "本地聊天应用与助手对比(2026):桌面、手机、自托管、助手与角色扮演",
-    "excerpt": "按类型对比181款本地聊天应用与AI助手:桌面、手机、自托管网页、个人助手与角色扮演,涵盖MCP、Ollama和离线使用,依据各项目官方文档整理。",
+    "excerpt": "按类型对比185款本地聊天应用与AI助手:桌面、手机、自托管网页、个人助手与角色扮演,涵盖MCP、Ollama和离线使用,依据各项目官方文档整理。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/zh/power-local-llm/local-llm-chat-assistants-compared",
@@ -35768,7 +35768,7 @@
   {
     "lang": "es",
     "title": "Apps de chat y asistentes locales, comparados (2026): escritorio, móvil, autoalojados, asistentes y rol",
-    "excerpt": "Compara 181 apps de chat y asistentes de IA locales por tipo: escritorio, móvil, web autoalojada, asistentes y rol. MCP, Ollama y offline según la doc.",
+    "excerpt": "Compara 185 apps de chat y asistentes de IA locales por tipo: escritorio, móvil, web autoalojada, asistentes y rol. MCP, Ollama y offline según la doc.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/es/power-local-llm/local-llm-chat-assistants-compared",
@@ -35777,7 +35777,7 @@
   {
     "lang": "pt",
     "title": "Apps de chat locais e assistentes comparados (2026): desktop, celular, self-hosted, assistentes e roleplay",
-    "excerpt": "Compare 181 apps de chat locais e assistentes de IA por tipo: desktop, celular, web self-hosted, assistentes e roleplay. MCP, Ollama e uso offline.",
+    "excerpt": "Compare 185 apps de chat locais e assistentes de IA por tipo: desktop, celular, web self-hosted, assistentes e roleplay. MCP, Ollama e uso offline.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/pt/power-local-llm/local-llm-chat-assistants-compared",
@@ -35786,7 +35786,7 @@
   {
     "lang": "ar",
     "title": "مقارنة تطبيقات الدردشة والمساعدات المحلية (2026): سطح المكتب والجوال والاستضافة الذاتية والمساعدات ولعب الأدوار",
-    "excerpt": "قارن 181 تطبيق دردشة محليًا ومساعدًا حسب النوع: سطح المكتب والجوال والويب المستضاف ذاتيًا والمساعدات ولعب الأدوار، مع MCP وOllama ودون اتصال.",
+    "excerpt": "قارن 185 تطبيق دردشة محليًا ومساعدًا حسب النوع: سطح المكتب والجوال والويب المستضاف ذاتيًا والمساعدات ولعب الأدوار، مع MCP وOllama ودون اتصال.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/ar/power-local-llm/local-llm-chat-assistants-compared",
@@ -35795,7 +35795,7 @@
   {
     "lang": "ko",
     "title": "로컬 채팅 앱·AI 어시스턴트 비교(2026): 데스크톱, 모바일, 셀프 호스팅, 어시스턴트, 롤플레이",
-    "excerpt": "로컬 채팅 앱과 AI 어시스턴트 181개를 종류별로 비교합니다. 데스크톱, 모바일, 셀프 호스팅 웹, 롤플레이와 MCP, Ollama, 오프라인 사용을 공식 문서 기준으로 정리했습니다.",
+    "excerpt": "로컬 채팅 앱과 AI 어시스턴트 185개를 종류별로 비교합니다. 데스크톱, 모바일, 셀프 호스팅 웹, 롤플레이와 MCP, Ollama, 오프라인 사용을 공식 문서 기준으로 정리했습니다.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/ko/power-local-llm/local-llm-chat-assistants-compared",
@@ -35804,7 +35804,7 @@
   {
     "lang": "en",
     "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-    "excerpt": "Compare 116 local coding and agent tools side by side: coding assistants (Cline, Continue, Aider, Tabby), agent frameworks (CrewAI, LangGraph, AutoGen), autonomous agents and workflow builders (n8n, Dify). Local LLMs, MCP, VS Code, from official docs.",
+    "excerpt": "Compare 120 local coding and agent tools side by side: coding assistants (Cline, Continue, Aider, Tabby), agent frameworks (CrewAI, LangGraph, AutoGen), autonomous agents and workflow builders (n8n, Dify). Local LLMs, MCP, VS Code, from official docs.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/power-local-llm/local-llm-code-development-compared",
@@ -35813,7 +35813,7 @@
   {
     "lang": "de",
     "title": "Lokale Coding-Assistenten, Agenten und Workflow-Tools im Vergleich (2026): IDE-Plugins, Agent-Frameworks und autonome Agenten",
-    "excerpt": "Vergleich von 116 lokalen Coding- und Agenten-Tools: Coding-Assistenten (Cline, Continue, Aider, Tabby), Agent-Frameworks (CrewAI, LangGraph, AutoGen), autonome Agenten und Workflow-Builder (n8n, Dify). Lokale LLMs, MCP, VS Code laut offizieller Doku.",
+    "excerpt": "Vergleich von 120 lokalen Coding- und Agenten-Tools: Coding-Assistenten (Cline, Continue, Aider, Tabby), Agent-Frameworks (CrewAI, LangGraph, AutoGen), autonome Agenten und Workflow-Builder (n8n, Dify). Lokale LLMs, MCP, VS Code laut offizieller Doku.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/local-llm-code-development-compared",
@@ -35822,7 +35822,7 @@
   {
     "lang": "fr",
     "title": "Assistants de code, agents et outils de workflow locaux : comparatif (2026) — plugins IDE, frameworks d'agents et agents autonomes",
-    "excerpt": "Comparez 116 outils locaux de code et d'agents : assistants (Cline, Continue, Aider, Tabby), frameworks d'agents (CrewAI, LangGraph, AutoGen), agents autonomes et constructeurs de workflows (n8n, Dify). LLM locaux, MCP, VS Code, d'après les docs officielles.",
+    "excerpt": "Comparez 120 outils locaux de code et d'agents : assistants (Cline, Continue, Aider, Tabby), frameworks d'agents (CrewAI, LangGraph, AutoGen), agents autonomes et constructeurs de workflows (n8n, Dify). LLM locaux, MCP, VS Code, d'après les docs officielles.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/local-llm-code-development-compared",
@@ -35831,7 +35831,7 @@
   {
     "lang": "ja",
     "title": "ローカルのコーディングアシスタント・エージェント・ワークフローツール比較(2026):IDEプラグイン、エージェントフレームワーク、自律型エージェント",
-    "excerpt": "ローカルのコーディング/エージェントツール116件を比較:コーディングアシスタント(Cline、Continue、Aider、Tabby)、エージェントフレームワーク(CrewAI、LangGraph、AutoGen)、自律型エージェント、ワークフロービルダー(n8n、Dify)。公式ドキュメントに基づく。",
+    "excerpt": "ローカルのコーディング/エージェントツール120件を比較:コーディングアシスタント(Cline、Continue、Aider、Tabby)、エージェントフレームワーク(CrewAI、LangGraph、AutoGen)、自律型エージェント、ワークフロービルダー(n8n、Dify)。公式ドキュメントに基づく。",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/local-llm-code-development-compared",
@@ -35840,7 +35840,7 @@
   {
     "lang": "zh",
     "title": "本地编程助手、智能体与工作流工具对比(2026):IDE插件、智能体框架与自主智能体",
-    "excerpt": "并排对比116款本地编程与智能体工具:编程助手(Cline、Continue、Aider、Tabby)、智能体框架(CrewAI、LangGraph、AutoGen)、自主智能体与工作流构建器(n8n、Dify)。本地LLM、MCP、VS Code,数据来自官方文档。",
+    "excerpt": "并排对比120款本地编程与智能体工具:编程助手(Cline、Continue、Aider、Tabby)、智能体框架(CrewAI、LangGraph、AutoGen)、自主智能体与工作流构建器(n8n、Dify)。本地LLM、MCP、VS Code,数据来自官方文档。",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/local-llm-code-development-compared",
@@ -35849,7 +35849,7 @@
   {
     "lang": "es",
     "title": "Comparativa (2026) de asistentes de código, agentes y herramientas de flujo de trabajo locales: plugins de IDE, frameworks de agentes y agentes autónomos",
-    "excerpt": "Compara 116 herramientas locales de código y agentes: asistentes, frameworks, agentes autónomos y constructores de flujos (n8n, Dify), según la documentación oficial.",
+    "excerpt": "Compara 120 herramientas locales de código y agentes: asistentes, frameworks, agentes autónomos y constructores de flujos (n8n, Dify), según la documentación oficial.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/local-llm-code-development-compared",
@@ -35858,7 +35858,7 @@
   {
     "lang": "pt",
     "title": "Assistentes de código, agentes e ferramentas de fluxo de trabalho locais comparados (2026): plugins de IDE, frameworks de agentes e agentes autônomos",
-    "excerpt": "Compare 116 ferramentas locais de código e agentes: assistentes de código (Cline, Continue, Aider, Tabby), frameworks de agentes (CrewAI, LangGraph, AutoGen), agentes autônomos e construtores de fluxo (n8n, Dify). LLMs locais, MCP, VS Code.",
+    "excerpt": "Compare 120 ferramentas locais de código e agentes: assistentes de código (Cline, Continue, Aider, Tabby), frameworks de agentes (CrewAI, LangGraph, AutoGen), agentes autônomos e construtores de fluxo (n8n, Dify). LLMs locais, MCP, VS Code.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/local-llm-code-development-compared",
@@ -35867,7 +35867,7 @@
   {
     "lang": "ar",
     "title": "مقارنة مساعدات البرمجة المحلية والوكلاء وأدوات سير العمل (2026): إضافات IDE وأطر الوكلاء والوكلاء المستقلة",
-    "excerpt": "قارن 116 أداة برمجة ووكلاء محلية جنبًا إلى جنب: مساعدات البرمجة (Cline وContinue وAider وTabby)، وأطر الوكلاء (CrewAI وLangGraph وAutoGen)، والوكلاء المستقلة وأدوات سير العمل (n8n وDify). نماذج محلية وMCP وVS Code، من الوثائق الرسمية.",
+    "excerpt": "قارن 120 أداة برمجة ووكلاء محلية جنبًا إلى جنب: مساعدات البرمجة (Cline وContinue وAider وTabby)، وأطر الوكلاء (CrewAI وLangGraph وAutoGen)، والوكلاء المستقلة وأدوات سير العمل (n8n وDify). نماذج محلية وMCP وVS Code، من الوثائق الرسمية.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/local-llm-code-development-compared",
@@ -35876,7 +35876,7 @@
   {
     "lang": "ko",
     "title": "로컬 코딩 어시스턴트·에이전트·워크플로 도구 비교(2026): IDE 플러그인, 에이전트 프레임워크, 자율 에이전트",
-    "excerpt": "로컬 코딩·에이전트 도구 116개를 나란히 비교: 코딩 어시스턴트(Cline, Continue, Aider, Tabby), 에이전트 프레임워크(CrewAI, LangGraph, AutoGen), 자율 에이전트, 워크플로 빌더(n8n, Dify). 로컬 LLM, MCP, VS Code, 공식 문서 기준.",
+    "excerpt": "로컬 코딩·에이전트 도구 120개를 나란히 비교: 코딩 어시스턴트(Cline, Continue, Aider, Tabby), 에이전트 프레임워크(CrewAI, LangGraph, AutoGen), 자율 에이전트, 워크플로 빌더(n8n, Dify). 로컬 LLM, MCP, VS Code, 공식 문서 기준.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/local-llm-code-development-compared",
@@ -72897,6 +72897,492 @@
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/ko/power-local-llm/moltis-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "ZeroClaw Review: Personal AI Agent Runtime with Local Model Support",
+    "excerpt": "ZeroClaw is a personal AI agent runtime (MIT or Apache-2.0) in one Rust binary: 30+ chat channels, tool approvals and local models via Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/zeroclaw-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "ZeroClaw Test: Persönliche KI-Agent-Laufzeit mit Unterstützung für lokale Modelle",
+    "excerpt": "ZeroClaw: persönliche KI-Agent-Laufzeit (MIT oder Apache-2.0) in einer Rust-Datei: über 30 Chat-Kanäle, Tool-Freigaben und lokale Modelle via Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/zeroclaw-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de ZeroClaw : environnement d’agent d’IA personnel avec modèles locaux",
+    "excerpt": "ZeroClaw : environnement d’agent d’IA personnel (MIT ou Apache-2.0) en un binaire Rust : 30+ canaux de chat, validations et modèles locaux via Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/zeroclaw-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ZeroClawレビュー：ローカルモデル対応の個人用AIエージェント実行環境",
+    "excerpt": "ZeroClawはMITまたはApache-2.0の個人用AIエージェント実行環境。Rust製の単一バイナリで、30以上のチャット連携とOllamaのローカルモデルに対応します。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/zeroclaw-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "ZeroClaw 评测：支持本地模型的个人 AI 智能体运行时",
+    "excerpt": "ZeroClaw 是 MIT 或 Apache-2.0 许可的个人 AI 智能体运行时，Rust 单一可执行文件，支持 30 多个聊天渠道，可通过 Ollama 使用本地模型。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/zeroclaw-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de ZeroClaw: entorno de agente de IA personal con modelos locales",
+    "excerpt": "ZeroClaw es un agente de IA personal (MIT o Apache-2.0) en un binario Rust: más de 30 canales de chat, aprobaciones y modelos locales vía Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/zeroclaw-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "ZeroClaw: análise do ambiente de agente de IA pessoal com modelos locais",
+    "excerpt": "ZeroClaw: ambiente de agente de IA pessoal (MIT ou Apache-2.0) em um binário Rust, com mais de 30 canais de chat, aprovações e modelos locais via Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/zeroclaw-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة ZeroClaw: بيئة تشغيل وكيل ذكاء اصطناعي شخصي تدعم النماذج المحلية",
+    "excerpt": "ZeroClaw بيئة وكيل ذكاء اصطناعي شخصي برخصة MIT أو Apache-2.0 في ملف Rust واحد، بأكثر من 30 قناة دردشة وموافقات للأدوات ونماذج محلية عبر Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/zeroclaw-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "ZeroClaw 리뷰: 로컬 모델을 지원하는 개인용 AI 에이전트 런타임",
+    "excerpt": "ZeroClaw는 MIT 또는 Apache-2.0 라이선스의 개인용 AI 에이전트 런타임입니다. Rust 실행 파일 하나로 30개 이상의 채팅 채널과 Ollama 로컬 모델을 지원합니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/zeroclaw-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Olares Review: Open-Source Personal Cloud OS for Local AI Agents",
+    "excerpt": "Olares is an AGPL-3.0 personal cloud OS on Kubernetes for Linux, with a Lares AI assistant, a Router gateway and local LLM engines such as Ollama and vLLM.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/olares-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Olares Test: Quelloffenes Personal-Cloud-OS für lokale KI-Agenten",
+    "excerpt": "Olares ist ein Personal-Cloud-OS (AGPL-3.0) auf Kubernetes für Linux, mit KI-Assistent Lares, Router-Gateway und lokalen LLM-Engines wie Ollama und vLLM.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/olares-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test d’Olares : système d’exploitation de cloud personnel open source pour agents d’IA locaux",
+    "excerpt": "Olares est un cloud personnel AGPL-3.0 sur Kubernetes pour Linux : assistant Lares, passerelle Router et moteurs LLM locaux comme Ollama et vLLM.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/olares-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Olaresレビュー：ローカルAIエージェント向けのオープンソース個人クラウドOS",
+    "excerpt": "OlaresはAGPL-3.0のLinux向け個人クラウドOS。Kubernetesベースで、AIアシスタントLares、Router、OllamaやvLLMなどのローカルLLMエンジンを備えます。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/olares-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Olares 评测：面向本地 AI 智能体的开源个人云操作系统",
+    "excerpt": "Olares 是 AGPL-3.0 许可、基于 Kubernetes 的 Linux 个人云操作系统，带有 AI 助手 Lares、Router 网关，以及 Ollama、vLLM 等本地 LLM 引擎。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/olares-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Olares: sistema operativo de nube personal de código abierto para agentes de IA locales",
+    "excerpt": "Olares es una nube personal AGPL-3.0 sobre Kubernetes para Linux, con el asistente Lares, la pasarela Router y motores LLM locales como Ollama y vLLM.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/olares-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Olares: sistema operacional de nuvem pessoal de código aberto para agentes de IA locais",
+    "excerpt": "O Olares é uma nuvem pessoal AGPL-3.0 sobre Kubernetes para Linux, com o assistente de IA Lares, o gateway Router e motores LLM locais como Ollama e vLLM.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/olares-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Olares: نظام تشغيل سحابي شخصي مفتوح المصدر لوكلاء الذكاء الاصطناعي المحلي",
+    "excerpt": "Olares سحابة شخصية برخصة AGPL-3.0 على Kubernetes لنظام Linux، مع مساعد الذكاء الاصطناعي Lares وبوابة Router ومحركات LLM محلية مثل Ollama وvLLM.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/olares-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Olares 리뷰: 로컬 AI 에이전트를 위한 오픈소스 개인 클라우드 OS",
+    "excerpt": "Olares는 AGPL-3.0 라이선스의 Linux용 개인 클라우드 OS입니다. 어시스턴트 Lares, Router, Ollama·vLLM 등 로컬 LLM 엔진을 갖췄습니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/olares-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "ONLYOFFICE Docs Review: Self-Hosted Office Editors and Their Local AI Connection",
+    "excerpt": "ONLYOFFICE Docs is a self-hosted office editor server (AGPL-3.0 Community). Its AI plugin can use local models through Ollama, LM Studio or LocalAI.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/onlyoffice-docs-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "ONLYOFFICE Docs Test: Selbst gehostete Office-Editoren und ihre lokale KI-Anbindung",
+    "excerpt": "ONLYOFFICE Docs ist ein selbst gehosteter Office-Editor-Server (Community: AGPL-3.0). Das KI-Plugin nutzt lokale Modelle via Ollama oder LM Studio.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/onlyoffice-docs-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test d’ONLYOFFICE Docs : éditeurs bureautiques auto-hébergés et connexion à l’IA locale",
+    "excerpt": "ONLYOFFICE Docs est un serveur d’éditeurs auto-hébergé (Community sous AGPL-3.0). Son module d’IA utilise des modèles locaux via Ollama ou LM Studio.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/onlyoffice-docs-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "ONLYOFFICE Docs レビュー：セルフホスト型オフィスエディタとローカルAI連携",
+    "excerpt": "ONLYOFFICE Docsはセルフホスト型のオフィスエディタサーバーです（CommunityはAGPL-3.0）。AIプラグインでOllama、LM Studio、LocalAI経由のローカルモデルを利用できます。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/onlyoffice-docs-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "ONLYOFFICE Docs 评测：自托管办公编辑器及其本地AI连接",
+    "excerpt": "ONLYOFFICE Docs 是自托管办公编辑器服务器（Community 版采用 AGPL-3.0）。其 AI 插件可通过 Ollama、LM Studio 或 LocalAI 使用本地模型。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/onlyoffice-docs-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de ONLYOFFICE Docs: editores de oficina autoalojados y su conexión con IA local",
+    "excerpt": "ONLYOFFICE Docs es un servidor de editores autoalojado (Community con AGPL-3.0). Su complemento de IA usa modelos locales con Ollama o LM Studio.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/onlyoffice-docs-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do ONLYOFFICE Docs: editores de escritório auto-hospedados e sua conexão com IA local",
+    "excerpt": "O ONLYOFFICE Docs é um servidor de editores auto-hospedado (Community sob AGPL-3.0). O plugin de IA usa modelos locais via Ollama ou LM Studio.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/onlyoffice-docs-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة ONLYOFFICE Docs: محررات مكتبية مستضافة ذاتياً واتصالها بالذكاء الاصطناعي المحلي",
+    "excerpt": "ONLYOFFICE Docs خادم محررات مستضاف ذاتياً (إصدار Community برخصة AGPL-3.0). تستخدم إضافته للذكاء الاصطناعي نماذج محلية عبر Ollama أو LM Studio.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/onlyoffice-docs-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "ONLYOFFICE Docs 리뷰: 셀프 호스팅 오피스 편집기와 로컬 AI 연결",
+    "excerpt": "ONLYOFFICE Docs는 셀프 호스팅 오피스 편집기 서버입니다(Community는 AGPL-3.0). AI 플러그인으로 Ollama나 LM Studio의 로컬 모델을 쓸 수 있습니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/onlyoffice-docs-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Agenvoy Review: Local AI Agent in One Go Binary with MCP and Ollama",
+    "excerpt": "Agenvoy is an AGPL-3.0 local AI agent in one Go binary with terminal and web UI, schedules, memory, sandbox and MCP. Works with Ollama, LM Studio or cloud.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/agenvoy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Agenvoy Test: Lokaler KI-Agent in einer Go-Binärdatei mit MCP und Ollama",
+    "excerpt": "Agenvoy: lokaler KI-Agent (AGPL-3.0) in einer Go-Datei mit Terminal und Web-UI, Zeitplänen, Gedächtnis, Sandbox und MCP. Ollama, LM Studio oder Cloud.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/agenvoy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test d’Agenvoy : agent d’IA local en un binaire Go avec MCP et Ollama",
+    "excerpt": "Agenvoy : agent d’IA local (AGPL-3.0) en un binaire Go avec terminal et web, planifications, mémoire, bac à sable et MCP. Ollama, LM Studio ou cloud.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/agenvoy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Agenvoyレビュー：単一のGoバイナリで動くMCP・Ollama対応のローカルAIエージェント",
+    "excerpt": "AgenvoyはAGPL-3.0のローカルAIエージェント。単一のGoバイナリで、ターミナルとWeb画面、スケジュール、メモリ、サンドボックス、MCPを備え、Ollama、LM Studio、クラウドに対応。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/agenvoy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Agenvoy 评测：单个 Go 二进制的本地 AI 智能体，支持 MCP 与 Ollama",
+    "excerpt": "Agenvoy 是 AGPL-3.0 协议的本地 AI 智能体，单个 Go 二进制，带终端与网页界面、定时任务、记忆、沙箱和 MCP，可用 Ollama、LM Studio 或云端模型。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/agenvoy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Agenvoy: agente de IA local en un binario de Go con MCP y Ollama",
+    "excerpt": "Agenvoy: agente de IA local (AGPL-3.0) en un binario de Go con terminal y panel web, tareas, memoria, sandbox y MCP. Con Ollama, LM Studio o nube.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/agenvoy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Agenvoy: agente de IA local em um binário Go com MCP e Ollama",
+    "excerpt": "Agenvoy: agente de IA local (AGPL-3.0) em um binário Go com terminal e painel web, agendamentos, memória, sandbox e MCP. Com Ollama, LM Studio ou nuvem.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/agenvoy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Agenvoy: وكيل ذكاء اصطناعي محلي في ملف Go واحد مع MCP وOllama",
+    "excerpt": "Agenvoy وكيل ذكاء اصطناعي محلي (AGPL-3.0) في ملف Go واحد بواجهة طرفية وويب وجدولة وذاكرة وبيئة معزولة وMCP. يعمل مع Ollama أو LM Studio أو السحابة.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/agenvoy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Agenvoy 리뷰: 단일 Go 바이너리로 동작하는 MCP·Ollama 지원 로컬 AI 에이전트",
+    "excerpt": "Agenvoy는 AGPL-3.0 로컬 AI 에이전트로, 단일 Go 바이너리에 터미널·웹 화면, 예약 작업, 메모리, 샌드박스, MCP를 갖추고 Ollama·LM Studio·클라우드를 지원합니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/agenvoy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Laya Review: Local-First AI Command Center for Work Notifications",
+    "excerpt": "Laya is an Apache-2.0 AI command center for Slack, Gmail, GitHub and Jira notifications that stages actions you approve. Ollama, LM Studio or cloud models.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/laya-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Laya Test: Lokal ausgerichtete KI-Zentrale für Arbeitsbenachrichtigungen",
+    "excerpt": "Laya: KI-Zentrale (Apache-2.0) für Slack-, Gmail-, GitHub- und Jira-Meldungen, bereitet Aktionen zur Freigabe vor. Ollama, LM Studio oder Cloud-Modelle.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/laya-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Laya : centre de commande d’IA orienté local pour les notifications de travail",
+    "excerpt": "Laya : centre de commande d’IA (Apache-2.0) pour Slack, Gmail, GitHub et Jira, qui prépare des actions à valider. Avec Ollama, LM Studio ou le cloud.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/laya-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Layaレビュー：仕事の通知をまとめるローカルファーストのAIコマンドセンター",
+    "excerpt": "LayaはApache-2.0のAIコマンドセンター。Slack・Gmail・GitHub・Jiraの通知から承認用のアクションを準備し、Ollama、LM Studio、クラウドのモデルで動きます。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/laya-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Laya 评测：面向工作通知的本地优先 AI 指挥中心",
+    "excerpt": "Laya 是 Apache-2.0 协议的 AI 指挥中心，汇总 Slack、Gmail、GitHub、Jira 通知并准备待批准的操作，可用 Ollama、LM Studio 或云端模型。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/laya-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Laya: centro de mando de IA con enfoque local para notificaciones de trabajo",
+    "excerpt": "Laya: centro de mando de IA (Apache-2.0) para avisos de Slack, Gmail, GitHub y Jira que prepara acciones para aprobar. Con Ollama, LM Studio o nube.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/laya-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Laya: central de comando de IA com foco local para notificações de trabalho",
+    "excerpt": "Laya: central de comando de IA (Apache-2.0) para alertas do Slack, Gmail, GitHub e Jira que prepara ações para aprovar. Com Ollama, LM Studio ou nuvem.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/laya-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Laya: مركز قيادة بالذكاء الاصطناعي بتوجه محلي لإشعارات العمل",
+    "excerpt": "Laya مركز قيادة بالذكاء الاصطناعي (Apache-2.0) لإشعارات Slack وGmail وGitHub وJira، يجهّز إجراءات تعتمدها. يعمل مع Ollama أو LM Studio أو نماذج سحابية.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/laya-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Laya 리뷰: 업무 알림을 모으는 로컬 우선 AI 커맨드 센터",
+    "excerpt": "Laya는 Apache-2.0 AI 커맨드 센터로, Slack·Gmail·GitHub·Jira 알림에서 승인용 작업을 준비하며 Ollama, LM Studio 또는 클라우드 모델로 동작합니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/laya-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Super Agent Party Review: Self-Hosted AI Desktop Companion with Local Model Support",
+    "excerpt": "Super Agent Party is an AGPL-3.0 AI desktop companion with VRM avatars, task agents, MCP, chat-app and stream bots. Works with Ollama or cloud models.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/super-agent-party-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Super Agent Party Test: Selbst gehosteter KI-Desktop-Begleiter mit Unterstützung für lokale Modelle",
+    "excerpt": "Super Agent Party: KI-Desktop-Begleiter (AGPL-3.0) mit VRM-Avataren, Aufgaben-Agenten, MCP, Chat- und Stream-Bots. Läuft mit Ollama oder Cloud-Modellen.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/super-agent-party-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Super Agent Party : compagnon IA de bureau auto-hébergé avec modèles locaux",
+    "excerpt": "Super Agent Party : compagnon IA de bureau (AGPL-3.0) avec avatars VRM, agents de tâches, MCP et bots de messagerie et de live. Compatible Ollama ou cloud.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/super-agent-party-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Super Agent Partyレビュー：ローカルモデル対応のセルフホスト型AIデスクトップコンパニオン",
+    "excerpt": "Super Agent PartyはAGPL-3.0のAIデスクトップコンパニオン。VRMアバター、タスクエージェント、MCP、チャット・配信ボットを備え、Ollamaやクラウドのモデルに対応。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/super-agent-party-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Super Agent Party 评测：支持本地模型的自托管 AI 桌面伙伴",
+    "excerpt": "Super Agent Party 是 AGPL-3.0 的 AI 桌面伙伴，带 VRM 形象、任务智能体、MCP、聊天与直播机器人，可配合 Ollama 或云端模型使用。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/super-agent-party-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Reseña de Super Agent Party: compañero de IA de escritorio autoalojado con modelos locales",
+    "excerpt": "Super Agent Party: compañero de IA de escritorio (AGPL-3.0) con avatares VRM, agentes, MCP y bots de chat y de directos. Funciona con Ollama o con la nube.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/super-agent-party-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Super Agent Party: companheiro de IA de desktop auto-hospedado com modelos locais",
+    "excerpt": "Super Agent Party: companheiro de IA de desktop (AGPL-3.0) com avatares VRM, agentes de tarefas, MCP e bots de chat e live. Funciona com Ollama ou nuvem.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/super-agent-party-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Super Agent Party: رفيق ذكاء اصطناعي لسطح المكتب يُستضاف ذاتياً ويدعم النماذج المحلية",
+    "excerpt": "Super Agent Party رفيق ذكاء اصطناعي لسطح المكتب برخصة AGPL-3.0 مع شخصيات VRM ووكلاء مهام وMCP وروبوتات دردشة وبث. يعمل مع Ollama أو النماذج السحابية.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/super-agent-party-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Super Agent Party 리뷰: 로컬 모델을 지원하는 셀프 호스팅 AI 데스크톱 컴패니언",
+    "excerpt": "Super Agent Party는 AGPL-3.0 AI 데스크톱 컴패니언으로 VRM 아바타, 작업 에이전트, MCP, 채팅·방송 봇을 지원하며 Ollama 또는 클라우드 모델과 쓸 수 있습니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/super-agent-party-review",
     "cluster": "power-local-llm"
   },
   {

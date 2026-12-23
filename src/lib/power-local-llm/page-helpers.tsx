@@ -1150,6 +1150,9 @@ const HUB_THEMES: Array<{
       'moltis-review',
       'zeroclaw-review',
       'olares-review',
+      'agenvoy-review',
+      'laya-review',
+      'super-agent-party-review',
     ],
   },
   {
