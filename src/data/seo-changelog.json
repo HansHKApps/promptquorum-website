@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -127895,6 +127895,44 @@
       "clicks": 11,
       "ctr": 0.006289308176100629,
       "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "679f27aa-af46-40e5-ada4-2df1046cba4b",
+    "slug": "/local-llms/apple-silicon-whisper-metal-benchmark",
+    "date": "2026-12-23T03:31:41.862Z",
+    "fields": [
+      {
+        "field": "metaDescription.en",
+        "old": "Whisper on Mac: Metal GPU benchmarks M1–M5, setup, real-time transcription. Large-v3 runs 10× real-time on M5 Pro. Core ML guide.",
+        "new": "Whisper on Mac: indicative Metal GPU speeds for M1–M5, whether an M1 MacBook can run it, whisper.cpp setup, Core ML, MLX Whisper and real-time use."
+      },
+      {
+        "field": "seoTitle.ja",
+        "old": "Apple Silicon Whisper 2026：Metal ベンチマーク",
+        "new": "Apple Silicon Whisper 速度 2026"
+      },
+      {
+        "field": "seoTitle.ko",
+        "old": "Apple Silicon Whisper STT 2026: Metal 벤치마크 M1–M5",
+        "new": "Apple Silicon Whisper 속도 2026"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: whisper.cpp v1.9.6 build and commands, Apple Mac mini/Studio facts and local prices, cloud prices read 2026-12-23, speed figures labelled indicative, new backends section (MLX Whisper, WhisperKit, faster-whisper), new FAQ for the M1 MacBook query; meta rewritten around the M1 MacBook and backend queries; ja/zh/ko/ar seoTitle shortened to budget",
+    "queries": [
+      "whisper apple silicon",
+      "can m1 macbook pro run whisper",
+      "metal benchmarks",
+      "whisper performance",
+      "whisper mac gpu"
+    ],
+    "baseline": {
+      "position": 9.89,
+      "impressions": 3360,
+      "clicks": 15,
+      "ctr": 0.004464285714285714,
+      "period": "28d 2026-11-26..2026-12-23 (en; 90d query ladder for per-query data)"
     },
     "deployedAt": null
   }
