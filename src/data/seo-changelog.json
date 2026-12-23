@@ -137106,5 +137106,118 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "d5af90f3-682d-4cdf-ac34-d1244709f497",
+    "slug": "prompt-bites/how-much-vram-for-local-llm",
+    "date": "2026-12-23T17:27:34.439Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "VRAM Tiers for Local LLMs 2026 | Prompt Bites | PromptQuorum",
+        "new": "How Much VRAM for a Local LLM? Tiers and Context 2026"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "4 GB runs Llama 3.2 3B Q4. 6 GB handles Llama 3.1 8B Q4_K_M. 12 GB unlocks Qwen3 14B. Formula: params × 0.6 = GB at Q4. VRAM tier guide from PromptQuorum.",
+        "new": "VRAM holds the model file plus a context cache that grows with prompt length. Ollama library download sizes for 4 GB to 48 GB cards plus Q4_K_M arithmetic."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "VRAM-Stufen lokale LLMs 2026 | Prompt Bites | PromptQuorum",
+        "new": "Wie viel VRAM für lokale LLMs? Stufen und Kontext 2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "4 GB für Llama 3.2 3B bei Q4. 6 GB für Llama 3.1 8B Q4_K_M. 12 GB für Qwen3 14B. Formel: Parameter × 0,6 = GB bei Q4. VRAM-Stufenführer von PromptQuorum.",
+        "new": "Der VRAM muss die Modelldatei plus einen Kontext-Cache fassen. Download-Größen aus der Ollama-Bibliothek für Karten von 4 bis 48 GB, mit Q4_K_M-Rechnung."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Paliers VRAM LLM local 2026 | Prompt Bites | PromptQuorum",
+        "new": "Quelle VRAM pour un LLM local ? Paliers et contexte 2026"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "4 Go pour Llama 3.2 3B en Q4. 6 Go pour Llama 3.1 8B Q4_K_M. 12 Go pour Qwen3 14B. Formule : params × 0,6 = Go en Q4. Paliers VRAM par PromptQuorum.",
+        "new": "La VRAM contient le fichier du modèle et un cache de contexte. Tailles de téléchargement Ollama pour des cartes de 4 à 48 Go, avec calcul Q4_K_M."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカルLLM VRAMティア 2026 | Prompt Bites | PromptQuorum",
+        "new": "ローカルLLMのVRAM目安：容量別とコンテキスト 2026"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "4 GBでLlama 3.2 3Bが動作。6 GBでLlama 3.1 8B Q4が動作。12 GBでQwen3 14B Q4が収まります。PromptQuorumによるVRAM選択ガイド。",
+        "new": "VRAMにはモデルファイルとコンテキストキャッシュが載ります。Ollamaライブラリのダウンロードサイズから、4GBから48GBまでのカードごとの目安とQ4_K_Mの計算を整理しました。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LLM显存速查 2026：4GB到24GB各档位运行哪款模型",
+        "new": "本地大模型需要多少显存？按档位与上下文 2026"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "本地大模型各参数规模所需显存参考（2026）：4 GB运行Llama 3.2 3B Q4；6 GB运行Llama 3.1 8B Q4_K_M；12 GB解锁Qwen3 14B；24 GB承载Qwen3 32B。通用公式：参数量（B）×0.6≈Q4量化所需显存（GB）。",
+        "new": "显存要装下模型文件和随提示词变长而增长的上下文缓存。依据 Ollama 模型库的下载大小，给出 4 GB 到 48 GB 显卡的分档和 Q4_K_M 推算。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Requisitos de VRAM para LLMs locais 2026 | PromptQuorum",
+        "new": "Quanta VRAM para um LLM local? Faixas e contexto 2026"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "4 GB para Llama 3.2 3B Q4. 6 GB para Llama 3.1 8B Q4_K_M. 12 GB para Qwen3 14B. Fórmula: params × 0,6 = GB em Q4. Guia de VRAM do PromptQuorum.",
+        "new": "A VRAM comporta o arquivo do modelo e um cache de contexto. Tamanhos de download do Ollama para placas de 4 a 48 GB, conta em Q4_K_M e cache por contexto."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Requisitos de VRAM para LLMs locales 2026 | PromptQuorum",
+        "new": "¿Cuánta VRAM para un LLM local? Niveles y contexto 2026"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "4 GB para Llama 3.2 3B Q4. 6 GB para Llama 3.1 8B Q4_K_M. 12 GB para Qwen3 14B. Fórmula: params × 0,6 = GB en Q4. Guía de VRAM de PromptQuorum.",
+        "new": "La VRAM aloja el archivo del modelo y una caché de contexto. Tamaños de descarga de Ollama para tarjetas de 4 a 48 GB, cálculo Q4_K_M y caché de contexto."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨VRAM⁩ للنماذج المحلية ⁨2026⁩: من ⁨4 GB⁩ إلى ⁨70B⁩",
+        "new": "كم ⁨VRAM⁩ للنماذج المحلية؟ الفئات والسياق ⁨2026⁩"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "⁨4 GB⁩ تكفي لـ ⁨Llama 3.2 3B Q4⁩؛ ⁨6 GB⁩ تُشغّل ⁨Llama 3.1 8B Q4⁩_⁨K⁩_⁨M⁩؛ ⁨12 GB⁩ تفتح ⁨Qwen3 14B Q4⁩. القاعدة: معاملات × ⁨0.6⁩ = ⁨GB⁩ عند ⁨Q4⁩. من ⁨PromptQuorum⁩.",
+        "new": "تتسع ⁨VRAM⁩ لملف النموذج وذاكرة السياق التي تكبر مع طول الموجّه. أحجام تنزيل مكتبة ⁨Ollama⁩ لبطاقات من ⁨4 GB⁩ إلى ⁨48 GB⁩ مع حساب ⁨Q4_K_M⁩."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 LLM VRAM 요구사항 2026 | Prompt Bites | PromptQuorum",
+        "new": "로컬 LLM에 필요한 VRAM 구간과 컨텍스트 2026"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "4 GB로 Llama 3.2 3B Q4 실행. 6 GB로 Llama 3.1 8B Q4_K_M 처리. 12 GB로 Qwen3 14B 실행. 공식: 파라미터 × 0.6 = Q4 기준 GB. PromptQuorum VRAM 티어 가이드.",
+        "new": "VRAM에는 모델 파일과 프롬프트가 길어질수록 커지는 컨텍스트 캐시가 들어갑니다. Ollama 라이브러리 다운로드 크기로 4 GB부터 48 GB까지 구간별 기준과 Q4_K_M 계산을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: new lead, sourced Ollama download sizes, KV-cache context section, agentic and RAM FAQs, seoTitle/meta rewritten, new heroes",
+    "queries": [
+      "how much vram for llm",
+      "vram for llm",
+      "how much vram do i need for local llm agentic workflows",
+      "how much ram for local llm",
+      "how much vram is enough for running local ai models"
+    ],
+    "baseline": {
+      "position": 7.03,
+      "impressions": 223,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
