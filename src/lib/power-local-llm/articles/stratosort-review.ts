@@ -269,7 +269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Benefit: 'Free for personal use and small businesses',
             'What it means in real use': 'Per the maker, every feature is included at no cost for noncommercial use and for qualifying businesses under 10 people and USD 1,000,000 revenue (not legal advice).',
-            'Limitation / caveat': 'Larger organizations need a paid licence with no published price.',
+            'Limitation / caveat': 'Per the maker, larger organizations need a paid licence; no published price.',
           },
           {
             Benefit: 'Reads file content',
@@ -305,7 +305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: 'StratoSort',
             Platforms: 'Windows, Mac, Linux',
-            'Price and license': 'Free for personal use and small firms, PolyForm NC',
+            'Price and license': 'Per maker: free if eligible (see licence); PolyForm NC',
             Role: 'File sorting, search and chat',
             'Key difference': 'Sorts by content; local llama.cpp; review and undo',
           },
@@ -701,7 +701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Vorteil: 'Kostenlos für private Nutzung und kleine Unternehmen',
             'Was das im Alltag bedeutet': 'Laut Hersteller sind alle Funktionen für nichtkommerzielle Nutzung und für Unternehmen mit weniger als 10 Personen und unter 1.000.000 US-Dollar Umsatz ohne Kosten enthalten, wenn die Lizenzbedingungen erfüllt sind (keine Rechtsberatung).',
-            'Einschränkung / Hinweis': 'Größere Organisationen brauchen eine kostenpflichtige Lizenz ohne veröffentlichten Preis.',
+            'Einschränkung / Hinweis': 'Laut Hersteller brauchen größere Organisationen eine kostenpflichtige Lizenz; kein veröffentlichter Preis.',
           },
           {
             Vorteil: 'Liest Dateiinhalte',
@@ -737,7 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: 'StratoSort',
             Plattformen: 'Windows, Mac, Linux',
-            'Preis und Lizenz': 'Kostenlos privat und für kleine Firmen, PolyForm NC',
+            'Preis und Lizenz': 'Laut Hersteller: frei, wenn berechtigt; PolyForm NC',
             Rolle: 'Dateien sortieren, suchen und chatten',
             'Wichtigster Unterschied': 'Sortiert nach Inhalt; lokales llama.cpp; Prüfen und Rückgängig',
           },
@@ -1133,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Avantage: 'Gratuit à usage personnel et pour les petites entreprises',
             "Ce que cela donne à l'usage": "Selon l'éditeur, toutes les fonctions sont incluses sans frais pour un usage non commercial et pour les entreprises de moins de 10 personnes et de moins de 1 000 000 de dollars US de chiffre d'affaires, si elles remplissent les conditions de licence (pas un conseil juridique).",
-            'Limite / réserve': "Les grandes organisations ont besoin d'une licence payante sans prix publié.",
+            'Limite / réserve': "Selon l'éditeur, les grandes organisations ont besoin d'une licence payante ; aucun prix publié.",
           },
           {
             Avantage: 'Lit le contenu des fichiers',
@@ -1169,7 +1169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Application: 'StratoSort',
             Plateformes: 'Windows, Mac, Linux',
-            'Prix et licence': 'Gratuit perso et petites entreprises, PolyForm NC',
+            'Prix et licence': 'Éditeur : gratuit si éligible ; PolyForm NC',
             Rôle: 'Tri, recherche et chat sur les fichiers',
             'Différence clé': 'Trie selon le contenu ; llama.cpp local ; examen et annulation',
           },
@@ -1575,7 +1575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'メリット': '個人と小規模企業は無料',
             '実際の使い勝手': '開発元によると、非商用利用と、条件を満たす10人未満かつ売上100万米ドル未満の企業なら、すべての機能を無料で使えます（法的助言ではありません）。',
-            '制限・注意点': '大きな組織には有料ライセンスが必要で、価格は公開されていません。',
+            '制限・注意点': '開発元によると、大きな組織には有料ライセンスが必要で、価格は公開されていません。',
           },
           {
             'メリット': 'ファイルの中身を読む',
@@ -1617,7 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'アプリ': 'StratoSort',
             '対応': 'Windows、Mac、Linux',
-            '価格とライセンス': '個人と小規模企業は無料、PolyForm NC',
+            '価格とライセンス': '開発元によると条件付きで無料、PolyForm NC',
             '役割': 'ファイル整理、検索、チャット',
             '主な違い': '内容で整理。ローカルのllama.cpp。確認と取り消し',
           },
@@ -2013,7 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '优势': '个人和小型企业免费',
             '实际使用中的意义': '据开发者称，非商业使用，以及符合条件、不足10人且营业额低于100万美元的企业，包含全部功能，无需付费（不构成法律意见）。',
-            '局限 / 注意事项': '大型机构需要付费许可，没有公布价格。',
+            '局限 / 注意事项': '据开发者称，大型机构需要付费许可，没有公布价格。',
           },
           {
             '优势': '读取文件内容',
@@ -2049,7 +2049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '应用': 'StratoSort',
             '平台': 'Windows、Mac、Linux',
-            '价格与许可': '个人和小企业免费，PolyForm NC',
+            '价格与许可': '据开发者称：符合条件者免费，PolyForm NC',
             '定位': '文件整理、搜索和问答',
             '主要区别': '按内容整理；本地llama.cpp；可复核并撤销',
           },
@@ -2445,7 +2445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Ventaja: 'Gratis para uso personal y pequeñas empresas',
             'Qué significa en el uso real': 'Según el fabricante, todas las funciones están incluidas sin coste para uso no comercial y para empresas de menos de 10 personas y menos de 1.000.000 de dólares estadounidenses de ingresos que cumplan las condiciones de la licencia (no es asesoramiento legal).',
-            'Limitación / advertencia': 'Las organizaciones más grandes necesitan una licencia de pago sin precio publicado.',
+            'Limitación / advertencia': 'Según el fabricante, las organizaciones más grandes necesitan una licencia de pago; sin precio publicado.',
           },
           {
             Ventaja: 'Lee el contenido de los archivos',
@@ -2481,7 +2481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: 'StratoSort',
             Plataformas: 'Windows, Mac, Linux',
-            'Precio y licencia': 'Gratis personal y pymes, PolyForm NC',
+            'Precio y licencia': 'Fabricante: gratis si cumple; PolyForm NC',
             Papel: 'Ordenar, buscar y chatear',
             'Diferencia clave': 'Ordena por contenido; llama.cpp local; revisar y deshacer',
           },
@@ -2877,7 +2877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Vantagem: 'Grátis para uso pessoal e pequenas empresas',
             'O que significa na prática': 'Segundo o fabricante, todos os recursos estão incluídos, sem custo, para uso não comercial e para empresas com menos de 10 pessoas e menos de 1.000.000 de dólares americanos de receita que atendam às condições da licença (não é aconselhamento jurídico).',
-            'Limitação / ressalva': 'Organizações maiores precisam de uma licença paga, sem preço publicado.',
+            'Limitação / ressalva': 'Segundo o fabricante, organizações maiores precisam de licença paga; sem preço publicado.',
           },
           {
             Vantagem: 'Lê o conteúdo dos arquivos',
@@ -2913,7 +2913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             App: 'StratoSort',
             Plataformas: 'Windows, Mac, Linux',
-            'Preço e licença': 'Grátis pessoal e pequenas empresas, PolyForm NC',
+            'Preço e licença': 'Fabricante: grátis se elegível; PolyForm NC',
             Função: 'Organização, busca e chat de arquivos',
             'Diferença principal': 'Organiza pelo conteúdo; llama.cpp local; revisão e desfazer',
           },
@@ -3319,7 +3319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الميزة': 'مجاني للاستخدام الشخصي وللشركات الصغيرة',
             'ما تعنيه في الاستخدام الفعلي': 'بحسب المطوّر، كل الميزات متضمنة دون تكلفة للاستخدام غير التجاري وللشركات المستوفية للشروط التي يقل عدد أفرادها عن 10 وإيراداتها عن مليون دولار أمريكي (ليست استشارة قانونية).',
-            'القيد / التنبيه': 'المؤسسات الأكبر تحتاج إلى رخصة مدفوعة دون سعر منشور.',
+            'القيد / التنبيه': 'بحسب المطوّر، المؤسسات الأكبر تحتاج إلى رخصة مدفوعة دون سعر منشور.',
           },
           {
             'الميزة': 'يقرأ محتوى الملفات',
@@ -3361,7 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'التطبيق': 'StratoSort',
             'المنصات': 'Windows وMac وLinux',
-            'السعر والترخيص': 'مجاني للأفراد والشركات الصغيرة، PolyForm NC',
+            'السعر والترخيص': 'بحسب المطوّر: مجاني للمستوفين للشروط، PolyForm NC',
             'الدور': 'ترتيب الملفات والبحث والمحادثة',
             'الفرق الرئيسي': 'يرتّب بحسب المحتوى؛ llama.cpp محلي؛ مراجعة وتراجع',
           },
@@ -3757,7 +3757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '장점': '개인과 소규모 기업은 무료',
             '실제 사용에서의 의미': '개발사에 따르면 비상업적 용도와, 조건을 충족하는 10명 미만이고 매출이 100만 달러(미국 달러) 미만인 기업은 모든 기능을 무료로 쓸 수 있습니다(법률 자문이 아닙니다).',
-            '한계 / 주의점': '더 큰 조직에는 가격이 공개되지 않은 유료 라이선스가 필요합니다.',
+            '한계 / 주의점': '개발사에 따르면 더 큰 조직에는 가격이 공개되지 않은 유료 라이선스가 필요합니다.',
           },
           {
             '장점': '파일 내용을 읽음',
@@ -3793,7 +3793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '앱': 'StratoSort',
             '플랫폼': 'Windows, Mac, Linux',
-            '가격과 라이선스': '개인·소규모 기업 무료, PolyForm NC',
+            '가격과 라이선스': '개발사 기준: 조건 충족 시 무료, PolyForm NC',
             '역할': '파일 정리, 검색, 대화',
             '주요 차이': '내용으로 정리, 로컬 llama.cpp, 검토와 되돌리기',
           },
