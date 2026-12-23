@@ -6,7 +6,7 @@
 // a pull request note on name collisions, and third-party pieces (andrew.ooo, GIGAZINE, PyTorchKR, Composio, UC Strategies, openalternative.co).
 // The request came from the site owner, not from the maker. No maker outreach; no founder-review badge.
 // Last upstream update 2026-12-23 (latest release v0.18.83, published 2026-12-23; last commit the same day) => no stale warning.
-// UC Strategies (Jan 2026) tested a DIFFERENT app also named Openwork (Accomplish); it is cited only as a name-collision source, never as a test of this app.
+// UC Strategies (Jan 2026) describes a DIFFERENT macOS app also named Openwork and names no maker; it is cited only as a name-collision source, never as a test of this app.
 // The GIGAZINE (2026-04-04) hands-on of an earlier version is cited as an attributed third-party datapoint; PromptQuorum repeated none of it.
 // Theme: 'Local AI Agents & Tool Use' (same as the other agent reviews).
 
@@ -54,7 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'OpenWork is a desktop app in which AI agents read and change files on your computer, built on the OpenCode agent. It suits people who want an open-source alternative to a single-vendor agent app and are comfortable supplying their own model access.',
         bullets: [
           'Platforms: macOS (Apple Silicon and Intel), Windows (x64, ARM64) and Linux (x64, ARM64).',
-          'Price: desktop app free; OpenWork Cloud Team $10 per user per month, Enterprise $25 per user per month.',
+          'Price: desktop app free; OpenWork Cloud Team $10 per user per month, Enterprise $25 per user per month (pricing page, read on 23 December 2026).',
           'License: MIT for the desktop app; a separate source-available license for the ee/ folder.',
           'Models: 50+ providers through OpenCode, your own keys, or local models through Ollama.',
           'Maker: Different AI, Inc., doing business as OpenWork, San Francisco; its Y Combinator directory page lists the Spring 2026 batch.',
@@ -96,7 +96,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Local file work needs no OpenWork account, according to the maker\'s desktop page; automations and shared team features need a sign-in.',
           'Skills, Claude-compatible plugins and MCP servers can be shared with teammates in one click, per the maker.',
-          'The maker\'s roadmap lists a built-in browser, computer use and live artifacts as ready, and picking up work on any device and a native iPhone app as still being built.',
+          'The maker\'s roadmap lists picking up work on any device and a native iPhone app as still being built; a built-in browser, computer use and live artifacts sit outside its Building and Coming soon groups, so they are apparently available.',
           'Releases come every few days: 18 releases from v0.18.64 on 3 November 2026 to v0.18.83 on 23 December 2026.',
           'PromptQuorum has not tested the app, and the maker states no hardware requirements.',
         ],
@@ -115,7 +115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The app is made by Different AI, Inc., doing business as OpenWork. Its privacy policy gives an address in San Francisco, California, and the maker\'s homepage states Y Combinator backing; the [Y Combinator company directory](https://www.ycombinator.com/companies/openwork) lists OpenWork in the Spring 2026 batch, in San Francisco. PromptQuorum did not read any investment terms. Version 0.18.83 was published on 23 December 2026 and the repository had a commit the same day, so development is ongoing and no stale-project warning applies.',
           'Per the README, OpenWork is built on OpenCode and works with 50+ model providers: your own API keys, a ChatGPT sign-in, or local models through Ollama or any OpenAI-compatible server.',
           'For teams, the maker describes shared skills, plugins and MCP servers, plus an MCP endpoint that lets agents such as Codex, Claude Code and Cursor reuse the same setup. These descriptions are maker statements. PromptQuorum has not run the app and has not measured its speed, accuracy or resource use.',
-          'The name is shared with other products. A pull request in the maker\'s repository says the npm package named openwork is an unrelated project. A separate Openwork app from Accomplish, covered by a [UC Strategies hands-on from January 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/), is a different product, and [OpenWorker](https://github.com/andrewyng/openworker) is a separate project from a different team, per [Composio\'s comparison](https://composio.dev/content/best-claude-cowrk-alternatives). A [PyTorchKR post from 22 January 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) says explicitly that the app reviewed here is a different project from the Openwork it had introduced days before.',
+          'The name is shared with other products. A pull request in the maker\'s repository says the npm package named openwork is an unrelated project. A separate Openwork app, covered by a [UC Strategies hands-on from January 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) that describes a macOS computer-use agent and names no maker, is a different product, and a repository named [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) also exists under that name. [OpenWorker](https://github.com/andrewyng/openworker) is a separate project from a different team, per [Composio\'s comparison](https://composio.dev/content/best-claude-cowrk-alternatives). A [PyTorchKR post from 22 January 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) links the same GitHub repository ([different-ai/openwork](https://github.com/different-ai/openwork)) as this review and says explicitly that the project it covers is different from the Openwork it had introduced days before.',
         ],
       },
       getIt: {
@@ -150,7 +150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Skills, Claude-compatible plugins and MCP servers, with a migration guide for people moving a setup from Claude Cowork.',
           'A built-in browser and browser automation, which the maker\'s comparison table lists as included.',
           'Scheduled tasks, which the maker\'s comparison table now lists as included.',
-          'Ready per the maker\'s roadmap: computer use on Mac and Windows, live artifacts (auto-refreshing dashboards) and MCP Apps.',
+          'Listed on the maker\'s roadmap outside its Building and Coming soon groups, so apparently available: computer use on Mac and Windows, live artifacts (auto-refreshing dashboards) and MCP Apps.',
           'Still being built or coming soon per the roadmap and homepage: picking up work on any device, a suggested next message, teaching a browser task by showing it once, sandboxed workspaces and a native iPhone app.',
           'Workbot, a browser chat that can also answer in Slack with @openwork when enabled; custom personal agents are in private alpha and OpenWork Web is a separate paid add-on, per the maker\'s [Workbot page](https://openworklabs.com/workbot).',
           'Team sharing: skills, plugins and MCP servers packaged into one link that teammates import in one click.',
@@ -178,7 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**The desktop app is free; paid plans add team features through OpenWork Cloud or a self-hosted control plane.** Prices are in US dollars, exclude taxes and come from the pricing page, read on 23 December 2026.',
           'Per the README, everything outside the ee/ folder is MIT-licensed, including the desktop app. The ee/ folder (OpenWork Den) uses the OpenWork EE License, a source-available license: production use needs a subscription, except for up to 5 users without Enterprise Features, a 30-day evaluation, and development and testing.',
-          'The license forbids copying, publishing, distributing, sublicensing or selling the ee/ software, and each version converts to MIT on the second anniversary of its public availability. Earlier versions remain under the Functional Source License (FSL-1.1-MIT). The control plane is therefore free to self-host only within those conditions.',
+          'The license forbids copying, publishing, distributing, sublicensing or selling the ee/ software, and each version converts to MIT on the second anniversary of its public availability. Earlier versions remain under the Functional Source License (FSL-1.1-MIT). The control plane is therefore free to self-host only within those conditions. This summarises the maker\'s texts and is not legal advice; read the license itself before relying on it.',
           'GitHub\'s license detector lists the repository as Other. A third-party review from August 2026 says community members noticed that some components had been relicensed commercially; the README now documents the split. Check the license at the exact version you depend on.',
         ],
         columns: ['Plan', 'Price', 'Includes'],
@@ -247,7 +247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is this OpenWork the same as the npm package or other apps called Openwork?',
-            a: 'No. A pull request in the maker\'s repository says the npm package named openwork is an unrelated project. A separate Openwork app from Accomplish (repository [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), covered by a [UC Strategies hands-on from January 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/), and the [OpenWorker](https://github.com/andrewyng/openworker) project from a different team, per [Composio](https://composio.dev/content/best-claude-cowrk-alternatives), are other products. A [PyTorchKR post from 22 January 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) says this app is a different project from the Openwork it had introduced days earlier. This review covers the desktop app from Different AI, Inc. at [openworklabs.com](https://openworklabs.com).',
+            a: 'No. A pull request in the maker\'s repository says the npm package named openwork is an unrelated project. A separate Openwork app, covered by a [UC Strategies hands-on from January 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) that describes a macOS computer-use agent and names no maker, is a different product; a repository named [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) also exists under that name, and the [OpenWorker](https://github.com/andrewyng/openworker) project from a different team, per [Composio](https://composio.dev/content/best-claude-cowrk-alternatives), is another product. A [PyTorchKR post from 22 January 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) links the same GitHub repository as this review and says its project is different from the Openwork it had introduced days earlier. This review covers the desktop app from Different AI, Inc. at [openworklabs.com](https://openworklabs.com).',
           },
           {
             q: 'Can I move my Claude Cowork setup to OpenWork?',
@@ -259,7 +259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is OpenWork safe and legitimate?',
-            a: 'PromptQuorum has not tested the app and cannot certify it. From the pages PromptQuorum read: the code is public on GitHub with frequent releases, the maker is a named company with a San Francisco address and a Y Combinator directory listing, and the privacy policy says the desktop app transmits nothing in normal use except a bug report you start yourself. The maker\'s homepage claims a completed SOC 2 Type II audit; PromptQuorum read no audit report. An agent that edits files can still change or delete data, so start with copies.',
+            a: 'PromptQuorum has not tested the app and cannot certify it. From the pages PromptQuorum read: the code is public on GitHub with frequent releases, the maker is a named company with a San Francisco address and a Y Combinator directory listing, and the privacy policy says the desktop app transmits nothing in normal use except a bug report you start yourself. The same policy says Google Workspace connections, including those used by the desktop app, run through OpenWork Cloud Connect. The maker\'s homepage claims a completed SOC 2 Type II audit; PromptQuorum read no audit report. An agent that edits files can still change or delete data, so start with copies.',
           },
           {
             q: 'Is OpenWork made by OpenAI?',
@@ -297,7 +297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Desktop page](https://openworklabs.com/desktop) — local file work without an account, sign-in for automations, install options.',
           '[Download page](https://openworklabs.com/download) — per-OS downloads.',
           '[Pricing page](https://openworklabs.com/pricing) — plans, prices, add-ons and the license note.',
-          '[Roadmap](https://openworklabs.com/roadmap) — feature status: ready, building, coming soon.',
+          '[Roadmap](https://openworklabs.com/roadmap) — feature groups: building, coming soon (other items unlabelled).',
           '[Workbot page](https://openworklabs.com/workbot) — browser chat, Slack and private-alpha agents.',
           '[Privacy policy](https://openworklabs.com/privacy) — company address, desktop data handling, sub-processors and governing law.',
           '[Terms of use](https://openworklabs.com/terms) — telemetry statement, prohibited data and governing law.',
@@ -310,9 +310,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[andrew.ooo review](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — third-party comments on licensing and the hosted capability layer, August 2026.',
           '[Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — note that the npm package named openwork is a different project.',
           '[GIGAZINE hands-on](https://gigazine.net/gsc_news/en/20260404-openwork) — third-party Windows test of an earlier version, 4 April 2026.',
-          '[PyTorchKR post](https://discuss.pytorch.kr/t/openwork-opencode/8784) — Korean community post separating this app from another Openwork, 22 January 2026.',
+          '[PyTorchKR post](https://discuss.pytorch.kr/t/openwork-opencode/8784) — Korean community post that links the same GitHub repository and separates its project from another Openwork, 22 January 2026.',
           '[Composio comparison](https://composio.dev/content/best-claude-cowrk-alternatives) — notes that OpenWorker is a separate product.',
-          '[UC Strategies hands-on](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 2026 test of a different app also named Openwork.',
+          '[UC Strategies hands-on](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — article that describes a different macOS app and names no maker, 15 January 2026.',
           '[OpenWorker repository](https://github.com/andrewyng/openworker) and [accomplish-ai/openwork repository](https://github.com/accomplish-ai/openwork) — the other projects with similar names.',
         ],
       },
@@ -370,7 +370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'OpenWork ist eine Desktop-App, in der KI-Agenten Dateien auf Ihrem Computer lesen und ändern, aufgebaut auf dem Agenten OpenCode. Sie eignet sich für Menschen, die eine quelloffene Alternative zu einer Agenten-App eines einzelnen Anbieters suchen und ihren Modellzugang selbst mitbringen können.',
         bullets: [
           'Plattformen: macOS (Apple Silicon und Intel), Windows (x64, ARM64) und Linux (x64, ARM64).',
-          'Preis: Desktop-App kostenlos; OpenWork Cloud Team $10 pro Nutzer und Monat, Enterprise $25 pro Nutzer und Monat.',
+          'Preis: Desktop-App kostenlos; OpenWork Cloud Team $10 pro Nutzer und Monat, Enterprise $25 pro Nutzer und Monat (Preisseite, gelesen am 23. Dezember 2026).',
           'Lizenz: MIT für die Desktop-App; eine eigene Source-available-Lizenz für den Ordner ee/.',
           'Modelle: über 50 Anbieter über OpenCode, eigene Schlüssel oder lokale Modelle über Ollama.',
           'Hersteller: Different AI, Inc., geschäftlich tätig als OpenWork, San Francisco; laut seiner Y-Combinator-Verzeichnisseite im Batch Spring 2026.',
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Für die Arbeit mit lokalen Dateien braucht es laut der Desktop-Seite des Herstellers kein OpenWork-Konto; Automatisierungen und gemeinsame Team-Funktionen erfordern eine Anmeldung.',
           'Skills, Claude-kompatible Plugins und MCP-Server lassen sich laut Hersteller mit einem Klick mit Kolleginnen und Kollegen teilen.',
-          'Die Roadmap des Herstellers führt einen eingebauten Browser, Computer-Steuerung und Live-Artefakte als fertig auf, das Weiterarbeiten auf jedem Gerät und eine native iPhone-App als noch in Arbeit.',
+          'Die Roadmap des Herstellers führt das Weiterarbeiten auf jedem Gerät und eine native iPhone-App als noch in Arbeit auf; ein eingebauter Browser, Computer-Steuerung und Live-Artefakte stehen außerhalb der Gruppen „In Arbeit“ und „Bald verfügbar“ und sind damit offenbar bereits verfügbar.',
           'Releases erscheinen alle paar Tage: 18 Releases von v0.18.64 am 3. November 2026 bis v0.18.83 am 23. Dezember 2026.',
           'PromptQuorum hat die App nicht getestet, und der Hersteller nennt keine Hardware-Anforderungen.',
         ],
@@ -431,7 +431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Die App stammt von Different AI, Inc., geschäftlich tätig als OpenWork. Die Datenschutzerklärung nennt eine Adresse in San Francisco, Kalifornien, und die Startseite des Herstellers nennt Y-Combinator-Unterstützung; das [Y-Combinator-Firmenverzeichnis](https://www.ycombinator.com/companies/openwork) führt OpenWork im Batch Spring 2026 mit Sitz in San Francisco. PromptQuorum hat keine Investitionsbedingungen gelesen. Version 0.18.83 wurde am 23. Dezember 2026 veröffentlicht, und das Repository hatte am selben Tag einen Commit; die Entwicklung läuft also weiter, und eine Warnung vor einem verwaisten Projekt entfällt.',
           'Laut README baut OpenWork auf OpenCode auf und arbeitet mit über 50 Modellanbietern: Ihren eigenen API-Schlüsseln, einer ChatGPT-Anmeldung oder lokalen Modellen über Ollama oder einen beliebigen OpenAI-kompatiblen Server.',
           'Für Teams beschreibt der Hersteller geteilte Skills, Plugins und MCP-Server sowie einen MCP-Endpunkt, mit dem Agenten wie Codex, Claude Code und Cursor dieselbe Einrichtung nutzen können. Diese Beschreibungen sind Aussagen des Herstellers. PromptQuorum hat die App nicht ausgeführt und weder Geschwindigkeit noch Genauigkeit oder Ressourcenverbrauch gemessen.',
-          'Der Name wird auch von anderen Produkten verwendet. Ein Pull Request im Repository des Herstellers sagt, das npm-Paket namens openwork sei ein unabhängiges Projekt. Eine eigene Openwork-App von Accomplish, behandelt in einem [Praxistest von UC Strategies vom Januar 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/), ist ein anderes Produkt, und [OpenWorker](https://github.com/andrewyng/openworker) ist laut [Composios Vergleich](https://composio.dev/content/best-claude-cowrk-alternatives) ein eigenes Projekt eines anderen Teams. Ein [PyTorchKR-Beitrag vom 22. Januar 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) sagt ausdrücklich, die hier besprochene App sei ein anderes Projekt als das Openwork, das er wenige Tage zuvor vorgestellt hatte.',
+          'Der Name wird auch von anderen Produkten verwendet. Ein Pull Request im Repository des Herstellers sagt, das npm-Paket namens openwork sei ein unabhängiges Projekt. Eine andere Openwork-App, die ein [Praxistest von UC Strategies vom Januar 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) als macOS-Agenten zur Computersteuerung beschreibt, ohne einen Hersteller zu nennen, ist ein anderes Produkt; ein Repository namens [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) gibt es unter diesem Namen ebenfalls. [OpenWorker](https://github.com/andrewyng/openworker) ist laut [Composios Vergleich](https://composio.dev/content/best-claude-cowrk-alternatives) ein eigenes Projekt eines anderen Teams. Ein [PyTorchKR-Beitrag vom 22. Januar 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) verlinkt dasselbe GitHub-Repository ([different-ai/openwork](https://github.com/different-ai/openwork)) wie diese Rezension und sagt ausdrücklich, das dort behandelte Projekt sei ein anderes als das Openwork, das er wenige Tage zuvor vorgestellt hatte.',
         ],
       },
       getIt: {
@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Skills, Claude-kompatible Plugins und MCP-Server, mit einer Migrationsanleitung für alle, die ein Setup von Claude Cowork umziehen.',
           'Ein eingebauter Browser und Browser-Automatisierung, die die Vergleichstabelle des Herstellers als enthalten aufführt.',
           'Geplante Aufgaben, die die Vergleichstabelle des Herstellers jetzt als enthalten aufführt.',
-          'Laut Roadmap des Herstellers fertig: Computer-Steuerung unter Mac und Windows, Live-Artefakte (sich selbst aktualisierende Dashboards) und MCP Apps.',
+          'Auf der Roadmap des Herstellers außerhalb der Gruppen „In Arbeit“ und „Bald verfügbar“ aufgeführt, also offenbar verfügbar: Computer-Steuerung unter Mac und Windows, Live-Artefakte (sich selbst aktualisierende Dashboards) und MCP Apps.',
           'Laut Roadmap und Startseite noch in Arbeit oder bald verfügbar: Weiterarbeiten auf jedem Gerät, ein Vorschlag für die nächste Nachricht, eine Browser-Aufgabe durch einmaliges Vormachen beibringen, Sandbox-Arbeitsbereiche und eine native iPhone-App.',
           'Workbot, ein Browser-Chat, der bei Aktivierung auch in Slack mit @openwork antwortet; eigene persönliche Agenten sind in einer privaten Alpha, und OpenWork Web ist ein separates kostenpflichtiges Add-on, so die [Workbot-Seite](https://openworklabs.com/workbot) des Herstellers.',
           'Teilen im Team: Skills, Plugins und MCP-Server, gebündelt in einem Link, den Kolleginnen und Kollegen mit einem Klick importieren.',
@@ -494,7 +494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Die Desktop-App ist kostenlos; kostenpflichtige Tarife ergänzen Team-Funktionen über OpenWork Cloud oder eine selbst gehostete Steuerungsebene.** Die Preise sind in US-Dollar angegeben, verstehen sich ohne Steuern und stammen von der Preisseite, gelesen am 23. Dezember 2026.',
           'Laut README steht alles außerhalb des Ordners ee/ unter der MIT-Lizenz, auch die Desktop-App. Der Ordner ee/ (OpenWork Den) nutzt die OpenWork EE License, eine Source-available-Lizenz: Der Produktiveinsatz erfordert ein Abonnement, außer für bis zu 5 Nutzer ohne Enterprise-Funktionen, eine 30-tägige Evaluierung sowie Entwicklung und Tests.',
-          'Die Lizenz untersagt, die ee/-Software zu kopieren, zu veröffentlichen, zu verbreiten, unterzulizenzieren oder zu verkaufen, und jede Version wird zum zweiten Jahrestag ihrer öffentlichen Verfügbarkeit zu MIT. Frühere Versionen stehen weiterhin unter der Functional Source License (FSL-1.1-MIT). Die Steuerungsebene ist daher nur unter diesen Bedingungen kostenlos selbst zu hosten.',
+          'Die Lizenz untersagt, die ee/-Software zu kopieren, zu veröffentlichen, zu verbreiten, unterzulizenzieren oder zu verkaufen, und jede Version wird zum zweiten Jahrestag ihrer öffentlichen Verfügbarkeit zu MIT. Frühere Versionen stehen weiterhin unter der Functional Source License (FSL-1.1-MIT). Die Steuerungsebene ist daher nur unter diesen Bedingungen kostenlos selbst zu hosten. Dies fasst die Texte des Herstellers zusammen und ist keine Rechtsberatung; lesen Sie vor dem Einsatz die Lizenz selbst.',
           'Der Lizenzdetektor von GitHub führt das Repository als „Other“. Eine Drittanbieter-Rezension vom August 2026 sagt, Community-Mitglieder hätten bemerkt, dass einige Komponenten kommerziell neu lizenziert wurden; das README dokumentiert die Aufteilung inzwischen. Prüfen Sie die Lizenz für genau die Version, auf die Sie sich verlassen.',
         ],
         columns: ['Tarif', 'Preis', 'Enthält'],
@@ -563,7 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist dieses OpenWork dasselbe wie das npm-Paket oder andere Apps namens Openwork?',
-            a: 'Nein. Ein Pull Request im Repository des Herstellers sagt, das npm-Paket namens openwork sei ein unabhängiges Projekt. Eine eigene Openwork-App von Accomplish (Repository [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), behandelt in einem [Praxistest von UC Strategies vom Januar 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/), und das Projekt [OpenWorker](https://github.com/andrewyng/openworker) eines anderen Teams laut [Composio](https://composio.dev/content/best-claude-cowrk-alternatives) sind andere Produkte. Ein [PyTorchKR-Beitrag vom 22. Januar 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) sagt, diese App sei ein anderes Projekt als das Openwork, das er Tage zuvor vorgestellt hatte. Diese Rezension behandelt die Desktop-App von Different AI, Inc. unter [openworklabs.com](https://openworklabs.com).',
+            a: 'Nein. Ein Pull Request im Repository des Herstellers sagt, das npm-Paket namens openwork sei ein unabhängiges Projekt. Eine andere Openwork-App, die ein [Praxistest von UC Strategies vom Januar 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) als macOS-Agenten zur Computersteuerung beschreibt, ohne einen Hersteller zu nennen, ist ein anderes Produkt; ein Repository namens [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) gibt es unter diesem Namen ebenfalls, und das Projekt [OpenWorker](https://github.com/andrewyng/openworker) eines anderen Teams ist laut [Composio](https://composio.dev/content/best-claude-cowrk-alternatives) ebenfalls ein anderes Produkt. Ein [PyTorchKR-Beitrag vom 22. Januar 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) verlinkt dasselbe GitHub-Repository wie diese Rezension und sagt, sein Projekt sei ein anderes als das Openwork, das er Tage zuvor vorgestellt hatte. Diese Rezension behandelt die Desktop-App von Different AI, Inc. unter [openworklabs.com](https://openworklabs.com).',
           },
           {
             q: 'Kann ich mein Claude-Cowork-Setup zu OpenWork umziehen?',
@@ -575,7 +575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist OpenWork sicher und seriös?',
-            a: 'PromptQuorum hat die App nicht getestet und kann sie nicht zertifizieren. Nach den gelesenen Seiten: Der Code ist auf GitHub öffentlich und wird häufig neu veröffentlicht, der Hersteller ist ein benanntes Unternehmen mit Adresse in San Francisco und Eintrag im Y-Combinator-Verzeichnis, und laut Datenschutzerklärung überträgt die Desktop-App im normalen Betrieb nichts außer einem Fehlerbericht, den Sie selbst auslösen. Die Startseite des Herstellers nennt ein abgeschlossenes SOC-2-Type-II-Audit; PromptQuorum hat keinen Audit-Bericht gelesen. Ein Agent, der Dateien bearbeitet, kann dennoch Daten ändern oder löschen; beginnen Sie daher mit Kopien.',
+            a: 'PromptQuorum hat die App nicht getestet und kann sie nicht zertifizieren. Nach den gelesenen Seiten: Der Code ist auf GitHub öffentlich und wird häufig neu veröffentlicht, der Hersteller ist ein benanntes Unternehmen mit Adresse in San Francisco und Eintrag im Y-Combinator-Verzeichnis, und laut Datenschutzerklärung überträgt die Desktop-App im normalen Betrieb nichts außer einem Fehlerbericht, den Sie selbst auslösen. Dieselbe Erklärung sagt, dass Google-Workspace-Verbindungen, auch die der Desktop-App, über OpenWork Cloud Connect laufen. Die Startseite des Herstellers nennt ein abgeschlossenes SOC-2-Type-II-Audit; PromptQuorum hat keinen Audit-Bericht gelesen. Ein Agent, der Dateien bearbeitet, kann dennoch Daten ändern oder löschen; beginnen Sie daher mit Kopien.',
           },
           {
             q: 'Stammt OpenWork von OpenAI?',
@@ -613,7 +613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Desktop-Seite](https://openworklabs.com/desktop) — lokale Dateiarbeit ohne Konto, Anmeldung für Automatisierungen, Installationswege.',
           '[Download-Seite](https://openworklabs.com/download) — Downloads pro Betriebssystem.',
           '[Preisseite](https://openworklabs.com/pricing) — Tarife, Preise, Add-ons und Lizenzhinweis.',
-          '[Roadmap](https://openworklabs.com/roadmap) — Funktionsstatus: fertig, in Arbeit, bald verfügbar.',
+          '[Roadmap](https://openworklabs.com/roadmap) — Funktionsgruppen: in Arbeit, bald verfügbar (übrige Einträge ohne Label).',
           '[Workbot-Seite](https://openworklabs.com/workbot) — Browser-Chat, Slack und Agenten in privater Alpha.',
           '[Datenschutzerklärung](https://openworklabs.com/privacy) — Firmenadresse, Datenverarbeitung der Desktop-App, Auftragsverarbeiter und anwendbares Recht.',
           '[Nutzungsbedingungen](https://openworklabs.com/terms) — Telemetrie-Aussage, untersagte Daten und anwendbares Recht.',
@@ -626,9 +626,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Rezension von andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — Drittmeinung zu Lizenz und gehosteter Fähigkeitsschicht, August 2026.',
           '[Pull Request 5385](https://github.com/different-ai/openwork/pull/5385) — Hinweis, dass das npm-Paket namens openwork ein anderes Projekt ist.',
           '[GIGAZINE-Praxistest](https://gigazine.net/gsc_news/en/20260404-openwork) — Windows-Test einer früheren Version durch Dritte, 4. April 2026.',
-          '[PyTorchKR-Beitrag](https://discuss.pytorch.kr/t/openwork-opencode/8784) — koreanischer Community-Beitrag, der diese App von einem anderen Openwork abgrenzt, 22. Januar 2026.',
+          '[PyTorchKR-Beitrag](https://discuss.pytorch.kr/t/openwork-opencode/8784) — koreanischer Community-Beitrag, der dasselbe GitHub-Repository verlinkt und sein Projekt von einem anderen Openwork abgrenzt, 22. Januar 2026.',
           '[Composio-Vergleich](https://composio.dev/content/best-claude-cowrk-alternatives) — Hinweis, dass OpenWorker ein eigenes Produkt ist.',
-          '[Praxistest von UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — Test einer anderen, ebenfalls Openwork genannten App vom Januar 2026.',
+          '[Praxistest von UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — Artikel vom 15. Januar 2026, der eine andere macOS-App beschreibt; Hersteller nicht genannt.',
           '[OpenWorker-Repository](https://github.com/andrewyng/openworker) und [Repository accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — die anderen Projekte mit ähnlichem Namen.',
         ],
       },
@@ -686,7 +686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'OpenWork es una app de escritorio en la que agentes de IA leen y modifican archivos de tu equipo, creada sobre el agente OpenCode. Encaja con quien busca una alternativa de código abierto a una app de agentes de un solo proveedor y puede aportar su propio acceso a modelos.',
         bullets: [
           'Plataformas: macOS (Apple Silicon e Intel), Windows (x64, ARM64) y Linux (x64, ARM64).',
-          'Precio: app de escritorio gratuita; OpenWork Cloud Team $10 por usuario al mes, Enterprise $25 por usuario al mes.',
+          'Precio: app de escritorio gratuita; OpenWork Cloud Team $10 por usuario al mes, Enterprise $25 por usuario al mes (página de precios, leída el 23 de diciembre de 2026).',
           'Licencia: MIT para la app de escritorio; una licencia distinta de código disponible para la carpeta ee/.',
           'Modelos: más de 50 proveedores mediante OpenCode, tus propias claves o modelos locales con Ollama.',
           'Fabricante: Different AI, Inc., que opera como OpenWork, San Francisco; su página del directorio de Y Combinator lo incluye en el lote Spring 2026.',
@@ -728,7 +728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Para trabajar con archivos locales no hace falta una cuenta de OpenWork, según la página de escritorio del fabricante; las automatizaciones y las funciones de equipo compartidas exigen iniciar sesión.',
           'Según el fabricante, las skills, los plugins compatibles con Claude y los servidores MCP se comparten con compañeros con un clic.',
-          'La hoja de ruta del fabricante lista un navegador integrado, el uso del ordenador y los artefactos en vivo como listos, y retomar el trabajo en cualquier dispositivo y una app nativa para iPhone como aún en desarrollo.',
+          'La hoja de ruta del fabricante lista retomar el trabajo en cualquier dispositivo y una app nativa para iPhone como aún en desarrollo; un navegador integrado, el uso del ordenador y los artefactos en vivo quedan fuera de sus grupos «En desarrollo» y «Próximamente» y, por tanto, parecen estar ya disponibles.',
           'Las versiones salen cada pocos días: 18 versiones desde la v0.18.64 del 3 de noviembre de 2026 hasta la v0.18.83 del 23 de diciembre de 2026.',
           'PromptQuorum no ha probado la app, y el fabricante no indica requisitos de hardware.',
         ],
@@ -747,7 +747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La app la crea Different AI, Inc., que opera como OpenWork. Su política de privacidad da una dirección en San Francisco, California, y la página de inicio del fabricante declara el respaldo de Y Combinator; el [directorio de empresas de Y Combinator](https://www.ycombinator.com/companies/openwork) incluye OpenWork en el lote Spring 2026, en San Francisco. PromptQuorum no leyó ningún término de inversión. La versión 0.18.83 se publicó el 23 de diciembre de 2026 y el repositorio tuvo un commit ese mismo día, así que el desarrollo continúa y no corresponde un aviso de proyecto abandonado.',
           'Según el README, OpenWork está creada sobre OpenCode y funciona con más de 50 proveedores de modelos: tus propias claves de API, un inicio de sesión de ChatGPT o modelos locales mediante Ollama o cualquier servidor compatible con OpenAI.',
           'Para equipos, el fabricante describe skills, plugins y servidores MCP compartidos, además de un punto de acceso MCP que permite que agentes como Codex, Claude Code y Cursor reutilicen la misma configuración. Estas descripciones son afirmaciones del fabricante. PromptQuorum no ha ejecutado la app y no ha medido su velocidad, precisión ni uso de recursos.',
-          'El nombre lo comparten otros productos. Un pull request en el repositorio del fabricante dice que el paquete npm llamado openwork es un proyecto sin relación. Otra app llamada Openwork, de Accomplish, tratada en una [prueba práctica de UC Strategies de enero de 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/), es un producto distinto, y [OpenWorker](https://github.com/andrewyng/openworker) es, según la [comparativa de Composio](https://composio.dev/content/best-claude-cowrk-alternatives), un proyecto aparte de otro equipo. Una [publicación de PyTorchKR del 22 de enero de 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) dice expresamente que la app reseñada aquí es un proyecto distinto del Openwork que había presentado días antes.',
+          'El nombre lo comparten otros productos. Un pull request en el repositorio del fabricante dice que el paquete npm llamado openwork es un proyecto sin relación. Otra app llamada Openwork, tratada en una [prueba práctica de UC Strategies de enero de 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) que describe un agente de uso del ordenador para macOS y no nombra a ningún fabricante, es un producto distinto; también existe un repositorio llamado [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) con ese nombre. [OpenWorker](https://github.com/andrewyng/openworker) es, según la [comparativa de Composio](https://composio.dev/content/best-claude-cowrk-alternatives), un proyecto aparte de otro equipo. Una [publicación de PyTorchKR del 22 de enero de 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) enlaza el mismo repositorio de GitHub ([different-ai/openwork](https://github.com/different-ai/openwork)) que esta reseña y dice expresamente que el proyecto que trata es distinto del Openwork que había presentado días antes.',
         ],
       },
       getIt: {
@@ -782,7 +782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Skills, plugins compatibles con Claude y servidores MCP, con una guía de migración para quien traslada una configuración desde Claude Cowork.',
           'Un navegador integrado y automatización del navegador, que la tabla comparativa del fabricante lista como incluidos.',
           'Tareas programadas, que la tabla comparativa del fabricante ahora lista como incluidas.',
-          'Listo según la hoja de ruta del fabricante: uso del ordenador en Mac y Windows, artefactos en vivo (paneles que se actualizan solos) y MCP Apps.',
+          'En la hoja de ruta del fabricante, fuera de sus grupos «En desarrollo» y «Próximamente», por lo que parecen estar disponibles: uso del ordenador en Mac y Windows, artefactos en vivo (paneles que se actualizan solos) y MCP Apps.',
           'Aún en desarrollo o próximamente según la hoja de ruta y la página de inicio: retomar el trabajo en cualquier dispositivo, un mensaje siguiente sugerido, enseñar una tarea del navegador mostrándola una vez, espacios de trabajo aislados y una app nativa para iPhone.',
           'Workbot, un chat en el navegador que también puede responder en Slack con @openwork cuando está activado; los agentes personales a medida están en alfa privada y OpenWork Web es un complemento de pago aparte, según la [página de Workbot](https://openworklabs.com/workbot) del fabricante.',
           'Compartir en equipo: skills, plugins y servidores MCP empaquetados en un enlace que los compañeros importan con un clic.',
@@ -810,7 +810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**La app de escritorio es gratuita; los planes de pago añaden funciones de equipo mediante OpenWork Cloud o un plano de control autoalojado.** Los precios están en dólares estadounidenses, no incluyen impuestos y proceden de la página de precios, leída el 23 de diciembre de 2026.',
           'Según el README, todo lo que queda fuera de la carpeta ee/ tiene licencia MIT, incluida la app de escritorio. La carpeta ee/ (OpenWork Den) usa la licencia OpenWork EE, de código disponible: el uso en producción exige una suscripción, salvo hasta 5 usuarios sin funciones Enterprise, una evaluación de 30 días y el desarrollo y las pruebas.',
-          'La licencia prohíbe copiar, publicar, distribuir, sublicenciar o vender el software de ee/, y cada versión pasa a MIT en el segundo aniversario de su disponibilidad pública. Las versiones anteriores siguen bajo la Functional Source License (FSL-1.1-MIT). Por tanto, el plano de control es gratuito de autoalojar solo dentro de esas condiciones.',
+          'La licencia prohíbe copiar, publicar, distribuir, sublicenciar o vender el software de ee/, y cada versión pasa a MIT en el segundo aniversario de su disponibilidad pública. Las versiones anteriores siguen bajo la Functional Source License (FSL-1.1-MIT). Por tanto, el plano de control es gratuito de autoalojar solo dentro de esas condiciones. Esto resume los textos del fabricante y no es asesoramiento jurídico; lee la licencia misma antes de basarte en ella.',
           'El detector de licencias de GitHub clasifica el repositorio como «Other». Una reseña de terceros de agosto de 2026 dice que miembros de la comunidad notaron que algunos componentes se habían relicenciado de forma comercial; el README ahora documenta la separación. Comprueba la licencia de la versión exacta de la que dependes.',
         ],
         columns: ['Plan', 'Precio', 'Incluye'],
@@ -879,7 +879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Este OpenWork es lo mismo que el paquete de npm u otras apps llamadas Openwork?',
-            a: 'No. Un pull request en el repositorio del fabricante dice que el paquete npm llamado openwork es un proyecto sin relación. Otra app llamada Openwork, de Accomplish (repositorio [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), tratada en una [prueba práctica de UC Strategies de enero de 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/), y el proyecto [OpenWorker](https://github.com/andrewyng/openworker) de otro equipo, según [Composio](https://composio.dev/content/best-claude-cowrk-alternatives), son otros productos. Una [publicación de PyTorchKR del 22 de enero de 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) dice que esta app es un proyecto distinto del Openwork que había presentado días antes. Esta reseña cubre la app de escritorio de Different AI, Inc. en [openworklabs.com](https://openworklabs.com).',
+            a: 'No. Un pull request en el repositorio del fabricante dice que el paquete npm llamado openwork es un proyecto sin relación. Otra app llamada Openwork, tratada en una [prueba práctica de UC Strategies de enero de 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) que describe un agente de uso del ordenador para macOS y no nombra a ningún fabricante, es un producto distinto; también existe un repositorio llamado [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) con ese nombre, y el proyecto [OpenWorker](https://github.com/andrewyng/openworker) de otro equipo, según [Composio](https://composio.dev/content/best-claude-cowrk-alternatives), es otro producto. Una [publicación de PyTorchKR del 22 de enero de 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) enlaza el mismo repositorio de GitHub que esta reseña y dice que su proyecto es distinto del Openwork que había presentado días antes. Esta reseña cubre la app de escritorio de Different AI, Inc. en [openworklabs.com](https://openworklabs.com).',
           },
           {
             q: '¿Puedo trasladar mi configuración de Claude Cowork a OpenWork?',
@@ -891,7 +891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Es OpenWork seguro y legítimo?',
-            a: 'PromptQuorum no ha probado la app y no puede certificarla. Según las páginas leídas: el código es público en GitHub con versiones frecuentes, el fabricante es una empresa con nombre, dirección en San Francisco y ficha en el directorio de Y Combinator, y la política de privacidad dice que la app de escritorio no transmite nada en el uso normal salvo un informe de error que inicias tú. La página de inicio del fabricante afirma una auditoría SOC 2 Type II completada; PromptQuorum no leyó ningún informe de auditoría. Un agente que edita archivos aún puede cambiar o borrar datos, así que empieza con copias.',
+            a: 'PromptQuorum no ha probado la app y no puede certificarla. Según las páginas leídas: el código es público en GitHub con versiones frecuentes, el fabricante es una empresa con nombre, dirección en San Francisco y ficha en el directorio de Y Combinator, y la política de privacidad dice que la app de escritorio no transmite nada en el uso normal salvo un informe de error que inicias tú. La misma política dice que las conexiones de Google Workspace, incluidas las que usa la app de escritorio, pasan por OpenWork Cloud Connect. La página de inicio del fabricante afirma una auditoría SOC 2 Type II completada; PromptQuorum no leyó ningún informe de auditoría. Un agente que edita archivos aún puede cambiar o borrar datos, así que empieza con copias.',
           },
           {
             q: '¿OpenWork lo hace OpenAI?',
@@ -929,7 +929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Página de escritorio](https://openworklabs.com/desktop) — trabajo con archivos locales sin cuenta, inicio de sesión para automatizaciones, opciones de instalación.',
           '[Página de descargas](https://openworklabs.com/download) — descargas por sistema operativo.',
           '[Página de precios](https://openworklabs.com/pricing) — planes, precios, complementos y nota de licencia.',
-          '[Hoja de ruta](https://openworklabs.com/roadmap) — estado de las funciones: listas, en desarrollo, próximamente.',
+          '[Hoja de ruta](https://openworklabs.com/roadmap) — grupos de funciones: en desarrollo, próximamente (el resto sin etiqueta).',
           '[Página de Workbot](https://openworklabs.com/workbot) — chat en el navegador, Slack y agentes en alfa privada.',
           '[Política de privacidad](https://openworklabs.com/privacy) — dirección de la empresa, tratamiento de datos de la app de escritorio, subencargados y ley aplicable.',
           '[Términos de uso](https://openworklabs.com/terms) — declaración sobre telemetría, datos prohibidos y ley aplicable.',
@@ -942,9 +942,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Reseña de andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — comentarios de terceros sobre la licencia y la capa de capacidades alojada, agosto de 2026.',
           '[Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — nota de que el paquete npm llamado openwork es otro proyecto.',
           '[Prueba práctica de GIGAZINE](https://gigazine.net/gsc_news/en/20260404-openwork) — prueba de terceros en Windows de una versión anterior, 4 de abril de 2026.',
-          '[Publicación de PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — publicación de la comunidad coreana que separa esta app de otro Openwork, 22 de enero de 2026.',
+          '[Publicación de PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — publicación de la comunidad coreana que enlaza el mismo repositorio de GitHub y separa su proyecto de otro Openwork, 22 de enero de 2026.',
           '[Comparativa de Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — indica que OpenWorker es un producto aparte.',
-          '[Prueba práctica de UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — prueba de 2026 de otra app que también se llama Openwork.',
+          '[Prueba práctica de UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — artículo del 15 de enero de 2026 que describe otra app para macOS; fabricante no nombrado.',
           '[Repositorio de OpenWorker](https://github.com/andrewyng/openworker) y [repositorio accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — los otros proyectos con nombre parecido.',
         ],
       },
@@ -1002,7 +1002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'OpenWork est une application de bureau dans laquelle des agents IA lisent et modifient des fichiers sur votre ordinateur, construite sur l\'agent OpenCode. Elle convient à ceux qui cherchent une alternative open source à une application d\'agent d\'un seul éditeur et qui peuvent fournir eux-mêmes leur accès aux modèles.',
         bullets: [
           'Plateformes : macOS (Apple Silicon et Intel), Windows (x64, ARM64) et Linux (x64, ARM64).',
-          'Prix : application de bureau gratuite ; OpenWork Cloud Team 10 $ par utilisateur et par mois, Enterprise 25 $ par utilisateur et par mois.',
+          'Prix : application de bureau gratuite ; OpenWork Cloud Team 10 $ par utilisateur et par mois, Enterprise 25 $ par utilisateur et par mois (page des tarifs, lue le 23 décembre 2026).',
           'Licence : MIT pour l\'application de bureau ; une licence distincte à code disponible pour le dossier ee/.',
           'Modèles : plus de 50 fournisseurs via OpenCode, vos propres clés ou des modèles locaux via Ollama.',
           'Éditeur : Different AI, Inc., exerçant sous le nom OpenWork, San Francisco ; sa page de l\'annuaire Y Combinator l\'indique dans le lot Spring 2026.',
@@ -1044,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Le travail sur des fichiers locaux ne demande pas de compte OpenWork, selon la page Desktop de l\'éditeur ; les automatisations et les fonctions d\'équipe partagées demandent une connexion.',
           'Selon l\'éditeur, compétences, plugins compatibles Claude et serveurs MCP se partagent avec des collègues en un clic.',
-          'La feuille de route de l\'éditeur classe un navigateur intégré, le contrôle de l\'ordinateur et les artefacts dynamiques comme prêts, et la reprise du travail sur n\'importe quel appareil ainsi qu\'une application iPhone native comme encore en construction.',
+          'La feuille de route de l\'éditeur classe la reprise du travail sur n\'importe quel appareil et une application iPhone native comme encore en construction ; un navigateur intégré, le contrôle de l\'ordinateur et les artefacts dynamiques figurent hors de ses groupes « En construction » et « Bientôt », et semblent donc déjà disponibles.',
           'Les versions sortent tous les quelques jours : 18 versions de la v0.18.64 du 3 novembre 2026 à la v0.18.83 du 23 décembre 2026.',
           'PromptQuorum n\'a pas testé l\'application, et l\'éditeur n\'indique aucune configuration matérielle requise.',
         ],
@@ -1063,7 +1063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'L\'application est éditée par Different AI, Inc., exerçant sous le nom OpenWork. Sa politique de confidentialité donne une adresse à San Francisco, en Californie, et la page d\'accueil de l\'éditeur mentionne le soutien de Y Combinator ; l\'[annuaire des entreprises de Y Combinator](https://www.ycombinator.com/companies/openwork) liste OpenWork dans le lot Spring 2026, à San Francisco. PromptQuorum n\'a lu aucune condition d\'investissement. La version 0.18.83 a été publiée le 23 décembre 2026 et le dépôt a reçu un commit le même jour : le développement se poursuit et aucun avertissement de projet abandonné ne s\'applique.',
           'Selon le README, OpenWork repose sur OpenCode et fonctionne avec plus de 50 fournisseurs de modèles : vos propres clés API, une connexion ChatGPT ou des modèles locaux via Ollama ou n\'importe quel serveur compatible OpenAI.',
           'Pour les équipes, l\'éditeur décrit des compétences, des plugins et des serveurs MCP partagés, ainsi qu\'un point d\'accès MCP qui permet à des agents comme Codex, Claude Code et Cursor de réutiliser la même configuration. Ces descriptions sont des déclarations de l\'éditeur. PromptQuorum n\'a pas exécuté l\'application et n\'a mesuré ni sa vitesse, ni sa précision, ni sa consommation de ressources.',
-          'Le nom est partagé avec d\'autres produits. Une pull request du dépôt de l\'éditeur indique que le paquet npm nommé openwork est un projet sans rapport. Une autre application Openwork, d\'Accomplish, traitée dans un [test pratique d\'UC Strategies de janvier 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/), est un produit différent, et [OpenWorker](https://github.com/andrewyng/openworker) est, selon la [comparaison de Composio](https://composio.dev/content/best-claude-cowrk-alternatives), un projet distinct d\'une autre équipe. Un [message de PyTorchKR du 22 janvier 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) précise que l\'application testée ici est un projet différent de l\'Openwork présenté quelques jours plus tôt.',
+          'Le nom est partagé avec d\'autres produits. Une pull request du dépôt de l\'éditeur indique que le paquet npm nommé openwork est un projet sans rapport. Une autre application Openwork, traitée dans un [test pratique d\'UC Strategies de janvier 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) qui décrit un agent de contrôle de l\'ordinateur pour macOS sans nommer d\'éditeur, est un produit différent ; un dépôt nommé [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) existe aussi sous ce nom. [OpenWorker](https://github.com/andrewyng/openworker) est, selon la [comparaison de Composio](https://composio.dev/content/best-claude-cowrk-alternatives), un projet distinct d\'une autre équipe. Un [message de PyTorchKR du 22 janvier 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) renvoie vers le même dépôt GitHub ([different-ai/openwork](https://github.com/different-ai/openwork)) que cet avis et précise que le projet qu\'il traite est différent de l\'Openwork présenté quelques jours plus tôt.',
         ],
       },
       getIt: {
@@ -1098,7 +1098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Compétences, plugins compatibles Claude et serveurs MCP, avec un guide de migration pour ceux qui déplacent une configuration depuis Claude Cowork.',
           'Un navigateur intégré et l\'automatisation du navigateur, que le tableau comparatif de l\'éditeur indique comme inclus.',
           'Des tâches planifiées, que le tableau comparatif de l\'éditeur indique désormais comme incluses.',
-          'Prêt selon la feuille de route de l\'éditeur : contrôle de l\'ordinateur sous Mac et Windows, artefacts dynamiques (tableaux de bord qui se mettent à jour seuls) et MCP Apps.',
+          'Sur la feuille de route de l\'éditeur, hors de ses groupes « En construction » et « Bientôt », donc apparemment disponibles : contrôle de l\'ordinateur sous Mac et Windows, artefacts dynamiques (tableaux de bord qui se mettent à jour seuls) et MCP Apps.',
           'Encore en construction ou bientôt disponible selon la feuille de route et la page d\'accueil : reprendre le travail sur n\'importe quel appareil, un message suivant suggéré, apprendre une tâche de navigateur en la montrant une fois, des espaces de travail isolés et une application iPhone native.',
           'Workbot, un chat dans le navigateur qui peut aussi répondre dans Slack avec @openwork lorsqu\'il est activé ; les agents personnels sur mesure sont en alpha privée et OpenWork Web est une option payante distincte, selon la [page Workbot](https://openworklabs.com/workbot) de l\'éditeur.',
           'Partage en équipe : compétences, plugins et serveurs MCP regroupés dans un lien que les collègues importent en un clic.',
@@ -1126,7 +1126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**L\'application de bureau est gratuite ; les offres payantes ajoutent des fonctions d\'équipe via OpenWork Cloud ou un plan de contrôle auto-hébergé.** Les prix sont en dollars américains, hors taxes, et proviennent de la page des tarifs, lue le 23 décembre 2026.',
           'Selon le README, tout ce qui se trouve hors du dossier ee/ est sous licence MIT, application de bureau comprise. Le dossier ee/ (OpenWork Den) utilise la licence OpenWork EE, à code disponible : l\'usage en production exige un abonnement, sauf jusqu\'à 5 utilisateurs sans fonctions Enterprise, pour une évaluation de 30 jours, et pour le développement et les tests.',
-          'La licence interdit de copier, publier, distribuer, sous-licencier ou vendre le logiciel de ee/, et chaque version passe sous MIT au deuxième anniversaire de sa disponibilité publique. Les versions antérieures restent sous la Functional Source License (FSL-1.1-MIT). Le plan de contrôle n\'est donc gratuit à auto-héberger que dans ces conditions.',
+          'La licence interdit de copier, publier, distribuer, sous-licencier ou vendre le logiciel de ee/, et chaque version passe sous MIT au deuxième anniversaire de sa disponibilité publique. Les versions antérieures restent sous la Functional Source License (FSL-1.1-MIT). Le plan de contrôle n\'est donc gratuit à auto-héberger que dans ces conditions. Ceci résume les textes de l\'éditeur et ne constitue pas un avis juridique ; lisez la licence elle-même avant de vous y fier.',
           'Le détecteur de licence de GitHub classe le dépôt comme « Other ». Un avis de tiers d\'août 2026 indique que des membres de la communauté ont remarqué que certains composants avaient été relicenciés à titre commercial ; le README documente désormais cette séparation. Vérifiez la licence de la version exacte sur laquelle vous vous appuyez.',
         ],
         columns: ['Offre', 'Prix', 'Inclus'],
@@ -1195,7 +1195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Cet OpenWork est-il le même que le paquet npm ou que d\'autres applications nommées Openwork ?',
-            a: 'Non. Une pull request du dépôt de l\'éditeur indique que le paquet npm nommé openwork est un projet sans rapport. Une autre application Openwork, d\'Accomplish (dépôt [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), traitée dans un [test pratique d\'UC Strategies de janvier 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/), et le projet [OpenWorker](https://github.com/andrewyng/openworker) d\'une autre équipe, selon [Composio](https://composio.dev/content/best-claude-cowrk-alternatives), sont d\'autres produits. Un [message de PyTorchKR du 22 janvier 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) indique que cette application est un projet différent de l\'Openwork présenté quelques jours plus tôt. Cet avis couvre l\'application de bureau de Different AI, Inc. sur [openworklabs.com](https://openworklabs.com).',
+            a: 'Non. Une pull request du dépôt de l\'éditeur indique que le paquet npm nommé openwork est un projet sans rapport. Une autre application Openwork, traitée dans un [test pratique d\'UC Strategies de janvier 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) qui décrit un agent de contrôle de l\'ordinateur pour macOS sans nommer d\'éditeur, est un produit différent ; un dépôt nommé [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) existe aussi sous ce nom, et le projet [OpenWorker](https://github.com/andrewyng/openworker) d\'une autre équipe, selon [Composio](https://composio.dev/content/best-claude-cowrk-alternatives), est un autre produit. Un [message de PyTorchKR du 22 janvier 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) renvoie vers le même dépôt GitHub que cet avis et indique que son projet est différent de l\'Openwork présenté quelques jours plus tôt. Cet avis couvre l\'application de bureau de Different AI, Inc. sur [openworklabs.com](https://openworklabs.com).',
           },
           {
             q: 'Puis-je déplacer ma configuration Claude Cowork vers OpenWork ?',
@@ -1207,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'OpenWork est-il sûr et légitime ?',
-            a: 'PromptQuorum n\'a pas testé l\'application et ne peut pas la certifier. D\'après les pages lues : le code est public sur GitHub avec des versions fréquentes, l\'éditeur est une société nommée, avec une adresse à San Francisco et une fiche dans l\'annuaire Y Combinator, et la politique de confidentialité indique que l\'application de bureau ne transmet rien en usage normal, hormis un rapport de bogue que vous lancez vous-même. La page d\'accueil de l\'éditeur annonce un audit SOC 2 Type II terminé ; PromptQuorum n\'a lu aucun rapport d\'audit. Un agent qui modifie des fichiers peut tout de même changer ou supprimer des données ; commencez donc par des copies.',
+            a: 'PromptQuorum n\'a pas testé l\'application et ne peut pas la certifier. D\'après les pages lues : le code est public sur GitHub avec des versions fréquentes, l\'éditeur est une société nommée, avec une adresse à San Francisco et une fiche dans l\'annuaire Y Combinator, et la politique de confidentialité indique que l\'application de bureau ne transmet rien en usage normal, hormis un rapport de bogue que vous lancez vous-même. La même politique indique que les connexions Google Workspace, y compris celles qu\'utilise l\'application de bureau, passent par OpenWork Cloud Connect. La page d\'accueil de l\'éditeur annonce un audit SOC 2 Type II terminé ; PromptQuorum n\'a lu aucun rapport d\'audit. Un agent qui modifie des fichiers peut tout de même changer ou supprimer des données ; commencez donc par des copies.',
           },
           {
             q: 'OpenWork est-il fait par OpenAI ?',
@@ -1245,7 +1245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Page Desktop](https://openworklabs.com/desktop) — travail sur fichiers locaux sans compte, connexion pour les automatisations, options d\'installation.',
           '[Page de téléchargement](https://openworklabs.com/download) — téléchargements par système.',
           '[Page des tarifs](https://openworklabs.com/pricing) — offres, prix, options et note de licence.',
-          '[Feuille de route](https://openworklabs.com/roadmap) — état des fonctions : prêt, en construction, bientôt.',
+          '[Feuille de route](https://openworklabs.com/roadmap) — groupes de fonctions : en construction, bientôt (autres éléments sans étiquette).',
           '[Page Workbot](https://openworklabs.com/workbot) — chat dans le navigateur, Slack et agents en alpha privée.',
           '[Politique de confidentialité](https://openworklabs.com/privacy) — adresse de la société, traitement des données de l\'application de bureau, sous-traitants et droit applicable.',
           '[Conditions d\'utilisation](https://openworklabs.com/terms) — déclaration sur la télémétrie, données interdites et droit applicable.',
@@ -1258,9 +1258,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Avis d\'andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — commentaires de tiers sur la licence et la couche de capacités hébergée, août 2026.',
           '[Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — note indiquant que le paquet npm nommé openwork est un autre projet.',
           '[Test pratique de GIGAZINE](https://gigazine.net/gsc_news/en/20260404-openwork) — test de tiers sous Windows d\'une version antérieure, 4 avril 2026.',
-          '[Message de PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — message de la communauté coréenne distinguant cette application d\'un autre Openwork, 22 janvier 2026.',
+          '[Message de PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — message de la communauté coréenne qui renvoie vers le même dépôt GitHub et distingue son projet d\'un autre Openwork, 22 janvier 2026.',
           '[Comparaison de Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — indique qu\'OpenWorker est un produit distinct.',
-          '[Test pratique d\'UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — test de 2026 d\'une autre application également nommée Openwork.',
+          '[Test pratique d\'UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — article décrivant une autre application macOS sans nommer d\'éditeur, 15 janvier 2026.',
           '[Dépôt OpenWorker](https://github.com/andrewyng/openworker) et [dépôt accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — les autres projets au nom proche.',
         ],
       },
@@ -1318,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'OpenWorkは、AIエージェントがパソコン上のファイルを読み書きするデスクトップアプリで、エージェントのOpenCodeをベースにしています。単一ベンダーのエージェントアプリに代わるオープンソースの選択肢を求め、モデル利用環境を自分で用意できる人に向いています。',
         bullets: [
           '対応環境：macOS（Apple SiliconとIntel）、Windows（x64、ARM64）、Linux（x64、ARM64）。',
-          '価格：デスクトップアプリは無料。OpenWork Cloud Teamは1ユーザー月額$10、Enterpriseは1ユーザー月額$25。',
+          '価格（料金ページ、2026年12月23日に読み取り）：デスクトップアプリは無料。OpenWork Cloud Teamは1ユーザー月額$10、Enterpriseは1ユーザー月額$25。',
           'ライセンス：デスクトップアプリはMIT。ee/フォルダーは別のソース公開型ライセンス。',
           'モデル：OpenCode経由で50以上のプロバイダー、自分のキー、またはOllama経由のローカルモデル。',
           '提供元：Different AI, Inc.（OpenWorkとして事業展開）、サンフランシスコ。Y Combinatorのディレクトリページでは2026年春のバッチに掲載。',
@@ -1360,7 +1360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '提供元のデスクトップ版ページによると、ローカルファイルの作業にOpenWorkのアカウントは不要です。自動化とチーム共有機能にはサインインが必要です。',
           '提供元によると、スキル、Claude互換プラグイン、MCPサーバーはワンクリックでチームメイトと共有できます。',
-          '提供元のロードマップでは、内蔵ブラウザ、コンピューター操作、ライブアーティファクトが「準備完了」、どの端末でも作業を引き継ぐ機能とネイティブiPhoneアプリは開発中とされています。',
+          '提供元のロードマップでは、どの端末でも作業を引き継ぐ機能とネイティブiPhoneアプリは開発中とされ、内蔵ブラウザ、コンピューター操作、ライブアーティファクトは「開発中」「近日公開」の区分の外にあり、提供済みとみられます。',
           'リリースは数日おきです。2026年11月3日のv0.18.64から2026年12月23日のv0.18.83までに18回でした。',
           'PromptQuorumはこのアプリを試しておらず、提供元はハードウェア要件を示していません。',
         ],
@@ -1379,7 +1379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'アプリの提供元はDifferent AI, Inc.（OpenWorkとして事業展開）です。プライバシーポリシーにはカリフォルニア州サンフランシスコの住所があり、提供元のトップページはY Combinatorの支援を掲げています。[Y Combinatorの企業ディレクトリ](https://www.ycombinator.com/companies/openwork)にも、OpenWorkが2026年春のバッチ・サンフランシスコとして掲載されています。PromptQuorumは出資条件を読んでいません。バージョン0.18.83は2026年12月23日に公開され、同日にリポジトリへのコミットもあったため、開発は継続中で、放置プロジェクトの警告は該当しません。',
           'READMEによると、OpenWorkはOpenCodeをベースにし、50以上のモデルプロバイダーに対応します。自分のAPIキー、ChatGPTのサインイン、またはOllamaやOpenAI互換サーバー経由のローカルモデルを使えます。',
           'チーム向けに、提供元は共有スキル、プラグイン、MCPサーバーに加え、Codex、Claude Code、Cursorなどのエージェントが同じ設定を再利用できるMCPエンドポイントを説明しています。これらは提供元の説明です。PromptQuorumはアプリを実行しておらず、速度、精度、リソース使用量も測定していません。',
-          'この名前は他の製品とも共有されています。提供元リポジトリのプルリクエストは、npmパッケージ「openwork」は無関係のプロジェクトだと述べています。Accomplishによる別のOpenworkアプリは、[UC Strategiesの2026年1月の実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)で取り上げられた別製品で、[OpenWorker](https://github.com/andrewyng/openworker)は、[Composioの比較](https://composio.dev/content/best-claude-cowrk-alternatives)によれば別チームによる別プロジェクトです。[PyTorchKRの2026年1月22日の投稿](https://discuss.pytorch.kr/t/openwork-opencode/8784)も、このレビューのアプリは数日前に紹介したOpenworkとは別のプロジェクトだと明記しています。',
+          'この名前は他の製品とも共有されています。提供元リポジトリのプルリクエストは、npmパッケージ「openwork」は無関係のプロジェクトだと述べています。別のOpenworkアプリは、[UC Strategiesの2026年1月の実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)でmacOS向けのコンピューター操作エージェントとして紹介され、提供元は示されていませんが、別製品です。また、[accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)という名前のリポジトリも同じ名前で存在します。[OpenWorker](https://github.com/andrewyng/openworker)は、[Composioの比較](https://composio.dev/content/best-claude-cowrk-alternatives)によれば別チームによる別プロジェクトです。[PyTorchKRの2026年1月22日の投稿](https://discuss.pytorch.kr/t/openwork-opencode/8784)は、このレビューと同じGitHubリポジトリ（[different-ai/openwork](https://github.com/different-ai/openwork)）にリンクしたうえで、扱ったプロジェクトは数日前に紹介したOpenworkとは別のプロジェクトだと明記しています。',
         ],
       },
       getIt: {
@@ -1414,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'スキル、Claude互換プラグイン、MCPサーバー。Claude Coworkの設定を移す人向けの移行ガイドあり。',
           '内蔵ブラウザとブラウザ自動化。提供元の比較表では「含まれる」とされています。',
           'スケジュール実行。提供元の比較表では現在「含まれる」とされています。',
-          '提供元のロードマップで「準備完了」とされているもの：MacとWindowsでのコンピューター操作、ライブアーティファクト（自動更新されるダッシュボード）、MCP Apps。',
+          '提供元のロードマップで「開発中」「近日公開」の区分に入っていない（提供済みとみられる）もの：MacとWindowsでのコンピューター操作、ライブアーティファクト（自動更新されるダッシュボード）、MCP Apps。',
           'ロードマップとトップページで開発中または近日公開とされているもの：どの端末でも作業を引き継ぐ機能、次のメッセージの提案、ブラウザ作業を一度見せて教える機能、サンドボックス化されたワークスペース、ネイティブiPhoneアプリ。',
           'Workbotはブラウザ上のチャットで、有効にするとSlackでも@openworkで応答できます。個人用のカスタムエージェントは非公開アルファで、OpenWork Webは別料金のアドオンです（提供元の[Workbotページ](https://openworklabs.com/workbot)による）。',
           'チーム共有：スキル、プラグイン、MCPサーバーを1つのリンクにまとめ、チームメイトがワンクリックで取り込めます。',
@@ -1442,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**デスクトップアプリは無料で、有料プランはOpenWork Cloudまたはセルフホストのコントロールプレーンを通じてチーム機能を加えます。** 価格は米ドルで税別、料金ページ（2026年12月23日に読み取り）によります。',
           'READMEによると、ee/フォルダー以外はデスクトップアプリを含めてMITライセンスです。ee/フォルダー（OpenWork Den）はOpenWork EEライセンスというソース公開型で、本番利用にはサブスクリプションが必要です。例外は、Enterprise機能を使わない5ユーザーまで、30日間の評価、開発とテストです。',
-          'このライセンスは、ee/のソフトウェアの複製、公開、配布、サブライセンス、販売を禁じ、各バージョンは公開から2年後の記念日にMITへ移行します。以前のバージョンはFunctional Source License（FSL-1.1-MIT）のままです。そのため、コントロールプレーンを無料でセルフホストできるのは、これらの条件の範囲内に限られます。',
+          'このライセンスは、ee/のソフトウェアの複製、公開、配布、サブライセンス、販売を禁じ、各バージョンは公開から2年後の記念日にMITへ移行します。以前のバージョンはFunctional Source License（FSL-1.1-MIT）のままです。そのため、コントロールプレーンを無料でセルフホストできるのは、これらの条件の範囲内に限られます。これは提供元の文面の要約であり、法的助言ではありません。依存する前にライセンス本文をお読みください。',
           'GitHubのライセンス検出では、このリポジトリは「Other」と表示されます。2026年8月の第三者レビューは、一部のコンポーネントが商用ライセンスに変更されたことにコミュニティが気づいたと述べており、READMEは現在この分割を記載しています。依存するバージョンごとにライセンスを確認してください。',
         ],
         columns: ['プラン', '価格', '含まれる内容'],
@@ -1511,7 +1511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'このOpenWorkは、npmパッケージやOpenworkという名前の他のアプリと同じものですか？',
-            a: 'いいえ。提供元リポジトリのプルリクエストは、npmパッケージ「openwork」は無関係のプロジェクトだと述べています。Accomplishによる別のOpenworkアプリ（リポジトリは[accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)。[UC Strategiesの2026年1月の実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)で取り上げられました）と、[Composio](https://composio.dev/content/best-claude-cowrk-alternatives)によれば別チームによる[OpenWorker](https://github.com/andrewyng/openworker)は、別の製品です。[PyTorchKRの2026年1月22日の投稿](https://discuss.pytorch.kr/t/openwork-opencode/8784)は、このアプリは数日前に紹介したOpenworkとは別のプロジェクトだと述べています。このレビューが扱うのは、[openworklabs.com](https://openworklabs.com)のDifferent AI, Inc.製デスクトップアプリです。',
+            a: 'いいえ。提供元リポジトリのプルリクエストは、npmパッケージ「openwork」は無関係のプロジェクトだと述べています。[UC Strategiesの2026年1月の実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)でmacOS向けのコンピューター操作エージェントとして紹介され、提供元は示されていない別のOpenworkアプリは、別の製品です。[accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)という名前のリポジトリも同じ名前で存在します。また、[Composio](https://composio.dev/content/best-claude-cowrk-alternatives)によれば別チームによる[OpenWorker](https://github.com/andrewyng/openworker)も、別の製品です。[PyTorchKRの2026年1月22日の投稿](https://discuss.pytorch.kr/t/openwork-opencode/8784)は、このレビューと同じGitHubリポジトリにリンクしたうえで、扱ったプロジェクトは数日前に紹介したOpenworkとは別のプロジェクトだと述べています。このレビューが扱うのは、[openworklabs.com](https://openworklabs.com)のDifferent AI, Inc.製デスクトップアプリです。',
           },
           {
             q: 'Claude Coworkの設定をOpenWorkに移せますか？',
@@ -1523,7 +1523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'OpenWorkは安全で信頼できますか？',
-            a: 'PromptQuorumはこのアプリを試しておらず、安全性を保証することもできません。読み取ったページから言えるのは次のとおりです。コードはGitHubで公開され、リリースも頻繁です。提供元は社名があり、サンフランシスコの住所とY Combinatorのディレクトリ掲載があります。プライバシーポリシーによると、デスクトップアプリは通常の利用では、自分で開始するバグ報告以外は何も送信しません。提供元のトップページはSOC 2 Type II監査の完了をうたっていますが、PromptQuorumは監査報告書を読んでいません。ファイルを編集するエージェントはデータを変更・削除する可能性があるため、まずコピーで試してください。',
+            a: 'PromptQuorumはこのアプリを試しておらず、安全性を保証することもできません。読み取ったページから言えるのは次のとおりです。コードはGitHubで公開され、リリースも頻繁です。提供元は社名があり、サンフランシスコの住所とY Combinatorのディレクトリ掲載があります。プライバシーポリシーによると、デスクトップアプリは通常の利用では、自分で開始するバグ報告以外は何も送信しません。同じポリシーは、デスクトップアプリが使うものを含め、Google WorkspaceとはOpenWork Cloud Connectを経由して連携すると述べています。提供元のトップページはSOC 2 Type II監査の完了を記載していますが、PromptQuorumは監査報告書を読んでいません。ファイルを編集するエージェントはデータを変更・削除する可能性があるため、まずコピーで試してください。',
           },
           {
             q: 'OpenWorkはOpenAIが作っていますか？',
@@ -1561,7 +1561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[デスクトップ版ページ](https://openworklabs.com/desktop) — アカウント不要のローカルファイル作業、自動化のサインイン、導入方法。',
           '[ダウンロードページ](https://openworklabs.com/download) — OSごとのダウンロード。',
           '[料金ページ](https://openworklabs.com/pricing) — プラン、価格、アドオン、ライセンスの注記。',
-          '[ロードマップ](https://openworklabs.com/roadmap) — 機能の状態：準備完了、開発中、近日公開。',
+          '[ロードマップ](https://openworklabs.com/roadmap) — 機能の区分：開発中、近日公開（その他の項目は区分表示なし）。',
           '[Workbotページ](https://openworklabs.com/workbot) — ブラウザチャット、Slack、非公開アルファのエージェント。',
           '[プライバシーポリシー](https://openworklabs.com/privacy) — 会社の住所、デスクトップアプリのデータの扱い、委託先、準拠法。',
           '[利用規約](https://openworklabs.com/terms) — テレメトリーに関する記述、提供禁止のデータ、準拠法。',
@@ -1574,9 +1574,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[andrew.ooo のレビュー](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — ライセンスとホスト型の機能レイヤーに関する第三者のコメント（2026年8月）。',
           '[プルリクエスト5385](https://github.com/different-ai/openwork/pull/5385) — npmパッケージ「openwork」は別のプロジェクトだという注記。',
           '[GIGAZINEの実機レビュー](https://gigazine.net/news/20260404-openwork/) — 旧バージョンの第三者によるWindowsテスト（2026年4月4日）。',
-          '[PyTorchKRの投稿](https://discuss.pytorch.kr/t/openwork-opencode/8784) — このアプリを別のOpenworkと区別する韓国のコミュニティ投稿（2026年1月22日）。',
+          '[PyTorchKRの投稿](https://discuss.pytorch.kr/t/openwork-opencode/8784) — 同じGitHubリポジトリにリンクし、自らのプロジェクトを別のOpenworkと区別する韓国のコミュニティ投稿（2026年1月22日）。',
           '[Composioの比較](https://composio.dev/content/best-claude-cowrk-alternatives) — OpenWorkerは別製品と記載。',
-          '[UC Strategiesの実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 同じくOpenworkという名前の別アプリの2026年1月のテスト。',
+          '[UC Strategiesの実機レビュー](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 別のmacOSアプリを紹介する2026年1月15日の記事（提供元の記載なし）。',
           '[OpenWorkerのリポジトリ](https://github.com/andrewyng/openworker)と[accomplish-ai/openworkのリポジトリ](https://github.com/accomplish-ai/openwork) — 名前が似た別のプロジェクト。',
         ],
       },
@@ -1634,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O OpenWork é um app de desktop em que agentes de IA leem e alteram arquivos no seu computador, criado sobre o agente OpenCode. Ele serve para quem busca uma alternativa de código aberto a um app de agentes de um único fornecedor e pode trazer o próprio acesso a modelos.',
         bullets: [
           'Plataformas: macOS (Apple Silicon e Intel), Windows (x64, ARM64) e Linux (x64, ARM64).',
-          'Preço: app de desktop gratuito; OpenWork Cloud Team $10 por usuário por mês, Enterprise $25 por usuário por mês.',
+          'Preço: app de desktop gratuito; OpenWork Cloud Team $10 por usuário por mês, Enterprise $25 por usuário por mês (página de preços, lida em 23 de dezembro de 2026).',
           'Licença: MIT para o app de desktop; uma licença separada de código disponível para a pasta ee/.',
           'Modelos: mais de 50 provedores via OpenCode, suas próprias chaves ou modelos locais via Ollama.',
           'Fabricante: Different AI, Inc., que atua como OpenWork, San Francisco; a página dele no diretório da Y Combinator o lista no lote Spring 2026.',
@@ -1676,7 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'O trabalho com arquivos locais não exige conta no OpenWork, segundo a página de desktop do fabricante; automações e recursos de equipe compartilhados exigem login.',
           'Segundo o fabricante, skills, plugins compatíveis com o Claude e servidores MCP podem ser compartilhados com colegas com um clique.',
-          'O roteiro do fabricante lista navegador integrado, controle do computador e artefatos ao vivo como prontos, e retomar o trabalho em qualquer dispositivo e um app nativo para iPhone como ainda em construção.',
+          'O roteiro do fabricante lista retomar o trabalho em qualquer dispositivo e um app nativo para iPhone como ainda em construção; navegador integrado, controle do computador e artefatos ao vivo ficam fora dos seus grupos “Em construção” e “Em breve” e, portanto, parecem já estar disponíveis.',
           'As versões saem a cada poucos dias: 18 versões, da v0.18.64 de 3 de novembro de 2026 à v0.18.83 de 23 de dezembro de 2026.',
           'A PromptQuorum não testou o app, e o fabricante não informa requisitos de hardware.',
         ],
@@ -1695,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O app é feito pela Different AI, Inc., que atua como OpenWork. A política de privacidade informa um endereço em San Francisco, Califórnia, e a página inicial do fabricante declara o apoio da Y Combinator; o [diretório de empresas da Y Combinator](https://www.ycombinator.com/companies/openwork) lista o OpenWork no lote Spring 2026, em San Francisco. A PromptQuorum não leu nenhum termo de investimento. A versão 0.18.83 foi publicada em 23 de dezembro de 2026 e o repositório teve um commit no mesmo dia, então o desenvolvimento continua e não se aplica aviso de projeto abandonado.',
           'Segundo o README, o OpenWork é criado sobre o OpenCode e funciona com mais de 50 provedores de modelos: suas próprias chaves de API, um login do ChatGPT ou modelos locais via Ollama ou qualquer servidor compatível com a OpenAI.',
           'Para equipes, o fabricante descreve skills, plugins e servidores MCP compartilhados, além de um endpoint MCP que permite que agentes como Codex, Claude Code e Cursor reutilizem a mesma configuração. Essas descrições são afirmações do fabricante. A PromptQuorum não executou o app e não mediu sua velocidade, precisão nem uso de recursos.',
-          'O nome é compartilhado com outros produtos. Um pull request no repositório do fabricante diz que o pacote npm chamado openwork é um projeto sem relação. Outro app chamado Openwork, da Accomplish, abordado em um [teste prático da UC Strategies de janeiro de 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/), é um produto diferente, e o [OpenWorker](https://github.com/andrewyng/openworker) é, segundo a [comparação da Composio](https://composio.dev/content/best-claude-cowrk-alternatives), um projeto à parte de outra equipe. Uma [publicação do PyTorchKR de 22 de janeiro de 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) diz expressamente que o app analisado aqui é um projeto diferente do Openwork que ela havia apresentado dias antes.',
+          'O nome é compartilhado com outros produtos. Um pull request no repositório do fabricante diz que o pacote npm chamado openwork é um projeto sem relação. Outro app chamado Openwork, abordado em um [teste prático da UC Strategies de janeiro de 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) que descreve um agente de uso do computador para macOS e não nomeia nenhum fabricante, é um produto diferente; um repositório chamado [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) também existe com esse nome. O [OpenWorker](https://github.com/andrewyng/openworker) é, segundo a [comparação da Composio](https://composio.dev/content/best-claude-cowrk-alternatives), um projeto à parte de outra equipe. Uma [publicação do PyTorchKR de 22 de janeiro de 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) aponta para o mesmo repositório do GitHub ([different-ai/openwork](https://github.com/different-ai/openwork)) que esta análise e diz expressamente que o projeto de que trata é diferente do Openwork que havia apresentado dias antes.',
         ],
       },
       getIt: {
@@ -1730,7 +1730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Skills, plugins compatíveis com o Claude e servidores MCP, com um guia de migração para quem leva uma configuração do Claude Cowork.',
           'Um navegador integrado e automação de navegador, que a tabela comparativa do fabricante lista como incluídos.',
           'Tarefas agendadas, que a tabela comparativa do fabricante agora lista como incluídas.',
-          'Pronto segundo o roteiro do fabricante: controle do computador no Mac e no Windows, artefatos ao vivo (painéis que se atualizam sozinhos) e MCP Apps.',
+          'No roteiro do fabricante, fora dos seus grupos “Em construção” e “Em breve”, portanto aparentemente disponíveis: controle do computador no Mac e no Windows, artefatos ao vivo (painéis que se atualizam sozinhos) e MCP Apps.',
           'Ainda em construção ou em breve segundo o roteiro e a página inicial: retomar o trabalho em qualquer dispositivo, uma sugestão de próxima mensagem, ensinar uma tarefa de navegador mostrando uma vez, espaços de trabalho isolados e um app nativo para iPhone.',
           'O Workbot, um chat no navegador que também pode responder no Slack com @openwork quando ativado; agentes pessoais personalizados estão em alfa privado e o OpenWork Web é um complemento pago à parte, segundo a [página do Workbot](https://openworklabs.com/workbot) do fabricante.',
           'Compartilhamento em equipe: skills, plugins e servidores MCP reunidos em um link que os colegas importam com um clique.',
@@ -1758,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O app de desktop é gratuito; os planos pagos acrescentam recursos de equipe pelo OpenWork Cloud ou por um plano de controle auto-hospedado.** Os preços estão em dólares americanos, sem impostos, e vêm da página de preços, lida em 23 de dezembro de 2026.',
           'Segundo o README, tudo fora da pasta ee/ tem licença MIT, inclusive o app de desktop. A pasta ee/ (OpenWork Den) usa a licença OpenWork EE, de código disponível: o uso em produção exige assinatura, exceto até 5 usuários sem recursos Enterprise, uma avaliação de 30 dias e desenvolvimento e testes.',
-          'A licença proíbe copiar, publicar, distribuir, sublicenciar ou vender o software de ee/, e cada versão passa a MIT no segundo aniversário de sua disponibilidade pública. As versões anteriores continuam sob a Functional Source License (FSL-1.1-MIT). Assim, o plano de controle só é gratuito para auto-hospedar dentro dessas condições.',
+          'A licença proíbe copiar, publicar, distribuir, sublicenciar ou vender o software de ee/, e cada versão passa a MIT no segundo aniversário de sua disponibilidade pública. As versões anteriores continuam sob a Functional Source License (FSL-1.1-MIT). Assim, o plano de controle só é gratuito para auto-hospedar dentro dessas condições. Isto resume os textos do fabricante e não é aconselhamento jurídico; leia a própria licença antes de confiar nela.',
           'O detector de licenças do GitHub classifica o repositório como «Other». Uma análise de terceiros de agosto de 2026 diz que membros da comunidade notaram que alguns componentes foram relicenciados comercialmente; o README agora documenta a divisão. Confira a licença da versão exata de que você depende.',
         ],
         columns: ['Plano', 'Preço', 'Inclui'],
@@ -1827,7 +1827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Este OpenWork é o mesmo que o pacote npm ou outros apps chamados Openwork?',
-            a: 'Não. Um pull request no repositório do fabricante diz que o pacote npm chamado openwork é um projeto sem relação. Outro app chamado Openwork, da Accomplish (repositório [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)), abordado em um [teste prático da UC Strategies de janeiro de 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/), e o projeto [OpenWorker](https://github.com/andrewyng/openworker) de outra equipe, segundo a [Composio](https://composio.dev/content/best-claude-cowrk-alternatives), são outros produtos. Uma [publicação do PyTorchKR de 22 de janeiro de 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) diz que este app é um projeto diferente do Openwork que ela havia apresentado dias antes. Esta análise cobre o app de desktop da Different AI, Inc. em [openworklabs.com](https://openworklabs.com).',
+            a: 'Não. Um pull request no repositório do fabricante diz que o pacote npm chamado openwork é um projeto sem relação. Outro app chamado Openwork, abordado em um [teste prático da UC Strategies de janeiro de 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) que descreve um agente de uso do computador para macOS e não nomeia nenhum fabricante, é um produto diferente; um repositório chamado [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) também existe com esse nome, e o projeto [OpenWorker](https://github.com/andrewyng/openworker) de outra equipe, segundo a [Composio](https://composio.dev/content/best-claude-cowrk-alternatives), é outro produto. Uma [publicação do PyTorchKR de 22 de janeiro de 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) aponta para o mesmo repositório do GitHub que esta análise e diz que o projeto de que trata é diferente do Openwork que havia apresentado dias antes. Esta análise cobre o app de desktop da Different AI, Inc. em [openworklabs.com](https://openworklabs.com).',
           },
           {
             q: 'Posso levar minha configuração do Claude Cowork para o OpenWork?',
@@ -1839,7 +1839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O OpenWork é seguro e legítimo?',
-            a: 'A PromptQuorum não testou o app e não pode certificá-lo. Pelas páginas lidas: o código é público no GitHub, com versões frequentes; o fabricante é uma empresa identificada, com endereço em San Francisco e listagem no diretório da Y Combinator; e a política de privacidade diz que o app de desktop não transmite nada no uso normal, exceto um relatório de erro que você mesmo inicia. A página inicial do fabricante afirma uma auditoria SOC 2 Type II concluída; a PromptQuorum não leu nenhum relatório de auditoria. Um agente que edita arquivos ainda pode alterar ou apagar dados, então comece com cópias.',
+            a: 'A PromptQuorum não testou o app e não pode certificá-lo. Pelas páginas lidas: o código é público no GitHub, com versões frequentes; o fabricante é uma empresa identificada, com endereço em San Francisco e listagem no diretório da Y Combinator; e a política de privacidade diz que o app de desktop não transmite nada no uso normal, exceto um relatório de erro que você mesmo inicia. A mesma política diz que as conexões do Google Workspace, inclusive as usadas pelo app de desktop, passam pelo OpenWork Cloud Connect. A página inicial do fabricante afirma uma auditoria SOC 2 Type II concluída; a PromptQuorum não leu nenhum relatório de auditoria. Um agente que edita arquivos ainda pode alterar ou apagar dados, então comece com cópias.',
           },
           {
             q: 'O OpenWork é feito pela OpenAI?',
@@ -1877,7 +1877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Página de desktop](https://openworklabs.com/desktop) — trabalho com arquivos locais sem conta, login para automações, opções de instalação.',
           '[Página de download](https://openworklabs.com/download) — downloads por sistema.',
           '[Página de preços](https://openworklabs.com/pricing) — planos, preços, complementos e nota de licença.',
-          '[Roteiro](https://openworklabs.com/roadmap) — estado dos recursos: pronto, em construção, em breve.',
+          '[Roteiro](https://openworklabs.com/roadmap) — grupos de recursos: em construção, em breve (os demais itens sem rótulo).',
           '[Página do Workbot](https://openworklabs.com/workbot) — chat no navegador, Slack e agentes em alfa privado.',
           '[Política de privacidade](https://openworklabs.com/privacy) — endereço da empresa, tratamento de dados do app de desktop, subprocessadores e lei aplicável.',
           '[Termos de uso](https://openworklabs.com/terms) — declaração sobre telemetria, dados proibidos e lei aplicável.',
@@ -1890,9 +1890,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — comentários de terceiros sobre licença e a camada de capacidades hospedada, agosto de 2026.',
           '[Pull request 5385](https://github.com/different-ai/openwork/pull/5385) — nota de que o pacote npm chamado openwork é outro projeto.',
           '[Teste prático da GIGAZINE](https://gigazine.net/gsc_news/en/20260404-openwork) — teste de terceiros no Windows de uma versão anterior, 4 de abril de 2026.',
-          '[Publicação do PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — publicação da comunidade coreana que separa este app de outro Openwork, 22 de janeiro de 2026.',
+          '[Publicação do PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — publicação da comunidade coreana que aponta para o mesmo repositório do GitHub e separa o projeto de que trata de outro Openwork, 22 de janeiro de 2026.',
           '[Comparação da Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — indica que o OpenWorker é um produto à parte.',
-          '[Teste prático da UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — teste de 2026 de outro app que também se chama Openwork.',
+          '[Teste prático da UC Strategies](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — artigo que descreve outro app para macOS sem nomear o fabricante, 15 de janeiro de 2026.',
           '[Repositório do OpenWorker](https://github.com/andrewyng/openworker) e [repositório accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — os outros projetos de nome parecido.',
         ],
       },
@@ -1950,7 +1950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'OpenWork 是一款桌面应用，AI 智能体可在其中读取和修改您电脑上的文件，基于 OpenCode 智能体构建。它适合想要单一厂商智能体应用的开源替代品、并且能自行提供模型访问权限的人。',
         bullets: [
           '平台：macOS（Apple Silicon 和 Intel）、Windows（x64、ARM64）和 Linux（x64、ARM64）。',
-          '价格：桌面应用免费；OpenWork Cloud Team 每用户每月 $10，Enterprise 每用户每月 $25。',
+          '价格（定价页面，2026 年 12 月 23 日阅读）：桌面应用免费；OpenWork Cloud Team 每用户每月 $10，Enterprise 每用户每月 $25。',
           '许可证：桌面应用为 MIT；ee/ 文件夹使用另一种源码可见许可证。',
           '模型：通过 OpenCode 支持 50 多个提供商、您自己的密钥，或通过 Ollama 使用本地模型。',
           '厂商：Different AI, Inc.（以 OpenWork 名义经营），旧金山；其 Y Combinator 目录页面列为 2026 年春季批次。',
@@ -1992,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '根据厂商的桌面版页面，处理本地文件不需要 OpenWork 账户；自动化和团队共享功能需要登录。',
           '据厂商称，技能、兼容 Claude 的插件和 MCP 服务器可一键与队友共享。',
-          '厂商路线图把内置浏览器、电脑操作和实时工件列为已就绪，把跨设备接续工作和原生 iPhone 应用列为仍在开发中。',
+          '厂商路线图把跨设备接续工作和原生 iPhone 应用列为仍在开发中；内置浏览器、电脑操作和实时工件不在“开发中”和“即将推出”分组内，因此看起来已可使用。',
           '版本每隔几天发布一次：从 2026 年 11 月 3 日的 v0.18.64 到 2026 年 12 月 23 日的 v0.18.83，共 18 个版本。',
           'PromptQuorum 没有测试过该应用，厂商也没有给出硬件要求。',
         ],
@@ -2008,10 +2008,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '概览',
         content: [
           '**OpenWork 是一款让 AI 智能体处理您自己电脑上文件的桌面应用，厂商将其定位为 Claude Cowork 和 Codex 的开源替代品。**',
-          '该应用由 Different AI, Inc.（以 OpenWork 名义经营）开发。其隐私政策给出了加利福尼亚州旧金山的地址，厂商主页声称得到 Y Combinator 支持；[Y Combinator 公司目录](https://www.ycombinator.com/companies/openwork)将 OpenWork 列在 2026 年春季批次，所在地为旧金山。PromptQuorum 没有读到任何投资条款。0.18.83 版发布于 2026 年 12 月 23 日，同一天仓库也有提交，因此开发仍在进行，不适用项目停更警告。',
+          '该应用由 Different AI, Inc.（以 OpenWork 名义经营）开发。其隐私政策给出了加利福尼亚州旧金山的地址，厂商主页提到 Y Combinator 的支持；[Y Combinator 公司目录](https://www.ycombinator.com/companies/openwork)将 OpenWork 列在 2026 年春季批次，所在地为旧金山。PromptQuorum 没有读到任何投资条款。0.18.83 版发布于 2026 年 12 月 23 日，同一天仓库也有提交，因此开发仍在进行，不适用项目停更警告。',
           '据 README，OpenWork 基于 OpenCode 构建，支持 50 多个模型提供商：您自己的 API 密钥、ChatGPT 登录，或通过 Ollama 或任何兼容 OpenAI 的服务器使用本地模型。',
           '面向团队，厂商介绍了共享的技能、插件和 MCP 服务器，以及一个 MCP 端点，让 Codex、Claude Code 和 Cursor 等智能体复用同一套配置。这些都是厂商的说法。PromptQuorum 没有运行该应用，也没有测量其速度、准确度或资源占用。',
-          '这个名称还被其他产品使用。厂商仓库中的一个拉取请求说明，名为 openwork 的 npm 包是一个无关的项目。Accomplish 推出的另一款 Openwork 应用见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)，是另一个产品；根据 [Composio 的对比](https://composio.dev/content/best-claude-cowrk-alternatives)，[OpenWorker](https://github.com/andrewyng/openworker) 是另一个团队的独立项目。[PyTorchKR 2026 年 1 月 22 日的帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784)也明确指出，本文评测的应用与它几天前介绍的 Openwork 是不同的项目。',
+          '这个名称还被其他产品使用。厂商仓库中的一个拉取请求说明，名为 openwork 的 npm 包是一个无关的项目。另一款 Openwork 应用见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)，该文把它描述为 macOS 上的电脑操作智能体，未点名厂商，是另一个产品；另外，名为 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) 的仓库也使用这个名称。根据 [Composio 的对比](https://composio.dev/content/best-claude-cowrk-alternatives)，[OpenWorker](https://github.com/andrewyng/openworker) 是另一个团队的独立项目。[PyTorchKR 2026 年 1 月 22 日的帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784)也链接了与本文相同的 GitHub 仓库（[different-ai/openwork](https://github.com/different-ai/openwork)），并明确指出，它所介绍的项目与几天前介绍的 Openwork 是不同的项目。',
         ],
       },
       getIt: {
@@ -2046,7 +2046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '技能、兼容 Claude 的插件和 MCP 服务器，并为从 Claude Cowork 迁移配置的用户提供迁移指南。',
           '内置浏览器和浏览器自动化，厂商的对比表将其列为已包含。',
           '计划任务，厂商的对比表现在将其列为已包含。',
-          '厂商路线图列为已就绪：Mac 和 Windows 上的电脑操作、实时工件（自动刷新的仪表板）和 MCP Apps。',
+          '在厂商路线图上位于“开发中”和“即将推出”分组之外、因此看起来已可使用：Mac 和 Windows 上的电脑操作、实时工件（自动刷新的仪表板）和 MCP Apps。',
           '路线图和主页列为仍在开发或即将推出：跨设备接续工作、建议的下一条消息、演示一次即可教会的浏览器任务、沙盒工作区和原生 iPhone 应用。',
           'Workbot 是浏览器中的聊天，启用后也可在 Slack 中通过 @openwork 回复；个人定制智能体处于私有 alpha 阶段，OpenWork Web 是单独的付费附加项，据厂商的 [Workbot 页面](https://openworklabs.com/workbot)。',
           '团队共享：把技能、插件和 MCP 服务器打包成一个链接，队友一键导入。',
@@ -2074,7 +2074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**桌面应用免费；付费方案通过 OpenWork Cloud 或自托管的控制平面增加团队功能。** 价格以美元计、不含税，来自定价页面，阅读日期为 2026 年 12 月 23 日。',
           '据 README，ee/ 文件夹之外的内容（包括桌面应用）均采用 MIT 许可证。ee/ 文件夹（OpenWork Den）使用 OpenWork EE 许可证，属于源码可见许可：生产使用需要订阅，但不含 Enterprise 功能的最多 5 个用户、30 天评估以及开发和测试除外。',
-          '该许可证禁止复制、发布、分发、再许可或出售 ee/ 中的软件，每个版本在公开发布满两周年时转为 MIT。更早的版本仍适用 Functional Source License（FSL-1.1-MIT）。因此，控制平面只有在这些条件范围内才可免费自托管。',
+          '该许可证禁止复制、发布、分发、再许可或出售 ee/ 中的软件，每个版本在公开发布满两周年时转为 MIT。更早的版本仍适用 Functional Source License（FSL-1.1-MIT）。因此，控制平面只有在这些条件范围内才可免费自托管。以上是对厂商文本的概括，不构成法律意见；依赖前请阅读许可证原文。',
           'GitHub 的许可证检测将该仓库显示为 Other。2026 年 8 月的一篇第三方评测称，社区成员注意到部分组件被改为商业许可；README 现已记录这种划分。请核对您所依赖的确切版本的许可证。',
         ],
         columns: ['方案', '价格', '包含内容'],
@@ -2143,7 +2143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '这个 OpenWork 与 npm 包或其他名为 Openwork 的应用是同一个吗？',
-            a: '不是。厂商仓库中的一个拉取请求说明，名为 openwork 的 npm 包是一个无关的项目。Accomplish 推出的另一款 Openwork 应用（仓库 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)，见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)），以及据 [Composio](https://composio.dev/content/best-claude-cowrk-alternatives) 来自另一个团队的 [OpenWorker](https://github.com/andrewyng/openworker) 项目，都是其他产品。[PyTorchKR 2026 年 1 月 22 日的帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784)说明，这款应用与它几天前介绍的 Openwork 是不同的项目。本评测涵盖 Different AI, Inc. 在 [openworklabs.com](https://openworklabs.com) 提供的桌面应用。',
+            a: '不是。厂商仓库中的一个拉取请求说明，名为 openwork 的 npm 包是一个无关的项目。另一款 Openwork 应用见于 [UC Strategies 2026 年 1 月的实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)，该文把它描述为 macOS 上的电脑操作智能体，未点名厂商，是另一个产品；名为 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) 的仓库也使用这个名称；据 [Composio](https://composio.dev/content/best-claude-cowrk-alternatives) 来自另一个团队的 [OpenWorker](https://github.com/andrewyng/openworker) 项目也是另一个产品。[PyTorchKR 2026 年 1 月 22 日的帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784)链接了与本文相同的 GitHub 仓库，并说明它所介绍的项目与几天前介绍的 Openwork 是不同的项目。本评测涵盖 Different AI, Inc. 在 [openworklabs.com](https://openworklabs.com) 提供的桌面应用。',
           },
           {
             q: '我可以把 Claude Cowork 的配置迁移到 OpenWork 吗？',
@@ -2155,7 +2155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'OpenWork 安全可靠吗？',
-            a: 'PromptQuorum 没有测试该应用，也无法为其提供认证。根据已阅读的页面：代码在 GitHub 上公开，版本发布频繁；厂商是有名称的公司，有旧金山地址和 Y Combinator 目录条目；隐私政策称桌面应用在正常使用中不传输任何内容，只有您自己发起的错误报告除外。厂商主页声称已完成 SOC 2 Type II 审计；PromptQuorum 没有读到审计报告。会编辑文件的智能体仍可能修改或删除数据，请先从副本开始。',
+            a: 'PromptQuorum 没有测试该应用，也无法为其提供认证。根据已阅读的页面：代码在 GitHub 上公开，版本发布频繁；厂商是有名称的公司，有旧金山地址和 Y Combinator 目录条目；隐私政策称桌面应用在正常使用中不传输任何内容，只有您自己发起的错误报告除外。同一政策称，Google Workspace 连接（包括桌面应用所使用的连接）通过 OpenWork Cloud Connect 进行。厂商主页写明已完成 SOC 2 Type II 审计；PromptQuorum 没有读到审计报告。会编辑文件的智能体仍可能修改或删除数据，请先从副本开始。',
           },
           {
             q: 'OpenWork 是 OpenAI 做的吗？',
@@ -2193,7 +2193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[桌面版页面](https://openworklabs.com/desktop) — 无需账户的本地文件处理、自动化登录、安装方式。',
           '[下载页面](https://openworklabs.com/download) — 按操作系统提供的下载。',
           '[定价页面](https://openworklabs.com/pricing) — 方案、价格、附加项和许可说明。',
-          '[路线图](https://openworklabs.com/roadmap) — 功能状态：已就绪、开发中、即将推出。',
+          '[路线图](https://openworklabs.com/roadmap) — 功能分组：开发中、即将推出（其余条目无标签）。',
           '[Workbot 页面](https://openworklabs.com/workbot) — 浏览器聊天、Slack 和私有 alpha 智能体。',
           '[隐私政策](https://openworklabs.com/privacy) — 公司地址、桌面应用的数据处理、子处理方和适用法律。',
           '[使用条款](https://openworklabs.com/terms) — 遥测声明、禁止提供的数据和适用法律。',
@@ -2206,9 +2206,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[andrew.ooo 评测](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — 第三方对许可证和托管能力层的评论，2026 年 8 月。',
           '[拉取请求 5385](https://github.com/different-ai/openwork/pull/5385) — 说明名为 openwork 的 npm 包是另一个项目。',
           '[GIGAZINE 实测文章](https://gigazine.net/gsc_news/en/20260404-openwork) — 第三方在 Windows 上对早期版本的测试，2026 年 4 月 4 日。',
-          '[PyTorchKR 帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784) — 韩国社区帖子，把这款应用与另一个 Openwork 区分开，2026 年 1 月 22 日。',
+          '[PyTorchKR 帖子](https://discuss.pytorch.kr/t/openwork-opencode/8784) — 韩国社区帖子，链接相同的 GitHub 仓库，并把自己介绍的项目与另一个 Openwork 区分开，2026 年 1 月 22 日。',
           '[Composio 对比](https://composio.dev/content/best-claude-cowrk-alternatives) — 说明 OpenWorker 是独立产品。',
-          '[UC Strategies 实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 2026 年 1 月对另一款同名 Openwork 应用的测试。',
+          '[UC Strategies 实测文章](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 2026 年 1 月 15 日介绍另一款 macOS 应用的文章，未点名厂商。',
           '[OpenWorker 仓库](https://github.com/andrewyng/openworker)和 [accomplish-ai/openwork 仓库](https://github.com/accomplish-ai/openwork) — 名称相近的其他项目。',
         ],
       },
@@ -2266,7 +2266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'OpenWork تطبيق مكتبي تقرأ فيه وكلاء الذكاء الاصطناعي ملفات حاسوبك وتعدّلها، وهو مبني على وكيل OpenCode. يناسب من يبحث عن بديل مفتوح المصدر لتطبيق وكلاء من مزوّد واحد ويستطيع توفير وصوله الخاص إلى النماذج.',
         bullets: [
           'المنصات: macOS (Apple Silicon وIntel) وWindows (x64 وARM64) وLinux (x64 وARM64).',
-          'السعر: التطبيق المكتبي مجاني؛ خطة OpenWork Cloud Team بـ $10 لكل مستخدم شهريًا وخطة Enterprise بـ $25 لكل مستخدم شهريًا.',
+          'السعر (صفحة الأسعار، قُرئت في 23 ديسمبر 2026): التطبيق المكتبي مجاني؛ خطة OpenWork Cloud Team بـ $10 لكل مستخدم شهريًا وخطة Enterprise بـ $25 لكل مستخدم شهريًا.',
           'الترخيص: MIT للتطبيق المكتبي؛ ترخيص منفصل متاح المصدر لمجلد ee/.',
           'النماذج: أكثر من 50 مزوّدًا عبر OpenCode، أو مفاتيحك الخاصة، أو نماذج محلية عبر Ollama.',
           'الجهة المطوّرة: Different AI, Inc. التي تعمل باسم OpenWork، سان فرانسيسكو؛ وتدرجها صفحتها في دليل Y Combinator ضمن دفعة Spring 2026.',
@@ -2308,7 +2308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'العمل على الملفات المحلية لا يتطلب حساب OpenWork بحسب صفحة سطح المكتب لدى الجهة المطوّرة؛ أما الأتمتة وميزات الفريق المشتركة فتتطلب تسجيل الدخول.',
           'تقول الجهة المطوّرة إن المهارات والإضافات المتوافقة مع Claude وخوادم MCP تُشارَك مع الزملاء بنقرة واحدة.',
-          'تُدرج خارطة طريق الجهة المطوّرة المتصفح المدمج والتحكم في الحاسوب والعناصر الحيّة على أنها جاهزة، ومواصلة العمل على أي جهاز وتطبيق iPhone أصلي على أنهما لا يزالان قيد البناء.',
+          'تُدرج خارطة طريق الجهة المطوّرة مواصلة العمل على أي جهاز وتطبيق iPhone أصلي على أنهما لا يزالان قيد البناء؛ أما المتصفح المدمج والتحكم في الحاسوب والعناصر الحيّة فتقع خارج مجموعتي «قيد البناء» و«قريبًا»، فهي إذن متاحة على الأرجح.',
           'تصدر الإصدارات كل بضعة أيام: 18 إصدارًا من v0.18.64 في 3 نوفمبر 2026 إلى v0.18.83 في 23 ديسمبر 2026.',
           'لم تختبر PromptQuorum التطبيق، ولا تذكر الجهة المطوّرة متطلبات للعتاد.',
         ],
@@ -2327,7 +2327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'التطبيق من تطوير Different AI, Inc. التي تعمل باسم OpenWork. تذكر سياسة الخصوصية عنوانًا في سان فرانسيسكو بولاية كاليفورنيا، وتذكر الصفحة الرئيسية للجهة المطوّرة دعم Y Combinator؛ ويُدرج [دليل شركات Y Combinator](https://www.ycombinator.com/companies/openwork) تطبيق OpenWork ضمن دفعة Spring 2026 في سان فرانسيسكو. لم تقرأ PromptQuorum أي شروط استثمار. نُشر الإصدار 0.18.83 في 23 ديسمبر 2026 وسُجّل في المستودع commit في اليوم نفسه، فالتطوير مستمر ولا ينطبق تحذير المشروع المهجور.',
           'وفق README، OpenWork مبني على OpenCode ويعمل مع أكثر من 50 مزوّد نماذج: مفاتيح API الخاصة بك، أو تسجيل الدخول عبر ChatGPT، أو نماذج محلية عبر Ollama أو أي خادم متوافق مع OpenAI.',
           'للفرق، تصف الجهة المطوّرة مهارات وإضافات وخوادم MCP مشتركة، إضافة إلى نقطة وصول MCP تتيح لوكلاء مثل Codex وClaude Code وCursor إعادة استخدام الإعداد نفسه. هذه الأوصاف أقوال الجهة المطوّرة. لم تشغّل PromptQuorum التطبيق ولم تقِس سرعته أو دقته أو استهلاكه للموارد.',
-          'الاسم مشترك مع منتجات أخرى. يذكر طلب سحب في مستودع الجهة المطوّرة أن حزمة npm المسماة openwork مشروع غير مرتبط. أما تطبيق Openwork آخر من Accomplish، وقد تناولته [تجربة عملية من UC Strategies في يناير 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)، فهو منتج مختلف، و[OpenWorker](https://github.com/andrewyng/openworker) مشروع منفصل من فريق آخر بحسب [مقارنة Composio](https://composio.dev/content/best-claude-cowrk-alternatives). ويصرّح [منشور PyTorchKR بتاريخ 22 يناير 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) بأن التطبيق المراجَع هنا مشروع مختلف عن Openwork الذي قدّمه قبل أيام.',
+          'الاسم مشترك مع منتجات أخرى. يذكر طلب سحب في مستودع الجهة المطوّرة أن حزمة npm المسماة openwork مشروع غير مرتبط. أما تطبيق Openwork آخر، وقد تناولته [تجربة عملية من UC Strategies في يناير 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) ووصفته بأنه وكيل للتحكم في الحاسوب على macOS دون ذكر جهة مطوّرة، فهو منتج مختلف، كما يوجد مستودع باسم [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) يحمل الاسم نفسه. و[OpenWorker](https://github.com/andrewyng/openworker) مشروع منفصل من فريق آخر بحسب [مقارنة Composio](https://composio.dev/content/best-claude-cowrk-alternatives). ويصرّح [منشور PyTorchKR بتاريخ 22 يناير 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784)، وهو يربط بمستودع GitHub نفسه ([different-ai/openwork](https://github.com/different-ai/openwork)) الوارد في هذه المراجعة، بأن المشروع الذي يتناوله مختلف عن Openwork الذي قدّمه قبل أيام.',
         ],
       },
       getIt: {
@@ -2362,7 +2362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مهارات وإضافات متوافقة مع Claude وخوادم MCP، مع دليل ترحيل لمن ينقل إعدادًا من Claude Cowork.',
           'متصفح مدمج وأتمتة للمتصفح، يدرجهما جدول المقارنة لدى الجهة المطوّرة على أنهما مشمولان.',
           'المهام المجدولة، ويدرجها جدول المقارنة لدى الجهة المطوّرة الآن على أنها مشمولة.',
-          'جاهز بحسب خارطة طريق الجهة المطوّرة: التحكم في الحاسوب على Mac وWindows، والعناصر الحيّة (لوحات معلومات تتحدث تلقائيًا)، وMCP Apps.',
+          'مذكور في خارطة طريق الجهة المطوّرة خارج مجموعتي «قيد البناء» و«قريبًا»، فهو إذن متاح على الأرجح: التحكم في الحاسوب على Mac وWindows، والعناصر الحيّة (لوحات معلومات تتحدث تلقائيًا)، وMCP Apps.',
           'قيد البناء أو قريبًا بحسب خارطة الطريق والصفحة الرئيسية: مواصلة العمل على أي جهاز، واقتراح الرسالة التالية، وتعليم مهمة في المتصفح بعرضها مرة واحدة، ومساحات عمل معزولة، وتطبيق iPhone أصلي.',
           'Workbot محادثة في المتصفح يمكنها أيضًا الرد في Slack عبر @openwork عند تفعيله؛ والوكلاء الشخصيون المخصصون في ألفا خاصة، وOpenWork Web إضافة مدفوعة منفصلة، بحسب [صفحة Workbot](https://openworklabs.com/workbot) لدى الجهة المطوّرة.',
           'المشاركة داخل الفريق: مهارات وإضافات وخوادم MCP مجمّعة في رابط واحد يستورده الزملاء بنقرة واحدة.',
@@ -2390,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**التطبيق المكتبي مجاني؛ وتضيف الخطط المدفوعة ميزات الفريق عبر OpenWork Cloud أو مستوى تحكم مستضاف ذاتيًا.** الأسعار بالدولار الأمريكي ولا تشمل الضرائب، وهي من صفحة الأسعار التي قُرئت في 23 ديسمبر 2026.',
           'بحسب README، كل ما هو خارج مجلد ee/ بترخيص MIT، ومنه التطبيق المكتبي. ويستخدم مجلد ee/ (OpenWork Den) ترخيص OpenWork EE، وهو ترخيص متاح المصدر: يتطلب الاستخدام الإنتاجي اشتراكًا، باستثناء ما يصل إلى 5 مستخدمين دون ميزات Enterprise، وتقييم مدته 30 يومًا، والتطوير والاختبار.',
-          'يحظر الترخيص نسخ برنامج ee/ أو نشره أو توزيعه أو منح ترخيص من الباطن له أو بيعه، ويتحول كل إصدار إلى MIT في الذكرى السنوية الثانية لإتاحته علنًا. وتبقى الإصدارات الأقدم تحت Functional Source License (FSL-1.1-MIT). لذلك لا يكون مستوى التحكم مجانيًا للاستضافة الذاتية إلا ضمن هذه الشروط.',
+          'يحظر الترخيص نسخ برنامج ee/ أو نشره أو توزيعه أو منح ترخيص من الباطن له أو بيعه، ويتحول كل إصدار إلى MIT في الذكرى السنوية الثانية لإتاحته علنًا. وتبقى الإصدارات الأقدم تحت Functional Source License (FSL-1.1-MIT). لذلك لا يكون مستوى التحكم مجانيًا للاستضافة الذاتية إلا ضمن هذه الشروط. هذا ملخّص لنصوص الجهة المطوّرة وليس استشارة قانونية؛ اقرأ الترخيص نفسه قبل الاعتماد عليه.',
           'يعرض كاشف التراخيص في GitHub المستودع بوصفه «Other». وتقول مراجعة من طرف ثالث في أغسطس 2026 إن أفرادًا من المجتمع لاحظوا أن بعض المكوّنات أُعيد ترخيصها تجاريًا؛ ويوثّق README الآن هذا التقسيم. تحقق من الترخيص للإصدار الدقيق الذي تعتمد عليه.',
         ],
         columns: ['الخطة', 'السعر', 'ما تتضمنه'],
@@ -2459,7 +2459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل OpenWork هذا هو نفسه حزمة npm أو تطبيقات أخرى باسم Openwork؟',
-            a: 'لا. يذكر طلب سحب في مستودع الجهة المطوّرة أن حزمة npm المسماة openwork مشروع غير مرتبط. وتطبيق Openwork آخر من Accomplish (المستودع [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork))، تناولته [تجربة عملية من UC Strategies في يناير 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)، ومشروع [OpenWorker](https://github.com/andrewyng/openworker) من فريق آخر بحسب [Composio](https://composio.dev/content/best-claude-cowrk-alternatives)، منتجان آخران. ويذكر [منشور PyTorchKR بتاريخ 22 يناير 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784) أن هذا التطبيق مشروع مختلف عن Openwork الذي قدّمه قبل أيام. وتغطي هذه المراجعة التطبيق المكتبي من Different AI, Inc. على [openworklabs.com](https://openworklabs.com).',
+            a: 'لا. يذكر طلب سحب في مستودع الجهة المطوّرة أن حزمة npm المسماة openwork مشروع غير مرتبط. وتطبيق Openwork آخر، تناولته [تجربة عملية من UC Strategies في يناير 2026](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) ووصفته بأنه وكيل للتحكم في الحاسوب على macOS دون ذكر جهة مطوّرة، منتج مختلف؛ كما يوجد مستودع باسم [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) يحمل الاسم نفسه، ومشروع [OpenWorker](https://github.com/andrewyng/openworker) من فريق آخر بحسب [Composio](https://composio.dev/content/best-claude-cowrk-alternatives) منتج آخر. ويذكر [منشور PyTorchKR بتاريخ 22 يناير 2026](https://discuss.pytorch.kr/t/openwork-opencode/8784)، وهو يربط بمستودع GitHub نفسه الوارد في هذه المراجعة، أن المشروع الذي يتناوله مختلف عن Openwork الذي قدّمه قبل أيام. وتغطي هذه المراجعة التطبيق المكتبي من Different AI, Inc. على [openworklabs.com](https://openworklabs.com).',
           },
           {
             q: 'هل يمكنني نقل إعداد Claude Cowork إلى OpenWork؟',
@@ -2471,7 +2471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل OpenWork آمن وموثوق؟',
-            a: 'لم تختبر PromptQuorum التطبيق ولا تستطيع اعتماده. بحسب الصفحات المقروءة: الشيفرة علنية على GitHub مع إصدارات متكررة، والجهة المطوّرة شركة معروفة الاسم لها عنوان في سان فرانسيسكو وإدراج في دليل Y Combinator، وتقول سياسة الخصوصية إن التطبيق المكتبي لا ينقل شيئًا في الاستخدام العادي عدا تقرير خطأ تبدأه بنفسك. وتزعم الصفحة الرئيسية للجهة المطوّرة اكتمال تدقيق SOC 2 Type II؛ ولم تقرأ PromptQuorum أي تقرير تدقيق. ويمكن للوكيل الذي يعدّل الملفات أن يغيّر البيانات أو يحذفها، لذا ابدأ بنسخ.',
+            a: 'لم تختبر PromptQuorum التطبيق ولا تستطيع اعتماده. بحسب الصفحات المقروءة: الشيفرة علنية على GitHub مع إصدارات متكررة، والجهة المطوّرة شركة معروفة الاسم لها عنوان في سان فرانسيسكو وإدراج في دليل Y Combinator، وتقول سياسة الخصوصية إن التطبيق المكتبي لا ينقل شيئًا في الاستخدام العادي عدا تقرير خطأ تبدأه بنفسك. وتقول السياسة نفسها إن اتصالات Google Workspace، بما فيها التي يستخدمها التطبيق المكتبي، تمر عبر OpenWork Cloud Connect. وتذكر الصفحة الرئيسية للجهة المطوّرة اكتمال تدقيق SOC 2 Type II؛ ولم تقرأ PromptQuorum أي تقرير تدقيق. ويمكن للوكيل الذي يعدّل الملفات أن يغيّر البيانات أو يحذفها، لذا ابدأ بنسخ.',
           },
           {
             q: 'هل OpenWork من تطوير OpenAI؟',
@@ -2509,7 +2509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[صفحة سطح المكتب](https://openworklabs.com/desktop) — العمل على الملفات المحلية دون حساب، وتسجيل الدخول للأتمتة، وخيارات التثبيت.',
           '[صفحة التنزيل](https://openworklabs.com/download) — التنزيلات لكل نظام تشغيل.',
           '[صفحة الأسعار](https://openworklabs.com/pricing) — الخطط والأسعار والإضافات وملاحظة الترخيص.',
-          '[خارطة الطريق](https://openworklabs.com/roadmap) — حالة الميزات: جاهز، قيد البناء، قريبًا.',
+          '[خارطة الطريق](https://openworklabs.com/roadmap) — مجموعات الميزات: قيد البناء، قريبًا (بقية العناصر بلا تسمية).',
           '[صفحة Workbot](https://openworklabs.com/workbot) — محادثة المتصفح وSlack والوكلاء في ألفا خاصة.',
           '[سياسة الخصوصية](https://openworklabs.com/privacy) — عنوان الشركة ومعالجة بيانات التطبيق المكتبي والجهات الفرعية المعالِجة والقانون الحاكم.',
           '[شروط الاستخدام](https://openworklabs.com/terms) — بيان القياس عن بُعد والبيانات المحظورة والقانون الحاكم.',
@@ -2522,9 +2522,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة andrew.ooo](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — تعليقات جهة ثالثة على الترخيص وطبقة القدرات المستضافة، أغسطس 2026.',
           '[طلب السحب 5385](https://github.com/different-ai/openwork/pull/5385) — ملاحظة أن حزمة npm المسماة openwork مشروع آخر.',
           '[تجربة GIGAZINE العملية](https://gigazine.net/gsc_news/en/20260404-openwork) — اختبار جهة ثالثة على Windows لإصدار أقدم، 4 أبريل 2026.',
-          '[منشور PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — منشور من المجتمع الكوري يميّز هذا التطبيق عن Openwork آخر، 22 يناير 2026.',
+          '[منشور PyTorchKR](https://discuss.pytorch.kr/t/openwork-opencode/8784) — منشور من المجتمع الكوري يربط بمستودع GitHub نفسه ويميّز مشروعه عن Openwork آخر، 22 يناير 2026.',
           '[مقارنة Composio](https://composio.dev/content/best-claude-cowrk-alternatives) — تذكر أن OpenWorker منتج منفصل.',
-          '[تجربة UC Strategies العملية](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — اختبار في 2026 لتطبيق آخر يحمل الاسم Openwork أيضًا.',
+          '[تجربة UC Strategies العملية](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — مقال يصف تطبيق macOS مختلفًا دون ذكر الجهة المطوّرة، 15 يناير 2026.',
           '[مستودع OpenWorker](https://github.com/andrewyng/openworker) و[مستودع accomplish-ai/openwork](https://github.com/accomplish-ai/openwork) — المشروعان الآخران بالاسم المشابه.',
         ],
       },
@@ -2582,7 +2582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'OpenWork는 AI 에이전트가 내 컴퓨터의 파일을 읽고 수정하는 데스크톱 앱으로, OpenCode 에이전트를 기반으로 합니다. 단일 업체의 에이전트 앱에 대한 오픈소스 대안을 찾고, 모델 접근 환경을 직접 마련할 수 있는 분께 맞습니다.',
         bullets: [
           '플랫폼: macOS(Apple Silicon 및 Intel), Windows(x64, ARM64), Linux(x64, ARM64).',
-          '가격: 데스크톱 앱은 무료이며, OpenWork Cloud Team은 사용자당 월 $10, Enterprise는 사용자당 월 $25입니다.',
+          '가격(요금 페이지, 2026년 12월 23일에 읽음): 데스크톱 앱은 무료이며, OpenWork Cloud Team은 사용자당 월 $10, Enterprise는 사용자당 월 $25입니다.',
           '라이선스: 데스크톱 앱은 MIT이고, ee/ 폴더는 별도의 소스 공개형 라이선스입니다.',
           '모델: OpenCode를 통한 50개 이상의 제공업체, 직접 마련한 키, 또는 Ollama를 통한 로컬 모델.',
           '제작사: Different AI, Inc.(OpenWork라는 이름으로 영업), 샌프란시스코. Y Combinator 디렉터리 페이지에는 2026년 봄 배치로 올라 있습니다.',
@@ -2624,7 +2624,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '제작사의 데스크톱 페이지에 따르면 로컬 파일 작업에는 OpenWork 계정이 필요 없으며, 자동화와 팀 공유 기능에는 로그인이 필요합니다.',
           '제작사에 따르면 스킬, Claude 호환 플러그인, MCP 서버를 한 번의 클릭으로 팀원과 공유할 수 있습니다.',
-          '제작사 로드맵은 내장 브라우저, 컴퓨터 제어, 라이브 아티팩트를 준비 완료로, 어느 기기에서든 작업 이어가기와 네이티브 iPhone 앱을 개발 중으로 분류합니다.',
+          '제작사 로드맵은 어느 기기에서든 작업 이어가기와 네이티브 iPhone 앱을 개발 중으로 분류하고, 내장 브라우저, 컴퓨터 제어, 라이브 아티팩트는 "개발 중"과 "곧 공개" 구분 밖에 있어 이미 제공 중인 것으로 보입니다.',
           '릴리스는 며칠에 한 번씩 나옵니다. 2026년 11월 3일의 v0.18.64부터 2026년 12월 23일의 v0.18.83까지 18개입니다.',
           'PromptQuorum은 이 앱을 테스트하지 않았으며, 제작사는 하드웨어 요구 사항을 밝히지 않습니다.',
         ],
@@ -2640,10 +2640,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개요',
         content: [
           '**OpenWork는 AI 에이전트가 내 컴퓨터의 파일에서 작업하도록 해 주는 데스크톱 앱으로, 제작사는 Claude Cowork와 Codex에 대한 오픈소스 대안으로 소개합니다.**',
-          '이 앱은 Different AI, Inc.(OpenWork라는 이름으로 영업)가 만듭니다. 개인정보 처리방침에는 캘리포니아주 샌프란시스코 주소가 있고, 제작사 홈페이지는 Y Combinator의 후원을 내세웁니다. [Y Combinator 기업 디렉터리](https://www.ycombinator.com/companies/openwork)에도 OpenWork가 2026년 봄 배치, 샌프란시스코로 올라 있습니다. PromptQuorum은 투자 조건을 읽지 않았습니다. 0.18.83 버전은 2026년 12월 23일에 공개되었고 같은 날 저장소에 커밋도 있었으므로, 개발은 계속되고 있으며 방치된 프로젝트 경고는 해당하지 않습니다.',
+          '이 앱은 Different AI, Inc.(OpenWork라는 이름으로 영업)가 만듭니다. 개인정보 처리방침에는 캘리포니아주 샌프란시스코 주소가 있고, 제작사 홈페이지는 Y Combinator의 후원을 밝힙니다. [Y Combinator 기업 디렉터리](https://www.ycombinator.com/companies/openwork)에도 OpenWork가 2026년 봄 배치, 샌프란시스코로 올라 있습니다. PromptQuorum은 투자 조건을 읽지 않았습니다. 0.18.83 버전은 2026년 12월 23일에 공개되었고 같은 날 저장소에 커밋도 있었으므로, 개발은 계속되고 있으며 방치된 프로젝트 경고는 해당하지 않습니다.',
           'README에 따르면 OpenWork는 OpenCode를 기반으로 하며 50개 이상의 모델 제공업체와 함께 작동합니다. 직접 마련한 API 키, ChatGPT 로그인, 또는 Ollama나 OpenAI 호환 서버를 통한 로컬 모델을 쓸 수 있습니다.',
           '팀을 위해 제작사는 공유 스킬, 플러그인, MCP 서버와 함께 Codex, Claude Code, Cursor 같은 에이전트가 같은 설정을 재사용할 수 있는 MCP 엔드포인트를 설명합니다. 이는 제작사의 설명입니다. PromptQuorum은 앱을 실행하지 않았고 속도, 정확도, 리소스 사용량을 측정하지 않았습니다.',
-          '이 이름은 다른 제품과도 겹칩니다. 제작사 저장소의 풀 리퀘스트는 npm 패키지 openwork가 관련 없는 프로젝트라고 밝힙니다. Accomplish의 다른 Openwork 앱은 [UC Strategies의 2026년 1월 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)에서 다뤄진 별개의 제품이고, [Composio의 비교](https://composio.dev/content/best-claude-cowrk-alternatives)에 따르면 [OpenWorker](https://github.com/andrewyng/openworker)는 다른 팀의 별도 프로젝트입니다. [PyTorchKR의 2026년 1월 22일 글](https://discuss.pytorch.kr/t/openwork-opencode/8784)도 이 리뷰의 앱이 며칠 전에 소개한 Openwork와는 다른 프로젝트라고 분명히 적습니다.',
+          '이 이름은 다른 제품과도 겹칩니다. 제작사 저장소의 풀 리퀘스트는 npm 패키지 openwork가 관련 없는 프로젝트라고 밝힙니다. 다른 Openwork 앱은 [UC Strategies의 2026년 1월 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)에서 macOS용 컴퓨터 사용 에이전트로 소개되며 제작사는 밝혀져 있지 않은 별개의 제품이고, [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)라는 이름의 저장소도 같은 이름으로 존재합니다. [Composio의 비교](https://composio.dev/content/best-claude-cowrk-alternatives)에 따르면 [OpenWorker](https://github.com/andrewyng/openworker)는 다른 팀의 별도 프로젝트입니다. [PyTorchKR의 2026년 1월 22일 글](https://discuss.pytorch.kr/t/openwork-opencode/8784)는 이 리뷰와 같은 GitHub 저장소([different-ai/openwork](https://github.com/different-ai/openwork))를 링크하며, 다루는 프로젝트가 며칠 전에 소개한 Openwork와는 다른 프로젝트라고 분명히 적습니다.',
         ],
       },
       getIt: {
@@ -2678,7 +2678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '스킬, Claude 호환 플러그인, MCP 서버. Claude Cowork 설정을 옮기는 사용자를 위한 마이그레이션 가이드도 있습니다.',
           '내장 브라우저와 브라우저 자동화. 제작사의 비교표는 이를 포함으로 표시합니다.',
           '예약 작업. 제작사의 비교표는 현재 이를 포함으로 표시합니다.',
-          '제작사 로드맵에서 준비 완료로 표시된 것: Mac과 Windows의 컴퓨터 제어, 라이브 아티팩트(자동으로 갱신되는 대시보드), MCP Apps.',
+          '제작사 로드맵에서 "개발 중"과 "곧 공개" 구분에 들어 있지 않아 제공 중인 것으로 보이는 것: Mac과 Windows의 컴퓨터 제어, 라이브 아티팩트(자동으로 갱신되는 대시보드), MCP Apps.',
           '로드맵과 홈페이지에서 개발 중이거나 곧 공개로 표시된 것: 어느 기기에서든 작업 이어가기, 다음 메시지 제안, 브라우저 작업을 한 번 보여 주어 가르치기, 샌드박스 작업 공간, 네이티브 iPhone 앱.',
           'Workbot은 브라우저에서 쓰는 채팅으로, 활성화하면 Slack에서 @openwork로도 답할 수 있습니다. 개인용 맞춤 에이전트는 비공개 알파이고 OpenWork Web은 별도 유료 부가 기능입니다(제작사의 [Workbot 페이지](https://openworklabs.com/workbot) 기준).',
           '팀 공유: 스킬, 플러그인, MCP 서버를 하나의 링크로 묶어 팀원이 한 번의 클릭으로 가져옵니다.',
@@ -2706,7 +2706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**데스크톱 앱은 무료이고, 유료 요금제는 OpenWork Cloud 또는 직접 호스팅하는 제어 플레인으로 팀 기능을 더합니다.** 가격은 미국 달러이며 세금 별도이고, 2026년 12월 23일에 읽은 요금 페이지 기준입니다.',
           'README에 따르면 ee/ 폴더 밖의 모든 것은 데스크톱 앱을 포함해 MIT 라이선스입니다. ee/ 폴더(OpenWork Den)는 소스 공개형인 OpenWork EE 라이선스를 쓰며, 프로덕션 사용에는 구독이 필요합니다. 예외는 Enterprise 기능을 쓰지 않는 5명까지의 사용자, 30일 평가, 개발과 테스트입니다.',
-          '이 라이선스는 ee/ 소프트웨어의 복사, 게시, 배포, 재라이선스, 판매를 금지하며, 각 버전은 공개 2주년에 MIT로 전환됩니다. 이전 버전은 Functional Source License(FSL-1.1-MIT)를 그대로 따릅니다. 따라서 제어 플레인을 무료로 직접 호스팅할 수 있는 것은 이 조건 안에서만입니다.',
+          '이 라이선스는 ee/ 소프트웨어의 복사, 게시, 배포, 재라이선스, 판매를 금지하며, 각 버전은 공개 2주년에 MIT로 전환됩니다. 이전 버전은 Functional Source License(FSL-1.1-MIT)를 그대로 따릅니다. 따라서 제어 플레인을 무료로 직접 호스팅할 수 있는 것은 이 조건 안에서만입니다. 이는 제작사 문서를 요약한 것이며 법률 자문이 아닙니다. 의존하기 전에 라이선스 본문을 직접 읽으십시오.',
           'GitHub의 라이선스 감지는 이 저장소를 Other로 표시합니다. 2026년 8월의 제3자 리뷰는 일부 구성 요소가 상업용으로 재라이선스된 것을 커뮤니티 구성원이 알아챘다고 말하며, README는 이제 이 구분을 문서화하고 있습니다. 의존하는 정확한 버전의 라이선스를 확인하십시오.',
         ],
         columns: ['플랜', '가격', '포함 내용'],
@@ -2775,7 +2775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '이 OpenWork는 npm 패키지나 Openwork라는 이름의 다른 앱과 같습니까?',
-            a: '아니요. 제작사 저장소의 풀 리퀘스트는 npm 패키지 openwork가 관련 없는 프로젝트라고 밝힙니다. Accomplish의 다른 Openwork 앱(저장소 [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork), [UC Strategies의 2026년 1월 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)에서 다뤄짐)과, [Composio](https://composio.dev/content/best-claude-cowrk-alternatives)에 따르면 다른 팀의 [OpenWorker](https://github.com/andrewyng/openworker) 프로젝트는 별개의 제품입니다. [PyTorchKR의 2026년 1월 22일 글](https://discuss.pytorch.kr/t/openwork-opencode/8784)은 이 앱이 며칠 전에 소개한 Openwork와는 다른 프로젝트라고 설명합니다. 이 리뷰는 [openworklabs.com](https://openworklabs.com)의 Different AI, Inc. 데스크톱 앱을 다룹니다.',
+            a: '아니요. 제작사 저장소의 풀 리퀘스트는 npm 패키지 openwork가 관련 없는 프로젝트라고 밝힙니다. [UC Strategies의 2026년 1월 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/)에서 macOS용 컴퓨터 사용 에이전트로 소개되며 제작사는 밝혀져 있지 않은 다른 Openwork 앱은 별개의 제품입니다. [accomplish-ai/openwork](https://github.com/accomplish-ai/openwork)라는 이름의 저장소도 같은 이름으로 존재하며, [Composio](https://composio.dev/content/best-claude-cowrk-alternatives)에 따르면 다른 팀의 [OpenWorker](https://github.com/andrewyng/openworker) 프로젝트도 별개의 제품입니다. [PyTorchKR의 2026년 1월 22일 글](https://discuss.pytorch.kr/t/openwork-opencode/8784)은 이 리뷰와 같은 GitHub 저장소를 링크하며, 다루는 프로젝트가 며칠 전에 소개한 Openwork와는 다른 프로젝트라고 설명합니다. 이 리뷰는 [openworklabs.com](https://openworklabs.com)의 Different AI, Inc. 데스크톱 앱을 다룹니다.',
           },
           {
             q: 'Claude Cowork 설정을 OpenWork로 옮길 수 있습니까?',
@@ -2787,7 +2787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'OpenWork는 안전하고 믿을 만한가요?',
-            a: 'PromptQuorum은 이 앱을 테스트하지 않았으며 보증할 수 없습니다. 읽은 페이지로 알 수 있는 것은 다음과 같습니다. 코드는 GitHub에 공개되어 있고 릴리스가 잦으며, 제작사는 이름이 알려진 회사로 샌프란시스코 주소와 Y Combinator 디렉터리 항목이 있고, 개인정보 처리방침에 따르면 데스크톱 앱은 평소 사용에서 직접 시작하는 버그 보고 외에는 아무것도 전송하지 않습니다. 제작사 홈페이지는 SOC 2 Type II 감사 완료를 내세우지만 PromptQuorum은 감사 보고서를 읽지 않았습니다. 파일을 편집하는 에이전트는 여전히 데이터를 바꾸거나 지울 수 있으니 먼저 복사본으로 시작하세요.',
+            a: 'PromptQuorum은 이 앱을 테스트하지 않았으며 보증할 수 없습니다. 읽은 페이지로 알 수 있는 것은 다음과 같습니다. 코드는 GitHub에 공개되어 있고 릴리스가 잦으며, 제작사는 이름이 알려진 회사로 샌프란시스코 주소와 Y Combinator 디렉터리 항목이 있고, 개인정보 처리방침에 따르면 데스크톱 앱은 평소 사용에서 직접 시작하는 버그 보고 외에는 아무것도 전송하지 않습니다. 같은 방침은 데스크톱 앱이 쓰는 연결을 포함해 Google Workspace 연결이 OpenWork Cloud Connect를 거친다고 밝힙니다. 제작사 홈페이지는 SOC 2 Type II 감사 완료를 밝히지만 PromptQuorum은 감사 보고서를 읽지 않았습니다. 파일을 편집하는 에이전트는 여전히 데이터를 바꾸거나 지울 수 있으니 먼저 복사본으로 시작하세요.',
           },
           {
             q: 'OpenWork는 OpenAI가 만든 것인가요?',
@@ -2825,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[데스크톱 페이지](https://openworklabs.com/desktop) — 계정 없는 로컬 파일 작업, 자동화 로그인, 설치 방법.',
           '[다운로드 페이지](https://openworklabs.com/download) — 운영체제별 다운로드.',
           '[요금 페이지](https://openworklabs.com/pricing) — 요금제, 가격, 부가 기능, 라이선스 안내.',
-          '[로드맵](https://openworklabs.com/roadmap) — 기능 상태: 준비 완료, 개발 중, 곧 공개.',
+          '[로드맵](https://openworklabs.com/roadmap) — 기능 구분: 개발 중, 곧 공개(나머지 항목은 구분 표시 없음).',
           '[Workbot 페이지](https://openworklabs.com/workbot) — 브라우저 채팅, Slack, 비공개 알파 에이전트.',
           '[개인정보 처리방침](https://openworklabs.com/privacy) — 회사 주소, 데스크톱 앱의 데이터 처리, 하위 처리자, 준거법.',
           '[이용약관](https://openworklabs.com/terms) — 텔레메트리 관련 설명, 제공 금지 데이터, 준거법.',
@@ -2838,9 +2838,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[andrew.ooo 리뷰](https://andrew.ooo/posts/openwork-open-source-claude-cowork-alternative-review/) — 라이선스와 호스팅 기능 계층에 대한 제3자 의견, 2026년 8월.',
           '[풀 리퀘스트 5385](https://github.com/different-ai/openwork/pull/5385) — npm 패키지 openwork가 다른 프로젝트라는 안내.',
           '[GIGAZINE 실사용 기사](https://gigazine.net/gsc_news/en/20260404-openwork) — 이전 버전에 대한 제3자의 Windows 테스트, 2026년 4월 4일.',
-          '[PyTorchKR 글](https://discuss.pytorch.kr/t/openwork-opencode/8784) — 이 앱을 다른 Openwork와 구분하는 한국 커뮤니티 글, 2026년 1월 22일.',
+          '[PyTorchKR 글](https://discuss.pytorch.kr/t/openwork-opencode/8784) — 같은 GitHub 저장소를 링크하며 자신의 프로젝트를 다른 Openwork와 구분하는 한국 커뮤니티 글, 2026년 1월 22일.',
           '[Composio 비교](https://composio.dev/content/best-claude-cowrk-alternatives) — OpenWorker가 별도 제품이라고 설명.',
-          '[UC Strategies 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 같은 Openwork라는 이름의 다른 앱을 2026년 1월에 시험한 기사.',
+          '[UC Strategies 실사용 기사](https://ucstrategies.com/news/is-this-free-open-source-ai-agent-really-a-claude-cowork-killer-i-tested-openwork/) — 다른 macOS 앱을 소개한 2026년 1월 15일 기사, 제작사는 밝혀져 있지 않음.',
           '[OpenWorker 저장소](https://github.com/andrewyng/openworker)와 [accomplish-ai/openwork 저장소](https://github.com/accomplish-ai/openwork) — 이름이 비슷한 다른 프로젝트.',
         ],
       },

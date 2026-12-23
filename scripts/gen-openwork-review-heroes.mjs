@@ -23,7 +23,7 @@ const L = {
   de: { hl: ['Kostenloser Desktop-KI-Agent für Ihre Dateien', 'Eigene Schlüssel oder Ollama lokal', 'Desktop-App MIT, Team-Funktionen separat'], price: 'Preis', priceV: 'Freemium', lic: 'Lizenz', licV: 'MIT (Desktop-App)', plat: 'Plattformen', platV: 'macOS, Windows, Linux', footer: 'PromptQuorum-Leitfaden' },
   fr: { hl: ['Agent IA de bureau gratuit pour vos fichiers', 'Vos clés ou modèles locaux via Ollama', 'Appli MIT, fonctions équipe à part'], price: 'Prix', priceV: 'Freemium', lic: 'Licence', licV: 'MIT (appli de bureau)', plat: 'Plateformes', platV: 'macOS, Windows, Linux', footer: 'Guide PromptQuorum' },
   es: { hl: ['Agente de IA de escritorio gratis', 'Tus claves o modelos locales con Ollama', 'App MIT, funciones de equipo aparte'], price: 'Precio', priceV: 'Freemium', lic: 'Licencia', licV: 'MIT (app de escritorio)', plat: 'Plataformas', platV: 'macOS, Windows, Linux', footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['手元のファイルで動く無料AIエージェント', '自分のキーかOllamaのローカルモデル', 'アプリはMIT、チーム機能は別'], price: '価格', priceV: 'フリーミアム', lic: 'ライセンス', licV: 'MIT（デスクトップ版）', plat: '対応プラットフォーム', platV: 'macOS、Windows、Linux', footer: 'PromptQuorumガイド' },
+  ja: { title: 'OpenWorkレビュー：手元のファイルで動くオープンソースのAIエージェント', hl: ['手元のファイルで動く無料AIエージェント', '自分のキーかOllamaのローカルモデル', 'アプリはMIT、チーム機能は別'], price: '価格', priceV: 'フリーミアム', lic: 'ライセンス', licV: 'MIT（デスクトップ版）', plat: '対応プラットフォーム', platV: 'macOS、Windows、Linux', footer: 'PromptQuorumガイド' },
   zh: { hl: ['处理本地文件的免费 AI 智能体', '自带密钥或 Ollama 本地模型', '桌面应用 MIT，团队功能另计'], price: '价格', priceV: '免费增值', lic: '许可证', licV: 'MIT（桌面应用）', plat: '支持平台', platV: 'macOS、Windows、Linux', footer: 'PromptQuorum 指南' },
   pt: { hl: ['Agente de IA de desktop gratuito', 'Suas chaves ou modelos locais via Ollama', 'App MIT, recursos de equipe à parte'], price: 'Preço', priceV: 'Freemium', lic: 'Licença', licV: 'MIT (app de desktop)', plat: 'Plataformas', platV: 'macOS, Windows, Linux', footer: 'Guia PromptQuorum' },
   ar: { hl: ['وكيل ذكاء اصطناعي مجاني لملفاتك', 'مفاتيحك أو نماذج محلية عبر Ollama', 'التطبيق MIT وميزات الفرق منفصلة'], price: 'السعر', priceV: 'مجاني + خطط مدفوعة', lic: 'الترخيص', licV: 'MIT (التطبيق المكتبي)', plat: 'المنصات', platV: 'macOS وWindows وLinux', footer: 'دليل PromptQuorum' },
@@ -38,7 +38,7 @@ for (const lang of Object.keys(L)) {
   const t = L[lang]
   const spec = {
     lang,
-    title: stripMd(article[lang].title),
+    title: t.title || stripMd(article[lang].title),
     highlights: t.hl,
     facts: [
       { label: t.price, value: t.priceV },
