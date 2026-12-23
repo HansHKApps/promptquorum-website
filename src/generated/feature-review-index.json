@@ -2654,6 +2654,21 @@
     "urlSlug": "snapotter-review",
     "url": "/power-local-llm/snapotter-review"
   },
+  "wake": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wake-review",
+    "url": "/power-local-llm/wake-review"
+  },
+  "holaos": {
+    "cluster": "power-local-llm",
+    "urlSlug": "holaos-review",
+    "url": "/power-local-llm/holaos-review"
+  },
+  "terax": {
+    "cluster": "power-local-llm",
+    "urlSlug": "terax-review",
+    "url": "/power-local-llm/terax-review"
+  },
   "wren-ai": {
     "cluster": "power-local-llm",
     "urlSlug": "wren-ai-review",
