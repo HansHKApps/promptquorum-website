@@ -1,18 +1,19 @@
 // Local AI App Directory — Newelle (layer: free, open-source GPL-3.0 AI assistant for the Linux desktop, distributed as a Flatpak; works with cloud providers or local models run with Llama.cpp or Ollama)
 // Added 2026-11-18 at the owner's request (ranked list). No maker outreach — independent PromptQuorum entry; no founder-review badge. NOT hands-on tested.
-// Sources read 2026-11-18: newelle.qsk.me (home page, releases, macOS releases, builds, docs index; no privacy or terms page — /privacy, /terms and /about return 404),
-// GitHub repository qwersyk/Newelle (API metadata, README, releases 1.4.5–1.6.1 with empty asset lists, commits, Flatpak manifest), Flathub appstream and summary API for io.github.qwersyk.Newelle.
+// Sources read 2026-11-18 and re-read 2026-12-23: newelle.qsk.me (home page, releases, macOS releases, builds, docs index, LLM guide, MCP guide; no privacy or terms page — /privacy, /privacy-policy, /terms, /about, /imprint and /contact return 404 on 2026-12-23),
+// GitHub repository qwersyk/Newelle (API metadata, README, releases 1.4.5–1.6.2 with empty asset lists, commits, Flatpak manifest), Flathub appstream and summary API for io.github.qwersyk.Newelle.
 // Notes:
 // - Stars: GitHub API 1503 on 2026-11-18 (owner's list said 1,501).
 // - License: GitHub API GPL-3.0; Flathub appstream GPL-3.0-or-later.
-// - Version: Flathub and GitHub release 1.6.1 (published 2026-11-02). The website's macOS page lists a separate Beta build 1.3.7 (2026-04-21, Newelle.app.zip) — signing/notarization and feature gap unverified.
+// - Version: Flathub and GitHub release 1.6.2 (published 2026-11-27; 1.6.1 was the version at the 2026-11-18 review). The website's macOS page lists a separate Beta build 1.3.7 (2026-04-21, Newelle.app.zip) — signing/notarization and feature gap unverified.
 // - Install: the README and the website name Flathub as the recommended route (flatpak install flathub io.github.qwersyk.Newelle); GitHub releases ship no files. Flathub summary: x86_64 + aarch64, GNOME Platform 50.
 // - Permissions: Flathub summary lists network, ipc, fallback-x11/pulseaudio/wayland, dri and no filesystem or session-bus access; the manifest in the GitHub repository lists --filesystem=home and
 //   --talk-name=org.freedesktop.Flatpak. The README says the Flathub build is restricted to its own folder and warns that widening access reduces security. Reported as an observation, not reconciled.
 // - HQ country: NOT SET. No company, imprint, privacy policy or terms page was found. The repository owner's GitHub profile (qwersyk) names Austria, but the contributor with by far the most commits is a different
 //   person and the profile is a personal one, so the country of the project is not clear. Owner decision pending (Austria or no flag).
 // - Categories: general-chat-clients first (desktop chat), then personal-assistants, document-pdf-chat (README: chat with your own documents) and voice-assistants (voice input/output, call mode).
-// Last upstream update: 2026-11-06 (last commit on master; latest release 1.6.1 on 2026-11-02) → NOT stale (3-month rule).
+// - 2026-12-23: LLM guide says the default is a limited demo API meant for trying Newelle (docs recommend Ollama Cloud, Groq, Google Gemini, OpenAI-compatible services); MCP guide says stdio servers run on the host via flatpak-spawn and that the shipped Flatpak manifest permits the host connection (local overrides can disable it), while the Flathub metadata lists no host access. Press read: Linux Magazine (v1.0, 2025-08-04), OMG! Ubuntu (v1.0, 2025-08), Make Tech Easier (undated).
+// Last upstream update: 2026-12-18 (last commit on master; latest release 1.6.2 on 2026-11-27) → NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -28,7 +29,7 @@ export const app: ToolRecord = {
   license: 'GPL-3.0', // GitHub API + Flathub appstream
   price: 'free', // README/website: free, open source
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // no app-level floor published; depends on the local model
-  stars: 1503,
+  stars: 1518,
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['chat', 'docs', 'audio', 'agent', 'image'],
@@ -39,7 +40,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['linux'],
-  installEvidence: 'On 2026-11-18 the website and README name Flathub as the recommended route; the Flathub listing (io.github.qwersyk.Newelle, version 1.6.1, x86_64 and aarch64) installs from a software centre or with flatpak install flathub io.github.qwersyk.Newelle. GitHub releases ship no files. The macOS page offers only a Beta zip (1.3.7), so the tier is set for Linux only.',
+  installEvidence: 'On 2026-12-23 the website and README name Flathub as the recommended route; the Flathub listing (io.github.qwersyk.Newelle, version 1.6.2, x86_64 and aarch64) installs from a software centre or with flatpak install flathub io.github.qwersyk.Newelle. GitHub releases ship no files. The macOS page offers only a Beta zip (1.3.7), so the tier is set for Linux only.',
   tagline: {
     en: 'Free, open-source Linux AI assistant that works with cloud providers (billed separately) or local models and adds voice, document chat, MCP tools and long-term memory, installed from Flathub',
     de: 'Kostenloser, quelloffener KI-Assistent für Linux, der mit Cloud-Anbietern (separat abgerechnet) oder lokalen Modellen arbeitet und Sprache, Dokumenten-Chat, MCP-Werkzeuge und Langzeitgedächtnis ergänzt, Installation über Flathub',
@@ -59,11 +60,11 @@ export const app: ToolRecord = {
   compare: { builtInEngine: true, ollama: true, mcp: true, fileChat: true, voice: true, localLlm: true, memory: true, toolUse: true, desktopApp: true },
   reviewSlug: 'newelle-review',
   pqReview: {
-    date: '2026-11-18',
-    version: '1.6.1',
-    versionSourceUrl: 'https://github.com/qwersyk/Newelle/releases/tag/1.6.1',
+    date: '2026-12-23',
+    version: '1.6.2',
+    versionSourceUrl: 'https://github.com/qwersyk/Newelle/releases/tag/1.6.2',
   },
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-06', // last commit on master 2026-11-06T19:40Z (GitHub API 2026-11-18); latest release 1.6.1 published 2026-11-02
-  lastUpstreamUpdateSource: 'https://github.com/qwersyk/Newelle (last commit 2026-11-06; latest release 1.6.1, 2026-11-02)',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-18', // last commit on master 2026-12-18 (GitHub API 2026-12-23); latest release 1.6.2 published 2026-11-27
+  lastUpstreamUpdateSource: 'https://github.com/qwersyk/Newelle (last commit 2026-12-18; latest release 1.6.2, 2026-11-27)',
 }

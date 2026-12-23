@@ -1,0 +1,491 @@
+
+## 2026-12-23 (vs 5928df2b7e4058bfdf5ac91f19e142328118684e)
+- Newelle 1.6.2 is a free, GPL-3.0 chat assistant for the Linux desktop that connects to cloud AI providers (which bill separately) or runs local models through Llama.cpp or Ollama. According to its README it adds voice input and output, chat with your own documents, MCP tools, long-term memory, web s
+- **Newelle is a free, open-source (GPL-3.0) AI assistant for the Linux desktop that installs from Flathub and works with cloud providers (billed separately) or local models via Llama.cpp or Ollama.** PromptQuorum has not tested it and found no privacy policy, company or imprint on 23 December 2026.
+- Repository created in June 2023; version 1.6.2 was released on 27 November 2026 and the last commit was on 18 December 2026.
+- What PromptQuorum Could Not Confirm
+- By default Newelle uses a limited demo API meant for trying it out; its documentation recommends connecting your own provider, such as Ollama Cloud, Groq, Google Gemini or an OpenAI-compatible service.
+- Local models run through Llama.cpp (CPU by default, GPU through an in-app install button) or Ollama; no minimum memory is published, but the model downloader estimates whether a model fits, according to the 1.6.0 release notes.
+- Version 1.6.0 added workspaces, subagents, a new long-term memory, usage tracking and an MCP server of Newelle\'s own tools for third parties; 1.6.2 added the option to steer or queue messages and a dependency manager.
+- It is developed in the open at [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) and listed on [Flathub](https://flathub.org/apps/io.github.qwersyk.Newelle) as "AI chatbot" under the developer name Qwersyk; the repository was created in June 2023. The latest release, 1.6.2, appeared o
+- Three press articles give outside views. Two are about version 1.0 and date from August 2025. Jack Wallen wrote in [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) that when sudo was required he "had trouble with the command execution". [OMG! Ubuntu](http
+- nix-shell -p newelle (per README)
+- On 23 December 2026 PromptQuorum found no privacy-policy page on the website or in the repository. It requested [newelle.qsk.me/privacy](https://newelle.qsk.me/privacy), [newelle.qsk.me/privacy-policy](https://newelle.qsk.me/privacy-policy), [newelle.qsk.me/terms](https://newelle.qsk.me/terms), [new
+- The list comes from the README, the documentation and the Flathub listing. No minimum memory or GPU is published for local models; the documentation says they run best on powerful hardware with a dedicated GPU and are not recommended on laptops without one, and the 1.6.0 release notes say the model 
+- CPU by default; GPU via in-app install
+- The size figures come from the Flathub summary read on 23 December 2026 and change with each release. Local models are downloaded on top of that.
+- Providers: the documentation recommends Ollama Cloud, Groq, Google Gemini and any OpenAI-compatible service such as OpenRouter or llama.cpp, and says extensions can add more.
+- Tools: MCP servers added by pasting their JSON or in Settings, over HTTP streaming or stdio (the MCP guide says stdio commands run on the host through flatpak-spawn in the Flatpak), skills from Claude and Codex, extensions, and an MCP server of Newelle\'s own tools for third parties.
+- By default Newelle uses what its [documentation](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) calls a demo API, described as limited and meant only to let new users try Newelle before configuring a provider; the documentation does not say who runs it or how prompts sent to it are ha
+- On 23 December 2026 PromptQuorum found no privacy-policy page on the website or in the repository. The manifest in the GitHub repository lists home-folder and Flatpak-host access while the Flathub metadata shows none, and the [MCP guide](https://newelle.qsk.me/docs/MCP-User-Guide) says the shipped F
+- What PromptQuorum Could Not Confirm
+- **Newelle is a poor fit in some situations, and several details remain unconfirmed.**
+- Not a fit: Windows users and anyone who needs a polished Mac or mobile app. The website offers Flathub and a macOS page labelled Beta; PromptQuorum found no Windows or mobile build on 23 December 2026.
+- Not confirmed: speed, memory use, answer quality, voice accuracy, image quality and document-search quality. PromptQuorum has not run the app.
+- Not confirmed: which AI providers and local models work today. The documentation names recommended providers, but PromptQuorum tested none of them and read only the guides on LLM providers, MCP and desktop automation.
+- Not confirmed: whether the macOS beta is signed or notarized, and how it differs from the Linux build; the macOS page still showed version 1.3.7 on 23 December 2026.
+- Not confirmed: what the Flathub build and the repository manifest each grant, and how conversation data is handled when a cloud provider or the demo API is used.
+- Not confirmed: who runs the project, which country it is based in and how many people use it. PromptQuorum found no company, imprint or privacy policy, and read only three press articles, two of them from August 2025 and about version 1.0.
+- Not confirmed: that features listed on the website, such as Whisper dictation, Kokoro speech and hybrid document search, work as described.
+- The website menu offers no Windows build. Its macOS page lists Newelle.app.zip, labelled Beta, version 1.3.7 from 21 April 2026, while the Linux version is 1.6.2. PromptQuorum did not test either.
+- Yes, per the README it can execute commands the AI suggests. The README says the Flathub version is limited to its own data folder unless you grant home-folder or Flatpak-host access, which it says lowers security. The MCP guide adds that stdio MCP servers run on the host through flatpak-spawn. The 
+- GitHub lists releases 1.4.5 on 19 June, 1.5.0 on 19 August, 1.6.0 on 15 October, 1.6.1 on 2 November and 1.6.2 on 27 November 2026, and the last commit was on 18 December 2026. Flathub installs update through the software centre.
+- According to the README and the website, yes: Newelle is open source under GPL-3.0 and free to use. Cloud AI providers that you connect bill separately under their own terms, and local models are downloaded on top of the app. The built-in demo API is limited; the documentation says it exists so new 
+- Yes, per the README: it can download local models and run them with Llama.cpp or Ollama. According to the documentation, Llama.cpp runs on the CPU by default, GPU support is added through an in-app install button, and you can use your own .gguf files or an Ollama instance you run yourself. No minimu
+- It depends on the model you choose. A cloud provider receives your prompts on its servers, while a local model runs on your own computer. By default the documentation says Newelle uses a limited demo API and does not say how it handles prompts. The README says the maintainers cannot guarantee the pr
+- Flathub lists the developer as Qwersyk, and the GitHub repository was created in June 2023. The latest release, 1.6.2, appeared on 27 November 2026 and the last commit on the master branch was on 18 December 2026. PromptQuorum found no company, imprint or privacy policy, so it cannot say which count
+- Does Newelle work on Ubuntu, Linux Mint or Zorin OS?
+- Flathub lists Newelle as a GNOME Platform 50 Flatpak for x86_64 and aarch64, and an August 2025 [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) article presented it for the Ubuntu desktop. PromptQuorum did not install it on Ubuntu, Linux Mint, Zorin OS or KDE
+- The Flathub summary read on 23 December 2026 lists about 336 MB to download and 935 MB installed for version 1.6.2; the GNOME runtime it needs is about 1.1 GB installed if it is not already present. Local models add their own downloads. Sizes change with each release, and PromptQuorum did not measur
+- Which interface languages does Newelle offer?
+- The repository\'s [po/LINGUAS file](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) lists 27 language codes, including ar, de, es, fr, ja, ko, pt, pt_BR, zh_CN and zh_TW besides English. The README warns that translations do not work in GitHub Actions development builds. PromptQuorum did 
+- On paper it covers a lot, and development is active: version 1.6.2 on 27 November 2026 and a commit on 18 December 2026. The Flathub listing shows a sandboxed build without home-folder access, while the GitHub manifest lists host access; PromptQuorum did not check what each build grants.
+- The trade-offs are real: PromptQuorum found no privacy policy, company or imprint on 23 December 2026, the default demo API is limited, the macOS build is a beta, and PromptQuorum has not tested anything. The two dated press articles read are from 2025 and about version 1.0. Start with a small local
+- [Newelle website](https://newelle.qsk.me) — features, install routes and macOS page, read on 23 December 2026.
+- [Release notes](https://newelle.qsk.me/releases) — notes for versions 1.6.2, 1.6.1 and 1.6.0, read on 23 December 2026.
+- [macOS releases](https://newelle.qsk.me/macos/releases) — the Beta build 1.3.7, read on 23 December 2026.
+- [Flathub listing](https://flathub.org/apps/io.github.qwersyk.Newelle) — package, licence, versions, sizes and sandbox permissions, read on 23 December 2026.
+- [GitHub repository](https://github.com/qwersyk/Newelle) — licence, creation date and last commit, read on 23 December 2026.
+- [README](https://github.com/qwersyk/Newelle#readme) — features, install and permission notes, read on 23 December 2026.
+- [GitHub releases](https://github.com/qwersyk/Newelle/releases) — release dates, read on 23 December 2026.
+- [Documentation](https://newelle.qsk.me/docs) — extension, tool and MCP guides, read on 23 December 2026.
+- [LLM guide](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) — demo API, recommended providers and local models, read on 23 December 2026.
+- [MCP user guide](https://newelle.qsk.me/docs/MCP-User-Guide) — HTTP and stdio servers and Flatpak host access, read on 23 December 2026.
+- [Translation list](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 language codes, read on 23 December 2026.
+- [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — press article by Jack Wallen on version 1.0, August 2025, read on 23 December 2026.
+- [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — press article on version 1.0, August 2025, read on 23 December 2026.
+- [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — press overview, undated, read on 23 December 2026.
+- Newelle 1.6.2 ist ein kostenloser, GPL-3.0-lizenzierter Chat-Assistent für den Linux-Desktop, der sich mit Cloud-KI-Anbietern (die separat abrechnen) verbindet oder lokale Modelle über Llama.cpp oder Ollama ausführt. Laut README bietet er Spracheingabe und -ausgabe, Chat mit eigenen Dokumenten, MCP-
+- **Newelle ist ein kostenloser, quelloffener (GPL-3.0) KI-Assistent für den Linux-Desktop, der über Flathub installiert wird und mit Cloud-Anbietern (separat abgerechnet) oder lokalen Modellen über Llama.cpp oder Ollama arbeitet.** PromptQuorum hat ihn nicht getestet und fand am 23. Dezember 2026 wed
+- Repository im Juni 2023 angelegt; Version 1.6.2 erschien am 27. November 2026, der letzte Commit stammt vom 18. Dezember 2026.
+- Was PromptQuorum nicht bestätigen konnte
+- Standardmäßig nutzt Newelle eine begrenzte Demo-API zum Ausprobieren; die Dokumentation empfiehlt, einen eigenen Anbieter anzubinden, etwa Ollama Cloud, Groq, Google Gemini oder einen OpenAI-kompatiblen Dienst.
+- Lokale Modelle laufen über Llama.cpp (standardmäßig auf der CPU, GPU per Installationsschaltfläche in der App) oder Ollama; ein Mindestspeicher wird nicht veröffentlicht, aber der Modell-Downloader schätzt laut den Hinweisen zu 1.6.0, ob ein Modell passt.
+- Version 1.6.0 brachte Workspaces, Subagenten, ein neues Langzeitgedächtnis, Nutzungsstatistiken und einen MCP-Server mit Newelles eigenen Werkzeugen für Drittanwendungen; 1.6.2 ergänzte die Möglichkeit, Nachrichten zu steuern oder in eine Warteschlange zu stellen, sowie einen Abhängigkeitsmanager.
+- Er wird offen unter [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) entwickelt und bei [Flathub](https://flathub.org/de/apps/io.github.qwersyk.Newelle) als „AI chatbot“ unter dem Entwicklernamen Qwersyk geführt; das Repository wurde im Juni 2023 angelegt. Die neueste Version 1.6.2 e
+- Drei Presseartikel geben Außenansichten. Zwei beziehen sich auf Version 1.0 und stammen vom August 2025. Jack Wallen berichtete im [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) von Problemen bei der Befehlsausführung, wenn sudo nötig war („had trouble 
+- [Flathub](https://flathub.org/de/apps/io.github.qwersyk.Newelle)
+- nix-shell -p newelle (laut README)
+- Am 23. Dezember 2026 fand PromptQuorum weder auf der Website noch im Repository eine Seite mit einer Datenschutzerklärung. Es hat [newelle.qsk.me/privacy](https://newelle.qsk.me/privacy), [newelle.qsk.me/privacy-policy](https://newelle.qsk.me/privacy-policy), [newelle.qsk.me/terms](https://newelle.q
+- Die Liste stammt aus dem README, der Dokumentation und dem Flathub-Eintrag. Für lokale Modelle werden weder Mindestspeicher noch GPU veröffentlicht; laut Dokumentation laufen sie am besten auf leistungsstarker Hardware mit dedizierter GPU und werden für Laptops ohne GPU nicht empfohlen, und laut den
+- Standard: CPU; GPU per Installation in der App
+- Die Größenangaben stammen aus der Flathub-Übersicht, gelesen am 23. Dezember 2026, und ändern sich mit jeder Version. Lokale Modelle kommen als Download hinzu.
+- Anbieter: Die Dokumentation empfiehlt Ollama Cloud, Groq, Google Gemini und jeden OpenAI-kompatiblen Dienst wie OpenRouter oder llama.cpp und nennt Erweiterungen als Weg zu weiteren Anbietern.
+- Werkzeuge: MCP-Server, die sich per eingefügtem JSON oder in den Einstellungen hinzufügen lassen, per HTTP-Streaming oder stdio (laut MCP-Anleitung laufen stdio-Befehle im Flatpak über flatpak-spawn auf dem Host), Skills von Claude und Codex, Erweiterungen und ein MCP-Server mit Newelles eigenen Wer
+- Standardmäßig nutzt Newelle eine in der [Dokumentation](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) „Demo-API“ genannte Schnittstelle, die dort als begrenzt und nur zum Ausprobieren vor der Einrichtung eines Anbieters beschrieben wird; die Dokumentation sagt nicht, wer sie betreibt
+- Am 23. Dezember 2026 fand PromptQuorum weder auf der Website noch im Repository eine Seite mit einer Datenschutzerklärung. Das Manifest im GitHub-Repository nennt Zugriff auf den Home-Ordner und den Flatpak-Host, die Flathub-Metadaten zeigen keinen; laut [MCP-Anleitung](https://newelle.qsk.me/docs/M
+- Was PromptQuorum nicht bestätigen konnte
+- **Newelle passt in manchen Situationen schlecht, und mehrere Details sind nicht bestätigt.**
+- Nicht geeignet: Windows-Nutzer und alle, die eine ausgereifte Mac- oder Mobil-App brauchen. Die Website bietet Flathub und eine macOS-Seite mit Beta-Kennzeichnung; PromptQuorum fand am 23. Dezember 2026 kein Windows- und kein Mobil-Build.
+- Nicht bestätigt: Geschwindigkeit, Speicherverbrauch, Antwortqualität, Spracherkennung, Bildqualität und Qualität der Dokumentensuche. PromptQuorum hat die App nicht ausgeführt.
+- Nicht bestätigt: welche KI-Anbieter und lokalen Modelle heute funktionieren. Die Dokumentation nennt empfohlene Anbieter, doch PromptQuorum hat keinen davon getestet und nur die Anleitungen zu LLM-Anbietern, MCP und Desktop-Automatisierung gelesen.
+- Nicht bestätigt: ob das macOS-Beta signiert oder notarisiert ist und wie es sich vom Linux-Build unterscheidet; die macOS-Seite zeigte am 23. Dezember 2026 weiterhin Version 1.3.7.
+- Nicht bestätigt: was das Flathub-Build und das Manifest im Repository jeweils gewähren und wie Gesprächsdaten bei einem Cloud-Anbieter oder bei der Demo-API behandelt werden.
+- Nicht bestätigt: wer das Projekt betreibt, in welchem Land es ansässig ist und wie viele Menschen es nutzen. PromptQuorum fand kein Unternehmen, kein Impressum und keine Datenschutzerklärung und las nur drei Presseartikel, zwei davon vom August 2025 zu Version 1.0.
+- Nicht bestätigt: dass die auf der Website genannten Funktionen wie Whisper-Diktat, Kokoro-Sprache und hybride Dokumentensuche wie beschrieben funktionieren.
+- Das Website-Menü bietet kein Windows-Build. Die macOS-Seite führt Newelle.app.zip auf, als Beta gekennzeichnet, Version 1.3.7 vom 21. April 2026, während die Linux-Version 1.6.2 ist. PromptQuorum hat keines von beiden getestet.
+- Ja, laut README kann es Befehle ausführen, die die KI vorschlägt. Laut README ist die Flathub-Version auf ihren eigenen Datenordner beschränkt, solange Sie keinen Zugriff auf Home-Ordner oder Flatpak-Host erlauben; das senke die Sicherheit. Laut MCP-Anleitung laufen stdio-MCP-Server über flatpak-spa
+- GitHub listet die Releases 1.4.5 am 19. Juni, 1.5.0 am 19. August, 1.6.0 am 15. Oktober, 1.6.1 am 2. November und 1.6.2 am 27. November 2026; der letzte Commit stammt vom 18. Dezember 2026. Flathub-Installationen werden über das Software-Center aktualisiert.
+- Laut README und Website ja: Newelle ist quelloffen unter GPL-3.0 und kostenlos nutzbar. Cloud-KI-Anbieter, die Sie anbinden, rechnen separat nach ihren eigenen Bedingungen ab, und lokale Modelle werden zusätzlich zur App heruntergeladen. Die eingebaute Demo-API ist begrenzt; laut Dokumentation dient
+- Ja, laut README: Es kann lokale Modelle herunterladen und mit Llama.cpp oder Ollama ausführen. Laut Dokumentation läuft Llama.cpp standardmäßig auf der CPU, GPU-Unterstützung lässt sich über eine Installationsschaltfläche in der App ergänzen, und Sie können eigene .gguf-Dateien oder eine selbst betr
+- Das hängt vom gewählten Modell ab. Ein Cloud-Anbieter erhält Ihre Prompts auf seinen Servern, ein lokales Modell läuft auf Ihrem eigenen Rechner. Laut Dokumentation nutzt Newelle standardmäßig eine begrenzte Demo-API und sagt nicht, wie diese Prompts behandelt. Laut README können die Maintainer die 
+- Flathub nennt als Entwickler Qwersyk, das GitHub-Repository entstand im Juni 2023. Das neueste Release 1.6.2 erschien am 27. November 2026, der letzte Commit im Master-Branch stammt vom 18. Dezember 2026. PromptQuorum fand weder Firma noch Impressum noch Datenschutzerklärung und kann daher nicht sag
+- Läuft Newelle unter Ubuntu, Linux Mint oder Zorin OS?
+- Flathub führt Newelle als Flatpak auf GNOME Platform 50 für x86_64 und aarch64, und ein Artikel von [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) vom August 2025 stellte es für den Ubuntu-Desktop vor. PromptQuorum hat es weder unter Ubuntu noch unter Linux 
+- Die Flathub-Übersicht, gelesen am 23. Dezember 2026, nennt für Version 1.6.2 etwa 336 MB Download und 935 MB installiert; die benötigte GNOME-Laufzeit belegt installiert etwa 1,1 GB, falls sie noch nicht vorhanden ist. Lokale Modelle kommen als eigene Downloads hinzu. Die Größen ändern sich mit jede
+- Welche Oberflächensprachen bietet Newelle?
+- Die Datei [po/LINGUAS](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) im Repository listet 27 Sprachcodes, darunter neben Englisch ar, de, es, fr, ja, ko, pt, pt_BR, zh_CN und zh_TW. Laut README funktionieren Übersetzungen in Entwicklungs-Builds aus GitHub Actions nicht. PromptQuorum hat
+- Auf dem Papier deckt es viel ab, und die Entwicklung ist aktiv: Version 1.6.2 am 27. November 2026 und ein Commit am 18. Dezember 2026. Der Flathub-Eintrag zeigt ein Build in der Sandbox ohne Zugriff auf den Home-Ordner, während das GitHub-Manifest Host-Zugriff nennt; PromptQuorum hat nicht geprüft,
+- Die Nachteile sind real: PromptQuorum fand am 23. Dezember 2026 weder Datenschutzerklärung noch Unternehmen noch Impressum, die Standard-Demo-API ist begrenzt, das macOS-Build ist eine Beta, und PromptQuorum hat nichts getestet. Die beiden datierten Presseartikel stammen aus 2025 und betreffen Versi
+- [Newelle-Website](https://newelle.qsk.me) — Funktionen, Installationswege und macOS-Seite, gelesen am 23. Dezember 2026.
+- [Release-Hinweise](https://newelle.qsk.me/releases) — Hinweise zu den Versionen 1.6.2, 1.6.1 und 1.6.0, gelesen am 23. Dezember 2026.
+- [macOS-Releases](https://newelle.qsk.me/macos/releases) — das Beta-Build 1.3.7, gelesen am 23. Dezember 2026.
+- [Flathub-Eintrag](https://flathub.org/de/apps/io.github.qwersyk.Newelle) — Paket, Lizenz, Versionen, Größen und Sandbox-Berechtigungen, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/qwersyk/Newelle) — Lizenz, Erstellungsdatum und letzter Commit, gelesen am 23. Dezember 2026.
+- [README](https://github.com/qwersyk/Newelle#readme) — Funktionen, Installation und Hinweise zu Berechtigungen, gelesen am 23. Dezember 2026.
+- [GitHub-Releases](https://github.com/qwersyk/Newelle/releases) — Release-Daten, gelesen am 23. Dezember 2026.
+- [Dokumentation](https://newelle.qsk.me/docs) — Anleitungen zu Erweiterungen, Werkzeugen und MCP, gelesen am 23. Dezember 2026.
+- [LLM-Anleitung](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) — Demo-API, empfohlene Anbieter und lokale Modelle, gelesen am 23. Dezember 2026.
+- [MCP-Anleitung](https://newelle.qsk.me/docs/MCP-User-Guide) — HTTP- und stdio-Server und Flatpak-Host-Zugriff, gelesen am 23. Dezember 2026.
+- [Übersetzungsliste](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 Sprachcodes, gelesen am 23. Dezember 2026.
+- [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — Presseartikel von Jack Wallen zu Version 1.0, August 2025, gelesen am 23. Dezember 2026.
+- [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — Presseartikel zu Version 1.0, August 2025, gelesen am 23. Dezember 2026.
+- [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — Presseüberblick ohne Datum, gelesen am 23. Dezember 2026.
+- Newelle 1.6.2 est un assistant de discussion gratuit, sous licence GPL-3.0, pour le bureau Linux ; il se connecte à des fournisseurs d\'IA dans le cloud (facturés séparément) ou exécute des modèles locaux via Llama.cpp ou Ollama. Selon son README, il ajoute la saisie et la sortie vocales, la discuss
+- **Newelle est un assistant IA gratuit et open source (GPL-3.0) pour le bureau Linux, installé depuis Flathub, qui fonctionne avec des fournisseurs cloud (facturés séparément) ou des modèles locaux via Llama.cpp ou Ollama.** PromptQuorum ne l\'a pas testé et n\'a trouvé, le 23 décembre 2026, ni polit
+- Dépôt créé en juin 2023 ; la version 1.6.2 est sortie le 27 novembre 2026 et le dernier commit date du 18 décembre 2026.
+- Ce que PromptQuorum n\'a pas pu confirmer
+- Par défaut, Newelle utilise une API de démonstration limitée, destinée à l\'essai ; sa documentation recommande de connecter votre propre fournisseur, comme Ollama Cloud, Groq, Google Gemini ou un service compatible OpenAI.
+- Les modèles locaux s\'exécutent via Llama.cpp (sur le CPU par défaut, GPU par un bouton d\'installation dans l\'application) ou Ollama ; aucune mémoire minimale n\'est publiée, mais le téléchargeur de modèles estime si un modèle convient, selon les notes de la version 1.6.0.
+- La version 1.6.0 a ajouté des espaces de travail, des sous-agents, une nouvelle mémoire à long terme, un suivi d\'utilisation et un serveur MCP regroupant les outils de Newelle pour des tiers ; la 1.6.2 ajoute la possibilité de diriger ou de mettre en file d\'attente les messages, ainsi qu\'un gesti
+- Il est développé ouvertement sur [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) et référencé sur [Flathub](https://flathub.org/fr/apps/io.github.qwersyk.Newelle) comme « AI chatbot » sous le nom de développeur Qwersyk ; le dépôt a été créé en juin 2023. La dernière version, 1.6.2, 
+- Trois articles de presse apportent un regard extérieur. Deux portent sur la version 1.0 et datent d\'août 2025. Jack Wallen indique dans [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) avoir rencontré des difficultés avec l\'exécution de commandes lorsqu
+- [Flathub](https://flathub.org/fr/apps/io.github.qwersyk.Newelle)
+- nix-shell -p newelle (selon le README)
+- Le 23 décembre 2026, PromptQuorum n\'a trouvé aucune page de politique de confidentialité sur le site ni dans le dépôt. Il a appelé [newelle.qsk.me/privacy](https://newelle.qsk.me/privacy), [newelle.qsk.me/privacy-policy](https://newelle.qsk.me/privacy-policy), [newelle.qsk.me/terms](https://newelle
+- La liste provient du README, de la documentation et de la fiche Flathub. Aucune mémoire ni GPU minimal n\'est publié pour les modèles locaux ; selon la documentation, ils fonctionnent mieux sur du matériel puissant avec un GPU dédié et ne sont pas recommandés sur un portable sans GPU, et selon les n
+- CPU par défaut ; GPU via installation dans l\'app
+- Les tailles proviennent du résumé Flathub, lu le 23 décembre 2026, et changent à chaque version. Les modèles locaux se téléchargent en plus.
+- Fournisseurs : la documentation recommande Ollama Cloud, Groq, Google Gemini et tout service compatible OpenAI, comme OpenRouter ou llama.cpp, et indique que des extensions peuvent en ajouter d\'autres.
+- Outils : serveurs MCP ajoutés en collant leur JSON ou dans les réglages, en HTTP en flux continu ou en stdio (selon le guide MCP, les commandes stdio s\'exécutent sur l\'hôte via flatpak-spawn dans le Flatpak), compétences de Claude et Codex, extensions et un serveur MCP regroupant les outils de New
+- Par défaut, Newelle utilise ce que sa [documentation](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) appelle une API de démonstration, décrite comme limitée et destinée uniquement à laisser les nouveaux utilisateurs essayer Newelle avant de configurer un fournisseur ; la documentation
+- Le 23 décembre 2026, PromptQuorum n\'a trouvé aucune page de politique de confidentialité sur le site ni dans le dépôt. Le manifeste du dépôt GitHub indique un accès au dossier personnel et à l\'hôte Flatpak, alors que les métadonnées Flathub n\'en montrent aucun ; selon le [guide MCP](https://newel
+- Ce que PromptQuorum n\'a pas pu confirmer
+- **Newelle convient mal dans certaines situations, et plusieurs points restent non confirmés.**
+- Ne convient pas : utilisateurs de Windows et personnes qui ont besoin d\'une application Mac ou mobile aboutie. Le site propose Flathub et une page macOS qualifiée de bêta ; le 23 décembre 2026, PromptQuorum n\'a trouvé aucune version Windows ni mobile.
+- Non confirmé : vitesse, utilisation de la mémoire, qualité des réponses, précision vocale, qualité des images et de la recherche dans les documents. PromptQuorum n\'a pas exécuté l\'application.
+- Non confirmé : quels fournisseurs d\'IA et quels modèles locaux fonctionnent aujourd\'hui. La documentation nomme des fournisseurs recommandés, mais PromptQuorum n\'en a testé aucun et n\'a lu que les guides sur les fournisseurs de LLM, MCP et l\'automatisation du bureau.
+- Non confirmé : si la version macOS bêta est signée ou notarisée, et en quoi elle diffère de la version Linux ; la page macOS indiquait toujours la version 1.3.7 le 23 décembre 2026.
+- Non confirmé : ce que la version Flathub et le manifeste du dépôt accordent chacun, et comment les données des conversations sont traitées avec un fournisseur cloud ou l\'API de démonstration.
+- Non confirmé : qui dirige le projet, dans quel pays il est basé et combien de personnes l\'utilisent. PromptQuorum n\'a trouvé ni entreprise, ni mentions légales, ni politique de confidentialité, et n\'a lu que trois articles de presse, dont deux d\'août 2025 sur la version 1.0.
+- Non confirmé : que les fonctions citées sur le site, comme la dictée Whisper, la voix Kokoro et la recherche hybride dans les documents, fonctionnent comme décrit.
+- Le menu du site ne propose aucune version Windows. Sa page macOS indique Newelle.app.zip, qualifié de bêta, version 1.3.7 du 21 avril 2026, alors que la version Linux est la 1.6.2. PromptQuorum n\'a testé ni l\'une ni l\'autre.
+- Oui, selon le README, il peut exécuter les commandes que l\'IA propose. Selon le README, la version Flathub est limitée à son dossier de données tant que vous n\'accordez pas l\'accès au dossier personnel ou à l\'hôte Flatpak, ce qui réduirait la sécurité. Selon le guide MCP, les serveurs MCP en std
+- GitHub liste les versions 1.4.5 le 19 juin, 1.5.0 le 19 août, 1.6.0 le 15 octobre, 1.6.1 le 2 novembre et 1.6.2 le 27 novembre 2026 ; le dernier commit date du 18 décembre 2026. Les installations Flathub se mettent à jour via la logithèque.
+- Selon le README et le site, oui : Newelle est open source sous GPL-3.0 et gratuit à utiliser. Les fournisseurs d\'IA cloud que vous connectez facturent séparément selon leurs propres conditions, et les modèles locaux se téléchargent en plus de l\'application. L\'API de démonstration intégrée est lim
+- Oui, selon le README : il peut télécharger des modèles locaux et les exécuter avec Llama.cpp ou Ollama. Selon la documentation, Llama.cpp s\'exécute par défaut sur le CPU, la prise en charge du GPU s\'ajoute via un bouton d\'installation dans l\'application, et vous pouvez utiliser vos propres fichi
+- Cela dépend du modèle choisi. Un fournisseur cloud reçoit vos requêtes sur ses serveurs, tandis qu\'un modèle local tourne sur votre propre ordinateur. Selon la documentation, Newelle utilise par défaut une API de démonstration limitée et ne dit pas comment elle traite les requêtes. Selon le README,
+- Flathub indique le développeur Qwersyk, et le dépôt GitHub a été créé en juin 2023. La dernière version, 1.6.2, est sortie le 27 novembre 2026 et le dernier commit sur la branche master date du 18 décembre 2026. PromptQuorum n\'a trouvé ni société, ni mentions légales, ni politique de confidentialit
+- Newelle fonctionne-t-il sous Ubuntu, Linux Mint ou Zorin OS ?
+- Flathub présente Newelle comme un Flatpak pour GNOME Platform 50 (x86_64 et aarch64), et un article d\'[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) d\'août 2025 le présentait pour le bureau Ubuntu. PromptQuorum ne l\'a installé ni sous Ubuntu, ni sous Linu
+- Quelle est la taille de Newelle ?
+- Le résumé Flathub, lu le 23 décembre 2026, indique pour la version 1.6.2 environ 336 Mo à télécharger et 935 Mo installés ; l\'environnement GNOME nécessaire occupe environ 1,1 Go une fois installé, s\'il n\'est pas déjà présent. Les modèles locaux s\'y ajoutent. Les tailles changent à chaque versio
+- Quelles langues d\'interface Newelle propose-t-il ?
+- Le fichier [po/LINGUAS](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) du dépôt liste 27 codes de langue, dont ar, de, es, fr, ja, ko, pt, pt_BR, zh_CN et zh_TW en plus de l\'anglais. Le README avertit que les traductions ne fonctionnent pas dans les versions de développement issues de G
+- Sur le papier, il couvre beaucoup de choses et le développement est actif : version 1.6.2 le 27 novembre 2026 et un commit le 18 décembre 2026. La fiche Flathub indique une version en bac à sable sans accès au dossier personnel, tandis que le manifeste GitHub indique un accès à l\'hôte ; PromptQuoru
+- Les compromis sont réels : le 23 décembre 2026, PromptQuorum n\'a trouvé ni politique de confidentialité, ni entreprise, ni mentions légales, l\'API de démonstration par défaut est limitée, la version macOS est une bêta, et PromptQuorum n\'a rien testé. Les deux articles de presse datés lus datent d
+- [Site de Newelle](https://newelle.qsk.me) — fonctionnalités, voies d\'installation et page macOS, lu le 23 décembre 2026.
+- [Notes de version](https://newelle.qsk.me/releases) — notes des versions 1.6.2, 1.6.1 et 1.6.0, lu le 23 décembre 2026.
+- [Versions macOS](https://newelle.qsk.me/macos/releases) — la version bêta 1.3.7, lu le 23 décembre 2026.
+- [Fiche Flathub](https://flathub.org/fr/apps/io.github.qwersyk.Newelle) — paquet, licence, versions, tailles et permissions du bac à sable, lu le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/qwersyk/Newelle) — licence, date de création et dernier commit, lu le 23 décembre 2026.
+- [README](https://github.com/qwersyk/Newelle#readme) — fonctionnalités, installation et remarques sur les permissions, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/qwersyk/Newelle/releases) — dates des versions, lu le 23 décembre 2026.
+- [Documentation](https://newelle.qsk.me/docs) — guides sur les extensions, les outils et MCP, lu le 23 décembre 2026.
+- [Guide des LLM](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) — API de démonstration, fournisseurs recommandés et modèles locaux, lu le 23 décembre 2026.
+- [Guide MCP](https://newelle.qsk.me/docs/MCP-User-Guide) — serveurs HTTP et stdio et accès à l\'hôte Flatpak, lu le 23 décembre 2026.
+- [Liste des traductions](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 codes de langue, lu le 23 décembre 2026.
+- [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — article de presse de Jack Wallen sur la version 1.0, août 2025, lu le 23 décembre 2026.
+- [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — article de presse sur la version 1.0, août 2025, lu le 23 décembre 2026.
+- [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — aperçu de presse sans date, lu le 23 décembre 2026.
+- Newelle 1.6.2 es un asistente de chat gratuito, con licencia GPL-3.0, para el escritorio Linux que se conecta a proveedores de IA en la nube (que cobran aparte) o ejecuta modelos locales con Llama.cpp u Ollama. Según su README, añade entrada y salida de voz, chat con tus propios documentos, herramie
+- **Newelle es un asistente de IA gratuito y de código abierto (GPL-3.0) para Linux, con proveedores en la nube (de pago aparte) o modelos locales mediante Llama.cpp u Ollama.** PromptQuorum no lo probó y el 23 de diciembre de 2026 no encontró política de privacidad ni empresa.
+- Repositorio creado en junio de 2023; la versión 1.6.2 salió el 27 de noviembre de 2026 y el último commit es del 18 de diciembre de 2026.
+- Lo que PromptQuorum no pudo confirmar
+- De forma predeterminada, Newelle usa una API de demostración limitada pensada para probar; su documentación recomienda conectar tu propio proveedor, como Ollama Cloud, Groq, Google Gemini o un servicio compatible con OpenAI.
+- Los modelos locales se ejecutan con Llama.cpp (en la CPU por defecto, con GPU mediante un botón de instalación en la app) u Ollama; no se publica una memoria mínima, pero el descargador de modelos estima si un modelo cabe, según las notas de la versión 1.6.0.
+- La versión 1.6.0 añadió espacios de trabajo, subagentes, una nueva memoria a largo plazo, seguimiento de uso y un servidor MCP con las herramientas de Newelle para terceros; la 1.6.2 añadió la opción de dirigir o poner en cola mensajes y un gestor de dependencias.
+- Se desarrolla abiertamente en [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) y figura en [Flathub](https://flathub.org/es/apps/io.github.qwersyk.Newelle) como «AI chatbot» con el nombre de desarrollador Qwersyk; el repositorio se creó en junio de 2023. La última versión, la 1.6.2, 
+- Tres artículos de prensa ofrecen una visión externa. Dos tratan la versión 1.0 y son de agosto de 2025. Jack Wallen cuenta en [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) que tuvo problemas con la ejecución de comandos cuando hacía falta sudo («had tr
+- [Flathub](https://flathub.org/es/apps/io.github.qwersyk.Newelle)
+- nix-shell -p newelle (según el README)
+- El 23 de diciembre de 2026 PromptQuorum no encontró ninguna página de política de privacidad en el sitio web ni en el repositorio. Solicitó [newelle.qsk.me/privacy](https://newelle.qsk.me/privacy), [newelle.qsk.me/privacy-policy](https://newelle.qsk.me/privacy-policy), [newelle.qsk.me/terms](https:/
+- La lista procede del README, de la documentación y de la ficha de Flathub. No se publica memoria ni GPU mínima para los modelos locales; según la documentación, funcionan mejor en equipos potentes con GPU dedicada y no se recomiendan en portátiles sin ella, y según las notas de la versión 1.6.0, el 
+- CPU por defecto; GPU con instalación en la app
+- Los tamaños proceden del resumen de Flathub, leído el 23 de diciembre de 2026, y cambian con cada versión. Los modelos locales se descargan aparte.
+- Proveedores: la documentación recomienda Ollama Cloud, Groq, Google Gemini y cualquier servicio compatible con OpenAI, como OpenRouter o llama.cpp, y dice que las extensiones pueden añadir más.
+- Herramientas: servidores MCP añadidos pegando su JSON o desde los ajustes, por HTTP en streaming o stdio (según la guía de MCP, los comandos stdio se ejecutan en el host mediante flatpak-spawn dentro del Flatpak), skills de Claude y Codex, extensiones y un servidor MCP con las herramientas propias d
+- De forma predeterminada, Newelle usa lo que su [documentación](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) llama una API de demostración, descrita como limitada y pensada solo para que los usuarios nuevos prueben Newelle antes de configurar un proveedor; la documentación no dice qu
+- El 23 de diciembre de 2026 PromptQuorum no encontró ninguna página de política de privacidad en el sitio web ni en el repositorio. El manifiesto del repositorio de GitHub indica acceso a la carpeta personal y al host de Flatpak, mientras que los metadatos de Flathub no muestran ninguno; según la [gu
+- Lo que PromptQuorum no pudo confirmar
+- **Newelle encaja mal en algunas situaciones, y varios detalles siguen sin confirmar.**
+- No es para ti si usas Windows o necesitas una app para Mac o móvil pulida. El sitio ofrece Flathub y una página de macOS marcada como beta; el 23 de diciembre de 2026 PromptQuorum no encontró ninguna versión para Windows ni para móvil.
+- Sin confirmar: velocidad, uso de memoria, calidad de las respuestas, precisión de la voz, calidad de las imágenes y de la búsqueda en documentos. PromptQuorum no ha ejecutado la aplicación.
+- Sin confirmar: qué proveedores de IA y modelos locales funcionan hoy. La documentación nombra proveedores recomendados, pero PromptQuorum no probó ninguno y solo leyó las guías sobre proveedores de LLM, MCP y automatización del escritorio.
+- Sin confirmar: si la beta de macOS está firmada o notarizada, y en qué se diferencia de la versión de Linux; la página de macOS seguía mostrando la versión 1.3.7 el 23 de diciembre de 2026.
+- Sin confirmar: qué concede cada una de las versiones, la de Flathub y la del manifiesto del repositorio, y cómo se tratan los datos de las conversaciones con un proveedor en la nube o con la API de demostración.
+- Sin confirmar: quién dirige el proyecto, en qué país tiene su sede y cuántas personas lo usan. PromptQuorum no encontró empresa, aviso legal ni política de privacidad, y solo leyó tres artículos de prensa, dos de ellos de agosto de 2025 sobre la versión 1.0.
+- Sin confirmar: que las funciones citadas en el sitio, como el dictado con Whisper, la voz de Kokoro y la búsqueda híbrida en documentos, funcionen como se describe.
+- El menú del sitio no ofrece ninguna versión para Windows. Su página de macOS incluye Newelle.app.zip, marcado como beta, versión 1.3.7 del 21 de abril de 2026, mientras que la versión de Linux es la 1.6.2. PromptQuorum no probó ninguna de las dos.
+- Sí, según el README puede ejecutar los comandos que sugiere la IA. El README dice que la versión de Flathub está limitada a su propia carpeta de datos salvo que concedas acceso a la carpeta personal o al host de Flatpak, algo que, según él, reduce la seguridad. La guía de MCP añade que los servidore
+- GitHub lista las versiones 1.4.5 el 19 de junio, 1.5.0 el 19 de agosto, 1.6.0 el 15 de octubre, 1.6.1 el 2 de noviembre y 1.6.2 el 27 de noviembre de 2026; el último commit es del 18 de diciembre de 2026. Las instalaciones de Flathub se actualizan desde el centro de software.
+- Según el README y el sitio, sí: Newelle es de código abierto con licencia GPL-3.0 y de uso gratuito. Los proveedores de IA en la nube que conectes cobran aparte según sus propios términos, y los modelos locales se descargan además de la app. La API de demostración integrada es limitada; según la doc
+- Sí, según el README: puede descargar modelos locales y ejecutarlos con Llama.cpp u Ollama. Según la documentación, Llama.cpp se ejecuta por defecto en la CPU, el soporte de GPU se añade con un botón de instalación en la app y puedes usar tus propios archivos .gguf o una instancia de Ollama que gesti
+- Depende del modelo que elijas. Un proveedor en la nube recibe tus mensajes en sus servidores, mientras que un modelo local se ejecuta en tu propio equipo. Según la documentación, Newelle usa por defecto una API de demostración limitada y no dice cómo trata los mensajes. Según el README, los responsa
+- Flathub indica como desarrollador a Qwersyk, y el repositorio de GitHub se creó en junio de 2023. La última versión, la 1.6.2, apareció el 27 de noviembre de 2026 y el último commit de la rama master es del 18 de diciembre de 2026. PromptQuorum no encontró empresa, aviso legal ni política de privaci
+- ¿Funciona Newelle en Ubuntu, Linux Mint o Zorin OS?
+- Flathub lista Newelle como Flatpak para GNOME Platform 50 (x86_64 y aarch64), y un artículo de [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) de agosto de 2025 lo presentó para el escritorio de Ubuntu. PromptQuorum no lo instaló en Ubuntu, Linux Mint, Zorin 
+- El resumen de Flathub, leído el 23 de diciembre de 2026, indica para la versión 1.6.2 unos 336 MB de descarga y 935 MB instalado; el entorno de ejecución de GNOME que necesita ocupa unos 1,1 GB instalado si aún no está en el sistema. Los modelos locales añaden sus propias descargas. Los tamaños camb
+- ¿En qué idiomas está la interfaz de Newelle?
+- El archivo [po/LINGUAS](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) del repositorio lista 27 códigos de idioma, entre ellos ar, de, es, fr, ja, ko, pt, pt_BR, zh_CN y zh_TW además del inglés. El README advierte de que las traducciones no funcionan en las compilaciones de desarrollo de
+- Sobre el papel cubre mucho y el desarrollo está activo: versión 1.6.2 el 27 de noviembre de 2026 y un commit el 18 de diciembre de 2026. La ficha de Flathub muestra una versión en un entorno aislado sin acceso a la carpeta personal, mientras que el manifiesto de GitHub indica acceso al host; PromptQ
+- Las contrapartidas son reales: el 23 de diciembre de 2026 PromptQuorum no encontró política de privacidad, empresa ni aviso legal, la API de demostración predeterminada es limitada, la versión de macOS es una beta y PromptQuorum no ha probado nada. Los dos artículos de prensa fechados que leyó son d
+- [Sitio web de Newelle](https://newelle.qsk.me) — funciones, vías de instalación y página de macOS, leído el 23 de diciembre de 2026.
+- [Notas de versión](https://newelle.qsk.me/releases) — notas de las versiones 1.6.2, 1.6.1 y 1.6.0, leído el 23 de diciembre de 2026.
+- [Versiones de macOS](https://newelle.qsk.me/macos/releases) — la compilación beta 1.3.7, leído el 23 de diciembre de 2026.
+- [Ficha de Flathub](https://flathub.org/es/apps/io.github.qwersyk.Newelle) — paquete, licencia, versiones, tamaños y permisos del entorno aislado, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/qwersyk/Newelle) — licencia, fecha de creación y último commit, leído el 23 de diciembre de 2026.
+- [README](https://github.com/qwersyk/Newelle#readme) — funciones, instalación y notas sobre permisos, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/qwersyk/Newelle/releases) — fechas de versión, leído el 23 de diciembre de 2026.
+- [Documentación](https://newelle.qsk.me/docs) — guías sobre extensiones, herramientas y MCP, leído el 23 de diciembre de 2026.
+- [Guía de LLM](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) — API de demostración, proveedores recomendados y modelos locales, leído el 23 de diciembre de 2026.
+- [Guía de MCP](https://newelle.qsk.me/docs/MCP-User-Guide) — servidores HTTP y stdio y acceso al host de Flatpak, leído el 23 de diciembre de 2026.
+- [Lista de traducciones](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 códigos de idioma, leído el 23 de diciembre de 2026.
+- [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — artículo de prensa de Jack Wallen sobre la versión 1.0, agosto de 2025, leído el 23 de diciembre de 2026.
+- [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — artículo de prensa sobre la versión 1.0, agosto de 2025, leído el 23 de diciembre de 2026.
+- [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — resumen de prensa sin fecha, leído el 23 de diciembre de 2026.
+- O Newelle 1.6.2 é um assistente de chat gratuito, com licença GPL-3.0, para o desktop Linux que se conecta a provedores de IA na nuvem (que cobram à parte) ou executa modelos locais com Llama.cpp ou Ollama. Segundo o README, ele acrescenta entrada e saída de voz, chat com seus próprios documentos, f
+- **O Newelle é um assistente de IA gratuito e de código aberto (GPL-3.0) para Linux, com provedores na nuvem (cobrados à parte) ou modelos locais via Llama.cpp ou Ollama.** A PromptQuorum não o testou; em 23 de dezembro de 2026, não achou política de privacidade nem empresa.
+- Repositório criado em junho de 2023; a versão 1.6.2 foi lançada em 27 de novembro de 2026 e o último commit é de 18 de dezembro de 2026.
+- O que a PromptQuorum não conseguiu confirmar
+- Por padrão, o Newelle usa uma API de demonstração limitada, pensada para experimentar; a documentação recomenda conectar o seu próprio provedor, como Ollama Cloud, Groq, Google Gemini ou um serviço compatível com a OpenAI.
+- Os modelos locais rodam com Llama.cpp (na CPU por padrão, com GPU por um botão de instalação no app) ou Ollama; nenhuma memória mínima é publicada, mas o baixador de modelos estima se um modelo cabe, segundo as notas da versão 1.6.0.
+- A versão 1.6.0 trouxe espaços de trabalho, subagentes, uma nova memória de longo prazo, acompanhamento de uso e um servidor MCP com as ferramentas do próprio Newelle para terceiros; a 1.6.2 acrescentou a opção de direcionar ou enfileirar mensagens e um gerenciador de dependências.
+- Ele é desenvolvido abertamente em [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) e listado no [Flathub](https://flathub.org/pt/apps/io.github.qwersyk.Newelle) como "AI chatbot" com o nome de desenvolvedor Qwersyk; o repositório foi criado em junho de 2023. A última versão, a 1.6.2,
+- Três artigos de imprensa dão uma visão externa. Dois tratam da versão 1.0 e são de agosto de 2025. Jack Wallen relata no [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) que teve problemas com a execução de comandos quando o sudo era necessário ("had trou
+- [Flathub](https://flathub.org/pt/apps/io.github.qwersyk.Newelle)
+- nix-shell -p newelle (segundo o README)
+- Em 23 de dezembro de 2026, a PromptQuorum não encontrou página de política de privacidade no site nem no repositório. Ela acessou [newelle.qsk.me/privacy](https://newelle.qsk.me/privacy), [newelle.qsk.me/privacy-policy](https://newelle.qsk.me/privacy-policy), [newelle.qsk.me/terms](https://newelle.q
+- A lista vem do README, da documentação e da página do Flathub. Nenhuma memória nem GPU mínima é publicada para modelos locais; segundo a documentação, eles rodam melhor em hardware potente com GPU dedicada e não são recomendados em notebooks sem ela, e segundo as notas da versão 1.6.0, o baixador de
+- CPU por padrão; GPU via instalação no app
+- Os tamanhos vêm do resumo do Flathub, lido em 23 de dezembro de 2026, e mudam a cada versão. Os modelos locais são baixados à parte.
+- Provedores: a documentação recomenda Ollama Cloud, Groq, Google Gemini e qualquer serviço compatível com a OpenAI, como OpenRouter ou llama.cpp, e diz que extensões podem adicionar outros.
+- Ferramentas: servidores MCP adicionados colando o JSON ou nas configurações, por HTTP em streaming ou stdio (segundo o guia de MCP, os comandos stdio rodam no host por meio do flatpak-spawn dentro do Flatpak), skills do Claude e do Codex, extensões e um servidor MCP com as ferramentas do próprio New
+- Por padrão, o Newelle usa o que sua [documentação](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) chama de API de demonstração, descrita como limitada e destinada apenas a deixar novos usuários experimentarem o Newelle antes de configurar um provedor; a documentação não diz quem a ope
+- Em 23 de dezembro de 2026, a PromptQuorum não encontrou página de política de privacidade no site nem no repositório. O manifesto do repositório do GitHub lista acesso à pasta pessoal e ao host do Flatpak, enquanto os metadados do Flathub não mostram nenhum; segundo o [guia de MCP](https://newelle.q
+- O que a PromptQuorum não conseguiu confirmar
+- **O Newelle serve mal em algumas situações, e vários detalhes continuam sem confirmação.**
+- Não serve para: usuários de Windows e quem precisa de um app polido para Mac ou celular. O site oferece o Flathub e uma página de macOS marcada como beta; em 23 de dezembro de 2026, a PromptQuorum não encontrou versão para Windows nem para celular.
+- Não confirmado: velocidade, uso de memória, qualidade das respostas, precisão da voz, qualidade das imagens e da busca em documentos. A PromptQuorum não executou o aplicativo.
+- Não confirmado: quais provedores de IA e modelos locais funcionam hoje. A documentação cita provedores recomendados, mas a PromptQuorum não testou nenhum e leu apenas os guias sobre provedores de LLM, MCP e automação do desktop.
+- Não confirmado: se a beta do macOS é assinada ou notarizada e como ela difere da versão para Linux; a página do macOS ainda mostrava a versão 1.3.7 em 23 de dezembro de 2026.
+- Não confirmado: o que a versão do Flathub e o manifesto do repositório concedem cada um, e como os dados das conversas são tratados com um provedor na nuvem ou com a API de demonstração.
+- Não confirmado: quem mantém o projeto, em que país ele está sediado e quantas pessoas o usam. A PromptQuorum não encontrou empresa, aviso legal nem política de privacidade e leu apenas três artigos de imprensa, dois deles de agosto de 2025 sobre a versão 1.0.
+- Não confirmado: se os recursos citados no site, como ditado com Whisper, voz Kokoro e busca híbrida em documentos, funcionam como descrito.
+- O menu do site não oferece versão para Windows. A página de macOS lista o Newelle.app.zip, marcado como beta, versão 1.3.7 de 21 de abril de 2026, enquanto a versão para Linux é a 1.6.2. A PromptQuorum não testou nenhuma das duas.
+- Sim, segundo o README ele pode executar os comandos que a IA sugere. Segundo o README, a versão do Flathub fica restrita à sua pasta de dados enquanto você não conceder acesso à pasta pessoal ou ao host do Flatpak, o que reduziria a segurança. Segundo o guia de MCP, os servidores MCP por stdio rodam
+- O GitHub lista as versões 1.4.5 em 19 de junho, 1.5.0 em 19 de agosto, 1.6.0 em 15 de outubro, 1.6.1 em 2 de novembro e 1.6.2 em 27 de novembro de 2026; o último commit é de 18 de dezembro de 2026. As instalações pelo Flathub são atualizadas pela central de programas.
+- Segundo o README e o site, sim: o Newelle é de código aberto sob GPL-3.0 e gratuito. Os provedores de IA na nuvem que você conecta cobram à parte, conforme os próprios termos, e os modelos locais são baixados além do app. A API de demonstração integrada é limitada; segundo a documentação, ela existe
+- Sim, segundo o README: ele pode baixar modelos locais e executá-los com Llama.cpp ou Ollama. Segundo a documentação, o Llama.cpp roda por padrão na CPU, o suporte a GPU é adicionado por um botão de instalação no app, e você pode usar seus próprios arquivos .gguf ou uma instância do Ollama que você m
+- Depende do modelo escolhido. Um provedor na nuvem recebe suas mensagens nos servidores dele, enquanto um modelo local roda no seu próprio computador. Segundo a documentação, o Newelle usa por padrão uma API de demonstração limitada e não diz como ela trata as mensagens. Segundo o README, os mantened
+- O Flathub lista o desenvolvedor como Qwersyk, e o repositório do GitHub foi criado em junho de 2023. A última versão, a 1.6.2, saiu em 27 de novembro de 2026 e o último commit do branch master é de 18 de dezembro de 2026. A PromptQuorum não encontrou empresa, aviso legal nem política de privacidade 
+- O Newelle funciona no Ubuntu, no Linux Mint ou no Zorin OS?
+- O Flathub lista o Newelle como um Flatpak para GNOME Platform 50 (x86_64 e aarch64), e um artigo do [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) de agosto de 2025 o apresentou para o desktop Ubuntu. A PromptQuorum não o instalou no Ubuntu, no Linux Mint, n
+- Qual é o tamanho do Newelle?
+- O resumo do Flathub, lido em 23 de dezembro de 2026, indica para a versão 1.6.2 cerca de 336 MB de download e 935 MB instalados; o runtime do GNOME necessário ocupa cerca de 1,1 GB instalado, caso ainda não esteja no sistema. Os modelos locais acrescentam seus próprios downloads. Os tamanhos mudam a
+- Em quais idiomas a interface do Newelle está disponível?
+- O arquivo [po/LINGUAS](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) do repositório lista 27 códigos de idioma, entre eles ar, de, es, fr, ja, ko, pt, pt_BR, zh_CN e zh_TW, além do inglês. O README avisa que as traduções não funcionam nos builds de desenvolvimento do GitHub Actions. A P
+- No papel, ele cobre bastante coisa e o desenvolvimento está ativo: versão 1.6.2 em 27 de novembro de 2026 e um commit em 18 de dezembro de 2026. A página do Flathub mostra uma versão em sandbox sem acesso à pasta pessoal, enquanto o manifesto do GitHub lista acesso ao host; a PromptQuorum não examin
+- As desvantagens são reais: em 23 de dezembro de 2026, a PromptQuorum não encontrou política de privacidade, empresa nem aviso legal, a API de demonstração padrão é limitada, a versão para macOS é uma beta e a PromptQuorum não testou nada. Os dois artigos de imprensa datados que ela leu são de 2025 e
+- [Site do Newelle](https://newelle.qsk.me) — recursos, vias de instalação e página do macOS, lido em 23 de dezembro de 2026.
+- [Notas de versão](https://newelle.qsk.me/releases) — notas das versões 1.6.2, 1.6.1 e 1.6.0, lido em 23 de dezembro de 2026.
+- [Versões do macOS](https://newelle.qsk.me/macos/releases) — a versão beta 1.3.7, lido em 23 de dezembro de 2026.
+- [Página do Flathub](https://flathub.org/pt/apps/io.github.qwersyk.Newelle) — pacote, licença, versões, tamanhos e permissões do sandbox, lido em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/qwersyk/Newelle) — licença, data de criação e último commit, lido em 23 de dezembro de 2026.
+- [README](https://github.com/qwersyk/Newelle#readme) — recursos, instalação e notas sobre permissões, lido em 23 de dezembro de 2026.
+- [Versões do GitHub](https://github.com/qwersyk/Newelle/releases) — datas de lançamento, lido em 23 de dezembro de 2026.
+- [Documentação](https://newelle.qsk.me/docs) — guias sobre extensões, ferramentas e MCP, lido em 23 de dezembro de 2026.
+- [Guia de LLM](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) — API de demonstração, provedores recomendados e modelos locais, lido em 23 de dezembro de 2026.
+- [Guia de MCP](https://newelle.qsk.me/docs/MCP-User-Guide) — servidores HTTP e stdio e acesso ao host do Flatpak, lido em 23 de dezembro de 2026.
+- [Lista de traduções](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 códigos de idioma, lido em 23 de dezembro de 2026.
+- [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — artigo de imprensa de Jack Wallen sobre a versão 1.0, agosto de 2025, lido em 23 de dezembro de 2026.
+- [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — artigo de imprensa sobre a versão 1.0, agosto de 2025, lido em 23 de dezembro de 2026.
+- [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — visão geral de imprensa sem data, lido em 23 de dezembro de 2026.
+- Newelle 1.6.2は、Linuxデスクトップ向けの無料のチャットアシスタントで、ライセンスはGPL-3.0です。クラウドのAIプロバイダー（利用料は各社に別途かかります）に接続するほか、Llama.cppまたはOllama経由でローカルモデルも実行できます。READMEによると、音声の入出力、自分の文書とのチャット、MCPツール、長期記憶、Web検索、ターミナルコマンドの実行に対応し、Flathubからインストールします。このレビューは、公式サイトとドキュメント、GitHubリポジトリとそのリリースノート、Flathubの掲載ページを2026年12月23日に読み取った内容と、2025年
+- **Newelleは、Linuxデスクトップ向けの無料のオープンソース（GPL-3.0）AIアシスタントで、Flathubからインストールし、クラウドのプロバイダー（料金は各社に別途支払います）、またはLlama.cppやOllamaで動かすローカルモデルで使えます。** PromptQuorumは試しておらず、2026年12月23日にプライバシーポリシー、運営会社、運営者情報を見つけられませんでした。
+- リポジトリは2023年6月に作成され、バージョン1.6.2は2026年11月27日に公開、最後のコミットは2026年12月18日です。
+- 初期設定のNewelleは、試用向けの制限付きデモAPIを使います。ドキュメントでは、Ollama Cloud、Groq、Google Gemini、OpenAI互換サービスなど、自分のプロバイダーを接続することが推奨されています。
+- ローカルモデルはLlama.cpp（初期設定はCPU、GPUはアプリ内のインストールボタンで追加）またはOllamaで動きます。最小メモリは公表されていませんが、1.6.0のリリースノートによると、モデルダウンローダーが収まるかどうかを見積もります。
+- バージョン1.6.0で、ワークスペース、サブエージェント、新しい長期記憶、利用状況の追跡、第三者向けにNewelle独自のツールを提供するMCPサーバーが加わり、1.6.2ではメッセージを途中で誘導したりキューに入れたりするオプションと依存関係マネージャーが追加されました。
+- [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle)で公開開発されており、[Flathub](https://flathub.org/ja/apps/io.github.qwersyk.Newelle)では開発者名Qwersykの「AI chatbot」として掲載されています。リポジトリは2023年6月に作成されました。最新リリース1.6.2は2026年11月27日に公開され、masterブランチの最後のコミットは2026年12月18日のため、開発は活発で、放置プロジェクトの警告は当てはまりません。運営会社、住所、運営
+- 報道記事は3本あり、外部の見方を示しています。うち2本は2025年8月のバージョン1.0に関する記事です。Jack Wallen氏は[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town)で、sudoが必要なときにコマンド実行で問題があったと述べています（「had trouble with the command execution」）。[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistan
+- [Flathub](https://flathub.org/ja/apps/io.github.qwersyk.Newelle)
+- nix-shell -p newelle（READMEによる）
+- 2026年12月23日、PromptQuorumはサイトにもリポジトリにもプライバシーポリシーのページを見つけられませんでした。[newelle.qsk.me/privacy](https://newelle.qsk.me/privacy)、[newelle.qsk.me/privacy-policy](https://newelle.qsk.me/privacy-policy)、[newelle.qsk.me/terms](https://newelle.qsk.me/terms)、[newelle.qsk.me/about](https://newelle.qsk.me/about)、[n
+- 一覧はREADME、ドキュメント、Flathubの掲載情報に基づきます。ローカルモデル向けの最小メモリやGPUは公表されておらず、ドキュメントでは、専用GPUを備えた高性能なハードウェアで最も快適に動き、GPUのないノートPCには推奨されないとされています。1.6.0のリリースノートによると、モデルダウンローダーがモデルが収まるかを見積もります。PromptQuorumはメモリ使用量も速度も測定していません。
+- サイズは2026年12月23日に読み取ったFlathubの概要に基づき、バージョンごとに変わります。ローカルモデルは別途ダウンロードが必要です。
+- プロバイダー：ドキュメントでは、Ollama Cloud、Groq、Google Gemini、OpenRouterやllama.cppなどOpenAI互換のサービスが推奨され、拡張機能でさらに追加できるとされています。
+- ツール：JSONを貼り付けるか設定から追加するMCPサーバー（HTTPストリーミングまたはstdio。MCPガイドによると、Flatpak内のstdioコマンドはflatpak-spawn経由でホスト上で実行されます）、ClaudeやCodexのスキル、拡張機能、第三者向けにNewelle独自のツールを提供するMCPサーバー。
+- 初期設定のNewelleは、[ドキュメント](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs)で「デモAPI」と呼ばれるものを使います。これは制限付きで、新規ユーザーがプロバイダーを設定する前に試すためのものとされており、運営者や、送信したプロンプトの扱いはドキュメントに書かれていません。OMG! Ubuntuは2025年8月に、デモモデルは1日10回の応答に制限されていると報じました。
+- 2026年12月23日、PromptQuorumはサイトにもリポジトリにもプライバシーポリシーのページを見つけられませんでした。GitHubリポジトリのマニフェストにはホームフォルダーとFlatpakホストへのアクセスが記載されていますが、Flathubのメタデータには表示されません。[MCPガイド](https://newelle.qsk.me/docs/MCP-User-Guide)によると、同梱のFlatpakマニフェストはホストへの接続を許可しますが、ローカルの上書きで無効にできます。各ビルドが実際に何を許可するかはPromptQuorumでは調べていません。コードはGPL-3.0で公
+- **Newelleは向かない場面があり、確認できていない点もいくつか残っています。**
+- 向かない人：Windowsユーザー、完成度の高いMacアプリやモバイルアプリが必要な人。サイトにはFlathubとベータ表示のmacOSページがありますが、2026年12月23日にPromptQuorumはWindows版もモバイル版も見つけられませんでした。
+- 未確認：現在どのAIプロバイダーとローカルモデルが動作するか。ドキュメントは推奨プロバイダーを挙げていますが、PromptQuorumはそのいずれも試しておらず、読んだのはLLMプロバイダー、MCP、デスクトップ自動化のガイドだけです。
+- 未確認：macOSのベータ版が署名や公証を受けているか、Linux版とどう違うか。macOSのページは2026年12月23日時点でもバージョン1.3.7のままでした。
+- 未確認：Flathub版とリポジトリのマニフェストがそれぞれ何を許可するか、クラウドのプロバイダーやデモAPIを使う際に会話データがどう扱われるか。
+- 未確認：プロジェクトの運営者、拠点の国、利用者数。PromptQuorumは運営会社、運営者情報、プライバシーポリシーを見つけられず、読んだ報道記事は3本のみで、うち2本は2025年8月のバージョン1.0に関するものです。
+- サイトのメニューにWindows版はありません。macOSのページにはベータと表示されたNewelle.app.zip（バージョン1.3.7、2026年4月21日）が載っていますが、Linux版は1.6.2です。PromptQuorumはどちらも試していません。
+- はい。READMEによると、AIが提案したコマンドを実行できます。READMEによると、Flathub版はホームフォルダーやFlatpakホストへのアクセスを許可しない限り専用のデータフォルダーに制限され、ホストへのアクセスはセキュリティを下げるとされています。MCPガイドによると、stdioのMCPサーバーはflatpak-spawn経由でホスト上で実行されます。GitHubのマニフェストにはホストへのアクセスが記載されていますがFlathubのメタデータにはなく、どちらが実際に適用されるかはPromptQuorumでは調べていません。Linux Magazineの筆者は、バージョン1.0で
+- GitHubには、1.4.5が2026年6月19日、1.5.0が8月19日、1.6.0が10月15日、1.6.1が11月2日、1.6.2が11月27日のリリースとして載っており、最後のコミットは2026年12月18日です。Flathubでインストールした場合は、ソフトウェアセンターで更新されます。
+- READMEとウェブサイトによると、はい。NewelleはGPL-3.0のオープンソースで、無料で使えます。接続するクラウドAIプロバイダーは各社の条件で別途課金され、ローカルモデルはアプリとは別にダウンロードします。内蔵のデモAPIは制限付きで、ドキュメントによると、新規ユーザーがプロバイダーを設定する前にNewelleを試すためのものです。各プロバイダーの料金はPromptQuorumでは調べていません。
+- はい。READMEによると、ローカルモデルをダウンロードしてLlama.cppまたはOllamaで実行できます。ドキュメントによると、Llama.cppは初期設定ではCPUで動き、GPU対応はアプリ内のインストールボタンで追加でき、自分の.ggufファイルや自分で運用するOllamaインスタンスも使えます。メモリやGPUの最小要件は公表されておらず、1.6.0のリリースノートでは、モデルのダウンローダーが動作可能かどうかを見積もるとされています。ローカルモデルでの動作はPromptQuorumでは試していません。
+- 選ぶモデルによって異なります。クラウドプロバイダーではそのサーバーにプロンプトが送られ、ローカルモデルでは自分のコンピューター上で動きます。ドキュメントによると、Newelleは初期設定で制限付きのデモAPIを使いますが、その扱いは書かれていません。READMEによると、メンテナーはチャットデータのプライバシーを保証できないとされています。PromptQuorumはプライバシーポリシーのページを見つけられず、ネットワーク通信も調べていません。
+- FlathubにはQwersykが開発者として載っており、GitHubのリポジトリは2023年6月に作成されました。最新リリースの1.6.2は2026年11月27日に公開され、masterブランチの最後のコミットは2026年12月18日です。PromptQuorumは会社、運営者情報、プライバシーポリシーを見つけられなかったため、プロジェクトの拠点がどの国かは分かりません。
+- Newelleは、Ubuntu、Linux Mint、Zorin OSで動きますか？
+- FlathubはNewelleを、x86_64とaarch64向けのGNOME Platform 50のFlatpakとして掲載しています。2025年8月の[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop)の記事は、Ubuntuデスクトップ向けに紹介していました。PromptQuorumはUbuntu、Linux Mint、Zorin OS、KDE Plasmaのいずれにもインストールしていないため、各ディストリビューションやデスクトップでどの程度動くかは未確認です。F
+- 2026年12月23日に読み取ったFlathubの概要では、バージョン1.6.2でダウンロード約336 MB、インストール後約935 MBとされています。必要なGNOMEランタイムが未導入の場合は、インストール後で約1.1 GBが加わります。ローカルモデルは別途ダウンロードが必要です。サイズはバージョンごとに変わり、PromptQuorumはメモリ使用量を測定していません。
+- Newelleのインターフェースは日本語に対応していますか？
+- リポジトリの[po/LINGUAS](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS)ファイルには27の言語コードが載っており、英語のほかjaを含むar、de、es、fr、ko、pt、pt_BR、zh_CN、zh_TWがあります。READMEは、GitHub Actionsの開発ビルドでは翻訳が動作しないと警告しています。PromptQuorumは、日本語を含む各翻訳がどこまで完成しているかは調べていません。
+- 機能は幅広く、開発も活発です。バージョン1.6.2は2026年11月27日、コミットは2026年12月18日にあります。Flathubの掲載情報ではホームフォルダーへのアクセスがないサンドボックス版と示されていますが、GitHubのマニフェストにはホストへのアクセスが記載されています。各ビルドが実際に何を許可するかはPromptQuorumでは調べていません。
+- 一方で、PromptQuorumは2026年12月23日にプライバシーポリシー、運営会社、運営者情報を見つけられず、初期設定のデモAPIは制限付きで、macOS版はベータで、PromptQuorumは何も試していません。読んだ日付付きの報道記事2本は2025年のバージョン1.0に関するものです。まず小さなローカルモデルから始め、Flatsealなどでインストール済みビルドが実際に何を許可しているかをFlatpakの権限で確認し、音声、文書、ツールが自分の用途で動くかを確かめてから頼ってください。
+- [Newelle公式サイト](https://newelle.qsk.me) — 機能、インストール方法、macOSのページ。2026年12月23日に読み取った。
+- [リリースノート](https://newelle.qsk.me/releases) — バージョン1.6.2、1.6.1、1.6.0のノート。2026年12月23日に読み取った。
+- [macOSリリース](https://newelle.qsk.me/macos/releases) — ベータビルド1.3.7。2026年12月23日に読み取った。
+- [Flathubの掲載ページ](https://flathub.org/ja/apps/io.github.qwersyk.Newelle) — パッケージ、ライセンス、バージョン、サイズ、サンドボックスの権限。2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/qwersyk/Newelle) — ライセンス、作成日、最後のコミット。2026年12月23日に読み取った。
+- [README](https://github.com/qwersyk/Newelle#readme) — 機能、インストール、権限に関する注意。2026年12月23日に読み取った。
+- [GitHubのリリース](https://github.com/qwersyk/Newelle/releases) — リリース日。2026年12月23日に読み取った。
+- [ドキュメント](https://newelle.qsk.me/docs) — 拡張機能、ツール、MCPのガイド。2026年12月23日に読み取った。
+- [LLMガイド](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) — デモAPI、推奨プロバイダー、ローカルモデル。2026年12月23日に読み取った。
+- [MCPガイド](https://newelle.qsk.me/docs/MCP-User-Guide) — HTTPとstdioのサーバー、Flatpakホストへのアクセス。2026年12月23日に読み取った。
+- [翻訳一覧](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27の言語コード。2026年12月23日に読み取った。
+- [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — Jack Wallen氏によるバージョン1.0の報道記事（2025年8月）。2026年12月23日に読み取った。
+- [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — バージョン1.0の報道記事（2025年8月）。2026年12月23日に読み取った。
+- [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — 日付のない報道記事。2026年12月23日に読み取った。
+- Newelle 1.6.2 是一款面向 Linux 桌面的免费聊天助手，采用 GPL-3.0 许可，可连接云端 AI 服务商（由服务商另行计费），也可通过 Llama.cpp 或 Ollama 运行本地模型。根据其 README，它提供语音输入与输出、与自己的文档对话、MCP 工具、长期记忆、网页搜索和终端命令执行，并通过 Flathub 安装。本点评基于官方网站及文档、GitHub 仓库及其发布说明和 Flathub 页面（均于 2026 年 12 月 23 日读取），以及三篇媒体报道（其中两篇发表于 2025 年，针对 1.0 版）。PromptQuorum 没有实际测试过这款应用。
+- **Newelle 是一款面向 Linux 桌面的免费开源（GPL-3.0）AI 助手，通过 Flathub 安装，可使用云端服务商（费用由服务商另行收取），也可使用通过 Llama.cpp 或 Ollama 运行的本地模型。** PromptQuorum 未测试过它，并且在 2026 年 12 月 23 日没有找到隐私政策、运营公司或法律声明。
+- 仓库创建于 2023 年 6 月；1.6.2 版于 2026 年 11 月 27 日发布，最近一次提交在 2026 年 12 月 18 日。
+- 默认情况下，Newelle 使用一个受限的演示 API，仅供试用；文档建议连接你自己的服务商，例如 Ollama Cloud、Groq、Google Gemini 或兼容 OpenAI 的服务。
+- 本地模型通过 Llama.cpp（默认使用 CPU，GPU 可通过应用内的安装按钮添加）或 Ollama 运行；未公布最低内存要求，但根据 1.6.0 发布说明，模型下载器会估算模型是否放得下。
+- 1.6.0 版新增了工作区、子代理、新的长期记忆、使用情况追踪，以及向第三方提供 Newelle 自带工具的 MCP 服务器；1.6.2 版增加了引导或排队发送消息的选项和依赖管理器。
+- 它在 [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) 公开开发，在 [Flathub](https://flathub.org/zh-Hans/apps/io.github.qwersyk.Newelle) 上以开发者名 Qwersyk 列为“AI chatbot”；仓库创建于 2023 年 6 月。最新版本 1.6.2 发布于 2026 年 11 月 27 日，master 分支最近一次提交在 2026 年 12 月 18 日，因此开发活跃，不适用停更项目警告。PromptQuorum 没有找到公司、地址或法律
+- 三篇媒体报道提供了外部视角，其中两篇发表于 2025 年 8 月，针对 1.0 版。Jack Wallen 在 [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) 中写道，需要 sudo 时命令执行出现了问题（“had trouble with the command execution”）。[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-deskt
+- [Flathub](https://flathub.org/zh-Hans/apps/io.github.qwersyk.Newelle)
+- nix-shell -p newelle（据 README）
+- 2026 年 12 月 23 日，PromptQuorum 在网站和仓库中都没有找到隐私政策页面。它请求了 [newelle.qsk.me/privacy](https://newelle.qsk.me/privacy)、[newelle.qsk.me/privacy-policy](https://newelle.qsk.me/privacy-policy)、[newelle.qsk.me/terms](https://newelle.qsk.me/terms)、[newelle.qsk.me/about](https://newelle.qsk.me/about)、[newelle.qsk
+- 清单来自 README、文档和 Flathub 页面。本地模型的最低内存或 GPU 要求未公布；文档称本地模型在配备独立 GPU 的高性能硬件上效果最好，不建议在没有独立 GPU 的笔记本电脑上使用，根据 1.6.0 发布说明，模型下载器会估算模型是否放得下。PromptQuorum 没有测量内存占用或速度。
+- 大小数据来自 2026 年 12 月 23 日读取的 Flathub 摘要，会随每个版本变化。本地模型需另外下载。
+- 服务商：文档推荐 Ollama Cloud、Groq、Google Gemini 以及任何兼容 OpenAI 的服务（如 OpenRouter 或 llama.cpp），并称扩展可以添加更多服务商。
+- 工具：粘贴 JSON 或在设置中添加的 MCP 服务器（HTTP 流式或 stdio；据 MCP 指南，Flatpak 中的 stdio 命令通过 flatpak-spawn 在宿主机上运行）、来自 Claude 和 Codex 的技能、扩展，以及向第三方提供 Newelle 自带工具的 MCP 服务器。
+- 默认情况下，Newelle 使用其[文档](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs)所称的演示 API；文档称其受限，仅供新用户在配置服务商之前试用，没有说明由谁运营，也没有说明发往该接口的提示内容如何处理。OMG! Ubuntu 在 2025 年 8 月报道称，该演示模型每天限 10 次回复。
+- 2026 年 12 月 23 日，PromptQuorum 在网站和仓库中都没有找到隐私政策页面。GitHub 仓库中的清单文件列出了主目录和 Flatpak 宿主访问权限，而 Flathub 元数据没有显示；据 [MCP 指南](https://newelle.qsk.me/docs/MCP-User-Guide)，随附的 Flatpak 清单允许连接宿主机，但本地覆盖设置可以将其关闭。PromptQuorum 没有检查各个构建实际授予什么。代码采用 GPL-3.0 并公开，因此数据流向可以审计。
+- **Newelle 在某些情况下并不合适，也有若干细节尚未确认。**
+- 不适合：Windows 用户，以及需要成熟 Mac 或移动应用的人。网站提供 Flathub 和标注为测试版的 macOS 页面；2026 年 12 月 23 日，PromptQuorum 没有找到 Windows 或移动版本。
+- 未确认：速度、内存占用、回答质量、语音准确度、图像质量和文档搜索质量。PromptQuorum 没有运行过该应用。
+- 未确认：目前哪些 AI 服务商和本地模型可用。文档列出了推荐的服务商，但 PromptQuorum 没有测试其中任何一个，只读了 LLM 服务商、MCP 和桌面自动化三份指南。
+- 未确认：macOS 测试版是否经过签名或公证，以及它与 Linux 版有何不同；macOS 页面在 2026 年 12 月 23 日仍显示 1.3.7 版。
+- 未确认：Flathub 版本和仓库清单文件各自授予什么权限，以及使用云端服务商或演示 API 时对话数据如何处理。
+- 未确认：谁在运营该项目、位于哪个国家、有多少人在使用。PromptQuorum 没有找到公司、法律声明或隐私政策，只读了三篇媒体报道，其中两篇发表于 2025 年 8 月，针对 1.0 版。
+- 未确认：网站所列的 Whisper 听写、Kokoro 语音和混合文档搜索等功能是否如描述那样工作。
+- 网站菜单中没有 Windows 版本。其 macOS 页面列出了标注为测试版的 Newelle.app.zip，版本 1.3.7，日期为 2026 年 4 月 21 日，而 Linux 版本是 1.6.2。PromptQuorum 没有测试其中任何一个。
+- 可以，根据 README，它能执行 AI 建议的命令。根据 README，除非授予主目录或 Flatpak 宿主访问权限，Flathub 版本被限制在自己的数据目录内；README 称授予宿主访问权限会降低安全性。据 MCP 指南，stdio 方式的 MCP 服务器通过 flatpak-spawn 在宿主机上运行。GitHub 清单文件列出了宿主访问权限，而 Flathub 元数据没有；PromptQuorum 没有检查实际适用哪一种。Linux Magazine 文章的作者曾在 1.0 版中遇到需要 sudo 的命令出现问题。
+- GitHub 列出的发布有：1.4.5（2026 年 6 月 19 日）、1.5.0（8 月 19 日）、1.6.0（10 月 15 日）、1.6.1（11 月 2 日）和 1.6.2（11 月 27 日），最近一次提交在 2026 年 12 月 18 日。通过 Flathub 安装的版本由软件中心更新。
+- 根据 README 和官网，可以：Newelle 以 GPL-3.0 开源，可免费使用。你连接的云端 AI 服务商会按各自条款另行收费，本地模型则需在应用之外另行下载。内置的演示 API 受限；据文档，它是为了让新用户在配置服务商之前试用 Newelle。PromptQuorum 没有检查各服务商的具体价格。
+- 可以，根据 README：它可以下载本地模型，并通过 Llama.cpp 或 Ollama 运行。据文档，Llama.cpp 默认在 CPU 上运行，GPU 支持可通过应用内的安装按钮添加，你也可以使用自己的 .gguf 文件或自己运行的 Ollama 实例。官方没有公布最低内存或 GPU 要求；1.6.0 的发布说明称，模型下载器会估算某个模型是否适合运行。PromptQuorum 没有用它运行过本地模型。
+- 取决于你选择的模型。使用云端服务商时，提示词会发送到其服务器；使用本地模型时，则在你自己的电脑上运行。据文档，Newelle 默认使用受限的演示 API，但没有说明其如何处理提示词。README 称维护者无法保证你的聊天数据隐私。PromptQuorum 没有找到隐私政策页面，也没有检查网络流量。
+- Flathub 将开发者列为 Qwersyk，GitHub 仓库创建于 2023 年 6 月。最新版本 1.6.2 发布于 2026 年 11 月 27 日，master 分支的最后一次提交在 2026 年 12 月 18 日。PromptQuorum 没有找到公司、法律声明或隐私政策，因此无法说明该项目位于哪个国家。
+- Newelle 能在 Ubuntu、Linux Mint 或 Zorin OS 上运行吗？
+- Flathub 将 Newelle 列为适用于 x86_64 和 aarch64 的 GNOME Platform 50 Flatpak，2025 年 8 月 [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) 的文章也将其介绍给 Ubuntu 桌面用户。PromptQuorum 没有在 Ubuntu、Linux Mint、Zorin OS 或 KDE Plasma 上安装过它，因此各发行版和桌面环境下的运行效果尚未确认。使用 Flatpak 需要在系统上配置好 Fla
+- 2026 年 12 月 23 日读取的 Flathub 摘要显示，1.6.2 版下载约 336 MB，安装后约 935 MB；如果系统中还没有所需的 GNOME 运行时，安装后还需要约 1.1 GB。本地模型需另外下载。大小会随每个版本变化，PromptQuorum 没有测量内存占用。
+- 仓库中的 [po/LINGUAS](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) 文件列出了 27 个语言代码，除英语外还包括 ar、de、es、fr、ja、ko、pt、pt_BR、zh_CN 和 zh_TW。README 警告，来自 GitHub Actions 的开发版构建中翻译无法使用。PromptQuorum 没有检查各翻译的完成程度。
+- 从纸面上看，它功能覆盖很广，开发也很活跃：1.6.2 版发布于 2026 年 11 月 27 日，最近一次提交在 2026 年 12 月 18 日。Flathub 页面显示它是没有主目录访问权限的沙盒版本，而 GitHub 清单文件列出了宿主访问权限；PromptQuorum 没有检查各个构建实际授予了哪些权限。
+- 代价也很实在：2026 年 12 月 23 日 PromptQuorum 没有找到隐私政策、公司或法律声明，默认的演示 API 受限，macOS 版本仍是测试版，PromptQuorum 也没有测试过任何功能。所读的两篇带日期的媒体报道发表于 2025 年，针对 1.0 版。建议先从小型本地模型开始，请在 Flatpak 权限中（例如用 Flatseal）确认已安装的构建实际授予了什么，并在依赖它之前确认语音、文档和工具是否满足你的使用需求。
+- [Newelle 官网](https://newelle.qsk.me) — 功能、安装途径和 macOS 页面，2026 年 12 月 23 日读取。
+- [发布说明](https://newelle.qsk.me/releases) — 1.6.2、1.6.1 和 1.6.0 版说明，2026 年 12 月 23 日读取。
+- [macOS 发布](https://newelle.qsk.me/macos/releases) — 测试版构建 1.3.7，2026 年 12 月 23 日读取。
+- [Flathub 页面](https://flathub.org/zh-Hans/apps/io.github.qwersyk.Newelle) — 软件包、许可证、版本、大小和沙盒权限，2026 年 12 月 23 日读取。
+- [GitHub 仓库](https://github.com/qwersyk/Newelle) — 许可证、创建日期和最近一次提交，2026 年 12 月 23 日读取。
+- [README](https://github.com/qwersyk/Newelle#readme) — 功能、安装和权限说明，2026 年 12 月 23 日读取。
+- [GitHub 发布](https://github.com/qwersyk/Newelle/releases) — 发布日期，2026 年 12 月 23 日读取。
+- [文档](https://newelle.qsk.me/docs) — 扩展、工具和 MCP 指南，2026 年 12 月 23 日读取。
+- [LLM 指南](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) — 演示 API、推荐服务商和本地模型，2026 年 12 月 23 日读取。
+- [MCP 指南](https://newelle.qsk.me/docs/MCP-User-Guide) — HTTP 和 stdio 服务器及 Flatpak 宿主访问，2026 年 12 月 23 日读取。
+- [翻译列表](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 个语言代码，2026 年 12 月 23 日读取。
+- [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — Jack Wallen 关于 1.0 版的媒体报道，2025 年 8 月，2026 年 12 月 23 日读取。
+- [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — 关于 1.0 版的媒体报道，2025 年 8 月，2026 年 12 月 23 日读取。
+- [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — 未标注日期的媒体概述，2026 年 12 月 23 日读取。
+- Newelle 1.6.2는 Linux 데스크톱용 무료 채팅 어시스턴트로, GPL-3.0 라이선스입니다. 클라우드 AI 제공업체(요금은 제공업체에 별도로 냅니다)에 연결하거나 Llama.cpp 또는 Ollama로 로컬 모델을 실행할 수 있습니다. README에 따르면 음성 입출력, 내 문서와의 대화, MCP 도구, 장기 기억, 웹 검색, 터미널 명령 실행을 지원하며 Flathub에서 설치합니다. 이 리뷰는 공식 웹사이트와 문서, GitHub 저장소와 릴리스 노트, Flathub 페이지를 2026년 12월 23일에 읽은 내용과, 202
+- **Newelle은 Linux 데스크톱용 무료 오픈소스(GPL-3.0) AI 어시스턴트로, Flathub에서 설치하며 클라우드 제공업체(요금은 제공업체에 별도로 냅니다)나 Llama.cpp 또는 Ollama로 실행하는 로컬 모델과 함께 사용할 수 있습니다.** PromptQuorum은 직접 테스트하지 않았으며 2026년 12월 23일에 개인정보 처리방침, 운영 회사, 법적 고지를 찾지 못했습니다.
+- 저장소는 2023년 6월에 만들어졌으며 1.6.2 버전은 2026년 11월 27일에 출시되었고 마지막 커밋은 2026년 12월 18일입니다.
+- 기본적으로 Newelle은 체험용으로 제한된 데모 API를 사용합니다. 문서는 Ollama Cloud, Groq, Google Gemini, OpenAI 호환 서비스 등 직접 쓰는 제공업체를 연결하도록 권장합니다.
+- 로컬 모델은 Llama.cpp(기본은 CPU, GPU는 앱 안의 설치 버튼으로 추가) 또는 Ollama로 실행됩니다. 최소 메모리는 공개되어 있지 않지만, 1.6.0 릴리스 노트에 따르면 모델 다운로더가 모델이 들어갈지 추정해 줍니다.
+- 1.6.0 버전에서 워크스페이스, 서브에이전트, 새로운 장기 기억, 사용량 추적, 제3자를 위한 Newelle 자체 도구 MCP 서버가 추가되었고, 1.6.2 버전에서는 메시지를 중간에 유도하거나 대기열에 넣는 옵션과 의존성 관리자가 추가되었습니다.
+- [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle)에서 공개 개발되며 [Flathub](https://flathub.org/ko/apps/io.github.qwersyk.Newelle)에는 개발자 이름 Qwersyk의 “AI chatbot”으로 등록되어 있습니다. 저장소는 2023년 6월에 만들어졌습니다. 최신 릴리스 1.6.2는 2026년 11월 27일에 나왔고 master 브랜치의 마지막 커밋은 2026년 12월 18일이므로 개발이 활발하며 방치된 프로젝트 경고는 
+- 언론 기사 3건이 외부의 시각을 보여 줍니다. 이 중 2건은 2025년 8월의 1.0 버전 기사입니다. Jack Wallen은 [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town)에서 sudo가 필요할 때 명령 실행에 문제가 있었다고 썼습니다(“had trouble with the command execution”). [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-
+- [Flathub](https://flathub.org/ko/apps/io.github.qwersyk.Newelle)
+- nix-shell -p newelle (README 기준)
+- 2026년 12월 23일에 PromptQuorum은 웹사이트와 저장소 어디에서도 개인정보 처리방침 페이지를 찾지 못했습니다. [newelle.qsk.me/privacy](https://newelle.qsk.me/privacy), [newelle.qsk.me/privacy-policy](https://newelle.qsk.me/privacy-policy), [newelle.qsk.me/terms](https://newelle.qsk.me/terms), [newelle.qsk.me/about](https://newelle.qsk.me/
+- 목록은 README, 문서, Flathub 페이지를 바탕으로 합니다. 로컬 모델의 최소 메모리나 GPU는 공개되어 있지 않으며, 문서는 전용 GPU가 있는 고성능 하드웨어에서 가장 잘 동작하고 GPU가 없는 노트북에는 권장하지 않는다고 설명합니다. 1.6.0 릴리스 노트에 따르면 모델 다운로더가 모델이 들어갈지 추정합니다. PromptQuorum은 메모리 사용량이나 속도를 측정하지 않았습니다.
+- 크기는 2026년 12월 23일에 읽은 Flathub 요약을 바탕으로 하며 릴리스마다 달라집니다. 로컬 모델은 별도로 내려받아야 합니다.
+- 제공업체: 문서는 Ollama Cloud, Groq, Google Gemini, 그리고 OpenRouter나 llama.cpp 같은 OpenAI 호환 서비스를 권장하며, 확장 기능으로 더 추가할 수 있다고 설명합니다.
+- 도구: JSON을 붙여 넣거나 설정에서 추가하는 MCP 서버(HTTP 스트리밍 또는 stdio, MCP 안내서에 따르면 Flatpak 안의 stdio 명령은 flatpak-spawn을 통해 호스트에서 실행됨), Claude와 Codex의 스킬, 확장 기능, 제3자를 위한 Newelle 자체 도구 MCP 서버.
+- 기본적으로 Newelle은 [문서](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs)가 데모 API라고 부르는 것을 사용합니다. 문서는 이를 제한적이며 새 사용자가 제공업체를 설정하기 전에 체험하기 위한 것이라고 설명하지만, 누가 운영하는지, 여기로 보낸 프롬프트가 어떻게 처리되는지는 밝히지 않습니다. OMG! Ubuntu는 2025년 8월에 데모 모델이 하루 10회 응답으로 제한되어 있다고 보도했습니다.
+- 2026년 12월 23일에 PromptQuorum은 웹사이트와 저장소 어디에서도 개인정보 처리방침 페이지를 찾지 못했습니다. GitHub 저장소의 매니페스트에는 홈 폴더와 Flatpak 호스트 접근이 나와 있지만 Flathub 메타데이터에는 표시되지 않으며, [MCP 안내서](https://newelle.qsk.me/docs/MCP-User-Guide)에 따르면 함께 배포되는 Flatpak 매니페스트는 호스트 연결을 허용하지만 로컬 재정의로 끌 수 있습니다. 각 빌드가 실제로 무엇을 허용하는지는 PromptQuorum이 살펴보지 않
+- 적합하지 않음: Windows 사용자, 완성도 높은 Mac 또는 모바일 앱이 필요한 분. 웹사이트에는 Flathub와 베타로 표시된 macOS 페이지가 있으며, 2026년 12월 23일에 PromptQuorum은 Windows나 모바일 빌드를 찾지 못했습니다.
+- 확인하지 못함: 현재 어떤 AI 제공업체와 로컬 모델이 동작하는지. 문서가 권장 제공업체를 나열하지만 PromptQuorum은 그중 어느 것도 시험하지 않았고, LLM 제공업체, MCP, 데스크톱 자동화 안내서만 읽었습니다.
+- 확인하지 못함: macOS 베타가 서명 또는 공증되었는지, Linux 버전과 어떻게 다른지. macOS 페이지는 2026년 12월 23일에도 1.3.7 버전을 보여 주었습니다.
+- 확인하지 못함: Flathub 빌드와 저장소 매니페스트가 각각 무엇을 허용하는지, 클라우드 제공업체나 데모 API를 쓸 때 대화 데이터가 어떻게 처리되는지.
+- 확인하지 못함: 프로젝트를 누가 운영하는지, 어느 나라에 기반을 두는지, 사용자가 몇 명인지. PromptQuorum은 회사, 법적 고지, 개인정보 처리방침을 찾지 못했고 언론 기사 3건만 읽었으며, 그중 2건은 2025년 8월의 1.0 버전 기사입니다.
+- 웹사이트 메뉴에는 Windows 빌드가 없습니다. macOS 페이지에는 베타로 표시된 Newelle.app.zip, 버전 1.3.7(2026년 4월 21일)이 나와 있으며, Linux 버전은 1.6.2입니다. PromptQuorum은 둘 다 테스트하지 않았습니다.
+- 네, README에 따르면 AI가 제안한 명령을 실행할 수 있습니다. README에 따르면 홈 폴더나 Flatpak 호스트 접근을 허용하지 않는 한 Flathub 버전은 자체 데이터 폴더로 제한되며, README는 호스트 접근이 보안을 낮춘다고 설명합니다. MCP 안내서에 따르면 stdio MCP 서버는 flatpak-spawn을 통해 호스트에서 실행됩니다. GitHub 매니페스트에는 호스트 접근이 나와 있지만 Flathub 메타데이터에는 없으며, 실제로 어느 쪽이 적용되는지는 PromptQuorum이 살펴보지 않았습니다. Linu
+- GitHub에는 1.4.5(2026년 6월 19일), 1.5.0(8월 19일), 1.6.0(10월 15일), 1.6.1(11월 2일), 1.6.2(11월 27일) 릴리스가 나와 있고, 마지막 커밋은 2026년 12월 18일입니다. Flathub로 설치한 경우 소프트웨어 센터에서 업데이트됩니다.
+- README와 웹사이트에 따르면 그렇습니다. Newelle은 GPL-3.0 오픈소스이며 무료로 사용할 수 있습니다. 연결하는 클라우드 AI 제공업체는 각자의 약관에 따라 별도로 요금을 청구하며, 로컬 모델은 앱과 별도로 내려받습니다. 내장 데모 API는 제한적이며, 문서에 따르면 새 사용자가 제공업체를 설정하기 전에 Newelle을 체험하기 위한 것입니다. 개별 제공업체의 요금은 PromptQuorum이 살펴보지 않았습니다.
+- 네, README에 따르면 로컬 모델을 내려받아 Llama.cpp 또는 Ollama로 실행할 수 있습니다. 문서에 따르면 Llama.cpp는 기본적으로 CPU에서 실행되고, GPU 지원은 앱 안의 설치 버튼으로 추가하며, 직접 가진 .gguf 파일이나 직접 운영하는 Ollama 인스턴스도 쓸 수 있습니다. 최소 메모리나 GPU 요건은 공개되어 있지 않으며, 1.6.0 릴리스 노트에 따르면 모델 다운로더가 모델이 들어맞는지 추정해 줍니다. 로컬 모델은 PromptQuorum이 실행해 보지 않았습니다.
+- 선택한 모델에 따라 다릅니다. 클라우드 제공업체는 자사 서버에서 프롬프트를 받고, 로컬 모델은 사용자의 컴퓨터에서 실행됩니다. 문서에 따르면 Newelle은 기본적으로 제한된 데모 API를 사용하지만 그 처리 방식은 설명하지 않습니다. README에 따르면 유지관리자는 채팅 데이터의 프라이버시를 보장할 수 없습니다. PromptQuorum은 개인정보 처리방침 페이지를 찾지 못했고 네트워크 트래픽도 점검하지 않았습니다.
+- Flathub에는 개발자가 Qwersyk로 나와 있고, GitHub 저장소는 2023년 6월에 만들어졌습니다. 최신 릴리스 1.6.2는 2026년 11월 27일에 나왔고 master 브랜치의 마지막 커밋은 2026년 12월 18일입니다. PromptQuorum은 회사, 법적 고지, 개인정보 처리방침을 찾지 못해 프로젝트가 어느 나라에 기반을 두는지 말할 수 없습니다.
+- Newelle은 Ubuntu, Linux Mint, Zorin OS에서 동작합니까?
+- Flathub는 Newelle을 x86_64와 aarch64용 GNOME Platform 50 Flatpak으로 등록하고 있으며, 2025년 8월의 [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) 기사는 Ubuntu 데스크톱용으로 소개했습니다. PromptQuorum은 Ubuntu, Linux Mint, Zorin OS, KDE Plasma 어디에도 설치해 보지 않았으므로 배포판과 데스크톱 환경별 동작 여부는 확인되지 않았
+- 2026년 12월 23일에 읽은 Flathub 요약에 따르면 1.6.2 버전은 내려받기 약 336 MB, 설치 후 약 935 MB입니다. 필요한 GNOME 런타임이 아직 없다면 설치 후 약 1.1 GB가 더 필요합니다. 로컬 모델은 별도로 내려받아야 합니다. 크기는 릴리스마다 달라지며, PromptQuorum은 메모리 사용량을 측정하지 않았습니다.
+- Newelle 인터페이스는 한국어를 지원합니까?
+- 저장소의 [po/LINGUAS](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) 파일에는 27개 언어 코드가 있으며, 영어 외에 ko를 포함해 ar, de, es, fr, ja, pt, pt_BR, zh_CN, zh_TW가 있습니다. README는 GitHub Actions 개발 빌드에서는 번역이 동작하지 않는다고 경고합니다. PromptQuorum은 한국어를 포함한 각 번역이 얼마나 완성되어 있는지는 살펴보지 않았습니다.
+- 문서상으로는 폭넓은 기능을 갖추었고 개발도 활발합니다. 1.6.2 버전은 2026년 11월 27일, 커밋은 2026년 12월 18일에 있었습니다. Flathub 페이지는 홈 폴더 접근이 없는 샌드박스 빌드를 보여 주지만 GitHub 매니페스트에는 호스트 접근이 나와 있습니다. 각 빌드가 실제로 어떤 권한을 부여하는지는 PromptQuorum이 살펴보지 않았습니다.
+- 단점도 분명합니다. PromptQuorum은 2026년 12월 23일에 개인정보 처리방침, 회사, 법적 고지를 찾지 못했고, 기본 데모 API는 제한적이며, macOS 버전은 베타이고, PromptQuorum은 아무것도 테스트하지 않았습니다. 읽은 날짜 있는 언론 기사 2건은 2025년의 1.0 버전 기사입니다. 작은 로컬 모델로 시작하고 Flatseal 같은 도구로 설치된 빌드가 실제로 무엇을 허용하는지 Flatpak 권한에서 확인하고, 음성, 문서, 도구가 내 용도에 맞게 동작하는지 확인한 뒤에 의존하십시오.
+- [Newelle 웹사이트](https://newelle.qsk.me) — 기능, 설치 경로, macOS 페이지. 2026년 12월 23일에 읽은 내용.
+- [릴리스 노트](https://newelle.qsk.me/releases) — 1.6.2, 1.6.1, 1.6.0 버전 노트. 2026년 12월 23일에 읽은 내용.
+- [macOS 릴리스](https://newelle.qsk.me/macos/releases) — 베타 빌드 1.3.7. 2026년 12월 23일에 읽은 내용.
+- [Flathub 페이지](https://flathub.org/ko/apps/io.github.qwersyk.Newelle) — 패키지, 라이선스, 버전, 크기, 샌드박스 권한. 2026년 12월 23일에 읽은 내용.
+- [GitHub 저장소](https://github.com/qwersyk/Newelle) — 라이선스, 생성일, 마지막 커밋. 2026년 12월 23일에 읽은 내용.
+- [README](https://github.com/qwersyk/Newelle#readme) — 기능, 설치, 권한 관련 안내. 2026년 12월 23일에 읽은 내용.
+- [GitHub 릴리스](https://github.com/qwersyk/Newelle/releases) — 릴리스 날짜. 2026년 12월 23일에 읽은 내용.
+- [문서](https://newelle.qsk.me/docs) — 확장 기능, 도구, MCP 안내. 2026년 12월 23일에 읽은 내용.
+- [LLM 안내서](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) — 데모 API, 권장 제공업체, 로컬 모델. 2026년 12월 23일에 읽은 내용.
+- [MCP 안내서](https://newelle.qsk.me/docs/MCP-User-Guide) — HTTP·stdio 서버와 Flatpak 호스트 접근. 2026년 12월 23일에 읽은 내용.
+- [번역 목록](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27개 언어 코드. 2026년 12월 23일에 읽은 내용.
+- [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — Jack Wallen의 1.0 버전 기사, 2025년 8월. 2026년 12월 23일에 읽은 내용.
+- [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — 1.0 버전 기사, 2025년 8월. 2026년 12월 23일에 읽은 내용.
+- [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — 날짜가 없는 언론 개요. 2026년 12월 23일에 읽은 내용.
+- Newelle 1.6.2 مساعد دردشة مجاني بترخيص GPL-3.0 لسطح مكتب Linux، يتصل بمزودي ذكاء اصطناعي سحابيين (يحاسبون بشكل منفصل) أو يشغّل نماذج محلية عبر Llama.cpp أو Ollama. وبحسب ملف README، يضيف إدخال الصوت وإخراجه، والدردشة مع مستنداتك، وأدوات MCP، وذاكرة طويلة الأمد، والبحث في الويب، وتنفيذ أوامر الطرفية،
+- **Newelle مساعد ذكاء اصطناعي مجاني ومفتوح المصدر (GPL-3.0) لسطح مكتب Linux، يُثبَّت من Flathub ويعمل مع مزودين سحابيين (يحاسبون بشكل منفصل) أو مع نماذج محلية عبر Llama.cpp أو Ollama.** لم تختبره PromptQuorum، ولم تجد في 23 ديسمبر 2026 سياسة خصوصية ولا شركة ولا بيانات قانونية.
+- أُنشئ المستودع في يونيو 2023؛ صدر الإصدار 1.6.2 في 27 نوفمبر 2026، وكان آخر commit في 18 ديسمبر 2026.
+- ما لم تتمكن PromptQuorum من تأكيده
+- يستخدم Newelle افتراضيًا واجهة تجريبية محدودة (demo API) مخصصة للتجربة؛ وتوصي وثائقه بربط مزوّدك الخاص، مثل Ollama Cloud أو Groq أو Google Gemini أو أي خدمة متوافقة مع OpenAI.
+- تعمل النماذج المحلية عبر Llama.cpp (على المعالج افتراضيًا، ووحدة GPU عبر زر تثبيت داخل التطبيق) أو Ollama؛ لا يُنشر حد أدنى للذاكرة، لكن منزّل النماذج يقدّر ما إذا كان النموذج سيتسع، بحسب ملاحظات الإصدار 1.6.0.
+- أضاف الإصدار 1.6.0 مساحات عمل ووكلاء فرعيين وذاكرة طويلة الأمد جديدة وتتبعًا للاستخدام وخادم MCP يوفّر أدوات Newelle الخاصة لأطراف ثالثة؛ وأضاف الإصدار 1.6.2 خيار توجيه الرسائل أو وضعها في قائمة انتظار ومدير اعتماديات.
+- يُطوَّر علنًا على [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) ويُدرج في [Flathub](https://flathub.org/ar/apps/io.github.qwersyk.Newelle) بوصفه «AI chatbot» باسم المطوّر Qwersyk؛ وأُنشئ المستودع في يونيو 2023. صدر أحدث إصدار، 1.6.2، في 27 نوفمبر 2026، وكان آخر commit على فرع mast
+- تقدّم ثلاث مقالات صحفية رأيًا خارجيًا، اثنتان منها عن الإصدار 1.0 وتعودان إلى أغسطس 2025. كتب Jack Wallen في [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) أنه واجه مشكلة في تنفيذ الأوامر عندما كان sudo مطلوبًا («had trouble with the command execution»)
+- [Flathub](https://flathub.org/ar/apps/io.github.qwersyk.Newelle)
+- nix-shell -p newelle (بحسب README)
+- في 23 ديسمبر 2026 لم تجد PromptQuorum صفحة لسياسة الخصوصية في الموقع ولا في المستودع. وطلبت [newelle.qsk.me/privacy](https://newelle.qsk.me/privacy)، [newelle.qsk.me/privacy-policy](https://newelle.qsk.me/privacy-policy)، [newelle.qsk.me/terms](https://newelle.qsk.me/terms)، [newelle.qsk.me/about](h
+- القائمة مأخوذة من README والوثائق وصفحة Flathub. لا يُنشر حد أدنى للذاكرة أو لوحدة GPU للنماذج المحلية؛ وتذكر الوثائق أنها تعمل بأفضل شكل على عتاد قوي مزوّد بوحدة GPU مخصصة ولا يُنصح بها على الحواسيب المحمولة التي لا تملك واحدة، وبحسب ملاحظات الإصدار 1.6.0 يقدّر منزّل النماذج ما إذا كان النموذج سيتس
+- افتراضيًا CPU؛ GPU بتثبيت داخل التطبيق
+- الأحجام مأخوذة من ملخص Flathub الذي قُرئ في 23 ديسمبر 2026 وتتغير مع كل إصدار. وتُنزَّل النماذج المحلية بالإضافة إلى ذلك.
+- المزودون: توصي الوثائق بـ Ollama Cloud وGroq وGoogle Gemini وأي خدمة متوافقة مع OpenAI مثل OpenRouter أو llama.cpp، وتذكر أن الإضافات قادرة على إضافة المزيد.
+- الأدوات: خوادم MCP تُضاف بلصق JSON الخاص بها أو من الإعدادات، عبر HTTP المتدفق أو stdio (بحسب دليل MCP تعمل أوامر stdio في Flatpak على المضيف عبر flatpak-spawn)، ومهارات من Claude وCodex، وإضافات، وخادم MCP يوفّر أدوات Newelle الخاصة لأطراف ثالثة.
+- يستخدم Newelle افتراضيًا ما تسميه [وثائقه](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) واجهة تجريبية (demo API)، وتصفها بأنها محدودة ومخصصة فقط ليجرّب المستخدمون الجدد Newelle قبل إعداد مزوّد؛ ولا تذكر الوثائق من يشغّلها ولا كيف تُعالَج المطالبات المرسلة إليها. وأفاد OMG! Ubuntu في
+- في 23 ديسمبر 2026 لم تجد PromptQuorum صفحة لسياسة الخصوصية لا في الموقع ولا في المستودع. ويذكر ملف manifest في مستودع GitHub وصولًا إلى المجلد الرئيسي وإلى مضيف Flatpak، بينما لا تُظهر بيانات Flathub أيًّا منهما؛ وبحسب [دليل MCP](https://newelle.qsk.me/docs/MCP-User-Guide) يسمح manifest الخاص بـ Fla
+- ما لم تتمكن PromptQuorum من تأكيده
+- **لا يناسب Newelle بعض الحالات، وتبقى عدة تفاصيل غير مؤكدة.**
+- غير مناسب: مستخدمو Windows ومن يحتاجون إلى تطبيق متقن لنظام Mac أو للجوال. يوفّر الموقع Flathub وصفحة macOS موسومة بأنها تجريبية، ولم تجد PromptQuorum في 23 ديسمبر 2026 بناءً لـ Windows ولا للجوال.
+- غير مؤكد: السرعة واستهلاك الذاكرة وجودة الإجابات ودقة الصوت وجودة الصور وجودة البحث في المستندات. لم تشغّل PromptQuorum التطبيق.
+- غير مؤكد: أي مزودي ذكاء اصطناعي ونماذج محلية تعمل اليوم. تذكر الوثائق مزودين موصى بهم، لكن PromptQuorum لم تجرّب أيًّا منهم وقرأت فقط الأدلة الخاصة بمزودي LLM وMCP وأتمتة سطح المكتب.
+- غير مؤكد: هل نسخة macOS التجريبية موقَّعة أو موثَّقة (notarized)، وكيف تختلف عن نسخة Linux؛ وكانت صفحة macOS ما زالت تعرض الإصدار 1.3.7 في 23 ديسمبر 2026.
+- غير مؤكد: ما الذي يمنحه كل من بناء Flathub وملف manifest في المستودع، وكيف تُعالَج بيانات المحادثات عند استخدام مزوّد سحابي أو الواجهة التجريبية.
+- غير مؤكد: من يدير المشروع، وفي أي دولة يقع، وكم عدد مستخدميه. لم تجد PromptQuorum شركة أو بيانات قانونية أو سياسة خصوصية، وقرأت ثلاث مقالات صحفية فقط، اثنتان منها من أغسطس 2025 عن الإصدار 1.0.
+- غير مؤكد: هل تعمل الميزات المذكورة في الموقع، مثل إملاء Whisper وصوت Kokoro والبحث الهجين في المستندات، كما هو موصوف.
+- لا توفّر قائمة الموقع بناءً لـ Windows. وتسرد صفحة macOS الملف Newelle.app.zip موسومًا بأنه تجريبي، الإصدار 1.3.7 بتاريخ 21 أبريل 2026، بينما إصدار Linux هو 1.6.2. لم تختبر PromptQuorum أيًّا منهما.
+- نعم، بحسب README يستطيع تنفيذ الأوامر التي يقترحها الذكاء الاصطناعي. بحسب README تقتصر نسخة Flathub على مجلد بياناتها ما لم تمنح وصولًا إلى المجلد الرئيسي أو إلى مضيف Flatpak، وهو ما يقلل الأمان بحسب README. وبحسب دليل MCP تعمل خوادم MCP عبر stdio على المضيف باستخدام flatpak-spawn. يذكر manifest في 
+- يسرد GitHub الإصدار 1.4.5 في 19 يونيو، و1.5.0 في 19 أغسطس، و1.6.0 في 15 أكتوبر، و1.6.1 في 2 نوفمبر، و1.6.2 في 27 نوفمبر 2026، وكان آخر commit في 18 ديسمبر 2026. وتُحدَّث نسخ Flathub عبر مركز البرامج.
+- بحسب README والموقع، نعم: Newelle مفتوح المصدر بترخيص GPL-3.0 ويمكن استخدامه مجانًا. أما مزودو الذكاء الاصطناعي السحابيون الذين تربطهم به فيحاسبونك بشكل منفصل وفق شروطهم، وتُنزَّل النماذج المحلية إضافةً إلى التطبيق. والواجهة التجريبية المدمجة محدودة؛ وبحسب الوثائق هي موجودة ليجرّب المستخدمون الجدد N
+- نعم، بحسب README: يمكنه تنزيل نماذج محلية وتشغيلها عبر Llama.cpp أو Ollama. وبحسب الوثائق يعمل Llama.cpp على المعالج افتراضيًا، ويُضاف دعم GPU بزر تثبيت داخل التطبيق، ويمكنك استخدام ملفات .gguf الخاصة بك أو نسخة Ollama تديرها بنفسك. لا يُنشر حد أدنى للذاكرة أو لوحدة GPU؛ وبحسب ملاحظات الإصدار 1.6.0 
+- يعتمد ذلك على النموذج الذي تختاره. يتلقى المزود السحابي مطالباتك على خوادمه، بينما يعمل النموذج المحلي على حاسوبك. وبحسب الوثائق يستخدم Newelle افتراضيًا واجهة تجريبية محدودة ولا تذكر كيف تعالج المطالبات. بحسب README لا يستطيع القائمون على الصيانة ضمان خصوصية بيانات محادثاتك. لم تجد PromptQuorum صفح
+- يذكر Flathub المطوّر Qwersyk، وأُنشئ مستودع GitHub في يونيو 2023. ظهر أحدث إصدار 1.6.2 في 27 نوفمبر 2026، وكان آخر commit في فرع master في 18 ديسمبر 2026. لم تجد PromptQuorum شركة أو بيانات قانونية أو سياسة خصوصية، فلا تستطيع القول في أي بلد يقع المشروع.
+- هل يعمل Newelle على Ubuntu أو Linux Mint أو Zorin OS؟
+- يدرج Flathub تطبيق Newelle بوصفه حزمة Flatpak لمنصة GNOME 50 لمعماريتي x86_64 وaarch64، وقدّمه مقال في [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) في أغسطس 2025 لسطح مكتب Ubuntu. لم تثبّته PromptQuorum على Ubuntu أو Linux Mint أو Zorin OS أو KDE Plasma، ل
+- يذكر ملخص Flathub الذي قُرئ في 23 ديسمبر 2026 للإصدار 1.6.2 نحو 336 MB للتنزيل ونحو 935 MB بعد التثبيت؛ وتحتاج بيئة GNOME المطلوبة إلى نحو 1.1 GB بعد التثبيت إن لم تكن موجودة. وتُنزَّل النماذج المحلية بشكل منفصل. تتغير الأحجام مع كل إصدار، ولم تقِس PromptQuorum استهلاك الذاكرة.
+- يسرد ملف [po/LINGUAS](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) في المستودع 27 رمز لغة، منها ar وde وes وfr وja وko وpt وpt_BR وzh_CN وzh_TW إلى جانب الإنجليزية. ويحذّر README من أن الترجمات لا تعمل في بناءات التطوير القادمة من GitHub Actions. لم تفحص PromptQuorum مدى اكتمال كل ترجم
+- على الورق يغطي الكثير، والتطوير نشط: الإصدار 1.6.2 في 27 نوفمبر 2026 وcommit في 18 ديسمبر 2026. وتُظهر صفحة Flathub بناءً معزولًا دون وصول إلى المجلد الرئيسي، بينما يذكر manifest في GitHub وصولًا إلى المضيف؛ ولم تفحص PromptQuorum ما يمنحه كل بناء.
+- المقايضات حقيقية: لم تجد PromptQuorum في 23 ديسمبر 2026 سياسة خصوصية ولا شركة ولا بيانات قانونية، والواجهة التجريبية الافتراضية محدودة، ونسخة macOS تجريبية، ولم تختبر PromptQuorum شيئًا. والمقالان الصحفيان المؤرَّخان اللذان قُرئا من 2025 ويتناولان الإصدار 1.0. ابدأ بنموذج محلي صغير، وراجع أذونات Fla
+- [موقع Newelle](https://newelle.qsk.me) — الميزات وطرق التثبيت وصفحة macOS، قُرئ في 23 ديسمبر 2026.
+- [ملاحظات الإصدارات](https://newelle.qsk.me/releases) — ملاحظات الإصدارات 1.6.2 و1.6.1 و1.6.0، قُرئ في 23 ديسمبر 2026.
+- [إصدارات macOS](https://newelle.qsk.me/macos/releases) — البناء التجريبي 1.3.7، قُرئ في 23 ديسمبر 2026.
+- [صفحة Flathub](https://flathub.org/ar/apps/io.github.qwersyk.Newelle) — الحزمة والترخيص والإصدارات والأحجام وأذونات البيئة المعزولة، قُرئ في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/qwersyk/Newelle) — الترخيص وتاريخ الإنشاء وآخر commit، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/qwersyk/Newelle#readme) — الميزات والتثبيت وملاحظات الأذونات، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/qwersyk/Newelle/releases) — تواريخ الإصدارات، قُرئ في 23 ديسمبر 2026.
+- [الوثائق](https://newelle.qsk.me/docs) — أدلة الإضافات والأدوات وMCP، قُرئ في 23 ديسمبر 2026.
+- [دليل LLM](https://newelle.qsk.me/docs/User-guide-to-the-available-LLMs) — الواجهة التجريبية والمزودون الموصى بهم والنماذج المحلية، قُرئ في 23 ديسمبر 2026.
+- [دليل MCP](https://newelle.qsk.me/docs/MCP-User-Guide) — خوادم HTTP وstdio ووصول مضيف Flatpak، قُرئ في 23 ديسمبر 2026.
+- [قائمة الترجمات](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 رمز لغة، قُرئ في 23 ديسمبر 2026.
+- [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — مقال Jack Wallen عن الإصدار 1.0، أغسطس 2025، قُرئ في 23 ديسمبر 2026.
+- [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — مقال عن الإصدار 1.0، أغسطس 2025، قُرئ في 23 ديسمبر 2026.
+- [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — نظرة صحفية بلا تاريخ، قُرئ في 23 ديسمبر 2026.
