@@ -1,0 +1,193 @@
+
+## 2026-12-23 (vs ff3a9783529522100f3d093f8564d8dadd9497d7)
+- Local LLM Software Hub: Use Cases, Apps & Guides 2026
+- Lokale LLM-Software 2026: Apps, Guides und Verzeichnis
+- Logiciels LLM locaux 2026 : applis, guides et annuaire
+- ローカルLLMソフトウェアハブ2026：用途別おすすめアプリ
+- 本地 LLM 软件 2026：按用途选应用、指南与工具目录
+- LLM local y privado 2026: software, apps y guías por uso
+- LLM local 2026: software, apps e guias por caso de uso
+- برمجيات LLM المحلية 2026: تطبيقات وأدلة حسب الاستخدام
+- 로컬 LLM 활용 가이드 2026: 용도별 앱 추천과 도구
+- Local LLM software by use case: coding, RAG, agents, mobile, voice and images. Setup guides, app reviews and a directory of ${toolCount} local AI tools.
+- Lokale LLM-Software nach Anwendungsfall: Coding, RAG, Agenten, Mobile und Sprache. Setup-Guides, App-Reviews, DSGVO-Hinweise und ${toolCount} Tools im Verzeichnis.
+- Logiciels LLM locaux par cas d'usage : code, RAG, agents, mobile et voix. Guides d'installation, avis d'applis, repères RGPD et annuaire de ${toolCount} outils.
+- コーディング、RAG、エージェント、スマホ、音声、画像などの用途別に、ローカルLLMのおすすめアプリ、導入ガイド、レビュー、${toolCount}件のツールディレクトリをまとめたハブです。
+- 按编程、RAG、智能体、手机、语音和图像等用途整理本地 LLM 软件：安装指南、应用评测、各地区数据合规要点，以及收录 ${toolCount} 款工具的目录。
+- Software de LLM local y privado por caso de uso: código, RAG, agentes, móvil y voz. Guías, reseñas de apps, RGPD y un directorio de ${toolCount} herramientas.
+- Software de LLM local por caso de uso: código, RAG, agentes, celular e voz. Guias de instalação, análises de apps, LGPD e um diretório com ${toolCount} ferramentas.
+- برمجيات LLM المحلية حسب حالة الاستخدام: البرمجة وRAG والوكلاء والهاتف والصوت والصور. أدلة إعداد ومراجعات تطبيقات ودليل يضم ${toolCount} أداة.
+- 코딩, RAG, 에이전트, 모바일, 음성, 이미지 등 용도별 로컬 LLM 활용법과 앱 추천, 설치 가이드, 리뷰, ${toolCount}개 도구 디렉터리를 한곳에 모았습니다.
+- ChatGPT-like apps you download and run. No terminal required. Our recommended starting point for beginners. LM Studio, Jan, and GPT4All tested side-by-side for speed, UX, and privacy.
+- Personal knowledge bases indexed and searched on your own device. AnythingLLM, PrivateGPT, and Open WebUI tested on real corpora. Embedding-model picks for legal, research, and technical content.
+- MCP, tool calling, autonomous agents — the 2026 frontier. Honest reports on what runs reliably (and what still fails). Replacing Zapier with self-hosted agents, plus patterns for EU data-protection requirements.
+- ChatGPT-ähnliche Apps, die Sie herunterladen und direkt starten. Kein Terminal erforderlich. Unser empfohlener Einstieg für Einsteiger. LM Studio, Jan und GPT4All im direkten Vergleich für Geschwindigkeit, Benutzerfreundlichkeit und Datenschutz.
+- Persönliche Wissensdatenbanken, die auf Ihrem eigenen Gerät indexiert und durchsucht werden. AnythingLLM, PrivateGPT und Open WebUI an echten Korpora getestet. Embedding-Modell-Empfehlungen für rechtliche, wissenschaftliche und technische Inhalte.
+- MCP, Tool-Calling, autonome Agenten — die Grenze von 2026. Ehrliche Berichte darüber, was zuverlässig läuft (und was noch scheitert). Zapier durch selbst gehostete Agenten ersetzen, dazu Muster für Anforderungen des EU-Datenschutzrechts.
+- Applications de type ChatGPT que vous téléchargez et exécutez. Pas de terminal requis. Le point de départ que nous recommandons aux débutants. LM Studio, Jan et GPT4All testés côte à côte pour la vitesse, l\'UX et la confidentialité.
+- Bases de connaissances personnelles indexées et interrogées sur votre propre appareil. AnythingLLM, PrivateGPT et Open WebUI testés sur des corpus réels. Choix de modèles d\'embedding pour le contenu juridique, de recherche et technique.
+- MCP, tool-calling, agents autonomes — la frontière 2026. Rapports honnêtes sur ce qui fonctionne fiablement (et ce qui échoue encore). Remplacez Zapier par des agents auto-hébergés, avec des modèles adaptés aux exigences européennes de protection des données.
+- ChatGPT風アプリをダウンロードして実行。ターミナルは不要です。初心者におすすめの入口です。LM Studio、Jan、GPT4Allを速度、UX、プライバシーについて並べて比較。
+- 自分のデバイス上でインデックス化・検索する個人知識ベース。AnythingLLM、PrivateGPT、Open WebUIを実際のコーパスでテスト。法律、研究、技術コンテンツ向けの埋め込みモデルピック。
+- MCP、ツール呼び出し、自律エージェント — 2026年のフロンティア。何が確実に実行され、何がまだ失敗しているかについての誠実なレポート。Zapierをセルフホスト型エージェントに置き換える方法と、EUのデータ保護要件に対応するためのパターン。
+- 您下载并运行的ChatGPT风应用。无需终端。我们推荐给初学者的入门选择。LM Studio、Jan和GPT4All在速度、用户体验和隐私方面并排测试。
+- 在你自己的设备上建立索引和检索的个人知识库。AnythingLLM、PrivateGPT和Open WebUI在真实语料库中测试。法律、研究和技术内容的嵌入模型选择。
+- MCP、工具调用、自主代理 — 2026年前沿。诚实报告什么可靠运行（什么仍然失败）。用自托管代理替代Zapier，以及应对欧盟数据保护要求的模式。
+- Aplicaciones tipo ChatGPT que descargas y ejecutas. Sin terminal requerido. El punto de partida que recomendamos para principiantes. LM Studio, Jan y GPT4All probadas lado a lado para velocidad, UX y privacidad.
+- Bases de conocimiento personales que se indexan y consultan en tu propio dispositivo. AnythingLLM, PrivateGPT y Open WebUI probadas en corpus reales. Selecciones de modelos de embedding para contenido legal, investigativo y técnico.
+- MCP, tool-calling, agentes autónomos — la frontera de 2026. Reportes honestos sobre qué se ejecuta confiablemente (y qué aún falla). Reemplaza Zapier con agentes autoalojados, además de patrones para los requisitos europeos de protección de datos.
+- Apps tipo ChatGPT que você baixa e roda. Sem terminal. O ponto de partida que recomendamos para iniciantes. LM Studio, Jan e GPT4All testados lado a lado em velocidade, UX e privacidade.
+- Bases de conhecimento pessoais indexadas e consultadas no seu próprio dispositivo. AnythingLLM, PrivateGPT e Open WebUI testados em corpora reais. Escolhas de modelos de embedding para conteúdo jurídico, de pesquisa e técnico.
+- MCP, tool-calling, agentes autônomos — a fronteira de 2026. Relatos honestos sobre o que roda de forma confiável (e o que ainda falha). Substituir o Zapier por agentes auto-hospedados, além de padrões para os requisitos europeus de proteção de dados.
+- 다운로드하면 바로 실행되는 ChatGPT 스타일 앱. 터미널 불필요. 초보자에게 추천하는 시작점. LM Studio, Jan, GPT4All을 속도·UX·개인정보 보호 기준으로 비교 테스트.
+- 내 기기에서 색인하고 검색하는 개인 지식 베이스. AnythingLLM, PrivateGPT, Open WebUI를 실제 문서로 테스트. 법률·연구·기술 콘텐츠에 맞는 임베딩 모델 추천.
+- MCP, 도구 호출, 자율 에이전트 — 2026년의 최전선. 안정적으로 작동하는 것(과 여전히 실패하는 것)에 대한 솔직한 보고서. Zapier를 셀프호스팅 에이전트로 교체하는 방법과 EU 데이터 보호 요건에 대응하는 패턴.
+- تطبيقات شبيهة بـ ChatGPT تنزّلها وتشغّلها مباشرة. لا يحتاج إلى واجهة أوامر. نقطة البداية التي نوصي بها للمبتدئين. اختبار LM Studio وJan وGPT4All جنباً إلى جنب من حيث السرعة وتجربة الاستخدام والخصوصية.
+- قواعد معرفة شخصية تُفهرَس ويُبحث فيها على جهازك أنت. اختبار AnythingLLM وPrivateGPT وOpen WebUI على مجموعات مستندات حقيقية. اختيارات نماذج التضمين للمحتوى القانوني والبحثي والتقني.
+- بروتوكول MCP، استدعاء الأدوات، الوكلاء المستقلون — الحدود الأمامية لعام 2026. تقارير صريحة عمّا يعمل بموثوقية (وما يستمر في الفشل). استبدال Zapier بوكلاء مستضافة ذاتياً، مع أنماط لتلبية متطلبات حماية البيانات الأوروبية.
+- This hub sorts local LLM software by use case: chat, documents (RAG), coding, agents, mobile, voice and images.
+- Each topic links its setup guides, comparisons and app reviews, and the directory lists every tool with its licence and a link.
+- Our recommended entry points: LM Studio (beginners), Ollama + Open WebUI (balance), Continue.dev (coders).
+- The biggest 2026 shift: coding agents and IDE extensions that call a local model instead of a metered cloud API.
+- Phones with 8 GB RAM or more run 3B–4B models such as Phi-4 Mini at usable speed; tablets and NPUs extend local AI to the edge.
+- Dieser Hub ordnet lokale LLM-Software nach Anwendungsfall: Chat, Dokumente (RAG), Coding, Agenten, Mobile, Sprache und Bilder.
+- Jedes Thema verlinkt Setup-Guides, Vergleiche und App-Reviews, und das Verzeichnis listet jedes Tool mit Lizenz und Link.
+- Unsere empfohlenen Einstiegspunkte: LM Studio (Einsteiger), Ollama + Open WebUI (ausgewogen), Continue.dev (Entwickler).
+- Größter Wandel 2026: Coding-Agenten und IDE-Erweiterungen, die ein lokales Modell statt einer nach Verbrauch abgerechneten Cloud-API nutzen.
+- Smartphones ab 8 GB RAM führen 3B–4B-Modelle wie Phi-4 Mini in brauchbarer Geschwindigkeit aus; Tablets und NPUs bringen lokale KI an den Rand des Netzes.
+- Ce hub classe les logiciels LLM locaux par cas d\'usage : chat, documents (RAG), code, agents, mobile, voix et images.
+- Chaque sujet renvoie à ses guides d\'installation, comparatifs et avis d\'applications, et l\'annuaire liste chaque outil avec sa licence et un lien.
+- Plus grand changement 2026 : des agents de code et des extensions d\'IDE qui appellent un modèle local au lieu d\'une API cloud facturée à l\'usage.
+- Les téléphones de 8 Go de RAM ou plus exécutent des modèles 3B–4B comme Phi-4 Mini à une vitesse utilisable ; tablettes et NPU étendent l\'IA locale à l\'edge.
+- このハブでは、ローカルLLMソフトウェアをチャット、文書検索（RAG）、コーディング、エージェント、スマホ、音声、画像の用途別に整理しています。
+- 各トピックから導入ガイド、比較、アプリレビューに進め、ディレクトリでは全ツールをライセンスとリンク付きで一覧できます。
+- 2026年最大の変化: 従量課金のクラウドAPIの代わりにローカルモデルを呼び出すコーディングエージェントとIDE拡張機能。
+- RAM 8 GB以上のスマートフォンなら、Phi-4 Miniなど3B～4Bのモデルが実用的な速度で動きます。タブレットやNPUでもローカルAIが使えます。
+- プライバシー、コスト削減、オフラインでの信頼性が導入を後押しする3つの要因です。
+- 本中心按用途整理本地 LLM 软件：聊天、文档检索（RAG）、编程、智能体、手机、语音和图像。
+- 每个主题都链接到安装指南、对比和应用评测，目录列出每款工具及其许可证和链接。
+- 我们推荐的入门选择：LM Studio（初学者）、Ollama + Open WebUI（均衡）、Continue.dev（编码者）。
+- 2026年最大转变：编码智能体和IDE扩展改为调用本地模型，而不是按用量计费的云API。
+- 8 GB及以上内存的手机能以可用速度运行Phi-4 Mini等3B–4B模型；平板和NPU把本地AI扩展到边缘设备。
+- Software LLM Local y privado: guías y comparativas por caso de uso
+- Este hub ordena el software de LLM local y privado por caso de uso: chat, documentos (RAG), código, agentes, móvil, voz e imágenes.
+- Cada tema enlaza guías de instalación, comparativas y reseñas de apps; el directorio lista cada herramienta con su licencia y enlace.
+- Puntos de entrada que recomendamos: LM Studio (principiantes), Ollama + Open WebUI (equilibrado), Continue.dev (desarrolladores).
+- El cambio más grande en 2026: agentes de código y extensiones de IDE que llaman a un modelo local en lugar de una API en la nube que se cobra por uso.
+- Los teléfonos con 8 GB de RAM o más ejecutan modelos de 3B–4B como Phi-4 Mini a una velocidad útil; tabletas y NPU llevan la IA local al edge.
+- Este hub organiza o software de LLM local por caso de uso: chat, documentos (RAG), código, agentes, celular, voz e imagens.
+- Cada tema leva a guias de instalação, comparativos e análises de apps, e o diretório lista cada ferramenta com a licença e um link.
+- Pontos de entrada que recomendamos: LM Studio (iniciantes), Ollama + Open WebUI (equilíbrio), Continue.dev (programadores).
+- A maior virada de 2026: agentes de código e extensões de IDE que chamam um modelo local em vez de uma API na nuvem cobrada por uso.
+- Celulares com 8 GB de RAM ou mais rodam modelos de 3B–4B como o Phi-4 Mini em velocidade utilizável; tablets e NPUs levam a IA local ao edge.
+- يرتّب هذا المركز برمجيات LLM المحلية حسب حالة الاستخدام: الدردشة والمستندات (RAG) والبرمجة والوكلاء والهاتف والصوت والصور.
+- يقودك كل موضوع إلى أدلة الإعداد والمقارنات ومراجعات التطبيقات، ويعرض الدليل كل أداة مع ترخيصها ورابطها.
+- نقاط البداية التي نوصي بها: LM Studio (للمبتدئين)، Ollama + Open WebUI (التوازن)، Continue.dev (للمطورين).
+- أكبر تحول في 2026: وكلاء البرمجة وإضافات بيئات التطوير التي تستدعي نموذجًا محليًا بدلًا من واجهة API سحابية تُحتسب حسب الاستخدام.
+- تشغّل الهواتف بذاكرة 8 GB أو أكثر نماذج 3B–4B مثل Phi-4 Mini بسرعة عملية، وتوسّع الأجهزة اللوحية ووحدات NPU الذكاء الاصطناعي المحلي إلى الحافة.
+- 로컬 LLM 소프트웨어 — 용도별 활용 가이드와 앱 추천
+- 이 허브는 로컬 LLM 활용 사례별로 소프트웨어를 정리합니다: 채팅, 문서(RAG), 코딩, 에이전트, 모바일, 음성, 이미지.
+- 각 주제에서 설치 가이드, 비교, 앱 리뷰로 이어지며, 디렉터리에는 모든 도구가 라이선스와 링크와 함께 정리되어 있습니다.
+- 추천 진입점: LM Studio(초보자), Ollama + Open WebUI(균형), Continue.dev(개발자).
+- 2026년 최대 변화: 사용량 과금 클라우드 API 대신 로컬 모델을 호출하는 코딩 에이전트와 IDE 확장 프로그램.
+- RAM 8 GB 이상 스마트폰은 Phi-4 Mini 같은 3B~4B 모델을 쓸 만한 속도로 실행하며, 태블릿과 NPU로 로컬 AI가 엣지까지 확장됩니다.
+- A local LLM runs entirely on your own hardware (phone, laptop, desktop or server) without sending prompts to a cloud service. ChatGPT runs on OpenAI servers and sends your prompts there. Local LLMs keep prompts on your hardware, work offline once the model is downloaded, and have no per-token cost; 
+- For everyday tasks (chat, summaries, common code), open-weight models that fit a 16–24 GB GPU are a usable alternative for many people. For frontier reasoning and very rare knowledge, the largest cloud models still lead. If your data is private or sensitive, the trade-off often favors local.
+- Yes. Apps such as LLM Farm and Private LLM run small models on recent iPhones and flagship Android phones. Our mobile guide picks Phi-4 Mini (3.8B, Q4_K_M) for phones with 8 GB RAM or more and lists about 13–18 tokens/sec on an iPhone 17 Pro; phones with 6 GB fit Qwen3 1.7B or SmolLM 2 1.7B. That is
+- After the hardware, the running cost is mostly electricity. Example: NVIDIA rates the RTX 5060 Ti at 180 W total graphics power, so two hours a day at full load is about 11 kWh a month for the GPU alone; multiply that by your own tariff. If you need a GPU, the RTX 5060 Ti 16 GB is the new-card pick 
+- For the inference step, yes: with Ollama, LM Studio or Jan, prompts and documents are processed on your own machine and are not sent to a model provider. The model file is only weights on disk and does not send data by itself. Update checks, optional telemetry, plugins and any cloud model you connec
+- LM Studio is the easiest start on most Windows PCs and Apple Silicon Macs: it installs like a normal desktop app, has a built-in model browser and needs no terminal. Jan is the open-source alternative (Apache 2.0) with a similar workflow. GPT4All has the plainest chat interface, but its last release
+- For many everyday tasks, yes. A common setup is Ollama with Qwen3-Coder 30B (about 19 GB) and the Continue extension in VS Code; on smaller cards, use Qwen2.5-Coder 7B. Your code is processed on your own machine during inference. Because GitHub Copilot Pro is inexpensive, privacy and offline use are
+- Can my existing apps and scripts use a local LLM?
+- In most cases, yes. Ollama serves an OpenAI-compatible API at localhost:11434/v1 and LM Studio at localhost:1234/v1, so tools and code written for the OpenAI API can often switch by changing the base URL and the model name. Check which endpoints your tool needs: Ollama documents chat completions, co
+- How do GDPR and the EU AI Act apply to a local LLM stack?
+- With local inference (for example Ollama or vLLM, with Jan, Open WebUI, Continue or AnythingLLM on top), prompts are not sent to an outside model provider. If no third party can access the data, the inference step needs no GDPR Article 28 processor agreement; your other GDPR duties (legal basis, sec
+- Ein lokales LLM läuft vollständig auf Ihrer eigenen Hardware (Smartphone, Laptop, Desktop oder Server), ohne Prompts an einen Cloud-Dienst zu senden. ChatGPT läuft auf OpenAI-Servern und überträgt Ihre Eingaben dorthin. Lokale LLMs halten Prompts auf Ihrer Hardware, funktionieren nach dem Download d
+- Für Alltagsaufgaben (Chat, Zusammenfassungen, gängiger Code) sind Open-Weight-Modelle, die auf eine GPU mit 16–24 GB passen, für viele Nutzer eine brauchbare Alternative. Bei Frontier-Reasoning und sehr seltenem Wissen liegen die größten Cloud-Modelle weiterhin vorn. Bei privaten oder sensiblen Date
+- Ja. Apps wie LLM Farm und Private LLM führen kleine Modelle auf aktuellen iPhones und Android-Flaggschiffen aus. Unser Mobile-Guide empfiehlt Phi-4 Mini (3,8B, Q4_K_M) für Smartphones ab 8 GB RAM und nennt rund 13–18 Tokens/Sek. auf einem iPhone 17 Pro; auf Geräten mit 6 GB passen Qwen3 1.7B oder Sm
+- Nach der Hardware fallen vor allem Stromkosten an. Beispiel: NVIDIA gibt für die RTX 5060 Ti eine Leistungsaufnahme der Grafikkarte (Total Graphics Power) von 180 W an; zwei Stunden Volllast am Tag ergeben für die GPU allein rund 11 kWh im Monat. Multiplizieren Sie das mit Ihrem Stromtarif. Wenn Sie
+- Für den Inferenzschritt ja: Mit Ollama, LM Studio oder Jan werden Prompts und Dokumente auf Ihrem eigenen Rechner verarbeitet und nicht an einen Modellanbieter gesendet. Die Modelldatei besteht nur aus Gewichten auf der Festplatte und sendet von sich aus keine Daten. Update-Prüfungen, optionale Tele
+- LM Studio ist auf den meisten Windows-PCs und Macs mit Apple Silicon der einfachste Einstieg: Es installiert sich wie eine normale Desktop-App, hat einen eingebauten Modell-Browser und braucht kein Terminal. Jan ist die Open-Source-Alternative (Apache 2.0) mit ähnlichem Ablauf. GPT4All hat die schli
+- Für viele Alltagsaufgaben ja. Ein verbreiteter Aufbau ist Ollama mit Qwen3-Coder 30B (rund 19 GB) und der Continue-Erweiterung in VS Code; auf kleineren Karten nehmen Sie Qwen2.5-Coder 7B. Ihr Code wird bei der Inferenz auf Ihrem eigenen Rechner verarbeitet. Weil GitHub Copilot Pro günstig ist, sind
+- Können meine vorhandenen Apps und Skripte ein lokales LLM nutzen?
+- In den meisten Fällen ja. Ollama stellt unter localhost:11434/v1 eine OpenAI-kompatible API bereit, LM Studio unter localhost:1234/v1. Tools und Code, die für die OpenAI-API geschrieben sind, lassen sich daher oft umstellen, indem Sie die Basis-URL und den Modellnamen ändern. Prüfen Sie, welche Endp
+- Welcher lokale LLM-Stack eignet sich für Unternehmen in Deutschland?
+- Ein verbreiteter Aufbau ist Ollama oder vLLM auf eigener Hardware, kombiniert mit Jan oder Open WebUI (Oberfläche), Continue (Coding) und AnythingLLM (Dokument-RAG). Alle sind Open Source und lassen sich intern betreiben und prüfen. Für Härtung, Protokollierung und Zugriffskontrolle bietet der IT-Gr
+- Ja. Die DSGVO gilt, sobald Sie personenbezogene Daten verarbeiten, auch auf eigener Hardware. Lokale Inferenz unterstützt die Datenminimierung (Art. 5) und den Datenschutz durch Technikgestaltung (Art. 25), weil Prompts im Inferenzschritt nicht an einen externen Modellanbieter gehen; sie erfüllt die
+- Ja, besonders für Unternehmen mit strengen Datenschutz- oder Vertraulichkeitsanforderungen: Prompts und Dokumente werden bei lokaler Inferenz auf eigener Hardware verarbeitet, und es fallen keine Kosten pro Token an. Ein typischer Stack für den Mittelstand: Ollama als Runtime, Jan oder Open WebUI al
+- Un LLM local s\'exécute entièrement sur votre matériel (téléphone, portable, ordinateur de bureau ou serveur), sans envoyer vos prompts à un service cloud. ChatGPT s\'exécute sur les serveurs d\'OpenAI et y envoie vos prompts. Les LLMs locaux gardent les prompts sur votre matériel, fonctionnent hors
+- Pour les tâches courantes (chat, résumé, code usuel), les modèles à poids ouverts qui tiennent sur un GPU de 16 à 24 Go sont une alternative utilisable pour beaucoup d\'utilisateurs. Pour le raisonnement de pointe et les connaissances très rares, les plus grands modèles cloud restent devant. Avec de
+- Oui. Des applications comme LLM Farm et Private LLM exécutent de petits modèles sur les iPhone récents et les smartphones Android haut de gamme. Notre guide mobile retient Phi-4 Mini (3,8B, Q4_K_M) pour les téléphones de 8 Go de RAM ou plus et indique environ 13 à 18 tokens/s sur un iPhone 17 Pro ; 
+- Après le matériel, le coût courant est surtout l\'électricité. Exemple : NVIDIA indique 180 W de puissance graphique totale pour la RTX 5060 Ti ; deux heures par jour à pleine charge représentent environ 11 kWh par mois pour le GPU seul, à multiplier par votre tarif. Si vous avez besoin d\'un GPU, l
+- Pour l\'étape d\'inférence, oui : avec Ollama, LM Studio ou Jan, les prompts et les documents sont traités sur votre propre machine et ne sont pas envoyés à un fournisseur de modèles. Le fichier du modèle ne contient que des poids sur disque et n\'envoie aucune donnée de lui-même. Les vérifications 
+- LM Studio est le départ le plus simple sur la plupart des PC Windows et des Mac Apple Silicon : il s\'installe comme une application de bureau classique, intègre un navigateur de modèles et ne demande pas de terminal. Jan est l\'alternative open source (Apache 2.0) au fonctionnement proche. GPT4All 
+- Pour beaucoup de tâches courantes, oui. Une configuration répandue associe Ollama, Qwen3-Coder 30B (environ 19 Go) et l\'extension Continue dans VS Code ; sur les cartes plus petites, prenez Qwen2.5-Coder 7B. Votre code est traité sur votre propre machine pendant l\'inférence. GitHub Copilot Pro éta
+- Mes applications et scripts existants peuvent-ils utiliser un LLM local ?
+- Dans la plupart des cas, oui. Ollama fournit une API compatible OpenAI sur localhost:11434/v1 et LM Studio sur localhost:1234/v1 : les outils et le code écrits pour l\'API OpenAI peuvent souvent basculer en changeant l\'URL de base et le nom du modèle. Vérifiez les endpoints dont votre outil a besoi
+- Que disent le RGPD et la CNIL sur une stack LLM locale ?
+- Avec une inférence locale (par exemple Ollama ou vLLM, avec Jan, Open WebUI, Continue ou AnythingLLM), les prompts ne sont pas envoyés à un fournisseur de modèles externe. Si aucun tiers ne peut accéder aux données, aucun contrat de sous-traitance au titre de l\'article 28 du RGPD n\'est nécessaire 
+- ローカルLLMは、スマートフォン、ノートPC、デスクトップ、サーバーなど自分のハードウェア上で完結して動き、プロンプトをクラウドサービスに送信しません。ChatGPTはOpenAIのサーバーで動き、プロンプトはそこに送られます。ローカルLLMはプロンプトを手元のハードウェアにとどめ、モデルをダウンロードした後はオフラインで動き、トークン単位の料金もかかりません。ChatGPTはまれな話題に強く、セットアップも不要です。
+- チャット、要約、一般的なコードといった日常的な作業では、16～24 GBのGPUに収まるオープンウェイトモデルが多くの人にとって実用的な選択肢です。最先端の推論や非常にまれな知識では、最大級のクラウドモデルが依然として上回ります。プライベートまたは機密性の高いデータを扱うなら、ローカルが有利になることが多いです。
+- はい。LLM FarmやPrivate LLMなどのアプリは、最近のiPhoneやAndroidのフラッグシップ機で小型モデルを動かせます。当サイトのモバイルガイドは、RAM 8 GB以上のスマートフォンにはPhi-4 Mini（3.8B、Q4_K_M）を選び、iPhone 17 Proで毎秒約13～18トークンとしています。RAM 6 GBの機種にはQwen3 1.7BやSmolLM 2 1.7Bが収まります。チャット、下書き、オフラインでの調べものに使えます。
+- ハードウェアを用意した後のランニングコストは主に電気代です。例として、NVIDIAはRTX 5060 Tiの総グラフィックス電力を180 Wとしており、1日2時間フル負荷で動かすとGPUだけで月に約11 kWhです。これにご自身の電気料金の単価を掛けてください。GPUが必要な場合、当サイトの予算GPUガイドでは新品の選択はRTX 5060 Ti 16 GBです。日本では2026年12月23日時点の価格.comで、PNY GeForce RTX 5060 Ti 16GB Overclocked Dual Fanが¥143,800からでした。小型モデルなら、手持ちのRAM 16 GBのノートPCで
+- 推論の段階については、はい。Ollama、LM Studio、Janでは、プロンプトや文書は自分のマシン上で処理され、モデル提供事業者には送信されません。モデルファイルはディスク上の重みにすぎず、それ自体がデータを送信することはありません。アップデート確認、任意のテレメトリー、プラグイン、接続したクラウドモデルは別の話なので、各アプリの設定を確認してください。Jan、GPT4All、Ollamaなどのオープンソースアプリなら、コードと通信内容を自分で確認できます。
+- ほとんどのWindows PCとApple Silicon搭載Macでは、LM Studioが最も始めやすい選択です。通常のデスクトップアプリとしてインストールでき、モデルブラウザを内蔵し、ターミナルは不要です。Janは同様の使い勝手のオープンソース（Apache 2.0）の代替です。GPT4Allは最もシンプルなチャット画面ですが、最後のリリースは2025年2月です。詳しくはLM Studio vs Jan vs GPT4All比較をご覧ください。
+- 日常的な作業の多くでは、はい。よくある構成は、Ollama、Qwen3-Coder 30B（約19 GB）、VS CodeのContinue拡張機能の組み合わせです。小さめのGPUではQwen2.5-Coder 7Bを使います。推論の間、コードは自分のマシン上で処理されます。GitHub Copilot Proは安価なので、乗り換える理由はコストよりもプライバシーとオフライン利用であることが多いです。
+- 既存のアプリやスクリプトからローカルLLMを使えますか？
+- ほとんどの場合、使えます。OllamaはOpenAI互換APIをlocalhost:11434/v1で、LM Studioはlocalhost:1234/v1で提供しています。OpenAI API向けに作られたツールやコードは、ベースURLとモデル名を変えるだけで切り替えられることが多いです。ツールが必要とするエンドポイントを確認してください。Ollamaはchat completions、completions、embeddings、モデル一覧などを文書化しています。
+- 日本企業がローカルLLMを使う場合、個人情報保護法やAI推進法との関係は？
+- OllamaやvLLMなどで推論を自社のハードウェア上で実行すれば、推論の段階でプロンプトを外部のモデル提供事業者に送信しません。個人情報保護法（APPI）第28条は、外国にある第三者へ個人データを提供する場合、原則として本人の同意か、同法と同等の措置を継続的に講じる体制の整備を求めていますが、ローカル推論ではこの提供は推論の段階では生じません。安全管理措置などその他の義務は引き続き適用されます。2025年に成立したAI推進法（人工知能関連技術の研究開発及び活用の推進に関する法律）には罰則がなく、総務省・経済産業省の「AI事業者ガイドライン」と併せて、事業者に自主的なリスク対応を求めています。
+- 本地LLM完全在您自己的硬件（手机、笔记本电脑、台式机或服务器）上运行，不会把提示词发送给云服务。ChatGPT在OpenAI的服务器上运行，您的提示词会发送到那里。本地LLM把提示词留在您的硬件上，下载模型后可离线工作，也没有按令牌计费；ChatGPT在冷门话题上更强，而且无需设置。
+- 对于日常任务（聊天、摘要、常见代码），能装进16–24 GB显卡的开放权重模型对很多用户来说是可用的替代方案。在前沿推理和非常冷门的知识上，最大的云端模型仍然领先。如果您的数据是私密或敏感的，权衡结果通常更偏向本地。
+- 可以。LLM Farm和Private LLM等应用能在较新的iPhone和旗舰Android手机上运行小模型。我们的移动端指南为8 GB及以上内存的手机推荐Phi-4 Mini（3.8B，Q4_K_M），并给出iPhone 17 Pro上约每秒13–18个令牌的速度；6 GB内存的手机可运行Qwen3 1.7B或SmolLM 2 1.7B。这足以用于聊天、起草和离线查阅。
+- 硬件之外，运行成本主要是电费。举例来说，NVIDIA标注RTX 5060 Ti的总图形功耗为180 W，每天满载两小时，仅GPU每月约耗电11 kWh，再乘以您当地的电价即可。如果需要购买GPU，我们的预算GPU指南把RTX 5060 Ti 16 GB列为全新卡首选，2026年10月和11月美国报价在$617.99至$849.99之间。运行小模型时，您已有的16 GB内存笔记本电脑无需额外花费。是否划算，取决于这套配置能替代多少付费云订阅或API调用。
+- 就推理环节而言，是的：使用Ollama、LM Studio或Jan时，提示词和文档在您自己的机器上处理，不会发送给模型提供商。模型文件只是磁盘上的权重，本身不会发送数据。更新检查、可选遥测、插件以及您接入的云端模型是另外一回事，请检查每个应用的设置。Jan、GPT4All和Ollama等开源应用可以让您查看代码和网络流量。
+- 在大多数Windows电脑和Apple Silicon Mac上，LM Studio是最容易上手的：像普通桌面应用一样安装，内置模型浏览器，不需要终端。Jan是工作方式相近的开源替代（Apache 2.0）。GPT4All的聊天界面最简洁，但最近一次发布是在2025年2月。详情请看LM Studio vs Jan vs GPT4All对比。
+- 对很多日常任务来说可以。常见配置是Ollama加Qwen3-Coder 30B（约19 GB）以及VS Code中的Continue扩展；显存较小的显卡可用Qwen2.5-Coder 7B。推理期间，您的代码在自己的机器上处理。由于GitHub Copilot Pro价格不高，隐私和离线使用通常比成本更值得作为切换理由。
+- 大多数情况下可以。Ollama 在 localhost:11434/v1 提供兼容 OpenAI 的 API，LM Studio 则在 localhost:1234/v1 提供。为 OpenAI API 编写的工具和代码，通常只需修改 base URL 和模型名称即可切换。请确认您的工具需要哪些端点：Ollama 的文档列出了 chat completions、completions、embeddings 和模型列表等。
+- 在自有硬件上运行推理（例如Ollama或vLLM，搭配Jan、Open WebUI、Continue或AnythingLLM），推理环节不会把提示词发送给外部模型提供商，也不会向境外提供提示词数据。《个人信息保护法》（PIPL）第38条规定，向境外提供个人信息须具备安全评估、个人信息保护认证或标准合同等条件之一。国家互联网信息办公室（CAC）的《生成式人工智能服务管理暂行办法》（2023年）要求面向公众提供生成式AI服务的提供者履行备案等义务；仅在内部使用的模型通常不属于面向公众的服务，但具体适用取决于使用场景。以上为一般信息，不构成法律意见，请咨询法律顾问。
+- Un LLM local se ejecuta por completo en tu propio hardware (teléfono, portátil, PC de escritorio o servidor) sin enviar prompts a ningún servicio en la nube. ChatGPT se ejecuta en servidores de OpenAI y envía tus prompts allí. Los LLMs locales mantienen los prompts en tu hardware, funcionan sin cone
+- Para tareas diarias (chat, resúmenes, código común), los modelos de pesos abiertos que caben en una GPU de 16–24 GB son una alternativa útil para muchas personas. En razonamiento de frontera y conocimiento muy poco común, los modelos más grandes en la nube siguen por delante. Si tus datos son privad
+- Sí. Apps como LLM Farm y Private LLM ejecutan modelos pequeños en iPhone recientes y en móviles Android de gama alta. Nuestra guía móvil elige Phi-4 Mini (3.8B, Q4_K_M) para teléfonos con 8 GB de RAM o más e indica unos 13–18 tokens/seg en un iPhone 17 Pro; en equipos con 6 GB caben Qwen3 1.7B o Smo
+- Después del hardware, el costo de uso es sobre todo electricidad. Ejemplo: NVIDIA indica 180 W de potencia gráfica total para la RTX 5060 Ti; dos horas al día a plena carga son unos 11 kWh al mes solo para la GPU; multiplícalo por tu tarifa. Si necesitas una GPU, la RTX 5060 Ti de 16 GB es la elecci
+- En el paso de inferencia, sí: con Ollama, LM Studio o Jan, los prompts y documentos se procesan en tu propio equipo y no se envían a un proveedor de modelos. El archivo del modelo son solo pesos en disco y no envía datos por sí mismo. Las comprobaciones de actualizaciones, la telemetría opcional, lo
+- LM Studio es el inicio más sencillo en la mayoría de PC con Windows y Mac con Apple Silicon: se instala como una app de escritorio normal, trae un navegador de modelos integrado y no necesita terminal. Jan es la alternativa open source (Apache 2.0) con un flujo parecido. GPT4All tiene la interfaz de
+- Para muchas tareas diarias, sí. Una configuración habitual es Ollama con Qwen3-Coder 30B (unos 19 GB) y la extensión Continue en VS Code; en tarjetas más pequeñas, Qwen2.5-Coder 7B. Tu código se procesa en tu propio equipo durante la inferencia. Como GitHub Copilot Pro es barato, la privacidad y el 
+- Sí — una vez que el modelo se descarga, toda la inferencia es local. Útil para viajes, redes restringidas, entornos seguros y cualquier lugar donde la conexión a internet sea poco fiable.
+- ¿Pueden mis apps y scripts actuales usar un LLM local?
+- En la mayoría de los casos, sí. Ollama ofrece una API compatible con OpenAI en localhost:11434/v1 y LM Studio en localhost:1234/v1, así que las herramientas y el código escritos para la API de OpenAI suelen poder cambiar modificando la URL base y el nombre del modelo. Revisa qué endpoints necesita t
+- ¿Qué exigen el RGPD y las leyes de Latinoamérica a un stack de LLM local?
+- Con inferencia local (por ejemplo Ollama o vLLM, con Jan, Open WebUI, Continue o AnythingLLM), los prompts no se envían a un proveedor de modelos externo. En España, la autoridad de control del RGPD es la Agencia Española de Protección de Datos (AEPD): si ningún tercero puede acceder a los datos, no
+- Um LLM local roda inteiramente no seu próprio hardware (celular, notebook, computador ou servidor), sem enviar prompts para nenhum serviço na nuvem. O ChatGPT roda nos servidores da OpenAI e envia seus prompts para lá. LLMs locais mantêm os prompts no seu hardware, funcionam offline depois que o mod
+- Para tarefas do dia a dia (chat, resumos, código comum), modelos de pesos abertos que cabem em uma GPU de 16–24 GB são uma alternativa útil para muita gente. Em raciocínio de fronteira e conhecimento muito raro, os maiores modelos na nuvem ainda lideram. Se os seus dados são privados ou sensíveis, o
+- Sim. Apps como LLM Farm e Private LLM rodam modelos pequenos em iPhones recentes e em celulares Android topo de linha. O nosso guia mobile escolhe o Phi-4 Mini (3.8B, Q4_K_M) para celulares com 8 GB de RAM ou mais e indica cerca de 13–18 tokens/seg em um iPhone 17 Pro; aparelhos com 6 GB comportam o
+- Depois do hardware, o custo de uso é principalmente eletricidade. Exemplo: a NVIDIA informa 180 W de potência gráfica total para a RTX 5060 Ti; duas horas por dia em carga máxima dão cerca de 11 kWh por mês só para a GPU; multiplique pela sua tarifa. Se você precisa de uma GPU, a RTX 5060 Ti de 16 G
+- Na etapa de inferência, sim: com Ollama, LM Studio ou Jan, prompts e documentos são processados na sua própria máquina e não são enviados a um provedor de modelos. O arquivo do modelo são apenas pesos no disco e não envia dados por conta própria. Verificações de atualização, telemetria opcional, plu
+- O LM Studio é o começo mais fácil na maioria dos PCs com Windows e Macs com Apple Silicon: instala como um app de desktop comum, tem navegador de modelos embutido e não precisa de terminal. O Jan é a alternativa open source (Apache 2.0) com fluxo parecido. O GPT4All tem a interface de chat mais simp
+- Para muitas tarefas do dia a dia, sim. Uma configuração comum é o Ollama com o Qwen3-Coder 30B (cerca de 19 GB) e a extensão Continue no VS Code; em placas menores, use o Qwen2.5-Coder 7B. O seu código é processado na sua própria máquina durante a inferência. Como o GitHub Copilot Pro é barato, priv
+- Meus apps e scripts atuais podem usar um LLM local?
+- Na maioria dos casos, sim. O Ollama oferece uma API compatível com a OpenAI em localhost:11434/v1 e o LM Studio em localhost:1234/v1, então ferramentas e código feitos para a API da OpenAI costumam mudar só trocando a URL base e o nome do modelo. Confira quais endpoints a sua ferramenta precisa: o O
+- O que a LGPD exige de um stack de LLM local?
+- Com inferência local (por exemplo Ollama ou vLLM, com Jan, Open WebUI, Continue ou AnythingLLM), os prompts não são enviados a um provedor de modelos externo. A LGPD (Lei nº 13.709/2018) é fiscalizada pela ANPD. Se nenhum terceiro puder acessar os dados, a etapa de inferência não envolve um operador
+- يعمل نموذج LLM المحلي بالكامل على أجهزتك الخاصة (هاتف أو حاسوب محمول أو مكتبي أو خادم) دون إرسال مطالباتك إلى أي خدمة سحابية. يعمل ChatGPT على خوادم OpenAI وتُرسَل مطالباتك إليها. تُبقي نماذج LLM المحلية المطالبات على أجهزتك، وتعمل دون اتصال بعد تنزيل النموذج، ولا تفرض تكلفة لكل رمز؛ أما ChatGPT فأق
+- للمهام اليومية (الدردشة والتلخيص والكود الشائع) تُعدّ النماذج مفتوحة الأوزان التي تتسع لها بطاقة رسومية بذاكرة 16–24 GB بديلًا عمليًا لكثير من المستخدمين. أما في الاستدلال المتقدم والمعرفة النادرة جدًا فلا تزال أكبر النماذج السحابية في المقدمة. وإذا كانت بياناتك خاصة أو حساسة فغالبًا ما يميل الميزان
+- نعم. تطبيقات مثل LLM Farm وPrivate LLM تشغّل نماذج صغيرة على هواتف iPhone الحديثة وهواتف Android الرائدة. يختار دليلنا للهواتف نموذج Phi-4 Mini (3.8B، Q4_K_M) للهواتف التي تملك 8 GB من الذاكرة أو أكثر، ويذكر نحو 13–18 رمزًا في الثانية على iPhone 17 Pro؛ أما الهواتف بذاكرة 6 GB فيناسبها Qwen3 1.7B أو
+- بعد شراء الأجهزة، تكون تكلفة التشغيل في الغالب هي الكهرباء. مثال: تذكر NVIDIA أن القدرة الرسومية الإجمالية لبطاقة RTX 5060 Ti هي 180 W، فتشغيلها بحمل كامل ساعتين يوميًا يستهلك نحو 11 kWh شهريًا للبطاقة وحدها؛ اضربها في تعرفة الكهرباء لديك. إذا احتجت إلى بطاقة رسومية، فإن RTX 5060 Ti 16 GB هي اختيار 
+- في خطوة الاستدلال نعم: مع Ollama أو LM Studio أو Jan تُعالَج المطالبات والمستندات على جهازك ولا تُرسَل إلى مزوّد نماذج. ملف النموذج مجرد أوزان على القرص ولا يرسل بيانات من تلقاء نفسه. أما التحقق من التحديثات والقياس عن بُعد الاختياري والإضافات وأي نموذج سحابي تربطه فأمور منفصلة، لذا راجع إعدادات كل 
+- يُعدّ LM Studio أسهل بداية على معظم أجهزة Windows وأجهزة Mac بمعالجات Apple Silicon: يُثبَّت كأي تطبيق سطح مكتب، ويضم متصفحًا مدمجًا للنماذج، ولا يحتاج إلى طرفية. وJan هو البديل مفتوح المصدر (Apache 2.0) بطريقة عمل مشابهة. أما GPT4All فواجهة الدردشة فيه هي الأبسط، لكن آخر إصدار له صدر في فبراير 2025
+- في كثير من المهام اليومية نعم. من الإعدادات الشائعة Ollama مع Qwen3-Coder 30B (نحو 19 GB) وإضافة Continue في VS Code؛ وعلى البطاقات الأصغر استخدم Qwen2.5-Coder 7B. يُعالَج الكود على جهازك أثناء الاستدلال. ولأن GitHub Copilot Pro منخفض التكلفة، فإن الخصوصية والعمل دون اتصال يكونان عادةً سببين أقوى لل
+- هل يمكن لتطبيقاتي ونصوصي البرمجية الحالية استخدام LLM محلي؟
+- نعم في معظم الحالات. يوفّر Ollama واجهة API متوافقة مع OpenAI على localhost:11434/v1، ويوفّرها LM Studio على localhost:1234/v1، لذا يمكن غالبًا تحويل الأدوات والكود المكتوب لواجهة OpenAI بتغيير عنوان URL الأساسي واسم النموذج. تحقّق من نقاط النهاية التي تحتاجها أداتك: يوثّق Ollama من بينها chat compl
+- ما الأنظمة التي تنطبق على تشغيل LLM محلي في السعودية والإمارات؟
+- عند تشغيل الاستدلال على أجهزتك (مثل Ollama أو vLLM مع Jan أو Open WebUI أو Continue أو AnythingLLM) لا تُرسَل المطالبات إلى مزوّد نماذج خارجي في خطوة الاستدلال. في السعودية أصبح نظام حماية البيانات الشخصية (PDPL) نافذًا بالكامل منذ 14 سبتمبر 2024، وتنظّم الهيئة السعودية للبيانات والذكاء الاصطناعي (S
+- 로컬 LLM은 스마트폰, 노트북, 데스크톱, 서버 등 자신의 하드웨어에서 완전히 실행되며 프롬프트를 클라우드 서비스로 보내지 않습니다. ChatGPT는 OpenAI 서버에서 실행되며 프롬프트가 그곳으로 전송됩니다. 로컬 LLM은 프롬프트를 자신의 하드웨어에 두고, 모델을 내려받은 뒤에는 오프라인에서 작동하며, 토큰당 비용이 없습니다. ChatGPT는 드문 주제에 더 강하고 별도 설정이 필요 없습니다.
+- 채팅, 요약, 일반적인 코드 같은 일상 작업에서는 16~24 GB GPU에 들어가는 오픈 웨이트 모델이 많은 사용자에게 쓸 만한 대안입니다. 최첨단 추론과 매우 드문 지식에서는 가장 큰 클라우드 모델이 여전히 앞섭니다. 개인 정보나 민감한 데이터를 다룬다면 로컬이 유리한 경우가 많습니다.
+- 네. LLM Farm, Private LLM 같은 앱은 최신 iPhone과 안드로이드 플래그십 기기에서 소형 모델을 실행합니다. 당사의 모바일 가이드는 RAM 8 GB 이상 스마트폰에 Phi-4 Mini(3.8B, Q4_K_M)를 권하며, iPhone 17 Pro에서 초당 약 13~18토큰으로 제시합니다. RAM 6 GB 기기에는 Qwen3 1.7B나 SmolLM 2 1.7B가 맞습니다. 채팅, 초안 작성, 오프라인 참고에 쓸 수 있습니다.
+- 하드웨어를 갖춘 뒤의 운영 비용은 주로 전기료입니다. 예를 들어 NVIDIA는 RTX 5060 Ti의 총 그래픽 전력을 180 W로 제시하므로, 하루 2시간 최대 부하로 쓰면 GPU만 월 약 11 kWh입니다. 여기에 사용 중인 전기 요금 단가를 곱하십시오. GPU가 필요하다면 당사의 가성비 GPU 가이드는 신품으로 RTX 5060 Ti 16 GB를 선택합니다. 국내에서는 2026년 12월 23일 다나와 검색 기준 최저가가 ₩1,213,160(COLORFUL RTX 5060 Ti GAMING DUO V2 16GB)이었습니다. 소형 
+- 추론 단계에서는 그렇습니다. Ollama, LM Studio, Jan을 쓰면 프롬프트와 문서가 자신의 컴퓨터에서 처리되며 모델 제공업체로 전송되지 않습니다. 모델 파일은 디스크의 가중치일 뿐이며 스스로 데이터를 보내지 않습니다. 업데이트 확인, 선택적 텔레메트리, 플러그인, 연결한 클라우드 모델은 별개이므로 각 앱의 설정을 확인하십시오. Jan, GPT4All, Ollama 같은 오픈소스 앱은 코드와 네트워크 트래픽을 직접 확인할 수 있습니다.
+- 대부분의 Windows PC와 Apple Silicon Mac에서는 LM Studio가 가장 쉬운 시작점입니다. 일반 데스크톱 앱처럼 설치되고, 모델 브라우저가 내장되어 있으며, 터미널이 필요 없습니다. Jan은 비슷한 방식의 오픈소스(Apache 2.0) 대안입니다. GPT4All은 채팅 화면이 가장 단순하지만 마지막 릴리스는 2025년 2월입니다. 자세한 내용은 LM Studio vs Jan vs GPT4All 비교를 참고하십시오.
+- 많은 일상 작업에서는 가능합니다. 흔한 구성은 Ollama와 Qwen3-Coder 30B(약 19 GB), VS Code의 Continue 확장 프로그램 조합이며, 작은 그래픽카드에서는 Qwen2.5-Coder 7B를 씁니다. 추론하는 동안 코드는 자신의 컴퓨터에서 처리됩니다. GitHub Copilot Pro는 저렴하기 때문에 전환 이유로는 비용보다 개인정보 보호와 오프라인 사용이 더 큰 경우가 많습니다.
+- 기존 앱과 스크립트에서 로컬 LLM을 쓸 수 있나요?
+- 대부분의 경우 가능합니다. Ollama는 localhost:11434/v1에서, LM Studio는 localhost:1234/v1에서 OpenAI 호환 API를 제공하므로 OpenAI API용으로 작성된 도구와 코드는 base URL과 모델 이름만 바꿔 전환할 수 있는 경우가 많습니다. 도구에 필요한 엔드포인트를 확인하십시오. Ollama는 chat completions, completions, embeddings, 모델 목록 등을 문서화하고 있습니다.
+- 한국에서 로컬 LLM을 쓸 때 개인정보 보호법과 AI 기본법은 어떻게 적용되나요?
+- Ollama나 vLLM 같은 런타임으로 자체 하드웨어에서 추론하면 추론 단계에서 프롬프트가 외부 모델 제공업체로 전송되지 않습니다. 개인정보 보호법은 개인정보보호위원회가 소관하며, 제28조의8은 개인정보를 국외로 이전할 때 정보주체의 동의 등 법에 정한 요건을 갖추도록 요구합니다. 로컬 추론에서는 추론 단계의 국외 이전이 발생하지 않지만, 안전성 확보 조치 등 다른 의무는 그대로 적용됩니다. 2026년 1월 22일 시행된 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(AI 기본법)은 주로 AI 사업자를 대상으로 고영향 AI와

@@ -22,7 +22,7 @@ def files(cluster):
     lib = f'src/lib/{cluster}'
     names = ['hub-content.ts', 'hub-data.ts', 'hub-deepdive.ts', 'hub-metadata.ts',
              'hub-practical-sections.ts', 'hub-template-copy.ts', 'hub-template.tsx', 'themes.ts']
-    out = [f'{lib}/{n}' for n in names] + [f'src/app/{cluster}/page.tsx']
+    out = [f'{lib}/{n}' for n in names] + [f'src/app/(en)/{cluster}/page.tsx']
     if cluster in COMPONENTS:
         out.append(f'src/components/{COMPONENTS[cluster]}.tsx')
     return out
@@ -54,7 +54,10 @@ def strings(src, loc):
 def words(cluster, ref, loc='en'):
     out = []
     for path in files(cluster):
-        for s in strings(git('show', f'{ref}:{path}'), loc):
+        src = git('show', f'{ref}:{path}')
+        if not src and '/(en)/' in path:
+            src = git('show', f"{ref}:{path.replace('/(en)/', '/')}")  # before the (en) route group
+        for s in strings(src, loc):
             if not re.match(r'^(https?:|/)\S*$', s):
                 out += WORD.findall(s)
     return out

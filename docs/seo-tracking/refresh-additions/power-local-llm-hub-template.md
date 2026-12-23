@@ -1,0 +1,27 @@
+
+## 2026-12-23 (vs ff3a9783529522100f3d093f8564d8dadd9497d7)
+- Most setups pair a **runtime such as Ollama or llama.cpp** with an app such as LM Studio, Jan or Open WebUI.
+- Chat with your own PDFs and notes, processed on your own device.
+- Die meisten Setups kombinieren eine **Runtime wie Ollama oder llama.cpp** mit einer App wie LM Studio, Jan oder Open WebUI.
+- Mit eigenen PDFs und Notizen chatten, verarbeitet auf dem eigenen Gerät.
+- La plupart des configurations associent un **moteur d\'exécution comme Ollama ou llama.cpp** à une application comme LM Studio, Jan ou Open WebUI.
+- Discuter avec vos PDF et notes, traités sur votre propre appareil.
+- 多くの構成では、**Ollamaやllama.cppなどの実行環境**と、LM Studio、Jan、Open WebUIなどのアプリを組み合わせます。
+- 自分のPDFやノートと、自分の端末上で処理しながらチャット。
+- 大多数配置都把 **Ollama 或 llama.cpp 等运行时**与 LM Studio、Jan 或 Open WebUI 等应用搭配使用。
+- 与自己的 PDF 和笔记对话，在你自己的设备上处理。
+- El software LLM local son **programas que ejecutan modelos de IA en tu propio ordenador, móvil o servidor**, de modo que tus prompts y documentos no tienen que pasar por un servicio en la nube.
+- La mayoría de las configuraciones combina un **motor como Ollama o llama.cpp** con una app como LM Studio, Jan u Open WebUI.
+- Cuatro objetivos habituales. Elige el que encaje contigo.
+- Instalar tu primera app de IA local
+- Chatear con tus propios PDF
+- {tiles} temas, {pages} artículos. Un clic abre un tema justo donde estás.
+- Chatea con tus PDF y notas, procesados en tu propio dispositivo.
+- Generación de imágenes y vídeo en tu propia GPU.
+- Home Assistant, Matter e IA local para tu hogar.
+- A maioria das configurações combina um **runtime como Ollama ou llama.cpp** com um app como LM Studio, Jan ou Open WebUI.
+- Converse com seus PDFs e notas, processados no seu próprio dispositivo.
+- تجمع معظم الإعدادات بين **بيئة تشغيل مثل Ollama أو llama.cpp** وتطبيق مثل LM Studio أو Jan أو Open WebUI.
+- تحدّث مع ملفات PDF وملاحظاتك، مع معالجتها على جهازك أنت.
+- 대부분의 구성은 **Ollama나 llama.cpp 같은 런타임**과 LM Studio, Jan, Open WebUI 같은 앱을 함께 씁니다.
+- 내 PDF와 노트와 대화하기, 처리는 내 기기에서.

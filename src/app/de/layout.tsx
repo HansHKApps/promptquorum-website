@@ -1,10 +1,8 @@
-import { HtmlLangUpdater } from '@/components/HtmlLangUpdater'
+import { SiteRootLayout, siteMetadata } from '@/components/SiteRootLayout'
 
-export default function DeLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <>
-      <HtmlLangUpdater lang="de" />
-      {children}
-    </>
-  )
+// Root layout for /de: sets <html lang/dir> in the server HTML (see src/app/(en)/layout.tsx).
+export const metadata = siteMetadata
+
+export default function DeRootLayout({ children }: { children: React.ReactNode }) {
+  return <SiteRootLayout lang="de">{children}</SiteRootLayout>
 }
