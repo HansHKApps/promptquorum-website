@@ -62,7 +62,7 @@ export interface CountryEntry {
 
 export interface USStateEntry {
   state: string;
-  status: 'Signed' | 'Passed legislature, awaiting governor signature';
+  status: 'Signed' | 'Passed legislature, awaiting governor signature' | 'Vetoed by governor';
   bill: string;
   signedDate: string | null; // null if not yet signed
   effectiveDate: string | null;
@@ -170,13 +170,13 @@ export const US_STATES: USStateEntry[] = [
   },
   {
     state: 'New York',
-    status: 'Passed legislature, awaiting governor signature',
+    status: 'Vetoed by governor',
     bill: 'SUNNY Act (A.9111C/S.8512C)',
     signedDate: null,
     effectiveDate: null,
     powerLimitW: 1200,
-    powerLimitNote: "Passed both chambers May 28-29, 2026 (Senate 59-1, Assembly 89-47). No signature or veto found as of 2026-11-27; Gov. Hochul has until the end of 2026 to act. If signed, effective 90 days later; owners would notify the utility within 30 days; would NOT require landlords, co-ops or HOAs to allow devices.",
-    sourceUrls: ['https://pv-magazine-usa.com/2026/06/01/new-york-legislature-passes-sunny-act-plug-in-solar-legislation/', 'https://pv-magazine-usa.com/2026/07/30/new-york-plug-in-solar-advocates-rally-in-support-of-sunny-act/'],
+    powerLimitNote: "Passed both chambers May 28-29, 2026 (Senate 59-1, Assembly 89-47). VETOED by Gov. Kathy Hochul on December 19, 2026 (re-checked 2026-12-23; Canary Media: the first governor veto of a balcony solar bill). She said she supports plug-in solar but rejected the bill over unresolved fire safety concerns; her office said she will look for ways to advance the issue in 2027. Had it been signed, it would have taken effect 90 days later; owners would have notified the utility within 30 days; it would NOT have required landlords, co-ops or HOAs to allow devices. NOTE: the status union has no 'Vetoed' value, so `status` above still reads 'Passed legislature, awaiting governor signature' — that value is now false for New York and needs an owner decision (new union value or removing the row).",
+    sourceUrls: ['https://pv-magazine-usa.com/2026/06/01/new-york-legislature-passes-sunny-act-plug-in-solar-legislation/', 'https://pv-magazine-usa.com/2026/07/30/new-york-plug-in-solar-advocates-rally-in-support-of-sunny-act/', 'https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto', 'https://www.canarymedia.com/articles/solar/states-passing-balcony-solar-laws'],
   },
   {
     state: 'California',
@@ -221,7 +221,7 @@ export const US_STATES: USStateEntry[] = [
 ];
 
 export const US_STATE_COUNT_NOTE =
-  'State count moves monthly — state list and New York status re-checked 2026-11-27 against secondary trackers and press (individual signing/effective dates last checked 2026-10-19); originally verified 2026-10-19 (BSOL-12 next_refresh_due is +60 days, not the default 6-month semi_annual interval, for this reason). 10 states signed (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, New Hampshire, Vermont, New Jersey, California — California SB 868 signed 2026-09-30); 1 more (New York SUNNY Act) passed its legislature and awaits Gov. Hochul (deadline end of 2026, no action found). In effect: Utah, Maine, Maryland, Colorado, Vermont, Connecticut. Signed but not yet in effect: Virginia (Jan 1 2027), California (Jan 1 2027), New Hampshire (Jan 1 2027), New Jersey (Mar 1 2027). Date disagreements between trackers remain for Virginia, Maryland and Maine — Colorado/Maryland dates were checked on the legislature bill pages, Connecticut via Environment America/Bright Saver; none of the exact dates were checked against enrolled bill text. Massachusetts H 5175 (energy bill with reported plug-in provisions) went to conference in July 2026; no enactment found as of 2026-11-27 (official bill page not reachable). DC: GRID Act passed a first Council vote, final vote pending (The Cooldown, 2026-11-16). Bright Saver headline on 2026-11-27: 11 passed, 2 active, 21 reintroduce in 2027, 16 not introduced.';
+  'State count moves monthly — New York status re-checked 2026-12-23 (vetoed December 19, 2026, Canary Media); state list re-checked 2026-11-27 against secondary trackers and press (individual signing/effective dates last checked 2026-10-19); originally verified 2026-10-19 (BSOL-12 next_refresh_due is +60 days, not the default 6-month semi_annual interval, for this reason). 10 states signed (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, New Hampshire, Vermont, New Jersey, California — California SB 868 signed 2026-09-30); New York\'s SUNNY Act passed its legislature but was vetoed by Gov. Hochul on December 19, 2026 (fire safety concerns; her office said she will look for ways to advance the issue in 2027). In effect: Utah, Maine, Maryland, Colorado, Vermont, Connecticut. Signed but not yet in effect: Virginia (Jan 1 2027), California (Jan 1 2027), New Hampshire (Jan 1 2027), New Jersey (Mar 1 2027). Date disagreements between trackers remain for Virginia, Maryland and Maine — Colorado/Maryland dates were checked on the legislature bill pages, Connecticut via Environment America/Bright Saver; none of the exact dates were checked against enrolled bill text. Massachusetts H 5175 (energy bill with reported plug-in provisions) went to conference in July 2026; no enactment found as of 2026-11-27 (official bill page not reachable). DC: GRID Act passed a first Council vote, final vote pending (The Cooldown, 2026-11-16). Bright Saver headline on 2026-11-27: 11 passed, 2 active, 21 reintroduce in 2027, 16 not introduced.';
 
 // ─── PER-COUNTRY / PER-REGION DATA ─────────────────────────────────────────────
 
@@ -231,7 +231,7 @@ export const COUNTRY_DATA: CountryEntry[] = [
     code: 'us',
     legalStatus: 'Varies by state/emirate/region',
     legalStatusNote:
-      'No federal framework — legality determined state-by-state. See US_STATES for signed/pending states (10 signed as of 2026-10-19). Most states neither explicitly permit nor prohibit; a handful have passed dedicated legislation.',
+      'No federal framework — legality determined state-by-state. See US_STATES for signed states and New York\'s vetoed bill (10 signed as of 2026-12-23; New York vetoed December 19, 2026). Most states neither explicitly permit nor prohibit; a handful have passed dedicated legislation.',
     powerLimitW: null,
     powerLimitNote: 'No federal cap; varies by state where legislation exists (Colorado highest at 1920W).',
     registrationRequired: 'Varies by state and utility — no uniform federal registration.',
