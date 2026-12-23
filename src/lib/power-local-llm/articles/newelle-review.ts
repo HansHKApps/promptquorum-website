@@ -694,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Newelle est un assistant IA gratuit et open source (GPL-3.0) pour le bureau Linux, installé depuis Flathub, qui fonctionne avec des fournisseurs cloud (facturés séparément) ou des modèles locaux via Llama.cpp ou Ollama.** PromptQuorum ne l\'a pas testé et n\'a trouvé, le 23 décembre 2026, ni politique de confidentialité, ni entreprise, ni mentions légales.',
+      '**Newelle est un assistant IA gratuit et open source (GPL-3.0) pour le bureau Linux, avec des fournisseurs cloud (facturés à part) ou des modèles locaux via Llama.cpp ou Ollama.** PromptQuorum ne l\'a pas testé et n\'a trouvé ni politique de confidentialité ni entreprise le 23 décembre 2026.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que Newelle et à qui s\'adresse-t-il ?',
