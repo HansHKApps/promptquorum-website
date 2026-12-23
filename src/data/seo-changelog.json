@@ -139251,5 +139251,115 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "749b8a56-02d2-47ca-bea0-67395df223cc",
+    "slug": "balcony-solar/enphase-microinverter-balcony-solar",
+    "date": "2026-12-23T21:31:31.145Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Enphase Balcony Solar Microinverter Profile",
+        "new": "Enphase Profile: IQ Balcony Plug-In Solar Kit Pages"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Company profile for Enphase: history, ownership, and microinverter product range for balcony solar.",
+        "new": "Enphase profile for balcony solar: Nasdaq listing, Fremont base and the IQ Balcony System, with Enphase country pages and releases read 23 December 2026."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Enphase Balkonkraftwerk-Mikrowechselrichter im Profil",
+        "new": "Enphase im Profil: IQ Balcony Balkonkraftwerk-Seiten"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Firmenprofil zu Enphase: Unternehmensgeschichte, Eigentümerstruktur und die Mikrowechselrichter-Produktpalette für Balkonkraftwerke im Überblick.",
+        "new": "Enphase-Profil zum Balkonkraftwerk: Nasdaq-Notierung, Sitz Fremont, IQ Balcony System; Länderseiten und Mitteilungen von Enphase, gelesen am 23.12.2026."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Enphase : profil de l\\'entreprise micro-onduleur balcon",
+        "new": "Enphase : profil du kit solaire de balcon IQ Balcony"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil d\\'entreprise Enphase : historique, actionnariat et gamme complète de micro-onduleurs pour le solaire de balcon, avec repères clés.",
+        "new": "Profil d\\'Enphase pour le solaire de balcon : Nasdaq, siège à Fremont et IQ Balcony System, avec pages pays et communiqués d\\'Enphase lus le 23.12.2026."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Enphase: perfil de microinversores solares de balcón",
+        "new": "Enphase: perfil del kit solar de balcón IQ Balcony"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de empresa de Enphase: historia, estructura de propiedad y gama completa de productos microinversores para energía solar de balcón.",
+        "new": "Perfil de Enphase para solar de balcón: cotiza en Nasdaq, sede en Fremont e IQ Balcony System, con páginas por país y notas de Enphase leídas 23.12.2026."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Enphase: perfil de microinversores solares de varanda",
+        "new": "Enphase: perfil do kit solar de varanda IQ Balcony"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil da empresa Enphase: histórico, estrutura de propriedade e linha de produtos de microinversores para energia solar de varanda.",
+        "new": "Perfil da Enphase para solar de varanda: Nasdaq, sede em Fremont e IQ Balcony System, com páginas por país e comunicados da Enphase lidos em 23.12.2026."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Enphaseのバルコニー太陽光マイクロインバーター企業情報",
+        "new": "Enphase企業情報：IQ Balconyの国別ページ"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Enphaseの企業プロフィールです。バルコニー太陽光発電用マイクロインバーターの沿革、所有構造、製品ラインナップを解説します。",
+        "new": "Enphaseの企業プロフィールです。Nasdaq上場、本社所在地、IQ Balcony Systemを、2026年12月23日に読み取った同社の国別ページとリリースに基づいて紹介します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Enphase企业概况：阳台光伏微型逆变器解析",
+        "new": "Enphase概况：IQ Balcony阳台光伏套件"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Enphase企业概况：详细介绍公司历史沿革、股权结构，以及专为阳台光伏发电设计的微型逆变器产品阵容，帮助读者全面了解该公司。",
+        "new": "Enphase企业概况：纳斯达克上市、总部位于弗里蒙特，以及IQ Balcony系统，依据2026年12月23日读取的Enphase各国页面与新闻稿整理，未做实测。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "Enphase: ملف شركة الميكرو إنفرتر للشرفات الشمسية",
+        "new": "Enphase: ملف شركة ومجموعة IQ Balcony للشرفات"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف تعريفي بشركة Enphase: التاريخ، الملكية، ومجموعة منتجات الميكرو إنفرتر للطاقة الشمسية للشرفات.",
+        "new": "ملف شركة Enphase للطاقة الشمسية للشرفات: ناسداك ومقر فريمونت ونظام IQ Balcony، من صفحات الدول والبيانات التي قُرئت في 23 ديسمبر 2026."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Enphase 발코니 태양광 마이크로인버터 프로필",
+        "new": "Enphase 프로필: IQ Balcony 발코니 태양광 키트"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Enphase의 기업 프로필입니다. 연혁, 소유 구조, 발코니 태양광용 마이크로인버터 제품 라인업을 소개합니다.",
+        "new": "Enphase의 발코니 태양광 프로필입니다. 나스닥 상장, 프리몬트 본사, IQ Balcony System을 2026년 12월 23일에 읽은 국가별 페이지와 보도자료로 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh from primary sources, attributed facts, new metas and heroes in 9 locales",
+    "queries": [
+      "enphase balcony solar",
+      "iq balcony"
+    ],
+    "baseline": {
+      "position": 12.3,
+      "impressions": 5,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-23 (28d: 9 impr, 0 clicks)"
+    },
+    "deployedAt": null
   }
 ]
