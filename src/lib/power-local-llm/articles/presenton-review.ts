@@ -1006,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Option: 'Politique de confidentialité', 'Comment l’obtenir': '[presenton.ai/privacy-policy](https://presenton.ai/privacy-policy)' },
           { Option: 'Code source', 'Comment l’obtenir': '[github.com/presenton/presenton](https://github.com/presenton/presenton), Apache 2.0' },
         ],
-        note: 'Version testée : 0.9.11-beta, la dernière version bureau, publiée le 21 septembre 2026 avec des fichiers .dmg, .AppImage et .deb. La politique de confidentialité indiquée couvre le service Presenton Cloud, pas les versions bureau ni Docker.',
+        note: 'Version examinée : 0.9.11-beta, la dernière version bureau, publiée le 21 septembre 2026 avec des fichiers .dmg, .AppImage et .deb. La politique de confidentialité indiquée couvre le service Presenton Cloud, pas les versions bureau ni Docker.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1155,9 +1155,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Test d’AnythingLLM](/fr/power-local-llm/anythingllm-review) — un espace de chat avec documents pour bureau et Docker.',
-          '[Test de PrivateGPT](/fr/power-local-llm/privategpt-review) — des questions privées sur vos propres documents.',
-          '[Test de h2oGPT](/fr/power-local-llm/h2ogpt-review-2026) — une interface de chat avec documents.',
+          '[Avis sur AnythingLLM](/fr/power-local-llm/anythingllm-review) — un espace de chat avec documents pour bureau et Docker.',
+          '[Avis sur PrivateGPT](/fr/power-local-llm/privategpt-review) — des questions privées sur vos propres documents.',
+          '[Avis sur h2oGPT](/fr/power-local-llm/h2ogpt-review-2026) — une interface de chat avec documents.',
           '[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
           '[Test de GenOffice](/fr/power-local-llm/genoffice-review) — une suite bureautique de bureau gratuite et open source pour les fichiers Word, Excel et PowerPoint ; les appels IA vont par défaut vers un fournisseur cloud.',
         ],
