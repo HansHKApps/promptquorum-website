@@ -128052,5 +128052,92 @@
       "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "8e5fbe00-7528-4859-992f-f2713f25581d",
+    "slug": "/power-local-llm/alpaca-review",
+    "date": "2026-12-23T04:09:06.372Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Alpaca is a free, open-source (GPL-3.0) GNOME desktop chat client for Ollama, Linux only. Install via Flathub, features, privacy, and alternatives.",
+        "new": "Alpaca is a free, open-source Flatpak chat app for Ollama and cloud APIs on the GNOME desktop (GPL-3.0, GTK4). Features, privacy notes, alternatives."
+      }
+    ],
+    "reason": "Full refresh from primary sources read 2026-12-23; EN meta now names Flatpak/GNOME up front (queries alpaca flatpak, alpaca linux were grade B/C)",
+    "queries": [
+      "alpaca flatpak",
+      "alpaca linux",
+      "alpaca gui",
+      "alpaca ubuntu",
+      "alpaca ollama",
+      "alpaca gnome"
+    ],
+    "baseline": {
+      "position": 5.89,
+      "impressions": 2055,
+      "clicks": 7,
+      "ctr": 0.0034063260340632603,
+      "period": "2026-11-26..2026-12-23 (28 d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b9225906-5ce9-49ea-b9f7-74c137c829f1",
+    "slug": "/power-local-llm/alpaca-review",
+    "date": "2026-12-23T04:09:06.495Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Alpaca Review: GNOME Chat Client for Ollama",
+        "new": "Alpaca Review: GNOME Desktop Chat Client for Ollama"
+      }
+    ],
+    "reason": "Title: 'Linux only' removed, wording matches the refreshed page",
+    "queries": [
+      "alpaca flatpak",
+      "alpaca linux",
+      "alpaca gui",
+      "alpaca ubuntu",
+      "alpaca ollama",
+      "alpaca gnome"
+    ],
+    "baseline": {
+      "position": 5.89,
+      "impressions": 2055,
+      "clicks": 7,
+      "ctr": 0.0034063260340632603,
+      "period": "2026-11-26..2026-12-23 (28 d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b9479348-2dc2-4a49-9166-ca1d63b327f1",
+    "slug": "/power-local-llm/alpaca-review",
+    "date": "2026-12-23T04:09:06.616Z",
+    "fields": [
+      {
+        "field": "faq",
+        "old": "5 FAQ entries",
+        "new": "9 FAQ entries: GUI vs Ollama, free, Windows/macOS, Ubuntu/Fedora, separate Ollama, backends, privacy, licence, updates"
+      }
+    ],
+    "reason": "FAQ 5 to 9 (EN) closing gaps for alpaca gui, alpaca ubuntu, alpaca linux, alpaca flatpak, MIT-vs-GPL licence, privacy",
+    "queries": [
+      "alpaca flatpak",
+      "alpaca linux",
+      "alpaca gui",
+      "alpaca ubuntu",
+      "alpaca ollama",
+      "alpaca gnome"
+    ],
+    "baseline": {
+      "position": 5.89,
+      "impressions": 2055,
+      "clicks": 7,
+      "ctr": 0.0034063260340632603,
+      "period": "2026-11-26..2026-12-23 (28 d)"
+    },
+    "deployedAt": null
   }
 ]
