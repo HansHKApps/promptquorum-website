@@ -455,6 +455,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'diffusionbear-review':                   'diffusionbear-review',
   'amuse-review':                           'amuse-review',
   'stability-matrix-review':                'stability-matrix-review',
+  'upscayl-review':                         'upscayl-review',
   'phosphene-review':                       'phosphene-review',
   'llm-radar-review':                       'llm-radar-review',
   'docsgpt-review': 'docsgpt-review',
