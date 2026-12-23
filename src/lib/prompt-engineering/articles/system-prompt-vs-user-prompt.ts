@@ -65,11 +65,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       whereTheyLive: {
         title: "Where Do System and User Prompts Live in the API Stack?",
         content: [
-          "**The system prompt is a separate input to the model API, next to the user's message, and each provider names it differently.** OpenAI, Anthropic, Google, and Ollama all accept standing instructions apart from the per-request task. The models named below are examples from the providers' own model pages, read on 23 December 2026: GPT-6.3 Astra (OpenAI), Claude Sonnet 5.6 (Anthropic), and Gemini 3.8 Flash (Google).",
+          "**The system prompt is a separate input to the model API, next to the user's message, and each provider names it differently.** OpenAI, Anthropic, Google, and Ollama all accept standing instructions apart from the per-request task. The models named below are examples from the providers' own model pages, read on 23 December 2026: GPT-6.3 Astra (OpenAI), Claude Sonnet 5.6 (Anthropic), and Gemini 3.8 Flash (Google, previous-generation).",
           "The layers, from bottom to top:",
         ],
         items: [
-          "**Model layer:** The base LLM — a hosted model such as GPT-6.3 Astra, Claude Sonnet 5.6, or Gemini 3.8 Flash, or an open-weight model run locally with [Ollama](https://ollama.com/)",
+          "**Model layer:** The base LLM — a hosted model such as GPT-6.3 Astra, Claude Sonnet 5.6, or Gemini 3.8 Flash (previous-generation), or an open-weight model run locally with [Ollama](https://ollama.com/)",
           "**API layer:** The interface developers call — the OpenAI, Anthropic, and Gemini APIs and the Ollama server — each with its own field or role for standing instructions",
           "**Application layer:** The product built on the API (ChatGPT, Claude, Gemini, PromptQuorum, your custom app) — the developers decide which system prompt it sends",
           "**User interaction layer:** What the end user sees — the chat input, the task description — which becomes the user prompt",
@@ -186,7 +186,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             Dimension: "Priority",
-            "System Prompt": "Higher by design; not a guarantee",
+            "System Prompt": "Higher in OpenAI's order; not a guarantee",
             "User Prompt": "Lower in OpenAI's documented order",
           },
           {
@@ -215,7 +215,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**Constraint-first design:** List what the model must NOT do before listing what it should do. \"Do not make up statistics,\" \"Do not use hyperbole,\" \"Do not suggest unlisted features\" give the model explicit boundaries; test each one, because no wording is guaranteed to hold.",
           "**Format specification:** Define the output format: JSON, Markdown, bullet lists, numbered steps, or plain text. A system prompt without a format specification forces every user prompt to specify it repeatedly.",
           "**Scope boundaries:** Define the requests you will handle. \"Answer API questions only,\" \"Provide Python advice,\" \"Support troubleshooting\" — a clear scope reduces out-of-domain answers.",
-          "**Testing across models:** Test the system prompt on [several models](/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model), for example GPT-6.3 Astra, Claude Sonnet 5.6, and Gemini 3.8 Flash. Anthropic's documentation notes that Claude Opus 4.5 and Claude Opus 4.6 respond more strongly to system prompts than earlier models, so wording tuned for one model can over-trigger on another.",
+          "**Testing across models:** Test the system prompt on [several models](/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model), for example GPT-6.3 Astra, Claude Sonnet 5.6, and Gemini 3.8 Flash (previous-generation). Anthropic's documentation notes that Claude Opus 4.5 and Claude Opus 4.6 respond more strongly to system prompts than earlier models, so wording tuned for one model can over-trigger on another.",
           "**Stable and short:** Microsoft's documentation says shorter system messages often perform better, reduce latency, and leave more of the context window for the user prompt. Google's Gemini documentation says changing `system_instruction` mid-conversation invalidates the prompt cache, and Anthropic's models overview lists prompt cache reads at 2.5% to 10% of the base input price depending on the model, so text that rarely changes is cheaper to reuse.",
         ],
       },
@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude, and Gemini each have a settings field for standing instructions that apply across chats.** They are the closest consumer equivalent to a system prompt.",
         ],
         items: [
-          "**ChatGPT custom instructions:** On web and desktop, open Settings → Personalization → Custom instructions → ChatGPT. OpenAI's help page (read on 23 December 2026) lists up to 1,500 characters on Free and Go and up to 5,000 on Plus, Pro, Enterprise, Business, and Education, says they apply to all chats, and says there will be no API for custom instructions (it points to system messages in the Chat Completions API for a similar effect).",
+          "**ChatGPT custom instructions:** On web and desktop, open Settings → Personalization → Custom instructions → ChatGPT and enter the text in \"ChatGPT instructions\"; on iOS and Android, open Settings → \"Customize ChatGPT\", make sure \"Enable customization\" is on, and write the text in \"Custom Instructions\". OpenAI's help page (read on 23 December 2026) describes these steps, lists up to 1,500 characters on Free and Go and up to 5,000 on Plus, Pro, Enterprise, Business, and Education, says they apply to all chats, and says there will be no API for custom instructions (it points to system messages in the Chat Completions API for a similar effect).",
           "**Claude project instructions:** Inside a Claude project, choose \"Set project instructions.\" Anthropic's help page says Claude uses them for all chats within the project, and that projects are available to all users, including free accounts.",
           "**Gemini Gems:** When you create a Gem, you enter a name and instructions. Google's help page says Gems customize responses in the Gemini apps and that you can have Gemini help rewrite the instructions.",
         ],
@@ -247,7 +247,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorumToggle: {
         title: "The PromptQuorum System Prompt Toggle",
         content: [
-          "PromptQuorum includes a \"Show System Prompts\" toggle. It displays the system prompt that PromptQuorum itself sends with each request to a connected model, so you can compare what each backend receives when you dispatch one prompt to several models, including local ones. It does not display instructions that a model vendor or another app adds on its own side.",
+          "PromptQuorum has a setting that displays the system prompt PromptQuorum itself sends with each request to a connected model. It does not display instructions that a model vendor or another app adds on its own side.",
         ],
       },
       claudeCodeStory: {
@@ -261,7 +261,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "System Prompts and Regional Compliance",
         content: [
           "This section summarizes public sources read on 23 December 2026 and is not legal advice — consult a qualified lawyer for your deployment.",
-          "**EU:** The EU AI Act (Regulation (EU) 2024/1689) does not mention system prompts by name. Article 13(3) requires instructions for use of high-risk AI systems to include \"the characteristics, capabilities and limitations of performance of the high-risk AI system,\" and Article 86(1) gives people affected by certain Annex III decisions the right to obtain from the deployer \"clear and meaningful explanations of the role of the AI system.\" Whether a given system prompt falls under these duties depends on the system and on legal advice. According to an Orrick summary dated 29 July 2026, the Digital Omnibus moved the Annex III high-risk obligations from 2 August 2026 to 2 December 2027.",
+          "**EU:** In the EU AI Act (Regulation (EU) 2024/1689), PromptQuorum found no mention of system prompts in Articles 13 and 86, the articles it read. Article 13(3) requires instructions for use of high-risk AI systems to include \"the characteristics, capabilities and limitations of performance of the high-risk AI system,\" and Article 86(1) gives people affected by certain Annex III decisions the right to obtain from the deployer \"clear and meaningful explanations of the role of the AI system.\" Whether a given system prompt falls under these duties depends on the system and on legal advice. According to an Orrick summary dated 29 July 2026, the Digital Omnibus moved the Annex III high-risk obligations from 2 August 2026 to 2 December 2027.",
           "**Japan:** METI and the Ministry of Internal Affairs and Communications published Version 1.1 of the AI Guidelines for Business on 28 March 2025, according to an Anderson Mori & Tomotsune summary. PromptQuorum did not verify what the guidelines say about system prompts; check the text for your role as AI developer, provider, or business user.",
           "**China:** According to a Davis Wright Tremaine summary, the Interim Measures for the Management of Generative AI Services took effect on 15 August 2023, and Article 17 requires providers of services with \"public opinion attributes or social mobilization capabilities\" to complete a security assessment and algorithm filing. PromptQuorum did not find a rule specific to system prompts in the summaries it read.",
         ],
@@ -344,7 +344,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: "How do system prompts relate to the EU AI Act?",
-            a: "The EU AI Act does not mention system prompts by name. Article 13(3) requires instructions for use of high-risk AI systems, and Article 86(1) gives people affected by certain Annex III decisions the right to explanations from the deployer. According to an Orrick summary dated 29 July 2026, the Annex III obligations now apply from 2 December 2027. Whether a system prompt falls under these duties is a question for legal advice.",
+            a: "PromptQuorum found no mention of system prompts in Articles 13 and 86 of the EU AI Act, the articles it read. Article 13(3) requires instructions for use of high-risk AI systems, and Article 86(1) gives people affected by certain Annex III decisions the right to explanations from the deployer. According to an Orrick summary dated 29 July 2026, the Annex III obligations now apply from 2 December 2027. Whether a system prompt falls under these duties is a question for legal advice.",
           },
           {
             q: "What is the purpose of a system prompt?",
@@ -384,13 +384,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Sources & Further Reading",
         items: [
           "[OpenAI, \"Text generation\" guide (read on 23 December 2026)](https://developers.openai.com/api/docs/guides/text) — `instructions`, `developer` and `user` message priority, model snapshots",
-          "[OpenAI Model Spec, version of 29 October 2026](https://model-spec.openai.com/2026-10-29.html) — chain of command and untrusted data",
+          "[OpenAI Model Spec, version of 29 October 2026 (read on 23 December 2026, listed there as the latest version)](https://model-spec.openai.com/2026-10-29.html) — chain of command and untrusted data",
           "[OpenAI, models page (read on 23 December 2026)](https://developers.openai.com/api/docs/models) — current GPT-6 model names",
           "[Anthropic, \"Prompting best practices\" (read on 23 December 2026)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — role in the system prompt, model-specific behavior",
           "[Anthropic, \"System prompts\" release notes (read on 23 December 2026)](https://platform.claude.com/docs/en/release-notes/system-prompts/overview) — system prompts of the Claude apps, not the API",
           "[Anthropic, \"Models overview\" (read on 23 December 2026)](https://platform.claude.com/docs/en/models/overview) — current Claude model names and prompt cache pricing",
           "[Google, Gemini API \"Text generation\" (read on 23 December 2026)](https://aistudio.google.com/docs/text-generation) — `system_instruction` and prompt cache note",
-          "[Google, Gemini API \"Models\" (read on 23 December 2026)](https://aistudio.google.com/docs/models) — current and shut-down Gemini models",
+          "[Google, Gemini API \"Models\" (read on 23 December 2026)](https://aistudio.google.com/docs/models) — Gemini models by generation, including previous-generation and shut-down models",
           "[Ollama, \"Modelfile\" reference](https://docs.ollama.com/modelfile) — `SYSTEM`, `TEMPLATE`, and `ollama show --modelfile`",
           "[Microsoft Learn, \"Safety system messages\"](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/system-message) — components, conciseness, limitations",
           "[Geng et al., 2025. \"Control Illusion: The Failure of Instruction Hierarchies in Large Language Models\"](https://arxiv.org/abs/2502.15851) — evaluation of instruction prioritization in six LLMs",
@@ -398,7 +398,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "[Claude Help, \"How can I create and manage projects?\"](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) — project instructions",
           "[Gemini Apps Help, \"Use Gems in Gemini Apps\"](https://support.google.com/gemini/answer/15146780) — Gem instructions",
           "[EU AI Act, Article 13 (unofficial text)](https://artificialintelligenceact.eu/article/13/) and [Article 86](https://artificialintelligenceact.eu/article/86/) — transparency and right to explanation",
-          "[Orrick, \"EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes,\" 29 July 2026](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — Annex III date",
+          "[Orrick, \"EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes,\" 29 July 2026](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — Annex III date",
           "[Anderson Mori & Tomotsune, AI Guidelines for Business Version 1.1 summary](https://amt-law.com/en/insights/trending-news/trending-news_20250522001_en_001) — publication date",
           "[Davis Wright Tremaine, \"China issues generative AI regulations,\" 2023](https://dwt.com/blogs/artificial-intelligence-law-advisor/2023/07/china-issues-generative-ai-regulations) — Interim Measures, Article 17",
           "[Schulhoff et al., 2024. \"The Prompt Report: A Systematic Survey of Prompting Techniques\"](https://arxiv.org/abs/2406.06608) — comprehensive academic survey of prompting techniques",
@@ -459,11 +459,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       whereTheyLive: {
         title: "Wo befinden sich System und User Prompts im API-Stack?",
         content: [
-          "**Der System Prompt ist neben der Nutzernachricht eine eigene Eingabe der Modell-API, und jeder Anbieter benennt ihn anders.** OpenAI, Anthropic, Google und Ollama nehmen dauerhafte Anweisungen getrennt von der Aufgabe der jeweiligen Anfrage entgegen. Die unten genannten Modelle sind Beispiele von den Modellseiten der Anbieter, gelesen am 23. Dezember 2026: GPT-6.3 Astra (OpenAI), Claude Sonnet 5.6 (Anthropic) und Gemini 3.8 Flash (Google).",
+          "**Der System Prompt ist neben der Nutzernachricht eine eigene Eingabe der Modell-API, und jeder Anbieter benennt ihn anders.** OpenAI, Anthropic, Google und Ollama nehmen dauerhafte Anweisungen getrennt von der Aufgabe der jeweiligen Anfrage entgegen. Die unten genannten Modelle sind Beispiele von den Modellseiten der Anbieter, gelesen am 23. Dezember 2026: GPT-6.3 Astra (OpenAI), Claude Sonnet 5.6 (Anthropic) und Gemini 3.8 Flash (Google, Vorgängergeneration).",
           "Die Ebenen, von unten nach oben:",
         ],
         items: [
-          "**Modellebene:** Das Basis-LLM — ein gehostetes Modell wie GPT-6.3 Astra, Claude Sonnet 5.6 oder Gemini 3.8 Flash oder ein Open-Weight-Modell, das lokal mit [Ollama](https://ollama.com/) läuft",
+          "**Modellebene:** Das Basis-LLM — ein gehostetes Modell wie GPT-6.3 Astra, Claude Sonnet 5.6 oder Gemini 3.8 Flash (Vorgängergeneration) oder ein Open-Weight-Modell, das lokal mit [Ollama](https://ollama.com/) läuft",
           "**API-Ebene:** Die Schnittstelle, die Entwickler aufrufen — die APIs von OpenAI, Anthropic und Gemini sowie der Ollama-Server — jeweils mit eigenem Feld oder eigener Rolle für dauerhafte Anweisungen",
           "**Anwendungsebene:** Das auf der API aufgebaute Produkt (ChatGPT, Claude, Gemini, PromptQuorum, Ihre eigene App) — die Entwickler entscheiden, welchen System Prompt es sendet",
           "**Nutzerebene:** Was der Endnutzer sieht — das Chatfenster, die Aufgabenbeschreibung — und was zum User Prompt wird",
@@ -580,7 +580,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             Merkmal: "Priorität",
-            "System Prompt": "Höher vorgesehen; keine Garantie",
+            "System Prompt": "Höher in der OpenAI-Rangfolge; keine Garantie",
             "User Prompt": "Niedriger in der OpenAI-Rangfolge",
           },
           {
@@ -609,7 +609,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**Einschränkungen zuerst:** Nennen Sie zuerst, was das Modell NICHT tun darf, dann, was es tun soll. „Erfinde keine Statistiken“, „Verwende keine Übertreibungen“, „Schlage keine nicht aufgeführten Funktionen vor“ geben dem Modell ausdrückliche Grenzen; testen Sie jede einzelne, denn keine Formulierung hält garantiert.",
           "**Formatvorgabe:** Legen Sie das Ausgabeformat fest: JSON, Markdown, Aufzählungen, nummerierte Schritte oder Fließtext. Ohne Formatvorgabe muss jeder User Prompt das Format immer wieder angeben.",
           "**Themengrenzen:** Legen Sie fest, welche Anfragen Sie bearbeiten. „Beantworte nur API-Fragen“, „Gib Python-Hilfe“, „Unterstütze bei der Fehlerbehebung“ — ein klarer Rahmen verringert Antworten außerhalb des Themas.",
-          "**Test über mehrere Modelle:** Testen Sie den System Prompt auf [mehreren Modellen](/de/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model), zum Beispiel GPT-6.3 Astra, Claude Sonnet 5.6 und Gemini 3.8 Flash. Laut Anthropic-Dokumentation reagieren Claude Opus 4.5 und Claude Opus 4.6 stärker auf System Prompts als frühere Modelle; für ein Modell abgestimmte Formulierungen können bei einem anderen übersteuern.",
+          "**Test über mehrere Modelle:** Testen Sie den System Prompt auf [mehreren Modellen](/de/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model), zum Beispiel GPT-6.3 Astra, Claude Sonnet 5.6 und Gemini 3.8 Flash (Vorgängergeneration). Laut Anthropic-Dokumentation reagieren Claude Opus 4.5 und Claude Opus 4.6 stärker auf System Prompts als frühere Modelle; für ein Modell abgestimmte Formulierungen können bei einem anderen übersteuern.",
           "**Stabil und kurz:** Laut Microsoft-Dokumentation schneiden kürzere System-Nachrichten oft besser ab, senken die Latenz und lassen mehr Kontextfenster für den User Prompt. Laut Google-Dokumentation zur Gemini-API macht eine Änderung von `system_instruction` mitten im Gespräch den Prompt-Cache ungültig, und Anthropic nennt in der Modellübersicht je nach Modell 2,5 % bis 10 % des Basispreises für Eingaben als Preis für Cache-Lesezugriffe — selten geänderter Text ist also günstiger wiederzuverwenden.",
         ],
       },
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude und Gemini haben jeweils ein Einstellungsfeld für dauerhafte Anweisungen, die über Chats hinweg gelten.** Sie sind das nächstliegende Gegenstück zum System Prompt für Endnutzer.",
         ],
         items: [
-          "**ChatGPT, Benutzerdefinierte Anweisungen (Custom Instructions):** In Web und Desktop über Einstellungen → Personalisierung → Benutzerdefinierte Anweisungen → ChatGPT. Laut OpenAI-Hilfeseite (gelesen am 23. Dezember 2026) sind bis zu 1.500 Zeichen bei Free und Go sowie bis zu 5.000 bei Plus, Pro, Enterprise, Business und Education möglich; sie gelten für alle Chats, und eine API für Custom Instructions wird es nicht geben (für einen ähnlichen Effekt verweist OpenAI auf System-Nachrichten der Chat Completions API).",
+          "**ChatGPT, Benutzerdefinierte Anweisungen (Custom Instructions):** In Web und Desktop über Einstellungen → Personalisierung → Benutzerdefinierte Anweisungen → ChatGPT und den Text im Feld „ChatGPT-Anweisungen“ eingeben; unter iOS und Android über Einstellungen → „ChatGPT anpassen“, „Anpassung aktivieren“ einschalten und den Text im Feld „Benutzerdefinierte Anweisungen“ eintragen. Die OpenAI-Hilfeseite (gelesen am 23. Dezember 2026) beschreibt diese Schritte; laut ihr sind bis sind bis zu 1.500 Zeichen bei Free und Go sowie bis zu 5.000 bei Plus, Pro, Enterprise, Business und Education möglich; sie gelten für alle Chats, und eine API für Custom Instructions wird es nicht geben (für einen ähnlichen Effekt verweist OpenAI auf System-Nachrichten der Chat Completions API).",
           "**Claude, Projektanweisungen:** In einem Claude-Projekt „Set project instructions“ wählen. Laut Anthropic-Hilfeseite nutzt Claude sie für alle Chats im Projekt; Projekte stehen allen Nutzern offen, auch mit kostenlosem Konto.",
           "**Gemini, Gems:** Beim Anlegen eines Gems geben Sie einen Namen und Anweisungen ein. Laut Google-Hilfeseite passen Gems die Antworten in den Gemini-Apps an, und Gemini kann beim Umformulieren der Anweisungen helfen.",
         ],
@@ -641,7 +641,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorumToggle: {
         title: "Der System-Prompt-Schalter in PromptQuorum",
         content: [
-          "PromptQuorum enthält den Schalter „System Prompts anzeigen“. Er zeigt den System Prompt, den PromptQuorum selbst bei jeder Anfrage an ein verbundenes Modell mitsendet, sodass Sie vergleichen können, was jedes Backend erhält, wenn Sie einen Prompt an mehrere Modelle — auch lokale — verteilen. Anweisungen, die ein Modellanbieter oder eine andere App auf ihrer Seite ergänzt, zeigt er nicht an.",
+          "PromptQuorum hat eine Einstellung, die den System Prompt anzeigt, den PromptQuorum selbst bei jeder Anfrage an ein verbundenes Modell mitsendet. Anweisungen, die ein Modellanbieter oder eine andere App auf ihrer Seite ergänzt, zeigt sie nicht an.",
         ],
       },
       claudeCodeStory: {
@@ -655,7 +655,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "System Prompts und regionale Compliance",
         content: [
           "Dieser Abschnitt fasst öffentliche Quellen zusammen, die am 23. Dezember 2026 gelesen wurden, und ist keine Rechtsberatung — ziehen Sie für Ihren Einsatz eine qualifizierte Rechtsberatung hinzu.",
-          "**EU:** Die KI-Verordnung (Verordnung (EU) 2024/1689, AI Act) nennt System Prompts nicht ausdrücklich. Artikel 13 Absatz 3 verlangt, dass die Betriebsanleitung von Hochrisiko-KI-Systemen unter anderem Merkmale, Fähigkeiten und Leistungsgrenzen des Systems beschreibt, und Artikel 86 Absatz 1 gibt Personen, die von bestimmten Entscheidungen nach Anhang III betroffen sind, das Recht auf klare und aussagekräftige Erläuterungen der Rolle des KI-Systems vom Betreiber. Ob ein bestimmter System Prompt unter diese Pflichten fällt, hängt vom System und von der Rechtsberatung ab. Laut einer Zusammenfassung von Orrick vom 29. Juli 2026 hat das Digital Omnibus die Pflichten für Hochrisiko-Systeme nach Anhang III vom 2. August 2026 auf den 2. Dezember 2027 verschoben.",
+          "**EU:** In der KI-Verordnung (Verordnung (EU) 2024/1689, AI Act) fand PromptQuorum in den gelesenen Artikeln 13 und 86 keine ausdrückliche Erwähnung von System Prompts. Artikel 13 Absatz 3 verlangt, dass die Betriebsanleitung von Hochrisiko-KI-Systemen unter anderem Merkmale, Fähigkeiten und Leistungsgrenzen des Systems beschreibt, und Artikel 86 Absatz 1 gibt Personen, die von bestimmten Entscheidungen nach Anhang III betroffen sind, das Recht auf klare und aussagekräftige Erläuterungen der Rolle des KI-Systems vom Betreiber. Ob ein bestimmter System Prompt unter diese Pflichten fällt, hängt vom System und von der Rechtsberatung ab. Laut einer Zusammenfassung von Orrick vom 29. Juli 2026 hat das Digital Omnibus die Pflichten für Hochrisiko-Systeme nach Anhang III vom 2. August 2026 auf den 2. Dezember 2027 verschoben.",
           "**Japan:** Das METI und das Ministerium für Inneres und Kommunikation veröffentlichten laut einer Zusammenfassung von Anderson Mori & Tomotsune am 28. März 2025 Version 1.1 der AI Guidelines for Business. PromptQuorum hat nicht geprüft, was die Leitlinien zu System Prompts sagen; lesen Sie den Text für Ihre Rolle als KI-Entwickler, -Anbieter oder gewerblicher Nutzer.",
           "**China:** Laut einer Zusammenfassung von Davis Wright Tremaine traten die Interim Measures for the Management of Generative AI Services am 15. August 2023 in Kraft; Artikel 17 verlangt von Anbietern von Diensten, die die öffentliche Meinung beeinflussen oder gesellschaftlich mobilisieren können, eine Sicherheitsbewertung und eine Algorithmus-Registrierung. PromptQuorum fand in den gelesenen Zusammenfassungen keine Regel speziell zu System Prompts.",
         ],
@@ -738,7 +738,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: "Wie hängen System Prompts mit dem EU AI Act zusammen?",
-            a: "Der EU AI Act nennt System Prompts nicht ausdrücklich. Artikel 13 Absatz 3 verlangt eine Betriebsanleitung für Hochrisiko-KI-Systeme, und Artikel 86 Absatz 1 gibt Betroffenen bestimmter Entscheidungen nach Anhang III ein Recht auf Erläuterungen vom Betreiber. Laut einer Zusammenfassung von Orrick vom 29. Juli 2026 gelten die Pflichten nach Anhang III nun ab dem 2. Dezember 2027. Ob ein System Prompt unter diese Pflichten fällt, ist eine Frage für die Rechtsberatung.",
+            a: "PromptQuorum fand in den gelesenen Artikeln 13 und 86 des EU AI Act keine ausdrückliche Erwähnung von System Prompts. Artikel 13 Absatz 3 verlangt eine Betriebsanleitung für Hochrisiko-KI-Systeme, und Artikel 86 Absatz 1 gibt Betroffenen bestimmter Entscheidungen nach Anhang III ein Recht auf Erläuterungen vom Betreiber. Laut einer Zusammenfassung von Orrick vom 29. Juli 2026 gelten die Pflichten nach Anhang III nun ab dem 2. Dezember 2027. Ob ein System Prompt unter diese Pflichten fällt, ist eine Frage für die Rechtsberatung.",
           },
           {
             q: "Wozu dient ein System Prompt?",
@@ -778,13 +778,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Quellen & weiterführende Lektüre",
         items: [
           "[OpenAI, Leitfaden „Text generation“ (gelesen am 23. Dezember 2026)](https://developers.openai.com/api/docs/guides/text) — `instructions`, Vorrang von `developer`- und `user`-Nachrichten, Modell-Snapshots",
-          "[OpenAI Model Spec, Version vom 29. Oktober 2026](https://model-spec.openai.com/2026-10-29.html) — Befehlskette und nicht vertrauenswürdige Daten",
+          "[OpenAI Model Spec, Version vom 29. Oktober 2026 (gelesen am 23. Dezember 2026, dort als neueste Version geführt)](https://model-spec.openai.com/2026-10-29.html) — Befehlskette und nicht vertrauenswürdige Daten",
           "[OpenAI, Modellseite (gelesen am 23. Dezember 2026)](https://developers.openai.com/api/docs/models) — aktuelle GPT-6-Modellnamen",
           "[Anthropic, „Prompting best practices“ (gelesen am 23. Dezember 2026)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — Rolle im System Prompt, modellspezifisches Verhalten",
           "[Anthropic, Versionshinweise „System prompts“ (gelesen am 23. Dezember 2026)](https://platform.claude.com/docs/en/release-notes/system-prompts/overview) — System Prompts der Claude-Apps, nicht der API",
           "[Anthropic, „Models overview“ (gelesen am 23. Dezember 2026)](https://platform.claude.com/docs/en/models/overview) — aktuelle Claude-Modellnamen und Preise für Prompt-Cache",
           "[Google, Gemini API „Text generation“ (gelesen am 23. Dezember 2026)](https://aistudio.google.com/docs/text-generation) — `system_instruction` und Hinweis zum Prompt-Cache",
-          "[Google, Gemini API „Models“ (gelesen am 23. Dezember 2026)](https://aistudio.google.com/docs/models) — aktuelle und eingestellte Gemini-Modelle",
+          "[Google, Gemini API „Models“ (gelesen am 23. Dezember 2026)](https://aistudio.google.com/docs/models) — Gemini-Modelle nach Generation, einschließlich Vorgängergenerationen und eingestellter Modelle",
           "[Ollama, Referenz „Modelfile“](https://docs.ollama.com/modelfile) — `SYSTEM`, `TEMPLATE` und `ollama show --modelfile`",
           "[Microsoft Learn, „Safety system messages“](https://learn.microsoft.com/de-de/azure/foundry/openai/concepts/system-message) — Bestandteile, Kürze, Grenzen",
           "[Geng et al., 2025. „Control Illusion: The Failure of Instruction Hierarchies in Large Language Models“](https://arxiv.org/abs/2502.15851) — Untersuchung der Instruktions-Priorisierung bei sechs LLMs",
@@ -792,7 +792,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "[Claude Help, „How can I create and manage projects?“](https://support.claude.com/de/articles/9519177-wie-kann-ich-projekte-erstellen-und-verwalten) — Projektanweisungen",
           "[Gemini Apps Help, „Use Gems in Gemini Apps“](https://support.google.com/gemini/answer/15146780?hl=de) — Anweisungen für Gems",
           "[EU AI Act, Artikel 13 (inoffizieller Text)](https://artificialintelligenceact.eu/article/13/) und [Artikel 86](https://artificialintelligenceact.eu/article/86/) — Transparenz und Recht auf Erläuterung",
-          "[Orrick, „EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes“, 29. Juli 2026](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — Termin für Anhang III",
+          "[Orrick, „EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes“, 29. Juli 2026](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — Termin für Anhang III",
           "[Anderson Mori & Tomotsune, Zusammenfassung der AI Guidelines for Business Version 1.1](https://amt-law.com/en/insights/trending-news/trending-news_20250522001_en_001) — Veröffentlichungsdatum",
           "[Davis Wright Tremaine, „China issues generative AI regulations“, 2023](https://dwt.com/blogs/artificial-intelligence-law-advisor/2023/07/china-issues-generative-ai-regulations) — Interim Measures, Artikel 17",
           "[Schulhoff et al., 2024. „The Prompt Report: A Systematic Survey of Prompting Techniques“](https://arxiv.org/abs/2406.06608) — umfassender wissenschaftlicher Überblick über Prompting-Techniken",
@@ -853,11 +853,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       whereTheyLive: {
         title: "¿Dónde viven los system y user prompts en la pila de la API?",
         content: [
-          "**El system prompt es una entrada separada de la API del modelo, junto al mensaje del usuario, y cada proveedor la nombra de forma distinta.** OpenAI, Anthropic, Google y Ollama aceptan instrucciones permanentes aparte de la tarea de cada petición. Los modelos que se nombran abajo son ejemplos de las páginas de modelos de los propios proveedores, leídas el 23 de diciembre de 2026: GPT-6.3 Astra (OpenAI), Claude Sonnet 5.6 (Anthropic) y Gemini 3.8 Flash (Google).",
+          "**El system prompt es una entrada separada de la API del modelo, junto al mensaje del usuario, y cada proveedor la nombra de forma distinta.** OpenAI, Anthropic, Google y Ollama aceptan instrucciones permanentes aparte de la tarea de cada petición. Los modelos que se nombran abajo son ejemplos de las páginas de modelos de los propios proveedores, leídas el 23 de diciembre de 2026: GPT-6.3 Astra (OpenAI), Claude Sonnet 5.6 (Anthropic) y Gemini 3.8 Flash (Google, generación anterior).",
           "Las capas, de abajo arriba:",
         ],
         items: [
-          "**Capa del modelo:** el LLM base, ya sea un modelo alojado como GPT-6.3 Astra, Claude Sonnet 5.6 o Gemini 3.8 Flash, o un modelo de pesos abiertos que se ejecuta en local con [Ollama](https://ollama.com/)",
+          "**Capa del modelo:** el LLM base, ya sea un modelo alojado como GPT-6.3 Astra, Claude Sonnet 5.6 o Gemini 3.8 Flash (generación anterior), o un modelo de pesos abiertos que se ejecuta en local con [Ollama](https://ollama.com/)",
           "**Capa de la API:** la interfaz que llaman los desarrolladores (las APIs de OpenAI, Anthropic y Gemini y el servidor de Ollama), cada una con su propio campo o rol para las instrucciones permanentes",
           "**Capa de aplicación:** el producto creado sobre la API (ChatGPT, Claude, Gemini, PromptQuorum, tu propia app); los desarrolladores deciden qué system prompt envía",
           "**Capa de interacción del usuario:** lo que ve el usuario final (el cuadro de chat, la descripción de la tarea), que se convierte en el user prompt",
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             Dimensión: "Prioridad",
-            "System prompt": "Mayor por diseño; sin garantía",
+            "System prompt": "Mayor en el orden de OpenAI; sin garantía",
             "User prompt": "Menor en el orden documentado por OpenAI",
           },
           {
@@ -1003,7 +1003,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**Primero las restricciones:** enumera lo que el modelo NO debe hacer antes de lo que sí debe hacer. \"No inventes estadísticas\", \"No uses hipérboles\", \"No sugieras funciones no listadas\" dan límites explícitos; prueba cada una, porque ninguna formulación está garantizada.",
           "**Especificación del formato:** define el formato de salida: JSON, Markdown, listas, pasos numerados o texto plano. Sin formato definido, cada user prompt tiene que indicarlo una y otra vez.",
           "**Límites de alcance:** define qué peticiones atenderás. \"Responde solo preguntas de la API\", \"Da ayuda con Python\", \"Apoya la resolución de problemas\": un alcance claro reduce las respuestas fuera de dominio.",
-          "**Pruebas en varios modelos:** prueba el system prompt en [varios modelos](/es/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model), por ejemplo GPT-6.3 Astra, Claude Sonnet 5.6 y Gemini 3.8 Flash. La documentación de Anthropic señala que Claude Opus 4.5 y Claude Opus 4.6 responden con más intensidad a los system prompts que los modelos anteriores, así que una redacción ajustada a un modelo puede exagerar en otro.",
+          "**Pruebas en varios modelos:** prueba el system prompt en [varios modelos](/es/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model), por ejemplo GPT-6.3 Astra, Claude Sonnet 5.6 y Gemini 3.8 Flash (generación anterior). La documentación de Anthropic señala que Claude Opus 4.5 y Claude Opus 4.6 responden con más intensidad a los system prompts que los modelos anteriores, así que una redacción ajustada a un modelo puede exagerar en otro.",
           "**Estable y corto:** la documentación de Microsoft indica que los mensajes de sistema más cortos suelen rendir mejor, reducen la latencia y dejan más ventana de contexto al user prompt. La documentación de Gemini de Google indica que cambiar `system_instruction` a mitad de una conversación invalida la caché del prompt, y la vista general de modelos de Anthropic fija las lecturas de caché entre el 2,5 % y el 10 % del precio base de entrada según el modelo, de modo que el texto que casi no cambia resulta más barato de reutilizar.",
         ],
       },
@@ -1013,7 +1013,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude y Gemini tienen un campo de ajustes para instrucciones permanentes que valen en todos los chats.** Son el equivalente de consumo más cercano a un system prompt.",
         ],
         items: [
-          "**Instrucciones personalizadas de ChatGPT:** en web y escritorio, abre Configuración → Personalización → Instrucciones personalizadas → ChatGPT. La página de ayuda de OpenAI (leída el 23 de diciembre de 2026) indica hasta 1.500 caracteres en Free y Go y hasta 5.000 en Plus, Pro, Enterprise, Business y Education, que se aplican a todos los chats y que no habrá una API para instrucciones personalizadas (remite a los mensajes de sistema de la Chat Completions API para un efecto parecido).",
+          "**Instrucciones personalizadas de ChatGPT:** en web y escritorio, abre Configuración → Personalización → Instrucciones personalizadas → ChatGPT e introduce el texto en \"Instrucciones para ChatGPT\"; en iOS y Android, abre Configuración → \"Personalizar ChatGPT\", comprueba que \"Habilitar personalización\" esté activada y escribe el texto en \"Instrucciones personalizadas\". La página de ayuda de OpenAI (leída el 23 de diciembre de 2026) describe estos pasos, indica hasta 1.500 caracteres en Free y Go y hasta 5.000 en Plus, Pro, Enterprise, Business y Education, que se aplican a todos los chats y que no habrá una API para instrucciones personalizadas (remite a los mensajes de sistema de la Chat Completions API para un efecto parecido).",
           "**Instrucciones de proyecto de Claude:** dentro de un proyecto de Claude, elige \"Set project instructions\". La página de ayuda de Anthropic indica que Claude las usa en todos los chats del proyecto y que los proyectos están disponibles para todos los usuarios, incluidas las cuentas gratuitas.",
           "**Gems de Gemini:** al crear un Gem, escribes un nombre y las instrucciones. La página de ayuda de Google indica que los Gems personalizan las respuestas en las apps de Gemini y que Gemini puede ayudarte a reescribir las instrucciones.",
         ],
@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorumToggle: {
         title: "El interruptor de system prompts de PromptQuorum",
         content: [
-          "PromptQuorum incluye un interruptor \"Mostrar system prompts\". Muestra el system prompt que el propio PromptQuorum envía con cada petición a un modelo conectado, para que puedas comparar lo que recibe cada backend cuando envías un prompt a varios modelos, también locales. No muestra las instrucciones que un proveedor de modelos u otra app añadan por su lado.",
+          "PromptQuorum tiene un ajuste que muestra el system prompt que el propio PromptQuorum envía con cada petición a un modelo conectado. No muestra las instrucciones que un proveedor de modelos u otra app añadan por su lado.",
         ],
       },
       claudeCodeStory: {
@@ -1049,7 +1049,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "System prompts y cumplimiento normativo regional",
         content: [
           "Esta sección resume fuentes públicas leídas el 23 de diciembre de 2026 y no es asesoramiento jurídico: consulta a un abogado cualificado para tu caso.",
-          "**UE:** el Reglamento de IA de la UE (Reglamento (UE) 2024/1689) no menciona los system prompts por su nombre. El artículo 13, apartado 3, exige que las instrucciones de uso de los sistemas de IA de alto riesgo incluyan las características, capacidades y limitaciones de funcionamiento del sistema, y el artículo 86, apartado 1, da a las personas afectadas por ciertas decisiones del anexo III el derecho a obtener del responsable del despliegue explicaciones claras y significativas sobre el papel del sistema de IA. Si un system prompt concreto entra en estas obligaciones depende del sistema y del asesoramiento jurídico. Según un resumen de Orrick del 29 de julio de 2026, el Digital Omnibus aplazó las obligaciones de alto riesgo del anexo III del 2 de agosto de 2026 al 2 de diciembre de 2027.",
+          "**UE:** en el Reglamento de IA de la UE (Reglamento (UE) 2024/1689), PromptQuorum no encontró ninguna mención de los system prompts en los artículos 13 y 86, que son los que leyó. El artículo 13, apartado 3, exige que las instrucciones de uso de los sistemas de IA de alto riesgo incluyan las características, capacidades y limitaciones de funcionamiento del sistema, y el artículo 86, apartado 1, da a las personas afectadas por ciertas decisiones del anexo III el derecho a obtener del responsable del despliegue explicaciones claras y significativas sobre el papel del sistema de IA. Si un system prompt concreto entra en estas obligaciones depende del sistema y del asesoramiento jurídico. Según un resumen de Orrick del 29 de julio de 2026, el Digital Omnibus aplazó las obligaciones de alto riesgo del anexo III del 2 de agosto de 2026 al 2 de diciembre de 2027.",
           "**Japón:** según un resumen de Anderson Mori & Tomotsune, el METI y el Ministerio de Asuntos Internos y Comunicaciones publicaron la versión 1.1 de las AI Guidelines for Business el 28 de marzo de 2025. PromptQuorum no verificó qué dicen las directrices sobre los system prompts; consulta el texto según tu papel como desarrollador, proveedor o usuario empresarial de IA.",
           "**China:** según un resumen de Davis Wright Tremaine, las Interim Measures for the Management of Generative AI Services entraron en vigor el 15 de agosto de 2023, y el artículo 17 exige una evaluación de seguridad y el registro del algoritmo a los proveedores de servicios con capacidad de influir en la opinión pública o de movilización social. PromptQuorum no encontró una norma específica sobre system prompts en los resúmenes que leyó.",
         ],
@@ -1132,7 +1132,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: "¿Cómo se relacionan los system prompts con el Reglamento de IA de la UE?",
-            a: "El Reglamento de IA de la UE no menciona los system prompts por su nombre. El artículo 13, apartado 3, exige instrucciones de uso para los sistemas de IA de alto riesgo, y el artículo 86, apartado 1, da a las personas afectadas por ciertas decisiones del anexo III el derecho a recibir explicaciones del responsable del despliegue. Según un resumen de Orrick del 29 de julio de 2026, las obligaciones del anexo III se aplican ahora desde el 2 de diciembre de 2027. Si un system prompt entra en estas obligaciones es una cuestión de asesoramiento jurídico.",
+            a: "PromptQuorum no encontró ninguna mención de los system prompts en los artículos 13 y 86 del Reglamento de IA de la UE, que son los que leyó. El artículo 13, apartado 3, exige instrucciones de uso para los sistemas de IA de alto riesgo, y el artículo 86, apartado 1, da a las personas afectadas por ciertas decisiones del anexo III el derecho a recibir explicaciones del responsable del despliegue. Según un resumen de Orrick del 29 de julio de 2026, las obligaciones del anexo III se aplican ahora desde el 2 de diciembre de 2027. Si un system prompt entra en estas obligaciones es una cuestión de asesoramiento jurídico.",
           },
           {
             q: "¿Para qué sirve un system prompt?",
@@ -1172,13 +1172,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Fuentes y lecturas adicionales",
         items: [
           "[OpenAI, guía \"Text generation\" (leída el 23 de diciembre de 2026)](https://developers.openai.com/api/docs/guides/text) — `instructions`, prioridad de los mensajes `developer` y `user`, snapshots de modelos",
-          "[OpenAI Model Spec, versión del 29 de octubre de 2026](https://model-spec.openai.com/2026-10-29.html) — cadena de mando y datos no confiables",
+          "[OpenAI Model Spec, versión del 29 de octubre de 2026 (leída el 23 de diciembre de 2026, indicada como la última versión)](https://model-spec.openai.com/2026-10-29.html) — cadena de mando y datos no confiables",
           "[OpenAI, página de modelos (leída el 23 de diciembre de 2026)](https://developers.openai.com/api/docs/models) — nombres actuales de los modelos GPT-6",
           "[Anthropic, \"Prompting best practices\" (leída el 23 de diciembre de 2026)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — rol en el system prompt, comportamiento por modelo",
           "[Anthropic, notas de versión \"System prompts\" (leídas el 23 de diciembre de 2026)](https://platform.claude.com/docs/en/release-notes/system-prompts/overview) — system prompts de las apps de Claude, no de la API",
           "[Anthropic, \"Models overview\" (leída el 23 de diciembre de 2026)](https://platform.claude.com/docs/en/models/overview) — nombres actuales de los modelos Claude y precios de la caché de prompts",
           "[Google, Gemini API \"Text generation\" (leída el 23 de diciembre de 2026)](https://aistudio.google.com/docs/text-generation) — `system_instruction` y nota sobre la caché de prompts",
-          "[Google, Gemini API \"Models\" (leída el 23 de diciembre de 2026)](https://aistudio.google.com/docs/models) — modelos Gemini actuales y dados de baja",
+          "[Google, Gemini API \"Models\" (leída el 23 de diciembre de 2026)](https://aistudio.google.com/docs/models) — modelos Gemini por generación, incluidos los de generación anterior y los dados de baja",
           "[Ollama, referencia \"Modelfile\"](https://docs.ollama.com/modelfile) — `SYSTEM`, `TEMPLATE` y `ollama show --modelfile`",
           "[Microsoft Learn, \"Safety system messages\"](https://learn.microsoft.com/es-es/azure/foundry/openai/concepts/system-message) — componentes, concisión, limitaciones",
           "[Geng et al., 2025. \"Control Illusion: The Failure of Instruction Hierarchies in Large Language Models\"](https://arxiv.org/abs/2502.15851) — evaluación de la priorización de instrucciones en seis LLM",
@@ -1186,7 +1186,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "[Claude Help, \"How can I create and manage projects?\"](https://support.claude.com/es/articles/9519177-como-puedo-crear-y-gestionar-proyectos) — instrucciones de proyecto",
           "[Gemini Apps Help, \"Use Gems in Gemini Apps\"](https://support.google.com/gemini/answer/15146780?hl=es) — instrucciones de los Gems",
           "[Reglamento de IA de la UE, artículo 13 (texto no oficial)](https://artificialintelligenceact.eu/article/13/) y [artículo 86](https://artificialintelligenceact.eu/article/86/) — transparencia y derecho a explicación",
-          "[Orrick, \"EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes\", 29 de julio de 2026](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — fecha del anexo III",
+          "[Orrick, \"EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes\", 29 de julio de 2026](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — fecha del anexo III",
           "[Anderson Mori & Tomotsune, resumen de las AI Guidelines for Business versión 1.1](https://amt-law.com/en/insights/trending-news/trending-news_20250522001_en_001) — fecha de publicación",
           "[Davis Wright Tremaine, \"China issues generative AI regulations\", 2023](https://dwt.com/blogs/artificial-intelligence-law-advisor/2023/07/china-issues-generative-ai-regulations) — Interim Measures, artículo 17",
           "[Schulhoff et al., 2024. \"The Prompt Report: A Systematic Survey of Prompting Techniques\"](https://arxiv.org/abs/2406.06608) — amplia revisión académica de las técnicas de prompting",
@@ -1247,11 +1247,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       whereTheyLive: {
         title: "系统提示词和用户提示词位于 API 的哪一层？",
         content: [
-          "**系统提示词是模型 API 中与用户消息并列的独立输入，各家服务商的叫法不同。** OpenAI、Anthropic、Google 和 Ollama 都把长期指令与每次请求的任务分开接收。下文提到的模型是各服务商自己模型页面上的示例，2026年12月23日阅读：GPT-6.3 Astra（OpenAI）、Claude Sonnet 5.6（Anthropic）和 Gemini 3.8 Flash（Google）。",
+          "**系统提示词是模型 API 中与用户消息并列的独立输入，各家服务商的叫法不同。** OpenAI、Anthropic、Google 和 Ollama 都把长期指令与每次请求的任务分开接收。下文提到的模型是各服务商自己模型页面上的示例，2026年12月23日阅读：GPT-6.3 Astra（OpenAI）、Claude Sonnet 5.6（Anthropic）和 Gemini 3.8 Flash（Google，上一代）。",
           "从下到上的各层：",
         ],
         items: [
-          "**模型层：** 基础大模型，可以是托管模型（如 GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flash），也可以是用 [Ollama](https://ollama.com/) 在本地运行的开放权重模型",
+          "**模型层：** 基础大模型，可以是托管模型（如 GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flash（上一代）），也可以是用 [Ollama](https://ollama.com/) 在本地运行的开放权重模型",
           "**API 层：** 开发者调用的接口，即 OpenAI、Anthropic、Gemini 的 API 和 Ollama 服务器，各有自己的长期指令字段或角色",
           "**应用层：** 构建在 API 之上的产品（ChatGPT、Claude、Gemini、PromptQuorum、你自己的应用），由开发者决定它发送哪个系统提示词",
           "**用户交互层：** 最终用户看到的内容（聊天输入框、任务描述），它会成为用户提示词",
@@ -1368,7 +1368,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             维度: "优先级",
-            系统提示词: "设计上更高，但无保证",
+            系统提示词: "在 OpenAI 排序中较高，但无保证",
             用户提示词: "OpenAI 文档的排序中较低",
           },
           {
@@ -1397,7 +1397,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**先写限制：** 先列出模型不得做的事，再列出应该做的事。“不要编造统计数据”“不要夸大”“不要推荐未列出的功能”给模型明确边界；请逐条测试，因为没有任何措辞能保证生效。",
           "**格式规范：** 定义输出格式：JSON、Markdown、项目符号、编号步骤或纯文本。没有格式规范，每条用户提示词都要反复说明格式。",
           "**范围边界：** 规定你处理哪些请求。“只回答 API 问题”“提供 Python 建议”“协助故障排查”，清晰的范围能减少偏离领域的回答。",
-          "**跨模型测试：** 在[多个模型](/zh/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)上测试系统提示词，例如 GPT-6.3 Astra、Claude Sonnet 5.6 和 Gemini 3.8 Flash。Anthropic 的文档指出，Claude Opus 4.5 和 Claude Opus 4.6 对系统提示词的响应比早期模型更强，因此为某个模型调好的措辞在另一个模型上可能反应过度。",
+          "**跨模型测试：** 在[多个模型](/zh/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)上测试系统提示词，例如 GPT-6.3 Astra、Claude Sonnet 5.6 和 Gemini 3.8 Flash（上一代）。Anthropic 的文档指出，Claude Opus 4.5 和 Claude Opus 4.6 对系统提示词的响应比早期模型更强，因此为某个模型调好的措辞在另一个模型上可能反应过度。",
           "**稳定且简短：** Microsoft 的文档指出，较短的系统消息通常表现更好、延迟更低，并为用户提示词留出更多上下文窗口。Google 的 Gemini 文档指出，在对话中途修改 `system_instruction` 会使提示词缓存失效；Anthropic 的模型概览按模型不同把缓存读取列为基础输入价格的 2.5% 至 10%，因此很少变化的文本复用成本更低。",
         ],
       },
@@ -1407,7 +1407,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT、Claude 和 Gemini 各自提供一个设置字段，用来填写跨聊天生效的长期指令。** 它们是最接近系统提示词的面向个人用户的功能。",
         ],
         items: [
-          "**ChatGPT 自定义指令：** 在网页版和桌面版依次打开“设置”→“个性化”→“自定义指令”→ChatGPT。OpenAI 帮助页面（2026年12月23日阅读）列出：Free 和 Go 最多 1,500 个字符，Plus、Pro、Enterprise、Business 和 Education 最多 5,000 个字符；自定义指令适用于所有聊天，并表示不会提供自定义指令的 API（如需类似效果，页面指向 Chat Completions API 的系统消息）。",
+          "**ChatGPT 自定义指令：** 在网页版和桌面版依次打开“设置”→“个性化”→“自定义指令”→ChatGPT，并在“ChatGPT 指令”中输入文字；在 iOS 和 Android 上依次打开“设置”→“自定义 ChatGPT”，确认已开启“启用自定义”，然后在“自定义指令”中输入文字。OpenAI 帮助页面（2026年12月23日阅读）介绍了这些步骤，并列出：Free 和 Go 最多 1,500 个字符，Plus、Pro、Enterprise、Business 和 Education 最多 5,000 个字符；自定义指令适用于所有聊天，并表示不会提供自定义指令的 API（如需类似效果，页面指向 Chat Completions API 的系统消息）。",
           "**Claude 项目指令：** 在 Claude 项目中选择“Set project instructions”。Anthropic 帮助页面指出，Claude 会在项目内的所有聊天中使用这些指令，并且所有用户（包括免费账户）都可以使用项目。",
           "**Gemini 的 Gem：** 创建 Gem 时需要填写名称和指令。Google 帮助页面指出，Gem 可以自定义 Gemini 应用中的回答，并且可以请 Gemini 帮你改写指令。",
         ],
@@ -1429,7 +1429,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorumToggle: {
         title: "PromptQuorum 的系统提示词开关",
         content: [
-          "PromptQuorum 包含一个“显示系统提示词”开关。它显示 PromptQuorum 自己随每次请求发送给所连接模型的系统提示词，这样当你把同一条提示词分发给多个模型（包括本地模型）时，可以比较各后端收到的内容。它不会显示模型服务商或其他应用在它们那一侧添加的指令。",
+          "PromptQuorum 有一项设置，用于显示 PromptQuorum 自己随每次请求发送给所连接模型的系统提示词。它不会显示模型服务商或其他应用在它们那一侧添加的指令。",
         ],
       },
       claudeCodeStory: {
@@ -1445,7 +1445,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "本节概述 2026年12月23日阅读的公开资料，不构成法律意见，请就你的部署咨询合格的律师。",
           "**中国：** 据 Davis Wright Tremaine 的一篇概述，《生成式人工智能服务管理暂行办法》于 2023年8月15日起施行，其中第十七条要求具有舆论属性或社会动员能力的服务提供者完成安全评估并履行算法备案。PromptQuorum 在阅读的概述中没有找到专门针对系统提示词的规定。",
           "**日本：** 据 Anderson Mori & Tomotsune 的一篇概述，日本经济产业省（METI）与总务省于 2025年3月28日发布了《AI 事业者指南》（AI Guidelines for Business）1.1 版。PromptQuorum 没有核实指南对系统提示词的说法；请按你作为 AI 开发者、提供者或企业使用者的角色查阅原文。",
-          "**欧盟：** 欧盟《人工智能法》（Regulation (EU) 2024/1689）没有直接提到系统提示词。第 13 条第 3 款要求高风险 AI 系统的使用说明包含该系统性能的特征、能力和局限，第 86 条第 1 款赋予受附件三所列部分决定影响的人，向部署者要求就 AI 系统的作用给出清晰、有意义的解释的权利。某个具体的系统提示词是否属于这些义务，取决于系统本身和法律意见。据 Orrick 2026年7月29日的概述，Digital Omnibus 把附件三的高风险义务从 2026年8月2日推迟到了 2027年12月2日。",
+          "**欧盟：** 在欧盟《人工智能法》（Regulation (EU) 2024/1689）中，PromptQuorum 在阅读过的第 13 条和第 86 条里没有找到对系统提示词的明确提及。第 13 条第 3 款要求高风险 AI 系统的使用说明包含该系统性能的特征、能力和局限，第 86 条第 1 款赋予受附件三所列部分决定影响的人，向部署者要求就 AI 系统的作用给出清晰、有意义的解释的权利。某个具体的系统提示词是否属于这些义务，取决于系统本身和法律意见。据 Orrick 2026年7月29日的概述，Digital Omnibus 把附件三的高风险义务从 2026年8月2日推迟到了 2027年12月2日。",
         ],
       },
       practicalRecipes: {
@@ -1526,7 +1526,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: "系统提示词与欧盟《人工智能法》有什么关系？",
-            a: "欧盟《人工智能法》没有直接提到系统提示词。第 13 条第 3 款要求为高风险 AI 系统提供使用说明，第 86 条第 1 款赋予受附件三所列部分决定影响的人向部署者要求解释的权利。据 Orrick 2026年7月29日的概述，附件三的义务现在自 2027年12月2日起适用。某个系统提示词是否属于这些义务，需要法律意见。",
+            a: "PromptQuorum 在阅读过的欧盟《人工智能法》第 13 条和第 86 条中，没有找到对系统提示词的明确提及。第 13 条第 3 款要求为高风险 AI 系统提供使用说明，第 86 条第 1 款赋予受附件三所列部分决定影响的人向部署者要求解释的权利。据 Orrick 2026年7月29日的概述，附件三的义务现在自 2027年12月2日起适用。某个系统提示词是否属于这些义务，需要法律意见。",
           },
           {
             q: "系统提示词的作用是什么？",
@@ -1566,13 +1566,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "来源与延伸阅读",
         items: [
           "[OpenAI，“Text generation”指南（2026年12月23日阅读）](https://developers.openai.com/api/docs/guides/text) — `instructions`、`developer` 与 `user` 消息的优先级、模型快照",
-          "[OpenAI Model Spec，2026年10月29日版](https://model-spec.openai.com/2026-10-29.html) — 指挥链与不可信数据",
+          "[OpenAI Model Spec，2026年10月29日版（2026年12月23日阅读，页面标注为最新版本）](https://model-spec.openai.com/2026-10-29.html) — 指挥链与不可信数据",
           "[OpenAI，模型页面（2026年12月23日阅读）](https://developers.openai.com/api/docs/models) — 当前 GPT-6 模型名称",
           "[Anthropic，“Prompting best practices”（2026年12月23日阅读）](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — 系统提示词中的角色、各模型的行为差异",
           "[Anthropic，“System prompts”发布说明（2026年12月23日阅读）](https://platform.claude.com/docs/en/release-notes/system-prompts/overview) — Claude 应用的系统提示词，不含 API",
           "[Anthropic，“Models overview”（2026年12月23日阅读）](https://platform.claude.com/docs/en/models/overview) — 当前 Claude 模型名称与提示词缓存价格",
           "[Google，Gemini API“Text generation”（2026年12月23日阅读）](https://aistudio.google.com/docs/text-generation) — `system_instruction` 与提示词缓存说明",
-          "[Google，Gemini API“Models”（2026年12月23日阅读）](https://aistudio.google.com/docs/models) — 当前和已停用的 Gemini 模型",
+          "[Google，Gemini API“Models”（2026年12月23日阅读）](https://aistudio.google.com/docs/models) — 按世代列出的 Gemini 模型，包括上一代和已停用的模型",
           "[Ollama，“Modelfile”参考](https://docs.ollama.com/modelfile) — `SYSTEM`、`TEMPLATE` 和 `ollama show --modelfile`",
           "[Microsoft Learn，“Safety system messages”](https://learn.microsoft.com/zh-cn/azure/foundry/openai/concepts/system-message) — 组成部分、简洁性、局限",
           "[Geng 等，2025。“Control Illusion: The Failure of Instruction Hierarchies in Large Language Models”](https://arxiv.org/abs/2502.15851) — 对六个大模型指令优先级的评估",
@@ -1580,7 +1580,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "[Claude Help，“How can I create and manage projects?”](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) — 项目指令",
           "[Gemini Apps Help，“Use Gems in Gemini Apps”](https://support.google.com/gemini/answer/15146780?hl=zh-Hans) — Gem 的指令",
           "[欧盟《人工智能法》第 13 条（非官方文本）](https://artificialintelligenceact.eu/article/13/)与[第 86 条](https://artificialintelligenceact.eu/article/86/) — 透明度与解释权",
-          "[Orrick，“EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes”，2026年7月29日](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — 附件三的日期",
+          "[Orrick，“EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes”，2026年7月29日](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — 附件三的日期",
           "[Anderson Mori & Tomotsune，AI Guidelines for Business 1.1 版概述](https://amt-law.com/en/insights/trending-news/trending-news_20250522001_en_001) — 发布日期",
           "[Davis Wright Tremaine，“China issues generative AI regulations”，2023](https://dwt.com/blogs/artificial-intelligence-law-advisor/2023/07/china-issues-generative-ai-regulations) — 暂行办法第十七条",
           "[Schulhoff 等，2024。“The Prompt Report: A Systematic Survey of Prompting Techniques”](https://arxiv.org/abs/2406.06608) — 提示技术的全面学术综述",
@@ -1641,11 +1641,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       whereTheyLive: {
         title: "Onde ficam os system e user prompts na pilha da API?",
         content: [
-          "**O system prompt é uma entrada separada da API do modelo, ao lado da mensagem do usuário, e cada provedor o nomeia de um jeito.** OpenAI, Anthropic, Google e Ollama aceitam instruções permanentes separadas da tarefa de cada requisição. Os modelos citados abaixo são exemplos das páginas de modelos dos próprios provedores, lidas em 23 de dezembro de 2026: GPT-6.3 Astra (OpenAI), Claude Sonnet 5.6 (Anthropic) e Gemini 3.8 Flash (Google).",
+          "**O system prompt é uma entrada separada da API do modelo, ao lado da mensagem do usuário, e cada provedor o nomeia de um jeito.** OpenAI, Anthropic, Google e Ollama aceitam instruções permanentes separadas da tarefa de cada requisição. Os modelos citados abaixo são exemplos das páginas de modelos dos próprios provedores, lidas em 23 de dezembro de 2026: GPT-6.3 Astra (OpenAI), Claude Sonnet 5.6 (Anthropic) e Gemini 3.8 Flash (Google, geração anterior).",
           "As camadas, de baixo para cima:",
         ],
         items: [
-          "**Camada do modelo:** o LLM base, seja um modelo hospedado como GPT-6.3 Astra, Claude Sonnet 5.6 ou Gemini 3.8 Flash, ou um modelo de pesos abertos executado localmente com o [Ollama](https://ollama.com/)",
+          "**Camada do modelo:** o LLM base, seja um modelo hospedado como GPT-6.3 Astra, Claude Sonnet 5.6 ou Gemini 3.8 Flash (geração anterior), ou um modelo de pesos abertos executado localmente com o [Ollama](https://ollama.com/)",
           "**Camada da API:** a interface que os desenvolvedores chamam (as APIs da OpenAI, da Anthropic e do Gemini e o servidor do Ollama), cada uma com seu próprio campo ou papel para instruções permanentes",
           "**Camada de aplicação:** o produto construído sobre a API (ChatGPT, Claude, Gemini, PromptQuorum, seu próprio app); os desenvolvedores decidem qual system prompt ele envia",
           "**Camada de interação do usuário:** o que o usuário final vê (a caixa de chat, a descrição da tarefa), que vira o user prompt",
@@ -1762,7 +1762,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             Dimensão: "Prioridade",
-            "System prompt": "Maior por projeto; sem garantia",
+            "System prompt": "Maior na ordem da OpenAI; sem garantia",
             "User prompt": "Menor na ordem documentada pela OpenAI",
           },
           {
@@ -1791,7 +1791,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**Restrições primeiro:** liste o que o modelo NÃO deve fazer antes do que ele deve fazer. \"Não invente estatísticas\", \"Não use hipérboles\", \"Não sugira funcionalidades não listadas\" dão limites explícitos; teste cada uma, porque nenhuma formulação é garantida.",
           "**Especificação do formato:** defina o formato de saída: JSON, Markdown, listas, passos numerados ou texto simples. Sem formato definido, todo user prompt precisa indicá-lo repetidamente.",
           "**Limites de escopo:** defina quais requisições você atenderá. \"Responda apenas perguntas da API\", \"Dê ajuda com Python\", \"Apoie a solução de problemas\": um escopo claro reduz respostas fora do domínio.",
-          "**Testes em vários modelos:** teste o system prompt em [vários modelos](/pt/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model), por exemplo GPT-6.3 Astra, Claude Sonnet 5.6 e Gemini 3.8 Flash. A documentação da Anthropic observa que Claude Opus 4.5 e Claude Opus 4.6 respondem mais intensamente a system prompts do que modelos anteriores, então um texto ajustado para um modelo pode exagerar em outro.",
+          "**Testes em vários modelos:** teste o system prompt em [vários modelos](/pt/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model), por exemplo GPT-6.3 Astra, Claude Sonnet 5.6 e Gemini 3.8 Flash (geração anterior). A documentação da Anthropic observa que Claude Opus 4.5 e Claude Opus 4.6 respondem mais intensamente a system prompts do que modelos anteriores, então um texto ajustado para um modelo pode exagerar em outro.",
           "**Estável e curto:** a documentação da Microsoft diz que mensagens de sistema mais curtas costumam ter melhor desempenho, reduzem a latência e deixam mais janela de contexto para o user prompt. A documentação do Gemini do Google diz que mudar `system_instruction` no meio de uma conversa invalida o cache do prompt, e a visão geral de modelos da Anthropic lista leituras de cache entre 2,5% e 10% do preço-base de entrada, conforme o modelo; assim, um texto que raramente muda sai mais barato de reutilizar.",
         ],
       },
@@ -1801,7 +1801,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude e Gemini têm, cada um, um campo de configurações para instruções permanentes que valem em todos os chats.** São o equivalente de consumidor mais próximo de um system prompt.",
         ],
         items: [
-          "**Instruções personalizadas do ChatGPT:** na web e no desktop, abra Configurações → Personalização → Instruções personalizadas → ChatGPT. A página de ajuda da OpenAI (lida em 23 de dezembro de 2026) indica até 1.500 caracteres no Free e no Go e até 5.000 no Plus, Pro, Enterprise, Business e Education, diz que valem para todos os chats e que não haverá uma API para instruções personalizadas (ela indica as mensagens de sistema da Chat Completions API para um efeito parecido).",
+          "**Instruções personalizadas do ChatGPT:** na web e no desktop, abra Configurações → Personalização → Instruções personalizadas → ChatGPT e digite o texto em \"Instruções do ChatGPT\"; no iOS e no Android, abra Configurações → \"Personalizar o ChatGPT\", confirme que \"Ativar personalização\" está ligado e escreva o texto em \"Instruções personalizadas\". A página de ajuda da OpenAI (lida em 23 de dezembro de 2026) descreve esses passos, indica até 1.500 caracteres no Free e no Go e até 5.000 no Plus, Pro, Enterprise, Business e Education, diz que valem para todos os chats e que não haverá uma API para instruções personalizadas (ela indica as mensagens de sistema da Chat Completions API para um efeito parecido).",
           "**Instruções de projeto do Claude:** dentro de um projeto do Claude, escolha \"Set project instructions\". A página de ajuda da Anthropic diz que o Claude as usa em todos os chats do projeto e que os projetos estão disponíveis para todos os usuários, inclusive contas gratuitas.",
           "**Gems do Gemini:** ao criar um Gem, você informa um nome e as instruções. A página de ajuda do Google diz que os Gems personalizam as respostas nos apps do Gemini e que o Gemini pode ajudar a reescrever as instruções.",
         ],
@@ -1823,7 +1823,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorumToggle: {
         title: "O botão de system prompt do PromptQuorum",
         content: [
-          "O PromptQuorum inclui um botão \"Mostrar system prompts\". Ele exibe o system prompt que o próprio PromptQuorum envia a cada requisição a um modelo conectado, para você comparar o que cada backend recebe quando envia um prompt a vários modelos, inclusive locais. Ele não exibe instruções que um fornecedor de modelo ou outro app adicione do seu lado.",
+          "O PromptQuorum tem uma configuração que exibe o system prompt que o próprio PromptQuorum envia a cada requisição a um modelo conectado. Ela não exibe instruções que um fornecedor de modelo ou outro app adicione do seu lado.",
         ],
       },
       claudeCodeStory: {
@@ -1837,7 +1837,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "System prompts e conformidade regional",
         content: [
           "Esta seção resume fontes públicas lidas em 23 de dezembro de 2026 e não é aconselhamento jurídico: consulte um advogado qualificado para a sua implantação.",
-          "**UE:** o Regulamento de IA da UE (Regulamento (UE) 2024/1689) não menciona system prompts pelo nome. O artigo 13(3) exige que as instruções de uso de sistemas de IA de alto risco incluam as características, capacidades e limitações de desempenho do sistema, e o artigo 86(1) dá às pessoas afetadas por certas decisões do anexo III o direito de obter do implantador explicações claras e significativas sobre o papel do sistema de IA. Se um system prompt específico se enquadra nessas obrigações depende do sistema e de aconselhamento jurídico. Segundo um resumo da Orrick de 29 de julho de 2026, o Digital Omnibus adiou as obrigações de alto risco do anexo III de 2 de agosto de 2026 para 2 de dezembro de 2027.",
+          "**UE:** no Regulamento de IA da UE (Regulamento (UE) 2024/1689), o PromptQuorum não encontrou menção a system prompts nos artigos 13 e 86, que foram os que leu. O artigo 13(3) exige que as instruções de uso de sistemas de IA de alto risco incluam as características, capacidades e limitações de desempenho do sistema, e o artigo 86(1) dá às pessoas afetadas por certas decisões do anexo III o direito de obter do implantador explicações claras e significativas sobre o papel do sistema de IA. Se um system prompt específico se enquadra nessas obrigações depende do sistema e de aconselhamento jurídico. Segundo um resumo da Orrick de 29 de julho de 2026, o Digital Omnibus adiou as obrigações de alto risco do anexo III de 2 de agosto de 2026 para 2 de dezembro de 2027.",
           "**Japão:** segundo um resumo da Anderson Mori & Tomotsune, o METI e o Ministério de Assuntos Internos e Comunicações publicaram a versão 1.1 das AI Guidelines for Business em 28 de março de 2025. A PromptQuorum não verificou o que as diretrizes dizem sobre system prompts; consulte o texto conforme o seu papel como desenvolvedor, provedor ou usuário empresarial de IA.",
           "**China:** segundo um resumo da Davis Wright Tremaine, as Interim Measures for the Management of Generative AI Services entraram em vigor em 15 de agosto de 2023, e o artigo 17 exige avaliação de segurança e registro de algoritmo dos provedores de serviços capazes de influenciar a opinião pública ou mobilizar a sociedade. A PromptQuorum não encontrou regra específica sobre system prompts nos resumos que leu.",
         ],
@@ -1920,7 +1920,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: "Como os system prompts se relacionam com o Regulamento de IA da UE?",
-            a: "O Regulamento de IA da UE não menciona system prompts pelo nome. O artigo 13(3) exige instruções de uso para sistemas de IA de alto risco, e o artigo 86(1) dá às pessoas afetadas por certas decisões do anexo III o direito a explicações do implantador. Segundo um resumo da Orrick de 29 de julho de 2026, as obrigações do anexo III passam a valer a partir de 2 de dezembro de 2027. Se um system prompt se enquadra nessas obrigações é uma questão de aconselhamento jurídico.",
+            a: "O PromptQuorum não encontrou menção a system prompts nos artigos 13 e 86 do Regulamento de IA da UE, que foram os que leu. O artigo 13(3) exige instruções de uso para sistemas de IA de alto risco, e o artigo 86(1) dá às pessoas afetadas por certas decisões do anexo III o direito a explicações do implantador. Segundo um resumo da Orrick de 29 de julho de 2026, as obrigações do anexo III passam a valer a partir de 2 de dezembro de 2027. Se um system prompt se enquadra nessas obrigações é uma questão de aconselhamento jurídico.",
           },
           {
             q: "Qual é a finalidade de um system prompt?",
@@ -1960,13 +1960,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Fontes e leituras adicionais",
         items: [
           "[OpenAI, guia \"Text generation\" (lido em 23 de dezembro de 2026)](https://developers.openai.com/api/docs/guides/text) — `instructions`, prioridade das mensagens `developer` e `user`, snapshots de modelos",
-          "[OpenAI Model Spec, versão de 29 de outubro de 2026](https://model-spec.openai.com/2026-10-29.html) — cadeia de comando e dados não confiáveis",
+          "[OpenAI Model Spec, versão de 29 de outubro de 2026 (lida em 23 de dezembro de 2026, indicada como a versão mais recente)](https://model-spec.openai.com/2026-10-29.html) — cadeia de comando e dados não confiáveis",
           "[OpenAI, página de modelos (lida em 23 de dezembro de 2026)](https://developers.openai.com/api/docs/models) — nomes atuais dos modelos GPT-6",
           "[Anthropic, \"Prompting best practices\" (lido em 23 de dezembro de 2026)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — papel no system prompt, comportamento por modelo",
           "[Anthropic, notas de versão \"System prompts\" (lidas em 23 de dezembro de 2026)](https://platform.claude.com/docs/en/release-notes/system-prompts/overview) — system prompts dos apps do Claude, não da API",
           "[Anthropic, \"Models overview\" (lido em 23 de dezembro de 2026)](https://platform.claude.com/docs/en/models/overview) — nomes atuais dos modelos Claude e preços do cache de prompts",
           "[Google, Gemini API \"Text generation\" (lido em 23 de dezembro de 2026)](https://aistudio.google.com/docs/text-generation) — `system_instruction` e nota sobre o cache de prompts",
-          "[Google, Gemini API \"Models\" (lido em 23 de dezembro de 2026)](https://aistudio.google.com/docs/models) — modelos Gemini atuais e desativados",
+          "[Google, Gemini API \"Models\" (lido em 23 de dezembro de 2026)](https://aistudio.google.com/docs/models) — modelos Gemini por geração, incluindo os de geração anterior e os desativados",
           "[Ollama, referência \"Modelfile\"](https://docs.ollama.com/modelfile) — `SYSTEM`, `TEMPLATE` e `ollama show --modelfile`",
           "[Microsoft Learn, \"Safety system messages\"](https://learn.microsoft.com/pt-br/azure/foundry/openai/concepts/system-message) — componentes, concisão, limitações",
           "[Geng et al., 2025. \"Control Illusion: The Failure of Instruction Hierarchies in Large Language Models\"](https://arxiv.org/abs/2502.15851) — avaliação da priorização de instruções em seis LLMs",
@@ -1974,7 +1974,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "[Claude Help, \"How can I create and manage projects?\"](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) — instruções de projeto",
           "[Gemini Apps Help, \"Use Gems in Gemini Apps\"](https://support.google.com/gemini/answer/15146780?hl=pt-BR) — instruções dos Gems",
           "[Regulamento de IA da UE, artigo 13 (texto não oficial)](https://artificialintelligenceact.eu/article/13/) e [artigo 86](https://artificialintelligenceact.eu/article/86/) — transparência e direito a explicação",
-          "[Orrick, \"EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes\", 29 de julho de 2026](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — data do anexo III",
+          "[Orrick, \"EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes\", 29 de julho de 2026](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — data do anexo III",
           "[Anderson Mori & Tomotsune, resumo das AI Guidelines for Business versão 1.1](https://amt-law.com/en/insights/trending-news/trending-news_20250522001_en_001) — data de publicação",
           "[Davis Wright Tremaine, \"China issues generative AI regulations\", 2023](https://dwt.com/blogs/artificial-intelligence-law-advisor/2023/07/china-issues-generative-ai-regulations) — Interim Measures, artigo 17",
           "[Schulhoff et al., 2024. \"The Prompt Report: A Systematic Survey of Prompting Techniques\"](https://arxiv.org/abs/2406.06608) — ampla revisão acadêmica das técnicas de prompting",
@@ -2035,11 +2035,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       whereTheyLive: {
         title: "Où se trouvent les prompts système et utilisateur dans la pile d'API ?",
         content: [
-          "**Le prompt système est une entrée distincte de l'API du modèle, à côté du message de l'utilisateur, et chaque fournisseur la nomme différemment.** OpenAI, Anthropic, Google et Ollama acceptent tous des instructions permanentes séparées de la tâche de chaque requête. Les modèles cités ci-dessous sont des exemples tirés des pages de modèles des fournisseurs, lues le 23 décembre 2026 : GPT-6.3 Astra (OpenAI), Claude Sonnet 5.6 (Anthropic) et Gemini 3.8 Flash (Google).",
+          "**Le prompt système est une entrée distincte de l'API du modèle, à côté du message de l'utilisateur, et chaque fournisseur la nomme différemment.** OpenAI, Anthropic, Google et Ollama acceptent tous des instructions permanentes séparées de la tâche de chaque requête. Les modèles cités ci-dessous sont des exemples tirés des pages de modèles des fournisseurs, lues le 23 décembre 2026 : GPT-6.3 Astra (OpenAI), Claude Sonnet 5.6 (Anthropic) et Gemini 3.8 Flash (Google, génération précédente).",
           "Les couches, de bas en haut :",
         ],
         items: [
-          "**Couche modèle :** le LLM de base, qu'il s'agisse d'un modèle hébergé comme GPT-6.3 Astra, Claude Sonnet 5.6 ou Gemini 3.8 Flash, ou d'un modèle à poids ouverts exécuté en local avec [Ollama](https://ollama.com/)",
+          "**Couche modèle :** le LLM de base, qu'il s'agisse d'un modèle hébergé comme GPT-6.3 Astra, Claude Sonnet 5.6 ou Gemini 3.8 Flash (génération précédente), ou d'un modèle à poids ouverts exécuté en local avec [Ollama](https://ollama.com/)",
           "**Couche API :** l'interface appelée par les développeurs (les API d'OpenAI, d'Anthropic et de Gemini, et le serveur Ollama), chacune avec son propre champ ou rôle pour les instructions permanentes",
           "**Couche application :** le produit construit sur l'API (ChatGPT, Claude, Gemini, PromptQuorum, votre propre application) ; les développeurs décident du prompt système qu'il envoie",
           "**Couche utilisateur :** ce que voit l'utilisateur final (la zone de saisie, la description de la tâche), qui devient le prompt utilisateur",
@@ -2156,7 +2156,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             Dimension: "Priorité",
-            "Prompt système": "Plus élevée par conception ; sans garantie",
+            "Prompt système": "Plus élevée dans l'ordre OpenAI ; sans garantie",
             "Prompt utilisateur": "Plus basse dans l'ordre documenté par OpenAI",
           },
           {
@@ -2185,7 +2185,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**Les contraintes d'abord :** listez ce que le modèle ne doit PAS faire avant ce qu'il doit faire. « N'invente pas de statistiques », « N'utilise pas d'hyperboles », « Ne suggère pas de fonctions non listées » donnent des limites explicites ; testez chacune, car aucune formulation n'est garantie.",
           "**Spécification du format :** définissez le format de sortie : JSON, Markdown, listes à puces, étapes numérotées ou texte brut. Sans format défini, chaque prompt utilisateur doit le préciser à répétition.",
           "**Limites du périmètre :** définissez les requêtes que vous traitez. « Réponds uniquement aux questions sur l'API », « Aide sur Python », « Assiste le dépannage » : un périmètre clair réduit les réponses hors sujet.",
-          "**Tests sur plusieurs modèles :** testez le prompt système sur [plusieurs modèles](/fr/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model), par exemple GPT-6.3 Astra, Claude Sonnet 5.6 et Gemini 3.8 Flash. La documentation d'Anthropic indique que Claude Opus 4.5 et Claude Opus 4.6 réagissent plus fortement aux prompts système que les modèles précédents ; une formulation réglée pour un modèle peut donc en faire trop sur un autre.",
+          "**Tests sur plusieurs modèles :** testez le prompt système sur [plusieurs modèles](/fr/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model), par exemple GPT-6.3 Astra, Claude Sonnet 5.6 et Gemini 3.8 Flash (génération précédente). La documentation d'Anthropic indique que Claude Opus 4.5 et Claude Opus 4.6 réagissent plus fortement aux prompts système que les modèles précédents ; une formulation réglée pour un modèle peut donc en faire trop sur un autre.",
           "**Stable et court :** la documentation de Microsoft indique que les messages système plus courts donnent souvent de meilleurs résultats, réduisent la latence et laissent plus de fenêtre de contexte au prompt utilisateur. La documentation Gemini de Google indique que modifier `system_instruction` en cours de conversation invalide le cache du prompt, et l'aperçu des modèles d'Anthropic fixe les lectures de cache entre 2,5 % et 10 % du prix d'entrée de base selon le modèle : un texte qui change rarement coûte donc moins cher à réutiliser.",
         ],
       },
@@ -2195,7 +2195,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude et Gemini ont chacun un champ de réglages pour des instructions permanentes valables dans tous les chats.** C'est l'équivalent grand public le plus proche d'un prompt système.",
         ],
         items: [
-          "**Instructions personnalisées de ChatGPT :** sur le web et le bureau, ouvrez Paramètres → Personnalisation → Instructions personnalisées → ChatGPT. La page d'aide d'OpenAI (lue le 23 décembre 2026) indique jusqu'à 1 500 caractères avec Free et Go et jusqu'à 5 000 avec Plus, Pro, Enterprise, Business et Education, précise qu'elles s'appliquent à tous les chats et qu'il n'y aura pas d'API pour les instructions personnalisées (elle renvoie aux messages système de la Chat Completions API pour un effet comparable).",
+          "**Instructions personnalisées de ChatGPT :** sur le web et le bureau, ouvrez Paramètres → Personnalisation → Instructions personnalisées → ChatGPT et saisissez le texte dans « Instructions pour ChatGPT » ; sur iOS et Android, ouvrez Paramètres → « Personnaliser ChatGPT », vérifiez que « Activer la personnalisation » est activé et saisissez le texte dans « Instructions personnalisées ». La page d'aide d'OpenAI (lue le 23 décembre 2026) décrit ces étapes, indique jusqu'à 1 500 caractères avec Free et Go et jusqu'à 5 000 avec Plus, Pro, Enterprise, Business et Education, précise qu'elles s'appliquent à tous les chats et qu'il n'y aura pas d'API pour les instructions personnalisées (elle renvoie aux messages système de la Chat Completions API pour un effet comparable).",
           "**Instructions de projet de Claude :** dans un projet Claude, choisissez « Set project instructions ». La page d'aide d'Anthropic indique que Claude les utilise pour tous les chats du projet et que les projets sont disponibles pour tous les utilisateurs, y compris les comptes gratuits.",
           "**Gems de Gemini :** quand vous créez un Gem, vous saisissez un nom et des instructions. La page d'aide de Google indique que les Gems personnalisent les réponses dans les applications Gemini et que Gemini peut aider à reformuler les instructions.",
         ],
@@ -2217,7 +2217,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorumToggle: {
         title: "Le bouton de prompt système de PromptQuorum",
         content: [
-          "PromptQuorum comprend un bouton « Afficher les prompts système ». Il affiche le prompt système que PromptQuorum envoie lui-même avec chaque requête à un modèle connecté, pour que vous puissiez comparer ce que reçoit chaque backend quand vous envoyez un prompt à plusieurs modèles, y compris locaux. Il n'affiche pas les instructions qu'un fournisseur de modèle ou une autre application ajoute de son côté.",
+          "PromptQuorum propose un réglage qui affiche le prompt système que PromptQuorum envoie lui-même avec chaque requête à un modèle connecté. Il n'affiche pas les instructions qu'un fournisseur de modèle ou une autre application ajoute de son côté.",
         ],
       },
       claudeCodeStory: {
@@ -2231,7 +2231,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Prompts système et conformité régionale",
         content: [
           "Cette section résume des sources publiques lues le 23 décembre 2026 et ne constitue pas un conseil juridique : consultez un juriste qualifié pour votre déploiement.",
-          "**UE :** le règlement européen sur l'IA (règlement (UE) 2024/1689) ne mentionne pas les prompts système par leur nom. L'article 13, paragraphe 3, exige que la notice d'utilisation des systèmes d'IA à haut risque comprenne les caractéristiques, les capacités et les limites de performance du système, et l'article 86, paragraphe 1, donne aux personnes concernées par certaines décisions de l'annexe III le droit d'obtenir du déployeur des explications claires et pertinentes sur le rôle du système d'IA. La question de savoir si un prompt système donné relève de ces obligations dépend du système et d'un conseil juridique. Selon un résumé d'Orrick du 29 juillet 2026, le Digital Omnibus a reporté les obligations de l'annexe III pour les systèmes à haut risque du 2 août 2026 au 2 décembre 2027.",
+          "**UE :** dans le règlement européen sur l'IA (règlement (UE) 2024/1689), PromptQuorum n'a trouvé aucune mention des prompts système dans les articles 13 et 86, qu'il a lus. L'article 13, paragraphe 3, exige que la notice d'utilisation des systèmes d'IA à haut risque comprenne les caractéristiques, les capacités et les limites de performance du système, et l'article 86, paragraphe 1, donne aux personnes concernées par certaines décisions de l'annexe III le droit d'obtenir du déployeur des explications claires et pertinentes sur le rôle du système d'IA. La question de savoir si un prompt système donné relève de ces obligations dépend du système et d'un conseil juridique. Selon un résumé d'Orrick du 29 juillet 2026, le Digital Omnibus a reporté les obligations de l'annexe III pour les systèmes à haut risque du 2 août 2026 au 2 décembre 2027.",
           "**Japon :** selon un résumé d'Anderson Mori & Tomotsune, le METI et le ministère des Affaires intérieures et des Communications ont publié la version 1.1 des AI Guidelines for Business le 28 mars 2025. PromptQuorum n'a pas vérifié ce que disent ces lignes directrices sur les prompts système ; consultez le texte selon votre rôle de développeur, de fournisseur ou d'utilisateur professionnel d'IA.",
           "**Chine :** selon un résumé de Davis Wright Tremaine, les Interim Measures for the Management of Generative AI Services sont entrées en vigueur le 15 août 2023, et l'article 17 impose une évaluation de sécurité et un dépôt d'algorithme aux fournisseurs de services capables d'influencer l'opinion publique ou de mobiliser la société. PromptQuorum n'a pas trouvé de règle propre aux prompts système dans les résumés qu'il a lus.",
         ],
@@ -2314,7 +2314,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: "Quel est le lien entre prompts système et règlement européen sur l'IA ?",
-            a: "Le règlement européen sur l'IA ne mentionne pas les prompts système par leur nom. L'article 13, paragraphe 3, exige une notice d'utilisation pour les systèmes d'IA à haut risque, et l'article 86, paragraphe 1, donne aux personnes concernées par certaines décisions de l'annexe III le droit d'obtenir des explications du déployeur. Selon un résumé d'Orrick du 29 juillet 2026, les obligations de l'annexe III s'appliquent désormais à partir du 2 décembre 2027. Savoir si un prompt système relève de ces obligations est une question de conseil juridique.",
+            a: "PromptQuorum n'a trouvé aucune mention des prompts système dans les articles 13 et 86 du règlement européen sur l'IA, qu'il a lus. L'article 13, paragraphe 3, exige une notice d'utilisation pour les systèmes d'IA à haut risque, et l'article 86, paragraphe 1, donne aux personnes concernées par certaines décisions de l'annexe III le droit d'obtenir des explications du déployeur. Selon un résumé d'Orrick du 29 juillet 2026, les obligations de l'annexe III s'appliquent désormais à partir du 2 décembre 2027. Savoir si un prompt système relève de ces obligations est une question de conseil juridique.",
           },
           {
             q: "À quoi sert un prompt système ?",
@@ -2354,13 +2354,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Sources et lectures complémentaires",
         items: [
           "[OpenAI, guide « Text generation » (lu le 23 décembre 2026)](https://developers.openai.com/api/docs/guides/text) — `instructions`, priorité des messages `developer` et `user`, snapshots de modèles",
-          "[OpenAI Model Spec, version du 29 octobre 2026](https://model-spec.openai.com/2026-10-29.html) — chaîne de commandement et données non fiables",
+          "[OpenAI Model Spec, version du 29 octobre 2026 (lue le 23 décembre 2026, indiquée comme la dernière version)](https://model-spec.openai.com/2026-10-29.html) — chaîne de commandement et données non fiables",
           "[OpenAI, page des modèles (lue le 23 décembre 2026)](https://developers.openai.com/api/docs/models) — noms actuels des modèles GPT-6",
           "[Anthropic, « Prompting best practices » (lu le 23 décembre 2026)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — rôle dans le prompt système, comportement propre à chaque modèle",
           "[Anthropic, notes de version « System prompts » (lues le 23 décembre 2026)](https://platform.claude.com/docs/en/release-notes/system-prompts/overview) — prompts système des applications Claude, pas de l'API",
           "[Anthropic, « Models overview » (lu le 23 décembre 2026)](https://platform.claude.com/docs/en/models/overview) — noms actuels des modèles Claude et tarifs du cache de prompts",
           "[Google, Gemini API « Text generation » (lu le 23 décembre 2026)](https://aistudio.google.com/docs/text-generation) — `system_instruction` et note sur le cache de prompts",
-          "[Google, Gemini API « Models » (lu le 23 décembre 2026)](https://aistudio.google.com/docs/models) — modèles Gemini actuels et arrêtés",
+          "[Google, Gemini API « Models » (lu le 23 décembre 2026)](https://aistudio.google.com/docs/models) — modèles Gemini par génération, y compris ceux de génération précédente et les modèles arrêtés",
           "[Ollama, référence « Modelfile »](https://docs.ollama.com/modelfile) — `SYSTEM`, `TEMPLATE` et `ollama show --modelfile`",
           "[Microsoft Learn, « Safety system messages »](https://learn.microsoft.com/fr-fr/azure/foundry/openai/concepts/system-message) — composants, concision, limites",
           "[Geng et al., 2025. « Control Illusion: The Failure of Instruction Hierarchies in Large Language Models »](https://arxiv.org/abs/2502.15851) — évaluation de la hiérarchisation des instructions sur six LLM",
@@ -2368,7 +2368,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "[Claude Help, « How can I create and manage projects? »](https://support.claude.com/fr/articles/9519177-comment-creer-et-gerer-des-projets) — instructions de projet",
           "[Gemini Apps Help, « Use Gems in Gemini Apps »](https://support.google.com/gemini/answer/15146780?hl=fr) — instructions des Gems",
           "[Règlement européen sur l'IA, article 13 (texte non officiel)](https://artificialintelligenceact.eu/article/13/) et [article 86](https://artificialintelligenceact.eu/article/86/) — transparence et droit à l'explication",
-          "[Orrick, « EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes », 29 juillet 2026](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — date de l'annexe III",
+          "[Orrick, « EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes », 29 juillet 2026](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — date de l'annexe III",
           "[Anderson Mori & Tomotsune, résumé des AI Guidelines for Business version 1.1](https://amt-law.com/en/insights/trending-news/trending-news_20250522001_en_001) — date de publication",
           "[Davis Wright Tremaine, « China issues generative AI regulations », 2023](https://dwt.com/blogs/artificial-intelligence-law-advisor/2023/07/china-issues-generative-ai-regulations) — Interim Measures, article 17",
           "[Schulhoff et al., 2024. « The Prompt Report: A Systematic Survey of Prompting Techniques »](https://arxiv.org/abs/2406.06608) — vaste synthèse académique des techniques de prompting",
@@ -2429,11 +2429,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       whereTheyLive: {
         title: "システムプロンプトとユーザープロンプトはAPIのどこにあるのか",
         content: [
-          "**システムプロンプトは、ユーザーのメッセージとは別にモデルAPIへ渡す入力で、提供元ごとに名前が異なります。** OpenAI、Anthropic、Google、Ollamaはいずれも、継続的な指示をリクエストごとのタスクとは別に受け付けます。以下のモデルは各社のモデルページにある例で、2026年12月23日に読み取りました。GPT-6.3 Astra（OpenAI）、Claude Sonnet 5.6（Anthropic）、Gemini 3.8 Flash（Google）です。",
+          "**システムプロンプトは、ユーザーのメッセージとは別にモデルAPIへ渡す入力で、提供元ごとに名前が異なります。** OpenAI、Anthropic、Google、Ollamaはいずれも、継続的な指示をリクエストごとのタスクとは別に受け付けます。以下のモデルは各社のモデルページにある例で、2026年12月23日に読み取りました。GPT-6.3 Astra（OpenAI）、Claude Sonnet 5.6（Anthropic）、Gemini 3.8 Flash（Google，前世代）です。",
           "下から順に、各層は次のとおりです。",
         ],
         items: [
-          "**モデル層：** 基盤となるLLMです。GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flashのようなホスト型モデルのほか、[Ollama](https://ollama.com/)でローカル実行するオープンウェイトのモデルも含まれます",
+          "**モデル層：** 基盤となるLLMです。GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flash（前世代）のようなホスト型モデルのほか、[Ollama](https://ollama.com/)でローカル実行するオープンウェイトのモデルも含まれます",
           "**API層：** 開発者が呼び出すインターフェースです。OpenAI、Anthropic、GeminiのAPIとOllamaサーバーがあり、それぞれ継続的な指示のための独自のフィールドまたはロールを持ちます",
           "**アプリケーション層：** APIの上に作られた製品（ChatGPT、Claude、Gemini、PromptQuorum、自作アプリ）です。どのシステムプロンプトを送るかは開発者が決めます",
           "**ユーザー操作層：** エンドユーザーが目にするもの（チャット入力欄、タスクの説明）で、これがユーザープロンプトになります",
@@ -2550,7 +2550,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             項目: "優先度",
-            システムプロンプト: "設計上は高いが保証はない",
+            システムプロンプト: "OpenAIの順位では上位だが保証はない",
             ユーザープロンプト: "OpenAIの順位付けでは下位",
           },
           {
@@ -2579,7 +2579,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**制約を先に書く：** してほしいことの前に、してはいけないことを挙げます。「統計を作り上げない」「誇張表現を使わない」「記載のない機能を提案しない」はモデルに明確な境界を与えますが、どの言い回しも効く保証はないため、1つずつ試してください。",
           "**形式を指定する：** 出力形式（JSON、Markdown、箇条書き、番号付き手順、プレーンテキスト）を定義します。形式の指定がないと、すべてのユーザープロンプトで毎回指定することになります。",
           "**範囲の境界を決める：** 扱うリクエストを定義します。「APIの質問にだけ答える」「Pythonの助言をする」「トラブルシューティングを支援する」。範囲が明確だと、対象外の回答が減ります。",
-          "**複数モデルでテストする：** システムプロンプトは[複数のモデル](/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)で試してください。たとえばGPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flashです。Anthropicのドキュメントは、Claude Opus 4.5とClaude Opus 4.6は以前のモデルよりシステムプロンプトに強く反応すると述べており、あるモデル向けに調整した文言が別のモデルでは効きすぎることがあります。",
+          "**複数モデルでテストする：** システムプロンプトは[複数のモデル](/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)で試してください。たとえばGPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flash（前世代）です。Anthropicのドキュメントは、Claude Opus 4.5とClaude Opus 4.6は以前のモデルよりシステムプロンプトに強く反応すると述べており、あるモデル向けに調整した文言が別のモデルでは効きすぎることがあります。",
           "**安定させて短くする：** Microsoftのドキュメントは、短いシステムメッセージのほうが性能が良いことが多く、遅延を減らし、ユーザープロンプトのためにコンテキストウィンドウを多く残せると述べています。GoogleのGeminiドキュメントは、会話の途中で`system_instruction`を変更するとプロンプトキャッシュが無効になると述べ、Anthropicのモデル概要は、キャッシュの読み取りをモデルに応じて基本入力価格の2.5%〜10%としています。そのため、あまり変わらないテキストは再利用のコストが低くなります。",
         ],
       },
@@ -2589,7 +2589,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT、Claude、Geminiには、それぞれチャット全体に適用される継続的な指示を入れる設定欄があります。** 一般ユーザー向けでは、システムプロンプトに最も近いものです。",
         ],
         items: [
-          "**ChatGPTのカスタム指示：** Webとデスクトップでは、「設定」→「パーソナライズ」→「カスタム指示」→「ChatGPT」→「ChatGPT への指示」の順に開きます。モバイルでは「ChatGPT をカスタマイズ」から「カスタマイズを有効にする」を選びます。OpenAIのヘルプページ（2026年12月23日に読み取った）によると、上限はFreeとGoで1,500文字、Plus、Pro、Enterprise、Business、Educationで5,000文字で、すべてのチャットに適用されます。また、カスタム指示用のAPIは提供されない旨が記載されており、同様の効果にはChat Completions APIのシステムメッセージが案内されています。",
+          "**ChatGPTのカスタム指示：** Webとデスクトップでは、「設定」→「パーソナライズ」→「カスタム指示」→「ChatGPT」の順に開き、「ChatGPT への指示」に入力します。iOSとAndroidでは、「設定」→「ChatGPT をカスタマイズ」を開き、「カスタマイズを有効にする」がオンになっていることを確認して、「カスタム指示」欄に入力します。OpenAIのヘルプページ（2026年12月23日に読み取った）はこれらの手順を説明しており、それによると、上限はFreeとGoで1,500文字、Plus、Pro、Enterprise、Business、Educationで5,000文字で、すべてのチャットに適用されます。また、カスタム指示用のAPIは提供されない旨が記載されており、同様の効果にはChat Completions APIのシステムメッセージが案内されています。",
           "**Claudeのプロジェクト指示：** Claudeのプロジェクト内で「Set project instructions」を選びます。Anthropicのヘルプページによると、Claudeはプロジェクト内のすべてのチャットでこの指示を使い、プロジェクトは無料アカウントを含むすべてのユーザーが利用できます。",
           "**GeminiのGem：** Gemを作成するときに、名前と指示を入力します。Googleのヘルプページによると、GemはGeminiアプリでの回答をカスタマイズでき、指示の書き直しをGeminiに手伝わせることもできます。",
         ],
@@ -2611,7 +2611,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorumToggle: {
         title: "PromptQuorumのシステムプロンプト表示トグル",
         content: [
-          "PromptQuorumには「システムプロンプトを表示」というトグルがあります。PromptQuorum自身が接続先モデルへのリクエストごとに送るシステムプロンプトを表示するため、1つのプロンプトをローカルモデルを含む複数のモデルへ送るときに、各バックエンドが受け取る内容を比較できます。モデル提供元や他のアプリがそれぞれの側で追加する指示は表示されません。",
+          "PromptQuorumには、PromptQuorum自身が接続先モデルへのリクエストごとに送るシステムプロンプトを表示する設定があります。モデル提供元や他のアプリがそれぞれの側で追加する指示は表示されません。",
         ],
       },
       claudeCodeStory: {
@@ -2626,7 +2626,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           "この節は2026年12月23日に読み取った公開情報の要約であり、法的助言ではありません。導入にあたっては有資格の弁護士にご相談ください。",
           "**日本：** Anderson Mori & Tomotsuneの要約によると、経済産業省（METI）と総務省は2025年3月28日に「AI事業者ガイドライン」（AI Guidelines for Business）第1.1版を公表しました。PromptQuorumは、このガイドラインがシステムプロンプトについて何を述べているかを確認していません。AI開発者、AI提供者、AI利用者のどの立場にあたるかに応じて、原文をご確認ください。",
-          "**国際（EU）：** EU AI法（Regulation (EU) 2024/1689）は、システムプロンプトを名指ししていません。第13条第3項は、高リスクAIシステムの使用説明書にそのシステムの性能の特性、能力、限界を含めることを求めており、第86条第1項は、附属書IIIの一部の決定の影響を受ける人に、導入者からAIシステムの役割について明確で意味のある説明を受ける権利を与えています。特定のシステムプロンプトがこれらの義務にあたるかどうかは、システムと法的助言によります。Orrickの2026年7月29日付の要約によると、Digital Omnibusは附属書IIIの高リスク義務を2026年8月2日から2027年12月2日へ延期しました。",
+          "**EU：** EU AI法（Regulation (EU) 2024/1689）について、PromptQuorumが読んだ第13条と第86条には、システムプロンプトへの言及は見つかりませんでした。第13条第3項は、高リスクAIシステムの使用説明書にそのシステムの性能の特性、能力、限界を含めることを求めており、第86条第1項は、附属書IIIの一部の決定の影響を受ける人に、導入者からAIシステムの役割について明確で意味のある説明を受ける権利を与えています。特定のシステムプロンプトがこれらの義務にあたるかどうかは、システムと法的助言によります。Orrickの2026年7月29日付の要約によると、Digital Omnibusは附属書IIIの高リスク義務を2026年8月2日から2027年12月2日へ延期しました。",
+          "**中国：** Davis Wright Tremaineの要約によると、生成式人工知能サービス管理暫定弁法（Interim Measures for the Management of Generative AI Services）は2023年8月15日に施行され、第17条は世論に関わる属性または社会動員能力を持つサービスの提供者に、安全性評価とアルゴリズム届出を求めています。PromptQuorumは、読んだ要約の中にシステムプロンプトに特化した規定を見つけていません。",
         ],
       },
       practicalRecipes: {
@@ -2707,7 +2708,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: "システムプロンプトはEU AI法とどう関係しますか。",
-            a: "EU AI法は、システムプロンプトを名指ししていません。第13条第3項は高リスクAIシステムの使用説明書を求め、第86条第1項は附属書IIIの一部の決定の影響を受ける人に、導入者から説明を受ける権利を与えています。Orrickの2026年7月29日付の要約によると、附属書IIIの義務は2027年12月2日から適用されます。システムプロンプトがこれらの義務にあたるかどうかは、法的助言を要する問題です。",
+            a: "PromptQuorumが読んだEU AI法の第13条と第86条には、システムプロンプトへの言及は見つかりませんでした。第13条第3項は高リスクAIシステムの使用説明書を求め、第86条第1項は附属書IIIの一部の決定の影響を受ける人に、導入者から説明を受ける権利を与えています。Orrickの2026年7月29日付の要約によると、附属書IIIの義務は2027年12月2日から適用されます。システムプロンプトがこれらの義務にあたるかどうかは、法的助言を要する問題です。",
           },
           {
             q: "システムプロンプトの目的は何ですか。",
@@ -2747,13 +2748,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "出典と参考資料",
         items: [
           "[OpenAI「Text generation」ガイド（2026年12月23日に読み取った）](https://developers.openai.com/api/docs/guides/text) — `instructions`、`developer`と`user`メッセージの優先度、モデルのスナップショット",
-          "[OpenAI Model Spec、2026年10月29日版](https://model-spec.openai.com/2026-10-29.html) — 指揮系統と信頼できないデータ",
+          "[OpenAI Model Spec、2026年10月29日版（2026年12月23日に読み取った。最新版として示されている）](https://model-spec.openai.com/2026-10-29.html) — 指揮系統と信頼できないデータ",
           "[OpenAIモデルページ（2026年12月23日に読み取った）](https://developers.openai.com/api/docs/models) — 現行のGPT-6モデル名",
           "[Anthropic「Prompting best practices」（2026年12月23日に読み取った）](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — システムプロンプトでの役割、モデルごとの挙動",
           "[Anthropic「System prompts」リリースノート（2026年12月23日に読み取った）](https://platform.claude.com/docs/en/release-notes/system-prompts/overview) — APIではなくClaudeアプリのシステムプロンプト",
           "[Anthropic「Models overview」（2026年12月23日に読み取った）](https://platform.claude.com/docs/en/models/overview) — 現行のClaudeモデル名とプロンプトキャッシュの料金",
           "[Google Gemini API「Text generation」（2026年12月23日に読み取った）](https://aistudio.google.com/docs/text-generation) — `system_instruction`とプロンプトキャッシュに関する注記",
-          "[Google Gemini API「Models」（2026年12月23日に読み取った）](https://aistudio.google.com/docs/models) — 現行および提供終了のGeminiモデル",
+          "[Google Gemini API「Models」（2026年12月23日に読み取った）](https://aistudio.google.com/docs/models) — 世代別のGeminiモデル（前世代および提供終了のモデルを含む）",
           "[Ollama「Modelfile」リファレンス](https://docs.ollama.com/modelfile) — `SYSTEM`、`TEMPLATE`、`ollama show --modelfile`",
           "[Microsoft Learn「Safety system messages」](https://learn.microsoft.com/ja-jp/azure/foundry/openai/concepts/system-message) — 構成要素、簡潔さ、限界",
           "[Geng他、2025「Control Illusion: The Failure of Instruction Hierarchies in Large Language Models」](https://arxiv.org/abs/2502.15851) — 6つのLLMでの指示の優先順位付けの評価",
@@ -2761,7 +2762,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "[Claude Help「How can I create and manage projects?」](https://support.claude.com/ja/articles/9519177-%e3%83%97%e3%83%ad%e3%82%b8%e3%82%a7%e3%82%af%e3%83%88%e3%82%92%e4%bd%9c%e6%88%90-%e7%ae%a1%e7%90%86%e3%81%99%e3%82%8b%e3%81%ab%e3%81%af%e3%81%a9%e3%81%86%e3%81%99%e3%82%8c%e3%81%b0%e3%82%88%e3%81%84%e3%81%a7%e3%81%99%e3%81%8b) — プロジェクト指示",
           "[Gemini Apps Help「Use Gems in Gemini Apps」](https://support.google.com/gemini/answer/15146780?hl=ja) — Gemの指示",
           "[EU AI法 第13条（非公式テキスト）](https://artificialintelligenceact.eu/article/13/)と[第86条](https://artificialintelligenceact.eu/article/86/) — 透明性と説明を受ける権利",
-          "[Orrick「EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes」2026年7月29日](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — 附属書IIIの日付",
+          "[Orrick「EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes」2026年7月29日](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — 附属書IIIの日付",
           "[Anderson Mori & Tomotsune、AI Guidelines for Business 第1.1版の要約](https://amt-law.com/en/insights/trending-news/trending-news_20250522001_en_001) — 公表日",
           "[Schulhoff他、2024「The Prompt Report: A Systematic Survey of Prompting Techniques」](https://arxiv.org/abs/2406.06608) — プロンプト技術を網羅した学術サーベイ",
         ],
@@ -2821,11 +2822,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       whereTheyLive: {
         title: "أين يوجد System Prompt وUser Prompt في بنية واجهة API؟",
         content: [
-          "**System Prompt مدخل منفصل في واجهة API للنموذج بجوار رسالة المستخدم، ويسميه كل مزوّد باسم مختلف.** تقبل OpenAI وAnthropic وGoogle وOllama تعليمات دائمة منفصلة عن مهمة كل طلب. النماذج المذكورة أدناه أمثلة من صفحات النماذج لدى المزوّدين أنفسهم، قُرئت في 23 ديسمبر 2026: GPT-6.3 Astra (من OpenAI) وClaude Sonnet 5.6 (من Anthropic) وGemini 3.8 Flash (من Google).",
+          "**System Prompt مدخل منفصل في واجهة API للنموذج بجوار رسالة المستخدم، ويسميه كل مزوّد باسم مختلف.** تقبل OpenAI وAnthropic وGoogle وOllama تعليمات دائمة منفصلة عن مهمة كل طلب. النماذج المذكورة أدناه أمثلة من صفحات النماذج لدى المزوّدين أنفسهم، قُرئت في 23 ديسمبر 2026: GPT-6.3 Astra (من OpenAI) وClaude Sonnet 5.6 (من Anthropic) وGemini 3.8 Flash (من Google، الجيل السابق).",
           "الطبقات من الأسفل إلى الأعلى:",
         ],
         items: [
-          "**طبقة النموذج:** النموذج اللغوي الأساسي، سواء كان نموذجًا مستضافًا مثل GPT-6.3 Astra أو Claude Sonnet 5.6 أو Gemini 3.8 Flash، أو نموذجًا مفتوح الأوزان يعمل محليًا عبر [Ollama](https://ollama.com/)",
+          "**طبقة النموذج:** النموذج اللغوي الأساسي، سواء كان نموذجًا مستضافًا مثل GPT-6.3 Astra أو Claude Sonnet 5.6 أو Gemini 3.8 Flash (الجيل السابق)، أو نموذجًا مفتوح الأوزان يعمل محليًا عبر [Ollama](https://ollama.com/)",
           "**طبقة API:** الواجهة التي يستدعيها المطورون، أي واجهات OpenAI وAnthropic وGemini وخادم Ollama، ولكل منها حقل أو دور خاص بالتعليمات الدائمة",
           "**طبقة التطبيق:** المنتج المبني على الواجهة (ChatGPT وClaude وGemini وPromptQuorum وتطبيقك الخاص)، ويقرر المطورون أي System Prompt يرسله",
           "**طبقة تفاعل المستخدم:** ما يراه المستخدم النهائي (مربع الدردشة ووصف المهمة)، وهو ما يصبح User Prompt",
@@ -2942,7 +2943,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             البُعد: "الأولوية",
-            "System Prompt": "أعلى بحسب التصميم، دون ضمان",
+            "System Prompt": "أعلى في ترتيب OpenAI، دون ضمان",
             "User Prompt": "أدنى في ترتيب OpenAI الموثّق",
           },
           {
@@ -2971,7 +2972,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**القيود أولًا:** اذكر ما يجب ألّا يفعله النموذج قبل ما يجب أن يفعله. «لا تختلق إحصاءات» و«لا تبالغ» و«لا تقترح ميزات غير مدرجة» تعطي النموذج حدودًا صريحة؛ اختبر كلًا منها لأن أي صياغة لا تضمن الالتزام.",
           "**تحديد الصيغة:** حدد صيغة المخرجات: JSON أو Markdown أو قوائم نقطية أو خطوات مرقمة أو نصًا عاديًا. وبلا تحديد للصيغة يضطر كل User Prompt إلى ذكرها مرارًا.",
           "**حدود النطاق:** حدد الطلبات التي ستتعامل معها. «أجب عن أسئلة API فقط» و«قدّم مساعدة في Python» و«ادعم استكشاف الأخطاء»؛ فالنطاق الواضح يقلل الإجابات الخارجة عن المجال.",
-          "**الاختبار عبر عدة نماذج:** اختبر System Prompt على [عدة نماذج](/ar/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)، مثل GPT-6.3 Astra وClaude Sonnet 5.6 وGemini 3.8 Flash. تشير وثائق Anthropic إلى أن Claude Opus 4.5 وClaude Opus 4.6 يستجيبان لـ System Prompt بقوة أكبر من النماذج السابقة، لذا قد تبالغ صياغة ضُبطت لنموذج ما حين تُستخدم مع نموذج آخر.",
+          "**الاختبار عبر عدة نماذج:** اختبر System Prompt على [عدة نماذج](/ar/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)، مثل GPT-6.3 Astra وClaude Sonnet 5.6 وGemini 3.8 Flash (الجيل السابق). تشير وثائق Anthropic إلى أن Claude Opus 4.5 وClaude Opus 4.6 يستجيبان لـ System Prompt بقوة أكبر من النماذج السابقة، لذا قد تبالغ صياغة ضُبطت لنموذج ما حين تُستخدم مع نموذج آخر.",
           "**مستقر وقصير:** تذكر وثائق Microsoft أن رسائل النظام الأقصر تؤدي غالبًا أداءً أفضل وتقلل زمن الاستجابة وتترك مساحة أكبر من نافذة السياق لـ User Prompt. وتذكر وثائق Gemini من Google أن تغيير `system_instruction` في منتصف المحادثة يبطل ذاكرة الأوامر المؤقتة، وتدرج نظرة Anthropic العامة على النماذج قراءات الذاكرة المؤقتة بين 2.5% و10% من سعر الإدخال الأساسي بحسب النموذج، فالنص الذي نادرًا ما يتغير أقل تكلفة في إعادة الاستخدام.",
         ],
       },
@@ -2981,7 +2982,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**لدى ChatGPT وClaude وGemini حقل إعدادات خاص بالتعليمات الدائمة التي تسري عبر المحادثات.** وهي أقرب مكافئ للمستخدم العادي لـ System Prompt.",
         ],
         items: [
-          "**التعليمات المخصصة في ChatGPT:** في الويب وسطح المكتب افتح الإعدادات ← التخصيص ← التعليمات المخصصة ← ChatGPT. تذكر صفحة المساعدة من OpenAI (قُرئت في 23 ديسمبر 2026) حدًّا يصل إلى 1,500 حرف في Free وGo، وإلى 5,000 حرف في Plus وPro وEnterprise وBusiness وEducation، وأنها تسري على كل المحادثات، وأنه لن تكون هناك واجهة API للتعليمات المخصصة (وتحيل إلى رسائل النظام في Chat Completions API لتأثير مشابه).",
+          "**التعليمات المخصصة في ChatGPT:** في الويب وسطح المكتب افتح الإعدادات ← التخصيص ← التعليمات المخصصة ← ChatGPT واكتب النص في حقل «تعليمات ChatGPT»؛ وفي iOS وAndroid افتح الإعدادات ← «تخصيص ChatGPT»، وتأكد من تشغيل «تمكين التخصيص»، واكتب النص في حقل «التعليمات المخصصة». تصف صفحة المساعدة من OpenAI (قُرئت في 23 ديسمبر 2026) هذه الخطوات، وتذكر حدًّا يصل إلى 1,500 حرف في Free وGo، وإلى 5,000 حرف في Plus وPro وEnterprise وBusiness وEducation، وأنها تسري على كل المحادثات، وأنه لن تكون هناك واجهة API للتعليمات المخصصة (وتحيل إلى رسائل النظام في Chat Completions API لتأثير مشابه).",
           "**تعليمات المشروع في Claude:** داخل مشروع Claude اختر «Set project instructions». تذكر صفحة المساعدة من Anthropic أن Claude يستخدمها في كل المحادثات داخل المشروع، وأن المشاريع متاحة لجميع المستخدمين، ومنهم أصحاب الحسابات المجانية.",
           "**Gems في Gemini:** عند إنشاء Gem تُدخل اسمًا وتعليمات. تذكر صفحة المساعدة من Google أن Gems تخصص الإجابات في تطبيقات Gemini، وأن بإمكانك الاستعانة بـ Gemini لإعادة صياغة التعليمات.",
         ],
@@ -3003,7 +3004,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorumToggle: {
         title: "مفتاح System Prompt في PromptQuorum",
         content: [
-          "يتضمن PromptQuorum مفتاح «إظهار System Prompts». يعرض هذا المفتاح System Prompt الذي يرسله PromptQuorum نفسه مع كل طلب إلى النموذج المتصل، لتقارن ما يتلقاه كل خادم خلفي عند إرسال أمر واحد إلى عدة نماذج، ومنها النماذج المحلية. ولا يعرض التعليمات التي يضيفها مزوّد النموذج أو تطبيق آخر من جانبه.",
+          "يوفّر PromptQuorum إعدادًا يعرض System Prompt الذي يرسله PromptQuorum نفسه مع كل طلب إلى النموذج المتصل. ولا يعرض التعليمات التي يضيفها مزوّد النموذج أو تطبيق آخر من جانبه.",
         ],
       },
       claudeCodeStory: {
@@ -3017,7 +3018,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "System Prompts والامتثال الإقليمي",
         content: [
           "يلخص هذا القسم مصادر عامة قُرئت في 23 ديسمبر 2026، وهو ليس استشارة قانونية؛ استشر محاميًا مؤهلًا بشأن نشرك.",
-          "**الاتحاد الأوروبي:** لا يذكر قانون الذكاء الاصطناعي الأوروبي (Regulation (EU) 2024/1689) System Prompts بالاسم. تشترط المادة 13(3) أن تتضمن تعليمات استخدام أنظمة الذكاء الاصطناعي عالية المخاطر خصائص النظام وقدراته وحدود أدائه، وتمنح المادة 86(1) الأشخاص المتأثرين ببعض قرارات الملحق III الحق في الحصول من الجهة المشغِّلة على تفسيرات واضحة وذات معنى لدور نظام الذكاء الاصطناعي. ويتوقف دخول System Prompt بعينه في هذه الالتزامات على النظام وعلى الاستشارة القانونية. وبحسب ملخص من Orrick بتاريخ 29 يوليو 2026، أجّل Digital Omnibus التزامات الملحق III عالية المخاطر من 2 أغسطس 2026 إلى 2 ديسمبر 2027.",
+          "**الاتحاد الأوروبي:** في قانون الذكاء الاصطناعي الأوروبي (Regulation (EU) 2024/1689)، لم يجد PromptQuorum أي ذكر لـ System Prompts في المادتين 13 و86 اللتين قرأهما. تشترط المادة 13(3) أن تتضمن تعليمات استخدام أنظمة الذكاء الاصطناعي عالية المخاطر خصائص النظام وقدراته وحدود أدائه، وتمنح المادة 86(1) الأشخاص المتأثرين ببعض قرارات الملحق III الحق في الحصول من الجهة المشغِّلة على تفسيرات واضحة وذات معنى لدور نظام الذكاء الاصطناعي. ويتوقف دخول System Prompt بعينه في هذه الالتزامات على النظام وعلى الاستشارة القانونية. وبحسب ملخص من Orrick بتاريخ 29 يوليو 2026، أجّل Digital Omnibus التزامات الملحق III عالية المخاطر من 2 أغسطس 2026 إلى 2 ديسمبر 2027.",
           "**اليابان:** بحسب ملخص من Anderson Mori & Tomotsune، نشرت وزارة الاقتصاد والتجارة والصناعة (METI) ووزارة الشؤون الداخلية والاتصالات الإصدار 1.1 من AI Guidelines for Business في 28 مارس 2025. لم تتحقق PromptQuorum مما تقوله الإرشادات عن System Prompts؛ راجع النص بحسب دورك مطوّرًا أو مزوّدًا أو مستخدمًا تجاريًا للذكاء الاصطناعي.",
           "**الصين:** بحسب ملخص من Davis Wright Tremaine، بدأ سريان Interim Measures for the Management of Generative AI Services في 15 أغسطس 2023، وتشترط المادة 17 على مزوّدي الخدمات القادرة على التأثير في الرأي العام أو الحشد الاجتماعي إجراء تقييم أمني وتسجيل الخوارزمية. لم تجد PromptQuorum في الملخصات التي قرأتها قاعدة خاصة بـ System Prompts.",
         ],
@@ -3100,7 +3101,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: "كيف ترتبط System Prompts بقانون الذكاء الاصطناعي الأوروبي؟",
-            a: "لا يذكر قانون الذكاء الاصطناعي الأوروبي System Prompts بالاسم. تشترط المادة 13(3) تعليمات استخدام لأنظمة الذكاء الاصطناعي عالية المخاطر، وتمنح المادة 86(1) المتأثرين ببعض قرارات الملحق III الحق في الحصول على تفسيرات من الجهة المشغِّلة. وبحسب ملخص من Orrick بتاريخ 29 يوليو 2026، تبدأ التزامات الملحق III في 2 ديسمبر 2027. وهل يدخل System Prompt في هذه الالتزامات سؤال للاستشارة القانونية.",
+            a: "لم يجد PromptQuorum أي ذكر لـ System Prompts في المادتين 13 و86 من قانون الذكاء الاصطناعي الأوروبي اللتين قرأهما. تشترط المادة 13(3) تعليمات استخدام لأنظمة الذكاء الاصطناعي عالية المخاطر، وتمنح المادة 86(1) المتأثرين ببعض قرارات الملحق III الحق في الحصول على تفسيرات من الجهة المشغِّلة. وبحسب ملخص من Orrick بتاريخ 29 يوليو 2026، تبدأ التزامات الملحق III في 2 ديسمبر 2027. وهل يدخل System Prompt في هذه الالتزامات سؤال للاستشارة القانونية.",
           },
           {
             q: "ما الغرض من System Prompt؟",
@@ -3140,13 +3141,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "المصادر وقراءات إضافية",
         items: [
           "[OpenAI، دليل «Text generation» (قُرئ في 23 ديسمبر 2026)](https://developers.openai.com/api/docs/guides/text) — `instructions` وأولوية رسائل `developer` و`user` ولقطات النماذج",
-          "[OpenAI Model Spec، إصدار 29 أكتوبر 2026](https://model-spec.openai.com/2026-10-29.html) — سلسلة القيادة والبيانات غير الموثوقة",
+          "[OpenAI Model Spec، إصدار 29 أكتوبر 2026 (قُرئ في 23 ديسمبر 2026، ويُشار إليه بوصفه أحدث إصدار)](https://model-spec.openai.com/2026-10-29.html) — سلسلة القيادة والبيانات غير الموثوقة",
           "[OpenAI، صفحة النماذج (قُرئت في 23 ديسمبر 2026)](https://developers.openai.com/api/docs/models) — أسماء نماذج GPT-6 الحالية",
           "[Anthropic، «Prompting best practices» (قُرئ في 23 ديسمبر 2026)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — الدور في System Prompt وسلوك كل نموذج",
           "[Anthropic، ملاحظات إصدار «System prompts» (قُرئت في 23 ديسمبر 2026)](https://platform.claude.com/docs/en/release-notes/system-prompts/overview) — System Prompts لتطبيقات Claude لا لواجهة API",
           "[Anthropic، «Models overview» (قُرئ في 23 ديسمبر 2026)](https://platform.claude.com/docs/en/models/overview) — أسماء نماذج Claude الحالية وأسعار ذاكرة الأوامر المؤقتة",
           "[Google، Gemini API «Text generation» (قُرئ في 23 ديسمبر 2026)](https://aistudio.google.com/docs/text-generation) — `system_instruction` وملاحظة ذاكرة الأوامر المؤقتة",
-          "[Google، Gemini API «Models» (قُرئ في 23 ديسمبر 2026)](https://aistudio.google.com/docs/models) — نماذج Gemini الحالية والمُوقَفة",
+          "[Google، Gemini API «Models» (قُرئ في 23 ديسمبر 2026)](https://aistudio.google.com/docs/models) — نماذج Gemini حسب الجيل، بما فيها نماذج الجيل السابق والمُوقَفة",
           "[Ollama، مرجع «Modelfile»](https://docs.ollama.com/modelfile) — `SYSTEM` و`TEMPLATE` و`ollama show --modelfile`",
           "[Microsoft Learn، «Safety system messages»](https://learn.microsoft.com/ar-sa/azure/foundry/openai/concepts/system-message) — المكونات والإيجاز والقيود",
           "[Geng وآخرون، 2025. «Control Illusion: The Failure of Instruction Hierarchies in Large Language Models»](https://arxiv.org/abs/2502.15851) — تقييم ترتيب أولوية التعليمات في ستة نماذج لغوية",
@@ -3154,7 +3155,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "[Claude Help، «How can I create and manage projects?»](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects) — تعليمات المشروع",
           "[Gemini Apps Help، «Use Gems in Gemini Apps»](https://support.google.com/gemini/answer/15146780?hl=ar) — تعليمات Gems",
           "[قانون الذكاء الاصطناعي الأوروبي، المادة 13 (نص غير رسمي)](https://artificialintelligenceact.eu/article/13/) و[المادة 86](https://artificialintelligenceact.eu/article/86/) — الشفافية والحق في التفسير",
-          "[Orrick، «EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes»، 29 يوليو 2026](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — موعد الملحق III",
+          "[Orrick، «EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes»، 29 يوليو 2026](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — موعد الملحق III",
           "[Anderson Mori & Tomotsune، ملخص AI Guidelines for Business الإصدار 1.1](https://amt-law.com/en/insights/trending-news/trending-news_20250522001_en_001) — تاريخ النشر",
           "[Davis Wright Tremaine، «China issues generative AI regulations»، 2023](https://dwt.com/blogs/artificial-intelligence-law-advisor/2023/07/china-issues-generative-ai-regulations) — Interim Measures، المادة 17",
           "[Schulhoff وآخرون، 2024. «The Prompt Report: A Systematic Survey of Prompting Techniques»](https://arxiv.org/abs/2406.06608) — مسح أكاديمي شامل لتقنيات الأوامر",
@@ -3215,11 +3216,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       whereTheyLive: {
         title: "시스템 프롬프트와 사용자 프롬프트는 API의 어디에 있습니까?",
         content: [
-          "**시스템 프롬프트는 사용자 메시지와 나란히 모델 API에 전달하는 별도의 입력이며, 제공업체마다 이름이 다릅니다.** OpenAI, Anthropic, Google, Ollama 모두 지속적인 지침을 요청별 작업과 분리해서 받습니다. 아래에 나오는 모델은 각 제공업체의 모델 페이지에 있는 예시이며 2026년 12월 23일에 읽은 내용입니다. GPT-6.3 Astra(OpenAI), Claude Sonnet 5.6(Anthropic), Gemini 3.8 Flash(Google)입니다.",
+          "**시스템 프롬프트는 사용자 메시지와 나란히 모델 API에 전달하는 별도의 입력이며, 제공업체마다 이름이 다릅니다.** OpenAI, Anthropic, Google, Ollama 모두 지속적인 지침을 요청별 작업과 분리해서 받습니다. 아래에 나오는 모델은 각 제공업체의 모델 페이지에 있는 예시이며 2026년 12월 23일에 읽은 내용입니다. GPT-6.3 Astra(OpenAI), Claude Sonnet 5.6(Anthropic), Gemini 3.8 Flash(Google, 이전 세대)입니다.",
           "아래에서 위로 각 계층은 다음과 같습니다.",
         ],
         items: [
-          "**모델 계층:** 기반이 되는 LLM입니다. GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash 같은 호스팅 모델이거나, [Ollama](https://ollama.com/)로 로컬에서 실행하는 오픈 웨이트 모델입니다",
+          "**모델 계층:** 기반이 되는 LLM입니다. GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash (이전 세대) 같은 호스팅 모델이거나, [Ollama](https://ollama.com/)로 로컬에서 실행하는 오픈 웨이트 모델입니다",
           "**API 계층:** 개발자가 호출하는 인터페이스입니다. OpenAI, Anthropic, Gemini API와 Ollama 서버가 있으며, 각각 지속적인 지침을 위한 고유한 필드나 역할이 있습니다",
           "**애플리케이션 계층:** API 위에 만든 제품(ChatGPT, Claude, Gemini, PromptQuorum, 직접 만든 앱)입니다. 어떤 시스템 프롬프트를 보낼지는 개발자가 정합니다",
           "**사용자 상호작용 계층:** 최종 사용자가 보는 것(채팅 입력창, 작업 설명)이며, 이것이 사용자 프롬프트가 됩니다",
@@ -3336,7 +3337,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             항목: "우선순위",
-            "시스템 프롬프트": "설계상 높음, 보장은 아님",
+            "시스템 프롬프트": "OpenAI 순위에서는 높음, 보장은 아님",
             "사용자 프롬프트": "OpenAI 문서의 순위에서는 낮음",
           },
           {
@@ -3365,7 +3366,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**제약을 먼저:** 해야 할 일보다 하지 말아야 할 일을 먼저 나열하십시오. \"통계를 지어내지 마십시오\", \"과장하지 마십시오\", \"목록에 없는 기능을 제안하지 마십시오\"는 모델에 명확한 경계를 주지만, 어떤 표현도 효과가 보장되지는 않으므로 하나씩 시험해 보십시오.",
           "**형식 지정:** 출력 형식(JSON, Markdown, 글머리 기호, 번호 단계, 일반 텍스트)을 정의하십시오. 형식 지정이 없으면 모든 사용자 프롬프트가 형식을 반복해서 지정해야 합니다.",
           "**범위의 경계:** 처리할 요청을 정의하십시오. \"API 질문에만 답하십시오\", \"Python 조언을 제공하십시오\", \"문제 해결을 지원하십시오\"처럼 범위가 명확하면 범위 밖의 답변이 줄어듭니다.",
-          "**여러 모델에서 테스트:** 시스템 프롬프트를 [여러 모델](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)에서 시험하십시오. 예를 들어 GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash입니다. Anthropic이 문서에서 밝히기로는 Opus 4.5와 Opus 4.6 모델이 이전 모델보다 시스템 프롬프트에 한층 민감하게 반응하므로, 한 모델에 맞춘 표현이 다른 모델에서는 과하게 작용할 수 있습니다.",
+          "**여러 모델에서 테스트:** 시스템 프롬프트를 [여러 모델](/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model)에서 시험하십시오. 예를 들어 GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash (이전 세대)입니다. Anthropic이 문서에서 밝히기로는 Opus 4.5와 Opus 4.6 모델이 이전 모델보다 시스템 프롬프트에 한층 민감하게 반응하므로, 한 모델에 맞춘 표현이 다른 모델에서는 과하게 작용할 수 있습니다.",
           "**안정적이고 짧게:** Microsoft 문서는 짧은 시스템 메시지가 더 나은 성능을 내는 경우가 많고, 지연 시간을 줄이며, 사용자 프롬프트를 위한 컨텍스트 윈도우를 더 많이 남긴다고 설명합니다. Google의 Gemini 문서는 대화 도중 `system_instruction`을 바꾸면 프롬프트 캐시가 무효화된다고 설명하고, Anthropic의 모델 개요는 캐시 읽기를 모델에 따라 기본 입력 가격의 2.5%에서 10%로 제시합니다. 따라서 거의 바뀌지 않는 텍스트는 재사용 비용이 더 낮습니다.",
         ],
       },
@@ -3375,7 +3376,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "**ChatGPT, Claude, Gemini에는 각각 모든 채팅에 적용되는 지속적인 지침을 넣는 설정 항목이 있습니다.** 일반 사용자용으로는 시스템 프롬프트에 가장 가까운 기능입니다.",
         ],
         items: [
-          "**ChatGPT 맞춤형 지침:** 웹과 데스크톱에서는 \"설정\" → \"개인 맞춤 설정\" → \"맞춤형 지침\" → \"ChatGPT\" → \"ChatGPT 지침\" 순서로 엽니다. 모바일에서는 \"ChatGPT 맞춤 설정\"에서 \"맞춤 설정 활성화\"를 선택합니다. OpenAI 도움말 페이지(2026년 12월 23일에 읽은)에 따르면 한도는 Free와 Go에서 1,500자, Plus, Pro, Enterprise, Business, Education에서 5,000자이며 모든 채팅에 적용됩니다. 또한 맞춤형 지침용 API는 제공되지 않을 것이라고 안내하며, 비슷한 효과를 위해서는 Chat Completions API의 시스템 메시지를 안내합니다.",
+          "**ChatGPT 맞춤형 지침:** 웹과 데스크톱에서는 \"설정\" → \"개인 맞춤 설정\" → \"맞춤형 지침\" → \"ChatGPT\"를 열고 \"ChatGPT 지침\"에 입력합니다. iOS와 Android에서는 \"설정\" → \"ChatGPT 맞춤 설정\"을 열고 \"맞춤 설정 활성화\"가 켜져 있는지 확인한 뒤 \"맞춤형 지침\" 항목에 입력합니다. OpenAI 도움말 페이지(2026년 12월 23일에 읽은)는 이 절차를 설명하며, 이에 따르면 한도는 Free와 Go에서 1,500자, Plus, Pro, Enterprise, Business, Education에서 5,000자이며 모든 채팅에 적용됩니다. 또한 맞춤형 지침용 API는 제공되지 않을 것이라고 안내하며, 비슷한 효과를 위해서는 Chat Completions API의 시스템 메시지를 안내합니다.",
           "**Claude 프로젝트 지침:** Claude 프로젝트 안에서 \"Set project instructions\"를 선택합니다. Anthropic 도움말 페이지에 따르면 Claude는 프로젝트 내 모든 채팅에서 이 지침을 사용하며, 프로젝트는 무료 계정을 포함한 모든 사용자가 이용할 수 있습니다.",
           "**Gemini Gem:** Gem을 만들 때 이름과 지침을 입력합니다. Google 도움말 페이지에 따르면 Gem은 Gemini 앱의 응답을 맞춤 설정하며, 지침을 다시 쓰는 일을 Gemini에게 맡길 수도 있습니다.",
         ],
@@ -3397,7 +3398,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       promptquorumToggle: {
         title: "PromptQuorum의 시스템 프롬프트 토글",
         content: [
-          "PromptQuorum에는 \"시스템 프롬프트 표시\" 토글이 있습니다. PromptQuorum이 연결된 모델에 요청마다 직접 보내는 시스템 프롬프트를 보여 주므로, 하나의 프롬프트를 로컬 모델을 포함한 여러 모델에 보낼 때 각 백엔드가 받는 내용을 비교할 수 있습니다. 모델 제공업체나 다른 앱이 자기 쪽에서 추가하는 지침은 표시되지 않습니다.",
+          "PromptQuorum에는 PromptQuorum이 연결된 모델에 요청마다 직접 보내는 시스템 프롬프트를 보여 주는 설정이 있습니다. 모델 제공업체나 다른 앱이 자기 쪽에서 추가하는 지침은 표시되지 않습니다.",
         ],
       },
       claudeCodeStory: {
@@ -3411,7 +3412,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "시스템 프롬프트와 지역별 규정 준수",
         content: [
           "이 절은 2026년 12월 23일에 읽은 공개 자료를 요약한 것이며 법률 자문이 아닙니다. 도입 전에 자격을 갖춘 변호사와 상담하십시오.",
-          "**EU:** EU AI 법(Regulation (EU) 2024/1689)은 시스템 프롬프트를 직접 언급하지 않습니다. 제13조 제3항은 고위험 AI 시스템의 사용 설명서에 해당 시스템의 성능 특성, 능력, 한계를 포함하도록 요구하고, 제86조 제1항은 부속서 III의 일부 결정에 영향을 받는 사람이 배포자로부터 AI 시스템의 역할에 대한 명확하고 의미 있는 설명을 받을 권리를 부여합니다. 특정 시스템 프롬프트가 이러한 의무에 해당하는지는 시스템과 법률 자문에 달려 있습니다. Orrick의 2026년 7월 29일자 요약에 따르면 Digital Omnibus는 부속서 III의 고위험 의무를 2026년 8월 2일에서 2027년 12월 2일로 연기했습니다.",
+          "**EU:** EU AI 법(Regulation (EU) 2024/1689)에 대해, PromptQuorum이 읽은 제13조와 제86조에서는 시스템 프롬프트에 대한 언급을 찾지 못했습니다. 제13조 제3항은 고위험 AI 시스템의 사용 설명서에 해당 시스템의 성능 특성, 능력, 한계를 포함하도록 요구하고, 제86조 제1항은 부속서 III의 일부 결정에 영향을 받는 사람이 배포자로부터 AI 시스템의 역할에 대한 명확하고 의미 있는 설명을 받을 권리를 부여합니다. 특정 시스템 프롬프트가 이러한 의무에 해당하는지는 시스템과 법률 자문에 달려 있습니다. Orrick의 2026년 7월 29일자 요약에 따르면 Digital Omnibus는 부속서 III의 고위험 의무를 2026년 8월 2일에서 2027년 12월 2일로 연기했습니다.",
           "**일본:** Anderson Mori & Tomotsune의 요약에 따르면 일본 경제산업성(METI)과 총무성은 2025년 3월 28일에 AI Guidelines for Business 1.1판을 공표했습니다. PromptQuorum은 이 가이드라인이 시스템 프롬프트에 관해 무엇을 말하는지 확인하지 않았습니다. AI 개발자, 제공자, 사업 이용자 중 어느 역할에 해당하는지에 따라 원문을 확인하십시오.",
           "**중국:** Davis Wright Tremaine의 요약에 따르면 생성형 AI 서비스 관리 잠정 방법(Interim Measures)은 2023년 8월 15일에 시행되었고, 제17조는 여론 형성이나 사회 동원 능력이 있는 서비스의 제공자에게 안전성 평가와 알고리즘 등록을 요구합니다. PromptQuorum이 읽은 요약에서는 시스템 프롬프트에 특정된 규정을 찾지 못했습니다.",
         ],
@@ -3494,7 +3495,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: "시스템 프롬프트는 EU AI 법과 어떤 관련이 있습니까?",
-            a: "EU AI 법은 시스템 프롬프트를 직접 언급하지 않습니다. 제13조 제3항은 고위험 AI 시스템의 사용 설명서를 요구하고, 제86조 제1항은 부속서 III의 일부 결정에 영향을 받는 사람에게 배포자로부터 설명을 받을 권리를 부여합니다. Orrick의 2026년 7월 29일자 요약에 따르면 부속서 III의 의무는 이제 2027년 12월 2일부터 적용됩니다. 시스템 프롬프트가 이러한 의무에 해당하는지는 법률 자문이 필요한 문제입니다.",
+            a: "PromptQuorum이 읽은 EU AI 법 제13조와 제86조에서는 시스템 프롬프트에 대한 언급을 찾지 못했습니다. 제13조 제3항은 고위험 AI 시스템의 사용 설명서를 요구하고, 제86조 제1항은 부속서 III의 일부 결정에 영향을 받는 사람에게 배포자로부터 설명을 받을 권리를 부여합니다. Orrick의 2026년 7월 29일자 요약에 따르면 부속서 III의 의무는 이제 2027년 12월 2일부터 적용됩니다. 시스템 프롬프트가 이러한 의무에 해당하는지는 법률 자문이 필요한 문제입니다.",
           },
           {
             q: "시스템 프롬프트의 목적은 무엇입니까?",
@@ -3534,13 +3535,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "출처 및 추가 자료",
         items: [
           "[OpenAI, \"Text generation\" 가이드 (2026년 12월 23일에 읽은)](https://developers.openai.com/api/docs/guides/text) — `instructions`, `developer`와 `user` 메시지 우선순위, 모델 스냅샷",
-          "[OpenAI Model Spec, 2026년 10월 29일 버전](https://model-spec.openai.com/2026-10-29.html) — 지휘 체계와 신뢰할 수 없는 데이터",
+          "[OpenAI Model Spec, 2026년 10월 29일 버전(2026년 12월 23일에 읽은, 최신 버전으로 표시됨)](https://model-spec.openai.com/2026-10-29.html) — 지휘 체계와 신뢰할 수 없는 데이터",
           "[OpenAI, 모델 페이지 (2026년 12월 23일에 읽은)](https://developers.openai.com/api/docs/models) — 현재 GPT-6 모델 이름",
           "[Anthropic, \"Prompting best practices\" (2026년 12월 23일에 읽은)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) — 시스템 프롬프트에서의 역할, 모델별 동작",
           "[Anthropic, \"System prompts\" 릴리스 노트 (2026년 12월 23일에 읽은)](https://platform.claude.com/docs/en/release-notes/system-prompts/overview) — API가 아닌 Claude 앱의 시스템 프롬프트",
           "[Anthropic, \"Models overview\" (2026년 12월 23일에 읽은)](https://platform.claude.com/docs/en/models/overview) — 현재 Claude 모델 이름과 프롬프트 캐시 가격",
           "[Google, Gemini API \"Text generation\" (2026년 12월 23일에 읽은)](https://aistudio.google.com/docs/text-generation) — `system_instruction`과 프롬프트 캐시 관련 안내",
-          "[Google, Gemini API \"Models\" (2026년 12월 23일에 읽은)](https://aistudio.google.com/docs/models) — 현재 및 종료된 Gemini 모델",
+          "[Google, Gemini API \"Models\" (2026년 12월 23일에 읽은)](https://aistudio.google.com/docs/models) — 세대별 Gemini 모델(이전 세대 및 종료된 모델 포함)",
           "[Ollama, \"Modelfile\" 레퍼런스](https://docs.ollama.com/modelfile) — `SYSTEM`, `TEMPLATE`, `ollama show --modelfile`",
           "[Microsoft Learn, \"Safety system messages\"](https://learn.microsoft.com/ko-kr/azure/foundry/openai/concepts/system-message) — 구성 요소, 간결성, 한계",
           "[Geng 외, 2025. \"Control Illusion: The Failure of Instruction Hierarchies in Large Language Models\"](https://arxiv.org/abs/2502.15851) — 6개 LLM의 지침 우선순위 평가",
@@ -3548,7 +3549,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           "[Claude Help, \"How can I create and manage projects?\"](https://support.claude.com/ko/articles/9519177-%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8%eb%a5%bc-%eb%a7%8c%eb%93%a4%ea%b3%a0-%ea%b4%80%eb%a6%ac%ed%95%98%eb%a0%a4%eb%a9%b4-%ec%96%b4%eb%96%bb%ea%b2%8c-%ed%95%b4%ec%95%bc-%ed%95%98%eb%82%98%ec%9a%94) — 프로젝트 지침",
           "[Gemini Apps Help, \"Use Gems in Gemini Apps\"](https://support.google.com/gemini/answer/15146780?hl=ko) — Gem 지침",
           "[EU AI 법 제13조(비공식 텍스트)](https://artificialintelligenceact.eu/article/13/) 및 [제86조](https://artificialintelligenceact.eu/article/86/) — 투명성과 설명을 받을 권리",
-          "[Orrick, \"EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes\", 2026년 7월 29일](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — 부속서 III 일정",
+          "[Orrick, \"EU AI Act Update: Digital Omnibus Finalizes 8 Compliance Changes\", 2026년 7월 29일](https://www.orrick.com/en/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes) — 부속서 III 일정",
           "[Anderson Mori & Tomotsune, AI Guidelines for Business 1.1판 요약](https://amt-law.com/en/insights/trending-news/trending-news_20250522001_en_001) — 공표일",
           "[Davis Wright Tremaine, \"China issues generative AI regulations\", 2023](https://dwt.com/blogs/artificial-intelligence-law-advisor/2023/07/china-issues-generative-ai-regulations) — Interim Measures, 제17조",
           "[Schulhoff 외, 2024. \"The Prompt Report: A Systematic Survey of Prompting Techniques\"](https://arxiv.org/abs/2406.06608) — 프롬프팅 기법에 대한 포괄적인 학술 조사",

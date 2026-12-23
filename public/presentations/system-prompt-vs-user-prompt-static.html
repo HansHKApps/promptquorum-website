@@ -385,7 +385,7 @@
               '<strong>System prompts:</strong> Define how the AI behaves for an entire session — set once, apply to all requests',
               '<strong>User prompts:</strong> Define the specific task for each interaction — provided per-request',
               '<strong>Different jobs:</strong> the system prompt holds standing rules; the user prompt carries the task of each request',
-              '<strong>Visibility:</strong> System prompts are usually hidden; user prompts are always visible to end users'
+              '<strong>Visibility:</strong> System prompts are usually hidden; user prompts are usually visible to end users'
             ]
           },
           {
@@ -400,7 +400,7 @@
             h2: 'Where They Live in the API Stack',
             intro: 'Every LLM API — OpenAI, Anthropic, Google, Ollama — exposes two separate inputs:',
             items: [
-              '<strong>Model layer:</strong> GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash, Ollama models — each accepts standing instructions and a user message',
+              '<strong>Model layer:</strong> GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash (previous-generation), Ollama models — each accepts standing instructions and a user message',
               '<strong>API layer:</strong> OpenAI API, Anthropic API, Google API, Ollama REST — system and user are separate fields',
               '<strong>Application layer:</strong> ChatGPT, Claude.ai, Gemini, PromptQuorum — developers choose the system prompt',
               '<strong>User interaction layer:</strong> Chat input from end users becomes the user prompt'
@@ -414,8 +414,8 @@
               { 'Dimension': 'Scope', 'System Prompt': 'Entire session', 'User Prompt': 'Single request' },
               { 'Dimension': 'Set by', 'System Prompt': 'Developer/team', 'User Prompt': 'End user' },
               { 'Dimension': 'Frequency', 'System Prompt': 'Once at start', 'User Prompt': 'Every request' },
-              { 'Dimension': 'Visibility', 'System Prompt': 'Usually hidden', 'User Prompt': 'Always visible' },
-              { 'Dimension': 'Priority', 'System Prompt': 'Higher by design; no guarantee', 'User Prompt': 'Lower in the OpenAI order' }
+              { 'Dimension': 'Visibility', 'System Prompt': 'Usually hidden', 'User Prompt': 'Usually visible' },
+              { 'Dimension': 'Priority', 'System Prompt': 'Higher in the OpenAI order; no guarantee', 'User Prompt': 'Lower in the OpenAI order' }
             ]
           },
           {
@@ -427,7 +427,7 @@
               '<strong>2. Constraints-first:</strong> List what the model must NOT do before what it should do',
               '<strong>3. Format specification:</strong> Define output as JSON, Markdown, bullets, or plain text',
               '<strong>4. Scope boundaries:</strong> "Answer API questions only" — prevent out-of-domain answers',
-              '<strong>5. Cross-model testing:</strong> Test on GPT-6.3 Astra, Claude Sonnet 5.6, and Gemini 3.8 Flash for consistency'
+              '<strong>5. Cross-model testing:</strong> Test on GPT-6.3 Astra, Claude Sonnet 5.6, and Gemini 3.8 Flash (previous-generation) for consistency'
             ]
           },
           {
@@ -459,17 +459,17 @@
             h2: 'System Prompts Set the Guardrails',
             line1: '<strong>Bad system prompt:</strong> Forces every user prompt to work harder',
             line2: '<strong>Good system prompt:</strong> Makes every user prompt work better',
-            tip: 'A well-designed system prompt is reusable across 100 different user requests without degradation.'
+            tip: 'A stable system prompt can be reused across many requests; test it on your own prompts.'
           },
           {
             type: 'list',
-            h2: 'Why PromptQuorum Shows You Hidden System Prompts',
-            intro: 'Hidden system prompts cause critical problems:',
+            h2: 'What the PromptQuorum System Prompts Toggle Shows',
+            intro: 'Hidden system prompts can cause problems:',
             items: [
               '<strong>Trust issues:</strong> You don\'t know what instructions the model follows underneath',
-              '<strong>Debugging problems:</strong> Local LLMs return unexpected output but you can\'t diagnose why',
+              '<strong>Debugging:</strong> When a local model returns unexpected output, its Modelfile SYSTEM text is the first place to read',
               '<strong>Inconsistency:</strong> Same prompt on GPT-6.3 Astra vs. Ollama gives different answers — why?',
-              '<strong>Compliance risk:</strong> Enterprise deployments need full transparency for audits'
+              '<strong>Audit questions:</strong> Organizations that have to explain AI outputs need to know which instructions applied'
             ]
           },
           {
@@ -480,7 +480,7 @@
               '<strong>Write constraints first:</strong> "Do not make up statistics" before listing what to do',
               '<strong>Specify output format:</strong> JSON, Markdown, bullets, or plain text — not per-request',
               '<strong>Set scope boundaries:</strong> "Answer API questions only" — define what you will refuse',
-              '<strong>Test across models:</strong> Try on GPT-6.3 Astra, Claude Sonnet 5.6, and Gemini 3.8 Flash — refine until consistent'
+              '<strong>Test across models:</strong> Try on GPT-6.3 Astra, Claude Sonnet 5.6, and Gemini 3.8 Flash (previous-generation) — refine until consistent'
             ]
           },
           {
@@ -489,7 +489,7 @@
             faqs: [
               {
                 q: 'Can a user prompt override a system prompt?',
-                a: 'Not directly. System prompts have structural precedence and are persistent. A user prompt cannot disable them, but poorly designed system prompts with vague constraints can be ignored if the user prompt strongly contradicts it.'
+                a: 'It can, in practice. OpenAI documents that developer instructions rank above user messages, but no provider documentation read by PromptQuorum guarantees it. Enforce safety-critical rules outside the prompt, in code and permissions.'
               },
               {
                 q: 'What happens if there is no system prompt?',
@@ -507,14 +507,14 @@
             items: [
               '<strong>System prompts define how an AI thinks:</strong> Set role, constraints, format, and scope — lasts the entire session',
               '<strong>User prompts define what it does:</strong> Specific task, context, instructions — one request at a time',
-              '<strong>System prompts have precedence:</strong> They set the guardrails for all user prompts within that session',
+              '<strong>System prompts rank higher, without a guarantee:</strong> They set the guardrails for user prompts within that session',
               '<strong>Both matter for quality:</strong> Good system prompt makes every user prompt work better; bad system prompt forces each user prompt to work harder'
             ]
           },
           {
             type: 'cta',
-            h2: 'See All System Prompts with PromptQuorum',
-            body: 'PromptQuorum includes a "Show System Prompts" toggle. It displays the system prompt PromptQuorum itself sends with each request, so you can compare what each backend receives.',
+            h2: 'See the System Prompt PromptQuorum Sends',
+            body: 'PromptQuorum has a setting that displays the system prompt PromptQuorum itself sends with each request to a connected model. It does not display instructions that a model vendor or another app adds on its own side.',
             cta: 'Try PromptQuorum Free',
             href: 'https://www.promptquorum.com'
           }
@@ -537,7 +537,7 @@
               '<strong>System Prompts:</strong> Definieren, wie die KI für eine gesamte Sitzung funktioniert — einmal festgelegt, für alle Anfragen',
               '<strong>User Prompts:</strong> Definieren die spezifische Aufgabe für jede Interaktion — pro Anfrage gesendet',
               '<strong>Verschiedene Aufgaben:</strong> Der System Prompt enthält dauerhafte Regeln; der User Prompt trägt die Aufgabe jeder Anfrage',
-              '<strong>Sichtbarkeit:</strong> System Prompts sind normalerweise verborgen; User Prompts sind immer für Endnutzer sichtbar'
+              '<strong>Sichtbarkeit:</strong> System Prompts sind normalerweise verborgen; User Prompts sind normalerweise für Endnutzer sichtbar'
             ]
           },
           {
@@ -552,7 +552,7 @@
             h2: 'Wo sie im API-Stack leben',
             intro: 'Jede LLM-API — OpenAI, Anthropic, Google, Ollama — zeigt zwei separate Eingaben:',
             items: [
-              '<strong>Modell-Layer:</strong> GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash, Ollama-Modelle — alle nehmen dauerhafte Anweisungen und eine User-Nachricht entgegen',
+              '<strong>Modell-Layer:</strong> GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash (Vorgängergeneration), Ollama-Modelle — alle nehmen dauerhafte Anweisungen und eine User-Nachricht entgegen',
               '<strong>API-Layer:</strong> OpenAI API, Anthropic API, Google API, Ollama REST — System und User sind separate Felder',
               '<strong>Applikations-Layer:</strong> ChatGPT, Claude.ai, Gemini, PromptQuorum — Entwickler wählen den System Prompt',
               '<strong>Benutzer-Interaktions-Layer:</strong> Chat-Input von Endbenutzern wird zum User Prompt'
@@ -566,8 +566,8 @@
               { 'Dimension': 'Bereich', 'System Prompt': 'Gesamte Sitzung', 'User Prompt': 'Einzelne Anfrage' },
               { 'Dimension': 'Festgelegt von', 'System Prompt': 'Entwickler/Team', 'User Prompt': 'Endbenutzer' },
               { 'Dimension': 'Häufigkeit', 'System Prompt': 'Einmal am Anfang', 'User Prompt': 'Bei jeder Anfrage' },
-              { 'Dimension': 'Sichtbarkeit', 'System Prompt': 'Normalerweise verborgen', 'User Prompt': 'Immer sichtbar' },
-              { 'Dimension': 'Priorität', 'System Prompt': 'Höher vorgesehen; keine Garantie', 'User Prompt': 'Niedriger in der OpenAI-Rangfolge' }
+              { 'Dimension': 'Sichtbarkeit', 'System Prompt': 'Normalerweise verborgen', 'User Prompt': 'Normalerweise sichtbar' },
+              { 'Dimension': 'Priorität', 'System Prompt': 'Höher in der OpenAI-Rangfolge; keine Garantie', 'User Prompt': 'Niedriger in der OpenAI-Rangfolge' }
             ]
           },
           {
@@ -579,7 +579,7 @@
               '<strong>2. Einschränkungen zuerst:</strong> Auflisten, was das Modell NICHT tun darf, bevor es auflisten darf',
               '<strong>3. Format-Spezifikation:</strong> Ausgabe als JSON, Markdown, Bullets oder Klartext definieren',
               '<strong>4. Scope-Grenzen:</strong> "Beantworte nur API-Fragen" — verhindere Out-of-Domain-Antworten',
-              '<strong>5. Cross-Modell-Tests:</strong> Auf GPT-6.3 Astra, Claude Sonnet 5.6 und Gemini 3.8 Flash testen für Konsistenz'
+              '<strong>5. Cross-Modell-Tests:</strong> Auf GPT-6.3 Astra, Claude Sonnet 5.6 und Gemini 3.8 Flash (Vorgängergeneration) testen für Konsistenz'
             ]
           },
           {
@@ -611,17 +611,17 @@
             h2: 'System Prompts setzen die Schutzvorrichtungen',
             line1: '<strong>Schlechter System Prompt:</strong> Zwingt jeden User Prompt, härter zu arbeiten',
             line2: '<strong>Guter System Prompt:</strong> Lässt jeden User Prompt besser funktionieren',
-            tip: 'Ein gut konzipierter System Prompt ist über 100 verschiedene User-Anfragen wiederverwendbar.'
+            tip: 'Ein stabiler System Prompt lässt sich für viele Anfragen wiederverwenden; testen Sie ihn mit eigenen Prompts.'
           },
           {
             type: 'list',
-            h2: 'Warum PromptQuorum versteckte System Prompts zeigt',
-            intro: 'Versteckte System Prompts verursachen kritische Probleme:',
+            h2: 'Was der System-Prompt-Schalter von PromptQuorum zeigt',
+            intro: 'Verborgene System Prompts können Probleme verursachen:',
             items: [
               '<strong>Vertrauensfragen:</strong> Du weißt nicht, welche Anweisungen das Modell befolgt',
-              '<strong>Debugging-Probleme:</strong> Lokale LLMs geben unerwartete Ausgaben, aber warum?',
+              '<strong>Debugging:</strong> Liefert ein lokales Modell unerwartete Ausgaben, ist der SYSTEM-Text seines Modelfiles die erste Stelle zum Nachlesen',
               '<strong>Inkonsistenz:</strong> Gleicher Prompt auf GPT-6.3 Astra vs. Ollama gibt unterschiedliche Antworten',
-              '<strong>Compliance-Risiko:</strong> Unternehmensbereitstellungen benötigen volle Transparenz für Audits'
+              '<strong>Nachweisfragen:</strong> Organisationen, die KI-Ergebnisse erklären müssen, müssen wissen, welche Anweisungen galten'
             ]
           },
           {
@@ -632,7 +632,7 @@
               '<strong>Einschränkungen zuerst schreiben:</strong> "Erfinde keine Statistiken" vor dem, was zu tun ist',
               '<strong>Ausgabeformat spezifizieren:</strong> JSON, Markdown, Bullets oder Klartext — nicht pro-Anfrage',
               '<strong>Scope-Grenzen setzen:</strong> "Beantworte nur API-Fragen" — definiere, was du verweigerst',
-              '<strong>Über Modelle hinweg testen:</strong> Versuche GPT-6.3 Astra, Claude Sonnet 5.6 und Gemini 3.8 Flash — verfeinere für Konsistenz'
+              '<strong>Über Modelle hinweg testen:</strong> Versuche GPT-6.3 Astra, Claude Sonnet 5.6 und Gemini 3.8 Flash (Vorgängergeneration) — verfeinere für Konsistenz'
             ]
           },
           {
@@ -641,7 +641,7 @@
             faqs: [
               {
                 q: 'Kann ein User Prompt einen System Prompt überschreiben?',
-                a: 'Nicht direkt. System Prompts haben strukturelle Vorrangstellung und sind persistent. Ein User Prompt kann sie nicht deaktivieren, aber schlecht gestaltete System Prompts mit vagen Einschränkungen können ignoriert werden.'
+                a: 'In der Praxis ja. OpenAI dokumentiert, dass Entwickleranweisungen über Nutzernachrichten stehen, aber keine von PromptQuorum gelesene Anbieterdokumentation garantiert das. Sicherheitskritische Regeln gehören außerhalb des Prompts in Code und Berechtigungen.'
               },
               {
                 q: 'Was passiert, wenn es keinen System Prompt gibt?',
@@ -659,14 +659,14 @@
             items: [
               '<strong>System Prompts definieren, wie ein KI denkt:</strong> Legen Rolle, Einschränkungen, Format und Bereich fest — gilt für die gesamte Sitzung',
               '<strong>User Prompts definieren, was es tut:</strong> Spezifische Aufgabe, Kontext, Anweisungen — eine Anfrage nach der anderen',
-              '<strong>System Prompts haben Vorrang:</strong> Sie setzen die Leitplanken für alle User Prompts in dieser Sitzung',
+              '<strong>System Prompts stehen höher, ohne Garantie:</strong> Sie setzen die Leitplanken für User Prompts in dieser Sitzung',
               '<strong>Beide sind wichtig für Qualität:</strong> Ein guter System Prompt macht jeden User Prompt besser; ein schlechter zwingt jeden User Prompt, härter zu arbeiten'
             ]
           },
           {
             type: 'cta',
-            h2: 'Alle System Prompts mit PromptQuorum sehen',
-            body: 'PromptQuorum enthält den Schalter „System Prompts anzeigen“. Er zeigt den System Prompt, den PromptQuorum selbst bei jeder Anfrage mitsendet, sodass Sie vergleichen können, was jedes Backend erhält.',
+            h2: 'Den System Prompt sehen, den PromptQuorum sendet',
+            body: 'PromptQuorum hat eine Einstellung, die den System Prompt anzeigt, den PromptQuorum selbst bei jeder Anfrage an ein verbundenes Modell mitsendet. Anweisungen, die ein Modellanbieter oder eine andere App auf ihrer Seite ergänzt, zeigt sie nicht an.',
             cta: 'PromptQuorum kostenlos testen',
             href: 'https://www.promptquorum.com'
           }
@@ -689,7 +689,7 @@
               '<strong>Prompts système:</strong> Définissent comment l\'IA se comporte pendant toute une session — défini une fois, s\'applique à toutes les demandes',
               '<strong>Prompts utilisateur:</strong> Définissent la tâche spécifique pour chaque interaction — fourni par-demande',
               '<strong>Rôles distincts :</strong> le prompt système contient les règles permanentes ; le prompt utilisateur porte la tâche de chaque requête',
-              '<strong>Visibilité:</strong> Les prompts système sont généralement cachés; les prompts utilisateur sont toujours visibles pour les utilisateurs finaux'
+              '<strong>Visibilité:</strong> Les prompts système sont généralement cachés; les prompts utilisateur sont généralement visibles pour les utilisateurs finaux'
             ]
           },
           {
@@ -704,7 +704,7 @@
             h2: 'Où ils vivent dans la pile API',
             intro: 'Chaque API LLM — OpenAI, Anthropic, Google, Ollama — expose deux entrées séparées:',
             items: [
-              '<strong>Couche modèle:</strong> GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash, modèles Ollama — tous acceptent des instructions permanentes et un message utilisateur',
+              '<strong>Couche modèle:</strong> GPT-6.3 Astra, Claude Sonnet 5.6, Gemini 3.8 Flash (génération précédente), modèles Ollama — tous acceptent des instructions permanentes et un message utilisateur',
               '<strong>Couche API:</strong> OpenAI API, Anthropic API, Google API, Ollama REST — système et utilisateur sont des champs séparés',
               '<strong>Couche application:</strong> ChatGPT, Claude.ai, Gemini, PromptQuorum — les développeurs choisissent le prompt système',
               '<strong>Couche interaction utilisateur:</strong> L\'entrée de chat des utilisateurs finaux devient le prompt utilisateur'
@@ -718,8 +718,8 @@
               { 'Dimension': 'Portée', 'Prompt Système': 'Session entière', 'Prompt Utilisateur': 'Demande unique' },
               { 'Dimension': 'Défini par', 'Prompt Système': 'Développeur/équipe', 'Prompt Utilisateur': 'Utilisateur final' },
               { 'Dimension': 'Fréquence', 'Prompt Système': 'Une fois au départ', 'Prompt Utilisateur': 'À chaque demande' },
-              { 'Dimension': 'Visibilité', 'Prompt Système': 'Généralement caché', 'Prompt Utilisateur': 'Toujours visible' },
-              { 'Dimension': 'Priorité', 'Prompt Système': 'Plus élevée par conception ; sans garantie', 'Prompt Utilisateur': 'Plus basse dans l\'ordre OpenAI' }
+              { 'Dimension': 'Visibilité', 'Prompt Système': 'Généralement caché', 'Prompt Utilisateur': 'Généralement visible' },
+              { 'Dimension': 'Priorité', 'Prompt Système': 'Plus élevée dans l\'ordre OpenAI ; sans garantie', 'Prompt Utilisateur': 'Plus basse dans l\'ordre OpenAI' }
             ]
           },
           {
@@ -731,7 +731,7 @@
               '<strong>2. Contraintes en premier:</strong> Énumérez ce que le modèle NE doit PAS faire avant ce qu\'il doit faire',
               '<strong>3. Spécification de format:</strong> Définir la sortie comme JSON, Markdown, puces ou texte brut',
               '<strong>4. Limites de portée:</strong> "Répondez uniquement aux questions sur les API" — empêchez les réponses hors domaine',
-              '<strong>5. Tests inter-modèles:</strong> Testez sur GPT-6.3 Astra, Claude Sonnet 5.6 et Gemini 3.8 Flash pour la cohérence'
+              '<strong>5. Tests inter-modèles:</strong> Testez sur GPT-6.3 Astra, Claude Sonnet 5.6 et Gemini 3.8 Flash (génération précédente) pour la cohérence'
             ]
           },
           {
@@ -763,17 +763,17 @@
             h2: 'Les Prompts Système définissent les garde-fous',
             line1: '<strong>Mauvais prompt système:</strong> Force chaque prompt utilisateur à travailler plus dur',
             line2: '<strong>Bon prompt système:</strong> Fait fonctionner chaque prompt utilisateur mieux',
-            tip: 'Un prompt système bien conçu est réutilisable sur 100 demandes utilisateur différentes sans dégradation.'
+            tip: 'Un prompt système stable peut être réutilisé pour de nombreuses demandes ; testez-le sur vos propres prompts.'
           },
           {
             type: 'list',
-            h2: 'Pourquoi PromptQuorum affiche les Prompts Système cachés',
-            intro: 'Les prompts système cachés causent des problèmes critiques:',
+            h2: 'Ce que montre le bouton de prompt système de PromptQuorum',
+            intro: 'Les prompts système cachés peuvent poser des problèmes :',
             items: [
               '<strong>Problèmes de confiance:</strong> Vous ne savez pas quelles instructions le modèle suit',
-              '<strong>Problèmes de débogage:</strong> Les LLMs locaux donnent des résultats inattendus mais pourquoi?',
+              '<strong>Débogage:</strong> Quand un modèle local donne un résultat inattendu, le texte SYSTEM de son Modelfile est le premier endroit à lire',
               '<strong>Incohérence:</strong> Même prompt sur GPT-6.3 Astra vs. Ollama donne des réponses différentes',
-              '<strong>Risque de conformité:</strong> Les déploiements d\'entreprise ont besoin d\'une transparence totale pour les audits'
+              '<strong>Questions d\'audit:</strong> Les organisations qui doivent expliquer des résultats d\'IA doivent savoir quelles instructions s\'appliquaient'
             ]
           },
           {
@@ -784,7 +784,7 @@
               '<strong>Écrire les contraintes en premier:</strong> "Ne fabriquez pas de statistiques" avant ce qu\'il faut faire',
               '<strong>Spécifier le format de sortie:</strong> JSON, Markdown, puces ou texte brut — pas par-demande',
               '<strong>Définir les limites de portée:</strong> "Répondez uniquement aux questions sur les API" — définissez ce que vous refusez',
-              '<strong>Tester sur les modèles:</strong> Essayez GPT-6.3 Astra, Claude Sonnet 5.6 et Gemini 3.8 Flash — affinez pour la cohérence'
+              '<strong>Tester sur les modèles:</strong> Essayez GPT-6.3 Astra, Claude Sonnet 5.6 et Gemini 3.8 Flash (génération précédente) — affinez pour la cohérence'
             ]
           },
           {
@@ -793,7 +793,7 @@
             faqs: [
               {
                 q: 'Un prompt utilisateur peut-il annuler un prompt système?',
-                a: 'Pas directement. Les prompts système ont la priorité structurelle et sont persistants. Un prompt utilisateur ne peut pas les désactiver, mais les prompts système mal conçus avec des contraintes vagues peuvent être ignorés si le prompt utilisateur les contredit fortement.'
+                a: 'Oui, en pratique. OpenAI documente que les instructions développeur priment sur les messages utilisateur, mais aucune documentation de fournisseur lue par PromptQuorum ne le garantit. Appliquez les règles critiques pour la sécurité en dehors du prompt, dans le code et les autorisations.'
               },
               {
                 q: 'Que se passe-t-il s\'il n\'y a pas de prompt système?',
@@ -811,14 +811,14 @@
             items: [
               '<strong>Les prompts système définissent comment l\'IA pense:</strong> Définissez le rôle, les contraintes, le format et la portée — cela dure toute la session',
               '<strong>Les prompts utilisateur définissent ce qu\'elle fait:</strong> Tâche spécifique, contexte, instructions — une demande à la fois',
-              '<strong>Les prompts système ont la priorité:</strong> Ils définissent les garde-fous pour tous les prompts utilisateur dans cette session',
+              '<strong>Les prompts système sont prioritaires, sans garantie:</strong> Ils définissent les garde-fous des prompts utilisateur dans cette session',
               '<strong>Les deux sont importants pour la qualité:</strong> Un bon prompt système rend chaque prompt utilisateur meilleur; un mauvais force chaque demande à fonctionner plus difficilement'
             ]
           },
           {
             type: 'cta',
-            h2: 'Voir tous les Prompts Système avec PromptQuorum',
-            body: 'PromptQuorum inclut un bouton « Afficher les prompts système ». Il affiche le prompt système que PromptQuorum envoie lui-même à chaque requête, pour comparer ce que reçoit chaque backend.',
+            h2: 'Voir le prompt système envoyé par PromptQuorum',
+            body: 'PromptQuorum propose un réglage qui affiche le prompt système que PromptQuorum envoie lui-même avec chaque requête à un modèle connecté. Il n\'affiche pas les instructions qu\'un fournisseur de modèle ou une autre application ajoute de son côté.',
             cta: 'Essayer PromptQuorum Gratuitement',
             href: 'https://www.promptquorum.com'
           }
@@ -841,7 +841,7 @@
               '<strong>システムプロンプト：</strong> セッション全体にわたってAIの動作を定義 — 一度設定、すべてのリクエストに適用',
               '<strong>ユーザープロンプト：</strong> 各インタラクションの特定のタスクを定義 — リクエストごとに提供',
               '<strong>役割の違い：</strong> システムプロンプトは継続的なルールを持ち、ユーザープロンプトは各リクエストのタスクを運ぶ',
-              '<strong>可視性：</strong> システムプロンプトは通常非表示；ユーザープロンプトは常にエンドユーザーに表示'
+              '<strong>可視性：</strong> システムプロンプトは通常非表示；ユーザープロンプトは通常エンドユーザーに表示'
             ]
           },
           {
@@ -856,7 +856,7 @@
             h2: 'APIスタックのどこに存在するか',
             intro: 'すべてのLLM API — OpenAI、Anthropic、Google、Ollama — 2つの個別入力を公開します：',
             items: [
-              '<strong>モデル層：</strong> GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flash、Ollamaのモデル — いずれも継続的な指示とユーザーメッセージを受け付ける',
+              '<strong>モデル層：</strong> GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flash（前世代）、Ollamaのモデル — いずれも継続的な指示とユーザーメッセージを受け付ける',
               '<strong>API層：</strong> OpenAI API、Anthropic API、Google API、Ollama REST — システムとユーザーは個別フィールド',
               '<strong>アプリケーション層：</strong> ChatGPT、Claude.ai、Gemini、PromptQuorum — 開発者がシステムプロンプトを選択',
               '<strong>ユーザーインタラクション層：</strong> エンドユーザーのチャット入力がユーザープロンプトになる'
@@ -870,8 +870,8 @@
               { '次元': 'スコープ', 'システムプロンプト': 'セッション全体', 'ユーザープロンプト': '単一リクエスト' },
               { '次元': '設定者', 'システムプロンプト': '開発者/チーム', 'ユーザープロンプト': 'エンドユーザー' },
               { '次元': '頻度', 'システムプロンプト': '開始時に1回', 'ユーザープロンプト': 'リクエストごと' },
-              { '次元': '可視性', 'システムプロンプト': '通常非表示', 'ユーザープロンプト': '常に表示' },
-              { '次元': '優先度', 'システムプロンプト': '設計上は高いが保証はない', 'ユーザープロンプト': 'OpenAIの順位では下位' }
+              { '次元': '可視性', 'システムプロンプト': '通常非表示', 'ユーザープロンプト': '通常表示' },
+              { '次元': '優先度', 'システムプロンプト': 'OpenAIの順位では上位だが保証はない', 'ユーザープロンプト': 'OpenAIの順位では下位' }
             ]
           },
           {
@@ -883,7 +883,7 @@
               '<strong>2. 制約優先：</strong> モデルが何をすべきかの前に、何をすべきでないかをリストアップ',
               '<strong>3. フォーマット指定：</strong> JSONとしての出力を定義、マークダウン、箇条書き、またはプレーンテキスト',
               '<strong>4. スコープ境界：</strong> 「APIの質問にのみ答える」 — ドメイン外の回答を防ぐ',
-              '<strong>5. クロスモデルテスト：</strong> GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flashでテスト — 一貫性のため改善'
+              '<strong>5. クロスモデルテスト：</strong> GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flash（前世代）でテスト — 一貫性のため改善'
             ]
           },
           {
@@ -915,17 +915,17 @@
             h2: 'システムプロンプトがガードレールを設定',
             line1: '<strong>悪いシステムプロンプト：</strong> すべてのユーザープロンプトがより努力することを強制',
             line2: '<strong>良いシステムプロンプト：</strong> すべてのユーザープロンプトがよりうまく機能',
-            tip: '適切に設計されたシステムプロンプトは、100の異なるユーザーリクエスト全体で劣化なく再利用可能です。'
+            tip: '安定したシステムプロンプトは多くのリクエストで再利用できます。自分のプロンプトで試してください。'
           },
           {
             type: 'list',
-            h2: 'PromptQuorumが隠されたシステムプロンプトを表示する理由',
-            intro: '隠されたシステムプロンプトは重大な問題を引き起こします：',
+            h2: 'PromptQuorumのシステムプロンプト表示トグルが表示するもの',
+            intro: '隠されたシステムプロンプトは問題を引き起こすことがあります：',
             items: [
               '<strong>信頼の問題：</strong> モデルが従っている指示がわからない',
-              '<strong>デバッグ問題：</strong> ローカルLLMが予期しない出力 — なぜですか？',
+              '<strong>デバッグ：</strong> ローカルモデルが予期しない出力を返すとき、そのModelfileのSYSTEMテキストが最初に確認する場所です',
               '<strong>矛盾：</strong> GPT-6.3 Astra対Ollamaで同じプロンプトで異なる回答',
-              '<strong>コンプライアンスリスク：</strong> エンタープライズデプロイメント監査の完全な透明性が必要'
+              '<strong>監査の問い：</strong> AIの出力を説明する必要がある組織は、どの指示が適用されたかを把握する必要があります'
             ]
           },
           {
@@ -936,7 +936,7 @@
               '<strong>制約を最初に書く：</strong> 「統計を作成しない」 — その前に何をすべきか',
               '<strong>出力形式を指定：</strong> JSON、マークダウン、箇条書き、またはプレーンテキスト — リクエストごとではなく',
               '<strong>スコープ境界を設定：</strong> 「APIの質問にのみ答える」 — 拒否することを定義',
-              '<strong>モデル間でテスト：</strong> GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flashを試す — 一貫性のため改善'
+              '<strong>モデル間でテスト：</strong> GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flash（前世代）を試す — 一貫性のため改善'
             ]
           },
           {
@@ -945,7 +945,7 @@
             faqs: [
               {
                 q: 'ユーザープロンプトはシステムプロンプトをオーバーライドできますか？',
-                a: '直接的には、いいえ。システムプロンプトは構造的優先順位があり、永続的です。ユーザープロンプトは無効にできませんが、曖昧な制約のある設計の悪いシステムプロンプトはユーザープロンプトが強く矛盾した場合に無視される可能性があります。'
+                a: '実際には可能です。OpenAIは開発者の指示がユーザーメッセージより上位だと記載していますが、PromptQuorumが読んだどの提供元のドキュメントもそれを保証していません。安全上重要なルールは、プロンプトの外側のコードや権限で強制してください。'
               },
               {
                 q: 'システムプロンプトがない場合はどうなりますか？',
@@ -963,14 +963,14 @@
             items: [
               '<strong>システムプロンプトはAIの思考方法を定義：</strong> 役割、制約、形式、範囲を設定 — セッション全体で有効',
               '<strong>ユーザープロンプトはAIが実行する内容を定義：</strong> 具体的なタスク、コンテキスト、指示 — リクエスト単位',
-              '<strong>システムプロンプトは優先順位を持つ：</strong> このセッション内のすべてのユーザープロンプトにガイドラインを設定',
+              '<strong>システムプロンプトは上位だが保証はない：</strong> このセッション内のユーザープロンプトにガードレールを設定',
               '<strong>品質のために両方が重要：</strong> 良いシステムプロンプトはすべてのユーザープロンプトをより効果的にしますが、悪いシステムプロンプトは各リクエストをより難しくします'
             ]
           },
           {
             type: 'cta',
-            h2: 'PromptQuorumですべてのシステムプロンプトを表示',
-            body: 'PromptQuorumには「システムプロンプトを表示」というトグルがあります。PromptQuorum自身がリクエストごとに送るシステムプロンプトを表示し、各バックエンドが受け取る内容を比較できます。',
+            h2: 'PromptQuorumが送るシステムプロンプトを表示',
+            body: 'PromptQuorumには、PromptQuorum自身が接続先モデルへのリクエストごとに送るシステムプロンプトを表示する設定があります。モデル提供元や他のアプリがそれぞれの側で追加する指示は表示されません。',
             cta: 'PromptQuorum無料試用',
             href: 'https://www.promptquorum.com'
           }
@@ -993,7 +993,7 @@
               '<strong>系统提示：</strong> 定义 AI 在整个会话中的行为方式 — 设置一次，应用于所有请求',
               '<strong>用户提示：</strong> 为每次交互定义特定任务 — 每个请求提供一次',
               '<strong>分工不同：</strong> 系统提示承载长期规则；用户提示承载每次请求的任务',
-              '<strong>可见性：</strong> 系统提示通常隐藏；用户提示始终对最终用户可见'
+              '<strong>可见性：</strong> 系统提示通常隐藏；用户提示通常对最终用户可见'
             ]
           },
           {
@@ -1008,7 +1008,7 @@
             h2: '它们在 API 堆栈中的位置',
             intro: '每个 LLM API — OpenAI、Anthropic、Google、Ollama — 都公开两个单独的输入：',
             items: [
-              '<strong>模型层：</strong> GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flash、Ollama 模型 — 都接受长期指令和用户消息',
+              '<strong>模型层：</strong> GPT-6.3 Astra、Claude Sonnet 5.6、Gemini 3.8 Flash（上一代）、Ollama 模型 — 都接受长期指令和用户消息',
               '<strong>API 层：</strong> OpenAI API、Anthropic API、Google API、Ollama REST — 系统和用户是单独的字段',
               '<strong>应用层：</strong> ChatGPT、Claude.ai、Gemini、PromptQuorum — 开发人员选择系统提示',
               '<strong>用户交互层：</strong> 最终用户的聊天输入成为用户提示'
@@ -1022,8 +1022,8 @@
               { '维度': '范围', '系统提示': '整个会话', '用户提示': '单个请求' },
               { '维度': '设置者', '系统提示': '开发者/团队', '用户提示': '最终用户' },
               { '维度': '频率', '系统提示': '开始时一次', '用户提示': '每个请求' },
-              { '维度': '可见性', '系统提示': '通常隐藏', '用户提示': '始终可见' },
-              { '维度': '优先级', '系统提示': '设计上更高，但无保证', '用户提示': 'OpenAI 排序中较低' }
+              { '维度': '可见性', '系统提示': '通常隐藏', '用户提示': '通常可见' },
+              { '维度': '优先级', '系统提示': 'OpenAI 排序中较高，但无保证', '用户提示': 'OpenAI 排序中较低' }
             ]
           },
           {
@@ -1035,7 +1035,7 @@
               '<strong>2. 约束优先：</strong> 在列出应该做什么之前列出模型不应该做什么',
               '<strong>3. 格式规范：</strong> 将输出定义为 JSON、Markdown、项目符号或纯文本',
               '<strong>4. 范围边界：</strong> "仅回答 API 问题" — 防止超出域名的答案',
-              '<strong>5. 跨模型测试：</strong> 在 GPT-6.3 Astra、Claude Sonnet 5.6 和 Gemini 3.8 Flash 上测试以实现一致性'
+              '<strong>5. 跨模型测试：</strong> 在 GPT-6.3 Astra、Claude Sonnet 5.6 和 Gemini 3.8 Flash（上一代） 上测试以实现一致性'
             ]
           },
           {
@@ -1067,17 +1067,17 @@
             h2: '系统提示设置护栏',
             line1: '<strong>糟糕的系统提示：</strong> 强制每个用户提示工作更努力',
             line2: '<strong>好的系统提示：</strong> 让每个用户提示工作得更好',
-            tip: '设计良好的系统提示可在 100 个不同的用户请求中重复使用，不会降级。'
+            tip: '稳定的系统提示可以在许多请求中重复使用；请用你自己的提示词测试。'
           },
           {
             type: 'list',
-            h2: 'PromptQuorum 为什么显示隐藏的系统提示',
-            intro: '隐藏的系统提示会导致严重问题：',
+            h2: 'PromptQuorum 的系统提示词开关显示什么',
+            intro: '隐藏的系统提示词可能带来问题：',
             items: [
               '<strong>信任问题：</strong> 你不知道模型遵循什么指示',
-              '<strong>调试问题：</strong> 本地 LLM 返回意外输出 — 为什么？',
+              '<strong>调试：</strong> 本地模型返回意外输出时，其 Modelfile 中的 SYSTEM 文本是首先要查看的地方',
               '<strong>不一致：</strong> 在 GPT-6.3 Astra 和 Ollama 上相同的提示给出不同答案',
-              '<strong>合规性风险：</strong> 企业部署需要完全透明以进行审计'
+              '<strong>审计问题：</strong> 需要解释 AI 输出的组织，必须知道适用了哪些指示'
             ]
           },
           {
@@ -1088,7 +1088,7 @@
               '<strong>首先编写约束：</strong> "不要编造统计数据"— 在列出应该做什么之前',
               '<strong>指定输出格式：</strong> JSON、Markdown、项目符号或纯文本 — 而不是每个请求',
               '<strong>设置范围边界：</strong> "仅回答 API 问题" — 定义你拒绝什么',
-              '<strong>跨模型测试：</strong> 尝试 GPT-6.3 Astra、Claude Sonnet 5.6 和 Gemini 3.8 Flash — 改进以实现一致性'
+              '<strong>跨模型测试：</strong> 尝试 GPT-6.3 Astra、Claude Sonnet 5.6 和 Gemini 3.8 Flash（上一代） — 改进以实现一致性'
             ]
           },
           {
@@ -1097,7 +1097,7 @@
             faqs: [
               {
                 q: '用户提示可以覆盖系统提示吗？',
-                a: '不能直接。系统提示具有结构优先权并且是持久的。用户提示无法禁用它们，但设计不良且约束模糊的系统提示如果用户提示强烈矛盾可能会被忽视。'
+                a: '实际中可能。OpenAI 的文档称开发者指令高于用户消息，但 PromptQuorum 阅读的服务商文档均未作此保证。对安全至关重要的规则应在提示之外，通过代码和权限来执行。'
               },
               {
                 q: '如果没有系统提示会发生什么？',
@@ -1115,14 +1115,14 @@
             items: [
               '<strong>系统提示定义 AI 如何思考：</strong> 设置角色、约束、格式和范围 — 对整个会话有效',
               '<strong>用户提示定义 AI 做什么：</strong> 特定任务、背景、说明 — 按请求',
-              '<strong>系统提示优先：</strong> 为该会话中的所有用户提示设置护栏',
+              '<strong>系统提示排序更高，但无保证：</strong> 为该会话中的用户提示设置护栏',
               '<strong>两者对质量都很重要：</strong> 好的系统提示使每个用户提示更有效；差的系统提示使每个用户提示工作更努力'
             ]
           },
           {
             type: 'cta',
-            h2: '使用 PromptQuorum 查看所有系统提示',
-            body: 'PromptQuorum 包含“显示系统提示词”开关。它显示 PromptQuorum 自己随每次请求发送的系统提示词，方便比较各后端收到的内容。',
+            h2: '查看 PromptQuorum 发送的系统提示',
+            body: 'PromptQuorum 有一项设置，用于显示 PromptQuorum 自己随每次请求发送给所连接模型的系统提示词。它不会显示模型服务商或其他应用在它们那一侧添加的指令。',
             cta: '免费尝试 PromptQuorum',
             href: 'https://www.promptquorum.com'
           }
