@@ -128560,5 +128560,57 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "11e4d1bf-0adc-4832-beb2-9dc8f5fc72fc",
+    "slug": "/power-local-llm/rin-chat-review",
+    "date": "2026-12-23T07:41:46.521Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Rin Chat review: free Windows and Linux roleplay app with encrypted cards, game-master dice and a card forge, using Ollama or any API. Limits inside.",
+        "new": "Rin Chat review: free Windows and Linux roleplay app that opens SillyTavern cards. Unsigned installer, mandatory usage stats, closed source. Limits inside."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Rin Chat : application de bureau gratuite pour le jeu de rôle IA",
+        "new": "Avis sur Rin Chat : application de bureau gratuite pour le jeu de rôle IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Rin Chat : application gratuite de jeu de rôle IA",
+        "new": "Avis sur Rin Chat : application gratuite de jeu de rôle IA"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Rin Chat : application gratuite de jeu de rôle pour Windows et Linux, cartes chiffrées, dés de maître du jeu et forge de cartes, avec Ollama.",
+        "new": "Avis sur Rin Chat : app gratuite de jeu de rôle (Windows, Linux) ouvrant les cartes SillyTavern. Installateur non signé, statistiques imposées, limites."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Rin Chat レビュー：無料のAIロールプレイデスクトップアプリ",
+        "new": "Rin Chat レビュー：無料のAIロールプレイアプリ"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Rin Chat: تطبيق لعب أدوار مجاني بالذكاء الاصطناعي",
+        "new": "مراجعة Rin Chat: لعب أدوار مجاني بالذكاء الاصطناعي"
+      }
+    ],
+    "reason": "Batch 5 refresh: version 1.1.9, EN/FR meta for safety and SillyTavern queries, JA/AR seoTitle budgets, FR Test->Avis sur, two new FAQs",
+    "queries": [
+      "rin chat",
+      "rinchat",
+      "rin chat vs sillytavern",
+      "is rin chat safe"
+    ],
+    "baseline": {
+      "position": 7.98,
+      "impressions": 2166,
+      "clicks": 15,
+      "ctr": 0.006925207756232687,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
