@@ -1,0 +1,749 @@
+
+## 2026-12-23 (vs origin/main)
+- Whisper speech-to-text on Apple Silicon: indicative Metal and Core ML speeds for M1 through M5 Max, other backends, setup guide, model selection and real-time transcription.
+- Whisper on Mac: indicative Metal GPU speeds for M1–M5, whether an M1 MacBook can run it, whisper.cpp setup, Core ML, MLX Whisper and real-time use.
+- Whisper on Apple Silicon: indicative Metal speeds M1–M5, whisper.cpp setup, Core ML and MLX Whisper compared, real-time STT guide.
+- **Whisper large-v3 runs at an indicative 10–12× real-time on an M5 Pro through whisper.cpp\'s Metal backend, and large-v3-turbo is faster still. These figures are community-compiled estimates, not PromptQuorum measurements. Transcription is offline with no per-minute fee.**
+- Indicative estimates, not PromptQuorum measurements: tiny 48–60× real-time, small 22–34×, large-v3 5–14× (M1 to M5 Pro), large-v3-turbo about 14–18× on an M5 base.
+- Large-v3-turbo: about 14–18× real-time on an M5 base (speed/quality balance)
+- Metal GPU is the default in whisper.cpp
+- No per-minute fee, fully offline
+- On Apple Silicon, whisper.cpp runs Whisper on the GPU through Metal, and this page gives indicative large-v3 speeds of roughly 2–3× real-time on the original M1 and 10–14× on M5 Pro and M5 Max, while independent runs read on 23 December 2026 land lower.
+- Whisper is OpenAI\'s open speech-to-text model (MIT licence). On a Mac, whisper.cpp runs it on the device: according to the whisper.cpp README (read on 23 December 2026), inference on Apple Silicon runs fully on the GPU via Metal. Audio is not uploaded and there is no per-minute fee. The speed table
+- Large-v3 (indicative): 2–3× real-time on M1, 10–12× on M5 Pro, 12–14× on M5 Max. Independent runs read on 23 December 2026 report 1.5× on an M1 Mac mini (whisper.cpp) and 3.4× on an M4 (MLX Whisper, 8-bit).
+- Large-v3-turbo has 4 decoder layers instead of 32 and about 8× the relative speed of large-v3 on an A100 in OpenAI\'s README (read on 23 December 2026); distil-large-v3 is 6.3× faster than large-v3 according to its model card.
+- Metal is the default in whisper.cpp on Apple Silicon and needs no build flag. Core ML is optional: the README states more than 3× faster than CPU-only, at the cost of a model-conversion step and a slow first run.
+- Local Whisper has no per-minute fee, unlike metered cloud APIs (OpenAI whisper-1: $0.006 per minute, read on 23 December 2026), and audio stays on the machine.
+- MLX Whisper, WhisperKit and faster-whisper are alternatives to whisper.cpp; one third-party test measured MLX Whisper 2.03× faster than whisper.cpp with large-v3-turbo (hardware not stated).
+- Apple lists the Mac mini with M6 and the Mac Studio with M5 Ultra as available since 22 September 2026 (only the 512GB memory option follows in late October); no benchmark with a stated method was found for either chip.
+- ×N real-time = N seconds of audio transcribed in 1 second. The figures are indicative planning estimates compiled from community-reported runs, not PromptQuorum measurements. The public whisper.cpp benchmark thread (issue #89, opened on 25 October 2022) lists M1-family results only, the newest dated
+- Indicative Whisper large-v3 real-time speed by Apple Silicon chip as compiled on this page: M1 about 2–3×, M5 Pro 10–12×, M5 Max 12–14× via Metal in whisper.cpp. PromptQuorum did not measure these figures.
+- Disk sizes are the ggml file sizes listed on Hugging Face (ggerganov/whisper.cpp; distil-large-v3 from the distil-whisper repository), read on 23 December 2026. Memory is the whisper.cpp README figure per model (the README lists the large family, not large-v3-turbo or distil-large-v3). Relative spee
+- Whisper on Apple Silicon has three acceleration paths, each with trade-offs.
+- Metal (via whisper.cpp) — default: according to the whisper.cpp README (read on 23 December 2026), inference on Apple Silicon runs fully on the GPU via Metal. It needs no build flag or conversion step and works on all M-series chips. Best for: most users and the simplest setup.
+- Core ML (optional encoder) — advanced: the README states the Core ML encoder runs on the Apple Neural Engine and is more than 3× faster than CPU-only execution, with a slow first run while the ANE compiles the model. It needs a generated Core ML model (./models/generate-coreml-model.sh) and a build 
+- Apple Neural Engine (ANE) — reached through Core ML. The README also links ANEForge, which it describes as about 2× faster than the Core ML encoder from tiny to medium. Best for: users who want to test encoder offload; the README gives no battery figures.
+- Decision matrix: first setup → Metal (whisper.cpp). Fastest large-v3 on a recent Mac → measure Metal, Core ML plus Metal and MLX Whisper on your own audio (setup step 6). Live microphone → whisper-stream with Metal.
+- Metal (whisper.cpp): default on Apple Silicon, no conversion step
+- Core ML: optional encoder on the Neural Engine, README: more than 3× faster than CPU-only, conversion required
+- Neural Engine: reached through Core ML; one M1 run measured about 4.5% over Metal alone
+- xcode-select --install (Xcode tools)\nbrew install cmake ffmpeg (build and audio conversion)
+- Clone and build whisper.cpp (Metal is used by default)
+- git clone https://github.com/ggml-org/whisper.cpp\ncd whisper.cpp\ncmake -B build\ncmake --build build -j --config Release\n./build/bin/whisper-cli -h
+- bash ./models/download-ggml-model.sh small (466 MiB, real-time)\nbash ./models/download-ggml-model.sh large-v3 (2.9 GiB, best accuracy)\nbash ./models/download-ggml-model.sh large-v3-turbo (1.5 GiB, faster)
+- ./build/bin/whisper-cli -m models/ggml-large-v3.bin -f /path/to/audio.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -oj (JSON)\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -l en (specify language)
+- Convert non-WAV audio first (whisper-cli reads 16-bit WAV)
+- ffmpeg -i input.mp3 -ar 16000 -ac 1 -c:a pcm_s16le output.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f output.wav
+- time ./build/bin/whisper-cli -m models/ggml-small.bin -f audio.wav\nReal-time multiple = audio length ÷ wall-clock seconds\n./build/bin/whisper-bench -m models/ggml-small.bin (encoder only)
+- For live transcription from a microphone — voice assistants, meeting transcription, accessibility tools.
+- Option 1: whisper.cpp stream example (build with -DWHISPER_SDL2=ON; needs SDL2, for example brew install sdl2)
+- ./build/bin/whisper-stream -m models/ggml-small.bin -t 8 --step 500 --length 5000
+- Option 2: Python with faster-whisper (see code block below). On a Mac this runs on the CPU: the CTranslate2 README (read on 23 December 2026) lists Apple GPU support only as experimental (device="mps"), and device="auto" always selects the CPU.
+- Latency on an M5 Pro of roughly 200 ms (small), 400–600 ms (large-v3-turbo) and 0.8–1.2 s (large-v3) behind real-time is an indicative estimate, not a PromptQuorum measurement; the chunk length (--step, --length) adds to it.
+- Indicative estimate on an M5 Pro, not measured by PromptQuorum: speech-to-text about 300 ms, language model about 700 ms, text-to-speech about 200 ms, around 1.2 seconds end to end. The code runs Whisper through faster-whisper on the CPU; whisper.cpp with Metal is the alternative.
+- The multiples are indicative estimates in line with the table above, not measurements. For a real-time voice assistant, small or large-v3-turbo give the lowest latency. For meeting or podcast transcription, large-v3 gives the highest accuracy at the cost of a delay of one to two seconds.
+- Other Whisper Backends on Mac: MLX Whisper, WhisperKit, faster-whisper
+- whisper.cpp is one of several ways to run Whisper on a Mac. The table lists the main alternatives with their latest release dates, read on 23 December 2026 from each project\'s repository. mlx-whisper has had no release since 29 August 2025 and the last change to its folder in ml-explore/mlx-example
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+- GPU (Metal), optional Core ML
+- Baseline in the table above
+- [mlx-whisper](https://github.com/ml-explore/mlx-examples/tree/main/whisper)
+- 2.03× vs whisper.cpp, one test
+- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift)
+- M4: 2.22 s, one short clip
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
+- M4: 6.96 s, one short clip
+- [parakeet-mlx](https://github.com/senstella/parakeet-mlx) (not Whisper)
+- No release; push 15 Dec 2026
+- M4: 0.50 s, one short clip
+- The 2.03× figure comes from a blog post dated 9 January 2026 (notes.billmill.org): large-v3-turbo, 13.135 s against 26.704 s over 10 runs with hyperfine, hardware not stated. The single-clip timings come from the README of anvanvan/mac-whisper-speedtest for a MacBook Pro M4 24GB (read on 23 December
+- V2 $0.016/min, V1 $0.024/min
+- Universal-2 $0.15/h, STT-3.7 $0.21/h
+- Build and download a model
+- Monthly cost at 8 hours of audio per day (240 hours): Google $230 (V2) to $346 (V1 without data logging), OpenAI whisper-1 $86 (gpt-4o-mini-transcribe $0.003 per minute: $43), AssemblyAI $36 to $50, local $0 in per-minute fees plus electricity. These are vendor list prices read on 23 December 2026 a
+- Local Whisper on an M5 Pro against cloud speech-to-text list prices (read on 23 December 2026): no per-minute fee against $0.15–$1.44 per hour, with audio kept on the Mac.
+- It depends on the audio length and the network. A local run needs no upload, and the indicative large-v3 speed on an M5 Pro is 10–12× real-time (see the table). Cloud APIs add upload and queue time, and no vendor latency figure was read for this page, so PromptQuorum makes no latency comparison. Loc
+- Whisper does not name speakers; it returns timestamped text. whisper.cpp has an experimental tinydiarize option (the small.en-tdrz model with the -tdrz flag) that marks speaker turns as [SPEAKER_TURN] in English. Naming who spoke needs a separate diarization tool.
+- Whisper supports 99 languages with auto-detect according to OpenAI\'s README (read on 23 December 2026), and performance varies widely by language. OpenAI scores Korean, Japanese, Mandarin and Cantonese by character error rate. OpenAI\'s discussion #2363 says large-v3-turbo performs similarly to lar
+- Large-v3-turbo or distil-large-v3 are the usual choices for real-time use. Large-v3-turbo has 4 decoder layers instead of 32 and about 8× the relative speed of large-v3 in OpenAI\'s A100 table; distil-large-v3 is 6.3× faster than large-v3 according to its model card, with short-form WER of 9.7% agai
+- Yes, but accuracy varies. OpenAI\'s model card (read on 23 December 2026) notes disparate performance across accents and dialects. Test the model on recordings of the actual speakers instead of relying on a general figure.
+- Spoken-word podcasts are the typical use. Music with lyrics usually gives poor results because Whisper is trained for speech; test a sample first or use a specialised model.
+- Specialised terms can be transcribed incorrectly. Add a vocabulary prompt where your tool supports one (check whisper-cli -h), and review the output for names and jargon.
+- Memory is the first limit. The whisper.cpp README lists about 3.9 GB for the large model (read on 23 December 2026), so a Mac with 36GB unified memory has room for several instances next to the system and other apps, but parallel runs share the same GPU and each one runs slower. PromptQuorum has not
+- Can an M1 MacBook Pro run Whisper?
+- Yes. whisper.cpp runs on M1-family chips through Metal, and the table gives an indicative 3–4× real-time for large-v3 on an M1 Pro (2–3× on a base M1). An independent run on an M1 Mac mini 16GB measured 1.50× for large-v3 with whisper.cpp v1.5.1 (zenn.dev, author muo, read on 23 December 2026); smal
+- Is whisper.cpp or MLX Whisper faster on a Mac?
+- It depends on hardware, model and build. One third-party test (blog post dated 9 January 2026, hardware not stated) measured MLX Whisper 2.03× faster than whisper.cpp with large-v3-turbo (13.135 s against 26.704 s). A single-clip test on a MacBook Pro M4 24GB measured 1.02 s for mlx-whisper and 1.23
+- Does faster-whisper use the Mac GPU?
+- Not by default. The CTranslate2 README (read on 23 December 2026) lists CPU support for ARM64 including Apple Accelerate and Apple GPU support only as experimental via device="mps"; device="auto" always selects the CPU. For GPU use on a Mac, whisper.cpp (Metal) and MLX Whisper are the usual choices.
+- Reconocimiento de voz Whisper en Apple Silicon: velocidades orientativas de Metal y Core ML de M1 a M5 Max, otros motores, guía de configuración, elección de modelo y transcripción en tiempo real.
+- Whisper en Mac: velocidades orientativas con Metal de M1 a M5, si corre en un MacBook M1, configuración de whisper.cpp, Core ML, MLX Whisper y tiempo real.
+- Whisper en Apple Silicon: velocidades orientativas con Metal M1–M5, configuración de whisper.cpp, Core ML y MLX Whisper comparados, guía STT en tiempo real.
+- **Whisper large-v3 funciona a unas 10–12× tiempo real en un M5 Pro mediante el motor Metal de whisper.cpp (cifra orientativa), y large-v3-turbo es más rápido. Son estimaciones de la comunidad, no mediciones de PromptQuorum. La transcripción es sin conexión y sin tarifa por minuto.**
+- ¿Qué tan rápido es Whisper en Mac?
+- Cifras orientativas, no mediciones de PromptQuorum: tiny 48–60× tiempo real, small 22–34×, large-v3 5–14× (M1 a M5 Pro), large-v3-turbo unas 14–18× en un M5 base.
+- Tiny: 48–60× tiempo real (rápido, menor precisión)
+- Small: 22–34× tiempo real (equilibrado)
+- Large-v3-turbo: unas 14–18× tiempo real en un M5 base (equilibrio velocidad/calidad)
+- Large-v3: 5–14× tiempo real (mejor precisión)
+- La GPU Metal es el valor por defecto de whisper.cpp
+- Sin tarifa por minuto, totalmente sin conexión
+- En Apple Silicon, whisper.cpp ejecuta Whisper en la GPU mediante Metal; esta página da como cifra orientativa para large-v3 unas 2–3× tiempo real en el M1 original y 10–14× en M5 Pro y M5 Max, mientras que las mediciones independientes (leídas el 23 de diciembre de 2026) quedan más abajo.
+- Whisper es el modelo abierto de reconocimiento de voz de OpenAI (licencia MIT). whisper.cpp lo ejecuta en local en el Mac: según el README de whisper.cpp (leído el 23 de diciembre de 2026), la inferencia en Apple Silicon se ejecuta por completo en la GPU mediante Metal. El audio no se sube y no hay 
+- Large-v3 (orientativo): 2–3× tiempo real en M1, 10–12× en M5 Pro, 12–14× en M5 Max. Mediciones independientes (leídas el 23 de diciembre de 2026) dan 1,5× en un Mac mini M1 (whisper.cpp) y 3,4× en un M4 (MLX Whisper, 8 bits).
+- Large-v3-turbo tiene 4 capas de decodificador en lugar de 32 y unas 8× la velocidad relativa de large-v3 en una A100 según el README de OpenAI (leído el 23 de diciembre de 2026); distil-large-v3 es 6,3× más rápido que large-v3 según su ficha de modelo.
+- Metal es el valor por defecto de whisper.cpp en Apple Silicon y no necesita opción de compilación. Core ML es opcional: según el README, más de 3× más rápido que solo CPU, a cambio de convertir el modelo y de un primer arranque lento.
+- Whisper en local no tiene tarifa por minuto, a diferencia de las API en la nube facturadas (OpenAI whisper-1: 0,006 $ por minuto, leído el 23 de diciembre de 2026), y el audio permanece en el equipo.
+- MLX Whisper, WhisperKit y faster-whisper son alternativas a whisper.cpp; una prueba de terceros midió MLX Whisper 2,03× más rápido que whisper.cpp con large-v3-turbo (hardware no indicado).
+- Apple indica el Mac mini con M6 y el Mac Studio con M5 Ultra como disponibles desde el 22 de septiembre de 2026 (solo la opción de 512 GB de memoria llega a finales de octubre); no se encontró ningún benchmark con método indicado para ninguno de los dos chips.
+- ×N tiempo real = N segundos de audio transcritos en 1 segundo. Las cifras son estimaciones orientativas de mediciones de la comunidad, no mediciones de PromptQuorum. El hilo público de benchmarks de whisper.cpp (issue n.º 89, abierto el 25 de octubre de 2022) solo contiene resultados de la familia M
+- Velocidad orientativa de Whisper large-v3 en tiempo real por chip de Apple Silicon, tal como se recopila en esta página: M1 unas 2–3×, M5 Pro 10–12×, M5 Max 12–14× con Metal en whisper.cpp. PromptQuorum no midió estas cifras.
+- Tiempo real en Mac antiguos
+- Los tamaños en disco son los de los archivos ggml listados en Hugging Face (ggerganov/whisper.cpp; distil-large-v3 del repositorio distil-whisper), leídos el 23 de diciembre de 2026. La memoria es la cifra del README de whisper.cpp por modelo (lista la familia large, no large-v3-turbo ni distil-larg
+- Whisper en Apple Silicon tiene tres vías de aceleración, cada una con sus compromisos.
+- Metal (mediante whisper.cpp) — por defecto: según el README de whisper.cpp (leído el 23 de diciembre de 2026), la inferencia en Apple Silicon se ejecuta por completo en la GPU mediante Metal. No necesita opción de compilación ni conversión y funciona en todos los chips M. Ideal para: la mayoría de u
+- Core ML (codificador opcional) — avanzado: el README indica que el codificador Core ML se ejecuta en el Apple Neural Engine y es más de 3× más rápido que la ejecución solo en CPU, con un primer arranque lento mientras el ANE compila el modelo. Necesita un modelo Core ML generado (./models/generate-c
+- Apple Neural Engine (ANE) — accesible mediante Core ML. El README enlaza además ANEForge, que describe como unas 2× más rápido que el codificador Core ML de tiny a medium. Ideal para: probar la descarga del codificador; el README no da cifras de batería.
+- Guía de decisión: primera configuración → Metal (whisper.cpp). large-v3 más rápido en un Mac reciente → medir Metal, Core ML más Metal y MLX Whisper con tu propio audio (paso 6 de la configuración). Micrófono en directo → whisper-stream con Metal.
+- Metal (whisper.cpp): por defecto en Apple Silicon, sin conversión
+- Core ML: codificador opcional en el Neural Engine, README: más de 3× más rápido que solo CPU, requiere conversión
+- Neural Engine: accesible mediante Core ML; una prueba en M1 midió alrededor de un 4,5 % sobre Metal solo
+- xcode-select --install (herramientas de Xcode)\nbrew install cmake ffmpeg (compilación y conversión de audio)
+- Clonar y compilar whisper.cpp (Metal por defecto)
+- git clone https://github.com/ggml-org/whisper.cpp\ncd whisper.cpp\ncmake -B build\ncmake --build build -j --config Release\n./build/bin/whisper-cli -h
+- bash ./models/download-ggml-model.sh small (466 MiB, tiempo real)\nbash ./models/download-ggml-model.sh large-v3 (2,9 GiB, mejor precisión)\nbash ./models/download-ggml-model.sh large-v3-turbo (1,5 GiB, más rápido)
+- ./build/bin/whisper-cli -m models/ggml-large-v3.bin -f /path/to/audio.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -oj (JSON)\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -l es (indicar idioma)
+- Convertir antes el audio que no sea WAV (whisper-cli lee WAV de 16 bits)
+- ffmpeg -i input.mp3 -ar 16000 -ac 1 -c:a pcm_s16le output.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f output.wav
+- time ./build/bin/whisper-cli -m models/ggml-small.bin -f audio.wav\nMúltiplo de tiempo real = duración del audio ÷ segundos transcurridos\n./build/bin/whisper-bench -m models/ggml-small.bin (solo codificador)
+- Para transcripción en directo desde el micrófono — asistentes de voz, transcripción de reuniones, herramientas de accesibilidad.
+- Opción 1: ejemplo stream de whisper.cpp (compilar con -DWHISPER_SDL2=ON; requiere SDL2, por ejemplo brew install sdl2)
+- ./build/bin/whisper-stream -m models/ggml-small.bin -t 8 --step 500 --length 5000
+- # --step 500: procesar cada 500 ms
+- # --length 5000: conservar los últimos 5 segundos de contexto
+- Opción 2: Python con faster-whisper (ver el bloque de código de abajo). En Mac se ejecuta en la CPU: el README de CTranslate2 (leído el 23 de diciembre de 2026) indica el soporte de GPU de Apple solo como experimental (device="mps"), y device="auto" elige siempre la CPU.
+- Una latencia en un M5 Pro de unos 200 ms (small), 400–600 ms (large-v3-turbo) y 0,8–1,2 s (large-v3) por detrás del tiempo real es una estimación orientativa, no una medición de PromptQuorum; la longitud del fragmento (--step, --length) se suma.
+- Estimación orientativa en un M5 Pro, no medida por PromptQuorum: reconocimiento de voz unos 300 ms, modelo de lenguaje unos 700 ms, síntesis de voz unos 200 ms, alrededor de 1,2 segundos de extremo a extremo. El código ejecuta Whisper con faster-whisper en la CPU; whisper.cpp con Metal es la alterna
+- Los múltiplos son estimaciones orientativas acordes con la tabla anterior, no mediciones. Para un asistente de voz en tiempo real, small o large-v3-turbo dan la latencia más baja. Para transcribir reuniones o podcasts, large-v3 da la mayor precisión, con un retraso de uno a dos segundos.
+- Otros motores de Whisper en Mac: MLX Whisper, WhisperKit, faster-whisper
+- whisper.cpp es solo una de varias formas de ejecutar Whisper en un Mac. La tabla lista las principales alternativas con la fecha de su última versión, leída el 23 de diciembre de 2026 en el repositorio de cada proyecto. mlx-whisper no tiene versión desde el 29 de agosto de 2025 y el último cambio en
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+- GPU (Metal), Core ML opcional
+- Base de la tabla anterior
+- [mlx-whisper](https://github.com/ml-explore/mlx-examples/tree/main/whisper)
+- 2,03× vs whisper.cpp, una prueba
+- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift)
+- M4: 2,22 s, un clip corto
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
+- M4: 6,96 s, un clip corto
+- [parakeet-mlx](https://github.com/senstella/parakeet-mlx) (no es Whisper)
+- Sin versión; push 15 dic 2026
+- M4: 0,50 s, un clip corto
+- La cifra de 2,03× procede de una entrada de blog del 9 de enero de 2026 (notes.billmill.org): large-v3-turbo, 13,135 s frente a 26,704 s en 10 ejecuciones con hyperfine, hardware no indicado. Los tiempos de un solo clip proceden del README de anvanvan/mac-whisper-speedtest para un MacBook Pro M4 de 
+- V2 0,016 $/min, V1 0,024 $/min
+- Universal-2 0,15 $/h, STT-3.7 0,21 $/h
+- Compilar y descargar un modelo
+- Coste mensual con 8 horas de audio al día (240 horas): Google 230 $ (V2) a 346 $ (V1 sin registro de datos), OpenAI whisper-1 86 $ (gpt-4o-mini-transcribe 0,003 $ por minuto: 43 $), AssemblyAI 36 a 50 $, local 0 $ de tarifa por minuto más electricidad. Son precios de lista de los proveedores, factur
+- Whisper local en un M5 Pro frente a precios de lista de reconocimiento de voz en la nube (leídos el 23 de diciembre de 2026): sin tarifa por minuto frente a 0,15–1,44 $ por hora, con el audio en el Mac.
+- ¿Es Whisper más rápido que las API en la nube?
+- Depende de la duración del audio y de la red. Una ejecución local no necesita subida, y la cifra orientativa de large-v3 en un M5 Pro es de 10–12× tiempo real (ver la tabla). Las API en la nube añaden tiempo de subida y de cola; no se leyó ninguna latencia de proveedor para esta página, así que Prom
+- ¿Puede Whisper manejar varios hablantes?
+- Whisper no nombra a los hablantes; devuelve texto con marcas de tiempo. whisper.cpp tiene una opción experimental tinydiarize (modelo small.en-tdrz con la opción -tdrz) que marca los cambios de hablante en inglés como [SPEAKER_TURN]. Saber quién habló requiere una herramienta de diarización aparte.
+- Según el README de OpenAI (leído el 23 de diciembre de 2026), Whisper admite 99 idiomas con detección automática, y el rendimiento varía mucho según el idioma. OpenAI puntúa coreano, japonés, mandarín y cantonés con la tasa de error de caracteres. La discusión n.º 2363 de OpenAI dice que large-v3-tu
+- ¿Qué modelo de Whisper tiene la mejor relación velocidad/calidad?
+- Para tiempo real, large-v3-turbo o distil-large-v3 son las opciones habituales. Large-v3-turbo tiene 4 capas de decodificador en lugar de 32 y unas 8× la velocidad relativa de large-v3 en la tabla A100 de OpenAI; distil-large-v3 es 6,3× más rápido que large-v3 según su ficha de modelo, con un WER en
+- ¿Whisper maneja acentos o hablantes no nativos?
+- Sí, pero la precisión varía. La ficha de modelo de OpenAI (leída el 23 de diciembre de 2026) indica un rendimiento desigual según acentos y dialectos. Prueba el modelo con grabaciones de los hablantes reales en lugar de fiarte de una cifra general.
+- ¿Sirve Whisper para podcasts y música?
+- Los podcasts hablados son el uso típico. La música con letra suele dar malos resultados porque Whisper está entrenado para voz; prueba primero un fragmento o usa un modelo especializado.
+- Los términos muy especializados pueden transcribirse mal. Usa un prompt de vocabulario si tu herramienta lo ofrece (consulta whisper-cli -h) y revisa nombres y jerga en el resultado.
+- ¿Puedo ejecutar varias instancias de Whisper en un Mac?
+- La memoria es el primer límite. El README de whisper.cpp indica unos 3,9 GB para el modelo large (leído el 23 de diciembre de 2026); un Mac con 36 GB de memoria unificada tiene espacio para varias instancias junto al sistema y otras apps, pero las ejecuciones en paralelo comparten la misma GPU y cad
+- ¿Puede un MacBook Pro M1 ejecutar Whisper?
+- Sí. whisper.cpp funciona en chips de la familia M1 mediante Metal, y la tabla da como cifra orientativa 3–4× tiempo real para large-v3 en un M1 Pro (2–3× en un M1). Una prueba independiente en un Mac mini M1 de 16 GB midió 1,50× para large-v3 con whisper.cpp v1.5.1 (zenn.dev, autor muo, leído el 23 
+- ¿Es más rápido whisper.cpp o MLX Whisper en Mac?
+- Depende del hardware, el modelo y la compilación. Una prueba de terceros (entrada de blog del 9 de enero de 2026, hardware no indicado) midió MLX Whisper 2,03× más rápido que whisper.cpp con large-v3-turbo (13,135 s frente a 26,704 s). Una prueba de un solo clip en un MacBook Pro M4 de 24 GB midió 1
+- ¿Usa faster-whisper la GPU del Mac?
+- No por defecto. El README de CTranslate2 (leído el 23 de diciembre de 2026) indica soporte de CPU ARM64 incluido Apple Accelerate y soporte de GPU de Apple solo como experimental mediante device="mps"; device="auto" elige siempre la CPU. Para usar la GPU en Mac, whisper.cpp (Metal) y MLX Whisper son
+- Whisper en Mac: velocidades orientativas con Metal de M1 a M5, configuración de whisper.cpp, Core ML, MLX Whisper y transcripción en tiempo real.
+- ⁨Whisper⁩ على ⁨Apple Silicon⁩: أداء ⁨Metal⁩ ⁨M1⁩–⁨M5⁩
+- التعرّف على الكلام بـ Whisper على Apple Silicon: سرعات Metal وCore ML الإرشادية من M1 حتى M5 Max، وخلفيات أخرى، ودليل الإعداد، واختيار النموذج، والنسخ في الوقت الفعلي.
+- Whisper على Mac: سرعات Metal الإرشادية من M1 إلى M5، وهل يعمل على MacBook M1، وإعداد whisper.cpp، وCore ML وMLX Whisper، والنسخ في الوقت الفعلي.
+- Whisper على Apple Silicon: سرعات Metal الإرشادية M1–M5، وإعداد whisper.cpp، ومقارنة Core ML وMLX Whisper، ودليل STT في الوقت الفعلي.
+- **يعمل Whisper large-v3 بسرعة إرشادية تبلغ نحو 10–12× الوقت الفعلي على M5 Pro عبر خلفية Metal في whisper.cpp، ويكون large-v3-turbo أسرع. هذه الأرقام تقديرات مجتمعية وليست قياسات من PromptQuorum. النسخ بلا اتصال وبلا رسوم لكل دقيقة.**
+- تقديرات إرشادية وليست قياسات من PromptQuorum: tiny نحو 48–60× الوقت الفعلي، وsmall نحو 22–34×، وlarge-v3 نحو 5–14× (من M1 إلى M5 Pro)، وlarge-v3-turbo نحو 14–18× على M5 الأساسي.
+- Tiny: 48–60× الوقت الفعلي (سريع، دقة أقل)
+- Small: 22–34× الوقت الفعلي (متوازن)
+- Large-v3-turbo: نحو 14–18× الوقت الفعلي على M5 الأساسي (توازن السرعة والجودة)
+- Large-v3: 5–14× الوقت الفعلي (أعلى دقة)
+- Metal GPU هو الافتراضي في whisper.cpp
+- بلا رسوم للدقيقة وبلا اتصال بالكامل
+- جدول الأداء الكامل (M1–M5)
+- على Apple Silicon يشغّل whisper.cpp نموذج Whisper على وحدة GPU عبر Metal، وتعطي هذه الصفحة سرعة إرشادية لـ large-v3 تبلغ نحو 2–3× الوقت الفعلي على M1 الأصلي و10–14× على M5 Pro وM5 Max، بينما تأتي القياسات المستقلة (قُرئت في 23 ديسمبر 2026) أقل.
+- Whisper نموذج مفتوح من OpenAI للتعرّف على الكلام (رخصة MIT). على Mac يشغّله whisper.cpp على الجهاز نفسه: وفق ملف README الخاص بـ whisper.cpp (قُرئ في 23 ديسمبر 2026) يعمل الاستدلال على Apple Silicon بالكامل على GPU عبر Metal. لا يُرفع الصوت ولا توجد رسوم لكل دقيقة. جدول السرعات يضم تقديرات إرشادية ج
+- large-v3 (إرشادي): 2–3× الوقت الفعلي على M1، و10–12× على M5 Pro، و12–14× على M5 Max. تشير قياسات مستقلة (قُرئت في 23 ديسمبر 2026) إلى 1.5× على M1 Mac mini (whisper.cpp) و3.4× على M4 (MLX Whisper، 8 بت).
+- يملك large-v3-turbo أربع طبقات فك ترميز بدلًا من 32، وسرعته النسبية على A100 نحو 8 أضعاف large-v3 وفق README من OpenAI (قُرئ في 23 ديسمبر 2026)؛ أما distil-large-v3 فهو أسرع 6.3 مرة من large-v3 وفق بطاقة النموذج.
+- Metal هو الخيار الافتراضي في whisper.cpp على Apple Silicon ولا يحتاج إلى خيار بناء. Core ML اختياري: وفق README أسرع بأكثر من 3 أضعاف من التنفيذ على CPU فقط، مقابل خطوة تحويل النموذج وبطء التشغيل الأول.
+- لا توجد رسوم لكل دقيقة في Whisper المحلي، بخلاف واجهات السحابة المحاسَبة بالاستخدام (OpenAI whisper-1: 0.006 دولار للدقيقة، قُرئ في 23 ديسمبر 2026)، ويبقى الصوت على الجهاز.
+- MLX Whisper وWhisperKit وfaster-whisper بدائل لـ whisper.cpp؛ وقد قاس اختبار من طرف ثالث أن MLX Whisper أسرع 2.03 مرة من whisper.cpp مع large-v3-turbo (العتاد غير مذكور).
+- تذكر Apple أن Mac mini بشريحة M6 وMac Studio بشريحة M5 Ultra متاحان منذ 22 سبتمبر 2026 (خيار ذاكرة 512GB وحده يتأخر إلى أواخر أكتوبر)؛ ولم يُعثر على اختبار أداء بمنهج معلن لأي من الشريحتين.
+- ×N الوقت الفعلي = نسخ N ثانية من الصوت في ثانية واحدة. الأرقام تقديرات إرشادية للتخطيط جُمعت من قياسات المجتمع وليست قياسات من PromptQuorum. يضم سجل الأداء العام لـ whisper.cpp (القضية #89، فُتحت في 25 أكتوبر 2022) نتائج عائلة M1 فقط، وأحدثها بتاريخ 17 يناير 2026 (قُرئ في 23 ديسمبر 2026)، لذا فإن صف
+- سرعة Whisper large-v3 الإرشادية في الوقت الفعلي لكل شريحة Apple Silicon كما جُمعت في هذه الصفحة: نحو 2–3× على M1، و10–12× على M5 Pro، و12–14× على M5 Max عبر Metal في whisper.cpp. لم تقس PromptQuorum هذه الأرقام.
+- أحجام القرص هي أحجام ملفات ggml المعروضة على Hugging Face (ggerganov/whisper.cpp؛ وdistil-large-v3 من مستودع distil-whisper)، وقد قُرئت في 23 ديسمبر 2026. الذاكرة هي رقم README الخاص بـ whisper.cpp لكل نموذج (يذكر عائلة large فقط، لا large-v3-turbo ولا distil-large-v3). السرعة النسبية هي رقم README 
+- لـ Whisper على Apple Silicon ثلاثة مسارات تسريع، ولكل منها مقايضاته.
+- Metal (عبر whisper.cpp) — الافتراضي: وفق README الخاص بـ whisper.cpp (قُرئ في 23 ديسمبر 2026) يعمل الاستدلال على Apple Silicon بالكامل على GPU عبر Metal. لا يحتاج إلى خيار بناء ولا إلى تحويل ويعمل على جميع شرائح M. مناسب لـ: معظم المستخدمين وأبسط إعداد.
+- Core ML (مشفّر اختياري) — متقدم: يذكر README أن مشفّر Core ML يعمل على Apple Neural Engine وأنه أسرع بأكثر من 3 أضعاف من التنفيذ على CPU فقط، مع بطء التشغيل الأول أثناء ترجمة النموذج في ANE. يتطلب نموذج Core ML مولَّدًا (./models/generate-coreml-model.sh) وبناءً بالخيار -DWHISPER_COREML=1. قاس تشغيل
+- Apple Neural Engine (ANE) — يُستخدم عبر Core ML. يربط README أيضًا بمشروع ANEForge ويصفه بأنه أسرع بنحو مرتين من مشفّر Core ML من tiny إلى medium. مناسب لـ: من يريد تجربة نقل المشفّر؛ ولا يقدّم README أرقام بطارية.
+- دليل الاختيار: أول إعداد ← Metal (whisper.cpp). أسرع large-v3 على جهاز Mac حديث ← قِس Metal وCore ML مع Metal وMLX Whisper على صوتك الخاص (الخطوة 6 من الإعداد). الميكروفون المباشر ← whisper-stream مع Metal.
+- Metal (whisper.cpp): الافتراضي على Apple Silicon، بلا تحويل
+- Core ML: مشفّر اختياري على Neural Engine، وفق README أسرع بأكثر من 3 أضعاف من CPU فقط، ويتطلب تحويلًا
+- Neural Engine: عبر Core ML؛ قياس واحد على M1 أظهر نحو 4.5% فوق Metal وحده
+- xcode-select --install (أدوات Xcode)\nbrew install cmake ffmpeg (البناء وتحويل الصوت)
+- استنساخ whisper.cpp وبناؤه (Metal هو الافتراضي)
+- git clone https://github.com/ggml-org/whisper.cpp\ncd whisper.cpp\ncmake -B build\ncmake --build build -j --config Release\n./build/bin/whisper-cli -h
+- bash ./models/download-ggml-model.sh small (466 MiB، الوقت الفعلي)\nbash ./models/download-ggml-model.sh large-v3 (2.9 GiB، أعلى دقة)\nbash ./models/download-ggml-model.sh large-v3-turbo (1.5 GiB، أسرع)
+- ./build/bin/whisper-cli -m models/ggml-large-v3.bin -f /path/to/audio.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -oj (JSON)\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -l ar (تحديد اللغة)
+- حوّل الصوت غير WAV أولًا (يقرأ whisper-cli ملفات WAV بدقة 16 بت)
+- ffmpeg -i input.mp3 -ar 16000 -ac 1 -c:a pcm_s16le output.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f output.wav
+- time ./build/bin/whisper-cli -m models/ggml-small.bin -f audio.wav\nمضاعف الوقت الفعلي = مدة الصوت ÷ الثواني المنقضية\n./build/bin/whisper-bench -m models/ggml-small.bin (المشفّر فقط)
+- للنسخ المباشر من الميكروفون: المساعدات الصوتية، ونسخ الاجتماعات، وأدوات إمكانية الوصول.
+- الخيار 1: مثال stream في whisper.cpp (يُبنى بالخيار -DWHISPER_SDL2=ON ويتطلب SDL2، مثل brew install sdl2)
+- ./build/bin/whisper-stream -m models/ggml-small.bin -t 8 --step 500 --length 5000
+- # --step 500: المعالجة كل 500 مللي ثانية
+- الخيار 2: Python مع faster-whisper (انظر مقطع الشيفرة أدناه). على Mac يعمل هذا على CPU: يذكر README الخاص بـ CTranslate2 (قُرئ في 23 ديسمبر 2026) دعم GPU من Apple على أنه تجريبي فقط (device="mps")، ويختار device="auto" دائمًا CPU.
+- زمن تأخر يبلغ نحو 200 مللي ثانية (small) و400–600 مللي ثانية (large-v3-turbo) و0.8–1.2 ثانية (large-v3) خلف الوقت الفعلي على M5 Pro هو تقدير إرشادي وليس قياسًا من PromptQuorum؛ ويُضاف إليه طول المقطع (--step و--length).
+- تقدير إرشادي على M5 Pro وليس قياسًا من PromptQuorum: التعرّف على الكلام نحو 300 مللي ثانية، ونموذج اللغة نحو 700 مللي ثانية، وتحويل النص إلى كلام نحو 200 مللي ثانية، أي نحو 1.2 ثانية من البداية إلى النهاية. تشغّل الشيفرة Whisper عبر faster-whisper على CPU؛ وبديلها whisper.cpp مع Metal.
+- المضاعفات تقديرات إرشادية تتسق مع الجدول أعلاه وليست قياسات. للمساعد الصوتي في الوقت الفعلي يمنح small أو large-v3-turbo أقل زمن تأخر. لنسخ الاجتماعات أو البودكاست يمنح large-v3 أعلى دقة مقابل تأخر من ثانية إلى ثانيتين.
+- خلفيات Whisper الأخرى على Mac: MLX Whisper وWhisperKit وfaster-whisper
+- whisper.cpp إحدى عدة طرق لتشغيل Whisper على Mac. يعرض الجدول أهم البدائل مع تاريخ أحدث إصدار لكل منها، وقد قُرئت في 23 ديسمبر 2026 من مستودع كل مشروع. لا يوجد إصدار لـ mlx-whisper منذ 29 أغسطس 2025، وآخر تغيير في مجلده داخل ml-explore/mlx-examples كان في 15 ديسمبر 2025، أي قبل أكثر من 12 شهرًا من هذ
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+- GPU (Metal) وCore ML اختياري
+- [mlx-whisper](https://github.com/ml-explore/mlx-examples/tree/main/whisper)
+- 2.03× مقابل whisper.cpp، اختبار واحد
+- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift)
+- M4: 2.22 ثانية، مقطع قصير واحد
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
+- M4: 6.96 ثانية، مقطع قصير واحد
+- [parakeet-mlx](https://github.com/senstella/parakeet-mlx) (ليس Whisper)
+- بلا إصدار؛ دفع 15 ديسمبر 2026
+- M4: 0.50 ثانية، مقطع قصير واحد
+- رقم 2.03× من تدوينة بتاريخ 9 يناير 2026 (notes.billmill.org): large-v3-turbo، 13.135 ثانية مقابل 26.704 ثانية في 10 تشغيلات بأداة hyperfine، والعتاد غير مذكور. أزمنة المقطع الواحد من README مشروع anvanvan/mac-whisper-speedtest لجهاز MacBook Pro M4 بذاكرة 24GB (قُرئ في 23 ديسمبر 2026): مقطع قصير واحد
+- V2 0.016 دولار/د، V1 0.024 دولار/د
+- Universal-2 0.15 دولار/س، STT-3.7 0.21 دولار/س
+- نحو 0.2–1.2 ثانية (إرشادي)
+- التكلفة الشهرية عند 8 ساعات صوت يوميًا (240 ساعة): Google من 230 دولارًا (V2) إلى 346 دولارًا (V1 دون تسجيل البيانات)، وOpenAI whisper-1 بـ 86 دولارًا (gpt-4o-mini-transcribe بسعر 0.003 دولار للدقيقة: 43 دولارًا)، وAssemblyAI من 36 إلى 50 دولارًا، والمحلي بلا رسوم للدقيقة مع تكلفة الكهرباء. هذه أسعا
+- Whisper المحلي على M5 Pro مقابل أسعار قوائم التعرّف على الكلام السحابي (قُرئت في 23 ديسمبر 2026): بلا رسوم للدقيقة مقابل 0.15–1.44 دولار للساعة، مع بقاء الصوت على Mac.
+- يتوقف ذلك على طول الصوت والشبكة. لا يحتاج التشغيل المحلي إلى رفع الصوت، والسرعة الإرشادية لـ large-v3 على M5 Pro نحو 10–12× الوقت الفعلي (انظر الجدول). تضيف واجهات السحابة زمن الرفع والانتظار؛ ولم تُقرأ قيمة زمن تأخر من المزوّدين لهذه الصفحة، لذا لا تجري PromptQuorum مقارنة للتأخر. وفي الوضع المحلي 
+- لا يسمّي Whisper المتحدثين؛ فهو يعيد نصًا بطوابع زمنية. يحتوي whisper.cpp على خيار تجريبي tinydiarize (نموذج small.en-tdrz مع الخيار -tdrz) يضع علامة [SPEAKER_TURN] عند تغيّر المتحدث في الإنجليزية. ولمعرفة من تحدّث تلزم أداة منفصلة لفصل المتحدثين.
+- وفق README من OpenAI (قُرئ في 23 ديسمبر 2026) يدعم Whisper 99 لغة مع الكشف التلقائي، ويتفاوت الأداء كثيرًا بين اللغات. تقيّم OpenAI الكورية واليابانية والماندرين والكانتونية بمعدل خطأ الأحرف. وتذكر مناقشة OpenAI رقم 2363 أن large-v3-turbo يؤدي مثل large-v2 تقريبًا مع تراجع أكبر في بعض اللغات كالتايل
+- أي نموذج Whisper يقدّم أفضل توازن بين السرعة والجودة؟
+- للوقت الفعلي يشيع اختيار large-v3-turbo أو distil-large-v3. يملك large-v3-turbo أربع طبقات فك ترميز بدل 32 وسرعة نسبية نحو 8 أضعاف large-v3 في جدول A100 لدى OpenAI؛ أما distil-large-v3 فأسرع بـ 6.3 مرة من large-v3 وفق بطاقة النموذج، مع WER للمقاطع القصيرة 9.7% مقابل 8.4% لـ large-v3.
+- هل يتعامل Whisper مع اللهجات أو المتحدثين غير الناطقين الأصليين؟
+- نعم، لكن الدقة تتفاوت. تذكر بطاقة نموذج OpenAI (قُرئت في 23 ديسمبر 2026) تفاوتًا في الأداء بين اللهجات والنُّطق. اختبر النموذج على تسجيلات المتحدثين الفعليين بدل الاعتماد على رقم عام.
+- هل يصلح Whisper للبودكاست والموسيقى؟
+- البودكاست المنطوق هو الاستخدام المعتاد. الموسيقى ذات الكلمات تعطي عادةً نتائج ضعيفة لأن Whisper مدرَّب على الكلام؛ جرّب مقطعًا أولًا أو استخدم نموذجًا متخصصًا.
+- ما دقة Whisper مع المصطلحات التقنية؟
+- قد تُنسخ المصطلحات شديدة التخصص خطأً. استخدم موجّه مفردات إن كانت أداتك تدعمه (راجع whisper-cli -h) وراجع الأسماء والمصطلحات في المخرجات.
+- هل يمكنني تشغيل عدة نسخ من Whisper على جهاز Mac واحد؟
+- الذاكرة هي القيد الأول. يذكر README الخاص بـ whisper.cpp نحو 3.9 GB لنموذج large (قُرئ في 23 ديسمبر 2026)، فجهاز Mac بذاكرة موحّدة 36GB يتسع لعدة نسخ إلى جانب النظام والتطبيقات الأخرى، لكن التشغيل المتوازي يتشارك وحدة GPU نفسها فيبطؤ كل منها. لم تقس PromptQuorum التشغيل المتزامن.
+- هل يعمل Whisper على MacBook Pro بشريحة M1؟
+- نعم. يعمل whisper.cpp على شرائح عائلة M1 عبر Metal، ويعطي الجدول قيمة إرشادية 3–4× الوقت الفعلي لـ large-v3 على M1 Pro (و2–3× على M1). قاس اختبار مستقل على M1 Mac mini بذاكرة 16GB سرعة 1.50× لـ large-v3 مع whisper.cpp v1.5.1 (zenn.dev، المؤلف muo، قُرئ في 23 ديسمبر 2026)؛ والنماذج الأصغر أسرع بعدة أ
+- هل whisper.cpp أسرع أم MLX Whisper على Mac؟
+- يتوقف على العتاد والنموذج وإصدار البناء. قاس اختبار من طرف ثالث (تدوينة بتاريخ 9 يناير 2026، العتاد غير مذكور) أن MLX Whisper أسرع 2.03 مرة من whisper.cpp مع large-v3-turbo (13.135 ثانية مقابل 26.704 ثانية). وفي اختبار مقطع واحد على MacBook Pro M4 بذاكرة 24GB كان mlx-whisper 1.02 ثانية وwhisper.cpp 
+- هل يستخدم faster-whisper وحدة GPU في Mac؟
+- ليس افتراضيًا. يذكر README الخاص بـ CTranslate2 (قُرئ في 23 ديسمبر 2026) دعم CPU بمعمارية ARM64 بما في ذلك Apple Accelerate، ودعم GPU من Apple تجريبيًا فقط عبر device="mps"؛ ويختار device="auto" دائمًا CPU. لاستخدام GPU على Mac يشيع اختيار whisper.cpp (Metal) وMLX Whisper.
+- Whisper على Mac: سرعات Metal الإرشادية من M1 إلى M5، وإعداد whisper.cpp، وCore ML وMLX Whisper، والنسخ في الوقت الفعلي.
+- Reconhecimento de voz Whisper no Apple Silicon: velocidades indicativas de Metal e Core ML do M1 ao M5 Max, outros backends, guia de configuração, escolha do modelo e transcrição em tempo real.
+- Whisper no Mac: velocidades indicativas com Metal do M1 ao M5, se roda em um MacBook M1, configuração do whisper.cpp, Core ML, MLX Whisper e tempo real.
+- Whisper no Apple Silicon: velocidades indicativas com Metal M1–M5, configuração do whisper.cpp, Core ML e MLX Whisper comparados, guia de STT em tempo real.
+- **O Whisper large-v3 roda a cerca de 10–12× tempo real em um M5 Pro pelo backend Metal do whisper.cpp (valor indicativo), e o large-v3-turbo é mais rápido. Os números são estimativas da comunidade, não medições da PromptQuorum. A transcrição é offline e sem custo por minuto.**
+- Valores indicativos, não medições da PromptQuorum: tiny 48–60× tempo real, small 22–34×, large-v3 5–14× (M1 a M5 Pro), large-v3-turbo cerca de 14–18× em um M5 base.
+- Large-v3-turbo: cerca de 14–18× tempo real em um M5 base (equilíbrio velocidade/qualidade)
+- A GPU Metal é o padrão do whisper.cpp
+- Sem custo por minuto, totalmente offline
+- Pipeline de assistente de voz
+- Outros backends do Whisper
+- No Apple Silicon, o whisper.cpp executa o Whisper na GPU via Metal; esta página dá como valor indicativo para o large-v3 cerca de 2–3× tempo real no M1 original e 10–14× no M5 Pro e no M5 Max, enquanto medições independentes (lidas em 23 de dezembro de 2026) ficam abaixo.
+- O Whisper é o modelo aberto de reconhecimento de voz da OpenAI (licença MIT). O whisper.cpp o executa localmente no Mac: segundo o README do whisper.cpp (lido em 23 de dezembro de 2026), a inferência no Apple Silicon roda inteiramente na GPU via Metal. O áudio não é enviado e não há custo por minuto
+- Large-v3 (indicativo): 2–3× tempo real no M1, 10–12× no M5 Pro, 12–14× no M5 Max. Medições independentes (lidas em 23 de dezembro de 2026) indicam 1,5× em um Mac mini M1 (whisper.cpp) e 3,4× em um M4 (MLX Whisper, 8 bits).
+- O large-v3-turbo tem 4 camadas de decodificador em vez de 32 e cerca de 8× a velocidade relativa do large-v3 em uma A100, segundo o README da OpenAI (lido em 23 de dezembro de 2026); o distil-large-v3 é 6,3× mais rápido que o large-v3 segundo seu cartão de modelo.
+- O Metal é o padrão do whisper.cpp no Apple Silicon e não exige flag de compilação. O Core ML é opcional: segundo o README, mais de 3× mais rápido que só CPU, ao custo de converter o modelo e de uma primeira execução lenta.
+- O Whisper local não tem custo por minuto, ao contrário das APIs em nuvem cobradas por uso (OpenAI whisper-1: US$ 0,006 por minuto, lido em 23 de dezembro de 2026), e o áudio permanece no equipamento.
+- MLX Whisper, WhisperKit e faster-whisper são alternativas ao whisper.cpp; um teste de terceiros mediu o MLX Whisper 2,03× mais rápido que o whisper.cpp com o large-v3-turbo (hardware não informado).
+- A Apple lista o Mac mini com M6 e o Mac Studio com M5 Ultra como disponíveis desde 22 de setembro de 2026 (só a opção de 512 GB de memória chega no fim de outubro); não foi encontrado benchmark com método informado para nenhum dos dois chips.
+- ×N tempo real = N segundos de áudio transcritos em 1 segundo. Os números são estimativas indicativas de planejamento, reunidas de medições da comunidade, não medições da PromptQuorum. O tópico público de benchmarks do whisper.cpp (issue nº 89, aberto em 25 de outubro de 2022) traz apenas resultados 
+- Velocidade indicativa do Whisper large-v3 em tempo real por chip Apple Silicon, conforme reunida nesta página: M1 cerca de 2–3×, M5 Pro 10–12×, M5 Max 12–14× com Metal no whisper.cpp. A PromptQuorum não mediu esses números.
+- Mais rápido que o large-v3
+- Os tamanhos em disco são os dos arquivos ggml listados no Hugging Face (ggerganov/whisper.cpp; distil-large-v3 do repositório distil-whisper), lidos em 23 de dezembro de 2026. A memória é o valor do README do whisper.cpp por modelo (ele lista a família large, não o large-v3-turbo nem o distil-large-
+- O Whisper no Apple Silicon tem três caminhos de aceleração, cada um com seus compromissos.
+- Metal (via whisper.cpp) — padrão: segundo o README do whisper.cpp (lido em 23 de dezembro de 2026), a inferência no Apple Silicon roda inteiramente na GPU via Metal. Não exige flag de compilação nem conversão e funciona em todos os chips M. Ideal para: a maioria dos usuários e a configuração mais si
+- Core ML (encoder opcional) — avançado: o README informa que o encoder Core ML roda no Apple Neural Engine e é mais de 3× mais rápido que a execução só em CPU, com uma primeira execução lenta enquanto o ANE compila o modelo. Exige um modelo Core ML gerado (./models/generate-coreml-model.sh) e uma com
+- Apple Neural Engine (ANE) — acessado via Core ML. O README também linka o ANEForge, que descreve como cerca de 2× mais rápido que o encoder Core ML de tiny a medium. Ideal para: quem quer testar o descarregamento do encoder; o README não traz números de bateria.
+- Guia de decisão: primeira configuração → Metal (whisper.cpp). large-v3 mais rápido em um Mac recente → medir Metal, Core ML mais Metal e MLX Whisper com o seu próprio áudio (passo 6 da configuração). Microfone ao vivo → whisper-stream com Metal.
+- Metal (whisper.cpp): padrão no Apple Silicon, sem conversão
+- Core ML: encoder opcional no Neural Engine, README: mais de 3× mais rápido que só CPU, exige conversão
+- Neural Engine: via Core ML; um teste em M1 mediu cerca de 4,5% acima do Metal sozinho
+- xcode-select --install (ferramentas do Xcode)\nbrew install cmake ffmpeg (compilação e conversão de áudio)
+- Clonar e compilar o whisper.cpp (Metal é o padrão)
+- git clone https://github.com/ggml-org/whisper.cpp\ncd whisper.cpp\ncmake -B build\ncmake --build build -j --config Release\n./build/bin/whisper-cli -h
+- bash ./models/download-ggml-model.sh small (466 MiB, tempo real)\nbash ./models/download-ggml-model.sh large-v3 (2,9 GiB, melhor precisão)\nbash ./models/download-ggml-model.sh large-v3-turbo (1,5 GiB, mais rápido)
+- ./build/bin/whisper-cli -m models/ggml-large-v3.bin -f /path/to/audio.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -oj (JSON)\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -l pt (definir o idioma)
+- Converter antes o áudio que não seja WAV (o whisper-cli lê WAV de 16 bits)
+- ffmpeg -i input.mp3 -ar 16000 -ac 1 -c:a pcm_s16le output.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f output.wav
+- time ./build/bin/whisper-cli -m models/ggml-small.bin -f audio.wav\nMúltiplo de tempo real = duração do áudio ÷ segundos decorridos\n./build/bin/whisper-bench -m models/ggml-small.bin (só o encoder)
+- Transcrição em tempo real (microfone ao vivo)
+- Para transcrição ao vivo pelo microfone — assistentes de voz, transcrição de reuniões, ferramentas de acessibilidade.
+- Opção 1: exemplo stream do whisper.cpp (compilar com -DWHISPER_SDL2=ON; requer SDL2, por exemplo brew install sdl2)
+- ./build/bin/whisper-stream -m models/ggml-small.bin -t 8 --step 500 --length 5000
+- # --step 500: processar a cada 500 ms
+- # --length 5000: manter os últimos 5 segundos de contexto
+- Opção 2: Python com faster-whisper (veja o bloco de código abaixo). No Mac ele roda na CPU: o README do CTranslate2 (lido em 23 de dezembro de 2026) lista o suporte à GPU da Apple apenas como experimental (device="mps"), e device="auto" sempre escolhe a CPU.
+- Uma latência em um M5 Pro de cerca de 200 ms (small), 400–600 ms (large-v3-turbo) e 0,8–1,2 s (large-v3) atrás do tempo real é uma estimativa indicativa, não uma medição da PromptQuorum; o tamanho do trecho (--step, --length) se soma a ela.
+- Listening... (Ctrl+C to stop)
+- Pipeline de assistente de voz: Whisper + Ollama + Piper TTS
+- Código completo de um assistente de voz local executado inteiramente no Apple Silicon.
+- http://localhost:11434/api/chat
+- Estimativa indicativa em um M5 Pro, não medida pela PromptQuorum: reconhecimento de voz cerca de 300 ms, modelo de linguagem cerca de 700 ms, síntese de voz cerca de 200 ms, em torno de 1,2 segundo de ponta a ponta. O código executa o Whisper via faster-whisper na CPU; o whisper.cpp com Metal é a al
+- Mais qualidade, ainda rápido
+- Os múltiplos são estimativas indicativas alinhadas à tabela acima, não medições. Para um assistente de voz em tempo real, small ou large-v3-turbo dão a menor latência. Para transcrever reuniões ou podcasts, o large-v3 dá a maior precisão, com atraso de um a dois segundos. A transcrição local mantém 
+- Outros backends do Whisper no Mac: MLX Whisper, WhisperKit, faster-whisper
+- O whisper.cpp é uma de várias formas de executar o Whisper em um Mac. A tabela lista as principais alternativas com a data da última versão, lida em 23 de dezembro de 2026 no repositório de cada projeto. O mlx-whisper não tem versão desde 29 de agosto de 2025 e a última alteração em sua pasta no ml-
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+- GPU (Metal), Core ML opcional
+- [mlx-whisper](https://github.com/ml-explore/mlx-examples/tree/main/whisper)
+- 2,03× vs whisper.cpp, um teste
+- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift)
+- M4: 2,22 s, um clipe curto
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
+- M4: 6,96 s, um clipe curto
+- [parakeet-mlx](https://github.com/senstella/parakeet-mlx) (não é Whisper)
+- Sem versão; push 15 dez 2026
+- M4: 0,50 s, um clipe curto
+- O valor de 2,03× vem de uma postagem de blog de 9 de janeiro de 2026 (notes.billmill.org): large-v3-turbo, 13,135 s contra 26,704 s em 10 execuções com hyperfine, hardware não informado. Os tempos de um único clipe vêm do README do anvanvan/mac-whisper-speedtest para um MacBook Pro M4 de 24 GB (lido
+- V2 US$ 0,016/min, V1 US$ 0,024/min
+- Universal-2 US$ 0,15/h, STT-3.7 US$ 0,21/h
+- Compilar e baixar um modelo
+- Custo mensal com 8 horas de áudio por dia (240 horas): Google US$ 230 (V2) a US$ 346 (V1 sem registro de dados), OpenAI whisper-1 US$ 86 (gpt-4o-mini-transcribe a US$ 0,003 por minuto: US$ 43), AssemblyAI US$ 36 a US$ 50, local sem custo por minuto além da eletricidade. São preços de tabela dos forn
+- Whisper local em um M5 Pro contra preços de tabela de transcrição em nuvem (lidos em 23 de dezembro de 2026): sem custo por minuto contra US$ 0,15–1,44 por hora, com o áudio no Mac.
+- O Whisper suporta português entre seus 99 idiomas, e o desempenho varia bastante conforme o idioma, segundo o README da OpenAI (lido em 23 de dezembro de 2026). A PromptQuorum não publica uma taxa de erro própria para português. Indique o idioma com -l pt e teste com gravações dos seus falantes e so
+- Depende da duração do áudio e da rede. Uma execução local não precisa de upload, e o valor indicativo do large-v3 em um M5 Pro é de 10–12× tempo real (veja a tabela). As APIs na nuvem somam tempo de envio e de fila; nenhuma latência de fornecedor foi lida para esta página, então a PromptQuorum não c
+- O Whisper consegue lidar com vários falantes?
+- O Whisper não nomeia falantes; ele devolve texto com marcações de tempo. O whisper.cpp tem uma opção experimental tinydiarize (modelo small.en-tdrz com a flag -tdrz) que marca trocas de falante em inglês como [SPEAKER_TURN]. Saber quem falou exige uma ferramenta de diarização à parte.
+- Quais idiomas são suportados?
+- Segundo o README da OpenAI (lido em 23 de dezembro de 2026), o Whisper suporta 99 idiomas com detecção automática, e o desempenho varia bastante entre eles. A OpenAI avalia coreano, japonês, mandarim e cantonês pela taxa de erro de caracteres. A discussão nº 2363 da OpenAI diz que o large-v3-turbo t
+- Para tempo real, large-v3-turbo ou distil-large-v3 são as escolhas habituais. O large-v3-turbo tem 4 camadas de decodificador em vez de 32 e cerca de 8× a velocidade relativa do large-v3 na tabela A100 da OpenAI; o distil-large-v3 é 6,3× mais rápido que o large-v3 segundo seu cartão de modelo, com W
+- O Whisper lida com sotaques ou falantes não nativos?
+- Sim, mas a precisão varia. O cartão de modelo da OpenAI (lido em 23 de dezembro de 2026) aponta desempenho desigual entre sotaques e dialetos. Teste o modelo com gravações dos falantes reais em vez de confiar em um número geral.
+- O Whisper serve para podcasts e música?
+- Podcasts falados são o uso típico. Música com letra costuma dar resultados ruins porque o Whisper é treinado para fala; teste um trecho primeiro ou use um modelo especializado.
+- Qual a precisão do Whisper com terminologia técnica?
+- Termos muito especializados podem ser transcritos errado. Use um prompt de vocabulário se a sua ferramenta oferecer (veja whisper-cli -h) e revise nomes e jargão na saída.
+- Posso rodar várias instâncias do Whisper em um Mac?
+- A memória é o primeiro limite. O README do whisper.cpp indica cerca de 3,9 GB para o modelo large (lido em 23 de dezembro de 2026); um Mac com 36 GB de memória unificada tem espaço para várias instâncias ao lado do sistema e de outros apps, mas execuções paralelas dividem a mesma GPU e cada uma fica
+- Um MacBook Pro M1 consegue rodar o Whisper?
+- Sim. O whisper.cpp roda em chips da família M1 via Metal, e a tabela dá como valor indicativo 3–4× tempo real para o large-v3 em um M1 Pro (2–3× em um M1). Um teste independente em um Mac mini M1 de 16 GB mediu 1,50× para o large-v3 com o whisper.cpp v1.5.1 (zenn.dev, autor muo, lido em 23 de dezemb
+- O whisper.cpp ou o MLX Whisper é mais rápido no Mac?
+- Depende do hardware, do modelo e da compilação. Um teste de terceiros (postagem de blog de 9 de janeiro de 2026, hardware não informado) mediu o MLX Whisper 2,03× mais rápido que o whisper.cpp com o large-v3-turbo (13,135 s contra 26,704 s). Um teste de um único clipe em um MacBook Pro M4 de 24 GB m
+- O faster-whisper usa a GPU do Mac?
+- Não por padrão. O README do CTranslate2 (lido em 23 de dezembro de 2026) indica suporte a CPU ARM64, incluindo o Apple Accelerate, e suporte à GPU da Apple apenas como experimental via device="mps"; device="auto" sempre escolhe a CPU. Para usar a GPU no Mac, whisper.cpp (Metal) e MLX Whisper são as 
+- [Benchmarks M5 Pro vs M5 Max 2026](/pt/local-llms/m5-pro-max-llm-benchmarks-2026)
+- [Comparação de Whisper STT local (whisper.cpp vs faster-whisper)](/pt/power-local-llm/local-whisper-stt-comparison)
+- [TTS local e clonagem de voz](/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts)
+- [Pipeline multimodal local](/pt/power-local-llm/local-multimodal-pipeline-voice-vision-text)
+- Whisper no Mac: velocidades indicativas com Metal do M1 ao M5, configuração do whisper.cpp, Core ML, MLX Whisper e transcrição em tempo real.
+- Whisper-Spracherkennung auf Apple Silicon: Richtwerte für Metal und Core ML von M1 bis M5 Max, weitere Backends, Setup-Anleitung, Modellauswahl und Echtzeit-Transkription.
+- Whisper auf dem Mac: Richtwerte für Metal von M1 bis M5, läuft es auf dem M1 MacBook, whisper.cpp-Setup, Core ML, MLX Whisper und Echtzeit-Nutzung.
+- Whisper auf Apple Silicon: Metal-Richtwerte M1–M5, whisper.cpp-Setup, Core ML und MLX Whisper im Vergleich, Echtzeit-STT-Anleitung.
+- **Whisper large-v3 läuft laut Richtwert mit 10–12× Realzeit auf einem M5 Pro über das Metal-Backend von whisper.cpp, large-v3-turbo ist schneller. Die Werte sind Community-Schätzungen, keine PromptQuorum-Messungen. Die Transkription läuft offline ohne Minutenpreis.**
+- Indicative estimates, not PromptQuorum measurements: tiny 48–60× real-time, small 22–34×, large-v3 5–14× (M1 to M5 Pro), large-v3-turbo about 14–18× on an M5 base.
+- Large-v3-turbo: about 14–18× real-time on an M5 base (speed/quality balance)
+- Metal GPU is the default in whisper.cpp
+- No per-minute fee, fully offline
+- Richtwerte, keine PromptQuorum-Messungen: tiny 48–60× Realzeit, small 22–34×, large-v3 5–14× (M1 bis M5 Pro), large-v3-turbo etwa 14–18× auf einem M5 Basis.
+- Large-v3-turbo: etwa 14–18× Realzeit auf einem M5 Basis (Tempo und Qualität im Gleichgewicht)
+- Metal-GPU ist in whisper.cpp der Standard
+- Kein Minutenpreis, vollständig offline
+- Auf Apple Silicon führt whisper.cpp Whisper über Metal auf der GPU aus; diese Seite nennt als Richtwert für large-v3 etwa 2–3× Realzeit auf dem ersten M1 und 10–14× auf M5 Pro und M5 Max, während unabhängige Messungen (gelesen am 23. Dezember 2026) niedriger liegen.
+- Whisper ist das offene Spracherkennungsmodell von OpenAI (MIT-Lizenz). whisper.cpp führt es auf dem Mac lokal aus: Laut README von whisper.cpp (gelesen am 23. Dezember 2026) läuft die Inferenz auf Apple Silicon vollständig auf der GPU über Metal. Es gibt keinen Audio-Upload und keinen Minutenpreis. 
+- Large-v3 (Richtwert): 2–3× Realzeit auf M1, 10–12× auf M5 Pro, 12–14× auf M5 Max. Unabhängige Messungen (gelesen am 23. Dezember 2026) nennen 1,5× auf einem M1 Mac mini (whisper.cpp) und 3,4× auf einem M4 (MLX Whisper, 8 Bit).
+- Large-v3-turbo hat 4 statt 32 Decoder-Schichten und laut OpenAI-README (gelesen am 23. Dezember 2026) auf einer A100 etwa die 8-fache relative Geschwindigkeit von large-v3; distil-large-v3 ist laut Modellkarte 6,3× schneller als large-v3.
+- Metal ist in whisper.cpp auf Apple Silicon der Standard und braucht kein Build-Flag. Core ML ist optional: Laut README mehr als 3× schneller als reine CPU-Ausführung, dafür mit Modellkonvertierung und langsamem ersten Lauf.
+- Lokales Whisper hat keinen Minutenpreis, anders als abgerechnete Cloud-APIs (OpenAI whisper-1: 0,006 $ pro Minute, gelesen am 23. Dezember 2026), und das Audio bleibt auf dem Gerät.
+- MLX Whisper, WhisperKit und faster-whisper sind Alternativen zu whisper.cpp; ein Drittanbieter-Test maß MLX Whisper mit large-v3-turbo 2,03× schneller als whisper.cpp (Hardware nicht angegeben).
+- Apple führt den Mac mini mit M6 und den Mac Studio mit M5 Ultra seit dem 22. September 2026 als verfügbar (nur die Option mit 512 GB Speicher folgt Ende Oktober); für beide Chips wurde kein Benchmark mit angegebener Methode gefunden.
+- ×N Realzeit = N Sekunden Audio in 1 Sekunde transkribiert. Die Werte sind Richtwerte aus Community-Messungen, keine PromptQuorum-Messungen. Der öffentliche Benchmark-Thread von whisper.cpp (Issue #89, eröffnet am 25. Oktober 2022) enthält nur Ergebnisse der M1-Familie, das neueste vom 17. Januar 202
+- Richtwerte für die Realzeit-Geschwindigkeit von Whisper large-v3 je Apple-Silicon-Chip, wie auf dieser Seite zusammengestellt: M1 etwa 2–3×, M5 Pro 10–12×, M5 Max 12–14× über Metal in whisper.cpp. PromptQuorum hat diese Werte nicht gemessen.
+- Echtzeit, geringste Genauigkeit
+- Ausgewogen: Tempo und Qualität
+- Tempo und Qualität im Gleichgewicht
+- Die Festplattengrößen sind die ggml-Dateigrößen auf Hugging Face (ggerganov/whisper.cpp; distil-large-v3 aus dem distil-whisper-Repository), gelesen am 23. Dezember 2026. Der Speicherbedarf stammt aus dem whisper.cpp-README je Modell (es nennt die large-Familie, nicht large-v3-turbo oder distil-larg
+- Whisper auf Apple Silicon hat drei Beschleunigungswege, jeder mit Abwägungen.
+- Metal (über whisper.cpp) — Standard: Laut README von whisper.cpp (gelesen am 23. Dezember 2026) läuft die Inferenz auf Apple Silicon vollständig auf der GPU über Metal. Es braucht kein Build-Flag und keine Konvertierung und funktioniert auf allen M-Chips. Am besten für: die meisten Nutzer und das ei
+- Core ML (optionaler Encoder) — fortgeschritten: Laut README läuft der Core-ML-Encoder auf der Apple Neural Engine und ist mehr als 3× schneller als reine CPU-Ausführung; der erste Lauf ist langsam, während die ANE das Modell kompiliert. Nötig sind ein erzeugtes Core-ML-Modell (./models/generate-core
+- Apple Neural Engine (ANE) — erreichbar über Core ML. Das README verlinkt außerdem ANEForge, das es als etwa 2× schneller als den Core-ML-Encoder von tiny bis medium beschreibt. Am besten für: Nutzer, die die Encoder-Auslagerung testen wollen; das README nennt keine Akkuwerte.
+- Entscheidungshilfe: Erstes Setup → Metal (whisper.cpp). Schnellstes large-v3 auf einem aktuellen Mac → Metal, Core ML plus Metal und MLX Whisper mit eigenem Audio messen (Setup-Schritt 6). Live-Mikrofon → whisper-stream mit Metal.
+- Metal (whisper.cpp): Standard auf Apple Silicon, keine Konvertierung nötig
+- Core ML: optionaler Encoder auf der Neural Engine, laut README mehr als 3× schneller als reine CPU, Konvertierung nötig
+- Neural Engine: über Core ML erreichbar; ein M1-Lauf maß etwa 4,5 % gegenüber reinem Metal
+- xcode-select --install (Xcode-Tools)\nbrew install cmake ffmpeg (Build und Audio-Konvertierung)
+- whisper.cpp klonen und bauen (Metal ist Standard)
+- git clone https://github.com/ggml-org/whisper.cpp\ncd whisper.cpp\ncmake -B build\ncmake --build build -j --config Release\n./build/bin/whisper-cli -h
+- bash ./models/download-ggml-model.sh small (466 MiB, Echtzeit)\nbash ./models/download-ggml-model.sh large-v3 (2,9 GiB, beste Genauigkeit)\nbash ./models/download-ggml-model.sh large-v3-turbo (1,5 GiB, schneller)
+- Audiodatei transkribieren
+- ./build/bin/whisper-cli -m models/ggml-large-v3.bin -f /path/to/audio.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -oj (JSON)\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -l de (Sprache festlegen)
+- Nicht-WAV-Audio zuerst konvertieren (whisper-cli liest 16-Bit-WAV)
+- ffmpeg -i input.mp3 -ar 16000 -ac 1 -c:a pcm_s16le output.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f output.wav
+- time ./build/bin/whisper-cli -m models/ggml-small.bin -f audio.wav\nRealzeit-Faktor = Audiolänge ÷ Laufzeit in Sekunden\n./build/bin/whisper-bench -m models/ggml-small.bin (nur Encoder)
+- Für Live-Transkription vom Mikrofon — Sprachassistenten, Meeting-Transkription, Barrierefreiheit.
+- Option 1: Stream-Beispiel von whisper.cpp (Build mit -DWHISPER_SDL2=ON; benötigt SDL2, z. B. brew install sdl2)
+- ./build/bin/whisper-stream -m models/ggml-small.bin -t 8 --step 500 --length 5000
+- # --step 500: alle 500 ms verarbeiten
+- # --length 5000: letzte 5 Sekunden Kontext behalten
+- Option 2: Python mit faster-whisper (siehe Codeblock unten). Auf dem Mac läuft das auf der CPU: Das CTranslate2-README (gelesen am 23. Dezember 2026) nennt Apple-GPU-Unterstützung nur als experimentell (device="mps"), und device="auto" wählt immer die CPU.
+- Eine Latenz auf einem M5 Pro von grob 200 ms (small), 400–600 ms (large-v3-turbo) und 0,8–1,2 s (large-v3) hinter Echtzeit ist eine Richtwert-Schätzung, keine PromptQuorum-Messung; die Chunk-Länge (--step, --length) kommt hinzu.
+- Richtwert-Schätzung auf einem M5 Pro, nicht von PromptQuorum gemessen: Spracherkennung etwa 300 ms, Sprachmodell etwa 700 ms, Sprachausgabe etwa 200 ms, insgesamt rund 1,2 Sekunden. Der Code führt Whisper über faster-whisper auf der CPU aus; whisper.cpp mit Metal ist die Alternative.
+- Die Faktoren sind Richtwert-Schätzungen im Einklang mit der Tabelle oben, keine Messungen. Für einen Echtzeit-Sprachassistenten liefern small oder large-v3-turbo die geringste Latenz. Für Meeting- oder Podcast-Transkription bietet large-v3 die höchste Genauigkeit, bei einer Verzögerung von ein bis z
+- Weitere Whisper-Backends auf dem Mac: MLX Whisper, WhisperKit, faster-whisper
+- whisper.cpp ist nur einer von mehreren Wegen, Whisper auf dem Mac auszuführen. Die Tabelle nennt die wichtigsten Alternativen mit den Daten ihrer letzten Veröffentlichung, gelesen am 23. Dezember 2026 im jeweiligen Repository. mlx-whisper hat seit dem 29. August 2025 keine Veröffentlichung mehr, und
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+- GPU (Metal), optional Core ML
+- Basis in der Tabelle oben
+- [mlx-whisper](https://github.com/ml-explore/mlx-examples/tree/main/whisper)
+- 2,03× vs. whisper.cpp, ein Test
+- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift)
+- M4: 2,22 s, ein kurzer Clip
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
+- M4: 6,96 s, ein kurzer Clip
+- [parakeet-mlx](https://github.com/senstella/parakeet-mlx) (kein Whisper)
+- Keine Version; Push 15. Dez. 2026
+- M4: 0,50 s, ein kurzer Clip
+- Der Wert 2,03× stammt aus einem Blogbeitrag vom 9. Januar 2026 (notes.billmill.org): large-v3-turbo, 13,135 s gegenüber 26,704 s über 10 Läufe mit hyperfine, Hardware nicht angegeben. Die Einzel-Clip-Zeiten stammen aus dem README von anvanvan/mac-whisper-speedtest für ein MacBook Pro M4 mit 24 GB (g
+- V2 0,016 $/Min., V1 0,024 $/Min.
+- Universal-2 0,15 $/h, STT-3.7 0,21 $/h
+- Monatliche Kosten bei 8 Stunden Audio pro Tag (240 Stunden): Google 230 $ (V2) bis 346 $ (V1 ohne Datenprotokollierung), OpenAI whisper-1 86 $ (gpt-4o-mini-transcribe 0,003 $ pro Minute: 43 $), AssemblyAI 36 bis 50 $, lokal 0 $ Minutenpreis plus Strom. Die Cloud-Preise sind Listenpreise der Anbieter
+- Lokales Whisper auf einem M5 Pro gegenüber Listenpreisen für Cloud-Spracherkennung (gelesen am 23. Dezember 2026): kein Minutenpreis gegenüber 0,15–1,44 $ pro Stunde, das Audio bleibt auf dem Mac.
+- Das hängt von der Audiolänge und vom Netzwerk ab. Ein lokaler Lauf braucht keinen Upload, und der Richtwert für large-v3 auf einem M5 Pro liegt bei 10–12× Realzeit (siehe Tabelle). Cloud-APIs fügen Upload- und Wartezeit hinzu; ein Latenzwert der Anbieter wurde für diese Seite nicht gelesen, daher ve
+- Kann Whisper mehrere Sprecher unterscheiden?
+- Whisper benennt keine Sprecher; es liefert Text mit Zeitstempeln. whisper.cpp hat eine experimentelle tinydiarize-Option (Modell small.en-tdrz mit dem Flag -tdrz), die Sprecherwechsel im Englischen als [SPEAKER_TURN] markiert. Wer gesprochen hat, braucht ein separates Diarisierungs-Tool.
+- Welche Sprachen werden unterstützt?
+- Laut OpenAI-README (gelesen am 23. Dezember 2026) unterstützt Whisper 99 Sprachen mit automatischer Erkennung; die Leistung schwankt stark je nach Sprache. OpenAI bewertet Koreanisch, Japanisch, Mandarin und Kantonesisch mit der Zeichenfehlerrate. Die OpenAI-Diskussion #2363 nennt large-v3-turbo ähn
+- Welches Whisper-Modell hat das beste Verhältnis von Tempo und Qualität?
+- Für Echtzeit sind large-v3-turbo oder distil-large-v3 die üblichen Wahlen. Large-v3-turbo hat 4 statt 32 Decoder-Schichten und in der A100-Tabelle von OpenAI etwa die 8-fache relative Geschwindigkeit von large-v3; distil-large-v3 ist laut Modellkarte 6,3× schneller als large-v3, bei einer Kurzform-W
+- Kommt Whisper mit Akzenten oder Nicht-Muttersprachlern zurecht?
+- Ja, aber die Genauigkeit schwankt. Die Modellkarte von OpenAI (gelesen am 23. Dezember 2026) nennt unterschiedliche Leistung je nach Akzent und Dialekt. Testen Sie das Modell mit Aufnahmen der tatsächlichen Sprecher, statt sich auf einen allgemeinen Wert zu verlassen.
+- Eignet sich Whisper für Podcasts und Musik?
+- Gesprochene Podcasts sind der typische Einsatz. Musik mit Gesang liefert meist schlechte Ergebnisse, weil Whisper für Sprache trainiert ist; testen Sie zuerst eine Probe oder nutzen Sie ein spezialisiertes Modell.
+- Wie genau ist Whisper bei Fachbegriffen?
+- Spezielle Fachbegriffe können falsch transkribiert werden. Nutzen Sie einen Vokabel-Prompt, sofern Ihr Tool einen bietet (siehe whisper-cli -h), und prüfen Sie Namen und Fachjargon in der Ausgabe.
+- Kann ich mehrere Whisper-Instanzen auf einem Mac betreiben?
+- Zuerst begrenzt der Speicher. Das whisper.cpp-README nennt etwa 3,9 GB für das large-Modell (gelesen am 23. Dezember 2026); ein Mac mit 36 GB Unified Memory hat daher Platz für mehrere Instanzen neben System und anderen Apps, doch parallele Läufe teilen sich dieselbe GPU und laufen langsamer. Prompt
+- Läuft Whisper auf einem M1 MacBook Pro?
+- Ja. whisper.cpp läuft auf Chips der M1-Familie über Metal, und die Tabelle nennt als Richtwert 3–4× Realzeit für large-v3 auf einem M1 Pro (2–3× auf einem M1). Eine unabhängige Messung auf einem M1 Mac mini mit 16 GB ergab 1,50× für large-v3 mit whisper.cpp v1.5.1 (zenn.dev, Autor muo, gelesen am 23
+- Ist whisper.cpp oder MLX Whisper auf dem Mac schneller?
+- Das hängt von Hardware, Modell und Build ab. Ein Drittanbieter-Test (Blogbeitrag vom 9. Januar 2026, Hardware nicht angegeben) maß MLX Whisper mit large-v3-turbo 2,03× schneller als whisper.cpp (13,135 s gegenüber 26,704 s). Ein Einzel-Clip-Test auf einem MacBook Pro M4 mit 24 GB maß 1,02 s für mlx-
+- Nutzt faster-whisper die Mac-GPU?
+- Standardmäßig nicht. Das CTranslate2-README (gelesen am 23. Dezember 2026) nennt CPU-Unterstützung für ARM64 einschließlich Apple Accelerate und Apple-GPU-Unterstützung nur als experimentell über device="mps"; device="auto" wählt immer die CPU. Für GPU-Nutzung auf dem Mac sind whisper.cpp (Metal) un
+- Reconnaissance vocale Whisper sur Apple Silicon : vitesses indicatives Metal et Core ML de M1 à M5 Max, autres moteurs, guide d\'installation, choix du modèle et transcription en temps réel.
+- Whisper sur Mac : vitesses indicatives Metal de M1 à M5, MacBook M1 compatible ?, installation de whisper.cpp, Core ML, MLX Whisper et temps réel.
+- Whisper sur Apple Silicon : vitesses indicatives Metal M1–M5, installation de whisper.cpp, Core ML et MLX Whisper comparés, guide STT temps réel.
+- **Whisper large-v3 tourne à environ 10–12× le temps réel sur un M5 Pro via le moteur Metal de whisper.cpp (valeur indicative), et large-v3-turbo est plus rapide. Estimations de la communauté, pas des mesures de PromptQuorum. Transcription hors ligne, sans tarif à la minute.**
+- Valeurs indicatives, pas des mesures de PromptQuorum : tiny 48–60× le temps réel, small 22–34×, large-v3 5–14× (M1 à M5 Pro), large-v3-turbo environ 14–18× sur un M5 de base.
+- Large-v3-turbo : environ 14–18× temps réel sur un M5 de base (équilibre vitesse/qualité)
+- Le GPU Metal est le choix par défaut de whisper.cpp
+- Pas de tarif à la minute, entièrement hors ligne
+- Pipeline d\'assistant vocal
+- Sur Apple Silicon, whisper.cpp exécute Whisper sur le GPU via Metal ; cette page donne comme valeur indicative pour large-v3 environ 2–3× le temps réel sur le M1 d\'origine et 10–14× sur M5 Pro et M5 Max, alors que des mesures indépendantes (lues le 23 décembre 2026) sont plus basses.
+- Whisper est le modèle ouvert de reconnaissance vocale d\'OpenAI (licence MIT). whisper.cpp l\'exécute en local sur le Mac : d\'après le README de whisper.cpp (lu le 23 décembre 2026), l\'inférence sur Apple Silicon s\'exécute entièrement sur le GPU via Metal. L\'audio n\'est pas envoyé et il n\'y a 
+- Large-v3 (indicatif) : 2–3× le temps réel sur M1, 10–12× sur M5 Pro, 12–14× sur M5 Max. Des mesures indépendantes (lues le 23 décembre 2026) donnent 1,5× sur un Mac mini M1 (whisper.cpp) et 3,4× sur un M4 (MLX Whisper, 8 bits).
+- Large-v3-turbo a 4 couches de décodeur au lieu de 32 et environ 8× la vitesse relative de large-v3 sur un A100 dans le README d\'OpenAI (lu le 23 décembre 2026) ; distil-large-v3 est 6,3× plus rapide que large-v3 selon sa fiche de modèle.
+- Metal est le choix par défaut de whisper.cpp sur Apple Silicon, sans option de compilation. Core ML est facultatif : d\'après le README, plus de 3× plus rapide qu\'une exécution CPU seule, au prix d\'une conversion du modèle et d\'un premier lancement lent.
+- Whisper en local n\'a pas de tarif à la minute, contrairement aux API cloud facturées (OpenAI whisper-1 : 0,006 $ par minute, lu le 23 décembre 2026), et l\'audio reste sur l\'appareil.
+- MLX Whisper, WhisperKit et faster-whisper sont des alternatives à whisper.cpp ; un test tiers a mesuré MLX Whisper 2,03× plus rapide que whisper.cpp avec large-v3-turbo (matériel non indiqué).
+- Apple indique le Mac mini M6 et le Mac Studio M5 Ultra comme disponibles depuis le 22 septembre 2026 (seule l\'option de 512 Go de mémoire suit fin octobre) ; aucun benchmark avec méthode indiquée n\'a été trouvé pour ces deux puces.
+- ×N temps réel = N secondes d\'audio transcrites en 1 seconde. Les chiffres sont des estimations indicatives issues de mesures de la communauté, pas des mesures de PromptQuorum. Le fil de benchmarks public de whisper.cpp (issue n° 89, ouverte le 25 octobre 2022) ne contient que des résultats de la fa
+- Vitesse indicative de Whisper large-v3 en temps réel par puce Apple Silicon, telle que compilée sur cette page : M1 environ 2–3×, M5 Pro 10–12×, M5 Max 12–14× via Metal dans whisper.cpp. PromptQuorum n\'a pas mesuré ces chiffres.
+- Temps réel, précision minimale
+- Temps réel sur Mac anciens
+- Les tailles de disque sont celles des fichiers ggml listées sur Hugging Face (ggerganov/whisper.cpp ; distil-large-v3 depuis le dépôt distil-whisper), lues le 23 décembre 2026. La mémoire est le chiffre du README de whisper.cpp par modèle (il liste la famille large, pas large-v3-turbo ni distil-larg
+- Whisper sur Apple Silicon dispose de trois voies d\'accélération, chacune avec ses compromis.
+- Metal (via whisper.cpp) — par défaut : d\'après le README de whisper.cpp (lu le 23 décembre 2026), l\'inférence sur Apple Silicon s\'exécute entièrement sur le GPU via Metal. Il n\'exige ni option de compilation ni conversion et fonctionne sur toutes les puces M. Idéal pour : la plupart des utilisat
+- Core ML (encodeur facultatif) — avancé : le README indique que l\'encodeur Core ML s\'exécute sur l\'Apple Neural Engine et qu\'il est plus de 3× plus rapide qu\'une exécution CPU seule, avec un premier lancement lent pendant que l\'ANE compile le modèle. Il faut un modèle Core ML généré (./models/g
+- Apple Neural Engine (ANE) — accessible via Core ML. Le README renvoie aussi à ANEForge, qu\'il décrit comme environ 2× plus rapide que l\'encodeur Core ML de tiny à medium. Idéal pour : tester le déport de l\'encodeur ; le README ne donne aucun chiffre de batterie.
+- Aide au choix : première installation → Metal (whisper.cpp). large-v3 le plus rapide sur un Mac récent → mesurer Metal, Core ML plus Metal et MLX Whisper sur votre propre audio (étape 6 de l\'installation). Micro en direct → whisper-stream avec Metal.
+- Metal (whisper.cpp) : par défaut sur Apple Silicon, sans conversion
+- Core ML : encodeur facultatif sur le Neural Engine, README : plus de 3× plus rapide que le CPU seul, conversion requise
+- Neural Engine : accessible via Core ML ; un test M1 a mesuré environ 4,5 % de mieux que Metal seul
+- xcode-select --install (outils Xcode)\nbrew install cmake ffmpeg (compilation et conversion audio)
+- Cloner et compiler whisper.cpp (Metal par défaut)
+- git clone https://github.com/ggml-org/whisper.cpp\ncd whisper.cpp\ncmake -B build\ncmake --build build -j --config Release\n./build/bin/whisper-cli -h
+- bash ./models/download-ggml-model.sh small (466 Mio, temps réel)\nbash ./models/download-ggml-model.sh large-v3 (2,9 Gio, meilleure précision)\nbash ./models/download-ggml-model.sh large-v3-turbo (1,5 Gio, plus rapide)
+- ./build/bin/whisper-cli -m models/ggml-large-v3.bin -f /path/to/audio.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -oj (JSON)\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -l fr (préciser la langue)
+- Convertir d\'abord l\'audio non WAV (whisper-cli lit le WAV 16 bits)
+- ffmpeg -i input.mp3 -ar 16000 -ac 1 -c:a pcm_s16le output.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f output.wav
+- time ./build/bin/whisper-cli -m models/ggml-small.bin -f audio.wav\nMultiple temps réel = durée de l\'audio ÷ secondes écoulées\n./build/bin/whisper-bench -m models/ggml-small.bin (encodeur seul)
+- Pour la transcription en direct depuis un micro — assistants vocaux, transcription de réunions, outils d\'accessibilité.
+- Option 1 : exemple stream de whisper.cpp (compiler avec -DWHISPER_SDL2=ON ; nécessite SDL2, par exemple brew install sdl2)
+- ./build/bin/whisper-stream -m models/ggml-small.bin -t 8 --step 500 --length 5000
+- # --step 500 : traiter toutes les 500 ms
+- Option 2 : Python avec faster-whisper (voir le bloc de code ci-dessous). Sur Mac, cela s\'exécute sur le CPU : le README de CTranslate2 (lu le 23 décembre 2026) ne donne la prise en charge du GPU Apple que comme expérimentale (device="mps"), et device="auto" choisit toujours le CPU.
+- Une latence sur M5 Pro d\'environ 200 ms (small), 400–600 ms (large-v3-turbo) et 0,8–1,2 s (large-v3) derrière le temps réel est une estimation indicative, pas une mesure de PromptQuorum ; la longueur des segments (--step, --length) s\'y ajoute.
+- Estimation indicative sur un M5 Pro, non mesurée par PromptQuorum : reconnaissance vocale environ 300 ms, modèle de langage environ 700 ms, synthèse vocale environ 200 ms, soit environ 1,2 seconde de bout en bout. Le code exécute Whisper via faster-whisper sur le CPU ; whisper.cpp avec Metal est l\'
+- Les multiples sont des estimations indicatives cohérentes avec le tableau ci-dessus, pas des mesures. Pour un assistant vocal en temps réel, small ou large-v3-turbo offrent la latence la plus faible. Pour la transcription de réunions ou de podcasts, large-v3 offre la meilleure précision, au prix d\'
+- Autres moteurs Whisper sur Mac : MLX Whisper, WhisperKit, faster-whisper
+- whisper.cpp n\'est qu\'une des façons d\'exécuter Whisper sur un Mac. Le tableau liste les principales alternatives avec leur date de dernière version, lue le 23 décembre 2026 dans le dépôt de chaque projet. mlx-whisper n\'a pas de version depuis le 29 août 2025 et la dernière modification de son do
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+- GPU (Metal), Core ML en option
+- Référence du tableau ci-dessus
+- [mlx-whisper](https://github.com/ml-explore/mlx-examples/tree/main/whisper)
+- 2,03× vs whisper.cpp, un test
+- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift)
+- M4 : 2,22 s, un clip court
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
+- M4 : 6,96 s, un clip court
+- [parakeet-mlx](https://github.com/senstella/parakeet-mlx) (pas Whisper)
+- Aucune version ; push 15 déc. 2026
+- M4 : 0,50 s, un clip court
+- Le chiffre de 2,03× vient d\'un billet de blog daté du 9 janvier 2026 (notes.billmill.org) : large-v3-turbo, 13,135 s contre 26,704 s sur 10 exécutions avec hyperfine, matériel non indiqué. Les temps sur un seul clip viennent du README de anvanvan/mac-whisper-speedtest pour un MacBook Pro M4 de 24 G
+- V2 0,016 $/min, V1 0,024 $/min
+- Universal-2 0,15 $/h, STT-3.7 0,21 $/h
+- L\'audio reste sur le Mac
+- Compiler et télécharger un modèle
+- Coût mensuel pour 8 heures d\'audio par jour (240 heures) : Google 230 $ (V2) à 346 $ (V1 sans journalisation des données), OpenAI whisper-1 86 $ (gpt-4o-mini-transcribe 0,003 $ par minute : 43 $), AssemblyAI 36 à 50 $, local 0 $ de tarif à la minute plus l\'électricité. Ce sont les prix catalogue d
+- Whisper local sur un M5 Pro face aux prix catalogue de la reconnaissance vocale cloud (lus le 23 décembre 2026) : pas de tarif à la minute contre 0,15–1,44 $ par heure, l\'audio reste sur le Mac.
+- Cela dépend de la durée de l\'audio et du réseau. Un lancement local n\'exige aucun envoi, et la valeur indicative de large-v3 sur un M5 Pro est de 10–12× le temps réel (voir le tableau). Les API cloud ajoutent des délais d\'envoi et de file d\'attente ; aucune latence de fournisseur n\'a été lue po
+- Whisper ne nomme pas les locuteurs ; il renvoie du texte horodaté. whisper.cpp propose une option expérimentale tinydiarize (modèle small.en-tdrz avec l\'option -tdrz) qui marque les changements de locuteur en anglais par [SPEAKER_TURN]. Identifier qui parle demande un outil de diarisation distinct.
+- Quelles langues sont prises en charge ?
+- D\'après le README d\'OpenAI (lu le 23 décembre 2026), Whisper prend en charge 99 langues avec détection automatique, et les performances varient beaucoup selon la langue. OpenAI évalue le coréen, le japonais, le mandarin et le cantonais par le taux d\'erreur de caractères. La discussion OpenAI n° 2
+- Pour le temps réel, large-v3-turbo ou distil-large-v3 sont les choix habituels. Large-v3-turbo a 4 couches de décodeur au lieu de 32 et environ 8× la vitesse relative de large-v3 dans le tableau A100 d\'OpenAI ; distil-large-v3 est 6,3× plus rapide que large-v3 selon sa fiche de modèle, avec un WER 
+- Whisper gère-t-il les accents ou les locuteurs non natifs ?
+- Oui, mais la précision varie. La fiche de modèle d\'OpenAI (lue le 23 décembre 2026) signale des performances inégales selon les accents et les dialectes. Testez le modèle sur des enregistrements des locuteurs réels plutôt que de vous fier à un chiffre général.
+- Whisper convient-il aux podcasts et à la musique ?
+- Les podcasts parlés sont l\'usage typique. La musique avec paroles donne en général de mauvais résultats, car Whisper est entraîné pour la parole ; testez d\'abord un extrait ou utilisez un modèle spécialisé.
+- Quelle est la précision de Whisper sur la terminologie technique ?
+- Les termes très spécialisés peuvent être mal transcrits. Utilisez une invite de vocabulaire si votre outil en propose une (voir whisper-cli -h) et relisez les noms et le jargon dans le résultat.
+- Puis-je exécuter plusieurs instances de Whisper sur un Mac ?
+- La mémoire est la première limite. Le README de whisper.cpp indique environ 3,9 Go pour le modèle large (lu le 23 décembre 2026) ; un Mac avec 36 Go de mémoire unifiée a donc de la place pour plusieurs instances à côté du système et d\'autres applications, mais les exécutions parallèles se partagent
+- Un MacBook Pro M1 peut-il faire tourner Whisper ?
+- Oui. whisper.cpp fonctionne sur les puces de la famille M1 via Metal, et le tableau indique à titre indicatif 3–4× le temps réel pour large-v3 sur un M1 Pro (2–3× sur un M1). Un test indépendant sur un Mac mini M1 de 16 Go a mesuré 1,50× pour large-v3 avec whisper.cpp v1.5.1 (zenn.dev, auteur muo, l
+- whisper.cpp ou MLX Whisper : lequel est le plus rapide sur Mac ?
+- Cela dépend du matériel, du modèle et de la version. Un test tiers (billet du 9 janvier 2026, matériel non indiqué) a mesuré MLX Whisper 2,03× plus rapide que whisper.cpp avec large-v3-turbo (13,135 s contre 26,704 s). Un test sur un seul clip sur un MacBook Pro M4 de 24 Go a mesuré 1,02 s pour mlx-
+- faster-whisper utilise-t-il le GPU du Mac ?
+- Pas par défaut. Le README de CTranslate2 (lu le 23 décembre 2026) indique la prise en charge du CPU ARM64, y compris Apple Accelerate, et celle du GPU Apple seulement comme expérimentale via device="mps" ; device="auto" choisit toujours le CPU. Pour utiliser le GPU sur Mac, whisper.cpp (Metal) et ML
+- Apple Silicon Whisper 速度 2026
+- Apple Silicon上のWhisper音声認識：M1からM5 MaxまでのMetalとCore MLの速度の目安、ほかのバックエンド、セットアップガイド、モデル選択、リアルタイム文字起こし。
+- MacでのWhisper：M1〜M5のMetal速度の目安、M1 MacBookでの動作、whisper.cppの設定、Core ML、MLX Whisper、リアルタイム文字起こしを解説します。
+- Apple SiliconのWhisper：M1〜M5のMetal速度の目安、whisper.cpp設定、Core MLとMLX Whisperの比較、リアルタイムSTTガイド。
+- **Whisper large-v3は、whisper.cppのMetalバックエンドでM5 Pro上おおよそ10〜12×リアルタイムで動作する目安で、large-v3-turboはさらに高速です。数値はコミュニティの推定値であり、PromptQuorumの実測ではありません。文字起こしはオフラインで、分単位の料金はかかりません。**
+- 目安の推定値（PromptQuorumの実測ではありません）：tinyは48〜60×リアルタイム、smallは22〜34×、large-v3は5〜14×（M1〜M5 Pro）、large-v3-turboはM5ベースで約14〜18×です。
+- Large-v3-turbo：M5ベースで約14〜18×リアルタイム（速度と品質のバランス）
+- whisper.cppではMetal GPUが標準
+- Apple Siliconでは、whisper.cppがMetal経由でGPU上でWhisperを実行します。このページの目安はlarge-v3で初代M1が約2〜3×リアルタイム、M5 ProとM5 Maxが10〜14×ですが、独立した計測（2026年12月23日に読み取った）はそれより低い値です。
+- WhisperはOpenAIのオープンな音声認識モデル（MITライセンス）です。Macではwhisper.cppがデバイス上で実行します。whisper.cppのREADME（2026年12月23日に読み取った）によると、Apple Silicon上の推論はMetal経由で完全にGPU上で動作します。音声のアップロードはなく、分単位の料金もありません。速度表はコミュニティの計測から集めた目安であり、PromptQuorumの実験室での計測ではありません。
+- large-v3（目安）：M1で2〜3×リアルタイム、M5 Proで10〜12×、M5 Maxで12〜14×。独立した計測（2026年12月23日に読み取った）では、M1 Mac miniで1.5×（whisper.cpp）、M4で3.4×（MLX Whisper、8ビット）でした。
+- large-v3-turboはデコーダー層が32から4に減り、OpenAIのREADME（2026年12月23日に読み取った）ではA100上でlarge-v3の約8倍の相対速度です。distil-large-v3はモデルカードによるとlarge-v3より6.3倍高速です。
+- MetalはApple Siliconのwhisper.cppで標準で使われ、ビルドフラグは不要です。Core MLは任意で、READMEではCPUのみの実行より3倍以上高速とされますが、モデル変換と遅い初回実行が必要です。
+- ローカルのWhisperには分単位の料金がなく、従量課金のクラウドAPI（OpenAI whisper-1は1分あたり0.006ドル、2026年12月23日に読み取った）と異なり、音声は端末内にとどまります。
+- MLX Whisper、WhisperKit、faster-whisperはwhisper.cppの代替です。第三者のテストでは、large-v3-turboでMLX Whisperがwhisper.cppより2.03倍高速でした（ハードウェアは非公開）。
+- AppleはM6搭載のMac miniとM5 Ultra搭載のMac Studioを2026年9月22日から販売中としています（512GBメモリのオプションのみ10月下旬）。どちらのチップも、方法が明記されたベンチマークは見つかりませんでした。
+- ×N リアルタイム = N秒の音声を1秒で文字起こし。数値はコミュニティの計測から集めた計画用の目安であり、PromptQuorumの実測ではありません。whisper.cppの公開ベンチマークスレッド（issue #89、2022年10月25日開始）にはM1ファミリーの結果しかなく、最新は2026年1月17日付（2026年12月23日に読み取った）です。そのためM2〜M5の行は推定値です。独立した計測（2026年12月23日に読み取った）は、より低いか別のバックエンドです。M1 Mac mini 16GBでwhisper.cpp v1.5.1を使った日本語のzenn.dev記事（著者muo）
+- このページで集めたApple Siliconチップ別のWhisper large-v3のリアルタイム速度の目安：whisper.cppのMetalでM1は約2〜3×、M5 Proは10〜12×、M5 Maxは12〜14×。PromptQuorumはこれらの数値を計測していません。
+- ディスク容量はHugging Faceに掲載されたggmlファイルのサイズ（ggerganov/whisper.cpp、distil-large-v3はdistil-whisperのリポジトリ）で、2026年12月23日に読み取りました。メモリはwhisper.cppのREADMEのモデル別の値です（READMEにはlarge系の記載のみで、large-v3-turboとdistil-large-v3はありません）。相対速度はOpenAIのREADMEにあるA100上のPyTorch参照実装の値で、distil-large-v3はdistil-whisperのモデルカードの値です。Macでは速
+- Apple SiliconでのWhisperには、トレードオフの異なる3つの高速化の道があります。
+- Metal（whisper.cpp経由）— 標準：whisper.cppのREADME（2026年12月23日に読み取った）によると、Apple Silicon上の推論はMetal経由で完全にGPU上で動作します。ビルドフラグも変換も不要で、すべてのMシリーズで動きます。向いている人：大半のユーザーと最も簡単なセットアップ。
+- Core ML（任意のエンコーダー）— 上級者向け：READMEでは、Core MLエンコーダーはApple Neural Engineで動作し、CPUのみの実行より3倍以上高速で、初回はANEがモデルをコンパイルするため遅いとされています。生成したCore MLモデル（./models/generate-coreml-model.sh）と-DWHISPER_COREML=1でのビルドが必要です。M1 Mac mini 16GBでのwhisper.cpp v1.5.1の計測では、large-v3のエンコーダーが1回あたり2,855 msから1,944 msに短縮し、ファイル全体では1,489秒
+- Apple Neural Engine（ANE）— Core ML経由で利用します。READMEはANEForgeも紹介しており、tinyからmediumでCore MLエンコーダーの約2倍高速としています。向いている人：エンコーダーのオフロードを試したい人。READMEにバッテリーの数値はありません。
+- 選び方：最初のセットアップ → Metal（whisper.cpp）。最新のMacで最速のlarge-v3 → 自分の音声でMetal、Core ML＋Metal、MLX Whisperを計測（セットアップの手順6）。ライブマイク → Metalでwhisper-stream。
+- Metal（whisper.cpp）：Apple Siliconで標準、変換不要
+- Core ML：Neural Engine上の任意のエンコーダー、READMEではCPUのみより3倍以上高速、変換が必要
+- Neural Engine：Core ML経由。M1での1回の計測ではMetalのみより約4.5%向上
+- xcode-select --install（Xcodeツール）\nbrew install cmake ffmpeg（ビルドと音声変換）
+- whisper.cppをクローンしてビルドする（Metalは標準）
+- git clone https://github.com/ggml-org/whisper.cpp\ncd whisper.cpp\ncmake -B build\ncmake --build build -j --config Release\n./build/bin/whisper-cli -h
+- bash ./models/download-ggml-model.sh small（466 MiB、リアルタイム）\nbash ./models/download-ggml-model.sh large-v3（2.9 GiB、最高精度）\nbash ./models/download-ggml-model.sh large-v3-turbo（1.5 GiB、高速）
+- ./build/bin/whisper-cli -m models/ggml-large-v3.bin -f /path/to/audio.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -oj（JSON）\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -l ja（言語指定）
+- WAV以外の音声は先に変換する（whisper-cliは16ビットWAVを読み込みます）
+- ffmpeg -i input.mp3 -ar 16000 -ac 1 -c:a pcm_s16le output.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f output.wav
+- time ./build/bin/whisper-cli -m models/ggml-small.bin -f audio.wav\nリアルタイム倍率 = 音声の長さ ÷ 経過秒数\n./build/bin/whisper-bench -m models/ggml-small.bin（エンコーダーのみ）
+- マイクからのライブ文字起こし向けです。音声アシスタント、会議の文字起こし、アクセシビリティツールに使えます。
+- 方法1：whisper.cppのstreamサンプル（-DWHISPER_SDL2=ONでビルド、SDL2が必要。例：brew install sdl2）
+- ./build/bin/whisper-stream -m models/ggml-small.bin -t 8 --step 500 --length 5000
+- # --length 5000：直近5秒分の文脈を保持
+- 方法2：faster-whisperを使うPython（下のコードブロックを参照）。Macでは CPUで動作します。CTranslate2のREADME（2026年12月23日に読み取った）では、AppleのGPU対応は実験的（device="mps"）とされ、device="auto"は常にCPUを選びます。
+- M5 Pro上の遅延が、small約200ms、large-v3-turbo約400〜600ms、large-v3約0.8〜1.2秒というのは目安の推定値であり、PromptQuorumの実測ではありません。チャンク長（--step、--length）が加わります。
+- M5 Pro上の目安の推定値（PromptQuorumの実測ではありません）：音声認識約300ms、言語モデル約700ms、音声合成約200ms、全体で約1.2秒です。コードはfaster-whisperでWhisperをCPU上で実行します。whisper.cppとMetalは代替手段です。
+- 倍率は上の表に沿った目安の推定値であり、実測ではありません。リアルタイムの音声アシスタントには、遅延の小さいsmallまたはlarge-v3-turboが向いています。会議やポッドキャストの文字起こしには、1〜2秒の遅れを許容できるならlarge-v3が最高精度です。
+- MacのほかのWhisperバックエンド：MLX Whisper、WhisperKit、faster-whisper
+- whisper.cppはMacでWhisperを動かす方法の一つにすぎません。表には主な代替と最新リリース日を載せています（各プロジェクトのリポジトリで2026年12月23日に読み取った）。mlx-whisperは2025年8月29日以降リリースがなく、ml-explore/mlx-examples内のフォルダの最終変更は2025年12月15日で、今回の読み取りから12か月以上前です。使う前に保守されているか確認してください。最後の列の速度結果は第三者によるもので、出典を示しており、PromptQuorumの実測ではありません。
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+- [mlx-whisper](https://github.com/ml-explore/mlx-examples/tree/main/whisper)
+- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift)
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
+- [parakeet-mlx](https://github.com/senstella/parakeet-mlx)（Whisperではない）
+- 2.03×という数値は2026年1月9日付のブログ記事（notes.billmill.org）によるものです。large-v3-turboで、hyperfineによる10回の計測で13.135秒対26.704秒、ハードウェアは非公開です。1クリップの時間は、MacBook Pro M4 24GBに関するanvanvan/mac-whisper-speedtestのREADME（2026年12月23日に読み取った）によるものです。短い1クリップで、行ごとにモデルが異なるため、このテストでの順序を示すだけで、一般的な順位ではありません。Parakeet TDT 0.6B v3（NVIDIA、CC 
+- V2 0.016ドル/分、V1 0.024ドル/分
+- Universal-2 0.15ドル/時、STT-3.7 0.21ドル/時
+- 音声1日8時間（月240時間）の月額：Google 230ドル（V2）〜346ドル（V1、データログなし）、OpenAI whisper-1 86ドル（gpt-4o-mini-transcribeは1分0.003ドルで43ドル）、AssemblyAI 36〜50ドル、ローカルは分単位の料金なしで電気代のみ。ベンダーの定価で、米ドル建てです（2026年12月23日に読み取った：[developers.openai.com/api/docs/pricing](https://developers.openai.com/api/docs/pricing)、[cloud.google.com/spee
+- M5 Pro上のローカルWhisperとクラウド音声認識の定価の比較（2026年12月23日に読み取った）：分単位の料金なしに対して1時間0.15〜1.44ドル、音声はMac内にとどまります。
+- 音声の長さとネットワークによります。ローカル実行にはアップロードが不要で、M5 Proでのlarge-v3の目安は10〜12×リアルタイムです（表を参照）。クラウドAPIにはアップロードと待ち時間が加わります。このページではベンダーの遅延の数値を読み取っていないため、PromptQuorumは遅延の比較をしません。ローカルには分単位の料金がありません。
+- Whisperは話者名を付けません。タイムスタンプ付きのテキストを返します。whisper.cppには実験的なtinydiarizeオプション（small.en-tdrzモデルと-tdrzフラグ）があり、英語で話者の交代を[SPEAKER_TURN]として示します。誰が話したかを特定するには、別の話者分離ツールが必要です。
+- OpenAIのREADME（2026年12月23日に読み取った）によると、Whisperは99言語を自動検出で扱い、言語によって性能は大きく異なります。OpenAIは韓国語、日本語、北京語、広東語を単語誤り率ではなく文字誤り率（CER）で評価しています。OpenAIのディスカッション#2363では、large-v3-turboはlarge-v2と同程度の性能で、タイ語や広東語など一部の言語で劣化が大きく、翻訳用には学習されていないとされています。日本語の実測はDevelopersIOの記事（2026年5月6日）で確認できます。
+- 速度と品質のバランスが最も良いWhisperモデルは？
+- リアルタイム用途ではlarge-v3-turboかdistil-large-v3が一般的な選択です。large-v3-turboはデコーダー層が32から4に減り、OpenAIのA100の表ではlarge-v3の約8倍の相対速度です。distil-large-v3はモデルカードによるとlarge-v3より6.3倍高速で、短い音声のWERは9.7%（large-v3は8.4%）です。
+- アクセントのある英語や非ネイティブの話者に対応できますか？
+- はい、ただし精度は変わります。OpenAIのモデルカード（2026年12月23日に読み取った）には、アクセントや方言によって性能が異なると記載されています。一般的な数値に頼らず、実際の話者の録音でモデルを試してください。
+- 話し言葉のポッドキャストが典型的な用途です。歌詞のある音楽は、Whisperが音声向けに学習されているため、結果が悪くなりがちです。まず一部を試すか、専用のモデルを使ってください。
+- 専門性の高い用語は誤って文字起こしされることがあります。ツールが語彙プロンプトに対応していれば使い（whisper-cli -hを確認）、固有名詞や専門用語は出力を見直してください。
+- 1台のMacで複数のWhisperインスタンスを動かせますか？
+- 最初の制約はメモリです。whisper.cppのREADME（2026年12月23日に読み取った）ではlargeモデルで約3.9 GBとされており、統合メモリ36GBのMacならOSや他のアプリと並べて複数のインスタンスの余地がありますが、並列実行は同じGPUを共有するため、それぞれ遅くなります。PromptQuorumは同時実行を計測していません。
+- M1 MacBook ProでWhisperは動きますか？
+- はい。whisper.cppはMetal経由でM1ファミリーのチップで動作し、表の目安ではlarge-v3でM1 Proが3〜4×リアルタイム（M1は2〜3×）です。M1 Mac mini 16GBでの独立した計測では、whisper.cpp v1.5.1のlarge-v3で1.50×でした（zenn.dev、著者muo、2026年12月23日に読み取った）。小さいモデルは数倍高速です。READMEによると、largeモデルには約3.9 GBのメモリが必要です。
+- MacではwhisperとMLX Whisperのどちらが速いですか？
+- ハードウェア、モデル、ビルドによります。第三者のテスト（2026年1月9日付のブログ記事、ハードウェア非公開）では、large-v3-turboでMLX Whisperがwhisper.cppより2.03倍高速でした（13.135秒対26.704秒）。MacBook Pro M4 24GBでの1クリップのテストでは、mlx-whisperが1.02秒、Core ML付きwhisper.cpp（large-v3-turbo-q5_0）が1.23秒でした。自分の音声で計測してください（セットアップの手順6）。
+- faster-whisperはMacのGPUを使いますか？
+- 標準では使いません。CTranslate2のREADME（2026年12月23日に読み取った）には、Apple Accelerateを含むARM64のCPU対応があり、AppleのGPU対応はdevice="mps"による実験的なものとされています。device="auto"は常にCPUを選びます。MacでGPUを使うなら、whisper.cpp（Metal）とMLX Whisperが一般的です。
+- Apple Silicon Whisper 速度 2026
+- Apple Silicon上的Whisper语音识别：M1到M5 Max的Metal和Core ML速度参考、其他后端、安装指南、模型选择、实时转录。
+- Mac上的Whisper：M1至M5的Metal速度参考、M1 MacBook能否运行、whisper.cpp安装、Core ML、MLX Whisper与实时转录指南。
+- Apple Silicon上的Whisper：M1–M5的Metal速度参考、whisper.cpp安装、Core ML与MLX Whisper对比、实时STT指南。
+- **Whisper large-v3通过whisper.cpp的Metal后端在M5 Pro上约为10–12倍实时（参考值），large-v3-turbo更快。这些数字是社区估算，并非PromptQuorum的实测。转录完全离线，没有按分钟计费。**
+- 参考估算，并非PromptQuorum实测：tiny为48–60倍实时，small为22–34倍，large-v3为5–14倍（M1到M5 Pro），large-v3-turbo在M5基础款上约为14–18倍。
+- Large-v3-turbo：M5基础款上约14–18倍实时（速度与质量平衡）
+- 在Apple Silicon上，whisper.cpp通过Metal在GPU上运行Whisper；本页给出的large-v3参考速度是初代M1约2–3倍实时，M5 Pro和M5 Max为10–14倍，而独立测量（2026年12月23日读取）的数值更低。
+- Whisper是OpenAI的开源语音识别模型（MIT许可证）。在Mac上由whisper.cpp在本机运行：据whisper.cpp README（2026年12月23日读取），Apple Silicon上的推理完全通过Metal在GPU上运行。音频不会上传，也没有按分钟计费。速度表是根据社区测量汇总的参考估算，并非PromptQuorum的实验室测试。
+- large-v3（参考值）：M1约2–3倍实时，M5 Pro 10–12倍，M5 Max 12–14倍。独立测量（2026年12月23日读取）显示M1 Mac mini为1.5倍（whisper.cpp），M4为3.4倍（MLX Whisper，8位）。
+- large-v3-turbo的解码器层数由32减为4，据OpenAI README（2026年12月23日读取），在A100上的相对速度约为large-v3的8倍；据模型卡，distil-large-v3比large-v3快6.3倍。
+- 在Apple Silicon上，whisper.cpp默认使用Metal，无需编译选项。Core ML为可选项：README称比仅用CPU快3倍以上，但需要转换模型，首次运行较慢。
+- 本地Whisper没有按分钟计费，不同于按量计费的云端API（OpenAI whisper-1：每分钟0.006美元，2026年12月23日读取），音频也留在本机。
+- MLX Whisper、WhisperKit和faster-whisper是whisper.cpp的替代方案；一项第三方测试中，用large-v3-turbo时MLX Whisper比whisper.cpp快2.03倍（硬件未说明）。
+- Apple表示搭载M6的Mac mini和搭载M5 Ultra的Mac Studio自2026年9月22日起上市（仅512GB内存选项在10月下旬）；这两款芯片都没有找到注明方法的基准测试。
+- ×N实时 = 1秒转录N秒音频。这些数字是根据社区测量汇总的规划参考值，并非PromptQuorum的实测。whisper.cpp公开的基准讨论帖（issue #89，2022年10月25日创建）只有M1系列的结果，最新一条日期为2026年1月17日（2026年12月23日读取），因此M2至M5各行为估算值。独立测量（2026年12月23日读取）更低或使用其他后端：在16GB的M1 Mac mini上用whisper.cpp v1.5.1，large-v3在Metal下为1.50倍，Core ML加Metal为1.57倍（zenn.dev，作者muo）；DevelopersIO在32GB的M4
+- 本页汇总的各Apple Silicon芯片Whisper large-v3实时速度参考值：whisper.cpp的Metal下M1约2–3倍，M5 Pro 10–12倍，M5 Max 12–14倍。这些数字并非PromptQuorum实测。
+- 磁盘大小为Hugging Face上列出的ggml文件大小（ggerganov/whisper.cpp；distil-large-v3来自distil-whisper仓库），2026年12月23日读取。内存为whisper.cpp README中各模型的数值（README只列出large系列，没有large-v3-turbo和distil-large-v3）。相对速度是OpenAI README中在A100上用PyTorch参考代码得到的数值，distil-large-v3则取自distil-whisper模型卡；在Mac上速度会不同。distil-whisper模型卡给出的短音频WER为：d
+- Apple Silicon上的Whisper有三条加速路径，各有取舍。
+- Metal（通过whisper.cpp）— 默认：据whisper.cpp README（2026年12月23日读取），Apple Silicon上的推理完全通过Metal在GPU上运行。无需编译选项或转换，所有M系列芯片都可用。适合：大多数用户和最简单的安装。
+- Core ML（可选编码器）— 进阶：README称Core ML编码器在Apple Neural Engine上运行，比仅用CPU快3倍以上，首次运行因ANE编译模型而较慢。需要生成Core ML模型（./models/generate-coreml-model.sh），并用-DWHISPER_COREML=1编译。在16GB的M1 Mac mini上用whisper.cpp v1.5.1的测量显示，large-v3编码器每次运行从2,855 ms降到1,944 ms，整个文件从1,489秒（Metal）降到1,422秒（Core ML加Metal），约4.5%（zenn.dev，作者muo
+- Apple Neural Engine（ANE）— 通过Core ML使用。README还链接了ANEForge，称其在tiny到medium上比Core ML编码器快约2倍。适合：想测试编码器卸载的用户；README没有给出电池数据。
+- 选择建议：首次安装 → Metal（whisper.cpp）。在新款Mac上追求最快的large-v3 → 用自己的音频测量Metal、Core ML加Metal和MLX Whisper（安装第6步）。实时麦克风 → 带Metal的whisper-stream。
+- Metal（whisper.cpp）：Apple Silicon上默认，无需转换
+- Core ML：Neural Engine上的可选编码器，README称比仅CPU快3倍以上，需要转换
+- Neural Engine：通过Core ML使用；一次M1测量比单用Metal高约4.5%
+- xcode-select --install（Xcode工具）\nbrew install cmake ffmpeg（编译与音频转换）
+- 克隆并编译whisper.cpp（默认使用Metal）
+- git clone https://github.com/ggml-org/whisper.cpp\ncd whisper.cpp\ncmake -B build\ncmake --build build -j --config Release\n./build/bin/whisper-cli -h
+- bash ./models/download-ggml-model.sh small（466 MiB，实时）\nbash ./models/download-ggml-model.sh large-v3（2.9 GiB，最高精度）\nbash ./models/download-ggml-model.sh large-v3-turbo（1.5 GiB，更快）
+- ./build/bin/whisper-cli -m models/ggml-large-v3.bin -f /path/to/audio.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -oj（JSON）\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -l zh（指定语言）
+- 先转换非WAV音频（whisper-cli读取16位WAV）
+- ffmpeg -i input.mp3 -ar 16000 -ac 1 -c:a pcm_s16le output.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f output.wav
+- time ./build/bin/whisper-cli -m models/ggml-small.bin -f audio.wav\n实时倍数 = 音频时长 ÷ 实际耗时（秒）\n./build/bin/whisper-bench -m models/ggml-small.bin（仅编码器）
+- 用于麦克风实时转录：语音助手、会议转录、无障碍工具。
+- 方案1：whisper.cpp的stream示例（用-DWHISPER_SDL2=ON编译，需要SDL2，例如brew install sdl2）
+- ./build/bin/whisper-stream -m models/ggml-small.bin -t 8 --step 500 --length 5000
+- # --length 5000：保留最近5秒的上下文
+- 方案2：使用faster-whisper的Python（见下方代码块）。在Mac上它运行在CPU上：CTranslate2 README（2026年12月23日读取）把对Apple GPU的支持列为实验性（device="mps"），而device="auto"总是选择CPU。
+- M5 Pro上约200 ms（small）、400–600 ms（large-v3-turbo）和0.8–1.2秒（large-v3）的实时落后时间只是参考估算，并非PromptQuorum的实测；分块长度（--step、--length）还要另外计入。
+- M5 Pro上的参考估算，并非PromptQuorum实测：语音识别约300 ms，语言模型约700 ms，语音合成约200 ms，端到端约1.2秒。代码通过faster-whisper在CPU上运行Whisper；whisper.cpp加Metal是替代方案。
+- 这些倍数是与上表一致的参考估算，并非实测。实时语音助手用small或large-v3-turbo延迟最低；会议或播客转录用large-v3精度最高，代价是一到两秒的延迟。
+- Mac上的其他Whisper后端：MLX Whisper、WhisperKit、faster-whisper
+- whisper.cpp只是在Mac上运行Whisper的方式之一。下表列出主要替代方案及其最新发布日期，均于2026年12月23日从各项目仓库读取。mlx-whisper自2025年8月29日起没有新版本，其在ml-explore/mlx-examples中的目录最后一次更改是2025年12月15日，距本次读取超过12个月，使用前请确认它仍在维护。最后一列的速度结果来自第三方，已注明来源，并非PromptQuorum实测。
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+- [mlx-whisper](https://github.com/ml-explore/mlx-examples/tree/main/whisper)
+- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift)
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
+- [parakeet-mlx](https://github.com/senstella/parakeet-mlx)（非Whisper）
+- 2.03倍来自2026年1月9日的一篇博客文章（notes.billmill.org）：large-v3-turbo，hyperfine运行10次，13.135秒对26.704秒，硬件未说明。单段音频的耗时来自anvanvan/mac-whisper-speedtest的README，针对24GB的MacBook Pro M4（2026年12月23日读取）：只有一段短音频，且各行模型不同，因此只反映该测试中的先后顺序，并非通用排名。Parakeet TDT 0.6B v3（NVIDIA，CC BY 4.0）支持25种欧洲语言，Whisper支持99种。
+- V2 $0.016/分钟，V1 $0.024/分钟
+- Universal-2 $0.15/小时，STT-3.7 $0.21/小时
+- 每天8小时音频（每月240小时）的月费用：Google $230（V2）至$346（V1，不记录数据），OpenAI whisper-1 $86（gpt-4o-mini-transcribe每分钟$0.003：$43），AssemblyAI $36至$50，本地没有按分钟计费，仅有电费。以上为供应商标价，2026年12月23日读取自[developers.openai.com/api/docs/pricing](https://developers.openai.com/api/docs/pricing)、[cloud.google.com/speech-to-text/pricing](ht
+- M5 Pro上的本地Whisper与云端语音识别标价对比（2026年12月23日读取）：无按分钟计费，对比每小时$0.15–$1.44，音频留在Mac上。
+- 取决于音频长度和网络。本地运行无需上传，M5 Pro上large-v3的参考速度为10–12倍实时（见表格）。云端API会增加上传和排队时间；本页没有读取到供应商的延迟数据，因此PromptQuorum不做延迟比较。本地没有按分钟计费。
+- Whisper不会标注说话人，只返回带时间戳的文本。whisper.cpp有实验性的tinydiarize选项（small.en-tdrz模型加-tdrz参数），可在英语中用[SPEAKER_TURN]标记说话人切换。要识别是谁在说话，需要单独的说话人分离工具。
+- 据OpenAI README（2026年12月23日读取），Whisper支持99种语言并可自动检测，各语言的表现差异很大。OpenAI对韩语、日语、普通话和粤语使用字符错误率。OpenAI的讨论#2363称，large-v3-turbo与large-v2表现相近，但在泰语和粤语等部分语言上退化更明显，且未针对翻译训练。
+- 用于实时时，常见选择是large-v3-turbo或distil-large-v3。large-v3-turbo的解码器层数由32减为4，在OpenAI的A100表中相对速度约为large-v3的8倍；据模型卡，distil-large-v3比large-v3快6.3倍，短音频WER为9.7%，large-v3为8.4%。
+- 可以，但精度会有变化。OpenAI的模型卡（2026年12月23日读取）指出不同口音和方言的表现不均。请用实际说话人的录音测试，而不要依赖笼统的数字。
+- 口语播客是典型用途。带歌词的音乐通常效果较差，因为Whisper是针对语音训练的；请先试一小段，或使用专门模型。
+- 高度专业的术语可能被转录错误。如果工具支持词汇提示就使用（查看whisper-cli -h），并检查输出中的名称和行话。
+- 首先受限于内存。whisper.cpp README（2026年12月23日读取）给出large模型约3.9 GB，因此36GB统一内存的Mac在系统和其他应用之外可以容纳多个实例，但并行运行共享同一GPU，每个都会变慢。PromptQuorum没有测量并发运行。
+- M1 MacBook Pro能运行Whisper吗？
+- 可以。whisper.cpp通过Metal在M1系列芯片上运行，表中的参考值是M1 Pro上large-v3约3–4倍实时（M1为2–3倍）。在16GB的M1 Mac mini上的独立测量显示，whisper.cpp v1.5.1下large-v3为1.50倍（zenn.dev，作者muo，2026年12月23日读取）；较小的模型要快数倍。据README，large模型约需3.9 GB内存。
+- 在Mac上whisper.cpp和MLX Whisper哪个更快？
+- 取决于硬件、模型和构建。一项第三方测试（2026年1月9日的博客文章，硬件未说明）显示，用large-v3-turbo时MLX Whisper比whisper.cpp快2.03倍（13.135秒对26.704秒）。在24GB的MacBook Pro M4上的单段音频测试中，mlx-whisper为1.02秒，带Core ML的whisper.cpp（large-v3-turbo-q5_0）为1.23秒。请用自己的音频测量（安装第6步）。
+- faster-whisper会使用Mac的GPU吗？
+- 默认不会。CTranslate2 README（2026年12月23日读取）列出了包括Apple Accelerate在内的ARM64 CPU支持，对Apple GPU的支持仅通过device="mps"，且为实验性；device="auto"总是选择CPU。在Mac上要用GPU，常见选择是whisper.cpp（Metal）和MLX Whisper。
+- Apple Silicon Whisper 속도 2026
+- Apple Silicon에서의 Whisper 음성 인식: M1부터 M5 Max까지의 Metal 및 Core ML 속도 참고치, 다른 백엔드, 설정 가이드, 모델 선택, 실시간 전사.
+- Mac의 Whisper: M1–M5 Metal 속도 참고치, M1 맥북에서 실행되는지, whisper.cpp 설정, Core ML, MLX Whisper, 실시간 전사 가이드입니다.
+- Apple Silicon의 Whisper: M1–M5 Metal 속도 참고치, whisper.cpp 설정, Core ML과 MLX Whisper 비교, 실시간 STT 가이드.
+- **Whisper large-v3는 whisper.cpp의 Metal 백엔드로 M5 Pro에서 약 10–12× 실시간(참고치)으로 실행되며, large-v3-turbo는 더 빠릅니다. 이 수치는 커뮤니티 추정치이며 PromptQuorum의 측정이 아닙니다. 전사는 오프라인이고 분당 요금이 없습니다.**
+- 참고 추정치이며 PromptQuorum의 측정이 아닙니다: tiny 48–60× 실시간, small 22–34×, large-v3 5–14×(M1~M5 Pro), large-v3-turbo는 M5 기본형에서 약 14–18×입니다.
+- Tiny: 48–60× 실시간(빠름, 낮은 정확도)
+- Large-v3-turbo: M5 기본형에서 약 14–18× 실시간(속도와 품질의 균형)
+- Large-v3: 5–14× 실시간(최고 정확도)
+- whisper.cpp에서는 Metal GPU가 기본값
+- Apple Silicon에서 whisper.cpp는 Metal을 통해 GPU에서 Whisper를 실행하며, 이 글의 large-v3 참고치는 초기 M1에서 약 2–3× 실시간, M5 Pro와 M5 Max에서 10–14×이고 독립 측정(2026년 12월 23일에 읽은 자료)은 더 낮게 나옵니다.
+- Whisper는 OpenAI의 오픈 음성 인식 모델(MIT 라이선스)입니다. Mac에서는 whisper.cpp가 기기에서 직접 실행합니다. whisper.cpp README(2026년 12월 23일에 읽은 자료)에 따르면 Apple Silicon에서의 추론은 Metal을 통해 전적으로 GPU에서 실행됩니다. 오디오를 업로드하지 않으며 분당 요금도 없습니다. 속도 표는 커뮤니티 측정을 모은 참고 추정치이며 PromptQuorum의 실험실 측정이 아닙니다.
+- large-v3(참고치): M1에서 2–3× 실시간, M5 Pro에서 10–12×, M5 Max에서 12–14×. 독립 측정(2026년 12월 23일에 읽은 자료)은 M1 Mac mini에서 1.5×(whisper.cpp), M4에서 3.4×(MLX Whisper, 8비트)입니다.
+- large-v3-turbo는 디코더 층이 32개에서 4개로 줄었으며 OpenAI README(2026년 12월 23일에 읽은 자료)의 A100 기준 상대 속도는 large-v3의 약 8배입니다. distil-large-v3는 모델 카드에 따르면 large-v3보다 6.3배 빠릅니다.
+- Metal은 Apple Silicon의 whisper.cpp에서 기본값이며 빌드 플래그가 필요 없습니다. Core ML은 선택 사항으로, README에 따르면 CPU 전용 실행보다 3배 넘게 빠르지만 모델 변환이 필요하고 첫 실행이 느립니다.
+- 로컬 Whisper에는 분당 요금이 없으며, 종량제 클라우드 API(OpenAI whisper-1: 분당 0.006달러, 2026년 12월 23일에 읽은 자료)와 달리 오디오가 기기에 남습니다.
+- MLX Whisper, WhisperKit, faster-whisper는 whisper.cpp의 대안입니다. 한 제3자 테스트에서는 large-v3-turbo에서 MLX Whisper가 whisper.cpp보다 2.03배 빨랐습니다(하드웨어 미공개).
+- Apple은 M6 Mac mini와 M5 Ultra Mac Studio를 2026년 9월 22일부터 판매 중이라고 밝혔습니다(512GB 메모리 옵션만 10월 하순). 두 칩 모두 방법이 명시된 벤치마크는 찾지 못했습니다.
+- ×N 실시간 = N초 분량의 오디오를 1초에 전사. 수치는 커뮤니티 측정을 모은 계획용 참고 추정치이며 PromptQuorum의 측정이 아닙니다. whisper.cpp 공개 벤치마크 스레드(issue #89, 2022년 10월 25일 개설)에는 M1 계열 결과만 있고 가장 최근 항목은 2026년 1월 17일(2026년 12월 23일에 읽은 자료)이므로 M2~M5 행은 추정치입니다. 독립 측정(2026년 12월 23일에 읽은 자료)은 더 낮거나 다른 백엔드를 사용합니다. 16GB M1 Mac mini에서 whisper.cpp v1.5
+- 이 글에서 모은 Apple Silicon 칩별 Whisper large-v3 실시간 속도 참고치: whisper.cpp의 Metal 기준 M1 약 2–3×, M5 Pro 10–12×, M5 Max 12–14×. PromptQuorum이 측정한 수치가 아닙니다.
+- 디스크 크기는 Hugging Face에 표시된 ggml 파일 크기(ggerganov/whisper.cpp, distil-large-v3는 distil-whisper 저장소)이며 2026년 12월 23일에 읽었습니다. 메모리는 whisper.cpp README의 모델별 수치입니다(README에는 large 계열만 있고 large-v3-turbo와 distil-large-v3는 없습니다). 상대 속도는 OpenAI README의 A100 기준 PyTorch 참조 구현 수치이고, distil-large-v3는 distil-whisper 
+- Apple Silicon의 Whisper에는 장단점이 다른 세 가지 가속 경로가 있습니다.
+- Metal(whisper.cpp 경유) — 기본값: whisper.cpp README(2026년 12월 23일에 읽은 자료)에 따르면 Apple Silicon에서의 추론은 Metal을 통해 전적으로 GPU에서 실행됩니다. 빌드 플래그나 변환이 필요 없고 모든 M 시리즈에서 작동합니다. 적합한 대상: 대부분의 사용자와 가장 간단한 설정.
+- Core ML(선택형 인코더) — 고급: README에 따르면 Core ML 인코더는 Apple Neural Engine에서 실행되며 CPU 전용 실행보다 3배 넘게 빠르고, 첫 실행에서는 ANE가 모델을 컴파일하므로 느립니다. 생성된 Core ML 모델(./models/generate-coreml-model.sh)과 -DWHISPER_COREML=1 빌드가 필요합니다. 16GB M1 Mac mini에서 whisper.cpp v1.5.1로 측정하니 large-v3 인코더가 실행당 2,855 ms에서 1,944 ms로 줄었고, 전체 
+- Apple Neural Engine(ANE) — Core ML을 통해 사용합니다. README는 ANEForge도 링크하며 tiny부터 medium까지 Core ML 인코더보다 약 2배 빠르다고 설명합니다. 적합한 대상: 인코더 오프로드를 시험하려는 사용자. README에는 배터리 수치가 없습니다.
+- 선택 가이드: 첫 설정 → Metal(whisper.cpp). 최신 Mac에서 가장 빠른 large-v3 → 자신의 오디오로 Metal, Core ML+Metal, MLX Whisper를 측정(설정 6단계). 라이브 마이크 → Metal과 whisper-stream.
+- Metal(whisper.cpp): Apple Silicon 기본값, 변환 불필요
+- Core ML: Neural Engine의 선택형 인코더, README 기준 CPU 전용보다 3배 넘게 빠름, 변환 필요
+- Neural Engine: Core ML 경유, M1 측정 한 건에서 Metal 단독보다 약 4.5% 개선
+- xcode-select --install (Xcode 도구)\nbrew install cmake ffmpeg (빌드와 오디오 변환)
+- whisper.cpp 클론 및 빌드 (Metal이 기본값)
+- git clone https://github.com/ggml-org/whisper.cpp\ncd whisper.cpp\ncmake -B build\ncmake --build build -j --config Release\n./build/bin/whisper-cli -h
+- bash ./models/download-ggml-model.sh small (466 MiB, 실시간)\nbash ./models/download-ggml-model.sh large-v3 (2.9 GiB, 최고 정확도)\nbash ./models/download-ggml-model.sh large-v3-turbo (1.5 GiB, 더 빠름)
+- ./build/bin/whisper-cli -m models/ggml-large-v3.bin -f /path/to/audio.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -oj (JSON)\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f audio.wav -l ko (언어 지정)
+- WAV가 아닌 오디오는 먼저 변환 (whisper-cli는 16비트 WAV를 읽음)
+- ffmpeg -i input.mp3 -ar 16000 -ac 1 -c:a pcm_s16le output.wav\n./build/bin/whisper-cli -m models/ggml-large-v3.bin -f output.wav
+- time ./build/bin/whisper-cli -m models/ggml-small.bin -f audio.wav\n실시간 배율 = 오디오 길이 ÷ 경과 시간(초)\n./build/bin/whisper-bench -m models/ggml-small.bin (인코더만)
+- 마이크 라이브 전사용입니다. 음성 어시스턴트, 회의 전사, 접근성 도구에 쓸 수 있습니다.
+- 옵션 1: whisper.cpp stream 예제(-DWHISPER_SDL2=ON으로 빌드, SDL2 필요. 예: brew install sdl2)
+- ./build/bin/whisper-stream -m models/ggml-small.bin -t 8 --step 500 --length 5000
+- # --length 5000: 최근 5초의 문맥 유지
+- 옵션 2: faster-whisper를 쓰는 Python(아래 코드 블록 참조). Mac에서는 CPU에서 실행됩니다. CTranslate2 README(2026년 12월 23일에 읽은 자료)는 Apple GPU 지원을 실험적(device="mps")으로만 표시하며, device="auto"는 항상 CPU를 선택합니다.
+- M5 Pro에서 small 약 200ms, large-v3-turbo 약 400–600ms, large-v3 약 0.8–1.2초의 실시간 지연은 참고 추정치이며 PromptQuorum의 측정이 아닙니다. 청크 길이(--step, --length)가 더해집니다.
+- M5 Pro 참고 추정치이며 PromptQuorum의 측정이 아닙니다: 음성 인식 약 300ms, 언어 모델 약 700ms, 음성 합성 약 200ms, 전체 약 1.2초. 코드는 faster-whisper로 Whisper를 CPU에서 실행하며, whisper.cpp와 Metal이 대안입니다.
+- 배율은 위 표와 같은 참고 추정치이며 측정값이 아닙니다. 실시간 음성 어시스턴트에는 지연이 낮은 small 또는 large-v3-turbo가 적합합니다. 회의나 팟캐스트 전사에는 1~2초의 지연을 감수하면 large-v3의 정확도가 가장 높습니다.
+- Mac의 다른 Whisper 백엔드: MLX Whisper, WhisperKit, faster-whisper
+- whisper.cpp는 Mac에서 Whisper를 실행하는 여러 방법 중 하나입니다. 표에는 주요 대안과 최신 릴리스 날짜를 실었으며, 각 프로젝트 저장소에서 2026년 12월 23일에 읽은 자료입니다. mlx-whisper는 2025년 8월 29일 이후 릴리스가 없고 ml-explore/mlx-examples 안 해당 폴더의 마지막 변경은 2025년 12월 15일로, 이번에 읽은 시점보다 12개월 넘게 전입니다. 사용하기 전에 유지보수 여부를 확인하세요. 마지막 열의 속도 결과는 제3자의 것이며 출처를 밝혔고 PromptQuoru
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+- [mlx-whisper](https://github.com/ml-explore/mlx-examples/tree/main/whisper)
+- whisper.cpp 대비 2.03×, 테스트 1건
+- [WhisperKit](https://github.com/argmaxinc/argmax-oss-swift)
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper)
+- [parakeet-mlx](https://github.com/senstella/parakeet-mlx) (Whisper 아님)
+- 릴리스 없음, push 2026년 12월 15일
+- 2.03× 수치는 2026년 1월 9일자 블로그 글(notes.billmill.org)에서 나왔습니다. large-v3-turbo, hyperfine으로 10회 실행해 13.135초 대 26.704초이며 하드웨어는 밝히지 않았습니다. 클립 1개 기준 시간은 24GB MacBook Pro M4에 대한 anvanvan/mac-whisper-speedtest README(2026년 12월 23일에 읽은 자료)에서 가져왔습니다. 짧은 클립 1개이고 행마다 모델이 달라, 이 테스트에서의 순서만 보여 주며 일반적인 순위가 아닙니다. Parak
+- V2 0.016달러/분, V1 0.024달러/분
+- Universal-2 0.15달러/시간, STT-3.7 0.21달러/시간
+- 하루 8시간 오디오(월 240시간) 기준 월 비용: Google 230달러(V2)~346달러(V1, 데이터 로깅 없음), OpenAI whisper-1 86달러(gpt-4o-mini-transcribe는 분당 0.003달러로 43달러), AssemblyAI 36~50달러, 로컬은 분당 요금 없이 전기 요금만 듭니다. 벤더 정가이며 미국 달러로 청구됩니다(2026년 12월 23일에 읽은 자료: [developers.openai.com/api/docs/pricing](https://developers.openai.com/api/docs
+- M5 Pro의 로컬 Whisper와 클라우드 음성 인식 정가 비교(2026년 12월 23일에 읽은 자료): 분당 요금 없음 대 시간당 0.15–1.44달러, 오디오는 Mac에 남습니다.
+- Whisper는 클라우드 API보다 빠른가요?
+- 오디오 길이와 네트워크에 따라 다릅니다. 로컬 실행은 업로드가 필요 없고, M5 Pro에서 large-v3 참고치는 10–12× 실시간입니다(표 참조). 클라우드 API는 업로드와 대기 시간이 더해집니다. 이 글에서는 벤더의 지연 수치를 읽지 않았으므로 PromptQuorum은 지연을 비교하지 않습니다. 로컬에는 분당 요금이 없습니다.
+- Whisper는 여러 화자를 구분할 수 있나요?
+- Whisper는 화자 이름을 붙이지 않고 타임스탬프가 있는 텍스트를 반환합니다. whisper.cpp에는 실험적인 tinydiarize 옵션(small.en-tdrz 모델과 -tdrz 플래그)이 있어 영어에서 화자 교대를 [SPEAKER_TURN]으로 표시합니다. 누가 말했는지 알려면 별도의 화자 분리 도구가 필요합니다.
+- OpenAI README(2026년 12월 23일에 읽은 자료)에 따르면 Whisper는 99개 언어를 자동 감지로 지원하며 언어에 따라 성능 차이가 큽니다. OpenAI는 한국어, 일본어, 중국어(만다린), 광둥어를 단어 오류율이 아닌 문자 오류율(CER)로 평가합니다. OpenAI 토론 #2363은 large-v3-turbo가 large-v2와 비슷한 성능이지만 태국어와 광둥어 같은 일부 언어에서 저하가 더 크고 번역용으로는 학습되지 않았다고 밝힙니다.
+- 속도와 품질의 균형이 가장 좋은 Whisper 모델은?
+- 실시간 용도에는 large-v3-turbo나 distil-large-v3가 일반적입니다. large-v3-turbo는 디코더 층이 32개에서 4개로 줄었고 OpenAI의 A100 표에서 large-v3의 약 8배 상대 속도입니다. distil-large-v3는 모델 카드에 따르면 large-v3보다 6.3배 빠르며 짧은 오디오 WER은 9.7%(large-v3는 8.4%)입니다.
+- 악센트가 있는 영어나 비원어민 화자도 처리하나요?
+- 네, 다만 정확도는 달라집니다. OpenAI 모델 카드(2026년 12월 23일에 읽은 자료)는 악센트와 방언에 따라 성능이 고르지 않다고 밝힙니다. 일반적인 수치에 의존하지 말고 실제 화자의 녹음으로 모델을 시험하세요.
+- 말로 된 팟캐스트가 대표적인 용도입니다. 가사가 있는 음악은 Whisper가 음성용으로 학습되었기 때문에 결과가 좋지 않은 경우가 많습니다. 먼저 일부를 시험하거나 전용 모델을 사용하세요.
+- 매우 전문적인 용어는 잘못 전사될 수 있습니다. 도구가 어휘 프롬프트를 지원하면 사용하고(whisper-cli -h 확인), 고유명사와 전문 용어는 출력을 검토하세요.
+- 한 대의 Mac에서 여러 Whisper 인스턴스를 실행할 수 있나요?
+- 메모리가 첫 번째 한계입니다. whisper.cpp README(2026년 12월 23일에 읽은 자료)는 large 모델에 약 3.9 GB를 제시하므로, 통합 메모리 36GB Mac은 시스템과 다른 앱 옆에 여러 인스턴스를 둘 여유가 있지만, 병렬 실행은 같은 GPU를 공유해 각각 더 느려집니다. PromptQuorum은 동시 실행을 측정하지 않았습니다.
+- M1 맥북 프로에서 Whisper가 실행되나요?
+- 네. whisper.cpp는 Metal을 통해 M1 계열 칩에서 실행되며, 표의 참고치는 large-v3에서 M1 Pro 3–4× 실시간(M1은 2–3×)입니다. 16GB M1 Mac mini의 독립 측정에서는 whisper.cpp v1.5.1로 large-v3가 1.50×였습니다(zenn.dev, 저자 muo, 2026년 12월 23일에 읽은 자료). 더 작은 모델은 몇 배 빠릅니다. README에 따르면 large 모델에는 약 3.9 GB 메모리가 필요합니다.
+- Mac에서 whisper.cpp와 MLX Whisper 중 어느 쪽이 더 빠른가요?
+- 하드웨어, 모델, 빌드에 따라 다릅니다. 한 제3자 테스트(2026년 1월 9일자 블로그 글, 하드웨어 미공개)에서는 large-v3-turbo에서 MLX Whisper가 whisper.cpp보다 2.03배 빨랐습니다(13.135초 대 26.704초). 24GB MacBook Pro M4의 클립 1개 테스트에서는 mlx-whisper 1.02초, Core ML을 쓴 whisper.cpp(large-v3-turbo-q5_0) 1.23초였습니다. 자신의 오디오로 측정하세요(설정 6단계).
+- faster-whisper는 Mac GPU를 사용하나요?
+- 기본값으로는 사용하지 않습니다. CTranslate2 README(2026년 12월 23일에 읽은 자료)는 Apple Accelerate를 포함한 ARM64 CPU 지원을 표시하고, Apple GPU 지원은 device="mps"를 통한 실험적 기능으로만 표시합니다. device="auto"는 항상 CPU를 선택합니다. Mac에서 GPU를 쓰려면 whisper.cpp(Metal)와 MLX Whisper가 일반적입니다.

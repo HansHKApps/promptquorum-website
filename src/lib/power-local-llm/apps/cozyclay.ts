@@ -1,21 +1,22 @@
 // Local AI App Directory — CozyClay by Doyun / NomaDamas (layer: browser-based 3D previs studio for AI video, with an MCP server)
 // Added 2026-11-17 at the owner's request (ranked list). No maker outreach — independent PromptQuorum entry; no founder-review badge. NOT hands-on tested.
-// Sources read 2026-11-17: cozyclay.org (home page, JSON-LD, install section, privacy page), GitHub repository HaD0Yun/CozyClay (API metadata, README, LICENSING.md,
-// docs/privacy.md, mcp/README.md, CHANGELOG.md head), GitHub releases (v3.2.2 tag, windows-installer asset CozyClay-Setup.exe), the cozyclay-releases repo
-// (macos-1.0.3, CozyClay.dmg), the npm registry entry for cozyclay (latest 3.2.2).
+// Sources read 2026-11-17 and again 2026-12-23: cozyclay.org (home page, Studio page, privacy page effective 2026-11-18, previs-software comparison), GitHub repository HaD0Yun/CozyClay (API metadata, README, LICENSING.md,
+// CLA.md, docs/privacy.md, mcp/README.md, CHANGELOG.md), GitHub releases (v3.3.10 tag, windows-installer asset CozyClay-Setup.exe), the cozyclay-releases repo
+// (macos-1.0.3, CozyClay.dmg), the npm registry entry for cozyclay (latest 3.3.10, 2026-12-14).
+// 2026-12-23: the README now separates the open-source Studio (this tile) from CozyClay Desktop (separate Mac early-access app, not listed here); Storyboard projects were removed in 3.3.0.
 // Notes:
 // - License: GitHub API AGPL-3.0; LICENSING.md says AGPL-3.0-or-later. Before 2026-08-21 the project was GPL-3.0-or-later (LICENSING.md).
-// - Stars: GitHub API 1948 on 2026-11-17 (the owner's list said 1,844).
+// - Stars: refreshed from the GitHub API on 2026-12-23 (refresh-app-stars); 1948 on 2026-11-17.
 // - Categories: video-generation first (the app prepares shots for an external AI video model; it does not generate the final video itself), then mcp-servers-skills.
 // - locality 'hybrid': the studio and the deterministic motion compiler run in the browser/locally; the agent panel uses model providers (ChatGPT sign-in or own keys),
 //   and the final video is made by an external video model the user picks. No cloud account is needed for the studio itself (not tested).
 // - engine 'external': the agent models are external; no bundled language model.
 // - hardware: README says no GPU, Python or model download is needed; Node.js 22.19+ and a Chromium browser. No RAM figure published.
 // - Telemetry: anonymous PostHog usage analytics on the site and the npm package, opt-out via `cclay telemetry off` or DO_NOT_TRACK=1 (docs/privacy.md).
-// - HQ country: NOT set. The privacy page and README name no company, address, governing law or authority. The GitHub profile of the maintainer says Seoul, South Korea
+// - HQ country: NOT set. 2026-12-23 re-check of the home, Studio, privacy, comparison and guide pages, README, LICENSING.md and CLA.md found no company, address, governing law or authority. The GitHub profile of the maintainer says Seoul, South Korea
 //   and the NomaDamas org says Korea, South, but a profile field is not a company HQ statement. Left unset for the owner to decide.
 // - Windows installer is not code-signed (release notes). macOS: signed and notarized .dmg per CHANGELOG.
-// Last upstream update: 2026-11-15 (last commit on main; GitHub pushed_at 2026-11-17; latest npm release 3.2.2 on 2026-11-07) → NOT stale (3-month rule).
+// Last upstream update: 2026-12-22 (last commit on main; latest release v3.3.10 and npm 3.3.10 on 2026-12-14) → NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -31,7 +32,7 @@ export const app: ToolRecord = {
   license: 'AGPL-3.0', // GitHub API AGPL-3.0; LICENSING.md: AGPL-3.0-or-later (GPL-3.0-or-later before 2026-08-21)
   price: 'free', // free and open source; offer price 0 in the site's JSON-LD
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: false }, // README: no GPU, Python or model download needed; Node.js 22.19+ and a Chromium browser; no RAM figure published
-  stars: 1948,
+  stars: 1780,
   addedDate: '2026-11-17',
   status: 'listed',
   uses: ['agent', 'image'],
@@ -42,7 +43,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['mac', 'win'],
-  installEvidence: 'On 2026-11-17 cozyclay.org offered CozyClay.dmg for macOS (GitHub release macos-1.0.3 in HaD0Yun/cozyclay-releases, 2026-11-13) and CozyClay-Setup.exe for Windows (GitHub release windows-installer, 2026-11-12; not code-signed). Linux and the other route use npx cozyclay with Node.js 22.19+ (one command).',
+  installEvidence: 'On 2026-12-23 cozyclay.org offered CozyClay.dmg for macOS (GitHub release macos-1.0.3 in HaD0Yun/cozyclay-releases, 2026-11-13; signed and notarized per the release page) and CozyClay-Setup.exe for Windows (GitHub release windows-installer, 2026-11-12; not code-signed; installs for the current user and brings its own Node.js). Linux and the other route use npx cozyclay with Node.js 22.19+ (one command); a hosted web studio is at cozyclay.org/app.',
   tagline: {
     en: 'Free, open-source 3D previs studio that runs in your browser: block a scene, pose characters, set the camera, then hand the shot to an AI video model, with an MCP server for Claude, Cursor and other agents. Free and AGPL-licensed per the maker; the external AI video model and any agent model provider are billed separately.',
     de: 'Kostenloses Open-Source-3D-Previs-Studio im Browser: Szene blocken, Figuren posieren, Kamera setzen und den Shot an ein KI-Videomodell übergeben, mit MCP-Server für Claude, Cursor und andere Agenten. Laut Entwickler kostenlos und unter AGPL-Lizenz; das externe KI-Videomodell und jeder Modellanbieter für den Agenten werden separat abgerechnet.',
@@ -56,11 +57,11 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'cozyclay-review',
   pqReview: {
-    date: '2026-11-17',
-    version: '3.2.2',
-    versionSourceUrl: 'https://github.com/HaD0Yun/CozyClay/releases/tag/v3.2.2',
+    date: '2026-12-23',
+    version: '3.3.10',
+    versionSourceUrl: 'https://github.com/HaD0Yun/CozyClay/releases/tag/v3.3.10',
   },
-  lastVerifiedDate: '2026-11-17',
-  lastUpstreamUpdate: '2026-11-15', // last commit on main 2026-11-15T11:32Z (GitHub API, 2026-11-17; pushed_at 2026-11-17T11:06Z); npm latest 3.2.2 published 2026-11-07
-  lastUpstreamUpdateSource: 'https://github.com/HaD0Yun/CozyClay (last commit on main 2026-11-15; latest release v3.2.2, 2026-11-07)',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-22', // last commit on main 2026-12-22T15:59Z (GitHub API, 2026-12-23; pushed_at 2026-12-23T00:00Z); latest release v3.3.10 and npm 3.3.10 published 2026-12-14
+  lastUpstreamUpdateSource: 'https://github.com/HaD0Yun/CozyClay (last commit on main 2026-12-22; latest release v3.3.10, 2026-12-14)',
 }
