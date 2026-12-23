@@ -1,8 +1,8 @@
 // PixaFind Review: desktop semantic search for files and photos with AI models that run on your own PC
 // Slug: pixafind-review
 // Companion to: stratosort-review, hyperlink-nexa-review, pixlstash-review
-// Facts verified 2026-11-21 against pixafind.com (home, pricing, FAQ, downloads, privacy policy last updated 19 Nov 2026, contact) and GitHub Releases of Ishannaik/pixafind-releases (v0.7.40, 2026-11-21).
-// No hands-on test by PromptQuorum. Stale-project warning is OFF (release published 2026-11-21). HQ country not stated by the maker.
+// Facts read 2026-12-23 from pixafind.com (home, pricing, FAQ, downloads, changelog, press, AI facts, privacy policy dated 23 Dec 2026, contact) and GitHub Releases of Ishannaik/pixafind-releases (v0.8.11, 2026-12-22).
+// No hands-on test by PromptQuorum. Stale-project warning is OFF (release published 2026-12-22). HQ country not stated by the maker (policy, contact; terms/imprint/about pages not found).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -12,13 +12,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/pixafind-review-hero-en.webp',
     title: 'PixaFind Review: Local AI Search for Your Files and Photos',
     seoTitle: 'PixaFind Review: Search Files and Photos by Meaning',
-    intro: "PixaFind is a desktop app that finds documents, photos and code by what they mean instead of what they are called, using AI models that, per its website, run on your own computer. You type something like \"sunset at the beach\" or \"the contract with the 90-day notice clause\" and it returns matching files. This review covers the Windows, Mac and Linux builds, pricing, privacy, limits and alternatives; PromptQuorum read the maker's pages and release page but did not test the app.",
+    intro: "PixaFind is a desktop app that finds documents, photos and code by what they mean instead of what they are called, using AI models that, per its website, run on your own computer. You type something like \"sunset at the beach\" or \"the contract with the 90-day notice clause\" and it returns matching files. This review covers the Windows, Mac and Linux builds, pricing, privacy, limits and alternatives; PromptQuorum read the maker's pages and release page on 23 December 2026 but did not test the app.",
     metaDescription: 'PixaFind review: AI file and photo search by meaning for Windows, Mac and Linux, models on your PC per the maker. Free tier, pricing, privacy, limits.',
     twitterDescription: 'PixaFind review: find files and photos by describing them. Local AI search for Windows, Mac and Linux. Free tier, pricing, privacy, limits and alternatives.',
     audience: 'People with large folders of documents, photos and code who want to find files by describing them, without uploading them to a cloud service — covers install, pricing, privacy, limits and alternatives.',
@@ -40,18 +40,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: "**PixaFind is a desktop app for Windows, Mac and Linux that finds documents, photos and code by meaning, with AI models that, per the maker, run on your computer and keep your files and index on it.** It has a free tier of 1 folder and 2,000 files and paid Pro, Team and Lifetime plans. The first launch downloads the models, the maker lists analytics and crash reports as on by default but switchable, and PromptQuorum did not test the app.",
+    leadAnswerBlock: "**PixaFind is a desktop app for Windows, Mac and Linux that finds documents, photos and code by meaning, with AI models that, per the maker, run on your computer and keep your files and index on it.** It has a free tier of 1 folder and 2,000 files and paid Pro, Team and Lifetime plans. The first launch downloads the models. Per the maker's pages, read on 23 December 2026, analytics and crash reports are on by default but switchable, and two optional features can send questions or file passages out. PromptQuorum did not test the app.",
     quickAnswerTop: {
       en: {
         question: 'Is PixaFind a local AI file search app?',
-        answer: "According to the maker, yes: the website says the AI models run on your hardware and that your files and searches never leave your machine, and the privacy policy says the index is stored on the computer. The models are downloaded once from Hugging Face. The policy also lists usage counts, masked session recordings and crash reports that are on by default and can be switched off in Settings.",
+        answer: "According to the maker, yes: the website says the AI models run on your hardware and that your files and searches never leave your machine, and the privacy policy (dated 23 December 2026, read that day) says the index is stored on the computer. The models are downloaded once from Hugging Face. The policy also lists usage counts, masked session recordings and crash reports that are on by default and can be switched off in Settings, plus two opt-in features, asking a cloud model and AI agent access, that pass data to other services when you switch them on.",
         bullets: [
           'It searches by meaning across 76+ file formats, including PDF, Word, PowerPoint, Excel, EPUB, source code, emails and images.',
-          'Free: 1 folder and 2,000 files, no account. Per the maker\'s pricing page, Pro is $12 a month ($8 a month billed yearly) and Lifetime is $249 once.',
-          'Windows 10 or later, Apple Silicon Mac (not yet notarized by Apple, per the maker\'s download note) and Linux builds exist; the stated need is 4 GB of RAM and about 2 GB of disk.',
+          'Free: 1 folder and 2,000 files, no account. Per the maker\'s pricing page, read on 23 December 2026, Pro is $12 a month ($8 a month billed yearly) and Lifetime is $249 once.',
+          'Windows 10 or later, Mac (macOS 13.4 or later, Apple Silicon or Intel; not yet notarized by Apple, and called a beta on the maker\'s press page) and Linux builds exist; the stated need is 4 GB of RAM and about 2 GB of disk.',
           'The desktop app is closed source, so the privacy claims cannot be checked in code.',
+          'According to the maker\'s GitHub release page, read on 23 December 2026, the latest release is version 0.8.11, published on 22 December 2026.',
         ],
-        updatedDate: '2026-11-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -88,11 +89,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Local claim: the models and the index stay on the computer; the model download, update checks, licence sign-in and, unless switched off, analytics and crash reports use the internet.',
+          'Local claim: the models and the index stay on the computer; the model download, update checks, licence sign-in and, unless switched off, analytics and crash reports use the internet, and two opt-in features can send data out.',
           'Maker: PixaLabs; no company address or country is stated on the pages PromptQuorum read.',
-          'Maintenance: version 0.7.40 was released on 21 November 2026, which shows recent development, but it is still a 0.x version.',
-          'Cost: free for 1 folder and 2,000 files; per the maker, Pro, Team and a $249 Lifetime plan lift the limits.',
-          'Gaps: closed source, no hands-on test by PromptQuorum, a Mac build that is not notarized and no mobile app.',
+          'Maintenance: version 0.8.11 was released on 22 December 2026, which shows recent development, but it is still a 0.x version.',
+          'Cost: free for 1 folder and 2,000 files; per the maker, read on 23 December 2026, Pro, Team and a $249 Lifetime plan lift the limits.',
+          'Gaps: closed source, no hands-on test by PromptQuorum, a Mac build that is not notarized and called a beta by the maker, and no mobile app.',
         ],
       },
       getItPixafind: {
@@ -109,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Platform: 'Mac',
-            'Get It': '[Download for Mac](https://pixafind.com/download/mac/) — Apple Silicon (M1 or newer); not notarized, see the site note',
+            'Get It': '[Apple Silicon](https://pixafind.com/download/mac/) or [Intel](https://pixafind.com/download/mac_x64/), macOS 13.4+; not notarized',
           },
           {
             Platform: 'Linux',
@@ -135,7 +136,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PixaFind at a Glance',
         columns: ['Attribute', 'PixaFind'],
         rows: [
-          { Attribute: 'Platform', PixaFind: 'Windows 10+, Apple Silicon Mac, Linux desktop' },
+          { Attribute: 'Platform', PixaFind: 'Windows 10+, Mac (Apple Silicon or Intel), Linux desktop' },
+          { Attribute: 'Latest release', PixaFind: '0.8.11, 22 December 2026' },
           { Attribute: 'Price', PixaFind: 'Free tier; Pro from $8 a month; $249 Lifetime' },
           { Attribute: 'License', PixaFind: 'Proprietary, closed source' },
           { Attribute: 'Runs', PixaFind: 'On your computer, per the maker; model download needs internet' },
@@ -144,15 +146,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Attribute: 'Free limit', PixaFind: '1 folder and 2,000 files, no account' },
           { Attribute: 'Maker', PixaFind: 'PixaLabs' },
         ],
-        note: 'A missing statement on the maker\'s site means unknown, not unsupported. Prices are the maker\'s list prices in US dollars; check its pricing page before buying.',
+        note: 'A missing statement on the maker\'s site means unknown, not unsupported. Prices are the maker\'s list prices in US dollars, read on 23 December 2026, plus local tax at checkout; check its pricing page before buying.',
       },
       whatIsPixafind: {
         id: 'what-is-pixafind',
         title: 'What PixaFind Is',
         content: [
           '**PixaFind is a search app that reads what is inside your files, not just their names.** You choose the folders to index, the app builds an index in the background at low priority, and a search box then returns documents, photos and code that match what you describe. Clicking an image can also find similar images.',
-          'It does not chat with your files or reorganize them: it is a finder. If you want a folder sorted and renamed, or a chat over your documents, see the alternatives below.',
-          'This review draws on the website, the privacy policy and the GitHub release page. PromptQuorum did not install or test PixaFind, so search quality, speed and the claim of results in under 100 milliseconds once indexed are the maker\'s statements.',
+          'It does not reorganize or rename your files: it is a finder, with an Ask feature for questions about your files that uses a local model by default and a cloud model only if you switch that on, per the maker. If you want a folder sorted and renamed, or a full chat app over your documents, see the alternatives below.',
+          'This review draws on the website, the privacy policy (dated 23 December 2026), the maker\'s changelog and the GitHub release page, all read on 23 December 2026. PromptQuorum did not install or test PixaFind, so search quality, speed and the claim of results in under 100 milliseconds once indexed are the maker\'s statements.',
         ],
       },
       howToGetStarted: {
@@ -164,7 +166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Install the app',
-            whyItMatters: 'Download the installer for your system from the Get PixaFind table above; on a Mac, follow the one-time step the site describes because the build is not notarized. An unnotarized app has not passed Apple\'s automated malware check, so install it only if you trust the source.',
+            whyItMatters: 'Download the installer for your system from the Get PixaFind table above; on a Mac (macOS 13.4 or later), follow the one-time step the site describes because the build is not notarized. An unnotarized app has not passed Apple\'s automated malware check, so install it only if you trust the source. On Windows, per the maker\'s home page, a blue warning box may appear: choose More info, then Run anyway. The changelog (version 0.7.62) adds steps for Smart App Control, antivirus and Visual C++ problems.',
           },
           {
             title: 'Let the models download',
@@ -184,7 +186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Features',
         content: [
-          '**The feature set centres on finding files by meaning.** Everything below comes from the maker\'s website and privacy policy.',
+          '**The feature set centres on finding files by meaning.** Everything below comes from the maker\'s website, privacy policy and changelog, read on 23 December 2026.',
         ],
         items: [
           '**Semantic text search.** It reads inside 76+ formats, including PDF, Word, PowerPoint, Excel, EPUB, source code and emails, and matches meaning, not only keywords.',
@@ -192,23 +194,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Background indexing.** Indexing runs at low priority; a GPU is optional on Windows. Per the maker, searches return in under 100 milliseconds once the index is built.',
           '**Folder control.** You choose which folders are indexed; the index is stored in the app data folder on your computer.',
           '**Several PCs.** Pro covers up to 3 PCs and Lifetime up to 2; Team adds seats with one bill.',
+          '**People and duplicates.** Per the changelog, the app can group photos by the faces in them, search by @name, find duplicate files and group photos into trips.',
+          '**Text in images and speech.** Per the maker, Pro adds text search inside screenshots and scanned PDFs and speech search in videos; these download extra programs (Tesseract on Windows, ffmpeg) from GitHub on demand.',
+          '**Ask and AI agent access.** An Ask feature answers questions about your files. Asking a cloud model and letting AI agents such as Claude or ChatGPT search through PixaFind are opt-in, per the policy; AI agent access is a Pro feature and off by default.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'Models and Hardware',
         content: [
-          '**PixaFind ships its own AI models, downloaded from Hugging Face on first launch.** The website does not name them, so which models are used and how well they search are not documented here.',
-          'The stated needs are 4 GB of RAM and about 2 GB of disk space, with the models running on the CPU or, optionally on Windows, the GPU. No speed or accuracy figures were reproduced by PromptQuorum.',
+          '**PixaFind ships its own AI models, downloaded from Hugging Face on first launch, with the community mirror [hf-mirror.com](https://hf-mirror.com/) as a fallback.** The website does not name them. The maker\'s GitHub README, last changed in August 2026 when the app was Windows-only, names SigLIP2 for image search and DINOv3 for similar images, so which models the current version uses is unconfirmed.',
+          'The stated needs are 4 GB of RAM and about 2 GB of disk space, with the models running on the CPU or, optionally on Windows, the GPU. The maker\'s own comparison page reports a test it ran on 25 October 2026 with version 0.7.3 on a Windows Server machine with 4 vCPUs, 16 GB of RAM and no GPU: about 725 MB of memory when idle, 2.6 GB with the models loaded and about 0.8 seconds per default search. PromptQuorum did not reproduce these figures.',
+          'The maker\'s examples are in English and its pages do not say which query languages work, so treat non-English queries as unconfirmed. The changelog lists an opt-in cross-language document search (version 0.7.19); try your own language on the free tier first.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacy, License and Cost',
         content: [
-          '**The privacy policy says PixaFind searches your files on your own computer and never uploads your files, photos or what is inside them.** The index stays in the app data folder. The website adds that no API key is needed.',
-          'The policy also lists connections the app can make: the one-time model download from Hugging Face, an update check on GitHub (GitHub sees your IP address), and licence activation or sign-in, which sends the licence key, a one-way hash of the machine ID and the operating system. Usage counts (PostHog), masked session recordings (PostHog) and crash reports (Sentry) are on by default, can be switched off under Settings, Data and Privacy, and per the policy contain no search text or file contents. The policy version PromptQuorum read is dated 19 November 2026.',
-          'The desktop app is closed source, so none of this can be checked in code, and PromptQuorum did not inspect network traffic. Free covers 1 folder and 2,000 files with no account. Per the maker, Pro costs $12 a month or $8 a month billed yearly; Team is $15 per seat a month or $12 billed yearly with 3 seats minimum; Lifetime is $249 once for one person on up to 2 PCs.',
+          '**The privacy policy, dated 23 December 2026 and read that day, says PixaFind searches your files on your own computer and on its own never uploads your files, photos or what is inside them.** The index stays in the app data folder. The website adds that no API key is needed.',
+          'The policy also lists connections the app can make: the model download from Hugging Face (with hf-mirror.com as a fallback), on-demand downloads of extra programs from GitHub, an update check on GitHub (GitHub sees your IP address), and licence activation or sign-in, which sends the licence key, a one-way hash of the machine ID and the operating system. Usage counts and masked session recordings (PostHog, US servers) and crash reports (Sentry) are on by default, can be switched off under Settings, Data and Privacy, and per the policy contain no search text or file contents. The policy adds that a crash report can name a file and that its log filter works by rules and cannot promise to catch every word; versions before 0.6.13 have no such switch.',
+          'Two opt-in features change the picture. Ask with a cloud model sends your question and matching file names or passages to a provider you choose with your own key (OpenRouter, Gemini, OpenAI, Anthropic or a custom server). AI agent access, a Pro feature that is off by default, lets tools such as Claude, ChatGPT, Cursor or Copilot search through PixaFind. The GitHub README and repository description say zero telemetry, while the policy and the maker\'s AI page describe the analytics above; this review follows the policy.',
+          'The desktop app is closed source, so none of this can be checked in code, and PromptQuorum did not inspect network traffic. Per the maker\'s pricing page, read on 23 December 2026: Free covers 1 folder and 2,000 files with no account; Pro costs $12 a month or $8 a month billed yearly ($96) for up to 3 PCs; Team is $12 per seat a month or $96 per seat billed yearly, with 3 seats minimum; Lifetime is $249 once for one person on up to 2 PCs. Prices are in US dollars plus local tax at checkout, and a time-limited sale was running, so check the pricing page before buying.',
         ],
       },
       tradeOffs: {
@@ -234,8 +241,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Benefit: 'Three desktop systems',
-            'What it means in real use': 'Builds exist for Windows, Apple Silicon Mac and Linux.',
-            'Limitation / caveat': 'The Mac build is not notarized; no Intel Mac and no mobile app.',
+            'What it means in real use': 'Builds exist for Windows, Mac (Apple Silicon and Intel) and Linux.',
+            'Limitation / caveat': 'The Mac build is not notarized and called a beta; no mobile app.',
           },
           {
             Benefit: 'Switchable analytics',
@@ -243,8 +250,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limitation / caveat': 'They are on by default, and the model download and update check are not described as switchable.',
           },
           {
+            Benefit: 'Optional cloud features',
+            'What it means in real use': 'Ask can use a cloud model you choose; agent access is a Pro option.',
+            'Limitation / caveat': 'They send questions or passages out once switched on.',
+          },
+          {
             Benefit: 'Recent releases',
-            'What it means in real use': 'Version 0.7.40 shipped on 21 November 2026.',
+            'What it means in real use': 'Version 0.8.11 shipped on 22 December 2026.',
             'Limitation / caveat': 'Closed source and still a 0.x version, so the track record is short.',
           },
         ],
@@ -254,7 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixaFind vs. Alternatives',
         content: [
-          'These are the closest tools in the directory: one that sorts files and also searches them, one that searches and chats over local files, and one photo library with local AI search.',
+          'These are the closest tools in the directory (one that sorts files and also searches them, one that searches and chats over local files, one photo library with local AI search) plus two outside it. If you only need file names, Everything by [voidtools](https://www.voidtools.com/) locates files and folders by name instantly, per its site; PromptQuorum did not read its licence or price.',
         ],
         columns: ['App', 'Platforms', 'Price and license', 'Role', 'Key difference'],
         rows: [
@@ -286,8 +298,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Role: 'Image library with local AI search',
             'Key difference': 'Photos only; tagging and face search',
           },
+          {
+            App: '[Synology Deep Search](https://www.synology.com/en-us/products/deep-search)',
+            Platforms: 'Windows 11, macOS 15 (Apple Silicon)',
+            'Price and license': '30-day trial, then USD 49.99 once; proprietary',
+            Role: 'Local AI search of files and photos',
+            'Key difference': 'Needs 16 GB RAM; lists 12 languages incl. German, Japanese, Korean',
+          },
+          {
+            App: '[Windows search on Copilot+ PCs](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)',
+            Platforms: 'Windows 11 on Copilot+ PCs',
+            'Price and license': 'Part of Windows; proprietary',
+            Role: 'Describe a file in Explorer, taskbar, Settings',
+            'Key difference': 'Needs an NPU above 40 TOPS; no extra app',
+          },
         ],
-        note: "Platform, price, and feature details for third-party apps change frequently. Verify current specifics on each project's own page before deciding.",
+        note: "Platform, price, and feature details for third-party apps change frequently. Verify current specifics on each project's own page before deciding. The Synology and Microsoft details come from their pages, read on 23 December 2026.",
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -295,7 +321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**People who cannot find files by name.** Describe a document or photo instead.',
           '**Privacy-minded desktop users.** The models and index stay on the computer, per the maker, with a free tier to try.',
-          '**Windows users first.** The GPU option and the repository description focus on Windows.',
+          '**Windows users first.** The GPU option, the repository description and the maker\'s AI page focus on Windows, with the Mac build listed as a beta.',
           '**People with mixed folders.** Documents, photos and code are searched in one place.',
         ],
       },
@@ -304,9 +330,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Who Should Not Use PixaFind',
         items: [
           '**Anyone who needs open-source code.** The desktop app is closed source.',
-          '**People who want a chat or a file sorter.** PixaFind finds files; it does not chat or reorganize.',
-          '**Intel Mac and phone users.** Only Apple Silicon Macs and desktops are covered.',
+          '**People who want a file sorter or a full chat app.** PixaFind finds files and has an Ask feature, but it does not rename or reorganize them.',
+          '**Phone users and anyone who wants a finished Mac app.** There is no mobile app, and the maker calls the Mac build a beta.',
           '**Anyone who needs zero network use.** Analytics and crash reports are on by default and need to be switched off.',
+          '**Readers who need confirmed non-English search.** The maker\'s pages do not state which query languages work.',
         ],
       },
       faq: {
@@ -315,23 +342,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Does PixaFind work offline?',
-            a: 'The website says yes once the AI models have downloaded. The first launch needs internet for the download, and update checks and licence sign-in also use the network. PromptQuorum did not test it offline.',
+            a: 'The website says yes once the AI models have downloaded. The first launch needs internet for the download, and update checks and licence sign-in also use the network; the optional cloud Ask feature needs internet by design. PromptQuorum did not test it offline.',
           },
           {
             q: 'Is PixaFind free?',
-            a: 'There is a free tier for 1 folder and 2,000 files with no account. Per the maker\'s pricing page, Pro costs $12 a month or $8 a month billed yearly, and a $249 Lifetime licence is a one-time payment.',
+            a: 'There is a free tier for 1 folder and 2,000 files with no account. Per the maker\'s pricing page, read on 23 December 2026, Pro costs $12 a month or $8 a month billed yearly, and a $249 Lifetime licence is a one-time payment.',
           },
           {
             q: 'Does PixaFind send my files to the cloud?',
-            a: 'The privacy policy says it never uploads your files, photos or what is inside them. It lists default-on usage counts, masked session recordings and crash reports that can be switched off in Settings. The app is closed source, so PromptQuorum could not verify this.',
+            a: 'The privacy policy, dated 23 December 2026, says it never uploads your files, photos or what is inside them on its own. It lists default-on usage counts, masked session recordings and crash reports that can be switched off in Settings, and two opt-in features (Ask with a cloud model and AI agent access) that can send questions, file names or passages out once you switch them on. The app is closed source, so PromptQuorum could not verify this.',
           },
           {
             q: 'Does it run on Mac and Linux?',
-            a: 'Yes: an Apple Silicon Mac build (not yet notarized by Apple, per the maker\'s download note) and Linux AppImage and .deb builds exist, next to the Windows installer.',
+            a: 'Yes, per the maker: a Mac build for macOS 13.4 or later in Apple Silicon and Intel versions (not yet notarized by Apple, and called a beta on the maker\'s press page) and Linux AppImage and .deb builds exist, next to the Windows installer.',
           },
           {
             q: 'Who makes PixaFind?',
             a: 'The website says it is built by PixaLabs. The pages PromptQuorum read give no company address or country.',
+          },
+          {
+            q: 'Which languages can I search in?',
+            a: 'The maker\'s pages do not say which query languages work, and its examples are in English. The changelog (version 0.7.19) lists an opt-in cross-language document search. PromptQuorum did not test other languages, so try the free tier with your own language first.',
+          },
+          {
+            q: 'Does Windows already search files by meaning?',
+            a: 'Per [Microsoft\'s page](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search), read on 23 December 2026, Windows search on Copilot+ PCs lets you describe what you want in File Explorer, the taskbar and Settings; it needs a PC with an NPU above 40 TOPS. Other Windows PCs need a separate tool such as PixaFind. PromptQuorum did not compare the two.',
           },
         ],
       },
@@ -339,8 +374,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          'PixaFind is a good fit if you want to find documents, photos and code on a Windows, Mac or Linux computer by describing them, with models that, per the maker, run on the machine, and a free tier to try it. It shipped a release on 21 November 2026.',
-          'The caveats are closed source, default-on analytics that need switching off, a Mac build that is not notarized, a young 0.x version and claims PromptQuorum could not check. Try the free tier on one folder before indexing your archive.',
+          'PixaFind is a good fit if you want to find documents, photos and code on a Windows, Mac or Linux computer by describing them, with models that, per the maker, run on the machine, and a free tier to try it. It shipped version 0.8.11 on 22 December 2026.',
+          'The caveats are closed source, default-on analytics that need switching off, optional cloud features that send data out when switched on, a Mac build that is not notarized and called a beta, a young 0.x version and claims PromptQuorum could not check. Try the free tier on one folder before indexing your archive.',
         ],
       },
       sources: {
@@ -348,9 +383,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         items: [
           '[PixaFind website](https://pixafind.com/) — features, platforms, pricing and FAQ.',
-          '[Privacy policy](https://pixafind.com/privacy/) — data handling, version dated 19 November 2026.',
-          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — installer assets and release date of version 0.7.40.',
+          '[Privacy policy](https://pixafind.com/privacy/) — data handling, version dated 23 December 2026, read that day.',
+          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — installer assets and release date (22 December 2026) of version 0.8.11, read on 23 December 2026.',
           '[Contact page](https://pixafind.com/contact/) — maker contact details.',
+          '[Changelog](https://pixafind.com/changelog/), [press page](https://pixafind.com/press/) and [AI facts page](https://pixafind.com/ai/) — release notes, Mac status and the maker\'s guidance on telemetry claims, read on 23 December 2026.',
+          '[Best Windows file search software](https://pixafind.com/best-windows-file-search-software/) — the maker\'s own comparison and memory figures, read on 23 December 2026; not an independent test.',
+          '[Synology Deep Search](https://www.synology.com/en-us/products/deep-search) and [Microsoft: find files fast](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) — alternatives, read on 23 December 2026.',
         ],
       },
       relatedReading: {
@@ -369,14 +407,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/pixafind-review-hero-de.webp',
     title: 'PixaFind Rezension: Lokale KI-Suche für Ihre Dateien und Fotos',
-    seoTitle: 'PixaFind Rezension: Dateien und Fotos nach Bedeutung suchen',
-    intro: 'PixaFind ist eine Desktop-App, die Dokumente, Fotos und Code nach ihrer Bedeutung statt nach ihrem Namen findet, mit KI-Modellen, die laut Website auf Ihrem eigenen Computer laufen. Sie tippen etwa „Sonnenuntergang am Strand“ oder „der Vertrag mit der 90-tägigen Kündigungsfrist“ und erhalten passende Dateien. Diese Rezension behandelt die Builds für Windows, Mac und Linux, Preise, Datenschutz, Grenzen und Alternativen; PromptQuorum hat die Seiten des Herstellers und die Release-Seite gelesen, die App aber nicht getestet.',
-    metaDescription: 'PixaFind Rezension: KI-Suche nach Bedeutung für Dateien und Fotos auf Windows, Mac, Linux, laut Hersteller lokal. Gratis-Tarif, Preise, Datenschutz, Grenzen.',
+    seoTitle: 'PixaFind Rezension: Dateien & Fotos nach Bedeutung suchen',
+    intro: 'PixaFind ist eine Desktop-App, die Dokumente, Fotos und Code nach ihrer Bedeutung statt nach ihrem Namen findet, mit KI-Modellen, die laut Website auf Ihrem eigenen Computer laufen. Sie tippen etwa „Sonnenuntergang am Strand“ oder „der Vertrag mit der 90-tägigen Kündigungsfrist“ und erhalten passende Dateien. Diese Rezension behandelt die Builds für Windows, Mac und Linux, Preise, Datenschutz, Grenzen und Alternativen; PromptQuorum hat die Seiten des Herstellers und die Release-Seite am 23. Dezember 2026 gelesen, die App aber nicht getestet.',
+    metaDescription: 'PixaFind Rezension: KI-Suche nach Bedeutung für Dateien und Fotos auf Windows, Mac, Linux, laut Hersteller lokal. Gratis-Tarif, Preise, Datenschutz.',
     twitterDescription: 'PixaFind Rezension: Dateien und Fotos per Beschreibung finden. Lokale KI-Suche für Windows, Mac und Linux. Gratis-Tarif, Preise, Datenschutz, Grenzen und Alternativen.',
     audience: 'Menschen mit großen Ordnern voller Dokumente, Fotos und Code, die Dateien per Beschreibung finden möchten, ohne sie an einen Cloud-Dienst hochzuladen — behandelt Installation, Preise, Datenschutz, Grenzen und Alternativen.',
     readTime: '7 Min. Lesezeit',
@@ -397,18 +435,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFind ist eine Desktop-App für Windows, Mac und Linux, die Dokumente, Fotos und Code nach Bedeutung findet, mit KI-Modellen, die laut Hersteller auf Ihrem Computer laufen und Ihre Dateien und den Index dort belassen.** Es gibt einen Gratis-Tarif mit 1 Ordner und 2.000 Dateien sowie die kostenpflichtigen Tarife Pro, Team und Lifetime. Beim ersten Start werden die Modelle heruntergeladen, Analysen und Absturzberichte nennt der Hersteller als standardmäßig aktiv, aber abschaltbar, und PromptQuorum hat die App nicht getestet.',
+    leadAnswerBlock: '**PixaFind ist eine Desktop-App für Windows, Mac und Linux, die Dokumente, Fotos und Code nach Bedeutung findet, mit KI-Modellen, die laut Hersteller auf Ihrem Computer laufen und Ihre Dateien und den Index dort belassen.** Es gibt einen Gratis-Tarif mit 1 Ordner und 2.000 Dateien sowie die kostenpflichtigen Tarife Pro, Team und Lifetime. Beim ersten Start werden die Modelle heruntergeladen. Laut den Seiten des Herstellers, gelesen am 23. Dezember 2026, sind Analysen und Absturzberichte standardmäßig aktiv, aber abschaltbar, und zwei optionale Funktionen können Fragen oder Dateiauszüge nach außen senden. PromptQuorum hat die App nicht getestet.',
     quickAnswerTop: {
       de: {
         question: 'Ist PixaFind eine lokale KI-Dateisuche?',
-        answer: 'Laut Hersteller ja: Die Website sagt, die KI-Modelle laufen auf Ihrer Hardware, und Ihre Dateien und Suchanfragen verlassen Ihren Rechner nie; die Datenschutzerklärung sagt, der Index werde auf dem Computer gespeichert. Die Modelle werden einmalig von Hugging Face heruntergeladen. Die Erklärung nennt außerdem Nutzungszähler, maskierte Sitzungsaufzeichnungen und Absturzberichte, die standardmäßig aktiv sind und sich in den Einstellungen ausschalten lassen.',
+        answer: 'Laut Hersteller ja: Die Website sagt, die KI-Modelle laufen auf Ihrer Hardware, und Ihre Dateien und Suchanfragen verlassen Ihren Rechner nie; die Datenschutzerklärung (Stand 23. Dezember 2026, am selben Tag gelesen) sagt, der Index werde auf dem Computer gespeichert. Die Modelle werden einmalig von Hugging Face heruntergeladen. Die Erklärung nennt außerdem Nutzungszähler, maskierte Sitzungsaufzeichnungen und Absturzberichte, die standardmäßig aktiv sind und sich in den Einstellungen ausschalten lassen, sowie zwei optionale Funktionen, die Anfrage an ein Cloud-Modell und den KI-Agenten-Zugriff, die beim Einschalten Daten an andere Dienste weitergeben.',
         bullets: [
           'Die App sucht nach Bedeutung in mehr als 76 Dateiformaten, darunter PDF, Word, PowerPoint, Excel, EPUB, Quellcode, E-Mails und Bilder.',
-          'Gratis: 1 Ordner und 2.000 Dateien, ohne Konto. Laut Preisseite des Herstellers kostet Pro 12 $ im Monat (8 $ im Monat bei jährlicher Zahlung); Lifetime kostet einmalig 249 $.',
-          'Es gibt Builds für Windows 10 oder neuer, Apple-Silicon-Macs (laut Download-Hinweis des Herstellers von Apple noch nicht notarisiert) und Linux; angegeben sind 4 GB RAM und etwa 2 GB Speicherplatz.',
+          'Gratis: 1 Ordner und 2.000 Dateien, ohne Konto. Laut Preisseite des Herstellers, gelesen am 23. Dezember 2026, kostet Pro 12 $ im Monat (8 $ im Monat bei jährlicher Zahlung); Lifetime kostet einmalig 249 $.',
+          'Es gibt Builds für Windows 10 oder neuer, Macs (macOS 13.4 oder neuer, Apple Silicon oder Intel; von Apple noch nicht notarisiert und auf der Presseseite des Herstellers als Beta bezeichnet) und Linux; angegeben sind 4 GB RAM und etwa 2 GB Speicherplatz.',
           'Die Desktop-App ist Closed Source, die Datenschutzaussagen lassen sich daher nicht im Code prüfen.',
+          'Laut der GitHub-Release-Seite des Herstellers, gelesen am 23. Dezember 2026, ist die neueste Version 0.8.11, veröffentlicht am 22. Dezember 2026.',
         ],
-        updatedDate: '2026-11-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -445,11 +484,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Lokal-Aussage: Modelle und Index bleiben auf dem Computer; Modell-Download, Update-Prüfungen, Lizenz-Anmeldung und, sofern nicht abgeschaltet, Analysen und Absturzberichte nutzen das Internet.',
+          'Lokal-Aussage: Modelle und Index bleiben auf dem Computer; Modell-Download, Update-Prüfungen, Lizenz-Anmeldung und, sofern nicht abgeschaltet, Analysen und Absturzberichte nutzen das Internet, und zwei optionale Funktionen können Daten nach außen senden.',
           'Hersteller: PixaLabs; auf den von PromptQuorum gelesenen Seiten sind weder Firmenanschrift noch Land angegeben.',
-          'Pflege: Version 0.7.40 erschien am 21. November 2026, was auf aktuelle Entwicklung hindeutet, ist aber noch eine 0.x-Version.',
-          'Kosten: gratis für 1 Ordner und 2.000 Dateien; laut Hersteller heben Pro, Team und ein Lifetime-Tarif für 249 $ die Grenzen auf.',
-          'Lücken: Closed Source, kein Praxistest durch PromptQuorum, ein nicht notarisierter Mac-Build und keine mobile App.',
+          'Pflege: Version 0.8.11 erschien am 22. Dezember 2026, was auf aktuelle Entwicklung hindeutet, ist aber noch eine 0.x-Version.',
+          'Kosten: gratis für 1 Ordner und 2.000 Dateien; laut Hersteller, gelesen am 23. Dezember 2026, heben Pro, Team und ein Lifetime-Tarif für 249 $ die Grenzen auf.',
+          'Lücken: Closed Source, kein Praxistest durch PromptQuorum, ein nicht notarisierter Mac-Build, den der Hersteller als Beta bezeichnet, und keine mobile App.',
         ],
       },
       getItPixafind: {
@@ -466,7 +505,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plattform: 'Mac',
-            Bezugsquelle: '[Download für Mac](https://pixafind.com/download/mac/) — Apple Silicon (M1 oder neuer); nicht notarisiert, siehe Hinweis der Website',
+            Bezugsquelle: '[Apple Silicon](https://pixafind.com/download/mac/) oder [Intel](https://pixafind.com/download/mac_x64/), macOS 13.4+; nicht notarisiert',
           },
           {
             Plattform: 'Linux',
@@ -492,7 +531,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PixaFind im Überblick',
         columns: ['Merkmal', 'PixaFind'],
         rows: [
-          { Merkmal: 'Plattform', PixaFind: 'Windows 10+, Apple-Silicon-Mac, Linux-Desktop' },
+          { Merkmal: 'Plattform', PixaFind: 'Windows 10+, Mac (Apple Silicon oder Intel), Linux-Desktop' },
+          { Merkmal: 'Neueste Version', PixaFind: '0.8.11, 22. Dezember 2026' },
           { Merkmal: 'Preis', PixaFind: 'Gratis-Tarif; Pro ab 8 $ im Monat; Lifetime 249 $' },
           { Merkmal: 'Lizenz', PixaFind: 'Proprietär, Closed Source' },
           { Merkmal: 'Ausführung', PixaFind: 'Laut Hersteller auf Ihrem Computer; Modell-Download braucht Internet' },
@@ -501,15 +541,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Merkmal: 'Gratis-Grenze', PixaFind: '1 Ordner und 2.000 Dateien, ohne Konto' },
           { Merkmal: 'Hersteller', PixaFind: 'PixaLabs' },
         ],
-        note: 'Eine fehlende Angabe auf der Website des Herstellers bedeutet unbekannt, nicht nicht unterstützt. Die Preise sind die Listenpreise des Herstellers in US-Dollar; prüfen Sie vor dem Kauf dessen Preisseite.',
+        note: 'Eine fehlende Angabe auf der Website des Herstellers bedeutet „unbekannt“, nicht „nicht unterstützt“. Die Preise sind die Listenpreise des Herstellers in US-Dollar, gelesen am 23. Dezember 2026, zuzüglich lokaler Steuer an der Kasse; die Preise in Deutschland können abweichen. Prüfen Sie vor dem Kauf dessen Preisseite.',
       },
       whatIsPixafind: {
         id: 'what-is-pixafind',
         title: 'Was PixaFind ist',
         content: [
           '**PixaFind ist eine Such-App, die liest, was in Ihren Dateien steckt, nicht nur deren Namen.** Sie wählen die zu indexierenden Ordner, die App baut den Index mit niedriger Priorität im Hintergrund auf, und ein Suchfeld liefert dann Dokumente, Fotos und Code, die zu Ihrer Beschreibung passen. Ein Klick auf ein Bild kann zudem ähnliche Bilder finden.',
-          'Die App chattet nicht mit Ihren Dateien und ordnet sie auch nicht neu: Sie ist ein Finder. Wenn Sie einen Ordner sortieren und umbenennen oder mit Ihren Dokumenten chatten möchten, sehen Sie sich die Alternativen unten an.',
-          'Diese Rezension stützt sich auf die Website, die Datenschutzerklärung und die GitHub-Release-Seite. PromptQuorum hat PixaFind weder installiert noch getestet; Suchqualität, Geschwindigkeit und die Angabe von Ergebnissen in unter 100 Millisekunden nach der Indexierung sind daher Aussagen des Herstellers.',
+          'Die App ordnet Ihre Dateien nicht neu und benennt sie nicht um: Sie ist ein Finder, mit einer Ask-Funktion für Fragen zu Ihren Dateien, die laut Hersteller standardmäßig ein lokales Modell nutzt und nur auf Wunsch ein Cloud-Modell. Wenn Sie einen Ordner sortieren und umbenennen oder eine vollständige Chat-App für Ihre Dokumente möchten, sehen Sie sich die Alternativen unten an.',
+          'Diese Rezension stützt sich auf die Website, die Datenschutzerklärung (Stand 23. Dezember 2026), das Änderungsprotokoll des Herstellers und die GitHub-Release-Seite, alle gelesen am 23. Dezember 2026. PromptQuorum hat PixaFind weder installiert noch getestet; Suchqualität, Geschwindigkeit und die Angabe von Ergebnissen in unter 100 Millisekunden nach der Indexierung sind daher Aussagen des Herstellers.',
         ],
       },
       howToGetStarted: {
@@ -521,7 +561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'App installieren',
-            whyItMatters: 'Laden Sie das Installationsprogramm für Ihr System aus der Tabelle „PixaFind herunterladen“ oben herunter; auf dem Mac folgen Sie dem einmaligen Schritt, den die Website beschreibt, weil der Build nicht notarisiert ist. Eine nicht notarisierte App hat die automatische Malware-Prüfung von Apple nicht durchlaufen; installieren Sie sie nur, wenn Sie der Quelle vertrauen.',
+            whyItMatters: 'Laden Sie das Installationsprogramm für Ihr System aus der Tabelle „PixaFind herunterladen“ oben herunter; auf dem Mac (macOS 13.4 oder neuer) folgen Sie dem einmaligen Schritt, den die Website beschreibt, weil der Build nicht notarisiert ist. Eine nicht notarisierte App hat die automatische Malware-Prüfung von Apple nicht durchlaufen; installieren Sie sie nur, wenn Sie der Quelle vertrauen. Unter Windows erscheint laut Startseite des Herstellers möglicherweise ein blaues Warnfenster: Wählen Sie „Weitere Informationen“, dann „Trotzdem ausführen“. Das Änderungsprotokoll (Version 0.7.62) ergänzt Schritte bei Problemen mit Smart App Control, Virenscannern und Visual C++.',
           },
           {
             title: 'Modelle herunterladen lassen',
@@ -541,7 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Funktionen',
         content: [
-          '**Der Funktionsumfang dreht sich darum, Dateien nach Bedeutung zu finden.** Alles Folgende stammt von der Website und der Datenschutzerklärung des Herstellers.',
+          '**Der Funktionsumfang dreht sich darum, Dateien nach Bedeutung zu finden.** Alles Folgende stammt von der Website, der Datenschutzerklärung und dem Änderungsprotokoll des Herstellers, gelesen am 23. Dezember 2026.',
         ],
         items: [
           '**Semantische Textsuche.** Die App liest in mehr als 76 Formaten, darunter PDF, Word, PowerPoint, Excel, EPUB, Quellcode und E-Mails, und findet nach Bedeutung, nicht nur nach Stichwörtern.',
@@ -549,23 +589,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Indexierung im Hintergrund.** Die Indexierung läuft mit niedriger Priorität; unter Windows ist eine GPU optional. Laut Hersteller liefert die Suche nach dem Indexaufbau Ergebnisse in unter 100 Millisekunden.',
           '**Ordnerkontrolle.** Sie bestimmen, welche Ordner indexiert werden; der Index liegt im App-Datenordner auf Ihrem Computer.',
           '**Mehrere PCs.** Pro deckt bis zu 3 PCs ab, Lifetime bis zu 2; Team ergänzt Plätze mit einer Rechnung.',
+          '**Personen und Duplikate.** Laut Änderungsprotokoll kann die App Fotos nach den abgebildeten Gesichtern gruppieren, per @Name suchen, doppelte Dateien finden und Fotos zu Reisen bündeln.',
+          '**Text in Bildern und Sprache.** Laut Hersteller ergänzt Pro die Textsuche in Screenshots und gescannten PDFs sowie die Sprachsuche in Videos; dafür werden bei Bedarf zusätzliche Programme (Tesseract unter Windows, ffmpeg) von GitHub geladen.',
+          '**Ask und KI-Agenten-Zugriff.** Eine Ask-Funktion beantwortet Fragen zu Ihren Dateien. Die Anfrage an ein Cloud-Modell und der Zugriff von KI-Agenten wie Claude oder ChatGPT auf die PixaFind-Suche sind laut Erklärung optional; der KI-Agenten-Zugriff ist eine Pro-Funktion und standardmäßig aus.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'Modelle und Hardware',
         content: [
-          '**PixaFind bringt eigene KI-Modelle mit, die beim ersten Start von Hugging Face geladen werden.** Die Website nennt sie nicht, daher sind hier weder die verwendeten Modelle noch ihre Suchqualität dokumentiert.',
-          'Angegeben sind 4 GB RAM und etwa 2 GB Speicherplatz; die Modelle laufen auf der CPU oder, unter Windows optional, auf der GPU. PromptQuorum hat keine Geschwindigkeits- oder Genauigkeitswerte nachgemessen.',
+          '**PixaFind bringt eigene KI-Modelle mit, die beim ersten Start von Hugging Face geladen werden, mit dem Community-Spiegel [hf-mirror.com](https://hf-mirror.com/) als Ausweichquelle.** Die Website nennt sie nicht. Die GitHub-README des Herstellers, zuletzt im August 2026 geändert, als die App nur für Windows erschien, nennt SigLIP2 für die Bildsuche und DINOv3 für ähnliche Bilder; welche Modelle die aktuelle Version nutzt, ist daher unbestätigt.',
+          'Angegeben sind 4 GB RAM und etwa 2 GB Speicherplatz; die Modelle laufen auf der CPU oder, unter Windows optional, auf der GPU. Die Vergleichsseite des Herstellers nennt einen eigenen Test vom 25. Oktober 2026 mit Version 0.7.3 auf einem Windows-Server mit 4 vCPUs, 16 GB RAM und ohne GPU: etwa 725 MB Speicher im Leerlauf, 2,6 GB mit geladenen Modellen und etwa 0,8 Sekunden pro Standardsuche. PromptQuorum hat diese Werte nicht nachgemessen.',
+          'Die Beispiele des Herstellers sind englisch, und seine Seiten nennen nicht, in welchen Suchsprachen die Suche funktioniert; behandeln Sie deutsche Suchanfragen daher als unbestätigt. Das Änderungsprotokoll nennt eine optionale sprachübergreifende Dokumentsuche (Version 0.7.19). Zum Vergleich nennt die [deutsche Synology-Seite](https://www.synology.com/de-de/products/deep-search), gelesen am 23. Dezember 2026, 12 Sprachen für Deep Search, darunter Deutsch. Probieren Sie Ihre Sprache zuerst im Gratis-Tarif aus.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Datenschutz, Lizenz und Kosten',
         content: [
-          '**Die Datenschutzerklärung sagt, PixaFind durchsucht Ihre Dateien auf Ihrem eigenen Computer und lädt Ihre Dateien, Fotos oder deren Inhalte nie hoch.** Der Index bleibt im App-Datenordner. Die Website ergänzt, dass kein API-Schlüssel nötig ist.',
-          'Die Erklärung nennt zudem Verbindungen, die die App aufbauen kann: den einmaligen Modell-Download von Hugging Face, eine Update-Prüfung bei GitHub (GitHub sieht Ihre IP-Adresse) sowie Lizenzaktivierung oder Anmeldung, bei der der Lizenzschlüssel, ein Einweg-Hash der Geräte-ID und das Betriebssystem übermittelt werden. Nutzungszähler (PostHog), maskierte Sitzungsaufzeichnungen (PostHog) und Absturzberichte (Sentry) sind standardmäßig aktiv, lassen sich unter Einstellungen, Daten und Datenschutz ausschalten und enthalten laut Erklärung weder Suchtexte noch Dateiinhalte. Die Erklärung wurde zuletzt am 19. November 2026 aktualisiert.',
-          'Die Desktop-App ist Closed Source, nichts davon lässt sich also im Code prüfen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Gratis deckt 1 Ordner und 2.000 Dateien ohne Konto ab. Laut Hersteller kostet Pro 12 $ im Monat oder 8 $ im Monat bei jährlicher Zahlung; Team kostet 15 $ pro Platz und Monat oder 12 $ bei jährlicher Zahlung, mindestens 3 Plätze; Lifetime kostet einmalig 249 $ für eine Person auf bis zu 2 PCs.',
+          '**Die Datenschutzerklärung (Stand 23. Dezember 2026, am selben Tag gelesen) sagt, PixaFind durchsucht Ihre Dateien auf Ihrem eigenen Computer und lädt Ihre Dateien, Fotos oder deren Inhalte von sich aus nie hoch.** Der Index bleibt im App-Datenordner. Die Website ergänzt, dass kein API-Schlüssel nötig ist.',
+          'Die Erklärung nennt zudem Verbindungen, die die App aufbauen kann: den Modell-Download von Hugging Face (mit hf-mirror.com als Ausweichquelle), das bedarfsweise Laden zusätzlicher Programme von GitHub, eine Update-Prüfung bei GitHub (GitHub sieht Ihre IP-Adresse) sowie Lizenzaktivierung oder Anmeldung, bei der der Lizenzschlüssel, ein Einweg-Hash der Geräte-ID und das Betriebssystem übermittelt werden. Nutzungszähler und maskierte Sitzungsaufzeichnungen (PostHog, US-Server) sowie Absturzberichte (Sentry) sind standardmäßig aktiv, lassen sich unter Einstellungen, Daten und Datenschutz ausschalten und enthalten laut Erklärung weder Suchtexte noch Dateiinhalte. Die Erklärung ergänzt, dass ein Absturzbericht eine Datei benennen kann und dass ihr Log-Filter nach Regeln arbeitet und nicht zusichern kann, jedes Wort zu erfassen; Versionen vor 0.6.13 haben keinen solchen Schalter.',
+          'Zwei optionale Funktionen verändern das Bild. Die Anfrage an ein Cloud-Modell sendet Ihre Frage und passende Dateinamen oder Textauszüge mit Ihrem eigenen Schlüssel an einen Anbieter Ihrer Wahl (OpenRouter, Gemini, OpenAI, Anthropic oder einen eigenen Server). Der KI-Agenten-Zugriff, eine Pro-Funktion und standardmäßig aus, lässt Werkzeuge wie Claude, ChatGPT, Cursor oder Copilot die PixaFind-Suche nutzen. Die GitHub-README und die Repository-Beschreibung sprechen von null Telemetrie, während die Erklärung und die KI-Seite des Herstellers die oben genannten Analysen beschreiben; diese Rezension folgt der Erklärung.',
+          'Die Desktop-App ist Closed Source, nichts davon lässt sich also im Code prüfen, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Laut Preisseite des Herstellers, gelesen am 23. Dezember 2026: Gratis deckt 1 Ordner und 2.000 Dateien ohne Konto ab; Pro kostet 12 $ im Monat oder 8 $ im Monat bei jährlicher Zahlung (96 $) für bis zu 3 PCs; Team kostet 12 $ pro Platz und Monat oder 96 $ pro Platz und Jahr bei jährlicher Zahlung, mindestens 3 Plätze; Lifetime kostet einmalig 249 $ für eine Person auf bis zu 2 PCs. Die Preise gelten in US-Dollar zuzüglich lokaler Steuer an der Kasse, und eine zeitlich begrenzte Aktion lief; prüfen Sie vor dem Kauf die Preisseite.',
         ],
       },
       tradeOffs: {
@@ -591,8 +636,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vorteil: 'Drei Desktop-Systeme',
-            'Was das im Alltag bedeutet': 'Es gibt Builds für Windows, Apple-Silicon-Macs und Linux.',
-            'Einschränkung / Hinweis': 'Der Mac-Build ist nicht notarisiert; kein Intel-Mac, keine mobile App.',
+            'Was das im Alltag bedeutet': 'Es gibt Builds für Windows, Macs (Apple Silicon und Intel) und Linux.',
+            'Einschränkung / Hinweis': 'Der Mac-Build ist nicht notarisiert und als Beta bezeichnet; keine mobile App.',
           },
           {
             Vorteil: 'Abschaltbare Analysen',
@@ -600,8 +645,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Einschränkung / Hinweis': 'Sie sind standardmäßig aktiv; Modell-Download und Update-Prüfung gelten nicht als abschaltbar.',
           },
           {
+            Vorteil: 'Optionale Cloud-Funktionen',
+            'Was das im Alltag bedeutet': 'Ask kann ein Cloud-Modell Ihrer Wahl nutzen; der Agenten-Zugriff ist eine Pro-Option.',
+            'Einschränkung / Hinweis': 'Sie senden Fragen oder Textauszüge nach außen, sobald sie eingeschaltet sind.',
+          },
+          {
             Vorteil: 'Aktuelle Veröffentlichungen',
-            'Was das im Alltag bedeutet': 'Version 0.7.40 erschien am 21. November 2026.',
+            'Was das im Alltag bedeutet': 'Version 0.8.11 erschien am 22. Dezember 2026.',
             'Einschränkung / Hinweis': 'Closed Source und noch eine 0.x-Version, die Erfolgsbilanz ist also kurz.',
           },
         ],
@@ -611,7 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixaFind im Vergleich zu Alternativen',
         content: [
-          'Das sind die nächstliegenden Werkzeuge im Verzeichnis: eines, das Dateien sortiert und auch durchsucht, eines, das lokale Dateien durchsucht und mit ihnen chattet, und eine Fotobibliothek mit lokaler KI-Suche.',
+          'Das sind die nächstliegenden Werkzeuge im Verzeichnis (eines, das Dateien sortiert und auch durchsucht, eines, das lokale Dateien durchsucht und mit ihnen chattet, und eine Fotobibliothek mit lokaler KI-Suche) sowie zwei außerhalb davon. Wenn Sie nur Dateinamen brauchen, findet Everything von [voidtools](https://www.voidtools.com/) laut eigener Seite Dateien und Ordner sofort nach Namen; PromptQuorum hat Lizenz und Preis nicht gelesen.',
         ],
         columns: ['App', 'Plattformen', 'Preis und Lizenz', 'Rolle', 'Wichtigster Unterschied'],
         rows: [
@@ -643,8 +693,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Rolle: 'Bildbibliothek mit lokaler KI-Suche',
             'Wichtigster Unterschied': 'Nur Fotos; Tagging und Gesichtssuche',
           },
+          {
+            App: '[Synology Deep Search](https://www.synology.com/de-de/products/deep-search)',
+            Plattformen: 'Windows 11, macOS 15 (Apple Silicon)',
+            'Preis und Lizenz': '30 Tage Test, dann einmalig 49,99 USD; proprietär',
+            Rolle: 'Lokale KI-Suche für Dateien und Fotos',
+            'Wichtigster Unterschied': 'Braucht 16 GB RAM; nennt 12 Sprachen, darunter Deutsch',
+          },
+          {
+            App: '[Windows-Suche auf Copilot+ PCs](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)',
+            Plattformen: 'Windows 11 auf Copilot+ PCs',
+            'Preis und Lizenz': 'Teil von Windows; proprietär',
+            Rolle: 'Datei beschreiben in Explorer, Taskleiste',
+            'Wichtigster Unterschied': 'Braucht NPU über 40 TOPS; keine Zusatz-App',
+          },
         ],
-        note: 'Plattform-, Preis- und Funktionsangaben zu Apps von Drittanbietern ändern sich häufig. Prüfen Sie die aktuellen Angaben auf der Seite des jeweiligen Projekts, bevor Sie sich entscheiden.',
+        note: 'Plattform-, Preis- und Funktionsangaben zu Apps von Drittanbietern ändern sich häufig. Prüfen Sie die aktuellen Angaben auf der Seite des jeweiligen Projekts, bevor Sie sich entscheiden. Die Angaben zu Synology und Microsoft stammen von deren Seiten, gelesen am 23. Dezember 2026.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -652,7 +716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Menschen, die Dateien nicht über den Namen finden.** Beschreiben Sie stattdessen ein Dokument oder Foto.',
           '**Datenschutzbewusste Desktop-Nutzer.** Modelle und Index bleiben laut Hersteller auf dem Computer, mit einem Gratis-Tarif zum Ausprobieren.',
-          '**Zuerst Windows-Nutzer.** Die GPU-Option und die Repository-Beschreibung konzentrieren sich auf Windows.',
+          '**Zuerst Windows-Nutzer.** Die GPU-Option, die Repository-Beschreibung und die KI-Seite des Herstellers konzentrieren sich auf Windows, der Mac-Build gilt als Beta.',
           '**Menschen mit gemischten Ordnern.** Dokumente, Fotos und Code werden an einem Ort durchsucht.',
         ],
       },
@@ -661,9 +725,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Für wen PixaFind nicht geeignet ist',
         items: [
           '**Alle, die Open-Source-Code brauchen.** Die Desktop-App ist Closed Source.',
-          '**Menschen, die einen Chat oder einen Dateisortierer wollen.** PixaFind findet Dateien; es chattet nicht und ordnet nicht neu.',
-          '**Intel-Mac- und Smartphone-Nutzer.** Abgedeckt sind nur Apple-Silicon-Macs und Desktops.',
+          '**Menschen, die einen Dateisortierer oder eine vollständige Chat-App wollen.** PixaFind findet Dateien und hat eine Ask-Funktion, benennt sie aber nicht um und ordnet sie nicht neu.',
+          '**Smartphone-Nutzer und alle, die eine fertige Mac-App wollen.** Es gibt keine mobile App, und der Hersteller bezeichnet den Mac-Build als Beta.',
           '**Alle, die keinerlei Netzwerknutzung wollen.** Analysen und Absturzberichte sind standardmäßig aktiv und müssen ausgeschaltet werden.',
+          '**Menschen, die bestätigte nicht-englische Suche brauchen.** Die Seiten des Herstellers nennen nicht, in welchen Suchsprachen die Suche funktioniert.',
         ],
       },
       faq: {
@@ -672,23 +737,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Funktioniert PixaFind offline?',
-            a: 'Die Website sagt ja, sobald die KI-Modelle geladen sind. Der erste Start braucht Internet für den Download, und auch Update-Prüfungen und Lizenz-Anmeldung nutzen das Netzwerk. PromptQuorum hat es nicht offline getestet.',
+            a: 'Die Website sagt ja, sobald die KI-Modelle geladen sind. Der erste Start braucht Internet für den Download, und auch Update-Prüfungen und Lizenz-Anmeldung nutzen das Netzwerk; die optionale Cloud-Ask-Funktion braucht systembedingt Internet. PromptQuorum hat es nicht offline getestet.',
           },
           {
             q: 'Ist PixaFind kostenlos?',
-            a: 'Es gibt einen Gratis-Tarif für 1 Ordner und 2.000 Dateien ohne Konto. Laut Preisseite des Herstellers kostet Pro 12 $ im Monat oder 8 $ im Monat bei jährlicher Zahlung, und eine Lifetime-Lizenz für 249 $ ist eine Einmalzahlung.',
+            a: 'Es gibt einen Gratis-Tarif für 1 Ordner und 2.000 Dateien ohne Konto. Laut Preisseite des Herstellers, gelesen am 23. Dezember 2026, kostet Pro 12 $ im Monat oder 8 $ im Monat bei jährlicher Zahlung, und eine Lifetime-Lizenz für 249 $ ist eine Einmalzahlung.',
           },
           {
             q: 'Sendet PixaFind meine Dateien in die Cloud?',
-            a: 'Die Datenschutzerklärung sagt, dass Ihre Dateien, Fotos oder deren Inhalte nie hochgeladen werden. Sie nennt standardmäßig aktive Nutzungszähler, maskierte Sitzungsaufzeichnungen und Absturzberichte, die sich in den Einstellungen ausschalten lassen. Die App ist Closed Source, PromptQuorum konnte das daher nicht überprüfen.',
+            a: 'Die Datenschutzerklärung (Stand 23. Dezember 2026) sagt, dass Ihre Dateien, Fotos oder deren Inhalte von sich aus nie hochgeladen werden. Sie nennt standardmäßig aktive Nutzungszähler, maskierte Sitzungsaufzeichnungen und Absturzberichte, die sich in den Einstellungen ausschalten lassen, sowie zwei optionale Funktionen (Anfrage an ein Cloud-Modell und KI-Agenten-Zugriff), die nach dem Einschalten Fragen, Dateinamen oder Textauszüge nach außen senden können. Die App ist Closed Source, PromptQuorum konnte das daher nicht überprüfen.',
           },
           {
             q: 'Läuft es auf Mac und Linux?',
-            a: 'Ja: Neben dem Windows-Installer gibt es einen Build für Apple-Silicon-Macs (laut Download-Hinweis des Herstellers von Apple noch nicht notarisiert) sowie Linux-Builds als AppImage und .deb.',
+            a: 'Ja, laut Hersteller: Neben dem Windows-Installer gibt es einen Mac-Build für macOS 13.4 oder neuer in Versionen für Apple Silicon und Intel (von Apple noch nicht notarisiert und auf der Presseseite des Herstellers als Beta bezeichnet) sowie Linux-Builds als AppImage und .deb.',
           },
           {
             q: 'Wer macht PixaFind?',
             a: 'Laut Website wird es von PixaLabs entwickelt. Die von PromptQuorum gelesenen Seiten nennen weder Firmenanschrift noch Land.',
+          },
+          {
+            q: 'In welchen Sprachen kann ich suchen?',
+            a: 'Die Seiten des Herstellers nennen nicht, in welchen Suchsprachen die Suche funktioniert, und die Beispiele sind englisch. Das Änderungsprotokoll (Version 0.7.19) nennt eine optionale sprachübergreifende Dokumentsuche. PromptQuorum hat keine deutschen Suchanfragen getestet; probieren Sie den Gratis-Tarif daher zuerst mit Ihrer Sprache aus.',
+          },
+          {
+            q: 'Kann die Windows-Suche schon nach Bedeutung suchen?',
+            a: 'Laut [Microsoft-Seite](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) (englisch), gelesen am 23. Dezember 2026, lässt die Windows-Suche auf Copilot+ PCs Sie im Explorer, in der Taskleiste und in den Einstellungen beschreiben, was Sie suchen; sie braucht einen PC mit einer NPU über 40 TOPS. Andere Windows-PCs brauchen ein eigenes Werkzeug wie PixaFind. PromptQuorum hat beide nicht verglichen.',
           },
         ],
       },
@@ -696,8 +769,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content: [
-          'PixaFind passt, wenn Sie auf einem Windows-, Mac- oder Linux-Computer Dokumente, Fotos und Code per Beschreibung finden möchten, mit Modellen, die laut Hersteller auf dem Rechner laufen, und einem Gratis-Tarif zum Ausprobieren. Am 21. November 2026 erschien ein Release.',
-          'Die Vorbehalte sind Closed Source, standardmäßig aktive Analysen, die abgeschaltet werden müssen, ein nicht notarisierter Mac-Build, eine junge 0.x-Version und Aussagen, die PromptQuorum nicht prüfen konnte. Probieren Sie den Gratis-Tarif an einem Ordner aus, bevor Sie Ihr Archiv indexieren.',
+          'PixaFind passt, wenn Sie auf einem Windows-, Mac- oder Linux-Computer Dokumente, Fotos und Code per Beschreibung finden möchten, mit Modellen, die laut Hersteller auf dem Rechner laufen, und einem Gratis-Tarif zum Ausprobieren. Am 22. Dezember 2026 erschien Version 0.8.11.',
+          'Die Vorbehalte sind Closed Source, standardmäßig aktive Analysen, die abgeschaltet werden müssen, optionale Cloud-Funktionen, die beim Einschalten Daten nach außen senden, ein nicht notarisierter Mac-Build, den der Hersteller als Beta bezeichnet, eine junge 0.x-Version und Aussagen, die PromptQuorum nicht prüfen konnte. Probieren Sie den Gratis-Tarif an einem Ordner aus, bevor Sie Ihr Archiv indexieren.',
         ],
       },
       sources: {
@@ -705,9 +778,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quellen',
         items: [
           '[PixaFind-Website](https://pixafind.com/) — Funktionen, Plattformen, Preise und FAQ.',
-          '[Datenschutzerklärung](https://pixafind.com/privacy/) — Datenverarbeitung, zuletzt aktualisiert am 19. November 2026.',
-          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — Installer-Dateien und Release-Datum der Version 0.7.40.',
+          '[Datenschutzerklärung](https://pixafind.com/privacy/) — Datenverarbeitung, Stand 23. Dezember 2026, am selben Tag gelesen.',
+          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — Installer-Dateien und Release-Datum (22. Dezember 2026) der Version 0.8.11, gelesen am 23. Dezember 2026.',
           '[Kontaktseite](https://pixafind.com/contact/) — Kontaktdaten des Herstellers.',
+          '[Änderungsprotokoll](https://pixafind.com/changelog/), [Presseseite](https://pixafind.com/press/) und [KI-Fakten-Seite](https://pixafind.com/ai/) — Release-Notizen, Mac-Status und Hinweise des Herstellers zu Telemetrie-Aussagen, gelesen am 23. Dezember 2026.',
+          '[Best Windows file search software](https://pixafind.com/best-windows-file-search-software/) — Vergleich und Speicherwerte des Herstellers selbst, gelesen am 23. Dezember 2026; kein unabhängiger Test.',
+          '[Synology Deep Search](https://www.synology.com/de-de/products/deep-search) und [Microsoft: Dateien schnell finden](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) (englisch) — Alternativen, gelesen am 23. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -726,22 +802,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/pixafind-review-hero-fr.webp',
-    title: 'Test de PixaFind : recherche IA locale pour vos fichiers et photos',
-    seoTitle: 'Test de PixaFind : chercher fichiers et photos par le sens',
-    intro: "PixaFind est une application de bureau qui retrouve des documents, des photos et du code d'après ce qu'ils signifient plutôt que d'après leur nom, grâce à des modèles d'IA qui, selon son site, s'exécutent sur votre propre ordinateur. Vous tapez par exemple « coucher de soleil à la plage » ou « le contrat avec la clause de préavis de 90 jours » et elle renvoie les fichiers correspondants. Ce test couvre les versions Windows, Mac et Linux, les tarifs, la confidentialité, les limites et les alternatives ; PromptQuorum a lu les pages de l'éditeur et la page des versions, mais n'a pas testé l'application.",
-    metaDescription: "Test de PixaFind : recherche IA de fichiers et photos par le sens pour Windows, Mac, Linux, modèles sur votre PC selon l'éditeur. Offre gratuite, tarifs, limites.",
-    twitterDescription: "Test de PixaFind : retrouvez fichiers et photos en les décrivant. Recherche IA locale pour Windows, Mac et Linux. Offre gratuite, tarifs, confidentialité, limites et alternatives.",
+    title: 'Avis sur PixaFind : recherche IA locale pour vos fichiers et photos',
+    seoTitle: 'Avis sur PixaFind : trouver fichiers et photos par le sens',
+    intro: "PixaFind est une application de bureau qui retrouve des documents, des photos et du code d'après ce qu'ils signifient plutôt que d'après leur nom, grâce à des modèles d'IA qui, selon son site, s'exécutent sur votre propre ordinateur. Vous tapez par exemple « coucher de soleil à la plage » ou « le contrat avec la clause de préavis de 90 jours » et elle renvoie les fichiers correspondants. Cet avis couvre les versions Windows, Mac et Linux, les tarifs, la confidentialité, les limites et les alternatives ; PromptQuorum a lu les pages de l'éditeur et la page des versions le 23 décembre 2026, mais n'a pas testé l'application.",
+    metaDescription: 'Avis sur PixaFind : recherche IA de fichiers et photos par le sens sur Windows, Mac, Linux ; modèles sur votre PC selon l\'éditeur. Gratuit, prix.',
+    twitterDescription: "Avis sur PixaFind : retrouvez fichiers et photos en les décrivant. Recherche IA locale pour Windows, Mac et Linux. Offre gratuite, tarifs, confidentialité, limites et alternatives.",
     audience: "Personnes avec de gros dossiers de documents, de photos et de code qui veulent retrouver leurs fichiers en les décrivant, sans les envoyer à un service cloud — couvre l'installation, les tarifs, la confidentialité, les limites et les alternatives.",
     readTime: '7 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'PixaFind review',
     targetKeywords: [
-      'test pixafind',
+      'avis pixafind',
       'pixafind recherche de fichiers ia',
       'recherche sémantique de fichiers windows',
       'recherche de photos ia locale',
@@ -754,18 +830,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: "**PixaFind est une application de bureau pour Windows, Mac et Linux qui retrouve documents, photos et code par le sens, avec des modèles d'IA qui, selon l'éditeur, s'exécutent sur votre ordinateur et y gardent vos fichiers et l'index.** Elle propose une offre gratuite limitée à 1 dossier et 2 000 fichiers, et des formules payantes Pro, Team et Lifetime. Le premier lancement télécharge les modèles, l'éditeur indique que l'analytique et les rapports de plantage sont activés par défaut mais désactivables, et PromptQuorum n'a pas testé l'application.",
+    leadAnswerBlock: "**PixaFind est une application de bureau pour Windows, Mac et Linux qui retrouve documents, photos et code par le sens, avec des modèles d'IA qui, selon l'éditeur, s'exécutent sur votre ordinateur et y gardent vos fichiers et l'index.** Elle propose une offre gratuite limitée à 1 dossier et 2 000 fichiers, et des formules payantes Pro, Team et Lifetime. Le premier lancement télécharge les modèles. Selon les pages de l'éditeur, lues le 23 décembre 2026, l'analytique et les rapports de plantage sont activés par défaut mais désactivables, et deux fonctions facultatives peuvent envoyer des questions ou des extraits de fichiers vers l'extérieur. PromptQuorum n'a pas testé l'application.",
     quickAnswerTop: {
       fr: {
         question: 'PixaFind est-elle une application locale de recherche de fichiers par IA ?',
-        answer: "Selon l'éditeur, oui : le site indique que les modèles d'IA s'exécutent sur votre matériel et que vos fichiers et vos recherches ne quittent jamais votre machine, et la politique de confidentialité précise que l'index est stocké sur l'ordinateur. Les modèles sont téléchargés une seule fois depuis Hugging Face. La politique mentionne aussi des compteurs d'usage, des enregistrements de session masqués et des rapports de plantage activés par défaut, désactivables dans les Paramètres.",
+        answer: "Selon l'éditeur, oui : le site indique que les modèles d'IA s'exécutent sur votre matériel et que vos fichiers et vos recherches ne quittent jamais votre machine, et la politique de confidentialité (version du 23 décembre 2026, lue le même jour) précise que l'index est stocké sur l'ordinateur. Les modèles sont téléchargés une seule fois depuis Hugging Face. La politique mentionne aussi des compteurs d'usage, des enregistrements de session masqués et des rapports de plantage activés par défaut, désactivables dans les Paramètres, ainsi que deux fonctions facultatives, la question à un modèle cloud et l'accès par agents IA, qui transmettent des données à d'autres services une fois activées.",
         bullets: [
           "Elle cherche par le sens dans plus de 76 formats de fichiers, dont PDF, Word, PowerPoint, Excel, EPUB, code source, e-mails et images.",
-          "Gratuit : 1 dossier et 2 000 fichiers, sans compte. Selon la page tarifs de l'éditeur, Pro coûte 12 $ par mois (8 $ par mois en facturation annuelle) ; Lifetime coûte 249 $ en une fois.",
-          "Des versions existent pour Windows 10 ou ultérieur, pour Mac Apple Silicon (selon la note de la page de téléchargement de l'éditeur, pas encore notariée par Apple) et pour Linux ; les besoins indiqués sont 4 GB de RAM et environ 2 GB de disque.",
+          "Gratuit : 1 dossier et 2 000 fichiers, sans compte. Selon la page tarifs de l'éditeur, lue le 23 décembre 2026, Pro coûte 12 $ par mois (8 $ par mois en facturation annuelle) ; Lifetime coûte 249 $ en une fois.",
+          "Des versions existent pour Windows 10 ou ultérieur, pour Mac (macOS 13.4 ou ultérieur, Apple Silicon ou Intel ; pas encore notariée par Apple et qualifiée de bêta sur la page presse de l'éditeur) et pour Linux ; les besoins indiqués sont 4 GB de RAM et environ 2 GB de disque.",
           "L'application de bureau est à code fermé : les affirmations sur la confidentialité ne peuvent pas être vérifiées dans le code.",
+          "Selon la page des versions GitHub de l'éditeur, lue le 23 décembre 2026, la dernière version est la 0.8.11, publiée le 22 décembre 2026.",
         ],
-        updatedDate: '2026-11-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -802,11 +879,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          "Affirmation locale : les modèles et l'index restent sur l'ordinateur ; le téléchargement des modèles, les vérifications de mises à jour, la connexion à la licence et, sauf désactivation, l'analytique et les rapports de plantage utilisent Internet.",
+          "Affirmation locale : les modèles et l'index restent sur l'ordinateur ; le téléchargement des modèles, les vérifications de mises à jour, la connexion à la licence et, sauf désactivation, l'analytique et les rapports de plantage utilisent Internet, et deux fonctions facultatives peuvent envoyer des données vers l'extérieur.",
           "Éditeur : PixaLabs ; aucune adresse d'entreprise ni aucun pays n'est indiqué sur les pages lues par PromptQuorum.",
-          "Maintenance : la version 0.7.40 est sortie le 21 novembre 2026, ce qui indique un développement récent, mais il s'agit encore d'une version 0.x.",
-          "Coût : gratuit pour 1 dossier et 2 000 fichiers ; selon l'éditeur, Pro, Team et une formule Lifetime à 249 $ lèvent les limites.",
-          "Lacunes : code fermé, pas de test pratique par PromptQuorum, une version Mac non notariée et pas d'application mobile.",
+          "Maintenance : la version 0.8.11 est sortie le 22 décembre 2026, ce qui indique un développement récent, mais il s'agit encore d'une version 0.x.",
+          "Coût : gratuit pour 1 dossier et 2 000 fichiers ; selon l'éditeur, lu le 23 décembre 2026, Pro, Team et une formule Lifetime à 249 $ lèvent les limites.",
+          "Lacunes : code fermé, pas de test pratique par PromptQuorum, une version Mac non notariée que l'éditeur qualifie de bêta, et pas d'application mobile.",
         ],
       },
       getItPixafind: {
@@ -823,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plateforme: 'Mac',
-            'Où le trouver': "[Télécharger pour Mac](https://pixafind.com/download/mac/) — Apple Silicon (M1 ou plus récent) ; non notariée, voir la note du site",
+            'Où le trouver': '[Apple Silicon](https://pixafind.com/download/mac/) ou [Intel](https://pixafind.com/download/mac_x64/), macOS 13.4+ ; non notariée',
           },
           {
             Plateforme: 'Linux',
@@ -849,7 +926,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "PixaFind en un coup d'œil",
         columns: ['Attribut', 'PixaFind'],
         rows: [
-          { Attribut: 'Plateforme', PixaFind: 'Windows 10+, Mac Apple Silicon, bureau Linux' },
+          { Attribut: 'Plateforme', PixaFind: 'Windows 10+, Mac (Apple Silicon ou Intel), bureau Linux' },
+          { Attribut: 'Dernière version', PixaFind: '0.8.11, 22 décembre 2026' },
           { Attribut: 'Prix', PixaFind: 'Offre gratuite ; Pro dès 8 $ par mois ; Lifetime 249 $' },
           { Attribut: 'Licence', PixaFind: 'Propriétaire, code fermé' },
           { Attribut: 'Exécution', PixaFind: "Sur votre ordinateur, selon l'éditeur ; téléchargement des modèles via Internet" },
@@ -858,15 +936,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Attribut: 'Limite gratuite', PixaFind: '1 dossier et 2 000 fichiers, sans compte' },
           { Attribut: 'Éditeur', PixaFind: 'PixaLabs' },
         ],
-        note: "Une absence de mention sur le site de l'éditeur signifie « inconnu », pas « non pris en charge ». Les prix sont les tarifs publics de l'éditeur, en dollars américains ; consultez sa page tarifs avant d'acheter.",
+        note: "Une absence de mention sur le site de l'éditeur signifie « inconnu », pas « non pris en charge ». Les prix sont les tarifs publics de l'éditeur, en dollars américains, lus le 23 décembre 2026, hors taxe locale ajoutée à la caisse ; les prix en France peuvent varier. Consultez sa page tarifs avant d'acheter.",
       },
       whatIsPixafind: {
         id: 'what-is-pixafind',
         title: "Ce qu'est PixaFind",
         content: [
           "**PixaFind est une application de recherche qui lit ce que contiennent vos fichiers, pas seulement leurs noms.** Vous choisissez les dossiers à indexer, l'application construit un index en arrière-plan à faible priorité, puis une barre de recherche renvoie les documents, photos et morceaux de code correspondant à votre description. Un clic sur une image peut aussi retrouver des images similaires.",
-          "Elle ne discute pas avec vos fichiers et ne les réorganise pas : c'est un outil de recherche. Pour trier et renommer un dossier, ou discuter avec vos documents, voyez les alternatives ci-dessous.",
-          "Ce test s'appuie sur le site, la politique de confidentialité et la page des versions GitHub. PromptQuorum n'a ni installé ni testé PixaFind : la qualité de recherche, la vitesse et l'affirmation de résultats en moins de 100 millisecondes une fois l'index construit sont donc des déclarations de l'éditeur.",
+          "Elle ne réorganise ni ne renomme vos fichiers : c'est un outil de recherche, avec une fonction Ask pour poser des questions sur vos fichiers qui, selon l'éditeur, utilise par défaut un modèle local et un modèle cloud seulement si vous l'activez. Pour trier et renommer un dossier, ou pour une application de chat complète sur vos documents, voyez les alternatives ci-dessous.",
+          "Cet avis s'appuie sur le site, la politique de confidentialité (version du 23 décembre 2026), le journal des modifications de l'éditeur et la page des versions GitHub, lus le 23 décembre 2026. PromptQuorum n'a ni installé ni testé PixaFind : la qualité de recherche, la vitesse et l'affirmation de résultats en moins de 100 millisecondes une fois l'index construit sont donc des déclarations de l'éditeur.",
         ],
       },
       howToGetStarted: {
@@ -878,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: "Installer l'application",
-            whyItMatters: "Téléchargez l'installateur de votre système depuis le tableau « Obtenir PixaFind » ci-dessus ; sur Mac, suivez l'étape ponctuelle décrite par le site, car la version n'est pas notariée. Une application non notariée n'a pas passé le contrôle antimalware automatique d'Apple ; ne l'installez que si vous faites confiance à la source.",
+            whyItMatters: "Téléchargez l'installateur de votre système depuis le tableau « Obtenir PixaFind » ci-dessus ; sur Mac (macOS 13.4 ou ultérieur), suivez l'étape ponctuelle décrite par le site, car la version n'est pas notariée. Une application non notariée n'a pas passé le contrôle antimalware automatique d'Apple ; ne l'installez que si vous faites confiance à la source. Sous Windows, selon la page d'accueil de l'éditeur, un encadré bleu d'avertissement peut apparaître : choisissez Informations complémentaires, puis Exécuter quand même. Le journal des modifications (version 0.7.62) ajoute des étapes pour les problèmes de Smart App Control, d'antivirus et de Visual C++.",
           },
           {
             title: 'Laisser les modèles se télécharger',
@@ -898,7 +976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Fonctionnalités',
         content: [
-          "**L'ensemble des fonctions est centré sur la recherche de fichiers par le sens.** Tout ce qui suit provient du site et de la politique de confidentialité de l'éditeur.",
+          "**L'ensemble des fonctions est centré sur la recherche de fichiers par le sens.** Tout ce qui suit provient du site, de la politique de confidentialité et du journal des modifications de l'éditeur, lus le 23 décembre 2026.",
         ],
         items: [
           "**Recherche sémantique de texte.** Elle lit l'intérieur de plus de 76 formats, dont PDF, Word, PowerPoint, Excel, EPUB, code source et e-mails, et retrouve le sens, pas seulement les mots-clés.",
@@ -906,23 +984,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Indexation en arrière-plan.** L'indexation s'exécute à faible priorité ; un GPU est optionnel sous Windows. Selon l'éditeur, les recherches répondent en moins de 100 millisecondes une fois l'index construit.",
           "**Contrôle des dossiers.** Vous choisissez les dossiers indexés ; l'index est stocké dans le dossier de données de l'application sur votre ordinateur.",
           "**Plusieurs PC.** Pro couvre jusqu'à 3 PC et Lifetime jusqu'à 2 ; Team ajoute des postes avec une seule facture.",
+          '**Personnes et doublons.** Selon le journal des modifications, l\'application peut regrouper des photos par visages, chercher par @nom, trouver les fichiers en double et regrouper des photos par voyages.',
+          '**Texte dans les images et parole.** Selon l\'éditeur, Pro ajoute la recherche de texte dans les captures d\'écran et les PDF numérisés ainsi que la recherche vocale dans les vidéos ; des programmes supplémentaires (Tesseract sous Windows, ffmpeg) sont alors téléchargés depuis GitHub.',
+          '**Ask et accès par agents IA.** Une fonction Ask répond aux questions sur vos fichiers. Interroger un modèle cloud et laisser des agents IA comme Claude ou ChatGPT chercher via PixaFind sont facultatifs selon la politique ; l\'accès par agents IA est une fonction Pro, désactivée par défaut.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'Modèles et matériel',
         content: [
-          "**PixaFind fournit ses propres modèles d'IA, téléchargés depuis Hugging Face au premier lancement.** Le site ne les nomme pas : les modèles utilisés et la qualité de leur recherche ne sont donc pas documentés ici.",
-          "Les besoins indiqués sont 4 GB de RAM et environ 2 GB d'espace disque, les modèles s'exécutant sur le CPU ou, en option sous Windows, sur le GPU. PromptQuorum n'a reproduit aucune mesure de vitesse ou de précision.",
+          "**PixaFind fournit ses propres modèles d'IA, téléchargés depuis Hugging Face au premier lancement, avec le miroir communautaire [hf-mirror.com](https://hf-mirror.com/) en secours.** Le site ne les nomme pas. Le README GitHub de l'éditeur, modifié pour la dernière fois en août 2026, quand l'application n'existait que pour Windows, cite SigLIP2 pour la recherche d'images et DINOv3 pour les images similaires ; les modèles de la version actuelle ne sont donc pas confirmés.",
+          "Les besoins indiqués sont 4 GB de RAM et environ 2 GB d'espace disque, les modèles s'exécutant sur le CPU ou, en option sous Windows, sur le GPU. La page de comparaison de l'éditeur indique un test réalisé par ses soins le 25 octobre 2026 avec la version 0.7.3 sur un serveur Windows de 4 vCPU, 16 GB de RAM et sans GPU : environ 725 MB de mémoire au repos, 2,6 GB avec les modèles chargés et environ 0,8 seconde par recherche par défaut. PromptQuorum n'a pas reproduit ces mesures.",
+          'Les exemples de l\'éditeur sont en anglais et ses pages n\'indiquent pas quelles langues de requête fonctionnent ; considérez donc les requêtes en français comme non confirmées. Le journal des modifications mentionne une recherche de documents multilingue facultative (version 0.7.19). À titre de comparaison, la [page française de Synology](https://www.synology.com/fr-fr/products/deep-search), lue le 23 décembre 2026, cite 12 langues pour Deep Search, dont le français. Essayez d\'abord votre langue avec l\'offre gratuite.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Confidentialité, licence et coût',
         content: [
-          "**La politique de confidentialité indique que PixaFind cherche dans vos fichiers sur votre propre ordinateur et n'envoie jamais vos fichiers, vos photos ni leur contenu.** L'index reste dans le dossier de données de l'application. Le site ajoute qu'aucune clé d'API n'est nécessaire.",
-          "La politique énumère aussi les connexions que l'application peut établir : le téléchargement ponctuel des modèles depuis Hugging Face, une vérification des mises à jour sur GitHub (GitHub voit votre adresse IP), et l'activation ou la connexion de la licence, qui envoie la clé de licence, un hachage irréversible de l'identifiant de la machine et le système d'exploitation. Les compteurs d'usage (PostHog), les enregistrements de session masqués (PostHog) et les rapports de plantage (Sentry) sont activés par défaut, peuvent être désactivés dans les Paramètres, sous Données et confidentialité, et ne contiennent, selon la politique, ni texte de recherche ni contenu de fichiers. La politique a été mise à jour pour la dernière fois le 19 novembre 2026.",
-          "L'application de bureau est à code fermé : rien de tout cela ne peut être vérifié dans le code, et PromptQuorum n'a pas inspecté le trafic réseau. L'offre gratuite couvre 1 dossier et 2 000 fichiers, sans compte. Pro coûte 12 $ par mois ou 8 $ par mois en facturation annuelle ; Team coûte 15 $ par poste et par mois, ou 12 $ en facturation annuelle, avec 3 postes minimum ; Lifetime coûte 249 $ en une fois pour une personne sur 2 PC au plus (prix en dollars américains, tels qu'indiqués par l'éditeur).",
+          "**La politique de confidentialité (version du 23 décembre 2026, lue le même jour) indique que PixaFind cherche dans vos fichiers sur votre propre ordinateur et n'envoie jamais de lui-même vos fichiers, vos photos ni leur contenu.** L'index reste dans le dossier de données de l'application. Le site ajoute qu'aucune clé d'API n'est nécessaire.",
+          "La politique énumère aussi les connexions que l'application peut établir : le téléchargement des modèles depuis Hugging Face (avec hf-mirror.com en secours), le téléchargement à la demande de programmes supplémentaires depuis GitHub, une vérification des mises à jour sur GitHub (GitHub voit votre adresse IP), et l'activation ou la connexion de la licence, qui envoie la clé de licence, un hachage irréversible de l'identifiant de la machine et le système d'exploitation. Les compteurs d'usage et les enregistrements de session masqués (PostHog, serveurs aux États-Unis) ainsi que les rapports de plantage (Sentry) sont activés par défaut, peuvent être désactivés dans les Paramètres, sous Données et confidentialité, et ne contiennent, selon la politique, ni texte de recherche ni contenu de fichiers. La politique précise qu'un rapport de plantage peut nommer un fichier et que son filtre de journaux fonctionne par règles sans garantir de repérer chaque mot ; les versions antérieures à 0.6.13 n'ont pas cet interrupteur.",
+          'Deux fonctions facultatives changent la donne. Ask avec un modèle cloud envoie votre question et les noms ou extraits de fichiers correspondants à un fournisseur de votre choix, avec votre propre clé (OpenRouter, Gemini, OpenAI, Anthropic ou un serveur personnalisé). L\'accès par agents IA, une fonction Pro désactivée par défaut, permet à des outils comme Claude, ChatGPT, Cursor ou Copilot de chercher via PixaFind. Le README GitHub et la description du dépôt parlent de zéro télémétrie, alors que la politique et la page IA de l\'éditeur décrivent l\'analytique ci-dessus ; cet avis suit la politique.',
+          "L'application de bureau est à code fermé : rien de tout cela ne peut être vérifié dans le code, et PromptQuorum n'a pas inspecté le trafic réseau. Selon la page tarifs de l'éditeur, lue le 23 décembre 2026 : l'offre gratuite couvre 1 dossier et 2 000 fichiers, sans compte ; Pro coûte 12 $ par mois ou 8 $ par mois en facturation annuelle (96 $) pour 3 PC au plus ; Team coûte 12 $ par poste et par mois, ou 96 $ par poste en facturation annuelle, avec 3 postes minimum ; Lifetime coûte 249 $ en une fois pour une personne sur 2 PC au plus. Les prix sont en dollars américains, hors taxe locale ajoutée à la caisse, et une promotion limitée dans le temps était affichée ; consultez la page tarifs avant d'acheter.",
         ],
       },
       tradeOffs: {
@@ -948,8 +1031,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Avantage: 'Trois systèmes de bureau',
-            "Ce que cela donne à l'usage": 'Des versions existent pour Windows, Mac Apple Silicon et Linux.',
-            'Limite / réserve': "Version Mac non notariée ; pas de Mac Intel ni d'application mobile.",
+            "Ce que cela donne à l'usage": 'Des versions existent pour Windows, Mac (Apple Silicon et Intel) et Linux.',
+            'Limite / réserve': "Version Mac non notariée et qualifiée de bêta ; pas d'application mobile.",
           },
           {
             Avantage: 'Analytique désactivable',
@@ -957,8 +1040,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limite / réserve': "Ils sont activés par défaut, et le téléchargement des modèles et la vérification des mises à jour ne sont pas décrits comme désactivables.",
           },
           {
+            Avantage: 'Fonctions cloud facultatives',
+            "Ce que cela donne à l'usage": 'Ask peut utiliser un modèle cloud de votre choix ; l\'accès agents est une option Pro.',
+            'Limite / réserve': 'Elles envoient des questions ou des extraits vers l\'extérieur une fois activées.',
+          },
+          {
             Avantage: 'Versions récentes',
-            "Ce que cela donne à l'usage": 'La version 0.7.40 est sortie le 21 novembre 2026.',
+            "Ce que cela donne à l'usage": 'La version 0.8.11 est sortie le 22 décembre 2026.',
             'Limite / réserve': "Code fermé et encore une version 0.x : l'historique est court.",
           },
         ],
@@ -968,7 +1056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixaFind face aux alternatives',
         content: [
-          "Voici les outils les plus proches du répertoire : un qui trie les fichiers et les recherche aussi, un qui recherche et discute avec des fichiers locaux, et une photothèque avec recherche IA locale.",
+          "Voici les outils les plus proches du répertoire (un qui trie les fichiers et les recherche aussi, un qui recherche et discute avec des fichiers locaux, une photothèque avec recherche IA locale) et deux autres hors répertoire. Si vous n'avez besoin que des noms de fichiers, Everything de [voidtools](https://www.voidtools.com/) localise, selon son site, fichiers et dossiers par leur nom instantanément ; PromptQuorum n'a lu ni sa licence ni son prix.",
         ],
         columns: ['Application', 'Plateformes', 'Prix et licence', 'Rôle', 'Différence clé'],
         rows: [
@@ -1000,8 +1088,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Rôle: 'Photothèque avec recherche IA locale',
             'Différence clé': 'Photos seulement ; étiquetage et recherche de visages',
           },
+          {
+            Application: '[Synology Deep Search](https://www.synology.com/fr-fr/products/deep-search)',
+            Plateformes: 'Windows 11, macOS 15 (Apple Silicon)',
+            'Prix et licence': 'Essai 30 jours, puis 49,99 USD une fois ; propriétaire',
+            Rôle: 'Recherche IA locale de fichiers et photos',
+            'Différence clé': 'Exige 16 GB de RAM ; cite 12 langues dont le français',
+          },
+          {
+            Application: '[Recherche Windows sur PC Copilot+](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)',
+            Plateformes: 'Windows 11 sur PC Copilot+',
+            'Prix et licence': 'Intégrée à Windows ; propriétaire',
+            Rôle: 'Décrire un fichier dans l\'Explorateur',
+            'Différence clé': 'Exige un NPU de plus de 40 TOPS ; sans appli en plus',
+          },
         ],
-        note: "Les plateformes, les prix et les fonctions des applications tierces changent fréquemment. Vérifiez les détails actuels sur la page de chaque projet avant de décider.",
+        note: "Les plateformes, les prix et les fonctions des applications tierces changent fréquemment. Vérifiez les détails actuels sur la page de chaque projet avant de décider. Les détails de Synology et de Microsoft proviennent de leurs pages, lues le 23 décembre 2026.",
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -1009,7 +1111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "**Personnes qui ne retrouvent pas leurs fichiers par leur nom.** Décrivez plutôt un document ou une photo.",
           "**Utilisateurs de bureau soucieux de confidentialité.** Les modèles et l'index restent sur l'ordinateur, selon l'éditeur, avec une offre gratuite pour essayer.",
-          "**Utilisateurs de Windows d'abord.** L'option GPU et la description du dépôt visent surtout Windows.",
+          "**Utilisateurs de Windows d'abord.** L'option GPU, la description du dépôt et la page IA de l'éditeur visent surtout Windows, la version Mac étant présentée comme bêta.",
           "**Personnes aux dossiers mélangés.** Documents, photos et code sont recherchés au même endroit.",
         ],
       },
@@ -1018,9 +1120,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Pour qui PixaFind n'est pas adapté",
         items: [
           "**Quiconque a besoin d'un code open source.** L'application de bureau est à code fermé.",
-          "**Personnes qui veulent un chat ou un trieur de fichiers.** PixaFind retrouve des fichiers ; il ne discute pas et ne réorganise pas.",
-          "**Utilisateurs de Mac Intel et de téléphones.** Seuls les Mac Apple Silicon et les ordinateurs de bureau sont couverts.",
+          "**Personnes qui veulent un trieur de fichiers ou une application de chat complète.** PixaFind retrouve des fichiers et propose une fonction Ask, mais il ne les renomme ni ne les réorganise.",
+          "**Utilisateurs de téléphones et personnes qui veulent une application Mac aboutie.** Il n'y a pas d'application mobile, et l'éditeur qualifie la version Mac de bêta.",
           "**Quiconque exige zéro utilisation du réseau.** L'analytique et les rapports de plantage sont activés par défaut et doivent être désactivés.",
+          '**Lecteurs qui ont besoin d\'une recherche confirmée dans une autre langue que l\'anglais.** Les pages de l\'éditeur n\'indiquent pas quelles langues de requête fonctionnent.',
         ],
       },
       faq: {
@@ -1029,23 +1132,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PixaFind fonctionne-t-il hors ligne ?',
-            a: "Le site répond oui une fois les modèles d'IA téléchargés. Le premier lancement exige Internet pour le téléchargement, et les vérifications de mises à jour et la connexion à la licence utilisent aussi le réseau. PromptQuorum ne l'a pas testé hors ligne.",
+            a: "Le site répond oui une fois les modèles d'IA téléchargés. Le premier lancement exige Internet pour le téléchargement, et les vérifications de mises à jour et la connexion à la licence utilisent aussi le réseau ; la fonction Ask facultative avec un modèle cloud exige Internet par nature. PromptQuorum ne l'a pas testé hors ligne.",
           },
           {
             q: 'PixaFind est-il gratuit ?',
-            a: "Il existe une offre gratuite pour 1 dossier et 2 000 fichiers, sans compte. Selon la page tarifs de l'éditeur, Pro coûte 12 $ par mois ou 8 $ par mois en facturation annuelle, et une licence Lifetime à 249 $ est un paiement unique.",
+            a: "Il existe une offre gratuite pour 1 dossier et 2 000 fichiers, sans compte. Selon la page tarifs de l'éditeur, lue le 23 décembre 2026, Pro coûte 12 $ par mois ou 8 $ par mois en facturation annuelle, et une licence Lifetime à 249 $ est un paiement unique.",
           },
           {
             q: 'PixaFind envoie-t-il mes fichiers dans le cloud ?',
-            a: "La politique de confidentialité indique qu'il n'envoie jamais vos fichiers, vos photos ni leur contenu. Elle mentionne des compteurs d'usage, des enregistrements de session masqués et des rapports de plantage activés par défaut, désactivables dans les Paramètres. L'application est à code fermé : PromptQuorum n'a pas pu le vérifier.",
+            a: "La politique de confidentialité (version du 23 décembre 2026) indique qu'il n'envoie jamais de lui-même vos fichiers, vos photos ni leur contenu. Elle mentionne des compteurs d'usage, des enregistrements de session masqués et des rapports de plantage activés par défaut, désactivables dans les Paramètres, ainsi que deux fonctions facultatives (Ask avec un modèle cloud et accès par agents IA) qui peuvent envoyer questions, noms de fichiers ou extraits vers l'extérieur une fois activées. L'application est à code fermé : PromptQuorum n'a pas pu le vérifier.",
           },
           {
             q: 'Fonctionne-t-il sur Mac et Linux ?',
-            a: "Oui : une version Mac Apple Silicon (selon la note de la page de téléchargement de l'éditeur, pas encore notariée par Apple) et des versions Linux AppImage et .deb existent, à côté de l'installateur Windows.",
+            a: "Oui, selon l'éditeur : une version Mac pour macOS 13.4 ou ultérieur, en variantes Apple Silicon et Intel (pas encore notariée par Apple et qualifiée de bêta sur la page presse de l'éditeur), et des versions Linux AppImage et .deb existent, à côté de l'installateur Windows.",
           },
           {
             q: 'Qui édite PixaFind ?',
             a: "Le site indique qu'il est créé par PixaLabs. Les pages lues par PromptQuorum ne donnent ni adresse d'entreprise ni pays.",
+          },
+          {
+            q: 'Dans quelles langues puis-je chercher ?',
+            a: 'Les pages de l\'éditeur n\'indiquent pas quelles langues de requête fonctionnent, et ses exemples sont en anglais. Le journal des modifications (version 0.7.19) mentionne une recherche de documents multilingue facultative. PromptQuorum n\'a pas testé de requêtes en français ; essayez donc d\'abord l\'offre gratuite avec votre langue.',
+          },
+          {
+            q: 'Windows sait-il déjà chercher des fichiers par le sens ?',
+            a: 'Selon la [page de Microsoft](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) (en anglais), lue le 23 décembre 2026, la recherche Windows sur les PC Copilot+ permet de décrire ce que vous cherchez dans l\'Explorateur, la barre des tâches et les Paramètres ; elle exige un PC avec un NPU de plus de 40 TOPS. Les autres PC Windows ont besoin d\'un outil distinct comme PixaFind. PromptQuorum n\'a pas comparé les deux.',
           },
         ],
       },
@@ -1053,8 +1164,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          "PixaFind convient si vous voulez retrouver documents, photos et code sur un ordinateur Windows, Mac ou Linux en les décrivant, avec des modèles qui, selon l'éditeur, s'exécutent sur la machine, et une offre gratuite pour l'essayer. Une version est sortie le 21 novembre 2026.",
-          "Les réserves tiennent au code fermé, à une analytique activée par défaut qu'il faut désactiver, à une version Mac non notariée, à une version 0.x récente et à des affirmations que PromptQuorum n'a pas pu vérifier. Essayez l'offre gratuite sur un seul dossier avant d'indexer vos archives.",
+          "PixaFind convient si vous voulez retrouver documents, photos et code sur un ordinateur Windows, Mac ou Linux en les décrivant, avec des modèles qui, selon l'éditeur, s'exécutent sur la machine, et une offre gratuite pour l'essayer. La version 0.8.11 est sortie le 22 décembre 2026.",
+          "Les réserves tiennent au code fermé, à une analytique activée par défaut qu'il faut désactiver, à des fonctions cloud facultatives qui envoient des données vers l'extérieur une fois activées, à une version Mac non notariée et qualifiée de bêta, à une version 0.x récente et à des affirmations que PromptQuorum n'a pas pu vérifier. Essayez l'offre gratuite sur un seul dossier avant d'indexer vos archives.",
         ],
       },
       sources: {
@@ -1062,9 +1173,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         items: [
           '[Site de PixaFind](https://pixafind.com/) — fonctions, plateformes, tarifs et FAQ.',
-          '[Politique de confidentialité](https://pixafind.com/privacy/) — traitement des données, dernière mise à jour le 19 novembre 2026.',
-          "[Versions GitHub](https://github.com/Ishannaik/pixafind-releases/releases) — fichiers d'installation et date de publication de la version 0.7.40.",
+          '[Politique de confidentialité](https://pixafind.com/privacy/) — traitement des données, version du 23 décembre 2026, lue le même jour.',
+          "[Versions GitHub](https://github.com/Ishannaik/pixafind-releases/releases) — fichiers d'installation et date de publication (22 décembre 2026) de la version 0.8.11, lus le 23 décembre 2026.",
           "[Page de contact](https://pixafind.com/contact/) — coordonnées de l'éditeur.",
+          '[Journal des modifications](https://pixafind.com/changelog/), [page presse](https://pixafind.com/press/) et [page de faits pour IA](https://pixafind.com/ai/) — notes de version, statut du Mac et consignes de l\'éditeur sur les affirmations de télémétrie, lus le 23 décembre 2026.',
+          '[Best Windows file search software](https://pixafind.com/best-windows-file-search-software/) — comparaison et mesures de mémoire de l\'éditeur lui-même, lues le 23 décembre 2026 ; pas un test indépendant.',
+          '[Synology Deep Search](https://www.synology.com/fr-fr/products/deep-search) et [Microsoft : trouver des fichiers vite](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) (en anglais) — alternatives, lues le 23 décembre 2026.',
         ],
       },
       relatedReading: {
@@ -1072,8 +1186,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures associées',
         items: [
           "[Test de StratoSort](/fr/power-local-llm/stratosort-review) — une application qui trie les fichiers selon leur contenu et ajoute recherche et chat.",
-          '[Test de Hyperlink (Nexa AI)](/fr/power-local-llm/hyperlink-nexa-review) — recherche et chat sur les fichiers locaux pour Mac et Windows.',
-          "[Test de PixlStash](/fr/power-local-llm/pixlstash-review) — une photothèque avec recherche IA locale.",
+          '[Avis sur Hyperlink (Nexa AI)](/fr/power-local-llm/hyperlink-nexa-review) — recherche et chat sur les fichiers locaux pour Mac et Windows.',
+          "[Analyse de PixlStash](/fr/power-local-llm/pixlstash-review) — une photothèque avec recherche IA locale.",
           "[Le répertoire complet des logiciels de LLM locaux](/fr/directory) — un répertoire plus large des outils d'IA locale, toutes plateformes.",
         ],
       },
@@ -1083,13 +1197,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/pixafind-review-hero-ja.webp',
     title: 'PixaFind レビュー：ファイルと写真を探すローカルAI検索アプリ',
     seoTitle: 'PixaFind レビュー：意味でファイルと写真を検索',
-    intro: 'PixaFindは、ファイル名ではなく意味でドキュメント、写真、コードを探すデスクトップアプリで、公式サイトによると、AIモデルはお使いのコンピューター上で動作します。「ビーチの夕日」や「解約予告期間が90日の契約書」のように入力すると、一致するファイルが表示されます。このレビューでは、Windows・Mac・Linux版、料金、プライバシー、制限、代替ツールをまとめます。PromptQuorumは開発元のページとリリースページを読みましたが、アプリ自体は試していません。',
+    intro: 'PixaFindは、ファイル名ではなく意味でドキュメント、写真、コードを探すデスクトップアプリで、公式サイトによると、AIモデルはお使いのコンピューター上で動作します。「ビーチの夕日」や「解約予告期間が90日の契約書」のように入力すると、一致するファイルが表示されます。このレビューでは、Windows・Mac・Linux版、料金、プライバシー、制限、代替ツールをまとめます。PromptQuorumは開発元のページとリリースページを2026年12月23日に読み取りましたが、アプリ自体は試していません。',
     metaDescription: 'PixaFindのレビュー：Windows・Mac・Linux向けの、意味でファイルと写真を探すAI検索。開発元によるとモデルはPC上で動作。無料枠、料金、プライバシー、制限を解説。',
     twitterDescription: 'PixaFindのレビュー：説明するだけでファイルや写真を探せるローカルAI検索。Windows・Mac・Linux対応。無料枠、料金、プライバシー、制限、代替ツールを解説します。',
     audience: 'ドキュメント、写真、コードの大きなフォルダーを持ち、クラウドにアップロードせずに説明するだけでファイルを探したい方向け。インストール、料金、プライバシー、制限、代替ツールを扱います。',
@@ -1111,18 +1225,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFindは、Windows・Mac・Linux向けのデスクトップアプリで、ドキュメント、写真、コードを意味で探します。開発元によると、AIモデルはお使いのコンピューター上で動作し、ファイルとインデックスもそこにとどまります。** 1フォルダー・2,000ファイルまでの無料枠と、有料のPro、Team、Lifetimeプランがあります。初回起動時にモデルをダウンロードし、開発元はアナリティクスとクラッシュレポートを既定でオン（切り替え可能）としており、PromptQuorumはアプリを試していません。',
+    leadAnswerBlock: '**PixaFindは、Windows・Mac・Linux向けのデスクトップアプリで、ドキュメント、写真、コードを意味で探します。開発元によると、AIモデルはお使いのコンピューター上で動作し、ファイルとインデックスもそこにとどまります。** 1フォルダー・2,000ファイルまでの無料枠と、有料のPro、Team、Lifetimeプランがあります。初回起動時にモデルをダウンロードします。開発元のページ（2026年12月23日に読み取り）によると、アナリティクスとクラッシュレポートは既定でオン（切り替え可能）で、任意の2機能は質問やファイルの一部を外部に送ることがあります。PromptQuorumはアプリを試していません。',
     quickAnswerTop: {
       ja: {
         question: 'PixaFindはローカルで動くAIファイル検索アプリですか？',
-        answer: '開発元によると、そうです。公式サイトにはAIモデルがお使いのハードウェア上で動作し、ファイルや検索がマシンの外に出ないと書かれており、プライバシーポリシーにはインデックスがコンピューター内に保存されると記載されています。モデルはHugging Faceから1回だけダウンロードされます。ポリシーには、利用状況の集計、マスクされたセッション録画、クラッシュレポートが既定でオンで、設定からオフにできるとも記載されています。',
+        answer: '開発元によると、そうです。公式サイトにはAIモデルがお使いのハードウェア上で動作し、ファイルや検索がマシンの外に出ないと書かれており、プライバシーポリシー（2026年12月23日付、同日に読み取り）にはインデックスがコンピューター内に保存されると記載されています。モデルはHugging Faceから1回だけダウンロードされます。ポリシーには、利用状況の集計、マスクされたセッション録画、クラッシュレポートが既定でオンで、設定からオフにできるとも記載されています。さらに、オンにするとデータを他のサービスに渡す任意の2機能（クラウドモデルへの質問とAIエージェントからのアクセス）も挙げられています。',
         bullets: [
           'PDF、Word、PowerPoint、Excel、EPUB、ソースコード、メール、画像を含む76種類以上の形式を、意味で検索します。',
-          '無料：1フォルダー、2,000ファイル、アカウント不要。開発元の料金ページによると、Proは月額12ドル（年払いなら月額8ドル）、Lifetimeは249ドルの買い切りです。',
-          'Windows 10以降、Apple Silicon Mac（開発元のダウンロード案内によると、Appleの公証はまだ受けていません）、Linux版があり、必要な環境はRAM 4GBとディスク約2GBと記載されています。',
+          '無料：1フォルダー、2,000ファイル、アカウント不要。開発元の料金ページ（2026年12月23日に読み取り）によると、Proは月額12ドル（年払いなら月額8ドル）、Lifetimeは249ドルの買い切りです。',
+          'Windows 10以降、Mac（macOS 13.4以降、Apple SiliconまたはIntel。Appleの公証はまだ受けておらず、開発元のプレスページではベータとされています）、Linux版があり、必要な環境はRAM 4GBとディスク約2GBと記載されています。',
           'デスクトップアプリはクローズドソースのため、プライバシーに関する主張はコードで確認できません。',
+          '開発元のGitHubリリースページ（2026年12月23日に読み取り）によると、最新リリースはバージョン0.8.11で、2026年12月22日に公開されました。',
         ],
-        updatedDate: '2026-11-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1159,11 +1274,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'ローカルの主張：モデルとインデックスはコンピューター内にとどまります。モデルのダウンロード、更新の確認、ライセンスのサインイン、そしてオフにしない限りアナリティクスとクラッシュレポートでインターネットが使われます。',
+          'ローカルの主張：モデルとインデックスはコンピューター内にとどまります。モデルのダウンロード、更新の確認、ライセンスのサインイン、そしてオフにしない限りアナリティクスとクラッシュレポートでインターネットが使われ、任意の2機能はデータを外部に送ることがあります。',
           '開発元：PixaLabs。PromptQuorumが読んだページには、会社の住所も国も記載がありません。',
-          'メンテナンス：バージョン0.7.40が2026年11月21日にリリースされ、最近も開発が行われていることがわかりますが、まだ0.xのバージョンです。',
-          '費用：1フォルダー・2,000ファイルまでは無料。開発元によると、Pro、Team、249ドルのLifetimeプランで上限がなくなります。',
-          '不足点：クローズドソースであること、PromptQuorumによる実機テストがないこと、公証を受けていないMac版、モバイルアプリがないことです。',
+          'メンテナンス：バージョン0.8.11が2026年12月22日にリリースされ、最近も開発が行われていることがわかりますが、まだ0.xのバージョンです。',
+          '費用：1フォルダー・2,000ファイルまでは無料。開発元によると（2026年12月23日に読み取り）、Pro、Team、249ドルのLifetimeプランで上限がなくなります。',
+          '不足点：クローズドソースであること、PromptQuorumによる実機テストがないこと、公証を受けておらず開発元がベータとするMac版、モバイルアプリがないことです。',
         ],
       },
       getItPixafind: {
@@ -1180,7 +1295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'プラットフォーム': 'Mac',
-            '入手先': '[Mac版をダウンロード](https://pixafind.com/download/mac/) — Apple Silicon（M1以降）。公証なし、サイトの注記を参照',
+            '入手先': '[Apple Silicon版](https://pixafind.com/download/mac/)または[Intel版](https://pixafind.com/download/mac_x64/) — macOS 13.4以降。公証なし',
           },
           {
             'プラットフォーム': 'Linux',
@@ -1206,7 +1321,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PixaFindの概要',
         columns: ['項目', 'PixaFind'],
         rows: [
-          { '項目': 'プラットフォーム', 'PixaFind': 'Windows 10以降、Apple Silicon Mac、Linuxのデスクトップ' },
+          { '項目': 'プラットフォーム', 'PixaFind': 'Windows 10以降、Mac（Apple SiliconまたはIntel）、Linuxのデスクトップ' },
+          { '項目': '最新リリース', 'PixaFind': '0.8.11、2026年12月22日' },
           { '項目': '価格', 'PixaFind': '無料枠あり。Proは月額8ドルから。Lifetimeは249ドル' },
           { '項目': 'ライセンス', 'PixaFind': 'プロプライエタリ、クローズドソース' },
           { '項目': '実行場所', 'PixaFind': '開発元によるとお使いのPC上。モデルのダウンロードにはインターネットが必要' },
@@ -1215,15 +1331,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': '無料枠の上限', 'PixaFind': '1フォルダーと2,000ファイル、アカウント不要' },
           { '項目': '開発元', 'PixaFind': 'PixaLabs' },
         ],
-        note: '開発元のサイトに記載がない項目は、未対応ではなく不明という意味です。価格は開発元が示す米ドルの定価です。購入前に開発元の料金ページをご確認ください。',
+        note: '開発元のサイトに記載がない項目は、未対応ではなく不明という意味です。価格は開発元が示す米ドルの定価（2026年12月23日に読み取り）で、支払い時に現地の税が加わります。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。購入前に開発元の料金ページをご確認ください。',
       },
       whatIsPixafind: {
         id: 'what-is-pixafind',
         title: 'PixaFindとは',
         content: [
           '**PixaFindは、ファイル名だけでなく中身を読み取る検索アプリです。** インデックス化するフォルダーを選ぶと、アプリが低い優先度でバックグラウンドでインデックスを作成し、検索ボックスに説明を入力すれば一致するドキュメント、写真、コードが表示されます。画像をクリックして、似た画像を探すこともできます。',
-          'ファイルとチャットしたり、整理し直したりはしません。あくまで検索ツールです。フォルダーの整理や名前の付け直し、ドキュメントとのチャットが必要な場合は、下の代替ツールをご覧ください。',
-          'このレビューは、公式サイト、プライバシーポリシー、GitHubのリリースページに基づいています。PromptQuorumはPixaFindをインストールも試用もしていないため、検索の質、速度、インデックス作成後は100ミリ秒未満で結果が返るという主張は、開発元の説明です。',
+          'ファイルの整理や名前の変更はしません。あくまで検索ツールで、ファイルについて質問できるAsk機能があり、開発元によると、既定ではローカルのモデルを使い、クラウドのモデルはオンにした場合だけです。フォルダーの整理や名前の付け直し、ドキュメントとの本格的なチャットアプリが必要な場合は、下の代替ツールをご覧ください。',
+          'このレビューは、公式サイト、プライバシーポリシー（2026年12月23日付）、開発元の変更履歴、GitHubのリリースページに基づいており、すべて2026年12月23日に読み取りました。PromptQuorumはPixaFindをインストールも試用もしていないため、検索の質、速度、インデックス作成後は100ミリ秒未満で結果が返るという主張は、開発元の説明です。',
         ],
       },
       howToGetStarted: {
@@ -1235,7 +1351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'アプリをインストールする',
-            whyItMatters: '上の「PixaFindの入手方法」の表からお使いのシステム用のインストーラーをダウンロードします。Macでは、公証を受けていないため、サイトに書かれている1回限りの手順に従います。公証を受けていないアプリはAppleの自動マルウェアチェックを通過していないため、提供元を信頼できる場合にのみインストールしてください。',
+            whyItMatters: '上の「PixaFindの入手方法」の表からお使いのシステム用のインストーラーをダウンロードします。Mac（macOS 13.4以降）では、公証を受けていないため、サイトに書かれている1回限りの手順に従います。公証を受けていないアプリはAppleの自動マルウェアチェックを通過していないため、提供元を信頼できる場合にのみインストールしてください。Windowsでは、開発元のトップページによると青い警告ボックスが表示されることがあり、「詳細情報」を選んで「実行」を選びます。変更履歴（バージョン0.7.62）には、Smart App Control、ウイルス対策ソフト、Visual C++の問題への対処手順が追加されています。',
           },
           {
             title: 'モデルのダウンロードを待つ',
@@ -1255,7 +1371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: '機能',
         content: [
-          '**機能の中心は、意味でファイルを探すことです。** 以下はすべて、開発元の公式サイトとプライバシーポリシーに基づいています。',
+          '**機能の中心は、意味でファイルを探すことです。** 以下はすべて、開発元の公式サイト、プライバシーポリシー、変更履歴に基づいており、2026年12月23日に読み取りました。',
         ],
         items: [
           '**セマンティックなテキスト検索。** PDF、Word、PowerPoint、Excel、EPUB、ソースコード、メールなど76種類以上の形式の中身を読み取り、キーワードだけでなく意味で一致させます。',
@@ -1263,23 +1379,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**バックグラウンドでのインデックス作成。** インデックス作成は低い優先度で実行され、WindowsではGPUは任意です。開発元によると、インデックス作成後は100ミリ秒未満で検索結果が返ります。',
           '**フォルダーの管理。** インデックス化するフォルダーを選べます。インデックスはお使いのコンピューターのアプリデータフォルダーに保存されます。',
           '**複数のPC。** Proは最大3台、Lifetimeは最大2台のPCに対応し、Teamは席を追加でき、請求は1本にまとまります。',
+          '**人物と重複ファイル。** 変更履歴によると、写真に写った顔でグループ化し、@名前で検索し、重複ファイルを見つけ、写真を旅行ごとにまとめられます。',
+          '**画像内の文字と音声。** 開発元によると、ProではスクリーンショットやスキャンしたPDFの文字検索と動画の音声検索が加わり、必要に応じて追加プログラム（WindowsではTesseract、ffmpeg）がGitHubからダウンロードされます。',
+          '**AskとAIエージェントからのアクセス。** Ask機能はファイルについての質問に答えます。クラウドモデルへの質問と、ClaudeやChatGPTなどのAIエージェントによるPixaFind経由の検索は、ポリシーによると任意で、AIエージェントからのアクセスはPro機能で既定ではオフです。',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'モデルとハードウェア',
         content: [
-          '**PixaFindは独自のAIモデルを備えており、初回起動時にHugging Faceからダウンロードされます。** 公式サイトにはモデル名が書かれていないため、どのモデルを使っているか、検索の精度がどの程度かは、ここでは記載できません。',
-          '必要な環境は、RAM 4GBとディスク約2GBと記載されており、モデルはCPU、またはWindowsでは任意でGPUで動作します。速度や精度の数値は、PromptQuorumは再現していません。',
+          '**PixaFindは独自のAIモデルを備えており、初回起動時にHugging Faceからダウンロードされ、コミュニティのミラー[hf-mirror.com](https://hf-mirror.com/)が代替になります。** 公式サイトにはモデル名が書かれていません。開発元のGitHub READMEは、アプリがWindows専用だった2026年8月に最後に更新されており、画像検索にSigLIP2、類似画像にDINOv3の名前を挙げているため、現行バージョンのモデルは未確認です。',
+          '必要な環境は、RAM 4GBとディスク約2GBと記載されており、モデルはCPU、またはWindowsでは任意でGPUで動作します。開発元の比較ページには、2026年10月25日にバージョン0.7.3で行った自社テスト（4 vCPU、RAM 16GB、GPUなしのWindows Server）として、待機時の使用メモリ約725MB、モデル読み込み時2.6GB、既定の検索1回あたり約0.8秒と記載されています。PromptQuorumはこれらの数値を再現していません。',
+          '開発元の例は英語で、検索に使える言語はページに明記されていないため、日本語での検索は未確認として扱ってください。変更履歴には、任意の多言語ドキュメント検索（バージョン0.7.19）が挙げられています。比較として、[SynologyのDeep Search日本語ページ](https://www.synology.com/ja-jp/products/deep-search)（2026年12月23日に読み取り）には、日本語を含む12言語が挙げられています。まず無料枠でお使いの言語を試してください。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'プライバシー・ライセンス・費用',
         content: [
-          '**プライバシーポリシーには、PixaFindはお使いのコンピューター上でファイルを検索し、ファイル、写真、その中身を決してアップロードしないと記載されています。** インデックスはアプリデータフォルダーにとどまります。公式サイトでは、APIキーは不要だとも説明されています。',
-          'ポリシーには、アプリが行える接続も挙げられています。Hugging Faceからの1回限りのモデルのダウンロード、GitHubでの更新の確認（GitHubにはIPアドレスが見えます）、そしてライセンスの認証またはサインインで、これにはライセンスキー、マシンIDの一方向ハッシュ、オペレーティングシステムが送信されます。利用状況の集計（PostHog）、マスクされたセッション録画（PostHog）、クラッシュレポート（Sentry）は既定でオンで、設定の「データとプライバシー」からオフにでき、ポリシーによると検索テキストやファイルの内容は含まれません。ポリシーの最終更新日は2026年11月19日です。',
-          'デスクトップアプリはクローズドソースのため、これらをコードで確認することはできず、PromptQuorumはネットワーク通信も調べていません。無料枠は、アカウント不要で1フォルダー、2,000ファイルまでです。開発元によると、Proは月額12ドル、年払いなら月額8ドルです。Teamは1席あたり月額15ドル、年払いなら月額12ドルで、最小3席です。Lifetimeは1人・最大2台のPCで249ドルの買い切りです。',
+          '**プライバシーポリシー（2026年12月23日付、同日に読み取り）には、PixaFindはお使いのコンピューター上でファイルを検索し、ファイル、写真、その中身を自らアップロードすることはないと記載されています。** インデックスはアプリデータフォルダーにとどまります。公式サイトでは、APIキーは不要だとも説明されています。',
+          'ポリシーには、アプリが行える接続も挙げられています。Hugging Faceからのモデルのダウンロード（代替としてhf-mirror.com）、GitHubからの追加プログラムの必要時ダウンロード、GitHubでの更新の確認（GitHubにはIPアドレスが見えます）、そしてライセンスの認証またはサインインで、これにはライセンスキー、マシンIDの一方向ハッシュ、オペレーティングシステムが送信されます。利用状況の集計とマスクされたセッション録画（PostHog、米国のサーバー）、クラッシュレポート（Sentry）は既定でオンで、設定の「データとプライバシー」からオフにでき、ポリシーによると検索テキストやファイルの内容は含まれません。ポリシーには、クラッシュレポートにファイル名が含まれることがあること、ログのフィルターはルールで動作し、すべての語を捕捉できる保証はないことも記載されています。バージョン0.6.13より前にはこの切り替えがありません。',
+          '任意の2機能で状況が変わります。クラウドモデルへのAskは、ご自身のキーで選んだ提供元（OpenRouter、Gemini、OpenAI、Anthropic、または独自サーバー）に、質問と一致するファイル名や抜粋を送ります。AIエージェントからのアクセスはPro機能で既定ではオフで、Claude、ChatGPT、Cursor、CopilotなどのツールがPixaFind経由で検索できるようにします。GitHubのREADMEとリポジトリの説明はテレメトリーなしとしていますが、ポリシーと開発元のAI向けページは上記のアナリティクスを説明しており、このレビューはポリシーに従います。',
+          'デスクトップアプリはクローズドソースのため、これらをコードで確認することはできず、PromptQuorumはネットワーク通信も調べていません。開発元の料金ページ（2026年12月23日に読み取り）によると、無料枠はアカウント不要で1フォルダー、2,000ファイルまでです。Proは月額12ドル、年払いなら月額8ドル（年96ドル）で、最大3台のPCに対応します。Teamは1席あたり月額12ドル、年払いなら1席あたり年96ドルで、最小3席です。Lifetimeは1人・最大2台のPCで249ドルの買い切りです。価格は米ドルで、支払い時に現地の税が加わり、期間限定のセールが表示されていました。購入前に料金ページをご確認ください。',
         ],
       },
       tradeOffs: {
@@ -1309,8 +1430,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'メリット': '3つのデスクトップシステム',
-            '実際の使い勝手': 'Windows、Apple Silicon Mac、Linux向けのビルドがあります。',
-            '制限・注意点': 'Mac版は公証を受けておらず、Intel Macとモバイルアプリには対応していません。',
+            '実際の使い勝手': 'Windows、Mac（Apple SiliconとIntel）、Linux向けのビルドがあります。',
+            '制限・注意点': 'Mac版は公証を受けておらずベータとされています。モバイルアプリはありません。',
           },
           {
             'メリット': '切り替え可能なアナリティクス',
@@ -1318,8 +1439,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '制限・注意点': '既定でオンです。モデルのダウンロードと更新の確認は切り替え可能とは説明されていません。',
           },
           {
+            'メリット': '任意のクラウド機能',
+            '実際の使い勝手': 'Askは選んだクラウドモデルを使え、エージェント連携はPro機能です。',
+            '制限・注意点': 'オンにすると質問や抜粋が外部に送られます。',
+          },
+          {
             'メリット': '最近のリリース',
-            '実際の使い勝手': 'バージョン0.7.40が2026年11月21日に公開されました。',
+            '実際の使い勝手': 'バージョン0.8.11が2026年12月22日に公開されました。',
             '制限・注意点': 'クローズドソースで、まだ0.xのバージョンのため、実績は短いです。',
           },
         ],
@@ -1329,7 +1455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixaFindと代替ツールの比較',
         content: [
-          'ディレクトリ内で最も近いツールは、ファイルを整理して検索もできるもの、ローカルのファイルを検索してチャットできるもの、そしてローカルAI検索を備えたフォトライブラリです。',
+          'ディレクトリ内で最も近いツール（ファイルを整理して検索もできるもの、ローカルのファイルを検索してチャットできるもの、ローカルAI検索を備えたフォトライブラリ）に、ディレクトリ外の2つを加えました。ファイル名だけが必要なら、[voidtools](https://www.voidtools.com/)のEverythingは、同社サイトによるとファイルとフォルダーを名前ですぐに見つけます。ライセンスと価格はPromptQuorumは読んでいません。',
         ],
         columns: [
           'アプリ',
@@ -1367,8 +1493,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '役割': 'ローカルAI検索を備えた画像ライブラリ',
             '主な違い': '写真のみ。タグ付けと顔検索',
           },
+          {
+            'アプリ': '[Synology Deep Search](https://www.synology.com/ja-jp/products/deep-search)',
+            '対応': 'Windows 11、macOS 15（Apple Silicon）',
+            '価格とライセンス': '30日間お試し、その後49.99米ドルの買い切り。プロプライエタリ',
+            '役割': 'ファイルと写真のローカルAI検索',
+            '主な違い': 'RAM 16GB必要。日本語を含む12言語を記載',
+          },
+          {
+            'アプリ': '[Copilot+ PCのWindows検索](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)',
+            '対応': 'Copilot+ PC上のWindows 11',
+            '価格とライセンス': 'Windowsの一部。プロプライエタリ',
+            '役割': 'エクスプローラー等で説明して探す',
+            '主な違い': '40 TOPS超のNPUが必要。追加アプリ不要',
+          },
         ],
-        note: 'サードパーティ製アプリの対応環境、価格、機能は頻繁に変わります。決める前に各プロジェクトの公式ページで最新情報をご確認ください。',
+        note: 'サードパーティ製アプリの対応環境、価格、機能は頻繁に変わります。決める前に各プロジェクトの公式ページで最新情報をご確認ください。SynologyとMicrosoftの内容は、各社のページから2026年12月23日に読み取りました。',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -1376,7 +1516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**ファイル名からファイルを探せない人。** 代わりにドキュメントや写真を説明して探せます。',
           '**プライバシーを重視するデスクトップユーザー。** 開発元によると、モデルとインデックスはコンピューター内にとどまり、試せる無料枠もあります。',
-          '**まずWindowsユーザー。** GPUの選択肢やリポジトリの説明は、Windowsを中心にしています。',
+          '**まずWindowsユーザー。** GPUの選択肢、リポジトリの説明、開発元のAI向けページは、Windowsを中心にしており、Mac版はベータとされています。',
           '**種類の混ざったフォルダーを持つ人。** ドキュメント、写真、コードを1か所で検索できます。',
         ],
       },
@@ -1385,9 +1525,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PixaFindが向いていない人',
         items: [
           '**オープンソースのコードが必要な人。** デスクトップアプリはクローズドソースです。',
-          '**チャットやファイル整理ツールがほしい人。** PixaFindはファイルを探すだけで、チャットも整理し直しもしません。',
-          '**Intel Macやスマートフォンのユーザー。** 対応しているのはApple Silicon Macとデスクトップだけです。',
+          '**ファイル整理ツールや本格的なチャットアプリがほしい人。** PixaFindはファイルを探し、Ask機能もありますが、名前の変更や整理し直しはしません。',
+          '**スマートフォンのユーザーや、完成したMacアプリがほしい人。** モバイルアプリはなく、開発元はMac版をベータとしています。',
           '**ネットワーク通信をまったく使いたくない人。** アナリティクスとクラッシュレポートは既定でオンのため、自分でオフにする必要があります。',
+          '**日本語での検索が確認できていることを求める人。** 開発元のページには、検索に使える言語が明記されていません。',
         ],
       },
       faq: {
@@ -1396,23 +1537,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PixaFindはオフラインで動作しますか？',
-            a: '公式サイトには、AIモデルのダウンロード後は動作すると書かれています。初回起動時はダウンロードのためにインターネットが必要で、更新の確認とライセンスのサインインもネットワークを使います。PromptQuorumはオフラインでは試していません。',
+            a: '公式サイトには、AIモデルのダウンロード後は動作すると書かれています。初回起動時はダウンロードのためにインターネットが必要で、更新の確認とライセンスのサインインもネットワークを使い、任意のクラウド版Askは仕組み上インターネットが必要です。PromptQuorumはオフラインでは試していません。',
           },
           {
             q: 'PixaFindは無料ですか？',
-            a: 'アカウント不要で、1フォルダー、2,000ファイルまでの無料枠があります。開発元の料金ページによると、Proは月額12ドル、年払いなら月額8ドルで、249ドルのLifetimeライセンスは1回払いです。',
+            a: 'アカウント不要で、1フォルダー、2,000ファイルまでの無料枠があります。開発元の料金ページ（2026年12月23日に読み取り）によると、Proは月額12ドル、年払いなら月額8ドルで、249ドルのLifetimeライセンスは1回払いです。',
           },
           {
             q: 'PixaFindはファイルをクラウドに送りますか？',
-            a: 'プライバシーポリシーには、ファイル、写真、その中身を決してアップロードしないと記載されています。既定でオンの利用状況の集計、マスクされたセッション録画、クラッシュレポートも挙げられており、設定からオフにできます。アプリはクローズドソースのため、PromptQuorumはこれを確認できませんでした。',
+            a: 'プライバシーポリシー（2026年12月23日付）には、ファイル、写真、その中身を自らアップロードすることはないと記載されています。既定でオンの利用状況の集計、マスクされたセッション録画、クラッシュレポートも挙げられており、設定からオフにできます。さらに、オンにすると質問、ファイル名、抜粋を外部に送ることがある任意の2機能（クラウドモデルへのAskとAIエージェントからのアクセス）も挙げられています。アプリはクローズドソースのため、PromptQuorumはこれを裏づけられませんでした。',
           },
           {
             q: 'MacとLinuxでも動きますか？',
-            a: 'はい。Windows版のインストーラーのほかに、Apple Silicon Mac版（開発元のダウンロード案内によると、Appleの公証はまだ受けていません）と、LinuxのAppImage版および.deb版があります。',
+            a: 'はい、開発元によると、Windows版のインストーラーのほかに、macOS 13.4以降向けのMac版（Apple Silicon版とIntel版。Appleの公証はまだ受けておらず、開発元のプレスページではベータとされています）と、LinuxのAppImage版および.deb版があります。',
           },
           {
             q: 'PixaFindは誰が作っていますか？',
             a: '公式サイトには、PixaLabsが開発したと書かれています。PromptQuorumが読んだページには、会社の住所も国も記載がありません。',
+          },
+          {
+            q: 'どの言語で検索できますか？',
+            a: '開発元のページには、検索に使える言語が明記されておらず、例は英語です。変更履歴（バージョン0.7.19）には、任意の多言語ドキュメント検索が挙げられています。PromptQuorumは日本語での検索を試していないため、まず無料枠でお使いの言語を試してください。',
+          },
+          {
+            q: 'Windowsにはすでに意味での検索がありますか？',
+            a: '[Microsoftのページ](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)（英語、2026年12月23日に読み取り）によると、Copilot+ PCのWindows検索では、エクスプローラー、タスクバー、設定で探したいものを説明できます。40 TOPSを超えるNPUを備えたPCが必要です。それ以外のWindows PCにはPixaFindのような別のツールが必要です。PromptQuorumは両者を比較していません。',
           },
         ],
       },
@@ -1420,8 +1569,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content: [
-          'PixaFindは、Windows・Mac・Linuxのコンピューターで、ドキュメント、写真、コードを説明するだけで探したい方に向いています。開発元によると、モデルはマシン上で動作し、試せる無料枠もあります。2026年11月21日にリリースが公開されました。',
-          '注意点は、クローズドソースであること、オフにする必要がある既定オンのアナリティクス、公証を受けていないMac版、まだ新しい0.xのバージョン、そしてPromptQuorumが確認できなかった主張です。アーカイブ全体をインデックス化する前に、まず1つのフォルダーで無料枠を試してください。',
+          'PixaFindは、Windows・Mac・Linuxのコンピューターで、ドキュメント、写真、コードを説明するだけで探したい方に向いています。開発元によると、モデルはマシン上で動作し、試せる無料枠もあります。2026年12月22日にバージョン0.8.11が公開されました。',
+          '注意点は、クローズドソースであること、オフにする必要がある既定オンのアナリティクス、オンにするとデータを外部に送る任意のクラウド機能、公証を受けておらずベータとされるMac版、まだ新しい0.xのバージョン、そしてPromptQuorumが裏づけを得られなかった主張です。アーカイブ全体をインデックス化する前に、まず1つのフォルダーで無料枠を試してください。',
         ],
       },
       sources: {
@@ -1429,9 +1578,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '情報源',
         items: [
           '[PixaFind公式サイト](https://pixafind.com/) — 機能、対応プラットフォーム、料金、FAQ。',
-          '[プライバシーポリシー](https://pixafind.com/privacy/) — データの扱い。最終更新は2026年11月19日。',
-          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — インストーラーとバージョン0.7.40のリリース日。',
+          '[プライバシーポリシー](https://pixafind.com/privacy/) — データの扱い。2026年12月23日付、同日に読み取り。',
+          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — インストーラーとバージョン0.8.11のリリース日（2026年12月22日）。2026年12月23日に読み取り。',
           '[お問い合わせページ](https://pixafind.com/contact/) — 開発元の連絡先。',
+          '[変更履歴](https://pixafind.com/changelog/)、[プレスページ](https://pixafind.com/press/)、[AI向けファクトページ](https://pixafind.com/ai/) — リリースノート、Macの状況、テレメトリーの主張に関する開発元の方針。2026年12月23日に読み取り。',
+          '[Best Windows file search software](https://pixafind.com/best-windows-file-search-software/) — 開発元自身の比較とメモリの数値。2026年12月23日に読み取り。独立したテストではありません。',
+          '[Synology Deep Search](https://www.synology.com/ja-jp/products/deep-search)と[Microsoft：ファイルをすばやく見つける](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)（英語） — 代替ツール。2026年12月23日に読み取り。',
         ],
       },
       relatedReading: {
@@ -1450,22 +1602,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/pixafind-review-hero-zh.webp',
-    title: 'PixaFind评测：按含义搜索文件和照片的本地AI工具',
-    seoTitle: 'PixaFind评测：按含义搜索文件与照片的本地AI',
-    intro: 'PixaFind是一款桌面应用，按含义而不是文件名来查找文档、照片和代码，据其官网称，所用的AI模型在你自己的电脑上运行。你可以输入“海滩上的日落”或“带有90天通知条款的合同”之类的描述，它会返回匹配的文件。本评测涵盖Windows、Mac和Linux版本、价格、隐私、限制和替代方案；PromptQuorum阅读了开发者的网页和发布页面，但没有测试这款应用。',
-    metaDescription: 'PixaFind评测：适用于Windows、Mac和Linux的AI文件与照片语义搜索，据开发者称模型在本机运行。免费版、价格、隐私与限制。',
-    twitterDescription: 'PixaFind评测：用描述来查找文件和照片，适用于Windows、Mac和Linux的本地AI搜索。免费版、价格、隐私、限制与替代方案。',
+    title: 'PixaFind点评：按含义搜索文件和照片的本地AI工具',
+    seoTitle: 'PixaFind点评：按含义搜索文件与照片的本地AI',
+    intro: 'PixaFind是一款桌面应用，按含义而不是文件名来查找文档、照片和代码，据其官网称，所用的AI模型在你自己的电脑上运行。你可以输入“海滩上的日落”或“带有90天通知条款的合同”之类的描述，它会返回匹配的文件。本点评涵盖Windows、Mac和Linux版本、价格、隐私、限制和替代方案；PromptQuorum于2026年12月23日阅读了开发者的网页和发布页面，但没有测试这款应用。',
+    metaDescription: 'PixaFind点评：适用于Windows、Mac和Linux的AI文件与照片语义搜索，据开发者称模型在本机运行。免费版、价格、隐私与限制。',
+    twitterDescription: 'PixaFind点评：用描述来查找文件和照片，适用于Windows、Mac和Linux的本地AI搜索。免费版、价格、隐私、限制与替代方案。',
     audience: '拥有大量文档、照片和代码文件夹、希望通过描述来查找文件、又不想把文件上传到云服务的用户——涵盖安装、价格、隐私、限制和替代方案。',
     readTime: '阅读约7分钟',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'PixaFind review',
     targetKeywords: [
-      'pixafind 评测',
+      'pixafind 点评',
       'pixafind ai 文件搜索',
       'windows 语义文件搜索',
       '本地 ai 照片搜索',
@@ -1478,18 +1630,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFind是一款适用于Windows、Mac和Linux的桌面应用，按含义查找文档、照片和代码，据开发者称，AI模型在你的电脑上运行，文件和索引也留在本机。** 它提供可处理1个文件夹和2,000个文件的免费版，以及付费的Pro、Team和Lifetime方案。首次启动会下载模型；开发者列出的分析和崩溃报告默认开启，但可以关闭；PromptQuorum没有测试这款应用。',
+    leadAnswerBlock: '**PixaFind是一款适用于Windows、Mac和Linux的桌面应用，按含义查找文档、照片和代码，据开发者称，AI模型在你的电脑上运行，文件和索引也留在本机。** 它提供可处理1个文件夹和2,000个文件的免费版，以及付费的Pro、Team和Lifetime方案。首次启动会下载模型；据开发者网页（读取于2026年12月23日），分析和崩溃报告默认开启但可以关闭，另有两项可选功能会把问题或文件片段发送到外部；PromptQuorum没有测试这款应用。',
     quickAnswerTop: {
       zh: {
         question: 'PixaFind是本地AI文件搜索应用吗？',
-        answer: '据开发者称是：官网说AI模型在你的硬件上运行，你的文件和搜索不会离开你的电脑，隐私政策则说索引保存在本机。模型只需从Hugging Face下载一次。政策还列出了默认开启的使用计数、经过遮蔽的会话录制和崩溃报告，可以在设置中关闭。',
+        answer: '据开发者称是：官网说AI模型在你的硬件上运行，你的文件和搜索不会离开你的电脑，隐私政策（2026年12月23日版，当天读取）则说索引保存在本机。模型只需从Hugging Face下载一次。政策还列出了默认开启的使用计数、经过遮蔽的会话录制和崩溃报告，可以在设置中关闭；此外还有两项可选功能（向云端模型提问和AI智能体访问），开启后会把数据交给其他服务。',
         bullets: [
           '它按含义搜索76种以上的文件格式，包括PDF、Word、PowerPoint、Excel、EPUB、源代码、电子邮件和图片。',
-          '免费版：1个文件夹和2,000个文件，无需账号。据开发者的价格页面，Pro每月12美元（按年付费每月8美元）；Lifetime一次性249美元。',
-          '提供Windows 10或更高版本、Apple Silicon Mac（据开发者下载页说明，尚未通过Apple公证）和Linux版本；官方标明的需求是4 GB内存和约2 GB磁盘空间。',
+          '免费版：1个文件夹和2,000个文件，无需账号。据开发者的价格页面（读取于2026年12月23日），Pro每月12美元（按年付费每月8美元）；Lifetime一次性249美元。',
+          '提供Windows 10或更高版本、Mac（macOS 13.4或更高版本，Apple Silicon或Intel；尚未通过Apple公证，开发者的新闻页称其为测试版）和Linux版本；官方标明的需求是4 GB内存和约2 GB磁盘空间。',
           '桌面应用是闭源的，因此隐私说法无法通过代码核实。',
+          '据开发者的GitHub发布页面（读取于2026年12月23日），最新版本是0.8.11，发布于2026年12月22日。',
         ],
-        updatedDate: '2026-11-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1526,11 +1679,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '本地说法：模型和索引留在电脑上；模型下载、更新检查、许可证登录，以及未关闭时的分析和崩溃报告会使用互联网。',
+          '本地说法：模型和索引留在电脑上；模型下载、更新检查、许可证登录，以及未关闭时的分析和崩溃报告会使用互联网，两项可选功能还可能把数据发送到外部。',
           '开发者：PixaLabs；PromptQuorum阅读的页面没有给出公司地址或所在国家。',
-          '维护状态：版本0.7.40于2026年11月21日发布，表明近期仍有开发，但仍是0.x版本。',
-          '费用：1个文件夹和2,000个文件以内免费；据开发者称，Pro、Team和249美元的Lifetime方案可解除限制。',
-          '不足：闭源，PromptQuorum没有实测，Mac版本未经公证，没有移动应用。',
+          '维护状态：版本0.8.11于2026年12月22日发布，表明近期仍有开发，但仍是0.x版本。',
+          '费用：1个文件夹和2,000个文件以内免费；据开发者称（读取于2026年12月23日），Pro、Team和249美元的Lifetime方案可解除限制。',
+          '不足：闭源，PromptQuorum没有实测，Mac版本未经公证且被开发者称为测试版，没有移动应用。',
         ],
       },
       getItPixafind: {
@@ -1547,7 +1700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '平台': 'Mac',
-            '获取方式': '[下载Mac版](https://pixafind.com/download/mac/) — Apple Silicon（M1或更新）；未经公证，见官网说明',
+            '获取方式': '[Apple Silicon版](https://pixafind.com/download/mac/)或[Intel版](https://pixafind.com/download/mac_x64/)，macOS 13.4+；未经公证',
           },
           {
             '平台': 'Linux',
@@ -1573,7 +1726,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PixaFind概览',
         columns: ['属性', 'PixaFind'],
         rows: [
-          { '属性': '平台', 'PixaFind': 'Windows 10+、Apple Silicon Mac、Linux桌面版' },
+          { '属性': '平台', 'PixaFind': 'Windows 10+、Mac（Apple Silicon或Intel）、Linux桌面版' },
+          { '属性': '最新版本', 'PixaFind': '0.8.11，2026年12月22日' },
           { '属性': '价格', 'PixaFind': '免费版；Pro每月8美元起；Lifetime 249美元' },
           { '属性': '许可', 'PixaFind': '专有，闭源' },
           { '属性': '运行方式', 'PixaFind': '据开发者称在你的电脑上运行；下载模型需要联网' },
@@ -1582,15 +1736,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '属性': '免费额度', 'PixaFind': '1个文件夹和2,000个文件，无需账号' },
           { '属性': '开发者', 'PixaFind': 'PixaLabs' },
         ],
-        note: '开发者网站未提及，表示未知，而不是不支持。价格为开发者公布的美元标价；购买前请查看其价格页面。',
+        note: '开发者网站未提及，表示未知，而不是不支持。价格为开发者公布的美元标价（读取于2026年12月23日），结账时另加当地税费；购买前请查看其价格页面。',
       },
       whatIsPixafind: {
         id: 'what-is-pixafind',
         title: 'PixaFind是什么',
         content: [
           '**PixaFind是一款读取文件内部内容、而不只是文件名的搜索应用。** 你选择要建立索引的文件夹，应用会在后台以低优先级建立索引，之后在搜索框里描述想找的内容，就会返回匹配的文档、照片和代码。点击一张图片，还可以查找相似图片。',
-          '它不会与你的文件对话，也不会重新整理文件：它只是一个查找工具。如果你想整理并重命名文件夹，或与文档对话，请参阅下方的替代方案。',
-          '本评测依据官网、隐私政策和GitHub发布页面。PromptQuorum没有安装或测试PixaFind，因此搜索质量、速度，以及建立索引后结果在100毫秒内返回的说法，均出自开发者自己。',
+          '它不会重新整理或重命名你的文件：它是一个查找工具，带有可就文件提问的Ask功能，据开发者称默认使用本地模型，只有你开启后才使用云端模型。如果你想整理并重命名文件夹，或需要针对文档的完整对话应用，请参阅下方的替代方案。',
+          '本点评依据官网、隐私政策（2026年12月23日版）、开发者的更新日志和GitHub发布页面，均读取于2026年12月23日。PromptQuorum没有安装或测试PixaFind，因此搜索质量、速度，以及建立索引后结果在100毫秒内返回的说法，均出自开发者自己。',
         ],
       },
       howToGetStarted: {
@@ -1602,7 +1756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '安装应用',
-            whyItMatters: '从上方“获取PixaFind”表格中下载适合你系统的安装包；在Mac上，由于该版本未经公证，请按官网描述的一次性步骤操作。未经公证的应用没有通过Apple的自动恶意软件检查，请仅在信任来源时安装。',
+            whyItMatters: '从上方“获取PixaFind”表格中下载适合你系统的安装包；在Mac（macOS 13.4或更高版本）上，由于该版本未经公证，请按官网描述的一次性步骤操作。未经公证的应用没有通过Apple的自动恶意软件检查，请仅在信任来源时安装。在Windows上，据开发者首页称，可能出现蓝色警告框：选择“更多信息”，再选择“仍要运行”。更新日志（版本0.7.62）补充了针对Smart App Control、杀毒软件和Visual C++问题的步骤。',
           },
           {
             title: '等待模型下载',
@@ -1622,7 +1776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: '功能',
         content: [
-          '**功能集中在按含义查找文件。** 以下内容均来自开发者的官网和隐私政策。',
+          '**功能集中在按含义查找文件。** 以下内容均来自开发者的官网、隐私政策和更新日志，读取于2026年12月23日。',
         ],
         items: [
           '**语义文本搜索。** 它读取76种以上格式的内部内容，包括PDF、Word、PowerPoint、Excel、EPUB、源代码和电子邮件，不只匹配关键词，也匹配含义。',
@@ -1630,23 +1784,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**后台索引。** 索引以低优先级运行；Windows上GPU可选。据开发者称，索引建好后搜索结果在100毫秒内返回。',
           '**文件夹控制。** 由你选择为哪些文件夹建立索引；索引保存在你电脑上的应用数据文件夹中。',
           '**多台电脑。** Pro最多支持3台电脑，Lifetime最多2台；Team可增加席位并统一结算。',
+          '**人物与重复文件。** 据更新日志，应用可按照片中的人脸分组、按@名字搜索、查找重复文件，并把照片按旅行归组。',
+          '**图片中的文字与语音。** 据开发者称，Pro增加了截图和扫描版PDF中的文字搜索以及视频中的语音搜索，需要时会从GitHub下载额外程序（Windows上的Tesseract、ffmpeg）。',
+          '**Ask与AI智能体访问。** Ask功能可回答有关你文件的问题。向云端模型提问，以及让Claude或ChatGPT等AI智能体通过PixaFind搜索，据政策均为可选；AI智能体访问是Pro功能，默认关闭。',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: '模型与硬件',
         content: [
-          '**PixaFind自带AI模型，首次启动时从Hugging Face下载。** 官网没有说明具体模型名称，因此这里无法记载使用了哪些模型以及搜索效果如何。',
-          '官方标明的需求是4 GB内存和约2 GB磁盘空间，模型在CPU上运行，Windows上还可以选择使用GPU。PromptQuorum没有复现任何速度或准确度数据。',
+          '**PixaFind自带AI模型，首次启动时从Hugging Face下载，社区镜像[hf-mirror.com](https://hf-mirror.com/)作为备用。** 官网没有说明具体模型名称。开发者的GitHub README最后更新于2026年8月（当时应用仅支持Windows），其中提到图片搜索使用SigLIP2、相似图片使用DINOv3，因此当前版本使用哪些模型尚未得到证实。',
+          '官方标明的需求是4 GB内存和约2 GB磁盘空间，模型在CPU上运行，Windows上还可以选择使用GPU。开发者的对比页面提到其自行进行的测试（2026年10月25日，版本0.7.3，4 vCPU、16 GB内存、无GPU的Windows Server）：空闲时内存约725 MB，加载模型后约2.6 GB，默认搜索每次约0.8秒。PromptQuorum没有复现这些数据。',
+          '开发者的示例是英文的，其网页没有说明哪些查询语言可用，因此请把非英文查询视为未经证实。更新日志提到了一项可选的跨语言文档搜索（版本0.7.19）；请先用免费版试一试你自己的语言。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '隐私、许可与费用',
         content: [
-          '**隐私政策称，PixaFind在你自己的电脑上搜索文件，绝不会上传你的文件、照片或其中的内容。** 索引保存在应用数据文件夹中。官网另外提到，无需API密钥。',
-          '政策还列出了应用可能发起的连接：从Hugging Face一次性下载模型、在GitHub上检查更新（GitHub会看到你的IP地址），以及许可证激活或登录，这会发送许可证密钥、机器ID的单向哈希和操作系统信息。使用计数（PostHog）、经过遮蔽的会话录制（PostHog）和崩溃报告（Sentry）默认开启，可以在“设置”的“数据与隐私”中关闭，据政策称其中不包含搜索文本或文件内容。该政策最近更新于2026年11月19日。',
-          '桌面应用是闭源的，因此以上说法都无法通过代码核实，PromptQuorum也没有检查网络流量。免费版涵盖1个文件夹和2,000个文件，无需账号。据开发者称，Pro每月12美元，按年付费则每月8美元；Team每席位每月15美元，按年付费为12美元，至少3个席位；Lifetime一次性249美元，供一人在最多2台电脑上使用。',
+          '**隐私政策（2026年12月23日版，当天读取）称，PixaFind在你自己的电脑上搜索文件，自身绝不会上传你的文件、照片或其中的内容。** 索引保存在应用数据文件夹中。官网另外提到，无需API密钥。',
+          '政策还列出了应用可能发起的连接：从Hugging Face下载模型（hf-mirror.com作为备用）、按需从GitHub下载额外程序、在GitHub上检查更新（GitHub会看到你的IP地址），以及许可证激活或登录，这会发送许可证密钥、机器ID的单向哈希和操作系统信息。使用计数和经过遮蔽的会话录制（PostHog，美国服务器）以及崩溃报告（Sentry）默认开启，可以在“设置”的“数据与隐私”中关闭，据政策称其中不包含搜索文本或文件内容。政策还称崩溃报告可能包含文件名，其日志过滤按规则运作，不能保证捕获每个词；0.6.13之前的版本没有这个开关。',
+          '两项可选功能会改变情况。向云端模型提问（Ask）会用你自己的密钥，把你的问题和匹配的文件名或片段发送给你选择的提供方（OpenRouter、Gemini、OpenAI、Anthropic或自定义服务器）。AI智能体访问是Pro功能，默认关闭，可让Claude、ChatGPT、Cursor或Copilot等工具通过PixaFind搜索。GitHub的README和仓库说明写的是零遥测，而政策和开发者的AI页面描述了上述分析数据；本点评以政策为准。',
+          '桌面应用是闭源的，因此以上说法都无法通过代码核实，PromptQuorum也没有检查网络流量。据开发者的价格页面（读取于2026年12月23日）：免费版涵盖1个文件夹和2,000个文件，无需账号；Pro每月12美元，按年付费则每月8美元（共96美元），最多3台电脑；Team每席位每月12美元，按年付费为每席位96美元，至少3个席位；Lifetime一次性249美元，供一人在最多2台电脑上使用。价格为美元，结账时另加当地税费，页面上还显示有限时促销，购买前请查看价格页面。',
         ],
       },
       tradeOffs: {
@@ -1672,8 +1831,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优势': '三种桌面系统',
-            '实际使用中的意义': '提供Windows、Apple Silicon Mac和Linux版本。',
-            '局限 / 注意事项': 'Mac版本未经公证；不支持Intel Mac，也没有移动应用。',
+            '实际使用中的意义': '提供Windows、Mac（Apple Silicon和Intel）和Linux版本。',
+            '局限 / 注意事项': 'Mac版本未经公证且被称为测试版；没有移动应用。',
           },
           {
             '优势': '可关闭的分析',
@@ -1681,8 +1840,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '局限 / 注意事项': '它们默认开启，模型下载和更新检查也没有说明可以关闭。',
           },
           {
+            '优势': '可选的云端功能',
+            '实际使用中的意义': 'Ask可使用你选择的云端模型；智能体访问是Pro选项。',
+            '局限 / 注意事项': '开启后会把问题或片段发送到外部。',
+          },
+          {
             '优势': '近期发布',
-            '实际使用中的意义': '版本0.7.40于2026年11月21日发布。',
+            '实际使用中的意义': '版本0.8.11于2026年12月22日发布。',
             '局限 / 注意事项': '闭源且仍是0.x版本，长期记录较短。',
           },
         ],
@@ -1692,7 +1856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixaFind与替代方案对比',
         content: [
-          '目录中最接近的工具包括：一款既整理文件又能搜索的工具、一款搜索本地文件并与之对话的工具，以及一款带本地AI搜索的照片库。',
+          '目录中最接近的工具（一款既整理文件又能搜索的工具、一款搜索本地文件并与之对话的工具、一款带本地AI搜索的照片库）加上目录之外的两个。如果你只需要按文件名查找，据[voidtools](https://www.voidtools.com/)官网称，Everything可即时按名称定位文件和文件夹；PromptQuorum没有阅读其许可和价格。',
         ],
         columns: ['应用', '平台', '价格与许可', '定位', '主要区别'],
         rows: [
@@ -1724,8 +1888,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '定位': '带本地AI搜索的图片库',
             '主要区别': '仅限照片；支持标签和人脸搜索',
           },
+          {
+            '应用': '[Synology Deep Search](https://www.synology.com/en-global/products/deep-search)',
+            '平台': 'Windows 11、macOS 15（Apple Silicon）',
+            '价格与许可': '试用30天，之后一次性49.99美元；专有',
+            '定位': '文件和照片的本地AI搜索',
+            '主要区别': '需要16 GB内存；列出12种语言',
+          },
+          {
+            '应用': '[Copilot+ PC上的Windows搜索](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)',
+            '平台': 'Copilot+ PC上的Windows 11',
+            '价格与许可': 'Windows的一部分；专有',
+            '定位': '在资源管理器中描述文件',
+            '主要区别': '需要超过40 TOPS的NPU；无需额外应用',
+          },
         ],
-        note: '第三方应用的平台、价格和功能经常变化。决定之前，请在各项目自己的页面上核实最新信息。',
+        note: '第三方应用的平台、价格和功能经常变化。决定之前，请在各项目自己的页面上核实最新信息。Synology和Microsoft的信息来自其页面，读取于2026年12月23日。',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -1733,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**记不住文件名、找不到文件的人。** 直接描述文档或照片即可。',
           '**注重隐私的桌面用户。** 据开发者称，模型和索引留在电脑上，并且有免费版可以试用。',
-          '**优先考虑Windows用户。** GPU选项和仓库说明都以Windows为重点。',
+          '**优先考虑Windows用户。** GPU选项、仓库说明和开发者的AI页面都以Windows为重点，Mac版被称为测试版。',
           '**文件夹内容混杂的人。** 文档、照片和代码可以在同一处搜索。',
         ],
       },
@@ -1742,9 +1920,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '不适合使用PixaFind的人',
         items: [
           '**需要开源代码的人。** 桌面应用是闭源的。',
-          '**想要对话功能或文件整理工具的人。** PixaFind只负责查找文件，不对话，也不重新整理。',
-          '**Intel Mac和手机用户。** 仅支持Apple Silicon Mac和桌面电脑。',
+          '**想要文件整理工具或完整对话应用的人。** PixaFind负责查找文件，并带有Ask功能，但不会重命名或重新整理文件。',
+          '**手机用户，以及想要成熟Mac应用的人。** 没有移动应用，开发者称Mac版为测试版。',
           '**需要完全不使用网络的人。** 分析和崩溃报告默认开启，需要你自行关闭。',
+          '**需要已确认的非英文搜索的人。** 开发者的网页没有说明哪些查询语言可用。',
         ],
       },
       faq: {
@@ -1753,23 +1932,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PixaFind可以离线使用吗？',
-            a: '官网称AI模型下载完成后可以。首次启动需要联网下载模型，更新检查和许可证登录也会使用网络。PromptQuorum没有在离线状态下测试。',
+            a: '官网称AI模型下载完成后可以。首次启动需要联网下载模型，更新检查和许可证登录也会使用网络；可选的云端Ask功能按设计需要联网。PromptQuorum没有在离线状态下测试。',
           },
           {
             q: 'PixaFind免费吗？',
-            a: '有免费版，可处理1个文件夹和2,000个文件，无需账号。据开发者的价格页面，Pro每月12美元，按年付费每月8美元，249美元的Lifetime许可是一次性付款。',
+            a: '有免费版，可处理1个文件夹和2,000个文件，无需账号。据开发者的价格页面（读取于2026年12月23日），Pro每月12美元，按年付费每月8美元，249美元的Lifetime许可是一次性付款。',
           },
           {
             q: 'PixaFind会把我的文件发送到云端吗？',
-            a: '隐私政策称它绝不会上传你的文件、照片或其中的内容。政策列出了默认开启的使用计数、经过遮蔽的会话录制和崩溃报告，可以在设置中关闭。该应用是闭源的，因此PromptQuorum无法核实。',
+            a: '隐私政策（2026年12月23日版）称它自身绝不会上传你的文件、照片或其中的内容。政策列出了默认开启的使用计数、经过遮蔽的会话录制和崩溃报告，可以在设置中关闭，还列出两项可选功能（向云端模型提问和AI智能体访问），开启后可能把问题、文件名或片段发送到外部。该应用是闭源的，因此PromptQuorum无法核实。',
           },
           {
             q: '它能在Mac和Linux上运行吗？',
-            a: '可以：除Windows安装包外，还有Apple Silicon Mac版本（据开发者下载页说明，尚未通过Apple公证）以及Linux的AppImage和.deb版本。',
+            a: '可以，据开发者称：除Windows安装包外，还有适用于macOS 13.4或更高版本的Mac版（Apple Silicon版和Intel版，尚未通过Apple公证，开发者的新闻页称其为测试版），以及Linux的AppImage和.deb版本。',
           },
           {
             q: '谁开发了PixaFind？',
             a: '官网称其由PixaLabs开发。PromptQuorum阅读的页面没有给出公司地址或所在国家。',
+          },
+          {
+            q: '我可以用哪些语言搜索？',
+            a: '开发者的网页没有说明哪些查询语言可用，示例是英文的。更新日志（版本0.7.19）提到了一项可选的跨语言文档搜索。PromptQuorum没有测试其他语言，因此请先用免费版试一试你自己的语言。',
+          },
+          {
+            q: 'Windows自带的搜索已经能按含义查找文件吗？',
+            a: '据[Microsoft的页面](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)（英文，读取于2026年12月23日），Copilot+ PC上的Windows搜索可以在文件资源管理器、任务栏和设置中用描述来查找；它需要配备超过40 TOPS的NPU的电脑。其他Windows电脑需要像PixaFind这样的独立工具。PromptQuorum没有对二者进行比较。',
           },
         ],
       },
@@ -1777,8 +1964,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content: [
-          '如果你想在Windows、Mac或Linux电脑上通过描述来查找文档、照片和代码，并且据开发者称模型在本机运行、还有免费版可以试用，PixaFind是个合适的选择。它在2026年11月21日发布了新版本。',
-          '需要注意的是闭源、需要手动关闭的默认开启分析、未经公证的Mac版本、较年轻的0.x版本，以及PromptQuorum无法核实的说法。在为你的整个档案建立索引之前，请先用免费版在一个文件夹上试用。',
+          '如果你想在Windows、Mac或Linux电脑上通过描述来查找文档、照片和代码，并且据开发者称模型在本机运行、还有免费版可以试用，PixaFind是个合适的选择。它在2026年12月22日发布了版本0.8.11。',
+          '需要注意的是闭源、需要手动关闭的默认开启分析、开启后会把数据发送到外部的可选云端功能、未经公证且被称为测试版的Mac版本、较年轻的0.x版本，以及PromptQuorum无法核实的说法。在为你的整个档案建立索引之前，请先用免费版在一个文件夹上试用。',
         ],
       },
       sources: {
@@ -1786,9 +1973,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '资料来源',
         items: [
           '[PixaFind官网](https://pixafind.com/) — 功能、平台、价格和常见问题。',
-          '[隐私政策](https://pixafind.com/privacy/) — 数据处理，最近更新于2026年11月19日。',
-          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — 安装包文件和版本0.7.40的发布日期。',
+          '[隐私政策](https://pixafind.com/privacy/) — 数据处理，2026年12月23日版，当天读取。',
+          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — 安装包文件和版本0.8.11的发布日期（2026年12月22日），读取于2026年12月23日。',
           '[联系页面](https://pixafind.com/contact/) — 开发者联系方式。',
+          '[更新日志](https://pixafind.com/changelog/)、[新闻页](https://pixafind.com/press/)和[面向AI的事实页](https://pixafind.com/ai/) — 发布说明、Mac状态和开发者关于遥测说法的指引，读取于2026年12月23日。',
+          '[Best Windows file search software](https://pixafind.com/best-windows-file-search-software/) — 开发者自己的对比和内存数据，读取于2026年12月23日；不是独立测试。',
+          '[Synology Deep Search](https://www.synology.com/en-global/products/deep-search)和[Microsoft：快速查找文件](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)（英文） — 替代方案，读取于2026年12月23日。',
         ],
       },
       relatedReading: {
@@ -1807,14 +1997,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/pixafind-review-hero-es.webp',
     title: 'Reseña de PixaFind: búsqueda con IA local para tus archivos y fotos',
     seoTitle: 'Reseña de PixaFind: busca archivos y fotos por significado',
-    intro: 'PixaFind es una app de escritorio que encuentra documentos, fotos y código por lo que significan y no por cómo se llaman, con modelos de IA que, según su web, se ejecutan en tu propio ordenador. Escribes algo como "atardecer en la playa" o "el contrato con la cláusula de preaviso de 90 días" y te devuelve los archivos que coinciden. Esta reseña cubre las versiones para Windows, Mac y Linux, los precios, la privacidad, los límites y las alternativas; PromptQuorum leyó las páginas del fabricante y la página de versiones, pero no probó la app.',
-    metaDescription: 'Reseña de PixaFind: búsqueda de archivos y fotos por significado con IA para Windows, Mac y Linux, modelos en tu PC según el fabricante. Plan gratis, precios, privacidad.',
+    intro: 'PixaFind es una app de escritorio que encuentra documentos, fotos y código por lo que significan y no por cómo se llaman, con modelos de IA que, según su web, se ejecutan en tu propio ordenador. Escribes algo como "atardecer en la playa" o "el contrato con la cláusula de preaviso de 90 días" y te devuelve los archivos que coinciden. Esta reseña cubre las versiones para Windows, Mac y Linux, los precios, la privacidad, los límites y las alternativas; PromptQuorum leyó las páginas del fabricante y la página de versiones el 23 de diciembre de 2026, pero no probó la app.',
+    metaDescription: 'Reseña de PixaFind: búsqueda de archivos y fotos por significado con IA en Windows, Mac y Linux, modelos en tu PC según el fabricante. Gratis, precios.',
     twitterDescription: 'Reseña de PixaFind: encuentra archivos y fotos describiéndolos. Búsqueda con IA local para Windows, Mac y Linux. Plan gratis, precios, privacidad, límites y alternativas.',
     audience: 'Personas con muchas carpetas de documentos, fotos y código que quieren encontrar archivos describiéndolos, sin subirlos a un servicio en la nube — cubre instalación, precios, privacidad, límites y alternativas.',
     readTime: '7 min de lectura',
@@ -1835,18 +2025,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFind es una app de escritorio para Windows, Mac y Linux que encuentra documentos, fotos y código por significado, con modelos de IA que, según el fabricante, se ejecutan en tu ordenador y mantienen en él tus archivos y el índice.** Tiene un plan gratis de 1 carpeta y 2000 archivos, y planes de pago Pro, Team y Lifetime. El primer inicio descarga los modelos, el fabricante indica que las analíticas y los informes de fallos vienen activados por defecto pero se pueden desactivar, y PromptQuorum no probó la app.',
+    leadAnswerBlock: '**PixaFind es una app de escritorio para Windows, Mac y Linux que encuentra documentos, fotos y código por significado, con modelos de IA que, según el fabricante, se ejecutan en tu ordenador y mantienen en él tus archivos y el índice.** Tiene un plan gratis de 1 carpeta y 2000 archivos, y planes de pago Pro, Team y Lifetime. El primer inicio descarga los modelos. Según las páginas del fabricante, leídas el 23 de diciembre de 2026, las analíticas y los informes de fallos vienen activados por defecto pero se pueden desactivar, y dos funciones opcionales pueden enviar preguntas o fragmentos de archivos al exterior. PromptQuorum no probó la app.',
     quickAnswerTop: {
       es: {
         question: '¿Es PixaFind una app de búsqueda de archivos con IA local?',
-        answer: 'Según el fabricante, sí: la web dice que los modelos de IA se ejecutan en tu hardware y que tus archivos y búsquedas nunca salen de tu equipo, y la política de privacidad dice que el índice se guarda en el ordenador. Los modelos se descargan una vez desde Hugging Face. La política también menciona recuentos de uso, grabaciones de sesión enmascaradas e informes de fallos que vienen activados por defecto y se pueden desactivar en Ajustes.',
+        answer: 'Según el fabricante, sí: la web dice que los modelos de IA se ejecutan en tu hardware y que tus archivos y búsquedas nunca salen de tu equipo, y la política de privacidad (versión del 23 de diciembre de 2026, leída ese mismo día) dice que el índice se guarda en el ordenador. Los modelos se descargan una vez desde Hugging Face. La política también menciona recuentos de uso, grabaciones de sesión enmascaradas e informes de fallos que vienen activados por defecto y se pueden desactivar en Ajustes, además de dos funciones opcionales, preguntar a un modelo en la nube y el acceso de agentes de IA, que pasan datos a otros servicios cuando las activas.',
         bullets: [
           'Busca por significado en más de 76 formatos de archivo, entre ellos PDF, Word, PowerPoint, Excel, EPUB, código fuente, correos e imágenes.',
-          'Gratis: 1 carpeta y 2000 archivos, sin cuenta. Según la página de precios del fabricante, Pro cuesta 12 USD al mes (8 USD al mes con pago anual); Lifetime cuesta 249 USD una sola vez.',
-          'Existen versiones para Windows 10 o posterior, Mac con Apple Silicon (según la nota de descarga del fabricante, aún sin notarizar por Apple) y Linux; se indican 4 GB de RAM y unos 2 GB de disco.',
+          'Gratis: 1 carpeta y 2000 archivos, sin cuenta. Según la página de precios del fabricante, leída el 23 de diciembre de 2026, Pro cuesta 12 USD al mes (8 USD al mes con pago anual); Lifetime cuesta 249 USD una sola vez.',
+          'Existen versiones para Windows 10 o posterior, Mac (macOS 13.4 o posterior, Apple Silicon o Intel; aún sin notarizar por Apple y descrita como beta en la página de prensa del fabricante) y Linux; se indican 4 GB de RAM y unos 2 GB de disco.',
           'La app de escritorio es de código cerrado, así que las afirmaciones sobre privacidad no se pueden comprobar en el código.',
+          'Según la página de versiones de GitHub del fabricante, leída el 23 de diciembre de 2026, la última versión es la 0.8.11, publicada el 22 de diciembre de 2026.',
         ],
-        updatedDate: '2026-11-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1883,11 +2074,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Afirmación de uso local: los modelos y el índice permanecen en el ordenador; la descarga de modelos, las comprobaciones de actualizaciones, el inicio de sesión de la licencia y, si no se desactivan, las analíticas y los informes de fallos usan internet.',
+          'Afirmación de uso local: los modelos y el índice permanecen en el ordenador; la descarga de modelos, las comprobaciones de actualizaciones, el inicio de sesión de la licencia y, si no se desactivan, las analíticas y los informes de fallos usan internet, y dos funciones opcionales pueden enviar datos al exterior.',
           'Fabricante: PixaLabs; las páginas que leyó PromptQuorum no indican dirección de la empresa ni país.',
-          'Mantenimiento: la versión 0.7.40 salió el 21 de noviembre de 2026, lo que indica desarrollo reciente, aunque sigue siendo una versión 0.x.',
-          'Coste: gratis para 1 carpeta y 2000 archivos; según el fabricante, Pro, Team y un plan Lifetime de 249 USD eliminan los límites.',
-          'Carencias: código cerrado, sin prueba práctica de PromptQuorum, una versión para Mac sin notarizar y ninguna app móvil.',
+          'Mantenimiento: la versión 0.8.11 salió el 22 de diciembre de 2026, lo que indica desarrollo reciente, aunque sigue siendo una versión 0.x.',
+          'Coste: gratis para 1 carpeta y 2000 archivos; según el fabricante, leído el 23 de diciembre de 2026, Pro, Team y un plan Lifetime de 249 USD eliminan los límites.',
+          'Carencias: código cerrado, sin prueba práctica de PromptQuorum, una versión para Mac sin notarizar que el fabricante describe como beta, y ninguna app móvil.',
         ],
       },
       getItPixafind: {
@@ -1904,7 +2095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Mac',
-            'Dónde conseguirla': '[Descargar para Mac](https://pixafind.com/download/mac/) — Apple Silicon (M1 o posterior); sin notarizar, ver la nota del sitio',
+            'Dónde conseguirla': '[Apple Silicon](https://pixafind.com/download/mac/) o [Intel](https://pixafind.com/download/mac_x64/), macOS 13.4+; sin notarizar',
           },
           {
             Plataforma: 'Linux',
@@ -1930,7 +2121,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PixaFind de un vistazo',
         columns: ['Atributo', 'PixaFind'],
         rows: [
-          { Atributo: 'Plataforma', PixaFind: 'Escritorio: Windows 10+, Mac con Apple Silicon, Linux' },
+          { Atributo: 'Plataforma', PixaFind: 'Escritorio: Windows 10+, Mac (Apple Silicon o Intel), Linux' },
+          { Atributo: 'Última versión', PixaFind: '0.8.11, 22 de diciembre de 2026' },
           { Atributo: 'Precio', PixaFind: 'Plan gratis; Pro desde 8 USD al mes; Lifetime 249 USD' },
           { Atributo: 'Licencia', PixaFind: 'Propietaria, código cerrado' },
           { Atributo: 'Ejecución', PixaFind: 'En tu ordenador, según el fabricante; la descarga de modelos necesita internet' },
@@ -1939,15 +2131,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Atributo: 'Límite gratuito', PixaFind: '1 carpeta y 2000 archivos, sin cuenta' },
           { Atributo: 'Fabricante', PixaFind: 'PixaLabs' },
         ],
-        note: 'Que falte una afirmación en el sitio del fabricante significa desconocido, no no compatible. Los precios son los de lista del fabricante, en dólares estadounidenses; consulta su página de precios antes de comprar.',
+        note: 'Que falte una afirmación en el sitio del fabricante significa «desconocido», no «sin compatibilidad». Los precios son los de lista del fabricante, en dólares estadounidenses, leídos el 23 de diciembre de 2026, más el impuesto local al pagar; los precios en tu país pueden variar según impuestos locales. Consulta su página de precios antes de comprar.',
       },
       whatIsPixafind: {
         id: 'what-is-pixafind',
         title: 'Qué es PixaFind',
         content: [
           '**PixaFind es una app de búsqueda que lee el contenido de tus archivos, no solo sus nombres.** Eliges las carpetas que indexar, la app construye un índice en segundo plano con prioridad baja y un cuadro de búsqueda devuelve después los documentos, fotos y código que coinciden con lo que describes. Al hacer clic en una imagen también puede encontrar imágenes similares.',
-          'No chatea con tus archivos ni los reorganiza: es un buscador. Si quieres ordenar y renombrar una carpeta, o chatear con tus documentos, consulta las alternativas más abajo.',
-          'Esta reseña se basa en el sitio web, la política de privacidad y la página de versiones de GitHub. PromptQuorum no instaló ni probó PixaFind, así que la calidad de la búsqueda, la velocidad y la afirmación de resultados en menos de 100 milisegundos una vez indexado son declaraciones del fabricante.',
+          'No reorganiza ni renombra tus archivos: es un buscador, con una función Ask para preguntar sobre tus archivos que, según el fabricante, usa un modelo local por defecto y un modelo en la nube solo si lo activas. Si quieres ordenar y renombrar una carpeta, o una app de chat completa sobre tus documentos, consulta las alternativas más abajo.',
+          'Esta reseña se basa en el sitio web, la política de privacidad (versión del 23 de diciembre de 2026), el registro de cambios del fabricante y la página de versiones de GitHub, leídos el 23 de diciembre de 2026. PromptQuorum no instaló ni probó PixaFind, así que la calidad de la búsqueda, la velocidad y la afirmación de resultados en menos de 100 milisegundos una vez indexado son declaraciones del fabricante.',
         ],
       },
       howToGetStarted: {
@@ -1959,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Instala la app',
-            whyItMatters: 'Descarga el instalador para tu sistema desde la tabla Conseguir PixaFind de arriba; en un Mac, sigue el paso único que describe el sitio porque la versión no está notarizada. Una app sin notarizar no ha pasado la comprobación automática de malware de Apple, así que instálala solo si confías en la fuente.',
+            whyItMatters: 'Descarga el instalador para tu sistema desde la tabla Conseguir PixaFind de arriba; en un Mac (macOS 13.4 o posterior), sigue el paso único que describe el sitio porque la versión no está notarizada. Una app sin notarizar no ha pasado la comprobación automática de malware de Apple, así que instálala solo si confías en la fuente. En Windows, según la página de inicio del fabricante, puede aparecer un recuadro azul de aviso: elige Más información y luego Ejecutar de todos modos. El registro de cambios (versión 0.7.62) añade pasos para problemas con Smart App Control, antivirus y Visual C++.',
           },
           {
             title: 'Deja que se descarguen los modelos',
@@ -1979,7 +2171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Funciones',
         content: [
-          '**El conjunto de funciones se centra en encontrar archivos por significado.** Todo lo siguiente procede del sitio web y de la política de privacidad del fabricante.',
+          '**El conjunto de funciones se centra en encontrar archivos por significado.** Todo lo siguiente procede del sitio web, la política de privacidad y el registro de cambios del fabricante, leídos el 23 de diciembre de 2026.',
         ],
         items: [
           '**Búsqueda semántica de texto.** Lee el interior de más de 76 formatos, entre ellos PDF, Word, PowerPoint, Excel, EPUB, código fuente y correos, y busca por significado, no solo por palabras clave.',
@@ -1987,23 +2179,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Indexación en segundo plano.** La indexación se ejecuta con prioridad baja; la GPU es opcional en Windows. Según el fabricante, las búsquedas responden en menos de 100 milisegundos una vez creado el índice.',
           '**Control de carpetas.** Tú eliges qué carpetas se indexan; el índice se guarda en la carpeta de datos de la app de tu ordenador.',
           '**Varios PC.** Pro cubre hasta 3 PC y Lifetime hasta 2; Team añade puestos con una sola factura.',
+          '**Personas y duplicados.** Según el registro de cambios, la app puede agrupar fotos por las caras que aparecen, buscar por @nombre, encontrar archivos duplicados y agrupar fotos por viajes.',
+          '**Texto en imágenes y voz.** Según el fabricante, Pro añade la búsqueda de texto en capturas de pantalla y PDF escaneados, y la búsqueda por voz en vídeos; para ello se descargan programas adicionales (Tesseract en Windows, ffmpeg) desde GitHub cuando hacen falta.',
+          '**Ask y acceso de agentes de IA.** Una función Ask responde preguntas sobre tus archivos. Preguntar a un modelo en la nube y dejar que agentes de IA como Claude o ChatGPT busquen mediante PixaFind son opcionales según la política; el acceso de agentes de IA es una función Pro y está desactivado por defecto.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'Modelos y hardware',
         content: [
-          '**PixaFind incluye sus propios modelos de IA, que se descargan desde Hugging Face en el primer inicio.** La web no los nombra, así que aquí no se documenta qué modelos se usan ni lo bien que buscan.',
-          'Los requisitos indicados son 4 GB de RAM y unos 2 GB de espacio en disco, con los modelos ejecutándose en la CPU o, de forma opcional en Windows, en la GPU. PromptQuorum no reprodujo cifras de velocidad ni de precisión.',
+          '**PixaFind incluye sus propios modelos de IA, que se descargan desde Hugging Face en el primer inicio, con el espejo comunitario [hf-mirror.com](https://hf-mirror.com/) como alternativa.** La web no los nombra. El README de GitHub del fabricante, modificado por última vez en agosto de 2026, cuando la app era solo para Windows, nombra SigLIP2 para la búsqueda de imágenes y DINOv3 para imágenes similares, así que los modelos de la versión actual no están confirmados.',
+          'Los requisitos indicados son 4 GB de RAM y unos 2 GB de espacio en disco, con los modelos ejecutándose en la CPU o, de forma opcional en Windows, en la GPU. La página de comparación del fabricante cita una prueba propia del 25 de octubre de 2026 con la versión 0.7.3 en un servidor Windows con 4 vCPU, 16 GB de RAM y sin GPU: unos 725 MB de memoria en reposo, 2,6 GB con los modelos cargados y unos 0,8 segundos por búsqueda predeterminada. PromptQuorum no reprodujo estas cifras.',
+          'Los ejemplos del fabricante están en inglés y sus páginas no indican en qué idiomas funciona la búsqueda, así que trata las consultas en español como no confirmadas. El registro de cambios menciona una búsqueda de documentos entre idiomas opcional (versión 0.7.19). Como comparación, la [página en español de Synology](https://www.synology.com/es-es/products/deep-search), leída el 23 de diciembre de 2026, cita 12 idiomas para Deep Search, entre ellos el español. Prueba primero tu idioma con el plan gratis.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidad, licencia y coste',
         content: [
-          '**La política de privacidad dice que PixaFind busca en tus archivos en tu propio ordenador y que nunca sube tus archivos, tus fotos ni lo que contienen.** El índice permanece en la carpeta de datos de la app. La web añade que no se necesita ninguna clave de API.',
-          'La política también enumera las conexiones que puede hacer la app: la descarga única de modelos desde Hugging Face, una comprobación de actualizaciones en GitHub (GitHub ve tu dirección IP) y la activación de la licencia o el inicio de sesión, que envía la clave de licencia, un hash unidireccional del identificador de la máquina y el sistema operativo. Los recuentos de uso (PostHog), las grabaciones de sesión enmascaradas (PostHog) y los informes de fallos (Sentry) vienen activados por defecto, se pueden desactivar en Ajustes, Datos y privacidad, y según la política no contienen texto de búsqueda ni contenido de archivos. La política se actualizó por última vez el 19 de noviembre de 2026.',
-          'La app de escritorio es de código cerrado, así que nada de esto se puede comprobar en el código, y PromptQuorum no inspeccionó el tráfico de red. El plan gratis cubre 1 carpeta y 2000 archivos sin cuenta. Según el fabricante, Pro cuesta 12 USD al mes u 8 USD al mes con pago anual; Team cuesta 15 USD por puesto al mes o 12 USD con pago anual, con un mínimo de 3 puestos; Lifetime cuesta 249 USD una sola vez para una persona en hasta 2 PC.',
+          '**La política de privacidad (versión del 23 de diciembre de 2026, leída ese mismo día) dice que PixaFind busca en tus archivos en tu propio ordenador y que por sí sola nunca sube tus archivos, tus fotos ni lo que contienen.** El índice permanece en la carpeta de datos de la app. La web añade que no se necesita ninguna clave de API.',
+          'La política también enumera las conexiones que puede hacer la app: la descarga de modelos desde Hugging Face (con hf-mirror.com como alternativa), la descarga de programas adicionales desde GitHub cuando hacen falta, una comprobación de actualizaciones en GitHub (GitHub ve tu dirección IP) y la activación de la licencia o el inicio de sesión, que envía la clave de licencia, un hash unidireccional del identificador de la máquina y el sistema operativo. Los recuentos de uso y las grabaciones de sesión enmascaradas (PostHog, servidores en EE. UU.) y los informes de fallos (Sentry) vienen activados por defecto, se pueden desactivar en Ajustes, Datos y privacidad, y según la política no contienen texto de búsqueda ni contenido de archivos. La política añade que un informe de fallos puede nombrar un archivo y que su filtro de registros funciona con reglas y no promete detectar cada palabra; las versiones anteriores a la 0.6.13 no tienen ese interruptor.',
+          'Dos funciones opcionales cambian el panorama. Ask con un modelo en la nube envía tu pregunta y los nombres o fragmentos de archivos coincidentes a un proveedor que eliges con tu propia clave (OpenRouter, Gemini, OpenAI, Anthropic o un servidor propio). El acceso de agentes de IA, una función Pro desactivada por defecto, permite que herramientas como Claude, ChatGPT, Cursor o Copilot busquen mediante PixaFind. El README de GitHub y la descripción del repositorio dicen cero telemetría, mientras que la política y la página de IA del fabricante describen las analíticas anteriores; esta reseña sigue la política.',
+          'La app de escritorio es de código cerrado, así que nada de esto se puede comprobar en el código, y PromptQuorum no inspeccionó el tráfico de red. Según la página de precios del fabricante, leída el 23 de diciembre de 2026: el plan gratis cubre 1 carpeta y 2000 archivos sin cuenta; Pro cuesta 12 USD al mes u 8 USD al mes con pago anual (96 USD) para hasta 3 PC; Team cuesta 12 USD por puesto al mes o 96 USD por puesto con pago anual, con un mínimo de 3 puestos; Lifetime cuesta 249 USD una sola vez para una persona en hasta 2 PC. Los precios son en dólares estadounidenses más el impuesto local al pagar, y había una promoción por tiempo limitado; consulta la página de precios antes de comprar.',
         ],
       },
       tradeOffs: {
@@ -2029,8 +2226,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Ventaja: 'Tres sistemas de escritorio',
-            'Qué significa en el uso real': 'Hay versiones para Windows, Mac con Apple Silicon y Linux.',
-            'Limitación / advertencia': 'La versión de Mac no está notarizada; sin Mac Intel y sin app móvil.',
+            'Qué significa en el uso real': 'Hay versiones para Windows, Mac (Apple Silicon e Intel) y Linux.',
+            'Limitación / advertencia': 'La versión de Mac no está notarizada y se describe como beta; sin app móvil.',
           },
           {
             Ventaja: 'Analíticas desactivables',
@@ -2038,8 +2235,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limitación / advertencia': 'Activados por defecto; descarga de modelos y actualizaciones no se describen como desactivables.',
           },
           {
+            Ventaja: 'Funciones opcionales en la nube',
+            'Qué significa en el uso real': 'Ask puede usar un modelo en la nube que elijas; el acceso de agentes es opción Pro.',
+            'Limitación / advertencia': 'Envían preguntas o fragmentos al exterior una vez activadas.',
+          },
+          {
             Ventaja: 'Versiones recientes',
-            'Qué significa en el uso real': 'La versión 0.7.40 salió el 21 de noviembre de 2026.',
+            'Qué significa en el uso real': 'La versión 0.8.11 salió el 22 de diciembre de 2026.',
             'Limitación / advertencia': 'Código cerrado y aún una versión 0.x, así que el historial es corto.',
           },
         ],
@@ -2049,7 +2251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixaFind frente a alternativas',
         content: [
-          'Estas son las herramientas más cercanas del directorio: una que ordena archivos y también los busca, una que busca y chatea sobre archivos locales y una biblioteca de fotos con búsqueda local con IA.',
+          'Estas son las herramientas más cercanas del directorio (una que ordena archivos y también los busca, una que busca y chatea sobre archivos locales y una biblioteca de fotos con búsqueda local con IA) y dos fuera de él. Si solo necesitas nombres de archivo, Everything de [voidtools](https://www.voidtools.com/) localiza archivos y carpetas por nombre al instante, según su sitio; PromptQuorum no leyó su licencia ni su precio.',
         ],
         columns: ['App', 'Plataformas', 'Precio y licencia', 'Papel', 'Diferencia clave'],
         rows: [
@@ -2081,8 +2283,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Papel: 'Biblioteca de imágenes con búsqueda local con IA',
             'Diferencia clave': 'Solo fotos; etiquetado y búsqueda de caras',
           },
+          {
+            App: '[Synology Deep Search](https://www.synology.com/es-es/products/deep-search)',
+            Plataformas: 'Windows 11, macOS 15 (Apple Silicon)',
+            'Precio y licencia': 'Prueba de 30 días, luego 49,99 USD una vez; propietaria',
+            Papel: 'Búsqueda local con IA de archivos y fotos',
+            'Diferencia clave': 'Requiere 16 GB de RAM; cita 12 idiomas, entre ellos español',
+          },
+          {
+            App: '[Búsqueda de Windows en PC Copilot+](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)',
+            Plataformas: 'Windows 11 en PC Copilot+',
+            'Precio y licencia': 'Parte de Windows; propietaria',
+            Papel: 'Describir un archivo en el Explorador',
+            'Diferencia clave': 'Requiere NPU de más de 40 TOPS; sin app extra',
+          },
         ],
-        note: 'Los detalles de plataforma, precio y funciones de las apps de terceros cambian con frecuencia. Comprueba los datos actuales en la página de cada proyecto antes de decidir.',
+        note: 'Los detalles de plataforma, precio y funciones de las apps de terceros cambian con frecuencia. Comprueba los datos actuales en la página de cada proyecto antes de decidir. Los datos de Synology y Microsoft proceden de sus páginas, leídas el 23 de diciembre de 2026.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2090,7 +2306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Quien no encuentra archivos por su nombre.** Describe un documento o una foto en su lugar.',
           '**Usuarios de escritorio atentos a la privacidad.** Los modelos y el índice permanecen en el ordenador, según el fabricante, y hay un plan gratis para probar.',
-          '**Usuarios de Windows en primer lugar.** La opción de GPU y la descripción del repositorio se centran en Windows.',
+          '**Usuarios de Windows en primer lugar.** La opción de GPU, la descripción del repositorio y la página de IA del fabricante se centran en Windows, y la versión de Mac figura como beta.',
           '**Quien tiene carpetas mezcladas.** Documentos, fotos y código se buscan en un solo lugar.',
         ],
       },
@@ -2099,9 +2315,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quién no debería usar PixaFind',
         items: [
           '**Quien necesite código abierto.** La app de escritorio es de código cerrado.',
-          '**Quien quiera un chat o un organizador de archivos.** PixaFind encuentra archivos; no chatea ni reorganiza.',
-          '**Usuarios de Mac Intel y de móvil.** Solo cubre Mac con Apple Silicon y ordenadores de escritorio.',
+          '**Quien quiera un organizador de archivos o una app de chat completa.** PixaFind encuentra archivos y tiene una función Ask, pero no los renombra ni los reorganiza.',
+          '**Usuarios de móvil y quien quiera una app de Mac terminada.** No hay app móvil, y el fabricante describe la versión de Mac como beta.',
           '**Quien necesite cero uso de red.** Las analíticas y los informes de fallos vienen activados por defecto y hay que desactivarlos.',
+          '**Quien necesite una búsqueda confirmada en otros idiomas.** Las páginas del fabricante no indican en qué idiomas funciona la búsqueda.',
         ],
       },
       faq: {
@@ -2110,23 +2327,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Funciona PixaFind sin conexión?',
-            a: 'La web dice que sí una vez descargados los modelos de IA. El primer inicio necesita internet para la descarga, y las comprobaciones de actualizaciones y el inicio de sesión de la licencia también usan la red. PromptQuorum no lo probó sin conexión.',
+            a: 'La web dice que sí una vez descargados los modelos de IA. El primer inicio necesita internet para la descarga, y las comprobaciones de actualizaciones y el inicio de sesión de la licencia también usan la red; la función Ask opcional con un modelo en la nube necesita internet por diseño. PromptQuorum no lo probó sin conexión.',
           },
           {
             q: '¿Es gratis PixaFind?',
-            a: 'Hay un plan gratis para 1 carpeta y 2000 archivos sin cuenta. Según la página de precios del fabricante, Pro cuesta 12 USD al mes u 8 USD al mes con pago anual, y una licencia Lifetime de 249 USD es un pago único.',
+            a: 'Hay un plan gratis para 1 carpeta y 2000 archivos sin cuenta. Según la página de precios del fabricante, leída el 23 de diciembre de 2026, Pro cuesta 12 USD al mes u 8 USD al mes con pago anual, y una licencia Lifetime de 249 USD es un pago único.',
           },
           {
             q: '¿Envía PixaFind mis archivos a la nube?',
-            a: 'La política de privacidad dice que nunca sube tus archivos, tus fotos ni lo que contienen. Menciona recuentos de uso, grabaciones de sesión enmascaradas e informes de fallos activados por defecto que se pueden desactivar en Ajustes. La app es de código cerrado, así que PromptQuorum no pudo verificarlo.',
+            a: 'La política de privacidad (versión del 23 de diciembre de 2026) dice que por sí sola nunca sube tus archivos, tus fotos ni lo que contienen. Menciona recuentos de uso, grabaciones de sesión enmascaradas e informes de fallos activados por defecto que se pueden desactivar en Ajustes, y dos funciones opcionales (Ask con un modelo en la nube y acceso de agentes de IA) que pueden enviar preguntas, nombres de archivos o fragmentos al exterior una vez activadas. La app es de código cerrado, así que PromptQuorum no pudo verificarlo.',
           },
           {
             q: '¿Funciona en Mac y Linux?',
-            a: 'Sí: existen una versión para Mac con Apple Silicon (según la nota de descarga del fabricante, aún sin notarizar por Apple) y versiones AppImage y .deb para Linux, junto al instalador de Windows.',
+            a: 'Sí, según el fabricante: existen una versión para Mac con macOS 13.4 o posterior, en variantes Apple Silicon e Intel (aún sin notarizar por Apple y descrita como beta en la página de prensa del fabricante), y versiones AppImage y .deb para Linux, junto al instalador de Windows.',
           },
           {
             q: '¿Quién hace PixaFind?',
             a: 'La web dice que lo crea PixaLabs. Las páginas que leyó PromptQuorum no indican dirección de la empresa ni país.',
+          },
+          {
+            q: '¿En qué idiomas puedo buscar?',
+            a: 'Las páginas del fabricante no indican en qué idiomas funciona la búsqueda, y sus ejemplos están en inglés. El registro de cambios (versión 0.7.19) menciona una búsqueda de documentos entre idiomas opcional. PromptQuorum no probó consultas en español, así que prueba primero el plan gratis con tu idioma.',
+          },
+          {
+            q: '¿Windows ya busca archivos por significado?',
+            a: 'Según la [página de Microsoft](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) (en inglés), leída el 23 de diciembre de 2026, la búsqueda de Windows en PC Copilot+ permite describir lo que quieres en el Explorador de archivos, la barra de tareas y Ajustes; requiere un PC con una NPU de más de 40 TOPS. Otros PC con Windows necesitan una herramienta aparte como PixaFind. PromptQuorum no comparó ambas.',
           },
         ],
       },
@@ -2134,8 +2359,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content: [
-          'PixaFind encaja bien si quieres encontrar documentos, fotos y código en un ordenador con Windows, Mac o Linux describiéndolos, con modelos que, según el fabricante, se ejecutan en el equipo, y un plan gratis para probarlo. Publicó una versión el 21 de noviembre de 2026.',
-          'Las salvedades son el código cerrado, unas analíticas activadas por defecto que hay que desactivar, una versión de Mac sin notarizar, una versión 0.x joven y afirmaciones que PromptQuorum no pudo comprobar. Prueba el plan gratis con una carpeta antes de indexar tu archivo completo.',
+          'PixaFind encaja bien si quieres encontrar documentos, fotos y código en un ordenador con Windows, Mac o Linux describiéndolos, con modelos que, según el fabricante, se ejecutan en el equipo, y un plan gratis para probarlo. Publicó la versión 0.8.11 el 22 de diciembre de 2026.',
+          'Las salvedades son el código cerrado, unas analíticas activadas por defecto que hay que desactivar, funciones opcionales en la nube que envían datos al exterior una vez activadas, una versión de Mac sin notarizar y descrita como beta, una versión 0.x joven y afirmaciones que PromptQuorum no pudo comprobar. Prueba el plan gratis con una carpeta antes de indexar tu archivo completo.',
         ],
       },
       sources: {
@@ -2143,9 +2368,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fuentes',
         items: [
           '[Sitio web de PixaFind](https://pixafind.com/) — funciones, plataformas, precios y preguntas frecuentes.',
-          '[Política de privacidad](https://pixafind.com/privacy/) — tratamiento de datos, actualizada por última vez el 19 de noviembre de 2026.',
-          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — archivos de instalación y fecha de la versión 0.7.40.',
+          '[Política de privacidad](https://pixafind.com/privacy/) — tratamiento de datos, versión del 23 de diciembre de 2026, leída ese mismo día.',
+          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — archivos de instalación y fecha (22 de diciembre de 2026) de la versión 0.8.11, leídos el 23 de diciembre de 2026.',
           '[Página de contacto](https://pixafind.com/contact/) — datos de contacto del fabricante.',
+          '[Registro de cambios](https://pixafind.com/changelog/), [página de prensa](https://pixafind.com/press/) y [página de datos para IA](https://pixafind.com/ai/) — notas de versión, estado de Mac e indicaciones del fabricante sobre las afirmaciones de telemetría, leídas el 23 de diciembre de 2026.',
+          '[Best Windows file search software](https://pixafind.com/best-windows-file-search-software/) — comparación y cifras de memoria del propio fabricante, leídas el 23 de diciembre de 2026; no es una prueba independiente.',
+          '[Synology Deep Search](https://www.synology.com/es-es/products/deep-search) y [Microsoft: encontrar archivos rápido](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) (en inglés) — alternativas, leídas el 23 de diciembre de 2026.',
         ],
       },
       relatedReading: {
@@ -2164,14 +2392,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/pixafind-review-hero-pt.webp',
     title: 'Análise do PixaFind: busca com IA local para seus arquivos e fotos',
-    seoTitle: 'Análise do PixaFind: busque arquivos e fotos pelo significado',
-    intro: 'O PixaFind é um app de desktop que encontra documentos, fotos e código pelo que significam, e não pelo nome, usando modelos de IA que, segundo o site, rodam no seu próprio computador. Você digita algo como "pôr do sol na praia" ou "o contrato com a cláusula de aviso prévio de 90 dias" e ele devolve os arquivos correspondentes. Esta análise cobre as versões para Windows, Mac e Linux, preços, privacidade, limites e alternativas; o PromptQuorum leu as páginas do fabricante e a página de versões, mas não testou o app.',
-    metaDescription: 'Análise do PixaFind: busca de arquivos e fotos pelo significado para Windows, Mac e Linux, com modelos no seu PC segundo o fabricante. Plano grátis, preços, privacidade.',
+    seoTitle: 'Análise do PixaFind: arquivos e fotos pelo significado',
+    intro: 'O PixaFind é um app de desktop que encontra documentos, fotos e código pelo que significam, e não pelo nome, usando modelos de IA que, segundo o site, rodam no seu próprio computador. Você digita algo como "pôr do sol na praia" ou "o contrato com a cláusula de aviso prévio de 90 dias" e ele devolve os arquivos correspondentes. Esta análise cobre as versões para Windows, Mac e Linux, preços, privacidade, limites e alternativas; o PromptQuorum leu as páginas do fabricante e a página de versões em 23 de dezembro de 2026, mas não testou o app.',
+    metaDescription: 'Análise do PixaFind: busca de arquivos e fotos pelo significado no Windows, Mac e Linux, modelos no seu PC segundo o fabricante. Plano grátis e preços.',
     twitterDescription: 'Análise do PixaFind: encontre arquivos e fotos descrevendo-os. Busca com IA local para Windows, Mac e Linux. Plano grátis, preços, privacidade, limites e alternativas.',
     audience: 'Pessoas com muitas pastas de documentos, fotos e código que querem encontrar arquivos descrevendo-os, sem enviá-los a um serviço na nuvem — cobre instalação, preços, privacidade, limites e alternativas.',
     readTime: '7 min de leitura',
@@ -2192,18 +2420,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**O PixaFind é um app de desktop para Windows, Mac e Linux que encontra documentos, fotos e código pelo significado, com modelos de IA que, segundo o fabricante, rodam no seu computador e mantêm seus arquivos e o índice nele.** Ele tem um plano grátis de 1 pasta e 2.000 arquivos e planos pagos Pro, Team e Lifetime. A primeira abertura baixa os modelos, o fabricante lista análises de uso e relatórios de falhas como ativados por padrão, mas desativáveis, e o PromptQuorum não testou o app.',
+    leadAnswerBlock: '**O PixaFind é um app de desktop para Windows, Mac e Linux que encontra documentos, fotos e código pelo significado, com modelos de IA que, segundo o fabricante, rodam no seu computador e mantêm seus arquivos e o índice nele.** Ele tem um plano grátis de 1 pasta e 2.000 arquivos e planos pagos Pro, Team e Lifetime. A primeira abertura baixa os modelos. Segundo as páginas do fabricante, lidas em 23 de dezembro de 2026, as análises de uso e os relatórios de falhas vêm ativados por padrão, mas são desativáveis, e duas funções opcionais podem enviar perguntas ou trechos de arquivos para fora. O PromptQuorum não testou o app.',
     quickAnswerTop: {
       pt: {
         question: 'O PixaFind é um app de busca de arquivos com IA local?',
-        answer: 'Segundo o fabricante, sim: o site diz que os modelos de IA rodam no seu hardware e que seus arquivos e buscas nunca saem da sua máquina, e a política de privacidade diz que o índice fica armazenado no computador. Os modelos são baixados uma vez do Hugging Face. A política também lista contagens de uso, gravações de sessão mascaradas e relatórios de falhas que vêm ativados por padrão e podem ser desativados em Configurações.',
+        answer: 'Segundo o fabricante, sim: o site diz que os modelos de IA rodam no seu hardware e que seus arquivos e buscas nunca saem da sua máquina, e a política de privacidade (versão de 23 de dezembro de 2026, lida no mesmo dia) diz que o índice fica armazenado no computador. Os modelos são baixados uma vez do Hugging Face. A política também lista contagens de uso, gravações de sessão mascaradas e relatórios de falhas que vêm ativados por padrão e podem ser desativados em Configurações, além de duas funções opcionais, perguntar a um modelo na nuvem e o acesso de agentes de IA, que repassam dados a outros serviços quando você as ativa.',
         bullets: [
           'Ele busca pelo significado em mais de 76 formatos de arquivo, incluindo PDF, Word, PowerPoint, Excel, EPUB, código-fonte, e-mails e imagens.',
-          'Grátis: 1 pasta e 2.000 arquivos, sem conta. Segundo a página de preços do fabricante, o Pro custa US$ 12 por mês (US$ 8 por mês no plano anual); o Lifetime custa US$ 249 uma única vez.',
-          'Há versões para Windows 10 ou superior, Mac com Apple Silicon (segundo a nota de download do fabricante, ainda sem notarização da Apple) e Linux; o requisito informado é 4 GB de RAM e cerca de 2 GB de disco.',
+          'Grátis: 1 pasta e 2.000 arquivos, sem conta. Segundo a página de preços do fabricante, lida em 23 de dezembro de 2026, o Pro custa US$ 12 por mês (US$ 8 por mês no plano anual); o Lifetime custa US$ 249 uma única vez.',
+          'Há versões para Windows 10 ou superior, Mac (macOS 13.4 ou superior, Apple Silicon ou Intel; ainda sem notarização da Apple e descrito como beta na página de imprensa do fabricante) e Linux; o requisito informado é 4 GB de RAM e cerca de 2 GB de disco.',
           'O app de desktop é de código fechado, então as alegações de privacidade não podem ser verificadas no código.',
+          'Segundo a página de versões do GitHub do fabricante, lida em 23 de dezembro de 2026, a versão mais recente é a 0.8.11, publicada em 22 de dezembro de 2026.',
         ],
-        updatedDate: '2026-11-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2240,11 +2469,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Alegação de execução local: os modelos e o índice ficam no computador; o download dos modelos, as verificações de atualização, o login da licença e, a menos que sejam desativados, as análises de uso e os relatórios de falhas usam a internet.',
+          'Alegação de execução local: os modelos e o índice ficam no computador; o download dos modelos, as verificações de atualização, o login da licença e, a menos que sejam desativados, as análises de uso e os relatórios de falhas usam a internet, e duas funções opcionais podem enviar dados para fora.',
           'Fabricante: PixaLabs; nenhum endereço de empresa nem país é informado nas páginas que o PromptQuorum leu.',
-          'Manutenção: a versão 0.7.40 foi lançada em 21 de novembro de 2026, o que indica desenvolvimento recente, mas ainda é uma versão 0.x.',
-          'Custo: grátis para 1 pasta e 2.000 arquivos; segundo o fabricante, Pro, Team e um plano Lifetime de US$ 249 eliminam os limites.',
-          'Lacunas: código fechado, nenhum teste prático do PromptQuorum, uma versão para Mac sem notarização e nenhum app para celular.',
+          'Manutenção: a versão 0.8.11 foi lançada em 22 de dezembro de 2026, o que indica desenvolvimento recente, mas ainda é uma versão 0.x.',
+          'Custo: grátis para 1 pasta e 2.000 arquivos; segundo o fabricante, lido em 23 de dezembro de 2026, Pro, Team e um plano Lifetime de US$ 249 eliminam os limites.',
+          'Lacunas: código fechado, nenhum teste prático do PromptQuorum, uma versão para Mac sem notarização que o fabricante descreve como beta, e nenhum app para celular.',
         ],
       },
       getItPixafind: {
@@ -2261,7 +2490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Mac',
-            'Onde obter': '[Baixar para Mac](https://pixafind.com/download/mac/) — Apple Silicon (M1 ou mais novo); sem notarização, veja a nota do site',
+            'Onde obter': '[Apple Silicon](https://pixafind.com/download/mac/) ou [Intel](https://pixafind.com/download/mac_x64/), macOS 13.4+; sem notarização',
           },
           {
             Plataforma: 'Linux',
@@ -2287,7 +2516,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PixaFind em resumo',
         columns: ['Atributo', 'PixaFind'],
         rows: [
-          { Atributo: 'Plataforma', PixaFind: 'Windows 10+, Mac com Apple Silicon, desktop Linux' },
+          { Atributo: 'Plataforma', PixaFind: 'Windows 10+, Mac (Apple Silicon ou Intel), desktop Linux' },
+          { Atributo: 'Versão mais recente', PixaFind: '0.8.11, 22 de dezembro de 2026' },
           { Atributo: 'Preço', PixaFind: 'Plano grátis; Pro a partir de US$ 8 por mês; Lifetime US$ 249' },
           { Atributo: 'Licença', PixaFind: 'Proprietária, código fechado' },
           { Atributo: 'Execução', PixaFind: 'No seu computador, segundo o fabricante; o download dos modelos exige internet' },
@@ -2296,15 +2526,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Atributo: 'Limite grátis', PixaFind: '1 pasta e 2.000 arquivos, sem conta' },
           { Atributo: 'Fabricante', PixaFind: 'PixaLabs' },
         ],
-        note: 'Uma informação ausente no site do fabricante significa desconhecido, não sem suporte. Os preços são os de tabela do fabricante, em dólares americanos; confira a página de preços dele antes de comprar.',
+        note: 'Uma informação ausente no site do fabricante significa “desconhecido” e não “incompatível”. Os preços são os de tabela do fabricante, em dólares americanos, lidos em 23 de dezembro de 2026, mais o imposto local no pagamento; os preços no Brasil podem variar bastante devido a impostos de importação. Confira a página de preços dele antes de comprar.',
       },
       whatIsPixafind: {
         id: 'what-is-pixafind',
         title: 'O que é o PixaFind',
         content: [
           '**O PixaFind é um app de busca que lê o que há dentro dos seus arquivos, e não apenas os nomes.** Você escolhe as pastas a indexar, o app monta um índice em segundo plano com baixa prioridade, e uma caixa de busca devolve documentos, fotos e código que correspondem ao que você descreve. Clicar em uma imagem também pode encontrar imagens semelhantes.',
-          'Ele não conversa com seus arquivos nem os reorganiza: é um localizador. Se você quer uma pasta organizada e renomeada, ou um chat sobre seus documentos, veja as alternativas abaixo.',
-          'Esta análise se baseia no site, na política de privacidade e na página de versões do GitHub. O PromptQuorum não instalou nem testou o PixaFind, então a qualidade da busca, a velocidade e a alegação de resultados em menos de 100 milissegundos depois da indexação são declarações do fabricante.',
+          'Ele não reorganiza nem renomeia seus arquivos: é um localizador, com uma função Ask para perguntas sobre seus arquivos que, segundo o fabricante, usa um modelo local por padrão e um modelo na nuvem só se você ativar. Se você quer uma pasta organizada e renomeada, ou um app de chat completo sobre seus documentos, veja as alternativas abaixo.',
+          'Esta análise se baseia no site, na política de privacidade (versão de 23 de dezembro de 2026), no registro de alterações do fabricante e na página de versões do GitHub, lidos em 23 de dezembro de 2026. O PromptQuorum não instalou nem testou o PixaFind, então a qualidade da busca, a velocidade e a alegação de resultados em menos de 100 milissegundos depois da indexação são declarações do fabricante.',
         ],
       },
       howToGetStarted: {
@@ -2316,7 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Instale o app',
-            whyItMatters: 'Baixe o instalador do seu sistema na tabela Obter o PixaFind acima; no Mac, siga o passo único descrito no site, porque a versão não tem notarização. Um app sem notarização não passou na verificação automática de malware da Apple, então instale-o apenas se confiar na fonte.',
+            whyItMatters: 'Baixe o instalador do seu sistema na tabela Obter o PixaFind acima; no Mac (macOS 13.4 ou superior), siga o passo único descrito no site, porque a versão não tem notarização. Um app sem notarização não passou na verificação automática de malware da Apple, então instale-o apenas se confiar na fonte. No Windows, segundo a página inicial do fabricante, pode aparecer uma caixa azul de aviso: escolha Mais informações e depois Executar mesmo assim. O registro de alterações (versão 0.7.62) acrescenta passos para problemas com o Smart App Control, antivírus e o Visual C++.',
           },
           {
             title: 'Deixe os modelos baixarem',
@@ -2336,7 +2566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Recursos',
         content: [
-          '**O conjunto de recursos gira em torno de encontrar arquivos pelo significado.** Tudo abaixo vem do site e da política de privacidade do fabricante.',
+          '**O conjunto de recursos gira em torno de encontrar arquivos pelo significado.** Tudo abaixo vem do site, da política de privacidade e do registro de alterações do fabricante, lidos em 23 de dezembro de 2026.',
         ],
         items: [
           '**Busca semântica de texto.** Ele lê dentro de mais de 76 formatos, incluindo PDF, Word, PowerPoint, Excel, EPUB, código-fonte e e-mails, e encontra pelo significado, não só por palavras-chave.',
@@ -2344,23 +2574,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Indexação em segundo plano.** A indexação roda com baixa prioridade; uma GPU é opcional no Windows. Segundo o fabricante, as buscas respondem em menos de 100 milissegundos depois que o índice é criado.',
           '**Controle das pastas.** Você escolhe quais pastas são indexadas; o índice fica armazenado na pasta de dados do app no seu computador.',
           '**Vários PCs.** O Pro cobre até 3 PCs e o Lifetime até 2; o Team adiciona usuários com uma única fatura.',
+          '**Pessoas e duplicatas.** Segundo o registro de alterações, o app pode agrupar fotos pelos rostos, buscar por @nome, encontrar arquivos duplicados e agrupar fotos por viagens.',
+          '**Texto em imagens e fala.** Segundo o fabricante, o Pro acrescenta a busca de texto em capturas de tela e PDFs digitalizados e a busca por fala em vídeos; para isso, programas adicionais (Tesseract no Windows, ffmpeg) são baixados do GitHub quando necessário.',
+          '**Ask e acesso de agentes de IA.** Uma função Ask responde perguntas sobre seus arquivos. Perguntar a um modelo na nuvem e deixar agentes de IA como Claude ou ChatGPT pesquisarem pelo PixaFind são opcionais, segundo a política; o acesso de agentes de IA é um recurso Pro e vem desativado por padrão.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'Modelos e hardware',
         content: [
-          '**O PixaFind traz seus próprios modelos de IA, baixados do Hugging Face na primeira abertura.** O site não os nomeia, então quais modelos são usados e a qualidade da busca não estão documentados aqui.',
-          'Os requisitos informados são 4 GB de RAM e cerca de 2 GB de espaço em disco, com os modelos rodando na CPU ou, opcionalmente no Windows, na GPU. O PromptQuorum não reproduziu números de velocidade nem de precisão.',
+          '**O PixaFind traz seus próprios modelos de IA, baixados do Hugging Face na primeira abertura, com o espelho da comunidade [hf-mirror.com](https://hf-mirror.com/) como alternativa.** O site não os nomeia. O README do GitHub do fabricante, alterado pela última vez em agosto de 2026, quando o app era só para Windows, cita o SigLIP2 para a busca de imagens e o DINOv3 para imagens semelhantes, então os modelos da versão atual não estão confirmados.',
+          'Os requisitos informados são 4 GB de RAM e cerca de 2 GB de espaço em disco, com os modelos rodando na CPU ou, opcionalmente no Windows, na GPU. A página de comparação do fabricante cita um teste próprio de 25 de outubro de 2026 com a versão 0.7.3 em um servidor Windows com 4 vCPUs, 16 GB de RAM e sem GPU: cerca de 725 MB de memória em repouso, 2,6 GB com os modelos carregados e cerca de 0,8 segundo por busca padrão. O PromptQuorum não reproduziu esses números.',
+          'Os exemplos do fabricante estão em inglês e suas páginas não dizem em quais idiomas a busca funciona, então trate consultas em português como não confirmadas. O registro de alterações cita uma busca de documentos entre idiomas opcional (versão 0.7.19). Experimente primeiro o seu idioma no plano grátis.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidade, licença e custo',
         content: [
-          '**A política de privacidade diz que o PixaFind pesquisa seus arquivos no seu próprio computador e nunca envia seus arquivos, fotos nem o que há dentro deles.** O índice fica na pasta de dados do app. O site acrescenta que nenhuma chave de API é necessária.',
-          'A política também lista as conexões que o app pode fazer: o download único dos modelos do Hugging Face, uma verificação de atualização no GitHub (o GitHub vê o seu endereço IP) e a ativação da licença ou o login, que envia a chave da licença, um hash unidirecional do ID da máquina e o sistema operacional. Contagens de uso (PostHog), gravações de sessão mascaradas (PostHog) e relatórios de falhas (Sentry) vêm ativados por padrão, podem ser desativados em Configurações, em Dados e privacidade, e, segundo a política, não contêm texto de busca nem conteúdo de arquivos. A política foi atualizada pela última vez em 19 de novembro de 2026.',
-          'O app de desktop é de código fechado, então nada disso pode ser verificado no código, e o PromptQuorum não inspecionou o tráfego de rede. O plano grátis cobre 1 pasta e 2.000 arquivos, sem conta. Segundo o fabricante, o Pro custa US$ 12 por mês ou US$ 8 por mês no plano anual; o Team custa US$ 15 por usuário por mês ou US$ 12 no plano anual, com mínimo de 3 usuários; o Lifetime custa US$ 249 uma única vez para uma pessoa em até 2 PCs.',
+          '**A política de privacidade (versão de 23 de dezembro de 2026, lida no mesmo dia) diz que o PixaFind pesquisa seus arquivos no seu próprio computador e, por conta própria, nunca envia seus arquivos, fotos nem o que há dentro deles.** O índice fica na pasta de dados do app. O site acrescenta que nenhuma chave de API é necessária.',
+          'A política também lista as conexões que o app pode fazer: o download dos modelos do Hugging Face (com hf-mirror.com como alternativa), o download de programas adicionais do GitHub quando necessário, uma verificação de atualização no GitHub (o GitHub vê o seu endereço IP) e a ativação da licença ou o login, que envia a chave da licença, um hash unidirecional do ID da máquina e o sistema operacional. Contagens de uso e gravações de sessão mascaradas (PostHog, servidores nos EUA) e relatórios de falhas (Sentry) vêm ativados por padrão, podem ser desativados em Configurações, em Dados e privacidade, e, segundo a política, não contêm texto de busca nem conteúdo de arquivos. A política acrescenta que um relatório de falha pode citar um arquivo e que seu filtro de registros funciona por regras e não promete captar toda palavra; versões anteriores à 0.6.13 não têm essa opção.',
+          'Duas funções opcionais mudam o quadro. O Ask com um modelo na nuvem envia sua pergunta e os nomes ou trechos de arquivos correspondentes a um provedor que você escolhe, com sua própria chave (OpenRouter, Gemini, OpenAI, Anthropic ou um servidor próprio). O acesso de agentes de IA, um recurso Pro desativado por padrão, permite que ferramentas como Claude, ChatGPT, Cursor ou Copilot pesquisem pelo PixaFind. O README do GitHub e a descrição do repositório dizem zero telemetria, enquanto a política e a página de IA do fabricante descrevem as análises acima; esta análise segue a política.',
+          'O app de desktop é de código fechado, então nada disso pode ser verificado no código, e o PromptQuorum não inspecionou o tráfego de rede. Segundo a página de preços do fabricante, lida em 23 de dezembro de 2026: o plano grátis cobre 1 pasta e 2.000 arquivos, sem conta; o Pro custa US$ 12 por mês ou US$ 8 por mês no plano anual (US$ 96) para até 3 PCs; o Team custa US$ 12 por usuário por mês ou US$ 96 por usuário no plano anual, com mínimo de 3 usuários; o Lifetime custa US$ 249 uma única vez para uma pessoa em até 2 PCs. Os preços são em dólares americanos mais o imposto local no pagamento, e havia uma promoção por tempo limitado; confira a página de preços antes de comprar.',
         ],
       },
       tradeOffs: {
@@ -2386,8 +2621,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vantagem: 'Três sistemas de desktop',
-            'O que significa na prática': 'Há versões para Windows, Mac com Apple Silicon e Linux.',
-            'Limitação / ressalva': 'A versão para Mac não tem notarização; sem Mac Intel e sem app para celular.',
+            'O que significa na prática': 'Há versões para Windows, Mac (Apple Silicon e Intel) e Linux.',
+            'Limitação / ressalva': 'A versão para Mac não tem notarização e é descrita como beta; sem app para celular.',
           },
           {
             Vantagem: 'Análises desativáveis',
@@ -2395,8 +2630,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Limitação / ressalva': 'Ativados por padrão; download dos modelos e verificação de atualização não são descritos como desativáveis.',
           },
           {
+            Vantagem: 'Funções opcionais na nuvem',
+            'O que significa na prática': 'O Ask pode usar um modelo na nuvem à sua escolha; acesso de agentes é opção Pro.',
+            'Limitação / ressalva': 'Enviam perguntas ou trechos para fora quando ativadas.',
+          },
+          {
             Vantagem: 'Lançamentos recentes',
-            'O que significa na prática': 'A versão 0.7.40 foi lançada em 21 de novembro de 2026.',
+            'O que significa na prática': 'A versão 0.8.11 foi lançada em 22 de dezembro de 2026.',
             'Limitação / ressalva': 'Código fechado e ainda uma versão 0.x, então o histórico é curto.',
           },
         ],
@@ -2406,7 +2646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixaFind e as alternativas',
         content: [
-          'Estas são as ferramentas mais próximas do diretório: uma que organiza arquivos e também os pesquisa, uma que pesquisa e conversa sobre arquivos locais e uma biblioteca de fotos com busca por IA local.',
+          'Estas são as ferramentas mais próximas do diretório (uma que organiza arquivos e também os pesquisa, uma que pesquisa e conversa sobre arquivos locais e uma biblioteca de fotos com busca por IA local) e duas fora dele. Se você só precisa de nomes de arquivo, o Everything da [voidtools](https://www.voidtools.com/) localiza arquivos e pastas pelo nome instantaneamente, segundo o site; o PromptQuorum não leu sua licença nem seu preço.',
         ],
         columns: ['App', 'Plataformas', 'Preço e licença', 'Função', 'Diferença principal'],
         rows: [
@@ -2438,8 +2678,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Função: 'Biblioteca de imagens com busca por IA local',
             'Diferença principal': 'Só fotos; marcação e busca por rostos',
           },
+          {
+            App: '[Synology Deep Search](https://www.synology.com/en-global/products/deep-search)',
+            Plataformas: 'Windows 11, macOS 15 (Apple Silicon)',
+            'Preço e licença': 'Teste de 30 dias, depois US$ 49,99 uma vez; proprietário',
+            Função: 'Busca local com IA de arquivos e fotos',
+            'Diferença principal': 'Exige 16 GB de RAM; cita 12 idiomas',
+          },
+          {
+            App: '[Busca do Windows em PCs Copilot+](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)',
+            Plataformas: 'Windows 11 em PCs Copilot+',
+            'Preço e licença': 'Parte do Windows; proprietário',
+            Função: 'Descrever um arquivo no Explorador',
+            'Diferença principal': 'Exige NPU acima de 40 TOPS; sem app extra',
+          },
         ],
-        note: 'Plataformas, preços e recursos de apps de terceiros mudam com frequência. Confira os dados atuais na página de cada projeto antes de decidir.',
+        note: 'Plataformas, preços e recursos de apps de terceiros mudam com frequência. Confira os dados atuais na página de cada projeto antes de decidir. Os dados da Synology e da Microsoft vêm das páginas delas, lidas em 23 de dezembro de 2026.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2447,7 +2701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Quem não consegue achar arquivos pelo nome.** Descreva um documento ou uma foto em vez disso.',
           '**Usuários de desktop atentos à privacidade.** Os modelos e o índice ficam no computador, segundo o fabricante, com um plano grátis para experimentar.',
-          '**Usuários de Windows em primeiro lugar.** A opção de GPU e a descrição do repositório têm foco no Windows.',
+          '**Usuários de Windows em primeiro lugar.** A opção de GPU, a descrição do repositório e a página de IA do fabricante têm foco no Windows, e a versão para Mac consta como beta.',
           '**Quem tem pastas variadas.** Documentos, fotos e código são pesquisados em um só lugar.',
         ],
       },
@@ -2456,9 +2710,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quem o PixaFind não serve',
         items: [
           '**Quem precisa de código aberto.** O app de desktop é de código fechado.',
-          '**Quem quer um chat ou um organizador de arquivos.** O PixaFind encontra arquivos; não conversa nem reorganiza.',
-          '**Usuários de Mac Intel e de celular.** Só há suporte para Macs com Apple Silicon e computadores de mesa.',
+          '**Quem quer um organizador de arquivos ou um app de chat completo.** O PixaFind encontra arquivos e tem uma função Ask, mas não renomeia nem reorganiza.',
+          '**Usuários de celular e quem quer um app de Mac já concluído.** Não há app para celular, e o fabricante descreve a versão para Mac como beta.',
           '**Quem precisa de zero uso de rede.** As análises de uso e os relatórios de falhas vêm ativados por padrão e precisam ser desativados.',
+          '**Quem precisa de busca confirmada em outros idiomas.** As páginas do fabricante não dizem em quais idiomas a busca funciona.',
         ],
       },
       faq: {
@@ -2467,23 +2722,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O PixaFind funciona offline?',
-            a: 'O site diz que sim, depois que os modelos de IA forem baixados. A primeira abertura exige internet para o download, e as verificações de atualização e o login da licença também usam a rede. O PromptQuorum não testou offline.',
+            a: 'O site diz que sim, depois que os modelos de IA forem baixados. A primeira abertura exige internet para o download, e as verificações de atualização e o login da licença também usam a rede; a função Ask opcional com um modelo na nuvem exige internet por natureza. O PromptQuorum não testou offline.',
           },
           {
             q: 'O PixaFind é grátis?',
-            a: 'Há um plano grátis para 1 pasta e 2.000 arquivos, sem conta. Segundo a página de preços do fabricante, o Pro custa US$ 12 por mês ou US$ 8 por mês no plano anual, e a licença Lifetime de US$ 249 é um pagamento único.',
+            a: 'Há um plano grátis para 1 pasta e 2.000 arquivos, sem conta. Segundo a página de preços do fabricante, lida em 23 de dezembro de 2026, o Pro custa US$ 12 por mês ou US$ 8 por mês no plano anual, e a licença Lifetime de US$ 249 é um pagamento único.',
           },
           {
             q: 'O PixaFind envia meus arquivos para a nuvem?',
-            a: 'A política de privacidade diz que ele nunca envia seus arquivos, fotos nem o que há dentro deles. Ela lista contagens de uso, gravações de sessão mascaradas e relatórios de falhas ativados por padrão que podem ser desativados em Configurações. O app é de código fechado, então o PromptQuorum não pôde verificar isso.',
+            a: 'A política de privacidade (versão de 23 de dezembro de 2026) diz que, por conta própria, ele nunca envia seus arquivos, fotos nem o que há dentro deles. Ela lista contagens de uso, gravações de sessão mascaradas e relatórios de falhas ativados por padrão que podem ser desativados em Configurações, e duas funções opcionais (Ask com um modelo na nuvem e acesso de agentes de IA) que podem enviar perguntas, nomes de arquivos ou trechos para fora quando ativadas. O app é de código fechado, então o PromptQuorum não pôde verificar isso.',
           },
           {
             q: 'Ele roda no Mac e no Linux?',
-            a: 'Sim: há uma versão para Mac com Apple Silicon (segundo a nota de download do fabricante, ainda sem notarização da Apple) e versões AppImage e .deb para Linux, ao lado do instalador para Windows.',
+            a: 'Sim, segundo o fabricante: há uma versão para Mac com macOS 13.4 ou superior, nas variantes Apple Silicon e Intel (ainda sem notarização da Apple e descrita como beta na página de imprensa do fabricante), e versões AppImage e .deb para Linux, ao lado do instalador para Windows.',
           },
           {
             q: 'Quem faz o PixaFind?',
             a: 'O site diz que ele é feito pela PixaLabs. As páginas que o PromptQuorum leu não informam endereço da empresa nem país.',
+          },
+          {
+            q: 'Em quais idiomas posso pesquisar?',
+            a: 'As páginas do fabricante não dizem em quais idiomas a busca funciona, e os exemplos estão em inglês. O registro de alterações (versão 0.7.19) cita uma busca de documentos entre idiomas opcional. O PromptQuorum não testou consultas em português, então experimente primeiro o plano grátis com o seu idioma.',
+          },
+          {
+            q: 'O Windows já pesquisa arquivos pelo significado?',
+            a: 'Segundo a [página da Microsoft](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) (em inglês), lida em 23 de dezembro de 2026, a busca do Windows em PCs Copilot+ permite descrever o que você quer no Explorador de Arquivos, na barra de tarefas e em Configurações; ela exige um PC com NPU acima de 40 TOPS. Outros PCs com Windows precisam de uma ferramenta à parte, como o PixaFind. O PromptQuorum não comparou as duas.',
           },
         ],
       },
@@ -2491,8 +2754,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content: [
-          'O PixaFind é uma boa opção se você quer encontrar documentos, fotos e código em um computador com Windows, Mac ou Linux descrevendo-os, com modelos que, segundo o fabricante, rodam na máquina, e um plano grátis para experimentar. Ele lançou uma versão em 21 de novembro de 2026.',
-          'As ressalvas são o código fechado, as análises de uso ativadas por padrão que precisam ser desativadas, uma versão para Mac sem notarização, uma versão 0.x ainda jovem e alegações que o PromptQuorum não pôde verificar. Teste o plano grátis em uma pasta antes de indexar o seu arquivo inteiro.',
+          'O PixaFind é uma boa opção se você quer encontrar documentos, fotos e código em um computador com Windows, Mac ou Linux descrevendo-os, com modelos que, segundo o fabricante, rodam na máquina, e um plano grátis para experimentar. Ele lançou a versão 0.8.11 em 22 de dezembro de 2026.',
+          'As ressalvas são o código fechado, as análises de uso ativadas por padrão que precisam ser desativadas, funções opcionais na nuvem que enviam dados para fora quando ativadas, uma versão para Mac sem notarização e descrita como beta, uma versão 0.x ainda jovem e alegações que o PromptQuorum não pôde verificar. Teste o plano grátis em uma pasta antes de indexar o seu arquivo inteiro.',
         ],
       },
       sources: {
@@ -2500,9 +2763,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fontes',
         items: [
           '[Site do PixaFind](https://pixafind.com/) — recursos, plataformas, preços e perguntas frequentes.',
-          '[Política de privacidade](https://pixafind.com/privacy/) — tratamento de dados, atualizada pela última vez em 19 de novembro de 2026.',
-          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — arquivos de instalação e data de lançamento da versão 0.7.40.',
+          '[Política de privacidade](https://pixafind.com/privacy/) — tratamento de dados, versão de 23 de dezembro de 2026, lida no mesmo dia.',
+          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — arquivos de instalação e data de lançamento (22 de dezembro de 2026) da versão 0.8.11, lidos em 23 de dezembro de 2026.',
           '[Página de contato](https://pixafind.com/contact/) — dados de contato do fabricante.',
+          '[Registro de alterações](https://pixafind.com/changelog/), [página de imprensa](https://pixafind.com/press/) e [página de fatos para IA](https://pixafind.com/ai/) — notas de versão, status do Mac e orientações do fabricante sobre alegações de telemetria, lidas em 23 de dezembro de 2026.',
+          '[Best Windows file search software](https://pixafind.com/best-windows-file-search-software/) — comparação e números de memória do próprio fabricante, lidos em 23 de dezembro de 2026; não é um teste independente.',
+          '[Synology Deep Search](https://www.synology.com/en-global/products/deep-search) e [Microsoft: encontrar arquivos rápido](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) (em inglês) — alternativas, lidas em 23 de dezembro de 2026.',
         ],
       },
       relatedReading: {
@@ -2521,14 +2787,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/pixafind-review-hero-ar.webp',
     title: 'مراجعة PixaFind: بحث بالذكاء الاصطناعي المحلي في ملفاتك وصورك',
     seoTitle: 'مراجعة PixaFind: ابحث في الملفات والصور بحسب المعنى',
-    intro: 'PixaFind تطبيق مكتبي يعثر على المستندات والصور والشيفرة بحسب معناها لا بحسب أسمائها، مستخدمًا نماذج ذكاء اصطناعي تعمل بحسب موقعه على حاسوبك. تكتب عبارة مثل «غروب الشمس على الشاطئ» أو «العقد الذي فيه بند الإخطار لمدة 90 يومًا» فيعيد لك الملفات المطابقة. تغطي هذه المراجعة نسخ Windows وMac وLinux والأسعار والخصوصية والقيود والبدائل؛ وقد قرأت PromptQuorum صفحات المطوّر وصفحة الإصدارات لكنها لم تختبر التطبيق.',
-    metaDescription: 'مراجعة PixaFind: بحث بالذكاء الاصطناعي في الملفات والصور بحسب المعنى لأنظمة Windows وMac وLinux، والنماذج على حاسوبك بحسب المطوّر. نسخة مجانية والأسعار والخصوصية.',
+    intro: 'PixaFind تطبيق مكتبي يعثر على المستندات والصور والشيفرة بحسب معناها لا بحسب أسمائها، مستخدمًا نماذج ذكاء اصطناعي تعمل بحسب موقعه على حاسوبك. تكتب عبارة مثل «غروب الشمس على الشاطئ» أو «العقد الذي فيه بند الإخطار لمدة 90 يومًا» فيعيد لك الملفات المطابقة. تغطي هذه المراجعة نسخ Windows وMac وLinux والأسعار والخصوصية والقيود والبدائل؛ وقد قرأت PromptQuorum صفحات المطوّر وصفحة الإصدارات في 23 ديسمبر 2026 لكنها لم تختبر التطبيق.',
+    metaDescription: 'مراجعة PixaFind: بحث بالذكاء الاصطناعي في الملفات والصور بحسب المعنى على Windows وMac وLinux، والنماذج على حاسوبك بحسب المطوّر. نسخة مجانية وأسعار.',
     twitterDescription: 'مراجعة PixaFind: اعثر على الملفات والصور بوصفها. بحث محلي بالذكاء الاصطناعي لأنظمة Windows وMac وLinux. نسخة مجانية والأسعار والخصوصية والقيود والبدائل.',
     audience: 'أصحاب المجلدات الكبيرة من المستندات والصور والشيفرة الذين يريدون العثور على الملفات بوصفها دون رفعها إلى خدمة سحابية — يغطي التثبيت والأسعار والخصوصية والقيود والبدائل.',
     readTime: '7 دقائق للقراءة',
@@ -2549,18 +2815,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFind تطبيق مكتبي لأنظمة Windows وMac وLinux يعثر على المستندات والصور والشيفرة بحسب المعنى، بنماذج ذكاء اصطناعي تعمل بحسب المطوّر على حاسوبك وتُبقي ملفاتك وفهرسها عليه.** فيه نسخة مجانية لمجلد واحد و2,000 ملف، وخطط مدفوعة هي Pro وTeam وLifetime. ينزّل أول تشغيل النماذج، ويذكر المطوّر أن التحليلات وتقارير الأعطال مفعّلة افتراضيًا لكن يمكن إيقافها، ولم تختبر PromptQuorum التطبيق.',
+    leadAnswerBlock: '**PixaFind تطبيق مكتبي لأنظمة Windows وMac وLinux يعثر على المستندات والصور والشيفرة بحسب المعنى، بنماذج ذكاء اصطناعي تعمل بحسب المطوّر على حاسوبك وتُبقي ملفاتك وفهرسها عليه.** فيه نسخة مجانية لمجلد واحد و2,000 ملف، وخطط مدفوعة هي Pro وTeam وLifetime. ينزّل أول تشغيل النماذج. وبحسب صفحات المطوّر التي قُرئت في 23 ديسمبر 2026، التحليلات وتقارير الأعطال مفعّلة افتراضيًا لكن يمكن إيقافها، وميزتان اختياريتان قد ترسلان أسئلة أو مقتطفات من الملفات إلى الخارج. ولم تختبر PromptQuorum التطبيق.',
     quickAnswerTop: {
       ar: {
         question: 'هل PixaFind تطبيق بحث في الملفات بالذكاء الاصطناعي المحلي؟',
-        answer: 'بحسب المطوّر نعم: يقول الموقع إن نماذج الذكاء الاصطناعي تعمل على عتادك وإن ملفاتك وعمليات بحثك لا تغادر جهازك، وتقول سياسة الخصوصية إن الفهرس مخزَّن على الحاسوب. تُنزَّل النماذج مرة واحدة من Hugging Face. وتسرد السياسة أيضًا عدّادات استخدام وتسجيلات جلسات مموّهة وتقارير أعطال مفعّلة افتراضيًا ويمكن إيقافها من الإعدادات.',
+        answer: 'بحسب المطوّر نعم: يقول الموقع إن نماذج الذكاء الاصطناعي تعمل على عتادك وإن ملفاتك وعمليات بحثك لا تغادر جهازك، وتقول سياسة الخصوصية (إصدار 23 ديسمبر 2026، قُرئت في اليوم نفسه) إن الفهرس مخزَّن على الحاسوب. تُنزَّل النماذج مرة واحدة من Hugging Face. وتسرد السياسة أيضًا عدّادات استخدام وتسجيلات جلسات مموّهة وتقارير أعطال مفعّلة افتراضيًا ويمكن إيقافها من الإعدادات، وميزتين اختياريتين (السؤال عبر نموذج سحابي ووصول وكلاء الذكاء الاصطناعي) تمرّران البيانات إلى خدمات أخرى عند تفعيلهما.',
         bullets: [
           'يبحث بحسب المعنى في أكثر من 76 صيغة ملف، منها PDF وWord وPowerPoint وExcel وEPUB والشيفرة المصدرية ورسائل البريد والصور.',
-          'مجاني: مجلد واحد و2,000 ملف دون حساب. بحسب صفحة الأسعار لدى المطوّر، اشتراك Pro بسعر 12 دولارًا شهريًا (8 دولارات شهريًا عند الدفع سنويًا)؛ وLifetime بسعر 249 دولارًا مرة واحدة.',
-          'تتوفر نسخ لنظام Windows 10 أو أحدث ولأجهزة Mac بمعالج Apple Silicon (بحسب ملاحظة صفحة التنزيل لدى المطوّر، غير موثّقة بعد من Apple) ولنظام Linux؛ والمتطلبات المعلنة 4 GB من الذاكرة RAM ونحو 2 GB من القرص.',
+          'مجاني: مجلد واحد و2,000 ملف دون حساب. بحسب صفحة الأسعار لدى المطوّر (قُرئت في 23 ديسمبر 2026)، اشتراك Pro بسعر 12 دولارًا شهريًا (8 دولارات شهريًا عند الدفع سنويًا)؛ وLifetime بسعر 249 دولارًا مرة واحدة.',
+          'تتوفر نسخ لنظام Windows 10 أو أحدث ولأجهزة Mac (macOS 13.4 أو أحدث، بمعالج Apple Silicon أو Intel؛ غير موثّقة بعد من Apple وتصفها صفحة الصحافة لدى المطوّر بأنها تجريبية) ولنظام Linux؛ والمتطلبات المعلنة 4 GB من الذاكرة RAM ونحو 2 GB من القرص.',
           'التطبيق المكتبي مغلق المصدر، فلا يمكن التحقق من ادعاءات الخصوصية في الشيفرة.',
+          'بحسب صفحة إصدارات GitHub لدى المطوّر (قُرئت في 23 ديسمبر 2026)، أحدث إصدار هو 0.8.11 ونُشر في 22 ديسمبر 2026.',
         ],
-        updatedDate: '2026-11-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2597,11 +2864,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الادعاء المحلي: تبقى النماذج والفهرس على الحاسوب؛ أما تنزيل النماذج وفحص التحديثات وتسجيل دخول الترخيص، والتحليلات وتقارير الأعطال ما لم تُوقف، فتستخدم الإنترنت.',
+          'الادعاء المحلي: تبقى النماذج والفهرس على الحاسوب؛ أما تنزيل النماذج وفحص التحديثات وتسجيل دخول الترخيص، والتحليلات وتقارير الأعطال ما لم تُوقف، فتستخدم الإنترنت، وميزتان اختياريتان قد ترسلان بيانات إلى الخارج.',
           'المطوّر: PixaLabs؛ ولا يذكر أي عنوان شركة أو دولة في الصفحات التي قرأتها PromptQuorum.',
-          'الصيانة: صدر الإصدار 0.7.40 في 21 نوفمبر 2026، ما يدل على تطوير حديث، لكنه ما زال إصدارًا من سلسلة 0.x.',
-          'التكلفة: مجاني لمجلد واحد و2,000 ملف؛ وبحسب المطوّر تزيل خطط Pro وTeam وLifetime (249 دولارًا) هذه الحدود.',
-          'الثغرات: مغلق المصدر، ولا اختبار عملي من PromptQuorum، ونسخة Mac غير موثّقة، ولا تطبيق للجوال.',
+          'الصيانة: صدر الإصدار 0.8.11 في 22 ديسمبر 2026، ما يدل على تطوير حديث، لكنه ما زال إصدارًا من سلسلة 0.x.',
+          'التكلفة: مجاني لمجلد واحد و2,000 ملف؛ وبحسب المطوّر (قُرئ في 23 ديسمبر 2026) تزيل خطط Pro وTeam وLifetime (249 دولارًا) هذه الحدود.',
+          'الثغرات: مغلق المصدر، ولا اختبار عملي من PromptQuorum، ونسخة Mac غير موثّقة ويصفها المطوّر بأنها تجريبية، ولا تطبيق للجوال.',
         ],
       },
       getItPixafind: {
@@ -2618,7 +2885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'المنصة': 'Mac',
-            'مصدر الحصول': '[التنزيل لـ Mac](https://pixafind.com/download/mac/) — Apple Silicon (M1 أو أحدث)؛ غير موثّق، راجع ملاحظة الموقع',
+            'مصدر الحصول': '[نسخة Apple Silicon](https://pixafind.com/download/mac/) أو [نسخة Intel](https://pixafind.com/download/mac_x64/)، macOS 13.4+؛ غير موثّق',
           },
           {
             'المنصة': 'Linux',
@@ -2644,7 +2911,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PixaFind في لمحة',
         columns: ['الخاصية', 'PixaFind'],
         rows: [
-          { 'الخاصية': 'المنصة', 'PixaFind': 'سطح مكتب Windows 10+ وMac بمعالج Apple Silicon وLinux' },
+          { 'الخاصية': 'المنصة', 'PixaFind': 'سطح مكتب Windows 10+ وMac (Apple Silicon أو Intel) وLinux' },
+          { 'الخاصية': 'أحدث إصدار', 'PixaFind': '0.8.11، 22 ديسمبر 2026' },
           { 'الخاصية': 'السعر', 'PixaFind': 'نسخة مجانية؛ Pro من 8 دولارات شهريًا؛ Lifetime بـ 249 دولارًا' },
           { 'الخاصية': 'الرخصة', 'PixaFind': 'مملوك، مغلق المصدر' },
           { 'الخاصية': 'التشغيل', 'PixaFind': 'على حاسوبك بحسب المطوّر؛ تنزيل النماذج يحتاج إنترنت' },
@@ -2653,15 +2921,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخاصية': 'حد النسخة المجانية', 'PixaFind': 'مجلد واحد و2,000 ملف دون حساب' },
           { 'الخاصية': 'المطوّر', 'PixaFind': 'PixaLabs' },
         ],
-        note: 'غياب الذكر في موقع المطوّر يعني غير معروف، لا غير مدعوم. الأسعار هي أسعار القائمة لدى المطوّر بالدولار الأمريكي؛ تحقق من صفحة أسعاره قبل الشراء.',
+        note: 'غياب الذكر في موقع المطوّر يعني غير معروف، لا غير مدعوم. الأسعار هي أسعار القائمة لدى المطوّر بالدولار الأمريكي (قُرئت في 23 ديسمبر 2026) وتُضاف إليها الضريبة المحلية عند الدفع؛ تحقق من صفحة أسعاره قبل الشراء.',
       },
       whatIsPixafind: {
         id: 'what-is-pixafind',
         title: 'ما هو PixaFind',
         content: [
           '**PixaFind تطبيق بحث يقرأ ما بداخل ملفاتك، لا أسماءها فقط.** تختار المجلدات التي تُفهرس، فيبني التطبيق الفهرس في الخلفية بأولوية منخفضة، ثم يعيد مربع البحث المستندات والصور والشيفرة المطابقة لما تصفه. والنقر على صورة يمكنه أيضًا إيجاد صور مشابهة.',
-          'لا يحاور ملفاتك ولا يعيد ترتيبها: إنه أداة بحث فقط. وإن أردت ترتيب مجلد وإعادة تسمية ملفاته، أو محادثة مع مستنداتك، فراجع البدائل أدناه.',
-          'تعتمد هذه المراجعة على الموقع وسياسة الخصوصية وصفحة الإصدارات على GitHub. ولم تثبّت PromptQuorum تطبيق PixaFind ولم تختبره، لذا فجودة البحث والسرعة والادعاء بنتائج في أقل من 100 ميلي ثانية بعد الفهرسة هي أقوال المطوّر.',
+          'لا يعيد ترتيب ملفاتك ولا يعيد تسميتها: إنه أداة بحث، فيها ميزة Ask للأسئلة عن ملفاتك، وبحسب المطوّر تستخدم نموذجًا محليًا افتراضيًا ونموذجًا سحابيًا فقط إن فعّلته. وإن أردت ترتيب مجلد وإعادة تسمية ملفاته، أو تطبيق محادثة كاملًا مع مستنداتك، فراجع البدائل أدناه.',
+          'تعتمد هذه المراجعة على الموقع وسياسة الخصوصية (إصدار 23 ديسمبر 2026) وسجل التغييرات لدى المطوّر وصفحة الإصدارات على GitHub، وقد قُرئت جميعها في 23 ديسمبر 2026. ولم تثبّت PromptQuorum تطبيق PixaFind ولم تختبره، لذا فجودة البحث والسرعة والادعاء بنتائج في أقل من 100 ميلي ثانية بعد الفهرسة هي أقوال المطوّر.',
         ],
       },
       howToGetStarted: {
@@ -2673,7 +2941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'ثبّت التطبيق',
-            whyItMatters: 'نزّل المثبّت المناسب لنظامك من جدول «الحصول على PixaFind» أعلاه؛ وعلى Mac اتبع الخطوة الوحيدة التي يصفها الموقع لأن النسخة غير موثّقة. التطبيق غير الموثّق لم يجتز فحص البرمجيات الخبيثة الآلي من Apple، لذا لا تثبّته إلا إذا كنت تثق بالمصدر.',
+            whyItMatters: 'نزّل المثبّت المناسب لنظامك من جدول «الحصول على PixaFind» أعلاه؛ وعلى Mac (macOS 13.4 أو أحدث) اتبع الخطوة الوحيدة التي يصفها الموقع لأن النسخة غير موثّقة. التطبيق غير الموثّق لم يجتز فحص البرمجيات الخبيثة الآلي من Apple، لذا لا تثبّته إلا إذا كنت تثق بالمصدر. وعلى Windows، بحسب الصفحة الرئيسية لدى المطوّر، قد يظهر مربع تحذير أزرق: اختر «مزيد من المعلومات» ثم «تشغيل على أي حال». ويضيف سجل التغييرات (الإصدار 0.7.62) خطوات لمشكلات Smart App Control ومضادات الفيروسات وVisual C++.',
           },
           {
             title: 'دع النماذج تُنزَّل',
@@ -2693,7 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'الميزات',
         content: [
-          '**تتمحور الميزات حول العثور على الملفات بحسب المعنى.** كل ما يلي مصدره موقع المطوّر وسياسة الخصوصية.',
+          '**تتمحور الميزات حول العثور على الملفات بحسب المعنى.** كل ما يلي مصدره موقع المطوّر وسياسة الخصوصية وسجل التغييرات، وقد قُرئ في 23 ديسمبر 2026.',
         ],
         items: [
           '**بحث دلالي في النصوص.** يقرأ داخل أكثر من 76 صيغة، منها PDF وWord وPowerPoint وExcel وEPUB والشيفرة المصدرية ورسائل البريد، ويطابق المعنى لا الكلمات المفتاحية فقط.',
@@ -2701,23 +2969,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**فهرسة في الخلفية.** تعمل الفهرسة بأولوية منخفضة؛ ووحدة GPU اختيارية على Windows. وبحسب المطوّر تعود نتائج البحث في أقل من 100 ميلي ثانية بعد بناء الفهرس.',
           '**التحكم في المجلدات.** أنت تختار المجلدات التي تُفهرس؛ ويُخزَّن الفهرس في مجلد بيانات التطبيق على حاسوبك.',
           '**عدة حواسيب.** تغطي Pro حتى 3 حواسيب وLifetime حتى حاسوبين؛ وتضيف Team مقاعد بفاتورة واحدة.',
+          '**الأشخاص والملفات المكررة.** بحسب سجل التغييرات، يمكن للتطبيق تجميع الصور بحسب الوجوه الظاهرة فيها، والبحث بـ @الاسم، وإيجاد الملفات المكررة، وتجميع الصور بحسب الرحلات.',
+          '**النص داخل الصور والكلام.** بحسب المطوّر، تضيف Pro البحث عن النص داخل لقطات الشاشة وملفات PDF الممسوحة ضوئيًا، والبحث بالكلام في الفيديو؛ وتُنزَّل لذلك برامج إضافية (Tesseract على Windows وffmpeg) من GitHub عند الحاجة.',
+          '**Ask ووصول وكلاء الذكاء الاصطناعي.** تجيب ميزة Ask عن أسئلة حول ملفاتك. والسؤال عبر نموذج سحابي وإتاحة البحث عبر PixaFind لوكلاء مثل Claude أو ChatGPT اختياريان بحسب السياسة؛ ووصول الوكلاء ميزة Pro ومعطّل افتراضيًا.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: 'النماذج والعتاد',
         content: [
-          '**يأتي PixaFind بنماذج ذكاء اصطناعي خاصة به تُنزَّل من Hugging Face عند أول تشغيل.** لا يسمّيها الموقع، لذا لا يوثّق هنا أي النماذج تُستخدم ومدى جودة بحثها.',
-          'المتطلبات المعلنة 4 GB من الذاكرة RAM ونحو 2 GB من مساحة القرص، وتعمل النماذج على المعالج CPU أو، اختياريًا على Windows، على وحدة GPU. ولم تعِد PromptQuorum إنتاج أي أرقام للسرعة أو الدقة.',
+          '**يأتي PixaFind بنماذج ذكاء اصطناعي خاصة به تُنزَّل من Hugging Face عند أول تشغيل، مع المرآة المجتمعية [hf-mirror.com](https://hf-mirror.com/) بديلًا.** لا يسمّيها الموقع. ويذكر ملف README على GitHub لدى المطوّر، وآخر تعديل له في أغسطس 2026 حين كان التطبيق لنظام Windows فقط، النموذج SigLIP2 لبحث الصور وDINOv3 للصور المشابهة، لذا فنماذج الإصدار الحالي غير مؤكدة.',
+          'المتطلبات المعلنة 4 GB من الذاكرة RAM ونحو 2 GB من مساحة القرص، وتعمل النماذج على المعالج CPU أو، اختياريًا على Windows، على وحدة GPU. وتذكر صفحة المقارنة لدى المطوّر اختبارًا أجراه بنفسه في 25 أكتوبر 2026 بالإصدار 0.7.3 على خادم Windows بأربعة معالجات افتراضية وذاكرة 16 GB ودون GPU: نحو 725 MB ذاكرة في وضع الخمول و2.6 GB مع تحميل النماذج ونحو 0.8 ثانية لكل بحث افتراضي. ولم تعِد PromptQuorum إنتاج هذه الأرقام.',
+          'أمثلة المطوّر بالإنجليزية ولا تذكر صفحاته لغات البحث المدعومة، لذا عامل الاستعلامات بالعربية على أنها غير مؤكدة. ويذكر سجل التغييرات بحثًا اختياريًا في المستندات عبر اللغات (الإصدار 0.7.19). جرّب لغتك أولًا على النسخة المجانية.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'الخصوصية والترخيص والتكلفة',
         content: [
-          '**تقول سياسة الخصوصية إن PixaFind يبحث في ملفاتك على حاسوبك ولا يرفع ملفاتك أو صورك أو ما بداخلها أبدًا.** ويبقى الفهرس في مجلد بيانات التطبيق. ويضيف الموقع أنه لا حاجة إلى مفتاح API.',
-          'وتسرد السياسة أيضًا الاتصالات التي يمكن للتطبيق إجراؤها: تنزيل النماذج لمرة واحدة من Hugging Face، وفحص التحديثات على GitHub (ويرى GitHub عنوان IP الخاص بك)، وتفعيل الترخيص أو تسجيل الدخول الذي يرسل مفتاح الترخيص وبصمة أحادية الاتجاه لمعرّف الجهاز ونظام التشغيل. أما عدّادات الاستخدام (PostHog) وتسجيلات الجلسات المموّهة (PostHog) وتقارير الأعطال (Sentry) فمفعّلة افتراضيًا ويمكن إيقافها من الإعدادات ثم «البيانات والخصوصية»، وبحسب السياسة لا تتضمن نص البحث ولا محتوى الملفات. وآخر تحديث للسياسة في 19 نوفمبر 2026.',
-          'التطبيق المكتبي مغلق المصدر، فلا يمكن التحقق من أي من ذلك في الشيفرة، ولم تفحص PromptQuorum حركة الشبكة. النسخة المجانية تغطي مجلدًا واحدًا و2,000 ملف دون حساب. بحسب المطوّر، تكلفة Pro هي 12 دولارًا شهريًا أو 8 دولارات شهريًا عند الدفع سنويًا؛ وTeam بسعر 15 دولارًا للمقعد شهريًا أو 12 دولارًا عند الدفع سنويًا بحد أدنى 3 مقاعد؛ وLifetime بسعر 249 دولارًا مرة واحدة لشخص واحد على حاسوبين كحد أقصى.',
+          '**تقول سياسة الخصوصية (إصدار 23 ديسمبر 2026، قُرئت في اليوم نفسه) إن PixaFind يبحث في ملفاتك على حاسوبك ولا يرفع ملفاتك أو صورك أو ما بداخلها من تلقاء نفسه أبدًا.** ويبقى الفهرس في مجلد بيانات التطبيق. ويضيف الموقع أنه لا حاجة إلى مفتاح API.',
+          'وتسرد السياسة أيضًا الاتصالات التي يمكن للتطبيق إجراؤها: تنزيل النماذج من Hugging Face (مع hf-mirror.com بديلًا)، وتنزيل برامج إضافية من GitHub عند الحاجة، وفحص التحديثات على GitHub (ويرى GitHub عنوان IP الخاص بك)، وتفعيل الترخيص أو تسجيل الدخول الذي يرسل مفتاح الترخيص وبصمة أحادية الاتجاه لمعرّف الجهاز ونظام التشغيل. أما عدّادات الاستخدام وتسجيلات الجلسات المموّهة (PostHog، خوادم في الولايات المتحدة) وتقارير الأعطال (Sentry) فمفعّلة افتراضيًا ويمكن إيقافها من الإعدادات ثم «البيانات والخصوصية»، وبحسب السياسة لا تتضمن نص البحث ولا محتوى الملفات. وتضيف السياسة أن تقرير العطل قد يذكر اسم ملف، وأن مرشّح السجلات يعمل بقواعد ولا يَعِد بالتقاط كل كلمة؛ والإصدارات السابقة للإصدار 0.6.13 لا تحتوي هذا المفتاح.',
+          'وتغيّر ميزتان اختياريتان الصورة. فميزة Ask عبر نموذج سحابي ترسل سؤالك وأسماء الملفات أو مقتطفاتها المطابقة إلى مزوّد تختاره بمفتاحك الخاص (OpenRouter أو Gemini أو OpenAI أو Anthropic أو خادم مخصص). ووصول وكلاء الذكاء الاصطناعي، وهو ميزة Pro ومعطّل افتراضيًا، يتيح لأدوات مثل Claude وChatGPT وCursor وCopilot البحث عبر PixaFind. ويذكر README على GitHub ووصف المستودع انعدام القياس عن بُعد، بينما تصف السياسة وصفحة الذكاء الاصطناعي لدى المطوّر التحليلات المذكورة أعلاه؛ وتتبع هذه المراجعة السياسة.',
+          'التطبيق المكتبي مغلق المصدر، فلا يمكن التحقق من أي من ذلك في الشيفرة، ولم تفحص PromptQuorum حركة الشبكة. بحسب صفحة الأسعار لدى المطوّر (قُرئت في 23 ديسمبر 2026): النسخة المجانية تغطي مجلدًا واحدًا و2,000 ملف دون حساب؛ وتكلفة Pro هي 12 دولارًا شهريًا أو 8 دولارات شهريًا عند الدفع سنويًا (96 دولارًا) لما يصل إلى 3 حواسيب؛ وTeam بسعر 12 دولارًا للمقعد شهريًا أو 96 دولارًا للمقعد عند الدفع سنويًا بحد أدنى 3 مقاعد؛ وLifetime بسعر 249 دولارًا مرة واحدة لشخص واحد على حاسوبين كحد أقصى. والأسعار بالدولار الأمريكي وتُضاف إليها الضريبة المحلية عند الدفع، وكان هناك عرض محدود المدة؛ فتحقق من صفحة الأسعار قبل الشراء.',
         ],
       },
       tradeOffs: {
@@ -2747,8 +3020,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'ثلاثة أنظمة مكتبية',
-            'ما تعنيه في الاستخدام الفعلي': 'تتوفر نسخ لأنظمة Windows وMac بمعالج Apple Silicon وLinux.',
-            'القيد / التنبيه': 'نسخة Mac غير موثّقة؛ ولا Mac بمعالج Intel ولا تطبيق للجوال.',
+            'ما تعنيه في الاستخدام الفعلي': 'تتوفر نسخ لأنظمة Windows وMac (بمعالج Apple Silicon أو Intel) وLinux.',
+            'القيد / التنبيه': 'نسخة Mac غير موثّقة وموصوفة بأنها تجريبية؛ ولا تطبيق للجوال.',
           },
           {
             'الميزة': 'تحليلات قابلة للإيقاف',
@@ -2756,8 +3029,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'القيد / التنبيه': 'هي مفعّلة افتراضيًا، ولا يُذكر أن تنزيل النماذج وفحص التحديثات قابلان للإيقاف.',
           },
           {
+            'الميزة': 'ميزات سحابية اختيارية',
+            'ما تعنيه في الاستخدام الفعلي': 'يمكن لـ Ask استخدام نموذج سحابي تختاره؛ ووصول الوكلاء خيار Pro.',
+            'القيد / التنبيه': 'ترسل أسئلة أو مقتطفات إلى الخارج عند تفعيلها.',
+          },
+          {
             'الميزة': 'إصدارات حديثة',
-            'ما تعنيه في الاستخدام الفعلي': 'صدر الإصدار 0.7.40 في 21 نوفمبر 2026.',
+            'ما تعنيه في الاستخدام الفعلي': 'صدر الإصدار 0.8.11 في 22 ديسمبر 2026.',
             'القيد / التنبيه': 'مغلق المصدر وما زال من سلسلة 0.x، فسجله قصير.',
           },
         ],
@@ -2767,7 +3045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixaFind مقابل البدائل',
         content: [
-          'هذه أقرب الأدوات في الدليل: أداة ترتّب الملفات وتبحث فيها أيضًا، وأداة تبحث وتتحاور مع الملفات المحلية، ومكتبة صور بها بحث محلي بالذكاء الاصطناعي.',
+          'هذه أقرب الأدوات في الدليل (أداة ترتّب الملفات وتبحث فيها أيضًا، وأداة تبحث وتتحاور مع الملفات المحلية، ومكتبة صور بها بحث محلي بالذكاء الاصطناعي) مع أداتين من خارجه. وإن كنت تحتاج أسماء الملفات فقط، فإن Everything من [voidtools](https://www.voidtools.com/) يحدّد الملفات والمجلدات بالاسم فورًا بحسب موقعه؛ ولم تقرأ PromptQuorum ترخيصه ولا سعره.',
         ],
         columns: [
           'التطبيق',
@@ -2805,8 +3083,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'الدور': 'مكتبة صور ببحث محلي بالذكاء الاصطناعي',
             'الفرق الرئيسي': 'الصور فقط؛ وسوم وبحث بالوجوه',
           },
+          {
+            'التطبيق': '[Synology Deep Search](https://www.synology.com/en-global/products/deep-search)',
+            'المنصات': 'Windows 11 وmacOS 15 (Apple Silicon)',
+            'السعر والترخيص': 'تجربة 30 يومًا ثم 49.99 دولارًا مرة واحدة؛ مملوك',
+            'الدور': 'بحث محلي بالذكاء الاصطناعي في الملفات والصور',
+            'الفرق الرئيسي': 'يتطلب 16 GB RAM؛ يذكر 12 لغة',
+          },
+          {
+            'التطبيق': '[بحث Windows على أجهزة Copilot+](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)',
+            'المنصات': 'Windows 11 على أجهزة Copilot+',
+            'السعر والترخيص': 'جزء من Windows؛ مملوك',
+            'الدور': 'وصف الملف في مستكشف الملفات',
+            'الفرق الرئيسي': 'يتطلب NPU فوق 40 TOPS؛ دون تطبيق إضافي',
+          },
         ],
-        note: 'تتغير منصات التطبيقات الخارجية وأسعارها وميزاتها كثيرًا. تحقق من التفاصيل الحالية في صفحة كل مشروع قبل أن تقرر.',
+        note: 'تتغير منصات التطبيقات الخارجية وأسعارها وميزاتها كثيرًا. تحقق من التفاصيل الحالية في صفحة كل مشروع قبل أن تقرر. وتفاصيل Synology وMicrosoft مأخوذة من صفحتيهما اللتين قُرئتا في 23 ديسمبر 2026.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -2814,7 +3106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**من لا يجدون ملفاتهم بالاسم.** صف المستند أو الصورة بدل ذلك.',
           '**مستخدمو سطح المكتب المهتمون بالخصوصية.** تبقى النماذج والفهرس على الحاسوب بحسب المطوّر، مع نسخة مجانية للتجربة.',
-          '**مستخدمو Windows أولًا.** خيار وحدة GPU ووصف المستودع يركّزان على Windows.',
+          '**مستخدمو Windows أولًا.** خيار وحدة GPU ووصف المستودع وصفحة الذكاء الاصطناعي لدى المطوّر تركّز على Windows، وتُدرج نسخة Mac تجريبية.',
           '**أصحاب المجلدات المختلطة.** تُبحث المستندات والصور والشيفرة في مكان واحد.',
         ],
       },
@@ -2823,9 +3115,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'لمن لا يناسب PixaFind',
         items: [
           '**من يحتاجون إلى شيفرة مفتوحة المصدر.** التطبيق المكتبي مغلق المصدر.',
-          '**من يريدون محادثة أو أداة ترتيب ملفات.** PixaFind يعثر على الملفات؛ ولا يحاور ولا يعيد الترتيب.',
-          '**مستخدمو Mac بمعالج Intel والجوال.** المغطى فقط أجهزة Mac بمعالج Apple Silicon وأجهزة سطح المكتب.',
+          '**من يريدون أداة ترتيب ملفات أو تطبيق محادثة كاملًا.** PixaFind يعثر على الملفات وفيه ميزة Ask، لكنه لا يعيد تسميتها ولا ترتيبها.',
+          '**مستخدمو الجوال ومن يريدون تطبيق Mac مكتملًا.** لا يوجد تطبيق للجوال، ويصف المطوّر نسخة Mac بأنها تجريبية.',
           '**من يحتاجون إلى استخدام صفري للشبكة.** التحليلات وتقارير الأعطال مفعّلة افتراضيًا وتحتاج إلى إيقاف.',
+          '**من يحتاجون إلى بحث مؤكَّد بلغات غير الإنجليزية.** لا تذكر صفحات المطوّر اللغات المدعومة في البحث.',
         ],
       },
       faq: {
@@ -2834,23 +3127,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل يعمل PixaFind دون اتصال بالإنترنت؟',
-            a: 'يقول الموقع نعم بعد تنزيل نماذج الذكاء الاصطناعي. يحتاج أول تشغيل إلى الإنترنت للتنزيل، كما أن فحص التحديثات وتسجيل دخول الترخيص يستخدمان الشبكة. ولم تختبره PromptQuorum دون اتصال.',
+            a: 'يقول الموقع نعم بعد تنزيل نماذج الذكاء الاصطناعي. يحتاج أول تشغيل إلى الإنترنت للتنزيل، كما أن فحص التحديثات وتسجيل دخول الترخيص يستخدمان الشبكة، وميزة Ask السحابية الاختيارية تحتاج إنترنت بطبيعتها. ولم تختبره PromptQuorum دون اتصال.',
           },
           {
             q: 'هل PixaFind مجاني؟',
-            a: 'توجد نسخة مجانية لمجلد واحد و2,000 ملف دون حساب. بحسب صفحة الأسعار لدى المطوّر، تكلفة Pro هي 12 دولارًا شهريًا أو 8 دولارات شهريًا عند الدفع سنويًا، وترخيص Lifetime بسعر 249 دولارًا دفعة واحدة.',
+            a: 'توجد نسخة مجانية لمجلد واحد و2,000 ملف دون حساب. بحسب صفحة الأسعار لدى المطوّر (قُرئت في 23 ديسمبر 2026)، تكلفة Pro هي 12 دولارًا شهريًا أو 8 دولارات شهريًا عند الدفع سنويًا، وترخيص Lifetime بسعر 249 دولارًا دفعة واحدة.',
           },
           {
             q: 'هل يرسل PixaFind ملفاتي إلى السحابة؟',
-            a: 'تقول سياسة الخصوصية إنه لا يرفع ملفاتك أو صورك أو ما بداخلها أبدًا. وتسرد عدّادات استخدام وتسجيلات جلسات مموّهة وتقارير أعطال مفعّلة افتراضيًا ويمكن إيقافها من الإعدادات. والتطبيق مغلق المصدر، لذا لم تتمكن PromptQuorum من التحقق من ذلك.',
+            a: 'تقول سياسة الخصوصية (إصدار 23 ديسمبر 2026) إنه لا يرفع ملفاتك أو صورك أو ما بداخلها من تلقاء نفسه أبدًا. وتسرد عدّادات استخدام وتسجيلات جلسات مموّهة وتقارير أعطال مفعّلة افتراضيًا ويمكن إيقافها من الإعدادات، وميزتين اختياريتين (Ask عبر نموذج سحابي ووصول وكلاء الذكاء الاصطناعي) قد ترسلان أسئلة أو أسماء ملفات أو مقتطفات إلى الخارج عند تفعيلهما. والتطبيق مغلق المصدر، لذا لم تتمكن PromptQuorum من التحقق من ذلك.',
           },
           {
             q: 'هل يعمل على Mac وLinux؟',
-            a: 'نعم: توجد نسخة لأجهزة Mac بمعالج Apple Silicon (بحسب ملاحظة صفحة التنزيل لدى المطوّر، غير موثّقة بعد من Apple) ونسختا AppImage و.deb لنظام Linux، إلى جانب مثبّت Windows.',
+            a: 'نعم، بحسب المطوّر: توجد نسخة لأجهزة Mac بنظام macOS 13.4 أو أحدث بإصدارين لمعالج Apple Silicon ومعالج Intel (غير موثّقة بعد من Apple وتصفها صفحة الصحافة لدى المطوّر بأنها تجريبية) ونسختا AppImage و.deb لنظام Linux، إلى جانب مثبّت Windows.',
           },
           {
             q: 'من يصنع PixaFind؟',
             a: 'يقول الموقع إنه من بناء PixaLabs. ولا تذكر الصفحات التي قرأتها PromptQuorum أي عنوان شركة أو دولة.',
+          },
+          {
+            q: 'بأي لغات يمكنني البحث؟',
+            a: 'لا تذكر صفحات المطوّر اللغات المدعومة في البحث، وأمثلته بالإنجليزية. ويذكر سجل التغييرات (الإصدار 0.7.19) بحثًا اختياريًا في المستندات عبر اللغات. ولم تختبر PromptQuorum الاستعلامات بالعربية، لذا جرّب النسخة المجانية بلغتك أولًا.',
+          },
+          {
+            q: 'هل يبحث Windows في الملفات بحسب المعنى أصلًا؟',
+            a: 'بحسب [صفحة Microsoft](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) (بالإنجليزية، قُرئت في 23 ديسمبر 2026)، يتيح بحث Windows على أجهزة Copilot+ وصف ما تريده في مستكشف الملفات وشريط المهام والإعدادات؛ ويتطلب حاسوبًا بوحدة NPU فوق 40 TOPS. وتحتاج حواسيب Windows الأخرى إلى أداة منفصلة مثل PixaFind. ولم تقارن PromptQuorum بينهما.',
           },
         ],
       },
@@ -2858,8 +3159,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content: [
-          'PixaFind خيار جيد إن أردت العثور على المستندات والصور والشيفرة على حاسوب Windows أو Mac أو Linux بوصفها، بنماذج تعمل بحسب المطوّر على الجهاز، ومع نسخة مجانية للتجربة. وقد صدر له إصدار في 21 نوفمبر 2026.',
-          'التنبيهات هي: مغلق المصدر، وتحليلات مفعّلة افتراضيًا تحتاج إلى إيقاف، ونسخة Mac غير موثّقة، وإصدار 0.x حديث، وادعاءات لم تستطع PromptQuorum التحقق منها. جرّب النسخة المجانية على مجلد واحد قبل فهرسة أرشيفك.',
+          'PixaFind خيار جيد إن أردت العثور على المستندات والصور والشيفرة على حاسوب Windows أو Mac أو Linux بوصفها، بنماذج تعمل بحسب المطوّر على الجهاز، ومع نسخة مجانية للتجربة. وقد صدر له الإصدار 0.8.11 في 22 ديسمبر 2026.',
+          'التنبيهات هي: مغلق المصدر، وتحليلات مفعّلة افتراضيًا تحتاج إلى إيقاف، وميزات سحابية اختيارية ترسل البيانات إلى الخارج عند تفعيلها، ونسخة Mac غير موثّقة وموصوفة بأنها تجريبية، وإصدار 0.x حديث، وادعاءات لم تستطع PromptQuorum التحقق منها. جرّب النسخة المجانية على مجلد واحد قبل فهرسة أرشيفك.',
         ],
       },
       sources: {
@@ -2867,9 +3168,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المصادر',
         items: [
           '[موقع PixaFind](https://pixafind.com/) — الميزات والمنصات والأسعار والأسئلة الشائعة.',
-          '[سياسة الخصوصية](https://pixafind.com/privacy/) — التعامل مع البيانات، آخر تحديث في 19 نوفمبر 2026.',
-          '[إصدارات GitHub](https://github.com/Ishannaik/pixafind-releases/releases) — ملفات المثبّت وتاريخ إصدار النسخة 0.7.40.',
+          '[سياسة الخصوصية](https://pixafind.com/privacy/) — التعامل مع البيانات، إصدار 23 ديسمبر 2026، قُرئت في اليوم نفسه.',
+          '[إصدارات GitHub](https://github.com/Ishannaik/pixafind-releases/releases) — ملفات المثبّت وتاريخ إصدار النسخة 0.8.11 (22 ديسمبر 2026)، قُرئت في 23 ديسمبر 2026.',
           '[صفحة التواصل](https://pixafind.com/contact/) — بيانات التواصل مع المطوّر.',
+          '[سجل التغييرات](https://pixafind.com/changelog/) و[صفحة الصحافة](https://pixafind.com/press/) و[صفحة الحقائق للذكاء الاصطناعي](https://pixafind.com/ai/) — ملاحظات الإصدار وحالة Mac وتوجيهات المطوّر بشأن ادعاءات القياس عن بُعد، قُرئت في 23 ديسمبر 2026.',
+          '[Best Windows file search software](https://pixafind.com/best-windows-file-search-software/) — مقارنة المطوّر نفسه وأرقام الذاكرة، قُرئت في 23 ديسمبر 2026؛ وليست اختبارًا مستقلًا.',
+          '[Synology Deep Search](https://www.synology.com/en-global/products/deep-search) و[Microsoft: العثور على الملفات بسرعة](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search) (بالإنجليزية) — بدائل، قُرئت في 23 ديسمبر 2026.',
         ],
       },
       relatedReading: {
@@ -2888,13 +3192,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-21',
-    dateModified: '2026-11-21',
-    next_refresh_due: '2027-05-21',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/pixafind-review-hero-ko.webp',
     title: 'PixaFind 리뷰: 파일과 사진을 위한 로컬 AI 검색',
-    seoTitle: 'PixaFind 리뷰: 의미로 파일과 사진 검색',
-    intro: 'PixaFind는 이름이 아니라 의미를 기준으로 문서, 사진, 코드를 찾아 주는 데스크톱 앱이며, 웹사이트에 따르면 AI 모델이 사용자의 컴퓨터에서 실행됩니다. "해변의 석양"이나 "해지 통보 90일 조항이 있는 계약서"처럼 입력하면 일치하는 파일을 보여 줍니다. 이 리뷰는 Windows, Mac, Linux 빌드, 가격, 개인정보 보호, 한계, 대안을 다룹니다. PromptQuorum은 개발사의 페이지와 릴리스 페이지를 읽었지만 앱을 직접 테스트하지는 않았습니다.',
+    seoTitle: 'PixaFind 리뷰: 의미로 파일과 사진을 찾는 로컬 AI',
+    intro: 'PixaFind는 이름이 아니라 의미를 기준으로 문서, 사진, 코드를 찾아 주는 데스크톱 앱이며, 웹사이트에 따르면 AI 모델이 사용자의 컴퓨터에서 실행됩니다. "해변의 석양"이나 "해지 통보 90일 조항이 있는 계약서"처럼 입력하면 일치하는 파일을 보여 줍니다. 이 리뷰는 Windows, Mac, Linux 빌드, 가격, 개인정보 보호, 한계, 대안을 다룹니다. PromptQuorum은 개발사의 페이지와 릴리스 페이지를 2026년 12월 23일에 읽었지만 앱을 직접 테스트하지는 않았습니다.',
     metaDescription: 'PixaFind 리뷰: Windows, Mac, Linux용 의미 기반 AI 파일·사진 검색, 개발사에 따르면 모델은 내 PC에서 실행. 무료 플랜, 가격, 개인정보, 한계.',
     twitterDescription: 'PixaFind 리뷰: 설명만으로 파일과 사진을 찾는 로컬 AI 검색. Windows, Mac, Linux 지원. 무료 플랜, 가격, 개인정보 보호, 한계, 대안을 정리했습니다.',
     audience: '문서, 사진, 코드 폴더가 많아 클라우드 서비스에 올리지 않고 설명만으로 파일을 찾으려는 사용자를 위한 글입니다. 설치, 가격, 개인정보 보호, 한계, 대안을 다룹니다.',
@@ -2916,18 +3220,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple Silicon Mac',
       'Linux PC',
     ],
-    leadAnswerBlock: '**PixaFind는 Windows, Mac, Linux용 데스크톱 앱으로, 의미를 기준으로 문서, 사진, 코드를 찾으며, 개발사에 따르면 AI 모델이 사용자의 컴퓨터에서 실행되고 파일과 색인도 컴퓨터에 남습니다.** 폴더 1개와 파일 2,000개까지 쓸 수 있는 무료 플랜과 유료 Pro, Team, Lifetime 플랜이 있습니다. 첫 실행 때 모델을 내려받고, 개발사는 분석 데이터와 충돌 보고서가 기본적으로 켜져 있지만 끌 수 있다고 밝히며, PromptQuorum은 앱을 테스트하지 않았습니다.',
+    leadAnswerBlock: '**PixaFind는 Windows, Mac, Linux용 데스크톱 앱으로, 의미를 기준으로 문서, 사진, 코드를 찾으며, 개발사에 따르면 AI 모델이 사용자의 컴퓨터에서 실행되고 파일과 색인도 컴퓨터에 남습니다.** 폴더 1개와 파일 2,000개까지 쓸 수 있는 무료 플랜과 유료 Pro, Team, Lifetime 플랜이 있습니다. 첫 실행 때 모델을 내려받습니다. 2026년 12월 23일에 읽은 개발사 페이지에 따르면 분석 데이터와 충돌 보고서는 기본적으로 켜져 있지만 끌 수 있고, 선택 기능 두 가지는 질문이나 파일 일부를 외부로 보낼 수 있습니다. PromptQuorum은 앱을 테스트하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'PixaFind는 로컬 AI 파일 검색 앱입니까?',
-        answer: '개발사에 따르면 그렇습니다. 웹사이트는 AI 모델이 사용자의 하드웨어에서 실행되며 파일과 검색어가 기기를 떠나지 않는다고 밝히고, 개인정보 처리방침은 색인이 컴퓨터에 저장된다고 설명합니다. 모델은 Hugging Face에서 한 번 내려받습니다. 방침에는 사용 횟수, 가려진 세션 녹화, 충돌 보고서가 기본적으로 켜져 있으며 설정에서 끌 수 있다는 내용도 있습니다.',
+        answer: '개발사에 따르면 그렇습니다. 웹사이트는 AI 모델이 사용자의 하드웨어에서 실행되며 파일과 검색어가 기기를 떠나지 않는다고 밝히고, 개인정보 처리방침(2026년 12월 23일 자, 같은 날 읽음)은 색인이 컴퓨터에 저장된다고 설명합니다. 모델은 Hugging Face에서 한 번 내려받습니다. 방침에는 사용 횟수, 가려진 세션 녹화, 충돌 보고서가 기본적으로 켜져 있으며 설정에서 끌 수 있다는 내용도 있으며, 켜면 데이터를 다른 서비스에 넘기는 선택 기능 두 가지(클라우드 모델에 질문하기, AI 에이전트 접근)도 나옵니다.',
         bullets: [
           'PDF, Word, PowerPoint, Excel, EPUB, 소스 코드, 이메일, 이미지를 포함한 76개 이상의 파일 형식에서 의미로 검색합니다.',
-          '무료: 폴더 1개와 파일 2,000개, 계정 불필요. 개발사의 가격 페이지에 따르면 Pro는 월 12달러(연 결제 시 월 8달러), Lifetime은 한 번에 249달러입니다.',
-          'Windows 10 이상, Apple Silicon Mac(개발사의 다운로드 안내에 따르면 아직 Apple 공증 없음), Linux 빌드가 있으며, 명시된 요구 사양은 RAM 4 GB와 디스크 약 2 GB입니다.',
+          '무료: 폴더 1개와 파일 2,000개, 계정 불필요. 2026년 12월 23일에 읽은 개발사의 가격 페이지에 따르면 Pro는 월 12달러(연 결제 시 월 8달러), Lifetime은 한 번에 249달러입니다.',
+          'Windows 10 이상, Mac(macOS 13.4 이상, Apple Silicon 또는 Intel, 아직 Apple 공증 없음, 개발사의 보도 자료 페이지에는 베타로 표기), Linux 빌드가 있으며, 명시된 요구 사양은 RAM 4 GB와 디스크 약 2 GB입니다.',
           '데스크톱 앱은 비공개 소스이므로 개인정보 보호 주장을 코드로 확인할 수 없습니다.',
+          '2026년 12월 23일에 읽은 개발사의 GitHub 릴리스 페이지에 따르면 최신 릴리스는 버전 0.8.11이며 2026년 12월 22일에 게시되었습니다.',
         ],
-        updatedDate: '2026-11-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -2964,11 +3269,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '로컬 주장: 모델과 색인은 컴퓨터에 남으며, 모델 다운로드, 업데이트 확인, 라이선스 로그인, 그리고 끄지 않은 경우 분석 데이터와 충돌 보고서에는 인터넷이 사용됩니다.',
+          '로컬 주장: 모델과 색인은 컴퓨터에 남으며, 모델 다운로드, 업데이트 확인, 라이선스 로그인, 그리고 끄지 않은 경우 분석 데이터와 충돌 보고서에는 인터넷이 사용되며, 선택 기능 두 가지는 데이터를 외부로 보낼 수 있습니다.',
           '개발사: PixaLabs이며, PromptQuorum이 읽은 페이지에는 회사 주소나 국가가 나와 있지 않습니다.',
-          '유지보수: 버전 0.7.40이 2026년 11월 21일에 출시되어 최근에도 개발이 이어졌음을 보여 주지만, 아직 0.x 버전입니다.',
-          '비용: 폴더 1개와 파일 2,000개까지는 무료이며, 개발사에 따르면 Pro, Team, 249달러 Lifetime 플랜은 제한을 풉니다.',
-          '공백: 비공개 소스, PromptQuorum의 직접 테스트 없음, 공증되지 않은 Mac 빌드, 모바일 앱 없음.',
+          '유지보수: 버전 0.8.11이 2026년 12월 22일에 출시되어 최근에도 개발이 이어졌음을 보여 주지만, 아직 0.x 버전입니다.',
+          '비용: 폴더 1개와 파일 2,000개까지는 무료이며, 2026년 12월 23일에 읽은 개발사 페이지에 따르면 Pro, Team, 249달러 Lifetime 플랜은 제한을 풉니다.',
+          '공백: 비공개 소스, PromptQuorum의 직접 테스트 없음, 공증되지 않았고 개발사가 베타로 표기한 Mac 빌드, 모바일 앱 없음.',
         ],
       },
       getItPixafind: {
@@ -2985,7 +3290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '플랫폼': 'Mac',
-            '받는 곳': '[Mac용 다운로드](https://pixafind.com/download/mac/) — Apple Silicon(M1 이상), 공증 없음, 사이트 안내 참조',
+            '받는 곳': '[Apple Silicon용](https://pixafind.com/download/mac/) 또는 [Intel용](https://pixafind.com/download/mac_x64/), macOS 13.4 이상, 공증 없음',
           },
           {
             '플랫폼': 'Linux',
@@ -3011,7 +3316,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PixaFind 한눈에 보기',
         columns: ['항목', 'PixaFind'],
         rows: [
-          { '항목': '플랫폼', 'PixaFind': 'Windows 10 이상, Apple Silicon Mac, Linux 데스크톱' },
+          { '항목': '플랫폼', 'PixaFind': 'Windows 10 이상, Mac(Apple Silicon 또는 Intel), Linux 데스크톱' },
+          { '항목': '최신 릴리스', 'PixaFind': '0.8.11, 2026년 12월 22일' },
           { '항목': '가격', 'PixaFind': '무료 플랜, Pro는 월 8달러부터, Lifetime 249달러' },
           { '항목': '라이선스', 'PixaFind': '독점, 비공개 소스' },
           { '항목': '실행 위치', 'PixaFind': '개발사에 따르면 컴퓨터에서 실행, 모델 다운로드에는 인터넷 필요' },
@@ -3020,15 +3326,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '무료 한도', 'PixaFind': '폴더 1개와 파일 2,000개, 계정 불필요' },
           { '항목': '개발사', 'PixaFind': 'PixaLabs' },
         ],
-        note: '개발사 사이트에 언급이 없는 항목은 지원하지 않는다는 뜻이 아니라 알 수 없다는 뜻입니다. 가격은 개발사가 공시한 미국 달러 정가이므로, 구매 전에 개발사의 가격 페이지를 확인하십시오.',
+        note: '개발사 사이트에 언급이 없는 항목은 지원하지 않는다는 뜻이 아니라 알 수 없다는 뜻입니다. 가격은 2026년 12월 23일에 읽은, 개발사가 공시한 미국 달러 정가이며 결제 시 현지 세금이 더해집니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다. 구매 전에 개발사의 가격 페이지를 확인하십시오.',
       },
       whatIsPixafind: {
         id: 'what-is-pixafind',
         title: 'PixaFind란',
         content: [
           '**PixaFind는 파일 이름만이 아니라 파일 안의 내용을 읽는 검색 앱입니다.** 색인할 폴더를 고르면 앱이 낮은 우선순위로 백그라운드에서 색인을 만들고, 검색창은 설명에 맞는 문서, 사진, 코드를 보여 줍니다. 이미지를 클릭하면 비슷한 이미지도 찾을 수 있습니다.',
-          '파일과 대화하거나 파일을 재정리하지는 않습니다. 찾아 주는 도구입니다. 폴더를 분류하고 이름을 바꾸거나 문서와 대화하려면 아래 대안을 참고하십시오.',
-          '이 리뷰는 웹사이트, 개인정보 처리방침, GitHub 릴리스 페이지에 근거합니다. PromptQuorum은 PixaFind를 설치하거나 테스트하지 않았으므로, 검색 품질과 속도, 색인이 끝나면 100밀리초 안에 결과가 나온다는 주장은 개발사의 설명입니다.',
+          '파일을 재정리하거나 이름을 바꾸지는 않습니다. 찾아 주는 도구이며, 파일에 대해 질문하는 Ask 기능이 있고 개발사에 따르면 기본값은 로컬 모델이고 클라우드 모델은 사용자가 켠 경우에만 씁니다. 폴더를 분류하고 이름을 바꾸거나 문서를 위한 본격적인 대화 앱이 필요하면 아래 대안을 참고하십시오.',
+          '이 리뷰는 웹사이트, 개인정보 처리방침(2026년 12월 23일 자), 개발사의 변경 내역, GitHub 릴리스 페이지에 근거하며 모두 2026년 12월 23일에 읽었습니다. PromptQuorum은 PixaFind를 설치하거나 테스트하지 않았으므로, 검색 품질과 속도, 색인이 끝나면 100밀리초 안에 결과가 나온다는 주장은 개발사의 설명입니다.',
         ],
       },
       howToGetStarted: {
@@ -3040,7 +3346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '앱 설치',
-            whyItMatters: '위의 PixaFind 받기 표에서 사용 중인 시스템용 설치 파일을 내려받습니다. Mac은 빌드가 공증되지 않았으므로 사이트가 안내하는 일회성 단계를 따릅니다. 공증되지 않은 앱은 Apple의 자동 악성 코드 검사를 통과하지 않았으므로, 출처를 신뢰할 때만 설치하십시오.',
+            whyItMatters: '위의 PixaFind 받기 표에서 사용 중인 시스템용 설치 파일을 내려받습니다. Mac(macOS 13.4 이상)은 빌드가 공증되지 않았으므로 사이트가 안내하는 일회성 단계를 따릅니다. 공증되지 않은 앱은 Apple의 자동 악성 코드 검사를 통과하지 않았으므로, 출처를 신뢰할 때만 설치하십시오. Windows에서는 개발사 홈페이지에 따르면 파란 경고 상자가 나타날 수 있으며, 추가 정보를 누른 뒤 실행을 선택합니다. 변경 내역(버전 0.7.62)에는 Smart App Control, 백신, Visual C++ 문제에 대한 해결 단계가 추가되어 있습니다.',
           },
           {
             title: '모델 내려받기',
@@ -3060,7 +3366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: '기능',
         content: [
-          '**기능은 의미로 파일을 찾는 데 집중되어 있습니다.** 아래 내용은 모두 개발사의 웹사이트와 개인정보 처리방침에서 가져왔습니다.',
+          '**기능은 의미로 파일을 찾는 데 집중되어 있습니다.** 아래 내용은 모두 개발사의 웹사이트, 개인정보 처리방침, 변경 내역에서 가져왔으며 2026년 12월 23일에 읽었습니다.',
         ],
         items: [
           '**의미 기반 텍스트 검색.** PDF, Word, PowerPoint, Excel, EPUB, 소스 코드, 이메일 등 76개 이상 형식의 내용을 읽고, 키워드뿐 아니라 의미로도 찾습니다.',
@@ -3068,23 +3374,28 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**백그라운드 색인.** 색인은 낮은 우선순위로 실행되며 Windows에서는 GPU가 선택 사항입니다. 개발사에 따르면 색인이 만들어지면 검색은 100밀리초 안에 결과를 돌려줍니다.',
           '**폴더 제어.** 색인할 폴더를 직접 고르며, 색인은 컴퓨터의 앱 데이터 폴더에 저장됩니다.',
           '**여러 대의 PC.** Pro는 최대 3대, Lifetime은 최대 2대의 PC를 지원하고, Team은 하나의 청구서로 좌석을 추가합니다.',
+          '**인물과 중복 파일.** 변경 내역에 따르면 앱은 사진 속 얼굴로 사진을 묶고, @이름으로 검색하고, 중복 파일을 찾고, 사진을 여행별로 묶을 수 있습니다.',
+          '**이미지 속 글자와 음성.** 개발사에 따르면 Pro는 스크린샷과 스캔한 PDF 안의 글자 검색, 동영상의 음성 검색을 더하며, 필요할 때 추가 프로그램(Windows의 Tesseract, ffmpeg)을 GitHub에서 내려받습니다.',
+          '**Ask와 AI 에이전트 접근.** Ask 기능은 파일에 대한 질문에 답합니다. 클라우드 모델에 질문하기와 Claude, ChatGPT 같은 AI 에이전트가 PixaFind로 검색하게 하는 기능은 방침에 따르면 선택 사항이며, AI 에이전트 접근은 Pro 기능이고 기본적으로 꺼져 있습니다.',
         ],
       },
       modelsHardware: {
         id: 'models-hardware',
         title: '모델과 하드웨어',
         content: [
-          '**PixaFind는 자체 AI 모델을 포함하며, 첫 실행 때 Hugging Face에서 내려받습니다.** 웹사이트는 모델 이름을 밝히지 않으므로, 어떤 모델을 쓰는지와 검색 성능은 여기에 문서화되어 있지 않습니다.',
-          '명시된 요구 사양은 RAM 4 GB와 디스크 약 2 GB이며, 모델은 CPU에서, Windows에서는 선택적으로 GPU에서 실행됩니다. PromptQuorum은 속도나 정확도 수치를 재현하지 않았습니다.',
+          '**PixaFind는 자체 AI 모델을 포함하며, 첫 실행 때 Hugging Face에서 내려받고 커뮤니티 미러 [hf-mirror.com](https://hf-mirror.com/)을 대체 경로로 씁니다.** 웹사이트는 모델 이름을 밝히지 않습니다. 앱이 Windows 전용이던 2026년 8월에 마지막으로 수정된 개발사의 GitHub README는 이미지 검색에 SigLIP2, 비슷한 이미지에 DINOv3를 언급하므로, 현재 버전이 쓰는 모델은 확인되지 않았습니다.',
+          '명시된 요구 사양은 RAM 4 GB와 디스크 약 2 GB이며, 모델은 CPU에서, Windows에서는 선택적으로 GPU에서 실행됩니다. 개발사의 비교 페이지에는 2026년 10월 25일에 버전 0.7.3으로 직접 한 테스트(4 vCPU, RAM 16 GB, GPU 없는 Windows Server)가 나와 있으며, 유휴 상태 메모리 약 725 MB, 모델을 불러오면 2.6 GB, 기본 검색 1회에 약 0.8초라고 합니다. PromptQuorum은 이 수치를 재현하지 않았습니다.',
+          '개발사의 예시는 영어이고 검색에 쓸 수 있는 언어는 페이지에 명시되어 있지 않으므로, 한국어 검색은 확인되지 않은 것으로 보십시오. 변경 내역에는 선택형 다국어 문서 검색(버전 0.7.19)이 나옵니다. 비교하자면 [Synology의 한국어 Deep Search 페이지](https://www.synology.com/ko-kr/products/deep-search)(2026년 12월 23일에 읽음)에는 한국어를 포함한 12개 언어가 나와 있습니다. 먼저 무료 플랜에서 자신의 언어를 써 보십시오.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '개인정보 보호, 라이선스, 비용',
         content: [
-          '**개인정보 처리방침에 따르면 PixaFind는 사용자의 컴퓨터에서 파일을 검색하며 파일, 사진, 그 안의 내용을 업로드하지 않습니다.** 색인은 앱 데이터 폴더에 남습니다. 웹사이트는 API 키가 필요 없다고 덧붙입니다.',
-          '방침에는 앱이 만들 수 있는 연결도 나열되어 있습니다. Hugging Face에서 한 번 받는 모델 다운로드, GitHub의 업데이트 확인(GitHub는 IP 주소를 봅니다), 라이선스 키, 기기 ID의 일방향 해시, 운영체제를 보내는 라이선스 활성화 또는 로그인입니다. 사용 횟수(PostHog), 가려진 세션 녹화(PostHog), 충돌 보고서(Sentry)는 기본적으로 켜져 있고, 설정의 데이터 및 개인정보에서 끌 수 있으며, 방침에 따르면 검색어나 파일 내용은 포함하지 않습니다. 방침의 최종 업데이트는 2026년 11월 19일입니다.',
-          '데스크톱 앱은 비공개 소스이므로 이 중 어느 것도 코드로 확인할 수 없고, PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다. 무료 플랜은 계정 없이 폴더 1개와 파일 2,000개를 지원합니다. 개발사에 따르면 Pro는 월 12달러 또는 연 결제 시 월 8달러이고, Team은 좌석당 월 15달러 또는 연 결제 시 월 12달러(최소 3좌석)이며, Lifetime은 최대 2대의 PC에서 1인이 쓰는 조건으로 한 번에 249달러입니다.',
+          '**개인정보 처리방침(2026년 12월 23일 자, 같은 날 읽음)에 따르면 PixaFind는 사용자의 컴퓨터에서 파일을 검색하며 파일, 사진, 그 안의 내용을 스스로 업로드하지 않습니다.** 색인은 앱 데이터 폴더에 남습니다. 웹사이트는 API 키가 필요 없다고 덧붙입니다.',
+          '방침에는 앱이 만들 수 있는 연결도 나열되어 있습니다. Hugging Face의 모델 다운로드(대체 경로는 hf-mirror.com), GitHub에서 필요할 때 받는 추가 프로그램, GitHub의 업데이트 확인(GitHub는 IP 주소를 봅니다), 라이선스 키, 기기 ID의 일방향 해시, 운영체제를 보내는 라이선스 활성화 또는 로그인입니다. 사용 횟수와 가려진 세션 녹화(PostHog, 미국 서버), 충돌 보고서(Sentry)는 기본적으로 켜져 있고, 설정의 데이터 및 개인정보에서 끌 수 있으며, 방침에 따르면 검색어나 파일 내용은 포함하지 않습니다. 방침은 충돌 보고서에 파일 이름이 들어갈 수 있고 로그 필터는 규칙으로 동작해 모든 단어를 걸러낸다고 약속할 수 없다고도 밝힙니다. 버전 0.6.13 이전에는 이 스위치가 없습니다.',
+          '선택 기능 두 가지가 상황을 바꿉니다. 클라우드 모델에 질문하는 Ask는 사용자가 고른 제공업체(OpenRouter, Gemini, OpenAI, Anthropic 또는 사용자 지정 서버)에 본인 키로 질문과 일치하는 파일 이름이나 발췌문을 보냅니다. AI 에이전트 접근은 Pro 기능이고 기본적으로 꺼져 있으며, Claude, ChatGPT, Cursor, Copilot 같은 도구가 PixaFind로 검색할 수 있게 합니다. GitHub README와 저장소 설명은 텔레메트리 없음이라고 하지만 방침과 개발사의 AI용 페이지는 위의 분석 데이터를 설명하며, 이 리뷰는 방침을 따릅니다.',
+          '데스크톱 앱은 비공개 소스이므로 이 중 어느 것도 코드로 확인할 수 없고, PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다. 2026년 12월 23일에 읽은 개발사의 가격 페이지에 따르면 무료 플랜은 계정 없이 폴더 1개와 파일 2,000개를 지원하고, Pro는 월 12달러 또는 연 결제 시 월 8달러(연 96달러)로 최대 3대의 PC에서 쓰며, Team은 좌석당 월 12달러 또는 연 결제 시 좌석당 연 96달러(최소 3좌석)이고, Lifetime은 최대 2대의 PC에서 1인이 쓰는 조건으로 한 번에 249달러입니다. 가격은 미국 달러이며 결제 시 현지 세금이 더해지고, 기간 한정 할인이 표시되어 있었으므로 구매 전에 가격 페이지를 확인하십시오.',
         ],
       },
       tradeOffs: {
@@ -3110,8 +3421,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '장점': '세 가지 데스크톱 시스템',
-            '실제 사용에서의 의미': 'Windows, Apple Silicon Mac, Linux용 빌드가 있습니다.',
-            '한계 / 주의점': 'Mac 빌드는 공증되지 않았고, Intel Mac과 모바일 앱은 없습니다.',
+            '실제 사용에서의 의미': 'Windows, Mac(Apple Silicon과 Intel), Linux용 빌드가 있습니다.',
+            '한계 / 주의점': 'Mac 빌드는 공증되지 않았고 베타로 표기되어 있으며, 모바일 앱은 없습니다.',
           },
           {
             '장점': '끌 수 있는 분석 데이터',
@@ -3119,8 +3430,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '한계 / 주의점': '기본적으로 켜져 있으며, 모델 다운로드와 업데이트 확인은 끌 수 있다고 설명되어 있지 않습니다.',
           },
           {
+            '장점': '선택형 클라우드 기능',
+            '실제 사용에서의 의미': 'Ask는 고른 클라우드 모델을 쓸 수 있고 에이전트 접근은 Pro 옵션입니다.',
+            '한계 / 주의점': '켜면 질문이나 발췌문이 외부로 전송됩니다.',
+          },
+          {
             '장점': '최근 릴리스',
-            '실제 사용에서의 의미': '버전 0.7.40이 2026년 11월 21일에 출시되었습니다.',
+            '실제 사용에서의 의미': '버전 0.8.11이 2026년 12월 22일에 출시되었습니다.',
             '한계 / 주의점': '비공개 소스이며 아직 0.x 버전이라 실적이 짧습니다.',
           },
         ],
@@ -3130,7 +3446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'PixaFind와 대안 비교',
         content: [
-          '디렉터리에서 가장 가까운 도구들입니다. 파일을 정리하면서 검색도 하는 도구, 로컬 파일을 검색하고 대화하는 도구, 로컬 AI 검색을 갖춘 사진 라이브러리입니다.',
+          '디렉터리에서 가장 가까운 도구들(파일을 정리하면서 검색도 하는 도구, 로컬 파일을 검색하고 대화하는 도구, 로컬 AI 검색을 갖춘 사진 라이브러리)과 디렉터리 밖의 두 가지입니다. 파일 이름만 필요하다면 [voidtools](https://www.voidtools.com/)의 Everything이 자사 사이트에 따르면 파일과 폴더를 이름으로 즉시 찾습니다. PromptQuorum은 라이선스와 가격은 읽지 않았습니다.',
         ],
         columns: ['앱', '플랫폼', '가격과 라이선스', '역할', '주요 차이'],
         rows: [
@@ -3162,8 +3478,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '역할': '로컬 AI 검색을 갖춘 이미지 라이브러리',
             '주요 차이': '사진 전용, 태그와 얼굴 검색',
           },
+          {
+            '앱': '[Synology Deep Search](https://www.synology.com/ko-kr/products/deep-search)',
+            '플랫폼': 'Windows 11, macOS 15(Apple Silicon)',
+            '가격과 라이선스': '30일 체험 후 49.99달러 일시불, 독점',
+            '역할': '파일과 사진의 로컬 AI 검색',
+            '주요 차이': 'RAM 16 GB 필요, 한국어 포함 12개 언어',
+          },
+          {
+            '앱': '[Copilot+ PC의 Windows 검색](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)',
+            '플랫폼': 'Copilot+ PC의 Windows 11',
+            '가격과 라이선스': 'Windows에 포함, 독점',
+            '역할': '탐색기 등에서 설명으로 찾기',
+            '주요 차이': '40 TOPS 초과 NPU 필요, 추가 앱 불필요',
+          },
         ],
-        note: '서드파티 앱의 플랫폼, 가격, 기능은 자주 바뀝니다. 결정하기 전에 각 프로젝트의 공식 페이지에서 최신 정보를 확인하십시오.',
+        note: '서드파티 앱의 플랫폼, 가격, 기능은 자주 바뀝니다. 결정하기 전에 각 프로젝트의 공식 페이지에서 최신 정보를 확인하십시오. Synology와 Microsoft의 내용은 각 페이지에서 2026년 12월 23일에 읽었습니다.',
       },
       whoShouldUse: {
         id: 'who-should-use',
@@ -3171,7 +3501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**파일 이름으로는 파일을 찾지 못하는 사용자.** 문서나 사진을 설명하기만 하면 됩니다.',
           '**개인정보를 중시하는 데스크톱 사용자.** 개발사에 따르면 모델과 색인이 컴퓨터에 남고, 써 볼 수 있는 무료 플랜이 있습니다.',
-          '**우선 Windows 사용자.** GPU 옵션과 저장소 설명이 Windows에 초점을 맞추고 있습니다.',
+          '**우선 Windows 사용자.** GPU 옵션, 저장소 설명, 개발사의 AI용 페이지가 Windows에 초점을 맞추고 있으며 Mac 빌드는 베타로 표기되어 있습니다.',
           '**여러 종류의 폴더를 가진 사용자.** 문서, 사진, 코드를 한곳에서 검색합니다.',
         ],
       },
@@ -3180,9 +3510,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'PixaFind를 쓰지 말아야 할 사용자',
         items: [
           '**오픈 소스 코드가 필요한 사용자.** 데스크톱 앱은 비공개 소스입니다.',
-          '**대화나 파일 정리 기능을 원하는 사용자.** PixaFind는 파일을 찾을 뿐 대화하거나 재정리하지 않습니다.',
-          '**Intel Mac과 스마트폰 사용자.** Apple Silicon Mac과 데스크톱만 지원합니다.',
+          '**파일 정리 도구나 본격적인 대화 앱을 원하는 사용자.** PixaFind는 파일을 찾고 Ask 기능이 있지만 이름을 바꾸거나 재정리하지는 않습니다.',
+          '**스마트폰 사용자와 완성된 Mac 앱을 원하는 사용자.** 모바일 앱이 없고, 개발사가 Mac 빌드를 베타로 표기합니다.',
           '**네트워크 사용이 전혀 없어야 하는 사용자.** 분석 데이터와 충돌 보고서가 기본적으로 켜져 있어 직접 꺼야 합니다.',
+          '**한국어 검색이 확인되어야 하는 사용자.** 개발사 페이지에는 검색에 쓸 수 있는 언어가 명시되어 있지 않습니다.',
         ],
       },
       faq: {
@@ -3191,23 +3522,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'PixaFind는 오프라인에서 작동합니까?',
-            a: '웹사이트는 AI 모델을 내려받은 뒤에는 그렇다고 밝힙니다. 첫 실행에는 다운로드를 위해 인터넷이 필요하고, 업데이트 확인과 라이선스 로그인에도 네트워크가 쓰입니다. PromptQuorum은 오프라인에서 테스트하지 않았습니다.',
+            a: '웹사이트는 AI 모델을 내려받은 뒤에는 그렇다고 밝힙니다. 첫 실행에는 다운로드를 위해 인터넷이 필요하고, 업데이트 확인과 라이선스 로그인에도 네트워크가 쓰이며, 선택형 클라우드 Ask는 구조상 인터넷이 필요합니다. PromptQuorum은 오프라인에서 테스트하지 않았습니다.',
           },
           {
             q: 'PixaFind는 무료입니까?',
-            a: '계정 없이 폴더 1개와 파일 2,000개까지 쓰는 무료 플랜이 있습니다. 개발사의 가격 페이지에 따르면 Pro는 월 12달러 또는 연 결제 시 월 8달러이고, 249달러 Lifetime 라이선스는 일시불입니다.',
+            a: '계정 없이 폴더 1개와 파일 2,000개까지 쓰는 무료 플랜이 있습니다. 2026년 12월 23일에 읽은 개발사의 가격 페이지에 따르면 Pro는 월 12달러 또는 연 결제 시 월 8달러이고, 249달러 Lifetime 라이선스는 일시불입니다.',
           },
           {
             q: 'PixaFind는 내 파일을 클라우드로 보냅니까?',
-            a: '개인정보 처리방침에 따르면 파일, 사진, 그 안의 내용을 업로드하지 않습니다. 기본적으로 켜진 사용 횟수, 가려진 세션 녹화, 충돌 보고서가 있으며 설정에서 끌 수 있다고 나열되어 있습니다. 앱이 비공개 소스여서 PromptQuorum은 이를 확인할 수 없었습니다.',
+            a: '개인정보 처리방침(2026년 12월 23일 자)에 따르면 파일, 사진, 그 안의 내용을 스스로 업로드하지 않습니다. 기본적으로 켜진 사용 횟수, 가려진 세션 녹화, 충돌 보고서가 있으며 설정에서 끌 수 있다고 나열되어 있고, 켜면 질문, 파일 이름, 발췌문을 외부로 보낼 수 있는 선택 기능 두 가지(클라우드 모델에 질문하기, AI 에이전트 접근)도 나옵니다. 앱이 비공개 소스여서 PromptQuorum은 이를 확인할 수 없었습니다.',
           },
           {
             q: 'Mac과 Linux에서도 실행됩니까?',
-            a: '네. Windows 설치 파일 외에 Apple Silicon Mac 빌드(개발사의 다운로드 안내에 따르면 아직 Apple 공증 없음)와 Linux AppImage 및 .deb 빌드가 있습니다.',
+            a: '네, 개발사에 따르면 Windows 설치 파일 외에 macOS 13.4 이상용 Mac 빌드(Apple Silicon용과 Intel용, 아직 Apple 공증 없음, 개발사의 보도 자료 페이지에는 베타로 표기)와 Linux AppImage 및 .deb 빌드가 있습니다.',
           },
           {
             q: 'PixaFind는 누가 만듭니까?',
             a: '웹사이트는 PixaLabs가 만들었다고 밝힙니다. PromptQuorum이 읽은 페이지에는 회사 주소나 국가가 나와 있지 않습니다.',
+          },
+          {
+            q: '어떤 언어로 검색할 수 있습니까?',
+            a: '개발사 페이지에는 검색에 쓸 수 있는 언어가 명시되어 있지 않고 예시는 영어입니다. 변경 내역(버전 0.7.19)에는 선택형 다국어 문서 검색이 나옵니다. PromptQuorum은 한국어 검색을 테스트하지 않았으므로 먼저 무료 플랜에서 자신의 언어를 써 보십시오.',
+          },
+          {
+            q: 'Windows에는 이미 의미 기반 파일 검색이 있습니까?',
+            a: '[Microsoft 페이지](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)(영어, 2026년 12월 23일에 읽음)에 따르면 Copilot+ PC의 Windows 검색은 파일 탐색기, 작업 표시줄, 설정에서 찾는 것을 설명으로 입력할 수 있으며 40 TOPS를 넘는 NPU가 있는 PC가 필요합니다. 다른 Windows PC는 PixaFind 같은 별도 도구가 필요합니다. PromptQuorum은 둘을 비교하지 않았습니다.',
           },
         ],
       },
@@ -3215,8 +3554,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content: [
-          'PixaFind는 Windows, Mac, Linux 컴퓨터에서 문서, 사진, 코드를 설명만으로 찾고 싶고, 개발사에 따르면 모델이 기기에서 실행되며 써 볼 무료 플랜이 있다는 점이 마음에 든다면 잘 맞습니다. 2026년 11월 21일에 릴리스가 나왔습니다.',
-          '주의할 점은 비공개 소스, 직접 꺼야 하는 기본 활성 분석 데이터, 공증되지 않은 Mac 빌드, 아직 어린 0.x 버전, 그리고 PromptQuorum이 확인하지 못한 주장입니다. 아카이브 전체를 색인하기 전에 폴더 하나로 무료 플랜을 먼저 써 보십시오.',
+          'PixaFind는 Windows, Mac, Linux 컴퓨터에서 문서, 사진, 코드를 설명만으로 찾고 싶고, 개발사에 따르면 모델이 기기에서 실행되며 써 볼 무료 플랜이 있다는 점이 마음에 든다면 잘 맞습니다. 2026년 12월 22일에 버전 0.8.11이 나왔습니다.',
+          '주의할 점은 비공개 소스, 직접 꺼야 하는 기본 활성 분석 데이터, 켜면 데이터를 외부로 보내는 선택형 클라우드 기능, 공증되지 않았고 베타로 표기된 Mac 빌드, 아직 어린 0.x 버전, 그리고 PromptQuorum이 확인하지 못한 주장입니다. 아카이브 전체를 색인하기 전에 폴더 하나로 무료 플랜을 먼저 써 보십시오.',
         ],
       },
       sources: {
@@ -3224,9 +3563,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '출처',
         items: [
           '[PixaFind 웹사이트](https://pixafind.com/) — 기능, 플랫폼, 가격, FAQ.',
-          '[개인정보 처리방침](https://pixafind.com/privacy/) — 데이터 처리, 최종 업데이트 2026년 11월 19일.',
-          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — 설치 파일과 버전 0.7.40의 릴리스 날짜.',
+          '[개인정보 처리방침](https://pixafind.com/privacy/) — 데이터 처리, 2026년 12월 23일 자, 같은 날 읽음.',
+          '[GitHub Releases](https://github.com/Ishannaik/pixafind-releases/releases) — 설치 파일과 버전 0.8.11의 릴리스 날짜(2026년 12월 22일), 2026년 12월 23일에 읽음.',
           '[문의 페이지](https://pixafind.com/contact/) — 개발사 연락처.',
+          '[변경 내역](https://pixafind.com/changelog/), [보도 자료 페이지](https://pixafind.com/press/), [AI용 사실 페이지](https://pixafind.com/ai/) — 릴리스 노트, Mac 상태, 텔레메트리 주장에 대한 개발사 안내. 2026년 12월 23일에 읽음.',
+          '[Best Windows file search software](https://pixafind.com/best-windows-file-search-software/) — 개발사 자체의 비교와 메모리 수치. 2026년 12월 23일에 읽음, 독립 테스트가 아님.',
+          '[Synology Deep Search](https://www.synology.com/ko-kr/products/deep-search)와 [Microsoft: 파일 빠르게 찾기](https://www.microsoft.com/en-us/windows/learning-center/find-files-fast-with-improved-search)(영어) — 대안. 2026년 12월 23일에 읽음.',
         ],
       },
       relatedReading: {
