@@ -267,7 +267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Newelle support voice?',
-            a: 'According to the README, yes: hands-free chat with many speech-to-text and text-to-speech models, wake-word support and a real-time call mode. The website names Whisper dictation and Kokoro speech synthesis. The voice pill is still experimental, and PromptQuorum has not checked voice accuracy.',
+            a: 'According to the README, yes: hands-free chat with many speech-to-text and text-to-speech models, wake-word support and a real-time call mode. The website names Whisper dictation and Kokoro speech synthesis. According to the 1.6.0 release notes, the voice pill is still experimental, and PromptQuorum has not checked voice accuracy.',
           },
           {
             q: 'Can I chat with my own documents?',
@@ -592,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Unterstützt Newelle Spracheingabe und -ausgabe?',
-            a: 'Laut README ja: freihändiger Chat mit vielen Speech-to-Text- und Text-to-Speech-Modellen, Wake-Word-Unterstützung und ein Echtzeit-Anrufmodus. Die Website nennt Whisper-Diktat und Kokoro-Sprachsynthese. Die Sprach-Pille ist noch experimentell, und PromptQuorum hat die Genauigkeit der Spracherkennung nicht geprüft.',
+            a: 'Laut README ja: freihändiger Chat mit vielen Speech-to-Text- und Text-to-Speech-Modellen, Wake-Word-Unterstützung und ein Echtzeit-Anrufmodus. Die Website nennt Whisper-Diktat und Kokoro-Sprachsynthese. Laut den Hinweisen zu 1.6.0 ist die Sprach-Pille noch experimentell, und PromptQuorum hat die Genauigkeit der Spracherkennung nicht geprüft.',
           },
           {
             q: 'Kann ich mit meinen eigenen Dokumenten chatten?',
@@ -917,7 +917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Newelle prend-il en charge la voix ?',
-            a: 'Selon le README, oui : discussion mains libres avec de nombreux modèles de reconnaissance et de synthèse vocales, prise en charge d\'un mot d\'activation et mode d\'appel en temps réel. Le site cite la dictée Whisper et la synthèse vocale Kokoro. La pastille vocale reste expérimentale, et PromptQuorum n\'a pas vérifié la précision de la voix.',
+            a: 'Selon le README, oui : discussion mains libres avec de nombreux modèles de reconnaissance et de synthèse vocales, prise en charge d\'un mot d\'activation et mode d\'appel en temps réel. Le site cite la dictée Whisper et la synthèse vocale Kokoro. Selon les notes de la version 1.6.0, la pastille vocale reste expérimentale, et PromptQuorum n\'a pas vérifié la précision de la voix.',
           },
           {
             q: 'Puis-je discuter avec mes propres documents ?',
@@ -1242,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Admite Newelle la voz?',
-            a: 'Según el README, sí: chat con manos libres con muchos modelos de voz a texto y de texto a voz, compatibilidad con palabra de activación y un modo de llamada en tiempo real. El sitio web menciona el dictado con Whisper y la síntesis de voz Kokoro. La píldora de voz sigue siendo experimental, y PromptQuorum no comprobó la precisión de la voz.',
+            a: 'Según el README, sí: chat con manos libres con muchos modelos de voz a texto y de texto a voz, compatibilidad con palabra de activación y un modo de llamada en tiempo real. El sitio web menciona el dictado con Whisper y la síntesis de voz Kokoro. Según las notas de la versión 1.6.0, la píldora de voz sigue siendo experimental, y PromptQuorum no comprobó la precisión de la voz.',
           },
           {
             q: '¿Puedo chatear con mis propios documentos?',
@@ -1567,7 +1567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Newelle oferece suporte a voz?',
-            a: 'Segundo o README, sim: chat com as mãos livres com vários modelos de fala para texto e de texto para fala, suporte a palavra de ativação e um modo de chamada em tempo real. O site cita o ditado com Whisper e a síntese de voz Kokoro. A pílula de voz ainda é experimental, e a PromptQuorum não verificou a precisão da voz.',
+            a: 'Segundo o README, sim: chat com as mãos livres com vários modelos de fala para texto e de texto para fala, suporte a palavra de ativação e um modo de chamada em tempo real. O site cita o ditado com Whisper e a síntese de voz Kokoro. Segundo as notas da versão 1.6.0, a pílula de voz ainda é experimental, e a PromptQuorum não verificou a precisão da voz.',
           },
           {
             q: 'Posso conversar com os meus próprios documentos?',
@@ -1892,7 +1892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Newelleは音声に対応していますか？',
-            a: 'READMEによると、はい。多くの音声認識・音声合成モデルによるハンズフリーのチャット、ウェイクワード対応、リアルタイムの通話モードがあります。ウェブサイトにはWhisperによる音声入力とKokoroによる音声合成が挙げられています。音声ピルはまだ実験的で、音声の精度はPromptQuorumでは確認していません。',
+            a: 'READMEによると、はい。多くの音声認識・音声合成モデルによるハンズフリーのチャット、ウェイクワード対応、リアルタイムの通話モードがあります。ウェブサイトにはWhisperによる音声入力とKokoroによる音声合成が挙げられています。1.6.0のリリースノートによると、音声ピルはまだ実験的で、音声の精度はPromptQuorumでは確認していません。',
           },
           {
             q: '自分の文書とチャットできますか？',
@@ -2217,7 +2217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Newelle 支持语音吗？',
-            a: '根据 README，支持：可以用多种语音转文字和文字转语音模型进行免提聊天，支持唤醒词，还有实时通话模式。官网提到 Whisper 听写和 Kokoro 语音合成。语音胶囊仍属实验性功能，PromptQuorum 没有核实语音的准确度。',
+            a: '根据 README，支持：可以用多种语音转文字和文字转语音模型进行免提聊天，支持唤醒词，还有实时通话模式。官网提到 Whisper 听写和 Kokoro 语音合成。根据 1.6.0 版发布说明，语音胶囊仍属实验性功能，PromptQuorum 没有核实语音的准确度。',
           },
           {
             q: '我可以和自己的文档对话吗？',
@@ -2542,7 +2542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Newelle은 음성을 지원합니까?',
-            a: 'README에 따르면 지원합니다. 여러 음성 인식·음성 합성 모델을 이용한 핸즈프리 채팅, 호출어 지원, 실시간 통화 모드가 있습니다. 웹사이트에는 Whisper 받아쓰기와 Kokoro 음성 합성이 언급되어 있습니다. 음성 알약은 아직 실험적이며, 음성 정확도는 PromptQuorum이 확인하지 않았습니다.',
+            a: 'README에 따르면 지원합니다. 여러 음성 인식·음성 합성 모델을 이용한 핸즈프리 채팅, 호출어 지원, 실시간 통화 모드가 있습니다. 웹사이트에는 Whisper 받아쓰기와 Kokoro 음성 합성이 언급되어 있습니다. 1.6.0 릴리스 노트에 따르면 음성 알약은 아직 실험적이며, 음성 정확도는 PromptQuorum이 확인하지 않았습니다.',
           },
           {
             q: '내 문서와 채팅할 수 있습니까?',
@@ -2867,7 +2867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يدعم Newelle الصوت؟',
-            a: 'بحسب README، نعم: محادثة بلا استخدام اليدين مع نماذج متعددة لتحويل الكلام إلى نص والنص إلى كلام، ودعم كلمة التنبيه، ووضع مكالمة في الوقت الفعلي. ويذكر الموقع الإملاء عبر Whisper وتركيب الكلام عبر Kokoro. ما زالت كبسولة الصوت تجريبية، ولم تتحقق PromptQuorum من دقة الصوت.',
+            a: 'بحسب README، نعم: محادثة بلا استخدام اليدين مع نماذج متعددة لتحويل الكلام إلى نص والنص إلى كلام، ودعم كلمة التنبيه، ووضع مكالمة في الوقت الفعلي. ويذكر الموقع الإملاء عبر Whisper وتركيب الكلام عبر Kokoro. وبحسب ملاحظات الإصدار 1.6.0 ما زالت كبسولة الصوت تجريبية، ولم تتحقق PromptQuorum من دقة الصوت.',
           },
           {
             q: 'هل يمكنني الدردشة مع مستنداتي؟',
@@ -2901,7 +2901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يستحق Newelle نظرة إذا كنت تستخدم Linux وتريد مساعدًا مجانيًا ومفتوح المصدر يعمل مع عدة مزودين ونماذج محلية ويضيف الصوت والدردشة مع المستندات والأدوات.**',
           'على الورق يغطي الكثير، والتطوير نشط: الإصدار 1.6.2 في 27 نوفمبر 2026 وcommit في 18 ديسمبر 2026. وتُظهر صفحة Flathub بناءً معزولًا دون وصول إلى المجلد الرئيسي، بينما يذكر manifest في GitHub وصولًا إلى المضيف؛ ولم تفحص PromptQuorum ما يمنحه كل بناء.',
-          'المقايضات حقيقية: لم تجد PromptQuorum في 23 ديسمبر 2026 سياسة خصوصية ولا شركة ولا بيانات قانونية، والواجهة التجريبية الافتراضية محدودة، ونسخة macOS تجريبية، ولم تختبر PromptQuorum شيئًا. ومقالا Linux Magazine وOMG! Ubuntu اللذان قُرئا من 2025 ويتناولان الإصدار 1.0. ابدأ بنموذج محلي صغير، وراجع أذونات Flatpak، مثلًا عبر Flatseal، لمعرفة ما يمنحه البناء المثبّت لديك فعليًا، وتأكد من أن الصوت والمستندات والأدوات تعمل لاستخدامك قبل الاعتماد عليها.',
+          'المقايضات حقيقية: لم تجد PromptQuorum في 23 ديسمبر 2026 سياسة خصوصية ولا شركة ولا بيانات قانونية، والواجهة التجريبية الافتراضية محدودة، ونسخة macOS تجريبية، ولم تختبر PromptQuorum شيئًا. أما مقالا Linux Magazine وOMG! Ubuntu اللذان قرأتهما PromptQuorum فيعودان إلى عام 2025 ويتناولان الإصدار 1.0. ابدأ بنموذج محلي صغير، وراجع أذونات Flatpak، مثلًا عبر Flatseal، لمعرفة ما يمنحه البناء المثبّت لديك فعليًا، وتأكد من أن الصوت والمستندات والأدوات تعمل لاستخدامك قبل الاعتماد عليها.',
         ],
       },
       sources: {
