@@ -1569,3 +1569,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,https://www.promptquorum.com/power-local-llm/openhuman-review,2085,3193,1262,154,60.5,7.4,2,6d5f9793b,17558da52
 2026-12-23,batch6,https://www.promptquorum.com/power-local-llm/reactive-resume-review,1949,2800,988,137,50.7,7.0,5,dacd4955a,75803134b
 2026-12-23,batch6,/power-local-llm/pooled-review,2528,4000,1957,485,77.4,19.2,1,dacd4955a,6a29af999
+2026-12-23,batch6,https://www.promptquorum.com/power-local-llm/fablecut-review,2672,3618,1586,640,59.4,24.0,1,ce4d0affa,59117a66d
