@@ -54,7 +54,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vast.ai: host-set offers, on-demand, interruptible and reserved types, data transfer billed per byte at a host-specific price.',
           'Rates change on both sites. Check the provider pages before renting; this page dates every figure.',
         ],
-        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -100,7 +99,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Topic': 'Storage while stopped', 'Runpod': 'Volume disk $0.20/GB-month', 'Vast.ai': 'Billed while instance exists' },
           { 'Topic': 'Minimum to start', 'Runpod': '1 hour of credits', 'Vast.ai': '$5 minimum deposit' },
           { 'Topic': 'GPU range', 'Runpod': 'Listed GPUs, 30+ regions', 'Vast.ai': '68+ GPU types, 40+ data centers' },
-          { 'Topic': 'Reliability info', 'Runpod': 'Secure Cloud: T3/T4 data centers', 'Vast.ai': 'Reliability Score per offer' },
+          { 'Topic': 'Reliability info', 'Runpod': 'Secure Cloud: [T3/T4 data centers](https://docs.runpod.io/pods/overview)', 'Vast.ai': 'Reliability Score per offer' },
         ],
       },
       priceRef: {
@@ -138,7 +137,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Vast.ai: What Its Pages State',
         content: [
           'Vast.ai is a marketplace: hosts list machines, and each offer card shows the price, a maximum duration and a Reliability Score ("a measure of the machine\'s historical uptime and health"; all machines start at 60%). Per the [Vast.ai docs](https://docs.vast.ai/guides/reference/faq/rental-types), on-demand has a fixed price set by the host and cannot be interrupted; interruptible means you set a bid and higher bids can stop your instance; reserved is up to 50% off on 1, 3 or 6 month terms.',
-          'Costs beyond the GPU: storage is billed while the instance exists, even when stopped, so delete it to stop the charge. Bandwidth is billed per byte and varies by host; the offer-card price includes the hourly storage cost. The minimum deposit is $5. Vast.ai\'s security FAQ says individual hosts may have less formal security measures than its Secure Cloud tier; see the [Vast.ai review](/power-local-llm/vast-ai-review).',
+          'Costs beyond the GPU: storage is billed while the instance exists, even when stopped, so delete it to stop the charge. Bandwidth is billed per byte and varies by host; the offer-card price includes the hourly storage cost. The [minimum deposit](https://docs.vast.ai/documentation/get-started/quickstart) is $5. Vast.ai\'s security FAQ says individual hosts may have less formal security measures than its Secure Cloud tier; see the [Vast.ai review](/power-local-llm/vast-ai-review).',
         ],
         affiliateLinks: [
           { url: 'https://www.vast.ai', productName: 'Vast.ai', productCategory: 'cloud-gpu', label: 'Find GPUs on Vast.ai' },
@@ -206,7 +205,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What does interruptible mean on Vast.ai?',
-            a: 'Per docs.vast.ai, you set a bid price and your instance can be stopped by higher bids. Running processes are killed and the instance may wait a long time to resume, so the docs advise checkpointing. The docs describe interruptible as often 50%+ cheaper than on-demand.',
+            a: 'Per <a href="https://docs.vast.ai/guides/reference/faq/rental-types" class="text-primary hover:underline">docs.vast.ai</a>, you set a bid price and your instance can be stopped by higher bids. Running processes are killed and the instance may wait a long time to resume, so the docs advise checkpointing. Vast.ai\'s <a href="https://vast.ai/pricing" class="text-primary hover:underline">pricing page</a> calls interruptible "50%+ cheaper" than on-demand, and its rental-types docs say it "Saves 50-80%"; neither names a GPU.',
           },
           {
             q: 'Do these platforms charge for storage and bandwidth?',
@@ -214,7 +213,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Can I lose my GPU when I stop an instance?',
-            a: 'Both providers say so. Runpod\'s docs say a stopped pod may restart with zero GPUs if another user rented the GPU; Vast.ai\'s docs say a stopped instance\'s GPU may be reassigned and high-priority jobs can block a restart. Save checkpoints outside the instance.',
+            a: 'Both providers say so. Runpod\'s <a href="https://docs.runpod.io/pods/troubleshooting/zero-gpus" class="text-primary hover:underline">zero-GPU troubleshooting docs</a> say a stopped pod may restart with zero GPUs if another user rented the GPU; Vast.ai\'s <a href="https://docs.vast.ai/guides/instances/manage-instances" class="text-primary hover:underline">instance docs</a> say a stopped instance\'s GPU may be reassigned and high-priority jobs can block a restart. Save checkpoints outside the instance.',
           },
           {
             q: 'Should I rent an H100 for a 70B model?',
@@ -286,7 +285,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vast.ai: Host-Angebote als On-Demand, unterbrechbar oder reserviert; Datentransfer wird pro Byte zu einem hostspezifischen Preis berechnet.',
           'Die Preise ändern sich bei beiden Anbietern. Prüfen Sie vor dem Mieten die Anbieterseiten; diese Seite datiert jede Zahl.',
         ],
-        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -332,7 +330,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Thema': 'Speicher bei Stopp', 'Runpod': 'Volume-Disk 0,20 $/GB-Monat', 'Vast.ai': 'Berechnet, solange Instanz existiert' },
           { 'Thema': 'Mindestvoraussetzung', 'Runpod': '1 Stunde Guthaben', 'Vast.ai': '5 $ Mindesteinzahlung' },
           { 'Thema': 'GPU-Auswahl', 'Runpod': 'Gelistete GPUs, 30+ Regionen', 'Vast.ai': '68+ GPU-Typen, 40+ Rechenzentren' },
-          { 'Thema': 'Zuverlässigkeit', 'Runpod': 'Secure Cloud: T3/T4-Rechenzentren', 'Vast.ai': 'Reliability Score je Angebot' },
+          { 'Thema': 'Zuverlässigkeit', 'Runpod': 'Secure Cloud: [T3/T4-Rechenzentren](https://docs.runpod.io/pods/overview)', 'Vast.ai': 'Reliability Score je Angebot' },
         ],
       },
       priceRef: {
@@ -370,7 +368,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Vast.ai: Was die Seiten angeben',
         content: [
           'Vast.ai ist ein Marktplatz: Hosts listen Maschinen, und jede Angebotskarte zeigt Preis, maximale Laufzeit und einen Reliability Score („ein Maß für die bisherige Verfügbarkeit und den Zustand der Maschine“; alle Maschinen starten bei 60 %). Laut [Vast.ai-Dokumentation](https://docs.vast.ai/guides/reference/faq/rental-types) hat On-Demand einen vom Host festgelegten Preis und kann nicht unterbrochen werden; bei „unterbrechbar“ legen Sie ein Gebot fest, und höhere Gebote können Ihre Instanz stoppen; reserviert bedeutet bis zu 50 % Rabatt bei Laufzeiten von 1, 3 oder 6 Monaten.',
-          'Kosten neben der GPU: Speicher wird berechnet, solange die Instanz existiert, auch gestoppt; löschen Sie sie, um die Kosten zu beenden. Bandbreite wird pro Byte berechnet und hängt vom Host ab; der Preis auf der Angebotskarte enthält die stündlichen Speicherkosten. Die Mindesteinzahlung beträgt 5 $. Laut Sicherheits-FAQ von Vast.ai haben einzelne Hosts unter Umständen weniger formale Sicherheitsmaßnahmen als die Secure-Cloud-Stufe; siehe das [Vast.ai-Review](/de/power-local-llm/vast-ai-review).',
+          'Kosten neben der GPU: Speicher wird berechnet, solange die Instanz existiert, auch gestoppt; löschen Sie sie, um die Kosten zu beenden. Bandbreite wird pro Byte berechnet und hängt vom Host ab; der Preis auf der Angebotskarte enthält die stündlichen Speicherkosten. Die [Mindesteinzahlung](https://docs.vast.ai/documentation/get-started/quickstart) beträgt 5 $. Laut Sicherheits-FAQ von Vast.ai haben einzelne Hosts unter Umständen weniger formale Sicherheitsmaßnahmen als die Secure-Cloud-Stufe; siehe das [Vast.ai-Review](/de/power-local-llm/vast-ai-review).',
         ],
         affiliateLinks: [
           { url: 'https://www.vast.ai', productName: 'Vast.ai', productCategory: 'cloud-gpu', label: 'GPUs auf Vast.ai finden' },
@@ -438,7 +436,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Was bedeutet „unterbrechbar“ bei Vast.ai?',
-            a: 'Laut docs.vast.ai legen Sie einen Gebotspreis fest, und höhere Gebote können Ihre Instanz stoppen. Laufende Prozesse werden beendet, und die Instanz wartet unter Umständen lange auf die Fortsetzung; die Dokumentation rät deshalb zu Checkpoints. Sie beschreibt „unterbrechbar“ als oft über 50 % günstiger als On-Demand.',
+            a: 'Laut <a href="https://docs.vast.ai/guides/reference/faq/rental-types" class="text-primary hover:underline">docs.vast.ai</a> legen Sie einen Gebotspreis fest, und höhere Gebote können Ihre Instanz stoppen. Laufende Prozesse werden beendet, und die Instanz wartet unter Umständen lange auf die Fortsetzung; die Dokumentation rät deshalb zu Checkpoints. Die <a href="https://vast.ai/pricing" class="text-primary hover:underline">Preisseite</a> von Vast.ai nennt „unterbrechbar“ „50%+ cheaper“ als On-Demand, die Dokumentation zu den Mietarten spricht von „Saves 50-80%“; beide nennen keine bestimmte GPU.',
           },
           {
             q: 'Berechnen diese Plattformen Speicher und Bandbreite?',
@@ -446,7 +444,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Kann ich meine GPU verlieren, wenn ich eine Instanz stoppe?',
-            a: 'Beide Anbieter sagen ja. Laut Runpod-Dokumentation startet ein gestoppter Pod unter Umständen ohne GPU neu, wenn jemand anderes die GPU gemietet hat; laut Vast.ai-Dokumentation kann die GPU einer gestoppten Instanz neu vergeben werden, und Jobs mit hoher Priorität können den Neustart blockieren. Speichern Sie Checkpoints außerhalb der Instanz.',
+            a: 'Beide Anbieter sagen ja. Laut <a href="https://docs.runpod.io/pods/troubleshooting/zero-gpus" class="text-primary hover:underline">Runpod-Dokumentation</a> startet ein gestoppter Pod unter Umständen ohne GPU neu, wenn jemand anderes die GPU gemietet hat; laut <a href="https://docs.vast.ai/guides/instances/manage-instances" class="text-primary hover:underline">Vast.ai-Dokumentation</a> kann die GPU einer gestoppten Instanz neu vergeben werden, und Jobs mit hoher Priorität können den Neustart blockieren. Speichern Sie Checkpoints außerhalb der Instanz.',
           },
           {
             q: 'Sollte ich für ein 70B-Modell eine H100 mieten?',
@@ -518,7 +516,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vast.ai : offres des hôtes à la demande, interruptibles ou réservées ; le transfert de données est facturé à l\'octet, à un prix propre à chaque hôte.',
           'Les tarifs changent sur les deux sites. Consultez les pages des fournisseurs avant de louer ; cette page date chaque chiffre.',
         ],
-        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -564,7 +561,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Sujet': 'Stockage à l\'arrêt', 'Runpod': 'Disque volume 0,20 $/Go-mois', 'Vast.ai': 'Facturé tant que l\'instance existe' },
           { 'Sujet': 'Minimum pour démarrer', 'Runpod': '1 heure de crédit', 'Vast.ai': 'Dépôt minimum de 5 $' },
           { 'Sujet': 'Choix de GPU', 'Runpod': 'GPU listés, 30+ régions', 'Vast.ai': '68+ types de GPU, 40+ centres de données' },
-          { 'Sujet': 'Fiabilité', 'Runpod': 'Secure Cloud : centres T3/T4', 'Vast.ai': 'Reliability Score par offre' },
+          { 'Sujet': 'Fiabilité', 'Runpod': 'Secure Cloud : [centres T3/T4](https://docs.runpod.io/pods/overview)', 'Vast.ai': 'Reliability Score par offre' },
         ],
       },
       priceRef: {
@@ -602,7 +599,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Vast.ai : ce qu\'indiquent ses pages',
         content: [
           'Vast.ai est une place de marché : des hôtes listent des machines, et chaque carte d\'offre affiche le prix, une durée maximale et un Reliability Score (« une mesure de la disponibilité et de la santé historiques de la machine » ; toutes les machines démarrent à 60 %). Selon la [documentation Vast.ai](https://docs.vast.ai/guides/reference/faq/rental-types), l\'offre à la demande a un prix fixe fixé par l\'hôte et ne peut pas être interrompue ; en interruptible, vous fixez une enchère et des enchères plus élevées peuvent arrêter votre instance ; le réservé offre jusqu\'à 50 % de remise sur 1, 3 ou 6 mois.',
-          'Coûts hors GPU : le stockage est facturé tant que l\'instance existe, même arrêtée ; supprimez-la pour arrêter la facturation. La bande passante est facturée à l\'octet et varie selon l\'hôte ; le prix de la carte d\'offre inclut le coût horaire du stockage. Le dépôt minimum est de 5 $. La FAQ sécurité de Vast.ai indique que certains hôtes individuels peuvent avoir des mesures de sécurité moins formelles que son niveau Secure Cloud ; voir l\'[avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).',
+          'Coûts hors GPU : le stockage est facturé tant que l\'instance existe, même arrêtée ; supprimez-la pour arrêter la facturation. La bande passante est facturée à l\'octet et varie selon l\'hôte ; le prix de la carte d\'offre inclut le coût horaire du stockage. Le [dépôt minimum](https://docs.vast.ai/documentation/get-started/quickstart) est de 5 $. La FAQ sécurité de Vast.ai indique que certains hôtes individuels peuvent avoir des mesures de sécurité moins formelles que son niveau Secure Cloud ; voir l\'[avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).',
         ],
         affiliateLinks: [
           { url: 'https://www.vast.ai', productName: 'Vast.ai', productCategory: 'cloud-gpu', label: 'Trouver des GPU sur Vast.ai' },
@@ -630,7 +627,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'job-duration',
         title: 'Job court ou 24 h/24 ?',
         items: [
-          'Test court : Vast.ai indique aucun minimum d\'heures ni arrondi, Runpod facture à la seconde ; le ticket d\'entrée est 1 heure de crédit chez Runpod ou un dépôt de 5 $ chez Vast.ai.',
+          'Test court : Vast.ai indique qu\'il n\'y a ni minimum d\'heures ni arrondi, Runpod facture à la seconde ; le ticket d\'entrée est 1 heure de crédit chez Runpod ou un dépôt de 5 $ chez Vast.ai.',
           'Job qui ne doit pas s\'arrêter : l\'offre à la demande de Vast.ai ne peut pas être interrompue selon sa documentation, mais les offres affichent une durée maximale ; la documentation de Runpod recommande volumes réseau et points de reprise, car des pannes peuvent survenir.',
           'Traitement par lots interruptible : seulement si le job écrit des points de reprise ; selon Vast.ai, les instances interruptibles sont arrêtées et peuvent attendre longtemps avant de reprendre.',
           'Serveur permanent : un mois compte environ 730 heures, donc 0,89 $/h font environ 650 $ par mois en 24 h/24 (calcul) ; comparez avec le prix d\'un serveur mensuel avant de louer à l\'heure.',
@@ -670,15 +667,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Que signifie interruptible sur Vast.ai ?',
-            a: 'Selon docs.vast.ai, vous fixez une enchère et votre instance peut être arrêtée par des enchères plus élevées. Les processus en cours sont tués et l\'instance peut attendre longtemps avant de reprendre ; la documentation conseille donc les points de reprise. Elle décrit l\'interruptible comme souvent plus de 50 % moins cher que le à la demande.',
+            a: 'Selon <a href="https://docs.vast.ai/guides/reference/faq/rental-types" class="text-primary hover:underline">docs.vast.ai</a>, vous fixez une enchère et votre instance peut être arrêtée par des enchères plus élevées. Les processus en cours sont tués et l\'instance peut attendre longtemps avant de reprendre ; la documentation conseille donc les points de reprise. La <a href="https://vast.ai/pricing" class="text-primary hover:underline">page de tarifs</a> de Vast.ai présente l\'interruptible comme « 50%+ cheaper » que le à la demande, et sa documentation sur les types de location indique « Saves 50-80% » ; aucune ne cite un GPU précis.',
           },
           {
             q: 'Ces plateformes facturent-elles le stockage et la bande passante ?',
-            a: 'Le stockage, oui, chez les deux. Pour la bande passante, la documentation de Runpod indique aucun frais d\'entrée ou de sortie de données, alors que Vast.ai la facture à l\'octet à un prix propre à l\'hôte, affiché sur la carte d\'offre. Vast.ai facture le stockage tant que l\'instance existe, même arrêtée ; Runpod facture le disque volume à 0,20 $/Go-mois à l\'arrêt.',
+            a: 'Le stockage, oui, chez les deux. Pour la bande passante, la documentation de Runpod indique l\'absence de frais d\'entrée ou de sortie de données, alors que Vast.ai la facture à l\'octet à un prix propre à l\'hôte, affiché sur la carte d\'offre. Vast.ai facture le stockage tant que l\'instance existe, même arrêtée ; Runpod facture le disque volume à 0,20 $/Go-mois à l\'arrêt.',
           },
           {
             q: 'Puis-je perdre mon GPU quand j\'arrête une instance ?',
-            a: 'Les deux fournisseurs le disent. Selon la documentation de Runpod, un pod arrêté peut redémarrer sans GPU si un autre utilisateur a loué le GPU ; selon celle de Vast.ai, le GPU d\'une instance arrêtée peut être réattribué et des jobs prioritaires peuvent bloquer le redémarrage. Enregistrez vos points de reprise en dehors de l\'instance.',
+            a: 'Les deux fournisseurs le disent. Selon <a href="https://docs.runpod.io/pods/troubleshooting/zero-gpus" class="text-primary hover:underline">la documentation de Runpod</a>, un pod arrêté peut redémarrer sans GPU si un autre utilisateur a loué le GPU ; selon <a href="https://docs.vast.ai/guides/instances/manage-instances" class="text-primary hover:underline">celle de Vast.ai</a>, le GPU d\'une instance arrêtée peut être réattribué et des jobs prioritaires peuvent bloquer le redémarrage. Enregistrez vos points de reprise en dehors de l\'instance.',
           },
           {
             q: 'Dois-je louer une H100 pour un modèle 70B ?',
@@ -750,7 +747,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vast.ai：ホスト提示のオンデマンド、中断可能、リザーブド。データ転送はホストごとの単価でバイト単位に課金されます。',
           '料金は両サイトで変動します。借りる前に各提供元のページを確認してください。このページでは各数値に日付を付けています。',
         ],
-        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -796,7 +792,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '項目': '停止中のストレージ', 'Runpod': 'ボリュームディスク$0.20/GB・月', 'Vast.ai': 'インスタンスがある間は課金' },
           { '項目': '開始の最低条件', 'Runpod': '1時間分のクレジット', 'Vast.ai': '最低入金額$5' },
           { '項目': 'GPUの選択肢', 'Runpod': '掲載GPU、30以上のリージョン', 'Vast.ai': '68種類以上のGPU、40以上のデータセンター' },
-          { '項目': '信頼性の情報', 'Runpod': 'Secure Cloud：T3/T4データセンター', 'Vast.ai': 'オファーごとのReliability Score' },
+          { '項目': '信頼性の情報', 'Runpod': 'Secure Cloud：[T3/T4データセンター](https://docs.runpod.io/pods/overview)', 'Vast.ai': 'オファーごとのReliability Score' },
         ],
       },
       priceRef: {
@@ -805,7 +801,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Runpodの時間あたり料金は[料金ページ](https://www.runpod.io/pricing)によるものです（ページの日付は2026年12月15日、2026年12月23日に読み取った）。Vast.aiの料金ページにはGPUごとの固定料金がなく、料金はホストのリアルタイムのオファーのため読み取れませんでした。[CLIのページ](https://vast.ai/developers/cli)には「$0.14/時間（スポット）、$0.50/時間（オンデマンド）から」とありますが、特定のGPUの価格ではなく下限の表示です。',
           '第三者のスナップショット：[aliteq](https://aliteq.com/vast-ai-review)は毎時のフィードから、Vast.aiの一般的なオンデマンド料金を公開しています（2026年12月18日、2026年12月23日に読み取った）。aliteqはVast.aiの紹介ページを運営しており、PromptQuorumは数値を検証していません。出典と日付が異なるため、2つの列は同条件の比較ではありません。',
-          'aliteqは、中断可能なRTX 4090の中央値を$0.39/時間、オンデマンドを$0.45/時間としており、中断可能による節約が常に大きいわけではありません。国内の参考例として、さくらインターネットの「高火力 DOK」は秒単位課金で、料金は0.016円/秒（57.6円/時間）から（税込、[さくらインターネット](https://www.sakura.ad.jp/koukaryoku/)、2026年12月23日に読み取った）。搭載GPUにより料金は異なります。',
+          'aliteqは、中断可能なRTX 4090の中央値を$0.39/時間、オンデマンドを$0.45/時間としており、中断可能による節約が常に大きいわけではありません。',
+          '国内の参考例として、さくらインターネットの「高火力 DOK」は秒単位課金で、料金は0.016円/秒（57.6円/時間）から（税込、[さくらインターネット](https://ai.sakura.ad.jp/gpu/)、2026年12月23日に読み取った）。同ページは、この料金がどのGPU構成に当たるかを示していません。',
         ],
         columns: ['GPU', 'Runpodの公開料金', 'Vast.ai一般的（aliteq）'],
         rows: [
@@ -834,7 +831,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Vast.ai：公式ページの記載',
         content: [
           'Vast.aiはマーケットプレイスで、ホストがマシンを出品し、各オファーカードには料金、最大期間、Reliability Score（「マシンの過去の稼働率と状態の指標」、すべてのマシンは60%から開始）が表示されます。[Vast.aiドキュメント](https://docs.vast.ai/guides/reference/faq/rental-types)によると、オンデマンドはホストが決めた固定料金で中断されません。中断可能は入札額を設定し、より高い入札でインスタンスが停止されることがあります。リザーブドは1・3・6か月の契約で最大50%割引です。',
-          'GPU以外の費用：ストレージはインスタンスが存在する間、停止中も課金されるため、課金を止めるには削除します。帯域はバイト単位で課金され、ホストにより異なります。オファーカードの料金には1時間あたりのストレージ費が含まれます。最低入金額は$5です。Vast.aiのセキュリティFAQには、個々のホストはSecure Cloudの階層より形式的でないセキュリティ対策の場合があるとあります。詳しくは[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)をご覧ください。',
+          'GPU以外の費用：ストレージはインスタンスが存在する間、停止中も課金されるため、課金を止めるには削除します。帯域はバイト単位で課金され、ホストにより異なります。オファーカードの料金には1時間あたりのストレージ費が含まれます。[最低入金額](https://docs.vast.ai/documentation/get-started/quickstart)は$5です。Vast.aiのセキュリティFAQには、個々のホストはSecure Cloudの階層より形式的でないセキュリティ対策の場合があるとあります。詳しくは[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)をご覧ください。',
         ],
         affiliateLinks: [
           { url: 'https://www.vast.ai', productName: 'Vast.ai', productCategory: 'cloud-gpu', label: 'Vast.aiでGPUを探す' },
@@ -902,7 +899,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Vast.aiの中断可能とは何ですか？',
-            a: 'docs.vast.aiによると、入札額を設定し、より高い入札でインスタンスが停止されることがあります。実行中のプロセスは終了し、再開まで長く待つことがあるため、ドキュメントはチェックポイントを勧めています。中断可能はオンデマンドより50%以上安いことが多いと説明されています。',
+            a: '<a href="https://docs.vast.ai/guides/reference/faq/rental-types" class="text-primary hover:underline">docs.vast.ai</a>によると、入札額を設定し、より高い入札でインスタンスが停止されることがあります。実行中のプロセスは終了し、再開まで長く待つことがあるため、ドキュメントはチェックポイントを勧めています。Vast.aiの<a href="https://vast.ai/pricing" class="text-primary hover:underline">料金ページ</a>は中断可能を「50%+ cheaper」（オンデマンドより50%以上安い）と記し、レンタル種別のドキュメントは「Saves 50-80%」としていますが、どちらも特定のGPUには触れていません。',
           },
           {
             q: '両サービスでストレージと帯域は課金されますか？',
@@ -910,7 +907,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'インスタンスを停止するとGPUを失うことがありますか？',
-            a: '両社ともあると述べています。Runpodのドキュメントでは、停止したPodは他のユーザーがGPUを借りていると、GPUなしで再起動する場合があります。Vast.aiのドキュメントでは、停止したインスタンスのGPUは再割り当てされることがあり、優先度の高いジョブが再開を妨げることがあります。チェックポイントはインスタンスの外に保存してください。',
+            a: '両社ともあると述べています。<a href="https://docs.runpod.io/pods/troubleshooting/zero-gpus" class="text-primary hover:underline">Runpodのドキュメント</a>では、停止したPodは他のユーザーがGPUを借りていると、GPUなしで再起動する場合があります。<a href="https://docs.vast.ai/guides/instances/manage-instances" class="text-primary hover:underline">Vast.aiのドキュメント</a>では、停止したインスタンスのGPUは再割り当てされることがあり、優先度の高いジョブが再開を妨げることがあります。チェックポイントはインスタンスの外に保存してください。',
           },
           {
             q: '70BモデルのためにH100を借りるべきですか？',
@@ -982,7 +979,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vast.ai：主机报价分按需、可中断和预留；数据传输按字节计费，价格因主机而异。',
           '两个网站的费率都会变化。租用前请查看供应商页面；本页为每个数字标注了日期。',
         ],
-        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1028,7 +1024,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '项目': '停止时的存储', 'Runpod': '卷盘$0.20/GB·月', 'Vast.ai': '实例存在期间持续计费' },
           { '项目': '起步门槛', 'Runpod': '1小时额度', 'Vast.ai': '最低充值$5' },
           { '项目': 'GPU范围', 'Runpod': '已列GPU，30+个区域', 'Vast.ai': '68+种GPU，40+个数据中心' },
-          { '项目': '可靠性信息', 'Runpod': 'Secure Cloud：T3/T4数据中心', 'Vast.ai': '每个报价有Reliability Score' },
+          { '项目': '可靠性信息', 'Runpod': 'Secure Cloud：[T3/T4数据中心](https://docs.runpod.io/pods/overview)', 'Vast.ai': '每个报价有Reliability Score' },
         ],
       },
       priceRef: {
@@ -1066,7 +1062,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Vast.ai：其页面的说明',
         content: [
           'Vast.ai是一个市场：主机挂出机器，每张报价卡显示价格、最长时长和Reliability Score（“机器历史在线率和健康状况的衡量”；所有机器起始为60%）。据[Vast.ai文档](https://docs.vast.ai/guides/reference/faq/rental-types)，按需为主机设定的固定价格且不会被中断；可中断是由你设定出价，更高的出价可能停止你的实例；预留在1、3或6个月期限下最高可享5折。',
-          'GPU之外的成本：实例存在期间存储持续计费，即使已停止，因此要停止计费需删除实例。带宽按字节计费，因主机而异；报价卡上的价格包含每小时存储费。最低充值为$5。Vast.ai的安全FAQ称，个别主机的安全措施可能不如Secure Cloud档位正式；请参阅[Vast.ai评测](/zh/power-local-llm/vast-ai-review)。',
+          'GPU之外的成本：实例存在期间存储持续计费，即使已停止，因此要停止计费需删除实例。带宽按字节计费，因主机而异；报价卡上的价格包含每小时存储费。[最低充值](https://docs.vast.ai/documentation/get-started/quickstart)为$5。Vast.ai的安全FAQ称，个别主机的安全措施可能不如Secure Cloud档位正式；请参阅[Vast.ai评测](/zh/power-local-llm/vast-ai-review)。',
         ],
         affiliateLinks: [
           { url: 'https://www.vast.ai', productName: 'Vast.ai', productCategory: 'cloud-gpu', label: '在Vast.ai上查找GPU' },
@@ -1134,7 +1130,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Vast.ai上的“可中断”是什么意思？',
-            a: '据docs.vast.ai，你设定出价，更高的出价可能停止你的实例。运行中的进程会被终止，实例可能需要等待很久才能恢复，因此文档建议使用检查点。文档称可中断通常比按需便宜50%以上。',
+            a: '据<a href="https://docs.vast.ai/guides/reference/faq/rental-types" class="text-primary hover:underline">docs.vast.ai</a>，你设定出价，更高的出价可能停止你的实例。运行中的进程会被终止，实例可能需要等待很久才能恢复，因此文档建议使用检查点。Vast.ai<a href="https://vast.ai/pricing" class="text-primary hover:underline">价格页</a>称可中断“50%+ cheaper”（比按需便宜50%以上），其租用类型文档称“Saves 50-80%”；两者都未指明具体GPU。',
           },
           {
             q: '这些平台会对存储和带宽收费吗？',
@@ -1142,7 +1138,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '停止实例后我会失去GPU吗？',
-            a: '两家都这样说明。据Runpod文档，停止的Pod在GPU被其他用户租走后，重启时可能没有GPU；据Vast.ai文档，停止实例的GPU可能被重新分配，高优先级任务可能阻止重启。请把检查点保存在实例之外。',
+            a: '两家都这样说明。据<a href="https://docs.runpod.io/pods/troubleshooting/zero-gpus" class="text-primary hover:underline">Runpod文档</a>，停止的Pod在GPU被其他用户租走后，重启时可能没有GPU；据<a href="https://docs.vast.ai/guides/instances/manage-instances" class="text-primary hover:underline">Vast.ai文档</a>，停止实例的GPU可能被重新分配，高优先级任务可能阻止重启。请把检查点保存在实例之外。',
           },
           {
             q: '跑70B模型应该租H100吗？',
@@ -1214,7 +1210,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vast.ai: ofertas de hosts sob demanda, interruptíveis e reservadas; a transferência de dados é cobrada por byte, a um preço próprio de cada host.',
           'As tarifas mudam nos dois sites. Consulte as páginas dos provedores antes de alugar; esta página data cada número.',
         ],
-        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1260,7 +1255,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Tema': 'Armazenamento parado', 'Runpod': 'Disco de volume US$ 0,20/GB-mês', 'Vast.ai': 'Cobrado enquanto a instância existir' },
           { 'Tema': 'Mínimo para começar', 'Runpod': '1 hora de crédito', 'Vast.ai': 'Depósito mínimo de US$ 5' },
           { 'Tema': 'Oferta de GPU', 'Runpod': 'GPUs listadas, 30+ regiões', 'Vast.ai': '68+ tipos de GPU, 40+ data centers' },
-          { 'Tema': 'Confiabilidade', 'Runpod': 'Secure Cloud: data centers T3/T4', 'Vast.ai': 'Reliability Score por oferta' },
+          { 'Tema': 'Confiabilidade', 'Runpod': 'Secure Cloud: [data centers T3/T4](https://docs.runpod.io/pods/overview)', 'Vast.ai': 'Reliability Score por oferta' },
         ],
       },
       priceRef: {
@@ -1298,7 +1293,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Vast.ai: o que suas páginas informam',
         content: [
           'A Vast.ai é um marketplace: hosts anunciam máquinas, e cada cartão de oferta mostra o preço, uma duração máxima e um Reliability Score («uma medida do tempo de atividade e da saúde históricos da máquina»; todas as máquinas começam em 60%). Segundo a [documentação da Vast.ai](https://docs.vast.ai/guides/reference/faq/rental-types), a oferta sob demanda tem preço fixo definido pelo host e não pode ser interrompida; no interruptível você define um lance e lances maiores podem parar sua instância; a reservada dá até 50% de desconto em prazos de 1, 3 ou 6 meses.',
-          'Custos além da GPU: o armazenamento é cobrado enquanto a instância existir, mesmo parada; exclua-a para parar a cobrança. A banda é cobrada por byte e varia conforme o host; o preço do cartão de oferta inclui o custo horário do armazenamento. O depósito mínimo é de US$ 5. A FAQ de segurança da Vast.ai diz que hosts individuais podem ter medidas de segurança menos formais do que o nível Secure Cloud; veja o [review da Vast.ai](/pt/power-local-llm/vast-ai-review).',
+          'Custos além da GPU: o armazenamento é cobrado enquanto a instância existir, mesmo parada; exclua-a para parar a cobrança. A banda é cobrada por byte e varia conforme o host; o preço do cartão de oferta inclui o custo horário do armazenamento. O [depósito mínimo](https://docs.vast.ai/documentation/get-started/quickstart) é de US$ 5. A FAQ de segurança da Vast.ai diz que hosts individuais podem ter medidas de segurança menos formais do que o nível Secure Cloud; veja o [review da Vast.ai](/pt/power-local-llm/vast-ai-review).',
         ],
         affiliateLinks: [
           { url: 'https://www.vast.ai', productName: 'Vast.ai', productCategory: 'cloud-gpu', label: 'Encontrar GPUs na Vast.ai' },
@@ -1318,7 +1313,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Para modelos 70B',
         content: [
           'Um arquivo GGUF do Llama 3.3 70B Q4_K_M tem 42,5 GB ([bartowski no Hugging Face](https://huggingface.co/bartowski/Llama-3.3-70B-Instruct-GGUF), lido em 23 de dezembro de 2026). Isso é antes do cache de contexto e acima de qualquer placa de 24 GB, então o próximo tamanho a considerar é uma placa de 48 GB ou 80 GB, ou várias GPUs.',
-          'Tarifas da Runpod para esses tamanhos, lidas em 23 de dezembro de 2026: RTX A6000 48GB US$ 0,69/h, A100 PCIe 80GB US$ 2,09/h, H100 SXM US$ 4,39/h. Em uma sessão de 8 horas são US$ 5,52, US$ 16,72 e US$ 35,12 (conta a partir das tarifas). Se uma placa mais rápida reduz o custo por token depende da sua velocidade medida, como mostra a seção acima.',
+          'Tarifas da Runpod para esses tamanhos, lidas em 23 de dezembro de 2026: RTX A6000 48GB US$ 0,69/h, A100 PCIe 80GB US$ 2,09/h, H100 SXM US$ 4,39/h. Em uma sessão de 8 horas são US$ 5,52, US$ 16,72 e US$ 35,12 (conta a partir das tarifas). Saber se uma placa mais rápida reduz o custo por token depende da sua velocidade medida, como mostra a seção acima.',
           'Para comprar ou alugar, veja [Formas mais baratas de rodar um modelo 70B localmente](/pt/prompt-bites/cheapest-way-to-run-70b-model-locally).',
         ],
       },
@@ -1366,7 +1361,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'O que significa interruptível na Vast.ai?',
-            a: 'Segundo docs.vast.ai, você define um lance e sua instância pode ser parada por lances maiores. Os processos em execução são encerrados e a instância pode esperar muito para retomar, por isso a documentação recomenda checkpoints. Ela descreve o interruptível como muitas vezes mais de 50% mais barato que o sob demanda.',
+            a: 'Segundo <a href="https://docs.vast.ai/guides/reference/faq/rental-types" class="text-primary hover:underline">docs.vast.ai</a>, você define um lance e sua instância pode ser parada por lances maiores. Os processos em execução são encerrados e a instância pode esperar muito para retomar, por isso a documentação recomenda checkpoints. A <a href="https://vast.ai/pricing" class="text-primary hover:underline">página de preços</a> da Vast.ai descreve o interruptível como «50%+ cheaper» que o sob demanda, e a documentação dos tipos de aluguel diz «Saves 50-80%»; nenhuma cita uma GPU específica.',
           },
           {
             q: 'Essas plataformas cobram armazenamento e banda?',
@@ -1374,11 +1369,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Posso perder minha GPU ao parar uma instância?',
-            a: 'Os dois provedores dizem que sim. Segundo a documentação da Runpod, um pod parado pode reiniciar sem GPU se outro usuário alugou a GPU; segundo a da Vast.ai, a GPU de uma instância parada pode ser reatribuída e jobs de alta prioridade podem bloquear a retomada. Salve os checkpoints fora da instância.',
+            a: 'Os dois provedores dizem que sim. Segundo <a href="https://docs.runpod.io/pods/troubleshooting/zero-gpus" class="text-primary hover:underline">a documentação da Runpod</a>, um pod parado pode reiniciar sem GPU se outro usuário alugou a GPU; segundo <a href="https://docs.vast.ai/guides/instances/manage-instances" class="text-primary hover:underline">a da Vast.ai</a>, a GPU de uma instância parada pode ser reatribuída e jobs de alta prioridade podem bloquear a retomada. Salve os checkpoints fora da instância.',
           },
           {
             q: 'Devo alugar uma H100 para um modelo 70B?',
-            a: 'Não automaticamente. O arquivo Q4_K_M tem cerca de 42,5 GB e cabe em placas de 48 GB e 80 GB. Se uma H100 (SXM US$ 4,39/h na Runpod) reduz o custo por token depende dos seus tokens por segundo medidos; calcule como mostrado acima.',
+            a: 'Não automaticamente. O arquivo Q4_K_M tem cerca de 42,5 GB e cabe em placas de 48 GB e 80 GB. Saber se uma H100 (SXM US$ 4,39/h na Runpod) reduz o custo por token depende dos seus tokens por segundo medidos; calcule como mostrado acima.',
           },
         ],
       },
@@ -1446,7 +1441,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vast.ai: ofertas de hosts bajo demanda, interrumpibles y reservadas; la transferencia de datos se factura por byte a un precio propio de cada host.',
           'Las tarifas cambian en ambos sitios. Consulta las páginas de los proveedores antes de alquilar; esta página fecha cada cifra.',
         ],
-        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1492,7 +1486,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Tema': 'Almacenamiento detenido', 'Runpod': 'Disco de volumen 0,20 $/GB-mes', 'Vast.ai': 'Se factura mientras exista la instancia' },
           { 'Tema': 'Mínimo para empezar', 'Runpod': '1 hora de crédito', 'Vast.ai': 'Depósito mínimo de 5 $' },
           { 'Tema': 'Oferta de GPU', 'Runpod': 'GPU listadas, 30+ regiones', 'Vast.ai': '68+ tipos de GPU, 40+ centros de datos' },
-          { 'Tema': 'Fiabilidad', 'Runpod': 'Secure Cloud: centros T3/T4', 'Vast.ai': 'Reliability Score por oferta' },
+          { 'Tema': 'Fiabilidad', 'Runpod': 'Secure Cloud: [centros T3/T4](https://docs.runpod.io/pods/overview)', 'Vast.ai': 'Reliability Score por oferta' },
         ],
       },
       priceRef: {
@@ -1530,7 +1524,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Vast.ai: lo que indican sus páginas',
         content: [
           'Vast.ai es un mercado: los hosts listan máquinas, y cada tarjeta de oferta muestra el precio, una duración máxima y un Reliability Score («una medida del tiempo de actividad y la salud históricos de la máquina»; todas las máquinas empiezan en el 60 %). Según la [documentación de Vast.ai](https://docs.vast.ai/guides/reference/faq/rental-types), la oferta bajo demanda tiene un precio fijo establecido por el host y no se puede interrumpir; en interrumpible fijas una puja y pujas más altas pueden detener tu instancia; la reservada ofrece hasta un 50 % de descuento a 1, 3 o 6 meses.',
-          'Costes más allá de la GPU: el almacenamiento se factura mientras la instancia exista, incluso detenida; elimínala para dejar de pagarlo. El ancho de banda se factura por byte y varía según el host; el precio de la tarjeta de oferta incluye el coste horario del almacenamiento. El depósito mínimo es de 5 $. La FAQ de seguridad de Vast.ai indica que algunos hosts individuales pueden tener medidas de seguridad menos formales que su nivel Secure Cloud; consulta la [reseña de Vast.ai](/es/power-local-llm/vast-ai-review).',
+          'Costes más allá de la GPU: el almacenamiento se factura mientras la instancia exista, incluso detenida; elimínala para dejar de pagarlo. El ancho de banda se factura por byte y varía según el host; el precio de la tarjeta de oferta incluye el coste horario del almacenamiento. El [depósito mínimo](https://docs.vast.ai/documentation/get-started/quickstart) es de 5 $. La FAQ de seguridad de Vast.ai indica que algunos hosts individuales pueden tener medidas de seguridad menos formales que su nivel Secure Cloud; consulta la [reseña de Vast.ai](/es/power-local-llm/vast-ai-review).',
         ],
         affiliateLinks: [
           { url: 'https://www.vast.ai', productName: 'Vast.ai', productCategory: 'cloud-gpu', label: 'Encontrar GPU en Vast.ai' },
@@ -1598,7 +1592,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué significa interrumpible en Vast.ai?',
-            a: 'Según docs.vast.ai, fijas una puja y tu instancia puede ser detenida por pujas más altas. Los procesos en ejecución se terminan y la instancia puede esperar mucho para reanudarse, por lo que la documentación aconseja usar puntos de control. Describe lo interrumpible como a menudo más de un 50 % más barato que bajo demanda.',
+            a: 'Según <a href="https://docs.vast.ai/guides/reference/faq/rental-types" class="text-primary hover:underline">docs.vast.ai</a>, fijas una puja y tu instancia puede ser detenida por pujas más altas. Los procesos en ejecución se terminan y la instancia puede esperar mucho para reanudarse, por lo que la documentación aconseja usar puntos de control. La <a href="https://vast.ai/pricing" class="text-primary hover:underline">página de precios</a> de Vast.ai describe lo interrumpible como «50%+ cheaper» que bajo demanda, y su documentación de tipos de alquiler dice «Saves 50-80%»; ninguna menciona una GPU concreta.',
           },
           {
             q: '¿Estas plataformas cobran almacenamiento y ancho de banda?',
@@ -1606,7 +1600,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Puedo perder mi GPU al detener una instancia?',
-            a: 'Ambos proveedores lo indican. Según la documentación de Runpod, un pod detenido puede reiniciarse sin GPU si otro usuario alquiló la GPU; según la de Vast.ai, la GPU de una instancia detenida puede reasignarse y los trabajos de alta prioridad pueden bloquear el reinicio. Guarda los puntos de control fuera de la instancia.',
+            a: 'Ambos proveedores lo indican. Según <a href="https://docs.runpod.io/pods/troubleshooting/zero-gpus" class="text-primary hover:underline">la documentación de Runpod</a>, un pod detenido puede reiniciarse sin GPU si otro usuario alquiló la GPU; según <a href="https://docs.vast.ai/guides/instances/manage-instances" class="text-primary hover:underline">la de Vast.ai</a>, la GPU de una instancia detenida puede reasignarse y los trabajos de alta prioridad pueden bloquear el reinicio. Guarda los puntos de control fuera de la instancia.',
           },
           {
             q: '¿Debo alquilar una H100 para un modelo 70B?',
@@ -1678,7 +1672,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vast.ai: عروض مضيفين عند الطلب وقابلة للمقاطعة ومحجوزة؛ ويُفوتَر نقل البيانات بالبايت بسعر يخص كل مضيف.',
           'تتغير الأسعار في الموقعين. راجع صفحات المزوّدين قبل الاستئجار؛ وتؤرّخ هذه الصفحة كل رقم.',
         ],
-        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1724,7 +1717,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'البند': 'التخزين أثناء الإيقاف', 'Runpod': 'قرص حجم $0.20/GB-شهر', 'Vast.ai': 'يُفوتَر ما دامت النسخة موجودة' },
           { 'البند': 'الحد الأدنى للبدء', 'Runpod': 'رصيد ساعة واحدة', 'Vast.ai': 'إيداع أدنى $5' },
           { 'البند': 'نطاق GPU', 'Runpod': 'GPU مدرجة، 30+ منطقة', 'Vast.ai': '68+ نوع GPU، 40+ مركز بيانات' },
-          { 'البند': 'معلومات الموثوقية', 'Runpod': 'Secure Cloud: مراكز T3/T4', 'Vast.ai': 'Reliability Score لكل عرض' },
+          { 'البند': 'معلومات الموثوقية', 'Runpod': 'Secure Cloud: [مراكز T3/T4](https://docs.runpod.io/pods/overview)', 'Vast.ai': 'Reliability Score لكل عرض' },
         ],
       },
       priceRef: {
@@ -1762,7 +1755,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Vast.ai: ما تذكره صفحاتها',
         content: [
           'Vast.ai سوق: يعرض المضيفون أجهزتهم، وتُظهر بطاقة كل عرض السعر وأقصى مدة وReliability Score («مقياس لوقت التشغيل التاريخي للجهاز وحالته»؛ تبدأ كل الأجهزة عند 60%). وفق [وثائق Vast.ai](https://docs.vast.ai/guides/reference/faq/rental-types)، العرض عند الطلب بسعر ثابت يحدده المضيف ولا يمكن مقاطعته؛ وفي القابل للمقاطعة تحدد مزايدتك وقد توقف المزايدات الأعلى نسختك؛ والمحجوز يمنح خصمًا حتى 50% لمدد 1 أو 3 أو 6 أشهر.',
-          'تكاليف خارج الـGPU: يُفوتَر التخزين ما دامت النسخة موجودة حتى لو كانت متوقفة، فاحذفها لإيقاف الرسوم. ويُفوتَر عرض النطاق بالبايت ويختلف حسب المضيف؛ ويشمل سعر بطاقة العرض تكلفة التخزين بالساعة. الحد الأدنى للإيداع $5. وتذكر الأسئلة الشائعة الأمنية في Vast.ai أن بعض المضيفين الأفراد قد تكون إجراءاتهم الأمنية أقل رسمية من مستوى Secure Cloud؛ راجع [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review).',
+          'تكاليف خارج الـGPU: يُفوتَر التخزين ما دامت النسخة موجودة حتى لو كانت متوقفة، فاحذفها لإيقاف الرسوم. ويُفوتَر عرض النطاق بالبايت ويختلف حسب المضيف؛ ويشمل سعر بطاقة العرض تكلفة التخزين بالساعة. [الحد الأدنى للإيداع](https://docs.vast.ai/documentation/get-started/quickstart) $5. وتذكر الأسئلة الشائعة الأمنية في Vast.ai أن بعض المضيفين الأفراد قد تكون إجراءاتهم الأمنية أقل رسمية من مستوى Secure Cloud؛ راجع [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review).',
         ],
         affiliateLinks: [
           { url: 'https://www.vast.ai', productName: 'Vast.ai', productCategory: 'cloud-gpu', label: 'ابحث عن GPU في Vast.ai' },
@@ -1781,7 +1774,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: '70b-models',
         title: 'لنماذج 70B',
         content: [
-          'يبلغ ملف GGUF لنموذج Llama 3.3 70B بصيغة Q4_K_M ‏42.5 GB ([bartowski على Hugging Face](https://huggingface.co/bartowski/Llama-3.3-70B-Instruct-GGUF)، قُرئ في 23 ديسمبر 2026). هذا قبل ذاكرة السياق التخزينية وأكبر من أي بطاقة 24 GB، لذا فالحجم التالي الذي يستحق النظر بطاقة 48 GB أو 80 GB، أو عدة وحدات GPU.',
+          'يبلغ ملف GGUF لنموذج Llama 3.3 70B بصيغة Q4_K_M ‏42.5 GB ([bartowski على Hugging Face](https://huggingface.co/bartowski/Llama-3.3-70B-Instruct-GGUF)، قُرئ في 23 ديسمبر 2026). هذا قبل ذاكرة التخزين المؤقت للسياق وأكبر من أي بطاقة 24 GB، لذا فالحجم التالي الذي يستحق النظر بطاقة 48 GB أو 80 GB، أو عدة وحدات GPU.',
           'أسعار Runpod لهذه الأحجام، قُرئت في 23 ديسمبر 2026: RTX A6000 48GB بسعر $0.69/ساعة، وA100 PCIe 80GB بسعر $2.09/ساعة، وH100 SXM بسعر $4.39/ساعة. لجلسة مدتها 8 ساعات يكون الناتج $5.52 و$16.72 و$35.12 (حساب من الأسعار المنشورة). وتعتمد قدرة بطاقة أسرع على خفض التكلفة لكل رمز على سرعتك المقيسة، كما يوضح القسم أعلاه.',
           'للمفاضلة بين الشراء والاستئجار، راجع [أرخص طرق تشغيل نموذج 70B محليًا](/ar/prompt-bites/cheapest-way-to-run-70b-model-locally).',
         ],
@@ -1830,7 +1823,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ماذا يعني «قابل للمقاطعة» في Vast.ai؟',
-            a: 'وفق docs.vast.ai، تحدد سعر مزايدة وقد تُوقَف نسختك بمزايدات أعلى. تُنهى العمليات الجارية وقد تنتظر النسخة طويلًا قبل الاستئناف، لذا تنصح الوثائق بنقاط الحفظ. وتصف الوثائق القابل للمقاطعة بأنه غالبًا أرخص بأكثر من 50% من العرض عند الطلب.',
+            a: 'وفق <a href="https://docs.vast.ai/guides/reference/faq/rental-types" class="text-primary hover:underline">docs.vast.ai</a>، تحدد سعر مزايدة وقد تُوقَف نسختك بمزايدات أعلى. تُنهى العمليات الجارية وقد تنتظر النسخة طويلًا قبل الاستئناف، لذا تنصح الوثائق بنقاط الحفظ. تصف <a href="https://vast.ai/pricing" class="text-primary hover:underline">صفحة أسعار</a> Vast.ai القابل للمقاطعة بأنه «50%+ cheaper» من العرض عند الطلب، وتقول وثائق أنواع الإيجار «Saves 50-80%»؛ ولا تذكر أيٌّ منهما GPU محددًا.',
           },
           {
             q: 'هل تحتسب المنصتان التخزين وعرض النطاق؟',
@@ -1838,7 +1831,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل قد أفقد الـGPU عند إيقاف نسخة؟',
-            a: 'يذكر المزوّدان ذلك. تقول وثائق Runpod إن Pod المتوقف قد يعاد تشغيله دون GPU إذا استأجر مستخدم آخر الـGPU؛ وتقول وثائق Vast.ai إن GPU نسخة متوقفة قد يُعاد تخصيصه وإن المهام ذات الأولوية العالية قد تمنع إعادة التشغيل. احفظ نقاط الاستئناف خارج النسخة.',
+            a: 'يذكر المزوّدان ذلك. تقول <a href="https://docs.runpod.io/pods/troubleshooting/zero-gpus" class="text-primary hover:underline">وثائق Runpod</a> إن Pod المتوقف قد يعاد تشغيله دون GPU إذا استأجر مستخدم آخر الـGPU؛ وتقول <a href="https://docs.vast.ai/guides/instances/manage-instances" class="text-primary hover:underline">وثائق Vast.ai</a> إن GPU نسخة متوقفة قد يُعاد تخصيصه وإن المهام ذات الأولوية العالية قد تمنع إعادة التشغيل. احفظ نقاط الاستئناف خارج النسخة.',
           },
           {
             q: 'هل أستأجر H100 لنموذج 70B؟',
@@ -1910,7 +1903,6 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Vast.ai: 호스트 제안은 온디맨드, 중단 가능, 예약으로 나뉘며 데이터 전송은 호스트별 단가로 바이트 단위 과금됩니다.',
           '요금은 두 사이트 모두 바뀝니다. 빌리기 전에 공급자 페이지를 확인하십시오. 이 페이지는 모든 수치에 날짜를 붙였습니다.',
         ],
-        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1956,7 +1948,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '항목': '중지 시 스토리지', 'Runpod': '볼륨 디스크 $0.20/GB·월', 'Vast.ai': '인스턴스가 있는 동안 과금' },
           { '항목': '시작 최소 조건', 'Runpod': '1시간 분량 크레딧', 'Vast.ai': '최소 입금 $5' },
           { '항목': 'GPU 범위', 'Runpod': '등록 GPU, 30+개 리전', 'Vast.ai': 'GPU 68+종, 데이터센터 40+곳' },
-          { '항목': '안정성 정보', 'Runpod': 'Secure Cloud: T3/T4 데이터센터', 'Vast.ai': '제안별 Reliability Score' },
+          { '항목': '안정성 정보', 'Runpod': 'Secure Cloud: [T3/T4 데이터센터](https://docs.runpod.io/pods/overview)', 'Vast.ai': '제안별 Reliability Score' },
         ],
       },
       priceRef: {
@@ -1994,7 +1986,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Vast.ai: 공식 페이지의 설명',
         content: [
           'Vast.ai는 마켓플레이스로, 호스트가 머신을 등록하고 각 제안 카드에는 가격, 최대 기간, Reliability Score("머신의 과거 가동 시간과 상태를 나타내는 지표", 모든 머신은 60%에서 시작)가 표시됩니다. [Vast.ai 문서](https://docs.vast.ai/guides/reference/faq/rental-types)에 따르면 온디맨드는 호스트가 정한 고정 가격이며 중단되지 않습니다. 중단 가능은 입찰가를 정하고 더 높은 입찰이 인스턴스를 중지시킬 수 있으며, 예약은 1·3·6개월 약정에서 최대 50% 할인입니다.',
-          'GPU 외 비용: 스토리지는 인스턴스가 존재하는 동안 중지 상태에서도 과금되므로 과금을 멈추려면 삭제해야 합니다. 대역폭은 바이트 단위로 과금되며 호스트마다 다릅니다. 제안 카드의 가격에는 시간당 스토리지 비용이 포함됩니다. 최소 입금액은 $5입니다. Vast.ai의 보안 FAQ는 일부 개별 호스트가 Secure Cloud 등급보다 덜 공식적인 보안 조치를 가질 수 있다고 밝힙니다. [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)를 참고하십시오.',
+          'GPU 외 비용: 스토리지는 인스턴스가 존재하는 동안 중지 상태에서도 과금되므로 과금을 멈추려면 삭제해야 합니다. 대역폭은 바이트 단위로 과금되며 호스트마다 다릅니다. 제안 카드의 가격에는 시간당 스토리지 비용이 포함됩니다. [최소 입금액](https://docs.vast.ai/documentation/get-started/quickstart)은 $5입니다. Vast.ai의 보안 FAQ는 일부 개별 호스트가 Secure Cloud 등급보다 덜 공식적인 보안 조치를 가질 수 있다고 밝힙니다. [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)를 참고하십시오.',
         ],
         affiliateLinks: [
           { url: 'https://www.vast.ai', productName: 'Vast.ai', productCategory: 'cloud-gpu', label: 'Vast.ai에서 GPU 찾기' },
@@ -2062,7 +2054,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Vast.ai에서 중단 가능이란 무슨 뜻입니까?',
-            a: 'docs.vast.ai에 따르면 입찰가를 정하고, 더 높은 입찰에 인스턴스가 중지될 수 있습니다. 실행 중인 프로세스는 종료되고 재개까지 오래 기다릴 수 있어 문서는 체크포인트를 권장합니다. 문서는 중단 가능이 온디맨드보다 50% 이상 저렴한 경우가 많다고 설명합니다.',
+            a: '<a href="https://docs.vast.ai/guides/reference/faq/rental-types" class="text-primary hover:underline">docs.vast.ai</a>에 따르면 입찰가를 정하고, 더 높은 입찰에 인스턴스가 중지될 수 있습니다. 실행 중인 프로세스는 종료되고 재개까지 오래 기다릴 수 있어 문서는 체크포인트를 권장합니다. Vast.ai <a href="https://vast.ai/pricing" class="text-primary hover:underline">요금 페이지</a>는 중단 가능을 온디맨드보다 "50%+ cheaper"라고 표현하고, 대여 유형 문서는 "Saves 50-80%"라고 하며, 둘 다 특정 GPU는 언급하지 않습니다.',
           },
           {
             q: '두 플랫폼은 스토리지와 대역폭을 과금합니까?',
@@ -2070,7 +2062,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '인스턴스를 중지하면 GPU를 잃을 수 있습니까?',
-            a: '두 공급자 모두 그렇다고 밝힙니다. Runpod 문서에 따르면 중지된 Pod는 다른 사용자가 GPU를 빌렸을 경우 GPU 없이 재시작될 수 있고, Vast.ai 문서에 따르면 중지된 인스턴스의 GPU가 재할당될 수 있으며 우선순위가 높은 작업이 재시작을 막을 수 있습니다. 체크포인트는 인스턴스 밖에 저장하십시오.',
+            a: '두 공급자 모두 그렇다고 밝힙니다. <a href="https://docs.runpod.io/pods/troubleshooting/zero-gpus" class="text-primary hover:underline">Runpod 문서</a>에 따르면 중지된 Pod는 다른 사용자가 GPU를 빌렸을 경우 GPU 없이 재시작될 수 있고, <a href="https://docs.vast.ai/guides/instances/manage-instances" class="text-primary hover:underline">Vast.ai 문서</a>에 따르면 중지된 인스턴스의 GPU가 재할당될 수 있으며 우선순위가 높은 작업이 재시작을 막을 수 있습니다. 체크포인트는 인스턴스 밖에 저장하십시오.',
           },
           {
             q: '70B 모델을 위해 H100을 빌려야 합니까?',
