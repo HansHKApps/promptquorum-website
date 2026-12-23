@@ -1062,7 +1062,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '제품 / API': 'Claude 앱',
-            '제공업체 페이지의 검색': '웹 검색, 웹 결과의 제공처 미공개',
+            '제공업체 페이지의 검색': '웹 검색, 웹 결과의 제공처 미명시',
             '시작 방식': '요금제 설정 또는 토글, 새 Claude에는 토글 없음',
             '제공업체 페이지': '[Anthropic](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)',
           },
@@ -2443,7 +2443,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '製品／API': 'Claudeアプリ',
-            '提供元ページの検索': 'Web検索。Web結果の提供元は非公開',
+            '提供元ページの検索': 'Web検索。Web結果の提供元は記載なし',
             '開始方法': 'プラン設定またはトグル。新Claudeはトグルなし',
             '提供元ページ': '[Anthropic](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)',
           },
