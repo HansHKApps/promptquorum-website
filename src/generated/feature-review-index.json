@@ -2793,5 +2793,20 @@
     "cluster": "power-local-llm",
     "urlSlug": "super-agent-party-review",
     "url": "/power-local-llm/super-agent-party-review"
+  },
+  "trailsnap": {
+    "cluster": "power-local-llm",
+    "urlSlug": "trailsnap-review",
+    "url": "/power-local-llm/trailsnap-review"
+  },
+  "nocodb": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nocodb-review",
+    "url": "/power-local-llm/nocodb-review"
+  },
+  "typebot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "typebot-review",
+    "url": "/power-local-llm/typebot-review"
   }
 }
