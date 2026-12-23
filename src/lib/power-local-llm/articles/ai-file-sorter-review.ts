@@ -256,7 +256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'App': '[Hyperlink (Nexa AI)](/power-local-llm/hyperlink-nexa-review)', 'Platforms': 'Windows, macOS', 'Price / license': 'Free / Proprietary', 'Key difference': 'Searches and answers questions across your local files instead of renaming or moving them' },
           { 'App': '[PixlStash](/power-local-llm/pixlstash-review)', 'Platforms': 'Windows, macOS, Linux', 'Price / license': 'Free / GPL-3.0', 'Key difference': 'Image library manager with local AI tagging and search; covers pictures only' },
-          { 'App': '[StratoSort](/power-local-llm/stratosort-review)', 'Platforms': 'Windows, macOS, Linux', 'Price / license': 'Free for noncommercial use / PolyForm Noncommercial', 'Key difference': 'Adds semantic search, document chat and a knowledge graph; source-available, not open source' },
+          { 'App': '[StratoSort](/power-local-llm/stratosort-review)', 'Platforms': 'Windows, macOS, Linux', 'Price / license': 'Per maker: free if eligible (see licence); PolyForm NC', 'Key difference': 'Adds semantic search, document chat and a knowledge graph; source-available, not open source' },
         ],
         note: 'Confirm each app\'s current price, license and platforms on its own page.',
       },
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'App': '[Hyperlink (Nexa AI)](/de/power-local-llm/hyperlink-nexa-review)', 'Plattformen': 'Windows, macOS', 'Preis / Lizenz': 'Kostenlos / Proprietär', 'Wichtigster Unterschied': 'Durchsucht Ihre lokalen Dateien und beantwortet Fragen dazu, statt sie umzubenennen oder zu verschieben' },
           { 'App': '[PixlStash](/de/power-local-llm/pixlstash-review)', 'Plattformen': 'Windows, macOS, Linux', 'Preis / Lizenz': 'Kostenlos / GPL-3.0', 'Wichtigster Unterschied': 'Bildbibliotheks-Manager mit lokaler KI-Verschlagwortung und Suche; deckt nur Bilder ab' },
-          { 'App': '[StratoSort](/de/power-local-llm/stratosort-review)', 'Plattformen': 'Windows, macOS, Linux', 'Preis / Lizenz': 'Kostenlos (nichtkommerziell) / PolyForm Noncommercial', 'Wichtigster Unterschied': 'Ergänzt semantische Suche, Dokument-Chat und Wissensgraph; source-available, nicht Open Source' },
+          { 'App': '[StratoSort](/de/power-local-llm/stratosort-review)', 'Plattformen': 'Windows, macOS, Linux', 'Preis / Lizenz': 'Laut Hersteller: frei, wenn berechtigt; PolyForm NC', 'Wichtigster Unterschied': 'Ergänzt semantische Suche, Dokument-Chat und Wissensgraph; source-available, nicht Open Source' },
         ],
         note: 'Prüfen Sie aktuellen Preis, Lizenz und Plattformen jeder App auf ihrer eigenen Seite.',
       },
@@ -892,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'App': '[Hyperlink (Nexa AI)](/es/power-local-llm/hyperlink-nexa-review)', 'Plataformas': 'Windows, macOS', 'Precio / licencia': 'Gratis / Propietaria', 'Diferencia clave': 'Busca en tus archivos locales y responde preguntas sobre ellos en lugar de renombrarlos o moverlos' },
           { 'App': '[PixlStash](/es/power-local-llm/pixlstash-review)', 'Plataformas': 'Windows, macOS, Linux', 'Precio / licencia': 'Gratis / GPL-3.0', 'Diferencia clave': 'Gestor de biblioteca de imágenes con etiquetado y búsqueda con IA local; solo cubre imágenes' },
-          { 'App': '[StratoSort](/es/power-local-llm/stratosort-review)', 'Plataformas': 'Windows, macOS, Linux', 'Precio / licencia': 'Gratis (no comercial) / PolyForm Noncommercial', 'Diferencia clave': 'Añade búsqueda semántica, chat con documentos y grafo de conocimiento; código disponible, no abierto' },
+          { 'App': '[StratoSort](/es/power-local-llm/stratosort-review)', 'Plataformas': 'Windows, macOS, Linux', 'Precio / licencia': 'Fabricante: gratis si cumple; PolyForm NC', 'Diferencia clave': 'Añade búsqueda semántica, chat con documentos y grafo de conocimiento; código disponible, no abierto' },
         ],
         note: 'Comprueba el precio, la licencia y las plataformas actuales de cada app en su propia página.',
       },
@@ -1194,7 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Application': '[Hyperlink (Nexa AI)](/fr/power-local-llm/hyperlink-nexa-review)', 'Plateformes': 'Windows, macOS', 'Prix / licence': 'Gratuit / Propriétaire', 'Différence clé': 'Recherche dans vos fichiers locaux et répond à des questions à leur sujet au lieu de les renommer ou de les déplacer' },
           { 'Application': '[PixlStash](/fr/power-local-llm/pixlstash-review)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Gratuit / GPL-3.0', 'Différence clé': 'Gestionnaire de bibliothèque d’images avec étiquetage et recherche par IA locale ; ne couvre que les images' },
-          { 'Application': '[StratoSort](/fr/power-local-llm/stratosort-review)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Gratuit (non commercial) / PolyForm Noncommercial', 'Différence clé': 'Ajoute recherche sémantique, chat documentaire et graphe de connaissances ; code accessible, pas open source' },
+          { 'Application': '[StratoSort](/fr/power-local-llm/stratosort-review)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Éditeur : gratuit si éligible ; PolyForm NC', 'Différence clé': 'Ajoute recherche sémantique, chat documentaire et graphe de connaissances ; code accessible, pas open source' },
         ],
         note: 'Vérifiez le prix, la licence et les plateformes actuels de chaque application sur sa propre page.',
       },
@@ -1496,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'アプリ': '[Hyperlink (Nexa AI)](/ja/power-local-llm/hyperlink-nexa-review)', '対応プラットフォーム': 'Windows、macOS', '価格／ライセンス': '無料／プロプライエタリ', '主な違い': 'ファイルを改名・移動せず、ローカルのファイルを検索してそれに関する質問に答える' },
           { 'アプリ': '[PixlStash](/ja/power-local-llm/pixlstash-review)', '対応プラットフォーム': 'Windows、macOS、Linux', '価格／ライセンス': '無料／GPL-3.0', '主な違い': 'ローカルAIでタグ付けと検索を行う画像ライブラリ管理ツール。対象は画像のみ' },
-          { 'アプリ': '[StratoSort](/ja/power-local-llm/stratosort-review)', '対応プラットフォーム': 'Windows、macOS、Linux', '価格／ライセンス': '非商用は無料／PolyForm Noncommercial', '主な違い': '意味検索、ドキュメントチャット、ナレッジグラフを追加。ソース公開型でオープンソースではない' },
+          { 'アプリ': '[StratoSort](/ja/power-local-llm/stratosort-review)', '対応プラットフォーム': 'Windows、macOS、Linux', '価格／ライセンス': '開発元によると条件付きで無料、PolyForm NC', '主な違い': '意味検索、ドキュメントチャット、ナレッジグラフを追加。ソース公開型でオープンソースではない' },
         ],
         note: '各アプリの最新の価格、ライセンス、対応プラットフォームは、それぞれの公式ページで確認してください。',
       },
@@ -1798,7 +1798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'App': '[Hyperlink (Nexa AI)](/pt/power-local-llm/hyperlink-nexa-review)', 'Plataformas': 'Windows, macOS', 'Preço / licença': 'Grátis / Proprietária', 'Diferença principal': 'Pesquisa os seus arquivos locais e responde a perguntas sobre eles, em vez de renomeá-los ou movê-los' },
           { 'App': '[PixlStash](/pt/power-local-llm/pixlstash-review)', 'Plataformas': 'Windows, macOS, Linux', 'Preço / licença': 'Grátis / GPL-3.0', 'Diferença principal': 'Gerenciador de biblioteca de imagens com marcação e busca por IA local; cobre apenas imagens' },
-          { 'App': '[StratoSort](/pt/power-local-llm/stratosort-review)', 'Plataformas': 'Windows, macOS, Linux', 'Preço / licença': 'Grátis (não comercial) / PolyForm Noncommercial', 'Diferença principal': 'Acrescenta busca semântica, chat com documentos e grafo de conhecimento; código disponível, não aberto' },
+          { 'App': '[StratoSort](/pt/power-local-llm/stratosort-review)', 'Plataformas': 'Windows, macOS, Linux', 'Preço / licença': 'Fabricante: grátis se elegível; PolyForm NC', 'Diferença principal': 'Acrescenta busca semântica, chat com documentos e grafo de conhecimento; código disponível, não aberto' },
         ],
         note: 'Confirme o preço, a licença e as plataformas atuais de cada app na própria página dele.',
       },
@@ -2100,7 +2100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'التطبيق': '[Hyperlink (Nexa AI)](/ar/power-local-llm/hyperlink-nexa-review)', 'المنصات': 'Windows وmacOS', 'السعر / الرخصة': 'مجاني / مملوك', 'الفرق الأبرز': 'يبحث في ملفاتك المحلية ويجيب عن الأسئلة المتعلقة بها بدلًا من إعادة تسميتها أو نقلها' },
           { 'التطبيق': '[PixlStash](/ar/power-local-llm/pixlstash-review)', 'المنصات': 'Windows وmacOS وLinux', 'السعر / الرخصة': 'مجاني / GPL-3.0', 'الفرق الأبرز': 'مدير لمكتبة الصور مع وسم وبحث بذكاء اصطناعي محلي؛ يغطي الصور فقط' },
-          { 'التطبيق': '[StratoSort](/ar/power-local-llm/stratosort-review)', 'المنصات': 'Windows وmacOS وLinux', 'السعر / الرخصة': 'مجاني لغير التجاري / PolyForm Noncommercial', 'الفرق الأبرز': 'يضيف بحثًا دلاليًا ومحادثة مع المستندات ورسمًا معرفيًا؛ متاح المصدر وليس مفتوح المصدر' },
+          { 'التطبيق': '[StratoSort](/ar/power-local-llm/stratosort-review)', 'المنصات': 'Windows وmacOS وLinux', 'السعر / الرخصة': 'بحسب المطوّر: مجاني للمستوفين للشروط، PolyForm NC', 'الفرق الأبرز': 'يضيف بحثًا دلاليًا ومحادثة مع المستندات ورسمًا معرفيًا؛ متاح المصدر وليس مفتوح المصدر' },
         ],
         note: 'تحقق من السعر والرخصة والمنصات الحالية لكل تطبيق في صفحته الخاصة.',
       },
@@ -2402,7 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '应用': '[Hyperlink (Nexa AI)](/zh/power-local-llm/hyperlink-nexa-review)', '平台': 'Windows、macOS', '价格 / 许可证': '免费 / 专有', '主要区别': '搜索你的本地文件并回答相关问题，而不是重命名或移动文件' },
           { '应用': '[PixlStash](/zh/power-local-llm/pixlstash-review)', '平台': 'Windows、macOS、Linux', '价格 / 许可证': '免费 / GPL-3.0', '主要区别': '带本地 AI 标签和搜索的图片库管理工具；只处理图片' },
-          { '应用': '[StratoSort](/zh/power-local-llm/stratosort-review)', '平台': 'Windows、macOS、Linux', '价格 / 许可证': '非商业免费 / PolyForm Noncommercial', '主要区别': '增加语义搜索、文档对话和知识图谱；源码可见，但并非开源' },
+          { '应用': '[StratoSort](/zh/power-local-llm/stratosort-review)', '平台': 'Windows、macOS、Linux', '价格 / 许可证': '据开发者称：符合条件者免费，PolyForm NC', '主要区别': '增加语义搜索、文档对话和知识图谱；源码可见，但并非开源' },
         ],
         note: '请在各应用自己的页面上确认其当前价格、许可证和平台。',
       },
@@ -2704,7 +2704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '앱': '[Hyperlink (Nexa AI)](/ko/power-local-llm/hyperlink-nexa-review)', '플랫폼': 'Windows, macOS', '가격 / 라이선스': '무료 / 독점', '핵심 차이점': '파일 이름을 바꾸거나 이동하지 않고, 로컬 파일을 검색해 관련 질문에 답함' },
           { '앱': '[PixlStash](/ko/power-local-llm/pixlstash-review)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '무료 / GPL-3.0', '핵심 차이점': '로컬 AI로 태그를 붙이고 검색하는 이미지 라이브러리 관리 도구로, 이미지만 다룸' },
-          { '앱': '[StratoSort](/ko/power-local-llm/stratosort-review)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '비상업용 무료 / PolyForm Noncommercial', '핵심 차이점': '의미 기반 검색, 문서 채팅, 지식 그래프를 추가하며 소스 공개형이고 오픈소스는 아님' },
+          { '앱': '[StratoSort](/ko/power-local-llm/stratosort-review)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '개발사 기준: 조건 충족 시 무료, PolyForm NC', '핵심 차이점': '의미 기반 검색, 문서 채팅, 지식 그래프를 추가하며 소스 공개형이고 오픈소스는 아님' },
         ],
         note: '각 앱의 현재 가격, 라이선스, 플랫폼은 해당 앱의 공식 페이지에서 확인하세요.',
       },
