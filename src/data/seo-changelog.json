@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -134965,6 +134965,104 @@
       "impressions": 248,
       "clicks": 1,
       "ctr": 0.004032258064516129,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "30305348-4dd4-47fa-bd8e-f720a762a46e",
+    "slug": "power-local-llm/openhuman-review",
+    "date": "2026-12-23T15:16:21.790Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "OpenHuman is a GPL-3.0 desktop AI agent with built-in memory, 119 app integrations, MCP and local models via Ollama. Install, privacy and limits.",
+        "new": "OpenHuman on GitHub: a GPL-3.0 desktop AI agent with memory, 119 app integrations, MCP and local Ollama models. Privacy and pricing, read from its docs."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "OpenHuman ist ein Desktop-KI-Agent unter GPL-3.0 mit Gedächtnis, 119 App-Integrationen, MCP und lokalen Modellen via Ollama. Installation, Datenschutz.",
+        "new": "OpenHuman ist ein Desktop-KI-Agent unter GPL-3.0 mit Gedächtnis, 119 App-Integrationen, MCP und lokalen Modellen via Ollama. Datenschutz, Preise, Grenzen."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "OpenHuman es un agente de IA de escritorio GPL-3.0 con memoria integrada, 119 integraciones, MCP y modelos locales con Ollama. Instalación y privacidad.",
+        "new": "OpenHuman es un agente de IA de escritorio GPL-3.0 con memoria, 119 integraciones, MCP y modelos locales con Ollama. Privacidad, precios y límites."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test d'OpenHuman : agent IA de bureau open source avec mémoire intégrée",
+        "new": "Avis sur OpenHuman : agent IA de bureau open source avec mémoire intégrée"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test d'OpenHuman : agent IA open source avec mémoire",
+        "new": "Avis sur OpenHuman : agent IA open source avec mémoire"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "OpenHuman est un agent IA de bureau sous GPL-3.0 avec mémoire, 119 intégrations, MCP et modèles locaux via Ollama. Installation et confidentialité.",
+        "new": "OpenHuman est un agent IA de bureau GPL-3.0 avec mémoire, 119 intégrations, MCP et modèles locaux via Ollama. Confidentialité et prix, d\\'après la doc."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "OpenHumanはGPL-3.0のデスクトップAIエージェント。内蔵メモリ、119のアプリ連携、MCP、Ollama経由のローカルモデルに対応。導入、プライバシー、制約を整理します。",
+        "new": "OpenHumanはGPL-3.0のデスクトップAIエージェント。メモリ、119のアプリ連携、MCP、Ollama経由のローカルモデルに対応。ドキュメントに基づきプライバシーと料金を整理。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O OpenHuman é um agente de IA de desktop GPL-3.0 com memória, 119 integrações, MCP e modelos locais via Ollama. Instalação, privacidade e limites.",
+        "new": "O OpenHuman é um agente de IA de desktop GPL-3.0 com memória, 119 integrações, MCP e modelos locais via Ollama. Privacidade e preços, pela documentação."
+      },
+      {
+        "field": "zh.title",
+        "old": "OpenHuman 评测：内置记忆的开源桌面 AI 智能体",
+        "new": "OpenHuman 点评：内置记忆的开源桌面 AI 智能体"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "OpenHuman 评测：内置记忆的开源桌面 AI 智能体",
+        "new": "OpenHuman 点评：内置记忆的开源桌面 AI 智能体"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "OpenHuman 是采用 GPL-3.0 的桌面 AI 智能体，内置记忆，提供 119 个应用集成，支持 MCP，并可通过 Ollama 使用本地模型。安装、隐私与局限。",
+        "new": "OpenHuman 是采用 GPL-3.0 的桌面 AI 智能体，内置记忆，提供 119 个应用集成，支持 MCP，并可通过 Ollama 使用本地模型。基于文档梳理隐私、价格与局限。"
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة OpenHuman: وكيل ذكاء اصطناعي مفتوح المصدر لسطح المكتب بذاكرة مدمجة",
+        "new": "مراجعة OpenHuman — وكيل ذكاء اصطناعي مفتوح المصدر لسطح المكتب بذاكرة مدمجة"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة OpenHuman: وكيل ذكاء اصطناعي مفتوح المصدر بذاكرة",
+        "new": "مراجعة OpenHuman — وكيل ذكاء اصطناعي مفتوح بذاكرة"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "OpenHuman وكيل ذكاء اصطناعي لسطح المكتب بترخيص GPL-3.0 مع ذاكرة مدمجة و119 تكاملًا ودعم MCP ونماذج محلية عبر Ollama. التثبيت والخصوصية والحدود.",
+        "new": "OpenHuman وكيل ذكاء اصطناعي لسطح المكتب بترخيص GPL-3.0 مع ذاكرة و119 تكاملًا ودعم MCP ونماذج محلية عبر Ollama. الخصوصية والأسعار والحدود بحسب الوثائق."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "OpenHuman은 GPL-3.0 데스크톱 AI 에이전트로 내장 메모리, 119개 앱 연동, MCP, Ollama 로컬 모델을 지원합니다. 설치, 개인정보, 한계를 정리했습니다.",
+        "new": "OpenHuman은 GPL-3.0 데스크톱 AI 에이전트로 메모리, 119개 앱 연동, MCP, Ollama 로컬 모델을 지원합니다. 문서 기준으로 개인정보, 요금, 한계를 정리했습니다."
+      }
+    ],
+    "reason": "Batch 6 full refresh: docs re-read 2026-12-23, GitHub added to EN meta and lead, pricing section, memory-location conflict, FR/ZH review wording",
+    "queries": [
+      "openhuman",
+      "open human",
+      "open human review",
+      "openhuman github",
+      "openhuman ai"
+    ],
+    "baseline": {
+      "position": 10.77,
+      "impressions": 677,
+      "clicks": 2,
+      "ctr": 0.0029542097488921715,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
