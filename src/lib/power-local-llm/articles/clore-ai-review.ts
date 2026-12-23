@@ -408,7 +408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'dezentraler gpu marktplatz',
     ],
     leadAnswerBlock:
-      '**Clore.ai ist ein per Krypto bezahlter Community-GPU-Marktplatz: Die Doku nennt 10 % Basisgebühr bei On-Demand und 2,5 % bei Spot, und PromptQuorum bewertet ihn mit 6,8/10 anhand der Dokumentation, nicht eines praktischen Tests. Geeignet für fehlertolerante LLM-Batch-Jobs, nicht für sensible Daten.** → [Clore.ai prüfen](https://clore.ai/)',
+      '**Clore.ai ist ein per Krypto bezahlter Community-GPU-Marktplatz; laut Doku 10 % Basisgebühr bei On-Demand, 2,5 % bei Spot. PromptQuorum bewertet ihn mit 6,8/10 ohne praktischen Test. Für fehlertolerante LLM-Batch-Jobs, nicht für sensible Daten.** → [Clore.ai prüfen](https://clore.ai/)',
     quickAnswerTop: {
       de: {
         question: 'Ist Clore.ai ein guter Weg, GPUs für LLM-Arbeit zu mieten?',
@@ -2629,7 +2629,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'marketplace descentralizado de gpu',
     ],
     leadAnswerBlock:
-      '**A Clore.ai é um marketplace comunitário de GPUs com pagamentos em cripto e, segundo a documentação, taxa-base de 10% (On-Demand) e 2,5% (Spot). O PromptQuorum dá 6,8/10, sem teste prático. Serve para lotes de LLM tolerantes a falhas, não para dados sensíveis.** → [Conhecer a Clore.ai](https://clore.ai/)',
+      '**A Clore.ai é um marketplace de GPUs comunitário pago em cripto; a documentação cita taxa-base de 10% (On-Demand) e 2,5% (Spot). PromptQuorum dá 6,8/10, sem teste prático. Para lotes de LLM tolerantes a falhas, não para dados sensíveis.** → [Ver Clore.ai](https://clore.ai/)',
     quickAnswerTop: {
       pt: {
         question: 'A Clore.ai é uma boa forma de alugar GPUs para trabalho com LLMs?',

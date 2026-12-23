@@ -589,3 +589,594 @@
 - لماذا تذكر بعض صفحات Clore.ai رسمًا قدره 1.8%؟
 - تذكر الأسئلة الشائعة في صفحة Clore.ai الرئيسية رسومًا من «1.8% إلى 2.5%» لـ Spot و«5% إلى 10%» لـ On-Demand، وتذكر تدوينة لـ Clore.ai نسبًا «تبدأ من 1.8%». أما صفحة الرسوم التي قرأتها PromptQuorum فتذكر رسومًا أساسية 2.5% (Spot) و10% (On-Demand)، أو 1.25% و5% عند أقصى Proof-of-Holding، تُقسَّم بين ا
 - Clore.ai سوق GPU لا مركزي بأسعار يحددها المضيفون ومدفوعات بالعملات المشفرة (CLORE وBTC وUSDT وUSDC). تذكر وثائقها رسومًا أساسية 10% لـ On-Demand و2.5% لـ Spot، يمكن خفضها حتى 50% عبر Proof-of-Holding. العتاد مملوك لمضيفين مستقلين، فلا ينبغي تشغيل البيانات الحساسة عليه. وتمنحها PromptQuorum في تقييمه
+
+## 2026-12-23 (vs origin/main)
+- Clore.ai is a decentralized GPU marketplace: community hosts list their own GPUs, renters pay in crypto, and the platform takes a fee. It is one of several options in PromptQuorum\'s guide to the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers), and the provider in that group bu
+- **Clore.ai is a crypto-paid community GPU marketplace: the docs state a 10% On-Demand and 2.5% Spot base fee, and PromptQuorum scores it 6.8/10 from documentation, not hands-on testing. It suits fault-tolerant LLM batch jobs, not sensitive data.** → [Check Clore.ai](https://clore.ai/)
+- Yes for experiments and fault-tolerant jobs, no for sensitive data. Clore.ai lists GPUs supplied by independent community hosts and takes a base fee of 10% (On-Demand) or 2.5% (Spot), per its docs (read on 23 December 2026). Payments and balances are crypto-denominated: CLORE, Bitcoin, or USDT/USDC 
+- Risk: community hosts, no uptime or data-protection guarantee, payments generally non-refundable per the Terms
+- How PromptQuorum Evaluates
+- Fees documented (10% / 2.5%); listed GPU prices read 23 Dec 2026; scored mainly on fees
+- Independent hosts; docs say reliability varies; Terms give no uptime guarantee
+- Clear docs; support via portal, email, Discord and Telegram; Terms: arbitration, payments generally non-refundable
+- PromptQuorum assessment derived from Clore.ai\'s official pages (see "How PromptQuorum Evaluates"). PromptQuorum did not rent or benchmark GPUs on Clore.ai for this review.
+- Clore.ai is a GPU marketplace run peer to peer; hosts set prices, per its docs (read on 23 December 2026)
+- Terms of Service (version dated March 2026): payments are generally non-refundable and disputes go to binding arbitration
+- SemiAnalysis ClusterMAX 2.0 (published 6 November 2025) lists Clore in its lowest tier, "Underperforming"
+- **Use Clore.ai if you are comfortable with crypto payments and your LLM work can survive a host going offline.** Its documented fee model is transparent: a 10% base fee on On-Demand orders and 2.5% on Spot orders, with Proof-of-Holding discounts on top. The trade-off is trust. Hosts are independent 
+- **Clore.ai connects GPU owners (hosts) with renters; hosts set their own prices and renters narrow the marketplace down by GPU model, price, disk space, CPU core count, network speed and server rating.** The docs describe the supply as a peer-to-peer network of independent hosts and offer a server r
+- Training, rendering, production
+- Mining, batch jobs, testing, checkpointed jobs
+- Source: [On-Demand vs Spot](https://docs.clore.ai/for-renters/on-demand-vs-spot), read on 23 December 2026.
+- Bare-metal rentals run for fixed terms of 14 or 30 days up to five years, with up to 1,000 GPUs per order; the [bare-metal page](https://docs.clore.ai/for-renters/bare-metal-rental) describes a checkout paid in Bitcoin or USDT/USDC.
+- Partial rental: when a multi-GPU server allows it, On-Demand renters can take only some of its GPUs and pay proportionally (2 of 8 GPUs costs 2/8 of the server price); Spot bids always take the whole server.
+- Billing is per minute; hosts set a maximum rental length of 6 to 3,000 hours.
+- **Your cost as a renter is the host\'s listed price plus your share of the base fee, and host prices differ by listing (see Listed GPU Prices below).** The fee figures below are from Clore.ai\'s official docs, read on 23 December 2026.
+- 0% in CLORE; 15% in BTC, USDT, USDC
+- [Fee structure](https://docs.clore.ai/for-renters/fee-structure)
+- On-Demand 0.5 CLORE, Spot 0.05 CLORE
+- [Fee structure](https://docs.clore.ai/for-renters/fee-structure)
+- **Refunds:** the deposit page does not cover refund rules. The Terms of Service (version dated March 2026, section 4.4) say all fees and payments are \"generally non-refundable\" and that refunds, if any, are at Clore.ai\'s discretion case by case; see Risk & Trust below.
+- **Cost example from the docs:** 10 CLORE per day for 7 days is 70 CLORE before fees; On-Demand totals 77 CLORE and Spot 71.75 CLORE (about 6.8% less).
+- **Other fee figures:** the Clore.ai homepage FAQ quotes fees of \"1.8% to 2.5%\" for Spot and \"5% to 10%\" for On-Demand orders, and names only CLORE and BTC as currencies. The fee page above lists 2.5% (Spot) and 10% (On-Demand), or 1.25% and 5% at maximum Proof-of-Holding. PromptQuorum could not 
+- Listed GPU Prices on 23 December 2026
+- **Hosts listed an RTX 4090 at a lowest price of about $0.17 per GPU-hour before fees, but 76 of the 168 RTX 4090 listings were already rented on demand, and the median among the other 92 was about $0.42.** PromptQuorum read the marketplace listing data (3,157 servers, 1,523 not rented on demand) fro
+- Source: Clore.ai marketplace listing data, read on 23 December 2026. Servers with several GPUs of one model are divided by their GPU count. A100 and H100 rows rest on very few listings.
+- Add your share of the base fee on top: without Proof-of-Holding, 5% on On-Demand and 1.25% on Spot (half of the 10% and 2.5% base fees).
+- Clore.ai\'s own [cost calculator guide](https://docs.clore.ai/guides/getting-started/cost-calculator) gives estimated RTX 4090 On-Demand rates of $0.10-0.15 per hour and says its prices are estimates; the listings PromptQuorum read were higher (lowest $0.17, median $0.42 among unrented servers).
+- For a decision between renting and owning, see [buy or rent an RTX 3090](/power-local-llm/rtx-3090-local-llm-buy-or-rent) and the [build vs rent calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026).
+- **Which model fits depends on the VRAM of the GPU you rent, not on Clore.ai.** Use the VRAM facts from PromptQuorum\'s cheatsheets: at Q4_K_M, a 7B model needs about 5.5 GB, 14B about 9.5 GB, 32B about 20.5 GB and 70B about 44 GB, so 70B needs a 48 GB card or two GPUs ([DeepSeek-R1 distill VRAM chea
+- Use a catalog image or install your own stack over SSH: see [how to install Ollama](/local-llms/how-to-install-ollama) and [vLLM explained](/power-local-llm/vllm-explained). The Docker image page lists community Ollama and vLLM images; PromptQuorum did not start any image.
+- Large cards are scarce: of 3,157 listings read on 23 December 2026, 54 (1.7%) had 44 GB or more per GPU, among them 22 RTX PRO 6000 Blackwell, 6 A100 80 GB PCIe, 4 H100 NVL and 2 RTX A6000. A 70B model at Q4_K_M can also use two 24 GB GPUs on one server.
+- **Payments and the marketplace are crypto-denominated (CLORE and BTC, with USD exposure via the USDT and USDC stablecoins, per its docs), the hardware is supplied by community hosts, and sensitive data should not run there.** The points below are from Clore.ai\'s docs and Terms of Service, read on 2
+- **Refunds and compensation:** if a server goes offline mid-rental, the FAQ says the platform \"may provide partial compensation depending on circumstances\". The Terms of Service (section 4.4) call fees and payments \"generally non-refundable\", and section 3.3 says Clore.ai makes no guarantee of av
+- **Disputes and liability:** the Terms (version dated March 2026) require a 30-day informal attempt, then binding arbitration with a class-action waiver (section 12); the governing jurisdiction is left open and is to be set in a later version of the Terms (12.5). Liability is capped at the greater of
+- **Identity checks:** the FAQ says basic usage does not require KYC but large withdrawals or compliance cases may; the Terms (section 8) reserve the right to require KYC and AML verification at any time, and section 2.3 excludes residents of countries under US, EU or UN sanctions.
+- **Independent rating:** SemiAnalysis ClusterMAX 2.0 (published 6 November 2025) lists Clore under \"Underperforming\" and reports problems creating an account during testing; it adds that Clore could move up to Bronze or Silver soon once critical problems such as security attestation and modern GPUs
+- **Operator:** directory pages such as [moge.ai](https://moge.ai/product/cloreai) and [AIPURE](https://aipure.ai/products/clore-ai) describe Clore.ai as Czech-based; the Terms and Privacy Policy PromptQuorum read name no company, address or country.
+- Docker catalog lists community Ollama and vLLM images; custom public images are allowed
+- Payments generally non-refundable and disputes go to arbitration per the Terms; wrong-network deposits cannot be recovered
+- Rated \"Underperforming\" in SemiAnalysis ClusterMAX 2.0 (6 November 2025)
+- How PromptQuorum Evaluates GPU Cloud Providers
+- **Provider-stated:** fees, deposits, withdrawals, rental types, Proof-of-Holding, Docker images, Terms of Service and Privacy Policy, from clore.ai and docs.clore.ai, read on 23 December 2026.
+- **Listing data:** prices, counts and rental status come from the marketplace listing endpoint of Clore.ai\'s API, read on 23 December 2026 (3,157 servers). The [API guide](https://docs.clore.ai/for-hosts/api) lists an API token header for that endpoint; the request PromptQuorum sent carried none and
+- **Independent:** the SemiAnalysis ClusterMAX 2.0 review of Clore (published 6 November 2025) and the public text of the ClusterMAX 3.0 article (September 2026).
+- **Not covered:** price and availability over time, actual host uptime, Ollama or vLLM performance, regional coverage.
+- The docs state a base fee of 10% on On-Demand orders and 2.5% on Spot orders, split 50/50 between renter and host (read on 23 December 2026). Renters pay no extra currency fee in CLORE, BTC, USDT or USDC. Proof-of-Holding can reduce the base fee by up to 50%.
+- The docs and Terms of Service PromptQuorum read list only crypto: CLORE, BTC, USDT and USDC. A Clore.ai blog post of 18 November 2025 mentions credit and debit cards, but PromptQuorum found no card option in the docs or Terms.
+- Yes, as a catalog image or a manual install. The Docker image page (read on 23 December 2026) lists community images for Ollama (`ollama/ollama`, port 11434) and vLLM (`vllm/vllm-openai`, port 8000) and allows custom public images. The October 2026 changelog adds that Ollama and other catalog images
+- The FAQ says the platform "may provide partial compensation depending on circumstances", so compensation is not guaranteed, and the Terms of Service state no uptime guarantee. For uninterruptible work the docs recommend On-Demand rentals.
+- How much does an RTX 4090 cost to rent on Clore.ai?
+- On 23 December 2026 PromptQuorum read 168 RTX 4090 listings: the lowest was about $0.17 per GPU-hour before fees and the median among the 92 not rented on demand about $0.42. Hosts set the prices and they change constantly. Add your share of the base fee: 5% On-Demand or 1.25% Spot without Proof-of-
+- What did SemiAnalysis say about Clore.ai?
+- SemiAnalysis\'s ClusterMAX 2.0 review (published 6 November 2025) rated Clore \"Underperforming\" and reported problems creating an account during testing. It added that Clore could move up to Bronze or Silver soon once critical problems such as security attestation and modern GPUs are resolved. Pro
+- Does Clore.ai require KYC?
+- The FAQ says basic usage does not require KYC, but large withdrawals or compliance cases may lead to identity verification. The Terms of Service (section 8) reserve the right to require KYC and AML checks at any time and to suspend an account until they are complete.
+- Why do some Clore.ai pages quote a 1.8% fee?
+- The Clore.ai homepage FAQ quotes fees of \"1.8% to 2.5%\" for Spot and \"5% to 10%\" for On-Demand orders, and a Clore.ai blog post cites rates \"starting from 1.8%\". The fee page PromptQuorum read lists base fees of 2.5% (Spot) and 10% (On-Demand), or 1.25% and 5% at maximum Proof-of-Holding, spli
+- Clore.ai is a decentralized GPU marketplace with host-set prices and crypto payments (CLORE, BTC, USDT, USDC). Its docs state base fees of 10% On-Demand and 2.5% Spot, reducible by up to 50% with Proof-of-Holding. Hardware belongs to independent hosts, so sensitive data should not run there. PromptQ
+- Clore.ai ist ein dezentraler GPU-Marktplatz: Community-Hosts listen ihre eigenen GPUs, Mieter zahlen in Krypto, und die Plattform erhebt eine Gebühr. Er ist eine von mehreren Optionen im Leitfaden von PromptQuorum zu den [besten Cloud-GPU-Anbietern](/de/power-local-llm/best-cloud-gpu-providers) und 
+- **Clore.ai ist ein per Krypto bezahlter Community-GPU-Marktplatz; laut Doku 10 % Basisgebühr bei On-Demand, 2,5 % bei Spot. PromptQuorum bewertet ihn mit 6,8/10 ohne praktischen Test. Für fehlertolerante LLM-Batch-Jobs, nicht für sensible Daten.** → [Clore.ai prüfen](https://clore.ai/)
+- Ja für Experimente und fehlertolerante Jobs, nein für sensible Daten. Clore.ai listet GPUs, die von unabhängigen Community-Hosts bereitgestellt werden, und erhebt laut Doku eine Basisgebühr von 10 % (On-Demand) oder 2,5 % (Spot) (gelesen am 23. Dezember 2026). Zahlungen und Guthaben lauten auf Krypt
+- Risiko: Community-Hosts, keine Verfügbarkeits- oder Datenschutzgarantie, Zahlungen laut Nutzungsbedingungen in der Regel nicht erstattungsfähig
+- Wie PromptQuorum bewertet
+- Gebühren dokumentiert (10 % / 2,5 %); GPU-Preise am 23.12.2026 gelesen; v. a. nach Gebühren bewertet
+- Unabhängige Hosts; laut Doku schwankend; Nutzungsbedingungen ohne Verfügbarkeitsgarantie
+- Klare Doku; Support per Portal, E-Mail, Discord, Telegram; Schiedsverfahren, meist keine Erstattung
+- Einschätzung von PromptQuorum, abgeleitet aus offiziellen Clore.ai-Seiten (siehe „Wie PromptQuorum bewertet“). PromptQuorum hat für diese Rezension keine GPUs auf Clore.ai gemietet oder gebenchmarkt.
+- Clore.ai ist ein Peer-to-Peer-GPU-Marktplatz; Hosts legen laut Doku die Preise fest (gelesen am 23. Dezember 2026)
+- Nutzungsbedingungen (Stand März 2026): Zahlungen sind in der Regel nicht erstattungsfähig, Streitfälle gehen in ein verbindliches Schiedsverfahren
+- SemiAnalysis ClusterMAX 2.0 (veröffentlicht am 6. November 2025) führt Clore in der niedrigsten Stufe „Underperforming“
+- **Nutzen Sie Clore.ai, wenn Sie mit Krypto-Zahlungen vertraut sind und Ihre LLM-Arbeit den Ausfall eines Hosts verkraftet.** Das dokumentierte Gebührenmodell ist transparent: eine Basisgebühr von 10 % auf On-Demand- und 2,5 % auf Spot-Aufträge, dazu Rabatte durch Proof-of-Holding. Der Preis dafür is
+- **Clore.ai verbindet GPU-Besitzer (Hosts) mit Mietern; Hosts legen ihre Preise selbst fest, und Mieter filtern den Marktplatz nach GPU-Modell, Preis, Disk-Größe, CPU-Kernen, Netzwerkgeschwindigkeit und Server-Bewertung.** Die Doku beschreibt das Angebot als Peer-to-Peer-Netzwerk unabhängiger Hosts s
+- Training, Rendering, Produktion
+- Mining, Batch-Jobs, Tests, Jobs mit Checkpoints
+- Quelle: [On-Demand vs. Spot](https://docs.clore.ai/for-renters/on-demand-vs-spot), gelesen am 23. Dezember 2026.
+- Bare-Metal-Mieten laufen über feste Laufzeiten von 14 oder 30 Tagen bis zu fünf Jahren, mit bis zu 1.000 GPUs pro Auftrag; die [Bare-Metal-Seite](https://docs.clore.ai/for-renters/bare-metal-rental) beschreibt einen Checkout in Bitcoin oder USDT/USDC.
+- Teilweise GPU-Miete: Auf unterstützten Multi-GPU-Servern können On-Demand-Mieter nur einen Teil der GPUs nehmen und zahlen anteilig (2 von 8 GPUs kosten 2/8 des Serverpreises); Spot-Gebote gelten immer für den ganzen Server.
+- Abgerechnet wird pro Minute; Hosts legen eine maximale Mietdauer von 6 bis 3.000 Stunden fest.
+- **Ihre Kosten als Mieter sind der gelistete Preis des Hosts plus Ihr Anteil an der Basisgebühr, und die Host-Preise unterscheiden sich je Angebot (siehe Gelistete GPU-Preise unten).** Die Gebührenzahlen unten stammen aus der offiziellen Clore.ai-Doku, gelesen am 23. Dezember 2026.
+- 0 % in CLORE; 15 % in BTC, USDT, USDC
+- [Gebührenstruktur](https://docs.clore.ai/for-renters/fee-structure)
+- Gebühr für Auftragserstellung
+- On-Demand 0,5 CLORE, Spot 0,05 CLORE
+- [Gebührenstruktur](https://docs.clore.ai/for-renters/fee-structure)
+- **Erstattungen:** Die Einzahlungsseite regelt keine Erstattungen. Die Nutzungsbedingungen (Stand März 2026, Abschnitt 4.4) nennen alle Gebühren und Zahlungen „in der Regel nicht erstattungsfähig“ und stellen Erstattungen, falls überhaupt, in das Ermessen von Clore.ai im Einzelfall; siehe Risiko & Ve
+- **Rechenbeispiel Spot und On-Demand:** 10 CLORE pro Tag über 7 Tage sind 70 CLORE vor Gebühren; On-Demand ergibt laut Doku 77 CLORE, Spot 71,75 CLORE (etwa 6,8 % weniger).
+- **Andere Gebührenangaben:** Die FAQ auf der Clore.ai-Startseite nennt Gebühren von „1,8 % bis 2,5 %“ für Spot und „5 % bis 10 %“ für On-Demand-Aufträge und führt nur CLORE und BTC als Währungen auf. Die Gebührenseite oben nennt 2,5 % (Spot) und 10 % (On-Demand) bzw. 1,25 % und 5 % bei maximalem Proo
+- Gelistete GPU-Preise am 23. Dezember 2026
+- **Hosts listeten eine RTX 4090 zu einem Tiefstpreis von etwa 0,17 $ pro GPU-Stunde vor Gebühren, aber 76 der 168 RTX-4090-Angebote waren bereits vermietet, und der Median der übrigen 92 lag bei etwa 0,42 $.** PromptQuorum hat die Marktplatz-Angebotsdaten (3.157 Server, davon 1.523 nicht vermietet) a
+- Quelle: Marktplatz-Angebotsdaten von Clore.ai, gelesen am 23. Dezember 2026. Server mit mehreren GPUs desselben Modells wurden durch die GPU-Anzahl geteilt. Die Zeilen zu A100 und H100 beruhen auf sehr wenigen Angeboten.
+- Hinzu kommt Ihr Anteil an der Basisgebühr: ohne Proof-of-Holding 5 % bei On-Demand und 1,25 % bei Spot (die Hälfte der Basisgebühren von 10 % und 2,5 %).
+- Der [Kostenrechner-Leitfaden](https://docs.clore.ai/guides/getting-started/cost-calculator) von Clore.ai nennt geschätzte On-Demand-Preise für die RTX 4090 von 0,10 bis 0,15 $ pro Stunde und sagt, die Preise seien Schätzungen; die von PromptQuorum gelesenen Angebote lagen höher (niedrigster 0,17 $, 
+- Für die Entscheidung zwischen Mieten und Kaufen siehe [RTX 3090 kaufen oder mieten](/de/power-local-llm/rtx-3090-local-llm-buy-or-rent) und den [Kostenrechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026).
+- **Welches Modell passt, hängt vom VRAM der gemieteten GPU ab, nicht von Clore.ai.** Nutzen Sie die VRAM-Fakten aus den Spickzetteln von PromptQuorum: mit Q4_K_M braucht ein 7B-Modell etwa 5,5 GB, 14B etwa 9,5 GB, 32B etwa 20,5 GB und 70B etwa 44 GB; 70B braucht also eine 48-GB-Karte oder zwei GPUs (
+- Nutzen Sie ein Katalog-Image oder installieren Sie Ihren eigenen Stack per SSH: siehe [Ollama installieren](/de/local-llms/how-to-install-ollama) und [vLLM erklärt](/de/power-local-llm/vllm-explained). Die Docker-Image-Seite listet Community-Images für Ollama und vLLM; PromptQuorum hat kein Image ge
+- Große Karten sind knapp: Von 3.157 am 23. Dezember 2026 gelesenen Angeboten hatten 54 (1,7 %) mindestens 44 GB pro GPU, darunter 22 RTX PRO 6000 Blackwell, 6 A100 80 GB PCIe, 4 H100 NVL und 2 RTX A6000. Ein 70B-Modell mit Q4_K_M passt auch auf zwei 24-GB-GPUs eines Servers.
+- **Zahlungen und der Marktplatz lauten auf Krypto (CLORE und BTC, mit USD-Bezug über die Stablecoins USDT und USDC, laut Doku), die Hardware wird von Community-Hosts gestellt, und sensible Daten sollten dort nicht laufen.** Die folgenden Punkte stammen aus der Doku und den Nutzungsbedingungen von Clo
+- **Erstattungen und Entschädigung:** Fällt ein Server während der Miete aus, kann die Plattform laut FAQ je nach Umständen eine teilweise Entschädigung gewähren. Die Nutzungsbedingungen (Abschnitt 4.4) nennen Gebühren und Zahlungen „in der Regel nicht erstattungsfähig“, und Abschnitt 3.3 sagt, dass C
+- **Streitfälle und Haftung:** Die Nutzungsbedingungen (Stand März 2026) verlangen zuerst einen 30-tägigen informellen Einigungsversuch, danach ein verbindliches Schiedsverfahren mit Verzicht auf Sammelklagen (Abschnitt 12); die geltende Gerichtsbarkeit soll in einer späteren Fassung der Bedingungen f
+- **Identitätsprüfung:** Laut FAQ erfordert die Basisnutzung kein KYC, große Auszahlungen oder Compliance-Fälle können es aber erfordern; die Nutzungsbedingungen (Abschnitt 8) behalten sich KYC- und AML-Prüfungen jederzeit vor, und Abschnitt 2.3 schließt Einwohner von Ländern unter US-, EU- oder UN-Sa
+- **Unabhängige Bewertung:** SemiAnalysis ClusterMAX 2.0 (veröffentlicht am 6. November 2025) führt Clore unter „Underperforming“ und berichtet, beim Test habe es grundlegende Probleme bei der Kontoanmeldung gegeben; Clore könne schnell auf Bronze oder Silber steigen, wenn kritische Probleme (Sicherhe
+- **Betreiber:** Verzeichnisseiten wie [moge.ai](https://moge.ai/product/cloreai) und [AIPURE](https://aipure.ai/products/clore-ai) beschreiben Clore.ai als in Tschechien ansässig; die von PromptQuorum gelesenen Nutzungsbedingungen und Datenschutzerklärung nennen weder Firma noch Adresse noch Land.
+- Der Docker-Katalog listet Community-Images für Ollama und vLLM; eigene öffentliche Images sind erlaubt
+- Zahlungen laut Nutzungsbedingungen in der Regel nicht erstattungsfähig, Streitfälle gehen ins Schiedsverfahren; Einzahlungen über das falsche Netzwerk sind nicht wiederherstellbar
+- In SemiAnalysis ClusterMAX 2.0 (6. November 2025) als „Underperforming“ eingestuft
+- Wie PromptQuorum GPU-Cloud-Anbieter bewertet
+- **Vom Anbieter angegeben:** Gebühren, Einzahlungen, Auszahlungen, Mietarten, Proof-of-Holding, Docker-Images, Nutzungsbedingungen und Datenschutzerklärung, von clore.ai und docs.clore.ai, gelesen am 23. Dezember 2026.
+- **Angebotsdaten:** Preise, Anzahlen und Mietstatus stammen vom Angebots-Endpunkt der API von Clore.ai, gelesen am 23. Dezember 2026 (3.157 Server). Der [API-Leitfaden](https://docs.clore.ai/for-hosts/api) nennt für diesen Endpunkt einen API-Token-Header; die von PromptQuorum gesendete Anfrage enthie
+- **Unabhängig:** die SemiAnalysis-ClusterMAX-2.0-Bewertung von Clore (veröffentlicht am 6. November 2025) und der öffentliche Text des ClusterMAX-3.0-Artikels (September 2026).
+- **Nicht abgedeckt:** Preis- und Verfügbarkeitsverlauf, tatsächliche Host-Verfügbarkeit, Ollama- oder vLLM-Leistung, regionale Abdeckung.
+- Die Doku nennt eine Basisgebühr von 10 % auf On-Demand- und 2,5 % auf Spot-Aufträge, 50/50 zwischen Mieter und Host geteilt (gelesen am 23. Dezember 2026). Mieter zahlen keine Zusatzgebühr für Währungen in CLORE, BTC, USDT oder USDC. Proof-of-Holding kann die Basisgebühr um bis zu 50 % senken.
+- Die von PromptQuorum gelesene Doku und die Nutzungsbedingungen nennen nur Krypto: CLORE, BTC, USDT und USDC. Ein Blogbeitrag von Clore.ai vom 18. November 2025 erwähnt Kredit- und Debitkarten, doch PromptQuorum fand in Doku und Bedingungen keine Kartenoption.
+- Ja, als Katalog-Image oder per manueller Installation. Die Docker-Image-Seite (gelesen am 23. Dezember 2026) listet Community-Images für Ollama (`ollama/ollama`, Port 11434) und vLLM (`vllm/vllm-openai`, Port 8000) und erlaubt eigene öffentliche Images. Das Änderungsprotokoll vom Oktober 2026 vermer
+- Die FAQ sagt, die Plattform kann je nach Umständen eine teilweise Entschädigung gewähren, eine Entschädigung ist also nicht garantiert, und die Nutzungsbedingungen sichern keine Verfügbarkeit zu. Für Arbeit, die nicht unterbrochen werden darf, empfiehlt die Doku On-Demand-Mieten.
+- Was kostet die Miete einer RTX 4090 bei Clore.ai?
+- Am 23. Dezember 2026 las PromptQuorum 168 RTX-4090-Angebote: Das niedrigste lag bei etwa 0,17 $ pro GPU-Stunde vor Gebühren, der Median der 92 nicht vermieteten bei etwa 0,42 $. Hosts legen die Preise fest, und sie ändern sich ständig. Hinzu kommt Ihr Anteil an der Basisgebühr: ohne Proof-of-Holding
+- Was sagte SemiAnalysis über Clore.ai?
+- Die ClusterMAX-2.0-Bewertung von SemiAnalysis (veröffentlicht am 6. November 2025) stufte Clore als „Underperforming“ ein und berichtete, beim Test habe es grundlegende Probleme bei der Kontoanmeldung gegeben. Clore könne schnell auf Bronze oder Silber steigen, wenn kritische Probleme wie Sicherheit
+- Laut FAQ erfordert die Basisnutzung kein KYC, große Auszahlungen oder Compliance-Fälle können aber zu einer Identitätsprüfung führen. Die Nutzungsbedingungen (Abschnitt 8) behalten sich KYC- und AML-Prüfungen jederzeit vor und die Sperrung eines Kontos, bis sie abgeschlossen sind.
+- Warum nennen manche Clore.ai-Seiten eine Gebühr von 1,8 %?
+- Die FAQ auf der Clore.ai-Startseite nennt Gebühren von „1,8 % bis 2,5 %“ für Spot und „5 % bis 10 %“ für On-Demand-Aufträge, und ein Clore.ai-Blogbeitrag nennt Sätze „ab 1,8 %“. Die von PromptQuorum gelesene Gebührenseite nennt Basisgebühren von 2,5 % (Spot) und 10 % (On-Demand) bzw. 1,25 % und 5 % 
+- Clore.ai ist ein dezentraler GPU-Marktplatz mit Host-Preisen und Krypto-Zahlungen (CLORE, BTC, USDT, USDC). Die Doku nennt Basisgebühren von 10 % On-Demand und 2,5 % Spot, durch Proof-of-Holding um bis zu 50 % reduzierbar. Die Hardware gehört unabhängigen Hosts, daher sollten dort keine sensiblen Da
+- Avis sur Clore.ai (2026) : place de marché de GPU payée en crypto pour les LLM
+- Avis Clore.ai 2026 : place de marché GPU payée en crypto
+- Clore.ai est une place de marché décentralisée de GPU : des hôtes communautaires y listent leurs propres GPU, les locataires paient en crypto et la plateforme prélève une commission. C\'est l\'une des options du guide de PromptQuorum sur les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/
+- Avis Clore.ai 2026 : GPU communautaires payés en crypto. Frais On-Demand vs Spot (10 % / 2,5 %), Proof-of-Holding, dépôts et risques pour les LLM.
+- **Clore.ai est une place de marché GPU communautaire payée en crypto : frais de base de 10 % (On-Demand) et 2,5 % (Spot) selon la documentation. PromptQuorum la note 6,8/10 sans test pratique. Adaptée aux lots LLM tolérants aux pannes, pas aux données sensibles.** → [Voir Clore.ai](https://clore.ai/
+- Oui pour les expériences et les travaux tolérants aux pannes, non pour les données sensibles. Clore.ai liste des GPU fournis par des hôtes communautaires indépendants et prélève des frais de base de 10 % (On-Demand) ou de 2,5 % (Spot), selon sa documentation (lue le 23 décembre 2026). Les paiements 
+- Risque : hôtes communautaires, aucune garantie de disponibilité ni de protection des données, paiements en principe non remboursables selon les conditions
+- Méthode d\'évaluation de PromptQuorum
+- Frais documentés (10 % / 2,5 %) ; prix GPU lus le 23 déc. 2026 ; noté surtout sur les frais
+- Hôtes indépendants ; la doc dit que la fiabilité varie ; conditions sans garantie de disponibilité
+- Doc claire ; support par portail, e-mail, Discord, Telegram ; arbitrage, paiements en principe non remboursables
+- Évaluation de PromptQuorum déduite des pages officielles de Clore.ai (voir « Méthode d\'évaluation de PromptQuorum »). PromptQuorum n\'a ni loué ni testé de GPU sur Clore.ai pour cet avis.
+- Clore.ai est une place de marché de GPU pair à pair ; les hôtes fixent les prix, selon sa documentation (lue le 23 décembre 2026)
+- Conditions d\'utilisation (mises à jour en mars 2026) : paiements en principe non remboursables, litiges soumis à un arbitrage contraignant
+- SemiAnalysis ClusterMAX 2.0 (publié le 6 novembre 2025) classe Clore dans son niveau le plus bas, « Underperforming »
+- **Utilisez Clore.ai si vous êtes à l\'aise avec les paiements en crypto et que votre travail LLM peut survivre à la mise hors ligne d\'un hôte.** Son modèle de frais documenté est transparent : des frais de base de 10 % sur les commandes On-Demand et de 2,5 % sur les commandes Spot, avec des remises
+- **Clore.ai met en relation des propriétaires de GPU (hôtes) et des locataires ; les hôtes fixent leurs propres prix et les locataires filtrent la place de marché par modèle de GPU, prix, taille de disque, cœurs CPU, débit réseau et note du serveur.** La documentation décrit l\'offre comme un réseau 
+- Entraînement, rendu, production
+- Minage, lots, tests, travaux avec checkpoints
+- Source : [On-Demand vs Spot](https://docs.clore.ai/for-renters/on-demand-vs-spot), lue le 23 décembre 2026.
+- Les locations bare metal portent sur des durées fixes de 14 ou 30 jours à cinq ans, jusqu\'à 1 000 GPU par commande ; la [page bare metal](https://docs.clore.ai/for-renters/bare-metal-rental) décrit un paiement en Bitcoin ou en USDT/USDC.
+- Location partielle de GPU : sur les serveurs multi-GPU compatibles, les locataires On-Demand peuvent prendre une partie des GPU et paient au prorata (2 GPU sur 8 coûtent 2/8 du prix du serveur) ; les enchères Spot portent toujours sur le serveur entier.
+- La facturation se fait à la minute ; les hôtes fixent une durée de location maximale de 6 à 3 000 heures.
+- **Votre coût de locataire est le prix affiché par l\'hôte plus votre part des frais de base, et les prix des hôtes varient selon l\'offre (voir Prix des GPU listés ci-dessous).** Les chiffres de frais ci-dessous proviennent de la documentation officielle de Clore.ai, lue le 23 décembre 2026.
+- 0 % en CLORE ; 15 % en BTC, USDT, USDC
+- [Structure des frais](https://docs.clore.ai/for-renters/fee-structure)
+- On-Demand 0,5 CLORE, Spot 0,05 CLORE
+- [Structure des frais](https://docs.clore.ai/for-renters/fee-structure)
+- **Remboursements :** la page des dépôts ne couvre pas les règles de remboursement. Les conditions d\'utilisation (mises à jour en mars 2026, section 4.4) disent que les frais et paiements ne sont « en principe pas remboursables » et que d\'éventuels remboursements relèvent de la décision de Clore.ai
+- **Exemple chiffré, On-Demand et Spot :** 10 CLORE par jour pendant 7 jours font 70 CLORE avant frais ; selon la documentation, On-Demand donne 77 CLORE et Spot 71,75 CLORE (environ 6,8 % de moins).
+- **Autres chiffres de frais :** la FAQ de la page d\'accueil de Clore.ai cite des frais de « 1,8 % à 2,5 % » pour Spot et de « 5 % à 10 % » pour On-Demand, et ne nomme que CLORE et BTC comme devises. La page des frais ci-dessus indique 2,5 % (Spot) et 10 % (On-Demand), ou 1,25 % et 5 % avec la Proof-
+- Prix des GPU listés le 23 décembre 2026
+- **Les hôtes listaient une RTX 4090 à un prix minimal d\'environ 0,17 $ par heure de GPU avant frais, mais 76 des 168 offres RTX 4090 étaient déjà louées, et la médiane des 92 autres était d\'environ 0,42 $.** PromptQuorum a lu les données des offres de la place de marché (3 157 serveurs, dont 1 523 
+- Source : données des offres de la place de marché Clore.ai, lues le 23 décembre 2026. Les serveurs avec plusieurs GPU du même modèle sont divisés par leur nombre de GPU. Les lignes A100 et H100 reposent sur très peu d\'offres.
+- Ajoutez votre part des frais de base : sans Proof-of-Holding, 5 % sur On-Demand et 1,25 % sur Spot (la moitié des frais de base de 10 % et 2,5 %).
+- Le [guide du calculateur de coûts](https://docs.clore.ai/guides/getting-started/cost-calculator) de Clore.ai donne des tarifs On-Demand estimés pour la RTX 4090 de 0,10 à 0,15 $ par heure et précise que ses prix sont des estimations ; les offres lues par PromptQuorum étaient plus élevées (minimum 0,
+- Pour choisir entre louer et acheter, voir [acheter ou louer une RTX 3090](/fr/power-local-llm/rtx-3090-local-llm-buy-or-rent) et le [calculateur achat ou location](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026).
+- **Le modèle qui tient dépend de la VRAM du GPU loué, pas de Clore.ai.** Utilisez les données de VRAM des aide-mémoire de PromptQuorum : en Q4_K_M, un modèle 7B demande environ 5,5 Go, un 14B environ 9,5 Go, un 32B environ 20,5 Go et un 70B environ 44 Go ; un 70B exige donc une carte de 48 Go ou deux
+- Utilisez une image du catalogue ou installez votre propre pile en SSH : voir [installer Ollama](/fr/local-llms/how-to-install-ollama) et [vLLM expliqué](/fr/power-local-llm/vllm-explained). La page des images Docker liste des images communautaires Ollama et vLLM ; PromptQuorum n\'a lancé aucune imag
+- Les grosses cartes sont rares : sur 3 157 offres lues le 23 décembre 2026, 54 (1,7 %) avaient 44 Go ou plus par GPU, dont 22 RTX PRO 6000 Blackwell, 6 A100 80 Go PCIe, 4 H100 NVL et 2 RTX A6000. Un 70B en Q4_K_M peut aussi tenir sur deux GPU de 24 Go d\'un même serveur.
+- **Les paiements et la place de marché sont libellés en crypto (CLORE et BTC, avec une exposition au dollar via les stablecoins USDT et USDC, selon sa documentation), le matériel est fourni par des hôtes communautaires, et les données sensibles ne doivent pas y être exécutées.** Les points ci-dessous
+- **Remboursements et compensation :** si un serveur passe hors ligne en cours de location, la plateforme peut accorder, d\'après la FAQ, une compensation partielle selon les circonstances. Les conditions d\'utilisation (section 4.4) disent que les frais et paiements sont « en principe non remboursabl
+- **Litiges et responsabilité :** les conditions d\'utilisation (mises à jour en mars 2026) exigent d\'abord une tentative amiable de 30 jours, puis un arbitrage contraignant avec renonciation aux actions collectives (section 12) ; la juridiction applicable doit être « déterminée » dans une version ul
+- **Vérification d\'identité :** la FAQ indique que l\'usage de base n\'exige pas de KYC, mais que les retraits importants ou les cas de conformité peuvent en exiger ; les conditions (section 8) se réservent le droit d\'exiger des vérifications KYC et LCB-FT à tout moment, et la section 2.3 exclut les
+- **Évaluation indépendante :** SemiAnalysis ClusterMAX 2.0 (publié le 6 novembre 2025) classe Clore sous « Underperforming » et rapporte que, lors du test, l\'ouverture d\'un compte a posé des problèmes de base ; Clore pourrait monter rapidement à Bronze ou Silver si des problèmes critiques (attestat
+- **Exploitant :** des annuaires comme [moge.ai](https://moge.ai/product/cloreai) et [AIPURE](https://aipure.ai/products/clore-ai) décrivent Clore.ai comme tchèque ; les conditions d\'utilisation et la politique de confidentialité lues par PromptQuorum ne nomment aucune société, adresse ni pays.
+- Le catalogue Docker liste des images communautaires Ollama et vLLM ; les images publiques personnalisées sont autorisées
+- Paiements en principe non remboursables et litiges soumis à arbitrage selon les conditions ; les dépôts sur le mauvais réseau sont irrécupérables
+- Classé « Underperforming » dans SemiAnalysis ClusterMAX 2.0 (6 novembre 2025)
+- **Comparaison la plus proche entre places de marché :** [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review), une autre place de marché alimentée par des hôtes.
+- **Pods gérés et serverless :** [avis sur Runpod](/fr/power-local-llm/runpod-review).
+- Comment PromptQuorum évalue les fournisseurs de GPU cloud
+- **PromptQuorum n\'a pas loué de GPU chez Clore.ai pour cet avis ; il repose sur les pages officielles du fournisseur.**
+- **Déclaré par le fournisseur :** frais, dépôts, retraits, types de location, Proof-of-Holding, images Docker, conditions d\'utilisation et politique de confidentialité, tirés de clore.ai et docs.clore.ai, lus le 23 décembre 2026.
+- **Données des offres :** les prix, les nombres et l\'état de location viennent du point d\'accès des offres de l\'API de Clore.ai, lu le 23 décembre 2026 (3 157 serveurs). Le [guide de l\'API](https://docs.clore.ai/for-hosts/api) mentionne un en-tête de jeton d\'API pour ce point d\'accès ; la requê
+- **Indépendant :** l\'évaluation ClusterMAX 2.0 de SemiAnalysis sur Clore (publiée le 6 novembre 2025) et le texte public de l\'article ClusterMAX 3.0 (septembre 2026).
+- **Non couvert :** évolution des prix et de la disponibilité, disponibilité réelle des hôtes, performances d\'Ollama ou de vLLM, couverture régionale.
+- La documentation indique des frais de base de 10 % sur les commandes On-Demand et de 2,5 % sur les commandes Spot, répartis 50/50 entre locataire et hôte (lue le 23 décembre 2026). Les locataires ne paient aucun frais de devise supplémentaire en CLORE, BTC, USDT ou USDC. La Proof-of-Holding peut réd
+- La documentation et les conditions d\'utilisation lues par PromptQuorum ne listent que de la crypto : CLORE, BTC, USDT et USDC. Un article du blog de Clore.ai du 18 novembre 2025 mentionne les cartes de crédit et de débit, mais PromptQuorum n\'a trouvé aucune option de carte dans la documentation ni
+- Oui, avec une image du catalogue ou une installation manuelle. La page des images Docker (lue le 23 décembre 2026) liste des images communautaires pour Ollama (`ollama/ollama`, port 11434) et vLLM (`vllm/vllm-openai`, port 8000) et autorise des images publiques personnalisées. Le journal des modific
+- La FAQ indique que la plateforme peut accorder une compensation partielle selon les circonstances : la compensation n\'est donc pas garantie, et les conditions d\'utilisation n\'indiquent aucune garantie de disponibilité. Pour les travaux qui ne doivent pas être interrompus, la documentation recomma
+- Les deux sont des places de marché avec des GPU fournis par des hôtes. Clore.ai est bâti autour des paiements en crypto et d\'un jeton CLORE avec des remises Proof-of-Holding. Voir l\'[avis sur Vast.ai](/fr/power-local-llm/vast-ai-review) pour son modèle et ses tarifs.
+- Combien coûte la location d\'une RTX 4090 sur Clore.ai ?
+- Le 23 décembre 2026, PromptQuorum a lu 168 offres RTX 4090 : la plus basse était d\'environ 0,17 $ par heure de GPU avant frais, et la médiane des 92 offres non louées d\'environ 0,42 $. Les hôtes fixent les prix et ils changent en permanence. Ajoutez votre part des frais de base : sans Proof-of-Hol
+- Qu\'a dit SemiAnalysis de Clore.ai ?
+- L\'évaluation ClusterMAX 2.0 de SemiAnalysis (publiée le 6 novembre 2025) a classé Clore « Underperforming » et rapporte que, lors du test, l\'ouverture d\'un compte a posé des problèmes de base. Clore pourrait monter rapidement à Bronze ou Silver si des problèmes critiques comme l\'attestation de s
+- Clore.ai exige-t-il un KYC ?
+- La FAQ indique que l\'usage de base n\'exige pas de KYC, mais que les retraits importants ou les cas de conformité peuvent mener à une vérification d\'identité. Les conditions d\'utilisation (section 8) se réservent le droit d\'exiger des vérifications KYC et LCB-FT à tout moment et de suspendre un 
+- Pourquoi certaines pages de Clore.ai citent-elles des frais de 1,8 % ?
+- La FAQ de la page d\'accueil de Clore.ai cite des frais de « 1,8 % à 2,5 % » pour Spot et de « 5 % à 10 % » pour On-Demand, et un article du blog de Clore.ai évoque des taux « à partir de 1,8 % ». La page des frais lue par PromptQuorum indique des frais de base de 2,5 % (Spot) et de 10 % (On-Demand)
+- [Avis sur Vast.ai](/fr/power-local-llm/vast-ai-review) : l\'alternative la plus proche en place de marché
+- [Avis sur Runpod](/fr/power-local-llm/runpod-review) : pods gérés et serverless
+- Avis sur Clore.ai (2026) : place de marché de GPU payée en crypto pour les LLM
+- Clore.ai est une place de marché décentralisée de GPU avec des prix fixés par les hôtes et des paiements en crypto (CLORE, BTC, USDT, USDC). Sa documentation indique des frais de base de 10 % On-Demand et de 2,5 % Spot, réductibles jusqu\'à 50 % avec la Proof-of-Holding. Le matériel appartient à des
+- Clore.ai es un marketplace descentralizado de GPUs: hosts de la comunidad listan sus propias GPUs, los inquilinos pagan en cripto y la plataforma cobra una comisión. Es una de varias opciones de la guía de PromptQuorum sobre los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-
+- **Clore.ai es un marketplace comunitario de GPUs con pagos en cripto y, según sus docs, comisión base del 10% (On-Demand) y 2,5% (Spot). PromptQuorum le da 6,8/10 sin prueba práctica. Sirve para lotes de LLM tolerantes a fallos, no para datos sensibles.** → [Consulta Clore.ai](https://clore.ai/)
+- Sí para experimentos y trabajos tolerantes a fallos, no para datos sensibles. Clore.ai lista GPUs aportadas por hosts independientes de la comunidad y cobra una comisión base del 10% (On-Demand) o del 2,5% (Spot), según sus docs (leído el 23 de diciembre de 2026). Los pagos y saldos están denominado
+- Riesgo: hosts de la comunidad, sin garantía de disponibilidad ni de protección de datos, pagos en general no reembolsables según los Términos
+- Comisiones documentadas (10% / 2,5%); precios de GPU leídos el 23 dic. 2026; puntuado sobre todo por comisiones
+- Hosts independientes; los docs dicen que varía; los Términos no garantizan disponibilidad
+- Docs claros; soporte por portal, correo, Discord y Telegram; arbitraje, pagos en general no reembolsables
+- Valoración de PromptQuorum derivada de las páginas oficiales de Clore.ai (consulta "Cómo evalúa PromptQuorum"). PromptQuorum no alquiló ni hizo benchmarks de GPUs en Clore.ai para este análisis.
+- Clore.ai es un marketplace de GPUs entre pares; los hosts fijan los precios, según sus docs (leído el 23 de diciembre de 2026)
+- Términos de servicio (última actualización: marzo de 2026): los pagos en general no son reembolsables y las disputas van a arbitraje vinculante
+- SemiAnalysis ClusterMAX 2.0 (publicado el 6 de noviembre de 2025) sitúa a Clore en su nivel más bajo, "Underperforming"
+- **Usa Clore.ai si te sientes cómodo con los pagos en cripto y tu trabajo con LLMs puede sobrevivir a que un host se desconecte.** Su modelo de comisiones documentado es transparente: una comisión base del 10% en pedidos On-Demand y del 2,5% en pedidos Spot, con descuentos de Proof-of-Holding encima.
+- **Clore.ai conecta a propietarios de GPUs (hosts) con inquilinos; los hosts fijan sus propios precios y los inquilinos filtran el marketplace por modelo de GPU, precio, tamaño de disco, núcleos de CPU, velocidad de red y valoración del servidor.** Los docs describen la oferta como una red entre pare
+- Entrenamiento, renderizado, producción
+- Minería, lotes, pruebas, trabajos con checkpoints
+- Fuente: [On-Demand vs Spot](https://docs.clore.ai/for-renters/on-demand-vs-spot), leída el 23 de diciembre de 2026.
+- Los alquileres bare-metal son por plazos fijos de 14 o 30 días hasta cinco años, con hasta 1.000 GPUs por pedido; la [página bare-metal](https://docs.clore.ai/for-renters/bare-metal-rental) describe un pago en Bitcoin o USDT/USDC.
+- Alquiler parcial de GPU: en servidores multi-GPU compatibles, los inquilinos On-Demand pueden tomar solo parte de las GPUs y pagan en proporción (2 de 8 GPUs cuestan 2/8 del precio del servidor); las pujas Spot siempre son por el servidor entero.
+- La facturación es por minuto; los hosts fijan una duración máxima de alquiler de 6 a 3.000 horas.
+- **Tu coste como inquilino es el precio listado por el host más tu parte de la comisión base, y los precios de los hosts varían según el anuncio (consulta Precios de GPU listados más abajo).** Las cifras de comisiones de abajo proceden de los docs oficiales de Clore.ai, leídos el 23 de diciembre de 2
+- 0% en CLORE; 15% en BTC, USDT, USDC
+- [Estructura de comisiones](https://docs.clore.ai/for-renters/fee-structure)
+- Comisión por crear pedido
+- On-Demand 0,5 CLORE, Spot 0,05 CLORE
+- [Estructura de comisiones](https://docs.clore.ai/for-renters/fee-structure)
+- **Reembolsos:** la página de depósitos no cubre las reglas de reembolso. Los Términos de servicio (última actualización: marzo de 2026, sección 4.4) dicen que todas las comisiones y pagos "generally non-refundable" (en general no son reembolsables) y que los reembolsos, si los hay, dependen de Clore
+- **Ejemplo de los docs, On-Demand y Spot:** 10 CLORE al día durante 7 días son 70 CLORE antes de comisiones; On-Demand suma 77 CLORE y Spot 71,75 CLORE (un 6,8% menos aproximadamente).
+- **Otras cifras de comisiones:** la FAQ de la página de inicio de Clore.ai cita comisiones de "1,8% a 2,5%" para Spot y "5% a 10%" para On-Demand, y nombra solo CLORE y BTC como divisas. La página de comisiones de arriba indica 2,5% (Spot) y 10% (On-Demand), o 1,25% y 5% con Proof-of-Holding máximo. 
+- Precios de GPU listados el 23 de diciembre de 2026
+- **Los hosts listaban una RTX 4090 a un precio mínimo de unos $0,17 por hora de GPU antes de comisiones, pero 76 de los 168 anuncios de RTX 4090 ya estaban alquilados, y la mediana de los otros 92 era de unos $0,42.** PromptQuorum leyó los datos de anuncios del marketplace (3.157 servidores, 1.523 si
+- Fuente: datos de anuncios del marketplace de Clore.ai, leídos el 23 de diciembre de 2026. Los servidores con varias GPUs del mismo modelo se dividen por su número de GPUs. Las filas de A100 y H100 se basan en muy pocos anuncios.
+- Suma tu parte de la comisión base: sin Proof-of-Holding, 5% en On-Demand y 1,25% en Spot (la mitad de las comisiones base del 10% y del 2,5%).
+- La [guía de la calculadora de costes](https://docs.clore.ai/guides/getting-started/cost-calculator) de Clore.ai da tarifas On-Demand estimadas para la RTX 4090 de $0,10 a $0,15 por hora y dice que sus precios son estimaciones; los anuncios que leyó PromptQuorum eran más altos (mínimo $0,17, mediana 
+- Para decidir entre alquilar y comprar, consulta [comprar o alquilar una RTX 3090](/es/power-local-llm/rtx-3090-local-llm-buy-or-rent) y la [calculadora de comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026).
+- **Qué modelo cabe depende de la VRAM de la GPU que alquiles, no de Clore.ai.** Usa los datos de VRAM de las hojas de referencia de PromptQuorum: en Q4_K_M, un modelo de 7B necesita unos 5,5 GB, 14B unos 9,5 GB, 32B unos 20,5 GB y 70B unos 44 GB, así que 70B necesita una tarjeta de 48 GB o dos GPUs (
+- Usa una imagen del catálogo o instala tu propia pila por SSH: consulta [cómo instalar Ollama](/es/local-llms/how-to-install-ollama) y [vLLM explicado](/es/power-local-llm/vllm-explained). La página de imágenes Docker lista imágenes de la comunidad de Ollama y vLLM; PromptQuorum no lanzó ninguna imag
+- Las tarjetas grandes escasean: de 3.157 anuncios leídos el 23 de diciembre de 2026, 54 (1,7%) tenían 44 GB o más por GPU, entre ellos 22 RTX PRO 6000 Blackwell, 6 A100 80 GB PCIe, 4 H100 NVL y 2 RTX A6000. Un 70B en Q4_K_M también cabe en dos GPUs de 24 GB de un mismo servidor.
+- **Los pagos y el marketplace están denominados en cripto (CLORE y BTC, con exposición al USD mediante las stablecoins USDT y USDC, según sus docs), el hardware lo aportan hosts de la comunidad y los datos sensibles no deben ejecutarse ahí.** Los puntos de abajo proceden de los docs y los Términos de
+- **Reembolsos y compensación:** si un servidor se desconecta a mitad de alquiler, la FAQ dice que la plataforma "may provide partial compensation depending on circumstances". Los Términos de servicio (sección 4.4) califican las comisiones y pagos de "generally non-refundable" (en general no reembolsa
+- **Disputas y responsabilidad:** los Términos (última actualización: marzo de 2026) exigen primero un intento informal de 30 días y después arbitraje vinculante con renuncia a demandas colectivas (sección 12); la jurisdicción aplicable se "determinará" en una versión posterior de los Términos (12.5).
+- **Verificación de identidad:** la FAQ dice que el uso básico no requiere KYC, pero que las retiradas grandes o los casos de cumplimiento pueden requerirlo; los Términos (sección 8) se reservan el derecho de exigir verificación KYC y AML en cualquier momento, y la sección 2.3 excluye a residentes de 
+- **Valoración independiente:** SemiAnalysis ClusterMAX 2.0 (publicado el 6 de noviembre de 2025) incluye a Clore en "Underperforming" e indica que durante las pruebas hubo problemas básicos para registrar una cuenta; añade que Clore podría subir rápidamente a Bronze o Silver si se corrigen problemas 
+- **Operador:** directorios como [moge.ai](https://moge.ai/product/cloreai) y [AIPURE](https://aipure.ai/products/clore-ai) describen Clore.ai como una empresa con sede en Chequia; los Términos y la Política de privacidad que leyó PromptQuorum no nombran ninguna empresa, dirección ni país.
+- El catálogo Docker lista imágenes de la comunidad de Ollama y vLLM; se permiten imágenes públicas propias
+- Pagos en general no reembolsables y disputas a arbitraje según los Términos; los depósitos a la red equivocada no se pueden recuperar
+- Clasificado como "Underperforming" en SemiAnalysis ClusterMAX 2.0 (6 de noviembre de 2025)
+- Cómo evalúa PromptQuorum a los proveedores de GPU en la nube
+- **Declarado por el proveedor:** comisiones, depósitos, retiradas, tipos de alquiler, Proof-of-Holding, imágenes Docker, Términos de servicio y Política de privacidad, de clore.ai y docs.clore.ai, leídos el 23 de diciembre de 2026.
+- **Datos de anuncios:** los precios, recuentos y estado de alquiler proceden del endpoint de anuncios de la API de Clore.ai, leído el 23 de diciembre de 2026 (3.157 servidores). La [guía de la API](https://docs.clore.ai/for-hosts/api) indica una cabecera con token de API para ese endpoint; la solicit
+- **Independiente:** la valoración ClusterMAX 2.0 de SemiAnalysis sobre Clore (publicada el 6 de noviembre de 2025) y el texto público del artículo de ClusterMAX 3.0 (septiembre de 2026).
+- **No cubierto:** evolución de precios y disponibilidad, tiempo de actividad real de los hosts, rendimiento de Ollama o vLLM, cobertura regional.
+- Los docs indican una comisión base del 10% en pedidos On-Demand y del 2,5% en pedidos Spot, repartida 50/50 entre inquilino y host (leído el 23 de diciembre de 2026). Los inquilinos no pagan comisión extra de divisa en CLORE, BTC, USDT ni USDC. Proof-of-Holding puede reducir la comisión base hasta u
+- Los docs y los Términos de servicio que leyó PromptQuorum listan solo cripto: CLORE, BTC, USDT y USDC. Una entrada del blog de Clore.ai del 18 de noviembre de 2025 menciona tarjetas de crédito y débito, pero PromptQuorum no encontró ninguna opción de tarjeta en los docs ni en los Términos.
+- Sí, con una imagen del catálogo o con instalación manual. La página de imágenes Docker (leída el 23 de diciembre de 2026) lista imágenes de la comunidad de Ollama (`ollama/ollama`, puerto 11434) y vLLM (`vllm/vllm-openai`, puerto 8000) y permite imágenes públicas propias. El registro de cambios de o
+- La FAQ dice que la plataforma "may provide partial compensation depending on circumstances", así que la compensación no está garantizada, y los Términos de servicio no indican ninguna garantía de disponibilidad. Para trabajo que no se puede interrumpir, los docs recomiendan alquileres On-Demand.
+- ¿Cuánto cuesta alquilar una RTX 4090 en Clore.ai?
+- El 23 de diciembre de 2026 PromptQuorum leyó 168 anuncios de RTX 4090: el más bajo era de unos $0,17 por hora de GPU antes de comisiones y la mediana de los 92 sin alquilar, de unos $0,42. Los hosts fijan los precios y cambian constantemente. Suma tu parte de la comisión base: sin Proof-of-Holding, 
+- ¿Qué dijo SemiAnalysis sobre Clore.ai?
+- La valoración ClusterMAX 2.0 de SemiAnalysis (publicada el 6 de noviembre de 2025) clasificó a Clore como "Underperforming" e indicó que durante las pruebas hubo problemas básicos para registrar una cuenta. Añadió que Clore podría subir rápidamente a Bronze o Silver si se corrigen problemas críticos
+- La FAQ dice que el uso básico no requiere KYC, pero que las retiradas grandes o los casos de cumplimiento pueden llevar a una verificación de identidad. Los Términos de servicio (sección 8) se reservan el derecho de exigir verificación KYC y AML en cualquier momento y de suspender una cuenta hasta c
+- ¿Por qué algunas páginas de Clore.ai citan una comisión del 1,8%?
+- La FAQ de la página de inicio de Clore.ai cita comisiones de "1,8% a 2,5%" para Spot y "5% a 10%" para On-Demand, y una entrada del blog de Clore.ai habla de tarifas "desde 1,8%". La página de comisiones que leyó PromptQuorum indica comisiones base de 2,5% (Spot) y 10% (On-Demand), o 1,25% y 5% con 
+- Clore.ai es un marketplace descentralizado de GPUs con precios fijados por los hosts y pagos en cripto (CLORE, BTC, USDT, USDC). Sus docs indican comisiones base del 10% On-Demand y del 2,5% Spot, reducibles hasta un 50% con Proof-of-Holding. El hardware pertenece a hosts independientes, así que los
+- Clore.aiは分散型のGPUマーケットプレイスです。コミュニティのホストが自分のGPUを出品し、利用者は暗号資産で支払い、プラットフォームが手数料を取ります。[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)の比較で取り上げる選択肢の1つで、このグループの中で暗号資産決済（CLORE、ビットコイン、ステーブルコイン）を軸に作られたプロバイダーです。公式ドキュメント（[docs.clore.ai](https://docs.clore.ai)）には、基本手数料がオンデマンド注文で10%、スポット注文で2.5%とあ
+- **Clore.aiは、暗号資産で支払うコミュニティGPUマーケットプレイスです。ドキュメントでは基本手数料はオンデマンド10%、スポット2.5%とされています。** PromptQuorumの評価は総合6.8/10（実機テストではなくドキュメントに基づく）。障害に強いLLMのバッチ処理には向きますが、機微なデータには向きません。→ [Clore.aiを確認](https://clore.ai/)
+- 実験や障害に強いジョブには適していますが、機微なデータには向きません。Clore.aiは独立したコミュニティホストが提供するGPUを掲載し、ドキュメント（2026年12月23日に読み取り）によると、基本手数料はオンデマンドで10%、スポットで2.5%です。支払いと残高は暗号資産建てで、CLORE、ビットコイン、またはEthereumかBNB Chain上のUSDT/USDCステーブルコインです。オンデマンドのレンタルは中断されませんが、スポットのレンタルは他の利用者に高い入札で上回られると終了します。注文が終了するとコンテナのデータは失われ、利用規約では支払いは原則として返金不可とされています
+- リスク：コミュニティホスト、稼働やデータ保護の保証なし、利用規約では支払いは原則として返金不可
+- 手数料は明記（10%／2.5%）。出品GPU価格は2026年12月23日に読み取り。主に手数料で評価
+- 独立ホスト。信頼性は変動すると記載。利用規約に稼働保証なし
+- 資料は明確。サポートはポータル、メール、Discord、Telegram。利用規約は仲裁、原則返金不可
+- PromptQuorumの評価で、Clore.aiの公式ページ（「PromptQuorumの評価方法」を参照）に基づきます。PromptQuorumは、このレビューのためにClore.ai上でGPUを借りたりベンチマークしたりしていません。
+- Clore.aiはピアツーピアのGPUマーケットプレイスで、ドキュメントによると価格はホストが設定します（2026年12月23日に読み取り）
+- 利用規約（2026年3月更新）：支払いは原則として返金不可で、紛争は拘束力のある仲裁に付されます
+- SemiAnalysisのClusterMAX 2.0（2025年11月6日公開）は、Cloreを最下位の区分「Underperforming」に分類しています
+- **暗号資産での支払いに抵抗がなく、LLM作業がホストのオフラインに耐えられるなら、Clore.aiを使う価値があります。** 文書化された手数料モデルは明快で、オンデマンド注文に10%、スポット注文に2.5%の基本手数料がかかり、その上にProof-of-Holdingの割引があります。トレードオフは信頼性です。ホストは独立した運営者で、ドキュメントには障害後の補償は保証されないとあり、注文が終了するとコンテナのデータは消えます。\n\n第三者の見方も慎重です。SemiAnalysisのClusterMAX 2.0の評価（2025年11月6日公開）は、Cloreを最下位の区分「Underpe
+- **Clore.aiはGPUの所有者（ホスト）と利用者をつなぎます。ホストが自分で価格を設定し、利用者はGPUモデル、価格、ディスク容量、CPUコア数、ネットワーク速度、サーバー評価でマーケットプレイスを絞り込みます。** ドキュメントは、供給元を独立したホストのピアツーピアネットワークと説明し、サーバー評価を絞り込み条件として提供しています。その算出方法はドキュメントに説明がなく、FAQはホストのダウンタイムが評価を下げると述べています。接続はSSH（`ssh root@<IP> -p <PORT>`）で行い、多くのイメージにJupyterが含まれます。\n\nドキュメントの[Dockerイ
+- マイニング、バッチ、テスト、チェックポイント付きジョブ
+- 出典：[オンデマンドとスポット](https://docs.clore.ai/for-renters/on-demand-vs-spot)、2026年12月23日に読み取り。
+- ベアメタルのレンタルは14日または30日から最長5年までの固定期間で、1注文あたり最大1,000 GPUまで可能です。[ベアメタルのページ](https://docs.clore.ai/for-renters/bare-metal-rental)には、ビットコインまたはUSDT/USDCでの支払いが記載されています。
+- GPUの部分レンタル：対応するマルチGPUサーバーでは、オンデマンドの利用者がGPUの一部だけを借り、台数に応じて支払います（8枚中2枚ならサーバー価格の2/8）。スポットの入札は常にサーバー全体が対象です。
+- 課金は分単位で、ホストは最大レンタル期間を6〜3,000時間で設定します。
+- **利用者の負担は、ホストの掲載価格に基本手数料の自分の負担分を加えたものです。ホストの価格は出品ごとに異なります（下の「出品中のGPU価格」を参照）。** 以下の手数料の数値はClore.aiの公式ドキュメント（2026年12月23日に読み取り）によるものです。
+- CLOREは0%、BTC、USDT、USDCは15%
+- [手数料体系](https://docs.clore.ai/for-renters/fee-structure)
+- オンデマンド0.5 CLORE、スポット0.05 CLORE
+- [手数料体系](https://docs.clore.ai/for-renters/fee-structure)
+- **返金：** 入金のページには返金ルールの記載がありません。利用規約（2026年3月更新、4.4項）は、すべての手数料と支払いは「generally non-refundable」（原則として返金不可）で、返金があるとしてもClore.aiの裁量による個別対応だと述べています。下の「リスクと信頼性」をご覧ください。
+- **ドキュメントの計算例（オンデマンドとスポット）：** 1日10 CLOREを7日間借りると手数料前で70 CLOREです。ドキュメントによると、オンデマンドは合計77 CLORE、スポットは71.75 CLORE（約6.8%安い）です。
+- **そのほかの手数料の数値：** Clore.aiのトップページのFAQは、スポットの手数料を「1.8%〜2.5%」、オンデマンドを「5%〜10%」とし、通貨はCLOREとBTCのみを挙げています。上の手数料ページは2.5%（スポット）と10%（オンデマンド）、またはProof-of-Holdingが最大の場合は1.25%と5%としています。PromptQuorumは、このページから1.8%を導き出せませんでした。
+- **ホストはRTX 4090を手数料前で1GPU時間あたり最安約0.17ドルで出品していましたが、168件のRTX 4090の出品のうち76件はすでにレンタル中で、残り92件の中央値は約0.42ドルでした。** PromptQuorumは、マーケットプレイスの出品データ（3,157台のサーバー、うち1,523台が未レンタル）を2026年12月23日にClore.aiのAPIから読み取りました。価格は、出品された1日あたりの価格から換算した1GPU時間あたりの米ドルで、基本手数料の前の金額です。ホストの出品であり、PromptQuorumが実際に借りたものではなく、常に変動します。
+- 出典：Clore.aiのマーケットプレイスの出品データ（2026年12月23日に読み取り）。同じモデルのGPUを複数搭載するサーバーは、GPU数で割っています。A100とH100の行は、ごく少数の出品に基づきます。
+- 基本手数料の自分の負担分が加わります。Proof-of-Holdingなしでは、オンデマンドで5%、スポットで1.25%です（基本手数料10%と2.5%の半分）。
+- Clore.aiの[コスト計算ガイド](https://docs.clore.ai/guides/getting-started/cost-calculator)は、RTX 4090のオンデマンド料金を1時間あたり0.10〜0.15ドルと見積もり、価格は推定だとしています。PromptQuorumが読み取った出品はそれより高く、最安は0.17ドル、未レンタルのサーバーの中央値は0.42ドルでした。
+- 借りるか買うかの判断には、[RTX 3090：購入かレンタルか](/ja/power-local-llm/rtx-3090-local-llm-buy-or-rent)と[購入とレンタルの計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)をご覧ください。
+- **どのモデルが動くかは、Clore.aiではなく、借りるGPUのVRAMで決まります。** PromptQuorumのチートシートのVRAM情報を使います。Q4_K_Mでは、7Bモデルは約5.5GB、14Bは約9.5GB、32Bは約20.5GB、70Bは約44GBが必要なため、70Bには48GBカードか2枚のGPUが必要です（[DeepSeek-R1蒸留モデルのVRAMチートシート](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)）。Clore.aiのマーケットプレイスはホストが出品するリアルタイムのため、計画前に実際に借りられるカ
+- カタログのイメージを使うか、SSH経由で自分の環境をインストールします。[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)と[vLLMの解説](/ja/power-local-llm/vllm-explained)をご覧ください。Dockerイメージのページには、OllamaとvLLMのコミュニティイメージが載っていますが、PromptQuorumはどのイメージも起動していません。
+- 大容量のカードは少数です。2026年12月23日に読み取った3,157件の出品のうち、1GPUあたり44GB以上は54件（1.7%）で、内訳はRTX PRO 6000 Blackwellが22件、A100 80 GB PCIeが6件、H100 NVLが4件、RTX A6000が2件でした。Q4_K_Mの70Bは、1台のサーバーの24GB GPU 2枚でも動かせます。
+- **支払いとマーケットプレイスは暗号資産建て（ドキュメントによると、CLOREとBTC、およびUSDTとUSDCのステーブルコイン経由のUSD建ての価値）で、ハードウェアはコミュニティホストが提供し、機微なデータはそこで動かすべきではありません。** 以下の点は、Clore.aiのドキュメントと利用規約（2026年12月23日に読み取り）、および第三者による1件の評価によるものです。
+- **返金と補償：** レンタル中にサーバーがオフラインになった場合、FAQによるとプラットフォームは「may provide partial compensation depending on circumstances」としています。利用規約（4.4項）は手数料と支払いを「generally non-refundable」（原則として返金不可）とし、3.3項は、掲載サーバーの可用性、信頼性、稼働時間をClore.aiが保証しないと述べています。FAQによると、キャンセル時に問題の説明を添えると、チームが調査します。
+- **紛争と責任：** 利用規約（2026年3月更新）は、まず30日間の非公式な解決の試みを求め、その後は集団訴訟の放棄を伴う拘束力のある仲裁に進むとしています（12項）。準拠する管轄は、利用規約の今後の版で定めるとされています（12.5）。責任の上限は、手数料の3か月分または100米ドルのいずれか大きい額（10.3）で、データの損失やサーバーの停止については責任を負わないとされています（10.2）。
+- **本人確認：** FAQによると、基本的な利用にKYCは不要ですが、大きな出金やコンプライアンス上のケースでは求められる場合があります。利用規約（8項）は、いつでもKYCとAMLの確認を求める権利を留保し、2.3項は、米国、EU、国連の制裁対象国の居住者を除外しています。
+- **第三者の評価：** SemiAnalysisのClusterMAX 2.0（2025年11月6日公開）は、Cloreを「Underperforming」に分類し、テスト中にアカウント登録の基本的な問題があったと述べています。また、重要な問題（セキュリティ証明、最新のGPUなど）が解消されれば、BronzeやSilverに急速に上がり得るとしています。ClusterMAXはGPUクラウドをクラスターとして評価しており、マーケットプレイスで単体のGPUを借りる利用者は、これらの基準の重みづけが異なる場合があります。
+- **運営者：** [moge.ai](https://moge.ai/product/cloreai)や[AIPURE](https://aipure.ai/products/clore-ai)などのディレクトリは、Clore.aiをチェコ拠点としています。PromptQuorumが読み取った利用規約とプライバシーポリシーには、会社名、住所、国の記載がありません。
+- DockerカタログにOllamaとvLLMのコミュニティイメージがあり、自作の公開イメージも使える
+- 利用規約では支払いは原則として返金不可で、紛争は仲裁に付される。誤ったネットワークへの入金は回収できない
+- SemiAnalysis ClusterMAX 2.0（2025年11月6日）で「Underperforming」に分類
+- PromptQuorumのクラウドGPUプロバイダー評価方法
+- **プロバイダーの記載：** 手数料、入金、出金、レンタルの種類、Proof-of-Holding、Dockerイメージ、利用規約、プライバシーポリシーは、clore.aiとdocs.clore.aiによります（2026年12月23日に読み取り）。
+- **出品データ：** 価格、件数、レンタル状況は、Clore.ai APIの出品エンドポイントから2026年12月23日に読み取りました（3,157台のサーバー）。[APIガイド](https://docs.clore.ai/for-hosts/api)にはそのエンドポイント用のAPIトークンヘッダーが記載されていますが、PromptQuorumが送ったリクエストにはトークンを付けておらず、データが返りました。価格は、1日あたりの米ドルをGPU数と24で割った、手数料前の金額です。
+- **第三者：** SemiAnalysisによるCloreのClusterMAX 2.0の評価（2025年11月6日公開）と、ClusterMAX 3.0の記事（2026年9月）の公開テキスト。
+- **対象外：** 価格や在庫の推移、ホストの実際の稼働率、OllamaやvLLMの性能、対応地域。
+- ドキュメントには、基本手数料がオンデマンド注文で10%、スポット注文で2.5%とあり、利用者とホストで50/50に分担します（2026年12月23日に読み取り）。CLORE、BTC、USDT、USDCでは、利用者に追加の通貨手数料はかかりません。Proof-of-Holdingで基本手数料を最大50%引き下げられます。
+- PromptQuorumが読み取ったドキュメントと利用規約には、暗号資産（CLORE、BTC、USDT、USDC）のみが記載されています。Clore.aiの2025年11月18日付のブログ記事にはクレジットカードとデビットカードへの言及がありますが、PromptQuorumはドキュメントと利用規約にカードの選択肢を見つけられませんでした。
+- はい。カタログのイメージか手動インストールで可能です。Dockerイメージのページ（2026年12月23日に読み取り）には、Ollama（`ollama/ollama`、ポート11434）とvLLM（`vllm/vllm-openai`、ポート8000）のコミュニティイメージが載っており、自作の公開イメージも使えます。2026年10月の更新履歴には、SSHのないカタログのイメージ（Ollamaなど）では、SSHを別途有効にする必要があると記されています。PromptQuorumはどちらのイメージも実行していません。
+- FAQには、プラットフォームが「may provide partial compensation depending on circumstances」とあり、補償は保証されず、利用規約にも稼働の保証はありません。中断できない作業には、ドキュメントはオンデマンドのレンタルを推奨しています。
+- Clore.aiでRTX 4090を借りるといくらですか？
+- 2026年12月23日にPromptQuorumが168件のRTX 4090の出品を読み取ったところ、最安は手数料前で1GPU時間あたり約0.17ドル、レンタル中でない92件の中央値は約0.42ドルでした。価格はホストが設定し、常に変動します。基本手数料の自分の負担分も加わります。Proof-of-Holdingなしでは、オンデマンドで5%、スポットで1.25%です。
+- SemiAnalysisはClore.aiについて何と述べましたか？
+- SemiAnalysisのClusterMAX 2.0の評価（2025年11月6日公開）は、Cloreを「Underperforming」に分類し、テスト中にアカウント登録の基本的な問題があったと述べました。また、セキュリティ証明や最新のGPUなどの重要な問題が解消されれば、BronzeやSilverに急速に上がり得るとしました。PromptQuorumは、ClusterMAX 3.0の記事（2026年9月）の公開テキストにCloreへの言及を見つけられませんでした。
+- FAQによると、基本的な利用にKYCは不要ですが、大きな出金やコンプライアンス上のケースでは本人確認につながる場合があります。利用規約（8項）は、いつでもKYCとAMLの確認を求め、完了までアカウントを停止する権利を留保しています。
+- Clore.aiのページで手数料1.8%と書かれているのはなぜですか？
+- Clore.aiのトップページのFAQは、スポットの手数料を「1.8%〜2.5%」、オンデマンドを「5%〜10%」としており、Clore.aiのブログ記事にも「1.8%から」という料率の記載があります。PromptQuorumが読み取った手数料ページは、基本手数料を2.5%（スポット）と10%（オンデマンド）、またはProof-of-Holdingが最大の場合は1.25%と5%とし、利用者とホストで分担するとしています。PromptQuorumはこのページから1.8%を導き出せなかったため、ドキュメントの数値を使ってください。
+- Clore.aiは、ホストが価格を設定し、暗号資産（CLORE、BTC、USDT、USDC）で支払う分散型のGPUマーケットプレイスです。ドキュメントには、基本手数料がオンデマンド10%、スポット2.5%とあり、Proof-of-Holdingで最大50%引き下げられます。ハードウェアは独立したホストの所有物のため、機微なデータは動かすべきではありません。PromptQuorumの評価は総合6.8/10で、公式ドキュメントに基づくもので、実機テストではありません。SemiAnalysisのClusterMAX 2.0は、CloreをUnderperformingに分類しています。
+- Clore.ai 点评（2026）：用于 LLM 工作的加密货币支付 GPU 市场
+- Clore.ai点评2026：加密货币支付的GPU市场
+- Clore.ai 是一个去中心化 GPU 市场：社区主机方挂出自己的 GPU，租用者用加密货币付款，平台收取手续费。它是 PromptQuorum 的[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)指南中的选项之一，也是该组中围绕加密货币支付（CLORE、比特币或稳定币）构建的服务商。官方文档（[docs.clore.ai](https://docs.clore.ai)）标明按需订单的基础手续费为 10%，Spot 订单为 2.5%，持币证明（PoH）最多可将这些费用降低 50%。本点评涵盖手续费、充值和租用类型如何运作，这
+- Clore.ai 点评 2026：以加密货币支付的社区 GPU 市场。按需与 Spot 手续费（10% / 2.5%）、持币证明、充值与 LLM 工作的风险。
+- **Clore.ai 是用加密货币付款的社区 GPU 市场，文档标明基础手续费按需订单 10%、Spot 订单 2.5%。** PromptQuorum 基于文档而非实机测试给出综合 6.8/10。适合能容忍中断的 LLM 批处理任务，不适合敏感数据。→ [查看 Clore.ai](https://clore.ai/)
+- 适合实验和能容忍中断的任务，不适合敏感数据。据其文档（读取于 2026 年 12 月 23 日），Clore.ai 列出由独立社区主机方提供的 GPU，并收取 10%（按需）或 2.5%（Spot）的基础手续费。付款和余额以加密货币计价：CLORE、比特币，或以太坊或 BNB Chain 上的 USDT/USDC 稳定币。按需租用不会被打断；Spot 租用在其他租用者出价更高时会结束。订单结束后容器数据会丢失，服务条款称付款一般不可退款。
+- 风险：社区主机方，没有可用性或数据保护保证，服务条款称付款一般不可退款
+- 手续费已载明（10% / 2.5%）；挂牌 GPU 价格读取于 2026 年 12 月 23 日；主要按手续费评分
+- 独立主机方；文档称可靠性不一；服务条款不保证可用性
+- 文档清晰；通过门户、邮件、Discord 和 Telegram 支持；条款：仲裁，付款一般不可退
+- PromptQuorum 评估，依据 Clore.ai 官方页面（见“PromptQuorum 的点评方法”）。PromptQuorum 没有为本点评在 Clore.ai 上租用或测试 GPU。
+- Clore.ai 是点对点 GPU 市场；据其文档，价格由主机方设定（读取于 2026 年 12 月 23 日）
+- 服务条款（2026 年 3 月更新）：付款一般不可退款，争议提交具有约束力的仲裁
+- SemiAnalysis ClusterMAX 2.0（2025 年 11 月 6 日发布）把 Clore 列入最低一档“Underperforming”
+- **如果你习惯用加密货币付款，并且你的 LLM 工作能承受主机下线，就可以使用 Clore.ai。** 其文档标明的费用模型很透明：按需订单基础手续费 10%，Spot 订单 2.5%，另有持币证明折扣。代价是信任。主机方是独立运营者，文档称停机后不保证补偿，订单结束后容器数据也会消失。\n\n独立方面的看法同样谨慎。SemiAnalysis 的 ClusterMAX 2.0 评级（2025 年 11 月 6 日发布）把 Clore 列入最低一档“Underperforming”，指出其缺少用户对 GPU 集群所期望的基本安全、可靠性、编排、存储和网络功能。PromptQuorum 在 Clu
+- **Clore.ai 把 GPU 所有者（主机方）和租用者连接起来；主机方自行定价，租用者按 GPU 型号、价格、磁盘大小、CPU 核心数、网络速度和服务器评分筛选市场。** 文档把供应描述为由独立主机方组成的点对点网络，并提供服务器评分作为筛选条件；文档没有说明评分如何计算，FAQ 称主机停机会拉低评分。你通过 SSH（`ssh root@<IP> -p <PORT>`）连接，许多镜像自带 Jupyter。\n\n文档中的 [Docker 镜像页面](https://docs.clore.ai/for-renters/docker-images)列出了 Ollama（`ollama/olla
+- 来源：[按需与 Spot](https://docs.clore.ai/for-renters/on-demand-vs-spot)，读取于 2026 年 12 月 23 日。
+- 裸金属租用有固定期限，从 14 天或 30 天到五年不等，每个订单最多 1,000 块 GPU；[裸金属页面](https://docs.clore.ai/for-renters/bare-metal-rental)描述的结算以比特币或 USDT/USDC 支付。
+- 部分 GPU 租用：在支持的多 GPU 服务器上，按需租用者可以只租其中几块 GPU，并按比例付费（8 块中租 2 块，付服务器价格的 2/8）；Spot 竞价始终针对整台服务器。
+- 按分钟计费；主机方设定的最长租用时间为 6 到 3,000 小时。
+- **作为租用者，你的成本是主机方的标价加上你承担的那一半基础手续费，而且各主机方的挂牌价不同（见下文“挂牌 GPU 价格”）。** 以下手续费数字来自 Clore.ai 官方文档，读取于 2026 年 12 月 23 日。
+- 用 CLORE 为 0%；用 BTC、USDT、USDC 为 15%
+- [费用结构](https://docs.clore.ai/for-renters/fee-structure)
+- 按需 0.5 CLORE，Spot 0.05 CLORE
+- [费用结构](https://docs.clore.ai/for-renters/fee-structure)
+- **持币证明：** 文档给出的减免公式为 `round(min(PoH / 2,000,000, 1) × 50)%`：200,000 CLORE 减免 5%，1,000,000 减免 25%，2,000,000 或以上减免 50%。文档称 PoH 没有锁定期或罚款。它不减免额外的币种费用。持有 CLORE 带有代币价格风险，手续费折扣并不能抵消。本点评介绍的是 Clore.ai 文档中记载的费用模式，不构成财务或投资建议。加密资产价格波动大，持有的 CLORE 不要超过你能承受的损失，并请核实适用于你的规定。
+- **退款：** 充值页面没有涉及退款规则。服务条款（2026 年 3 月更新，第 4.4 条）称所有费用和付款“generally non-refundable”（一般不可退款），退款如有，由 Clore.ai 逐案酌情决定；见下文“风险与信任”。
+- **文档中的计算示例（按需与 Spot）：** 每天 10 CLORE、租 7 天，手续费前为 70 CLORE；按需合计 77 CLORE，Spot 为 71.75 CLORE（约低 6.8%）。
+- **其他手续费数字：** Clore.ai 首页 FAQ 称 Spot 手续费为“1.8% 至 2.5%”，按需为“5% 至 10%”，并且只提到 CLORE 和 BTC 两种币种。上方的费用页面写的是 2.5%（Spot）和 10%（按需），持币证明达到最高时为 1.25% 和 5%。PromptQuorum 无法从该页面推出 1.8%。
+- 2026 年 12 月 23 日的挂牌 GPU 价格
+- **主机方把 RTX 4090 的最低挂牌价列在手续费前每 GPU 小时约 $0.17，但 168 条 RTX 4090 挂牌中已有 76 条被租走，其余 92 条的中位数约为 $0.42。** PromptQuorum 于 2026 年 12 月 23 日通过 Clore.ai 的 API 读取了市场挂牌数据（3,157 台服务器，其中 1,523 台未被租走）。价格为每 GPU 小时的美元数，由挂牌的每日价格换算，不含基础手续费。这些是主机方的挂牌，不是 PromptQuorum 进行的租用，而且会不断变化。
+- 来源：Clore.ai 市场挂牌数据，读取于 2026 年 12 月 23 日。含多块同型号 GPU 的服务器已按 GPU 数量折算。A100 和 H100 行仅基于极少的挂牌。
+- 还要加上你承担的那一半基础手续费：未持有持币证明时，按需 5%，Spot 1.25%（基础手续费 10% 和 2.5% 的一半）。
+- Clore.ai 自己的[成本计算器指南](https://docs.clore.ai/guides/getting-started/cost-calculator)给出 RTX 4090 的按需估算费率为每小时 $0.10-0.15，并称其价格只是估算；PromptQuorum 读到的挂牌更高（最低 $0.17，未租服务器的中位数 $0.42）。
+- 想在租用和购买之间做决定，请参阅[买还是租 RTX 3090](/zh/power-local-llm/rtx-3090-local-llm-buy-or-rent)和[自建与租用计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)。
+- **能放下哪个模型取决于你所租 GPU 的显存，而不是 Clore.ai。** 请使用 PromptQuorum 速查表中的显存数据：Q4_K_M 下，7B 模型约需 5.5 GB，14B 约 9.5 GB，32B 约 20.5 GB，70B 约 44 GB，因此 70B 需要 48 GB 显卡或两张 GPU（[DeepSeek-R1 蒸馏模型显存速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)）。由于 Clore.ai 的市场由主机方挂出且实时变化，规划之前请先查看实际有哪些显卡可用（见“挂牌 GPU 价格”）。
+- 使用目录中的镜像，或通过 SSH 自行安装软件栈：参见[如何安装 Ollama](/zh/local-llms/how-to-install-ollama)和 [vLLM 详解](/zh/power-local-llm/vllm-explained)。Docker 镜像页面列出了 Ollama 和 vLLM 的社区镜像；PromptQuorum 没有启动任何镜像。
+- 大显存卡很稀少：在 2026 年 12 月 23 日读取的 3,157 条挂牌中，每块 GPU 有 44 GB 或以上显存的有 54 条（1.7%），其中 22 条 RTX PRO 6000 Blackwell、6 条 A100 80 GB PCIe、4 条 H100 NVL 和 2 条 RTX A6000。Q4_K_M 的 70B 也可以放在同一台服务器的两块 24 GB GPU 上。
+- **付款和市场都以加密货币计价（据其文档，使用 CLORE 和 BTC，并通过 USDT 和 USDC 稳定币获得美元敞口），硬件由社区主机方提供，敏感数据不应在上面运行。** 以下各点来自 Clore.ai 的文档和服务条款（读取于 2026 年 12 月 23 日），以及一份独立评级。
+- **退款与补偿：** 如果服务器在租用期间下线，据 FAQ，平台可能视情况提供部分补偿。服务条款（第 4.4 条）称费用和付款“generally non-refundable”（一般不可退款），第 3.3 条称 Clore.ai 不保证所列服务器的可用性、可靠性或正常运行时间。FAQ 称取消订单时可附上问题说明，由团队调查。
+- **争议与责任：** 服务条款（2026 年 3 月更新）要求先进行 30 天的非正式协商，之后进入具有约束力的仲裁，并放弃集体诉讼（第 12 条）；适用的司法管辖区将在条款的后续版本中确定（12.5）。责任上限为三个月费用与 100 美元中较高者（10.3），条款还排除了对数据丢失和服务器停机的责任（10.2）。
+- **身份验证：** FAQ 称基础使用不需要 KYC，但大额提现或合规情形可能需要；服务条款（第 8 条）保留随时要求进行 KYC 和反洗钱验证的权利，第 2.3 条排除受美国、欧盟或联合国制裁国家的居民。
+- **独立评级：** SemiAnalysis ClusterMAX 2.0（2025 年 11 月 6 日发布）把 Clore 列为“Underperforming”，并称测试期间注册账户就遇到基本问题；还称若关键问题（安全认证、现代 GPU 等）得到修复，Clore 可迅速升至 Bronze 或 Silver。ClusterMAX 把 GPU 云当作集群来评级；在市场上租用单块 GPU 的用户对这些标准的权重可能不同。
+- **运营方：** [moge.ai](https://moge.ai/product/cloreai) 和 [AIPURE](https://aipure.ai/products/clore-ai) 等目录网站称 Clore.ai 总部位于捷克；PromptQuorum 读到的服务条款和隐私政策没有写明公司、地址或国家。
+- Docker 目录列出 Ollama 和 vLLM 的社区镜像；允许使用自定义公开镜像
+- 服务条款称付款一般不可退款，争议提交仲裁；充到错误网络的款项无法找回
+- 在 SemiAnalysis ClusterMAX 2.0（2025 年 11 月 6 日）中被列为“Underperforming”
+- **最接近的市场对比：**[Vast.ai 点评](/zh/power-local-llm/vast-ai-review)，同样是由主机方供应的市场。
+- **托管 Pod 和 Serverless：**[Runpod 点评](/zh/power-local-llm/runpod-review)。
+- PromptQuorum 如何评估云 GPU 服务商
+- **PromptQuorum 没有为本点评从 Clore.ai 租用 GPU；内容基于该服务商的官方页面。**
+- **厂商声明：** 手续费、充值、提现、租用类型、持币证明、Docker 镜像、服务条款和隐私政策，来自 clore.ai 和 docs.clore.ai，读取于 2026 年 12 月 23 日。
+- **挂牌数据：** 价格、数量和出租状态来自 Clore.ai API 的挂牌接口，读取于 2026 年 12 月 23 日（3,157 台服务器）。[API 指南](https://docs.clore.ai/for-hosts/api)为该接口列出了 API 令牌请求头；PromptQuorum 发送的请求没有带令牌，仍返回了数据。价格为每日美元价格除以 GPU 数量再除以 24，不含手续费。
+- **独立来源：** SemiAnalysis 对 Clore 的 ClusterMAX 2.0 评级（2025 年 11 月 6 日发布）以及 ClusterMAX 3.0 文章（2026 年 9 月）的公开文本。
+- **未涵盖：** 价格和可用性随时间的变化、主机方的实际正常运行时间、Ollama 或 vLLM 的性能、区域覆盖。
+- 文档标明按需订单的基础手续费为 10%，Spot 订单为 2.5%，由租用者和主机方各承担一半（读取于 2026 年 12 月 23 日）。租用者用 CLORE、BTC、USDT 或 USDC 付款不需另付币种费用。持币证明最多可将基础手续费降低 50%。
+- PromptQuorum 读取的文档和服务条款只列出加密货币：CLORE、BTC、USDT 和 USDC。Clore.ai 2025 年 11 月 18 日的一篇博客文章提到了信用卡和借记卡，但 PromptQuorum 在文档和条款中没有找到银行卡选项。
+- 可以，使用目录中的镜像或手动安装。Docker 镜像页面（读取于 2026 年 12 月 23 日）列出了 Ollama（`ollama/ollama`，端口 11434）和 vLLM（`vllm/vllm-openai`，端口 8000）的社区镜像，并允许使用自定义公开镜像。2026 年 10 月的更新日志指出，没有 SSH 的目录镜像（例如 Ollama）需要另外启用 SSH。PromptQuorum 没有运行这两个镜像。
+- FAQ 称平台可能视情况提供部分补偿，因此不保证补偿，服务条款也没有可用性保证。对于不能中断的工作，文档建议使用按需租用。
+- 两者都是由主机方供应 GPU 的市场。Clore.ai 围绕加密货币支付和带持币证明折扣的 CLORE 代币构建。其模式和价格请参阅 [Vast.ai 点评](/zh/power-local-llm/vast-ai-review)。
+- 在 Clore.ai 上租一块 RTX 4090 要多少钱？
+- 2026 年 12 月 23 日，PromptQuorum 读取了 168 条 RTX 4090 挂牌：最低价约为手续费前每 GPU 小时 $0.17，92 条未被租走的中位数约为 $0.42。价格由主机方设定，并且不断变化。还要加上你承担的那一半基础手续费：未持有持币证明时，按需 5%，Spot 1.25%。
+- SemiAnalysis 对 Clore.ai 是怎么评价的？
+- SemiAnalysis 的 ClusterMAX 2.0 评级（2025 年 11 月 6 日发布）把 Clore 列为“Underperforming”，并称测试期间注册账户就遇到基本问题。它还称，若安全认证和现代 GPU 等关键问题得到修复，Clore 可迅速升至 Bronze 或 Silver。PromptQuorum 在 ClusterMAX 3.0 文章（2026 年 9 月）的公开文本中没有找到 Clore 的提及。
+- FAQ 称基础使用不需要 KYC，但大额提现或合规情形可能触发身份验证。服务条款（第 8 条）保留随时要求 KYC 和反洗钱验证、并在完成前暂停账户的权利。
+- 为什么有些 Clore.ai 页面写手续费 1.8%？
+- Clore.ai 首页 FAQ 称 Spot 手续费为“1.8% 至 2.5%”，按需为“5% 至 10%”，Clore.ai 的一篇博客文章也提到“1.8% 起”的费率。PromptQuorum 读到的费用页面写的基础手续费是 2.5%（Spot）和 10%（按需），持币证明达到最高时为 1.25% 和 5%，由租用者和主机方分摊。PromptQuorum 无法从该页面推出 1.8%，因此请以文档中的数字为准。
+- [Vast.ai 点评](/zh/power-local-llm/vast-ai-review)：最接近的市场型替代方案
+- [Runpod 点评](/zh/power-local-llm/runpod-review)：托管 Pod 和 Serverless
+- Clore.ai 点评（2026）：用于 LLM 工作的加密货币支付 GPU 市场
+- Clore.ai 是一个去中心化 GPU 市场，价格由主机方设定，付款使用加密货币（CLORE、BTC、USDT、USDC）。其文档标明基础手续费为按需 10%、Spot 2.5%，持币证明最多可减免 50%。硬件属于独立主机方，因此敏感数据不应在上面运行。PromptQuorum 的评估基于官方文档而非实机测试，综合评分 6.8/10；SemiAnalysis 的 ClusterMAX 2.0 把 Clore 列为 Underperforming。
+- Clore.ai는 탈중앙화 GPU 마켓플레이스입니다. 커뮤니티 호스트가 자신의 GPU를 등록하고, 사용자는 암호화폐로 결제하며, 플랫폼은 수수료를 가져갑니다. [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) 가이드에 소개한 여러 선택지 중 하나이며, 이 그룹에서 암호화폐 결제(CLORE, 비트코인, 스테이블코인)를 중심으로 만들어진 제공업체입니다. 공식 문서([docs.clore.ai](https://docs.clore.ai))에는 온디맨드 주문의 기본 수수료가 
+- **Clore.ai는 암호화폐로 결제하는 커뮤니티 GPU 마켓플레이스이며, 문서에는 기본 수수료가 온디맨드 10%, 스팟 2.5%로 명시되어 있습니다.** PromptQuorum의 평가는 직접 테스트가 아니라 문서에 근거하며 종합 6.8/10점입니다. 장애에 강한 LLM 배치 작업에 적합하고 민감한 데이터에는 적합하지 않습니다. → [Clore.ai 확인](https://clore.ai/)
+- 실험과 장애에 강한 작업에는 적합하지만, 민감한 데이터에는 적합하지 않습니다. Clore.ai는 독립 커뮤니티 호스트가 제공하는 GPU를 등록해 두며, 문서에 따라 기본 수수료 10%(온디맨드) 또는 2.5%(스팟)를 가져갑니다(2026년 12월 23일 읽음). 결제와 잔액은 암호화폐 단위입니다. CLORE, 비트코인, 또는 이더리움이나 BNB 체인의 USDT/USDC 스테이블코인입니다. 온디맨드 대여는 중단되지 않고, 스팟 대여는 다른 사용자가 더 높게 입찰하면 종료됩니다. 컨테이너 데이터는 주문이 끝나면 사라지며, 이용약관은 결
+- 위험: 커뮤니티 호스트, 가동 및 데이터 보호 보장 없음, 이용약관상 결제는 원칙적으로 환불 불가
+- 수수료 문서화(10%/2.5%), 등록 GPU 가격은 2026년 12월 23일 읽음, 주로 수수료로 평가
+- 독립 호스트, 문서상 안정성은 다름, 이용약관에 가동 보장 없음
+- 명확한 문서, 포털·이메일·Discord·Telegram 지원, 약관상 중재·원칙적 환불 불가
+- PromptQuorum 평가이며, Clore.ai 공식 페이지에서 도출했습니다("PromptQuorum 평가 방법" 참조). PromptQuorum은 이 리뷰를 위해 Clore.ai에서 GPU를 대여하거나 벤치마크하지 않았습니다.
+- Clore.ai는 피어 투 피어 GPU 마켓플레이스이며, 문서에 따라 호스트가 가격을 설정합니다(2026년 12월 23일 읽음)
+- 이용약관(2026년 3월 갱신): 결제는 원칙적으로 환불되지 않으며, 분쟁은 구속력 있는 중재로 해결합니다
+- SemiAnalysis ClusterMAX 2.0(2025년 11월 6일 발표)은 Clore를 최하위 등급인 "Underperforming"으로 분류합니다
+- **암호화폐 결제가 편하고 LLM 작업이 호스트의 오프라인 전환을 견딜 수 있다면 Clore.ai를 사용하십시오.** 문서화된 수수료 모델은 투명합니다. 온디맨드 주문에 기본 수수료 10%, 스팟 주문에 2.5%이고, 여기에 Proof-of-Holding 할인이 더해집니다. 대가는 신뢰입니다. 호스트는 독립 운영자이고, 문서에는 장애 후 보상이 보장되지 않는다고 나와 있으며, 주문이 끝나면 컨테이너 데이터가 사라집니다.\n\n독립 기관의 시각도 신중합니다. SemiAnalysis의 ClusterMAX 2.0 평가(2025년 11월 
+- **Clore.ai는 GPU 소유자(호스트)와 사용자를 연결합니다. 호스트가 자체 가격을 설정하고, 사용자는 GPU 모델, 가격, 디스크 크기, CPU 코어, 네트워크 속도, 서버 등급으로 마켓플레이스를 필터링합니다.** 문서는 공급을 독립 호스트의 피어 투 피어 네트워크로, 서버 등급을 필터로 제공한다고 설명합니다. 등급 산정 방식은 문서에 설명이 없으며, FAQ는 호스트의 다운타임이 등급을 낮춘다고 밝힙니다. SSH(`ssh root@<IP> -p <PORT>`)로 접속하며, 많은 이미지에 Jupyter가 포함되어 있습니다.\n
+- 출처: [온디맨드 vs 스팟](https://docs.clore.ai/for-renters/on-demand-vs-spot), 2026년 12월 23일 읽음.
+- 베어메탈 대여는 14일 또는 30일에서 5년까지의 고정 기간이며 주문당 최대 1,000개 GPU까지 가능합니다. [베어메탈 페이지](https://docs.clore.ai/for-renters/bare-metal-rental)는 비트코인 또는 USDT/USDC로 결제하는 체크아웃을 설명합니다.
+- GPU 부분 대여: 지원되는 멀티 GPU 서버에서는 온디맨드 사용자가 GPU 일부만 빌리고 비례해서 지불합니다(8개 중 2개면 서버 가격의 2/8). 스팟 입찰은 항상 서버 전체가 대상입니다.
+- 과금은 분 단위이며, 호스트는 최대 대여 기간을 6시간에서 3,000시간 사이로 설정합니다.
+- **사용자의 비용은 호스트가 표시한 가격에 기본 수수료 중 본인 분담분을 더한 값이며, 호스트 가격은 등록 건마다 다릅니다(아래 등록된 GPU 가격 참조).** 아래 수수료 수치는 2026년 12월 23일에 읽은 Clore.ai 공식 문서에서 가져왔습니다.
+- CLORE 0%, BTC·USDT·USDC 15%
+- [수수료 구조](https://docs.clore.ai/for-renters/fee-structure)
+- 온디맨드 0.5 CLORE, 스팟 0.05 CLORE
+- [수수료 구조](https://docs.clore.ai/for-renters/fee-structure)
+- **환불:** 입금 페이지에는 환불 규정이 없습니다. 이용약관(2026년 3월 갱신, 4.4항)은 모든 수수료와 결제를 "generally non-refundable"(원칙적으로 환불 불가)로 규정하고, 환불이 있더라도 Clore.ai가 건별로 재량껏 결정한다고 밝힙니다. 아래 위험과 신뢰 섹션을 참고하십시오.
+- **문서의 계산 예시(온디맨드와 스팟):** 하루 10 CLORE로 7일이면 수수료 전 70 CLORE이며, 문서에 따르면 온디맨드는 합계 77 CLORE, 스팟은 71.75 CLORE입니다(약 6.8% 저렴).
+- **그 밖의 수수료 수치:** Clore.ai 홈페이지 FAQ는 스팟 수수료를 "1.8%에서 2.5%", 온디맨드를 "5%에서 10%"로 제시하고 통화는 CLORE와 BTC만 언급합니다. 위 수수료 페이지는 2.5%(스팟)와 10%(온디맨드), Proof-of-Holding 최대 시 1.25%와 5%로 적고 있습니다. PromptQuorum은 이 페이지에서 1.8%를 도출할 수 없었습니다.
+- 2026년 12월 23일 기준 등록된 GPU 가격
+- **호스트들은 RTX 4090을 수수료 전 GPU 시간당 최저 약 $0.17에 등록했지만, 168건의 RTX 4090 등록 중 76건은 이미 대여 중이었고 나머지 92건의 중앙값은 약 $0.42였습니다.** PromptQuorum은 2026년 12월 23일 Clore.ai API에서 마켓플레이스 등록 데이터(서버 3,157대, 그중 1,523대 미대여)를 읽었습니다. 가격은 등록된 일일 가격에서 환산한 GPU 시간당 미국 달러이며 기본 수수료 전 금액입니다. 호스트의 등록 정보일 뿐 PromptQuorum이 대여한 것이 아니며 수시
+- 출처: Clore.ai 마켓플레이스 등록 데이터, 2026년 12월 23일 읽음. 같은 모델 GPU가 여러 개인 서버는 GPU 수로 나누었습니다. A100과 H100 행은 등록 건수가 매우 적은 데이터에 근거합니다.
+- 기본 수수료 중 본인 분담분이 추가됩니다. Proof-of-Holding이 없으면 온디맨드 5%, 스팟 1.25%입니다(기본 수수료 10%와 2.5%의 절반).
+- Clore.ai 자체의 [비용 계산기 가이드](https://docs.clore.ai/guides/getting-started/cost-calculator)는 RTX 4090 온디맨드 예상 요금을 시간당 $0.10-0.15로 제시하며 가격은 추정치라고 밝힙니다. PromptQuorum이 읽은 등록 가격은 더 높았습니다(최저 $0.17, 미대여 서버 중앙값 $0.42).
+- 대여할지 살지 결정하려면 [RTX 3090 구매 vs 대여](/ko/power-local-llm/rtx-3090-local-llm-buy-or-rent)와 [구매 vs 대여 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)를 참고하십시오.
+- **어떤 모델이 맞는지는 Clore.ai가 아니라 대여하는 GPU의 VRAM에 달려 있습니다.** PromptQuorum 치트시트의 VRAM 수치를 사용하십시오. Q4_K_M 기준 7B 모델은 약 5.5 GB, 14B는 약 9.5 GB, 32B는 약 20.5 GB, 70B는 약 44 GB가 필요하므로 70B는 48 GB 카드나 GPU 두 장이 필요합니다([DeepSeek-R1 distill VRAM 치트시트](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)). Clore.ai의 마켓플
+- 카탈로그 이미지를 쓰거나 SSH로 접속해 직접 스택을 설치하십시오. [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)과 [vLLM 설명](/ko/power-local-llm/vllm-explained)을 참고하십시오. Docker 이미지 페이지에는 Ollama와 vLLM의 커뮤니티 이미지가 올라 있으며, PromptQuorum은 어떤 이미지도 실행하지 않았습니다.
+- 대용량 카드는 드뭅니다. 2026년 12월 23일에 읽은 3,157건 중 GPU당 44 GB 이상은 54건(1.7%)이었으며, RTX PRO 6000 Blackwell 22건, A100 80 GB PCIe 6건, H100 NVL 4건, RTX A6000 2건이었습니다. Q4_K_M 70B는 한 서버의 24 GB GPU 두 장으로도 구동할 수 있습니다.
+- **결제와 마켓플레이스는 암호화폐 단위(문서에 따라 CLORE와 BTC, USDT와 USDC 스테이블코인을 통한 USD 노출)이고, 하드웨어는 커뮤니티 호스트가 제공하며, 민감한 데이터는 그곳에서 실행하면 안 됩니다.** 아래 항목은 2026년 12월 23일에 읽은 Clore.ai의 문서와 이용약관, 그리고 독립 평가 1건에서 가져왔습니다.
+- **환불과 보상:** 대여 중 서버가 오프라인이 되면 FAQ에 따르면 플랫폼은 상황에 따라 부분 보상을 제공할 수 있습니다. 이용약관(4.4항)은 수수료와 결제를 "generally non-refundable"(원칙적으로 환불 불가)로 규정하고, 3.3항은 Clore.ai가 등록된 서버의 가용성, 안정성, 가동 시간을 보장하지 않는다고 밝힙니다. FAQ에 따르면 취소 시 문제 설명을 첨부하면 팀이 조사합니다.
+- **분쟁과 책임:** 이용약관(2026년 3월 갱신)은 먼저 30일간의 비공식 해결 시도를 요구한 뒤 집단소송 포기를 포함한 구속력 있는 중재로 넘어간다고 규정합니다(12항). 준거 관할은 약관의 이후 버전에서 정하도록 되어 있습니다(12.5). 책임은 3개월 치 수수료 또는 100 미국 달러 중 큰 금액으로 제한되며(10.3), 데이터 손실과 서버 다운타임에 대한 책임은 배제됩니다(10.2).
+- **신원 확인:** FAQ에 따르면 기본 이용에는 KYC가 필요하지 않지만, 대규모 출금이나 컴플라이언스 사안에서는 요구될 수 있습니다. 이용약관(8항)은 언제든 KYC와 AML 확인을 요구할 권리를 보유하며, 2.3항은 미국, EU, UN 제재 대상국 거주자를 배제합니다.
+- **독립 평가:** SemiAnalysis ClusterMAX 2.0(2025년 11월 6일 발표)은 Clore를 "Underperforming"으로 분류하며, 테스트 중 계정 가입에서 기본적인 문제가 있었다고 밝힙니다. 또한 중요한 문제(보안 증명, 최신 GPU 등)가 해결되면 Clore가 Bronze나 Silver로 빠르게 오를 수 있다고 덧붙입니다. ClusterMAX는 GPU 클라우드를 클러스터로 평가하므로, 마켓플레이스에서 GPU 한 장씩 빌리는 사용자는 이 기준의 비중을 다르게 볼 수 있습니다.
+- **운영 주체:** [moge.ai](https://moge.ai/product/cloreai)와 [AIPURE](https://aipure.ai/products/clore-ai) 같은 디렉터리는 Clore.ai를 체코 기반으로 설명합니다. PromptQuorum이 읽은 이용약관과 개인정보 처리방침에는 회사명, 주소, 국가가 나와 있지 않습니다.
+- Docker 카탈로그에 Ollama와 vLLM 커뮤니티 이미지가 있고 사용자 지정 공개 이미지도 허용
+- 이용약관상 결제는 원칙적으로 환불 불가이고 분쟁은 중재로 해결, 잘못된 네트워크로 한 입금은 복구 불가
+- SemiAnalysis ClusterMAX 2.0(2025년 11월 6일)에서 "Underperforming"으로 분류
+- PromptQuorum의 GPU 클라우드 제공업체 평가 방법
+- **제공업체 명시 정보:** 수수료, 입금, 출금, 대여 유형, Proof-of-Holding, Docker 이미지, 이용약관, 개인정보 처리방침은 2026년 12월 23일에 읽은 clore.ai와 docs.clore.ai에서 가져왔습니다.
+- **등록 데이터:** 가격, 건수, 대여 상태는 Clore.ai API의 등록 엔드포인트에서 2026년 12월 23일에 읽었습니다(서버 3,157대). [API 가이드](https://docs.clore.ai/for-hosts/api)는 이 엔드포인트에 API 토큰 헤더를 나열하지만, PromptQuorum이 보낸 요청에는 토큰이 없었는데도 데이터가 반환되었습니다. 가격은 일일 미국 달러 가격을 GPU 수와 24로 나눈 수수료 전 금액입니다.
+- **독립 자료:** SemiAnalysis의 Clore ClusterMAX 2.0 평가(2025년 11월 6일 발표)와 ClusterMAX 3.0 기사(2026년 9월)의 공개 본문.
+- **다루지 않은 항목:** 가격과 가용성의 시간 추이, 호스트의 실제 가동률, Ollama나 vLLM 성능, 지역 범위.
+- 문서에는 온디맨드 주문에 기본 수수료 10%, 스팟 주문에 2.5%가 명시되어 있으며 사용자와 호스트가 50:50으로 분담합니다(2026년 12월 23일 읽음). 사용자는 CLORE, BTC, USDT, USDC로 결제할 때 추가 통화 수수료가 없습니다. Proof-of-Holding으로 기본 수수료를 최대 50%까지 줄일 수 있습니다.
+- PromptQuorum이 읽은 문서와 이용약관에는 CLORE, BTC, USDT, USDC 암호화폐만 나와 있습니다. Clore.ai의 2025년 11월 18일 블로그 글은 신용카드와 직불카드를 언급하지만, PromptQuorum은 문서와 약관에서 카드 결제 옵션을 찾지 못했습니다.
+- 예, 카탈로그 이미지나 수동 설치로 가능합니다. Docker 이미지 페이지(2026년 12월 23일 읽음)에는 Ollama(`ollama/ollama`, 포트 11434)와 vLLM(`vllm/vllm-openai`, 포트 8000)의 커뮤니티 이미지가 올라 있고 사용자 지정 공개 이미지도 허용합니다. 2026년 10월 변경 이력은 SSH가 없는 카탈로그 이미지(예: Ollama)는 SSH를 따로 켜야 한다고 적고 있습니다. PromptQuorum은 두 이미지를 실행하지 않았습니다.
+- FAQ에는 플랫폼이 상황에 따라 부분 보상을 제공할 수 있다고 나와 있으므로 보상은 보장되지 않으며 이용약관에도 가동 보장이 없습니다. 중단되면 안 되는 작업에는 문서가 온디맨드 대여를 권장합니다.
+- Clore.ai에서 RTX 4090을 빌리면 얼마입니까?
+- 2026년 12월 23일 PromptQuorum은 RTX 4090 등록 168건을 읽었습니다. 최저가는 수수료 전 GPU 시간당 약 $0.17이었고, 대여 중이 아닌 92건의 중앙값은 약 $0.42였습니다. 가격은 호스트가 설정하며 수시로 바뀝니다. 기본 수수료 중 본인 분담분이 추가됩니다. Proof-of-Holding이 없으면 온디맨드 5%, 스팟 1.25%입니다.
+- SemiAnalysis는 Clore.ai에 대해 무엇이라고 했습니까?
+- SemiAnalysis의 ClusterMAX 2.0 평가(2025년 11월 6일 발표)는 Clore를 "Underperforming"으로 분류하며, 테스트 중 계정 가입에서 기본적인 문제가 있었다고 밝혔습니다. 또한 보안 증명과 최신 GPU 같은 중요한 문제가 해결되면 Clore가 Bronze나 Silver로 빠르게 오를 수 있다고 덧붙였습니다. PromptQuorum은 ClusterMAX 3.0 기사(2026년 9월)의 공개 본문에서 Clore 언급을 찾지 못했습니다.
+- FAQ에 따르면 기본 이용에는 KYC가 필요하지 않지만, 대규모 출금이나 컴플라이언스 사안에서는 신원 확인으로 이어질 수 있습니다. 이용약관(8항)은 언제든 KYC와 AML 확인을 요구하고 완료될 때까지 계정을 정지할 권리를 보유합니다.
+- 일부 Clore.ai 페이지가 수수료 1.8%를 언급하는 이유는 무엇입니까?
+- Clore.ai 홈페이지 FAQ는 스팟 수수료를 "1.8%에서 2.5%", 온디맨드를 "5%에서 10%"로 제시하며, Clore.ai 블로그 글도 "1.8%부터"라는 요율을 언급합니다. PromptQuorum이 읽은 수수료 페이지는 기본 수수료를 2.5%(스팟)와 10%(온디맨드), Proof-of-Holding 최대 시 1.25%와 5%로 적고 사용자와 호스트가 나눈다고 밝힙니다. PromptQuorum은 이 페이지에서 1.8%를 도출할 수 없었으므로 문서의 수치를 사용하십시오.
+- Clore.ai는 호스트가 가격을 설정하고 암호화폐(CLORE, BTC, USDT, USDC)로 결제하는 탈중앙화 GPU 마켓플레이스입니다. 문서에는 기본 수수료가 온디맨드 10%, 스팟 2.5%로 명시되어 있으며 Proof-of-Holding으로 최대 50%까지 줄일 수 있습니다. 하드웨어는 독립 호스트의 소유이므로 민감한 데이터를 실행하면 안 됩니다. PromptQuorum의 평가는 직접 테스트가 아닌 공식 문서를 근거로 종합 6.8/10점입니다. SemiAnalysis의 ClusterMAX 2.0은 Clore를 Underper
+- A Clore.ai é um marketplace descentralizado de GPUs: hosts da comunidade listam suas próprias GPUs, os locatários pagam em cripto e a plataforma cobra uma taxa. É uma das várias opções do guia do PromptQuorum sobre os [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers
+- **A Clore.ai é um marketplace de GPUs comunitário pago em cripto; a documentação cita taxa-base de 10% (On-Demand) e 2,5% (Spot). PromptQuorum dá 6,8/10, sem teste prático. Para lotes de LLM tolerantes a falhas, não para dados sensíveis.** → [Ver Clore.ai](https://clore.ai/)
+- Sim, para experimentos e jobs tolerantes a falhas; não, para dados sensíveis. A Clore.ai lista GPUs fornecidas por hosts independentes da comunidade e cobra uma taxa-base de 10% (On-Demand) ou 2,5% (Spot), segundo sua documentação (lida em 23 de dezembro de 2026). Pagamentos e saldos são denominados
+- Risco: hosts da comunidade, sem garantia de disponibilidade nem de proteção de dados, pagamentos em geral não reembolsáveis segundo os Termos
+- Como o PromptQuorum Avalia
+- Taxas documentadas (10% / 2,5%); preços de GPU lidos em 23 dez. 2026; nota baseada sobretudo nas taxas
+- Hosts independentes; a documentação diz que a confiabilidade varia; Termos sem garantia de disponibilidade
+- Docs claras; suporte por portal, e-mail, Discord e Telegram; Termos: arbitragem, pagamentos em geral não reembolsáveis
+- Avaliação do PromptQuorum derivada das páginas oficiais da Clore.ai (veja "Como o PromptQuorum Avalia"). O PromptQuorum não alugou nem fez benchmark de GPUs na Clore.ai para esta análise.
+- A Clore.ai é um marketplace de GPUs peer-to-peer; os hosts definem os preços, segundo sua documentação (lida em 23 de dezembro de 2026)
+- Termos de Serviço (atualizados em março de 2026): pagamentos em geral não são reembolsáveis e as disputas vão para arbitragem vinculante
+- O SemiAnalysis ClusterMAX 2.0 (publicado em 6 de novembro de 2025) coloca a Clore na faixa mais baixa, "Underperforming"
+- **Use a Clore.ai se você se sente à vontade com pagamentos em cripto e seu trabalho com LLMs consegue sobreviver a um host que sai do ar.** O modelo de taxas documentado é transparente: uma taxa-base de 10% em pedidos On-Demand e 2,5% em pedidos Spot, com descontos do Proof-of-Holding por cima. O cu
+- **A Clore.ai conecta donos de GPU (hosts) a locatários; os hosts definem seus próprios preços e os locatários filtram o marketplace por modelo de GPU, preço, tamanho de disco, núcleos de CPU, velocidade de rede e avaliação do servidor.** A documentação descreve a oferta como uma rede peer-to-peer de
+- Treino, renderização, produção
+- Mineração, lote, testes, jobs com checkpoints
+- Fonte: [On-Demand vs Spot](https://docs.clore.ai/for-renters/on-demand-vs-spot), lida em 23 de dezembro de 2026.
+- Os aluguéis bare-metal têm prazos fixos de 14 ou 30 dias até cinco anos, com até 1.000 GPUs por pedido; a [página de bare-metal](https://docs.clore.ai/for-renters/bare-metal-rental) descreve um checkout pago em Bitcoin ou USDT/USDC.
+- Aluguel parcial de GPU: em servidores multi-GPU compatíveis, locatários On-Demand podem pegar só parte das GPUs e pagam proporcionalmente (2 de 8 GPUs custam 2/8 do preço do servidor); lances Spot sempre valem para o servidor inteiro.
+- A cobrança é por minuto; os hosts definem uma duração máxima de aluguel de 6 a 3.000 horas.
+- **Seu custo como locatário é o preço listado pelo host mais sua parte da taxa-base, e os preços dos hosts variam por anúncio (veja Preços de GPU Listados abaixo).** Os valores de taxas abaixo vêm da documentação oficial da Clore.ai, lida em 23 de dezembro de 2026.
+- 0% em CLORE; 15% em BTC, USDT, USDC
+- [Estrutura de taxas](https://docs.clore.ai/for-renters/fee-structure)
+- Taxa de criação do pedido
+- On-Demand 0,5 CLORE, Spot 0,05 CLORE
+- [Estrutura de taxas](https://docs.clore.ai/for-renters/fee-structure)
+- **Reembolsos:** a página de depósitos não trata das regras de reembolso. Os Termos de Serviço (atualizados em março de 2026, seção 4.4) dizem que todas as taxas e pagamentos são "generally non-refundable" (em geral não reembolsáveis) e que reembolsos, se houver, ficam a critério da Clore.ai caso a c
+- **Exemplo da documentação, On-Demand e Spot:** 10 CLORE por dia durante 7 dias são 70 CLORE antes das taxas; On-Demand soma 77 CLORE e Spot 71,75 CLORE (cerca de 6,8% a menos).
+- **Outros valores de taxa:** o FAQ da página inicial da Clore.ai cita taxas de "1,8% a 2,5%" para Spot e "5% a 10%" para On-Demand, e nomeia só CLORE e BTC como moedas. A página de taxas acima lista 2,5% (Spot) e 10% (On-Demand), ou 1,25% e 5% com Proof-of-Holding máximo. O PromptQuorum não conseguiu
+- Preços de GPU Listados em 23 de Dezembro de 2026
+- **Os hosts listaram uma RTX 4090 a um preço mínimo de cerca de $0,17 por hora de GPU antes das taxas, mas 76 dos 168 anúncios de RTX 4090 já estavam alugados, e a mediana dos outros 92 era de cerca de $0,42.** O PromptQuorum leu os dados de anúncios do marketplace (3.157 servidores, 1.523 sem alugue
+- Mediana $/h (sem aluguel)
+- Mediana $/h (sem aluguel)
+- Mediana $/h (sem aluguel)
+- Mediana $/h (sem aluguel)
+- Mediana $/h (sem aluguel)
+- Mediana $/h (sem aluguel)
+- Fonte: dados de anúncios do marketplace da Clore.ai, lidos em 23 de dezembro de 2026. Servidores com várias GPUs do mesmo modelo foram divididos pelo número de GPUs. As linhas de A100 e H100 se baseiam em pouquíssimos anúncios.
+- Some sua parte da taxa-base: sem Proof-of-Holding, 5% no On-Demand e 1,25% no Spot (metade das taxas-base de 10% e 2,5%).
+- O [guia da calculadora de custos](https://docs.clore.ai/guides/getting-started/cost-calculator) da própria Clore.ai dá taxas On-Demand estimadas para a RTX 4090 de $0,10 a $0,15 por hora e diz que seus preços são estimativas; os anúncios que o PromptQuorum leu eram mais altos (mínimo $0,17, mediana 
+- Para decidir entre alugar e comprar, veja [comprar ou alugar uma RTX 3090](/pt/power-local-llm/rtx-3090-local-llm-buy-or-rent) e a [calculadora comprar vs alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026).
+- **Qual modelo cabe depende da VRAM da GPU que você aluga, e não da Clore.ai.** Use os fatos de VRAM das tabelas do PromptQuorum: em Q4_K_M, um modelo de 7B precisa de cerca de 5,5 GB, 14B de cerca de 9,5 GB, 32B de cerca de 20,5 GB e 70B de cerca de 44 GB, então 70B exige uma placa de 48 GB ou duas 
+- Use uma imagem do catálogo ou instale sua própria stack por SSH: veja [como instalar o Ollama](/pt/local-llms/how-to-install-ollama) e [vLLM explicado](/pt/power-local-llm/vllm-explained). A página de imagens Docker lista imagens da comunidade de Ollama e vLLM; o PromptQuorum não iniciou nenhuma ima
+- Placas grandes são escassas: dos 3.157 anúncios lidos em 23 de dezembro de 2026, 54 (1,7%) tinham 44 GB ou mais por GPU, entre eles 22 RTX PRO 6000 Blackwell, 6 A100 80 GB PCIe, 4 H100 NVL e 2 RTX A6000. Um 70B em Q4_K_M também cabe em duas GPUs de 24 GB de um mesmo servidor.
+- **Pagamentos e o marketplace são denominados em cripto (CLORE e BTC, com exposição ao USD via stablecoins USDT e USDC, segundo sua documentação), o hardware é fornecido por hosts da comunidade, e dados sensíveis não devem rodar ali.** Os pontos abaixo vêm da documentação e dos Termos de Serviço da C
+- **Reembolsos e compensação:** se um servidor sai do ar durante o aluguel, a plataforma, segundo o FAQ, pode oferecer compensação parcial dependendo das circunstâncias. Os Termos de Serviço (seção 4.4) chamam taxas e pagamentos de "generally non-refundable" (em geral não reembolsáveis), e a seção 3.3
+- **Disputas e responsabilidade:** os Termos (atualizados em março de 2026) exigem primeiro uma tentativa informal de 30 dias e depois arbitragem vinculante com renúncia a ações coletivas (seção 12); a jurisdição aplicável será "determinada" em uma versão posterior dos Termos (12.5). A responsabilidad
+- **Verificação de identidade:** o FAQ diz que o uso básico não exige KYC, mas saques grandes ou casos de conformidade podem exigir; os Termos (seção 8) reservam o direito de exigir verificação KYC e AML a qualquer momento, e a seção 2.3 exclui residentes de países sob sanções dos EUA, da UE ou da ONU
+- **Avaliação independente:** o SemiAnalysis ClusterMAX 2.0 (publicado em 6 de novembro de 2025) lista a Clore em "Underperforming" e diz que, durante os testes, houve problemas básicos para criar uma conta; acrescenta que a Clore pode subir rapidamente para Bronze ou Silver se problemas críticos fore
+- **Operadora:** diretórios como [moge.ai](https://moge.ai/product/cloreai) e [AIPURE](https://aipure.ai/products/clore-ai) descrevem a Clore.ai como sediada na Chéquia; os Termos e a Política de Privacidade que o PromptQuorum leu não citam empresa, endereço nem país.
+- O catálogo Docker lista imagens da comunidade de Ollama e vLLM; imagens públicas próprias são permitidas
+- Pagamentos em geral não reembolsáveis e disputas por arbitragem segundo os Termos; depósitos na rede errada não podem ser recuperados
+- Classificada como "Underperforming" no SemiAnalysis ClusterMAX 2.0 (6 de novembro de 2025)
+- Como o PromptQuorum Avalia Provedores de GPU na Nuvem
+- **Informado pelo provedor:** taxas, depósitos, saques, tipos de aluguel, Proof-of-Holding, imagens Docker, Termos de Serviço e Política de Privacidade, vindos de clore.ai e docs.clore.ai, lidos em 23 de dezembro de 2026.
+- **Dados de anúncios:** preços, contagens e status de aluguel vêm do endpoint de anúncios da API da Clore.ai, lido em 23 de dezembro de 2026 (3.157 servidores). O [guia da API](https://docs.clore.ai/for-hosts/api) lista um cabeçalho com token de API para esse endpoint; a requisição enviada pelo Promp
+- **Independente:** a avaliação ClusterMAX 2.0 do SemiAnalysis sobre a Clore (publicada em 6 de novembro de 2025) e o texto público do artigo do ClusterMAX 3.0 (setembro de 2026).
+- **Não coberto:** evolução de preços e disponibilidade, tempo de atividade real dos hosts, desempenho de Ollama ou vLLM, cobertura regional.
+- A documentação informa uma taxa-base de 10% em pedidos On-Demand e 2,5% em pedidos Spot, dividida 50/50 entre locatário e host (lido em 23 de dezembro de 2026). Os locatários não pagam taxa extra de moeda em CLORE, BTC, USDT ou USDC. O Proof-of-Holding pode reduzir a taxa-base em até 50%.
+- A documentação e os Termos de Serviço que o PromptQuorum leu listam apenas cripto: CLORE, BTC, USDT e USDC. Uma postagem do blog da Clore.ai de 18 de novembro de 2025 menciona cartões de crédito e débito, mas o PromptQuorum não encontrou opção de cartão na documentação nem nos Termos.
+- Sim, com uma imagem do catálogo ou instalação manual. A página de imagens Docker (lida em 23 de dezembro de 2026) lista imagens da comunidade para Ollama (`ollama/ollama`, porta 11434) e vLLM (`vllm/vllm-openai`, porta 8000) e permite imagens públicas próprias. O registro de alterações de outubro de
+- O FAQ diz que a plataforma pode oferecer compensação parcial dependendo das circunstâncias, então a compensação não é garantida, e os Termos de Serviço não indicam garantia de disponibilidade. Para trabalho que não pode ser interrompido, a documentação recomenda aluguéis On-Demand.
+- Quanto custa alugar uma RTX 4090 na Clore.ai?
+- Em 23 de dezembro de 2026, o PromptQuorum leu 168 anúncios de RTX 4090: o mais baixo era de cerca de $0,17 por hora de GPU antes das taxas, e a mediana dos 92 sem aluguel era de cerca de $0,42. Os hosts definem os preços e eles mudam o tempo todo. Some sua parte da taxa-base: sem Proof-of-Holding, 5
+- O que o SemiAnalysis disse sobre a Clore.ai?
+- A avaliação ClusterMAX 2.0 do SemiAnalysis (publicada em 6 de novembro de 2025) classificou a Clore como "Underperforming" e disse que, durante os testes, houve problemas básicos para criar uma conta. Acrescentou que a Clore pode subir rapidamente para Bronze ou Silver se problemas críticos, como at
+- O FAQ diz que o uso básico não exige KYC, mas saques grandes ou casos de conformidade podem levar a uma verificação de identidade. Os Termos de Serviço (seção 8) reservam o direito de exigir verificação KYC e AML a qualquer momento e de suspender uma conta até a conclusão.
+- Por que algumas páginas da Clore.ai citam uma taxa de 1,8%?
+- O FAQ da página inicial da Clore.ai cita taxas de "1,8% a 2,5%" para Spot e "5% a 10%" para On-Demand, e uma postagem do blog da Clore.ai fala em taxas "a partir de 1,8%". A página de taxas que o PromptQuorum leu lista taxas-base de 2,5% (Spot) e 10% (On-Demand), ou 1,25% e 5% com Proof-of-Holding m
+- A Clore.ai é um marketplace descentralizado de GPUs com preços definidos pelos hosts e pagamentos em cripto (CLORE, BTC, USDT, USDC). Sua documentação informa taxas-base de 10% On-Demand e 2,5% Spot, redutíveis em até 50% com o Proof-of-Holding. O hardware pertence a hosts independentes, então dados
+- Clore.ai سوق لا مركزي لتأجير GPU: يعرض مضيفون من المجتمع وحدات GPU الخاصة بهم، ويدفع المستأجرون بالعملات المشفرة، وتأخذ المنصة رسومًا. وهي أحد الخيارات في دليل PromptQuorum إلى [أفضل مزودي GPU السحابية](/ar/power-local-llm/best-cloud-gpu-providers)، والمزوّد في تلك المجموعة الذي بُني حول المدفوعات ب
+- **Clore.ai سوق GPU مجتمعي بمدفوعات بالعملات المشفرة، وتذكر الوثائق رسومًا أساسية 10% على On-Demand و2.5% على Spot. يمنحه PromptQuorum تقييمًا قدره 6.8/10 دون اختبار عملي. يناسب مهام LLM الدفعية التي تتحمل الأعطال، لا البيانات الحساسة.** → [تحقق من Clore.ai](https://clore.ai/)
+- نعم للتجارب والمهام التي تتحمل الأعطال، ولا للبيانات الحساسة. تُدرج Clore.ai وحدات GPU يوفرها مضيفون مستقلون من المجتمع، وتأخذ رسومًا أساسية قدرها 10% (On-Demand) أو 2.5% (Spot)، بحسب وثائقها (قُرئ في 23 ديسمبر 2026). المدفوعات والأرصدة مقوّمة بالعملات المشفرة: CLORE أو Bitcoin أو العملات المستقرة U
+- المخاطرة: مضيفون من المجتمع، ولا ضمان لوقت التشغيل أو لحماية البيانات، والمدفوعات غير قابلة للاسترداد عمومًا بحسب الشروط
+- الرسوم موثقة (10% / 2.5%)؛ أسعار GPU قُرئت في 23 ديسمبر 2026؛ الدرجة مبنية أساسًا على الرسوم
+- مضيفون مستقلون؛ تذكر الوثائق أن الموثوقية تتفاوت؛ ولا ضمان لوقت التشغيل في الشروط
+- وثائق واضحة؛ دعم بالبوابة والبريد وDiscord وTelegram؛ الشروط: تحكيم، ولا استرداد عمومًا
+- تقييم PromptQuorum مستمد من صفحات Clore.ai الرسمية (راجع «كيف تقيّم PromptQuorum»). لم تستأجر PromptQuorum وحدات GPU على Clore.ai ولم تُجرِ عليها اختبارات أداء لهذه المراجعة.
+- Clore.ai سوق GPU من نظير إلى نظير؛ والمضيفون يحددون الأسعار، بحسب وثائقها (قُرئ في 23 ديسمبر 2026)
+- شروط الخدمة (آخر تحديث مارس 2026): المدفوعات غير قابلة للاسترداد عمومًا، والنزاعات تذهب إلى تحكيم ملزم
+- يضع SemiAnalysis ClusterMAX 2.0 (نُشر في 6 نوفمبر 2025) Clore في أدنى فئة، «Underperforming»
+- **استخدم Clore.ai إذا كنت مرتاحًا للدفع بالعملات المشفرة وكان عملك في LLM يحتمل انقطاع مضيف.** نموذج رسومها الموثق شفاف: رسم أساسي 10% على طلبات On-Demand و2.5% على طلبات Spot، مع خصومات Proof-of-Holding فوق ذلك. المقايضة هي الثقة. فالمضيفون مشغّلون مستقلون، وتنص الوثائق على أن التعويض بعد الانقطاع 
+- **تربط Clore.ai ملّاك GPU (المضيفين) بالمستأجرين؛ يحدد المضيفون أسعارهم بأنفسهم، ويرشّح المستأجرون السوق بحسب طراز GPU والسعر وحجم القرص وأنوية CPU وسرعة الشبكة وتقييم الخادم.** تصف الوثائق المعروض بأنه شبكة من نظير إلى نظير من المضيفين المستقلين، وتقدّم تقييم الخادم كمرشّح؛ ولا تشرح كيف يُحسب، وتقو
+- التدريب، والعرض الرسومي، والإنتاج
+- التعدين، والدفعي، والاختبار، والمهام بنقاط حفظ
+- المصدر: [On-Demand مقابل Spot](https://docs.clore.ai/for-renters/on-demand-vs-spot)، قُرئ في 23 ديسمبر 2026.
+- إيجارات الخوادم الفعلية (bare-metal) لمدد ثابتة من 14 أو 30 يومًا إلى خمس سنوات، وحتى 1,000 GPU لكل طلب؛ وتصف [صفحة bare-metal](https://docs.clore.ai/for-renters/bare-metal-rental) دفعًا بـ Bitcoin أو USDT/USDC.
+- الإيجار الجزئي لوحدات GPU: على الخوادم متعددة GPU المدعومة يمكن لمستأجري On-Demand أخذ جزء من الوحدات والدفع بالتناسب (2 من 8 وحدات تكلّف 2/8 من سعر الخادم)؛ أما مزايدات Spot فتخص الخادم كاملًا دائمًا.
+- الفوترة بالدقيقة؛ ويحدد المضيفون أقصى مدة إيجار من 6 إلى 3,000 ساعة.
+- **تكلفتك كمستأجر هي السعر الذي يدرجه المضيف مضافًا إليه حصتك من الرسم الأساسي، وتختلف أسعار المضيفين من إعلان إلى آخر (راجع «أسعار GPU المعروضة» أدناه).** أرقام الرسوم أدناه من وثائق Clore.ai الرسمية، وقُرئت في 23 ديسمبر 2026.
+- 0% بعملة CLORE؛ 15% بعملات BTC وUSDT وUSDC
+- [هيكل الرسوم](https://docs.clore.ai/for-renters/fee-structure)
+- On-Demand: 0.5 CLORE، وSpot: 0.05 CLORE
+- [هيكل الرسوم](https://docs.clore.ai/for-renters/fee-structure)
+- **الاسترداد:** لا تغطي صفحة الإيداع قواعد الاسترداد. وتقول شروط الخدمة (آخر تحديث مارس 2026، البند 4.4) إن جميع الرسوم والمدفوعات «generally non-refundable» (غير قابلة للاسترداد عمومًا)، وإن أي استرداد يخضع لتقدير Clore.ai حالةً بحالة؛ راجع «المخاطر والثقة» أدناه.
+- **مثال من الوثائق (On-Demand وSpot):** 10 CLORE في اليوم لمدة 7 أيام تساوي 70 CLORE قبل الرسوم؛ ويصل المجموع في On-Demand إلى 77 CLORE وفي Spot إلى 71.75 CLORE (أقل بنحو 6.8%).
+- **أرقام رسوم أخرى:** تذكر الأسئلة الشائعة في صفحة Clore.ai الرئيسية رسومًا من «1.8% إلى 2.5%» لـ Spot و«5% إلى 10%» لـ On-Demand، وتسمّي CLORE وBTC فقط كعملات. أما صفحة الرسوم أعلاه فتذكر 2.5% (Spot) و10% (On-Demand)، أو 1.25% و5% عند أقصى Proof-of-Holding. ولم تستطع PromptQuorum استنتاج 1.8% من تلك
+- أسعار GPU المعروضة في 23 ديسمبر 2026
+- **أدرج المضيفون RTX 4090 بأدنى سعر يقارب $0.17 لكل ساعة GPU قبل الرسوم، لكن 76 من 168 إعلانًا لـ RTX 4090 كانت مؤجَّرة بالفعل، وكان وسيط الإعلانات الـ 92 الأخرى نحو $0.42.** قرأت PromptQuorum بيانات إعلانات السوق (3,157 خادمًا، منها 1,523 غير مؤجَّر) من واجهة API الخاصة بـ Clore.ai في 23 ديسمبر 2026
+- المصدر: بيانات إعلانات سوق Clore.ai، قُرئت في 23 ديسمبر 2026. الخوادم التي تضم عدة وحدات GPU من الطراز نفسه قُسمت على عدد الوحدات. وصفّا A100 وH100 مبنيان على إعلانات قليلة جدًا.
+- أضف حصتك من الرسم الأساسي: بدون Proof-of-Holding تبلغ 5% في On-Demand و1.25% في Spot (نصف الرسمين الأساسيين 10% و2.5%).
+- يقدّر [دليل حاسبة التكلفة](https://docs.clore.ai/guides/getting-started/cost-calculator) لدى Clore.ai نفسها أسعار On-Demand لـ RTX 4090 بين $0.10 و$0.15 في الساعة، ويقول إن أسعاره تقديرية؛ وكانت الإعلانات التي قرأتها PromptQuorum أعلى (الأدنى $0.17، والوسيط $0.42 بين الخوادم غير المؤجَّرة).
+- للمفاضلة بين الاستئجار والشراء، راجع [شراء RTX 3090 أم استئجارها](/ar/power-local-llm/rtx-3090-local-llm-buy-or-rent) و[حاسبة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026).
+- **يعتمد النموذج المناسب على VRAM في وحدة GPU التي تستأجرها، لا على Clore.ai.** استخدم حقائق VRAM من الأوراق المرجعية لدى PromptQuorum: بتكميم Q4_K_M يحتاج نموذج 7B نحو 5.5 GB، و14B نحو 9.5 GB، و32B نحو 20.5 GB، و70B نحو 44 GB، فيحتاج 70B بطاقة 48 GB أو وحدتي GPU ([ورقة VRAM المرجعية لنماذج DeepSeek-
+- استخدم صورة من الكتالوج أو ثبّت حزمتك بنفسك عبر SSH: راجع [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) و[شرح vLLM](/ar/power-local-llm/vllm-explained). وتسرد صفحة صور Docker صورًا مجتمعية لـ Ollama وvLLM؛ ولم تشغّل PromptQuorum أي صورة.
+- البطاقات الكبيرة نادرة: من بين 3,157 إعلانًا قُرئت في 23 ديسمبر 2026، كان لدى 54 منها (1.7%) 44 GB أو أكثر لكل GPU، منها 22 RTX PRO 6000 Blackwell و6 A100 80 GB PCIe و4 H100 NVL و2 RTX A6000. كما يمكن لنموذج 70B بتكميم Q4_K_M أن يعمل على وحدتي GPU بسعة 24 GB في خادم واحد.
+- **المدفوعات والسوق مقوّمة بالعملات المشفرة (CLORE وBTC، مع تعرّض للدولار عبر العملتين المستقرتين USDT وUSDC، بحسب وثائقها)، والعتاد يوفره مضيفون من المجتمع، ولا ينبغي تشغيل البيانات الحساسة عليه.** النقاط أدناه من وثائق Clore.ai وشروط خدمتها (قُرئت في 23 ديسمبر 2026)، ومن تصنيف مستقل واحد.
+- **الاسترداد والتعويض:** إذا توقف خادم عن العمل أثناء الإيجار، تقول الأسئلة الشائعة إن المنصة «may provide partial compensation depending on circumstances» (قد تقدّم تعويضًا جزئيًا بحسب الظروف). وتصف شروط الخدمة (البند 4.4) الرسوم والمدفوعات بأنها «generally non-refundable» (غير قابلة للاسترداد عمومً
+- **النزاعات والمسؤولية:** تشترط الشروط (آخر تحديث مارس 2026) أولًا محاولة تسوية ودية لمدة 30 يومًا ثم تحكيمًا ملزمًا مع التنازل عن الدعاوى الجماعية (البند 12)؛ أما الاختصاص القضائي المنطبق فسيُحدَّد في نسخة لاحقة من الشروط (12.5). وتُحدَّد المسؤولية بالأكبر بين رسوم ثلاثة أشهر أو 100 دولار أمريكي (10
+- **التحقق من الهوية:** تقول الأسئلة الشائعة إن الاستخدام الأساسي لا يتطلب KYC، لكن السحوبات الكبيرة أو حالات الامتثال قد تتطلبه؛ وتحتفظ الشروط (البند 8) بحق طلب التحقق بـ KYC وAML في أي وقت، ويستثني البند 2.3 المقيمين في بلدان خاضعة لعقوبات أمريكية أو أوروبية أو أممية.
+- **التصنيف المستقل:** يدرج SemiAnalysis ClusterMAX 2.0 (نُشر في 6 نوفمبر 2025) Clore ضمن «Underperforming» ويذكر أنه واجه أثناء الاختبار مشكلات أساسية في إنشاء حساب؛ ويضيف أن Clore قد ترتقي سريعًا إلى Bronze أو Silver إذا عولجت المشكلات الحرجة (إثبات أمني، وحدات GPU حديثة، إلخ). ويقيّم ClusterMAX سحا
+- **الجهة المشغّلة:** تصف أدلة مثل [moge.ai](https://moge.ai/product/cloreai) و[AIPURE](https://aipure.ai/products/clore-ai) Clore.ai بأنها مقرها التشيك؛ ولا تذكر شروط الخدمة وسياسة الخصوصية اللتان قرأتهما PromptQuorum شركة ولا عنوانًا ولا بلدًا.
+- يسرد كتالوج Docker صورًا مجتمعية لـ Ollama وvLLM؛ والصور العامة المخصصة مسموحة
+- المدفوعات غير قابلة للاسترداد عمومًا بحسب الشروط والنزاعات تذهب إلى التحكيم؛ والإيداعات على شبكة خاطئة لا يمكن استردادها
+- مصنّفة «Underperforming» في SemiAnalysis ClusterMAX 2.0 (6 نوفمبر 2025)
+- كيف تقيّم PromptQuorum مزودي GPU السحابية
+- **ما يذكره المزود:** الرسوم، والإيداعات، والسحوبات، وأنواع الإيجار، وProof-of-Holding، وصور Docker، وشروط الخدمة، وسياسة الخصوصية، من clore.ai وdocs.clore.ai، وقُرئت في 23 ديسمبر 2026.
+- **بيانات الإعلانات:** الأسعار والأعداد وحالة الإيجار من نقطة نهاية الإعلانات في واجهة API الخاصة بـ Clore.ai، وقُرئت في 23 ديسمبر 2026 (3,157 خادمًا). يذكر [دليل API](https://docs.clore.ai/for-hosts/api) ترويسة رمز API لهذه النقطة؛ أما الطلب الذي أرسلته PromptQuorum فلم يحمل رمزًا وأعاد بيانات. والأ
+- **المصدر المستقل:** تقييم ClusterMAX 2.0 من SemiAnalysis لـ Clore (نُشر في 6 نوفمبر 2025) والنص العام لمقال ClusterMAX 3.0 (سبتمبر 2026).
+- **غير مشمول:** تطور الأسعار والتوفر عبر الزمن، ووقت التشغيل الفعلي للمضيفين، وأداء Ollama أو vLLM، والتغطية الإقليمية.
+- تذكر الوثائق رسمًا أساسيًا قدره 10% على طلبات On-Demand و2.5% على طلبات Spot، يُقسَّم مناصفة بين المستأجر والمضيف (قُرئ في 23 ديسمبر 2026). ولا يدفع المستأجرون رسم عملة إضافيًا بعملات CLORE وBTC وUSDT وUSDC. ويمكن لـ Proof-of-Holding خفض الرسم الأساسي حتى 50%.
+- الوثائق وشروط الخدمة التي قرأتها PromptQuorum تذكر العملات المشفرة فقط: CLORE وBTC وUSDT وUSDC. وتذكر تدوينة لـ Clore.ai بتاريخ 18 نوفمبر 2025 بطاقات الائتمان والخصم، لكن PromptQuorum لم تجد خيار بطاقة في الوثائق ولا في الشروط.
+- نعم، بصورة من الكتالوج أو بتثبيت يدوي. تسرد صفحة صور Docker (قُرئت في 23 ديسمبر 2026) صورًا مجتمعية لـ Ollama (`ollama/ollama`، المنفذ 11434) وvLLM (`vllm/vllm-openai`، المنفذ 8000)، وتسمح بصور عامة مخصصة. ويشير سجل التغييرات لشهر أكتوبر 2026 إلى أن صورة الكتالوج التي لا تتضمن SSH، مثل Ollama، تحتاج
+- تقول الأسئلة الشائعة إن المنصة «may provide partial compensation depending on circumstances» (قد تقدّم تعويضًا جزئيًا بحسب الظروف)، فالتعويض غير مضمون، ولا تذكر شروط الخدمة أي ضمان لوقت التشغيل. وللأعمال التي لا تحتمل المقاطعة توصي الوثائق بإيجارات On-Demand.
+- كم تكلّف استئجار RTX 4090 على Clore.ai؟
+- في 23 ديسمبر 2026 قرأت PromptQuorum 168 إعلانًا لـ RTX 4090: كان أدناها نحو $0.17 لكل ساعة GPU قبل الرسوم، وكان وسيط الإعلانات الـ 92 غير المؤجَّرة نحو $0.42. يحدد المضيفون الأسعار وهي تتغير باستمرار. أضف حصتك من الرسم الأساسي: بدون Proof-of-Holding تبلغ 5% في On-Demand أو 1.25% في Spot.
+- ماذا قال SemiAnalysis عن Clore.ai؟
+- صنّف تقييم ClusterMAX 2.0 من SemiAnalysis (نُشر في 6 نوفمبر 2025) Clore ضمن «Underperforming» وذكر أنه واجه أثناء الاختبار مشكلات أساسية في إنشاء حساب. وأضاف أن Clore قد ترتقي سريعًا إلى Bronze أو Silver إذا عولجت مشكلات حرجة مثل الإثبات الأمني ووحدات GPU الحديثة. ولم تجد PromptQuorum أي ذكر لـ Clor
+- هل تطلب Clore.ai التحقق بـ KYC؟
+- تقول الأسئلة الشائعة إن الاستخدام الأساسي لا يتطلب KYC، لكن السحوبات الكبيرة أو حالات الامتثال قد تؤدي إلى التحقق من الهوية. وتحتفظ شروط الخدمة (البند 8) بحق طلب التحقق بـ KYC وAML في أي وقت وتعليق الحساب إلى حين إتمامه.
+- لماذا تذكر بعض صفحات Clore.ai رسمًا قدره 1.8%؟
+- تذكر الأسئلة الشائعة في صفحة Clore.ai الرئيسية رسومًا من «1.8% إلى 2.5%» لـ Spot و«5% إلى 10%» لـ On-Demand، وتذكر تدوينة لـ Clore.ai نسبًا «تبدأ من 1.8%». أما صفحة الرسوم التي قرأتها PromptQuorum فتذكر رسومًا أساسية 2.5% (Spot) و10% (On-Demand)، أو 1.25% و5% عند أقصى Proof-of-Holding، تُقسَّم بين ا
+- Clore.ai سوق GPU لا مركزي بأسعار يحددها المضيفون ومدفوعات بالعملات المشفرة (CLORE وBTC وUSDT وUSDC). تذكر وثائقها رسومًا أساسية 10% لـ On-Demand و2.5% لـ Spot، يمكن خفضها حتى 50% عبر Proof-of-Holding. العتاد مملوك لمضيفين مستقلين، فلا ينبغي تشغيل البيانات الحساسة عليه. وتمنحها PromptQuorum في تقييمه
