@@ -546,6 +546,7 @@ import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 import { app as app_snapotter } from './apps/snapotter'
 import { app as app_photonix } from './apps/photonix'
+import { app as app_subwave } from './apps/subwave'
 import { app as app_penecho } from './apps/penecho'
 import { app as app_meme_search } from './apps/meme-search'
 import { app as app_lingarr } from './apps/lingarr'
@@ -1088,6 +1089,7 @@ export const localAiApps: ToolRecord[] = [
   app_bolt_diy,
   app_snapotter,
   app_photonix,
+  app_subwave,
   app_penecho,
   app_meme_search,
   app_lingarr,

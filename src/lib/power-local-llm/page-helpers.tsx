@@ -1340,6 +1340,7 @@ const HUB_THEMES: Array<{
       'dograh-review',
       'bark-tts-review',
       'murmur-review',
+      'subwave-review',
       'subtitle-edit-review',
       'home-assistant-assist-review',
       'llm-vision-review',

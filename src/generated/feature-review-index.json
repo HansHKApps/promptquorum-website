@@ -2654,6 +2654,11 @@
     "urlSlug": "photonix-review",
     "url": "/power-local-llm/photonix-review"
   },
+  "subwave": {
+    "cluster": "power-local-llm",
+    "urlSlug": "subwave-review",
+    "url": "/power-local-llm/subwave-review"
+  },
   "penecho": {
     "cluster": "power-local-llm",
     "urlSlug": "penecho-review",

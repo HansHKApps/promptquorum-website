@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 479,
+    "totalCount": 480,
     "capped": true
   },
   "llama.cpp": {
@@ -5696,7 +5696,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 264,
+    "totalCount": 265,
     "capped": true
   },
   "Piper TTS": {
@@ -11167,6 +11167,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "subwave-review",
+        "title": "SUB/WAVE Review: Personal Radio With an AI DJ",
+        "url": "/power-local-llm/subwave-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voicestudio-review",
         "title": "VoiceStudio Review: Free Local Voice Cloning and Dubbing Studio",
         "url": "/power-local-llm/voicestudio-review",
@@ -11204,17 +11212,9 @@
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "codepilot-review",
-        "title": "CodePilot Review: Multi-Model AI Agent Desktop Client",
-        "url": "/power-local-llm/codepilot-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 50,
+    "totalCount": 51,
     "capped": true
   },
   "FluidVoice": {
@@ -21273,6 +21273,20 @@
         "title": "Photonix Review: Self-Hosted Photo Manager with Local AI",
         "url": "/power-local-llm/photonix-review",
         "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "SUB/WAVE": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "subwave-review",
+        "title": "SUB/WAVE Review: Personal Radio With an AI DJ",
+        "url": "/power-local-llm/subwave-review",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],

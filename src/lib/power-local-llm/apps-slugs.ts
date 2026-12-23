@@ -464,6 +464,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'loyal-ai':                               'loyal-ai',
   'snapotter': 'snapotter',
   'photonix': 'photonix',
+  'subwave': 'subwave',
   'penecho': 'penecho',
   'meme-search': 'meme-search',
   'lingarr': 'lingarr',
