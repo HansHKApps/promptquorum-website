@@ -69,7 +69,7 @@ jobs:
           node scripts/aff-banner-report.mjs --umami --launch "$LAUNCH" --out aff-banner-report.md --merchants aff-banner-merchants.md --json aff-banner-report.json
           cat aff-banner-report.md >> "$GITHUB_STEP_SUMMARY"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: steps.window.outputs.skip != 'true'
         with:
           name: aff-banner-report
