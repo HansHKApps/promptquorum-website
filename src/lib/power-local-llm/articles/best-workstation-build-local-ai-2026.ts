@@ -23,7 +23,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Shop Professional Build components →', url: 'https://www.amazon.com/s?k=Threadripper+7960X+workstation', productName: 'Professional Workstation Parts', productCategory: 'pc-component' },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     leadAnswerBlock: '**Our pick for most people building a local AI workstation in 2026 is the RTX 4090 build: 24 GB VRAM + Ryzen 9 9950X + 64 GB DDR5. On the [llama.cpp CUDA scoreboard](https://github.com/ggml-org/llama.cpp/discussions/15013) it reaches 186.2 tok/s on a 7B Q4_0 model (developer-reported), and 14B at Q8 fits without offloading. Skip to your tier: [Budget](#tier1) · [Recommended](#tier2) · [Professional](#tier3).**',
     quickAnswerTop: {
       en: {
@@ -216,7 +216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'Local Workstation vs. Cloud GPU Rental',
           localIf: [
-            'You use local models 4+ hours/day (payback on the GPU alone is about 5.3 years at that level)',
+            'You use local models 4+ hours/day (payback on the GPU alone is about 3.8 years at that level)',
             'Privacy or data residency matters for your workload',
             'You want a fixed, predictable long-term cost',
             'You are already committed to a specific tier above',
@@ -262,12 +262,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       tco: {
         title: 'Total Cost of Ownership: Workstation vs. Cloud GPU',
-        content: 'A GPU-only illustration, because system totals are not tracked: the used RTX 4090 median of $2,860 ([InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), October 2026 sales, US) against Runpod A40 rental at the illustrative rate of $0.44/hr used on this page as an assumption, at three usage levels. [Runpod pricing](https://www.runpod.io/pricing), checked 2026-11-27, listed the A40 at $0.35/hr (Community Cloud) and $0.59/hr (Secure Cloud); at 4 hrs/day those rates would put payback at about 6.9 and 3.8 years. Electricity is the RTX 4090 board power of 450 W at $0.15/kWh (for example 450 W × 4 h × 365 = 657 kWh × $0.15 ≈ $99). Payback is GPU price ÷ (cloud cost − power cost), e.g. 4 hrs/day: $2,860 ÷ ($642 − $99) ≈ 5.3 years. RAM, CPU and other parts would lengthen it.',
-        columns: ['Usage level', 'Cloud cost/year (A40 @ $0.44/hr)', 'Workstation power cost/year', 'Payback vs. cloud'],
+        content: 'A GPU-only illustration, because system totals are not tracked: the used RTX 4090 median of $2,860 ([InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), October 2026 sales, US) against Runpod A40 rental at the listed rate of $0.59/hr, at three usage levels. [Runpod pricing](https://www.runpod.io/pricing), read on 23 December 2026, lists the A40 at $0.59/hr (Secure Cloud) and no Community Cloud rates. Electricity is the RTX 4090 board power of 450 W at $0.15/kWh (for example 450 W × 4 h × 365 = 657 kWh × $0.15 ≈ $99). Payback is GPU price ÷ (cloud cost − power cost), e.g. 4 hrs/day: $2,860 ÷ ($861 − $99) ≈ 3.8 years. RAM, CPU and other parts would lengthen it.',
+        columns: ['Usage level', 'Cloud cost/year (A40 @ $0.59/hr)', 'Workstation power cost/year', 'Payback vs. cloud'],
         rows: [
-          { 'Usage level': '2 hrs/day', 'Cloud cost/year (A40 @ $0.44/hr)': '~$321', 'Workstation power cost/year': '$49 (450 W, $0.15/kWh)', 'Payback vs. cloud': '~10.5 years (GPU only)' },
-          { 'Usage level': '4 hrs/day', 'Cloud cost/year (A40 @ $0.44/hr)': '~$642', 'Workstation power cost/year': '$99', 'Payback vs. cloud': '~5.3 years (GPU only)' },
-          { 'Usage level': '8 hrs/day', 'Cloud cost/year (A40 @ $0.44/hr)': '~$1,285', 'Workstation power cost/year': '$197', 'Payback vs. cloud': '~2.6 years (GPU only)' },
+          { 'Usage level': '2 hrs/day', 'Cloud cost/year (A40 @ $0.59/hr)': '~$431', 'Workstation power cost/year': '$49 (450 W, $0.15/kWh)', 'Payback vs. cloud': '~7.5 years (GPU only)' },
+          { 'Usage level': '4 hrs/day', 'Cloud cost/year (A40 @ $0.59/hr)': '~$861', 'Workstation power cost/year': '$99', 'Payback vs. cloud': '~3.8 years (GPU only)' },
+          { 'Usage level': '8 hrs/day', 'Cloud cost/year (A40 @ $0.59/hr)': '~$1,723', 'Workstation power cost/year': '$197', 'Payback vs. cloud': '~1.9 years (GPU only)' },
         ],
         note: 'On this GPU-only illustration the workstation pays back within a few years only at 4 hrs/day of use or more; below that, cloud rental is likely the better financial choice, even though the A40 (Ampere generation) has lower memory bandwidth than an RTX 4090. Privacy, data residency, and not depending on cloud availability are separate reasons to go local regardless of the payback period. Electricity assumed at $0.15/kWh (US average); European users at ~€0.30/kWh should roughly double the power-cost column.',
       },
@@ -276,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Should I build a workstation or rent cloud GPUs for running 70B models?',
-            a: 'For regular use (4+ hours/day), the workstation is likely to win. An A40 48 GB on Runpod at the illustrative $0.44/hr rate costs ~$642/year at 4 hours/day. For the GPU alone (used RTX 4090 median $2,860), payback is about 5.3 years at 4 hrs/day and about 2.6 years at 8 hrs/day; the other parts are not tracked and would lengthen it. For occasional use (under 2 hours/day), cloud is likely cheaper. See the payback table above for the full breakdown.',
+            a: 'For regular use (4+ hours/day), the workstation is likely to win. An A40 48 GB on Runpod at the listed $0.59/hr rate costs ~$861/year at 4 hours/day. For the GPU alone (used RTX 4090 median $2,860), payback is about 3.8 years at 4 hrs/day and about 1.9 years at 8 hrs/day; the other parts are not tracked and would lengthen it. For occasional use (under 2 hours/day), cloud is likely cheaper. See the payback table above for the full breakdown.',
           },
           {
             q: 'Why do RAM prices matter so much for these builds?',
@@ -367,7 +367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'Should I build a workstation or rent cloud GPUs for running 70B models?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'For regular use (4+ hours/day), the workstation is likely to win. Cloud GPU at the illustrative $0.44/hr rate costs ~$642/year at 4 hours/day; for the GPU alone (used RTX 4090 median $2,860) payback is about 5.3 years at that usage and about 2.6 years at 8 hrs/day. Other parts are not tracked. For occasional use (<2 hours/day), cloud is likely cheaper.',
+            text: 'For regular use (4+ hours/day), the workstation is likely to win. Cloud GPU at the listed $0.59/hr rate costs ~$861/year at 4 hours/day; for the GPU alone (used RTX 4090 median $2,860) payback is about 3.8 years at that usage and about 1.9 years at 8 hrs/day. Other parts are not tracked. For occasional use (<2 hours/day), cloud is likely cheaper.',
           },
         },
         {
@@ -412,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Best Workstation Build for Local AI (2026): Three Budget Tiers',
       description: 'Complete parts lists for three local AI workstation builds: budget, recommended and professional, with dated GPU prices and the 2026 DDR5 shortage impact.',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/power-local-llm/best-workstation-build-local-ai-2026',
       inLanguage: 'en',
       'proficiencyLevel': 'Intermediate',
@@ -437,7 +437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Profi-Build-Komponenten ansehen →', url: 'https://www.amazon.de/s?k=Threadripper+7960X+Workstation', productName: 'Professional Workstation Parts', productCategory: 'pc-component' },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     leadAnswerBlock: '**Unsere Empfehlung für die meisten Nutzer, die 2026 eine lokale KI-Workstation bauen, ist der RTX-4090-Build: RTX 4090 (24 GB VRAM) + Ryzen 9 9950X + 64 GB DDR5. Im [CUDA-Scoreboard von llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) erreicht die Karte 186,2 Tok/s bei einem 7B-Q4_0-Modell (von Entwicklern gemeldet); 14B mit Q8 passt ohne Offloading. Direkt zur Stufe: [Budget](#tier1) · [Empfohlen](#tier2) · [Profi](#tier3).**',
     quickAnswerTop: {
       de: {
@@ -621,7 +621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'Lokale Workstation vs. Cloud-GPU-Miete',
           localIf: [
-            'Du nutzt lokale Modelle 4+ Stunden/Tag (Amortisation allein der GPU dann etwa 5,3 Jahre)',
+            'Du nutzt lokale Modelle 4+ Stunden/Tag (Amortisation allein der GPU dann etwa 3,8 Jahre)',
             'Datenschutz oder Datenresidenz sind für deinen Workload wichtig',
             'Du willst feste, planbare Langzeitkosten',
             'Du hast dich bereits für eine Stufe oben entschieden',
@@ -667,12 +667,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       tco: {
         title: 'Gesamtbetriebskosten: Workstation vs. Cloud-GPU',
-        content: 'Eine reine GPU-Rechnung, weil Systemgesamtpreise nicht erfasst werden: der Median von $2.860 für gebrauchte RTX 4090 ([InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), Verkäufe in den USA, Oktober 2026) gegenüber der Miete einer Runpod A40 zum illustrativen Satz von $0,44/Std., der auf dieser Seite als Annahme dient, bei drei Nutzungsniveaus. Die [Runpod-Preisseite](https://www.runpod.io/pricing) nannte am 2026-11-27 für die A40 $0,35/Std. (Community Cloud) und $0,59/Std. (Secure Cloud); bei 4 Std./Tag läge die Amortisation damit bei etwa 6,9 bzw. 3,8 Jahren. Der Strom ergibt sich aus 450 W Board-Leistung der RTX 4090 bei $0,15/kWh (Beispiel: 450 W × 4 Std. × 365 = 657 kWh × $0,15 ≈ $99). Amortisation = GPU-Preis ÷ (Cloud-Kosten − Stromkosten), z. B. bei 4 Std./Tag: $2.860 ÷ ($642 − $99) ≈ 5,3 Jahre. RAM, CPU und übrige Teile würden sie verlängern.',
-        columns: ['Nutzung', 'Cloud-Kosten/Jahr (A40 @ 0,44 $/Std.)', 'Stromkosten Workstation/Jahr', 'Amortisation vs. Cloud'],
+        content: 'Eine reine GPU-Rechnung, weil Systemgesamtpreise nicht erfasst werden: der Median von $2.860 für gebrauchte RTX 4090 ([InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), Verkäufe in den USA, Oktober 2026) gegenüber der Miete einer Runpod A40 zum gelisteten Satz von $0,59/Std. bei drei Nutzungsniveaus. Die [Runpod-Preisseite](https://www.runpod.io/pricing), gelesen am 23. Dezember 2026, nennt für die A40 $0,59/Std. (Secure Cloud) und keine Community-Cloud-Preise. Der Strom ergibt sich aus 450 W Board-Leistung der RTX 4090 bei $0,15/kWh (Beispiel: 450 W × 4 Std. × 365 = 657 kWh × $0,15 ≈ $99). Amortisation = GPU-Preis ÷ (Cloud-Kosten − Stromkosten), z. B. bei 4 Std./Tag: $2.860 ÷ ($861 − $99) ≈ 3,8 Jahre. RAM, CPU und übrige Teile würden sie verlängern.',
+        columns: ['Nutzung', 'Cloud-Kosten/Jahr (A40 @ 0,59 $/Std.)', 'Stromkosten Workstation/Jahr', 'Amortisation vs. Cloud'],
         rows: [
-          { 'Nutzung': '2 Std./Tag', 'Cloud-Kosten/Jahr (A40 @ 0,44 $/Std.)': '~$321', 'Stromkosten Workstation/Jahr': '$49 (450 W, $0,15/kWh)', 'Amortisation vs. Cloud': '~10,5 Jahre (nur GPU)' },
-          { 'Nutzung': '4 Std./Tag', 'Cloud-Kosten/Jahr (A40 @ 0,44 $/Std.)': '~$642', 'Stromkosten Workstation/Jahr': '$99', 'Amortisation vs. Cloud': '~5,3 Jahre (nur GPU)' },
-          { 'Nutzung': '8 Std./Tag', 'Cloud-Kosten/Jahr (A40 @ 0,44 $/Std.)': '~$1.285', 'Stromkosten Workstation/Jahr': '$197', 'Amortisation vs. Cloud': '~2,6 Jahre (nur GPU)' },
+          { 'Nutzung': '2 Std./Tag', 'Cloud-Kosten/Jahr (A40 @ 0,59 $/Std.)': '~$431', 'Stromkosten Workstation/Jahr': '$49 (450 W, $0,15/kWh)', 'Amortisation vs. Cloud': '~7,5 Jahre (nur GPU)' },
+          { 'Nutzung': '4 Std./Tag', 'Cloud-Kosten/Jahr (A40 @ 0,59 $/Std.)': '~$861', 'Stromkosten Workstation/Jahr': '$99', 'Amortisation vs. Cloud': '~3,8 Jahre (nur GPU)' },
+          { 'Nutzung': '8 Std./Tag', 'Cloud-Kosten/Jahr (A40 @ 0,59 $/Std.)': '~$1.723', 'Stromkosten Workstation/Jahr': '$197', 'Amortisation vs. Cloud': '~1,9 Jahre (nur GPU)' },
         ],
         note: 'In dieser reinen GPU-Rechnung amortisiert sich die Workstation innerhalb weniger Jahre nur ab ~4 Std./Tag Nutzung; darunter ist Cloud-Miete wahrscheinlich finanziell günstiger, auch wenn die A40 (Ampere-Generation) weniger Speicherbandbreite hat als eine RTX 4090. Datenschutz, Datenresidenz und Unabhängigkeit von Cloud-Verfügbarkeit sind eigenständige Gründe für lokal, unabhängig von der Amortisationszeit. Strompreis angenommen mit $0,15/kWh (US-Durchschnitt); bei ~0,30 €/kWh in der EU verdoppelt sich die Stromkosten-Spalte etwa.',
       },
@@ -681,7 +681,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Sollte ich eine Workstation bauen oder Cloud-GPUs mieten?',
-            a: 'Bei regelmäßiger Nutzung (4+ Stunden/Tag) gewinnt die Workstation voraussichtlich. Eine A40 48 GB auf Runpod kostet zum illustrativen Satz von $0,44/Std. bei 4 Stunden/Tag ~$642/Jahr. Für die GPU allein (gebrauchte RTX 4090, Median $2.860) beträgt die Amortisation etwa 5,3 Jahre bei 4 Std./Tag und etwa 2,6 Jahre bei 8 Std./Tag; die übrigen Teile werden nicht erfasst und würden sie verlängern. Bei gelegentlicher Nutzung (unter 2 Stunden/Tag) ist Cloud wahrscheinlich günstiger.',
+            a: 'Bei regelmäßiger Nutzung (4+ Stunden/Tag) gewinnt die Workstation voraussichtlich. Eine A40 48 GB auf Runpod kostet zum gelisteten Satz von $0,59/Std. bei 4 Stunden/Tag ~$861/Jahr. Für die GPU allein (gebrauchte RTX 4090, Median $2.860) beträgt die Amortisation etwa 3,8 Jahre bei 4 Std./Tag und etwa 1,9 Jahre bei 8 Std./Tag; die übrigen Teile werden nicht erfasst und würden sie verlängern. Bei gelegentlicher Nutzung (unter 2 Stunden/Tag) ist Cloud wahrscheinlich günstiger.',
           },
           {
             q: 'Warum spielen RAM-Preise für diese Builds so eine große Rolle?',
@@ -742,7 +742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'Sollte ich eine Workstation bauen oder Cloud-GPUs mieten?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Bei regelmäßiger Nutzung (4+ Std./Tag) gewinnt die Workstation voraussichtlich; für die GPU allein (gebrauchte RTX 4090, Median $2.860) beträgt die Amortisation etwa 5,3 Jahre bei 4 Std./Tag. Übrige Teile werden nicht erfasst. Bei gelegentlicher Nutzung: Cloud wahrscheinlich günstiger.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Bei regelmäßiger Nutzung (4+ Std./Tag) gewinnt die Workstation voraussichtlich; für die GPU allein (gebrauchte RTX 4090, Median $2.860) beträgt die Amortisation etwa 3,8 Jahre bei 4 Std./Tag. Übrige Teile werden nicht erfasst. Bei gelegentlicher Nutzung: Cloud wahrscheinlich günstiger.' },
         },
       ],
     },
@@ -771,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 3, name: 'Profi-Build', description: 'Dual RTX 3090 48 GB + Threadripper + 256 GB RAM — 70B Q4 im VRAM' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'Beste Workstation für lokale KI 2026: Drei Budgetstufen', datePublished: '2026-05-26', dateModified: '2026-11-27', url: 'https://www.promptquorum.com/de/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'de' },
+    schema: { '@type': 'TechArticle', headline: 'Beste Workstation für lokale KI 2026: Drei Budgetstufen', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/de/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'de' },
   },
 
   fr: {
@@ -792,7 +792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Voir les composants Professionnel →', url: 'https://www.amazon.fr/s?k=Threadripper+7960X+workstation', productName: 'Professional Workstation Parts', productCategory: 'pc-component' },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     leadAnswerBlock: '**Notre choix pour la plupart des utilisateurs qui montent une workstation IA locale en 2026 est le build RTX 4090 : RTX 4090 (24 Go VRAM) + Ryzen 9 9950X + 64 Go DDR5. Dans le [tableau CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013), elle atteint 186.2 tok/s sur un modèle 7B Q4_0 (rapporté par des développeurs), et le 14B en Q8 tient sans déchargement. Aller directement au niveau : [Budget](#tier1) · [Recommandé](#tier2) · [Professionnel](#tier3).**',
     quickAnswerTop: {
       fr: {
@@ -975,7 +975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'Workstation locale vs location GPU cloud',
           localIf: [
-            'Vous utilisez des modèles locaux 4h+/jour (amortissement du seul GPU : environ 5.3 ans)',
+            'Vous utilisez des modèles locaux 4h+/jour (amortissement du seul GPU : environ 3.8 ans)',
             'La confidentialité ou la résidence des données compte pour votre usage',
             'Vous voulez un coût fixe et prévisible sur le long terme',
             'Vous êtes déjà décidé sur un niveau ci-dessus',
@@ -1021,12 +1021,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       tco: {
         title: 'Coût total de possession : workstation vs GPU cloud',
-        content: 'Un calcul GPU seul, car les totaux système ne sont pas suivis : la médiane de $2,860 des RTX 4090 vendues d\'occasion ([suivi InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), ventes aux États-Unis, octobre 2026) face à la location d\'un A40 Runpod au tarif illustratif de $0.44/h retenu sur cette page comme hypothèse, à trois niveaux d\'usage. La [page tarifaire de Runpod](https://www.runpod.io/pricing), consultée le 2026-11-27, affichait l\'A40 à $0.35/h (Community Cloud) et $0.59/h (Secure Cloud) ; à 4h/jour, l\'amortissement serait alors d\'environ 6.9 et 3.8 ans. L\'électricité correspond aux 450 W de puissance de carte de la RTX 4090 à $0.15/kWh (par exemple 450 W × 4 h × 365 = 657 kWh × $0.15 ≈ $99). Amortissement = prix du GPU ÷ (coût cloud − coût électricité), p. ex. à 4h/jour : $2,860 ÷ ($642 − $99) ≈ 5.3 ans. La RAM, le CPU et les autres pièces l\'allongeraient.',
-        columns: ['Usage', 'Coût cloud/an (A40 à 0,44 $/h)', 'Coût électricité workstation/an', 'Amortissement vs cloud'],
+        content: 'Un calcul GPU seul, car les totaux système ne sont pas suivis : la médiane de $2,860 des RTX 4090 vendues d\'occasion ([suivi InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), ventes aux États-Unis, octobre 2026) face à la location d\'un A40 Runpod au tarif affiché de $0.59/h, à trois niveaux d\'usage. La [page tarifaire de Runpod](https://www.runpod.io/pricing), lue le 23 décembre 2026, affiche l\'A40 à $0.59/h (Secure Cloud) et aucun tarif Community Cloud. L\'électricité correspond aux 450 W de puissance de carte de la RTX 4090 à $0.15/kWh (par exemple 450 W × 4 h × 365 = 657 kWh × $0.15 ≈ $99). Amortissement = prix du GPU ÷ (coût cloud − coût électricité), p. ex. à 4h/jour : $2,860 ÷ ($861 − $99) ≈ 3.8 ans. La RAM, le CPU et les autres pièces l\'allongeraient. Prix en dollars US ; les prix en France peuvent varier.',
+        columns: ['Usage', 'Coût cloud/an (A40 à 0,59 $/h)', 'Coût électricité workstation/an', 'Amortissement vs cloud'],
         rows: [
-          { 'Usage': '2h/jour', 'Coût cloud/an (A40 à 0,44 $/h)': '~$321', 'Coût électricité workstation/an': '$49 (450 W, $0.15/kWh)', 'Amortissement vs cloud': '~10.5 ans (GPU seul)' },
-          { 'Usage': '4h/jour', 'Coût cloud/an (A40 à 0,44 $/h)': '~$642', 'Coût électricité workstation/an': '$99', 'Amortissement vs cloud': '~5.3 ans (GPU seul)' },
-          { 'Usage': '8h/jour', 'Coût cloud/an (A40 à 0,44 $/h)': '~$1,285', 'Coût électricité workstation/an': '$197', 'Amortissement vs cloud': '~2.6 ans (GPU seul)' },
+          { 'Usage': '2h/jour', 'Coût cloud/an (A40 à 0,59 $/h)': '~$431', 'Coût électricité workstation/an': '$49 (450 W, $0.15/kWh)', 'Amortissement vs cloud': '~7.5 ans (GPU seul)' },
+          { 'Usage': '4h/jour', 'Coût cloud/an (A40 à 0,59 $/h)': '~$861', 'Coût électricité workstation/an': '$99', 'Amortissement vs cloud': '~3.8 ans (GPU seul)' },
+          { 'Usage': '8h/jour', 'Coût cloud/an (A40 à 0,59 $/h)': '~$1,723', 'Coût électricité workstation/an': '$197', 'Amortissement vs cloud': '~1.9 ans (GPU seul)' },
         ],
         note: 'Dans ce calcul GPU seul, la workstation ne s\'amortit en quelques années qu\'à partir d\'environ 4h/jour d\'usage ; en dessous, la location cloud est probablement financièrement préférable. Confidentialité et indépendance vis-à-vis du cloud restent des raisons valables indépendamment de l\'amortissement.',
       },
@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Vaut-il mieux construire une workstation ou louer des GPU cloud ?',
-            a: 'Pour une utilisation régulière (4h+/jour), la workstation est probablement gagnante. Un A40 48 Go sur Runpod au tarif illustratif de $0.44/h coûte ~$642/an à 4h/jour. Pour le GPU seul (RTX 4090 d\'occasion, médiane $2,860), l\'amortissement est d\'environ 5.3 ans à 4h/jour et d\'environ 2.6 ans à 8h/jour ; les autres pièces ne sont pas suivies et l\'allongeraient. Pour une utilisation occasionnelle (<2h/jour), le cloud est probablement moins cher.',
+            a: 'Pour une utilisation régulière (4h+/jour), la workstation est probablement gagnante. Un A40 48 Go sur Runpod au tarif affiché de $0.59/h coûte ~$861/an à 4h/jour. Pour le GPU seul (RTX 4090 d\'occasion, médiane $2,860), l\'amortissement est d\'environ 3.8 ans à 4h/jour et d\'environ 1.9 ans à 8h/jour ; les autres pièces ne sont pas suivies et l\'allongeraient. Pour une utilisation occasionnelle (<2h/jour), le cloud est probablement moins cher.',
           },
           {
             q: 'Pourquoi le prix de la RAM compte-t-il autant pour ces builds ?',
@@ -1092,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'Vaut-il mieux construire une workstation ou louer des GPU cloud ?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Pour 4h+/jour, la workstation est probablement gagnante ; pour le GPU seul (RTX 4090 d\'occasion, médiane $2,860), l\'amortissement est d\'environ 5.3 ans à 4h/jour. Les autres pièces ne sont pas suivies. Pour un usage occasionnel : le cloud est probablement moins cher.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Pour 4h+/jour, la workstation est probablement gagnante ; pour le GPU seul (RTX 4090 d\'occasion, médiane $2,860), l\'amortissement est d\'environ 3.8 ans à 4h/jour. Les autres pièces ne sont pas suivies. Pour un usage occasionnel : le cloud est probablement moins cher.' },
         },
       ],
     },
@@ -1121,7 +1121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 3, name: 'Build professionnel', description: 'Dual RTX 3090 48 Go + Threadripper + 256 Go RAM — 70B Q4 en VRAM' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'Meilleure configuration workstation IA locale 2026 : 3 budgets', datePublished: '2026-05-26', dateModified: '2026-11-27', url: 'https://www.promptquorum.com/fr/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'fr' },
+    schema: { '@type': 'TechArticle', headline: 'Meilleure configuration workstation IA locale 2026 : 3 budgets', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/fr/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'fr' },
   },
 
   ja: {
@@ -1132,7 +1132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/best-workstation-build-local-ai-2026-overview-hero-ja.webp',
     title: 'ローカルAI最高ワークステーション構成2026年版：3つの予算別ビルド',
-    seoTitle: 'AIワークステーション構築2026：RTX 4090が最適、3段階',
+    seoTitle: 'AIワークステーション構築2026：RTX 4090が最適',
     metaDescription: 'RTX 4090がほとんどのユーザーに最適です。3段階の構成と実際のGPU価格：バジェット（中古RTX 3090）、推奨（RTX 4090）、プロ（デュアルRTX 3090）。',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
@@ -1142,7 +1142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'プロ構成パーツを見る →', url: 'https://www.amazon.co.jp/s?k=Threadripper+7960X', productName: 'Professional Workstation Parts', productCategory: 'pc-component' },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     leadAnswerBlock: '**2026年にローカルAIワークステーションを組むほとんどのユーザーに当サイトがすすめるのはRTX 4090のビルド：RTX 4090（24GB VRAM）+ Ryzen 9 9950X + 64GB DDR5。[llama.cppのCUDAスコアボード](https://github.com/ggml-org/llama.cpp/discussions/15013)では7B Q4_0モデルで186.2 tok/s（開発者報告）に達し、14BはQ8でオフロードなしで収まります。各段階へ：[バジェット](#tier1)・[推奨](#tier2)・[プロ](#tier3)。**',
     quickAnswerTop: {
       ja: {
@@ -1325,7 +1325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'ローカルワークステーション vs クラウドGPUレンタル',
           localIf: [
-            'ローカルモデルを1日4時間以上使用する（この場合、GPUのみの回収期間は約5.3年）',
+            'ローカルモデルを1日4時間以上使用する（この場合、GPUのみの回収期間は約3.8年）',
             'プライバシーやデータ所在地が重要',
             '固定で予測可能な長期コストを望む',
             '既に上記のいずれかの構成に決めている',
@@ -1371,12 +1371,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       tco: {
         title: '総所有コスト：ワークステーション vs クラウドGPU',
-        content: 'システム総額は追跡していないため、GPUのみの試算です：中古RTX 4090の成約中央値$2,860（[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、米国の成約、2026年10月）と、このページで仮定している例示レート$0.44/時のRunpod A40レンタルを、3つの利用レベルで比較します。2026-11-27に確認した[Runpodの料金ページ](https://www.runpod.io/pricing)では、A40は$0.35/時（Community Cloud）と$0.59/時（Secure Cloud）で、1日4時間の場合の回収期間はそれぞれ約6.9年と約3.8年になります。電気代はRTX 4090のボード電力450 Wを$0.15/kWhで計算（例：450 W × 4時間 × 365 = 657 kWh × $0.15 ≈ $99）。回収期間 = GPU価格 ÷（クラウド費用 − 電気代）、例：1日4時間なら$2,860 ÷（$642 − $99）≈ 5.3年。RAM、CPU、その他の部品は期間を延ばします。',
-        columns: ['利用状況', 'クラウド年間コスト(A40 @$0.44/時)', 'ワークステーション年間電気代', 'クラウド比の回収期間'],
+        content: 'システム総額は追跡していないため、GPUのみの試算です：中古RTX 4090の成約中央値$2,860（[InsiderLLMのGPU価格トラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)、米国の成約、2026年10月）と、掲載レート$0.59/時のRunpod A40レンタルを、3つの利用レベルで比較します。2026年12月23日に読み取った[Runpodの料金ページ](https://www.runpod.io/pricing)では、A40は$0.59/時（Secure Cloud）で、Community Cloudの料金は掲載されていません。電気代はRTX 4090のボード電力450 Wを$0.15/kWhで計算（例：450 W × 4時間 × 365 = 657 kWh × $0.15 ≈ $99）。回収期間 = GPU価格 ÷（クラウド費用 − 電気代）、例：1日4時間なら$2,860 ÷（$861 − $99）≈ 3.8年。RAM、CPU、その他の部品は期間を延ばします。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。',
+        columns: ['利用状況', 'クラウド年間コスト(A40 @$0.59/時)', 'ワークステーション年間電気代', 'クラウド比の回収期間'],
         rows: [
-          { '利用状況': '1日2時間', 'クラウド年間コスト(A40 @$0.44/時)': '~$321', 'ワークステーション年間電気代': '$49 (450 W, $0.15/kWh)', 'クラウド比の回収期間': '~10.5 年 (GPUのみ)' },
-          { '利用状況': '1日4時間', 'クラウド年間コスト(A40 @$0.44/時)': '~$642', 'ワークステーション年間電気代': '$99', 'クラウド比の回収期間': '~5.3 年 (GPUのみ)' },
-          { '利用状況': '1日8時間', 'クラウド年間コスト(A40 @$0.44/時)': '~$1,285', 'ワークステーション年間電気代': '$197', 'クラウド比の回収期間': '~2.6 年 (GPUのみ)' },
+          { '利用状況': '1日2時間', 'クラウド年間コスト(A40 @$0.59/時)': '~$431', 'ワークステーション年間電気代': '$49 (450 W, $0.15/kWh)', 'クラウド比の回収期間': '~7.5 年 (GPUのみ)' },
+          { '利用状況': '1日4時間', 'クラウド年間コスト(A40 @$0.59/時)': '~$861', 'ワークステーション年間電気代': '$99', 'クラウド比の回収期間': '~3.8 年 (GPUのみ)' },
+          { '利用状況': '1日8時間', 'クラウド年間コスト(A40 @$0.59/時)': '~$1,723', 'ワークステーション年間電気代': '$197', 'クラウド比の回収期間': '~1.9 年 (GPUのみ)' },
         ],
         note: 'このGPUのみの試算では、ワークステーションが数年で回収できるのは1日4時間程度以上の利用からで、それ未満ではクラウドレンタルの方が経済的な可能性が高いです。プライバシーとクラウド可用性への非依存は、回収期間とは別の理由でローカルを選ぶ根拠になります。',
       },
@@ -1385,7 +1385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ワークステーションを自作するべきか、クラウドGPUを借りるべきか？',
-            a: '定期利用（1日4時間以上）ならワークステーションが有利な可能性が高いです。RunpodのA40 48GBを例示レート$0.44/時で使うと、1日4時間で年間約$642。GPUのみ（中古RTX 4090、中央値$2,860）の回収期間は、1日4時間で約5.3年、1日8時間で約2.6年です。その他の部品は追跡しておらず、期間を延ばします。偶発的な利用（1日2時間未満）ならクラウドの方が安い可能性が高いです。',
+            a: '定期利用（1日4時間以上）ならワークステーションが有利な可能性が高いです。RunpodのA40 48GBを掲載レート$0.59/時で使うと、1日4時間で年間約$861。GPUのみ（中古RTX 4090、中央値$2,860）の回収期間は、1日4時間で約3.8年、1日8時間で約1.9年です。その他の部品は追跡しておらず、期間を延ばします。偶発的な利用（1日2時間未満）ならクラウドの方が安い可能性が高いです。',
           },
           {
             q: 'なぜRAM価格がこれらの構成でそれほど重要なのですか？',
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: 'ワークステーションを自作するべきか、クラウドGPUを借りるべきか？',
-          acceptedAnswer: { '@type': 'Answer', text: '1日4時間以上の定期利用ならワークステーションが有利な可能性が高く、GPUのみ（中古RTX 4090、中央値$2,860）の回収期間は1日4時間で約5.3年です。その他の部品は追跡していません。偶発的な利用（1日2時間未満）ならクラウドの方が安い可能性が高いです。' },
+          acceptedAnswer: { '@type': 'Answer', text: '1日4時間以上の定期利用ならワークステーションが有利な可能性が高く、GPUのみ（中古RTX 4090、中央値$2,860）の回収期間は1日4時間で約3.8年です。その他の部品は追跡していません。偶発的な利用（1日2時間未満）ならクラウドの方が安い可能性が高いです。' },
         },
       ],
     },
@@ -1475,7 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 3, name: 'プロビルド', description: 'デュアルRTX 3090 48GB + Threadripper + 256GB — 70B Q4をVRAMに収容' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: 'ローカルAI最高ワークステーション構成2026年版：3つの予算別ビルド', datePublished: '2026-05-26', dateModified: '2026-11-27', url: 'https://www.promptquorum.com/ja/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'ja' },
+    schema: { '@type': 'TechArticle', headline: 'ローカルAI最高ワークステーション構成2026年版：3つの予算別ビルド', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/ja/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'ja' },
   },
 
   zh: {
@@ -1496,7 +1496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '查看专业档配件 →', url: 'https://search.jd.com/Search?keyword=Threadripper+7960X', productName: 'Professional Workstation Parts', productCategory: 'pc-component' },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     leadAnswerBlock: '**对于2026年组装本地AI工作站的大多数用户，我们的首选是RTX 4090方案：RTX 4090（24GB显存）+ Ryzen 9 9950X + 64GB DDR5。在[llama.cpp CUDA 排行榜](https://github.com/ggml-org/llama.cpp/discussions/15013)上，它在7B Q4_0模型上达到186.2 tok/s（开发者报告），14B Q8无需卸载即可装下。直达各档位：[入门](#tier1)・[推荐](#tier2)・[专业](#tier3)。**',
     quickAnswerTop: {
       zh: {
@@ -1679,7 +1679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: '本地工作站 vs 云GPU租赁',
           localIf: [
-            '每天使用本地模型4小时以上（此时仅GPU的回本期约5.3年）',
+            '每天使用本地模型4小时以上（此时仅GPU的回本期约3.8年）',
             '隐私或数据留存对你的业务很重要',
             '希望长期成本固定、可预测',
             '已经决定好上述某个档位',
@@ -1725,12 +1725,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       tco: {
         title: '总拥有成本：工作站 vs 云GPU',
-        content: '整机总价未追踪，因此仅做GPU估算：二手RTX 4090成交中位数$2,860（[InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，美国成交，2026年10月）对比本页假设的示例费率$0.44/小时的Runpod A40租赁，分三种使用强度。2026-11-27查看的[Runpod价格页](https://www.runpod.io/pricing)标示A40为$0.35/小时（Community Cloud）和$0.59/小时（Secure Cloud）；按每天4小时计算，回本期分别约为6.9年和3.8年。电费按RTX 4090板卡功耗450 W、$0.15/kWh计算（例如450 W × 4小时 × 365 = 657 kWh × $0.15 ≈ $99）。回本期 = GPU价格 ÷（云端费用 − 电费），例如每天4小时：$2,860 ÷（$642 − $99）≈ 5.3年。RAM、CPU和其他配件会拉长回本期。',
-        columns: ['使用强度', '云端年费（A40 @ 0.44美元/时）', '工作站年电费', '相对云端回本期'],
+        content: '整机总价未追踪，因此仅做GPU估算：二手RTX 4090成交中位数$2,860（[InsiderLLM GPU 价格追踪](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)，美国成交，2026年10月）对比标价$0.59/小时的Runpod A40租赁，分三种使用强度。读取于2026年12月23日的[Runpod价格页](https://www.runpod.io/pricing)标示A40为$0.59/小时（Secure Cloud），未列出Community Cloud价格。电费按RTX 4090板卡功耗450 W、$0.15/kWh计算（例如450 W × 4小时 × 365 = 657 kWh × $0.15 ≈ $99）。回本期 = GPU价格 ÷（云端费用 − 电费），例如每天4小时：$2,860 ÷（$861 − $99）≈ 3.8年。RAM、CPU和其他配件会拉长回本期。',
+        columns: ['使用强度', '云端年费（A40 @ 0.59美元/时）', '工作站年电费', '相对云端回本期'],
         rows: [
-          { '使用强度': '每天2小时', '云端年费（A40 @ 0.44美元/时）': '~$321', '工作站年电费': '$49 (450 W, $0.15/kWh)', '相对云端回本期': '~10.5 年 (仅 GPU)' },
-          { '使用强度': '每天4小时', '云端年费（A40 @ 0.44美元/时）': '~$642', '工作站年电费': '$99', '相对云端回本期': '~5.3 年 (仅 GPU)' },
-          { '使用强度': '每天8小时', '云端年费（A40 @ 0.44美元/时）': '~$1,285', '工作站年电费': '$197', '相对云端回本期': '~2.6 年 (仅 GPU)' },
+          { '使用强度': '每天2小时', '云端年费（A40 @ 0.59美元/时）': '~$431', '工作站年电费': '$49 (450 W, $0.15/kWh)', '相对云端回本期': '~7.5 年 (仅 GPU)' },
+          { '使用强度': '每天4小时', '云端年费（A40 @ 0.59美元/时）': '~$861', '工作站年电费': '$99', '相对云端回本期': '~3.8 年 (仅 GPU)' },
+          { '使用强度': '每天8小时', '云端年费（A40 @ 0.59美元/时）': '~$1,723', '工作站年电费': '$197', '相对云端回本期': '~1.9 年 (仅 GPU)' },
         ],
         note: '在这项仅含GPU的估算中，工作站要到每天约4小时以上使用才能在几年内回本；低于此值，云端租赁很可能更划算。隐私、数据留存和不依赖云端可用性是独立于回本周期的选择本地的理由。',
       },
@@ -1739,7 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '应该自建工作站还是租用云GPU？',
-            a: '常规使用（每天4小时以上）：工作站很可能更划算。Runpod上A40 48GB按示例费率$0.44/小时，每天4小时约$642/年。仅GPU（二手RTX 4090，中位数$2,860）的回本期为每天4小时约5.3年、每天8小时约2.6年；其他配件未追踪，会拉长回本期。偶尔使用（每天2小时以下）：云服务很可能更便宜。',
+            a: '常规使用（每天4小时以上）：工作站很可能更划算。Runpod上A40 48GB按标价$0.59/小时，每天4小时约$861/年。仅GPU（二手RTX 4090，中位数$2,860）的回本期为每天4小时约3.8年、每天8小时约1.9年；其他配件未追踪，会拉长回本期。偶尔使用（每天2小时以下）：云服务很可能更便宜。',
           },
           {
             q: '为什么RAM价格对这些配置影响这么大？',
@@ -1804,7 +1804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         {
           '@type': 'Question',
           name: '应该自建工作站还是租用云GPU？',
-          acceptedAnswer: { '@type': 'Answer', text: '每天4小时以上使用：工作站很可能更划算；仅GPU（二手RTX 4090，中位数$2,860）的回本期为每天4小时约5.3年。其他配件未追踪。偶尔使用：云服务很可能更便宜。' },
+          acceptedAnswer: { '@type': 'Answer', text: '每天4小时以上使用：工作站很可能更划算；仅GPU（二手RTX 4090，中位数$2,860）的回本期为每天4小时约3.8年。其他配件未追踪。偶尔使用：云服务很可能更便宜。' },
         },
         {
           '@type': 'Question',
@@ -1838,7 +1838,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'ListItem', position: 3, name: '专业方案', description: '双RTX 3090 48GB + Threadripper + 256GB — 70B Q4装入显存' },
       ],
     },
-    schema: { '@type': 'TechArticle', headline: '2026年本地AI最佳工作站配置：三档预算方案', datePublished: '2026-05-26', dateModified: '2026-11-27', url: 'https://www.promptquorum.com/zh/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'zh' },
+    schema: { '@type': 'TechArticle', headline: '2026年本地AI最佳工作站配置：三档预算方案', datePublished: '2026-05-26', dateModified: '2026-12-23', url: 'https://www.promptquorum.com/zh/power-local-llm/best-workstation-build-local-ai-2026', inLanguage: 'zh' },
   },
 
   es: {
@@ -1859,7 +1859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Ver componentes del build Profesional →', url: 'https://www.amazon.es/s?k=Threadripper+7960X', productName: 'Professional Workstation Parts', productCategory: 'pc-component' },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     leadAnswerBlock: '**Nuestra elección para la mayoría de quienes montan una workstation de IA local en 2026 es el build con RTX 4090: RTX 4090 (24 GB VRAM) + Ryzen 9 9950X + 64 GB DDR5. En la [tabla CUDA de llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) alcanza 186,2 tok/s con un modelo 7B Q4_0 (informado por desarrolladores), y el 14B en Q8 cabe sin offloading. Ir directo al nivel: [Económico](#tier1) · [Recomendado](#tier2) · [Profesional](#tier3).**',
     quickAnswerTop: {
       es: {
@@ -2043,7 +2043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'Workstation local vs. alquiler de GPU en la nube',
           localIf: [
-            'Usas modelos locales 4+ horas/día (la GPU sola se amortiza entonces en unos 5,3 años)',
+            'Usas modelos locales 4+ horas/día (la GPU sola se amortiza entonces en unos 3,8 años)',
             'La privacidad o la residencia de datos importan para tu caso de uso',
             'Quieres un coste fijo y predecible a largo plazo',
             'Ya te has decidido por un nivel de arriba',
@@ -2089,12 +2089,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       tco: {
         title: 'Coste total de propiedad: workstation vs. GPU en la nube',
-        content: 'Un cálculo solo de GPU, porque los totales del sistema no se rastrean: la mediana de $2.860 de las RTX 4090 vendidas de segunda mano ([rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), ventas en EE. UU., octubre de 2026) frente al alquiler de una A40 de Runpod a la tarifa ilustrativa de $0,44/h que esta página toma como supuesto, en tres niveles de uso. La [página de precios de Runpod](https://www.runpod.io/pricing), consultada el 2026-11-27, mostraba la A40 a $0,35/h (Community Cloud) y $0,59/h (Secure Cloud); a 4 h/día, la amortización sería de unos 6,9 y 3,8 años. La electricidad son los 450 W de potencia de placa de la RTX 4090 a $0,15/kWh (por ejemplo 450 W × 4 h × 365 = 657 kWh × $0,15 ≈ $99). Amortización = precio de la GPU ÷ (coste en la nube − coste eléctrico), p. ej. a 4 h/día: $2.860 ÷ ($642 − $99) ≈ 5,3 años. La RAM, la CPU y el resto de piezas la alargarían.',
-        columns: ['Uso', 'Coste nube/año (A40 a 0,44 $/h)', 'Coste eléctrico workstation/año', 'Amortización vs. nube'],
+        content: 'Un cálculo solo de GPU, porque los totales del sistema no se rastrean: la mediana de $2.860 de las RTX 4090 vendidas de segunda mano ([rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), ventas en EE. UU., octubre de 2026) frente al alquiler de una A40 de Runpod a la tarifa listada de $0,59/h, en tres niveles de uso. La [página de precios de Runpod](https://www.runpod.io/pricing), leída el 23 de diciembre de 2026, muestra la A40 a $0,59/h (Secure Cloud) y ninguna tarifa de Community Cloud. La electricidad son los 450 W de potencia de placa de la RTX 4090 a $0,15/kWh (por ejemplo 450 W × 4 h × 365 = 657 kWh × $0,15 ≈ $99). Amortización = precio de la GPU ÷ (coste en la nube − coste eléctrico), p. ej. a 4 h/día: $2.860 ÷ ($861 − $99) ≈ 3,8 años. La RAM, la CPU y el resto de piezas la alargarían.',
+        columns: ['Uso', 'Coste nube/año (A40 a 0,59 $/h)', 'Coste eléctrico workstation/año', 'Amortización vs. nube'],
         rows: [
-          { 'Uso': '2 h/día', 'Coste nube/año (A40 a 0,44 $/h)': '~$321', 'Coste eléctrico workstation/año': '$49 (450 W, $0,15/kWh)', 'Amortización vs. nube': '~10,5 años (solo GPU)' },
-          { 'Uso': '4 h/día', 'Coste nube/año (A40 a 0,44 $/h)': '~$642', 'Coste eléctrico workstation/año': '$99', 'Amortización vs. nube': '~5,3 años (solo GPU)' },
-          { 'Uso': '8 h/día', 'Coste nube/año (A40 a 0,44 $/h)': '~$1.285', 'Coste eléctrico workstation/año': '$197', 'Amortización vs. nube': '~2,6 años (solo GPU)' },
+          { 'Uso': '2 h/día', 'Coste nube/año (A40 a 0,59 $/h)': '~$431', 'Coste eléctrico workstation/año': '$49 (450 W, $0,15/kWh)', 'Amortización vs. nube': '~7,5 años (solo GPU)' },
+          { 'Uso': '4 h/día', 'Coste nube/año (A40 a 0,59 $/h)': '~$861', 'Coste eléctrico workstation/año': '$99', 'Amortización vs. nube': '~3,8 años (solo GPU)' },
+          { 'Uso': '8 h/día', 'Coste nube/año (A40 a 0,59 $/h)': '~$1.723', 'Coste eléctrico workstation/año': '$197', 'Amortización vs. nube': '~1,9 años (solo GPU)' },
         ],
         note: 'En este cálculo solo de GPU, la workstation se amortiza en pocos años únicamente a partir de ~4 h/día de uso; por debajo, el alquiler en la nube probablemente sale más barato. La privacidad y la independencia de la disponibilidad en la nube son razones aparte para ir local.',
       },
@@ -2103,7 +2103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Es mejor construir una workstation o alquilar GPU en la nube para ejecutar modelos de 70B?',
-            a: 'Para uso regular (4+ horas al día), la workstation probablemente gana. Una A40 de 48 GB en Runpod a la tarifa ilustrativa de $0,44/h cuesta ~$642 al año a 4 horas al día. Solo para la GPU (RTX 4090 usada, mediana $2.860), la amortización es de unos 5,3 años a 4 h/día y de unos 2,6 años a 8 h/día; el resto de piezas no se rastrea y la alargaría. Para uso ocasional (menos de 2 horas al día), la nube probablemente es más económica.',
+            a: 'Para uso regular (4+ horas al día), la workstation probablemente gana. Una A40 de 48 GB en Runpod a la tarifa listada de $0,59/h cuesta ~$861 al año a 4 horas al día. Solo para la GPU (RTX 4090 usada, mediana $2.860), la amortización es de unos 3,8 años a 4 h/día y de unos 1,9 años a 8 h/día; el resto de piezas no se rastrea y la alargaría. Para uso ocasional (menos de 2 horas al día), la nube probablemente es más económica.',
           },
           {
             q: '¿Por qué importa tanto el precio de la RAM en estos builds?',
@@ -2166,7 +2166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '¿Es mejor construir una workstation o alquilar GPU en la nube para ejecutar modelos de 70B?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Para uso regular (4+ horas al día), la workstation probablemente gana; solo para la GPU (RTX 4090 usada, mediana $2.860), la amortización es de unos 5,3 años a 4 h/día. El resto de piezas no se rastrea. Para uso ocasional, la nube probablemente es más barata.',
+            text: 'Para uso regular (4+ horas al día), la workstation probablemente gana; solo para la GPU (RTX 4090 usada, mediana $2.860), la amortización es de unos 3,8 años a 4 h/día. El resto de piezas no se rastrea. Para uso ocasional, la nube probablemente es más barata.',
           },
         },
         {
@@ -2203,7 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Mejor workstation para IA local 2026: tres niveles de presupuesto',
       description: 'Listas completas de componentes para tres builds de workstation de IA local: económico, recomendado y profesional, con precios de GPU fechados y el impacto de la escasez de DDR5 de 2026.',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/es/power-local-llm/best-workstation-build-local-ai-2026',
       inLanguage: 'es',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -2220,7 +2220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/best-workstation-build-local-ai-2026-overview-hero-ko.webp',
     title: '2026년 로컬 AI를 위한 최고의 워크스테이션: 3가지 예산 수준',
-    seoTitle: '2026년 로컬 AI 워크스테이션: RTX 4090 추천, 3단계 구성',
+    seoTitle: '2026년 로컬 AI 워크스테이션: RTX 4090 추천, 3단계',
     metaDescription: 'RTX 4090이 대부분의 사용자에게 최적입니다. 3단계 구성과 실제 GPU 가격: 경제형(중고 RTX 3090), 추천형(RTX 4090), 전문가형(듀얼 RTX 3090).',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
@@ -2230,7 +2230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '전문가형 구성 부품 보기 →', url: 'https://www.coupang.com/np/search?q=Threadripper+7960X', productName: 'Professional Workstation Parts', productCategory: 'pc-component' },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     leadAnswerBlock: '**2026년에 로컬 AI 워크스테이션을 구성하는 대부분의 사용자에게 저희가 추천하는 것은 RTX 4090 빌드입니다: RTX 4090(24 GB VRAM) + Ryzen 9 9950X + 64 GB DDR5. [llama.cpp CUDA 스코어보드](https://github.com/ggml-org/llama.cpp/discussions/15013)에서 7B Q4_0 모델 기준 186.2 tok/s(개발자 보고)에 도달하며, 14B Q8은 오프로딩 없이 들어갑니다. 단계별 바로가기: [경제형](#tier1) · [추천형](#tier2) · [전문가형](#tier3).**',
     quickAnswerTop: {
       ko: {
@@ -2413,7 +2413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: '로컬 워크스테이션 vs 클라우드 GPU 대여',
           localIf: [
-            '로컬 모델을 하루 4시간 이상 사용한다(이 경우 GPU만의 회수 기간은 약 5.3년)',
+            '로컬 모델을 하루 4시간 이상 사용한다(이 경우 GPU만의 회수 기간은 약 3.8년)',
             '프라이버시나 데이터 보관 위치가 중요하다',
             '장기적으로 고정되고 예측 가능한 비용을 원한다',
             '이미 위의 특정 단계로 결정했다',
@@ -2459,12 +2459,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       tco: {
         title: '총소유비용: 워크스테이션 vs 클라우드 GPU',
-        content: '시스템 총액을 추적하지 않으므로 GPU만의 시산입니다: 중고 RTX 4090 체결 중앙값 $2,860([InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), 미국 체결, 2026년 10월)과, 이 페이지에서 가정한 예시 요율 $0.44/시간의 Runpod A40 대여를 세 가지 사용량으로 비교합니다. 2026-11-27에 확인한 [Runpod 요금 페이지](https://www.runpod.io/pricing)에는 A40이 $0.35/시간(Community Cloud)과 $0.59/시간(Secure Cloud)으로 표시되어 있었으며, 하루 4시간 기준 회수 기간은 각각 약 6.9년과 3.8년입니다. 전기료는 RTX 4090 보드 전력 450 W를 $0.15/kWh로 계산했습니다(예: 450 W × 4시간 × 365 = 657 kWh × $0.15 ≈ $99). 회수 기간 = GPU 가격 ÷ (클라우드 비용 − 전기료), 예: 하루 4시간이면 $2,860 ÷ ($642 − $99) ≈ 5.3년. RAM, CPU 등 나머지 부품은 기간을 늘립니다.',
-        columns: ['사용량', '클라우드 연간 비용(A40 @ $0.44/시간)', '워크스테이션 연간 전기료', '클라우드 대비 회수 기간'],
+        content: '시스템 총액을 추적하지 않으므로 GPU만의 시산입니다: 중고 RTX 4090 체결 중앙값 $2,860([InsiderLLM GPU 가격 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), 미국 체결, 2026년 10월)과, 게재 요율 $0.59/시간의 Runpod A40 대여를 세 가지 사용량으로 비교합니다. 2026년 12월 23일에 읽은 [Runpod 요금 페이지](https://www.runpod.io/pricing)에는 A40이 $0.59/시간(Secure Cloud)으로 표시되어 있고 Community Cloud 요금은 없습니다. 전기료는 RTX 4090 보드 전력 450 W를 $0.15/kWh로 계산했습니다(예: 450 W × 4시간 × 365 = 657 kWh × $0.15 ≈ $99). 회수 기간 = GPU 가격 ÷ (클라우드 비용 − 전기료), 예: 하루 4시간이면 $2,860 ÷ ($861 − $99) ≈ 3.8년. RAM, CPU 등 나머지 부품은 기간을 늘립니다.',
+        columns: ['사용량', '클라우드 연간 비용(A40 @ $0.59/시간)', '워크스테이션 연간 전기료', '클라우드 대비 회수 기간'],
         rows: [
-          { '사용량': '하루 2시간', '클라우드 연간 비용(A40 @ $0.44/시간)': '~$321', '워크스테이션 연간 전기료': '$49 (450 W, $0.15/kWh)', '클라우드 대비 회수 기간': '~10.5 년 (GPU만)' },
-          { '사용량': '하루 4시간', '클라우드 연간 비용(A40 @ $0.44/시간)': '~$642', '워크스테이션 연간 전기료': '$99', '클라우드 대비 회수 기간': '~5.3 년 (GPU만)' },
-          { '사용량': '하루 8시간', '클라우드 연간 비용(A40 @ $0.44/시간)': '~$1,285', '워크스테이션 연간 전기료': '$197', '클라우드 대비 회수 기간': '~2.6 년 (GPU만)' },
+          { '사용량': '하루 2시간', '클라우드 연간 비용(A40 @ $0.59/시간)': '~$431', '워크스테이션 연간 전기료': '$49 (450 W, $0.15/kWh)', '클라우드 대비 회수 기간': '~7.5 년 (GPU만)' },
+          { '사용량': '하루 4시간', '클라우드 연간 비용(A40 @ $0.59/시간)': '~$861', '워크스테이션 연간 전기료': '$99', '클라우드 대비 회수 기간': '~3.8 년 (GPU만)' },
+          { '사용량': '하루 8시간', '클라우드 연간 비용(A40 @ $0.59/시간)': '~$1,723', '워크스테이션 연간 전기료': '$197', '클라우드 대비 회수 기간': '~1.9 년 (GPU만)' },
         ],
         note: '이 GPU만의 시산에서 워크스테이션이 몇 년 안에 회수되는 것은 하루 약 4시간 이상 사용할 때부터이며, 그 이하에서는 클라우드 대여가 재정적으로 더 유리할 가능성이 높습니다. 프라이버시와 클라우드 가용성에 의존하지 않는 점은 회수 기간과 별개로 로컬을 선택할 이유입니다.',
       },
@@ -2473,7 +2473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '70B 모델 실행을 위해 워크스테이션을 만드는 것이 낫습니까, 클라우드에서 GPU를 빌리는 것이 낫습니까?',
-            a: '정기적인 사용(하루 4시간 이상)이라면 워크스테이션이 유리할 가능성이 높습니다. Runpod의 A40 48 GB를 예시 요율 $0.44/h로 쓰면 하루 4시간에 연간 약 $642입니다. GPU만 보면(중고 RTX 4090, 중앙값 $2,860) 회수 기간은 하루 4시간에 약 5.3년, 하루 8시간에 약 2.6년이며, 나머지 부품은 추적하지 않아 기간을 늘립니다. 가끔 사용(하루 2시간 미만)이라면 클라우드가 더 경제적일 가능성이 높습니다.',
+            a: '정기적인 사용(하루 4시간 이상)이라면 워크스테이션이 유리할 가능성이 높습니다. Runpod의 A40 48 GB를 게재 요율 $0.59/h로 쓰면 하루 4시간에 연간 약 $861입니다. GPU만 보면(중고 RTX 4090, 중앙값 $2,860) 회수 기간은 하루 4시간에 약 3.8년, 하루 8시간에 약 1.9년이며, 나머지 부품은 추적하지 않아 기간을 늘립니다. 가끔 사용(하루 2시간 미만)이라면 클라우드가 더 경제적일 가능성이 높습니다.',
           },
           {
             q: '이 구성에서 RAM 가격이 왜 그렇게 중요합니까?',
@@ -2536,7 +2536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: '70B 모델 실행을 위해 워크스테이션을 만드는 것이 낫습니까, 클라우드에서 GPU를 빌리는 것이 낫습니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '정기적인 사용(하루 4시간 이상)이라면 워크스테이션이 유리할 가능성이 높으며, GPU만 보면(중고 RTX 4090, 중앙값 $2,860) 회수 기간은 하루 4시간에 약 5.3년입니다. 나머지 부품은 추적하지 않습니다. 가끔 사용한다면 클라우드가 더 저렴할 가능성이 높습니다.',
+            text: '정기적인 사용(하루 4시간 이상)이라면 워크스테이션이 유리할 가능성이 높으며, GPU만 보면(중고 RTX 4090, 중앙값 $2,860) 회수 기간은 하루 4시간에 약 3.8년입니다. 나머지 부품은 추적하지 않습니다. 가끔 사용한다면 클라우드가 더 저렴할 가능성이 높습니다.',
           },
         },
         {
@@ -2573,7 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: '2026년 로컬 AI를 위한 최고의 워크스테이션: 3가지 예산 수준',
       description: '3가지 로컬 AI 워크스테이션 빌드의 완전한 부품 목록: 경제형, 추천형, 전문가형. 날짜가 명시된 GPU 가격과 2026년 DDR5 부족의 영향 포함.',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-workstation-build-local-ai-2026',
       inLanguage: 'ko',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -2600,7 +2600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Ver componentes do build Profissional →', url: 'https://www.mercadolivre.com.br/search?q=Threadripper+7960X', productName: 'Professional Workstation Parts', productCategory: 'pc-component' },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     leadAnswerBlock: '**Nossa escolha para a maioria de quem monta uma workstation de IA local em 2026 é o build com RTX 4090: RTX 4090 (24 GB VRAM) + Ryzen 9 9950X + 64 GB DDR5. No [placar CUDA do llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) ela atinge 186,2 tok/s em um modelo 7B Q4_0 (informado por desenvolvedores), e o 14B em Q8 cabe sem offloading. Vá direto ao nível: [Econômico](#tier1) · [Recomendado](#tier2) · [Profissional](#tier3).**',
     quickAnswerTop: {
       pt: {
@@ -2783,7 +2783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'Workstation local vs. aluguel de GPU na nuvem',
           localIf: [
-            'Você usa modelos locais 4+ horas/dia (só a GPU se paga então em cerca de 5,3 anos)',
+            'Você usa modelos locais 4+ horas/dia (só a GPU se paga então em cerca de 3,8 anos)',
             'Privacidade ou residência de dados importam para seu uso',
             'Você quer um custo fixo e previsível a longo prazo',
             'Você já decidiu por um dos níveis acima',
@@ -2829,12 +2829,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       tco: {
         title: 'Custo total de propriedade: workstation vs. GPU na nuvem',
-        content: 'Um cálculo só da GPU, porque os totais do sistema não são rastreados: a mediana de $2.860 das RTX 4090 vendidas como usadas ([rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), vendas nos EUA, outubro de 2026) contra o aluguel de uma A40 da Runpod à tarifa ilustrativa de $0,44/h adotada nesta página como premissa, em três níveis de uso. A [página de preços da Runpod](https://www.runpod.io/pricing), consultada em 2026-11-27, listava a A40 a $0,35/h (Community Cloud) e $0,59/h (Secure Cloud); a 4 h/dia, o retorno seria de cerca de 6,9 e 3,8 anos. A eletricidade é a potência de placa de 450 W da RTX 4090 a $0,15/kWh (por exemplo 450 W × 4 h × 365 = 657 kWh × $0,15 ≈ $99). Retorno = preço da GPU ÷ (custo na nuvem − custo elétrico), p. ex. a 4 h/dia: $2.860 ÷ ($642 − $99) ≈ 5,3 anos. RAM, CPU e demais peças o alongariam.',
-        columns: ['Uso', 'Custo nuvem/ano (A40 a US$0,44/h)', 'Custo elétrico workstation/ano', 'Retorno vs. nuvem'],
+        content: 'Um cálculo só da GPU, porque os totais do sistema não são rastreados: a mediana de $2.860 das RTX 4090 vendidas como usadas ([rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/), vendas nos EUA, outubro de 2026) contra o aluguel de uma A40 da Runpod à tarifa listada de $0,59/h, em três níveis de uso. A [página de preços da Runpod](https://www.runpod.io/pricing), lida em 23 de dezembro de 2026, lista a A40 a $0,59/h (Secure Cloud) e nenhuma tarifa da Community Cloud. A eletricidade é a potência de placa de 450 W da RTX 4090 a $0,15/kWh (por exemplo 450 W × 4 h × 365 = 657 kWh × $0,15 ≈ $99). Retorno = preço da GPU ÷ (custo na nuvem − custo elétrico), p. ex. a 4 h/dia: $2.860 ÷ ($861 − $99) ≈ 3,8 anos. RAM, CPU e demais peças o alongariam.',
+        columns: ['Uso', 'Custo nuvem/ano (A40 a US$0,59/h)', 'Custo elétrico workstation/ano', 'Retorno vs. nuvem'],
         rows: [
-          { 'Uso': '2 h/dia', 'Custo nuvem/ano (A40 a US$0,44/h)': '~$321', 'Custo elétrico workstation/ano': '$49 (450 W, $0,15/kWh)', 'Retorno vs. nuvem': '~10,5 anos (só a GPU)' },
-          { 'Uso': '4 h/dia', 'Custo nuvem/ano (A40 a US$0,44/h)': '~$642', 'Custo elétrico workstation/ano': '$99', 'Retorno vs. nuvem': '~5,3 anos (só a GPU)' },
-          { 'Uso': '8 h/dia', 'Custo nuvem/ano (A40 a US$0,44/h)': '~$1.285', 'Custo elétrico workstation/ano': '$197', 'Retorno vs. nuvem': '~2,6 anos (só a GPU)' },
+          { 'Uso': '2 h/dia', 'Custo nuvem/ano (A40 a US$0,59/h)': '~$431', 'Custo elétrico workstation/ano': '$49 (450 W, $0,15/kWh)', 'Retorno vs. nuvem': '~7,5 anos (só a GPU)' },
+          { 'Uso': '4 h/dia', 'Custo nuvem/ano (A40 a US$0,59/h)': '~$861', 'Custo elétrico workstation/ano': '$99', 'Retorno vs. nuvem': '~3,8 anos (só a GPU)' },
+          { 'Uso': '8 h/dia', 'Custo nuvem/ano (A40 a US$0,59/h)': '~$1.723', 'Custo elétrico workstation/ano': '$197', 'Retorno vs. nuvem': '~1,9 anos (só a GPU)' },
         ],
         note: 'Neste cálculo só da GPU, a workstation se paga em poucos anos apenas a partir de ~4 h/dia de uso; abaixo disso o aluguel na nuvem provavelmente sai mais barato. Privacidade e independência da disponibilidade na nuvem são razões à parte para ir local, independentemente do retorno financeiro.',
       },
@@ -2843,7 +2843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'É melhor montar uma workstation ou alugar GPU na nuvem para rodar modelos de 70B?',
-            a: 'Para uso regular (4+ horas por dia), a workstation provavelmente compensa. Uma A40 de 48 GB na Runpod à tarifa ilustrativa de $0,44/h custa ~$642 por ano a 4 horas por dia. Só para a GPU (RTX 4090 usada, mediana $2.860), o retorno é de cerca de 5,3 anos a 4 h/dia e de cerca de 2,6 anos a 8 h/dia; as demais peças não são rastreadas e o alongariam. Para uso ocasional, a nuvem provavelmente é mais econômica.',
+            a: 'Para uso regular (4+ horas por dia), a workstation provavelmente compensa. Uma A40 de 48 GB na Runpod à tarifa listada de $0,59/h custa ~$861 por ano a 4 horas por dia. Só para a GPU (RTX 4090 usada, mediana $2.860), o retorno é de cerca de 3,8 anos a 4 h/dia e de cerca de 1,9 anos a 8 h/dia; as demais peças não são rastreadas e o alongariam. Para uso ocasional, a nuvem provavelmente é mais econômica.',
           },
           {
             q: 'Por que o preço da RAM pesa tanto nesses builds?',
@@ -2906,7 +2906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'É melhor montar uma workstation ou alugar GPU na nuvem para rodar modelos de 70B?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Para uso regular (4+ horas por dia), a workstation provavelmente compensa; só para a GPU (RTX 4090 usada, mediana $2.860), o retorno é de cerca de 5,3 anos a 4 h/dia. As demais peças não são rastreadas. Para uso ocasional, a nuvem provavelmente é mais barata.',
+            text: 'Para uso regular (4+ horas por dia), a workstation provavelmente compensa; só para a GPU (RTX 4090 usada, mediana $2.860), o retorno é de cerca de 3,8 anos a 4 h/dia. As demais peças não são rastreadas. Para uso ocasional, a nuvem provavelmente é mais barata.',
           },
         },
         {
@@ -2943,7 +2943,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'Melhor workstation para IA local 2026: três níveis de orçamento',
       description: 'Listas completas de componentes para três builds de workstation de IA local: econômico, recomendado e profissional, com preços de GPU datados e o impacto da escassez de DDR5 de 2026.',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-workstation-build-local-ai-2026',
       inLanguage: 'pt-BR',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -2961,7 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Overview & Reference',
     heroImage: '/images/best-workstation-build-local-ai-2026-overview-hero-ar.webp',
     title: 'أفضل محطة عمل للذكاء الاصطناعي المحلي ⁨2026⁩: ثلاثة مستويات ميزانية',
-    seoTitle: 'محطة عمل الذكاء الاصطناعي 2026: RTX 4090 الأفضل، 3 مستويات',
+    seoTitle: 'محطة عمل الذكاء الاصطناعي 2026: RTX 4090 الأفضل',
     metaDescription: 'RTX 4090 هو اختيارنا لمعظم المستخدمين. ثلاثة مستويات بأسعار GPU حقيقية: اقتصادي (RTX 3090 مستعمل)، موصى به (RTX 4090)، احترافي (RTX 3090 مزدوج).',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
@@ -2971,7 +2971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'عرض مكونات الإعداد الاحترافي →', url: 'https://www.noon.com/uae-en/search/?q=Threadripper+7960X', productName: 'Professional Workstation Parts', productCategory: 'pc-component' },
     ],
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     leadAnswerBlock: '**خيارنا لمعظم من يبنون محطة عمل للذكاء الاصطناعي المحلي في 2026 هو الإعداد المبني على RTX 4090: RTX 4090 (24 GB VRAM) + Ryzen 9 9950X + 64 GB DDR5. وفق [لوحة نتائج CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) تبلغ 186.2 tok/s على نموذج 7B Q4_0 (بحسب تقارير المطورين)، ويتسع 14B بتكميم Q8 بدون تفريغ. انتقل مباشرةً إلى المستوى: [اقتصادي](#tier1) · [موصى به](#tier2) · [احترافي](#tier3).**',
     quickAnswerTop: {
       ar: {
@@ -3154,7 +3154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         decisionBlock: {
           title: 'محطة عمل محلية مقابل استئجار GPU سحابية',
           localIf: [
-            'تستخدم النماذج المحلية 4 ساعات أو أكثر يومياً (عندها تُسترد كلفة GPU وحدها خلال نحو 5.3 سنة)',
+            'تستخدم النماذج المحلية 4 ساعات أو أكثر يومياً (عندها تُسترد كلفة GPU وحدها خلال نحو 3.8 سنة)',
             'الخصوصية أو مكان تخزين البيانات مهم لعملك',
             'تريد تكلفة ثابتة ومتوقعة على المدى الطويل',
             'قررت بالفعل أحد المستويات أعلاه',
@@ -3200,12 +3200,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       tco: {
         title: 'إجمالي تكلفة الملكية: محطة العمل مقابل GPU السحابية',
-        content: 'حساب لـ GPU وحدها لأن إجماليات النظام غير متتبَّعة: وسيط $2,860 لـ RTX 4090 المستعملة المباعة ([متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، مبيعات أمريكية، أكتوبر 2026) مقابل استئجار A40 من Runpod بالسعر التوضيحي $0.44/ساعة المفترض في هذه الصفحة، عند ثلاثة مستويات استخدام. وكانت [صفحة أسعار Runpod](https://www.runpod.io/pricing) التي اطُّلع عليها في 2026-11-27 تعرض A40 بسعر $0.35/ساعة (Community Cloud) و$0.59/ساعة (Secure Cloud)؛ وعند 4 ساعات يومياً يصبح الاسترداد نحو 6.9 و3.8 سنة على التوالي. الكهرباء هي قدرة لوحة RTX 4090 البالغة 450 W بسعر $0.15/kWh (مثلاً 450 W × 4 ساعات × 365 = 657 kWh × $0.15 ≈ $99). الاسترداد = سعر GPU ÷ (تكلفة السحابة − تكلفة الكهرباء)، مثلاً عند 4 ساعات/يوم: $2,860 ÷ ($642 − $99) ≈ 5.3 سنة. وRAM والمعالج وبقية القطع ستطيله.',
-        columns: ['الاستخدام', 'تكلفة السحابة/سنة (A40 بسعر 0.44$/ساعة)', 'تكلفة كهرباء محطة العمل/سنة', 'الاسترداد مقابل السحابة'],
+        content: 'حساب لـ GPU وحدها لأن إجماليات النظام غير متتبَّعة: وسيط $2,860 لـ RTX 4090 المستعملة المباعة ([متتبع أسعار InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)، مبيعات أمريكية، أكتوبر 2026) مقابل استئجار A40 من Runpod بالسعر المدرج $0.59/ساعة، عند ثلاثة مستويات استخدام. وتعرض [صفحة أسعار Runpod](https://www.runpod.io/pricing) التي قُرئت في 23 ديسمبر 2026 بطاقة A40 بسعر $0.59/ساعة (Secure Cloud) ولا تدرج أسعار Community Cloud. الكهرباء هي قدرة لوحة RTX 4090 البالغة 450 W بسعر $0.15/kWh (مثلاً 450 W × 4 ساعات × 365 = 657 kWh × $0.15 ≈ $99). الاسترداد = سعر GPU ÷ (تكلفة السحابة − تكلفة الكهرباء)، مثلاً عند 4 ساعات/يوم: $2,860 ÷ ($861 − $99) ≈ 3.8 سنة. وRAM والمعالج وبقية القطع ستطيله.',
+        columns: ['الاستخدام', 'تكلفة السحابة/سنة (A40 بسعر 0.59$/ساعة)', 'تكلفة كهرباء محطة العمل/سنة', 'الاسترداد مقابل السحابة'],
         rows: [
-          { 'الاستخدام': 'ساعتان/يوم', 'تكلفة السحابة/سنة (A40 بسعر 0.44$/ساعة)': '~$321', 'تكلفة كهرباء محطة العمل/سنة': '$49 (450 W, $0.15/kWh)', 'الاسترداد مقابل السحابة': '~10.5 سنة (GPU فقط)' },
-          { 'الاستخدام': '4 ساعات/يوم', 'تكلفة السحابة/سنة (A40 بسعر 0.44$/ساعة)': '~$642', 'تكلفة كهرباء محطة العمل/سنة': '$99', 'الاسترداد مقابل السحابة': '~5.3 سنة (GPU فقط)' },
-          { 'الاستخدام': '8 ساعات/يوم', 'تكلفة السحابة/سنة (A40 بسعر 0.44$/ساعة)': '~$1,285', 'تكلفة كهرباء محطة العمل/سنة': '$197', 'الاسترداد مقابل السحابة': '~2.6 سنة (GPU فقط)' },
+          { 'الاستخدام': 'ساعتان/يوم', 'تكلفة السحابة/سنة (A40 بسعر 0.59$/ساعة)': '~$431', 'تكلفة كهرباء محطة العمل/سنة': '$49 (450 W, $0.15/kWh)', 'الاسترداد مقابل السحابة': '~7.5 سنة (GPU فقط)' },
+          { 'الاستخدام': '4 ساعات/يوم', 'تكلفة السحابة/سنة (A40 بسعر 0.59$/ساعة)': '~$861', 'تكلفة كهرباء محطة العمل/سنة': '$99', 'الاسترداد مقابل السحابة': '~3.8 سنة (GPU فقط)' },
+          { 'الاستخدام': '8 ساعات/يوم', 'تكلفة السحابة/سنة (A40 بسعر 0.59$/ساعة)': '~$1,723', 'تكلفة كهرباء محطة العمل/سنة': '$197', 'الاسترداد مقابل السحابة': '~1.9 سنة (GPU فقط)' },
         ],
         note: 'في هذا الحساب الخاص بـ GPU وحدها، تسترد محطة العمل كلفتها خلال بضع سنوات فقط بدءاً من نحو 4 ساعات/يوم من الاستخدام؛ وأقل من ذلك يرجَّح أن يكون الاستئجار السحابي أوفر. الخصوصية والاستقلالية عن توفر السحابة أسباب مستقلة لاختيار المحلي بغض النظر عن فترة الاسترداد.',
       },
@@ -3214,7 +3214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل من الأفضل بناء محطة عمل أم استئجار GPU سحابية لتشغيل نماذج 70B؟',
-            a: 'للاستخدام المنتظم (4+ ساعات يومياً) يرجَّح أن تكسب محطة العمل. تكلّف A40 بسعة 48 GB في Runpod بالسعر التوضيحي $0.44/ساعة نحو $642 سنوياً عند 4 ساعات يومياً. لـ GPU وحدها (RTX 4090 مستعملة، الوسيط $2,860) يبلغ الاسترداد نحو 5.3 سنة عند 4 ساعات/يوم ونحو 2.6 سنة عند 8 ساعات/يوم؛ وبقية القطع غير متتبَّعة وستطيله. للاستخدام العرضي (أقل من ساعتين يومياً) يرجَّح أن تكون السحابة أوفر.',
+            a: 'للاستخدام المنتظم (4+ ساعات يومياً) يرجَّح أن تكسب محطة العمل. تكلّف A40 بسعة 48 GB في Runpod بالسعر المدرج $0.59/ساعة نحو $861 سنوياً عند 4 ساعات يومياً. لـ GPU وحدها (RTX 4090 مستعملة، الوسيط $2,860) يبلغ الاسترداد نحو 3.8 سنة عند 4 ساعات/يوم ونحو 1.9 سنة عند 8 ساعات/يوم؛ وبقية القطع غير متتبَّعة وستطيله. للاستخدام العرضي (أقل من ساعتين يومياً) يرجَّح أن تكون السحابة أوفر.',
           },
           {
             q: 'لماذا يهم سعر RAM إلى هذا الحد في هذه الإعدادات؟',
@@ -3278,7 +3278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           name: 'هل من الأفضل بناء محطة عمل أم استئجار GPU سحابية لتشغيل نماذج 70B؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'للاستخدام المنتظم (4+ ساعات يومياً) يرجَّح أن تكسب محطة العمل؛ ولـ GPU وحدها (RTX 4090 مستعملة، الوسيط $2,860) يبلغ الاسترداد نحو 5.3 سنة عند 4 ساعات يومياً. وبقية القطع غير متتبَّعة. للاستخدام العرضي يرجَّح أن تكون السحابة أرخص.',
+            text: 'للاستخدام المنتظم (4+ ساعات يومياً) يرجَّح أن تكسب محطة العمل؛ ولـ GPU وحدها (RTX 4090 مستعملة، الوسيط $2,860) يبلغ الاسترداد نحو 3.8 سنة عند 4 ساعات يومياً. وبقية القطع غير متتبَّعة. للاستخدام العرضي يرجَّح أن تكون السحابة أرخص.',
           },
         },
         {
@@ -3315,7 +3315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       headline: 'أفضل محطة عمل للذكاء الاصطناعي المحلي 2026: ثلاثة مستويات ميزانية',
       description: 'قوائم مكونات كاملة لثلاثة إعدادات محطات عمل للذكاء الاصطناعي المحلي: اقتصادي وموصى به واحترافي، مع أسعار GPU مؤرَّخة وأثر نقص DDR5 في 2026.',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-workstation-build-local-ai-2026',
       inLanguage: 'ar',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },

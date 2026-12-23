@@ -134453,5 +134453,344 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "f39cf05d-de7d-4acf-8013-df827788200e",
+    "slug": "best-cloud-gpu-for-fine-tuning-under-1-per-hour",
+    "date": "2026-12-23T13:46:14.945Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Rent a GPU to fine-tune Llama 3.1 8B or Qwen3 14B for under $1/hour: RTX 4090 at $0.34/hr on Runpod, and how Vast.ai compares. Listed prices.",
+        "new": "Rent a GPU to fine-tune Llama 3.1 8B or Qwen3 14B at under $1/hour: Runpod RTX 4090 $0.89/hr and RTX A6000 48GB $0.69/hr, per its pricing page."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "GPU mieten und Llama 3.1 8B oder Qwen3 14B für unter 1 $/Std. fine-tunen: RTX 4090 ab 0,34 $/Std. bei Runpod, dazu der Vergleich mit Vast.ai.",
+        "new": "GPU mieten und Llama 3.1 8B oder Qwen3 14B für unter 1 $/Std. fine-tunen: Runpod RTX 4090 0,89 $/Std., RTX A6000 48GB 0,69 $/Std. laut Preisseite."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Louez un GPU pour fine-tuner Llama 3.1 8B ou Qwen3 14B à moins de 1 $/h : RTX 4090 à 0,34 $/h chez Runpod, et comparaison avec Vast.ai. Prix listés.",
+        "new": "Louez un GPU pour fine-tuner Llama 3.1 8B ou Qwen3 14B à moins de 1 $/h : Runpod RTX 4090 à 0,89 $/h, RTX A6000 48 Go à 0,69 $/h. Prix listés."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GPUを借りてLlama 3.1 8B/Qwen3 14Bを時間1ドル以下でファインチューニング。Runpod RTX 4090は0.34ドル/時、Vast.aiとの比較も。",
+        "new": "GPUを借りてLlama 3.1 8B/Qwen3 14Bを時間1ドル以下でファインチューニング。Runpod RTX 4090は0.89ドル/時、RTX A6000 48GBは0.69ドル/時（掲載料金）。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "租用GPU微调Llama 3.1 8B或Qwen3 14B，每小时不到1美元：Runpod RTX 4090 0.34美元/小时，并对比Vast.ai。含价格与租用步骤。",
+        "new": "租用GPU微调Llama 3.1 8B或Qwen3 14B，每小时不到1美元：Runpod RTX 4090 0.89美元/小时，RTX A6000 48GB 0.69美元/小时。含价格与租用步骤。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Alquila una GPU para fine-tuning de Llama 3.1 8B o Qwen3 14B por menos de $1/h: RTX 4090 a $0.34/hora en Runpod, y comparación con Vast.ai.",
+        "new": "Alquila una GPU para fine-tuning de Llama 3.1 8B o Qwen3 14B por menos de $1/h: RTX 4090 a $0.89/hora y RTX A6000 48GB a $0.69/hora en Runpod."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Alugue uma GPU para fine-tuning de Llama 3.1 8B ou Qwen3 14B por menos de $1/h: RTX 4090 a $0,34/hora no Runpod, e comparação com a Vast.ai.",
+        "new": "Alugue uma GPU para fine-tuning de Llama 3.1 8B ou Qwen3 14B por menos de $1/h: RTX 4090 a $0,89/hora e RTX A6000 48GB a $0,69/hora no Runpod."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "استأجر GPU لضبط Llama 3.1 8B أو Qwen3 14B بأقل من دولار/ساعة: RTX 4090 بـ 0.34 دولار/ساعة على Runpod ومقارنة مع Vast.ai.",
+        "new": "استأجر GPU لضبط Llama 3.1 8B أو Qwen3 14B بأقل من دولار/ساعة: RTX 4090 بـ 0.89 دولار/ساعة وRTX A6000 48GB بـ 0.69 دولار/ساعة على Runpod."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "GPU를 빌려 Llama 3.1 8B·Qwen3 14B를 시간당 $1 미만으로 파인튜닝: Runpod RTX 4090 $0.34/시간, Vast.ai와의 비교.",
+        "new": "GPU를 빌려 Llama 3.1 8B·Qwen3 14B를 시간당 $1 미만으로 파인튜닝: Runpod RTX 4090 $0.89/시간, RTX A6000 48GB $0.69/시간."
+      }
+    ],
+    "reason": "Meta description: Runpod RTX 4090 rate now Secure Cloud 0.89 USD/hr (Community rates no longer listed); wording now matches the body (no Vast.ai price promised), RTX A6000 48GB 0.69 USD/hr added",
+    "queries": [
+      "cloud gpu for fine tuning; cheapest gpu cloud for fine-tuning llama 3.3 70b with qlora"
+    ],
+    "baseline": {
+      "position": 11.68,
+      "impressions": 242,
+      "clicks": 1,
+      "ctr": 0.004132231404958678,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9c262e1c-04f8-41e3-a7e1-de199ab2a7a7",
+    "slug": "local-llms/cloud-gpu-rental-comparison-2026",
+    "date": "2026-12-23T14:01:39.065Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Runpod vs Vast.ai vs Lambda Labs for LLM inference: RTX 4090, RTX 5090, A100 and H100 hourly prices, billing and regions compared, read 22 November 2026.",
+        "new": "Runpod vs Vast.ai vs Lambda Labs for LLM inference: RTX 4090, RTX 5090, A100 and H100 hourly prices, billing and regions, each with its read date."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Runpod, Vast.ai und Lambda Labs für LLM-Inferenz: Stundenpreise für RTX 4090, 5090, A100 und H100, Abrechnung und Regionen, Stand 22. November 2026.",
+        "new": "Runpod, Vast.ai und Lambda Labs für LLM-Inferenz: Stundenpreise für RTX 4090, 5090, A100 und H100, Abrechnung und Regionen, jeweils mit Lesedatum."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Runpod, Vast.ai et Lambda Labs pour l'inférence LLM : prix horaires RTX 4090, 5090, A100 et H100, facturation et régions, relevés le 22 novembre 2026.",
+        "new": "Runpod, Vast.ai et Lambda Labs pour l'inférence LLM : prix horaires RTX 4090, 5090, A100 et H100, facturation et régions, avec la date de lecture."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Runpod, Vast.ai y Lambda Labs para inferencia LLM: precios por hora de RTX 4090, 5090, A100 y H100, facturación y regiones, al 22 de noviembre de 2026.",
+        "new": "Runpod, Vast.ai y Lambda Labs para inferencia LLM: precios por hora de RTX 4090, 5090, A100 y H100, facturación y regiones, con fecha de lectura."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Runpod, Vast.ai e Lambda Labs para inferência de LLM: preços por hora de RTX 4090, 5090, A100 e H100, cobrança e regiões, em 22 de novembro de 2026.",
+        "new": "Runpod, Vast.ai e Lambda Labs para inferência de LLM: preços por hora de RTX 4090, 5090, A100 e H100, cobrança e regiões, com a data de leitura."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Runpod・Vast.ai・Lambda LabsのGPUレンタル料金を比較。RTX 4090・5090・A100・H100の時間単価、課金方式、リージョンを2026年11月22日時点で確認しました。",
+        "new": "Runpod・Vast.ai・Lambda LabsのGPUレンタル料金を比較。RTX 4090・5090・A100・H100の時間単価、課金方式、リージョンを、料金ごとの読み取り日付きで掲載。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "对比Runpod、Vast.ai和Lambda Labs用于LLM推理的GPU租赁价格：RTX 4090、5090、A100、H100每小时价格、计费方式与区域，数据读取于2026年11月22日。",
+        "new": "对比Runpod、Vast.ai和Lambda Labs用于LLM推理的GPU租赁价格：RTX 4090、5090、A100、H100每小时价格、计费方式与区域，并注明各价格的读取日期。"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مقارنة ⁨Runpod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩: أسعار الساعة لبطاقات ⁨RTX 4090⁩ و⁨A100⁩ و⁨H100⁩ والفوترة والمناطق، 22 نوفمبر 2026.",
+        "new": "مقارنة ⁨Runpod⁩ و⁨Vast.ai⁩ و⁨Lambda Labs⁩ لاستدلال ⁨LLM⁩: أسعار الساعة لبطاقات ⁨RTX 4090⁩ و⁨A100⁩ و⁨H100⁩ والفوترة والمناطق، مع تاريخ قراءة كل سعر."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Runpod, Vast.ai, Lambda Labs의 LLM 추론용 GPU 렌탈 가격 비교. RTX 4090·5090·A100·H100 시간당 요금과 과금, 리전(2026년 11월 22일 기준).",
+        "new": "Runpod, Vast.ai, Lambda Labs의 LLM 추론용 GPU 렌탈 가격 비교. RTX 4090·5090·A100·H100 시간당 요금과 과금, 리전, 요금별 읽은 날짜 포함."
+      }
+    ],
+    "reason": "Meta description: dated sources instead of single 'read 22 November 2026' stamp (Runpod re-read 23 Dec); Spanish/French/Portuguese length trimmed",
+    "queries": [
+      "lambda labs",
+      "vast.ai",
+      "2 dollar per hour"
+    ],
+    "baseline": {
+      "position": 7.42,
+      "impressions": 10429,
+      "clicks": 19,
+      "ctr": 0.0018218429379614537,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "9409931e-af0d-495b-8655-5a622bf56bed",
+    "slug": "power-local-llm/best-ai-marketing-software-enterprise-2026",
+    "date": "2026-12-23T14:01:39.285Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Compare mainstream AI-marketing platforms (HubSpot, Salesforce, Adobe, Jasper, Persado) against a self-hosted local-LLM approach for segmentation, brand voice, and content at scale.",
+        "new": "Compare AI-marketing platforms (HubSpot, Salesforce, Adobe, Jasper, Persado) with a self-hosted local-LLM approach for segmentation and brand voice."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Vergleich von KI-Marketing-Plattformen (HubSpot, Salesforce, Adobe, Jasper, Persado) mit selbst gehostetem Local-LLM-Ansatz für Segmentierung, Markenstimme und Content in großem Umfang.",
+        "new": "Vergleich von KI-Marketing-Plattformen (HubSpot, Salesforce, Adobe, Jasper, Persado) mit selbst gehostetem Local-LLM für Segmentierung und Markenstimme."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Comparatif des plateformes marketing IA (HubSpot, Salesforce, Adobe, Jasper, Persado) face à une approche LLM local auto-hébergée pour la segmentation, le ton de marque et le contenu à grande échelle.",
+        "new": "Plateformes marketing IA (HubSpot, Salesforce, Adobe, Jasper, Persado) comparées à un LLM local auto-hébergé pour la segmentation et le ton de marque."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "主流AIマーケティングプラットフォーム(HubSpot、Salesforce、Adobe、Jasper、Persado)とセルフホスト型ローカルLLMアプローチを、セグメンテーション、ブランドボイス、大量コンテンツ生成の観点で比較。",
+        "new": "主流AIマーケティングプラットフォーム(HubSpot、Salesforce、Adobe、Jasper、Persado)とセルフホスト型ローカルLLMを、セグメンテーションとブランドボイスの観点で比較。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Comparativa de plataformas de marketing con IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a un enfoque autoalojado con LLM local para segmentación, voz de marca y contenido a gran escala.",
+        "new": "Plataformas de marketing con IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a un LLM local autoalojado para segmentación y voz de marca."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Comparação entre plataformas de marketing com IA (HubSpot, Salesforce, Adobe, Jasper, Persado) e uma abordagem autogerenciada com LLM local para segmentação, voz de marca e conteúdo em grande escala.",
+        "new": "Plataformas de marketing com IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a um LLM local autogerenciado para segmentação e voz de marca."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مقارنة بين منصات التسويق بالذكاء الاصطناعي الشائعة (HubSpot وSalesforce وAdobe وJasper وPersado) ونهج LLM محلي مستضاف ذاتيًا للتقسيم وصوت العلامة التجارية والمحتوى على نطاق واسع.",
+        "new": "مقارنة بين منصات التسويق بالذكاء الاصطناعي (HubSpot وSalesforce وAdobe وJasper وPersado) ونهج LLM محلي مستضاف ذاتيًا للتقسيم وصوت العلامة."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "주요 AI 마케팅 플랫폼(HubSpot, Salesforce, Adobe, Jasper, Persado)과 셀프 호스팅형 로컬 LLM 접근 방식을 세분화, 브랜드 보이스, 대규모 콘텐츠 생성 측면에서 비교합니다.",
+        "new": "주요 AI 마케팅 플랫폼(HubSpot, Salesforce, Adobe, Jasper, Persado)과 셀프 호스팅 로컬 LLM 방식을 세분화와 브랜드 보이스 측면에서 비교합니다."
+      }
+    ],
+    "reason": "Meta description trimmed to locale length budget (pure trim, no new claims)",
+    "queries": [
+      "none (no impressions)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "4d56e73a-c6a4-4625-b03f-da126c14d3fd",
+    "slug": "power-local-llm/rtx-3090-local-llm-buy-or-rent",
+    "date": "2026-12-23T14:01:39.514Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "A used RTX 3090 costs $1,500–$1,725 in 2026; renting one runs from about $0.16/hour. Here is the buy-vs-rent break-even math on 24 GB of VRAM for local LLMs.",
+        "new": "A used RTX 3090 costs $1,500–$1,725 in 2026; renting one runs from about $0.16/hour. Here is the buy-vs-rent break-even math for 24 GB of VRAM."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "RTX 3090 für lokale LLMs 2026: Gebraucht kaufen oder mieten?",
+        "new": "RTX 3090 für lokale LLMs 2026: Kaufen oder mieten?"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Eine gebrauchte RTX 3090 kostet 2026 1.500–1.725 $, Mieten gibt es ab etwa 0,16 $/Stunde. Hier die Kauf-oder-Miete-Break-even-Rechnung für 24 GB VRAM bei lokalen LLMs.",
+        "new": "Eine gebrauchte RTX 3090 kostet 2026 1.500–1.725 $, Mieten gibt es ab etwa 0,16 $/Stunde. Hier die Break-even-Rechnung für 24 GB VRAM bei lokalen LLMs."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "RTX 3090 pour LLM local 2026 : acheter d\\'occasion ou louer ?",
+        "new": "RTX 3090 pour LLM local 2026 : acheter ou louer ?"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Une RTX 3090 d\\'occasion coûte 1 500–1 725 $ en 2026 ; la location démarre à environ 0,16 $/heure. Voici le calcul du seuil de rentabilité achat vs location pour 24 Go de VRAM en LLM local.",
+        "new": "Une RTX 3090 d\\'occasion coûte 1 500–1 725 $ en 2026 ; la location démarre à environ 0,16 $/h. Seuil de rentabilité achat vs location pour 24 Go de VRAM."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Una RTX 3090 usada cuesta 1.500–1.725 $ en 2026; alquilarla cuesta desde unos 0,16 $/hora. Aquí el cálculo de punto de equilibrio comprar vs alquilar para 24 GB de VRAM en LLM local.",
+        "new": "Una RTX 3090 usada cuesta 1.500–1.725 $ en 2026; alquilarla, desde unos 0,16 $/hora. Punto de equilibrio comprar vs alquilar para 24 GB de VRAM."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Uma RTX 3090 usada custa US$ 1.500–1.725 em 2026; alugar custa a partir de cerca de US$ 0,16/hora. Veja o cálculo de ponto de equilíbrio entre comprar e alugar 24 GB de VRAM para LLM local.",
+        "new": "Uma RTX 3090 usada custa US$ 1.500–1.725 em 2026; alugar, a partir de US$ 0,16/hora. Ponto de equilíbrio entre comprar e alugar 24 GB de VRAM."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "RTX 3090 لنماذج LLM المحلية 2026: شراء مستعملة أم استئجار؟",
+        "new": "RTX 3090 لنماذج LLM 2026: شراء مستعملة أم استئجار؟"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "تكلف بطاقة RTX 3090 المستعملة 1,500–1,725 $ في 2026؛ استئجارها يبدأ من نحو 0.16 $ في الساعة. إليك حساب نقطة التعادل بين الشراء والاستئجار لـ 24 GB من VRAM لنماذج LLM المحلية.",
+        "new": "تكلف RTX 3090 المستعملة 1,500–1,725 $ في 2026؛ والاستئجار من نحو 0.16 $ في الساعة. حساب نقطة التعادل بين الشراء والاستئجار لـ 24 GB من VRAM."
+      }
+    ],
+    "reason": "Title and meta description trimmed to locale length budget (pure trim, no new claims)",
+    "queries": [
+      "3090 rent",
+      "for llm",
+      "3090 48gb upgrade"
+    ],
+    "baseline": {
+      "position": 9.29,
+      "impressions": 827,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "5a7c5280-fa84-46be-8f1e-02634a060f8f",
+    "slug": "power-local-llm/best-workstation-build-local-ai-2026",
+    "date": "2026-12-23T14:01:39.707Z",
+    "fields": [
+      {
+        "field": "ja.seoTitle",
+        "old": "AIワークステーション構築2026：RTX 4090が最適、3段階",
+        "new": "AIワークステーション構築2026：RTX 4090が最適"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "2026년 로컬 AI 워크스테이션: RTX 4090 추천, 3단계 구성",
+        "new": "2026년 로컬 AI 워크스테이션: RTX 4090 추천, 3단계"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "محطة عمل الذكاء الاصطناعي 2026: RTX 4090 الأفضل، 3 مستويات",
+        "new": "محطة عمل الذكاء الاصطناعي 2026: RTX 4090 الأفضل"
+      }
+    ],
+    "reason": "Title trimmed to locale length budget (ar, ja, ko; pure trim)",
+    "queries": [
+      "best ai workstation 2026",
+      "best ai workstations 2026",
+      "dell ai pc ignite 2026"
+    ],
+    "baseline": {
+      "position": 8.34,
+      "impressions": 2462,
+      "clicks": 15,
+      "ctr": 0.006092607636068237,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "57cf2e53-e6eb-4b21-b1d8-16ee159fb8f7",
+    "slug": "power-local-llm/best-ai-hr-software-enterprise-2026",
+    "date": "2026-12-23T14:01:39.901Z",
+    "fields": [
+      {
+        "field": "ar.seoTitle",
+        "old": "برمجيات الموارد البشرية بالذكاء الاصطناعي: مقارنة (2026)",
+        "new": "برمجيات الموارد البشرية بالذكاء الاصطناعي: مقارنة 2026"
+      }
+    ],
+    "reason": "Arabic title trimmed to locale length budget (pure trim)",
+    "queries": [
+      "none (no impressions)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "8b0d1a5c-82ae-42d6-83ac-429dbdb53b82",
+    "slug": "prompt-engineering/open-source-vs-proprietary-llms",
+    "date": "2026-12-23T14:01:40.104Z",
+    "fields": [
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨LLMs⁩ مفتوحة المصدر مقابل المملوكة ⁨2026⁩: أيهما تختار؟",
+        "new": "⁨LLMs⁩ مفتوحة المصدر مقابل المملوكة ⁨2026⁩: أيهما أفضل؟"
+      }
+    ],
+    "reason": "Arabic title trimmed to locale length budget (pure trim)",
+    "queries": [
+      "pros of using llm gateway vs individual open-source models"
+    ],
+    "baseline": {
+      "position": 7.3,
+      "impressions": 44,
+      "clicks": 1,
+      "ctr": 0.022727272727272728,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

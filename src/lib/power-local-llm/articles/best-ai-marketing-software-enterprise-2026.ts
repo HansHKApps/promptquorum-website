@@ -35,7 +35,7 @@ const AFFILIATE_LINKS_EN = [
     url: 'https://www.runpod.io/console/signup',
     productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0.34-4.39/hr',
+    priceRange: '0.89-4.39/hr',
     label: 'Check Runpod pricing for load-testing before you commit to hardware',
   },
 ]
@@ -52,7 +52,7 @@ const AFFILIATE_LINKS_DE = [
     url: 'https://www.runpod.io/console/signup',
     productName: 'Runpod Cloud-GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0,34-4,39 $/Std.',
+    priceRange: '0,89-4,39 $/Std.',
     label: 'Runpod-Preise für Lasttests vor dem Hardwarekauf prüfen',
   },
 ]
@@ -69,7 +69,7 @@ const AFFILIATE_LINKS_FR = [
     url: 'https://www.runpod.io/console/signup',
     productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0,34-4,39 $/h',
+    priceRange: '0,89-4,39 $/h',
     label: "Voir les tarifs Runpod pour tester la charge avant d'investir",
   },
 ]
@@ -86,7 +86,7 @@ const AFFILIATE_LINKS_JA = [
     url: 'https://www.runpod.io/console/signup',
     productName: 'Runpod クラウドGPU',
     productCategory: 'cloud-gpu',
-    priceRange: '$0.34-4.39/時間',
+    priceRange: '$0.89-4.39/時間',
     label: 'ハードウェア導入前の負荷テスト用Runpod料金を見る',
   },
 ]
@@ -103,7 +103,7 @@ const AFFILIATE_LINKS_ZH = [
     url: 'https://www.runpod.io/console/signup',
     productName: 'Runpod 云GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '$0.34-4.39/小时',
+    priceRange: '$0.89-4.39/小时',
     label: '投入硬件前查看Runpod负载测试价格',
   },
 ]
@@ -120,7 +120,7 @@ const AFFILIATE_LINKS_ES = [
     url: 'https://www.runpod.io/console/signup',
     productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0,34-4,39 $/h',
+    priceRange: '0,89-4,39 $/h',
     label: 'Ver precios de Runpod para pruebas de carga antes de invertir',
   },
 ]
@@ -137,7 +137,7 @@ const AFFILIATE_LINKS_PT = [
     url: 'https://www.runpod.io/console/signup',
     productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: 'US$ 0,34-4,39/h',
+    priceRange: 'US$ 0,89-4,39/h',
     label: 'Ver preços da Runpod para testes de carga antes de investir',
   },
 ]
@@ -154,7 +154,7 @@ const AFFILIATE_LINKS_AR = [
     url: 'https://www.runpod.io/console/signup',
     productName: 'Runpod cloud GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '0.34-4.39$/ساعة',
+    priceRange: '0.89-4.39$/ساعة',
     label: 'تحقق من أسعار Runpod لاختبار الحمل قبل الاستثمار في الأجهزة',
   },
 ]
@@ -171,7 +171,7 @@ const AFFILIATE_LINKS_KO = [
     url: 'https://www.runpod.io/console/signup',
     productName: 'Runpod 클라우드 GPU',
     productCategory: 'cloud-gpu',
-    priceRange: '$0.34-4.39/시간',
+    priceRange: '$0.89-4.39/시간',
     label: '하드웨어 투자 전 부하 테스트용 Runpod 가격 확인',
   },
 ]
@@ -180,7 +180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
@@ -190,7 +190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'AI now touches nearly every stage of the enterprise marketing funnel — drafting ad copy, generating on-brand content at scale, segmenting customers for personalization, and automating multi-step customer journeys. Mainstream platforms like HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, and Persado handle this on vendor-hosted infrastructure. For the workflows built on the most sensitive input a company holds — first-party customer data, proprietary brand guidelines, and unreleased campaign strategy — a self-hosted local-LLM approach can keep that content away from third-party AI services when it runs on your own hardware, and can lower per-token cost once content volume gets large. This guide compares both tracks, and covers the regulatory reality (GDPR/CCPA profiling and consent rules, FTC and EU AI Act disclosure expectations for AI-generated content) that applies regardless of which one you choose. For a hands-on, single-technique guide to prompting AI in your brand voice, see [Brand Voice AI: How to Train Models to Match Your Tone](/prompt-engineering/your-brand-voice-ai) — this article covers the enterprise platform-versus-self-hosted procurement decision, not prompt technique.',
     metaDescription:
-      'Compare mainstream AI-marketing platforms (HubSpot, Salesforce, Adobe, Jasper, Persado) against a self-hosted local-LLM approach for segmentation, brand voice, and content at scale.',
+      'Compare AI-marketing platforms (HubSpot, Salesforce, Adobe, Jasper, Persado) with a self-hosted local-LLM approach for segmentation and brand voice.',
     twitterDescription:
       'AI-powered marketing software compared: mainstream vendor platforms vs. self-hosted local LLMs for customer segmentation, brand-voice content, and high-volume ad copy.',
     affiliateDisclosure: true,
@@ -277,7 +277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** California consumers can opt out of the sale or sharing of personal information, including for cross-context behavioral advertising. The CPPA\'s rules on automated decision-making technology (compliance from 1 January 2027) state that advertising to a consumer is not a "significant decision" under those rules.',
           '**Mainstream platforms compared here:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly and GenStudio), Jasper, Persado, and Jacquard.',
           '**EU AI Act Article 50:** applies from 2 August 2026. Providers must mark synthetic output in machine-readable form; deployers must disclose deepfakes and AI-generated text published to inform the public on matters of public interest, with exceptions.',
-          '**Cloud GPU list prices:** about $0.34–$3.19 per GPU-hour, from an RTX 4090 on Runpod to an A100 80 GB on Lambda (list prices dated 13 December 2026), before engineering time.',
+          '**Cloud GPU list prices:** about $0.89–$3.19 per GPU-hour, from an RTX 4090 on Runpod Secure Cloud (read on 23 December 2026) to an A100 80 GB on Lambda (list price dated 13 December 2026), before engineering time.',
           '**This is not legal advice** — regulatory obligations for AI in marketing and advertising vary by jurisdiction and change over time; verify current requirements with counsel before deployment.',
         ],
       },
@@ -386,7 +386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Criterion', 'Mainstream platform', 'Self-hosted stack'],
         rows: [
           { 'Criterion': 'Pricing model', 'Mainstream platform': 'Per seat / contact volume / contract', 'Self-hosted stack': 'Pay-as-you-go compute + engineering time' },
-          { 'Criterion': 'Cloud GPU cost range', 'Mainstream platform': 'Bundled into subscription', 'Self-hosted stack': '~$1.19–4.89 per GPU-hour (A100/H100)' },
+          { 'Criterion': 'Cloud GPU cost range', 'Mainstream platform': 'Bundled into subscription', 'Self-hosted stack': '~$2.09–4.39 per GPU-hour (Runpod A100/H100)' },
           { 'Criterion': 'Data location', 'Mainstream platform': 'Vendor-hosted infrastructure', 'Self-hosted stack': 'Infrastructure you control' },
           { 'Criterion': 'Marginal cost at high volume', 'Mainstream platform': 'Scales with per-token/send pricing', 'Self-hosted stack': 'Amortized into fixed compute' },
           { 'Criterion': 'Setup effort', 'Mainstream platform': 'Low — configure and go', 'Self-hosted stack': 'High — build, secure, maintain' },
@@ -473,7 +473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'en',
       datePublished: '2026-09-03',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -493,7 +493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
@@ -503,7 +503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'KI berührt heute fast jede Phase des Marketing-Funnels im Unternehmen — vom Verfassen von Anzeigentexten über die Generierung markenkonformer Inhalte in großem Umfang bis zur Segmentierung von Kunden für Personalisierung und zur Automatisierung mehrstufiger Customer Journeys. Etablierte Plattformen wie HubSpot, Salesforce Marketing Cloud, Adobe, Jasper und Persado erledigen das auf Anbieter-Infrastruktur. Für die Workflows, die auf den sensibelsten Daten eines Unternehmens basieren — First-Party-Kundendaten, proprietäre Markenrichtlinien und unveröffentlichte Kampagnenstrategien — kann ein selbst gehosteter Local-LLM-Ansatz auf eigener Hardware diese Inhalte von KI-Diensten Dritter fernhalten und die Kosten pro Token bei hohem Content-Volumen senken. Dieser Leitfaden vergleicht beide Wege und behandelt die regulatorische Realität (DSGVO/CCPA-Profiling- und Einwilligungsregeln, Regeln der FTC gegen Irreführung und Transparenzpflichten der EU-KI-Verordnung für KI-generierte Inhalte), die unabhängig von der Wahl gilt. Für eine praktische Anleitung zum Prompten in der eigenen Markenstimme siehe [Brand Voice AI: So trainieren Sie Modelle auf Ihren Tonfall](/de/prompt-engineering/your-brand-voice-ai) — dieser Artikel behandelt die Beschaffungsentscheidung zwischen Plattform und Self-Hosting, nicht die Prompt-Technik.',
     metaDescription:
-      'Vergleich von KI-Marketing-Plattformen (HubSpot, Salesforce, Adobe, Jasper, Persado) mit selbst gehostetem Local-LLM-Ansatz für Segmentierung, Markenstimme und Content in großem Umfang.',
+      'Vergleich von KI-Marketing-Plattformen (HubSpot, Salesforce, Adobe, Jasper, Persado) mit selbst gehostetem Local-LLM für Segmentierung und Markenstimme.',
     twitterDescription:
       'KI-Marketing-Software im Vergleich: etablierte Anbieterplattformen vs. selbst gehostete Local LLMs für Kundensegmentierung, Markenstimme-Content und Anzeigentexte in großem Umfang.',
     affiliateDisclosure: true,
@@ -589,7 +589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** Verbraucher in Kalifornien können dem Verkauf oder der Weitergabe personenbezogener Daten widersprechen, auch für kontextübergreifende verhaltensbasierte Werbung. Die CPPA-Regeln zu automatisierten Entscheidungstechnologien (Einhaltung ab 1. Januar 2027) stellen klar, dass Werbung an Verbraucher keine „significant decision“ im Sinne dieser Regeln ist.',
           '**Hier verglichene etablierte Plattformen:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly und GenStudio), Jasper, Persado und Jacquard.',
           '**Artikel 50 der EU-KI-Verordnung:** gilt seit dem 2. August 2026. Anbieter müssen synthetische Ausgaben maschinenlesbar markieren; Betreiber müssen Deepfakes und KI-generierte Texte zu Themen von öffentlichem Interesse offenlegen, mit Ausnahmen.',
-          '**Listenpreise für Cloud-GPUs:** etwa 0,34–3,19 $ pro GPU-Stunde, von einer RTX 4090 bei Runpod bis zu einer A100 80 GB bei Lambda (Listenpreise Stand 13. Dezember 2026), ohne Engineering-Aufwand.',
+          '**Listenpreise für Cloud-GPUs:** etwa 0,89–3,19 $ pro GPU-Stunde, von einer RTX 4090 bei Runpod Secure Cloud (gelesen am 23. Dezember 2026) bis zu einer A100 80 GB bei Lambda (Listenpreis Stand 13. Dezember 2026), ohne Engineering-Aufwand.',
           '**Dies ist keine Rechtsberatung** — regulatorische Pflichten für KI im Marketing und in der Werbung unterscheiden sich je nach Rechtsraum und ändern sich mit der Zeit; aktuelle Anforderungen vor der Umsetzung mit Rechtsberatung abklären.',
         ],
       },
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Kriterium', 'Etablierte Plattform', 'Self-Hosted-Stack'],
         rows: [
           { 'Kriterium': 'Preismodell', 'Etablierte Plattform': 'Pro Platz / Kontakte / Vertrag', 'Self-Hosted-Stack': 'Pay-as-you-go Rechenleistung + Engineering-Zeit' },
-          { 'Kriterium': 'Cloud-GPU-Kostenspanne', 'Etablierte Plattform': 'Im Abo enthalten', 'Self-Hosted-Stack': '~1,19–4,89 $ pro GPU-Stunde (A100/H100)' },
+          { 'Kriterium': 'Cloud-GPU-Kostenspanne', 'Etablierte Plattform': 'Im Abo enthalten', 'Self-Hosted-Stack': '~2,09–4,39 $ pro GPU-Stunde (Runpod A100/H100)' },
           { 'Kriterium': 'Datenstandort', 'Etablierte Plattform': 'Anbieter-Infrastruktur', 'Self-Hosted-Stack': 'Eigene Infrastruktur' },
           { 'Kriterium': 'Grenzkosten bei hohem Volumen', 'Etablierte Plattform': 'Skaliert mit Pro-Token/Versand-Preisen', 'Self-Hosted-Stack': 'In fixe Rechenleistung umgelegt' },
           { 'Kriterium': 'Einrichtungsaufwand', 'Etablierte Plattform': 'Niedrig — konfigurieren und loslegen', 'Self-Hosted-Stack': 'Hoch — aufbauen, absichern, warten' },
@@ -785,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/de/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'de',
       datePublished: '2026-09-03',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       "L'IA touche désormais presque chaque étape du tunnel marketing en entreprise — rédaction de textes publicitaires, génération de contenu de marque à grande échelle, segmentation client pour la personnalisation, et automatisation de parcours clients multi-étapes. Les plateformes courantes comme HubSpot, Salesforce Marketing Cloud, Adobe, Jasper et Persado gèrent cela sur une infrastructure hébergée par l'éditeur. Pour les workflows construits sur les données les plus sensibles d'une entreprise — données clients de première partie, lignes directrices de marque propriétaires et stratégies de campagne non publiées — une approche auto-hébergée par LLM local peut, sur votre propre matériel, tenir ce contenu à l'écart des services d'IA tiers et réduire le coût par token quand le volume de contenu devient important. Ce guide compare les deux approches, et couvre la réalité réglementaire (règles de profilage et de consentement RGPD/CCPA, obligations de divulgation FTC et loi européenne sur l'IA pour le contenu généré par IA) qui s'applique quel que soit le choix. Pour un guide pratique sur le prompt dans le ton de votre marque, voir [Brand Voice AI : comment entraîner des modèles à votre ton](/fr/prompt-engineering/your-brand-voice-ai) — cet article couvre la décision d'achat entreprise entre plateforme et auto-hébergement, pas la technique de prompt.",
     metaDescription:
-      "Comparatif des plateformes marketing IA (HubSpot, Salesforce, Adobe, Jasper, Persado) face à une approche LLM local auto-hébergée pour la segmentation, le ton de marque et le contenu à grande échelle.",
+      'Plateformes marketing IA (HubSpot, Salesforce, Adobe, Jasper, Persado) comparées à un LLM local auto-hébergé pour la segmentation et le ton de marque.',
     twitterDescription:
       "Logiciels marketing IA comparés : plateformes éditeurs courantes vs LLM locaux auto-hébergés pour la segmentation client, le contenu de marque et les textes publicitaires à grande échelle.",
     affiliateDisclosure: true,
@@ -901,7 +901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA :** les consommateurs californiens peuvent refuser la vente ou le partage de leurs informations personnelles, y compris pour la publicité comportementale intercontextuelle. Les règles de la CPPA sur la décision automatisée (conformité à partir du 1er janvier 2027) précisent que la publicité adressée à un consommateur n\'est pas une « significant decision » au sens de ces règles.',
           '**Plateformes courantes comparées ici :** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly et GenStudio), Jasper, Persado et Jacquard.',
           '**Article 50 de l\'AI Act :** applicable depuis le 2 août 2026. Les fournisseurs doivent marquer les sorties synthétiques de façon lisible par machine ; les déployeurs doivent signaler les deepfakes et les textes générés par IA destinés à informer le public sur des sujets d\'intérêt public, sauf exceptions.',
-          '**Tarifs publics des GPU cloud :** environ 0,34–3,19 $ par GPU et par heure, d\'une RTX 4090 chez Runpod à une A100 80 Go chez Lambda (tarifs au 13 décembre 2026), hors temps d\'ingénierie.',
+          '**Tarifs publics des GPU cloud :** environ 0,89–3,19 $ par GPU et par heure, d\'une RTX 4090 chez Runpod Secure Cloud (lu le 23 décembre 2026) à une A100 80 Go chez Lambda (tarif au 13 décembre 2026), hors temps d\'ingénierie.',
           "**Ceci n'est pas un conseil juridique** — les obligations réglementaires pour l'IA en marketing et publicité varient selon la juridiction et évoluent dans le temps ; vérifiez les exigences actuelles avec un conseil avant le déploiement.",
         ],
       },
@@ -1010,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Critère', 'Plateforme courante', 'Pile auto-hébergée'],
         rows: [
           { 'Critère': 'Modèle de tarification', 'Plateforme courante': 'Par siège / contacts / contrat', 'Pile auto-hébergée': 'Calcul à la demande + temps d\'ingénierie' },
-          { 'Critère': 'Fourchette de coût GPU cloud', 'Plateforme courante': 'Inclus dans l\'abonnement', 'Pile auto-hébergée': '~1,19–4,89 $ par GPU-heure (A100/H100)' },
+          { 'Critère': 'Fourchette de coût GPU cloud', 'Plateforme courante': 'Inclus dans l\'abonnement', 'Pile auto-hébergée': '~2,09–4,39 $ par GPU-heure (Runpod A100/H100)' },
           { 'Critère': 'Emplacement des données', 'Plateforme courante': 'Infrastructure de l\'éditeur', 'Pile auto-hébergée': 'Infrastructure que vous contrôlez' },
           { 'Critère': 'Coût marginal à fort volume', 'Plateforme courante': 'Évolue avec le tarif par token/envoi', 'Pile auto-hébergée': 'Amorti en calcul fixe' },
           { 'Critère': 'Effort de mise en place', 'Plateforme courante': 'Faible — configurer et démarrer', 'Pile auto-hébergée': 'Élevé — construire, sécuriser, maintenir' },
@@ -1097,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/fr/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'fr',
       datePublished: '2026-09-03',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -1117,7 +1117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
@@ -1127,7 +1127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'AIは今や企業マーケティングファネルのほぼすべての段階に関わっている——広告コピーの作成、ブランドに沿ったコンテンツの大量生成、パーソナライゼーションのための顧客セグメンテーション、多段階カスタマージャーニーの自動化まで。HubSpot、Salesforce Marketing Cloud、Adobe、Jasper、Persadoといった主流プラットフォームはベンダーがホストするインフラ上でこれを処理する。企業が保有する最も機密性の高いデータ——ファーストパーティ顧客データ、独自のブランドガイドライン、未公開のキャンペーン戦略——に基づくワークフローについては、セルフホスト型ローカルLLMアプローチは、自社ハードウェアで動かせばそのコンテンツを外部のAIサービスに渡さずに済み、コンテンツ量が多い場合はトークン単価コストを下げられる可能性がある。本ガイドでは両方の経路を比較し、選択に関わらず適用される規制上の実態(GDPR/CCPAのプロファイリング・同意規則、AI生成コンテンツに対するFTCおよびEU AI法の開示要件)を扱う。自社のブランドボイスでプロンプトする実践的な手法については[ブランドボイスAI:トーンに合わせてモデルを訓練する方法](/ja/prompt-engineering/your-brand-voice-ai)を参照——本記事はプラットフォーム対セルフホストという企業の調達判断を扱うものであり、プロンプト技術そのものではない。',
     metaDescription:
-      '主流AIマーケティングプラットフォーム(HubSpot、Salesforce、Adobe、Jasper、Persado)とセルフホスト型ローカルLLMアプローチを、セグメンテーション、ブランドボイス、大量コンテンツ生成の観点で比較。',
+      '主流AIマーケティングプラットフォーム(HubSpot、Salesforce、Adobe、Jasper、Persado)とセルフホスト型ローカルLLMを、セグメンテーションとブランドボイスの観点で比較。',
     twitterDescription:
       'AIマーケティングソフトウェア比較:主流ベンダープラットフォーム vs セルフホスト型ローカルLLM——顧客セグメンテーション、ブランドボイスコンテンツ、大量の広告コピー生成。',
     affiliateDisclosure: true,
@@ -1213,7 +1213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** カリフォルニア州の消費者は、クロスコンテキスト行動広告を含め、個人情報の販売・共有を拒否できます。CPPAの自動意思決定技術に関する規則(2027年1月1日から遵守)は、消費者への広告はこの規則の「重要な決定」に当たらないと定めています。',
           '**本記事で比較する主流プラットフォーム:** HubSpot、Salesforce Marketing Cloud、Adobe(FireflyとGenStudio)、Jasper、Persado、Jacquard。',
           '**EU AI法第50条:** 2026年8月2日から適用。提供者は合成出力に機械可読な印を付け、利用事業者はディープフェイクと、公共の関心事を一般に知らせるためのAI生成テキストを開示する必要があります(例外あり)。',
-          '**クラウドGPUの定価:** GPU1基・1時間あたり約$0.34〜3.19(RunpodのRTX 4090からLambdaのA100 80GBまで、2026年12月13日時点の定価)。エンジニアリング工数は別です。',
+          '**クラウドGPUの定価:** GPU1基・1時間あたり約$0.89〜3.19(Runpod Secure CloudのRTX 4090（2026年12月23日に読み取った）からLambdaのA100 80GBまで、Lambdaは2026年12月13日時点の定価)。エンジニアリング工数は別です。',
           '**本記事は法的助言ではない**——マーケティング・広告におけるAIの規制上の義務は法域により異なり時間とともに変化する。導入前に最新の要件を弁護士に確認すること。',
         ],
       },
@@ -1322,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['基準', '主流プラットフォーム', 'セルフホストスタック'],
         rows: [
           { '基準': '価格モデル', '主流プラットフォーム': '席数 / 連絡先数 / 契約単位', 'セルフホストスタック': '従量課金の計算リソース+エンジニアリング工数' },
-          { '基準': 'クラウドGPUコスト目安', '主流プラットフォーム': 'サブスクリプションに含まれる', 'セルフホストスタック': 'GPU1時間 約$1.19〜4.89(A100/H100)' },
+          { '基準': 'クラウドGPUコスト目安', '主流プラットフォーム': 'サブスクリプションに含まれる', 'セルフホストスタック': 'GPU1時間 約$2.09〜4.39(Runpod A100/H100)' },
           { '基準': 'データ所在地', '主流プラットフォーム': 'ベンダーホスト型インフラ', 'セルフホストスタック': '管理下のインフラ' },
           { '基準': '大規模時の限界コスト', '主流プラットフォーム': 'トークン/送信単価に応じて増加', 'セルフホストスタック': '固定計算リソースに償却' },
           { '基準': '構築の手間', '主流プラットフォーム': '低い——設定してすぐ利用', 'セルフホストスタック': '高い——構築・保護・維持が必要' },
@@ -1409,7 +1409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ja/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'ja',
       datePublished: '2026-09-03',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -1430,7 +1430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
@@ -1526,7 +1526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** 加州消费者可以拒绝出售或共享其个人信息,包括用于跨情境行为广告。CPPA关于自动化决策技术的规则(自2027年1月1日起须遵守)明确,向消费者投放广告不属于该规则所称的“重大决定”。',
           '**本文比较的主流平台:** HubSpot、Salesforce Marketing Cloud、Adobe(Firefly与GenStudio)、Jasper、Persado和Jacquard。',
           '**欧盟AI法案第50条:** 自2026年8月2日起适用。提供方须以机器可读方式标记合成输出;部署方须披露深度伪造内容,以及为向公众通报公共利益事项而发布的AI生成文本(有例外)。',
-          '**云GPU标价:** 每GPU每小时约$0.34–3.19,从Runpod的RTX 4090到Lambda的A100 80GB(2026年12月13日标价),不含工程投入。',
+          '**云GPU标价:** 每GPU每小时约$0.89–3.19,从Runpod Secure Cloud的RTX 4090(读取于2026年12月23日)到Lambda的A100 80GB(Lambda为2026年12月13日标价),不含工程投入。',
           '**本文不构成法律建议**——营销和广告领域AI相关的监管义务因司法辖区而异,并随时间变化;部署前请向法律顾问核实最新要求。',
         ],
       },
@@ -1635,7 +1635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['标准', '主流平台', '自托管技术栈'],
         rows: [
           { '标准': '定价模式', '主流平台': '按席位 / 联系人 / 合同', '自托管技术栈': '按需付费算力+工程时间' },
-          { '标准': '云GPU成本区间', '主流平台': '包含在订阅中', '自托管技术栈': '每GPU每小时约$1.19–4.89(A100/H100)' },
+          { '标准': '云GPU成本区间', '主流平台': '包含在订阅中', '自托管技术栈': '每GPU每小时约$2.09–4.39(Runpod A100/H100)' },
           { '标准': '数据存放位置', '主流平台': '厂商托管基础设施', '自托管技术栈': '企业掌控的基础设施' },
           { '标准': '高容量下的边际成本', '主流平台': '随按token/发送定价扩大', '自托管技术栈': '摊入固定算力' },
           { '标准': '搭建工作量', '主流平台': '低——配置即可使用', '自托管技术栈': '高——需要搭建、加固、维护' },
@@ -1722,7 +1722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/zh/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'zh',
       datePublished: '2026-09-03',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -1743,7 +1743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
@@ -1753,7 +1753,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'La IA ya toca casi todas las etapas del embudo de marketing empresarial: redacción de textos publicitarios, generación de contenido de marca a gran escala, segmentación de clientes para personalización y automatización de recorridos de cliente en varios pasos. Plataformas habituales como HubSpot, Salesforce Marketing Cloud, Adobe, Jasper y Persado gestionan esto sobre infraestructura alojada por el proveedor. Para los flujos de trabajo construidos sobre los datos más sensibles que posee una empresa —datos de clientes de primera parte, directrices de marca propietarias y estrategias de campaña aún no publicadas— un enfoque autoalojado con LLM local puede, en tu propio hardware, mantener ese contenido fuera de servicios de IA de terceros y reducir el coste por token cuando el volumen de contenido crece. Esta guía compara ambos caminos y aborda la realidad regulatoria (reglas de perfilado y consentimiento del RGPD/CCPA, expectativas de divulgación de la FTC y la Ley de IA de la UE para contenido generado por IA) que aplica sin importar cuál elijas. Para una guía práctica sobre cómo dar instrucciones a un modelo en el tono de tu marca, consulta [Brand Voice AI: cómo entrenar modelos para que coincidan con tu tono](/es/prompt-engineering/your-brand-voice-ai) —este artículo trata la decisión de compra empresarial entre plataforma y autoalojamiento, no la técnica de prompting.',
     metaDescription:
-      'Comparativa de plataformas de marketing con IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a un enfoque autoalojado con LLM local para segmentación, voz de marca y contenido a gran escala.',
+      'Plataformas de marketing con IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a un LLM local autoalojado para segmentación y voz de marca.',
     twitterDescription:
       'Software de marketing con IA comparado: plataformas de proveedores habituales vs. LLM locales autoalojados para segmentación de clientes, contenido de marca y textos publicitarios a gran escala.',
     affiliateDisclosure: true,
@@ -1839,7 +1839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** los consumidores de California pueden excluirse de la venta o compartición de su información personal, también para publicidad conductual entre contextos. Las normas de la CPPA sobre decisiones automatizadas (cumplimiento desde el 1 de enero de 2027) establecen que la publicidad dirigida a un consumidor no es una «significant decision» según esas normas.',
           '**Plataformas habituales comparadas aquí:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly y GenStudio), Jasper, Persado y Jacquard.',
           '**Artículo 50 de la Ley de IA de la UE:** se aplica desde el 2 de agosto de 2026. Los proveedores deben marcar las salidas sintéticas de forma legible por máquina; los responsables del despliegue deben revelar deepfakes y textos generados por IA publicados para informar al público sobre asuntos de interés público, con excepciones.',
-          '**Precios de lista de GPU en la nube:** unos 0,34–3,19 $ por GPU y hora, de una RTX 4090 en Runpod a una A100 de 80 GB en Lambda (precios de lista a 13 de diciembre de 2026), sin contar ingeniería.',
+          '**Precios de lista de GPU en la nube:** unos 0,89–3,19 $ por GPU y hora, de una RTX 4090 en Runpod Secure Cloud (leído el 23 de diciembre de 2026) a una A100 de 80 GB en Lambda (precio de lista a 13 de diciembre de 2026), sin contar ingeniería.',
           '**Esto no es asesoramiento legal** —las obligaciones regulatorias para la IA en marketing y publicidad varían según la jurisdicción y cambian con el tiempo; verifica los requisitos actuales con un abogado antes del despliegue.',
         ],
       },
@@ -1948,7 +1948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Criterio', 'Plataforma habitual', 'Pila autoalojada'],
         rows: [
           { 'Criterio': 'Modelo de precios', 'Plataforma habitual': 'Por puesto / contactos / contrato', 'Pila autoalojada': 'Cómputo de pago por uso + tiempo de ingeniería' },
-          { 'Criterio': 'Rango de coste de GPU en la nube', 'Plataforma habitual': 'Incluido en la suscripción', 'Pila autoalojada': '~1,19–4,89 $ por GPU-hora (A100/H100)' },
+          { 'Criterio': 'Rango de coste de GPU en la nube', 'Plataforma habitual': 'Incluido en la suscripción', 'Pila autoalojada': '~2,09–4,39 $ por GPU-hora (Runpod A100/H100)' },
           { 'Criterio': 'Ubicación de los datos', 'Plataforma habitual': 'Infraestructura del proveedor', 'Pila autoalojada': 'Infraestructura que controlas' },
           { 'Criterio': 'Coste marginal a volumen alto', 'Plataforma habitual': 'Escala con precio por token/envío', 'Pila autoalojada': 'Amortizado en cómputo fijo' },
           { 'Criterio': 'Esfuerzo de configuración', 'Plataforma habitual': 'Bajo — configurar y listo', 'Pila autoalojada': 'Alto — construir, asegurar, mantener' },
@@ -2035,7 +2035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'es',
       datePublished: '2026-09-03',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -2055,7 +2055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
@@ -2065,7 +2065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'A IA hoje está presente em quase todas as etapas do funil de marketing corporativo — redação de textos publicitários, geração de conteúdo alinhado à marca em grande escala, segmentação de clientes para personalização e automação de jornadas do cliente em várias etapas. Plataformas conhecidas como HubSpot, Salesforce Marketing Cloud, Adobe, Jasper e Persado fazem isso em infraestrutura hospedada pelo fornecedor. Para os fluxos de trabalho construídos sobre os dados mais sensíveis que uma empresa possui — dados de clientes de primeira parte, diretrizes de marca proprietárias e estratégias de campanha ainda não divulgadas —, uma abordagem autogerenciada com LLM local pode, no seu próprio hardware, manter esse conteúdo fora de serviços de IA de terceiros e reduzir o custo por token quando o volume de conteúdo é alto. Este guia compara os dois caminhos e aborda a realidade regulatória (regras de perfilamento e consentimento da LGPD/CCPA, expectativas de divulgação da FTC e da Lei de IA da UE para conteúdo gerado por IA) que se aplica independentemente da escolha. Para um guia prático sobre como dar instruções a um modelo no tom da sua marca, veja [Brand Voice AI: como treinar modelos para combinar com seu tom](/pt/prompt-engineering/your-brand-voice-ai) — este artigo trata da decisão de compra corporativa entre plataforma e autogerenciamento, não da técnica de prompt em si.',
     metaDescription:
-      'Comparação entre plataformas de marketing com IA (HubSpot, Salesforce, Adobe, Jasper, Persado) e uma abordagem autogerenciada com LLM local para segmentação, voz de marca e conteúdo em grande escala.',
+      'Plataformas de marketing com IA (HubSpot, Salesforce, Adobe, Jasper, Persado) frente a um LLM local autogerenciado para segmentação e voz de marca.',
     twitterDescription:
       'Softwares de marketing com IA comparados: plataformas de fornecedores conhecidos vs. LLMs locais autogerenciados para segmentação de clientes, conteúdo de marca e textos publicitários em grande escala.',
     affiliateDisclosure: true,
@@ -2151,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** consumidores da Califórnia podem recusar a venda ou o compartilhamento de informações pessoais, inclusive para publicidade comportamental entre contextos. As regras da CPPA sobre tecnologia de decisão automatizada (cumprimento a partir de 1º de janeiro de 2027) definem que publicidade ao consumidor não é uma "significant decision" para essas regras.',
           '**Plataformas conhecidas comparadas aqui:** HubSpot, Salesforce Marketing Cloud, Adobe (Firefly e GenStudio), Jasper, Persado e Jacquard.',
           '**Artigo 50 da Lei de IA da UE:** aplica-se desde 2 de agosto de 2026. Fornecedores devem marcar saídas sintéticas de forma legível por máquina; quem implanta deve informar deepfakes e textos gerados por IA publicados para informar o público sobre temas de interesse público, com exceções.',
-          '**Preços de tabela de GPU em nuvem:** cerca de US$ 0,34–3,19 por GPU-hora, de uma RTX 4090 na Runpod a uma A100 de 80 GB na Lambda (preços de tabela em 13 de dezembro de 2026), sem contar engenharia.',
+          '**Preços de tabela de GPU em nuvem:** cerca de US$ 0,89–3,19 por GPU-hora, de uma RTX 4090 na Runpod Secure Cloud (lido em 23 de dezembro de 2026) a uma A100 de 80 GB na Lambda (preço de tabela em 13 de dezembro de 2026), sem contar engenharia.',
           '**Isto não é aconselhamento jurídico** — as obrigações regulatórias para IA em marketing e publicidade variam por jurisdição e mudam ao longo do tempo; verifique os requisitos atuais com um advogado antes da implantação.',
         ],
       },
@@ -2260,7 +2260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Critério', 'Plataforma conhecida', 'Pilha autogerenciada'],
         rows: [
           { 'Critério': 'Modelo de precificação', 'Plataforma conhecida': 'Por licença / contatos / contrato', 'Pilha autogerenciada': 'Computação sob demanda + tempo de engenharia' },
-          { 'Critério': 'Faixa de custo de GPU em nuvem', 'Plataforma conhecida': 'Incluído na assinatura', 'Pilha autogerenciada': '~US$ 1,19–4,89 por GPU-hora (A100/H100)' },
+          { 'Critério': 'Faixa de custo de GPU em nuvem', 'Plataforma conhecida': 'Incluído na assinatura', 'Pilha autogerenciada': '~US$ 2,09–4,39 por GPU-hora (Runpod A100/H100)' },
           { 'Critério': 'Localização dos dados', 'Plataforma conhecida': 'Infraestrutura do fornecedor', 'Pilha autogerenciada': 'Infraestrutura sob seu controle' },
           { 'Critério': 'Custo marginal em alto volume', 'Plataforma conhecida': 'Escala com preço por token/envio', 'Pilha autogerenciada': 'Amortizado em computação fixa' },
           { 'Critério': 'Esforço de configuração', 'Plataforma conhecida': 'Baixo — configurar e usar', 'Pilha autogerenciada': 'Alto — construir, proteger, manter' },
@@ -2347,7 +2347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-03',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -2367,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
@@ -2377,7 +2377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'أصبح الذكاء الاصطناعي اليوم حاضرًا في كل مرحلة تقريبًا من قمع التسويق المؤسسي — من صياغة نصوص الإعلانات إلى توليد المحتوى المتوافق مع العلامة التجارية على نطاق واسع، وتقسيم العملاء لأغراض التخصيص، وأتمتة رحلات العملاء متعددة الخطوات. تتعامل المنصات الشائعة مثل HubSpot وSalesforce Marketing Cloud وAdobe وJasper وPersado مع ذلك على بنية تحتية يستضيفها المورّد. أما بالنسبة لسير العمل المبني على أكثر البيانات حساسية التي تمتلكها الشركة — بيانات العملاء من الطرف الأول، وإرشادات العلامة التجارية الخاصة، واستراتيجيات الحملات غير المُعلنة — فإن نهج LLM محلي مستضاف ذاتيًا يمكنه، عند تشغيله على عتادك الخاص، إبقاء هذا المحتوى بعيدًا عن خدمات الذكاء الاصطناعي الخارجية وخفض تكلفة كل رمز (token) عندما يكبر حجم المحتوى. يقارن هذا الدليل بين المسارين، ويتناول الواقع التنظيمي (قواعد التنميط والموافقة بموجب GDPR/CCPA، ومتطلبات الإفصاح لدى FTC وقانون الذكاء الاصطناعي الأوروبي بشأن المحتوى المُولَّد بالذكاء الاصطناعي) التي تنطبق بغض النظر عن الاختيار. للاطلاع على دليل عملي حول صياغة الأوامر (prompts) بنبرة علامتك التجارية، راجع [الذكاء الاصطناعي لصوت العلامة التجارية: كيفية تدريب النماذج على نبرتك](/ar/prompt-engineering/your-brand-voice-ai) — يتناول هذا المقال قرار الشراء المؤسسي بين المنصة والاستضافة الذاتية، وليس تقنية صياغة الأوامر نفسها.',
     metaDescription:
-      'مقارنة بين منصات التسويق بالذكاء الاصطناعي الشائعة (HubSpot وSalesforce وAdobe وJasper وPersado) ونهج LLM محلي مستضاف ذاتيًا للتقسيم وصوت العلامة التجارية والمحتوى على نطاق واسع.',
+      'مقارنة بين منصات التسويق بالذكاء الاصطناعي (HubSpot وSalesforce وAdobe وJasper وPersado) ونهج LLM محلي مستضاف ذاتيًا للتقسيم وصوت العلامة.',
     twitterDescription:
       'مقارنة برامج التسويق بالذكاء الاصطناعي: منصات الموردين الشائعة مقابل نماذج LLM محلية مستضافة ذاتيًا لتقسيم العملاء ومحتوى العلامة التجارية ونصوص الإعلانات على نطاق واسع.',
     affiliateDisclosure: true,
@@ -2463,7 +2463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** يحق لمستهلكي كاليفورنيا الانسحاب من بيع معلوماتهم الشخصية أو مشاركتها، ومنها لأغراض الإعلان السلوكي عبر السياقات. وتنص قواعد CPPA بشأن تقنيات اتخاذ القرار الآلي (الامتثال من 1 يناير 2027) على أن توجيه الإعلان إلى المستهلك لا يُعدّ «قرارًا مهمًا» بموجب تلك القواعد.',
           '**المنصات الشائعة المقارنة هنا:** HubSpot وSalesforce Marketing Cloud وAdobe (Firefly وGenStudio) وJasper وPersado وJacquard.',
           '**المادة 50 من قانون الذكاء الاصطناعي الأوروبي:** تنطبق منذ 2 أغسطس 2026. على المزوّدين وسم المخرجات الاصطناعية بصيغة مقروءة آليًا، وعلى الجهات المستخدمة الإفصاح عن التزييف العميق والنصوص المولّدة التي تُنشر لإعلام الجمهور بشأن مسائل ذات مصلحة عامة، مع استثناءات.',
-          '**أسعار القائمة لوحدات GPU السحابية:** نحو 0.34–3.19$ لكل وحدة في الساعة، من RTX 4090 لدى Runpod إلى A100 بسعة 80GB لدى Lambda (أسعار القائمة في 13 ديسمبر 2026)، دون احتساب وقت الهندسة.',
+          '**أسعار القائمة لوحدات GPU السحابية:** نحو 0.89–3.19$ لكل وحدة في الساعة، من RTX 4090 لدى Runpod Secure Cloud (قُرئ في 23 ديسمبر 2026) إلى A100 بسعة 80GB لدى Lambda (سعر القائمة في 13 ديسمبر 2026)، دون احتساب وقت الهندسة.',
           '**هذا ليس استشارة قانونية** — تختلف الالتزامات التنظيمية للذكاء الاصطناعي في التسويق والإعلان حسب الولاية القضائية وتتغير بمرور الوقت؛ تحقق من المتطلبات الحالية مع محامٍ قبل النشر.',
         ],
       },
@@ -2572,7 +2572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['المعيار', 'المنصة الشائعة', 'الحزمة المستضافة ذاتيًا'],
         rows: [
           { 'المعيار': 'نموذج التسعير', 'المنصة الشائعة': 'بالمقعد / جهات الاتصال / العقد', 'الحزمة المستضافة ذاتيًا': 'حوسبة تدفع حسب الاستخدام + وقت هندسي' },
-          { 'المعيار': 'نطاق تكلفة المعالج الرسومي السحابي', 'المنصة الشائعة': 'مُضمَّن في الاشتراك', 'الحزمة المستضافة ذاتيًا': '~1.19–4.89$ لكل GPU في الساعة (A100/H100)' },
+          { 'المعيار': 'نطاق تكلفة المعالج الرسومي السحابي', 'المنصة الشائعة': 'مُضمَّن في الاشتراك', 'الحزمة المستضافة ذاتيًا': '~2.09–4.39$ لكل GPU في الساعة (Runpod A100/H100)' },
           { 'المعيار': 'موقع البيانات', 'المنصة الشائعة': 'بنية تحتية يستضيفها المورّد', 'الحزمة المستضافة ذاتيًا': 'بنية تحتية تسيطر عليها' },
           { 'المعيار': 'التكلفة الحدية عند الحجم المرتفع', 'المنصة الشائعة': 'تتصاعد مع تسعير الرمز/الإرسال', 'الحزمة المستضافة ذاتيًا': 'مُستهلكة ضمن حوسبة ثابتة' },
           { 'المعيار': 'جهد الإعداد', 'المنصة الشائعة': 'منخفض — الإعداد والانطلاق', 'الحزمة المستضافة ذاتيًا': 'مرتفع — البناء والتأمين والصيانة' },
@@ -2659,7 +2659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'ar',
       datePublished: '2026-09-03',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
@@ -2680,7 +2680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-03',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-23',
     last_full_refresh: '2026-12-13',
     next_refresh_due: '2027-06-13',
     designSkin: 'hub',
@@ -2690,7 +2690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'AI는 이제 기업 마케팅 퍼널의 거의 모든 단계에 관여합니다. 광고 카피 작성, 브랜드에 맞는 콘텐츠의 대규모 생성, 개인화를 위한 고객 세분화, 다단계 고객 여정 자동화까지 그렇습니다. HubSpot, Salesforce Marketing Cloud, Adobe, Jasper, Persado와 같은 주요 플랫폼은 이를 공급업체가 호스팅하는 인프라에서 처리합니다. 그러나 기업이 보유한 가장 민감한 데이터—퍼스트파티 고객 데이터, 자사 고유의 브랜드 가이드라인, 미공개 캠페인 전략—를 기반으로 하는 워크플로에는 셀프 호스팅형 로컬 LLM 접근 방식이 자체 하드웨어에서 실행하면 해당 콘텐츠를 외부 AI 서비스에 보내지 않을 수 있고, 콘텐츠 양이 많을 때 토큰당 비용을 낮출 수 있습니다. 본 가이드는 두 경로를 비교하고, 어떤 방식을 선택하든 적용되는 규제 현실(GDPR/CCPA의 프로파일링 및 동의 규칙, AI 생성 콘텐츠에 대한 FTC 및 EU AI법 공개 요건)을 다룹니다. 브랜드 톤으로 프롬프트를 작성하는 실전 기법에 대해서는 [브랜드 보이스 AI: 모델을 당신의 톤에 맞게 훈련시키는 방법](/ko/prompt-engineering/your-brand-voice-ai)을 참고하십시오—본 글은 프롬프트 기법이 아니라 플랫폼 대 셀프 호스팅이라는 기업 구매 결정을 다룹니다.',
     metaDescription:
-      '주요 AI 마케팅 플랫폼(HubSpot, Salesforce, Adobe, Jasper, Persado)과 셀프 호스팅형 로컬 LLM 접근 방식을 세분화, 브랜드 보이스, 대규모 콘텐츠 생성 측면에서 비교합니다.',
+      '주요 AI 마케팅 플랫폼(HubSpot, Salesforce, Adobe, Jasper, Persado)과 셀프 호스팅 로컬 LLM 방식을 세분화와 브랜드 보이스 측면에서 비교합니다.',
     twitterDescription:
       'AI 마케팅 소프트웨어 비교: 주요 공급업체 플랫폼 vs. 셀프 호스팅형 로컬 LLM—고객 세분화, 브랜드 보이스 콘텐츠, 대규모 광고 카피 생성.',
     affiliateDisclosure: true,
@@ -2776,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**CCPA/CPRA:** 캘리포니아 소비자는 교차 맥락 행태 광고를 포함해 개인정보의 판매 또는 공유를 거부할 수 있습니다. CPPA의 자동화 의사결정 기술 규칙(2027년 1월 1일부터 준수)은 소비자 대상 광고가 해당 규칙상의 "중대한 결정"이 아니라고 규정합니다.',
           '**여기서 비교하는 주요 플랫폼:** HubSpot, Salesforce Marketing Cloud, Adobe(Firefly 및 GenStudio), Jasper, Persado, Jacquard.',
           '**EU AI법 제50조:** 2026년 8월 2일부터 적용됩니다. 제공자는 합성 출력물에 기계 판독 가능한 표시를 해야 하며, 배포자는 딥페이크와 공익 사안을 대중에게 알리기 위한 AI 생성 텍스트를 공개해야 합니다(예외 있음).',
-          '**클라우드 GPU 정가:** GPU당 시간당 약 $0.34–3.19(Runpod의 RTX 4090부터 Lambda의 A100 80GB까지, 2026년 12월 13일 정가 기준)이며 엔지니어링 시간은 별도입니다.',
+          '**클라우드 GPU 정가:** GPU당 시간당 약 $0.89–3.19(Runpod Secure Cloud의 RTX 4090(2026년 12월 23일에 읽음)부터 Lambda의 A100 80GB까지, Lambda는 2026년 12월 13일 정가 기준)이며 엔지니어링 시간은 별도입니다.',
           '**본 글은 법률 자문이 아닙니다**—마케팅 및 광고 분야 AI 관련 규제 의무는 관할권에 따라 다르며 시간이 지남에 따라 변경됩니다. 도입 전 법률 자문을 통해 최신 요건을 확인하십시오.',
         ],
       },
@@ -2885,7 +2885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['기준', '주요 플랫폼', '셀프 호스팅 스택'],
         rows: [
           { '기준': '가격 모델', '주요 플랫폼': '시트 / 연락처 / 계약 단위', '셀프 호스팅 스택': '종량제 연산 자원 + 엔지니어링 시간' },
-          { '기준': '클라우드 GPU 비용 범위', '주요 플랫폼': '구독에 포함', '셀프 호스팅 스택': 'GPU 시간당 약 $1.19–4.89(A100/H100)' },
+          { '기준': '클라우드 GPU 비용 범위', '주요 플랫폼': '구독에 포함', '셀프 호스팅 스택': 'GPU 시간당 약 $2.09–4.39(Runpod A100/H100)' },
           { '기준': '데이터 위치', '주요 플랫폼': '공급업체 호스팅 인프라', '셀프 호스팅 스택': '통제 가능한 인프라' },
           { '기준': '높은 물량에서의 한계 비용', '주요 플랫폼': '토큰/발송당 가격에 따라 증가', '셀프 호스팅 스택': '고정 연산 자원으로 상각' },
           { '기준': '구축 노력', '주요 플랫폼': '낮음—설정 후 바로 사용', '셀프 호스팅 스택': '높음—구축, 보안, 유지관리 필요' },
@@ -2972,7 +2972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/best-ai-marketing-software-enterprise',
       inLanguage: 'ko',
       datePublished: '2026-09-03',
-      dateModified: '2026-12-13',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
