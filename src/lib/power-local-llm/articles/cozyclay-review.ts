@@ -211,7 +211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Unverified: independent reviews or user numbers. The third-party pages PromptQuorum read ([Stork](https://www.stork.ai/en/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) and a README mirror on [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) predate release 3.3.0 or repeat the maker\'s material, so none counted as an independent test of the current version; the maker\'s own comparison page was not treated as independent either.',
           'Unverified: stability. The repository was created in July 2026, and the maker\'s page says to expect rough edges and a fast-moving changelog.',
           'Unverified: how stiff motion looks in video models. A [Stork blog post](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) from October 2026, before release 3.3.0, warns that feeding rigid 3D proxy animation into video models can give stiff, robotic motion, and the README says the 3.3 reference export hides the figure for that reason. PromptQuorum has not tested either claim.',
-          'Note: contributors sign a CLA that, per CLA.md, lets the maintainer license contributions under other terms, including proprietary ones; CLA.md and LICENSING.md say the public source stays available under an open-source license while the project is maintained.',
+          'Note: contributors sign a CLA that, per CLA.md, lets the maintainer license contributions under other terms, including proprietary ones; CLA.md says the public source stays available under an open-source license while the project is maintained, and LICENSING.md says it stays available under an open-source license.',
         ],
       },
       vsAlternatives: {
@@ -546,7 +546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ungeprüft: unabhängige Rezensionen oder Nutzerzahlen. Die Drittseiten, die PromptQuorum gelesen hat ([Stork](https://www.stork.ai/de/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) und eine README-Kopie auf [ai-tldr.dev](https://ai-tldr.dev/de/tools/cozyclay/)), stammen aus der Zeit vor Release 3.3.0 oder wiederholen das Material des Entwicklers; keine zählte daher als unabhängiger Test der aktuellen Version, und auch die eigene Vergleichsseite des Entwicklers wurde nicht als unabhängig behandelt.',
           'Ungeprüft: Stabilität. Das Repository wurde im Juli 2026 angelegt, und die Seite des Entwicklers weist auf Ecken und Kanten und ein schnelllebiges Changelog hin.',
           'Ungeprüft: wie steif Bewegung in Videomodellen wirkt. Ein [Stork-Blogbeitrag](https://www.stork.ai/blog/de/the-free-ai-previz-tool-that-fixes-shot-chaos) vom Oktober 2026, also vor Release 3.3.0, warnt, starre 3D-Proxy-Animation in Videomodellen könne steife, roboterhafte Bewegung ergeben, und das README sagt, der Referenz-Export von 3.3 blende die Figur deshalb aus. PromptQuorum hat keine der beiden Aussagen getestet.',
-          'Hinweis: Mitwirkende unterzeichnen eine CLA, die dem Maintainer laut CLA.md erlaubt, Beiträge auch unter anderen Bedingungen, auch proprietären, zu lizenzieren; laut CLA.md und LICENSING.md bleibt der öffentliche Quellcode unter einer Open-Source-Lizenz verfügbar, solange das Projekt gepflegt wird.',
+          'Hinweis: Mitwirkende unterzeichnen eine CLA, die dem Maintainer laut CLA.md erlaubt, Beiträge auch unter anderen Bedingungen, auch proprietären, zu lizenzieren; laut CLA.md bleibt der öffentliche Quellcode unter einer Open-Source-Lizenz verfügbar, solange das Projekt gepflegt wird; laut LICENSING.md bleibt er unter einer Open-Source-Lizenz verfügbar.',
         ],
       },
       vsAlternatives: {
@@ -881,7 +881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Sin verificar: reseñas independientes o cifras de usuarios. Las páginas de terceros que PromptQuorum leyó ([Stork](https://www.stork.ai/es/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) y una copia del README en [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) son anteriores a la versión 3.3.0 o repiten el material del desarrollador, así que ninguna contó como prueba independiente de la versión actual; la propia página de comparación del desarrollador tampoco se trató como independiente.',
           'Sin verificar: la estabilidad. El repositorio se creó en julio de 2026, y la página del desarrollador avisa de aristas y de un registro de cambios muy dinámico.',
           'Sin verificar: qué tan rígido se ve el movimiento en los modelos de vídeo. Una [entrada del blog de Stork](https://www.stork.ai/blog/es/the-free-ai-previz-tool-that-fixes-shot-chaos) de octubre de 2026, anterior a la versión 3.3.0, advierte de que alimentar un modelo de vídeo con animación 3D rígida puede dar un movimiento tieso y robótico, y el README dice que la exportación de referencia de la 3.3 oculta la figura por ese motivo. PromptQuorum no ha probado ninguna de las dos afirmaciones.',
-          'Nota: quienes contribuyen firman un CLA que, según CLA.md, permite al mantenedor licenciar las contribuciones con otras condiciones, también propietarias; según CLA.md y LICENSING.md, el código público sigue disponible con una licencia de código abierto mientras el proyecto se mantenga.',
+          'Nota: quienes contribuyen firman un CLA que, según CLA.md, permite al mantenedor licenciar las contribuciones con otras condiciones, también propietarias; según CLA.md, el código público sigue disponible con una licencia de código abierto mientras el proyecto se mantenga; según LICENSING.md, sigue disponible con una licencia de código abierto.',
         ],
       },
       vsAlternatives: {
@@ -1216,7 +1216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Non vérifié : avis indépendants ou nombre d\'utilisateurs. Les pages tierces que PromptQuorum a lues ([Stork](https://www.stork.ai/fr/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) et une copie du README sur [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) sont antérieures à la version 3.3.0 ou reprennent le matériel de l\'éditeur ; aucune n\'a donc compté comme test indépendant de la version actuelle, et la page de comparaison de l\'éditeur lui-même n\'a pas non plus été traitée comme indépendante.',
           'Non vérifié : la stabilité. Le dépôt a été créé en juillet 2026, et la page de l\'éditeur annonce des aspérités et un journal des modifications qui évolue vite.',
           'Non vérifié : la raideur du mouvement dans les modèles vidéo. Un [article du blog Stork](https://www.stork.ai/blog/fr/the-free-ai-previz-tool-that-fixes-shot-chaos) d\'octobre 2026, antérieur à la version 3.3.0, avertit que nourrir un modèle vidéo d\'une animation 3D rigide peut donner un mouvement raide et robotique, et le README indique que l\'export de référence de la 3.3 masque la figure pour cette raison. PromptQuorum n\'a testé aucune de ces deux affirmations.',
-          'Note : les contributeurs signent un CLA qui, selon CLA.md, permet au mainteneur de concéder les contributions sous d\'autres conditions, y compris propriétaires ; selon CLA.md et LICENSING.md, le code source public reste disponible sous une licence open source tant que le projet est maintenu.',
+          'Note : les contributeurs signent un CLA qui, selon CLA.md, permet au mainteneur de concéder les contributions sous d\'autres conditions, y compris propriétaires ; selon CLA.md, le code source public reste disponible sous une licence open source tant que le projet est maintenu ; selon LICENSING.md, il reste disponible sous une licence open source.',
         ],
       },
       vsAlternatives: {
@@ -1551,7 +1551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '未確認：独立したレビューやユーザー数。PromptQuorumが読んだ第三者のページ（[Stork](https://www.stork.ai/ja/cozyclay-3-0)、[MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/)、[ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)にあるREADMEの写し）は、リリース3.3.0より前のものか開発者の資料の繰り返しのため、現行バージョンの独立したテストとは数えませんでした。開発者自身の比較ページも独立したものとは扱っていません。',
           '未確認：安定性。リポジトリは2026年7月に作成され、開発者のページは粗い部分があり、変更履歴の更新が速いと述べています。',
           '未確認：動画モデルでの動きの硬さ。[Storkのブログ記事](https://www.stork.ai/blog/ja/the-free-ai-previz-tool-that-fixes-shot-chaos)（2026年10月、3.3.0より前）は、硬い3Dプロキシのアニメーションを動画モデルに入れると硬くロボットのような動きになりうると警告しており、READMEは3.3の参照書き出しがそのために人形を隠すと述べています。PromptQuorumはどちらの主張もテストしていません。',
-          '注記：コントリビューターはCLAに署名します。CLA.mdによれば、メンテナーは貢献を独自の条件を含む他のライセンス条件でも提供できます。CLA.mdとLICENSING.mdによれば、プロジェクトが維持されている間、公開ソースはオープンソースライセンスのもとで利用可能なままです。',
+          '注記：コントリビューターはCLAに署名します。CLA.mdによれば、メンテナーは貢献をプロプライエタリ（非公開）な条件を含む他のライセンス条件でも提供できます。CLA.mdによれば、プロジェクトが維持されている間、公開ソースはオープンソースライセンスのもとで利用可能なままです。LICENSING.mdによれば、公開ソースはオープンソースライセンスのもとで利用可能なままです。',
         ],
       },
       vsAlternatives: {
@@ -1886,7 +1886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Não verificado: análises independentes ou números de usuários. As páginas de terceiros que a PromptQuorum leu ([Stork](https://www.stork.ai/pt/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) e uma cópia do README em [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) são anteriores à versão 3.3.0 ou repetem o material do desenvolvedor, então nenhuma contou como teste independente da versão atual; a página de comparação do próprio desenvolvedor também não foi tratada como independente.',
           'Não verificado: estabilidade. O repositório foi criado em julho de 2026, e a página do desenvolvedor avisa de arestas e de um changelog que muda rápido.',
           'Não verificado: quão rígido fica o movimento em modelos de vídeo. Um [post do blog da Stork](https://www.stork.ai/blog/pt/the-free-ai-previz-tool-that-fixes-shot-chaos) de outubro de 2026, anterior à versão 3.3.0, avisa que alimentar um modelo de vídeo com animação 3D rígida pode dar movimento duro e robótico, e o README diz que a exportação de referência da 3.3 esconde a figura por esse motivo. A PromptQuorum não testou nenhuma das duas afirmações.',
-          'Nota: quem contribui assina um CLA que, segundo o CLA.md, permite ao mantenedor licenciar as contribuições com outras condições, inclusive proprietárias; segundo o CLA.md e o LICENSING.md, o código-fonte público continua disponível sob uma licença de código aberto enquanto o projeto for mantido.',
+          'Nota: quem contribui assina um CLA que, segundo o CLA.md, permite ao mantenedor licenciar as contribuições com outras condições, inclusive proprietárias; segundo o CLA.md, o código-fonte público continua disponível sob uma licença de código aberto enquanto o projeto for mantido; segundo o LICENSING.md, continua disponível sob uma licença de código aberto.',
         ],
       },
       vsAlternatives: {
@@ -2221,7 +2221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '未核实：独立评测或用户数量。PromptQuorum 读过的第三方页面（[Stork](https://www.stork.ai/en/cozyclay-3-0)、[MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/)，以及 [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/) 上的 README 副本）要么早于 3.3.0 版，要么重复开发者的资料，因此都不算对当前版本的独立测试；开发者自己的对比页面也不被视为独立来源。',
           '未核实：稳定性。仓库创建于 2026年7月，开发者页面提醒会有不够完善之处，更新日志变化很快。',
           '未核实：视频模型中动作有多僵硬。[Stork 的博客文章](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos)（2026年10月，早于 3.3.0）提醒，把僵硬的 3D 代理动画直接喂给视频模型，可能得到僵硬、机器人般的动作；README 称 3.3 的参考导出正是为此隐藏人偶。PromptQuorum 没有测试这两种说法。',
-          '说明：贡献者需签署 CLA。据 CLA.md，维护者可以用其他条款（包括专有条款）授权这些贡献；据 CLA.md 和 LICENSING.md，只要项目仍在维护，公开源代码就会继续以开源许可提供。',
+          '说明：贡献者需签署 CLA。据 CLA.md，维护者可以用其他条款（包括专有条款）授权这些贡献；据 CLA.md，只要项目仍在维护，公开源代码就会继续以开源许可提供；据 LICENSING.md，公开源代码会继续以开源许可提供。',
         ],
       },
       vsAlternatives: {
@@ -2556,7 +2556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'لم يُتحقق منه: مراجعات مستقلة أو أعداد المستخدمين. الصفحات الخارجية التي قرأتها PromptQuorum ([Stork](https://www.stork.ai/en/cozyclay-3-0) و[MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) ونسخة من README على [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) سابقة للإصدار 3.3.0 أو تكرر مواد المطوّر، فلم تُعدّ أيٌّ منها اختبارًا مستقلًا للإصدار الحالي؛ ولم تُعامل صفحة المقارنة الخاصة بالمطوّر كمصدر مستقل.',
           'لم يُتحقق منه: الاستقرار. أُنشئ المستودع في يوليو 2026، وتنبّه صفحة المطوّر إلى جوانب غير مصقولة وسجل تغييرات سريع الحركة.',
           'لم يُتحقق منه: مدى تصلّب الحركة في نماذج الفيديو. تحذّر [مقالة في مدونة Stork](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) (من أكتوبر 2026، قبل الإصدار 3.3.0) من أن تغذية نماذج الفيديو بحركة ثلاثية الأبعاد صلبة قد تعطي حركة متصلبة تشبه الروبوت، ويقول README إن تصدير المرجع في 3.3 يخفي الدمية لهذا السبب. لم تختبر PromptQuorum أيًّا من الادعاءين.',
-          'ملاحظة: يوقّع المساهمون اتفاقية CLA تتيح للمشرف، بحسب CLA.md، ترخيص المساهمات بشروط أخرى بما فيها شروط مملوكة؛ وبحسب CLA.md وLICENSING.md يبقى المصدر العام متاحًا بترخيص مفتوح المصدر ما دام المشروع يُصان.',
+          'ملاحظة: يوقّع المساهمون اتفاقية CLA تتيح للمشرف، بحسب CLA.md، ترخيص المساهمات بشروط أخرى بما فيها شروط مملوكة؛ وبحسب CLA.md يبقى المصدر العام متاحًا بترخيص مفتوح المصدر ما دام المشروع يُصان، وبحسب LICENSING.md يبقى متاحًا بترخيص مفتوح المصدر.',
         ],
       },
       vsAlternatives: {
@@ -2891,7 +2891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '확인하지 못함: 독립적인 리뷰나 사용자 수. PromptQuorum이 읽은 제3자 페이지([Stork](https://www.stork.ai/ko/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/), [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)의 README 사본)는 릴리스 3.3.0 이전이거나 개발자 자료를 되풀이하므로 현재 버전의 독립적인 테스트로 보지 않았고, 개발자 본인의 비교 페이지도 독립적인 출처로 보지 않았습니다.',
           '확인하지 못함: 안정성. 저장소는 2026년 7월에 생성되었고, 개발자 페이지는 거친 부분과 빠르게 바뀌는 변경 로그를 예상하라고 안내합니다.',
           '확인하지 못함: 영상 모델에서 움직임이 얼마나 뻣뻣해 보이는지. [Stork 블로그 글](https://www.stork.ai/blog/ko/the-free-ai-previz-tool-that-fixes-shot-chaos)(2026년 10월, 3.3.0 이전)은 뻣뻣한 3D 프록시 애니메이션을 영상 모델에 넣으면 뻣뻣하고 로봇 같은 움직임이 나올 수 있다고 경고하며, README는 3.3의 참조 내보내기가 그 때문에 인형을 숨긴다고 설명합니다. PromptQuorum은 두 주장 모두 테스트하지 않았습니다.',
-          '참고: 기여자는 CLA에 서명하며, CLA.md에 따르면 메인테이너는 기여물을 독점 조건을 포함한 다른 조건으로도 라이선스할 수 있습니다. CLA.md와 LICENSING.md에 따르면 프로젝트가 유지되는 동안 공개 소스는 오픈소스 라이선스로 계속 제공됩니다.',
+          '참고: 기여자는 CLA에 서명하며, CLA.md에 따르면 메인테이너는 기여물을 독점 조건을 포함한 다른 조건으로도 라이선스할 수 있습니다. CLA.md에 따르면 프로젝트가 유지되는 동안 공개 소스는 오픈소스 라이선스로 계속 제공되며, LICENSING.md에 따르면 공개 소스는 오픈소스 라이선스로 계속 제공됩니다.',
         ],
       },
       vsAlternatives: {
