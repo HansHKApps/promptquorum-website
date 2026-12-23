@@ -298,7 +298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PromptQuorum's planning estimate is that one 24 GB GPU can serve a team of about 15–25 developers.** The bottleneck on a single GPU is concurrency at PR-flush moments (Monday morning, end of sprint) rather than throughput per review. The sizing assumes Qwen3-Coder 30B at Q4_K_M and a typical 50–500-line PR diff. Team sizes, concurrency and latency on this page are estimates, not PromptQuorum measurements; test with your own pull requests before buying hardware. Prices are US prices read on 23 December 2026: new cards from Tom's Hardware's GPU price tracker (RTX 4070 $899, RTX 4070 Ti $1,525, RTX 4090 $4,799, RTX 5090 $6,999, against launch prices of $1,599 for the RTX 4090 and $1,999 for the RTX 5090), used cards from runaihome.com (August 2026 averages). Prices move quickly. PromptQuorum could not read current prices for the L40S, RTX 6000 Ada or H100, so ask a vendor for a quote.",
         columns: ['Team size', 'GPU', 'VRAM', 'Concurrent reviews', 'Approx. US price'],
         rows: [
-          { 'Team size': '~5 developers', 'GPU': 'RTX 4070 / 4070 Ti (new)', 'VRAM': '12–16 GB', 'Concurrent reviews': '1 (Qwen2.5-Coder 7B only)', 'Approx. US price': '$899 / $1,525' },
+          { 'Team size': '~5 developers', 'GPU': 'RTX 4070 / 4070 Ti (new)', 'VRAM': '12 GB', 'Concurrent reviews': '1 (Qwen2.5-Coder 7B only)', 'Approx. US price': '$899 / $1,525' },
           { 'Team size': '15–25 developers', 'GPU': 'RTX 3090 (used)', 'VRAM': '24 GB', 'Concurrent reviews': '1–3 (Qwen3-Coder 30B)', 'Approx. US price': '~$1,264–1,533' },
           { 'Team size': '15–25 developers', 'GPU': 'RTX 4090 / 5090 (new)', 'VRAM': '24 / 32 GB', 'Concurrent reviews': '1–3 (Qwen3-Coder 30B)', 'Approx. US price': '$4,799 / $6,999' },
           { 'Team size': '25–50 developers', 'GPU': 'L40S / RTX 6000 Ada', 'VRAM': '48 GB', 'Concurrent reviews': '3–6', 'Approx. US price': 'Quote needed (not read)' },
@@ -333,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   "**GitHub Code Security:** $30 per active committer per month, and GitHub Secret Protection $19, according to GitHub's plans page (read 23 December 2026). Check the page for current terms and plan requirements.",
   "**Cloud LLM API:** usage-based. PromptQuorum has no measured figure for review traffic; the cost depends on diff size, the model and the provider's price list.",
-  "**Local GPU prices (US, read 23 December 2026):** used RTX 3090 about $1,264–1,533 and used RTX 4090 about $2,268 (runaihome.com, August 2026 averages); new RTX 4090 $4,799 and new RTX 5090 $6,999 (Tom's Hardware GPU price tracker). A server, power and maintenance come on top.",
+  "**Local GPU prices (US, read 23 December 2026):** used RTX 3090 about $1,264–1,533 and used RTX 4090 about $2,268–3,000 (runaihome.com, August 2026 averages); new RTX 4090 $4,799 and new RTX 5090 $6,999 (Tom's Hardware GPU price tracker). A server, power and maintenance come on top.",
   "**Power:** PromptQuorum arithmetic, not a measurement: 0.35 kW × 100 busy hours × $0.20 per kWh is about $7 a month. NVIDIA lists total graphics power of 450 W for the RTX 4090 and 575 W for the RTX 5090; your usage and electricity price will differ.",
   "**10 committers ($300 a month):** the GPU alone equals about 4 to 5 months of licences for a used RTX 3090 and about 16 months for a new RTX 4090.",
   "**25 committers ($750 a month):** about 2 months for a used RTX 3090, about 6 months for a new RTX 4090 and about 9 months for a new RTX 5090.",
@@ -371,7 +371,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**Put severity thresholds in the prompt, not only in the action.** Tell the model what counts as `critical`, `high`, `medium` and `low`, and to leave out low-severity findings unless asked. This can be more reliable than filtering a free-form severity field afterwards.",
   "**Anchor the prompt with examples.** A one- or two-shot prompt with a real diff and an ideal review in JSON usually gives steadier output than zero-shot; check it against your own pull requests.",
   "**Distinguish “review” from “comment” intent.** A reviewer comment (“consider extracting this to a helper”) and a blocker (“this introduces a SQL injection”) need different actions in CI. Tag them in the structured output and have the action block only on blockers.",
-  "**Run linters and static analysis first.** Guides by Botmonster and by Jovan Chan (read 23 December 2026) place the LLM after deterministic checks such as ESLint, Ruff or Semgrep, because those catch known patterns cheaply and the model can focus on logic and design questions.",
+  "**Run linters and static analysis first.** Guides by Botmonster and by Jovan Chan (read 23 December 2026) describe the LLM as a complement to linters and static analysis (both name ESLint and Ruff), which handle known patterns while the model looks at logic and design questions. Running linters first is PromptQuorum's suggestion.",
   "**Per-language prompt variants may help past a certain size.** A polyglot codebase can benefit from a prompt that references the relevant language idioms. PromptQuorum suggests this is optional below about 25 developers.",
   "For deeper prompt-engineering grounding (system vs user prompts, structured outputs, few-shot prompting), see [System Prompt vs User Prompt: What's the Difference](/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)."
 ],
@@ -402,7 +402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**CI runner contention.** A self-hosted runner that hosts both the LLM server and other CI jobs can see review latency spike under build load. Consider separating the runner and the GPU server once the team grows past about 25 developers.",
   "**Diff size growth.** PR sizes drift upward; eventually a PR exceeds the model's practical working context and reviews degrade silently. Add a guard in the action that splits or truncates diffs above roughly 30K tokens and warns the author.",
   "**Power and cooling.** NVIDIA lists total graphics power of 450 W for the RTX 4090 and 575 W for the RTX 5090, and a continuously loaded card produces heat. A closet-sized server room without active cooling can make the GPU throttle, which costs latency.",
-  "**Logging is your decision.** The normal Ollama server log is not a record of the diffs. If you need an audit trail, log at the reverse proxy; `OLLAMA_DEBUG_LOG_REQUESTS` writes request bodies to a temporary directory and is meant for debugging. Whatever contains diffs needs a retention rule."
+  "**Logging is your decision.** The normal Ollama server log is not a record of the diffs. If you need an audit trail, log at the reverse proxy. Whatever contains diffs needs a retention rule."
 ],
       },
       commonMistakes: {
@@ -495,7 +495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     "q": "Can Ollama run inside a GitHub-hosted runner instead of a GPU server?",
-    "a": "For small models, possibly. The ai-action/setup-ollama action (README read 23 December 2026) installs and starts Ollama on a runner and suggests caching models between runs, and a Japanese DevelopersIO post shows it with a small model. GitHub's documentation (read 23 December 2026) lists 4 CPUs and 16 GB of RAM for standard Linux runners and GPU-powered runners only among its larger runners, so a 30B model is not a practical fit there. PromptQuorum has not tested this."
+    "a": "For small models, possibly. The ai-action/setup-ollama action (README read 23 December 2026) installs and starts Ollama on a runner and suggests caching models between runs, and a Japanese DevelopersIO post shows it with a small model. GitHub's documentation (read 23 December 2026) lists 2 CPUs and 8 GB of RAM for standard Linux runners in private repositories (4 CPUs and 16 GB in public ones) and GPU-powered runners only among its larger runners, so a 30B model is not a practical fit there. PromptQuorum has not tested this."
   }
 ],
       },
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Nach der Planungsschätzung von PromptQuorum kann eine 24-GB-GPU ein Team von etwa 15–25 Entwicklern bedienen.** Der Engpass einer einzelnen GPU ist die Parallelität in Stoßzeiten (Montagmorgen, Sprint-Ende), nicht der Durchsatz je Review. Die Dimensionierung geht von Qwen3-Coder 30B in Q4_K_M und einem typischen PR-Diff von 50–500 Zeilen aus. Teamgrößen, Parallelität und Latenz auf dieser Seite sind Schätzungen, keine Messungen von PromptQuorum; testen Sie mit Ihren eigenen Pull Requests, bevor Sie Hardware kaufen. Die Preise sind US-Preise, gelesen am 23. Dezember 2026: Neukarten aus dem GPU-Preis-Tracker von Tom's Hardware (RTX 4070 899 $, RTX 4070 Ti 1.525 $, RTX 4090 4.799 $, RTX 5090 6.999 $, gegenüber Einführungspreisen von 1.599 $ für die RTX 4090 und 1.999 $ für die RTX 5090), Gebrauchtkarten von runaihome.com (Durchschnittswerte August 2026). Preise ändern sich schnell. PromptQuorum konnte keine aktuellen Preise für L40S, RTX 6000 Ada oder H100 lesen; holen Sie ein Angebot ein. Preise in US-Dollar; die Preise in Deutschland können abweichen.",
         columns: ['Teamgröße', 'GPU', 'VRAM', 'Parallele Reviews', 'Ca. US-Preis'],
         rows: [
-          { 'Teamgröße': '~5 Entwickler', 'GPU': 'RTX 4070 / 4070 Ti (neu)', 'VRAM': '12–16 GB', 'Parallele Reviews': '1 (nur Qwen2.5-Coder 7B)', 'Ca. US-Preis': '899 $ / 1.525 $' },
+          { 'Teamgröße': '~5 Entwickler', 'GPU': 'RTX 4070 / 4070 Ti (neu)', 'VRAM': '12 GB', 'Parallele Reviews': '1 (nur Qwen2.5-Coder 7B)', 'Ca. US-Preis': '899 $ / 1.525 $' },
           { 'Teamgröße': '15–25 Entwickler', 'GPU': 'RTX 3090 (gebraucht)', 'VRAM': '24 GB', 'Parallele Reviews': '1–3 (Qwen3-Coder 30B)', 'Ca. US-Preis': '~1.264–1.533 $' },
           { 'Teamgröße': '15–25 Entwickler', 'GPU': 'RTX 4090 / 5090 (neu)', 'VRAM': '24 / 32 GB', 'Parallele Reviews': '1–3 (Qwen3-Coder 30B)', 'Ca. US-Preis': '4.799 $ / 6.999 $' },
           { 'Teamgröße': '25–50 Entwickler', 'GPU': 'L40S / RTX 6000 Ada', 'VRAM': '48 GB', 'Parallele Reviews': '3–6', 'Ca. US-Preis': 'Angebot nötig (nicht gelesen)' },
@@ -762,7 +762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   "**GitHub Code Security:** 30 $ pro aktivem Committer und Monat, und GitHub Secret Protection 19 $, laut GitHub-Preisseite (gelesen am 23. Dezember 2026). Prüfen Sie auf der Seite die aktuellen Bedingungen und Planvoraussetzungen.",
   "**Cloud-LLM-API:** nutzungsbasiert. PromptQuorum hat keinen gemessenen Wert für Review-Traffic; die Kosten hängen von Diff-Größe, Modell und Preisliste des Anbieters ab.",
-  "**Preise für lokale GPUs (US, gelesen am 23. Dezember 2026):** gebrauchte RTX 3090 etwa 1.264–1.533 $ und gebrauchte RTX 4090 etwa 2.268 $ (runaihome.com, Durchschnittswerte August 2026); neue RTX 4090 4.799 $ und neue RTX 5090 6.999 $ (GPU-Preis-Tracker von Tom's Hardware). Server, Strom und Wartung kommen hinzu.",
+  "**Preise für lokale GPUs (US, gelesen am 23. Dezember 2026):** gebrauchte RTX 3090 etwa 1.264–1.533 $ und gebrauchte RTX 4090 etwa 2.268–3.000 $ (runaihome.com, Durchschnittswerte August 2026); neue RTX 4090 4.799 $ und neue RTX 5090 6.999 $ (GPU-Preis-Tracker von Tom's Hardware). Server, Strom und Wartung kommen hinzu.",
   "**Strom:** PromptQuorum-Rechnung, keine Messung: 0,35 kW × 100 Betriebsstunden × 0,20 $ pro kWh ergeben etwa 7 $ im Monat. NVIDIA nennt eine Gesamtleistungsaufnahme der Grafikkarte von 450 W für die RTX 4090 und 575 W für die RTX 5090; Ihre Auslastung und Ihr Strompreis weichen ab.",
   "**10 Committer (300 $ im Monat):** Die GPU allein entspricht etwa 4 bis 5 Monaten Lizenz bei einer gebrauchten RTX 3090 und etwa 16 Monaten bei einer neuen RTX 4090.",
   "**25 Committer (750 $ im Monat):** etwa 2 Monate bei einer gebrauchten RTX 3090, etwa 6 Monate bei einer neuen RTX 4090 und etwa 9 Monate bei einer neuen RTX 5090.",
@@ -800,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**Legen Sie Schweregrad-Schwellen in den Prompt, nicht nur in die Action.** Sagen Sie dem Modell, was `critical`, `high`, `medium` und `low` bedeutet und dass es Befunde mit niedrigem Schweregrad weglässt, sofern nicht verlangt. Das kann zuverlässiger sein, als ein freies Schweregrad-Feld nachträglich zu filtern.",
   "**Verankern Sie den Prompt mit Beispielen.** Ein Ein- oder Zwei-Beispiel-Prompt mit einem echten Diff und einer idealen Review in JSON liefert meist stabilere Ausgaben als Zero-Shot; prüfen Sie das an Ihren eigenen Pull Requests.",
   "**Unterscheiden Sie „Review“ von „Kommentar“.** Ein Reviewer-Kommentar („erwägen Sie, das in eine Hilfsfunktion auszulagern“) und ein Blocker („das führt eine SQL-Injection ein“) brauchen in CI unterschiedliche Aktionen. Markieren Sie sie in der strukturierten Ausgabe und lassen Sie die Action nur bei Blockern blockieren.",
-  "**Lassen Sie zuerst Linter und statische Analyse laufen.** Anleitungen von Botmonster und Jovan Chan (gelesen am 23. Dezember 2026) stellen das LLM hinter deterministische Prüfungen wie ESLint, Ruff oder Semgrep, weil diese bekannte Muster günstig finden und das Modell sich auf Logik- und Designfragen konzentrieren kann.",
+  "**Lassen Sie zuerst Linter und statische Analyse laufen.** Anleitungen von Botmonster und Jovan Chan (gelesen am 23. Dezember 2026) beschreiben das LLM als Ergänzung zu Lintern und statischer Analyse (beide nennen ESLint und Ruff), die bekannte Muster abdecken, während das Modell Logik- und Designfragen prüft. Die Linter zuerst laufen zu lassen, ist ein Vorschlag von PromptQuorum.",
   "**Prompt-Varianten pro Sprache können ab einer gewissen Größe helfen.** Eine mehrsprachige Codebasis kann von einem Prompt profitieren, der die jeweiligen Sprachidiome nennt. PromptQuorum hält das unter etwa 25 Entwicklern für optional.",
   "Für tiefere Grundlagen des Prompt Engineerings (System- vs. User-Prompt, strukturierte Ausgaben, Few-Shot-Prompting) siehe [System-Prompt vs. User-Prompt: Was ist der Unterschied?](/de/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)."
 ],
@@ -831,7 +831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**CI-Runner-Konkurrenz.** Ein selbstgehosteter Runner, der LLM-Server und andere CI-Jobs trägt, kann unter Build-Last Latenzspitzen zeigen. Trennen Sie Runner und GPU-Server, sobald das Team über etwa 25 Entwickler wächst.",
   "**Wachsende Diff-Größen.** PR-Größen driften nach oben; irgendwann übersteigt ein PR den praktischen Arbeitskontext des Modells, und die Reviews verschlechtern sich unbemerkt. Bauen Sie in die Action eine Schranke ein, die Diffs über etwa 30K Tokens aufteilt oder kürzt und den Autor warnt.",
   "**Strom und Kühlung.** NVIDIA nennt eine Gesamtleistungsaufnahme der Grafikkarte von 450 W für die RTX 4090 und 575 W für die RTX 5090, und eine dauerhaft belastete Karte erzeugt Wärme. Ein Serverschrank ohne aktive Kühlung kann die GPU drosseln, was Latenz kostet.",
-  "**Logging liegt in Ihrer Entscheidung.** Das normale Ollama-Server-Log ist kein Protokoll der Diffs. Brauchen Sie einen Audit-Trail, protokollieren Sie am Reverse-Proxy; `OLLAMA_DEBUG_LOG_REQUESTS` schreibt Request-Bodys in ein temporäres Verzeichnis und ist fürs Debugging gedacht. Alles, was Diffs enthält, braucht eine Aufbewahrungsregel."
+  "**Logging liegt in Ihrer Entscheidung.** Das normale Ollama-Server-Log ist kein Protokoll der Diffs. Brauchen Sie einen Audit-Trail, protokollieren Sie am Reverse-Proxy. Alles, was Diffs enthält, braucht eine Aufbewahrungsregel."
 ],
       },
       commonMistakes: {
@@ -924,7 +924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     "q": "Kann Ollama statt eines GPU-Servers in einem GitHub-gehosteten Runner laufen?",
-    "a": "Für kleine Modelle möglicherweise. Die Action ai-action/setup-ollama (README gelesen am 23. Dezember 2026) installiert und startet Ollama auf einem Runner und empfiehlt, Modelle zwischen Läufen zu cachen; ein japanischer DevelopersIO-Beitrag zeigt sie mit einem kleinen Modell. Die GitHub-Dokumentation (gelesen am 23. Dezember 2026) nennt für Standard-Linux-Runner 4 CPUs und 16 GB RAM und GPU-Runner nur unter den größeren Runnern; ein 30B-Modell passt dort praktisch nicht. PromptQuorum hat das nicht getestet."
+    "a": "Für kleine Modelle möglicherweise. Die Action ai-action/setup-ollama (README gelesen am 23. Dezember 2026) installiert und startet Ollama auf einem Runner und empfiehlt, Modelle zwischen Läufen zu cachen; ein japanischer DevelopersIO-Beitrag zeigt sie mit einem kleinen Modell. Die GitHub-Dokumentation (gelesen am 23. Dezember 2026) nennt für Standard-Linux-Runner in privaten Repositories 2 CPUs und 8 GB RAM (in öffentlichen 4 CPUs und 16 GB) und GPU-Runner nur unter den größeren Runnern; ein 30B-Modell passt dort praktisch nicht. PromptQuorum hat das nicht getestet."
   }
 ],
       },
@@ -1138,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**D'après l'estimation de planification de PromptQuorum, un GPU de 24 Go peut servir une équipe d'environ 15 à 25 développeurs.** Le goulot d'étranglement d'un seul GPU est la concurrence aux moments de pointe (lundi matin, fin de sprint), pas le débit par revue. Le dimensionnement suppose Qwen3-Coder 30B en Q4_K_M et un diff de PR typique de 50 à 500 lignes. Les tailles d'équipe, la concurrence et la latence de cette page sont des estimations, pas des mesures de PromptQuorum ; testez avec vos propres pull requests avant d'acheter du matériel. Les prix sont des prix américains lus le 23 décembre 2026 : cartes neuves d'après le suivi des prix de GPU de Tom's Hardware (RTX 4070 899 $, RTX 4070 Ti 1 525 $, RTX 4090 4 799 $, RTX 5090 6 999 $, contre des prix de lancement de 1 599 $ pour la RTX 4090 et de 1 999 $ pour la RTX 5090), cartes d'occasion d'après runaihome.com (moyennes d'août 2026). Les prix évoluent vite. PromptQuorum n'a pas pu lire de prix actuels pour la L40S, la RTX 6000 Ada ou la H100 ; demandez un devis. Prix en dollars US ; les prix en France peuvent varier.",
         columns: ['Taille d\'équipe', 'GPU', 'VRAM', 'Revues simultanées', 'Prix US approx.'],
         rows: [
-          { 'Taille d\'équipe': '~5 développeurs', 'GPU': 'RTX 4070 / 4070 Ti (neuve)', 'VRAM': '12–16 Go', 'Revues simultanées': '1 (Qwen2.5-Coder 7B seulement)', 'Prix US approx.': '899 $ / 1 525 $' },
+          { 'Taille d\'équipe': '~5 développeurs', 'GPU': 'RTX 4070 / 4070 Ti (neuve)', 'VRAM': '12 Go', 'Revues simultanées': '1 (Qwen2.5-Coder 7B seulement)', 'Prix US approx.': '899 $ / 1 525 $' },
           { 'Taille d\'équipe': '15–25 développeurs', 'GPU': 'RTX 3090 (occasion)', 'VRAM': '24 Go', 'Revues simultanées': '1–3 (Qwen3-Coder 30B)', 'Prix US approx.': '~1 264–1 533 $' },
           { 'Taille d\'équipe': '15–25 développeurs', 'GPU': 'RTX 4090 / 5090 (neuve)', 'VRAM': '24 / 32 Go', 'Revues simultanées': '1–3 (Qwen3-Coder 30B)', 'Prix US approx.': '4 799 $ / 6 999 $' },
           { 'Taille d\'équipe': '25–50 développeurs', 'GPU': 'L40S / RTX 6000 Ada', 'VRAM': '48 Go', 'Revues simultanées': '3–6', 'Prix US approx.': 'Devis requis (non lu)' },
@@ -1173,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   "**GitHub Code Security :** 30 $ par committer actif et par mois, et GitHub Secret Protection 19 $, selon la page des offres de GitHub (lue le 23 décembre 2026). Consultez la page pour les conditions et prérequis d'offre actuels.",
   "**API de LLM cloud :** facturation à l'usage. PromptQuorum n'a aucun chiffre mesuré pour le trafic de revue ; le coût dépend de la taille des diffs, du modèle et de la grille tarifaire du fournisseur.",
-  "**Prix des GPU locaux (US, lus le 23 décembre 2026) :** RTX 3090 d'occasion environ 1 264 à 1 533 $ et RTX 4090 d'occasion environ 2 268 $ (runaihome.com, moyennes d'août 2026) ; RTX 4090 neuve 4 799 $ et RTX 5090 neuve 6 999 $ (suivi des prix de GPU de Tom's Hardware). Serveur, électricité et maintenance s'y ajoutent.",
+  "**Prix des GPU locaux (US, lus le 23 décembre 2026) :** RTX 3090 d'occasion environ 1 264 à 1 533 $ et RTX 4090 d'occasion environ 2 268 à 3 000 $ (runaihome.com, moyennes d'août 2026) ; RTX 4090 neuve 4 799 $ et RTX 5090 neuve 6 999 $ (suivi des prix de GPU de Tom's Hardware). Serveur, électricité et maintenance s'y ajoutent.",
   "**Électricité :** calcul de PromptQuorum, pas une mesure : 0,35 kW × 100 heures d'activité × 0,20 $ par kWh, soit environ 7 $ par mois. NVIDIA indique une puissance graphique totale de 450 W pour la RTX 4090 et de 575 W pour la RTX 5090 ; votre usage et votre prix de l'électricité différeront.",
   "**10 committers (300 $ par mois) :** le GPU seul équivaut à environ 4 à 5 mois de licences pour une RTX 3090 d'occasion et à environ 16 mois pour une RTX 4090 neuve.",
   "**25 committers (750 $ par mois) :** environ 2 mois pour une RTX 3090 d'occasion, environ 6 mois pour une RTX 4090 neuve et environ 9 mois pour une RTX 5090 neuve.",
@@ -1211,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**Mettez les seuils de gravité dans le prompt, pas seulement dans l'action.** Dites au modèle ce que signifient `critical`, `high`, `medium` et `low`, et d'omettre les constats de faible gravité sauf demande contraire. Cela peut être plus fiable que de filtrer ensuite un champ de gravité libre.",
   "**Ancrez le prompt avec des exemples.** Un prompt à un ou deux exemples avec un vrai diff et une revue idéale en JSON donne en général une sortie plus stable qu'un prompt sans exemple ; vérifiez-le sur vos propres pull requests.",
   "**Distinguez l'intention « revue » de l'intention « commentaire ».** Un commentaire de relecteur (« envisagez d'extraire ceci dans une fonction ») et un bloquant (« ceci introduit une injection SQL ») appellent des actions différentes en CI. Balisez-les dans la sortie structurée et faites bloquer l'action uniquement sur les bloquants.",
-  "**Lancez d'abord les linters et l'analyse statique.** Les guides de Botmonster et de Jovan Chan (lus le 23 décembre 2026) placent le LLM après des contrôles déterministes comme ESLint, Ruff ou Semgrep, car ceux-ci détectent à bas coût des motifs connus et le modèle peut se concentrer sur la logique et la conception.",
+  "**Lancez d'abord les linters et l'analyse statique.** Les guides de Botmonster et de Jovan Chan (lus le 23 décembre 2026) décrivent le LLM comme un complément aux linters et à l'analyse statique (tous deux citent ESLint et Ruff), qui couvrent les motifs connus pendant que le modèle examine la logique et la conception. Lancer les linters en premier est une suggestion de PromptQuorum.",
   "**Des variantes de prompt par langage peuvent aider à partir d'une certaine taille.** Une base de code polyglotte peut profiter d'un prompt qui cite les idiomes du langage concerné. PromptQuorum suggère que c'est facultatif sous environ 25 développeurs.",
   "Pour des bases plus profondes de prompt engineering (prompt système vs prompt utilisateur, sorties structurées, few-shot), voir [Prompt système vs prompt utilisateur : quelle différence ?](/fr/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)."
 ],
@@ -1242,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**Contention sur le runner CI.** Un runner auto-hébergé qui héberge à la fois le serveur LLM et d'autres jobs CI peut voir sa latence de revue grimper sous la charge des builds. Séparez le runner et le serveur GPU quand l'équipe dépasse environ 25 développeurs.",
   "**Croissance de la taille des diffs.** La taille des PR dérive vers le haut ; un jour une PR dépasse le contexte de travail pratique du modèle et les revues se dégradent sans bruit. Ajoutez dans l'action une garde qui découpe ou tronque les diffs au-delà d'environ 30K jetons et prévient l'auteur.",
   "**Alimentation et refroidissement.** NVIDIA indique une puissance graphique totale de 450 W pour la RTX 4090 et de 575 W pour la RTX 5090, et une carte chargée en continu dégage de la chaleur. Un local technique sans refroidissement actif peut faire brider le GPU, ce qui coûte de la latence.",
-  "**La journalisation est votre décision.** Le journal normal du serveur Ollama n'est pas un enregistrement des diffs. Si vous avez besoin d'une piste d'audit, journalisez au reverse proxy ; `OLLAMA_DEBUG_LOG_REQUESTS` écrit les corps de requête dans un répertoire temporaire et sert au débogage. Tout ce qui contient des diffs exige une règle de conservation."
+  "**La journalisation est votre décision.** Le journal normal du serveur Ollama n'est pas un enregistrement des diffs. Si vous avez besoin d'une piste d'audit, journalisez au reverse proxy. Tout ce qui contient des diffs exige une règle de conservation."
 ],
       },
       commonMistakes: {
@@ -1335,7 +1335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     "q": "Ollama peut-il tourner dans un runner hébergé par GitHub plutôt que sur un serveur GPU ?",
-    "a": "Pour de petits modèles, peut-être. L'action ai-action/setup-ollama (README lu le 23 décembre 2026) installe et démarre Ollama sur un runner et suggère de mettre les modèles en cache entre les exécutions ; un article japonais de DevelopersIO la montre avec un petit modèle. La documentation de GitHub (lue le 23 décembre 2026) indique 4 CPU et 16 Go de RAM pour les runners Linux standard et des runners GPU seulement parmi les runners plus grands ; un modèle 30B n'y tient donc pas en pratique. PromptQuorum ne l'a pas testé."
+    "a": "Pour de petits modèles, peut-être. L'action ai-action/setup-ollama (README lu le 23 décembre 2026) installe et démarre Ollama sur un runner et suggère de mettre les modèles en cache entre les exécutions ; un article japonais de DevelopersIO la montre avec un petit modèle. La documentation de GitHub (lue le 23 décembre 2026) indique 2 CPU et 8 Go de RAM pour les runners Linux standard des dépôts privés (4 CPU et 16 Go pour les dépôts publics) et des runners GPU seulement parmi les runners plus grands ; un modèle 30B n'y tient donc pas en pratique. PromptQuorum ne l'a pas testé."
   }
 ],
       },
@@ -1567,7 +1567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PromptQuorumの計画上の見積もりでは、24 GB GPU 1枚で開発者15～25人程度のチームに対応できます。** GPU 1枚でのボトルネックは、レビュー1件あたりのスループットではなく、PRが集中する時間帯（月曜の朝、スプリント終盤）の同時実行です。サイジングはQ4_K_MのQwen3-Coder 30Bと、典型的な50～500行のPR差分を前提にしています。このページのチーム規模、同時実行数、レイテンシは見積もりであり、PromptQuorumの実測ではありません。ハードウェアを買う前に、自社のプルリクエストで試してください。価格は2026年12月23日に読み取った米国価格です。新品はTom's HardwareのGPU価格トラッカー（RTX 4070が899ドル、RTX 4070 Tiが1,525ドル、RTX 4090が4,799ドル、RTX 5090が6,999ドル。発売時価格はRTX 4090が1,599ドル、RTX 5090が1,999ドル）、中古はrunaihome.com（2026年8月の平均）によります。価格は急速に変わります。PromptQuorumはL40S、RTX 6000 Ada、H100の現在価格を読み取れなかったため、見積もりを取ってください。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。",
         columns: ['チーム規模', 'GPU', 'VRAM', '同時レビュー数', '米国価格の目安'],
         rows: [
-          { 'チーム規模': '開発者約5人', 'GPU': 'RTX 4070 / 4070 Ti（新品）', 'VRAM': '12～16 GB', '同時レビュー数': '1（Qwen2.5-Coder 7Bのみ）', '米国価格の目安': '$899 / $1,525' },
+          { 'チーム規模': '開発者約5人', 'GPU': 'RTX 4070 / 4070 Ti（新品）', 'VRAM': '12 GB', '同時レビュー数': '1（Qwen2.5-Coder 7Bのみ）', '米国価格の目安': '$899 / $1,525' },
           { 'チーム規模': '開発者15～25人', 'GPU': 'RTX 3090（中古）', 'VRAM': '24 GB', '同時レビュー数': '1～3（Qwen3-Coder 30B）', '米国価格の目安': '約$1,264～1,533' },
           { 'チーム規模': '開発者15～25人', 'GPU': 'RTX 4090 / 5090（新品）', 'VRAM': '24 / 32 GB', '同時レビュー数': '1～3（Qwen3-Coder 30B）', '米国価格の目安': '$4,799 / $6,999' },
           { 'チーム規模': '開発者25～50人', 'GPU': 'L40S / RTX 6000 Ada', 'VRAM': '48 GB', '同時レビュー数': '3～6', '米国価格の目安': '要見積もり（未確認）' },
@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   "**GitHub Code Security：** GitHubのプランページ（2026年12月23日に読み取った）によれば、アクティブコミッター1人あたり月30ドル、GitHub Secret Protectionは19ドルです。最新の条件とプランの要件はページで確認してください。",
   "**クラウドLLM API：** 従量課金です。PromptQuorumにはレビュー用トラフィックの実測値がありません。費用は差分の大きさ、モデル、事業者の料金表で決まります。",
-  "**ローカルGPUの価格（米国、2026年12月23日に読み取った）：** 中古RTX 3090は約1,264～1,533ドル、中古RTX 4090は約2,268ドル（runaihome.com、2026年8月の平均）。新品のRTX 4090は4,799ドル、RTX 5090は6,999ドル（Tom's HardwareのGPU価格トラッカー）。これにサーバー、電力、保守が加わります。",
+  "**ローカルGPUの価格（米国、2026年12月23日に読み取った）：** 中古RTX 3090は約1,264～1,533ドル、中古RTX 4090は約2,268～3,000ドル（runaihome.com、2026年8月の平均）。新品のRTX 4090は4,799ドル、RTX 5090は6,999ドル（Tom's HardwareのGPU価格トラッカー）。これにサーバー、電力、保守が加わります。",
   "**電力：** 実測ではなくPromptQuorumの計算です。0.35 kW × 稼働100時間 × 1 kWhあたり0.20ドルで月約7ドルです。NVIDIAはトータルグラフィックスパワーをRTX 4090で450 W、RTX 5090で575 Wとしています。実際の使用量と電気料金は異なります。",
   "**コミッター10人（月300ドル）：** GPU本体だけで、中古RTX 3090ならライセンス料の約4～5か月分、新品RTX 4090なら約16か月分です。",
   "**コミッター25人（月750ドル）：** 中古RTX 3090で約2か月、新品RTX 4090で約6か月、新品RTX 5090で約9か月です。",
@@ -1640,7 +1640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**重大度のしきい値はアクションだけでなくプロンプトにも書きます。** `critical`、`high`、`medium`、`low`が何を指すかをモデルに伝え、求められない限り重大度の低い指摘は省くよう指示します。自由形式の重大度フィールドを後からフィルターするより確実な場合があります。",
   "**例でプロンプトを固定します。** 実際の差分と理想のレビュー（JSON）を1～2件示すプロンプトは、ゼロショットより出力が安定することが多いですが、自社のプルリクエストで確認してください。",
   "**「レビュー」と「コメント」の意図を区別します。** レビュアーのコメント（「ヘルパーへの切り出しを検討してください」）とブロッカー（「SQLインジェクションを持ち込んでいます」）では、CIで取るべき動作が異なります。構造化出力でタグ付けし、ブロックするのはブロッカーだけにします。",
-  "**まずリンターと静的解析を走らせます。** BotmonsterとJovan Chanの解説（2026年12月23日に読み取った）は、LLMをESLint、Ruff、Semgrepなどの決定的なチェックの後に置いています。既知のパターンはそれらが安く見つけ、モデルはロジックや設計の問題に集中できるためです。",
+  "**まずリンターと静的解析を走らせます。** BotmonsterとJovan Chanの解説（2026年12月23日に読み取った）は、LLMをリンターや静的解析の補完として説明しています（どちらもESLintとRuffを挙げています）。既知のパターンはそれらが扱い、モデルはロジックや設計の問題を見ます。リンターを先に走らせるのはPromptQuorumの提案です。",
   "**言語別のプロンプトは、一定の規模を超えると役立つことがあります。** 多言語のコードベースでは、その言語の慣用句に触れるプロンプトが有利な場合があります。PromptQuorumは、開発者が25人程度未満なら任意だと考えます。",
   "プロンプトエンジニアリングの基礎（システムプロンプトとユーザープロンプト、構造化出力、Few-shot）は、[システムプロンプトとユーザープロンプトの違い](/ja/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)を参照してください。"
 ],
@@ -1671,7 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**CIランナーの競合。** LLMサーバーと他のCIジョブを同じセルフホストランナーに載せると、ビルド負荷でレビューのレイテンシが跳ね上がることがあります。開発者が25人程度を超えたら、ランナーとGPUサーバーを分けることを検討してください。",
   "**差分サイズの増大。** PRのサイズは徐々に大きくなり、いずれモデルの実用的な作業コンテキストを超えて、レビューが気づかないうちに劣化します。約30Kトークンを超える差分を分割または切り詰め、作成者に警告するガードをアクションに入れてください。",
   "**電力と冷却。** NVIDIAはトータルグラフィックスパワーをRTX 4090で450 W、RTX 5090で575 Wとしており、継続的に負荷がかかるカードは発熱します。能動的な冷却のない小さなサーバー室ではGPUがスロットリングし、レイテンシが悪化します。",
-  "**ログの扱いは自分で決めます。** 通常のOllamaサーバーログは差分の記録ではありません。監査証跡が必要なら、リバースプロキシで記録してください。`OLLAMA_DEBUG_LOG_REQUESTS`はリクエスト本文を一時ディレクトリに書き出すデバッグ用です。差分を含むものには保存期間の規則が必要です。"
+  "**ログの扱いは自分で決めます。** 通常のOllamaサーバーログは差分の記録ではありません。監査証跡が必要なら、リバースプロキシで記録してください。差分を含むものには保存期間の規則が必要です。"
 ],
       },
       commonMistakes: {
@@ -1769,7 +1769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     "q": "GPUサーバーの代わりにGitHubホストランナー内でOllamaを動かせますか？",
-    "a": "小さなモデルなら可能な場合があります。ai-action/setup-ollamaアクション（README、2026年12月23日に読み取った）はランナーにOllamaをインストールして起動し、実行間でモデルをキャッシュすることを提案しており、日本語のDevelopersIOの記事が小さなモデルでの例を示しています。GitHubのドキュメント（2026年12月23日に読み取った）は標準のLinuxランナーを4 CPU・16 GB RAMとし、GPU搭載ランナーは大型ランナーにしかないため、30Bモデルは実用上そこには収まりません。PromptQuorumはこれを試していません。"
+    "a": "小さなモデルなら可能な場合があります。ai-action/setup-ollamaアクション（README、2026年12月23日に読み取った）はランナーにOllamaをインストールして起動し、実行間でモデルをキャッシュすることを提案しており、日本語のDevelopersIOの記事が小さなモデルでの例を示しています。GitHubのドキュメント（2026年12月23日に読み取った）は標準のLinuxランナーをプライベートリポジトリでは2 CPU・8 GB RAM（パブリックでは4 CPU・16 GB）とし、GPU搭載ランナーは大型ランナーにしかないため、30Bモデルは実用上そこには収まりません。PromptQuorumはこれを試していません。"
   }
 ],
       },
@@ -1969,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**按PromptQuorum的规划估算，一块24 GB GPU可以服务约15–25名开发者的团队。** 单块GPU的瓶颈是PR集中提交时（周一早上、迭代结束时）的并发，而不是每次审查的吞吐。该规划假设使用Q4_K_M的Qwen3-Coder 30B，以及典型的50–500行PR diff。本页的团队规模、并发和延迟都是估算，不是PromptQuorum的实测；购买硬件之前请用你自己的拉取请求测试。价格为美国价格，读取于2026年12月23日：全新显卡取自Tom's Hardware的GPU价格追踪页（RTX 4070为$899，RTX 4070 Ti为$1,525，RTX 4090为$4,799，RTX 5090为$6,999；发布价分别为RTX 4090的$1,599和RTX 5090的$1,999），二手显卡取自runaihome.com（2026年8月平均值）。价格变化很快。PromptQuorum无法读取L40S、RTX 6000 Ada或H100的当前价格，请向供应商询价。价格以美元计；你所在国家的价格可能因税费而不同。",
         columns: ['团队规模', 'GPU', '显存', '并发审查数', '美国参考价'],
         rows: [
-          { '团队规模': '约5名开发者', 'GPU': 'RTX 4070 / 4070 Ti（全新）', '显存': '12–16 GB', '并发审查数': '1（仅Qwen2.5-Coder 7B）', '美国参考价': '$899 / $1,525' },
+          { '团队规模': '约5名开发者', 'GPU': 'RTX 4070 / 4070 Ti（全新）', '显存': '12 GB', '并发审查数': '1（仅Qwen2.5-Coder 7B）', '美国参考价': '$899 / $1,525' },
           { '团队规模': '15–25名开发者', 'GPU': 'RTX 3090（二手）', '显存': '24 GB', '并发审查数': '1–3（Qwen3-Coder 30B）', '美国参考价': '约$1,264–1,533' },
           { '团队规模': '15–25名开发者', 'GPU': 'RTX 4090 / 5090（全新）', '显存': '24 / 32 GB', '并发审查数': '1–3（Qwen3-Coder 30B）', '美国参考价': '$4,799 / $6,999' },
           { '团队规模': '25–50名开发者', 'GPU': 'L40S / RTX 6000 Ada', '显存': '48 GB', '并发审查数': '3–6', '美国参考价': '需报价（未读取）' },
@@ -2004,7 +2004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   "**GitHub Code Security：** 根据GitHub方案页面（读取于2026年12月23日），每位活跃提交者每月30美元，GitHub Secret Protection为19美元。当前条款和方案要求请查阅该页面。",
   "**云端LLM API：** 按用量计费。PromptQuorum没有审查流量的实测数字；成本取决于diff大小、模型和提供商的价目表。",
-  "**本地GPU价格（美国，读取于2026年12月23日）：** 二手RTX 3090约1,264–1,533美元，二手RTX 4090约2,268美元（runaihome.com，2026年8月平均值）；全新RTX 4090为4,799美元，全新RTX 5090为6,999美元（Tom's Hardware GPU价格追踪页）。服务器、电费和维护另算。",
+  "**本地GPU价格（美国，读取于2026年12月23日）：** 二手RTX 3090约1,264–1,533美元，二手RTX 4090约2,268–3,000美元（runaihome.com，2026年8月平均值）；全新RTX 4090为4,799美元，全新RTX 5090为6,999美元（Tom's Hardware GPU价格追踪页）。服务器、电费和维护另算。",
   "**电力：** PromptQuorum的算术，不是实测：0.35 kW × 100个忙碌小时 × 每千瓦时0.20美元，约每月7美元。NVIDIA标注RTX 4090的总显卡功耗为450 W，RTX 5090为575 W；你的使用情况和电价会有不同。",
   "**10名提交者（每月300美元）：** 仅GPU本身，二手RTX 3090约相当于4至5个月的许可费，全新RTX 4090约相当于16个月。",
   "**25名提交者（每月750美元）：** 二手RTX 3090约2个月，全新RTX 4090约6个月，全新RTX 5090约9个月。",
@@ -2042,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**把严重程度阈值写进提示，而不只是写在action里。** 告诉模型`critical`、`high`、`medium`和`low`各指什么，并要求在没有被要求时省略低严重程度的发现。这可能比事后过滤自由格式的严重程度字段更可靠。",
   "**用示例锚定提示。** 带一两个示例（真实diff加JSON格式的理想审查）的提示，通常比零样本输出更稳定；请在你自己的拉取请求上验证。",
   "**区分“审查”和“评论”的意图。** 审查者的评论（“考虑把这个提取成辅助函数”）和阻塞项（“这引入了SQL注入”）在CI中需要不同的动作。在结构化输出中给它们打标签，并让action只在阻塞项上阻止。",
-  "**先运行linter和静态分析。** Botmonster和Jovan Chan的指南（读取于2026年12月23日）把LLM放在ESLint、Ruff或Semgrep等确定性检查之后，因为这些检查能低成本地发现已知模式，模型则可以专注于逻辑和设计问题。",
+  "**先运行linter和静态分析。** Botmonster和Jovan Chan的指南（读取于2026年12月23日）把LLM描述为linter和静态分析的补充（两者都提到ESLint和Ruff）：已知模式由后者处理，模型则审视逻辑和设计问题。先运行linter是PromptQuorum的建议。",
   "**按语言区分的提示在达到一定规模后可能有帮助。** 多语言代码库可以受益于引用相应语言惯用法的提示。PromptQuorum认为在约25名开发者以下这是可选的。",
   "关于更深入的提示工程基础（系统提示与用户提示、结构化输出、少样本提示），请参阅[系统提示与用户提示：有什么区别](/zh/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)。"
 ],
@@ -2073,7 +2073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**CI运行器争用。** 同时承载LLM服务器和其他CI作业的自托管运行器，在构建负载下审查延迟可能飙升。当团队超过约25名开发者时，考虑把运行器和GPU服务器分开。",
   "**diff规模增长。** PR的规模会逐渐变大；最终某个PR会超出模型实际的工作上下文，审查在不知不觉中变差。在action中加一道防护：把超过约30K个token的diff拆分或截断，并警告作者。",
   "**电力和散热。** NVIDIA标注RTX 4090的总显卡功耗为450 W，RTX 5090为575 W，持续满载的显卡会产生热量。没有主动散热的小机房可能让GPU降频，从而增加延迟。",
-  "**日志由你决定。** 普通的Ollama服务器日志不是diff的记录。如果需要审计轨迹，请在反向代理处记录；`OLLAMA_DEBUG_LOG_REQUESTS`会把请求正文写入临时目录，是用于调试的。凡是包含diff的内容都需要保留规则。"
+  "**日志由你决定。** 普通的Ollama服务器日志不是diff的记录。如果需要审计轨迹，请在反向代理处记录。凡是包含diff的内容都需要保留规则。"
 ],
       },
       commonMistakes: {
@@ -2166,7 +2166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     "q": "可以在GitHub托管运行器内运行Ollama来代替GPU服务器吗？",
-    "a": "对于小模型，或许可以。ai-action/setup-ollama这个action（README读取于2026年12月23日）会在运行器上安装并启动Ollama，并建议在多次运行之间缓存模型，日语的DevelopersIO文章展示了它搭配小模型的用法。GitHub文档（读取于2026年12月23日）给标准Linux运行器列出4个CPU和16 GB内存，GPU运行器只存在于更大的运行器中，所以30B模型实际上放不下。PromptQuorum没有测试过。"
+    "a": "对于小模型，或许可以。ai-action/setup-ollama这个action（README读取于2026年12月23日）会在运行器上安装并启动Ollama，并建议在多次运行之间缓存模型，日语的DevelopersIO文章展示了它搭配小模型的用法。GitHub文档（读取于2026年12月23日）给私有仓库的标准Linux运行器列出2个CPU和8 GB内存（公开仓库为4个CPU和16 GB），GPU运行器只存在于更大的运行器中，所以30B模型实际上放不下。PromptQuorum没有测试过。"
   }
 ],
       },
@@ -2398,7 +2398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Según la estimación de planificación de PromptQuorum, una GPU de 24 GB puede dar servicio a un equipo de unos 15–25 desarrolladores.** El cuello de botella de una sola GPU es la concurrencia en los momentos de vaciado de PR (lunes por la mañana, fin de sprint), no el rendimiento por revisión. El dimensionamiento asume Qwen3-Coder 30B en Q4_K_M y un diff de PR típico de 50–500 líneas. Los tamaños de equipo, la concurrencia y la latencia de esta página son estimaciones, no mediciones de PromptQuorum; prueba con tus propios pull requests antes de comprar hardware. Los precios son precios de EE. UU. leídos el 23 de diciembre de 2026: tarjetas nuevas del seguimiento de precios de GPU de Tom's Hardware (RTX 4070 899 $, RTX 4070 Ti 1.525 $, RTX 4090 4.799 $, RTX 5090 6.999 $, frente a precios de lanzamiento de 1.599 $ para la RTX 4090 y 1.999 $ para la RTX 5090), tarjetas usadas de runaihome.com (medias de agosto de 2026). Los precios cambian rápido. PromptQuorum no pudo leer precios actuales de la L40S, la RTX 6000 Ada ni la H100, así que pide presupuesto. Los precios en tu país pueden variar según impuestos locales.",
         columns: ['Tamaño del equipo', 'GPU', 'VRAM', 'Revisiones simultáneas', 'Precio aprox. EE. UU.'],
         rows: [
-          { 'Tamaño del equipo': '~5 desarrolladores', 'GPU': 'RTX 4070 / 4070 Ti (nueva)', 'VRAM': '12–16 GB', 'Revisiones simultáneas': '1 (solo Qwen2.5-Coder 7B)', 'Precio aprox. EE. UU.': '899 $ / 1.525 $' },
+          { 'Tamaño del equipo': '~5 desarrolladores', 'GPU': 'RTX 4070 / 4070 Ti (nueva)', 'VRAM': '12 GB', 'Revisiones simultáneas': '1 (solo Qwen2.5-Coder 7B)', 'Precio aprox. EE. UU.': '899 $ / 1.525 $' },
           { 'Tamaño del equipo': '15–25 desarrolladores', 'GPU': 'RTX 3090 (usada)', 'VRAM': '24 GB', 'Revisiones simultáneas': '1–3 (Qwen3-Coder 30B)', 'Precio aprox. EE. UU.': '~1.264–1.533 $' },
           { 'Tamaño del equipo': '15–25 desarrolladores', 'GPU': 'RTX 4090 / 5090 (nueva)', 'VRAM': '24 / 32 GB', 'Revisiones simultáneas': '1–3 (Qwen3-Coder 30B)', 'Precio aprox. EE. UU.': '4.799 $ / 6.999 $' },
           { 'Tamaño del equipo': '25–50 desarrolladores', 'GPU': 'L40S / RTX 6000 Ada', 'VRAM': '48 GB', 'Revisiones simultáneas': '3–6', 'Precio aprox. EE. UU.': 'Pedir presupuesto (no leído)' },
@@ -2433,7 +2433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   "**GitHub Code Security:** 30 $ por committer activo al mes, y GitHub Secret Protection 19 $, según la página de planes de GitHub (leída el 23 de diciembre de 2026). Consulta la página para ver las condiciones y requisitos de plan actuales.",
   "**API de LLM en la nube:** según uso. PromptQuorum no tiene una cifra medida para el tráfico de revisión; el coste depende del tamaño del diff, del modelo y de las tarifas del proveedor.",
-  "**Precios de GPU locales (EE. UU., leídos el 23 de diciembre de 2026):** RTX 3090 usada de unos 1.264–1.533 $ y RTX 4090 usada de unos 2.268 $ (runaihome.com, medias de agosto de 2026); RTX 4090 nueva 4.799 $ y RTX 5090 nueva 6.999 $ (seguimiento de precios de GPU de Tom's Hardware). El servidor, la electricidad y el mantenimiento se suman.",
+  "**Precios de GPU locales (EE. UU., leídos el 23 de diciembre de 2026):** RTX 3090 usada de unos 1.264–1.533 $ y RTX 4090 usada de unos 2.268–3.000 $ (runaihome.com, medias de agosto de 2026); RTX 4090 nueva 4.799 $ y RTX 5090 nueva 6.999 $ (seguimiento de precios de GPU de Tom's Hardware). El servidor, la electricidad y el mantenimiento se suman.",
   "**Electricidad:** aritmética de PromptQuorum, no una medición: 0,35 kW × 100 horas de actividad × 0,20 $ por kWh son unos 7 $ al mes. NVIDIA indica una potencia gráfica total de 450 W para la RTX 4090 y de 575 W para la RTX 5090; tu uso y tu precio de la electricidad serán distintos.",
   "**10 committers (300 $ al mes):** solo la GPU equivale a unos 4 a 5 meses de licencias con una RTX 3090 usada y a unos 16 meses con una RTX 4090 nueva.",
   "**25 committers (750 $ al mes):** unos 2 meses con una RTX 3090 usada, unos 6 meses con una RTX 4090 nueva y unos 9 meses con una RTX 5090 nueva.",
@@ -2471,7 +2471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**Pon los umbrales de gravedad en el prompt, no solo en la action.** Dile al modelo qué significan `critical`, `high`, `medium` y `low`, y que omita los hallazgos de gravedad baja salvo que se pidan. Puede ser más fiable que filtrar después un campo de gravedad de formato libre.",
   "**Ancla el prompt con ejemplos.** Un prompt con uno o dos ejemplos, con un diff real y una revisión ideal en JSON, suele dar una salida más estable que el zero-shot; compruébalo con tus propios pull requests.",
   "**Distingue la intención de “revisión” de la de “comentario”.** Un comentario de revisor (“considera extraer esto a una función auxiliar”) y un bloqueante (“esto introduce una inyección SQL”) requieren acciones distintas en CI. Etiquétalos en la salida estructurada y haz que la action bloquee solo con bloqueantes.",
-  "**Ejecuta primero linters y análisis estático.** Las guías de Botmonster y de Jovan Chan (leídas el 23 de diciembre de 2026) sitúan el LLM después de comprobaciones deterministas como ESLint, Ruff o Semgrep, porque estas detectan patrones conocidos a bajo coste y el modelo puede centrarse en la lógica y el diseño.",
+  "**Ejecuta primero linters y análisis estático.** Las guías de Botmonster y de Jovan Chan (leídas el 23 de diciembre de 2026) describen el LLM como un complemento de los linters y del análisis estático (ambas citan ESLint y Ruff), que cubren los patrones conocidos mientras el modelo examina la lógica y el diseño. Ejecutar primero los linters es una sugerencia de PromptQuorum.",
   "**Las variantes del prompt por lenguaje pueden ayudar a partir de cierto tamaño.** Una base de código políglota puede beneficiarse de un prompt que cite los modismos del lenguaje correspondiente. PromptQuorum sugiere que es opcional por debajo de unos 25 desarrolladores.",
   "Para una base más profunda de ingeniería de prompts (prompt de sistema frente a prompt de usuario, salidas estructuradas, few-shot), consulta [Prompt de sistema vs prompt de usuario: ¿cuál es la diferencia?](/es/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)."
 ],
@@ -2502,7 +2502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**Contención en el runner de CI.** Un runner autoalojado que aloja tanto el servidor LLM como otros trabajos de CI puede sufrir picos de latencia de revisión con la carga de builds. Considera separar el runner y el servidor GPU cuando el equipo supere unos 25 desarrolladores.",
   "**Crecimiento del tamaño de los diffs.** El tamaño de los PR tiende a crecer; con el tiempo un PR supera el contexto de trabajo práctico del modelo y las revisiones se degradan sin avisar. Añade en la action una protección que divida o trunque los diffs de más de unos 30K tokens y avise al autor.",
   "**Energía y refrigeración.** NVIDIA indica una potencia gráfica total de 450 W para la RTX 4090 y de 575 W para la RTX 5090, y una tarjeta con carga continua genera calor. Una sala de servidores del tamaño de un armario sin refrigeración activa puede hacer que la GPU reduzca su rendimiento, lo que cuesta latencia.",
-  "**El registro lo decides tú.** El registro normal del servidor de Ollama no es un historial de los diffs. Si necesitas una pista de auditoría, registra en el proxy inverso; `OLLAMA_DEBUG_LOG_REQUESTS` escribe los cuerpos de las solicitudes en un directorio temporal y es para depuración. Todo lo que contenga diffs necesita una regla de retención."
+  "**El registro lo decides tú.** El registro normal del servidor de Ollama no es un historial de los diffs. Si necesitas una pista de auditoría, registra en el proxy inverso. Todo lo que contenga diffs necesita una regla de retención."
 ],
       },
       commonMistakes: {
@@ -2595,7 +2595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     "q": "¿Puede Ollama ejecutarse dentro de un runner alojado por GitHub en lugar de un servidor GPU?",
-    "a": "Con modelos pequeños, posiblemente. La action ai-action/setup-ollama (README leído el 23 de diciembre de 2026) instala e inicia Ollama en un runner y sugiere guardar los modelos en caché entre ejecuciones, y una publicación japonesa de DevelopersIO la muestra con un modelo pequeño. La documentación de GitHub (leída el 23 de diciembre de 2026) indica 4 CPU y 16 GB de RAM para los runners Linux estándar y runners con GPU solo entre los runners más grandes, así que un modelo de 30B no cabe de forma práctica. PromptQuorum no lo ha probado."
+    "a": "Con modelos pequeños, posiblemente. La action ai-action/setup-ollama (README leído el 23 de diciembre de 2026) instala e inicia Ollama en un runner y sugiere guardar los modelos en caché entre ejecuciones, y una publicación japonesa de DevelopersIO la muestra con un modelo pequeño. La documentación de GitHub (leída el 23 de diciembre de 2026) indica 2 CPU y 8 GB de RAM para los runners Linux estándar en repositorios privados (4 CPU y 16 GB en los públicos) y runners con GPU solo entre los runners más grandes, así que un modelo de 30B no cabe de forma práctica. PromptQuorum no lo ha probado."
   }
 ],
       },
@@ -2841,7 +2841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Pela estimativa de planejamento da PromptQuorum, uma GPU de 24 GB pode atender uma equipe de cerca de 15–25 desenvolvedores.** O gargalo de uma única GPU é a concorrência nos momentos de pico de PRs (segunda de manhã, fim de sprint), não a vazão por revisão. O dimensionamento supõe o Qwen3-Coder 30B em Q4_K_M e um diff de PR típico de 50–500 linhas. Tamanhos de equipe, concorrência e latência desta página são estimativas, não medições da PromptQuorum; teste com seus próprios pull requests antes de comprar hardware. Os preços são preços dos EUA lidos em 23 de dezembro de 2026: placas novas do acompanhamento de preços de GPU da Tom's Hardware (RTX 4070 US$ 899, RTX 4070 Ti US$ 1.525, RTX 4090 US$ 4.799, RTX 5090 US$ 6.999, contra preços de lançamento de US$ 1.599 para a RTX 4090 e US$ 1.999 para a RTX 5090), placas usadas do runaihome.com (médias de agosto de 2026). Os preços mudam rápido. A PromptQuorum não conseguiu ler preços atuais da L40S, da RTX 6000 Ada nem da H100; peça uma cotação. Os preços no Brasil podem variar bastante devido a impostos de importação.",
         columns: ['Tamanho da equipe', 'GPU', 'VRAM', 'Revisões simultâneas', 'Preço aprox. nos EUA'],
         rows: [
-          { 'Tamanho da equipe': '~5 desenvolvedores', 'GPU': 'RTX 4070 / 4070 Ti (nova)', 'VRAM': '12–16 GB', 'Revisões simultâneas': '1 (só Qwen2.5-Coder 7B)', 'Preço aprox. nos EUA': 'US$ 899 / US$ 1.525' },
+          { 'Tamanho da equipe': '~5 desenvolvedores', 'GPU': 'RTX 4070 / 4070 Ti (nova)', 'VRAM': '12 GB', 'Revisões simultâneas': '1 (só Qwen2.5-Coder 7B)', 'Preço aprox. nos EUA': 'US$ 899 / US$ 1.525' },
           { 'Tamanho da equipe': '15–25 desenvolvedores', 'GPU': 'RTX 3090 (usada)', 'VRAM': '24 GB', 'Revisões simultâneas': '1–3 (Qwen3-Coder 30B)', 'Preço aprox. nos EUA': '~US$ 1.264–1.533' },
           { 'Tamanho da equipe': '15–25 desenvolvedores', 'GPU': 'RTX 4090 / 5090 (nova)', 'VRAM': '24 / 32 GB', 'Revisões simultâneas': '1–3 (Qwen3-Coder 30B)', 'Preço aprox. nos EUA': 'US$ 4.799 / US$ 6.999' },
           { 'Tamanho da equipe': '25–50 desenvolvedores', 'GPU': 'L40S / RTX 6000 Ada', 'VRAM': '48 GB', 'Revisões simultâneas': '3–6', 'Preço aprox. nos EUA': 'Pedir cotação (não lido)' },
@@ -2876,7 +2876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   "**GitHub Code Security:** US$ 30 por committer ativo por mês, e o GitHub Secret Protection US$ 19, segundo a página de planos do GitHub (lida em 23 de dezembro de 2026). Consulte a página para ver as condições e os requisitos de plano atuais.",
   "**API de LLM na nuvem:** por uso. A PromptQuorum não tem um número medido para o tráfego de revisão; o custo depende do tamanho do diff, do modelo e da tabela do provedor.",
-  "**Preços de GPU local (EUA, lidos em 23 de dezembro de 2026):** RTX 3090 usada de cerca de US$ 1.264–1.533 e RTX 4090 usada de cerca de US$ 2.268 (runaihome.com, médias de agosto de 2026); RTX 4090 nova US$ 4.799 e RTX 5090 nova US$ 6.999 (acompanhamento de preços de GPU da Tom's Hardware). Servidor, energia e manutenção vêm por cima.",
+  "**Preços de GPU local (EUA, lidos em 23 de dezembro de 2026):** RTX 3090 usada de cerca de US$ 1.264–1.533 e RTX 4090 usada de cerca de US$ 2.268–3.000 (runaihome.com, médias de agosto de 2026); RTX 4090 nova US$ 4.799 e RTX 5090 nova US$ 6.999 (acompanhamento de preços de GPU da Tom's Hardware). Servidor, energia e manutenção vêm por cima.",
   "**Energia:** aritmética da PromptQuorum, não medição: 0,35 kW × 100 horas ocupadas × US$ 0,20 por kWh dá cerca de US$ 7 por mês. A NVIDIA indica potência gráfica total de 450 W para a RTX 4090 e de 575 W para a RTX 5090; seu uso e sua tarifa de energia serão diferentes.",
   "**10 committers (US$ 300 por mês):** só a GPU equivale a cerca de 4 a 5 meses de licença com uma RTX 3090 usada e a cerca de 16 meses com uma RTX 4090 nova.",
   "**25 committers (US$ 750 por mês):** cerca de 2 meses com uma RTX 3090 usada, cerca de 6 meses com uma RTX 4090 nova e cerca de 9 meses com uma RTX 5090 nova.",
@@ -2914,7 +2914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**Coloque os limiares de severidade no prompt, não só na action.** Diga ao modelo o que significam `critical`, `high`, `medium` e `low` e que omita achados de baixa severidade, a menos que sejam pedidos. Isso pode ser mais confiável do que filtrar depois um campo de severidade de formato livre.",
   "**Ancore o prompt com exemplos.** Um prompt com um ou dois exemplos, com um diff real e uma revisão ideal em JSON, costuma dar uma saída mais estável do que o zero-shot; confira com seus próprios pull requests.",
   "**Distinga a intenção de “revisão” da de “comentário”.** Um comentário de revisor (“considere extrair isto para uma função auxiliar”) e um bloqueador (“isto introduz uma injeção de SQL”) exigem ações diferentes no CI. Marque-os na saída estruturada e faça a action bloquear apenas nos bloqueadores.",
-  "**Rode primeiro linters e análise estática.** Os guias da Botmonster e de Jovan Chan (lidos em 23 de dezembro de 2026) colocam o LLM depois de verificações determinísticas como ESLint, Ruff ou Semgrep, porque estas pegam padrões conhecidos a baixo custo e o modelo pode se concentrar em lógica e design.",
+  "**Rode primeiro linters e análise estática.** Os guias da Botmonster e de Jovan Chan (lidos em 23 de dezembro de 2026) descrevem o LLM como um complemento aos linters e à análise estática (ambos citam ESLint e Ruff), que cobrem os padrões conhecidos enquanto o modelo examina a lógica e o design. Rodar os linters primeiro é uma sugestão da PromptQuorum.",
   "**Variantes de prompt por linguagem podem ajudar a partir de certo tamanho.** Uma base de código poliglota pode se beneficiar de um prompt que cite os idiomas da linguagem em questão. A PromptQuorum sugere que isso é opcional abaixo de cerca de 25 desenvolvedores.",
   "Para uma base mais profunda de engenharia de prompts (prompt de sistema vs prompt de usuário, saídas estruturadas, few-shot), veja [Prompt de sistema vs prompt de usuário: qual é a diferença?](/pt/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)."
 ],
@@ -2945,7 +2945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**Contenção no runner de CI.** Um runner auto-hospedado que abriga tanto o servidor de LLM quanto outros jobs de CI pode ter picos de latência de revisão sob carga de builds. Considere separar o runner e o servidor GPU quando a equipe passar de cerca de 25 desenvolvedores.",
   "**Crescimento do tamanho dos diffs.** O tamanho dos PRs tende a subir; com o tempo um PR passa do contexto de trabalho prático do modelo e as revisões pioram sem aviso. Adicione na action uma proteção que divida ou trunque diffs acima de cerca de 30K tokens e avise o autor.",
   "**Energia e refrigeração.** A NVIDIA indica potência gráfica total de 450 W para a RTX 4090 e de 575 W para a RTX 5090, e uma placa sob carga contínua gera calor. Uma sala de servidor do tamanho de um armário, sem refrigeração ativa, pode fazer a GPU reduzir o desempenho, o que custa latência.",
-  "**O registro é decisão sua.** O log normal do servidor do Ollama não é um registro dos diffs. Se você precisa de uma trilha de auditoria, registre no proxy reverso; `OLLAMA_DEBUG_LOG_REQUESTS` grava os corpos das requisições em um diretório temporário e serve para depuração. Tudo que contenha diffs precisa de uma regra de retenção."
+  "**O registro é decisão sua.** O log normal do servidor do Ollama não é um registro dos diffs. Se você precisa de uma trilha de auditoria, registre no proxy reverso. Tudo que contenha diffs precisa de uma regra de retenção."
 ],
       },
       commonMistakes: {
@@ -3038,7 +3038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     "q": "O Ollama pode rodar dentro de um runner hospedado pelo GitHub em vez de um servidor GPU?",
-    "a": "Para modelos pequenos, possivelmente. A action ai-action/setup-ollama (README lido em 23 de dezembro de 2026) instala e inicia o Ollama em um runner e sugere guardar os modelos em cache entre execuções, e uma publicação japonesa do DevelopersIO a mostra com um modelo pequeno. A documentação do GitHub (lida em 23 de dezembro de 2026) lista 4 CPUs e 16 GB de RAM para os runners Linux padrão e runners com GPU apenas entre os runners maiores, então um modelo de 30B não cabe na prática. A PromptQuorum não testou isso."
+    "a": "Para modelos pequenos, possivelmente. A action ai-action/setup-ollama (README lido em 23 de dezembro de 2026) instala e inicia o Ollama em um runner e sugere guardar os modelos em cache entre execuções, e uma publicação japonesa do DevelopersIO a mostra com um modelo pequeno. A documentação do GitHub (lida em 23 de dezembro de 2026) lista 2 CPUs e 8 GB de RAM para os runners Linux padrão em repositórios privados (4 CPUs e 16 GB nos públicos) e runners com GPU apenas entre os runners maiores, então um modelo de 30B não cabe na prática. A PromptQuorum não testou isso."
   }
 ],
       },
@@ -3283,7 +3283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**بحسب التقدير التخطيطي من PromptQuorum، يمكن لوحدة GPU بسعة 24 GB خدمة فريق من نحو 15–25 مطوراً.** عنق الزجاجة في وحدة GPU واحدة هو التزامن في لحظات اندفاع طلبات السحب (صباح الاثنين، نهاية السبرنت) لا الإنتاجية لكل مراجعة. يفترض التحجيم Qwen3-Coder 30B بصيغة Q4_K_M وفرقاً نموذجياً لطلب سحب من 50–500 سطر. أحجام الفرق والتزامن وزمن الاستجابة في هذه الصفحة تقديرات وليست قياسات من PromptQuorum؛ فاختبر بطلبات السحب الخاصة بك قبل شراء العتاد. الأسعار أسعار الولايات المتحدة، قُرئت في 23 ديسمبر 2026: البطاقات الجديدة من متتبّع أسعار GPU لدى Tom's Hardware (RTX 4070 بسعر 899 دولاراً، وRTX 4070 Ti بسعر 1,525، وRTX 4090 بسعر 4,799، وRTX 5090 بسعر 6,999، مقابل أسعار إطلاق 1,599 لـ RTX 4090 و1,999 لـ RTX 5090)، والبطاقات المستعملة من runaihome.com (متوسطات أغسطس 2026). الأسعار تتغير بسرعة. لم تتمكن PromptQuorum من قراءة أسعار حالية لـ L40S أو RTX 6000 Ada أو H100، فاطلب عرض سعر. الأسعار بالدولار الأمريكي؛ قد تختلف الأسعار في بلدك.",
         columns: ['حجم الفريق', 'GPU', 'VRAM', 'مراجعات متزامنة', 'السعر التقريبي في أمريكا'],
         rows: [
-          { 'حجم الفريق': 'نحو 5 مطورين', 'GPU': 'RTX 4070 / 4070 Ti (جديدة)', 'VRAM': '12–16 GB', 'مراجعات متزامنة': '1 (Qwen2.5-Coder 7B فقط)', 'السعر التقريبي في أمريكا': '899 / 1,525 دولاراً' },
+          { 'حجم الفريق': 'نحو 5 مطورين', 'GPU': 'RTX 4070 / 4070 Ti (جديدة)', 'VRAM': '12 GB', 'مراجعات متزامنة': '1 (Qwen2.5-Coder 7B فقط)', 'السعر التقريبي في أمريكا': '899 / 1,525 دولاراً' },
           { 'حجم الفريق': '15–25 مطوراً', 'GPU': 'RTX 3090 (مستعملة)', 'VRAM': '24 GB', 'مراجعات متزامنة': '1–3 (Qwen3-Coder 30B)', 'السعر التقريبي في أمريكا': 'نحو 1,264–1,533 دولاراً' },
           { 'حجم الفريق': '15–25 مطوراً', 'GPU': 'RTX 4090 / 5090 (جديدة)', 'VRAM': '24 / 32 GB', 'مراجعات متزامنة': '1–3 (Qwen3-Coder 30B)', 'السعر التقريبي في أمريكا': '4,799 / 6,999 دولاراً' },
           { 'حجم الفريق': '25–50 مطوراً', 'GPU': 'L40S / RTX 6000 Ada', 'VRAM': '48 GB', 'مراجعات متزامنة': '3–6', 'السعر التقريبي في أمريكا': 'يلزم عرض سعر (لم يُقرأ)' },
@@ -3318,7 +3318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   "**GitHub Code Security:** 30 دولاراً لكل مساهم نشط شهرياً، وGitHub Secret Protection بسعر 19 دولاراً، بحسب صفحة خطط GitHub (قُرئت في 23 ديسمبر 2026). راجع الصفحة للاطلاع على الشروط ومتطلبات الخطة الحالية.",
   "**واجهة LLM سحابية:** حسب الاستخدام. ليس لدى PromptQuorum رقم مقيس لحركة المراجعة؛ وتعتمد التكلفة على حجم الفرق والنموذج وقائمة أسعار المزوّد.",
-  "**أسعار GPU المحلية (الولايات المتحدة، قُرئت في 23 ديسمبر 2026):** RTX 3090 مستعملة نحو 1,264–1,533 دولاراً وRTX 4090 مستعملة نحو 2,268 دولاراً (runaihome.com، متوسطات أغسطس 2026)؛ وRTX 4090 جديدة 4,799 دولاراً وRTX 5090 جديدة 6,999 دولاراً (متتبّع أسعار GPU لدى Tom's Hardware). ويُضاف الخادم والكهرباء والصيانة.",
+  "**أسعار GPU المحلية (الولايات المتحدة، قُرئت في 23 ديسمبر 2026):** RTX 3090 مستعملة نحو 1,264–1,533 دولاراً وRTX 4090 مستعملة نحو 2,268–3,000 دولاراً (runaihome.com، متوسطات أغسطس 2026)؛ وRTX 4090 جديدة 4,799 دولاراً وRTX 5090 جديدة 6,999 دولاراً (متتبّع أسعار GPU لدى Tom's Hardware). ويُضاف الخادم والكهرباء والصيانة.",
   "**الكهرباء:** حساب من PromptQuorum وليس قياساً: 0.35 كيلوواط × 100 ساعة تشغيل × 0.20 دولار لكل كيلوواط ساعة يعطي نحو 7 دولارات شهرياً. وتذكر NVIDIA إجمالي طاقة البطاقة الرسومية 450 واط لـ RTX 4090 و575 واط لـ RTX 5090؛ وسيختلف استخدامك وسعر الكهرباء لديك.",
   "**10 مساهمين (300 دولار شهرياً):** تعادل وحدة GPU وحدها نحو 4 إلى 5 أشهر من التراخيص مع RTX 3090 مستعملة ونحو 16 شهراً مع RTX 4090 جديدة.",
   "**25 مساهماً (750 دولاراً شهرياً):** نحو شهرين مع RTX 3090 مستعملة، ونحو 6 أشهر مع RTX 4090 جديدة، ونحو 9 أشهر مع RTX 5090 جديدة.",
@@ -3356,7 +3356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**ضع عتبات الخطورة في الموجّه لا في الـ action فقط.** أخبر النموذج بما تعنيه `critical` و`high` و`medium` و`low`، وبأن يحذف النتائج منخفضة الخطورة ما لم تُطلب. وقد يكون هذا أوثق من ترشيح حقل خطورة حر الصيغة لاحقاً.",
   "**ثبّت الموجّه بأمثلة.** الموجّه بمثال أو مثالين، بفرق حقيقي ومراجعة مثالية بصيغة JSON، يعطي عادةً مخرجات أثبت من zero-shot؛ فتحقق من ذلك على طلبات السحب الخاصة بك.",
   "**ميّز بين نية «المراجعة» ونية «التعليق».** تعليق المراجع («فكّر في استخراج هذا إلى دالة مساعدة») والمانع («هذا يُدخل ثغرة حقن SQL») يتطلبان إجراءين مختلفين في CI. ضع وسماً لكل منهما في المخرجات المنظمة واجعل الـ action يحظر عند الموانع فقط.",
-  "**شغّل أدوات linting والتحليل الساكن أولاً.** يضع دليلا Botmonster وJovan Chan (قُرئا في 23 ديسمبر 2026) نموذج LLM بعد الفحوص الحتمية مثل ESLint وRuff وSemgrep، لأن هذه تلتقط الأنماط المعروفة بتكلفة قليلة ويتفرغ النموذج للمنطق والتصميم.",
+  "**شغّل أدوات linting والتحليل الساكن أولاً.** يصف دليلا Botmonster وJovan Chan (قُرئا في 23 ديسمبر 2026) نموذج LLM بوصفه مكملاً لأدوات linting والتحليل الساكن (يذكر كلاهما ESLint وRuff)، وهي تغطي الأنماط المعروفة بينما يفحص النموذج المنطق والتصميم. تشغيل هذه الأدوات أولاً اقتراح من PromptQuorum.",
   "**قد تفيد موجّهات حسب اللغة بعد حجم معين.** قد تستفيد قاعدة كود متعددة اللغات من موجّه يشير إلى عادات اللغة المعنية. وترى PromptQuorum أن هذا اختياري دون نحو 25 مطوراً.",
   "لأساس أعمق في هندسة الموجّهات (الموجّه النظامي مقابل موجّه المستخدم، والمخرجات المنظمة، والتلقين بأمثلة قليلة)، راجع [الموجّه النظامي مقابل موجّه المستخدم: ما الفرق؟](/ar/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)."
 ],
@@ -3387,7 +3387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**تنافس على runner التكامل المستمر.** قد يشهد runner مستضاف ذاتياً يستضيف خادم LLM ومهام CI أخرى ارتفاعات في زمن المراجعة تحت حمل البناء. فكّر في فصل الـ runner عن خادم GPU عندما يتجاوز الفريق نحو 25 مطوراً.",
   "**نمو حجم الفروق.** تميل أحجام طلبات السحب إلى الارتفاع؛ وفي النهاية يتجاوز طلب سحب سياق العمل العملي للنموذج فتتدهور المراجعات بصمت. أضف في الـ action حارساً يقسّم أو يقتطع الفروق التي تتجاوز نحو 30K رمز ويحذّر المؤلف.",
   "**الطاقة والتبريد.** تذكر NVIDIA إجمالي طاقة البطاقة الرسومية 450 واط لـ RTX 4090 و575 واط لـ RTX 5090، وتولّد البطاقة المحمَّلة باستمرار حرارة. وقد تدفع غرفة خوادم بحجم خزانة بلا تبريد نشط وحدة GPU إلى خفض الأداء، وهذا يكلّف زمناً إضافياً.",
-  "**التسجيل قرارك.** سجل خادم Ollama العادي ليس سجلاً بالفروق. وإذا احتجت إلى مسار تدقيق فسجّل عند الـ reverse proxy؛ ويكتب `OLLAMA_DEBUG_LOG_REQUESTS` أجسام الطلبات في مجلد مؤقت وهو مخصص للتصحيح. وكل ما يحتوي على فروق يحتاج إلى قاعدة للاحتفاظ."
+  "**التسجيل قرارك.** سجل خادم Ollama العادي ليس سجلاً بالفروق. وإذا احتجت إلى مسار تدقيق فسجّل عند الـ reverse proxy. وكل ما يحتوي على فروق يحتاج إلى قاعدة للاحتفاظ."
 ],
       },
       commonMistakes: {
@@ -3480,7 +3480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     "q": "هل يمكن تشغيل Ollama داخل runner مستضاف لدى GitHub بدلاً من خادم GPU؟",
-    "a": "للنماذج الصغيرة ربما. يثبّت الـ action المسمى ai-action/setup-ollama (README قُرئ في 23 ديسمبر 2026) Ollama على الـ runner ويشغّله ويقترح تخزين النماذج مؤقتاً بين عمليات التشغيل، ويعرضه منشور ياباني على DevelopersIO مع نموذج صغير. وتذكر وثائق GitHub (قُرئت في 23 ديسمبر 2026) أن runners لينكس القياسية بها 4 معالجات و16 GB ذاكرة، وأن runners الـ GPU موجودة فقط ضمن الـ runners الأكبر، فلا يتسع نموذج 30B هناك عملياً. لم تختبر PromptQuorum ذلك."
+    "a": "للنماذج الصغيرة ربما. يثبّت الـ action المسمى ai-action/setup-ollama (README قُرئ في 23 ديسمبر 2026) Ollama على الـ runner ويشغّله ويقترح تخزين النماذج مؤقتاً بين عمليات التشغيل، ويعرضه منشور ياباني على DevelopersIO مع نموذج صغير. وتذكر وثائق GitHub (قُرئت في 23 ديسمبر 2026) أن runners لينكس القياسية في المستودعات الخاصة بها معالجان و8 GB ذاكرة (و4 معالجات و16 GB في العامة)، وأن runners الـ GPU موجودة فقط ضمن الـ runners الأكبر، فلا يتسع نموذج 30B هناك عملياً. لم تختبر PromptQuorum ذلك."
   }
 ],
       },
@@ -3725,7 +3725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**PromptQuorum의 계획용 추정치로는 24 GB GPU 1장이 개발자 약 15~25명의 팀을 감당할 수 있습니다.** GPU 1장에서의 병목은 리뷰당 처리량이 아니라 PR이 몰리는 시점(월요일 아침, 스프린트 막바지)의 동시성입니다. 사이징은 Q4_K_M의 Qwen3-Coder 30B와 일반적인 50~500줄 PR diff를 전제로 합니다. 이 페이지의 팀 규모, 동시성, 지연 시간은 추정치이며 PromptQuorum의 실측이 아닙니다. 하드웨어를 사기 전에 자체 풀 리퀘스트로 테스트하십시오. 가격은 2026년 12월 23일에 읽은 미국 가격입니다. 신품은 Tom's Hardware의 GPU 가격 추적 페이지(RTX 4070 $899, RTX 4070 Ti $1,525, RTX 4090 $4,799, RTX 5090 $6,999. 출시 가격은 RTX 4090이 $1,599, RTX 5090이 $1,999), 중고는 runaihome.com(2026년 8월 평균)을 따랐습니다. 가격은 빠르게 바뀝니다. PromptQuorum은 L40S, RTX 6000 Ada, H100의 현재 가격을 읽지 못했으므로 견적을 받으십시오. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.",
         columns: ['팀 규모', 'GPU', 'VRAM', '동시 리뷰 수', '미국 가격 대략'],
         rows: [
-          { '팀 규모': '개발자 약 5명', 'GPU': 'RTX 4070 / 4070 Ti(신품)', 'VRAM': '12~16 GB', '동시 리뷰 수': '1(Qwen2.5-Coder 7B만)', '미국 가격 대략': '$899 / $1,525' },
+          { '팀 규모': '개발자 약 5명', 'GPU': 'RTX 4070 / 4070 Ti(신품)', 'VRAM': '12 GB', '동시 리뷰 수': '1(Qwen2.5-Coder 7B만)', '미국 가격 대략': '$899 / $1,525' },
           { '팀 규모': '개발자 15~25명', 'GPU': 'RTX 3090(중고)', 'VRAM': '24 GB', '동시 리뷰 수': '1~3(Qwen3-Coder 30B)', '미국 가격 대략': '약 $1,264~1,533' },
           { '팀 규모': '개발자 15~25명', 'GPU': 'RTX 4090 / 5090(신품)', 'VRAM': '24 / 32 GB', '동시 리뷰 수': '1~3(Qwen3-Coder 30B)', '미국 가격 대략': '$4,799 / $6,999' },
           { '팀 규모': '개발자 25~50명', 'GPU': 'L40S / RTX 6000 Ada', 'VRAM': '48 GB', '동시 리뷰 수': '3~6', '미국 가격 대략': '견적 필요(확인 못 함)' },
@@ -3760,7 +3760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
   "**GitHub Code Security:** GitHub 요금제 페이지(2026년 12월 23일에 읽은 내용)에 따르면 활성 커미터 1명당 월 30달러이며, GitHub Secret Protection은 19달러입니다. 최신 조건과 요금제 요건은 해당 페이지에서 확인하십시오.",
   "**클라우드 LLM API:** 사용량 기준입니다. PromptQuorum에는 리뷰 트래픽에 대한 실측값이 없습니다. 비용은 diff 크기, 모델, 제공업체의 요금표에 따라 달라집니다.",
-  "**로컬 GPU 가격(미국, 2026년 12월 23일에 읽은 내용):** 중고 RTX 3090은 약 $1,264~1,533, 중고 RTX 4090은 약 $2,268(runaihome.com, 2026년 8월 평균). 신품 RTX 4090은 $4,799, RTX 5090은 $6,999(Tom's Hardware GPU 가격 추적 페이지). 서버, 전기, 유지 관리는 별도입니다.",
+  "**로컬 GPU 가격(미국, 2026년 12월 23일에 읽은 내용):** 중고 RTX 3090은 약 $1,264~1,533, 중고 RTX 4090은 약 $2,268~3,000(runaihome.com, 2026년 8월 평균). 신품 RTX 4090은 $4,799, RTX 5090은 $6,999(Tom's Hardware GPU 가격 추적 페이지). 서버, 전기, 유지 관리는 별도입니다.",
   "**전력:** 실측이 아니라 PromptQuorum의 계산입니다. 0.35 kW × 가동 100시간 × kWh당 $0.20은 월 약 $7입니다. NVIDIA는 총 그래픽 전력을 RTX 4090은 450 W, RTX 5090은 575 W로 안내합니다. 실제 사용량과 전기 요금은 다를 것입니다.",
   "**커미터 10명(월 $300):** GPU만으로 중고 RTX 3090은 라이선스 약 4~5개월분, 새 RTX 4090은 약 16개월분에 해당합니다.",
   "**커미터 25명(월 $750):** 중고 RTX 3090은 약 2개월, 새 RTX 4090은 약 6개월, 새 RTX 5090은 약 9개월입니다.",
@@ -3798,7 +3798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**심각도 임계값은 액션뿐 아니라 프롬프트에도 넣으십시오.** `critical`, `high`, `medium`, `low`가 무엇을 뜻하는지 모델에 알려 주고, 요청하지 않는 한 낮은 심각도의 발견 사항은 생략하라고 하십시오. 자유 형식의 심각도 필드를 나중에 거르는 것보다 더 안정적일 수 있습니다.",
   "**예시로 프롬프트를 고정하십시오.** 실제 diff와 이상적인 리뷰(JSON)를 한두 개 보여 주는 프롬프트는 제로샷보다 출력이 더 안정적인 편이지만, 자체 풀 리퀘스트로 확인하십시오.",
   "**“리뷰”와 “댓글”의 의도를 구분하십시오.** 리뷰어의 댓글(“이것을 헬퍼로 추출해 보세요”)과 차단 사유(“이것은 SQL 인젝션을 도입합니다”)는 CI에서 서로 다른 동작이 필요합니다. 구조화된 출력에서 태그로 구분하고, 액션이 차단 사유에만 차단하도록 하십시오.",
-  "**린터와 정적 분석을 먼저 실행하십시오.** Botmonster와 Jovan Chan의 가이드(2026년 12월 23일에 읽은 내용)는 LLM을 ESLint, Ruff, Semgrep 같은 결정적 검사 뒤에 둡니다. 이런 검사는 알려진 패턴을 싸게 잡고, 모델은 로직과 설계 문제에 집중할 수 있기 때문입니다.",
+  "**린터와 정적 분석을 먼저 실행하십시오.** Botmonster와 Jovan Chan의 가이드(2026년 12월 23일에 읽은 내용)는 LLM을 린터와 정적 분석의 보완으로 설명합니다(둘 다 ESLint와 Ruff를 언급합니다). 알려진 패턴은 이런 도구가 다루고, 모델은 로직과 설계 문제를 살펴봅니다. 린터를 먼저 실행하라는 것은 PromptQuorum의 제안입니다.",
   "**언어별 프롬프트 변형은 일정 규모를 넘으면 도움이 될 수 있습니다.** 여러 언어가 섞인 코드베이스는 해당 언어의 관용구를 언급하는 프롬프트의 이점을 볼 수 있습니다. PromptQuorum은 개발자 약 25명 미만에서는 선택 사항이라고 봅니다.",
   "프롬프트 엔지니어링의 더 깊은 기초(시스템 프롬프트와 사용자 프롬프트, 구조화된 출력, 퓨샷 프롬프트)는 [시스템 프롬프트 vs 사용자 프롬프트: 차이점](/ko/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference)을 참고하십시오."
 ],
@@ -3829,7 +3829,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   "**CI 러너 경합.** LLM 서버와 다른 CI 작업을 함께 호스팅하는 셀프 호스팅 러너는 빌드 부하 때 리뷰 지연이 치솟을 수 있습니다. 팀이 개발자 약 25명을 넘으면 러너와 GPU 서버를 분리하는 것을 고려하십시오.",
   "**diff 크기 증가.** PR 크기는 점점 커지는 경향이 있으며, 결국 모델의 실용적인 작업 컨텍스트를 넘어 리뷰가 조용히 나빠집니다. 약 30K토큰을 넘는 diff를 나누거나 잘라 내고 작성자에게 경고하는 가드를 액션에 넣으십시오.",
   "**전력과 냉각.** NVIDIA는 총 그래픽 전력을 RTX 4090은 450 W, RTX 5090은 575 W로 안내하며, 계속 부하가 걸린 카드는 열을 냅니다. 능동 냉각이 없는 좁은 서버실에서는 GPU가 성능을 낮춰 지연 시간이 늘 수 있습니다.",
-  "**로깅은 직접 결정할 일입니다.** 일반적인 Ollama 서버 로그는 diff의 기록이 아닙니다. 감사 추적이 필요하다면 리버스 프록시에서 기록하십시오. `OLLAMA_DEBUG_LOG_REQUESTS`는 요청 본문을 임시 디렉터리에 쓰며 디버깅용입니다. diff가 들어 있는 모든 것에는 보존 규칙이 필요합니다."
+  "**로깅은 직접 결정할 일입니다.** 일반적인 Ollama 서버 로그는 diff의 기록이 아닙니다. 감사 추적이 필요하다면 리버스 프록시에서 기록하십시오. diff가 들어 있는 모든 것에는 보존 규칙이 필요합니다."
 ],
       },
       commonMistakes: {
@@ -3923,7 +3923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   },
   {
     "q": "GPU 서버 대신 GitHub 호스팅 러너 안에서 Ollama를 실행할 수 있습니까?",
-    "a": "작은 모델이라면 가능할 수 있습니다. ai-action/setup-ollama 액션(README, 2026년 12월 23일에 읽은 내용)은 러너에 Ollama를 설치해 시작하고 실행 사이에 모델을 캐시하라고 제안하며, 일본어 DevelopersIO 글이 작은 모델로 쓴 예를 보여 줍니다. GitHub 문서(2026년 12월 23일에 읽은 내용)는 표준 Linux 러너를 4 CPU와 16 GB RAM으로, GPU 러너는 더 큰 러너에만 있다고 설명하므로 30B 모델은 실질적으로 거기에 들어가지 않습니다. PromptQuorum은 이를 테스트하지 않았습니다."
+    "a": "작은 모델이라면 가능할 수 있습니다. ai-action/setup-ollama 액션(README, 2026년 12월 23일에 읽은 내용)은 러너에 Ollama를 설치해 시작하고 실행 사이에 모델을 캐시하라고 제안하며, 일본어 DevelopersIO 글이 작은 모델로 쓴 예를 보여 줍니다. GitHub 문서(2026년 12월 23일에 읽은 내용)는 비공개 저장소의 표준 Linux 러너를 2 CPU와 8 GB RAM(공개 저장소는 4 CPU와 16 GB)으로, GPU 러너는 더 큰 러너에만 있다고 설명하므로 30B 모델은 실질적으로 거기에 들어가지 않습니다. PromptQuorum은 이를 테스트하지 않았습니다."
   }
 ],
       },
