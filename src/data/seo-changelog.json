@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -129992,6 +129992,116 @@
       "clicks": 0,
       "ctr": 0,
       "period": "2026-09-25..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a829065d-2232-4ec1-982a-ee6e4ee9531b",
+    "slug": "/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar",
+    "date": "2026-12-23T11:37:54.884Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure for balcony solar: ecosystem comparison, cloud vs. local monitoring per brand, and US availability.",
+        "new": "EcoFlow STREAM vs. Anker SOLIX vs. Zendure SolarFlow balcony batteries: which models document local control, US and EU store status, listed prices."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure para energía solar de balcón: comparativa de ecosistema, monitoreo en la nube vs. local por marca, y disponibilidad en EE. UU.",
+        "new": "EcoFlow vs. Anker vs. Zendure en baterías de balcón: qué modelos documentan control local, estado de tienda en EE. UU. y Europa, y precios publicados."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure para energia solar de varanda: comparativo de ecossistema, monitoramento na nuvem vs. local por marca, e disponibilidade nos EUA.",
+        "new": "EcoFlow vs. Anker vs. Zendure em baterias de varanda: quais modelos documentam controle local, situação das lojas nos EUA e na Europa e preços listados."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "EcoFlow مقابل Anker مقابل Zendure للطاقة الشمسية للشرفة (2026)",
+        "new": "EcoFlow وAnker وZendure لطاقة الشرفة الشمسية (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "EcoFlow مقابل Anker مقابل Zendure للطاقة الشمسية للشرفة: مقارنة النظام، المراقبة السحابية مقابل المحلية لكل علامة تجارية، والتوفر في الولايات المتحدة.",
+        "new": "مقارنة بطاريات الشرفة من EcoFlow وAnker وZendure: الطرازات التي تعلن التحكم المحلي، وحالة المتاجر في الولايات المتحدة وأوروبا، والأسعار المعروضة."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "EcoFlow vs. Anker vs. Zendure バルコニーソーラー（2026年）",
+        "new": "EcoFlow・Anker・Zendure バルコニー蓄電池比較"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure バルコニーソーラー比較：エコシステム、ブランド別クラウド/ローカル監視、米国での入手可能性 — 2026年7月時点で確認済み。",
+        "new": "EcoFlow・Anker・Zendureのバルコニーソーラー用蓄電池を比較。ローカル制御を公表しているモデル、米国と欧州の販売状況、掲載価格を整理します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "EcoFlow vs. Anker vs. Zendure 阳台光伏（2026）",
+        "new": "EcoFlow、Anker、Zendure阳台储能对比"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure 阳台光伏对比：生态系统比较、各品牌云端与本地监控方式、美国市场可用性。",
+        "new": "对比EcoFlow、Anker和Zendure的阳台光伏储能电池：哪些型号公布了本地控制及其前提条件、美国与欧洲的商店状态，以及各页面上的标价。"
+      },
+      {
+        "field": "fr.title",
+        "old": "EcoFlow vs. Anker vs. Zendure : comparatif de l\\'écosystème solaire de balcon",
+        "new": "EcoFlow vs. Anker vs. Zendure : comparatif de l\\'écosystème solaire de balcon"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "EcoFlow vs. Anker vs. Zendure solaire de balcon (2026)",
+        "new": "EcoFlow vs. Anker vs. Zendure : solaire de balcon (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure pour le solaire de balcon : comparatif d\\'écosystème, surveillance cloud vs. locale par marque, et disponibilité aux États-Unis.",
+        "new": "EcoFlow vs. Anker vs. Zendure pour batteries de balcon : modèles à pilotage local documenté, état des boutiques aux États-Unis et en Europe, prix."
+      },
+      {
+        "field": "de.title",
+        "old": "EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Ökosystem im Vergleich",
+        "new": "EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Speicher im Vergleich"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "EcoFlow vs. Anker vs. Zendure Balkonkraftwerk Vergleich (2026)",
+        "new": "EcoFlow vs. Anker vs. Zendure: Balkonspeicher (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure für Balkonkraftwerke: Ökosystem-Vergleich, Cloud- vs. Lokalsteuerung je Marke und US-Verfügbarkeit.",
+        "new": "EcoFlow, Anker oder Zendure: Welche Balkonspeicher dokumentieren lokale Steuerung ohne Cloud? Modelle, Shop-Status in den USA und Deutschland, Preise."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "EcoFlow vs. Anker vs. Zendure 발코니 태양광 (2026년)",
+        "new": "EcoFlow·Anker·Zendure 발코니 태양광 배터리 비교"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure 발코니 태양광 비교: 생태계 비교, 브랜드별 클라우드 vs. 로컬 모니터링, 미국 내 구매 가능 여부.",
+        "new": "EcoFlow, Anker, Zendure 발코니 태양광 배터리 비교: 로컬 제어를 공개한 모델, 미국과 유럽의 판매 상태, 게재된 가격을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: per-model local-control matrix, vendor-sourced prices and stock read 23 Dec 2026, corrected Anker US and Zendure zenSDK claims, new leads and FAQs, 9 new heroes",
+    "queries": [
+      "anker vs zendure",
+      "ecoflow vs zendure",
+      "zendure solarflow vs anker solix",
+      "anker solix vs ecoflow stream 5000",
+      "ecoflow oder zendure",
+      "ecoflow oder anker",
+      "zendure oder anker"
+    ],
+    "baseline": {
+      "position": 6.53,
+      "impressions": 851,
+      "clicks": 6,
+      "ctr": 0.007050528789659225,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   }
