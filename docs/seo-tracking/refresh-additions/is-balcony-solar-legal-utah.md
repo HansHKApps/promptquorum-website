@@ -1,0 +1,1176 @@
+
+## 2026-12-23 (vs origin/main)
+- Per its text, Utah HB 340 has applied since May 7, 2025: plug-in solar to 1,200 W, no utility approval, UL or equal certification. H.B. 29 may change it.
+- <strong>Utah’s HB 340 has applied since May 7, 2025: per the enrolled text, qualifying plug-in devices up to 1,200 W are exempt from utility interconnection agreements if certified by UL or an equivalent laboratory; a 2027 bill, H.B. 29, proposes changes.</strong>
+- HB 340 Sets a 1,200 W Cap and a Certification Test
+- Sources Disagree on Whether a Compliant Kit Exists
+- H.B. 29 Proposes Inspection and UL 3700 Conditions for 2027
+- Utah’s Residential Rate Is 12.78 Cents per kWh
+- In effect, with a change proposed for 2027. According to the enrolled text of Utah HB 340 (Solar Power Amendments) and the Utah Code page for section 54-15-601, the law has applied since May 7, 2025: a portable solar generation device of up to 1,200 W that plugs into a standard 120 V outlet and is c
+- Status: applies since May 7, 2025 (enrolled bill; Utah Code page “Effective 5/7/2025”); H.B. 29 is a proposal, and PromptQuorum found no record of passage on 23 December 2026
+- Device: up to 1,200 W on a standard 120 V outlet, meeting the National Electrical Code, certified by UL or an equivalent laboratory; the utility may not require approval, a fee or extra equipment
+- Certification: Rocky Mountain Power’s page says no manufacturer appears to fully meet the requirements; Hoymiles says (pv magazine USA, December 17, 2026) it holds a CSA Group system-level UL 3700 certificate that PromptQuorum has not seen
+- Utah HB 340 has applied since May 7, 2025 according to the enrolled bill and the Utah Code page (Chapter 250, Laws of Utah 2025); Grist describes Utah as the first state to let residents plug solar systems directly into outlets.
+- Per the enrolled text, a qualifying device is a movable photovoltaic device of up to 1,200 W that connects through a standard 120 V outlet, meets the most recent National Electrical Code, is certified by UL or an equivalent nationally recognized laboratory and includes a feature that stops it energi
+- The text says the utility may not require approval, a fee or extra equipment, and that qualifying devices are not subject to net metering; Rocky Mountain Power’s page says customers receive no compensation for power sent to it. The text sets no notification requirement and no HOA or landlord rule.
+- Sources disagree on whether a compliant kit exists: Rocky Mountain Power’s page says no manufacturer appears to fully meet the requirements, while Hoymiles says (pv magazine USA, December 17, 2026) that CSA Group gave it a system-level UL 3700 certificate that PromptQuorum has not seen.
+- H.B. 29, introduced for the 2027 session, would require UL 3700 and UL 1741 certification (or equivalent), a dedicated circuit and local building-official approval from May 5, 2027 if passed; it is not law. This page is not legal or electrical advice.
+- Utah HB 340 has applied since May 7, 2025 and, according to the enrolled bill, exempts qualifying plug-in solar devices of up to 1,200 W from utility interconnection agreements and net metering rules if they are certified by UL or an equivalent laboratory.
+- In plain terms: the 2025 law is in force; a utility may not demand approval or fees, the certification test is the open question, and H.B. 29 would add stricter rules from May 5, 2027 if it passes; your lease or HOA documents are a separate question.
+- HB 340 Sets a 1,200 W Cap and a Certification Test
+- <strong>Utah’s HB 340 defines a “portable solar generation device” as a moveable photovoltaic generation device with a maximum power output of not more than 1,200 watts, designed to connect to a building’s electrical system through a standard 120-volt AC outlet, intended primarily to offset part of 
+- According to the text, a device that meets these requirements is exempt from the interconnection requirements of section 54-15-106 and from the duty to enter an interconnection agreement under section 54-15-103, and is not subject to the net metering program requirements. The device must include a d
+- The bill text contains no HOA or landlord provisions, so a lease or HOA agreement may still restrict where you mount a panel. Its utility provisions are written for an “electrical corporation”; PromptQuorum found no statement on how they apply to a municipal utility or a cooperative, so ask your uti
+- Applies per enrolled bill and Utah Code page
+- UL or equivalent nationally recognized lab
+- Must not energize the building in an outage
+- No approval, fee or extra equipment
+- Exempt from agreement requirement
+- Not addressed in the text
+- <strong>Not legal or electrical advice.</strong> This page summarizes public documents read on 23 December 2026. Read the current statute text, and ask your utility, a licensed electrician or an attorney before relying on it.
+- Sources Disagree on Whether a Compliant Kit Exists
+- <strong>HB 340 requires certification by UL or an equivalent nationally recognized testing laboratory; it does not name UL 3700.</strong> UL Solutions announced a plug-in solar testing and certification program based on UL 3700 on January 8, 2026, according to its press release, read on 23 December 
+- Rocky Mountain Power’s portable solar page (undated, read on 23 December 2026) says that, based on its current interpretation of H.B. 340, “there does not appear to be any manufacturer whose PIPV product fully meets both applicable NEC compliance and the required UL certifications”, and tells custom
+- Utah Clean Energy’s plug-in solar page (undated; it mentions August 2026) says systems sold in Utah include individually UL-certified components, that UL 3700 certification of whole systems had not yet gone through the technical process, and that one plug-in inverter, the Hoymiles HiFlow Pro LV 120V
+- EcoFlow’s Utah blog (a vendor page, read on 23 December 2026) describes its STREAM Microinverter as “UL 1741 compliant and currently permitted for use in both Utah and Maryland”. HB 340 asks for certification of the portable solar generation device; whether a component-level UL 1741 listing meets th
+- H.B. 29 Proposes Inspection and UL 3700 Conditions for 2027
+- <strong>H.B. 29 (Portable Solar Device Amendments, 2027 General Session, chief sponsor Colin W. Jack) would, if passed, allow a portable solar generation device to be installed and used in Utah only if it meets the National Electrical Code and IEEE 1547, is certified by a nationally recognized testi
+- The introduced text would also require inspection and approval of the installation by the local building official, keep the bar on utility approval, fees and extra equipment, preserve a utility’s authority to terminate service for an unsafe condition, treat a false claim of compliance as a deceptive
+- Utah’s Residential Rate Is 12.78 Cents per kWh
+- <strong>The U.S. Energy Information Administration lists Utah’s average residential electricity price at 12.78 cents per kWh for October 2026 (preliminary data, Electric Power Monthly Table 5.6.A, released December 22, 2026), against 13.61 for October 2025 (final), 18.64 for the U.S. total and 32.78
+- PromptQuorum’s arithmetic from those figures: 12.78 / 18.64 = 0.69, so Utah’s rate is about 31% below the U.S. figure; 12.78 / 32.78 = 0.39, about two fifths of California’s; and 13.61 - 12.78 = 0.83 cents, a fall of about 6% on a year earlier. Each kWh of a device’s output used in the home instead 
+- Other figures are not PromptQuorum measurements. KUTV (June 29, 2026) reported that one Utah resident’s self-assembled system cost just under $800 and that he put its savings at about a dollar a day; KUER (March 25, 2026) quoted Utah Clean Energy’s Jennifer Eden saying the payoff period is still lon
+- Is plug-in solar legal in Utah right now?
+- According to the enrolled bill and the Utah Code page, HB 340 has applied since May 7, 2025: qualifying devices of up to 1,200 W that are certified by UL or an equivalent laboratory are exempt from interconnection agreements. Whether a given product meets the certification test is a separate questio
+- The enrolled bill says qualifying devices are exempt from interconnection agreements and that the utility may not require approval, fees or extra equipment; it sets no notification requirement. If in doubt, ask your utility; H.B. 29 as introduced would add local building-official approval.
+- Do not count on it. HB 340 states that qualifying devices are not subject to the net metering program requirements, Rocky Mountain Power’s page says customers receive no compensation for power sent to it, and Grist reports that the law bars owners from seeking payment for power sent back to the grid
+- The law requires certification by UL or an equivalent nationally recognized testing laboratory and does not name a specific standard. UL 3700 is the standard behind the plug-in solar program UL Solutions announced on January 8, 2026; H.B. 29 as introduced would name UL 3700 and UL 1741, or equivalen
+- Can I buy a plug-in solar kit that meets Utah’s certification test today?
+- Sources disagree. Rocky Mountain Power’s page says no manufacturer appears to fully meet the requirements, and Hoymiles says (pv magazine USA, December 17, 2026) that CSA Group issued it a system-level UL 3700 certificate. PromptQuorum has not seen the certificate and has not assessed any product.
+- Is Utah changing its plug-in solar law in 2027?
+- A bill, H.B. 29 (Portable Solar Device Amendments), was introduced for the 2027 General Session. Its introduced text would add UL 3700 and UL 1741 certification, a dedicated circuit and local building-official approval from May 5, 2027 if passed; PromptQuorum found no record of passage on 23 Decembe
+- Do I need an electrician or a dedicated circuit in Utah?
+- The enrolled HB 340 text contains no electrician, permit or dedicated-circuit requirement, and Rep. Ray Ward told KUTV he intended that people could plug in a panel without an electrician, city council or permission. KUER reported on March 25, 2026 that best practice is a dedicated circuit, and H.B.
+- [Utah Legislature: H.B. 340 Solar Power Amendments, enrolled copy](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — definition, exemptions, requirements, effective date, read 23 December 2026
+- [Utah Code 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — section text, “Effective 5/7/2025”, chapter note, read 23 December 2026
+- [Utah Legislature: H.B. 29 Portable Solar Device Amendments, introduced copy](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — proposed 2027 changes, read 23 December 2026
+- [Utah Governor: bills](https://governor.utah.gov/bills/) — lists H.B. 340 under March 25, 2025, read 23 December 2026
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — utility page, undated, read 23 December 2026
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — April 21, 2026 reporting on the law, utility position and certification status
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — June 29, 2026, updated July 4
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — March 25, 2026
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — July 20, 2026, updated July 21 and 24
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — correction note on UL certification
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — December 17, 2026
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — undated page, read 23 December 2026
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — vendor page, read 23 December 2026
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — October 2026 residential price, released December 22, 2026
+- Laut Text gilt Utahs HB 340 seit 7. Mai 2025: Steckersolar bis 1.200 W ohne Zustimmung des Versorgers, UL-Zertifizierung nötig. H.B. 29 kann das ändern.
+- <strong>Utahs HB 340 gilt seit dem 7. Mai 2025: Laut dem verabschiedeten Text sind qualifizierte Plug-in-Geräte bis 1.200 W von Netzanschlussvereinbarungen ausgenommen, wenn sie von UL oder einem gleichwertigen Labor zertifiziert sind; ein Gesetzentwurf für 2027, H.B. 29, schlägt Änderungen vor.</st
+- HB 340 setzt 1.200 W als Obergrenze und eine Zertifizierungspflicht
+- Quellen widersprechen sich, ob es ein konformes Set gibt
+- H.B. 29 schlägt für 2027 Abnahme und UL-3700-Bedingungen vor
+- Utahs Haushaltsstrompreis liegt bei 12,78 Cent je kWh
+- In Kraft, mit einer für 2027 vorgeschlagenen Änderung. Laut verabschiedetem Text von Utahs HB 340 (Solar Power Amendments) und der Utah-Code-Seite zu Abschnitt 54-15-601 gilt das Gesetz seit dem 7. Mai 2025: Ein „portable solar generation device“ bis 1.200 W, das an eine Standard-120-V-Steckdose ang
+- Status: gilt seit 7. Mai 2025 (verabschiedeter Text; Utah-Code-Seite „Effective 5/7/2025“); H.B. 29 ist ein Vorschlag, und PromptQuorum fand am 23. Dezember 2026 keinen Hinweis auf eine Verabschiedung
+- Gerät: bis 1.200 W an einer Standard-120-V-Steckdose, nach National Electrical Code, von UL oder einem gleichwertigen Labor zertifiziert; der Versorger darf keine Genehmigung, Gebühr oder Zusatzgeräte verlangen
+- Zertifizierung: Laut Seite von Rocky Mountain Power erfüllt dem Anschein nach kein Hersteller alle Anforderungen; Hoymiles gibt an (pv magazine USA, 17. Dezember 2026), ein Systemzertifikat der CSA Group nach UL 3700 zu besitzen, das PromptQuorum nicht gesehen hat
+- Utahs HB 340 gilt laut verabschiedetem Text und Utah-Code-Seite seit dem 7. Mai 2025 (Chapter 250, Laws of Utah 2025); Grist beschreibt Utah als den ersten Bundesstaat, der Steckersolar direkt an Steckdosen erlaubt.
+- Laut verabschiedetem Text ist ein qualifiziertes Gerät ein bewegliches Photovoltaikgerät bis 1.200 W, das über eine Standard-120-V-Steckdose angeschlossen wird, den aktuellsten National Electrical Code erfüllt, von UL oder einem gleichwertigen national anerkannten Labor zertifiziert ist und eine Fun
+- Der Text sagt, der Versorger dürfe keine Genehmigung, Gebühr oder Zusatzgeräte verlangen, und qualifizierte Geräte unterlägen nicht dem Net Metering; laut Seite von Rocky Mountain Power erhalten Kunden keine Vergütung für Strom, den sie dem Versorger liefern. Der Text sieht weder eine Meldepflicht n
+- Quellen widersprechen sich, ob ein konformes Set existiert: Laut Seite von Rocky Mountain Power erfüllt dem Anschein nach kein Hersteller alle Anforderungen, während Hoymiles angibt (pv magazine USA, 17. Dezember 2026), die CSA Group habe ihm ein Systemzertifikat nach UL 3700 ausgestellt, das Prompt
+- H.B. 29, für die Sitzung 2027 eingebracht, würde ab dem 5. Mai 2027 eine Zertifizierung nach UL 3700 und UL 1741 (oder gleichwertig), einen eigenen Stromkreis und die Abnahme durch die örtliche Bauaufsicht verlangen, falls er verabschiedet wird; er ist kein geltendes Recht. Diese Seite ist keine Rec
+- Utahs HB 340 gilt seit dem 7. Mai 2025 und nimmt laut verabschiedetem Text qualifizierte Plug-in-Solargeräte bis 1.200 W von Netzanschlussvereinbarungen und Net-Metering-Regeln aus, wenn sie von UL oder einem gleichwertigen Labor zertifiziert sind.
+- Kurz gesagt: Das Gesetz von 2025 gilt; ein Versorger darf keine Genehmigung oder Gebühren verlangen, offen ist die Zertifizierungsfrage, und H.B. 29 würde ab dem 5. Mai 2027 strengere Regeln ergänzen, falls er verabschiedet wird; Ihr Mietvertrag oder Ihre HOA-Unterlagen sind eine eigene Frage.
+- HB 340 setzt 1.200 W als Obergrenze und eine Zertifizierungspflicht
+- <strong>Utahs HB 340 definiert ein „portable solar generation device“ als bewegliches Photovoltaikgerät mit einer maximalen Leistung von höchstens 1.200 Watt, das so ausgelegt ist, dass es über eine Standard-120-Volt-Wechselstromsteckdose an das Stromnetz eines Gebäudes angeschlossen wird, hauptsäch
+- Laut Text ist ein Gerät, das diese Anforderungen erfüllt, von den Netzanschlussanforderungen nach Abschnitt 54-15-106 und von der Pflicht zum Abschluss einer Netzanschlussvereinbarung nach Abschnitt 54-15-103 ausgenommen und unterliegt nicht den Anforderungen des Net-Metering-Programms. Das Gerät mu
+- Der Gesetzestext enthält keine Regelungen zu HOA oder Vermietern, sodass ein Mietvertrag oder eine HOA-Vereinbarung weiterhin einschränken kann, wo Sie ein Panel montieren. Seine Vorgaben für Versorger sind für eine „electrical corporation“ formuliert; PromptQuorum fand keine Aussage dazu, wie sie f
+- Gilt laut Gesetzestext und Utah-Code-Seite
+- Höchstens 1.200 W Ausgangsleistung
+- Standard-120-V-Wechselstromsteckdose
+- UL oder gleichwertiges anerkanntes Labor
+- Darf bei Stromausfall nicht einspeisen
+- Keine Genehmigung, Gebühr oder Zusatzgeräte
+- Von der Vereinbarungspflicht befreit
+- <strong>Keine Rechts- oder Elektroberatung.</strong> Diese Seite fasst öffentliche Dokumente zusammen, die am 23. Dezember 2026 gelesen wurden. Lesen Sie den aktuellen Gesetzestext und fragen Sie Ihren Versorger, eine Elektrofachkraft oder einen Anwalt, bevor Sie sich darauf verlassen.
+- Quellen widersprechen sich, ob es ein konformes Set gibt
+- <strong>HB 340 verlangt eine Zertifizierung durch UL oder ein gleichwertiges national anerkanntes Prüflabor; UL 3700 wird nicht namentlich genannt.</strong> UL Solutions kündigte laut seiner Pressemitteilung (gelesen am 23. Dezember 2026) am 8. Januar 2026 ein Prüf- und Zertifizierungsprogramm für S
+- Die Seite von Rocky Mountain Power zu tragbarer Solarerzeugung (undatiert, gelesen am 23. Dezember 2026) sagt, nach ihrer aktuellen Auslegung von H.B. 340 gebe es dem Anschein nach keinen Hersteller, dessen PIPV-Produkt sowohl die NEC-Konformität als auch die geforderten UL-Zertifizierungen vollstän
+- Die Seite von Utah Clean Energy zu Steckersolar (undatiert, erwähnt August 2026) sagt, in Utah verkaufte Systeme enthielten einzeln UL-zertifizierte Komponenten, die UL-3700-Zertifizierung ganzer Systeme habe das technische Verfahren noch nicht durchlaufen, und ein Plug-in-Wechselrichter, der Hoymil
+- Der Utah-Blog von EcoFlow (eine Herstellerseite, gelesen am 23. Dezember 2026) beschreibt den STREAM Microinverter als „UL 1741 compliant and currently permitted for use in both Utah and Maryland“. HB 340 verlangt die Zertifizierung des „portable solar generation device“; ob eine UL-1741-Listung ein
+- H.B. 29 schlägt für 2027 Abnahme und UL-3700-Bedingungen vor
+- <strong>H.B. 29 (Portable Solar Device Amendments, Sitzung 2027, Hauptsponsor Colin W. Jack) würde, falls verabschiedet, erlauben, ein „portable solar generation device“ in Utah nur dann zu installieren und zu nutzen, wenn es den National Electrical Code und IEEE 1547 erfüllt, von einem national ane
+- Der eingebrachte Text würde außerdem die Prüfung und Abnahme der Installation durch die örtliche Bauaufsicht verlangen, das Verbot von Genehmigung, Gebühren und Zusatzgeräten durch den Versorger beibehalten, das Recht des Versorgers erhalten, die Versorgung bei einem unsicheren Zustand zu beenden, e
+- Utahs Haushaltsstrompreis liegt bei 12,78 Cent je kWh
+- <strong>Die U.S. Energy Information Administration nennt für Utah einen durchschnittlichen Haushaltsstrompreis von 12,78 Cent je kWh für Oktober 2026 (vorläufige Daten, Electric Power Monthly Table 5.6.A, veröffentlicht am 22. Dezember 2026), gegenüber 13,61 im Oktober 2025 (endgültig), 18,64 für di
+- PromptQuorums Rechnung aus diesen Zahlen: 12,78 / 18,64 = 0,69, Utahs Preis liegt also etwa 31 % unter dem US-Wert; 12,78 / 32,78 = 0,39, etwa zwei Fünftel von Kalifornien; und 13,61 - 12,78 = 0,83 Cent, ein Rückgang um etwa 6 % gegenüber dem Vorjahr. Jede kWh der Geräteleistung, die im Haushalt ver
+- Weitere Zahlen sind keine Messungen von PromptQuorum. KUTV (29. Juni 2026) berichtete, das selbst zusammengestellte System eines Einwohners von Utah habe knapp 800 US-Dollar gekostet, und er beziffere die Ersparnis auf etwa einen Dollar pro Tag; KUER (25. März 2026) zitierte Jennifer Eden von Utah C
+- Ist Steckersolar in Utah derzeit legal?
+- Laut verabschiedetem Text und Utah-Code-Seite gilt HB 340 seit dem 7. Mai 2025: Qualifizierte Geräte bis 1.200 W, die von UL oder einem gleichwertigen Labor zertifiziert sind, sind von Netzanschlussvereinbarungen ausgenommen. Ob ein bestimmtes Produkt die Zertifizierungsanforderung erfüllt, ist eine
+- Möglicherweise. Der verabschiedete Text von HB 340 enthält keine Regelungen zu HOA oder Vermietern, prüfen Sie daher vor der Installation Ihren Mietvertrag oder Ihre HOA-Satzung. Wie ein anderer Bundesstaat das handhabt, sehen Sie im <a href="/de/prompt-bites/is-balcony-solar-legal-colorado" class="
+- Laut verabschiedetem Text sind qualifizierte Geräte von Netzanschlussvereinbarungen ausgenommen, und der Versorger darf keine Genehmigung, Gebühren oder Zusatzgeräte verlangen; eine Meldepflicht sieht der Text nicht vor. Fragen Sie im Zweifel Ihren Versorger; H.B. 29 würde in der eingebrachten Fassu
+- Rechnen Sie nicht damit. HB 340 bestimmt, dass qualifizierte Geräte nicht den Anforderungen des Net-Metering-Programms unterliegen, laut Seite von Rocky Mountain Power erhalten Kunden keine Vergütung für Strom, den sie dem Versorger liefern, und Grist berichtet, das Gesetz untersage Eigentümern, ein
+- Das Gesetz verlangt eine Zertifizierung durch UL oder ein gleichwertiges national anerkanntes Prüflabor und nennt keinen bestimmten Standard. UL 3700 ist der Standard hinter dem Steckersolar-Programm, das UL Solutions am 8. Januar 2026 angekündigt hat; H.B. 29 würde in der eingebrachten Fassung ab d
+- Kann ich heute ein Steckersolar-Set kaufen, das die Zertifizierungsanforderung Utahs erfüllt?
+- Die Quellen widersprechen sich. Laut Seite von Rocky Mountain Power erfüllt dem Anschein nach kein Hersteller alle Anforderungen, und Hoymiles gibt an (pv magazine USA, 17. Dezember 2026), die CSA Group habe ihm ein Systemzertifikat nach UL 3700 ausgestellt. PromptQuorum hat das Zertifikat nicht ges
+- Ändert Utah 2027 sein Steckersolar-Gesetz?
+- Ein Gesetzentwurf, H.B. 29 (Portable Solar Device Amendments), wurde für die Sitzung 2027 eingebracht. Sein eingebrachter Text würde ab dem 5. Mai 2027 eine Zertifizierung nach UL 3700 und UL 1741, einen eigenen Stromkreis und die Abnahme durch die örtliche Bauaufsicht ergänzen, falls er verabschied
+- Brauche ich in Utah eine Elektrofachkraft oder einen eigenen Stromkreis?
+- Der verabschiedete Text von HB 340 enthält keine Pflicht zu Elektrofachkraft, Genehmigung oder eigenem Stromkreis, und Rep. Ray Ward sagte KUTV, er habe gewollt, dass man ein Panel ohne Elektrofachkraft, Stadtrat oder Erlaubnis einstecken könne. KUER berichtete am 25. März 2026, als bewährte Praxis 
+- [Parlament von Utah: H.B. 340 Solar Power Amendments, verabschiedete Fassung](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Definition, Ausnahmen, Anforderungen, Inkrafttreten, gelesen am 23. Dezember 2026
+- [Utah Code 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — Abschnittstext, „Effective 5/7/2025“, Kapitelvermerk, gelesen am 23. Dezember 2026
+- [Parlament von Utah: H.B. 29 Portable Solar Device Amendments, eingebrachte Fassung](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — vorgeschlagene Änderungen für 2027, gelesen am 23. Dezember 2026
+- [Gouverneur von Utah: Gesetzesliste](https://governor.utah.gov/bills/) — führt H.B. 340 unter dem 25. März 2025, gelesen am 23. Dezember 2026
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — Seite des Versorgers, undatiert, gelesen am 23. Dezember 2026
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — Berichterstattung vom 21. April 2026 zu Gesetz, Position des Versorgers und Zertifizierungsstand
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 29. Juni 2026, aktualisiert am 4. Juli
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 25. März 2026
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 20. Juli 2026, aktualisiert am 21. und 24. Juli
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — Korrekturhinweis zur UL-Zertifizierung
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17. Dezember 2026
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — undatierte Seite, gelesen am 23. Dezember 2026
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — Herstellerseite, gelesen am 23. Dezember 2026
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — Haushaltspreis Oktober 2026, veröffentlicht am 22. Dezember 2026
+- La HB 340 de l’Utah s’applique depuis le 7 mai 2025 : solaire enfichable jusqu’à 1 200 W, sans accord du fournisseur, certifié UL. Le H.B. 29 peut changer.
+- <strong>La HB 340 de l’Utah s’applique depuis le 7 mai 2025 : selon le texte adopté, les appareils enfichables conformes jusqu’à 1 200 W sont exemptés de l’accord d’interconnexion s’ils sont certifiés UL ou équivalent ; le H.B. 29 de 2027 propose des changements.</strong>
+- Le HB 340 fixe un plafond de 1 200 W et un test de certification
+- Les sources divergent sur l’existence d’un kit conforme
+- Le H.B. 29 propose pour 2027 une inspection et des conditions UL 3700
+- Le tarif résidentiel de l’Utah est de 12,78 cents américains par kWh
+- En vigueur, avec une modification proposée pour 2027. Selon le texte promulgué de la loi HB 340 de l’Utah (Solar Power Amendments) et la page du Code de l’Utah pour la section 54-15-601, la loi s’applique depuis le 7 mai 2025 : un « portable solar generation device » d’au plus 1 200 W, branché sur u
+- Statut : s’applique depuis le 7 mai 2025 (texte promulgué ; page du Code de l’Utah « Effective 5/7/2025 ») ; le H.B. 29 est une proposition, et PromptQuorum n’a trouvé aucune trace d’adoption le 23 décembre 2026
+- Appareil : jusqu’à 1 200 W sur une prise standard de 120 V, conforme au National Electrical Code, certifié par UL ou un laboratoire équivalent ; le fournisseur ne peut exiger ni approbation, ni frais, ni équipement supplémentaire
+- Certification : selon la page de Rocky Mountain Power, aucun fabricant ne semble satisfaire pleinement aux exigences ; Hoymiles indique (pv magazine USA, 17 décembre 2026) détenir un certificat UL 3700 au niveau système de CSA Group, que PromptQuorum n’a pas vu
+- La loi HB 340 de l’Utah s’applique depuis le 7 mai 2025 selon le texte promulgué et la page du Code de l’Utah (Chapter 250, Laws of Utah 2025) ; Grist décrit l’Utah comme le premier État à autoriser le solaire branchable directement sur prise.
+- Selon le texte promulgué, un appareil éligible est un dispositif photovoltaïque mobile d’au plus 1 200 W, raccordé par une prise standard de 120 V, conforme à la version la plus récente du National Electrical Code, certifié par UL ou un laboratoire équivalent reconnu au niveau national, et doté d’un
+- Le texte indique que le fournisseur ne peut exiger ni approbation, ni frais, ni équipement supplémentaire, et que les appareils éligibles ne relèvent pas du net metering ; selon la page de Rocky Mountain Power, les clients ne reçoivent aucune rémunération pour l’électricité qu’ils lui fournissent. L
+- Les sources divergent sur l’existence d’un kit conforme : selon la page de Rocky Mountain Power, aucun fabricant ne semble satisfaire pleinement aux exigences, alors que Hoymiles indique (pv magazine USA, 17 décembre 2026) que CSA Group lui a délivré un certificat UL 3700 au niveau système que Promp
+- Le H.B. 29, déposé pour la session 2027, exigerait à partir du 5 mai 2027 une certification UL 3700 et UL 1741 (ou équivalente), un circuit dédié et l’approbation de l’inspecteur du bâtiment local s’il est adopté ; ce n’est pas du droit en vigueur. Cette page ne constitue pas un conseil juridique ou
+- La loi HB 340 de l’Utah s’applique depuis le 7 mai 2025 et, selon le texte promulgué, exempte les appareils solaires branchables éligibles jusqu’à 1 200 W des conventions de raccordement et des règles de net metering s’ils sont certifiés par UL ou un laboratoire équivalent.
+- En clair : la loi de 2025 est en vigueur ; un fournisseur ne peut exiger ni approbation ni frais, la question ouverte est la certification, et le H.B. 29 ajouterait des règles plus strictes à partir du 5 mai 2027 s’il est adopté ; votre bail ou les documents de votre HOA sont une question distincte.
+- Le HB 340 fixe un plafond de 1 200 W et un test de certification
+- <strong>La loi HB 340 de l’Utah définit un « portable solar generation device » comme un dispositif photovoltaïque mobile d’une puissance maximale d’au plus 1 200 watts, conçu pour être raccordé au réseau électrique d’un bâtiment par une prise de courant alternatif standard de 120 volts, destiné pri
+- Selon le texte, un appareil qui satisfait à ces exigences est exempté des exigences de raccordement de la section 54-15-106 et de l’obligation de conclure une convention de raccordement au titre de la section 54-15-103, et n’est pas soumis aux exigences du programme de net metering. L’appareil doit 
+- Le texte ne contient aucune disposition sur les copropriétés (HOA) ni sur les bailleurs : un bail ou un règlement de copropriété peut donc encore limiter l’emplacement d’un panneau. Ses dispositions sur les fournisseurs visent une « electrical corporation » ; PromptQuorum n’a trouvé aucune précision
+- S’applique selon le texte et la page du Code
+- 1 200 W de puissance maximale
+- Prise standard de 120 V en courant alternatif
+- UL ou laboratoire équivalent reconnu
+- Ne doit pas alimenter le bâtiment en coupure
+- Règles pour le fournisseur
+- Ni approbation, ni frais, ni équipement
+- Exempté de la convention de raccordement
+- <strong>Ceci n’est pas un conseil juridique ou électrique.</strong> Cette page résume des documents publics lus le 23 décembre 2026. Lisez le texte actuel de la loi, et interrogez votre fournisseur, un électricien agréé ou un avocat avant de vous y fier.
+- Les sources divergent sur l’existence d’un kit conforme
+- <strong>La loi HB 340 exige une certification par UL ou par un laboratoire d’essai équivalent reconnu au niveau national ; elle ne cite pas UL 3700.</strong> Selon son communiqué (lu le 23 décembre 2026), UL Solutions a annoncé le 8 janvier 2026 un programme d’essais et de certification du solaire b
+- La page de Rocky Mountain Power sur la production solaire portable (sans date, lue le 23 décembre 2026) indique que, selon son interprétation actuelle du H.B. 340, aucun fabricant ne semble proposer un produit PIPV qui satisfasse pleinement à la fois à la conformité NEC et aux certifications UL exig
+- La page de Utah Clean Energy sur le solaire branchable (sans date, mentionne août 2026) indique que les systèmes vendus dans l’Utah comprennent des composants certifiés UL individuellement, que la certification UL 3700 de systèmes complets n’avait pas encore suivi le processus technique, et qu’un on
+- Le blog d’EcoFlow sur l’Utah (une page de fabricant, lue le 23 décembre 2026) décrit son STREAM Microinverter comme « UL 1741 compliant and currently permitted for use in both Utah and Maryland ». Le HB 340 demande la certification du « portable solar generation device » ; savoir si une certificatio
+- Le H.B. 29 propose pour 2027 une inspection et des conditions UL 3700
+- <strong>Le H.B. 29 (Portable Solar Device Amendments, session 2027, parrain principal Colin W. Jack) permettrait, s’il est adopté, d’installer et d’utiliser un « portable solar generation device » dans l’Utah uniquement s’il satisfait au National Electrical Code et à IEEE 1547, s’il est certifié par
+- Le texte déposé exigerait aussi l’inspection et l’approbation de l’installation par l’inspecteur du bâtiment local, maintiendrait l’interdiction pour le fournisseur d’exiger approbation, frais et équipement supplémentaire, préserverait le pouvoir du fournisseur de couper le service en cas de situati
+- Le tarif résidentiel de l’Utah est de 12,78 cents américains par kWh
+- <strong>L’U.S. Energy Information Administration indique pour l’Utah un prix résidentiel moyen de l’électricité de 12,78 cents américains par kWh en octobre 2026 (données préliminaires, Electric Power Monthly Table 5.6.A, publiée le 22 décembre 2026), contre 13,61 en octobre 2025 (définitif), 18,64 
+- Calcul de PromptQuorum à partir de ces chiffres : 12,78 / 18,64 = 0,69, le tarif de l’Utah est donc inférieur d’environ 31 % à celui des États-Unis ; 12,78 / 32,78 = 0,39, soit environ deux cinquièmes de celui de la Californie ; et 13,61 - 12,78 = 0,83 cent, une baisse d’environ 6 % sur un an. Chaqu
+- Les autres chiffres ne sont pas des mesures de PromptQuorum. KUTV (29 juin 2026) rapportait que le système assemblé par un habitant de l’Utah avait coûté un peu moins de 800 dollars et qu’il estimait son économie à environ un dollar par jour ; KUER (25 mars 2026) citait Jennifer Eden, de Utah Clean 
+- Le solaire branchable est-il légal dans l’Utah en ce moment ?
+- Selon le texte promulgué et la page du Code de l’Utah, le HB 340 s’applique depuis le 7 mai 2025 : les appareils éligibles jusqu’à 1 200 W, certifiés par UL ou un laboratoire équivalent, sont exemptés des conventions de raccordement. Savoir si un produit donné satisfait à l’exigence de certification
+- Peut-être. Le texte promulgué du HB 340 ne contient aucune disposition sur les HOA ni sur les bailleurs ; vérifiez donc votre bail ou le règlement de copropriété avant l’installation. Pour voir comment un autre État traite la question, consultez la page <a href="/fr/prompt-bites/is-balcony-solar-leg
+- Selon le texte promulgué, les appareils éligibles sont exemptés des conventions de raccordement, et le fournisseur ne peut exiger ni approbation, ni frais, ni équipement supplémentaire ; il ne prévoit pas d’obligation de notification. En cas de doute, interrogez votre fournisseur ; le H.B. 29, dans 
+- Ne comptez pas dessus. Le HB 340 prévoit que les appareils éligibles ne sont pas soumis aux exigences du programme de net metering, la page de Rocky Mountain Power indique que les clients ne reçoivent aucune rémunération pour l’électricité qu’ils lui fournissent, et Grist rapporte que la loi interdi
+- La loi exige une certification par UL ou par un laboratoire d’essai équivalent reconnu au niveau national et ne cite pas de norme précise. UL 3700 est la norme sur laquelle repose le programme annoncé par UL Solutions le 8 janvier 2026 ; le H.B. 29, dans sa version déposée, citerait UL 3700 et UL 17
+- Puis-je acheter aujourd’hui un kit solaire branchable qui satisfait au test de certification de l’Utah ?
+- Les sources divergent. Selon la page de Rocky Mountain Power, aucun fabricant ne semble satisfaire pleinement aux exigences, et Hoymiles indique (pv magazine USA, 17 décembre 2026) que CSA Group lui a délivré un certificat UL 3700 au niveau système. PromptQuorum n’a pas vu le certificat et n’a évalu
+- L’Utah modifie-t-il sa loi sur le solaire branchable en 2027 ?
+- Un projet de loi, le H.B. 29 (Portable Solar Device Amendments), a été déposé pour la session générale 2027. Son texte déposé ajouterait à partir du 5 mai 2027 une certification UL 3700 et UL 1741, un circuit dédié et l’approbation de l’inspecteur du bâtiment local s’il est adopté ; PromptQuorum n’a
+- Ai-je besoin d’un électricien ou d’un circuit dédié en Utah ?
+- Le texte promulgué du HB 340 ne contient aucune exigence d’électricien, de permis ou de circuit dédié, et Rep. Ray Ward a dit à KUTV qu’il voulait que l’on puisse brancher un panneau sans électricien, sans conseil municipal et sans autorisation. KUER rapportait le 25 mars 2026 que la bonne pratique 
+- [Législature de l’Utah : H.B. 340 Solar Power Amendments, texte promulgué](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — définition, exemptions, exigences, entrée en vigueur, lu le 23 décembre 2026
+- [Code de l’Utah 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — texte de la section, « Effective 5/7/2025 », note du chapitre, lu le 23 décembre 2026
+- [Législature de l’Utah : H.B. 29 Portable Solar Device Amendments, version déposée](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — modifications proposées pour 2027, lu le 23 décembre 2026
+- [Gouverneur de l’Utah : liste des projets de loi](https://governor.utah.gov/bills/) — place le H.B. 340 au 25 mars 2025, lu le 23 décembre 2026
+- [Rocky Mountain Power : portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — page du fournisseur, sans date, lue le 23 décembre 2026
+- [Grist : How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — reportage du 21 avril 2026 sur la loi, la position du fournisseur et l’état des certifications
+- [KUTV : Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 29 juin 2026, mis à jour le 4 juillet
+- [KUER : DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 25 mars 2026
+- [IEEE Spectrum : Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 20 juillet 2026, mis à jour les 21 et 24 juillet
+- [InsideEVs : plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — note de correction sur la certification UL
+- [pv magazine USA : Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 décembre 2026
+- [Utah Clean Energy : What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — page sans date, lue le 23 décembre 2026
+- [EcoFlow : Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — page de fabricant, lue le 23 décembre 2026
+- [U.S. Energy Information Administration : Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — prix résidentiel d’octobre 2026, publié le 22 décembre 2026
+- 条文によると、ユタ州HB 340は2025年5月7日から適用。1,200Wまでのプラグイン式ソーラーは電力会社の承認が不要で、UL等の認証が必要。H.B. 29で変わる可能性があります。
+- <strong>ユタ州のHB 340は2025年5月7日から適用されています。成立版の条文によると、要件を満たす1,200Wまでのプラグイン式機器は、ULまたは同等の試験機関の認証があれば系統連系契約が免除されます。2027年の法案H.B. 29は変更を提案しています。</strong>
+- HB 340は1,200Wの上限と認証要件を定めている
+- H.B. 29は2027年に検査とUL 3700の条件を提案している
+- ユタ州の家庭用電気料金は1kWhあたり12.78セント
+- 施行済みで、2027年に向けた変更案があります。ユタ州HB 340（Solar Power Amendments）の成立版の条文とユタ州法54-15-601のページによると、同法は2025年5月7日から適用されています。120Vの標準コンセントに接続する1,200W以下の「portable solar generation device」で、Underwriters Laboratoriesまたは全国的に認められた同等の試験機関の認証を受けたものは、系統連系契約とネットメータリング制度の規則が免除されます。2027年会期に提出されたH.B. 29は、可決された場合、2027年5月5日から検査、
+- 状況：2025年5月7日から適用（成立版の条文、ユタ州法ページの「Effective 5/7/2025」）。H.B. 29は提案段階で、PromptQuorumは2026年12月23日時点で可決の記録を見つけていません
+- 機器：120Vの標準コンセントで1,200Wまで、最新のNational Electrical Codeに適合し、ULまたは同等の機関の認証を受けたもの。電力会社は承認、手数料、追加機器を求められません
+- 認証：Rocky Mountain Powerのページによると、要件を完全に満たす製造元は見当たらないとのこと。HoymilesはCSA GroupからシステムレベルのUL 3700証明書を得たと述べています（pv magazine USA、2026年12月17日）が、PromptQuorumは証明書を見ていません
+- ユタ州のHB 340は、成立版の条文とユタ州法のページ（Chapter 250, Laws of Utah 2025）によると2025年5月7日から適用されています。Gristはユタ州を、ソーラーシステムを壁のコンセントに直接つなぐことを認めた最初の州と説明しています。
+- 成立版の条文によると、要件を満たす機器とは、120Vの標準コンセントで接続する1,200W以下の可搬式太陽光発電機器で、最新のNational Electrical Codeに適合し、ULまたは全国的に認められた同等の試験機関の認証を受け、停電時に建物へ送電しない機能を備えたものです。
+- 条文は、電力会社が承認、手数料、追加機器を求めることはできず、要件を満たす機器はネットメータリングの対象外だとしています。Rocky Mountain Powerのページは、同社に送った電力に対して顧客への補償はないと述べています。条文に通知義務や、HOA・賃貸人に関する規定はありません。
+- 適合キットが存在するかは情報源で見解が分かれます。Rocky Mountain Powerのページは、要件を完全に満たす製造元は見当たらないとしている一方、HoymilesはCSA GroupからシステムレベルのUL 3700証明書を得たと述べています（pv magazine USA、2026年12月17日）。PromptQuorumはその証明書を見ていません。
+- 2027年会期に提出されたH.B. 29は、可決された場合、2027年5月5日からUL 3700とUL 1741（または同等）の認証、専用回路、地元の建築検査官の承認を求める内容で、現行法ではありません。このページは法的助言でも電気工事の助言でもありません。
+- ユタ州のHB 340は2025年5月7日から適用されており、成立版の条文によると、要件を満たす1,200W以下のプラグイン式ソーラー機器は、ULまたは同等の機関の認証があれば系統連系契約とネットメータリングの規則が免除されます。
+- わかりやすく言うと、2025年の法律は施行されており、電力会社は承認も手数料も求められません。未解決なのは認証の問題で、H.B. 29が可決されれば2027年5月5日からより厳しい規則が加わります。賃貸契約やHOAの規約は別の問題です。
+- HB 340は1,200Wの上限と認証要件を定めている
+- <strong>ユタ州のHB 340は「portable solar generation device」を、最大出力1,200ワット以下の可搬式太陽光発電機器で、120ボルトの標準交流コンセントで建物の電気系統に接続するよう設計され、主に顧客の電力使用量の一部を相殺する目的で、最新のNational Electrical Codeに適合し、Underwriters Laboratoriesまたは全国的に認められた同等の試験機関の認証を受けたものと定義しています。</strong>PromptQuorumは2026年12月23日に、成立版の条文、ユタ州法54-15-601のページ、知事の法案リ
+- 条文によると、これらの要件を満たす機器は、54-15-106条の系統連系要件と54-15-103条に基づく連系契約の締結が免除され、ネットメータリング制度の要件の対象外です。機器には、停電時にシステムが建物の電気系統へ送電することを防ぐ装置または機能が必要です。電気事業者（「electrical corporation」）は、顧客にシステムの設置・使用前の承認取得、関連する手数料や料金の支払い、システムに組み込まれたもの以外の制御装置や機器の設置を求めることができず、そのような機器による損害や傷害について責任を負いません。条文に通知義務はありません。
+- 条文にはHOAや賃貸人に関する規定がないため、賃貸契約やHOAの合意によって、パネルを設置できる場所が制限される可能性は残ります。電力会社に関する規定は「electrical corporation」向けに書かれており、市営の電力事業者や協同組合にどう適用されるかについて、PromptQuorumは記述を見つけられませんでした。電力会社に確認してください。施行日は2025年5月7日で、知事の法案リストはH.B. 340を2025年3月25日の項目に載せています。ユタ州法ページは54-15-601条について「Enacted by Chapter 250, 2025 General Session
+- <strong>これは法的助言でも電気工事の助言でもありません。</strong>このページは2026年12月23日に読み取った公開文書の要約です。頼る前に、現行の条文を読み、電力会社、有資格の電気工事士、または弁護士に相談してください。
+- <strong>HB 340はULまたは全国的に認められた同等の試験機関による認証を求めており、UL 3700という名称は挙げていません。</strong>UL Solutionsはプレスリリース（2026年12月23日に読み取り）で、2026年1月8日にUL 3700に基づくプラグイン式ソーラーの試験・認証プログラムを発表したと述べています。
+- Rocky Mountain Powerの可搬式太陽光発電のページ（日付なし、2026年12月23日に読み取り）は、H.B. 340の現在の解釈では、NECへの適合と必要なUL認証の両方を完全に満たすPIPV製品の製造元は見当たらないとし（「there does not appear to be any manufacturer whose PIPV product fully meets both applicable NEC compliance and the required UL certifications」）、顧客に製造元へ適合を確認するよう求めています。Gristは2026年4
+- Utah Clean Energyのプラグイン式ソーラーのページ（日付なし、2026年8月に言及）は、ユタ州で販売されているシステムには個別にUL認証を受けた部品が含まれること、システム全体のUL 3700認証はまだ技術的なプロセスを経ていないこと、プラグイン式マイクロインバーター1機種（Hoymiles HiFlow Pro LV 120V 360W）がUL 3700に適合していると述べています。pv magazine USAは2026年12月17日に、HoymilesがOSHA認定のNationally Recognized Testing Laboratoryと同誌が説明するCSA Gr
+- EcoFlowのユタ州に関するブログ（メーカーのページ、2026年12月23日に読み取り）は、同社のSTREAM Microinverterを「UL 1741 compliant and currently permitted for use in both Utah and Maryland」と説明しています。HB 340が求めるのは「portable solar generation device」の認証です。部品のUL 1741認証がその要件を満たすかは、製造元、試験機関、弁護士が判断すべき問題で、PromptQuorumはどの製品も評価していません。
+- <strong>実際の機器を比較しますか？</strong><a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国の家庭用蓄電池の最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシス
+- H.B. 29は2027年に検査とUL 3700の条件を提案している
+- <strong>H.B. 29（Portable Solar Device Amendments、2027年会期、主提案者Colin W. Jack）は、可決された場合、「portable solar generation device」をユタ州で設置・使用できる条件を、National Electrical CodeとIEEE 1547に適合し、全国的に認められた試験機関によるUL 3700とUL 1741または同等の規格の認証を受け、専用の分岐回路（「dedicated electrical branch circuit」）に接続されたものに限定します。</strong>PromptQuo
+- 提出版はまた、地元の建築検査官による設置の検査と承認を求め、電力会社が承認、手数料、追加機器を求めることの禁止を維持し、安全でない状態があれば電力会社がサービスを停止できる権限を残し、適合に関する虚偽の表示を不当な取引行為とし、機器が要件を満たさないと知っていた、または知る理由があった販売者に対して、負傷した人が訴訟を起こせるようにします。施行は2027年5月5日とされ、委員会注記によると、Public Utilities, Energy, and Technology Interim Committeeが賛成10、反対5、欠席3で推奨しました。PromptQuorumは法案の状況ページを読み
+- ユタ州の家庭用電気料金は1kWhあたり12.78セント
+- <strong>米国エネルギー情報局（EIA）は、ユタ州の家庭用電気料金の平均を2026年10月に1kWhあたり12.78セント（速報値、Electric Power Monthly Table 5.6.A、2026年12月22日公表）としており、2025年10月（確定値）は13.61セント、全米は18.64セント、カリフォルニア州は32.78セントです。</strong>
+- これらの数字からのPromptQuorumの計算は次のとおりです。12.78 / 18.64 = 0.69で、ユタ州の料金は全米より約31%低くなります。12.78 / 32.78 = 0.39で、カリフォルニア州の約5分の2です。13.61 - 12.78 = 0.83セントで、前年より約6%低下しています。系統から買う代わりに家庭で使う機器の1kWhは約12.78セントに相当するため、1か月に50kWh（説明のための切りのよい数字で、測定値でも予測でもありません）なら50 x 0.1278ドル = 6.39ドルに相当します。価格は米ドル表記です。日本での価格は地域や販売店によって異なります
+- それ以外の数字はPromptQuorumの測定値ではありません。KUTV（2026年6月29日）は、ユタ州の住民が組み立てたシステムの費用は800ドルをわずかに下回り、1日あたり約1ドルの節約と見込んでいると報じました。KUER（2026年3月25日）は、Utah Clean EnergyのJennifer Eden氏が、価格にばらつきがあるため回収期間は長く、最長20年になることもあると述べたと伝えました。
+- 成立版の条文とユタ州法のページによると、HB 340は2025年5月7日から適用されており、要件を満たす1,200W以下でULまたは同等の機関の認証を受けた機器は、系統連系契約が免除されます。特定の製品が認証要件を満たすかどうかは別の問題です。これは法的助言ではありません。
+- ユタ州でHOAはバルコニーソーラーを禁止できますか？
+- その可能性はあります。HB 340の成立版の条文にはHOAや賃貸人に関する規定がないため、設置前に賃貸契約やHOAの規約を確認してください。他の州の扱いは<a href="/ja/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">コロラド州のバルコニーソーラー法</a>のページで確認できます。
+- ユタ州で電力会社にシステムを登録する必要はありますか？
+- 成立版の条文によると、要件を満たす機器は連系契約が免除され、電力会社は承認、手数料、追加機器を求められません。通知義務の規定もありません。不明な点は電力会社に確認してください。H.B. 29の提出版は、地元の建築検査官の承認を加えるものです。
+- 期待しないでください。HB 340は、要件を満たす機器をネットメータリング制度の要件の対象外とし、Rocky Mountain Powerのページは同社に送った電力に対して顧客への補償はないと述べています。Gristは、この法律により所有者は系統に送った電力への支払いを求められないと報じています。
+- 法律はULまたは全国的に認められた同等の試験機関の認証を求めていますが、特定の規格名は挙げていません。UL 3700は、UL Solutionsが2026年1月8日に発表したプログラムの基になっている規格です。H.B. 29の提出版は、可決された場合、2027年5月5日からUL 3700とUL 1741または同等の規格を挙げることになります。購入する製品の証明書または認証機関のディレクトリ登録を確認してください。
+- ユタ州の認証要件を満たすプラグイン式ソーラーキットを今買えますか？
+- 情報源で見解が分かれます。Rocky Mountain Powerのページは、要件を完全に満たす製造元は見当たらないとしており、HoymilesはCSA GroupからシステムレベルのUL 3700証明書を得たと述べています（pv magazine USA、2026年12月17日）。PromptQuorumは証明書を見ておらず、どの製品も評価していません。
+- ユタ州は2027年にプラグイン式ソーラーの法律を変えますか？
+- 法案H.B. 29（Portable Solar Device Amendments）が2027年の通常会期に提出されました。提出版は、可決された場合、2027年5月5日からUL 3700とUL 1741の認証、専用回路、地元の建築検査官の承認を加えます。PromptQuorumは2026年12月23日時点で可決の記録を見つけていません。
+- HB 340の成立版の条文に、電気工事士、許可、専用回路の要件はなく、Ray Ward議員はKUTVに、電気工事士も市議会も許可も不要でパネルを差し込めることが意図だったと述べました。KUERは2026年3月25日に、専用回路がベストプラクティスだと報じ、H.B. 29の提出版はそれを求めています。有資格の電気工事士に相談してください。これは電気工事の助言ではありません。
+- [ユタ州議会：H.B. 340 Solar Power Amendments、成立版](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 定義、免除、要件、施行日、2026年12月23日に読み取り
+- [ユタ州法 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — 条文、「Effective 5/7/2025」、章の注記、2026年12月23日に読み取り
+- [ユタ州議会：H.B. 29 Portable Solar Device Amendments、提出版](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — 2027年の変更案、2026年12月23日に読み取り
+- [ユタ州知事：法案](https://governor.utah.gov/bills/) — H.B. 340を2025年3月25日の項目に掲載、2026年12月23日に読み取り
+- [Rocky Mountain Power：portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — 電力会社のページ、日付なし、2026年12月23日に読み取り
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — 法律、電力会社の立場、認証の状況に関する2026年4月21日の記事
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 2026年6月29日、7月4日更新
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 2026年3月25日
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 2026年7月20日、7月21日と24日に更新
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — UL認証に関する訂正注記
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 2026年12月17日
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — 日付なしのページ、2026年12月23日に読み取り
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — メーカーのページ、2026年12月23日に読み取り
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — 2026年10月の家庭用料金、2026年12月22日公表
+- 据条文，犹他州HB 340自2025年5月7日起适用：1,200瓦以内的插电式太阳能无需电力公司批准，需UL或等效实验室认证。H.B. 29可能带来变化。
+- <strong>犹他州HB 340自2025年5月7日起适用：据通过版条文，符合要求、功率不超过1,200瓦的插电式设备，如经UL或等效实验室认证，可免于并网协议；2027年的H.B. 29法案提议作出修改。</strong>
+- H.B. 29提议2027年增加检查和UL 3700条件
+- 已生效，2027年有修改提案。据犹他州HB 340（Solar Power Amendments）通过版条文和犹他州法典第54-15-601条页面，该法自2025年5月7日起适用：接入标准120伏插座、功率不超过1,200瓦，并经Underwriters Laboratories或全国认可的同等检测实验室认证的“portable solar generation device”，免于并网协议和净计量计划规则。为2027年会期提交的H.B. 29若获通过，将自2027年5月5日起增加检查、专用回路和UL 3700条件。这不构成法律意见。
+- 状态：自2025年5月7日起适用（通过版条文；州法典页面标注“Effective 5/7/2025”）；H.B. 29只是提案，PromptQuorum在2026年12月23日未找到其获通过的记录
+- 设备：标准120伏插座上最高1,200瓦，符合最新版National Electrical Code，经UL或等效实验室认证；电力公司不得要求批准、收费或加装设备
+- 认证：据Rocky Mountain Power页面，似乎没有制造商完全满足要求；Hoymiles称已获CSA Group出具的系统级UL 3700证书（pv magazine USA，2026年12月17日），PromptQuorum未见该证书
+- 据通过版条文和犹他州法典页面（Chapter 250, Laws of Utah 2025），犹他州HB 340自2025年5月7日起适用；Grist称犹他州是第一个允许将太阳能系统直接插入墙上插座的州。
+- 据通过版条文，符合要求的设备是接入标准120伏插座、功率不超过1,200瓦的移动式光伏设备，符合最新版National Electrical Code，经UL或全国认可的同等检测实验室认证，并具备停电时不向建筑供电的功能。
+- 条文称电力公司不得要求批准、收费或加装设备，符合要求的设备不适用净计量；Rocky Mountain Power页面称客户向其输送的电力得不到补偿。条文没有通知义务，也没有关于HOA或房东的规定。
+- 各来源对是否已有合规套件看法不一：据Rocky Mountain Power页面，似乎没有制造商完全满足要求，而Hoymiles称CSA Group已向其出具系统级UL 3700证书（pv magazine USA，2026年12月17日），PromptQuorum未见该证书。
+- 为2027年会期提交的H.B. 29若获通过，将自2027年5月5日起要求UL 3700和UL 1741（或同等）认证、专用回路及当地建筑检查员批准；它不是现行法律。本页不构成法律或电气方面的建议。
+- 犹他州HB 340自2025年5月7日起适用，据通过版条文，符合要求、功率不超过1,200瓦的插电式太阳能设备如经UL或等效实验室认证，可免于并网协议和净计量规则。
+- 简单说：2025年的法律已经生效，电力公司不得要求批准或收费；悬而未决的是认证问题，H.B. 29若获通过，将自2027年5月5日起增加更严格的规则；租赁合同或HOA文件是另一回事。
+- <strong>犹他州HB 340将“portable solar generation device”定义为最大功率不超过1,200瓦的移动式光伏设备，设计为通过标准120伏交流插座接入建筑电气系统，主要用于抵消客户的部分用电量，符合最新版National Electrical Code，并经Underwriters Laboratories或全国认可的同等检测实验室认证。</strong>PromptQuorum于2026年12月23日读取了通过版条文、犹他州法典第54-15-601条页面和州长的法案清单。
+- 据条文，符合这些要求的设备免于第54-15-106条的并网要求和第54-15-103条规定的签订并网协议的义务，也不适用净计量计划的要求。设备必须带有在停电时防止系统向建筑电气系统供电的装置或功能。电力公司（“electrical corporation”）不得要求客户在安装或使用系统前获得其批准，不得要求支付与之相关的任何费用，也不得要求加装系统内置控制装置或设备之外的任何控制或设备，并且对此类设备造成的损害或伤害不承担责任。条文没有通知义务。
+- 条文没有关于业主委员会（HOA）或房东的规定，因此租赁合同或HOA协议仍可能限制面板的安装位置。其中关于电力公司的规定针对“electrical corporation”撰写；PromptQuorum没有找到它如何适用于市营电力公司或合作社的说明，请向您的电力公司询问。该法自2025年5月7日起生效；州长的法案清单将H.B. 340列在2025年3月25日名下，犹他州法典页面对第54-15-601条标注“Enacted by Chapter 250, 2025 General Session”和“Affected by 63I-1-254 on 1/1/2036”，后一条规定PromptQuo
+- <strong>这不构成法律或电气方面的建议。</strong>本页概述的是2026年12月23日读取的公开文件。依赖前请阅读现行法律条文，并咨询您的电力公司、持证电工或律师。
+- <strong>HB 340要求经UL或全国认可的同等检测实验室认证，并未点名UL 3700。</strong>据UL Solutions的新闻稿（2026年12月23日读取），该公司于2026年1月8日宣布推出基于UL 3700的插电式太阳能测试与认证计划。
+- Rocky Mountain Power关于便携式太阳能发电的页面（无日期，2026年12月23日读取）称，按其目前对H.B. 340的解释，似乎没有哪家制造商的PIPV产品能完全满足适用的NEC合规要求和所需的UL认证（“there does not appear to be any manufacturer whose PIPV product fully meets both applicable NEC compliance and the required UL certifications”），并请客户向制造商确认合规性。Grist在2026年4月21日报道，截至当时尚无插电式系统
+- Utah Clean Energy关于插电式太阳能的页面（无日期，提到2026年8月）称，在犹他州销售的系统包含各自获UL认证的部件，整套系统的UL 3700认证尚未走完技术流程，并称一款插电式微型逆变器Hoymiles HiFlow Pro LV 120V 360W符合UL 3700。pv magazine USA在2026年12月17日报道，Hoymiles称CSA Group（该文称其为经OSHA认可的Nationally Recognized Testing Laboratory）向其出具了首个插电式套件的系统级UL 3700认证，涵盖360至500瓦交流的多个HiFlow Pro型号
+- EcoFlow关于犹他州的博客（制造商页面，2026年12月23日读取）称其STREAM Microinverter“UL 1741 compliant and currently permitted for use in both Utah and Maryland”。HB 340要求的是“portable solar generation device”的认证；部件的UL 1741认证是否满足这一要求，应由制造商、实验室和律师判断，PromptQuorum未评估任何产品。
+- <strong>想比较实际硬件？</strong>请查看<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家用储能电池最新推荐</a>，或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>——它们只是
+- H.B. 29提议2027年增加检查和UL 3700条件
+- <strong>H.B. 29（Portable Solar Device Amendments，2027年会期，主提案人Colin W. Jack）若获通过，将只允许符合National Electrical Code和IEEE 1547、经全国认可的检测实验室按UL 3700及UL 1741或同等标准认证、并接入专用分支回路（“dedicated electrical branch circuit”）的“portable solar generation device”在犹他州安装和使用。</strong>PromptQuorum于2026年12月23日读取了提交版（页眉日期12-04）。
+- 提交版还将要求当地建筑检查员检查并批准安装，继续禁止电力公司要求批准、收费和加装设备，保留电力公司因不安全状况终止供电的权力，把虚假的合规声明视为欺骗性交易行为，并允许受伤者对明知或有理由知道设备不合规的卖方提起诉讼。其生效日期为2027年5月5日；其委员会备注称，Public Utilities, Energy, and Technology Interim Committee以10票赞成、5票反对、3票缺席推荐了该法案。PromptQuorum无法读取法案状态页面，在2026年12月23日也未找到获通过的记录，因此最终文本（如有）可能不同。在新法律生效之前，现行条文仍是HB 340。
+- <strong>美国能源信息署（EIA）给出的犹他州居民平均电价为2026年10月每千瓦时12.78美分（初步数据，Electric Power Monthly Table 5.6.A，2026年12月22日发布），2025年10月（最终数据）为13.61美分，全美为18.64美分，加利福尼亚州为32.78美分。</strong>
+- PromptQuorum根据这些数字的计算如下：12.78 / 18.64 = 0.69，因此犹他州电价约比全美低31%；12.78 / 32.78 = 0.39，约为加州的五分之二；13.61 - 12.78 = 0.83美分，比上年约下降6%。设备发出并在家中使用的每千瓦时电，可替代约12.78美分的电网购电，因此一个月50千瓦时（为说明而取的整数，不是测量值或预测）可替代50 x 0.1278美元 = 6.39美元。
+- 其他数字不是PromptQuorum的测量值。KUTV（2026年6月29日）报道，一位犹他州居民自行组装的系统花费略低于800美元，他估计每天约节省一美元；KUER（2026年3月25日）引述Utah Clean Energy的Jennifer Eden称，由于价格不一，回本期仍然较长，可能长达20年。
+- 据通过版条文和犹他州法典页面，HB 340自2025年5月7日起适用：符合要求、功率不超过1,200瓦并经UL或等效实验室认证的设备免于并网协议。某个具体产品是否满足认证要求则是另一个问题。这不构成法律意见。
+- 有可能。HB 340通过版条文没有关于HOA或房东的规定，因此安装前请查看租赁合同或HOA规章。想了解其他州如何处理，请参阅<a href="/zh/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">科罗拉多州阳台太阳能法律</a>页面。
+- 据通过版条文，符合要求的设备免于并网协议，电力公司不得要求批准、收费或加装设备；条文没有通知义务。如有疑问请询问您的电力公司；H.B. 29提交版将增加当地建筑检查员的批准。
+- 请不要指望。HB 340规定符合要求的设备不适用净计量计划的要求，Rocky Mountain Power页面称客户向其输送的电力得不到补偿，Grist报道该法律使业主无法要求为输送到电网的电力付款。
+- 法律要求经UL或全国认可的同等检测实验室认证，并未点名具体标准。UL 3700是UL Solutions于2026年1月8日宣布的计划所依据的标准；H.B. 29提交版若获通过，将自2027年5月5日起点名UL 3700和UL 1741或同等标准。请查找您想购买的产品的证书或认证机构目录条目。
+- 现在能买到满足犹他州认证要求的插电式太阳能套件吗？
+- 各来源看法不一。据Rocky Mountain Power页面，似乎没有制造商完全满足要求，而Hoymiles称CSA Group已向其出具系统级UL 3700证书（pv magazine USA，2026年12月17日）。PromptQuorum未见该证书，也未评估任何产品。
+- 一项法案H.B. 29（Portable Solar Device Amendments）已为2027年常规会期提交。其提交版若获通过，将自2027年5月5日起增加UL 3700和UL 1741认证、专用回路及当地建筑检查员的批准；PromptQuorum在2026年12月23日未找到获通过的记录。
+- HB 340通过版条文没有关于电工、许可或专用回路的要求，Ray Ward议员对KUTV表示，立法意图是让人无需电工、市议会或许可即可插上面板。KUER在2026年3月25日报道，专用回路是最佳做法，H.B. 29提交版将予以要求。请咨询持证电工；这不构成电气方面的建议。
+- [犹他州立法机构：H.B. 340 Solar Power Amendments，通过版](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 定义、豁免、要求、生效日期，2026年12月23日读取
+- [犹他州法典 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — 条文、“Effective 5/7/2025”、章节备注，2026年12月23日读取
+- [犹他州立法机构：H.B. 29 Portable Solar Device Amendments，提交版](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — 2027年的修改提案，2026年12月23日读取
+- [犹他州州长：法案](https://governor.utah.gov/bills/) — 将H.B. 340列在2025年3月25日名下，2026年12月23日读取
+- [Rocky Mountain Power：portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — 电力公司页面，无日期，2026年12月23日读取
+- [UL Solutions：插电式太阳能测试与认证框架](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 基于UL 3700的计划，2026年1月8日宣布
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — 2026年4月21日关于该法律、电力公司立场和认证状况的报道
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 2026年6月29日，7月4日更新
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 2026年3月25日
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 2026年7月20日，7月21日和24日更新
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — 关于UL认证的更正说明
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 2026年12月17日
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — 无日期页面，2026年12月23日读取
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — 制造商页面，2026年12月23日读取
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — 2026年10月居民电价，2026年12月22日发布
+- Según el texto, la HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación de la eléctrica, con certificación UL.
+- <strong>La HB 340 de Utah rige desde el 7 de mayo de 2025: según el texto aprobado, los dispositivos enchufables conformes de hasta 1200 W están exentos del acuerdo de interconexión si los certifica UL o un laboratorio equivalente; el H.B. 29 de 2027 propone cambios.</strong>
+- La HB 340 fija un tope de 1200 W y una prueba de certificación
+- Las fuentes discrepan sobre si existe un kit conforme
+- El H.B. 29 propone para 2027 inspección y condiciones UL 3700
+- La tarifa residencial de Utah es de 12,78 centavos por kWh
+- En vigor, con un cambio propuesto para 2027. Según el texto aprobado de la ley HB 340 de Utah (Solar Power Amendments) y la página del Código de Utah para la sección 54-15-601, la ley rige desde el 7 de mayo de 2025: un «portable solar generation device» de hasta 1200 W, conectado a una toma estánda
+- Estado: rige desde el 7 de mayo de 2025 (texto aprobado; página del Código de Utah «Effective 5/7/2025»); el H.B. 29 es una propuesta, y PromptQuorum no encontró ningún registro de aprobación el 23 de diciembre de 2026
+- Dispositivo: hasta 1200 W en una toma estándar de 120 V, conforme al National Electrical Code, certificado por UL o un laboratorio equivalente; la eléctrica no puede exigir aprobación, tarifas ni equipos adicionales
+- Certificación: según la página de Rocky Mountain Power, ningún fabricante parece cumplir plenamente los requisitos; Hoymiles afirma (pv magazine USA, 17 de diciembre de 2026) tener un certificado UL 3700 a nivel de sistema de CSA Group que PromptQuorum no ha visto
+- La ley HB 340 de Utah rige desde el 7 de mayo de 2025 según el texto aprobado y la página del Código de Utah (Chapter 250, Laws of Utah 2025); Grist describe a Utah como el primer estado que permite enchufar sistemas solares directamente a las tomas de corriente.
+- Según el texto aprobado, un dispositivo que cumple es un dispositivo fotovoltaico móvil de hasta 1200 W que se conecta mediante una toma estándar de 120 V, cumple la versión más reciente del National Electrical Code, está certificado por UL o por un laboratorio equivalente reconocido a nivel naciona
+- El texto dice que la eléctrica no puede exigir aprobación, tarifas ni equipos adicionales, y que los dispositivos que cumplen no están sujetos al net metering; la página de Rocky Mountain Power indica que los clientes no reciben compensación por la energía que le entregan. El texto no establece obli
+- Las fuentes discrepan sobre si existe un kit conforme: según la página de Rocky Mountain Power, ningún fabricante parece cumplir plenamente los requisitos, mientras que Hoymiles afirma (pv magazine USA, 17 de diciembre de 2026) que CSA Group le emitió un certificado UL 3700 a nivel de sistema que Pr
+- El H.B. 29, presentado para la sesión de 2027, exigiría desde el 5 de mayo de 2027 certificación UL 3700 y UL 1741 (o equivalente), un circuito dedicado y la aprobación del inspector de obras local si se aprueba; no es ley vigente. Esta página no es asesoría jurídica ni eléctrica.
+- La ley HB 340 de Utah rige desde el 7 de mayo de 2025 y, según el texto aprobado, exime a los dispositivos solares enchufables que cumplen los requisitos, de hasta 1200 W, de los acuerdos de interconexión y de las reglas de net metering si los certifica UL o un laboratorio equivalente.
+- En palabras sencillas: la ley de 2025 está en vigor; una eléctrica no puede exigir aprobación ni tarifas, la cuestión abierta es la certificación, y el H.B. 29 añadiría reglas más estrictas desde el 5 de mayo de 2027 si se aprueba; tu contrato de alquiler o los documentos de tu HOA son otra cuestión
+- La HB 340 fija un tope de 1200 W y una prueba de certificación
+- <strong>La ley HB 340 de Utah define un «portable solar generation device» como un dispositivo fotovoltaico móvil con una potencia máxima de no más de 1200 vatios, diseñado para conectarse al sistema eléctrico de un edificio mediante una toma estándar de corriente alterna de 120 voltios, destinado p
+- Según el texto, un dispositivo que cumple estos requisitos está exento de los requisitos de interconexión de la sección 54-15-106 y de la obligación de firmar un acuerdo de interconexión conforme a la sección 54-15-103, y no está sujeto a los requisitos del programa de net metering. El dispositivo d
+- El texto no contiene disposiciones sobre comunidades de propietarios (HOA) ni sobre arrendadores, así que un contrato de alquiler o un acuerdo de la HOA aún puede limitar dónde montar un panel. Sus disposiciones sobre las eléctricas están redactadas para una «electrical corporation»; PromptQuorum no
+- Rige según el texto y la página del Código
+- Potencia máxima de 1200 W
+- Toma estándar de 120 V en corriente alterna
+- UL o laboratorio equivalente reconocido
+- No debe energizar el edificio en un apagón
+- Sin aprobación, tarifa ni equipo adicional
+- Exento de firmar un acuerdo
+- <strong>Esto no es asesoría jurídica ni eléctrica.</strong> Esta página resume documentos públicos leídos el 23 de diciembre de 2026. Lee el texto vigente de la ley y consulta a tu eléctrica, a un electricista con licencia o a un abogado antes de confiar en ella.
+- Las fuentes discrepan sobre si existe un kit conforme
+- <strong>La ley HB 340 exige certificación por UL o por un laboratorio de pruebas equivalente reconocido a nivel nacional; no nombra UL 3700.</strong> Según su comunicado (leído el 23 de diciembre de 2026), UL Solutions anunció el 8 de enero de 2026 un programa de pruebas y certificación para solar e
+- La página de Rocky Mountain Power sobre generación solar portátil (sin fecha, leída el 23 de diciembre de 2026) dice que, según su interpretación actual del H.B. 340, ningún fabricante parece ofrecer un producto PIPV que cumpla plenamente tanto la conformidad con el NEC como las certificaciones UL e
+- La página de Utah Clean Energy sobre solar enchufable (sin fecha; menciona agosto de 2026) dice que los sistemas vendidos en Utah incluyen componentes certificados por UL de forma individual, que la certificación UL 3700 de sistemas completos aún no había pasado por el proceso técnico, y que un micr
+- El blog de EcoFlow sobre Utah (una página de fabricante, leída el 23 de diciembre de 2026) describe su STREAM Microinverter como «UL 1741 compliant and currently permitted for use in both Utah and Maryland». La HB 340 pide la certificación del «portable solar generation device»; si una certificación
+- El H.B. 29 propone para 2027 inspección y condiciones UL 3700
+- <strong>El H.B. 29 (Portable Solar Device Amendments, sesión de 2027, patrocinador principal Colin W. Jack) permitiría, si se aprueba, instalar y usar un «portable solar generation device» en Utah solo si cumple el National Electrical Code e IEEE 1547, está certificado por un laboratorio de pruebas 
+- El texto presentado exigiría también la inspección y aprobación de la instalación por el inspector de obras local, mantendría la prohibición de que la eléctrica exija aprobación, tarifas y equipos adicionales, conservaría la facultad de la eléctrica de cortar el servicio por una condición insegura, 
+- La tarifa residencial de Utah es de 12,78 centavos por kWh
+- <strong>La U.S. Energy Information Administration indica para Utah un precio residencial medio de la electricidad de 12,78 centavos por kWh en octubre de 2026 (datos preliminares, Electric Power Monthly Table 5.6.A, publicada el 22 de diciembre de 2026), frente a 13,61 en octubre de 2025 (definitivo
+- Cálculo de PromptQuorum a partir de esas cifras: 12,78 / 18,64 = 0,69, así que la tarifa de Utah es aproximadamente un 31 % inferior a la de EE. UU.; 12,78 / 32,78 = 0,39, unas dos quintas partes de la de California; y 13,61 - 12,78 = 0,83 centavos, una bajada de alrededor del 6 % respecto al año an
+- Las demás cifras no son mediciones de PromptQuorum. KUTV (29 de junio de 2026) informó de que el sistema armado por un residente de Utah costó poco menos de 800 dólares y de que él calculaba un ahorro de alrededor de un dólar al día; KUER (25 de marzo de 2026) citó a Jennifer Eden, de Utah Clean Ene
+- ¿Es legal ahora el solar enchufable en Utah?
+- Según el texto aprobado y la página del Código de Utah, la HB 340 rige desde el 7 de mayo de 2025: los dispositivos que cumplen los requisitos, de hasta 1200 W y certificados por UL o un laboratorio equivalente, están exentos de los acuerdos de interconexión. Si un producto concreto cumple la prueba
+- Posiblemente. El texto aprobado de la HB 340 no contiene disposiciones sobre HOA ni arrendadores, así que revisa tu contrato de alquiler o el reglamento de la HOA antes de instalar. Para ver cómo lo trata otro estado, consulta la página <a href="/es/prompt-bites/is-balcony-solar-legal-colorado" clas
+- Según el texto aprobado, los dispositivos que cumplen están exentos de acuerdos de interconexión y la eléctrica no puede exigir aprobación, tarifas ni equipos adicionales; no establece obligación de notificación. Si tienes dudas, pregunta a tu eléctrica; el H.B. 29, en su versión presentada, añadirí
+- No cuentes con ello. La HB 340 establece que los dispositivos que cumplen no están sujetos a los requisitos del programa de net metering, la página de Rocky Mountain Power indica que los clientes no reciben compensación por la energía que le entregan, y Grist informa de que la ley impide a los propi
+- La ley exige certificación por UL o por un laboratorio de pruebas equivalente reconocido a nivel nacional y no nombra una norma concreta. UL 3700 es la norma en la que se basa el programa que UL Solutions anunció el 8 de enero de 2026; el H.B. 29, en su versión presentada, nombraría UL 3700 y UL 174
+- ¿Puedo comprar hoy un kit solar enchufable que cumpla la prueba de certificación de Utah?
+- Las fuentes discrepan. Según la página de Rocky Mountain Power, ningún fabricante parece cumplir plenamente los requisitos, y Hoymiles afirma (pv magazine USA, 17 de diciembre de 2026) que CSA Group le emitió un certificado UL 3700 a nivel de sistema. PromptQuorum no ha visto el certificado ni ha ev
+- ¿Va a cambiar Utah su ley de solar enchufable en 2027?
+- Un proyecto, el H.B. 29 (Portable Solar Device Amendments), se presentó para la sesión general de 2027. Su texto presentado añadiría desde el 5 de mayo de 2027 certificación UL 3700 y UL 1741, un circuito dedicado y la aprobación del inspector de obras local si se aprueba; PromptQuorum no encontró n
+- ¿Necesito un electricista o un circuito dedicado en Utah?
+- El texto aprobado de la HB 340 no contiene ningún requisito de electricista, permiso o circuito dedicado, y Rep. Ray Ward dijo a KUTV que su intención era que se pudiera enchufar un panel sin electricista, sin consejo municipal y sin permiso. KUER informó el 25 de marzo de 2026 de que la buena práct
+- [Legislatura de Utah: H.B. 340 Solar Power Amendments, texto aprobado](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — definición, exenciones, requisitos, entrada en vigor, leído el 23 de diciembre de 2026
+- [Código de Utah 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — texto de la sección, «Effective 5/7/2025», nota del capítulo, leído el 23 de diciembre de 2026
+- [Legislatura de Utah: H.B. 29 Portable Solar Device Amendments, versión presentada](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — cambios propuestos para 2027, leído el 23 de diciembre de 2026
+- [Gobernador de Utah: proyectos de ley](https://governor.utah.gov/bills/) — sitúa el H.B. 340 bajo el 25 de marzo de 2025, leído el 23 de diciembre de 2026
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — página de la eléctrica, sin fecha, leída el 23 de diciembre de 2026
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — reportaje del 21 de abril de 2026 sobre la ley, la posición de la eléctrica y el estado de las certificaciones
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 29 de junio de 2026, actualizado el 4 de julio
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 25 de marzo de 2026
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 20 de julio de 2026, actualizado el 21 y el 24 de julio
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — nota de corrección sobre la certificación UL
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 de diciembre de 2026
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — página sin fecha, leída el 23 de diciembre de 2026
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — página de fabricante, leída el 23 de diciembre de 2026
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — precio residencial de octubre de 2026, publicado el 22 de diciembre de 2026
+- Segundo o texto, a HB 340 de Utah vale desde 7 de maio de 2025: solar plug-in até 1.200 W, sem aprovação da concessionária, certificação UL ou equivalente.
+- <strong>A HB 340 de Utah vale desde 7 de maio de 2025: segundo o texto aprovado, dispositivos plug-in conformes de até 1.200 W ficam isentos de acordo de interconexão se certificados pela UL ou laboratório equivalente; o H.B. 29, de 2027, propõe mudanças.</strong>
+- A HB 340 fixa o teto de 1.200 W e um teste de certificação
+- As fontes divergem sobre a existência de um kit em conformidade
+- O H.B. 29 propõe para 2027 inspeção e condições da UL 3700
+- A tarifa residencial de Utah é de 12,78 centavos por kWh
+- Em vigor, com uma mudança proposta para 2027. Segundo o texto aprovado da lei HB 340 de Utah (Solar Power Amendments) e a página do Código de Utah para a seção 54-15-601, a lei vale desde 7 de maio de 2025: um «portable solar generation device» de até 1.200 W, ligado a uma tomada padrão de 120 V e c
+- Situação: vale desde 7 de maio de 2025 (texto aprovado; página do Código de Utah «Effective 5/7/2025»); o H.B. 29 é uma proposta, e a PromptQuorum não encontrou registro de aprovação em 23 de dezembro de 2026
+- Dispositivo: até 1.200 W em tomada padrão de 120 V, conforme o National Electrical Code, certificado pela UL ou por laboratório equivalente; a concessionária não pode exigir aprovação, taxas nem equipamentos adicionais
+- Certificação: segundo a página da Rocky Mountain Power, nenhum fabricante parece cumprir plenamente os requisitos; a Hoymiles afirma (pv magazine USA, 17 de dezembro de 2026) ter um certificado UL 3700 de sistema emitido pela CSA Group, que a PromptQuorum não viu
+- A lei HB 340 de Utah vale desde 7 de maio de 2025, segundo o texto aprovado e a página do Código de Utah (Chapter 250, Laws of Utah 2025); a Grist descreve Utah como o primeiro estado a permitir ligar sistemas solares diretamente em tomadas.
+- Segundo o texto aprovado, um dispositivo que cumpre os requisitos é um dispositivo fotovoltaico móvel de até 1.200 W, ligado por uma tomada padrão de 120 V, que atende à versão mais recente do National Electrical Code, é certificado pela UL ou por laboratório equivalente reconhecido nacionalmente e 
+- O texto diz que a concessionária não pode exigir aprovação, taxas nem equipamentos adicionais e que dispositivos que cumprem os requisitos não estão sujeitos ao net metering; a página da Rocky Mountain Power indica que os clientes não recebem compensação pela energia que entregam a ela. O texto não 
+- As fontes divergem sobre a existência de um kit em conformidade: segundo a página da Rocky Mountain Power, nenhum fabricante parece cumprir plenamente os requisitos, enquanto a Hoymiles afirma (pv magazine USA, 17 de dezembro de 2026) que a CSA Group lhe emitiu um certificado UL 3700 de sistema que 
+- O H.B. 29, apresentado para a sessão de 2027, exigiria a partir de 5 de maio de 2027 certificação UL 3700 e UL 1741 (ou equivalente), circuito dedicado e aprovação do inspetor de obras local, se for aprovado; não é lei em vigor. Esta página não é aconselhamento jurídico nem elétrico.
+- A lei HB 340 de Utah vale desde 7 de maio de 2025 e, segundo o texto aprovado, isenta de acordos de interconexão e de regras de net metering os dispositivos solares plug-in que cumprem os requisitos, de até 1.200 W, se certificados pela UL ou por laboratório equivalente.
+- Em palavras simples: a lei de 2025 está em vigor; a concessionária não pode exigir aprovação nem taxas, a questão em aberto é a certificação, e o H.B. 29 acrescentaria regras mais rígidas a partir de 5 de maio de 2027, se for aprovado; o contrato de aluguel ou os documentos do condomínio são outra q
+- A HB 340 fixa o teto de 1.200 W e um teste de certificação
+- <strong>A lei HB 340 de Utah define um «portable solar generation device» como um dispositivo fotovoltaico móvel com potência máxima de até 1.200 watts, projetado para ser ligado ao sistema elétrico de um edifício por uma tomada padrão de corrente alternada de 120 volts, destinado principalmente a c
+- Segundo o texto, um dispositivo que cumpre esses requisitos está isento dos requisitos de interconexão da seção 54-15-106 e da obrigação de assinar um acordo de interconexão conforme a seção 54-15-103, e não está sujeito aos requisitos do programa de net metering. O dispositivo deve ter um dispositi
+- O texto não traz disposições sobre condomínios (HOA) nem sobre locadores, de modo que um contrato de aluguel ou um acordo do condomínio ainda pode limitar onde instalar um painel. As disposições sobre as concessionárias são redigidas para uma «electrical corporation»; a PromptQuorum não encontrou in
+- Vale segundo o texto e a página do Código
+- Potência máxima de 1.200 W
+- Tomada padrão de 120 V em corrente alternada
+- UL ou laboratório equivalente reconhecido
+- Regra de queda de energia
+- Não pode energizar o edifício na queda
+- Regras para a concessionária
+- Sem aprovação, taxa nem equipamento extra
+- Isento de assinar um acordo
+- <strong>Isto não é aconselhamento jurídico nem elétrico.</strong> Esta página resume documentos públicos lidos em 23 de dezembro de 2026. Leia o texto vigente da lei e consulte sua concessionária, um eletricista licenciado ou um advogado antes de se basear nela.
+- As fontes divergem sobre a existência de um kit em conformidade
+- <strong>A lei HB 340 exige certificação pela UL ou por um laboratório de ensaios equivalente reconhecido nacionalmente; ela não cita a UL 3700.</strong> Segundo seu comunicado (lido em 23 de dezembro de 2026), a UL Solutions anunciou em 8 de janeiro de 2026 um programa de ensaios e certificação para
+- A página da Rocky Mountain Power sobre geração solar portátil (sem data, lida em 23 de dezembro de 2026) diz que, pela interpretação atual do H.B. 340, nenhum fabricante parece ter um produto PIPV que cumpra plenamente tanto a conformidade com o NEC quanto as certificações UL exigidas («there does n
+- A página da Utah Clean Energy sobre solar plug-in (sem data; menciona agosto de 2026) diz que os sistemas vendidos em Utah têm componentes certificados individualmente pela UL, que a certificação UL 3700 de sistemas completos ainda não havia passado pelo processo técnico e que um microinversor plug-
+- O blog da EcoFlow sobre Utah (página de fabricante, lida em 23 de dezembro de 2026) descreve seu STREAM Microinverter como «UL 1741 compliant and currently permitted for use in both Utah and Maryland». A HB 340 pede a certificação do «portable solar generation device»; se uma certificação UL 1741 de
+- <strong>Pronto para comparar hardware real?</strong> Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendações atuais de baterias residenciais nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-ank
+- O H.B. 29 propõe para 2027 inspeção e condições da UL 3700
+- <strong>O H.B. 29 (Portable Solar Device Amendments, sessão de 2027, patrocinador principal Colin W. Jack) permitiria, se for aprovado, instalar e usar um «portable solar generation device» em Utah somente se ele cumprir o National Electrical Code e a IEEE 1547, for certificado por um laboratório de
+- O texto apresentado exigiria também a inspeção e a aprovação da instalação pelo inspetor de obras local, manteria a proibição de a concessionária exigir aprovação, taxas e equipamentos adicionais, preservaria o poder da concessionária de interromper o serviço por condição insegura, trataria uma decl
+- A tarifa residencial de Utah é de 12,78 centavos por kWh
+- <strong>A U.S. Energy Information Administration indica para Utah um preço residencial médio da eletricidade de 12,78 centavos por kWh em outubro de 2026 (dados preliminares, Electric Power Monthly Table 5.6.A, publicada em 22 de dezembro de 2026), contra 13,61 em outubro de 2025 (definitivo), 18,64
+- Cálculo da PromptQuorum a partir desses números: 12,78 / 18,64 = 0,69, de modo que a tarifa de Utah é cerca de 31 % menor que a dos EUA; 12,78 / 32,78 = 0,39, cerca de dois quintos da da Califórnia; e 13,61 - 12,78 = 0,83 centavo, uma queda de cerca de 6 % em relação ao ano anterior. Cada kWh de um 
+- Os demais números não são medições da PromptQuorum. A KUTV (29 de junho de 2026) informou que o sistema montado por um morador de Utah custou pouco menos de 800 dólares e que ele estimava uma economia de cerca de um dólar por dia; a KUER (25 de março de 2026) citou Jennifer Eden, da Utah Clean Energ
+- O solar plug-in é legal em Utah agora?
+- Segundo o texto aprovado e a página do Código de Utah, a HB 340 vale desde 7 de maio de 2025: dispositivos que cumprem os requisitos, de até 1.200 W e certificados pela UL ou por laboratório equivalente, ficam isentos de acordos de interconexão. Se um produto específico cumpre o teste de certificaçã
+- O meu condomínio (HOA) em Utah pode proibir a energia solar de varanda?
+- Possivelmente. O texto aprovado da HB 340 não traz disposições sobre HOA nem sobre locadores, então verifique o contrato de aluguel ou o regulamento do condomínio antes de instalar. Para ver como outro estado trata o assunto, veja a página <a href="/pt/prompt-bites/is-balcony-solar-legal-colorado" c
+- Segundo o texto aprovado, dispositivos que cumprem os requisitos ficam isentos de acordos de interconexão e a concessionária não pode exigir aprovação, taxas nem equipamentos adicionais; o texto não prevê obrigação de notificação. Em caso de dúvida, pergunte à sua concessionária; o H.B. 29, em sua v
+- Recebo pelo excedente que eu gero?
+- Não conte com isso. A HB 340 diz que dispositivos que cumprem os requisitos não estão sujeitos ao programa de net metering, a página da Rocky Mountain Power indica que os clientes não recebem compensação pela energia que entregam a ela, e a Grist informa que a lei impede os proprietários de cobrar p
+- É preciso um certificado UL 3700 em Utah?
+- A lei exige certificação pela UL ou por um laboratório de ensaios equivalente reconhecido nacionalmente e não cita uma norma específica. A UL 3700 é a norma em que se baseia o programa anunciado pela UL Solutions em 8 de janeiro de 2026; o H.B. 29, em sua versão apresentada, citaria a UL 3700 e a UL
+- Posso comprar hoje um kit solar plug-in que cumpra o teste de certificação de Utah?
+- As fontes divergem. Segundo a página da Rocky Mountain Power, nenhum fabricante parece cumprir plenamente os requisitos, e a Hoymiles afirma (pv magazine USA, 17 de dezembro de 2026) que a CSA Group lhe emitiu um certificado UL 3700 de sistema. A PromptQuorum não viu o certificado nem avaliou nenhum
+- Utah vai mudar sua lei de solar plug-in em 2027?
+- Um projeto, o H.B. 29 (Portable Solar Device Amendments), foi apresentado para a sessão geral de 2027. Seu texto apresentado acrescentaria a partir de 5 de maio de 2027 certificação UL 3700 e UL 1741, circuito dedicado e aprovação do inspetor de obras local, se for aprovado; a PromptQuorum não encon
+- Preciso de um eletricista ou de um circuito dedicado em Utah?
+- O texto aprovado da HB 340 não contém exigência de eletricista, licença ou circuito dedicado, e o Rep. Ray Ward disse à KUTV que a intenção era permitir ligar um painel sem eletricista, sem conselho municipal e sem licença. A KUER informou em 25 de março de 2026 que a boa prática é um circuito dedic
+- [Legislatura de Utah: H.B. 340 Solar Power Amendments, texto aprovado](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — definição, isenções, requisitos, vigência, lido em 23 de dezembro de 2026
+- [Código de Utah 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — texto da seção, «Effective 5/7/2025», nota do capítulo, lido em 23 de dezembro de 2026
+- [Legislatura de Utah: H.B. 29 Portable Solar Device Amendments, versão apresentada](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — mudanças propostas para 2027, lido em 23 de dezembro de 2026
+- [Governador de Utah: projetos de lei](https://governor.utah.gov/bills/) — coloca o H.B. 340 sob 25 de março de 2025, lido em 23 de dezembro de 2026
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — página da concessionária, sem data, lida em 23 de dezembro de 2026
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — reportagem de 21 de abril de 2026 sobre a lei, a posição da concessionária e a situação das certificações
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 29 de junho de 2026, atualizada em 4 de julho
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 25 de março de 2026
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 20 de julho de 2026, atualizada em 21 e 24 de julho
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — nota de correção sobre a certificação UL
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 de dezembro de 2026
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — página sem data, lida em 23 de dezembro de 2026
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — página de fabricante, lida em 23 de dezembro de 2026
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — preço residencial de outubro de 2026, publicado em 22 de dezembro de 2026
+- وفق نصه يسري HB 340 في يوتا منذ 7 مايو 2025: طاقة شمسية قابلة للتوصيل حتى 1,200 واط دون موافقة الشركة، مع اعتماد UL أو معادل. وقد يغيّره H.B. 29.
+- <strong>يسري قانون HB 340 في يوتا منذ 7 مايو 2025: وفق النص المعتمد تُعفى الأجهزة القابلة للتوصيل المطابقة حتى 1,200 واط من اتفاقيات الربط بالشبكة إذا اعتمدتها UL أو مختبر معادل، ويقترح مشروع H.B. 29 لعام 2027 تغييرات.</strong>
+- يحدد HB 340 سقفًا قدره 1,200 واط واختبار اعتماد
+- تختلف المصادر حول وجود طقم مطابق
+- يقترح H.B. 29 لعام 2027 فحصًا وشروط UL 3700
+- تعرفة الكهرباء السكنية في يوتا 12.78 سنتًا للكيلوواط ساعة
+- ساري المفعول، مع تغيير مقترح لعام 2027. وفق النص المعتمد لقانون HB 340 في يوتا (Solar Power Amendments) وصفحة قانون يوتا للمادة 54-15-601، يسري القانون منذ 7 مايو 2025: يُعفى «portable solar generation device» بقدرة لا تتجاوز 1,200 واط، المتصل بمقبس قياسي 120 فولت والمعتمد من Underwriters Laboratori
+- الحالة: يسري منذ 7 مايو 2025 (النص المعتمد؛ صفحة قانون يوتا «Effective 5/7/2025»)؛ H.B. 29 مجرد اقتراح، ولم تجد PromptQuorum أي سجل لإقراره في 23 ديسمبر 2026
+- الجهاز: حتى 1,200 واط على مقبس قياسي 120 فولت، ومطابق لأحدث National Electrical Code، ومعتمد من UL أو مختبر معادل؛ ولا يجوز لشركة الكهرباء طلب موافقة أو رسوم أو معدات إضافية
+- الاعتماد: وفق صفحة Rocky Mountain Power لا يبدو أن أي مصنّع يستوفي المتطلبات كاملة؛ وتقول Hoymiles (pv magazine USA، 17 ديسمبر 2026) إنها حصلت على شهادة UL 3700 على مستوى النظام من CSA Group، ولم تطلع PromptQuorum على الشهادة
+- يسري قانون HB 340 في يوتا منذ 7 مايو 2025 وفق النص المعتمد وصفحة قانون يوتا (Chapter 250, Laws of Utah 2025)؛ وتصف Grist يوتا بأنها أول ولاية تسمح بتوصيل الأنظمة الشمسية مباشرة بمقابس الجدار.
+- وفق النص المعتمد، الجهاز المطابق هو جهاز كهروضوئي متنقل بقدرة لا تتجاوز 1,200 واط يتصل عبر مقبس قياسي 120 فولت، ويطابق أحدث National Electrical Code، ومعتمد من UL أو مختبر اختبار معادل معترف به وطنيًا، وفيه خاصية تمنع تغذية المبنى بالكهرباء أثناء انقطاع التيار.
+- يقول النص إنه لا يجوز لشركة الكهرباء طلب موافقة أو رسوم أو معدات إضافية، وإن الأجهزة المطابقة لا تخضع لصافي القياس؛ وتذكر صفحة Rocky Mountain Power أن العملاء لا يحصلون على تعويض عن الكهرباء التي يرسلونها إليها. ولا يتضمن النص التزامًا بالإخطار ولا قاعدة بشأن جمعيات HOA أو المؤجرين.
+- تختلف المصادر حول وجود طقم مطابق: وفق صفحة Rocky Mountain Power لا يبدو أن أي مصنّع يستوفي المتطلبات كاملة، بينما تقول Hoymiles إن CSA Group أصدرت لها شهادة UL 3700 على مستوى النظام (pv magazine USA، 17 ديسمبر 2026)، ولم تطلع PromptQuorum على الشهادة.
+- مشروع H.B. 29 المقدّم لدورة 2027 سيشترط، إن أُقرّ، ابتداءً من 5 مايو 2027 اعتماد UL 3700 وUL 1741 (أو معادلهما) ودائرة مخصصة وموافقة مفتش البناء المحلي؛ وهو ليس قانونًا ساريًا. وهذه الصفحة ليست استشارة قانونية أو كهربائية.
+- يسري قانون HB 340 في يوتا منذ 7 مايو 2025، ووفق النص المعتمد تُعفى أجهزة الطاقة الشمسية القابلة للتوصيل المطابقة حتى 1,200 واط من اتفاقيات الربط بالشبكة ومن قواعد صافي القياس إذا اعتمدتها UL أو مختبر معادل.
+- ببساطة: قانون 2025 ساري، ولا يجوز لشركة الكهرباء طلب موافقة أو رسوم، والمسألة المفتوحة هي الاعتماد، وسيضيف مشروع H.B. 29 قواعد أشد ابتداءً من 5 مايو 2027 إن أُقرّ؛ أما عقد الإيجار أو وثائق جمعية HOA فمسألة مختلفة.
+- يحدد HB 340 سقفًا قدره 1,200 واط واختبار اعتماد
+- <strong>يعرّف قانون HB 340 في يوتا «portable solar generation device» بأنه جهاز كهروضوئي متنقل بقدرة قصوى لا تتجاوز 1,200 واط، مصمم للاتصال بالنظام الكهربائي للمبنى عبر مقبس قياسي للتيار المتردد 120 فولت، وغرضه الأساسي تعويض جزء من استهلاك العميل للكهرباء، ويطابق أحدث National Electrical Code، ومعتم
+- وفق النص، يُعفى الجهاز المطابق لهذه المتطلبات من متطلبات الربط بالشبكة في المادة 54-15-106 ومن إبرام اتفاقية ربط بموجب المادة 54-15-103، ولا يخضع لمتطلبات برنامج صافي القياس. ويجب أن يحتوي الجهاز على أداة أو خاصية تمنع النظام من تغذية النظام الكهربائي للمبنى أثناء انقطاع التيار. ولا يجوز لشركة الكهر
+- لا يتضمن النص أحكامًا بشأن جمعيات الملاك (HOA) أو المؤجرين، لذلك قد يظل عقد الإيجار أو اتفاق الجمعية يقيّد مكان تركيب اللوح. وأحكامه المتعلقة بشركات الكهرباء مكتوبة لـ«electrical corporation»؛ ولم تجد PromptQuorum أي إشارة إلى كيفية تطبيقها على شركة كهرباء بلدية أو على تعاونية، فاسأل شركة الكهرباء ل
+- ساري وفق النص وصفحة القانون
+- مقبس قياسي 120 فولت تيار متردد
+- UL أو مختبر معادل معترف به
+- ممنوع تغذية المبنى أثناء الانقطاع
+- لا موافقة ولا رسوم ولا معدات إضافية
+- <strong>هذه ليست استشارة قانونية أو كهربائية.</strong> تلخص هذه الصفحة وثائق عامة قُرئت في 23 ديسمبر 2026. اقرأ نص القانون الساري واستشر شركة الكهرباء أو كهربائيًا مرخصًا أو محاميًا قبل الاعتماد عليها.
+- تختلف المصادر حول وجود طقم مطابق
+- <strong>يشترط HB 340 اعتمادًا من UL أو من مختبر اختبار معادل معترف به وطنيًا، ولا يذكر UL 3700 بالاسم.</strong> ووفق بيان UL Solutions الصحفي (قُرئ في 23 ديسمبر 2026) أعلنت الشركة في 8 يناير 2026 برنامج اختبار واعتماد للطاقة الشمسية القابلة للتوصيل قائمًا على UL 3700.
+- تقول صفحة Rocky Mountain Power عن التوليد الشمسي المحمول (بلا تاريخ، قُرئت في 23 ديسمبر 2026) إنه وفق تفسيرها الحالي لـ H.B. 340 لا يبدو أن أي مصنّع لديه منتج PIPV يستوفي بالكامل كلًّا من الامتثال المطبق لـ NEC وشهادات UL المطلوبة («there does not appear to be any manufacturer whose PIPV product ful
+- تقول صفحة Utah Clean Energy عن الطاقة الشمسية القابلة للتوصيل (بلا تاريخ، وتذكر أغسطس 2026) إن الأنظمة المباعة في يوتا تضم مكوّنات معتمدة من UL كل على حدة، وإن اعتماد UL 3700 للنظام الكامل لم يمر بعد بالعملية الفنية، وإن عاكسًا دقيقًا قابلًا للتوصيل واحدًا هو Hoymiles HiFlow Pro LV 120V 360W يستوفي 
+- تصف مدونة EcoFlow عن يوتا (صفحة مصنّع، قُرئت في 23 ديسمبر 2026) عاكسها الدقيق STREAM Microinverter بأنه «UL 1741 compliant and currently permitted for use in both Utah and Maryland». ويشترط HB 340 اعتماد «portable solar generation device»؛ وما إذا كان اعتماد UL 1741 لمكوّن يستوفي هذا الاختبار مسألة 
+- <strong>هل أنت مستعد لمقارنة المعدات الفعلية؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أحدث توصيات بطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony
+- يقترح H.B. 29 لعام 2027 فحصًا وشروط UL 3700
+- <strong>سيسمح مشروع H.B. 29 (Portable Solar Device Amendments، دورة 2027، الراعي الرئيسي Colin W. Jack)، إن أُقرّ، بتركيب «portable solar generation device» واستخدامه في يوتا فقط إذا طابق National Electrical Code وIEEE 1547، واعتمده مختبر اختبار معترف به وطنيًا وفق UL 3700 وUL 1741 أو معايير معادلة،
+- كما تشترط النسخة المقدّمة فحص التركيب والموافقة عليه من مفتش البناء المحلي، وتُبقي حظر طلب شركة الكهرباء موافقة أو رسومًا أو معدات إضافية، وتحفظ لشركة الكهرباء سلطة إنهاء الخدمة عند وجود حالة غير آمنة، وتعدّ الإقرار الكاذب بالمطابقة ممارسة تجارية مضللة، وتمنح المصاب دعوى ضد بائع كان يعلم أو لديه سبب
+- تعرفة الكهرباء السكنية في يوتا 12.78 سنتًا للكيلوواط ساعة
+- <strong>تذكر U.S. Energy Information Administration أن متوسط سعر الكهرباء السكنية في يوتا بلغ 12.78 سنتًا للكيلوواط ساعة في أكتوبر 2026 (بيانات أولية، Electric Power Monthly Table 5.6.A، نُشرت في 22 ديسمبر 2026)، مقابل 13.61 في أكتوبر 2025 (نهائي)، و18.64 للولايات المتحدة ككل، و32.78 لكاليفورنيا.</s
+- حساب PromptQuorum انطلاقًا من هذه الأرقام: 12.78 / 18.64 = 0.69، أي أن تعرفة يوتا أقل بنحو 31 % من المتوسط الأمريكي؛ و12.78 / 32.78 = 0.39، أي نحو خُمسَي تعرفة كاليفورنيا؛ و13.61 - 12.78 = 0.83 سنت، أي انخفاض بنحو 6 % عن العام السابق. وكل كيلوواط ساعة من جهاز يُستخدم في المنزل بدلًا من شرائه من الشب
+- الأرقام الأخرى ليست قياسات من PromptQuorum. فقد أفادت KUTV (29 يونيو 2026) بأن النظام الذي جمّعه أحد سكان يوتا كلّف أقل بقليل من 800 دولار وأنه يقدّر التوفير بنحو دولار في اليوم؛ ونقلت KUER (25 مارس 2026) عن Jennifer Eden من Utah Clean Energy قولها إن مدة استرداد التكلفة لا تزال طويلة، وربما تصل إلى
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في يوتا الآن؟
+- وفق النص المعتمد وصفحة قانون يوتا يسري HB 340 منذ 7 مايو 2025: تُعفى الأجهزة المطابقة حتى 1,200 واط والمعتمدة من UL أو مختبر معادل من اتفاقيات الربط بالشبكة. أما ما إذا كان منتج بعينه يستوفي اختبار الاعتماد فمسألة أخرى. هذه ليست استشارة قانونية.
+- هل يمكن لجمعية HOA في يوتا منع الطاقة الشمسية للشرفات؟
+- ربما. لا يتضمن النص المعتمد لـ HB 340 أحكامًا بشأن HOA أو المؤجرين، لذلك راجع عقد الإيجار أو لوائح الجمعية قبل التركيب. ولمعرفة كيف تتعامل ولاية أخرى مع الأمر، راجع صفحة <a href="/ar/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">قانون الطاقة الشمسية للشرفات في كو
+- هل يجب تسجيل نظامي لدى شركة الكهرباء في يوتا؟
+- وفق النص المعتمد تُعفى الأجهزة المطابقة من اتفاقيات الربط ولا يجوز لشركة الكهرباء طلب موافقة أو رسوم أو معدات إضافية، ولا ينص على التزام بالإخطار. وإن كانت لديك شكوك فاسأل شركة الكهرباء؛ أما نسخة H.B. 29 المقدّمة فتضيف موافقة مفتش البناء المحلي.
+- هل أُدفع مقابل الفائض الذي أنتجه؟
+- لا تعوّل على ذلك. ينص HB 340 على أن الأجهزة المطابقة لا تخضع لمتطلبات برنامج صافي القياس، وتذكر صفحة Rocky Mountain Power أن العملاء لا يحصلون على تعويض عن الكهرباء التي يرسلونها إليها، وتفيد Grist بأن القانون يمنع المالكين من طلب مقابل للكهرباء المرسلة إلى الشبكة.
+- هل أحتاج إلى شهادة UL 3700 في يوتا؟
+- يشترط القانون اعتمادًا من UL أو مختبر اختبار معادل معترف به وطنيًا ولا يسمّي معيارًا بعينه. وUL 3700 هو المعيار الذي يقوم عليه البرنامج الذي أعلنته UL Solutions في 8 يناير 2026؛ أما نسخة H.B. 29 المقدّمة فستسمّي UL 3700 وUL 1741 أو معايير معادلة ابتداءً من 5 مايو 2027 إن أُقرّ المشروع. ابحث عن شهادة
+- هل يمكنني اليوم شراء طقم طاقة شمسية قابل للتوصيل يستوفي اختبار الاعتماد في يوتا؟
+- تختلف المصادر. وفق صفحة Rocky Mountain Power لا يبدو أن أي مصنّع يستوفي المتطلبات كاملة، وتقول Hoymiles إن CSA Group أصدرت لها شهادة UL 3700 على مستوى النظام (pv magazine USA، 17 ديسمبر 2026). ولم تطلع PromptQuorum على الشهادة ولم تقيّم أي منتج.
+- هل ستغيّر يوتا قانون الطاقة الشمسية القابلة للتوصيل في 2027؟
+- قُدّم مشروع H.B. 29 (Portable Solar Device Amendments) لدورة 2027 العامة. وتضيف نسخته المقدّمة، إن أُقرّ، ابتداءً من 5 مايو 2027 اعتماد UL 3700 وUL 1741 ودائرة مخصصة وموافقة مفتش البناء المحلي؛ ولم تجد PromptQuorum سجلًا لإقراره في 23 ديسمبر 2026.
+- هل أحتاج إلى كهربائي أو دائرة مخصصة في يوتا؟
+- لا يتضمن النص المعتمد لـ HB 340 أي شرط بشأن كهربائي أو ترخيص أو دائرة مخصصة، وقال النائب Ray Ward لـ KUTV إن القصد كان أن يمكن توصيل لوح دون كهربائي ودون مجلس بلدي ودون ترخيص. وأفادت KUER في 25 مارس 2026 بأن الدائرة المخصصة هي الممارسة الفضلى، وتشترطها نسخة H.B. 29 المقدّمة. استشر كهربائيًا مرخصًا؛ 
+- [الهيئة التشريعية في يوتا: H.B. 340 Solar Power Amendments، النص المعتمد](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — التعريف والإعفاءات والمتطلبات وبدء السريان، قُرئ في 23 ديسمبر 2026
+- [قانون يوتا 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — نص المادة و«Effective 5/7/2025» وملاحظة الفصل، قُرئ في 23 ديسمبر 2026
+- [الهيئة التشريعية في يوتا: H.B. 29 Portable Solar Device Amendments، النسخة المقدّمة](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — التغييرات المقترحة لعام 2027، قُرئت في 23 ديسمبر 2026
+- [حاكم يوتا: مشاريع القوانين](https://governor.utah.gov/bills/) — تدرج H.B. 340 تحت 25 مارس 2025، قُرئت في 23 ديسمبر 2026
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — صفحة شركة الكهرباء، بلا تاريخ، قُرئت في 23 ديسمبر 2026
+- [UL Solutions: إطار اختبار واعتماد للطاقة الشمسية القابلة للتوصيل](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — برنامج قائم على UL 3700، أُعلن في 8 يناير 2026
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — تقرير 21 أبريل 2026 عن القانون وموقف شركة الكهرباء وحالة الاعتماد
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 29 يونيو 2026، حُدّث في 4 يوليو
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 25 مارس 2026
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 20 يوليو 2026، حُدّث في 21 و24 يوليو
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — ملاحظة تصحيح بشأن اعتماد UL
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 ديسمبر 2026
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — صفحة بلا تاريخ، قُرئت في 23 ديسمبر 2026
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — صفحة مصنّع، قُرئت في 23 ديسمبر 2026
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — سعر الكهرباء السكنية في أكتوبر 2026، نُشر في 22 ديسمبر 2026
+- 조문에 따르면 유타주 HB 340은 2025년 5월 7일부터 적용됩니다. 1,200W 이하 플러그인 태양광은 전력회사 승인이 없고 UL 등 인증이 필요합니다. H.B. 29가 바꿀 수 있습니다.
+- <strong>유타주의 HB 340은 2025년 5월 7일부터 적용됩니다. 확정본 조문에 따르면 요건을 충족하는 1,200W 이하 플러그인 기기는 UL 또는 동등한 시험기관의 인증을 받으면 계통연계 계약이 면제되며, 2027년 법안 H.B. 29가 변경을 제안합니다.</strong>
+- HB 340은 1,200W 상한과 인증 요건을 정한다
+- 적합한 키트가 있는지는 출처마다 의견이 갈린다
+- H.B. 29는 2027년 검사와 UL 3700 조건을 제안한다
+- 유타주 주택용 전기요금은 kWh당 12.78센트이다
+- 시행 중이며, 2027년을 위한 변경 제안이 있습니다. 유타주 HB 340(Solar Power Amendments) 확정본 조문과 유타주 법전 54-15-601 페이지에 따르면 이 법은 2025년 5월 7일부터 적용됩니다. 120V 표준 콘센트에 연결하는 1,200W 이하의 "portable solar generation device"로서 Underwriters Laboratories 또는 전국적으로 인정된 동등한 시험기관의 인증을 받은 기기는 계통연계 계약과 순계량 제도 규정이 면제됩니다. 2027년 회기에 제출된 H.B. 29
+- 상태: 2025년 5월 7일부터 적용(확정본 조문, 주 법전 페이지의 "Effective 5/7/2025"). H.B. 29는 제안일 뿐이며 PromptQuorum은 2026년 12월 23일 기준 통과 기록을 찾지 못했습니다
+- 기기: 120V 표준 콘센트에서 최대 1,200W, 최신 National Electrical Code 준수, UL 또는 동등한 기관 인증. 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없습니다
+- 인증: Rocky Mountain Power 페이지에 따르면 요건을 완전히 충족하는 제조사는 보이지 않습니다. Hoymiles는 CSA Group에서 시스템 수준 UL 3700 인증서를 받았다고 밝혔으나(pv magazine USA, 2026년 12월 17일) PromptQuorum은 그 인증서를 보지 못했습니다
+- 확정본 조문과 유타주 법전 페이지(Chapter 250, Laws of Utah 2025)에 따르면 유타주 HB 340은 2025년 5월 7일부터 적용됩니다. Grist는 유타주를 태양광 시스템을 벽 콘센트에 직접 꽂는 것을 허용한 첫 번째 주로 설명합니다.
+- 확정본 조문에 따르면 요건을 충족하는 기기는 120V 표준 콘센트로 연결하는 1,200W 이하의 이동식 태양광 기기로서, 최신 National Electrical Code를 준수하고, UL 또는 전국적으로 인정된 동등한 시험기관의 인증을 받았으며, 정전 시 건물에 전기를 보내지 않는 기능을 갖춘 것입니다.
+- 조문은 전력회사가 승인, 수수료, 추가 장비를 요구할 수 없고 요건을 충족하는 기기는 순계량 대상이 아니라고 밝힙니다. Rocky Mountain Power 페이지는 고객이 회사로 보낸 전력에 대해 보상이 없다고 설명합니다. 조문에는 통지 의무나 HOA·임대인 관련 규정이 없습니다.
+- 적합한 키트가 있는지는 출처마다 의견이 갈립니다. Rocky Mountain Power 페이지는 요건을 완전히 충족하는 제조사가 보이지 않는다고 하고, Hoymiles는 CSA Group에서 시스템 수준 UL 3700 인증서를 받았다고 밝혔습니다(pv magazine USA, 2026년 12월 17일). PromptQuorum은 그 인증서를 보지 못했습니다.
+- 2027년 회기에 제출된 H.B. 29는 통과될 경우 2027년 5월 5일부터 UL 3700과 UL 1741(또는 동등) 인증, 전용 회로, 지역 건축 검사관의 승인을 요구하며, 현행 법이 아닙니다. 이 페이지는 법률 자문도 전기 공사 자문도 아닙니다.
+- 유타주 HB 340은 2025년 5월 7일부터 적용되며, 확정본 조문에 따르면 요건을 충족하는 1,200W 이하 플러그인 태양광 기기는 UL 또는 동등한 기관의 인증을 받으면 계통연계 계약과 순계량 규정이 면제됩니다.
+- 쉽게 말해 2025년 법은 시행 중이며 전력회사는 승인이나 수수료를 요구할 수 없습니다. 남은 쟁점은 인증이고, H.B. 29가 통과되면 2027년 5월 5일부터 더 엄격한 규정이 추가됩니다. 임대 계약이나 HOA 문서는 별개의 문제입니다.
+- HB 340은 1,200W 상한과 인증 요건을 정한다
+- <strong>유타주 HB 340은 "portable solar generation device"를 최대 출력 1,200와트 이하의 이동식 태양광 기기로서, 120볼트 표준 교류 콘센트로 건물 전기 시스템에 연결하도록 설계되고, 주로 고객 전력 사용량의 일부를 상쇄하기 위한 것이며, 최신 National Electrical Code를 준수하고, Underwriters Laboratories 또는 전국적으로 인정된 동등한 시험기관의 인증을 받은 것으로 정의합니다.</strong> PromptQuorum은 2026년 12월 23일에 확
+- 조문에 따르면 이러한 요건을 충족하는 기기는 54-15-106조의 계통연계 요건과 54-15-103조에 따른 연계 계약 체결 의무가 면제되며 순계량 제도의 요건 대상이 아닙니다. 기기에는 정전 시 시스템이 건물 전기 시스템에 전기를 보내는 것을 막는 장치 또는 기능이 있어야 합니다. 전기 사업자("electrical corporation")는 고객에게 시스템 설치나 사용 전에 자사의 승인을 받도록, 관련 수수료나 요금을 내도록, 시스템에 내장된 것 외의 제어 장치나 장비를 설치하도록 요구할 수 없으며, 그러한 기기로 인한 손해나 부
+- 조문에는 HOA(주택 소유자 협회)나 임대인에 관한 규정이 없으므로 임대 계약이나 HOA 합의가 여전히 패널 설치 위치를 제한할 수 있습니다. 전력회사 관련 규정은 "electrical corporation"을 대상으로 쓰여 있으며, 시영 전력회사나 협동조합에 어떻게 적용되는지에 대한 설명은 PromptQuorum이 찾지 못했으니 전력회사에 문의하십시오. 이 법은 2025년 5월 7일에 시행되며, 주지사의 법안 목록은 H.B. 340을 2025년 3월 25일 항목 아래에 올렸고, 유타주 법전 페이지는 54-15-601조에 "Enac
+- <strong>이 내용은 법률 자문도 전기 공사 자문도 아닙니다.</strong> 이 페이지는 2026년 12월 23일에 읽은 공개 문서를 요약한 것입니다. 의존하기 전에 현행 법 조문을 읽고 전력회사, 자격을 갖춘 전기 기술자 또는 변호사와 상담하십시오.
+- 적합한 키트가 있는지는 출처마다 의견이 갈린다
+- <strong>HB 340은 UL 또는 전국적으로 인정된 동등한 시험기관의 인증을 요구하며 UL 3700을 명시하지 않습니다.</strong> UL Solutions는 보도자료(2026년 12월 23일 읽음)에서 2026년 1월 8일에 UL 3700에 기반한 플러그인 태양광 시험·인증 프로그램을 발표했다고 밝혔습니다.
+- Rocky Mountain Power의 휴대용 태양광 발전 페이지(날짜 없음, 2026년 12월 23일 읽음)는 H.B. 340에 대한 현재의 해석으로는 해당 NEC 준수와 필수 UL 인증을 모두 완전히 충족하는 PIPV 제품의 제조사가 보이지 않는다고 하며("there does not appear to be any manufacturer whose PIPV product fully meets both applicable NEC compliance and the required UL certifications"), 고객에게 제조사에
+- Utah Clean Energy의 플러그인 태양광 페이지(날짜 없음, 2026년 8월 언급)는 유타주에서 판매되는 시스템에 개별적으로 UL 인증을 받은 부품이 들어 있고, 전체 시스템의 UL 3700 인증은 아직 기술 절차를 거치지 않았으며, 플러그인 마이크로인버터 한 종(Hoymiles HiFlow Pro LV 120V 360W)이 UL 3700을 충족한다고 설명합니다. pv magazine USA는 2026년 12월 17일에 Hoymiles가 OSHA 인정 Nationally Recognized Testing Laboratory
+- EcoFlow의 유타주 관련 블로그(제조사 페이지, 2026년 12월 23일 읽음)는 자사 STREAM Microinverter를 "UL 1741 compliant and currently permitted for use in both Utah and Maryland"라고 설명합니다. HB 340이 요구하는 것은 "portable solar generation device"의 인증입니다. 부품의 UL 1741 인증이 이 요건을 충족하는지는 제조사, 시험기관, 변호사가 판단할 문제이며 PromptQuorum은 어떤 제품도 평가하지 않
+- <strong>실제 하드웨어를 비교하시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 가정용 배터리 최신 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendur
+- H.B. 29는 2027년 검사와 UL 3700 조건을 제안한다
+- <strong>H.B. 29(Portable Solar Device Amendments, 2027년 회기, 대표 발의자 Colin W. Jack)는 통과될 경우 "portable solar generation device"를 유타주에서 설치·사용할 수 있는 조건을 National Electrical Code와 IEEE 1547을 준수하고, 전국적으로 인정된 시험기관의 UL 3700 및 UL 1741 또는 동등한 규격 인증을 받았으며, 전용 분기 회로("dedicated electrical branch circuit")에 연결된 기기
+- 제출본은 또한 지역 건축 검사관의 설치 검사와 승인을 요구하고, 전력회사가 승인, 수수료, 추가 장비를 요구하지 못하도록 한 규정을 유지하며, 안전하지 않은 상태가 있으면 전력회사가 서비스를 중단할 수 있는 권한을 남기고, 적합성에 관한 허위 진술을 기만적 거래 관행으로 취급하며, 기기가 요건을 충족하지 않는다는 것을 알았거나 알 만한 이유가 있었던 판매자에 대해 피해자가 소송을 제기할 수 있게 합니다. 시행일은 2027년 5월 5일로 되어 있고, 위원회 메모에 따르면 Public Utilities, Energy, and Techn
+- 유타주 주택용 전기요금은 kWh당 12.78센트이다
+- <strong>미국 에너지정보청(EIA)은 유타주의 주택용 평균 전기요금을 2026년 10월 kWh당 12.78센트(잠정치, Electric Power Monthly Table 5.6.A, 2026년 12월 22일 공개)로 제시하며, 2025년 10월(확정치)은 13.61센트, 미국 전체는 18.64센트, 캘리포니아주는 32.78센트입니다.</strong>
+- 이 수치에 근거한 PromptQuorum의 계산은 다음과 같습니다. 12.78 / 18.64 = 0.69이므로 유타주 요금은 미국 전체보다 약 31% 낮습니다. 12.78 / 32.78 = 0.39로 캘리포니아주의 약 5분의 2입니다. 13.61 - 12.78 = 0.83센트로 전년보다 약 6% 낮아졌습니다. 전력망에서 사는 대신 집에서 쓰는 기기의 kWh당 약 12.78센트를 대체하므로, 한 달에 50kWh(설명을 위한 어림수이며 측정값이나 예측이 아닙니다)이면 50 x 0.1278달러 = 6.39달러를 대체합니다. 가격은 미국 
+- 나머지 수치는 PromptQuorum의 측정값이 아닙니다. KUTV(2026년 6월 29일)는 유타주 주민이 직접 조립한 시스템 비용이 800달러를 조금 밑돌았고 하루 약 1달러 절약을 예상한다고 보도했습니다. KUER(2026년 3월 25일)는 Utah Clean Energy의 Jennifer Eden이 가격이 제각각이라 회수 기간이 길어 최대 20년일 수도 있다고 말했다고 전했습니다.
+- 유타주에서 지금 플러그인 태양광은 합법입니까?
+- 확정본 조문과 유타주 법전 페이지에 따르면 HB 340은 2025년 5월 7일부터 적용되며, 요건을 충족하고 UL 또는 동등한 기관의 인증을 받은 1,200W 이하 기기는 계통연계 계약이 면제됩니다. 특정 제품이 인증 요건을 충족하는지는 별개의 문제입니다. 이 내용은 법률 자문이 아닙니다.
+- 가능성이 있습니다. HB 340 확정본 조문에는 HOA나 임대인 관련 규정이 없으므로 설치 전에 임대 계약이나 HOA 규약을 확인하십시오. 다른 주가 어떻게 다루는지는 <a href="/ko/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">콜로라도주 발코니 태양광 법</a> 페이지에서 볼 수 있습니다.
+- 확정본 조문에 따르면 요건을 충족하는 기기는 연계 계약이 면제되고 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없으며, 통지 의무 규정도 없습니다. 의문이 있으면 전력회사에 문의하십시오. H.B. 29 제출본은 지역 건축 검사관의 승인을 추가합니다.
+- 발전한 잉여 전력에 대해 대가를 받을 수 있습니까?
+- 기대하지 마십시오. HB 340은 요건을 충족하는 기기를 순계량 제도 요건의 대상에서 제외하고, Rocky Mountain Power 페이지는 고객이 회사로 보낸 전력에 대해 보상이 없다고 밝히며, Grist는 이 법 때문에 소유자가 계통으로 보낸 전력에 대한 대가를 요구할 수 없다고 보도합니다.
+- 유타주에서 UL 3700 인증서가 필요합니까?
+- 법은 UL 또는 전국적으로 인정된 동등한 시험기관의 인증을 요구하며 특정 규격을 명시하지 않습니다. UL 3700은 UL Solutions가 2026년 1월 8일에 발표한 프로그램의 기반이 되는 규격이며, H.B. 29 제출본은 통과될 경우 2027년 5월 5일부터 UL 3700과 UL 1741 또는 동등한 규격을 명시합니다. 구매하려는 제품의 인증서나 인증기관 디렉터리 등록 내역을 확인하십시오.
+- 유타주 인증 요건을 충족하는 플러그인 태양광 키트를 지금 살 수 있습니까?
+- 출처마다 의견이 갈립니다. Rocky Mountain Power 페이지는 요건을 완전히 충족하는 제조사가 보이지 않는다고 하고, Hoymiles는 CSA Group에서 시스템 수준 UL 3700 인증서를 받았다고 밝혔습니다(pv magazine USA, 2026년 12월 17일). PromptQuorum은 인증서를 보지 못했고 어떤 제품도 평가하지 않았습니다.
+- 유타주는 2027년에 플러그인 태양광 법을 바꿉니까?
+- 법안 H.B. 29(Portable Solar Device Amendments)가 2027년 정기 회기에 제출되었습니다. 제출본은 통과될 경우 2027년 5월 5일부터 UL 3700과 UL 1741 인증, 전용 회로, 지역 건축 검사관의 승인을 추가합니다. PromptQuorum은 2026년 12월 23일 기준 통과 기록을 찾지 못했습니다.
+- 유타주에서 전기 기술자나 전용 회로가 필요합니까?
+- HB 340 확정본 조문에는 전기 기술자, 허가, 전용 회로 요건이 없으며, Ray Ward 의원은 KUTV에 전기 기술자도 시의회도 허가도 없이 패널을 꽂을 수 있게 하는 것이 의도였다고 말했습니다. KUER는 2026년 3월 25일에 전용 회로가 모범 사례라고 보도했고 H.B. 29 제출본은 이를 요구합니다. 자격을 갖춘 전기 기술자와 상담하십시오. 이 내용은 전기 공사 자문이 아닙니다.
+- [유타주 의회: H.B. 340 Solar Power Amendments, 확정본](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 정의, 면제, 요건, 시행일, 2026년 12월 23일 읽음
+- [유타주 법전 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — 조문, "Effective 5/7/2025", 장 주석, 2026년 12월 23일 읽음
+- [유타주 의회: H.B. 29 Portable Solar Device Amendments, 제출본](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — 2027년 변경 제안, 2026년 12월 23일 읽음
+- [유타주 주지사: 법안](https://governor.utah.gov/bills/) — H.B. 340을 2025년 3월 25일 항목에 게재, 2026년 12월 23일 읽음
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — 전력회사 페이지, 날짜 없음, 2026년 12월 23일 읽음
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — 법, 전력회사의 입장, 인증 현황에 관한 2026년 4월 21일 기사
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 2026년 6월 29일, 7월 4일 갱신
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 2026년 3월 25일
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 2026년 7월 20일, 7월 21일과 24일 갱신
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — UL 인증 관련 정정 메모
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 2026년 12월 17일
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — 날짜 없는 페이지, 2026년 12월 23일 읽음
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — 제조사 페이지, 2026년 12월 23일 읽음
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — 2026년 10월 주택용 요금, 2026년 12월 22일 공개
+
+## 2026-12-23 (vs origin/main)
+- Per its text, Utah HB 340 has applied since May 7, 2025: plug-in solar to 1,200 W, no utility approval, UL or equal certification. H.B. 29 may change it.
+- <strong>Utah’s HB 340 has applied since May 7, 2025: per the enrolled text, qualifying plug-in devices up to 1,200 W are exempt from utility interconnection agreements if certified by UL or an equivalent laboratory; a 2027 bill, H.B. 29, proposes changes.</strong>
+- HB 340 Sets a 1,200 W Cap and a Certification Test
+- Sources Disagree on Whether a Compliant Kit Exists
+- H.B. 29 Proposes Inspection and UL 3700 Conditions for 2027
+- Utah’s Residential Rate Is 12.78 Cents per kWh
+- In effect, with a change proposed for 2027. According to the enrolled text of Utah HB 340 (Solar Power Amendments) and the Utah Code page for section 54-15-601, the law has applied since May 7, 2025: a portable solar generation device of up to 1,200 W that plugs into a standard 120 V outlet and is c
+- Status: applies since May 7, 2025 (enrolled bill; Utah Code page “Effective 5/7/2025”); H.B. 29 is a proposal, and PromptQuorum found no record of passage on 23 December 2026
+- Device: up to 1,200 W on a standard 120 V outlet, meeting the National Electrical Code, certified by UL or an equivalent laboratory; the utility may not require approval, a fee or extra equipment
+- Certification: Rocky Mountain Power’s page says no manufacturer appears to fully meet the requirements; Hoymiles says (pv magazine USA, December 17, 2026) it holds a CSA Group system-level UL 3700 certificate that PromptQuorum has not seen
+- Utah HB 340 has applied since May 7, 2025 according to the enrolled bill and the Utah Code page (Chapter 250, Laws of Utah 2025); Grist describes Utah as the first state to let residents plug solar systems directly into outlets.
+- Per the enrolled text, a qualifying device is a movable photovoltaic device of up to 1,200 W that connects through a standard 120 V outlet, meets the most recent National Electrical Code, is certified by UL or an equivalent nationally recognized laboratory and includes a feature that stops it energi
+- The text says the utility may not require approval, a fee or extra equipment, and that qualifying devices are not subject to net metering; Rocky Mountain Power’s page says customers receive no compensation for power sent to it. The text sets no notification requirement and no HOA or landlord rule.
+- Sources disagree on whether a compliant kit exists: Rocky Mountain Power’s page says no manufacturer appears to fully meet the requirements, while Hoymiles says (pv magazine USA, December 17, 2026) that CSA Group gave it a system-level UL 3700 certificate that PromptQuorum has not seen.
+- H.B. 29, introduced for the 2027 session, would require UL 3700 and UL 1741 certification (or equivalent), a dedicated circuit and local building-official approval from May 5, 2027 if passed; it is not law. This page is not legal or electrical advice.
+- Utah HB 340 has applied since May 7, 2025 and, according to the enrolled bill, exempts qualifying plug-in solar devices of up to 1,200 W from utility interconnection agreements and net metering rules if they are certified by UL or an equivalent laboratory.
+- In plain terms: the 2025 law is in force; a utility may not demand approval or fees, the certification test is the open question, and H.B. 29 would add stricter rules from May 5, 2027 if it passes; your lease or HOA documents are a separate question.
+- HB 340 Sets a 1,200 W Cap and a Certification Test
+- <strong>Utah’s HB 340 defines a “portable solar generation device” as a moveable photovoltaic generation device with a maximum power output of not more than 1,200 watts, designed to connect to a building’s electrical system through a standard 120-volt AC outlet, intended primarily to offset part of 
+- According to the text, a device that meets these requirements is exempt from the interconnection requirements of section 54-15-106 and from the duty to enter an interconnection agreement under section 54-15-103, and is not subject to the net metering program requirements. The device must include a d
+- The bill text contains no HOA or landlord provisions, so a lease or HOA agreement may still restrict where you mount a panel. Its utility provisions are written for an “electrical corporation”; PromptQuorum found no statement on how they apply to a municipal utility or a cooperative, so ask your uti
+- Applies per enrolled bill and Utah Code page
+- UL or equivalent nationally recognized lab
+- Must not energize the building in an outage
+- No approval, fee or extra equipment
+- Exempt from agreement requirement
+- Not addressed in the text
+- <strong>Not legal or electrical advice.</strong> This page summarizes public documents read on 23 December 2026. Read the current statute text, and ask your utility, a licensed electrician or an attorney before relying on it.
+- Sources Disagree on Whether a Compliant Kit Exists
+- <strong>HB 340 requires certification by UL or an equivalent nationally recognized testing laboratory; it does not name UL 3700.</strong> UL Solutions announced a plug-in solar testing and certification program based on UL 3700 on January 8, 2026, according to its press release, read on 23 December 
+- Rocky Mountain Power’s portable solar page (undated, read on 23 December 2026) says that, based on its current interpretation of H.B. 340, “there does not appear to be any manufacturer whose PIPV product fully meets both applicable NEC compliance and the required UL certifications”, and tells custom
+- Utah Clean Energy’s plug-in solar page (undated; it mentions August 2026) says systems sold in Utah include individually UL-certified components, that UL 3700 certification of whole systems had not yet gone through the technical process, and that one plug-in inverter, the Hoymiles HiFlow Pro LV 120V
+- EcoFlow’s Utah blog (a vendor page, read on 23 December 2026) describes its STREAM Microinverter as “UL 1741 compliant” and as currently permitted in Utah and Maryland. HB 340 asks for certification of the portable solar generation device; whether a component-level UL 1741 listing meets that test is
+- H.B. 29 Proposes Inspection and UL 3700 Conditions for 2027
+- <strong>H.B. 29 (Portable Solar Device Amendments, 2027 General Session, chief sponsor Colin W. Jack) would, if passed, allow a portable solar generation device to be installed and used in Utah only if it meets the National Electrical Code and IEEE 1547, is certified by a nationally recognized testi
+- The introduced text would also require inspection and approval of the installation by the local building official, keep the bar on utility approval, fees and extra equipment, preserve a utility’s authority to terminate service for an unsafe condition, treat a false claim of compliance as a deceptive
+- Utah’s Residential Rate Is 12.78 Cents per kWh
+- <strong>The U.S. Energy Information Administration lists Utah’s average residential electricity price at 12.78 cents per kWh for October 2026 (preliminary data, Electric Power Monthly Table 5.6.A, released December 22, 2026), against 13.61 for October 2025 (final), 18.64 for the U.S. total and 32.78
+- PromptQuorum’s arithmetic from those figures: 12.78 / 18.64 = 0.69, so Utah’s rate is about 31% below the U.S. figure; 12.78 / 32.78 = 0.39, about two fifths of California’s; and 13.61 - 12.78 = 0.83 cents, a fall of about 6% on a year earlier. Each kWh of a device’s output used in the home instead 
+- Other figures are not PromptQuorum measurements. KUTV (June 29, 2026) reported that one Utah resident’s self-assembled system cost just under $800 and that he put its savings at about a dollar a day; KUER (March 25, 2026) quoted Utah Clean Energy’s Jennifer Eden saying that recouping the cost still 
+- Is plug-in solar legal in Utah right now?
+- According to the enrolled bill and the Utah Code page, HB 340 has applied since May 7, 2025: qualifying devices of up to 1,200 W that are certified by UL or an equivalent laboratory are exempt from interconnection agreements. Whether a given product meets the certification test is a separate questio
+- The enrolled bill says qualifying devices are exempt from interconnection agreements and that the utility may not require approval, fees or extra equipment; it sets no notification requirement. If in doubt, ask your utility; H.B. 29 as introduced would add local building-official approval.
+- Do not count on it. HB 340 states that qualifying devices are not subject to the net metering program requirements, Rocky Mountain Power’s page says customers receive no compensation for power sent to it, and Grist reports that the law bars owners from seeking payment for power sent back to the grid
+- The law requires certification by UL or an equivalent nationally recognized testing laboratory and does not name a specific standard. UL 3700 is the standard behind the plug-in solar program UL Solutions announced on January 8, 2026; H.B. 29 as introduced would name UL 3700 and UL 1741, or equivalen
+- Can I buy a plug-in solar kit that meets Utah’s certification test today?
+- Sources disagree. Rocky Mountain Power’s page says no manufacturer appears to fully meet the requirements, and Hoymiles says (pv magazine USA, December 17, 2026) that CSA Group issued it a system-level UL 3700 certificate. PromptQuorum has not seen the certificate and has not assessed any product.
+- Is Utah changing its plug-in solar law in 2027?
+- A bill, H.B. 29 (Portable Solar Device Amendments), was introduced for the 2027 General Session. Its introduced text would add UL 3700 and UL 1741 certification, a dedicated circuit and local building-official approval from May 5, 2027 if passed; PromptQuorum found no record of passage on 23 Decembe
+- Do I need an electrician or a dedicated circuit in Utah?
+- The enrolled HB 340 text contains no electrician, permit or dedicated-circuit requirement, and Rep. Ray Ward told KUTV he intended that people could plug in a panel without an electrician, city council or permission. KUER reported on March 25, 2026 that best practice is a dedicated circuit, and H.B.
+- [Utah Legislature: H.B. 340 Solar Power Amendments, enrolled copy](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — definition, exemptions, requirements, effective date, read 23 December 2026
+- [Utah Code 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — section text, “Effective 5/7/2025”, chapter note, read 23 December 2026
+- [Utah Legislature: H.B. 29 Portable Solar Device Amendments, introduced copy](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — proposed 2027 changes, read 23 December 2026
+- [Utah Governor: bills](https://governor.utah.gov/bills/) — lists H.B. 340 under March 25, 2025, read 23 December 2026
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — utility page, undated, read 23 December 2026
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — April 21, 2026 reporting on the law, utility position and certification status
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — June 29, 2026, updated July 4
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — March 25, 2026
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — July 20, 2026, updated July 21 and 24
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — correction note on UL certification
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — December 17, 2026
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — undated page, read 23 December 2026
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — vendor page, read 23 December 2026
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — October 2026 residential price, released December 22, 2026
+- Laut Text gilt Utahs HB 340 seit 7. Mai 2025: Steckersolar bis 1.200 W ohne Zustimmung des Versorgers, UL-Zertifizierung nötig. H.B. 29 kann das ändern.
+- <strong>Utahs HB 340 gilt seit dem 7. Mai 2025: Laut dem verabschiedeten Text sind qualifizierte Plug-in-Geräte bis 1.200 W von Netzanschlussvereinbarungen ausgenommen, wenn sie von UL oder einem gleichwertigen Labor zertifiziert sind; ein Gesetzentwurf für 2027, H.B. 29, schlägt Änderungen vor.</st
+- HB 340 setzt 1.200 W als Obergrenze und eine Zertifizierungspflicht
+- Quellen widersprechen sich, ob es ein konformes Set gibt
+- H.B. 29 schlägt für 2027 Abnahme und UL-3700-Bedingungen vor
+- Utahs Haushaltsstrompreis liegt bei 12,78 Cent je kWh
+- In Kraft, mit einer für 2027 vorgeschlagenen Änderung. Laut verabschiedetem Text von Utahs HB 340 (Solar Power Amendments) und der Utah-Code-Seite zu Abschnitt 54-15-601 gilt das Gesetz seit dem 7. Mai 2025: Ein „portable solar generation device“ bis 1.200 W, das an eine Standard-120-V-Steckdose ang
+- Status: gilt seit 7. Mai 2025 (verabschiedeter Text; Utah-Code-Seite „Effective 5/7/2025“); H.B. 29 ist ein Vorschlag, und PromptQuorum fand am 23. Dezember 2026 keinen Hinweis auf eine Verabschiedung
+- Gerät: bis 1.200 W an einer Standard-120-V-Steckdose, nach National Electrical Code, von UL oder einem gleichwertigen Labor zertifiziert; der Versorger darf keine Genehmigung, Gebühr oder Zusatzgeräte verlangen
+- Zertifizierung: Laut Seite von Rocky Mountain Power erfüllt dem Anschein nach kein Hersteller alle Anforderungen; Hoymiles gibt an (pv magazine USA, 17. Dezember 2026), ein Systemzertifikat der CSA Group nach UL 3700 zu besitzen, das PromptQuorum nicht gesehen hat
+- Utahs HB 340 gilt laut verabschiedetem Text und Utah-Code-Seite seit dem 7. Mai 2025 (Chapter 250, Laws of Utah 2025); Grist beschreibt Utah als den ersten Bundesstaat, der Steckersolar direkt an Steckdosen erlaubt.
+- Laut verabschiedetem Text ist ein qualifiziertes Gerät ein bewegliches Photovoltaikgerät bis 1.200 W, das über eine Standard-120-V-Steckdose angeschlossen wird, den aktuellsten National Electrical Code erfüllt, von UL oder einem gleichwertigen national anerkannten Labor zertifiziert ist und eine Fun
+- Der Text sagt, der Versorger dürfe keine Genehmigung, Gebühr oder Zusatzgeräte verlangen, und qualifizierte Geräte unterlägen nicht dem Net Metering; laut Seite von Rocky Mountain Power erhalten Kunden keine Vergütung für Strom, den sie dem Versorger liefern. Der Text sieht weder eine Meldepflicht n
+- Quellen widersprechen sich, ob ein konformes Set existiert: Laut Seite von Rocky Mountain Power erfüllt dem Anschein nach kein Hersteller alle Anforderungen, während Hoymiles angibt (pv magazine USA, 17. Dezember 2026), die CSA Group habe ihm ein Systemzertifikat nach UL 3700 ausgestellt, das Prompt
+- H.B. 29, für die Sitzung 2027 eingebracht, würde ab dem 5. Mai 2027 eine Zertifizierung nach UL 3700 und UL 1741 (oder gleichwertig), einen eigenen Stromkreis und die Abnahme durch die örtliche Bauaufsicht verlangen, falls er verabschiedet wird; er ist kein geltendes Recht. Diese Seite ist keine Rec
+- Utahs HB 340 gilt seit dem 7. Mai 2025 und nimmt laut verabschiedetem Text qualifizierte Plug-in-Solargeräte bis 1.200 W von Netzanschlussvereinbarungen und Net-Metering-Regeln aus, wenn sie von UL oder einem gleichwertigen Labor zertifiziert sind.
+- Kurz gesagt: Das Gesetz von 2025 gilt; ein Versorger darf keine Genehmigung oder Gebühren verlangen, offen ist die Zertifizierungsfrage, und H.B. 29 würde ab dem 5. Mai 2027 strengere Regeln ergänzen, falls er verabschiedet wird; Ihr Mietvertrag oder Ihre HOA-Unterlagen sind eine eigene Frage.
+- HB 340 setzt 1.200 W als Obergrenze und eine Zertifizierungspflicht
+- <strong>Utahs HB 340 definiert ein „portable solar generation device“ als bewegliches Photovoltaikgerät mit einer maximalen Leistung von höchstens 1.200 Watt, das so ausgelegt ist, dass es über eine Standard-120-Volt-Wechselstromsteckdose an das Stromnetz eines Gebäudes angeschlossen wird, hauptsäch
+- Laut Text ist ein Gerät, das diese Anforderungen erfüllt, von den Netzanschlussanforderungen nach Abschnitt 54-15-106 und von der Pflicht zum Abschluss einer Netzanschlussvereinbarung nach Abschnitt 54-15-103 ausgenommen und unterliegt nicht den Anforderungen des Net-Metering-Programms. Das Gerät mu
+- Der Gesetzestext enthält keine Regelungen zu HOA oder Vermietern, sodass ein Mietvertrag oder eine HOA-Vereinbarung weiterhin einschränken kann, wo Sie ein Panel montieren. Seine Vorgaben für Versorger sind für eine „electrical corporation“ formuliert; PromptQuorum fand keine Aussage dazu, wie sie f
+- Gilt laut Gesetzestext und Utah-Code-Seite
+- Höchstens 1.200 W Ausgangsleistung
+- Standard-120-V-Wechselstromsteckdose
+- UL oder gleichwertiges anerkanntes Labor
+- Darf bei Stromausfall nicht einspeisen
+- Keine Genehmigung, Gebühr oder Zusatzgeräte
+- Von der Vereinbarungspflicht befreit
+- <strong>Keine Rechts- oder Elektroberatung.</strong> Diese Seite fasst öffentliche Dokumente zusammen, die am 23. Dezember 2026 gelesen wurden. Lesen Sie den aktuellen Gesetzestext und fragen Sie Ihren Versorger, eine Elektrofachkraft oder einen Anwalt, bevor Sie sich darauf verlassen.
+- Quellen widersprechen sich, ob es ein konformes Set gibt
+- <strong>HB 340 verlangt eine Zertifizierung durch UL oder ein gleichwertiges national anerkanntes Prüflabor; UL 3700 wird nicht namentlich genannt.</strong> UL Solutions kündigte laut seiner Pressemitteilung (gelesen am 23. Dezember 2026) am 8. Januar 2026 ein Prüf- und Zertifizierungsprogramm für S
+- Die Seite von Rocky Mountain Power zu tragbarer Solarerzeugung (undatiert, gelesen am 23. Dezember 2026) sagt, nach ihrer aktuellen Auslegung von H.B. 340 gebe es dem Anschein nach keinen Hersteller, dessen PIPV-Produkt sowohl die NEC-Konformität als auch die geforderten UL-Zertifizierungen vollstän
+- Die Seite von Utah Clean Energy zu Steckersolar (undatiert, erwähnt August 2026) sagt, in Utah verkaufte Systeme enthielten einzeln UL-zertifizierte Komponenten, die UL-3700-Zertifizierung ganzer Systeme habe das technische Verfahren noch nicht durchlaufen, und ein Plug-in-Wechselrichter, der Hoymil
+- Der Utah-Blog von EcoFlow (eine Herstellerseite, gelesen am 23. Dezember 2026) beschreibt den STREAM Microinverter als „UL 1741 compliant“ und als derzeit in Utah und Maryland zulässig. HB 340 verlangt die Zertifizierung des „portable solar generation device“; ob eine UL-1741-Listung einer Komponent
+- H.B. 29 schlägt für 2027 Abnahme und UL-3700-Bedingungen vor
+- <strong>H.B. 29 (Portable Solar Device Amendments, Sitzung 2027, Hauptsponsor Colin W. Jack) würde, falls verabschiedet, erlauben, ein „portable solar generation device“ in Utah nur dann zu installieren und zu nutzen, wenn es den National Electrical Code und IEEE 1547 erfüllt, von einem national ane
+- Der eingebrachte Text würde außerdem die Prüfung und Abnahme der Installation durch die örtliche Bauaufsicht verlangen, das Verbot von Genehmigung, Gebühren und Zusatzgeräten durch den Versorger beibehalten, das Recht des Versorgers erhalten, die Versorgung bei einem unsicheren Zustand zu beenden, e
+- Utahs Haushaltsstrompreis liegt bei 12,78 Cent je kWh
+- <strong>Die U.S. Energy Information Administration nennt für Utah einen durchschnittlichen Haushaltsstrompreis von 12,78 Cent je kWh für Oktober 2026 (vorläufige Daten, Electric Power Monthly Table 5.6.A, veröffentlicht am 22. Dezember 2026), gegenüber 13,61 im Oktober 2025 (endgültig), 18,64 für di
+- PromptQuorums Rechnung aus diesen Zahlen: 12,78 / 18,64 = 0,69, Utahs Preis liegt also etwa 31 % unter dem US-Wert; 12,78 / 32,78 = 0,39, etwa zwei Fünftel von Kalifornien; und 13,61 - 12,78 = 0,83 Cent, ein Rückgang um etwa 6 % gegenüber dem Vorjahr. Jede kWh der Geräteleistung, die im Haushalt ver
+- Weitere Zahlen sind keine Messungen von PromptQuorum. KUTV (29. Juni 2026) berichtete, das selbst zusammengestellte System eines Einwohners von Utah habe knapp 800 US-Dollar gekostet, und er beziffere die Ersparnis auf etwa einen Dollar pro Tag; KUER (25. März 2026) zitierte Jennifer Eden von Utah C
+- Ist Steckersolar in Utah derzeit legal?
+- Laut verabschiedetem Text und Utah-Code-Seite gilt HB 340 seit dem 7. Mai 2025: Qualifizierte Geräte bis 1.200 W, die von UL oder einem gleichwertigen Labor zertifiziert sind, sind von Netzanschlussvereinbarungen ausgenommen. Ob ein bestimmtes Produkt die Zertifizierungsanforderung erfüllt, ist eine
+- Möglicherweise. Der verabschiedete Text von HB 340 enthält keine Regelungen zu HOA oder Vermietern, prüfen Sie daher vor der Installation Ihren Mietvertrag oder Ihre HOA-Satzung. Wie ein anderer Bundesstaat das handhabt, sehen Sie im <a href="/de/prompt-bites/is-balcony-solar-legal-colorado" class="
+- Laut verabschiedetem Text sind qualifizierte Geräte von Netzanschlussvereinbarungen ausgenommen, und der Versorger darf keine Genehmigung, Gebühren oder Zusatzgeräte verlangen; eine Meldepflicht sieht der Text nicht vor. Fragen Sie im Zweifel Ihren Versorger; H.B. 29 würde in der eingebrachten Fassu
+- Rechnen Sie nicht damit. HB 340 bestimmt, dass qualifizierte Geräte nicht den Anforderungen des Net-Metering-Programms unterliegen, laut Seite von Rocky Mountain Power erhalten Kunden keine Vergütung für Strom, den sie dem Versorger liefern, und Grist berichtet, das Gesetz untersage Eigentümern, ein
+- Das Gesetz verlangt eine Zertifizierung durch UL oder ein gleichwertiges national anerkanntes Prüflabor und nennt keinen bestimmten Standard. UL 3700 ist der Standard hinter dem Steckersolar-Programm, das UL Solutions am 8. Januar 2026 angekündigt hat; H.B. 29 würde in der eingebrachten Fassung ab d
+- Kann ich heute ein Steckersolar-Set kaufen, das die Zertifizierungsanforderung Utahs erfüllt?
+- Die Quellen widersprechen sich. Laut Seite von Rocky Mountain Power erfüllt dem Anschein nach kein Hersteller alle Anforderungen, und Hoymiles gibt an (pv magazine USA, 17. Dezember 2026), die CSA Group habe ihm ein Systemzertifikat nach UL 3700 ausgestellt. PromptQuorum hat das Zertifikat nicht ges
+- Ändert Utah 2027 sein Steckersolar-Gesetz?
+- Ein Gesetzentwurf, H.B. 29 (Portable Solar Device Amendments), wurde für die Sitzung 2027 eingebracht. Sein eingebrachter Text würde ab dem 5. Mai 2027 eine Zertifizierung nach UL 3700 und UL 1741, einen eigenen Stromkreis und die Abnahme durch die örtliche Bauaufsicht ergänzen, falls er verabschied
+- Brauche ich in Utah eine Elektrofachkraft oder einen eigenen Stromkreis?
+- Der verabschiedete Text von HB 340 enthält keine Pflicht zu Elektrofachkraft, Genehmigung oder eigenem Stromkreis, und Rep. Ray Ward sagte KUTV, er habe gewollt, dass man ein Panel ohne Elektrofachkraft, Stadtrat oder Erlaubnis einstecken könne. KUER berichtete am 25. März 2026, als bewährte Praxis 
+- [Parlament von Utah: H.B. 340 Solar Power Amendments, verabschiedete Fassung](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Definition, Ausnahmen, Anforderungen, Inkrafttreten, gelesen am 23. Dezember 2026
+- [Utah Code 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — Abschnittstext, „Effective 5/7/2025“, Kapitelvermerk, gelesen am 23. Dezember 2026
+- [Parlament von Utah: H.B. 29 Portable Solar Device Amendments, eingebrachte Fassung](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — vorgeschlagene Änderungen für 2027, gelesen am 23. Dezember 2026
+- [Gouverneur von Utah: Gesetzesliste](https://governor.utah.gov/bills/) — führt H.B. 340 unter dem 25. März 2025, gelesen am 23. Dezember 2026
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — Seite des Versorgers, undatiert, gelesen am 23. Dezember 2026
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — Berichterstattung vom 21. April 2026 zu Gesetz, Position des Versorgers und Zertifizierungsstand
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 29. Juni 2026, aktualisiert am 4. Juli
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 25. März 2026
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 20. Juli 2026, aktualisiert am 21. und 24. Juli
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — Korrekturhinweis zur UL-Zertifizierung
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17. Dezember 2026
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — undatierte Seite, gelesen am 23. Dezember 2026
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — Herstellerseite, gelesen am 23. Dezember 2026
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — Haushaltspreis Oktober 2026, veröffentlicht am 22. Dezember 2026
+- La HB 340 de l’Utah s’applique depuis le 7 mai 2025 : solaire enfichable jusqu’à 1 200 W, sans accord du fournisseur, certifié UL. Le H.B. 29 peut changer.
+- <strong>La HB 340 de l’Utah s’applique depuis le 7 mai 2025 : selon le texte adopté, les appareils enfichables conformes jusqu’à 1 200 W sont exemptés de l’accord d’interconnexion s’ils sont certifiés UL ou équivalent ; le H.B. 29 de 2027 propose des changements.</strong>
+- Le HB 340 fixe un plafond de 1 200 W et un test de certification
+- Les sources divergent sur l’existence d’un kit conforme
+- Le H.B. 29 propose pour 2027 une inspection et des conditions UL 3700
+- Le tarif résidentiel de l’Utah est de 12,78 cents américains par kWh
+- En vigueur, avec une modification proposée pour 2027. Selon le texte promulgué de la loi HB 340 de l’Utah (Solar Power Amendments) et la page du Code de l’Utah pour la section 54-15-601, la loi s’applique depuis le 7 mai 2025 : un « portable solar generation device » d’au plus 1 200 W, branché sur u
+- Statut : s’applique depuis le 7 mai 2025 (texte promulgué ; page du Code de l’Utah « Effective 5/7/2025 ») ; le H.B. 29 est une proposition, et PromptQuorum n’a trouvé aucune trace d’adoption le 23 décembre 2026
+- Appareil : jusqu’à 1 200 W sur une prise standard de 120 V, conforme au National Electrical Code, certifié par UL ou un laboratoire équivalent ; le fournisseur ne peut exiger ni approbation, ni frais, ni équipement supplémentaire
+- Certification : selon la page de Rocky Mountain Power, aucun fabricant ne semble satisfaire pleinement aux exigences ; Hoymiles indique (pv magazine USA, 17 décembre 2026) détenir un certificat UL 3700 au niveau système de CSA Group, que PromptQuorum n’a pas vu
+- La loi HB 340 de l’Utah s’applique depuis le 7 mai 2025 selon le texte promulgué et la page du Code de l’Utah (Chapter 250, Laws of Utah 2025) ; Grist décrit l’Utah comme le premier État à autoriser le solaire branchable directement sur prise.
+- Selon le texte promulgué, un appareil éligible est un dispositif photovoltaïque mobile d’au plus 1 200 W, raccordé par une prise standard de 120 V, conforme à la version la plus récente du National Electrical Code, certifié par UL ou un laboratoire équivalent reconnu au niveau national, et doté d’un
+- Le texte indique que le fournisseur ne peut exiger ni approbation, ni frais, ni équipement supplémentaire, et que les appareils éligibles ne relèvent pas du net metering ; selon la page de Rocky Mountain Power, les clients ne reçoivent aucune rémunération pour l’électricité qu’ils lui fournissent. L
+- Les sources divergent sur l’existence d’un kit conforme : selon la page de Rocky Mountain Power, aucun fabricant ne semble satisfaire pleinement aux exigences, alors que Hoymiles indique (pv magazine USA, 17 décembre 2026) que CSA Group lui a délivré un certificat UL 3700 au niveau système que Promp
+- Le H.B. 29, déposé pour la session 2027, exigerait à partir du 5 mai 2027 une certification UL 3700 et UL 1741 (ou équivalente), un circuit dédié et l’approbation de l’inspecteur du bâtiment local s’il est adopté ; ce n’est pas du droit en vigueur. Cette page ne constitue pas un conseil juridique ou
+- La loi HB 340 de l’Utah s’applique depuis le 7 mai 2025 et, selon le texte promulgué, exempte les appareils solaires branchables éligibles jusqu’à 1 200 W des conventions de raccordement et des règles de net metering s’ils sont certifiés par UL ou un laboratoire équivalent.
+- En clair : la loi de 2025 est en vigueur ; un fournisseur ne peut exiger ni approbation ni frais, la question ouverte est la certification, et le H.B. 29 ajouterait des règles plus strictes à partir du 5 mai 2027 s’il est adopté ; votre bail ou les documents de votre HOA sont une question distincte.
+- Le HB 340 fixe un plafond de 1 200 W et un test de certification
+- <strong>La loi HB 340 de l’Utah définit un « portable solar generation device » comme un dispositif photovoltaïque mobile d’une puissance maximale d’au plus 1 200 watts, conçu pour être raccordé au réseau électrique d’un bâtiment par une prise de courant alternatif standard de 120 volts, destiné pri
+- Selon le texte, un appareil qui satisfait à ces exigences est exempté des exigences de raccordement de la section 54-15-106 et de l’obligation de conclure une convention de raccordement au titre de la section 54-15-103, et n’est pas soumis aux exigences du programme de net metering. L’appareil doit 
+- Le texte ne contient aucune disposition sur les copropriétés (HOA) ni sur les bailleurs : un bail ou un règlement de copropriété peut donc encore limiter l’emplacement d’un panneau. Ses dispositions sur les fournisseurs visent une « electrical corporation » ; PromptQuorum n’a trouvé aucune précision
+- S’applique selon le texte et la page du Code
+- 1 200 W de puissance maximale
+- Prise standard de 120 V en courant alternatif
+- UL ou laboratoire équivalent reconnu
+- Ne doit pas alimenter le bâtiment en coupure
+- Règles pour le fournisseur
+- Ni approbation, ni frais, ni équipement
+- Exempté de la convention de raccordement
+- <strong>Ceci n’est pas un conseil juridique ou électrique.</strong> Cette page résume des documents publics lus le 23 décembre 2026. Lisez le texte actuel de la loi, et interrogez votre fournisseur, un électricien agréé ou un avocat avant de vous y fier.
+- Les sources divergent sur l’existence d’un kit conforme
+- <strong>La loi HB 340 exige une certification par UL ou par un laboratoire d’essai équivalent reconnu au niveau national ; elle ne cite pas UL 3700.</strong> Selon son communiqué (lu le 23 décembre 2026), UL Solutions a annoncé le 8 janvier 2026 un programme d’essais et de certification du solaire b
+- La page de Rocky Mountain Power sur la production solaire portable (sans date, lue le 23 décembre 2026) indique que, selon son interprétation actuelle du H.B. 340, aucun fabricant ne semble proposer un produit PIPV qui satisfasse pleinement à la fois à la conformité NEC et aux certifications UL exig
+- La page de Utah Clean Energy sur le solaire branchable (sans date, mentionne août 2026) indique que les systèmes vendus dans l’Utah comprennent des composants certifiés UL individuellement, que la certification UL 3700 de systèmes complets n’avait pas encore suivi le processus technique, et qu’un on
+- Le blog d’EcoFlow sur l’Utah (une page de fabricant, lue le 23 décembre 2026) décrit son STREAM Microinverter comme « UL 1741 compliant » et comme actuellement autorisé dans l’Utah et le Maryland. Le HB 340 demande la certification du « portable solar generation device » ; savoir si une certificatio
+- Le H.B. 29 propose pour 2027 une inspection et des conditions UL 3700
+- <strong>Le H.B. 29 (Portable Solar Device Amendments, session 2027, parrain principal Colin W. Jack) permettrait, s’il est adopté, d’installer et d’utiliser un « portable solar generation device » dans l’Utah uniquement s’il satisfait au National Electrical Code et à IEEE 1547, s’il est certifié par
+- Le texte déposé exigerait aussi l’inspection et l’approbation de l’installation par l’inspecteur du bâtiment local, maintiendrait l’interdiction pour le fournisseur d’exiger approbation, frais et équipement supplémentaire, préserverait le pouvoir du fournisseur de couper le service en cas de situati
+- Le tarif résidentiel de l’Utah est de 12,78 cents américains par kWh
+- <strong>L’U.S. Energy Information Administration indique pour l’Utah un prix résidentiel moyen de l’électricité de 12,78 cents américains par kWh en octobre 2026 (données préliminaires, Electric Power Monthly Table 5.6.A, publiée le 22 décembre 2026), contre 13,61 en octobre 2025 (définitif), 18,64 
+- Calcul de PromptQuorum à partir de ces chiffres : 12,78 / 18,64 = 0,69, le tarif de l’Utah est donc inférieur d’environ 31 % à celui des États-Unis ; 12,78 / 32,78 = 0,39, soit environ deux cinquièmes de celui de la Californie ; et 13,61 - 12,78 = 0,83 cent, une baisse d’environ 6 % sur un an. Chaqu
+- Les autres chiffres ne sont pas des mesures de PromptQuorum. KUTV (29 juin 2026) rapportait que le système assemblé par un habitant de l’Utah avait coûté un peu moins de 800 dollars et qu’il estimait son économie à environ un dollar par jour ; KUER (25 mars 2026) citait Jennifer Eden, de Utah Clean 
+- Le solaire branchable est-il légal dans l’Utah en ce moment ?
+- Selon le texte promulgué et la page du Code de l’Utah, le HB 340 s’applique depuis le 7 mai 2025 : les appareils éligibles jusqu’à 1 200 W, certifiés par UL ou un laboratoire équivalent, sont exemptés des conventions de raccordement. Savoir si un produit donné satisfait à l’exigence de certification
+- Peut-être. Le texte promulgué du HB 340 ne contient aucune disposition sur les HOA ni sur les bailleurs ; vérifiez donc votre bail ou le règlement de copropriété avant l’installation. Pour voir comment un autre État traite la question, consultez la page <a href="/fr/prompt-bites/is-balcony-solar-leg
+- Selon le texte promulgué, les appareils éligibles sont exemptés des conventions de raccordement, et le fournisseur ne peut exiger ni approbation, ni frais, ni équipement supplémentaire ; il ne prévoit pas d’obligation de notification. En cas de doute, interrogez votre fournisseur ; le H.B. 29, dans 
+- Ne comptez pas dessus. Le HB 340 prévoit que les appareils éligibles ne sont pas soumis aux exigences du programme de net metering, la page de Rocky Mountain Power indique que les clients ne reçoivent aucune rémunération pour l’électricité qu’ils lui fournissent, et Grist rapporte que la loi interdi
+- La loi exige une certification par UL ou par un laboratoire d’essai équivalent reconnu au niveau national et ne cite pas de norme précise. UL 3700 est la norme sur laquelle repose le programme annoncé par UL Solutions le 8 janvier 2026 ; le H.B. 29, dans sa version déposée, citerait UL 3700 et UL 17
+- Puis-je acheter aujourd’hui un kit solaire branchable qui satisfait au test de certification de l’Utah ?
+- Les sources divergent. Selon la page de Rocky Mountain Power, aucun fabricant ne semble satisfaire pleinement aux exigences, et Hoymiles indique (pv magazine USA, 17 décembre 2026) que CSA Group lui a délivré un certificat UL 3700 au niveau système. PromptQuorum n’a pas vu le certificat et n’a évalu
+- L’Utah modifie-t-il sa loi sur le solaire branchable en 2027 ?
+- Un projet de loi, le H.B. 29 (Portable Solar Device Amendments), a été déposé pour la session générale 2027. Son texte déposé ajouterait à partir du 5 mai 2027 une certification UL 3700 et UL 1741, un circuit dédié et l’approbation de l’inspecteur du bâtiment local s’il est adopté ; PromptQuorum n’a
+- Ai-je besoin d’un électricien ou d’un circuit dédié en Utah ?
+- Le texte promulgué du HB 340 ne contient aucune exigence d’électricien, de permis ou de circuit dédié, et Rep. Ray Ward a dit à KUTV qu’il voulait que l’on puisse brancher un panneau sans électricien, sans conseil municipal et sans autorisation. KUER rapportait le 25 mars 2026 que la bonne pratique 
+- [Législature de l’Utah : H.B. 340 Solar Power Amendments, texte promulgué](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — définition, exemptions, exigences, entrée en vigueur, lu le 23 décembre 2026
+- [Code de l’Utah 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — texte de la section, « Effective 5/7/2025 », note du chapitre, lu le 23 décembre 2026
+- [Législature de l’Utah : H.B. 29 Portable Solar Device Amendments, version déposée](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — modifications proposées pour 2027, lu le 23 décembre 2026
+- [Gouverneur de l’Utah : liste des projets de loi](https://governor.utah.gov/bills/) — place le H.B. 340 au 25 mars 2025, lu le 23 décembre 2026
+- [Rocky Mountain Power : portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — page du fournisseur, sans date, lue le 23 décembre 2026
+- [Grist : How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — reportage du 21 avril 2026 sur la loi, la position du fournisseur et l’état des certifications
+- [KUTV : Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 29 juin 2026, mis à jour le 4 juillet
+- [KUER : DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 25 mars 2026
+- [IEEE Spectrum : Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 20 juillet 2026, mis à jour les 21 et 24 juillet
+- [InsideEVs : plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — note de correction sur la certification UL
+- [pv magazine USA : Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 décembre 2026
+- [Utah Clean Energy : What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — page sans date, lue le 23 décembre 2026
+- [EcoFlow : Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — page de fabricant, lue le 23 décembre 2026
+- [U.S. Energy Information Administration : Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — prix résidentiel d’octobre 2026, publié le 22 décembre 2026
+- 条文によると、ユタ州HB 340は2025年5月7日から適用。1,200Wまでのプラグイン式ソーラーは電力会社の承認が不要で、UL等の認証が必要。H.B. 29で変わる可能性があります。
+- <strong>ユタ州のHB 340は2025年5月7日から適用されています。成立版の条文によると、要件を満たす1,200Wまでのプラグイン式機器は、ULまたは同等の試験機関の認証があれば系統連系契約が免除されます。2027年の法案H.B. 29は変更を提案しています。</strong>
+- HB 340は1,200Wの上限と認証要件を定めている
+- H.B. 29は2027年に検査とUL 3700の条件を提案している
+- ユタ州の家庭用電気料金は1kWhあたり12.78セント
+- 施行済みで、2027年に向けた変更案があります。ユタ州HB 340（Solar Power Amendments）の成立版の条文とユタ州法54-15-601のページによると、同法は2025年5月7日から適用されています。120Vの標準コンセントに接続する1,200W以下の「portable solar generation device」で、Underwriters Laboratoriesまたは全国的に認められた同等の試験機関の認証を受けたものは、系統連系契約とネットメータリング制度の規則が免除されます。2027年会期に提出されたH.B. 29は、可決された場合、2027年5月5日から検査、
+- 状況：2025年5月7日から適用（成立版の条文、ユタ州法ページの「Effective 5/7/2025」）。H.B. 29は提案段階で、PromptQuorumは2026年12月23日時点で可決の記録を見つけていません
+- 機器：120Vの標準コンセントで1,200Wまで、最新のNational Electrical Codeに適合し、ULまたは同等の機関の認証を受けたもの。電力会社は承認、手数料、追加機器を求められません
+- 認証：Rocky Mountain Powerのページによると、要件を完全に満たす製造元は見当たらないとのこと。HoymilesはCSA GroupからシステムレベルのUL 3700証明書を得たと述べています（pv magazine USA、2026年12月17日）が、PromptQuorumは証明書を見ていません
+- ユタ州のHB 340は、成立版の条文とユタ州法のページ（Chapter 250, Laws of Utah 2025）によると2025年5月7日から適用されています。Gristはユタ州を、ソーラーシステムを壁のコンセントに直接つなぐことを認めた最初の州と説明しています。
+- 成立版の条文によると、要件を満たす機器とは、120Vの標準コンセントで接続する1,200W以下の可搬式太陽光発電機器で、最新のNational Electrical Codeに適合し、ULまたは全国的に認められた同等の試験機関の認証を受け、停電時に建物へ送電しない機能を備えたものです。
+- 条文は、電力会社が承認、手数料、追加機器を求めることはできず、要件を満たす機器はネットメータリングの対象外だとしています。Rocky Mountain Powerのページは、同社に送った電力に対して顧客への補償はないと述べています。条文に通知義務や、HOA・賃貸人に関する規定はありません。
+- 適合キットが存在するかは情報源で見解が分かれます。Rocky Mountain Powerのページは、要件を完全に満たす製造元は見当たらないとしている一方、HoymilesはCSA GroupからシステムレベルのUL 3700証明書を得たと述べています（pv magazine USA、2026年12月17日）。PromptQuorumはその証明書を見ていません。
+- 2027年会期に提出されたH.B. 29は、可決された場合、2027年5月5日からUL 3700とUL 1741（または同等）の認証、専用回路、地元の建築検査官の承認を求める内容で、現行法ではありません。このページは法的助言でも電気工事の助言でもありません。
+- ユタ州のHB 340は2025年5月7日から適用されており、成立版の条文によると、要件を満たす1,200W以下のプラグイン式ソーラー機器は、ULまたは同等の機関の認証があれば系統連系契約とネットメータリングの規則が免除されます。
+- わかりやすく言うと、2025年の法律は施行されており、電力会社は承認も手数料も求められません。未解決なのは認証の問題で、H.B. 29が可決されれば2027年5月5日からより厳しい規則が加わります。賃貸契約やHOAの規約は別の問題です。
+- HB 340は1,200Wの上限と認証要件を定めている
+- <strong>ユタ州のHB 340は「portable solar generation device」を、最大出力1,200ワット以下の可搬式太陽光発電機器で、120ボルトの標準交流コンセントで建物の電気系統に接続するよう設計され、主に顧客の電力使用量の一部を相殺する目的で、最新のNational Electrical Codeに適合し、Underwriters Laboratoriesまたは全国的に認められた同等の試験機関の認証を受けたものと定義しています。</strong>PromptQuorumは2026年12月23日に、成立版の条文、ユタ州法54-15-601のページ、知事の法案リ
+- 条文によると、これらの要件を満たす機器は、54-15-106条の系統連系要件と54-15-103条に基づく連系契約の締結が免除され、ネットメータリング制度の要件の対象外です。機器には、停電時にシステムが建物の電気系統へ送電することを防ぐ装置または機能が必要です。電気事業者（「electrical corporation」）は、顧客にシステムの設置・使用前の承認取得、関連する手数料や料金の支払い、システムに組み込まれたもの以外の制御装置や機器の設置を求めることができず、そのような機器による損害や傷害について責任を負いません。条文に通知義務はありません。
+- 条文にはHOAや賃貸人に関する規定がないため、賃貸契約やHOAの合意によって、パネルを設置できる場所が制限される可能性は残ります。電力会社に関する規定は「electrical corporation」向けに書かれており、市営の電力事業者や協同組合にどう適用されるかについて、PromptQuorumは記述を見つけられませんでした。電力会社に確認してください。施行日は2025年5月7日で、知事の法案リストはH.B. 340を2025年3月25日の項目に載せています。ユタ州法ページは54-15-601条について「Enacted by Chapter 250, 2025 General Session
+- <strong>これは法的助言でも電気工事の助言でもありません。</strong>このページは2026年12月23日に読み取った公開文書の要約です。頼る前に、現行の条文を読み、電力会社、有資格の電気工事士、または弁護士に相談してください。
+- <strong>HB 340はULまたは全国的に認められた同等の試験機関による認証を求めており、UL 3700という名称は挙げていません。</strong>UL Solutionsはプレスリリース（2026年12月23日に読み取り）で、2026年1月8日にUL 3700に基づくプラグイン式ソーラーの試験・認証プログラムを発表したと述べています。
+- Rocky Mountain Powerの可搬式太陽光発電のページ（日付なし、2026年12月23日に読み取り）は、H.B. 340の現在の解釈では、NECへの適合と必要なUL認証の両方を完全に満たすPIPV製品の製造元は見当たらないとし（「there does not appear to be any manufacturer whose PIPV product fully meets both applicable NEC compliance and the required UL certifications」）、顧客に製造元へ適合を確認するよう求めています。Gristは2026年4
+- Utah Clean Energyのプラグイン式ソーラーのページ（日付なし、2026年8月に言及）は、ユタ州で販売されているシステムには個別にUL認証を受けた部品が含まれること、システム全体のUL 3700認証はまだ技術的なプロセスを経ていないこと、プラグイン式マイクロインバーター1機種（Hoymiles HiFlow Pro LV 120V 360W）がUL 3700に適合していると述べています。pv magazine USAは2026年12月17日に、HoymilesがOSHA認定のNationally Recognized Testing Laboratoryと同誌が説明するCSA Gr
+- EcoFlowのユタ州に関するブログ（メーカーのページ、2026年12月23日に読み取り）は、同社のSTREAM Microinverterについて、「UL 1741 compliant」であり、現在ユタ州とメリーランド州で使用が認められていると説明しています。HB 340が求めるのは「portable solar generation device」の認証です。部品のUL 1741認証がその要件を満たすかは、製造元、試験機関、弁護士が判断すべき問題で、PromptQuorumはどの製品も評価していません。
+- <strong>実際の機器を比較しますか？</strong><a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国の家庭用蓄電池の最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシス
+- H.B. 29は2027年に検査とUL 3700の条件を提案している
+- <strong>H.B. 29（Portable Solar Device Amendments、2027年会期、主提案者Colin W. Jack）は、可決された場合、「portable solar generation device」をユタ州で設置・使用できる条件を、National Electrical CodeとIEEE 1547に適合し、全国的に認められた試験機関によるUL 3700とUL 1741または同等の規格の認証を受け、専用の分岐回路（「dedicated electrical branch circuit」）に接続されたものに限定します。</strong>PromptQuo
+- 提出版はまた、地元の建築検査官による設置の検査と承認を求め、電力会社が承認、手数料、追加機器を求めることの禁止を維持し、安全でない状態があれば電力会社がサービスを停止できる権限を残し、適合に関する虚偽の表示を不当な取引行為とし、機器が要件を満たさないと知っていた、または知る理由があった販売者に対して、負傷した人が訴訟を起こせるようにします。施行は2027年5月5日とされ、委員会注記によると、Public Utilities, Energy, and Technology Interim Committeeが賛成10、反対5、欠席3で推奨しました。PromptQuorumは法案の状況ページを読み
+- ユタ州の家庭用電気料金は1kWhあたり12.78セント
+- <strong>米国エネルギー情報局（EIA）は、ユタ州の家庭用電気料金の平均を2026年10月に1kWhあたり12.78セント（速報値、Electric Power Monthly Table 5.6.A、2026年12月22日公表）としており、2025年10月（確定値）は13.61セント、全米は18.64セント、カリフォルニア州は32.78セントです。</strong>
+- これらの数字からのPromptQuorumの計算は次のとおりです。12.78 / 18.64 = 0.69で、ユタ州の料金は全米より約31%低くなります。12.78 / 32.78 = 0.39で、カリフォルニア州の約5分の2です。13.61 - 12.78 = 0.83セントで、前年より約6%低下しています。系統から買う代わりに家庭で使う機器の1kWhは約12.78セントに相当するため、1か月に50kWh（説明のための切りのよい数字で、測定値でも予測でもありません）なら50 x 0.1278ドル = 6.39ドルに相当します。価格は米ドル表記です。日本での価格は地域や販売店によって異なります
+- それ以外の数字はPromptQuorumの測定値ではありません。KUTV（2026年6月29日）は、ユタ州の住民が組み立てたシステムの費用は800ドルをわずかに下回り、1日あたり約1ドルの節約と見込んでいると報じました。KUER（2026年3月25日）は、Utah Clean EnergyのJennifer Eden氏が、価格にばらつきがあるため回収期間は長く、最長20年になることもあると述べたと伝えました。
+- 成立版の条文とユタ州法のページによると、HB 340は2025年5月7日から適用されており、要件を満たす1,200W以下でULまたは同等の機関の認証を受けた機器は、系統連系契約が免除されます。特定の製品が認証要件を満たすかどうかは別の問題です。これは法的助言ではありません。
+- ユタ州でHOAはバルコニーソーラーを禁止できますか？
+- その可能性はあります。HB 340の成立版の条文にはHOAや賃貸人に関する規定がないため、設置前に賃貸契約やHOAの規約を確認してください。他の州の扱いは<a href="/ja/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">コロラド州のバルコニーソーラー法</a>のページで確認できます。
+- ユタ州で電力会社にシステムを登録する必要はありますか？
+- 成立版の条文によると、要件を満たす機器は連系契約が免除され、電力会社は承認、手数料、追加機器を求められません。通知義務の規定もありません。不明な点は電力会社に確認してください。H.B. 29の提出版は、地元の建築検査官の承認を加えるものです。
+- 期待しないでください。HB 340は、要件を満たす機器をネットメータリング制度の要件の対象外とし、Rocky Mountain Powerのページは同社に送った電力に対して顧客への補償はないと述べています。Gristは、この法律により所有者は系統に送った電力への支払いを求められないと報じています。
+- 法律はULまたは全国的に認められた同等の試験機関の認証を求めていますが、特定の規格名は挙げていません。UL 3700は、UL Solutionsが2026年1月8日に発表したプログラムの基になっている規格です。H.B. 29の提出版は、可決された場合、2027年5月5日からUL 3700とUL 1741または同等の規格を挙げることになります。購入する製品の証明書または認証機関のディレクトリ登録を確認してください。
+- ユタ州の認証要件を満たすプラグイン式ソーラーキットを今買えますか？
+- 情報源で見解が分かれます。Rocky Mountain Powerのページは、要件を完全に満たす製造元は見当たらないとしており、HoymilesはCSA GroupからシステムレベルのUL 3700証明書を得たと述べています（pv magazine USA、2026年12月17日）。PromptQuorumは証明書を見ておらず、どの製品も評価していません。
+- ユタ州は2027年にプラグイン式ソーラーの法律を変えますか？
+- 法案H.B. 29（Portable Solar Device Amendments）が2027年の通常会期に提出されました。提出版は、可決された場合、2027年5月5日からUL 3700とUL 1741の認証、専用回路、地元の建築検査官の承認を加えます。PromptQuorumは2026年12月23日時点で可決の記録を見つけていません。
+- HB 340の成立版の条文に、電気工事士、許可、専用回路の要件はなく、Ray Ward議員はKUTVに、電気工事士も市議会も許可も不要でパネルを差し込めることが意図だったと述べました。KUERは2026年3月25日に、専用回路がベストプラクティスだと報じ、H.B. 29の提出版はそれを求めています。有資格の電気工事士に相談してください。これは電気工事の助言ではありません。
+- [ユタ州議会：H.B. 340 Solar Power Amendments、成立版](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 定義、免除、要件、施行日、2026年12月23日に読み取り
+- [ユタ州法 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — 条文、「Effective 5/7/2025」、章の注記、2026年12月23日に読み取り
+- [ユタ州議会：H.B. 29 Portable Solar Device Amendments、提出版](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — 2027年の変更案、2026年12月23日に読み取り
+- [ユタ州知事：法案](https://governor.utah.gov/bills/) — H.B. 340を2025年3月25日の項目に掲載、2026年12月23日に読み取り
+- [Rocky Mountain Power：portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — 電力会社のページ、日付なし、2026年12月23日に読み取り
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — 法律、電力会社の立場、認証の状況に関する2026年4月21日の記事
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 2026年6月29日、7月4日更新
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 2026年3月25日
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 2026年7月20日、7月21日と24日に更新
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — UL認証に関する訂正注記
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 2026年12月17日
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — 日付なしのページ、2026年12月23日に読み取り
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — メーカーのページ、2026年12月23日に読み取り
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — 2026年10月の家庭用料金、2026年12月22日公表
+- 据条文，犹他州HB 340自2025年5月7日起适用：1,200瓦以内的插电式太阳能无需电力公司批准，需UL或等效实验室认证。H.B. 29可能带来变化。
+- <strong>犹他州HB 340自2025年5月7日起适用：据通过版条文，符合要求、功率不超过1,200瓦的插电式设备，如经UL或等效实验室认证，可免于并网协议；2027年的H.B. 29法案提议作出修改。</strong>
+- H.B. 29提议2027年增加检查和UL 3700条件
+- 已生效，2027年有修改提案。据犹他州HB 340（Solar Power Amendments）通过版条文和犹他州法典第54-15-601条页面，该法自2025年5月7日起适用：接入标准120伏插座、功率不超过1,200瓦，并经Underwriters Laboratories或全国认可的同等检测实验室认证的“portable solar generation device”，免于并网协议和净计量计划规则。为2027年会期提交的H.B. 29若获通过，将自2027年5月5日起增加检查、专用回路和UL 3700条件。这不构成法律意见。
+- 状态：自2025年5月7日起适用（通过版条文；州法典页面标注“Effective 5/7/2025”）；H.B. 29只是提案，PromptQuorum在2026年12月23日未找到其获通过的记录
+- 设备：标准120伏插座上最高1,200瓦，符合最新版National Electrical Code，经UL或等效实验室认证；电力公司不得要求批准、收费或加装设备
+- 认证：据Rocky Mountain Power页面，似乎没有制造商完全满足要求；Hoymiles称已获CSA Group出具的系统级UL 3700证书（pv magazine USA，2026年12月17日），PromptQuorum未见该证书
+- 据通过版条文和犹他州法典页面（Chapter 250, Laws of Utah 2025），犹他州HB 340自2025年5月7日起适用；Grist称犹他州是第一个允许将太阳能系统直接插入墙上插座的州。
+- 据通过版条文，符合要求的设备是接入标准120伏插座、功率不超过1,200瓦的移动式光伏设备，符合最新版National Electrical Code，经UL或全国认可的同等检测实验室认证，并具备停电时不向建筑供电的功能。
+- 条文称电力公司不得要求批准、收费或加装设备，符合要求的设备不适用净计量；Rocky Mountain Power页面称客户向其输送的电力得不到补偿。条文没有通知义务，也没有关于HOA或房东的规定。
+- 各来源对是否已有合规套件看法不一：据Rocky Mountain Power页面，似乎没有制造商完全满足要求，而Hoymiles称CSA Group已向其出具系统级UL 3700证书（pv magazine USA，2026年12月17日），PromptQuorum未见该证书。
+- 为2027年会期提交的H.B. 29若获通过，将自2027年5月5日起要求UL 3700和UL 1741（或同等）认证、专用回路及当地建筑检查员批准；它不是现行法律。本页不构成法律或电气方面的建议。
+- 犹他州HB 340自2025年5月7日起适用，据通过版条文，符合要求、功率不超过1,200瓦的插电式太阳能设备如经UL或等效实验室认证，可免于并网协议和净计量规则。
+- 简单说：2025年的法律已经生效，电力公司不得要求批准或收费；悬而未决的是认证问题，H.B. 29若获通过，将自2027年5月5日起增加更严格的规则；租赁合同或HOA文件是另一回事。
+- <strong>犹他州HB 340将“portable solar generation device”定义为最大功率不超过1,200瓦的移动式光伏设备，设计为通过标准120伏交流插座接入建筑电气系统，主要用于抵消客户的部分用电量，符合最新版National Electrical Code，并经Underwriters Laboratories或全国认可的同等检测实验室认证。</strong>PromptQuorum于2026年12月23日读取了通过版条文、犹他州法典第54-15-601条页面和州长的法案清单。
+- 据条文，符合这些要求的设备免于第54-15-106条的并网要求和第54-15-103条规定的签订并网协议的义务，也不适用净计量计划的要求。设备必须带有在停电时防止系统向建筑电气系统供电的装置或功能。电力公司（“electrical corporation”）不得要求客户在安装或使用系统前获得其批准，不得要求支付与之相关的任何费用，也不得要求加装系统内置控制装置或设备之外的任何控制或设备，并且对此类设备造成的损害或伤害不承担责任。条文没有通知义务。
+- 条文没有关于业主委员会（HOA）或房东的规定，因此租赁合同或HOA协议仍可能限制面板的安装位置。其中关于电力公司的规定针对“electrical corporation”撰写；PromptQuorum没有找到它如何适用于市营电力公司或合作社的说明，请向您的电力公司询问。该法自2025年5月7日起生效；州长的法案清单将H.B. 340列在2025年3月25日名下，犹他州法典页面对第54-15-601条标注“Enacted by Chapter 250, 2025 General Session”和“Affected by 63I-1-254 on 1/1/2036”，后一条规定PromptQuo
+- <strong>这不构成法律或电气方面的建议。</strong>本页概述的是2026年12月23日读取的公开文件。依赖前请阅读现行法律条文，并咨询您的电力公司、持证电工或律师。
+- <strong>HB 340要求经UL或全国认可的同等检测实验室认证，并未点名UL 3700。</strong>据UL Solutions的新闻稿（2026年12月23日读取），该公司于2026年1月8日宣布推出基于UL 3700的插电式太阳能测试与认证计划。
+- Rocky Mountain Power关于便携式太阳能发电的页面（无日期，2026年12月23日读取）称，按其目前对H.B. 340的解释，似乎没有哪家制造商的PIPV产品能完全满足适用的NEC合规要求和所需的UL认证（“there does not appear to be any manufacturer whose PIPV product fully meets both applicable NEC compliance and the required UL certifications”），并请客户向制造商确认合规性。Grist在2026年4月21日报道，截至当时尚无插电式系统
+- Utah Clean Energy关于插电式太阳能的页面（无日期，提到2026年8月）称，在犹他州销售的系统包含各自获UL认证的部件，整套系统的UL 3700认证尚未走完技术流程，并称一款插电式微型逆变器Hoymiles HiFlow Pro LV 120V 360W符合UL 3700。pv magazine USA在2026年12月17日报道，Hoymiles称CSA Group（该文称其为经OSHA认可的Nationally Recognized Testing Laboratory）向其出具了首个插电式套件的系统级UL 3700认证，涵盖360至500瓦交流的多个HiFlow Pro型号
+- EcoFlow关于犹他州的博客（制造商页面，2026年12月23日读取）称其STREAM Microinverter“UL 1741 compliant”，并称目前在犹他州和马里兰州获准使用。HB 340要求的是“portable solar generation device”的认证；部件的UL 1741认证是否满足这一要求，应由制造商、实验室和律师判断，PromptQuorum未评估任何产品。
+- <strong>想比较实际硬件？</strong>请查看<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">美国阳台太阳能家用储能电池最新推荐</a>，或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>——它们只是
+- H.B. 29提议2027年增加检查和UL 3700条件
+- <strong>H.B. 29（Portable Solar Device Amendments，2027年会期，主提案人Colin W. Jack）若获通过，将只允许符合National Electrical Code和IEEE 1547、经全国认可的检测实验室按UL 3700及UL 1741或同等标准认证、并接入专用分支回路（“dedicated electrical branch circuit”）的“portable solar generation device”在犹他州安装和使用。</strong>PromptQuorum于2026年12月23日读取了提交版（页眉日期12-04）。
+- 提交版还将要求当地建筑检查员检查并批准安装，继续禁止电力公司要求批准、收费和加装设备，保留电力公司因不安全状况终止供电的权力，把虚假的合规声明视为欺骗性交易行为，并允许受伤者对明知或有理由知道设备不合规的卖方提起诉讼。其生效日期为2027年5月5日；其委员会备注称，Public Utilities, Energy, and Technology Interim Committee以10票赞成、5票反对、3票缺席推荐了该法案。PromptQuorum无法读取法案状态页面，在2026年12月23日也未找到获通过的记录，因此最终文本（如有）可能不同。在新法律生效之前，现行条文仍是HB 340。
+- <strong>美国能源信息署（EIA）给出的犹他州居民平均电价为2026年10月每千瓦时12.78美分（初步数据，Electric Power Monthly Table 5.6.A，2026年12月22日发布），2025年10月（最终数据）为13.61美分，全美为18.64美分，加利福尼亚州为32.78美分。</strong>
+- PromptQuorum根据这些数字的计算如下：12.78 / 18.64 = 0.69，因此犹他州电价约比全美低31%；12.78 / 32.78 = 0.39，约为加州的五分之二；13.61 - 12.78 = 0.83美分，比上年约下降6%。设备发出并在家中使用的每千瓦时电，可替代约12.78美分的电网购电，因此一个月50千瓦时（为说明而取的整数，不是测量值或预测）可替代50 x 0.1278美元 = 6.39美元。
+- 其他数字不是PromptQuorum的测量值。KUTV（2026年6月29日）报道，一位犹他州居民自行组装的系统花费略低于800美元，他估计每天约节省一美元；KUER（2026年3月25日）引述Utah Clean Energy的Jennifer Eden称，由于价格不一，回本期仍然较长，可能长达20年。
+- 据通过版条文和犹他州法典页面，HB 340自2025年5月7日起适用：符合要求、功率不超过1,200瓦并经UL或等效实验室认证的设备免于并网协议。某个具体产品是否满足认证要求则是另一个问题。这不构成法律意见。
+- 有可能。HB 340通过版条文没有关于HOA或房东的规定，因此安装前请查看租赁合同或HOA规章。想了解其他州如何处理，请参阅<a href="/zh/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">科罗拉多州阳台太阳能法律</a>页面。
+- 据通过版条文，符合要求的设备免于并网协议，电力公司不得要求批准、收费或加装设备；条文没有通知义务。如有疑问请询问您的电力公司；H.B. 29提交版将增加当地建筑检查员的批准。
+- 请不要指望。HB 340规定符合要求的设备不适用净计量计划的要求，Rocky Mountain Power页面称客户向其输送的电力得不到补偿，Grist报道该法律使业主无法要求为输送到电网的电力付款。
+- 法律要求经UL或全国认可的同等检测实验室认证，并未点名具体标准。UL 3700是UL Solutions于2026年1月8日宣布的计划所依据的标准；H.B. 29提交版若获通过，将自2027年5月5日起点名UL 3700和UL 1741或同等标准。请查找您想购买的产品的证书或认证机构目录条目。
+- 现在能买到满足犹他州认证要求的插电式太阳能套件吗？
+- 各来源看法不一。据Rocky Mountain Power页面，似乎没有制造商完全满足要求，而Hoymiles称CSA Group已向其出具系统级UL 3700证书（pv magazine USA，2026年12月17日）。PromptQuorum未见该证书，也未评估任何产品。
+- 一项法案H.B. 29（Portable Solar Device Amendments）已为2027年常规会期提交。其提交版若获通过，将自2027年5月5日起增加UL 3700和UL 1741认证、专用回路及当地建筑检查员的批准；PromptQuorum在2026年12月23日未找到获通过的记录。
+- HB 340通过版条文没有关于电工、许可或专用回路的要求，Ray Ward议员对KUTV表示，立法意图是让人无需电工、市议会或许可即可插上面板。KUER在2026年3月25日报道，专用回路是最佳做法，H.B. 29提交版将予以要求。请咨询持证电工；这不构成电气方面的建议。
+- [犹他州立法机构：H.B. 340 Solar Power Amendments，通过版](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 定义、豁免、要求、生效日期，2026年12月23日读取
+- [犹他州法典 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — 条文、“Effective 5/7/2025”、章节备注，2026年12月23日读取
+- [犹他州立法机构：H.B. 29 Portable Solar Device Amendments，提交版](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — 2027年的修改提案，2026年12月23日读取
+- [犹他州州长：法案](https://governor.utah.gov/bills/) — 将H.B. 340列在2025年3月25日名下，2026年12月23日读取
+- [Rocky Mountain Power：portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — 电力公司页面，无日期，2026年12月23日读取
+- [UL Solutions：插电式太阳能测试与认证框架](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — 基于UL 3700的计划，2026年1月8日宣布
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — 2026年4月21日关于该法律、电力公司立场和认证状况的报道
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 2026年6月29日，7月4日更新
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 2026年3月25日
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 2026年7月20日，7月21日和24日更新
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — 关于UL认证的更正说明
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 2026年12月17日
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — 无日期页面，2026年12月23日读取
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — 制造商页面，2026年12月23日读取
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — 2026年10月居民电价，2026年12月22日发布
+- Según el texto, la HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación de la eléctrica, con certificación UL.
+- <strong>La HB 340 de Utah rige desde el 7 de mayo de 2025: según el texto aprobado, los dispositivos enchufables conformes de hasta 1200 W están exentos del acuerdo de interconexión si los certifica UL o un laboratorio equivalente; el H.B. 29 de 2027 propone cambios.</strong>
+- La HB 340 fija un tope de 1200 W y una prueba de certificación
+- Las fuentes discrepan sobre si existe un kit conforme
+- El H.B. 29 propone para 2027 inspección y condiciones UL 3700
+- La tarifa residencial de Utah es de 12,78 centavos por kWh
+- En vigor, con un cambio propuesto para 2027. Según el texto aprobado de la ley HB 340 de Utah (Solar Power Amendments) y la página del Código de Utah para la sección 54-15-601, la ley rige desde el 7 de mayo de 2025: un «portable solar generation device» de hasta 1200 W, conectado a una toma estánda
+- Estado: rige desde el 7 de mayo de 2025 (texto aprobado; página del Código de Utah «Effective 5/7/2025»); el H.B. 29 es una propuesta, y PromptQuorum no encontró ningún registro de aprobación el 23 de diciembre de 2026
+- Dispositivo: hasta 1200 W en una toma estándar de 120 V, conforme al National Electrical Code, certificado por UL o un laboratorio equivalente; la eléctrica no puede exigir aprobación, tarifas ni equipos adicionales
+- Certificación: según la página de Rocky Mountain Power, ningún fabricante parece cumplir plenamente los requisitos; Hoymiles afirma (pv magazine USA, 17 de diciembre de 2026) tener un certificado UL 3700 a nivel de sistema de CSA Group que PromptQuorum no ha visto
+- La ley HB 340 de Utah rige desde el 7 de mayo de 2025 según el texto aprobado y la página del Código de Utah (Chapter 250, Laws of Utah 2025); Grist describe a Utah como el primer estado que permite enchufar sistemas solares directamente a las tomas de corriente.
+- Según el texto aprobado, un dispositivo que cumple es un dispositivo fotovoltaico móvil de hasta 1200 W que se conecta mediante una toma estándar de 120 V, cumple la versión más reciente del National Electrical Code, está certificado por UL o por un laboratorio equivalente reconocido a nivel naciona
+- El texto dice que la eléctrica no puede exigir aprobación, tarifas ni equipos adicionales, y que los dispositivos que cumplen no están sujetos al net metering; la página de Rocky Mountain Power indica que los clientes no reciben compensación por la energía que le entregan. El texto no establece obli
+- Las fuentes discrepan sobre si existe un kit conforme: según la página de Rocky Mountain Power, ningún fabricante parece cumplir plenamente los requisitos, mientras que Hoymiles afirma (pv magazine USA, 17 de diciembre de 2026) que CSA Group le emitió un certificado UL 3700 a nivel de sistema que Pr
+- El H.B. 29, presentado para la sesión de 2027, exigiría desde el 5 de mayo de 2027 certificación UL 3700 y UL 1741 (o equivalente), un circuito dedicado y la aprobación del inspector de obras local si se aprueba; no es ley vigente. Esta página no es asesoría jurídica ni eléctrica.
+- La ley HB 340 de Utah rige desde el 7 de mayo de 2025 y, según el texto aprobado, exime a los dispositivos solares enchufables que cumplen los requisitos, de hasta 1200 W, de los acuerdos de interconexión y de las reglas de net metering si los certifica UL o un laboratorio equivalente.
+- En palabras sencillas: la ley de 2025 está en vigor; una eléctrica no puede exigir aprobación ni tarifas, la cuestión abierta es la certificación, y el H.B. 29 añadiría reglas más estrictas desde el 5 de mayo de 2027 si se aprueba; tu contrato de alquiler o los documentos de tu HOA son otra cuestión
+- La HB 340 fija un tope de 1200 W y una prueba de certificación
+- <strong>La ley HB 340 de Utah define un «portable solar generation device» como un dispositivo fotovoltaico móvil con una potencia máxima de no más de 1200 vatios, diseñado para conectarse al sistema eléctrico de un edificio mediante una toma estándar de corriente alterna de 120 voltios, destinado p
+- Según el texto, un dispositivo que cumple estos requisitos está exento de los requisitos de interconexión de la sección 54-15-106 y de la obligación de firmar un acuerdo de interconexión conforme a la sección 54-15-103, y no está sujeto a los requisitos del programa de net metering. El dispositivo d
+- El texto no contiene disposiciones sobre comunidades de propietarios (HOA) ni sobre arrendadores, así que un contrato de alquiler o un acuerdo de la HOA aún puede limitar dónde montar un panel. Sus disposiciones sobre las eléctricas están redactadas para una «electrical corporation»; PromptQuorum no
+- Rige según el texto y la página del Código
+- Potencia máxima de 1200 W
+- Toma estándar de 120 V en corriente alterna
+- UL o laboratorio equivalente reconocido
+- No debe energizar el edificio en un apagón
+- Sin aprobación, tarifa ni equipo adicional
+- Exento de firmar un acuerdo
+- <strong>Esto no es asesoría jurídica ni eléctrica.</strong> Esta página resume documentos públicos leídos el 23 de diciembre de 2026. Lee el texto vigente de la ley y consulta a tu eléctrica, a un electricista con licencia o a un abogado antes de confiar en ella.
+- Las fuentes discrepan sobre si existe un kit conforme
+- <strong>La ley HB 340 exige certificación por UL o por un laboratorio de pruebas equivalente reconocido a nivel nacional; no nombra UL 3700.</strong> Según su comunicado (leído el 23 de diciembre de 2026), UL Solutions anunció el 8 de enero de 2026 un programa de pruebas y certificación para solar e
+- La página de Rocky Mountain Power sobre generación solar portátil (sin fecha, leída el 23 de diciembre de 2026) dice que, según su interpretación actual del H.B. 340, ningún fabricante parece ofrecer un producto PIPV que cumpla plenamente tanto la conformidad con el NEC como las certificaciones UL e
+- La página de Utah Clean Energy sobre solar enchufable (sin fecha; menciona agosto de 2026) dice que los sistemas vendidos en Utah incluyen componentes certificados por UL de forma individual, que la certificación UL 3700 de sistemas completos aún no había pasado por el proceso técnico, y que un micr
+- El blog de EcoFlow sobre Utah (una página de fabricante, leída el 23 de diciembre de 2026) describe su STREAM Microinverter como «UL 1741 compliant» y como permitido actualmente en Utah y Maryland. La HB 340 pide la certificación del «portable solar generation device»; si una certificación UL 1741 d
+- El H.B. 29 propone para 2027 inspección y condiciones UL 3700
+- <strong>El H.B. 29 (Portable Solar Device Amendments, sesión de 2027, patrocinador principal Colin W. Jack) permitiría, si se aprueba, instalar y usar un «portable solar generation device» en Utah solo si cumple el National Electrical Code e IEEE 1547, está certificado por un laboratorio de pruebas 
+- El texto presentado exigiría también la inspección y aprobación de la instalación por el inspector de obras local, mantendría la prohibición de que la eléctrica exija aprobación, tarifas y equipos adicionales, conservaría la facultad de la eléctrica de cortar el servicio por una condición insegura, 
+- La tarifa residencial de Utah es de 12,78 centavos por kWh
+- <strong>La U.S. Energy Information Administration indica para Utah un precio residencial medio de la electricidad de 12,78 centavos por kWh en octubre de 2026 (datos preliminares, Electric Power Monthly Table 5.6.A, publicada el 22 de diciembre de 2026), frente a 13,61 en octubre de 2025 (definitivo
+- Cálculo de PromptQuorum a partir de esas cifras: 12,78 / 18,64 = 0,69, así que la tarifa de Utah es aproximadamente un 31 % inferior a la de EE. UU.; 12,78 / 32,78 = 0,39, unas dos quintas partes de la de California; y 13,61 - 12,78 = 0,83 centavos, una bajada de alrededor del 6 % respecto al año an
+- Las demás cifras no son mediciones de PromptQuorum. KUTV (29 de junio de 2026) informó de que el sistema armado por un residente de Utah costó poco menos de 800 dólares y de que él calculaba un ahorro de alrededor de un dólar al día; KUER (25 de marzo de 2026) citó a Jennifer Eden, de Utah Clean Ene
+- ¿Es legal ahora el solar enchufable en Utah?
+- Según el texto aprobado y la página del Código de Utah, la HB 340 rige desde el 7 de mayo de 2025: los dispositivos que cumplen los requisitos, de hasta 1200 W y certificados por UL o un laboratorio equivalente, están exentos de los acuerdos de interconexión. Si un producto concreto cumple la prueba
+- Posiblemente. El texto aprobado de la HB 340 no contiene disposiciones sobre HOA ni arrendadores, así que revisa tu contrato de alquiler o el reglamento de la HOA antes de instalar. Para ver cómo lo trata otro estado, consulta la página <a href="/es/prompt-bites/is-balcony-solar-legal-colorado" clas
+- Según el texto aprobado, los dispositivos que cumplen están exentos de acuerdos de interconexión y la eléctrica no puede exigir aprobación, tarifas ni equipos adicionales; no establece obligación de notificación. Si tienes dudas, pregunta a tu eléctrica; el H.B. 29, en su versión presentada, añadirí
+- No cuentes con ello. La HB 340 establece que los dispositivos que cumplen no están sujetos a los requisitos del programa de net metering, la página de Rocky Mountain Power indica que los clientes no reciben compensación por la energía que le entregan, y Grist informa de que la ley impide a los propi
+- La ley exige certificación por UL o por un laboratorio de pruebas equivalente reconocido a nivel nacional y no nombra una norma concreta. UL 3700 es la norma en la que se basa el programa que UL Solutions anunció el 8 de enero de 2026; el H.B. 29, en su versión presentada, nombraría UL 3700 y UL 174
+- ¿Puedo comprar hoy un kit solar enchufable que cumpla la prueba de certificación de Utah?
+- Las fuentes discrepan. Según la página de Rocky Mountain Power, ningún fabricante parece cumplir plenamente los requisitos, y Hoymiles afirma (pv magazine USA, 17 de diciembre de 2026) que CSA Group le emitió un certificado UL 3700 a nivel de sistema. PromptQuorum no ha visto el certificado ni ha ev
+- ¿Va a cambiar Utah su ley de solar enchufable en 2027?
+- Un proyecto, el H.B. 29 (Portable Solar Device Amendments), se presentó para la sesión general de 2027. Su texto presentado añadiría desde el 5 de mayo de 2027 certificación UL 3700 y UL 1741, un circuito dedicado y la aprobación del inspector de obras local si se aprueba; PromptQuorum no encontró n
+- ¿Necesito un electricista o un circuito dedicado en Utah?
+- El texto aprobado de la HB 340 no contiene ningún requisito de electricista, permiso o circuito dedicado, y Rep. Ray Ward dijo a KUTV que su intención era que se pudiera enchufar un panel sin electricista, sin consejo municipal y sin permiso. KUER informó el 25 de marzo de 2026 de que la buena práct
+- [Legislatura de Utah: H.B. 340 Solar Power Amendments, texto aprobado](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — definición, exenciones, requisitos, entrada en vigor, leído el 23 de diciembre de 2026
+- [Código de Utah 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — texto de la sección, «Effective 5/7/2025», nota del capítulo, leído el 23 de diciembre de 2026
+- [Legislatura de Utah: H.B. 29 Portable Solar Device Amendments, versión presentada](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — cambios propuestos para 2027, leído el 23 de diciembre de 2026
+- [Gobernador de Utah: proyectos de ley](https://governor.utah.gov/bills/) — sitúa el H.B. 340 bajo el 25 de marzo de 2025, leído el 23 de diciembre de 2026
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — página de la eléctrica, sin fecha, leída el 23 de diciembre de 2026
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — reportaje del 21 de abril de 2026 sobre la ley, la posición de la eléctrica y el estado de las certificaciones
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 29 de junio de 2026, actualizado el 4 de julio
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 25 de marzo de 2026
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 20 de julio de 2026, actualizado el 21 y el 24 de julio
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — nota de corrección sobre la certificación UL
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 de diciembre de 2026
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — página sin fecha, leída el 23 de diciembre de 2026
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — página de fabricante, leída el 23 de diciembre de 2026
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — precio residencial de octubre de 2026, publicado el 22 de diciembre de 2026
+- Segundo o texto, a HB 340 de Utah vale desde 7 de maio de 2025: solar plug-in até 1.200 W, sem aprovação da concessionária, certificação UL ou equivalente.
+- <strong>A HB 340 de Utah vale desde 7 de maio de 2025: segundo o texto aprovado, dispositivos plug-in conformes de até 1.200 W ficam isentos de acordo de interconexão se certificados pela UL ou laboratório equivalente; o H.B. 29, de 2027, propõe mudanças.</strong>
+- A HB 340 fixa o teto de 1.200 W e um teste de certificação
+- As fontes divergem sobre a existência de um kit em conformidade
+- O H.B. 29 propõe para 2027 inspeção e condições da UL 3700
+- A tarifa residencial de Utah é de 12,78 centavos por kWh
+- Em vigor, com uma mudança proposta para 2027. Segundo o texto aprovado da lei HB 340 de Utah (Solar Power Amendments) e a página do Código de Utah para a seção 54-15-601, a lei vale desde 7 de maio de 2025: um «portable solar generation device» de até 1.200 W, ligado a uma tomada padrão de 120 V e c
+- Situação: vale desde 7 de maio de 2025 (texto aprovado; página do Código de Utah «Effective 5/7/2025»); o H.B. 29 é uma proposta, e a PromptQuorum não encontrou registro de aprovação em 23 de dezembro de 2026
+- Dispositivo: até 1.200 W em tomada padrão de 120 V, conforme o National Electrical Code, certificado pela UL ou por laboratório equivalente; a concessionária não pode exigir aprovação, taxas nem equipamentos adicionais
+- Certificação: segundo a página da Rocky Mountain Power, nenhum fabricante parece cumprir plenamente os requisitos; a Hoymiles afirma (pv magazine USA, 17 de dezembro de 2026) ter um certificado UL 3700 de sistema emitido pela CSA Group, que a PromptQuorum não viu
+- A lei HB 340 de Utah vale desde 7 de maio de 2025, segundo o texto aprovado e a página do Código de Utah (Chapter 250, Laws of Utah 2025); a Grist descreve Utah como o primeiro estado a permitir ligar sistemas solares diretamente em tomadas.
+- Segundo o texto aprovado, um dispositivo que cumpre os requisitos é um dispositivo fotovoltaico móvel de até 1.200 W, ligado por uma tomada padrão de 120 V, que atende à versão mais recente do National Electrical Code, é certificado pela UL ou por laboratório equivalente reconhecido nacionalmente e 
+- O texto diz que a concessionária não pode exigir aprovação, taxas nem equipamentos adicionais e que dispositivos que cumprem os requisitos não estão sujeitos ao net metering; a página da Rocky Mountain Power indica que os clientes não recebem compensação pela energia que entregam a ela. O texto não 
+- As fontes divergem sobre a existência de um kit em conformidade: segundo a página da Rocky Mountain Power, nenhum fabricante parece cumprir plenamente os requisitos, enquanto a Hoymiles afirma (pv magazine USA, 17 de dezembro de 2026) que a CSA Group lhe emitiu um certificado UL 3700 de sistema que 
+- O H.B. 29, apresentado para a sessão de 2027, exigiria a partir de 5 de maio de 2027 certificação UL 3700 e UL 1741 (ou equivalente), circuito dedicado e aprovação do inspetor de obras local, se for aprovado; não é lei em vigor. Esta página não é aconselhamento jurídico nem elétrico.
+- A lei HB 340 de Utah vale desde 7 de maio de 2025 e, segundo o texto aprovado, isenta de acordos de interconexão e de regras de net metering os dispositivos solares plug-in que cumprem os requisitos, de até 1.200 W, se certificados pela UL ou por laboratório equivalente.
+- Em palavras simples: a lei de 2025 está em vigor; a concessionária não pode exigir aprovação nem taxas, a questão em aberto é a certificação, e o H.B. 29 acrescentaria regras mais rígidas a partir de 5 de maio de 2027, se for aprovado; o contrato de aluguel ou os documentos do condomínio são outra q
+- A HB 340 fixa o teto de 1.200 W e um teste de certificação
+- <strong>A lei HB 340 de Utah define um «portable solar generation device» como um dispositivo fotovoltaico móvel com potência máxima de até 1.200 watts, projetado para ser ligado ao sistema elétrico de um edifício por uma tomada padrão de corrente alternada de 120 volts, destinado principalmente a c
+- Segundo o texto, um dispositivo que cumpre esses requisitos está isento dos requisitos de interconexão da seção 54-15-106 e da obrigação de assinar um acordo de interconexão conforme a seção 54-15-103, e não está sujeito aos requisitos do programa de net metering. O dispositivo deve ter um dispositi
+- O texto não traz disposições sobre condomínios (HOA) nem sobre locadores, de modo que um contrato de aluguel ou um acordo do condomínio ainda pode limitar onde instalar um painel. As disposições sobre as concessionárias são redigidas para uma «electrical corporation»; a PromptQuorum não encontrou in
+- Vale segundo o texto e a página do Código
+- Potência máxima de 1.200 W
+- Tomada padrão de 120 V em corrente alternada
+- UL ou laboratório equivalente reconhecido
+- Regra de queda de energia
+- Não pode energizar o edifício na queda
+- Regras para a concessionária
+- Sem aprovação, taxa nem equipamento extra
+- Isento de assinar um acordo
+- <strong>Isto não é aconselhamento jurídico nem elétrico.</strong> Esta página resume documentos públicos lidos em 23 de dezembro de 2026. Leia o texto vigente da lei e consulte sua concessionária, um eletricista licenciado ou um advogado antes de se basear nela.
+- As fontes divergem sobre a existência de um kit em conformidade
+- <strong>A lei HB 340 exige certificação pela UL ou por um laboratório de ensaios equivalente reconhecido nacionalmente; ela não cita a UL 3700.</strong> Segundo seu comunicado (lido em 23 de dezembro de 2026), a UL Solutions anunciou em 8 de janeiro de 2026 um programa de ensaios e certificação para
+- A página da Rocky Mountain Power sobre geração solar portátil (sem data, lida em 23 de dezembro de 2026) diz que, pela interpretação atual do H.B. 340, nenhum fabricante parece ter um produto PIPV que cumpra plenamente tanto a conformidade com o NEC quanto as certificações UL exigidas («there does n
+- A página da Utah Clean Energy sobre solar plug-in (sem data; menciona agosto de 2026) diz que os sistemas vendidos em Utah têm componentes certificados individualmente pela UL, que a certificação UL 3700 de sistemas completos ainda não havia passado pelo processo técnico e que um microinversor plug-
+- O blog da EcoFlow sobre Utah (página de fabricante, lida em 23 de dezembro de 2026) descreve seu STREAM Microinverter como «UL 1741 compliant» e como permitido atualmente em Utah e Maryland. A HB 340 pede a certificação do «portable solar generation device»; se uma certificação UL 1741 de um compone
+- <strong>Pronto para comparar hardware real?</strong> Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendações atuais de baterias residenciais nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-ank
+- O H.B. 29 propõe para 2027 inspeção e condições da UL 3700
+- <strong>O H.B. 29 (Portable Solar Device Amendments, sessão de 2027, patrocinador principal Colin W. Jack) permitiria, se for aprovado, instalar e usar um «portable solar generation device» em Utah somente se ele cumprir o National Electrical Code e a IEEE 1547, for certificado por um laboratório de
+- O texto apresentado exigiria também a inspeção e a aprovação da instalação pelo inspetor de obras local, manteria a proibição de a concessionária exigir aprovação, taxas e equipamentos adicionais, preservaria o poder da concessionária de interromper o serviço por condição insegura, trataria uma decl
+- A tarifa residencial de Utah é de 12,78 centavos por kWh
+- <strong>A U.S. Energy Information Administration indica para Utah um preço residencial médio da eletricidade de 12,78 centavos por kWh em outubro de 2026 (dados preliminares, Electric Power Monthly Table 5.6.A, publicada em 22 de dezembro de 2026), contra 13,61 em outubro de 2025 (definitivo), 18,64
+- Cálculo da PromptQuorum a partir desses números: 12,78 / 18,64 = 0,69, de modo que a tarifa de Utah é cerca de 31 % menor que a dos EUA; 12,78 / 32,78 = 0,39, cerca de dois quintos da da Califórnia; e 13,61 - 12,78 = 0,83 centavo, uma queda de cerca de 6 % em relação ao ano anterior. Cada kWh de um 
+- Os demais números não são medições da PromptQuorum. A KUTV (29 de junho de 2026) informou que o sistema montado por um morador de Utah custou pouco menos de 800 dólares e que ele estimava uma economia de cerca de um dólar por dia; a KUER (25 de março de 2026) citou Jennifer Eden, da Utah Clean Energ
+- O solar plug-in é legal em Utah agora?
+- Segundo o texto aprovado e a página do Código de Utah, a HB 340 vale desde 7 de maio de 2025: dispositivos que cumprem os requisitos, de até 1.200 W e certificados pela UL ou por laboratório equivalente, ficam isentos de acordos de interconexão. Se um produto específico cumpre o teste de certificaçã
+- O meu condomínio (HOA) em Utah pode proibir a energia solar de varanda?
+- Possivelmente. O texto aprovado da HB 340 não traz disposições sobre HOA nem sobre locadores, então verifique o contrato de aluguel ou o regulamento do condomínio antes de instalar. Para ver como outro estado trata o assunto, veja a página <a href="/pt/prompt-bites/is-balcony-solar-legal-colorado" c
+- Segundo o texto aprovado, dispositivos que cumprem os requisitos ficam isentos de acordos de interconexão e a concessionária não pode exigir aprovação, taxas nem equipamentos adicionais; o texto não prevê obrigação de notificação. Em caso de dúvida, pergunte à sua concessionária; o H.B. 29, em sua v
+- Recebo pelo excedente que eu gero?
+- Não conte com isso. A HB 340 diz que dispositivos que cumprem os requisitos não estão sujeitos ao programa de net metering, a página da Rocky Mountain Power indica que os clientes não recebem compensação pela energia que entregam a ela, e a Grist informa que a lei impede os proprietários de cobrar p
+- É preciso um certificado UL 3700 em Utah?
+- A lei exige certificação pela UL ou por um laboratório de ensaios equivalente reconhecido nacionalmente e não cita uma norma específica. A UL 3700 é a norma em que se baseia o programa anunciado pela UL Solutions em 8 de janeiro de 2026; o H.B. 29, em sua versão apresentada, citaria a UL 3700 e a UL
+- Posso comprar hoje um kit solar plug-in que cumpra o teste de certificação de Utah?
+- As fontes divergem. Segundo a página da Rocky Mountain Power, nenhum fabricante parece cumprir plenamente os requisitos, e a Hoymiles afirma (pv magazine USA, 17 de dezembro de 2026) que a CSA Group lhe emitiu um certificado UL 3700 de sistema. A PromptQuorum não viu o certificado nem avaliou nenhum
+- Utah vai mudar sua lei de solar plug-in em 2027?
+- Um projeto, o H.B. 29 (Portable Solar Device Amendments), foi apresentado para a sessão geral de 2027. Seu texto apresentado acrescentaria a partir de 5 de maio de 2027 certificação UL 3700 e UL 1741, circuito dedicado e aprovação do inspetor de obras local, se for aprovado; a PromptQuorum não encon
+- Preciso de um eletricista ou de um circuito dedicado em Utah?
+- O texto aprovado da HB 340 não contém exigência de eletricista, licença ou circuito dedicado, e o Rep. Ray Ward disse à KUTV que a intenção era permitir ligar um painel sem eletricista, sem conselho municipal e sem licença. A KUER informou em 25 de março de 2026 que a boa prática é um circuito dedic
+- [Legislatura de Utah: H.B. 340 Solar Power Amendments, texto aprovado](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — definição, isenções, requisitos, vigência, lido em 23 de dezembro de 2026
+- [Código de Utah 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — texto da seção, «Effective 5/7/2025», nota do capítulo, lido em 23 de dezembro de 2026
+- [Legislatura de Utah: H.B. 29 Portable Solar Device Amendments, versão apresentada](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — mudanças propostas para 2027, lido em 23 de dezembro de 2026
+- [Governador de Utah: projetos de lei](https://governor.utah.gov/bills/) — coloca o H.B. 340 sob 25 de março de 2025, lido em 23 de dezembro de 2026
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — página da concessionária, sem data, lida em 23 de dezembro de 2026
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — reportagem de 21 de abril de 2026 sobre a lei, a posição da concessionária e a situação das certificações
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 29 de junho de 2026, atualizada em 4 de julho
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 25 de março de 2026
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 20 de julho de 2026, atualizada em 21 e 24 de julho
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — nota de correção sobre a certificação UL
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 de dezembro de 2026
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — página sem data, lida em 23 de dezembro de 2026
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — página de fabricante, lida em 23 de dezembro de 2026
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — preço residencial de outubro de 2026, publicado em 22 de dezembro de 2026
+- وفق نصه يسري HB 340 في يوتا منذ 7 مايو 2025: طاقة شمسية قابلة للتوصيل حتى 1,200 واط دون موافقة الشركة، مع اعتماد UL أو معادل. وقد يغيّره H.B. 29.
+- <strong>يسري قانون HB 340 في يوتا منذ 7 مايو 2025: وفق النص المعتمد تُعفى الأجهزة القابلة للتوصيل المطابقة حتى 1,200 واط من اتفاقيات الربط بالشبكة إذا اعتمدتها UL أو مختبر معادل، ويقترح مشروع H.B. 29 لعام 2027 تغييرات.</strong>
+- يحدد HB 340 سقفًا قدره 1,200 واط واختبار اعتماد
+- تختلف المصادر حول وجود طقم مطابق
+- يقترح H.B. 29 لعام 2027 فحصًا وشروط UL 3700
+- تعرفة الكهرباء السكنية في يوتا 12.78 سنتًا للكيلوواط ساعة
+- ساري المفعول، مع تغيير مقترح لعام 2027. وفق النص المعتمد لقانون HB 340 في يوتا (Solar Power Amendments) وصفحة قانون يوتا للمادة 54-15-601، يسري القانون منذ 7 مايو 2025: يُعفى «portable solar generation device» بقدرة لا تتجاوز 1,200 واط، المتصل بمقبس قياسي 120 فولت والمعتمد من Underwriters Laboratori
+- الحالة: يسري منذ 7 مايو 2025 (النص المعتمد؛ صفحة قانون يوتا «Effective 5/7/2025»)؛ H.B. 29 مجرد اقتراح، ولم تجد PromptQuorum أي سجل لإقراره في 23 ديسمبر 2026
+- الجهاز: حتى 1,200 واط على مقبس قياسي 120 فولت، ومطابق لأحدث National Electrical Code، ومعتمد من UL أو مختبر معادل؛ ولا يجوز لشركة الكهرباء طلب موافقة أو رسوم أو معدات إضافية
+- الاعتماد: وفق صفحة Rocky Mountain Power لا يبدو أن أي مصنّع يستوفي المتطلبات كاملة؛ وتقول Hoymiles (pv magazine USA، 17 ديسمبر 2026) إنها حصلت على شهادة UL 3700 على مستوى النظام من CSA Group، ولم تطلع PromptQuorum على الشهادة
+- يسري قانون HB 340 في يوتا منذ 7 مايو 2025 وفق النص المعتمد وصفحة قانون يوتا (Chapter 250, Laws of Utah 2025)؛ وتصف Grist يوتا بأنها أول ولاية تسمح بتوصيل الأنظمة الشمسية مباشرة بمقابس الجدار.
+- وفق النص المعتمد، الجهاز المطابق هو جهاز كهروضوئي متنقل بقدرة لا تتجاوز 1,200 واط يتصل عبر مقبس قياسي 120 فولت، ويطابق أحدث National Electrical Code، ومعتمد من UL أو مختبر اختبار معادل معترف به وطنيًا، وفيه خاصية تمنع تغذية المبنى بالكهرباء أثناء انقطاع التيار.
+- يقول النص إنه لا يجوز لشركة الكهرباء طلب موافقة أو رسوم أو معدات إضافية، وإن الأجهزة المطابقة لا تخضع لصافي القياس؛ وتذكر صفحة Rocky Mountain Power أن العملاء لا يحصلون على تعويض عن الكهرباء التي يرسلونها إليها. ولا يتضمن النص التزامًا بالإخطار ولا قاعدة بشأن جمعيات HOA أو المؤجرين.
+- تختلف المصادر حول وجود طقم مطابق: وفق صفحة Rocky Mountain Power لا يبدو أن أي مصنّع يستوفي المتطلبات كاملة، بينما تقول Hoymiles إن CSA Group أصدرت لها شهادة UL 3700 على مستوى النظام (pv magazine USA، 17 ديسمبر 2026)، ولم تطلع PromptQuorum على الشهادة.
+- مشروع H.B. 29 المقدّم لدورة 2027 سيشترط، إن أُقرّ، ابتداءً من 5 مايو 2027 اعتماد UL 3700 وUL 1741 (أو معادلهما) ودائرة مخصصة وموافقة مفتش البناء المحلي؛ وهو ليس قانونًا ساريًا. وهذه الصفحة ليست استشارة قانونية أو كهربائية.
+- يسري قانون HB 340 في يوتا منذ 7 مايو 2025، ووفق النص المعتمد تُعفى أجهزة الطاقة الشمسية القابلة للتوصيل المطابقة حتى 1,200 واط من اتفاقيات الربط بالشبكة ومن قواعد صافي القياس إذا اعتمدتها UL أو مختبر معادل.
+- ببساطة: قانون 2025 ساري، ولا يجوز لشركة الكهرباء طلب موافقة أو رسوم، والمسألة المفتوحة هي الاعتماد، وسيضيف مشروع H.B. 29 قواعد أشد ابتداءً من 5 مايو 2027 إن أُقرّ؛ أما عقد الإيجار أو وثائق جمعية HOA فمسألة مختلفة.
+- يحدد HB 340 سقفًا قدره 1,200 واط واختبار اعتماد
+- <strong>يعرّف قانون HB 340 في يوتا «portable solar generation device» بأنه جهاز كهروضوئي متنقل بقدرة قصوى لا تتجاوز 1,200 واط، مصمم للاتصال بالنظام الكهربائي للمبنى عبر مقبس قياسي للتيار المتردد 120 فولت، وغرضه الأساسي تعويض جزء من استهلاك العميل للكهرباء، ويطابق أحدث National Electrical Code، ومعتم
+- وفق النص، يُعفى الجهاز المطابق لهذه المتطلبات من متطلبات الربط بالشبكة في المادة 54-15-106 ومن إبرام اتفاقية ربط بموجب المادة 54-15-103، ولا يخضع لمتطلبات برنامج صافي القياس. ويجب أن يحتوي الجهاز على أداة أو خاصية تمنع النظام من تغذية النظام الكهربائي للمبنى أثناء انقطاع التيار. ولا يجوز لشركة الكهر
+- لا يتضمن النص أحكامًا بشأن جمعيات الملاك (HOA) أو المؤجرين، لذلك قد يظل عقد الإيجار أو اتفاق الجمعية يقيّد مكان تركيب اللوح. وأحكامه المتعلقة بشركات الكهرباء مكتوبة لـ«electrical corporation»؛ ولم تجد PromptQuorum أي إشارة إلى كيفية تطبيقها على شركة كهرباء بلدية أو على تعاونية، فاسأل شركة الكهرباء ل
+- ساري وفق النص وصفحة القانون
+- مقبس قياسي 120 فولت تيار متردد
+- UL أو مختبر معادل معترف به
+- ممنوع تغذية المبنى أثناء الانقطاع
+- لا موافقة ولا رسوم ولا معدات إضافية
+- <strong>هذه ليست استشارة قانونية أو كهربائية.</strong> تلخص هذه الصفحة وثائق عامة قُرئت في 23 ديسمبر 2026. اقرأ نص القانون الساري واستشر شركة الكهرباء أو كهربائيًا مرخصًا أو محاميًا قبل الاعتماد عليها.
+- تختلف المصادر حول وجود طقم مطابق
+- <strong>يشترط HB 340 اعتمادًا من UL أو من مختبر اختبار معادل معترف به وطنيًا، ولا يذكر UL 3700 بالاسم.</strong> ووفق بيان UL Solutions الصحفي (قُرئ في 23 ديسمبر 2026) أعلنت الشركة في 8 يناير 2026 برنامج اختبار واعتماد للطاقة الشمسية القابلة للتوصيل قائمًا على UL 3700.
+- تقول صفحة Rocky Mountain Power عن التوليد الشمسي المحمول (بلا تاريخ، قُرئت في 23 ديسمبر 2026) إنه وفق تفسيرها الحالي لـ H.B. 340 لا يبدو أن أي مصنّع لديه منتج PIPV يستوفي بالكامل كلًّا من الامتثال المطبق لـ NEC وشهادات UL المطلوبة («there does not appear to be any manufacturer whose PIPV product ful
+- تقول صفحة Utah Clean Energy عن الطاقة الشمسية القابلة للتوصيل (بلا تاريخ، وتذكر أغسطس 2026) إن الأنظمة المباعة في يوتا تضم مكوّنات معتمدة من UL كل على حدة، وإن اعتماد UL 3700 للنظام الكامل لم يمر بعد بالعملية الفنية، وإن عاكسًا دقيقًا قابلًا للتوصيل واحدًا هو Hoymiles HiFlow Pro LV 120V 360W يستوفي 
+- تصف مدونة EcoFlow عن يوتا (صفحة مصنّع، قُرئت في 23 ديسمبر 2026) عاكسها الدقيق STREAM Microinverter بأنه «UL 1741 compliant» ومسموح باستخدامه حاليًا في يوتا وماريلاند. ويشترط HB 340 اعتماد «portable solar generation device»؛ وما إذا كان اعتماد UL 1741 لمكوّن يستوفي هذا الاختبار مسألة تعود إلى المصنّع
+- <strong>هل أنت مستعد لمقارنة المعدات الفعلية؟</strong> اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أحدث توصيات بطاريات المنازل الأمريكية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony
+- يقترح H.B. 29 لعام 2027 فحصًا وشروط UL 3700
+- <strong>سيسمح مشروع H.B. 29 (Portable Solar Device Amendments، دورة 2027، الراعي الرئيسي Colin W. Jack)، إن أُقرّ، بتركيب «portable solar generation device» واستخدامه في يوتا فقط إذا طابق National Electrical Code وIEEE 1547، واعتمده مختبر اختبار معترف به وطنيًا وفق UL 3700 وUL 1741 أو معايير معادلة،
+- كما تشترط النسخة المقدّمة فحص التركيب والموافقة عليه من مفتش البناء المحلي، وتُبقي حظر طلب شركة الكهرباء موافقة أو رسومًا أو معدات إضافية، وتحفظ لشركة الكهرباء سلطة إنهاء الخدمة عند وجود حالة غير آمنة، وتعدّ الإقرار الكاذب بالمطابقة ممارسة تجارية مضللة، وتمنح المصاب دعوى ضد بائع كان يعلم أو لديه سبب
+- تعرفة الكهرباء السكنية في يوتا 12.78 سنتًا للكيلوواط ساعة
+- <strong>تذكر U.S. Energy Information Administration أن متوسط سعر الكهرباء السكنية في يوتا بلغ 12.78 سنتًا للكيلوواط ساعة في أكتوبر 2026 (بيانات أولية، Electric Power Monthly Table 5.6.A، نُشرت في 22 ديسمبر 2026)، مقابل 13.61 في أكتوبر 2025 (نهائي)، و18.64 للولايات المتحدة ككل، و32.78 لكاليفورنيا.</s
+- حساب PromptQuorum انطلاقًا من هذه الأرقام: 12.78 / 18.64 = 0.69، أي أن تعرفة يوتا أقل بنحو 31 % من المتوسط الأمريكي؛ و12.78 / 32.78 = 0.39، أي نحو خُمسَي تعرفة كاليفورنيا؛ و13.61 - 12.78 = 0.83 سنت، أي انخفاض بنحو 6 % عن العام السابق. وكل كيلوواط ساعة من جهاز يُستخدم في المنزل بدلًا من شرائه من الشب
+- الأرقام الأخرى ليست قياسات من PromptQuorum. فقد أفادت KUTV (29 يونيو 2026) بأن النظام الذي جمّعه أحد سكان يوتا كلّف أقل بقليل من 800 دولار وأنه يقدّر التوفير بنحو دولار في اليوم؛ ونقلت KUER (25 مارس 2026) عن Jennifer Eden من Utah Clean Energy قولها إن مدة استرداد التكلفة لا تزال طويلة، وربما تصل إلى
+- هل الطاقة الشمسية القابلة للتوصيل قانونية في يوتا الآن؟
+- وفق النص المعتمد وصفحة قانون يوتا يسري HB 340 منذ 7 مايو 2025: تُعفى الأجهزة المطابقة حتى 1,200 واط والمعتمدة من UL أو مختبر معادل من اتفاقيات الربط بالشبكة. أما ما إذا كان منتج بعينه يستوفي اختبار الاعتماد فمسألة أخرى. هذه ليست استشارة قانونية.
+- هل يمكن لجمعية HOA في يوتا منع الطاقة الشمسية للشرفات؟
+- ربما. لا يتضمن النص المعتمد لـ HB 340 أحكامًا بشأن HOA أو المؤجرين، لذلك راجع عقد الإيجار أو لوائح الجمعية قبل التركيب. ولمعرفة كيف تتعامل ولاية أخرى مع الأمر، راجع صفحة <a href="/ar/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">قانون الطاقة الشمسية للشرفات في كو
+- هل يجب تسجيل نظامي لدى شركة الكهرباء في يوتا؟
+- وفق النص المعتمد تُعفى الأجهزة المطابقة من اتفاقيات الربط ولا يجوز لشركة الكهرباء طلب موافقة أو رسوم أو معدات إضافية، ولا ينص على التزام بالإخطار. وإن كانت لديك شكوك فاسأل شركة الكهرباء؛ أما نسخة H.B. 29 المقدّمة فتضيف موافقة مفتش البناء المحلي.
+- هل أُدفع مقابل الفائض الذي أنتجه؟
+- لا تعوّل على ذلك. ينص HB 340 على أن الأجهزة المطابقة لا تخضع لمتطلبات برنامج صافي القياس، وتذكر صفحة Rocky Mountain Power أن العملاء لا يحصلون على تعويض عن الكهرباء التي يرسلونها إليها، وتفيد Grist بأن القانون يمنع المالكين من طلب مقابل للكهرباء المرسلة إلى الشبكة.
+- هل أحتاج إلى شهادة UL 3700 في يوتا؟
+- يشترط القانون اعتمادًا من UL أو مختبر اختبار معادل معترف به وطنيًا ولا يسمّي معيارًا بعينه. وUL 3700 هو المعيار الذي يقوم عليه البرنامج الذي أعلنته UL Solutions في 8 يناير 2026؛ أما نسخة H.B. 29 المقدّمة فستسمّي UL 3700 وUL 1741 أو معايير معادلة ابتداءً من 5 مايو 2027 إن أُقرّ المشروع. ابحث عن شهادة
+- هل يمكنني اليوم شراء طقم طاقة شمسية قابل للتوصيل يستوفي اختبار الاعتماد في يوتا؟
+- تختلف المصادر. وفق صفحة Rocky Mountain Power لا يبدو أن أي مصنّع يستوفي المتطلبات كاملة، وتقول Hoymiles إن CSA Group أصدرت لها شهادة UL 3700 على مستوى النظام (pv magazine USA، 17 ديسمبر 2026). ولم تطلع PromptQuorum على الشهادة ولم تقيّم أي منتج.
+- هل ستغيّر يوتا قانون الطاقة الشمسية القابلة للتوصيل في 2027؟
+- قُدّم مشروع H.B. 29 (Portable Solar Device Amendments) لدورة 2027 العامة. وتضيف نسخته المقدّمة، إن أُقرّ، ابتداءً من 5 مايو 2027 اعتماد UL 3700 وUL 1741 ودائرة مخصصة وموافقة مفتش البناء المحلي؛ ولم تجد PromptQuorum سجلًا لإقراره في 23 ديسمبر 2026.
+- هل أحتاج إلى كهربائي أو دائرة مخصصة في يوتا؟
+- لا يتضمن النص المعتمد لـ HB 340 أي شرط بشأن كهربائي أو ترخيص أو دائرة مخصصة، وقال النائب Ray Ward لـ KUTV إن القصد كان أن يمكن توصيل لوح دون كهربائي ودون مجلس بلدي ودون ترخيص. وأفادت KUER في 25 مارس 2026 بأن الدائرة المخصصة هي الممارسة الفضلى، وتشترطها نسخة H.B. 29 المقدّمة. استشر كهربائيًا مرخصًا؛ 
+- [الهيئة التشريعية في يوتا: H.B. 340 Solar Power Amendments، النص المعتمد](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — التعريف والإعفاءات والمتطلبات وبدء السريان، قُرئ في 23 ديسمبر 2026
+- [قانون يوتا 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — نص المادة و«Effective 5/7/2025» وملاحظة الفصل، قُرئ في 23 ديسمبر 2026
+- [الهيئة التشريعية في يوتا: H.B. 29 Portable Solar Device Amendments، النسخة المقدّمة](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — التغييرات المقترحة لعام 2027، قُرئت في 23 ديسمبر 2026
+- [حاكم يوتا: مشاريع القوانين](https://governor.utah.gov/bills/) — تدرج H.B. 340 تحت 25 مارس 2025، قُرئت في 23 ديسمبر 2026
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — صفحة شركة الكهرباء، بلا تاريخ، قُرئت في 23 ديسمبر 2026
+- [UL Solutions: إطار اختبار واعتماد للطاقة الشمسية القابلة للتوصيل](https://www.ul.com/news/ul-solutions-debuts-testing-and-certification-framework-safer-plug-solar-across-united-states) — برنامج قائم على UL 3700، أُعلن في 8 يناير 2026
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — تقرير 21 أبريل 2026 عن القانون وموقف شركة الكهرباء وحالة الاعتماد
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 29 يونيو 2026، حُدّث في 4 يوليو
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 25 مارس 2026
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 20 يوليو 2026، حُدّث في 21 و24 يوليو
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — ملاحظة تصحيح بشأن اعتماد UL
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 17 ديسمبر 2026
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — صفحة بلا تاريخ، قُرئت في 23 ديسمبر 2026
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — صفحة مصنّع، قُرئت في 23 ديسمبر 2026
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — سعر الكهرباء السكنية في أكتوبر 2026، نُشر في 22 ديسمبر 2026
+- 조문에 따르면 유타주 HB 340은 2025년 5월 7일부터 적용됩니다. 1,200W 이하 플러그인 태양광은 전력회사 승인이 없고 UL 등 인증이 필요합니다. H.B. 29가 바꿀 수 있습니다.
+- <strong>유타주의 HB 340은 2025년 5월 7일부터 적용됩니다. 확정본 조문에 따르면 요건을 충족하는 1,200W 이하 플러그인 기기는 UL 또는 동등한 시험기관의 인증을 받으면 계통연계 계약이 면제되며, 2027년 법안 H.B. 29가 변경을 제안합니다.</strong>
+- HB 340은 1,200W 상한과 인증 요건을 정한다
+- 적합한 키트가 있는지는 출처마다 의견이 갈린다
+- H.B. 29는 2027년 검사와 UL 3700 조건을 제안한다
+- 유타주 주택용 전기요금은 kWh당 12.78센트이다
+- 시행 중이며, 2027년을 위한 변경 제안이 있습니다. 유타주 HB 340(Solar Power Amendments) 확정본 조문과 유타주 법전 54-15-601 페이지에 따르면 이 법은 2025년 5월 7일부터 적용됩니다. 120V 표준 콘센트에 연결하는 1,200W 이하의 "portable solar generation device"로서 Underwriters Laboratories 또는 전국적으로 인정된 동등한 시험기관의 인증을 받은 기기는 계통연계 계약과 순계량 제도 규정이 면제됩니다. 2027년 회기에 제출된 H.B. 29
+- 상태: 2025년 5월 7일부터 적용(확정본 조문, 주 법전 페이지의 "Effective 5/7/2025"). H.B. 29는 제안일 뿐이며 PromptQuorum은 2026년 12월 23일 기준 통과 기록을 찾지 못했습니다
+- 기기: 120V 표준 콘센트에서 최대 1,200W, 최신 National Electrical Code 준수, UL 또는 동등한 기관 인증. 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없습니다
+- 인증: Rocky Mountain Power 페이지에 따르면 요건을 완전히 충족하는 제조사는 보이지 않습니다. Hoymiles는 CSA Group에서 시스템 수준 UL 3700 인증서를 받았다고 밝혔으나(pv magazine USA, 2026년 12월 17일) PromptQuorum은 그 인증서를 보지 못했습니다
+- 확정본 조문과 유타주 법전 페이지(Chapter 250, Laws of Utah 2025)에 따르면 유타주 HB 340은 2025년 5월 7일부터 적용됩니다. Grist는 유타주를 태양광 시스템을 벽 콘센트에 직접 꽂는 것을 허용한 첫 번째 주로 설명합니다.
+- 확정본 조문에 따르면 요건을 충족하는 기기는 120V 표준 콘센트로 연결하는 1,200W 이하의 이동식 태양광 기기로서, 최신 National Electrical Code를 준수하고, UL 또는 전국적으로 인정된 동등한 시험기관의 인증을 받았으며, 정전 시 건물에 전기를 보내지 않는 기능을 갖춘 것입니다.
+- 조문은 전력회사가 승인, 수수료, 추가 장비를 요구할 수 없고 요건을 충족하는 기기는 순계량 대상이 아니라고 밝힙니다. Rocky Mountain Power 페이지는 고객이 회사로 보낸 전력에 대해 보상이 없다고 설명합니다. 조문에는 통지 의무나 HOA·임대인 관련 규정이 없습니다.
+- 적합한 키트가 있는지는 출처마다 의견이 갈립니다. Rocky Mountain Power 페이지는 요건을 완전히 충족하는 제조사가 보이지 않는다고 하고, Hoymiles는 CSA Group에서 시스템 수준 UL 3700 인증서를 받았다고 밝혔습니다(pv magazine USA, 2026년 12월 17일). PromptQuorum은 그 인증서를 보지 못했습니다.
+- 2027년 회기에 제출된 H.B. 29는 통과될 경우 2027년 5월 5일부터 UL 3700과 UL 1741(또는 동등) 인증, 전용 회로, 지역 건축 검사관의 승인을 요구하며, 현행 법이 아닙니다. 이 페이지는 법률 자문도 전기 공사 자문도 아닙니다.
+- 유타주 HB 340은 2025년 5월 7일부터 적용되며, 확정본 조문에 따르면 요건을 충족하는 1,200W 이하 플러그인 태양광 기기는 UL 또는 동등한 기관의 인증을 받으면 계통연계 계약과 순계량 규정이 면제됩니다.
+- 쉽게 말해 2025년 법은 시행 중이며 전력회사는 승인이나 수수료를 요구할 수 없습니다. 남은 쟁점은 인증이고, H.B. 29가 통과되면 2027년 5월 5일부터 더 엄격한 규정이 추가됩니다. 임대 계약이나 HOA 문서는 별개의 문제입니다.
+- HB 340은 1,200W 상한과 인증 요건을 정한다
+- <strong>유타주 HB 340은 "portable solar generation device"를 최대 출력 1,200와트 이하의 이동식 태양광 기기로서, 120볼트 표준 교류 콘센트로 건물 전기 시스템에 연결하도록 설계되고, 주로 고객 전력 사용량의 일부를 상쇄하기 위한 것이며, 최신 National Electrical Code를 준수하고, Underwriters Laboratories 또는 전국적으로 인정된 동등한 시험기관의 인증을 받은 것으로 정의합니다.</strong> PromptQuorum은 2026년 12월 23일에 확
+- 조문에 따르면 이러한 요건을 충족하는 기기는 54-15-106조의 계통연계 요건과 54-15-103조에 따른 연계 계약 체결 의무가 면제되며 순계량 제도의 요건 대상이 아닙니다. 기기에는 정전 시 시스템이 건물 전기 시스템에 전기를 보내는 것을 막는 장치 또는 기능이 있어야 합니다. 전기 사업자("electrical corporation")는 고객에게 시스템 설치나 사용 전에 자사의 승인을 받도록, 관련 수수료나 요금을 내도록, 시스템에 내장된 것 외의 제어 장치나 장비를 설치하도록 요구할 수 없으며, 그러한 기기로 인한 손해나 부
+- 조문에는 HOA(주택 소유자 협회)나 임대인에 관한 규정이 없으므로 임대 계약이나 HOA 합의가 여전히 패널 설치 위치를 제한할 수 있습니다. 전력회사 관련 규정은 "electrical corporation"을 대상으로 쓰여 있으며, 시영 전력회사나 협동조합에 어떻게 적용되는지에 대한 설명은 PromptQuorum이 찾지 못했으니 전력회사에 문의하십시오. 이 법은 2025년 5월 7일에 시행되며, 주지사의 법안 목록은 H.B. 340을 2025년 3월 25일 항목 아래에 올렸고, 유타주 법전 페이지는 54-15-601조에 "Enac
+- <strong>이 내용은 법률 자문도 전기 공사 자문도 아닙니다.</strong> 이 페이지는 2026년 12월 23일에 읽은 공개 문서를 요약한 것입니다. 의존하기 전에 현행 법 조문을 읽고 전력회사, 자격을 갖춘 전기 기술자 또는 변호사와 상담하십시오.
+- 적합한 키트가 있는지는 출처마다 의견이 갈린다
+- <strong>HB 340은 UL 또는 전국적으로 인정된 동등한 시험기관의 인증을 요구하며 UL 3700을 명시하지 않습니다.</strong> UL Solutions는 보도자료(2026년 12월 23일 읽음)에서 2026년 1월 8일에 UL 3700에 기반한 플러그인 태양광 시험·인증 프로그램을 발표했다고 밝혔습니다.
+- Rocky Mountain Power의 휴대용 태양광 발전 페이지(날짜 없음, 2026년 12월 23일 읽음)는 H.B. 340에 대한 현재의 해석으로는 해당 NEC 준수와 필수 UL 인증을 모두 완전히 충족하는 PIPV 제품의 제조사가 보이지 않는다고 하며("there does not appear to be any manufacturer whose PIPV product fully meets both applicable NEC compliance and the required UL certifications"), 고객에게 제조사에
+- Utah Clean Energy의 플러그인 태양광 페이지(날짜 없음, 2026년 8월 언급)는 유타주에서 판매되는 시스템에 개별적으로 UL 인증을 받은 부품이 들어 있고, 전체 시스템의 UL 3700 인증은 아직 기술 절차를 거치지 않았으며, 플러그인 마이크로인버터 한 종(Hoymiles HiFlow Pro LV 120V 360W)이 UL 3700을 충족한다고 설명합니다. pv magazine USA는 2026년 12월 17일에 Hoymiles가 OSHA 인정 Nationally Recognized Testing Laboratory
+- EcoFlow의 유타주 관련 블로그(제조사 페이지, 2026년 12월 23일 읽음)는 자사 STREAM Microinverter는 "UL 1741 compliant"이며 현재 유타주와 메릴랜드주에서 사용이 허용된다고 설명합니다. HB 340이 요구하는 것은 "portable solar generation device"의 인증입니다. 부품의 UL 1741 인증이 이 요건을 충족하는지는 제조사, 시험기관, 변호사가 판단할 문제이며 PromptQuorum은 어떤 제품도 평가하지 않았습니다.
+- <strong>실제 하드웨어를 비교하시겠습니까?</strong> <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 가정용 배터리 최신 추천</a>이나 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow·Anker·Zendur
+- H.B. 29는 2027년 검사와 UL 3700 조건을 제안한다
+- <strong>H.B. 29(Portable Solar Device Amendments, 2027년 회기, 대표 발의자 Colin W. Jack)는 통과될 경우 "portable solar generation device"를 유타주에서 설치·사용할 수 있는 조건을 National Electrical Code와 IEEE 1547을 준수하고, 전국적으로 인정된 시험기관의 UL 3700 및 UL 1741 또는 동등한 규격 인증을 받았으며, 전용 분기 회로("dedicated electrical branch circuit")에 연결된 기기
+- 제출본은 또한 지역 건축 검사관의 설치 검사와 승인을 요구하고, 전력회사가 승인, 수수료, 추가 장비를 요구하지 못하도록 한 규정을 유지하며, 안전하지 않은 상태가 있으면 전력회사가 서비스를 중단할 수 있는 권한을 남기고, 적합성에 관한 허위 진술을 기만적 거래 관행으로 취급하며, 기기가 요건을 충족하지 않는다는 것을 알았거나 알 만한 이유가 있었던 판매자에 대해 피해자가 소송을 제기할 수 있게 합니다. 시행일은 2027년 5월 5일로 되어 있고, 위원회 메모에 따르면 Public Utilities, Energy, and Techn
+- 유타주 주택용 전기요금은 kWh당 12.78센트이다
+- <strong>미국 에너지정보청(EIA)은 유타주의 주택용 평균 전기요금을 2026년 10월 kWh당 12.78센트(잠정치, Electric Power Monthly Table 5.6.A, 2026년 12월 22일 공개)로 제시하며, 2025년 10월(확정치)은 13.61센트, 미국 전체는 18.64센트, 캘리포니아주는 32.78센트입니다.</strong>
+- 이 수치에 근거한 PromptQuorum의 계산은 다음과 같습니다. 12.78 / 18.64 = 0.69이므로 유타주 요금은 미국 전체보다 약 31% 낮습니다. 12.78 / 32.78 = 0.39로 캘리포니아주의 약 5분의 2입니다. 13.61 - 12.78 = 0.83센트로 전년보다 약 6% 낮아졌습니다. 전력망에서 사는 대신 집에서 쓰는 기기의 kWh당 약 12.78센트를 대체하므로, 한 달에 50kWh(설명을 위한 어림수이며 측정값이나 예측이 아닙니다)이면 50 x 0.1278달러 = 6.39달러를 대체합니다. 가격은 미국 
+- 나머지 수치는 PromptQuorum의 측정값이 아닙니다. KUTV(2026년 6월 29일)는 유타주 주민이 직접 조립한 시스템 비용이 800달러를 조금 밑돌았고 하루 약 1달러 절약을 예상한다고 보도했습니다. KUER(2026년 3월 25일)는 Utah Clean Energy의 Jennifer Eden이 가격이 제각각이라 회수 기간이 길어 최대 20년일 수도 있다고 말했다고 전했습니다.
+- 유타주에서 지금 플러그인 태양광은 합법입니까?
+- 확정본 조문과 유타주 법전 페이지에 따르면 HB 340은 2025년 5월 7일부터 적용되며, 요건을 충족하고 UL 또는 동등한 기관의 인증을 받은 1,200W 이하 기기는 계통연계 계약이 면제됩니다. 특정 제품이 인증 요건을 충족하는지는 별개의 문제입니다. 이 내용은 법률 자문이 아닙니다.
+- 가능성이 있습니다. HB 340 확정본 조문에는 HOA나 임대인 관련 규정이 없으므로 설치 전에 임대 계약이나 HOA 규약을 확인하십시오. 다른 주가 어떻게 다루는지는 <a href="/ko/prompt-bites/is-balcony-solar-legal-colorado" class="text-primary hover:underline">콜로라도주 발코니 태양광 법</a> 페이지에서 볼 수 있습니다.
+- 확정본 조문에 따르면 요건을 충족하는 기기는 연계 계약이 면제되고 전력회사는 승인, 수수료, 추가 장비를 요구할 수 없으며, 통지 의무 규정도 없습니다. 의문이 있으면 전력회사에 문의하십시오. H.B. 29 제출본은 지역 건축 검사관의 승인을 추가합니다.
+- 발전한 잉여 전력에 대해 대가를 받을 수 있습니까?
+- 기대하지 마십시오. HB 340은 요건을 충족하는 기기를 순계량 제도 요건의 대상에서 제외하고, Rocky Mountain Power 페이지는 고객이 회사로 보낸 전력에 대해 보상이 없다고 밝히며, Grist는 이 법 때문에 소유자가 계통으로 보낸 전력에 대한 대가를 요구할 수 없다고 보도합니다.
+- 유타주에서 UL 3700 인증서가 필요합니까?
+- 법은 UL 또는 전국적으로 인정된 동등한 시험기관의 인증을 요구하며 특정 규격을 명시하지 않습니다. UL 3700은 UL Solutions가 2026년 1월 8일에 발표한 프로그램의 기반이 되는 규격이며, H.B. 29 제출본은 통과될 경우 2027년 5월 5일부터 UL 3700과 UL 1741 또는 동등한 규격을 명시합니다. 구매하려는 제품의 인증서나 인증기관 디렉터리 등록 내역을 확인하십시오.
+- 유타주 인증 요건을 충족하는 플러그인 태양광 키트를 지금 살 수 있습니까?
+- 출처마다 의견이 갈립니다. Rocky Mountain Power 페이지는 요건을 완전히 충족하는 제조사가 보이지 않는다고 하고, Hoymiles는 CSA Group에서 시스템 수준 UL 3700 인증서를 받았다고 밝혔습니다(pv magazine USA, 2026년 12월 17일). PromptQuorum은 인증서를 보지 못했고 어떤 제품도 평가하지 않았습니다.
+- 유타주는 2027년에 플러그인 태양광 법을 바꿉니까?
+- 법안 H.B. 29(Portable Solar Device Amendments)가 2027년 정기 회기에 제출되었습니다. 제출본은 통과될 경우 2027년 5월 5일부터 UL 3700과 UL 1741 인증, 전용 회로, 지역 건축 검사관의 승인을 추가합니다. PromptQuorum은 2026년 12월 23일 기준 통과 기록을 찾지 못했습니다.
+- 유타주에서 전기 기술자나 전용 회로가 필요합니까?
+- HB 340 확정본 조문에는 전기 기술자, 허가, 전용 회로 요건이 없으며, Ray Ward 의원은 KUTV에 전기 기술자도 시의회도 허가도 없이 패널을 꽂을 수 있게 하는 것이 의도였다고 말했습니다. KUER는 2026년 3월 25일에 전용 회로가 모범 사례라고 보도했고 H.B. 29 제출본은 이를 요구합니다. 자격을 갖춘 전기 기술자와 상담하십시오. 이 내용은 전기 공사 자문이 아닙니다.
+- [유타주 의회: H.B. 340 Solar Power Amendments, 확정본](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 정의, 면제, 요건, 시행일, 2026년 12월 23일 읽음
+- [유타주 법전 54-15-601](https://le.utah.gov/xcode/Title54/Chapter15/C54-15-S601_2025050720250507.html) — 조문, "Effective 5/7/2025", 장 주석, 2026년 12월 23일 읽음
+- [유타주 의회: H.B. 29 Portable Solar Device Amendments, 제출본](https://le.utah.gov/Session/2027/bills/introduced/HB0029.pdf) — 2027년 변경 제안, 2026년 12월 23일 읽음
+- [유타주 주지사: 법안](https://governor.utah.gov/bills/) — H.B. 340을 2025년 3월 25일 항목에 게재, 2026년 12월 23일 읽음
+- [Rocky Mountain Power: portable solar generation](https://www.rockymountainpower.net/savings-energy-choices/customer-generation/portable-solar-generation.html) — 전력회사 페이지, 날짜 없음, 2026년 12월 23일 읽음
+- [Grist: How deep-red Utah helped launch a portable plug-in solar movement](https://grist.org/energy/utah-portable-plug-in-solar-law/) — 법, 전력회사의 입장, 인증 현황에 관한 2026년 4월 21일 기사
+- [KUTV: Utah led the nation in legalizing plug-in solar](https://kutv.com/news/eye-on-your-money/utah-leads-nation-in-legalizing-plug-in-solar-systems-despite-lack-of-widespread-use) — 2026년 6월 29일, 7월 4일 갱신
+- [KUER: DIY balcony solar power can help Utahns chip away at their electric bills](https://www.kuer.org/business-economy/2026-03-25/diy-balcony-solar-power-can-help-utahns-chip-away-at-their-electric-bills) — 2026년 3월 25일
+- [IEEE Spectrum: Utilities Aren’t Ready for the Balcony Solar Revolution](https://spectrum.ieee.org/plug-in-solar-power) — 2026년 7월 20일, 7월 21일과 24일 갱신
+- [InsideEVs: plug-in balcony solar microinverter](https://insideevs.com/news/802258/plug-in-balcony-solar-microinverter-ul/) — UL 인증 관련 정정 메모
+- [pv magazine USA: Hoymiles says it has achieved the first system-level UL 3700 certification](https://pv-magazine-usa.com/2026/12/17/hoymiles-says-it-has-achieved-the-first-ever-system-level-ul-3700-certification-for-a-plug-in-solar-kit/) — 2026년 12월 17일
+- [Utah Clean Energy: What About Plug-in Solar?](https://hub.utahcleanenergy.org/solar-power/plug-in-solar/) — 날짜 없는 페이지, 2026년 12월 23일 읽음
+- [EcoFlow: Plug-In Solar in Utah](https://www.ecoflow.com/us/blog/plug-in-solar-utah) — 제조사 페이지, 2026년 12월 23일 읽음
+- [U.S. Energy Information Administration: Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_5_06_a) — 2026년 10월 주택용 요금, 2026년 12월 22일 공개
