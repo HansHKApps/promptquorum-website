@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'AI Writing Tools for Writers in 2026: Grammarly vs. Jasper vs. Local AI, Cost, Privacy and Dictation',
     seoTitle: 'AI Writing Tools 2026: Grammarly vs Jasper vs Local',
     intro:
-      'G2\'s analysis of 2,771 AI-writing-assistant reviews, published on 31 July 2026, reports that most reviewers saved time, while high-volume professional writers often lose those gains to reviewing AI suggestions. This guide sets cloud writing tools (Grammarly, Jasper, Sudowrite, QuillBot) beside a local Whisper plus LLM pipeline, using G2\'s analysis and the vendors\' own plan and support pages that PromptQuorum read on 23 December 2026. PromptQuorum did not test these tools.',
+      'G2\'s analysis of 2,771 AI-writing-assistant reviews, published on 31 July 2026, reports that most reviewers saved time, while high-volume professional writers are more likely than casual users to say that reviewing AI suggestions cancels out those savings. This guide sets cloud writing tools (Grammarly, Jasper, Sudowrite, QuillBot) beside a local Whisper plus LLM pipeline, using G2\'s analysis and the vendors\' own plan and support pages that PromptQuorum read on 23 December 2026. PromptQuorum did not test these tools.',
     metaDescription:
       'Grammarly vs Jasper, plus Sudowrite, QuillBot and local Whisper: plan prices, dictation support and cloud vs local trade-offs from vendor pages and G2.',
     twitterDescription:
@@ -65,12 +65,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     ],
     leadAnswerBlock:
-      '**G2\'s 2026 analysis reports time savings for most AI-writing reviewers, but often not for high-volume writers. Per their pages, Grammarly focuses on editing, Jasper on generation; local Whisper plus an LLM can process on your machine. PromptQuorum read these pages on 23 December 2026; it tested nothing.**',
+      '**G2\'s 2026 analysis reports time savings for most AI-writing reviewers; high-volume writers are more likely than casual users to say review work cancels them. Per vendors, Grammarly edits, Jasper generates; local Whisper plus an LLM can run on-device. PromptQuorum read these on 23 December 2026; it tested nothing.**',
     quickAnswerTop: {
       en: {
         question: 'Should I pay for a cloud writing tool or build a local voice AI pipeline?',
         answer:
-          'G2 reports that 88% of reviews of AI writing assistants show net time savings, while high-volume writers often lose the gain to reviewing suggestions. Cloud tools such as Grammarly and Jasper offer finished editing or generation; a local Whisper plus LLM pipeline keeps processing on your own machine but needs setup. Many writers combine both. PromptQuorum read these sources on 23 December 2026 and did not test the tools.',
+          'G2 reports that 88% of reviews of AI writing assistants show net time savings, while high-volume writers are more likely than casual users to report that reviewing suggestions cancels the savings. Cloud tools such as Grammarly and Jasper offer finished editing or generation; a local Whisper plus LLM pipeline keeps processing on your own machine but needs setup. Many writers combine both. PromptQuorum read these sources on 23 December 2026 and did not test the tools.',
         bullets: [
           'G2 analysed 2,771 reviews (1 January to 8 July 2026): 88% of reviews report net time savings; separately, 12% of buyers are high-volume writers, and G2 says they are more likely than casual users to report that review work cancels the savings.',
           'Grammarly\'s support article says its iOS dictation needs internet; PromptQuorum found no desktop dictation on the pages it read.',
@@ -301,7 +301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Factor': 'Where processing runs',
-            'Cloud writing tools': 'On vendor servers',
+            'Cloud writing tools': 'Usually on vendor servers',
             'Local AI': 'On your machine, unless an app sends data out',
           },
           {
@@ -477,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'أدوات الكتابة بالذكاء الاصطناعي للكتّاب 2026: Grammarly مقابل Jasper مقابل الذكاء الاصطناعي المحلي، التكلفة والخصوصية والإملاء الصوتي',
     seoTitle: 'كتابة الذكاء الاصطناعي 2026: Grammarly وJasper والمحلي',
     intro:
-      'يشير تحليل نشرته G2 في 31 يوليو 2026 لـ 2,771 تقييمًا لمساعدي الكتابة بالذكاء الاصطناعي إلى أن معظم المقيّمين وفّروا وقتًا، بينما يفقد الكتّاب المحترفون كثيرو الكتابة هذا التوفير غالبًا في مراجعة اقتراحات الذكاء الاصطناعي. يقارن هذا الدليل أدوات الكتابة السحابية (Grammarly وJasper وSudowrite وQuillBot) بسلسلة محلية من Whisper مع نموذج لغوي محلي، استنادًا إلى تحليل G2 وإلى صفحات الخطط والدعم لدى الشركات التي قرأتها PromptQuorum في 23 ديسمبر 2026. لم تختبر PromptQuorum هذه الأدوات.',
+      'يشير تحليل نشرته G2 في 31 يوليو 2026 لـ 2,771 تقييمًا لمساعدي الكتابة بالذكاء الاصطناعي إلى أن معظم المقيّمين وفّروا وقتًا، بينما يكون الكتّاب المحترفون كثيرو الكتابة أكثر من المستخدمين العاديين ميلًا إلى الإفادة بأن مراجعة اقتراحات الذكاء الاصطناعي تلغي هذا التوفير. يقارن هذا الدليل أدوات الكتابة السحابية (Grammarly وJasper وSudowrite وQuillBot) بسلسلة محلية من Whisper مع نموذج لغوي محلي، استنادًا إلى تحليل G2 وإلى صفحات الخطط والدعم لدى الشركات التي قرأتها PromptQuorum في 23 ديسمبر 2026. لم تختبر PromptQuorum هذه الأدوات.',
     metaDescription:
       'مقارنة Grammarly وJasper مع Sudowrite وQuillBot وWhisper المحلي: أسعار الخطط والإملاء الصوتي والسحابي مقابل المحلي، بحسب صفحات الشركات وتحليل G2.',
     twitterDescription:
@@ -528,7 +528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل أدفع مقابل أداة كتابة سحابية أم أبني سلسلة محلية للذكاء الاصطناعي الصوتي؟',
         answer:
-          'بحسب G2، تشير 88% من تقييمات مساعدي الكتابة بالذكاء الاصطناعي إلى توفير صافٍ في الوقت، لكن كثيري الكتابة يفقدون هذا التوفير غالبًا في مراجعة الاقتراحات. تقدّم الأدوات السحابية مثل Grammarly وJasper تحريرًا أو توليدًا جاهزًا، أما سلسلة Whisper مع نموذج لغوي محلي فتُبقي المعالجة على جهازك لكنها تتطلب إعدادًا. يجمع كثير من الكتّاب بين الاثنين. قرأت PromptQuorum هذه المصادر في 23 ديسمبر 2026 ولم تختبر الأدوات.',
+          'بحسب G2، تشير 88% من تقييمات مساعدي الكتابة بالذكاء الاصطناعي إلى توفير صافٍ في الوقت، لكن كثيري الكتابة أكثر من المستخدمين العاديين ميلًا إلى الإفادة بأن مراجعة الاقتراحات تلغي هذا التوفير. تقدّم الأدوات السحابية مثل Grammarly وJasper تحريرًا أو توليدًا جاهزًا، أما سلسلة Whisper مع نموذج لغوي محلي فتُبقي المعالجة على جهازك لكنها تتطلب إعدادًا. يجمع كثير من الكتّاب بين الاثنين. قرأت PromptQuorum هذه المصادر في 23 ديسمبر 2026 ولم تختبر الأدوات.',
         bullets: [
           'حلّلت G2 عدد 2,771 تقييمًا (من 1 يناير إلى 8 يوليو 2026): أفادت 88% من التقييمات بتوفير صافٍ في الوقت؛ وبصورة منفصلة، 12% من المشترين كتّاب كثيرو الكتابة، وتقول G2 إنهم أكثر من المستخدمين العاديين ميلًا إلى الإفادة بأن عمل المراجعة يلغي هذا التوفير.',
           'يذكر مقال دعم Grammarly أن الإملاء الصوتي على iOS يحتاج إلى الإنترنت؛ ولم تجد PromptQuorum إملاءً صوتيًا لأجهزة الكمبيوتر في الصفحات المقروءة.',
@@ -759,7 +759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'العامل': 'مكان المعالجة',
-            'الأدوات السحابية': 'على خوادم الشركة',
+            'الأدوات السحابية': 'عادةً على خوادم الشركة',
             'الذكاء الاصطناعي المحلي': 'على جهازك ما لم يرسل تطبيق البيانات',
           },
           {
@@ -935,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'KI-Schreibtools für Autoren 2026: Grammarly vs. Jasper vs. lokale KI, Kosten, Datenschutz und Diktat',
     seoTitle: 'KI-Schreibtools 2026: Grammarly vs. Jasper vs. lokal',
     intro:
-      'Eine G2-Analyse von 2.771 Bewertungen zu KI-Schreibassistenten, veröffentlicht am 31. Juli 2026, berichtet, dass die meisten Bewertenden Zeit sparen, vielschreibende Profis diesen Gewinn aber oft beim Prüfen von KI-Vorschlägen verlieren. Dieser Leitfaden stellt Cloud-Schreibtools (Grammarly, Jasper, Sudowrite, QuillBot) einer lokalen Pipeline aus Whisper und LLM gegenüber. Grundlage sind die G2-Analyse sowie die Tarif- und Support-Seiten der Anbieter, die PromptQuorum am 23. Dezember 2026 gelesen hat. PromptQuorum hat diese Tools nicht getestet.',
+      'Eine G2-Analyse von 2.771 Bewertungen zu KI-Schreibassistenten, veröffentlicht am 31. Juli 2026, berichtet, dass die meisten Bewertenden Zeit sparen, vielschreibende Profis aber häufiger als Gelegenheitsnutzer berichten, dass das Prüfen von KI-Vorschlägen diesen Gewinn aufhebt. Dieser Leitfaden stellt Cloud-Schreibtools (Grammarly, Jasper, Sudowrite, QuillBot) einer lokalen Pipeline aus Whisper und LLM gegenüber. Grundlage sind die G2-Analyse sowie die Tarif- und Support-Seiten der Anbieter, die PromptQuorum am 23. Dezember 2026 gelesen hat. PromptQuorum hat diese Tools nicht getestet.',
     metaDescription:
       'Grammarly vs. Jasper, Sudowrite, QuillBot und lokales Whisper: Tarifpreise, Diktat-Unterstützung und Cloud-vs.-lokal-Abwägungen laut Anbieterseiten.',
     twitterDescription:
@@ -981,12 +981,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       }
     ],
     leadAnswerBlock:
-      '**Laut G2-Analyse 2026 sparen die meisten Bewertenden von KI-Schreibtools Zeit, vielschreibende Profis aber oft nicht. Laut Anbieterseiten setzt Grammarly auf Bearbeiten, Jasper auf Erstellen; lokales Whisper mit LLM kann auf Ihrem Rechner laufen. PromptQuorum las die Seiten am 23. Dezember 2026 und testete nichts.**',
+      '**Laut G2-Analyse 2026 sparen die meisten Bewertenden von KI-Schreibtools Zeit; Vielschreiber berichten häufiger als Gelegenheitsnutzer, dass Prüfaufwand die Ersparnis aufhebt. Laut Anbietern bearbeitet Grammarly, Jasper erstellt; lokales Whisper mit LLM kann auf Ihrem Rechner laufen. PromptQuorum las die Seiten am 23. Dezember 2026 und testete nichts.**',
     quickAnswerTop: {
       de: {
         question: 'Soll ich ein Cloud-Schreibtool bezahlen oder eine lokale Voice-KI-Pipeline aufbauen?',
         answer:
-          'Laut G2 zeigen 88 % der Bewertungen von KI-Schreibassistenten insgesamt eine Zeitersparnis, vielschreibende Profis verlieren den Gewinn aber oft beim Prüfen der Vorschläge. Cloud-Tools wie Grammarly und Jasper bieten fertiges Bearbeiten oder Erstellen; eine lokale Pipeline aus Whisper und LLM hält die Verarbeitung auf Ihrem Rechner, braucht aber Einrichtung. Viele Autoren kombinieren beides. PromptQuorum las diese Quellen am 23. Dezember 2026 und testete die Tools nicht.',
+          'Laut G2 zeigen 88 % der Bewertungen von KI-Schreibassistenten insgesamt eine Zeitersparnis, vielschreibende Profis berichten aber häufiger als Gelegenheitsnutzer, dass das Prüfen der Vorschläge den Gewinn aufhebt. Cloud-Tools wie Grammarly und Jasper bieten fertiges Bearbeiten oder Erstellen; eine lokale Pipeline aus Whisper und LLM hält die Verarbeitung auf Ihrem Rechner, braucht aber Einrichtung. Viele Autoren kombinieren beides. PromptQuorum las diese Quellen am 23. Dezember 2026 und testete die Tools nicht.',
         bullets: [
           'G2 wertete 2.771 Bewertungen aus (1. Januar bis 8. Juli 2026): 88 % der Bewertungen berichten eine Zeitersparnis; getrennt davon sind 12 % der Käufer Vielschreiber, und laut G2 berichten sie häufiger als Gelegenheitsnutzer, dass Prüfaufwand die Ersparnis aufhebt.',
           'Laut Grammarlys Support-Artikel braucht das Diktat unter iOS Internet; PromptQuorum fand auf den gelesenen Seiten kein Desktop-Diktat.',
@@ -1217,7 +1217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Faktor': 'Wo die Verarbeitung läuft',
-            'Cloud-Schreibtools': 'Auf Servern des Anbieters',
+            'Cloud-Schreibtools': 'In der Regel auf Servern des Anbieters',
             'Lokale KI': 'Auf Ihrem Rechner, sofern keine App Daten sendet',
           },
           {
@@ -1393,7 +1393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Herramientas de escritura con IA para escritores en 2026: Grammarly vs. Jasper vs. IA local, costo, privacidad y dictado',
     seoTitle: 'Escritura con IA 2026: Grammarly vs Jasper vs local',
     intro:
-      'Un análisis de G2 sobre 2.771 reseñas de asistentes de escritura con IA, publicado el 31 de julio de 2026, indica que la mayoría de los reseñadores ahorra tiempo, mientras que los escritores profesionales de alto volumen suelen perder esa ganancia revisando las sugerencias de la IA. Esta guía compara herramientas de escritura en la nube (Grammarly, Jasper, Sudowrite, QuillBot) con una cadena local de Whisper más LLM, a partir del análisis de G2 y de las páginas de planes y soporte de los proveedores que PromptQuorum leyó el 23 de diciembre de 2026. PromptQuorum no probó estas herramientas.',
+      'Un análisis de G2 sobre 2.771 reseñas de asistentes de escritura con IA, publicado el 31 de julio de 2026, indica que la mayoría de los reseñadores ahorra tiempo, mientras que los escritores profesionales de alto volumen son más propensos que los usuarios ocasionales a informar de que revisar las sugerencias de la IA anula ese ahorro. Esta guía compara herramientas de escritura en la nube (Grammarly, Jasper, Sudowrite, QuillBot) con una cadena local de Whisper más LLM, a partir del análisis de G2 y de las páginas de planes y soporte de los proveedores que PromptQuorum leyó el 23 de diciembre de 2026. PromptQuorum no probó estas herramientas.',
     metaDescription:
       'Grammarly vs Jasper, además de Sudowrite, QuillBot y Whisper local: precios de planes, dictado y nube frente a local, según páginas de proveedores y G2.',
     twitterDescription:
@@ -1444,7 +1444,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Debo pagar una herramienta de escritura en la nube o montar una cadena local de IA de voz?',
         answer:
-          'Según G2, el 88 % de las reseñas de asistentes de escritura con IA indica un ahorro de tiempo neto, pero los escritores de alto volumen suelen perder esa ganancia revisando sugerencias. Las herramientas en la nube como Grammarly y Jasper ofrecen edición o generación ya listas; una cadena local de Whisper más LLM mantiene el procesamiento en tu equipo, pero requiere configuración. Muchos escritores combinan ambas. PromptQuorum leyó estas fuentes el 23 de diciembre de 2026 y no probó las herramientas.',
+          'Según G2, el 88 % de las reseñas de asistentes de escritura con IA indica un ahorro de tiempo neto, pero los escritores de alto volumen son más propensos que los usuarios ocasionales a informar de que revisar las sugerencias anula el ahorro. Las herramientas en la nube como Grammarly y Jasper ofrecen edición o generación ya listas; una cadena local de Whisper más LLM mantiene el procesamiento en tu equipo, pero requiere configuración. Muchos escritores combinan ambas. PromptQuorum leyó estas fuentes el 23 de diciembre de 2026 y no probó las herramientas.',
         bullets: [
           'G2 analizó 2.771 reseñas (del 1 de enero al 8 de julio de 2026): el 88 % de las reseñas informa de un ahorro de tiempo neto; por separado, el 12 % de los compradores son escritores de alto volumen, y G2 dice que son más propensos que los usuarios ocasionales a informar de que el trabajo de revisión anula el ahorro.',
           'El artículo de soporte de Grammarly indica que su dictado en iOS necesita internet; PromptQuorum no encontró dictado para ordenador en las páginas leídas.',
@@ -1675,7 +1675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Factor': 'Dónde se procesa',
-            'Herramientas en la nube': 'En servidores del proveedor',
+            'Herramientas en la nube': 'Normalmente en servidores del proveedor',
             'IA local': 'En tu equipo, salvo que una app envíe datos',
           },
           {
@@ -1851,7 +1851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Outils d\'écriture IA pour rédacteurs en 2026 : Grammarly vs Jasper vs IA locale, coût, confidentialité et dictée',
     seoTitle: 'Outils d’écriture IA 2026 : Grammarly vs Jasper vs local',
     intro:
-      'Une analyse de G2 portant sur 2 771 avis d\'assistants d\'écriture IA, publiée le 31 juillet 2026, indique que la plupart des auteurs d\'avis gagnent du temps, alors que les rédacteurs professionnels à gros volume perdent souvent ce gain à relire les suggestions de l\'IA. Ce guide met les outils d\'écriture cloud (Grammarly, Jasper, Sudowrite, QuillBot) face à une chaîne locale Whisper plus LLM, à partir de l\'analyse de G2 et des pages de tarifs et d\'assistance des éditeurs, lues par PromptQuorum le 23 décembre 2026. PromptQuorum n\'a pas testé ces outils.',
+      'Une analyse de G2 portant sur 2 771 avis d\'assistants d\'écriture IA, publiée le 31 juillet 2026, indique que la plupart des auteurs d\'avis gagnent du temps, alors que les rédacteurs professionnels à gros volume sont plus enclins que les utilisateurs occasionnels à rapporter que la relecture des suggestions de l\'IA annule ce gain. Ce guide met les outils d\'écriture cloud (Grammarly, Jasper, Sudowrite, QuillBot) face à une chaîne locale Whisper plus LLM, à partir de l\'analyse de G2 et des pages de tarifs et d\'assistance des éditeurs, lues par PromptQuorum le 23 décembre 2026. PromptQuorum n\'a pas testé ces outils.',
     metaDescription:
       'Grammarly vs Jasper, Sudowrite, QuillBot et Whisper en local : tarifs, dictée vocale et compromis cloud ou local, d\'après les pages des éditeurs et G2.',
     twitterDescription:
@@ -1902,7 +1902,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Faut-il payer un outil d\'écriture cloud ou monter une chaîne vocale IA locale ?',
         answer:
-          'Selon G2, 88 % des avis d\'assistants d\'écriture IA indiquent un gain de temps global, mais les rédacteurs à gros volume perdent souvent ce gain à relire les suggestions. Les outils cloud comme Grammarly et Jasper proposent une correction ou une génération toutes prêtes ; une chaîne locale Whisper plus LLM garde le traitement sur votre machine, mais demande une installation. Beaucoup combinent les deux. PromptQuorum a lu ces sources le 23 décembre 2026 et n\'a pas testé les outils.',
+          'Selon G2, 88 % des avis d\'assistants d\'écriture IA indiquent un gain de temps global, mais les rédacteurs à gros volume sont plus enclins que les utilisateurs occasionnels à rapporter que la relecture des suggestions annule ce gain. Les outils cloud comme Grammarly et Jasper proposent une correction ou une génération toutes prêtes ; une chaîne locale Whisper plus LLM garde le traitement sur votre machine, mais demande une installation. Beaucoup combinent les deux. PromptQuorum a lu ces sources le 23 décembre 2026 et n\'a pas testé les outils.',
         bullets: [
           'G2 a analysé 2 771 avis (du 1er janvier au 8 juillet 2026) : 88 % des avis rapportent un gain de temps ; séparément, 12 % des acheteurs sont des rédacteurs à gros volume, et G2 indique qu\'ils sont plus enclins que les utilisateurs occasionnels à rapporter que la relecture annule le gain.',
           'Selon l\'article d\'assistance de Grammarly, sa dictée sur iOS exige Internet ; PromptQuorum n\'a trouvé aucune dictée pour ordinateur sur les pages lues.',
@@ -2133,7 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Critère': 'Où tourne le traitement',
-            'Outils d\'écriture cloud': 'Sur les serveurs de l\'éditeur',
+            'Outils d\'écriture cloud': 'En général sur les serveurs de l\'éditeur',
             'IA locale': 'Sur votre machine, sauf envoi par une app',
           },
           {
@@ -2309,7 +2309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'ライター向けAI執筆ツール2026:Grammarly対Jasper対ローカルAI、料金・プライバシー・音声入力',
     seoTitle: 'AI執筆2026:Grammarly対Jasper対ローカル',
     intro:
-      'G2が2026年7月31日に公開した、AI執筆アシスタントの2,771件のレビューの分析によると、レビュー投稿者の多くは時間を節約している一方、大量に書くプロのライターはAIの提案を確認する作業で、その節約分を失うことが多いとされています。このガイドは、クラウド執筆ツール(Grammarly、Jasper、Sudowrite、QuillBot)と、WhisperにローカルLLMを組み合わせたローカル構成を、G2の分析と、PromptQuorumが2026年12月23日に読み取った各社の料金・サポートページに基づいて比較します。PromptQuorumはこれらのツールをテストしていません。',
+      'G2が2026年7月31日に公開した、AI執筆アシスタントの2,771件のレビューの分析によると、レビュー投稿者の多くは時間を節約している一方、大量に書くプロのライターは一般の利用者より、AIの提案を確認する作業が節約を打ち消すと答える傾向が強いとされています。このガイドは、クラウド執筆ツール(Grammarly、Jasper、Sudowrite、QuillBot)と、WhisperにローカルLLMを組み合わせたローカル構成を、G2の分析と、PromptQuorumが2026年12月23日に読み取った各社の料金・サポートページに基づいて比較します。PromptQuorumはこれらのツールをテストしていません。',
     metaDescription:
       'GrammarlyとJasper、Sudowrite、QuillBot、ローカルWhisperの料金プラン、音声入力、クラウドとローカルの違いを、各社ページとG2の分析から整理します。',
     twitterDescription:
@@ -2360,7 +2360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: 'クラウド執筆ツールにお金を払うべきか、ローカルのAI音声構成を組むべきか?',
         answer:
-          'G2によると、AI執筆アシスタントのレビューの88%が全体として時間の節約を挙げていますが、大量に書く人は提案の確認でその節約分を失うことが多いとされています。GrammarlyやJasperなどのクラウドツールは編集や生成をすぐ使える形で提供し、WhisperにローカルLLMを組み合わせた構成は処理を手元のコンピューターで行えますが、設定が必要です。両方を組み合わせるライターも多くいます。PromptQuorumは2026年12月23日にこれらの情報源を読み取っており、ツールのテストはしていません。',
+          'G2によると、AI執筆アシスタントのレビューの88%が全体として時間の節約を挙げていますが、大量に書く人は一般の利用者より、提案の確認が節約を打ち消すと答える傾向が強いとされています。GrammarlyやJasperなどのクラウドツールは編集や生成をすぐ使える形で提供し、WhisperにローカルLLMを組み合わせた構成は処理を手元のコンピューターで行えますが、設定が必要です。両方を組み合わせるライターも多くいます。PromptQuorumは2026年12月23日にこれらの情報源を読み取っており、ツールのテストはしていません。',
         bullets: [
           'G2は2,771件のレビュー(2026年1月1日から7月8日)を分析:レビューの88%が全体の時間節約を報告しています。これとは別に、購入者の12%が大量に書く人で、G2は、そうした人は一般の利用者より、確認作業が節約を打ち消すと答える傾向が強いとしています。',
           'Grammarlyのサポート記事は、iOSでの音声入力にインターネット接続が必要と説明しています。PromptQuorumは、読み取ったページでパソコン向けの音声入力を見つけられませんでした。',
@@ -2591,7 +2591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '要素': '処理される場所',
-            'クラウドツール': 'ベンダーのサーバー上',
+            'クラウドツール': '通常はベンダーのサーバー上',
             'ローカルAI': '自分のPC上(アプリが送信しない限り)',
           },
           {
@@ -2669,7 +2669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'JasperやGrammarlyは私のデータをAIモデルの学習に使いますか?',
-            a: 'Jasperの料金ページによると、Jasperは顧客データをAIモデルの学習に使わず、データを米国のデータセンターに置いています。Grammarlyの音声入力のページによると、音声はモデルの学習に使われません。PromptQuorumは、2026年12月23日の時点でタイプした文章に関するGrammarlyの規約を読み取っていません。各社の最新のプライバシーポリシーをご確認ください。',
+            a: 'Jasperの料金ページによると、Jasperは顧客データをAIモデルの学習に使わず、データを米国のデータセンターに置いています。Grammarlyの音声入力のページによると、音声はモデルの学習に使われません。PromptQuorumは、2026年12月23日には、タイプした文章に関するGrammarlyの規約を読み取っていません。各社の最新のプライバシーポリシーをご確認ください。',
           },
           {
             q: 'ローカルLLMでGrammarlyの代わりになりますか?',
@@ -2767,7 +2767,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '작가를 위한 AI 글쓰기 도구 2026: Grammarly vs. Jasper vs. 로컬 AI, 비용, 개인정보, 음성 입력',
     seoTitle: 'AI 글쓰기 2026: Grammarly vs Jasper vs 로컬',
     intro:
-      'G2가 2026년 7월 31일에 공개한 AI 글쓰기 어시스턴트 리뷰 2,771건의 분석에 따르면, 리뷰어 대부분은 시간을 절약하지만 대량으로 글을 쓰는 전문 작가는 AI 제안을 검토하느라 그 절약분을 잃는 경우가 많습니다. 이 가이드는 클라우드 글쓰기 도구(Grammarly, Jasper, Sudowrite, QuillBot)와 Whisper에 로컬 LLM을 결합한 로컬 구성을, G2 분석과 PromptQuorum이 2026년 12월 23일에 읽은 각 공급업체의 요금제·지원 페이지를 바탕으로 비교합니다. PromptQuorum은 이 도구들을 테스트하지 않았습니다.',
+      'G2가 2026년 7월 31일에 공개한 AI 글쓰기 어시스턴트 리뷰 2,771건의 분석에 따르면, 리뷰어 대부분은 시간을 절약하지만 대량으로 글을 쓰는 전문 작가는 일반 사용자보다 AI 제안을 검토하는 작업이 그 절약분을 상쇄한다고 답하는 경향이 더 큽니다. 이 가이드는 클라우드 글쓰기 도구(Grammarly, Jasper, Sudowrite, QuillBot)와 Whisper에 로컬 LLM을 결합한 로컬 구성을, G2 분석과 PromptQuorum이 2026년 12월 23일에 읽은 각 공급업체의 요금제·지원 페이지를 바탕으로 비교합니다. PromptQuorum은 이 도구들을 테스트하지 않았습니다.',
     metaDescription:
       'Grammarly와 Jasper, Sudowrite, QuillBot, 로컬 Whisper의 요금제, 음성 입력, 클라우드와 로컬의 차이를 각 공급업체 페이지와 G2 분석으로 정리했습니다.',
     twitterDescription:
@@ -2818,7 +2818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '클라우드 글쓰기 도구에 비용을 내야 할까요, 아니면 로컬 AI 음성 구성을 직접 만들어야 할까요?',
         answer:
-          'G2에 따르면 AI 글쓰기 어시스턴트 리뷰의 88%가 전체적인 시간 절약을 꼽지만, 대량으로 쓰는 작가는 제안을 검토하느라 그 절약분을 잃는 경우가 많습니다. Grammarly와 Jasper 같은 클라우드 도구는 편집이나 생성을 바로 쓸 수 있게 제공하고, Whisper에 로컬 LLM을 결합한 구성은 처리를 내 컴퓨터에서 하지만 설정이 필요합니다. 둘을 함께 쓰는 작가도 많습니다. PromptQuorum은 2026년 12월 23일에 이 자료들을 읽었으며 도구를 테스트하지 않았습니다.',
+          'G2에 따르면 AI 글쓰기 어시스턴트 리뷰의 88%가 전체적인 시간 절약을 꼽지만, 대량으로 쓰는 작가는 일반 사용자보다 제안을 검토하는 작업이 그 절약분을 상쇄한다고 답하는 경향이 더 큽니다. Grammarly와 Jasper 같은 클라우드 도구는 편집이나 생성을 바로 쓸 수 있게 제공하고, Whisper에 로컬 LLM을 결합한 구성은 처리를 내 컴퓨터에서 하지만 설정이 필요합니다. 둘을 함께 쓰는 작가도 많습니다. PromptQuorum은 2026년 12월 23일에 이 자료들을 읽었으며 도구를 테스트하지 않았습니다.',
         bullets: [
           'G2는 리뷰 2,771건(2026년 1월 1일부터 7월 8일)을 분석했습니다. 리뷰의 88%가 전체적인 시간 절약을 보고합니다. 별도로 구매자의 12%는 대량으로 쓰는 사람이며, G2는 이들이 일반 사용자보다 검토 작업이 절약분을 상쇄한다고 답하는 경향이 더 크다고 밝힙니다.',
           'Grammarly 지원 문서는 iOS의 음성 입력에 인터넷 연결이 필요하다고 설명합니다. PromptQuorum은 읽은 페이지에서 컴퓨터용 음성 입력을 찾지 못했습니다.',
@@ -3049,7 +3049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '요소': '처리 위치',
-            '클라우드 도구': '공급업체 서버',
+            '클라우드 도구': '보통 공급업체 서버',
             '로컬 AI': '내 컴퓨터(앱이 전송하지 않는 한)',
           },
           {
@@ -3127,7 +3127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Jasper와 Grammarly는 제 데이터를 AI 모델 학습에 사용하나요?',
-            a: 'Jasper 가격 페이지에 따르면 Jasper는 고객 데이터를 AI 모델 학습에 사용하지 않으며 데이터를 미국 데이터센터에 둡니다. Grammarly 음성 입력 페이지에 따르면 음성 입력 오디오는 모델 학습에 쓰이지 않습니다. PromptQuorum은 2026년 12월 23일 기준으로 입력한 텍스트에 대한 Grammarly 약관을 읽지 않았습니다. 각 공급업체의 현재 개인정보 처리방침을 확인하세요.',
+            a: 'Jasper 가격 페이지에 따르면 Jasper는 고객 데이터를 AI 모델 학습에 사용하지 않으며 데이터를 미국 데이터센터에 둡니다. Grammarly 음성 입력 페이지에 따르면 음성 입력 오디오는 모델 학습에 쓰이지 않습니다. PromptQuorum은 2026년 12월 23일에 입력한 텍스트에 대한 Grammarly 약관을 읽지 않았습니다. 각 공급업체의 현재 개인정보 처리방침을 확인하세요.',
           },
           {
             q: '로컬 LLM이 Grammarly를 대체할 수 있나요?',
@@ -3225,7 +3225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Ferramentas de escrita com IA para escritores em 2026: Grammarly vs. Jasper vs. IA local, custo, privacidade e ditado',
     seoTitle: 'Escrita com IA 2026: Grammarly vs Jasper vs local',
     intro:
-      'Uma análise da G2 sobre 2.771 avaliações de assistentes de escrita com IA, publicada em 31 de julho de 2026, indica que a maioria dos avaliadores economiza tempo, enquanto escritores profissionais de alto volume costumam perder esse ganho revisando as sugestões da IA. Este guia compara ferramentas de escrita na nuvem (Grammarly, Jasper, Sudowrite, QuillBot) com uma cadeia local de Whisper mais LLM, com base na análise da G2 e nas páginas de planos e suporte dos fornecedores que a PromptQuorum leu em 23 de dezembro de 2026. A PromptQuorum não testou essas ferramentas.',
+      'Uma análise da G2 sobre 2.771 avaliações de assistentes de escrita com IA, publicada em 31 de julho de 2026, indica que a maioria dos avaliadores economiza tempo, enquanto escritores profissionais de alto volume têm mais probabilidade do que usuários ocasionais de relatar que revisar as sugestões da IA anula essa economia. Este guia compara ferramentas de escrita na nuvem (Grammarly, Jasper, Sudowrite, QuillBot) com uma cadeia local de Whisper mais LLM, com base na análise da G2 e nas páginas de planos e suporte dos fornecedores que a PromptQuorum leu em 23 de dezembro de 2026. A PromptQuorum não testou essas ferramentas.',
     metaDescription:
       'Grammarly vs Jasper, além de Sudowrite, QuillBot e Whisper local: preços de planos, ditado e nuvem versus local, segundo páginas de fornecedores e G2.',
     twitterDescription:
@@ -3276,7 +3276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Devo pagar por uma ferramenta de escrita na nuvem ou montar uma cadeia local de IA de voz?',
         answer:
-          'Segundo a G2, 88% das avaliações de assistentes de escrita com IA indicam economia líquida de tempo, mas quem escreve em alto volume costuma perder esse ganho revisando sugestões. Ferramentas na nuvem como Grammarly e Jasper oferecem edição ou geração prontas; uma cadeia local de Whisper mais LLM mantém o processamento no seu computador, mas exige configuração. Muitos escritores combinam as duas. A PromptQuorum leu estas fontes em 23 de dezembro de 2026 e não testou as ferramentas.',
+          'Segundo a G2, 88% das avaliações de assistentes de escrita com IA indicam economia líquida de tempo, mas quem escreve em alto volume tem mais probabilidade do que usuários ocasionais de relatar que revisar sugestões anula a economia. Ferramentas na nuvem como Grammarly e Jasper oferecem edição ou geração prontas; uma cadeia local de Whisper mais LLM mantém o processamento no seu computador, mas exige configuração. Muitos escritores combinam as duas. A PromptQuorum leu estas fontes em 23 de dezembro de 2026 e não testou as ferramentas.',
         bullets: [
           'A G2 analisou 2.771 avaliações (de 1º de janeiro a 8 de julho de 2026): 88% das avaliações relatam economia líquida de tempo; separadamente, 12% dos compradores são escritores de alto volume, e a G2 diz que eles têm mais probabilidade que usuários ocasionais de relatar que o trabalho de revisão anula a economia.',
           'O artigo de suporte do Grammarly informa que o ditado no iOS exige internet; a PromptQuorum não encontrou ditado para computador nas páginas lidas.',
@@ -3507,7 +3507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Fator': 'Onde processa',
-            'Ferramentas na nuvem': 'Nos servidores do fornecedor',
+            'Ferramentas na nuvem': 'Normalmente nos servidores do fornecedor',
             'IA local': 'No seu computador, salvo se um app enviar dados',
           },
           {
@@ -3683,7 +3683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '写作者的AI写作工具2026：Grammarly对比Jasper对比本地AI，成本、隐私与语音输入',
     seoTitle: 'AI写作2026：Grammarly、Jasper与本地AI对比',
     intro:
-      'G2于2026年7月31日发布的分析涵盖2,771条AI写作助手评价，其中多数评价者表示节省了时间，而大量写作的专业写作者往往因为要审核AI的建议而失去这部分节省。本指南依据G2的分析，以及PromptQuorum于2026年12月23日读取的各厂商定价与支持页面，对比云端写作工具（Grammarly、Jasper、Sudowrite、QuillBot）与Whisper加本地LLM的本地方案。PromptQuorum没有测试过这些工具。',
+      'G2于2026年7月31日发布的分析涵盖2,771条AI写作助手评价，其中多数评价者表示节省了时间，而大量写作的专业写作者比普通用户更倾向于表示审核AI建议的工作会抵消这部分节省。本指南依据G2的分析，以及PromptQuorum于2026年12月23日读取的各厂商定价与支持页面，对比云端写作工具（Grammarly、Jasper、Sudowrite、QuillBot）与Whisper加本地LLM的本地方案。PromptQuorum没有测试过这些工具。',
     metaDescription:
       '对比Grammarly与Jasper，并涵盖Sudowrite、QuillBot和本地Whisper：依据厂商页面与G2分析，梳理套餐价格、语音输入，以及云端与本地的取舍。',
     twitterDescription:
@@ -3734,7 +3734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '我应该为云端写作工具付费，还是自己搭建本地AI语音方案？',
         answer:
-          '据G2，AI写作助手评价中有88%提到整体节省了时间，但大量写作者往往因审核建议而失去这部分节省。Grammarly和Jasper等云端工具提供现成的编辑或生成功能，而Whisper加本地LLM的方案把处理放在你自己的电脑上，但需要配置。不少写作者会两者结合。PromptQuorum于2026年12月23日读取了这些资料，没有测试这些工具。',
+          '据G2，AI写作助手评价中有88%提到整体节省了时间，但大量写作者比普通用户更倾向于表示审核建议的工作会抵消这部分节省。Grammarly和Jasper等云端工具提供现成的编辑或生成功能，而Whisper加本地LLM的方案把处理放在你自己的电脑上，但需要配置。不少写作者会两者结合。PromptQuorum于2026年12月23日读取了这些资料，没有测试这些工具。',
         bullets: [
           'G2分析了2,771条评价（2026年1月1日至7月8日）：88%的评价报告整体节省了时间；另外，12%的购买者是大量写作者，G2称他们比普通用户更倾向于表示审核工作会抵消节省的时间。',
           'Grammarly支持文章称，iOS上的语音输入需要联网；PromptQuorum在读取的页面中没有找到电脑端的语音输入。',
@@ -3965,7 +3965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '因素': '处理位置',
-            '云端工具': '厂商的服务器',
+            '云端工具': '通常在厂商的服务器上',
             '本地AI': '你的电脑（除非应用发送数据）',
           },
           {
@@ -4047,11 +4047,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '本地LLM能取代Grammarly吗？',
-            a: 'PromptQuorum没有测试过。本地方案同样可以在你的电脑上编辑和改写文字，但模型、提示词和检查都要自己准备。Grammarly语言页面的FAQ提到包含英语在内的23种语言的拼写和语法辅助，同一页面在别处给出了不同的总数（见下一个问题），中文出现在文中翻译的语言列表中；本地模型的覆盖取决于你选的模型，Whisper的分词器则列出了用于转写的100种语言。',
+            a: 'PromptQuorum没有测试过。本地方案同样可以在你的电脑上编辑和改写文字，但模型、提示词和检查都要自己准备。Grammarly语言页面的FAQ提到包含英语在内的23种语言的拼写和语法辅助，同一页面在别处给出了不同的总数（见下一个问题），中文出现在该页面的主体语言列表和翻译列表中；本地模型的覆盖取决于你选的模型，Whisper的分词器则列出了用于转写的100种语言。',
           },
           {
             q: 'Grammarly支持哪些语言？',
-            a: '据Grammarly语言页面，基础拼写和语法建议覆盖23种语言，包括德语和韩语，而高级建议和段落改写列出的是英语、西班牙语、法语、德语、葡萄牙语和意大利语。中文在该页面中只出现在文中翻译的列表里，而Grammarly支持文章把日语和中文列为建议语言，两个页面并不一致。阿拉伯语在两份列表中都没有出现。该语言页面还写有“20多种语言”和19种翻译语言，因此总数并不完全一致。',
+            a: '据Grammarly语言页面，基础拼写和语法建议覆盖23种语言，包括德语和韩语，而高级建议和段落改写列出的是英语、西班牙语、法语、德语、葡萄牙语和意大利语。中文出现在该页面的主体语言列表和翻译列表中，但不在FAQ的建议语言列表中，而Grammarly支持文章把日语和中文列为建议语言；两个页面并不一致。阿拉伯语在两份列表中都没有出现。该语言页面还写有“20多种语言”和19种翻译语言，因此总数并不完全一致。',
           },
           {
             q: '本地Whisper方案需要什么？',
