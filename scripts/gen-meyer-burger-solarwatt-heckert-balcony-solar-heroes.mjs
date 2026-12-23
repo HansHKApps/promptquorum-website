@@ -27,12 +27,12 @@ const SPECS = {
     highlights: ["Meyer Burger : insolvabilité demandée en Allemagne", "Heckert propose des kits balcon Zeus", "Aucun kit balcon Solarwatt trouvé"],
   },
   ja: {
-    title: "マイヤーブルガー、ソーラーワット、ヘッケルトソーラー：ドイツ製パネルメーカー比較",
-    highlights: ["マイヤーブルガー独子会社 破産申請", "ヘッケルトはZEUSセット掲載", "ソーラーワットのキット見当たらず"],
+    title: "マイヤーブルガー、ソーラーワット、ヘッケルトソーラー：ドイツのパネルメーカー3社のプロフィール",
+    highlights: ["マイヤーブルガー独子会社 倒産申請", "ヘッケルトはZEUSセット掲載", "ソーラーワットのキット見当たらず"],
   },
   zh: {
     title: "Meyer Burger、Solarwatt、Heckert Solar：德国阳台光伏板制造商简介",
-    highlights: ["德国子公司申请破产", "Heckert列出阳台套装", "未找到Solarwatt阳台套装"],
+    highlights: ["Meyer Burger德国公司申请破产", "Heckert列出阳台套装", "未找到Solarwatt阳台套装"],
   },
   es: {
     title: "Meyer Burger, Solarwatt y Heckert Solar: perfil de fabricantes alemanes de paneles",
@@ -48,7 +48,7 @@ const SPECS = {
   },
   ko: {
     title: "Meyer Burger, Solarwatt, Heckert Solar: 독일 패널 제조사 프로필",
-    highlights: ["독일 자회사 파산 신청", "Heckert 발코니 세트 게재", "Solarwatt 키트 미발견"],
+    highlights: ["Meyer Burger 독일 도산신청", "Heckert 발코니 세트 게재", "Solarwatt 키트 미발견"],
   },
 }
 
