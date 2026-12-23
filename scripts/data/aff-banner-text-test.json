@@ -219,7 +219,7 @@
    "cluster": "local-llms",
    "tier": "high"
   },
-  "/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026": {
+  "/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai": {
    "arm": "T4",
    "cluster": "local-llms",
    "tier": "high"

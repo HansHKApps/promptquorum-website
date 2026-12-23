@@ -91,6 +91,17 @@ const nextConfig: NextConfig = {
         destination: '/:lang/power-local-llm/local-ai-agents-with-mcp',
         permanent: true,
       },
+      // Year dropped from the slug (2026-12-23): alibaba-cloud-vs-tencent-cloud-gpu-ai-2026 -> alibaba-cloud-vs-tencent-cloud-gpu-ai (all 9 locales).
+      {
+        source: '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+        destination: '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+        destination: '/:lang/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai',
+        permanent: true,
+      },
       // Year dropped from the slug (2026-12-23): best-local-reasoning-model-deepseek-r1-2026 -> best-local-reasoning-model-deepseek-r1 (all 9 locales).
       {
         source: '/local-llms/best-local-reasoning-model-deepseek-r1-2026',

@@ -71,7 +71,7 @@ import { article as a_run_qwen_vl_locally_2026 } from "./articles/run-qwen-vl-lo
 import { article as a_qwen_local_deployment_guide_2026 } from "./articles/qwen-local-deployment-guide-2026";
 import { article as a_xinference_llama_qwen_chatglm_mistral } from "./articles/xinference-llama-qwen-chatglm-mistral";
 // Commercial Sprint 2026-05-26
-import { article as a_alibaba_cloud_vs_tencent_cloud_gpu_ai_2026 } from "./articles/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026";
+import { article as a_alibaba_cloud_vs_tencent_cloud_gpu_ai } from "./articles/alibaba-cloud-vs-tencent-cloud-gpu-ai";
 import { article as a_best_gpu_for_llm_inference_under_500_2026 } from "./articles/best-gpu-for-llm-inference-under-500-2026";
 import { article as a_local_llm_cost_calculator_build_vs_rent_2026 } from "./articles/local-llm-cost-calculator-build-vs-rent-2026";
 // WWDC 2026 Apple on-device AI
@@ -312,7 +312,7 @@ export const llmContent: Record<string, Partial<Record<Language, LLMArticle>>> =
   "xinference-llama-qwen-chatglm-mistral": a_xinference_llama_qwen_chatglm_mistral,
   "qwen-local-deployment-guide-2026": a_qwen_local_deployment_guide_2026,
   // Commercial Sprint 2026-05-26
-  "alibaba-cloud-vs-tencent-cloud-gpu-ai-2026": a_alibaba_cloud_vs_tencent_cloud_gpu_ai_2026,
+  "alibaba-cloud-vs-tencent-cloud-gpu-ai": a_alibaba_cloud_vs_tencent_cloud_gpu_ai,
   "best-gpu-for-llm-inference-under-500-2026": a_best_gpu_for_llm_inference_under_500_2026,
   "local-llm-cost-calculator-build-vs-rent-2026": a_local_llm_cost_calculator_build_vs_rent_2026,
   // WWDC 2026 Apple on-device AI

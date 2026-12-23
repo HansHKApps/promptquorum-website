@@ -9,7 +9,7 @@ export const INLINE_BUTTON_TEST_ARMS: Readonly<Record<string, InlineButtonArm>> 
   '/balcony-solar/jackery-balcony-solar': 'T0',
   '/balcony-solar/plug-in-balcony-solar-uk-rules': 'S2',
   '/balcony-solar/renogy-balcony-solar': 'T0',
-  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026': 'P0',
+  '/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai': 'P0',
   '/local-llms/best-ai-agent-framework': 'T0',
   '/local-llms/best-ai-code-review-tools': 'W2',
   '/local-llms/best-amd-gpus-local-llm': 'W2',
