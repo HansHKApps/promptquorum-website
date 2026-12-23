@@ -47,7 +47,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'There is no single best provider; the right one follows the workload. Runpod is the broadest default: per-second billing, Pods and Serverless, and a documented vLLM worker. Vast.ai and Clore.ai are marketplaces where individual hosts supply the hardware, so they can be cheaper but their host-supplied tiers should not hold sensitive data (Vast.ai also documents a separate Secure Cloud tier). DigitalOcean and Cherry Servers run data-center hardware with documented regions; UpCloud is also a data-center provider and lists GPU plans in euros, with spot instances in Helsinki. Novita AI sells a model API as well as GPUs. Prices below were read on each provider\'s own pages on 2026-12-23 (Vultr: 2026-11-22, access error on 2026-12-23).',
         bullets: [
           'Lowest 24 GB price read on a provider page for this comparison: Runpod RTX A5000 at $0.27/hr; RTX 4090 at $0.89/hr (pricing page, read 2026-12-23)',
-          'Marketplaces (Vast.ai, Clore.ai): hardware is host-supplied; live per-GPU prices were not verifiable here',
+          'Marketplaces (Vast.ai, Clore.ai): hardware is host-supplied and hosts set the prices; Vast.ai live prices could not be read here, Clore.ai RTX 4090 listings are in the table below',
           'EU data: DigitalOcean lists an Amsterdam data center, Cherry Servers lists Lithuania, Stockholm, Amsterdam and Frankfurt (read 2026-11-22), UpCloud lists Helsinki for spot',
           'Crypto payment: Clore.ai (CLORE, BTC, USDT, USDC), Vast.ai and Cherry Servers also list crypto options',
           'Model API instead of GPUs: Novita AI lists per-token prices, for example $0.057 input / $0.339 output per 1M tokens for Qwen4 35B A3B',
@@ -85,7 +85,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'EU data: DigitalOcean (Amsterdam), Cherry Servers (Lithuania, Stockholm, Amsterdam, Frankfurt) (Cherry Servers locations: read on 2026-11-22; its locations page returned an access error on 2026-12-23) and UpCloud (Helsinki spot instances, euro billing)',
           'Local-market options read on their own pages: Sakura Internet (Japan), NAVER Cloud (Korea) and Hetzner (Germany), in a separate section',
           'CUDO Compute closed its public on-demand platform on 2026-03-31 per its [docs](https://docs.cudocompute.com/); deployments start at 128 GPUs',
-          'Several prices (Vast.ai and Clore.ai live offers, Novita AI GPU rates, Vultr on 2026-12-23) could not be read on official pages and are marked "not listed"',
+          'Several prices (Vast.ai live offers, Novita AI GPU rates, Vultr on 2026-12-23) could not be read on official pages and are marked "not listed"',
         ],
       },
       verdictBox: {
@@ -93,7 +93,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict: Which Cloud GPU Provider to Pick',
         highlight: true,
         content:
-          '**Pick Runpod when you want to rent a specific GPU by the second with no contract; pick a marketplace only when price matters more than predictability; pick a data-center provider when data location, uptime or a monthly server matter.** PromptQuorum\'s assessment, based on provider-published pages read on 2026-12-23 and not on hands-on testing.\n\nRunpod has the widest GPU price list read here, across the GPUs listed. Vast.ai and Clore.ai may be cheaper on a given day, but their live prices could not be read, and their hardware comes from individual hosts. DigitalOcean, Vultr and UpCloud sell data-center GPU servers; DigitalOcean\'s, Cherry Servers\' and UpCloud\'s spot-instance regions were read on their own pages (Cherry Servers locations: read on 2026-11-22); Cherry Servers and Database Mart rent dedicated GPU servers by the hour or month.\n\nIf you are choosing between two specific providers, the [Runpod vs Vast.ai pricing comparison](/prompt-bites/runpod-vs-vastai-pricing) goes deeper on that pair.',
+          '**Pick Runpod when you want to rent a specific GPU by the second with no contract; pick a marketplace only when price matters more than predictability; pick a data-center provider when data location, uptime or a monthly server matter.** PromptQuorum\'s assessment, based on provider-published pages read on 2026-12-23 and not on hands-on testing.\n\nRunpod has the widest GPU price list read here, across the GPUs listed. Vast.ai and Clore.ai may be cheaper on a given day: PromptQuorum read Clore.ai RTX 4090 listings from about $0.17 per GPU-hour before fees (the [Clore.ai review](/power-local-llm/clore-ai-review) gives the median and how many were already rented), while Vast.ai\'s live prices could not be read; the hardware comes from individual hosts. DigitalOcean, Vultr and UpCloud sell data-center GPU servers; DigitalOcean\'s, Cherry Servers\' and UpCloud\'s spot-instance regions were read on their own pages (Cherry Servers locations: read on 2026-11-22); Cherry Servers and Database Mart rent dedicated GPU servers by the hour or month.\n\nIf you are choosing between two specific providers, the [Runpod vs Vast.ai pricing comparison](/prompt-bites/runpod-vs-vastai-pricing) goes deeper on that pair.',
       },
       comparisonTableSection: {
         id: 'comparison-table',
@@ -105,7 +105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { Provider: 'Runpod', Type: 'Cloud (Pods, Serverless)', Billing: 'Per second, prepaid', 'Entry GPU/hr (read)': 'RTX A5000 24 GB $0.27', 'Best for': 'General LLM work, Serverless', Review: '[Runpod review](/power-local-llm/runpod-review)' },
           { Provider: 'Vast.ai', Type: 'Marketplace', Billing: 'Per second, prepaid', 'Entry GPU/hr (read)': 'Advertised from $0.14 spot ([vast.ai](https://vast.ai/), read 2026-12-23)', 'Best for': 'Cost-sensitive, non-sensitive jobs', Review: '[Vast.ai review](/power-local-llm/vast-ai-review)' },
-          { Provider: 'Clore.ai', Type: 'Crypto marketplace', Billing: 'Per rental term, crypto', 'Entry GPU/hr (read)': 'Not verified (live market)', 'Best for': 'Paying in crypto', Review: '[Clore.ai review](/power-local-llm/clore-ai-review)' },
+          { Provider: 'Clore.ai', Type: 'Crypto marketplace', Billing: 'Per rental term, crypto', 'Entry GPU/hr (read)': 'RTX 4090 $0.17 (lowest listing)', 'Best for': 'Paying in crypto', Review: '[Clore.ai review](/power-local-llm/clore-ai-review)' },
           { Provider: 'Novita AI', Type: 'Model API + GPUs', Billing: 'Per token / per second', 'Entry GPU/hr (read)': 'GPU: console only; API per 1M tokens', 'Best for': 'Model API, serverless GPUs', Review: '[Novita AI review](/power-local-llm/novita-ai-review)' },
           { Provider: 'Vultr', Type: 'Data-center cloud', Billing: 'Hourly, 730-hour basis', 'Entry GPU/hr (read)': 'A16 16 GB from $0.471 (2026-11-22)', 'Best for': 'Vultr customers', Review: '[Vultr, DigitalOcean, UpCloud](/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
           { Provider: 'DigitalOcean', Type: 'Data-center cloud', Billing: 'Per second, 5-min minimum', 'Entry GPU/hr (read)': 'RTX 4000 Ada 20 GB $0.76', 'Best for': 'Production, Amsterdam region', Review: '[Vultr, DigitalOcean, UpCloud](/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
@@ -151,12 +151,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Price Reference: RTX 4090, A100 80 GB, H100 80 GB',
         content:
-          '**Only prices read on a provider\'s own official page are filled in (2026-12-23; Vultr 2026-11-22); everything else says "not listed".** "Not listed" means the page showed no price for that GPU or could not be read, not that the provider lacks it. Prices are list prices in each provider\'s billing currency (USD unless marked €), excluding VAT. Hourly prices are USD per GPU per hour unless marked /mo. Marketplaces (Vast.ai, Clore.ai) are not listed because their live prices are rendered dynamically.',
+          '**Only prices read on a provider\'s own official page are filled in (2026-12-23; Vultr 2026-11-22); everything else says "not listed".** "Not listed" means the page showed no price for that GPU or could not be read, not that the provider lacks it. Prices are list prices in each provider\'s billing currency (USD unless marked €), excluding VAT. Hourly prices are USD per GPU per hour unless marked /mo. Vast.ai is not listed because its live prices are rendered dynamically. The Clore.ai RTX 4090 figure is the lowest host listing read through its public marketplace API on 2026-12-23, before fees; hosts set these prices and they change constantly.',
         columns: ['Provider', 'RTX 4090 24 GB', 'A100 80 GB', 'H100 80 GB'],
         rows: [
           { Provider: 'Runpod', 'RTX 4090 24 GB': '$0.89/hr (pod)', 'A100 80 GB': '$2.09/hr (PCIe pod)', 'H100 80 GB': '$4.39/hr (SXM pod)' },
           { Provider: 'Vast.ai', 'RTX 4090 24 GB': 'not listed', 'A100 80 GB': 'not listed', 'H100 80 GB': 'not listed' },
-          { Provider: 'Clore.ai', 'RTX 4090 24 GB': 'not listed', 'A100 80 GB': 'not listed', 'H100 80 GB': 'not listed' },
+          { Provider: 'Clore.ai', 'RTX 4090 24 GB': '$0.17/hr (lowest listing)', 'A100 80 GB': 'not listed', 'H100 80 GB': 'not listed' },
           { Provider: 'Novita AI', 'RTX 4090 24 GB': 'not listed', 'A100 80 GB': 'not listed', 'H100 80 GB': 'not listed' },
           { Provider: 'Vultr', 'RTX 4090 24 GB': 'not listed', 'A100 80 GB': 'not listed', 'H100 80 GB': 'not listed' },
           { Provider: 'DigitalOcean', 'RTX 4090 24 GB': 'not listed', 'A100 80 GB': 'not listed', 'H100 80 GB': '$4.41/hr (HGX H100)' },
@@ -227,7 +227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'What is the cheapest way to rent a GPU for a 7B model?', a: 'A 7B model at Q4 needs about 5.5 to 6 GB of VRAM, so a 24 GB card is plenty. The lowest 24 GB price read on a provider page for this comparison is Runpod (RTX A5000 at $0.27 per hour, RTX 3090 at $0.50 and RTX 4090 at $0.89 per pod, read 2026-12-23). Vast.ai\'s site advertises interruptible prices well below on-demand ones, which could not be read here. If you only need answers, Novita AI sells a model API with per-token prices on its pricing page.' },
+          { q: 'What is the cheapest way to rent a GPU for a 7B model?', a: 'A 7B model at Q4 needs about 5.5 to 6 GB of VRAM, so a 24 GB card is plenty. The lowest 24 GB price read on a provider page for this comparison is Runpod (RTX A5000 at $0.27 per hour, RTX 3090 at $0.50 and RTX 4090 at $0.89 per pod, read 2026-12-23). A lower host listing exists on Clore.ai: PromptQuorum read an RTX 4090 at about $0.17 per GPU-hour before fees, but marketplace prices vary by host and change constantly. Vast.ai\'s site advertises interruptible prices well below on-demand ones, which could not be read here. If you only need answers, Novita AI sells a model API with per-token prices on its pricing page.' },
           { q: 'Runpod vs Vast.ai: which is better?', a: 'Runpod is a managed cloud with Pods, Serverless and a documented vLLM worker; Vast.ai is a marketplace where individual hosts set prices and supply hardware, with on-demand, interruptible and reserved tiers. Runpod is simpler to start and its prices could be read; Vast.ai can be cheaper but varies by host. See the [Runpod vs Vast.ai pricing comparison](/prompt-bites/runpod-vs-vastai-pricing) for the pair in detail.' },
           { q: 'Is Clore.ai safe?', a: 'Clore.ai is a marketplace where, per its [docs](https://docs.clore.ai/help/faq) (read 2026-12-23), servers are owned and operated by individual hosts, payments are crypto-denominated, and no security guarantee for host-side data is stated. The same docs say container data is lost when an order ends and that compensation for an offline server is not guaranteed, while the team investigates reported problems. PromptQuorum has not audited it; keep sensitive data off it and read the [Clore.ai review](/power-local-llm/clore-ai-review).' },
           { q: 'Is cloud GPU rental cheaper than buying a GPU?', a: 'It depends on utilization. Renting suits bursts, experiments and short fine-tuning runs, because you pay only while the GPU runs. A card used most hours of most days tends to favor owning. Use the [build vs rent cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) with your own hourly rate and electricity price.' },
@@ -273,7 +273,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Provider-stated:** prices, billing granularity, regions, payment methods and security statements, each taken from the provider\'s own official pages. Source URLs are listed in each provider review.',
           '**PromptQuorum assessment:** the picks, the workload matrix and the risk guidance, applied to the provider-stated facts. VRAM sizes come from PromptQuorum\'s own cheatsheets.',
-          '**Not verified:** live marketplace prices (Vast.ai, Clore.ai), Novita AI GPU hourly rates (shown in its console), any Vultr price on 2026-12-23 (its page returned an access error; the 2026-11-22 reading is kept), Cherry Servers data-center locations on 2026-12-23 and LumaDock hourly billing; those pages were blocked, render prices dynamically or do not state them.',
+          '**Not verified:** live Vast.ai marketplace prices, Clore.ai A100 and H100 80 GB listings, Novita AI GPU hourly rates (shown in its console), any Vultr price on 2026-12-23 (its page returned an access error; the 2026-11-22 reading is kept), Cherry Servers data-center locations on 2026-12-23 and LumaDock hourly billing; those pages were blocked, render prices dynamically or do not state them.',
           '**Basis of the picks:** provider-stated facts read on 2026-12-23 and PromptQuorum\'s assessment, not hands-on tests. The disclosure shown on this page explains how its links are handled.',
           'Criteria used: billing model, entry price as read, hardware source, documented regions and risk.',
         ],
@@ -344,7 +344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Den einen besten Anbieter gibt es nicht; der richtige folgt der Workload. Runpod ist der breiteste Standard: Abrechnung pro Sekunde, Pods und Serverless sowie ein dokumentierter vLLM-Worker. Vast.ai und Clore.ai sind Marktplätze, auf denen einzelne Hosts die Hardware stellen; sie können günstiger sein, doch ihre Stufen mit Host-Hardware sollten keine sensiblen Daten enthalten (Vast.ai dokumentiert zudem eine separate Secure-Cloud-Stufe). DigitalOcean und Cherry Servers betreiben Rechenzentrumshardware mit dokumentierten Regionen; UpCloud ist ebenfalls ein Rechenzentrumsanbieter und listet GPU-Pläne in Euro, mit Spot-Instanzen in Helsinki. Novita AI verkauft neben GPUs auch eine Modell-API. Die Preise unten wurden am 2026-12-23 auf den eigenen Seiten der Anbieter gelesen (Vultr: 2026-11-22, am 2026-12-23 ein Zugriffsfehler).',
         bullets: [
           'Niedrigster für diesen Vergleich auf einer Anbieterseite gelesener 24-GB-Preis: Runpod RTX A5000 mit 0,27 $/Std.; RTX 4090 mit 0,89 $/Std. (Preisseite, gelesen am 2026-12-23)',
-          'Marktplätze (Vast.ai, Clore.ai): Hardware stammt von Hosts; aktuelle Preise pro GPU ließen sich hier nicht verifizieren',
+          'Marktplätze (Vast.ai, Clore.ai): Hardware stammt von Hosts, die die Preise festlegen; aktuelle Preise von Vast.ai ließen sich hier nicht lesen, Clore.ai-Angebote für die RTX 4090 stehen in der Tabelle',
           'EU-Daten: DigitalOcean nennt ein Rechenzentrum in Amsterdam, Cherry Servers nennt Litauen, Stockholm, Amsterdam und Frankfurt (gelesen am 2026-11-22), UpCloud nennt Helsinki für Spot',
           'Krypto-Zahlung: Clore.ai (CLORE, BTC, USDT, USDC); auch Vast.ai und Cherry Servers nennen Krypto-Optionen',
           'Modell-API statt GPUs: Novita AI listet Preise pro Token, zum Beispiel 0,057 $ Input / 0,339 $ Output pro 1 Mio. Tokens für Qwen4 35B A3B',
@@ -382,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'EU-Daten: DigitalOcean (Amsterdam), Cherry Servers (Litauen, Stockholm, Amsterdam, Frankfurt) (Standorte von Cherry Servers: gelesen am 2026-11-22; die Standortseite lieferte am 2026-12-23 einen Zugriffsfehler) und UpCloud (Spot-Instanzen in Helsinki, Abrechnung in Euro)',
           'Lokale Optionen, je auf der eigenen Seite gelesen: Hetzner (Deutschland), Sakura Internet (Japan) und NAVER Cloud (Korea), in einem eigenen Abschnitt',
           'CUDO Compute hat seine öffentliche On-Demand-Plattform laut [Dokumentation](https://docs.cudocompute.com/) am 2026-03-31 geschlossen; Deployments beginnen bei 128 GPUs',
-          'Einige Preise (Live-Angebote von Vast.ai und Clore.ai, GPU-Tarife von Novita AI, Vultr am 2026-12-23) ließen sich nicht auf offiziellen Seiten lesen und sind als „nicht aufgeführt“ markiert',
+          'Einige Preise (Live-Angebote von Vast.ai, GPU-Tarife von Novita AI, Vultr am 2026-12-23) ließen sich nicht auf offiziellen Seiten lesen und sind als „nicht aufgeführt“ markiert',
         ],
       },
       verdictBox: {
@@ -390,7 +390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fazit: Welchen Cloud-GPU-Anbieter Sie wählen sollten',
         highlight: true,
         content:
-          '**Wählen Sie Runpod, wenn Sie eine bestimmte GPU sekundengenau und ohne Vertrag mieten wollen; wählen Sie einen Marktplatz nur, wenn der Preis wichtiger ist als Planbarkeit; wählen Sie einen Rechenzentrumsanbieter, wenn Datenstandort, Verfügbarkeit oder ein monatlicher Server zählen.** Einschätzung von PromptQuorum auf Basis von Anbieterseiten, gelesen am 2026-12-23, und nicht auf Basis praktischer Tests.\n\nRunpod hat hier die breiteste gelesene GPU-Preisliste, über die aufgeführten GPUs hinweg. Vast.ai und Clore.ai können an einem bestimmten Tag günstiger sein, doch ihre aktuellen Preise ließen sich nicht lesen, und ihre Hardware stammt von einzelnen Hosts. DigitalOcean, Vultr und UpCloud verkaufen GPU-Server im Rechenzentrum, wobei die Regionen von DigitalOcean und Cherry Servers sowie die Spot-Region von UpCloud auf deren eigenen Seiten gelesen wurden (Standorte von Cherry Servers: gelesen am 2026-11-22); Cherry Servers und Database Mart vermieten dedizierte GPU-Server stunden- oder monatsweise.\n\nWenn Sie zwischen zwei bestimmten Anbietern wählen, geht der [Preisvergleich Runpod vs. Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing) tiefer auf dieses Paar ein.',
+          '**Wählen Sie Runpod, wenn Sie eine bestimmte GPU sekundengenau und ohne Vertrag mieten wollen; wählen Sie einen Marktplatz nur, wenn der Preis wichtiger ist als Planbarkeit; wählen Sie einen Rechenzentrumsanbieter, wenn Datenstandort, Verfügbarkeit oder ein monatlicher Server zählen.** Einschätzung von PromptQuorum auf Basis von Anbieterseiten, gelesen am 2026-12-23, und nicht auf Basis praktischer Tests.\n\nRunpod hat hier die breiteste gelesene GPU-Preisliste, über die aufgeführten GPUs hinweg. Vast.ai und Clore.ai können an einem bestimmten Tag günstiger sein: PromptQuorum las bei Clore.ai Angebote für die RTX 4090 ab etwa 0,17 $ pro GPU-Stunde vor Gebühren (Median und Anteil bereits vermieteter Angebote nennt die [Clore.ai-Rezension](/de/power-local-llm/clore-ai-review)), die aktuellen Preise von Vast.ai ließen sich nicht lesen; die Hardware stammt von einzelnen Hosts. DigitalOcean, Vultr und UpCloud verkaufen GPU-Server im Rechenzentrum, wobei die Regionen von DigitalOcean und Cherry Servers sowie die Spot-Region von UpCloud auf deren eigenen Seiten gelesen wurden (Standorte von Cherry Servers: gelesen am 2026-11-22); Cherry Servers und Database Mart vermieten dedizierte GPU-Server stunden- oder monatsweise.\n\nWenn Sie zwischen zwei bestimmten Anbietern wählen, geht der [Preisvergleich Runpod vs. Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing) tiefer auf dieses Paar ein.',
       },
       comparisonTableSection: {
         id: 'comparison-table',
@@ -402,7 +402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Anbieter': 'Runpod', 'Typ': 'Cloud (Pods, Serverless)', 'Abrechnung': 'Pro Sekunde, vorab bezahlt', 'GPU/Std. ab (gelesen)': 'RTX A5000 24 GB 0,27 $', 'Am besten für': 'Allgemeine LLM-Arbeit, Serverless', 'Rezension': '[Runpod Review](/de/power-local-llm/runpod-review)' },
           { 'Anbieter': 'Vast.ai', 'Typ': 'Marktplatz', 'Abrechnung': 'Pro Sekunde, vorab bezahlt', 'GPU/Std. ab (gelesen)': 'Beworben ab 0,14 $ Spot ([vast.ai](https://vast.ai/), gelesen am 2026-12-23)', 'Am besten für': 'Kostensensible, nicht sensible Jobs', 'Rezension': '[Vast.ai Review](/de/power-local-llm/vast-ai-review)' },
-          { 'Anbieter': 'Clore.ai', 'Typ': 'Krypto-Marktplatz', 'Abrechnung': 'Pro Mietdauer, Krypto', 'GPU/Std. ab (gelesen)': 'Nicht verifiziert (Live-Markt)', 'Am besten für': 'Zahlung in Krypto', 'Rezension': '[Clore.ai Review](/de/power-local-llm/clore-ai-review)' },
+          { 'Anbieter': 'Clore.ai', 'Typ': 'Krypto-Marktplatz', 'Abrechnung': 'Pro Mietdauer, Krypto', 'GPU/Std. ab (gelesen)': 'RTX 4090 0,17 $ (günstigstes Angebot)', 'Am besten für': 'Zahlung in Krypto', 'Rezension': '[Clore.ai Review](/de/power-local-llm/clore-ai-review)' },
           { 'Anbieter': 'Novita AI', 'Typ': 'Modell-API + GPUs', 'Abrechnung': 'Pro Token / pro Sekunde', 'GPU/Std. ab (gelesen)': 'GPU: nur in Konsole; API pro 1 Mio. Tokens', 'Am besten für': 'Modell-API, Serverless-GPUs', 'Rezension': '[Novita AI Review](/de/power-local-llm/novita-ai-review)' },
           { 'Anbieter': 'Vultr', 'Typ': 'Rechenzentrums-Cloud', 'Abrechnung': 'Stündlich, 730-Std.-Basis', 'GPU/Std. ab (gelesen)': 'A16 16 GB ab 0,471 $ (2026-11-22)', 'Am besten für': 'Vultr-Kunden', 'Rezension': '[Vultr, DigitalOcean, UpCloud](/de/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
           { 'Anbieter': 'DigitalOcean', 'Typ': 'Rechenzentrums-Cloud', 'Abrechnung': 'Pro Sekunde, 5 Min. Minimum', 'GPU/Std. ab (gelesen)': 'RTX 4000 Ada 20 GB 0,76 $', 'Am besten für': 'Produktion, Region Amsterdam', 'Rezension': '[Vultr, DigitalOcean, UpCloud](/de/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
@@ -448,12 +448,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Preisübersicht: RTX 4090, A100 80 GB, H100 80 GB',
         content:
-          '**Eingetragen sind nur Preise, die auf der eigenen offiziellen Seite eines Anbieters gelesen wurden (2026-12-23; Vultr 2026-11-22); alles andere steht als „nicht aufgeführt“.** „Nicht aufgeführt“ heißt, dass die Seite für diese GPU keinen Preis zeigte oder nicht lesbar war, nicht dass der Anbieter sie nicht hat. Preise sind Listenpreise in der Abrechnungswährung des Anbieters (USD, sofern nicht mit € gekennzeichnet), ohne MwSt. Stundenpreise gelten pro GPU und Stunde, sofern nicht mit /Mon. gekennzeichnet. Marktplätze (Vast.ai, Clore.ai) fehlen, weil ihre aktuellen Preise dynamisch gerendert werden.',
+          '**Eingetragen sind nur Preise, die auf der eigenen offiziellen Seite eines Anbieters gelesen wurden (2026-12-23; Vultr 2026-11-22); alles andere steht als „nicht aufgeführt“.** „Nicht aufgeführt“ heißt, dass die Seite für diese GPU keinen Preis zeigte oder nicht lesbar war, nicht dass der Anbieter sie nicht hat. Preise sind Listenpreise in der Abrechnungswährung des Anbieters (USD, sofern nicht mit € gekennzeichnet), ohne MwSt. Stundenpreise gelten pro GPU und Stunde, sofern nicht mit /Mon. gekennzeichnet. Vast.ai fehlt, weil die aktuellen Preise dynamisch gerendert werden. Der RTX-4090-Wert von Clore.ai ist das günstigste Host-Angebot, das am 2026-12-23 über die öffentliche Marktplatz-API gelesen wurde, vor Gebühren; Hosts legen die Preise fest, und sie ändern sich ständig.',
         columns: ['Anbieter', 'RTX 4090 24 GB', 'A100 80 GB', 'H100 80 GB'],
         rows: [
           { 'Anbieter': 'Runpod', 'RTX 4090 24 GB': '0,89 $/Std. (Pod)', 'A100 80 GB': '2,09 $/Std. (PCIe-Pod)', 'H100 80 GB': '4,39 $/Std. (SXM-Pod)' },
           { 'Anbieter': 'Vast.ai', 'RTX 4090 24 GB': 'nicht aufgeführt', 'A100 80 GB': 'nicht aufgeführt', 'H100 80 GB': 'nicht aufgeführt' },
-          { 'Anbieter': 'Clore.ai', 'RTX 4090 24 GB': 'nicht aufgeführt', 'A100 80 GB': 'nicht aufgeführt', 'H100 80 GB': 'nicht aufgeführt' },
+          { 'Anbieter': 'Clore.ai', 'RTX 4090 24 GB': '0,17 $/Std. (günstigstes Angebot)', 'A100 80 GB': 'nicht aufgeführt', 'H100 80 GB': 'nicht aufgeführt' },
           { 'Anbieter': 'Novita AI', 'RTX 4090 24 GB': 'nicht aufgeführt', 'A100 80 GB': 'nicht aufgeführt', 'H100 80 GB': 'nicht aufgeführt' },
           { 'Anbieter': 'Vultr', 'RTX 4090 24 GB': 'nicht aufgeführt', 'A100 80 GB': 'nicht aufgeführt', 'H100 80 GB': 'nicht aufgeführt' },
           { 'Anbieter': 'DigitalOcean', 'RTX 4090 24 GB': 'nicht aufgeführt', 'A100 80 GB': 'nicht aufgeführt', 'H100 80 GB': '4,41 $/Std. (HGX H100)' },
@@ -524,7 +524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Was ist der günstigste Weg, eine GPU für ein 7B-Modell zu mieten?', a: 'Ein 7B-Modell in Q4 braucht etwa 5,5 bis 6 GB VRAM, eine 24-GB-Karte reicht also locker. Der niedrigste für diesen Vergleich auf einer Anbieterseite gelesene 24-GB-Preis ist Runpod (RTX A5000 mit 0,27 $ pro Stunde, RTX 3090 mit 0,50 $ und RTX 4090 mit 0,89 $ pro Pod, gelesen am 2026-12-23). Die Website von Vast.ai wirbt mit unterbrechbaren Preisen deutlich unter den On-Demand-Preisen, die sich hier nicht lesen ließen. Wenn Sie nur Antworten brauchen, verkauft Novita AI eine Modell-API mit Preisen pro Token auf der Preisseite.' },
+          { q: 'Was ist der günstigste Weg, eine GPU für ein 7B-Modell zu mieten?', a: 'Ein 7B-Modell in Q4 braucht etwa 5,5 bis 6 GB VRAM, eine 24-GB-Karte reicht also locker. Der niedrigste für diesen Vergleich auf einer Anbieterseite gelesene 24-GB-Preis ist Runpod (RTX A5000 mit 0,27 $ pro Stunde, RTX 3090 mit 0,50 $ und RTX 4090 mit 0,89 $ pro Pod, gelesen am 2026-12-23). Bei Clore.ai gibt es ein niedrigeres Host-Angebot: PromptQuorum las eine RTX 4090 für etwa 0,17 $ pro GPU-Stunde vor Gebühren, doch Marktplatzpreise hängen vom Host ab und ändern sich ständig. Die Website von Vast.ai wirbt mit unterbrechbaren Preisen deutlich unter den On-Demand-Preisen, die sich hier nicht lesen ließen. Wenn Sie nur Antworten brauchen, verkauft Novita AI eine Modell-API mit Preisen pro Token auf der Preisseite.' },
           { q: 'Runpod vs. Vast.ai: Was ist besser?', a: 'Runpod ist eine verwaltete Cloud mit Pods, Serverless und einem dokumentierten vLLM-Worker; Vast.ai ist ein Marktplatz, auf dem einzelne Hosts Preise festlegen und Hardware stellen, mit On-Demand-, unterbrechbaren und reservierten Stufen. Runpod ist einfacher zu starten und seine Preise ließen sich lesen; Vast.ai kann günstiger sein, schwankt aber je Host. Das Paar im Detail finden Sie im [Preisvergleich Runpod vs. Vast.ai](/de/prompt-bites/runpod-vs-vastai-pricing).' },
           { q: 'Ist Clore.ai sicher?', a: 'Clore.ai ist ein Marktplatz, auf dem die Server laut [Dokumentation](https://docs.clore.ai/help/faq) (gelesen am 2026-12-23) einzelnen Hosts gehören und von ihnen betrieben werden, Zahlungen in Krypto erfolgen und keine Sicherheitsgarantie für Daten auf der Host-Seite genannt wird. Laut derselben Dokumentation gehen Container-Daten verloren, wenn eine Bestellung endet, und eine Entschädigung für einen ausgefallenen Server ist nicht garantiert, während das Team gemeldete Probleme prüft. PromptQuorum hat den Dienst nicht geprüft; halten Sie sensible Daten fern und lesen Sie die [Clore.ai Review](/de/power-local-llm/clore-ai-review).' },
           { q: 'Ist die Miete einer Cloud-GPU günstiger als der Kauf einer GPU?', a: 'Das hängt von der Auslastung ab. Mieten eignet sich für Lastspitzen, Experimente und kurze Fine-Tuning-Läufe, weil Sie nur zahlen, solange die GPU läuft. Eine Karte, die an den meisten Tagen die meisten Stunden genutzt wird, spricht tendenziell für Kaufen. Nutzen Sie den [Kosten-Rechner Kaufen vs. Mieten](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) mit Ihrem eigenen Stundensatz und Strompreis.' },
@@ -570,7 +570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Vom Anbieter angegeben:** Preise, Abrechnungsgranularität, Regionen, Zahlungsmethoden und Sicherheitsangaben, jeweils von den eigenen offiziellen Seiten des Anbieters. Die Quell-URLs stehen in jeder Anbieter-Rezension.',
           '**Einschätzung von PromptQuorum:** die Empfehlungen, die Workload-Matrix und die Risikohinweise, angewandt auf die vom Anbieter angegebenen Fakten. Die VRAM-Größen stammen aus den eigenen Cheatsheets von PromptQuorum.',
-          '**Nicht verifiziert:** aktuelle Marktplatzpreise (Vast.ai, Clore.ai), GPU-Stundensätze von Novita AI (nur in dessen Konsole), jeder Vultr-Preis am 2026-12-23 (die Seite lieferte einen Zugriffsfehler; die Lesung vom 2026-11-22 bleibt erhalten), die Rechenzentrumsstandorte von Cherry Servers am 2026-12-23 sowie die stündliche Abrechnung bei LumaDock; diese Seiten waren blockiert, rendern Preise dynamisch oder nennen sie nicht.',
+          '**Nicht verifiziert:** aktuelle Marktplatzpreise von Vast.ai, A100- und H100-80-GB-Angebote bei Clore.ai, GPU-Stundensätze von Novita AI (nur in dessen Konsole), jeder Vultr-Preis am 2026-12-23 (die Seite lieferte einen Zugriffsfehler; die Lesung vom 2026-11-22 bleibt erhalten), die Rechenzentrumsstandorte von Cherry Servers am 2026-12-23 sowie die stündliche Abrechnung bei LumaDock; diese Seiten waren blockiert, rendern Preise dynamisch oder nennen sie nicht.',
           '**Grundlage der Empfehlungen:** von den Anbietern angegebene Fakten, gelesen am 2026-12-23, und die Einschätzung von PromptQuorum, keine praktischen Tests. Der auf dieser Seite angezeigte Hinweis erklärt, wie mit ihren Links umgegangen wird.',
           'Verwendete Kriterien: Abrechnungsmodell, gelesener Einstiegspreis, Hardwarequelle, dokumentierte Regionen und Risiko.',
         ],
@@ -640,7 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Il n\'existe pas de meilleur fournisseur unique ; le bon choix dépend de la charge de travail. Runpod est le choix par défaut le plus large : facturation à la seconde, Pods et Serverless, et un worker vLLM documenté. Vast.ai et Clore.ai sont des places de marché où des hôtes individuels fournissent le matériel : elles peuvent être moins chères, mais leurs niveaux à matériel d\'hôtes ne doivent pas héberger de données sensibles (Vast.ai documente aussi un niveau Secure Cloud distinct). DigitalOcean et Cherry Servers exploitent du matériel en centre de données avec des régions documentées ; UpCloud est aussi un fournisseur en centre de données et indique des offres GPU en euros, avec des instances spot à Helsinki. Novita AI vend une API de modèles en plus de GPU. Les prix ci-dessous ont été lus le 2026-12-23 sur les pages propres à chaque fournisseur (Vultr : 2026-11-22, erreur d\'accès le 2026-12-23).',
         bullets: [
           'Prix 24 Go le plus bas lu sur une page fournisseur pour ce comparatif : Runpod RTX A5000 à 0,27 $/h ; RTX 4090 à 0,89 $/h (page de tarifs, lue le 2026-12-23)',
-          'Places de marché (Vast.ai, Clore.ai) : matériel fourni par les hôtes ; les prix par GPU en temps réel n\'ont pas pu être vérifiés ici',
+          'Places de marché (Vast.ai, Clore.ai) : matériel fourni par les hôtes, qui fixent les prix ; les prix en direct de Vast.ai n\'ont pas pu être lus ici, les offres RTX 4090 de Clore.ai figurent dans le tableau',
           'Données dans l\'UE : DigitalOcean indique un centre de données à Amsterdam, Cherry Servers la Lituanie, Stockholm, Amsterdam et Francfort (lu le 2026-11-22), UpCloud indique Helsinki pour le spot',
           'Paiement en crypto : Clore.ai (CLORE, BTC, USDT, USDC) ; Vast.ai et Cherry Servers indiquent aussi des options crypto',
           'API de modèles plutôt que des GPU : Novita AI indique des prix au token, par exemple 0,057 $ en entrée / 0,339 $ en sortie par million de tokens pour Qwen4 35B A3B',
@@ -678,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Données dans l\'UE : DigitalOcean (Amsterdam), Cherry Servers (Lituanie, Stockholm, Amsterdam, Francfort) (emplacements de Cherry Servers : lus le 2026-11-22 ; sa page des emplacements a renvoyé une erreur d\'accès le 2026-12-23) et UpCloud (instances spot à Helsinki, facturation en euros)',
           'Options locales lues sur leurs propres pages : Sakura Internet (Japon), NAVER Cloud (Corée) et Hetzner (Allemagne), dans une section distincte',
           'CUDO Compute a fermé sa plateforme publique à la demande le 2026-03-31 selon sa [documentation](https://docs.cudocompute.com/) ; les déploiements démarrent à 128 GPU',
-          'Plusieurs prix (offres en direct de Vast.ai et Clore.ai, tarifs GPU de Novita AI, Vultr le 2026-12-23) n\'ont pas pu être lus sur des pages officielles et sont signalés « non indiqué »',
+          'Plusieurs prix (offres en direct de Vast.ai, tarifs GPU de Novita AI, Vultr le 2026-12-23) n\'ont pas pu être lus sur des pages officielles et sont signalés « non indiqué »',
         ],
       },
       verdictBox: {
@@ -686,7 +686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verdict : quel fournisseur de GPU cloud choisir',
         highlight: true,
         content:
-          '**Choisissez Runpod pour louer un GPU précis à la seconde, sans contrat ; choisissez une place de marché uniquement quand le prix compte plus que la prévisibilité ; choisissez un fournisseur en centre de données quand la localisation des données, la disponibilité ou un serveur mensuel comptent.** Évaluation de PromptQuorum, fondée sur des pages publiées par les fournisseurs et lues le 2026-12-23, et non sur des tests pratiques.\n\nRunpod propose la liste de prix de GPU lus la plus large ici, sur l\'ensemble des GPU listés. Vast.ai et Clore.ai peuvent être moins chers certains jours, mais leurs prix en temps réel n\'ont pas pu être lus et leur matériel provient d\'hôtes individuels. DigitalOcean, Vultr et UpCloud vendent des serveurs GPU en centre de données, et les régions de DigitalOcean et de Cherry Servers ainsi que la région spot d\'UpCloud ont été lues sur leurs propres pages (emplacements de Cherry Servers : lus le 2026-11-22) ; Cherry Servers et Database Mart louent des serveurs GPU dédiés à l\'heure ou au mois.\n\nSi vous hésitez entre deux fournisseurs précis, la [comparaison des tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) détaille ce duo.',
+          '**Choisissez Runpod pour louer un GPU précis à la seconde, sans contrat ; choisissez une place de marché uniquement quand le prix compte plus que la prévisibilité ; choisissez un fournisseur en centre de données quand la localisation des données, la disponibilité ou un serveur mensuel comptent.** Évaluation de PromptQuorum, fondée sur des pages publiées par les fournisseurs et lues le 2026-12-23, et non sur des tests pratiques.\n\nRunpod propose la liste de prix de GPU lus la plus large ici, sur l\'ensemble des GPU listés. Vast.ai et Clore.ai peuvent être moins chers certains jours : PromptQuorum a lu des offres RTX 4090 de Clore.ai à partir d\'environ 0,17 $ par heure de GPU avant frais (l\'[avis sur Clore.ai](/fr/power-local-llm/clore-ai-review) donne la médiane et le nombre d\'offres déjà louées), alors que les prix en direct de Vast.ai n\'ont pas pu être lus ; le matériel provient d\'hôtes individuels. DigitalOcean, Vultr et UpCloud vendent des serveurs GPU en centre de données, et les régions de DigitalOcean et de Cherry Servers ainsi que la région spot d\'UpCloud ont été lues sur leurs propres pages (emplacements de Cherry Servers : lus le 2026-11-22) ; Cherry Servers et Database Mart louent des serveurs GPU dédiés à l\'heure ou au mois.\n\nSi vous hésitez entre deux fournisseurs précis, la [comparaison des tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) détaille ce duo.',
       },
       comparisonTableSection: {
         id: 'comparison-table',
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Fournisseur': 'Runpod', 'Type': 'Cloud (Pods, Serverless)', 'Facturation': 'À la seconde, prépayé', 'GPU d\'entrée/h (relevé le 2026-12-23)': 'RTX A5000 24 Go 0,27 $', 'Idéal pour': 'LLM en général, Serverless', 'Avis': '[Avis sur Runpod](/fr/power-local-llm/runpod-review)' },
           { 'Fournisseur': 'Vast.ai', 'Type': 'Place de marché', 'Facturation': 'À la seconde, prépayé', 'GPU d\'entrée/h (relevé le 2026-12-23)': 'Annoncé dès 0,14 $ spot ([vast.ai](https://vast.ai/), lu le 2026-12-23)', 'Idéal pour': 'Travaux non sensibles, sensibles au prix', 'Avis': '[Avis sur Vast.ai](/fr/power-local-llm/vast-ai-review)' },
-          { 'Fournisseur': 'Clore.ai', 'Type': 'Place de marché crypto', 'Facturation': 'Par durée de location, crypto', 'GPU d\'entrée/h (relevé le 2026-12-23)': 'Non vérifié (marché en direct)', 'Idéal pour': 'Payer en crypto', 'Avis': '[Avis sur Clore.ai](/fr/power-local-llm/clore-ai-review)' },
+          { 'Fournisseur': 'Clore.ai', 'Type': 'Place de marché crypto', 'Facturation': 'Par durée de location, crypto', 'GPU d\'entrée/h (relevé le 2026-12-23)': 'RTX 4090 0,17 $ (offre la plus basse)', 'Idéal pour': 'Payer en crypto', 'Avis': '[Avis sur Clore.ai](/fr/power-local-llm/clore-ai-review)' },
           { 'Fournisseur': 'Novita AI', 'Type': 'API de modèles + GPU', 'Facturation': 'Au token / à la seconde', 'GPU d\'entrée/h (relevé le 2026-12-23)': 'GPU : console seule ; API par M de tokens', 'Idéal pour': 'API de modèles, GPU serverless', 'Avis': '[Avis sur Novita AI](/fr/power-local-llm/novita-ai-review)' },
           { 'Fournisseur': 'Vultr', 'Type': 'Cloud en centre de données', 'Facturation': 'Horaire, base de 730 heures', 'GPU d\'entrée/h (relevé le 2026-12-23)': 'A16 16 Go dès 0,471 $ (2026-11-22)', 'Idéal pour': 'Clients Vultr', 'Avis': '[Vultr, DigitalOcean, UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
           { 'Fournisseur': 'DigitalOcean', 'Type': 'Cloud en centre de données', 'Facturation': 'À la seconde, minimum 5 min', 'GPU d\'entrée/h (relevé le 2026-12-23)': 'RTX 4000 Ada 20 Go 0,76 $', 'Idéal pour': 'Production, région Amsterdam', 'Avis': '[Vultr, DigitalOcean, UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
@@ -744,12 +744,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Référence des prix : RTX 4090, A100 80 Go, H100 80 Go',
         content:
-          '**Seuls les prix lus sur la page officielle d\'un fournisseur sont renseignés (2026-12-23 ; Vultr 2026-11-22) ; tout le reste indique « non indiqué ».** « Non indiqué » signifie que la page n\'affichait aucun prix pour ce GPU ou n\'a pas pu être lue, et non que le fournisseur ne le propose pas. Les prix sont des prix catalogue dans la devise de facturation du fournisseur (USD, sauf mention €), hors TVA. Les prix horaires s\'entendent par GPU et par heure, sauf mention /mois. Les places de marché (Vast.ai, Clore.ai) ne sont pas renseignées, car leurs prix en temps réel sont affichés dynamiquement.',
+          '**Seuls les prix lus sur la page officielle d\'un fournisseur sont renseignés (2026-12-23 ; Vultr 2026-11-22) ; tout le reste indique « non indiqué ».** « Non indiqué » signifie que la page n\'affichait aucun prix pour ce GPU ou n\'a pas pu être lue, et non que le fournisseur ne le propose pas. Les prix sont des prix catalogue dans la devise de facturation du fournisseur (USD, sauf mention €), hors TVA. Les prix horaires s\'entendent par GPU et par heure, sauf mention /mois. Vast.ai n\'est pas renseigné, car ses prix en temps réel sont affichés dynamiquement. Le chiffre RTX 4090 de Clore.ai est l\'offre d\'hôte la plus basse lue via son API publique de place de marché le 2026-12-23, avant frais ; les hôtes fixent ces prix et ils changent en permanence.',
         columns: ['Fournisseur', 'RTX 4090 24 Go', 'A100 80 Go', 'H100 80 Go'],
         rows: [
           { 'Fournisseur': 'Runpod', 'RTX 4090 24 Go': '0,89 $/h (pod)', 'A100 80 Go': '2,09 $/h (pod PCIe)', 'H100 80 Go': '4,39 $/h (pod SXM)' },
           { 'Fournisseur': 'Vast.ai', 'RTX 4090 24 Go': 'non indiqué', 'A100 80 Go': 'non indiqué', 'H100 80 Go': 'non indiqué' },
-          { 'Fournisseur': 'Clore.ai', 'RTX 4090 24 Go': 'non indiqué', 'A100 80 Go': 'non indiqué', 'H100 80 Go': 'non indiqué' },
+          { 'Fournisseur': 'Clore.ai', 'RTX 4090 24 Go': '0,17 $/h (offre la plus basse)', 'A100 80 Go': 'non indiqué', 'H100 80 Go': 'non indiqué' },
           { 'Fournisseur': 'Novita AI', 'RTX 4090 24 Go': 'non indiqué', 'A100 80 Go': 'non indiqué', 'H100 80 Go': 'non indiqué' },
           { 'Fournisseur': 'Vultr', 'RTX 4090 24 Go': 'non indiqué', 'A100 80 Go': 'non indiqué', 'H100 80 Go': 'non indiqué' },
           { 'Fournisseur': 'DigitalOcean', 'RTX 4090 24 Go': 'non indiqué', 'A100 80 Go': 'non indiqué', 'H100 80 Go': '4,41 $/h (HGX H100)' },
@@ -820,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquentes',
         faqs: [
-          { q: 'Quelle est la façon la moins chère de louer un GPU pour un modèle 7B ?', a: 'Un modèle 7B en Q4 demande environ 5,5 à 6 Go de VRAM : une carte de 24 Go suffit largement. Le prix 24 Go le plus bas lu sur une page fournisseur pour ce comparatif est celui de Runpod (RTX A5000 à 0,27 $ par heure, RTX 3090 à 0,50 $ et RTX 4090 à 0,89 $ par pod, lus le 2026-12-23). Le site de Vast.ai annonce des prix interruptibles nettement inférieurs aux prix à la demande, ce qui n\'a pas pu être lu ici. Si vous n\'avez besoin que de réponses, Novita AI vend une API de modèles avec des prix au token sur sa page de tarifs.' },
+          { q: 'Quelle est la façon la moins chère de louer un GPU pour un modèle 7B ?', a: 'Un modèle 7B en Q4 demande environ 5,5 à 6 Go de VRAM : une carte de 24 Go suffit largement. Le prix 24 Go le plus bas lu sur une page fournisseur pour ce comparatif est celui de Runpod (RTX A5000 à 0,27 $ par heure, RTX 3090 à 0,50 $ et RTX 4090 à 0,89 $ par pod, lus le 2026-12-23). Chez Clore.ai, une offre d\'hôte plus basse existe : PromptQuorum a lu une RTX 4090 à environ 0,17 $ par heure de GPU avant frais, mais les prix de la place de marché varient selon l\'hôte et changent en permanence. Le site de Vast.ai annonce des prix interruptibles nettement inférieurs aux prix à la demande, ce qui n\'a pas pu être lu ici. Si vous n\'avez besoin que de réponses, Novita AI vend une API de modèles avec des prix au token sur sa page de tarifs.' },
           { q: 'Runpod ou Vast.ai : lequel choisir ?', a: 'Runpod est un cloud géré avec Pods, Serverless et un worker vLLM documenté ; Vast.ai est une place de marché où des hôtes individuels fixent les prix et fournissent le matériel, avec des niveaux à la demande, interruptibles et réservés. Runpod est plus simple pour démarrer et ses prix ont pu être lus ; Vast.ai peut être moins cher mais varie selon l\'hôte. Consultez la [comparaison des tarifs Runpod et Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) pour le détail de ce duo.' },
           { q: 'Clore.ai est-il fiable ?', a: 'Clore.ai est une place de marché où, d\'après sa [documentation](https://docs.clore.ai/help/faq) (lue le 2026-12-23), les serveurs sont détenus et exploités par des hôtes individuels, les paiements sont libellés en crypto et aucune garantie de sécurité pour les données côté hôte n\'est indiquée. Selon la même documentation, les données du conteneur sont perdues à la fin d\'une commande, et la compensation en cas de serveur hors ligne n\'est pas garantie, tandis que l\'équipe examine les problèmes signalés. PromptQuorum ne l\'a pas audité ; gardez-y les données sensibles à l\'écart et lisez le [avis sur Clore.ai](/fr/power-local-llm/clore-ai-review).' },
           { q: 'La location de GPU cloud est-elle moins chère que l\'achat d\'un GPU ?', a: 'Cela dépend du taux d\'utilisation. La location convient aux pics d\'activité, aux expériences et aux courts fine-tunings, car vous ne payez que pendant que le GPU tourne. Une carte utilisée la plupart des heures de la plupart des jours tend à favoriser l\'achat. Utilisez le [calculateur de coûts acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) avec votre propre tarif horaire et le prix de votre électricité.' },
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Indiqué par le fournisseur :** prix, granularité de facturation, régions, moyens de paiement et déclarations de sécurité, chacun tiré des pages officielles du fournisseur. Les URL des sources figurent dans chaque avis de fournisseur.',
           '**Évaluation de PromptQuorum :** les choix, la matrice des charges de travail et les conseils sur les risques, appliqués aux faits indiqués par les fournisseurs. Les tailles de VRAM proviennent des fiches pratiques propres à PromptQuorum.',
-          '**Non vérifié :** prix en temps réel des places de marché (Vast.ai, Clore.ai), tarifs horaires des GPU de Novita AI (visibles uniquement dans sa console), tout prix de Vultr le 2026-12-23 (sa page a renvoyé une erreur d\'accès ; la lecture du 2026-11-22 est conservée), les emplacements des centres de données de Cherry Servers le 2026-12-23 et la facturation horaire de LumaDock ; ces pages étaient bloquées, affichent les prix dynamiquement ou ne les indiquent pas.',
+          '**Non vérifié :** prix en temps réel des places de marché de Vast.ai, offres A100 et H100 80 Go de Clore.ai, tarifs horaires des GPU de Novita AI (visibles uniquement dans sa console), tout prix de Vultr le 2026-12-23 (sa page a renvoyé une erreur d\'accès ; la lecture du 2026-11-22 est conservée), les emplacements des centres de données de Cherry Servers le 2026-12-23 et la facturation horaire de LumaDock ; ces pages étaient bloquées, affichent les prix dynamiquement ou ne les indiquent pas.',
           '**Base des choix :** faits indiqués par les fournisseurs, lus le 2026-12-23, et évaluation de PromptQuorum, et non des tests pratiques. La mention affichée sur cette page explique comment ses liens sont traités.',
           'Critères utilisés : modèle de facturation, prix d\'entrée lu, origine du matériel, régions documentées et risque.',
         ],
@@ -936,7 +936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'No existe un único mejor proveedor; el adecuado depende de la carga de trabajo. Runpod es la opción por defecto más amplia: facturación por segundo, Pods y Serverless, y un worker de vLLM documentado. Vast.ai y Clore.ai son marketplaces donde hosts individuales aportan el hardware, por lo que pueden ser más baratos, pero sus niveles con hardware de hosts no deberían alojar datos sensibles (Vast.ai también documenta un nivel Secure Cloud aparte). DigitalOcean y Cherry Servers usan hardware de centros de datos con regiones documentadas; UpCloud también es un proveedor de centros de datos y lista planes de GPU en euros, con instancias spot en Helsinki. Novita AI vende una API de modelos además de GPUs. Los precios de abajo se leyeron el 2026-12-23 en las páginas de cada proveedor (Vultr: 2026-11-22, error de acceso el 2026-12-23).',
         bullets: [
           'Precio más bajo de 24 GB leído en la página de un proveedor para esta comparativa: Runpod RTX A5000 a $0,27/h; RTX 4090 a $0,89/h (página de precios, leída el 2026-12-23)',
-          'Marketplaces (Vast.ai, Clore.ai): el hardware lo aportan los hosts; los precios en vivo por GPU no se pudieron verificar aquí',
+          'Marketplaces (Vast.ai, Clore.ai): el hardware lo aportan los hosts, que fijan los precios; los precios en vivo de Vast.ai no se pudieron leer aquí y las ofertas de RTX 4090 de Clore.ai están en la tabla',
           'Datos en la UE: DigitalOcean lista un centro de datos en Ámsterdam; Cherry Servers lista Lituania, Estocolmo, Ámsterdam y Fráncfort (leído el 2026-11-22), UpCloud lista Helsinki para spot',
           'Pago con cripto: Clore.ai (CLORE, BTC, USDT, USDC); Vast.ai y Cherry Servers también listan opciones cripto',
           'API de modelos en lugar de GPUs: Novita AI lista precios por token, por ejemplo $0,057 de entrada / $0,339 de salida por 1M de tokens para Qwen4 35B A3B',
@@ -974,7 +974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Datos en la UE: DigitalOcean (Ámsterdam), Cherry Servers (Lituania, Estocolmo, Ámsterdam, Fráncfort) (ubicaciones de Cherry Servers: leídas el 2026-11-22; su página de ubicaciones devolvió un error de acceso el 2026-12-23) y UpCloud (instancias spot en Helsinki, facturación en euros)',
           'Opciones locales leídas en sus propias páginas: Sakura Internet (Japón), NAVER Cloud (Corea) y Hetzner (Alemania), en una sección aparte',
           'CUDO Compute cerró su plataforma pública bajo demanda el 2026-03-31 según sus [docs](https://docs.cudocompute.com/); los despliegues empiezan en 128 GPUs',
-          'Algunos precios (ofertas en vivo de Vast.ai y Clore.ai, tarifas de GPU de Novita AI, Vultr el 2026-12-23) no se pudieron leer en páginas oficiales y se marcan como "no listado"',
+          'Algunos precios (ofertas en vivo de Vast.ai, tarifas de GPU de Novita AI, Vultr el 2026-12-23) no se pudieron leer en páginas oficiales y se marcan como "no listado"',
         ],
       },
       verdictBox: {
@@ -982,7 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredicto: qué proveedor de GPU en la nube elegir',
         highlight: true,
         content:
-          '**Elige Runpod cuando quieras alquilar una GPU concreta por segundos y sin contrato; elige un marketplace solo cuando el precio importe más que la previsibilidad; elige un proveedor de centros de datos cuando importen la ubicación de los datos, la disponibilidad o un servidor mensual.** Valoración de PromptQuorum, basada en páginas publicadas por los proveedores y leídas el 2026-12-23, no en pruebas prácticas.\n\nRunpod tiene la lista de precios de GPU leída más amplia de esta página, entre las GPU listadas. Vast.ai y Clore.ai pueden ser más baratos un día concreto, pero sus precios en vivo no se pudieron leer y su hardware procede de hosts individuales. DigitalOcean, Vultr y UpCloud venden servidores de GPU en centros de datos, y las regiones de DigitalOcean y Cherry Servers y la región spot de UpCloud se leyeron en sus propias páginas (ubicaciones de Cherry Servers: leídas el 2026-11-22); Cherry Servers y Database Mart alquilan servidores de GPU dedicados por hora o por mes.\n\nSi estás eligiendo entre dos proveedores concretos, la [comparativa de precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) profundiza en ese par.',
+          '**Elige Runpod cuando quieras alquilar una GPU concreta por segundos y sin contrato; elige un marketplace solo cuando el precio importe más que la previsibilidad; elige un proveedor de centros de datos cuando importen la ubicación de los datos, la disponibilidad o un servidor mensual.** Valoración de PromptQuorum, basada en páginas publicadas por los proveedores y leídas el 2026-12-23, no en pruebas prácticas.\n\nRunpod tiene la lista de precios de GPU leída más amplia de esta página, entre las GPU listadas. Vast.ai y Clore.ai pueden ser más baratos un día concreto: PromptQuorum leyó ofertas de RTX 4090 de Clore.ai desde unos 0,17 $ por hora de GPU antes de comisiones (el [análisis de Clore.ai](/es/power-local-llm/clore-ai-review) da la mediana y cuántas ya estaban alquiladas), mientras que los precios en vivo de Vast.ai no se pudieron leer; el hardware procede de hosts individuales. DigitalOcean, Vultr y UpCloud venden servidores de GPU en centros de datos, y las regiones de DigitalOcean y Cherry Servers y la región spot de UpCloud se leyeron en sus propias páginas (ubicaciones de Cherry Servers: leídas el 2026-11-22); Cherry Servers y Database Mart alquilan servidores de GPU dedicados por hora o por mes.\n\nSi estás eligiendo entre dos proveedores concretos, la [comparativa de precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) profundiza en ese par.',
       },
       comparisonTableSection: {
         id: 'comparison-table',
@@ -994,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Proveedor': 'Runpod', 'Tipo': 'Nube (Pods, Serverless)', 'Facturación': 'Por segundo, prepago', 'GPU inicial/h (lectura)': 'RTX A5000 24 GB $0,27', 'Ideal para': 'LLMs en general, Serverless', 'Análisis': '[Análisis de Runpod](/es/power-local-llm/runpod-review)' },
           { 'Proveedor': 'Vast.ai', 'Tipo': 'Marketplace', 'Facturación': 'Por segundo, prepago', 'GPU inicial/h (lectura)': 'Anunciado desde $0,14 spot ([vast.ai](https://vast.ai/), leído el 2026-12-23)', 'Ideal para': 'Trabajos sensibles al coste, no sensibles', 'Análisis': '[Análisis de Vast.ai](/es/power-local-llm/vast-ai-review)' },
-          { 'Proveedor': 'Clore.ai', 'Tipo': 'Marketplace cripto', 'Facturación': 'Por plazo de alquiler, cripto', 'GPU inicial/h (lectura)': 'No verificado (mercado en vivo)', 'Ideal para': 'Pagar con cripto', 'Análisis': '[Análisis de Clore.ai](/es/power-local-llm/clore-ai-review)' },
+          { 'Proveedor': 'Clore.ai', 'Tipo': 'Marketplace cripto', 'Facturación': 'Por plazo de alquiler, cripto', 'GPU inicial/h (lectura)': 'RTX 4090 0,17 $ (oferta más baja)', 'Ideal para': 'Pagar con cripto', 'Análisis': '[Análisis de Clore.ai](/es/power-local-llm/clore-ai-review)' },
           { 'Proveedor': 'Novita AI', 'Tipo': 'API de modelos + GPUs', 'Facturación': 'Por token / por segundo', 'GPU inicial/h (lectura)': 'GPU: solo consola; API por 1M tokens', 'Ideal para': 'API de modelos, GPUs Serverless', 'Análisis': '[Análisis de Novita AI](/es/power-local-llm/novita-ai-review)' },
           { 'Proveedor': 'Vultr', 'Tipo': 'Nube de centros de datos', 'Facturación': 'Por hora, base de 730 horas', 'GPU inicial/h (lectura)': 'A16 16 GB desde $0,471 (2026-11-22)', 'Ideal para': 'Clientes de Vultr', 'Análisis': '[Vultr, DigitalOcean, UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
           { 'Proveedor': 'DigitalOcean', 'Tipo': 'Nube de centros de datos', 'Facturación': 'Por segundo, mínimo 5 min', 'GPU inicial/h (lectura)': 'RTX 4000 Ada 20 GB $0,76', 'Ideal para': 'Producción, región de Ámsterdam', 'Análisis': '[Vultr, DigitalOcean, UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
@@ -1040,12 +1040,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Referencia de precios: RTX 4090, A100 80 GB, H100 80 GB',
         content:
-          '**Solo se rellenan los precios leídos en la página oficial de cada proveedor (2026-12-23; Vultr 2026-11-22); todo lo demás dice "no listado".** "No listado" significa que la página no mostraba precio para esa GPU o no se pudo leer, no que el proveedor no la ofrezca. Los precios son precios de lista en la moneda de facturación del proveedor (USD salvo que se marque €), sin IVA. Los precios por hora son por GPU por hora salvo que se indique /mes. Los marketplaces (Vast.ai, Clore.ai) no se listan porque sus precios en vivo se generan de forma dinámica.',
+          '**Solo se rellenan los precios leídos en la página oficial de cada proveedor (2026-12-23; Vultr 2026-11-22); todo lo demás dice "no listado".** "No listado" significa que la página no mostraba precio para esa GPU o no se pudo leer, no que el proveedor no la ofrezca. Los precios son precios de lista en la moneda de facturación del proveedor (USD salvo que se marque €), sin IVA. Los precios por hora son por GPU por hora salvo que se indique /mes. Vast.ai no se lista porque sus precios en vivo se generan de forma dinámica. La cifra de RTX 4090 de Clore.ai es la oferta de host más baja leída en su API pública de marketplace el 2026-12-23, antes de comisiones; los hosts fijan esos precios y cambian constantemente.',
         columns: ['Proveedor', 'RTX 4090 24 GB', 'A100 80 GB', 'H100 80 GB'],
         rows: [
           { 'Proveedor': 'Runpod', 'RTX 4090 24 GB': '$0,89/h (pod)', 'A100 80 GB': '$2,09/h (pod PCIe)', 'H100 80 GB': '$4,39/h (pod SXM)' },
           { 'Proveedor': 'Vast.ai', 'RTX 4090 24 GB': 'no listado', 'A100 80 GB': 'no listado', 'H100 80 GB': 'no listado' },
-          { 'Proveedor': 'Clore.ai', 'RTX 4090 24 GB': 'no listado', 'A100 80 GB': 'no listado', 'H100 80 GB': 'no listado' },
+          { 'Proveedor': 'Clore.ai', 'RTX 4090 24 GB': '0,17 $/h (oferta más baja)', 'A100 80 GB': 'no listado', 'H100 80 GB': 'no listado' },
           { 'Proveedor': 'Novita AI', 'RTX 4090 24 GB': 'no listado', 'A100 80 GB': 'no listado', 'H100 80 GB': 'no listado' },
           { 'Proveedor': 'Vultr', 'RTX 4090 24 GB': 'no listado', 'A100 80 GB': 'no listado', 'H100 80 GB': 'no listado' },
           { 'Proveedor': 'DigitalOcean', 'RTX 4090 24 GB': 'no listado', 'A100 80 GB': 'no listado', 'H100 80 GB': '$4,41/h (HGX H100)' },
@@ -1116,7 +1116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Cuál es la forma más barata de alquilar una GPU para un modelo de 7B?', a: 'Un modelo de 7B en Q4 necesita unos 5,5 a 6 GB de VRAM, así que una tarjeta de 24 GB sobra. El precio de 24 GB más bajo leído en la página de un proveedor para esta comparativa es Runpod (RTX A5000 a $0,27 por hora, RTX 3090 a $0,50 y RTX 4090 a $0,89 por pod, leídos el 2026-12-23). La web de Vast.ai anuncia precios interrumpibles muy por debajo de los precios bajo demanda, algo que no se pudo leer aquí. Si solo necesitas respuestas, Novita AI vende una API de modelos con precios por token en su página de precios.' },
+          { q: '¿Cuál es la forma más barata de alquilar una GPU para un modelo de 7B?', a: 'Un modelo de 7B en Q4 necesita unos 5,5 a 6 GB de VRAM, así que una tarjeta de 24 GB sobra. El precio de 24 GB más bajo leído en la página de un proveedor para esta comparativa es Runpod (RTX A5000 a $0,27 por hora, RTX 3090 a $0,50 y RTX 4090 a $0,89 por pod, leídos el 2026-12-23). En Clore.ai existe una oferta de host más baja: PromptQuorum leyó una RTX 4090 por unos 0,17 $ por hora de GPU antes de comisiones, pero los precios del marketplace varían según el host y cambian constantemente. La web de Vast.ai anuncia precios interrumpibles muy por debajo de los precios bajo demanda, algo que no se pudo leer aquí. Si solo necesitas respuestas, Novita AI vende una API de modelos con precios por token en su página de precios.' },
           { q: 'Runpod vs Vast.ai: ¿cuál es mejor?', a: 'Runpod es una nube gestionada con Pods, Serverless y un worker de vLLM documentado; Vast.ai es un marketplace donde hosts individuales fijan los precios y aportan el hardware, con niveles bajo demanda, interrumpibles y reservados. Runpod es más sencillo para empezar y sus precios se pudieron leer; Vast.ai puede ser más barato pero varía según el host. Consulta la [comparativa de precios Runpod vs Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) para ver el par en detalle.' },
           { q: '¿Es seguro Clore.ai?', a: 'Clore.ai es un marketplace donde, según sus [docs](https://docs.clore.ai/help/faq) (leídos el 2026-12-23), los servidores son propiedad de hosts individuales y los operan ellos, los pagos están denominados en cripto y no se indica ninguna garantía de seguridad para los datos del lado del host. Los mismos docs indican que los datos del contenedor se pierden al terminar un pedido y que la compensación por un servidor desconectado no está garantizada, mientras que el equipo investiga los problemas notificados. PromptQuorum no lo ha auditado; mantén fuera de él los datos sensibles y lee el [análisis de Clore.ai](/es/power-local-llm/clore-ai-review).' },
           { q: '¿Alquilar una GPU en la nube es más barato que comprarla?', a: 'Depende de la utilización. Alquilar encaja con picos de uso, experimentos y fine-tunings cortos, porque pagas solo mientras la GPU funciona. Una tarjeta usada la mayoría de las horas de la mayoría de los días tiende a favorecer comprarla. Usa la [calculadora de coste comprar vs alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) con tu propia tarifa por hora y el precio de tu electricidad.' },
@@ -1162,7 +1162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Indicado por el proveedor:** precios, granularidad de facturación, regiones, métodos de pago y declaraciones de seguridad, todos tomados de las páginas oficiales del proveedor. Las URL de las fuentes figuran en cada análisis de proveedor.',
           '**Valoración de PromptQuorum:** las elecciones, la matriz de cargas de trabajo y la guía de riesgo, aplicadas a los datos indicados por los proveedores. Los tamaños de VRAM proceden de las propias hojas de referencia de PromptQuorum.',
-          '**No verificado:** precios en vivo de los marketplaces (Vast.ai, Clore.ai), tarifas por hora de GPU de Novita AI (solo en su consola), cualquier precio de Vultr el 2026-12-23 (su página devolvió un error de acceso; se mantiene la lectura del 2026-11-22), las ubicaciones de centros de datos de Cherry Servers el 2026-12-23 y la facturación por hora de LumaDock; esas páginas estaban bloqueadas, generan los precios de forma dinámica o no los indican.',
+          '**No verificado:** precios en vivo de los marketplaces de Vast.ai, ofertas de A100 y H100 80 GB de Clore.ai, tarifas por hora de GPU de Novita AI (solo en su consola), cualquier precio de Vultr el 2026-12-23 (su página devolvió un error de acceso; se mantiene la lectura del 2026-11-22), las ubicaciones de centros de datos de Cherry Servers el 2026-12-23 y la facturación por hora de LumaDock; esas páginas estaban bloqueadas, generan los precios de forma dinámica o no los indican.',
           '**Base de las elecciones:** datos declarados por los proveedores y leídos el 2026-12-23, y valoración de PromptQuorum, no pruebas prácticas. El aviso que se muestra en esta página explica cómo se tratan sus enlaces.',
           'Criterios utilizados: modelo de facturación, precio de entrada leído, origen del hardware, regiones documentadas y riesgo.',
         ],
@@ -1232,7 +1232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '唯一の正解はなく、用途に合わせて選びます。Runpodは対応範囲が最も広い標準的な選択肢で、秒単位課金、PodとServerless、ドキュメント化されたvLLMワーカーが揃っています。Vast.aiとClore.aiは個々のホストがハードウェアを提供するマーケットプレイスで、安くなる可能性はありますが、ホスト提供ティアに機密データを置くのは避けるべきです（Vast.aiは別途Secure Cloudティアも掲載しています）。DigitalOceanとCherry Serversはリージョンが明記されたデータセンターのハードウェアを使っています。UpCloudもデータセンター型で、GPUプランをユーロ建てで掲載し、ヘルシンキにスポットインスタンスがあります。Novita AIはGPUに加えてモデルAPIも提供しています。以下の価格は2026年12月23日に各社の公式ページで読み取ったものです（Vultrは2026年11月22日、12月23日はアクセスエラー）。',
         bullets: [
           'この比較で各社ページから読み取れた24 GBの最安価格：RunpodのRTX A5000が1時間0.27ドル、RTX 4090は0.89ドル（料金ページ、2026年12月23日に読み取り）',
-          'マーケットプレイス（Vast.ai、Clore.ai）：ハードウェアはホスト提供で、GPUごとのリアルタイム価格は確認できませんでした',
+          'マーケットプレイス（Vast.ai、Clore.ai）：ハードウェアはホスト提供で価格もホストが決めます。Vast.aiのリアルタイム価格は読み取れず、Clore.aiのRTX 4090の出品は表にあります',
           'EUのデータ：DigitalOceanはアムステルダムのデータセンター、Cherry Serversはリトアニア、ストックホルム、アムステルダム、フランクフルトを掲載（2026年11月22日に読み取り）、UpCloudはスポット用にヘルシンキを掲載',
           '暗号資産での支払い：Clore.ai（CLORE、BTC、USDT、USDC）、Vast.aiとCherry Serversも暗号資産の選択肢を掲載',
           'GPUではなくモデルAPI：Novita AIはトークン単位の価格を掲載（例：Qwen4 35B A3Bは100万トークンあたり入力0.057ドル／出力0.339ドル）',
@@ -1270,7 +1270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'EUのデータ：DigitalOcean（アムステルダム）、Cherry Servers（リトアニア、ストックホルム、アムステルダム、フランクフルト）（Cherry Serversの所在地は2026年11月22日に読み取り。2026年12月23日は所在地のページがアクセスエラー）、UpCloud（ヘルシンキのスポットインスタンス、ユーロ建て）',
           '現地向けの選択肢は各社の公式ページから読み取り：さくらインターネット（日本）、NAVER Cloud（韓国）、Hetzner（ドイツ）。別セクションで紹介',
           'CUDO Computeは公開のオンデマンドプラットフォームを2026-03-31に終了したと[ドキュメント](https://docs.cudocompute.com/)に記載。導入は128 GPUからです',
-          'Vast.aiとClore.aiのリアルタイム価格、Novita AIのGPU料金、2026年12月23日時点のVultrなど一部の価格は公式ページで読み取れなかったため「掲載なし」と表記しています',
+          'Vast.aiのリアルタイム価格、Novita AIのGPU料金、2026年12月23日時点のVultrなど一部の価格は公式ページで読み取れなかったため「掲載なし」と表記しています',
         ],
       },
       verdictBox: {
@@ -1278,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '総合評価：どのクラウドGPUプロバイダーを選ぶか',
         highlight: true,
         content:
-          '**契約なしで特定のGPUを秒単位で借りたいならRunpod、安定性より価格を優先するならマーケットプレイス、データの所在、稼働の安定性、月額のサーバーが重要ならデータセンター型を選んでください。** PromptQuorumの評価であり、2026年12月23日に読み取った各社公開ページに基づくもので、実機テストではありません。\n\nRunpodは、ここで読み取れたGPU価格一覧が最も幅広く、掲載しているGPU全体にわたっています。Vast.aiとClore.aiは日によってはもっと安い可能性がありますが、リアルタイム価格は読み取れず、ハードウェアは個々のホストのものです。DigitalOcean、Vultr、UpCloudはデータセンターのGPUサーバーを販売しており、リージョンは、DigitalOcean、Cherry Servers、UpCloudのスポット用リージョンを各社の公式ページから読み取りました（Cherry Serversの所在地は2026年11月22日に読み取り）。Cherry ServersとDatabase Martは専用GPUサーバーを時間単位または月単位で貸し出しています。\n\n特定の2社で迷っている場合は、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)でその2社を詳しく見られます。',
+          '**契約なしで特定のGPUを秒単位で借りたいならRunpod、安定性より価格を優先するならマーケットプレイス、データの所在、稼働の安定性、月額のサーバーが重要ならデータセンター型を選んでください。** PromptQuorumの評価であり、2026年12月23日に読み取った各社公開ページに基づくもので、実機テストではありません。\n\nRunpodは、ここで読み取れたGPU価格一覧が最も幅広く、掲載しているGPU全体にわたっています。Vast.aiとClore.aiは日によってはもっと安い可能性があります。PromptQuorumはClore.aiのRTX 4090の出品を手数料前で1GPU時間あたり約0.17ドルから読み取りました（中央値とレンタル済みの件数は[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)にあります）が、Vast.aiのリアルタイム価格は読み取れず、ハードウェアは個々のホストのものです。DigitalOcean、Vultr、UpCloudはデータセンターのGPUサーバーを販売しており、リージョンは、DigitalOcean、Cherry Servers、UpCloudのスポット用リージョンを各社の公式ページから読み取りました（Cherry Serversの所在地は2026年11月22日に読み取り）。Cherry ServersとDatabase Martは専用GPUサーバーを時間単位または月単位で貸し出しています。\n\n特定の2社で迷っている場合は、[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)でその2社を詳しく見られます。',
       },
       comparisonTableSection: {
         id: 'comparison-table',
@@ -1290,7 +1290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'プロバイダー': 'Runpod', '種類': 'クラウド（Pod、Serverless）', '課金方式': '秒単位、プリペイド', '最低GPU価格/時（読取日 2026-12-23）': 'RTX A5000 24 GB $0.27', '向いている用途': 'LLM全般、Serverless', 'レビュー': '[Runpodレビュー](/ja/power-local-llm/runpod-review)' },
           { 'プロバイダー': 'Vast.ai', '種類': 'マーケットプレイス', '課金方式': '秒単位、プリペイド', '最低GPU価格/時（読取日 2026-12-23）': 'サイト掲載：スポット$0.14から（[vast.ai](https://vast.ai/)、2026年12月23日に読み取り）', '向いている用途': 'コスト重視、機密性のない作業', 'レビュー': '[Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)' },
-          { 'プロバイダー': 'Clore.ai', '種類': '暗号資産マーケットプレイス', '課金方式': 'レンタル期間ごと、暗号資産', '最低GPU価格/時（読取日 2026-12-23）': '未確認（リアルタイム市場）', '向いている用途': '暗号資産で支払う場合', 'レビュー': '[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)' },
+          { 'プロバイダー': 'Clore.ai', '種類': '暗号資産マーケットプレイス', '課金方式': 'レンタル期間ごと、暗号資産', '最低GPU価格/時（読取日 2026-12-23）': 'RTX 4090 0.17ドル（最安の出品）', '向いている用途': '暗号資産で支払う場合', 'レビュー': '[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)' },
           { 'プロバイダー': 'Novita AI', '種類': 'モデルAPI＋GPU', '課金方式': 'トークン単位／秒単位', '最低GPU価格/時（読取日 2026-12-23）': 'GPUはコンソールのみ。APIは100万トークン単位', '向いている用途': 'モデルAPI、サーバーレスGPU', 'レビュー': '[Novita AIレビュー](/ja/power-local-llm/novita-ai-review)' },
           { 'プロバイダー': 'Vultr', '種類': 'データセンター型クラウド', '課金方式': '時間単位（730時間換算）', '最低GPU価格/時（読取日 2026-12-23）': 'A16 16 GB $0.471から（2026-11-22）', '向いている用途': 'Vultrの利用者', 'レビュー': '[Vultr、DigitalOcean、UpCloud](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
           { 'プロバイダー': 'DigitalOcean', '種類': 'データセンター型クラウド', '課金方式': '秒単位、最低5分', '最低GPU価格/時（読取日 2026-12-23）': 'RTX 4000 Ada 20 GB $0.76', '向いている用途': '本番運用、アムステルダム', 'レビュー': '[Vultr、DigitalOcean、UpCloud](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
@@ -1336,12 +1336,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '料金の一覧：RTX 4090、A100 80 GB、H100 80 GB',
         content:
-          '**記入しているのは、各社の公式ページで読み取れた価格（2026年12月23日、Vultrのみ2026年11月22日）だけで、それ以外は「掲載なし」です。** 「掲載なし」は、そのGPUの価格がページに載っていないか、ページを読めなかったことを意味し、プロバイダーがそのGPUを扱っていないという意味ではありません。価格は各社の課金通貨（€表記以外はUSD）の定価で、VAT別です。時間単位の価格は、/moと記載のない限り、GPU1基あたり1時間です。マーケットプレイス（Vast.ai、Clore.ai）は、リアルタイム価格が動的に表示されるため載せていません。',
+          '**記入しているのは、各社の公式ページで読み取れた価格（2026年12月23日、Vultrのみ2026年11月22日）だけで、それ以外は「掲載なし」です。** 「掲載なし」は、そのGPUの価格がページに載っていないか、ページを読めなかったことを意味し、プロバイダーがそのGPUを扱っていないという意味ではありません。価格は各社の課金通貨（€表記以外はUSD）の定価で、VAT別です。時間単位の価格は、/moと記載のない限り、GPU1基あたり1時間です。Vast.aiは、リアルタイム価格が動的に表示されるため載せていません。Clore.aiのRTX 4090の値は、2026年12月23日に公開マーケットプレイスAPIから読み取った最安のホスト出品で、手数料前です。価格はホストが決め、常に変動します。',
         columns: ['プロバイダー', 'RTX 4090 24 GB', 'A100 80 GB', 'H100 80 GB'],
         rows: [
           { 'プロバイダー': 'Runpod', 'RTX 4090 24 GB': '$0.89/時（Pod）', 'A100 80 GB': '$2.09/時（PCIe Pod）', 'H100 80 GB': '$4.39/時（SXM Pod）' },
           { 'プロバイダー': 'Vast.ai', 'RTX 4090 24 GB': '掲載なし', 'A100 80 GB': '掲載なし', 'H100 80 GB': '掲載なし' },
-          { 'プロバイダー': 'Clore.ai', 'RTX 4090 24 GB': '掲載なし', 'A100 80 GB': '掲載なし', 'H100 80 GB': '掲載なし' },
+          { 'プロバイダー': 'Clore.ai', 'RTX 4090 24 GB': '0.17ドル/時（最安の出品）', 'A100 80 GB': '掲載なし', 'H100 80 GB': '掲載なし' },
           { 'プロバイダー': 'Novita AI', 'RTX 4090 24 GB': '掲載なし', 'A100 80 GB': '掲載なし', 'H100 80 GB': '掲載なし' },
           { 'プロバイダー': 'Vultr', 'RTX 4090 24 GB': '掲載なし', 'A100 80 GB': '掲載なし', 'H100 80 GB': '掲載なし' },
           { 'プロバイダー': 'DigitalOcean', 'RTX 4090 24 GB': '掲載なし', 'A100 80 GB': '掲載なし', 'H100 80 GB': '$4.41/時（HGX H100）' },
@@ -1412,7 +1412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: '7Bモデル向けにGPUを最も安く借りる方法は？', a: '7BモデルのQ4は約5.5〜6 GBのVRAMが必要なので、24 GBのカードで十分です。この比較で各社ページから読み取れた24 GBの最安値はRunpodで、RTX A5000がPodあたり1時間0.27ドル、RTX 3090が0.50ドル、RTX 4090が0.89ドルです（2026年12月23日に読み取り）。Vast.aiのサイトは中断可能な価格をオンデマンドより大幅に安く掲載していますが、ここでは読み取れませんでした。回答だけが必要なら、Novita AIは料金ページでトークン単位の価格を掲載しているモデルAPIです。' },
+          { q: '7Bモデル向けにGPUを最も安く借りる方法は？', a: '7BモデルのQ4は約5.5〜6 GBのVRAMが必要なので、24 GBのカードで十分です。この比較で各社ページから読み取れた24 GBの最安値はRunpodで、RTX A5000がPodあたり1時間0.27ドル、RTX 3090が0.50ドル、RTX 4090が0.89ドルです（2026年12月23日に読み取り）。Clore.aiにはこれより安いホストの出品があり、PromptQuorumはRTX 4090を手数料前で1GPU時間あたり約0.17ドルで読み取りましたが、マーケットプレイスの価格はホストごとに異なり、常に変動します。Vast.aiのサイトは中断可能な価格をオンデマンドより大幅に安く掲載していますが、ここでは読み取れませんでした。回答だけが必要なら、Novita AIは料金ページでトークン単位の価格を掲載しているモデルAPIです。' },
           { q: 'RunpodとVast.aiはどちらが良いですか？', a: 'RunpodはPod、Serverless、ドキュメント化されたvLLMワーカーを備えたマネージドクラウドです。Vast.aiは個々のホストが価格を決めてハードウェアを提供するマーケットプレイスで、オンデマンド、中断可能、予約のティアがあります。Runpodのほうが始めやすく、価格を読み取れました。Vast.aiは安くなる可能性がありますが、ホストによって差があります。この2社の詳しい比較は[RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)を参照してください。' },
           { q: 'Clore.aiは安全ですか？', a: 'Clore.aiは、[ドキュメント](https://docs.clore.ai/help/faq)（2026年12月23日に読み取り）によれば、サーバーが個々のホストによって所有・運用され、支払いは暗号資産建てで、ホスト側のデータに対するセキュリティの保証は記載されていないマーケットプレイスです。同じドキュメントによると、コンテナのデータは注文が終了すると失われ、サーバーがオフラインになった場合の補償は保証されませんが、チームは報告された問題を調査するとされています。PromptQuorumは監査していません。機密データは置かず、[Clore.aiレビュー](/ja/power-local-llm/clore-ai-review)をお読みください。' },
           { q: 'クラウドGPUのレンタルはGPUを買うより安いですか？', a: '稼働率しだいです。GPUが動いている間だけ支払うので、バースト的な利用、実験、短いファインチューニングにはレンタルが向いています。ほとんどの日にほとんどの時間使うカードは、所有のほうが有利になりがちです。自分の時間あたりの料金と電気代で[購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)を使ってください。' },
@@ -1458,7 +1458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**プロバイダーの記載：** 価格、課金の粒度、リージョン、支払い方法、セキュリティに関する記述。いずれも各社の公式ページから取っています。出典URLは各プロバイダーのレビューに記載しています。',
           '**PromptQuorumの評価：** おすすめ、用途別の一覧、リスクに関する指針は、プロバイダーが記載した事実に当てはめたものです。VRAMの容量は、PromptQuorum自身のチートシートによります。',
-          '**未確認：** マーケットプレイスのリアルタイム価格（Vast.ai、Clore.ai）、Novita AIのGPU時間単価（コンソールのみ）、2026年12月23日時点のVultrの価格（ページがアクセスエラーを返したため、2026年11月22日の読み取りを維持）、2026年12月23日時点のCherry Serversのデータセンター所在地、LumaDockの時間課金。これらのページはブロックされているか、価格が動的に表示されるか、記載がありません。',
+          '**未確認：** Vast.aiのマーケットプレイスのリアルタイム価格、Clore.aiのA100・H100 80 GBの出品、Novita AIのGPU時間単価（コンソールのみ）、2026年12月23日時点のVultrの価格（ページがアクセスエラーを返したため、2026年11月22日の読み取りを維持）、2026年12月23日時点のCherry Serversのデータセンター所在地、LumaDockの時間課金。これらのページはブロックされているか、価格が動的に表示されるか、記載がありません。',
           '**選定の根拠：** 2026年12月23日に読み取った各社公表の事実とPromptQuorumの評価であり、実機テストではありません。このページに表示される開示が、リンクの扱いを説明しています。',
           '評価基準：課金モデル、読み取れた最低価格、ハードウェアの出どころ、記載されたリージョン、リスク。',
         ],
@@ -1528,7 +1528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '没有唯一最佳的服务商，选择取决于工作负载。Runpod 是覆盖面最广的默认选项：按秒计费、提供 Pod 和 Serverless，并有文档完备的 vLLM 工作节点。Vast.ai 和 Clore.ai 是由个人主机提供硬件的市场，价格可能更低，但其主机自供层级不应存放敏感数据（Vast.ai 另有文档说明的 Secure Cloud 层级）。DigitalOcean 和 Cherry Servers 使用数据中心硬件，并公布了所在区域；UpCloud 同样是数据中心服务商，以欧元列出 GPU 套餐，并在赫尔辛基提供 Spot 实例。Novita AI 除 GPU 外还提供模型 API。下列价格均读取于 2026-12-23，来自各服务商自己的页面（Vultr 为 2026-11-22，2026-12-23 出现访问错误）。',
         bullets: [
           '本次对比中在服务商页面读到的最低 24 GB 价格：Runpod RTX A5000，$0.27/小时；RTX 4090 为 $0.89/小时（定价页，读取于 2026-12-23）',
-          '市场型服务商（Vast.ai、Clore.ai）：硬件由主机提供；此处无法核实各 GPU 的实时价格',
+          '市场型服务商（Vast.ai、Clore.ai）：硬件由主机提供，价格由主机设定；此处无法读取 Vast.ai 的实时价格，Clore.ai 的 RTX 4090 挂牌见下表',
           '欧盟数据：DigitalOcean 列出阿姆斯特丹数据中心，Cherry Servers 列出立陶宛、斯德哥尔摩、阿姆斯特丹和法兰克福（读取于 2026-11-22），UpCloud 的 Spot 列出赫尔辛基',
           '加密货币支付：Clore.ai（CLORE、BTC、USDT、USDC），Vast.ai 和 Cherry Servers 也列出加密货币选项',
           '用模型 API 代替 GPU：Novita AI 列出按 token 计价，例如 Qwen4 35B A3B 为每 100 万 token 输入 $0.057、输出 $0.339',
@@ -1566,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '欧盟数据：DigitalOcean（阿姆斯特丹）、Cherry Servers（立陶宛、斯德哥尔摩、阿姆斯特丹、法兰克福）（Cherry Servers 的地点读取于 2026-11-22；其地点页面在 2026-12-23 返回访问错误）和 UpCloud（赫尔辛基的 Spot 实例，以欧元计费）',
           '本地选项均读自各家自己的页面：樱花互联网 Sakura Internet（日本）、NAVER Cloud（韩国）和 Hetzner（德国），见单独一节',
           '据 CUDO Compute 的[文档](https://docs.cudocompute.com/)，其公共按需平台已于 2026-03-31 关闭；部署起步为 128 块 GPU',
-          '若干价格（Vast.ai 和 Clore.ai 的实时报价、Novita AI 的 GPU 费率、2026-12-23 的 Vultr）无法在官方页面读到，标为“未列出”',
+          '若干价格（Vast.ai 的实时报价、Novita AI 的 GPU 费率、2026-12-23 的 Vultr）无法在官方页面读到，标为“未列出”',
         ],
       },
       verdictBox: {
@@ -1574,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '结论：该选哪家云 GPU 服务商',
         highlight: true,
         content:
-          '**想按秒租用指定 GPU 且无需合同，选 Runpod；只有价格比稳定性更重要时才选市场型平台；数据位置、在线时间或按月服务器很重要时，选数据中心服务商。** 这是 PromptQuorum 的评估，依据是 2026-12-23 读取的服务商公布页面，而非实机测试。\n\nRunpod 是这里读到的 GPU 价格清单最全的一家，覆盖所列各款 GPU。Vast.ai 和 Clore.ai 在某一天可能更便宜，但其实时价格无法读取，且硬件来自个人主机。DigitalOcean、Vultr 和 UpCloud 出售数据中心 GPU 服务器，DigitalOcean、Cherry Servers 的区域和 UpCloud 的 Spot 区域均读自其自己的页面（Cherry Servers 的地点读取于 2026-11-22）；Cherry Servers 和 Database Mart 按小时或按月出租专用 GPU 服务器。\n\n如果你要在两家具体的服务商之间选择，[Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)对这一组有更深入的分析。',
+          '**想按秒租用指定 GPU 且无需合同，选 Runpod；只有价格比稳定性更重要时才选市场型平台；数据位置、在线时间或按月服务器很重要时，选数据中心服务商。** 这是 PromptQuorum 的评估，依据是 2026-12-23 读取的服务商公布页面，而非实机测试。\n\nRunpod 是这里读到的 GPU 价格清单最全的一家，覆盖所列各款 GPU。Vast.ai 和 Clore.ai 在某一天可能更便宜：PromptQuorum 读取到 Clore.ai 的 RTX 4090 挂牌价约从每 GPU 小时 $0.17 起（手续费前；中位数和已出租数量见 [Clore.ai 评测](/zh/power-local-llm/clore-ai-review)），而 Vast.ai 的实时价格无法读取；硬件来自个人主机。DigitalOcean、Vultr 和 UpCloud 出售数据中心 GPU 服务器，DigitalOcean、Cherry Servers 的区域和 UpCloud 的 Spot 区域均读自其自己的页面（Cherry Servers 的地点读取于 2026-11-22）；Cherry Servers 和 Database Mart 按小时或按月出租专用 GPU 服务器。\n\n如果你要在两家具体的服务商之间选择，[Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)对这一组有更深入的分析。',
       },
       comparisonTableSection: {
         id: 'comparison-table',
@@ -1586,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '服务商': 'Runpod', '类型': '云（Pod、Serverless）', '计费方式': '按秒，预付', '入门 GPU/小时（读取日期 2026-12-23）': 'RTX A5000 24 GB $0.27', '适合': '通用 LLM 工作、Serverless', '评测': '[Runpod 评测](/zh/power-local-llm/runpod-review)' },
           { '服务商': 'Vast.ai', '类型': '市场', '计费方式': '按秒，预付', '入门 GPU/小时（读取日期 2026-12-23）': '官网宣称 Spot 起价 $0.14（[vast.ai](https://vast.ai/)，读取于 2026-12-23）', '适合': '成本敏感、数据不敏感的任务', '评测': '[Vast.ai 评测](/zh/power-local-llm/vast-ai-review)' },
-          { '服务商': 'Clore.ai', '类型': '加密货币市场', '计费方式': '按租期，加密货币', '入门 GPU/小时（读取日期 2026-12-23）': '未核实（实时市场）', '适合': '用加密货币支付', '评测': '[Clore.ai 评测](/zh/power-local-llm/clore-ai-review)' },
+          { '服务商': 'Clore.ai', '类型': '加密货币市场', '计费方式': '按租期，加密货币', '入门 GPU/小时（读取日期 2026-12-23）': 'RTX 4090 $0.17（最低挂牌价）', '适合': '用加密货币支付', '评测': '[Clore.ai 评测](/zh/power-local-llm/clore-ai-review)' },
           { '服务商': 'Novita AI', '类型': '模型 API + GPU', '计费方式': '按 token / 按秒', '入门 GPU/小时（读取日期 2026-12-23）': 'GPU 仅控制台；API 按百万 token', '适合': '模型 API、Serverless GPU', '评测': '[Novita AI 评测](/zh/power-local-llm/novita-ai-review)' },
           { '服务商': 'Vultr', '类型': '数据中心云', '计费方式': '按小时，按 730 小时计', '入门 GPU/小时（读取日期 2026-12-23）': 'A16 16 GB 起价 $0.471（2026-11-22）', '适合': 'Vultr 客户', '评测': '[Vultr、DigitalOcean、UpCloud](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
           { '服务商': 'DigitalOcean', '类型': '数据中心云', '计费方式': '按秒，最低 5 分钟', '入门 GPU/小时（读取日期 2026-12-23）': 'RTX 4000 Ada 20 GB $0.76', '适合': '生产环境、阿姆斯特丹区域', '评测': '[Vultr、DigitalOcean、UpCloud](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
@@ -1632,12 +1632,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '价格参考：RTX 4090、A100 80 GB、H100 80 GB',
         content:
-          '**只填入在服务商自己的官方页面上读到的价格（2026-12-23；Vultr 为 2026-11-22）；其余一律标为“未列出”。** “未列出”表示页面没有显示该 GPU 的价格或无法读取，并不表示该服务商没有这款 GPU。价格为各服务商计费币种的标价（未标 € 的为美元），不含增值税。除非标注 /月，小时价格均为每块 GPU 每小时的价格。市场型平台（Vast.ai、Clore.ai）因实时价格由页面动态渲染，故未列出。',
+          '**只填入在服务商自己的官方页面上读到的价格（2026-12-23；Vultr 为 2026-11-22）；其余一律标为“未列出”。** “未列出”表示页面没有显示该 GPU 的价格或无法读取，并不表示该服务商没有这款 GPU。价格为各服务商计费币种的标价（未标 € 的为美元），不含增值税。除非标注 /月，小时价格均为每块 GPU 每小时的价格。Vast.ai 因实时价格由页面动态渲染，故未列出。Clore.ai 的 RTX 4090 数值是 2026-12-23 通过其公开市场 API 读取的最低主机挂牌价，手续费前；价格由主机设定，且不断变化。',
         columns: ['服务商', 'RTX 4090 24 GB', 'A100 80 GB', 'H100 80 GB'],
         rows: [
           { '服务商': 'Runpod', 'RTX 4090 24 GB': '$0.89/小时（Pod）', 'A100 80 GB': '$2.09/小时（PCIe Pod）', 'H100 80 GB': '$4.39/小时（SXM Pod）' },
           { '服务商': 'Vast.ai', 'RTX 4090 24 GB': '未列出', 'A100 80 GB': '未列出', 'H100 80 GB': '未列出' },
-          { '服务商': 'Clore.ai', 'RTX 4090 24 GB': '未列出', 'A100 80 GB': '未列出', 'H100 80 GB': '未列出' },
+          { '服务商': 'Clore.ai', 'RTX 4090 24 GB': '$0.17/小时（最低挂牌价）', 'A100 80 GB': '未列出', 'H100 80 GB': '未列出' },
           { '服务商': 'Novita AI', 'RTX 4090 24 GB': '未列出', 'A100 80 GB': '未列出', 'H100 80 GB': '未列出' },
           { '服务商': 'Vultr', 'RTX 4090 24 GB': '未列出', 'A100 80 GB': '未列出', 'H100 80 GB': '未列出' },
           { '服务商': 'DigitalOcean', 'RTX 4090 24 GB': '未列出', 'A100 80 GB': '未列出', 'H100 80 GB': '$4.41/小时（HGX H100）' },
@@ -1708,7 +1708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '为 7B 模型租用 GPU，最便宜的方式是什么？', a: 'Q4 量化的 7B 模型约需 5.5 到 6 GB 显存，24 GB 显卡绰绰有余。本次对比中在服务商页面读到的 24 GB 最低价是 Runpod（RTX A5000 每个 Pod 每小时 $0.27，RTX 3090 为 $0.50，RTX 4090 为 $0.89，读取于 2026-12-23）。Vast.ai 官网宣称可中断实例价格明显低于按需价格，本次无法读取。如果你只需要得到回答，Novita AI 提供模型 API，其定价页列出按 token 计价。' },
+          { q: '为 7B 模型租用 GPU，最便宜的方式是什么？', a: 'Q4 量化的 7B 模型约需 5.5 到 6 GB 显存，24 GB 显卡绰绰有余。本次对比中在服务商页面读到的 24 GB 最低价是 Runpod（RTX A5000 每个 Pod 每小时 $0.27，RTX 3090 为 $0.50，RTX 4090 为 $0.89，读取于 2026-12-23）。Clore.ai 上有更低的主机挂牌价：PromptQuorum 读到一块 RTX 4090 约为每 GPU 小时 $0.17（手续费前），但市场价格因主机而异且不断变化。Vast.ai 官网宣称可中断实例价格明显低于按需价格，本次无法读取。如果你只需要得到回答，Novita AI 提供模型 API，其定价页列出按 token 计价。' },
           { q: 'Runpod 与 Vast.ai 相比，哪个更好？', a: 'Runpod 是托管云，提供 Pod、Serverless 和有文档说明的 vLLM 工作节点；Vast.ai 是个人主机自行定价并提供硬件的市场，分按需、可中断和预留几层。Runpod 上手更简单，价格能读到；Vast.ai 可能更便宜，但因主机而异。这一组的详细对比见 [Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)。' },
           { q: 'Clore.ai 安全吗？', a: '据其[文档](https://docs.clore.ai/help/faq)（读取于 2026-12-23），Clore.ai 是一个市场，服务器由个人主机拥有并运营，支付以加密货币计价，且没有对主机端数据作出安全保证。同一文档称，订单结束后容器数据会丢失，服务器离线时的补偿也不保证，不过团队会调查所报告的问题。PromptQuorum 没有审计过它；请不要把敏感数据放在上面，并阅读 [Clore.ai 评测](/zh/power-local-llm/clore-ai-review)。' },
           { q: '租用云 GPU 比买 GPU 更便宜吗？', a: '取决于利用率。突发任务、实验和短期微调适合租用，因为只在 GPU 运行时付费。一块显卡几乎每天大部分时间都在用，往往更适合自购。请用[自建与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)，代入你自己的小时费率和电价。' },
@@ -1754,7 +1754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**服务商所述：** 价格、计费粒度、区域、支付方式和安全说明，均取自服务商自己的官方页面。来源 URL 列在各服务商评测中。',
           '**PromptQuorum 评估：** 推荐、工作负载矩阵和风险提示，是在服务商所述事实基础上得出的。显存大小来自 PromptQuorum 自己的速查表。',
-          '**未核实：** 市场型平台（Vast.ai、Clore.ai）的实时价格、Novita AI 的 GPU 小时费率（仅在其控制台显示）、2026-12-23 的任何 Vultr 价格（其页面返回访问错误，保留 2026-11-22 的读取结果）、2026-12-23 的 Cherry Servers 数据中心所在地，以及 LumaDock 的按小时计费；这些页面被拦截、动态渲染价格或没有说明。',
+          '**未核实：** Vast.ai 市场的实时价格、Clore.ai 的 A100 和 H100 80 GB 挂牌、Novita AI 的 GPU 小时费率（仅在其控制台显示）、2026-12-23 的任何 Vultr 价格（其页面返回访问错误，保留 2026-11-22 的读取结果）、2026-12-23 的 Cherry Servers 数据中心所在地，以及 LumaDock 的按小时计费；这些页面被拦截、动态渲染价格或没有说明。',
           '**推荐依据：** 2026-12-23 读取的服务商自述事实和 PromptQuorum 的评估，而非实机测试。本页显示的披露说明了其中链接的处理方式。',
           '采用的标准：计费模式、读到的入门价格、硬件来源、已公布的区域和风险。',
         ],
@@ -1826,7 +1826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '하나의 최고 제공업체는 없으며, 작업 유형에 따라 적합한 곳이 달라집니다. Runpod는 초 단위 과금, Pod와 Serverless, 문서화된 vLLM 워커를 갖춘 가장 폭넓은 기본 선택지입니다. Vast.ai와 Clore.ai는 개별 호스트가 하드웨어를 제공하는 마켓플레이스라서 더 저렴할 수 있지만 호스트 제공 티어에는 민감한 데이터를 두어서는 안 됩니다(Vast.ai는 별도의 Secure Cloud 티어도 문서화하고 있습니다). DigitalOcean과 Cherry Servers는 리전이 문서화된 데이터 센터 하드웨어를 운영합니다. UpCloud도 데이터 센터 제공업체이며 GPU 플랜을 유로로 게재하고 헬싱키에 스팟 인스턴스를 둡니다. Novita AI는 GPU뿐 아니라 모델 API도 판매합니다. 아래 가격은 2026-12-23에 각 제공업체의 공식 페이지에서 읽은 것입니다(Vultr는 2026-11-22, 2026-12-23에는 접근 오류).',
         bullets: [
           '이 비교를 위해 제공업체 페이지에서 읽은 가장 낮은 24 GB 가격: Runpod RTX A5000 시간당 $0.27, RTX 4090 시간당 $0.89 (가격 페이지, 2026-12-23에 읽음)',
-          '마켓플레이스(Vast.ai, Clore.ai): 하드웨어는 호스트가 제공하며, 실시간 GPU별 가격은 여기서 확인하지 못했습니다',
+          '마켓플레이스(Vast.ai, Clore.ai): 하드웨어는 호스트가 제공하고 가격도 호스트가 정합니다. Vast.ai의 실시간 가격은 여기서 읽지 못했고, Clore.ai의 RTX 4090 등록 상품은 아래 표에 있습니다',
           'EU 데이터: DigitalOcean은 암스테르담 데이터 센터, Cherry Servers는 리투아니아, 스톡홀름, 암스테르담, 프랑크푸르트를 게재합니다(2026-11-22에 읽음). UpCloud는 스팟용으로 헬싱키를 게재합니다',
           '암호화폐 결제: Clore.ai(CLORE, BTC, USDT, USDC)가 지원하며, Vast.ai와 Cherry Servers도 암호화폐 옵션을 게재합니다',
           'GPU 대신 모델 API: Novita AI는 토큰당 가격을 게재합니다(예: Qwen4 35B A3B는 입력 100만 토큰당 $0.057, 출력 100만 토큰당 $0.339)',
@@ -1864,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'EU 데이터: DigitalOcean(암스테르담), Cherry Servers(리투아니아, 스톡홀름, 암스테르담, 프랑크푸르트)(Cherry Servers 위치는 2026-11-22에 읽었고, 2026-12-23에는 위치 페이지가 접근 오류를 반환했습니다), UpCloud(헬싱키 스팟 인스턴스, 유로 과금)',
           '현지 옵션은 각사 공식 페이지에서 읽음: 네이버클라우드(NAVER Cloud, 한국), 사쿠라인터넷(일본), Hetzner(독일). 별도 섹션에서 소개합니다',
           'CUDO Compute는 [문서](https://docs.cudocompute.com/)에 따르면 2026-03-31에 공개 온디맨드 플랫폼을 종료했으며, 배포는 128개 GPU부터 시작합니다',
-          'Vast.ai와 Clore.ai의 실시간 가격, Novita AI의 GPU 요금, 2026-12-23의 Vultr 등 일부 가격은 공식 페이지에서 읽지 못해 "미기재"로 표시했습니다',
+          'Vast.ai의 실시간 가격, Novita AI의 GPU 요금, 2026-12-23의 Vultr 등 일부 가격은 공식 페이지에서 읽지 못해 "미기재"로 표시했습니다',
         ],
       },
       verdictBox: {
@@ -1872,7 +1872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '결론: 어떤 클라우드 GPU 제공업체를 고를까',
         highlight: true,
         content:
-          '**계약 없이 특정 GPU를 초 단위로 빌리려면 Runpod를, 예측 가능성보다 가격이 중요할 때만 마켓플레이스를, 데이터 위치와 가동 시간 또는 월 단위 서버가 중요하면 데이터 센터 제공업체를 고르십시오.** PromptQuorum의 평가이며, 2026-12-23에 읽은 제공업체 공개 페이지를 근거로 하고 직접 테스트한 결과는 아닙니다.\n\nRunpod는 여기서 읽은 GPU 가격 목록이 가장 넓으며 나열된 GPU 전반을 포함합니다. Vast.ai와 Clore.ai는 어떤 날에는 더 저렴할 수 있지만 실시간 가격을 읽지 못했고, 하드웨어도 개별 호스트가 제공합니다. DigitalOcean, Vultr, UpCloud는 데이터 센터 GPU 서버를 판매하며, 리전은 DigitalOcean, Cherry Servers, UpCloud의 스팟 리전을 각사 공식 페이지에서 읽었습니다(Cherry Servers 위치는 2026-11-22에 읽음). Cherry Servers와 Database Mart는 전용 GPU 서버를 시간 단위 또는 월 단위로 빌려줍니다.\n\n특정 두 제공업체 사이에서 고민 중이라면 [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)에서 두 곳을 더 자세히 다룹니다.',
+          '**계약 없이 특정 GPU를 초 단위로 빌리려면 Runpod를, 예측 가능성보다 가격이 중요할 때만 마켓플레이스를, 데이터 위치와 가동 시간 또는 월 단위 서버가 중요하면 데이터 센터 제공업체를 고르십시오.** PromptQuorum의 평가이며, 2026-12-23에 읽은 제공업체 공개 페이지를 근거로 하고 직접 테스트한 결과는 아닙니다.\n\nRunpod는 여기서 읽은 GPU 가격 목록이 가장 넓으며 나열된 GPU 전반을 포함합니다. Vast.ai와 Clore.ai는 어떤 날에는 더 저렴할 수 있습니다. PromptQuorum은 Clore.ai의 RTX 4090 등록 상품을 수수료 전 GPU 시간당 약 $0.17부터로 읽었고(중앙값과 이미 대여 중인 수는 [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review)에 있습니다), Vast.ai의 실시간 가격은 읽지 못했습니다. 하드웨어는 개별 호스트가 제공합니다. DigitalOcean, Vultr, UpCloud는 데이터 센터 GPU 서버를 판매하며, 리전은 DigitalOcean, Cherry Servers, UpCloud의 스팟 리전을 각사 공식 페이지에서 읽었습니다(Cherry Servers 위치는 2026-11-22에 읽음). Cherry Servers와 Database Mart는 전용 GPU 서버를 시간 단위 또는 월 단위로 빌려줍니다.\n\n특정 두 제공업체 사이에서 고민 중이라면 [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)에서 두 곳을 더 자세히 다룹니다.',
       },
       comparisonTableSection: {
         id: 'comparison-table',
@@ -1884,7 +1884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '제공업체': 'Runpod', '유형': '클라우드(Pod, Serverless)', '과금': '초 단위, 선불', '시작 GPU/시간 (읽음)': 'RTX A5000 24 GB $0.27', '적합한 용도': '일반 LLM 작업, Serverless', '리뷰': '[Runpod 리뷰](/ko/power-local-llm/runpod-review)' },
           { '제공업체': 'Vast.ai', '유형': '마켓플레이스', '과금': '초 단위, 선불', '시작 GPU/시간 (읽음)': '사이트 게재: 스팟 $0.14부터 ([vast.ai](https://vast.ai/), 2026-12-23에 읽음)', '적합한 용도': '비용 중시, 비민감 작업', '리뷰': '[Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review)' },
-          { '제공업체': 'Clore.ai', '유형': '암호화폐 마켓플레이스', '과금': '대여 기간별, 암호화폐', '시작 GPU/시간 (읽음)': '미확인 (실시간 시장)', '적합한 용도': '암호화폐 결제', '리뷰': '[Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review)' },
+          { '제공업체': 'Clore.ai', '유형': '암호화폐 마켓플레이스', '과금': '대여 기간별, 암호화폐', '시작 GPU/시간 (읽음)': 'RTX 4090 $0.17 (최저 등록가)', '적합한 용도': '암호화폐 결제', '리뷰': '[Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review)' },
           { '제공업체': 'Novita AI', '유형': '모델 API + GPU', '과금': '토큰별 / 초 단위', '시작 GPU/시간 (읽음)': 'GPU는 콘솔에서만, API는 100만 토큰당', '적합한 용도': '모델 API, 서버리스 GPU', '리뷰': '[Novita AI 리뷰](/ko/power-local-llm/novita-ai-review)' },
           { '제공업체': 'Vultr', '유형': '데이터 센터 클라우드', '과금': '시간 단위, 730시간 기준', '시작 GPU/시간 (읽음)': 'A16 16 GB $0.471부터 (2026-11-22)', '적합한 용도': 'Vultr 고객', '리뷰': '[Vultr, DigitalOcean, UpCloud](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
           { '제공업체': 'DigitalOcean', '유형': '데이터 센터 클라우드', '과금': '초 단위, 최소 5분', '시작 GPU/시간 (읽음)': 'RTX 4000 Ada 20 GB $0.76', '적합한 용도': '프로덕션, 암스테르담 리전', '리뷰': '[Vultr, DigitalOcean, UpCloud](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
@@ -1930,12 +1930,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '가격 참고표: RTX 4090, A100 80 GB, H100 80 GB',
         content:
-          '**제공업체의 공식 페이지에서 직접 읽은 가격만 채웠고(2026-12-23, Vultr는 2026-11-22), 나머지는 "미기재"로 표시했습니다.** "미기재"는 해당 페이지에 그 GPU의 가격이 없거나 페이지를 읽지 못했다는 뜻이며, 제공업체가 그 GPU를 갖고 있지 않다는 뜻이 아닙니다. 가격은 제공업체의 과금 통화(€ 표시가 없으면 USD) 정가이며 부가세(VAT)는 제외입니다. 시간당 가격은 별도 표시(/월)가 없으면 GPU 1개당 시간당 가격입니다. 마켓플레이스(Vast.ai, Clore.ai)는 실시간 가격이 동적으로 렌더링되므로 기재하지 않았습니다.',
+          '**제공업체의 공식 페이지에서 직접 읽은 가격만 채웠고(2026-12-23, Vultr는 2026-11-22), 나머지는 "미기재"로 표시했습니다.** "미기재"는 해당 페이지에 그 GPU의 가격이 없거나 페이지를 읽지 못했다는 뜻이며, 제공업체가 그 GPU를 갖고 있지 않다는 뜻이 아닙니다. 가격은 제공업체의 과금 통화(€ 표시가 없으면 USD) 정가이며 부가세(VAT)는 제외입니다. 시간당 가격은 별도 표시(/월)가 없으면 GPU 1개당 시간당 가격입니다. Vast.ai는 실시간 가격이 동적으로 렌더링되므로 기재하지 않았습니다. Clore.ai의 RTX 4090 값은 2026-12-23에 공개 마켓플레이스 API로 읽은 호스트 최저 등록가이며 수수료 전입니다. 가격은 호스트가 정하고 계속 바뀝니다.',
         columns: ['제공업체', 'RTX 4090 24 GB', 'A100 80 GB', 'H100 80 GB'],
         rows: [
           { '제공업체': 'Runpod', 'RTX 4090 24 GB': '$0.89/시간 (Pod)', 'A100 80 GB': '$2.09/시간 (PCIe Pod)', 'H100 80 GB': '$4.39/시간 (SXM Pod)' },
           { '제공업체': 'Vast.ai', 'RTX 4090 24 GB': '미기재', 'A100 80 GB': '미기재', 'H100 80 GB': '미기재' },
-          { '제공업체': 'Clore.ai', 'RTX 4090 24 GB': '미기재', 'A100 80 GB': '미기재', 'H100 80 GB': '미기재' },
+          { '제공업체': 'Clore.ai', 'RTX 4090 24 GB': '$0.17/시간 (최저 등록가)', 'A100 80 GB': '미기재', 'H100 80 GB': '미기재' },
           { '제공업체': 'Novita AI', 'RTX 4090 24 GB': '미기재', 'A100 80 GB': '미기재', 'H100 80 GB': '미기재' },
           { '제공업체': 'Vultr', 'RTX 4090 24 GB': '미기재', 'A100 80 GB': '미기재', 'H100 80 GB': '미기재' },
           { '제공업체': 'DigitalOcean', 'RTX 4090 24 GB': '미기재', 'A100 80 GB': '미기재', 'H100 80 GB': '$4.41/시간 (HGX H100)' },
@@ -2006,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: '7B 모델용 GPU를 가장 저렴하게 빌리는 방법은 무엇입니까?', a: 'Q4 기준 7B 모델은 VRAM이 약 5.5~6 GB 필요하므로 24 GB 카드면 충분합니다. 이 비교를 위해 제공업체 페이지에서 읽은 24 GB 최저가는 Runpod로, RTX A5000이 Pod당 시간당 $0.27, RTX 3090이 $0.50, RTX 4090이 $0.89입니다(2026-12-23에 읽음). Vast.ai 사이트는 인터럽터블 가격을 온디맨드보다 크게 낮게 게재하지만, 여기서는 읽지 못했습니다. 답변만 필요하다면 Novita AI는 가격 페이지에 토큰당 가격을 게재하는 모델 API를 판매합니다.' },
+          { q: '7B 모델용 GPU를 가장 저렴하게 빌리는 방법은 무엇입니까?', a: 'Q4 기준 7B 모델은 VRAM이 약 5.5~6 GB 필요하므로 24 GB 카드면 충분합니다. 이 비교를 위해 제공업체 페이지에서 읽은 24 GB 최저가는 Runpod로, RTX A5000이 Pod당 시간당 $0.27, RTX 3090이 $0.50, RTX 4090이 $0.89입니다(2026-12-23에 읽음). Clore.ai에는 더 낮은 호스트 등록가가 있습니다. PromptQuorum은 RTX 4090을 수수료 전 GPU 시간당 약 $0.17에 읽었지만, 마켓플레이스 가격은 호스트마다 다르고 계속 바뀝니다. Vast.ai 사이트는 인터럽터블 가격을 온디맨드보다 크게 낮게 게재하지만, 여기서는 읽지 못했습니다. 답변만 필요하다면 Novita AI는 가격 페이지에 토큰당 가격을 게재하는 모델 API를 판매합니다.' },
           { q: 'Runpod와 Vast.ai 중 어느 쪽이 더 낫습니까?', a: 'Runpod는 Pod, Serverless, 문서화된 vLLM 워커를 갖춘 관리형 클라우드이고, Vast.ai는 개별 호스트가 가격을 정하고 하드웨어를 제공하는 마켓플레이스로 온디맨드, 인터럽터블, 예약 티어가 있습니다. Runpod는 시작이 더 간단하고 가격을 읽을 수 있었으며, Vast.ai는 더 저렴할 수 있지만 호스트마다 편차가 있습니다. 두 곳의 자세한 비교는 [Runpod vs Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)를 참고하십시오.' },
           { q: 'Clore.ai는 안전합니까?', a: 'Clore.ai는 [문서](https://docs.clore.ai/help/faq)(2026-12-23에 읽음)에 따르면 서버를 개별 호스트가 소유하고 운영하며, 결제는 암호화폐로 이루어지고, 호스트 측 데이터에 대한 보안 보장은 명시되어 있지 않은 마켓플레이스입니다. 같은 문서에 따르면 컨테이너 데이터는 주문이 끝나면 사라지며, 서버가 오프라인일 때의 보상도 보장되지 않지만, 팀이 보고된 문제를 조사한다고 합니다. PromptQuorum은 이를 감사하지 않았으므로 민감한 데이터는 올리지 말고 [Clore.ai 리뷰](/ko/power-local-llm/clore-ai-review)를 읽어 보십시오.' },
           { q: '클라우드 GPU 대여가 GPU 구매보다 저렴합니까?', a: '가동률에 따라 다릅니다. GPU가 돌아가는 동안에만 요금을 내므로 대여는 일시적인 작업, 실험, 짧은 파인튜닝에 적합합니다. 대부분의 날 대부분의 시간 동안 쓰는 카드라면 직접 소유하는 쪽이 유리한 경향이 있습니다. 본인의 시간당 요금과 전기 요금으로 [구매 vs 대여 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)를 사용하십시오.' },
@@ -2052,7 +2052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**제공업체 명시:** 가격, 과금 단위, 리전, 결제 수단, 보안 관련 설명은 모두 제공업체의 공식 페이지에서 가져왔습니다. 출처 URL은 각 제공업체 리뷰에 나와 있습니다.',
           '**PromptQuorum 평가:** 추천, 작업별 표, 위험 안내는 제공업체가 명시한 사실에 PromptQuorum의 판단을 적용한 것입니다. VRAM 크기는 PromptQuorum 자체 치트시트에서 가져왔습니다.',
-          '**미확인:** 마켓플레이스 실시간 가격(Vast.ai, Clore.ai), Novita AI GPU 시간당 요금(콘솔에서만 표시), 2026-12-23의 Vultr 가격(페이지가 접근 오류를 반환해 2026-11-22에 읽은 내용을 유지), 2026-12-23의 Cherry Servers 데이터 센터 위치, LumaDock의 시간당 과금입니다. 해당 페이지는 접근이 차단되었거나 가격을 동적으로 렌더링하거나 명시하지 않습니다.',
+          '**미확인:** Vast.ai 마켓플레이스 실시간 가격, Clore.ai의 A100·H100 80 GB 등록 상품, Novita AI GPU 시간당 요금(콘솔에서만 표시), 2026-12-23의 Vultr 가격(페이지가 접근 오류를 반환해 2026-11-22에 읽은 내용을 유지), 2026-12-23의 Cherry Servers 데이터 센터 위치, LumaDock의 시간당 과금입니다. 해당 페이지는 접근이 차단되었거나 가격을 동적으로 렌더링하거나 명시하지 않습니다.',
           '**추천의 근거:** 2026-12-23에 읽은 제공업체 공개 사실과 PromptQuorum의 평가이며, 직접 테스트한 결과는 아닙니다. 이 페이지에 표시되는 고지가 링크 처리 방식을 설명합니다.',
           '사용한 기준: 과금 모델, 읽은 시작 가격, 하드웨어 출처, 문서화된 리전, 위험.',
         ],
@@ -2122,7 +2122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Não existe um único melhor provedor; o certo depende da carga de trabalho. A Runpod é o padrão mais abrangente: cobrança por segundo, Pods e Serverless e um worker vLLM documentado. Vast.ai e Clore.ai são marketplaces em que hosts individuais fornecem o hardware, então podem sair mais baratos, mas seus níveis com hardware de hosts não devem guardar dados sensíveis (a Vast.ai também documenta um nível Secure Cloud separado). DigitalOcean e Cherry Servers operam hardware de data center com regiões documentadas; a UpCloud também é um provedor de data center e lista planos de GPU em euros, com instâncias spot em Helsinque. A Novita AI vende uma API de modelos além de GPUs. Os preços abaixo foram lidos em 2026-12-23 nas páginas de cada provedor (Vultr: 2026-11-22, erro de acesso em 2026-12-23).',
         bullets: [
           'Menor preço de 24 GB lido na página de um provedor para esta comparação: Runpod RTX A5000 a US$ 0,27/h; RTX 4090 a US$ 0,89/h (página de preços, lida em 2026-12-23)',
-          'Marketplaces (Vast.ai, Clore.ai): o hardware é fornecido pelos hosts; os preços ao vivo por GPU não puderam ser verificados aqui',
+          'Marketplaces (Vast.ai, Clore.ai): o hardware é fornecido pelos hosts, que definem os preços; os preços ao vivo da Vast.ai não puderam ser lidos aqui e as ofertas de RTX 4090 da Clore.ai estão na tabela',
           'Dados na UE: a DigitalOcean lista um data center em Amsterdã, a Cherry Servers lista Lituânia, Estocolmo, Amsterdã e Frankfurt (lido em 2026-11-22), a UpCloud lista Helsinque para spot',
           'Pagamento em cripto: Clore.ai (CLORE, BTC, USDT, USDC); Vast.ai e Cherry Servers também listam opções em cripto',
           'API de modelos em vez de GPUs: a Novita AI lista preços por token, por exemplo US$ 0,057 de entrada / US$ 0,339 de saída por 1M de tokens para o Qwen4 35B A3B',
@@ -2160,7 +2160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Dados na UE: DigitalOcean (Amsterdã), Cherry Servers (Lituânia, Estocolmo, Amsterdã, Frankfurt) (locais da Cherry Servers: lidos em 2026-11-22; a página de locais retornou erro de acesso em 2026-12-23) e UpCloud (instâncias spot em Helsinque, cobrança em euros)',
           'Opções locais lidas nas próprias páginas: Sakura Internet (Japão), NAVER Cloud (Coreia) e Hetzner (Alemanha), em uma seção separada',
           'A CUDO Compute encerrou sua plataforma pública sob demanda em 2026-03-31, segundo sua [documentação](https://docs.cudocompute.com/); as implantações começam em 128 GPUs',
-          'Alguns preços (ofertas ao vivo da Vast.ai e da Clore.ai, tarifas de GPU da Novita AI, Vultr em 2026-12-23) não puderam ser lidos em páginas oficiais e estão marcados como "não listado"',
+          'Alguns preços (ofertas ao vivo da Vast.ai, tarifas de GPU da Novita AI, Vultr em 2026-12-23) não puderam ser lidos em páginas oficiais e estão marcados como "não listado"',
         ],
       },
       verdictBox: {
@@ -2168,7 +2168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Veredito: Qual Provedor de GPU na Nuvem Escolher',
         highlight: true,
         content:
-          '**Escolha a Runpod quando quiser alugar uma GPU específica por segundo, sem contrato; escolha um marketplace só quando o preço pesar mais que a previsibilidade; escolha um provedor de data center quando localização dos dados, uptime ou um servidor mensal importarem.** Avaliação do PromptQuorum, com base em páginas publicadas pelos provedores e lidas em 2026-12-23, e não em testes práticos.\n\nA Runpod tem a lista de preços de GPU lida mais ampla aqui, entre as GPUs listadas. Vast.ai e Clore.ai podem sair mais baratos em um dia específico, mas seus preços ao vivo não puderam ser lidos e o hardware vem de hosts individuais. DigitalOcean, Vultr e UpCloud vendem servidores de GPU em data center, e as regiões da DigitalOcean e da Cherry Servers e a região spot da UpCloud foram lidas em suas próprias páginas (locais da Cherry Servers: lidos em 2026-11-22); Cherry Servers e Database Mart alugam servidores de GPU dedicados por hora ou por mês.\n\nSe você está escolhendo entre dois provedores específicos, a [comparação de preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) aprofunda esse par.',
+          '**Escolha a Runpod quando quiser alugar uma GPU específica por segundo, sem contrato; escolha um marketplace só quando o preço pesar mais que a previsibilidade; escolha um provedor de data center quando localização dos dados, uptime ou um servidor mensal importarem.** Avaliação do PromptQuorum, com base em páginas publicadas pelos provedores e lidas em 2026-12-23, e não em testes práticos.\n\nA Runpod tem a lista de preços de GPU lida mais ampla aqui, entre as GPUs listadas. Vast.ai e Clore.ai podem sair mais baratos em um dia específico: a PromptQuorum leu ofertas de RTX 4090 da Clore.ai a partir de cerca de US$ 0,17 por hora de GPU antes das taxas (a [análise da Clore.ai](/pt/power-local-llm/clore-ai-review) traz a mediana e quantas já estavam alugadas), enquanto os preços ao vivo da Vast.ai não puderam ser lidos; o hardware vem de hosts individuais. DigitalOcean, Vultr e UpCloud vendem servidores de GPU em data center, e as regiões da DigitalOcean e da Cherry Servers e a região spot da UpCloud foram lidas em suas próprias páginas (locais da Cherry Servers: lidos em 2026-11-22); Cherry Servers e Database Mart alugam servidores de GPU dedicados por hora ou por mês.\n\nSe você está escolhendo entre dois provedores específicos, a [comparação de preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) aprofunda esse par.',
       },
       comparisonTableSection: {
         id: 'comparison-table',
@@ -2180,7 +2180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Provedor': 'Runpod', 'Tipo': 'Nuvem (Pods, Serverless)', 'Cobrança': 'Por segundo, pré-pago', 'GPU/h de entrada (leitura)': 'RTX A5000 24 GB US$ 0,27', 'Melhor para': 'LLMs em geral, Serverless', 'Análise': '[Análise da Runpod](/pt/power-local-llm/runpod-review)' },
           { 'Provedor': 'Vast.ai', 'Tipo': 'Marketplace', 'Cobrança': 'Por segundo, pré-pago', 'GPU/h de entrada (leitura)': 'Anunciado US$ 0,14 spot ([vast.ai](https://vast.ai/), lido em 2026-12-23)', 'Melhor para': 'Trabalhos baratos, sem dados sensíveis', 'Análise': '[Análise da Vast.ai](/pt/power-local-llm/vast-ai-review)' },
-          { 'Provedor': 'Clore.ai', 'Tipo': 'Marketplace em cripto', 'Cobrança': 'Por prazo de aluguel, cripto', 'GPU/h de entrada (leitura)': 'Não verificado (mercado ao vivo)', 'Melhor para': 'Pagar em cripto', 'Análise': '[Análise da Clore.ai](/pt/power-local-llm/clore-ai-review)' },
+          { 'Provedor': 'Clore.ai', 'Tipo': 'Marketplace em cripto', 'Cobrança': 'Por prazo de aluguel, cripto', 'GPU/h de entrada (leitura)': 'RTX 4090 US$ 0,17 (menor oferta)', 'Melhor para': 'Pagar em cripto', 'Análise': '[Análise da Clore.ai](/pt/power-local-llm/clore-ai-review)' },
           { 'Provedor': 'Novita AI', 'Tipo': 'API de modelos + GPUs', 'Cobrança': 'Por token / por segundo', 'GPU/h de entrada (leitura)': 'GPU: só no console; API por 1M de tokens', 'Melhor para': 'API de modelos, GPUs serverless', 'Análise': '[Análise da Novita AI](/pt/power-local-llm/novita-ai-review)' },
           { 'Provedor': 'Vultr', 'Tipo': 'Nuvem em data center', 'Cobrança': 'Por hora, base de 730 horas', 'GPU/h de entrada (leitura)': 'A16 16 GB a partir de US$ 0,471 (2026-11-22)', 'Melhor para': 'Clientes da Vultr', 'Análise': '[Vultr, DigitalOcean, UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
           { 'Provedor': 'DigitalOcean', 'Tipo': 'Nuvem em data center', 'Cobrança': 'Por segundo, mínimo de 5 min', 'GPU/h de entrada (leitura)': 'RTX 4000 Ada 20 GB US$ 0,76', 'Melhor para': 'Produção, região de Amsterdã', 'Análise': '[Vultr, DigitalOcean, UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
@@ -2226,12 +2226,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Referência de Preços: RTX 4090, A100 80 GB, H100 80 GB',
         content:
-          '**Só estão preenchidos os preços lidos na página oficial de cada provedor (2026-12-23; Vultr 2026-11-22); todo o resto diz "não listado".** "Não listado" significa que a página não mostrava preço para aquela GPU ou não pôde ser lida, não que o provedor não a ofereça. Os preços são preços de tabela na moeda de cobrança do provedor (USD, salvo quando marcados com €), sem impostos sobre vendas (VAT). Os preços por hora são por GPU por hora, salvo quando marcados /mês. Os marketplaces (Vast.ai, Clore.ai) não estão listados porque seus preços ao vivo são renderizados dinamicamente.',
+          '**Só estão preenchidos os preços lidos na página oficial de cada provedor (2026-12-23; Vultr 2026-11-22); todo o resto diz "não listado".** "Não listado" significa que a página não mostrava preço para aquela GPU ou não pôde ser lida, não que o provedor não a ofereça. Os preços são preços de tabela na moeda de cobrança do provedor (USD, salvo quando marcados com €), sem impostos sobre vendas (VAT). Os preços por hora são por GPU por hora, salvo quando marcados /mês. A Vast.ai não está listada porque seus preços ao vivo são renderizados dinamicamente. O valor da RTX 4090 da Clore.ai é a menor oferta de host lida na API pública do marketplace em 2026-12-23, antes das taxas; os hosts definem esses preços e eles mudam o tempo todo.',
         columns: ['Provedor', 'RTX 4090 24 GB', 'A100 80 GB', 'H100 80 GB'],
         rows: [
           { 'Provedor': 'Runpod', 'RTX 4090 24 GB': 'US$ 0,89/h (pod)', 'A100 80 GB': 'US$ 2,09/h (pod PCIe)', 'H100 80 GB': 'US$ 4,39/h (pod SXM)' },
           { 'Provedor': 'Vast.ai', 'RTX 4090 24 GB': 'não listado', 'A100 80 GB': 'não listado', 'H100 80 GB': 'não listado' },
-          { 'Provedor': 'Clore.ai', 'RTX 4090 24 GB': 'não listado', 'A100 80 GB': 'não listado', 'H100 80 GB': 'não listado' },
+          { 'Provedor': 'Clore.ai', 'RTX 4090 24 GB': 'US$ 0,17/h (menor oferta)', 'A100 80 GB': 'não listado', 'H100 80 GB': 'não listado' },
           { 'Provedor': 'Novita AI', 'RTX 4090 24 GB': 'não listado', 'A100 80 GB': 'não listado', 'H100 80 GB': 'não listado' },
           { 'Provedor': 'Vultr', 'RTX 4090 24 GB': 'não listado', 'A100 80 GB': 'não listado', 'H100 80 GB': 'não listado' },
           { 'Provedor': 'DigitalOcean', 'RTX 4090 24 GB': 'não listado', 'A100 80 GB': 'não listado', 'H100 80 GB': 'US$ 4,41/h (HGX H100)' },
@@ -2302,7 +2302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas Frequentes',
         faqs: [
-          { q: 'Qual é a forma mais barata de alugar uma GPU para um modelo 7B?', a: 'Um modelo 7B em Q4 precisa de cerca de 5,5 a 6 GB de VRAM, então uma placa de 24 GB sobra. O menor preço de 24 GB lido na página de um provedor para esta comparação é o do Runpod (RTX A5000 a US$ 0,27 por hora, RTX 3090 a US$ 0,50 e RTX 4090 a US$ 0,89 por pod, lidos em 2026-12-23). O site da Vast.ai anuncia preços interruptíveis bem abaixo dos sob demanda, o que não pôde ser lido aqui. Se você só precisa das respostas, a Novita AI vende uma API de modelos com preços por token na página de preços.' },
+          { q: 'Qual é a forma mais barata de alugar uma GPU para um modelo 7B?', a: 'Um modelo 7B em Q4 precisa de cerca de 5,5 a 6 GB de VRAM, então uma placa de 24 GB sobra. O menor preço de 24 GB lido na página de um provedor para esta comparação é o do Runpod (RTX A5000 a US$ 0,27 por hora, RTX 3090 a US$ 0,50 e RTX 4090 a US$ 0,89 por pod, lidos em 2026-12-23). Na Clore.ai existe uma oferta de host mais baixa: a PromptQuorum leu uma RTX 4090 por cerca de US$ 0,17 por hora de GPU antes das taxas, mas os preços do marketplace variam conforme o host e mudam o tempo todo. O site da Vast.ai anuncia preços interruptíveis bem abaixo dos sob demanda, o que não pôde ser lido aqui. Se você só precisa das respostas, a Novita AI vende uma API de modelos com preços por token na página de preços.' },
           { q: 'Runpod vs Vast.ai: qual é melhor?', a: 'A Runpod é uma nuvem gerenciada com Pods, Serverless e um worker vLLM documentado; a Vast.ai é um marketplace em que hosts individuais definem os preços e fornecem o hardware, com níveis sob demanda, interruptível e reservado. A Runpod é mais simples para começar e seus preços puderam ser lidos; a Vast.ai pode sair mais barata, mas varia de host para host. Veja a [comparação de preços Runpod vs Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) para o par em detalhe.' },
           { q: 'A Clore.ai é segura?', a: 'A Clore.ai é um marketplace em que, segundo sua [documentação](https://docs.clore.ai/help/faq) (lida em 2026-12-23), os servidores são de propriedade e operados por hosts individuais, os pagamentos são denominados em cripto e nenhuma garantia de segurança para dados no lado do host é declarada. A mesma documentação informa que os dados do contêiner são perdidos quando um pedido termina e que a compensação por servidor offline não é garantida, embora a equipe investigue os problemas relatados. O PromptQuorum não a auditou; mantenha dados sensíveis fora dela e leia a [análise da Clore.ai](/pt/power-local-llm/clore-ai-review).' },
           { q: 'Alugar GPU na nuvem sai mais barato que comprar uma GPU?', a: 'Depende da utilização. Alugar serve para picos de uso, experimentos e execuções curtas de fine-tuning, porque você paga só enquanto a GPU roda. Uma placa usada na maioria das horas da maioria dos dias tende a favorecer a compra. Use a [calculadora de custo de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) com seu próprio preço por hora e o preço da energia.' },
@@ -2348,7 +2348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Declarado pelo provedor:** preços, granularidade de cobrança, regiões, formas de pagamento e declarações de segurança, todos retirados das páginas oficiais do próprio provedor. As URLs das fontes estão listadas em cada análise de provedor.',
           '**Avaliação do PromptQuorum:** as escolhas, a matriz de cargas de trabalho e a orientação de risco, aplicadas aos fatos declarados pelos provedores. Os tamanhos de VRAM vêm dos cheatsheets do próprio PromptQuorum.',
-          '**Não verificado:** preços ao vivo dos marketplaces (Vast.ai, Clore.ai), tarifas por hora de GPU da Novita AI (só no console dela), qualquer preço da Vultr em 2026-12-23 (a página retornou um erro de acesso; a leitura de 2026-11-22 foi mantida), os locais de data center da Cherry Servers em 2026-12-23 e a cobrança por hora da LumaDock; essas páginas estavam bloqueadas, renderizam os preços dinamicamente ou não os informam.',
+          '**Não verificado:** preços ao vivo do marketplace da Vast.ai, ofertas de A100 e H100 80 GB da Clore.ai, tarifas por hora de GPU da Novita AI (só no console dela), qualquer preço da Vultr em 2026-12-23 (a página retornou um erro de acesso; a leitura de 2026-11-22 foi mantida), os locais de data center da Cherry Servers em 2026-12-23 e a cobrança por hora da LumaDock; essas páginas estavam bloqueadas, renderizam os preços dinamicamente ou não os informam.',
           '**Base das escolhas:** fatos declarados pelos provedores e lidos em 2026-12-23, mais a avaliação do PromptQuorum, e não testes práticos. O aviso exibido nesta página explica como seus links são tratados.',
           'Critérios usados: modelo de cobrança, preço de entrada lido, origem do hardware, regiões documentadas e risco.',
         ],
@@ -2418,7 +2418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'لا يوجد مزود أفضل على الإطلاق؛ فالمناسب يتبع نوع العمل. Runpod هو الخيار الافتراضي الأوسع: فوترة بالثانية وPods وServerless وvLLM worker موثّق. أما Vast.ai وClore.ai فهما سوقان يوفّر فيهما مضيفون أفراد العتاد، فقد تكون أسعارهما أقل لكن لا ينبغي أن تحتفظ مستوياتهما التي يوفّر فيها المضيفون العتاد ببيانات حساسة (وتوثّق Vast.ai أيضًا مستوى Secure Cloud منفصلًا). وتشغّل DigitalOcean وCherry Servers عتادًا في مراكز بيانات بمناطق موثّقة؛ وUpCloud أيضًا مزود مراكز بيانات، وتُدرج خطط GPU باليورو مع نُسخ Spot في هلسنكي. وتبيع Novita AI واجهة API للنماذج إضافة إلى GPU. قُرئت الأسعار أدناه بتاريخ 2026-12-23 في صفحات كل مزود الرسمية (وVultr بتاريخ 2026-11-22، مع خطأ وصول في 2026-12-23).',
         bullets: [
           'أدنى سعر لبطاقة 24 GB قُرئ في صفحة مزود لهذه المقارنة: Runpod RTX A5000 بسعر $0.27/ساعة؛ وRTX 4090 بسعر $0.89/ساعة (صفحة الأسعار، قُرئت بتاريخ 2026-12-23)',
-          'الأسواق (Vast.ai وClore.ai): العتاد يوفّره المضيفون؛ وتعذّر التحقق هنا من أسعار GPU الحية',
+          'الأسواق (Vast.ai وClore.ai): العتاد يوفّره المضيفون وهم من يحدد الأسعار؛ وتعذّرت قراءة أسعار Vast.ai الحية هنا، وعروض RTX 4090 لدى Clore.ai في الجدول',
           'بيانات أوروبا: تُدرج DigitalOcean مركز بيانات في أمستردام، وتُدرج Cherry Servers ليتوانيا وستوكهولم وأمستردام وفرانكفورت (قُرئت بتاريخ 2026-11-22)، وتُدرج UpCloud هلسنكي لنُسخ Spot',
           'الدفع بالعملات المشفرة: Clore.ai (CLORE وBTC وUSDT وUSDC)، كما تُدرج Vast.ai وCherry Servers خيارات مشفرة',
           'واجهة API للنماذج بدل GPU: تُدرج Novita AI أسعارًا لكل token، مثلًا $0.057 للإدخال / $0.339 للإخراج لكل 1M token لنموذج Qwen4 35B A3B',
@@ -2456,7 +2456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'بيانات أوروبا: DigitalOcean (أمستردام) وCherry Servers (ليتوانيا وستوكهولم وأمستردام وفرانكفورت) (مواقع Cherry Servers قُرئت بتاريخ 2026-11-22؛ وأعادت صفحة المواقع خطأ وصول بتاريخ 2026-12-23) وUpCloud (نُسخ Spot في هلسنكي وفوترة باليورو)',
           'خيارات محلية قُرئت في صفحات أصحابها: Sakura Internet (اليابان) وNAVER Cloud (كوريا) وHetzner (ألمانيا)، في قسم منفصل',
           'أغلقت CUDO Compute منصتها العامة عند الطلب بتاريخ 2026-03-31 بحسب [وثائقها](https://docs.cudocompute.com/)؛ وتبدأ عمليات النشر من 128 GPU',
-          'تعذّرت قراءة بعض الأسعار في صفحات رسمية (العروض الحية في Vast.ai وClore.ai وأسعار GPU لدى Novita AI وVultr في 2026-12-23)، وقد وُسمت بعبارة "غير مدرج"',
+          'تعذّرت قراءة بعض الأسعار في صفحات رسمية (العروض الحية في Vast.ai وأسعار GPU لدى Novita AI وVultr في 2026-12-23)، وقد وُسمت بعبارة "غير مدرج"',
         ],
       },
       verdictBox: {
@@ -2464,7 +2464,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الحكم: أي مزود GPU سحابية تختار',
         highlight: true,
         content:
-          '**اختر Runpod عندما تريد استئجار GPU محددة بالثانية دون عقد؛ واختر سوقًا فقط عندما يهمك السعر أكثر من القابلية للتنبؤ؛ واختر مزود مراكز بيانات عندما يهمك موقع البيانات أو وقت التشغيل أو الخادم الشهري.** هذا تقييم PromptQuorum، المبني على صفحات ينشرها المزودون قُرئت بتاريخ 2026-12-23 وليس على اختبار عملي.\n\nلدى Runpod أوسع قائمة أسعار GPU قُرئت هنا، عبر وحدات GPU المدرجة. وقد تكون Vast.ai وClore.ai أرخص في يوم معين، لكن تعذّرت قراءة أسعارهما الحية، ويأتي عتادهما من مضيفين أفراد. وتبيع DigitalOcean وVultr وUpCloud خوادم GPU في مراكز بيانات، وقُرئت مناطق DigitalOcean وCherry Servers ومنطقة Spot لدى UpCloud في صفحاتها الخاصة (مواقع Cherry Servers قُرئت بتاريخ 2026-11-22)؛ وتؤجّر Cherry Servers وDatabase Mart خوادم GPU مخصصة بالساعة أو بالشهر.\n\nإذا كنت تختار بين مزودين محددين، فإن [مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) تتعمق أكثر في هذا الزوج.',
+          '**اختر Runpod عندما تريد استئجار GPU محددة بالثانية دون عقد؛ واختر سوقًا فقط عندما يهمك السعر أكثر من القابلية للتنبؤ؛ واختر مزود مراكز بيانات عندما يهمك موقع البيانات أو وقت التشغيل أو الخادم الشهري.** هذا تقييم PromptQuorum، المبني على صفحات ينشرها المزودون قُرئت بتاريخ 2026-12-23 وليس على اختبار عملي.\n\nلدى Runpod أوسع قائمة أسعار GPU قُرئت هنا، عبر وحدات GPU المدرجة. وقد تكون Vast.ai وClore.ai أرخص في يوم معين: فقد قرأت PromptQuorum عروض RTX 4090 لدى Clore.ai بسعر يبدأ من نحو 0.17 دولار لكل ساعة GPU قبل الرسوم (ويذكر [مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review) الوسيط وعدد العروض المؤجَّرة بالفعل)، بينما تعذّرت قراءة أسعار Vast.ai الحية؛ ويأتي العتاد من مضيفين أفراد. وتبيع DigitalOcean وVultr وUpCloud خوادم GPU في مراكز بيانات، وقُرئت مناطق DigitalOcean وCherry Servers ومنطقة Spot لدى UpCloud في صفحاتها الخاصة (مواقع Cherry Servers قُرئت بتاريخ 2026-11-22)؛ وتؤجّر Cherry Servers وDatabase Mart خوادم GPU مخصصة بالساعة أو بالشهر.\n\nإذا كنت تختار بين مزودين محددين، فإن [مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) تتعمق أكثر في هذا الزوج.',
       },
       comparisonTableSection: {
         id: 'comparison-table',
@@ -2476,7 +2476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'المزود': 'Runpod', 'النوع': 'سحابة (Pods وServerless)', 'الفوترة': 'بالثانية، مدفوعة مسبقًا', 'سعر GPU/ساعة (تاريخ القراءة 2026-12-23)': 'RTX A5000 24 GB بسعر $0.27', 'الأنسب لـ': 'أعمال LLM عامة وServerless', 'المراجعة': '[مراجعة Runpod](/ar/power-local-llm/runpod-review)' },
           { 'المزود': 'Vast.ai', 'النوع': 'سوق', 'الفوترة': 'بالثانية، مدفوعة مسبقًا', 'سعر GPU/ساعة (تاريخ القراءة 2026-12-23)': 'معلن من $0.14 Spot ([vast.ai](https://vast.ai/)، قُرئ في 2026-12-23)', 'الأنسب لـ': 'أعمال غير حساسة تهتم بالتكلفة', 'المراجعة': '[مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review)' },
-          { 'المزود': 'Clore.ai', 'النوع': 'سوق مقوّم بالعملات المشفرة', 'الفوترة': 'لكل مدة إيجار، بعملة مشفرة', 'سعر GPU/ساعة (تاريخ القراءة 2026-12-23)': 'لم يُتحقق (سوق حية)', 'الأنسب لـ': 'الدفع بالعملات المشفرة', 'المراجعة': '[مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review)' },
+          { 'المزود': 'Clore.ai', 'النوع': 'سوق مقوّم بالعملات المشفرة', 'الفوترة': 'لكل مدة إيجار، بعملة مشفرة', 'سعر GPU/ساعة (تاريخ القراءة 2026-12-23)': 'RTX 4090 بسعر 0.17 دولار (أدنى عرض)', 'الأنسب لـ': 'الدفع بالعملات المشفرة', 'المراجعة': '[مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review)' },
           { 'المزود': 'Novita AI', 'النوع': 'واجهة API للنماذج + GPU', 'الفوترة': 'لكل token / لكل ثانية', 'سعر GPU/ساعة (تاريخ القراءة 2026-12-23)': 'GPU في وحدة التحكم فقط؛ API لكل 1M token', 'الأنسب لـ': 'واجهة API للنماذج وServerless GPU', 'المراجعة': '[مراجعة Novita AI](/ar/power-local-llm/novita-ai-review)' },
           { 'المزود': 'Vultr', 'النوع': 'سحابة مراكز بيانات', 'الفوترة': 'بالساعة، على أساس 730 ساعة', 'سعر GPU/ساعة (تاريخ القراءة 2026-12-23)': 'A16 16 GB من $0.471 (2026-11-22)', 'الأنسب لـ': 'عملاء Vultr', 'المراجعة': '[Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
           { 'المزود': 'DigitalOcean', 'النوع': 'سحابة مراكز بيانات', 'الفوترة': 'بالثانية، حد أدنى 5 دقائق', 'سعر GPU/ساعة (تاريخ القراءة 2026-12-23)': 'RTX 4000 Ada 20 GB بسعر $0.76', 'الأنسب لـ': 'الإنتاج، منطقة أمستردام', 'المراجعة': '[Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)' },
@@ -2522,12 +2522,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'مرجع الأسعار: RTX 4090 وA100 80 GB وH100 80 GB',
         content:
-          '**لم تُملأ إلا الأسعار التي قُرئت في صفحة المزود الرسمية (2026-12-23؛ وVultr 2026-11-22)؛ وكل ما عداها يقول "غير مدرج".** "غير مدرج" تعني أن الصفحة لم تعرض سعرًا لتلك GPU أو تعذّرت قراءتها، لا أن المزود لا يوفرها. الأسعار هي أسعار القائمة بعملة فوترة المزود (الدولار الأمريكي ما لم تُوسم بـ €) دون ضريبة القيمة المضافة. الأسعار بالساعة هي لكل GPU لكل ساعة ما لم تُوسم بـ /شهر. الأسواق (Vast.ai وClore.ai) غير مدرجة لأن أسعارها الحية تُعرض ديناميكيًا.',
+          '**لم تُملأ إلا الأسعار التي قُرئت في صفحة المزود الرسمية (2026-12-23؛ وVultr 2026-11-22)؛ وكل ما عداها يقول "غير مدرج".** "غير مدرج" تعني أن الصفحة لم تعرض سعرًا لتلك GPU أو تعذّرت قراءتها، لا أن المزود لا يوفرها. الأسعار هي أسعار القائمة بعملة فوترة المزود (الدولار الأمريكي ما لم تُوسم بـ €) دون ضريبة القيمة المضافة. الأسعار بالساعة هي لكل GPU لكل ساعة ما لم تُوسم بـ /شهر. Vast.ai غير مدرجة لأن أسعارها الحية تُعرض ديناميكيًا. وقيمة RTX 4090 لدى Clore.ai هي أدنى عرض لمضيف قُرئ عبر واجهة السوق العامة (API) في 2026-12-23، قبل الرسوم؛ والمضيفون هم من يحدد هذه الأسعار وهي تتغير باستمرار.',
         columns: ['المزود', 'RTX 4090 24 GB', 'A100 80 GB', 'H100 80 GB'],
         rows: [
           { 'المزود': 'Runpod', 'RTX 4090 24 GB': '$0.89/ساعة (Pod)', 'A100 80 GB': '$2.09/ساعة (Pod PCIe)', 'H100 80 GB': '$4.39/ساعة (Pod SXM)' },
           { 'المزود': 'Vast.ai', 'RTX 4090 24 GB': 'غير مدرج', 'A100 80 GB': 'غير مدرج', 'H100 80 GB': 'غير مدرج' },
-          { 'المزود': 'Clore.ai', 'RTX 4090 24 GB': 'غير مدرج', 'A100 80 GB': 'غير مدرج', 'H100 80 GB': 'غير مدرج' },
+          { 'المزود': 'Clore.ai', 'RTX 4090 24 GB': '0.17 دولار/ساعة (أدنى عرض)', 'A100 80 GB': 'غير مدرج', 'H100 80 GB': 'غير مدرج' },
           { 'المزود': 'Novita AI', 'RTX 4090 24 GB': 'غير مدرج', 'A100 80 GB': 'غير مدرج', 'H100 80 GB': 'غير مدرج' },
           { 'المزود': 'Vultr', 'RTX 4090 24 GB': 'غير مدرج', 'A100 80 GB': 'غير مدرج', 'H100 80 GB': 'غير مدرج' },
           { 'المزود': 'DigitalOcean', 'RTX 4090 24 GB': 'غير مدرج', 'A100 80 GB': 'غير مدرج', 'H100 80 GB': '$4.41/ساعة (HGX H100)' },
@@ -2598,7 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'ما أرخص طريقة لاستئجار GPU لنموذج 7B؟', a: 'يحتاج نموذج 7B بكمّ Q4 إلى نحو 5.5 إلى 6 GB من VRAM، فبطاقة 24 GB أكثر من كافية. وأدنى سعر لبطاقة 24 GB قُرئ في صفحة مزود لهذه المقارنة هو لدى Runpod (RTX A5000 بسعر $0.27 للساعة وRTX 3090 بسعر $0.50 وRTX 4090 بسعر $0.89 لكل Pod، قُرئت بتاريخ 2026-12-23). ويعلن موقع Vast.ai أسعارًا قابلة للمقاطعة أقل بكثير من أسعار عند الطلب، وهو ما تعذّرت قراءته هنا. وإن كنت تحتاج الإجابات فقط، فتبيع Novita AI واجهة API للنماذج بأسعار لكل token في صفحة أسعارها.' },
+          { q: 'ما أرخص طريقة لاستئجار GPU لنموذج 7B؟', a: 'يحتاج نموذج 7B بكمّ Q4 إلى نحو 5.5 إلى 6 GB من VRAM، فبطاقة 24 GB أكثر من كافية. وأدنى سعر لبطاقة 24 GB قُرئ في صفحة مزود لهذه المقارنة هو لدى Runpod (RTX A5000 بسعر $0.27 للساعة وRTX 3090 بسعر $0.50 وRTX 4090 بسعر $0.89 لكل Pod، قُرئت بتاريخ 2026-12-23). ويوجد لدى Clore.ai عرض مضيف أقل: فقد قرأت PromptQuorum بطاقة RTX 4090 بنحو 0.17 دولار لكل ساعة GPU قبل الرسوم، لكن أسعار السوق تختلف حسب المضيف وتتغير باستمرار. ويعلن موقع Vast.ai أسعارًا قابلة للمقاطعة أقل بكثير من أسعار عند الطلب، وهو ما تعذّرت قراءته هنا. وإن كنت تحتاج الإجابات فقط، فتبيع Novita AI واجهة API للنماذج بأسعار لكل token في صفحة أسعارها.' },
           { q: 'Runpod مقابل Vast.ai: أيهما أفضل؟', a: 'Runpod سحابة مُدارة بـ Pods وServerless وvLLM worker موثّق؛ أما Vast.ai فهي سوق يحدد فيها مضيفون أفراد الأسعار ويوفرون العتاد، بمستويات عند الطلب وقابلة للمقاطعة ومحجوزة. Runpod أبسط في البدء وأسعارها أمكن قراءتها؛ وقد تكون Vast.ai أرخص لكنها تتفاوت بحسب المضيف. راجع [مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) لتفاصيل الزوج.' },
           { q: 'هل Clore.ai آمنة؟', a: 'Clore.ai سوق تقول [وثائقها](https://docs.clore.ai/help/faq) (قُرئت بتاريخ 2026-12-23) إن خوادمها يملكها ويشغّلها مضيفون أفراد، وإن المدفوعات مقوّمة بالعملات المشفرة، ولا يُذكر أي ضمان أمني للبيانات على جهة المضيف. وتذكر الوثائق نفسها أن بيانات الحاوية تُفقد عند انتهاء الطلب وأن التعويض عن خادم متوقف غير مضمون، بينما يحقق الفريق في المشكلات المُبلَّغ عنها. لم تدققها PromptQuorum؛ أبقِ البيانات الحساسة بعيدًا عنها واقرأ [مراجعة Clore.ai](/ar/power-local-llm/clore-ai-review).' },
           { q: 'هل استئجار GPU السحابية أرخص من شراء GPU؟', a: 'يتوقف ذلك على نسبة الاستخدام. يناسب الاستئجار الذروات والتجارب وتشغيلات الضبط الدقيق القصيرة، لأنك تدفع فقط أثناء عمل GPU. أما البطاقة التي تُستخدم معظم ساعات معظم الأيام فيميل الأمر معها إلى الامتلاك. استخدم [حاسبة تكلفة الشراء مقابل الاستئجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) مع سعرك بالساعة وسعر الكهرباء لديك.' },
@@ -2644,7 +2644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**ما ينص عليه المزود:** الأسعار ودقة الفوترة والمناطق وطرق الدفع والبيانات الأمنية، وكلها مأخوذة من صفحات المزود الرسمية. وعناوين المصادر مدرجة في مراجعة كل مزود.',
           '**تقييم PromptQuorum:** الاختيارات ومصفوفة الأعمال وإرشادات المخاطر، مطبَّقة على الوقائع التي ينص عليها المزودون. وأحجام VRAM مأخوذة من الأدلة المرجعية الخاصة بـ PromptQuorum.',
-          '**لم يُتحقق:** أسعار الأسواق الحية (Vast.ai وClore.ai) وأسعار GPU بالساعة لدى Novita AI (في وحدة التحكم فقط) وأي سعر لدى Vultr في 2026-12-23 (أعادت صفحتها خطأ وصول؛ وبقيت قراءة 2026-11-22) ومواقع مراكز بيانات Cherry Servers في 2026-12-23 والفوترة بالساعة لدى LumaDock؛ فتلك الصفحات كانت محجوبة أو تعرض الأسعار ديناميكيًا أو لا تذكرها.',
+          '**لم يُتحقق:** أسعار سوق Vast.ai الحية وعروض A100 وH100 80 GB لدى Clore.ai وأسعار GPU بالساعة لدى Novita AI (في وحدة التحكم فقط) وأي سعر لدى Vultr في 2026-12-23 (أعادت صفحتها خطأ وصول؛ وبقيت قراءة 2026-11-22) ومواقع مراكز بيانات Cherry Servers في 2026-12-23 والفوترة بالساعة لدى LumaDock؛ فتلك الصفحات كانت محجوبة أو تعرض الأسعار ديناميكيًا أو لا تذكرها.',
           '**أساس الاختيارات:** وقائع ينشرها المزودون قُرئت بتاريخ 2026-12-23 وتقييم PromptQuorum، وليس اختبارات عملية. ويشرح الإفصاح المعروض في هذه الصفحة كيفية التعامل مع روابطها.',
           'المعايير المستخدمة: نموذج الفوترة وسعر الدخول المقروء ومصدر العتاد والمناطق الموثّقة والمخاطر.',
         ],
