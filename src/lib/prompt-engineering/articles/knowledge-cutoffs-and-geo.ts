@@ -202,7 +202,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'What is the ChatGPT knowledge cutoff date, and why does it know recent news?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Per the OpenAI models page, GPT-6.3 Astra and GPT-6 Luna state May 18, 2026, and GPT-6.1 Terra and GPT-6.2 Sol state June 1, 2026. OpenAI\'s help page says ChatGPT may search the web automatically when a question would benefit from current information, so recent news can come from search and not from training. The page does not name the search partner.',
+            text: 'Per the OpenAI models page, GPT-6.3 Astra and GPT-6 Luna state May 18, 2026, and GPT-6.1 Terra and GPT-6.2 Sol state June 1, 2026. OpenAI\'s help page says ChatGPT may search the web automatically when a question would benefit from current information, so recent news can come from search and not from training. The help page says ChatGPT search sometimes partners with other search providers and links the privacy policies of Microsoft and Shopify; it does not say which provider handles a given search.',
           },
         },
         {
@@ -266,7 +266,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'Which cloud AI products search the web, according to their docs?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'The pages read describe ChatGPT search as automatic when useful, and web search as an opt-in tool in the APIs of Anthropic, Google, xAI, DeepSeek and Mistral. Perplexity documents a Search API and an Agent API with an opt-in web_search tool. The Gemini app and the Grok app were not covered by the pages read.',
+            text: 'The pages read describe ChatGPT search as automatic when useful, and web search as an opt-in tool in the APIs of Anthropic, Google, xAI, DeepSeek and Mistral. Perplexity documents a Search API and an Agent API whose tools include web_search. The Gemini app and the Grok app were not covered by the pages read.',
           },
         },
         {
@@ -285,11 +285,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         items: [
           'A knowledge cutoff is the date where a model\'s training data ends. Training alone gives the model nothing about later events unless they reach it through the prompt, a search tool or retrieval.',
-          'Provider pages describe web search in ChatGPT as automatic when useful (the search partner is not named), and as an opt-in tool in the APIs of Anthropic, Google, xAI, DeepSeek and Mistral. The Gemini app and the Grok app were not covered by the pages read.',
+          'Provider pages describe web search in ChatGPT as automatic when useful (the help page says it sometimes partners with other search providers and does not say which one handles a given search), and as an opt-in tool in the APIs of Anthropic, Google, xAI, DeepSeek and Mistral. The Gemini app and the Grok app were not covered by the pages read.',
           'Local models ship without a search layer. The app or code that runs them adds search or RAG.',
           'A stated cutoff is a ceiling. Research and a Microsoft developer-blog test report that what a model knows can be older than the date the provider states.',
           'Stated cutoffs: Claude Opus 5.6 and Sonnet 5.6 October 2026; Claude Fable 5.2, Haiku 5.5, GPT-6.1 Terra and GPT-6.2 Sol June 2026; GPT-6.3 Astra, GPT-6 Luna and Grok 4.7 May 2026; Gemini 4 March 2026; Muse Glimmer 30B January 2026; Gemma 4 January 2025; Llama 4 Scout August 2024; Phi-4 June 2024.',
-          'For GEO, cloud AI reaches pages through crawlers and search tools that provider pages name (for example OAI-SearchBot). A local model reaches your content only through a retrieval pipeline that its deployer builds.',
+          'For GEO, cloud AI reaches pages through crawlers and search tools that provider pages name (for example OAI-SearchBot). A local model reaches your site through search only if the app or code around it adds a search tool; otherwise it relies on training data and retrieval that its deployer builds.',
         ],
       },
       invisible_limit: {
@@ -313,8 +313,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'A Cutoff Date Is a Ceiling, Not a Guarantee',
         content: [
           '<strong>A stated cutoff gives the latest point the training data can reach. It does not say how well the model knows that period.</strong> The paper [Dated Data: Tracing Knowledge Cutoffs in Large Language Models](https://arxiv.org/abs/2403.12958) (Cheng et al., 2024) reports that effective cutoffs often differ from reported cutoffs, and links this to older data inside newer web-crawl dumps and to deduplication problems.',
-          'A [Microsoft Developer blog post](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) by Waldek Mastykarz gives one example. It reports that GPT-5.6 Luna has an official cutoff of 16 February 2026, yet the model placed its Dev Proxy knowledge near version 0.29.0 (released 25 June 2025). In the author\'s own tests it passed 61 of 336 Dev Proxy tasks (18%) across 53 versions and 61 of 413 SPFx tasks (15%). The author concludes that a cutoff is a ceiling and a poor proxy for capability, and advises testing with your own workload. These figures are the author\'s, not PromptQuorum measurements.',
-          'Two practical consequences follow. First, a model\'s own answer about its cutoff can differ from the documented date; the third-party site gradually.ai reports a test in which GPT-6.1 Terra named June 2024 while the provider page states June 1, 2026. Second, a cutoff and a release date are different dates. The gaps in the table below run from about two to about nine months (month-level, approximate).',
+          'A [Microsoft Developer blog post](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) by Waldek Mastykarz gives one example. It reports that GPT-5.6 Luna (a different model from GPT-6 Luna in the tables) has an official cutoff of 16 February 2026, yet the model placed its Dev Proxy knowledge near version 0.29.0 (released 25 June 2025). In the author\'s own tests it passed 61 of 336 Dev Proxy tasks (18%) across 53 versions and 61 of 413 SPFx tasks (15%). The author concludes that a cutoff is a ceiling and a poor proxy for capability, and advises testing with your own workload. These figures are the author\'s, not PromptQuorum measurements.',
+          'Two practical consequences follow. First, a model\'s own answer about its cutoff can differ from the documented date; the third-party site gradually.ai reports a test in which GPT-6.1 Terra named June 2024 while the provider page states June 1, 2026. Second, a cutoff and a release date are different dates. The gaps in the table below run from about two to about eight months (month-level, approximate).',
         ],
         columns: ['Model', 'Cutoff stated', 'Release date', 'Provider page'],
         rows: [
@@ -334,7 +334,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             Model: 'Claude Opus 5.5 (legacy)',
             'Cutoff stated': '2026-06',
             'Release date': '2026-09-22',
-            'Provider page': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
+            'Provider page': '[Anthropic](https://platform.claude.com/docs/en/models/opus-5-5/overview)',
           },
           {
             Model: 'Gemini 3.8 Flash',
@@ -368,14 +368,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         rows: [
           {
             'Product / API': 'ChatGPT',
-            'Search per provider page': 'Web search; partner not named',
+            'Search per provider page': 'Web search; provider per query not stated',
             'How it starts': 'Automatic when useful; manual option',
             'Provider page': '[OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)',
           },
           {
             'Product / API': 'Claude apps',
-            'Search per provider page': 'Web search; provider not named',
-            'How it starts': 'Plan setting or toggle',
+            'Search per provider page': 'Web search; provider not named for web results',
+            'How it starts': 'Plan setting or toggle; none in new Claude experience',
             'Provider page': '[Anthropic](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)',
           },
           {
@@ -411,7 +411,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             'Product / API': 'Perplexity API',
             'Search per provider page': 'Search API; Agent API web_search tool',
-            'How it starts': 'Agent API search is an opt-in tool',
+            'How it starts': 'web_search listed as an Agent API tool',
             'Provider page': '[Perplexity](https://docs.perplexity.ai/docs/getting-started/overview)',
           },
           {
@@ -428,7 +428,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'full-model-table',
         title: 'Cutoff Dates Stated by Providers: Cloud Models',
         content: [
-          'The table uses only what provider pages state, read on 23 December 2026. Where the page read states no cutoff, the cell says so instead of an estimate. Models marked as previous generation or deprecated are older releases that the provider page still lists.',
+          'The table uses only what provider pages state, read on 23 December 2026. Where the page read states no cutoff, the cell says so instead of an estimate. Models marked as legacy or deprecated are older releases that the provider page still lists.',
           '<strong>Cloud models:</strong>',
         ],
         columns: ['Model', 'Vendor', 'Cutoff stated', 'Provider page'],
@@ -453,7 +453,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-llm-table',
         title: 'Cutoff Dates Stated by Providers: Local and Open-Weight Models',
         content: [
-          '<strong>Open-weight models you can run locally:</strong> the model cards below were read on 23 December 2026. They describe the weights; search is added by the app or code that runs them.',
+          '<strong>Open-weight models you can run locally:</strong> the model cards below were read on 23 December 2026. They describe the weights; search is added by the app or code that runs them. Open weights do not mean a model fits your hardware: the Mistral 5 Flash page lists 422B total and 24B active parameters and gives no local-run guidance.',
         ],
         columns: ['Model', 'Vendor', 'Cutoff stated', 'License', 'Model card'],
         rows: LOCAL_MODELS.map(m => ({
@@ -565,13 +565,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '<strong>GEO (Generative Engine Optimization) is the practice of making your brand, product or content appear in AI-generated answers.</strong> For products that search the web, it overlaps with SEO: the AI can only cite what its search tool can reach.',
           'OpenAI\'s [bots page](https://developers.openai.com/api/docs/bots) says `OAI-SearchBot` surfaces websites in ChatGPT search features, that a site which opts out will not be shown in ChatGPT search answers (it can still appear as a navigational link), and that a robots.txt change takes about 24 hours to take effect. [Stellagent](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources), a Japanese AI-search vendor, reports in its own measurement of 300 answers per engine to Japanese service-search questions that PR TIMES press-release pages were cited in 73 ChatGPT answers (24.3%, measured 1 October 2026) and 89 Gemini answers (29.7%, 12 October 2026).',
-          'Structured data, an authoritative source mix and a presence on X are common practitioner advice. The provider pages read do not state them as ranking rules, so treat them as practice, not as documented requirements. A local model never reaches your site through search at all; the table maps each route.',
+          'Structured data, an authoritative source mix and a presence on X are common practitioner advice. The provider pages read do not state them as ranking rules, so treat them as practice, not as documented requirements. A local model reaches your site through search only if the app or code around it adds a search tool; otherwise it uses its training data (before the cutoff) and whatever retrieval its deployer builds. The table maps each route.',
         ],
         columns: ['AI system', 'How it reaches the web', 'What to check'],
         rows: [
           {
             'AI system': 'ChatGPT',
-            'How it reaches the web': 'OAI-SearchBot index; partners not named',
+            'How it reaches the web': 'OAI-SearchBot index; provider per query not stated',
             'What to check': 'robots.txt allows OAI-SearchBot',
           },
           {
@@ -596,7 +596,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             'AI system': 'Local models',
-            'How it reaches the web': 'RAG only, built by the deployer',
+            'How it reaches the web': 'RAG or a search tool the deployer adds',
             'What to check': 'A knowledge base they can ingest',
           },
         ],
@@ -604,7 +604,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'warning',
             label: 'The local-model blind spot',
-            text: 'Advice that tells you to optimize for a search engine does not reach an internal deployment of Llama, Qwen, Gemma or Phi that has no search tool. Those deployments only mention what their own retrieval pipeline supplies.',
+            text: 'Advice that tells you to optimize for a search engine does not reach an internal deployment of Llama, Qwen, Gemma or Phi that has no search tool. Without a search tool, such a deployment answers from its training data (before the cutoff) plus whatever retrieval its deployer builds.',
           },
         ],
         image: '/images/knowledge-cutoffs-and-geo-geo-strategy-hero-en.webp',
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'geo-solution',
         title: 'The GEO Solution: Two Tracks, Cloud and Local',
         content: [
-          '<strong>A GEO plan for 2026 can run on two tracks: crawlable pages for AI that searches, and RAG-ready sources for AI that does not.</strong> Many organizations cover only the first.',
+          '<strong>A GEO plan for 2026 can run on two tracks: crawlable pages for AI that searches, and RAG-ready sources for AI that does not.</strong> A plan that covers only the first track leaves local-model deployments out.',
           '<strong>Track 1, cloud AI (search-based):</strong> keep pages crawlable, check that robots.txt does not block the crawlers of the engines you want to appear in (OAI-SearchBot for ChatGPT search), publish clear titles and answer-first text, and add structured data as common practice.',
           '<strong>Track 2, local AI (RAG-based):</strong> training data is out of your hands, so the route is the pipeline the deployer builds. Publish machine-readable sources (Markdown, JSON, an OpenAPI spec) and keep brand facts in one stable format.',
           'Track 1 usually already runs as part of SEO. Track 2 is new work: content in formats built for ingestion.',
@@ -648,7 +648,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'What is the ChatGPT knowledge cutoff date, and why does it know recent news?',
-            a: 'Per the OpenAI models page, GPT-6.3 Astra and GPT-6 Luna state May 18, 2026, and GPT-6.1 Terra and GPT-6.2 Sol state June 1, 2026. OpenAI\'s help page says ChatGPT may search the web automatically when a question would benefit from current information, so recent news can come from search and not from training. The page does not name the search partner.',
+            a: 'Per the OpenAI models page, GPT-6.3 Astra and GPT-6 Luna state May 18, 2026, and GPT-6.1 Terra and GPT-6.2 Sol state June 1, 2026. OpenAI\'s help page says ChatGPT may search the web automatically when a question would benefit from current information, so recent news can come from search and not from training. The help page says ChatGPT search sometimes partners with other search providers and links the privacy policies of Microsoft and Shopify; it does not say which provider handles a given search.',
           },
           {
             q: 'Do Gemini 4 and DeepSeek state a knowledge cutoff?',
@@ -680,7 +680,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Which cloud AI products search the web, according to their docs?',
-            a: 'The pages read describe ChatGPT search as automatic when useful, and web search as an opt-in tool in the APIs of Anthropic, Google, xAI, DeepSeek and Mistral. Perplexity documents a Search API and an Agent API with an opt-in web_search tool. The Gemini app and the Grok app were not covered by the pages read.',
+            a: 'The pages read describe ChatGPT search as automatic when useful, and web search as an opt-in tool in the APIs of Anthropic, Google, xAI, DeepSeek and Mistral. Perplexity documents a Search API and an Agent API whose tools include web_search. The Gemini app and the Grok app were not covered by the pages read.',
           },
           {
             q: 'What should I do if I need current information from a local LLM?',
@@ -702,17 +702,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Sources',
         items: [
           '[Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — read on 23 December 2026',
+          '[Anthropic: Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview) — read on 23 December 2026',
+          '[Anthropic: Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) — read on 23 December 2026',
           '[Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — read on 23 December 2026',
           '[Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — read on 23 December 2026',
           '[OpenAI: Models](https://developers.openai.com/api/docs/models) — read on 23 December 2026',
+          '[OpenAI: GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — read on 23 December 2026',
+          '[OpenAI: GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) — read on 23 December 2026',
+          '[OpenAI: GPT-4o](https://developers.openai.com/api/docs/models/gpt-4o) — read on 23 December 2026',
           '[OpenAI Help Center: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) — read on 23 December 2026',
           '[OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots) — read on 23 December 2026',
           '[Google DeepMind: Gemini model cards](https://deepmind.google/models/model-cards/gemini-4-carbon/) — read on 23 December 2026',
+          '[Google DeepMind: Gemini Helium model card](https://deepmind.google/models/model-cards/gemini-helium/) — read on 23 December 2026',
+          '[Google DeepMind: Gemini 3.8 Flash model card](https://deepmind.google/models/model-cards/gemini-3-8-flash/) — read on 23 December 2026',
           '[Google AI Studio: Grounding with Google Search](https://aistudio.google.com/docs/google-search) — read on 23 December 2026',
           '[xAI: Models](https://docs.grok.com/developers/models) — read on 23 December 2026',
           '[DeepSeek: Models and pricing](https://api-docs.deepseek.com/quick_start/pricing) — read on 23 December 2026',
           '[DeepSeek: Web tools](https://api-docs.deepseek.com/guides/web_tools) — read on 23 December 2026',
           '[Mistral AI: Models](https://docs.mistral.ai/models) — read on 23 December 2026',
+          '[Mistral AI: Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) — read on 23 December 2026',
           '[Mistral AI: Web search for agents](https://docs.mistral.ai/studio/agents/agent-tools/websearch) — read on 23 December 2026',
           '[Perplexity: API overview](https://docs.perplexity.ai/docs/getting-started/overview) — read on 23 December 2026',
           '[Hugging Face: Muse Glimmer 30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) — read on 23 December 2026',
@@ -720,6 +728,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Hugging Face: Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E) — read on 23 December 2026',
           '[Hugging Face: Phi-4](https://huggingface.co/microsoft/phi-4) — read on 23 December 2026',
           '[Hugging Face: Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — read on 23 December 2026',
+          '[Hugging Face: Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — read on 23 December 2026',
           '[Cheng et al.: Dated Data (arXiv 2403.12958)](https://arxiv.org/abs/2403.12958) — read on 23 December 2026',
           '[Microsoft Developer blog: Knowledge cutoff is a poor proxy for model capability](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) — read on 23 December 2026',
           '[Stellagent: AI latest-info sources](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources) — read on 23 December 2026',
@@ -753,7 +762,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '읽은 **Mistral Large 4**와 **DeepSeek-V4.1** 페이지에는 컷오프가 없고, **Qwen4**와 **Qwen3.8** 모델 카드에도 없습니다',
       '오픈 웨이트 모델 카드가 밝힌 날짜: **2026년 1월**(Muse Glimmer 30B), **2025년 1월**(Gemma 4), **2024년 8월**(Llama 4 Scout), **2024년 6월**(Phi-4)',
       '밝혀진 컷오프는 상한입니다. 2024년 논문은 실효 컷오프가 공표값과 다른 경우가 많다고 보고했고, Microsoft 개발자 블로그의 테스트에서는 컷오프가 시사하는 것보다 오래된 라이브러리 버전을 기억한 모델이 확인되었습니다',
-      '**GEO**: OpenAI는 ChatGPT 검색용 크롤러 `OAI-SearchBot`을 문서화합니다. 로컬 모델에는 운영자가 구축한 검색 파이프라인을 통해서만 도달할 수 있습니다',
+      '**GEO**: OpenAI는 ChatGPT 검색용 크롤러 `OAI-SearchBot`을 문서화합니다. 로컬 모델은 운영자가 구축한 검색 파이프라인을 통해 도달됩니다',
     ],
     toc: [
       {
@@ -881,7 +890,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'ChatGPT의 컷오프 날짜는 언제이며 왜 최근 뉴스를 알고 있습니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'OpenAI 모델 페이지에 따르면 GPT-6.3 Astra와 GPT-6 Luna는 2026년 5월 18일, GPT-6.2 Sol과 GPT-6.1 Terra는 2026년 6월 1일입니다. OpenAI 도움말 페이지는 질문에 최신 정보가 도움이 될 때 ChatGPT가 웹을 자동으로 검색할 수 있다고 설명하므로, 최근 뉴스는 학습이 아니라 검색에서 왔을 수 있습니다. 페이지는 검색 파트너를 밝히지 않습니다.',
+            text: 'OpenAI 모델 페이지에 따르면 GPT-6.3 Astra와 GPT-6 Luna는 2026년 5월 18일, GPT-6.2 Sol과 GPT-6.1 Terra는 2026년 6월 1일입니다. OpenAI 도움말 페이지는 질문에 최신 정보가 도움이 될 때 ChatGPT가 웹을 자동으로 검색할 수 있다고 설명하므로, 최근 뉴스는 학습이 아니라 검색에서 왔을 수 있습니다. 도움말 페이지는 ChatGPT 검색이 때때로 다른 검색 제공업체와 협력한다고 설명하며 Microsoft와 Shopify의 개인정보 처리방침을 링크하지만, 특정 검색을 어느 제공업체가 처리하는지는 밝히지 않습니다.',
           },
         },
         {
@@ -945,7 +954,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: '문서에 따르면 어떤 클라우드 AI 제품이 웹을 검색합니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '읽은 페이지는 ChatGPT 검색을 유용할 때 자동으로, Anthropic, Google, xAI, DeepSeek, Mistral의 API 웹 검색을 옵트인 도구로 설명합니다. Perplexity는 Search API와 옵트인 web_search 도구가 있는 Agent API를 문서화합니다. Gemini 앱과 Grok 앱은 읽은 페이지에 포함되지 않았습니다.',
+            text: '읽은 페이지는 ChatGPT 검색을 유용할 때 자동으로, Anthropic, Google, xAI, DeepSeek, Mistral의 API 웹 검색을 옵트인 도구로 설명합니다. Perplexity는 Search API와, 도구에 web_search를 포함하는 Agent API를 문서화합니다. Gemini 앱과 Grok 앱은 읽은 페이지에 포함되지 않았습니다.',
           },
         },
         {
@@ -964,11 +973,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         items: [
           '지식 컷오프는 모델의 학습 데이터가 끝나는 날짜입니다. 학습만으로는 이후 사건이 프롬프트, 검색 도구, 검색 증강을 통해 전달되지 않는 한 모델에 반영되지 않습니다.',
-          '제공업체 페이지는 ChatGPT의 웹 검색을 유용할 때 자동으로 수행하는 것(검색 파트너는 밝히지 않음)으로, Anthropic, Google, xAI, DeepSeek, Mistral의 API에서는 옵트인 도구로 설명합니다. Gemini 앱과 Grok 앱은 읽은 페이지에 포함되지 않았습니다.',
+          '제공업체 페이지는 ChatGPT의 웹 검색을 유용할 때 자동으로 수행하는 것(도움말 페이지는 때때로 다른 검색 제공업체와 협력한다고 하며 특정 검색을 어느 업체가 처리하는지는 밝히지 않음)으로, Anthropic, Google, xAI, DeepSeek, Mistral의 API에서는 옵트인 도구로 설명합니다. Gemini 앱과 Grok 앱은 읽은 페이지에 포함되지 않았습니다.',
           '로컬 모델은 검색 계층 없이 제공됩니다. 실행하는 앱이나 코드가 검색 또는 RAG를 더합니다.',
           '밝혀진 컷오프는 상한입니다. 연구와 Microsoft 개발자 블로그 테스트는 모델이 아는 내용이 제공업체가 밝힌 날짜보다 오래되었을 수 있다고 보고합니다.',
           '밝혀진 컷오프: Claude Opus 5.6, Sonnet 5.6은 2026년 10월, Claude Fable 5.2, Haiku 5.5, GPT-6.2 Sol, GPT-6.1 Terra는 2026년 6월, GPT-6.3 Astra, GPT-6 Luna, Grok 4.7은 2026년 5월, Gemini 4는 2026년 3월, Muse Glimmer 30B는 2026년 1월, Gemma 4는 2025년 1월, Llama 4 Scout는 2024년 8월, Phi-4는 2024년 6월입니다.',
-          'GEO에서 클라우드 AI는 제공업체 페이지가 밝힌 크롤러와 검색 도구(예: OAI-SearchBot)를 통해 페이지에 도달합니다. 로컬 모델은 운영자가 구축한 검색 파이프라인을 통해서만 여러분의 콘텐츠에 도달합니다.',
+          'GEO에서 클라우드 AI는 제공업체 페이지가 밝힌 크롤러와 검색 도구(예: OAI-SearchBot)를 통해 페이지에 도달합니다. 로컬 모델은 주변 앱이나 코드가 검색 도구를 더할 때만 검색을 통해 여러분의 사이트에 도달하며, 그렇지 않으면 학습 데이터와 운영자가 구축한 검색 파이프라인에 의존합니다.',
         ],
       },
       invisible_limit: {
@@ -992,8 +1001,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '컷오프 날짜는 상한이지 보장이 아닙니다',
         content: [
           '<strong>밝혀진 컷오프는 학습 데이터가 닿을 수 있는 가장 늦은 시점을 알려 줍니다. 모델이 그 기간을 얼마나 잘 아는지는 알려 주지 않습니다.</strong> 논문 [Dated Data: Tracing Knowledge Cutoffs in Large Language Models](https://arxiv.org/abs/2403.12958)(Cheng et al., 2024)는 실효 컷오프가 공표값과 다른 경우가 많다고 보고하며, 이를 최신 웹 크롤 덤프에 섞인 오래된 데이터와 중복 제거 문제에 연결합니다.',
-          'Waldek Mastykarz의 [Microsoft Developer 블로그 글](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/)이 한 예를 보여 줍니다. GPT-5.6 Luna의 공식 컷오프는 2026년 2월 16일인데, 모델은 Dev Proxy 지식을 버전 0.29.0(2025년 6월 25일 출시) 부근으로 답했다고 합니다. 저자의 자체 테스트에서 53개 버전에 걸친 Dev Proxy 336개 과제 중 61개(18%), SPFx 413개 과제 중 61개(15%)를 통과했습니다. 저자는 컷오프가 상한일 뿐 역량의 척도로는 부족하다고 결론짓고, 자신의 업무로 직접 테스트하라고 권합니다. 이 수치는 저자의 것이며 PromptQuorum의 측정이 아닙니다.',
-          '실무적 결과는 두 가지입니다. 첫째, 모델이 스스로 답하는 컷오프는 문서화된 날짜와 다를 수 있습니다. 제3자 사이트 gradually.ai는 GPT-6.1 Terra가 2024년 6월이라고 답한 테스트를 보고했지만, 제공업체 페이지는 2026년 6월 1일을 밝힙니다. 둘째, 컷오프와 출시일은 다른 날짜입니다. 아래 표의 간격은 약 2개월에서 약 9개월입니다(월 단위, 대략).',
+          'Waldek Mastykarz의 [Microsoft Developer 블로그 글](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/)이 한 예를 보여 줍니다. GPT-5.6 Luna(표의 GPT-6 Luna와는 다른 모델)의 공식 컷오프는 2026년 2월 16일인데, 모델은 Dev Proxy 지식을 버전 0.29.0(2025년 6월 25일 출시) 부근으로 답했다고 합니다. 저자의 자체 테스트에서 53개 버전에 걸친 Dev Proxy 336개 과제 중 61개(18%), SPFx 413개 과제 중 61개(15%)를 통과했습니다. 저자는 컷오프가 상한일 뿐 역량의 척도로는 부족하다고 결론짓고, 자신의 업무로 직접 테스트하라고 권합니다. 이 수치는 저자의 것이며 PromptQuorum의 측정이 아닙니다.',
+          '실무적 결과는 두 가지입니다. 첫째, 모델이 스스로 답하는 컷오프는 문서화된 날짜와 다를 수 있습니다. 제3자 사이트 gradually.ai는 GPT-6.1 Terra가 2024년 6월이라고 답한 테스트를 보고했지만, 제공업체 페이지는 2026년 6월 1일을 밝힙니다. 둘째, 컷오프와 출시일은 다른 날짜입니다. 아래 표의 간격은 약 2개월에서 약 8개월입니다(월 단위, 대략).',
         ],
         columns: ['모델', '밝혀진 컷오프', '출시일', '제공업체 페이지'],
         rows: [
@@ -1010,15 +1019,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '제공업체 페이지': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
           },
           {
-            '모델': 'Claude Opus 5.5 (legacy)',
+            '모델': 'Claude Opus 5.5 (이전 세대)',
             '밝혀진 컷오프': '2026-06',
             '출시일': '2026-09-22',
-            '제공업체 페이지': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
+            '제공업체 페이지': '[Anthropic](https://platform.claude.com/docs/en/models/opus-5-5/overview)',
           },
           {
             '모델': 'Gemini 3.8 Flash',
             '밝혀진 컷오프': '2026-03',
-            '출시일': '2026-09-02 (card)',
+            '출시일': '2026-09-02 (모델 카드)',
             '제공업체 페이지': '[Google DeepMind](https://deepmind.google/models/model-cards/gemini-3-8-flash/)',
           },
           {
@@ -1047,14 +1056,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         rows: [
           {
             '제품 / API': 'ChatGPT',
-            '제공업체 페이지의 검색': '웹 검색, 파트너 미공개',
+            '제공업체 페이지의 검색': '웹 검색, 검색별 제공처 미명시',
             '시작 방식': '유용하면 자동, 수동도 가능',
             '제공업체 페이지': '[OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)',
           },
           {
             '제품 / API': 'Claude 앱',
-            '제공업체 페이지의 검색': '웹 검색, 제공처 미공개',
-            '시작 방식': '요금제 설정 또는 토글',
+            '제공업체 페이지의 검색': '웹 검색, 웹 결과의 제공처 미공개',
+            '시작 방식': '요금제 설정 또는 토글, 새 Claude에는 토글 없음',
             '제공업체 페이지': '[Anthropic](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)',
           },
           {
@@ -1090,7 +1099,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             '제품 / API': 'Perplexity API',
             '제공업체 페이지의 검색': 'Search API, Agent API의 web_search',
-            '시작 방식': 'Agent API 검색은 옵트인',
+            '시작 방식': 'Agent API 도구로 web_search 명시',
             '제공업체 페이지': '[Perplexity](https://docs.perplexity.ai/docs/getting-started/overview)',
           },
           {
@@ -1132,7 +1141,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-llm-table',
         title: '제공업체가 밝힌 컷오프 날짜: 로컬·오픈 웨이트 모델',
         content: [
-          '<strong>로컬에서 실행할 수 있는 오픈 웨이트 모델:</strong> 아래 모델 카드는 2026년 12월 23일에 읽었습니다. 모델 카드는 가중치를 설명하며, 검색은 이를 실행하는 앱이나 코드가 더합니다.',
+          '<strong>로컬에서 실행할 수 있는 오픈 웨이트 모델:</strong> 아래 모델 카드는 2026년 12월 23일에 읽었습니다. 모델 카드는 가중치를 설명하며, 검색은 이를 실행하는 앱이나 코드가 더합니다. 오픈 웨이트라고 해서 내 하드웨어에서 돌아간다는 뜻은 아닙니다. Mistral 5 Flash 페이지는 총 422B, 활성 24B 파라미터를 밝히며 로컬 실행 안내는 제공하지 않습니다.',
         ],
         columns: ['모델', '제공업체', '밝혀진 컷오프', '라이선스', '모델 카드'],
         rows: LOCAL_MODELS.map(m => ({
@@ -1244,13 +1253,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '<strong>GEO(Generative Engine Optimization)는 브랜드, 제품, 콘텐츠가 AI가 생성한 답변에 나타나도록 하는 활동입니다.</strong> 웹을 검색하는 제품에서는 SEO와 겹칩니다. AI는 검색 도구가 닿는 것만 인용할 수 있기 때문입니다.',
           'OpenAI의 [봇 페이지](https://developers.openai.com/api/docs/bots)는 `OAI-SearchBot`이 ChatGPT 검색 기능에 웹사이트를 표시하는 데 쓰이고, 옵트아웃한 사이트는 ChatGPT 검색 답변에 표시되지 않으며(탐색용 링크로는 나타날 수 있음), robots.txt 변경이 반영되는 데 약 24시간이 걸린다고 설명합니다. 일본의 AI 검색 업체 [Stellagent](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources)는 일본어 서비스 탐색 질문에 대한 엔진별 300개 답변을 자체 측정한 결과, PR TIMES 보도자료 페이지가 ChatGPT 답변 73건(24.3%, 2026년 10월 1일 측정)과 Gemini 답변 89건(29.7%, 2026년 10월 12일 측정)에서 인용되었다고 보고합니다.',
-          '구조화 데이터, 권위 있는 출처 구성, X에서의 존재감은 실무자들이 흔히 하는 조언입니다. 읽은 제공업체 페이지는 이를 순위 규칙으로 밝히지 않으므로 문서화된 요건이 아니라 관행으로 다루세요. 로컬 모델은 검색을 통해서는 여러분의 사이트에 전혀 도달하지 않습니다. 표는 각 경로를 정리합니다.',
+          '구조화 데이터, 권위 있는 출처 구성, X에서의 존재감은 실무자들이 흔히 하는 조언입니다. 읽은 제공업체 페이지는 이를 순위 규칙으로 밝히지 않으므로 문서화된 요건이 아니라 관행으로 다루세요. 로컬 모델은 주변 앱이나 코드가 검색 도구를 더할 때만 검색을 통해 여러분의 사이트에 도달합니다. 그렇지 않으면 학습 데이터(컷오프 이전)와 운영자가 구축하는 검색 파이프라인에 의존합니다. 표는 각 경로를 정리합니다.',
         ],
         columns: ['AI 시스템', '웹에 닿는 방식', '확인할 것'],
         rows: [
           {
             'AI 시스템': 'ChatGPT',
-            '웹에 닿는 방식': 'OAI-SearchBot 색인, 파트너 미공개',
+            '웹에 닿는 방식': 'OAI-SearchBot 색인, 검색별 제공처 미명시',
             '확인할 것': 'robots.txt에서 OAI-SearchBot 허용',
           },
           {
@@ -1275,7 +1284,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             'AI 시스템': '로컬 모델',
-            '웹에 닿는 방식': '운영자가 만드는 RAG만 해당',
+            '웹에 닿는 방식': '운영자가 추가하는 검색 도구나 RAG',
             '확인할 것': '가져갈 수 있는 지식 베이스',
           },
         ],
@@ -1283,7 +1292,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'warning',
             label: '로컬 모델의 사각지대',
-            text: '검색 엔진에 맞춰 최적화하라는 조언은 검색 도구가 없는 Llama, Qwen, Gemma, Phi의 사내 배포에는 닿지 않습니다. 그런 배포가 언급하는 것은 자체 검색 파이프라인이 제공하는 내용뿐입니다.',
+            text: '검색 엔진에 맞춰 최적화하라는 조언은 검색 도구가 없는 Llama, Qwen, Gemma, Phi의 사내 배포에는 닿지 않습니다. 검색 도구가 없으면 그런 배포는 학습 데이터(컷오프 이전)와 운영자가 구축한 검색 파이프라인이 제공하는 내용으로 답합니다.',
           },
         ],
         image: '/images/knowledge-cutoffs-and-geo-geo-strategy-hero-ko.webp',
@@ -1293,7 +1302,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'geo-solution',
         title: 'GEO 해법: 클라우드와 로컬, 두 갈래',
         content: [
-          '<strong>2026년의 GEO 계획은 검색하는 AI를 위한 크롤링 가능한 페이지와, 검색하지 않는 AI를 위한 RAG 대응 소스라는 두 갈래로 진행할 수 있습니다.</strong> 많은 조직이 첫 번째만 다룹니다.',
+          '<strong>2026년의 GEO 계획은 검색하는 AI를 위한 크롤링 가능한 페이지와, 검색하지 않는 AI를 위한 RAG 대응 소스라는 두 갈래로 진행할 수 있습니다.</strong> 첫 번째 갈래만 다루는 계획은 로컬 모델 배포를 빠뜨립니다.',
           '<strong>1번 갈래, 클라우드 AI(검색 기반):</strong> 페이지를 크롤링 가능하게 유지하고, 노출되고 싶은 엔진의 크롤러(ChatGPT 검색이라면 OAI-SearchBot)를 robots.txt가 막지 않는지 확인하며, 명확한 제목과 결론 우선 문장을 게시하고, 구조화 데이터를 일반적인 관행으로 더합니다.',
           '<strong>2번 갈래, 로컬 AI(RAG 기반):</strong> 학습 데이터는 여러분이 좌우할 수 없으므로 경로는 운영자가 구축하는 파이프라인입니다. 기계가 읽을 수 있는 소스(Markdown, JSON, OpenAPI 명세)를 게시하고 브랜드 사실을 안정된 형식으로 유지하세요.',
           '1번 갈래는 보통 SEO의 일부로 이미 진행 중입니다. 2번 갈래는 새로운 작업으로, 기계가 가져가기 좋은 형식의 콘텐츠를 준비하는 일입니다.',
@@ -1327,7 +1336,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'ChatGPT의 컷오프 날짜는 언제이며 왜 최근 뉴스를 알고 있습니까?',
-            a: 'OpenAI 모델 페이지에 따르면 GPT-6.3 Astra와 GPT-6 Luna는 2026년 5월 18일, GPT-6.2 Sol과 GPT-6.1 Terra는 2026년 6월 1일입니다. OpenAI 도움말 페이지는 질문에 최신 정보가 도움이 될 때 ChatGPT가 웹을 자동으로 검색할 수 있다고 설명하므로, 최근 뉴스는 학습이 아니라 검색에서 왔을 수 있습니다. 페이지는 검색 파트너를 밝히지 않습니다.',
+            a: 'OpenAI 모델 페이지에 따르면 GPT-6.3 Astra와 GPT-6 Luna는 2026년 5월 18일, GPT-6.2 Sol과 GPT-6.1 Terra는 2026년 6월 1일입니다. OpenAI 도움말 페이지는 질문에 최신 정보가 도움이 될 때 ChatGPT가 웹을 자동으로 검색할 수 있다고 설명하므로, 최근 뉴스는 학습이 아니라 검색에서 왔을 수 있습니다. 도움말 페이지는 ChatGPT 검색이 때때로 다른 검색 제공업체와 협력한다고 설명하며 Microsoft와 Shopify의 개인정보 처리방침을 링크하지만, 특정 검색을 어느 제공업체가 처리하는지는 밝히지 않습니다.',
           },
           {
             q: 'Gemini 4와 DeepSeek은 지식 컷오프를 밝힙니까?',
@@ -1359,7 +1368,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '문서에 따르면 어떤 클라우드 AI 제품이 웹을 검색합니까?',
-            a: '읽은 페이지는 ChatGPT 검색을 유용할 때 자동으로, Anthropic, Google, xAI, DeepSeek, Mistral의 API 웹 검색을 옵트인 도구로 설명합니다. Perplexity는 Search API와 옵트인 web_search 도구가 있는 Agent API를 문서화합니다. Gemini 앱과 Grok 앱은 읽은 페이지에 포함되지 않았습니다.',
+            a: '읽은 페이지는 ChatGPT 검색을 유용할 때 자동으로, Anthropic, Google, xAI, DeepSeek, Mistral의 API 웹 검색을 옵트인 도구로 설명합니다. Perplexity는 Search API와, 도구에 web_search를 포함하는 Agent API를 문서화합니다. Gemini 앱과 Grok 앱은 읽은 페이지에 포함되지 않았습니다.',
           },
           {
             q: '로컬 LLM에서 최신 정보가 필요하면 어떻게 합니까?',
@@ -1381,17 +1390,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '출처',
         items: [
           '[Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — 2026년 12월 23일에 읽음',
+          '[Anthropic: Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview) — 2026년 12월 23일에 읽음',
+          '[Anthropic: Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) — 2026년 12월 23일에 읽음',
           '[Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — 2026년 12월 23일에 읽음',
           '[Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — 2026년 12월 23일에 읽음',
           '[OpenAI: Models](https://developers.openai.com/api/docs/models) — 2026년 12월 23일에 읽음',
+          '[OpenAI: GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — 2026년 12월 23일에 읽음',
+          '[OpenAI: GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) — 2026년 12월 23일에 읽음',
+          '[OpenAI: GPT-4o](https://developers.openai.com/api/docs/models/gpt-4o) — 2026년 12월 23일에 읽음',
           '[OpenAI Help Center: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) — 2026년 12월 23일에 읽음',
           '[OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots) — 2026년 12월 23일에 읽음',
           '[Google DeepMind: Gemini model cards](https://deepmind.google/models/model-cards/gemini-4-carbon/) — 2026년 12월 23일에 읽음',
+          '[Google DeepMind: Gemini Helium model card](https://deepmind.google/models/model-cards/gemini-helium/) — 2026년 12월 23일에 읽음',
+          '[Google DeepMind: Gemini 3.8 Flash model card](https://deepmind.google/models/model-cards/gemini-3-8-flash/) — 2026년 12월 23일에 읽음',
           '[Google AI Studio: Grounding with Google Search](https://aistudio.google.com/docs/google-search) — 2026년 12월 23일에 읽음',
           '[xAI: Models](https://docs.grok.com/developers/models) — 2026년 12월 23일에 읽음',
           '[DeepSeek: Models and pricing](https://api-docs.deepseek.com/quick_start/pricing) — 2026년 12월 23일에 읽음',
           '[DeepSeek: Web tools](https://api-docs.deepseek.com/guides/web_tools) — 2026년 12월 23일에 읽음',
           '[Mistral AI: Models](https://docs.mistral.ai/models) — 2026년 12월 23일에 읽음',
+          '[Mistral AI: Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) — 2026년 12월 23일에 읽음',
           '[Mistral AI: Web search for agents](https://docs.mistral.ai/studio/agents/agent-tools/websearch) — 2026년 12월 23일에 읽음',
           '[Perplexity: API overview](https://docs.perplexity.ai/docs/getting-started/overview) — 2026년 12월 23일에 읽음',
           '[Hugging Face: Muse Glimmer 30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) — 2026년 12월 23일에 읽음',
@@ -1399,6 +1416,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Hugging Face: Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E) — 2026년 12월 23일에 읽음',
           '[Hugging Face: Phi-4](https://huggingface.co/microsoft/phi-4) — 2026년 12월 23일에 읽음',
           '[Hugging Face: Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — 2026년 12월 23일에 읽음',
+          '[Hugging Face: Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — 2026년 12월 23일에 읽음',
           '[Cheng et al.: Dated Data (arXiv 2403.12958)](https://arxiv.org/abs/2403.12958) — 2026년 12월 23일에 읽음',
           '[Microsoft Developer blog: Knowledge cutoff is a poor proxy for model capability](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) — 2026년 12월 23일에 읽음',
           '[Stellagent: AI latest-info sources](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources) — 2026년 12월 23일에 읽음',
@@ -1425,14 +1443,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
     primaryTerm: 'Data de corte da IA (knowledge cutoff)',
     audience: 'Usuários, equipes de produto e profissionais de marketing que precisam entender de onde os modelos de IA tiram suas informações e o que fazer a respeito',
     current_models_mentioned: CURRENT_MODELS,
-    leadAnswerBlock: '**A data de corte de uma IA é quando terminam os dados de treinamento de um modelo.** Segundo páginas lidas em 23 de dezembro de 2026, o corte mais recente indicado é outubro de 2026 (Claude Opus 5.6, Sonnet 5.6); busca ou RAG somam fatos novos.',
+    leadAnswerBlock: '**A data de corte de uma IA é quando terminam os dados de treinamento de um modelo.** Segundo páginas lidas em 23 de dezembro de 2026, o corte mais recente indicado é outubro de 2026 (Claude Opus 5.6, Sonnet 5.6); a busca ou o RAG podem somar fatos novos.',
     quickFacts: [
       'Páginas de provedores lidas em 23 de dezembro de 2026 indicam **outubro de 2026** (Claude Opus 5.6 e Sonnet 5.6), **junho de 2026** (Claude Fable 5.2, Claude Haiku 5.5, GPT-6.2 Sol, GPT-6.1 Terra) e **maio de 2026** (GPT-6.3 Astra, GPT-6 Luna, Grok 4.7)',
       'As fichas do **Gemini 4** indicam **março de 2026** e acrescentam que, em alguns domínios, o conhecimento pode estar menos atualizado',
       'As páginas lidas de **Mistral Large 4** e **DeepSeek-V4.1** não indicam corte, e as fichas de **Qwen4** e **Qwen3.8** também não',
       'Fichas de modelos de pesos abertos indicam **janeiro de 2026** (Muse Glimmer 30B), **janeiro de 2025** (Gemma 4), **agosto de 2024** (Llama 4 Scout) e **junho de 2024** (Phi-4)',
       'Um corte indicado é um teto: um artigo de 2024 relata que os cortes efetivos muitas vezes diferem dos informados, e um teste do blog para desenvolvedores da Microsoft encontrou um modelo que conhecia uma versão de biblioteca mais antiga do que seu corte sugere',
-      '**GEO**: a OpenAI documenta o rastreador `OAI-SearchBot` para a busca do ChatGPT; um modelo local só chega até você pelo pipeline de recuperação que quem o implanta construir',
+      '**GEO**: a OpenAI documenta o rastreador `OAI-SearchBot` para a busca do ChatGPT; um modelo local é alcançado pelo pipeline de recuperação que quem o implanta construir',
     ],
     toc: [
       {
@@ -1560,7 +1578,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'Qual é a data de corte do ChatGPT e por que ele conhece notícias recentes?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Segundo a página de modelos da OpenAI, GPT-6.3 Astra e GPT-6 Luna indicam 18 de maio de 2026, e GPT-6.2 Sol e GPT-6.1 Terra 1º de junho de 2026. A página de ajuda da OpenAI diz que o ChatGPT pode buscar na web automaticamente quando uma pergunta se beneficia de informações atuais; notícias recentes podem vir da busca e não do treinamento. A página não nomeia o parceiro de busca.',
+            text: 'Segundo a página de modelos da OpenAI, GPT-6.3 Astra e GPT-6 Luna indicam 18 de maio de 2026, e GPT-6.2 Sol e GPT-6.1 Terra 1º de junho de 2026. A página de ajuda da OpenAI diz que o ChatGPT pode buscar na web automaticamente quando uma pergunta se beneficia de informações atuais; notícias recentes podem vir da busca e não do treinamento. A página de ajuda diz que a busca do ChatGPT às vezes tem parceria com outros provedores de busca e inclui links para as políticas de privacidade da Microsoft e da Shopify; ela não diz qual provedor atende uma determinada busca.',
           },
         },
         {
@@ -1624,7 +1642,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'Quais produtos de IA na nuvem buscam na web, segundo a documentação?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'As páginas lidas descrevem a busca do ChatGPT como automática quando útil, e a busca web como ferramenta opcional nas APIs de Anthropic, Google, xAI, DeepSeek e Mistral. O Perplexity documenta uma Search API e uma Agent API com ferramenta web_search opcional. O app Gemini e o app Grok não estavam entre as páginas lidas.',
+            text: 'As páginas lidas descrevem a busca do ChatGPT como automática quando útil, e a busca web como ferramenta opcional nas APIs de Anthropic, Google, xAI, DeepSeek e Mistral. O Perplexity documenta uma Search API e uma Agent API cujas ferramentas incluem web_search. O app Gemini e o app Grok não estavam entre as páginas lidas.',
           },
         },
         {
@@ -1643,11 +1661,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         items: [
           'Uma data de corte é a data em que terminam os dados de treinamento de um modelo. O treinamento sozinho não dá ao modelo nada sobre fatos posteriores, a menos que cheguem a ele pelo prompt, por uma ferramenta de busca ou por recuperação.',
-          'As páginas dos provedores descrevem a busca web do ChatGPT como automática quando útil (o parceiro de busca não é nomeado) e como ferramenta opcional nas APIs de Anthropic, Google, xAI, DeepSeek e Mistral. O app Gemini e o app Grok não estavam entre as páginas lidas.',
+          'As páginas dos provedores descrevem a busca web do ChatGPT como automática quando útil (a página de ajuda diz que às vezes há parceria com outros provedores de busca e não diz qual deles atende uma determinada busca) e como ferramenta opcional nas APIs de Anthropic, Google, xAI, DeepSeek e Mistral. O app Gemini e o app Grok não estavam entre as páginas lidas.',
           'Modelos locais vêm sem camada de busca. O aplicativo ou o código que os executa adiciona busca ou RAG.',
           'Um corte indicado é um teto. Uma pesquisa e um teste do blog para desenvolvedores da Microsoft relatam que o que um modelo sabe pode ser mais antigo do que a data indicada pelo provedor.',
           'Cortes indicados: Claude Opus 5.6 e Sonnet 5.6 outubro de 2026; Claude Fable 5.2, Haiku 5.5, GPT-6.2 Sol e GPT-6.1 Terra junho de 2026; GPT-6.3 Astra, GPT-6 Luna e Grok 4.7 maio de 2026; Gemini 4 março de 2026; Muse Glimmer 30B janeiro de 2026; Gemma 4 janeiro de 2025; Llama 4 Scout agosto de 2024; Phi-4 junho de 2024.',
-          'No GEO, a IA na nuvem chega às páginas por rastreadores e ferramentas de busca que as páginas dos provedores nomeiam (por exemplo, OAI-SearchBot). Um modelo local só chega ao seu conteúdo por um pipeline de recuperação que quem o implanta constrói.',
+          'No GEO, a IA na nuvem chega às páginas por rastreadores e ferramentas de busca que as páginas dos provedores nomeiam (por exemplo, OAI-SearchBot). Um modelo local só chega ao seu site por busca se o aplicativo ou o código ao redor adicionar uma ferramenta de busca; caso contrário, depende dos dados de treinamento e da recuperação que quem o implanta constrói.',
         ],
       },
       invisible_limit: {
@@ -1671,8 +1689,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Uma data de corte é um teto, não uma garantia',
         content: [
           '<strong>Um corte indicado dá o ponto mais tardio que os dados de treinamento podem alcançar. Ele não diz o quanto o modelo conhece esse período.</strong> O artigo [Dated Data: Tracing Knowledge Cutoffs in Large Language Models](https://arxiv.org/abs/2403.12958) (Cheng et al., 2024) relata que os cortes efetivos muitas vezes diferem dos informados e o associa a dados antigos dentro de despejos web mais novos e a problemas de deduplicação.',
-          'Uma [publicação do blog Microsoft Developer](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) de Waldek Mastykarz traz um exemplo. Ela relata que o GPT-5.6 Luna tem corte oficial em 16 de fevereiro de 2026, mas o modelo situou seu conhecimento do Dev Proxy perto da versão 0.29.0 (lançada em 25 de junho de 2025). Nos testes do próprio autor, ele passou em 61 de 336 tarefas do Dev Proxy (18 %) em 53 versões e em 61 de 413 tarefas do SPFx (15 %). O autor conclui que um corte é um teto e um mau indicador de capacidade, e recomenda testar com a sua própria carga de trabalho. Esses números são do autor, não medições da PromptQuorum.',
-          'Duas consequências práticas. Primeiro, a resposta de um modelo sobre o próprio corte pode diferir da data documentada; o site de terceiros gradually.ai relata um teste em que o GPT-6.1 Terra indicou junho de 2024 enquanto a página do provedor indica 1º de junho de 2026. Segundo, corte e data de lançamento são datas diferentes. As diferenças na tabela vão de cerca de dois a cerca de nove meses (em nível de mês, aproximado).',
+          'Uma [publicação do blog Microsoft Developer](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) de Waldek Mastykarz traz um exemplo. Ela relata que o GPT-5.6 Luna (modelo diferente do GPT-6 Luna das tabelas) tem corte oficial em 16 de fevereiro de 2026, mas o modelo situou seu conhecimento do Dev Proxy perto da versão 0.29.0 (lançada em 25 de junho de 2025). Nos testes do próprio autor, ele passou em 61 de 336 tarefas do Dev Proxy (18 %) em 53 versões e em 61 de 413 tarefas do SPFx (15 %). O autor conclui que um corte é um teto e um mau indicador de capacidade, e recomenda testar com a sua própria carga de trabalho. Esses números são do autor, não medições da PromptQuorum.',
+          'Duas consequências práticas. Primeiro, a resposta de um modelo sobre o próprio corte pode diferir da data documentada; o site de terceiros gradually.ai relata um teste em que o GPT-6.1 Terra indicou junho de 2024 enquanto a página do provedor indica 1º de junho de 2026. Segundo, corte e data de lançamento são datas diferentes. As diferenças na tabela vão de cerca de dois a cerca de oito meses (em nível de mês, aproximado).',
         ],
         columns: ['Modelo', 'Corte indicado', 'Lançamento', 'Página do provedor'],
         rows: [
@@ -1689,15 +1707,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Página do provedor': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
           },
           {
-            Modelo: 'Claude Opus 5.5 (legacy)',
+            Modelo: 'Claude Opus 5.5 (legado)',
             'Corte indicado': '2026-06',
             'Lançamento': '2026-09-22',
-            'Página do provedor': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
+            'Página do provedor': '[Anthropic](https://platform.claude.com/docs/en/models/opus-5-5/overview)',
           },
           {
             Modelo: 'Gemini 3.8 Flash',
             'Corte indicado': '2026-03',
-            'Lançamento': '2026-09-02 (card)',
+            'Lançamento': '2026-09-02 (ficha)',
             'Página do provedor': '[Google DeepMind](https://deepmind.google/models/model-cards/gemini-3-8-flash/)',
           },
           {
@@ -1731,14 +1749,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         rows: [
           {
             'Produto / API': 'ChatGPT',
-            'Busca segundo o provedor': 'Busca web; parceiro não nomeado',
+            'Busca segundo o provedor': 'Busca web; provedor por busca não indicado',
             'Como é acionada': 'Auto se útil; opção manual',
             'Página do provedor': '[OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)',
           },
           {
             'Produto / API': 'Apps do Claude',
-            'Busca segundo o provedor': 'Busca web; provedor não nomeado',
-            'Como é acionada': 'Ajuste do plano ou chave',
+            'Busca segundo o provedor': 'Busca web; provedor dos resultados web não nomeado',
+            'Como é acionada': 'Plano ou chave; nova experiência do Claude sem chave',
             'Página do provedor': '[Anthropic](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)',
           },
           {
@@ -1774,7 +1792,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             'Produto / API': 'API do Perplexity',
             'Busca segundo o provedor': 'Search API; ferramenta web_search (Agent API)',
-            'Como é acionada': 'Na Agent API é ferramenta opcional',
+            'Como é acionada': 'web_search listada como ferramenta da Agent API',
             'Página do provedor': '[Perplexity](https://docs.perplexity.ai/docs/getting-started/overview)',
           },
           {
@@ -1791,7 +1809,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'full-model-table',
         title: 'Datas de corte indicadas pelos provedores: modelos na nuvem',
         content: [
-          'A tabela usa apenas o que as páginas dos provedores indicam, lidas em 23 de dezembro de 2026. Quando a página lida não indica corte, a célula diz isso em vez de dar uma estimativa. Modelos marcados como geração anterior ou obsoletos são versões mais antigas que a página do provedor ainda lista.',
+          'A tabela usa apenas o que as páginas dos provedores indicam, lidas em 23 de dezembro de 2026. Quando a página lida não indica corte, a célula diz isso em vez de dar uma estimativa. Modelos marcados como legados ou obsoletos são versões mais antigas que a página do provedor ainda lista.',
           '<strong>Modelos na nuvem:</strong>',
         ],
         columns: ['Modelo', 'Provedor', 'Corte indicado', 'Página do provedor'],
@@ -1816,7 +1834,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-llm-table',
         title: 'Datas de corte indicadas pelos provedores: modelos locais e de pesos abertos',
         content: [
-          '<strong>Modelos de pesos abertos que você pode rodar localmente:</strong> as fichas abaixo foram lidas em 23 de dezembro de 2026. Elas descrevem os pesos; a busca é adicionada pelo aplicativo ou pelo código que os executa.',
+          '<strong>Modelos de pesos abertos que você pode rodar localmente:</strong> as fichas abaixo foram lidas em 23 de dezembro de 2026. Elas descrevem os pesos; a busca é adicionada pelo aplicativo ou pelo código que os executa. Pesos abertos não significam que o modelo cabe no seu hardware: a página do Mistral 5 Flash lista 422B de parâmetros no total e 24B ativos e não traz orientação para execução local.',
         ],
         columns: ['Modelo', 'Provedor', 'Corte indicado', 'Licença', 'Ficha do modelo'],
         rows: LOCAL_MODELS.map(m => ({
@@ -1928,13 +1946,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '<strong>GEO (Generative Engine Optimization) é a prática de fazer sua marca, produto ou conteúdo aparecer em respostas geradas por IA.</strong> Em produtos que buscam na web, ele se sobrepõe ao SEO: a IA só pode citar o que a sua ferramenta de busca alcança.',
           'A [página de bots](https://developers.openai.com/api/docs/bots) da OpenAI diz que o `OAI-SearchBot` exibe sites nos recursos de busca do ChatGPT, que um site que opta por sair não será mostrado nas respostas da busca do ChatGPT (ele pode continuar aparecendo como link de navegação) e que uma mudança no robots.txt leva cerca de 24 horas para valer. A [Stellagent](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources), fornecedora japonesa de busca com IA, relata em medição própria de 300 respostas por mecanismo a perguntas japonesas de busca de serviços que páginas de comunicados da PR TIMES foram citadas em 73 respostas do ChatGPT (24,3 %, medido em 1º de outubro de 2026) e em 89 do Gemini (29,7 %, 12 de outubro de 2026).',
-          'Dados estruturados, uma mistura de fontes com autoridade e presença no X são conselhos comuns de profissionais. As páginas de provedores lidas não os apresentam como regras de ranqueamento; trate-os como prática, não como requisitos documentados. Um modelo local não chega ao seu site por busca de forma alguma; a tabela associa cada caminho.',
+          'Dados estruturados, uma mistura de fontes com autoridade e presença no X são conselhos comuns de profissionais. As páginas de provedores lidas não os apresentam como regras de ranqueamento; trate-os como prática, não como requisitos documentados. Um modelo local só chega ao seu site por busca se o aplicativo ou o código ao redor adicionar uma ferramenta de busca; caso contrário, usa seus dados de treinamento (anteriores ao corte) e a recuperação que quem o implanta construir. A tabela associa cada caminho.',
         ],
         columns: ['Sistema de IA', 'Como chega à web', 'O que verificar'],
         rows: [
           {
             'Sistema de IA': 'ChatGPT',
-            'Como chega à web': 'Índice do OAI-SearchBot; parceiros não nomeados',
+            'Como chega à web': 'Índice do OAI-SearchBot; provedor por busca não indicado',
             'O que verificar': 'robots.txt permite OAI-SearchBot',
           },
           {
@@ -1959,7 +1977,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             'Sistema de IA': 'Modelos locais',
-            'Como chega à web': 'Só RAG, montado por quem os implanta',
+            'Como chega à web': 'RAG ou busca que quem implanta adiciona',
             'O que verificar': 'Uma base de conhecimento ingerível',
           },
         ],
@@ -1967,7 +1985,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'warning',
             label: 'O ponto cego dos modelos locais',
-            text: 'Conselhos para otimizar para um buscador não chegam a uma implantação interna de Llama, Qwen, Gemma ou Phi sem ferramenta de busca. Essas implantações só mencionam o que o seu próprio pipeline de recuperação fornece.',
+            text: 'Conselhos para otimizar para um buscador não chegam a uma implantação interna de Llama, Qwen, Gemma ou Phi sem ferramenta de busca. Sem ferramenta de busca, essa implantação responde com seus dados de treinamento (anteriores ao corte) e com a recuperação que quem a implanta constrói.',
           },
         ],
         image: '/images/knowledge-cutoffs-and-geo-geo-strategy-hero-pt.webp',
@@ -1977,7 +1995,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'geo-solution',
         title: 'A solução GEO: duas trilhas, nuvem e local',
         content: [
-          '<strong>Um plano de GEO para 2026 pode seguir duas trilhas: páginas rastreáveis para a IA que busca e fontes prontas para RAG para a IA que não busca.</strong> Muitas organizações cobrem só a primeira.',
+          '<strong>Um plano de GEO para 2026 pode seguir duas trilhas: páginas rastreáveis para a IA que busca e fontes prontas para RAG para a IA que não busca.</strong> Um plano que cubra só a primeira trilha deixa de fora as implantações de modelos locais.',
           '<strong>Trilha 1, IA na nuvem (por busca):</strong> mantenha as páginas rastreáveis, confira se o robots.txt não bloqueia os rastreadores dos mecanismos em que você quer aparecer (OAI-SearchBot para a busca do ChatGPT), publique títulos claros e textos que respondem primeiro, e adicione dados estruturados como prática comum.',
           '<strong>Trilha 2, IA local (por RAG):</strong> os dados de treinamento fogem do seu controle, então o caminho é o pipeline que quem implanta constrói. Publique fontes legíveis por máquina (Markdown, JSON, uma especificação OpenAPI) e mantenha os fatos da marca em um formato estável.',
           'A trilha 1 normalmente já roda como parte do SEO. A trilha 2 é trabalho novo: conteúdo em formatos feitos para ingestão.',
@@ -2011,7 +2029,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Qual é a data de corte do ChatGPT e por que ele conhece notícias recentes?',
-            a: 'Segundo a página de modelos da OpenAI, GPT-6.3 Astra e GPT-6 Luna indicam 18 de maio de 2026, e GPT-6.2 Sol e GPT-6.1 Terra 1º de junho de 2026. A página de ajuda da OpenAI diz que o ChatGPT pode buscar na web automaticamente quando uma pergunta se beneficia de informações atuais; notícias recentes podem vir da busca e não do treinamento. A página não nomeia o parceiro de busca.',
+            a: 'Segundo a página de modelos da OpenAI, GPT-6.3 Astra e GPT-6 Luna indicam 18 de maio de 2026, e GPT-6.2 Sol e GPT-6.1 Terra 1º de junho de 2026. A página de ajuda da OpenAI diz que o ChatGPT pode buscar na web automaticamente quando uma pergunta se beneficia de informações atuais; notícias recentes podem vir da busca e não do treinamento. A página de ajuda diz que a busca do ChatGPT às vezes tem parceria com outros provedores de busca e inclui links para as políticas de privacidade da Microsoft e da Shopify; ela não diz qual provedor atende uma determinada busca.',
           },
           {
             q: 'Gemini 4 e DeepSeek indicam uma data de corte?',
@@ -2043,7 +2061,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Quais produtos de IA na nuvem buscam na web, segundo a documentação?',
-            a: 'As páginas lidas descrevem a busca do ChatGPT como automática quando útil, e a busca web como ferramenta opcional nas APIs de Anthropic, Google, xAI, DeepSeek e Mistral. O Perplexity documenta uma Search API e uma Agent API com ferramenta web_search opcional. O app Gemini e o app Grok não estavam entre as páginas lidas.',
+            a: 'As páginas lidas descrevem a busca do ChatGPT como automática quando útil, e a busca web como ferramenta opcional nas APIs de Anthropic, Google, xAI, DeepSeek e Mistral. O Perplexity documenta uma Search API e uma Agent API cujas ferramentas incluem web_search. O app Gemini e o app Grok não estavam entre as páginas lidas.',
           },
           {
             q: 'O que fazer se preciso de informação atual de um LLM local?',
@@ -2065,17 +2083,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Fontes',
         items: [
           '[Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — lido em 23 de dezembro de 2026',
+          '[Anthropic: Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview) — lido em 23 de dezembro de 2026',
+          '[Anthropic: Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) — lido em 23 de dezembro de 2026',
           '[Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — lido em 23 de dezembro de 2026',
           '[Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — lido em 23 de dezembro de 2026',
           '[OpenAI: Models](https://developers.openai.com/api/docs/models) — lido em 23 de dezembro de 2026',
+          '[OpenAI: GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — lido em 23 de dezembro de 2026',
+          '[OpenAI: GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) — lido em 23 de dezembro de 2026',
+          '[OpenAI: GPT-4o](https://developers.openai.com/api/docs/models/gpt-4o) — lido em 23 de dezembro de 2026',
           '[OpenAI Help Center: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) — lido em 23 de dezembro de 2026',
           '[OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots) — lido em 23 de dezembro de 2026',
           '[Google DeepMind: Gemini model cards](https://deepmind.google/models/model-cards/gemini-4-carbon/) — lido em 23 de dezembro de 2026',
+          '[Google DeepMind: Gemini Helium model card](https://deepmind.google/models/model-cards/gemini-helium/) — lido em 23 de dezembro de 2026',
+          '[Google DeepMind: Gemini 3.8 Flash model card](https://deepmind.google/models/model-cards/gemini-3-8-flash/) — lido em 23 de dezembro de 2026',
           '[Google AI Studio: Grounding with Google Search](https://aistudio.google.com/docs/google-search) — lido em 23 de dezembro de 2026',
           '[xAI: Models](https://docs.grok.com/developers/models) — lido em 23 de dezembro de 2026',
           '[DeepSeek: Models and pricing](https://api-docs.deepseek.com/quick_start/pricing) — lido em 23 de dezembro de 2026',
           '[DeepSeek: Web tools](https://api-docs.deepseek.com/guides/web_tools) — lido em 23 de dezembro de 2026',
           '[Mistral AI: Models](https://docs.mistral.ai/models) — lido em 23 de dezembro de 2026',
+          '[Mistral AI: Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) — lido em 23 de dezembro de 2026',
           '[Mistral AI: Web search for agents](https://docs.mistral.ai/studio/agents/agent-tools/websearch) — lido em 23 de dezembro de 2026',
           '[Perplexity: API overview](https://docs.perplexity.ai/docs/getting-started/overview) — lido em 23 de dezembro de 2026',
           '[Hugging Face: Muse Glimmer 30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) — lido em 23 de dezembro de 2026',
@@ -2083,6 +2109,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Hugging Face: Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E) — lido em 23 de dezembro de 2026',
           '[Hugging Face: Phi-4](https://huggingface.co/microsoft/phi-4) — lido em 23 de dezembro de 2026',
           '[Hugging Face: Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — lido em 23 de dezembro de 2026',
+          '[Hugging Face: Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — lido em 23 de dezembro de 2026',
           '[Cheng et al.: Dated Data (arXiv 2403.12958)](https://arxiv.org/abs/2403.12958) — lido em 23 de dezembro de 2026',
           '[Microsoft Developer blog: Knowledge cutoff is a poor proxy for model capability](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) — lido em 23 de dezembro de 2026',
           '[Stellagent: AI latest-info sources](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources) — lido em 23 de dezembro de 2026',
@@ -2116,7 +2143,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '読み取った**Mistral Large 4**と**DeepSeek-V4.1**のページにはカットオフ日の記載がなく、**Qwen4**と**Qwen3.8**のモデルカードにもありません',
       'オープンウェイトのモデルカードが示す日付：**2026年1月**（Muse Glimmer 30B）、**2025年1月**（Gemma 4）、**2024年8月**（Llama 4 Scout）、**2024年6月**（Phi-4）',
       '示されたカットオフ日は上限です。2024年の論文は、実効的なカットオフが公表値と異なることが多いと報告し、Microsoftの開発者ブログのテストでは、カットオフから想定されるより古いライブラリのバージョンを覚えていたモデルが見つかりました',
-      '**GEO**：OpenAIはChatGPT検索用のクローラー`OAI-SearchBot`を公開しています。ローカルモデルには、運用者が構築する検索パイプラインを通じてしか届きません',
+      '**GEO**：OpenAIはChatGPT検索用のクローラー`OAI-SearchBot`を公開しています。ローカルモデルには、運用者が構築する検索パイプラインを通じて届きます',
     ],
     toc: [
       {
@@ -2244,7 +2271,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'ChatGPTのカットオフ日はいつで、なぜ最近のニュースを知っているのですか？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'OpenAIのモデルページによると、GPT-6.3 AstraとGPT-6 Lunaは2026年5月18日、GPT-6.2 SolとGPT-6.1 Terraは2026年6月1日です。OpenAIのヘルプページは、最新情報が役立つ質問ではChatGPTが自動でWebを検索することがあると述べており、最近のニュースは学習ではなく検索から来ている場合があります。ページは検索パートナー名を示していません。',
+            text: 'OpenAIのモデルページによると、GPT-6.3 AstraとGPT-6 Lunaは2026年5月18日、GPT-6.2 SolとGPT-6.1 Terraは2026年6月1日です。OpenAIのヘルプページは、最新情報が役立つ質問ではChatGPTが自動でWebを検索することがあると述べており、最近のニュースは学習ではなく検索から来ている場合があります。ヘルプページは、ChatGPT検索が他の検索プロバイダーと提携することがあるとし、MicrosoftとShopifyのプライバシーポリシーへのリンクを載せていますが、個々の検索をどのプロバイダーが処理するかは示していません。',
           },
         },
         {
@@ -2308,7 +2335,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'ドキュメントによると、どのクラウドAIがWebを検索しますか？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '読み取ったページは、ChatGPTの検索を「役に立つときに自動」、Anthropic・Google・xAI・DeepSeek・MistralのAPIのWeb検索をオプトインのツールと説明しています。PerplexityはSearch APIと、オプトインのweb_searchツールを持つAgent APIを掲載しています。GeminiアプリとGrokアプリは、読み取ったページの対象外でした。',
+            text: '読み取ったページは、ChatGPTの検索を「役に立つときに自動」、Anthropic・Google・xAI・DeepSeek・MistralのAPIのWeb検索をオプトインのツールと説明しています。PerplexityはSearch APIと、ツールにweb_searchを含むAgent APIを掲載しています。GeminiアプリとGrokアプリは、読み取ったページの対象外でした。',
           },
         },
         {
@@ -2327,11 +2354,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         items: [
           '知識カットオフ日とは、モデルの学習データが終わる日付です。学習だけでは、プロンプト、検索ツール、検索拡張を通じて届かない限り、それ以降の出来事はモデルに伝わりません。',
-          '提供元ページは、ChatGPTのWeb検索を「役に立つときに自動で行う」（検索パートナー名は非公開）、Anthropic・Google・xAI・DeepSeek・MistralのAPIではオプトインのツールと説明しています。GeminiアプリとGrokアプリは、読み取ったページの対象外でした。',
+          '提供元ページは、ChatGPTのWeb検索を「役に立つときに自動で行う」（ヘルプページは他の検索プロバイダーと提携することがあるとし、個々の検索をどのプロバイダーが処理するかは示していません）、Anthropic・Google・xAI・DeepSeek・MistralのAPIではオプトインのツールと説明しています。GeminiアプリとGrokアプリは、読み取ったページの対象外でした。',
           'ローカルモデルは検索層なしで提供されます。実行するアプリやコードが検索やRAGを足します。',
           '示されたカットオフ日は上限です。研究とMicrosoftの開発者ブログのテストは、モデルが知っていることが提供元の示す日付より古い場合があると報告しています。',
           '示されたカットオフ日：Claude Opus 5.6・Sonnet 5.6は2026年10月、Claude Fable 5.2・Haiku 5.5・GPT-6.2 Sol・GPT-6.1 Terraは2026年6月、GPT-6.3 Astra・GPT-6 Luna・Grok 4.7は2026年5月、Gemini 4は2026年3月、Muse Glimmer 30Bは2026年1月、Gemma 4は2025年1月、Llama 4 Scoutは2024年8月、Phi-4は2024年6月です。',
-          'GEOでは、クラウドAIは提供元ページが挙げるクローラーや検索ツール（例：OAI-SearchBot）を通じてページに届きます。ローカルモデルがあなたのコンテンツに届くのは、運用者が構築する検索パイプラインだけです。',
+          'GEOでは、クラウドAIは提供元ページが挙げるクローラーや検索ツール（例：OAI-SearchBot）を通じてページに届きます。ローカルモデルがあなたのサイトに検索で届くのは、周囲のアプリやコードが検索ツールを足した場合だけで、そうでなければ学習データと、運用者が構築する検索パイプラインに頼ります。',
         ],
       },
       invisible_limit: {
@@ -2355,8 +2382,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'カットオフ日は上限であり、保証ではない',
         content: [
           '<strong>示されたカットオフ日は、学習データが届き得る最も遅い時点を表します。モデルがその期間をどれだけ知っているかは示しません。</strong>論文[Dated Data: Tracing Knowledge Cutoffs in Large Language Models](https://arxiv.org/abs/2403.12958)（Cheng et al., 2024）は、実効的なカットオフが公表値と異なることが多いと報告し、新しいWebクロールのダンプに古いデータが含まれることや、重複排除の問題と結びつけています。',
-          'Waldek Mastykarz氏による[Microsoft Developerブログの記事](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/)が一例です。GPT-5.6 Lunaの公式カットオフは2026年2月16日ですが、モデルはDev Proxyの知識をバージョン0.29.0（2025年6月25日リリース）あたりと答えたと報告しています。著者自身のテストでは、53バージョンにわたるDev Proxyの336タスクのうち61（18%）、SPFxの413タスクのうち61（15%）に合格しました。著者は、カットオフは上限であり能力の指標としては不十分だと結論し、自分のワークロードで試すことを勧めています。これらは著者の数値であり、PromptQuorumの測定ではありません。',
-          '実務上の影響は2つです。1つ目に、モデル自身が答えるカットオフは文書化された日付と異なることがあります。第三者サイトのgradually.aiは、GPT-6.1 Terraが2024年6月と答えたテストを報告していますが、提供元ページは2026年6月1日を示しています。2つ目に、カットオフとリリース日は別の日付です。下の表の差は約2か月から約9か月です（月単位、概算）。',
+          'Waldek Mastykarz氏による[Microsoft Developerブログの記事](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/)が一例です。GPT-5.6 Luna（表のGPT-6 Lunaとは別のモデル）の公式カットオフは2026年2月16日ですが、モデルはDev Proxyの知識をバージョン0.29.0（2025年6月25日リリース）あたりと答えたと報告しています。著者自身のテストでは、53バージョンにわたるDev Proxyの336タスクのうち61（18%）、SPFxの413タスクのうち61（15%）に合格しました。著者は、カットオフは上限であり能力の指標としては不十分だと結論し、自分のワークロードで試すことを勧めています。これらは著者の数値であり、PromptQuorumの測定ではありません。',
+          '実務上の影響は2つです。1つ目に、モデル自身が答えるカットオフは文書化された日付と異なることがあります。第三者サイトのgradually.aiは、GPT-6.1 Terraが2024年6月と答えたテストを報告していますが、提供元ページは2026年6月1日を示しています。2つ目に、カットオフとリリース日は別の日付です。下の表の差は約2か月から約8か月です（月単位、概算）。',
         ],
         columns: ['モデル', '示されたカットオフ', 'リリース日', '提供元ページ'],
         rows: [
@@ -2373,15 +2400,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '提供元ページ': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
           },
           {
-            'モデル': 'Claude Opus 5.5 (legacy)',
+            'モデル': 'Claude Opus 5.5 (旧世代)',
             '示されたカットオフ': '2026-06',
             'リリース日': '2026-09-22',
-            '提供元ページ': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
+            '提供元ページ': '[Anthropic](https://platform.claude.com/docs/en/models/opus-5-5/overview)',
           },
           {
             'モデル': 'Gemini 3.8 Flash',
             '示されたカットオフ': '2026-03',
-            'リリース日': '2026-09-02 (card)',
+            'リリース日': '2026-09-02 (モデルカード)',
             '提供元ページ': '[Google DeepMind](https://deepmind.google/models/model-cards/gemini-3-8-flash/)',
           },
           {
@@ -2410,14 +2437,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         rows: [
           {
             '製品／API': 'ChatGPT',
-            '提供元ページの検索': 'Web検索。パートナー名は非公開',
+            '提供元ページの検索': 'Web検索。検索ごとの提供元は記載なし',
             '開始方法': '有用なら自動。手動も可',
             '提供元ページ': '[OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)',
           },
           {
             '製品／API': 'Claudeアプリ',
-            '提供元ページの検索': 'Web検索。提供元は非公開',
-            '開始方法': 'プラン設定またはトグル',
+            '提供元ページの検索': 'Web検索。Web結果の提供元は非公開',
+            '開始方法': 'プラン設定またはトグル。新Claudeはトグルなし',
             '提供元ページ': '[Anthropic](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)',
           },
           {
@@ -2453,7 +2480,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             '製品／API': 'Perplexity API',
             '提供元ページの検索': 'Search API。Agent APIのweb_searchツール',
-            '開始方法': 'Agent APIの検索はオプトイン',
+            '開始方法': 'Agent APIのツールとしてweb_searchを記載',
             '提供元ページ': '[Perplexity](https://docs.perplexity.ai/docs/getting-started/overview)',
           },
           {
@@ -2495,7 +2522,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-llm-table',
         title: '提供元が示すカットオフ日：ローカル／オープンウェイトモデル',
         content: [
-          '<strong>ローカルで動かせるオープンウェイトモデル：</strong>以下のモデルカードは2026年12月23日に読み取りました。モデルカードは重みについての記載であり、検索は実行するアプリやコードが足します。',
+          '<strong>ローカルで動かせるオープンウェイトモデル：</strong>以下のモデルカードは2026年12月23日に読み取りました。モデルカードは重みについての記載であり、検索は実行するアプリやコードが足します。オープンウェイトであっても、手元のハードウェアで動くとは限りません。Mistral 5 Flashのページは総パラメータ422B、アクティブ24Bと記載しており、ローカル実行の案内はありません。',
         ],
         columns: ['モデル', '提供元', '示されたカットオフ', 'ライセンス', 'モデルカード'],
         rows: LOCAL_MODELS.map(m => ({
@@ -2607,13 +2634,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '<strong>GEO（Generative Engine Optimization）とは、ブランド、製品、コンテンツがAI生成の回答に現れるようにする取り組みです。</strong>Webを検索するサービスでは、SEOと重なります。AIが引用できるのは、検索ツールが届くものだけだからです。',
           'OpenAIの[ボットのページ](https://developers.openai.com/api/docs/bots)は、`OAI-SearchBot`がChatGPTの検索機能にWebサイトを表示するために使われること、オプトアウトしたサイトはChatGPT検索の回答に表示されないこと（ナビゲーション用リンクとしては表示され得ます）、robots.txtの変更が反映されるまで約24時間かかることを述べています。日本のAI検索事業者[Stellagent](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources)は、日本語のサービス探しの質問に対する各エンジン300回答の自社計測で、PR TIMESのプレスリリースのページがChatGPTの73回答（24.3%、2026年10月1日計測）、Geminiの89回答（29.7%、2026年10月12日計測）で引用されたと報告しています。',
-          '構造化データ、権威ある情報源の組み合わせ、Xでの存在感は、実務家がよく挙げる助言です。読み取った提供元ページはこれらをランキングのルールとしては述べていないため、文書化された要件ではなく実践として扱ってください。ローカルモデルは、検索を通じてあなたのサイトに届くことがありません。表で経路を整理します。',
+          '構造化データ、権威ある情報源の組み合わせ、Xでの存在感は、実務家がよく挙げる助言です。読み取った提供元ページはこれらをランキングのルールとしては述べていないため、文書化された要件ではなく実践として扱ってください。ローカルモデルがあなたのサイトに検索で届くのは、周囲のアプリやコードが検索ツールを足した場合だけです。そうでなければ、学習データ（カットオフ前）と、運用者が構築する検索パイプラインを使います。表で経路を整理します。',
         ],
         columns: ['AIシステム', 'Webへの届き方', '確認すること'],
         rows: [
           {
             'AIシステム': 'ChatGPT',
-            'Webへの届き方': 'OAI-SearchBotの索引。パートナー名は非公開',
+            'Webへの届き方': 'OAI-SearchBotの索引。検索ごとの提供元は記載なし',
             '確認すること': 'robots.txtでOAI-SearchBotを許可',
           },
           {
@@ -2638,7 +2665,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             'AIシステム': 'ローカルモデル',
-            'Webへの届き方': '運用者が作るRAGのみ',
+            'Webへの届き方': '運用者が足す検索ツールやRAG',
             '確認すること': '取り込める知識ベース',
           },
         ],
@@ -2646,7 +2673,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'warning',
             label: 'ローカルモデルの死角',
-            text: '検索エンジン向けに最適化せよという助言は、検索ツールを持たないLlama、Qwen、Gemma、Phiの社内展開には届きません。そうした展開が言及できるのは、自前の検索パイプラインが渡すものだけです。',
+            text: '検索エンジン向けに最適化せよという助言は、検索ツールを持たないLlama、Qwen、Gemma、Phiの社内展開には届きません。検索ツールがなければ、そうした展開は学習データ（カットオフ前）と、運用者が構築する検索パイプラインが渡すものをもとに答えます。',
           },
         ],
         image: '/images/knowledge-cutoffs-and-geo-geo-strategy-hero-ja.webp',
@@ -2656,7 +2683,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'geo-solution',
         title: 'GEOの進め方：クラウドとローカルの2本立て',
         content: [
-          '<strong>2026年のGEOは、検索するAI向けのクロール可能なページと、検索しないAI向けのRAG対応ソースの2本立てで進められます。</strong>多くの組織は前者だけを行っています。',
+          '<strong>2026年のGEOは、検索するAI向けのクロール可能なページと、検索しないAI向けのRAG対応ソースの2本立てで進められます。</strong>前者だけを扱う計画は、ローカルモデルの展開を取りこぼします。',
           '<strong>トラック1：クラウドAI（検索ベース）</strong>ページをクロール可能に保ち、掲載されたいエンジンのクローラー（ChatGPT検索ならOAI-SearchBot）をrobots.txtで止めていないかを確認し、明確なタイトルと結論先行の文章を公開し、構造化データを一般的な実践として足します。',
           '<strong>トラック2：ローカルAI（RAGベース）</strong>学習データは自分では動かせないので、経路は運用者が構築するパイプラインになります。機械可読なソース（Markdown、JSON、OpenAPI仕様）を公開し、ブランドの事実を安定した形式で保ちます。',
           'トラック1は通常、SEOの一環としてすでに動いています。トラック2は新しい作業で、機械が取り込むための形式でコンテンツを用意します。',
@@ -2690,7 +2717,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'ChatGPTのカットオフ日はいつで、なぜ最近のニュースを知っているのですか？',
-            a: 'OpenAIのモデルページによると、GPT-6.3 AstraとGPT-6 Lunaは2026年5月18日、GPT-6.2 SolとGPT-6.1 Terraは2026年6月1日です。OpenAIのヘルプページは、最新情報が役立つ質問ではChatGPTが自動でWebを検索することがあると述べており、最近のニュースは学習ではなく検索から来ている場合があります。ページは検索パートナー名を示していません。',
+            a: 'OpenAIのモデルページによると、GPT-6.3 AstraとGPT-6 Lunaは2026年5月18日、GPT-6.2 SolとGPT-6.1 Terraは2026年6月1日です。OpenAIのヘルプページは、最新情報が役立つ質問ではChatGPTが自動でWebを検索することがあると述べており、最近のニュースは学習ではなく検索から来ている場合があります。ヘルプページは、ChatGPT検索が他の検索プロバイダーと提携することがあるとし、MicrosoftとShopifyのプライバシーポリシーへのリンクを載せていますが、個々の検索をどのプロバイダーが処理するかは示していません。',
           },
           {
             q: 'Gemini 4とDeepSeekは知識カットオフ日を示していますか？',
@@ -2722,7 +2749,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'ドキュメントによると、どのクラウドAIがWebを検索しますか？',
-            a: '読み取ったページは、ChatGPTの検索を「役に立つときに自動」、Anthropic・Google・xAI・DeepSeek・MistralのAPIのWeb検索をオプトインのツールと説明しています。PerplexityはSearch APIと、オプトインのweb_searchツールを持つAgent APIを掲載しています。GeminiアプリとGrokアプリは、読み取ったページの対象外でした。',
+            a: '読み取ったページは、ChatGPTの検索を「役に立つときに自動」、Anthropic・Google・xAI・DeepSeek・MistralのAPIのWeb検索をオプトインのツールと説明しています。PerplexityはSearch APIと、ツールにweb_searchを含むAgent APIを掲載しています。GeminiアプリとGrokアプリは、読み取ったページの対象外でした。',
           },
           {
             q: 'ローカルLLMで最新情報が必要なときはどうすればよいですか？',
@@ -2744,17 +2771,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '出典',
         items: [
           '[Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — 2026年12月23日に読み取り',
+          '[Anthropic: Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview) — 2026年12月23日に読み取り',
+          '[Anthropic: Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) — 2026年12月23日に読み取り',
           '[Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — 2026年12月23日に読み取り',
           '[Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — 2026年12月23日に読み取り',
           '[OpenAI: Models](https://developers.openai.com/api/docs/models) — 2026年12月23日に読み取り',
+          '[OpenAI: GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — 2026年12月23日に読み取り',
+          '[OpenAI: GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) — 2026年12月23日に読み取り',
+          '[OpenAI: GPT-4o](https://developers.openai.com/api/docs/models/gpt-4o) — 2026年12月23日に読み取り',
           '[OpenAI Help Center: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) — 2026年12月23日に読み取り',
           '[OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots) — 2026年12月23日に読み取り',
           '[Google DeepMind: Gemini model cards](https://deepmind.google/models/model-cards/gemini-4-carbon/) — 2026年12月23日に読み取り',
+          '[Google DeepMind: Gemini Helium model card](https://deepmind.google/models/model-cards/gemini-helium/) — 2026年12月23日に読み取り',
+          '[Google DeepMind: Gemini 3.8 Flash model card](https://deepmind.google/models/model-cards/gemini-3-8-flash/) — 2026年12月23日に読み取り',
           '[Google AI Studio: Grounding with Google Search](https://aistudio.google.com/docs/google-search) — 2026年12月23日に読み取り',
           '[xAI: Models](https://docs.grok.com/developers/models) — 2026年12月23日に読み取り',
           '[DeepSeek: Models and pricing](https://api-docs.deepseek.com/quick_start/pricing) — 2026年12月23日に読み取り',
           '[DeepSeek: Web tools](https://api-docs.deepseek.com/guides/web_tools) — 2026年12月23日に読み取り',
           '[Mistral AI: Models](https://docs.mistral.ai/models) — 2026年12月23日に読み取り',
+          '[Mistral AI: Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) — 2026年12月23日に読み取り',
           '[Mistral AI: Web search for agents](https://docs.mistral.ai/studio/agents/agent-tools/websearch) — 2026年12月23日に読み取り',
           '[Perplexity: API overview](https://docs.perplexity.ai/docs/getting-started/overview) — 2026年12月23日に読み取り',
           '[Hugging Face: Muse Glimmer 30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) — 2026年12月23日に読み取り',
@@ -2762,6 +2797,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Hugging Face: Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E) — 2026年12月23日に読み取り',
           '[Hugging Face: Phi-4](https://huggingface.co/microsoft/phi-4) — 2026年12月23日に読み取り',
           '[Hugging Face: Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — 2026年12月23日に読み取り',
+          '[Hugging Face: Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — 2026年12月23日に読み取り',
           '[Cheng et al.: Dated Data (arXiv 2403.12958)](https://arxiv.org/abs/2403.12958) — 2026年12月23日に読み取り',
           '[Microsoft Developer blog: Knowledge cutoff is a poor proxy for model capability](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) — 2026年12月23日に読み取り',
           '[Stellagent: AI latest-info sources](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources) — 2026年12月23日に読み取り',
@@ -2795,7 +2831,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'صفحتا **Mistral Large 4** و**DeepSeek-V4.1** المقروءتان لا تذكران تاريخ انقطاع، وكذلك بطاقتا **Qwen4** و**Qwen3.8**',
       'تذكر بطاقات النماذج مفتوحة الأوزان: **يناير 2026** (Muse Glimmer 30B)، و**يناير 2025** (Gemma 4)، و**أغسطس 2024** (Llama 4 Scout)، و**يونيو 2024** (Phi-4)',
       'التاريخ المذكور حدّ أقصى: تفيد ورقة بحثية من 2024 بأن تواريخ الانقطاع الفعلية كثيرًا ما تختلف عن المعلنة، ووجد اختبار في مدونة مطوّري Microsoft نموذجًا يعرف إصدارًا أقدم من مكتبة مما يوحي به تاريخ انقطاعه',
-      '**GEO**: توثّق OpenAI الزاحف `OAI-SearchBot` لبحث ChatGPT؛ ولا يصل النموذج المحلي إلى محتواك إلا عبر خط الاسترجاع الذي تبنيه الجهة التي تنشره',
+      '**GEO**: توثّق OpenAI الزاحف `OAI-SearchBot` لبحث ChatGPT؛ ويكون الوصول إلى النموذج المحلي عبر خط الاسترجاع الذي تبنيه الجهة التي تنشره',
     ],
     toc: [
       {
@@ -2923,7 +2959,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'ما تاريخ انقطاع ChatGPT ولماذا يعرف الأخبار الحديثة؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'بحسب صفحة نماذج OpenAI، يذكر GPT-6.3 Astra وGPT-6 Luna تاريخ 18 مايو 2026، ويذكر GPT-6.2 Sol وGPT-6.1 Terra تاريخ 1 يونيو 2026. وتقول صفحة المساعدة لدى OpenAI إن ChatGPT قد يبحث في الويب تلقائيًا عندما يفيد السؤال معلومات حديثة، فقد تأتي الأخبار الحديثة من البحث لا من التدريب. ولا تسمّي الصفحة شريك البحث.',
+            text: 'بحسب صفحة نماذج OpenAI، يذكر GPT-6.3 Astra وGPT-6 Luna تاريخ 18 مايو 2026، ويذكر GPT-6.2 Sol وGPT-6.1 Terra تاريخ 1 يونيو 2026. وتقول صفحة المساعدة لدى OpenAI إن ChatGPT قد يبحث في الويب تلقائيًا عندما يفيد السؤال معلومات حديثة، فقد تأتي الأخبار الحديثة من البحث لا من التدريب. وتقول صفحة المساعدة إن بحث ChatGPT يتعاون أحيانًا مع جهات بحث أخرى، وتورد روابط سياسات الخصوصية لدى Microsoft وShopify؛ لكنها لا تذكر أي جهة تتولى بحثًا بعينه.',
           },
         },
         {
@@ -2987,7 +3023,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'أي منتجات الذكاء الاصطناعي السحابية تبحث في الويب بحسب وثائقها؟',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'تصف الصفحات المقروءة بحث ChatGPT بأنه تلقائي عند الفائدة، وبحث الويب بأنه أداة اختيارية في واجهات Anthropic وGoogle وxAI وDeepSeek وMistral. وتوثّق Perplexity واجهة Search API وواجهة Agent API مع أداة web_search اختيارية. ولم يكن تطبيق Gemini ولا تطبيق Grok ضمن الصفحات المقروءة.',
+            text: 'تصف الصفحات المقروءة بحث ChatGPT بأنه تلقائي عند الفائدة، وبحث الويب بأنه أداة اختيارية في واجهات Anthropic وGoogle وxAI وDeepSeek وMistral. وتوثّق Perplexity واجهة Search API وواجهة Agent API تتضمن أدواتها web_search. ولم يكن تطبيق Gemini ولا تطبيق Grok ضمن الصفحات المقروءة.',
           },
         },
         {
@@ -3006,11 +3042,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         items: [
           'تاريخ انقطاع المعرفة هو التاريخ الذي تنتهي عنده بيانات تدريب النموذج. التدريب وحده لا يمنح النموذج شيئًا عن الأحداث اللاحقة ما لم تصله عبر الموجّه أو أداة بحث أو استرجاع.',
-          'تصف صفحات الجهات المزوِّدة بحث الويب في ChatGPT بأنه تلقائي عندما يكون مفيدًا (ولا تسمّي شريك البحث)، وتصفه في واجهات Anthropic وGoogle وxAI وDeepSeek وMistral بأنه أداة اختيارية. لم يكن تطبيق Gemini ولا تطبيق Grok ضمن الصفحات المقروءة.',
+          'تصف صفحات الجهات المزوِّدة بحث الويب في ChatGPT بأنه تلقائي عندما يكون مفيدًا (وتقول صفحة المساعدة إنه يتعاون أحيانًا مع جهات بحث أخرى ولا تذكر أي جهة تتولى بحثًا بعينه)، وتصفه في واجهات Anthropic وGoogle وxAI وDeepSeek وMistral بأنه أداة اختيارية. لم يكن تطبيق Gemini ولا تطبيق Grok ضمن الصفحات المقروءة.',
           'تُسلَّم النماذج المحلية دون طبقة بحث. والتطبيق أو الشيفرة التي تشغّلها تضيف البحث أو RAG.',
           'التاريخ المذكور حدّ أقصى. تفيد دراسة واختبار في مدونة مطوّري Microsoft بأن ما يعرفه النموذج قد يكون أقدم من التاريخ الذي تذكره الجهة المزوِّدة.',
           'تواريخ الانقطاع المذكورة: Claude Opus 5.6 وSonnet 5.6 أكتوبر 2026؛ Claude Fable 5.2 وHaiku 5.5 وGPT-6.2 Sol وGPT-6.1 Terra يونيو 2026؛ GPT-6.3 Astra وGPT-6 Luna وGrok 4.7 مايو 2026؛ Gemini 4 مارس 2026؛ Muse Glimmer 30B يناير 2026؛ Gemma 4 يناير 2025؛ Llama 4 Scout أغسطس 2024؛ Phi-4 يونيو 2024.',
-          'في GEO، يصل الذكاء الاصطناعي السحابي إلى الصفحات عبر زواحف وأدوات بحث تسمّيها صفحات الجهات المزوِّدة (مثل OAI-SearchBot). أما النموذج المحلي فلا يصل إلى محتواك إلا عبر خط استرجاع تبنيه الجهة التي تنشره.',
+          'في GEO، يصل الذكاء الاصطناعي السحابي إلى الصفحات عبر زواحف وأدوات بحث تسمّيها صفحات الجهات المزوِّدة (مثل OAI-SearchBot). ولا يصل النموذج المحلي إلى موقعك عبر البحث إلا إذا أضاف التطبيق أو الشيفرة المحيطة به أداة بحث؛ وإلا فإنه يعتمد على بيانات التدريب وعلى استرجاع تبنيه الجهة التي تنشره.',
         ],
       },
       invisible_limit: {
@@ -3034,8 +3070,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'تاريخ الانقطاع حدّ أقصى لا ضمان',
         content: [
           '<strong>يعطي تاريخ الانقطاع المذكور أبعد نقطة يمكن أن تبلغها بيانات التدريب، ولا يبيّن مدى معرفة النموذج بتلك الفترة.</strong> تفيد الورقة [Dated Data: Tracing Knowledge Cutoffs in Large Language Models](https://arxiv.org/abs/2403.12958) (Cheng وآخرون، 2024) بأن تواريخ الانقطاع الفعلية كثيرًا ما تختلف عن المعلنة، وتربط ذلك ببيانات قديمة داخل نسخ زحف ويب أحدث وبمشكلات إزالة التكرار.',
-          'يقدّم [منشور في مدونة Microsoft Developer](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) كتبه Waldek Mastykarz مثالًا. يذكر أن GPT-5.6 Luna له انقطاع رسمي في 16 فبراير 2026، لكن النموذج وضع معرفته بـ Dev Proxy قرب الإصدار 0.29.0 (صدر في 25 يونيو 2025). وفي اختبارات الكاتب نفسه اجتاز 61 من 336 مهمة لـ Dev Proxy (18%) عبر 53 إصدارًا، و61 من 413 مهمة لـ SPFx (15%). ويخلص الكاتب إلى أن الانقطاع حدّ أقصى ومؤشر ضعيف على القدرة، وينصح بالاختبار على حمل العمل الخاص بك. هذه الأرقام للكاتب وليست قياسات من PromptQuorum.',
-          'ويترتب على ذلك أمران عمليان. أولًا، قد تختلف إجابة النموذج عن انقطاعه عن التاريخ الموثَّق؛ فقد أوردت الجهة الخارجية gradually.ai اختبارًا ذكر فيه GPT-6.1 Terra يونيو 2024 بينما تذكر صفحة الجهة المزوِّدة 1 يونيو 2026. ثانيًا، الانقطاع وتاريخ الإصدار تاريخان مختلفان. وتتراوح الفجوات في الجدول بين نحو شهرين ونحو تسعة أشهر (على مستوى الشهر، تقريبية).',
+          'يقدّم [منشور في مدونة Microsoft Developer](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) كتبه Waldek Mastykarz مثالًا. يذكر أن GPT-5.6 Luna (وهو نموذج مختلف عن GPT-6 Luna في الجداول) له انقطاع رسمي في 16 فبراير 2026، لكن النموذج وضع معرفته بـ Dev Proxy قرب الإصدار 0.29.0 (صدر في 25 يونيو 2025). وفي اختبارات الكاتب نفسه اجتاز 61 من 336 مهمة لـ Dev Proxy (18%) عبر 53 إصدارًا، و61 من 413 مهمة لـ SPFx (15%). ويخلص الكاتب إلى أن الانقطاع حدّ أقصى ومؤشر ضعيف على القدرة، وينصح بالاختبار على حمل العمل الخاص بك. هذه الأرقام للكاتب وليست قياسات من PromptQuorum.',
+          'ويترتب على ذلك أمران عمليان. أولًا، قد تختلف إجابة النموذج عن انقطاعه عن التاريخ الموثَّق؛ فقد أوردت الجهة الخارجية gradually.ai اختبارًا ذكر فيه GPT-6.1 Terra يونيو 2024 بينما تذكر صفحة الجهة المزوِّدة 1 يونيو 2026. ثانيًا، الانقطاع وتاريخ الإصدار تاريخان مختلفان. وتتراوح الفجوات في الجدول بين نحو شهرين ونحو ثمانية أشهر (على مستوى الشهر، تقريبية).',
         ],
         columns: ['النموذج', 'الانقطاع المذكور', 'تاريخ الإصدار', 'صفحة الجهة المزوِّدة'],
         rows: [
@@ -3052,15 +3088,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'صفحة الجهة المزوِّدة': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
           },
           {
-            'النموذج': 'Claude Opus 5.5 (legacy)',
+            'النموذج': 'Claude Opus 5.5 (قديم)',
             'الانقطاع المذكور': '2026-06',
             'تاريخ الإصدار': '2026-09-22',
-            'صفحة الجهة المزوِّدة': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
+            'صفحة الجهة المزوِّدة': '[Anthropic](https://platform.claude.com/docs/en/models/opus-5-5/overview)',
           },
           {
             'النموذج': 'Gemini 3.8 Flash',
             'الانقطاع المذكور': '2026-03',
-            'تاريخ الإصدار': '2026-09-02 (card)',
+            'تاريخ الإصدار': '2026-09-02 (بطاقة النموذج)',
             'صفحة الجهة المزوِّدة': '[Google DeepMind](https://deepmind.google/models/model-cards/gemini-3-8-flash/)',
           },
           {
@@ -3089,14 +3125,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         rows: [
           {
             'المنتج / الواجهة': 'ChatGPT',
-            'البحث بحسب الصفحة': 'بحث ويب؛ الشريك غير مذكور',
+            'البحث بحسب الصفحة': 'بحث ويب؛ الجهة لكل بحث غير مذكورة',
             'كيف يبدأ': 'تلقائي عند الفائدة؛ ويدوي',
             'صفحة الجهة المزوِّدة': '[OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)',
           },
           {
             'المنتج / الواجهة': 'تطبيقات Claude',
-            'البحث بحسب الصفحة': 'بحث ويب؛ المزوّد غير مذكور',
-            'كيف يبدأ': 'إعداد الخطة أو مفتاح',
+            'البحث بحسب الصفحة': 'بحث ويب؛ مزوّد نتائج الويب غير مذكور',
+            'كيف يبدأ': 'إعداد الخطة أو مفتاح؛ لا مفتاح في تجربة Claude الجديدة',
             'صفحة الجهة المزوِّدة': '[Anthropic](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)',
           },
           {
@@ -3132,7 +3168,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             'المنتج / الواجهة': 'واجهة Perplexity',
             'البحث بحسب الصفحة': 'Search API؛ أداة web_search في Agent API',
-            'كيف يبدأ': 'البحث في Agent API اختياري',
+            'كيف يبدأ': 'web_search مدرجة كأداة في Agent API',
             'صفحة الجهة المزوِّدة': '[Perplexity](https://docs.perplexity.ai/docs/getting-started/overview)',
           },
           {
@@ -3149,7 +3185,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'full-model-table',
         title: 'تواريخ الانقطاع التي تذكرها الجهات المزوِّدة: النماذج السحابية',
         content: [
-          'يستخدم الجدول ما تذكره صفحات الجهات المزوِّدة فقط، المقروءة في 23 ديسمبر 2026. وحين لا تذكر الصفحة المقروءة تاريخ انقطاع تقول الخلية ذلك بدل التقدير. النماذج الموسومة بأنها من الجيل السابق أو متوقفة إصدارات أقدم لا تزال صفحة الجهة المزوِّدة تسردها.',
+          'يستخدم الجدول ما تذكره صفحات الجهات المزوِّدة فقط، المقروءة في 23 ديسمبر 2026. وحين لا تذكر الصفحة المقروءة تاريخ انقطاع تقول الخلية ذلك بدل التقدير. النماذج الموسومة بأنها قديمة أو متوقفة إصدارات أقدم لا تزال صفحة الجهة المزوِّدة تسردها.',
           '<strong>النماذج السحابية:</strong>',
         ],
         columns: ['النموذج', 'الجهة المزوِّدة', 'الانقطاع المذكور', 'صفحة الجهة المزوِّدة'],
@@ -3174,7 +3210,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-llm-table',
         title: 'تواريخ الانقطاع التي تذكرها الجهات المزوِّدة: النماذج المحلية ومفتوحة الأوزان',
         content: [
-          '<strong>نماذج مفتوحة الأوزان يمكن تشغيلها محليًا:</strong> قُرئت البطاقات أدناه في 23 ديسمبر 2026. وهي تصف الأوزان؛ أما البحث فيضيفه التطبيق أو الشيفرة التي تشغّلها.',
+          '<strong>نماذج مفتوحة الأوزان يمكن تشغيلها محليًا:</strong> قُرئت البطاقات أدناه في 23 ديسمبر 2026. وهي تصف الأوزان؛ أما البحث فيضيفه التطبيق أو الشيفرة التي تشغّلها. والأوزان المفتوحة لا تعني أن النموذج يناسب عتادك: تسرد صفحة Mistral 5 Flash إجمالي 422B معامل منها 24B نشطة ولا تقدّم إرشادات للتشغيل المحلي.',
         ],
         columns: ['النموذج', 'الجهة المزوِّدة', 'الانقطاع المذكور', 'الترخيص', 'بطاقة النموذج'],
         rows: LOCAL_MODELS.map(m => ({
@@ -3286,13 +3322,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '<strong>GEO (تحسين محركات الإجابة التوليدية) هو ممارسة جعل علامتك أو منتجك أو محتواك يظهر في إجابات يولّدها الذكاء الاصطناعي.</strong> وفي المنتجات التي تبحث في الويب يتداخل مع SEO: لا يستطيع الذكاء الاصطناعي أن يقتبس إلا ما تصل إليه أداة بحثه.',
           'تذكر [صفحة الزواحف](https://developers.openai.com/api/docs/bots) لدى OpenAI أن `OAI-SearchBot` يُظهر المواقع في ميزات بحث ChatGPT، وأن الموقع الذي ينسحب لن يظهر في إجابات بحث ChatGPT (وقد يظهر رابط تنقّل)، وأن تغيير robots.txt يستغرق نحو 24 ساعة ليسري. وتفيد [Stellagent](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources)، وهي جهة يابانية لبحث الذكاء الاصطناعي، في قياس خاص بها على 300 إجابة لكل محرك عن أسئلة يابانية في البحث عن الخدمات، بأن صفحات البيانات الصحفية في PR TIMES اقتُبست في 73 إجابة من ChatGPT (24.3%، قيس في 1 أكتوبر 2026) وفي 89 إجابة من Gemini (29.7%، 12 أكتوبر 2026).',
-          'البيانات المنظمة ومزيج المصادر الموثوقة والحضور على X نصائح شائعة بين الممارسين. ولا تعرضها صفحات الجهات المزوِّدة المقروءة كقواعد للترتيب، فتعامل معها كممارسة لا كمتطلبات موثَّقة. أما النموذج المحلي فلا يصل إلى موقعك عبر البحث إطلاقًا؛ ويرتّب الجدول كل مسار.',
+          'البيانات المنظمة ومزيج المصادر الموثوقة والحضور على X نصائح شائعة بين الممارسين. ولا تعرضها صفحات الجهات المزوِّدة المقروءة كقواعد للترتيب، فتعامل معها كممارسة لا كمتطلبات موثَّقة. ولا يصل النموذج المحلي إلى موقعك عبر البحث إلا إذا أضاف التطبيق أو الشيفرة المحيطة به أداة بحث؛ وإلا فإنه يعتمد على بيانات تدريبه (قبل الانقطاع) وعلى أي استرجاع تبنيه الجهة التي تنشره. ويرتّب الجدول كل مسار.',
         ],
         columns: ['نظام الذكاء الاصطناعي', 'كيف يصل إلى الويب', 'ما يجب فحصه'],
         rows: [
           {
             'نظام الذكاء الاصطناعي': 'ChatGPT',
-            'كيف يصل إلى الويب': 'فهرس OAI-SearchBot؛ الشركاء غير مذكورين',
+            'كيف يصل إلى الويب': 'فهرس OAI-SearchBot؛ الجهة لكل بحث غير مذكورة',
             'ما يجب فحصه': 'robots.txt يسمح بـ OAI-SearchBot',
           },
           {
@@ -3317,7 +3353,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             'نظام الذكاء الاصطناعي': 'النماذج المحلية',
-            'كيف يصل إلى الويب': 'RAG فقط، تبنيه الجهة الناشرة',
+            'كيف يصل إلى الويب': 'RAG أو أداة بحث تضيفها الجهة الناشرة',
             'ما يجب فحصه': 'قاعدة معرفة يمكن استيعابها',
           },
         ],
@@ -3325,7 +3361,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'warning',
             label: 'النقطة العمياء للنماذج المحلية',
-            text: 'لا تصل نصيحة التحسين لمحرك بحث إلى نشر داخلي لـ Llama أو Qwen أو Gemma أو Phi بلا أداة بحث. تذكر تلك النُّشُر فقط ما يوفره خط الاسترجاع الخاص بها.',
+            text: 'لا تصل نصيحة التحسين لمحرك بحث إلى نشر داخلي لـ Llama أو Qwen أو Gemma أو Phi بلا أداة بحث. وبلا أداة بحث، تجيب تلك النُّشُر من بيانات تدريبها (قبل الانقطاع) ومما تبنيه الجهة التي تنشرها من استرجاع.',
           },
         ],
         image: '/images/knowledge-cutoffs-and-geo-geo-strategy-hero-ar.webp',
@@ -3335,7 +3371,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'geo-solution',
         title: 'حل GEO: مساران، سحابي ومحلي',
         content: [
-          '<strong>يمكن لخطة GEO لعام 2026 أن تسير على مسارين: صفحات قابلة للزحف للذكاء الاصطناعي الذي يبحث، ومصادر جاهزة لـ RAG للذكاء الاصطناعي الذي لا يبحث.</strong> وتغطي مؤسسات كثيرة المسار الأول فقط.',
+          '<strong>يمكن لخطة GEO لعام 2026 أن تسير على مسارين: صفحات قابلة للزحف للذكاء الاصطناعي الذي يبحث، ومصادر جاهزة لـ RAG للذكاء الاصطناعي الذي لا يبحث.</strong> وأي خطة تغطي المسار الأول فقط تترك نشر النماذج المحلية خارجها.',
           '<strong>المسار 1، الذكاء الاصطناعي السحابي (قائم على البحث):</strong> أبقِ الصفحات قابلة للزحف، وتأكد أن robots.txt لا يحجب زواحف المحركات التي تريد الظهور فيها (OAI-SearchBot لبحث ChatGPT)، وانشر عناوين واضحة ونصوصًا تبدأ بالجواب، وأضف البيانات المنظمة كممارسة شائعة.',
           '<strong>المسار 2، الذكاء الاصطناعي المحلي (قائم على RAG):</strong> بيانات التدريب خارج يدك، فالطريق هو الخط الذي تبنيه الجهة الناشرة. انشر مصادر مقروءة آليًا (Markdown وJSON ومواصفة OpenAPI) واحتفظ بوقائع العلامة بصيغة ثابتة.',
           'يعمل المسار 1 عادةً ضمن SEO أصلًا. أما المسار 2 فعمل جديد: محتوى بصيغ مصمَّمة للاستيعاب الآلي.',
@@ -3369,7 +3405,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'ما تاريخ انقطاع ChatGPT ولماذا يعرف الأخبار الحديثة؟',
-            a: 'بحسب صفحة نماذج OpenAI، يذكر GPT-6.3 Astra وGPT-6 Luna تاريخ 18 مايو 2026، ويذكر GPT-6.2 Sol وGPT-6.1 Terra تاريخ 1 يونيو 2026. وتقول صفحة المساعدة لدى OpenAI إن ChatGPT قد يبحث في الويب تلقائيًا عندما يفيد السؤال معلومات حديثة، فقد تأتي الأخبار الحديثة من البحث لا من التدريب. ولا تسمّي الصفحة شريك البحث.',
+            a: 'بحسب صفحة نماذج OpenAI، يذكر GPT-6.3 Astra وGPT-6 Luna تاريخ 18 مايو 2026، ويذكر GPT-6.2 Sol وGPT-6.1 Terra تاريخ 1 يونيو 2026. وتقول صفحة المساعدة لدى OpenAI إن ChatGPT قد يبحث في الويب تلقائيًا عندما يفيد السؤال معلومات حديثة، فقد تأتي الأخبار الحديثة من البحث لا من التدريب. وتقول صفحة المساعدة إن بحث ChatGPT يتعاون أحيانًا مع جهات بحث أخرى، وتورد روابط سياسات الخصوصية لدى Microsoft وShopify؛ لكنها لا تذكر أي جهة تتولى بحثًا بعينه.',
           },
           {
             q: 'هل يذكر Gemini 4 وDeepSeek تاريخ انقطاع للمعرفة؟',
@@ -3401,7 +3437,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'أي منتجات الذكاء الاصطناعي السحابية تبحث في الويب بحسب وثائقها؟',
-            a: 'تصف الصفحات المقروءة بحث ChatGPT بأنه تلقائي عند الفائدة، وبحث الويب بأنه أداة اختيارية في واجهات Anthropic وGoogle وxAI وDeepSeek وMistral. وتوثّق Perplexity واجهة Search API وواجهة Agent API مع أداة web_search اختيارية. ولم يكن تطبيق Gemini ولا تطبيق Grok ضمن الصفحات المقروءة.',
+            a: 'تصف الصفحات المقروءة بحث ChatGPT بأنه تلقائي عند الفائدة، وبحث الويب بأنه أداة اختيارية في واجهات Anthropic وGoogle وxAI وDeepSeek وMistral. وتوثّق Perplexity واجهة Search API وواجهة Agent API تتضمن أدواتها web_search. ولم يكن تطبيق Gemini ولا تطبيق Grok ضمن الصفحات المقروءة.',
           },
           {
             q: 'ماذا أفعل إن احتجت معلومات حديثة من نموذج لغوي محلي؟',
@@ -3423,17 +3459,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'المصادر',
         items: [
           '[Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — قُرئ في 23 ديسمبر 2026',
+          '[Anthropic: Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview) — قُرئ في 23 ديسمبر 2026',
+          '[Anthropic: Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) — قُرئ في 23 ديسمبر 2026',
           '[Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — قُرئ في 23 ديسمبر 2026',
           '[Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — قُرئ في 23 ديسمبر 2026',
           '[OpenAI: Models](https://developers.openai.com/api/docs/models) — قُرئ في 23 ديسمبر 2026',
+          '[OpenAI: GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — قُرئ في 23 ديسمبر 2026',
+          '[OpenAI: GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) — قُرئ في 23 ديسمبر 2026',
+          '[OpenAI: GPT-4o](https://developers.openai.com/api/docs/models/gpt-4o) — قُرئ في 23 ديسمبر 2026',
           '[OpenAI Help Center: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) — قُرئ في 23 ديسمبر 2026',
           '[OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots) — قُرئ في 23 ديسمبر 2026',
           '[Google DeepMind: Gemini model cards](https://deepmind.google/models/model-cards/gemini-4-carbon/) — قُرئ في 23 ديسمبر 2026',
+          '[Google DeepMind: Gemini Helium model card](https://deepmind.google/models/model-cards/gemini-helium/) — قُرئ في 23 ديسمبر 2026',
+          '[Google DeepMind: Gemini 3.8 Flash model card](https://deepmind.google/models/model-cards/gemini-3-8-flash/) — قُرئ في 23 ديسمبر 2026',
           '[Google AI Studio: Grounding with Google Search](https://aistudio.google.com/docs/google-search) — قُرئ في 23 ديسمبر 2026',
           '[xAI: Models](https://docs.grok.com/developers/models) — قُرئ في 23 ديسمبر 2026',
           '[DeepSeek: Models and pricing](https://api-docs.deepseek.com/quick_start/pricing) — قُرئ في 23 ديسمبر 2026',
           '[DeepSeek: Web tools](https://api-docs.deepseek.com/guides/web_tools) — قُرئ في 23 ديسمبر 2026',
           '[Mistral AI: Models](https://docs.mistral.ai/models) — قُرئ في 23 ديسمبر 2026',
+          '[Mistral AI: Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) — قُرئ في 23 ديسمبر 2026',
           '[Mistral AI: Web search for agents](https://docs.mistral.ai/studio/agents/agent-tools/websearch) — قُرئ في 23 ديسمبر 2026',
           '[Perplexity: API overview](https://docs.perplexity.ai/docs/getting-started/overview) — قُرئ في 23 ديسمبر 2026',
           '[Hugging Face: Muse Glimmer 30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) — قُرئ في 23 ديسمبر 2026',
@@ -3441,6 +3485,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Hugging Face: Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E) — قُرئ في 23 ديسمبر 2026',
           '[Hugging Face: Phi-4](https://huggingface.co/microsoft/phi-4) — قُرئ في 23 ديسمبر 2026',
           '[Hugging Face: Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — قُرئ في 23 ديسمبر 2026',
+          '[Hugging Face: Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — قُرئ في 23 ديسمبر 2026',
           '[Cheng et al.: Dated Data (arXiv 2403.12958)](https://arxiv.org/abs/2403.12958) — قُرئ في 23 ديسمبر 2026',
           '[Microsoft Developer blog: Knowledge cutoff is a poor proxy for model capability](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) — قُرئ في 23 ديسمبر 2026',
           '[Stellagent: AI latest-info sources](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources) — قُرئ في 23 ديسمبر 2026',
@@ -3467,14 +3512,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
     primaryTerm: 'Date de coupure de l\'IA (knowledge cutoff)',
     audience: 'Utilisateurs, équipes produit et marketeurs qui doivent comprendre d\'où les modèles d\'IA tirent leurs informations et quoi en faire',
     current_models_mentioned: CURRENT_MODELS,
-    leadAnswerBlock: '**La date de coupure d\'une IA est la date où s\'arrêtent les données d\'entraînement d\'un modèle.** Selon les pages d\'éditeurs lues le 23 décembre 2026, la coupure la plus récente indiquée est octobre 2026 (Claude Opus 5.6, Sonnet 5.6) ; recherche ou RAG ajoutent des faits récents.',
+    leadAnswerBlock: '**La date de coupure d\'une IA est la date où s\'arrêtent les données d\'entraînement d\'un modèle.** Selon les pages lues le 23 décembre 2026, la coupure la plus récente indiquée est octobre 2026 (Claude Opus 5.6, Sonnet 5.6) ; la recherche ou le RAG peuvent ajouter des faits récents.',
     quickFacts: [
       'Les pages des éditeurs lues le 23 décembre 2026 indiquent **octobre 2026** (Claude Opus 5.6 et Sonnet 5.6), **juin 2026** (Claude Fable 5.2, Claude Haiku 5.5, GPT-6.2 Sol, GPT-6.1 Terra) et **mai 2026** (GPT-6.3 Astra, GPT-6 Luna, Grok 4.7)',
       'Les fiches de **Gemini 4** indiquent **mars 2026** et ajoutent que, dans certains domaines, les connaissances peuvent être moins à jour',
       'Les pages lues sur **Mistral Large 4** et **DeepSeek-V4.1** n\'indiquent aucune coupure, pas plus que les fiches de **Qwen4** et **Qwen3.8**',
       'Les fiches de modèles à poids ouverts indiquent **janvier 2026** (Muse Glimmer 30B), **janvier 2025** (Gemma 4), **août 2024** (Llama 4 Scout) et **juin 2024** (Phi-4)',
       'Une coupure indiquée est un plafond : un article de 2024 rapporte que les coupures effectives diffèrent souvent des coupures annoncées, et un test du blog développeurs de Microsoft a trouvé un modèle qui connaissait une version de bibliothèque plus ancienne que sa coupure ne le laisse penser',
-      '**GEO** : OpenAI documente le robot `OAI-SearchBot` pour la recherche ChatGPT ; un modèle local ne vous atteint que par le pipeline de récupération que son exploitant construit',
+      '**GEO** : OpenAI documente le robot `OAI-SearchBot` pour la recherche ChatGPT ; un modèle local est atteint par le pipeline de récupération que son exploitant construit',
     ],
     toc: [
       {
@@ -3602,7 +3647,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'Quelle est la date de coupure de ChatGPT, et pourquoi connaît-il l\'actualité récente ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Selon la page des modèles d\'OpenAI, GPT-6.3 Astra et GPT-6 Luna indiquent le 18 mai 2026, et GPT-6.2 Sol et GPT-6.1 Terra le 1er juin 2026. La page d\'aide d\'OpenAI dit que ChatGPT peut chercher sur le web automatiquement quand une question gagne à avoir des informations actuelles ; l\'actualité récente peut donc venir de la recherche et non de l\'entraînement. La page ne nomme pas le partenaire de recherche.',
+            text: 'Selon la page des modèles d\'OpenAI, GPT-6.3 Astra et GPT-6 Luna indiquent le 18 mai 2026, et GPT-6.2 Sol et GPT-6.1 Terra le 1er juin 2026. La page d\'aide d\'OpenAI dit que ChatGPT peut chercher sur le web automatiquement quand une question gagne à avoir des informations actuelles ; l\'actualité récente peut donc venir de la recherche et non de l\'entraînement. La page d\'aide indique que la recherche ChatGPT s\'associe parfois à d\'autres fournisseurs de recherche et renvoie aux politiques de confidentialité de Microsoft et de Shopify ; elle ne dit pas quel fournisseur traite une recherche donnée.',
           },
         },
         {
@@ -3666,7 +3711,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'Quels produits d\'IA cloud cherchent sur le web, selon leur documentation ?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Les pages lues décrivent la recherche ChatGPT comme automatique quand elle est utile, et la recherche web comme un outil optionnel dans les API d\'Anthropic, Google, xAI, DeepSeek et Mistral. Perplexity documente une Search API et une Agent API avec un outil web_search optionnel. L\'application Gemini et l\'application Grok ne faisaient pas partie des pages lues.',
+            text: 'Les pages lues décrivent la recherche ChatGPT comme automatique quand elle est utile, et la recherche web comme un outil optionnel dans les API d\'Anthropic, Google, xAI, DeepSeek et Mistral. Perplexity documente une Search API et une Agent API dont les outils incluent web_search. L\'application Gemini et l\'application Grok ne faisaient pas partie des pages lues.',
           },
         },
         {
@@ -3685,11 +3730,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         items: [
           'Une date de coupure est la date où s\'arrêtent les données d\'entraînement d\'un modèle. L\'entraînement seul ne lui apprend rien sur les événements ultérieurs, sauf s\'ils lui parviennent par le prompt, un outil de recherche ou la récupération.',
-          'Les pages des éditeurs décrivent la recherche web de ChatGPT comme automatique quand elle est utile (le partenaire de recherche n\'est pas nommé), et comme un outil optionnel dans les API d\'Anthropic, Google, xAI, DeepSeek et Mistral. L\'application Gemini et l\'application Grok ne faisaient pas partie des pages lues.',
+          'Les pages des éditeurs décrivent la recherche web de ChatGPT comme automatique quand elle est utile (la page d\'aide dit qu\'elle s\'associe parfois à d\'autres fournisseurs de recherche, sans dire lequel traite une recherche donnée), et comme un outil optionnel dans les API d\'Anthropic, Google, xAI, DeepSeek et Mistral. L\'application Gemini et l\'application Grok ne faisaient pas partie des pages lues.',
           'Les modèles locaux sont livrés sans couche de recherche. L\'application ou le code qui les exécute ajoute la recherche ou le RAG.',
           'Une coupure indiquée est un plafond. Une étude et un test du blog développeurs de Microsoft rapportent que ce qu\'un modèle sait peut être plus ancien que la date indiquée par l\'éditeur.',
           'Coupures indiquées : Claude Opus 5.6 et Sonnet 5.6 octobre 2026 ; Claude Fable 5.2, Haiku 5.5, GPT-6.2 Sol et GPT-6.1 Terra juin 2026 ; GPT-6.3 Astra, GPT-6 Luna et Grok 4.7 mai 2026 ; Gemini 4 mars 2026 ; Muse Glimmer 30B janvier 2026 ; Gemma 4 janvier 2025 ; Llama 4 Scout août 2024 ; Phi-4 juin 2024.',
-          'Pour le GEO, l\'IA cloud atteint les pages par des robots et des outils de recherche que les pages des éditeurs nomment (par exemple OAI-SearchBot). Un modèle local n\'atteint votre contenu que par un pipeline de récupération que son exploitant construit.',
+          'Pour le GEO, l\'IA cloud atteint les pages par des robots et des outils de recherche que les pages des éditeurs nomment (par exemple OAI-SearchBot). Un modèle local n\'atteint votre site par la recherche que si l\'application ou le code qui l\'entoure ajoute un outil de recherche ; sinon il s\'appuie sur ses données d\'entraînement et sur la récupération que son exploitant construit.',
         ],
       },
       invisible_limit: {
@@ -3713,8 +3758,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Une date de coupure est un plafond, pas une garantie',
         content: [
           '<strong>Une coupure indiquée donne le point le plus tardif que les données d\'entraînement peuvent atteindre. Elle ne dit pas dans quelle mesure le modèle connaît cette période.</strong> L\'article [Dated Data: Tracing Knowledge Cutoffs in Large Language Models](https://arxiv.org/abs/2403.12958) (Cheng et al., 2024) rapporte que les coupures effectives diffèrent souvent des coupures annoncées, et l\'attribue à des données anciennes présentes dans des extractions web plus récentes et à des problèmes de déduplication.',
-          'Un [billet du blog Microsoft Developer](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) de Waldek Mastykarz en donne un exemple. Il rapporte que GPT-5.6 Luna a une coupure officielle au 16 février 2026, mais que le modèle situait ses connaissances sur Dev Proxy vers la version 0.29.0 (publiée le 25 juin 2025). Dans les tests de l\'auteur, il a réussi 61 des 336 tâches Dev Proxy (18 %) sur 53 versions et 61 des 413 tâches SPFx (15 %). L\'auteur conclut qu\'une coupure est un plafond et un mauvais indicateur de capacité, et conseille de tester avec sa propre charge de travail. Ces chiffres sont ceux de l\'auteur, pas des mesures de PromptQuorum.',
-          'Deux conséquences pratiques. D\'abord, la réponse d\'un modèle sur sa propre coupure peut différer de la date documentée ; le site tiers gradually.ai rapporte un test où GPT-6.1 Terra citait juin 2024 alors que la page de l\'éditeur indique le 1er juin 2026. Ensuite, coupure et date de sortie sont deux dates différentes. Les écarts du tableau vont d\'environ deux à environ neuf mois (au mois près, approximatif).',
+          'Un [billet du blog Microsoft Developer](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) de Waldek Mastykarz en donne un exemple. Il rapporte que GPT-5.6 Luna (un modèle différent de GPT-6 Luna dans les tableaux) a une coupure officielle au 16 février 2026, mais que le modèle situait ses connaissances sur Dev Proxy vers la version 0.29.0 (publiée le 25 juin 2025). Dans les tests de l\'auteur, il a réussi 61 des 336 tâches Dev Proxy (18 %) sur 53 versions et 61 des 413 tâches SPFx (15 %). L\'auteur conclut qu\'une coupure est un plafond et un mauvais indicateur de capacité, et conseille de tester avec sa propre charge de travail. Ces chiffres sont ceux de l\'auteur, pas des mesures de PromptQuorum.',
+          'Deux conséquences pratiques. D\'abord, la réponse d\'un modèle sur sa propre coupure peut différer de la date documentée ; le site tiers gradually.ai rapporte un test où GPT-6.1 Terra citait juin 2024 alors que la page de l\'éditeur indique le 1er juin 2026. Ensuite, coupure et date de sortie sont deux dates différentes. Les écarts du tableau vont d\'environ deux à environ huit mois (au mois près, approximatif).',
         ],
         columns: ['Modèle', 'Coupure indiquée', 'Date de sortie', 'Page de l\'éditeur'],
         rows: [
@@ -3731,15 +3776,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Page de l\'éditeur': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
           },
           {
-            'Modèle': 'Claude Opus 5.5 (legacy)',
+            'Modèle': 'Claude Opus 5.5 (ancienne version)',
             'Coupure indiquée': '2026-06',
             'Date de sortie': '2026-09-22',
-            'Page de l\'éditeur': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
+            'Page de l\'éditeur': '[Anthropic](https://platform.claude.com/docs/en/models/opus-5-5/overview)',
           },
           {
             'Modèle': 'Gemini 3.8 Flash',
             'Coupure indiquée': '2026-03',
-            'Date de sortie': '2026-09-02 (card)',
+            'Date de sortie': '2026-09-02 (fiche)',
             'Page de l\'éditeur': '[Google DeepMind](https://deepmind.google/models/model-cards/gemini-3-8-flash/)',
           },
           {
@@ -3768,14 +3813,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         rows: [
           {
             'Produit / API': 'ChatGPT',
-            'Recherche selon l\'éditeur': 'Recherche web ; partenaire non nommé',
+            'Recherche selon l\'éditeur': 'Recherche web ; fournisseur par requête non indiqué',
             'Déclenchement': 'Auto si utile ; option manuelle',
             'Page de l\'éditeur': '[OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)',
           },
           {
             'Produit / API': 'Applications Claude',
-            'Recherche selon l\'éditeur': 'Recherche web ; fournisseur non nommé',
-            'Déclenchement': 'Réglage du forfait ou bouton',
+            'Recherche selon l\'éditeur': 'Recherche web ; fournisseur des résultats web non nommé',
+            'Déclenchement': 'Forfait ou bouton ; aucun dans la nouvelle expérience Claude',
             'Page de l\'éditeur': '[Anthropic](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)',
           },
           {
@@ -3811,7 +3856,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             'Produit / API': 'API Perplexity',
             'Recherche selon l\'éditeur': 'Search API ; outil web_search (Agent API)',
-            'Déclenchement': 'Recherche Agent API : outil optionnel',
+            'Déclenchement': 'web_search listé comme outil de l\'Agent API',
             'Page de l\'éditeur': '[Perplexity](https://docs.perplexity.ai/docs/getting-started/overview)',
           },
           {
@@ -3828,7 +3873,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'full-model-table',
         title: 'Dates de coupure indiquées par les éditeurs : modèles cloud',
         content: [
-          'Le tableau n\'utilise que ce que les pages des éditeurs indiquent, lues le 23 décembre 2026. Quand la page lue n\'indique aucune coupure, la cellule le dit au lieu d\'une estimation. Les modèles marqués génération précédente ou obsolète sont des versions plus anciennes que la page de l\'éditeur liste encore.',
+          'Le tableau n\'utilise que ce que les pages des éditeurs indiquent, lues le 23 décembre 2026. Quand la page lue n\'indique aucune coupure, la cellule le dit au lieu d\'une estimation. Les modèles marqués ancienne version ou obsolète sont des versions plus anciennes que la page de l\'éditeur liste encore.',
           '<strong>Modèles cloud :</strong>',
         ],
         columns: ['Modèle', 'Éditeur', 'Coupure indiquée', 'Page de l\'éditeur'],
@@ -3853,7 +3898,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-llm-table',
         title: 'Dates de coupure indiquées par les éditeurs : modèles locaux et à poids ouverts',
         content: [
-          '<strong>Modèles à poids ouverts exécutables en local :</strong> les fiches ci-dessous ont été lues le 23 décembre 2026. Elles décrivent les poids ; la recherche est ajoutée par l\'application ou le code qui les exécute.',
+          '<strong>Modèles à poids ouverts exécutables en local :</strong> les fiches ci-dessous ont été lues le 23 décembre 2026. Elles décrivent les poids ; la recherche est ajoutée par l\'application ou le code qui les exécute. Des poids ouverts ne garantissent pas qu\'un modèle tienne sur votre matériel : la page de Mistral 5 Flash indique 422B paramètres au total dont 24B actifs et ne donne aucune consigne d\'exécution en local.',
         ],
         columns: ['Modèle', 'Éditeur', 'Coupure indiquée', 'Licence', 'Fiche du modèle'],
         rows: LOCAL_MODELS.map(m => ({
@@ -3965,13 +4010,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '<strong>Le GEO (Generative Engine Optimization) consiste à faire apparaître votre marque, votre produit ou vos contenus dans les réponses générées par l\'IA.</strong> Pour les produits qui cherchent sur le web, il recoupe le SEO : l\'IA ne peut citer que ce que son outil de recherche atteint.',
           'La [page sur les robots](https://developers.openai.com/api/docs/bots) d\'OpenAI indique que `OAI-SearchBot` fait apparaître des sites dans les fonctions de recherche de ChatGPT, qu\'un site qui se retire ne sera pas affiché dans les réponses de la recherche ChatGPT (il peut rester présent comme lien de navigation), et qu\'une modification de robots.txt prend environ 24 heures à s\'appliquer. [Stellagent](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources), un fournisseur japonais de recherche IA, rapporte dans sa propre mesure de 300 réponses par moteur à des questions japonaises de recherche de prestataires que des pages de communiqués PR TIMES étaient citées dans 73 réponses de ChatGPT (24,3 %, mesuré le 1er octobre 2026) et 89 réponses de Gemini (29,7 %, 12 octobre 2026).',
-          'Les données structurées, un bon mélange de sources faisant autorité et une présence sur X sont des conseils de praticiens courants. Les pages d\'éditeurs lues ne les présentent pas comme des règles de classement ; traitez-les comme des pratiques, pas comme des exigences documentées. Un modèle local n\'atteint jamais votre site par la recherche ; le tableau associe chaque voie.',
+          'Les données structurées, un bon mélange de sources faisant autorité et une présence sur X sont des conseils de praticiens courants. Les pages d\'éditeurs lues ne les présentent pas comme des règles de classement ; traitez-les comme des pratiques, pas comme des exigences documentées. Un modèle local n\'atteint votre site par la recherche que si l\'application ou le code qui l\'entoure ajoute un outil de recherche ; sinon il s\'appuie sur ses données d\'entraînement (avant la coupure) et sur la récupération que son exploitant construit. Le tableau associe chaque voie.',
         ],
         columns: ['Système d\'IA', 'Comment il atteint le web', 'À vérifier'],
         rows: [
           {
             'Système d\'IA': 'ChatGPT',
-            'Comment il atteint le web': 'Index OAI-SearchBot ; partenaires non nommés',
+            'Comment il atteint le web': 'Index OAI-SearchBot ; fournisseur par requête non indiqué',
             'À vérifier': 'robots.txt autorise OAI-SearchBot',
           },
           {
@@ -3996,7 +4041,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             'Système d\'IA': 'Modèles locaux',
-            'Comment il atteint le web': 'RAG seulement, bâti par l\'exploitant',
+            'Comment il atteint le web': 'RAG ou outil de recherche ajouté par l\'exploitant',
             'À vérifier': 'Une base de connaissances à ingérer',
           },
         ],
@@ -4004,7 +4049,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'warning',
             label: 'L\'angle mort des modèles locaux',
-            text: 'Les conseils qui invitent à optimiser pour un moteur de recherche n\'atteignent pas un déploiement interne de Llama, Qwen, Gemma ou Phi sans outil de recherche. Ces déploiements ne citent que ce que leur propre pipeline de récupération fournit.',
+            text: 'Les conseils qui invitent à optimiser pour un moteur de recherche n\'atteignent pas un déploiement interne de Llama, Qwen, Gemma ou Phi sans outil de recherche. Sans outil de recherche, un tel déploiement répond à partir de ses données d\'entraînement (avant la coupure) et de la récupération que son exploitant construit.',
           },
         ],
         image: '/images/knowledge-cutoffs-and-geo-geo-strategy-hero-fr.webp',
@@ -4014,7 +4059,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'geo-solution',
         title: 'La solution GEO : deux voies, cloud et local',
         content: [
-          '<strong>Un plan GEO pour 2026 peut suivre deux voies : des pages explorables pour l\'IA qui cherche, et des sources prêtes pour le RAG pour l\'IA qui ne cherche pas.</strong> Beaucoup d\'organisations ne couvrent que la première.',
+          '<strong>Un plan GEO pour 2026 peut suivre deux voies : des pages explorables pour l\'IA qui cherche, et des sources prêtes pour le RAG pour l\'IA qui ne cherche pas.</strong> Un plan qui ne couvre que la première voie laisse de côté les déploiements de modèles locaux.',
           '<strong>Voie 1, IA cloud (par la recherche) :</strong> gardez des pages explorables, vérifiez que robots.txt ne bloque pas les robots des moteurs où vous voulez apparaître (OAI-SearchBot pour la recherche ChatGPT), publiez des titres clairs et des textes qui répondent d\'abord, et ajoutez des données structurées comme pratique courante.',
           '<strong>Voie 2, IA locale (par le RAG) :</strong> les données d\'entraînement échappent à votre contrôle ; la voie passe donc par le pipeline que l\'exploitant construit. Publiez des sources lisibles par machine (Markdown, JSON, spécification OpenAPI) et gardez les faits de marque dans un format stable.',
           'La voie 1 tourne généralement déjà au titre du SEO. La voie 2 est un travail nouveau : du contenu dans des formats conçus pour l\'ingestion.',
@@ -4048,7 +4093,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Quelle est la date de coupure de ChatGPT, et pourquoi connaît-il l\'actualité récente ?',
-            a: 'Selon la page des modèles d\'OpenAI, GPT-6.3 Astra et GPT-6 Luna indiquent le 18 mai 2026, et GPT-6.2 Sol et GPT-6.1 Terra le 1er juin 2026. La page d\'aide d\'OpenAI dit que ChatGPT peut chercher sur le web automatiquement quand une question gagne à avoir des informations actuelles ; l\'actualité récente peut donc venir de la recherche et non de l\'entraînement. La page ne nomme pas le partenaire de recherche.',
+            a: 'Selon la page des modèles d\'OpenAI, GPT-6.3 Astra et GPT-6 Luna indiquent le 18 mai 2026, et GPT-6.2 Sol et GPT-6.1 Terra le 1er juin 2026. La page d\'aide d\'OpenAI dit que ChatGPT peut chercher sur le web automatiquement quand une question gagne à avoir des informations actuelles ; l\'actualité récente peut donc venir de la recherche et non de l\'entraînement. La page d\'aide indique que la recherche ChatGPT s\'associe parfois à d\'autres fournisseurs de recherche et renvoie aux politiques de confidentialité de Microsoft et de Shopify ; elle ne dit pas quel fournisseur traite une recherche donnée.',
           },
           {
             q: 'Gemini 4 et DeepSeek indiquent-ils une date de coupure ?',
@@ -4080,7 +4125,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Quels produits d\'IA cloud cherchent sur le web, selon leur documentation ?',
-            a: 'Les pages lues décrivent la recherche ChatGPT comme automatique quand elle est utile, et la recherche web comme un outil optionnel dans les API d\'Anthropic, Google, xAI, DeepSeek et Mistral. Perplexity documente une Search API et une Agent API avec un outil web_search optionnel. L\'application Gemini et l\'application Grok ne faisaient pas partie des pages lues.',
+            a: 'Les pages lues décrivent la recherche ChatGPT comme automatique quand elle est utile, et la recherche web comme un outil optionnel dans les API d\'Anthropic, Google, xAI, DeepSeek et Mistral. Perplexity documente une Search API et une Agent API dont les outils incluent web_search. L\'application Gemini et l\'application Grok ne faisaient pas partie des pages lues.',
           },
           {
             q: 'Que faire si j\'ai besoin d\'informations actuelles avec un LLM local ?',
@@ -4102,17 +4147,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Sources',
         items: [
           '[Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — lu le 23 décembre 2026',
+          '[Anthropic: Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview) — lu le 23 décembre 2026',
+          '[Anthropic: Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) — lu le 23 décembre 2026',
           '[Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — lu le 23 décembre 2026',
           '[Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — lu le 23 décembre 2026',
           '[OpenAI: Models](https://developers.openai.com/api/docs/models) — lu le 23 décembre 2026',
+          '[OpenAI: GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — lu le 23 décembre 2026',
+          '[OpenAI: GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) — lu le 23 décembre 2026',
+          '[OpenAI: GPT-4o](https://developers.openai.com/api/docs/models/gpt-4o) — lu le 23 décembre 2026',
           '[OpenAI Help Center: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) — lu le 23 décembre 2026',
           '[OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots) — lu le 23 décembre 2026',
           '[Google DeepMind: Gemini model cards](https://deepmind.google/models/model-cards/gemini-4-carbon/) — lu le 23 décembre 2026',
+          '[Google DeepMind: Gemini Helium model card](https://deepmind.google/models/model-cards/gemini-helium/) — lu le 23 décembre 2026',
+          '[Google DeepMind: Gemini 3.8 Flash model card](https://deepmind.google/models/model-cards/gemini-3-8-flash/) — lu le 23 décembre 2026',
           '[Google AI Studio: Grounding with Google Search](https://aistudio.google.com/docs/google-search) — lu le 23 décembre 2026',
           '[xAI: Models](https://docs.grok.com/developers/models) — lu le 23 décembre 2026',
           '[DeepSeek: Models and pricing](https://api-docs.deepseek.com/quick_start/pricing) — lu le 23 décembre 2026',
           '[DeepSeek: Web tools](https://api-docs.deepseek.com/guides/web_tools) — lu le 23 décembre 2026',
           '[Mistral AI: Models](https://docs.mistral.ai/models) — lu le 23 décembre 2026',
+          '[Mistral AI: Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) — lu le 23 décembre 2026',
           '[Mistral AI: Web search for agents](https://docs.mistral.ai/studio/agents/agent-tools/websearch) — lu le 23 décembre 2026',
           '[Perplexity: API overview](https://docs.perplexity.ai/docs/getting-started/overview) — lu le 23 décembre 2026',
           '[Hugging Face: Muse Glimmer 30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) — lu le 23 décembre 2026',
@@ -4120,6 +4173,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Hugging Face: Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E) — lu le 23 décembre 2026',
           '[Hugging Face: Phi-4](https://huggingface.co/microsoft/phi-4) — lu le 23 décembre 2026',
           '[Hugging Face: Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — lu le 23 décembre 2026',
+          '[Hugging Face: Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — lu le 23 décembre 2026',
           '[Cheng et al.: Dated Data (arXiv 2403.12958)](https://arxiv.org/abs/2403.12958) — lu le 23 décembre 2026',
           '[Microsoft Developer blog: Knowledge cutoff is a poor proxy for model capability](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) — lu le 23 décembre 2026',
           '[Stellagent: AI latest-info sources](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources) — lu le 23 décembre 2026',
@@ -4153,7 +4207,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'Die gelesenen Seiten zu **Mistral Large 4** und **DeepSeek-V4.1** nennen keinen Cutoff, ebenso die Modellkarten von **Qwen4** und **Qwen3.8**',
       'Modellkarten offener Modelle nennen **Januar 2026** (Muse Glimmer 30B), **Januar 2025** (Gemma 4), **August 2024** (Llama 4 Scout) und **Juni 2024** (Phi-4)',
       'Ein genannter Cutoff ist eine Obergrenze: Eine Studie von 2024 berichtet, dass effektive Cutoffs oft von den angegebenen abweichen, und ein Test im Microsoft-Entwicklerblog fand ein Modell, das eine ältere Bibliotheksversion kannte, als sein Cutoff nahelegt',
-      '**GEO**: OpenAI dokumentiert den Crawler `OAI-SearchBot` für die ChatGPT-Suche; ein lokales Modell erreicht Sie nur über die Retrieval-Pipeline, die der Betreiber aufbaut',
+      '**GEO**: OpenAI dokumentiert den Crawler `OAI-SearchBot` für die ChatGPT-Suche; ein lokales Modell wird über die Retrieval-Pipeline erreicht, die sein Betreiber aufbaut',
     ],
     toc: [
       {
@@ -4281,7 +4335,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'Wie lautet der ChatGPT-Knowledge-Cutoff, und warum kennt es aktuelle Nachrichten?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Laut der OpenAI-Modellseite nennen GPT-6.3 Astra und GPT-6 Luna den 18. Mai 2026, GPT-6.2 Sol und GPT-6.1 Terra den 1. Juni 2026. Die Hilfeseite von OpenAI sagt, ChatGPT könne das Web automatisch durchsuchen, wenn eine Frage von aktuellen Informationen profitiert; aktuelle Nachrichten können also aus der Suche kommen und nicht aus dem Training. Die Seite nennt den Suchpartner nicht.',
+            text: 'Laut der OpenAI-Modellseite nennen GPT-6.3 Astra und GPT-6 Luna den 18. Mai 2026, GPT-6.2 Sol und GPT-6.1 Terra den 1. Juni 2026. Die Hilfeseite von OpenAI sagt, ChatGPT könne das Web automatisch durchsuchen, wenn eine Frage von aktuellen Informationen profitiert; aktuelle Nachrichten können also aus der Suche kommen und nicht aus dem Training. Die Hilfeseite sagt, die ChatGPT-Suche arbeite manchmal mit anderen Suchanbietern zusammen, und verlinkt die Datenschutzerklärungen von Microsoft und Shopify; welcher Anbieter eine bestimmte Suche bedient, nennt sie nicht.',
           },
         },
         {
@@ -4345,7 +4399,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'Welche Cloud-KI-Produkte durchsuchen laut Doku das Web?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Die gelesenen Seiten beschreiben die ChatGPT-Suche als automatisch, wenn sie nützlich ist, und die Websuche als Opt-in-Werkzeug in den APIs von Anthropic, Google, xAI, DeepSeek und Mistral. Perplexity dokumentiert eine Search API und eine Agent API mit Opt-in-Werkzeug web_search. Die Gemini-App und die Grok-App waren nicht Teil der gelesenen Seiten.',
+            text: 'Die gelesenen Seiten beschreiben die ChatGPT-Suche als automatisch, wenn sie nützlich ist, und die Websuche als Opt-in-Werkzeug in den APIs von Anthropic, Google, xAI, DeepSeek und Mistral. Perplexity dokumentiert eine Search API und eine Agent API, zu deren Werkzeugen web_search gehört. Die Gemini-App und die Grok-App waren nicht Teil der gelesenen Seiten.',
           },
         },
         {
@@ -4364,11 +4418,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         items: [
           'Ein Knowledge Cutoff ist das Datum, an dem die Trainingsdaten eines Modells enden. Das Training allein liefert dem Modell nichts über spätere Ereignisse, solange sie nicht über den Prompt, ein Suchwerkzeug oder Retrieval ins Spiel kommen.',
-          'Anbieterseiten beschreiben die Websuche in ChatGPT als automatisch, wenn sie nützlich ist (der Suchpartner wird nicht genannt), und als Opt-in-Werkzeug in den APIs von Anthropic, Google, xAI, DeepSeek und Mistral. Die Gemini-App und die Grok-App waren nicht Teil der gelesenen Seiten.',
+          'Anbieterseiten beschreiben die Websuche in ChatGPT als automatisch, wenn sie nützlich ist (die Hilfeseite sagt, sie arbeite manchmal mit anderen Suchanbietern zusammen, ohne zu nennen, welcher eine bestimmte Suche bedient), und als Opt-in-Werkzeug in den APIs von Anthropic, Google, xAI, DeepSeek und Mistral. Die Gemini-App und die Grok-App waren nicht Teil der gelesenen Seiten.',
           'Lokale Modelle werden ohne Suchebene ausgeliefert. Die App oder der Code, der sie betreibt, ergänzt Suche oder RAG.',
           'Ein genannter Cutoff ist eine Obergrenze. Forschung und ein Test im Microsoft-Entwicklerblog berichten, dass das Wissen eines Modells älter sein kann als das vom Anbieter genannte Datum.',
           'Genannte Cutoffs: Claude Opus 5.6 und Sonnet 5.6 Oktober 2026; Claude Fable 5.2, Haiku 5.5, GPT-6.2 Sol und GPT-6.1 Terra Juni 2026; GPT-6.3 Astra, GPT-6 Luna und Grok 4.7 Mai 2026; Gemini 4 März 2026; Muse Glimmer 30B Januar 2026; Gemma 4 Januar 2025; Llama 4 Scout August 2024; Phi-4 Juni 2024.',
-          'Für GEO erreicht Cloud-KI Seiten über Crawler und Suchwerkzeuge, die Anbieterseiten nennen (zum Beispiel OAI-SearchBot). Ein lokales Modell erreicht Ihre Inhalte nur über eine Retrieval-Pipeline, die sein Betreiber aufbaut.',
+          'Für GEO erreicht Cloud-KI Seiten über Crawler und Suchwerkzeuge, die Anbieterseiten nennen (zum Beispiel OAI-SearchBot). Ein lokales Modell erreicht Ihre Website nur dann über Suche, wenn die App oder der Code darum herum ein Suchwerkzeug ergänzt; sonst stützt es sich auf Trainingsdaten und Retrieval, das sein Betreiber aufbaut.',
         ],
       },
       invisible_limit: {
@@ -4392,8 +4446,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Ein Cutoff-Datum ist eine Obergrenze, keine Garantie',
         content: [
           '<strong>Ein genannter Cutoff gibt den spätesten Zeitpunkt an, den die Trainingsdaten erreichen können. Er sagt nicht, wie gut das Modell diesen Zeitraum kennt.</strong> Die Studie [Dated Data: Tracing Knowledge Cutoffs in Large Language Models](https://arxiv.org/abs/2403.12958) (Cheng et al., 2024) berichtet, dass effektive Cutoffs oft von den angegebenen abweichen, und führt das auf ältere Daten in neueren Web-Crawl-Abzügen und auf Probleme bei der Deduplizierung zurück.',
-          'Ein [Beitrag im Microsoft-Developer-Blog](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) von Waldek Mastykarz liefert ein Beispiel. Er berichtet, dass GPT-5.6 Luna offiziell einen Cutoff vom 16. Februar 2026 hat, das Modell sein Wissen über Dev Proxy aber bei Version 0.29.0 (veröffentlicht am 25. Juni 2025) verortete. In den eigenen Tests des Autors bestand es 61 von 336 Dev-Proxy-Aufgaben (18 %) über 53 Versionen und 61 von 413 SPFx-Aufgaben (15 %). Der Autor schließt, ein Cutoff sei eine Obergrenze und ein schlechter Indikator für Leistungsfähigkeit, und rät, mit dem eigenen Workload zu testen. Diese Zahlen stammen vom Autor, nicht von PromptQuorum-Messungen.',
-          'Zwei praktische Folgen: Erstens kann die Antwort eines Modells auf die Frage nach seinem Cutoff vom dokumentierten Datum abweichen; die Drittseite gradually.ai berichtet von einem Test, in dem GPT-6.1 Terra Juni 2024 nannte, obwohl die Anbieterseite den 1. Juni 2026 nennt. Zweitens sind Cutoff und Veröffentlichungsdatum verschiedene Daten. Die Abstände in der Tabelle reichen von etwa zwei bis etwa neun Monaten (monatsgenau, ungefähr).',
+          'Ein [Beitrag im Microsoft-Developer-Blog](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) von Waldek Mastykarz liefert ein Beispiel. Er berichtet, dass GPT-5.6 Luna (ein anderes Modell als GPT-6 Luna in den Tabellen) offiziell einen Cutoff vom 16. Februar 2026 hat, das Modell sein Wissen über Dev Proxy aber bei Version 0.29.0 (veröffentlicht am 25. Juni 2025) verortete. In den eigenen Tests des Autors bestand es 61 von 336 Dev-Proxy-Aufgaben (18 %) über 53 Versionen und 61 von 413 SPFx-Aufgaben (15 %). Der Autor schließt, ein Cutoff sei eine Obergrenze und ein schlechter Indikator für Leistungsfähigkeit, und rät, mit dem eigenen Workload zu testen. Diese Zahlen stammen vom Autor, nicht von PromptQuorum-Messungen.',
+          'Zwei praktische Folgen: Erstens kann die Antwort eines Modells auf die Frage nach seinem Cutoff vom dokumentierten Datum abweichen; die Drittseite gradually.ai berichtet von einem Test, in dem GPT-6.1 Terra Juni 2024 nannte, obwohl die Anbieterseite den 1. Juni 2026 nennt. Zweitens sind Cutoff und Veröffentlichungsdatum verschiedene Daten. Die Abstände in der Tabelle reichen von etwa zwei bis etwa acht Monaten (monatsgenau, ungefähr).',
         ],
         columns: ['Modell', 'Genannter Cutoff', 'Veröffentlichung', 'Anbieterseite'],
         rows: [
@@ -4410,15 +4464,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             Anbieterseite: '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
           },
           {
-            Modell: 'Claude Opus 5.5 (legacy)',
+            Modell: 'Claude Opus 5.5 (Legacy)',
             'Genannter Cutoff': '2026-06',
             'Veröffentlichung': '2026-09-22',
-            Anbieterseite: '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
+            Anbieterseite: '[Anthropic](https://platform.claude.com/docs/en/models/opus-5-5/overview)',
           },
           {
             Modell: 'Gemini 3.8 Flash',
             'Genannter Cutoff': '2026-03',
-            'Veröffentlichung': '2026-09-02 (card)',
+            'Veröffentlichung': '2026-09-02 (Modellkarte)',
             Anbieterseite: '[Google DeepMind](https://deepmind.google/models/model-cards/gemini-3-8-flash/)',
           },
           {
@@ -4447,14 +4501,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         rows: [
           {
             'Produkt / API': 'ChatGPT',
-            'Suche laut Anbieterseite': 'Websuche; Partner nicht genannt',
+            'Suche laut Anbieterseite': 'Websuche; Anbieter je Suche nicht genannt',
             'Start der Suche': 'Automatisch bei Nutzen; manuell möglich',
             Anbieterseite: '[OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)',
           },
           {
             'Produkt / API': 'Claude-Apps',
-            'Suche laut Anbieterseite': 'Websuche; Anbieter nicht genannt',
-            'Start der Suche': 'Tarif-Einstellung oder Schalter',
+            'Suche laut Anbieterseite': 'Websuche; Anbieter der Webergebnisse nicht genannt',
+            'Start der Suche': 'Tarif oder Schalter; im neuen Claude-Erlebnis keiner',
             Anbieterseite: '[Anthropic](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)',
           },
           {
@@ -4490,7 +4544,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             'Produkt / API': 'Perplexity API',
             'Suche laut Anbieterseite': 'Search API; Agent-API-Werkzeug web_search',
-            'Start der Suche': 'Suche in der Agent API ist Opt-in',
+            'Start der Suche': 'web_search als Agent-API-Werkzeug aufgeführt',
             Anbieterseite: '[Perplexity](https://docs.perplexity.ai/docs/getting-started/overview)',
           },
           {
@@ -4507,7 +4561,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'full-model-table',
         title: 'Von Anbietern genannte Cutoff-Daten: Cloud-Modelle',
         content: [
-          'Die Tabelle nutzt nur, was Anbieterseiten nennen, gelesen am 23. Dezember 2026. Nennt die gelesene Seite keinen Cutoff, steht das in der Zelle statt einer Schätzung. Als Vorgängergeneration oder veraltet markierte Modelle sind ältere Versionen, die die Anbieterseite noch führt.',
+          'Die Tabelle nutzt nur, was Anbieterseiten nennen, gelesen am 23. Dezember 2026. Nennt die gelesene Seite keinen Cutoff, steht das in der Zelle statt einer Schätzung. Als Legacy oder veraltet markierte Modelle sind ältere Versionen, die die Anbieterseite noch führt.',
           '<strong>Cloud-Modelle:</strong>',
         ],
         columns: ['Modell', 'Anbieter', 'Genannter Cutoff', 'Anbieterseite'],
@@ -4532,7 +4586,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-llm-table',
         title: 'Von Anbietern genannte Cutoff-Daten: lokale und offene Modelle',
         content: [
-          '<strong>Offene Modelle, die Sie lokal betreiben können:</strong> Die Modellkarten unten wurden am 23. Dezember 2026 gelesen. Sie beschreiben die Gewichte; die Suche ergänzt die App oder der Code, der sie betreibt.',
+          '<strong>Offene Modelle, die Sie lokal betreiben können:</strong> Die Modellkarten unten wurden am 23. Dezember 2026 gelesen. Sie beschreiben die Gewichte; die Suche ergänzt die App oder der Code, der sie betreibt. Offene Gewichte heißen nicht, dass ein Modell auf Ihre Hardware passt: Die Seite zu Mistral 5 Flash nennt 422B Parameter insgesamt und 24B aktive und gibt keine Hinweise zum lokalen Betrieb.',
         ],
         columns: ['Modell', 'Anbieter', 'Genannter Cutoff', 'Lizenz', 'Modellkarte'],
         rows: LOCAL_MODELS.map(m => ({
@@ -4644,13 +4698,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '<strong>GEO (Generative Engine Optimization) bedeutet, Ihre Marke, Ihr Produkt oder Ihre Inhalte in KI-generierten Antworten erscheinen zu lassen.</strong> Bei Produkten, die im Web suchen, überschneidet es sich mit SEO: Die KI kann nur zitieren, was ihr Suchwerkzeug erreicht.',
           'Die [Bots-Seite](https://developers.openai.com/api/docs/bots) von OpenAI sagt, `OAI-SearchBot` bringe Websites in die Suchfunktionen von ChatGPT, eine Website, die sich abmeldet, werde in ChatGPT-Suchantworten nicht angezeigt (sie kann weiter als Navigationslink erscheinen), und eine robots.txt-Änderung wirke nach etwa 24 Stunden. [Stellagent](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources), ein japanischer Anbieter für KI-Suche, berichtet in einer eigenen Messung mit 300 Antworten je Engine auf japanische Fragen zur Dienstleistersuche, dass Pressemitteilungsseiten von PR TIMES in 73 ChatGPT-Antworten (24,3 %, gemessen am 1. Oktober 2026) und 89 Gemini-Antworten (29,7 %, 12. Oktober 2026) zitiert wurden.',
-          'Strukturierte Daten, eine autoritative Quellenmischung und Präsenz auf X sind verbreitete Praxisratschläge. Die gelesenen Anbieterseiten nennen sie nicht als Ranking-Regeln; behandeln Sie sie also als Praxis, nicht als dokumentierte Anforderung. Ein lokales Modell erreicht Ihre Website gar nicht über Suche; die Tabelle ordnet jeden Weg zu.',
+          'Strukturierte Daten, eine autoritative Quellenmischung und Präsenz auf X sind verbreitete Praxisratschläge. Die gelesenen Anbieterseiten nennen sie nicht als Ranking-Regeln; behandeln Sie sie also als Praxis, nicht als dokumentierte Anforderung. Ein lokales Modell erreicht Ihre Website nur dann über Suche, wenn die App oder der Code darum herum ein Suchwerkzeug ergänzt; sonst nutzt es seine Trainingsdaten (vor dem Cutoff) und das Retrieval, das sein Betreiber aufbaut. Die Tabelle ordnet jeden Weg zu.',
         ],
         columns: ['KI-System', 'So erreicht es das Web', 'Was zu prüfen ist'],
         rows: [
           {
             'KI-System': 'ChatGPT',
-            'So erreicht es das Web': 'OAI-SearchBot-Index; Partner nicht genannt',
+            'So erreicht es das Web': 'OAI-SearchBot-Index; Anbieter je Suche nicht genannt',
             'Was zu prüfen ist': 'robots.txt erlaubt OAI-SearchBot',
           },
           {
@@ -4675,7 +4729,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             'KI-System': 'Lokale Modelle',
-            'So erreicht es das Web': 'Nur RAG, vom Betreiber gebaut',
+            'So erreicht es das Web': 'RAG oder Suchwerkzeug, vom Betreiber ergänzt',
             'Was zu prüfen ist': 'Eine Wissensbasis zum Einlesen',
           },
         ],
@@ -4683,7 +4737,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'warning',
             label: 'Der blinde Fleck lokaler Modelle',
-            text: 'Ratschläge, für eine Suchmaschine zu optimieren, erreichen keine interne Installation von Llama, Qwen, Gemma oder Phi ohne Suchwerkzeug. Diese Installationen nennen nur, was ihre eigene Retrieval-Pipeline liefert.',
+            text: 'Ratschläge, für eine Suchmaschine zu optimieren, erreichen keine interne Installation von Llama, Qwen, Gemma oder Phi ohne Suchwerkzeug. Ohne Suchwerkzeug antwortet eine solche Installation aus ihren Trainingsdaten (vor dem Cutoff) und dem Retrieval, das ihr Betreiber aufbaut.',
           },
         ],
         image: '/images/knowledge-cutoffs-and-geo-geo-strategy-hero-de.webp',
@@ -4693,7 +4747,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'geo-solution',
         title: 'Die GEO-Lösung: zwei Spuren, Cloud und lokal',
         content: [
-          '<strong>Ein GEO-Plan für 2026 kann auf zwei Spuren laufen: crawlbare Seiten für KI, die sucht, und RAG-taugliche Quellen für KI, die nicht sucht.</strong> Viele Organisationen decken nur die erste ab.',
+          '<strong>Ein GEO-Plan für 2026 kann auf zwei Spuren laufen: crawlbare Seiten für KI, die sucht, und RAG-taugliche Quellen für KI, die nicht sucht.</strong> Ein Plan, der nur die erste Spur abdeckt, lässt lokale Modell-Installationen außen vor.',
           '<strong>Spur 1, Cloud-KI (suchbasiert):</strong> Halten Sie Seiten crawlbar, prüfen Sie, dass robots.txt die Crawler der Engines nicht blockt, in denen Sie erscheinen wollen (OAI-SearchBot für die ChatGPT-Suche), veröffentlichen Sie klare Titel und Antwort-zuerst-Texte und ergänzen Sie strukturierte Daten als übliche Praxis.',
           '<strong>Spur 2, lokale KI (RAG-basiert):</strong> Die Trainingsdaten liegen nicht in Ihrer Hand, also läuft der Weg über die Pipeline des Betreibers. Veröffentlichen Sie maschinenlesbare Quellen (Markdown, JSON, eine OpenAPI-Spezifikation) und halten Sie Markenfakten in einem stabilen Format.',
           'Spur 1 läuft meist bereits als Teil von SEO. Spur 2 ist neue Arbeit: Inhalte in Formaten für die Aufnahme durch Maschinen.',
@@ -4727,7 +4781,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Wie lautet der ChatGPT-Knowledge-Cutoff, und warum kennt es aktuelle Nachrichten?',
-            a: 'Laut der OpenAI-Modellseite nennen GPT-6.3 Astra und GPT-6 Luna den 18. Mai 2026, GPT-6.2 Sol und GPT-6.1 Terra den 1. Juni 2026. Die Hilfeseite von OpenAI sagt, ChatGPT könne das Web automatisch durchsuchen, wenn eine Frage von aktuellen Informationen profitiert; aktuelle Nachrichten können also aus der Suche kommen und nicht aus dem Training. Die Seite nennt den Suchpartner nicht.',
+            a: 'Laut der OpenAI-Modellseite nennen GPT-6.3 Astra und GPT-6 Luna den 18. Mai 2026, GPT-6.2 Sol und GPT-6.1 Terra den 1. Juni 2026. Die Hilfeseite von OpenAI sagt, ChatGPT könne das Web automatisch durchsuchen, wenn eine Frage von aktuellen Informationen profitiert; aktuelle Nachrichten können also aus der Suche kommen und nicht aus dem Training. Die Hilfeseite sagt, die ChatGPT-Suche arbeite manchmal mit anderen Suchanbietern zusammen, und verlinkt die Datenschutzerklärungen von Microsoft und Shopify; welcher Anbieter eine bestimmte Suche bedient, nennt sie nicht.',
           },
           {
             q: 'Nennen Gemini 4 und DeepSeek einen Knowledge Cutoff?',
@@ -4759,7 +4813,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'Welche Cloud-KI-Produkte durchsuchen laut Doku das Web?',
-            a: 'Die gelesenen Seiten beschreiben die ChatGPT-Suche als automatisch, wenn sie nützlich ist, und die Websuche als Opt-in-Werkzeug in den APIs von Anthropic, Google, xAI, DeepSeek und Mistral. Perplexity dokumentiert eine Search API und eine Agent API mit Opt-in-Werkzeug web_search. Die Gemini-App und die Grok-App waren nicht Teil der gelesenen Seiten.',
+            a: 'Die gelesenen Seiten beschreiben die ChatGPT-Suche als automatisch, wenn sie nützlich ist, und die Websuche als Opt-in-Werkzeug in den APIs von Anthropic, Google, xAI, DeepSeek und Mistral. Perplexity dokumentiert eine Search API und eine Agent API, zu deren Werkzeugen web_search gehört. Die Gemini-App und die Grok-App waren nicht Teil der gelesenen Seiten.',
           },
           {
             q: 'Was tun, wenn ich aktuelle Informationen aus einem lokalen LLM brauche?',
@@ -4781,17 +4835,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Quellen',
         items: [
           '[Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — gelesen am 23. Dezember 2026',
+          '[Anthropic: Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview) — gelesen am 23. Dezember 2026',
+          '[Anthropic: Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) — gelesen am 23. Dezember 2026',
           '[Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — gelesen am 23. Dezember 2026',
           '[Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — gelesen am 23. Dezember 2026',
           '[OpenAI: Models](https://developers.openai.com/api/docs/models) — gelesen am 23. Dezember 2026',
+          '[OpenAI: GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — gelesen am 23. Dezember 2026',
+          '[OpenAI: GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) — gelesen am 23. Dezember 2026',
+          '[OpenAI: GPT-4o](https://developers.openai.com/api/docs/models/gpt-4o) — gelesen am 23. Dezember 2026',
           '[OpenAI Help Center: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) — gelesen am 23. Dezember 2026',
           '[OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots) — gelesen am 23. Dezember 2026',
           '[Google DeepMind: Gemini model cards](https://deepmind.google/models/model-cards/gemini-4-carbon/) — gelesen am 23. Dezember 2026',
+          '[Google DeepMind: Gemini Helium model card](https://deepmind.google/models/model-cards/gemini-helium/) — gelesen am 23. Dezember 2026',
+          '[Google DeepMind: Gemini 3.8 Flash model card](https://deepmind.google/models/model-cards/gemini-3-8-flash/) — gelesen am 23. Dezember 2026',
           '[Google AI Studio: Grounding with Google Search](https://aistudio.google.com/docs/google-search) — gelesen am 23. Dezember 2026',
           '[xAI: Models](https://docs.grok.com/developers/models) — gelesen am 23. Dezember 2026',
           '[DeepSeek: Models and pricing](https://api-docs.deepseek.com/quick_start/pricing) — gelesen am 23. Dezember 2026',
           '[DeepSeek: Web tools](https://api-docs.deepseek.com/guides/web_tools) — gelesen am 23. Dezember 2026',
           '[Mistral AI: Models](https://docs.mistral.ai/models) — gelesen am 23. Dezember 2026',
+          '[Mistral AI: Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) — gelesen am 23. Dezember 2026',
           '[Mistral AI: Web search for agents](https://docs.mistral.ai/studio/agents/agent-tools/websearch) — gelesen am 23. Dezember 2026',
           '[Perplexity: API overview](https://docs.perplexity.ai/docs/getting-started/overview) — gelesen am 23. Dezember 2026',
           '[Hugging Face: Muse Glimmer 30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) — gelesen am 23. Dezember 2026',
@@ -4799,6 +4861,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Hugging Face: Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E) — gelesen am 23. Dezember 2026',
           '[Hugging Face: Phi-4](https://huggingface.co/microsoft/phi-4) — gelesen am 23. Dezember 2026',
           '[Hugging Face: Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — gelesen am 23. Dezember 2026',
+          '[Hugging Face: Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — gelesen am 23. Dezember 2026',
           '[Cheng et al.: Dated Data (arXiv 2403.12958)](https://arxiv.org/abs/2403.12958) — gelesen am 23. Dezember 2026',
           '[Microsoft Developer blog: Knowledge cutoff is a poor proxy for model capability](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) — gelesen am 23. Dezember 2026',
           '[Stellagent: AI latest-info sources](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources) — gelesen am 23. Dezember 2026',
@@ -4832,7 +4895,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '所读的**Mistral Large 4**和**DeepSeek-V4.1**页面没有注明截止日期，**Qwen4**和**Qwen3.8**模型卡同样没有',
       '开放权重模型卡注明：**2026年1月**（Muse Glimmer 30B）、**2025年1月**（Gemma 4）、**2024年8月**（Llama 4 Scout）、**2024年6月**（Phi-4）',
       '注明的截止日期是上限：2024年的一篇论文报告称，实际截止时间常与公布值不同；微软开发者博客的一项测试发现，有模型记住的库版本比其截止日期所暗示的更旧',
-      '**GEO**：OpenAI记录了用于ChatGPT搜索的爬虫`OAI-SearchBot`；本地模型只能通过部署者自建的检索管道接触到你的内容',
+      '**GEO**：OpenAI记录了用于ChatGPT搜索的爬虫`OAI-SearchBot`；本地模型是通过部署者自建的检索管道来接触的',
     ],
     toc: [
       {
@@ -4960,7 +5023,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: 'ChatGPT的知识截止日期是什么时候，为什么它知道近期新闻？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '据OpenAI模型页面，GPT-6.3 Astra和GPT-6 Luna注明2026年5月18日，GPT-6.2 Sol和GPT-6.1 Terra注明2026年6月1日。OpenAI帮助页面称，当问题需要最新信息时，ChatGPT可能自动搜索网络，因此近期新闻可能来自搜索而非训练。该页面没有点名搜索合作方。',
+            text: '据OpenAI模型页面，GPT-6.3 Astra和GPT-6 Luna注明2026年5月18日，GPT-6.2 Sol和GPT-6.1 Terra注明2026年6月1日。OpenAI帮助页面称，当问题需要最新信息时，ChatGPT可能自动搜索网络，因此近期新闻可能来自搜索而非训练。该帮助页面称ChatGPT搜索有时会与其他搜索提供方合作，并链接了Microsoft和Shopify的隐私政策；页面没有说明某次搜索由哪家提供方处理。',
           },
         },
         {
@@ -5024,7 +5087,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: '根据文档，哪些云端AI产品会搜索网络？',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '所读页面把ChatGPT的搜索描述为有用时自动进行，把Anthropic、Google、xAI、DeepSeek和Mistral的API中的网络搜索描述为需主动启用的工具。Perplexity提供Search API，以及带可选web_search工具的Agent API。Gemini应用和Grok应用不在所读页面之内。',
+            text: '所读页面把ChatGPT的搜索描述为有用时自动进行，把Anthropic、Google、xAI、DeepSeek和Mistral的API中的网络搜索描述为需主动启用的工具。Perplexity提供Search API，以及工具中包含web_search的Agent API。Gemini应用和Grok应用不在所读页面之内。',
           },
         },
         {
@@ -5043,11 +5106,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         items: [
           '知识截止日期是模型训练数据结束的日期。仅靠训练，模型无法获知此后的事件，除非这些信息通过提示词、搜索工具或检索传给它。',
-          '提供方页面把ChatGPT的网络搜索描述为在有用时自动进行（搜索合作方未点名），把Anthropic、Google、xAI、DeepSeek和Mistral的API中的网络搜索描述为需主动启用的工具。Gemini应用和Grok应用不在所读页面之内。',
+          '提供方页面把ChatGPT的网络搜索描述为在有用时自动进行（帮助页面称有时会与其他搜索提供方合作，但没有说明某次搜索由哪家处理），把Anthropic、Google、xAI、DeepSeek和Mistral的API中的网络搜索描述为需主动启用的工具。Gemini应用和Grok应用不在所读页面之内。',
           '本地模型出厂时没有搜索层。运行它们的应用或代码负责加入搜索或RAG。',
           '注明的截止日期是上限。研究和微软开发者博客的测试都报告，模型实际掌握的内容可能比提供方注明的日期更旧。',
           '注明的截止日期：Claude Opus 5.6和Sonnet 5.6为2026年10月；Claude Fable 5.2、Haiku 5.5、GPT-6.2 Sol和GPT-6.1 Terra为2026年6月；GPT-6.3 Astra、GPT-6 Luna和Grok 4.7为2026年5月；Gemini 4为2026年3月；Muse Glimmer 30B为2026年1月；Gemma 4为2025年1月；Llama 4 Scout为2024年8月；Phi-4为2024年6月。',
-          '在GEO中，云端AI通过提供方页面点名的爬虫和搜索工具（例如OAI-SearchBot）接触页面。本地模型只能通过部署者构建的检索管道接触到你的内容。',
+          '在GEO中，云端AI通过提供方页面点名的爬虫和搜索工具（例如OAI-SearchBot）接触页面。本地模型只有在周围的应用或代码加入搜索工具时，才会通过搜索接触到你的网站；否则依靠训练数据和部署者自建的检索。',
         ],
       },
       invisible_limit: {
@@ -5071,8 +5134,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '截止日期是上限，不是保证',
         content: [
           '<strong>注明的截止日期给出的是训练数据可能到达的最晚时间点，并不说明模型对那段时期掌握得有多好。</strong>论文[Dated Data: Tracing Knowledge Cutoffs in Large Language Models](https://arxiv.org/abs/2403.12958)（Cheng等，2024）报告称，实际截止时间常与公布值不同，并将其与较新网络爬取数据集中混入的旧数据以及去重问题联系起来。',
-          'Waldek Mastykarz的[Microsoft Developer博客文章](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/)给出了一个例子。文中称GPT-5.6 Luna的官方截止日期是2026年2月16日，但模型把它对Dev Proxy的知识定位在0.29.0版本附近（2025年6月25日发布）。在作者自己的测试中，它在53个版本的336项Dev Proxy任务中通过61项（18%），在413项SPFx任务中通过61项（15%）。作者的结论是：截止日期是上限，不能很好地代表能力，建议用自己的工作负载来测试。这些数字来自作者，不是PromptQuorum的测量。',
-          '由此有两点实际影响。第一，模型对自身截止日期的回答可能与文档所载日期不同；第三方网站gradually.ai报告了一项测试，GPT-6.1 Terra答的是2024年6月，而提供方页面注明的是2026年6月1日。第二，截止日期与发布日期是两个不同的日期。下表中的间隔约为两个月到约九个月（按月计，为近似值）。',
+          'Waldek Mastykarz的[Microsoft Developer博客文章](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/)给出了一个例子。文中称GPT-5.6 Luna（与表中的GPT-6 Luna是不同的模型）的官方截止日期是2026年2月16日，但模型把它对Dev Proxy的知识定位在0.29.0版本附近（2025年6月25日发布）。在作者自己的测试中，它在53个版本的336项Dev Proxy任务中通过61项（18%），在413项SPFx任务中通过61项（15%）。作者的结论是：截止日期是上限，不能很好地代表能力，建议用自己的工作负载来测试。这些数字来自作者，不是PromptQuorum的测量。',
+          '由此有两点实际影响。第一，模型对自身截止日期的回答可能与文档所载日期不同；第三方网站gradually.ai报告了一项测试，GPT-6.1 Terra答的是2024年6月，而提供方页面注明的是2026年6月1日。第二，截止日期与发布日期是两个不同的日期。下表中的间隔约为两个月到约八个月（按月计，为近似值）。',
         ],
         columns: ['模型', '注明的截止日期', '发布日期', '提供方页面'],
         rows: [
@@ -5089,15 +5152,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '提供方页面': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
           },
           {
-            '模型': 'Claude Opus 5.5 (legacy)',
+            '模型': 'Claude Opus 5.5 (旧版)',
             '注明的截止日期': '2026-06',
             '发布日期': '2026-09-22',
-            '提供方页面': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
+            '提供方页面': '[Anthropic](https://platform.claude.com/docs/en/models/opus-5-5/overview)',
           },
           {
             '模型': 'Gemini 3.8 Flash',
             '注明的截止日期': '2026-03',
-            '发布日期': '2026-09-02 (card)',
+            '发布日期': '2026-09-02 (模型卡)',
             '提供方页面': '[Google DeepMind](https://deepmind.google/models/model-cards/gemini-3-8-flash/)',
           },
           {
@@ -5126,14 +5189,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         rows: [
           {
             '产品 / API': 'ChatGPT',
-            '提供方页面中的搜索': '网络搜索；合作方未点名',
+            '提供方页面中的搜索': '网络搜索；每次搜索的提供方未说明',
             '如何启动': '有用时自动；也可手动',
             '提供方页面': '[OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)',
           },
           {
             '产品 / API': 'Claude应用',
-            '提供方页面中的搜索': '网络搜索；提供方未点名',
-            '如何启动': '套餐设置或开关',
+            '提供方页面中的搜索': '网络搜索；网页结果的提供方未点名',
+            '如何启动': '套餐设置或开关；新版Claude体验无开关',
             '提供方页面': '[Anthropic](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)',
           },
           {
@@ -5169,7 +5232,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             '产品 / API': 'Perplexity API',
             '提供方页面中的搜索': 'Search API；Agent API的web_search',
-            '如何启动': 'Agent API的搜索需主动启用',
+            '如何启动': 'web_search列为Agent API的工具',
             '提供方页面': '[Perplexity](https://docs.perplexity.ai/docs/getting-started/overview)',
           },
           {
@@ -5186,7 +5249,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'full-model-table',
         title: '提供方注明的截止日期：云端模型',
         content: [
-          '下表只使用2026年12月23日所读提供方页面注明的内容。若所读页面没有注明截止日期，单元格会如实说明，而不是给出估计。标为“上一代”或“已弃用”的模型是提供方页面仍列出的旧版本。',
+          '下表只使用2026年12月23日所读提供方页面注明的内容。若所读页面没有注明截止日期，单元格会如实说明，而不是给出估计。标为“旧版”或“已弃用”的模型是提供方页面仍列出的旧版本。',
           '<strong>云端模型：</strong>',
         ],
         columns: ['模型', '提供方', '注明的截止日期', '提供方页面'],
@@ -5211,7 +5274,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-llm-table',
         title: '提供方注明的截止日期：本地与开放权重模型',
         content: [
-          '<strong>可在本地运行的开放权重模型：</strong>以下模型卡于2026年12月23日阅读。模型卡描述的是权重；搜索由运行它们的应用或代码加入。',
+          '<strong>可在本地运行的开放权重模型：</strong>以下模型卡于2026年12月23日阅读。模型卡描述的是权重；搜索由运行它们的应用或代码加入。开放权重不等于能在你的硬件上运行：Mistral 5 Flash页面列出总计422B、活跃24B参数，且没有给出本地运行指引。',
         ],
         columns: ['模型', '提供方', '注明的截止日期', '许可证', '模型卡'],
         rows: LOCAL_MODELS.map(m => ({
@@ -5323,13 +5386,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '<strong>GEO（Generative Engine Optimization）是让你的品牌、产品或内容出现在AI生成回答中的做法。</strong>对会搜索网络的产品而言，它与SEO有重叠：AI只能引用其搜索工具能够触及的内容。',
           'OpenAI的[爬虫页面](https://developers.openai.com/api/docs/bots)称，`OAI-SearchBot`用于在ChatGPT搜索功能中呈现网站；选择退出的网站不会出现在ChatGPT搜索回答中（仍可能作为导航链接出现）；robots.txt的更改约需24小时生效。日本AI搜索服务商[Stellagent](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources)在自己的测量中，针对日语服务搜索问题让每个引擎各回答300次，报告称PR TIMES的新闻稿页面在73个ChatGPT回答（24.3%，2026年10月1日测量）和89个Gemini回答（29.7%，2026年10月12日测量）中被引用。',
-          '结构化数据、权威来源组合以及在X上的存在感，是从业者常见的建议。所读提供方页面并未把它们说成排名规则，因此请把它们视为实践做法，而不是有文档依据的要求。本地模型完全不会通过搜索接触到你的网站；下表梳理了各条路径。',
+          '结构化数据、权威来源组合以及在X上的存在感，是从业者常见的建议。所读提供方页面并未把它们说成排名规则，因此请把它们视为实践做法，而不是有文档依据的要求。本地模型只有在周围的应用或代码加入搜索工具时，才会通过搜索接触到你的网站；否则它依靠训练数据（截止日期之前）和部署者自建的检索。下表梳理了各条路径。',
         ],
         columns: ['AI系统', '如何接触网络', '需要检查什么'],
         rows: [
           {
             'AI系统': 'ChatGPT',
-            '如何接触网络': 'OAI-SearchBot索引；合作方未点名',
+            '如何接触网络': 'OAI-SearchBot索引；每次搜索的提供方未说明',
             '需要检查什么': 'robots.txt允许OAI-SearchBot',
           },
           {
@@ -5354,7 +5417,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             'AI系统': '本地模型',
-            '如何接触网络': '仅靠部署者搭建的RAG',
+            '如何接触网络': '部署者加入的RAG或搜索工具',
             '需要检查什么': '可供其摄取的知识库',
           },
         ],
@@ -5362,7 +5425,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'warning',
             label: '本地模型的盲区',
-            text: '“针对搜索引擎优化”的建议，触及不到没有搜索工具的Llama、Qwen、Gemma或Phi内部部署。这些部署只会提到其自有检索管道提供的内容。',
+            text: '“针对搜索引擎优化”的建议，触及不到没有搜索工具的Llama、Qwen、Gemma或Phi内部部署。没有搜索工具时，这类部署依据训练数据（截止日期之前）和部署者自建的检索来回答。',
           },
         ],
         image: '/images/knowledge-cutoffs-and-geo-geo-strategy-hero-zh.webp',
@@ -5372,7 +5435,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'geo-solution',
         title: 'GEO解决方案：云端与本地两条轨道',
         content: [
-          '<strong>2026年的GEO计划可以分两条轨道：为会搜索的AI准备可抓取的页面，为不搜索的AI准备适合RAG的来源。</strong>许多组织只做了第一条。',
+          '<strong>2026年的GEO计划可以分两条轨道：为会搜索的AI准备可抓取的页面，为不搜索的AI准备适合RAG的来源。</strong>只覆盖第一条轨道的计划会漏掉本地模型部署。',
           '<strong>轨道一，云端AI（基于搜索）：</strong>保持页面可抓取，检查robots.txt没有拦截你想出现在其中的引擎的爬虫（ChatGPT搜索对应OAI-SearchBot），发布清晰的标题和先给结论的文字，并把结构化数据作为常见做法加入。',
           '<strong>轨道二，本地AI（基于RAG）：</strong>训练数据不在你的掌控之内，所以路径是部署者搭建的管道。发布机器可读的来源（Markdown、JSON、OpenAPI规范），并以稳定格式保存品牌事实。',
           '轨道一通常已作为SEO的一部分在进行。轨道二是新工作：把内容整理成便于机器摄取的格式。',
@@ -5406,7 +5469,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'ChatGPT的知识截止日期是什么时候，为什么它知道近期新闻？',
-            a: '据OpenAI模型页面，GPT-6.3 Astra和GPT-6 Luna注明2026年5月18日，GPT-6.2 Sol和GPT-6.1 Terra注明2026年6月1日。OpenAI帮助页面称，当问题需要最新信息时，ChatGPT可能自动搜索网络，因此近期新闻可能来自搜索而非训练。该页面没有点名搜索合作方。',
+            a: '据OpenAI模型页面，GPT-6.3 Astra和GPT-6 Luna注明2026年5月18日，GPT-6.2 Sol和GPT-6.1 Terra注明2026年6月1日。OpenAI帮助页面称，当问题需要最新信息时，ChatGPT可能自动搜索网络，因此近期新闻可能来自搜索而非训练。该帮助页面称ChatGPT搜索有时会与其他搜索提供方合作，并链接了Microsoft和Shopify的隐私政策；页面没有说明某次搜索由哪家提供方处理。',
           },
           {
             q: 'Gemini 4和DeepSeek注明了知识截止日期吗？',
@@ -5438,7 +5501,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '根据文档，哪些云端AI产品会搜索网络？',
-            a: '所读页面把ChatGPT的搜索描述为有用时自动进行，把Anthropic、Google、xAI、DeepSeek和Mistral的API中的网络搜索描述为需主动启用的工具。Perplexity提供Search API，以及带可选web_search工具的Agent API。Gemini应用和Grok应用不在所读页面之内。',
+            a: '所读页面把ChatGPT的搜索描述为有用时自动进行，把Anthropic、Google、xAI、DeepSeek和Mistral的API中的网络搜索描述为需主动启用的工具。Perplexity提供Search API，以及工具中包含web_search的Agent API。Gemini应用和Grok应用不在所读页面之内。',
           },
           {
             q: '如果我需要本地LLM提供最新信息，该怎么办？',
@@ -5460,17 +5523,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '来源',
         items: [
           '[Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — 2026年12月23日阅读',
+          '[Anthropic: Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview) — 2026年12月23日阅读',
+          '[Anthropic: Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) — 2026年12月23日阅读',
           '[Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — 2026年12月23日阅读',
           '[Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — 2026年12月23日阅读',
           '[OpenAI: Models](https://developers.openai.com/api/docs/models) — 2026年12月23日阅读',
+          '[OpenAI: GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — 2026年12月23日阅读',
+          '[OpenAI: GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) — 2026年12月23日阅读',
+          '[OpenAI: GPT-4o](https://developers.openai.com/api/docs/models/gpt-4o) — 2026年12月23日阅读',
           '[OpenAI Help Center: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) — 2026年12月23日阅读',
           '[OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots) — 2026年12月23日阅读',
           '[Google DeepMind: Gemini model cards](https://deepmind.google/models/model-cards/gemini-4-carbon/) — 2026年12月23日阅读',
+          '[Google DeepMind: Gemini Helium model card](https://deepmind.google/models/model-cards/gemini-helium/) — 2026年12月23日阅读',
+          '[Google DeepMind: Gemini 3.8 Flash model card](https://deepmind.google/models/model-cards/gemini-3-8-flash/) — 2026年12月23日阅读',
           '[Google AI Studio: Grounding with Google Search](https://aistudio.google.com/docs/google-search) — 2026年12月23日阅读',
           '[xAI: Models](https://docs.grok.com/developers/models) — 2026年12月23日阅读',
           '[DeepSeek: Models and pricing](https://api-docs.deepseek.com/quick_start/pricing) — 2026年12月23日阅读',
           '[DeepSeek: Web tools](https://api-docs.deepseek.com/guides/web_tools) — 2026年12月23日阅读',
           '[Mistral AI: Models](https://docs.mistral.ai/models) — 2026年12月23日阅读',
+          '[Mistral AI: Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) — 2026年12月23日阅读',
           '[Mistral AI: Web search for agents](https://docs.mistral.ai/studio/agents/agent-tools/websearch) — 2026年12月23日阅读',
           '[Perplexity: API overview](https://docs.perplexity.ai/docs/getting-started/overview) — 2026年12月23日阅读',
           '[Hugging Face: Muse Glimmer 30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) — 2026年12月23日阅读',
@@ -5478,6 +5549,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Hugging Face: Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E) — 2026年12月23日阅读',
           '[Hugging Face: Phi-4](https://huggingface.co/microsoft/phi-4) — 2026年12月23日阅读',
           '[Hugging Face: Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — 2026年12月23日阅读',
+          '[Hugging Face: Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — 2026年12月23日阅读',
           '[Cheng et al.: Dated Data (arXiv 2403.12958)](https://arxiv.org/abs/2403.12958) — 2026年12月23日阅读',
           '[Microsoft Developer blog: Knowledge cutoff is a poor proxy for model capability](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) — 2026年12月23日阅读',
           '[Stellagent: AI latest-info sources](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources) — 2026年12月23日阅读',
@@ -5504,14 +5576,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
     primaryTerm: 'Fecha de corte de la IA (knowledge cutoff)',
     audience: 'Usuarios, equipos de producto y profesionales de marketing que necesitan entender de dónde sacan la información los modelos de IA y qué hacer al respecto',
     current_models_mentioned: CURRENT_MODELS,
-    leadAnswerBlock: '**La fecha de corte de una IA es cuando terminan los datos de entrenamiento de un modelo.** Según páginas leídas el 23 de diciembre de 2026, el corte más reciente indicado es octubre de 2026 (Claude Opus 5.6, Sonnet 5.6); búsqueda o RAG añaden hechos nuevos.',
+    leadAnswerBlock: '**La fecha de corte de una IA es cuando terminan los datos de entrenamiento de un modelo.** Según páginas leídas el 23 de diciembre de 2026, el corte más reciente indicado es octubre de 2026 (Claude Opus 5.6, Sonnet 5.6); la búsqueda o el RAG pueden añadir hechos nuevos.',
     quickFacts: [
       'Las páginas de proveedores leídas el 23 de diciembre de 2026 indican **octubre de 2026** (Claude Opus 5.6 y Sonnet 5.6), **junio de 2026** (Claude Fable 5.2, Claude Haiku 5.5, GPT-6.2 Sol, GPT-6.1 Terra) y **mayo de 2026** (GPT-6.3 Astra, GPT-6 Luna, Grok 4.7)',
       'Las fichas de **Gemini 4** indican **marzo de 2026** y añaden que en algunos dominios el conocimiento puede estar menos actualizado',
       'Las páginas leídas de **Mistral Large 4** y **DeepSeek-V4.1** no indican corte, y tampoco las fichas de **Qwen4** y **Qwen3.8**',
       'Las fichas de modelos de pesos abiertos indican **enero de 2026** (Muse Glimmer 30B), **enero de 2025** (Gemma 4), **agosto de 2024** (Llama 4 Scout) y **junio de 2024** (Phi-4)',
       'Un corte indicado es un techo: un artículo de 2024 informa de que los cortes efectivos a menudo difieren de los comunicados, y una prueba del blog para desarrolladores de Microsoft encontró un modelo que conocía una versión de biblioteca más antigua de lo que su corte sugiere',
-      '**GEO**: OpenAI documenta el rastreador `OAI-SearchBot` para la búsqueda de ChatGPT; un modelo local solo llega a ti mediante la canalización de recuperación que construya quien lo despliega',
+      '**GEO**: OpenAI documenta el rastreador `OAI-SearchBot` para la búsqueda de ChatGPT; un modelo local se alcanza mediante la canalización de recuperación que construya quien lo despliega',
     ],
     toc: [
       {
@@ -5639,7 +5711,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: '¿Cuál es la fecha de corte de ChatGPT y por qué conoce noticias recientes?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Según la página de modelos de OpenAI, GPT-6.3 Astra y GPT-6 Luna indican el 18 de mayo de 2026, y GPT-6.2 Sol y GPT-6.1 Terra el 1 de junio de 2026. La página de ayuda de OpenAI dice que ChatGPT puede buscar en la web automáticamente cuando una pregunta se beneficia de información actual; las noticias recientes pueden venir de la búsqueda y no del entrenamiento. La página no nombra al socio de búsqueda.',
+            text: 'Según la página de modelos de OpenAI, GPT-6.3 Astra y GPT-6 Luna indican el 18 de mayo de 2026, y GPT-6.2 Sol y GPT-6.1 Terra el 1 de junio de 2026. La página de ayuda de OpenAI dice que ChatGPT puede buscar en la web automáticamente cuando una pregunta se beneficia de información actual; las noticias recientes pueden venir de la búsqueda y no del entrenamiento. La página de ayuda dice que la búsqueda de ChatGPT a veces se asocia con otros proveedores de búsqueda y enlaza las políticas de privacidad de Microsoft y Shopify; no dice qué proveedor atiende una búsqueda concreta.',
           },
         },
         {
@@ -5703,7 +5775,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           name: '¿Qué productos de IA en la nube buscan en la web, según su documentación?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Las páginas leídas describen la búsqueda de ChatGPT como automática cuando es útil, y la búsqueda web como herramienta opcional en las API de Anthropic, Google, xAI, DeepSeek y Mistral. Perplexity documenta una Search API y una Agent API con una herramienta web_search opcional. La aplicación de Gemini y la de Grok no estaban entre las páginas leídas.',
+            text: 'Las páginas leídas describen la búsqueda de ChatGPT como automática cuando es útil, y la búsqueda web como herramienta opcional en las API de Anthropic, Google, xAI, DeepSeek y Mistral. Perplexity documenta una Search API y una Agent API cuyas herramientas incluyen web_search. La aplicación de Gemini y la de Grok no estaban entre las páginas leídas.',
           },
         },
         {
@@ -5722,11 +5794,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         items: [
           'Una fecha de corte es la fecha en que terminan los datos de entrenamiento de un modelo. El entrenamiento por sí solo no le da nada sobre hechos posteriores, salvo que le lleguen por el prompt, una herramienta de búsqueda o la recuperación.',
-          'Las páginas de los proveedores describen la búsqueda web de ChatGPT como automática cuando resulta útil (no se nombra al socio de búsqueda) y como herramienta opcional en las API de Anthropic, Google, xAI, DeepSeek y Mistral. La aplicación de Gemini y la de Grok no estaban entre las páginas leídas.',
+          'Las páginas de los proveedores describen la búsqueda web de ChatGPT como automática cuando resulta útil (la página de ayuda dice que a veces se asocia con otros proveedores de búsqueda, sin decir cuál atiende una búsqueda concreta) y como herramienta opcional en las API de Anthropic, Google, xAI, DeepSeek y Mistral. La aplicación de Gemini y la de Grok no estaban entre las páginas leídas.',
           'Los modelos locales se entregan sin capa de búsqueda. La aplicación o el código que los ejecuta añade búsqueda o RAG.',
           'Un corte indicado es un techo. Una investigación y una prueba del blog para desarrolladores de Microsoft indican que lo que sabe un modelo puede ser más antiguo que la fecha que indica el proveedor.',
           'Cortes indicados: Claude Opus 5.6 y Sonnet 5.6 octubre de 2026; Claude Fable 5.2, Haiku 5.5, GPT-6.2 Sol y GPT-6.1 Terra junio de 2026; GPT-6.3 Astra, GPT-6 Luna y Grok 4.7 mayo de 2026; Gemini 4 marzo de 2026; Muse Glimmer 30B enero de 2026; Gemma 4 enero de 2025; Llama 4 Scout agosto de 2024; Phi-4 junio de 2024.',
-          'Para el GEO, la IA en la nube llega a las páginas mediante rastreadores y herramientas de búsqueda que nombran las páginas de los proveedores (por ejemplo, OAI-SearchBot). Un modelo local solo llega a tu contenido mediante una canalización de recuperación que construye quien lo despliega.',
+          'Para el GEO, la IA en la nube llega a las páginas mediante rastreadores y herramientas de búsqueda que nombran las páginas de los proveedores (por ejemplo, OAI-SearchBot). Un modelo local solo llega a tu sitio por búsqueda si la aplicación o el código que lo rodea añade una herramienta de búsqueda; si no, depende de sus datos de entrenamiento y de la recuperación que construya quien lo despliega.',
         ],
       },
       invisible_limit: {
@@ -5750,8 +5822,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Una fecha de corte es un techo, no una garantía',
         content: [
           '<strong>Un corte indicado da el punto más tardío que pueden alcanzar los datos de entrenamiento. No dice lo bien que el modelo conoce ese periodo.</strong> El artículo [Dated Data: Tracing Knowledge Cutoffs in Large Language Models](https://arxiv.org/abs/2403.12958) (Cheng et al., 2024) informa de que los cortes efectivos a menudo difieren de los comunicados, y lo vincula con datos antiguos dentro de volcados web más nuevos y con problemas de deduplicación.',
-          'Una [entrada del blog Microsoft Developer](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) de Waldek Mastykarz da un ejemplo. Informa de que GPT-5.6 Luna tiene un corte oficial del 16 de febrero de 2026, pero el modelo situó su conocimiento de Dev Proxy cerca de la versión 0.29.0 (publicada el 25 de junio de 2025). En las pruebas del propio autor superó 61 de 336 tareas de Dev Proxy (18 %) en 53 versiones y 61 de 413 tareas de SPFx (15 %). El autor concluye que un corte es un techo y un mal indicador de capacidad, y aconseja probar con tu propia carga de trabajo. Estas cifras son del autor, no mediciones de PromptQuorum.',
-          'De ahí se derivan dos consecuencias prácticas. Primero, la respuesta de un modelo sobre su propio corte puede diferir de la fecha documentada; el sitio de terceros gradually.ai informa de una prueba en la que GPT-6.1 Terra indicó junio de 2024 mientras que la página del proveedor indica el 1 de junio de 2026. Segundo, corte y fecha de lanzamiento son fechas distintas. Las diferencias de la tabla van de unos dos a unos nueve meses (a nivel de mes, aproximado).',
+          'Una [entrada del blog Microsoft Developer](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) de Waldek Mastykarz da un ejemplo. Informa de que GPT-5.6 Luna (un modelo distinto de GPT-6 Luna en las tablas) tiene un corte oficial del 16 de febrero de 2026, pero el modelo situó su conocimiento de Dev Proxy cerca de la versión 0.29.0 (publicada el 25 de junio de 2025). En las pruebas del propio autor superó 61 de 336 tareas de Dev Proxy (18 %) en 53 versiones y 61 de 413 tareas de SPFx (15 %). El autor concluye que un corte es un techo y un mal indicador de capacidad, y aconseja probar con tu propia carga de trabajo. Estas cifras son del autor, no mediciones de PromptQuorum.',
+          'De ahí se derivan dos consecuencias prácticas. Primero, la respuesta de un modelo sobre su propio corte puede diferir de la fecha documentada; el sitio de terceros gradually.ai informa de una prueba en la que GPT-6.1 Terra indicó junio de 2024 mientras que la página del proveedor indica el 1 de junio de 2026. Segundo, corte y fecha de lanzamiento son fechas distintas. Las diferencias de la tabla van de unos dos a unos ocho meses (a nivel de mes, aproximado).',
         ],
         columns: ['Modelo', 'Corte indicado', 'Lanzamiento', 'Página del proveedor'],
         rows: [
@@ -5768,15 +5840,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Página del proveedor': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
           },
           {
-            Modelo: 'Claude Opus 5.5 (legacy)',
+            Modelo: 'Claude Opus 5.5 (heredado)',
             'Corte indicado': '2026-06',
             Lanzamiento: '2026-09-22',
-            'Página del proveedor': '[Anthropic](https://platform.claude.com/docs/en/models/overview)',
+            'Página del proveedor': '[Anthropic](https://platform.claude.com/docs/en/models/opus-5-5/overview)',
           },
           {
             Modelo: 'Gemini 3.8 Flash',
             'Corte indicado': '2026-03',
-            Lanzamiento: '2026-09-02 (card)',
+            Lanzamiento: '2026-09-02 (ficha)',
             'Página del proveedor': '[Google DeepMind](https://deepmind.google/models/model-cards/gemini-3-8-flash/)',
           },
           {
@@ -5810,14 +5882,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         rows: [
           {
             'Producto / API': 'ChatGPT',
-            'Búsqueda según proveedor': 'Búsqueda web; socio no nombrado',
+            'Búsqueda según proveedor': 'Búsqueda web; proveedor por búsqueda no indicado',
             'Cómo se activa': 'Auto si es útil; opción manual',
             'Página del proveedor': '[OpenAI](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt)',
           },
           {
             'Producto / API': 'Apps de Claude',
-            'Búsqueda según proveedor': 'Búsqueda web; proveedor no nombrado',
-            'Cómo se activa': 'Ajuste del plan o interruptor',
+            'Búsqueda según proveedor': 'Búsqueda web; proveedor de resultados web no nombrado',
+            'Cómo se activa': 'Plan o interruptor; sin interruptor en la nueva experiencia',
             'Página del proveedor': '[Anthropic](https://support.claude.com/en/articles/10684626-enable-and-use-web-search)',
           },
           {
@@ -5853,7 +5925,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             'Producto / API': 'API de Perplexity',
             'Búsqueda según proveedor': 'Search API; herramienta web_search (Agent API)',
-            'Cómo se activa': 'En la Agent API es herramienta opcional',
+            'Cómo se activa': 'web_search figura como herramienta de la Agent API',
             'Página del proveedor': '[Perplexity](https://docs.perplexity.ai/docs/getting-started/overview)',
           },
           {
@@ -5870,7 +5942,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'full-model-table',
         title: 'Fechas de corte indicadas por los proveedores: modelos en la nube',
         content: [
-          'La tabla usa solo lo que indican las páginas de los proveedores, leídas el 23 de diciembre de 2026. Si la página leída no indica corte, la celda lo dice en lugar de dar una estimación. Los modelos marcados como generación anterior u obsoletos son versiones más antiguas que la página del proveedor aún lista.',
+          'La tabla usa solo lo que indican las páginas de los proveedores, leídas el 23 de diciembre de 2026. Si la página leída no indica corte, la celda lo dice en lugar de dar una estimación. Los modelos marcados como heredados u obsoletos son versiones más antiguas que la página del proveedor aún lista.',
           '<strong>Modelos en la nube:</strong>',
         ],
         columns: ['Modelo', 'Proveedor', 'Corte indicado', 'Página del proveedor'],
@@ -5895,7 +5967,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'local-llm-table',
         title: 'Fechas de corte indicadas por los proveedores: modelos locales y de pesos abiertos',
         content: [
-          '<strong>Modelos de pesos abiertos que puedes ejecutar en local:</strong> las fichas de abajo se leyeron el 23 de diciembre de 2026. Describen los pesos; la búsqueda la añade la aplicación o el código que los ejecuta.',
+          '<strong>Modelos de pesos abiertos que puedes ejecutar en local:</strong> las fichas de abajo se leyeron el 23 de diciembre de 2026. Describen los pesos; la búsqueda la añade la aplicación o el código que los ejecuta. Los pesos abiertos no implican que un modelo quepa en tu equipo: la página de Mistral 5 Flash indica 422B parámetros en total y 24B activos, y no ofrece orientación para ejecutarlo en local.',
         ],
         columns: ['Modelo', 'Proveedor', 'Corte indicado', 'Licencia', 'Ficha del modelo'],
         rows: LOCAL_MODELS.map(m => ({
@@ -6007,13 +6079,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '<strong>El GEO (Generative Engine Optimization) es la práctica de hacer que tu marca, producto o contenido aparezca en las respuestas generadas por IA.</strong> En los productos que buscan en la web se solapa con el SEO: la IA solo puede citar lo que su herramienta de búsqueda alcanza.',
           'La [página de bots](https://developers.openai.com/api/docs/bots) de OpenAI dice que `OAI-SearchBot` muestra sitios web en las funciones de búsqueda de ChatGPT, que un sitio que se excluye no aparecerá en las respuestas de la búsqueda de ChatGPT (puede seguir apareciendo como enlace de navegación) y que un cambio en robots.txt tarda unas 24 horas en aplicarse. [Stellagent](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources), un proveedor japonés de búsqueda con IA, informa en su propia medición de 300 respuestas por motor a preguntas japonesas de búsqueda de servicios de que las páginas de notas de prensa de PR TIMES se citaron en 73 respuestas de ChatGPT (24,3 %, medido el 1 de octubre de 2026) y en 89 de Gemini (29,7 %, 12 de octubre de 2026).',
-          'Los datos estructurados, una mezcla de fuentes con autoridad y la presencia en X son consejos habituales de profesionales. Las páginas de proveedores leídas no los presentan como reglas de posicionamiento, así que trátalos como práctica, no como requisitos documentados. Un modelo local no llega a tu sitio por búsqueda en absoluto; la tabla asigna cada vía.',
+          'Los datos estructurados, una mezcla de fuentes con autoridad y la presencia en X son consejos habituales de profesionales. Las páginas de proveedores leídas no los presentan como reglas de posicionamiento, así que trátalos como práctica, no como requisitos documentados. Un modelo local solo llega a tu sitio por búsqueda si la aplicación o el código que lo rodea añade una herramienta de búsqueda; si no, usa sus datos de entrenamiento (anteriores al corte) y la recuperación que construya quien lo despliega. La tabla asigna cada vía.',
         ],
         columns: ['Sistema de IA', 'Cómo llega a la web', 'Qué comprobar'],
         rows: [
           {
             'Sistema de IA': 'ChatGPT',
-            'Cómo llega a la web': 'Índice de OAI-SearchBot; socios no nombrados',
+            'Cómo llega a la web': 'Índice de OAI-SearchBot; proveedor por búsqueda no indicado',
             'Qué comprobar': 'robots.txt permite OAI-SearchBot',
           },
           {
@@ -6038,7 +6110,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             'Sistema de IA': 'Modelos locales',
-            'Cómo llega a la web': 'Solo RAG, montado por quien lo despliega',
+            'Cómo llega a la web': 'RAG o búsqueda que añade quien lo despliega',
             'Qué comprobar': 'Una base de conocimiento que puedan ingerir',
           },
         ],
@@ -6046,7 +6118,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             type: 'warning',
             label: 'El punto ciego de los modelos locales',
-            text: 'Los consejos de optimizar para un buscador no llegan a un despliegue interno de Llama, Qwen, Gemma o Phi sin herramienta de búsqueda. Esos despliegues solo mencionan lo que aporta su propia canalización de recuperación.',
+            text: 'Los consejos de optimizar para un buscador no llegan a un despliegue interno de Llama, Qwen, Gemma o Phi sin herramienta de búsqueda. Sin herramienta de búsqueda, un despliegue así responde con sus datos de entrenamiento (anteriores al corte) y con la recuperación que construya quien lo despliega.',
           },
         ],
         image: '/images/knowledge-cutoffs-and-geo-geo-strategy-hero-es.webp',
@@ -6056,7 +6128,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'geo-solution',
         title: 'La solución GEO: dos vías, nube y local',
         content: [
-          '<strong>Un plan GEO para 2026 puede seguir dos vías: páginas rastreables para la IA que busca y fuentes listas para RAG para la IA que no busca.</strong> Muchas organizaciones cubren solo la primera.',
+          '<strong>Un plan GEO para 2026 puede seguir dos vías: páginas rastreables para la IA que busca y fuentes listas para RAG para la IA que no busca.</strong> Un plan que cubra solo la primera vía deja fuera los despliegues de modelos locales.',
           '<strong>Vía 1, IA en la nube (por búsqueda):</strong> mantén las páginas rastreables, comprueba que robots.txt no bloquee a los rastreadores de los motores en los que quieres aparecer (OAI-SearchBot para la búsqueda de ChatGPT), publica títulos claros y textos que respondan primero, y añade datos estructurados como práctica habitual.',
           '<strong>Vía 2, IA local (por RAG):</strong> los datos de entrenamiento no están en tus manos, así que la vía es la canalización que construye quien lo despliega. Publica fuentes legibles por máquina (Markdown, JSON, una especificación OpenAPI) y mantén los datos de marca en un formato estable.',
           'La vía 1 suele funcionar ya como parte del SEO. La vía 2 es trabajo nuevo: contenido en formatos pensados para la ingesta.',
@@ -6090,7 +6162,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '¿Cuál es la fecha de corte de ChatGPT y por qué conoce noticias recientes?',
-            a: 'Según la página de modelos de OpenAI, GPT-6.3 Astra y GPT-6 Luna indican el 18 de mayo de 2026, y GPT-6.2 Sol y GPT-6.1 Terra el 1 de junio de 2026. La página de ayuda de OpenAI dice que ChatGPT puede buscar en la web automáticamente cuando una pregunta se beneficia de información actual; las noticias recientes pueden venir de la búsqueda y no del entrenamiento. La página no nombra al socio de búsqueda.',
+            a: 'Según la página de modelos de OpenAI, GPT-6.3 Astra y GPT-6 Luna indican el 18 de mayo de 2026, y GPT-6.2 Sol y GPT-6.1 Terra el 1 de junio de 2026. La página de ayuda de OpenAI dice que ChatGPT puede buscar en la web automáticamente cuando una pregunta se beneficia de información actual; las noticias recientes pueden venir de la búsqueda y no del entrenamiento. La página de ayuda dice que la búsqueda de ChatGPT a veces se asocia con otros proveedores de búsqueda y enlaza las políticas de privacidad de Microsoft y Shopify; no dice qué proveedor atiende una búsqueda concreta.',
           },
           {
             q: '¿Indican Gemini 4 y DeepSeek una fecha de corte?',
@@ -6122,7 +6194,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '¿Qué productos de IA en la nube buscan en la web, según su documentación?',
-            a: 'Las páginas leídas describen la búsqueda de ChatGPT como automática cuando es útil, y la búsqueda web como herramienta opcional en las API de Anthropic, Google, xAI, DeepSeek y Mistral. Perplexity documenta una Search API y una Agent API con una herramienta web_search opcional. La aplicación de Gemini y la de Grok no estaban entre las páginas leídas.',
+            a: 'Las páginas leídas describen la búsqueda de ChatGPT como automática cuando es útil, y la búsqueda web como herramienta opcional en las API de Anthropic, Google, xAI, DeepSeek y Mistral. Perplexity documenta una Search API y una Agent API cuyas herramientas incluyen web_search. La aplicación de Gemini y la de Grok no estaban entre las páginas leídas.',
           },
           {
             q: '¿Qué hago si necesito información actual de un LLM local?',
@@ -6144,17 +6216,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Fuentes',
         items: [
           '[Anthropic: Models overview](https://platform.claude.com/docs/en/models/overview) — leído el 23 de diciembre de 2026',
+          '[Anthropic: Claude Opus 5.5](https://platform.claude.com/docs/en/models/opus-5-5/overview) — leído el 23 de diciembre de 2026',
+          '[Anthropic: Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/overview) — leído el 23 de diciembre de 2026',
           '[Anthropic: Web search tool](https://platform.claude.com/docs/en/agents-and-tools/tool-use/web-search-tool) — leído el 23 de diciembre de 2026',
           '[Anthropic Help Center: Enable and use web search](https://support.claude.com/en/articles/10684626-enable-and-use-web-search) — leído el 23 de diciembre de 2026',
           '[OpenAI: Models](https://developers.openai.com/api/docs/models) — leído el 23 de diciembre de 2026',
+          '[OpenAI: GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) — leído el 23 de diciembre de 2026',
+          '[OpenAI: GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) — leído el 23 de diciembre de 2026',
+          '[OpenAI: GPT-4o](https://developers.openai.com/api/docs/models/gpt-4o) — leído el 23 de diciembre de 2026',
           '[OpenAI Help Center: Searching the web with ChatGPT](https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt) — leído el 23 de diciembre de 2026',
           '[OpenAI: Overview of OpenAI crawlers](https://developers.openai.com/api/docs/bots) — leído el 23 de diciembre de 2026',
           '[Google DeepMind: Gemini model cards](https://deepmind.google/models/model-cards/gemini-4-carbon/) — leído el 23 de diciembre de 2026',
+          '[Google DeepMind: Gemini Helium model card](https://deepmind.google/models/model-cards/gemini-helium/) — leído el 23 de diciembre de 2026',
+          '[Google DeepMind: Gemini 3.8 Flash model card](https://deepmind.google/models/model-cards/gemini-3-8-flash/) — leído el 23 de diciembre de 2026',
           '[Google AI Studio: Grounding with Google Search](https://aistudio.google.com/docs/google-search) — leído el 23 de diciembre de 2026',
           '[xAI: Models](https://docs.grok.com/developers/models) — leído el 23 de diciembre de 2026',
           '[DeepSeek: Models and pricing](https://api-docs.deepseek.com/quick_start/pricing) — leído el 23 de diciembre de 2026',
           '[DeepSeek: Web tools](https://api-docs.deepseek.com/guides/web_tools) — leído el 23 de diciembre de 2026',
           '[Mistral AI: Models](https://docs.mistral.ai/models) — leído el 23 de diciembre de 2026',
+          '[Mistral AI: Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) — leído el 23 de diciembre de 2026',
           '[Mistral AI: Web search for agents](https://docs.mistral.ai/studio/agents/agent-tools/websearch) — leído el 23 de diciembre de 2026',
           '[Perplexity: API overview](https://docs.perplexity.ai/docs/getting-started/overview) — leído el 23 de diciembre de 2026',
           '[Hugging Face: Muse Glimmer 30B](https://huggingface.co/meta-models/Muse-Glimmer-30B) — leído el 23 de diciembre de 2026',
@@ -6162,6 +6242,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '[Hugging Face: Llama 4 Scout](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E) — leído el 23 de diciembre de 2026',
           '[Hugging Face: Phi-4](https://huggingface.co/microsoft/phi-4) — leído el 23 de diciembre de 2026',
           '[Hugging Face: Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — leído el 23 de diciembre de 2026',
+          '[Hugging Face: Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) — leído el 23 de diciembre de 2026',
           '[Cheng et al.: Dated Data (arXiv 2403.12958)](https://arxiv.org/abs/2403.12958) — leído el 23 de diciembre de 2026',
           '[Microsoft Developer blog: Knowledge cutoff is a poor proxy for model capability](https://developer.microsoft.com/blog/knowledge-cutoff-is-a-poor-proxy-for-model-capability/) — leído el 23 de diciembre de 2026',
           '[Stellagent: AI latest-info sources](https://stellagent.ai/ai-search-dock/blog/ai-latest-info-sources) — leído el 23 de diciembre de 2026',
