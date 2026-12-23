@@ -192,6 +192,10 @@
     "src/lib/power-local-llm/articles/inbox-zero-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan and extra-account prices set by Inbox Zero Inc. on its pricing page (Starter, Plus, Professional); no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/enterprise-rag-vector-database-deployment-guide-2026.ts": {
+      "reason": "All dollar amounts are vendor-billed USD SaaS plan prices from Pinecone, Zilliz Cloud, Weaviate Cloud and Actian VectorAI DB pricing pages (USD only); no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }

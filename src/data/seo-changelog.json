@@ -136674,5 +136674,38 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "30001e45-9c27-4bbd-a11d-6f5fcbe3d769",
+    "slug": "power-local-llm/enterprise-rag-vector-database-deployment-guide",
+    "date": "2026-12-23T16:27:08.208Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Enterprise Vector DB: Self-Hosted vs Managed (2026)",
+        "new": "Enterprise Vector DB: Self-Hosted vs Managed, SSO (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Self-hosted vs managed vector database for enterprise RAG: SLA and SSO tiers by vendor, multi-tenant isolation, migration and a procurement checklist.",
+        "new": "Which vector database plans list SSO, audit logs, private networking and SLA, plus self-hosted vs managed, tenant isolation and a procurement checklist."
+      }
+    ],
+    "reason": "EN seoTitle and metaDescription rewritten to name SSO, audit logs, private networking and SLA (GSC: top queries on SSO and audit logging, 1250 impressions, 0 clicks); no non-EN meta change",
+    "queries": [
+      "vector databases with enterprise sso and audit logging",
+      "managed vs self-hosted vector database: which should i pick?",
+      "when should i self-host a vector database instead of using a managed one?",
+      "vector database self-hosted vs cloud deployment options",
+      "enterprise vector database"
+    ],
+    "baseline": {
+      "position": 14.43,
+      "impressions": 1250,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
