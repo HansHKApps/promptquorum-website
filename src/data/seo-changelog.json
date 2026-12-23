@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -137621,6 +137621,119 @@
       "impressions": 1478,
       "clicks": 0,
       "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "281ec607-4269-49be-89c5-b142e792c2e0",
+    "slug": "local-llms/gpu-vs-ai-subscription-roi",
+    "date": "2026-12-23T19:16:03.340Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: Break-Even Takes About 2 Years",
+        "new": "GPU vs ChatGPT Plus 2026: Break-Even Takes About 3 Years"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "A new RTX 5060 Ti 16 GB (about $618) breaks even with ChatGPT Plus ($240/year) in roughly 31-32 months. Break-even tables for Plus and Pro $100.",
+        "new": "A new RTX 5060 Ti 16 GB (about $775) breaks even with ChatGPT Plus ($240/year) in roughly 39-40 months. Break-even tables for Plus and a $100 plan."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: punto de equilibrio en 2 años",
+        "new": "GPU vs ChatGPT Plus 2026: equilibrio en unos 3 años"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Una RTX 5060 Ti de 16 GB (unos $618) iguala a ChatGPT Plus ($240/año) en 31-32 meses. Tablas de punto de equilibrio frente a Plus y Pro $100 en USD.",
+        "new": "Una RTX 5060 Ti de 16 GB (unos $775) iguala a ChatGPT Plus ($240/año) en 39-40 meses. Tablas de equilibrio frente a Plus y a un plan de $100 en USD."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "GPU مقابل ChatGPT Plus 2026: التعادل خلال نحو سنتين",
+        "new": "GPU مقابل ChatGPT Plus 2026: التعادل خلال نحو 3 سنوات"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "RTX 5060 Ti بسعة 16 GB (نحو $618) تتعادل مع ChatGPT Plus ($240/year) خلال 31 إلى 32 شهرًا. جداول التعادل مقابل Plus وPro $100 بالدولار.",
+        "new": "RTX 5060 Ti بسعة 16 GB (نحو $775) تتعادل مع ChatGPT Plus ($240/year) خلال 39 إلى 40 شهرًا. جداول التعادل مقابل Plus وخطة $100 بالدولار."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: ponto de equilíbrio em 2 anos",
+        "new": "GPU vs ChatGPT Plus 2026: equilíbrio em cerca de 3 anos"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Uma RTX 5060 Ti de 16 GB (cerca de US$ 618) empata com o ChatGPT Plus (US$ 240/ano) em 31 a 32 meses. Tabelas de equilíbrio com Plus e Pro US$ 100.",
+        "new": "Uma RTX 5060 Ti de 16 GB (cerca de US$ 775) empata com o ChatGPT Plus (US$ 240/ano) em 39 a 40 meses. Tabelas de equilíbrio com Plus e plano de US$ 100."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "GPU vs. ChatGPT Plus 2026: Break-even nach etwa 2 Jahren",
+        "new": "GPU vs. ChatGPT Plus 2026: Break-even nach etwa 3 Jahren"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Eine neue RTX 5060 Ti 16 GB (rund 618 $) erreicht den Break-even gegenüber ChatGPT Plus (240 $/Jahr) nach 31 bis 32 Monaten. Tabellen zu Plus und Pro.",
+        "new": "Eine neue RTX 5060 Ti 16 GB (rund 775 $) hat gegenüber ChatGPT Plus (240 $/Jahr) nach 39 bis 40 Monaten den Break-even. Tabellen zu Plus und 100-$-Tarif."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026 : rentabilisé en 2 ans environ",
+        "new": "GPU vs ChatGPT Plus 2026 : rentabilisé en 3 ans environ"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Une RTX 5060 Ti 16 Go (environ 618 $) rentabilise ChatGPT Plus (240 $/an) en 31 à 32 mois. Tableaux de seuil de rentabilité face à Plus et Pro 100 $.",
+        "new": "Une RTX 5060 Ti 16 Go (environ 775 $) rentabilise ChatGPT Plus (240 $/an) en 39 à 40 mois. Tableaux de rentabilité face à Plus et à une offre à 100 $."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: 2年で回収",
+        "new": "GPU vs ChatGPT Plus 2026: 約3年で回収"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "RTX 5060 Ti 16 GB(約$618)はChatGPT Plus($240/年)と約31〜32か月で損益分岐。PlusとPro $100の損益分岐表をUSDで解説します。",
+        "new": "RTX 5060 Ti 16 GB(約$775)はChatGPT Plus($240/年)と約39〜40か月で損益分岐。Plusと$100プランの損益分岐表をUSDで解説します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026:约2年回本",
+        "new": "GPU vs ChatGPT Plus 2026:约3年回本"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "全新RTX 5060 Ti 16 GB(约$618)相对ChatGPT Plus($240/年)约31至32个月回本。附Plus与Pro $100的回本对照表(美元)。",
+        "new": "全新RTX 5060 Ti 16 GB(约$775)相对ChatGPT Plus($240/年)约39至40个月回本。附Plus与$100方案的回本对照表(美元)。"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "GPU vs ChatGPT Plus 2026: 약 2년 만에 손익분기",
+        "new": "GPU vs ChatGPT Plus 2026: 약 3년 만에 손익분기"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "새 RTX 5060 Ti 16 GB(약 $618)는 ChatGPT Plus($240/년) 대비 약 31~32개월에 손익분기에 도달합니다. Plus와 Pro $100 비교표(USD).",
+        "new": "새 RTX 5060 Ti 16 GB(약 $775)는 ChatGPT 구독료(Plus $240/년) 대비 약 39~40개월에 손익분기에 도달합니다. Plus와 $100 요금제 비교표(USD)."
+      }
+    ],
+    "reason": "Full refresh: current prices, sources, 9-locale titles and metas re-reviewed (no clear query target in GSC)",
+    "queries": [
+      "gpu lease vs buy",
+      "ai storage",
+      "chatgpt 구독료",
+      "gpu plus",
+      "chat gpt gpu"
+    ],
+    "baseline": {
+      "position": 6.17,
+      "impressions": 398,
+      "clicks": 3,
+      "ctr": 0.007537688442211055,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
