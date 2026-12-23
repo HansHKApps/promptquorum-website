@@ -1565,3 +1565,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/power-local-llm/rescript-review,3158,3737,707,128,22.4,4.1,1,346ffa6b2,0bc8c5062
 2026-12-23,batch6,/power-local-llm/local-llm-code-review-ci-cd,4933,6208,1898,623,38.5,12.6,9,ea118342f,6d6db2f13
 2026-12-23,batch6,/power-local-llm/sokuji-review,3667,4598,1191,260,32.5,7.1,2,ea118342f,4933d6df9
+2026-12-23,batch6,/power-local-llm/papersgpt-review,2971,4709,2145,407,72.2,13.7,6,6d5f9793b,96f6e2703
