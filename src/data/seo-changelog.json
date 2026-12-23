@@ -134968,5 +134968,97 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "2cbe76b8-e53e-4e2d-bd53-6a94b9e76b38",
+    "slug": "power-local-llm/pooled-review",
+    "date": "2026-12-23T14:56:16.164Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Pooled Review: Browser-Based P2P LLM Inference",
+        "new": "Pooled Review: Browser-Based P2P LLM Inference (SwarmLLM)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Pooled review: free, open-source (MIT) peer-to-peer LLM inference in the browser. Pools device GPU memory via WebGPU/WebRTC, no install, no account.",
+        "new": "Pooled (formerly SwarmLLM) review: P2P LLM inference in the browser. Per its docs: MIT license, no install, no account, host sees all. Not tested."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Pooled Review: Browserbasierte P2P-LLM-Inferenz",
+        "new": "Pooled Review: Browserbasierte P2P-LLM-Inferenz (SwarmLLM)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Pooled Review: kostenlose, quelloffene (MIT) Peer-to-Peer-LLM-Inferenz im Browser. Bündelt GPU-Speicher via WebGPU/WebRTC, ohne Installation, ohne Konto.",
+        "new": "Pooled-Review (früher SwarmLLM): P2P-LLM-Inferenz im Browser. Laut Doku: MIT-Lizenz, ohne Installation und Konto, Host sieht alles. Nicht getestet."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Pooled review: inferencia LLM entre pares gratuita y de código abierto (MIT) en el navegador. Agrupa memoria GPU vía WebGPU/WebRTC, sin instalar, sin cuenta.",
+        "new": "Reseña de Pooled (antes SwarmLLM): inferencia LLM P2P en el navegador. Según su doc: licencia MIT, sin instalar ni cuenta, anfitrión ve todo. Sin probar."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Pooled review : inférence LLM pair à pair gratuite et open source (MIT) dans le navigateur. Mutualise la mémoire GPU via WebGPU/WebRTC, sans installation ni compte.",
+        "new": "Avis sur Pooled (ex-SwarmLLM) : inférence LLM P2P dans le navigateur. Selon sa doc : licence MIT, sans installation ni compte, l\\'hôte voit tout. Non testé."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Pooledレビュー：無料・オープンソース（MIT）のブラウザ内ピアツーピアLLM推論。WebGPU/WebRTCでGPUメモリをプール、インストール・アカウント不要。",
+        "new": "Pooled（旧SwarmLLM）の点評：ブラウザで動くP2P LLM推論。公式ドキュメントによるとMITライセンス、インストール不要、アカウント不要、ホストにはすべて見える。未テスト。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Pooled 评测：浏览器中的点对点 LLM 推理",
+        "new": "Pooled 点评：浏览器中的点对点 LLM 推理"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Pooled 评测：浏览器 P2P LLM 推理",
+        "new": "Pooled 点评：浏览器 P2P LLM 推理"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Pooled 评测：免费开源（MIT）的浏览器点对点 LLM 推理工具。通过 WebGPU/WebRTC 汇集 GPU 显存，无需安装，无需账号。",
+        "new": "Pooled（原 SwarmLLM）点评：在浏览器中进行 P2P LLM 推理。据官方文档：MIT 许可证、无需安装、无需账号，主持人能看到全部内容。未经测试。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Pooled Review: inferência LLM P2P no navegador",
+        "new": "Pooled Review: inferência LLM P2P no navegador (SwarmLLM)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Pooled review: inferência LLM ponto a ponto gratuita e de código aberto (MIT) no navegador. Agrupa memória de GPU via WebGPU/WebRTC, sem instalar, sem conta.",
+        "new": "Resenha do Pooled (antes SwarmLLM): inferência LLM P2P no navegador. Segundo a doc: licença MIT, sem instalar nem conta, anfitrião vê tudo. Não testado."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Pooled: استدلال LLM من نظير إلى نظير مجاني ومفتوح المصدر (MIT) في المتصفح. يجمع ذاكرة GPU عبر WebGPU/WebRTC، دون تثبيت أو حساب.",
+        "new": "مراجعة Pooled (سابقًا SwarmLLM): استدلال LLM نظير إلى نظير في المتصفح. حسب وثائقه: MIT، بلا تثبيت أو حساب، ويرى المضيف كل شيء. لم يجرّبه PromptQuorum."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Pooled 리뷰: 무료 오픈소스(MIT) 브라우저 기반 P2P LLM 추론. WebGPU/WebRTC로 GPU 메모리를 모으며, 설치나 계정이 필요 없습니다.",
+        "new": "Pooled(구 SwarmLLM) 리뷰: 브라우저에서 P2P LLM 추론. 공식 문서에 따르면 MIT 라이선스, 설치와 계정 불필요, 호스트가 모든 내용을 봅니다. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "refresh: formerly SwarmLLM, models/Serve API/host visibility, p2p llm + pooled github queries, attributed read-form, ZH 点评",
+    "queries": [
+      "p2p llm",
+      "pooled github",
+      "pooled",
+      "promptquorum"
+    ],
+    "baseline": {
+      "position": 10.43,
+      "impressions": 267,
+      "clicks": 2,
+      "ctr": 0.00749063670411985,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
