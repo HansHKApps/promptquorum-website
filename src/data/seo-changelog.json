@@ -138487,5 +138487,93 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ef63530e-3b04-4df0-97b3-5270b0eaeb46",
+    "slug": "balcony-solar/do-you-need-a-battery-balcony-solar",
+    "date": "2026-12-23T20:36:26.613Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Do you need a battery for balcony solar? Usually not — the honest answer depends on one number: the gap between your utility\\'s export credit and import rate.",
+        "new": "A balcony solar battery is optional. Costs, size, safety and registration as stated by German consumer bodies, plus a payback example. Not tested."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Necesitas una batería para energía solar de balcón? Generalmente no — la respuesta honesta depende de un número: la diferencia entre el crédito de exportación de tu compañía eléctrica y su tarifa de importación.",
+        "new": "La batería para solar de balcón es opcional. Costes, tamaño, seguridad y registro según organismos alemanes, más un ejemplo de amortización. Sin pruebas."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Você precisa de uma bateria para energia solar de varanda? Geralmente não — a resposta honesta depende de um número: a diferença entre o crédito de exportação da sua concessionária e sua tarifa de importação.",
+        "new": "A bateria para solar de varanda é opcional. Custos, tamanho, segurança e registro segundo órgãos alemães, mais um exemplo de retorno. Sem testes."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "هل تحتاج إلى بطارية للطاقة الشمسية للشرفة؟ عادةً لا — تعتمد الإجابة الصادقة على رقم واحد: الفجوة بين رصيد التصدير لدى شركة الكهرباء الخاصة بك وتعرفة الاستيراد.",
+        "new": "بطارية الطاقة الشمسية للشرفة اختيارية. التكلفة والسعة والسلامة والتسجيل كما تذكرها جهات ألمانية لحماية المستهلك، مع مثال استرداد. دون اختبار."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー用バッテリー：本当に必要？",
+        "new": "バルコニーソーラーのバッテリーは必要？費用・安全・規則"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "バルコニーソーラーにバッテリーは必要？通常は不要 — 正直な答えは1つの数字次第：電力会社の輸出クレジットと輸入料金の差。",
+        "new": "バルコニーソーラーのバッテリーは任意です。ドイツの消費者団体などが述べる費用・容量・安全・登録と、元が取れるかの試算例をまとめました。試験はしていません。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏电池：真的需要吗？",
+        "new": "阳台光伏需要电池吗？成本、安全、登记规则与回本估算对照"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏需要电池吗？通常不需要——诚实的答案取决于一个数字：你所在电力公司的并网补偿与购电价格之间的差距。",
+        "new": "阳台光伏的电池是可选的。汇总德国消费者机构、消防和标准组织对成本、容量、安全与登记的说法，并附回本估算示例。PromptQuorum未做实测。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Batterie solaire de balcon : en avez-vous vraiment besoin ?",
+        "new": "Batterie solaire de balcon : en avez-vous besoin ?"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avez-vous besoin d\\'une batterie pour le solaire de balcon ? Généralement pas — la réponse honnête dépend d\\'un chiffre : l\\'écart entre le crédit d\\'exportation de votre fournisseur et son tarif d\\'importation.",
+        "new": "La batterie pour solaire de balcon est facultative. Coûts, taille, sécurité et déclaration selon des associations allemandes, avec un exemple. Non testé."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "발코니 태양광 배터리: 정말 필요한가요?",
+        "new": "발코니 태양광 배터리, 정말 필요한가요? 비용·안전·등록 정리"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "발코니 태양광에 배터리가 필요한가요? 대개 필요하지 않습니다 — 솔직한 답은 한 가지 수치에 달려 있습니다: 전력회사의 수출 크레딧과 수입 요금 간의 차이.",
+        "new": "발코니 태양광 배터리는 선택 사항입니다. 독일 소비자 단체 등이 밝힌 비용·용량·안전·등록과 투자 회수 예시를 정리했습니다. 시험은 하지 않았습니다."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Brauchen Sie einen Speicher für Balkonsolar? Meist nicht — die ehrliche Antwort hängt von einer Zahl ab: der Differenz zwischen der Einspeisevergütung Ihres Versorgers und dem Strombezugspreis.",
+        "new": "Ein Balkonsolar-Speicher ist optional. Kosten, Größe, Sicherheit und Anmeldung laut deutschen Verbraucherstellen, dazu ein Rechenbeispiel. Nicht getestet."
+      }
+    ],
+    "reason": "Meta descriptions rewritten as a sourced, not-tested summary in all locales; ja/zh/ko titles lengthened and fr title shortened to meet locale budgets",
+    "queries": [
+      "balcony solar battery storage",
+      "solar balcony battery",
+      "battery for balcony solar",
+      "balkonsolar speicher",
+      "bateria de balcon"
+    ],
+    "baseline": {
+      "position": 7.6,
+      "impressions": 35,
+      "clicks": 2,
+      "ctr": 0.05714285714285714,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
