@@ -941,7 +941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '已经在使用多个 AI 编程或业务智能体、希望有一个自托管的地方统一管理目标、预算和审批的用户，以及正在比较智能体编排工具的人',
     primaryTerm: 'Paperclip',
     title: 'Paperclip 介绍与评述：面向 AI 智能体团队的开源管理平台',
-    seoTitle: 'Paperclip 介绍与评述：开源 AI 智能体团队管理平台，自托管',
+    seoTitle: 'Paperclip 介绍与评述：开源 AI 智能体团队管理平台',
     intro: 'Paperclip（[paperclip.ing](https://paperclip.ing)，源代码在 [github.com/paperclipai/paperclip](https://github.com/paperclipai/paperclip)）是一个免费开源的 Node.js 服务器，带有 React 界面，把 AI 智能体像公司一样组织起来：组织架构图、目标、任务、预算和审批步骤。它不包含模型，需要您接入已在使用的智能体。本文涵盖它的功能、安装方式、运行成本、能否使用本地模型、许可证、遥测与隐私声明，以及它与目录中其他智能体工具的区别。PromptQuorum 没有实际测试过 Paperclip；所有说法均来自厂商页面和 GitHub 仓库，读取于 2026 年 12 月 23 日。',
     metaDescription: 'Paperclip 介绍与评述：MIT 许可的免费自托管管理平台，为 AI 智能体团队提供目标、预算和审批。含安装方式、运行成本、本地 LLM、遥测与隐私说明。',
     readTime: '阅读约8分钟',
