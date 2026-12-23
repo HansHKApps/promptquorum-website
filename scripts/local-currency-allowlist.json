@@ -88,6 +88,10 @@
     "src/lib/power-local-llm/articles/clore-ai-review.ts": {
       "reason": "All dollar amounts are vendor-billed or listing USD prices: Clore.ai deposit and withdrawal minimums, host listing prices read from the Clore.ai marketplace API, USDT/USDC stablecoin amounts; no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/activepieces-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD plan prices on the Activepieces pricing page: Free $0, Plus $20 a month and Team $200 a month, set by Activepieces Inc. in USD only; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }

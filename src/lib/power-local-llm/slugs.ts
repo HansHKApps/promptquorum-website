@@ -831,6 +831,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'budibase-review': 'budibase-review',
   'tooljet-review': 'tooljet-review',
   'kady-review': 'kady-review',
+  'activepieces-review': 'activepieces-review',
   'unstract-review': 'unstract-review',
   'pipeshub-review': 'pipeshub-review',
   'pandawiki-review': 'pandawiki-review',

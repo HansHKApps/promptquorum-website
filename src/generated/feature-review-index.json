@@ -2828,5 +2828,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "typebot-review",
     "url": "/power-local-llm/typebot-review"
+  },
+  "activepieces": {
+    "cluster": "power-local-llm",
+    "urlSlug": "activepieces-review",
+    "url": "/power-local-llm/activepieces-review"
   }
 }

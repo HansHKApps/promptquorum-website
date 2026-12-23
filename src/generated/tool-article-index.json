@@ -15529,6 +15529,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "activepieces-review",
+        "title": "Activepieces Review: Self-Hosted Workflow Automation with AI Agents",
+        "url": "/power-local-llm/activepieces-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "alpaca-review",
         "title": "Alpaca Review: The GNOME Desktop Chat Client for Ollama",
         "url": "/power-local-llm/alpaca-review",
@@ -15582,17 +15590,9 @@
         "url": "/power-local-llm/elevenlabs-vs-local-tts-piper-xtts",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kokoro-vs-elevenlabs",
-        "title": "Kokoro vs ElevenLabs: Free Local TTS or Paid Cloud? (2026)",
-        "url": "/power-local-llm/kokoro-vs-elevenlabs",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 340,
+    "totalCount": 341,
     "capped": true
   },
   "Qdrant": {
@@ -22119,6 +22119,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Activepieces": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "activepieces-review",
+        "title": "Activepieces Review: Self-Hosted Workflow Automation with AI Agents",
+        "url": "/power-local-llm/activepieces-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }
