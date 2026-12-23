@@ -133,13 +133,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**Side-panel chat with parallel tasks.** Several tasks can run in separate tab groups, with image, file and screenshot attachments and results saved to Downloads as CSV or Markdown.',
-            '**Ask and Auto modes.** Ask mode (the default) shows an approval card before submitting, sending, deleting or uploading; Auto mode skips it. Payments, passwords, codes and access grants always go to you, per the docs.',
+            '**Ask and Auto modes.** Ask mode (the default) shows an approval card before submitting, sending, deleting or uploading; Auto mode skips it. Payments, passwords, codes and access grants always go to you, per the docs. The docs add that the agent may not notice every such step.',
             '**Per-site rules.** Each site can be set to Allow, Ask or Block; a site rule overrides the mode and matches the exact host.',
             '**Model choice per chat.** You pick the model and reasoning effort for each chat, and a Test models button in Settings marks models that lack tool calling.',
             '**Vision when the model supports it.** With a vision model the agent can take screenshots and see attached images; without one it reads pages as text.',
             '**Shortcuts, voice and memory.** Saved prompt shortcuts triggered with a slash, an Ask Nanobrowser about this entry in the right-click menu for selected text, voice input through OpenAI or Gemini, persistent memory and automatic summarising of long chats.',
             '**Attachments.** Per the troubleshooting docs, PNG, JPEG, WebP and GIF images and text files can be attached, at most 25 MB per file; PDF and Office files cannot be read in this version.',
-            '**Chat history with export.** Chats can be exported to Markdown, and the README lists English, Simplified Chinese and Traditional Chinese interfaces.',
+            '**Chat history with export.** Chats can be exported to Markdown, and the README lists English, Simplified Chinese and Traditional Chinese interfaces. The changelog entry for version 0.1.13 (22 November 2025) says a Brazilian Portuguese interface was added, which the README list does not show.',
             '**Element IDs.** The README says a control layer with no AI model in it gives each page element an ID tied to that element, performs real browser input and checks state before acting, using Chrome\'s debugger API and Puppeteer.',
           ],
         },
@@ -207,7 +207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Tool': 'Nanobrowser', 'Per its review page': 'Chrome and Edge extension; Apache-2.0; cloud or local models' },
             { 'Tool': '[Browser Use](/power-local-llm/browser-use-review)', 'Per its review page': 'Python library and CLI for scripting a browser agent; MIT; optional paid cloud' },
             { 'Tool': '[BrowserOS](/power-local-llm/browseros-review)', 'Per its review page': 'AI browser (Chromium fork) for Mac, Windows and Linux; AGPL-3.0' },
-            { 'Tool': '[LastBrowser](/power-local-llm/lastbrowser-review)', 'Per its review page': 'Desktop browser for Windows with a built-in Sidekick AI sidebar' },
+            { 'Tool': '[LastBrowser](/power-local-llm/lastbrowser-review)', 'Per its review page': 'Windows browser (Linux preview) with a Sidekick AI sidebar' },
             { 'Tool': '[Local Operator](/power-local-llm/local-operator-review)', 'Per its review page': 'Desktop agent app that writes and runs code on your computer' },
           ],
         },
@@ -221,7 +221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Does Nanobrowser work in Firefox or Brave?',
-              a: 'The README lists only Chrome and Edge as supported and Firefox, Safari and other Chromium-based browsers such as Opera, Arc and Brave as not supported; it says Nanobrowser may work in them but they are not tested. A Firefox Add-ons listing called Nanobrowser: AI Web Agent from a publisher shown as Manas exists (version 0.4.1, 90 users, last update 29 July 2026 when read on 23 December 2026), but the README and docs pages read do not link to it, so PromptQuorum cannot say whether the project is behind it. PromptQuorum has tried none of these.',
+              a: 'The README lists only Chrome and Edge as supported and Firefox, Safari and other Chromium-based browsers such as Opera, Arc and Brave as not supported; it says Nanobrowser may work in them but they are not tested. A Firefox Add-ons listing called Nanobrowser:AI Web Agent from a publisher shown as Manas exists (version 0.4.1, 90 users, last update 29 July 2026 when read on 23 December 2026), but the README and docs pages read do not link to it, so PromptQuorum cannot say whether the project is behind it. PromptQuorum has tried none of these.',
             },
             {
               q: 'How do I connect Ollama or LM Studio?',
@@ -233,7 +233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Can the agent act without asking me?',
-              a: 'In Auto mode it submits, sends, deletes and uploads without asking, but payments, passwords, card numbers, one-time codes and access grants still go to you. A site rule set to Ask forces a prompt even in Auto mode, and Block stops the agent from opening the site. The docs add that the agent can miss some changes, such as icon-only buttons, and then run them without asking.',
+              a: 'In Auto mode it submits, sends, deletes and uploads without asking, but payments, passwords, card numbers, one-time codes and access grants still go to you. The docs add that the agent may not notice every such step. A site rule set to Ask forces a prompt even in Auto mode, and Block stops the agent from opening the site. The docs also say the agent can miss some changes, such as icon-only buttons, and then run them without asking.',
             },
             {
               q: 'Which pages can the agent not use?',
@@ -409,13 +409,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**Chat in der Seitenleiste mit parallelen Aufgaben.** Mehrere Aufgaben können in getrennten Tab-Gruppen laufen, mit Bild-, Datei- und Screenshot-Anhängen und Ergebnissen, die als CSV oder Markdown im Download-Ordner landen.',
-            '**Ask- und Auto-Modus.** Der Ask-Modus (Standard) zeigt vor Absenden, Senden, Löschen oder Hochladen eine Freigabekarte; der Auto-Modus überspringt sie. Zahlungen, Passwörter, Codes und Zugriffsfreigaben bleiben laut Dokumentation immer bei Ihnen.',
+            '**Ask- und Auto-Modus.** Der Ask-Modus (Standard) zeigt vor Absenden, Senden, Löschen oder Hochladen eine Freigabekarte; der Auto-Modus überspringt sie. Zahlungen, Passwörter, Codes und Zugriffsfreigaben bleiben laut Dokumentation immer bei Ihnen. Die Dokumentation ergänzt, dass der Agent nicht jeden solchen Schritt bemerken muss.',
             '**Regeln pro Website.** Jede Website lässt sich auf Allow, Ask oder Block setzen; eine Website-Regel hat Vorrang vor dem Modus und gilt für den exakten Host.',
             '**Modellwahl pro Chat.** Sie wählen Modell und Reasoning-Aufwand für jeden Chat, und eine Schaltfläche „Test models“ in den Einstellungen markiert Modelle ohne Tool-Aufrufe.',
             '**Bildverständnis, wenn das Modell es kann.** Mit einem Vision-Modell kann der Agent Screenshots aufnehmen und angehängte Bilder sehen; ohne eines liest er Seiten als Text.',
             '**Kurzbefehle, Sprache und Gedächtnis.** Gespeicherte Prompt-Kurzbefehle per Schrägstrich, ein Eintrag „Ask Nanobrowser about this“ im Kontextmenü für markierten Text, Spracheingabe über OpenAI oder Gemini, dauerhaftes Gedächtnis und automatisches Zusammenfassen langer Chats.',
             '**Anhänge.** Laut Fehlerbehebungs-Dokumentation lassen sich Bilder (PNG, JPEG, WebP, GIF) und Textdateien anhängen, höchstens 25 MB pro Datei; PDF- und Office-Dateien kann diese Version nicht lesen.',
-            '**Chatverlauf mit Export.** Chats lassen sich als Markdown exportieren, und das README nennt Oberflächen auf Englisch, in vereinfachtem und in traditionellem Chinesisch.',
+            '**Chatverlauf mit Export.** Chats lassen sich als Markdown exportieren, und das README nennt Oberflächen auf Englisch, in vereinfachtem und in traditionellem Chinesisch. Der Changelog-Eintrag zu Version 0.1.13 (22. November 2025) nennt zusätzlich eine brasilianisch-portugiesische Oberfläche, die in der README-Liste nicht steht.',
             '**Element-IDs.** Laut README gibt eine Steuerungsschicht ohne KI-Modell jedem Seitenelement eine an dieses Element gebundene ID, führt echte Browser-Eingaben aus und prüft den Zustand vor dem Handeln, über Chromes Debugger-API und Puppeteer.',
           ],
         },
@@ -483,7 +483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Tool': 'Nanobrowser', 'Laut Rezension': 'Chrome- und Edge-Erweiterung; Apache-2.0; Cloud- oder lokale Modelle' },
             { 'Tool': '[Browser Use](/de/power-local-llm/browser-use-review)', 'Laut Rezension': 'Python-Bibliothek und CLI für Browser-Agenten; MIT; optional kostenpflichtige Cloud' },
             { 'Tool': '[BrowserOS](/de/power-local-llm/browseros-review)', 'Laut Rezension': 'KI-Browser (Chromium-Fork) für Mac, Windows und Linux; AGPL-3.0' },
-            { 'Tool': '[LastBrowser](/de/power-local-llm/lastbrowser-review)', 'Laut Rezension': 'Desktop-Browser für Windows mit eingebauter KI-Seitenleiste Sidekick' },
+            { 'Tool': '[LastBrowser](/de/power-local-llm/lastbrowser-review)', 'Laut Rezension': 'Windows-Browser (Linux-Vorschau) mit KI-Leiste Sidekick' },
             { 'Tool': '[Local Operator](/de/power-local-llm/local-operator-review)', 'Laut Rezension': 'Desktop-Agent-App, die Code auf Ihrem Rechner schreibt und ausführt' },
           ],
         },
@@ -497,7 +497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Funktioniert Nanobrowser in Firefox oder Brave?',
-              a: 'Das README führt nur Chrome und Edge als unterstützt und Firefox, Safari sowie andere Chromium-basierte Browser wie Opera, Arc und Brave als nicht unterstützt; Nanobrowser könne darin laufen, sei dort aber nicht getestet. Ein Eintrag bei Firefox Add-ons namens Nanobrowser: AI Web Agent von einem als Manas angezeigten Herausgeber existiert (Version 0.4.1, 90 Nutzer, zuletzt aktualisiert am 29. Juli 2026, gelesen am 23. Dezember 2026), doch README und gelesene Dokumentationsseiten verlinken ihn nicht, daher kann PromptQuorum nicht sagen, ob das Projekt dahintersteht. PromptQuorum hat nichts davon ausprobiert.',
+              a: 'Das README führt nur Chrome und Edge als unterstützt und Firefox, Safari sowie andere Chromium-basierte Browser wie Opera, Arc und Brave als nicht unterstützt; Nanobrowser könne darin laufen, sei dort aber nicht getestet. Ein Eintrag bei Firefox Add-ons namens Nanobrowser:AI Web Agent von einem als Manas angezeigten Herausgeber existiert (Version 0.4.1, 90 Nutzer, zuletzt aktualisiert am 29. Juli 2026, gelesen am 23. Dezember 2026), doch README und gelesene Dokumentationsseiten verlinken ihn nicht, daher kann PromptQuorum nicht sagen, ob das Projekt dahintersteht. PromptQuorum hat nichts davon ausprobiert.',
             },
             {
               q: 'Wie verbinde ich Ollama oder LM Studio?',
@@ -509,7 +509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Kann der Agent handeln, ohne zu fragen?',
-              a: 'Im Auto-Modus sendet, löscht und lädt er ohne Nachfrage hoch, doch Zahlungen, Passwörter, Kartennummern, Einmalcodes und Zugriffsfreigaben bleiben bei Ihnen. Eine Website-Regel auf Ask erzwingt auch im Auto-Modus eine Nachfrage, und Block hindert den Agenten daran, die Seite zu öffnen. Die Dokumentation ergänzt, dass der Agent manche Änderungen übersehen kann, etwa Schaltflächen nur mit Symbol, und sie dann ohne Nachfrage ausführt.',
+              a: 'Im Auto-Modus sendet, löscht und lädt er ohne Nachfrage hoch, doch Zahlungen, Passwörter, Kartennummern, Einmalcodes und Zugriffsfreigaben bleiben bei Ihnen. Die Dokumentation ergänzt, dass der Agent nicht jeden solchen Schritt bemerken muss. Eine Website-Regel auf Ask erzwingt auch im Auto-Modus eine Nachfrage, und Block hindert den Agenten daran, die Seite zu öffnen. Die Dokumentation nennt außerdem, dass der Agent manche Änderungen übersehen kann, etwa Schaltflächen nur mit Symbol, und sie dann ohne Nachfrage ausführt.',
             },
             {
               q: 'Welche Seiten kann der Agent nicht nutzen?',
@@ -685,13 +685,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**Chat en el panel lateral con tareas en paralelo.** Varias tareas pueden ejecutarse en grupos de pestañas distintos, con adjuntos de imágenes, archivos y capturas, y resultados guardados en Descargas como CSV o Markdown.',
-            '**Modos Ask y Auto.** El modo Ask (el predeterminado) muestra una tarjeta de aprobación antes de enviar, borrar o subir; el modo Auto la omite. Los pagos, las contraseñas, los códigos y las concesiones de acceso siempre te los deja a ti, según la documentación.',
+            '**Modos Ask y Auto.** El modo Ask (el predeterminado) muestra una tarjeta de aprobación antes de enviar, borrar o subir; el modo Auto la omite. Los pagos, las contraseñas, los códigos y las concesiones de acceso siempre te los deja a ti, según la documentación. La documentación añade que el agente puede no detectar todos esos pasos.',
             '**Reglas por sitio.** Cada sitio puede ponerse en Allow, Ask o Block; una regla de sitio prevalece sobre el modo y coincide con el host exacto.',
             '**Elección de modelo por chat.** Eliges el modelo y el esfuerzo de razonamiento en cada chat, y un botón Test models en Ajustes marca los modelos sin llamadas a herramientas.',
             '**Visión si el modelo la admite.** Con un modelo de visión, el agente puede hacer capturas y ver imágenes adjuntas; sin él, lee las páginas como texto.',
             '**Atajos, voz y memoria.** Atajos de prompts guardados con una barra, una entrada Ask Nanobrowser about this en el menú contextual para el texto seleccionado, entrada de voz mediante OpenAI o Gemini, memoria persistente y resumen automático de chats largos.',
             '**Adjuntos.** Según la documentación de solución de problemas, se pueden adjuntar imágenes PNG, JPEG, WebP y GIF y archivos de texto, de 25 MB como máximo por archivo; los archivos PDF y Office no se pueden leer en esta versión.',
-            '**Historial de chat con exportación.** Los chats se pueden exportar a Markdown, y el README enumera interfaces en inglés, chino simplificado y chino tradicional.',
+            '**Historial de chat con exportación.** Los chats se pueden exportar a Markdown, y el README enumera interfaces en inglés, chino simplificado y chino tradicional. La entrada del changelog de la versión 0.1.13 (22 de noviembre de 2025) indica que se añadió una interfaz en portugués de Brasil, algo que la lista del README no recoge.',
             '**ID de elementos.** El README dice que una capa de control sin modelo de IA asigna a cada elemento de la página un ID ligado a ese elemento, realiza entradas reales del navegador y comprueba el estado antes de actuar, mediante la API de depuración de Chrome y Puppeteer.',
           ],
         },
@@ -699,7 +699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: 'Privacidad y flujo de datos',
           content: [
-            '**Según su política de privacidad, Nanobrowser no tiene cuenta ni un servidor de Nanobrowser que reciba chats o páginas: tus mensajes, los archivos adjuntos, el contenido de las pestañas en las que trabaja el agente y, con modelos de visión, las capturas van de tu navegador al proveedor de modelos que elijas.** Con un modelo local de Ollama o LM Studio, la política dice que esos datos se quedan en tu equipo. Añade que los valores de los campos de contraseña, tarjeta y código de un solo uso se retienen cuando se reconocen (puede que no reconozca todos) y que los inicios de sesión y las cookies permanecen en el navegador.',
+            '**Según su política de privacidad, Nanobrowser no tiene cuenta ni un servidor de Nanobrowser que reciba chats o páginas: tus mensajes, los archivos adjuntos, el contenido de las pestañas en las que trabaja el agente y, con modelos de visión, las capturas van de tu navegador al proveedor de modelos que elijas.** Con un modelo local de Ollama o LM Studio, la política dice que esos datos se quedan en tu equipo. Añade que los valores de los campos de contraseña, tarjeta y código de un solo uso se omiten cuando se reconocen (puede que no reconozca todos) y que los inicios de sesión y las cookies permanecen en el navegador.',
             'Otros flujos proceden de los textos de privacidad. La entrada de voz, si se activa, envía audio al modelo de voz de OpenAI o Google elegido, y la política dice que Nanobrowser no conserva las grabaciones. Dos interruptores de telemetría, ambos activados por defecto, envían un recuento diario anónimo y totales diarios de uso (número de tareas, herramientas usadas, códigos de error) a PostHog en Estados Unidos, conservados durante un año; la política dice que nunca incluyen páginas, sitios visitados, mensajes, archivos ni claves, y ambos se pueden desactivar en Ajustes, Datos. Al desinstalar se abre una encuesta opcional de Google Forms. La página de privacidad añade que el sitio web nanobrowser.ai usa Google Analytics y que la extensión no.',
             'La página de privacidad enumera los permisos de Chrome que la extensión necesita siempre, entre ellos el acceso a todos los sitios y el permiso de depuración, y dice que Chrome muestra una barra con el texto "\'Nanobrowser\' started debugging this browser" mientras el agente trabaja. La documentación de permisos añade que una página podría engañar al agente para que abra una dirección que lleve tus datos a otro sitio y que una página puede ver lo que el agente escribe antes de que se envíe nada; la página de privacidad dice que abrir páginas y escribir no piden confirmación en ningún modo y que ninguna protección contra la inyección de prompts es perfecta. Los textos leídos son del 13 de octubre de 2026 (PRIVACY.md en GitHub), del 18 de octubre de 2026 (documentación de permisos) y del 23 de noviembre de 2026 (página de privacidad); PromptQuorum no ha inspeccionado el tráfico de red.',
           ],
@@ -759,7 +759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Herramienta': 'Nanobrowser', 'Según su reseña': 'Extensión de Chrome y Edge; Apache-2.0; modelos en la nube o locales' },
             { 'Herramienta': '[Browser Use](/es/power-local-llm/browser-use-review)', 'Según su reseña': 'Biblioteca de Python y CLI para programar un agente de navegador; MIT; nube de pago opcional' },
             { 'Herramienta': '[BrowserOS](/es/power-local-llm/browseros-review)', 'Según su reseña': 'Navegador de IA (fork de Chromium) para Mac, Windows y Linux; AGPL-3.0' },
-            { 'Herramienta': '[LastBrowser](/es/power-local-llm/lastbrowser-review)', 'Según su reseña': 'Navegador de escritorio para Windows con barra lateral de IA Sidekick integrada' },
+            { 'Herramienta': '[LastBrowser](/es/power-local-llm/lastbrowser-review)', 'Según su reseña': 'Navegador para Windows (Linux en vista previa) y Sidekick IA' },
             { 'Herramienta': '[Local Operator](/es/power-local-llm/local-operator-review)', 'Según su reseña': 'App de agente de escritorio que escribe y ejecuta código en tu equipo' },
           ],
         },
@@ -773,7 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '¿Funciona Nanobrowser en Firefox o Brave?',
-              a: 'El README indica solo Chrome y Edge como compatibles y Firefox, Safari y otros navegadores basados en Chromium, como Opera, Arc y Brave, como no compatibles; dice que Nanobrowser podría funcionar en ellos pero no están probados. Existe una ficha de Firefox Add-ons llamada Nanobrowser: AI Web Agent de un editor que aparece como Manas (versión 0.4.1, 90 usuarios, última actualización el 29 de julio de 2026 al leerla el 23 de diciembre de 2026), pero el README y las páginas de documentación leídas no la enlazan, así que PromptQuorum no puede decir si el proyecto está detrás. PromptQuorum no ha probado ninguna de estas opciones.',
+              a: 'El README indica solo Chrome y Edge como compatibles y Firefox, Safari y otros navegadores basados en Chromium, como Opera, Arc y Brave, como no compatibles; dice que Nanobrowser podría funcionar en ellos pero no están probados. Existe una ficha de Firefox Add-ons llamada Nanobrowser:AI Web Agent de un editor que aparece como Manas (versión 0.4.1, 90 usuarios, última actualización el 29 de julio de 2026 al leerla el 23 de diciembre de 2026), pero el README y las páginas de documentación leídas no la enlazan, así que PromptQuorum no puede decir si el proyecto está detrás. PromptQuorum no ha probado ninguna de estas opciones.',
             },
             {
               q: '¿Cómo conecto Ollama o LM Studio?',
@@ -785,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '¿Puede el agente actuar sin preguntarme?',
-              a: 'En el modo Auto envía, borra y sube sin preguntar, pero los pagos, las contraseñas, los números de tarjeta, los códigos de un solo uso y las concesiones de acceso siguen siendo cosa tuya. Una regla de sitio en Ask fuerza la pregunta incluso en el modo Auto, y Block impide que el agente abra el sitio. La documentación añade que el agente puede pasar por alto algunos cambios, como los botones solo con icono, y ejecutarlos sin preguntar.',
+              a: 'En el modo Auto envía, borra y sube sin preguntar, pero los pagos, las contraseñas, los números de tarjeta, los códigos de un solo uso y las concesiones de acceso siguen siendo cosa tuya. La documentación añade que el agente puede no detectar todos esos pasos. Una regla de sitio en Ask fuerza la pregunta incluso en el modo Auto, y Block impide que el agente abra el sitio. La documentación indica también que el agente puede pasar por alto algunos cambios, como los botones solo con icono, y ejecutarlos sin preguntar.',
             },
             {
               q: '¿Qué páginas no puede usar el agente?',
@@ -961,13 +961,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**Chat dans le panneau latéral avec tâches en parallèle.** Plusieurs tâches peuvent tourner dans des groupes d’onglets distincts, avec des pièces jointes (images, fichiers, captures d’écran) et des résultats enregistrés dans Téléchargements au format CSV ou Markdown.',
-            '**Modes Ask et Auto.** Le mode Ask (par défaut) affiche une carte d’approbation avant de soumettre, d’envoyer, de supprimer ou de téléverser ; le mode Auto l’ignore. Les paiements, mots de passe, codes et octrois d’accès reviennent toujours à vous, selon la documentation.',
+            '**Modes Ask et Auto.** Le mode Ask (par défaut) affiche une carte d’approbation avant de soumettre, d’envoyer, de supprimer ou de téléverser ; le mode Auto l’ignore. Les paiements, mots de passe, codes et octrois d’accès reviennent toujours à vous, selon la documentation. La documentation ajoute que l’agent peut ne pas repérer chacune de ces étapes.',
             '**Règles par site.** Chaque site peut être réglé sur Allow, Ask ou Block ; une règle de site l’emporte sur le mode et correspond à l’hôte exact.',
             '**Choix du modèle par chat.** Vous choisissez le modèle et l’effort de raisonnement pour chaque chat, et un bouton Test models dans les réglages signale les modèles sans appel d’outils.',
             '**Vision si le modèle la prend en charge.** Avec un modèle de vision, l’agent peut prendre des captures d’écran et voir les images jointes ; sans lui, il lit les pages sous forme de texte.',
             '**Raccourcis, voix et mémoire.** Raccourcis de prompts enregistrés déclenchés par une barre oblique, une entrée Ask Nanobrowser about this dans le menu contextuel pour le texte sélectionné, saisie vocale via OpenAI ou Gemini, mémoire persistante et résumé automatique des longs chats.',
             '**Pièces jointes.** Selon la documentation de dépannage, des images PNG, JPEG, WebP et GIF et des fichiers texte peuvent être joints, 25 Mo au maximum par fichier ; les fichiers PDF et Office ne peuvent pas être lus dans cette version.',
-            '**Historique des chats avec export.** Les chats peuvent être exportés en Markdown, et le README indique des interfaces en anglais, en chinois simplifié et en chinois traditionnel.',
+            '**Historique des chats avec export.** Les chats peuvent être exportés en Markdown, et le README indique des interfaces en anglais, en chinois simplifié et en chinois traditionnel. L’entrée du changelog de la version 0.1.13 (22 novembre 2025) indique l’ajout d’une interface en portugais du Brésil, absente de la liste du README.',
             '**ID d’éléments.** Le README indique qu’une couche de contrôle sans modèle d’IA attribue à chaque élément de page un ID lié à cet élément, effectue de vraies saisies dans le navigateur et vérifie l’état avant d’agir, via l’API de débogage de Chrome et Puppeteer.',
           ],
         },
@@ -975,7 +975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: 'Confidentialité et flux de données',
           content: [
-            '**Selon sa politique de confidentialité, Nanobrowser n’a ni compte ni serveur Nanobrowser qui reçoive des chats ou des pages : vos messages, les fichiers joints, le contenu des onglets dans lesquels l’agent travaille et, avec les modèles de vision, les captures d’écran partent de votre navigateur vers le fournisseur de modèles que vous choisissez.** Avec un modèle local Ollama ou LM Studio, la politique indique que ces données restent sur votre ordinateur. Elle ajoute que les valeurs des champs de mot de passe, de carte et de code à usage unique sont retenues lorsqu’elles sont reconnues (tous ne le sont pas forcément) et que les connexions et les cookies restent dans le navigateur.',
+            '**Selon sa politique de confidentialité, Nanobrowser n’a ni compte ni serveur Nanobrowser qui reçoive des chats ou des pages : vos messages, les fichiers joints, le contenu des onglets dans lesquels l’agent travaille et, avec les modèles de vision, les captures d’écran partent de votre navigateur vers le fournisseur de modèles que vous choisissez.** Avec un modèle local Ollama ou LM Studio, la politique indique que ces données restent sur votre ordinateur. Elle ajoute que les valeurs des champs de mot de passe, de carte et de code à usage unique sont omises lorsqu’elles sont reconnues (tous ne le sont pas forcément) et que les connexions et les cookies restent dans le navigateur.',
             'D’autres flux ressortent des textes de confidentialité. La saisie vocale, si elle est activée, envoie de l’audio au modèle vocal d’OpenAI ou de Google choisi, et la politique indique que Nanobrowser ne conserve pas les enregistrements. Deux interrupteurs de télémétrie, tous deux activés par défaut, envoient un compteur quotidien anonyme et des totaux d’usage quotidiens (nombre de tâches, outils utilisés, codes d’erreur) à PostHog aux États-Unis, conservés un an ; la politique indique que cela n’inclut jamais de pages, de sites visités, de messages, de fichiers ni de clés, et les deux peuvent être désactivés dans Réglages, Données. La désinstallation ouvre un questionnaire facultatif Google Forms. La page de confidentialité ajoute que le site nanobrowser.ai utilise Google Analytics et que l’extension n’en utilise pas.',
             'La page de confidentialité énumère les autorisations Chrome dont l’extension a toujours besoin, dont l’accès à tous les sites et l’autorisation de débogage, et indique que Chrome affiche une barre portant le texte « \'Nanobrowser\' started debugging this browser » pendant que l’agent travaille. La documentation des autorisations ajoute qu’une page pourrait amener l’agent à ouvrir une adresse qui emporte vos données ailleurs et qu’une page peut voir ce que l’agent saisit avant que quoi que ce soit soit envoyé ; la page de confidentialité indique que l’ouverture de pages et la saisie ne demandent confirmation dans aucun mode et qu’aucune protection contre l’injection de prompts n’est parfaite. Les textes lus datent du 13 octobre 2026 (PRIVACY.md sur GitHub), du 18 octobre 2026 (documentation des autorisations) et du 23 novembre 2026 (page de confidentialité) ; PromptQuorum n’a pas inspecté le trafic réseau.',
           ],
@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Outil': 'Nanobrowser', 'Selon son avis': 'Extension Chrome et Edge ; Apache-2.0 ; modèles cloud ou locaux' },
             { 'Outil': '[Browser Use](/fr/power-local-llm/browser-use-review)', 'Selon son avis': 'Bibliothèque Python et CLI pour scripter un agent de navigateur ; MIT ; cloud payant en option' },
             { 'Outil': '[BrowserOS](/fr/power-local-llm/browseros-review)', 'Selon son avis': 'Navigateur IA (fork de Chromium) pour Mac, Windows et Linux ; AGPL-3.0' },
-            { 'Outil': '[LastBrowser](/fr/power-local-llm/lastbrowser-review)', 'Selon son avis': 'Navigateur de bureau pour Windows avec barre latérale IA Sidekick intégrée' },
+            { 'Outil': '[LastBrowser](/fr/power-local-llm/lastbrowser-review)', 'Selon son avis': 'Navigateur Windows (aperçu Linux) avec panneau IA Sidekick' },
             { 'Outil': '[Local Operator](/fr/power-local-llm/local-operator-review)', 'Selon son avis': 'Application d’agent de bureau qui écrit et exécute du code sur votre ordinateur' },
           ],
         },
@@ -1049,7 +1049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Nanobrowser fonctionne-t-il dans Firefox ou Brave ?',
-              a: 'Le README indique seuls Chrome et Edge comme pris en charge, et Firefox, Safari et les autres navigateurs basés sur Chromium comme Opera, Arc et Brave comme non pris en charge ; il précise que Nanobrowser peut y fonctionner mais qu’ils ne sont pas testés. Une fiche Firefox Add-ons intitulée Nanobrowser: AI Web Agent, d’un éditeur affiché comme Manas, existe (version 0.4.1, 90 utilisateurs, dernière mise à jour le 29 juillet 2026 lors de la lecture du 23 décembre 2026), mais le README et les pages de documentation lues n’y renvoient pas : PromptQuorum ne peut donc pas dire si le projet en est à l’origine. PromptQuorum n’a essayé aucune de ces options.',
+              a: 'Le README indique seuls Chrome et Edge comme pris en charge, et Firefox, Safari et les autres navigateurs basés sur Chromium comme Opera, Arc et Brave comme non pris en charge ; il précise que Nanobrowser peut y fonctionner mais qu’ils ne sont pas testés. Une fiche Firefox Add-ons intitulée Nanobrowser:AI Web Agent, d’un éditeur affiché comme Manas, existe (version 0.4.1, 90 utilisateurs, dernière mise à jour le 29 juillet 2026 lors de la lecture du 23 décembre 2026), mais le README et les pages de documentation lues n’y renvoient pas : PromptQuorum ne peut donc pas dire si le projet en est à l’origine. PromptQuorum n’a essayé aucune de ces options.',
             },
             {
               q: 'Comment connecter Ollama ou LM Studio ?',
@@ -1061,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'L’agent peut-il agir sans me demander ?',
-              a: 'En mode Auto, il soumet, envoie, supprime et téléverse sans demander, mais les paiements, mots de passe, numéros de carte, codes à usage unique et octrois d’accès vous reviennent toujours. Une règle de site réglée sur Ask force une demande même en mode Auto, et Block empêche l’agent d’ouvrir le site. La documentation ajoute que l’agent peut manquer certains changements, comme les boutons à icône seule, et les exécuter alors sans demander.',
+              a: 'En mode Auto, il soumet, envoie, supprime et téléverse sans demander, mais les paiements, mots de passe, numéros de carte, codes à usage unique et octrois d’accès vous reviennent toujours. La documentation ajoute que l’agent peut ne pas repérer chacune de ces étapes. Une règle de site réglée sur Ask force une demande même en mode Auto, et Block empêche l’agent d’ouvrir le site. La documentation précise aussi que l’agent peut manquer certains changements, comme les boutons à icône seule, et les exécuter alors sans demander.',
             },
             {
               q: 'Quelles pages l’agent ne peut-il pas utiliser ?',
@@ -1237,13 +1237,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**並列タスクに対応したサイドパネルのチャット。** 複数のタスクを別々のタブグループで動かせ、画像・ファイル・スクリーンショットを添付でき、結果は CSV または Markdown としてダウンロードフォルダーに保存されます。',
-            '**Ask モードと Auto モード。** Ask モード（既定）は送信・削除・アップロードの前に承認カードを表示し、Auto モードは表示しません。ドキュメントによると、支払い、パスワード、コード、アクセス許可の付与は常にユーザーに委ねられます。',
+            '**Ask モードと Auto モード。** Ask モード（既定）は送信・削除・アップロードの前に承認カードを表示し、Auto モードは表示しません。ドキュメントによると、支払い、パスワード、コード、アクセス許可の付与は常にユーザーに委ねられます。ドキュメントは、エージェントがこうした手順をすべて見分けられるとは限らないとも述べています。',
             '**サイトごとのルール。** 各サイトを Allow、Ask、Block に設定でき、サイトのルールはモードより優先され、ホスト名が完全一致するサイトに適用されます。',
             '**チャットごとのモデル選択。** チャットごとにモデルと推論の強度を選べ、設定の Test models ボタンでツール呼び出しに非対応のモデルが分かります。',
             '**モデルが対応していれば画像も扱えます。** ビジョンモデルを使うと、エージェントはスクリーンショットを撮り、添付画像を見られます。使わない場合はページをテキストとして読みます。',
             '**ショートカット、音声、メモリ。** スラッシュで呼び出せる保存済みプロンプトのショートカット、選択したテキスト用の右クリックメニューの Ask Nanobrowser about this、OpenAI または Gemini による音声入力、永続的なメモリ、長いチャットの自動要約があります。',
             '**添付ファイル。** トラブルシューティングのドキュメントによると、PNG、JPEG、WebP、GIF の画像とテキストファイルを1ファイル最大25 MBまで添付できます。このバージョンでは PDF と Office ファイルは読めません。',
-            '**エクスポートできるチャット履歴と表示言語。** チャットは Markdown にエクスポートできます。README が挙げるインターフェース言語は英語、簡体字中国語、繁体字中国語で、日本語は挙げられていません。一方、変更履歴の v0.1.4（2025年4月1日）には、中国語や日本語の入力方式で変換を確定するために Enter を押してもメッセージが送信されなくなったと記されています。PromptQuorum は日本語入力を試していません。',
+            '**エクスポートできるチャット履歴と表示言語。** チャットは Markdown にエクスポートできます。README が挙げるインターフェース言語は英語、簡体字中国語、繁体字中国語で、日本語は挙げられていません。一方、変更履歴の v0.1.4（2025年4月1日）には、中国語や日本語の入力方式で変換を確定するために Enter を押してもメッセージが送信されなくなったと記されています。PromptQuorum は日本語入力を試していません。なお、変更履歴の v0.1.13（2025年11月22日）にはブラジルポルトガル語の表示言語が追加されたと記されていますが、README の一覧には含まれていません。',
             '**要素 ID。** README によると、AI モデルを含まない制御レイヤーが、各ページ要素にその要素に紐づく ID を付け、実際のブラウザ入力を行い、動作の前に状態を確認します。Chrome のデバッガー API と Puppeteer を使います。',
           ],
         },
@@ -1311,7 +1311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'ツール': 'Nanobrowser', '各レビューページによると': 'Chrome と Edge の拡張機能、Apache-2.0、クラウドまたはローカルのモデル' },
             { 'ツール': '[Browser Use](/ja/power-local-llm/browser-use-review)', '各レビューページによると': 'ブラウザエージェントを組む Python ライブラリと CLI、MIT、有料クラウドは任意' },
             { 'ツール': '[BrowserOS](/ja/power-local-llm/browseros-review)', '各レビューページによると': 'Mac、Windows、Linux 向けの AI ブラウザ（Chromium フォーク）、AGPL-3.0' },
-            { 'ツール': '[LastBrowser](/ja/power-local-llm/lastbrowser-review)', '各レビューページによると': 'AI サイドバー Sidekick を内蔵した Windows 向けデスクトップブラウザ' },
+            { 'ツール': '[LastBrowser](/ja/power-local-llm/lastbrowser-review)', '各レビューページによると': 'AI サイドバー Sidekick 内蔵の Windows 向けブラウザ（Linux はプレビュー）' },
             { 'ツール': '[Local Operator](/ja/power-local-llm/local-operator-review)', '各レビューページによると': '自分のパソコンでコードを書いて実行するデスクトップエージェントアプリ' },
           ],
         },
@@ -1325,7 +1325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Nanobrowser は Firefox や Brave で動きますか？',
-              a: 'README は Chrome と Edge のみを対応とし、Firefox、Safari、Opera、Arc、Brave などの Chromium ベースのブラウザを非対応としています。動く可能性はあるがテストされていないとも述べています。Manas と表示された公開元による、Nanobrowser: AI Web Agent という Firefox アドオンの掲載ページはあります（2026年12月23日に読み取った時点でバージョン 0.4.1、ユーザー数 90、最終更新2026年7月29日）。ただし、読み取った README とドキュメントのページからはリンクされておらず、プロジェクト自身のものかどうか PromptQuorum には分かりません。PromptQuorum はこれらを試していません。',
+              a: 'README は Chrome と Edge のみを対応とし、Firefox、Safari、Opera、Arc、Brave などの Chromium ベースのブラウザを非対応としています。動く可能性はあるがテストされていないとも述べています。Manas と表示された公開元による、Nanobrowser:AI Web Agent という Firefox アドオンの掲載ページはあります（2026年12月23日に読み取った時点でバージョン 0.4.1、ユーザー数 90、最終更新2026年7月29日）。ただし、読み取った README とドキュメントのページからはリンクされておらず、プロジェクト自身のものかどうか PromptQuorum には分かりません。PromptQuorum はこれらを試していません。',
             },
             {
               q: 'Ollama や LM Studio はどう接続しますか？',
@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'エージェントは確認なしで動けますか？',
-              a: 'Auto モードでは、確認なしで送信、削除、アップロードを行いますが、支払い、パスワード、カード番号、ワンタイムコード、アクセス許可の付与は引き続きユーザーに委ねられます。Ask に設定したサイトのルールは Auto モードでも確認を強制し、Block はエージェントがそのサイトを開くのを止めます。ドキュメントは、エージェントがアイコンだけのボタンなど一部の変更を見落とし、確認なしに実行する場合があるとも述べています。',
+              a: 'Auto モードでは、確認なしで送信、削除、アップロードを行いますが、支払い、パスワード、カード番号、ワンタイムコード、アクセス許可の付与は引き続きユーザーに委ねられます。ドキュメントは、エージェントがこうした手順をすべて見分けられるとは限らないとも述べています。Ask に設定したサイトのルールは Auto モードでも確認を強制し、Block はエージェントがそのサイトを開くのを止めます。さらにドキュメントは、エージェントがアイコンだけのボタンなど一部の変更を見落とし、確認なしに実行する場合があるとも述べています。',
             },
             {
               q: 'エージェントが使えないページはどれですか？',
@@ -1513,13 +1513,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**Chat no painel lateral com tarefas em paralelo.** Várias tarefas podem rodar em grupos de abas separados, com anexos de imagens, arquivos e capturas de tela e resultados salvos em Downloads como CSV ou Markdown.',
-            '**Modos Ask e Auto.** O modo Ask (o padrão) mostra um cartão de aprovação antes de enviar, excluir ou fazer upload; o modo Auto o dispensa. Pagamentos, senhas, códigos e concessões de acesso ficam sempre com você, segundo a documentação.',
+            '**Modos Ask e Auto.** O modo Ask (o padrão) mostra um cartão de aprovação antes de enviar, excluir ou fazer upload; o modo Auto o dispensa. Pagamentos, senhas, códigos e concessões de acesso ficam sempre com você, segundo a documentação. A documentação acrescenta que o agente pode não perceber todas essas etapas.',
             '**Regras por site.** Cada site pode ser definido como Allow, Ask ou Block; a regra de um site prevalece sobre o modo e vale para o host exato.',
             '**Escolha de modelo por chat.** Você escolhe o modelo e o esforço de raciocínio em cada chat, e um botão Test models nas configurações marca os modelos sem chamadas de ferramentas.',
             '**Visão, se o modelo a aceitar.** Com um modelo de visão, o agente pode tirar capturas de tela e ver imagens anexadas; sem ele, lê as páginas como texto.',
             '**Atalhos, voz e memória.** Atalhos de prompts salvos acionados com uma barra, uma entrada Ask Nanobrowser about this no menu de clique direito para o texto selecionado, entrada de voz via OpenAI ou Gemini, memória persistente e resumo automático de chats longos.',
             '**Anexos.** Segundo a documentação de solução de problemas, é possível anexar imagens PNG, JPEG, WebP e GIF e arquivos de texto, com no máximo 25 MB por arquivo; arquivos PDF e Office não podem ser lidos nesta versão.',
-            '**Histórico de chat com exportação.** Os chats podem ser exportados para Markdown, e o README lista interfaces em inglês, chinês simplificado e chinês tradicional.',
+            '**Histórico de chat com exportação.** Os chats podem ser exportados para Markdown, e o README lista interfaces em inglês, chinês simplificado e chinês tradicional. A entrada do changelog da versão 0.1.13 (22 de novembro de 2025) diz que uma interface em português do Brasil foi adicionada, o que a lista do README não mostra.',
             '**IDs de elementos.** O README diz que uma camada de controle sem modelo de IA dá a cada elemento da página um ID ligado a esse elemento, realiza entradas reais no navegador e verifica o estado antes de agir, usando a API de depuração do Chrome e o Puppeteer.',
           ],
         },
@@ -1527,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: 'Privacidade e fluxo de dados',
           content: [
-            '**Segundo a política de privacidade, o Nanobrowser não tem conta nem um servidor do Nanobrowser que receba chats ou páginas: suas mensagens, os arquivos anexados, o conteúdo das abas em que o agente trabalha e, com modelos de visão, as capturas de tela vão do seu navegador para o provedor de modelos que você escolher.** Com um modelo local do Ollama ou do LM Studio, a política diz que esses dados ficam no seu computador. Ela acrescenta que os valores de campos de senha, cartão e código de uso único são retidos quando reconhecidos (talvez nem todos sejam reconhecidos) e que logins e cookies permanecem no navegador.',
+            '**Segundo a política de privacidade, o Nanobrowser não tem conta nem um servidor do Nanobrowser que receba chats ou páginas: suas mensagens, os arquivos anexados, o conteúdo das abas em que o agente trabalha e, com modelos de visão, as capturas de tela vão do seu navegador para o provedor de modelos que você escolher.** Com um modelo local do Ollama ou do LM Studio, a política diz que esses dados ficam no seu computador. Ela acrescenta que os valores de campos de senha, cartão e código de uso único são omitidos quando reconhecidos (talvez nem todos sejam reconhecidos) e que logins e cookies permanecem no navegador.',
             'Outros fluxos vêm dos textos de privacidade. A entrada de voz, se ativada, envia áudio ao modelo de voz da OpenAI ou do Google escolhido, e a política diz que o Nanobrowser não guarda gravações. Dois interruptores de telemetria, ambos ativados por padrão, enviam uma contagem diária anônima e totais diários de uso (número de tarefas, ferramentas usadas, códigos de erro) à PostHog nos Estados Unidos, guardados por um ano; a política diz que isso nunca inclui páginas, sites visitados, mensagens, arquivos nem chaves, e ambos podem ser desligados em Configurações, Dados. A desinstalação abre uma pesquisa opcional do Google Forms. A página de privacidade acrescenta que o site nanobrowser.ai usa o Google Analytics e que a extensão não usa.',
             'A página de privacidade lista as permissões do Chrome de que a extensão sempre precisa, incluindo o acesso a todos os sites e a permissão de depuração, e diz que o Chrome mostra uma barra com o texto "\'Nanobrowser\' started debugging this browser" enquanto o agente trabalha. A documentação de permissões acrescenta que uma página poderia enganar o agente para abrir um endereço que leva seus dados para outro lugar e que uma página pode ver o que o agente digita antes de qualquer envio; a página de privacidade diz que abrir páginas e digitar não pedem confirmação em nenhum modo e que nenhuma proteção contra injeção de prompt é perfeita. Os textos lidos têm data de 13 de outubro de 2026 (PRIVACY.md no GitHub), 18 de outubro de 2026 (documentação de permissões) e 23 de novembro de 2026 (página de privacidade); a PromptQuorum não inspecionou o tráfego de rede.',
           ],
@@ -1587,7 +1587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'Ferramenta': 'Nanobrowser', 'Segundo a resenha': 'Extensão para Chrome e Edge; Apache-2.0; modelos na nuvem ou locais' },
             { 'Ferramenta': '[Browser Use](/pt/power-local-llm/browser-use-review)', 'Segundo a resenha': 'Biblioteca Python e CLI para programar um agente de navegador; MIT; nuvem paga opcional' },
             { 'Ferramenta': '[BrowserOS](/pt/power-local-llm/browseros-review)', 'Segundo a resenha': 'Navegador de IA (fork do Chromium) para Mac, Windows e Linux; AGPL-3.0' },
-            { 'Ferramenta': '[LastBrowser](/pt/power-local-llm/lastbrowser-review)', 'Segundo a resenha': 'Navegador de desktop para Windows com barra lateral de IA Sidekick integrada' },
+            { 'Ferramenta': '[LastBrowser](/pt/power-local-llm/lastbrowser-review)', 'Segundo a resenha': 'Navegador para Windows (prévia Linux) e barra Sidekick de IA' },
             { 'Ferramenta': '[Local Operator](/pt/power-local-llm/local-operator-review)', 'Segundo a resenha': 'App de agente de desktop que escreve e executa código no seu computador' },
           ],
         },
@@ -1601,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'O Nanobrowser funciona no Firefox ou no Brave?',
-              a: 'O README lista apenas Chrome e Edge como compatíveis e Firefox, Safari e outros navegadores baseados em Chromium, como Opera, Arc e Brave, como não compatíveis; diz que o Nanobrowser pode funcionar neles, mas eles não foram testados. Existe uma página no Firefox Add-ons chamada Nanobrowser: AI Web Agent, de um editor exibido como Manas (versão 0.4.1, 90 usuários, última atualização em 29 de julho de 2026, quando lida em 23 de dezembro de 2026), mas o README e as páginas de documentação lidas não apontam para ela, então a PromptQuorum não sabe dizer se o projeto está por trás dela. A PromptQuorum não experimentou nenhuma dessas opções.',
+              a: 'O README lista apenas Chrome e Edge como compatíveis e Firefox, Safari e outros navegadores baseados em Chromium, como Opera, Arc e Brave, como não compatíveis; diz que o Nanobrowser pode funcionar neles, mas eles não foram testados. Existe uma página no Firefox Add-ons chamada Nanobrowser: Agente Web de IA e Automação, de um editor exibido como Manas (versão 0.4.1, 90 usuários, última atualização em 29 de julho de 2026, quando lida em 23 de dezembro de 2026), mas o README e as páginas de documentação lidas não apontam para ela, então a PromptQuorum não sabe dizer se o projeto está por trás dela. A PromptQuorum não experimentou nenhuma dessas opções.',
             },
             {
               q: 'Como conecto o Ollama ou o LM Studio?',
@@ -1613,7 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'O agente pode agir sem me perguntar?',
-              a: 'No modo Auto, ele envia, exclui e faz upload sem perguntar, mas pagamentos, senhas, números de cartão, códigos de uso único e concessões de acesso continuam com você. Uma regra de site definida como Ask força uma pergunta mesmo no modo Auto, e Block impede o agente de abrir o site. A documentação acrescenta que o agente pode deixar passar algumas mudanças, como botões só com ícone, e então executá-las sem perguntar.',
+              a: 'No modo Auto, ele envia, exclui e faz upload sem perguntar, mas pagamentos, senhas, números de cartão, códigos de uso único e concessões de acesso continuam com você. A documentação acrescenta que o agente pode não perceber todas essas etapas. Uma regra de site definida como Ask força uma pergunta mesmo no modo Auto, e Block impede o agente de abrir o site. A documentação também diz que o agente pode deixar passar algumas mudanças, como botões só com ícone, e então executá-las sem perguntar.',
             },
             {
               q: 'Quais páginas o agente não consegue usar?',
@@ -1789,13 +1789,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**支持并行任务的侧边栏聊天。** 多项任务可在不同的标签组中运行，支持图片、文件和截图附件，结果以 CSV 或 Markdown 保存到下载文件夹。',
-            '**Ask 与 Auto 模式。** Ask 模式（默认）在提交、发送、删除或上传前显示批准卡片，Auto 模式则跳过。据文档，付款、密码、验证码和授权访问始终交给你处理。',
+            '**Ask 与 Auto 模式。** Ask 模式（默认）在提交、发送、删除或上传前显示批准卡片，Auto 模式则跳过。据文档，付款、密码、验证码和授权访问始终交给你处理。文档补充说，智能体可能无法识别每一个这样的步骤。',
             '**按站点设置规则。** 每个站点可设为 Allow、Ask 或 Block；站点规则优先于模式，并按完全相同的主机名匹配。',
             '**每个聊天单独选模型。** 你可为每个聊天选择模型和推理强度，设置中的 Test models 按钮会标出不支持工具调用的模型。',
             '**模型支持时可使用视觉。** 使用视觉模型时，智能体可以截图并查看附加的图片；没有视觉模型时，它以文本形式读取页面。',
             '**快捷方式、语音和记忆。** 用斜杠触发已保存的提示词快捷方式，右键菜单中有针对所选文本的 Ask Nanobrowser about this，可通过 OpenAI 或 Gemini 语音输入，还有持久记忆和长聊天的自动摘要。',
             '**附件。** 据故障排除文档，可附加 PNG、JPEG、WebP 和 GIF 图片及文本文件，每个文件最大 25 MB；此版本无法读取 PDF 和 Office 文件。',
-            '**可导出的聊天记录。** 聊天可导出为 Markdown，README 列出的界面语言为英语、简体中文和繁体中文。',
+            '**可导出的聊天记录。** 聊天可导出为 Markdown，README 列出的界面语言为英语、简体中文和繁体中文。更新日志中 v0.1.13（2025年11月22日）一条称新增了巴西葡萄牙语界面，README 的列表中没有这一项。',
             '**元素 ID。** README 称，不含 AI 模型的控制层会为每个页面元素分配与该元素绑定的 ID，执行真实的浏览器输入，并在操作前检查状态，使用 Chrome 的调试器 API 和 Puppeteer。',
           ],
         },
@@ -1803,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'privacy',
           title: '隐私与数据流向',
           content: [
-            '**据其隐私政策，Nanobrowser 没有账号，也没有接收聊天或页面的 Nanobrowser 服务器：你的消息、附加的文件、智能体所处理标签页的内容，以及使用视觉模型时的截图，都会从你的浏览器发送给你所选的模型服务商。** 使用本地的 Ollama 或 LM Studio 模型时，政策称这些数据留在你的电脑上。政策还称，密码、银行卡和一次性验证码字段的值在被识别时会被扣留（不一定能识别每一个），登录状态和 Cookie 留在浏览器中。',
+            '**据其隐私政策，Nanobrowser 没有账号，也没有接收聊天或页面的 Nanobrowser 服务器：你的消息、附加的文件、智能体所处理标签页的内容，以及使用视觉模型时的截图，都会从你的浏览器发送给你所选的模型服务商。** 使用本地的 Ollama 或 LM Studio 模型时，政策称这些数据留在你的电脑上。政策还称，密码、银行卡和一次性验证码字段的值在被识别时会被省略（不一定能识别每一个），登录状态和 Cookie 留在浏览器中。',
             '其他数据流向来自隐私文本。语音输入如果启用，会把音频发送给所选的 OpenAI 或 Google 语音模型，政策称 Nanobrowser 不保存录音。两个遥测开关默认均为开启，会把匿名的每日计数和每日使用汇总（任务数、使用的工具、错误代码）发送给美国的 PostHog，保存一年；政策称其中从不包含页面、访问的站点、消息、文件或密钥，两者都可在设置的数据选项中关闭。卸载时会打开一个可选的 Google 表单调查。隐私页面还补充说，网站 nanobrowser.ai 使用 Google Analytics，而扩展不使用。',
             '隐私页面列出了扩展始终需要的 Chrome 权限，包括访问所有网站和调试器权限，并称智能体工作时 Chrome 会显示一条写着“\'Nanobrowser\' started debugging this browser”（“Nanobrowser”已开始调试此浏览器）的提示栏。权限文档补充说，页面可能诱使智能体打开会把你的数据带往别处的地址，而且在任何内容发送之前，页面可以看到智能体输入的内容；隐私页面称，打开页面和输入在任何模式下都不会询问，且没有任何防提示词注入的保护是完美的。所读文本的日期为2026年10月13日（GitHub 上的 PRIVACY.md）、2026年10月18日（权限文档）和2026年11月23日（隐私页面）；PromptQuorum 没有检查网络流量。',
           ],
@@ -1863,7 +1863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { '工具': 'Nanobrowser', '据其点评页面': 'Chrome 和 Edge 扩展；Apache-2.0；云端或本地模型' },
             { '工具': '[Browser Use](/zh/power-local-llm/browser-use-review)', '据其点评页面': '用于编写浏览器智能体的 Python 库和 CLI；MIT；可选付费云' },
             { '工具': '[BrowserOS](/zh/power-local-llm/browseros-review)', '据其点评页面': '面向 Mac、Windows 和 Linux 的 AI 浏览器（Chromium 分支）；AGPL-3.0' },
-            { '工具': '[LastBrowser](/zh/power-local-llm/lastbrowser-review)', '据其点评页面': '面向 Windows、内置 Sidekick AI 侧边栏的桌面浏览器' },
+            { '工具': '[LastBrowser](/zh/power-local-llm/lastbrowser-review)', '据其点评页面': '内置 Sidekick AI 侧边栏的 Windows 浏览器（Linux 为预览版）' },
             { '工具': '[Local Operator](/zh/power-local-llm/local-operator-review)', '据其点评页面': '在你的电脑上编写并运行代码的桌面智能体应用' },
           ],
         },
@@ -1877,7 +1877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Nanobrowser 能在 Firefox 或 Brave 中使用吗？',
-              a: 'README 只把 Chrome 和 Edge 列为支持，把 Firefox、Safari 以及 Opera、Arc、Brave 等其他基于 Chromium 的浏览器列为不支持；它称 Nanobrowser 可能在其中运行，但未经测试。Firefox 加载项中有一个名为 Nanobrowser: AI Web Agent、发布者显示为 Manas 的页面（2026年12月23日读取时为版本 0.4.1、90 位用户、最近更新于2026年7月29日），但所读的 README 和文档页面都没有链接到它，因此 PromptQuorum 无法判断项目是否在其背后。PromptQuorum 没有试用过其中任何一个。',
+              a: 'README 只把 Chrome 和 Edge 列为支持，把 Firefox、Safari 以及 Opera、Arc、Brave 等其他基于 Chromium 的浏览器列为不支持；它称 Nanobrowser 可能在其中运行，但未经测试。Firefox 加载项中有一个名为 Nanobrowser:AI Web Agent、发布者显示为 Manas 的页面（2026年12月23日读取时为版本 0.4.1、90 位用户、最近更新于2026年7月29日），但所读的 README 和文档页面都没有链接到它，因此 PromptQuorum 无法判断项目是否在其背后。PromptQuorum 没有试用过其中任何一个。',
             },
             {
               q: '如何连接 Ollama 或 LM Studio？',
@@ -1889,7 +1889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '智能体能不经询问就行动吗？',
-              a: '在 Auto 模式下，它会不经询问就提交、发送、删除和上传，但付款、密码、银行卡号、一次性验证码和授权访问仍交给你。设为 Ask 的站点规则即使在 Auto 模式下也会强制询问，Block 则阻止智能体打开该站点。文档补充说，智能体可能漏掉某些变化，例如仅有图标的按钮，然后不经询问就执行。',
+              a: '在 Auto 模式下，它会不经询问就提交、发送、删除和上传，但付款、密码、银行卡号、一次性验证码和授权访问仍交给你。文档补充说，智能体可能无法识别每一个这样的步骤。设为 Ask 的站点规则即使在 Auto 模式下也会强制询问，Block 则阻止智能体打开该站点。文档还指出，智能体可能漏掉某些变化，例如仅有图标的按钮，然后不经询问就执行。',
             },
             {
               q: '智能体无法使用哪些页面？',
@@ -2065,13 +2065,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**دردشة في اللوحة الجانبية مع مهام متوازية.** يمكن تشغيل عدة مهام في مجموعات تبويب منفصلة، مع مرفقات من الصور والملفات ولقطات الشاشة، وتُحفظ النتائج في مجلد التنزيلات بصيغة CSV أو Markdown.',
-            '**وضعا Ask وAuto.** يعرض وضع Ask (الافتراضي) بطاقة موافقة قبل الإرسال أو الحذف أو الرفع؛ ويتجاوزها وضع Auto. وتبقى المدفوعات وكلمات المرور والرموز ومنح الصلاحيات بيدك دائمًا، وفق الوثائق.',
+            '**وضعا Ask وAuto.** يعرض وضع Ask (الافتراضي) بطاقة موافقة قبل الإرسال أو الحذف أو الرفع؛ ويتجاوزها وضع Auto. وتبقى المدفوعات وكلمات المرور والرموز ومنح الصلاحيات بيدك دائمًا، وفق الوثائق. وتضيف الوثائق أن الوكيل قد لا يلاحظ كل خطوة من هذه الخطوات.',
             '**قواعد لكل موقع.** يمكن ضبط كل موقع على Allow أو Ask أو Block؛ وقاعدة الموقع تتقدّم على الوضع وتطابق المضيف نفسه تمامًا.',
             '**اختيار النموذج لكل محادثة.** تختار النموذج وجهد الاستدلال لكل محادثة، ويضع زر Test models في الإعدادات علامة على النماذج التي لا تدعم استدعاء الأدوات.',
             '**الرؤية إذا دعمها النموذج.** مع نموذج رؤية يستطيع الوكيل التقاط لقطات شاشة ورؤية الصور المرفقة؛ وبدونه يقرأ الصفحات نصًّا.',
             '**اختصارات وصوت وذاكرة.** اختصارات لموجِّهات محفوظة تُستدعى بشرطة مائلة، وعنصر Ask Nanobrowser about this في قائمة النقر الأيمن للنص المحدد، وإدخال صوتي عبر OpenAI أو Gemini، وذاكرة دائمة، وتلخيص تلقائي للمحادثات الطويلة.',
             '**المرفقات.** وفق وثائق استكشاف الأخطاء، يمكن إرفاق صور PNG وJPEG وWebP وGIF وملفات نصية، بحد أقصى 25 ميغابايت للملف؛ ولا يمكن قراءة ملفات PDF وOffice في هذا الإصدار.',
-            '**سجل محادثات قابل للتصدير.** يمكن تصدير المحادثات بصيغة Markdown، ويدرج README واجهات بالإنجليزية والصينية المبسّطة والصينية التقليدية.',
+            '**سجل محادثات قابل للتصدير.** يمكن تصدير المحادثات بصيغة Markdown، ويدرج README واجهات بالإنجليزية والصينية المبسّطة والصينية التقليدية. ويذكر سجل التغييرات للإصدار 0.1.13 (22 نوفمبر 2025) إضافة واجهة بالبرتغالية البرازيلية، وهو ما لا تُظهره قائمة README.',
             '**معرّفات العناصر.** يقول README إن طبقة تحكم لا تحتوي على نموذج ذكاء اصطناعي تمنح كل عنصر في الصفحة معرّفًا مرتبطًا بذلك العنصر، وتنفّذ إدخالًا حقيقيًا في المتصفح وتتحقق من الحالة قبل التصرف، باستخدام واجهة المصحح في Chrome وPuppeteer.',
           ],
         },
@@ -2081,7 +2081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**وفق سياسة الخصوصية، لا يملك Nanobrowser حسابًا ولا خادمًا يستقبل المحادثات أو الصفحات: تنتقل رسائلك والملفات المرفقة ومحتوى علامات التبويب التي يعمل فيها الوكيل، ولقطات الشاشة مع نماذج الرؤية، من متصفحك إلى مزوّد النموذج الذي تختاره.** ومع نموذج محلي من Ollama أو LM Studio تقول السياسة إن هذه البيانات تبقى على جهازك. وتضيف أن قيم حقول كلمة المرور والبطاقة والرمز لمرة واحدة تُحجب عند التعرّف عليها (وقد لا يتعرّف على كل حقل)، وأن بيانات تسجيل الدخول وملفات تعريف الارتباط تبقى في المتصفح.',
             'تظهر تدفقات أخرى في نصوص الخصوصية. الإدخال الصوتي، إن فُعِّل، يرسل الصوت إلى نموذج الصوت المختار من OpenAI أو Google، وتقول السياسة إن Nanobrowser لا يحتفظ بالتسجيلات. ويرسل مفتاحا قياس عن بُعد، كلاهما مفعّل افتراضيًا، عدّادًا يوميًا مجهولًا وإجماليات استخدام يومية (أعداد المهام والأدوات المستخدمة ورموز الأخطاء) إلى PostHog في الولايات المتحدة، وتُحفظ لمدة سنة؛ وتقول السياسة إنها لا تشمل أبدًا الصفحات أو المواقع المزارة أو الرسائل أو الملفات أو المفاتيح، ويمكن إيقاف كليهما من الإعدادات، البيانات. ويفتح إلغاء التثبيت استطلاعًا اختياريًا عبر Google Forms. وتضيف صفحة الخصوصية أن موقع nanobrowser.ai يستخدم Google Analytics وأن الإضافة لا تستخدمه.',
-            'تدرج صفحة الخصوصية أذونات Chrome التي تحتاجها الإضافة دائمًا، ومنها الوصول إلى كل المواقع وإذن المصحح، وتقول إن Chrome يعرض شريطًا بالنص "\'Nanobrowser\' started debugging this browser" (أي: بدأ Nanobrowser تصحيح هذا المتصفح) أثناء عمل الوكيل. وتضيف وثائق الأذونات أن صفحة قد تخدع الوكيل ليفتح عنوانًا ينقل بياناتك إلى مكان آخر، وأن الصفحة تستطيع رؤية ما يكتبه الوكيل قبل إرسال أي شيء؛ وتقول صفحة الخصوصية إن فتح الصفحات والكتابة لا يطلبان تأكيدًا في أي وضع، وإن لا حماية من حقن الموجِّهات كاملة. تواريخ النصوص المقروءة هي 13 أكتوبر 2026 (PRIVACY.md على GitHub) و18 أكتوبر 2026 (وثائق الأذونات) و23 نوفمبر 2026 (صفحة الخصوصية)؛ ولم تفحص PromptQuorum حركة الشبكة.',
+            'تدرج صفحة الخصوصية أذونات Chrome التي تحتاجها الإضافة دائمًا، ومنها الوصول إلى كل المواقع وإذن المصحح، وتقول إن Chrome يعرض شريطًا بالنص "\'Nanobrowser\' started debugging this browser" (أي: بدأ Nanobrowser تصحيح هذا المتصفح) أثناء عمل الوكيل. وتضيف وثائق الأذونات أن صفحة قد تخدع الوكيل ليفتح عنوانًا ينقل بياناتك إلى مكان آخر، وأن الصفحة تستطيع رؤية ما يكتبه الوكيل قبل إرسال أي شيء؛ وتقول صفحة الخصوصية إن فتح الصفحات والكتابة لا يطلبان تأكيدًا في أي وضع، وإن أي حماية من حقن الموجِّهات ليست كاملة. تواريخ النصوص المقروءة هي 13 أكتوبر 2026 (PRIVACY.md على GitHub) و18 أكتوبر 2026 (وثائق الأذونات) و23 نوفمبر 2026 (صفحة الخصوصية)؛ ولم تفحص PromptQuorum حركة الشبكة.',
           ],
           callouts: [
             { type: 'note', text: 'هذه أقوال المشروع نفسه وليست نتائج تدقيق. تنصح صفحة الخصوصية نفسها بالبدء بمواقع تعرفها، واستخدام ملف تعريف Chrome منفصل، وإبقاء وضع Ask مفعّلًا، وضبط المواقع المهمة مثل البريد أو البنك على Ask أو Block. قد تنتهك أتمتة موقع ما شروط خدمته، لذا راجعها قبل توجيه وكيل إلى موقع. هذه معلومات عامة وليست نصيحة أمنية أو قانونية.' },
@@ -2139,7 +2139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { 'الأداة': 'Nanobrowser', 'وفق صفحة مراجعتها': 'إضافة لـ Chrome وEdge؛ Apache-2.0؛ نماذج سحابية أو محلية' },
             { 'الأداة': '[Browser Use](/ar/power-local-llm/browser-use-review)', 'وفق صفحة مراجعتها': 'مكتبة Python وCLI لبرمجة وكيل متصفح؛ MIT؛ سحابة مدفوعة اختيارية' },
             { 'الأداة': '[BrowserOS](/ar/power-local-llm/browseros-review)', 'وفق صفحة مراجعتها': 'متصفح ذكاء اصطناعي (تفرّع من Chromium) لأنظمة Mac وWindows وLinux؛ AGPL-3.0' },
-            { 'الأداة': '[LastBrowser](/ar/power-local-llm/lastbrowser-review)', 'وفق صفحة مراجعتها': 'متصفح سطح مكتب لـ Windows مع شريط جانبي مدمج للذكاء الاصطناعي Sidekick' },
+            { 'الأداة': '[LastBrowser](/ar/power-local-llm/lastbrowser-review)', 'وفق صفحة مراجعتها': 'متصفح لـ Windows (معاينة Linux) مع الشريط الجانبي Sidekick' },
             { 'الأداة': '[Local Operator](/ar/power-local-llm/local-operator-review)', 'وفق صفحة مراجعتها': 'تطبيق وكيل لسطح المكتب يكتب الشيفرة وينفّذها على جهازك' },
           ],
         },
@@ -2153,7 +2153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'هل يعمل Nanobrowser في Firefox أو Brave؟',
-              a: 'يدرج README متصفحي Chrome وEdge فقط ضمن المدعومة، ويدرج Firefox وSafari وغيرها من المتصفحات المبنية على Chromium مثل Opera وArc وBrave ضمن غير المدعومة؛ ويقول إن Nanobrowser قد يعمل فيها لكنها غير مختبرة. توجد صفحة في Firefox Add-ons باسم Nanobrowser: AI Web Agent لناشر يظهر باسم Manas (الإصدار 0.4.1، و90 مستخدمًا، وآخر تحديث في 29 يوليو 2026 عند القراءة في 23 ديسمبر 2026)، لكن README وصفحات الوثائق المقروءة لا تربط بها، فلا تستطيع PromptQuorum القول إن كان المشروع وراءها. ولم تجرّب PromptQuorum أيًّا من ذلك.',
+              a: 'يدرج README متصفحي Chrome وEdge فقط ضمن المدعومة، ويدرج Firefox وSafari وغيرها من المتصفحات المبنية على Chromium مثل Opera وArc وBrave ضمن غير المدعومة؛ ويقول إن Nanobrowser قد يعمل فيها لكنها غير مختبرة. توجد صفحة في Firefox Add-ons باسم Nanobrowser:AI Web Agent لناشر يظهر باسم Manas (الإصدار 0.4.1، و90 مستخدمًا، وآخر تحديث في 29 يوليو 2026 عند القراءة في 23 ديسمبر 2026)، لكن README وصفحات الوثائق المقروءة لا تربط بها، فلا تستطيع PromptQuorum القول إن كان المشروع وراءها. ولم تجرّب PromptQuorum أيًّا من ذلك.',
             },
             {
               q: 'كيف أربط Ollama أو LM Studio؟',
@@ -2165,7 +2165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'هل يستطيع الوكيل التصرف دون أن يسألني؟',
-              a: 'في وضع Auto يرسل ويحذف ويرفع دون سؤال، لكن المدفوعات وكلمات المرور وأرقام البطاقات والرموز لمرة واحدة ومنح الصلاحيات تبقى بيدك. وقاعدة موقع مضبوطة على Ask تفرض سؤالًا حتى في وضع Auto، ويمنع Block الوكيل من فتح الموقع. وتضيف الوثائق أن الوكيل قد تفوته بعض التغييرات، مثل الأزرار التي تحمل أيقونة فقط، ثم ينفّذها دون سؤال.',
+              a: 'في وضع Auto يرسل ويحذف ويرفع دون سؤال، لكن المدفوعات وكلمات المرور وأرقام البطاقات والرموز لمرة واحدة ومنح الصلاحيات تبقى بيدك. وتضيف الوثائق أن الوكيل قد لا يلاحظ كل خطوة من هذه الخطوات. وقاعدة موقع مضبوطة على Ask تفرض سؤالًا حتى في وضع Auto، ويمنع Block الوكيل من فتح الموقع. وتذكر الوثائق أيضًا أن الوكيل قد تفوته بعض التغييرات، مثل الأزرار التي تحمل أيقونة فقط، ثم ينفّذها دون سؤال.',
             },
             {
               q: 'ما الصفحات التي لا يستطيع الوكيل استخدامها؟',
@@ -2341,13 +2341,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           ],
           items: [
             '**병렬 작업을 지원하는 사이드 패널 채팅.** 여러 작업을 서로 다른 탭 그룹에서 실행할 수 있고, 이미지, 파일, 스크린샷을 첨부할 수 있으며, 결과는 CSV 또는 Markdown으로 다운로드 폴더에 저장됩니다.',
-            '**Ask 모드와 Auto 모드.** Ask 모드(기본값)는 제출, 전송, 삭제, 업로드 전에 승인 카드를 표시하고, Auto 모드는 건너뜁니다. 문서에 따르면 결제, 비밀번호, 코드, 접근 권한 부여는 항상 사용자에게 맡겨집니다.',
+            '**Ask 모드와 Auto 모드.** Ask 모드(기본값)는 제출, 전송, 삭제, 업로드 전에 승인 카드를 표시하고, Auto 모드는 건너뜁니다. 문서에 따르면 결제, 비밀번호, 코드, 접근 권한 부여는 항상 사용자에게 맡겨집니다. 문서는 에이전트가 이런 단계를 모두 알아차리지 못할 수 있다고 덧붙입니다.',
             '**사이트별 규칙.** 각 사이트를 Allow, Ask, Block으로 설정할 수 있으며, 사이트 규칙은 모드보다 우선하고 정확히 같은 호스트에 적용됩니다.',
             '**채팅별 모델 선택.** 채팅마다 모델과 추론 강도를 고를 수 있고, 설정의 Test models 버튼이 도구 호출을 지원하지 않는 모델을 표시합니다.',
             '**모델이 지원하면 비전 사용.** 비전 모델이 있으면 에이전트가 스크린샷을 찍고 첨부된 이미지를 볼 수 있으며, 없으면 페이지를 텍스트로 읽습니다.',
             '**단축키, 음성, 메모리.** 슬래시로 불러오는 저장된 프롬프트 단축키, 선택한 텍스트용 오른쪽 클릭 메뉴의 Ask Nanobrowser about this, OpenAI 또는 Gemini를 통한 음성 입력, 영구 메모리, 긴 채팅의 자동 요약이 있습니다.',
             '**첨부 파일.** 문제 해결 문서에 따르면 PNG, JPEG, WebP, GIF 이미지와 텍스트 파일을 파일당 최대 25MB까지 첨부할 수 있으며, 이 버전에서는 PDF와 Office 파일을 읽을 수 없습니다.',
-            '**내보낼 수 있는 채팅 기록과 표시 언어.** 채팅은 Markdown으로 내보낼 수 있습니다. README가 나열한 인터페이스 언어는 영어, 중국어 간체, 중국어 번체이며 한국어는 나열되어 있지 않습니다. PromptQuorum은 한국어 입력을 시험하지 않았습니다.',
+            '**내보낼 수 있는 채팅 기록과 표시 언어.** 채팅은 Markdown으로 내보낼 수 있습니다. README가 나열한 인터페이스 언어는 영어, 중국어 간체, 중국어 번체이며 한국어는 나열되어 있지 않습니다. PromptQuorum은 한국어 입력을 시험하지 않았습니다. 변경 이력의 v0.1.13(2025년 11월 22일) 항목에는 브라질 포르투갈어 인터페이스가 추가되었다고 적혀 있으나, README 목록에는 없습니다.',
             '**요소 ID.** README에 따르면 AI 모델이 없는 제어 계층이 각 페이지 요소에 그 요소에 묶인 ID를 부여하고, 실제 브라우저 입력을 수행하며, 동작 전에 상태를 확인합니다. Chrome의 디버거 API와 Puppeteer를 사용합니다.',
           ],
         },
@@ -2415,7 +2415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             { '도구': 'Nanobrowser', '리뷰 페이지에 따르면': 'Chrome·Edge 확장 프로그램, Apache-2.0, 클라우드 또는 로컬 모델' },
             { '도구': '[Browser Use](/ko/power-local-llm/browser-use-review)', '리뷰 페이지에 따르면': '브라우저 에이전트를 스크립트로 짜는 Python 라이브러리와 CLI, MIT, 유료 클라우드는 선택' },
             { '도구': '[BrowserOS](/ko/power-local-llm/browseros-review)', '리뷰 페이지에 따르면': 'Mac·Windows·Linux용 AI 브라우저(Chromium 포크), AGPL-3.0' },
-            { '도구': '[LastBrowser](/ko/power-local-llm/lastbrowser-review)', '리뷰 페이지에 따르면': 'AI 사이드바 Sidekick이 내장된 Windows용 데스크톱 브라우저' },
+            { '도구': '[LastBrowser](/ko/power-local-llm/lastbrowser-review)', '리뷰 페이지에 따르면': 'AI 사이드바 Sidekick 내장 Windows용 브라우저(Linux는 프리뷰)' },
             { '도구': '[Local Operator](/ko/power-local-llm/local-operator-review)', '리뷰 페이지에 따르면': '내 컴퓨터에서 코드를 작성하고 실행하는 데스크톱 에이전트 앱' },
           ],
         },
@@ -2429,7 +2429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: 'Nanobrowser는 Firefox나 Brave에서 작동합니까?',
-              a: 'README는 Chrome과 Edge만 지원으로, Firefox, Safari, 그리고 Opera, Arc, Brave 같은 그 밖의 Chromium 기반 브라우저를 미지원으로 적고 있으며, 작동할 수도 있으나 테스트되지 않았다고 말합니다. Manas로 표시된 게시자의 Nanobrowser: AI Web Agent라는 Firefox 추가 기능 페이지가 있습니다(2026년 12월 23일에 읽은 시점에 버전 0.4.1, 사용자 90명, 마지막 업데이트 2026년 7월 29일). 그러나 읽은 README와 문서 페이지는 이를 링크하지 않으므로 프로젝트 쪽에서 낸 것인지 PromptQuorum은 알 수 없습니다. PromptQuorum은 이들 중 어느 것도 시험해 보지 않았습니다.',
+              a: 'README는 Chrome과 Edge만 지원으로, Firefox, Safari, 그리고 Opera, Arc, Brave 같은 그 밖의 Chromium 기반 브라우저를 미지원으로 적고 있으며, 작동할 수도 있으나 테스트되지 않았다고 말합니다. Manas로 표시된 게시자의 Nanobrowser:AI Web Agent라는 Firefox 추가 기능 페이지가 있습니다(2026년 12월 23일에 읽은 시점에 버전 0.4.1, 사용자 90명, 마지막 업데이트 2026년 7월 29일). 그러나 읽은 README와 문서 페이지는 이를 링크하지 않으므로 프로젝트 쪽에서 낸 것인지 PromptQuorum은 알 수 없습니다. PromptQuorum은 이들 중 어느 것도 시험해 보지 않았습니다.',
             },
             {
               q: 'Ollama나 LM Studio는 어떻게 연결합니까?',
@@ -2441,7 +2441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             },
             {
               q: '에이전트가 묻지 않고 행동할 수 있습니까?',
-              a: 'Auto 모드에서는 묻지 않고 제출, 전송, 삭제, 업로드를 하지만, 결제, 비밀번호, 카드 번호, 일회용 코드, 접근 권한 부여는 여전히 사용자에게 맡겨집니다. Ask로 설정한 사이트 규칙은 Auto 모드에서도 묻도록 강제하고, Block은 에이전트가 사이트를 여는 것을 막습니다. 문서는 에이전트가 아이콘만 있는 버튼 같은 일부 변경을 놓치고, 그 경우 묻지 않고 실행할 수 있다고 덧붙입니다.',
+              a: 'Auto 모드에서는 묻지 않고 제출, 전송, 삭제, 업로드를 하지만, 결제, 비밀번호, 카드 번호, 일회용 코드, 접근 권한 부여는 여전히 사용자에게 맡겨집니다. 문서는 에이전트가 이런 단계를 모두 알아차리지 못할 수 있다고 덧붙입니다. Ask로 설정한 사이트 규칙은 Auto 모드에서도 묻도록 강제하고, Block은 에이전트가 사이트를 여는 것을 막습니다. 또한 문서는 에이전트가 아이콘만 있는 버튼 같은 일부 변경을 놓치고, 그 경우 묻지 않고 실행할 수 있다고 밝힙니다.',
             },
             {
               q: '에이전트가 쓸 수 없는 페이지는 무엇입니까?',
