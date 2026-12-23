@@ -1,23 +1,24 @@
 // Local AI App Directory — Paperclip by Paperclip Labs, Inc. (layer: open-source, self-hosted control plane that manages teams of AI agents you bring yourself)
-// Added 2026-11-19 (localhosted listing). No maker outreach — independent PromptQuorum entry; no founder-review badge. NOT hands-on tested.
-// Sources read 2026-11-19: paperclip.ing (home, privacy policy, terms of service), github.com/paperclipai/paperclip (README, GitHub API: stars, license, pushed_at,
-// latest release v2026.1117.0 and its notes), docs.paperclip.ing/reference/cli/installation, localhosted.com/paperclip.
+// Added 2026-11-19 (localhosted listing); refreshed 2026-12-23. No maker outreach — independent PromptQuorum entry; no founder-review badge. NOT hands-on tested.
+// Sources read 2026-12-23: paperclip.ing (home, about, privacy policy, terms of service, security, waitlist, install.sh), github.com/paperclipai/paperclip (README, GitHub API: stars,
+// license, pushed_at, latest release v2026.1221.0 and its notes), docs.paperclip.ing (what-is-paperclip, installation, costs, custom model providers). First read 2026-11-19 (+ localhosted.com/paperclip).
 // Notes:
 // - License: MIT (GitHub API spdx MIT; README badge; website footer "MIT © 2026 Paperclip Labs, Inc."). The terms say the hosted Services of Paperclip Labs, Inc.
 //   (Paperclip Cloud, APIs, telemetry backend) are separate from the MIT open-source project and governed by the terms.
 // - Price 'free': self-hosted, "No Paperclip account required" (README); the agents and model providers the user connects have their own costs. A hosted
 //   "Paperclip Cloud" is only a waitlist on the site and README (no pricing shown).
 // - locality 'hybrid': the Paperclip server, database (embedded PostgreSQL) and data directory (~/.paperclip) run on the user's own machine or server; the agents it
-//   orchestrates (Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, ...) mostly call cloud models, and the terms describe telemetry for self-hosted installs.
+//   orchestrates (Claude Code, Codex, Cursor, Gemini CLI, OpenClaw, ...) mostly call cloud models, and the README and terms describe telemetry for self-hosted installs. The docs describe a
+//   'Local endpoint' connection (e.g. http://localhost:11434/v1) for a model server in the agent's environment; not tested by PromptQuorum.
 // - engine 'external': no bundled model; every agent brings its own model and runtime.
 // - Install: 'one-command' — `npx paperclipai@latest onboard --yes` with Node.js 24.11+ (README, installation docs). No desktop installer: the README roadmap lists
-//   a desktop app as not started. Supported operating systems are not stated anywhere read, so `platforms` is web + selfhosted only (README/Localhosted: Web).
+//   a desktop app as not started. 2026-12-23: docs.paperclip.ing/guides/welcome/what-is-paperclip lists 'Node.js 24 or later (macOS, Linux, or Windows)' and paperclip.ing/install.sh targets macOS, Linux or WSL2; `platforms` stays web + selfhosted (no packaged desktop build; an unofficial community macOS app is listed in the docs).
 // - HQ country US: the terms of service (paperclip.ing/terms) state "governed by ... the laws of the State of Delaware, United States" with arbitration under AAA rules,
-//   and the privacy policy says data may be transferred to and processed in the United States. No postal address is published (imprint absent). Governing law = a
+//   and the privacy policy says data may be transferred to and processed in the United States. No postal address on the about, terms or privacy pages (read 2026-12-23). Governing law = a
 //   country is mentioned, so US is used per the intake rule.
 // - compare: agent-frameworks segment; multiAgent (README org chart, delegation) and mcp (README "or your own MCP server") are stated by the maker; localLlm/ollama
 //   not stated for Paperclip itself (depends on the connected agent), so left unset.
-// Last upstream update: 2026-11-19 (last commit on master 2026-11-19, GitHub API; latest release v2026.1117.0 published 2026-11-18) → NOT stale (3-month rule).
+// Last upstream update: 2026-12-23 (last commit on master 2026-12-23, GitHub API; latest release v2026.1221.0 published 2026-12-22) → NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -28,12 +29,12 @@ export const app: ToolRecord = {
   interfaces: ['web', 'cli'],
   locality: 'hybrid', // server, database and data directory run on your own machine; the agents it manages mostly call cloud models; terms describe telemetry for self-hosted installs
   platforms: ['web', 'selfhosted'],
-  worksWith: ['Claude Code', 'Codex', 'Cursor', 'Gemini CLI', 'OpenClaw', 'OpenCode', 'Hermes', 'MCP'], // README "Works with" table
+  worksWith: ['Claude Code', 'Codex', 'Cursor', 'Gemini CLI', 'OpenClaw', 'OpenCode', 'Hermes', 'GitHub Copilot', 'Google Antigravity', 'MCP'], // README "Works with" table
   engine: 'external', // no bundled model; each agent brings its own model and runtime
   license: 'MIT', // GitHub API spdx + README badge + website footer
   price: 'free', // README: open source, self-hosted, no Paperclip account required; agent/provider usage costs are separate
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no requirement stated; Node.js 24.11+ only; agents' models decide
-  stars: 114979, // GitHub API read 2026-11-19
+  stars: 123766, // GitHub API read 2026-12-23
   addedDate: '2026-11-19',
   status: 'listed',
   uses: ['agent'],
@@ -43,7 +44,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/paperclipai/paperclip',
   },
   installEffort: 'one-command',
-  installEvidence: 'On 2026-11-19 the README quickstart and docs.paperclip.ing/reference/cli/installation gave one command, `npx paperclipai@latest onboard --yes`, with Node.js 24.11 or newer (embedded PostgreSQL, data in ~/.paperclip). The GitHub release v2026.1117.0 lists one asset, feature-catalog.json, and no installer; the README roadmap lists a desktop app as not started.',
+  installEvidence: 'On 2026-12-23 the README quickstart and docs.paperclip.ing/reference/cli/installation gave one command, `npx paperclipai@latest onboard --yes`, with Node.js 24.11 or newer (embedded PostgreSQL, data in ~/.paperclip). The GitHub release v2026.1221.0 lists one asset, feature-catalog.json, and no installer; the README roadmap lists a desktop app as not started.',
   mcpSupport: true, // README: connect services such as GitHub, Notion and Railway "or your own MCP server"
   tagline: {
     en: 'Free, open-source (MIT) control plane for teams of AI agents: org chart, goals, budgets and approvals for the agents you already run, such as Claude Code, Codex and OpenClaw; self-hosted, installed with one npx command',
@@ -62,13 +63,13 @@ export const app: ToolRecord = {
   verdict: 'Best for people who already run several coding or business agents and want one self-hosted dashboard for tasks, budgets and approvals; it ships no model, needs a terminal and Node.js 24.11 or newer, has no desktop installer, its terms describe telemetry for self-hosted installs, and PromptQuorum has not tested it.',
   reviewSlug: 'paperclip-review',
   pqReview: {
-    date: '2026-11-19',
-    version: '2026.1117.0',
-    versionSourceUrl: 'https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0',
+    date: '2026-12-23',
+    version: '2026.1221.0',
+    versionSourceUrl: 'https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0',
   },
   hqCountry: 'US',
   hqCountrySource: 'https://paperclip.ing/terms/',
-  lastVerifiedDate: '2026-11-19',
-  lastUpstreamUpdate: '2026-11-19', // GitHub API: last commit on master 2026-11-19, read 2026-11-19; latest release v2026.1117.0 published 2026-11-18
-  lastUpstreamUpdateSource: 'https://github.com/paperclipai/paperclip (last commit 2026-11-19; latest release v2026.1117.0, 2026-11-18)',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-23', // GitHub API: last commit on master 2026-12-23, read 2026-12-23; latest release v2026.1221.0 published 2026-12-22
+  lastUpstreamUpdateSource: 'https://github.com/paperclipai/paperclip (last commit 2026-12-23; latest release v2026.1221.0, 2026-12-22)',
 }
