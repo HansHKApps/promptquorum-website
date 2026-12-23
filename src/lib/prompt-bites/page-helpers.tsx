@@ -15,7 +15,7 @@ import { PROMPT_BITES_SLUG_TO_KEY } from './slugs'
 import { isPromptBitePublished, isPromptBitesHubPublished, PROMPT_BITES_PUBLISHED_SLUGS } from './published'
 import { promptBitesAlternates, promptBitesHubPath, promptBitesArticlePath } from './metadata-helpers'
 import { getHubMetadata } from './hub-metadata'
-import { PromptBitesHubTemplate, usesPromptBitesHubTemplate } from './hub-template'
+import { PromptBitesHubTemplate, promptBitesHubFaq, usesPromptBitesHubTemplate } from './hub-template'
 import { toOutputLocale, ogLocale } from '@/lib/i18n/constants'
 import { buildArticleImageObject } from '@/lib/imageObjectSchema'
 import { narrowArticleData } from '@/lib/narrowArticleData'
@@ -271,9 +271,12 @@ export async function buildHubPageElement(lang: Lang) {
     ],
   }
 
-  // Build FAQPage schema from all 30 prompt bites
+  // FAQPage schema: on the template hub, exactly the visible FAQ (Google requires schema questions to be
+  // visible on the page); the legacy client still lists every bite's quick answer.
   const faqEntries: Array<{ q: string; a: string }> = []
-  Object.entries(promptBitesContent).forEach(([, articleData]) => {
+  if (usesPromptBitesHubTemplate(lang)) {
+    faqEntries.push(...promptBitesHubFaq(lang).map(({ q, a }) => ({ q, a })))
+  } else Object.entries(promptBitesContent).forEach(([, articleData]) => {
     const article = articleData?.[lang] ?? articleData?.['en']
     const quickAnswer = (article as any)?.quickAnswerTop?.[lang] ?? (article as any)?.quickAnswerTop?.['en']
     if (quickAnswer?.question && quickAnswer?.answer) {
