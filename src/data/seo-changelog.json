@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -127601,6 +127601,128 @@
       "clicks": 31,
       "ctr": 0.0074304889741131355,
       "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "69f6c94d-776a-4542-b44d-1e562a907f62",
+    "slug": "/power-local-llm/paperclip-review",
+    "date": "2026-12-23T02:12:52.029Z",
+    "fields": [
+      {
+        "field": "metaDescription.en",
+        "old": "Paperclip review: free MIT-licensed, self-hosted control plane that gives teams of AI agents goals, budgets and approvals. Install, license, privacy.",
+        "new": "Paperclip review: free MIT-licensed, self-hosted manager for AI agent teams. Install, running cost, local LLM use, telemetry and privacy, per the maker."
+      },
+      {
+        "field": "seoTitle.ko",
+        "old": "Paperclip 리뷰: 오픈소스 AI 에이전트 관리 도구",
+        "new": "Paperclip 후기: 오픈소스 AI 에이전트 팀 관리"
+      },
+      {
+        "field": "h2.de",
+        "old": "Was ist Paperclip? / Installation mit npx",
+        "new": "Was ist Paperclip AI? / Paperclip einrichten mit npx"
+      },
+      {
+        "field": "h2.fr",
+        "old": "Qu'est-ce que Paperclip ? / Installation avec npx",
+        "new": "Qu'est-ce que Paperclip AI ? / Configurer Paperclip avec npx"
+      },
+      {
+        "field": "faq.all",
+        "old": "4 FAQs",
+        "new": "9 FAQs (local models, free/cost, unattended, hosting/Raspberry Pi, use cases)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23: new FAQs (local models, cost, unattended runs, hosting/Raspberry Pi, use cases), v2026.1221.0, meta and headings aligned to GSC queries",
+    "queries": [
+      "paperclip with local llm",
+      "paperclip review",
+      "is paperclip free",
+      "how to set up paperclip",
+      "paperclip 후기",
+      "was ist paperclip ai",
+      "paperclip einrichten",
+      "qu'est-ce que paperclip ai",
+      "meilleurs hébergeurs pour paperclip",
+      "casos de uso de paperclip",
+      "melhores hospedagens para paperclip"
+    ],
+    "baseline": {
+      "position": 10.59,
+      "impressions": 1165,
+      "clicks": 5,
+      "ctr": 0.004291845493562232,
+      "period": "2026-11-26 to 2026-12-23 (EN; 9 locales 34 clicks)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "3dd429f8-716a-4766-857d-5e817e82ff78",
+    "slug": "/prompt-engineering/knowledge-cutoffs-and-geo",
+    "date": "2026-12-23T02:09:17.294Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "AI Knowledge Cutoffs, Live Search, and GEO: The Complete Guide",
+        "new": "AI Knowledge Cutoff Dates 2026, Live Search and GEO Guide"
+      },
+      {
+        "field": "seoTitle",
+        "old": "AI Knowledge Cutoff Dates & GEO Strategy 2026 — Local LLM Focus",
+        "new": "AI Knowledge Cutoff Dates 2026: Models, Search and GEO"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Complete guide to AI knowledge cutoffs: verified dates for Claude, GPT, Gemini, Grok, Llama, Qwen, Gemma, Phi — plus GEO strategy for appearing in cloud AI vs local LLMs. Local models need RAG, not SEO.",
+        "new": "AI knowledge cutoff dates for Claude, GPT, Gemini, Grok, Qwen and Llama, each linked to its provider page, plus how live search and GEO change the answer."
+      }
+    ],
+    "reason": "Batch-4 refresh: page rebuilt from provider pages read 2026-12-23; meta and titles fitted to budgets; ceiling section, release-gap table, sources, 18 new heroes",
+    "queries": [
+      "ai knowledge cutoff date 2026",
+      "knowledge cutoff date",
+      "ai knowledge cutoff",
+      "what is your knowledge cutoff date",
+      "deepseek knowledge cutoff",
+      "gemini 4 knowledge cutoff"
+    ],
+    "baseline": {
+      "position": 6.93,
+      "impressions": 7621,
+      "clicks": 21,
+      "ctr": 0.0027555438918777063,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fccb7741-9338-47c1-949f-3f2177c7cd3f",
+    "slug": "local-llms/chatbox-review",
+    "date": "2026-12-23T02:09:18.896Z",
+    "fields": [
+      {
+        "field": "title+meta+faq+body",
+        "old": "version 1.24.4, GPLv3 absolute, plans stale, 13 FAQ",
+        "new": "version 1.25.1, README-attributed GPLv3 + Terms conflict, current plans, 15 FAQ incl. name collision, store ratings, DE Rezension, new heroes"
+      }
+    ],
+    "queries": [
+      "chatbox",
+      "chatbox ai",
+      "chatbox free",
+      "chat box",
+      "chatbox ai 評判",
+      "chatbox 후기",
+      "chat-box.ai que es"
+    ],
+    "baseline": {
+      "position": 6.8,
+      "impressions": 7251,
+      "clicks": 45,
+      "ctr": 0.006206040546131568,
+      "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
   },
