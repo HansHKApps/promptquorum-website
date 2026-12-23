@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -135165,6 +135165,163 @@
       "impressions": 899,
       "clicks": 2,
       "ctr": 0.002224694104560623,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2467f000-eae3-44ba-be61-1e8786aa9507",
+    "slug": "power-local-llm/kition-review",
+    "date": "2026-12-23T15:54:02.456Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Kition Review: The Open Pro Suite for AI Agents",
+        "new": "Kition Review: 16 Editors for You and Your AI Agent"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Kition Review: Open-Source MCP Editors for AI Agents",
+        "new": "Kition AI Review: 16 Open-Source Editors for Agents"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Kition review: free, open-source (Apache-2.0) workspace giving AI agents MCP access to 16 editor kits. Beta, no installer yet, builds from source.",
+        "new": "Kition AI review from its GitHub, site and docs: Apache-2.0 desktop app, 16 editors for agents, 0.2.9 installers, optional paid AI. Not hands-on tested."
+      },
+      {
+        "field": "de.title",
+        "old": "Kition Review: Die offene Profi-Suite für KI-Agenten",
+        "new": "Kition Rezension: 16 Editoren für Sie und Ihren KI-Agenten"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Kition Review: Offene MCP-Editoren für KI-Agenten",
+        "new": "Kition AI Rezension: 16 Open-Source-Editoren für Agenten"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Kition Review: kostenloser, quelloffener (Apache-2.0) Arbeitsbereich, der KI-Agenten per MCP Zugriff auf 16 Editor-Kits gibt. Beta, noch kein Installer, Build aus Quellcode.",
+        "new": "Kition AI Rezension nach GitHub, Website und Doku: Apache-2.0, 16 Editoren für KI-Agenten, Installer 0.2.9, optional bezahlte KI. Nicht getestet."
+      },
+      {
+        "field": "fr.title",
+        "old": "Kition : la suite pro ouverte pour les agents IA",
+        "new": "Avis sur Kition : 16 éditeurs pour vous et votre agent IA"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Kition : éditeurs MCP open source pour agents IA",
+        "new": "Avis sur Kition AI : 16 éditeurs open source pour agents"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Avis Kition : espace de travail gratuit et open source (Apache-2.0) donnant aux agents IA, via MCP, l'accès à 16 kits d'édition. Bêta, pas encore d'installeur, build depuis les sources.",
+        "new": "Avis sur Kition AI d\\'après GitHub, son site et sa doc : app Apache-2.0, 16 éditeurs pour agents, installateurs 0.2.9, IA payante en option. Non testée."
+      },
+      {
+        "field": "ja.title",
+        "old": "Kitionレビュー：AIエージェント向けオープンなプロ向けスイート",
+        "new": "Kitionレビュー：あなたとAIエージェントのための16のエディター"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Kitionレビュー：AI向けMCPエディタ",
+        "new": "Kition AIレビュー：16のOSSエディター"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Kitionレビュー：MCP経由で16種のエディタキットにアクセスできる無料オープンソース（Apache-2.0）ワークスペース。ベータ版でインストーラーなし、ソースからビルド。",
+        "new": "Kition AIのレビュー。GitHub・公式サイト・ドキュメントに基づき、Apache-2.0のデスクトップアプリ、エージェント向け16エディター、0.2.9のインストーラーを整理。実際には試していません。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Kition 点评：面向 AI 智能体的开放专业套件",
+        "new": "Kition 点评：为您和 AI 智能体准备的 16 个编辑器"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Kition 点评：面向智能体的开源 MCP 编辑器",
+        "new": "Kition AI 点评：16 个开源智能体编辑器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Kition 点评：免费开源（Apache-2.0）工作区，通过 MCP 让 AI 智能体访问 16 款编辑套件。仍是测试版，尚无安装程序，需从源码构建。",
+        "new": "Kition AI 点评：依据 GitHub、官网和文档，介绍 Apache-2.0 桌面应用、面向智能体的 16 个编辑器、0.2.9 安装包与可选的付费 AI。PromptQuorum 未实测。"
+      },
+      {
+        "field": "es.title",
+        "old": "Kition: la suite pro abierta para agentes de IA",
+        "new": "Reseña de Kition: 16 editores para ti y tu agente de IA"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Kition: editores MCP open source para IA",
+        "new": "Reseña de Kition AI: 16 editores de código abierto"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Análisis de Kition: espacio de trabajo gratuito y de código abierto (Apache-2.0) que da a agentes de IA acceso vía MCP a 16 kits de edición. Aún en beta, sin instalador, se compila desde el código fuente.",
+        "new": "Reseña de Kition AI según GitHub y su web: app de escritorio Apache-2.0, 16 editores para agentes, instaladores 0.2.9, IA de pago opcional. Sin probar."
+      },
+      {
+        "field": "pt.title",
+        "old": "Kition: o pacote profissional aberto para agentes de IA",
+        "new": "Análise do Kition: 16 editores para você e seu agente de IA"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Kition: editores MCP open source para IA",
+        "new": "Análise do Kition AI: 16 editores de código aberto"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Kition: workspace gratuito e de código aberto (Apache-2.0) que dá a agentes de IA acesso via MCP a 16 kits de edição. Ainda em beta, sem instalador, compila a partir do código-fonte.",
+        "new": "Análise do Kition AI segundo o GitHub, o site e a doc: app Apache-2.0, 16 editores para agentes, instaladores 0.2.9, IA paga opcional. Sem teste prático."
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Kition: الحزمة المهنية المفتوحة لوكلاء الذكاء الاصطناعي",
+        "new": "مراجعة Kition — 16 محررًا لك ولوكيل الذكاء الاصطناعي"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Kition: محررات MCP مفتوحة للوكلاء",
+        "new": "مراجعة Kition AI — 16 محررًا مفتوح المصدر للوكلاء"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Kition: بيئة عمل مجانية مفتوحة المصدر (Apache-2.0) تمنح وكلاء الذكاء الاصطناعي عبر MCP وصولاً إلى 16 حزمة تحرير. لا يزال beta، لا يوجد مثبّت، يُبنى من الكود المصدري.",
+        "new": "مراجعة Kition AI من GitHub والموقع والوثائق: تطبيق سطح مكتب برخصة Apache-2.0، و16 محررًا للوكلاء، ومثبّتات 0.2.9، وذكاء اصطناعي مدفوع اختياري."
+      },
+      {
+        "field": "ko.title",
+        "old": "Kition 리뷰: AI 에이전트를 위한 오픈 프로 스위트",
+        "new": "Kition 리뷰: 사용자와 AI 에이전트의 편집기 16개"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Kition 리뷰: 에이전트용 오픈소스 MCP 편집기",
+        "new": "Kition AI 리뷰: AI 에이전트용 오픈소스 편집기 16개"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Kition 리뷰: MCP를 통해 AI 에이전트에게 16개 편집 키트 접근 권한을 주는 무료 오픈소스(Apache-2.0) 워크스페이스. 아직 베타, 설치 프로그램 없음, 소스에서 빌드.",
+        "new": "Kition AI 리뷰: GitHub·공식 사이트·문서 기준 Apache-2.0 데스크톱 앱, 에이전트용 편집기 16개, 0.2.9 설치 파일, 선택형 유료 AI. 직접 테스트하지 않았습니다."
+      }
+    ],
+    "reason": "Full refresh: v0.2.9 installers, attributed claims, Kition AI/GitHub/download intent in titles and metas",
+    "queries": [
+      "kition ai",
+      "kition",
+      "kition github",
+      "how to download"
+    ],
+    "baseline": {
+      "position": 6.09,
+      "impressions": 162,
+      "clicks": 1,
+      "ctr": 0.006172839506172839,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
