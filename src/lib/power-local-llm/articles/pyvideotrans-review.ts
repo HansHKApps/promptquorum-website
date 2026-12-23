@@ -52,10 +52,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Platforms: Windows (pre-packaged archive), macOS and Linux (source setup in a terminal).',
           'Price: free; third-party API providers bill separately.',
-          'License: GPL-3.0.',
+          'License: GPL-3.0 for the project code; models have their own licenses.',
           'Version: 4.21, last upstream update 23 December 2026 (latest release 14 December 2026).',
           'Hosted web version: PromptQuorum found none on the website or in the README on 23 December 2026; the WebUI runs on your own machine.',
-          'Maker: a personal project of the developer behind the GitHub account jianchang512, per the website; PromptQuorum found no company named on the pages it read on 23 December 2026.',
+          'Maker: a personal project of the developer behind the GitHub account jianchang512, per the website (its About page also speaks of a "developer team"); PromptQuorum found no company named on the pages it read on 23 December 2026.',
         ],
         updatedDate: '2026-12',
       },
@@ -109,7 +109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Overview',
         content: [
           '**pyVideoTrans converts a video from one spoken language to another by chaining speech recognition, subtitle translation, text-to-speech dubbing and video synthesis.**',
-          'The project lives on GitHub under the account jianchang512, and the website describes it as a personal open-source project created out of interest, with no business model and no company named. It has been maintained since October 2023, according to the website. The latest release is version 4.21, published on 14 December 2026, and the repository\'s most recent commit is dated 23 December 2026. Six releases, 4.16 to 4.21, appeared between 13 October and 14 December 2026, so recent activity is high.',
+          'The project lives on GitHub under the account jianchang512, and the website describes it as a personal open-source project created out of interest, with no profit goal or business model, although its About page also speaks of a “developer team” led by jianchang512. PromptQuorum found no company named on the pages it read on 23 December 2026. It has been maintained since October 2023, according to the website. The latest release is version 4.21, published on 14 December 2026, and the repository\'s most recent commit is dated 23 December 2026. Six releases, 4.16 to 4.21, appeared between 13 October and 14 December 2026, so recent activity is high.',
           'According to the release notes, version 4.20 turned hardware acceleration on by default, in the order NVIDIA CUDA, AMD or Intel Vulkan, then CPU. Version 4.21 swapped whisper.cpp for crispasr.cpp, replaced the HYMT2 channel with llama.cpp and added Nemotron-3 speaker separation.',
           'Besides the full video pipeline, the app offers separate tools for batch speech-to-text into SRT subtitles, batch dubbing of subtitles, and SRT translation. The README adds speaker diarization, multi-role dubbing, a vocal and background separation tool, video and subtitle merging and audio-video alignment. It can be driven from a desktop window, a command line or a browser interface.',
           'The README shows two sponsor banners, and the website says it carries some Google ads and sponsorship links to pay for the documentation server and test token costs. These are maker statements. PromptQuorum has not run the app and has not compared its output with other tools.',
@@ -120,7 +120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'How to Get It',
         content: [
           '**Windows users download a pre-packaged archive, extract it and double-click sp.exe; macOS and Linux users set it up from source in a terminal.**',
-          'The latest GitHub release has no attached files. Its notes link the Windows archive on Baidu Netdisk and on Hugging Face, while the website download page listed only Hugging Face links when PromptQuorum read it on 23 December 2026. The guide says to extract the archive into a short folder path without spaces or Chinese characters, to avoid protected folders such as Program Files, and not to run sp.exe from inside the archive.',
+          'The latest GitHub release has no attached files. Its notes link the Windows archive on Baidu Netdisk and on Hugging Face, while the English download page of the website (en.pyvideotrans.com) listed only Hugging Face links when PromptQuorum read it on 23 December 2026; the Chinese-language download page also lists Baidu Netdisk. The guide says to extract the archive into a short folder path without spaces or Chinese characters, to avoid protected folders such as Program Files, and not to run sp.exe from inside the archive.',
         ],
         columns: ['Platform', 'How to get it'],
         rows: [
@@ -208,8 +208,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Not a fit: anyone who needs a signed, store-distributed Windows app, since, per the project’s guide, the package is unsigned, and it is not on GitHub release files.',
           'Unverified: translation, dubbing and timing quality, speed and language count. PromptQuorum ran no tests and did not download or inspect the Windows package.',
           'Unverified: RAM and disk needs beyond the stated figures, and which local models run at usable speed on CPU only.',
-          'Unverified: licenses of the individual models. The website tells users to check each model developer\'s license and commercial terms.',
-          'Unverified: the maker\'s legal entity. The directory flag for China comes from the Terms of Use, which name Chinese law as governing law; PromptQuorum found no company address on the pages it read on 23 December 2026.',
+          'Unverified: licenses of the individual models. The README says GPL-3.0 covers only the project code, not integrated models, third-party APIs or the bundled third-party code folders, and the website tells users to check each model developer\'s license and commercial terms. This is general information, not legal advice.',
+          'Unverified: the maker\'s legal entity. The directory flag for China comes from the Terms of Use, which name Chinese law as governing law; PromptQuorum found no company address on the pages it read on 23 December 2026. The About page speaks of a “developer team”, and the Contact page gives only an email address.',
         ],
       },
       vsAlternatives: {
@@ -217,7 +217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competitors and Alternatives',
         itemHeadings: true,
         content: [
-          '**pyVideoTrans covers the whole video translation chain, while the alternatives below focus on transcription or subtitles.** PromptQuorum has not compared them hands-on; the notes come from each app\'s review.',
+          '**pyVideoTrans covers the whole video translation chain; Buzz and Subtitle Edit focus on transcription and subtitles, while VideoLingo and SmartSub also offer dubbing.** PromptQuorum has not compared them hands-on; the notes come from each app\'s review.',
         ],
         columns: ['App', 'Platforms', 'Price / license', 'Key difference'],
         rows: [
@@ -263,7 +263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which languages does it support?',
-            a: 'The guide says the video translation dropdown lists about 80 languages. Per the guide, the first 20 to 30 common ones, such as Chinese, English, Japanese, Korean, French, German and Spanish, map to all major translation APIs, while rarer languages work only with AI translation channels. How well each language performs was not tested here.',
+            a: 'The guide says the video translation dropdown lists about 80 languages. Per the guide, the first 20 to 30 common ones, such as Chinese, English, Japanese, Korean, French, German and Spanish, map to all major translation APIs, while rarer languages work only with AI translation channels. Japanese and Korean are among those common languages, and the guide\'s engine tables also list both for the Nemotron-3.5-asr and F5-TTS channels. How well each language performs was not tested here.',
           },
           {
             q: 'Where can I download pyVideoTrans, and does it run on a Mac?',
@@ -277,7 +277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**pyVideoTrans is worth trying if you want one free tool that handles transcription, translation and dubbing and you can accept a hands-on setup.**',
           'On paper it covers the whole chain: GPL-3.0 code, many local and cloud engines, speaker-aware dubbing, voice cloning integrations and three ways to run it. The maker is actively working on it, with six releases between 13 October and 14 December 2026.',
-          'The trade-offs are clear. The Windows archive is unsigned per the project’s guide and hosted outside GitHub release files, macOS and Linux need a terminal, the defaults send text to online services, and PromptQuorum found no company or privacy policy for the app itself on the pages it read on 23 December 2026. Output quality is untested. Try it on a short clip you have the rights to use, and check the official site before relying on a newer build.',
+          'The trade-offs are clear. The Windows archive is unsigned per the project’s guide and hosted outside GitHub release files, macOS and Linux need a terminal, the defaults send text to online services, and PromptQuorum found no company named and no separate privacy policy for the app (its data handling is described only on the software license page) on the pages it read on 23 December 2026. Output quality is untested. Try it on a short clip you have the rights to use, and check the official site before relying on a newer build.',
         ],
       },
       sources: {
@@ -286,10 +286,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[pyVideoTrans website](https://pyvideotrans.com) — home page, feature and FAQ statements, donation and ad notes, read on 23 December 2026.',
           '[Windows download page](https://en.pyvideotrans.com/downpackage) — Windows package, patch package and macOS/Linux pointers, read on 23 December 2026.',
+          '[Chinese-language download page](https://pyvideotrans.com/downpackage) — Baidu Netdisk and Hugging Face links, read on 23 December 2026.',
           '[User guide](https://en.pyvideotrans.com/getstart) — workflow, defaults, engine tables, security note and model download behavior, read on 23 December 2026.',
           '[Software license and service agreement](https://en.pyvideotrans.com/law) — data handling, update check, error reporting and disclaimer, read on 23 December 2026.',
           '[Terms of Use](https://en.pyvideotrans.com/xieyi) — governing-law clause, read on 23 December 2026.',
           '[Privacy policy](https://en.pyvideotrans.com/yinsizhengce) — documentation-site data collection, read on 23 December 2026.',
+          '[About Us](https://en.pyvideotrans.com/guanyu) — project and monetization statements, read on 23 December 2026.',
+          '[Contact](https://en.pyvideotrans.com/lianxi) — contact details, read on 23 December 2026.',
           '[GitHub repository](https://github.com/jianchang512/pyvideotrans) — license, README, install steps and last commit on 23 December 2026, read on 23 December 2026.',
           '[Release 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — release date, download links and changes, read on 23 December 2026.',
           '[Release 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — hardware acceleration notes, read on 23 December 2026.',
@@ -348,10 +351,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Plattformen: Windows (vorgepacktes Archiv), macOS und Linux (Einrichtung aus dem Quellcode im Terminal).',
           'Preis: kostenlos; Drittanbieter-APIs rechnen separat ab.',
-          'Lizenz: GPL-3.0.',
+          'Lizenz: GPL-3.0 für den Projektcode; Modelle haben eigene Lizenzen.',
           'Version: 4.21, letztes Upstream-Update am 23. Dezember 2026 (neuestes Release am 14. Dezember 2026).',
           'Gehostete Web-Version: PromptQuorum fand am 23. Dezember 2026 keine auf der Website oder in der README; die WebUI läuft auf Ihrem eigenen Rechner.',
-          'Hersteller: ein persönliches Projekt des Entwicklers hinter dem GitHub-Konto jianchang512, laut Website; auf den Seiten, die PromptQuorum am 23. Dezember 2026 gelesen hat, ist keine Firma genannt.',
+          'Hersteller: ein persönliches Projekt des Entwicklers hinter dem GitHub-Konto jianchang512, laut Website (deren Seite „Über uns“ spricht zudem von einem „Entwicklerteam“); auf den Seiten, die PromptQuorum am 23. Dezember 2026 gelesen hat, ist keine Firma genannt.',
         ],
         updatedDate: '2026-12',
       },
@@ -405,7 +408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Überblick',
         content: [
           '**pyVideoTrans überträgt ein Video von einer gesprochenen Sprache in eine andere, indem es Spracherkennung, Untertitelübersetzung, Text-to-Speech-Vertonung und Videosynthese verkettet.**',
-          'Das Projekt liegt auf GitHub unter dem Konto jianchang512, und die Website beschreibt es als persönliches Open-Source-Projekt aus Interesse, ohne Geschäftsmodell und ohne genannte Firma. Laut Website wird es seit Oktober 2023 gepflegt. Das neueste Release ist Version 4.21, veröffentlicht am 14. Dezember 2026, und der jüngste Commit im Repository datiert vom 23. Dezember 2026. Zwischen dem 13. Oktober und dem 14. Dezember 2026 erschienen sechs Releases, 4.16 bis 4.21; die jüngste Aktivität ist also hoch.',
+          'Das Projekt liegt auf GitHub unter dem Konto jianchang512, und die Website beschreibt es als persönliches Open-Source-Projekt aus Interesse, ohne Gewinnziel und Geschäftsmodell, wobei die Seite „Über uns“ zugleich von einem „Entwicklerteam“ unter Leitung von jianchang512 spricht. PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Seiten keine genannte Firma. Laut Website wird es seit Oktober 2023 gepflegt. Das neueste Release ist Version 4.21, veröffentlicht am 14. Dezember 2026, und der jüngste Commit im Repository datiert vom 23. Dezember 2026. Zwischen dem 13. Oktober und dem 14. Dezember 2026 erschienen sechs Releases, 4.16 bis 4.21; die jüngste Aktivität ist also hoch.',
           'Laut den Release-Notizen schaltete Version 4.20 die Hardwarebeschleunigung standardmäßig ein, in der Reihenfolge NVIDIA CUDA, AMD- oder Intel-Vulkan, dann CPU. Version 4.21 tauschte whisper.cpp gegen crispasr.cpp, ersetzte den HYMT2-Kanal durch llama.cpp und ergänzte die Sprechertrennung mit Nemotron-3.',
           'Neben der vollständigen Video-Pipeline bietet die App getrennte Werkzeuge für die Stapel-Spracherkennung in SRT-Untertitel, die Stapel-Vertonung von Untertiteln und die SRT-Übersetzung. Die README nennt zusätzlich Sprechererkennung, Mehrrollen-Vertonung, ein Werkzeug zur Trennung von Stimme und Hintergrund, das Zusammenführen von Video und Untertiteln sowie den Abgleich von Audio und Video. Bedienen lässt sie sich über ein Desktop-Fenster, eine Kommandozeile oder eine Browser-Oberfläche.',
           'Die README zeigt zwei Sponsorenbanner, und die Website gibt an, einige Google-Anzeigen und Sponsoring-Links zu führen, um den Dokumentationsserver und Testkosten für Tokens zu bezahlen. Das sind Aussagen des Herstellers. PromptQuorum hat die App nicht ausgeführt und ihre Ausgabe nicht mit anderen Werkzeugen verglichen.',
@@ -416,11 +419,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'So bekommen Sie es',
         content: [
           '**Windows-Nutzer laden ein vorgepacktes Archiv herunter, entpacken es und starten sp.exe per Doppelklick; macOS- und Linux-Nutzer richten es im Terminal aus dem Quellcode ein.**',
-          'Das neueste GitHub-Release hat keine angehängten Dateien. Seine Hinweise verlinken das Windows-Archiv auf Baidu Netdisk und auf Hugging Face, während die Download-Seite der Website nur Hugging-Face-Links listete, als PromptQuorum sie am 23. Dezember 2026 las. Das Handbuch empfiehlt, das Archiv in einen kurzen Ordnerpfad ohne Leerzeichen oder chinesische Zeichen zu entpacken, geschützte Ordner wie Program Files zu meiden und sp.exe nicht direkt im Archiv zu starten.',
+          'Das neueste GitHub-Release hat keine angehängten Dateien. Seine Hinweise verlinken das Windows-Archiv auf Baidu Netdisk und auf Hugging Face, während die englische Download-Seite der Website (en.pyvideotrans.com) bei PromptQuorums Lektüre am 23. Dezember 2026 nur Hugging-Face-Links listete; die chinesische Download-Seite nennt zusätzlich Baidu Netdisk. Das Handbuch empfiehlt, das Archiv in einen kurzen Ordnerpfad ohne Leerzeichen oder chinesische Zeichen zu entpacken, geschützte Ordner wie Program Files zu meiden und sp.exe nicht direkt im Archiv zu starten.',
         ],
         columns: ['Plattform', 'So bekommen Sie es'],
         rows: [
-          { 'Plattform': '[Windows 10/11](https://en.pyvideotrans.com/downpackage)', 'So bekommen Sie es': '.7z (2,7 GB); sp.exe starten; laut Guide unsigniert' },
+          { 'Plattform': '[Windows 10/11](https://en.pyvideotrans.com/downpackage)', 'So bekommen Sie es': '.7z (2,7 GB); sp.exe starten; laut Handbuch unsigniert' },
           { 'Plattform': '[Windows-Patch](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21)', 'So bekommen Sie es': '400-MB-Patch, der ein älteres Paket überschreibt' },
           { 'Plattform': '[macOS](https://en.pyvideotrans.com/getstart)', 'So bekommen Sie es': 'Quellcode-Setup: Homebrew, FFmpeg, uv, git clone, uv sync' },
           { 'Plattform': '[Linux](https://en.pyvideotrans.com/getstart)', 'So bekommen Sie es': 'Quellcode-Setup: apt, FFmpeg, uv, git clone, uv sync' },
@@ -501,11 +504,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Nicht geeignet: Videos, die nur Musik oder stumme Bilder enthalten, die das Handbuch als nicht unterstützt nennt, oder Material, dessen eingebrannte Untertitel Sie entfernen wollen, was laut Handbuch nicht möglich ist.',
           'Nicht geeignet: macOS- oder Linux-Nutzer, die einen Installer möchten; beide brauchen eine Terminal-Einrichtung.',
-          'Nicht geeignet: wer eine signierte, über einen Store verteilte Windows-App braucht, denn das Paket ist laut Anleitung des Projekts unsigniert und nicht Teil der GitHub-Release-Dateien.',
+          'Nicht geeignet: wer eine signierte, über einen Store verteilte Windows-App braucht, denn das Paket ist laut Handbuch des Projekts unsigniert und nicht Teil der GitHub-Release-Dateien.',
           'Ungeprüft: Qualität von Übersetzung, Vertonung und Timing, Geschwindigkeit und Sprachanzahl. PromptQuorum hat keine Tests durchgeführt und das Windows-Paket weder heruntergeladen noch geprüft.',
           'Ungeprüft: RAM- und Speicherbedarf über die angegebenen Werte hinaus sowie welche lokalen Modelle nur auf der CPU brauchbar schnell laufen.',
-          'Ungeprüft: Lizenzen der einzelnen Modelle. Die Website fordert Nutzer auf, Lizenz und kommerzielle Bedingungen jedes Modellentwicklers selbst zu prüfen.',
-          'Ungeprüft: die juristische Person hinter dem Projekt. Die Länderflagge für China im Verzeichnis stammt aus den Nutzungsbedingungen, die chinesisches Recht als anwendbares Recht nennen; PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Seiten keine Firmenadresse.',
+          'Ungeprüft: Lizenzen der einzelnen Modelle. Laut README gilt GPL-3.0 nur für den Projektcode, nicht für eingebundene Modelle, Drittanbieter-APIs oder mitgelieferte Drittcode-Ordner; die Website fordert Nutzer auf, Lizenz und kommerzielle Bedingungen jedes Modellentwicklers selbst zu prüfen. Dies ist eine allgemeine Information, keine Rechtsberatung.',
+          'Ungeprüft: die juristische Person hinter dem Projekt. Die Länderflagge für China im Verzeichnis stammt aus den Nutzungsbedingungen, die chinesisches Recht als anwendbares Recht nennen; PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Seiten keine Firmenadresse. Die Seite „Über uns“ spricht von einem „Entwicklerteam“, die Kontaktseite nennt nur eine E-Mail-Adresse.',
         ],
       },
       vsAlternatives: {
@@ -513,7 +516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wettbewerber und Alternativen',
         itemHeadings: true,
         content: [
-          '**pyVideoTrans deckt die ganze Kette der Videoübersetzung ab, während die Alternativen unten auf Transkription oder Untertitel zielen.** PromptQuorum hat sie nicht praktisch verglichen; die Hinweise stammen aus der jeweiligen Rezension.',
+          '**pyVideoTrans deckt die ganze Kette der Videoübersetzung ab; Buzz und Subtitle Edit zielen auf Transkription und Untertitel, VideoLingo und SmartSub bieten ebenfalls Vertonung.** PromptQuorum hat sie nicht praktisch verglichen; die Hinweise stammen aus der jeweiligen Rezension.',
         ],
         columns: ['App', 'Plattformen', 'Preis / Lizenz', 'Wichtigster Unterschied'],
         rows: [
@@ -559,7 +562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Sprachen werden unterstützt?',
-            a: 'Laut Handbuch listet das Auswahlmenü für die Videoübersetzung rund 80 Sprachen. Die ersten 20 bis 30 verbreiteten, etwa Chinesisch, Englisch, Japanisch, Koreanisch, Französisch, Deutsch und Spanisch, sind laut Handbuch allen großen Übersetzungs-APIs zugeordnet, seltenere Sprachen funktionieren nur mit KI-Übersetzungskanälen. Wie gut jede Sprache funktioniert, wurde hier nicht getestet.',
+            a: 'Laut Handbuch listet das Auswahlmenü für die Videoübersetzung rund 80 Sprachen. Die ersten 20 bis 30 verbreiteten, etwa Chinesisch, Englisch, Japanisch, Koreanisch, Französisch, Deutsch und Spanisch, sind laut Handbuch allen großen Übersetzungs-APIs zugeordnet, seltenere Sprachen funktionieren nur mit KI-Übersetzungskanälen. Japanisch und Koreanisch gehören zu diesen gängigen Sprachen, und die Engine-Tabellen des Handbuchs nennen beide auch für die Kanäle Nemotron-3.5-asr und F5-TTS. Wie gut jede Sprache funktioniert, wurde hier nicht getestet.',
           },
           {
             q: 'Wo lade ich pyVideoTrans herunter, und läuft es auf dem Mac?',
@@ -573,7 +576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**pyVideoTrans lohnt einen Versuch, wenn Sie ein kostenloses Werkzeug für Transkription, Übersetzung und Vertonung suchen und eine praktische Einrichtung akzeptieren.**',
           'Auf dem Papier deckt es die ganze Kette ab: GPL-3.0-Code, viele lokale und Cloud-Engines, sprecherbezogene Vertonung, Anbindungen für Stimmklonen und drei Betriebsarten. Der Hersteller arbeitet aktiv daran, mit sechs Releases zwischen dem 13. Oktober und dem 14. Dezember 2026.',
-          'Die Kompromisse sind klar. Das Windows-Archiv ist laut Anleitung des Projekts unsigniert und außerhalb der GitHub-Release-Dateien gehostet, macOS und Linux brauchen ein Terminal, die Standardeinstellungen senden Text an Online-Dienste, und PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Seiten weder eine Firma noch eine Datenschutzerklärung für die App selbst. PromptQuorum hat die Ausgabequalität nicht getestet. Probieren Sie es an einem kurzen Clip, dessen Rechte Sie besitzen, und prüfen Sie die offizielle Seite, bevor Sie sich auf einen neueren Build verlassen.',
+          'Die Kompromisse sind klar. Das Windows-Archiv ist laut Handbuch des Projekts unsigniert und außerhalb der GitHub-Release-Dateien gehostet, macOS und Linux brauchen ein Terminal, die Standardeinstellungen senden Text an Online-Dienste, und PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Seiten weder eine genannte Firma noch eine eigene Datenschutzerklärung für die App (der Umgang mit Daten wird nur auf der Seite zur Softwarelizenz beschrieben). PromptQuorum hat die Ausgabequalität nicht getestet. Probieren Sie es an einem kurzen Clip, dessen Rechte Sie besitzen, und prüfen Sie die offizielle Seite, bevor Sie sich auf einen neueren Build verlassen.',
         ],
       },
       sources: {
@@ -582,10 +585,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Website von pyVideoTrans](https://pyvideotrans.com) — Startseite, Funktions- und FAQ-Aussagen, Hinweise zu Spenden und Werbung, gelesen am 23. Dezember 2026.',
           '[Windows-Download-Seite](https://en.pyvideotrans.com/downpackage) — Windows-Paket, Patch-Paket und Hinweise zu macOS/Linux, gelesen am 23. Dezember 2026.',
+          '[Chinesischsprachige Download-Seite](https://pyvideotrans.com/downpackage) — Links zu Baidu Netdisk und Hugging Face, gelesen am 23. Dezember 2026.',
           '[Benutzerhandbuch](https://en.pyvideotrans.com/getstart) — Ablauf, Standardeinstellungen, Engine-Tabellen, Sicherheitshinweis und Modell-Download, gelesen am 23. Dezember 2026.',
           '[Softwarelizenz und Servicevereinbarung](https://en.pyvideotrans.com/law) — Datenverarbeitung, Update-Prüfung, Fehlermeldung und Haftungsausschluss, gelesen am 23. Dezember 2026.',
           '[Nutzungsbedingungen](https://en.pyvideotrans.com/xieyi) — Klausel zum anwendbaren Recht, gelesen am 23. Dezember 2026.',
           '[Datenschutzerklärung](https://en.pyvideotrans.com/yinsizhengce) — Datenerhebung auf der Dokumentations-Website, gelesen am 23. Dezember 2026.',
+          '[Über uns](https://en.pyvideotrans.com/guanyu) — Aussagen zu Projekt und Finanzierung, gelesen am 23. Dezember 2026.',
+          '[Kontakt](https://en.pyvideotrans.com/lianxi) — Kontaktangaben, gelesen am 23. Dezember 2026.',
           '[GitHub-Repository](https://github.com/jianchang512/pyvideotrans) — Lizenz, README, Installationsschritte und letzter Commit am 23. Dezember 2026, gelesen am 23. Dezember 2026.',
           '[Release 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — Veröffentlichungsdatum, Download-Links und Änderungen, gelesen am 23. Dezember 2026.',
           '[Release 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — Hinweise zur Hardwarebeschleunigung, gelesen am 23. Dezember 2026.',
@@ -644,10 +650,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Plataformas: Windows (archivo preempaquetado), macOS y Linux (instalación desde el código en una terminal).',
           'Precio: gratis; los proveedores de API de terceros cobran aparte.',
-          'Licencia: GPL-3.0.',
+          'Licencia: GPL-3.0 para el código del proyecto; los modelos tienen sus propias licencias.',
           'Versión: 4.21, última actualización upstream el 23 de diciembre de 2026 (última versión publicada el 14 de diciembre de 2026).',
           'Versión web alojada: PromptQuorum no encontró ninguna en el sitio web ni en el README el 23 de diciembre de 2026; la WebUI se ejecuta en tu propio equipo.',
-          'Responsable: un proyecto personal del desarrollador tras la cuenta de GitHub jianchang512, según el sitio web; PromptQuorum no encontró ninguna empresa nombrada en las páginas que leyó el 23 de diciembre de 2026.',
+          'Responsable: un proyecto personal del desarrollador tras la cuenta de GitHub jianchang512, según el sitio web (su página «Acerca de» también habla de un «equipo de desarrolladores»); PromptQuorum no encontró ninguna empresa nombrada en las páginas que leyó el 23 de diciembre de 2026.',
         ],
         updatedDate: '2026-12',
       },
@@ -701,7 +707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumen',
         content: [
           '**pyVideoTrans convierte un vídeo de un idioma hablado a otro encadenando reconocimiento de voz, traducción de subtítulos, doblaje con texto a voz y síntesis del vídeo.**',
-          'El proyecto está en GitHub bajo la cuenta jianchang512, y el sitio web lo describe como un proyecto personal de código abierto creado por interés, sin modelo de negocio y sin empresa nombrada. Según el sitio web, se mantiene desde octubre de 2023. La última versión es la 4.21, publicada el 14 de diciembre de 2026, y el commit más reciente del repositorio es del 23 de diciembre de 2026. Entre el 13 de octubre y el 14 de diciembre de 2026 aparecieron seis versiones, de la 4.16 a la 4.21, así que la actividad reciente es alta.',
+          'El proyecto está en GitHub bajo la cuenta jianchang512, y el sitio web lo describe como un proyecto personal de código abierto creado por interés, sin ánimo de lucro ni modelo de negocio, aunque su página «Acerca de» también habla de un «equipo de desarrolladores» dirigido por jianchang512. PromptQuorum no encontró ninguna empresa nombrada en las páginas que leyó el 23 de diciembre de 2026. Según el sitio web, se mantiene desde octubre de 2023. La última versión es la 4.21, publicada el 14 de diciembre de 2026, y el commit más reciente del repositorio es del 23 de diciembre de 2026. Entre el 13 de octubre y el 14 de diciembre de 2026 aparecieron seis versiones, de la 4.16 a la 4.21, así que la actividad reciente es alta.',
           'Según las notas de la versión, la 4.20 activó por defecto la aceleración por hardware, en el orden NVIDIA CUDA, Vulkan de AMD o Intel y CPU. La 4.21 cambió whisper.cpp por crispasr.cpp, sustituyó el canal HYMT2 por llama.cpp y añadió la separación de hablantes con Nemotron-3.',
           'Además del flujo completo de vídeo, la app ofrece herramientas independientes para transcribir en lote a subtítulos SRT, doblar subtítulos en lote y traducir SRT. El README añade identificación de hablantes, doblaje con varios roles, una herramienta para separar voz y fondo, la unión de vídeo y subtítulos y la alineación de audio y vídeo. Se puede manejar desde una ventana de escritorio, una línea de comandos o una interfaz de navegador.',
           'El README muestra dos banners de patrocinadores, y el sitio web dice que incluye algunos anuncios de Google y enlaces de patrocinio para pagar el servidor de documentación y el coste de tokens de prueba. Son declaraciones del responsable. PromptQuorum no ha ejecutado la app ni ha comparado su resultado con otras herramientas.',
@@ -712,7 +718,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Cómo conseguirla',
         content: [
           '**Los usuarios de Windows descargan un archivo preempaquetado, lo extraen y hacen doble clic en sp.exe; los de macOS y Linux la instalan desde el código fuente en una terminal.**',
-          'La última versión de GitHub no tiene archivos adjuntos. Sus notas enlazan el archivo de Windows en Baidu Netdisk y en Hugging Face, mientras que la página de descarga del sitio web solo listaba enlaces de Hugging Face cuando PromptQuorum la leyó el 23 de diciembre de 2026. La guía indica extraer el archivo en una ruta corta sin espacios ni caracteres chinos, evitar carpetas protegidas como Program Files y no ejecutar sp.exe desde dentro del archivo comprimido.',
+          'La última versión de GitHub no tiene archivos adjuntos. Sus notas enlazan el archivo de Windows en Baidu Netdisk y en Hugging Face, mientras que la página de descarga en inglés del sitio web (en.pyvideotrans.com) solo listaba enlaces de Hugging Face cuando PromptQuorum la leyó el 23 de diciembre de 2026; la página de descarga en chino también cita Baidu Netdisk. La guía indica extraer el archivo en una ruta corta sin espacios ni caracteres chinos, evitar carpetas protegidas como Program Files y no ejecutar sp.exe desde dentro del archivo comprimido.',
         ],
         columns: ['Plataforma', 'Cómo conseguirla'],
         rows: [
@@ -800,8 +806,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'No es para ti si: necesitas una app de Windows firmada y distribuida por una tienda, porque, según la guía del proyecto, el paquete no tiene firma y no forma parte de los archivos de la versión en GitHub.',
           'Sin verificar: calidad de traducción, doblaje y sincronización, velocidad y número de idiomas. PromptQuorum no hizo pruebas y no descargó ni inspeccionó el paquete de Windows.',
           'Sin verificar: necesidades de RAM y disco más allá de las cifras indicadas, y qué modelos locales funcionan con una velocidad útil solo con CPU.',
-          'Sin verificar: licencias de cada modelo. El sitio web indica a los usuarios que consulten la licencia y los términos comerciales de cada desarrollador de modelos.',
-          'Sin verificar: la entidad legal del responsable. La bandera de China del directorio procede de los Términos de uso, que nombran la ley china como ley aplicable; PromptQuorum no encontró ninguna dirección de empresa en las páginas que leyó el 23 de diciembre de 2026.',
+          'Sin verificar: licencias de cada modelo. Según el README, la GPL-3.0 solo cubre el código del proyecto, no los modelos integrados, las API de terceros ni las carpetas de código de terceros incluidas; el sitio web indica a los usuarios que consulten la licencia y los términos comerciales de cada desarrollador de modelos. Se trata de información general, no de asesoramiento jurídico.',
+          'Sin verificar: la entidad legal del responsable. La bandera de China del directorio procede de los Términos de uso, que nombran la ley china como ley aplicable; PromptQuorum no encontró ninguna dirección de empresa en las páginas que leyó el 23 de diciembre de 2026. La página «Acerca de» habla de un «equipo de desarrolladores» y la de contacto solo da una dirección de correo electrónico.',
         ],
       },
       vsAlternatives: {
@@ -809,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competidores y alternativas',
         itemHeadings: true,
         content: [
-          '**pyVideoTrans cubre toda la cadena de traducción de vídeo, mientras que las alternativas siguientes se centran en la transcripción o los subtítulos.** PromptQuorum no las ha comparado en la práctica; las notas proceden de la reseña de cada app.',
+          '**pyVideoTrans cubre toda la cadena de traducción de vídeo; Buzz y Subtitle Edit se centran en la transcripción y los subtítulos, mientras que VideoLingo y SmartSub también ofrecen doblaje.** PromptQuorum no las ha comparado en la práctica; las notas proceden de la reseña de cada app.',
         ],
         columns: ['App', 'Plataformas', 'Precio / licencia', 'Diferencia clave'],
         rows: [
@@ -855,7 +861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué idiomas admite?',
-            a: 'Según la guía, el menú de traducción de vídeo lista unos 80 idiomas. Los primeros 20 a 30 idiomas comunes, como chino, inglés, japonés, coreano, francés, alemán y español, se asignan según la guía a todas las API de traducción principales, mientras que los idiomas menos habituales solo funcionan con canales de traducción con IA. No se probó aquí qué tal funciona cada idioma.',
+            a: 'Según la guía, el menú de traducción de vídeo lista unos 80 idiomas. Los primeros 20 a 30 idiomas comunes, como chino, inglés, japonés, coreano, francés, alemán y español, se asignan según la guía a todas las API de traducción principales, mientras que los idiomas menos habituales solo funcionan con canales de traducción con IA. El japonés y el coreano están entre esos idiomas comunes, y las tablas de motores de la guía también incluyen ambos para los canales Nemotron-3.5-asr y F5-TTS. No se probó aquí qué tal funciona cada idioma.',
           },
           {
             q: '¿Dónde descargo pyVideoTrans y funciona en Mac?',
@@ -869,7 +875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**pyVideoTrans merece una prueba si quieres una sola herramienta gratuita para transcribir, traducir y doblar y aceptas una instalación manual.**',
           'Sobre el papel cubre toda la cadena: código GPL-3.0, muchos motores locales y en la nube, doblaje por hablante, integraciones de clonación de voz y tres formas de ejecutarla. El responsable trabaja activamente en ella, con seis versiones entre el 13 de octubre y el 14 de diciembre de 2026.',
-          'Las contrapartidas son claras. El archivo de Windows no tiene firma, según la guía del proyecto, y se aloja fuera de los archivos de la versión en GitHub, macOS y Linux necesitan una terminal, los valores predeterminados envían texto a servicios en línea y PromptQuorum no encontró ni una empresa ni una política de privacidad de la propia app en las páginas que leyó el 23 de diciembre de 2026. PromptQuorum no ha probado la calidad del resultado. Pruébala con un clip corto cuyos derechos tengas y consulta el sitio oficial antes de fiarte de una compilación más reciente.',
+          'Las contrapartidas son claras. El archivo de Windows no tiene firma, según la guía del proyecto, y se aloja fuera de los archivos de la versión en GitHub, macOS y Linux necesitan una terminal, los valores predeterminados envían texto a servicios en línea y en las páginas que leyó el 23 de diciembre de 2026 PromptQuorum no encontró ninguna empresa nombrada ni una política de privacidad independiente para la app (el tratamiento de datos solo se describe en la página de la licencia del software). PromptQuorum no ha probado la calidad del resultado. Pruébala con un clip corto cuyos derechos tengas y consulta el sitio oficial antes de fiarte de una compilación más reciente.',
         ],
       },
       sources: {
@@ -878,10 +884,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Sitio web de pyVideoTrans](https://pyvideotrans.com) — página de inicio, declaraciones de funciones y preguntas frecuentes, notas sobre donaciones y anuncios, leído el 23 de diciembre de 2026.',
           '[Página de descarga para Windows](https://en.pyvideotrans.com/downpackage) — paquete de Windows, paquete de parche e indicaciones para macOS/Linux, leído el 23 de diciembre de 2026.',
+          '[Página de descarga en chino](https://pyvideotrans.com/downpackage) — enlaces de Baidu Netdisk y Hugging Face, leído el 23 de diciembre de 2026.',
           '[Guía de usuario](https://en.pyvideotrans.com/getstart) — flujo de trabajo, valores predeterminados, tablas de motores, aviso de seguridad y descarga de modelos, leído el 23 de diciembre de 2026.',
           '[Acuerdo de licencia y servicio del software](https://en.pyvideotrans.com/law) — tratamiento de datos, comprobación de actualizaciones, informe de errores y descargo de responsabilidad, leído el 23 de diciembre de 2026.',
           '[Términos de uso](https://en.pyvideotrans.com/xieyi) — cláusula de ley aplicable, leído el 23 de diciembre de 2026.',
           '[Política de privacidad](https://en.pyvideotrans.com/yinsizhengce) — recopilación de datos en el sitio de documentación, leído el 23 de diciembre de 2026.',
+          '[Acerca de](https://en.pyvideotrans.com/guanyu) — declaraciones sobre el proyecto y su monetización, leído el 23 de diciembre de 2026.',
+          '[Contacto](https://en.pyvideotrans.com/lianxi) — datos de contacto, leído el 23 de diciembre de 2026.',
           '[Repositorio de GitHub](https://github.com/jianchang512/pyvideotrans) — licencia, README, pasos de instalación y último commit del 23 de diciembre de 2026, leído el 23 de diciembre de 2026.',
           '[Versión 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — fecha de publicación, enlaces de descarga y cambios, leído el 23 de diciembre de 2026.',
           '[Versión 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — notas sobre la aceleración por hardware, leído el 23 de diciembre de 2026.',
@@ -940,10 +949,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           "Plateformes : Windows (archive préconstruite), macOS et Linux (installation depuis les sources dans un terminal).",
           "Prix : gratuit ; les fournisseurs d'API tiers facturent à part.",
-          "Licence : GPL-3.0.",
+          "Licence : GPL-3.0 pour le code du projet ; les modèles ont leurs propres licences.",
           'Version : 4.21, dernière mise à jour en amont le 23 décembre 2026 (dernière version publiée le 14 décembre 2026).',
           "Version web hébergée : PromptQuorum n'en a trouvé aucune sur le site web ni dans le README le 23 décembre 2026 ; la WebUI s'exécute sur votre propre machine.",
-          "Éditeur : un projet personnel du développeur derrière le compte GitHub jianchang512, selon le site web ; PromptQuorum n'a trouvé aucune entreprise nommée sur les pages lues le 23 décembre 2026.",
+          "Éditeur : un projet personnel du développeur derrière le compte GitHub jianchang512, selon le site web (sa page « À propos » parle aussi d'une « équipe de développeurs ») ; PromptQuorum n'a trouvé aucune entreprise nommée sur les pages lues le 23 décembre 2026.",
         ],
         updatedDate: '2026-12',
       },
@@ -997,7 +1006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Présentation',
         content: [
           "**pyVideoTrans convertit une vidéo d'une langue parlée à une autre en enchaînant reconnaissance vocale, traduction des sous-titres, doublage par synthèse vocale et montage vidéo.**",
-          "Le projet est hébergé sur GitHub sous le compte jianchang512, et le site web le décrit comme un projet personnel libre, créé par intérêt, sans modèle économique et sans entreprise nommée. D'après le site, il est maintenu depuis octobre 2023. La dernière version est la 4.21, publiée le 14 décembre 2026, et le commit le plus récent du dépôt date du 23 décembre 2026. Six versions, de la 4.16 à la 4.21, sont sorties entre le 13 octobre et le 14 décembre 2026 : l'activité récente est donc forte.",
+          "Le projet est hébergé sur GitHub sous le compte jianchang512, et le site web le décrit comme un projet personnel libre, créé par intérêt, sans but lucratif ni modèle économique, tandis que sa page « À propos » parle aussi d'une « équipe de développeurs » dirigée par jianchang512. PromptQuorum n'a trouvé aucune entreprise nommée sur les pages lues le 23 décembre 2026. D'après le site, il est maintenu depuis octobre 2023. La dernière version est la 4.21, publiée le 14 décembre 2026, et le commit le plus récent du dépôt date du 23 décembre 2026. Six versions, de la 4.16 à la 4.21, sont sorties entre le 13 octobre et le 14 décembre 2026 : l'activité récente est donc forte.",
           "D'après les notes de version, la 4.20 a activé l'accélération matérielle par défaut, dans l'ordre NVIDIA CUDA, Vulkan AMD ou Intel, puis CPU. La 4.21 a remplacé whisper.cpp par crispasr.cpp et le canal HYMT2 par llama.cpp, et a ajouté la séparation des locuteurs avec Nemotron-3.",
           "Outre la chaîne vidéo complète, l'application propose des outils séparés pour la transcription par lots en sous-titres SRT, le doublage par lots de sous-titres et la traduction de SRT. Le README ajoute l'identification des locuteurs, le doublage multi-rôles, un outil de séparation de la voix et du fond, la fusion de la vidéo et des sous-titres et l'alignement audio-vidéo. On peut la piloter depuis une fenêtre de bureau, une ligne de commande ou une interface de navigateur.",
           "Le README affiche deux bannières de sponsors, et le site web dit comporter quelques publicités Google et des liens de parrainage pour payer le serveur de documentation et le coût des jetons de test. Ce sont des déclarations de l'éditeur. PromptQuorum n'a pas exécuté l'application et n'a pas comparé sa sortie à celle d'autres outils.",
@@ -1008,14 +1017,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Comment l'obtenir",
         content: [
           "**Les utilisateurs de Windows téléchargent une archive préconstruite, l'extraient et double-cliquent sur sp.exe ; ceux de macOS et de Linux l'installent depuis les sources dans un terminal.**",
-          "La dernière version GitHub n'a aucun fichier joint. Ses notes renvoient vers l'archive Windows sur Baidu Netdisk et sur Hugging Face, tandis que la page de téléchargement du site ne listait que des liens Hugging Face quand PromptQuorum l'a lue le 23 décembre 2026. Le guide recommande d'extraire l'archive dans un chemin court, sans espaces ni caractères chinois, d'éviter les dossiers protégés comme Program Files et de ne pas lancer sp.exe depuis l'intérieur de l'archive.",
+          "La dernière version GitHub n'a aucun fichier joint. Ses notes renvoient vers l'archive Windows sur Baidu Netdisk et sur Hugging Face, tandis que la page de téléchargement en anglais du site (en.pyvideotrans.com) ne listait que des liens Hugging Face quand PromptQuorum l'a lue le 23 décembre 2026 ; la page en chinois cite aussi Baidu Netdisk. Le guide recommande d'extraire l'archive dans un chemin court, sans espaces ni caractères chinois, d'éviter les dossiers protégés comme Program Files et de ne pas lancer sp.exe depuis l'intérieur de l'archive.",
         ],
         columns: ['Plateforme', "Comment l'obtenir"],
         rows: [
           { 'Plateforme': '[Windows 10/11](https://en.pyvideotrans.com/downpackage)', "Comment l'obtenir": '.7z (2,7 Go) ; lancer sp.exe ; non signé selon le guide' },
           { 'Plateforme': '[Correctif Windows](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21)', "Comment l'obtenir": 'Correctif de 400 Mo qui écrase un ancien paquet' },
-          { 'Plateforme': '[macOS](https://en.pyvideotrans.com/getstart)', "Comment l'obtenir": 'Depuis les sources : Homebrew, FFmpeg, uv, git clone, uv sync' },
-          { 'Plateforme': '[Linux](https://en.pyvideotrans.com/getstart)', "Comment l'obtenir": 'Depuis les sources : apt, FFmpeg, uv, git clone, uv sync' },
+          { 'Plateforme': '[macOS](https://en.pyvideotrans.com/getstart)', "Comment l'obtenir": 'Via les sources : Homebrew, FFmpeg, uv, git clone, uv sync' },
+          { 'Plateforme': '[Linux](https://en.pyvideotrans.com/getstart)', "Comment l'obtenir": 'Via les sources : apt, FFmpeg, uv, git clone, uv sync' },
           { 'Plateforme': '[Docker / WebUI](https://github.com/jianchang512/pyvideotrans#readme)', "Comment l'obtenir": 'docker build et run ; interface web sur le port 7860' },
           { 'Plateforme': '[Site web](https://pyvideotrans.com)', "Comment l'obtenir": 'Site officiel avec guide et page de téléchargement' },
           { 'Plateforme': '[Politique de confidentialité](https://en.pyvideotrans.com/yinsizhengce)', "Comment l'obtenir": "Concerne le site de documentation, pas l'application" },
@@ -1096,8 +1105,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Ne convient pas : ceux qui ont besoin d'une application Windows signée et distribuée par un store, car, selon le guide du projet, le paquet n'est pas signé et ne fait pas partie des fichiers de la version GitHub.",
           "Non vérifié : qualité de la traduction, du doublage et de la synchronisation, vitesse et nombre de langues. PromptQuorum n'a réalisé aucun test et n'a ni téléchargé ni inspecté le paquet Windows.",
           "Non vérifié : besoins en RAM et en disque au-delà des chiffres indiqués, et quels modèles locaux tournent à une vitesse utilisable sur CPU seul.",
-          "Non vérifié : licences des différents modèles. Le site web demande aux utilisateurs de consulter la licence et les conditions commerciales de chaque développeur de modèle.",
-          "Non vérifié : l'entité juridique de l'éditeur. Le drapeau de la Chine dans l'annuaire provient des conditions d'utilisation, qui désignent le droit chinois comme droit applicable ; PromptQuorum n'a trouvé aucune adresse d'entreprise sur les pages lues le 23 décembre 2026.",
+          "Non vérifié : licences des différents modèles. Selon le README, la GPL-3.0 ne couvre que le code du projet, pas les modèles intégrés, les API tierces ni les dossiers de code tiers fournis ; le site demande aux utilisateurs de consulter la licence et les conditions commerciales de chaque développeur de modèle. Il s'agit d'une information générale, pas d'un conseil juridique.",
+          "Non vérifié : l'entité juridique de l'éditeur. Le drapeau de la Chine dans l'annuaire provient des conditions d'utilisation, qui désignent le droit chinois comme droit applicable ; PromptQuorum n'a trouvé aucune adresse d'entreprise sur les pages lues le 23 décembre 2026. La page « À propos » parle d'une « équipe de développeurs », la page de contact ne donne qu'une adresse e-mail.",
         ],
       },
       vsAlternatives: {
@@ -1105,7 +1114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concurrents et alternatives',
         itemHeadings: true,
         content: [
-          "**pyVideoTrans couvre toute la chaîne de traduction vidéo, alors que les alternatives ci-dessous se concentrent sur la transcription ou les sous-titres.** PromptQuorum ne les a pas comparées en pratique ; les notes viennent de l'avis sur chaque application.",
+          "**pyVideoTrans couvre toute la chaîne de traduction vidéo ; Buzz et Subtitle Edit se concentrent sur la transcription et les sous-titres, tandis que VideoLingo et SmartSub proposent aussi le doublage.** PromptQuorum ne les a pas comparées en pratique ; les notes viennent de l'avis sur chaque application.",
         ],
         columns: ['App', 'Plateformes', 'Prix / licence', 'Différence clé'],
         rows: [
@@ -1151,7 +1160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelles langues sont prises en charge ?',
-            a: "Selon le guide, la liste déroulante de traduction vidéo propose environ 80 langues. D'après le guide, les 20 à 30 premières langues courantes, comme le chinois, l'anglais, le japonais, le coréen, le français, l'allemand et l'espagnol, sont reliées à toutes les grandes API de traduction, tandis que les langues plus rares ne fonctionnent qu'avec des canaux de traduction par IA. Le niveau de chaque langue n'a pas été testé ici.",
+            a: "Selon le guide, la liste déroulante de traduction vidéo propose environ 80 langues. D'après le guide, les 20 à 30 premières langues courantes, comme le chinois, l'anglais, le japonais, le coréen, le français, l'allemand et l'espagnol, sont reliées à toutes les grandes API de traduction, tandis que les langues plus rares ne fonctionnent qu'avec des canaux de traduction par IA. Le japonais et le coréen font partie de ces langues courantes, et les tableaux de moteurs du guide citent aussi les deux pour les canaux Nemotron-3.5-asr et F5-TTS. Le niveau de chaque langue n\'a pas été testé ici.",
           },
           {
             q: 'Où télécharger pyVideoTrans, et fonctionne-t-il sur Mac ?',
@@ -1165,7 +1174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           "**pyVideoTrans vaut l'essai si vous voulez un seul outil gratuit pour transcrire, traduire et doubler et que vous acceptez une installation manuelle.**",
           "Sur le papier, il couvre toute la chaîne : code GPL-3.0, nombreux moteurs locaux et cloud, doublage par locuteur, intégrations de clonage de voix et trois façons de l'exécuter. L'éditeur y travaille activement, avec six versions entre le 13 octobre et le 14 décembre 2026.",
-          "Les compromis sont clairs. L'archive Windows n'est, selon le guide du projet, pas signée et hébergée en dehors des fichiers de la version GitHub, macOS et Linux demandent un terminal, les réglages par défaut envoient du texte à des services en ligne, et PromptQuorum n'a trouvé ni entreprise ni politique de confidentialité de l'application elle-même sur les pages lues le 23 décembre 2026. PromptQuorum n'a pas testé la qualité de la sortie. Essayez-le sur un court extrait dont vous détenez les droits et consultez le site officiel avant de vous fier à une version plus récente.",
+          "Les compromis sont clairs. L'archive Windows n'est, selon le guide du projet, pas signée et hébergée en dehors des fichiers de la version GitHub, macOS et Linux demandent un terminal, les réglages par défaut envoient du texte à des services en ligne, et sur les pages lues le 23 décembre 2026, PromptQuorum n'a trouvé ni entreprise nommée ni politique de confidentialité distincte pour l'application (le traitement des données n'est décrit que sur la page du contrat de licence du logiciel). PromptQuorum n'a pas testé la qualité de la sortie. Essayez-le sur un court extrait dont vous détenez les droits et consultez le site officiel avant de vous fier à une version plus récente.",
         ],
       },
       sources: {
@@ -1174,10 +1183,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           "[Site web de pyVideoTrans](https://pyvideotrans.com) — page d'accueil, déclarations sur les fonctions et la FAQ, notes sur les dons et la publicité, lu le 23 décembre 2026.",
           "[Page de téléchargement Windows](https://en.pyvideotrans.com/downpackage) — paquet Windows, paquet de correctif et indications pour macOS/Linux, lu le 23 décembre 2026.",
+          "[Page de téléchargement en chinois](https://pyvideotrans.com/downpackage) — liens Baidu Netdisk et Hugging Face, lu le 23 décembre 2026.",
           "[Guide d'utilisation](https://en.pyvideotrans.com/getstart) — flux de travail, réglages par défaut, tableaux de moteurs, avis de sécurité et téléchargement des modèles, lu le 23 décembre 2026.",
           "[Contrat de licence et de service du logiciel](https://en.pyvideotrans.com/law) — traitement des données, vérification des mises à jour, rapport d'erreur et clause de non-responsabilité, lu le 23 décembre 2026.",
           "[Conditions d'utilisation](https://en.pyvideotrans.com/xieyi) — clause de droit applicable, lu le 23 décembre 2026.",
           "[Politique de confidentialité](https://en.pyvideotrans.com/yinsizhengce) — collecte de données sur le site de documentation, lu le 23 décembre 2026.",
+          "[À propos](https://en.pyvideotrans.com/guanyu) — déclarations sur le projet et sa monétisation, lu le 23 décembre 2026.",
+          "[Contact](https://en.pyvideotrans.com/lianxi) — coordonnées, lu le 23 décembre 2026.",
           "[Dépôt GitHub](https://github.com/jianchang512/pyvideotrans) — licence, README, étapes d'installation et dernier commit du 23 décembre 2026, lu le 23 décembre 2026.",
           "[Version 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — date de publication, liens de téléchargement et changements, lu le 23 décembre 2026.",
           "[Version 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — notes sur l'accélération matérielle, lu le 23 décembre 2026.",
@@ -1236,10 +1248,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '対応OS：Windows（パッケージ済みアーカイブ）、macOSとLinux（ターミナルでソースから導入）。',
           '価格：無料。外部APIの料金は各提供元が別に請求します。',
-          'ライセンス：GPL-3.0。',
+          'ライセンス：プロジェクトのコードはGPL-3.0。モデルにはそれぞれ独自のライセンスがあります。',
           'バージョン：4.21、上流の最終更新は2026年12月23日（最新リリースは2026年12月14日）。',
           'ホスト型のWeb版：PromptQuorumは2026年12月23日にWebサイトとREADMEで見つけられませんでした。WebUIは自分のPC上で動きます。',
-          '開発元：Webサイトによると、GitHubアカウントjianchang512の開発者による個人プロジェクト。PromptQuorumが2026年12月23日に読み取ったページには企業名の記載がありませんでした。',
+          '開発元：Webサイトによると、GitHubアカウントjianchang512の開発者による個人プロジェクト（Aboutページには「開発チーム」との記述もあります）。PromptQuorumが2026年12月23日に読み取ったページには企業名の記載がありませんでした。',
         ],
         updatedDate: '2026-12',
       },
@@ -1293,7 +1305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '概要',
         content: [
           '**pyVideoTransは、音声認識、字幕翻訳、音声合成による吹き替え、動画の合成をつなげて、動画をある話し言葉から別の言語へ変換します。**',
-          'プロジェクトはGitHubのjianchang512アカウントにあり、Webサイトは、興味から始めた個人のオープンソースプロジェクトで、事業モデルはなく、企業名も示されていないと説明しています。Webサイトによると、2023年10月から保守されています。最新リリースは2026年12月14日公開のバージョン4.21で、リポジトリの直近のコミットは2026年12月23日付です。2026年10月13日から12月14日の間に4.16から4.21まで6つのリリースが出ており、最近の動きは活発です。',
+          'プロジェクトはGitHubのjianchang512アカウントにあり、Webサイトは、興味から始めた個人のオープンソースプロジェクトで、営利目的も事業モデルもないと説明しています。一方、Aboutページはjianchang512が率いる「開発チーム」にも触れています。PromptQuorumが2026年12月23日に読み取ったページには企業名の記載がありませんでした。Webサイトによると、2023年10月から保守されています。最新リリースは2026年12月14日公開のバージョン4.21で、リポジトリの直近のコミットは2026年12月23日付です。2026年10月13日から12月14日の間に4.16から4.21まで6つのリリースが出ており、最近の動きは活発です。',
           'リリースノートによると、バージョン4.20はハードウェアアクセラレーションを既定で有効にし、NVIDIA CUDA、AMD／IntelのVulkan、CPUの順に使います。バージョン4.21はwhisper.cppをcrispasr.cppに替え、HYMT2チャンネルをllama.cppに置き換え、Nemotron-3による話者分離を加えました。',
           '動画全体の処理に加えて、SRT字幕へのバッチ音声認識、字幕のバッチ吹き替え、SRTの翻訳を個別のツールとして備えています。READMEは、話者の識別、複数役の吹き替え、声と背景音の分離ツール、動画と字幕の結合、音声と映像の位置合わせも挙げています。デスクトップのウィンドウ、コマンドライン、ブラウザの画面から操作できます。',
           'READMEにはスポンサーのバナーが2つあり、Webサイトは、ドキュメントサーバーとテスト用トークンの費用をまかなうために、Google広告と支援リンクを置いていると述べています。これらは開発元の説明です。PromptQuorumはアプリを実行しておらず、出力を他のツールと比較してもいません。',
@@ -1304,7 +1316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '入手方法',
         content: [
           '**Windowsではパッケージ済みアーカイブをダウンロードして展開し、sp.exeをダブルクリックします。macOSとLinuxではターミナルでソースから導入します。**',
-          '最新のGitHubリリースには添付ファイルがありません。リリースノートがBaidu NetdiskとHugging FaceのWindows用アーカイブを案内し。一方、Webサイトのダウンロードページは、PromptQuorumが2026年12月23日に読み取った時点ではHugging Faceのリンクだけを載せていました。ガイドは、スペースや中国語の文字を含まない短いフォルダーに展開すること、Program Filesのような保護フォルダーを避けること、アーカイブの中からsp.exeを実行しないことを求めています。',
+          '最新のGitHubリリースには添付ファイルがありません。リリースノートがBaidu NetdiskとHugging FaceのWindows用アーカイブを案内しています。一方、Webサイトの英語版ダウンロードページ（en.pyvideotrans.com）は、PromptQuorumが2026年12月23日に読み取った時点ではHugging Faceのリンクだけを載せていました。中国語版のダウンロードページにはBaidu Netdiskも載っています。ガイドは、スペースや中国語の文字を含まない短いフォルダーに展開すること、Program Filesのような保護フォルダーを避けること、アーカイブの中からsp.exeを実行しないことを求めています。',
         ],
         columns: ['プラットフォーム', '入手方法'],
         rows: [
@@ -1392,8 +1404,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '向かない：署名済みでストア配布のWindowsアプリが必要な人。プロジェクトのガイドによるとパッケージは署名がなく、GitHubのリリースファイルにも含まれません。',
           '未確認：翻訳、吹き替え、タイミングの品質、速度、対応言語数。PromptQuorumはテストを行わず、Windows版パッケージのダウンロードも検査もしていません。',
           '未確認：記載された数値以外のRAMとディスクの必要量、およびCPUのみで実用的な速度が出るローカルモデル。',
-          '未確認：個々のモデルのライセンス。Webサイトは、各モデル開発元のライセンスと商用条件を利用者が確認するよう求めています。',
-          '未確認：開発元の法人。ディレクトリの中国の旗は、準拠法として中国法を挙げる利用規約に基づくもので、PromptQuorumが2026年12月23日に読み取ったページでは、会社の住所は見つかりませんでした。',
+          '未確認：個々のモデルのライセンス。READMEによると、GPL-3.0が対象とするのはプロジェクトのコードのみで、組み込まれたモデル、サードパーティのAPI、同梱されたサードパーティコードのフォルダーは対象外です。Webサイトは、各モデル開発元のライセンスと商用条件を利用者が確認するよう求めています。これは一般的な情報であり、法的助言ではありません。',
+          '未確認：開発元の法人。ディレクトリの中国の旗は、準拠法として中国法を挙げる利用規約に基づくもので、PromptQuorumが2026年12月23日に読み取ったページでは、会社の住所は見つかりませんでした。Aboutページは「開発チーム」に触れており、連絡先ページにはメールアドレスしか載っていません。',
         ],
       },
       vsAlternatives: {
@@ -1401,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '競合と代替ツール',
         itemHeadings: true,
         content: [
-          '**pyVideoTransは動画翻訳の全工程を扱いますが、下の代替ツールは文字起こしや字幕が中心です。** PromptQuorumは実機で比較しておらず、メモは各アプリのレビューに基づきます。',
+          '**pyVideoTransは動画翻訳の全工程を扱います。BuzzとSubtitle Editは文字起こしと字幕が中心で、VideoLingoとSmartSubは吹き替えにも対応しています。** PromptQuorumは実機で比較しておらず、メモは各アプリのレビューに基づきます。',
         ],
         columns: ['アプリ', '対応OS', '価格／ライセンス', '主な違い'],
         rows: [
@@ -1447,7 +1459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '対応言語は何ですか？',
-            a: 'ガイドによると、動画翻訳のドロップダウンには約80言語が並びます。最初の20〜30の主要言語（中国語、英語、日本語、韓国語、フランス語、ドイツ語、スペイン語など）は主要な翻訳APIすべてに対応づけられ、あまり使われない言語はAI翻訳チャンネルだけで使えます。日本語はこの主要言語に含まれ、ガイドはNemotron-3.5-asrとF5-TTSの対応言語にも日本語を挙げています。各言語の実際の精度はここでは試していません。',
+            a: 'ガイドによると、動画翻訳のドロップダウンには約80言語が並びます。最初の20〜30の主要言語（中国語、英語、日本語、韓国語、フランス語、ドイツ語、スペイン語など）は主要な翻訳APIすべてに対応づけられ、あまり使われない言語はAI翻訳チャンネルだけで使えます。日本語と韓国語はこの主要言語に含まれ、ガイドのエンジン一覧もNemotron-3.5-asrとF5-TTSの両チャンネルについて両言語を挙げています。各言語の実際の精度はここでは試していません。',
           },
           {
             q: 'pyVideoTransはどこからダウンロードでき、Macで動きますか？',
@@ -1461,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**pyVideoTransは、文字起こし、翻訳、吹き替えを1つの無料ツールで行いたく、手間のかかる導入を受け入れられるなら試す価値があります。**',
           '紙の上では全工程をカバーしています。GPL-3.0のコード、多くのローカル／クラウドのエンジン、話者ごとの吹き替え、ボイスクローンの連携、3通りの実行方法です。開発元は活発に作業しており、2026年10月13日から12月14日の間に6回のリリースがありました。',
-          '代償も明確です。Windows版アーカイブはプロジェクトのガイドによると署名がなく、GitHubのリリースファイルの外に置かれています。macOSとLinuxはターミナルが必要で、既定ではテキストがオンラインサービスへ送られ、PromptQuorumが2026年12月23日に読み取ったページでは、アプリ自体の企業情報やプライバシーポリシーは見つかりませんでした。PromptQuorumは出力品質をテストしていません。権利を持つ短いクリップで試し、新しいビルドを使う前に公式サイトを確認してください。',
+          '代償も明確です。Windows版アーカイブはプロジェクトのガイドによると署名がなく、GitHubのリリースファイルの外に置かれています。macOSとLinuxはターミナルが必要で、既定ではテキストがオンラインサービスへ送られ、PromptQuorumが2026年12月23日に読み取ったページでは、企業名の記載も、アプリ個別のプライバシーポリシーも見つかりませんでした（データの扱いはソフトウェアライセンスのページにのみ記載されています）。PromptQuorumは出力品質をテストしていません。権利を持つ短いクリップで試し、新しいビルドを使う前に公式サイトを確認してください。',
         ],
       },
       sources: {
@@ -1470,10 +1482,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[pyVideoTransのWebサイト](https://pyvideotrans.com) — トップページ、機能とFAQの説明、寄付と広告に関する記載。2026年12月23日に読み取った。',
           '[Windows用ダウンロードページ](https://en.pyvideotrans.com/downpackage) — Windows用パッケージ、パッチ、macOS／Linuxの案内。2026年12月23日に読み取った。',
+          '[中国語版ダウンロードページ](https://pyvideotrans.com/downpackage) — Baidu NetdiskとHugging Faceのリンク。2026年12月23日に読み取った。',
           '[ユーザーガイド](https://en.pyvideotrans.com/getstart) — 作業の流れ、既定値、エンジン一覧、セキュリティの注意、モデルのダウンロード。2026年12月23日に読み取った。',
           '[ソフトウェアライセンスおよびサービス契約](https://en.pyvideotrans.com/law) — データの扱い、更新の確認、エラー報告、免責。2026年12月23日に読み取った。',
           '[利用規約](https://en.pyvideotrans.com/xieyi) — 準拠法の条項。2026年12月23日に読み取った。',
           '[プライバシーポリシー](https://en.pyvideotrans.com/yinsizhengce) — ドキュメントサイトでのデータ収集。2026年12月23日に読み取った。',
+          '[Aboutページ](https://en.pyvideotrans.com/guanyu) — プロジェクトと収益化に関する記載。2026年12月23日に読み取った。',
+          '[連絡先ページ](https://en.pyvideotrans.com/lianxi) — 連絡先情報。2026年12月23日に読み取った。',
           '[GitHubリポジトリ](https://github.com/jianchang512/pyvideotrans) — ライセンス、README、導入手順、2026年12月23日の最後のコミット。2026年12月23日に読み取った。',
           '[リリース4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — 公開日、ダウンロードリンク、変更点。2026年12月23日に読み取った。',
           '[リリース4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — ハードウェアアクセラレーションに関する記載。2026年12月23日に読み取った。',
@@ -1532,10 +1547,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Plataformas: Windows (arquivo pré-empacotado), macOS e Linux (instalação pelo código-fonte em um terminal).',
           'Preço: grátis; provedores de API de terceiros cobram à parte.',
-          'Licença: GPL-3.0.',
+          'Licença: GPL-3.0 para o código do projeto; os modelos têm licenças próprias.',
           'Versão: 4.21, última atualização upstream em 23 de dezembro de 2026 (versão mais recente publicada em 14 de dezembro de 2026).',
           'Versão web hospedada: a PromptQuorum não encontrou nenhuma no site nem no README em 23 de dezembro de 2026; a WebUI roda no seu próprio computador.',
-          'Responsável: um projeto pessoal do desenvolvedor por trás da conta do GitHub jianchang512, segundo o site; a PromptQuorum não encontrou nenhuma empresa citada nas páginas que leu em 23 de dezembro de 2026.',
+          'Responsável: um projeto pessoal do desenvolvedor por trás da conta do GitHub jianchang512, segundo o site (a página «Sobre» dele também fala de uma «equipe de desenvolvedores»); a PromptQuorum não encontrou nenhuma empresa citada nas páginas que leu em 23 de dezembro de 2026.',
         ],
         updatedDate: '2026-12',
       },
@@ -1589,7 +1604,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Visão geral',
         content: [
           '**O pyVideoTrans converte um vídeo de um idioma falado para outro encadeando reconhecimento de fala, tradução de legendas, dublagem com síntese de fala e composição do vídeo.**',
-          'O projeto está no GitHub sob a conta jianchang512, e o site o descreve como um projeto pessoal de código aberto criado por interesse, sem modelo de negócio e sem empresa citada. Segundo o site, ele é mantido desde outubro de 2023. A versão mais recente é a 4.21, publicada em 14 de dezembro de 2026, e o commit mais recente do repositório é de 23 de dezembro de 2026. Seis versões, da 4.16 à 4.21, saíram entre 13 de outubro e 14 de dezembro de 2026, então a atividade recente é alta.',
+          'O projeto está no GitHub sob a conta jianchang512, e o site o descreve como um projeto pessoal de código aberto criado por interesse, sem objetivo de lucro nem modelo de negócio, embora a página «Sobre» também fale de uma «equipe de desenvolvedores» liderada por jianchang512. A PromptQuorum não encontrou nenhuma empresa citada nas páginas que leu em 23 de dezembro de 2026. Segundo o site, ele é mantido desde outubro de 2023. A versão mais recente é a 4.21, publicada em 14 de dezembro de 2026, e o commit mais recente do repositório é de 23 de dezembro de 2026. Seis versões, da 4.16 à 4.21, saíram entre 13 de outubro e 14 de dezembro de 2026, então a atividade recente é alta.',
           'Segundo as notas da versão, a 4.20 ativou a aceleração por hardware por padrão, na ordem NVIDIA CUDA, Vulkan da AMD ou Intel e CPU. A 4.21 trocou o whisper.cpp pelo crispasr.cpp, substituiu o canal HYMT2 pelo llama.cpp e acrescentou a separação de falantes com o Nemotron-3.',
           'Além do fluxo completo de vídeo, o app oferece ferramentas separadas para transcrição em lote para legendas SRT, dublagem em lote de legendas e tradução de SRT. O README acrescenta identificação de falantes, dublagem com vários papéis, uma ferramenta de separação de voz e fundo, junção de vídeo e legendas e alinhamento de áudio e vídeo. Ele pode ser usado por uma janela de desktop, uma linha de comando ou uma interface de navegador.',
           'O README mostra dois banners de patrocinadores, e o site diz que traz alguns anúncios do Google e links de patrocínio para pagar o servidor de documentação e o custo de tokens de teste. Essas são declarações do responsável. A PromptQuorum não executou o app e não comparou sua saída com a de outras ferramentas.',
@@ -1600,7 +1615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Como obter',
         content: [
           '**Usuários de Windows baixam um arquivo pré-empacotado, extraem e dão dois cliques em sp.exe; usuários de macOS e Linux instalam pelo código-fonte em um terminal.**',
-          'A versão mais recente do GitHub não tem arquivos anexados. As notas dela apontam para o arquivo do Windows no Baidu Netdisk e no Hugging Face, enquanto a página de download do site listava apenas links do Hugging Face quando a PromptQuorum a leu em 23 de dezembro de 2026. O guia manda extrair o arquivo em um caminho curto, sem espaços nem caracteres chineses, evitar pastas protegidas como Program Files e não executar o sp.exe de dentro do arquivo compactado.',
+          'A versão mais recente do GitHub não tem arquivos anexados. As notas dela apontam para o arquivo do Windows no Baidu Netdisk e no Hugging Face, enquanto a página de download em inglês do site (en.pyvideotrans.com) listava apenas links do Hugging Face quando a PromptQuorum a leu em 23 de dezembro de 2026; a página de download em chinês também cita o Baidu Netdisk. O guia manda extrair o arquivo em um caminho curto, sem espaços nem caracteres chineses, evitar pastas protegidas como Program Files e não executar o sp.exe de dentro do arquivo compactado.',
         ],
         columns: ['Plataforma', 'Como obter'],
         rows: [
@@ -1688,8 +1703,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Não serve: quem precisa de um app de Windows assinado e distribuído por loja, pois, segundo o guia do projeto, o pacote não tem assinatura e não faz parte dos arquivos da versão no GitHub.',
           'Não verificado: qualidade de tradução, dublagem e sincronização, velocidade e quantidade de idiomas. A PromptQuorum não fez testes e não baixou nem inspecionou o pacote do Windows.',
           'Não verificado: necessidade de RAM e disco além dos valores informados, e quais modelos locais rodam em velocidade utilizável só com CPU.',
-          'Não verificado: licenças de cada modelo. O site orienta os usuários a conferir a licença e os termos comerciais de cada desenvolvedor de modelo.',
-          'Não verificado: a entidade legal do responsável. A bandeira da China no diretório vem dos Termos de Uso, que citam a lei chinesa como lei aplicável; a PromptQuorum não encontrou nenhum endereço de empresa nas páginas que leu em 23 de dezembro de 2026.',
+          'Não verificado: licenças de cada modelo. Segundo o README, a GPL-3.0 cobre apenas o código do projeto, não os modelos integrados, as APIs de terceiros nem as pastas de código de terceiros incluídas; o site orienta os usuários a conferir a licença e os termos comerciais de cada desenvolvedor de modelo. Esta é uma informação geral, não aconselhamento jurídico.',
+          'Não verificado: a entidade legal do responsável. A bandeira da China no diretório vem dos Termos de Uso, que citam a lei chinesa como lei aplicável; a PromptQuorum não encontrou nenhum endereço de empresa nas páginas que leu em 23 de dezembro de 2026. A página «Sobre» fala de uma «equipe de desenvolvedores» e a de contato traz apenas um endereço de e-mail.',
         ],
       },
       vsAlternatives: {
@@ -1697,7 +1712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concorrentes e alternativas',
         itemHeadings: true,
         content: [
-          '**O pyVideoTrans cobre toda a cadeia de tradução de vídeo, enquanto as alternativas abaixo focam em transcrição ou legendas.** A PromptQuorum não as comparou na prática; as notas vêm da análise de cada app.',
+          '**O pyVideoTrans cobre toda a cadeia de tradução de vídeo; Buzz e Subtitle Edit focam em transcrição e legendas, enquanto VideoLingo e SmartSub também oferecem dublagem.** A PromptQuorum não as comparou na prática; as notas vêm da análise de cada app.',
         ],
         columns: ['App', 'Plataformas', 'Preço / licença', 'Diferença principal'],
         rows: [
@@ -1743,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quais idiomas ele aceita?',
-            a: 'Segundo o guia, o menu de tradução de vídeo lista cerca de 80 idiomas. Os primeiros 20 a 30 idiomas comuns, como chinês, inglês, japonês, coreano, francês, alemão e espanhol, são mapeados, segundo o guia, para todas as principais APIs de tradução, enquanto idiomas mais raros funcionam apenas com canais de tradução por IA. Não foi testado aqui o desempenho de cada idioma.',
+            a: 'Segundo o guia, o menu de tradução de vídeo lista cerca de 80 idiomas. Os primeiros 20 a 30 idiomas comuns, como chinês, inglês, japonês, coreano, francês, alemão e espanhol, são mapeados, segundo o guia, para todas as principais APIs de tradução, enquanto idiomas mais raros funcionam apenas com canais de tradução por IA. O japonês e o coreano estão entre esses idiomas comuns, e as tabelas de mecanismos do guia também listam ambos para os canais Nemotron-3.5-asr e F5-TTS. Não foi testado aqui o desempenho de cada idioma.',
           },
           {
             q: 'Onde baixo o pyVideoTrans e ele funciona no Mac?',
@@ -1757,7 +1772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O pyVideoTrans vale o teste se você quer uma única ferramenta gratuita para transcrever, traduzir e dublar e aceita uma instalação manual.**',
           'No papel, ele cobre toda a cadeia: código GPL-3.0, muitos mecanismos locais e na nuvem, dublagem por falante, integrações de clonagem de voz e três formas de executar. O responsável trabalha ativamente nele, com seis versões entre 13 de outubro e 14 de dezembro de 2026.',
-          'As trocas são claras. O arquivo do Windows não tem assinatura, segundo o guia do projeto, e fica hospedado fora dos arquivos da versão no GitHub, macOS e Linux exigem um terminal, os padrões enviam texto a serviços online e a PromptQuorum não encontrou nem uma empresa nem uma política de privacidade do próprio app nas páginas que leu em 23 de dezembro de 2026. A PromptQuorum não testou a qualidade da saída. Experimente em um trecho curto cujos direitos você tenha e confira o site oficial antes de confiar em uma versão mais nova.',
+          'As trocas são claras. O arquivo do Windows não tem assinatura, segundo o guia do projeto, e fica hospedado fora dos arquivos da versão no GitHub, macOS e Linux exigem um terminal, os padrões enviam texto a serviços online e nas páginas que leu em 23 de dezembro de 2026 a PromptQuorum não encontrou nenhuma empresa citada nem uma política de privacidade separada para o app (o tratamento de dados só é descrito na página da licença do software). A PromptQuorum não testou a qualidade da saída. Experimente em um trecho curto cujos direitos você tenha e confira o site oficial antes de confiar em uma versão mais nova.',
         ],
       },
       sources: {
@@ -1766,10 +1781,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Site do pyVideoTrans](https://pyvideotrans.com) — página inicial, declarações de recursos e perguntas frequentes, notas sobre doações e anúncios, lido em 23 de dezembro de 2026.',
           '[Página de download para Windows](https://en.pyvideotrans.com/downpackage) — pacote do Windows, pacote de patch e indicações para macOS/Linux, lido em 23 de dezembro de 2026.',
+          '[Página de download em chinês](https://pyvideotrans.com/downpackage) — links do Baidu Netdisk e do Hugging Face, lido em 23 de dezembro de 2026.',
           '[Guia do usuário](https://en.pyvideotrans.com/getstart) — fluxo de trabalho, padrões, tabelas de mecanismos, aviso de segurança e download de modelos, lido em 23 de dezembro de 2026.',
           '[Contrato de licença e serviço do software](https://en.pyvideotrans.com/law) — tratamento de dados, verificação de atualizações, relatório de erros e isenção de responsabilidade, lido em 23 de dezembro de 2026.',
           '[Termos de Uso](https://en.pyvideotrans.com/xieyi) — cláusula de lei aplicável, lido em 23 de dezembro de 2026.',
           '[Política de privacidade](https://en.pyvideotrans.com/yinsizhengce) — coleta de dados no site de documentação, lido em 23 de dezembro de 2026.',
+          '[Sobre](https://en.pyvideotrans.com/guanyu) — declarações sobre o projeto e a monetização, lido em 23 de dezembro de 2026.',
+          '[Contato](https://en.pyvideotrans.com/lianxi) — dados de contato, lido em 23 de dezembro de 2026.',
           '[Repositório do GitHub](https://github.com/jianchang512/pyvideotrans) — licença, README, passos de instalação e último commit de 23 de dezembro de 2026, lido em 23 de dezembro de 2026.',
           '[Versão 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — data de publicação, links de download e mudanças, lido em 23 de dezembro de 2026.',
           '[Versão 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — notas sobre a aceleração por hardware, lido em 23 de dezembro de 2026.',
@@ -1828,10 +1846,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '平台：Windows（预打包压缩包）、macOS 和 Linux（在终端中从源码安装）。',
           '价格：免费；第三方 API 由各服务商另行收费。',
-          '许可证：GPL-3.0。',
+          '许可证：项目代码为 GPL-3.0；各模型有各自的许可证。',
           '版本：4.21，上游最近一次更新为 2026年12月23日（最新发布版本为 2026年12月14日）。',
           '托管的网页版：PromptQuorum 在 2026年12月23日读取的网站和 README 中没有找到；WebUI 在您自己的电脑上运行。',
-          '开发方：据网站介绍，是 GitHub 账号 jianchang512 背后开发者的个人项目；PromptQuorum 在 2026年12月23日读取的页面中未发现任何公司名称。',
+          '开发方：据网站介绍，是 GitHub 账号 jianchang512 背后开发者的个人项目（其“关于我们”页面还提到“开发团队”）；PromptQuorum 在 2026年12月23日读取的页面中未发现任何公司名称。',
         ],
         updatedDate: '2026-12',
       },
@@ -1885,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '概览',
         content: [
           '**pyVideoTrans 把语音识别、字幕翻译、语音合成配音和视频合成串联起来，把视频从一种口语语言转换为另一种。**',
-          '该项目托管在 GitHub 的 jianchang512 账号下，网站称其为出于兴趣创建的个人开源项目，没有商业模式，也未提及任何公司。据网站介绍，项目自 2023 年 10 月起持续维护。最新发布版本是 2026年12月14日 发布的 4.21，仓库最近一次提交的日期是 2026年12月23日。2026年10月13日至12月14日之间发布了 4.16 到 4.21 共六个版本，近期活跃度很高。',
+          '该项目托管在 GitHub 的 jianchang512 账号下，网站称其为出于兴趣创建的个人开源项目，没有盈利目标或商业模式，不过其“关于我们”页面也提到由 jianchang512 领导的“开发团队”。PromptQuorum 在 2026年12月23日读取的页面中未发现任何公司名称。据网站介绍，项目自 2023 年 10 月起持续维护。最新发布版本是 2026年12月14日 发布的 4.21，仓库最近一次提交的日期是 2026年12月23日。2026年10月13日至12月14日之间发布了 4.16 到 4.21 共六个版本，近期活跃度很高。',
           '据发布说明，4.20 版默认开启硬件加速，顺序为 NVIDIA CUDA、AMD 或 Intel 的 Vulkan、CPU。4.21 版用 crispasr.cpp 取代了 whisper.cpp，用 llama.cpp 取代了 HYMT2 渠道，并加入了基于 Nemotron-3 的说话人分离。',
           '除完整的视频流程外，应用还提供独立工具：批量语音转写为 SRT 字幕、批量为字幕配音、翻译 SRT。README 还提到说话人识别、多角色配音、人声与背景声分离工具、视频与字幕合并，以及音视频对齐。可以通过桌面窗口、命令行或浏览器界面使用。',
           'README 展示了两个赞助商横幅，网站称放置了部分 Google 广告和赞助链接，用于支付文档服务器和测试 token 的开销。以上均为开发方的说法。PromptQuorum 没有运行过该应用，也没有把它的输出与其他工具比较。',
@@ -1896,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '如何获取',
         content: [
           '**Windows 用户下载预打包压缩包，解压后双击 sp.exe；macOS 和 Linux 用户在终端中从源码安装。**',
-          'GitHub 最新发布版本没有附带文件。发布说明提供了百度网盘和 Hugging Face 上的 Windows 压缩包链接，而 PromptQuorum 在 2026年12月23日读取时，网站下载页只列出了 Hugging Face 链接。指南建议把压缩包解压到不含空格和中文的较短路径，避开 Program Files 等受保护文件夹，也不要在压缩包内直接运行 sp.exe。',
+          'GitHub 最新发布版本没有附带文件。发布说明提供了百度网盘和 Hugging Face 上的 Windows 压缩包链接，而 PromptQuorum 在 2026年12月23日读取时，网站的英文下载页（en.pyvideotrans.com）只列出了 Hugging Face 链接；中文下载页还列出了百度网盘。指南建议把压缩包解压到不含空格和中文的较短路径，避开 Program Files 等受保护文件夹，也不要在压缩包内直接运行 sp.exe。',
         ],
         columns: ['平台', '获取方式'],
         rows: [
@@ -1984,8 +2002,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '不适合：需要已签名、通过应用商店分发的 Windows 应用的人，因为据项目指南，安装包没有签名，也不在 GitHub 发布文件中。',
           '未核实：翻译、配音和时间对齐的质量、速度以及支持的语言数量。PromptQuorum 没有做任何测试，也没有下载或检查 Windows 包。',
           '未核实：除已给出数字之外的内存和磁盘需求，以及哪些本地模型仅用 CPU 时速度可用。',
-          '未核实：各个模型的许可证。网站要求用户自行查看各模型开发方的许可证和商用条款。',
-          '未核实：开发方的法律主体。目录中的中国旗帜来自使用条款，其中把中国法律列为适用法律；PromptQuorum 在 2026年12月23日读取的页面中未找到公司地址。',
+          '未核实：各个模型的许可证。据 README，GPL-3.0 仅适用于项目代码，不适用于集成的模型、第三方 API 或随附的第三方代码文件夹；网站要求用户自行查看各模型开发方的许可证和商用条款。以上为一般性信息，不构成法律意见。',
+          '未核实：开发方的法律主体。目录中的中国旗帜来自使用条款，其中把中国法律列为适用法律；PromptQuorum 在 2026年12月23日读取的页面中未找到公司地址。“关于我们”页面提到“开发团队”，联系页面只给出一个电子邮箱。',
         ],
       },
       vsAlternatives: {
@@ -1993,7 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '竞品与替代方案',
         itemHeadings: true,
         content: [
-          '**pyVideoTrans 覆盖整条视频翻译链路，而下面的替代方案侧重于转写或字幕。** PromptQuorum 没有实际对比过它们；备注来自各应用的评测。',
+          '**pyVideoTrans 覆盖整条视频翻译链路；Buzz 和 Subtitle Edit 侧重于转写和字幕，VideoLingo 和 SmartSub 也提供配音。** PromptQuorum 没有实际对比过它们；备注来自各应用的评测。',
         ],
         columns: ['应用', '平台', '价格 / 许可证', '主要区别'],
         rows: [
@@ -2039,7 +2057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '支持哪些语言？',
-            a: '据指南，视频翻译的下拉列表约有 80 种语言。据指南，前 20 到 30 种常用语言（如中文、英文、日文、韩文、法文、德文和西班牙文）对应所有主流翻译 API，较少见的语言只能使用 AI 翻译渠道。各语言的实际效果没有在这里测试。',
+            a: '据指南，视频翻译的下拉列表约有 80 种语言。据指南，前 20 到 30 种常用语言（如中文、英文、日文、韩文、法文、德文和西班牙文）对应所有主流翻译 API，较少见的语言只能使用 AI 翻译渠道。日语和韩语都属于这些常用语言，指南的引擎表也把两者列为 Nemotron-3.5-asr 和 F5-TTS 渠道支持的语言。各语言的实际效果没有在这里测试。',
           },
           {
             q: '在哪里下载 pyVideoTrans，能在 Mac 上运行吗？',
@@ -2053,7 +2071,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**如果您想用一个免费工具完成转写、翻译和配音，并且能接受动手安装，pyVideoTrans 值得一试。**',
           '纸面上它覆盖整条链路：GPL-3.0 代码、众多本地和云端引擎、按说话人配音、声音克隆集成，以及三种运行方式。开发方在积极维护，2026年10月13日至12月14日之间发布了六个版本。',
-          '取舍也很清楚。Windows 压缩包据项目指南没有签名，托管在 GitHub 发布文件之外；macOS 和 Linux 需要终端；默认设置会把文本发送到在线服务；PromptQuorum 在 2026年12月23日读取的页面中也没有找到公司信息或应用本身的隐私政策。PromptQuorum 没有测试输出质量。请先用您拥有权利的短片段试用，并在依赖更新的版本之前查看官方网站。',
+          '取舍也很清楚。Windows 压缩包据项目指南没有签名，托管在 GitHub 发布文件之外；macOS 和 Linux 需要终端；默认设置会把文本发送到在线服务；PromptQuorum 在 2026年12月23日读取的页面中既未发现公司名称，也没有找到针对该应用的单独隐私政策（数据处理仅在软件许可页面中说明）。PromptQuorum 没有测试输出质量。请先用您拥有权利的短片段试用，并在依赖更新的版本之前查看官方网站。',
         ],
       },
       sources: {
@@ -2062,10 +2080,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[pyVideoTrans 网站](https://pyvideotrans.com) — 首页、功能与常见问题说明、捐赠和广告说明，2026年12月23日读取。',
           '[Windows 下载页](https://en.pyvideotrans.com/downpackage) — Windows 包、补丁包以及 macOS/Linux 指引，2026年12月23日读取。',
+          '[中文下载页](https://pyvideotrans.com/downpackage) — 百度网盘和 Hugging Face 链接，2026年12月23日读取。',
           '[使用指南](https://en.pyvideotrans.com/getstart) — 工作流程、默认设置、引擎表、安全提示和模型下载方式，2026年12月23日读取。',
           '[软件许可与服务协议](https://en.pyvideotrans.com/law) — 数据处理、更新检查、错误报告和免责声明，2026年12月23日读取。',
           '[使用条款](https://en.pyvideotrans.com/xieyi) — 适用法律条款，2026年12月23日读取。',
           '[隐私政策](https://en.pyvideotrans.com/yinsizhengce) — 文档网站的数据收集，2026年12月23日读取。',
+          '[关于我们](https://en.pyvideotrans.com/guanyu) — 项目和盈利方式的说明，2026年12月23日读取。',
+          '[联系我们](https://en.pyvideotrans.com/lianxi) — 联系方式，2026年12月23日读取。',
           '[GitHub 仓库](https://github.com/jianchang512/pyvideotrans) — 许可证、README、安装步骤以及 2026年12月23日 的最近一次提交，2026年12月23日读取。',
           '[发布版本 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — 发布日期、下载链接和变更内容，2026年12月23日读取。',
           '[发布版本 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — 硬件加速说明，2026年12月23日读取。',
@@ -2124,10 +2145,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'المنصات: Windows (أرشيف مُجهّز مسبقًا)، وmacOS وLinux (تثبيت من المصدر في الطرفية).',
           'السعر: مجاني؛ ويحاسب مزوّدو واجهات API الخارجية بشكل منفصل.',
-          'الترخيص: GPL-3.0.',
+          'الترخيص: GPL-3.0 لكود المشروع؛ وللنماذج تراخيصها الخاصة.',
           'الإصدار: 4.21، وآخر تحديث في المصدر الأصلي بتاريخ 23 ديسمبر 2026 (وأحدث إصدار منشور بتاريخ 14 ديسمبر 2026).',
           'نسخة الويب المستضافة: لم تجد PromptQuorum أي نسخة منها في الموقع أو README في 23 ديسمبر 2026؛ وتعمل WebUI على جهازك أنت.',
-          'الجهة المطوّرة: مشروع شخصي للمطوّر صاحب حساب GitHub المسمى jianchang512 بحسب الموقع؛ ولم تجد PromptQuorum أي شركة مذكورة في الصفحات التي قرأتها في 23 ديسمبر 2026.',
+          'الجهة المطوّرة: مشروع شخصي للمطوّر صاحب حساب GitHub المسمى jianchang512 بحسب الموقع (وتتحدث صفحة «من نحن» فيه أيضًا عن «فريق مطوّرين»)؛ ولم تجد PromptQuorum أي شركة مذكورة في الصفحات التي قرأتها في 23 ديسمبر 2026.',
         ],
         updatedDate: '2026-12',
       },
@@ -2181,7 +2202,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'نظرة عامة',
         content: [
           '**يحوّل pyVideoTrans الفيديو من لغة منطوقة إلى أخرى بتسلسل التعرف على الكلام وترجمة الترجمات والدبلجة بتحويل النص إلى كلام وتركيب الفيديو.**',
-          'يقع المشروع على GitHub تحت حساب jianchang512، ويصفه الموقع بأنه مشروع شخصي مفتوح المصدر أُنشئ بدافع الاهتمام، دون نموذج أعمال ودون ذكر شركة. وبحسب الموقع فهو قيد الصيانة منذ أكتوبر 2023. أحدث إصدار هو 4.21 المنشور بتاريخ 14 ديسمبر 2026، وأحدث commit في المستودع مؤرخ في 23 ديسمبر 2026. صدرت ستة إصدارات، من 4.16 إلى 4.21، بين 13 أكتوبر و14 ديسمبر 2026، لذا فالنشاط الأخير مرتفع.',
+          'يقع المشروع على GitHub تحت حساب jianchang512، ويصفه الموقع بأنه مشروع شخصي مفتوح المصدر أُنشئ بدافع الاهتمام، دون هدف ربحي أو نموذج أعمال، مع أن صفحة «من نحن» تتحدث أيضًا عن «فريق مطوّرين» بقيادة jianchang512. ولم تجد PromptQuorum أي شركة مذكورة في الصفحات التي قرأتها في 23 ديسمبر 2026. وبحسب الموقع فهو قيد الصيانة منذ أكتوبر 2023. أحدث إصدار هو 4.21 المنشور بتاريخ 14 ديسمبر 2026، وأحدث commit في المستودع مؤرخ في 23 ديسمبر 2026. صدرت ستة إصدارات، من 4.16 إلى 4.21، بين 13 أكتوبر و14 ديسمبر 2026، لذا فالنشاط الأخير مرتفع.',
           'بحسب ملاحظات الإصدار، فعّل الإصدار 4.20 التسريع بالعتاد افتراضيًا بالترتيب: NVIDIA CUDA ثم Vulkan لدى AMD أو Intel ثم المعالج. واستبدل الإصدار 4.21 whisper.cpp بـ crispasr.cpp وقناة HYMT2 بـ llama.cpp، وأضاف فصل المتحدثين عبر Nemotron-3.',
           'إلى جانب مسار الفيديو الكامل، يقدّم التطبيق أدوات منفصلة للتفريغ النصي الدفعي إلى ترجمات SRT، والدبلجة الدفعية للترجمات، وترجمة ملفات SRT. ويضيف README تمييز المتحدثين، والدبلجة متعددة الأدوار، وأداة لفصل الصوت عن الخلفية، ودمج الفيديو والترجمات، ومحاذاة الصوت والفيديو. ويمكن تشغيله من نافذة سطح مكتب أو سطر أوامر أو واجهة متصفح.',
           'يعرض README لافتتين لرعاة، ويقول الموقع إنه يضم بعض إعلانات Google وروابط رعاية لدفع تكلفة خادم التوثيق ورموز الاختبار (tokens). هذه أقوال الجهة المطوّرة. لم تشغّل PromptQuorum التطبيق ولم تقارن مخرجاته بأدوات أخرى.',
@@ -2192,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كيف تحصل عليه',
         content: [
           '**ينزّل مستخدمو Windows أرشيفًا مُجهّزًا مسبقًا ويفكّون ضغطه ثم ينقرون مرتين على sp.exe؛ أما مستخدمو macOS وLinux فيثبّتونه من المصدر في الطرفية.**',
-          'لا يحتوي أحدث إصدار على GitHub على ملفات مرفقة. وتربط ملاحظاته بأرشيف Windows على Baidu Netdisk وعلى Hugging Face، بينما كانت صفحة التنزيل في الموقع تسرد روابط Hugging Face فقط حين قرأتها PromptQuorum في 23 ديسمبر 2026. ويطلب الدليل فك ضغط الأرشيف في مسار قصير بلا مسافات ولا أحرف صينية، وتجنب المجلدات المحمية مثل Program Files، وعدم تشغيل sp.exe من داخل الأرشيف.',
+          'لا يحتوي أحدث إصدار على GitHub على ملفات مرفقة. وتربط ملاحظاته بأرشيف Windows على Baidu Netdisk وعلى Hugging Face، بينما كانت صفحة التنزيل الإنجليزية في الموقع (en.pyvideotrans.com) تسرد روابط Hugging Face فقط حين قرأتها PromptQuorum في 23 ديسمبر 2026؛ وتذكر صفحة التنزيل الصينية أيضًا Baidu Netdisk. ويطلب الدليل فك ضغط الأرشيف في مسار قصير بلا مسافات ولا أحرف صينية، وتجنب المجلدات المحمية مثل Program Files، وعدم تشغيل sp.exe من داخل الأرشيف.',
         ],
         columns: ['المنصة', 'كيفية الحصول عليه'],
         rows: [
@@ -2280,8 +2301,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'لا يناسب: من يحتاج إلى تطبيق Windows موقّع وموزّع عبر متجر، لأن الحزمة، بحسب دليل المشروع، بلا توقيع وليست ضمن ملفات الإصدار على GitHub.',
           'غير متحقق منه: جودة الترجمة والدبلجة والتوقيت والسرعة وعدد اللغات. لم تُجرِ PromptQuorum اختبارات ولم تنزّل حزمة Windows ولم تفحصها.',
           'غير متحقق منه: احتياجات RAM والقرص فوق الأرقام المذكورة، وأي النماذج المحلية تعمل بسرعة مقبولة بالمعالج وحده.',
-          'غير متحقق منه: تراخيص النماذج الفردية. ويطلب الموقع من المستخدمين مراجعة ترخيص كل مطوّر نموذج وشروطه التجارية.',
-          'غير متحقق منه: الكيان القانوني للجهة المطوّرة. علم الصين في الدليل مأخوذ من شروط الاستخدام التي تنص على القانون الصيني قانونًا حاكمًا؛ ولم تجد PromptQuorum عنوان شركة في الصفحات التي قرأتها في 23 ديسمبر 2026.',
+          'غير متحقق منه: تراخيص النماذج الفردية. بحسب README يغطي ترخيص GPL-3.0 كود المشروع فقط، ولا يشمل النماذج المدمجة ولا واجهات API التابعة لجهات خارجية ولا مجلدات الكود الخارجي المرفقة؛ ويطلب الموقع من المستخدمين مراجعة ترخيص كل مطوّر نموذج وشروطه التجارية. هذه معلومات عامة وليست استشارة قانونية.',
+          'غير متحقق منه: الكيان القانوني للجهة المطوّرة. علم الصين في الدليل مأخوذ من شروط الاستخدام التي تنص على القانون الصيني قانونًا حاكمًا؛ ولم تجد PromptQuorum عنوان شركة في الصفحات التي قرأتها في 23 ديسمبر 2026. وتتحدث صفحة «من نحن» عن «فريق مطوّرين»، بينما تكتفي صفحة الاتصال بعنوان بريد إلكتروني.',
         ],
       },
       vsAlternatives: {
@@ -2289,7 +2310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المنافسون والبدائل',
         itemHeadings: true,
         content: [
-          '**يغطي pyVideoTrans سلسلة ترجمة الفيديو كاملة، بينما تركّز البدائل أدناه على التفريغ النصي أو الترجمات.** لم تقارنها PromptQuorum عمليًا؛ والملاحظات مأخوذة من مراجعة كل تطبيق.',
+          '**يغطي pyVideoTrans سلسلة ترجمة الفيديو كاملة؛ أما Buzz وSubtitle Edit فتركّزان على التفريغ النصي والترجمات، بينما يقدّم VideoLingo وSmartSub الدبلجة أيضًا.** لم تقارنها PromptQuorum عمليًا؛ والملاحظات مأخوذة من مراجعة كل تطبيق.',
         ],
         columns: ['التطبيق', 'المنصات', 'السعر / الترخيص', 'الفرق الأساسي'],
         rows: [
@@ -2335,7 +2356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما اللغات المدعومة؟',
-            a: 'بحسب الدليل، تضم القائمة المنسدلة لترجمة الفيديو نحو 80 لغة. وبحسب الدليل، ترتبط أول 20 إلى 30 لغة شائعة، مثل الصينية والإنجليزية واليابانية والكورية والفرنسية والألمانية والإسبانية، بجميع واجهات الترجمة الرئيسية، أما اللغات الأقل شيوعًا فتعمل مع قنوات الترجمة بالذكاء الاصطناعي فقط. ولم يُختبر هنا أداء كل لغة.',
+            a: 'بحسب الدليل، تضم القائمة المنسدلة لترجمة الفيديو نحو 80 لغة. وبحسب الدليل، ترتبط أول 20 إلى 30 لغة شائعة، مثل الصينية والإنجليزية واليابانية والكورية والفرنسية والألمانية والإسبانية، بجميع واجهات الترجمة الرئيسية، أما اللغات الأقل شيوعًا فتعمل مع قنوات الترجمة بالذكاء الاصطناعي فقط. واليابانية والكورية من بين هذه اللغات الشائعة، وتذكر جداول المحركات في الدليل اللغتين أيضًا لقناتي Nemotron-3.5-asr وF5-TTS. ولم يُختبر هنا أداء كل لغة.',
           },
           {
             q: 'من أين أنزّل pyVideoTrans وهل يعمل على Mac؟',
@@ -2349,7 +2370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يستحق pyVideoTrans التجربة إذا أردت أداة مجانية واحدة للتفريغ النصي والترجمة والدبلجة وقبلت تثبيتًا يدويًا.**',
           'على الورق يغطي السلسلة كاملة: شيفرة GPL-3.0، ومحركات محلية وسحابية كثيرة، ودبلجة تراعي المتحدثين، وتكاملات استنساخ الصوت، وثلاث طرق للتشغيل. والجهة المطوّرة تعمل عليه بنشاط، بستة إصدارات بين 13 أكتوبر و14 ديسمبر 2026.',
-          'المقايضات واضحة. أرشيف Windows بلا توقيع، بحسب دليل المشروع، ومستضاف خارج ملفات الإصدار على GitHub، ويحتاج macOS وLinux إلى طرفية، وتُرسل الإعدادات الافتراضية النص إلى خدمات عبر الإنترنت، ولم تجد PromptQuorum شركة ولا سياسة خصوصية للتطبيق نفسه في الصفحات التي قرأتها في 23 ديسمبر 2026. لم تختبر PromptQuorum جودة المخرجات. جرّبه على مقطع قصير تملك حقوقه، وراجع الموقع الرسمي قبل الاعتماد على إصدار أحدث.',
+          'المقايضات واضحة. أرشيف Windows بلا توقيع، بحسب دليل المشروع، ومستضاف خارج ملفات الإصدار على GitHub، ويحتاج macOS وLinux إلى طرفية، وتُرسل الإعدادات الافتراضية النص إلى خدمات عبر الإنترنت، ولم تجد PromptQuorum في الصفحات التي قرأتها في 23 ديسمبر 2026 شركة مذكورة ولا سياسة خصوصية منفصلة للتطبيق (يُوصف التعامل مع البيانات في صفحة ترخيص البرنامج فقط). لم تختبر PromptQuorum جودة المخرجات. جرّبه على مقطع قصير تملك حقوقه، وراجع الموقع الرسمي قبل الاعتماد على إصدار أحدث.',
         ],
       },
       sources: {
@@ -2358,10 +2379,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[موقع pyVideoTrans](https://pyvideotrans.com) — الصفحة الرئيسية وأقوال الميزات والأسئلة الشائعة وملاحظات التبرع والإعلانات، قُرئ في 23 ديسمبر 2026.',
           '[صفحة تنزيل Windows](https://en.pyvideotrans.com/downpackage) — حزمة Windows وحزمة التصحيح وإرشادات macOS/Linux، قُرئ في 23 ديسمبر 2026.',
+          '[صفحة التنزيل الصينية](https://pyvideotrans.com/downpackage) — روابط Baidu Netdisk وHugging Face، قُرئ في 23 ديسمبر 2026.',
           '[دليل المستخدم](https://en.pyvideotrans.com/getstart) — سير العمل والإعدادات الافتراضية وجداول المحركات وتنبيه الأمان وطريقة تنزيل النماذج، قُرئ في 23 ديسمبر 2026.',
           '[اتفاقية ترخيص البرنامج والخدمة](https://en.pyvideotrans.com/law) — معالجة البيانات والتحقق من التحديثات والإبلاغ عن الأخطاء وإخلاء المسؤولية، قُرئ في 23 ديسمبر 2026.',
           '[شروط الاستخدام](https://en.pyvideotrans.com/xieyi) — بند القانون الحاكم، قُرئ في 23 ديسمبر 2026.',
           '[سياسة الخصوصية](https://en.pyvideotrans.com/yinsizhengce) — جمع البيانات في موقع التوثيق، قُرئ في 23 ديسمبر 2026.',
+          '[من نحن](https://en.pyvideotrans.com/guanyu) — بيانات عن المشروع وكيفية تمويله، قُرئ في 23 ديسمبر 2026.',
+          '[اتصل بنا](https://en.pyvideotrans.com/lianxi) — بيانات الاتصال، قُرئ في 23 ديسمبر 2026.',
           '[مستودع GitHub](https://github.com/jianchang512/pyvideotrans) — الترخيص وREADME وخطوات التثبيت وآخر commit بتاريخ 23 ديسمبر 2026، قُرئ في 23 ديسمبر 2026.',
           '[الإصدار 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — تاريخ النشر وروابط التنزيل والتغييرات، قُرئ في 23 ديسمبر 2026.',
           '[الإصدار 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — ملاحظات التسريع بالعتاد، قُرئ في 23 ديسمبر 2026.',
@@ -2420,10 +2444,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '플랫폼: Windows(사전 패키지 압축 파일), macOS와 Linux(터미널에서 소스로 설치).',
           '가격: 무료이며, 외부 API 제공업체는 별도로 과금합니다.',
-          '라이선스: GPL-3.0.',
+          '라이선스: 프로젝트 코드는 GPL-3.0이며, 모델은 각자의 라이선스를 따릅니다.',
           '버전: 4.21, 업스트림 마지막 업데이트는 2026년 12월 23일(최신 릴리스는 2026년 12월 14일).',
           '호스팅되는 웹 버전: PromptQuorum은 2026년 12월 23일에 읽은 웹사이트와 README에서 찾지 못했습니다. WebUI는 내 컴퓨터에서 실행됩니다.',
-          '개발 주체: 웹사이트에 따르면 GitHub 계정 jianchang512 뒤의 개발자가 운영하는 개인 프로젝트이며, PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 회사 이름을 찾지 못했습니다.',
+          '개발 주체: 웹사이트에 따르면 GitHub 계정 jianchang512 뒤의 개발자가 운영하는 개인 프로젝트이며(소개 페이지에는 \'개발 팀\'이라는 표현도 있습니다), PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 회사 이름을 찾지 못했습니다.',
         ],
         updatedDate: '2026-12',
       },
@@ -2477,7 +2501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개요',
         content: [
           '**pyVideoTrans는 음성 인식, 자막 번역, 음성 합성 더빙, 영상 합성을 이어 붙여 영상을 한 구어에서 다른 언어로 바꿉니다.**',
-          '프로젝트는 GitHub의 jianchang512 계정에 있으며, 웹사이트는 이를 관심에서 시작한 개인 오픈소스 프로젝트로, 사업 모델이 없고 회사 이름도 밝히지 않았다고 설명합니다. 웹사이트에 따르면 2023년 10월부터 유지보수되고 있습니다. 최신 릴리스는 2026년 12월 14일에 공개된 버전 4.21이며, 저장소의 가장 최근 커밋은 2026년 12월 23일자입니다. 2026년 10월 13일부터 12월 14일 사이에 4.16부터 4.21까지 여섯 개의 릴리스가 나와 최근 활동이 활발합니다.',
+          '프로젝트는 GitHub의 jianchang512 계정에 있으며, 웹사이트는 이를 관심에서 시작한 개인 오픈소스 프로젝트로, 수익 목표나 사업 모델이 없다고 설명하지만, 소개 페이지는 jianchang512가 이끄는 \'개발 팀\'도 언급합니다. PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 회사 이름을 찾지 못했습니다. 웹사이트에 따르면 2023년 10월부터 유지보수되고 있습니다. 최신 릴리스는 2026년 12월 14일에 공개된 버전 4.21이며, 저장소의 가장 최근 커밋은 2026년 12월 23일자입니다. 2026년 10월 13일부터 12월 14일 사이에 4.16부터 4.21까지 여섯 개의 릴리스가 나와 최근 활동이 활발합니다.',
           '릴리스 노트에 따르면 버전 4.20은 하드웨어 가속을 기본으로 켜며, NVIDIA CUDA, AMD·Intel Vulkan, CPU 순서로 사용합니다. 버전 4.21은 whisper.cpp를 crispasr.cpp로 바꾸고 HYMT2 채널을 llama.cpp로 대체했으며, Nemotron-3 기반 화자 분리를 추가했습니다.',
           '전체 영상 흐름 외에도 SRT 자막으로의 일괄 음성 인식, 자막 일괄 더빙, SRT 번역을 별도 도구로 제공합니다. README는 화자 구분, 다중 역할 더빙, 목소리와 배경음 분리 도구, 영상과 자막 병합, 오디오와 영상 정렬도 언급합니다. 데스크톱 창, 명령줄, 브라우저 화면에서 사용할 수 있습니다.',
           'README에는 후원사 배너가 두 개 있고, 웹사이트는 문서 서버와 테스트용 토큰 비용을 충당하려고 Google 광고와 후원 링크를 일부 두었다고 밝힙니다. 이는 개발 주체의 설명입니다. PromptQuorum은 앱을 실행하지 않았고 출력을 다른 도구와 비교하지도 않았습니다.',
@@ -2488,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '설치 방법',
         content: [
           '**Windows 사용자는 사전 패키지 압축 파일을 내려받아 풀고 sp.exe를 더블클릭하며, macOS와 Linux 사용자는 터미널에서 소스로 설치합니다.**',
-          '최신 GitHub 릴리스에는 첨부 파일이 없습니다. 릴리스 노트가 Baidu Netdisk와 Hugging Face의 Windows 압축 파일을 안내합니다. 웹사이트 다운로드 페이지는 PromptQuorum이 2026년 12월 23일에 읽었을 때 Hugging Face 링크만 싣고 있었습니다. 가이드는 공백이나 중국어 문자가 없는 짧은 폴더 경로에 압축을 풀고, Program Files 같은 보호된 폴더를 피하며, 압축 파일 안에서 sp.exe를 직접 실행하지 말라고 안내합니다.',
+          '최신 GitHub 릴리스에는 첨부 파일이 없습니다. 릴리스 노트가 Baidu Netdisk와 Hugging Face의 Windows 압축 파일을 안내합니다. 웹사이트의 영어 다운로드 페이지(en.pyvideotrans.com)는 PromptQuorum이 2026년 12월 23일에 읽었을 때 Hugging Face 링크만 싣고 있었습니다. 중국어 다운로드 페이지에는 Baidu Netdisk도 함께 올라 있습니다. 가이드는 공백이나 중국어 문자가 없는 짧은 폴더 경로에 압축을 풀고, Program Files 같은 보호된 폴더를 피하며, 압축 파일 안에서 sp.exe를 직접 실행하지 말라고 안내합니다.',
         ],
         columns: ['플랫폼', '받는 방법'],
         rows: [
@@ -2576,8 +2600,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '적합하지 않음: 서명되고 스토어로 배포되는 Windows 앱이 필요한 경우. 패키지는 프로젝트 가이드에 따르면 서명이 없고 GitHub 릴리스 파일에도 포함되지 않습니다.',
           '미확인: 번역, 더빙, 타이밍의 품질과 속도, 지원 언어 수. PromptQuorum은 테스트를 하지 않았고 Windows 패키지를 내려받거나 검사하지도 않았습니다.',
           '미확인: 제시된 수치 외의 RAM과 디스크 요구량, 그리고 CPU만으로 실용적인 속도가 나오는 로컬 모델.',
-          '미확인: 개별 모델의 라이선스. 웹사이트는 사용자가 각 모델 개발사의 라이선스와 상업적 조건을 직접 확인하도록 안내합니다.',
-          '미확인: 개발 주체의 법인. 디렉터리의 중국 국기는 준거법으로 중국 법을 명시한 이용 약관에 근거한 것이며, PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 회사 주소를 찾지 못했습니다.',
+          '미확인: 개별 모델의 라이선스. README에 따르면 GPL-3.0은 프로젝트 코드에만 적용되며, 통합된 모델, 서드파티 API, 함께 제공되는 서드파티 코드 폴더에는 적용되지 않습니다. 웹사이트는 사용자가 각 모델 개발사의 라이선스와 상업적 조건을 직접 확인하도록 안내합니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
+          '미확인: 개발 주체의 법인. 디렉터리의 중국 국기는 준거법으로 중국 법을 명시한 이용 약관에 근거한 것이며, PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 회사 주소를 찾지 못했습니다. 소개 페이지는 \'개발 팀\'을 언급하고, 연락처 페이지에는 이메일 주소만 있습니다.',
         ],
       },
       vsAlternatives: {
@@ -2585,7 +2609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '경쟁 도구와 대안',
         itemHeadings: true,
         content: [
-          '**pyVideoTrans는 영상 번역의 전 과정을 다루는 반면, 아래 대안은 받아쓰기나 자막에 집중합니다.** PromptQuorum은 직접 비교하지 않았으며, 메모는 각 앱의 리뷰에서 가져왔습니다.',
+          '**pyVideoTrans는 영상 번역의 전 과정을 다루고, Buzz와 Subtitle Edit는 받아쓰기와 자막에 집중하며, VideoLingo와 SmartSub는 더빙도 제공합니다.** PromptQuorum은 직접 비교하지 않았으며, 메모는 각 앱의 리뷰에서 가져왔습니다.',
         ],
         columns: ['앱', '플랫폼', '가격 / 라이선스', '핵심 차이'],
         rows: [
@@ -2631,7 +2655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '지원하는 언어는 무엇입니까?',
-            a: '가이드에 따르면 영상 번역 드롭다운에는 약 80개 언어가 있습니다. 처음 20~30개의 주요 언어(중국어, 영어, 일본어, 한국어, 프랑스어, 독일어, 스페인어 등)는 주요 번역 API 모두에 대응하고, 덜 쓰이는 언어는 AI 번역 채널에서만 쓸 수 있습니다. 한국어는 이 주요 언어에 포함되며, 가이드는 Nemotron-3.5-asr와 F5-TTS의 지원 언어에도 한국어를 나열합니다. 각 언어의 실제 정확도는 여기서 테스트하지 않았습니다.',
+            a: '가이드에 따르면 영상 번역 드롭다운에는 약 80개 언어가 있습니다. 처음 20~30개의 주요 언어(중국어, 영어, 일본어, 한국어, 프랑스어, 독일어, 스페인어 등)는 주요 번역 API 모두에 대응하고, 덜 쓰이는 언어는 AI 번역 채널에서만 쓸 수 있습니다. 일본어와 한국어는 이 주요 언어에 포함되며, 가이드의 엔진 표는 Nemotron-3.5-asr와 F5-TTS 채널의 지원 언어에도 두 언어를 나열합니다. 각 언어의 실제 정확도는 여기서 테스트하지 않았습니다.',
           },
           {
             q: 'pyVideoTrans는 어디서 내려받으며 Mac에서 실행됩니까?',
@@ -2645,7 +2669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**받아쓰기, 번역, 더빙을 하나의 무료 도구로 처리하고 싶고 직접 설치하는 수고를 감수할 수 있다면 pyVideoTrans를 써 볼 만합니다.**',
           '문서상으로는 전체 흐름을 다룹니다. GPL-3.0 코드, 다양한 로컬·클라우드 엔진, 화자별 더빙, 음성 복제 연동, 세 가지 실행 방식입니다. 개발 주체는 활발하게 작업하고 있으며 2026년 10월 13일부터 12월 14일 사이에 여섯 번 릴리스했습니다.',
-          '절충점도 분명합니다. Windows 압축 파일은 프로젝트 가이드에 따르면 서명이 없고 GitHub 릴리스 파일 밖에 호스팅되며, macOS와 Linux는 터미널이 필요합니다. 기본값은 텍스트를 온라인 서비스로 보내고, PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 앱 자체의 회사 정보나 개인정보 처리방침을 찾지 못했습니다. PromptQuorum은 출력 품질을 테스트하지 않았습니다. 권리를 가진 짧은 영상으로 먼저 시험해 보고, 더 새로운 빌드를 믿기 전에 공식 사이트를 확인하십시오.',
+          '절충점도 분명합니다. Windows 압축 파일은 프로젝트 가이드에 따르면 서명이 없고 GitHub 릴리스 파일 밖에 호스팅되며, macOS와 Linux는 터미널이 필요합니다. 기본값은 텍스트를 온라인 서비스로 보내고, PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 회사 이름도, 앱 자체의 별도 개인정보 처리방침도 찾지 못했습니다(데이터 처리는 소프트웨어 라이선스 페이지에만 설명되어 있습니다). PromptQuorum은 출력 품질을 테스트하지 않았습니다. 권리를 가진 짧은 영상으로 먼저 시험해 보고, 더 새로운 빌드를 믿기 전에 공식 사이트를 확인하십시오.',
         ],
       },
       sources: {
@@ -2654,10 +2678,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[pyVideoTrans 웹사이트](https://pyvideotrans.com) — 홈페이지, 기능 및 FAQ 설명, 후원과 광고 관련 안내. 2026년 12월 23일에 읽음.',
           '[Windows 다운로드 페이지](https://en.pyvideotrans.com/downpackage) — Windows 패키지, 패치 패키지, macOS/Linux 안내. 2026년 12월 23일에 읽음.',
+          '[중국어 다운로드 페이지](https://pyvideotrans.com/downpackage) — Baidu Netdisk와 Hugging Face 링크. 2026년 12월 23일에 읽음.',
           '[사용자 가이드](https://en.pyvideotrans.com/getstart) — 작업 흐름, 기본값, 엔진 표, 보안 안내, 모델 내려받기 방식. 2026년 12월 23일에 읽음.',
           '[소프트웨어 라이선스 및 서비스 계약](https://en.pyvideotrans.com/law) — 데이터 처리, 업데이트 확인, 오류 보고, 면책. 2026년 12월 23일에 읽음.',
           '[이용 약관](https://en.pyvideotrans.com/xieyi) — 준거법 조항. 2026년 12월 23일에 읽음.',
           '[개인정보 처리방침](https://en.pyvideotrans.com/yinsizhengce) — 문서 사이트의 데이터 수집. 2026년 12월 23일에 읽음.',
+          '[소개 페이지](https://en.pyvideotrans.com/guanyu) — 프로젝트와 수익화에 관한 설명. 2026년 12월 23일에 읽음.',
+          '[문의 페이지](https://en.pyvideotrans.com/lianxi) — 연락처 정보. 2026년 12월 23일에 읽음.',
           '[GitHub 저장소](https://github.com/jianchang512/pyvideotrans) — 라이선스, README, 설치 단계, 2026년 12월 23일의 마지막 커밋. 2026년 12월 23일에 읽음.',
           '[릴리스 4.21](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21) — 공개 날짜, 다운로드 링크, 변경 사항. 2026년 12월 23일에 읽음.',
           '[릴리스 4.20](https://github.com/jianchang512/pyvideotrans/releases/tag/v4.20) — 하드웨어 가속 관련 안내. 2026년 12월 23일에 읽음.',

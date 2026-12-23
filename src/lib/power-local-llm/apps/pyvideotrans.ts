@@ -42,7 +42,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['win'],
-  installEvidence: 'On 2026-12-23 the GitHub release v4.21 (2026-12-14) had no attached assets; its notes link the Windows pre-packaged v4.21 full package (2.7 GB .7z on Baidu Netdisk and Hugging Face) and a 400 MB patch package, while the website download page listed only Hugging Face links. The guide says to extract it and double-click sp.exe (portable archive, no terminal, no signature, security software may flag it). macOS and Linux have no package: the guide gives brew/apt, uv and git clone steps (uv sync, uv run sp.py), which is terminal-setup.',
+  installEvidence: 'On 2026-12-23 the GitHub release v4.21 (2026-12-14) had no attached assets; its notes link the Windows pre-packaged v4.21 full package (2.7 GB .7z on Baidu Netdisk and Hugging Face) and a 400 MB patch package, while the English download page of the website (en.pyvideotrans.com) listed only Hugging Face links (the Chinese-language download page also lists Baidu Netdisk). The guide says to extract it and double-click sp.exe (portable archive, no terminal, no signature, security software may flag it). macOS and Linux have no package: the guide gives brew/apt, uv and git clone steps (uv sync, uv run sp.py), which is terminal-setup.',
   tagline: {
     en: 'Free open-source tool that translates a video into another language in one pipeline: speech recognition, subtitle translation, AI dubbing and re-muxing, with local or cloud engines',
     de: 'Kostenloses Open-Source-Werkzeug, das ein Video in einer Pipeline in eine andere Sprache überträgt: Spracherkennung, Untertitelübersetzung, KI-Vertonung und Zusammenführen, mit lokalen oder Cloud-Engines',
