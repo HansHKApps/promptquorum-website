@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Hero generator for sokuji-review (all 9 locales). Sparse poster: localized title + 3 hand-written highlights (<= 7 words;
 // <= 16 characters for zh/ja/ko) + facts (price, license, platforms) from src/lib/power-local-llm/apps/sokuji.ts.
-// No highlight states an unattributed "runs on your device" claim (the review attributes that to the maker).
+// No highlight states an unattributed "runs on your device" or "free" claim (the review attributes both to the maker); mobile listed per the maker's download page (2026-12-23 refresh).
 import fs from 'fs'
 import path from 'path'
 import sharp from 'sharp'
@@ -20,18 +20,18 @@ const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
 // Arabic poster headline: shortened from the article title so no line starts or ends on a stranded particle/construct word.
-const AR_POSTER_TITLE = 'مراجعة Sokuji: ترجمة صوتية فورية للاجتماعات والمكالمات'
+const AR_POSTER_TITLE = 'مراجعة Sokuji — ترجمة صوتية فورية للاجتماعات'
 
 const L = {
-  en: { hl: ['Live two-way speech translation', 'Desktop app plus Chrome and Edge', 'Free, open source (AGPL-3.0)'], price: 'Price', priceV: 'Free', lic: 'License', licV: 'AGPL-3.0', plat: 'Runs on', platV: 'Windows, macOS, Linux, Chrome, Edge', footer: 'PromptQuorum Guide' },
-  de: { hl: ['Live-Übersetzung in beide Richtungen', 'Desktop-App plus Chrome und Edge', 'Kostenlos, quelloffen (AGPL-3.0)'], price: 'Preis', priceV: 'Kostenlos', lic: 'Lizenz', licV: 'AGPL-3.0', plat: 'Läuft auf', platV: 'Windows, macOS, Linux, Chrome, Edge', footer: 'PromptQuorum-Leitfaden' },
-  fr: { hl: ['Traduction vocale dans les deux sens', 'Appli de bureau, Chrome et Edge', 'Gratuit, code source ouvert'], price: 'Prix', priceV: 'Gratuit', lic: 'Licence', licV: 'AGPL-3.0', plat: 'Fonctionne sur', platV: 'Windows, macOS, Linux, Chrome, Edge', footer: 'Guide PromptQuorum' },
-  es: { hl: ['Traducción de voz en ambos sentidos', 'App de escritorio, Chrome y Edge', 'Gratis y de código abierto'], price: 'Precio', priceV: 'Gratis', lic: 'Licencia', licV: 'AGPL-3.0', plat: 'Funciona en', platV: 'Windows, macOS, Linux, Chrome, Edge', footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['双方向リアルタイム音声翻訳', 'デスクトップと拡張機能', '無料・オープンソース'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'AGPL-3.0', plat: '動作環境', platV: 'Windows、macOS、Linux、Chrome、Edge', footer: 'PromptQuorumガイド' },
-  zh: { hl: ['双向实时语音翻译', '桌面应用和浏览器扩展', '免费开源 AGPL-3.0'], price: '价格', priceV: '免费', lic: '许可证', licV: 'AGPL-3.0', plat: '运行于', platV: 'Windows、macOS、Linux、Chrome、Edge', footer: 'PromptQuorum 指南' },
-  pt: { hl: ['Tradução de voz nos dois sentidos', 'App de desktop, Chrome e Edge', 'Grátis e de código aberto'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'AGPL-3.0', plat: 'Roda em', platV: 'Windows, macOS, Linux, Chrome, Edge', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['ترجمة صوتية فورية في الاتجاهين', 'تطبيق سطح المكتب وإضافة المتصفح', 'مجاني ومفتوح المصدر'], price: 'السعر', priceV: 'مجاني', lic: 'الترخيص', licV: 'AGPL-3.0', plat: 'يعمل على', platV: 'Windows وmacOS وLinux وChrome وEdge', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['양방향 실시간 음성 번역', '데스크톱 앱과 확장 프로그램', '무료 오픈소스 앱'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'AGPL-3.0', plat: '실행 환경', platV: 'Windows, macOS, Linux, Chrome, Edge', footer: 'PromptQuorum 가이드' },
+  en: { hl: ['Live two-way speech translation', 'Desktop, browser and mobile apps', 'Free, says the maker (AGPL-3.0)'], price: 'Price', priceV: 'Free', lic: 'License', licV: 'AGPL-3.0', plat: 'Runs on', platV: 'Windows, macOS, Linux, Chrome, Edge, iOS, Android', footer: 'PromptQuorum Guide' },
+  de: { hl: ['Live-Übersetzung in beide Richtungen', 'Desktop, Browser und mobile Apps', 'Kostenlos laut Hersteller (AGPL-3.0)'], price: 'Preis', priceV: 'Kostenlos', lic: 'Lizenz', licV: 'AGPL-3.0', plat: 'Läuft auf', platV: 'Windows, macOS, Linux, Chrome, Edge, iOS, Android', footer: 'PromptQuorum-Leitfaden' },
+  fr: { hl: ['Traduction vocale dans les deux sens', 'Bureau, navigateur et mobile', 'Gratuit selon l’éditeur (AGPL-3.0)'], price: 'Prix', priceV: 'Gratuit', lic: 'Licence', licV: 'AGPL-3.0', plat: 'Fonctionne sur', platV: 'Windows, macOS, Linux, Chrome, Edge, iOS, Android', footer: 'Guide PromptQuorum' },
+  es: { hl: ['Traducción de voz en ambos sentidos', 'Escritorio, navegador y móvil', 'Gratis según el desarrollador'], price: 'Precio', priceV: 'Gratis', lic: 'Licencia', licV: 'AGPL-3.0', plat: 'Funciona en', platV: 'Windows, macOS, Linux, Chrome, Edge, iOS, Android', footer: 'Guía de PromptQuorum' },
+  ja: { hl: ['双方向リアルタイム音声翻訳', 'デスクトップ・拡張・モバイル', '開発元によれば無料'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'AGPL-3.0', plat: '動作環境', platV: 'Windows、macOS、Linux、Chrome、Edge、iOS、Android', footer: 'PromptQuorumガイド' },
+  zh: { hl: ['双向实时语音翻译', '桌面、浏览器和移动端', '据开发者称免费'], price: '价格', priceV: '免费', lic: '许可证', licV: 'AGPL-3.0', plat: '运行于', platV: 'Windows、macOS、Linux、Chrome、Edge、iOS、Android', footer: 'PromptQuorum 指南' },
+  pt: { hl: ['Tradução de voz nos dois sentidos', 'Desktop, navegador e celular', 'Grátis segundo o desenvolvedor'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'AGPL-3.0', plat: 'Roda em', platV: 'Windows, macOS, Linux, Chrome, Edge, iOS, Android', footer: 'Guia PromptQuorum' },
+  ar: { hl: ['ترجمة صوتية فورية في الاتجاهين', 'سطح المكتب، المتصفح، الهاتف', 'مجاني بحسب المطوّر'], price: 'السعر', priceV: 'مجاني', lic: 'الترخيص', licV: 'AGPL-3.0', plat: 'يعمل على', platV: 'Windows, macOS, Linux, Chrome, Edge, iOS, Android', footer: 'دليل PromptQuorum' },
+  ko: { hl: ['양방향 실시간 음성 번역', '데스크톱·브라우저·모바일', '개발사에 따르면 무료'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'AGPL-3.0', plat: '실행 환경', platV: 'Windows, macOS, Linux, Chrome, Edge, iOS, Android', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0
@@ -45,7 +45,6 @@ for (const lang of Object.keys(L)) {
     title: AR_POSTER_TITLE && lang === 'ar' ? AR_POSTER_TITLE : stripMd(article[lang].title),
     highlights: t.hl,
     facts: [
-      { label: t.price, value: t.priceV },
       { label: t.lic, value: t.licV },
       { label: t.plat, value: t.platV },
     ],
