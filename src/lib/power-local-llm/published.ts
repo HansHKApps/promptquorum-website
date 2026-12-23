@@ -912,6 +912,8 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'diffusionbear-review',
   // Amuse review (Image & Video Generation, free Windows studio for local image, video, audio and text generation on NVIDIA/AMD/Intel GPUs and Ryzen AI NPUs) — 2026-12-23
   'amuse-review',
+  // Stability Matrix review (Image & Video Generation, free AGPL-3.0 desktop package manager and launcher for local Stable Diffusion UIs such as ComfyUI) — 2026-12-24
+  'stability-matrix-review',
   'phosphene-review',
   'llm-radar-review',
   'docsgpt-review',

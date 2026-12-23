@@ -1546,6 +1546,7 @@ const HUB_THEMES: Array<{
       'diffusionbee-review',
       'diffusionbear-review',
       'amuse-review',
+      'stability-matrix-review',
       'phosphene-review',
       'easy-diffusion-review',
       'stable-diffusion-forge-review',
