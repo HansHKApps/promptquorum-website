@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -137077,6 +137077,87 @@
       "impressions": 3206,
       "clicks": 9,
       "ctr": 0.0028072364316905803,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "64901aea-044c-40c3-a4f8-f223405c33de",
+    "slug": "power-local-llm/local-multimodal-pipeline-voice-vision-text",
+    "date": "2026-12-23T17:55:33.873Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision, and Text Models Offline",
+        "new": "Local Multimodal AI Pipeline 2026: Combine Voice, Vision and Text Offline"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Run a GPT-4V alternative fully on-device in 2026: whisper.cpp, Gemma 4, Qwen3-VL, Ollama and Piper TTS. Full Python orchestrator, no cloud.",
+        "new": "Build an on-device alternative to GPT-4V in 2026: whisper.cpp, Gemma 4, Qwen3-VL, Ollama and Piper TTS, with sizes, hardware tiers and Python code."
+      },
+      {
+        "field": "de.title",
+        "old": "Lokale multimodale KI-Pipeline 2026: Sprache, Vision und Text-Modelle offline kombinieren",
+        "new": "Lokale multimodale KI-Pipeline 2026: Sprache, Bild und Text offline kombinieren"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Lokale multimodale KI-Pipeline 2026: whisper.cpp (Sprache), Gemma 4 E4B (Vision), Ollama (Text) und Piper TTS. Architektur, Hardware-Tiers und Code. Offline.",
+        "new": "On-Device-Alternative zu GPT-4V 2026 aufbauen: whisper.cpp, Gemma 4, Qwen3-VL, Ollama und Piper TTS, mit Modellgrößen, Hardware-Stufen und Python-Code."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Construire un pipeline IA multimodal local en 2026 : whisper.cpp pour la saisie vocale, Gemma 4 E4B pour la vision, Ollama pour le raisonnement textuel, Piper TTS pour la sortie vocale. Architecture, niveaux matériels, cas d\\'usage et code Python de l\\'orchestrateur. Entièrement hors ligne.",
+        "new": "Construire en 2026 une alternative locale à GPT-4V : whisper.cpp, Gemma 4, Qwen3-VL, Ollama et Piper TTS, avec tailles, niveaux de matériel et code Python."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカルマルチモーダルAIパイプライン2026：音声+ビジョン+テキストをオフラインで",
+        "new": "ローカルマルチモーダルAI 2026：音声・画像・テキスト"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年にローカルマルチモーダルAIパイプラインを構築：音声入力にwhisper.cpp、ビジョンにGemma 4 E4B、テキスト推論にOllama、音声出力にPiper TTS。アーキテクチャ、ハードウェア階層、ユースケース、Pythonオーケストレーターコード。完全オフライン対応。",
+        "new": "2026年版GPT-4Vのオンデバイス代替を構築：whisper.cpp、Gemma 4、Qwen3-VL、Ollama、Piper TTS。モデルサイズ、ハードウェア階層、Pythonコード付き。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "2026年构建本地多模态AI流水线：语音输入用whisper.cpp，视觉用Gemma 4 E4B，文本推理用Ollama，语音输出用Piper TTS。包含架构设计、硬件配置层级、使用场景和Python编排器代码。完全离线运行。",
+        "new": "2026年搭建GPT-4V的设备端替代方案：whisper.cpp、Gemma 4、Qwen3-VL、Ollama 和 Piper TTS，附模型大小、硬件层级和 Python 代码。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Ejecuta IA de voz, visión y texto en local en 2026 con whisper.cpp, Gemma 4 E4B, Ollama y Piper TTS. Orquestador Python completo, sin nube ni claves de API.",
+        "new": "Construye en 2026 una alternativa local a GPT-4V: whisper.cpp, Gemma 4, Qwen3-VL, Ollama y Piper TTS, con tamaños, niveles de hardware y código Python."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Rode IA de voz, visão e texto localmente em 2026 com whisper.cpp, Gemma 4 E4B, Ollama e Piper TTS. Orquestrador Python completo, sem nuvem nem chaves de API.",
+        "new": "Monte em 2026 uma alternativa local ao GPT-4V: whisper.cpp, Gemma 4, Qwen3-VL, Ollama e Piper TTS, com tamanhos, níveis de hardware e código Python."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "خط أنابيب بدون اتصال: whisper.cpp للصوت وGemma 4 E4B للرؤية وOllama للنص وPiper TTS للإخراج. منسِّق Python غير متزامن مع 5 حالات استخدام عملية محلية.",
+        "new": "ابنِ في 2026 بديلًا محليًا لـ GPT-4V: whisper.cpp وGemma 4 وQwen3-VL وOllama وPiper TTS، مع أحجام النماذج ومستويات الأجهزة وشيفرة Python."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 whisper.cpp, Gemma 4 E4B, Ollama, Piper TTS로 음성·비전·텍스트 AI를 로컬에서 실행하세요. 완전한 Python 오케스트레이터 코드 포함, 클라우드나 API 키 불필요.",
+        "new": "2026년 GPT-4V의 온디바이스 대안 구축: whisper.cpp, Gemma 4, Qwen3-VL, Ollama, Piper TTS. 모델 크기, 하드웨어 등급, Python 코드 포함."
+      }
+    ],
+    "reason": "full refresh: sourced sizes, prices, hardware tiers; data-free meta review (GSC too sparse per locale); EN/DE titles shortened for mobile first screen",
+    "queries": [
+      "how to use llm with computer vision pipeline",
+      "i want to build a proactive ai assistant that continuously understands live camera and microphone input",
+      "best realtime voice and video understanding models for edge devices?"
+    ],
+    "baseline": {
+      "position": 12.3,
+      "impressions": 580,
+      "clicks": 2,
+      "ctr": 0.0034482758620689655,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
