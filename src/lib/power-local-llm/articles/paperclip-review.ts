@@ -286,10 +286,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Zusammenfassung', anchor: 'tldr' },
-      { label: 'Was ist Paperclip?', anchor: 'what-is-paperclip' },
+      { label: 'Was ist Paperclip AI?', anchor: 'what-is-paperclip' },
       { label: 'Was Paperclip kann', anchor: 'what-paperclip-does' },
       { label: 'Paperclip bekommen', anchor: 'get-it' },
-      { label: 'Installation mit npx', anchor: 'getting-started' },
+      { label: 'Paperclip einrichten mit npx', anchor: 'getting-started' },
       { label: 'Preise, Lizenz und Datenschutz', anchor: 'paperclip-pricing-license' },
       { label: 'Für wen eignet sich Paperclip?', anchor: 'who-should-use-paperclip' },
       { label: 'Paperclip vs. andere Agenten-Tools', anchor: 'paperclip-competitors' },
@@ -315,7 +315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       overview: {
         id: 'what-is-paperclip',
-        title: 'Was ist Paperclip?',
+        title: 'Was ist Paperclip AI?',
         content: 'Das [GitHub-README](https://github.com/paperclipai/paperclip) nennt Paperclip "the app people use to manage AI agents for work" (die App, mit der Menschen KI-Agenten für die Arbeit verwalten) und "open-source orchestration for teams of AI agents" (quelloffene Orchestrierung für Teams aus KI-Agenten). Beschrieben wird ein Node.js-Server mit React-Oberfläche, der wie eine Aufgabenverwaltung aussieht und darunter Organigramme, Budgets, Governance und Zielabgleich ergänzt.',
         items: [
           'Hersteller: [Über-uns-Seite](https://paperclip.ing/about/), Fußzeile der Website und [Nutzungsbedingungen](https://paperclip.ing/terms/) nennen Paperclip Labs, Inc.; das Projekt steht auf GitHub unter der MIT-Lizenz',
@@ -358,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gettingStarted: {
         id: 'getting-started',
-        title: 'Installation mit npx',
+        title: 'Paperclip einrichten mit npx',
         content: 'Diese Schritte folgen der README-Schnellstart-Anleitung, der [Installationsanleitung](https://docs.paperclip.ing/reference/cli/installation/) und dem [Fünf-Minuten-Schnellstart](https://docs.paperclip.ing/guides/getting-started/five-minute-path/), gelesen am 23. Dezember 2026; PromptQuorum hat sie nicht ausgeführt.',
         numberedItems: [
           { title: 'Node.js prüfen', whyItMatters: 'Die Anleitung verlangt Node.js 24.11.0 oder neuer im PATH; ältere Versionen führen zu einer Warnung oder bei einer verwalteten Installation zu einer Ablehnung.' },
@@ -497,7 +497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'orchestration d\'agents IA open source',
       'Paperclip télémétrie',
     ],
-    leadAnswerBlock: `**Paperclip est un plan de contrôle gratuit, sous licence MIT et auto-hébergé, qui gère des équipes d'agents IA que vous apportez vous-même ; il s'installe avec une commande npx depuis [paperclip.ing](https://paperclip.ing).** C'est un gestionnaire, pas un modèle : son coût et ce qui quitte votre machine dépendent donc des agents connectés.`,
+    leadAnswerBlock: `**Paperclip est un plan de contrôle gratuit, sous licence MIT et auto-hébergé, qui gère les équipes d'agents IA que vous apportez, installé par une commande npx depuis [paperclip.ing](https://paperclip.ing).** C'est un gestionnaire, pas un modèle : coût et données dépendent des agents connectés.`,
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que Paperclip et combien coûte-t-il ?',
@@ -514,10 +514,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Points clés', anchor: 'tldr' },
-      { label: 'Qu\'est-ce que Paperclip ?', anchor: 'what-is-paperclip' },
+      { label: 'Qu\'est-ce que Paperclip AI ?', anchor: 'what-is-paperclip' },
       { label: 'Ce que fait Paperclip', anchor: 'what-paperclip-does' },
       { label: 'Obtenir Paperclip', anchor: 'get-it' },
-      { label: 'Installation avec npx', anchor: 'getting-started' },
+      { label: 'Configurer Paperclip avec npx', anchor: 'getting-started' },
       { label: 'Tarifs, licence et confidentialité', anchor: 'paperclip-pricing-license' },
       { label: 'Qui doit utiliser Paperclip ?', anchor: 'who-should-use-paperclip' },
       { label: 'Paperclip face aux autres outils d\'agents', anchor: 'paperclip-competitors' },
@@ -543,7 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       overview: {
         id: 'what-is-paperclip',
-        title: 'Qu\'est-ce que Paperclip ?',
+        title: 'Qu\'est-ce que Paperclip AI ?',
         content: 'Le [README GitHub](https://github.com/paperclipai/paperclip) présente Paperclip comme "the app people use to manage AI agents for work" (l\'application que l\'on utilise pour gérer des agents IA au travail) et "open-source orchestration for teams of AI agents" (orchestration open source pour équipes d\'agents IA). Il décrit un serveur Node.js avec interface React qui ressemble à un gestionnaire de tâches et ajoute en dessous organigrammes, budgets, gouvernance et alignement sur les objectifs.',
         items: [
           'Éditeur : la [page À propos](https://paperclip.ing/about/), le pied de page du site et les [conditions d\'utilisation](https://paperclip.ing/terms/) nomment Paperclip Labs, Inc. ; le projet est sous licence MIT sur GitHub',
@@ -586,7 +586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       gettingStarted: {
         id: 'getting-started',
-        title: 'Installation avec npx',
+        title: 'Configurer Paperclip avec npx',
         content: 'Ces étapes suivent le démarrage rapide du README, le [guide d\'installation](https://docs.paperclip.ing/reference/cli/installation/) et le [démarrage en cinq minutes](https://docs.paperclip.ing/guides/getting-started/five-minute-path/), lus le 23 décembre 2026 ; PromptQuorum ne les a pas exécutés.',
         numberedItems: [
           { title: 'Vérifier Node.js', whyItMatters: 'Le guide exige Node.js 24.11.0 ou plus récent dans le PATH ; les versions plus anciennes provoquent un avertissement ou, pour une installation gérée, un refus.' },
@@ -657,7 +657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Paperclip peut-il utiliser des modèles locaux comme Ollama ?', a: 'Par une connexion « Local endpoint », selon la [documentation sur les fournisseurs de modèles personnalisés](https://docs.paperclip.ing/connectors/custom-model-providers/). Elle dirige un agent vers un serveur de modèles de son environnement, par exemple `http://localhost:11434/v1`, et le format d\'API doit correspondre à l\'agent : Responses pour Codex, Messages pour Claude, Chat Completions pour OpenCode ou Hermes. L\'adresse est relative à l\'endroit où l\'agent s\'exécute ; dans un sandbox, « localhost » désigne donc le sandbox. La documentation lue ne nomme aucun adaptateur Ollama, et une [pull request](https://github.com/paperclipai/paperclip/pull/10260) pour un adaptateur natif a été fermée sans fusion le 25 novembre 2026. Selon le [guide des coûts](https://docs.paperclip.ing/guides/day-to-day/costs/), un usage sans prix connu est enregistré comme coût inconnu, jamais comme zéro, et un budget à arrêt strict le bloque par défaut. PromptQuorum n\'a pas testé cette configuration.' },
           { q: 'Paperclip est-il gratuit, et combien coûte son exploitation ?', a: 'Le logiciel est sous licence MIT et gratuit, et le README indique qu\'aucun compte Paperclip n\'est nécessaire. Les coûts d\'exploitation viennent des agents connectés : le [démarrage rapide](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) prévoit 5 à 20 dollars pour essayer et 20 à 100 dollars par mois pour une entreprise active, et Paperclip met en pause un agent qui atteint 100 % de son budget. La liste d\'attente de Paperclip Cloud n\'affiche aucun prix.' },
           { q: 'Peut-on laisser des agents Paperclip tourner sans surveillance ?', a: 'Cela dépend des réglages que vous modifiez. Selon la [documentation de l\'adaptateur Claude Code](https://docs.paperclip.ing/reference/adapters/claude-code/), les demandes de permission sont sautées par défaut ; la [page sécurité](https://paperclip.ing/product/security/) indique que les nouvelles actions de connecteur normales démarrent sur « Allowed » et que les plafonds de dépenses s\'appuient sur les dépenses enregistrées, si bien qu\'une exécution en cours peut les dépasser ; et le [guide de l\'éditeur sur les exécutions de nuit](https://paperclip.ing/blog/run-ai-agents-unattended-overnight/) précise que son étape de revue s\'applique à une tâche, pas à chaque commande. Restreignez d\'abord les droits d\'écriture et fixez des budgets ; ce n\'est pas une garantie de sécurité, et PromptQuorum ne l\'a pas testé.' },
-          { q: 'Où héberger Paperclip, et fonctionne-t-il sur un Raspberry Pi ?', a: 'Le [guide VPS et Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) déploie une image Docker avec des données persistantes, et selon le [guide d\'installation](https://docs.paperclip.ing/guides/getting-started/installation/), un VPS Linux avec 1 vCPU et 2 Go de RAM suffit pour commencer. Sur un Raspberry Pi 5, l\'[issue GitHub 15250](https://github.com/paperclipai/paperclip/issues/15250) (les bibliothèques PostgreSQL intégrées ne se chargent pas avec des pages mémoire de 16 Ko) était encore ouverte le 23 décembre 2026 ; le site allemand [raspberry.tips](https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten) décrit, pour la version 2026.1023.0, un contournement avec un PostgreSQL externe. PromptQuorum n\'a testé ni l\'un ni l\'autre.' },
+          { q: 'Quels hébergeurs la documentation décrit-elle pour Paperclip, et fonctionne-t-il sur un Raspberry Pi ?', a: 'Le [guide VPS et Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) déploie une image Docker avec des données persistantes, et selon le [guide d\'installation](https://docs.paperclip.ing/guides/getting-started/installation/), un VPS Linux avec 1 vCPU et 2 Go de RAM suffit pour commencer. Sur un Raspberry Pi 5, l\'[issue GitHub 15250](https://github.com/paperclipai/paperclip/issues/15250) (les bibliothèques PostgreSQL intégrées ne se chargent pas avec des pages mémoire de 16 Ko) était encore ouverte le 23 décembre 2026 ; le site allemand [raspberry.tips](https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten) décrit, pour la version 2026.1023.0, un contournement avec un PostgreSQL externe. PromptQuorum n\'a testé ni l\'un ni l\'autre.' },
           { q: 'Quels sont les cas d\'utilisation de Paperclip ?', a: 'Selon le README, Paperclip convient aux personnes qui coordonnent de nombreux agents comme OpenClaw, Codex, Claude et Cursor vers un objectif commun, ont une vingtaine de terminaux Claude Code ouverts et perdent le fil, veulent des agents qui travaillent en continu tout en auditant leur travail, ou souhaitent suivre les coûts et appliquer des budgets.' },
         ],
       },
@@ -1181,7 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'orquestación de agentes de IA código abierto',
       'Paperclip telemetría',
     ],
-    leadAnswerBlock: `**Paperclip es un plano de control gratuito, con licencia MIT y autoalojado, que gestiona equipos de agentes de IA que traes tú mismo; se instala con un solo comando npx desde [paperclip.ing](https://paperclip.ing).** Es un gestor, no un modelo, así que su coste y lo que sale de tu equipo dependen de los agentes que conectes.`,
+    leadAnswerBlock: `**Paperclip es un plano de control gratuito, con licencia MIT y autoalojado, que gestiona los equipos de agentes de IA que traes, instalado con un comando npx desde [paperclip.ing](https://paperclip.ing).** Es un gestor, no un modelo: coste y datos dependen de los agentes conectados.`,
     quickAnswerTop: {
       es: {
         question: '¿Qué es Paperclip y cuánto cuesta?',
@@ -1342,7 +1342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Es gratis Paperclip y cuánto cuesta ejecutarlo?', a: 'El software tiene licencia MIT y es gratuito, y el README indica que no hace falta una cuenta de Paperclip. Los costes de uso vienen de los agentes que conectes: el [inicio rápido](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) calcula de 5 a 20 dólares para probarlo y de 20 a 100 dólares al mes para una empresa activa, y Paperclip pausa a un agente que alcanza el 100 % de su presupuesto. La lista de espera de Paperclip Cloud no muestra ningún precio.' },
           { q: '¿Es seguro dejar agentes de Paperclip funcionando sin supervisión?', a: 'Depende de los ajustes que cambies. Según la [documentación del adaptador de Claude Code](https://docs.paperclip.ing/reference/adapters/claude-code/), las solicitudes de permiso se omiten por defecto; la [página de seguridad](https://paperclip.ing/product/security/) indica que las acciones nuevas normales de los conectores empiezan en «Allowed» y que los límites de gasto usan el gasto registrado, de modo que una ejecución en curso puede superarlos; y la [guía del fabricante sobre ejecuciones nocturnas](https://paperclip.ing/blog/run-ai-agents-unattended-overnight/) indica que su paso de revisión se aplica a una tarea, no a cada comando. Restringe primero los permisos de escritura y fija presupuestos; no es una garantía de seguridad, y PromptQuorum no lo ha probado.' },
           { q: '¿Dónde puedo alojar Paperclip y funciona en una Raspberry Pi?', a: 'La [guía de VPS y Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) despliega una imagen de Docker con datos persistentes, y según la [guía de instalación](https://docs.paperclip.ing/guides/getting-started/installation/), un VPS Linux con 1 vCPU y 2 GB de RAM basta para empezar. En una Raspberry Pi 5, la [issue 15250 de GitHub](https://github.com/paperclipai/paperclip/issues/15250) (las bibliotecas de PostgreSQL integradas no se cargan con páginas de memoria de 16 KB) seguía abierta el 23 de diciembre de 2026; el sitio alemán [raspberry.tips](https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten) describe, para la versión 2026.1023.0, una solución con PostgreSQL externo. PromptQuorum no ha probado ninguna de las dos cosas.' },
-          { q: '¿Para qué se puede usar Paperclip?', a: 'Según el README, Paperclip encaja con quienes coordinan muchos agentes como OpenClaw, Codex, Claude y Cursor hacia un objetivo común, tienen unos 20 terminales de Claude Code abiertos y pierden el hilo, quieren agentes trabajando las 24 horas mientras auditan el trabajo, o quieren vigilar costes y aplicar presupuestos.' },
+          { q: '¿Cuáles son los casos de uso de Paperclip?', a: 'Según el README, Paperclip encaja con quienes coordinan muchos agentes como OpenClaw, Codex, Claude y Cursor hacia un objetivo común, tienen unos 20 terminales de Claude Code abiertos y pierden el hilo, quieren agentes trabajando las 24 horas mientras auditan el trabajo, o quieren vigilar costes y aplicar presupuestos.' },
         ],
       },
       sources: {
@@ -1409,7 +1409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'orquestração de agentes de IA código aberto',
       'Paperclip telemetria',
     ],
-    leadAnswerBlock: `**O Paperclip é um plano de controle gratuito, com licença MIT e auto-hospedado, que gerencia equipes de agentes de IA que você mesmo traz; ele é instalado com um comando npx a partir de [paperclip.ing](https://paperclip.ing).** É um gerenciador, não um modelo, então o custo e o que sai do seu computador dependem dos agentes que você conecta.`,
+    leadAnswerBlock: `**O Paperclip é um plano de controle gratuito, com licença MIT e auto-hospedado, que gerencia as equipes de agentes de IA que você traz, instalado com um comando npx a partir de [paperclip.ing](https://paperclip.ing).** É um gerenciador, não um modelo: custo e dados dependem dos agentes conectados.`,
     quickAnswerTop: {
       pt: {
         question: 'O que é o Paperclip e quanto custa?',
@@ -1569,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'O Paperclip pode usar modelos locais como o Ollama?', a: 'Por meio de uma conexão «Local endpoint», segundo a [documentação de provedores de modelos personalizados](https://docs.paperclip.ing/connectors/custom-model-providers/). Ela aponta um agente para um servidor de modelos no ambiente dele, por exemplo `http://localhost:11434/v1`, e o formato de API precisa corresponder ao agente: Responses para o Codex, Messages para o Claude, Chat Completions para o OpenCode ou o Hermes. O endereço é relativo ao local onde o agente roda; dentro de um sandbox, «localhost» significa o sandbox. A documentação lida não cita nenhum adaptador do Ollama, e uma [pull request](https://github.com/paperclipai/paperclip/pull/10260) para um adaptador nativo foi fechada sem merge em 25 de novembro de 2026. Segundo o [guia de custos](https://docs.paperclip.ing/guides/day-to-day/costs/), o uso sem preço conhecido é registrado como custo desconhecido, nunca como zero, e um orçamento de parada rígida o bloqueia por padrão. A PromptQuorum não testou essa configuração.' },
           { q: 'O Paperclip é gratuito e quanto custa rodá-lo?', a: 'O software tem licença MIT e é gratuito, e o README diz que não é preciso conta no Paperclip. Os custos de uso vêm dos agentes que você conecta: o [início rápido](https://docs.paperclip.ing/guides/getting-started/five-minute-path/) prevê de 5 a 20 dólares para experimentar e de 20 a 100 dólares por mês para uma empresa ativa, e o Paperclip pausa um agente que atinge 100% do orçamento. A lista de espera do Paperclip Cloud não mostra preço.' },
           { q: 'É seguro deixar agentes do Paperclip rodando sem supervisão?', a: 'Depende das configurações que você alterar. Segundo a [documentação do adaptador do Claude Code](https://docs.paperclip.ing/reference/adapters/claude-code/), os pedidos de permissão são pulados por padrão; a [página de segurança](https://paperclip.ing/product/security/) diz que as ações novas normais dos conectores começam em «Allowed» e que os limites de gasto usam o gasto registrado, de modo que uma execução em andamento pode ultrapassá-los; e o [guia do fabricante sobre execuções noturnas](https://paperclip.ing/blog/run-ai-agents-unattended-overnight/) diz que a etapa de revisão vale para a tarefa, não para cada comando. Restrinja antes as permissões de escrita e defina orçamentos; isso não é garantia de segurança, e a PromptQuorum não testou.' },
-          { q: 'Onde posso hospedar o Paperclip e ele roda em um Raspberry Pi?', a: 'O [guia de VPS e Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) implanta uma imagem Docker com dados persistentes, e segundo o [guia de instalação](https://docs.paperclip.ing/guides/getting-started/installation/), um VPS Linux com 1 vCPU e 2 GB de RAM basta para começar. Em um Raspberry Pi 5, a [issue 15250 do GitHub](https://github.com/paperclipai/paperclip/issues/15250) (as bibliotecas do PostgreSQL embutido não carregam com páginas de memória de 16 KB) continuava aberta em 23 de dezembro de 2026; o site alemão [raspberry.tips](https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten) descreve, para a versão 2026.1023.0, um contorno com PostgreSQL externo. A PromptQuorum não testou nenhum dos dois.' },
+          { q: 'Quais hospedagens a documentação descreve para o Paperclip, e ele roda em um Raspberry Pi?', a: 'O [guia de VPS e Fly.io](https://docs.paperclip.ing/how-to/deploy-to-vps-or-fly/) implanta uma imagem Docker com dados persistentes, e segundo o [guia de instalação](https://docs.paperclip.ing/guides/getting-started/installation/), um VPS Linux com 1 vCPU e 2 GB de RAM basta para começar. Em um Raspberry Pi 5, a [issue 15250 do GitHub](https://github.com/paperclipai/paperclip/issues/15250) (as bibliotecas do PostgreSQL embutido não carregam com páginas de memória de 16 KB) continuava aberta em 23 de dezembro de 2026; o site alemão [raspberry.tips](https://raspberry.tips/raspberrypi-tutorials/paperclip-auf-dem-raspberry-pi-euer-erstes-autonomes-ki-unternehmen-selbst-hosten) descreve, para a versão 2026.1023.0, um contorno com PostgreSQL externo. A PromptQuorum não testou nenhum dos dois.' },
           { q: 'Quais são os casos de uso do Paperclip?', a: 'Segundo o README, o Paperclip serve a quem coordena muitos agentes, como OpenClaw, Codex, Claude e Cursor, em direção a um objetivo comum, tem cerca de 20 terminais do Claude Code abertos e perde o controle, quer agentes trabalhando o tempo todo enquanto audita o trabalho, ou quer acompanhar custos e aplicar orçamentos.' },
         ],
       },
