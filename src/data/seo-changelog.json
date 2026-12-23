@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -126910,7 +126910,7 @@
       {
         "field": "metaDescription",
         "old": "VoiceStudio review: free AGPL-3.0 local studio for voice cloning, video dubbing, dictation and transcription on Mac, Windows and Linux. Not tested.",
-        "new": "Is VoiceStudio good? Free AGPL-3.0 local voice cloning and dubbing for Mac, Windows and Linux. Pro price, 6 GB VRAM advice, privacy fix. Not tested."
+        "new": "Is VoiceStudio good? Free AGPL-3.0 local voice cloning and dubbing for Mac, Windows and Linux. Pro price, 6 GB VRAM advice, license notes. Not tested."
       }
     ],
     "reason": "batch4 refresh: GSC gaps (is voicestudio good, voicestudio pro, requirements, android apk, JA 日本語), 0.6.2 facts, Pro pricing, FAQ 6 to 10, FR title Test to Avis",
