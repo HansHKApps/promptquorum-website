@@ -104,7 +104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'The developer\'s privacy page (dated 23 March 2026) says there is no telemetry, crash reporting or account, while its security page adds that setup and updates may download models and software. The README and the 0.36.0 release notes also describe an opt-in macOS Voice Live feature that works with your own Gemini API key; the privacy page does not mention it. PromptQuorum did not inspect network traffic, so it cannot confirm these statements beyond what the developer writes.',
+            text: 'The developer\'s privacy page (dated 23 March 2026) says there is no telemetry, crash reporting or account, while its security page adds that setup and updates may download models and software. The 0.36.0 release notes (and the README\'s Voice Live section) also describe an opt-in macOS Voice Live feature that works with your own Gemini API key; the privacy page does not mention it. According to the 0.36.0 release notes, microphone audio and authorized tool lookup answers go to Google during active Voice sessions; PromptQuorum did not examine this. PromptQuorum did not inspect network traffic, so it cannot confirm these statements beyond what the developer writes.',
           },
         ],
       },
@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'Windows', 'Stated figure': 'x64; setup EXE or ZIP' },
           { 'Item': 'Linux', 'Stated figure': 'x64 CLI; glibc 2.36+' },
           { 'Item': 'MCP server', 'Stated figure': 'Node.js 22 recommended' },
-          { 'Item': 'Speech models', 'Stated figure': 'Whisper; Parakeet on Apple Silicon' },
+          { 'Item': 'Speech models', 'Stated figure': 'Whisper; Parakeet on Apple Silicon (opt-in, experimental)' },
           { 'Item': 'Memory and GPU', 'Stated figure': 'Not published' },
         ],
         note: 'The prebuilt Linux binary needs glibc 2.36 or newer plus the ALSA and PipeWire libraries; the README names Debian 12 and Ubuntu 24.04 or a compatible distribution. According to the install guide, macOS release binaries enable Metal, while CUDA, ROCm and Vulkan builds are opt-in and experimental. macOS 15 is the version the install guide names for the desktop app.',
@@ -162,12 +162,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Capture: record meetings and calls from the microphone and system audio, drop in voice memos (for example from a phone through a synced folder) or dictate with a held key.',
-          'Transcription: runs on your computer with whisper.cpp; the signed Mac desktop app also bundles a Parakeet speech plugin, and speaker labels come from on-device diarization models.',
+          'Transcription: runs on your computer with whisper.cpp; the signed Mac desktop app also bundles a Parakeet speech plugin (opt-in and experimental, per the install guide), and speaker labels come from on-device diarization models.',
           'Output: each conversation becomes one Markdown file with YAML front matter listing title, date, duration, decisions and action items, which works with Obsidian, Logseq, grep and any Markdown tool.',
           'Dictation: hold a key and speak; on Mac the text is typed at the cursor, on Windows and Linux it goes to the clipboard, and every dictation is also saved as a Markdown file. According to the website, rules on your device handle self-corrections and voice commands. According to the install guide, the native dictation hotkey remains macOS-only for now.',
           'Recall: a panel in the desktop app where you ask questions about your recordings; the 0.34.0 notes add up to four separate conversation tabs.',
           'Live calls: the 0.46.0 release notes describe live speaker labels during streaming transcription, and the 0.41.x notes describe a Live Meeting Doc.',
-          'Voice Live: the README and the 0.36.0 notes describe an experimental, opt-in macOS feature that is off by default, behind a first-run privacy consent and your own Gemini API key.',
+          'Voice Live: the 0.36.0 release notes (and the README\'s Voice Live section) describe an experimental, opt-in macOS feature that is off by default, behind a first-run privacy consent and your own Gemini API key; according to those notes, microphone audio goes to Google during active Voice sessions.',
           'Agents: an MCP server, a command-line tool, a TypeScript SDK and a Claude Code plugin let Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi and other clients search meetings, memos and dictation and follow a live transcript.',
           'Consent and privacy controls: the README lists consent reminders, acknowledgement and provenance markers, and says sensitive meetings are saved without audio and restricted by default.',
           'Demo: a sample command adds sample meetings so you can try the agent connection without a microphone.',
@@ -177,9 +177,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacy and Data Flow',
         content: [
-          '**According to the maker, capture, transcription, speaker labels and storage run on your computer, and text leaves it only when you send authorized context to a cloud assistant or summarizer; PromptQuorum did not inspect network traffic and cannot confirm this.**',
+          '**According to the maker, capture, transcription, speaker labels and storage run on your computer, and text leaves it only when you send authorized context to a cloud assistant or summarizer (Voice Live excepted); PromptQuorum did not inspect network traffic and cannot confirm this.**',
           'The privacy page, dated 23 March 2026, says Minutes has no analytics, no telemetry, no crash reports and no account, and runs no server of its own. The security page adds that setup and updates can download models and software, and that the website counts visits with Cloudflare Web Analytics, separately from the desktop app. PromptQuorum did not check how the update feed behaves in the current version.',
-          'If you connect a cloud assistant or summarizer, whatever context you allow goes to that provider under its terms; according to the developer, using a local model or skipping summaries keeps the workflow on your device. Files you copy into a synced folder follow that sync service\'s settings. The Voice Live feature described in the README and the 0.36.0 notes is opt-in and uses a Gemini API key you supply; PromptQuorum did not examine what it sends to Google.',
+          'If you connect a cloud assistant or summarizer, whatever context you allow goes to that provider under its terms; according to the developer, using a local model or skipping summaries keeps the workflow on your device. Files you copy into a synced folder follow that sync service\'s settings. The Voice Live feature described in the 0.36.0 release notes (and the README\'s Voice Live section) is opt-in and uses a Gemini API key you supply. According to the 0.36.0 release notes, microphone audio and authorized tool lookup answers go to Google during active Voice sessions; PromptQuorum did not examine this.',
           'According to the security page, the Markdown files are written with owner-only permissions, and the code is MIT-licensed and public, so the data flow can be audited. The maker states that local processing is not a compliance certification; recording consent and retention remain your responsibility.',
         ],
       },
@@ -271,7 +271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Minutes transcribe on my computer or in the cloud?',
-            a: 'According to the maker, transcription runs on your computer with whisper.cpp, the signed Mac desktop app also bundles a Parakeet speech plugin, and speaker labels come from on-device diarization models. Setup downloads the speech models. PromptQuorum did not test accuracy or measure speed.',
+            a: 'According to the maker, transcription runs on your computer with whisper.cpp, the signed Mac desktop app also bundles a Parakeet speech plugin (opt-in, experimental), and speaker labels come from on-device diarization models. Setup downloads the speech models. PromptQuorum did not test accuracy or measure speed.',
           },
           {
             q: 'Can I use a local model instead of a cloud assistant?',
@@ -283,7 +283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Minutes transcribe Japanese, Korean or German?',
-            a: 'According to the install guide, `minutes record --language` takes an ISO 639-1 language code (ja for Japanese, ko for Korean, de for German), and the Parakeet engine is described as a newer multilingual model for English, French, Spanish and more European languages. The documents PromptQuorum read publish no accuracy figures for Japanese, Korean or German, and PromptQuorum did not test any language.',
+            a: 'According to the features guide, `minutes record --language` takes an ISO 639-1 language code (ja for Japanese, ko for Korean, de for German), and the install guide describes the Parakeet engine as a newer multilingual model for English, French, Spanish and more European languages that is opt-in and experimental. The documents PromptQuorum read publish no accuracy figures for Japanese, Korean or German, and PromptQuorum did not test any language.',
           },
           {
             q: 'Is Minutes listed in Claude\'s connector directory?',
@@ -422,7 +422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'Die Datenschutzseite des Entwicklers (datiert 23. März 2026) nennt keine Telemetrie, keine Absturzberichte und kein Konto; die Sicherheitsseite ergänzt, dass Einrichtung und Updates Modelle und Software herunterladen können. README und Release Notes zu Version 0.36.0 beschreiben außerdem die optionale macOS-Funktion Voice Live, die mit Ihrem eigenen Gemini-API-Schlüssel arbeitet; die Datenschutzseite erwähnt sie nicht. PromptQuorum hat den Netzwerkverkehr nicht geprüft und kann diese Angaben nicht über das hinaus bestätigen, was der Entwickler schreibt.',
+            text: 'Die Datenschutzseite des Entwicklers (datiert 23. März 2026) erklärt, es gebe keine Telemetrie, keine Absturzberichte und kein Konto; die Sicherheitsseite ergänzt, dass Einrichtung und Updates Modelle und Software herunterladen können. Die Release Notes zu Version 0.36.0 (und der Voice-Live-Abschnitt des README) beschreiben außerdem die optionale macOS-Funktion Voice Live, die mit Ihrem eigenen Gemini-API-Schlüssel arbeitet; die Datenschutzseite erwähnt sie nicht. Laut den Release Notes zu 0.36.0 gehen Mikrofon-Audio und freigegebene Antworten aus Tool-Abfragen während aktiver Voice-Sitzungen an Google; PromptQuorum hat das nicht geprüft. PromptQuorum hat den Netzwerkverkehr nicht geprüft und kann diese Angaben nicht über das hinaus bestätigen, was der Entwickler schreibt.',
           },
         ],
       },
@@ -467,7 +467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Punkt': 'Windows', 'Angegebener Wert': 'x64; Setup-EXE oder ZIP' },
           { 'Punkt': 'Linux', 'Angegebener Wert': 'x64-CLI; glibc 2.36+' },
           { 'Punkt': 'MCP-Server', 'Angegebener Wert': 'Node.js 22 empfohlen' },
-          { 'Punkt': 'Sprachmodelle', 'Angegebener Wert': 'Whisper; Parakeet auf Apple Silicon' },
+          { 'Punkt': 'Sprachmodelle', 'Angegebener Wert': 'Whisper; Parakeet auf Apple Silicon (optional, experimentell)' },
           { 'Punkt': 'Speicher und GPU', 'Angegebener Wert': 'Nicht angegeben' },
         ],
         note: 'Das fertige Linux-Programm braucht glibc 2.36 oder neuer sowie die Bibliotheken ALSA und PipeWire; das README nennt Debian 12 und Ubuntu 24.04 oder eine kompatible Distribution. Laut Installationsanleitung aktivieren die macOS-Release-Binaries Metal, während CUDA-, ROCm- und Vulkan-Builds optional und experimentell sind. Für die Desktop-App nennt die Installationsanleitung macOS 15.',
@@ -480,12 +480,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Aufnahme: Meetings und Anrufe über Mikrofon und Systemton aufnehmen, Sprachmemos einspielen (etwa vom Handy über einen synchronisierten Ordner) oder mit einer gehaltenen Taste diktieren.',
-          'Transkription: läuft mit whisper.cpp auf Ihrem Rechner; die signierte Mac-Desktop-App bringt außerdem ein Parakeet-Sprach-Plugin mit, und die Sprecherzuordnung stammt aus lokalen Diarisierungsmodellen.',
+          'Transkription: läuft mit whisper.cpp auf Ihrem Rechner; die signierte Mac-Desktop-App bringt außerdem ein Parakeet-Sprach-Plugin mit (laut Installationsanleitung optional und experimentell), und die Sprecherzuordnung stammt aus lokalen Diarisierungsmodellen.',
           'Ausgabe: Jedes Gespräch wird zu einer Markdown-Datei mit YAML-Front-Matter für Titel, Datum, Dauer, Entscheidungen und Aufgaben, die mit Obsidian, Logseq, grep und jedem Markdown-Werkzeug funktioniert.',
           'Diktat: Taste halten und sprechen; auf dem Mac wird der Text am Cursor eingefügt, unter Windows und Linux landet er in der Zwischenablage, und jedes Diktat wird auch als Markdown-Datei gespeichert. Laut Website übernehmen Regeln auf Ihrem Gerät Selbstkorrekturen und Sprachbefehle. Laut Installationsanleitung bleibt der native Diktat-Hotkey vorerst auf macOS beschränkt.',
           'Recall: ein Bereich in der Desktop-App, in dem Sie Fragen zu Ihren Aufnahmen stellen; die Hinweise zu 0.34.0 ergänzen bis zu vier getrennte Gesprächs-Tabs.',
           'Live-Gespräche: Die Release Notes zu 0.46.0 beschreiben Sprecherkennzeichnung während der Live-Transkription, und die Notes zu 0.41.x beschreiben ein Live Meeting Doc.',
-          'Voice Live: README und Release Notes zu 0.36.0 beschreiben eine experimentelle, optionale macOS-Funktion, die standardmäßig aus ist und eine Einwilligung beim ersten Start sowie Ihren eigenen Gemini-API-Schlüssel voraussetzt.',
+          'Voice Live: Die Release Notes zu 0.36.0 (und der Voice-Live-Abschnitt des README) beschreiben eine experimentelle, optionale macOS-Funktion, die standardmäßig aus ist und eine Einwilligung beim ersten Start sowie Ihren eigenen Gemini-API-Schlüssel voraussetzt; laut diesen Notes geht das Mikrofon-Audio während aktiver Voice-Sitzungen an Google.',
           'Agenten: Ein MCP-Server, ein Kommandozeilenwerkzeug, ein TypeScript-SDK und ein Claude-Code-Plugin lassen Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi und andere Clients Meetings, Memos und Diktate durchsuchen und ein Live-Transkript verfolgen.',
           'Einwilligung und Datenschutz: Das README nennt Einwilligungshinweise, Bestätigung und Herkunftsmarkierungen und sagt, sensible Meetings würden ohne Audio gespeichert und standardmäßig eingeschränkt.',
           'Demo: Ein Beispielbefehl fügt Beispiel-Meetings hinzu, damit Sie die Agentenanbindung ohne Mikrofon ausprobieren können.',
@@ -495,9 +495,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenschutz und Datenfluss',
         content: [
-          '**Laut Hersteller laufen Aufnahme, Transkription, Sprecherzuordnung und Speicherung auf Ihrem Rechner, und Text verlässt ihn nur, wenn Sie freigegebenen Kontext an einen Cloud-Assistenten oder Zusammenfasser senden; PromptQuorum hat den Netzwerkverkehr nicht untersucht und kann das nicht bestätigen.**',
+          '**Laut Hersteller laufen Aufnahme, Transkription, Sprecherzuordnung und Speicherung auf Ihrem Rechner, und Text verlässt ihn nur, wenn Sie freigegebenen Kontext an einen Cloud-Assistenten oder Zusammenfasser senden (Ausnahme: Voice Live); PromptQuorum hat den Netzwerkverkehr nicht untersucht und kann das nicht bestätigen.**',
           'Die Datenschutzseite vom 23. März 2026 sagt, Minutes habe keine Analyse, keine Telemetrie, keine Absturzberichte und kein Konto und betreibe keinen eigenen Server. Die Sicherheitsseite ergänzt, dass Einrichtung und Updates Modelle und Software herunterladen können und dass die Website Besuche mit Cloudflare Web Analytics zählt, getrennt von der Desktop-App. PromptQuorum hat nicht geprüft, wie sich der Update-Feed in der aktuellen Version verhält.',
-          'Wenn Sie einen Cloud-Assistenten oder eine Zusammenfassungsfunktion anbinden, wird der freigegebene Kontext unter den Bedingungen dieses Anbieters dorthin gesendet; laut Entwickler hält ein lokales Modell oder der Verzicht auf Zusammenfassungen den Ablauf auf Ihrem Gerät. Dateien, die Sie in einen Sync-Ordner kopieren, folgen den Einstellungen dieses Dienstes. Die in README und den Notes zu 0.36.0 beschriebene Funktion Voice Live ist optional und nutzt einen Gemini-API-Schlüssel, den Sie selbst angeben; PromptQuorum hat nicht geprüft, was sie an Google sendet.',
+          'Wenn Sie einen Cloud-Assistenten oder eine Zusammenfassungsfunktion anbinden, wird der freigegebene Kontext unter den Bedingungen dieses Anbieters dorthin gesendet; laut Entwickler hält ein lokales Modell oder der Verzicht auf Zusammenfassungen den Ablauf auf Ihrem Gerät. Dateien, die Sie in einen Sync-Ordner kopieren, folgen den Einstellungen dieses Dienstes. Die in den Release Notes zu 0.36.0 (und im Voice-Live-Abschnitt des README) beschriebene Funktion Voice Live ist optional und nutzt einen Gemini-API-Schlüssel, den Sie selbst angeben. Laut den Release Notes zu 0.36.0 gehen Mikrofon-Audio und freigegebene Antworten aus Tool-Abfragen während aktiver Voice-Sitzungen an Google; PromptQuorum hat das nicht geprüft.',
           'Laut Sicherheitsseite werden die Markdown-Dateien mit Zugriffsrechten nur für den Besitzer geschrieben, und der Code ist MIT-lizenziert und öffentlich, der Datenfluss lässt sich also prüfen. Der Hersteller betont, lokale Verarbeitung sei keine Compliance-Zertifizierung; Einwilligung zur Aufnahme und Aufbewahrung bleiben Ihre Verantwortung.',
         ],
       },
@@ -589,7 +589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Transkribiert Minutes auf meinem Rechner oder in der Cloud?',
-            a: 'Laut Hersteller läuft die Transkription mit whisper.cpp auf Ihrem Rechner, die signierte Mac-Desktop-App bringt außerdem ein Parakeet-Sprach-Plugin mit, und die Sprecherlabels stammen aus Diarisierungsmodellen auf dem Gerät. Die Einrichtung lädt die Sprachmodelle herunter. PromptQuorum hat weder die Genauigkeit getestet noch die Geschwindigkeit gemessen.',
+            a: 'Laut Hersteller läuft die Transkription mit whisper.cpp auf Ihrem Rechner, die signierte Mac-Desktop-App bringt außerdem ein Parakeet-Sprach-Plugin mit (optional, experimentell), und die Sprecherlabels stammen aus Diarisierungsmodellen auf dem Gerät. Die Einrichtung lädt die Sprachmodelle herunter. PromptQuorum hat weder die Genauigkeit getestet noch die Geschwindigkeit gemessen.',
           },
           {
             q: 'Kann ich ein lokales Modell statt eines Cloud-Assistenten verwenden?',
@@ -601,7 +601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Transkribiert Minutes auch Japanisch, Koreanisch oder Deutsch?',
-            a: 'Laut Installationsanleitung nimmt `minutes record --language` einen ISO-639-1-Sprachcode entgegen (ja für Japanisch, ko für Koreanisch, de für Deutsch), und die Parakeet-Engine wird als neueres mehrsprachiges Modell für Englisch, Französisch, Spanisch und weitere europäische Sprachen beschrieben. In den von PromptQuorum gelesenen Dokumenten stehen keine Genauigkeitsangaben für Japanisch, Koreanisch oder Deutsch, und PromptQuorum hat keine Sprache getestet.',
+            a: 'Laut Funktionsanleitung nimmt `minutes record --language` einen ISO-639-1-Sprachcode entgegen (ja für Japanisch, ko für Koreanisch, de für Deutsch), und die Installationsanleitung beschreibt die Parakeet-Engine als neueres mehrsprachiges Modell für Englisch, Französisch, Spanisch und weitere europäische Sprachen, das optional und experimentell ist. In den von PromptQuorum gelesenen Dokumenten stehen keine Genauigkeitsangaben für Japanisch, Koreanisch oder Deutsch, und PromptQuorum hat keine Sprache getestet.',
           },
           {
             q: 'Ist Minutes im Connector-Verzeichnis von Claude gelistet?',
@@ -740,7 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'La page de confidentialité du développeur (datée du 23 mars 2026) indique l\'absence de télémétrie, de rapports de plantage et de compte, tandis que sa page de sécurité précise que l\'installation et les mises à jour peuvent télécharger des modèles et des logiciels. Le README et les notes de la version 0.36.0 décrivent aussi la fonction optionnelle Voice Live sur macOS, qui utilise votre propre clé d\'API Gemini ; la page de confidentialité ne la mentionne pas. PromptQuorum n\'a pas inspecté le trafic réseau et ne peut confirmer ces indications au-delà de ce que le développeur écrit.',
+            text: 'La page de confidentialité du développeur (datée du 23 mars 2026) indique l\'absence de télémétrie, de rapports de plantage et de compte, tandis que sa page de sécurité précise que l\'installation et les mises à jour peuvent télécharger des modèles et des logiciels. Les notes de la version 0.36.0 (et la section Voice Live du README) décrivent aussi la fonction optionnelle Voice Live sur macOS, qui utilise votre propre clé d\'API Gemini ; la page de confidentialité ne la mentionne pas. Selon les notes de la version 0.36.0, l\'audio du microphone et les réponses d\'outils autorisées sont envoyés à Google pendant les sessions Voice actives ; PromptQuorum ne l\'a pas examiné. PromptQuorum n\'a pas inspecté le trafic réseau et ne peut confirmer ces indications au-delà de ce que le développeur écrit.',
           },
         ],
       },
@@ -785,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Élément': 'Windows', 'Valeur indiquée': 'x64 ; EXE d\'installation ou ZIP' },
           { 'Élément': 'Linux', 'Valeur indiquée': 'CLI x64 ; glibc 2.36+' },
           { 'Élément': 'Serveur MCP', 'Valeur indiquée': 'Node.js 22 recommandé' },
-          { 'Élément': 'Modèles vocaux', 'Valeur indiquée': 'Whisper ; Parakeet sur Apple Silicon' },
+          { 'Élément': 'Modèles vocaux', 'Valeur indiquée': 'Whisper ; Parakeet sur Apple Silicon (optionnel, expérimental)' },
           { 'Élément': 'Mémoire et GPU', 'Valeur indiquée': 'Non publié' },
         ],
         note: 'Le programme Linux précompilé exige glibc 2.36 ou plus récent, ainsi que les bibliothèques ALSA et PipeWire ; le README cite Debian 12 et Ubuntu 24.04 ou une distribution compatible. Selon le guide d\'installation, les binaires macOS activent Metal, tandis que les builds CUDA, ROCm et Vulkan sont facultatifs et expérimentaux. Pour l\'application de bureau, le guide d\'installation cite macOS 15.',
@@ -798,12 +798,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Capture : enregistrer réunions et appels via le micro et le son du système, importer des mémos vocaux (par exemple depuis un téléphone via un dossier synchronisé) ou dicter en maintenant une touche.',
-          'Transcription : s\'exécute sur votre ordinateur avec whisper.cpp ; l\'application Mac signée embarque aussi un plugin vocal Parakeet, et l\'identification des locuteurs repose sur des modèles de diarisation locaux.',
+          'Transcription : s\'exécute sur votre ordinateur avec whisper.cpp ; l\'application Mac signée embarque aussi un plugin vocal Parakeet (optionnel et expérimental selon le guide d\'installation), et l\'identification des locuteurs repose sur des modèles de diarisation locaux.',
           'Sortie : chaque conversation devient un fichier Markdown avec un en-tête YAML indiquant titre, date, durée, décisions et actions, utilisable avec Obsidian, Logseq, grep et tout outil Markdown.',
           'Dictée : maintenez une touche et parlez ; sur Mac le texte est saisi au curseur, sous Windows et Linux il va dans le presse-papiers, et chaque dictée est aussi enregistrée en fichier Markdown. Selon le site, des règles sur votre appareil gèrent les autocorrections et les commandes vocales. Selon le guide d\'installation, le raccourci de dictée natif reste pour l\'instant réservé à macOS.',
           'Recall : un panneau de l\'application de bureau où vous posez des questions sur vos enregistrements ; les notes de la version 0.34.0 ajoutent jusqu\'à quatre onglets de conversation distincts.',
           'Appels en direct : les notes de la version 0.46.0 décrivent l\'étiquetage des locuteurs pendant la transcription en direct, et celles de la série 0.41.x décrivent un Live Meeting Doc.',
-          'Voice Live : le README et les notes de la version 0.36.0 décrivent une fonction macOS expérimentale et optionnelle, désactivée par défaut, qui demande un consentement au premier lancement et votre propre clé d\'API Gemini.',
+          'Voice Live : les notes de la version 0.36.0 (et la section Voice Live du README) décrivent une fonction macOS expérimentale et optionnelle, désactivée par défaut, qui demande un consentement au premier lancement et votre propre clé d\'API Gemini ; selon ces notes, l\'audio du microphone est envoyé à Google pendant les sessions Voice actives.',
           'Agents : un serveur MCP, un outil en ligne de commande, un SDK TypeScript et un plugin Claude Code permettent à Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi et à d\'autres clients de parcourir réunions, mémos et dictées et de suivre une transcription en direct.',
           'Consentement et confidentialité : le README cite des rappels de consentement, une reconnaissance et des marqueurs de provenance, et indique que les réunions sensibles sont enregistrées sans audio et restreintes par défaut.',
           'Démo : une commande d\'exemple ajoute des réunions fictives pour essayer la connexion avec un agent sans microphone.',
@@ -813,9 +813,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Confidentialité et flux de données',
         content: [
-          '**Selon l\'éditeur, l\'enregistrement, la transcription, l\'identification des locuteurs et le stockage se font sur votre ordinateur, et le texte ne le quitte que si vous envoyez un contexte autorisé à un assistant ou un outil de résumé dans le cloud ; PromptQuorum n\'a pas examiné le trafic réseau et ne peut pas le confirmer.**',
+          '**Selon l\'éditeur, l\'enregistrement, la transcription, l\'identification des locuteurs et le stockage se font sur votre ordinateur, et le texte ne le quitte que si vous envoyez un contexte autorisé à un assistant ou un outil de résumé dans le cloud (hors Voice Live) ; PromptQuorum n\'a pas examiné le trafic réseau et ne peut pas le confirmer.**',
           'La page de confidentialité, datée du 23 mars 2026, indique que Minutes n\'a ni analyse d\'usage, ni télémétrie, ni rapports de plantage, ni compte, et n\'exploite aucun serveur propre. La page de sécurité précise que l\'installation et les mises à jour peuvent télécharger des modèles et des logiciels, et que le site compte les visites avec Cloudflare Web Analytics, séparément de l\'application de bureau. PromptQuorum n\'a pas vérifié le comportement du flux de mises à jour dans la version actuelle.',
-          'Si vous connectez un assistant cloud ou un outil de résumé, le contexte que vous autorisez lui est envoyé selon les conditions de ce fournisseur ; selon le développeur, un modèle local ou l\'absence de résumés garde le flux sur votre appareil. Les fichiers copiés dans un dossier synchronisé suivent les réglages de ce service. La fonction Voice Live décrite dans le README et les notes de la version 0.36.0 est optionnelle et utilise une clé d\'API Gemini que vous fournissez ; PromptQuorum n\'a pas examiné ce qu\'elle envoie à Google.',
+          'Si vous connectez un assistant cloud ou un outil de résumé, le contexte que vous autorisez lui est envoyé selon les conditions de ce fournisseur ; selon le développeur, un modèle local ou l\'absence de résumés garde le flux sur votre appareil. Les fichiers copiés dans un dossier synchronisé suivent les réglages de ce service. La fonction Voice Live décrite dans les notes de la version 0.36.0 (et dans la section Voice Live du README) est optionnelle et utilise une clé d\'API Gemini que vous fournissez. Selon les notes de la version 0.36.0, l\'audio du microphone et les réponses d\'outils autorisées sont envoyés à Google pendant les sessions Voice actives ; PromptQuorum ne l\'a pas examiné.',
           'D\'après la page de sécurité, les fichiers Markdown sont écrits avec des droits réservés au propriétaire, et le code est public sous licence MIT : le flux de données peut donc être audité. L\'éditeur précise que le traitement local n\'est pas une certification de conformité ; le consentement à l\'enregistrement et la conservation restent de votre responsabilité.',
         ],
       },
@@ -907,7 +907,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Minutes transcrit-il sur mon ordinateur ou dans le cloud ?',
-            a: 'Selon le fabricant, la transcription s’exécute sur votre ordinateur avec whisper.cpp, l’application Mac signée embarque aussi un plugin vocal Parakeet, et les étiquettes de locuteurs proviennent de modèles de diarisation locaux. L’installation télécharge les modèles vocaux. PromptQuorum n’a pas testé la précision ni mesuré la vitesse.',
+            a: 'Selon le fabricant, la transcription s’exécute sur votre ordinateur avec whisper.cpp, l’application Mac signée embarque aussi un plugin vocal Parakeet (optionnel, expérimental), et les étiquettes de locuteurs proviennent de modèles de diarisation locaux. L’installation télécharge les modèles vocaux. PromptQuorum n’a pas testé la précision ni mesuré la vitesse.',
           },
           {
             q: 'Puis-je utiliser un modèle local plutôt qu’un assistant cloud ?',
@@ -919,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Minutes transcrit-il le japonais, le coréen ou l\'allemand ?',
-            a: 'Selon le guide d\'installation, `minutes record --language` accepte un code de langue ISO 639-1 (ja pour le japonais, ko pour le coréen, de pour l\'allemand), et le moteur Parakeet est décrit comme un modèle multilingue plus récent pour l\'anglais, le français, l\'espagnol et d\'autres langues européennes. Les documents lus par PromptQuorum ne publient pas de chiffre de précision pour le japonais, le coréen ou l\'allemand, et PromptQuorum n\'a pas testé de langue.',
+            a: 'Selon le guide des fonctions, `minutes record --language` accepte un code de langue ISO 639-1 (ja pour le japonais, ko pour le coréen, de pour l\'allemand), et le guide d\'installation décrit le moteur Parakeet comme un modèle multilingue plus récent pour l\'anglais, le français, l\'espagnol et d\'autres langues européennes, optionnel et expérimental. Les documents lus par PromptQuorum ne publient pas de chiffre de précision pour le japonais, le coréen ou l\'allemand, et PromptQuorum n\'a pas testé de langue.',
           },
           {
             q: 'Minutes figure-t-il dans le répertoire de connecteurs de Claude ?',
@@ -998,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Minutes es una aplicación con licencia MIT que graba y transcribe reuniones, notas de voz y dictado en Markdown para clientes MCP.** Según su README (leído el 23 de diciembre de 2026), todo se ejecuta en tu ordenador, sin nivel de pago. PromptQuorum no la ha probado.',
+      '**Minutes es una app MIT que graba y transcribe reuniones, notas de voz y dictado en Markdown para clientes MCP.** Según su README (leído el 23 de diciembre de 2026), grabación, transcripción y almacenamiento se ejecutan en tu ordenador, sin nivel de pago. PromptQuorum no la probó.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Minutes y para quién es?',
@@ -1058,7 +1058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'La página de privacidad del desarrollador (con fecha del 23 de marzo de 2026) dice que no hay telemetría, informes de fallos ni cuenta, mientras que su página de seguridad añade que la instalación y las actualizaciones pueden descargar modelos y software. El README y las notas de la versión 0.36.0 describen además la función opcional Voice Live en macOS, que usa tu propia clave de API de Gemini; la página de privacidad no la menciona. PromptQuorum no inspeccionó el tráfico de red y no puede confirmar estas afirmaciones más allá de lo que escribe el desarrollador.',
+            text: 'La página de privacidad del desarrollador (con fecha del 23 de marzo de 2026) dice que no hay telemetría, informes de fallos ni cuenta, mientras que su página de seguridad añade que la instalación y las actualizaciones pueden descargar modelos y software. Las notas de la versión 0.36.0 (y la sección Voice Live del README) describen además la función opcional Voice Live en macOS, que usa tu propia clave de API de Gemini; la página de privacidad no la menciona. Según las notas de la versión 0.36.0, el audio del micrófono y las respuestas de herramientas autorizadas van a Google durante las sesiones Voice activas; PromptQuorum no lo examinó. PromptQuorum no inspeccionó el tráfico de red y no puede confirmar estas afirmaciones más allá de lo que escribe el desarrollador.',
           },
         ],
       },
@@ -1103,7 +1103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Elemento': 'Windows', 'Dato indicado': 'x64; EXE de instalación o ZIP' },
           { 'Elemento': 'Linux', 'Dato indicado': 'CLI x64; glibc 2.36+' },
           { 'Elemento': 'Servidor MCP', 'Dato indicado': 'Node.js 22 recomendado' },
-          { 'Elemento': 'Modelos de voz', 'Dato indicado': 'Whisper; Parakeet en Apple Silicon' },
+          { 'Elemento': 'Modelos de voz', 'Dato indicado': 'Whisper; Parakeet en Apple Silicon (opcional, experimental)' },
           { 'Elemento': 'Memoria y GPU', 'Dato indicado': 'No publicado' },
         ],
         note: 'El programa de Linux ya compilado necesita glibc 2.36 o superior y las bibliotecas ALSA y PipeWire; el README menciona Debian 12 y Ubuntu 24.04 o una distribución compatible. Según la guía de instalación, los binarios de macOS activan Metal, mientras que las compilaciones con CUDA, ROCm y Vulkan son opcionales y experimentales. Para la aplicación de escritorio, la guía de instalación menciona macOS 15.',
@@ -1116,12 +1116,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Captura: graba reuniones y llamadas desde el micrófono y el audio del sistema, importa notas de voz (por ejemplo desde un teléfono mediante una carpeta sincronizada) o dicta manteniendo pulsada una tecla.',
-          'Transcripción: se ejecuta en tu equipo con whisper.cpp; la aplicación firmada para Mac incluye además un plugin de voz Parakeet, y las etiquetas de hablante salen de modelos de diarización locales.',
+          'Transcripción: se ejecuta en tu equipo con whisper.cpp; la aplicación firmada para Mac incluye además un plugin de voz Parakeet (opcional y experimental según la guía de instalación), y las etiquetas de hablante salen de modelos de diarización locales.',
           'Salida: cada conversación se convierte en un archivo Markdown con cabecera YAML que lista título, fecha, duración, decisiones y tareas, y funciona con Obsidian, Logseq, grep y cualquier herramienta de Markdown.',
           'Dictado: mantén pulsada una tecla y habla; en Mac el texto se escribe en el cursor, en Windows y Linux va al portapapeles, y cada dictado se guarda también como archivo Markdown. Según el sitio web, unas reglas en tu dispositivo gestionan las autocorrecciones y los comandos de voz. Según la guía de instalación, el atajo de dictado nativo sigue siendo solo para macOS por ahora.',
           'Recall: un panel de la aplicación de escritorio donde haces preguntas sobre tus grabaciones; las notas de la versión 0.34.0 añaden hasta cuatro pestañas de conversación separadas.',
           'Llamadas en directo: las notas de la versión 0.46.0 describen el etiquetado de hablantes durante la transcripción en directo, y las de la serie 0.41.x describen un Live Meeting Doc.',
-          'Voice Live: el README y las notas de la versión 0.36.0 describen una función experimental y opcional de macOS, desactivada de forma predeterminada, que exige un consentimiento en el primer arranque y tu propia clave de API de Gemini.',
+          'Voice Live: las notas de la versión 0.36.0 (y la sección Voice Live del README) describen una función experimental y opcional de macOS, desactivada de forma predeterminada, que exige un consentimiento en el primer arranque y tu propia clave de API de Gemini; según esas notas, el audio del micrófono va a Google durante las sesiones Voice activas.',
           'Agentes: un servidor MCP, una herramienta de línea de comandos, un SDK de TypeScript y un plugin de Claude Code permiten que Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi y otros clientes busquen en reuniones, notas y dictados y sigan una transcripción en directo.',
           'Consentimiento y privacidad: el README cita recordatorios de consentimiento, confirmación y marcas de procedencia, y dice que las reuniones sensibles se guardan sin audio y con acceso restringido por defecto.',
           'Demo: un comando de ejemplo añade reuniones de muestra para probar la conexión con un agente sin micrófono.',
@@ -1131,9 +1131,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidad y flujo de datos',
         content: [
-          '**Según el desarrollador, la captura, la transcripción, las etiquetas de hablante y el almacenamiento se ejecutan en tu equipo, y el texto solo sale de él cuando envías contexto autorizado a un asistente o resumidor en la nube; PromptQuorum no inspeccionó el tráfico de red y no puede confirmarlo.**',
+          '**Según el desarrollador, la captura, la transcripción, las etiquetas de hablante y el almacenamiento se ejecutan en tu equipo, y el texto solo sale de él cuando envías contexto autorizado a un asistente o resumidor en la nube (salvo Voice Live); PromptQuorum no inspeccionó el tráfico de red y no puede confirmarlo.**',
           'La página de privacidad, fechada el 23 de marzo de 2026, dice que Minutes no tiene analítica, ni telemetría, ni informes de fallos, ni cuenta, y que no opera ningún servidor propio. La página de seguridad añade que la configuración y las actualizaciones pueden descargar modelos y software, y que el sitio web cuenta las visitas con Cloudflare Web Analytics, aparte de la aplicación de escritorio. PromptQuorum no comprobó cómo se comporta el canal de actualizaciones en la versión actual.',
-          'Si conectas un asistente en la nube o una herramienta de resúmenes, el contexto que autorizas se envía a ese proveedor según sus condiciones; según el desarrollador, un modelo local o prescindir de los resúmenes mantiene el flujo en tu dispositivo. Los archivos que copias a una carpeta sincronizada siguen los ajustes de ese servicio. La función Voice Live descrita en el README y en las notas de la versión 0.36.0 es opcional y usa una clave de API de Gemini que aportas tú; PromptQuorum no examinó qué envía a Google.',
+          'Si conectas un asistente en la nube o una herramienta de resúmenes, el contexto que autorizas se envía a ese proveedor según sus condiciones; según el desarrollador, un modelo local o prescindir de los resúmenes mantiene el flujo en tu dispositivo. Los archivos que copias a una carpeta sincronizada siguen los ajustes de ese servicio. La función Voice Live descrita en las notas de la versión 0.36.0 (y en la sección Voice Live del README) es opcional y usa una clave de API de Gemini que aportas tú. Según las notas de la versión 0.36.0, el audio del micrófono y las respuestas de herramientas autorizadas van a Google durante las sesiones Voice activas; PromptQuorum no lo examinó.',
           'Según la página de seguridad, los archivos Markdown se escriben con permisos solo para el propietario, y el código es público con licencia MIT, así que el flujo de datos se puede auditar. El desarrollador afirma que el procesamiento local no es una certificación de cumplimiento; el consentimiento para grabar y la conservación siguen siendo responsabilidad tuya.',
         ],
       },
@@ -1225,7 +1225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Minutes transcribe en mi equipo o en la nube?',
-            a: 'Según el fabricante, la transcripción se ejecuta en tu equipo con whisper.cpp, la aplicación firmada para Mac incluye además un plugin de voz Parakeet, y las etiquetas de hablante salen de modelos de diarización en el dispositivo. La configuración inicial descarga los modelos de voz. PromptQuorum no probó la precisión ni midió la velocidad.',
+            a: 'Según el fabricante, la transcripción se ejecuta en tu equipo con whisper.cpp, la aplicación firmada para Mac incluye además un plugin de voz Parakeet (opcional, experimental), y las etiquetas de hablante salen de modelos de diarización en el dispositivo. La configuración inicial descarga los modelos de voz. PromptQuorum no probó la precisión ni midió la velocidad.',
           },
           {
             q: '¿Puedo usar un modelo local en lugar de un asistente en la nube?',
@@ -1237,7 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Minutes transcribe japonés, coreano o alemán?',
-            a: 'Según la guía de instalación, `minutes record --language` acepta un código de idioma ISO 639-1 (ja para japonés, ko para coreano, de para alemán), y el motor Parakeet se describe como un modelo multilingüe más reciente para inglés, francés, español y otros idiomas europeos. Los documentos que leyó PromptQuorum no publican cifras de precisión para japonés, coreano o alemán, y PromptQuorum no realizó pruebas de idiomas.',
+            a: 'Según la guía de funciones, `minutes record --language` acepta un código de idioma ISO 639-1 (ja para japonés, ko para coreano, de para alemán), y la guía de instalación describe el motor Parakeet como un modelo multilingüe más reciente para inglés, francés, español y otros idiomas europeos, opcional y experimental. Los documentos que leyó PromptQuorum no publican cifras de precisión para japonés, coreano o alemán, y PromptQuorum no realizó pruebas de idiomas.',
           },
           {
             q: '¿Está Minutes en el directorio de conectores de Claude?',
@@ -1316,7 +1316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**O Minutes é um aplicativo com licença MIT que grava e transcreve reuniões, notas de voz e ditado em arquivos Markdown para clientes MCP.** Segundo o README (lido em 23 de dezembro de 2026), tudo roda no seu computador, sem plano pago. A PromptQuorum não o testou.',
+      '**O Minutes é um app MIT que grava e transcreve reuniões, notas de voz e ditado em Markdown para clientes MCP.** Segundo o README (lido em 23 de dezembro de 2026), gravação, transcrição e armazenamento rodam no seu computador, sem plano pago. A PromptQuorum não o testou.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Minutes e para quem ele serve?',
@@ -1376,7 +1376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'A página de privacidade do desenvolvedor (datada de 23 de março de 2026) diz que o app não tem telemetria, relatórios de falhas ou conta, enquanto a página de segurança acrescenta que a instalação e as atualizações podem baixar modelos e software. O README e as notas da versão 0.36.0 descrevem ainda a função opcional Voice Live no macOS, que usa a sua própria chave de API do Gemini; a página de privacidade não a menciona. A PromptQuorum não inspecionou o tráfego de rede e não pode confirmar essas afirmações além do que o desenvolvedor escreve.',
+            text: 'A página de privacidade do desenvolvedor (datada de 23 de março de 2026) diz que o app não tem telemetria, relatórios de falhas ou conta, enquanto a página de segurança acrescenta que a instalação e as atualizações podem baixar modelos e software. As notas da versão 0.36.0 (e a seção Voice Live do README) descrevem ainda a função opcional Voice Live no macOS, que usa a sua própria chave de API do Gemini; a página de privacidade não a menciona. Segundo as notas da versão 0.36.0, o áudio do microfone e as respostas de ferramentas autorizadas vão para o Google durante as sessões Voice ativas; a PromptQuorum não examinou isso. A PromptQuorum não inspecionou o tráfego de rede e não pode confirmar essas afirmações além do que o desenvolvedor escreve.',
           },
         ],
       },
@@ -1421,7 +1421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'Windows', 'Valor informado': 'x64; EXE de instalação ou ZIP' },
           { 'Item': 'Linux', 'Valor informado': 'CLI x64; glibc 2.36+' },
           { 'Item': 'Servidor MCP', 'Valor informado': 'Node.js 22 recomendado' },
-          { 'Item': 'Modelos de voz', 'Valor informado': 'Whisper; Parakeet no Apple Silicon' },
+          { 'Item': 'Modelos de voz', 'Valor informado': 'Whisper; Parakeet no Apple Silicon (opcional, experimental)' },
           { 'Item': 'Memória e GPU', 'Valor informado': 'Não publicado' },
         ],
         note: 'O programa de Linux já compilado exige glibc 2.36 ou mais recente e as bibliotecas ALSA e PipeWire; o README cita Debian 12 e Ubuntu 24.04 ou uma distribuição compatível. Segundo o guia de instalação, os binários do macOS ativam o Metal, enquanto as versões com CUDA, ROCm e Vulkan são opcionais e experimentais. Para o aplicativo de desktop, o guia de instalação cita o macOS 15.',
@@ -1434,12 +1434,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Captura: grave reuniões e chamadas pelo microfone e pelo áudio do sistema, importe memos de voz (por exemplo, do celular por uma pasta sincronizada) ou dite segurando uma tecla.',
-          'Transcrição: roda no seu computador com o whisper.cpp; o aplicativo assinado para Mac também traz um plugin de voz Parakeet, e os rótulos de falante vêm de modelos locais de diarização.',
+          'Transcrição: roda no seu computador com o whisper.cpp; o aplicativo assinado para Mac também traz um plugin de voz Parakeet (opcional e experimental segundo o guia de instalação), e os rótulos de falante vêm de modelos locais de diarização.',
           'Saída: cada conversa vira um arquivo Markdown com cabeçalho YAML listando título, data, duração, decisões e tarefas, que funciona com Obsidian, Logseq, grep e qualquer ferramenta de Markdown.',
           'Ditado: segure uma tecla e fale; no Mac o texto é digitado no cursor, no Windows e no Linux ele vai para a área de transferência, e cada ditado também é salvo como arquivo Markdown. Segundo o site, regras no seu dispositivo tratam autocorreções e comandos de voz. Segundo o guia de instalação, o atalho nativo de ditado continua exclusivo do macOS por enquanto.',
           'Recall: um painel do aplicativo de desktop onde você faz perguntas sobre suas gravações; as notas da versão 0.34.0 acrescentam até quatro abas de conversa separadas.',
           'Chamadas ao vivo: as notas da versão 0.46.0 descrevem a identificação de falantes durante a transcrição ao vivo, e as da série 0.41.x descrevem um Live Meeting Doc.',
-          'Voice Live: o README e as notas da versão 0.36.0 descrevem uma função experimental e opcional do macOS, desativada por padrão, que exige um consentimento na primeira execução e a sua própria chave de API do Gemini.',
+          'Voice Live: as notas da versão 0.36.0 (e a seção Voice Live do README) descrevem uma função experimental e opcional do macOS, desativada por padrão, que exige um consentimento na primeira execução e a sua própria chave de API do Gemini; segundo essas notas, o áudio do microfone vai para o Google durante as sessões Voice ativas.',
           'Agentes: um servidor MCP, uma ferramenta de linha de comando, um SDK TypeScript e um plugin do Claude Code permitem que Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi e outros clientes pesquisem reuniões, memos e ditados e acompanhem uma transcrição ao vivo.',
           'Consentimento e privacidade: o README cita lembretes de consentimento, confirmação e marcadores de procedência, e diz que reuniões sensíveis são salvas sem áudio e com acesso restrito por padrão.',
           'Demonstração: um comando de exemplo adiciona reuniões de amostra para você testar a conexão com um agente sem microfone.',
@@ -1449,9 +1449,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidade e fluxo de dados',
         content: [
-          '**Segundo o desenvolvedor, a captura, a transcrição, os rótulos de falante e o armazenamento rodam no seu computador, e o texto só sai dele quando você envia contexto autorizado a um assistente ou resumidor na nuvem; a PromptQuorum não inspecionou o tráfego de rede e não pode confirmar isso.**',
+          '**Segundo o desenvolvedor, a captura, a transcrição, os rótulos de falante e o armazenamento rodam no seu computador, e o texto só sai dele quando você envia contexto autorizado a um assistente ou resumidor na nuvem (exceto o Voice Live); a PromptQuorum não inspecionou o tráfego de rede e não pode confirmar isso.**',
           'A página de privacidade, de 23 de março de 2026, diz que o Minutes não tem análise de uso, telemetria, relatórios de falhas nem conta, e que não opera servidor próprio. A página de segurança acrescenta que a configuração e as atualizações podem baixar modelos e software, e que o site conta visitas com o Cloudflare Web Analytics, separado do aplicativo de desktop. A PromptQuorum não verificou como o canal de atualizações se comporta na versão atual.',
-          'Se você conectar um assistente na nuvem ou uma ferramenta de resumo, o contexto que você autoriza é enviado a esse provedor conforme os termos dele; segundo o desenvolvedor, um modelo local ou dispensar os resumos mantém o fluxo no seu dispositivo. Arquivos copiados para uma pasta sincronizada seguem as configurações desse serviço. A função Voice Live descrita no README e nas notas da versão 0.36.0 é opcional e usa uma chave de API do Gemini fornecida por você; a PromptQuorum não examinou o que ela envia ao Google.',
+          'Se você conectar um assistente na nuvem ou uma ferramenta de resumo, o contexto que você autoriza é enviado a esse provedor conforme os termos dele; segundo o desenvolvedor, um modelo local ou dispensar os resumos mantém o fluxo no seu dispositivo. Arquivos copiados para uma pasta sincronizada seguem as configurações desse serviço. A função Voice Live descrita nas notas da versão 0.36.0 (e na seção Voice Live do README) é opcional e usa uma chave de API do Gemini fornecida por você. Segundo as notas da versão 0.36.0, o áudio do microfone e as respostas de ferramentas autorizadas vão para o Google durante as sessões Voice ativas; a PromptQuorum não examinou isso.',
           'Segundo a página de segurança, os arquivos Markdown são gravados com permissões só para o proprietário, e o código é público com licença MIT, então o fluxo de dados pode ser auditado. O desenvolvedor afirma que o processamento local não é uma certificação de conformidade; o consentimento para gravar e a retenção continuam sendo responsabilidade sua.',
         ],
       },
@@ -1543,7 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Minutes transcreve no meu computador ou na nuvem?',
-            a: 'Segundo o fabricante, a transcrição roda no seu computador com o whisper.cpp, o aplicativo assinado para Mac também traz um plugin de voz Parakeet, e os rótulos de falante vêm de modelos de diarização no dispositivo. A configuração inicial baixa os modelos de voz. A PromptQuorum não testou a precisão nem mediu a velocidade.',
+            a: 'Segundo o fabricante, a transcrição roda no seu computador com o whisper.cpp, o aplicativo assinado para Mac também traz um plugin de voz Parakeet (opcional, experimental), e os rótulos de falante vêm de modelos de diarização no dispositivo. A configuração inicial baixa os modelos de voz. A PromptQuorum não testou a precisão nem mediu a velocidade.',
           },
           {
             q: 'Posso usar um modelo local em vez de um assistente em nuvem?',
@@ -1555,7 +1555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Minutes transcreve japonês, coreano ou alemão?',
-            a: 'Segundo o guia de instalação, `minutes record --language` aceita um código de idioma ISO 639-1 (ja para japonês, ko para coreano, de para alemão), e o mecanismo Parakeet é descrito como um modelo multilíngue mais recente para inglês, francês, espanhol e outros idiomas europeus. Os documentos lidos pela PromptQuorum não publicam números de precisão para japonês, coreano ou alemão, e a PromptQuorum não fez testes de idiomas.',
+            a: 'Segundo o guia de funções, `minutes record --language` aceita um código de idioma ISO 639-1 (ja para japonês, ko para coreano, de para alemão), e o guia de instalação descreve o mecanismo Parakeet como um modelo multilíngue mais recente para inglês, francês, espanhol e outros idiomas europeus, opcional e experimental. Os documentos lidos pela PromptQuorum não publicam números de precisão para japonês, coreano ou alemão, e a PromptQuorum não fez testes de idiomas.',
           },
           {
             q: 'O Minutes está no diretório de conectores do Claude?',
@@ -1694,7 +1694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: '開発元のプライバシーページ（2026年3月23日付）は、テレメトリー、クラッシュレポート、アカウントがないと述べています。一方セキュリティページは、セットアップや更新でモデルやソフトウェアをダウンロードする場合があると補足しています。READMEとバージョン0.36.0のリリースノートは、自分のGemini APIキーを使うmacOS向けのオプション機能Voice Liveも説明していますが、プライバシーページには記載がありません。PromptQuorumはネットワーク通信を調べていないため、開発元の記述以上にこれらの主張は確認できません。',
+            text: '開発元のプライバシーページ（2026年3月23日付）は、テレメトリー、クラッシュレポート、アカウントがないと述べています。一方セキュリティページは、セットアップや更新でモデルやソフトウェアをダウンロードする場合があると補足しています。バージョン0.36.0のリリースノート（とREADMEのVoice Liveの節）は、自分のGemini APIキーを使うmacOS向けのオプション機能Voice Liveも説明していますが、プライバシーページには記載がありません。0.36.0のリリースノートによると、Voiceセッション中はマイク音声と許可したツール照会の回答がGoogleに送られます。PromptQuorumはこれを確認していません。PromptQuorumはネットワーク通信を調べていないため、開発元の記述以上にこれらの主張は確認できません。',
           },
         ],
       },
@@ -1739,7 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'Windows', '記載された内容': 'x64、セットアップEXEまたはZIP' },
           { '項目': 'Linux', '記載された内容': 'x64のCLI、glibc 2.36以降' },
           { '項目': 'MCPサーバー', '記載された内容': 'Node.js 22を推奨' },
-          { '項目': '音声モデル', '記載された内容': 'Whisper、Apple SiliconではParakeet' },
+          { '項目': '音声モデル', '記載された内容': 'Whisper、Apple SiliconではParakeet（任意・実験的）' },
           { '項目': 'メモリとGPU', '記載された内容': '記載なし' },
         ],
         note: 'ビルド済みのLinuxバイナリにはglibc 2.36以降とALSA、PipeWireのライブラリが必要です。READMEはDebian 12、Ubuntu 24.04、または互換のディストリビューションを挙げています。インストールガイドによると、macOSのリリースバイナリはMetalを有効にしており、CUDA、ROCm、Vulkanのビルドは任意で実験的です。デスクトップアプリについてインストールガイドが挙げているのはmacOS 15です。',
@@ -1752,12 +1752,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '録音：マイクとシステム音声から会議や通話を録音するか、ボイスメモ（たとえばスマートフォンから同期フォルダ経由）を取り込むか、キーを押し続けて音声入力します。',
-          '文字起こし：whisper.cppでパソコン上で動きます。署名済みのMacデスクトップアプリはParakeet音声プラグインも同梱し、話者ラベルはローカルの話者分離モデルによります。',
+          '文字起こし：whisper.cppでパソコン上で動きます。署名済みのMacデスクトップアプリはParakeet音声プラグイン（インストールガイドによると任意・実験的）も同梱し、話者ラベルはローカルの話者分離モデルによります。',
           '出力：会話ごとに、タイトル、日付、長さ、決定事項、アクションアイテムを含むYAMLフロントマター付きのMarkdownファイルが1つできます。Obsidian、Logseq、grep、任意のMarkdownツールで扱えます。',
           '音声入力：キーを押し続けて話します。Macではカーソル位置に入力され、WindowsとLinuxではクリップボードに入り、すべての音声入力はMarkdownファイルとしても保存されます。公式サイトによると、言い直しや音声コマンドは端末上のルールで処理されます。インストールガイドによると、ネイティブの音声入力ホットキーは当面macOSのみです。',
           'Recall：録音について質問できるデスクトップアプリのパネルです。0.34.0のノートでは、最大4つの会話タブが加わりました。',
           'ライブ通話：0.46.0のリリースノートは、ライブ文字起こし中の話者ラベル付けを説明し、0.41.xのノートはLive Meeting Docを説明しています。',
-          'Voice Live：READMEと0.36.0のノートは、初回起動時の同意と自分のGemini APIキーが必要で、既定ではオフになっている実験的なmacOSのオプション機能を説明しています。',
+          'Voice Live：0.36.0のリリースノート（とREADMEのVoice Liveの節）は、初回起動時の同意と自分のGemini APIキーが必要で、既定ではオフになっている実験的なmacOSのオプション機能を説明しています。同ノートによると、Voiceセッション中はマイク音声がGoogleに送られます。',
           'エージェント：MCPサーバー、コマンドラインツール、TypeScript SDK、Claude Codeプラグインにより、Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Piなどが会議、メモ、音声入力を検索し、ライブの文字起こしを追えます。',
           '同意とプライバシー：READMEは同意リマインダー、確認、出所マーカーを挙げ、機密性の高い会議は音声なしで保存され、既定で制限されると述べています。',
           'デモ：サンプルコマンドでサンプル会議を追加でき、マイクなしでエージェント連携を試せます。',
@@ -1767,9 +1767,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'プライバシーとデータの流れ',
         content: [
-          '**開発元によると、録音・文字起こし・話者ラベル・保存はパソコン上で動き、テキストが外に出るのは、許可した文脈をクラウドのアシスタントや要約ツールに送るときだけです。PromptQuorumはネットワーク通信を調べておらず、確認できません。**',
+          '**開発元によると、録音・文字起こし・話者ラベル・保存はパソコン上で動き、テキストが外に出るのは、許可した文脈をクラウドのアシスタントや要約ツールに送るときだけです（Voice Liveを除く）。PromptQuorumはネットワーク通信を調べておらず、確認できません。**',
           '2026年3月23日付のプライバシーページは、Minutesに利用分析、テレメトリー、クラッシュレポート、アカウントはなく、独自のサーバーも運用していないと述べています。セキュリティページは、セットアップや更新でモデルやソフトウェアをダウンロードする場合があること、公式サイトはデスクトップアプリとは別にCloudflare Web Analyticsで訪問数を数えていることを補足しています。PromptQuorumは、現行バージョンで更新フィードがどう動くかは確認していません。',
-          'クラウドのアシスタントや要約ツールを接続すると、許可した文脈がそのプロバイダーの規約のもとで送られます。開発元によると、ローカルモデルを使うか要約を使わなければ、処理は端末内にとどまります。同期フォルダにコピーしたファイルは、そのサービスの設定に従います。READMEと0.36.0のノートが説明するVoice Liveはオプション機能で、自分で用意したGemini APIキーを使います。Googleに何が送られるかは、PromptQuorumは調べていません。',
+          'クラウドのアシスタントや要約ツールを接続すると、許可した文脈がそのプロバイダーの規約のもとで送られます。開発元によると、ローカルモデルを使うか要約を使わなければ、処理は端末内にとどまります。同期フォルダにコピーしたファイルは、そのサービスの設定に従います。0.36.0のリリースノート（とREADMEのVoice Liveの節）が説明するVoice Liveはオプション機能で、自分で用意したGemini APIキーを使います。0.36.0のリリースノートによると、Voiceセッション中はマイク音声と許可したツール照会の回答がGoogleに送られます。PromptQuorumはこれを確認していません。',
           'セキュリティページによると、Markdownファイルは所有者のみの権限で書き込まれます。コードはMITライセンスで公開されているため、データの流れを監査できます。開発元は、ローカル処理はコンプライアンス認証ではないと述べており、録音の同意と保存期間は利用者の責任です。',
         ],
       },
@@ -1861,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Minutesの文字起こしはパソコン上ですか、クラウドですか？',
-            a: 'メーカーによると、文字起こしはwhisper.cppでパソコン上で動作し、署名済みのMacデスクトップアプリはParakeet音声プラグインも同梱し、話者ラベルはデバイス上の話者分離モデルによります。セットアップ時に音声モデルがダウンロードされます。PromptQuorumは精度のテストも速度の測定も行っていません。',
+            a: 'メーカーによると、文字起こしはwhisper.cppでパソコン上で動作し、署名済みのMacデスクトップアプリはParakeet音声プラグイン（任意・実験的）も同梱し、話者ラベルはデバイス上の話者分離モデルによります。セットアップ時に音声モデルがダウンロードされます。PromptQuorumは精度のテストも速度の測定も行っていません。',
           },
           {
             q: 'クラウドアシスタントの代わりにローカルモデルを使えますか？',
@@ -1873,7 +1873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Minutesは日本語、韓国語、ドイツ語を文字起こしできますか？',
-            a: 'インストールガイドによると、`minutes record --language`にはISO 639-1の言語コードを指定できます（日本語はja、韓国語はko、ドイツ語はde）。Parakeetエンジンは、英語、フランス語、スペイン語などヨーロッパ言語に対応する新しい多言語モデルとされています。PromptQuorumが読んだ文書には日本語、韓国語、ドイツ語の精度は載っておらず、PromptQuorumは言語ごとの検証を行っていません。',
+            a: '機能ガイドによると、`minutes record --language`にはISO 639-1の言語コードを指定できます（日本語はja、韓国語はko、ドイツ語はde）。インストールガイドはParakeetエンジンを、英語、フランス語、スペイン語などヨーロッパ言語に対応する新しい多言語モデルで、オプトインの実験的な機能と説明しています。PromptQuorumが読んだ文書には日本語、韓国語、ドイツ語の精度は載っておらず、PromptQuorumは言語ごとの検証を行っていません。',
           },
           {
             q: 'MinutesはClaudeのコネクタディレクトリに載っていますか？',
@@ -1928,10 +1928,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-23',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/minutes-review-hero-zh.webp',
-    title: 'Minutes 解读：把会议、语音备忘和听写变成 AI 智能体记忆的免费开源应用',
-    seoTitle: 'Minutes 解读：面向 AI 智能体的免费对话记忆',
+    title: 'Minutes 点评：把会议、语音备忘和听写变成 AI 智能体记忆的免费开源应用',
+    seoTitle: 'Minutes 点评：面向 AI 智能体的免费对话记忆',
     intro:
-      'Minutes 0.46.0 是一款采用 MIT 许可证的应用，可录制并转写会议、语音备忘和听写内容，并把每一条保存为 Markdown 文件。根据其 README，它没有付费层级，录音、转写和存储都在你自己的电脑上进行；你连接的云端助手有各自的登录或密钥。Claude Code、Codex、Cursor 或任何其他 MCP 客户端都可以检索这些文件，并指出答案来自哪个文件。本解读基于官方网站以及 GitHub 仓库（含安装指南和版本说明），读取于 2026 年 12 月 23 日。PromptQuorum 没有亲自试用这款应用。',
+      'Minutes 0.46.0 是一款采用 MIT 许可证的应用，可录制并转写会议、语音备忘和听写内容，并把每一条保存为 Markdown 文件。根据其 README，它没有付费层级，录音、转写和存储都在你自己的电脑上进行；你连接的云端助手有各自的登录或密钥。Claude Code、Codex、Cursor 或任何其他 MCP 客户端都可以检索这些文件，并指出答案来自哪个文件。本点评基于官方网站以及 GitHub 仓库（含安装指南和版本说明），读取于 2026 年 12 月 23 日。PromptQuorum 没有亲自试用这款应用。',
     metaDescription:
       'Minutes 是免费的 MIT 开源应用，把会议、语音备忘和听写保存为 Markdown 文件，供 Claude、Codex 等 MCP 客户端检索。内容来自官方来源，未经实测。',
     twitterDescription:
@@ -1941,9 +1941,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     readTime: '阅读约7分钟',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'Minutes 解读',
+    primaryTerm: 'Minutes 点评',
     targetKeywords: [
-      'Minutes 解读',
+      'Minutes 点评',
       '支持 MCP 的本地会议纪要',
       '开源会议转写 Mac',
       '保存为 Markdown 的听写应用',
@@ -2012,7 +2012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: '开发者的隐私页面（日期为 2026 年 3 月 23 日）称没有遥测、崩溃报告和账号，而其安全页面补充说，安装设置和更新可能会下载模型和软件。README 和 0.36.0 版本说明还描述了 macOS 上可选的 Voice Live 功能，需要你自己的 Gemini API 密钥；隐私页面没有提到它。PromptQuorum 没有检查网络流量，除开发者所写之外，无法确认这些说法。',
+            text: '开发者的隐私页面（日期为 2026 年 3 月 23 日）称没有遥测、崩溃报告和账号，而其安全页面补充说，安装设置和更新可能会下载模型和软件。0.36.0 版本说明（以及 README 的 Voice Live 部分）还描述了 macOS 上可选的 Voice Live 功能，需要你自己的 Gemini API 密钥；隐私页面没有提到它。据 0.36.0 版本说明，Voice 会话期间，麦克风音频和已授权的工具查询结果会发送给 Google；PromptQuorum 没有检查这一点。PromptQuorum 没有检查网络流量，除开发者所写之外，无法确认这些说法。',
           },
         ],
       },
@@ -2057,7 +2057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '项目': 'Windows', '文档所述': 'x64；安装 EXE 或 ZIP' },
           { '项目': 'Linux', '文档所述': 'x64 CLI；glibc 2.36+' },
           { '项目': 'MCP 服务器', '文档所述': '推荐 Node.js 22' },
-          { '项目': '语音模型', '文档所述': 'Whisper；Apple Silicon 上有 Parakeet' },
+          { '项目': '语音模型', '文档所述': 'Whisper；Apple Silicon 上有 Parakeet（可选，实验性）' },
           { '项目': '内存和 GPU', '文档所述': '未公布' },
         ],
         note: '预编译的 Linux 程序需要 glibc 2.36 或更新版本，以及 ALSA 和 PipeWire 库；README 提到 Debian 12 和 Ubuntu 24.04 或兼容的发行版。据安装指南，macOS 发布版二进制启用了 Metal，而 CUDA、ROCm 和 Vulkan 构建是可选的实验性功能。安装指南为桌面应用提到的版本是 macOS 15。',
@@ -2070,12 +2070,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '采集：通过麦克风和系统音频录制会议和通话，导入语音备忘（例如通过同步文件夹从手机导入），或按住按键听写。',
-          '转写：使用 whisper.cpp 在你的电脑上运行；已签名的 Mac 桌面应用还内置 Parakeet 语音插件，说话人标注来自本地的说话人分离模型。',
+          '转写：使用 whisper.cpp 在你的电脑上运行；已签名的 Mac 桌面应用还内置 Parakeet 语音插件（据安装指南为可选、实验性），说话人标注来自本地的说话人分离模型。',
           '输出：每段对话生成一个 Markdown 文件，带有列出标题、日期、时长、决定事项和待办事项的 YAML 前置信息，可配合 Obsidian、Logseq、grep 和任何 Markdown 工具使用。',
           '听写：按住按键说话；Mac 上文字输入到光标处，Windows 和 Linux 上则进入剪贴板，每次听写还会另存为 Markdown 文件。据官网所述，自我纠正和语音指令由你设备上的规则处理。据安装指南，原生听写快捷键目前仍仅限 macOS。',
           'Recall：桌面应用中的面板，可对你的录音提问；0.34.0 的版本说明新增了最多四个独立的对话标签页。',
           '实时通话：0.46.0 的版本说明介绍了实时转写中的说话人标注，0.41.x 的版本说明则介绍了 Live Meeting Doc。',
-          'Voice Live：README 和 0.36.0 的版本说明描述了一项实验性、可选的 macOS 功能，默认关闭，需要在首次运行时同意隐私提示，并使用你自己的 Gemini API 密钥。',
+          'Voice Live：0.36.0 的版本说明（以及 README 的 Voice Live 部分）描述了一项实验性、可选的 macOS 功能，默认关闭，需要在首次运行时同意隐私提示，并使用你自己的 Gemini API 密钥；据该说明，Voice 会话期间麦克风音频会发送给 Google。',
           '智能体：MCP 服务器、命令行工具、TypeScript SDK 和 Claude Code 插件，让 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Pi 等客户端检索会议、备忘和听写内容，并跟踪实时转写。',
           '同意与隐私：README 列出同意提醒、确认和来源标记，并称敏感会议保存时不含音频，且默认受限访问。',
           '演示：一条示例命令会添加示例会议，让你不用麦克风就能试用智能体连接。',
@@ -2085,9 +2085,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '隐私与数据流向',
         content: [
-          '**据开发者称，录音、转写、说话人标注和存储都在你的电脑上进行，只有你把授权的上下文发送给云端助手或摘要工具时，文本才会离开电脑；PromptQuorum 没有检查网络流量，无法确认这一点。**',
+          '**据开发者称，录音、转写、说话人标注和存储都在你的电脑上进行，只有你把授权的上下文发送给云端助手或摘要工具时，文本才会离开电脑（Voice Live 除外）；PromptQuorum 没有检查网络流量，无法确认这一点。**',
           '日期为 2026 年 3 月 23 日的隐私页面称，Minutes 没有分析统计、遥测、崩溃报告和账号，也不运营自己的服务器。安全页面补充说，安装设置和更新可能会下载模型和软件，官网使用 Cloudflare Web Analytics 统计访问量，与桌面应用分开。PromptQuorum 没有核实更新源在当前版本中的行为。',
-          '如果你连接云端助手或摘要工具，你授权的上下文会按该服务商的条款发送给它；据开发者称，使用本地模型或不生成摘要，可让整个流程留在你的设备上。复制到同步文件夹的文件遵循该同步服务的设置。README 和 0.36.0 版本说明中的 Voice Live 是可选功能，使用你自己提供的 Gemini API 密钥；PromptQuorum 没有检查它会向 Google 发送什么。',
+          '如果你连接云端助手或摘要工具，你授权的上下文会按该服务商的条款发送给它；据开发者称，使用本地模型或不生成摘要，可让整个流程留在你的设备上。复制到同步文件夹的文件遵循该同步服务的设置。0.36.0 版本说明（以及 README 的 Voice Live 部分）中的 Voice Live 是可选功能，使用你自己提供的 Gemini API 密钥。据 0.36.0 版本说明，Voice 会话期间，麦克风音频和已授权的工具查询结果会发送给 Google；PromptQuorum 没有检查这一点。',
           '据安全页面所述，Markdown 文件以仅限所有者的权限写入，代码采用 MIT 许可证并公开，因此数据流向可以审计。开发者表示本地处理不等于合规认证；录音同意和数据保留仍由你负责。',
         ],
       },
@@ -2126,7 +2126,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Minutes 与替代方案对比',
         itemHeadings: true,
         content: [
-          '**Minutes 与会议纪要工具、听写应用和智能体记忆工具有所重叠；PromptQuorum 没有亲自对它们做对比。** 下列工具已收录在目录中，根据各自的解读来描述。',
+          '**Minutes 与会议纪要工具、听写应用和智能体记忆工具有所重叠；PromptQuorum 没有亲自对它们做对比。** 下列工具已收录在目录中，根据各自的点评来描述。',
         ],
         columns: ['工具', '来源所述'],
         rows: [
@@ -2179,7 +2179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Minutes 在我的电脑上转写，还是在云端转写？',
-            a: '据厂商称，转写通过 whisper.cpp 在你的电脑上运行，已签名的 Mac 桌面应用还内置 Parakeet 语音插件，说话人标签来自设备端的说话人分离模型。初次设置时会下载语音模型。PromptQuorum 没有测试准确率，也没有测量速度。',
+            a: '据厂商称，转写通过 whisper.cpp 在你的电脑上运行，已签名的 Mac 桌面应用还内置 Parakeet 语音插件（可选、实验性），说话人标签来自设备端的说话人分离模型。初次设置时会下载语音模型。PromptQuorum 没有测试准确率，也没有测量速度。',
           },
           {
             q: '我可以用本地模型代替云端助手吗？',
@@ -2191,7 +2191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Minutes 能转写日语、韩语或德语吗？',
-            a: '据安装指南，`minutes record --language` 接受 ISO 639-1 语言代码（日语为 ja，韩语为 ko，德语为 de），Parakeet 引擎被描述为支持英语、法语、西班牙语及更多欧洲语言的较新多语言模型。PromptQuorum 读到的文档没有公布日语、韩语或德语的准确度，PromptQuorum 也没有测试任何语言。',
+            a: '据功能指南，`minutes record --language` 接受 ISO 639-1 语言代码（日语为 ja，韩语为 ko，德语为 de），安装指南将 Parakeet 引擎描述为支持英语、法语、西班牙语及更多欧洲语言的较新多语言模型，需手动启用，属实验性功能。PromptQuorum 读到的文档没有公布日语、韩语或德语的准确度，PromptQuorum 也没有测试任何语言。',
           },
           {
             q: 'Minutes 在 Claude 的连接器目录中吗？',
@@ -2229,10 +2229,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[本地语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 文字转语音、语音转文字和语音智能体并列比较。',
-          '[Anarlog 解读](/zh/power-local-llm/anarlog-review) — 无机器人的开源会议笔记本。',
-          '[Meetily 解读](/zh/power-local-llm/meetily-review) — 适用于 Mac 和 Windows 的开源会议纪要工具。',
-          '[Screenpipe 解读](/zh/power-local-llm/screenpipe-review) — 由屏幕和音频采集构建的记忆层。',
-          '[Amical 解读](/zh/power-local-llm/amical-review) — 适用于 Mac 和 Windows 的免费开源听写应用。',
+          '[Anarlog 点评](/zh/power-local-llm/anarlog-review) — 无机器人的开源会议笔记本。',
+          '[Meetily 点评](/zh/power-local-llm/meetily-review) — 适用于 Mac 和 Windows 的开源会议纪要工具。',
+          '[Screenpipe 点评](/zh/power-local-llm/screenpipe-review) — 由屏幕和音频采集构建的记忆层。',
+          '[Amical 点评](/zh/power-local-llm/amical-review) — 适用于 Mac 和 Windows 的免费开源听写应用。',
           '[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。',
         ],
       },
@@ -2330,7 +2330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: '개발사의 개인정보 페이지(2026년 3월 23일자)는 원격 측정, 충돌 보고, 계정이 없다고 밝히지만, 보안 페이지는 설정과 업데이트 과정에서 모델과 소프트웨어를 내려받을 수 있다고 덧붙입니다. README와 0.36.0 릴리스 노트는 사용자의 Gemini API 키를 쓰는 macOS용 선택 기능 Voice Live도 설명하지만, 개인정보 페이지에는 언급이 없습니다. PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로 개발사가 쓴 내용 이상으로 이 주장들을 확인할 수 없습니다.',
+            text: '개발사의 개인정보 페이지(2026년 3월 23일자)는 원격 측정, 충돌 보고, 계정이 없다고 밝히지만, 보안 페이지는 설정과 업데이트 과정에서 모델과 소프트웨어를 내려받을 수 있다고 덧붙입니다. 0.36.0 릴리스 노트(와 README의 Voice Live 항목)는 사용자의 Gemini API 키를 쓰는 macOS용 선택 기능 Voice Live도 설명하지만, 개인정보 페이지에는 언급이 없습니다. 0.36.0 릴리스 노트에 따르면 Voice 세션이 활성화된 동안 마이크 오디오와 허용한 도구 조회 응답이 Google로 전송됩니다. PromptQuorum은 이를 확인하지 않았습니다. PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로 개발사가 쓴 내용 이상으로 이 주장들을 확인할 수 없습니다.',
           },
         ],
       },
@@ -2375,7 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': 'Windows', '명시된 내용': 'x64, 설치 EXE 또는 ZIP' },
           { '항목': 'Linux', '명시된 내용': 'x64 CLI, glibc 2.36+' },
           { '항목': 'MCP 서버', '명시된 내용': 'Node.js 22 권장' },
-          { '항목': '음성 모델', '명시된 내용': 'Whisper, Apple Silicon에서는 Parakeet' },
+          { '항목': '음성 모델', '명시된 내용': 'Whisper, Apple Silicon에서는 Parakeet (선택, 실험적)' },
           { '항목': '메모리와 GPU', '명시된 내용': '공개되지 않음' },
         ],
         note: '빌드된 Linux 바이너리에는 glibc 2.36 이상과 ALSA, PipeWire 라이브러리가 필요합니다. README는 Debian 12와 Ubuntu 24.04 또는 호환 배포판을 들고 있습니다. 설치 가이드에 따르면 macOS 릴리스 바이너리는 Metal을 켜 두며, CUDA, ROCm, Vulkan 빌드는 선택 사항이고 실험적입니다. 설치 가이드가 데스크톱 앱에 대해 언급하는 버전은 macOS 15입니다.',
@@ -2388,12 +2388,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '녹음: 마이크와 시스템 오디오로 회의와 통화를 녹음하거나, 음성 메모(예: 동기화 폴더를 통해 휴대폰에서)를 가져오거나, 키를 누른 채 받아쓰기를 합니다.',
-          '전사: whisper.cpp로 컴퓨터에서 실행됩니다. 서명된 Mac 데스크톱 앱은 Parakeet 음성 플러그인도 포함하며, 화자 구분은 로컬 화자 분리 모델이 맡습니다.',
+          '전사: whisper.cpp로 컴퓨터에서 실행됩니다. 서명된 Mac 데스크톱 앱은 Parakeet 음성 플러그인(설치 가이드에 따르면 선택적, 실험적)도 포함하며, 화자 구분은 로컬 화자 분리 모델이 맡습니다.',
           '출력: 대화마다 제목, 날짜, 길이, 결정 사항, 할 일을 담은 YAML 프런트매터가 있는 Markdown 파일이 하나 생기며, Obsidian, Logseq, grep 등 모든 Markdown 도구와 함께 쓸 수 있습니다.',
           '받아쓰기: 키를 누른 채 말합니다. Mac에서는 커서 위치에 입력되고, Windows와 Linux에서는 클립보드로 들어가며, 모든 받아쓰기는 Markdown 파일로도 저장됩니다. 공식 사이트에 따르면 말 고침과 음성 명령은 기기의 규칙으로 처리됩니다. 설치 가이드에 따르면 기본 받아쓰기 단축키는 당분간 macOS 전용입니다.',
           'Recall: 녹음에 대해 질문하는 데스크톱 앱의 패널입니다. 0.34.0 노트에서 최대 네 개의 대화 탭이 추가되었습니다.',
           '실시간 통화: 0.46.0 릴리스 노트는 실시간 전사 중 화자 구분 표시를 설명하고, 0.41.x 노트는 Live Meeting Doc을 설명합니다.',
-          'Voice Live: README와 0.36.0 노트는 첫 실행 시 동의와 사용자의 Gemini API 키가 필요하며 기본적으로 꺼져 있는 실험적인 macOS 선택 기능을 설명합니다.',
+          'Voice Live: 0.36.0 릴리스 노트(와 README의 Voice Live 항목)는 첫 실행 시 동의와 사용자의 Gemini API 키가 필요하며 기본적으로 꺼져 있는 실험적인 macOS 선택 기능을 설명합니다. 이 노트에 따르면 Voice 세션이 활성화된 동안 마이크 오디오가 Google로 전송됩니다.',
           '에이전트: MCP 서버, 명령줄 도구, TypeScript SDK, Claude Code 플러그인을 통해 Claude Code, Codex, Cursor, Gemini CLI, OpenCode, Pi 등이 회의, 메모, 받아쓰기를 검색하고 실시간 전사를 따라갈 수 있습니다.',
           '동의와 개인정보: README는 동의 알림, 확인, 출처 표시를 들고, 민감한 회의는 오디오 없이 저장되며 기본적으로 접근이 제한된다고 밝힙니다.',
           '데모: 샘플 명령으로 샘플 회의를 추가해 마이크 없이 에이전트 연결을 시험해 볼 수 있습니다.',
@@ -2403,9 +2403,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '개인정보와 데이터 흐름',
         content: [
-          '**개발사에 따르면 녹음, 전사, 화자 구분, 저장은 사용자의 컴퓨터에서 실행되며, 텍스트는 허용한 맥락을 클라우드 어시스턴트나 요약 도구로 보낼 때만 컴퓨터를 떠납니다. PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로 이를 확인할 수 없습니다.**',
+          '**개발사에 따르면 녹음, 전사, 화자 구분, 저장은 사용자의 컴퓨터에서 실행되며, 텍스트는 허용한 맥락을 클라우드 어시스턴트나 요약 도구로 보낼 때만 컴퓨터를 떠납니다(Voice Live 제외). PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로 이를 확인할 수 없습니다.**',
           '2026년 3월 23일자 개인정보 페이지는 Minutes에 분석, 원격 측정, 충돌 보고, 계정이 없고 자체 서버도 운영하지 않는다고 밝힙니다. 보안 페이지는 설정과 업데이트 과정에서 모델과 소프트웨어를 내려받을 수 있으며, 웹사이트는 데스크톱 앱과 별도로 Cloudflare Web Analytics로 방문 수를 집계한다고 덧붙입니다. PromptQuorum은 현재 버전에서 업데이트 피드가 어떻게 동작하는지는 확인하지 않았습니다.',
-          '클라우드 어시스턴트나 요약 도구를 연결하면 허용한 맥락이 해당 제공업체의 약관에 따라 전송됩니다. 개발사에 따르면 로컬 모델을 쓰거나 요약을 생략하면 작업이 기기 안에 머뭅니다. 동기화 폴더에 복사한 파일은 해당 서비스의 설정을 따릅니다. README와 0.36.0 노트가 설명하는 Voice Live는 선택 기능이며 사용자가 직접 마련한 Gemini API 키를 씁니다. PromptQuorum은 이 기능이 Google로 무엇을 보내는지 확인하지 않았습니다.',
+          '클라우드 어시스턴트나 요약 도구를 연결하면 허용한 맥락이 해당 제공업체의 약관에 따라 전송됩니다. 개발사에 따르면 로컬 모델을 쓰거나 요약을 생략하면 작업이 기기 안에 머뭅니다. 동기화 폴더에 복사한 파일은 해당 서비스의 설정을 따릅니다. 0.36.0 릴리스 노트(와 README의 Voice Live 항목)가 설명하는 Voice Live는 선택 기능이며 사용자가 직접 마련한 Gemini API 키를 씁니다. 0.36.0 릴리스 노트에 따르면 Voice 세션이 활성화된 동안 마이크 오디오와 허용한 도구 조회 응답이 Google로 전송됩니다. PromptQuorum은 이를 확인하지 않았습니다.',
           '보안 페이지에 따르면 Markdown 파일은 소유자만 접근할 수 있는 권한으로 기록되며, 코드는 MIT 라이선스로 공개되어 있어 데이터 흐름을 감사할 수 있습니다. 개발사는 로컬 처리가 규정 준수 인증은 아니라고 밝히며, 녹음 동의와 보관은 사용자의 책임입니다.',
         ],
       },
@@ -2497,7 +2497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Minutes는 내 컴퓨터에서 전사합니까, 클라우드에서 전사합니까?',
-            a: '제조사에 따르면 전사는 whisper.cpp로 내 컴퓨터에서 실행되고, 서명된 Mac 데스크톱 앱에는 Parakeet 음성 플러그인도 포함되며, 화자 라벨은 기기 내 화자 분리 모델에서 나옵니다. 설정 시 음성 모델을 내려받습니다. PromptQuorum은 정확도를 테스트하거나 속도를 측정하지 않았습니다.',
+            a: '제조사에 따르면 전사는 whisper.cpp로 내 컴퓨터에서 실행되고, 서명된 Mac 데스크톱 앱에는 Parakeet 음성 플러그인(선택, 실험적)도 포함되며, 화자 라벨은 기기 내 화자 분리 모델에서 나옵니다. 설정 시 음성 모델을 내려받습니다. PromptQuorum은 정확도를 테스트하거나 속도를 측정하지 않았습니다.',
           },
           {
             q: '클라우드 어시스턴트 대신 로컬 모델을 쓸 수 있습니까?',
@@ -2509,7 +2509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Minutes는 일본어, 한국어, 독일어를 전사합니까?',
-            a: '설치 가이드에 따르면 `minutes record --language`에는 ISO 639-1 언어 코드를 지정할 수 있습니다(일본어는 ja, 한국어는 ko, 독일어는 de). Parakeet 엔진은 영어, 프랑스어, 스페인어와 그 밖의 유럽 언어를 지원하는 비교적 새로운 다국어 모델로 설명됩니다. PromptQuorum이 읽은 문서에는 일본어, 한국어, 독일어의 정확도가 공개되어 있지 않으며, PromptQuorum은 언어별 테스트를 하지 않았습니다.',
+            a: '기능 가이드에 따르면 `minutes record --language`에는 ISO 639-1 언어 코드를 지정할 수 있습니다(일본어는 ja, 한국어는 ko, 독일어는 de). 설치 가이드는 Parakeet 엔진을 영어, 프랑스어, 스페인어와 그 밖의 유럽 언어를 지원하는 비교적 새로운 다국어 모델이며 선택적으로 켜는 실험적 기능이라고 설명합니다. PromptQuorum이 읽은 문서에는 일본어, 한국어, 독일어의 정확도가 공개되어 있지 않으며, PromptQuorum은 언어별 테스트를 하지 않았습니다.',
           },
           {
             q: 'Minutes는 Claude 커넥터 디렉터리에 올라 있습니까?',
@@ -2648,7 +2648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'تقول صفحة الخصوصية لدى المطوّر، المؤرخة في 23 مارس 2026، إنه لا توجد قياسات عن بُعد ولا تقارير أعطال ولا حساب، بينما تضيف صفحة الأمان أن الإعداد والتحديثات قد تنزّل نماذج وبرمجيات. ويصف README وملاحظات الإصدار 0.36.0 أيضًا ميزة Voice Live الاختيارية على macOS التي تعمل بمفتاح Gemini API الخاص بك، ولا تذكرها صفحة الخصوصية. لم تفحص PromptQuorum حركة الشبكة، ولا تستطيع تأكيد هذه العبارات بما يتجاوز ما يكتبه المطوّر.',
+            text: 'تقول صفحة الخصوصية لدى المطوّر، المؤرخة في 23 مارس 2026، إنه لا توجد قياسات عن بُعد ولا تقارير أعطال ولا حساب، بينما تضيف صفحة الأمان أن الإعداد والتحديثات قد تنزّل نماذج وبرمجيات. وتصف ملاحظات الإصدار 0.36.0 (وقسم Voice Live في README) أيضًا ميزة Voice Live الاختيارية على macOS التي تعمل بمفتاح Gemini API الخاص بك، ولا تذكرها صفحة الخصوصية. وفق ملاحظات الإصدار 0.36.0، يُرسل صوت الميكروفون وإجابات استعلامات الأدوات المأذون بها إلى Google أثناء جلسات Voice النشطة؛ ولم تفحص PromptQuorum ذلك. لم تفحص PromptQuorum حركة الشبكة، ولا تستطيع تأكيد هذه العبارات بما يتجاوز ما يكتبه المطوّر.',
           },
         ],
       },
@@ -2693,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'البند': 'Windows', 'القيمة المذكورة': 'x64؛ ملف إعداد EXE أو ZIP' },
           { 'البند': 'Linux', 'القيمة المذكورة': 'CLI بنظام x64؛ glibc 2.36+' },
           { 'البند': 'خادم MCP', 'القيمة المذكورة': 'يوصى بـ Node.js 22' },
-          { 'البند': 'نماذج الصوت', 'القيمة المذكورة': 'Whisper؛ وParakeet على Apple Silicon' },
+          { 'البند': 'نماذج الصوت', 'القيمة المذكورة': 'Whisper؛ وParakeet على Apple Silicon (اختياري وتجريبي)' },
           { 'البند': 'الذاكرة وGPU', 'القيمة المذكورة': 'غير منشور' },
         ],
         note: 'يحتاج برنامج Linux الجاهز إلى glibc 2.36 أو أحدث ومكتبتَي ALSA وPipeWire؛ ويذكر README نظامَي Debian 12 وUbuntu 24.04 أو توزيعة متوافقة. ووفق دليل التثبيت تفعّل ملفات macOS التنفيذية ميزة Metal، بينما تُعد إصدارات CUDA وROCm وVulkan اختيارية وتجريبية. وmacOS 15 هو الإصدار الذي يذكره دليل التثبيت لتطبيق سطح المكتب.',
@@ -2706,12 +2706,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'التسجيل: سجّل الاجتماعات والمكالمات من الميكروفون وصوت النظام، أو استورد مذكرات صوتية (مثلًا من الهاتف عبر مجلد متزامن)، أو أملِ بإبقاء مفتاح مضغوطًا.',
-          'النسخ النصي: يعمل على حاسوبك عبر whisper.cpp؛ ويضم تطبيق Mac الموقّع أيضًا إضافة صوتية Parakeet، ويأتي تمييز المتحدثين من نماذج محلية لفصل المتحدثين.',
+          'النسخ النصي: يعمل على حاسوبك عبر whisper.cpp؛ ويضم تطبيق Mac الموقّع أيضًا إضافة صوتية Parakeet (اختيارية وتجريبية بحسب دليل التثبيت)، ويأتي تمييز المتحدثين من نماذج محلية لفصل المتحدثين.',
           'المخرجات: تصبح كل محادثة ملف Markdown مع ترويسة YAML تسرد العنوان والتاريخ والمدة والقرارات والمهام، ويعمل مع Obsidian وLogseq وgrep وأي أداة Markdown.',
           'الإملاء: اضغط مفتاحًا وتحدّث؛ على Mac يُكتب النص عند المؤشر، وعلى Windows وLinux يذهب إلى الحافظة، ويُحفظ كل إملاء أيضًا كملف Markdown. وتعالج قواعد على جهازك التصحيح الذاتي والأوامر الصوتية، بحسب الموقع. ووفق دليل التثبيت يبقى مفتاح الإملاء الأصلي حاليًا على macOS فقط.',
           'Recall: لوحة في تطبيق سطح المكتب تسأل فيها عن تسجيلاتك؛ وتضيف ملاحظات الإصدار 0.34.0 ما يصل إلى أربع علامات تبويب منفصلة للمحادثات.',
           'المكالمات المباشرة: تصف ملاحظات الإصدار 0.46.0 تمييز المتحدثين أثناء النسخ النصي المباشر، وتصف ملاحظات الإصدارات 0.41.x مستند اجتماع مباشر (Live Meeting Doc).',
-          'Voice Live: يصف README وملاحظات الإصدار 0.36.0 ميزة تجريبية اختيارية على macOS، معطّلة افتراضيًا، تتطلب موافقة عند أول تشغيل ومفتاح Gemini API الخاص بك.',
+          'Voice Live: تصف ملاحظات الإصدار 0.36.0 (وقسم Voice Live في README) ميزة تجريبية اختيارية على macOS، معطّلة افتراضيًا، تتطلب موافقة عند أول تشغيل ومفتاح Gemini API الخاص بك؛ ووفق هذه الملاحظات يُرسل صوت الميكروفون إلى Google أثناء جلسات Voice النشطة.',
           'الوكلاء: خادم MCP وأداة بسطر الأوامر وحزمة SDK بلغة TypeScript وإضافة لـ Claude Code تتيح لـ Claude Code وCodex وCursor وGemini CLI وOpenCode وPi وعملاء آخرين البحث في الاجتماعات والمذكرات والإملاء ومتابعة نسخ نصي مباشر.',
           'الموافقة والخصوصية: يذكر README تذكيرات الموافقة والإقرار وعلامات المصدر، ويقول إن الاجتماعات الحساسة تُحفظ بلا صوت وبوصول مقيّد افتراضيًا.',
           'عرض تجريبي: أمر تجريبي يضيف اجتماعات نموذجية لتجرّب ربط الوكيل دون ميكروفون.',
@@ -2721,9 +2721,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'الخصوصية وتدفق البيانات',
         content: [
-          '**وفق المطوّر، يجري التسجيل والنسخ النصي وتمييز المتحدثين والتخزين على حاسوبك، ولا يغادره النص إلا حين ترسل سياقًا مأذونًا به إلى مساعد سحابي أو أداة تلخيص سحابية؛ لم تفحص PromptQuorum حركة الشبكة ولا تستطيع تأكيد ذلك.**',
+          '**وفق المطوّر، يجري التسجيل والنسخ النصي وتمييز المتحدثين والتخزين على حاسوبك، ولا يغادره النص إلا حين ترسل سياقًا مأذونًا به إلى مساعد سحابي أو أداة تلخيص سحابية (باستثناء Voice Live)؛ لم تفحص PromptQuorum حركة الشبكة ولا تستطيع تأكيد ذلك.**',
           'تقول صفحة الخصوصية المؤرخة في 23 مارس 2026 إن Minutes بلا تحليلات ولا قياسات عن بُعد ولا تقارير أعطال ولا حساب، ولا يشغّل خادمًا خاصًا به. وتضيف صفحة الأمان أن الإعداد والتحديثات قد تنزّل نماذج وبرمجيات، وأن الموقع يحصي الزيارات عبر Cloudflare Web Analytics بمعزل عن تطبيق سطح المكتب. لم تتحقق PromptQuorum من سلوك قناة التحديثات في الإصدار الحالي.',
-          'إذا ربطت مساعدًا سحابيًا أو أداة تلخيص سحابية، يُرسل السياق الذي تأذن به إلى ذلك المزوّد وفق شروطه؛ ويقول المطوّر إن النموذج المحلي، أو الاستغناء عن الملخصات، يُبقي سير العمل على جهازك. والملفات التي تنسخها إلى مجلد متزامن تتبع إعدادات تلك الخدمة. أما ميزة Voice Live الموصوفة في README وملاحظات الإصدار 0.36.0 فهي اختيارية وتستخدم مفتاح Gemini API الذي تقدّمه أنت؛ ولم تفحص PromptQuorum ما ترسله إلى Google.',
+          'إذا ربطت مساعدًا سحابيًا أو أداة تلخيص سحابية، يُرسل السياق الذي تأذن به إلى ذلك المزوّد وفق شروطه؛ ويقول المطوّر إن النموذج المحلي، أو الاستغناء عن الملخصات، يُبقي سير العمل على جهازك. والملفات التي تنسخها إلى مجلد متزامن تتبع إعدادات تلك الخدمة. أما ميزة Voice Live الموصوفة في ملاحظات الإصدار 0.36.0 (وقسم Voice Live في README) فهي اختيارية وتستخدم مفتاح Gemini API الذي تقدّمه أنت. وفق ملاحظات الإصدار 0.36.0، يُرسل صوت الميكروفون وإجابات استعلامات الأدوات المأذون بها إلى Google أثناء جلسات Voice النشطة؛ ولم تفحص PromptQuorum ذلك.',
           'وفق صفحة الأمان، تُكتب ملفات Markdown بأذونات للمالك فقط، والشيفرة برخصة MIT ومعلنة، فيمكن تدقيق تدفق البيانات. ويؤكد المطوّر أن المعالجة المحلية ليست شهادة امتثال؛ وتبقى موافقة التسجيل والاحتفاظ بالبيانات مسؤوليتك.',
         ],
       },
@@ -2815,7 +2815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ينسخ Minutes الكلام نصيًا على حاسوبي أم في السحابة؟',
-            a: 'بحسب الشركة المصنِّعة، يعمل النسخ النصي على حاسوبك عبر whisper.cpp، ويضم تطبيق Mac الموقَّع أيضًا مكوّن Parakeet الصوتي، وتأتي تسميات المتحدثين من نماذج فصل المتحدثين على الجهاز. وينزّل الإعداد الأولي نماذج الكلام. لم تختبر PromptQuorum الدقة ولم تقس السرعة.',
+            a: 'بحسب الشركة المصنِّعة، يعمل النسخ النصي على حاسوبك عبر whisper.cpp، ويضم تطبيق Mac الموقَّع أيضًا مكوّن Parakeet الصوتي (اختياري وتجريبي)، وتأتي تسميات المتحدثين من نماذج فصل المتحدثين على الجهاز. وينزّل الإعداد الأولي نماذج الكلام. لم تختبر PromptQuorum الدقة ولم تقس السرعة.',
           },
           {
             q: 'هل يمكنني استخدام نموذج محلي بدل المساعد السحابي؟',
@@ -2827,7 +2827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ينسخ Minutes اليابانية أو الكورية أو الألمانية نصيًا؟',
-            a: 'وفق دليل التثبيت، يقبل الأمر `minutes record --language` رمز لغة بمعيار ISO 639-1 (ja لليابانية وko للكورية وde للألمانية)، ويوصف محرّك Parakeet بأنه نموذج متعدد اللغات أحدث للإنجليزية والفرنسية والإسبانية ولغات أوروبية أخرى. ولا تنشر الوثائق التي قرأتها PromptQuorum دقة النسخ لليابانية أو الكورية أو الألمانية، ولم تُجرِ PromptQuorum اختبارات للغات.',
+            a: 'وفق دليل الميزات، يقبل الأمر `minutes record --language` رمز لغة بمعيار ISO 639-1 (ja لليابانية وko للكورية وde للألمانية)، ويصف دليل التثبيت محرّك Parakeet بأنه نموذج متعدد اللغات أحدث للإنجليزية والفرنسية والإسبانية ولغات أوروبية أخرى، وهو اختياري وتجريبي. ولا تنشر الوثائق التي قرأتها PromptQuorum دقة النسخ لليابانية أو الكورية أو الألمانية، ولم تُجرِ PromptQuorum اختبارات للغات.',
           },
           {
             q: 'هل Minutes مدرج في دليل موصّلات Claude؟',

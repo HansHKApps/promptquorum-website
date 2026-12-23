@@ -22,7 +22,7 @@
 // - Categories: agent-memory first, then dictation, meeting-notes and mcp-servers-skills (owner's list: agent memory, dictation, MCP, meeting notes).
 // - Compare (speech-to-text segment): realtime = true (docs/features.md: `minutes live` starts real-time transcription), speakerLabels = true (README/site/install docs: on-device speaker diarization;
 //   the install guide notes a known Windows build issue with diarization when building from source). languages, cpuUsable and apiServer are not documented in the sources read, so they stay unset.
-// Last upstream update: 2026-11-17 (last commit on main 2026-11-17T16:16Z via GitHub API; latest release v0.34.0 published 2026-11-17) → NOT stale (3-month rule).
+// Last upstream update: 2026-12-22 (last substantive commit on main 2026-12-22T23:46Z via GitHub API; latest release v0.46.0 published 2026-12-21) → NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
