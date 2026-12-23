@@ -1,0 +1,832 @@
+
+## 2026-12-23 (vs origin/main)
+- Local LLM vs Cloud LLM API 2026: Cost, Privacy, Speed
+- A local LLM runs on hardware you control and has no per-token fee. A cloud LLM API runs on a provider\'s servers and bills per token. This guide compares both across eight factors, with provider prices, privacy terms and speed results read from their sources on 23 December 2026.
+- Local LLM or cloud LLM API? Compare cost, privacy, speed and quality across 8 factors, with provider prices and community speed tests, all dated 2026.
+- **Local LLMs process prompts on your own hardware with no per-token fee; cloud APIs process them on provider servers and bill per token.** Provider price pages read on 23 December 2026 list rates from $0.10 per 1M input tokens up to $40 per 1M output tokens.
+- A local LLM processes prompts on hardware you control and has no per-token fee, while a cloud API bills per token and processes prompts on the provider\'s servers; price pages read on 23 December 2026 list $0.10 to $40 per 1M tokens for the models compared here.
+- A local LLM is an AI model you download and run on your own computer. A cloud API is a model you call over the internet and pay for by usage. You trade hardware, setup and upkeep (local) against per-token fees and sending prompts to a provider (cloud).
+- Local has no per-token fee but costs hardware, electricity and your time. Provider price pages (read 23 December 2026) list API input from $0.10 per 1M tokens and output up to $40 for the models in the cost table.
+- Local processing keeps prompts on your device by design. It is not automatically secure: access control, updates and backups are yours. Cloud providers state their data use in their own terms (see the privacy section).
+- On the Artificial Analysis Intelligence Index (read 23 December 2026), the highest-scoring models are proprietary cloud models; the best open-weights model listed scores 43 against 65 for the leader.
+- Community llama.cpp results for a 7B model span roughly 24 to 186 tokens per second depending on the chip. PromptQuorum has no measured cloud speeds.
+- Choose local for sensitive data, steady high volume or offline use; choose cloud for top quality, low volume or many users; split by data sensitivity if you need both.
+- **A local LLM runs on your own computer; a cloud API sends your prompt to a provider\'s server and returns the answer.** With a local LLM the model file sits on your disk and your CPU or GPU does the work, so there is no per-token fee, but you need hardware that can run the model.
+- With a **cloud API** (OpenAI, Anthropic, Google and others) the prompt travels over the internet to the provider, their model generates the answer, and you pay per token. You never hold the model weights.
+- A third option sits between the two: you can rent a GPU or call an open-weight model through a hosted API. It is covered under "Which should you choose" below.
+- Request flow: with a local LLM the prompt is processed on your device; with a cloud API the prompt goes to the provider\'s server and the response comes back.
+- Processed on provider servers
+- Hardware and power; no per-token fee
+- Pay per token; rates differ by model
+- Depends on model size and hardware
+- Highest-ranked models on public indexes
+- Set by model and provider load
+- Install an app, download a model
+- Create an account and an API key
+- Yes, once the model is downloaded
+- No, needs an internet connection
+- You decide when to switch
+- Provider changes or retires models
+- Open weights: tuning, quantization
+- Mostly prompts and provider settings
+- **A local LLM has no per-token fee but needs hardware; cloud API rates read on 23 December 2026 run from $0.10 per 1M input tokens to $40 per 1M output tokens among the models below.** All figures are US dollars per 1M tokens (input / output, standard tier), taken from the providers\' price pages: [
+- The providers also list discounts. According to their pages, Anthropic and Google offer 50% off through their batch APIs, OpenAI lists background requests 30% to 40% below standard for several models, and Anthropic prices cache hits at 0.1x the input price or less. Anthropic also lists Claude Opus 5
+- GPT-6 Luna: $0.10 / $0.50
+- Gemini 2.5 Flash-Lite: $0.10 / $0.40
+- Gemini 3.1 Pro Preview: $2 / $12
+- Worked example from the listed prices (arithmetic, not a measured bill): 10M output tokens a month cost $5 at $0.50 per 1M (GPT-6 Luna, Haiku 5.5), $100 at $10 (GPT-6.2 Sol, Sonnet 5.6) and $200 at $20 (Claude Opus 5.6), plus input tokens.
+- **Break-even rule of thumb:** hardware price ÷ (monthly API bill − monthly electricity) = months until local is cheaper. Compare against the API model you would really use, often a budget tier rather than a flagship, and only count hardware that stays busy. A 2,000 hardware price, a 100 monthly API 
+- **Hidden costs on the local side:** setup and maintenance time, model and driver updates, uptime that you carry yourself, and idle hardware when usage is low. Token counts also depend on the tokenizer, the language and the content type, according to [Anthropic\'s pricing FAQ](https://platform.claude
+- **A local LLM processes prompts on hardware you control, so no provider receives them; that describes where processing happens, not a security guarantee.** You still need access control, patching and backups, and data that stays in-house is still subject to your own audit and retention duties.
+- Cloud providers publish their own terms. According to [OpenAI\'s enterprise privacy page](https://openai.com/enterprise-privacy/) (page dated 8 January 2026, read 23 December 2026), data sent to the API "isn\'t used for training our models, unless you have explicitly opted in", OpenAI may keep API i
+- According to the [Gemini API terms](https://aistudio.google.com/docs/terms) (effective 23 March 2026, read 23 December 2026), Google does not use prompts and responses from Paid Services to improve its products, while content sent through Unpaid Services may be used to improve products and reviewed 
+- Provider terms change. Read the current terms for your exact plan and endpoint before you send sensitive data.
+- **Local speed is set by your hardware, and community llama.cpp results for a 7B model range from about 24 to 186 tokens per second.** The table lists user-submitted token-generation results (tg128) for Llama 2 7B Q4_0 from the [llama.cpp CUDA thread](https://github.com/ggml-org/llama.cpp/discussions
+- Cloud speed varies with the model and the provider\'s load; PromptQuorum has no measured figure for it. Larger local models are slower and need more memory: Ollama lists [llama3.3 at 70B](https://ollama.com/library/llama3.3) as a 43 GB download and [llama3.1 at 8B](https://ollama.com/library/llama3.
+- NVIDIA RTX 4070 Ti SUPER (16 GB)
+- NVIDIA RTX 4060 Ti (8 GB)
+- Apple M4 Pro (16 GPU cores)
+- Apple M3 Pro (18 GPU cores)
+- **On the Artificial Analysis Intelligence Index, read on 23 December 2026, the highest-scoring models are proprietary cloud models: Claude Opus 5.6 at 65, Claude Fable 5.2 at 62 and GPT-6.3 Astra at 61.** The best open-weights models listed score lower, for example Kimi K3.1 Pro at 43 and GLM-5.4 at
+- The index is one third-party composite score. It does not say how a model performs on your documents, and an open-weights model is not automatically small enough for a laptop. Check size and memory needs on the model page before you download.
+- For narrow tasks such as classification or summarizing, run a small local model and a cloud model on the same 20 real prompts and compare the results yourself. The [Best Local LLMs 2026](/local-llms/best-local-llms-2026) guide lists current local candidates.
+- **Choose a local LLM if:** prompts contain data you do not want to send to a third party, steady high volume keeps your hardware busy, you need offline use, or you want to fix the model version yourself.
+- **Choose a cloud API if:** you need the top-ranked models, your volume is low or spiky, many people use it at once, or you have no hardware or time to run it.
+- **Rent or use hosted open models if:** you want open weights without buying hardware. See [GPU rental and inference API providers](/power-local-llm/best-cloud-gpu-providers) and the [Novita AI review](/power-local-llm/novita-ai-review).
+- **Split by sensitivity:** keep private prompts on the local model and send the rest to a cloud API. Tools like [PromptQuorum](/) can send one prompt to a local Ollama model and to cloud models side by side.
+- **Do the maths first:** the [Local AI vs Cloud AI cost calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) and [Local LLM vs Cloud GPU: What Is Cheaper?](/local-llms/local-llm-vs-cloud-gpu-cost) work through the numbers.
+- Decision framework: local for sensitive data, steady high volume, offline use or learning; cloud for top quality, low volume, many users or zero setup.
+- **The choice affects data-protection duties differently by region, and the rules below are summaries read from the cited sources on 23 December 2026, not legal advice.** Ask a qualified lawyer before you process personal data.
+- **EU (GDPR):** the GDPR text (unofficial copy at [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) says in Article 28 that a controller shall use only processors that can apply suitable measures, and that processing by a processor is governed by a contract. A cloud provider that processes personal 
+- **EU (AI Act):** according to [Cuatrecasas](https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published), Regulation (EU) 2026/1744 of 8 July 2026 moves the high-risk obligations to 2 December 2027 for Annex III systems and 2 August 2028 for Annex I systems.
+- **Japan:** the APPI sets rules for providing personal data to third parties, including abroad. The Personal Information Protection Commission publishes the law and an English translation at [ppc.go.jp](https://www.ppc.go.jp/en/legal/). PromptQuorum has not reviewed those provisions; check them befor
+- **China:** according to [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17 March 2022), PIPL Article 38 requires one of three routes for transfers abroad: a CAC security assessment, certification, or a CAC standard contract. The rules may ha
+- [How to Install Ollama](/local-llms/how-to-install-ollama) — get a local LLM running to compare with your cloud API workflow
+- [Best Local LLMs 2026](/local-llms/best-local-llms-2026) — current local models and RAM requirements
+- [LLM Quantization Explained](/local-llms/llm-quantization-explained) — how quantization lowers the hardware needs of local models
+- [Local LLM Security and Privacy Checklist](/local-llms/local-llm-security-privacy-checklist) — 12-step audit for local setups
+- [Tokens, Costs and Limits](/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — how API pricing works
+- [Best Beginner Local LLM Models](/local-llms/best-beginner-local-llm-models) — where to start with local inference
+- [Local AI vs Cloud AI: Cost Calculator](/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — build versus rent in numbers
+- [Local LLM vs Cloud GPU: What Is Cheaper?](/local-llms/local-llm-vs-cloud-gpu-cost) — rented GPUs against your own
+- [GPU rental and inference API providers](/power-local-llm/best-cloud-gpu-providers) — rental and API options for open models, plus the [Novita AI review](/power-local-llm/novita-ai-review)
+- Often yes. According to the [Ollama documentation](https://docs.ollama.com/api/openai-compatibility) and the [LM Studio documentation](https://lmstudio.ai/docs/developer/openai-compat), both offer an OpenAI-compatible API on localhost (http://localhost:11434/v1/ for Ollama, http://localhost:1234/v1 
+- Each provider states its own rule. According to their pages read on 23 December 2026, OpenAI says API data is not used for training unless you opt in, Anthropic says commercial-product inputs and outputs are not used by default, and Google distinguishes Paid Services from Unpaid Services. PromptQuor
+- Is a local 70B model better than a cloud flagship?
+- Not on the Artificial Analysis Intelligence Index (read 23 December 2026), where the best open-weights model listed scores 43 and the leader scores 65. Your own tasks may differ, so compare on your prompts. A 70B model is also large: Ollama lists llama3.3 70b as a 43 GB download.
+- In the community llama.cpp results for Llama 2 7B Q4_0, an 8 GB RTX 4060 Ti reaches about 64 tokens per second and an RTX 4090 about 186. Ollama lists llama3.1 8b as a 4.9 GB download, so plan memory above the file size for context. Treat the results as indications, not guarantees.
+- That depends on your setup, not only on the provider. Under GDPR Article 28 a processor needs a contract with you and must offer suitable measures. Check the provider\'s data processing terms for your plan and ask your data protection officer; local use does not remove your other GDPR duties.
+- The [beginner model guide](/local-llms/best-beginner-local-llm-models) lists Llama 3.2 3B, Phi-4 Mini 3.8B, Gemma 4 E2B, Llama 3.1 8B and Qwen3 8B as starting points. Pick the size that fits your memory, then test it on your own prompts.
+- Use a smaller model for simple tasks, since listed output prices range from $0.40 to $40 per 1M tokens. Use batch endpoints where speed allows (Anthropic and Google list 50% off), use prompt caching, and shorten prompts. For steady high volume, compare against local hardware with the break-even form
+- Yes. Tools such as PromptQuorum can send one prompt to a local Ollama model and to cloud models and show the answers side by side. A common pattern is to route private prompts to the local model and the rest to a cloud API.
+- When does a local LLM become cheaper than an API?
+- Divide the hardware price by the monthly API bill minus monthly electricity. With a 2,000 hardware price, a 100 monthly bill and 10 electricity, break-even is about 22 months (illustrative numbers). The result only holds if the hardware is busy and you count setup and maintenance time.
+- Is an LLM API the same as a REST API?
+- Usually an LLM API is delivered as a REST API: you send an HTTP request with your prompt and receive generated text. According to the [OpenAI API reference](https://developers.openai.com/api/reference/overview), its API is a REST API that you call with HTTP requests. "REST" describes the interface s
+- Local LLM: Processed on your device. Cloud API: Processed on provider servers.
+- Local LLM: Hardware and power; no per-token fee. Cloud API: Pay per token; rates differ by model.
+- Local LLM: Depends on model size and hardware. Cloud API: Highest-ranked models on public indexes.
+- Local LLM: Set by your hardware. Cloud API: Set by model and provider load.
+- Local LLM: Install an app, download a model. Cloud API: Create an account and an API key.
+- Local LLM: Yes, once the model is downloaded. Cloud API: No, needs an internet connection.
+- Local LLM: You decide when to switch. Cloud API: Provider changes or retires models.
+- Local LLM: Open weights: tuning, quantization. Cloud API: Mostly prompts and provider settings.
+- LLM local vs API en la nube 2026: costo y privacidad
+- Un LLM local se ejecuta en hardware que controlas y no tiene tarifa por token. Una API de LLM en la nube se ejecuta en los servidores de un proveedor y cobra por token. Esta guía compara ambas opciones en ocho factores, con precios, condiciones de privacidad y resultados de velocidad leídos en sus f
+- ¿LLM local o API en la nube? Compara costo, privacidad, velocidad y calidad en 8 factores, con precios de proveedores y pruebas de velocidad de 2026.
+- **Los LLMs locales procesan los prompts en tu hardware sin tarifa por token; las APIs en la nube los procesan en servidores del proveedor y cobran por token.** Precios leídos el 23 de diciembre de 2026: de 0,10 $ a 40 $ por millón de tokens.
+- Principiantes que ejecutan su primer LLM local en hardware de consumo
+- Un LLM local procesa los prompts en hardware que controlas y no tiene tarifa por token, mientras que una API en la nube cobra por token y procesa los prompts en los servidores del proveedor; las páginas de precios leídas el 23 de diciembre de 2026 indican de 0,10 a 40 $ por millón de tokens para los
+- Un LLM local es un modelo de IA que descargas y ejecutas en tu propio ordenador. Una API en la nube es un modelo al que llamas por internet y pagas según el uso. Cambias hardware, configuración y mantenimiento (local) por tarifas por token y por enviar los prompts a un proveedor (nube).
+- En local no hay tarifa por token, pero el hardware, la electricidad y tu tiempo cuestan. Las páginas de precios de los proveedores (leídas el 23 de diciembre de 2026) indican entradas de API desde 0,10 $ por millón de tokens y salidas de hasta 40 $ para los modelos de la tabla de costos.
+- El procesamiento local mantiene los prompts en tu dispositivo por diseño. No es seguro de forma automática: el control de acceso, las actualizaciones y las copias de seguridad corren por tu cuenta. Los proveedores en la nube describen el uso de datos en sus propias condiciones (consulta la sección d
+- En el Artificial Analysis Intelligence Index (leído el 23 de diciembre de 2026), los modelos con mayor puntuación son modelos propietarios en la nube; el mejor modelo de pesos abiertos de la lista obtiene 43 frente a 65 del primero.
+- Los resultados de la comunidad de llama.cpp para un modelo de 7B van de unos 24 a 186 tokens por segundo según el chip. PromptQuorum no midió velocidades en la nube.
+- Elige local para datos sensibles, volumen alto y constante o uso sin conexión; la nube para máxima calidad, poco volumen o muchos usuarios; divide según la sensibilidad de los datos si necesitas ambos.
+- **Un LLM local se ejecuta en tu propio ordenador; una API en la nube envía tu prompt al servidor de un proveedor y devuelve la respuesta.** Con un LLM local, el archivo del modelo está en tu disco y tu CPU o GPU hace el trabajo. No hay tarifa por token, pero necesitas hardware capaz de ejecutar el m
+- Con una **API en la nube** (OpenAI, Anthropic, Google y otros) el prompt viaja por internet hasta el proveedor, su modelo genera la respuesta y pagas por token. Nunca tienes los pesos del modelo.
+- Hay una tercera vía intermedia: alquilar una GPU o llamar a un modelo de pesos abiertos mediante una API alojada. Se trata en «¿Cuál deberías elegir?».
+- Flujo de la solicitud: con un LLM local el prompt se procesa en tu dispositivo; con una API en la nube el prompt va al servidor del proveedor y la respuesta regresa.
+- Se procesan en tu dispositivo
+- Se procesan en servidores del proveedor
+- Hardware y energía; sin tarifa por token
+- Pago por token; tarifas según el modelo
+- Depende del tamaño del modelo y del hardware
+- Modelos mejor clasificados en índices públicos
+- La fijan el modelo y la carga del proveedor
+- Instalar una app y descargar un modelo
+- Crear una cuenta y una clave de API
+- Sí, una vez descargado el modelo
+- No, requiere conexión a internet
+- Tú decides cuándo cambiar
+- El proveedor cambia o retira modelos
+- Pesos abiertos: ajuste, cuantización
+- Sobre todo prompts y ajustes del proveedor
+- **Un LLM local no tiene tarifa por token pero necesita hardware; las tarifas de API leídas el 23 de diciembre de 2026 van de 0,10 $ por millón de tokens de entrada a 40 $ por millón de tokens de salida entre los modelos de abajo.** Todas las cifras son dólares estadounidenses por millón de tokens (e
+- Los proveedores también indican descuentos. Según sus páginas, Anthropic y Google ofrecen un 50 % menos con sus APIs por lotes, OpenAI indica solicitudes en segundo plano entre un 30 % y un 40 % por debajo del precio estándar en varios modelos, y Anthropic cobra los aciertos de caché a 0,1 veces el 
+- GPT-6 Luna: 0,10 $ / 0,50 $
+- GPT-6.3 Astra: 8 $ / 40 $
+- Haiku 5.5: 0,10 $ / 0,50 $
+- Gemini 2.5 Flash-Lite: 0,10 $ / 0,40 $
+- Gemini 3.1 Pro Preview: 2 $ / 12 $
+- Gemini Carbon: 4 $ / 20 $
+- Ejemplo de cálculo con los precios listados (aritmética, no una factura medida): 10 millones de tokens de salida al mes cuestan 5 $ a 0,50 $ por millón (GPT-6 Luna, Haiku 5.5), 100 $ a 10 $ (GPT-6.2 Sol, Sonnet 5.6) y 200 $ a 20 $ (Claude Opus 5.6), más los tokens de entrada.
+- **Regla práctica del punto de equilibrio:** precio del hardware ÷ (factura mensual de API − electricidad mensual) = meses hasta que lo local sale más barato. Compara con el modelo de API que de verdad usarías, a menudo un nivel económico y no uno insignia, y cuenta solo el hardware que se mantiene o
+- **Costos ocultos del lado local:** tiempo de configuración y mantenimiento, actualizaciones de modelos y controladores, disponibilidad que asumes tú y hardware ocioso cuando el uso es bajo. Según las [preguntas frecuentes de precios de Anthropic](https://platform.claude.com/docs/en/about-claude/pric
+- **Un LLM local procesa los prompts en hardware que controlas, así que ningún proveedor los recibe; eso describe dónde ocurre el procesamiento, no es una garantía de seguridad.** Aun así necesitas control de acceso, parches y copias de seguridad, y los datos que se quedan en casa siguen sujetos a tus
+- Los proveedores en la nube publican sus propias condiciones. Según la [página de privacidad empresarial de OpenAI](https://openai.com/enterprise-privacy/) (actualizada el 8 de enero de 2026, leída el 23 de diciembre de 2026), los datos enviados a la API no se usan para entrenar sus modelos salvo que
+- Según las [condiciones de la API de Gemini](https://aistudio.google.com/docs/terms) (vigentes desde el 23 de marzo de 2026, leídas el 23 de diciembre de 2026), Google no usa los prompts y respuestas de los Paid Services para mejorar sus productos, mientras que el contenido enviado a través de Unpaid
+- Las condiciones de los proveedores cambian. Lee las condiciones vigentes de tu plan y endpoint exactos antes de enviar datos sensibles.
+- **La velocidad local la fija tu hardware, y los resultados de la comunidad de llama.cpp para un modelo de 7B van de unos 24 a 186 tokens por segundo.** La tabla recoge resultados de generación de tokens (tg128) enviados por usuarios para Llama 2 7B Q4_0, del [hilo CUDA de llama.cpp](https://github.c
+- La velocidad en la nube varía con el modelo y la carga del proveedor; PromptQuorum no tiene una cifra medida. Los modelos locales más grandes son más lentos y necesitan más memoria: Ollama indica [llama3.3 de 70B](https://ollama.com/library/llama3.3) con una descarga de 43 GB y [llama3.1 de 8B](http
+- NVIDIA RTX 4070 Ti SUPER (16 GB)
+- NVIDIA RTX 4060 Ti (8 GB)
+- Apple M4 Pro (16 GPU cores)
+- Apple M3 Pro (18 GPU cores)
+- **En el Artificial Analysis Intelligence Index leído el 23 de diciembre de 2026, los modelos con mayor puntuación son modelos propietarios en la nube: Claude Opus 5.6 con 65, Claude Fable 5.2 con 62 y GPT-6.3 Astra con 61.** Los mejores modelos de pesos abiertos de la lista puntúan menos, por ejempl
+- El índice es una única puntuación compuesta de un tercero. No dice cómo rinde un modelo con tus documentos, y un modelo de pesos abiertos no cabe automáticamente en un portátil. Comprueba el tamaño y la memoria necesaria en la página del modelo antes de descargarlo.
+- Para tareas acotadas como clasificar o resumir, ejecuta un modelo local pequeño y un modelo en la nube con los mismos 20 prompts reales y compara tú mismo los resultados. La guía [Mejores LLMs locales 2026](/es/local-llms/best-local-llms-2026) lista candidatos locales actuales.
+- **Elige un LLM local si:** tus prompts contienen datos que no quieres enviar a un tercero, un volumen alto y constante mantiene ocupado tu hardware, necesitas uso sin conexión o quieres fijar tú mismo la versión del modelo.
+- **Elige una API en la nube si:** necesitas los modelos mejor clasificados, tu volumen es bajo o irregular, mucha gente la usa a la vez o no tienes hardware ni tiempo para operarla.
+- **Alquila o usa modelos abiertos alojados si:** quieres pesos abiertos sin comprar hardware. Consulta [alquiler de GPU y proveedores de API de inferencia](/es/power-local-llm/best-cloud-gpu-providers) y la [reseña de Novita AI](/es/power-local-llm/novita-ai-review).
+- **Divide según la sensibilidad:** deja los prompts privados en el modelo local y envía el resto a una API en la nube. Herramientas como [PromptQuorum](/es) pueden enviar un prompt a un modelo local de Ollama y a modelos en la nube, lado a lado.
+- **Haz primero las cuentas:** la [calculadora de costos IA local vs IA en la nube](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) y [LLM local vs GPU en la nube: ¿qué sale más barato?](/es/local-llms/local-llm-vs-cloud-gpu-cost) desarrollan los números.
+- Marco de decisión: local para datos sensibles, volumen alto y constante, uso sin conexión o aprendizaje; nube para máxima calidad, poco volumen, muchos usuarios o cero configuración.
+- **La elección afecta de forma distinta a las obligaciones de protección de datos según la región; lo siguiente resume las fuentes citadas, leídas el 23 de diciembre de 2026, y no es asesoramiento jurídico.** Consulta a un abogado cualificado antes de tratar datos personales.
+- **UE (RGPD):** el texto del RGPD (copia no oficial en [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) establece en el artículo 28 que el responsable solo recurrirá a encargados que puedan aplicar medidas adecuadas, y que el tratamiento por un encargado se rige por un contrato. Un proveedor en la 
+- **UE (Ley de IA):** según [Cuatrecasas](https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published), el Reglamento (UE) 2026/1744 de 8 de julio de 2026 aplaza las obligaciones de alto riesgo al 2 de diciembre de 2027 para los sistemas del anexo III y al 2 d
+- **Japón:** la APPI fija reglas para facilitar datos personales a terceros, también en el extranjero. La Personal Information Protection Commission publica la ley y una traducción al inglés en [ppc.go.jp](https://www.ppc.go.jp/en/legal/). PromptQuorum no ha revisado esas disposiciones; compruébalas a
+- **China:** según [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17 de marzo de 2022), el artículo 38 de la PIPL exige una de tres vías para las transferencias al extranjero: una evaluación de seguridad de la CAC, una certificación o un cont
+- [Cómo instalar Ollama](/es/local-llms/how-to-install-ollama) — pon en marcha un LLM local para comparar con tu flujo de API en la nube
+- [Mejores LLMs locales 2026](/es/local-llms/best-local-llms-2026) — modelos locales actuales y requisitos de RAM
+- [Cuantización de LLM explicada](/es/local-llms/llm-quantization-explained) — cómo la cuantización reduce las necesidades de hardware de los modelos locales
+- [Lista de seguridad y privacidad de LLMs locales](/es/local-llms/local-llm-security-privacy-checklist) — auditoría de 12 pasos para instalaciones locales
+- [Tokens, costos y límites](/es/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — cómo funcionan los precios de las APIs
+- [Mejores modelos LLM locales para principiantes](/es/local-llms/best-beginner-local-llm-models) — por dónde empezar con la inferencia local
+- [IA local vs IA en la nube: calculadora de costos](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — comprar o rentar, en números
+- [LLM local vs GPU en la nube: ¿qué sale más barato?](/es/local-llms/local-llm-vs-cloud-gpu-cost) — GPU alquiladas frente a tu propio hardware
+- [Alquiler de GPU y proveedores de API de inferencia](/es/power-local-llm/best-cloud-gpu-providers) — opciones de alquiler y API para modelos abiertos, más la [reseña de Novita AI](/es/power-local-llm/novita-ai-review)
+- A menudo sí. Según la [documentación de Ollama](https://docs.ollama.com/api/openai-compatibility) y la de [LM Studio](https://lmstudio.ai/docs/developer/openai-compat), ambos ofrecen una API compatible con OpenAI en localhost (http://localhost:11434/v1/ en Ollama, http://localhost:1234/v1 en LM Stud
+- ¿Los proveedores de API en la nube entrenan con mis prompts?
+- Cada proveedor indica su propia regla. Según sus páginas leídas el 23 de diciembre de 2026, OpenAI dice que los datos de la API no se usan para entrenar salvo que lo aceptes, Anthropic dice que las entradas y salidas de los productos comerciales no se usan por defecto, y Google distingue los Paid Se
+- ¿Un modelo local de 70B es mejor que un modelo insignia en la nube?
+- No en el Artificial Analysis Intelligence Index (leído el 23 de diciembre de 2026): el mejor modelo de pesos abiertos de la lista obtiene 43 y el primero 65. Tus propias tareas pueden dar otro resultado, así que compara con tus prompts. Un modelo de 70B también es grande: Ollama indica llama3.3 70b 
+- ¿Qué hardware necesito para ejecutar un modelo de 7B en local?
+- En los resultados de la comunidad de llama.cpp para Llama 2 7B Q4_0, una RTX 4060 Ti de 8 GB llega a unos 64 tokens por segundo y una RTX 4090 a unos 186. Ollama indica llama3.1 8b con una descarga de 4,9 GB; prevé más memoria que el tamaño del archivo para el contexto. Toma los valores como indicac
+- ¿Las APIs en la nube cumplen el RGPD?
+- Depende de tu montaje, no solo del proveedor. Según el artículo 28 del RGPD, un encargado necesita un contrato contigo y debe ofrecer medidas adecuadas. Revisa las condiciones de tratamiento de datos del proveedor para tu plan y consulta a tu delegado de protección de datos; el uso local no elimina 
+- La [guía de modelos para principiantes](/es/local-llms/best-beginner-local-llm-models) cita Llama 3.2 3B, Phi-4 Mini 3.8B, Gemma 4 E2B, Llama 3.1 8B y Qwen3 8B como puntos de partida. Elige el tamaño que quepa en tu memoria y pruébalo con tus propios prompts.
+- ¿Cómo reduzco los costos de una API en la nube?
+- Usa un modelo más pequeño para tareas simples: los precios de salida listados van de 0,40 $ a 40 $ por millón de tokens. Usa endpoints por lotes cuando la velocidad lo permita (Anthropic y Google indican un 50 % menos), activa el caché de prompts y acorta los prompts. Con un volumen alto y constante
+- Sí. Herramientas como PromptQuorum pueden enviar un prompt a un modelo local de Ollama y a modelos en la nube y mostrar las respuestas lado a lado. Un patrón habitual es dirigir los prompts privados al modelo local y el resto a una API en la nube.
+- ¿Cuándo sale más barato un LLM local que una API?
+- Divide el precio del hardware entre la factura mensual de API menos la electricidad mensual. Con un hardware de 2.000, una factura mensual de 100 y 10 de electricidad, el punto de equilibrio es de unos 22 meses (cifras ilustrativas). Solo vale si el hardware se mantiene ocupado y cuentas el tiempo d
+- ¿Una API de LLM es lo mismo que una API REST?
+- Normalmente una API de LLM se ofrece como API REST: envías una solicitud HTTP con tu prompt y recibes texto generado. Según la [referencia de la API de OpenAI](https://developers.openai.com/api/reference/overview), su API es una API REST que se llama con solicitudes HTTP. «REST» describe el estilo d
+- LLM local: Se procesan en tu dispositivo. API en la nube: Se procesan en servidores del proveedor.
+- LLM local: Hardware y energía; sin tarifa por token. API en la nube: Pago por token; tarifas según el modelo.
+- LLM local: Depende del tamaño del modelo y del hardware. API en la nube: Modelos mejor clasificados en índices públicos.
+- LLM local: La fija tu hardware. API en la nube: La fijan el modelo y la carga del proveedor.
+- LLM local: Instalar una app y descargar un modelo. API en la nube: Crear una cuenta y una clave de API.
+- LLM local: Sí, una vez descargado el modelo. API en la nube: No, requiere conexión a internet.
+- LLM local: Tú decides cuándo cambiar. API en la nube: El proveedor cambia o retira modelos.
+- LLM local: Pesos abiertos: ajuste, cuantización. API en la nube: Sobre todo prompts y ajustes del proveedor.
+- نماذج LLM المحلية مقابل واجهات API السحابية: أيهما تختار في 2026؟
+- LLM محلي مقابل API سحابي 2026: التكلفة والخصوصية
+- يعمل نموذج LLM المحلي على عتاد تتحكم به ولا توجد عليه رسوم لكل رمز. أما واجهة API السحابية لنموذج LLM فتعمل على خوادم المزوّد وتُحاسَب لكل رمز. يقارن هذا الدليل الطريقتين في ثمانية عوامل، مع أسعار وشروط خصوصية ونتائج سرعة قُرئت من مصادرها في 23 ديسمبر 2026.
+- LLM محلي أم API سحابي؟ قارن التكلفة والخصوصية والسرعة والجودة في 8 عوامل، مع أسعار المزوّدين واختبارات سرعة من 2026.
+- **تعالج نماذج LLM المحلية الأوامر على عتادك الخاص دون رسوم لكل رمز، بينما تعالجها واجهات API السحابية على خوادم المزوّد وتحاسب لكل رمز.** تُظهر صفحات الأسعار التي قُرئت في 23 ديسمبر 2026 تعرفات من 0.10 دولار لكل مليون رمز إدخال حتى 40 دولارًا لكل مليون رمز إخراج.
+- المبتدئون الذين يشغّلون أول نموذج LLM محلي على عتاد استهلاكي
+- يعالج نموذج LLM المحلي الأوامر على عتاد تتحكم به دون رسوم لكل رمز، بينما تحاسب واجهة API السحابية لكل رمز وتعالج الأوامر على خوادم المزوّد؛ وتذكر صفحات الأسعار التي قُرئت في 23 ديسمبر 2026 من 0.10 إلى 40 دولارًا لكل مليون رمز للنماذج المقارَنة هنا.
+- نموذج LLM المحلي هو نموذج ذكاء اصطناعي تنزّله وتشغّله على حاسوبك. وواجهة API السحابية هي نموذج تستدعيه عبر الإنترنت وتدفع بحسب الاستخدام. أنت تبادل العتاد والإعداد والصيانة (محليًا) برسوم لكل رمز وبإرسال الأوامر إلى مزوّد (سحابيًا).
+- لا توجد رسوم لكل رمز محليًا، لكن العتاد والكهرباء ووقتك لها كلفة. تذكر صفحات أسعار المزوّدين (قُرئت في 23 ديسمبر 2026) مدخلات API من 0.10 دولار لكل مليون رمز ومخرجات حتى 40 دولارًا للنماذج في جدول التكاليف.
+- تُبقي المعالجة المحلية الأوامر على جهازك بحكم التصميم، لكنها ليست آمنة تلقائيًا: التحكم في الوصول والتحديثات والنسخ الاحتياطي على عاتقك. ويصف المزوّدون السحابيون استخدام البيانات في شروطهم الخاصة (انظر قسم الخصوصية).
+- في مؤشر Artificial Analysis Intelligence Index (قُرئ في 23 ديسمبر 2026) تأتي النماذج السحابية المملوكة في المراتب الأعلى؛ وأفضل نموذج مفتوح الأوزان في القائمة يحصل على 43 مقابل 65 للأول.
+- تتراوح نتائج مجتمع llama.cpp لنموذج 7B بين نحو 24 و186 رمزًا في الثانية بحسب الشريحة. لم تقس PromptQuorum أي سرعات سحابية.
+- اختر المحلي للبيانات الحساسة أو الحجم المرتفع المستمر أو العمل دون اتصال؛ واختر السحابي لأعلى جودة أو الحجم القليل أو كثرة المستخدمين؛ وقسّم بحسب حساسية البيانات إذا احتجت الاثنين.
+- **يعمل نموذج LLM المحلي على حاسوبك؛ أما واجهة API السحابية فترسل أمرك إلى خادم المزوّد وتعيد الإجابة.** مع النموذج المحلي يوجد ملف النموذج على قرصك وتقوم وحدة CPU أو GPU بالحساب. لا توجد رسوم لكل رمز، لكنك تحتاج عتادًا قادرًا على تشغيل النموذج.
+- مع **واجهة API سحابية** (OpenAI وAnthropic وGoogle وغيرها) ينتقل الأمر عبر الإنترنت إلى المزوّد، ويولّد نموذجه الإجابة، وتدفع لكل رمز. لا تملك أوزان النموذج أبدًا.
+- يوجد طريق ثالث بينهما: استئجار GPU أو استدعاء نموذج مفتوح الأوزان عبر API مستضافة. يُعالَج في قسم «أيهما تختار؟».
+- مسار الطلب: مع LLM محلي تُعالَج الرسالة على جهازك؛ ومع API سحابية تذهب الرسالة إلى خادم المزوّد وتعود الإجابة.
+- تُعالَج على خوادم المزوّد
+- عتاد وكهرباء؛ بلا رسوم لكل رمز
+- دفع لكل رمز؛ تختلف التعرفة بحسب النموذج
+- تعتمد على حجم النموذج والعتاد
+- أعلى النماذج ترتيبًا في المؤشرات العامة
+- يحددها النموذج وحمل المزوّد
+- المزوّد يغيّر النماذج أو يوقفها
+- غالبًا الأوامر وإعدادات المزوّد
+- **لا توجد على نموذج LLM المحلي رسوم لكل رمز لكنه يحتاج عتادًا؛ وتتراوح تعرفات API التي قُرئت في 23 ديسمبر 2026 بين 0.10 دولار لكل مليون رمز إدخال و40 دولارًا لكل مليون رمز إخراج بين النماذج أدناه.** كل الأرقام بالدولار الأمريكي لكل مليون رمز (إدخال / إخراج، الفئة القياسية) من صفحات أسعار المزوّدين: 
+- يذكر المزوّدون خصومات أيضًا. بحسب صفحاتهم، تقدّم Anthropic وGoogle خصمًا بنسبة 50% عبر واجهات الدفعات، وتذكر OpenAI أن الطلبات في الخلفية أرخص من السعر القياسي بنسبة 30% إلى 40% لعدة نماذج، وتحتسب Anthropic إصابات التخزين المؤقت بـ 0.1 من سعر الإدخال أو أقل. كما تذكر Anthropic نموذج Claude Opus 5.6 
+- GPT-6 Luna: 0.10 / 0.50 دولار
+- GPT-6.2 Sol: 2 / 10 دولار
+- GPT-6.3 Astra: 8 / 40 دولار
+- Haiku 5.5: 0.10 / 0.50 دولار
+- Gemini 2.5 Flash-Lite: 0.10 / 0.40 دولار
+- Gemini 3.1 Pro Preview: 2 / 12 دولار
+- Gemini Carbon: 4 / 20 دولار
+- مثال حسابي من الأسعار المذكورة (حساب وليس فاتورة مقيسة): 10 ملايين رمز إخراج شهريًا تكلّف 5 دولارات عند 0.50 دولار لكل مليون (GPT-6 Luna وHaiku 5.5)، و100 دولار عند 10 دولارات (GPT-6.2 Sol وSonnet 5.6)، و200 دولار عند 20 دولارًا (Claude Opus 5.6)، إضافة إلى رموز الإدخال.
+- **قاعدة تقريبية لنقطة التعادل:** سعر العتاد ÷ (فاتورة API الشهرية − كهرباء الشهر) = عدد الأشهر حتى يصبح المحلي أرخص. قارن مع نموذج API الذي ستستخدمه فعلًا، وغالبًا فئة اقتصادية لا نموذجًا رائدًا، واحسب العتاد الذي يبقى مشغولًا فقط. عتاد بسعر 2,000 وفاتورة API شهرية 100 وكهرباء 10 تعطي نحو 22 شهرًا (
+- **تكاليف خفية في الجانب المحلي:** وقت الإعداد والصيانة، وتحديثات النماذج وبرامج التشغيل، والتوافر الذي تتحمله بنفسك، والعتاد الخامل عند قلة الاستخدام. كما يعتمد عدد الرموز على المجزّئ واللغة ونوع المحتوى بحسب [الأسئلة الشائعة عن الأسعار لدى Anthropic](https://platform.claude.com/docs/en/about-claude
+- **يعالج نموذج LLM المحلي الأوامر على عتاد تتحكم به فلا يتلقاها أي مزوّد؛ وهذا يصف مكان المعالجة وليس ضمانًا أمنيًا.** تحتاج مع ذلك إلى ضبط الوصول والتحديثات والنسخ الاحتياطي، وتبقى البيانات التي تُحفظ داخل مؤسستك خاضعة لالتزاماتك الخاصة بالتدقيق والاحتفاظ.
+- ينشر المزوّدون السحابيون شروطهم الخاصة. بحسب [صفحة خصوصية المؤسسات لدى OpenAI](https://openai.com/enterprise-privacy/) (حُدّثت في 8 يناير 2026 وقُرئت في 23 ديسمبر 2026)، لا تُستخدم البيانات المرسلة إلى API لتدريب النماذج ما لم توافق صراحةً؛ وقد تحتفظ OpenAI بمدخلات API ومخرجاتها حتى 30 يومًا، ويتواف
+- بحسب [شروط Gemini API](https://aistudio.google.com/docs/terms) (سارية من 23 مارس 2026 وقُرئت في 23 ديسمبر 2026)، لا تستخدم Google الأوامر والردود من Paid Services لتحسين منتجاتها، بينما قد يُستخدم المحتوى المرسل عبر Unpaid Services للتحسين وقد يراجعه بشر. لم تختبر PromptQuorum أيًّا من هذه العبارات.
+- شروط المزوّدين تتغير. اقرأ الشروط السارية لخطتك ونقطة الاتصال بالضبط قبل إرسال بيانات حساسة.
+- **تحدد السرعة المحلية عتادك، وتتراوح نتائج مجتمع llama.cpp لنموذج 7B بين نحو 24 و186 رمزًا في الثانية.** يعرض الجدول نتائج توليد الرموز (tg128) التي أرسلها مستخدمون لنموذج Llama 2 7B Q4_0 من [نقاش CUDA في llama.cpp](https://github.com/ggml-org/llama.cpp/discussions/15013) (بدأ في 1 أغسطس 2025) و[نقا
+- تتفاوت السرعة السحابية بحسب النموذج وحمل المزوّد، وليس لدى PromptQuorum رقم مقيس لها. والنماذج المحلية الأكبر أبطأ وتحتاج ذاكرة أكثر: تذكر Ollama أن [llama3.3 بحجم 70B](https://ollama.com/library/llama3.3) تنزيله 43 GB وأن [llama3.1 بحجم 8B](https://ollama.com/library/llama3.1) تنزيله 4.9 GB.
+- NVIDIA RTX 4070 Ti SUPER (16 GB)
+- NVIDIA RTX 4060 Ti (8 GB)
+- Apple M4 Pro (16 GPU cores)
+- Apple M3 Pro (18 GPU cores)
+- **في مؤشر Artificial Analysis Intelligence Index الذي قُرئ في 23 ديسمبر 2026 تأتي النماذج السحابية المملوكة في المراتب الأعلى: Claude Opus 5.6 بـ 65 وClaude Fable 5.2 بـ 62 وGPT-6.3 Astra بـ 61.** وأفضل النماذج مفتوحة الأوزان في القائمة أدنى من ذلك، مثل Kimi K3.1 Pro بـ 43 وGLM-5.4 بـ 37 ([لوحة Arti
+- المؤشر درجة مركبة واحدة من جهة خارجية. فهو لا يبيّن أداء النموذج على مستنداتك، والنموذج مفتوح الأوزان لا يناسب الحاسوب المحمول تلقائيًا. تحقق من الحجم والذاكرة المطلوبة في صفحة النموذج قبل التنزيل.
+- في المهام المحدودة مثل التصنيف أو التلخيص، شغّل نموذجًا محليًا صغيرًا ونموذجًا سحابيًا على الأوامر الحقيقية العشرين نفسها وقارن النتائج بنفسك. ويسرد دليل [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) مرشحين محليين حاليين.
+- أيهما تختار: نموذج LLM محلي أم واجهة API سحابية؟
+- **اختر LLM محليًا إذا:** كانت أوامرك تحتوي بيانات لا تريد إرسالها إلى طرف ثالث، أو كان حجم مرتفع ومستمر يُبقي عتادك مشغولًا، أو احتجت العمل دون اتصال، أو أردت تثبيت إصدار النموذج بنفسك.
+- **اختر API سحابية إذا:** احتجت أعلى النماذج ترتيبًا، أو كان حجمك قليلًا أو متقلبًا، أو استخدمها كثيرون في وقت واحد، أو لم يكن لديك عتاد ولا وقت لتشغيلها.
+- **استأجر أو استخدم نماذج مفتوحة مستضافة إذا:** أردت أوزانًا مفتوحة دون شراء عتاد. راجع [استئجار GPU ومزوّدي API للاستدلال](/ar/power-local-llm/best-cloud-gpu-providers) و[مراجعة Novita AI](/ar/power-local-llm/novita-ai-review).
+- **قسّم بحسب الحساسية:** أبقِ الأوامر الخاصة على النموذج المحلي وأرسل الباقي إلى API سحابية. يمكن لأدوات مثل [PromptQuorum](/ar) إرسال أمر واحد إلى نموذج Ollama محلي وإلى نماذج سحابية جنبًا إلى جنب.
+- **احسب أولًا:** تشرح [حاسبة تكلفة الذكاء الاصطناعي المحلي مقابل السحابي](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) و[نموذج لغوي محلي مقابل وحدة معالجة رسومات سحابية: الأرخص؟](/ar/local-llms/local-llm-vs-cloud-gpu-cost) الأرقام بالتفصيل.
+- إطار القرار: المحلي للبيانات الحساسة والحجم المرتفع المستمر والعمل دون اتصال أو التعلّم؛ والسحابي لأعلى جودة أو الحجم القليل أو كثرة المستخدمين أو دون إعداد.
+- **يؤثر الاختيار في التزامات حماية البيانات بصورة مختلفة بحسب المنطقة؛ وما يلي ملخصات للمصادر المذكورة التي قُرئت في 23 ديسمبر 2026 وليس استشارة قانونية.** استشر محاميًا مؤهلًا قبل معالجة بيانات شخصية.
+- **الاتحاد الأوروبي (GDPR):** ينص نص GDPR (نسخة غير رسمية على [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) في المادة 28 على أن يستعين المتحكم بمعالجين قادرين على تطبيق تدابير مناسبة فقط، وعلى أن تُنظَّم المعالجة التي يجريها المعالج بعقد. والمزوّد السحابي الذي يعالج بيانات شخصية لحسابك هو عادةً 
+- **الاتحاد الأوروبي (قانون الذكاء الاصطناعي):** بحسب [Cuatrecasas](https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published) تؤجّل اللائحة (EU) 2026/1744 الصادرة في 8 يوليو 2026 التزامات الأنظمة عالية المخاطر إلى 2 ديسمبر 2027 لأنظمة الملحق III وإلى 2 أغسط
+- **اليابان:** يضع قانون APPI قواعد لتقديم البيانات الشخصية إلى أطراف ثالثة، بما في ذلك في الخارج. وتنشر لجنة حماية المعلومات الشخصية القانون وترجمة إنجليزية له على [ppc.go.jp](https://www.ppc.go.jp/en/legal/). لم تراجع PromptQuorum هذه الأحكام؛ تحقق منها قبل إرسال بيانات شخصية إلى API في الخارج.
+- **الصين:** بحسب [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17 مارس 2022)، تشترط المادة 38 من PIPL أحد ثلاثة مسارات لنقل البيانات إلى الخارج: تقييم أمني من CAC أو شهادة أو عقد قياسي من CAC. وقد تكون القواعد تغيّرت منذ ذلك الحين؛ تحقق من 
+- [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) — شغّل LLM محليًا لمقارنته بسير عملك مع API السحابية
+- [أفضل نماذج LLM المحلية 2026](/ar/local-llms/best-local-llms-2026) — النماذج المحلية الحالية ومتطلبات الذاكرة
+- [شرح تكميم LLM](/ar/local-llms/llm-quantization-explained) — كيف يخفّض التكميم متطلبات العتاد للنماذج المحلية
+- [قائمة التحقق من أمان LLM المحلي وخصوصيته](/ar/local-llms/local-llm-security-privacy-checklist) — تدقيق من 12 خطوة للإعدادات المحلية
+- [الرموز والتكاليف والحدود](/ar/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — كيف تعمل أسعار API
+- [أفضل نماذج LLM المحلية للمبتدئين](/ar/local-llms/best-beginner-local-llm-models) — من أين تبدأ مع الاستدلال المحلي
+- [الذكاء الاصطناعي المحلي مقابل السحابي: حاسبة التكلفة](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — الشراء مقابل الاستئجار بالأرقام
+- [نموذج لغوي محلي مقابل وحدة معالجة رسومات سحابية: الأرخص؟](/ar/local-llms/local-llm-vs-cloud-gpu-cost) — وحدات GPU المستأجرة مقابل عتادك
+- [استئجار GPU ومزوّدو API للاستدلال](/ar/power-local-llm/best-cloud-gpu-providers) — خيارات الاستئجار وAPI للنماذج المفتوحة، مع [مراجعة Novita AI](/ar/power-local-llm/novita-ai-review)
+- غالبًا نعم. بحسب [وثائق Ollama](https://docs.ollama.com/api/openai-compatibility) و[وثائق LM Studio](https://lmstudio.ai/docs/developer/openai-compat) يوفّر كلاهما API متوافقة مع OpenAI على localhost (العنوان http://localhost:11434/v1/ في Ollama وhttp://localhost:1234/v1 في LM Studio)، فتحتاج تطبيقا
+- هل يدرّب مزوّدو API السحابية على أوامري؟
+- لكل مزوّد قاعدته. بحسب صفحاتهم التي قُرئت في 23 ديسمبر 2026، تقول OpenAI إن بيانات API لا تُستخدم للتدريب دون موافقتك، وتقول Anthropic إن مدخلات المنتجات التجارية ومخرجاتها لا تُستخدم افتراضيًا، وتفرّق Google بين Paid Services وUnpaid Services. لم تختبر PromptQuorum ذلك؛ اقرأ شروط خطتك.
+- هل نموذج محلي بحجم 70B أفضل من نموذج سحابي رائد؟
+- ليس في مؤشر Artificial Analysis Intelligence Index (قُرئ في 23 ديسمبر 2026): أفضل نموذج مفتوح الأوزان في القائمة يحصل على 43 والأول على 65. قد تختلف مهامك أنت، فقارن على أوامرك. ونموذج 70B كبير أيضًا: تذكر Ollama أن llama3.3 70b تنزيله 43 GB.
+- في نتائج مجتمع llama.cpp لنموذج Llama 2 7B Q4_0 تصل بطاقة RTX 4060 Ti بذاكرة 8 GB إلى نحو 64 رمزًا في الثانية وبطاقة RTX 4090 إلى نحو 186. تذكر Ollama أن llama3.1 8b تنزيله 4.9 GB؛ خصّص ذاكرة أكبر من حجم الملف للسياق. اعتبر القيم مؤشرات لا ضمانات.
+- هل واجهات API السحابية متوافقة مع GDPR؟
+- يعتمد ذلك على إعدادك وليس على المزوّد وحده. بحسب المادة 28 من GDPR يحتاج المعالج إلى عقد معك ويجب أن يوفّر تدابير مناسبة. راجع شروط معالجة البيانات لدى المزوّد لخطتك واسأل مسؤول حماية البيانات لديك؛ والاستخدام المحلي لا يلغي التزاماتك الأخرى في GDPR.
+- يذكر [دليل نماذج المبتدئين](/ar/local-llms/best-beginner-local-llm-models) نماذج Llama 3.2 3B وPhi-4 Mini 3.8B وGemma 4 E2B وLlama 3.1 8B وQwen3 8B كنقاط بداية. اختر الحجم الذي يناسب ذاكرتك ثم اختبره على أوامرك.
+- كيف أخفّض تكاليف API السحابية؟
+- استخدم نموذجًا أصغر للمهام البسيطة، فأسعار الإخراج المذكورة تتراوح بين 0.40 و40 دولارًا لكل مليون رمز. استخدم نقاط الدفعات حيث تسمح السرعة (تذكر Anthropic وGoogle خصم 50%)، وفعّل التخزين المؤقت للأوامر، واختصر الأوامر. وعند الحجم المرتفع المستمر قارن مع عتاد محلي بصيغة نقطة التعادل أعلاه.
+- هل يمكنني استخدام النماذج المحلية والسحابية معًا؟
+- نعم. يمكن لأدوات مثل PromptQuorum إرسال أمر واحد إلى نموذج Ollama محلي وإلى نماذج سحابية وعرض الإجابات جنبًا إلى جنب. والنمط الشائع هو توجيه الأوامر الخاصة إلى النموذج المحلي والباقي إلى API سحابية.
+- متى يصبح LLM المحلي أرخص من API؟
+- اقسم سعر العتاد على فاتورة API الشهرية مطروحًا منها كهرباء الشهر. مع عتاد بسعر 2,000 وفاتورة شهرية 100 وكهرباء 10 تكون نقطة التعادل نحو 22 شهرًا (أرقام توضيحية). ولا ينطبق ذلك إلا إذا بقي العتاد مشغولًا وحسبت وقت الإعداد والصيانة.
+- هل API لنموذج LLM هي نفسها REST API؟
+- عادةً تُقدَّم API لنموذج LLM على شكل REST API: ترسل طلب HTTP مع أمرك وتتلقى نصًا مولَّدًا. بحسب [مرجع API لدى OpenAI](https://developers.openai.com/api/reference/overview) فإن واجهتها REST API تُستدعى بطلبات HTTP. تصف «REST» أسلوب الواجهة، وتصف «LLM API» خدمة النموذج التي خلفها.
+- نماذج LLM المحلية مقابل واجهات API السحابية: أيهما تختار في 2026؟
+- LLM محلي: تُعالَج على جهازك. API سحابية: تُعالَج على خوادم المزوّد.
+- LLM محلي: عتاد وكهرباء؛ بلا رسوم لكل رمز. API سحابية: دفع لكل رمز؛ تختلف التعرفة بحسب النموذج.
+- LLM محلي: تعتمد على حجم النموذج والعتاد. API سحابية: أعلى النماذج ترتيبًا في المؤشرات العامة.
+- LLM محلي: يحددها عتادك. API سحابية: يحددها النموذج وحمل المزوّد.
+- LLM محلي: تثبيت تطبيق وتنزيل نموذج. API سحابية: إنشاء حساب ومفتاح API.
+- LLM محلي: نعم، بعد تنزيل النموذج. API سحابية: لا، يلزم اتصال بالإنترنت.
+- LLM محلي: أنت تقرر متى تنتقل. API سحابية: المزوّد يغيّر النماذج أو يوقفها.
+- LLM محلي: أوزان مفتوحة: ضبط وتكميم. API سحابية: غالبًا الأوامر وإعدادات المزوّد.
+- LLM local vs API na nuvem 2026: custo e privacidade
+- Um LLM local roda em hardware que você controla e não tem tarifa por token. Uma API de LLM na nuvem roda nos servidores de um provedor e cobra por token. Este guia compara os dois caminhos em oito fatores, com preços, termos de privacidade e resultados de velocidade lidos nas fontes em 23 de dezembr
+- LLM local ou API na nuvem? Compare custo, privacidade, velocidade e qualidade em 8 fatores, com preços de provedores e testes de velocidade de 2026.
+- **LLMs locais processam os prompts no seu hardware sem tarifa por token; APIs na nuvem os processam em servidores do provedor e cobram por token.** Preços lidos em 23 de dezembro de 2026: de US$ 0,10 a US$ 40 por milhão de tokens.
+- Um LLM local processa os prompts em hardware que você controla e não tem tarifa por token, enquanto uma API na nuvem cobra por token e processa os prompts nos servidores do provedor; as páginas de preços lidas em 23 de dezembro de 2026 indicam de US$ 0,10 a US$ 40 por milhão de tokens para os modelo
+- Um LLM local é um modelo de IA que você baixa e executa no seu próprio computador. Uma API na nuvem é um modelo que você chama pela internet e paga conforme o uso. Você troca hardware, configuração e manutenção (local) por tarifas por token e pelo envio dos prompts a um provedor (nuvem).
+- No modo local não há tarifa por token, mas hardware, energia e seu tempo custam. As páginas de preços dos provedores (lidas em 23 de dezembro de 2026) indicam entradas de API a partir de US$ 0,10 por milhão de tokens e saídas de até US$ 40 para os modelos da tabela de custos.
+- O processamento local mantém os prompts no seu dispositivo por construção. Isso não o torna seguro automaticamente: controle de acesso, atualizações e backups ficam com você. Os provedores de nuvem descrevem o uso dos dados nos próprios termos (veja a seção de privacidade).
+- No Artificial Analysis Intelligence Index (lido em 23 de dezembro de 2026), os modelos com maior pontuação são modelos proprietários na nuvem; o melhor modelo de pesos abertos listado marca 43, contra 65 do primeiro.
+- Os resultados da comunidade do llama.cpp para um modelo de 7B vão de cerca de 24 a 186 tokens por segundo, conforme o chip. O PromptQuorum não mediu velocidades na nuvem.
+- Escolha local para dados sensíveis, volume alto e constante ou uso offline; nuvem para qualidade máxima, pouco volume ou muitos usuários; divida pela sensibilidade dos dados se precisar dos dois.
+- **Um LLM local roda no seu próprio computador; uma API na nuvem envia seu prompt ao servidor de um provedor e devolve a resposta.** Com um LLM local, o arquivo do modelo fica no seu disco e sua CPU ou GPU faz o trabalho. Não há tarifa por token, mas você precisa de hardware capaz de executar o model
+- Com uma **API na nuvem** (OpenAI, Anthropic, Google e outros), o prompt viaja pela internet até o provedor, o modelo dele gera a resposta e você paga por token. Você nunca tem os pesos do modelo.
+- Existe uma terceira via entre as duas: alugar uma GPU ou chamar um modelo de pesos abertos por uma API hospedada. Ela é tratada em "Qual escolher?".
+- Fluxo da requisição: com um LLM local o prompt é processado no seu dispositivo; com uma API na nuvem o prompt vai ao servidor do provedor e a resposta volta.
+- Processados no seu dispositivo
+- Processados em servidores do provedor
+- Hardware e energia; sem tarifa por token
+- Pagamento por token; tarifas variam por modelo
+- Depende do tamanho do modelo e do hardware
+- Modelos mais bem classificados em índices públicos
+- Definida pelo seu hardware
+- Definida pelo modelo e pela carga do provedor
+- Instalar um app e baixar um modelo
+- Criar uma conta e uma chave de API
+- Sim, depois de baixar o modelo
+- Não, exige conexão com a internet
+- Você decide quando trocar
+- O provedor altera ou aposenta modelos
+- Pesos abertos: ajuste, quantização
+- Principalmente prompts e ajustes do provedor
+- **Um LLM local não tem tarifa por token, mas exige hardware; as tarifas de API lidas em 23 de dezembro de 2026 vão de US$ 0,10 por milhão de tokens de entrada a US$ 40 por milhão de tokens de saída entre os modelos abaixo.** Todos os valores são em dólares americanos por milhão de tokens (entrada / 
+- Os provedores também listam descontos. Segundo as páginas deles, Anthropic e Google oferecem 50% de desconto nas APIs em lote, a OpenAI lista requisições em segundo plano de 30% a 40% abaixo do preço padrão para vários modelos, e a Anthropic cobra acertos de cache a 0,1 vez o preço de entrada ou men
+- GPT-6 Luna: US$ 0,10 / 0,50
+- GPT-6.3 Astra: US$ 8 / 40
+- Haiku 5.5: US$ 0,10 / 0,50
+- Gemini 2.5 Flash-Lite: US$ 0,10 / 0,40
+- Gemini 3.1 Pro Preview: US$ 2 / 12
+- Gemini Carbon: US$ 4 / 20
+- Exemplo de cálculo com os preços listados (aritmética, não uma fatura medida): 10 milhões de tokens de saída por mês custam US$ 5 a US$ 0,50 por milhão (GPT-6 Luna, Haiku 5.5), US$ 100 a US$ 10 (GPT-6.2 Sol, Sonnet 5.6) e US$ 200 a US$ 20 (Claude Opus 5.6), além dos tokens de entrada.
+- **Regra prática do ponto de equilíbrio:** preço do hardware ÷ (fatura mensal da API − energia mensal) = meses até o local ficar mais barato. Compare com o modelo de API que você realmente usaria, muitas vezes uma faixa econômica e não um modelo de ponta, e conte só o hardware que fica ocupado. Um ha
+- **Custos ocultos do lado local:** tempo de configuração e manutenção, atualizações de modelos e drivers, disponibilidade que você mesmo assume e hardware ocioso quando o uso é baixo. Segundo as [perguntas frequentes de preços da Anthropic](https://platform.claude.com/docs/en/about-claude/pricing), a
+- **Um LLM local processa os prompts em hardware que você controla, então nenhum provedor os recebe; isso descreve onde o processamento acontece e não é uma garantia de segurança.** Você ainda precisa de controle de acesso, correções e backups, e os dados que ficam dentro de casa continuam sujeitos às
+- Os provedores de nuvem publicam os próprios termos. Segundo a [página de privacidade empresarial da OpenAI](https://openai.com/enterprise-privacy/) (atualizada em 8 de janeiro de 2026, lida em 23 de dezembro de 2026), os dados enviados à API não são usados para treinar os modelos, a menos que você t
+- Segundo os [termos da API Gemini](https://aistudio.google.com/docs/terms) (em vigor desde 23 de março de 2026, lidos em 23 de dezembro de 2026), o Google não usa prompts e respostas dos Paid Services para melhorar seus produtos, enquanto o conteúdo enviado por Unpaid Services pode ser usado para mel
+- Os termos dos provedores mudam. Leia os termos vigentes do seu plano e endpoint exatos antes de enviar dados sensíveis.
+- **A velocidade local depende do seu hardware, e os resultados da comunidade do llama.cpp para um modelo de 7B vão de cerca de 24 a 186 tokens por segundo.** A tabela traz resultados de geração de tokens (tg128) enviados por usuários para o Llama 2 7B Q4_0, do [tópico CUDA do llama.cpp](https://githu
+- A velocidade na nuvem varia com o modelo e a carga do provedor; o PromptQuorum não tem valor medido. Modelos locais maiores são mais lentos e pedem mais memória: a Ollama lista o [llama3.3 de 70B](https://ollama.com/library/llama3.3) com download de 43 GB e o [llama3.1 de 8B](https://ollama.com/libr
+- NVIDIA RTX 4070 Ti SUPER (16 GB)
+- NVIDIA RTX 4060 Ti (8 GB)
+- Apple M4 Pro (16 GPU cores)
+- Apple M3 Pro (18 GPU cores)
+- **No Artificial Analysis Intelligence Index lido em 23 de dezembro de 2026, os modelos com maior pontuação são modelos proprietários na nuvem: Claude Opus 5.6 com 65, Claude Fable 5.2 com 62 e GPT-6.3 Astra com 61.** Os melhores modelos de pesos abertos listados ficam abaixo, por exemplo Kimi K3.1 P
+- O índice é uma única pontuação composta de um terceiro. Ele não diz como um modelo se sai com os seus documentos, e um modelo de pesos abertos não cabe automaticamente em um notebook. Confira o tamanho e a memória necessária na página do modelo antes de baixá-lo.
+- Para tarefas restritas, como classificar ou resumir, rode um modelo local pequeno e um modelo na nuvem com os mesmos 20 prompts reais e compare os resultados você mesmo. O guia [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) lista candidatos locais atuais.
+- Use este roteiro de decisão:
+- **Escolha um LLM local se:** seus prompts contêm dados que você não quer enviar a terceiros, um volume alto e constante mantém seu hardware ocupado, você precisa de uso offline ou quer fixar a versão do modelo por conta própria.
+- **Escolha uma API na nuvem se:** você precisa dos modelos mais bem classificados, seu volume é baixo ou irregular, muitas pessoas usam ao mesmo tempo ou você não tem hardware nem tempo para operar.
+- **Alugue ou use modelos abertos hospedados se:** você quer pesos abertos sem comprar hardware. Veja [aluguel de GPU e provedores de API de inferência](/pt/power-local-llm/best-cloud-gpu-providers) e a [análise da Novita AI](/pt/power-local-llm/novita-ai-review).
+- **Divida pela sensibilidade:** mantenha os prompts privados no modelo local e envie o resto a uma API na nuvem. Ferramentas como o [PromptQuorum](/pt) podem enviar um prompt a um modelo local do Ollama e a modelos na nuvem, lado a lado.
+- **Faça as contas primeiro:** a [calculadora de custo IA local vs IA na nuvem](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) e [LLM local vs GPU na nuvem: o que sai mais barato?](/pt/local-llms/local-llm-vs-cloud-gpu-cost) detalham os números.
+- Roteiro de decisão: local para dados sensíveis, volume alto e constante, uso offline ou aprendizado; nuvem para qualidade máxima, pouco volume, muitos usuários ou zero configuração.
+- **A escolha afeta de modo diferente as obrigações de proteção de dados conforme a região; o que segue resume as fontes citadas, lidas em 23 de dezembro de 2026, e não é aconselhamento jurídico.** Consulte um advogado qualificado antes de tratar dados pessoais.
+- **UE (GDPR):** o texto do GDPR (cópia não oficial em [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) prevê no artigo 28 que o controlador só use operadores capazes de aplicar medidas adequadas, e que o tratamento por um operador seja regido por contrato. Um provedor de nuvem que trata dados pesso
+- **UE (Lei de IA):** segundo a [Cuatrecasas](https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published), o Regulamento (UE) 2026/1744, de 8 de julho de 2026, adia as obrigações de alto risco para 2 de dezembro de 2027 nos sistemas do anexo III e 2 de agosto
+- **Japão:** a APPI fixa regras para fornecer dados pessoais a terceiros, inclusive no exterior. A Personal Information Protection Commission publica a lei e uma tradução em inglês em [ppc.go.jp](https://www.ppc.go.jp/en/legal/). O PromptQuorum não revisou essas disposições; confira-as antes de enviar
+- **China:** segundo a [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17 de março de 2022), o artigo 38 da PIPL exige um de três caminhos para transferências ao exterior: avaliação de segurança da CAC, certificação ou contrato padrão da CAC. 
+- [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) — ponha um LLM local para rodar e compare com seu fluxo de API na nuvem
+- [Melhores LLMs locais 2026](/pt/local-llms/best-local-llms-2026) — modelos locais atuais e requisitos de RAM
+- [Quantização de LLM explicada](/pt/local-llms/llm-quantization-explained) — como a quantização reduz as necessidades de hardware dos modelos locais
+- [Lista de verificação de segurança e privacidade para LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist) — auditoria de 12 etapas para instalações locais
+- [Tokens, custos e limites](/pt/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — como funciona o preço das APIs
+- [Melhores modelos LLM locais para iniciantes](/pt/local-llms/best-beginner-local-llm-models) — por onde começar com inferência local
+- [IA local vs IA na nuvem: calculadora de custo](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — montar ou alugar, em números
+- [LLM local vs GPU na nuvem: o que sai mais barato?](/pt/local-llms/local-llm-vs-cloud-gpu-cost) — GPUs alugadas contra hardware próprio
+- [Aluguel de GPU e provedores de API de inferência](/pt/power-local-llm/best-cloud-gpu-providers) — opções de aluguel e API para modelos abertos, mais a [análise da Novita AI](/pt/power-local-llm/novita-ai-review)
+- Posso alternar entre modelos locais e na nuvem no mesmo aplicativo?
+- Muitas vezes sim. Segundo a [documentação do Ollama](https://docs.ollama.com/api/openai-compatibility) e a do [LM Studio](https://lmstudio.ai/docs/developer/openai-compat), ambos oferecem uma API compatível com a OpenAI em localhost (http://localhost:11434/v1/ no Ollama, http://localhost:1234/v1 no 
+- Os provedores de API na nuvem treinam com os meus prompts?
+- Cada provedor indica a própria regra. Segundo as páginas deles lidas em 23 de dezembro de 2026, a OpenAI diz que os dados da API não são usados para treinamento sem sua adesão, a Anthropic diz que entradas e saídas dos produtos comerciais não são usadas por padrão, e o Google distingue Paid Services
+- Um modelo local de 70B é melhor que um modelo de ponta na nuvem?
+- Não no Artificial Analysis Intelligence Index (lido em 23 de dezembro de 2026): o melhor modelo de pesos abertos listado marca 43 e o primeiro, 65. Suas próprias tarefas podem dar outro resultado, então compare com os seus prompts. Um modelo de 70B também é grande: a Ollama lista o llama3.3 70b com 
+- Que hardware preciso para rodar um modelo de 7B localmente?
+- Nos resultados da comunidade do llama.cpp para o Llama 2 7B Q4_0, uma RTX 4060 Ti de 8 GB chega a cerca de 64 tokens por segundo e uma RTX 4090 a cerca de 186. A Ollama lista o llama3.1 8b com download de 4,9 GB; reserve mais memória que o tamanho do arquivo para o contexto. Trate os valores como in
+- As APIs na nuvem estão em conformidade com o GDPR?
+- Depende da sua configuração, não só do provedor. Pelo artigo 28 do GDPR, um operador precisa de um contrato com você e deve oferecer medidas adequadas. Confira os termos de tratamento de dados do provedor para o seu plano e consulte seu encarregado de proteção de dados; o uso local não elimina suas 
+- O [guia de modelos para iniciantes](/pt/local-llms/best-beginner-local-llm-models) cita Llama 3.2 3B, Phi-4 Mini 3.8B, Gemma 4 E2B, Llama 3.1 8B e Qwen3 8B como pontos de partida. Escolha o tamanho que cabe na sua memória e teste com os seus próprios prompts.
+- Como reduzo os custos de uma API na nuvem?
+- Use um modelo menor para tarefas simples: os preços de saída listados vão de US$ 0,40 a US$ 40 por milhão de tokens. Use endpoints em lote quando a velocidade permitir (Anthropic e Google listam 50% de desconto), ative o cache de prompts e encurte os prompts. Para volume alto e constante, compare co
+- Sim. Ferramentas como o PromptQuorum podem enviar um prompt a um modelo local do Ollama e a modelos na nuvem e mostrar as respostas lado a lado. Um padrão comum é direcionar os prompts privados ao modelo local e o resto a uma API na nuvem.
+- Quando um LLM local fica mais barato que uma API?
+- Divida o preço do hardware pela fatura mensal da API menos a energia mensal. Com hardware de 2.000, fatura mensal de 100 e 10 de energia, o ponto de equilíbrio é de cerca de 22 meses (números ilustrativos). Só vale se o hardware ficar ocupado e você contar o tempo de configuração e manutenção.
+- Uma API de LLM é a mesma coisa que uma API REST?
+- Normalmente uma API de LLM é oferecida como API REST: você envia uma requisição HTTP com o seu prompt e recebe texto gerado. Segundo a [referência da API da OpenAI](https://developers.openai.com/api/reference/overview), a API dela é uma API REST chamada por requisições HTTP. "REST" descreve o estilo
+- LLM local: Processados no seu dispositivo. API na nuvem: Processados em servidores do provedor.
+- LLM local: Hardware e energia; sem tarifa por token. API na nuvem: Pagamento por token; tarifas variam por modelo.
+- LLM local: Depende do tamanho do modelo e do hardware. API na nuvem: Modelos mais bem classificados em índices públicos.
+- LLM local: Definida pelo seu hardware. API na nuvem: Definida pelo modelo e pela carga do provedor.
+- LLM local: Instalar um app e baixar um modelo. API na nuvem: Criar uma conta e uma chave de API.
+- LLM local: Sim, depois de baixar o modelo. API na nuvem: Não, exige conexão com a internet.
+- LLM local: Você decide quando trocar. API na nuvem: O provedor altera ou aposenta modelos.
+- LLM local: Pesos abertos: ajuste, quantização. API na nuvem: Principalmente prompts e ajustes do provedor.
+- Lokales LLM vs. Cloud-API 2026: Kosten, Datenschutz, Tempo
+- Ein lokales LLM läuft auf Hardware, die Sie selbst betreiben, und kennt keine Gebühr pro Token. Eine Cloud-LLM-API läuft auf den Servern eines Anbieters und rechnet pro Token ab. Dieser Leitfaden vergleicht beide Wege in acht Faktoren, mit Anbieterpreisen, Datenschutzbedingungen und Tempo-Ergebnisse
+- Lokales LLM oder Cloud-API? Vergleich von Kosten, Datenschutz, Geschwindigkeit und Qualität in 8 Faktoren, mit Anbieterpreisen und Tempotests 2026.
+- **Lokale LLMs verarbeiten Prompts auf Ihrer eigenen Hardware ohne Gebühr pro Token; Cloud-APIs verarbeiten sie auf Anbieterservern und rechnen pro Token ab.** Preisseiten der Anbieter nennen (gelesen am 23. Dezember 2026) Tarife von 0,10 $ pro 1 Mio. Eingabe-Tokens bis 40 $ pro 1 Mio. Ausgabe-Tokens
+- Einsteiger, die ihr erstes lokales LLM auf Consumer-Hardware betreiben
+- Ein lokales LLM verarbeitet Prompts auf Hardware, die Sie kontrollieren, und hat keine Gebühr pro Token; eine Cloud-API rechnet pro Token ab und verarbeitet Prompts auf den Servern des Anbieters. Preisseiten (gelesen am 23. Dezember 2026) nennen für die hier verglichenen Modelle 0,10 bis 40 $ pro 1 
+- Ein lokales LLM ist ein KI-Modell, das Sie herunterladen und auf Ihrem eigenen Computer ausführen. Eine Cloud-API ist ein Modell, das Sie über das Internet aufrufen und nach Nutzung bezahlen. Sie tauschen Hardware, Einrichtung und Pflege (lokal) gegen Gebühren pro Token und das Senden von Prompts an
+- Lokal fällt keine Gebühr pro Token an, aber Hardware, Strom und Ihre Zeit kosten. Preisseiten der Anbieter (gelesen am 23. Dezember 2026) nennen API-Eingaben ab 0,10 $ pro 1 Mio. Tokens und Ausgaben bis 40 $ für die Modelle der Kostentabelle.
+- Lokale Verarbeitung hält Prompts konstruktionsbedingt auf Ihrem Gerät. Sicher ist sie damit nicht automatisch: Zugriffskontrolle, Updates und Backups liegen bei Ihnen. Cloud-Anbieter beschreiben die Datennutzung in ihren eigenen Bedingungen (siehe Abschnitt Datenschutz).
+- Im Artificial Analysis Intelligence Index (gelesen am 23. Dezember 2026) sind die Modelle mit den höchsten Werten proprietäre Cloud-Modelle; das beste gelistete Open-Weights-Modell erreicht 43 gegenüber 65 an der Spitze.
+- Community-Ergebnisse von llama.cpp für ein 7B-Modell reichen je nach Chip von etwa 24 bis 186 Tokens pro Sekunde. PromptQuorum hat keine eigenen Cloud-Geschwindigkeiten gemessen.
+- Wählen Sie lokal bei sensiblen Daten, gleichbleibend hohem Volumen oder Offline-Nutzung, Cloud bei Spitzenqualität, geringem Volumen oder vielen Nutzern; nach Datensensibilität aufteilen, wenn Sie beides brauchen.
+- **Ein lokales LLM läuft auf Ihrem eigenen Computer; eine Cloud-API schickt Ihren Prompt an den Server eines Anbieters und liefert die Antwort zurück.** Bei einem lokalen LLM liegt die Modelldatei auf Ihrer Festplatte und Ihre CPU oder GPU rechnet. Es fällt keine Gebühr pro Token an, aber Sie brauche
+- Bei einer **Cloud-API** (OpenAI, Anthropic, Google und andere) reist der Prompt über das Internet zum Anbieter, dessen Modell erzeugt die Antwort, und Sie zahlen pro Token. Die Modellgewichte besitzen Sie nie.
+- Dazwischen liegt ein dritter Weg: Sie können eine GPU mieten oder ein Open-Weights-Modell über eine gehostete API aufrufen. Er wird unter „Was sollten Sie wählen?“ behandelt.
+- Anfrageweg: Beim lokalen LLM wird der Prompt auf Ihrem Gerät verarbeitet; bei einer Cloud-API geht der Prompt an den Server des Anbieters und die Antwort kommt zurück.
+- Verarbeitung auf Ihrem Gerät
+- Verarbeitung auf Anbieterservern
+- Hardware und Strom; keine Token-Gebühr
+- Abrechnung pro Token; Tarife je Modell
+- Abhängig von Modellgröße und Hardware
+- Spitzenreiter in öffentlichen Indizes
+- Bestimmt durch Ihre Hardware
+- Bestimmt durch Modell und Anbieterlast
+- App installieren, Modell laden
+- Konto und API-Schlüssel anlegen
+- Ja, sobald das Modell geladen ist
+- Nein, Internetverbindung nötig
+- Sie entscheiden, wann Sie wechseln
+- Anbieter ändert oder stellt Modelle ein
+- Offene Gewichte: Tuning, Quantisierung
+- Meist Prompts und Anbieter-Einstellungen
+- **Ein lokales LLM hat keine Gebühr pro Token, braucht aber Hardware; die am 23. Dezember 2026 gelesenen API-Tarife reichen bei den Modellen unten von 0,10 $ pro 1 Mio. Eingabe-Tokens bis 40 $ pro 1 Mio. Ausgabe-Tokens.** Alle Angaben sind US-Dollar pro 1 Mio. Tokens (Eingabe / Ausgabe, Standardtarif
+- Die Anbieter nennen auch Rabatte. Laut ihren Seiten gewähren Anthropic und Google 50 % Nachlass über ihre Batch-APIs, OpenAI führt Hintergrundanfragen für mehrere Modelle 30 bis 40 % unter dem Standardpreis, und Anthropic berechnet Cache-Treffer mit dem 0,1-Fachen des Eingabepreises oder weniger. An
+- GPT-6 Luna: 0,10 $ / 0,50 $
+- GPT-6.3 Astra: 8 $ / 40 $
+- Haiku 5.5: 0,10 $ / 0,50 $
+- Gemini 2.5 Flash-Lite: 0,10 $ / 0,40 $
+- Gemini 3.1 Pro Preview: 2 $ / 12 $
+- Gemini Carbon: 4 $ / 20 $
+- Rechenbeispiel aus den genannten Preisen (Arithmetik, keine gemessene Rechnung): 10 Mio. Ausgabe-Tokens im Monat kosten 5 $ bei 0,50 $ pro 1 Mio. (GPT-6 Luna, Haiku 5.5), 100 $ bei 10 $ (GPT-6.2 Sol, Sonnet 5.6) und 200 $ bei 20 $ (Claude Opus 5.6), zuzüglich Eingabe-Tokens.
+- **Faustformel für den Break-even:** Hardwarepreis ÷ (monatliche API-Rechnung − monatliche Stromkosten) = Monate, bis lokal günstiger wird. Vergleichen Sie mit dem API-Modell, das Sie wirklich nutzen würden, oft eine Budget-Stufe statt eines Flaggschiffs, und rechnen Sie nur Hardware ein, die ausgela
+- **Versteckte Kosten auf der lokalen Seite:** Einrichtungs- und Wartungszeit, Modell- und Treiber-Updates, Verfügbarkeit, die Sie selbst tragen, und ungenutzte Hardware bei geringer Last. Die Token-Zahl hängt laut [Anthropics Preis-FAQ](https://platform.claude.com/docs/en/about-claude/pricing) außerd
+- **Ein lokales LLM verarbeitet Prompts auf Hardware, die Sie kontrollieren, sodass kein Anbieter sie erhält; das beschreibt, wo verarbeitet wird, und ist keine Sicherheitsgarantie.** Zugriffskontrolle, Patches und Backups brauchen Sie trotzdem, und Daten, die im Haus bleiben, unterliegen weiterhin Ih
+- Cloud-Anbieter veröffentlichen eigene Bedingungen. Laut [OpenAIs Enterprise-Datenschutzseite](https://openai.com/enterprise-privacy/) (aktualisiert am 8. Januar 2026, gelesen am 23. Dezember 2026) werden an die API gesendete Daten nicht zum Training der Modelle verwendet, außer Sie haben ausdrücklic
+- Laut den [Gemini-API-Bedingungen](https://aistudio.google.com/docs/terms) (gültig ab 23. März 2026, gelesen am 23. Dezember 2026) nutzt Google Prompts und Antworten aus Paid Services nicht zur Produktverbesserung, während über Unpaid Services gesendete Inhalte zur Verbesserung genutzt und von Mensch
+- Anbieterbedingungen ändern sich. Lesen Sie die aktuellen Bedingungen für Ihren genauen Tarif und Endpunkt, bevor Sie sensible Daten senden.
+- **Das lokale Tempo hängt von Ihrer Hardware ab; Community-Ergebnisse von llama.cpp für ein 7B-Modell reichen von etwa 24 bis 186 Tokens pro Sekunde.** Die Tabelle nennt von Nutzern eingereichte Ergebnisse zur Token-Erzeugung (tg128) für Llama 2 7B Q4_0 aus dem [llama.cpp-CUDA-Thread](https://github.
+- Das Cloud-Tempo schwankt mit Modell und Anbieterlast; PromptQuorum hat dafür keinen gemessenen Wert. Größere lokale Modelle sind langsamer und brauchen mehr Speicher: Ollama nennt [llama3.3 mit 70B](https://ollama.com/library/llama3.3) als Download von 43 GB und [llama3.1 mit 8B](https://ollama.com/
+- NVIDIA RTX 4070 Ti SUPER (16 GB)
+- NVIDIA RTX 4060 Ti (8 GB)
+- Apple M4 Pro (16 GPU cores)
+- Apple M3 Pro (18 GPU cores)
+- **Im Artificial Analysis Intelligence Index (gelesen am 23. Dezember 2026) sind die Modelle mit den höchsten Werten proprietäre Cloud-Modelle: Claude Opus 5.6 mit 65, Claude Fable 5.2 mit 62 und GPT-6.3 Astra mit 61.** Die besten gelisteten Open-Weights-Modelle liegen niedriger, etwa Kimi K3.1 Pro m
+- Der Index ist ein einzelner Gesamtwert eines Drittanbieters. Er sagt nicht, wie ein Modell bei Ihren Dokumenten abschneidet, und ein Open-Weights-Modell passt nicht automatisch auf einen Laptop. Prüfen Sie Größe und Speicherbedarf auf der Modellseite, bevor Sie es laden.
+- Lassen Sie bei engen Aufgaben wie Klassifikation oder Zusammenfassung ein kleines lokales Modell und ein Cloud-Modell mit denselben 20 echten Prompts laufen und vergleichen Sie die Ergebnisse selbst. Der Leitfaden [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) nennt aktuelle lokale Ka
+- Nutzen Sie diesen Entscheidungsrahmen:
+- **Wählen Sie ein lokales LLM, wenn:** Ihre Prompts Daten enthalten, die Sie nicht an Dritte senden möchten, ein gleichbleibend hohes Volumen Ihre Hardware auslastet, Sie offline arbeiten müssen oder die Modellversion selbst festlegen wollen.
+- **Wählen Sie eine Cloud-API, wenn:** Sie die bestplatzierten Modelle brauchen, Ihr Volumen gering oder schwankend ist, viele Personen gleichzeitig zugreifen oder Sie weder Hardware noch Zeit für den Betrieb haben.
+- **Mieten oder gehostete offene Modelle nutzen, wenn:** Sie offene Gewichte ohne Hardwarekauf möchten. Siehe [GPU-Miete und Inferenz-API-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) und die [Novita-AI-Bewertung](/de/power-local-llm/novita-ai-review).
+- **Nach Sensibilität aufteilen:** Private Prompts bleiben beim lokalen Modell, der Rest geht an eine Cloud-API. Werkzeuge wie [PromptQuorum](/de) können einen Prompt parallel an ein lokales Ollama-Modell und an Cloud-Modelle senden.
+- **Erst rechnen:** Der [Kostenrechner Lokale KI vs. Cloud-KI](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) und [Lokale LLMs vs. Cloud-GPU: Was ist günstiger?](/de/local-llms/local-llm-vs-cloud-gpu-cost) rechnen die Zahlen durch.
+- Entscheidungsrahmen: lokal bei sensiblen Daten, gleichbleibend hohem Volumen, Offline-Nutzung oder zum Lernen; Cloud bei Spitzenqualität, geringem Volumen, vielen Nutzern oder ohne Einrichtung.
+- **Die Wahl wirkt sich je nach Region unterschiedlich auf Datenschutzpflichten aus; die folgenden Punkte sind Zusammenfassungen der am 23. Dezember 2026 gelesenen Quellen und keine Rechtsberatung.** Fragen Sie eine qualifizierte Juristin oder einen Juristen, bevor Sie personenbezogene Daten verarbeit
+- **EU (DSGVO):** Der Text der DSGVO (inoffizielle Kopie auf [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) sieht in Artikel 28 vor, dass Verantwortliche nur Auftragsverarbeiter einsetzen, die geeignete Maßnahmen gewährleisten, und dass die Verarbeitung durch einen Auftragsverarbeiter über einen V
+- **EU (KI-Verordnung):** Laut [Cuatrecasas](https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published) verschiebt die Verordnung (EU) 2026/1744 vom 8. Juli 2026 die Pflichten für Hochrisiko-Systeme auf den 2. Dezember 2027 für Anhang-III-Systeme und den 2. 
+- **Japan:** Das APPI regelt die Weitergabe personenbezogener Daten an Dritte, auch im Ausland. Die Personal Information Protection Commission veröffentlicht das Gesetz und eine englische Übersetzung auf [ppc.go.jp](https://www.ppc.go.jp/en/legal/). PromptQuorum hat diese Bestimmungen nicht geprüft; p
+- **China:** Laut [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17. März 2022) verlangt Artikel 38 des PIPL für Übermittlungen ins Ausland einen von drei Wegen: eine Sicherheitsbewertung der CAC, eine Zertifizierung oder einen CAC-Standardve
+- [Ollama installieren](/de/local-llms/how-to-install-ollama) — ein lokales LLM zum Vergleich mit Ihrem Cloud-API-Workflow einrichten
+- [Beste lokale LLMs 2026](/de/local-llms/best-local-llms-2026) — aktuelle lokale Modelle und RAM-Anforderungen
+- [LLM-Quantisierung erklärt](/de/local-llms/llm-quantization-explained) — wie Quantisierung den Hardwarebedarf lokaler Modelle senkt
+- [Sicherheits- und Datenschutz-Checkliste für lokale LLMs](/de/local-llms/local-llm-security-privacy-checklist) — 12-Schritte-Prüfung für lokale Setups
+- [Tokens, Kosten und Limits](/de/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — wie die API-Preisbildung funktioniert
+- [Beste lokale LLM-Modelle für Einsteiger](/de/local-llms/best-beginner-local-llm-models) — wo Sie mit lokaler Inferenz anfangen
+- [Lokale KI vs. Cloud-KI: Kostenrechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — Kaufen und Mieten in Zahlen
+- [Lokale LLMs vs. Cloud-GPU: Was ist günstiger?](/de/local-llms/local-llm-vs-cloud-gpu-cost) — gemietete GPUs gegen eigene Hardware
+- Oft ja. Laut der [Ollama-Dokumentation](https://docs.ollama.com/api/openai-compatibility) und der [LM-Studio-Dokumentation](https://lmstudio.ai/docs/developer/openai-compat) bieten beide eine OpenAI-kompatible API auf localhost (http://localhost:11434/v1/ bei Ollama, http://localhost:1234/v1 bei LM 
+- Jeder Anbieter nennt seine eigene Regel. Laut ihren am 23. Dezember 2026 gelesenen Seiten nutzt OpenAI API-Daten ohne Opt-in nicht zum Training, Anthropic nutzt Ein- und Ausgaben kommerzieller Produkte standardmäßig nicht, und Google unterscheidet Paid Services von Unpaid Services. PromptQuorum hat 
+- Ist ein lokales 70B-Modell besser als ein Cloud-Flaggschiff?
+- Nicht im Artificial Analysis Intelligence Index (gelesen am 23. Dezember 2026): Das beste gelistete Open-Weights-Modell erreicht 43, die Spitze 65. Für Ihre eigenen Aufgaben kann es anders aussehen, vergleichen Sie also mit Ihren Prompts. Ein 70B-Modell ist zudem groß: Ollama nennt llama3.3 70b als 
+- Welche Hardware brauche ich, um ein 7B-Modell lokal auszuführen?
+- In den Community-Ergebnissen von llama.cpp für Llama 2 7B Q4_0 erreicht eine RTX 4060 Ti mit 8 GB etwa 64 Tokens pro Sekunde und eine RTX 4090 etwa 186. Ollama nennt llama3.1 8b als Download von 4,9 GB; planen Sie für den Kontext mehr Speicher als die Dateigröße ein. Verstehen Sie die Werte als Anha
+- Das hängt von Ihrem Aufbau ab, nicht nur vom Anbieter. Nach Artikel 28 DSGVO braucht ein Auftragsverarbeiter einen Vertrag mit Ihnen und muss geeignete Maßnahmen bieten. Prüfen Sie die Auftragsverarbeitungsbedingungen des Anbieters für Ihren Tarif und fragen Sie Ihre Datenschutzbeauftragte oder Ihre
+- Der [Leitfaden für Einsteiger-Modelle](/de/local-llms/best-beginner-local-llm-models) nennt Llama 3.2 3B, Phi-4 Mini 3.8B, Gemma 4 E2B, Llama 3.1 8B und Qwen3 8B als Startpunkte. Wählen Sie die Größe, die in Ihren Speicher passt, und testen Sie sie mit Ihren eigenen Prompts.
+- Wie senke ich die Kosten für Cloud-APIs?
+- Nutzen Sie für einfache Aufgaben ein kleineres Modell: Die genannten Ausgabepreise reichen von 0,40 $ bis 40 $ pro 1 Mio. Tokens. Nutzen Sie Batch-Endpunkte, wo das Tempo es erlaubt (Anthropic und Google nennen 50 % Nachlass), setzen Sie Prompt-Caching ein und kürzen Sie Prompts. Bei dauerhaft hohem
+- Ja. Werkzeuge wie PromptQuorum können einen Prompt an ein lokales Ollama-Modell und an Cloud-Modelle senden und die Antworten nebeneinander zeigen. Üblich ist, private Prompts an das lokale Modell zu leiten und den Rest an eine Cloud-API.
+- Wann wird ein lokales LLM günstiger als eine API?
+- Teilen Sie den Hardwarepreis durch die monatliche API-Rechnung abzüglich der monatlichen Stromkosten. Bei 2.000 Hardwarepreis, 100 monatlicher Rechnung und 10 Strom liegt der Break-even bei etwa 22 Monaten (Beispielzahlen). Das gilt nur, wenn die Hardware ausgelastet ist und Sie Einrichtungs- und Wa
+- Ist eine LLM-API dasselbe wie eine REST-API?
+- Meist wird eine LLM-API als REST-API angeboten: Sie senden eine HTTP-Anfrage mit Ihrem Prompt und erhalten erzeugten Text. Laut der [OpenAI-API-Referenz](https://developers.openai.com/api/reference/overview) ist deren API eine REST-API, die Sie mit HTTP-Anfragen aufrufen. „REST“ beschreibt den Schni
+- Was bleibt bei lokalen LLMs aus Sicht der DSGVO zu tun?
+- Auch lokal bleiben Ihre Pflichten für die verarbeiteten personenbezogenen Daten bestehen, etwa technische und organisatorische Maßnahmen, Verarbeitungsverzeichnis und gegebenenfalls eine Datenschutz-Folgenabschätzung. Der Unterschied: Es entfällt der Auftragsverarbeitungsvertrag mit einem Cloud-Anbi
+- Sind lokale LLMs für den Mittelstand geeignet?
+- Sie können es sein, wenn die Last stimmt: Ein lokales Modell vermeidet Token-Gebühren und hält Prompts im eigenen Netz, verlangt aber Hardware, Betrieb und Updates. Beginnen Sie mit einem kleinen Modell aus dem [Leitfaden für Einsteiger-Modelle](/de/local-llms/best-beginner-local-llm-models), testen
+- Lokales LLM: Verarbeitung auf Ihrem Gerät. Cloud-API: Verarbeitung auf Anbieterservern.
+- Lokales LLM: Hardware und Strom; keine Token-Gebühr. Cloud-API: Abrechnung pro Token; Tarife je Modell.
+- Lokales LLM: Abhängig von Modellgröße und Hardware. Cloud-API: Spitzenreiter in öffentlichen Indizes.
+- Lokales LLM: Bestimmt durch Ihre Hardware. Cloud-API: Bestimmt durch Modell und Anbieterlast.
+- Lokales LLM: App installieren, Modell laden. Cloud-API: Konto und API-Schlüssel anlegen.
+- Lokales LLM: Ja, sobald das Modell geladen ist. Cloud-API: Nein, Internetverbindung nötig.
+- Lokales LLM: Sie entscheiden, wann Sie wechseln. Cloud-API: Anbieter ändert oder stellt Modelle ein.
+- Lokales LLM: Offene Gewichte: Tuning, Quantisierung. Cloud-API: Meist Prompts und Anbieter-Einstellungen.
+- LLM local vs API cloud 2026 : coûts et confidentialité
+- Un LLM local tourne sur du matériel que vous contrôlez et n\'a aucun frais par token. Une API LLM cloud tourne sur les serveurs d\'un fournisseur et facture au token. Ce guide compare les deux sur huit facteurs, avec des tarifs, des conditions de confidentialité et des résultats de vitesse lus à la 
+- LLM local ou API cloud ? Comparaison des coûts, de la confidentialité, de la vitesse et de la qualité sur 8 facteurs, avec tarifs et tests datés de 2026.
+- **Les LLMs locaux traitent les prompts sur votre matériel sans frais par token ; les APIs cloud les traitent sur les serveurs du fournisseur et facturent au token.** Tarifs lus le 23 décembre 2026 : de 0,10 $ à 40 $ par million de tokens.
+- Débutants qui exécutent leur premier LLM local sur du matériel grand public
+- Un LLM local traite les prompts sur du matériel que vous contrôlez et n\'a aucun frais par token, alors qu\'une API cloud facture au token et traite les prompts sur les serveurs du fournisseur ; les pages tarifaires lues le 23 décembre 2026 indiquent de 0,10 à 40 $ par million de tokens pour les mod
+- Un LLM local est un modèle d\'IA que vous téléchargez et exécutez sur votre propre ordinateur. Une API cloud est un modèle que vous appelez par internet et payez à l\'usage. Vous échangez le matériel, l\'installation et la maintenance (local) contre des frais au token et l\'envoi des prompts à un fo
+- En local, il n\'y a pas de frais par token, mais le matériel, l\'électricité et votre temps ont un coût. Les pages tarifaires des fournisseurs (lues le 23 décembre 2026) indiquent des entrées API à partir de 0,10 $ par million de tokens et des sorties jusqu\'à 40 $ pour les modèles du tableau des co
+- Le traitement local garde les prompts sur votre appareil par construction. Il n\'est pas automatiquement sûr : contrôle d\'accès, mises à jour et sauvegardes vous incombent. Les fournisseurs cloud décrivent l\'usage des données dans leurs propres conditions (voir la section confidentialité).
+- Dans l\'Artificial Analysis Intelligence Index (lu le 23 décembre 2026), les modèles les mieux notés sont des modèles cloud propriétaires ; le meilleur modèle à poids ouverts listé obtient 43 contre 65 pour le premier.
+- Les résultats communautaires de llama.cpp pour un modèle 7B vont d\'environ 24 à 186 tokens par seconde selon la puce. PromptQuorum n\'a mesuré aucune vitesse cloud.
+- Choisissez le local pour des données sensibles, un volume élevé et régulier ou un usage hors ligne ; le cloud pour la qualité maximale, un faible volume ou beaucoup d\'utilisateurs ; répartissez selon la sensibilité des données si vous avez besoin des deux.
+- **Un LLM local tourne sur votre propre ordinateur ; une API cloud envoie votre prompt au serveur d\'un fournisseur et renvoie la réponse.** Avec un LLM local, le fichier du modèle se trouve sur votre disque et votre CPU ou GPU fait le calcul. Il n\'y a pas de frais par token, mais il faut du matérie
+- Avec une **API cloud** (OpenAI, Anthropic, Google et d\'autres), le prompt voyage par internet jusqu\'au fournisseur, son modèle génère la réponse et vous payez au token. Vous ne détenez jamais les poids du modèle.
+- Une troisième voie existe entre les deux : louer un GPU ou appeler un modèle à poids ouverts via une API hébergée. Elle est traitée sous « Que choisir ? ».
+- Parcours d\'une requête : avec un LLM local, le prompt est traité sur votre appareil ; avec une API cloud, le prompt part vers le serveur du fournisseur et la réponse revient.
+- Traitées sur votre appareil
+- Traitées sur les serveurs du fournisseur
+- Matériel et énergie ; pas de frais au token
+- Facturation au token ; tarifs selon le modèle
+- Selon la taille du modèle et le matériel
+- Modèles les mieux classés dans les indices publics
+- Fixée par le modèle et la charge du fournisseur
+- Installer une appli, télécharger un modèle
+- Créer un compte et une clé API
+- Oui, une fois le modèle téléchargé
+- Non, connexion internet requise
+- Vous décidez quand changer
+- Le fournisseur modifie ou retire les modèles
+- Poids ouverts : réglage, quantification
+- Surtout prompts et réglages du fournisseur
+- **Un LLM local n\'a pas de frais par token mais exige du matériel ; les tarifs API lus le 23 décembre 2026 vont de 0,10 $ par million de tokens d\'entrée à 40 $ par million de tokens de sortie parmi les modèles ci-dessous.** Tous les montants sont en dollars américains par million de tokens (entrée 
+- Les fournisseurs indiquent aussi des remises. Selon leurs pages, Anthropic et Google proposent 50 % de moins via leurs APIs par lots, OpenAI affiche des requêtes en arrière-plan de 30 à 40 % sous le tarif standard pour plusieurs modèles, et Anthropic facture les accès au cache à 0,1 fois le prix d\'
+- GPT-6 Luna : 0,10 $ / 0,50 $
+- GPT-6.3 Astra : 8 $ / 40 $
+- Haiku 5.5 : 0,10 $ / 0,50 $
+- Gemini 2.5 Flash-Lite : 0,10 $ / 0,40 $
+- Gemini 3.1 Pro Preview : 2 $ / 12 $
+- Gemini Carbon : 4 $ / 20 $
+- Exemple de calcul à partir des prix listés (arithmétique, pas une facture mesurée) : 10 millions de tokens de sortie par mois coûtent 5 $ à 0,50 $ le million (GPT-6 Luna, Haiku 5.5), 100 $ à 10 $ (GPT-6.2 Sol, Sonnet 5.6) et 200 $ à 20 $ (Claude Opus 5.6), hors tokens d\'entrée.
+- **Règle du seuil de rentabilité :** prix du matériel ÷ (facture API mensuelle − électricité mensuelle) = mois avant que le local devienne moins cher. Comparez avec le modèle API que vous utiliseriez vraiment, souvent une gamme économique plutôt qu\'un modèle phare, et ne comptez que du matériel qui 
+- **Coûts cachés côté local :** temps d\'installation et de maintenance, mises à jour des modèles et des pilotes, disponibilité que vous assurez vous-même et matériel inactif quand l\'usage est faible. Le nombre de tokens dépend aussi du tokenizer, de la langue et du type de contenu, selon la [FAQ tar
+- **Un LLM local traite les prompts sur du matériel que vous contrôlez, donc aucun fournisseur ne les reçoit ; cela décrit où se fait le traitement, pas une garantie de sécurité.** Il faut quand même un contrôle d\'accès, des correctifs et des sauvegardes, et les données conservées en interne restent 
+- Les fournisseurs cloud publient leurs propres conditions. Selon la [page de confidentialité entreprise d\'OpenAI](https://openai.com/enterprise-privacy/) (mise à jour le 8 janvier 2026, lue le 23 décembre 2026), les données envoyées à l\'API ne servent pas à entraîner ses modèles sauf acceptation ex
+- Selon les [conditions de l\'API Gemini](https://aistudio.google.com/docs/terms) (en vigueur le 23 mars 2026, lues le 23 décembre 2026), Google n\'utilise pas les prompts et réponses des Paid Services pour améliorer ses produits, tandis que le contenu envoyé via les Unpaid Services peut servir à les 
+- Les conditions des fournisseurs changent. Lisez les conditions en vigueur pour votre offre et votre point d\'accès exacts avant d\'envoyer des données sensibles.
+- **La vitesse locale dépend de votre matériel, et les résultats communautaires de llama.cpp pour un modèle 7B vont d\'environ 24 à 186 tokens par seconde.** Le tableau reprend des résultats de génération de tokens (tg128) soumis par des utilisateurs pour Llama 2 7B Q4_0, issus du [fil CUDA de llama.c
+- La vitesse cloud varie selon le modèle et la charge du fournisseur ; PromptQuorum n\'a pas de valeur mesurée. Les modèles locaux plus grands sont plus lents et demandent plus de mémoire : Ollama indique [llama3.3 en 70B](https://ollama.com/library/llama3.3) à 43 Go de téléchargement et [llama3.1 en 
+- NVIDIA RTX 4070 Ti SUPER (16 GB)
+- NVIDIA RTX 4060 Ti (8 GB)
+- Apple M4 Pro (16 GPU cores)
+- Apple M3 Pro (18 GPU cores)
+- **Dans l\'Artificial Analysis Intelligence Index lu le 23 décembre 2026, les modèles les mieux notés sont des modèles cloud propriétaires : Claude Opus 5.6 à 65, Claude Fable 5.2 à 62 et GPT-6.3 Astra à 61.** Les meilleurs modèles à poids ouverts listés sont plus bas, par exemple Kimi K3.1 Pro à 43 
+- L\'indice est un score composite unique d\'un tiers. Il ne dit pas comment un modèle se comporte sur vos documents, et un modèle à poids ouverts ne tient pas forcément sur un portable. Vérifiez la taille et la mémoire requise sur la page du modèle avant de le télécharger.
+- Pour des tâches étroites comme la classification ou le résumé, exécutez un petit modèle local et un modèle cloud sur les mêmes 20 prompts réels et comparez vous-même les résultats. Le guide [Meilleurs LLMs locaux 2026](/fr/local-llms/best-local-llms-2026) liste des candidats locaux actuels.
+- Que choisir : LLM local ou API cloud ?
+- **Choisissez un LLM local si :** vos prompts contiennent des données que vous ne voulez pas envoyer à un tiers, un volume élevé et régulier occupe votre matériel, vous avez besoin d\'un usage hors ligne ou vous voulez figer vous-même la version du modèle.
+- **Choisissez une API cloud si :** il vous faut les modèles les mieux classés, votre volume est faible ou irrégulier, beaucoup de personnes l\'utilisent en même temps ou vous n\'avez ni matériel ni temps pour l\'exploiter.
+- **Louez ou utilisez des modèles ouverts hébergés si :** vous voulez des poids ouverts sans acheter de matériel. Voir [location de GPU et fournisseurs d\'API d\'inférence](/fr/power-local-llm/best-cloud-gpu-providers) et l\'[avis sur Novita AI](/fr/power-local-llm/novita-ai-review).
+- **Répartissez selon la sensibilité :** gardez les prompts privés sur le modèle local et envoyez le reste à une API cloud. Des outils comme [PromptQuorum](/fr) peuvent envoyer un même prompt à un modèle Ollama local et à des modèles cloud côte à côte.
+- **Faites d\'abord le calcul :** le [calculateur de coût IA locale vs IA cloud](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) et [LLM local vs GPU cloud : qu\'est-ce qui coûte le moins ?](/fr/local-llms/local-llm-vs-cloud-gpu-cost) détaillent les chiffres.
+- Cadre de décision : local pour des données sensibles, un volume élevé et régulier, l\'usage hors ligne ou l\'apprentissage ; cloud pour la qualité maximale, un faible volume, beaucoup d\'utilisateurs ou zéro installation.
+- **Le choix pèse différemment sur les obligations de protection des données selon la région ; les points ci-dessous résument les sources citées, lues le 23 décembre 2026, et ne constituent pas un conseil juridique.** Consultez un juriste qualifié avant de traiter des données personnelles.
+- **UE (RGPD) :** le texte du RGPD (copie non officielle sur [gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)) prévoit à l\'article 28 que le responsable du traitement ne recourt qu\'à des sous-traitants capables d\'appliquer des mesures appropriées, et que le traitement par un sous-traitant est régi
+- **UE (règlement sur l\'IA) :** selon [Cuatrecasas](https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published), le règlement (UE) 2026/1744 du 8 juillet 2026 reporte les obligations pour les systèmes à haut risque au 2 décembre 2027 pour ceux de l\'annexe I
+- **Japon :** la loi APPI fixe des règles pour la fourniture de données personnelles à des tiers, y compris à l\'étranger. La Personal Information Protection Commission publie la loi et une traduction anglaise sur [ppc.go.jp](https://www.ppc.go.jp/en/legal/). PromptQuorum n\'a pas examiné ces disposit
+- **Chine :** selon l\'[IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers) (17 mars 2022), l\'article 38 de la PIPL exige l\'une de trois voies pour les transferts à l\'étranger : une évaluation de sécurité de la CAC, une certification ou un contra
+- [Installer Ollama](/fr/local-llms/how-to-install-ollama) — mettre en route un LLM local à comparer avec votre flux d\'API cloud
+- [Meilleurs LLMs locaux 2026](/fr/local-llms/best-local-llms-2026) — modèles locaux actuels et mémoire requise
+- [La quantification des LLMs expliquée](/fr/local-llms/llm-quantization-explained) — comment la quantification réduit les besoins matériels des modèles locaux
+- [Liste de contrôle sécurité et confidentialité des LLMs locaux](/fr/local-llms/local-llm-security-privacy-checklist) — audit en 12 étapes pour les installations locales
+- [Tokens, coûts et limites](/fr/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — comment fonctionne la tarification des APIs
+- [Meilleurs modèles LLM locaux pour débuter](/fr/local-llms/best-beginner-local-llm-models) — par où commencer avec l\'inférence locale
+- [IA locale vs IA cloud : calculateur de coût](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — construire ou louer, en chiffres
+- [LLM local vs GPU cloud : qu\'est-ce qui coûte le moins ?](/fr/local-llms/local-llm-vs-cloud-gpu-cost) — GPU loués face à votre propre matériel
+- [Location de GPU et fournisseurs d\'API d\'inférence](/fr/power-local-llm/best-cloud-gpu-providers) — options de location et d\'API pour les modèles ouverts, avec l\'[avis sur Novita AI](/fr/power-local-llm/novita-ai-review)
+- Puis-je passer d\'un modèle local à un modèle cloud dans la même application ?
+- Souvent oui. Selon la [documentation d\'Ollama](https://docs.ollama.com/api/openai-compatibility) et celle de [LM Studio](https://lmstudio.ai/docs/developer/openai-compat), les deux offrent une API compatible OpenAI sur localhost (http://localhost:11434/v1/ pour Ollama, http://localhost:1234/v1 pour
+- Les fournisseurs d\'API cloud entraînent-ils leurs modèles sur mes prompts ?
+- Chaque fournisseur indique sa propre règle. Selon leurs pages lues le 23 décembre 2026, OpenAI affirme que les données de l\'API ne servent pas à l\'entraînement sans adhésion volontaire, Anthropic affirme que les entrées et sorties des produits commerciaux ne sont pas utilisées par défaut, et Googl
+- Un modèle local de 70B est-il meilleur qu\'un modèle cloud phare ?
+- Pas dans l\'Artificial Analysis Intelligence Index (lu le 23 décembre 2026) : le meilleur modèle à poids ouverts listé obtient 43 et le premier 65. Vos propres tâches peuvent donner un autre résultat ; comparez donc sur vos prompts. Un modèle de 70B est aussi volumineux : Ollama indique llama3.3 70b
+- De quel matériel ai-je besoin pour exécuter un modèle 7B en local ?
+- Dans les résultats communautaires de llama.cpp pour Llama 2 7B Q4_0, une RTX 4060 Ti de 8 Go atteint environ 64 tokens par seconde et une RTX 4090 environ 186. Ollama indique llama3.1 8b à 4,9 Go de téléchargement ; prévoyez plus de mémoire que la taille du fichier pour le contexte. Prenez ces valeu
+- Cela dépend de votre montage, pas seulement du fournisseur. Selon l\'article 28 du RGPD, un sous-traitant a besoin d\'un contrat avec vous et doit offrir des mesures appropriées. Consultez les conditions de traitement des données du fournisseur pour votre offre et demandez à votre délégué à la prote
+- Quel est le meilleur modèle local pour débuter ?
+- Le [guide des modèles pour débutants](/fr/local-llms/best-beginner-local-llm-models) cite Llama 3.2 3B, Phi-4 Mini 3.8B, Gemma 4 E2B, Llama 3.1 8B et Qwen3 8B comme points de départ. Choisissez la taille qui tient dans votre mémoire, puis testez-la sur vos propres prompts.
+- Comment réduire les coûts d\'une API cloud ?
+- Utilisez un modèle plus petit pour les tâches simples : les prix de sortie listés vont de 0,40 $ à 40 $ par million de tokens. Utilisez les points d\'accès par lots quand la vitesse le permet (Anthropic et Google indiquent 50 % de remise), activez la mise en cache des prompts et raccourcissez les pr
+- Oui. Des outils comme PromptQuorum peuvent envoyer un prompt à un modèle Ollama local et à des modèles cloud et afficher les réponses côte à côte. Un schéma courant consiste à diriger les prompts privés vers le modèle local et le reste vers une API cloud.
+- À partir de quand un LLM local devient-il moins cher qu\'une API ?
+- Divisez le prix du matériel par la facture API mensuelle moins l\'électricité mensuelle. Avec un matériel à 2 000, une facture mensuelle de 100 et 10 d\'électricité, le seuil de rentabilité est d\'environ 22 mois (chiffres d\'illustration). Cela ne vaut que si le matériel reste occupé et si vous com
+- Une API LLM est-elle la même chose qu\'une API REST ?
+- En général, une API LLM est proposée sous forme d\'API REST : vous envoyez une requête HTTP avec votre prompt et recevez du texte généré. Selon la [référence de l\'API OpenAI](https://developers.openai.com/api/reference/overview), son API est une API REST que l\'on appelle par requêtes HTTP. « REST 
+- LLM local: Traitées sur votre appareil. API cloud: Traitées sur les serveurs du fournisseur.
+- LLM local: Matériel et énergie ; pas de frais au token. API cloud: Facturation au token ; tarifs selon le modèle.
+- LLM local: Selon la taille du modèle et le matériel. API cloud: Modèles les mieux classés dans les indices publics.
+- LLM local: Fixée par votre matériel. API cloud: Fixée par le modèle et la charge du fournisseur.
+- LLM local: Installer une appli, télécharger un modèle. API cloud: Créer un compte et une clé API.
+- LLM local: Oui, une fois le modèle téléchargé. API cloud: Non, connexion internet requise.
+- LLM local: Vous décidez quand changer. API cloud: Le fournisseur modifie ou retire les modèles.
+- LLM local: Poids ouverts : réglage, quantification. API cloud: Surtout prompts et réglages du fournisseur.
+- ローカルLLMとクラウドAPI比較2026：コスト・速度
+- ローカルLLMは自分で管理するハードウェア上で動き、トークンごとの料金はかかりません。クラウドLLM APIは事業者のサーバーで動き、トークン単位で課金されます。このガイドでは、2026年12月23日に出典から読み取った料金、プライバシー条件、速度の結果をもとに、自社インフラで動かす場合を含めて両者を8つの要素で比較します。
+- ローカルLLMとクラウドAPIを自社インフラの視点で比較。コスト、プライバシー、速度、品質を8要素で整理し、2026年の料金と速度データを出典付きで示します。
+- **ローカルLLMはプロンプトを自社のハードウェアで処理し、トークン単位の料金はかかりません。クラウドAPIは事業者のサーバーで処理し、トークン単位で課金されます。** 2026年12月23日に読み取った料金ページでは、入力100万トークンあたり0.10ドルから出力100万トークンあたり40ドルまでの料金が掲載されています。
+- 一般的なハードウェアで初めてローカルLLMを動かす初心者
+- ローカルLLMは自分で管理するハードウェアでプロンプトを処理しトークン単位の料金がかからない一方、クラウドAPIはトークン単位で課金され事業者のサーバーで処理します。2026年12月23日に読み取った料金ページでは、ここで比較したモデルは100万トークンあたり0.10〜40ドルでした。
+- ローカルLLMは、自分のコンピューターにダウンロードして動かすAIモデルです。クラウドAPIは、インターネット経由で呼び出し、使った分だけ支払うモデルです。ローカルではハードウェア・設定・保守の手間を負い、クラウドではトークン単位の料金とプロンプトを事業者に送ることを受け入れます。
+- ローカルにトークン単位の料金はありませんが、ハードウェア、電気代、作業時間がかかります。事業者の料金ページ（2026年12月23日に読み取り）では、コスト表のモデルのAPI入力は100万トークンあたり0.10ドルから、出力は最大40ドルでした。
+- ローカル処理では、プロンプトは設計上、自分の端末にとどまります。ただし自動的に安全になるわけではなく、アクセス管理、更新、バックアップは自社の責任です。クラウド事業者はデータの扱いを自社の規約で定めています（プライバシーの節を参照）。
+- Artificial Analysis Intelligence Index（2026年12月23日に読み取り）では、最高スコアのモデルは独自仕様のクラウドモデルで、掲載中の最良のオープンウェイトモデルは首位の65に対して43でした。
+- 7Bモデルのllama.cppコミュニティ結果は、チップによって毎秒約24〜186トークンの幅があります。PromptQuorumはクラウドの速度を測定していません。
+- 機密データ、安定した大量処理、オフライン利用ならローカル、最高品質、少量利用、多数のユーザーならクラウド、両方必要ならデータの機密度で振り分けます。
+- **ローカルLLMは自分のコンピューターで動き、クラウドAPIはプロンプトを事業者のサーバーに送って回答を受け取ります。** ローカルLLMではモデルファイルがディスクにあり、CPUやGPUが計算します。トークン単位の料金はかかりませんが、モデルを動かせるハードウェアが必要です。
+- **クラウドAPI**（OpenAI、Anthropic、Googleなど）では、プロンプトがインターネット経由で事業者に届き、事業者のモデルが回答を生成し、トークン単位で支払います。モデルの重みを手元に持つことはありません。
+- 両者の中間として、GPUを借りる、またはオープンウェイトモデルをホスト型APIで呼び出す方法もあります。「どちらを選ぶべきか？」で扱います。
+- リクエストの流れ：ローカルLLMではプロンプトを自分の端末で処理し、クラウドAPIではプロンプトが事業者のサーバーに送られて回答が戻ります。
+- **ローカルLLMにトークン単位の料金はありませんがハードウェアが必要です。2026年12月23日に読み取ったAPI料金は、下のモデルでは入力100万トークンあたり0.10ドルから出力100万トークンあたり40ドルまででした。** 金額はすべて100万トークンあたりの米ドル（入力 / 出力、標準料金）で、各社の料金ページによります：[OpenAI](https://developers.openai.com/api/docs/pricing)、[Anthropic](https://platform.claude.com/docs/en/about-claude/pricing)、[Googl
+- 各社は割引も掲載しています。各社のページによると、AnthropicとGoogleはバッチAPIで50％引き、OpenAIは複数のモデルでバックグラウンド実行を標準より30〜40％安く掲載し、Anthropicはキャッシュヒットを入力価格の0.1倍以下としています。AnthropicはClaude Opus 5.6を4ドル / 20ドルとも掲載しています。
+- Gemini 2.5 Flash-Lite：0.10 / 0.40ドル
+- Gemini 3.1 Pro Preview：2 / 12ドル
+- 掲載価格からの計算例（算術であり実測の請求額ではありません）：月間1,000万出力トークンは、100万あたり0.50ドル（GPT-6 Luna、Haiku 5.5）なら5ドル、10ドル（GPT-6.2 Sol、Sonnet 5.6）なら100ドル、20ドル（Claude Opus 5.6）なら200ドルで、入力トークン分は別です。
+- **損益分岐の目安：** ハードウェア価格 ÷（月間API料金 − 月間電気代）＝ローカルが安くなるまでの月数です。比較対象は実際に使うAPIモデル（フラッグシップでなく廉価帯のことが多い）にし、稼働率が高いハードだけを計上します。ハード価格2,000、月間API料金100、電気代10なら約22か月です（単一通貨の例示で、実際の価格ではありません）。
+- **ローカル側の見えにくいコスト：** セットアップと保守の時間、モデルやドライバの更新、自分で担う稼働の維持、利用が少ないときの遊休ハードです。[Anthropicの料金FAQ](https://platform.claude.com/docs/en/about-claude/pricing)によると、トークン数はトークナイザー、言語、コンテンツの種類で変わります。日本語の文章は英語と同じトークン数になるとは限らないため、同じ内容でも事業者や言語で費用が変わり得ます。見積もりには自分の日本語テキストを使ってください。
+- **ローカルLLMは自分で管理するハードウェアでプロンプトを処理するため、事業者にはプロンプトが届きません。これは処理が行われる場所の説明であり、安全性の保証ではありません。** 自社インフラ内にデータを置いても、アクセス管理、パッチ適用、バックアップは必要で、社内の監査や保管の義務も引き続き及びます。
+- クラウド事業者は自社の条件を公開しています。[OpenAIのエンタープライズプライバシーのページ](https://openai.com/enterprise-privacy/)（2026年1月8日更新、2026年12月23日に読み取り）によると、APIに送ったデータは明示的に同意しない限りモデルの学習に使われず、OpenAIはAPIの入出力を最長30日保持することがあり、対象のエンドポイントでは申請によりゼロデータ保持を利用できます。[Anthropicのプライバシーセンター](https://privacy.claude.com/en/articles/7996868-is-my-data
+- [Gemini APIの利用規約](https://aistudio.google.com/docs/terms)（2026年3月23日発効、2026年12月23日に読み取り）によると、Googleは有料サービス（Paid Services）のプロンプトと応答を製品改善に使わない一方、無料サービス（Unpaid Services）経由の内容は製品改善に使われ、人が確認することがあります。PromptQuorumはこれらの記述を試していません。ローカル環境の点検には[ローカルLLMのセキュリティとプライバシーのチェックリスト](/ja/local-llms/local-llm-security-
+- 事業者の規約は変わります。機密データを送る前に、利用するプランとエンドポイントの現行規約を確認してください。
+- **ローカルの速度はハードウェアで決まり、7Bモデルのllama.cppコミュニティ結果は毎秒約24〜186トークンの幅があります。** 表は、[llama.cppのCUDAスレッド](https://github.com/ggml-org/llama.cpp/discussions/15013)（2025年8月1日開始）と[llama.cppのApple Siliconスレッド](https://github.com/ggml-org/llama.cpp/discussions/4167)（2023年11月22日開始、手順は2026年8月25日更新）に利用者が投稿した、Llama 2 7B 
+- クラウドの速度はモデルと事業者の負荷で変わり、PromptQuorumに実測値はありません。大きなローカルモデルは遅く、より多くのメモリが必要です。Ollamaは[llama3.3の70B](https://ollama.com/library/llama3.3)のダウンロードを43 GB、[llama3.1の8B](https://ollama.com/library/llama3.1)を4.9 GBと掲載しています。
+- NVIDIA RTX 4070 Ti SUPER (16 GB)
+- NVIDIA RTX 4060 Ti (8 GB)
+- Apple M4 Pro (16 GPU cores)
+- Apple M3 Pro (18 GPU cores)
+- **Artificial Analysis Intelligence Index（2026年12月23日に読み取り）では、最高スコアのモデルは独自仕様のクラウドモデルで、Claude Opus 5.6が65、Claude Fable 5.2が62、GPT-6.3 Astraが61でした。** 掲載中の最良のオープンウェイトモデルはそれより低く、たとえばKimi K3.1 Proが43、GLM-5.4が37です（[Artificial Analysisのランキング](https://artificialanalysis.ai/leaderboards/models)、ページに日付の表示はありませ
+- この指標は第三者による単一の総合スコアです。自分の文書での性能は示さず、オープンウェイトのモデルがそのままノートPCに収まるわけでもありません。ダウンロード前にモデルのページでサイズと必要メモリを確認してください。
+- 分類や要約のような限られたタスクでは、小さなローカルモデルとクラウドモデルに同じ20件の実際のプロンプトを与え、結果を自分で比べてください。[2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms-2026)に現行の候補があります。
+- **ローカルLLMを選ぶ場合：** プロンプトに第三者へ送りたくないデータがある、安定した大量処理でハードウェアが埋まる、オフライン利用が必要、またはモデルのバージョンを自分で固定したいとき。
+- **クラウドAPIを選ぶ場合：** 上位のモデルが必要、利用量が少ないか波がある、多数が同時に使う、またはハードウェアや運用の時間がないとき。
+- **レンタルやホスト型のオープンモデルを選ぶ場合：** ハードを買わずにオープンウェイトを使いたいとき。[GPUレンタルと推論APIプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)と[Novita AIのレビュー](/ja/power-local-llm/novita-ai-review)を参照してください。
+- **機密度で振り分ける：** 非公開のプロンプトはローカルモデルに残し、それ以外をクラウドAPIに送ります。[PromptQuorum](/ja)のようなツールは、1つのプロンプトをローカルのOllamaモデルとクラウドモデルに並べて送れます。
+- **先に計算する：** [ローカルAI vs クラウドAI：コスト計算機](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026)と[ローカルLLMとクラウドGPU：どちらが安いか](/ja/local-llms/local-llm-vs-cloud-gpu-cost)で数字を確認できます。
+- 判断基準：機密データ、安定した大量処理、オフライン利用、学習目的ならローカル。最高品質、少量利用、多数のユーザー、設定不要ならクラウド。
+- **選択がデータ保護の義務に及ぼす影響は地域で異なります。以下は2026年12月23日に読み取った出典の要約であり、法的助言ではありません。** 個人データを扱う前に、資格のある弁護士に相談してください。
+- **EU（GDPR）：** GDPRの条文（[gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)の非公式コピー）は第28条で、管理者が適切な措置を講じられる処理者のみを使うこと、処理者による処理は契約で規律されることを定めています。あなたの代わりに個人データを処理するクラウド事業者は、通常そのような処理者に当たります。モデルをローカルで動かしても、GDPRのその他の義務はなくなりません。
+- **EU（AI規則）：** [Cuatrecasas](https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published)によると、2026年7月8日の規則（EU）2026/1744は、高リスクの義務を附属書IIIのシステムは2027年12月2日、附属書Iのシステムは2028年8月2日に延期します。分類はユースケースで決まるため、専門家に確認してください。
+- **日本：** 個人情報保護法（APPI）には、個人データの第三者提供（外国への提供を含む）に関する規定があります。個人情報保護委員会が[法令](https://www.ppc.go.jp/personalinfo/legal/)と[英訳](https://www.ppc.go.jp/en/legal/)を公開しています。PromptQuorumはこれらの条文を確認していません。海外のAPIに個人データを送る前に確認してください。
+- **中国：** [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers)（2022年3月17日）によると、個人情報保護法（PIPL）第38条は国外への移転に3つの方法のいずれかを求めます：CACのセキュリティ評価、認証、またはCACの標準契約です。その後に変更された可能性があるため、現行の要件を確認してください。
+- [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) — ローカルLLMを動かしてクラウドAPIの運用と比べる
+- [2026年のおすすめローカルLLM](/ja/local-llms/best-local-llms-2026) — 現行のローカルモデルと必要RAM
+- [LLM量子化の解説](/ja/local-llms/llm-quantization-explained) — 量子化でローカルモデルの必要スペックがどう下がるか
+- [ローカルLLMのセキュリティとプライバシーのチェックリスト](/ja/local-llms/local-llm-security-privacy-checklist) — ローカル環境の12項目の点検
+- [トークン、コスト、制限](/ja/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — API料金の仕組み
+- [初心者向けローカルLLMモデル](/ja/local-llms/best-beginner-local-llm-models) — ローカル推論の始め方
+- [ローカルAI vs クラウドAI：コスト計算機](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 購入とレンタルを数字で比較
+- [ローカルLLMとクラウドGPU：どちらが安いか](/ja/local-llms/local-llm-vs-cloud-gpu-cost) — レンタルGPUと自前ハードの比較
+- [GPUレンタルと推論APIプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — オープンモデル向けのレンタルとAPIの選択肢。[Novita AIのレビュー](/ja/power-local-llm/novita-ai-review)も参照
+- 同じアプリケーションでローカルモデルとクラウドモデルを切り替えられますか？
+- 多くの場合は可能です。[Ollamaのドキュメント](https://docs.ollama.com/api/openai-compatibility)と[LM Studioのドキュメント](https://lmstudio.ai/docs/developer/openai-compat)によると、どちらもlocalhostでOpenAI互換のAPIを提供します（Ollamaはhttp://localhost:11434/v1/、LM Studioはhttp://localhost:1234/v1）。多くのアプリでは、ベースURLとモデル名の変更だけで済みます。OllamaはAPIキーの値を必
+- クラウドAPI事業者は私のプロンプトで学習しますか？
+- 事業者ごとに規則が異なります。2026年12月23日に読み取った各社のページによると、OpenAIはAPIデータをオプトインなしでは学習に使わないとし、Anthropicは商用製品の入出力を既定では使わないとし、Googleは有料サービスと無料サービスを区別しています。PromptQuorumは試していません。利用するプランの規約を読んでください。
+- ローカルの70Bモデルはクラウドの最上位モデルより優れていますか？
+- Artificial Analysis Intelligence Index（2026年12月23日に読み取り）では、掲載中の最良のオープンウェイトモデルが43、首位が65でした。ただし自分のタスクでは結果が異なり得るため、自分のプロンプトで比べてください。70Bモデルは大きく、Ollamaはllama3.3 70bのダウンロードを43 GBと掲載しています。
+- 7Bモデルをローカルで動かすにはどんなハードウェアが必要ですか？
+- Llama 2 7B Q4_0のllama.cppコミュニティ結果では、8 GBのRTX 4060 Tiで毎秒約64トークン、RTX 4090で約186トークンです。Ollamaはllama3.1 8bのダウンロードを4.9 GBと掲載しているので、コンテキスト分としてファイルサイズより多いメモリを見込んでください。数値は目安であり保証ではありません。
+- 事業者だけでなく、あなたの構成によります。GDPR第28条では、処理者はあなたとの契約が必要で、適切な措置を提供しなければなりません。利用するプランの事業者のデータ処理条件を確認し、データ保護責任者に相談してください。ローカル利用でもGDPRのその他の義務はなくなりません。
+- [初心者向けモデルガイド](/ja/local-llms/best-beginner-local-llm-models)は、出発点としてLlama 3.2 3B、Phi-4 Mini 3.8B、Gemma 4 E2B、Llama 3.1 8B、Qwen3 8Bを挙げています。メモリに収まるサイズを選び、自分のプロンプトで試してください。
+- 簡単なタスクには小さいモデルを使います。掲載されている出力価格は100万トークンあたり0.40〜40ドルの幅があります。速度に余裕があればバッチエンドポイント（AnthropicとGoogleは50％引きと記載）を使い、プロンプトキャッシュを有効にし、プロンプトを短くします。安定した大量処理では、上の損益分岐の式でローカルのハードウェアと比べてください。
+- ローカルモデルとクラウドモデルを並行して使えますか？
+- はい。PromptQuorumのようなツールは、1つのプロンプトをローカルのOllamaモデルとクラウドモデルに送り、回答を並べて表示できます。非公開のプロンプトはローカルモデルへ、それ以外はクラウドAPIへ振り分ける使い方が一般的です。
+- ハードウェア価格を、月間API料金から月間電気代を引いた額で割ります。ハード価格2,000、月間料金100、電気代10なら損益分岐は約22か月です（例示の数字）。ハードが稼働し続け、セットアップと保守の時間も計上する場合にのみ成り立ちます。
+- LLM APIとREST APIは同じものですか？
+- 通常、LLM APIはREST APIとして提供されます。プロンプトを載せたHTTPリクエストを送り、生成されたテキストを受け取ります。[OpenAIのAPIリファレンス](https://developers.openai.com/api/reference/overview)によると、同社のAPIはHTTPリクエストで呼び出すREST APIです。「REST」はインターフェースの形式を指し、「LLM API」はその背後のモデルサービスを指します。
+- ローカルLLM: 自分の端末で処理. クラウドAPI: 事業者のサーバーで処理.
+- ローカルLLM: ハードと電気代、トークン料金なし. クラウドAPI: トークン単位で課金、モデルで料金が異なる.
+- ローカルLLM: モデルサイズとハードで決まる. クラウドAPI: 公開指標で上位のモデルが多い.
+- ローカルLLM: 自分のハードで決まる. クラウドAPI: モデルと事業者の負荷で決まる.
+- ローカルLLM: アプリ導入とモデル取得. クラウドAPI: アカウントとAPIキーの作成.
+- ローカルLLM: 可能（モデル取得後）. クラウドAPI: 不可（ネット接続が必要）.
+- ローカルLLM: 切り替え時期は自分で決定. クラウドAPI: 事業者がモデルを変更・終了.
+- ローカルLLM: オープンウェイトで調整・量子化. クラウドAPI: 主にプロンプトと事業者の設定.
+- 本地LLM与云端API对比2026：成本、隐私、速度
+- 本地LLM运行在你自己掌控的硬件上，没有按token计费。云端LLM API运行在服务商的服务器上，按token计费。本指南依据2026年12月23日从出处读取的价格、隐私条款和速度结果，从8个因素对比两种方式。
+- 本地LLM还是云端API？从成本、隐私、速度和质量等8个因素对比，并附带2026年的厂商价格与速度测试数据及出处，帮助你按数据敏感度和用量做选择。
+- **本地LLM在你自己的硬件上处理提示词，没有按token计费；云端API在服务商的服务器上处理提示词，并按token计费。** 2026年12月23日读取的价格页面显示，费率从每百万输入token 0.10美元到每百万输出token 40美元不等。
+- 本地LLM在你掌控的硬件上处理提示词且没有按token计费，云端API则按token计费并在服务商的服务器上处理提示词；2026年12月23日读取的价格页面显示，这里对比的模型为每百万token 0.10至40美元。
+- 本地LLM是你下载并在自己电脑上运行的AI模型。云端API是你通过互联网调用并按用量付费的模型。本地方案要承担硬件、配置和维护，云端方案则是按token付费，并把提示词发送给服务商。
+- 本地没有按token计费，但硬件、电费和你的时间都有成本。服务商价格页面（2026年12月23日读取）显示，成本表中模型的API输入从每百万token 0.10美元起，输出最高40美元。
+- 本地处理在设计上让提示词留在你的设备上，但并不自动安全：访问控制、更新和备份由你负责。云端服务商在各自条款中说明数据使用方式（见隐私部分）。
+- 在Artificial Analysis Intelligence Index（2026年12月23日读取）上，得分最高的模型是专有云端模型；榜单中最好的开放权重模型得分为43，榜首为65。
+- 针对7B模型的llama.cpp社区结果，视芯片而定，大约在每秒24至186个token之间。PromptQuorum没有测量云端速度。
+- 涉及敏感数据、稳定的大量调用或离线使用时选本地；追求最高质量、用量少或用户多时选云端；两者都需要时按数据敏感度分流。
+- **本地LLM运行在你自己的电脑上；云端API把你的提示词发送到服务商的服务器并返回回答。** 使用本地LLM时，模型文件在你的磁盘上，由你的CPU或GPU完成计算。没有按token计费，但需要能运行该模型的硬件。
+- 使用**云端API**（OpenAI、Anthropic、Google等）时，提示词通过互联网发送给服务商，由其模型生成回答，你按token付费。你始终拿不到模型权重。
+- 两者之间还有第三条路：租用GPU，或通过托管API调用开放权重模型。详见“如何选择？”。
+- 请求流程：本地LLM在你的设备上处理提示词；云端API则把提示词发送到服务商的服务器，再返回回答。
+- **本地LLM没有按token计费，但需要硬件；2026年12月23日读取的API费率，在下列模型中从每百万输入token 0.10美元到每百万输出token 40美元不等。** 所有金额均为每百万token的美元价格（输入 / 输出，标准档），来自各服务商的价格页面：[OpenAI](https://developers.openai.com/api/docs/pricing)、[Anthropic](https://platform.claude.com/docs/en/about-claude/pricing)和[Google](https://aistudio.google.com/d
+- 服务商还列出了折扣。据其页面，Anthropic和Google的批处理API可享50%折扣，OpenAI对多个模型的后台请求标价比标准价低30%至40%，Anthropic将缓存命中按输入价格的0.1倍或更低计费。Anthropic还列出Claude Opus 5.6为4 / 20美元。
+- Gemini 2.5 Flash-Lite：0.10 / 0.40美元
+- Gemini 3.1 Pro Preview：2 / 12美元
+- 按所列价格的计算示例（算术结果，并非实测账单）：每月1000万输出token，按每百万0.50美元（GPT-6 Luna、Haiku 5.5）为5美元，按10美元（GPT-6.2 Sol、Sonnet 5.6）为100美元，按20美元（Claude Opus 5.6）为200美元，输入token另计。
+- **盈亏平衡经验公式：** 硬件价格 ÷（每月API账单 − 每月电费）＝本地更划算所需的月数。要与你实际会用的API模型比较，通常是经济档而非旗舰档，并且只计入持续有负载的硬件。硬件价格2,000、每月API账单100、电费10，约需22个月（同一币种的示例数字，并非价格）。
+- **本地方案的隐性成本：** 配置和维护时间、模型与驱动更新、需要自己承担的可用性，以及用量少时闲置的硬件。据[Anthropic的价格FAQ](https://platform.claude.com/docs/en/about-claude/pricing)，token数量还取决于分词器、语言和内容类型，因此同样的文本在不同服务商和语言下费用可能不同。
+- **本地LLM在你掌控的硬件上处理提示词，因此没有服务商会收到它们；这说明的是处理发生的位置，并不是安全保证。** 你仍然需要访问控制、补丁和备份，留在内部的数据也仍受你自身的审计和留存义务约束。
+- 云端服务商会公布各自的条款。据[OpenAI企业隐私页面](https://openai.com/enterprise-privacy/)（2026年1月8日更新，2026年12月23日读取），发送到API的数据除非你明确选择加入，否则不会用于训练模型；OpenAI可能保留API的输入和输出最长30天，符合条件的端点可按申请使用零数据留存。[Anthropic隐私中心](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training)（2026年8月18日更新，2026年12月23日读取）说明，
+- 据[Gemini API条款](https://aistudio.google.com/docs/terms)（2026年3月23日生效，2026年12月23日读取），Google不会把付费服务（Paid Services）的提示词和回复用于改进产品，而通过免费服务（Unpaid Services）发送的内容可能用于改进产品，并可能由人工审阅。PromptQuorum没有测试这些说法。检查本地部署可参见[本地LLM安全与隐私清单](/zh/local-llms/local-llm-security-privacy-checklist)。
+- 服务商的条款会变化。发送敏感数据前，请阅读你所用套餐和端点的现行条款。
+- **本地速度由你的硬件决定，7B模型的llama.cpp社区结果大约在每秒24至186个token之间。** 下表是用户提交的Llama 2 7B Q4_0的token生成结果（tg128），来自[llama.cpp的CUDA讨论串](https://github.com/ggml-org/llama.cpp/discussions/15013)（2025年8月1日发起）和[llama.cpp的Apple Silicon讨论串](https://github.com/ggml-org/llama.cpp/discussions/4167)（2023年11月22日发起，说明于2026年8月25日
+- 云端速度随模型和服务商负载而变，PromptQuorum没有实测数值。更大的本地模型更慢，也需要更多内存：Ollama列出[llama3.3的70B](https://ollama.com/library/llama3.3)下载为43 GB，[llama3.1的8B](https://ollama.com/library/llama3.1)为4.9 GB。
+- NVIDIA RTX 4070 Ti SUPER (16 GB)
+- NVIDIA RTX 4060 Ti (8 GB)
+- Apple M4 Pro (16 GPU cores)
+- Apple M3 Pro (18 GPU cores)
+- **在Artificial Analysis Intelligence Index（2026年12月23日读取）上，得分最高的模型是专有云端模型：Claude Opus 5.6为65，Claude Fable 5.2为62，GPT-6.3 Astra为61。** 榜单中最好的开放权重模型得分更低，例如Kimi K3.1 Pro为43，GLM-5.4为37（[Artificial Analysis榜单](https://artificialanalysis.ai/leaderboards/models)，页面未显示日期）。
+- 该指数是第三方的单一综合分数，不能说明模型在你的文档上的表现，开放权重模型也不一定能装进笔记本。下载前请在模型页面核对大小和所需内存。
+- 对分类或摘要这类范围明确的任务，请用同样的20条真实提示词分别运行小型本地模型和云端模型，并自己比较结果。[2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026)列出了当前的本地候选模型。
+- **选择本地LLM的情形：** 提示词包含不想发送给第三方的数据，稳定的大量调用能让硬件保持忙碌，需要离线使用，或想自己固定模型版本。
+- **选择云端API的情形：** 需要排名最高的模型，用量少或波动大，很多人同时使用，或没有硬件和时间来运维。
+- **租用或使用托管开放模型的情形：** 想用开放权重但不想买硬件。参见[GPU租用与推理API服务商](/zh/power-local-llm/best-cloud-gpu-providers)和[Novita AI评测](/zh/power-local-llm/novita-ai-review)。
+- **按敏感度分流：** 私密提示词留在本地模型，其余发送到云端API。[PromptQuorum](/zh)等工具可以把同一个提示词并排发送给本地Ollama模型和云端模型。
+- **先算账：** [本地AI vs 云端AI：成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026)和[本地LLM与云GPU：哪个更便宜？](/zh/local-llms/local-llm-vs-cloud-gpu-cost)给出了详细数字。
+- 决策框架：敏感数据、稳定的大量调用、离线使用或学习选本地；追求最高质量、用量少、用户多或零配置选云端。
+- **不同地区的选择对数据保护义务的影响不同；以下是对2026年12月23日读取的所引出处的概述，不构成法律意见。** 处理个人数据前请咨询合格的律师。
+- **欧盟（GDPR）：** GDPR条文（[gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)上的非官方副本）在第28条规定，控制者只应使用能够采取适当措施的处理者，处理者进行的处理由合同规范。替你处理个人数据的云端服务商通常就是这样的处理者。在本地运行模型并不会免除你在GDPR下的其他义务。
+- **欧盟（AI法案）：** 据[Cuatrecasas](https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published)，2026年7月8日的条例（EU）2026/1744将高风险义务推迟：附件III系统至2027年12月2日，附件I系统至2028年8月2日。分类取决于使用场景，请与法律顾问确认。
+- **日本：** 《个人信息保护法》（APPI）对向第三方提供个人数据（包括向境外提供）设有规定。个人信息保护委员会在[ppc.go.jp](https://www.ppc.go.jp/en/legal/)公布了法律及其英译本。PromptQuorum没有审阅这些条款；向境外API发送个人数据前请先核对。
+- **中国：** 据[IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers)（2022年3月17日），《个人信息保护法》（PIPL）第38条要求数据出境采用三种途径之一：国家网信办（CAC）安全评估、认证或CAC标准合同。此后规则可能已变化，请核对现行要求。
+- [如何安装Ollama](/zh/local-llms/how-to-install-ollama) — 运行一个本地LLM，与你的云端API流程对比
+- [2026年最佳本地LLM](/zh/local-llms/best-local-llms-2026) — 当前的本地模型与内存要求
+- [LLM量化详解](/zh/local-llms/llm-quantization-explained) — 量化如何降低本地模型的硬件需求
+- [本地LLM安全与隐私清单](/zh/local-llms/local-llm-security-privacy-checklist) — 本地部署的12步检查
+- [Token、成本与限制](/zh/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — API定价如何运作
+- [适合初学者的本地LLM模型](/zh/local-llms/best-beginner-local-llm-models) — 本地推理从哪里开始
+- [本地AI vs 云端AI：成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 自建与租用的数字对比
+- [本地LLM与云GPU：哪个更便宜？](/zh/local-llms/local-llm-vs-cloud-gpu-cost) — 租用GPU与自有硬件对比
+- [GPU租用与推理API服务商](/zh/power-local-llm/best-cloud-gpu-providers) — 开放模型的租用与API选项，另见[Novita AI评测](/zh/power-local-llm/novita-ai-review)
+- 通常可以。据[Ollama文档](https://docs.ollama.com/api/openai-compatibility)和[LM Studio文档](https://lmstudio.ai/docs/developer/openai-compat)，两者都在localhost上提供兼容OpenAI的API（Ollama为http://localhost:11434/v1/，LM Studio为http://localhost:1234/v1），因此许多应用只需更换基础URL和模型名称。Ollama要求填写API密钥值但会忽略它，并列出了logprobs、tool_choice等不支
+- 各服务商规则不同。据其2026年12月23日读取的页面，OpenAI称API数据除非选择加入不会用于训练，Anthropic称默认不使用商业产品的输入和输出，Google区分付费服务与免费服务。PromptQuorum没有测试这些说法；请阅读你所用套餐的条款。
+- 在Artificial Analysis Intelligence Index（2026年12月23日读取）上不是：榜单中最好的开放权重模型得分为43，榜首为65。你自己的任务可能结果不同，请用自己的提示词比较。70B模型也很大：Ollama列出llama3.3 70b下载为43 GB。
+- 在Llama 2 7B Q4_0的llama.cpp社区结果中，8 GB的RTX 4060 Ti约为每秒64个token，RTX 4090约为186个。Ollama列出llama3.1 8b下载为4.9 GB，为上下文预留的内存应大于文件大小。这些数值只是参考，并非保证。
+- 这取决于你的整体做法，而不只是服务商。依据GDPR第28条，处理者需要与你签订合同并提供适当措施。请查看服务商针对你所用套餐的数据处理条款，并咨询你的数据保护官；本地使用并不会免除你在GDPR下的其他义务。
+- [初学者模型指南](/zh/local-llms/best-beginner-local-llm-models)把Llama 3.2 3B、Phi-4 Mini 3.8B、Gemma 4 E2B、Llama 3.1 8B和Qwen3 8B列为起点。选择内存放得下的大小，再用自己的提示词测试。
+- 简单任务用更小的模型：所列输出价格为每百万token 0.40至40美元。速度允许时使用批处理端点（Anthropic和Google列出50%折扣），启用提示词缓存，并缩短提示词。用量稳定且很大时，用上面的盈亏平衡公式与本地硬件比较。
+- 可以。PromptQuorum等工具可以把一个提示词发送给本地Ollama模型和云端模型，并并排显示回答。常见做法是把私密提示词交给本地模型，其余交给云端API。
+- 用硬件价格除以每月API账单减去每月电费。硬件价格2,000、每月账单100、电费10时，盈亏平衡约为22个月（示例数字）。只有硬件持续有负载，并把配置和维护时间计入时才成立。
+- 通常LLM API以REST API的形式提供：你发送带有提示词的HTTP请求，并收到生成的文本。据[OpenAI API参考](https://developers.openai.com/api/reference/overview)，其API是通过HTTP请求调用的REST API。“REST”描述接口风格，“LLM API”描述背后的模型服务。
+- 本地LLM: 在你的设备上处理. 云端API: 在服务商服务器上处理.
+- 本地LLM: 硬件和电费，无按token计费. 云端API: 按token计费，费率因模型而异.
+- 本地LLM: 取决于模型大小和硬件. 云端API: 公开指数中排名最高的多为云端模型.
+- 本地LLM: 由你的硬件决定. 云端API: 由模型和服务商负载决定.
+- 本地LLM: 安装应用并下载模型. 云端API: 创建账号和API密钥.
+- 本地LLM: 可以（模型下载后）. 云端API: 不可以，需要联网.
+- 本地LLM: 何时切换由你决定. 云端API: 服务商更改或下线模型.
+- 本地LLM: 开放权重：微调、量化. 云端API: 主要是提示词和服务商设置.
+- 로컬 LLM vs 클라우드 LLM API 2026: 비용·속도
+- 로컬 LLM은 직접 관리하는 하드웨어에서 실행되며 토큰당 요금이 없습니다. 클라우드 LLM API는 제공사의 서버에서 실행되고 토큰 단위로 과금됩니다. 이 가이드는 2026년 12월 23일에 출처에서 읽은 가격, 프라이버시 조건, 속도 결과를 바탕으로 두 방식을 8가지 요소로 비교합니다.
+- 로컬 LLM과 클라우드 LLM API의 비용, 프라이버시, 속도, 품질을 8가지 요소로 비교하고, 2026년 제공사 가격과 속도 테스트 결과를 출처와 함께 정리했습니다.
+- **로컬 LLM은 프롬프트를 내 하드웨어에서 처리하며 토큰당 요금이 없고, 클라우드 API는 제공사 서버에서 처리하며 토큰 단위로 과금합니다.** 2026년 12월 23일에 읽은 가격 페이지에는 입력 100만 토큰당 0.10달러부터 출력 100만 토큰당 40달러까지의 요금이 나와 있습니다.
+- 일반 하드웨어에서 처음으로 로컬 LLM을 실행하는 초보자
+- 로컬 LLM은 직접 관리하는 하드웨어에서 프롬프트를 처리하며 토큰당 요금이 없는 반면, 클라우드 API는 토큰 단위로 과금하고 제공사 서버에서 프롬프트를 처리합니다. 2026년 12월 23일에 읽은 가격 페이지에는 여기서 비교한 모델이 100만 토큰당 0.10~40달러로 나와 있습니다.
+- 로컬 LLM은 내 컴퓨터에 내려받아 실행하는 AI 모델입니다. 클라우드 API는 인터넷으로 호출하고 사용한 만큼 지불하는 모델입니다. 로컬은 하드웨어, 설정, 유지보수를 떠안고, 클라우드는 토큰당 요금을 내며 프롬프트를 제공사에 보냅니다.
+- 로컬에는 토큰당 요금이 없지만 하드웨어, 전기료, 내 시간이 듭니다. 제공사 가격 페이지(2026년 12월 23일 읽음)에는 비용 표의 모델이 API 입력 100만 토큰당 0.10달러부터, 출력 최대 40달러로 나와 있습니다.
+- 로컬 처리는 설계상 프롬프트를 내 기기에 두지만, 자동으로 안전해지는 것은 아닙니다. 접근 권한, 업데이트, 백업은 직접 관리해야 합니다. 클라우드 제공사는 데이터 사용 방식을 각자의 약관에 명시합니다(프라이버시 항목 참조).
+- Artificial Analysis Intelligence Index(2026년 12월 23일 읽음)에서 점수가 가장 높은 모델은 독점 클라우드 모델이며, 목록에 있는 최고의 오픈 웨이트 모델은 1위의 65점에 비해 43점입니다.
+- 7B 모델에 대한 llama.cpp 커뮤니티 결과는 칩에 따라 초당 약 24~186토큰입니다. PromptQuorum은 클라우드 속도를 측정하지 않았습니다.
+- 민감한 데이터, 꾸준한 대량 처리, 오프라인 사용이면 로컬을, 최고 품질, 적은 사용량, 많은 사용자라면 클라우드를 고르고, 둘 다 필요하면 데이터 민감도에 따라 나눕니다.
+- **로컬 LLM은 내 컴퓨터에서 실행되고, 클라우드 API는 프롬프트를 제공사 서버로 보내 답변을 돌려받습니다.** 로컬 LLM은 모델 파일이 내 디스크에 있고 CPU나 GPU가 계산합니다. 토큰당 요금은 없지만 모델을 돌릴 수 있는 하드웨어가 필요합니다.
+- **클라우드 API**(OpenAI, Anthropic, Google 등)는 프롬프트가 인터넷을 거쳐 제공사로 가고, 제공사의 모델이 답변을 생성하며, 토큰 단위로 지불합니다. 모델 가중치는 손에 넣을 수 없습니다.
+- 둘 사이에는 세 번째 방법도 있습니다. GPU를 빌리거나 오픈 웨이트 모델을 호스팅 API로 호출하는 것입니다. "무엇을 선택해야 합니까?"에서 다룹니다.
+- 요청 흐름: 로컬 LLM은 프롬프트를 내 기기에서 처리하고, 클라우드 API는 프롬프트를 제공사 서버로 보낸 뒤 답변이 돌아옵니다.
+- **로컬 LLM에는 토큰당 요금이 없지만 하드웨어가 필요합니다. 2026년 12월 23일에 읽은 API 요금은 아래 모델 기준으로 입력 100만 토큰당 0.10달러부터 출력 100만 토큰당 40달러까지입니다.** 모든 금액은 100만 토큰당 미국 달러(입력 / 출력, 표준 요금)이며 각 제공사의 가격 페이지에서 가져왔습니다. [OpenAI](https://developers.openai.com/api/docs/pricing), [Anthropic](https://platform.claude.com/docs/en/about-claud
+- 제공사들은 할인도 안내합니다. 각사 페이지에 따르면 Anthropic과 Google은 배치 API에서 50% 할인을 제공하고, OpenAI는 여러 모델의 백그라운드 요청을 표준보다 30~40% 낮게 안내하며, Anthropic은 캐시 적중을 입력 가격의 0.1배 이하로 책정합니다. Anthropic은 Claude Opus 5.6을 4달러 / 20달러로도 안내합니다.
+- GPT-6 Luna: 0.10 / 0.50달러
+- Gemini 2.5 Flash-Lite: 0.10 / 0.40달러
+- Gemini 3.1 Pro Preview: 2 / 12달러
+- 안내된 가격으로 계산한 예(산술이며 실제 청구액이 아닙니다): 월 1,000만 출력 토큰은 100만당 0.50달러(GPT-6 Luna, Haiku 5.5)면 5달러, 10달러(GPT-6.2 Sol, Sonnet 5.6)면 100달러, 20달러(Claude Opus 5.6)면 200달러이며 입력 토큰은 별도입니다.
+- **손익분기 어림식:** 하드웨어 가격 ÷ (월 API 요금 − 월 전기료) = 로컬이 더 싸지는 데 걸리는 개월 수입니다. 실제로 쓸 API 모델(플래그십이 아닌 저가 등급인 경우가 많음)과 비교하고, 계속 가동되는 하드웨어만 계산하십시오. 하드웨어 2,000, 월 API 요금 100, 전기료 10이면 약 22개월입니다(단일 통화 기준의 예시 숫자이며 실제 가격이 아닙니다).
+- **로컬 쪽의 숨은 비용:** 설정과 유지보수 시간, 모델과 드라이버 업데이트, 직접 책임지는 가동 유지, 사용량이 적을 때의 유휴 하드웨어입니다. [Anthropic 가격 FAQ](https://platform.claude.com/docs/en/about-claude/pricing)에 따르면 토큰 수는 토크나이저, 언어, 콘텐츠 유형에 따라 달라집니다. 한국어 텍스트의 토큰 수가 영어와 같다고 볼 수 없으므로 같은 내용도 제공사와 언어에 따라 비용이 달라질 수 있습니다. 견적에는 실제 한국어 텍스트를 사용하십시오.
+- **로컬 LLM은 직접 관리하는 하드웨어에서 프롬프트를 처리하므로 어떤 제공사도 프롬프트를 받지 않습니다. 이는 처리 위치에 대한 설명이며 보안 보장은 아닙니다.** 접근 권한 관리, 패치, 백업은 여전히 필요하고, 사내에 보관하는 데이터에도 자체 감사와 보관 의무가 적용됩니다. 폐쇄망이라고 해서 위험이 사라지지는 않습니다.
+- 클라우드 제공사는 자체 약관을 공개합니다. [OpenAI 엔터프라이즈 프라이버시 페이지](https://openai.com/enterprise-privacy/)(2026년 1월 8일 갱신, 2026년 12월 23일 읽음)에 따르면 API로 보낸 데이터는 명시적으로 동의하지 않는 한 모델 학습에 쓰이지 않고, OpenAI는 API 입출력을 최대 30일 보관할 수 있으며, 해당 엔드포인트에는 요청 시 제로 데이터 보존을 쓸 수 있습니다. [Anthropic 프라이버시 센터](https://privacy.claude.com/en/arti
+- [Gemini API 약관](https://aistudio.google.com/docs/terms)(2026년 3월 23일 시행, 2026년 12월 23일 읽음)에 따르면 Google은 유료 서비스(Paid Services)의 프롬프트와 응답을 제품 개선에 쓰지 않으며, 무료 서비스(Unpaid Services)로 보낸 내용은 제품 개선에 쓰이고 사람이 검토할 수 있습니다. PromptQuorum은 이 진술들을 테스트하지 않았습니다. 로컬 환경을 점검하려면 [로컬 LLM 보안 및 프라이버시 체크리스트](/ko/local-llms/l
+- 제공사 약관은 바뀝니다. 민감한 데이터를 보내기 전에 사용하는 요금제와 엔드포인트의 현행 약관을 읽으십시오.
+- **로컬 속도는 하드웨어에 좌우되며, 7B 모델에 대한 llama.cpp 커뮤니티 결과는 초당 약 24~186토큰입니다.** 표는 사용자가 제출한 Llama 2 7B Q4_0의 토큰 생성 결과(tg128)로, [llama.cpp CUDA 스레드](https://github.com/ggml-org/llama.cpp/discussions/15013)(2025년 8월 1일 시작)와 [llama.cpp Apple Silicon 스레드](https://github.com/ggml-org/llama.cpp/discussions/4167)(20
+- 클라우드 속도는 모델과 제공사 부하에 따라 달라지며, PromptQuorum에는 실측값이 없습니다. 더 큰 로컬 모델은 느리고 메모리가 더 필요합니다. Ollama는 [llama3.3 70B](https://ollama.com/library/llama3.3)의 내려받기 크기를 43 GB, [llama3.1 8B](https://ollama.com/library/llama3.1)를 4.9 GB로 안내합니다.
+- NVIDIA RTX 4070 Ti SUPER (16 GB)
+- NVIDIA RTX 4060 Ti (8 GB)
+- Apple M4 Pro (16 GPU cores)
+- Apple M3 Pro (18 GPU cores)
+- **Artificial Analysis Intelligence Index(2026년 12월 23일 읽음)에서 점수가 가장 높은 모델은 독점 클라우드 모델로, Claude Opus 5.6이 65, Claude Fable 5.2가 62, GPT-6.3 Astra가 61입니다.** 목록의 최고 오픈 웨이트 모델은 이보다 낮아 Kimi K3.1 Pro가 43, GLM-5.4가 37입니다([Artificial Analysis 순위표](https://artificialanalysis.ai/leaderboards/models), 페이지에 날짜 
+- 이 지표는 제3자가 만든 하나의 종합 점수입니다. 내 문서에서의 성능을 알려 주지 않으며, 오픈 웨이트 모델이라고 해서 노트북에 그대로 들어가는 것도 아닙니다. 내려받기 전에 모델 페이지에서 크기와 필요 메모리를 확인하십시오.
+- 분류나 요약처럼 범위가 좁은 작업은 작은 로컬 모델과 클라우드 모델에 같은 실제 프롬프트 20개를 넣어 결과를 직접 비교하십시오. [2026 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026)에 현재의 로컬 후보가 나와 있습니다.
+- **로컬 LLM을 선택할 때:** 프롬프트에 제3자에게 보내고 싶지 않은 데이터가 있거나, 꾸준한 대량 처리로 하드웨어가 계속 가동되거나, 오프라인 사용이 필요하거나, 모델 버전을 직접 고정하고 싶을 때입니다.
+- **클라우드 API를 선택할 때:** 상위권 모델이 필요하거나, 사용량이 적거나 들쭉날쭉하거나, 많은 사람이 동시에 쓰거나, 운영할 하드웨어와 시간이 없을 때입니다.
+- **대여하거나 호스팅된 오픈 모델을 쓸 때:** 하드웨어를 사지 않고 오픈 웨이트를 쓰고 싶을 때입니다. [GPU 대여 및 추론 API 업체](/ko/power-local-llm/best-cloud-gpu-providers)와 [Novita AI 리뷰](/ko/power-local-llm/novita-ai-review)를 참조하십시오.
+- **민감도에 따라 나누기:** 비공개 프롬프트는 로컬 모델에 두고 나머지는 클라우드 API로 보냅니다. [PromptQuorum](/ko) 같은 도구는 한 프롬프트를 로컬 Ollama 모델과 클라우드 모델에 나란히 보낼 수 있습니다.
+- **먼저 계산하기:** [로컬 AI vs 클라우드 AI: 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026)와 [로컬 LLM vs 클라우드 GPU: 무엇이 더 저렴한가](/ko/local-llms/local-llm-vs-cloud-gpu-cost)에서 숫자를 확인할 수 있습니다.
+- 판단 기준: 민감한 데이터, 꾸준한 대량 처리, 오프라인 사용, 학습이면 로컬. 최고 품질, 적은 사용량, 많은 사용자, 설정 없이 쓰려면 클라우드.
+- **선택이 데이터 보호 의무에 미치는 영향은 지역마다 다릅니다. 아래는 2026년 12월 23일에 읽은 출처의 요약이며 법률 자문이 아닙니다.** 개인 데이터를 처리하기 전에 자격을 갖춘 변호사와 상담하십시오.
+- **EU(GDPR):** GDPR 조문([gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/)의 비공식 사본)은 제28조에서 컨트롤러가 적절한 조치를 적용할 수 있는 처리자만 써야 하며, 처리자의 처리는 계약으로 규율된다고 정합니다. 사용자를 대신해 개인 데이터를 처리하는 클라우드 제공사는 보통 이런 처리자에 해당합니다. 모델을 로컬에서 실행해도 GDPR의 다른 의무는 사라지지 않습니다.
+- **EU(AI 법):** [Cuatrecasas](https://www.cuatrecasas.com/en/global/intellectual-property/art/digital-omnibus-ai-has-been-published)에 따르면 2026년 7월 8일자 규정(EU) 2026/1744는 고위험 의무를 부속서 III 시스템은 2027년 12월 2일, 부속서 I 시스템은 2028년 8월 2일로 미룹니다. 분류는 사용 사례에 따라 달라지므로 법률 전문가와 확인하십시오.
+- **일본:** APPI는 해외를 포함한 제3자에 대한 개인 데이터 제공 규칙을 정하고 있습니다. 개인정보보호위원회가 법령과 영문 번역본을 [ppc.go.jp](https://www.ppc.go.jp/en/legal/)에 공개합니다. PromptQuorum은 이 조항들을 검토하지 않았습니다. 해외 API에 개인 데이터를 보내기 전에 확인하십시오.
+- **중국:** [IAPP](https://iapp.org/news/a/top-5-operational-impacts-of-the-pipl-part-5-international-data-transfers)(2022년 3월 17일)에 따르면 PIPL 제38조는 국외 이전에 세 가지 경로 중 하나를 요구합니다. CAC 보안 평가, 인증, 또는 CAC 표준계약입니다. 이후 규칙이 바뀌었을 수 있으므로 현행 요건을 확인하십시오.
+- [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — 로컬 LLM을 실행해 클라우드 API 워크플로와 비교해 보십시오
+- [2026 최고의 로컬 LLM](/ko/local-llms/best-local-llms-2026) — 현재의 로컬 모델과 필요 RAM
+- [LLM 양자화 설명](/ko/local-llms/llm-quantization-explained) — 양자화가 로컬 모델의 하드웨어 요구 사항을 낮추는 방식
+- [로컬 LLM 보안 및 프라이버시 체크리스트](/ko/local-llms/local-llm-security-privacy-checklist) — 로컬 환경을 위한 12단계 점검
+- [토큰, 비용 및 한계](/ko/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting) — API 가격이 정해지는 방식
+- [초보자를 위한 최고의 로컬 LLM 모델](/ko/local-llms/best-beginner-local-llm-models) — 로컬 추론을 시작하는 방법
+- [로컬 AI vs 클라우드 AI: 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 구매와 렌탈을 숫자로 비교
+- [로컬 LLM vs 클라우드 GPU: 무엇이 더 저렴한가](/ko/local-llms/local-llm-vs-cloud-gpu-cost) — 빌린 GPU와 내 하드웨어 비교
+- [GPU 대여 및 추론 API 업체](/ko/power-local-llm/best-cloud-gpu-providers) — 오픈 모델을 위한 대여와 API 옵션, [Novita AI 리뷰](/ko/power-local-llm/novita-ai-review)도 참조
+- 같은 애플리케이션에서 로컬 모델과 클라우드 모델을 전환할 수 있습니까?
+- 대개 가능합니다. [Ollama 문서](https://docs.ollama.com/api/openai-compatibility)와 [LM Studio 문서](https://lmstudio.ai/docs/developer/openai-compat)에 따르면 둘 다 localhost에서 OpenAI 호환 API를 제공하며(Ollama는 http://localhost:11434/v1/, LM Studio는 http://localhost:1234/v1), 많은 앱은 기본 URL과 모델 이름만 바꾸면 됩니다. Ollama는 API 키 값을 
+- 클라우드 API 제공사는 제 프롬프트로 학습합니까?
+- 제공사마다 규칙이 다릅니다. 2026년 12월 23일에 읽은 각사 페이지에 따르면 OpenAI는 API 데이터를 옵트인 없이는 학습에 쓰지 않는다고 하고, Anthropic은 상용 제품의 입력과 출력을 기본적으로 쓰지 않는다고 하며, Google은 유료 서비스와 무료 서비스를 구분합니다. PromptQuorum은 이를 테스트하지 않았으니 사용하는 요금제의 약관을 읽으십시오.
+- 로컬 70B 모델이 클라우드 플래그십 모델보다 낫습니까?
+- Artificial Analysis Intelligence Index(2026년 12월 23일 읽음)에서는 그렇지 않습니다. 목록의 최고 오픈 웨이트 모델이 43점, 1위가 65점입니다. 다만 내 작업에서는 결과가 다를 수 있으니 내 프롬프트로 비교하십시오. 70B 모델은 크기도 큽니다. Ollama는 llama3.3 70b의 내려받기 크기를 43 GB로 안내합니다.
+- Llama 2 7B Q4_0의 llama.cpp 커뮤니티 결과에서 8 GB RTX 4060 Ti는 초당 약 64토큰, RTX 4090은 약 186토큰입니다. Ollama는 llama3.1 8b의 내려받기 크기를 4.9 GB로 안내하므로, 컨텍스트를 위해 파일 크기보다 큰 메모리를 계획하십시오. 이 값은 보증이 아니라 참고용입니다.
+- 제공사만이 아니라 내 구성에 달려 있습니다. GDPR 제28조에 따라 처리자는 나와 계약을 맺어야 하며 적절한 조치를 제공해야 합니다. 사용하는 요금제에 대한 제공사의 데이터 처리 조건을 확인하고 개인정보 보호책임자에게 문의하십시오. 로컬 사용이 GDPR의 다른 의무를 없애지는 않습니다.
+- [초보자 모델 가이드](/ko/local-llms/best-beginner-local-llm-models)는 출발점으로 Llama 3.2 3B, Phi-4 Mini 3.8B, Gemma 4 E2B, Llama 3.1 8B, Qwen3 8B를 꼽습니다. 메모리에 맞는 크기를 고른 뒤 내 프롬프트로 테스트하십시오.
+- 클라우드 API 비용을 줄이려면 어떻게 합니까?
+- 단순한 작업에는 더 작은 모델을 쓰십시오. 안내된 출력 가격은 100만 토큰당 0.40~40달러입니다. 속도가 허용되면 배치 엔드포인트를 쓰고(Anthropic과 Google은 50% 할인을 안내), 프롬프트 캐싱을 켜고, 프롬프트를 줄이십시오. 꾸준한 대량 처리라면 위의 손익분기 식으로 로컬 하드웨어와 비교하십시오.
+- 로컬 모델과 클라우드 모델을 함께 사용할 수 있습니까?
+- 예. PromptQuorum 같은 도구는 한 프롬프트를 로컬 Ollama 모델과 클라우드 모델에 보내 답변을 나란히 보여 줄 수 있습니다. 비공개 프롬프트는 로컬 모델로, 나머지는 클라우드 API로 보내는 방식이 흔합니다.
+- 하드웨어 가격을 월 API 요금에서 월 전기료를 뺀 값으로 나누십시오. 하드웨어 2,000, 월 요금 100, 전기료 10이면 손익분기는 약 22개월입니다(예시 숫자). 하드웨어가 계속 가동되고 설정과 유지보수 시간까지 계산할 때만 성립합니다.
+- LLM API와 REST API는 같은 것입니까?
+- 보통 LLM API는 REST API로 제공됩니다. 프롬프트를 담은 HTTP 요청을 보내고 생성된 텍스트를 받습니다. [OpenAI API 레퍼런스](https://developers.openai.com/api/reference/overview)에 따르면 OpenAI의 API는 HTTP 요청으로 호출하는 REST API입니다. "REST"는 인터페이스 방식을, "LLM API"는 그 뒤의 모델 서비스를 가리킵니다.
+- 로컬 LLM vs 클라우드 API: 2026년에는 무엇을 선택해야 합니까?
+- 로컬 LLM: 내 기기에서 처리. 클라우드 API: 제공사 서버에서 처리.
+- 로컬 LLM: 하드웨어와 전기, 토큰 요금 없음. 클라우드 API: 토큰 단위 과금, 모델별 요금 상이.
+- 로컬 LLM: 모델 크기와 하드웨어에 좌우. 클라우드 API: 공개 지표 상위 모델 다수가 클라우드.
+- 로컬 LLM: 내 하드웨어에 좌우. 클라우드 API: 모델과 제공사 부하에 좌우.
+- 로컬 LLM: 앱 설치 후 모델 내려받기. 클라우드 API: 계정과 API 키 생성.
+- 로컬 LLM: 가능(모델을 내려받은 뒤). 클라우드 API: 불가능(인터넷 연결 필요).
+- 로컬 LLM: 전환 시점을 직접 결정. 클라우드 API: 제공사가 모델을 바꾸거나 중단.
+- 로컬 LLM: 오픈 웨이트: 튜닝, 양자화. 클라우드 API: 주로 프롬프트와 제공사 설정.
