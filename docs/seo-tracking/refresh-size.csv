@@ -1586,6 +1586,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/prompt-bites/how-much-vram-for-local-llm,833,2444,2035,424,244.3,50.9,1,f9c13ace0,7635a1956
 2026-12-23,batch6,/prompt-engineering/prompt-version-control-workflows,3223,3993,919,149,28.5,4.6,0,f9c13ace0,9717ea213
 2026-12-23,batch6,/prompt-bites/hybrid-local-cloud-llm-strategy,1391,2417,1082,56,77.8,4.0,1,aed2e1956,970415a04
+2026-12-23,batch6,/power-local-llm/best-gpu-buying-guide-local-llm-2026,7010,7884,1312,438,18.7,6.2,113,b94cb8ccd,e8ac6d1b6
 2026-12-23,batch6,/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart,3949,4907,1726,768,43.7,19.4,1,fcdb05c69,02fc9011c
 2026-12-23,batch6,/local-llms/local-llms-vs-cloud-apis,3116,3245,2357,2228,75.6,71.5,30,b94cb8ccd,0d6584387
 2026-12-23,batch6,/power-local-llm/local-multimodal-pipeline-voice-vision-text,4981,6559,2755,1177,55.3,23.6,2,a48e32b82,b37e50f67
@@ -1597,3 +1598,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/prompt-bites/is-balcony-solar-legal-maine,945,2517,2036,464,215.4,49.1,0,2b6224174,4632bd2da
 2026-12-23,batch6,/prompt-bites/is-balcony-solar-legal-utah,1095,2994,2204,305,201.3,27.9,1,19d0a471d,1c5ee70b1
 2026-12-23,batch6,/balcony-solar/do-you-need-a-battery-balcony-solar,1590,3731,3201,1060,201.3,66.7,2,9aebfb8f2,36993dee8
+2026-12-23,batch6,/balcony-solar/balcony-solar-mounting-guide,1617,3505,2924,1036,180.8,64.1,1,b1c631566,d22d54d93
+2026-12-23,batch6,/balcony-solar/hoymiles-microinverter-balcony-solar,1937,2779,2545,1703,131.4,87.9,2,9aebfb8f2,eacf01a9e
+2026-12-23,batch6,/balcony-solar/balcony-solar-sizing-yield-payback,1762,3248,2247,761,127.5,43.2,1,d9163fdc4,37910d508
+2026-12-23,batch6,/balcony-solar/balcony-vs-rooftop-solar,1651,3629,3117,1139,188.8,69.0,0,c2a5c9037,3cd59f30a

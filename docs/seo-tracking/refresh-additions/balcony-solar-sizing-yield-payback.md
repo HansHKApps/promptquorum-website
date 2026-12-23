@@ -1,0 +1,1906 @@
+
+## 2026-12-23 (vs origin/main)
+- Balcony Solar Sizing, Yield & Payback by Country (2026)
+- How much power you need, how much a panel produces with your climate and mounting, and how long it takes to pay for itself are three separate questions. This guide gives sourced inputs read on 23 December 2026 and worked examples; PromptQuorum did not measure any of them.
+- Balcony solar sizing, yield and payback: yield examples (PVGIS, Tokyo study), kit prices read on 23 December 2026 and payback examples for DE, JP, KR.
+- **Yield depends on place: PVGIS (1 kWp facing south at 35°, 20 November 2026) gave about 1,130 kWh a year in Stuttgart and 1,630 kWh in Nicosia.** Verbraucherzentrale (24 July 2026) puts a vertical 400 W module at about 280 kWh. PromptQuorum did not measure these.
+- How much power will my balcony solar system produce, and when does it pay for itself?
+- Output depends on local sunshine, tilt and direction, and on how much of it you use while it is produced. In PVGIS runs (1 kWp, 35° tilt, facing south, 14% losses, 20 November 2026), Stuttgart gave about 1,130 kWh a year and Nicosia about 1,630. Simple payback is kit cost divided by yearly savings: 
+- PVGIS (20 November 2026, 1 kWp, 35° south, 14% losses): Stuttgart about 1,130 kWh a year, Nicosia about 1,630
+- Tokyo Metropolitan Government study: one 230 W module yields 333 kWh a year at 60° south and 245 kWh at 90° south (model results)
+- Verbraucherzentrale (24 July 2026): a vertical 400 W module yields about 280 kWh a year, about 200 kWh of it replaces purchased power
+- Kit prices read on 23 December 2026: Germany €200–300 plus mounting, Spain €899 (400 W), Portugal €918.90 installed
+- PromptQuorum found no small plug-in kit price in BRL, MXN or AED on 23 December 2026
+- Payback Examples From Published Inputs
+- PVGIS reference runs (1 kWp, 35° tilt, facing south, 14% losses, 20 November 2026): Stuttgart about 1,130 kWh a year, Nicosia about 1,630, roughly 44% more in Cyprus. PVGIS was unavailable on 23 December 2026, so these two runs were not repeated.
+- A vertical railing mount yields less: Verbraucherzentrale gives about 280 kWh a year for a vertical 400 W module on a south balcony, and the Tokyo Metropolitan Government study models 245 kWh for one 230 W module at 90° south against 333 kWh at 60° south.
+- Kit prices read on 23 December 2026 differ widely: €200–300 plus mounting in Germany, €899 for 400 W in Spain, €918.90 installed in Portugal, ¥217,340 installed in the Tokyo study. PromptQuorum found no small plug-in kit price in BRL, MXN or AED.
+- Simple payback (kit cost divided by yearly savings) spans about 2.5–4.2 years in Germany (Verbraucherzentrale inputs) to 29.2–39.9 years for south-facing modules in the Tokyo study; kit price, module count and tariff all differ.
+- Panel wattage and inverter output limit are different numbers: for Germany, Verbraucherzentrale lists 800 W AC at the inverter and 2,000 Wp of modules.
+- In the Tokyo study a battery raised the cost to ¥537,340 and the payback to 54.4 years (from 29.2) at 60° south; whether a battery helps you depends on your export credit and import price.
+- **Size your system to your baseline continuous electricity use — devices that run all day, like a refrigerator, router or standby electronics — rather than your peak use, because balcony solar is not designed to power high-draw appliances on demand.** Most balcony systems fall in a similar wattage c
+- Published figures show how little one module offsets. According to Verbraucherzentrale (page dated 24 July 2026, read on 23 December 2026), a 400 W module mounted vertically on a shade-free south balcony delivers about 280 kWh a year and reduces purchased electricity by about 200 kWh, roughly 71% of
+- A simple sizing formula: yearly savings = yield per kWp × kWp installed × share you use yourself × your price per kWh, and simple payback in years = kit cost ÷ yearly savings. It ignores discounting, panel ageing, inverter replacement and tariff changes.
+- Think about what is always drawing power in your home — the fridge, the router, standby devices — that is what a balcony system realistically offsets.
+- **Solar yield, the electricity a given installed capacity produces over a year, changes with latitude, climate, tilt and direction, so the table lists the yield figures PromptQuorum read, each with its method; they come from different tools and assumptions and are not directly comparable.** None of 
+- The EU\'s [PVGIS tool](https://re.jrc.ec.europa.eu/pvg_tools/en/) (PVGIS-SARAH3 radiation data, 14% system losses, horizon shading included) gave about 1,130 kWh/kWp for Stuttgart and about 1,630 for Nicosia at 35° facing south when PromptQuorum ran it on 20 November 2026. On 23 December 2026 the JR
+- The Tokyo Metropolitan Government study derives yield from NEDO radiation data with a module efficiency of 20.76% and an inverter efficiency of 96.5% and lists no further loss factor, so its per-kWp values are not comparable with PVGIS runs that include 14% losses. PromptQuorum read no yield figure 
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 November 2026
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 November 2026
+- Vertical, 400 W module, south
+- ≈ 280 kWh a year (700/kWp)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 60° south, one 230 W module
+- 333 kWh a year (≈ 1,448/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 90° south, one 230 W module
+- 245 kWh a year (≈ 1,065/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Balcony, 300–500 W modules
+- 30–60 kWh a month (press)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh a month (press)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- Per-kWp values for single modules are PromptQuorum arithmetic (module kWh ÷ module kWp). Korean and US values are press-reported estimates, not calculations by PromptQuorum.
+- **Your panel\'s rated wattage and your micro-inverter\'s output limit are two separate numbers, and the inverter\'s limit — often tied to your local regulatory power cap — is usually what governs how much power reaches your outlet, not the panel\'s peak rating.** A panel can be rated higher than you
+- For Germany, Verbraucherzentrale (24 July 2026) lists a maximum of 800 W AC at the inverter and 2,000 Wp of connected modules, and says a standard Schuko plug is for devices with up to 960 W of module power. Limits differ by country; see the [German rules](/balcony-solar/balkonkraftwerk-germany-rule
+- Which micro-inverter you choose affects more than wattage, too — it determines whether your production and payback data stay on your own network or route through the manufacturer\'s cloud by default. If you are already comparing inverter output limits, it costs nothing extra to also check local-API 
+- **Kit prices differ by market and by what is included (mounting, installation, microinverter), so the table lists each price with its kit and source, read by PromptQuorum on 23 December 2026; prices change often and PromptQuorum did not buy or test any of these kits.**
+- 2 standard modules, DIY kit
+- €200–300, mounting +€50–100/module
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- 800 W kit, 4 panels, installed
+- €1,100 (shown as sold out)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- 300 Wp kit, 2 panels, installed
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- 180 W or 360 W kit, member price
+- [bright-saver.com](https://www.bright-saver.com/)
+- One 230 W module (study model)
+- ¥217,340 installed (study)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 500 W system (Mokpo programme)
+- ₩1,000,000, grant up to ₩800,000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- None found on 23 December 2026
+- In the Tokyo study, ¥217,340 is the installed cost assumed for its model, and its market survey lists German plug-in sets at about ¥48,000–69,000 and UK and US sets at about ¥95,000–175,000. PromptQuorum searched for a small plug-in kit price in BRL, MXN and AED on 23 December 2026 and found none. P
+- Payback Examples From Published Inputs
+- **Simple payback is kit cost divided by yearly savings; the examples below use inputs published by the sources named in the table, and the results span about 2.5 years in Germany to about 40 years in the Tokyo model.**
+- The Tokyo yearly savings work out at about ¥29.8 per self-used kWh (¥5,453 ÷ 183 kWh, PromptQuorum arithmetic). The Japan Fair Trade Council for Home Electrical Appliances gives ¥31 per kWh including tax as its electricity rate guide (revised 22 July 2022, read on 23 December 2026). Verbraucherzentr
+- ≈ €120 (400 kWh at 30 ct)
+- €300–500 kit; Verbraucherzentrale
+- 230 W, ¥217,340; Tokyo study
+- 230 W, ¥217,340; Tokyo study
+- ≈ ₩120,000 (₩10,000 × 12)
+- ₩200,000 owner share, 500 W
+- Mokpo, S. Korea (no grant)
+- ≈ ₩120,000 (₩10,000 × 12)
+- ₩1,000,000 full cost, 500 W
+- $300 a year (EnergySage example)
+- $500–1,500 kit; EnergySage
+- Simple payback ignores discounting, panel ageing, inverter replacement and tariff changes. Korean values are press-reported programme figures (Mokpo, 11 September 2026; edaily, 19 May 2026), and the result without a grant is PromptQuorum arithmetic. The US row repeats EnergySage\'s own example.
+- **Payback is system cost divided by the yearly value of the electricity it displaces, so after the kit price the two inputs that matter are your yield and your electricity price.** Reference points read on 23 December 2026: Germany\'s household average was [37.3 ct/kWh for 2026 so far in BDEW\'s aut
+- On the yield side, run a calculator for your own address, tilt and direction before relying on any country average: the EU\'s [PVGIS tool](https://re.jrc.ec.europa.eu/pvg_tools/en/) and the NLR [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/) calculator give yield per kWp, and the [Stecke
+- In the Tokyo Metropolitan Government study, adding a battery to one 230 W module raised the installed cost from ¥217,340 to ¥537,340 and the simple payback from 29.2 to 54.4 years at 60° south (39.9 to 73.6 years at 90° south). That is one model with its own price and tariff assumptions; see [do you
+- In the PVGIS runs PromptQuorum made on 20 November 2026 (1 kWp, 35° tilt, facing south, 14% losses, PVGIS-SARAH3 data), Nicosia in Cyprus gave about 1,630 kWh/kWp per year against about 1,130 kWh/kWp near Stuttgart, roughly 44% more. A vertical railing mount yields less at both sites, so treat this 
+- No. On 23 December 2026 PromptQuorum had read yield figures for Germany and Cyprus (PVGIS), Japan (the Tokyo study) and, as press-reported estimates, South Korea and the United States; it read none for Spain, Portugal, Brazil, Mexico or the Gulf region. A single city is not a country average, so run
+- What is the difference between panel wattage and inverter limit?
+- Panel wattage is what the panel can generate under ideal conditions; the inverter limit is what is allowed to reach your outlet, often capped by local rules. For Germany, Verbraucherzentrale (24 July 2026) lists 800 W AC at the inverter and 2,000 Wp of modules. The inverter limit usually governs rea
+- It depends on kit price, tariff, yield and how much you use yourself. In the published inputs read on 23 December 2026, simple payback spans about 2.5–4.2 years in Germany (Verbraucherzentrale inputs) to 29.2–39.9 years in a Tokyo Metropolitan Government model. Use the formula and calculators above 
+- No. It depends on your utility\'s export credit relative to your import price. In the Tokyo Metropolitan Government study, the battery case raised the payback from 29.2 to 54.4 years at 60° south. If your utility credits exports close to the full retail rate, a battery adds cost without meaningfully
+- Which markets have no kit price in this guide?
+- Brazil, Mexico and the Gulf region. PromptQuorum searched for a small plug-in kit price in BRL, MXN and AED on 23 December 2026 and found none, so the table lists prices only for Germany, Spain, Portugal, the United States, Japan and South Korea, each with its source and kit.
+- How much less does a vertical railing mount yield than a tilted mount?
+- The sources read on 23 December 2026 show a gap, not one fixed percentage. The Tokyo Metropolitan Government study models 245 kWh a year for one 230 W module at 90° south against 333 kWh at 60° south, about 26% less (PromptQuorum arithmetic). Verbraucherzentrale\'s vertical 400 W module (about 280 k
+- Which tools can I use for my own estimate?
+- The EU\'s PVGIS and the NLR PVWatts calculator give yield for your address, tilt and direction, and the HTW Berlin Stecker-Solar-Simulator and the co2online Balkonkraftwerk calculator estimate payback for Germany. Enter your own tariff, kit price and share of self-used power, and compare more than o
+- [Is balcony solar worth it?](/balcony-solar/balcony-solar-payback-worth-it) — a worked payback example with self-consumption
+- [Balcony solar in Japan](/balcony-solar/balcony-solar-japan-status-2027) — the Tokyo study in detail
+- [Balcony solar in South Korea](/balcony-solar/balcony-solar-south-korea) — national plan, grant and local subsidies
+- [Balkonkraftwerk rules in Germany](/balcony-solar/balkonkraftwerk-germany-rules) — power limits and registration
+- [Best balcony solar kits](/balcony-solar/best-balcony-solar-kits-2026) — kit comparison by market
+- [Balcony solar mounting guide](/balcony-solar/balcony-solar-mounting-guide) — railing, wall and floor options
+- Balcony solar sizing, yield and payback: yield examples (PVGIS, Tokyo study), kit prices read on 23 December 2026 and payback examples for DE, JP, KR.
+- Energía solar de balcón: tamaño, rendimiento y amortización por país
+- Solar de balcón: amortización y rendimiento por país
+- Cuánta potencia necesitas, cuánto produce un panel con tu clima y tu montaje, y en cuánto tiempo se paga son tres preguntas distintas. Esta guía reúne datos con fuente, leídos el 23 de diciembre de 2026, y ejemplos de cálculo; PromptQuorum no midió estos valores.
+- Amortización solar de balcón: rendimientos con fuente (PVGIS, Tokio), precios de kits leídos el 23 de diciembre de 2026 y ejemplos de Alemania y Japón.
+- amortización placas solares balcón
+- amortización placas solares balcón
+- kit solar balcón rendimiento
+- cuánto produce un panel solar de balcón
+- **El rendimiento depende del lugar: PVGIS (1 kWp al sur, 20 de noviembre de 2026) dio unos 1.130 kWh al año en Stuttgart y 1.630 kWh en Nicosia.** Verbraucherzentrale (24 de julio de 2026): un módulo vertical de 400 W, unos 280 kWh. PromptQuorum no lo midió.
+- ¿Cuánto producirá mi sistema solar de balcón y cuándo se amortiza?
+- La producción depende del sol local, de la inclinación y de la orientación, y de cuánto consumes mientras se produce. En cálculos de PVGIS (1 kWp, inclinación de 35°, orientación sur, 14 % de pérdidas, 20 de noviembre de 2026), Stuttgart dio unos 1.130 kWh al año y Nicosia unos 1.630. La amortizació
+- PVGIS (20 de noviembre de 2026, 1 kWp, 35° sur, 14 % de pérdidas): Stuttgart unos 1.130 kWh al año, Nicosia unos 1.630
+- Estudio del Gobierno Metropolitano de Tokio: un módulo de 230 W rinde 333 kWh al año a 60° sur y 245 kWh a 90° sur (resultados de modelo)
+- Verbraucherzentrale (24 de julio de 2026): un módulo vertical de 400 W rinde unos 280 kWh al año, de los cuales unos 200 kWh sustituyen electricidad comprada
+- Precios de kits leídos el 23 de diciembre de 2026: Alemania 200–300 € más montaje, España 899 € (400 W), Portugal 918,90 € con instalación
+- PromptQuorum buscó el 23 de diciembre de 2026 el precio de un kit enchufable pequeño en BRL, MXN y AED y no halló resultados
+- ¿Cuánta potencia necesitas?
+- Rendimiento según el lugar
+- Potencia del panel y límite del inversor
+- Precios de kits por mercado
+- Ejemplos de amortización con datos publicados
+- ¿Qué datos usar para tu propio cálculo?
+- Cálculos de referencia de PVGIS (1 kWp, inclinación de 35°, orientación sur, 14 % de pérdidas, 20 de noviembre de 2026): Stuttgart unos 1.130 kWh al año, Nicosia unos 1.630, es decir, un 44 % más en Chipre. PVGIS no estaba disponible el 23 de diciembre de 2026, así que estos dos cálculos no se repit
+- Un montaje vertical en la barandilla rinde menos: según la Verbraucherzentrale, un módulo vertical de 400 W en un balcón orientado al sur rinde unos 280 kWh al año, y el estudio de Tokio modela 245 kWh para un módulo de 230 W a 90° sur frente a 333 kWh a 60° sur.
+- Los precios de kits leídos el 23 de diciembre de 2026 varían mucho: 200–300 € más montaje en Alemania, 899 € por 400 W en España, 918,90 € con instalación en Portugal, ¥217.340 con instalación en el estudio de Tokio. PromptQuorum buscó precios de kits enchufables pequeños en BRL, MXN y AED y no hall
+- La amortización simple (precio del kit dividido entre el ahorro anual) va desde unos 2,5–4,2 años en Alemania (datos de la Verbraucherzentrale) hasta 29,2–39,9 años para módulos orientados al sur en el estudio de Tokio; el precio del kit, el número de módulos y la tarifa difieren en cada caso.
+- La potencia del panel y el límite de salida del inversor son valores distintos: para Alemania, la Verbraucherzentrale indica 800 W de CA en el inversor y 2.000 Wp de módulos.
+- En el estudio de Tokio, una batería elevó el coste a ¥537.340 y la amortización a 54,4 años (desde 29,2) a 60° sur; que una batería te convenga depende de lo que te compensen por el excedente y de tu precio de compra.
+- ¿Cuánta potencia necesitas?
+- **Dimensiona tu sistema según tu consumo continuo de base, es decir, los aparatos que funcionan todo el día como la nevera, el router o los equipos en espera, y no según tu consumo máximo, porque un sistema solar de balcón no está pensado para alimentar a demanda aparatos de mucho consumo.** La mayo
+- Las cifras publicadas muestran lo poco que compensa un solo módulo. Según la Verbraucherzentrale (página con fecha del 24 de julio de 2026, leída el 23 de diciembre de 2026), un módulo de 400 W montado en vertical en un balcón orientado al sur y sin sombras rinde unos 280 kWh al año y reduce la elec
+- Una fórmula sencilla: ahorro anual = rendimiento por kWp × kWp instalados × parte que consumes tú mismo × tu precio por kWh, y amortización simple en años = precio del kit ÷ ahorro anual. No tiene en cuenta el descuento financiero, el envejecimiento de los paneles, la sustitución del inversor ni los
+- Dimensiona un sistema solar de balcón según tu consumo continuo de base, no según tu consumo máximo.
+- Piensa en lo que consume siempre en tu casa, como la nevera, el router y los aparatos en espera: eso es lo que un sistema de balcón puede compensar de forma realista.
+- Rendimiento según el lugar
+- **El rendimiento solar, es decir, la electricidad que produce una potencia instalada a lo largo de un año, cambia con la latitud, el clima, la inclinación y la orientación; por eso la tabla recoge los valores de rendimiento que PromptQuorum leyó, cada uno con su método, procedentes de herramientas y
+- La [herramienta PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) de la UE (datos de radiación PVGIS-SARAH3, 14 % de pérdidas del sistema, sombreado del horizonte incluido) dio unos 1.130 kWh/kWp para Stuttgart y unos 1.630 para Nicosia a 35° orientados al sur cuando PromptQuorum la usó el 20 de nov
+- El estudio del Gobierno Metropolitano de Tokio obtiene el rendimiento de datos de radiación de NEDO con una eficiencia del módulo del 20,76 % y del inversor del 96,5 %, sin ningún otro factor de pérdidas; por eso sus valores por kWp no son comparables con los cálculos de PVGIS, que incluyen un 14 % 
+- 35° sur, 14 % de pérdidas
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 de noviembre de 2026
+- 35° sur, 14 % de pérdidas
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 de noviembre de 2026
+- Vertical, módulo de 400 W, sur
+- ≈ 280 kWh al año (700/kWp)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 60° sur, un módulo de 230 W
+- 333 kWh al año (≈ 1.448/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 90° sur, un módulo de 230 W
+- 245 kWh al año (≈ 1.065/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Balcón, módulos de 300–500 W
+- 30–60 kWh al mes (prensa)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh al mes (prensa)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- Los valores por kWp de módulos individuales son cálculos de PromptQuorum (kWh del módulo ÷ kWp del módulo). Los valores de Corea y Estados Unidos son estimaciones publicadas en prensa, no cálculos de PromptQuorum.
+- Potencia del panel y límite del inversor
+- **La potencia nominal de tu panel y el límite de salida de tu microinversor son dos valores distintos, y normalmente el límite del inversor, a menudo ligado al tope de potencia que fija la normativa local, es lo que determina cuánta potencia llega a tu enchufe, no la potencia máxima del panel.** Un 
+- Para Alemania, la Verbraucherzentrale (24 de julio de 2026) indica un máximo de 800 W de CA en el inversor y 2.000 Wp de módulos conectados, y señala que un enchufe Schuko estándar es para equipos con hasta 960 W de potencia de módulos. Los límites varían según el país; consulta las [normas alemanas
+- Elegir microinversor afecta a más que la potencia: determina si tus datos de producción y amortización se quedan en tu propia red o pasan por defecto por la nube del fabricante. Si ya estás comparando límites de salida, comprobar además si admite una API local no cuesta nada; consulta [usar energía 
+- Precios de kits por mercado
+- **Los precios de los kits varían según el mercado y lo que incluyen (montaje, instalación, microinversor); por eso la tabla indica cada precio con su kit y su fuente, leídos por PromptQuorum el 23 de diciembre de 2026; los precios cambian con frecuencia y PromptQuorum no compró estos kits ni los pro
+- 2 módulos estándar, kit de bricolaje
+- 200–300 €, montaje +50–100 €/módulo
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- Kit de 800 W, 4 paneles, instalado
+- 1.100 € (mostrado como agotado)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- Kit de 300 Wp, 2 paneles, instalado
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- Kit de 180 W o 360 W, precio de socio
+- Desde $299 (título de la página)
+- [bright-saver.com](https://www.bright-saver.com/)
+- Un módulo de 230 W (modelo del estudio)
+- ¥217.340 instalado (estudio)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Sistema de 500 W (programa de Mokpo)
+- ₩1.000.000, ayuda de hasta ₩800.000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- Sin resultados el 23 de diciembre de 2026
+- En el estudio de Tokio, ¥217.340 es el coste instalado supuesto para su modelo, y su estudio de mercado indica kits enchufables alemanes de unos ¥48.000–69.000 y kits británicos y estadounidenses de unos ¥95.000–175.000. PromptQuorum buscó el 23 de diciembre de 2026 un precio de kit enchufable peque
+- Ejemplos de amortización con datos publicados
+- **La amortización simple es el precio del kit dividido entre el ahorro anual; los ejemplos siguientes usan datos publicados por las fuentes citadas en la tabla, y los resultados van desde unos 2,5 años en Alemania hasta unos 40 años en el modelo de Tokio.**
+- El ahorro anual de Tokio equivale a unos ¥29,8 por kWh autoconsumido (¥5.453 ÷ 183 kWh, cálculo de PromptQuorum). El Japan Fair Trade Council for Home Electrical Appliances indica ¥31 por kWh con impuestos incluidos como tarifa orientativa (revisada el 22 de julio de 2022, leída el 23 de diciembre d
+- ≈ 120 € (400 kWh a 30 ct)
+- Kit 300–500 €; Verbraucherzentrale
+- 230 W, ¥217.340; estudio de Tokio
+- 230 W, ¥217.340; estudio de Tokio
+- Mokpo, Corea del Sur (con ayuda)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩200.000 a cargo del usuario, 500 W
+- Mokpo, Corea del Sur (sin ayuda)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩1.000.000 de coste total, 500 W
+- $300 al año (ejemplo de EnergySage)
+- Kit $500–1.500; EnergySage
+- La amortización simple no tiene en cuenta el descuento financiero, el envejecimiento de los paneles, la sustitución del inversor ni los cambios de tarifa. Los valores coreanos son cifras de programa publicadas en prensa (Mokpo, 11 de septiembre de 2026; edaily, 19 de mayo de 2026), y el resultado si
+- ¿Qué datos conviene usar para tu propio cálculo de amortización?
+- **La amortización es el coste del sistema dividido entre el valor anual de la electricidad que sustituye; tras el precio del kit, los dos datos que importan son tu rendimiento y tu precio de la electricidad.** Referencias leídas el 23 de diciembre de 2026: la media de los hogares alemanes era de [37
+- Respecto al rendimiento, usa una calculadora para tu propia dirección, inclinación y orientación antes de fiarte de una media por país: la [herramienta PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) de la UE y la calculadora [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/) del NLR dan 
+- **Añadir una batería mejora la amortización sobre todo cuando tu compañía paga por el excedente vertido bastante menos de lo que cobra por la electricidad que compras; no hay un umbral universal, así que compara tu precio de compra con lo que te compensan por el excedente.** Sin batería, el excedent
+- En el estudio del Gobierno Metropolitano de Tokio, añadir una batería a un módulo de 230 W elevó el coste instalado de ¥217.340 a ¥537.340 y la amortización simple de 29,2 a 54,4 años a 60° sur (de 39,9 a 73,6 años a 90° sur). Es un modelo con sus propios supuestos de precio y tarifa; consulta [¿nec
+- ¿Cuánto más rendimiento solar da un clima soleado que Alemania?
+- En los cálculos de PVGIS que PromptQuorum hizo el 20 de noviembre de 2026 (1 kWp, inclinación de 35°, orientación sur, 14 % de pérdidas, datos PVGIS-SARAH3), Nicosia, en Chipre, dio unos 1.630 kWh/kWp al año frente a unos 1.130 kWh/kWp cerca de Stuttgart, aproximadamente un 44 % más. Un montaje vert
+- ¿Hay datos de rendimiento de todos los países de esta guía?
+- No. El 23 de diciembre de 2026 PromptQuorum había leído valores de rendimiento de Alemania y Chipre (PVGIS), de Japón (estudio de Tokio) y, como estimaciones publicadas en prensa, de Corea del Sur y Estados Unidos; para España, Portugal, Brasil, México y la región del Golfo no leyó valores. Una sola
+- ¿Qué diferencia hay entre la potencia del panel y el límite del inversor?
+- La potencia del panel es lo que puede generar en condiciones ideales; el límite del inversor es lo que se permite que llegue a tu enchufe, a menudo limitado por normas locales. Para Alemania, la Verbraucherzentrale (24 de julio de 2026) indica 800 W de CA en el inversor y 2.000 Wp de módulos. El lím
+- ¿Cuánto tarda en pagarse un sistema solar de balcón?
+- Depende del precio del kit, de la tarifa, del rendimiento y de cuánto consumes tú mismo. En los datos publicados leídos el 23 de diciembre de 2026, la amortización simple va desde unos 2,5–4,2 años en Alemania (datos de la Verbraucherzentrale) hasta 29,2–39,9 años en un modelo del Gobierno Metropoli
+- ¿Una batería mejora siempre la amortización?
+- No. Depende de lo que tu compañía te compense por el excedente en relación con tu precio de compra. En el estudio del Gobierno Metropolitano de Tokio, el caso con batería elevó la amortización de 29,2 a 54,4 años a 60° sur. Si tu compañía compensa el excedente casi al precio minorista completo, una 
+- ¿De qué mercados no hay precio de kit en esta guía?
+- De Brasil, México y la región del Golfo. PromptQuorum buscó el 23 de diciembre de 2026 un precio de kit enchufable pequeño en BRL, MXN y AED y no halló resultados, por lo que la tabla solo recoge precios de Alemania, España, Portugal, Estados Unidos, Japón y Corea del Sur, cada uno con su fuente y s
+- ¿Debo dimensionar mi sistema según mi consumo máximo?
+- No. Dimensiónalo según tu consumo continuo de base (aparatos siempre encendidos como la nevera o el router), porque un sistema solar de balcón no está pensado para cubrir el consumo máximo de aparatos de mucha potencia.
+- ¿Cuánto menos rinde un montaje vertical en barandilla que uno inclinado?
+- Las fuentes leídas el 23 de diciembre de 2026 muestran una diferencia, no un porcentaje fijo. El estudio del Gobierno Metropolitano de Tokio modela 245 kWh al año para un módulo de 230 W a 90° sur frente a 333 kWh a 60° sur, un 26 % menos (cálculo de PromptQuorum). El módulo vertical de 400 W de la 
+- ¿Qué herramientas puedo usar para mi propia estimación?
+- El PVGIS de la UE y la calculadora PVWatts del NLR dan el rendimiento para tu dirección, inclinación y orientación, y el Stecker-Solar-Simulator de la HTW Berlín y la calculadora de Balkonkraftwerk de co2online estiman la amortización para Alemania. Introduce tu propia tarifa, el precio del kit y la
+- [¿Vale la pena la energía solar de balcón?](/es/balcony-solar/balcony-solar-payback-worth-it) — un ejemplo de amortización calculado con autoconsumo
+- [Energía solar de balcón en Japón](/es/balcony-solar/balcony-solar-japan-status-2027) — el estudio de Tokio en detalle
+- [Energía solar de balcón en Corea del Sur](/es/balcony-solar/balcony-solar-south-korea) — plan nacional, ayuda y subvenciones locales
+- [Normas del Balkonkraftwerk en Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) — límites de potencia y registro
+- [Mejores kits solares de balcón](/es/balcony-solar/best-balcony-solar-kits-2026) — comparativa de kits por mercado
+- [Guía de montaje de energía solar de balcón](/es/balcony-solar/balcony-solar-mounting-guide) — barandilla, pared y suelo
+- Energía solar de balcón: tamaño, rendimiento y amortización por país
+- Amortización solar de balcón: rendimientos con fuente (PVGIS, Tokio), precios de kits leídos el 23 de diciembre de 2026 y ejemplos de Alemania y Japón.
+- Energia solar de varanda: tamanho, rendimento e retorno por país
+- Solar de varanda: retorno e rendimento por país (2026)
+- Quanta potência você precisa, quanto um painel produz no seu clima e com a sua instalação, e em quanto tempo ele se paga são três perguntas diferentes. Este guia reúne valores com fonte, lidos em 23 de dezembro de 2026, e exemplos de cálculo; a PromptQuorum não mediu esses valores.
+- Retorno do solar de varanda: rendimentos com fonte (PVGIS, Tóquio), preços de kits lidos em 23 de dezembro de 2026 e exemplos da Alemanha e do Japão.
+- Compradores de energia solar de varanda que estimam o tamanho do sistema, a produção esperada e o prazo de retorno
+- retorno energia solar de varanda
+- retorno energia solar de varanda
+- rendimento painel solar de varanda
+- quanto produz um painel solar de varanda
+- tamanho kit solar de varanda
+- **O rendimento depende do local: PVGIS (1 kWp ao sul, 20 de novembro de 2026) deu cerca de 1.130 kWh por ano em Stuttgart e 1.630 em Nicósia.** Verbraucherzentrale (24 de julho de 2026): módulo vertical de 400 W, cerca de 280 kWh. A PromptQuorum não mediu.
+- Quanto o meu sistema solar de varanda vai produzir e quando ele se paga?
+- A produção depende do sol local, da inclinação e da orientação, e de quanto você consome enquanto ela acontece. Em cálculos do PVGIS (1 kWp, inclinação de 35°, voltado ao sul, 14 % de perdas, 20 de novembro de 2026), Stuttgart deu cerca de 1.130 kWh por ano e Nicósia cerca de 1.630. O retorno simple
+- PVGIS (20 de novembro de 2026, 1 kWp, 35° sul, 14 % de perdas): Stuttgart cerca de 1.130 kWh por ano, Nicósia cerca de 1.630
+- Estudo do Governo Metropolitano de Tóquio: um módulo de 230 W rende 333 kWh por ano a 60° sul e 245 kWh a 90° sul (resultados de modelo)
+- Verbraucherzentrale (24 de julho de 2026): um módulo vertical de 400 W rende cerca de 280 kWh por ano, dos quais cerca de 200 kWh substituem energia comprada
+- Preços de kits lidos em 23 de dezembro de 2026: Alemanha 200–300 € mais instalação do suporte, Espanha 899 € (400 W), Portugal 918,90 € com instalação
+- A PromptQuorum buscou em 23 de dezembro de 2026 o preço de um kit plug-in pequeno em BRL, MXN e AED e não achou resultados
+- De quanta potência você precisa?
+- Potência do painel e limite do inversor
+- Preços de kits por mercado
+- Exemplos de retorno com dados publicados
+- Quais dados usar na sua própria estimativa?
+- Cálculos de referência do PVGIS (1 kWp, inclinação de 35°, voltado ao sul, 14 % de perdas, 20 de novembro de 2026): Stuttgart cerca de 1.130 kWh por ano, Nicósia cerca de 1.630, ou seja, cerca de 44 % a mais em Chipre. O PVGIS estava indisponível em 23 de dezembro de 2026, então esses dois cálculos 
+- Uma instalação vertical no guarda-corpo rende menos: segundo a Verbraucherzentrale, um módulo vertical de 400 W numa varanda voltada ao sul rende cerca de 280 kWh por ano, e o estudo de Tóquio modela 245 kWh para um módulo de 230 W a 90° sul contra 333 kWh a 60° sul.
+- Os preços de kits lidos em 23 de dezembro de 2026 variam muito: 200–300 € mais suporte na Alemanha, 899 € por 400 W na Espanha, 918,90 € com instalação em Portugal, ¥217.340 com instalação no estudo de Tóquio. A PromptQuorum buscou preços de kits plug-in pequenos em BRL, MXN e AED e não achou result
+- O retorno simples (preço do kit dividido pela economia anual) vai de cerca de 2,5–4,2 anos na Alemanha (dados da Verbraucherzentrale) a 29,2–39,9 anos para módulos voltados ao sul no estudo de Tóquio; preço do kit, número de módulos e tarifa mudam em cada caso.
+- A potência do painel e o limite de saída do inversor são números diferentes: para a Alemanha, a Verbraucherzentrale indica 800 W CA no inversor e 2.000 Wp de módulos.
+- No estudo de Tóquio, uma bateria elevou o custo para ¥537.340 e o retorno para 54,4 anos (de 29,2) a 60° sul; se uma bateria compensa para você depende do crédito pela energia exportada e do seu preço de compra.
+- De quanta potência você precisa?
+- **Dimensione o sistema pelo seu consumo contínuo de base, isto é, os aparelhos que funcionam o dia todo, como geladeira, roteador ou eletrônicos em espera, e não pelo pico de consumo, porque um sistema solar de varanda não foi feito para alimentar sob demanda aparelhos de alto consumo.** A maioria d
+- Os números publicados mostram como um único módulo compensa pouco. Segundo a Verbraucherzentrale (página datada de 24 de julho de 2026, lida em 23 de dezembro de 2026), um módulo de 400 W instalado na vertical numa varanda voltada ao sul e sem sombra rende cerca de 280 kWh por ano e reduz a energia 
+- Uma fórmula simples: economia anual = rendimento por kWp × kWp instalados × parcela que você mesmo consome × seu preço por kWh, e retorno simples em anos = preço do kit ÷ economia anual. Ela desconsidera desconto financeiro, envelhecimento dos painéis, troca do inversor e mudanças de tarifa.
+- Dimensione um sistema solar de varanda pelo seu consumo contínuo de base, não pelo pico de demanda.
+- Pense no que consome energia o tempo todo na sua casa, como geladeira, roteador e aparelhos em espera: é isso que um sistema de varanda consegue compensar de forma realista.
+- **O rendimento solar, ou seja, a eletricidade que uma potência instalada produz ao longo de um ano, muda com latitude, clima, inclinação e orientação; por isso a tabela lista os valores de rendimento que a PromptQuorum leu, cada um com seu método, vindos de ferramentas e premissas diferentes e não d
+- A [ferramenta PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) da UE (dados de radiação PVGIS-SARAH3, 14 % de perdas do sistema, sombreamento do horizonte incluído) deu cerca de 1.130 kWh/kWp para Stuttgart e cerca de 1.630 para Nicósia a 35° voltados ao sul quando a PromptQuorum a usou em 20 de no
+- O estudo do Governo Metropolitano de Tóquio obtém o rendimento a partir de dados de radiação da NEDO, com eficiência do módulo de 20,76 % e do inversor de 96,5 %, sem outro fator de perdas; seus valores por kWp, portanto, não são comparáveis aos cálculos do PVGIS, que incluem 14 % de perdas. Para Es
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 de novembro de 2026
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 de novembro de 2026
+- Vertical, módulo de 400 W, sul
+- ≈ 280 kWh por ano (700/kWp)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 60° sul, um módulo de 230 W
+- 333 kWh por ano (≈ 1.448/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 90° sul, um módulo de 230 W
+- 245 kWh por ano (≈ 1.065/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Varanda, módulos de 300–500 W
+- 30–60 kWh por mês (imprensa)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh por mês (imprensa)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- Os valores por kWp de módulos individuais são cálculos da PromptQuorum (kWh do módulo ÷ kWp do módulo). Os valores da Coreia e dos Estados Unidos são estimativas divulgadas pela imprensa, não cálculos da PromptQuorum.
+- Potência do painel e limite do inversor
+- **A potência nominal do painel e o limite de saída do microinversor são dois números diferentes, e em geral é o limite do inversor, muitas vezes ligado ao teto de potência da regulamentação local, que define quanta potência chega à sua tomada, não a potência máxima do painel.** Um painel pode ter ma
+- Para a Alemanha, a Verbraucherzentrale (24 de julho de 2026) indica no máximo 800 W CA no inversor e 2.000 Wp de módulos conectados, e afirma que uma tomada Schuko comum serve para equipamentos com até 960 W de potência de módulos. Os limites variam por país; veja as [regras alemãs](/pt/balcony-sola
+- A escolha do microinversor afeta mais do que a potência: ela define se os seus dados de produção e de retorno ficam na sua própria rede ou passam, por padrão, pela nuvem do fabricante. Se você já compara limites de saída, verificar também o suporte a uma API local não custa nada; veja [usar energia 
+- Preços de kits por mercado
+- **Os preços dos kits variam conforme o mercado e o que está incluído (suporte, instalação, microinversor); por isso a tabela traz cada preço com seu kit e sua fonte, lidos pela PromptQuorum em 23 de dezembro de 2026; os preços mudam com frequência, e a PromptQuorum não comprou esses kits nem os test
+- 2 módulos padrão, kit para montar
+- 200–300 €, suporte +50–100 €/módulo
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- Kit de 800 W, 4 painéis, instalado
+- 1.100 € (exibido como esgotado)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- Kit de 300 Wp, 2 painéis, instalado
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- Kit de 180 W ou 360 W, preço de membro
+- A partir de $299 (título da página)
+- [bright-saver.com](https://www.bright-saver.com/)
+- Um módulo de 230 W (modelo do estudo)
+- ¥217.340 instalado (estudo)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Sistema de 500 W (programa de Mokpo)
+- ₩1.000.000, subsídio até ₩800.000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- Sem resultados em 23 de dezembro de 2026
+- No estudo de Tóquio, ¥217.340 é o custo instalado suposto para o seu modelo, e a pesquisa de mercado dele lista kits plug-in alemães a cerca de ¥48.000–69.000 e kits britânicos e americanos a cerca de ¥95.000–175.000. A PromptQuorum buscou em 23 de dezembro de 2026 o preço de um kit plug-in pequeno 
+- Exemplos de retorno com dados publicados
+- **O retorno simples é o preço do kit dividido pela economia anual; os exemplos abaixo usam dados publicados pelas fontes citadas na tabela, e os resultados vão de cerca de 2,5 anos na Alemanha a cerca de 40 anos no modelo de Tóquio.**
+- A economia anual de Tóquio equivale a cerca de ¥29,8 por kWh autoconsumido (¥5.453 ÷ 183 kWh, cálculo da PromptQuorum). O Japan Fair Trade Council for Home Electrical Appliances indica ¥31 por kWh com impostos como tarifa de referência (revisada em 22 de julho de 2022, lida em 23 de dezembro de 2026
+- ≈ 120 € (400 kWh a 30 ct)
+- Kit 300–500 €; Verbraucherzentrale
+- 230 W, ¥217.340; estudo de Tóquio
+- 230 W, ¥217.340; estudo de Tóquio
+- Mokpo, Coreia do Sul (subsídio)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩200.000 pagos pelo usuário, 500 W
+- Mokpo, Coreia do Sul (sem subsídio)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩1.000.000 de custo total, 500 W
+- $300 por ano (exemplo da EnergySage)
+- Kit $500–1.500; EnergySage
+- O retorno simples desconsidera desconto financeiro, envelhecimento dos painéis, troca do inversor e mudanças de tarifa. Os valores coreanos são números de programa divulgados pela imprensa (Mokpo, 11 de setembro de 2026; edaily, 19 de maio de 2026), e o resultado sem subsídio é um cálculo da PromptQ
+- **O retorno é o custo do sistema dividido pelo valor anual da eletricidade que ele substitui; depois do preço do kit, os dois dados que importam são o seu rendimento e o seu preço da eletricidade.** Referências lidas em 23 de dezembro de 2026: a média das residências alemãs foi de [37,3 ct/kWh em 20
+- Quanto ao rendimento, rode uma calculadora para o seu endereço, inclinação e orientação antes de confiar numa média por país: a [ferramenta PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) da UE e a calculadora [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/) da NLR dão o rendimento por 
+- **Acrescentar uma bateria melhora o retorno principalmente quando a sua distribuidora paga pelo excedente exportado bem menos do que cobra pela energia comprada; não há um limite universal, então compare o seu preço de compra com o crédito pela energia exportada.** Sem bateria, o excedente diurno qu
+- No estudo do Governo Metropolitano de Tóquio, acrescentar uma bateria a um módulo de 230 W elevou o custo instalado de ¥217.340 para ¥537.340 e o retorno simples de 29,2 para 54,4 anos a 60° sul (de 39,9 para 73,6 anos a 90° sul). É um modelo com premissas próprias de preço e tarifa; veja [você prec
+- Quanto mais rendimento solar um clima ensolarado dá em comparação com a Alemanha?
+- Nos cálculos do PVGIS que a PromptQuorum fez em 20 de novembro de 2026 (1 kWp, inclinação de 35°, voltado ao sul, 14 % de perdas, dados PVGIS-SARAH3), Nicósia, no Chipre, deu cerca de 1.630 kWh/kWp por ano contra cerca de 1.130 kWh/kWp perto de Stuttgart, aproximadamente 44 % a mais. Uma instalação 
+- Há dados de rendimento de todos os países deste guia?
+- Não. Em 23 de dezembro de 2026, a PromptQuorum tinha lido valores de rendimento da Alemanha e do Chipre (PVGIS), do Japão (estudo de Tóquio) e, como estimativas divulgadas pela imprensa, da Coreia do Sul e dos Estados Unidos; para Espanha, Portugal, Brasil, México e a região do Golfo, não leu valore
+- A potência do painel é o que ele pode gerar em condições ideais; o limite do inversor é o que pode chegar à sua tomada, muitas vezes restringido por regras locais. Para a Alemanha, a Verbraucherzentrale (24 de julho de 2026) indica 800 W CA no inversor e 2.000 Wp de módulos. O limite do inversor cos
+- Quanto tempo um sistema solar de varanda leva para se pagar?
+- Depende do preço do kit, da tarifa, do rendimento e de quanto você mesmo consome. Nos dados publicados lidos em 23 de dezembro de 2026, o retorno simples vai de cerca de 2,5–4,2 anos na Alemanha (dados da Verbraucherzentrale) a 29,2–39,9 anos num modelo do Governo Metropolitano de Tóquio. Use a fórm
+- Uma bateria sempre melhora o retorno?
+- Não. Depende do crédito que a sua distribuidora dá pela energia exportada em relação ao seu preço de compra. No estudo do Governo Metropolitano de Tóquio, o caso com bateria elevou o retorno de 29,2 para 54,4 anos a 60° sul. Se a sua distribuidora credita a exportação perto da tarifa cheia, uma bate
+- Para quais mercados este guia não traz preço de kit?
+- Brasil, México e a região do Golfo. A PromptQuorum buscou em 23 de dezembro de 2026 o preço de um kit plug-in pequeno em BRL, MXN e AED e não achou resultados; por isso a tabela traz preços só de Alemanha, Espanha, Portugal, Estados Unidos, Japão e Coreia do Sul, cada um com fonte e kit.
+- Devo dimensionar o sistema pelo meu pico de consumo?
+- Não. Dimensione pelo consumo contínuo de base (aparelhos sempre ligados, como geladeira ou roteador), porque um sistema solar de varanda não foi feito para cobrir o pico de aparelhos de alto consumo.
+- Quanto menos rende uma instalação vertical no guarda-corpo em relação a uma inclinada?
+- As fontes lidas em 23 de dezembro de 2026 mostram uma diferença, não um percentual fixo. O estudo do Governo Metropolitano de Tóquio modela 245 kWh por ano para um módulo de 230 W a 90° sul contra 333 kWh a 60° sul, cerca de 26 % a menos (cálculo da PromptQuorum). O módulo vertical de 400 W da Verbr
+- Quais ferramentas posso usar para a minha própria estimativa?
+- O PVGIS da UE e a calculadora PVWatts da NLR dão o rendimento para o seu endereço, inclinação e orientação, e o Stecker-Solar-Simulator da HTW Berlim e a calculadora de Balkonkraftwerk da co2online estimam o retorno para a Alemanha. Informe a sua tarifa, o preço do kit e a parcela que você mesmo con
+- [Vale a pena a energia solar de varanda?](/pt/balcony-solar/balcony-solar-payback-worth-it) — um exemplo de retorno calculado com autoconsumo
+- [Energia solar de varanda no Japão](/pt/balcony-solar/balcony-solar-japan-status-2027) — o estudo de Tóquio em detalhe
+- [Energia solar de varanda na Coreia do Sul](/pt/balcony-solar/balcony-solar-south-korea) — plano nacional, subsídio e incentivos locais
+- [Regras do Balkonkraftwerk na Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) — limites de potência e registro
+- [Melhores kits solares de varanda](/pt/balcony-solar/best-balcony-solar-kits-2026) — comparação de kits por mercado
+- [Guia de instalação de energia solar de varanda](/pt/balcony-solar/balcony-solar-mounting-guide) — guarda-corpo, parede e piso
+- Energia solar de varanda: tamanho, rendimento e retorno por país
+- Retorno do solar de varanda: rendimentos com fonte (PVGIS, Tóquio), preços de kits lidos em 23 de dezembro de 2026 e exemplos da Alemanha e do Japão.
+- Compradores de energia solar de varanda que estimam o tamanho do sistema, a produção esperada e o prazo de retorno
+- الطاقة الشمسية للشرفات: الحجم والإنتاج ومدة الاسترداد حسب البلد
+- الطاقة الشمسية للشرفات: الإنتاج ومدة الاسترداد
+- مقدار القدرة التي تحتاجها، وما ينتجه اللوح في مناخك وطريقة تركيبك، والمدة التي يستغرقها لتسترد تكلفته، ثلاثة أسئلة منفصلة. يقدّم هذا الدليل قيمًا من مصادر قُرئت في 23 ديسمبر 2026 مع أمثلة حسابية؛ ولم تقس PromptQuorum أيًّا منها.
+- حجم الطاقة الشمسية للشرفات وإنتاجها واستردادها: أمثلة من PVGIS ودراسة طوكيو، وأسعار مجموعات قُرئت في 23 ديسمبر 2026، وأمثلة لألمانيا واليابان وكوريا.
+- مشترو أنظمة الطاقة الشمسية للشرفات الذين يقدّرون حجم النظام والإنتاج المتوقع ومدة الاسترداد
+- استرداد تكلفة الطاقة الشمسية للشرفات
+- استرداد تكلفة الطاقة الشمسية للشرفات
+- إنتاج الطاقة الشمسية للشرفات
+- حجم نظام الطاقة الشمسية للشرفات
+- **يعتمد الإنتاج على الموقع: أعطى PVGIS لقدرة 1 kWp باتجاه الجنوب وميل 35° (20 نوفمبر 2026) نحو 1,130 kWh سنويًا في شتوتغارت و1,630 kWh في نيقوسيا.** ووفق Verbraucherzentrale (24 يوليو 2026) تنتج وحدة عمودية 400 W نحو 280 kWh. لم تقس PromptQuorum ذلك.
+- كم سينتج نظامي الشمسي للشرفة، ومتى يسترد تكلفته؟
+- يعتمد الإنتاج على الشمس المحلية والميل والاتجاه، وعلى مقدار ما تستهلكه أثناء الإنتاج. في حسابات PVGIS (1 kWp، ميل 35°، اتجاه الجنوب، خسائر 14%، 20 نوفمبر 2026) أعطت شتوتغارت نحو 1,130 kWh سنويًا ونيقوسيا نحو 1,630. مدة الاسترداد البسيطة هي سعر المجموعة مقسومًا على التوفير السنوي؛ وبحسب المدخلات المن
+- PVGIS (20 نوفمبر 2026، 1 kWp، 35° جنوبًا، خسائر 14%): شتوتغارت نحو 1,130 kWh سنويًا ونيقوسيا نحو 1,630
+- دراسة حكومة طوكيو الكبرى: وحدة بقدرة 230 W تنتج 333 kWh سنويًا عند 60° جنوبًا و245 kWh عند 90° جنوبًا (نتائج نموذج)
+- Verbraucherzentrale (24 يوليو 2026): وحدة عمودية بقدرة 400 W تنتج نحو 280 kWh سنويًا، يحل منها نحو 200 kWh محل كهرباء مشتراة
+- أسعار المجموعات المقروءة في 23 ديسمبر 2026: ألمانيا 200–300 يورو مع التركيب منفصلًا، إسبانيا 899 يورو (400 W)، البرتغال 918.90 يورو مع التركيب
+- بحثت PromptQuorum في 23 ديسمبر 2026 عن سعر مجموعة صغيرة بقابس بالريال البرازيلي أو البيزو المكسيكي أو الدرهم الإماراتي ولم تجد نتائج
+- أسعار المجموعات حسب السوق
+- أمثلة على الاسترداد من مدخلات منشورة
+- أي مدخلات تستخدم في تقديرك الخاص؟
+- حسابات PVGIS المرجعية (1 kWp، ميل 35°، اتجاه الجنوب، خسائر 14%، 20 نوفمبر 2026): شتوتغارت نحو 1,130 kWh سنويًا ونيقوسيا نحو 1,630، أي أكثر بنحو 44% في قبرص. كانت أداة PVGIS غير متاحة في 23 ديسمبر 2026، لذلك لم يُعد الحسابان.
+- التركيب العمودي على الدرابزين ينتج أقل: وفق Verbraucherzentrale تنتج وحدة عمودية بقدرة 400 W على شرفة جنوبية نحو 280 kWh سنويًا، وتحاكي دراسة طوكيو 245 kWh لوحدة 230 W عند 90° جنوبًا مقابل 333 kWh عند 60° جنوبًا.
+- تتفاوت أسعار المجموعات المقروءة في 23 ديسمبر 2026 كثيرًا: 200–300 يورو مع التركيب منفصلًا في ألمانيا، و899 يورو لقدرة 400 W في إسبانيا، و918.90 يورو مع التركيب في البرتغال، و217,340 ين مع التركيب في دراسة طوكيو. بحثت PromptQuorum عن أسعار مجموعات صغيرة بقابس بالريال البرازيلي والبيزو المكسيكي والدره
+- تمتد مدة الاسترداد البسيطة (سعر المجموعة مقسومًا على التوفير السنوي) من نحو 2.5–4.2 سنة في ألمانيا (مدخلات Verbraucherzentrale) إلى 29.2–39.9 سنة للوحدات المتجهة جنوبًا في دراسة طوكيو؛ وسعر المجموعة وعدد الوحدات والتعرفة تختلف في كل حالة.
+- قدرة اللوح وحد خرج العاكس رقمان مختلفان: بالنسبة لألمانيا تذكر Verbraucherzentrale حد 800 W تيارًا متناوبًا عند العاكس و2,000 Wp من الوحدات.
+- في دراسة طوكيو رفعت البطارية التكلفة إلى 537,340 ين ومدة الاسترداد إلى 54.4 سنة (من 29.2) عند 60° جنوبًا؛ وجدوى البطارية لك تتوقف على ما تُحتسب لك مقابل الفائض المصدَّر وعلى سعر الشراء.
+- **حدّد حجم نظامك وفق استهلاكك المستمر الأساسي، أي الأجهزة التي تعمل طوال اليوم كالثلاجة والراوتر وأجهزة وضع الاستعداد، لا وفق ذروة استهلاكك، لأن نظام الشرفة الشمسي غير مصمم لتشغيل الأجهزة عالية الاستهلاك عند الطلب.** تقع معظم أنظمة الشرفات في فئة قدرة متقاربة عبر الأسواق؛ والمتغير الأكبر هو مقدار ال
+- تُظهر الأرقام المنشورة قلة ما تعوّضه وحدة واحدة. وفق Verbraucherzentrale (صفحة مؤرخة في 24 يوليو 2026، قُرئت في 23 ديسمبر 2026)، تنتج وحدة بقدرة 400 W مركّبة عموديًا على شرفة جنوبية بلا ظل نحو 280 kWh سنويًا وتقلل الكهرباء المشتراة بنحو 200 kWh، أي نحو 71% من الإنتاج (حساب PromptQuorum). وتحاكي دراس
+- صيغة بسيطة: التوفير السنوي = الإنتاج لكل kWp × عدد kWp المركّبة × الحصة التي تستهلكها بنفسك × سعرك لكل kWh، ومدة الاسترداد البسيطة بالسنوات = سعر المجموعة ÷ التوفير السنوي. وهي تتجاهل الخصم المالي وتقادم الألواح واستبدال العاكس وتغيّر التعرفة.
+- حدّد حجم نظام الشرفة الشمسي وفق استهلاكك المستمر الأساسي لا وفق ذروة الطلب.
+- فكّر فيما يسحب الكهرباء باستمرار في بيتك، كالثلاجة والراوتر وأجهزة وضع الاستعداد؛ هذا ما يمكن لنظام الشرفة تعويضه واقعيًا.
+- **يتغير الإنتاج الشمسي، أي الكهرباء التي تنتجها قدرة مركّبة خلال سنة، مع خط العرض والمناخ والميل والاتجاه؛ لذلك يسرد الجدول قيم الإنتاج التي قرأتها PromptQuorum مع طريقة كل منها، وهي من أدوات وافتراضات مختلفة ولا تصح مقارنتها مباشرة.** وليست أي منها قياسًا من PromptQuorum.
+- أعطت [أداة PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) التابعة للاتحاد الأوروبي (بيانات الإشعاع PVGIS-SARAH3، وخسائر النظام 14%، مع حساب تظليل الأفق) نحو 1,130 kWh/kWp لشتوتغارت ونحو 1,630 لنيقوسيا عند 35° متجهة جنوبًا حين شغّلتها PromptQuorum في 20 نوفمبر 2026. وفي 23 ديسمبر 2026 أحال مركز JR
+- تستخلص دراسة حكومة طوكيو الكبرى الإنتاج من بيانات إشعاع NEDO بكفاءة وحدة 20.76% وكفاءة عاكس 96.5% ولا تذكر عامل خسائر آخر؛ لذا لا تصح مقارنة قيمها لكل kWp بحسابات PVGIS التي تشمل خسائر 14%. ولم تقرأ PromptQuorum في 23 ديسمبر 2026 أي قيمة إنتاج لإسبانيا أو البرتغال أو البرازيل أو المكسيك أو منطقة الخ
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 نوفمبر 2026
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 نوفمبر 2026
+- ≈ 280 kWh سنويًا (700/kWp)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 333 kWh سنويًا (≈ 1,448/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 245 kWh سنويًا (≈ 1,065/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 30–60 kWh شهريًا (الصحافة)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh شهريًا (الصحافة)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- القيم لكل kWp للوحدات المفردة حسابات من PromptQuorum (kWh الوحدة ÷ kWp الوحدة). أما قيم كوريا والولايات المتحدة فتقديرات نُشرت في الصحافة وليست حسابات من PromptQuorum.
+- **قدرة اللوح الاسمية وحد خرج العاكس الصغير رقمان منفصلان، وعادةً ما يحدد حد العاكس، المرتبط غالبًا بالسقف التنظيمي المحلي للقدرة، مقدار القدرة الواصلة إلى مقبسك، لا القدرة القصوى للوح.** يمكن أن تكون قدرة اللوح أعلى مما يسمح به العاكس؛ وهذا طبيعي وغالبًا مقصود، لأن الألواح نادرًا ما تبلغ قدرتها الاس
+- بالنسبة لألمانيا، تذكر Verbraucherzentrale (24 يوليو 2026) حدًّا أقصى 800 W تيارًا متناوبًا عند العاكس و2,000 Wp من الوحدات الموصولة، وتقول إن مقبس Schuko القياسي مخصص للأجهزة التي تبلغ قدرة وحداتها 960 W على الأكثر. وتختلف الحدود من بلد إلى آخر؛ راجع [القواعد الألمانية](/ar/balcony-solar/balkonkraf
+- اختيار العاكس الصغير يؤثر في أكثر من القدرة: فهو يحدد هل تبقى بيانات إنتاجك واسترداد تكلفتك على شبكتك أم تمر افتراضيًا عبر سحابة الشركة المصنّعة. وإن كنت تقارن أصلًا حدود الخرج، فالتحقق من دعم واجهة برمجة محلية لا يكلّف شيئًا؛ راجع [تشغيل الطاقة الشمسية للشرفات بدون السحابة](/ar/balcony-solar/home-a
+- أسعار المجموعات حسب السوق
+- **تختلف أسعار المجموعات حسب السوق وحسب ما تشمله (التركيب، الخدمة، العاكس الصغير)؛ لذلك يذكر الجدول كل سعر مع مجموعته ومصدره، وقد قرأته PromptQuorum في 23 ديسمبر 2026؛ والأسعار تتغير كثيرًا، ولم تشترِ PromptQuorum هذه المجموعات ولم تختبرها.**
+- وحدتان قياسيتان، مجموعة ذاتية التركيب
+- 200–300 يورو، التركيب +50–100 يورو/وحدة
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- مجموعة 800 W، 4 ألواح، مركّبة
+- 1,100 يورو (معروضة كنافدة)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- مجموعة 300 Wp، لوحان، مركّبة
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- مجموعة 180 W أو 360 W، سعر الأعضاء
+- من 299 دولارًا (عنوان الصفحة)
+- [bright-saver.com](https://www.bright-saver.com/)
+- وحدة 230 W (نموذج الدراسة)
+- 217,340 ين مركّبة (الدراسة)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- نظام 500 W (برنامج موكبو)
+- 1,000,000 وون، دعم حتى 800,000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- البرازيل، المكسيك، الخليج
+- لا نتائج في 23 ديسمبر 2026
+- في دراسة طوكيو، 217,340 ين هي تكلفة التركيب المفترضة لنموذجها، ويذكر مسح السوق فيها مجموعات ألمانية بقابس بنحو 48,000–69,000 ين ومجموعات بريطانية وأمريكية بنحو 95,000–175,000 ين. بحثت PromptQuorum في 23 ديسمبر 2026 عن سعر مجموعة صغيرة بقابس بالريال البرازيلي والبيزو المكسيكي والدرهم الإماراتي ولم تج
+- أمثلة على الاسترداد من مدخلات منشورة
+- **مدة الاسترداد البسيطة هي سعر المجموعة مقسومًا على التوفير السنوي؛ وتستخدم الأمثلة أدناه مدخلات نشرتها المصادر المذكورة في الجدول، وتمتد النتائج من نحو 2.5 سنة في ألمانيا إلى نحو 40 سنة في نموذج طوكيو.**
+- يعادل التوفير السنوي في طوكيو نحو 29.8 ين لكل kWh مستهلك ذاتيًا (5,453 ين ÷ 183 kWh، حساب PromptQuorum). ويذكر مجلس التجارة العادلة الياباني للأجهزة الكهربائية المنزلية (Japan Fair Trade Council for Home Electrical Appliances) 31 ينًا لكل kWh شاملة الضريبة كتعرفة إرشادية (نُقّحت في 22 يوليو 2022، وق
+- ≈ 120 يورو (400 kWh عند 30 سنتًا)
+- مجموعة 300–500 يورو؛ Verbraucherzentrale
+- طوكيو، اليابان (90° جنوبًا)
+- 230 W، 217,340 ين؛ دراسة طوكيو
+- طوكيو، اليابان (60° جنوبًا)
+- 230 W، 217,340 ين؛ دراسة طوكيو
+- ≈ 120,000 وون (10,000 × 12)
+- 200,000 وون على المستخدم، 500 W
+- ≈ 120,000 وون (10,000 × 12)
+- 1,000,000 وون كلفة كاملة، 500 W
+- 300 دولار سنويًا (مثال EnergySage)
+- مجموعة 500–1,500 دولار؛ EnergySage
+- تتجاهل مدة الاسترداد البسيطة الخصم المالي وتقادم الألواح واستبدال العاكس وتغيّر التعرفة. القيم الكورية أرقام برنامج نُشرت في الصحافة (موكبو، 11 سبتمبر 2026؛ edaily، 19 مايو 2026)، والنتيجة بلا دعم حساب من PromptQuorum. ويكرر صف الولايات المتحدة مثال EnergySage نفسها.
+- أي مدخلات تستخدم في تقدير الاسترداد الخاص بك؟
+- **الاسترداد هو تكلفة النظام مقسومة على القيمة السنوية للكهرباء التي يحل محلها؛ لذلك بعد سعر المجموعة يكون المدخلان المهمان هما إنتاجك وسعر الكهرباء لديك.** مراجع قُرئت في 23 ديسمبر 2026: كان متوسط الأسر الألمانية [37.3 سنتًا لكل kWh خلال 2026 حتى الآن في تحليل الخريف لاتحاد BDEW](https://www.bdew.de
+- أما الإنتاج فشغّل حاسبة لعنوانك وميلك واتجاهك قبل الاعتماد على متوسط بلد: تعطي [أداة PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) التابعة للاتحاد الأوروبي وحاسبة [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/) التابعة لـ NLR الإنتاج لكل kWp، ويعرض [Stecker-Solar-Simulator](https://s
+- **تحسّن البطارية اقتصاديات الاسترداد خصوصًا حين تدفع شركة الكهرباء مقابل الفائض المصدَّر أقل بكثير مما تتقاضاه على الكهرباء المشتراة؛ ولا يوجد حد عام ثابت، لذا قارن سعر الشراء لديك بما يُحتسب لك مقابل التصدير.** وبدون بطارية، يُصدَّر عادةً فائض النهار الذي يزيد على استهلاكك الفعلي إلى الشبكة بتعويض 
+- في دراسة حكومة طوكيو الكبرى، رفعت إضافة بطارية إلى وحدة 230 W التكلفة المركّبة من 217,340 ينًا إلى 537,340 ينًا ومدة الاسترداد البسيطة من 29.2 إلى 54.4 سنة عند 60° جنوبًا (ومن 39.9 إلى 73.6 سنة عند 90° جنوبًا). هذا نموذج واحد بافتراضات سعر وتعرفة خاصة به؛ راجع [هل تحتاج إلى بطارية؟](/ar/balcony-sola
+- كم يزيد الإنتاج الشمسي في مناخ مشمس مقارنة بألمانيا؟
+- في حسابات PVGIS التي أجرتها PromptQuorum في 20 نوفمبر 2026 (1 kWp، ميل 35°، اتجاه الجنوب، خسائر 14%، بيانات PVGIS-SARAH3)، أعطت نيقوسيا في قبرص نحو 1,630 kWh/kWp سنويًا مقابل نحو 1,130 kWh/kWp قرب شتوتغارت، أي أكثر بنحو 44%. ينتج التركيب العمودي على الدرابزين أقل في الموقعين؛ فاعتبر ذلك مقارنة نسبية
+- هل توجد بيانات إنتاج لكل بلد في هذا الدليل؟
+- لا. في 23 ديسمبر 2026 كانت PromptQuorum قد قرأت قيم إنتاج لألمانيا وقبرص (PVGIS) واليابان (دراسة طوكيو) ولكوريا الجنوبية والولايات المتحدة كتقديرات نُشرت في الصحافة؛ أما إسبانيا والبرتغال والبرازيل والمكسيك ومنطقة الخليج فلم تقرأ لها قيمًا. المدينة الواحدة ليست متوسط بلد؛ شغّل PVGIS أو PVWatts لعنوا
+- قدرة اللوح هي ما يستطيع توليده في الظروف المثالية؛ وحد العاكس هو ما يُسمح بوصوله إلى مقبسك، وكثيرًا ما تقيّده القواعد المحلية. بالنسبة لألمانيا تذكر Verbraucherzentrale (24 يوليو 2026) 800 W تيارًا متناوبًا عند العاكس و2,000 Wp من الوحدات. وعادةً ما يحدد حد العاكس الخرج الفعلي أكثر من القدرة القصوى 
+- كم يستغرق نظام الشرفة الشمسي ليسترد تكلفته؟
+- يتوقف ذلك على سعر المجموعة والتعرفة والإنتاج ومقدار ما تستهلكه بنفسك. في المدخلات المنشورة المقروءة في 23 ديسمبر 2026 تمتد مدة الاسترداد البسيطة من نحو 2.5–4.2 سنة في ألمانيا (مدخلات Verbraucherzentrale) إلى 29.2–39.9 سنة في نموذج لحكومة طوكيو الكبرى. استخدم الصيغة والحاسبات أعلاه بأرقامك أنت بدل رق
+- هل تحسّن البطارية الاسترداد دائمًا؟
+- لا. يتوقف ذلك على ما تحتسبه شركة الكهرباء مقابل التصدير قياسًا بسعر الشراء لديك. في دراسة حكومة طوكيو الكبرى رفعت حالة البطارية مدة الاسترداد من 29.2 إلى 54.4 سنة عند 60° جنوبًا. وإذا كانت شركتك تحتسب التصدير قريبًا من سعر التجزئة الكامل، فإن البطارية تضيف تكلفة دون تحسين ملموس للاسترداد.
+- أي الأسواق لا يذكر لها هذا الدليل سعر مجموعة؟
+- البرازيل والمكسيك ومنطقة الخليج. بحثت PromptQuorum في 23 ديسمبر 2026 عن سعر مجموعة صغيرة بقابس بالريال البرازيلي والبيزو المكسيكي والدرهم الإماراتي ولم تجد نتائج، لذلك يذكر الجدول أسعارًا لألمانيا وإسبانيا والبرتغال والولايات المتحدة واليابان وكوريا الجنوبية فقط، لكل منها مصدره ومجموعته.
+- هل أحدد حجم نظامي وفق ذروة استهلاكي؟
+- لا. حدده وفق استهلاكك المستمر الأساسي (الأجهزة العاملة دائمًا كالثلاجة والراوتر)، لأن نظام الشرفة الشمسي غير مصمم لتغطية ذروة الأجهزة عالية الاستهلاك.
+- كم ينتج التركيب العمودي على الدرابزين أقل من التركيب المائل؟
+- تُظهر المصادر المقروءة في 23 ديسمبر 2026 فارقًا لا نسبة ثابتة. تحاكي دراسة حكومة طوكيو الكبرى 245 kWh سنويًا لوحدة 230 W عند 90° جنوبًا مقابل 333 kWh عند 60° جنوبًا، أي أقل بنحو 26% (حساب PromptQuorum). وتقع وحدة Verbraucherzentrale العمودية بقدرة 400 W (نحو 280 kWh أو 700 kWh/kWp) دون قيمة PVGIS ال
+- ما الأدوات التي يمكنني استخدامها لتقديري الخاص؟
+- تعطي أداة PVGIS الأوروبية وحاسبة PVWatts من NLR الإنتاج لعنوانك وميلك واتجاهك، ويقدّر Stecker-Solar-Simulator من جامعة HTW برلين وحاسبة Balkonkraftwerk من co2online الاسترداد لألمانيا. أدخل تعرفتك وسعر المجموعة وحصة الاستهلاك الذاتي، وقارن بين أكثر من أداة.
+- [هل تستحق الطاقة الشمسية للشرفات العناء؟](/ar/balcony-solar/balcony-solar-payback-worth-it) — مثال محسوب على الاسترداد مع الاستهلاك الذاتي
+- [الطاقة الشمسية للشرفات في اليابان](/ar/balcony-solar/balcony-solar-japan-status-2027) — دراسة طوكيو بالتفصيل
+- [الطاقة الشمسية للشرفات في كوريا الجنوبية](/ar/balcony-solar/balcony-solar-south-korea) — الخطة الوطنية والدعم والمنح المحلية
+- [قواعد Balkonkraftwerk في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) — حدود القدرة والتسجيل
+- [أفضل مجموعات الطاقة الشمسية للشرفات](/ar/balcony-solar/best-balcony-solar-kits-2026) — مقارنة المجموعات حسب السوق
+- [دليل تركيب الطاقة الشمسية للشرفات](/ar/balcony-solar/balcony-solar-mounting-guide) — الدرابزين والجدار والأرضية
+- الطاقة الشمسية للشرفات: الحجم والإنتاج ومدة الاسترداد حسب البلد
+- حجم الطاقة الشمسية للشرفات وإنتاجها واستردادها: أمثلة من PVGIS ودراسة طوكيو، وأسعار مجموعات قُرئت في 23 ديسمبر 2026، وأمثلة لألمانيا واليابان وكوريا.
+- مشترو أنظمة الطاقة الشمسية للشرفات الذين يقدّرون حجم النظام والإنتاج المتوقع ومدة الاسترداد
+- حجم الطاقة الشمسية للشرفات
+- バルコニーソーラーの容量・発電量・回収期間を国別に解説
+- 必要な容量、お住まいの気候と設置方法での発電量、そして元が取れるまでの期間は、別々の問いです。このガイドは2026年12月23日に読み取った出典付きの数値と試算例をまとめたもので、PromptQuorumはいずれも測定していません。
+- バルコニーソーラーの容量・発電量・回収期間を整理。PVGISと東京都の調査による発電量、2026年12月23日に読み取ったキット価格、日本・ドイツ・韓国の試算例を掲載します。
+- システム容量・想定発電量・回収期間を見積もりたいバルコニーソーラーの購入検討者
+- **発電量は場所と設置方法で変わります。PVGISの試算(傾斜35°・真南向き1kWp、2026年11月20日)では、シュトゥットガルトが年間約1,130kWh、ニコシアが約1,630kWhでした。** ドイツのVerbraucherzentrale(2026年7月24日)によると、垂直設置の400Wパネルは年約280kWhです。PromptQuorumは測定していません。
+- バルコニーソーラーはどれだけ発電し、いつ元が取れますか?
+- 発電量は日照、傾斜、向き、そして発電と同時にどれだけ自家消費できるかで決まります。PVGISの試算(1kWp、傾斜35°、真南向き、損失14%、2026年11月20日)では、シュトゥットガルトが年約1,130kWh、ニコシアが約1,630kWhでした。単純な回収期間は「キット価格÷年間の節約額」で、以下の出典が公表している条件で計算すると、約2.5年(ドイツ)から約40年(東京都の調査モデル)まで幅があります。キット価格、電気料金、パネル枚数が異なるためです。
+- PVGIS(2026年11月20日、1kWp、南向き35°、損失14%):シュトゥットガルト年約1,130kWh、ニコシア約1,630kWh
+- 東京都の調査:230Wのパネル1枚で、南向き60°なら年333kWh、南向き90°なら245kWh(モデル結果)
+- Verbraucherzentrale(2026年7月24日):垂直設置の400Wパネルは年約280kWh、うち約200kWhが購入電力の置き換えに
+- 2026年12月23日に読み取ったキット価格:ドイツ200〜300ユーロ+取付費、スペイン899ユーロ(400W)、ポルトガル設置込み918.90ユーロ
+- PromptQuorumは2026年12月23日にBRL・MXN・AEDの小型プラグイン式キットの価格を探しましたが、結果は見つかりませんでした
+- PVGISの基準試算(1kWp、傾斜35°、真南向き、損失14%、2026年11月20日):シュトゥットガルトは年約1,130kWh、ニコシアは約1,630kWhで、キプロスのほうが約44%多くなります。PVGISは2026年12月23日に利用できなかったため、この2件は再計算していません。
+- 垂直の手すり設置は発電量が下がります。Verbraucherzentraleによると、南向きバルコニーの垂直400Wパネルは年約280kWhで、東京都の調査は230Wパネル1枚について、南向き60°の333kWhに対し南向き90°では245kWhとモデル化しています。
+- 2026年12月23日に読み取ったキット価格は大きく異なります。ドイツは200〜300ユーロ+取付費、スペインの400Wは899ユーロ、ポルトガルは設置込み918.90ユーロ、東京都の調査は設置込み¥217,340です。PromptQuorumはBRL・MXN・AEDの小型プラグイン式キットの価格を見つけられませんでした。
+- 単純な回収期間(キット価格÷年間の節約額)は、ドイツで約2.5〜4.2年(Verbraucherzentraleの入力値)、東京都の調査の南向きパネルで29.2〜39.9年と幅があり、キット価格、枚数、電気料金がそれぞれ異なります。
+- パネル出力とインバーターの出力上限は別の数値です。ドイツについては、Verbraucherzentraleがインバーターで800W(交流)、モジュール合計で2,000Wpと示しています。
+- 東京都の調査では、蓄電池を加えると費用は¥537,340、回収期間は南向き60°で29.2年から54.4年に延びました。蓄電池が役立つかどうかは、余剰電力の買取単価と購入単価次第です。
+- **システムの容量は、ピーク時の使用量ではなく、冷蔵庫・ルーター・待機電力のように一日中動いているベースの電力使用量に合わせて決めてください。バルコニーソーラーは、消費電力の大きい機器を必要なときに動かすためのものではありません。** 小型のバルコニー用システムは、どの市場でもおおむね同じ出力帯に収まり、差が大きいのは設置場所がどれだけ日射を受けるかです。
+- 公表されている数値を見ると、パネル1枚で置き換えられる量はわずかです。Verbraucherzentrale(ページ日付2026年7月24日、2026年12月23日に読み取り)によると、日陰のない南向きバルコニーに垂直設置した400Wパネルは年約280kWhを発電し、購入電力を約200kWh減らします。これは発電量の約71%にあたります(PromptQuorumの計算)。東京都の調査(事業期間2025年7月21日〜2026年3月19日)は、230Wパネル1枚を、週5日不在で昼間は冷蔵庫のみという負荷でモデル化し、発電量の約75%が宅内で使われると見積もっています。いずれもモデルの結果で、Pro
+- 簡単な式は次のとおりです。年間の節約額=1kWpあたりの発電量×設置kWp×自家消費の割合×1kWhあたりの電気料金。単純な回収期間(年)=キット価格÷年間の節約額。割引、パネルの経年劣化、インバーターの交換、料金改定は考慮していません。
+- バルコニーソーラーの容量は、ピーク需要ではなく、ベースの連続的な電力使用量に合わせて決めます。
+- 家で常に電力を使っているもの(冷蔵庫、ルーター、待機中の機器)を考えてください。バルコニーシステムが現実的に置き換えられるのは、その分です。
+- **発電量(一定の設置容量が1年間に生む電力量)は、緯度、気候、傾斜、向きで変わります。表にはPromptQuorumが読み取った数値を、それぞれの算出方法とともに並べました。ツールや前提が異なるため、そのまま比較することはできません。** いずれもPromptQuorumの測定値ではありません。
+- EUの[PVGISツール](https://re.jrc.ec.europa.eu/pvg_tools/en/)(日射データPVGIS-SARAH3、システム損失14%、地平線の遮蔽を考慮)は、PromptQuorumが2026年11月20日に実行したとき、南向き35°でシュトゥットガルトが約1,130kWh/kWp、ニコシアが約1,630kWh/kWpでした。2026年12月23日にはJRCがPVGISへのアクセスを「1月3日まで一時利用不可」と案内するページへ転送していたため、この2件は再計算していません。
+- 東京都の調査は、NEDOの日射データから、パネル効率20.76%、インバーター効率96.5%で発電量を求めており、そのほかの損失係数は記載されていません。損失14%を含むPVGISの試算とは、kWpあたりの値を比較できません。スペイン、ポルトガル、ブラジル、メキシコ、湾岸地域については、PromptQuorumは2026年12月23日に発電量の数値を読み取っていません。ご自身の住所でPVGISやPVWattsを実行してください。
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026年11月20日
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026年11月20日
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- パネル1枚のkWpあたりの値は、PromptQuorumの計算(パネルのkWh÷パネルのkWp)です。韓国と米国の値は報道された推定で、PromptQuorumの計算ではありません。
+- **パネルの定格出力とマイクロインバーターの出力上限は別の数値です。コンセントに届く電力を決めるのは、多くの場合、各国の出力規制と結びついたインバーターの上限であり、パネルのピーク出力ではありません。** パネルをインバーターの通す量より大きくするのは普通のことで、意図的な場合も多くあります。パネルが理想的な条件で定格出力に達することはまれだからです。
+- ドイツについて、Verbraucherzentrale(2026年7月24日)は、インバーターで最大800W(交流)、接続できるパネルは合計2,000Wpまでとし、通常のSchukoコンセントはパネル出力960Wまでの機器向けと述べています。上限は国によって異なります。[ドイツのルール](/ja/balcony-solar/balkonkraftwerk-germany-rules)と[国別ガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide)をご覧ください。
+- マイクロインバーターの選び方は出力だけの問題ではありません。発電・回収のデータが自宅のネットワーク内にとどまるか、初期設定でメーカーのクラウドを経由するかも決まります。出力上限を比べるついでに、ローカルAPIへの対応も確認しておけば追加の費用はかかりません。確認ポイントは[クラウドなしでバルコニーソーラーを使う方法](/ja/balcony-solar/home-assistant-balcony-solar-no-cloud)をご覧ください。
+- **キット価格は、市場や付属品(取付金具、設置工事、マイクロインバーター)によって異なります。表には各価格をキットと出典とともに載せました。PromptQuorumが2026年12月23日に読み取ったもので、価格はたびたび変わります。PromptQuorumはこれらのキットを購入も試験もしていません。**
+- 200〜300ユーロ、取付+50〜100ユーロ/枚
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- [bright-saver.com](https://www.bright-saver.com/)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- ₩1,000,000、補助金は最大₩800,000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- 東京都の調査では、¥217,340が同調査のモデルで想定した設置費用で、調査の市場概観はドイツのプラグイン式セットを約¥48,000〜69,000、英国・米国のセットを約¥95,000〜175,000としています。PromptQuorumは2026年12月23日にBRL・MXN・AEDの小型プラグイン式キットの価格を探しましたが、見つかりませんでした。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。
+- **単純な回収期間は「キット価格÷年間の節約額」です。以下の例は表の出典が公表している入力値を使っており、結果はドイツの約2.5年から東京モデルの約40年まで開きます。**
+- 東京の年間の節約額は、自家消費1kWhあたり約¥29.8です(¥5,453÷183kWh、PromptQuorumの計算)。全国家庭電気製品公正取引協議会(Japan Fair Trade Council for Home Electrical Appliances)は、電力料金の目安単価として税込¥31/kWhを示しています(令和4年7月22日改定、2026年12月23日に読み取り)。Verbraucherzentrale自身は、ドイツで30ct/kWhなら回収は通常3〜5年以内としており、EnergySage(2026年11月9日)は米国の損益分岐を2〜5年と報じています。いずれもProm
+- キット300〜500ユーロ、Verbraucherzentrale
+- 単純な回収期間には、割引、パネルの経年劣化、インバーターの交換、料金改定を含めていません。韓国の値は報道された事業の数値(木浦市、2026年9月11日、edaily、2026年5月19日)で、補助金なしの結果はPromptQuorumの計算です。米国の行はEnergySage自身の例を再掲したものです。
+- **回収期間は、システム費用をそれが置き換える電力の年間価値で割ったものです。キット価格のほか、重要な入力値は発電量と電気料金の2つです。** 2026年12月23日に読み取った参考値は次のとおりです。ドイツの家庭の平均は[BDEWの秋の分析で2026年のこれまでの平均37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(ページ日付2026年10月28日)、米国の家庭向け平均は[EIAの月次データで2026年10月が18.64セント/kWh](https://www.eia.gov
+- 発電量については、国の平均に頼る前に、ご自身の住所・傾斜・向きで計算してください。EUの[PVGISツール](https://re.jrc.ec.europa.eu/pvg_tools/en/)とNLRの[PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)はkWpあたりの発電量を、ベルリン工科経済大学(HTW Berlin)の[Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)は自給率と回収期間を出力します(
+- **蓄電池を加えると回収が改善するのは、電力会社の余剰電力の買取単価が購入単価を大きく下回る場合です。共通の基準値はないため、ご自身の購入単価と買取単価を比べてください。** 蓄電池がない場合、日中に自宅の使用量を超えた余剰は、低い対価か無償で系統に流れるのが一般的です。現行の機器と米国の州ごとの法的制約は[蓄電池ガイド](/ja/balcony-solar/best-balcony-solar-batteries-2026)をご覧ください。
+- 東京都の調査では、230Wパネル1枚に蓄電池を加えると、設置費用は¥217,340から¥537,340に、単純な回収期間は南向き60°で29.2年から54.4年に延びました(南向き90°では39.9年から73.6年)。これは固有の価格・料金の前提を置いた1つのモデルです。一般的なケースは[蓄電池は必要か](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)をご覧ください。
+- 日照の多い気候では、ドイツよりどれだけ発電量が増えますか?
+- PromptQuorumが2026年11月20日に実行したPVGISの試算(1kWp、傾斜35°、真南向き、損失14%、PVGIS-SARAH3データ)では、キプロスのニコシアが年約1,630kWh/kWp、シュトゥットガルト付近が約1,130kWh/kWpで、約44%多い結果でした。垂直の手すり設置はどちらの地点でも発電量が下がるため、予測ではなく相対的な比較としてご覧ください。
+- このガイドのすべての国の発電量データがありますか?
+- いいえ。2026年12月23日時点でPromptQuorumが発電量を読み取ったのは、ドイツとキプロス(PVGIS)、日本(東京都の調査)、そして報道された推定として韓国と米国です。スペイン、ポルトガル、ブラジル、メキシコ、湾岸地域は読み取っていません。1つの都市は国の平均ではありません。ご自身の住所でPVGISやPVWattsを実行してください。
+- パネル出力は理想的な条件でパネルが発電できる量で、インバーター上限はコンセントに届くことが許される量です。多くは各国の規則で制限されます。ドイツについて、Verbraucherzentrale(2026年7月24日)はインバーターで800W(交流)、モジュール合計2,000Wpと示しています。実際の出力は、パネルのピーク出力よりインバーターの上限で決まることが多くなります。
+- キット価格、電気料金、発電量、自家消費の割合で決まります。2026年12月23日に読み取った公表データでは、単純な回収期間はドイツの約2.5〜4.2年(Verbraucherzentraleの入力値)から、東京都のモデルの29.2〜39.9年まで幅があります。世界共通の1つの数字ではなく、上の式と計算ツールにご自身の数値を入れてください。
+- いいえ。購入単価に対する電力会社の余剰買取単価で決まります。東京都の調査では、蓄電池を加えたケースは南向き60°で回収期間が29.2年から54.4年に延びました。買取単価が小売料金に近い場合、蓄電池は費用が増えるだけで、回収はほとんど改善しません。
+- ブラジル、メキシコ、湾岸地域です。PromptQuorumは2026年12月23日にBRL・MXN・AEDの小型プラグイン式キットの価格を探しましたが、見つかりませんでした。そのため表の価格は、ドイツ、スペイン、ポルトガル、米国、日本、韓国のみで、それぞれ出典とキットを付けています。
+- システムはピーク時の使用量に合わせて選ぶべきですか?
+- いいえ。冷蔵庫やルーターのような常時稼働する機器のベース使用量に合わせてください。バルコニーソーラーは、消費電力の大きい機器のピークをまかなうためのものではありません。
+- 垂直の手すり設置は、傾斜設置よりどれだけ発電量が少ないですか?
+- 2026年12月23日に読み取った出典が示すのは差であり、固定の割合ではありません。東京都の調査は、230Wパネル1枚で南向き60°の年333kWhに対し南向き90°で245kWhとモデル化しており、約26%少なくなります(PromptQuorumの計算)。Verbraucherzentraleの垂直400Wパネル(約280kWh、700kWh/kWp)は、傾斜35°のシュトゥットガルトのPVGIS値約1,130kWh/kWpをかなり下回りますが、手法が異なります。日陰やバルコニーの奥行きでも結果は変わります。
+- EUのPVGISとNLRのPVWattsは、住所・傾斜・向きごとの発電量を出せます。HTW BerlinのStecker-Solar-Simulatorとco2onlineのBalkonkraftwerk計算機は、ドイツ向けの回収期間を見積もります。ご自身の電気料金、キット価格、自家消費の割合を入力し、複数のツールを見比べてください。
+- [バルコニーソーラーは元が取れる?](/ja/balcony-solar/balcony-solar-payback-worth-it) — 自家消費を含む回収期間の計算例
+- [日本のバルコニーソーラー](/ja/balcony-solar/balcony-solar-japan-status-2027) — 東京都の調査を詳しく解説
+- [韓国のバルコニーソーラー](/ja/balcony-solar/balcony-solar-south-korea) — 国の計画、補助金、自治体の支援
+- [ドイツのBalkonkraftwerkルール](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 出力上限と届出
+- [おすすめバルコニーソーラーキット](/ja/balcony-solar/best-balcony-solar-kits-2026) — 市場別のキット比較
+- [バルコニーソーラー設置ガイド](/ja/balcony-solar/balcony-solar-mounting-guide) — 手すり、壁、床への設置
+- バルコニーソーラーの容量・発電量・回収期間を国別に解説
+- バルコニーソーラーの容量・発電量・回収期間を整理。PVGISと東京都の調査による発電量、2026年12月23日に読み取ったキット価格、日本・ドイツ・韓国の試算例を掲載します。
+- システム容量・想定発電量・回収期間を見積もりたいバルコニーソーラーの購入検討者
+- 需要多大功率、在你的气候和安装方式下一块板发多少电、多久能回本,是三个相互独立的问题。本指南汇总了读取于2026年12月23日的带出处数值和算例;PromptQuorum没有测量其中任何一项。
+- 阳台光伏的容量、发电量与回本周期:PVGIS和东京都研究的发电量数据、读取于2026年12月23日的套件价格,以及德国、日本、韩国的回本算例。
+- **发电量取决于地点和安装方式:在PVGIS对倾角35°、朝南1kWp的计算中(2026年11月20日),斯图加特年发电约1,130kWh,尼科西亚约1,630kWh。** 据德国Verbraucherzentrale(2026年7月24日),垂直安装的400W组件年发电约280kWh。PromptQuorum没有测量这些数值。
+- 发电量取决于当地日照、倾角和朝向,也取决于你在发电的同时能用掉多少。在PVGIS的计算中(1kWp、倾角35°、朝南、损耗14%,2026年11月20日),斯图加特年发电约1,130kWh,尼科西亚约1,630kWh。简单回本周期等于套件价格除以每年节省的电费:按下文各来源公布的条件计算,从约2.5年(德国)到约40年(东京都的一项模型)不等,因为套件价格、电价和组件数量各不相同。
+- PVGIS(2026年11月20日,1kWp,朝南35°,损耗14%):斯图加特年发电约1,130kWh,尼科西亚约1,630kWh
+- 东京都的研究:一块230W组件在朝南60°时年发电333kWh,在朝南90°时为245kWh(模型结果)
+- Verbraucherzentrale(2026年7月24日):垂直安装的400W组件年发电约280kWh,其中约200kWh替代了外购电力
+- 读取于2026年12月23日的套件价格:德国200–300欧元加安装费,西班牙899欧元(400W),葡萄牙含安装918.90欧元
+- PromptQuorum于2026年12月23日搜索了以BRL、MXN、AED计价的小型即插即用套件价格,没有找到结果
+- PVGIS基准计算(1kWp,倾角35°,朝南,损耗14%,2026年11月20日):斯图加特年发电约1,130kWh,尼科西亚约1,630kWh,塞浦路斯多约44%。PVGIS在2026年12月23日无法使用,因此这两项计算没有重算。
+- 垂直栏杆安装发电较少:据Verbraucherzentrale,朝南阳台上垂直安装的400W组件年发电约280kWh;东京都的研究对一块230W组件建模,朝南90°为245kWh,朝南60°为333kWh。
+- 读取于2026年12月23日的套件价格差别很大:德国200–300欧元加安装费,西班牙400W为899欧元,葡萄牙含安装918.90欧元,东京都研究含安装¥217,340。PromptQuorum没有找到以BRL、MXN、AED计价的小型即插即用套件价格。
+- 简单回本周期(套件价格除以年节省额)在德国约为2.5–4.2年(Verbraucherzentrale的数据),在东京都研究中朝南组件为29.2–39.9年;套件价格、组件数量和电价各不相同。
+- 组件功率与逆变器输出上限是两个不同的数值:对德国,Verbraucherzentrale给出逆变器交流800W、组件合计2,000Wp。
+- 在东京都研究中,加装电池使成本升至¥537,340,朝南60°的回本周期由29.2年延长到54.4年;电池是否划算取决于余电收购价和你的购电价。
+- **请按基础持续用电来确定系统容量,也就是冰箱、路由器和待机设备这类全天运行的用电,而不是按峰值用电,因为阳台光伏并不是为按需驱动高功率电器而设计的。** 各市场的阳台系统大多处在相近的功率档位,更大的变量是安装位置能接收多少阳光。
+- 已公布的数据显示,一块组件能抵消的电量很有限。据Verbraucherzentrale(页面日期2026年7月24日,读取于2026年12月23日),在无遮挡的朝南阳台上垂直安装的400W组件年发电约280kWh,可减少约200kWh的外购电力,约占发电量的71%(PromptQuorum的计算)。东京都的研究(项目期间2025年7月21日至2026年3月19日)按一块230W组件、每周5天无人在家且白天仅有冰箱负载建模,估算约75%的发电量在家中被使用。两者都是模型结果,不是PromptQuorum的测量。
+- 一个简单公式:年节省额=每kWp发电量×安装kWp数×自用比例×每kWh电价,简单回本年数=套件价格÷年节省额。该公式不考虑折现、组件衰减、逆变器更换和电价变化。
+- 阳台光伏的容量应按基础持续用电来定,而不是按峰值需求。
+- 想想家里哪些设备一直在用电,比如冰箱、路由器和待机设备;阳台系统现实中能抵消的就是这部分。
+- **发电量(一定装机容量一年产生的电量)会随纬度、气候、倾角和朝向而变化,因此表中列出了PromptQuorum读取到的发电量数值及其方法;它们来自不同的工具和假设,不能直接比较。** 其中没有任何一项是PromptQuorum的测量值。
+- 欧盟的[PVGIS工具](https://re.jrc.ec.europa.eu/pvg_tools/en/)(辐射数据PVGIS-SARAH3,系统损耗14%,已计入地平线遮挡)在PromptQuorum于2026年11月20日运行时,朝南35°下斯图加特约为1,130kWh/kWp,尼科西亚约为1,630。2026年12月23日,JRC把PVGIS请求转到一个页面,称该服务在1月3日前暂时不可用,因此这两项计算没有重算。
+- 东京都的研究根据NEDO的辐射数据推算发电量,组件效率20.76%,逆变器效率96.5%,未列出其他损耗系数,所以其每kWp的数值无法与包含14%损耗的PVGIS计算相比。PromptQuorum在2026年12月23日没有读取到西班牙、葡萄牙、巴西、墨西哥或海湾地区的发电量数值;请用PVGIS或PVWatts计算你自己的地址。
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026年11月20日
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026年11月20日
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- 单块组件的每kWp数值是PromptQuorum的计算(组件kWh÷组件kWp)。韩国和美国的数值是媒体报道的估算,不是PromptQuorum的计算。
+- **组件的额定功率与微型逆变器的输出上限是两个不同的数值,决定插座端实际功率的通常是逆变器的上限(往往与当地的功率法规上限挂钩),而不是组件的峰值功率。** 组件功率可以高于逆变器允许通过的功率,这很正常,也常常是有意为之,因为组件很少能在理想条件下达到额定功率。
+- 对德国,Verbraucherzentrale(2026年7月24日)给出逆变器最大交流800W、接入组件合计2,000Wp,并指出标准Schuko插头适用于组件功率不超过960W的设备。各国上限不同,请参阅[德国规则](/zh/balcony-solar/balkonkraftwerk-germany-rules)和[国家指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide)。
+- 选择哪种微型逆变器影响的不只是功率:它决定你的发电和回本数据留在自己的网络内,还是默认经过厂商的云端。如果你本来就在比较输出上限,顺便检查是否支持本地API不需要额外成本;请参阅[不依赖云端使用阳台光伏](/zh/balcony-solar/home-assistant-balcony-solar-no-cloud)。
+- **套件价格因市场和随附内容(支架、安装、微型逆变器)而异,因此表中列出每个价格及其套件和来源,由PromptQuorum读取于2026年12月23日;价格经常变动,PromptQuorum没有购买或测试这些套件。**
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- [bright-saver.com](https://www.bright-saver.com/)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- 在东京都的研究中,¥217,340是其模型假设的安装成本,其市场调查列出德国即插即用套装约¥48,000–69,000,英国和美国套装约¥95,000–175,000。PromptQuorum于2026年12月23日搜索了以BRL、MXN和AED计价的小型即插即用套件价格,没有找到结果。美元价格按页面所示列出;各国价格可能因税费和进口成本而不同。
+- **简单回本周期等于套件价格除以年节省额;下面的算例使用表中所列来源公布的数据,结果从德国的约2.5年到东京模型的约40年不等。**
+- 东京的年节省额折合约¥29.8/kWh自用电量(¥5,453÷183kWh,PromptQuorum的计算)。日本家电公平交易协议会(Japan Fair Trade Council for Home Electrical Appliances)给出含税¥31/kWh作为电价参考(2022年7月22日修订,读取于2026年12月23日)。Verbraucherzentrale本身给出的德国数据是:按30ct/kWh,通常三到五年内回本;EnergySage(2026年11月9日)报道美国的盈亏平衡期为两到五年;这些都不是PromptQuorum的测量。
+- 套件300–500欧元;Verbraucherzentrale
+- 简单回本周期不考虑折现、组件衰减、逆变器更换和电价变化。韩国数值是媒体报道的项目数据(木浦市,2026年9月11日;edaily,2026年5月19日),无补贴的结果是PromptQuorum的计算。美国一行重复了EnergySage自己的示例。
+- **回本周期等于系统成本除以它所替代电力的年价值;因此除套件价格外,重要的两项数据是你的发电量和你的电价。** 读取于2026年12月23日的参考值:德国家庭平均电价为[BDEW秋季分析中2026年至今的37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(页面日期2026年10月28日),美国居民平均电价为[EIA月度数据中2026年10月的18.64美分/kWh](https://www.eia.gov/electricity/monthly/epm_table_grapher
+- 在发电量方面,依赖国家平均值之前,请先用计算器按你自己的地址、倾角和朝向计算:欧盟的[PVGIS工具](https://re.jrc.ec.europa.eu/pvg_tools/en/)和NLR的[PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)计算器可给出每kWp发电量,柏林应用技术大学(HTW Berlin)的[Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)则输出自给率和回本周期(其方法说明是Pr
+- **当电力公司对上网余电的付费明显低于购电价时,加装电池才会明显改善回本;并不存在统一的临界值,请对比你自己的购电价和余电收购价。** 没有电池时,白天超出你当时用电量的余电通常以很低或为零的补偿送入电网;当前的设备及其在美国的州级法律限制,请参阅[电池选购指南](/zh/balcony-solar/best-balcony-solar-batteries-2026)。
+- 在东京都的研究中,为一块230W组件加装电池,安装成本由¥217,340升至¥537,340,朝南60°的简单回本周期由29.2年延长到54.4年(朝南90°由39.9年到73.6年)。这只是一个带有自己价格和电价假设的模型;一般情形请参阅[你需要电池吗](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)。
+- 在PromptQuorum于2026年11月20日做的PVGIS计算中(1kWp,倾角35°,朝南,损耗14%,PVGIS-SARAH3数据),塞浦路斯尼科西亚年发电约1,630kWh/kWp,斯图加特附近约1,130kWh/kWp,多约44%。两地垂直栏杆安装的发电量都更低,请把它当作相对比较,而不是预测。
+- 没有。2026年12月23日,PromptQuorum读取到了德国和塞浦路斯(PVGIS)、日本(东京都研究)的发电量数值,以及作为媒体报道估算的韩国和美国;西班牙、葡萄牙、巴西、墨西哥和海湾地区没有读取到。一座城市不是全国平均值;请用PVGIS或PVWatts计算你自己的地址。
+- 组件功率是组件在理想条件下能发出的电量;逆变器上限是允许送到你插座的电量,往往受当地规则限制。对德国,Verbraucherzentrale(2026年7月24日)给出逆变器交流800W、组件合计2,000Wp。实际输出通常更多由逆变器上限而非组件峰值功率决定。
+- 取决于套件价格、电价、发电量和你的自用比例。在读取于2026年12月23日的已公布数据中,简单回本周期从德国约2.5–4.2年(Verbraucherzentrale的数据)到东京都一项模型的29.2–39.9年不等。请用上面的公式和计算器代入你自己的数字,而不是一个全球统一数字。
+- 不一定。这取决于电力公司的余电收购价与你购电价的关系。在东京都的研究中,有电池的情形使朝南60°的回本周期由29.2年延长到54.4年。如果电力公司按接近完整零售电价收购余电,电池只会增加成本,而对回本几乎没有改善。
+- 巴西、墨西哥和海湾地区。PromptQuorum于2026年12月23日搜索了以BRL、MXN和AED计价的小型即插即用套件价格,没有找到结果,因此表中只列出德国、西班牙、葡萄牙、美国、日本和韩国的价格,并附各自的来源和套件。
+- 不应该。请按基础持续用电(冰箱、路由器等一直开着的设备)来定,因为阳台光伏并不是为满足高功率电器的峰值需求而设计的。
+- 读取于2026年12月23日的来源显示的是差距,而不是固定百分比。东京都的研究对一块230W组件建模,朝南90°年发电245kWh,朝南60°为333kWh,约少26%(PromptQuorum的计算)。Verbraucherzentrale的垂直400W组件(约280kWh,即700kWh/kWp)明显低于PVGIS给出的斯图加特35°约1,130kWh/kWp,但两者方法不同。遮挡和阳台进深也会改变结果。
+- 欧盟的PVGIS和NLR的PVWatts可按你的地址、倾角和朝向给出发电量;HTW Berlin的Stecker-Solar-Simulator和co2online的Balkonkraftwerk计算器可估算德国的回本周期。请输入你自己的电价、套件价格和自用比例,并比较多个工具。
+- [阳台光伏值得装吗?](/zh/balcony-solar/balcony-solar-payback-worth-it) — 含自用比例的回本算例
+- [日本的阳台光伏](/zh/balcony-solar/balcony-solar-japan-status-2027) — 东京都研究详解
+- [韩国的阳台光伏](/zh/balcony-solar/balcony-solar-south-korea) — 国家计划、补贴和地方支持
+- [德国Balkonkraftwerk规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 功率上限与登记
+- [最佳阳台光伏套件](/zh/balcony-solar/best-balcony-solar-kits-2026) — 按市场对比套件
+- [阳台光伏安装指南](/zh/balcony-solar/balcony-solar-mounting-guide) — 栏杆、墙面和地面安装
+- 阳台光伏的容量、发电量与回本周期:PVGIS和东京都研究的发电量数据、读取于2026年12月23日的套件价格,以及德国、日本、韩国的回本算例。
+- Panneau solaire de balcon : taille, rendement et amortissement par pays
+- Panneau solaire de balcon : amortissement et rendement
+- La puissance dont vous avez besoin, la production d\'un panneau selon votre climat et votre montage, et le temps qu\'il met à s\'amortir sont trois questions distinctes. Ce guide donne des valeurs sourcées, lues le 23 décembre 2026, et des exemples chiffrés ; PromptQuorum n\'en a mesuré aucun.
+- Amortissement panneau solaire de balcon : rendements sourcés (PVGIS, Tokyo), prix de kits lus le 23 décembre 2026 et exemples (Allemagne, Japon).
+- Acheteurs de panneaux solaires de balcon qui estiment la taille du système, la production attendue et le délai d\'amortissement
+- amortissement panneau solaire balcon
+- amortissement panneau solaire
+- amortissement panneaux solaires
+- panneau solaire balcon rendement
+- taille panneau solaire balcon
+- **Le rendement dépend du lieu : PVGIS (1 kWc plein sud, 20 novembre 2026) donne environ 1 130 kWh par an à Stuttgart et 1 630 kWh à Nicosie.** Verbraucherzentrale (24 juillet 2026) : module vertical de 400 W, environ 280 kWh. PromptQuorum n\'a rien mesuré.
+- Combien mon panneau solaire de balcon produira-t-il, et quand sera-t-il amorti ?
+- La production dépend de l\'ensoleillement local, de l\'inclinaison et de l\'orientation, ainsi que de la part que vous consommez au moment où elle est produite. Dans des calculs PVGIS (1 kWc, inclinaison de 35°, plein sud, 14 % de pertes, 20 novembre 2026), Stuttgart donne environ 1 130 kWh par an e
+- PVGIS (20 novembre 2026, 1 kWc, 35° sud, 14 % de pertes) : Stuttgart environ 1 130 kWh par an, Nicosie environ 1 630
+- Étude de l\'administration métropolitaine de Tokyo : un module de 230 W produit 333 kWh par an à 60° sud et 245 kWh à 90° sud (résultats de modèle)
+- Verbraucherzentrale (24 juillet 2026) : un module vertical de 400 W produit environ 280 kWh par an, dont environ 200 kWh remplacent de l\'électricité achetée
+- Prix de kits lus le 23 décembre 2026 : Allemagne 200–300 € plus le montage, Espagne 899 € (400 W), Portugal 918,90 € installation comprise
+- PromptQuorum n\'a trouvé, le 23 décembre 2026, aucun prix de petit kit enfichable en BRL, MXN ou AED
+- De quelle puissance avez-vous besoin ?
+- Puissance du panneau et limite de l\'onduleur
+- Exemples d\'amortissement à partir de données publiées
+- Quelles données pour votre propre estimation ?
+- Calculs de référence PVGIS (1 kWc, inclinaison de 35°, plein sud, 14 % de pertes, 20 novembre 2026) : Stuttgart environ 1 130 kWh par an, Nicosie environ 1 630, soit environ 44 % de plus à Chypre. PVGIS était indisponible le 23 décembre 2026 ; ces deux calculs n\'ont donc pas été refaits.
+- Une fixation verticale sur garde-corps produit moins : selon la Verbraucherzentrale, un module vertical de 400 W sur un balcon plein sud produit environ 280 kWh par an, et l\'étude de Tokyo modélise 245 kWh pour un module de 230 W à 90° sud contre 333 kWh à 60° sud.
+- Les prix de kits lus le 23 décembre 2026 varient fortement : 200–300 € plus le montage en Allemagne, 899 € pour 400 W en Espagne, 918,90 € installation comprise au Portugal, ¥217 340 installation comprise dans l\'étude de Tokyo. PromptQuorum n\'a trouvé aucun prix de petit kit enfichable en BRL, MXN
+- L\'amortissement simple (prix du kit divisé par l\'économie annuelle) va d\'environ 2,5–4,2 ans en Allemagne (données de la Verbraucherzentrale) à 29,2–39,9 ans pour des modules orientés au sud dans l\'étude de Tokyo ; le prix du kit, le nombre de modules et le tarif diffèrent à chaque fois.
+- La puissance du panneau et la puissance de sortie de l\'onduleur sont deux valeurs différentes : pour l\'Allemagne, la Verbraucherzentrale indique 800 W CA à l\'onduleur et 2 000 Wc de modules.
+- Dans l\'étude de Tokyo, une batterie a porté le coût à ¥537 340 et l\'amortissement à 54,4 ans (contre 29,2) à 60° sud ; l\'intérêt d\'une batterie pour vous dépend de votre rachat du surplus et de votre prix d\'achat.
+- De quelle puissance avez-vous besoin ?
+- **Dimensionnez votre système sur votre consommation continue de base, c\'est-à-dire les appareils qui tournent toute la journée comme un réfrigérateur, un routeur ou des appareils en veille, plutôt que sur votre pic de consommation, car un panneau solaire de balcon n\'est pas conçu pour alimenter à 
+- Les chiffres publiés montrent combien un seul module compense peu. Selon la Verbraucherzentrale (page datée du 24 juillet 2026, lue le 23 décembre 2026), un module de 400 W monté à la verticale sur un balcon plein sud sans ombre produit environ 280 kWh par an et réduit l\'électricité achetée d\'envi
+- Une formule simple : économie annuelle = rendement par kWc × kWc installés × part que vous consommez vous-même × votre prix par kWh, et amortissement simple en années = prix du kit ÷ économie annuelle. Elle ignore l\'actualisation, le vieillissement des panneaux, le remplacement de l\'onduleur et l\
+- Dimensionnez un panneau solaire de balcon sur votre consommation continue de base, pas sur votre pic de demande.
+- Pensez à ce qui consomme en permanence chez vous, comme le réfrigérateur, le routeur et les appareils en veille : c\'est ce qu\'un système de balcon peut raisonnablement compenser.
+- **Le rendement solaire, c\'est-à-dire l\'électricité produite en un an par une puissance installée donnée, varie selon la latitude, le climat, l\'inclinaison et l\'orientation ; le tableau liste donc les valeurs de rendement lues par PromptQuorum avec leur méthode, issues d\'outils et d\'hypothèses 
+- L\'[outil PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) de l\'UE (données de rayonnement PVGIS-SARAH3, 14 % de pertes du système, ombrage de l\'horizon inclus) a donné environ 1 130 kWh/kWc pour Stuttgart et environ 1 630 pour Nicosie à 35° plein sud lorsque PromptQuorum l\'a utilisé le 20 novem
+- L\'étude de l\'administration métropolitaine de Tokyo déduit le rendement des données de rayonnement NEDO avec un rendement de module de 20,76 % et un rendement d\'onduleur de 96,5 %, sans autre facteur de pertes ; ses valeurs par kWc ne sont donc pas comparables aux calculs PVGIS, qui incluent 14 %
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 novembre 2026
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 novembre 2026
+- Vertical, module de 400 W, sud
+- ≈ 280 kWh par an (700/kWc)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 60° sud, un module de 230 W
+- 333 kWh par an (≈ 1 448/kWc)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 90° sud, un module de 230 W
+- 245 kWh par an (≈ 1 065/kWc)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Balcon, modules de 300–500 W
+- 30–60 kWh par mois (presse)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh par mois (presse)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- Les valeurs par kWc pour un seul module sont des calculs de PromptQuorum (kWh du module ÷ kWc du module). Les valeurs pour la Corée et les États-Unis sont des estimations rapportées par la presse, pas des calculs de PromptQuorum.
+- Puissance du panneau et limite de l\'onduleur
+- **La puissance nominale de votre panneau et la limite de sortie de votre micro-onduleur sont deux valeurs distinctes, et c\'est généralement la limite de l\'onduleur, souvent liée au plafond de puissance réglementaire local, qui détermine la puissance arrivant à votre prise, non la puissance crête d
+- Pour l\'Allemagne, la Verbraucherzentrale (24 juillet 2026) indique un maximum de 800 W CA à l\'onduleur et de 2 000 Wc de modules raccordés, et précise qu\'une prise Schuko standard convient aux appareils jusqu\'à 960 W de puissance de modules. Les limites varient selon les pays ; voir les [règles 
+- Le choix du micro-onduleur ne se limite pas à la puissance : il détermine aussi si vos données de production et d\'amortissement restent sur votre réseau local ou passent par défaut par le cloud du fabricant. Si vous comparez déjà les limites de sortie, vérifier en plus la prise en charge d\'une API
+- **Les prix des kits varient selon le marché et le contenu (montage, installation, micro-onduleur) ; le tableau indique donc chaque prix avec son kit et sa source, lus par PromptQuorum le 23 décembre 2026 ; les prix changent souvent, et PromptQuorum n\'a acheté ni testé aucun de ces kits.**
+- 2 modules standard, kit à monter
+- 200–300 €, montage +50–100 €/module
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- Kit de 800 W, 4 panneaux, installé
+- 1 100 € (affiché comme épuisé)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- Kit de 300 Wc, 2 panneaux, installé
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- Kit de 180 W ou 360 W, prix membre
+- Dès 299 $ (titre de page)
+- [bright-saver.com](https://www.bright-saver.com/)
+- Un module de 230 W (modèle de l\'étude)
+- ¥217 340 installé (étude)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Système de 500 W (programme de Mokpo)
+- ₩1 000 000, aide jusqu\'à ₩800 000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- Aucun trouvé le 23 décembre 2026
+- Dans l\'étude de Tokyo, ¥217 340 est le coût installé supposé pour son modèle, et son étude de marché indique des kits enfichables allemands à environ ¥48 000–69 000 et des kits britanniques et américains à environ ¥95 000–175 000. PromptQuorum a cherché le 23 décembre 2026 un prix de petit kit enfi
+- Exemples d\'amortissement à partir de données publiées
+- **L\'amortissement simple est le prix du kit divisé par l\'économie annuelle ; les exemples ci-dessous utilisent les données publiées par les sources citées dans le tableau, et les résultats vont d\'environ 2,5 ans en Allemagne à environ 40 ans dans le modèle de Tokyo.**
+- L\'économie annuelle à Tokyo correspond à environ ¥29,8 par kWh autoconsommé (¥5 453 ÷ 183 kWh, calcul de PromptQuorum). Le Japan Fair Trade Council for Home Electrical Appliances donne ¥31 par kWh, taxes comprises, comme tarif indicatif (révisé le 22 juillet 2022, lu le 23 décembre 2026). La Verbra
+- ≈ 120 € (400 kWh à 30 ct)
+- Kit 300–500 € ; Verbraucherzentrale
+- 230 W, ¥217 340 ; étude de Tokyo
+- 230 W, ¥217 340 ; étude de Tokyo
+- Mokpo, Corée du Sud (aide)
+- ≈ ₩120 000 (₩10 000 × 12)
+- Mokpo, Corée du Sud (sans aide)
+- ≈ ₩120 000 (₩10 000 × 12)
+- ₩1 000 000 au total, 500 W
+- 300 $ par an (exemple EnergySage)
+- Kit 500–1 500 $ ; EnergySage
+- L\'amortissement simple ignore l\'actualisation, le vieillissement des panneaux, le remplacement de l\'onduleur et l\'évolution des tarifs. Les valeurs coréennes sont des chiffres de programme rapportés par la presse (Mokpo, 11 septembre 2026 ; edaily, 19 mai 2026), et le résultat sans aide est un c
+- **L\'amortissement est le coût du système divisé par la valeur annuelle de l\'électricité qu\'il remplace ; après le prix du kit, les deux données qui comptent sont donc votre rendement et votre prix de l\'électricité.** Repères lus le 23 décembre 2026 : la moyenne des ménages allemands était de [37
+- Côté rendement, lancez un calculateur pour votre adresse, votre inclinaison et votre orientation avant de vous fier à une moyenne par pays : l\'[outil PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) de l\'UE et le calculateur [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/) du NLR donne
+- **Ajouter une batterie améliore l\'économie de l\'amortissement surtout lorsque votre fournisseur rémunère le surplus injecté nettement moins que le prix de l\'électricité achetée ; il n\'existe pas de seuil universel, comparez donc votre prix d\'achat et votre rachat du surplus.** Sans batterie, le
+- Dans l\'étude de l\'administration métropolitaine de Tokyo, l\'ajout d\'une batterie à un module de 230 W a fait passer le coût installé de ¥217 340 à ¥537 340 et l\'amortissement simple de 29,2 à 54,4 ans à 60° sud (de 39,9 à 73,6 ans à 90° sud). C\'est un modèle avec ses propres hypothèses de prix
+- Combien de rendement solaire de plus un climat ensoleillé produit-il par rapport à l\'Allemagne ?
+- Dans les calculs PVGIS réalisés par PromptQuorum le 20 novembre 2026 (1 kWc, inclinaison de 35°, plein sud, 14 % de pertes, données PVGIS-SARAH3), Nicosie à Chypre donne environ 1 630 kWh/kWc par an contre environ 1 130 kWh/kWc près de Stuttgart, soit environ 44 % de plus. Une fixation verticale sur
+- Avez-vous des données de rendement pour chaque pays de ce guide ?
+- Non. Le 23 décembre 2026, PromptQuorum avait lu des valeurs de rendement pour l\'Allemagne et Chypre (PVGIS), le Japon (étude de Tokyo) et, comme estimations rapportées par la presse, la Corée du Sud et les États-Unis ; il n\'en a lu aucune pour l\'Espagne, le Portugal, le Brésil, le Mexique ou la r
+- La puissance du panneau est ce qu\'il peut produire dans des conditions idéales ; la limite de l\'onduleur est ce qui peut arriver à votre prise, souvent plafonné par des règles locales. Pour l\'Allemagne, la Verbraucherzentrale (24 juillet 2026) indique 800 W CA à l\'onduleur et 2 000 Wc de modules
+- En combien de temps un panneau solaire de balcon s\'amortit-il ?
+- Cela dépend du prix du kit, du tarif, du rendement et de la part que vous consommez vous-même. Dans les données publiées lues le 23 décembre 2026, l\'amortissement simple va d\'environ 2,5–4,2 ans en Allemagne (données de la Verbraucherzentrale) à 29,2–39,9 ans dans un modèle de l\'administration mé
+- Non. Cela dépend de la rémunération du surplus par votre fournisseur par rapport à votre prix d\'achat. Dans l\'étude de l\'administration métropolitaine de Tokyo, le cas avec batterie a fait passer l\'amortissement de 29,2 à 54,4 ans à 60° sud. Si votre fournisseur rémunère le surplus près du tarif
+- Pour quels marchés ce guide ne donne-t-il aucun prix de kit ?
+- Le Brésil, le Mexique et la région du Golfe. PromptQuorum a cherché le 23 décembre 2026 un prix de petit kit enfichable en BRL, MXN et AED et n\'en a trouvé aucun ; le tableau ne liste donc des prix que pour l\'Allemagne, l\'Espagne, le Portugal, les États-Unis, le Japon et la Corée du Sud, chacun a
+- Dois-je dimensionner mon système sur ma consommation de pointe ?
+- Non. Dimensionnez-le sur votre consommation continue de base (appareils toujours allumés comme un réfrigérateur ou un routeur), car un panneau solaire de balcon n\'est pas conçu pour couvrir la demande de pointe d\'appareils très gourmands.
+- De combien une fixation verticale sur garde-corps produit-elle moins qu\'une fixation inclinée ?
+- Les sources lues le 23 décembre 2026 montrent un écart, pas un pourcentage fixe. L\'étude de l\'administration métropolitaine de Tokyo modélise 245 kWh par an pour un module de 230 W à 90° sud contre 333 kWh à 60° sud, soit environ 26 % de moins (calcul de PromptQuorum). Le module vertical de 400 W 
+- Quels outils puis-je utiliser pour ma propre estimation ?
+- Le PVGIS de l\'UE et le calculateur PVWatts du NLR donnent le rendement pour votre adresse, votre inclinaison et votre orientation, et le Stecker-Solar-Simulator de la HTW Berlin ainsi que le calculateur Balkonkraftwerk de co2online estiment l\'amortissement pour l\'Allemagne. Saisissez votre propre
+- [Un panneau solaire de balcon est-il rentable ?](/fr/balcony-solar/balcony-solar-payback-worth-it) — un exemple d\'amortissement chiffré avec autoconsommation
+- [Panneau solaire de balcon au Japon](/fr/balcony-solar/balcony-solar-japan-status-2027) — l\'étude de Tokyo en détail
+- [Panneau solaire de balcon en Corée du Sud](/fr/balcony-solar/balcony-solar-south-korea) — plan national, aide et subventions locales
+- [Règles du Balkonkraftwerk en Allemagne](/fr/balcony-solar/balkonkraftwerk-germany-rules) — limites de puissance et déclaration
+- [Les meilleurs kits solaires de balcon](/fr/balcony-solar/best-balcony-solar-kits-2026) — comparatif de kits par marché
+- [Guide de montage des panneaux solaires de balcon](/fr/balcony-solar/balcony-solar-mounting-guide) — garde-corps, mur et sol
+- Panneau solaire de balcon : taille, rendement et amortissement par pays
+- Amortissement panneau solaire de balcon : rendements sourcés (PVGIS, Tokyo), prix de kits lus le 23 décembre 2026 et exemples (Allemagne, Japon).
+- Acheteurs de panneaux solaires de balcon qui estiment la taille du système, la production attendue et le délai d\'amortissement
+- Dimensionnement du solaire de balcon
+- 베란다 태양광의 용량·발전량·투자회수 기간: 국가별 비교
+- 베란다 태양광 발전량과 투자회수 기간, 국가별 비교
+- 필요한 용량, 우리 집 기후와 설치 방식에서의 발전량, 원금을 회수하는 데 걸리는 기간은 서로 다른 세 가지 질문입니다. 이 가이드는 2026년 12월 23일에 읽은 출처 있는 수치와 계산 예시를 정리했으며, PromptQuorum은 어느 것도 측정하지 않았습니다.
+- 베란다 태양광의 용량, 발전량, 투자회수 기간을 정리했습니다. PVGIS와 도쿄도 연구의 발전량, 2026년 12월 23일에 읽은 키트 가격, 한국·독일·일본 계산 예시를 담았습니다.
+- 시스템 용량, 예상 발전량, 투자회수 기간을 가늠하려는 베란다 태양광 구매 검토자
+- **발전량은 장소와 설치 방식에 따라 달라집니다. PVGIS 계산(경사 35°, 정남향 1kWp, 2026년 11월 20일)에서 슈투트가르트는 연간 약 1,130kWh, 니코시아는 약 1,630kWh였습니다.** 독일 Verbraucherzentrale(2026년 7월 24일)에 따르면 수직 설치한 400W 모듈은 연간 약 280kWh입니다. PromptQuorum은 측정하지 않았습니다.
+- 베란다 태양광은 얼마나 발전하고, 언제 원금을 회수할 수 있습니까?
+- 발전량은 지역의 일사량, 경사, 방향, 그리고 발전하는 동안 직접 쓰는 전력의 비율에 따라 달라집니다. PVGIS 계산(1kWp, 경사 35°, 정남향, 손실 14%, 2026년 11월 20일)에서 슈투트가르트는 연간 약 1,130kWh, 니코시아는 약 1,630kWh였습니다. 단순 투자회수 기간은 키트 가격을 연간 절감액으로 나눈 값이며, 아래 출처가 공개한 조건으로 계산하면 약 2.5년(독일)에서 약 40년(도쿄도 모델)까지 차이가 납니다. 키트 가격, 전기요금, 모듈 수가 다르기 때문입니다.
+- PVGIS(2026년 11월 20일, 1kWp, 남향 35°, 손실 14%): 슈투트가르트 연간 약 1,130kWh, 니코시아 약 1,630kWh
+- 도쿄도 연구: 230W 모듈 1장은 남향 60°에서 연간 333kWh, 남향 90°에서 245kWh(모델 결과)
+- Verbraucherzentrale(2026년 7월 24일): 수직 설치한 400W 모듈은 연간 약 280kWh이며, 그중 약 200kWh가 구매 전력을 대체
+- 2026년 12월 23일에 읽은 키트 가격: 독일 200~300유로와 별도 설치 부품, 스페인 899유로(400W), 포르투갈 설치 포함 918.90유로
+- PromptQuorum은 2026년 12월 23일에 BRL·MXN·AED 기준의 소형 플러그인 키트 가격을 검색했으나 결과를 찾지 못했습니다
+- PVGIS 기준 계산(1kWp, 경사 35°, 정남향, 손실 14%, 2026년 11월 20일): 슈투트가르트는 연간 약 1,130kWh, 니코시아는 약 1,630kWh로 키프로스가 약 44% 더 많았습니다. PVGIS는 2026년 12월 23일에 이용할 수 없어서 이 두 계산은 다시 하지 않았습니다.
+- 수직 난간 설치는 발전량이 더 적습니다. Verbraucherzentrale에 따르면 남향 발코니의 수직 400W 모듈은 연간 약 280kWh이며, 도쿄도 연구는 230W 모듈 1장을 남향 60°에서 333kWh, 남향 90°에서 245kWh로 모델링했습니다.
+- 2026년 12월 23일에 읽은 키트 가격은 편차가 큽니다. 독일은 200~300유로와 별도 설치 부품, 스페인 400W는 899유로, 포르투갈은 설치 포함 918.90유로, 도쿄도 연구는 설치 포함 ¥217,340입니다. PromptQuorum은 BRL·MXN·AED 기준의 소형 플러그인 키트 가격을 찾지 못했습니다.
+- 단순 투자회수 기간(키트 가격÷연간 절감액)은 독일에서 약 2.5~4.2년(Verbraucherzentrale 입력값), 도쿄도 연구의 남향 모듈에서 29.2~39.9년으로 차이가 크며, 키트 가격, 모듈 수, 전기요금이 각각 다릅니다.
+- 모듈 출력과 인버터 출력 상한은 서로 다른 수치입니다. 독일의 경우 Verbraucherzentrale는 인버터 교류 800W, 모듈 합계 2,000Wp를 제시합니다.
+- 도쿄도 연구에서 배터리를 더하면 비용이 ¥537,340으로 늘고 남향 60°의 투자회수 기간은 29.2년에서 54.4년으로 길어졌습니다. 배터리가 도움이 되는지는 잉여 전력의 매입 단가와 구매 단가에 달려 있습니다.
+- **시스템 용량은 피크 사용량이 아니라 냉장고, 공유기, 대기 전력처럼 하루 종일 켜져 있는 기본 전력 사용량에 맞추십시오. 베란다 태양광은 전력 소비가 큰 기기를 필요할 때 구동하도록 설계된 것이 아닙니다.** 소형 베란다 시스템은 시장마다 비슷한 출력대에 들어가며, 더 큰 변수는 설치 장소가 받는 햇빛의 양입니다.
+- 공개된 수치를 보면 모듈 1장이 상쇄하는 양은 많지 않습니다. Verbraucherzentrale(페이지 날짜 2026년 7월 24일, 2026년 12월 23일에 읽음)에 따르면 그늘이 없는 남향 발코니에 수직 설치한 400W 모듈은 연간 약 280kWh를 발전하고 구매 전력을 약 200kWh 줄이며, 이는 발전량의 약 71%입니다(PromptQuorum의 계산). 도쿄도 연구(사업 기간 2025년 7월 21일~2026년 3월 19일)는 230W 모듈 1장을 주 5일 부재 중이고 낮에는 냉장고만 가동되는 부하로 모델링하여, 발전량의
+- 간단한 식은 다음과 같습니다. 연간 절감액 = kWp당 발전량 × 설치 kWp × 직접 소비 비율 × kWh당 전기요금이며, 단순 투자회수 기간(년) = 키트 가격 ÷ 연간 절감액입니다. 할인, 모듈 노후화, 인버터 교체, 요금 변경은 반영하지 않았습니다.
+- 베란다 태양광의 용량은 피크 수요가 아니라 기본적인 상시 전력 사용량에 맞춰 정합니다.
+- 집에서 늘 전력을 쓰는 것, 예를 들어 냉장고, 공유기, 대기 중인 기기를 떠올려 보십시오. 베란다 시스템이 현실적으로 대체할 수 있는 것은 그 부분입니다.
+- **발전량(일정한 설치 용량이 1년 동안 만드는 전력량)은 위도, 기후, 경사, 방향에 따라 달라지므로, 표에는 PromptQuorum이 읽은 수치를 각각의 산출 방법과 함께 실었습니다. 도구와 가정이 서로 달라 직접 비교할 수 없습니다.** 어느 것도 PromptQuorum이 측정한 값이 아닙니다.
+- EU의 [PVGIS 도구](https://re.jrc.ec.europa.eu/pvg_tools/en/)(일사 데이터 PVGIS-SARAH3, 시스템 손실 14%, 지평선 차폐 반영)는 PromptQuorum이 2026년 11월 20일에 실행했을 때 남향 35°에서 슈투트가르트 약 1,130kWh/kWp, 니코시아 약 1,630kWh/kWp를 보였습니다. 2026년 12월 23일에는 JRC가 PVGIS 요청을 서비스가 1월 3일까지 일시적으로 중단되었다는 안내 페이지로 연결했으므로, 이 두 계산은 다시 하지 않았습니다.
+- 도쿄도 연구는 NEDO 일사 데이터에서 모듈 효율 20.76%, 인버터 효율 96.5%로 발전량을 구했으며 그 밖의 손실 계수는 기재하지 않았습니다. 따라서 손실 14%를 포함한 PVGIS 계산과는 kWp당 수치를 비교할 수 없습니다. 스페인, 포르투갈, 브라질, 멕시코, 걸프 지역의 발전량 수치는 PromptQuorum이 2026년 12월 23일에 읽지 못했습니다. 본인 주소로 PVGIS나 PVWatts를 실행해 보십시오.
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026년 11월 20일
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026년 11월 20일
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- 모듈 1장의 kWp당 수치는 PromptQuorum의 계산(모듈 kWh ÷ 모듈 kWp)입니다. 한국과 미국의 수치는 보도된 추정치이며 PromptQuorum의 계산이 아닙니다.
+- **모듈의 정격 출력과 마이크로 인버터의 출력 상한은 서로 다른 수치이며, 콘센트에 도달하는 전력을 정하는 것은 대개 각국의 출력 규제와 연결된 인버터 상한이지 모듈의 최대 출력이 아닙니다.** 모듈 출력이 인버터가 통과시키는 양보다 큰 것은 정상이며 의도적인 경우도 많습니다. 모듈이 이상적인 조건에서 정격 출력에 도달하는 일은 드물기 때문입니다.
+- 독일의 경우 Verbraucherzentrale(2026년 7월 24일)는 인버터 최대 교류 800W, 연결 모듈 합계 2,000Wp를 제시하고, 일반 Schuko 콘센트는 모듈 출력 960W 이하의 기기용이라고 설명합니다. 상한은 나라마다 다릅니다. [독일 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules)과 [국가별 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide)를 참고하십시오.
+- 마이크로 인버터 선택은 출력만의 문제가 아닙니다. 발전·회수 데이터가 내 네트워크에 머무는지, 기본적으로 제조사 클라우드를 거치는지도 정해집니다. 출력 상한을 비교하는 김에 로컬 API 지원 여부도 확인하면 추가 비용이 들지 않습니다. 확인할 점은 [클라우드 없이 베란다 태양광 사용하기](/ko/balcony-solar/home-assistant-balcony-solar-no-cloud)를 참고하십시오.
+- **키트 가격은 시장과 포함 구성(설치 부품, 설치 공사, 마이크로 인버터)에 따라 다르므로, 표에는 각 가격을 키트와 출처와 함께 실었습니다. PromptQuorum이 2026년 12월 23일에 읽은 값이며 가격은 자주 바뀝니다. PromptQuorum은 이 키트들을 구매하거나 시험하지 않았습니다.**
+- 200~300유로, 설치 부품 장당 +50~100유로
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- [bright-saver.com](https://www.bright-saver.com/)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- ₩1,000,000, 보조금 최대 ₩800,000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- 도쿄도 연구에서 ¥217,340은 해당 모델이 가정한 설치 비용이며, 연구의 시장 조사는 독일 플러그인 세트를 약 ¥48,000~69,000, 영국·미국 세트를 약 ¥95,000~175,000으로 제시합니다. PromptQuorum은 2026년 12월 23일에 BRL·MXN·AED 기준의 소형 플러그인 키트 가격을 검색했으나 찾지 못했습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.
+- **단순 투자회수 기간은 키트 가격을 연간 절감액으로 나눈 값입니다. 아래 예시는 표에 적은 출처가 공개한 입력값을 쓰며, 결과는 독일의 약 2.5년에서 도쿄 모델의 약 40년까지 벌어집니다.**
+- 도쿄의 연간 절감액은 직접 소비한 1kWh당 약 ¥29.8입니다(¥5,453 ÷ 183kWh, PromptQuorum의 계산). 일본 전국가정전기제품공정거래협의회(Japan Fair Trade Council for Home Electrical Appliances)는 전기요금 기준 단가로 세금 포함 ¥31/kWh를 제시합니다(2022년 7월 22일 개정, 2026년 12월 23일에 읽음). Verbraucherzentrale는 독일에서 30ct/kWh일 때 회수가 보통 3~5년 이내라고 밝히고, EnergySage(2026년 11월 
+- 키트 300~500유로, Verbraucherzentrale
+- 키트 $500~1,500, EnergySage
+- 단순 투자회수 기간에는 할인, 모듈 노후화, 인버터 교체, 요금 변경이 반영되어 있지 않습니다. 한국 수치는 보도된 사업 수치(목포시, 2026년 9월 11일, 이데일리, 2026년 5월 19일)이고, 보조금 없는 결과는 PromptQuorum의 계산입니다. 미국 행은 EnergySage 자체 예시를 그대로 옮긴 것입니다.
+- 직접 투자회수 기간을 계산할 때 어떤 입력값을 써야 합니까?
+- **투자회수 기간은 시스템 비용을 그것이 대체하는 전력의 연간 가치로 나눈 값입니다. 따라서 키트 가격 다음으로 중요한 입력값은 발전량과 전기요금 두 가지입니다.** 2026년 12월 23일에 읽은 참고값은 다음과 같습니다. 독일 가정 평균은 [BDEW 가을 분석의 2026년 현재까지 평균 37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(페이지 날짜 2026년 10월 28일), 미국 주택용 평균은 [EIA 월간 자료의 2026년 1
+- 발전량은 국가 평균에 의존하기 전에 본인의 주소, 경사, 방향으로 계산해 보십시오. EU의 [PVGIS 도구](https://re.jrc.ec.europa.eu/pvg_tools/en/)와 NLR의 [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)는 kWp당 발전량을, 베를린 HTW의 [Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)는 자급률과 투자회수 기간을 출력합니다
+- **배터리가 투자회수를 개선하는 경우는 전력회사가 잉여 전력에 지급하는 단가가 구매 단가보다 크게 낮을 때입니다. 보편적인 기준값은 없으므로 본인의 구매 단가와 매입 단가를 비교하십시오.** 배터리가 없으면 낮에 집의 사용량을 넘는 잉여 전력은 낮은 보상 또는 무보상으로 계통에 흘러가는 것이 일반적입니다. 현행 제품과 미국 주별 법적 제약은 [배터리 구매 가이드](/ko/balcony-solar/best-balcony-solar-batteries-2026)를 참고하십시오.
+- 도쿄도 연구에서 230W 모듈 1장에 배터리를 더하면 설치 비용은 ¥217,340에서 ¥537,340으로, 단순 투자회수 기간은 남향 60°에서 29.2년에서 54.4년으로 늘었습니다(남향 90°에서는 39.9년에서 73.6년). 이는 고유의 가격·요금 가정을 둔 하나의 모델입니다. 일반적인 경우는 [배터리가 필요한가](/ko/balcony-solar/do-you-need-a-battery-balcony-solar)를 참고하십시오.
+- 일조가 좋은 기후는 독일보다 발전량이 얼마나 더 많습니까?
+- PromptQuorum이 2026년 11월 20일에 한 PVGIS 계산(1kWp, 경사 35°, 정남향, 손실 14%, PVGIS-SARAH3 데이터)에서 키프로스 니코시아는 연간 약 1,630kWh/kWp, 슈투트가르트 부근은 약 1,130kWh/kWp로 약 44% 더 많았습니다. 수직 난간 설치는 두 곳 모두 발전량이 더 적으므로, 예측이 아니라 상대 비교로 보십시오.
+- 이 가이드가 다루는 모든 나라의 발전량 데이터가 있습니까?
+- 아니요. 2026년 12월 23일 기준으로 PromptQuorum이 발전량을 읽은 곳은 독일과 키프로스(PVGIS), 일본(도쿄도 연구)이며, 한국과 미국은 보도된 추정치입니다. 스페인, 포르투갈, 브라질, 멕시코, 걸프 지역은 읽지 못했습니다. 도시 하나는 국가 평균이 아닙니다. 본인 주소로 PVGIS나 PVWatts를 실행해 보십시오.
+- 모듈 출력은 모듈이 이상적인 조건에서 발전할 수 있는 양이고, 인버터 상한은 콘센트에 도달하도록 허용된 양이며 대개 각국의 규정으로 제한됩니다. 독일의 경우 Verbraucherzentrale(2026년 7월 24일)는 인버터 교류 800W, 모듈 합계 2,000Wp를 제시합니다. 실제 출력은 모듈의 최대 출력보다 인버터 상한이 좌우하는 경우가 많습니다.
+- 베란다 태양광은 몇 년 만에 원금을 회수합니까?
+- 키트 가격, 전기요금, 발전량, 직접 소비 비율에 달려 있습니다. 2026년 12월 23일에 읽은 공개 수치에서 단순 투자회수 기간은 독일 약 2.5~4.2년(Verbraucherzentrale 입력값)에서 도쿄도 모델의 29.2~39.9년까지 차이가 납니다. 하나의 전 세계 수치 대신 위의 식과 계산기에 본인의 숫자를 넣어 보십시오.
+- 아니요. 구매 단가 대비 전력회사의 잉여 전력 매입 단가에 달려 있습니다. 도쿄도 연구에서 배터리를 더한 경우 남향 60°의 투자회수 기간은 29.2년에서 54.4년으로 길어졌습니다. 매입 단가가 소매 요금에 가깝다면 배터리는 비용만 늘리고 투자회수는 거의 개선하지 못합니다.
+- 이 가이드에 키트 가격이 없는 시장은 어디입니까?
+- 브라질, 멕시코, 걸프 지역입니다. PromptQuorum은 2026년 12월 23일에 BRL·MXN·AED 기준의 소형 플러그인 키트 가격을 검색했으나 찾지 못했습니다. 그래서 표의 가격은 독일, 스페인, 포르투갈, 미국, 일본, 한국만 실었고 각각 출처와 키트를 함께 적었습니다.
+- 아니요. 냉장고나 공유기처럼 항상 켜져 있는 기기의 기본 사용량에 맞추십시오. 베란다 태양광은 전력 소비가 큰 기기의 피크를 감당하도록 설계되지 않았습니다.
+- 수직 난간 설치는 경사 설치보다 발전량이 얼마나 적습니까?
+- 2026년 12월 23일에 읽은 출처는 고정된 비율이 아니라 차이를 보여 줍니다. 도쿄도 연구는 230W 모듈 1장에서 남향 90°는 연 245kWh, 남향 60°는 333kWh로 모델링했으며 약 26% 적습니다(PromptQuorum의 계산). Verbraucherzentrale의 수직 400W 모듈(약 280kWh, 즉 700kWh/kWp)은 경사 35°의 슈투트가르트 PVGIS 값 약 1,130kWh/kWp보다 크게 낮지만 방법이 다릅니다. 그늘과 베란다 깊이도 결과를 바꿉니다.
+- 직접 추정할 때 어떤 도구를 쓸 수 있습니까?
+- EU의 PVGIS와 NLR의 PVWatts는 주소, 경사, 방향별 발전량을 제공하고, HTW 베를린의 Stecker-Solar-Simulator와 co2online의 Balkonkraftwerk 계산기는 독일의 투자회수 기간을 추정합니다. 본인의 전기요금, 키트 가격, 직접 소비 비율을 넣고 도구를 두 가지 이상 비교하십시오.
+- [베란다 태양광은 본전을 뽑을 수 있을까?](/ko/balcony-solar/balcony-solar-payback-worth-it) — 직접 소비를 반영한 투자회수 계산 예시
+- [일본의 베란다 태양광](/ko/balcony-solar/balcony-solar-japan-status-2027) — 도쿄도 연구 자세히 보기
+- [한국의 베란다 태양광](/ko/balcony-solar/balcony-solar-south-korea) — 국가 계획, 보조금, 지자체 지원
+- [독일의 Balkonkraftwerk 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 출력 상한과 신고
+- [베란다 태양광 키트 추천](/ko/balcony-solar/best-balcony-solar-kits-2026) — 시장별 키트 비교
+- [베란다 태양광 설치 가이드](/ko/balcony-solar/balcony-solar-mounting-guide) — 난간, 벽, 바닥 설치
+- 베란다 태양광의 용량·발전량·투자회수 기간: 국가별 비교
+- 베란다 태양광의 용량, 발전량, 투자회수 기간을 정리했습니다. PVGIS와 도쿄도 연구의 발전량, 2026년 12월 23일에 읽은 키트 가격, 한국·독일·일본 계산 예시를 담았습니다.
+- 시스템 용량, 예상 발전량, 투자회수 기간을 가늠하려는 베란다 태양광 구매 검토자
+- Balkonkraftwerk: Größe, Ertrag und Amortisation je Land
+- Balkonkraftwerk Amortisation, Ertrag und Größe (2026)
+- Wie viel Leistung Sie brauchen, wie viel ein Modul bei Ihrem Klima und Ihrer Montage erzeugt und wann es sich bezahlt macht, sind drei getrennte Fragen. Dieser Ratgeber nennt Quellenwerte, gelesen am 23. Dezember 2026, und Rechenbeispiele; PromptQuorum hat nichts davon gemessen.
+- Balkonkraftwerk Größe, Ertrag, Amortisation: Ertragswerte aus PVGIS und Tokio-Studie, Kitpreise (gelesen am 23. Dezember 2026) und Beispiele für DE und JP.
+- Käufer eines Balkonkraftwerks, die Anlagengröße, Ertrag und Amortisationszeit abschätzen wollen
+- Balkonkraftwerk Wirtschaftlichkeit
+- **Der Ertrag hängt vom Standort ab: PVGIS für 1 kWp mit 35° Südausrichtung (20. November 2026) ergab in Stuttgart rund 1.130 kWh pro Jahr und in Nikosia rund 1.630 kWh.** Laut Verbraucherzentrale (24. Juli 2026) liefert ein senkrechtes 400-W-Modul etwa 280 kWh. PromptQuorum hat das nicht gemessen.
+- Wie viel Strom erzeugt mein Balkonkraftwerk, und wann hat es sich bezahlt gemacht?
+- Der Ertrag hängt von Sonneneinstrahlung, Neigung und Ausrichtung ab, und davon, wie viel Sie gleichzeitig selbst verbrauchen. In PVGIS-Rechnungen (1 kWp, 35° Neigung, Südausrichtung, 14 % Verluste, 20. November 2026) ergaben sich für Stuttgart rund 1.130 und für Nikosia rund 1.630 kWh pro Jahr. Die 
+- PVGIS (20. November 2026, 1 kWp, 35° Süd, 14 % Verluste): Stuttgart rund 1.130 kWh pro Jahr, Nikosia rund 1.630
+- Studie der Tokioter Stadtverwaltung: ein 230-W-Modul liefert 333 kWh pro Jahr bei 60° Süd und 245 kWh bei 90° Süd (Modellergebnisse)
+- Verbraucherzentrale (24. Juli 2026): ein senkrechtes 400-W-Modul liefert etwa 280 kWh pro Jahr, davon ersetzen etwa 200 kWh Strombezug
+- Kitpreise, gelesen am 23. Dezember 2026: Deutschland 200–300 € plus Montage, Spanien 899 € (400 W), Portugal 918,90 € inklusive Installation
+- PromptQuorum fand am 23. Dezember 2026 keinen Preis für ein kleines Steckerkit in BRL, MXN oder AED
+- Wie viel Leistung brauchen Sie?
+- Modulleistung und Wechselrichter-Grenze
+- Amortisationsbeispiele aus veröffentlichten Eingaben
+- Welche Eingaben für Ihre eigene Rechnung?
+- PVGIS-Referenzrechnungen (1 kWp, 35° Neigung, Südausrichtung, 14 % Verluste, 20. November 2026): Stuttgart rund 1.130 kWh pro Jahr, Nikosia rund 1.630, also etwa 44 % mehr auf Zypern. PVGIS war am 23. Dezember 2026 nicht erreichbar, daher wurden beide Rechnungen nicht wiederholt.
+- Eine senkrechte Geländermontage liefert weniger: Laut Verbraucherzentrale bringt ein senkrechtes 400-W-Modul an einem Südbalkon etwa 280 kWh pro Jahr, und die Tokioter Studie modelliert 245 kWh für ein 230-W-Modul bei 90° Süd gegenüber 333 kWh bei 60° Süd.
+- Kitpreise, gelesen am 23. Dezember 2026, weichen stark ab: 200–300 € plus Montage in Deutschland, 899 € für 400 W in Spanien, 918,90 € inklusive Installation in Portugal, ¥217.340 inklusive Installation in der Tokioter Studie. PromptQuorum fand keinen Preis für ein kleines Steckerkit in BRL, MXN ode
+- Die einfache Amortisationszeit (Kitpreis geteilt durch jährliche Ersparnis) reicht von etwa 2,5–4,2 Jahren in Deutschland (Eingaben der Verbraucherzentrale) bis zu 29,2–39,9 Jahren für nach Süden ausgerichtete Module in der Tokioter Studie; Kitpreis, Modulzahl und Tarif unterscheiden sich jeweils.
+- Modulleistung und Ausgangsleistung des Wechselrichters sind verschiedene Werte: Für Deutschland nennt die Verbraucherzentrale 800 W AC am Wechselrichter und 2.000 Wp Modulleistung.
+- In der Tokioter Studie erhöhte eine Batterie die Kosten auf ¥537.340 und die Amortisationszeit bei 60° Süd auf 54,4 Jahre (von 29,2); ob sich eine Batterie für Sie lohnt, hängt von Ihrer Einspeisevergütung und Ihrem Bezugspreis ab.
+- Wie viel Leistung brauchen Sie?
+- **Dimensionieren Sie Ihre Anlage nach der Grundlast, also nach Geräten, die den ganzen Tag laufen wie Kühlschrank, Router oder Standby-Elektronik, und nicht nach Ihrer Spitzenlast, denn ein Balkonkraftwerk ist nicht dafür gedacht, Großverbraucher bei Bedarf zu versorgen.** Die meisten Balkonanlagen 
+- Veröffentlichte Werte zeigen, wie wenig ein Modul ausgleicht. Laut Verbraucherzentrale (Seite mit Stand 24. Juli 2026, gelesen am 23. Dezember 2026) liefert ein senkrecht montiertes 400-W-Modul an einem verschattungsfreien Südbalkon etwa 280 kWh pro Jahr und senkt den Strombezug um etwa 200 kWh, run
+- Eine einfache Formel: jährliche Ersparnis = Ertrag je kWp × installierte kWp × Anteil Ihres Eigenverbrauchs × Ihr Preis je kWh, und einfache Amortisationszeit in Jahren = Kitpreis ÷ jährliche Ersparnis. Sie lässt Abzinsung, Modulalterung, Wechselrichtertausch und Tarifänderungen außer Acht.
+- Dimensionieren Sie ein Balkonkraftwerk nach Ihrer Grundlast, nicht nach Ihrem Spitzenbedarf.
+- Überlegen Sie, was bei Ihnen ständig Strom zieht, etwa Kühlschrank, Router und Standby-Geräte: Genau das kann ein Balkonkraftwerk realistisch ausgleichen.
+- **Der Solarertrag, also der Strom, den eine installierte Leistung über ein Jahr erzeugt, hängt von Breitengrad, Klima, Neigung und Ausrichtung ab; die Tabelle nennt daher die von PromptQuorum gelesenen Ertragswerte mit ihrer jeweiligen Methode, die auf unterschiedlichen Werkzeugen und Annahmen beruh
+- Das [PVGIS-Werkzeug](https://re.jrc.ec.europa.eu/pvg_tools/en/) der EU (Strahlungsdaten PVGIS-SARAH3, 14 % Systemverluste, Horizontverschattung berücksichtigt) ergab bei einem Lauf durch PromptQuorum am 20. November 2026 etwa 1.130 kWh/kWp für Stuttgart und etwa 1.630 für Nikosia bei 35° Südausricht
+- Die Studie der Tokioter Stadtverwaltung leitet den Ertrag aus NEDO-Strahlungsdaten mit einem Modulwirkungsgrad von 20,76 % und einem Wechselrichterwirkungsgrad von 96,5 % ab und nennt keinen weiteren Verlustfaktor; ihre Werte je kWp sind daher nicht mit PVGIS-Rechnungen vergleichbar, die 14 % Verlus
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20. November 2026
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20. November 2026
+- Senkrecht, 400-W-Modul, Süd
+- ≈ 280 kWh pro Jahr (700/kWp)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 333 kWh pro Jahr (≈ 1.448/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 245 kWh pro Jahr (≈ 1.065/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 30–60 kWh pro Monat (Presse)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh pro Monat (Presse)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- Werte je kWp für einzelne Module sind Rechnungen von PromptQuorum (kWh des Moduls ÷ kWp des Moduls). Die Werte für Korea und die USA sind in der Presse berichtete Schätzungen, keine Berechnungen von PromptQuorum.
+- Modulleistung und Wechselrichter-Grenze
+- **Die Nennleistung Ihres Moduls und die Ausgangsgrenze Ihres Mikrowechselrichters sind zwei getrennte Werte, und meist bestimmt die Grenze des Wechselrichters, oft an die örtliche Leistungsobergrenze gekoppelt, wie viel Leistung an Ihrer Steckdose ankommt, nicht die Spitzenleistung des Moduls.** Ein
+- Für Deutschland nennt die Verbraucherzentrale (24. Juli 2026) höchstens 800 W AC am Wechselrichter und 2.000 Wp angeschlossene Module und sagt, dass eine Schuko-Steckdose für Geräte mit bis zu 960 W Modulleistung vorgesehen ist. Die Grenzen unterscheiden sich je Land; siehe die [deutschen Regeln](/d
+- Welchen Mikrowechselrichter Sie wählen, betrifft mehr als die Leistung: Er entscheidet, ob Ihre Erzeugungs- und Amortisationsdaten im eigenen Netzwerk bleiben oder standardmäßig über die Cloud des Herstellers laufen. Wenn Sie ohnehin Ausgangsgrenzen vergleichen, kostet es nichts extra, auch die Unte
+- **Kitpreise unterscheiden sich je Markt und nach Lieferumfang (Montage, Installation, Mikrowechselrichter); die Tabelle nennt daher jeden Preis mit Kit und Quelle, gelesen von PromptQuorum am 23. Dezember 2026; Preise ändern sich oft, und PromptQuorum hat keines dieser Kits gekauft oder getestet.**
+- 2 Standardmodule, Selbstbau-Kit
+- 200–300 €, Montage +50–100 €/Modul
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- 800-W-Kit, 4 Module, installiert
+- 1.100 € (als ausverkauft angezeigt)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- 300-Wp-Kit, 2 Module, installiert
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- 180-W- oder 360-W-Kit, Mitgliederpreis
+- [bright-saver.com](https://www.bright-saver.com/)
+- Ein 230-W-Modul (Studienmodell)
+- ¥217.340 installiert (Studie)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 500-W-Anlage (Programm Mokpo)
+- ₩1.000.000, Zuschuss bis ₩800.000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- Brasilien, Mexiko, Golfregion
+- Keines gefunden am 23. Dezember 2026
+- In der Tokioter Studie sind ¥217.340 die für ihr Modell angenommenen Installationskosten; ihre Marktübersicht nennt deutsche Stecker-Sets mit etwa ¥48.000–69.000 und britische und US-Sets mit etwa ¥95.000–175.000. PromptQuorum suchte am 23. Dezember 2026 nach einem Preis für ein kleines Steckerkit i
+- Amortisationsbeispiele aus veröffentlichten Eingaben
+- **Die einfache Amortisationszeit ist der Kitpreis geteilt durch die jährliche Ersparnis; die Beispiele unten verwenden Eingaben der in der Tabelle genannten Quellen, und die Ergebnisse reichen von etwa 2,5 Jahren in Deutschland bis zu etwa 40 Jahren im Tokioter Modell.**
+- Die Tokioter Ersparnis ergibt etwa ¥29,8 je selbst genutzter kWh (¥5.453 ÷ 183 kWh, Rechnung von PromptQuorum). Der japanische Verband für fairen Wettbewerb bei Haushaltselektrogeräten (Japan Fair Trade Council for Home Electrical Appliances) nennt ¥31 je kWh inklusive Steuer als Richtwert (überarbe
+- ≈ 120 € (400 kWh bei 30 ct)
+- Kit 300–500 €; Verbraucherzentrale
+- 230 W, ¥217.340; Tokioter Studie
+- 230 W, ¥217.340; Tokioter Studie
+- Mokpo, Südkorea (Zuschuss)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩200.000 Eigenanteil, 500 W
+- Mokpo, Südkorea (ohne Zuschuss)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩1.000.000 Gesamtkosten, 500 W
+- $300 pro Jahr (Beispiel EnergySage)
+- Kit $500–1.500; EnergySage
+- Die einfache Amortisation lässt Abzinsung, Modulalterung, Wechselrichtertausch und Tarifänderungen außer Acht. Die koreanischen Werte sind in der Presse berichtete Programmwerte (Mokpo, 11. September 2026; edaily, 19. Mai 2026); das Ergebnis ohne Zuschuss ist eine Rechnung von PromptQuorum. Die US-Z
+- **Die Amortisation ist der Systempreis geteilt durch den jährlichen Wert des verdrängten Stroms; nach dem Kitpreis zählen daher Ihr Ertrag und Ihr Strompreis.** Referenzwerte, gelesen am 23. Dezember 2026: Der deutsche Haushaltsdurchschnitt lag laut [BDEW-Strompreisanalyse im bisherigen Jahresverlau
+- Rechnen Sie beim Ertrag mit einem Rechner für Ihre eigene Adresse, Neigung und Ausrichtung, bevor Sie sich auf einen Länderdurchschnitt verlassen: Das [PVGIS-Werkzeug](https://re.jrc.ec.europa.eu/pvg_tools/en/) der EU und der [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)-Rechner der NL
+- **Eine Batterie verbessert die Wirtschaftlichkeit vor allem dann, wenn Ihr Versorger für eingespeisten Überschuss deutlich weniger zahlt, als er für Bezugsstrom verlangt; eine allgemeingültige Schwelle gibt es nicht, vergleichen Sie also Ihren Bezugspreis mit Ihrer Einspeisevergütung.** Ohne Batteri
+- In der Studie der Tokioter Stadtverwaltung erhöhte eine Batterie für ein 230-W-Modul die Installationskosten von ¥217.340 auf ¥537.340 und die einfache Amortisationszeit bei 60° Süd von 29,2 auf 54,4 Jahre (bei 90° Süd von 39,9 auf 73,6 Jahre). Das ist ein Modell mit eigenen Preis- und Tarifannahmen
+- Wie viel mehr Solarertrag liefert ein sonniges Klima im Vergleich zu Deutschland?
+- In den PVGIS-Rechnungen, die PromptQuorum am 20. November 2026 durchführte (1 kWp, 35° Neigung, Südausrichtung, 14 % Verluste, PVGIS-SARAH3-Daten), ergab Nikosia auf Zypern etwa 1.630 kWh/kWp pro Jahr gegenüber etwa 1.130 kWh/kWp bei Stuttgart, also etwa 44 % mehr. Eine senkrechte Geländermontage li
+- Gibt es Ertragsdaten für jedes Land in diesem Ratgeber?
+- Nein. Am 23. Dezember 2026 hatte PromptQuorum Ertragswerte für Deutschland und Zypern (PVGIS), Japan (Tokioter Studie) und, als in der Presse berichtete Schätzungen, für Südkorea und die USA gelesen; für Spanien, Portugal, Brasilien, Mexiko und die Golfregion las es keine. Eine einzelne Stadt ist ke
+- Was ist der Unterschied zwischen Modulleistung und Wechselrichter-Grenze?
+- Die Modulleistung ist das, was das Modul unter Idealbedingungen erzeugen kann; die Wechselrichter-Grenze ist das, was an Ihre Steckdose gelangen darf, oft durch örtliche Regeln begrenzt. Für Deutschland nennt die Verbraucherzentrale (24. Juli 2026) 800 W AC am Wechselrichter und 2.000 Wp Module. Die
+- Wie lange dauert es, bis sich ein Balkonkraftwerk bezahlt macht?
+- Das hängt von Kitpreis, Tarif, Ertrag und Ihrem Eigenverbrauch ab. In den veröffentlichten Eingaben, gelesen am 23. Dezember 2026, reicht die einfache Amortisationszeit von etwa 2,5–4,2 Jahren in Deutschland (Eingaben der Verbraucherzentrale) bis zu 29,2–39,9 Jahren in einem Modell der Tokioter Stad
+- Verbessert eine Batterie immer die Amortisation?
+- Nein. Das hängt von der Einspeisevergütung Ihres Versorgers im Verhältnis zu Ihrem Bezugspreis ab. In der Studie der Tokioter Stadtverwaltung erhöhte der Batteriefall die Amortisationszeit bei 60° Süd von 29,2 auf 54,4 Jahre. Wenn Ihr Versorger Einspeisung nahe dem vollen Endkundenpreis vergütet, er
+- Für welche Märkte nennt dieser Ratgeber keinen Kitpreis?
+- Für Brasilien, Mexiko und die Golfregion. PromptQuorum suchte am 23. Dezember 2026 nach einem Preis für ein kleines Steckerkit in BRL, MXN und AED und fand keinen; die Tabelle nennt deshalb Preise nur für Deutschland, Spanien, Portugal, die USA, Japan und Südkorea, jeweils mit Quelle und Kit.
+- Sollte ich meine Anlage nach dem Spitzenverbrauch auslegen?
+- Nein. Legen Sie sie nach Ihrer Grundlast aus (dauerhaft laufende Geräte wie Kühlschrank oder Router), denn ein Balkonkraftwerk ist nicht dafür gedacht, die Spitzen von Großverbrauchern zu decken.
+- Wie viel weniger liefert eine senkrechte Geländermontage im Vergleich zu einer geneigten?
+- Die am 23. Dezember 2026 gelesenen Quellen zeigen eine Lücke, aber keinen festen Prozentsatz. Die Tokioter Studie modelliert 245 kWh pro Jahr für ein 230-W-Modul bei 90° Süd gegenüber 333 kWh bei 60° Süd, etwa 26 % weniger (Rechnung von PromptQuorum). Das senkrechte 400-W-Modul der Verbraucherzentra
+- Welche Werkzeuge kann ich für meine eigene Schätzung nutzen?
+- Das PVGIS der EU und der PVWatts-Rechner der NLR liefern den Ertrag für Ihre Adresse, Neigung und Ausrichtung, und der Stecker-Solar-Simulator der HTW Berlin sowie der Balkonkraftwerk-Rechner von co2online schätzen die Amortisation für Deutschland. Geben Sie Ihren eigenen Tarif, Kitpreis und Eigenve
+- [Lohnt sich ein Balkonkraftwerk?](/de/balcony-solar/balcony-solar-payback-worth-it) — ein durchgerechnetes Amortisationsbeispiel mit Eigenverbrauch
+- [Balkonkraftwerk in Japan](/de/balcony-solar/balcony-solar-japan-status-2027) — die Tokioter Studie im Detail
+- [Balkonkraftwerk in Südkorea](/de/balcony-solar/balcony-solar-south-korea) — nationaler Plan, Zuschuss und lokale Förderungen
+- [Balkonkraftwerk-Regeln in Deutschland](/de/balcony-solar/balkonkraftwerk-germany-rules) — Leistungsgrenzen und Anmeldung
+- [Die besten Balkonkraftwerk-Kits](/de/balcony-solar/best-balcony-solar-kits-2026) — Kit-Vergleich nach Markt
+- [Montageratgeber für Balkonkraftwerke](/de/balcony-solar/balcony-solar-mounting-guide) — Geländer, Wand und Boden
+- Balkonkraftwerk: Größe, Ertrag und Amortisation je Land
+- Balkonkraftwerk Größe, Ertrag, Amortisation: Ertragswerte aus PVGIS und Tokio-Studie, Kitpreise (gelesen am 23. Dezember 2026) und Beispiele für DE und JP.
+- Käufer eines Balkonkraftwerks, die Anlagengröße, Ertrag und Amortisationszeit abschätzen wollen
+
+## 2026-12-23 (vs origin/main)
+- Balcony Solar Sizing, Yield & Payback by Country (2026)
+- How much power you need, how much a panel produces with your climate and mounting, and how long it takes to pay for itself are three separate questions. This guide gives sourced inputs read on 23 December 2026 and worked examples; PromptQuorum did not measure any of them.
+- Balcony solar sizing, yield and payback: yield examples (PVGIS, Tokyo study), kit prices read on 23 December 2026 and payback examples for DE, JP, KR.
+- **Yield depends on place: PVGIS (1 kWp facing south at 35°, 20 November 2026) gave about 1,130 kWh a year in Stuttgart and 1,630 kWh in Nicosia.** Verbraucherzentrale (24 July 2026) puts a vertical 400 W module at about 280 kWh. PromptQuorum did not measure these.
+- How much power will my balcony solar system produce, and when does it pay for itself?
+- Output depends on local sunshine, tilt and direction, and on how much of it you use while it is produced. In PVGIS runs (1 kWp, 35° tilt, facing south, 14% losses, 20 November 2026), Stuttgart gave about 1,130 kWh a year and Nicosia about 1,630. Simple payback is kit cost divided by yearly savings: 
+- PVGIS (20 November 2026, 1 kWp, 35° south, 14% losses): Stuttgart about 1,130 kWh a year, Nicosia about 1,630
+- Tokyo Metropolitan Government study: one 230 W module yields 333 kWh a year at 60° south and 245 kWh at 90° south (model results)
+- Verbraucherzentrale (24 July 2026): a vertical 400 W module yields about 280 kWh a year, about 200 kWh of it replaces purchased power
+- Kit prices read on 23 December 2026: Germany €200–300 plus mounting, Spain €899 (400 W), Portugal €918.90 installed
+- PromptQuorum found no small plug-in kit price in BRL, MXN or AED on 23 December 2026
+- Payback Examples From Published Inputs
+- PVGIS reference runs (1 kWp, 35° tilt, facing south, 14% losses, 20 November 2026): Stuttgart about 1,130 kWh a year, Nicosia about 1,630, roughly 44% more in Cyprus. PVGIS was unavailable on 23 December 2026, so these two runs were not repeated.
+- A vertical railing mount yields less: Verbraucherzentrale gives about 280 kWh a year for a vertical 400 W module on a south balcony, and the Tokyo Metropolitan Government study models 245 kWh for one 230 W module at 90° south against 333 kWh at 60° south.
+- Kit prices read on 23 December 2026 differ widely: €200–300 plus mounting in Germany, €899 for 400 W in Spain, €918.90 installed in Portugal, ¥217,340 installed in the Tokyo study. PromptQuorum found no small plug-in kit price in BRL, MXN or AED.
+- Simple payback (kit cost divided by yearly savings) spans about 2.5–4.2 years in Germany (Verbraucherzentrale inputs) to 29.2–39.9 years for south-facing modules in the Tokyo study; kit price, module count and tariff all differ.
+- Panel wattage and inverter output limit are different numbers: for Germany, Verbraucherzentrale lists 800 W AC at the inverter and 2,000 Wp of modules.
+- In the Tokyo study a battery raised the cost to ¥537,340 and the payback to 54.4 years (from 29.2) at 60° south; whether a battery helps you depends on your export credit and import price.
+- **Size your system to your baseline continuous electricity use — devices that run all day, like a refrigerator, router or standby electronics — rather than your peak use, because balcony solar is not designed to power high-draw appliances on demand.** Most balcony systems fall in a similar wattage c
+- Published figures show how little one module offsets. According to Verbraucherzentrale (page dated 24 July 2026, read on 23 December 2026), a 400 W module mounted vertically on a shade-free south balcony delivers about 280 kWh a year and reduces purchased electricity by about 200 kWh, roughly 71% of
+- A simple sizing formula: yearly savings = yield per kWp × kWp installed × share you use yourself × your price per kWh, and simple payback in years = kit cost ÷ yearly savings. It ignores discounting, panel ageing, inverter replacement and tariff changes.
+- Think about what is always drawing power in your home — the fridge, the router, standby devices — that is what a balcony system realistically offsets.
+- **Solar yield, the electricity a given installed capacity produces over a year, changes with latitude, climate, tilt and direction, so the table lists the yield figures PromptQuorum read, each with its method; they come from different tools and assumptions and are not directly comparable.** None of 
+- The EU\'s [PVGIS tool](https://re.jrc.ec.europa.eu/pvg_tools/en/) (PVGIS-SARAH3 radiation data, 14% system losses, horizon shading included) gave about 1,130 kWh/kWp for Stuttgart and about 1,630 for Nicosia at 35° facing south when PromptQuorum ran it on 20 November 2026. On 23 December 2026 the JR
+- The Tokyo Metropolitan Government study derives yield from NEDO radiation data with a module efficiency of 20.76% and an inverter efficiency of 96.5% and lists no further loss factor, so its per-kWp values are not comparable with PVGIS runs that include 14% losses. PromptQuorum read no yield figure 
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 November 2026
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 November 2026
+- Vertical, 400 W module, south
+- ≈ 280 kWh a year (700/kWp)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 60° south, one 230 W module
+- 333 kWh a year (≈ 1,448/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 90° south, one 230 W module
+- 245 kWh a year (≈ 1,065/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Balcony, 300–500 W modules
+- 30–60 kWh a month (press)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh a month (press)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- Per-kWp values for single modules are PromptQuorum arithmetic (module kWh ÷ module kWp). Korean and US values are press-reported estimates, not calculations by PromptQuorum.
+- **Your panel\'s rated wattage and your micro-inverter\'s output limit are two separate numbers, and the inverter\'s limit — often tied to your local regulatory power cap — is usually what governs how much power reaches your outlet, not the panel\'s peak rating.** A panel can be rated higher than you
+- For Germany, Verbraucherzentrale (24 July 2026) lists a maximum of 800 W AC at the inverter and 2,000 Wp of connected modules, and says a standard Schuko plug is for devices with up to 960 W of module power. Limits differ by country; see the [German rules](/balcony-solar/balkonkraftwerk-germany-rule
+- Which micro-inverter you choose affects more than wattage, too — it determines whether your production and payback data stay on your own network or route through the manufacturer\'s cloud by default. If you are already comparing inverter output limits, it costs nothing extra to also check local-API 
+- **Kit prices differ by market and by what is included (mounting, installation, microinverter), so the table lists each price with its kit and source, read by PromptQuorum on 23 December 2026; prices change often and PromptQuorum did not buy or test any of these kits.**
+- 2 standard modules, DIY kit
+- €200–300, mounting +€50–100/module
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- 800 W kit, 4 panels, installed
+- €1,100 (shown as sold out)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- 300 Wp kit, 2 panels, installed
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- 180 W or 360 W kit, member price
+- [bright-saver.com](https://www.bright-saver.com/)
+- One 230 W module (study model)
+- ¥217,340 installed (study)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 500 W system (Mokpo programme)
+- ₩1,000,000, grant up to ₩800,000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- None found on 23 December 2026
+- In the Tokyo study, ¥217,340 is the installed cost assumed for its model, and its market survey lists German plug-in sets at about ¥48,000–69,000 and UK and US sets at about ¥95,000–175,000. PromptQuorum searched for a small plug-in kit price in BRL, MXN and AED on 23 December 2026 and found none. P
+- Payback Examples From Published Inputs
+- **Simple payback is kit cost divided by yearly savings; the examples below use inputs published by the sources named in the table, and the results span about 2.5 years in Germany to about 40 years in the Tokyo model.**
+- The Tokyo yearly savings work out at about ¥29.8 per self-used kWh (¥5,453 ÷ 183 kWh, PromptQuorum arithmetic). The Japan Fair Trade Council for Home Electrical Appliances gives ¥31 per kWh including tax as its electricity rate guide (revised 22 July 2022, read on 23 December 2026). Verbraucherzentr
+- ≈ €120 (400 kWh at 30 ct)
+- €300–500 kit; Verbraucherzentrale
+- 230 W, ¥217,340; Tokyo study
+- 230 W, ¥217,340; Tokyo study
+- ≈ ₩120,000 (₩10,000 × 12)
+- ₩200,000 owner share, 500 W
+- Mokpo, S. Korea (no grant)
+- ≈ ₩120,000 (₩10,000 × 12)
+- ₩1,000,000 full cost, 500 W
+- $300 a year (EnergySage example)
+- $500–1,500 kit; EnergySage
+- Simple payback ignores discounting, panel ageing, inverter replacement and tariff changes. Korean values are press-reported programme figures (Mokpo, 11 September 2026; edaily, 19 May 2026), and the result without a grant is PromptQuorum arithmetic. The US row repeats EnergySage\'s own example.
+- **Payback is system cost divided by the yearly value of the electricity it displaces, so after the kit price the two inputs that matter are your yield and your electricity price.** Reference points read on 23 December 2026: Germany\'s household average was [37.3 ct/kWh for 2026 so far in BDEW\'s aut
+- On the yield side, run a calculator for your own address, tilt and direction before relying on any country average: the EU\'s [PVGIS tool](https://re.jrc.ec.europa.eu/pvg_tools/en/) and the NLR [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/) calculator give yield per kWp, and the [Stecke
+- In the Tokyo Metropolitan Government study, adding a battery to one 230 W module raised the installed cost from ¥217,340 to ¥537,340 and the simple payback from 29.2 to 54.4 years at 60° south (39.9 to 73.6 years at 90° south). That is one model with its own price and tariff assumptions; see [do you
+- In the PVGIS runs PromptQuorum made on 20 November 2026 (1 kWp, 35° tilt, facing south, 14% losses, PVGIS-SARAH3 data), Nicosia in Cyprus gave about 1,630 kWh/kWp per year against about 1,130 kWh/kWp near Stuttgart, roughly 44% more. A vertical railing mount yields less at both sites, so treat this 
+- No. On 23 December 2026 PromptQuorum had read yield figures for Germany and Cyprus (PVGIS), Japan (the Tokyo study) and, as press-reported estimates, South Korea and the United States; it read none for Spain, Portugal, Brazil, Mexico or the Gulf region. A single city is not a country average, so run
+- What is the difference between panel wattage and inverter limit?
+- Panel wattage is what the panel can generate under ideal conditions; the inverter limit is what is allowed to reach your outlet, often capped by local rules. For Germany, Verbraucherzentrale (24 July 2026) lists 800 W AC at the inverter and 2,000 Wp of modules. The inverter limit usually governs rea
+- It depends on kit price, tariff, yield and how much you use yourself. In the published inputs read on 23 December 2026, simple payback spans about 2.5–4.2 years in Germany (Verbraucherzentrale inputs) to 29.2–39.9 years in a Tokyo Metropolitan Government model. Use the formula and calculators above 
+- No. It depends on your utility\'s export credit relative to your import price. In the Tokyo Metropolitan Government study, the battery case raised the payback from 29.2 to 54.4 years at 60° south. If your utility credits exports close to the full retail rate, a battery adds cost without meaningfully
+- Which markets have no kit price in this guide?
+- Brazil, Mexico and the Gulf region. PromptQuorum searched for a small plug-in kit price in BRL, MXN and AED on 23 December 2026 and found none, so the table lists prices only for Germany, Spain, Portugal, the United States, Japan and South Korea, each with its source and kit.
+- How much less does a vertical railing mount yield than a tilted mount?
+- The sources read on 23 December 2026 show a gap, not one fixed percentage. The Tokyo Metropolitan Government study models 245 kWh a year for one 230 W module at 90° south against 333 kWh at 60° south, about 26% less (PromptQuorum arithmetic). Verbraucherzentrale\'s vertical 400 W module (about 280 k
+- Which tools can I use for my own estimate?
+- The EU\'s PVGIS and the NLR PVWatts calculator give yield for your address, tilt and direction, and the HTW Berlin Stecker-Solar-Simulator and the co2online Balkonkraftwerk calculator estimate payback for Germany. Enter your own tariff, kit price and share of self-used power, and compare more than o
+- [Is balcony solar worth it?](/balcony-solar/balcony-solar-payback-worth-it) — a worked payback example with self-consumption
+- [Balcony solar in Japan](/balcony-solar/balcony-solar-japan-status-2027) — the Tokyo study in detail
+- [Balcony solar in South Korea](/balcony-solar/balcony-solar-south-korea) — national plan, grant and local subsidies
+- [Balkonkraftwerk rules in Germany](/balcony-solar/balkonkraftwerk-germany-rules) — power limits and registration
+- [Best balcony solar kits](/balcony-solar/best-balcony-solar-kits-2026) — kit comparison by market
+- [Balcony solar mounting guide](/balcony-solar/balcony-solar-mounting-guide) — railing, wall and floor options
+- Balcony solar sizing, yield and payback: yield examples (PVGIS, Tokyo study), kit prices read on 23 December 2026 and payback examples for DE, JP, KR.
+- Energía solar de balcón: tamaño, rendimiento y amortización por país
+- Solar de balcón: amortización y rendimiento por país
+- Cuánta potencia necesitas, cuánto produce un panel con tu clima y tu montaje, y en cuánto tiempo se paga son tres preguntas distintas. Esta guía reúne datos con fuente, leídos el 23 de diciembre de 2026, y ejemplos de cálculo; PromptQuorum no midió estos valores.
+- Amortización solar de balcón: rendimientos con fuente (PVGIS, Tokio), precios de kits leídos el 23 de diciembre de 2026 y ejemplos de Alemania y Japón.
+- amortización placas solares balcón
+- amortización placas solares balcón
+- kit solar balcón rendimiento
+- cuánto produce un panel solar de balcón
+- **El rendimiento depende del lugar: PVGIS (1 kWp al sur, 20 de noviembre de 2026) dio unos 1.130 kWh al año en Stuttgart y 1.630 kWh en Nicosia.** Verbraucherzentrale (24 de julio de 2026): un módulo vertical de 400 W, unos 280 kWh. PromptQuorum no lo midió.
+- ¿Cuánto producirá mi sistema solar de balcón y cuándo se amortiza?
+- La producción depende del sol local, de la inclinación y de la orientación, y de cuánto consumes mientras se produce. En cálculos de PVGIS (1 kWp, inclinación de 35°, orientación sur, 14 % de pérdidas, 20 de noviembre de 2026), Stuttgart dio unos 1.130 kWh al año y Nicosia unos 1.630. La amortizació
+- PVGIS (20 de noviembre de 2026, 1 kWp, 35° sur, 14 % de pérdidas): Stuttgart unos 1.130 kWh al año, Nicosia unos 1.630
+- Estudio del Gobierno Metropolitano de Tokio: un módulo de 230 W rinde 333 kWh al año a 60° sur y 245 kWh a 90° sur (resultados de modelo)
+- Verbraucherzentrale (24 de julio de 2026): un módulo vertical de 400 W rinde unos 280 kWh al año, de los cuales unos 200 kWh sustituyen electricidad comprada
+- Precios de kits leídos el 23 de diciembre de 2026: Alemania 200–300 € más montaje, España 899 € (400 W), Portugal 918,90 € con instalación
+- PromptQuorum buscó el 23 de diciembre de 2026 el precio de un kit enchufable pequeño en BRL, MXN y AED y no halló resultados
+- ¿Cuánta potencia necesitas?
+- Rendimiento según el lugar
+- Potencia del panel y límite del inversor
+- Precios de kits por mercado
+- Ejemplos de amortización con datos publicados
+- ¿Qué datos usar para tu propio cálculo?
+- Cálculos de referencia de PVGIS (1 kWp, inclinación de 35°, orientación sur, 14 % de pérdidas, 20 de noviembre de 2026): Stuttgart unos 1.130 kWh al año, Nicosia unos 1.630, es decir, un 44 % más en Chipre. PVGIS no estaba disponible el 23 de diciembre de 2026, así que estos dos cálculos no se repit
+- Un montaje vertical en la barandilla rinde menos: según la Verbraucherzentrale, un módulo vertical de 400 W en un balcón orientado al sur rinde unos 280 kWh al año, y el estudio de Tokio modela 245 kWh para un módulo de 230 W a 90° sur frente a 333 kWh a 60° sur.
+- Los precios de kits leídos el 23 de diciembre de 2026 varían mucho: 200–300 € más montaje en Alemania, 899 € por 400 W en España, 918,90 € con instalación en Portugal, ¥217.340 con instalación en el estudio de Tokio. PromptQuorum buscó precios de kits enchufables pequeños en BRL, MXN y AED y no hall
+- La amortización simple (precio del kit dividido entre el ahorro anual) va desde unos 2,5–4,2 años en Alemania (datos de la Verbraucherzentrale) hasta 29,2–39,9 años para módulos orientados al sur en el estudio de Tokio; el precio del kit, el número de módulos y la tarifa difieren en cada caso.
+- La potencia del panel y el límite de salida del inversor son valores distintos: para Alemania, la Verbraucherzentrale indica 800 W de CA en el inversor y 2.000 Wp de módulos.
+- En el estudio de Tokio, una batería elevó el coste a ¥537.340 y la amortización a 54,4 años (desde 29,2) a 60° sur; que una batería te convenga depende de lo que te compensen por el excedente y de tu precio de compra.
+- ¿Cuánta potencia necesitas?
+- **Dimensiona tu sistema según tu consumo continuo de base, es decir, los aparatos que funcionan todo el día como la nevera, el router o los equipos en espera, y no según tu consumo máximo, porque un sistema solar de balcón no está pensado para alimentar a demanda aparatos de mucho consumo.** La mayo
+- Las cifras publicadas muestran lo poco que compensa un solo módulo. Según la Verbraucherzentrale (página con fecha del 24 de julio de 2026, leída el 23 de diciembre de 2026), un módulo de 400 W montado en vertical en un balcón orientado al sur y sin sombras rinde unos 280 kWh al año y reduce la elec
+- Una fórmula sencilla: ahorro anual = rendimiento por kWp × kWp instalados × parte que consumes tú mismo × tu precio por kWh, y amortización simple en años = precio del kit ÷ ahorro anual. No tiene en cuenta el descuento financiero, el envejecimiento de los paneles, la sustitución del inversor ni los
+- Dimensiona un sistema solar de balcón según tu consumo continuo de base, no según tu consumo máximo.
+- Piensa en lo que consume siempre en tu casa, como la nevera, el router y los aparatos en espera: eso es lo que un sistema de balcón puede compensar de forma realista.
+- Rendimiento según el lugar
+- **El rendimiento solar, es decir, la electricidad que produce una potencia instalada a lo largo de un año, cambia con la latitud, el clima, la inclinación y la orientación; por eso la tabla recoge los valores de rendimiento que PromptQuorum leyó, cada uno con su método, procedentes de herramientas y
+- La [herramienta PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) de la UE (datos de radiación PVGIS-SARAH3, 14 % de pérdidas del sistema, sombreado del horizonte incluido) dio unos 1.130 kWh/kWp para Stuttgart y unos 1.630 para Nicosia a 35° orientados al sur cuando PromptQuorum la usó el 20 de nov
+- El estudio del Gobierno Metropolitano de Tokio obtiene el rendimiento de datos de radiación de NEDO con una eficiencia del módulo del 20,76 % y del inversor del 96,5 %, sin ningún otro factor de pérdidas; por eso sus valores por kWp no son comparables con los cálculos de PVGIS, que incluyen un 14 % 
+- 35° sur, 14 % de pérdidas
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 de noviembre de 2026
+- 35° sur, 14 % de pérdidas
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 de noviembre de 2026
+- Vertical, módulo de 400 W, sur
+- ≈ 280 kWh al año (700/kWp)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 60° sur, un módulo de 230 W
+- 333 kWh al año (≈ 1.448/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 90° sur, un módulo de 230 W
+- 245 kWh al año (≈ 1.065/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Balcón, módulos de 300–500 W
+- 30–60 kWh al mes (prensa)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh al mes (prensa)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- Los valores por kWp de módulos individuales son cálculos de PromptQuorum (kWh del módulo ÷ kWp del módulo). Los valores de Corea y Estados Unidos son estimaciones publicadas en prensa, no cálculos de PromptQuorum.
+- Potencia del panel y límite del inversor
+- **La potencia nominal de tu panel y el límite de salida de tu microinversor son dos valores distintos, y normalmente el límite del inversor, a menudo ligado al tope de potencia que fija la normativa local, es lo que determina cuánta potencia llega a tu enchufe, no la potencia máxima del panel.** Un 
+- Para Alemania, la Verbraucherzentrale (24 de julio de 2026) indica un máximo de 800 W de CA en el inversor y 2.000 Wp de módulos conectados, y señala que un enchufe Schuko estándar es para equipos con hasta 960 W de potencia de módulos. Los límites varían según el país; consulta las [normas alemanas
+- Elegir microinversor afecta a más que la potencia: determina si tus datos de producción y amortización se quedan en tu propia red o pasan por defecto por la nube del fabricante. Si ya estás comparando límites de salida, comprobar además si admite una API local no cuesta nada; consulta [usar energía 
+- Precios de kits por mercado
+- **Los precios de los kits varían según el mercado y lo que incluyen (montaje, instalación, microinversor); por eso la tabla indica cada precio con su kit y su fuente, leídos por PromptQuorum el 23 de diciembre de 2026; los precios cambian con frecuencia y PromptQuorum no compró estos kits ni los pro
+- 2 módulos estándar, kit de bricolaje
+- 200–300 €, montaje +50–100 €/módulo
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- Kit de 800 W, 4 paneles, instalado
+- 1.100 € (mostrado como agotado)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- Kit de 300 Wp, 2 paneles, instalado
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- Kit de 180 W o 360 W, precio de socio
+- Desde $299 (título de la página)
+- [bright-saver.com](https://www.bright-saver.com/)
+- Un módulo de 230 W (modelo del estudio)
+- ¥217.340 instalado (estudio)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Sistema de 500 W (programa de Mokpo)
+- ₩1.000.000, ayuda de hasta ₩800.000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- Sin resultados el 23 de diciembre de 2026
+- En el estudio de Tokio, ¥217.340 es el coste instalado supuesto para su modelo, y su estudio de mercado indica kits enchufables alemanes de unos ¥48.000–69.000 y kits británicos y estadounidenses de unos ¥95.000–175.000. PromptQuorum buscó el 23 de diciembre de 2026 un precio de kit enchufable peque
+- Ejemplos de amortización con datos publicados
+- **La amortización simple es el precio del kit dividido entre el ahorro anual; los ejemplos siguientes usan datos publicados por las fuentes citadas en la tabla, y los resultados van desde unos 2,5 años en Alemania hasta unos 40 años en el modelo de Tokio.**
+- El ahorro anual de Tokio equivale a unos ¥29,8 por kWh autoconsumido (¥5.453 ÷ 183 kWh, cálculo de PromptQuorum). El Japan Fair Trade Council for Home Electrical Appliances indica ¥31 por kWh con impuestos incluidos como tarifa orientativa (revisada el 22 de julio de 2022, leída el 23 de diciembre d
+- ≈ 120 € (400 kWh a 30 ct)
+- Kit 300–500 €; Verbraucherzentrale
+- 230 W, ¥217.340; estudio de Tokio
+- 230 W, ¥217.340; estudio de Tokio
+- Mokpo, Corea del Sur (con ayuda)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩200.000 a cargo del usuario, 500 W
+- Mokpo, Corea del Sur (sin ayuda)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩1.000.000 de coste total, 500 W
+- $300 al año (ejemplo de EnergySage)
+- Kit $500–1.500; EnergySage
+- La amortización simple no tiene en cuenta el descuento financiero, el envejecimiento de los paneles, la sustitución del inversor ni los cambios de tarifa. Los valores coreanos son cifras de programa publicadas en prensa (Mokpo, 11 de septiembre de 2026; edaily, 19 de mayo de 2026), y el resultado si
+- ¿Qué datos conviene usar para tu propio cálculo de amortización?
+- **La amortización es el coste del sistema dividido entre el valor anual de la electricidad que sustituye; tras el precio del kit, los dos datos que importan son tu rendimiento y tu precio de la electricidad.** Referencias leídas el 23 de diciembre de 2026: la media de los hogares alemanes era de [37
+- Respecto al rendimiento, usa una calculadora para tu propia dirección, inclinación y orientación antes de fiarte de una media por país: la [herramienta PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) de la UE y la calculadora [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/) del NLR dan 
+- **Añadir una batería mejora la amortización sobre todo cuando tu compañía paga por el excedente vertido bastante menos de lo que cobra por la electricidad que compras; no hay un umbral universal, así que compara tu precio de compra con lo que te compensan por el excedente.** Sin batería, el excedent
+- En el estudio del Gobierno Metropolitano de Tokio, añadir una batería a un módulo de 230 W elevó el coste instalado de ¥217.340 a ¥537.340 y la amortización simple de 29,2 a 54,4 años a 60° sur (de 39,9 a 73,6 años a 90° sur). Es un modelo con sus propios supuestos de precio y tarifa; consulta [¿nec
+- ¿Cuánto más rendimiento solar da un clima soleado que Alemania?
+- En los cálculos de PVGIS que PromptQuorum hizo el 20 de noviembre de 2026 (1 kWp, inclinación de 35°, orientación sur, 14 % de pérdidas, datos PVGIS-SARAH3), Nicosia, en Chipre, dio unos 1.630 kWh/kWp al año frente a unos 1.130 kWh/kWp cerca de Stuttgart, aproximadamente un 44 % más. Un montaje vert
+- ¿Hay datos de rendimiento de todos los países de esta guía?
+- No. El 23 de diciembre de 2026 PromptQuorum había leído valores de rendimiento de Alemania y Chipre (PVGIS), de Japón (estudio de Tokio) y, como estimaciones publicadas en prensa, de Corea del Sur y Estados Unidos; para España, Portugal, Brasil, México y la región del Golfo no leyó valores. Una sola
+- ¿Qué diferencia hay entre la potencia del panel y el límite del inversor?
+- La potencia del panel es lo que puede generar en condiciones ideales; el límite del inversor es lo que se permite que llegue a tu enchufe, a menudo limitado por normas locales. Para Alemania, la Verbraucherzentrale (24 de julio de 2026) indica 800 W de CA en el inversor y 2.000 Wp de módulos. El lím
+- ¿Cuánto tarda en pagarse un sistema solar de balcón?
+- Depende del precio del kit, de la tarifa, del rendimiento y de cuánto consumes tú mismo. En los datos publicados leídos el 23 de diciembre de 2026, la amortización simple va desde unos 2,5–4,2 años en Alemania (datos de la Verbraucherzentrale) hasta 29,2–39,9 años en un modelo del Gobierno Metropoli
+- ¿Una batería mejora siempre la amortización?
+- No. Depende de lo que tu compañía te compense por el excedente en relación con tu precio de compra. En el estudio del Gobierno Metropolitano de Tokio, el caso con batería elevó la amortización de 29,2 a 54,4 años a 60° sur. Si tu compañía compensa el excedente casi al precio minorista completo, una 
+- ¿De qué mercados no hay precio de kit en esta guía?
+- De Brasil, México y la región del Golfo. PromptQuorum buscó el 23 de diciembre de 2026 un precio de kit enchufable pequeño en BRL, MXN y AED y no halló resultados, por lo que la tabla solo recoge precios de Alemania, España, Portugal, Estados Unidos, Japón y Corea del Sur, cada uno con su fuente y s
+- ¿Debo dimensionar mi sistema según mi consumo máximo?
+- No. Dimensiónalo según tu consumo continuo de base (aparatos siempre encendidos como la nevera o el router), porque un sistema solar de balcón no está pensado para cubrir el consumo máximo de aparatos de mucha potencia.
+- ¿Cuánto menos rinde un montaje vertical en barandilla que uno inclinado?
+- Las fuentes leídas el 23 de diciembre de 2026 muestran una diferencia, no un porcentaje fijo. El estudio del Gobierno Metropolitano de Tokio modela 245 kWh al año para un módulo de 230 W a 90° sur frente a 333 kWh a 60° sur, un 26 % menos (cálculo de PromptQuorum). El módulo vertical de 400 W de la 
+- ¿Qué herramientas puedo usar para mi propia estimación?
+- El PVGIS de la UE y la calculadora PVWatts del NLR dan el rendimiento para tu dirección, inclinación y orientación, y el Stecker-Solar-Simulator de la HTW Berlín y la calculadora de Balkonkraftwerk de co2online estiman la amortización para Alemania. Introduce tu propia tarifa, el precio del kit y la
+- [¿Vale la pena la energía solar de balcón?](/es/balcony-solar/balcony-solar-payback-worth-it) — un ejemplo de amortización calculado con autoconsumo
+- [Energía solar de balcón en Japón](/es/balcony-solar/balcony-solar-japan-status-2027) — el estudio de Tokio en detalle
+- [Energía solar de balcón en Corea del Sur](/es/balcony-solar/balcony-solar-south-korea) — plan nacional, ayuda y subvenciones locales
+- [Normas del Balkonkraftwerk en Alemania](/es/balcony-solar/balkonkraftwerk-germany-rules) — límites de potencia y registro
+- [Mejores kits solares de balcón](/es/balcony-solar/best-balcony-solar-kits-2026) — comparativa de kits por mercado
+- [Guía de montaje de energía solar de balcón](/es/balcony-solar/balcony-solar-mounting-guide) — barandilla, pared y suelo
+- Energía solar de balcón: tamaño, rendimiento y amortización por país
+- Amortización solar de balcón: rendimientos con fuente (PVGIS, Tokio), precios de kits leídos el 23 de diciembre de 2026 y ejemplos de Alemania y Japón.
+- Energia solar de varanda: tamanho, rendimento e retorno por país
+- Solar de varanda: retorno e rendimento por país (2026)
+- Quanta potência você precisa, quanto um painel produz no seu clima e com a sua instalação, e em quanto tempo ele se paga são três perguntas diferentes. Este guia reúne valores com fonte, lidos em 23 de dezembro de 2026, e exemplos de cálculo; a PromptQuorum não mediu esses valores.
+- Retorno do solar de varanda: rendimentos com fonte (PVGIS, Tóquio), preços de kits lidos em 23 de dezembro de 2026 e exemplos da Alemanha e do Japão.
+- Compradores de energia solar de varanda que estimam o tamanho do sistema, a produção esperada e o prazo de retorno
+- retorno energia solar de varanda
+- retorno energia solar de varanda
+- rendimento painel solar de varanda
+- quanto produz um painel solar de varanda
+- tamanho kit solar de varanda
+- **O rendimento depende do local: PVGIS (1 kWp ao sul, 20 de novembro de 2026) deu cerca de 1.130 kWh por ano em Stuttgart e 1.630 em Nicósia.** Verbraucherzentrale (24 de julho de 2026): módulo vertical de 400 W, cerca de 280 kWh. A PromptQuorum não mediu.
+- Quanto o meu sistema solar de varanda vai produzir e quando ele se paga?
+- A produção depende do sol local, da inclinação e da orientação, e de quanto você consome enquanto ela acontece. Em cálculos do PVGIS (1 kWp, inclinação de 35°, voltado ao sul, 14 % de perdas, 20 de novembro de 2026), Stuttgart deu cerca de 1.130 kWh por ano e Nicósia cerca de 1.630. O retorno simple
+- PVGIS (20 de novembro de 2026, 1 kWp, 35° sul, 14 % de perdas): Stuttgart cerca de 1.130 kWh por ano, Nicósia cerca de 1.630
+- Estudo do Governo Metropolitano de Tóquio: um módulo de 230 W rende 333 kWh por ano a 60° sul e 245 kWh a 90° sul (resultados de modelo)
+- Verbraucherzentrale (24 de julho de 2026): um módulo vertical de 400 W rende cerca de 280 kWh por ano, dos quais cerca de 200 kWh substituem energia comprada
+- Preços de kits lidos em 23 de dezembro de 2026: Alemanha 200–300 € mais instalação do suporte, Espanha 899 € (400 W), Portugal 918,90 € com instalação
+- A PromptQuorum buscou em 23 de dezembro de 2026 o preço de um kit plug-in pequeno em BRL, MXN e AED e não achou resultados
+- De quanta potência você precisa?
+- Potência do painel e limite do inversor
+- Preços de kits por mercado
+- Exemplos de retorno com dados publicados
+- Quais dados usar na sua própria estimativa?
+- Cálculos de referência do PVGIS (1 kWp, inclinação de 35°, voltado ao sul, 14 % de perdas, 20 de novembro de 2026): Stuttgart cerca de 1.130 kWh por ano, Nicósia cerca de 1.630, ou seja, cerca de 44 % a mais em Chipre. O PVGIS estava indisponível em 23 de dezembro de 2026, então esses dois cálculos 
+- Uma instalação vertical no guarda-corpo rende menos: segundo a Verbraucherzentrale, um módulo vertical de 400 W numa varanda voltada ao sul rende cerca de 280 kWh por ano, e o estudo de Tóquio modela 245 kWh para um módulo de 230 W a 90° sul contra 333 kWh a 60° sul.
+- Os preços de kits lidos em 23 de dezembro de 2026 variam muito: 200–300 € mais suporte na Alemanha, 899 € por 400 W na Espanha, 918,90 € com instalação em Portugal, ¥217.340 com instalação no estudo de Tóquio. A PromptQuorum buscou preços de kits plug-in pequenos em BRL, MXN e AED e não achou result
+- O retorno simples (preço do kit dividido pela economia anual) vai de cerca de 2,5–4,2 anos na Alemanha (dados da Verbraucherzentrale) a 29,2–39,9 anos para módulos voltados ao sul no estudo de Tóquio; preço do kit, número de módulos e tarifa mudam em cada caso.
+- A potência do painel e o limite de saída do inversor são números diferentes: para a Alemanha, a Verbraucherzentrale indica 800 W CA no inversor e 2.000 Wp de módulos.
+- No estudo de Tóquio, uma bateria elevou o custo para ¥537.340 e o retorno para 54,4 anos (de 29,2) a 60° sul; se uma bateria compensa para você depende do crédito pela energia exportada e do seu preço de compra.
+- De quanta potência você precisa?
+- **Dimensione o sistema pelo seu consumo contínuo de base, isto é, os aparelhos que funcionam o dia todo, como geladeira, roteador ou eletrônicos em espera, e não pelo pico de consumo, porque um sistema solar de varanda não foi feito para alimentar sob demanda aparelhos de alto consumo.** A maioria d
+- Os números publicados mostram como um único módulo compensa pouco. Segundo a Verbraucherzentrale (página datada de 24 de julho de 2026, lida em 23 de dezembro de 2026), um módulo de 400 W instalado na vertical numa varanda voltada ao sul e sem sombra rende cerca de 280 kWh por ano e reduz a energia 
+- Uma fórmula simples: economia anual = rendimento por kWp × kWp instalados × parcela que você mesmo consome × seu preço por kWh, e retorno simples em anos = preço do kit ÷ economia anual. Ela desconsidera desconto financeiro, envelhecimento dos painéis, troca do inversor e mudanças de tarifa.
+- Dimensione um sistema solar de varanda pelo seu consumo contínuo de base, não pelo pico de demanda.
+- Pense no que consome energia o tempo todo na sua casa, como geladeira, roteador e aparelhos em espera: é isso que um sistema de varanda consegue compensar de forma realista.
+- **O rendimento solar, ou seja, a eletricidade que uma potência instalada produz ao longo de um ano, muda com latitude, clima, inclinação e orientação; por isso a tabela lista os valores de rendimento que a PromptQuorum leu, cada um com seu método, vindos de ferramentas e premissas diferentes e não d
+- A [ferramenta PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) da UE (dados de radiação PVGIS-SARAH3, 14 % de perdas do sistema, sombreamento do horizonte incluído) deu cerca de 1.130 kWh/kWp para Stuttgart e cerca de 1.630 para Nicósia a 35° voltados ao sul quando a PromptQuorum a usou em 20 de no
+- O estudo do Governo Metropolitano de Tóquio obtém o rendimento a partir de dados de radiação da NEDO, com eficiência do módulo de 20,76 % e do inversor de 96,5 %, sem outro fator de perdas; seus valores por kWp, portanto, não são comparáveis aos cálculos do PVGIS, que incluem 14 % de perdas. Para Es
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 de novembro de 2026
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 de novembro de 2026
+- Vertical, módulo de 400 W, sul
+- ≈ 280 kWh por ano (700/kWp)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 60° sul, um módulo de 230 W
+- 333 kWh por ano (≈ 1.448/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 90° sul, um módulo de 230 W
+- 245 kWh por ano (≈ 1.065/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Varanda, módulos de 300–500 W
+- 30–60 kWh por mês (imprensa)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh por mês (imprensa)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- Os valores por kWp de módulos individuais são cálculos da PromptQuorum (kWh do módulo ÷ kWp do módulo). Os valores da Coreia e dos Estados Unidos são estimativas divulgadas pela imprensa, não cálculos da PromptQuorum.
+- Potência do painel e limite do inversor
+- **A potência nominal do painel e o limite de saída do microinversor são dois números diferentes, e em geral é o limite do inversor, muitas vezes ligado ao teto de potência da regulamentação local, que define quanta potência chega à sua tomada, não a potência máxima do painel.** Um painel pode ter ma
+- Para a Alemanha, a Verbraucherzentrale (24 de julho de 2026) indica no máximo 800 W CA no inversor e 2.000 Wp de módulos conectados, e afirma que uma tomada Schuko comum serve para equipamentos com até 960 W de potência de módulos. Os limites variam por país; veja as [regras alemãs](/pt/balcony-sola
+- A escolha do microinversor afeta mais do que a potência: ela define se os seus dados de produção e de retorno ficam na sua própria rede ou passam, por padrão, pela nuvem do fabricante. Se você já compara limites de saída, verificar também o suporte a uma API local não custa nada; veja [usar energia 
+- Preços de kits por mercado
+- **Os preços dos kits variam conforme o mercado e o que está incluído (suporte, instalação, microinversor); por isso a tabela traz cada preço com seu kit e sua fonte, lidos pela PromptQuorum em 23 de dezembro de 2026; os preços mudam com frequência, e a PromptQuorum não comprou esses kits nem os test
+- 2 módulos padrão, kit para montar
+- 200–300 €, suporte +50–100 €/módulo
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- Kit de 800 W, 4 painéis, instalado
+- 1.100 € (exibido como esgotado)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- Kit de 300 Wp, 2 painéis, instalado
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- Kit de 180 W ou 360 W, preço de membro
+- A partir de $299 (título da página)
+- [bright-saver.com](https://www.bright-saver.com/)
+- Um módulo de 230 W (modelo do estudo)
+- ¥217.340 instalado (estudo)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Sistema de 500 W (programa de Mokpo)
+- ₩1.000.000, subsídio até ₩800.000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- Sem resultados em 23 de dezembro de 2026
+- No estudo de Tóquio, ¥217.340 é o custo instalado suposto para o seu modelo, e a pesquisa de mercado dele lista kits plug-in alemães a cerca de ¥48.000–69.000 e kits britânicos e americanos a cerca de ¥95.000–175.000. A PromptQuorum buscou em 23 de dezembro de 2026 o preço de um kit plug-in pequeno 
+- Exemplos de retorno com dados publicados
+- **O retorno simples é o preço do kit dividido pela economia anual; os exemplos abaixo usam dados publicados pelas fontes citadas na tabela, e os resultados vão de cerca de 2,5 anos na Alemanha a cerca de 40 anos no modelo de Tóquio.**
+- A economia anual de Tóquio equivale a cerca de ¥29,8 por kWh autoconsumido (¥5.453 ÷ 183 kWh, cálculo da PromptQuorum). O Japan Fair Trade Council for Home Electrical Appliances indica ¥31 por kWh com impostos como tarifa de referência (revisada em 22 de julho de 2022, lida em 23 de dezembro de 2026
+- ≈ 120 € (400 kWh a 30 ct)
+- Kit 300–500 €; Verbraucherzentrale
+- 230 W, ¥217.340; estudo de Tóquio
+- 230 W, ¥217.340; estudo de Tóquio
+- Mokpo, Coreia do Sul (subsídio)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩200.000 pagos pelo usuário, 500 W
+- Mokpo, Coreia do Sul (sem subsídio)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩1.000.000 de custo total, 500 W
+- $300 por ano (exemplo da EnergySage)
+- Kit $500–1.500; EnergySage
+- O retorno simples desconsidera desconto financeiro, envelhecimento dos painéis, troca do inversor e mudanças de tarifa. Os valores coreanos são números de programa divulgados pela imprensa (Mokpo, 11 de setembro de 2026; edaily, 19 de maio de 2026), e o resultado sem subsídio é um cálculo da PromptQ
+- **O retorno é o custo do sistema dividido pelo valor anual da eletricidade que ele substitui; depois do preço do kit, os dois dados que importam são o seu rendimento e o seu preço da eletricidade.** Referências lidas em 23 de dezembro de 2026: a média das residências alemãs foi de [37,3 ct/kWh em 20
+- Quanto ao rendimento, rode uma calculadora para o seu endereço, inclinação e orientação antes de confiar numa média por país: a [ferramenta PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) da UE e a calculadora [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/) da NLR dão o rendimento por 
+- **Acrescentar uma bateria melhora o retorno principalmente quando a sua distribuidora paga pelo excedente exportado bem menos do que cobra pela energia comprada; não há um limite universal, então compare o seu preço de compra com o crédito pela energia exportada.** Sem bateria, o excedente diurno qu
+- No estudo do Governo Metropolitano de Tóquio, acrescentar uma bateria a um módulo de 230 W elevou o custo instalado de ¥217.340 para ¥537.340 e o retorno simples de 29,2 para 54,4 anos a 60° sul (de 39,9 para 73,6 anos a 90° sul). É um modelo com premissas próprias de preço e tarifa; veja [você prec
+- Quanto mais rendimento solar um clima ensolarado dá em comparação com a Alemanha?
+- Nos cálculos do PVGIS que a PromptQuorum fez em 20 de novembro de 2026 (1 kWp, inclinação de 35°, voltado ao sul, 14 % de perdas, dados PVGIS-SARAH3), Nicósia, no Chipre, deu cerca de 1.630 kWh/kWp por ano contra cerca de 1.130 kWh/kWp perto de Stuttgart, aproximadamente 44 % a mais. Uma instalação 
+- Há dados de rendimento de todos os países deste guia?
+- Não. Em 23 de dezembro de 2026, a PromptQuorum tinha lido valores de rendimento da Alemanha e do Chipre (PVGIS), do Japão (estudo de Tóquio) e, como estimativas divulgadas pela imprensa, da Coreia do Sul e dos Estados Unidos; para Espanha, Portugal, Brasil, México e a região do Golfo, não leu valore
+- A potência do painel é o que ele pode gerar em condições ideais; o limite do inversor é o que pode chegar à sua tomada, muitas vezes restringido por regras locais. Para a Alemanha, a Verbraucherzentrale (24 de julho de 2026) indica 800 W CA no inversor e 2.000 Wp de módulos. O limite do inversor cos
+- Quanto tempo um sistema solar de varanda leva para se pagar?
+- Depende do preço do kit, da tarifa, do rendimento e de quanto você mesmo consome. Nos dados publicados lidos em 23 de dezembro de 2026, o retorno simples vai de cerca de 2,5–4,2 anos na Alemanha (dados da Verbraucherzentrale) a 29,2–39,9 anos num modelo do Governo Metropolitano de Tóquio. Use a fórm
+- Uma bateria sempre melhora o retorno?
+- Não. Depende do crédito que a sua distribuidora dá pela energia exportada em relação ao seu preço de compra. No estudo do Governo Metropolitano de Tóquio, o caso com bateria elevou o retorno de 29,2 para 54,4 anos a 60° sul. Se a sua distribuidora credita a exportação perto da tarifa cheia, uma bate
+- Para quais mercados este guia não traz preço de kit?
+- Brasil, México e a região do Golfo. A PromptQuorum buscou em 23 de dezembro de 2026 o preço de um kit plug-in pequeno em BRL, MXN e AED e não achou resultados; por isso a tabela traz preços só de Alemanha, Espanha, Portugal, Estados Unidos, Japão e Coreia do Sul, cada um com fonte e kit.
+- Devo dimensionar o sistema pelo meu pico de consumo?
+- Não. Dimensione pelo consumo contínuo de base (aparelhos sempre ligados, como geladeira ou roteador), porque um sistema solar de varanda não foi feito para cobrir o pico de aparelhos de alto consumo.
+- Quanto menos rende uma instalação vertical no guarda-corpo em relação a uma inclinada?
+- As fontes lidas em 23 de dezembro de 2026 mostram uma diferença, não um percentual fixo. O estudo do Governo Metropolitano de Tóquio modela 245 kWh por ano para um módulo de 230 W a 90° sul contra 333 kWh a 60° sul, cerca de 26 % a menos (cálculo da PromptQuorum). O módulo vertical de 400 W da Verbr
+- Quais ferramentas posso usar para a minha própria estimativa?
+- O PVGIS da UE e a calculadora PVWatts da NLR dão o rendimento para o seu endereço, inclinação e orientação, e o Stecker-Solar-Simulator da HTW Berlim e a calculadora de Balkonkraftwerk da co2online estimam o retorno para a Alemanha. Informe a sua tarifa, o preço do kit e a parcela que você mesmo con
+- [Vale a pena a energia solar de varanda?](/pt/balcony-solar/balcony-solar-payback-worth-it) — um exemplo de retorno calculado com autoconsumo
+- [Energia solar de varanda no Japão](/pt/balcony-solar/balcony-solar-japan-status-2027) — o estudo de Tóquio em detalhe
+- [Energia solar de varanda na Coreia do Sul](/pt/balcony-solar/balcony-solar-south-korea) — plano nacional, subsídio e incentivos locais
+- [Regras do Balkonkraftwerk na Alemanha](/pt/balcony-solar/balkonkraftwerk-germany-rules) — limites de potência e registro
+- [Melhores kits solares de varanda](/pt/balcony-solar/best-balcony-solar-kits-2026) — comparação de kits por mercado
+- [Guia de instalação de energia solar de varanda](/pt/balcony-solar/balcony-solar-mounting-guide) — guarda-corpo, parede e piso
+- Energia solar de varanda: tamanho, rendimento e retorno por país
+- Retorno do solar de varanda: rendimentos com fonte (PVGIS, Tóquio), preços de kits lidos em 23 de dezembro de 2026 e exemplos da Alemanha e do Japão.
+- Compradores de energia solar de varanda que estimam o tamanho do sistema, a produção esperada e o prazo de retorno
+- الطاقة الشمسية للشرفات: الحجم والإنتاج ومدة الاسترداد حسب البلد
+- الطاقة الشمسية للشرفات: الإنتاج ومدة الاسترداد
+- مقدار القدرة التي تحتاجها، وما ينتجه اللوح في مناخك وطريقة تركيبك، والمدة التي يستغرقها لتسترد تكلفته، ثلاثة أسئلة منفصلة. يقدّم هذا الدليل قيمًا من مصادر قُرئت في 23 ديسمبر 2026 مع أمثلة حسابية؛ ولم تقس PromptQuorum أيًّا منها.
+- حجم الطاقة الشمسية للشرفات وإنتاجها واستردادها: أمثلة من PVGIS ودراسة طوكيو، وأسعار مجموعات قُرئت في 23 ديسمبر 2026، وأمثلة لألمانيا واليابان وكوريا.
+- مشترو أنظمة الطاقة الشمسية للشرفات الذين يقدّرون حجم النظام والإنتاج المتوقع ومدة الاسترداد
+- استرداد تكلفة الطاقة الشمسية للشرفات
+- استرداد تكلفة الطاقة الشمسية للشرفات
+- إنتاج الطاقة الشمسية للشرفات
+- حجم نظام الطاقة الشمسية للشرفات
+- **يعتمد الإنتاج على الموقع: أعطى PVGIS لقدرة 1 kWp باتجاه الجنوب وميل 35° (20 نوفمبر 2026) نحو 1,130 kWh سنويًا في شتوتغارت و1,630 kWh في نيقوسيا.** ووفق Verbraucherzentrale (24 يوليو 2026) تنتج وحدة عمودية 400 W نحو 280 kWh. لم تقس PromptQuorum ذلك.
+- كم سينتج نظامي الشمسي للشرفة، ومتى يسترد تكلفته؟
+- يعتمد الإنتاج على الشمس المحلية والميل والاتجاه، وعلى مقدار ما تستهلكه أثناء الإنتاج. في حسابات PVGIS (1 kWp، ميل 35°، اتجاه الجنوب، خسائر 14%، 20 نوفمبر 2026) أعطت شتوتغارت نحو 1,130 kWh سنويًا ونيقوسيا نحو 1,630. مدة الاسترداد البسيطة هي سعر المجموعة مقسومًا على التوفير السنوي؛ وبحسب المدخلات المن
+- PVGIS (20 نوفمبر 2026، 1 kWp، 35° جنوبًا، خسائر 14%): شتوتغارت نحو 1,130 kWh سنويًا ونيقوسيا نحو 1,630
+- دراسة حكومة طوكيو الكبرى: وحدة بقدرة 230 W تنتج 333 kWh سنويًا عند 60° جنوبًا و245 kWh عند 90° جنوبًا (نتائج نموذج)
+- Verbraucherzentrale (24 يوليو 2026): وحدة عمودية بقدرة 400 W تنتج نحو 280 kWh سنويًا، يحل منها نحو 200 kWh محل كهرباء مشتراة
+- أسعار المجموعات المقروءة في 23 ديسمبر 2026: ألمانيا 200–300 يورو مع التركيب منفصلًا، إسبانيا 899 يورو (400 W)، البرتغال 918.90 يورو مع التركيب
+- بحثت PromptQuorum في 23 ديسمبر 2026 عن سعر مجموعة صغيرة بقابس بالريال البرازيلي أو البيزو المكسيكي أو الدرهم الإماراتي ولم تجد نتائج
+- أسعار المجموعات حسب السوق
+- أمثلة على الاسترداد من مدخلات منشورة
+- أي مدخلات تستخدم في تقديرك الخاص؟
+- حسابات PVGIS المرجعية (1 kWp، ميل 35°، اتجاه الجنوب، خسائر 14%، 20 نوفمبر 2026): شتوتغارت نحو 1,130 kWh سنويًا ونيقوسيا نحو 1,630، أي أكثر بنحو 44% في قبرص. كانت أداة PVGIS غير متاحة في 23 ديسمبر 2026، لذلك لم يُعد الحسابان.
+- التركيب العمودي على الدرابزين ينتج أقل: وفق Verbraucherzentrale تنتج وحدة عمودية بقدرة 400 W على شرفة جنوبية نحو 280 kWh سنويًا، وتحاكي دراسة طوكيو 245 kWh لوحدة 230 W عند 90° جنوبًا مقابل 333 kWh عند 60° جنوبًا.
+- تتفاوت أسعار المجموعات المقروءة في 23 ديسمبر 2026 كثيرًا: 200–300 يورو مع التركيب منفصلًا في ألمانيا، و899 يورو لقدرة 400 W في إسبانيا، و918.90 يورو مع التركيب في البرتغال، و217,340 ين مع التركيب في دراسة طوكيو. بحثت PromptQuorum عن أسعار مجموعات صغيرة بقابس بالريال البرازيلي والبيزو المكسيكي والدره
+- تمتد مدة الاسترداد البسيطة (سعر المجموعة مقسومًا على التوفير السنوي) من نحو 2.5–4.2 سنة في ألمانيا (مدخلات Verbraucherzentrale) إلى 29.2–39.9 سنة للوحدات المتجهة جنوبًا في دراسة طوكيو؛ وسعر المجموعة وعدد الوحدات والتعرفة تختلف في كل حالة.
+- قدرة اللوح وحد خرج العاكس رقمان مختلفان: بالنسبة لألمانيا تذكر Verbraucherzentrale حد 800 W تيارًا متناوبًا عند العاكس و2,000 Wp من الوحدات.
+- في دراسة طوكيو رفعت البطارية التكلفة إلى 537,340 ين ومدة الاسترداد إلى 54.4 سنة (من 29.2) عند 60° جنوبًا؛ وجدوى البطارية لك تتوقف على ما تُحتسب لك مقابل الفائض المصدَّر وعلى سعر الشراء.
+- **حدّد حجم نظامك وفق استهلاكك المستمر الأساسي، أي الأجهزة التي تعمل طوال اليوم كالثلاجة والراوتر وأجهزة وضع الاستعداد، لا وفق ذروة استهلاكك، لأن نظام الشرفة الشمسي غير مصمم لتشغيل الأجهزة عالية الاستهلاك عند الطلب.** تقع معظم أنظمة الشرفات في فئة قدرة متقاربة عبر الأسواق؛ والمتغير الأكبر هو مقدار ال
+- تُظهر الأرقام المنشورة قلة ما تعوّضه وحدة واحدة. وفق Verbraucherzentrale (صفحة مؤرخة في 24 يوليو 2026، قُرئت في 23 ديسمبر 2026)، تنتج وحدة بقدرة 400 W مركّبة عموديًا على شرفة جنوبية بلا ظل نحو 280 kWh سنويًا وتقلل الكهرباء المشتراة بنحو 200 kWh، أي نحو 71% من الإنتاج (حساب PromptQuorum). وتحاكي دراس
+- صيغة بسيطة: التوفير السنوي = الإنتاج لكل kWp × عدد kWp المركّبة × الحصة التي تستهلكها بنفسك × سعرك لكل kWh، ومدة الاسترداد البسيطة بالسنوات = سعر المجموعة ÷ التوفير السنوي. وهي تتجاهل الخصم المالي وتقادم الألواح واستبدال العاكس وتغيّر التعرفة.
+- حدّد حجم نظام الشرفة الشمسي وفق استهلاكك المستمر الأساسي لا وفق ذروة الطلب.
+- فكّر فيما يسحب الكهرباء باستمرار في بيتك، كالثلاجة والراوتر وأجهزة وضع الاستعداد؛ هذا ما يمكن لنظام الشرفة تعويضه واقعيًا.
+- **يتغير الإنتاج الشمسي، أي الكهرباء التي تنتجها قدرة مركّبة خلال سنة، مع خط العرض والمناخ والميل والاتجاه؛ لذلك يسرد الجدول قيم الإنتاج التي قرأتها PromptQuorum مع طريقة كل منها، وهي من أدوات وافتراضات مختلفة ولا تصح مقارنتها مباشرة.** وليست أي منها قياسًا من PromptQuorum.
+- أعطت [أداة PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) التابعة للاتحاد الأوروبي (بيانات الإشعاع PVGIS-SARAH3، وخسائر النظام 14%، مع حساب تظليل الأفق) نحو 1,130 kWh/kWp لشتوتغارت ونحو 1,630 لنيقوسيا عند 35° متجهة جنوبًا حين شغّلتها PromptQuorum في 20 نوفمبر 2026. وفي 23 ديسمبر 2026 أحال مركز JR
+- تستخلص دراسة حكومة طوكيو الكبرى الإنتاج من بيانات إشعاع NEDO بكفاءة وحدة 20.76% وكفاءة عاكس 96.5% ولا تذكر عامل خسائر آخر؛ لذا لا تصح مقارنة قيمها لكل kWp بحسابات PVGIS التي تشمل خسائر 14%. ولم تقرأ PromptQuorum في 23 ديسمبر 2026 أي قيمة إنتاج لإسبانيا أو البرتغال أو البرازيل أو المكسيك أو منطقة الخ
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 نوفمبر 2026
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 نوفمبر 2026
+- ≈ 280 kWh سنويًا (700/kWp)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 333 kWh سنويًا (≈ 1,448/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 245 kWh سنويًا (≈ 1,065/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 30–60 kWh شهريًا (الصحافة)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh شهريًا (الصحافة)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- القيم لكل kWp للوحدات المفردة حسابات من PromptQuorum (kWh الوحدة ÷ kWp الوحدة). أما قيم كوريا والولايات المتحدة فتقديرات نُشرت في الصحافة وليست حسابات من PromptQuorum.
+- **قدرة اللوح الاسمية وحد خرج العاكس الصغير رقمان منفصلان، وعادةً ما يحدد حد العاكس، المرتبط غالبًا بالسقف التنظيمي المحلي للقدرة، مقدار القدرة الواصلة إلى مقبسك، لا القدرة القصوى للوح.** يمكن أن تكون قدرة اللوح أعلى مما يسمح به العاكس؛ وهذا طبيعي وغالبًا مقصود، لأن الألواح نادرًا ما تبلغ قدرتها الاس
+- بالنسبة لألمانيا، تذكر Verbraucherzentrale (24 يوليو 2026) حدًّا أقصى 800 W تيارًا متناوبًا عند العاكس و2,000 Wp من الوحدات الموصولة، وتقول إن مقبس Schuko القياسي مخصص للأجهزة التي تبلغ قدرة وحداتها 960 W على الأكثر. وتختلف الحدود من بلد إلى آخر؛ راجع [القواعد الألمانية](/ar/balcony-solar/balkonkraf
+- اختيار العاكس الصغير يؤثر في أكثر من القدرة: فهو يحدد هل تبقى بيانات إنتاجك واسترداد تكلفتك على شبكتك أم تمر افتراضيًا عبر سحابة الشركة المصنّعة. وإن كنت تقارن أصلًا حدود الخرج، فالتحقق من دعم واجهة برمجة محلية لا يكلّف شيئًا؛ راجع [تشغيل الطاقة الشمسية للشرفات بدون السحابة](/ar/balcony-solar/home-a
+- أسعار المجموعات حسب السوق
+- **تختلف أسعار المجموعات حسب السوق وحسب ما تشمله (التركيب، الخدمة، العاكس الصغير)؛ لذلك يذكر الجدول كل سعر مع مجموعته ومصدره، وقد قرأته PromptQuorum في 23 ديسمبر 2026؛ والأسعار تتغير كثيرًا، ولم تشترِ PromptQuorum هذه المجموعات ولم تختبرها.**
+- وحدتان قياسيتان، مجموعة ذاتية التركيب
+- 200–300 يورو، التركيب +50–100 يورو/وحدة
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- مجموعة 800 W، 4 ألواح، مركّبة
+- 1,100 يورو (معروضة كنافدة)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- مجموعة 300 Wp، لوحان، مركّبة
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- مجموعة 180 W أو 360 W، سعر الأعضاء
+- من 299 دولارًا (عنوان الصفحة)
+- [bright-saver.com](https://www.bright-saver.com/)
+- وحدة 230 W (نموذج الدراسة)
+- 217,340 ين مركّبة (الدراسة)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- نظام 500 W (برنامج موكبو)
+- 1,000,000 وون، دعم حتى 800,000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- البرازيل، المكسيك، الخليج
+- لا نتائج في 23 ديسمبر 2026
+- في دراسة طوكيو، 217,340 ين هي تكلفة التركيب المفترضة لنموذجها، ويذكر مسح السوق فيها مجموعات ألمانية بقابس بنحو 48,000–69,000 ين ومجموعات بريطانية وأمريكية بنحو 95,000–175,000 ين. بحثت PromptQuorum في 23 ديسمبر 2026 عن سعر مجموعة صغيرة بقابس بالريال البرازيلي والبيزو المكسيكي والدرهم الإماراتي ولم تج
+- أمثلة على الاسترداد من مدخلات منشورة
+- **مدة الاسترداد البسيطة هي سعر المجموعة مقسومًا على التوفير السنوي؛ وتستخدم الأمثلة أدناه مدخلات نشرتها المصادر المذكورة في الجدول، وتمتد النتائج من نحو 2.5 سنة في ألمانيا إلى نحو 40 سنة في نموذج طوكيو.**
+- يعادل التوفير السنوي في طوكيو نحو 29.8 ين لكل kWh مستهلك ذاتيًا (5,453 ين ÷ 183 kWh، حساب PromptQuorum). ويذكر مجلس التجارة العادلة الياباني للأجهزة الكهربائية المنزلية (Japan Fair Trade Council for Home Electrical Appliances) 31 ينًا لكل kWh شاملة الضريبة كتعرفة إرشادية (نُقّحت في 22 يوليو 2022، وق
+- ≈ 120 يورو (400 kWh عند 30 سنتًا)
+- مجموعة 300–500 يورو؛ Verbraucherzentrale
+- طوكيو، اليابان (90° جنوبًا)
+- 230 W، 217,340 ين؛ دراسة طوكيو
+- طوكيو، اليابان (60° جنوبًا)
+- 230 W، 217,340 ين؛ دراسة طوكيو
+- ≈ 120,000 وون (10,000 × 12)
+- 200,000 وون على المستخدم، 500 W
+- ≈ 120,000 وون (10,000 × 12)
+- 1,000,000 وون كلفة كاملة، 500 W
+- 300 دولار سنويًا (مثال EnergySage)
+- مجموعة 500–1,500 دولار؛ EnergySage
+- تتجاهل مدة الاسترداد البسيطة الخصم المالي وتقادم الألواح واستبدال العاكس وتغيّر التعرفة. القيم الكورية أرقام برنامج نُشرت في الصحافة (موكبو، 11 سبتمبر 2026؛ edaily، 19 مايو 2026)، والنتيجة بلا دعم حساب من PromptQuorum. ويكرر صف الولايات المتحدة مثال EnergySage نفسها.
+- أي مدخلات تستخدم في تقدير الاسترداد الخاص بك؟
+- **الاسترداد هو تكلفة النظام مقسومة على القيمة السنوية للكهرباء التي يحل محلها؛ لذلك بعد سعر المجموعة يكون المدخلان المهمان هما إنتاجك وسعر الكهرباء لديك.** مراجع قُرئت في 23 ديسمبر 2026: كان متوسط الأسر الألمانية [37.3 سنتًا لكل kWh خلال 2026 حتى الآن في تحليل الخريف لاتحاد BDEW](https://www.bdew.de
+- أما الإنتاج فشغّل حاسبة لعنوانك وميلك واتجاهك قبل الاعتماد على متوسط بلد: تعطي [أداة PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) التابعة للاتحاد الأوروبي وحاسبة [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/) التابعة لـ NLR الإنتاج لكل kWp، ويعرض [Stecker-Solar-Simulator](https://s
+- **تحسّن البطارية اقتصاديات الاسترداد خصوصًا حين تدفع شركة الكهرباء مقابل الفائض المصدَّر أقل بكثير مما تتقاضاه على الكهرباء المشتراة؛ ولا يوجد حد عام ثابت، لذا قارن سعر الشراء لديك بما يُحتسب لك مقابل التصدير.** وبدون بطارية، يُصدَّر عادةً فائض النهار الذي يزيد على استهلاكك الفعلي إلى الشبكة بتعويض 
+- في دراسة حكومة طوكيو الكبرى، رفعت إضافة بطارية إلى وحدة 230 W التكلفة المركّبة من 217,340 ينًا إلى 537,340 ينًا ومدة الاسترداد البسيطة من 29.2 إلى 54.4 سنة عند 60° جنوبًا (ومن 39.9 إلى 73.6 سنة عند 90° جنوبًا). هذا نموذج واحد بافتراضات سعر وتعرفة خاصة به؛ راجع [هل تحتاج إلى بطارية؟](/ar/balcony-sola
+- كم يزيد الإنتاج الشمسي في مناخ مشمس مقارنة بألمانيا؟
+- في حسابات PVGIS التي أجرتها PromptQuorum في 20 نوفمبر 2026 (1 kWp، ميل 35°، اتجاه الجنوب، خسائر 14%، بيانات PVGIS-SARAH3)، أعطت نيقوسيا في قبرص نحو 1,630 kWh/kWp سنويًا مقابل نحو 1,130 kWh/kWp قرب شتوتغارت، أي أكثر بنحو 44%. ينتج التركيب العمودي على الدرابزين أقل في الموقعين؛ فاعتبر ذلك مقارنة نسبية
+- هل توجد بيانات إنتاج لكل بلد في هذا الدليل؟
+- لا. في 23 ديسمبر 2026 كانت PromptQuorum قد قرأت قيم إنتاج لألمانيا وقبرص (PVGIS) واليابان (دراسة طوكيو) ولكوريا الجنوبية والولايات المتحدة كتقديرات نُشرت في الصحافة؛ أما إسبانيا والبرتغال والبرازيل والمكسيك ومنطقة الخليج فلم تقرأ لها قيمًا. المدينة الواحدة ليست متوسط بلد؛ شغّل PVGIS أو PVWatts لعنوا
+- قدرة اللوح هي ما يستطيع توليده في الظروف المثالية؛ وحد العاكس هو ما يُسمح بوصوله إلى مقبسك، وكثيرًا ما تقيّده القواعد المحلية. بالنسبة لألمانيا تذكر Verbraucherzentrale (24 يوليو 2026) 800 W تيارًا متناوبًا عند العاكس و2,000 Wp من الوحدات. وعادةً ما يحدد حد العاكس الخرج الفعلي أكثر من القدرة القصوى 
+- كم يستغرق نظام الشرفة الشمسي ليسترد تكلفته؟
+- يتوقف ذلك على سعر المجموعة والتعرفة والإنتاج ومقدار ما تستهلكه بنفسك. في المدخلات المنشورة المقروءة في 23 ديسمبر 2026 تمتد مدة الاسترداد البسيطة من نحو 2.5–4.2 سنة في ألمانيا (مدخلات Verbraucherzentrale) إلى 29.2–39.9 سنة في نموذج لحكومة طوكيو الكبرى. استخدم الصيغة والحاسبات أعلاه بأرقامك أنت بدل رق
+- هل تحسّن البطارية الاسترداد دائمًا؟
+- لا. يتوقف ذلك على ما تحتسبه شركة الكهرباء مقابل التصدير قياسًا بسعر الشراء لديك. في دراسة حكومة طوكيو الكبرى رفعت حالة البطارية مدة الاسترداد من 29.2 إلى 54.4 سنة عند 60° جنوبًا. وإذا كانت شركتك تحتسب التصدير قريبًا من سعر التجزئة الكامل، فإن البطارية تضيف تكلفة دون تحسين ملموس للاسترداد.
+- أي الأسواق لا يذكر لها هذا الدليل سعر مجموعة؟
+- البرازيل والمكسيك ومنطقة الخليج. بحثت PromptQuorum في 23 ديسمبر 2026 عن سعر مجموعة صغيرة بقابس بالريال البرازيلي والبيزو المكسيكي والدرهم الإماراتي ولم تجد نتائج، لذلك يذكر الجدول أسعارًا لألمانيا وإسبانيا والبرتغال والولايات المتحدة واليابان وكوريا الجنوبية فقط، لكل منها مصدره ومجموعته.
+- هل أحدد حجم نظامي وفق ذروة استهلاكي؟
+- لا. حدده وفق استهلاكك المستمر الأساسي (الأجهزة العاملة دائمًا كالثلاجة والراوتر)، لأن نظام الشرفة الشمسي غير مصمم لتغطية ذروة الأجهزة عالية الاستهلاك.
+- كم ينتج التركيب العمودي على الدرابزين أقل من التركيب المائل؟
+- تُظهر المصادر المقروءة في 23 ديسمبر 2026 فارقًا لا نسبة ثابتة. تحاكي دراسة حكومة طوكيو الكبرى 245 kWh سنويًا لوحدة 230 W عند 90° جنوبًا مقابل 333 kWh عند 60° جنوبًا، أي أقل بنحو 26% (حساب PromptQuorum). وتقع وحدة Verbraucherzentrale العمودية بقدرة 400 W (نحو 280 kWh أو 700 kWh/kWp) دون قيمة PVGIS ال
+- ما الأدوات التي يمكنني استخدامها لتقديري الخاص؟
+- تعطي أداة PVGIS الأوروبية وحاسبة PVWatts من NLR الإنتاج لعنوانك وميلك واتجاهك، ويقدّر Stecker-Solar-Simulator من جامعة HTW برلين وحاسبة Balkonkraftwerk من co2online الاسترداد لألمانيا. أدخل تعرفتك وسعر المجموعة وحصة الاستهلاك الذاتي، وقارن بين أكثر من أداة.
+- [هل تستحق الطاقة الشمسية للشرفات العناء؟](/ar/balcony-solar/balcony-solar-payback-worth-it) — مثال محسوب على الاسترداد مع الاستهلاك الذاتي
+- [الطاقة الشمسية للشرفات في اليابان](/ar/balcony-solar/balcony-solar-japan-status-2027) — دراسة طوكيو بالتفصيل
+- [الطاقة الشمسية للشرفات في كوريا الجنوبية](/ar/balcony-solar/balcony-solar-south-korea) — الخطة الوطنية والدعم والمنح المحلية
+- [قواعد Balkonkraftwerk في ألمانيا](/ar/balcony-solar/balkonkraftwerk-germany-rules) — حدود القدرة والتسجيل
+- [أفضل مجموعات الطاقة الشمسية للشرفات](/ar/balcony-solar/best-balcony-solar-kits-2026) — مقارنة المجموعات حسب السوق
+- [دليل تركيب الطاقة الشمسية للشرفات](/ar/balcony-solar/balcony-solar-mounting-guide) — الدرابزين والجدار والأرضية
+- الطاقة الشمسية للشرفات: الحجم والإنتاج ومدة الاسترداد حسب البلد
+- حجم الطاقة الشمسية للشرفات وإنتاجها واستردادها: أمثلة من PVGIS ودراسة طوكيو، وأسعار مجموعات قُرئت في 23 ديسمبر 2026، وأمثلة لألمانيا واليابان وكوريا.
+- مشترو أنظمة الطاقة الشمسية للشرفات الذين يقدّرون حجم النظام والإنتاج المتوقع ومدة الاسترداد
+- حجم الطاقة الشمسية للشرفات
+- バルコニーソーラーの容量・発電量・回収期間を国別に解説
+- 必要な容量、お住まいの気候と設置方法での発電量、そして元が取れるまでの期間は、別々の問いです。このガイドは2026年12月23日に読み取った出典付きの数値と試算例をまとめたもので、PromptQuorumはいずれも測定していません。
+- バルコニーソーラーの容量・発電量・回収期間を整理。PVGISと東京都の調査による発電量、2026年12月23日に読み取ったキット価格、日本・ドイツ・韓国の試算例を掲載します。
+- システム容量・想定発電量・回収期間を見積もりたいバルコニーソーラーの購入検討者
+- **発電量は場所と設置方法で変わります。PVGISの試算(傾斜35°・真南向き1kWp、2026年11月20日)では、シュトゥットガルトが年間約1,130kWh、ニコシアが約1,630kWhでした。** ドイツのVerbraucherzentrale(2026年7月24日)によると、垂直設置の400Wパネルは年約280kWhです。PromptQuorumは測定していません。
+- バルコニーソーラーはどれだけ発電し、いつ元が取れますか?
+- 発電量は日照、傾斜、向き、そして発電と同時にどれだけ自家消費できるかで決まります。PVGISの試算(1kWp、傾斜35°、真南向き、損失14%、2026年11月20日)では、シュトゥットガルトが年約1,130kWh、ニコシアが約1,630kWhでした。単純な回収期間は「キット価格÷年間の節約額」で、以下の出典が公表している条件で計算すると、約2.5年(ドイツ)から約40年(東京都の調査モデル)まで幅があります。キット価格、電気料金、パネル枚数が異なるためです。
+- PVGIS(2026年11月20日、1kWp、南向き35°、損失14%):シュトゥットガルト年約1,130kWh、ニコシア約1,630kWh
+- 東京都の調査:230Wのパネル1枚で、南向き60°なら年333kWh、南向き90°なら245kWh(モデル結果)
+- Verbraucherzentrale(2026年7月24日):垂直設置の400Wパネルは年約280kWh、うち約200kWhが購入電力の置き換えに
+- 2026年12月23日に読み取ったキット価格:ドイツ200〜300ユーロ+取付費、スペイン899ユーロ(400W)、ポルトガル設置込み918.90ユーロ
+- PromptQuorumは2026年12月23日にBRL・MXN・AEDの小型プラグイン式キットの価格を探しましたが、結果は見つかりませんでした
+- PVGISの基準試算(1kWp、傾斜35°、真南向き、損失14%、2026年11月20日):シュトゥットガルトは年約1,130kWh、ニコシアは約1,630kWhで、キプロスのほうが約44%多くなります。PVGISは2026年12月23日に利用できなかったため、この2件は再計算していません。
+- 垂直の手すり設置は発電量が下がります。Verbraucherzentraleによると、南向きバルコニーの垂直400Wパネルは年約280kWhで、東京都の調査は230Wパネル1枚について、南向き60°の333kWhに対し南向き90°では245kWhとモデル化しています。
+- 2026年12月23日に読み取ったキット価格は大きく異なります。ドイツは200〜300ユーロ+取付費、スペインの400Wは899ユーロ、ポルトガルは設置込み918.90ユーロ、東京都の調査は設置込み¥217,340です。PromptQuorumはBRL・MXN・AEDの小型プラグイン式キットの価格を見つけられませんでした。
+- 単純な回収期間(キット価格÷年間の節約額)は、ドイツで約2.5〜4.2年(Verbraucherzentraleの入力値)、東京都の調査の南向きパネルで29.2〜39.9年と幅があり、キット価格、枚数、電気料金がそれぞれ異なります。
+- パネル出力とインバーターの出力上限は別の数値です。ドイツについては、Verbraucherzentraleがインバーターで800W(交流)、モジュール合計で2,000Wpと示しています。
+- 東京都の調査では、蓄電池を加えると費用は¥537,340、回収期間は南向き60°で29.2年から54.4年に延びました。蓄電池が役立つかどうかは、余剰電力の買取単価と購入単価次第です。
+- **システムの容量は、ピーク時の使用量ではなく、冷蔵庫・ルーター・待機電力のように一日中動いているベースの電力使用量に合わせて決めてください。バルコニーソーラーは、消費電力の大きい機器を必要なときに動かすためのものではありません。** 小型のバルコニー用システムは、どの市場でもおおむね同じ出力帯に収まり、差が大きいのは設置場所がどれだけ日射を受けるかです。
+- 公表されている数値を見ると、パネル1枚で置き換えられる量はわずかです。Verbraucherzentrale(ページ日付2026年7月24日、2026年12月23日に読み取り)によると、日陰のない南向きバルコニーに垂直設置した400Wパネルは年約280kWhを発電し、購入電力を約200kWh減らします。これは発電量の約71%にあたります(PromptQuorumの計算)。東京都の調査(事業期間2025年7月21日〜2026年3月19日)は、230Wパネル1枚を、週5日不在で昼間は冷蔵庫のみという負荷でモデル化し、発電量の約75%が宅内で使われると見積もっています。いずれもモデルの結果で、Pro
+- 簡単な式は次のとおりです。年間の節約額=1kWpあたりの発電量×設置kWp×自家消費の割合×1kWhあたりの電気料金。単純な回収期間(年)=キット価格÷年間の節約額。割引、パネルの経年劣化、インバーターの交換、料金改定は考慮していません。
+- バルコニーソーラーの容量は、ピーク需要ではなく、ベースの連続的な電力使用量に合わせて決めます。
+- 家で常に電力を使っているもの(冷蔵庫、ルーター、待機中の機器)を考えてください。バルコニーシステムが現実的に置き換えられるのは、その分です。
+- **発電量(一定の設置容量が1年間に生む電力量)は、緯度、気候、傾斜、向きで変わります。表にはPromptQuorumが読み取った数値を、それぞれの算出方法とともに並べました。ツールや前提が異なるため、そのまま比較することはできません。** いずれもPromptQuorumの測定値ではありません。
+- EUの[PVGISツール](https://re.jrc.ec.europa.eu/pvg_tools/en/)(日射データPVGIS-SARAH3、システム損失14%、地平線の遮蔽を考慮)は、PromptQuorumが2026年11月20日に実行したとき、南向き35°でシュトゥットガルトが約1,130kWh/kWp、ニコシアが約1,630kWh/kWpでした。2026年12月23日にはJRCがPVGISへのアクセスを「1月3日まで一時利用不可」と案内するページへ転送していたため、この2件は再計算していません。
+- 東京都の調査は、NEDOの日射データから、パネル効率20.76%、インバーター効率96.5%で発電量を求めており、そのほかの損失係数は記載されていません。損失14%を含むPVGISの試算とは、kWpあたりの値を比較できません。スペイン、ポルトガル、ブラジル、メキシコ、湾岸地域については、PromptQuorumは2026年12月23日に発電量の数値を読み取っていません。ご自身の住所でPVGISやPVWattsを実行してください。
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026年11月20日
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026年11月20日
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- パネル1枚のkWpあたりの値は、PromptQuorumの計算(パネルのkWh÷パネルのkWp)です。韓国と米国の値は報道された推定で、PromptQuorumの計算ではありません。
+- **パネルの定格出力とマイクロインバーターの出力上限は別の数値です。コンセントに届く電力を決めるのは、多くの場合、各国の出力規制と結びついたインバーターの上限であり、パネルのピーク出力ではありません。** パネルをインバーターの通す量より大きくするのは普通のことで、意図的な場合も多くあります。パネルが理想的な条件で定格出力に達することはまれだからです。
+- ドイツについて、Verbraucherzentrale(2026年7月24日)は、インバーターで最大800W(交流)、接続できるパネルは合計2,000Wpまでとし、通常のSchukoコンセントはパネル出力960Wまでの機器向けと述べています。上限は国によって異なります。[ドイツのルール](/ja/balcony-solar/balkonkraftwerk-germany-rules)と[国別ガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide)をご覧ください。
+- マイクロインバーターの選び方は出力だけの問題ではありません。発電・回収のデータが自宅のネットワーク内にとどまるか、初期設定でメーカーのクラウドを経由するかも決まります。出力上限を比べるついでに、ローカルAPIへの対応も確認しておけば追加の費用はかかりません。確認ポイントは[クラウドなしでバルコニーソーラーを使う方法](/ja/balcony-solar/home-assistant-balcony-solar-no-cloud)をご覧ください。
+- **キット価格は、市場や付属品(取付金具、設置工事、マイクロインバーター)によって異なります。表には各価格をキットと出典とともに載せました。PromptQuorumが2026年12月23日に読み取ったもので、価格はたびたび変わります。PromptQuorumはこれらのキットを購入も試験もしていません。**
+- 200〜300ユーロ、取付+50〜100ユーロ/枚
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- [bright-saver.com](https://www.bright-saver.com/)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- ₩1,000,000、補助金は最大₩800,000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- 東京都の調査では、¥217,340が同調査のモデルで想定した設置費用で、調査の市場概観はドイツのプラグイン式セットを約¥48,000〜69,000、英国・米国のセットを約¥95,000〜175,000としています。PromptQuorumは2026年12月23日にBRL・MXN・AEDの小型プラグイン式キットの価格を探しましたが、見つかりませんでした。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。
+- **単純な回収期間は「キット価格÷年間の節約額」です。以下の例は表の出典が公表している入力値を使っており、結果はドイツの約2.5年から東京モデルの約40年まで開きます。**
+- 東京の年間の節約額は、自家消費1kWhあたり約¥29.8です(¥5,453÷183kWh、PromptQuorumの計算)。全国家庭電気製品公正取引協議会(Japan Fair Trade Council for Home Electrical Appliances)は、電力料金の目安単価として税込¥31/kWhを示しています(令和4年7月22日改定、2026年12月23日に読み取り)。Verbraucherzentrale自身は、ドイツで30ct/kWhなら回収は通常3〜5年以内としており、EnergySage(2026年11月9日)は米国の損益分岐を2〜5年と報じています。いずれもProm
+- キット300〜500ユーロ、Verbraucherzentrale
+- 単純な回収期間には、割引、パネルの経年劣化、インバーターの交換、料金改定を含めていません。韓国の値は報道された事業の数値(木浦市、2026年9月11日、edaily、2026年5月19日)で、補助金なしの結果はPromptQuorumの計算です。米国の行はEnergySage自身の例を再掲したものです。
+- **回収期間は、システム費用をそれが置き換える電力の年間価値で割ったものです。キット価格のほか、重要な入力値は発電量と電気料金の2つです。** 2026年12月23日に読み取った参考値は次のとおりです。ドイツの家庭の平均は[BDEWの秋の分析で2026年のこれまでの平均37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(ページ日付2026年10月28日)、米国の家庭向け平均は[EIAの月次データで2026年10月が18.64セント/kWh](https://www.eia.gov
+- 発電量については、国の平均に頼る前に、ご自身の住所・傾斜・向きで計算してください。EUの[PVGISツール](https://re.jrc.ec.europa.eu/pvg_tools/en/)とNLRの[PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)はkWpあたりの発電量を、ベルリン工科経済大学(HTW Berlin)の[Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)は自給率と回収期間を出力します(
+- **蓄電池を加えると回収が改善するのは、電力会社の余剰電力の買取単価が購入単価を大きく下回る場合です。共通の基準値はないため、ご自身の購入単価と買取単価を比べてください。** 蓄電池がない場合、日中に自宅の使用量を超えた余剰は、低い対価か無償で系統に流れるのが一般的です。現行の機器と米国の州ごとの法的制約は[蓄電池ガイド](/ja/balcony-solar/best-balcony-solar-batteries-2026)をご覧ください。
+- 東京都の調査では、230Wパネル1枚に蓄電池を加えると、設置費用は¥217,340から¥537,340に、単純な回収期間は南向き60°で29.2年から54.4年に延びました(南向き90°では39.9年から73.6年)。これは固有の価格・料金の前提を置いた1つのモデルです。一般的なケースは[蓄電池は必要か](/ja/balcony-solar/do-you-need-a-battery-balcony-solar)をご覧ください。
+- 日照の多い気候では、ドイツよりどれだけ発電量が増えますか?
+- PromptQuorumが2026年11月20日に実行したPVGISの試算(1kWp、傾斜35°、真南向き、損失14%、PVGIS-SARAH3データ)では、キプロスのニコシアが年約1,630kWh/kWp、シュトゥットガルト付近が約1,130kWh/kWpで、約44%多い結果でした。垂直の手すり設置はどちらの地点でも発電量が下がるため、予測ではなく相対的な比較としてご覧ください。
+- このガイドのすべての国の発電量データがありますか?
+- いいえ。2026年12月23日時点でPromptQuorumが発電量を読み取ったのは、ドイツとキプロス(PVGIS)、日本(東京都の調査)、そして報道された推定として韓国と米国です。スペイン、ポルトガル、ブラジル、メキシコ、湾岸地域は読み取っていません。1つの都市は国の平均ではありません。ご自身の住所でPVGISやPVWattsを実行してください。
+- パネル出力は理想的な条件でパネルが発電できる量で、インバーター上限はコンセントに届くことが許される量です。多くは各国の規則で制限されます。ドイツについて、Verbraucherzentrale(2026年7月24日)はインバーターで800W(交流)、モジュール合計2,000Wpと示しています。実際の出力は、パネルのピーク出力よりインバーターの上限で決まることが多くなります。
+- キット価格、電気料金、発電量、自家消費の割合で決まります。2026年12月23日に読み取った公表データでは、単純な回収期間はドイツの約2.5〜4.2年(Verbraucherzentraleの入力値)から、東京都のモデルの29.2〜39.9年まで幅があります。世界共通の1つの数字ではなく、上の式と計算ツールにご自身の数値を入れてください。
+- いいえ。購入単価に対する電力会社の余剰買取単価で決まります。東京都の調査では、蓄電池を加えたケースは南向き60°で回収期間が29.2年から54.4年に延びました。買取単価が小売料金に近い場合、蓄電池は費用が増えるだけで、回収はほとんど改善しません。
+- ブラジル、メキシコ、湾岸地域です。PromptQuorumは2026年12月23日にBRL・MXN・AEDの小型プラグイン式キットの価格を探しましたが、見つかりませんでした。そのため表の価格は、ドイツ、スペイン、ポルトガル、米国、日本、韓国のみで、それぞれ出典とキットを付けています。
+- システムはピーク時の使用量に合わせて選ぶべきですか?
+- いいえ。冷蔵庫やルーターのような常時稼働する機器のベース使用量に合わせてください。バルコニーソーラーは、消費電力の大きい機器のピークをまかなうためのものではありません。
+- 垂直の手すり設置は、傾斜設置よりどれだけ発電量が少ないですか?
+- 2026年12月23日に読み取った出典が示すのは差であり、固定の割合ではありません。東京都の調査は、230Wパネル1枚で南向き60°の年333kWhに対し南向き90°で245kWhとモデル化しており、約26%少なくなります(PromptQuorumの計算)。Verbraucherzentraleの垂直400Wパネル(約280kWh、700kWh/kWp)は、傾斜35°のシュトゥットガルトのPVGIS値約1,130kWh/kWpをかなり下回りますが、手法が異なります。日陰やバルコニーの奥行きでも結果は変わります。
+- EUのPVGISとNLRのPVWattsは、住所・傾斜・向きごとの発電量を出せます。HTW BerlinのStecker-Solar-Simulatorとco2onlineのBalkonkraftwerk計算機は、ドイツ向けの回収期間を見積もります。ご自身の電気料金、キット価格、自家消費の割合を入力し、複数のツールを見比べてください。
+- [バルコニーソーラーは元が取れる?](/ja/balcony-solar/balcony-solar-payback-worth-it) — 自家消費を含む回収期間の計算例
+- [日本のバルコニーソーラー](/ja/balcony-solar/balcony-solar-japan-status-2027) — 東京都の調査を詳しく解説
+- [韓国のバルコニーソーラー](/ja/balcony-solar/balcony-solar-south-korea) — 国の計画、補助金、自治体の支援
+- [ドイツのBalkonkraftwerkルール](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 出力上限と届出
+- [おすすめバルコニーソーラーキット](/ja/balcony-solar/best-balcony-solar-kits-2026) — 市場別のキット比較
+- [バルコニーソーラー設置ガイド](/ja/balcony-solar/balcony-solar-mounting-guide) — 手すり、壁、床への設置
+- バルコニーソーラーの容量・発電量・回収期間を国別に解説
+- バルコニーソーラーの容量・発電量・回収期間を整理。PVGISと東京都の調査による発電量、2026年12月23日に読み取ったキット価格、日本・ドイツ・韓国の試算例を掲載します。
+- システム容量・想定発電量・回収期間を見積もりたいバルコニーソーラーの購入検討者
+- 需要多大功率、在你的气候和安装方式下一块板发多少电、多久能回本,是三个相互独立的问题。本指南汇总了读取于2026年12月23日的带出处数值和算例;PromptQuorum没有测量其中任何一项。
+- 阳台光伏的容量、发电量与回本周期:PVGIS和东京都研究的发电量数据、读取于2026年12月23日的套件价格,以及德国、日本、韩国的回本算例。
+- **发电量取决于地点和安装方式:在PVGIS对倾角35°、朝南1kWp的计算中(2026年11月20日),斯图加特年发电约1,130kWh,尼科西亚约1,630kWh。** 据德国Verbraucherzentrale(2026年7月24日),垂直安装的400W组件年发电约280kWh。PromptQuorum没有测量这些数值。
+- 发电量取决于当地日照、倾角和朝向,也取决于你在发电的同时能用掉多少。在PVGIS的计算中(1kWp、倾角35°、朝南、损耗14%,2026年11月20日),斯图加特年发电约1,130kWh,尼科西亚约1,630kWh。简单回本周期等于套件价格除以每年节省的电费:按下文各来源公布的条件计算,从约2.5年(德国)到约40年(东京都的一项模型)不等,因为套件价格、电价和组件数量各不相同。
+- PVGIS(2026年11月20日,1kWp,朝南35°,损耗14%):斯图加特年发电约1,130kWh,尼科西亚约1,630kWh
+- 东京都的研究:一块230W组件在朝南60°时年发电333kWh,在朝南90°时为245kWh(模型结果)
+- Verbraucherzentrale(2026年7月24日):垂直安装的400W组件年发电约280kWh,其中约200kWh替代了外购电力
+- 读取于2026年12月23日的套件价格:德国200–300欧元加安装费,西班牙899欧元(400W),葡萄牙含安装918.90欧元
+- PromptQuorum于2026年12月23日搜索了以BRL、MXN、AED计价的小型即插即用套件价格,没有找到结果
+- PVGIS基准计算(1kWp,倾角35°,朝南,损耗14%,2026年11月20日):斯图加特年发电约1,130kWh,尼科西亚约1,630kWh,塞浦路斯多约44%。PVGIS在2026年12月23日无法使用,因此这两项计算没有重算。
+- 垂直栏杆安装发电较少:据Verbraucherzentrale,朝南阳台上垂直安装的400W组件年发电约280kWh;东京都的研究对一块230W组件建模,朝南90°为245kWh,朝南60°为333kWh。
+- 读取于2026年12月23日的套件价格差别很大:德国200–300欧元加安装费,西班牙400W为899欧元,葡萄牙含安装918.90欧元,东京都研究含安装¥217,340。PromptQuorum没有找到以BRL、MXN、AED计价的小型即插即用套件价格。
+- 简单回本周期(套件价格除以年节省额)在德国约为2.5–4.2年(Verbraucherzentrale的数据),在东京都研究中朝南组件为29.2–39.9年;套件价格、组件数量和电价各不相同。
+- 组件功率与逆变器输出上限是两个不同的数值:对德国,Verbraucherzentrale给出逆变器交流800W、组件合计2,000Wp。
+- 在东京都研究中,加装电池使成本升至¥537,340,朝南60°的回本周期由29.2年延长到54.4年;电池是否划算取决于余电收购价和你的购电价。
+- **请按基础持续用电来确定系统容量,也就是冰箱、路由器和待机设备这类全天运行的用电,而不是按峰值用电,因为阳台光伏并不是为按需驱动高功率电器而设计的。** 各市场的阳台系统大多处在相近的功率档位,更大的变量是安装位置能接收多少阳光。
+- 已公布的数据显示,一块组件能抵消的电量很有限。据Verbraucherzentrale(页面日期2026年7月24日,读取于2026年12月23日),在无遮挡的朝南阳台上垂直安装的400W组件年发电约280kWh,可减少约200kWh的外购电力,约占发电量的71%(PromptQuorum的计算)。东京都的研究(项目期间2025年7月21日至2026年3月19日)按一块230W组件、每周5天无人在家且白天仅有冰箱负载建模,估算约75%的发电量在家中被使用。两者都是模型结果,不是PromptQuorum的测量。
+- 一个简单公式:年节省额=每kWp发电量×安装kWp数×自用比例×每kWh电价,简单回本年数=套件价格÷年节省额。该公式不考虑折现、组件衰减、逆变器更换和电价变化。
+- 阳台光伏的容量应按基础持续用电来定,而不是按峰值需求。
+- 想想家里哪些设备一直在用电,比如冰箱、路由器和待机设备;阳台系统现实中能抵消的就是这部分。
+- **发电量(一定装机容量一年产生的电量)会随纬度、气候、倾角和朝向而变化,因此表中列出了PromptQuorum读取到的发电量数值及其方法;它们来自不同的工具和假设,不能直接比较。** 其中没有任何一项是PromptQuorum的测量值。
+- 欧盟的[PVGIS工具](https://re.jrc.ec.europa.eu/pvg_tools/en/)(辐射数据PVGIS-SARAH3,系统损耗14%,已计入地平线遮挡)在PromptQuorum于2026年11月20日运行时,朝南35°下斯图加特约为1,130kWh/kWp,尼科西亚约为1,630。2026年12月23日,JRC把PVGIS请求转到一个页面,称该服务在1月3日前暂时不可用,因此这两项计算没有重算。
+- 东京都的研究根据NEDO的辐射数据推算发电量,组件效率20.76%,逆变器效率96.5%,未列出其他损耗系数,所以其每kWp的数值无法与包含14%损耗的PVGIS计算相比。PromptQuorum在2026年12月23日没有读取到西班牙、葡萄牙、巴西、墨西哥或海湾地区的发电量数值;请用PVGIS或PVWatts计算你自己的地址。
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026年11月20日
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026年11月20日
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- 单块组件的每kWp数值是PromptQuorum的计算(组件kWh÷组件kWp)。韩国和美国的数值是媒体报道的估算,不是PromptQuorum的计算。
+- **组件的额定功率与微型逆变器的输出上限是两个不同的数值,决定插座端实际功率的通常是逆变器的上限(往往与当地的功率法规上限挂钩),而不是组件的峰值功率。** 组件功率可以高于逆变器允许通过的功率,这很正常,也常常是有意为之,因为组件很少能在理想条件下达到额定功率。
+- 对德国,Verbraucherzentrale(2026年7月24日)给出逆变器最大交流800W、接入组件合计2,000Wp,并指出标准Schuko插头适用于组件功率不超过960W的设备。各国上限不同,请参阅[德国规则](/zh/balcony-solar/balkonkraftwerk-germany-rules)和[国家指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide)。
+- 选择哪种微型逆变器影响的不只是功率:它决定你的发电和回本数据留在自己的网络内,还是默认经过厂商的云端。如果你本来就在比较输出上限,顺便检查是否支持本地API不需要额外成本;请参阅[不依赖云端使用阳台光伏](/zh/balcony-solar/home-assistant-balcony-solar-no-cloud)。
+- **套件价格因市场和随附内容(支架、安装、微型逆变器)而异,因此表中列出每个价格及其套件和来源,由PromptQuorum读取于2026年12月23日;价格经常变动,PromptQuorum没有购买或测试这些套件。**
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- [bright-saver.com](https://www.bright-saver.com/)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- 在东京都的研究中,¥217,340是其模型假设的安装成本,其市场调查列出德国即插即用套装约¥48,000–69,000,英国和美国套装约¥95,000–175,000。PromptQuorum于2026年12月23日搜索了以BRL、MXN和AED计价的小型即插即用套件价格,没有找到结果。美元价格按页面所示列出;各国价格可能因税费和进口成本而不同。
+- **简单回本周期等于套件价格除以年节省额;下面的算例使用表中所列来源公布的数据,结果从德国的约2.5年到东京模型的约40年不等。**
+- 东京的年节省额折合约¥29.8/kWh自用电量(¥5,453÷183kWh,PromptQuorum的计算)。日本家电公平交易协议会(Japan Fair Trade Council for Home Electrical Appliances)给出含税¥31/kWh作为电价参考(2022年7月22日修订,读取于2026年12月23日)。Verbraucherzentrale本身给出的德国数据是:按30ct/kWh,通常三到五年内回本;EnergySage(2026年11月9日)报道美国的盈亏平衡期为两到五年;这些都不是PromptQuorum的测量。
+- 套件300–500欧元;Verbraucherzentrale
+- 简单回本周期不考虑折现、组件衰减、逆变器更换和电价变化。韩国数值是媒体报道的项目数据(木浦市,2026年9月11日;edaily,2026年5月19日),无补贴的结果是PromptQuorum的计算。美国一行重复了EnergySage自己的示例。
+- **回本周期等于系统成本除以它所替代电力的年价值;因此除套件价格外,重要的两项数据是你的发电量和你的电价。** 读取于2026年12月23日的参考值:德国家庭平均电价为[BDEW秋季分析中2026年至今的37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(页面日期2026年10月28日),美国居民平均电价为[EIA月度数据中2026年10月的18.64美分/kWh](https://www.eia.gov/electricity/monthly/epm_table_grapher
+- 在发电量方面,依赖国家平均值之前,请先用计算器按你自己的地址、倾角和朝向计算:欧盟的[PVGIS工具](https://re.jrc.ec.europa.eu/pvg_tools/en/)和NLR的[PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)计算器可给出每kWp发电量,柏林应用技术大学(HTW Berlin)的[Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)则输出自给率和回本周期(其方法说明是Pr
+- **当电力公司对上网余电的付费明显低于购电价时,加装电池才会明显改善回本;并不存在统一的临界值,请对比你自己的购电价和余电收购价。** 没有电池时,白天超出你当时用电量的余电通常以很低或为零的补偿送入电网;当前的设备及其在美国的州级法律限制,请参阅[电池选购指南](/zh/balcony-solar/best-balcony-solar-batteries-2026)。
+- 在东京都的研究中,为一块230W组件加装电池,安装成本由¥217,340升至¥537,340,朝南60°的简单回本周期由29.2年延长到54.4年(朝南90°由39.9年到73.6年)。这只是一个带有自己价格和电价假设的模型;一般情形请参阅[你需要电池吗](/zh/balcony-solar/do-you-need-a-battery-balcony-solar)。
+- 在PromptQuorum于2026年11月20日做的PVGIS计算中(1kWp,倾角35°,朝南,损耗14%,PVGIS-SARAH3数据),塞浦路斯尼科西亚年发电约1,630kWh/kWp,斯图加特附近约1,130kWh/kWp,多约44%。两地垂直栏杆安装的发电量都更低,请把它当作相对比较,而不是预测。
+- 没有。2026年12月23日,PromptQuorum读取到了德国和塞浦路斯(PVGIS)、日本(东京都研究)的发电量数值,以及作为媒体报道估算的韩国和美国;西班牙、葡萄牙、巴西、墨西哥和海湾地区没有读取到。一座城市不是全国平均值;请用PVGIS或PVWatts计算你自己的地址。
+- 组件功率是组件在理想条件下能发出的电量;逆变器上限是允许送到你插座的电量,往往受当地规则限制。对德国,Verbraucherzentrale(2026年7月24日)给出逆变器交流800W、组件合计2,000Wp。实际输出通常更多由逆变器上限而非组件峰值功率决定。
+- 取决于套件价格、电价、发电量和你的自用比例。在读取于2026年12月23日的已公布数据中,简单回本周期从德国约2.5–4.2年(Verbraucherzentrale的数据)到东京都一项模型的29.2–39.9年不等。请用上面的公式和计算器代入你自己的数字,而不是一个全球统一数字。
+- 不一定。这取决于电力公司的余电收购价与你购电价的关系。在东京都的研究中,有电池的情形使朝南60°的回本周期由29.2年延长到54.4年。如果电力公司按接近完整零售电价收购余电,电池只会增加成本,而对回本几乎没有改善。
+- 巴西、墨西哥和海湾地区。PromptQuorum于2026年12月23日搜索了以BRL、MXN和AED计价的小型即插即用套件价格,没有找到结果,因此表中只列出德国、西班牙、葡萄牙、美国、日本和韩国的价格,并附各自的来源和套件。
+- 不应该。请按基础持续用电(冰箱、路由器等一直开着的设备)来定,因为阳台光伏并不是为满足高功率电器的峰值需求而设计的。
+- 读取于2026年12月23日的来源显示的是差距,而不是固定百分比。东京都的研究对一块230W组件建模,朝南90°年发电245kWh,朝南60°为333kWh,约少26%(PromptQuorum的计算)。Verbraucherzentrale的垂直400W组件(约280kWh,即700kWh/kWp)明显低于PVGIS给出的斯图加特35°约1,130kWh/kWp,但两者方法不同。遮挡和阳台进深也会改变结果。
+- 欧盟的PVGIS和NLR的PVWatts可按你的地址、倾角和朝向给出发电量;HTW Berlin的Stecker-Solar-Simulator和co2online的Balkonkraftwerk计算器可估算德国的回本周期。请输入你自己的电价、套件价格和自用比例,并比较多个工具。
+- [阳台光伏值得装吗?](/zh/balcony-solar/balcony-solar-payback-worth-it) — 含自用比例的回本算例
+- [日本的阳台光伏](/zh/balcony-solar/balcony-solar-japan-status-2027) — 东京都研究详解
+- [韩国的阳台光伏](/zh/balcony-solar/balcony-solar-south-korea) — 国家计划、补贴和地方支持
+- [德国Balkonkraftwerk规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 功率上限与登记
+- [最佳阳台光伏套件](/zh/balcony-solar/best-balcony-solar-kits-2026) — 按市场对比套件
+- [阳台光伏安装指南](/zh/balcony-solar/balcony-solar-mounting-guide) — 栏杆、墙面和地面安装
+- 阳台光伏的容量、发电量与回本周期:PVGIS和东京都研究的发电量数据、读取于2026年12月23日的套件价格,以及德国、日本、韩国的回本算例。
+- Panneau solaire de balcon : taille, rendement et amortissement par pays
+- Panneau solaire de balcon : amortissement et rendement
+- La puissance dont vous avez besoin, la production d\'un panneau selon votre climat et votre montage, et le temps qu\'il met à s\'amortir sont trois questions distinctes. Ce guide donne des valeurs sourcées, lues le 23 décembre 2026, et des exemples chiffrés ; PromptQuorum n\'en a mesuré aucun.
+- Amortissement panneau solaire de balcon : rendements sourcés (PVGIS, Tokyo), prix de kits lus le 23 décembre 2026 et exemples (Allemagne, Japon).
+- Acheteurs de panneaux solaires de balcon qui estiment la taille du système, la production attendue et le délai d\'amortissement
+- amortissement panneau solaire balcon
+- amortissement panneau solaire
+- amortissement panneaux solaires
+- panneau solaire balcon rendement
+- taille panneau solaire balcon
+- **Le rendement dépend du lieu : PVGIS (1 kWc plein sud, 20 novembre 2026) donne environ 1 130 kWh par an à Stuttgart et 1 630 kWh à Nicosie.** Verbraucherzentrale (24 juillet 2026) : module vertical de 400 W, environ 280 kWh. PromptQuorum n\'a rien mesuré.
+- Combien mon panneau solaire de balcon produira-t-il, et quand sera-t-il amorti ?
+- La production dépend de l\'ensoleillement local, de l\'inclinaison et de l\'orientation, ainsi que de la part que vous consommez au moment où elle est produite. Dans des calculs PVGIS (1 kWc, inclinaison de 35°, plein sud, 14 % de pertes, 20 novembre 2026), Stuttgart donne environ 1 130 kWh par an e
+- PVGIS (20 novembre 2026, 1 kWc, 35° sud, 14 % de pertes) : Stuttgart environ 1 130 kWh par an, Nicosie environ 1 630
+- Étude de l\'administration métropolitaine de Tokyo : un module de 230 W produit 333 kWh par an à 60° sud et 245 kWh à 90° sud (résultats de modèle)
+- Verbraucherzentrale (24 juillet 2026) : un module vertical de 400 W produit environ 280 kWh par an, dont environ 200 kWh remplacent de l\'électricité achetée
+- Prix de kits lus le 23 décembre 2026 : Allemagne 200–300 € plus le montage, Espagne 899 € (400 W), Portugal 918,90 € installation comprise
+- PromptQuorum n\'a trouvé, le 23 décembre 2026, aucun prix de petit kit enfichable en BRL, MXN ou AED
+- De quelle puissance avez-vous besoin ?
+- Puissance du panneau et limite de l\'onduleur
+- Exemples d\'amortissement à partir de données publiées
+- Quelles données pour votre propre estimation ?
+- Calculs de référence PVGIS (1 kWc, inclinaison de 35°, plein sud, 14 % de pertes, 20 novembre 2026) : Stuttgart environ 1 130 kWh par an, Nicosie environ 1 630, soit environ 44 % de plus à Chypre. PVGIS était indisponible le 23 décembre 2026 ; ces deux calculs n\'ont donc pas été refaits.
+- Une fixation verticale sur garde-corps produit moins : selon la Verbraucherzentrale, un module vertical de 400 W sur un balcon plein sud produit environ 280 kWh par an, et l\'étude de Tokyo modélise 245 kWh pour un module de 230 W à 90° sud contre 333 kWh à 60° sud.
+- Les prix de kits lus le 23 décembre 2026 varient fortement : 200–300 € plus le montage en Allemagne, 899 € pour 400 W en Espagne, 918,90 € installation comprise au Portugal, ¥217 340 installation comprise dans l\'étude de Tokyo. PromptQuorum n\'a trouvé aucun prix de petit kit enfichable en BRL, MXN
+- L\'amortissement simple (prix du kit divisé par l\'économie annuelle) va d\'environ 2,5–4,2 ans en Allemagne (données de la Verbraucherzentrale) à 29,2–39,9 ans pour des modules orientés au sud dans l\'étude de Tokyo ; le prix du kit, le nombre de modules et le tarif diffèrent à chaque fois.
+- La puissance du panneau et la puissance de sortie de l\'onduleur sont deux valeurs différentes : pour l\'Allemagne, la Verbraucherzentrale indique 800 W CA à l\'onduleur et 2 000 Wc de modules.
+- Dans l\'étude de Tokyo, une batterie a porté le coût à ¥537 340 et l\'amortissement à 54,4 ans (contre 29,2) à 60° sud ; l\'intérêt d\'une batterie pour vous dépend de votre rachat du surplus et de votre prix d\'achat.
+- De quelle puissance avez-vous besoin ?
+- **Dimensionnez votre système sur votre consommation continue de base, c\'est-à-dire les appareils qui tournent toute la journée comme un réfrigérateur, un routeur ou des appareils en veille, plutôt que sur votre pic de consommation, car un panneau solaire de balcon n\'est pas conçu pour alimenter à 
+- Les chiffres publiés montrent combien un seul module compense peu. Selon la Verbraucherzentrale (page datée du 24 juillet 2026, lue le 23 décembre 2026), un module de 400 W monté à la verticale sur un balcon plein sud sans ombre produit environ 280 kWh par an et réduit l\'électricité achetée d\'envi
+- Une formule simple : économie annuelle = rendement par kWc × kWc installés × part que vous consommez vous-même × votre prix par kWh, et amortissement simple en années = prix du kit ÷ économie annuelle. Elle ignore l\'actualisation, le vieillissement des panneaux, le remplacement de l\'onduleur et l\
+- Dimensionnez un panneau solaire de balcon sur votre consommation continue de base, pas sur votre pic de demande.
+- Pensez à ce qui consomme en permanence chez vous, comme le réfrigérateur, le routeur et les appareils en veille : c\'est ce qu\'un système de balcon peut raisonnablement compenser.
+- **Le rendement solaire, c\'est-à-dire l\'électricité produite en un an par une puissance installée donnée, varie selon la latitude, le climat, l\'inclinaison et l\'orientation ; le tableau liste donc les valeurs de rendement lues par PromptQuorum avec leur méthode, issues d\'outils et d\'hypothèses 
+- L\'[outil PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) de l\'UE (données de rayonnement PVGIS-SARAH3, 14 % de pertes du système, ombrage de l\'horizon inclus) a donné environ 1 130 kWh/kWc pour Stuttgart et environ 1 630 pour Nicosie à 35° plein sud lorsque PromptQuorum l\'a utilisé le 20 novem
+- L\'étude de l\'administration métropolitaine de Tokyo déduit le rendement des données de rayonnement NEDO avec un rendement de module de 20,76 % et un rendement d\'onduleur de 96,5 %, sans autre facteur de pertes ; ses valeurs par kWc ne sont donc pas comparables aux calculs PVGIS, qui incluent 14 %
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 novembre 2026
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20 novembre 2026
+- Vertical, module de 400 W, sud
+- ≈ 280 kWh par an (700/kWc)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 60° sud, un module de 230 W
+- 333 kWh par an (≈ 1 448/kWc)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 90° sud, un module de 230 W
+- 245 kWh par an (≈ 1 065/kWc)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Balcon, modules de 300–500 W
+- 30–60 kWh par mois (presse)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh par mois (presse)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- Les valeurs par kWc pour un seul module sont des calculs de PromptQuorum (kWh du module ÷ kWc du module). Les valeurs pour la Corée et les États-Unis sont des estimations rapportées par la presse, pas des calculs de PromptQuorum.
+- Puissance du panneau et limite de l\'onduleur
+- **La puissance nominale de votre panneau et la limite de sortie de votre micro-onduleur sont deux valeurs distinctes, et c\'est généralement la limite de l\'onduleur, souvent liée au plafond de puissance réglementaire local, qui détermine la puissance arrivant à votre prise, non la puissance crête d
+- Pour l\'Allemagne, la Verbraucherzentrale (24 juillet 2026) indique un maximum de 800 W CA à l\'onduleur et de 2 000 Wc de modules raccordés, et précise qu\'une prise Schuko standard convient aux appareils jusqu\'à 960 W de puissance de modules. Les limites varient selon les pays ; voir les [règles 
+- Le choix du micro-onduleur ne se limite pas à la puissance : il détermine aussi si vos données de production et d\'amortissement restent sur votre réseau local ou passent par défaut par le cloud du fabricant. Si vous comparez déjà les limites de sortie, vérifier en plus la prise en charge d\'une API
+- **Les prix des kits varient selon le marché et le contenu (montage, installation, micro-onduleur) ; le tableau indique donc chaque prix avec son kit et sa source, lus par PromptQuorum le 23 décembre 2026 ; les prix changent souvent, et PromptQuorum n\'a acheté ni testé aucun de ces kits.**
+- 2 modules standard, kit à monter
+- 200–300 €, montage +50–100 €/module
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- Kit de 800 W, 4 panneaux, installé
+- 1 100 € (affiché comme épuisé)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- Kit de 300 Wc, 2 panneaux, installé
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- Kit de 180 W ou 360 W, prix membre
+- Dès 299 $ (titre de page)
+- [bright-saver.com](https://www.bright-saver.com/)
+- Un module de 230 W (modèle de l\'étude)
+- ¥217 340 installé (étude)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- Système de 500 W (programme de Mokpo)
+- ₩1 000 000, aide jusqu\'à ₩800 000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- Aucun trouvé le 23 décembre 2026
+- Dans l\'étude de Tokyo, ¥217 340 est le coût installé supposé pour son modèle, et son étude de marché indique des kits enfichables allemands à environ ¥48 000–69 000 et des kits britanniques et américains à environ ¥95 000–175 000. PromptQuorum a cherché le 23 décembre 2026 un prix de petit kit enfi
+- Exemples d\'amortissement à partir de données publiées
+- **L\'amortissement simple est le prix du kit divisé par l\'économie annuelle ; les exemples ci-dessous utilisent les données publiées par les sources citées dans le tableau, et les résultats vont d\'environ 2,5 ans en Allemagne à environ 40 ans dans le modèle de Tokyo.**
+- L\'économie annuelle à Tokyo correspond à environ ¥29,8 par kWh autoconsommé (¥5 453 ÷ 183 kWh, calcul de PromptQuorum). Le Japan Fair Trade Council for Home Electrical Appliances donne ¥31 par kWh, taxes comprises, comme tarif indicatif (révisé le 22 juillet 2022, lu le 23 décembre 2026). La Verbra
+- ≈ 120 € (400 kWh à 30 ct)
+- Kit 300–500 € ; Verbraucherzentrale
+- 230 W, ¥217 340 ; étude de Tokyo
+- 230 W, ¥217 340 ; étude de Tokyo
+- Mokpo, Corée du Sud (aide)
+- ≈ ₩120 000 (₩10 000 × 12)
+- Mokpo, Corée du Sud (sans aide)
+- ≈ ₩120 000 (₩10 000 × 12)
+- ₩1 000 000 au total, 500 W
+- 300 $ par an (exemple EnergySage)
+- Kit 500–1 500 $ ; EnergySage
+- L\'amortissement simple ignore l\'actualisation, le vieillissement des panneaux, le remplacement de l\'onduleur et l\'évolution des tarifs. Les valeurs coréennes sont des chiffres de programme rapportés par la presse (Mokpo, 11 septembre 2026 ; edaily, 19 mai 2026), et le résultat sans aide est un c
+- **L\'amortissement est le coût du système divisé par la valeur annuelle de l\'électricité qu\'il remplace ; après le prix du kit, les deux données qui comptent sont donc votre rendement et votre prix de l\'électricité.** Repères lus le 23 décembre 2026 : la moyenne des ménages allemands était de [37
+- Côté rendement, lancez un calculateur pour votre adresse, votre inclinaison et votre orientation avant de vous fier à une moyenne par pays : l\'[outil PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) de l\'UE et le calculateur [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/) du NLR donne
+- **Ajouter une batterie améliore l\'économie de l\'amortissement surtout lorsque votre fournisseur rémunère le surplus injecté nettement moins que le prix de l\'électricité achetée ; il n\'existe pas de seuil universel, comparez donc votre prix d\'achat et votre rachat du surplus.** Sans batterie, le
+- Dans l\'étude de l\'administration métropolitaine de Tokyo, l\'ajout d\'une batterie à un module de 230 W a fait passer le coût installé de ¥217 340 à ¥537 340 et l\'amortissement simple de 29,2 à 54,4 ans à 60° sud (de 39,9 à 73,6 ans à 90° sud). C\'est un modèle avec ses propres hypothèses de prix
+- Combien de rendement solaire de plus un climat ensoleillé produit-il par rapport à l\'Allemagne ?
+- Dans les calculs PVGIS réalisés par PromptQuorum le 20 novembre 2026 (1 kWc, inclinaison de 35°, plein sud, 14 % de pertes, données PVGIS-SARAH3), Nicosie à Chypre donne environ 1 630 kWh/kWc par an contre environ 1 130 kWh/kWc près de Stuttgart, soit environ 44 % de plus. Une fixation verticale sur
+- Avez-vous des données de rendement pour chaque pays de ce guide ?
+- Non. Le 23 décembre 2026, PromptQuorum avait lu des valeurs de rendement pour l\'Allemagne et Chypre (PVGIS), le Japon (étude de Tokyo) et, comme estimations rapportées par la presse, la Corée du Sud et les États-Unis ; il n\'en a lu aucune pour l\'Espagne, le Portugal, le Brésil, le Mexique ou la r
+- La puissance du panneau est ce qu\'il peut produire dans des conditions idéales ; la limite de l\'onduleur est ce qui peut arriver à votre prise, souvent plafonné par des règles locales. Pour l\'Allemagne, la Verbraucherzentrale (24 juillet 2026) indique 800 W CA à l\'onduleur et 2 000 Wc de modules
+- En combien de temps un panneau solaire de balcon s\'amortit-il ?
+- Cela dépend du prix du kit, du tarif, du rendement et de la part que vous consommez vous-même. Dans les données publiées lues le 23 décembre 2026, l\'amortissement simple va d\'environ 2,5–4,2 ans en Allemagne (données de la Verbraucherzentrale) à 29,2–39,9 ans dans un modèle de l\'administration mé
+- Non. Cela dépend de la rémunération du surplus par votre fournisseur par rapport à votre prix d\'achat. Dans l\'étude de l\'administration métropolitaine de Tokyo, le cas avec batterie a fait passer l\'amortissement de 29,2 à 54,4 ans à 60° sud. Si votre fournisseur rémunère le surplus près du tarif
+- Pour quels marchés ce guide ne donne-t-il aucun prix de kit ?
+- Le Brésil, le Mexique et la région du Golfe. PromptQuorum a cherché le 23 décembre 2026 un prix de petit kit enfichable en BRL, MXN et AED et n\'en a trouvé aucun ; le tableau ne liste donc des prix que pour l\'Allemagne, l\'Espagne, le Portugal, les États-Unis, le Japon et la Corée du Sud, chacun a
+- Dois-je dimensionner mon système sur ma consommation de pointe ?
+- Non. Dimensionnez-le sur votre consommation continue de base (appareils toujours allumés comme un réfrigérateur ou un routeur), car un panneau solaire de balcon n\'est pas conçu pour couvrir la demande de pointe d\'appareils très gourmands.
+- De combien une fixation verticale sur garde-corps produit-elle moins qu\'une fixation inclinée ?
+- Les sources lues le 23 décembre 2026 montrent un écart, pas un pourcentage fixe. L\'étude de l\'administration métropolitaine de Tokyo modélise 245 kWh par an pour un module de 230 W à 90° sud contre 333 kWh à 60° sud, soit environ 26 % de moins (calcul de PromptQuorum). Le module vertical de 400 W 
+- Quels outils puis-je utiliser pour ma propre estimation ?
+- Le PVGIS de l\'UE et le calculateur PVWatts du NLR donnent le rendement pour votre adresse, votre inclinaison et votre orientation, et le Stecker-Solar-Simulator de la HTW Berlin ainsi que le calculateur Balkonkraftwerk de co2online estiment l\'amortissement pour l\'Allemagne. Saisissez votre propre
+- [Un panneau solaire de balcon est-il rentable ?](/fr/balcony-solar/balcony-solar-payback-worth-it) — un exemple d\'amortissement chiffré avec autoconsommation
+- [Panneau solaire de balcon au Japon](/fr/balcony-solar/balcony-solar-japan-status-2027) — l\'étude de Tokyo en détail
+- [Panneau solaire de balcon en Corée du Sud](/fr/balcony-solar/balcony-solar-south-korea) — plan national, aide et subventions locales
+- [Règles du Balkonkraftwerk en Allemagne](/fr/balcony-solar/balkonkraftwerk-germany-rules) — limites de puissance et déclaration
+- [Les meilleurs kits solaires de balcon](/fr/balcony-solar/best-balcony-solar-kits-2026) — comparatif de kits par marché
+- [Guide de montage des panneaux solaires de balcon](/fr/balcony-solar/balcony-solar-mounting-guide) — garde-corps, mur et sol
+- Panneau solaire de balcon : taille, rendement et amortissement par pays
+- Amortissement panneau solaire de balcon : rendements sourcés (PVGIS, Tokyo), prix de kits lus le 23 décembre 2026 et exemples (Allemagne, Japon).
+- Acheteurs de panneaux solaires de balcon qui estiment la taille du système, la production attendue et le délai d\'amortissement
+- Dimensionnement du solaire de balcon
+- 베란다 태양광의 용량·발전량·투자회수 기간: 국가별 비교
+- 베란다 태양광 발전량과 투자회수 기간, 국가별 비교
+- 필요한 용량, 우리 집 기후와 설치 방식에서의 발전량, 원금을 회수하는 데 걸리는 기간은 서로 다른 세 가지 질문입니다. 이 가이드는 2026년 12월 23일에 읽은 출처 있는 수치와 계산 예시를 정리했으며, PromptQuorum은 어느 것도 측정하지 않았습니다.
+- 베란다 태양광의 용량, 발전량, 투자회수 기간을 정리했습니다. PVGIS와 도쿄도 연구의 발전량, 2026년 12월 23일에 읽은 키트 가격, 한국·독일·일본 계산 예시를 담았습니다.
+- 시스템 용량, 예상 발전량, 투자회수 기간을 가늠하려는 베란다 태양광 구매 검토자
+- **발전량은 장소와 설치 방식에 따라 달라집니다. PVGIS 계산(경사 35°, 정남향 1kWp, 2026년 11월 20일)에서 슈투트가르트는 연간 약 1,130kWh, 니코시아는 약 1,630kWh였습니다.** 독일 Verbraucherzentrale(2026년 7월 24일)에 따르면 수직 설치한 400W 모듈은 연간 약 280kWh입니다. PromptQuorum은 측정하지 않았습니다.
+- 베란다 태양광은 얼마나 발전하고, 언제 원금을 회수할 수 있습니까?
+- 발전량은 지역의 일사량, 경사, 방향, 그리고 발전하는 동안 직접 쓰는 전력의 비율에 따라 달라집니다. PVGIS 계산(1kWp, 경사 35°, 정남향, 손실 14%, 2026년 11월 20일)에서 슈투트가르트는 연간 약 1,130kWh, 니코시아는 약 1,630kWh였습니다. 단순 투자회수 기간은 키트 가격을 연간 절감액으로 나눈 값이며, 아래 출처가 공개한 조건으로 계산하면 약 2.5년(독일)에서 약 40년(도쿄도 모델)까지 차이가 납니다. 키트 가격, 전기요금, 모듈 수가 다르기 때문입니다.
+- PVGIS(2026년 11월 20일, 1kWp, 남향 35°, 손실 14%): 슈투트가르트 연간 약 1,130kWh, 니코시아 약 1,630kWh
+- 도쿄도 연구: 230W 모듈 1장은 남향 60°에서 연간 333kWh, 남향 90°에서 245kWh(모델 결과)
+- Verbraucherzentrale(2026년 7월 24일): 수직 설치한 400W 모듈은 연간 약 280kWh이며, 그중 약 200kWh가 구매 전력을 대체
+- 2026년 12월 23일에 읽은 키트 가격: 독일 200~300유로와 별도 설치 부품, 스페인 899유로(400W), 포르투갈 설치 포함 918.90유로
+- PromptQuorum은 2026년 12월 23일에 BRL·MXN·AED 기준의 소형 플러그인 키트 가격을 검색했으나 결과를 찾지 못했습니다
+- PVGIS 기준 계산(1kWp, 경사 35°, 정남향, 손실 14%, 2026년 11월 20일): 슈투트가르트는 연간 약 1,130kWh, 니코시아는 약 1,630kWh로 키프로스가 약 44% 더 많았습니다. PVGIS는 2026년 12월 23일에 이용할 수 없어서 이 두 계산은 다시 하지 않았습니다.
+- 수직 난간 설치는 발전량이 더 적습니다. Verbraucherzentrale에 따르면 남향 발코니의 수직 400W 모듈은 연간 약 280kWh이며, 도쿄도 연구는 230W 모듈 1장을 남향 60°에서 333kWh, 남향 90°에서 245kWh로 모델링했습니다.
+- 2026년 12월 23일에 읽은 키트 가격은 편차가 큽니다. 독일은 200~300유로와 별도 설치 부품, 스페인 400W는 899유로, 포르투갈은 설치 포함 918.90유로, 도쿄도 연구는 설치 포함 ¥217,340입니다. PromptQuorum은 BRL·MXN·AED 기준의 소형 플러그인 키트 가격을 찾지 못했습니다.
+- 단순 투자회수 기간(키트 가격÷연간 절감액)은 독일에서 약 2.5~4.2년(Verbraucherzentrale 입력값), 도쿄도 연구의 남향 모듈에서 29.2~39.9년으로 차이가 크며, 키트 가격, 모듈 수, 전기요금이 각각 다릅니다.
+- 모듈 출력과 인버터 출력 상한은 서로 다른 수치입니다. 독일의 경우 Verbraucherzentrale는 인버터 교류 800W, 모듈 합계 2,000Wp를 제시합니다.
+- 도쿄도 연구에서 배터리를 더하면 비용이 ¥537,340으로 늘고 남향 60°의 투자회수 기간은 29.2년에서 54.4년으로 길어졌습니다. 배터리가 도움이 되는지는 잉여 전력의 매입 단가와 구매 단가에 달려 있습니다.
+- **시스템 용량은 피크 사용량이 아니라 냉장고, 공유기, 대기 전력처럼 하루 종일 켜져 있는 기본 전력 사용량에 맞추십시오. 베란다 태양광은 전력 소비가 큰 기기를 필요할 때 구동하도록 설계된 것이 아닙니다.** 소형 베란다 시스템은 시장마다 비슷한 출력대에 들어가며, 더 큰 변수는 설치 장소가 받는 햇빛의 양입니다.
+- 공개된 수치를 보면 모듈 1장이 상쇄하는 양은 많지 않습니다. Verbraucherzentrale(페이지 날짜 2026년 7월 24일, 2026년 12월 23일에 읽음)에 따르면 그늘이 없는 남향 발코니에 수직 설치한 400W 모듈은 연간 약 280kWh를 발전하고 구매 전력을 약 200kWh 줄이며, 이는 발전량의 약 71%입니다(PromptQuorum의 계산). 도쿄도 연구(사업 기간 2025년 7월 21일~2026년 3월 19일)는 230W 모듈 1장을 주 5일 부재 중이고 낮에는 냉장고만 가동되는 부하로 모델링하여, 발전량의
+- 간단한 식은 다음과 같습니다. 연간 절감액 = kWp당 발전량 × 설치 kWp × 직접 소비 비율 × kWh당 전기요금이며, 단순 투자회수 기간(년) = 키트 가격 ÷ 연간 절감액입니다. 할인, 모듈 노후화, 인버터 교체, 요금 변경은 반영하지 않았습니다.
+- 베란다 태양광의 용량은 피크 수요가 아니라 기본적인 상시 전력 사용량에 맞춰 정합니다.
+- 집에서 늘 전력을 쓰는 것, 예를 들어 냉장고, 공유기, 대기 중인 기기를 떠올려 보십시오. 베란다 시스템이 현실적으로 대체할 수 있는 것은 그 부분입니다.
+- **발전량(일정한 설치 용량이 1년 동안 만드는 전력량)은 위도, 기후, 경사, 방향에 따라 달라지므로, 표에는 PromptQuorum이 읽은 수치를 각각의 산출 방법과 함께 실었습니다. 도구와 가정이 서로 달라 직접 비교할 수 없습니다.** 어느 것도 PromptQuorum이 측정한 값이 아닙니다.
+- EU의 [PVGIS 도구](https://re.jrc.ec.europa.eu/pvg_tools/en/)(일사 데이터 PVGIS-SARAH3, 시스템 손실 14%, 지평선 차폐 반영)는 PromptQuorum이 2026년 11월 20일에 실행했을 때 남향 35°에서 슈투트가르트 약 1,130kWh/kWp, 니코시아 약 1,630kWh/kWp를 보였습니다. 2026년 12월 23일에는 JRC가 PVGIS 요청을 서비스가 1월 3일까지 일시적으로 중단되었다는 안내 페이지로 연결했으므로, 이 두 계산은 다시 하지 않았습니다.
+- 도쿄도 연구는 NEDO 일사 데이터에서 모듈 효율 20.76%, 인버터 효율 96.5%로 발전량을 구했으며 그 밖의 손실 계수는 기재하지 않았습니다. 따라서 손실 14%를 포함한 PVGIS 계산과는 kWp당 수치를 비교할 수 없습니다. 스페인, 포르투갈, 브라질, 멕시코, 걸프 지역의 발전량 수치는 PromptQuorum이 2026년 12월 23일에 읽지 못했습니다. 본인 주소로 PVGIS나 PVWatts를 실행해 보십시오.
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026년 11월 20일
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 2026년 11월 20일
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- 모듈 1장의 kWp당 수치는 PromptQuorum의 계산(모듈 kWh ÷ 모듈 kWp)입니다. 한국과 미국의 수치는 보도된 추정치이며 PromptQuorum의 계산이 아닙니다.
+- **모듈의 정격 출력과 마이크로 인버터의 출력 상한은 서로 다른 수치이며, 콘센트에 도달하는 전력을 정하는 것은 대개 각국의 출력 규제와 연결된 인버터 상한이지 모듈의 최대 출력이 아닙니다.** 모듈 출력이 인버터가 통과시키는 양보다 큰 것은 정상이며 의도적인 경우도 많습니다. 모듈이 이상적인 조건에서 정격 출력에 도달하는 일은 드물기 때문입니다.
+- 독일의 경우 Verbraucherzentrale(2026년 7월 24일)는 인버터 최대 교류 800W, 연결 모듈 합계 2,000Wp를 제시하고, 일반 Schuko 콘센트는 모듈 출력 960W 이하의 기기용이라고 설명합니다. 상한은 나라마다 다릅니다. [독일 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules)과 [국가별 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide)를 참고하십시오.
+- 마이크로 인버터 선택은 출력만의 문제가 아닙니다. 발전·회수 데이터가 내 네트워크에 머무는지, 기본적으로 제조사 클라우드를 거치는지도 정해집니다. 출력 상한을 비교하는 김에 로컬 API 지원 여부도 확인하면 추가 비용이 들지 않습니다. 확인할 점은 [클라우드 없이 베란다 태양광 사용하기](/ko/balcony-solar/home-assistant-balcony-solar-no-cloud)를 참고하십시오.
+- **키트 가격은 시장과 포함 구성(설치 부품, 설치 공사, 마이크로 인버터)에 따라 다르므로, 표에는 각 가격을 키트와 출처와 함께 실었습니다. PromptQuorum이 2026년 12월 23일에 읽은 값이며 가격은 자주 바뀝니다. PromptQuorum은 이 키트들을 구매하거나 시험하지 않았습니다.**
+- 200~300유로, 설치 부품 장당 +50~100유로
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- [bright-saver.com](https://www.bright-saver.com/)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- ₩1,000,000, 보조금 최대 ₩800,000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- 도쿄도 연구에서 ¥217,340은 해당 모델이 가정한 설치 비용이며, 연구의 시장 조사는 독일 플러그인 세트를 약 ¥48,000~69,000, 영국·미국 세트를 약 ¥95,000~175,000으로 제시합니다. PromptQuorum은 2026년 12월 23일에 BRL·MXN·AED 기준의 소형 플러그인 키트 가격을 검색했으나 찾지 못했습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다.
+- **단순 투자회수 기간은 키트 가격을 연간 절감액으로 나눈 값입니다. 아래 예시는 표에 적은 출처가 공개한 입력값을 쓰며, 결과는 독일의 약 2.5년에서 도쿄 모델의 약 40년까지 벌어집니다.**
+- 도쿄의 연간 절감액은 직접 소비한 1kWh당 약 ¥29.8입니다(¥5,453 ÷ 183kWh, PromptQuorum의 계산). 일본 전국가정전기제품공정거래협의회(Japan Fair Trade Council for Home Electrical Appliances)는 전기요금 기준 단가로 세금 포함 ¥31/kWh를 제시합니다(2022년 7월 22일 개정, 2026년 12월 23일에 읽음). Verbraucherzentrale는 독일에서 30ct/kWh일 때 회수가 보통 3~5년 이내라고 밝히고, EnergySage(2026년 11월 
+- 키트 300~500유로, Verbraucherzentrale
+- 키트 $500~1,500, EnergySage
+- 단순 투자회수 기간에는 할인, 모듈 노후화, 인버터 교체, 요금 변경이 반영되어 있지 않습니다. 한국 수치는 보도된 사업 수치(목포시, 2026년 9월 11일, 이데일리, 2026년 5월 19일)이고, 보조금 없는 결과는 PromptQuorum의 계산입니다. 미국 행은 EnergySage 자체 예시를 그대로 옮긴 것입니다.
+- 직접 투자회수 기간을 계산할 때 어떤 입력값을 써야 합니까?
+- **투자회수 기간은 시스템 비용을 그것이 대체하는 전력의 연간 가치로 나눈 값입니다. 따라서 키트 가격 다음으로 중요한 입력값은 발전량과 전기요금 두 가지입니다.** 2026년 12월 23일에 읽은 참고값은 다음과 같습니다. 독일 가정 평균은 [BDEW 가을 분석의 2026년 현재까지 평균 37.3ct/kWh](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/)(페이지 날짜 2026년 10월 28일), 미국 주택용 평균은 [EIA 월간 자료의 2026년 1
+- 발전량은 국가 평균에 의존하기 전에 본인의 주소, 경사, 방향으로 계산해 보십시오. EU의 [PVGIS 도구](https://re.jrc.ec.europa.eu/pvg_tools/en/)와 NLR의 [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)는 kWp당 발전량을, 베를린 HTW의 [Stecker-Solar-Simulator](https://solar.htw-berlin.de/rechner/stecker-solar-simulator/)는 자급률과 투자회수 기간을 출력합니다
+- **배터리가 투자회수를 개선하는 경우는 전력회사가 잉여 전력에 지급하는 단가가 구매 단가보다 크게 낮을 때입니다. 보편적인 기준값은 없으므로 본인의 구매 단가와 매입 단가를 비교하십시오.** 배터리가 없으면 낮에 집의 사용량을 넘는 잉여 전력은 낮은 보상 또는 무보상으로 계통에 흘러가는 것이 일반적입니다. 현행 제품과 미국 주별 법적 제약은 [배터리 구매 가이드](/ko/balcony-solar/best-balcony-solar-batteries-2026)를 참고하십시오.
+- 도쿄도 연구에서 230W 모듈 1장에 배터리를 더하면 설치 비용은 ¥217,340에서 ¥537,340으로, 단순 투자회수 기간은 남향 60°에서 29.2년에서 54.4년으로 늘었습니다(남향 90°에서는 39.9년에서 73.6년). 이는 고유의 가격·요금 가정을 둔 하나의 모델입니다. 일반적인 경우는 [배터리가 필요한가](/ko/balcony-solar/do-you-need-a-battery-balcony-solar)를 참고하십시오.
+- 일조가 좋은 기후는 독일보다 발전량이 얼마나 더 많습니까?
+- PromptQuorum이 2026년 11월 20일에 한 PVGIS 계산(1kWp, 경사 35°, 정남향, 손실 14%, PVGIS-SARAH3 데이터)에서 키프로스 니코시아는 연간 약 1,630kWh/kWp, 슈투트가르트 부근은 약 1,130kWh/kWp로 약 44% 더 많았습니다. 수직 난간 설치는 두 곳 모두 발전량이 더 적으므로, 예측이 아니라 상대 비교로 보십시오.
+- 이 가이드가 다루는 모든 나라의 발전량 데이터가 있습니까?
+- 아니요. 2026년 12월 23일 기준으로 PromptQuorum이 발전량을 읽은 곳은 독일과 키프로스(PVGIS), 일본(도쿄도 연구)이며, 한국과 미국은 보도된 추정치입니다. 스페인, 포르투갈, 브라질, 멕시코, 걸프 지역은 읽지 못했습니다. 도시 하나는 국가 평균이 아닙니다. 본인 주소로 PVGIS나 PVWatts를 실행해 보십시오.
+- 모듈 출력은 모듈이 이상적인 조건에서 발전할 수 있는 양이고, 인버터 상한은 콘센트에 도달하도록 허용된 양이며 대개 각국의 규정으로 제한됩니다. 독일의 경우 Verbraucherzentrale(2026년 7월 24일)는 인버터 교류 800W, 모듈 합계 2,000Wp를 제시합니다. 실제 출력은 모듈의 최대 출력보다 인버터 상한이 좌우하는 경우가 많습니다.
+- 베란다 태양광은 몇 년 만에 원금을 회수합니까?
+- 키트 가격, 전기요금, 발전량, 직접 소비 비율에 달려 있습니다. 2026년 12월 23일에 읽은 공개 수치에서 단순 투자회수 기간은 독일 약 2.5~4.2년(Verbraucherzentrale 입력값)에서 도쿄도 모델의 29.2~39.9년까지 차이가 납니다. 하나의 전 세계 수치 대신 위의 식과 계산기에 본인의 숫자를 넣어 보십시오.
+- 아니요. 구매 단가 대비 전력회사의 잉여 전력 매입 단가에 달려 있습니다. 도쿄도 연구에서 배터리를 더한 경우 남향 60°의 투자회수 기간은 29.2년에서 54.4년으로 길어졌습니다. 매입 단가가 소매 요금에 가깝다면 배터리는 비용만 늘리고 투자회수는 거의 개선하지 못합니다.
+- 이 가이드에 키트 가격이 없는 시장은 어디입니까?
+- 브라질, 멕시코, 걸프 지역입니다. PromptQuorum은 2026년 12월 23일에 BRL·MXN·AED 기준의 소형 플러그인 키트 가격을 검색했으나 찾지 못했습니다. 그래서 표의 가격은 독일, 스페인, 포르투갈, 미국, 일본, 한국만 실었고 각각 출처와 키트를 함께 적었습니다.
+- 아니요. 냉장고나 공유기처럼 항상 켜져 있는 기기의 기본 사용량에 맞추십시오. 베란다 태양광은 전력 소비가 큰 기기의 피크를 감당하도록 설계되지 않았습니다.
+- 수직 난간 설치는 경사 설치보다 발전량이 얼마나 적습니까?
+- 2026년 12월 23일에 읽은 출처는 고정된 비율이 아니라 차이를 보여 줍니다. 도쿄도 연구는 230W 모듈 1장에서 남향 90°는 연 245kWh, 남향 60°는 333kWh로 모델링했으며 약 26% 적습니다(PromptQuorum의 계산). Verbraucherzentrale의 수직 400W 모듈(약 280kWh, 즉 700kWh/kWp)은 경사 35°의 슈투트가르트 PVGIS 값 약 1,130kWh/kWp보다 크게 낮지만 방법이 다릅니다. 그늘과 베란다 깊이도 결과를 바꿉니다.
+- 직접 추정할 때 어떤 도구를 쓸 수 있습니까?
+- EU의 PVGIS와 NLR의 PVWatts는 주소, 경사, 방향별 발전량을 제공하고, HTW 베를린의 Stecker-Solar-Simulator와 co2online의 Balkonkraftwerk 계산기는 독일의 투자회수 기간을 추정합니다. 본인의 전기요금, 키트 가격, 직접 소비 비율을 넣고 도구를 두 가지 이상 비교하십시오.
+- [베란다 태양광은 본전을 뽑을 수 있을까?](/ko/balcony-solar/balcony-solar-payback-worth-it) — 직접 소비를 반영한 투자회수 계산 예시
+- [일본의 베란다 태양광](/ko/balcony-solar/balcony-solar-japan-status-2027) — 도쿄도 연구 자세히 보기
+- [한국의 베란다 태양광](/ko/balcony-solar/balcony-solar-south-korea) — 국가 계획, 보조금, 지자체 지원
+- [독일의 Balkonkraftwerk 규정](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 출력 상한과 신고
+- [베란다 태양광 키트 추천](/ko/balcony-solar/best-balcony-solar-kits-2026) — 시장별 키트 비교
+- [베란다 태양광 설치 가이드](/ko/balcony-solar/balcony-solar-mounting-guide) — 난간, 벽, 바닥 설치
+- 베란다 태양광의 용량·발전량·투자회수 기간: 국가별 비교
+- 베란다 태양광의 용량, 발전량, 투자회수 기간을 정리했습니다. PVGIS와 도쿄도 연구의 발전량, 2026년 12월 23일에 읽은 키트 가격, 한국·독일·일본 계산 예시를 담았습니다.
+- 시스템 용량, 예상 발전량, 투자회수 기간을 가늠하려는 베란다 태양광 구매 검토자
+- Balkonkraftwerk: Größe, Ertrag und Amortisation je Land
+- Balkonkraftwerk Amortisation, Ertrag und Größe (2026)
+- Wie viel Leistung Sie brauchen, wie viel ein Modul bei Ihrem Klima und Ihrer Montage erzeugt und wann es sich bezahlt macht, sind drei getrennte Fragen. Dieser Ratgeber nennt Quellenwerte, gelesen am 23. Dezember 2026, und Rechenbeispiele; PromptQuorum hat nichts davon gemessen.
+- Balkonkraftwerk Größe, Ertrag, Amortisation: Ertragswerte aus PVGIS und Tokio-Studie, Kitpreise (gelesen am 23. Dezember 2026) und Beispiele für DE und JP.
+- Käufer eines Balkonkraftwerks, die Anlagengröße, Ertrag und Amortisationszeit abschätzen wollen
+- Balkonkraftwerk Wirtschaftlichkeit
+- **Der Ertrag hängt vom Standort ab: PVGIS für 1 kWp mit 35° Südausrichtung (20. November 2026) ergab in Stuttgart rund 1.130 kWh pro Jahr und in Nikosia rund 1.630 kWh.** Laut Verbraucherzentrale (24. Juli 2026) liefert ein senkrechtes 400-W-Modul etwa 280 kWh. PromptQuorum hat das nicht gemessen.
+- Wie viel Strom erzeugt mein Balkonkraftwerk, und wann hat es sich bezahlt gemacht?
+- Der Ertrag hängt von Sonneneinstrahlung, Neigung und Ausrichtung ab, und davon, wie viel Sie gleichzeitig selbst verbrauchen. In PVGIS-Rechnungen (1 kWp, 35° Neigung, Südausrichtung, 14 % Verluste, 20. November 2026) ergaben sich für Stuttgart rund 1.130 und für Nikosia rund 1.630 kWh pro Jahr. Die 
+- PVGIS (20. November 2026, 1 kWp, 35° Süd, 14 % Verluste): Stuttgart rund 1.130 kWh pro Jahr, Nikosia rund 1.630
+- Studie der Tokioter Stadtverwaltung: ein 230-W-Modul liefert 333 kWh pro Jahr bei 60° Süd und 245 kWh bei 90° Süd (Modellergebnisse)
+- Verbraucherzentrale (24. Juli 2026): ein senkrechtes 400-W-Modul liefert etwa 280 kWh pro Jahr, davon ersetzen etwa 200 kWh Strombezug
+- Kitpreise, gelesen am 23. Dezember 2026: Deutschland 200–300 € plus Montage, Spanien 899 € (400 W), Portugal 918,90 € inklusive Installation
+- PromptQuorum fand am 23. Dezember 2026 keinen Preis für ein kleines Steckerkit in BRL, MXN oder AED
+- Wie viel Leistung brauchen Sie?
+- Modulleistung und Wechselrichter-Grenze
+- Amortisationsbeispiele aus veröffentlichten Eingaben
+- Welche Eingaben für Ihre eigene Rechnung?
+- PVGIS-Referenzrechnungen (1 kWp, 35° Neigung, Südausrichtung, 14 % Verluste, 20. November 2026): Stuttgart rund 1.130 kWh pro Jahr, Nikosia rund 1.630, also etwa 44 % mehr auf Zypern. PVGIS war am 23. Dezember 2026 nicht erreichbar, daher wurden beide Rechnungen nicht wiederholt.
+- Eine senkrechte Geländermontage liefert weniger: Laut Verbraucherzentrale bringt ein senkrechtes 400-W-Modul an einem Südbalkon etwa 280 kWh pro Jahr, und die Tokioter Studie modelliert 245 kWh für ein 230-W-Modul bei 90° Süd gegenüber 333 kWh bei 60° Süd.
+- Kitpreise, gelesen am 23. Dezember 2026, weichen stark ab: 200–300 € plus Montage in Deutschland, 899 € für 400 W in Spanien, 918,90 € inklusive Installation in Portugal, ¥217.340 inklusive Installation in der Tokioter Studie. PromptQuorum fand keinen Preis für ein kleines Steckerkit in BRL, MXN ode
+- Die einfache Amortisationszeit (Kitpreis geteilt durch jährliche Ersparnis) reicht von etwa 2,5–4,2 Jahren in Deutschland (Eingaben der Verbraucherzentrale) bis zu 29,2–39,9 Jahren für nach Süden ausgerichtete Module in der Tokioter Studie; Kitpreis, Modulzahl und Tarif unterscheiden sich jeweils.
+- Modulleistung und Ausgangsleistung des Wechselrichters sind verschiedene Werte: Für Deutschland nennt die Verbraucherzentrale 800 W AC am Wechselrichter und 2.000 Wp Modulleistung.
+- In der Tokioter Studie erhöhte eine Batterie die Kosten auf ¥537.340 und die Amortisationszeit bei 60° Süd auf 54,4 Jahre (von 29,2); ob sich eine Batterie für Sie lohnt, hängt von Ihrer Einspeisevergütung und Ihrem Bezugspreis ab.
+- Wie viel Leistung brauchen Sie?
+- **Dimensionieren Sie Ihre Anlage nach der Grundlast, also nach Geräten, die den ganzen Tag laufen wie Kühlschrank, Router oder Standby-Elektronik, und nicht nach Ihrer Spitzenlast, denn ein Balkonkraftwerk ist nicht dafür gedacht, Großverbraucher bei Bedarf zu versorgen.** Die meisten Balkonanlagen 
+- Veröffentlichte Werte zeigen, wie wenig ein Modul ausgleicht. Laut Verbraucherzentrale (Seite mit Stand 24. Juli 2026, gelesen am 23. Dezember 2026) liefert ein senkrecht montiertes 400-W-Modul an einem verschattungsfreien Südbalkon etwa 280 kWh pro Jahr und senkt den Strombezug um etwa 200 kWh, run
+- Eine einfache Formel: jährliche Ersparnis = Ertrag je kWp × installierte kWp × Anteil Ihres Eigenverbrauchs × Ihr Preis je kWh, und einfache Amortisationszeit in Jahren = Kitpreis ÷ jährliche Ersparnis. Sie lässt Abzinsung, Modulalterung, Wechselrichtertausch und Tarifänderungen außer Acht.
+- Dimensionieren Sie ein Balkonkraftwerk nach Ihrer Grundlast, nicht nach Ihrem Spitzenbedarf.
+- Überlegen Sie, was bei Ihnen ständig Strom zieht, etwa Kühlschrank, Router und Standby-Geräte: Genau das kann ein Balkonkraftwerk realistisch ausgleichen.
+- **Der Solarertrag, also der Strom, den eine installierte Leistung über ein Jahr erzeugt, hängt von Breitengrad, Klima, Neigung und Ausrichtung ab; die Tabelle nennt daher die von PromptQuorum gelesenen Ertragswerte mit ihrer jeweiligen Methode, die auf unterschiedlichen Werkzeugen und Annahmen beruh
+- Das [PVGIS-Werkzeug](https://re.jrc.ec.europa.eu/pvg_tools/en/) der EU (Strahlungsdaten PVGIS-SARAH3, 14 % Systemverluste, Horizontverschattung berücksichtigt) ergab bei einem Lauf durch PromptQuorum am 20. November 2026 etwa 1.130 kWh/kWp für Stuttgart und etwa 1.630 für Nikosia bei 35° Südausricht
+- Die Studie der Tokioter Stadtverwaltung leitet den Ertrag aus NEDO-Strahlungsdaten mit einem Modulwirkungsgrad von 20,76 % und einem Wechselrichterwirkungsgrad von 96,5 % ab und nennt keinen weiteren Verlustfaktor; ihre Werte je kWp sind daher nicht mit PVGIS-Rechnungen vergleichbar, die 14 % Verlus
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20. November 2026
+- [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/), 20. November 2026
+- Senkrecht, 400-W-Modul, Süd
+- ≈ 280 kWh pro Jahr (700/kWp)
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- 333 kWh pro Jahr (≈ 1.448/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 245 kWh pro Jahr (≈ 1.065/kWp)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 30–60 kWh pro Monat (Presse)
+- [edaily.co.kr](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=04608406645450560)
+- 70–110 kWh pro Monat (Presse)
+- [energysage.com](https://www.energysage.com/news/plug-in-balcony-solar-panels/)
+- Werte je kWp für einzelne Module sind Rechnungen von PromptQuorum (kWh des Moduls ÷ kWp des Moduls). Die Werte für Korea und die USA sind in der Presse berichtete Schätzungen, keine Berechnungen von PromptQuorum.
+- Modulleistung und Wechselrichter-Grenze
+- **Die Nennleistung Ihres Moduls und die Ausgangsgrenze Ihres Mikrowechselrichters sind zwei getrennte Werte, und meist bestimmt die Grenze des Wechselrichters, oft an die örtliche Leistungsobergrenze gekoppelt, wie viel Leistung an Ihrer Steckdose ankommt, nicht die Spitzenleistung des Moduls.** Ein
+- Für Deutschland nennt die Verbraucherzentrale (24. Juli 2026) höchstens 800 W AC am Wechselrichter und 2.000 Wp angeschlossene Module und sagt, dass eine Schuko-Steckdose für Geräte mit bis zu 960 W Modulleistung vorgesehen ist. Die Grenzen unterscheiden sich je Land; siehe die [deutschen Regeln](/d
+- Welchen Mikrowechselrichter Sie wählen, betrifft mehr als die Leistung: Er entscheidet, ob Ihre Erzeugungs- und Amortisationsdaten im eigenen Netzwerk bleiben oder standardmäßig über die Cloud des Herstellers laufen. Wenn Sie ohnehin Ausgangsgrenzen vergleichen, kostet es nichts extra, auch die Unte
+- **Kitpreise unterscheiden sich je Markt und nach Lieferumfang (Montage, Installation, Mikrowechselrichter); die Tabelle nennt daher jeden Preis mit Kit und Quelle, gelesen von PromptQuorum am 23. Dezember 2026; Preise ändern sich oft, und PromptQuorum hat keines dieser Kits gekauft oder getestet.**
+- 2 Standardmodule, Selbstbau-Kit
+- 200–300 €, Montage +50–100 €/Modul
+- [verbraucherzentrale.de](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)
+- [movistar.es](https://www.movistar.es/mas-servicios/placas-solares/kit-solar-autoinstalable/)
+- 800-W-Kit, 4 Module, installiert
+- 1.100 € (als ausverkauft angezeigt)
+- [repsol.es](https://www.repsol.es/tienda/producto/kit-solar-autoinstalable-4-paneles-microinversor-880w/)
+- 300-Wp-Kit, 2 Module, installiert
+- [shop.meo.pt](https://shop.meo.pt/produto/outros/kit-paineis-solares-com-instalacao-para-varandas)
+- 180-W- oder 360-W-Kit, Mitgliederpreis
+- [bright-saver.com](https://www.bright-saver.com/)
+- Ein 230-W-Modul (Studienmodell)
+- ¥217.340 installiert (Studie)
+- [kankyo.metro.tokyo.lg.jp](https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704)
+- 500-W-Anlage (Programm Mokpo)
+- ₩1.000.000, Zuschuss bis ₩800.000
+- [jungbunews.com](https://www.jungbunews.com/news/articleView.html?idxno=2723149)
+- Brasilien, Mexiko, Golfregion
+- Keines gefunden am 23. Dezember 2026
+- In der Tokioter Studie sind ¥217.340 die für ihr Modell angenommenen Installationskosten; ihre Marktübersicht nennt deutsche Stecker-Sets mit etwa ¥48.000–69.000 und britische und US-Sets mit etwa ¥95.000–175.000. PromptQuorum suchte am 23. Dezember 2026 nach einem Preis für ein kleines Steckerkit i
+- Amortisationsbeispiele aus veröffentlichten Eingaben
+- **Die einfache Amortisationszeit ist der Kitpreis geteilt durch die jährliche Ersparnis; die Beispiele unten verwenden Eingaben der in der Tabelle genannten Quellen, und die Ergebnisse reichen von etwa 2,5 Jahren in Deutschland bis zu etwa 40 Jahren im Tokioter Modell.**
+- Die Tokioter Ersparnis ergibt etwa ¥29,8 je selbst genutzter kWh (¥5.453 ÷ 183 kWh, Rechnung von PromptQuorum). Der japanische Verband für fairen Wettbewerb bei Haushaltselektrogeräten (Japan Fair Trade Council for Home Electrical Appliances) nennt ¥31 je kWh inklusive Steuer als Richtwert (überarbe
+- ≈ 120 € (400 kWh bei 30 ct)
+- Kit 300–500 €; Verbraucherzentrale
+- 230 W, ¥217.340; Tokioter Studie
+- 230 W, ¥217.340; Tokioter Studie
+- Mokpo, Südkorea (Zuschuss)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩200.000 Eigenanteil, 500 W
+- Mokpo, Südkorea (ohne Zuschuss)
+- ≈ ₩120.000 (₩10.000 × 12)
+- ₩1.000.000 Gesamtkosten, 500 W
+- $300 pro Jahr (Beispiel EnergySage)
+- Kit $500–1.500; EnergySage
+- Die einfache Amortisation lässt Abzinsung, Modulalterung, Wechselrichtertausch und Tarifänderungen außer Acht. Die koreanischen Werte sind in der Presse berichtete Programmwerte (Mokpo, 11. September 2026; edaily, 19. Mai 2026); das Ergebnis ohne Zuschuss ist eine Rechnung von PromptQuorum. Die US-Z
+- **Die Amortisation ist der Systempreis geteilt durch den jährlichen Wert des verdrängten Stroms; nach dem Kitpreis zählen daher Ihr Ertrag und Ihr Strompreis.** Referenzwerte, gelesen am 23. Dezember 2026: Der deutsche Haushaltsdurchschnitt lag laut [BDEW-Strompreisanalyse im bisherigen Jahresverlau
+- Rechnen Sie beim Ertrag mit einem Rechner für Ihre eigene Adresse, Neigung und Ausrichtung, bevor Sie sich auf einen Länderdurchschnitt verlassen: Das [PVGIS-Werkzeug](https://re.jrc.ec.europa.eu/pvg_tools/en/) der EU und der [PVWatts](https://developer.nlr.gov/docs/solar/pvwatts/v8/)-Rechner der NL
+- **Eine Batterie verbessert die Wirtschaftlichkeit vor allem dann, wenn Ihr Versorger für eingespeisten Überschuss deutlich weniger zahlt, als er für Bezugsstrom verlangt; eine allgemeingültige Schwelle gibt es nicht, vergleichen Sie also Ihren Bezugspreis mit Ihrer Einspeisevergütung.** Ohne Batteri
+- In der Studie der Tokioter Stadtverwaltung erhöhte eine Batterie für ein 230-W-Modul die Installationskosten von ¥217.340 auf ¥537.340 und die einfache Amortisationszeit bei 60° Süd von 29,2 auf 54,4 Jahre (bei 90° Süd von 39,9 auf 73,6 Jahre). Das ist ein Modell mit eigenen Preis- und Tarifannahmen
+- Wie viel mehr Solarertrag liefert ein sonniges Klima im Vergleich zu Deutschland?
+- In den PVGIS-Rechnungen, die PromptQuorum am 20. November 2026 durchführte (1 kWp, 35° Neigung, Südausrichtung, 14 % Verluste, PVGIS-SARAH3-Daten), ergab Nikosia auf Zypern etwa 1.630 kWh/kWp pro Jahr gegenüber etwa 1.130 kWh/kWp bei Stuttgart, also etwa 44 % mehr. Eine senkrechte Geländermontage li
+- Gibt es Ertragsdaten für jedes Land in diesem Ratgeber?
+- Nein. Am 23. Dezember 2026 hatte PromptQuorum Ertragswerte für Deutschland und Zypern (PVGIS), Japan (Tokioter Studie) und, als in der Presse berichtete Schätzungen, für Südkorea und die USA gelesen; für Spanien, Portugal, Brasilien, Mexiko und die Golfregion las es keine. Eine einzelne Stadt ist ke
+- Was ist der Unterschied zwischen Modulleistung und Wechselrichter-Grenze?
+- Die Modulleistung ist das, was das Modul unter Idealbedingungen erzeugen kann; die Wechselrichter-Grenze ist das, was an Ihre Steckdose gelangen darf, oft durch örtliche Regeln begrenzt. Für Deutschland nennt die Verbraucherzentrale (24. Juli 2026) 800 W AC am Wechselrichter und 2.000 Wp Module. Die
+- Wie lange dauert es, bis sich ein Balkonkraftwerk bezahlt macht?
+- Das hängt von Kitpreis, Tarif, Ertrag und Ihrem Eigenverbrauch ab. In den veröffentlichten Eingaben, gelesen am 23. Dezember 2026, reicht die einfache Amortisationszeit von etwa 2,5–4,2 Jahren in Deutschland (Eingaben der Verbraucherzentrale) bis zu 29,2–39,9 Jahren in einem Modell der Tokioter Stad
+- Verbessert eine Batterie immer die Amortisation?
+- Nein. Das hängt von der Einspeisevergütung Ihres Versorgers im Verhältnis zu Ihrem Bezugspreis ab. In der Studie der Tokioter Stadtverwaltung erhöhte der Batteriefall die Amortisationszeit bei 60° Süd von 29,2 auf 54,4 Jahre. Wenn Ihr Versorger Einspeisung nahe dem vollen Endkundenpreis vergütet, er
+- Für welche Märkte nennt dieser Ratgeber keinen Kitpreis?
+- Für Brasilien, Mexiko und die Golfregion. PromptQuorum suchte am 23. Dezember 2026 nach einem Preis für ein kleines Steckerkit in BRL, MXN und AED und fand keinen; die Tabelle nennt deshalb Preise nur für Deutschland, Spanien, Portugal, die USA, Japan und Südkorea, jeweils mit Quelle und Kit.
+- Sollte ich meine Anlage nach dem Spitzenverbrauch auslegen?
+- Nein. Legen Sie sie nach Ihrer Grundlast aus (dauerhaft laufende Geräte wie Kühlschrank oder Router), denn ein Balkonkraftwerk ist nicht dafür gedacht, die Spitzen von Großverbrauchern zu decken.
+- Wie viel weniger liefert eine senkrechte Geländermontage im Vergleich zu einer geneigten?
+- Die am 23. Dezember 2026 gelesenen Quellen zeigen eine Lücke, aber keinen festen Prozentsatz. Die Tokioter Studie modelliert 245 kWh pro Jahr für ein 230-W-Modul bei 90° Süd gegenüber 333 kWh bei 60° Süd, etwa 26 % weniger (Rechnung von PromptQuorum). Das senkrechte 400-W-Modul der Verbraucherzentra
+- Welche Werkzeuge kann ich für meine eigene Schätzung nutzen?
+- Das PVGIS der EU und der PVWatts-Rechner der NLR liefern den Ertrag für Ihre Adresse, Neigung und Ausrichtung, und der Stecker-Solar-Simulator der HTW Berlin sowie der Balkonkraftwerk-Rechner von co2online schätzen die Amortisation für Deutschland. Geben Sie Ihren eigenen Tarif, Kitpreis und Eigenve
+- [Lohnt sich ein Balkonkraftwerk?](/de/balcony-solar/balcony-solar-payback-worth-it) — ein durchgerechnetes Amortisationsbeispiel mit Eigenverbrauch
+- [Balkonkraftwerk in Japan](/de/balcony-solar/balcony-solar-japan-status-2027) — die Tokioter Studie im Detail
+- [Balkonkraftwerk in Südkorea](/de/balcony-solar/balcony-solar-south-korea) — nationaler Plan, Zuschuss und lokale Förderungen
+- [Balkonkraftwerk-Regeln in Deutschland](/de/balcony-solar/balkonkraftwerk-germany-rules) — Leistungsgrenzen und Anmeldung
+- [Die besten Balkonkraftwerk-Kits](/de/balcony-solar/best-balcony-solar-kits-2026) — Kit-Vergleich nach Markt
+- [Montageratgeber für Balkonkraftwerke](/de/balcony-solar/balcony-solar-mounting-guide) — Geländer, Wand und Boden
+- Balkonkraftwerk: Größe, Ertrag und Amortisation je Land
+- Balkonkraftwerk Größe, Ertrag, Amortisation: Ertragswerte aus PVGIS und Tokio-Studie, Kitpreise (gelesen am 23. Dezember 2026) und Beispiele für DE und JP.
+- Käufer eines Balkonkraftwerks, die Anlagengröße, Ertrag und Amortisationszeit abschätzen wollen
