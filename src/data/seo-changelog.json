@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -128489,6 +128489,74 @@
       "impressions": 24839,
       "clicks": 660,
       "ctr": 0.026571117999919482,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7ae094dc-0229-4637-84f9-11ab6b57c415",
+    "slug": "/local-llms/fastest-local-llms-low-end-pcs",
+    "date": "2026-12-23T07:34:46.584Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Fastest local AI model with no GPU: Qwen3 1.7B at an estimated 25-40 tok/s in Ollama. Picks for 4-16 GB RAM, CPU-only or Intel iGPU, plus RAG on 2 GB.",
+        "new": "Among the fastest local AI models with no GPU: Qwen3 1.7B, est. 25-40 tok/s in Ollama. Picks for 4-16 GB RAM, CPU-only or Intel iGPU, plus RAG on 2 GB."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "El LLM local más rápido sin GPU: Qwen3 1.7B a 25-40 tok/s estimados en Ollama. Modelos para 4-16 GB de RAM, solo CPU o iGPU Intel, y RAG con 2 GB.",
+        "new": "De los LLM locales más rápidos sin GPU: Qwen3 1.7B a 25-40 tok/s estimados en Ollama. Modelos para 4-16 GB de RAM, solo CPU o iGPU Intel, y RAG con 2 GB."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أسرع LLM محلي بدون GPU: Qwen3 1.7B بسرعة تقديرية 25–40 tok/s في Ollama. خيارات لذاكرة 4–16 جيجابايت (CPU فقط أو iGPU من Intel) وRAG على 2 جيجابايت.",
+        "new": "من أسرع LLM محلية بدون GPU: Qwen3 1.7B بسرعة تقديرية 25–40 tok/s في Ollama. خيارات لرام 4–16 جيجابايت (CPU فقط أو iGPU من Intel) وRAG على 2 جيجابايت."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Schnellstes lokales LLM ohne GPU: Qwen3 1.7B mit geschätzt 25–40 Tok/s in Ollama. Modelle für 4–16 GB RAM, nur CPU oder Intel-iGPU, plus RAG mit 2 GB.",
+        "new": "Eines der schnellsten lokalen LLMs ohne GPU: Qwen3 1.7B mit geschätzt 25–40 Tok/s in Ollama. Für 4–16 GB RAM, nur CPU oder Intel-iGPU, plus RAG mit 2 GB."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "LLM local le plus rapide sans GPU : Qwen3 1.7B à 25-40 tok/s estimés sous Ollama. Choix pour 4-16 Go de RAM, CPU seul ou iGPU Intel, et RAG sur 2 Go.",
+        "new": "Un des LLM locaux les plus rapides sans GPU : Qwen3 1.7B à 25-40 tok/s estimés sous Ollama. Pour 4-16 Go de RAM, CPU seul ou iGPU Intel, et RAG sur 2 Go."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "低スペックPC向け最速ローカルLLM（2026）：GPU不要",
+        "new": "軽量ローカルLLM（2026）：低スペックPC・GPU不要で最速"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GPUなしで最速のローカルLLMはQwen3 1.7B（推定25〜40トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。",
+        "new": "GPUなしで最速クラスの軽量ローカルLLM：Qwen3 1.7B（推定25〜40トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "低配电脑无GPU最快的本地LLM：Qwen3 1.7B在Ollama上估算25-40 tok/s。适合4-16GB内存、纯CPU或Intel核显，另含2GB内存本地RAG方案。",
+        "new": "低配电脑无GPU下速度最快的本地LLM之一：Qwen3 1.7B在Ollama上估算25-40 tok/s。适合4-16GB内存、纯CPU或Intel核显，另含2GB内存本地RAG方案。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "저사양 PC용 가장 빠른 로컬 LLM: CPU 전용, GPU 불필요. Qwen3 1.7B 추정 초당 25–40 토큰, RAM 4–16GB 추천 모델과 RAM 2GB 로컬 RAG.",
+        "new": "저사양 PC용 가장 빠른 선택지 중 하나: CPU 전용, GPU 불필요. 최소 사양 RAM 4–16GB별 추천 모델, Qwen3 1.7B 추정 초당 25–40 토큰, RAM 2GB 로컬 RAG."
+      }
+    ],
+    "reason": "Batch 5 refresh: JA 軽量/GPUなし title+meta, KO 最小 사양 meta, scoped 'fastest' meta claims in all locales, 5 new FAQs, independent benchmark items",
+    "queries": [
+      "fastest local llm",
+      "local llm for low end pc",
+      "fastest local ai",
+      "軽量llm",
+      "ローカルllm 軽量"
+    ],
+    "baseline": {
+      "position": 7.49,
+      "impressions": 33727,
+      "clicks": 381,
+      "ctr": 0.011296587303940463,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
