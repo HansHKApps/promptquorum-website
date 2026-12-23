@@ -1375,6 +1375,7 @@ const HUB_THEMES: Array<{
       'notediscovery-review',
       'pandawiki-review',
       'weknora-review',
+      'unstract-review',
       'pipeshub-review',
       'localsr-review',
       'mercury-cli-review',

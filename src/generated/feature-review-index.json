@@ -2679,6 +2679,11 @@
     "urlSlug": "weknora-review",
     "url": "/power-local-llm/weknora-review"
   },
+  "unstract": {
+    "cluster": "power-local-llm",
+    "urlSlug": "unstract-review",
+    "url": "/power-local-llm/unstract-review"
+  },
   "pipeshub": {
     "cluster": "power-local-llm",
     "urlSlug": "pipeshub-review",

@@ -967,6 +967,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'meme-search-review',
   'lingarr-review',
   'weknora-review',
+  'unstract-review',
   'pipeshub-review',
   'pandawiki-review',
   'notediscovery-review',

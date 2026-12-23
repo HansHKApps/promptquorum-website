@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 485,
+    "totalCount": 486,
     "capped": true
   },
   "llama.cpp": {
@@ -4186,7 +4186,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 31,
+    "totalCount": 32,
     "capped": true
   },
   "Haystack": {
@@ -9675,22 +9675,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "unstract-review",
+        "title": "Unstract Review: Open-Source Platform That Turns Documents into Structured JSON",
+        "url": "/power-local-llm/unstract-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "spiritbox-ultimate-review",
         "title": "SpiritBox Ultimate Review: Windows Early Access Local AI App",
         "url": "/power-local-llm/spiritbox-ultimate-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "flowise-ai-visual-workflow-builder-review",
-        "title": "Flowise Review: Visual LangChain Workflow Builder Is Discontinued",
-        "url": "/power-local-llm/flowise-ai-visual-workflow-builder-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "Docker Model Runner": {
@@ -15155,6 +15155,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "unstract-review",
+        "title": "Unstract Review: Open-Source Platform That Turns Documents into Structured JSON",
+        "url": "/power-local-llm/unstract-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "weaviate-review",
         "title": "Weaviate Review: The Self-Hostable Vector Database for RAG",
         "url": "/power-local-llm/weaviate-review",
@@ -15176,17 +15184,9 @@
         "url": "/power-local-llm/docsgpt-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "corporate-rag-local-llms",
-        "title": "Corporate RAG With Local LLMs: Document Q&A for Organizations",
-        "url": "/local-llms/corporate-rag-local-llms",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 14,
+    "totalCount": 15,
     "capped": true
   },
   "Mission Control": {
@@ -15654,7 +15654,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 31,
+    "totalCount": 32,
     "capped": true
   },
   "Rapid-MLX": {
@@ -16158,7 +16158,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 22,
     "capped": true
   },
   "web-search-mcp": {
@@ -20515,6 +20515,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "unstract-review",
+        "title": "Unstract Review: Open-Source Platform That Turns Documents into Structured JSON",
+        "url": "/power-local-llm/unstract-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-pdf-parsers-compared",
         "title": "Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More",
         "url": "/power-local-llm/local-pdf-parsers-compared",
@@ -20576,18 +20584,10 @@
         "url": "/power-local-llm/cognee-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "metagpt-review",
-        "title": "MetaGPT Review: The Multi-Agent Software Company Framework",
-        "url": "/power-local-llm/metagpt-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "AnyLLM": {
     "articles": [
@@ -21379,6 +21379,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Unstract": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "unstract-review",
+        "title": "Unstract Review: Open-Source Platform That Turns Documents into Structured JSON",
+        "url": "/power-local-llm/unstract-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "PipesHub": {

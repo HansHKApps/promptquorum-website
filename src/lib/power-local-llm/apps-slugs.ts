@@ -472,6 +472,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'pandawiki': 'pandawiki',
   'notediscovery': 'notediscovery',
   'pipeshub': 'pipeshub',
+  'unstract': 'unstract',
   'brave-leo':                            'brave-leo',
   'qwenpaw':                              'qwenpaw',
   'lobsterai':                            'lobsterai',
