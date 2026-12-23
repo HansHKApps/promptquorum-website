@@ -62,7 +62,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'Which LLM inference server should an enterprise use in 2026?',
         answer:
-          'According to each project\'s documentation, read on 23 December 2026, vLLM (Apache 2.0) is an open-source option for multi-GPU serving, NVIDIA NIM needs a paid NVIDIA AI Enterprise licence for production use and includes vendor support, Hugging Face TGI is in maintenance mode, and Ollama documents a single-machine runtime. SGLang is the other open-source engine Hugging Face recommends. PromptQuorum did not test these products.',
+          'According to each project\'s documentation, read on 23 December 2026, vLLM (Apache 2.0) is an open-source option for multi-GPU serving, NVIDIA NIM needs a paid NVIDIA AI Enterprise licence for production use and includes vendor support, Hugging Face TGI is in maintenance mode, and Ollama documents a single-machine runtime. Hugging Face recommends vLLM and SGLang, plus local engines such as llama.cpp and MLX. PromptQuorum did not test these products.',
         bullets: [
           'Open-source high throughput: vLLM -- its README lists tensor, pipeline, data, expert and context parallelism and an OpenAI-compatible API server',
           'Legacy option: TGI -- Apache 2.0, but its README says it is in maintenance mode, the GitHub repository is archived (last push 21 March 2026), and Hugging Face recommends vLLM and SGLang going forward',
@@ -80,7 +80,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Understanding vLLM', anchor: '#vllm' },
       { label: 'Understanding Hugging Face TGI (Maintenance Mode)', anchor: '#tgi' },
       { label: 'Understanding NVIDIA NIM', anchor: '#nim' },
-      { label: 'Why Ollama Is Not an Enterprise Serving Engine', anchor: '#ollama-enterprise' },
+      { label: 'Ollama: A Single-Machine Runtime by Its Own Documentation', anchor: '#ollama-enterprise' },
       { label: 'Single-Node vs Multi-Node Architecture', anchor: '#architecture' },
       { label: 'How to Deploy a Multi-GPU Inference Stack', anchor: '#deployment-steps' },
       { label: 'Licensing and Support Model', anchor: '#licensing-support' },
@@ -131,7 +131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Capability', 'vLLM', 'TGI', 'NVIDIA NIM', 'Ollama'],
         rows: [
           { Capability: 'License', vLLM: 'Apache 2.0 / Free', TGI: 'Apache 2.0 / Free', 'NVIDIA NIM': 'NVIDIA AI Enterprise / Paid', Ollama: 'MIT / Free' },
-          { Capability: 'Design center', vLLM: 'High-throughput GPU serving', TGI: 'Legacy HF serving (maintenance)', 'NVIDIA NIM': 'Turnkey enterprise NVIDIA stack', Ollama: 'Single-user, not multi-tenant' },
+          { Capability: 'Design center', vLLM: 'High-throughput GPU serving', TGI: 'Legacy HF serving (maintenance)', 'NVIDIA NIM': 'Turnkey enterprise NVIDIA stack', Ollama: 'Single machine (per docs)' },
           { Capability: 'Multi-GPU', vLLM: 'Tensor + pipeline parallel', TGI: 'Tensor parallel', 'NVIDIA NIM': 'Tensor parallel (per profile)', Ollama: 'Single node (per docs)' },
           { Capability: 'Continuous batching', vLLM: 'Yes (PagedAttention)', TGI: 'Yes (per its docs)', 'NVIDIA NIM': 'Yes (engine-level)', Ollama: 'Parallel requests (default 1)' },
           { Capability: 'Quantization', vLLM: 'GPTQ / AWQ / FP8 / INT4', TGI: 'bitsandbytes / GPTQ / AWQ / EETQ / Marlin / FP8', 'NVIDIA NIM': 'Per model profile', Ollama: 'GGUF Q4-Q8' },
@@ -139,20 +139,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Capability: 'Support model', vLLM: 'Community / GitHub', TGI: 'Maintenance mode / archived', 'NVIDIA NIM': 'NVIDIA enterprise support', Ollama: 'Community (per docs)' },
           { Capability: 'Observability', vLLM: 'Prometheus metrics built-in', TGI: 'Prometheus + OTel traces', 'NVIDIA NIM': 'DCGM / NIM-specific metrics', Ollama: 'No metrics endpoint documented' },
         ],
-        imageCaption: 'vLLM (Apache 2.0, PagedAttention, tensor + pipeline parallel) vs TGI (Apache 2.0, maintenance mode) vs NVIDIA NIM (paid for production, vendor support) vs Ollama (MIT, single-node, not multi-tenant).',
+        imageCaption: 'vLLM (Apache 2.0, PagedAttention, tensor + pipeline parallel) vs TGI (Apache 2.0, maintenance mode) vs NVIDIA NIM (paid for production, vendor support) vs Ollama (MIT, single-node per its docs).',
       },
       vllm: {
         id: 'vllm',
         title: 'Understanding vLLM: A High-Throughput Open-Source Engine',
         content: [
-          '**vLLM is an open-source (Apache 2.0) inference server built for high-throughput, multi-GPU LLM serving.** Its README says it was originally developed in the Sky Computing Lab at UC Berkeley and "has grown into one of the most active open-source AI projects".',
+          '**vLLM is an open-source (Apache 2.0) inference server built for high-throughput, multi-GPU LLM serving, and its README lists tensor, pipeline, data, expert and context parallelism among its features.** Its README says it was originally developed in the Sky Computing Lab at UC Berkeley and "has grown into one of the most active open-source AI projects".',
         ],
         items: [
           '**PagedAttention**: manages the KV cache in fixed-size blocks instead of one contiguous allocation per request, which raises achievable GPU memory utilization and lets more concurrent requests share a GPU.',
           '**Continuous batching**: new requests join a running batch instead of waiting for the current batch to finish, keeping GPU utilization high under variable traffic.',
           '**Multi-GPU and multi-node**: tensor parallelism splits a single model\'s layers across GPUs on one node; pipeline parallelism splits across nodes for models too large for one node\'s combined VRAM. The README also lists data, expert and context parallelism.',
           '**Quantization**: the README lists FP8, INT8, INT4, GPTQ, AWQ and further formats, which reduce VRAM footprint per replica and increase the number of concurrent model replicas a fixed GPU fleet can host.',
-          '**OpenAI-compatible API**: `vllm serve <model>` exposes a drop-in replacement for the OpenAI Chat Completions API, minimizing application-side integration work.',
+          '**OpenAI-compatible API**: `vllm serve <model>` exposes an OpenAI-compatible API (Chat Completions), which can reduce application-side integration work.',
           'vLLM\'s Kubernetes documentation lists Helm, KServe, llm-d, KubeRay and the vllm-project production-stack, among other routes. The page documents no autoscaling; one typical approach is to scale on request queue depth or GPU utilization metrics, for example with KEDA.',
           '**Hardware**: the README lists support for NVIDIA GPUs, AMD GPUs, Intel GPUs, and x86, ARM and PowerPC CPUs; confirm each platform\'s status in the platform-specific documentation before relying on it.',
         ],
@@ -162,7 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tgi',
         title: 'Understanding Hugging Face TGI: Now in Maintenance Mode',
         content: [
-          '**Hugging Face Text Generation Inference (TGI) is an open-source (Apache 2.0) inference server for models on the Hugging Face Hub. Its README says it is now in maintenance mode, its GitHub repository is archived (read-only) with the last push on 21 March 2026, and Hugging Face recommends vLLM and SGLang going forward.** According to the README, TGI is used in production at Hugging Face to power Hugging Chat, the Inference API and Inference Endpoints, so existing deployments keep running -- but do not expect new features.',
+          '**Hugging Face Text Generation Inference (TGI) is an open-source (Apache 2.0) inference server for models on the Hugging Face Hub. Its README says it is in maintenance mode, its GitHub repository is archived (last push 21 March 2026), and Hugging Face recommends vLLM and SGLang.** According to the README, TGI is used in production at Hugging Face to power Hugging Chat, the Inference API and Inference Endpoints, which suggests existing deployments keep running -- but do not expect new features.',
         ],
         items: [
           '**Continuous batching**: TGI\'s documentation lists continuous batching of incoming requests for higher total throughput.',
@@ -184,16 +184,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Engine containers with NVIDIA optimizations**: NVIDIA\'s NIM for LLMs documentation (version 2.1.8 when read) says each container image packages one open-source engine, vLLM or SGLang, with NVIDIA optimizations; the same [overview page](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/overview.html) says the earlier 1.x architecture bundled multiple backends into a single container. Check which engine your pinned NIM version uses before comparing throughput with self-hosted vLLM.',
           '**NVIDIA-backed enterprise support**: the differentiator over the open-source options -- a vendor support path under an NVIDIA AI Enterprise licence; confirm the exact SLA and uptime terms in your contract.',
           '**NIM Operator for Kubernetes**: NVIDIA\'s [operator documentation](https://docs.nvidia.com/nim-operator/latest/index.html) (version 3.1.4 when read) says a NIMService resource creates the Kubernetes deployment for each NIM service, a NIMCache resource can precache models on nodes, and autoscaling can use DCGM or NIM-specific metrics.',
-          '**NIM Certified**: NVIDIA\'s [enterprise-grade page](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) says NIM Certified adds a support and packaging layer with CVE patching and security SLAs, production branches isolated from upstream churn, FedRAMP-ready production branches, and support for air-gapped execution. These are NVIDIA statements that PromptQuorum did not test, and the page does not say which licence covers NIM Certified.',
+          '**NIM Certified**: NVIDIA\'s [enterprise-grade page](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) says NIM Certified adds a support and packaging layer that lists CVE patching and security SLAs, production branches isolated from upstream open-source churn, and FedRAMP-ready production branches; the same page separately says NIM supports air-gapped execution. These are NVIDIA statements that PromptQuorum did not test, and the page does not say which licence covers NIM Certified.',
           '**Model catalog**: NVIDIA maintains a curated set of pre-packaged open-weight models as ready-to-pull NIM containers, plus a path to package custom fine-tuned models.',
           'The trade-off is vendor lock-in and licence cost: NIM is built for NVIDIA GPUs, and NVIDIA\'s [NIM FAQ](https://docs.api.nvidia.com/nim/docs/product), read on 23 December 2026, says production use requires an NVIDIA AI Enterprise licence that starts at $4,500 per GPU per year or about $1 per GPU per hour in the cloud. The same FAQ says NVIDIA Developer Program members may self-host NIM for research, application development and experimentation on up to 16 GPUs, and that a free 90-day evaluation licence is available. Confirm current terms with [NVIDIA AI Enterprise](https://www.nvidia.com/en-us/data-center/products/ai-enterprise/) before budgeting, since enterprise subscription pricing can change.',
         ],
       },
       ollamaEnterprise: {
         id: 'ollama-enterprise',
-        title: 'Why Ollama Is Not an Enterprise Serving Engine',
+        title: 'Ollama: A Single-Machine Runtime by Its Own Documentation',
         content: [
-          '**Ollama\'s documentation describes a single-machine runtime rather than enterprise multi-tenant inference serving.** Its README lists llama.cpp as a supported backend and offers a simple REST API and a one-command model pull, which suits a developer running one model on one machine.',
+          '**Ollama\'s documentation describes a single-machine runtime rather than enterprise multi-tenant inference serving, and it lists no continuous batching, no metrics endpoint and no first-party Kubernetes operator.** Its README lists llama.cpp as a supported backend and offers a simple REST API and a one-command model pull, which suits a developer running one model on one machine.',
         ],
         items: [
           '**Concurrency**: according to its FAQ, Ollama handles parallel requests through OLLAMA_NUM_PARALLEL (default 1 on most backends) and a request queue (OLLAMA_MAX_QUEUE, default 512), but its documentation lists no continuous batching or PagedAttention-style memory management, which vLLM and NIM document.',
@@ -240,7 +240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'licensing-support',
         title: 'Licensing and Support Model Compared',
         content: [
-          '**Licensing is a line item that can change total cost of ownership substantially between these options.** vLLM is Apache 2.0 licensed and free to run at any scale, as is TGI (Apache 2.0, now archived) -- you pay only for the GPU infrastructure underneath. According to NVIDIA\'s NIM FAQ (read on 23 December 2026), NIM production use requires an NVIDIA AI Enterprise licence that starts at $4,500 per GPU per year, or about $1 per GPU per hour in the cloud, on top of the GPU cost; research, development and experimentation on up to 16 GPUs is free for NVIDIA Developer Program members. Red Hat\'s product page says Red Hat AI Inference, which bundles vLLM and llm-d, is priced per accelerator and publishes no dollar amount. Confirm current terms directly with each vendor before budgeting. Ollama is MIT licensed and free; its documentation lists no paid enterprise support tier, and its support channels are its community GitHub and Discord.',
+          '**Licensing is a line item that can change total cost of ownership substantially between these options, from free Apache 2.0 engines to a paid NVIDIA AI Enterprise licence for NIM production use.** vLLM is Apache 2.0 licensed and free to run at any scale, as is TGI (Apache 2.0, now archived) -- you pay only for the GPU infrastructure underneath. According to NVIDIA\'s NIM FAQ (read on 23 December 2026), NIM production use requires an NVIDIA AI Enterprise licence that starts at $4,500 per GPU per year, or about $1 per GPU per hour in the cloud, on top of the GPU cost; research, development and experimentation on up to 16 GPUs is free for NVIDIA Developer Program members. Red Hat\'s product page says Red Hat AI Inference, which bundles vLLM and llm-d, is priced per accelerator and publishes no dollar amount. Confirm current terms directly with each vendor before budgeting. Ollama is MIT licensed and free; its documentation lists no paid enterprise support tier, and its support channels are its community GitHub and Discord. This is a summary of vendor statements, not legal or procurement advice.',
           'Support model matters as much as licence cost for a production system: vLLM itself relies on GitHub issues and community channels, with no SLA that PromptQuorum could find; TGI accepts only minor maintenance according to its README; NIM comes with an NVIDIA support contract under NVIDIA AI Enterprise; Red Hat says it supports Red Hat AI Inference on OpenShift and Red Hat Enterprise Linux; and Ollama\'s documentation lists no support path beyond community channels.',
         ],
       },
@@ -250,7 +250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**vLLM and TGI both document Prometheus metrics, and vLLM exposes a `/metrics` endpoint on its API server, covering request latency, queue depth, GPU KV-cache utilization, and token throughput.** Wire that into an existing Prometheus/Grafana stack for production-grade dashboards with no custom instrumentation.',
           'According to NVIDIA, NIM supports DCGM-based GPU metrics and NIM-specific metrics, which its Operator can use for autoscaling -- a stronger fit if the rest of the infrastructure is already NVIDIA-centric.',
-          'Ollama\'s documentation describes no metrics endpoint, consistent with its single-machine design but a real gap if you try to run it as shared infrastructure and need per-request latency visibility across many concurrent users.',
+          'Ollama\'s documentation describes no metrics endpoint, consistent with its single-machine design but, in PromptQuorum\'s view, a gap if you try to run it as shared infrastructure and need per-request latency visibility across many concurrent users.',
           'vLLM\'s metrics documentation lists, among others, `vllm:time_to_first_token_seconds`, `vllm:num_requests_waiting` and `vllm:kv_cache_usage_perc`, which map to first-token latency, queue depth and KV-cache pressure.',
         ],
       },
@@ -258,7 +258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'when-to-use',
         title: 'Which Inference Server Should You Choose?',
         content: [
-          '**A strong default open-source pick: vLLM** -- broad community, wide hardware support, multi-GPU tooling and frequent releases.',
+          '**An open-source option to start with: vLLM** -- per its README, wide hardware support and multi-GPU parallelism; the README calls it one of the most active open-source AI projects.',
           '**Already on Hugging Face: still plan on vLLM or SGLang** -- TGI is in maintenance mode, so keep it only for existing deployments.',
           '**A fit if you need vendor support: NVIDIA NIM** -- vendor-backed, turnkey, at a licence cost.',
           '**Single-machine use: Ollama** -- keep it for developer machines and single-user edge deployments; its documentation describes no multi-tenant serving features.',
@@ -279,7 +279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Common Mistakes When Sizing Enterprise Inference Infrastructure',
         items: [
           '**Sizing GPUs by parameter count instead of concurrent request count.** A GPU fleet sized only for one model copy to fit in VRAM has no headroom for concurrent users -- size for peak concurrency, then check the model still fits.',
-          '**Deploying Ollama behind a shared production load balancer.** It works in a demo with two users; its documentation lists no features for a deployment meant for hundreds.',
+          '**Deploying Ollama behind a shared production load balancer.** Its documentation lists no features for a deployment meant for hundreds of users.',
           '**Scaling on CPU utilization.** GPU inference pods often barely move CPU utilization -- scale on queue depth or GPU utilization metrics instead.',
           '**Ignoring the license check on TGI\'s older cached images.** Confirm the pulled image tag corresponds to the Apache 2.0 release, not a cached HFOIL 1.0-era build.',
           '**Budgeting NIM without confirming current per-GPU pricing directly with NVIDIA.** Enterprise software subscription pricing shifts; a stale quote is not a budget input.',
@@ -318,14 +318,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What quantization formats does each inference server support?', a: 'vLLM supports GPTQ, AWQ, FP8, and INT4. TGI lists bitsandbytes, GPTQ, AWQ, EETQ, Marlin and FP8. NVIDIA NIM selects the precision per model profile and GPU. Ollama uses the GGUF format at Q4 through Q8 precision, aimed at single-machine memory savings rather than multi-tenant throughput.' },
           { q: 'How do you deploy vLLM or TGI on Kubernetes?', a: 'vLLM documents several Kubernetes routes, including a Helm chart, KServe and the vllm-project production-stack. TGI ships a container image that you wrap in your own manifests. Configure resource requests matching your GPU allocation, set autoscaling on request queue depth or GPU utilization rather than CPU, and add a Prometheus ServiceMonitor to scrape the metrics endpoint.' },
           { q: 'What is continuous batching and why does it matter for enterprise serving?', a: 'Continuous batching lets new requests join a GPU batch that is already running, instead of waiting for the current batch to finish before starting a new one. It keeps GPU utilization high under uneven, real-world traffic patterns, which is why it is standard in vLLM, TGI, and the engines inside NIM, and is one of the biggest differences between those and a single-user tool like Ollama.' },
-          { q: 'Which inference server has the best observability and monitoring support?', a: 'vLLM exposes metrics at its /metrics endpoint and TGI offers Prometheus metrics and OpenTelemetry tracing -- a direct fit for an existing Prometheus/Grafana stack. NVIDIA NIM supports DCGM and NIM-specific metrics through its Operator, a stronger fit for NVIDIA-centric infrastructure. Ollama\'s documentation describes no metrics endpoint.' },
+          { q: 'What observability and monitoring support does each inference server document?', a: 'vLLM exposes metrics at its /metrics endpoint and TGI offers Prometheus metrics and OpenTelemetry tracing -- a direct fit for an existing Prometheus/Grafana stack. NVIDIA NIM supports DCGM and NIM-specific metrics through its Operator, a stronger fit for NVIDIA-centric infrastructure. Ollama\'s documentation describes no metrics endpoint.' },
           { q: 'Do multiple models need separate GPU fleets, or can they share one pool?', a: 'A common pattern for enterprises running more than one model is a separate replica pool per model rather than one shared pool, because models of different sizes compete for the same GPU memory. Route requests to the correct pool at the application or gateway layer rather than trying to co-locate multiple models on the same GPU replicas.' },
           { q: 'How does licensing differ between vLLM, TGI, and NVIDIA NIM?', a: 'vLLM and Hugging Face TGI are both Apache 2.0 licensed and free at any scale -- you pay only for the underlying GPU infrastructure. According to NVIDIA\'s NIM FAQ (read on 23 December 2026), NIM production use requires an NVIDIA AI Enterprise licence that starts at $4,500 per GPU per year or about $1 per GPU per hour in the cloud, on top of the GPU hardware cost; Developer Program members may self-host NIM for research and development on up to 16 GPUs. Confirm current pricing directly with NVIDIA. Ollama is MIT licensed and free, with community-only support.' },
-          { q: 'Is Hugging Face TGI still maintained?', a: 'TGI is in maintenance mode. Its README says Hugging Face accepts only minor bug fixes, documentation improvements and lightweight maintenance, and the GitHub repository is archived (read-only) with the last push on 21 March 2026. The last release is v3.3.7 from December 2025, and Hugging Face recommends vLLM and SGLang going forward. Existing TGI deployments keep running, but plan a migration.' },
+          { q: 'Is Hugging Face TGI still maintained?', a: 'TGI is in maintenance mode. Its README says Hugging Face accepts only minor bug fixes, documentation improvements and lightweight maintenance, and the GitHub repository is archived (read-only) with the last push on 21 March 2026. The last release is v3.3.7 from December 2025, and Hugging Face recommends vLLM and SGLang going forward. Existing TGI deployments are likely to keep running, but plan a migration.' },
           { q: 'How do vLLM and TensorRT-LLM compare?', a: 'vLLM is a general serving engine that loads Hugging Face-format models directly and runs on NVIDIA and AMD GPUs and other hardware. TensorRT-LLM is NVIDIA\'s inference library for NVIDIA GPUs. Earlier versions compiled a model ahead of time into a GPU-specific TensorRT engine; NVIDIA\'s current documentation describes a PyTorch-based workflow in which the TensorRT engine backend has been removed, so check the version you deploy. vLLM usually means a simpler deployment and broader hardware and model coverage; TensorRT-LLM suits teams committed to NVIDIA GPUs. See [TensorRT-LLM explained](/power-local-llm/tensorrt-llm-explained).' },
           { q: 'What are the alternatives to vLLM for enterprise LLM serving?', a: 'SGLang is an open-source (Apache-2.0) inference framework hosted by LMSYS that its README describes as optimized for agentic workloads and large-scale serving; see [SGLang explained](/power-local-llm/sglang-explained). NVIDIA NIM packages vLLM or SGLang with NVIDIA optimizations under a paid licence, TensorRT-LLM is NVIDIA\'s library for NVIDIA GPUs, and Red Hat AI Inference bundles vLLM and llm-d with Red Hat support. Red Hat Developer reported on 14 October 2026 that Modal\'s default-setting tests found vLLM and SGLang comparable; benchmark both on your own traffic.' },
           { q: 'Is there enterprise support or managed hosting for vLLM?', a: 'vLLM itself is a community project. Red Hat says its Red Hat AI Inference product bundles vLLM and llm-d, is supported on Red Hat OpenShift and Red Hat Enterprise Linux, can run on third-party Linux and Kubernetes under Red Hat\'s third-party agreement, and is priced per accelerator; the same page lists an IBM Cloud pay-per-token managed service. NVIDIA NIM, which packages vLLM or SGLang, comes with NVIDIA AI Enterprise support. PromptQuorum did not test these offerings; confirm scope and terms with each vendor.' },
-          { q: 'Are there independent benchmarks of these inference servers?', a: 'PromptQuorum has not benchmarked them. Third-party sources read on 23 December 2026 differ: an arXiv study (November 2025, LLaMA-2 7B to 70B) reports up to 24x higher vLLM throughput than TGI under high concurrency and lower TGI tail latency in interactive single-user scenarios; the heise iX benchmark of 17 March 2026 (only its summary was readable) calls vLLM the most robust of vLLM, SGLang and NIM and says NIM partly uses vLLM as its backend, so its isolated leads reflect hardware configuration more than the engine; Red Hat Developer cites Modal tests in which vLLM and SGLang perform comparably by default. Results depend on model, hardware and prompts, so test your own traffic.' },
+          { q: 'Are there independent benchmarks of these inference servers?', a: 'PromptQuorum has not benchmarked them. Third-party sources read on 23 December 2026 differ: an arXiv study (November 2025, LLaMA-2 7B to 70B) reports up to 24x higher vLLM throughput than TGI under high concurrency and lower TGI tail latency in interactive single-user scenarios; the heise iX benchmark of 17 March 2026 (only its summary was readable) calls vLLM the most robust of vLLM, SGLang and NIM and says NIM partly uses vLLM as its backend, so its isolated leads reflect aggressive hardware configuration more than the engine, in heise\'s words; Red Hat Developer cites Modal tests in which vLLM and SGLang perform comparably by default. Results depend on model, hardware and prompts, so test your own traffic.' },
         ],
       },
       relatedReading: {
@@ -402,7 +402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Welchen LLM-Inferenzserver sollte ein Unternehmen 2026 einsetzen?',
         answer:
-          'Laut der Dokumentation der jeweiligen Projekte (gelesen am 23. Dezember 2026) ist vLLM (Apache 2.0) eine Open-Source-Option für Multi-GPU-Serving, NVIDIA NIM braucht für die Produktion eine kostenpflichtige NVIDIA-AI-Enterprise-Lizenz und bringt Herstellersupport mit, Hugging Face TGI ist im Wartungsmodus, und Ollama dokumentiert eine Laufzeit für eine einzelne Maschine. SGLang ist die andere Open-Source-Engine, die Hugging Face empfiehlt. PromptQuorum hat diese Produkte nicht getestet.',
+          'Laut der Dokumentation der jeweiligen Projekte (gelesen am 23. Dezember 2026) ist vLLM (Apache 2.0) eine Open-Source-Option für Multi-GPU-Serving, NVIDIA NIM braucht für die Produktion eine kostenpflichtige NVIDIA-AI-Enterprise-Lizenz und bringt Herstellersupport mit, Hugging Face TGI ist im Wartungsmodus, und Ollama dokumentiert eine Laufzeit für eine einzelne Maschine. Hugging Face empfiehlt vLLM und SGLang sowie lokale Engines wie llama.cpp und MLX. PromptQuorum hat diese Produkte nicht getestet.',
         bullets: [
           'Open-Source mit hohem Durchsatz: vLLM -- laut README Tensor-, Pipeline-, Daten-, Experten- und Kontext-Parallelismus sowie ein OpenAI-kompatibler API-Server',
           'Ältere Option: TGI -- Apache 2.0, aber laut README im Wartungsmodus, GitHub-Repository archiviert (letzter Push am 21. März 2026); Hugging Face empfiehlt künftig vLLM und SGLang',
@@ -420,7 +420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'vLLM verstehen', anchor: '#vllm' },
       { label: 'Hugging Face TGI verstehen (Wartungsmodus)', anchor: '#tgi' },
       { label: 'NVIDIA NIM verstehen', anchor: '#nim' },
-      { label: 'Warum Ollama kein Enterprise-Serving-Engine ist', anchor: '#ollama-enterprise' },
+      { label: 'Ollama laut Dokumentation: Laufzeit für eine Einzelmaschine', anchor: '#ollama-enterprise' },
       { label: 'Single-Node vs Multi-Node-Architektur', anchor: '#architecture' },
       { label: 'Multi-GPU-Stack bereitstellen', anchor: '#deployment-steps' },
       { label: 'Lizenzierung und Support-Modell', anchor: '#licensing-support' },
@@ -465,7 +465,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Funktion', 'vLLM', 'TGI', 'NVIDIA NIM', 'Ollama'],
         rows: [
           { Funktion: 'Lizenz', vLLM: 'Apache 2.0 / Frei', TGI: 'Apache 2.0 / Frei', 'NVIDIA NIM': 'NVIDIA AI Enterprise / Kostenpflichtig', Ollama: 'MIT / Frei' },
-          { Funktion: 'Design-Ziel', vLLM: 'Hoher Durchsatz, GPU-Serving', TGI: 'Alt-Serving für HF (Wartungsmodus)', 'NVIDIA NIM': 'Fertiger Enterprise-NVIDIA-Stack', Ollama: 'Einzelnutzer, nicht Multi-Tenant' },
+          { Funktion: 'Design-Ziel', vLLM: 'Hoher Durchsatz, GPU-Serving', TGI: 'Alt-Serving für HF (Wartungsmodus)', 'NVIDIA NIM': 'Fertiger Enterprise-NVIDIA-Stack', Ollama: 'Einzelmaschine (laut Doku)' },
           { Funktion: 'Multi-GPU', vLLM: 'Tensor- + Pipeline-parallel', TGI: 'Tensor-parallel', 'NVIDIA NIM': 'Tensor-parallel (je Profil)', Ollama: 'Ein Knoten (laut Doku)' },
           { Funktion: 'Continuous Batching', vLLM: 'Ja (PagedAttention)', TGI: 'Ja (laut Doku)', 'NVIDIA NIM': 'Ja (auf Engine-Ebene)', Ollama: 'Parallele Anfragen (Standard 1)' },
           { Funktion: 'Quantisierung', vLLM: 'GPTQ / AWQ / FP8 / INT4', TGI: 'bitsandbytes / GPTQ / AWQ / EETQ / Marlin / FP8', 'NVIDIA NIM': 'Je Modellprofil', Ollama: 'GGUF Q4-Q8' },
@@ -473,20 +473,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Funktion: 'Support', vLLM: 'Community / GitHub', TGI: 'Wartungsmodus / archiviert', 'NVIDIA NIM': 'NVIDIA-Enterprise-Support', Ollama: 'Community (laut Doku)' },
           { Funktion: 'Observability', vLLM: 'Prometheus-Metriken eingebaut', TGI: 'Prometheus + OTel-Traces', 'NVIDIA NIM': 'DCGM / NIM-spezifische Metriken', Ollama: 'Kein Metrik-Endpunkt dokumentiert' },
         ],
-        imageCaption: 'vLLM (Apache 2.0, PagedAttention, Tensor- + Pipeline-Parallelität) vs TGI (Apache 2.0, Wartungsmodus) vs NVIDIA NIM (in der Produktion kostenpflichtig, Herstellersupport) vs Ollama (MIT, Einzelknoten, nicht mandantenfähig).',
+        imageCaption: 'vLLM (Apache 2.0, PagedAttention, Tensor- + Pipeline-Parallelität) vs TGI (Apache 2.0, Wartungsmodus) vs NVIDIA NIM (in der Produktion kostenpflichtig, Herstellersupport) vs Ollama (MIT, laut Doku Einzelknoten).',
       },
       vllm: {
         id: 'vllm',
         title: 'vLLM verstehen: Eine Open-Source-Engine für hohen Durchsatz',
         content: [
-          '**vLLM ist ein Open-Source-Inferenzserver (Apache 2.0) für Multi-GPU-Serving von LLMs mit hohem Durchsatz.** Laut README entstand er am Sky Computing Lab der UC Berkeley und ist zu einem der aktivsten Open-Source-KI-Projekte herangewachsen.',
+          '**vLLM ist ein Open-Source-Inferenzserver (Apache 2.0) für Multi-GPU-Serving von LLMs mit hohem Durchsatz, und sein README nennt Tensor-, Pipeline-, Daten-, Experten- und Kontext-Parallelismus unter seinen Funktionen.** Laut README entstand er am Sky Computing Lab der UC Berkeley und ist zu einem der aktivsten Open-Source-KI-Projekte herangewachsen.',
         ],
         items: [
           '**PagedAttention**: verwaltet den KV-Cache in Blöcken fester Größe statt einer zusammenhängenden Allokation pro Anfrage, was die erreichbare GPU-Speicherauslastung erhöht und mehr gleichzeitige Anfragen pro GPU erlaubt.',
           '**Continuous Batching**: neue Anfragen treten einem laufenden Batch bei, statt auf das Ende des aktuellen Batches zu warten -- das hält die GPU-Auslastung bei schwankendem Verkehr hoch.',
           '**Multi-GPU und Multi-Node**: Tensor-Parallelismus teilt die Schichten eines Modells über GPUs eines Knotens auf; Pipeline-Parallelismus teilt über Knoten hinweg für Modelle, die zu groß für den VRAM eines Knotens sind. Die README nennt außerdem Daten-, Experten- und Kontext-Parallelismus.',
           '**Quantisierung**: Die README nennt FP8, INT8, INT4, GPTQ, AWQ und weitere Formate, die den VRAM-Bedarf pro Replik senken und die Anzahl gleichzeitiger Modell-Repliken auf einer festen GPU-Flotte erhöhen.',
-          '**OpenAI-kompatible API**: `vllm serve <model>` stellt einen direkten Ersatz für die OpenAI-Chat-Completions-API bereit und minimiert den Integrationsaufwand.',
+          '**OpenAI-kompatible API**: `vllm serve <model>` stellt eine OpenAI-kompatible API (Chat Completions) bereit, die den Integrationsaufwand verringern kann.',
           'Die Kubernetes-Dokumentation von vLLM nennt Helm, KServe, llm-d, KubeRay und den production-stack des vllm-project, neben weiteren Wegen. Die Seite dokumentiert kein Autoscaling; ein typischer Ansatz ist die Skalierung nach Warteschlangentiefe oder GPU-Auslastung, etwa mit KEDA.',
           '**Hardware**: Die README nennt Unterstützung für NVIDIA-GPUs, AMD-GPUs, Intel-GPUs sowie x86-, ARM- und PowerPC-CPUs; prüfen Sie den Status jeder Plattform in der plattformspezifischen Dokumentation, bevor Sie sich darauf verlassen.',
         ],
@@ -496,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tgi',
         title: 'Hugging Face TGI verstehen: Jetzt im Wartungsmodus',
         content: [
-          '**Hugging Face Text Generation Inference (TGI) ist ein Open-Source-Inferenzserver (Apache 2.0) für Modelle auf dem Hugging Face Hub. Laut README befindet er sich jetzt im Wartungsmodus, das GitHub-Repository ist archiviert (schreibgeschützt) mit dem letzten Push am 21. März 2026, und Hugging Face empfiehlt künftig vLLM und SGLang.** Laut README wird TGI bei Hugging Face produktiv für Hugging Chat, die Inference API und Inference Endpoints eingesetzt, bestehende Deployments laufen also weiter -- neue Funktionen sind aber nicht zu erwarten.',
+          '**Hugging Face Text Generation Inference (TGI) ist ein Open-Source-Inferenzserver (Apache 2.0) für Modelle auf dem Hugging Face Hub. Laut README befindet er sich jetzt im Wartungsmodus, das GitHub-Repository ist archiviert (schreibgeschützt) mit dem letzten Push am 21. März 2026, und Hugging Face empfiehlt künftig vLLM und SGLang.** Laut README wird TGI bei Hugging Face produktiv für Hugging Chat, die Inference API und Inference Endpoints eingesetzt, bestehende Deployments laufen demnach vermutlich weiter -- neue Funktionen sind aber nicht zu erwarten.',
         ],
         items: [
           '**Continuous Batching**: Die TGI-Dokumentation nennt Continuous Batching eingehender Anfragen für höheren Gesamtdurchsatz.',
@@ -518,16 +518,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Engine-Container mit NVIDIA-Optimierungen**: Laut NVIDIA-Dokumentation zu NIM for LLMs (gelesen in Version 2.1.8) bündelt jedes Container-Image eine Open-Source-Engine, vLLM oder SGLang, mit NVIDIA-Optimierungen; laut derselben [Übersichtsseite](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/overview.html) bündelte die frühere 1.x-Architektur mehrere Backends in einem Container. Prüfen Sie, welche Engine Ihre NIM-Version verwendet, bevor Sie den Durchsatz mit selbst gehostetem vLLM vergleichen.',
           '**NVIDIA-gestützter Enterprise-Support**: Der Unterschied zu den Open-Source-Optionen -- ein Herstellersupport-Weg unter einer NVIDIA-AI-Enterprise-Lizenz; prüfen Sie die genauen SLA- und Verfügbarkeitsbedingungen in Ihrem Vertrag.',
           '**NIM Operator für Kubernetes**: Laut [Operator-Dokumentation](https://docs.nvidia.com/nim-operator/latest/index.html) von NVIDIA (gelesen in Version 3.1.4) erstellt eine NIMService-Ressource das Kubernetes-Deployment für jeden NIM-Dienst, eine NIMCache-Ressource kann Modelle auf Knoten vorab cachen, und das Autoscaling kann DCGM- oder NIM-spezifische Metriken nutzen.',
-          '**NIM Certified**: Laut [Enterprise-Grade-Seite](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) von NVIDIA ergänzt NIM Certified eine Support- und Paketierungsschicht mit CVE-Patching und Sicherheits-SLAs, Produktions-Branches, die von Upstream-Änderungen abgeschirmt sind, FedRAMP-fähigen Produktions-Branches und Unterstützung für Air-Gap-Betrieb. Das sind Aussagen von NVIDIA, die PromptQuorum nicht getestet hat; die Seite nennt nicht, welche Lizenz NIM Certified abdeckt.',
+          '**NIM Certified**: Laut [Enterprise-Grade-Seite](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) von NVIDIA ergänzt NIM Certified eine Support- und Paketierungsschicht, die CVE-Patching und Sicherheits-SLAs, von Upstream-Open-Source-Änderungen abgeschirmte Produktions-Branches und FedRAMP-fähige Produktions-Branches aufführt; dieselbe Seite nennt separat die Unterstützung für Air-Gap-Betrieb. Das sind Aussagen von NVIDIA, die PromptQuorum nicht getestet hat; die Seite nennt nicht, welche Lizenz NIM Certified abdeckt.',
           '**Modellkatalog**: NVIDIA pflegt eine kuratierte Auswahl vorverpackter Open-Weight-Modelle als fertige NIM-Container, plus einen Weg, eigene fine-getunte Modelle zu paketieren.',
           'Der Preis dafür sind Herstellerbindung und Lizenzkosten: NIM ist für NVIDIA-GPUs gebaut, und laut [NIM-FAQ](https://docs.api.nvidia.com/nim/docs/product) von NVIDIA (gelesen am 23. Dezember 2026) erfordert der Produktionseinsatz eine NVIDIA-AI-Enterprise-Lizenz, die ab 4.500 US-Dollar pro GPU und Jahr oder rund 1 US-Dollar pro GPU und Stunde in der Cloud beginnt. Laut derselben FAQ dürfen Mitglieder des NVIDIA Developer Program NIM für Forschung, Anwendungsentwicklung und Experimente auf bis zu 16 GPUs selbst hosten; zudem gibt es eine kostenlose 90-Tage-Testlizenz. Klären Sie die aktuellen Konditionen mit [NVIDIA AI Enterprise](https://www.nvidia.com/en-us/data-center/products/ai-enterprise/), bevor Sie budgetieren, da sich Abo-Preise für Unternehmenssoftware ändern können.',
         ],
       },
       ollamaEnterprise: {
         id: 'ollama-enterprise',
-        title: 'Warum Ollama kein Enterprise-Serving-Engine ist',
+        title: 'Ollama laut Dokumentation: Laufzeit für eine Einzelmaschine',
         content: [
-          '**Die Ollama-Dokumentation beschreibt eine Laufzeit für eine einzelne Maschine, nicht Enterprise-Mehrnutzer-Inferenz.** Laut README nennt Ollama llama.cpp als unterstütztes Backend und bietet eine einfache REST-API und einen Ein-Befehl-Modell-Pull, passend für einen Entwickler, der ein Modell auf einer Maschine betreibt.',
+          '**Die Ollama-Dokumentation beschreibt eine Laufzeit für eine einzelne Maschine, nicht Enterprise-Mehrnutzer-Inferenz, und nennt weder Continuous Batching noch einen Metrik-Endpunkt noch einen vom Hersteller bereitgestellten Kubernetes-Operator.** Laut README nennt Ollama llama.cpp als unterstütztes Backend und bietet eine einfache REST-API und einen Ein-Befehl-Modell-Pull, passend für einen Entwickler, der ein Modell auf einer Maschine betreibt.',
         ],
         items: [
           '**Parallelität**: Ollama verarbeitet laut FAQ parallele Anfragen über OLLAMA_NUM_PARALLEL (Standard 1 bei den meisten Backends) und eine Warteschlange (OLLAMA_MAX_QUEUE, Standard 512), nennt in der Dokumentation aber weder Continuous Batching noch PagedAttention-artige Speicherverwaltung, die vLLM und NIM dokumentieren.',
@@ -574,7 +574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'licensing-support',
         title: 'Lizenzierung und Support-Modell im Vergleich',
         content: [
-          '**Die Lizenz ist ein Posten, der die Gesamtbetriebskosten zwischen diesen Optionen erheblich verändern kann.** vLLM steht unter Apache 2.0 und ist in jeder Größenordnung kostenlos, ebenso TGI (Apache 2.0, jetzt archiviert) -- Sie zahlen nur für die GPU-Infrastruktur darunter. Laut NVIDIA-NIM-FAQ (gelesen am 23. Dezember 2026) erfordert der NIM-Produktionseinsatz eine NVIDIA-AI-Enterprise-Lizenz, die ab 4.500 US-Dollar pro GPU und Jahr oder rund 1 US-Dollar pro GPU und Stunde in der Cloud zusätzlich zu den GPU-Kosten beginnt; Forschung, Entwicklung und Experimente auf bis zu 16 GPUs sind für Mitglieder des NVIDIA Developer Program kostenlos. Laut Produktseite von Red Hat wird Red Hat AI Inference, das vLLM und llm-d bündelt, pro Beschleuniger berechnet; einen Dollarbetrag nennt die Seite nicht. Klären Sie die aktuellen Konditionen direkt mit dem jeweiligen Hersteller, bevor Sie budgetieren. Ollama steht unter MIT und ist kostenlos; die Dokumentation nennt keine bezahlte Enterprise-Support-Stufe, der Support läuft über GitHub und Discord der Community.',
+          '**Die Lizenz ist ein Posten, der die Gesamtbetriebskosten zwischen diesen Optionen erheblich verändern kann, von kostenlosen Apache-2.0-Engines bis zu einer kostenpflichtigen NVIDIA-AI-Enterprise-Lizenz für den NIM-Produktionseinsatz.** vLLM steht unter Apache 2.0 und ist in jeder Größenordnung kostenlos, ebenso TGI (Apache 2.0, jetzt archiviert) -- Sie zahlen nur für die GPU-Infrastruktur darunter. Laut NVIDIA-NIM-FAQ (gelesen am 23. Dezember 2026) erfordert der NIM-Produktionseinsatz eine NVIDIA-AI-Enterprise-Lizenz, die ab 4.500 US-Dollar pro GPU und Jahr oder rund 1 US-Dollar pro GPU und Stunde in der Cloud zusätzlich zu den GPU-Kosten beginnt; Forschung, Entwicklung und Experimente auf bis zu 16 GPUs sind für Mitglieder des NVIDIA Developer Program kostenlos. Laut Produktseite von Red Hat wird Red Hat AI Inference, das vLLM und llm-d bündelt, pro Beschleuniger berechnet; einen Dollarbetrag nennt die Seite nicht. Klären Sie die aktuellen Konditionen direkt mit dem jeweiligen Hersteller, bevor Sie budgetieren. Ollama steht unter MIT und ist kostenlos; die Dokumentation nennt keine bezahlte Enterprise-Support-Stufe, der Support läuft über GitHub und Discord der Community. Dies ist eine Zusammenfassung von Herstelleraussagen, keine Rechts- oder Beschaffungsberatung.',
           'Das Support-Modell ist für ein Produktivsystem ebenso wichtig wie die Lizenzkosten: vLLM selbst stützt sich auf GitHub-Issues und Community-Kanäle, ohne SLA, das PromptQuorum finden konnte; TGI erhält laut README nur kleine Wartungskorrekturen; NIM wird mit einem NVIDIA-Supportvertrag unter NVIDIA AI Enterprise geliefert; laut Red Hat unterstützt Red Hat Red Hat AI Inference auf OpenShift und Red Hat Enterprise Linux; und die Ollama-Dokumentation nennt über Community-Kanäle hinaus keinen Supportweg.',
         ],
       },
@@ -584,7 +584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**vLLM und TGI dokumentieren beide Prometheus-Metriken, und vLLM stellt auf seinem API-Server einen `/metrics`-Endpunkt bereit, der Anfragelatenz, Warteschlangentiefe, GPU-KV-Cache-Auslastung und Token-Durchsatz abdeckt.** Verbinden Sie das mit einem bestehenden Prometheus-/Grafana-Stack für produktionsreife Dashboards ohne eigene Instrumentierung.',
           'Laut NVIDIA unterstützt NIM DCGM-basierte GPU-Metriken und NIM-spezifische Metriken, die sein Operator für das Autoscaling nutzen kann -- eine passendere Wahl, wenn die übrige Infrastruktur bereits NVIDIA-zentriert ist.',
-          'Die Ollama-Dokumentation beschreibt keinen Metrik-Endpunkt. Das passt zum Einzelmaschinen-Design, ist aber eine echte Lücke, wenn Sie es als gemeinsame Infrastruktur betreiben und Latenz pro Anfrage über viele gleichzeitige Nutzer sehen müssen.',
+          'Die Ollama-Dokumentation beschreibt keinen Metrik-Endpunkt. Das passt zum Einzelmaschinen-Design, ist aber aus Sicht von PromptQuorum eine Lücke, wenn Sie es als gemeinsame Infrastruktur betreiben und Latenz pro Anfrage über viele gleichzeitige Nutzer sehen müssen.',
           'Die Metrik-Dokumentation von vLLM nennt unter anderem `vllm:time_to_first_token_seconds`, `vllm:num_requests_waiting` und `vllm:kv_cache_usage_perc`, die für Latenz bis zum ersten Token, Warteschlangentiefe und KV-Cache-Druck stehen.',
         ],
       },
@@ -592,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'when-to-use',
         title: 'Welche Lösung passt zu Ihnen?',
         content: [
-          '**Naheliegende Open-Source-Wahl: vLLM** -- breite Community, große Hardware-Unterstützung, Multi-GPU-Tooling und häufige Releases.',
+          '**Open-Source-Option für den Einstieg: vLLM** -- laut README breite Hardware-Unterstützung und Multi-GPU-Parallelismus; das README nennt es eines der aktivsten Open-Source-KI-Projekte.',
           '**Schon bei Hugging Face: trotzdem auf vLLM oder SGLang planen** -- TGI ist im Wartungsmodus, behalten Sie es nur für bestehende Deployments.',
           '**Passend bei Bedarf an Herstellersupport: NVIDIA NIM** -- herstellergestützt, schlüsselfertig, gegen Lizenzkosten.',
           '**Einzelmaschine: Ollama** -- für Entwickler-Maschinen und Einzelnutzer-Edge-Deployments reservieren; die Dokumentation beschreibt keine Mehrnutzer-Serving-Funktionen.',
@@ -613,7 +613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufige Fehler bei der Dimensionierung von Enterprise-Inferenz-Infrastruktur',
         items: [
           '**GPUs nach Parameterzahl statt nach gleichzeitiger Anfragezahl dimensionieren.** Eine GPU-Flotte, die nur für eine Modellkopie im VRAM ausgelegt ist, hat keinen Spielraum für gleichzeitige Nutzer -- nach Spitzen-Nebenläufigkeit dimensionieren, dann prüfen, ob das Modell noch passt.',
-          '**Ollama hinter einen gemeinsamen Produktions-Load-Balancer stellen.** Funktioniert in einer Demo mit zwei Nutzern; die Dokumentation nennt keine Funktionen für einen Einsatz mit Hunderten von Nutzern.',
+          '**Ollama hinter einen gemeinsamen Produktions-Load-Balancer stellen.** Die Dokumentation nennt keine Funktionen für einen Einsatz mit Hunderten von Nutzern.',
           '**Nach CPU-Auslastung skalieren.** GPU-Inferenz-Pods bewegen die CPU-Auslastung oft kaum -- stattdessen nach Warteschlangentiefe oder GPU-Auslastung skalieren.',
           '**Den Lizenzcheck bei älteren gecachten TGI-Images überspringen.** Prüfen Sie, ob der gezogene Image-Tag der Apache-2.0-Version entspricht, nicht einem gecachten HFOIL 1.0-Build.',
           '**NIM budgetieren, ohne aktuelle Preise pro GPU direkt mit NVIDIA zu klären.** Enterprise-Software-Abo-Preise verschieben sich; ein veraltetes Angebot ist keine Budgetgrundlage.',
@@ -652,14 +652,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Welche Quantisierungsformate unterstützt jeder Inferenzserver?', a: 'vLLM unterstützt GPTQ, AWQ, FP8 und INT4. TGI nennt bitsandbytes, GPTQ, AWQ, EETQ, Marlin und FP8. NVIDIA NIM wählt die Präzision je Modellprofil und GPU. Ollama nutzt das GGUF-Format mit Q4- bis Q8-Präzision, ausgelegt auf Speicherersparnis auf einem Rechner statt auf Mehrnutzer-Durchsatz.' },
           { q: 'Wie stellt man vLLM oder TGI auf Kubernetes bereit?', a: 'vLLM dokumentiert mehrere Kubernetes-Wege, darunter ein Helm-Chart, KServe und den production-stack des vllm-project. TGI liefert ein Container-Image, das Sie in eigene Manifeste einbinden. Legen Sie Ressourcenanforderungen passend zur GPU-Zuteilung fest, skalieren Sie nach Warteschlangentiefe oder GPU-Auslastung statt nach CPU, und ergänzen Sie einen Prometheus-ServiceMonitor, der den Metrik-Endpunkt abfragt.' },
           { q: 'Was ist Continuous Batching und warum zählt es für Enterprise-Serving?', a: 'Continuous Batching lässt neue Anfragen einem bereits laufenden GPU-Batch beitreten, statt zu warten, bis der aktuelle Batch fertig ist. Es hält die GPU-Auslastung bei ungleichmäßigem Echtbetrieb hoch und ist deshalb Standard in vLLM, TGI und den Engines in NIM -- einer der größten Unterschiede zu einem Einzelnutzer-Werkzeug wie Ollama.' },
-          { q: 'Welcher Inferenzserver hat die beste Observability?', a: 'vLLM stellt Metriken an seinem /metrics-Endpunkt bereit, und TGI nennt Prometheus-Metriken und OpenTelemetry-Tracing -- passend für einen bestehenden Prometheus/Grafana-Stack. Laut NVIDIA unterstützt NIM DCGM- und NIM-spezifische Metriken über seinen Operator, besser für NVIDIA-zentrierte Infrastruktur. Die Ollama-Dokumentation beschreibt keinen Metrik-Endpunkt.' },
+          { q: 'Welche Observability-Unterstützung dokumentiert jeder Inferenzserver?', a: 'vLLM stellt Metriken an seinem /metrics-Endpunkt bereit, und TGI nennt Prometheus-Metriken und OpenTelemetry-Tracing -- passend für einen bestehenden Prometheus/Grafana-Stack. Laut NVIDIA unterstützt NIM DCGM- und NIM-spezifische Metriken über seinen Operator, besser für NVIDIA-zentrierte Infrastruktur. Die Ollama-Dokumentation beschreibt keinen Metrik-Endpunkt.' },
           { q: 'Brauchen mehrere Modelle getrennte GPU-Flotten, oder können sie sich einen Pool teilen?', a: 'Ein gängiges Muster bei Unternehmen mit mehr als einem Modell sind getrennte Replik-Pools pro Modell statt eines gemeinsamen Pools, weil unterschiedlich große Modelle um denselben GPU-Speicher konkurrieren. Routen Sie Anfragen an der Anwendungs- oder Gateway-Ebene zum richtigen Pool, statt mehrere Modelle auf denselben GPU-Repliken zu kolokalisieren.' },
           { q: 'Wie unterscheidet sich die Lizenzierung zwischen vLLM, TGI und NVIDIA NIM?', a: 'vLLM und Hugging Face TGI stehen beide unter Apache 2.0 und sind in jeder Größenordnung kostenlos -- Sie zahlen nur für die GPU-Infrastruktur. Laut NVIDIA-NIM-FAQ (gelesen am 23. Dezember 2026) erfordert der NIM-Produktionseinsatz eine NVIDIA-AI-Enterprise-Lizenz, die ab 4.500 US-Dollar pro GPU und Jahr oder rund 1 US-Dollar pro GPU und Stunde in der Cloud zusätzlich zu den GPU-Hardwarekosten beginnt; Mitglieder des Developer Program dürfen NIM für Forschung und Entwicklung auf bis zu 16 GPUs selbst hosten. Klären Sie aktuelle Preise direkt mit NVIDIA. Ollama steht unter MIT, ist kostenlos und hat nur Community-Support.' },
-          { q: 'Wird Hugging Face TGI noch gepflegt?', a: 'TGI befindet sich im Wartungsmodus. Laut README akzeptiert Hugging Face nur kleine Bugfixes, Dokumentationsverbesserungen und leichte Wartungsarbeiten, und das GitHub-Repository ist archiviert (schreibgeschützt) mit dem letzten Push am 21. März 2026. Das letzte Release ist v3.3.7 vom Dezember 2025, und Hugging Face empfiehlt künftig vLLM und SGLang. Bestehende TGI-Deployments laufen weiter, aber planen Sie eine Migration.' },
+          { q: 'Wird Hugging Face TGI noch gepflegt?', a: 'TGI befindet sich im Wartungsmodus. Laut README akzeptiert Hugging Face nur kleine Bugfixes, Dokumentationsverbesserungen und leichte Wartungsarbeiten, und das GitHub-Repository ist archiviert (schreibgeschützt) mit dem letzten Push am 21. März 2026. Das letzte Release ist v3.3.7 vom Dezember 2025, und Hugging Face empfiehlt künftig vLLM und SGLang. Bestehende TGI-Deployments laufen voraussichtlich weiter, aber planen Sie eine Migration.' },
           { q: 'Wie unterscheiden sich vLLM und TensorRT-LLM?', a: 'vLLM ist eine allgemeine Serving-Engine, die Modelle im Hugging-Face-Format direkt lädt und auf NVIDIA- und AMD-GPUs sowie weiterer Hardware läuft. TensorRT-LLM ist NVIDIAs Inferenz-Bibliothek für NVIDIA-GPUs. Frühere Versionen kompilierten ein Modell vorab in eine GPU-spezifische TensorRT-Engine; die aktuelle NVIDIA-Dokumentation beschreibt einen PyTorch-basierten Workflow, in dem das TensorRT-Engine-Backend entfernt wurde. Prüfen Sie daher die Version, die Sie einsetzen. vLLM bedeutet meist ein einfacheres Deployment und breitere Hardware- und Modellabdeckung; TensorRT-LLM passt zu Teams, die auf NVIDIA-GPUs festgelegt sind. Siehe [TensorRT-LLM erklärt](/de/power-local-llm/tensorrt-llm-explained).' },
           { q: 'Welche Alternativen zu vLLM gibt es für Enterprise-LLM-Serving?', a: 'SGLang ist ein Open-Source-Inferenz-Framework (Apache-2.0), das von LMSYS gehostet wird und laut README auf agentische Workloads und Serving im großen Maßstab optimiert ist; siehe [SGLang erklärt](/de/power-local-llm/sglang-explained). NVIDIA NIM bündelt vLLM oder SGLang mit NVIDIA-Optimierungen unter einer kostenpflichtigen Lizenz, TensorRT-LLM ist NVIDIAs Bibliothek für NVIDIA-GPUs, und Red Hat AI Inference bündelt vLLM und llm-d mit Red-Hat-Support. Red Hat Developer berichtete am 14. Oktober 2026, dass Modals Tests mit Standardeinstellungen vLLM und SGLang als vergleichbar einstuften; benchmarken Sie beide mit Ihrem eigenen Traffic.' },
           { q: 'Gibt es Enterprise-Support oder Managed Hosting für vLLM?', a: 'vLLM selbst ist ein Community-Projekt. Laut Red Hat bündelt das Produkt Red Hat AI Inference vLLM und llm-d, wird auf Red Hat OpenShift und Red Hat Enterprise Linux unterstützt, kann unter Red Hats Drittanbieter-Vereinbarung auf Linux- und Kubernetes-Plattformen anderer Anbieter laufen und wird pro Beschleuniger berechnet; dieselbe Seite nennt außerdem einen verwalteten IBM-Cloud-Dienst mit Abrechnung pro Token. NVIDIA NIM, das vLLM oder SGLang bündelt, kommt mit NVIDIA-AI-Enterprise-Support. PromptQuorum hat diese Angebote nicht getestet; klären Sie Umfang und Konditionen mit dem jeweiligen Hersteller.' },
-          { q: 'Gibt es unabhängige Benchmarks dieser Inferenzserver?', a: 'PromptQuorum hat sie nicht gebenchmarkt. Drittquellen (gelesen am 23. Dezember 2026) kommen zu unterschiedlichen Ergebnissen: Eine arXiv-Studie (November 2025, LLaMA-2 7B bis 70B) nennt bis zu 24-fach höheren vLLM-Durchsatz als bei TGI unter hoher Parallelität und geringere TGI-Tail-Latenzen in interaktiven Einzelnutzer-Szenarien; der heise-iX-Benchmark vom 17. März 2026 (nur die Zusammenfassung war lesbar) nennt vLLM die robusteste Engine im Vergleich von vLLM, SGLang und NIM und schreibt, NIM nutze teils selbst vLLM als Backend, seine vereinzelten Vorsprünge gingen eher auf die Hardwarekonfiguration als auf die Engine zurück; Red Hat Developer zitiert Modal-Tests, in denen vLLM und SGLang mit Standardeinstellungen vergleichbar abschneiden. Ergebnisse hängen von Modell, Hardware und Prompts ab, testen Sie daher Ihren eigenen Traffic.' },
+          { q: 'Gibt es unabhängige Benchmarks dieser Inferenzserver?', a: 'PromptQuorum hat sie nicht gebenchmarkt. Drittquellen (gelesen am 23. Dezember 2026) kommen zu unterschiedlichen Ergebnissen: Eine arXiv-Studie (November 2025, LLaMA-2 7B bis 70B) nennt bis zu 24-fach höheren vLLM-Durchsatz als bei TGI unter hoher Parallelität und geringere TGI-Tail-Latenzen in interaktiven Einzelnutzer-Szenarien; der heise-iX-Benchmark vom 17. März 2026 (nur die Zusammenfassung war lesbar) nennt vLLM die robusteste Engine im Vergleich von vLLM, SGLang und NIM und schreibt, NIM nutze teils selbst vLLM als Backend, seine vereinzelten Vorsprünge gingen in der Formulierung von heise eher auf eine aggressive Hardwarekonfiguration als auf die Engine zurück; Red Hat Developer zitiert Modal-Tests, in denen vLLM und SGLang mit Standardeinstellungen vergleichbar abschneiden. Ergebnisse hängen von Modell, Hardware und Prompts ab, testen Sie daher Ihren eigenen Traffic.' },
         ],
       },
       relatedReading: {
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama vs vllm entreprise',
     ],
     leadAnswerBlock:
-      '**vLLM est un moteur open source (Apache 2.0) multi-GPU. Selon NVIDIA et Hugging Face (lu le 23 décembre 2026), NIM exige une licence payante en production, TGI est en maintenance et Ollama vise une seule machine. PromptQuorum n\'a pas testé ces points.**',
+      '**vLLM est un moteur open source (Apache 2.0) multi-GPU. Selon NVIDIA et Hugging Face (lu le 23 décembre 2026), NIM exige une licence payante en production, TGI est en maintenance, et la documentation d\'Ollama décrit un runtime mono-machine. PromptQuorum n\'a pas testé ces points.**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU Cloud (A100/H100)', productCategory: 'cloud-gpu', label: 'Voir les tarifs GPU entreprise de Lambda Labs' },
       { url: 'https://www.runpod.io/console/signup', productName: 'Runpod GPU cloud', productCategory: 'cloud-gpu', label: 'Voir les tarifs Runpod pour tester en multi-GPU' },
@@ -736,7 +736,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Quel serveur d\'inférence LLM une entreprise doit-elle utiliser en 2026 ?',
         answer:
-          'Selon la documentation de chaque projet (lue le 23 décembre 2026), vLLM (Apache 2.0) est une option open source pour le serving multi-GPU, NVIDIA NIM exige une licence NVIDIA AI Enterprise payante en production et inclut un support éditeur, Hugging Face TGI est en mode maintenance, et Ollama documente un runtime mono-machine. SGLang est l\'autre moteur open source que recommande Hugging Face. PromptQuorum n\'a pas testé ces produits.',
+          'Selon la documentation de chaque projet (lue le 23 décembre 2026), vLLM (Apache 2.0) est une option open source pour le serving multi-GPU, NVIDIA NIM exige une licence NVIDIA AI Enterprise payante en production et inclut un support éditeur, Hugging Face TGI est en mode maintenance, et Ollama documente un runtime mono-machine. Hugging Face recommande vLLM et SGLang, ainsi que des moteurs locaux comme llama.cpp et MLX. PromptQuorum n\'a pas testé ces produits.',
         bullets: [
           'Open source à haut débit : vLLM -- son README mentionne les parallélismes tensoriel, pipeline, de données, d\'experts et de contexte, ainsi qu\'un serveur d\'API compatible OpenAI',
           'Option historique : TGI -- Apache 2.0, mais son README indique le mode maintenance, le dépôt GitHub est archivé (dernier push le 21 mars 2026) et Hugging Face recommande désormais vLLM et SGLang',
@@ -754,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Comprendre vLLM', anchor: '#vllm' },
       { label: 'Comprendre Hugging Face TGI (mode maintenance)', anchor: '#tgi' },
       { label: 'Comprendre NVIDIA NIM', anchor: '#nim' },
-      { label: 'Pourquoi Ollama n\'est pas un moteur de serving entreprise', anchor: '#ollama-enterprise' },
+      { label: 'Ollama selon sa documentation : un runtime mono-machine', anchor: '#ollama-enterprise' },
       { label: 'Architecture mono-nœud vs multi-nœud', anchor: '#architecture' },
       { label: 'Déployer un stack multi-GPU', anchor: '#deployment-steps' },
       { label: 'Licences et modèle de support', anchor: '#licensing-support' },
@@ -799,7 +799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Capacité', 'vLLM', 'TGI', 'NVIDIA NIM', 'Ollama'],
         rows: [
           { Capacité: 'Licence', vLLM: 'Apache 2.0 / Gratuit', TGI: 'Apache 2.0 / Gratuit', 'NVIDIA NIM': 'NVIDIA AI Enterprise / Payant', Ollama: 'MIT / Gratuit' },
-          { Capacité: 'Objectif de conception', vLLM: 'Serving GPU haut débit', TGI: 'Serving HF hérité (maintenance)', 'NVIDIA NIM': 'Stack entreprise NVIDIA clé en main', Ollama: 'Mono-utilisateur, pas multi-tenant' },
+          { Capacité: 'Objectif de conception', vLLM: 'Serving GPU haut débit', TGI: 'Serving HF hérité (maintenance)', 'NVIDIA NIM': 'Stack entreprise NVIDIA clé en main', Ollama: 'Mono-machine (selon sa doc)' },
           { Capacité: 'Multi-GPU', vLLM: 'Parallélisme tensoriel + pipeline', TGI: 'Parallélisme tensoriel', 'NVIDIA NIM': 'Parallélisme tensoriel (par profil)', Ollama: 'Mono-nœud (selon la doc)' },
           { Capacité: 'Continuous batching', vLLM: 'Oui (PagedAttention)', TGI: 'Oui (selon sa doc)', 'NVIDIA NIM': 'Oui (au niveau du moteur)', Ollama: 'Requêtes parallèles (1 par défaut)' },
           { Capacité: 'Quantification', vLLM: 'GPTQ / AWQ / FP8 / INT4', TGI: 'bitsandbytes / GPTQ / AWQ / EETQ / Marlin / FP8', 'NVIDIA NIM': 'Selon le profil de modèle', Ollama: 'GGUF Q4-Q8' },
@@ -807,20 +807,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Capacité: 'Modèle de support', vLLM: 'Communauté / GitHub', TGI: 'Mode maintenance / archivé', 'NVIDIA NIM': 'Support entreprise NVIDIA', Ollama: 'Communauté (selon la doc)' },
           { Capacité: 'Observabilité', vLLM: 'Métriques Prometheus intégrées', TGI: 'Prometheus + traces OTel', 'NVIDIA NIM': 'Métriques DCGM / propres à NIM', Ollama: 'Aucun point de métriques documenté' },
         ],
-        imageCaption: 'vLLM (Apache 2.0, PagedAttention, parallélisme tensoriel + pipeline) vs TGI (Apache 2.0, mode maintenance) vs NVIDIA NIM (payant en production, support éditeur) vs Ollama (MIT, nœud unique, non multi-tenant).',
+        imageCaption: 'vLLM (Apache 2.0, PagedAttention, parallélisme tensoriel + pipeline) vs TGI (Apache 2.0, mode maintenance) vs NVIDIA NIM (payant en production, support éditeur) vs Ollama (MIT, mono-nœud selon sa documentation).',
       },
       vllm: {
         id: 'vllm',
         title: 'Comprendre vLLM : un moteur open source à haut débit',
         content: [
-          '**vLLM est un serveur d\'inférence open source (Apache 2.0) conçu pour le serving LLM multi-GPU à haut débit.** Selon son README, il est né au Sky Computing Lab de l\'UC Berkeley et est devenu l\'un des projets d\'IA open source les plus actifs.',
+          '**vLLM est un serveur d\'inférence open source (Apache 2.0) conçu pour le serving LLM multi-GPU à haut débit, et son README cite les parallélismes tensoriel, pipeline, de données, d\'experts et de contexte parmi ses fonctions.** Selon son README, il est né au Sky Computing Lab de l\'UC Berkeley et est devenu l\'un des projets d\'IA open source les plus actifs.',
         ],
         items: [
           '**PagedAttention** : gère le cache KV par blocs de taille fixe plutôt que par allocation contiguë par requête, ce qui augmente l\'utilisation mémoire GPU atteignable et permet à plus de requêtes concurrentes de partager un GPU.',
           '**Continuous batching** : les nouvelles requêtes rejoignent un batch en cours plutôt que d\'attendre la fin du batch actuel, maintenant l\'utilisation GPU élevée sous un trafic variable.',
           '**Multi-GPU et multi-nœud** : le parallélisme tensoriel répartit les couches d\'un modèle sur les GPU d\'un nœud ; le parallélisme pipeline répartit sur plusieurs nœuds pour les modèles trop grands pour la VRAM d\'un seul nœud. Le README mentionne aussi les parallélismes de données, d\'experts et de contexte.',
           '**Quantification** : le README mentionne FP8, INT8, INT4, GPTQ, AWQ et d\'autres formats, qui réduisent l\'empreinte VRAM par réplique et augmentent le nombre de répliques de modèle qu\'un parc de GPU fixe peut héberger en parallèle.',
-          '**API compatible OpenAI** : `vllm serve <model>` expose un remplacement direct de l\'API OpenAI Chat Completions, minimisant le travail d\'intégration côté application.',
+          '**API compatible OpenAI** : `vllm serve <model>` expose une API compatible OpenAI (Chat Completions), ce qui peut réduire le travail d\'intégration côté application.',
           'La documentation Kubernetes de vLLM cite Helm, KServe, llm-d, KubeRay et le production-stack du projet vLLM, entre autres voies. La page ne documente aucun autoscaling ; une approche courante consiste à ajuster selon la profondeur de file d\'attente ou l\'utilisation GPU, par exemple avec KEDA.',
           '**Matériel** : le README mentionne la prise en charge des GPU NVIDIA, AMD et Intel, ainsi que des CPU x86, ARM et PowerPC ; vérifiez le statut de chaque plateforme dans sa documentation spécifique avant de vous y fier.',
         ],
@@ -830,7 +830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tgi',
         title: 'Comprendre Hugging Face TGI : désormais en mode maintenance',
         content: [
-          '**Hugging Face Text Generation Inference (TGI) est un serveur d\'inférence open source (Apache 2.0) pour les modèles du Hugging Face Hub. Son README indique qu\'il est désormais en mode maintenance, que son dépôt GitHub est archivé (lecture seule) avec un dernier push le 21 mars 2026, et que Hugging Face recommande désormais vLLM et SGLang.** Selon le README, TGI est utilisé en production chez Hugging Face pour Hugging Chat, l\'Inference API et les Inference Endpoints ; les déploiements existants continuent donc de fonctionner, mais n\'attendez pas de nouvelles fonctions.',
+          '**Hugging Face Text Generation Inference (TGI) est un serveur d\'inférence open source (Apache 2.0) pour les modèles du Hugging Face Hub. Son README indique qu\'il est en mode maintenance, que son dépôt GitHub est archivé (dernier push le 21 mars 2026) et que Hugging Face recommande vLLM et SGLang.** Selon le README, TGI est utilisé en production chez Hugging Face pour Hugging Chat, l\'Inference API et les Inference Endpoints ; ce qui laisse penser que les déploiements existants continuent de fonctionner, mais n\'attendez pas de nouvelles fonctions.',
         ],
         items: [
           '**Continuous batching** : la documentation de TGI mentionne le regroupement continu des requêtes entrantes pour un débit total plus élevé.',
@@ -852,16 +852,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Conteneurs de moteur avec optimisations NVIDIA** : la documentation NVIDIA de NIM for LLMs (version 2.1.8 à la lecture) indique que chaque image de conteneur intègre un moteur open source, vLLM ou SGLang, avec des optimisations NVIDIA ; la même [page de présentation](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/overview.html) indique que l\'ancienne architecture 1.x regroupait plusieurs backends dans un seul conteneur. Vérifiez quel moteur utilise votre version de NIM avant de comparer le débit avec un vLLM auto-hébergé.',
           '**Support entreprise assuré par NVIDIA** : la différence avec les options open source -- une voie de support éditeur sous licence NVIDIA AI Enterprise ; vérifiez les conditions exactes de SLA et de disponibilité dans votre contrat.',
           '**NIM Operator pour Kubernetes** : la [documentation de l\'opérateur](https://docs.nvidia.com/nim-operator/latest/index.html) de NVIDIA (version 3.1.4 à la lecture) indique qu\'une ressource NIMService crée le déploiement Kubernetes de chaque service NIM, qu\'une ressource NIMCache peut précharger des modèles sur les nœuds, et que l\'autoscaling peut s\'appuyer sur des métriques DCGM ou propres à NIM.',
-          '**NIM Certified** : la [page enterprise-grade](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) de NVIDIA indique que NIM Certified ajoute une couche de support et de packaging avec correctifs CVE et SLA de sécurité, des branches de production isolées des changements amont, des branches de production prêtes pour FedRAMP et la prise en charge de l\'exécution en environnement isolé (air-gapped). Ce sont des affirmations de NVIDIA que PromptQuorum n\'a pas testées, et la page ne précise pas quelle licence couvre NIM Certified.',
+          '**NIM Certified** : la [page enterprise-grade](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) de NVIDIA indique que NIM Certified ajoute une couche de support et de packaging qui mentionne des correctifs CVE et des SLA de sécurité, des branches de production isolées des changements amont open source et des branches de production prêtes pour FedRAMP ; la même page indique séparément que NIM prend en charge l\'exécution en environnement isolé (air-gapped). Ce sont des affirmations de NVIDIA que PromptQuorum n\'a pas testées, et la page ne précise pas quelle licence couvre NIM Certified.',
           '**Catalogue de modèles** : NVIDIA maintient un ensemble sélectionné de modèles à poids ouverts pré-packagés en conteneurs NIM prêts à l\'emploi, plus un chemin pour packager des modèles fine-tunés maison.',
           'Le compromis est la dépendance à l\'éditeur et le coût de licence : NIM est conçu pour les GPU NVIDIA et, selon la [FAQ NIM](https://docs.api.nvidia.com/nim/docs/product) de NVIDIA, lue le 23 décembre 2026, l\'usage en production exige une licence NVIDIA AI Enterprise à partir de 4 500 dollars US par GPU et par an, ou environ 1 dollar US par GPU et par heure dans le cloud. La même FAQ indique que les membres du NVIDIA Developer Program peuvent auto-héberger NIM pour la recherche, le développement d\'applications et l\'expérimentation sur 16 GPU maximum, et qu\'une licence d\'évaluation gratuite de 90 jours est disponible. Confirmez les conditions actuelles auprès de [NVIDIA AI Enterprise](https://www.nvidia.com/en-us/data-center/products/ai-enterprise/) avant de budgéter, car les tarifs d\'abonnement logiciel d\'entreprise peuvent changer.',
         ],
       },
       ollamaEnterprise: {
         id: 'ollama-enterprise',
-        title: 'Pourquoi Ollama n\'est pas un moteur de serving entreprise',
+        title: 'Ollama selon sa documentation : un runtime mono-machine',
         content: [
-          '**La documentation d\'Ollama décrit un runtime mono-machine, et non un serving d\'inférence multi-tenant en entreprise.** Son README indique llama.cpp comme backend pris en charge et propose une API REST simple et un téléchargement de modèle en une commande, ce qui convient à un développeur qui exécute un modèle sur une machine.',
+          '**La documentation d\'Ollama décrit un runtime mono-machine, et non un serving d\'inférence multi-tenant en entreprise, et ne mentionne ni continuous batching, ni endpoint de métriques, ni opérateur Kubernetes officiel.** Son README indique llama.cpp comme backend pris en charge et propose une API REST simple et un téléchargement de modèle en une commande, ce qui convient à un développeur qui exécute un modèle sur une machine.',
         ],
         items: [
           '**Concurrence** : selon sa FAQ, Ollama traite les requêtes parallèles via OLLAMA_NUM_PARALLEL (1 par défaut sur la plupart des backends) et une file d\'attente (OLLAMA_MAX_QUEUE, 512 par défaut), mais sa documentation ne mentionne ni continuous batching ni gestion mémoire de type PagedAttention, que vLLM et NIM documentent.',
@@ -908,7 +908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'licensing-support',
         title: 'Licences et modèle de support comparés',
         content: [
-          '**La licence est un poste qui peut modifier sensiblement le coût total de possession entre ces options.** vLLM est sous licence Apache 2.0 et gratuit à toute échelle, tout comme TGI (Apache 2.0, désormais archivé) -- vous ne payez que l\'infrastructure GPU sous-jacente. Selon la FAQ NIM de NVIDIA (lue le 23 décembre 2026), l\'usage de NIM en production exige une licence NVIDIA AI Enterprise à partir de 4 500 dollars US par GPU et par an, ou environ 1 dollar US par GPU et par heure dans le cloud, en plus du coût du GPU ; la recherche, le développement et l\'expérimentation sur 16 GPU maximum sont gratuits pour les membres du NVIDIA Developer Program. La page produit de Red Hat indique que Red Hat AI Inference, qui regroupe vLLM et llm-d, est facturé par accélérateur et ne publie aucun montant en dollars. Confirmez les conditions actuelles directement auprès de chaque éditeur avant de budgéter. Ollama est sous licence MIT et gratuit ; sa documentation ne mentionne aucun niveau de support entreprise payant, et ses canaux de support sont son GitHub communautaire et son Discord.',
+          '**La licence est un poste qui peut modifier sensiblement le coût total de possession entre ces options, des moteurs Apache 2.0 gratuits à une licence NVIDIA AI Enterprise payante pour l\'usage de NIM en production.** vLLM est sous licence Apache 2.0 et gratuit à toute échelle, tout comme TGI (Apache 2.0, désormais archivé) -- vous ne payez que l\'infrastructure GPU sous-jacente. Selon la FAQ NIM de NVIDIA (lue le 23 décembre 2026), l\'usage de NIM en production exige une licence NVIDIA AI Enterprise à partir de 4 500 dollars US par GPU et par an, ou environ 1 dollar US par GPU et par heure dans le cloud, en plus du coût du GPU ; la recherche, le développement et l\'expérimentation sur 16 GPU maximum sont gratuits pour les membres du NVIDIA Developer Program. La page produit de Red Hat indique que Red Hat AI Inference, qui regroupe vLLM et llm-d, est facturé par accélérateur et ne publie aucun montant en dollars. Confirmez les conditions actuelles directement auprès de chaque éditeur avant de budgéter. Ollama est sous licence MIT et gratuit ; sa documentation ne mentionne aucun niveau de support entreprise payant, et ses canaux de support sont son GitHub communautaire et son Discord. Il s\'agit d\'un résumé de déclarations d\'éditeurs, et non d\'un conseil juridique ou d\'achat.',
           'Le modèle de support compte autant que le coût de licence pour un système de production : vLLM lui-même repose sur les issues GitHub et les canaux communautaires, sans SLA que PromptQuorum ait pu trouver ; TGI n\'accepte que de la maintenance mineure selon son README ; NIM s\'accompagne d\'un contrat de support NVIDIA dans le cadre de NVIDIA AI Enterprise ; Red Hat indique prendre en charge Red Hat AI Inference sur OpenShift et Red Hat Enterprise Linux ; et la documentation d\'Ollama ne mentionne aucune voie de support au-delà des canaux communautaires.',
         ],
       },
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**vLLM et TGI documentent tous deux des métriques Prometheus, et vLLM expose un endpoint `/metrics` sur son serveur d\'API, couvrant la latence des requêtes, la profondeur de file, l\'utilisation du cache KV GPU et le débit de tokens.** Branchez-le sur une pile Prometheus/Grafana existante pour des tableaux de bord de production sans instrumentation personnalisée.',
           'Selon NVIDIA, NIM prend en charge des métriques GPU basées sur DCGM et des métriques propres à NIM, que son Operator peut utiliser pour l\'autoscaling -- un meilleur choix si le reste de l\'infrastructure est déjà centré sur NVIDIA.',
-          'La documentation d\'Ollama ne décrit aucun endpoint de métriques, ce qui correspond à sa conception mono-machine mais constitue une vraie lacune si vous l\'exploitez comme infrastructure partagée et avez besoin de voir la latence par requête sur de nombreux utilisateurs simultanés.',
+          'La documentation d\'Ollama ne décrit aucun endpoint de métriques, ce qui correspond à sa conception mono-machine mais constitue, selon PromptQuorum, une lacune si vous l\'exploitez comme infrastructure partagée et avez besoin de voir la latence par requête sur de nombreux utilisateurs simultanés.',
           'La documentation des métriques de vLLM mentionne notamment `vllm:time_to_first_token_seconds`, `vllm:num_requests_waiting` et `vllm:kv_cache_usage_perc`, qui correspondent à la latence du premier token, à la profondeur de file et à la pression sur le cache KV.',
         ],
       },
@@ -926,7 +926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'when-to-use',
         title: 'Quel serveur d\'inférence choisir ?',
         content: [
-          '**Choix open source par défaut : vLLM** -- large communauté, vaste prise en charge matérielle, outillage multi-GPU et versions fréquentes.',
+          '**Option open source pour démarrer : vLLM** -- selon son README, vaste prise en charge matérielle et parallélisme multi-GPU ; le README le décrit comme l\'un des projets d\'IA open source les plus actifs.',
           '**Déjà chez Hugging Face : planifiez quand même vLLM ou SGLang** -- TGI est en mode maintenance, ne le gardez que pour les déploiements existants.',
           '**Adapté si vous avez besoin d\'un support éditeur : NVIDIA NIM** -- support éditeur, clé en main, moyennant un coût de licence.',
           '**Usage mono-machine : Ollama** -- à réserver aux machines de développeurs et aux déploiements edge mono-utilisateur ; sa documentation ne décrit aucune fonction de serving multi-tenant.',
@@ -947,7 +947,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erreurs courantes dans le dimensionnement de l\'infrastructure d\'inférence entreprise',
         items: [
           '**Dimensionner les GPU selon le nombre de paramètres plutôt que le nombre de requêtes concurrentes.** Un parc GPU dimensionné juste pour qu\'une copie du modèle tienne en VRAM n\'a aucune marge pour des utilisateurs concurrents -- dimensionnez pour la concurrence de pointe, puis vérifiez que le modèle tient toujours.',
-          '**Déployer Ollama derrière un répartiteur de charge de production partagé.** Cela fonctionne dans une démo à deux utilisateurs ; sa documentation ne mentionne aucune fonction pour un déploiement destiné à des centaines d\'utilisateurs.',
+          '**Déployer Ollama derrière un répartiteur de charge de production partagé.** Sa documentation ne mentionne aucune fonction pour un déploiement destiné à des centaines d\'utilisateurs.',
           '**Mettre à l\'échelle sur l\'utilisation CPU.** Les pods d\'inférence GPU bougent souvent à peine côté CPU lorsque la charge change -- mettez plutôt à l\'échelle sur la profondeur de file ou l\'utilisation GPU.',
           '**Ignorer la vérification de licence sur d\'anciennes images TGI en cache.** Confirmez que le tag d\'image récupéré correspond bien à la version Apache 2.0, pas à un build de l\'ère HFOIL 1.0 mis en cache.',
           '**Budgéter NIM sans confirmer les tarifs actuels par GPU directement auprès de NVIDIA.** Les tarifs d\'abonnement logiciel entreprise évoluent ; un devis périmé n\'est pas une base de budget.',
@@ -986,14 +986,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quels formats de quantification chaque serveur d\'inférence prend-il en charge ?', a: 'vLLM prend en charge GPTQ, AWQ, FP8 et INT4. TGI indique bitsandbytes, GPTQ, AWQ, EETQ, Marlin et FP8. NVIDIA NIM choisit la précision selon le profil de modèle et le GPU. Ollama utilise le format GGUF en précision Q4 à Q8, visant l\'économie de mémoire sur une machine plutôt que le débit multi-tenant.' },
           { q: 'Comment déployer vLLM ou TGI sur Kubernetes ?', a: 'vLLM documente plusieurs voies Kubernetes, dont un chart Helm, KServe et le production-stack du vllm-project. TGI fournit une image de conteneur que vous intégrez dans vos propres manifestes. Configurez des requêtes de ressources adaptées à votre allocation GPU, réglez l\'autoscaling sur la profondeur de file ou l\'utilisation GPU plutôt que sur le CPU, et ajoutez un ServiceMonitor Prometheus pour collecter le point de métriques.' },
           { q: 'Qu\'est-ce que le continuous batching et pourquoi compte-t-il pour le serving entreprise ?', a: 'Le batching continu permet à de nouvelles requêtes de rejoindre un lot GPU déjà en cours, au lieu d\'attendre la fin du lot courant. Il maintient une utilisation GPU élevée sous un trafic réel irrégulier, ce qui explique qu\'il soit la norme dans vLLM, TGI et les moteurs de NIM, et l\'une des plus grandes différences avec un outil mono-utilisateur comme Ollama.' },
-          { q: 'Quel serveur d\'inférence a la meilleure observabilité ?', a: 'vLLM expose des métriques sur son endpoint /metrics et TGI mentionne des métriques Prometheus et le traçage OpenTelemetry -- adaptés à une pile Prometheus/Grafana existante. Selon NVIDIA, NIM prend en charge les métriques DCGM et propres à NIM via son Operator, mieux adaptées à une infrastructure centrée sur NVIDIA. La documentation d\'Ollama ne décrit aucun endpoint de métriques.' },
+          { q: 'Quelle prise en charge de l\'observabilité chaque serveur d\'inférence documente-t-il ?', a: 'vLLM expose des métriques sur son endpoint /metrics et TGI mentionne des métriques Prometheus et le traçage OpenTelemetry -- adaptés à une pile Prometheus/Grafana existante. Selon NVIDIA, NIM prend en charge les métriques DCGM et propres à NIM via son Operator, mieux adaptées à une infrastructure centrée sur NVIDIA. La documentation d\'Ollama ne décrit aucun endpoint de métriques.' },
           { q: 'Plusieurs modèles nécessitent-ils des parcs GPU séparés, ou peuvent-ils partager un pool ?', a: 'Un schéma courant pour les entreprises qui exploitent plus d\'un modèle est un pool de répliques distinct par modèle plutôt qu\'un pool partagé, car des modèles de tailles différentes se disputent la même mémoire GPU. Routez les requêtes vers le bon pool au niveau de l\'application ou de la passerelle plutôt que de colocaliser plusieurs modèles sur les mêmes répliques GPU.' },
           { q: 'Comment la licence diffère-t-elle entre vLLM, TGI et NVIDIA NIM ?', a: 'vLLM et Hugging Face TGI sont tous deux sous licence Apache 2.0 et gratuits à toute échelle -- vous ne payez que l\'infrastructure GPU sous-jacente. Selon la FAQ NIM de NVIDIA (lue le 23 décembre 2026), l\'usage de NIM en production exige une licence NVIDIA AI Enterprise à partir de 4 500 dollars US par GPU et par an, ou environ 1 dollar US par GPU et par heure dans le cloud, en plus du coût matériel du GPU ; les membres du Developer Program peuvent auto-héberger NIM pour la recherche et le développement sur 16 GPU maximum. Confirmez les tarifs actuels directement auprès de NVIDIA. Ollama est sous licence MIT, gratuit, avec un support communautaire uniquement.' },
-          { q: 'Hugging Face TGI est-il encore maintenu ?', a: 'TGI est en mode maintenance. Son README indique que Hugging Face n\'accepte que des corrections de bugs mineures, des améliorations de documentation et une maintenance légère, et le dépôt GitHub est archivé (lecture seule) avec un dernier push le 21 mars 2026. La dernière version est la v3.3.7 de décembre 2025, et Hugging Face recommande désormais vLLM et SGLang. Les déploiements TGI existants continuent de fonctionner, mais prévoyez une migration.' },
+          { q: 'Hugging Face TGI est-il encore maintenu ?', a: 'TGI est en mode maintenance. Son README indique que Hugging Face n\'accepte que des corrections de bugs mineures, des améliorations de documentation et une maintenance légère, et le dépôt GitHub est archivé (lecture seule) avec un dernier push le 21 mars 2026. La dernière version est la v3.3.7 de décembre 2025, et Hugging Face recommande désormais vLLM et SGLang. Les déploiements TGI existants devraient continuer de fonctionner, mais prévoyez une migration.' },
           { q: 'Comment vLLM et TensorRT-LLM se comparent-ils ?', a: 'vLLM est un moteur de serving généraliste qui charge directement les modèles au format Hugging Face et fonctionne sur les GPU NVIDIA et AMD ainsi que sur d\'autres matériels. TensorRT-LLM est la bibliothèque d\'inférence de NVIDIA pour les GPU NVIDIA. Les versions antérieures compilaient un modèle à l\'avance en un moteur TensorRT propre à un GPU ; la documentation actuelle de NVIDIA décrit un workflow basé sur PyTorch dans lequel le backend de moteur TensorRT a été supprimé, vérifiez donc la version que vous déployez. vLLM implique en général un déploiement plus simple et une couverture matérielle et de modèles plus large ; TensorRT-LLM convient aux équipes engagées sur les GPU NVIDIA. Voir [TensorRT-LLM expliqué](/fr/power-local-llm/tensorrt-llm-explained).' },
           { q: 'Quelles sont les alternatives à vLLM pour le serving LLM en entreprise ?', a: 'SGLang est un framework d\'inférence open source (Apache-2.0) hébergé par LMSYS, que son README décrit comme optimisé pour les charges agentiques et le serving à grande échelle ; voir [SGLang expliqué](/fr/power-local-llm/sglang-explained). NVIDIA NIM intègre vLLM ou SGLang avec des optimisations NVIDIA sous licence payante, TensorRT-LLM est la bibliothèque de NVIDIA pour les GPU NVIDIA, et Red Hat AI Inference regroupe vLLM et llm-d avec le support de Red Hat. Red Hat Developer a rapporté le 14 octobre 2026 que les tests de Modal avec les réglages par défaut jugeaient vLLM et SGLang comparables ; comparez les deux sur votre propre trafic.' },
           { q: 'Existe-t-il un support entreprise ou un hébergement géré pour vLLM ?', a: 'vLLM lui-même est un projet communautaire. Selon Red Hat, son produit Red Hat AI Inference regroupe vLLM et llm-d, est pris en charge sur Red Hat OpenShift et Red Hat Enterprise Linux, peut s\'exécuter sur des plateformes Linux et Kubernetes tierces dans le cadre de l\'accord tiers de Red Hat, et est facturé par accélérateur ; la même page mentionne un service géré IBM Cloud facturé au token. NVIDIA NIM, qui intègre vLLM ou SGLang, s\'accompagne du support NVIDIA AI Enterprise. PromptQuorum n\'a pas testé ces offres ; confirmez le périmètre et les conditions auprès de chaque éditeur.' },
-          { q: 'Existe-t-il des benchmarks indépendants de ces serveurs d\'inférence ?', a: 'PromptQuorum ne les a pas mesurés. Les sources tierces lues le 23 décembre 2026 divergent : une étude arXiv (novembre 2025, LLaMA-2 7B à 70B) indique un débit de vLLM jusqu\'à 24 fois supérieur à celui de TGI sous forte concurrence et une latence de queue de TGI plus faible dans les scénarios interactifs mono-utilisateur ; le benchmark heise iX du 17 mars 2026 (seule sa synthèse était lisible) qualifie vLLM de moteur le plus robuste parmi vLLM, SGLang et NIM et indique que NIM utilise en partie vLLM comme backend, de sorte que ses avances isolées reflètent davantage la configuration matérielle que le moteur ; Red Hat Developer cite des tests Modal où vLLM et SGLang se comportent de façon comparable par défaut. Les résultats dépendent du modèle, du matériel et des prompts : testez votre propre trafic.' },
+          { q: 'Existe-t-il des benchmarks indépendants de ces serveurs d\'inférence ?', a: 'PromptQuorum ne les a pas mesurés. Les sources tierces lues le 23 décembre 2026 divergent : une étude arXiv (novembre 2025, LLaMA-2 7B à 70B) indique un débit de vLLM jusqu\'à 24 fois supérieur à celui de TGI sous forte concurrence et une latence de queue de TGI plus faible dans les scénarios interactifs mono-utilisateur ; le benchmark heise iX du 17 mars 2026 (seule sa synthèse était lisible) qualifie vLLM de moteur le plus robuste parmi vLLM, SGLang et NIM et indique que NIM utilise en partie vLLM comme backend, de sorte que, selon la formulation de heise, ses avances isolées reflètent davantage une configuration matérielle agressive que le moteur ; Red Hat Developer cite des tests Modal où vLLM et SGLang se comportent de façon comparable par défaut. Les résultats dépendent du modèle, du matériel et des prompts : testez votre propre trafic.' },
         ],
       },
       relatedReading: {
@@ -1061,7 +1061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama vs vllm empresarial',
     ],
     leadAnswerBlock:
-      '**vLLM es un motor de código abierto (Apache 2.0) multi-GPU. Según NVIDIA y Hugging Face (leído el 23 de diciembre de 2026), NIM exige licencia de pago en producción, TGI está en mantenimiento y Ollama sirve a una sola máquina. PromptQuorum no probó estos puntos.**',
+      '**vLLM es un motor de código abierto (Apache 2.0) multi-GPU. Según NVIDIA y Hugging Face (leído el 23 de diciembre de 2026), NIM exige licencia de pago en producción, TGI está en mantenimiento, y la documentación de Ollama cita una sola máquina. PromptQuorum no probó estos puntos.**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU Cloud (A100/H100)', productCategory: 'cloud-gpu', label: 'Ver precios de GPU empresarial de Lambda Labs' },
       { url: 'https://www.runpod.io/console/signup', productName: 'Runpod GPU en la nube', productCategory: 'cloud-gpu', label: 'Ver precios de Runpod para pruebas multi-GPU' },
@@ -1070,7 +1070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Qué servidor de inferencia LLM debería usar una empresa en 2026?',
         answer:
-          'Según la documentación de cada proyecto (leída el 23 de diciembre de 2026), vLLM (Apache 2.0) es una opción de código abierto para serving multi-GPU, NVIDIA NIM exige una licencia de pago de NVIDIA AI Enterprise en producción e incluye soporte del fabricante, Hugging Face TGI está en modo mantenimiento y Ollama documenta un runtime de una sola máquina. SGLang es el otro motor de código abierto que recomienda Hugging Face. PromptQuorum no probó estos productos.',
+          'Según la documentación de cada proyecto (leída el 23 de diciembre de 2026), vLLM (Apache 2.0) es una opción de código abierto para serving multi-GPU, NVIDIA NIM exige una licencia de pago de NVIDIA AI Enterprise en producción e incluye soporte del fabricante, Hugging Face TGI está en modo mantenimiento y Ollama documenta un runtime de una sola máquina. Hugging Face recomienda vLLM y SGLang, además de motores locales como llama.cpp y MLX. PromptQuorum no probó estos productos.',
         bullets: [
           'Código abierto de alto rendimiento: vLLM -- su README menciona paralelismo tensorial, de pipeline, de datos, de expertos y de contexto, y un servidor de API compatible con OpenAI',
           'Opción heredada: TGI -- Apache 2.0, pero su README indica modo mantenimiento, el repositorio de GitHub está archivado (último push el 21 de marzo de 2026) y Hugging Face recomienda vLLM y SGLang a partir de ahora',
@@ -1088,7 +1088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Entendiendo vLLM', anchor: '#vllm' },
       { label: 'Entender Hugging Face TGI (modo de mantenimiento)', anchor: '#tgi' },
       { label: 'Entendiendo NVIDIA NIM', anchor: '#nim' },
-      { label: 'Por qué Ollama no es un motor de servicio empresarial', anchor: '#ollama-enterprise' },
+      { label: 'Ollama según su documentación: un runtime de una sola máquina', anchor: '#ollama-enterprise' },
       { label: 'Arquitectura de un nodo vs multi-nodo', anchor: '#architecture' },
       { label: 'Cómo desplegar un stack de inferencia multi-GPU', anchor: '#deployment-steps' },
       { label: 'Licencias y modelo de soporte', anchor: '#licensing-support' },
@@ -1133,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Capacidad', 'vLLM', 'TGI', 'NVIDIA NIM', 'Ollama'],
         rows: [
           { Capacidad: 'Licencia', vLLM: 'Apache 2.0 / Gratis', TGI: 'Apache 2.0 / Gratis', 'NVIDIA NIM': 'NVIDIA AI Enterprise / Pago', Ollama: 'MIT / Gratis' },
-          { Capacidad: 'Diseñado para', vLLM: 'Servicio GPU de alto rendimiento', TGI: 'Serving HF heredado (mantenimiento)', 'NVIDIA NIM': 'Stack empresarial NVIDIA llave en mano', Ollama: 'Un usuario, no multiinquilino' },
+          { Capacidad: 'Diseñado para', vLLM: 'Servicio GPU de alto rendimiento', TGI: 'Serving HF heredado (mantenimiento)', 'NVIDIA NIM': 'Stack empresarial NVIDIA llave en mano', Ollama: 'Una sola máquina (según doc)' },
           { Capacidad: 'Multi-GPU', vLLM: 'Paralelismo tensor + pipeline', TGI: 'Paralelismo tensor', 'NVIDIA NIM': 'Paralelismo tensorial (por perfil)', Ollama: 'Un nodo (según la doc)' },
           { Capacidad: 'Continuous batching', vLLM: 'Sí (PagedAttention)', TGI: 'Sí (según su doc)', 'NVIDIA NIM': 'Sí (a nivel de motor)', Ollama: 'Solicitudes en paralelo (1 por defecto)' },
           { Capacidad: 'Cuantización', vLLM: 'GPTQ / AWQ / FP8 / INT4', TGI: 'bitsandbytes / GPTQ / AWQ / EETQ / Marlin / FP8', 'NVIDIA NIM': 'Según el perfil del modelo', Ollama: 'GGUF Q4-Q8' },
@@ -1141,20 +1141,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Capacidad: 'Modelo de soporte', vLLM: 'Comunidad / GitHub', TGI: 'Modo de mantenimiento / archivado', 'NVIDIA NIM': 'Soporte empresarial de NVIDIA', Ollama: 'Comunidad (según la doc)' },
           { Capacidad: 'Observabilidad', vLLM: 'Métricas Prometheus integradas', TGI: 'Prometheus + trazas OTel', 'NVIDIA NIM': 'Métricas DCGM / propias de NIM', Ollama: 'Sin endpoint de métricas documentado' },
         ],
-        imageCaption: 'vLLM (Apache 2.0, PagedAttention, paralelismo tensorial + pipeline) vs TGI (Apache 2.0, modo de mantenimiento) vs NVIDIA NIM (de pago en producción, soporte del fabricante) vs Ollama (MIT, nodo único, no multiusuario).',
+        imageCaption: 'vLLM (Apache 2.0, PagedAttention, paralelismo tensorial + pipeline) vs TGI (Apache 2.0, modo de mantenimiento) vs NVIDIA NIM (de pago en producción, soporte del fabricante) vs Ollama (MIT, nodo único según su documentación).',
       },
       vllm: {
         id: 'vllm',
         title: 'Entendiendo vLLM: un motor de código abierto de alto rendimiento',
         content: [
-          '**vLLM es un servidor de inferencia de código abierto (Apache 2.0) creado para serving LLM multi-GPU de alto rendimiento.** Según su README, nació en el Sky Computing Lab de UC Berkeley y se ha convertido en uno de los proyectos de IA de código abierto más activos.',
+          '**vLLM es un servidor de inferencia de código abierto (Apache 2.0) creado para serving LLM multi-GPU de alto rendimiento, y su README menciona el paralelismo tensorial, de pipeline, de datos, de expertos y de contexto entre sus funciones.** Según su README, nació en el Sky Computing Lab de UC Berkeley y se ha convertido en uno de los proyectos de IA de código abierto más activos.',
         ],
         items: [
           '**PagedAttention**: gestiona la caché KV en bloques de tamaño fijo en lugar de una asignación contigua por solicitud, lo que eleva la utilización de memoria GPU alcanzable y permite que más solicitudes concurrentes compartan una GPU.',
           '**Continuous batching**: las nuevas solicitudes se unen a un lote en ejecución en lugar de esperar a que termine el lote actual, manteniendo alta la utilización de GPU bajo tráfico variable.',
           '**Multi-GPU y multinodo**: el paralelismo tensorial reparte las capas de un modelo entre las GPU de un nodo; el paralelismo de pipeline reparte entre nodos para modelos demasiado grandes para la VRAM de un solo nodo. El README menciona además paralelismo de datos, de expertos y de contexto.',
           '**Cuantización**: el README menciona FP8, INT8, INT4, GPTQ, AWQ y otros formatos, que reducen el uso de VRAM por réplica y aumentan el número de réplicas del modelo que puede alojar una flota de GPU fija.',
-          '**API compatible con OpenAI**: `vllm serve <model>` expone un reemplazo directo de la API OpenAI Chat Completions, minimizando el trabajo de integración en la aplicación.',
+          '**API compatible con OpenAI**: `vllm serve <model>` expone una API compatible con OpenAI (Chat Completions), lo que puede reducir el trabajo de integración en la aplicación.',
           'La documentación de Kubernetes de vLLM menciona Helm, KServe, llm-d, KubeRay y el production-stack del proyecto vLLM, entre otras vías. La página no documenta autoescalado; un enfoque habitual es escalar según la profundidad de la cola o la utilización de GPU, por ejemplo con KEDA.',
           '**Hardware**: el README menciona compatibilidad con GPU de NVIDIA, AMD e Intel, y con CPU x86, ARM y PowerPC; confirma el estado de cada plataforma en su documentación específica antes de depender de ella.',
         ],
@@ -1164,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tgi',
         title: 'Entender Hugging Face TGI: ahora en modo de mantenimiento',
         content: [
-          '**Hugging Face Text Generation Inference (TGI) es un servidor de inferencia de código abierto (Apache 2.0) para modelos del Hugging Face Hub. Su README indica que ahora está en modo mantenimiento, que su repositorio de GitHub está archivado (solo lectura) con el último push el 21 de marzo de 2026, y que Hugging Face recomienda vLLM y SGLang a partir de ahora.** Según el README, TGI se usa en producción en Hugging Face para Hugging Chat, la Inference API y los Inference Endpoints, así que los despliegues existentes siguen funcionando, pero no esperes funciones nuevas.',
+          '**Hugging Face Text Generation Inference (TGI) es un servidor de inferencia de código abierto (Apache 2.0) para modelos del Hugging Face Hub. Según su README, está en modo mantenimiento, su repositorio está archivado (último push el 21 de marzo de 2026) y Hugging Face recomienda vLLM y SGLang.** Según el README, TGI se usa en producción en Hugging Face para Hugging Chat, la Inference API y los Inference Endpoints, lo que sugiere que los despliegues existentes siguen funcionando, pero no esperes funciones nuevas.',
         ],
         items: [
           '**Continuous batching**: la documentación de TGI menciona el procesamiento por lotes continuo de las solicitudes entrantes para un mayor rendimiento total.',
@@ -1186,16 +1186,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Contenedores de motor con optimizaciones de NVIDIA**: la documentación de NVIDIA sobre NIM for LLMs (versión 2.1.8 al leerla) indica que cada imagen de contenedor empaqueta un motor de código abierto, vLLM o SGLang, con optimizaciones de NVIDIA; la misma [página de resumen](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/overview.html) indica que la arquitectura 1.x anterior agrupaba varios backends en un solo contenedor. Comprueba qué motor usa tu versión fijada de NIM antes de comparar el rendimiento con un vLLM autoalojado.',
           '**Soporte empresarial respaldado por NVIDIA**: la diferencia frente a las opciones open source -- una vía de soporte del fabricante bajo una licencia NVIDIA AI Enterprise; confirma en tu contrato las condiciones exactas de SLA y disponibilidad.',
           '**NIM Operator para Kubernetes**: la [documentación del operador](https://docs.nvidia.com/nim-operator/latest/index.html) de NVIDIA (versión 3.1.4 al leerla) indica que un recurso NIMService crea el despliegue de Kubernetes de cada servicio NIM, que un recurso NIMCache puede precargar modelos en los nodos y que el autoescalado puede usar métricas DCGM o propias de NIM.',
-          '**NIM Certified**: la [página enterprise-grade](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) de NVIDIA indica que NIM Certified añade una capa de soporte y empaquetado con parches de CVE y SLA de seguridad, ramas de producción aisladas de los cambios upstream, ramas de producción preparadas para FedRAMP y compatibilidad con la ejecución en entornos aislados (air-gapped). Son afirmaciones de NVIDIA que PromptQuorum no probó, y la página no indica qué licencia cubre NIM Certified.',
+          '**NIM Certified**: la [página enterprise-grade](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) de NVIDIA indica que NIM Certified añade una capa de soporte y empaquetado que menciona parches de CVE y SLA de seguridad, ramas de producción aisladas de los cambios upstream de código abierto y ramas de producción preparadas para FedRAMP; la misma página indica por separado que NIM admite la ejecución en entornos aislados (air-gapped). Son afirmaciones de NVIDIA que PromptQuorum no probó, y la página no indica qué licencia cubre NIM Certified.',
           '**Catálogo de modelos**: NVIDIA mantiene un conjunto curado de modelos de pesos abiertos preempaquetados como contenedores NIM listos para usar, más una vía para empaquetar modelos afinados propios.',
           'La contrapartida es la dependencia del fabricante y el coste de licencia: NIM está pensado para GPU de NVIDIA y, según la [FAQ de NIM](https://docs.api.nvidia.com/nim/docs/product) de NVIDIA, leída el 23 de diciembre de 2026, el uso en producción exige una licencia de NVIDIA AI Enterprise desde 4.500 dólares estadounidenses por GPU y año, o aproximadamente 1 dólar por GPU y hora en la nube. La misma FAQ indica que los miembros del NVIDIA Developer Program pueden autoalojar NIM para investigación, desarrollo de aplicaciones y experimentación en hasta 16 GPU, y que hay disponible una licencia de evaluación gratuita de 90 días. Confirma las condiciones vigentes en [NVIDIA AI Enterprise](https://www.nvidia.com/en-us/data-center/products/ai-enterprise/) antes de presupuestar, porque los precios de suscripción de software empresarial pueden cambiar.',
         ],
       },
       ollamaEnterprise: {
         id: 'ollama-enterprise',
-        title: 'Por qué Ollama no es un motor de servicio empresarial',
+        title: 'Ollama según su documentación: un runtime de una sola máquina',
         content: [
-          '**La documentación de Ollama describe un runtime de una sola máquina, no un serving de inferencia multiusuario empresarial.** Su README indica llama.cpp como backend compatible y ofrece una API REST sencilla y una descarga de modelos con un solo comando, lo que encaja con un desarrollador que ejecuta un modelo en una máquina.',
+          '**La documentación de Ollama describe un runtime de una sola máquina, no un serving de inferencia multiusuario empresarial, y no menciona continuous batching, endpoint de métricas ni operador de Kubernetes propio.** Su README indica llama.cpp como backend compatible y ofrece una API REST sencilla y una descarga de modelos con un solo comando, lo que encaja con un desarrollador que ejecuta un modelo en una máquina.',
         ],
         items: [
           '**Concurrencia**: según su FAQ, Ollama gestiona solicitudes en paralelo mediante OLLAMA_NUM_PARALLEL (1 por defecto en la mayoría de backends) y una cola de solicitudes (OLLAMA_MAX_QUEUE, 512 por defecto), pero su documentación no menciona continuous batching ni gestión de memoria al estilo PagedAttention, que sí documentan vLLM y NIM.',
@@ -1242,7 +1242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'licensing-support',
         title: 'Licencias y modelo de soporte comparados',
         content: [
-          '**La licencia es una partida que puede cambiar de forma notable el coste total de propiedad entre estas opciones.** vLLM tiene licencia Apache 2.0 y es gratuito a cualquier escala, igual que TGI (Apache 2.0, ahora archivado) -- solo pagas la infraestructura GPU que hay debajo. Según la FAQ de NIM de NVIDIA (leída el 23 de diciembre de 2026), el uso de NIM en producción exige una licencia de NVIDIA AI Enterprise desde 4.500 dólares estadounidenses por GPU y año, o aproximadamente 1 dólar por GPU y hora en la nube, además del coste de la GPU; la investigación, el desarrollo y la experimentación en hasta 16 GPU son gratuitos para los miembros del NVIDIA Developer Program. La página de producto de Red Hat indica que Red Hat AI Inference, que agrupa vLLM y llm-d, se factura por acelerador y no publica ningún importe en dólares. Confirma las condiciones vigentes directamente con cada fabricante antes de presupuestar. Ollama tiene licencia MIT y es gratuito; su documentación no menciona ningún nivel de soporte empresarial de pago, y sus canales de soporte son el GitHub y el Discord de la comunidad.',
+          '**La licencia es una partida que puede cambiar de forma notable el coste total de propiedad entre estas opciones, desde motores Apache 2.0 gratuitos hasta una licencia de pago de NVIDIA AI Enterprise para el uso de NIM en producción.** vLLM tiene licencia Apache 2.0 y es gratuito a cualquier escala, igual que TGI (Apache 2.0, ahora archivado) -- solo pagas la infraestructura GPU que hay debajo. Según la FAQ de NIM de NVIDIA (leída el 23 de diciembre de 2026), el uso de NIM en producción exige una licencia de NVIDIA AI Enterprise desde 4.500 dólares estadounidenses por GPU y año, o aproximadamente 1 dólar por GPU y hora en la nube, además del coste de la GPU; la investigación, el desarrollo y la experimentación en hasta 16 GPU son gratuitos para los miembros del NVIDIA Developer Program. La página de producto de Red Hat indica que Red Hat AI Inference, que agrupa vLLM y llm-d, se factura por acelerador y no publica ningún importe en dólares. Confirma las condiciones vigentes directamente con cada fabricante antes de presupuestar. Ollama tiene licencia MIT y es gratuito; su documentación no menciona ningún nivel de soporte empresarial de pago, y sus canales de soporte son el GitHub y el Discord de la comunidad. Es un resumen de declaraciones de los fabricantes, no asesoramiento jurídico ni de compras.',
           'El modelo de soporte importa tanto como el coste de licencia en un sistema de producción: vLLM en sí se apoya en issues de GitHub y canales de la comunidad, sin un SLA que PromptQuorum haya podido encontrar; TGI solo acepta mantenimiento menor según su README; NIM incluye un contrato de soporte de NVIDIA dentro de NVIDIA AI Enterprise; Red Hat indica que da soporte a Red Hat AI Inference en OpenShift y Red Hat Enterprise Linux; y la documentación de Ollama no menciona ninguna vía de soporte más allá de los canales de la comunidad.',
         ],
       },
@@ -1252,7 +1252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**vLLM y TGI documentan métricas de Prometheus, y vLLM expone un endpoint `/metrics` en su servidor de API, que cubre la latencia de solicitudes, la profundidad de la cola, la utilización de la caché KV de la GPU y el rendimiento de tokens.** Conéctalo a una pila Prometheus/Grafana existente para obtener paneles de producción sin instrumentación propia.',
           'Según NVIDIA, NIM admite métricas de GPU basadas en DCGM y métricas propias de NIM, que su Operator puede usar para el autoescalado -- una opción más adecuada si el resto de la infraestructura ya se centra en NVIDIA.',
-          'La documentación de Ollama no describe ningún endpoint de métricas, lo que concuerda con su diseño de una sola máquina pero supone una carencia real si lo ejecutas como infraestructura compartida y necesitas ver la latencia por solicitud con muchos usuarios simultáneos.',
+          'La documentación de Ollama no describe ningún endpoint de métricas, lo que concuerda con su diseño de una sola máquina pero supone, según PromptQuorum, una carencia si lo ejecutas como infraestructura compartida y necesitas ver la latencia por solicitud con muchos usuarios simultáneos.',
           'La documentación de métricas de vLLM menciona, entre otras, `vllm:time_to_first_token_seconds`, `vllm:num_requests_waiting` y `vllm:kv_cache_usage_perc`, que corresponden a la latencia del primer token, la profundidad de la cola y la presión sobre la caché KV.',
         ],
       },
@@ -1260,7 +1260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'when-to-use',
         title: '¿Qué servidor de inferencia elegir?',
         content: [
-          '**Opción open source por defecto: vLLM** -- comunidad amplia, gran compatibilidad de hardware, herramientas multi-GPU y versiones frecuentes.',
+          '**Opción de código abierto para empezar: vLLM** -- según su README, amplia compatibilidad de hardware y paralelismo multi-GPU; el README lo describe como uno de los proyectos de IA de código abierto más activos.',
           '**Si ya usas Hugging Face: planifica igualmente con vLLM o SGLang** -- TGI está en modo de mantenimiento, consérvalo solo para despliegues existentes.',
           '**Adecuado si necesitas soporte del fabricante: NVIDIA NIM** -- respaldado por el fabricante, llave en mano, con coste de licencia.',
           '**Uso en una sola máquina: Ollama** -- resérvalo para máquinas de desarrollo y despliegues edge de un solo usuario; su documentación no describe funciones de serving multiusuario.',
@@ -1281,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Errores comunes al dimensionar infraestructura de inferencia empresarial',
         items: [
           '**Dimensionar las GPU por número de parámetros en lugar de por número de solicitudes concurrentes.** Una flota de GPU dimensionada solo para que quepa una copia del modelo en VRAM no tiene margen para usuarios concurrentes -- dimensiona para la concurrencia máxima y luego comprueba que el modelo sigue cabiendo.',
-          '**Desplegar Ollama detrás de un balanceador de carga de producción compartido.** Funciona en una demo con dos usuarios; su documentación no menciona funciones para un despliegue destinado a cientos de usuarios.',
+          '**Desplegar Ollama detrás de un balanceador de carga de producción compartido.** Su documentación no menciona funciones para un despliegue destinado a cientos de usuarios.',
           '**Escalar según la utilización de CPU.** Los pods de inferencia GPU a menudo apenas mueven la utilización de CPU cuando cambia la carga -- escala según la profundidad de la cola o la utilización de GPU.',
           '**Ignorar la comprobación de licencia en imágenes antiguas de TGI en caché.** Confirma que la etiqueta de imagen obtenida corresponde a la versión Apache 2.0, no a una build de la era HFOIL 1.0 en caché.',
           '**Presupuestar NIM sin confirmar los precios actuales por GPU directamente con NVIDIA.** Los precios de suscripción de software empresarial cambian; una cotización antigua no es una base de presupuesto.',
@@ -1320,14 +1320,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué formatos de cuantización soporta cada servidor de inferencia?', a: 'vLLM admite GPTQ, AWQ, FP8 e INT4. TGI indica bitsandbytes, GPTQ, AWQ, EETQ, Marlin y FP8. NVIDIA NIM elige la precisión según el perfil del modelo y la GPU. Ollama usa el formato GGUF con precisión de Q4 a Q8, orientado a ahorrar memoria en una sola máquina y no al rendimiento multiusuario.' },
           { q: '¿Cómo se despliega vLLM o TGI en Kubernetes?', a: 'vLLM documenta varias rutas para Kubernetes, entre ellas un chart de Helm, KServe y el production-stack de vllm-project. TGI ofrece una imagen de contenedor que envuelves en tus propios manifiestos. Configura solicitudes de recursos acordes con tu asignación de GPU, ajusta el autoescalado a la profundidad de la cola o al uso de GPU en lugar de la CPU y añade un ServiceMonitor de Prometheus para recoger el endpoint de métricas.' },
           { q: '¿Qué es el continuous batching y por qué importa para el servicio empresarial?', a: 'El batching continuo permite que las nuevas solicitudes se unan a un lote de GPU que ya está en marcha, en lugar de esperar a que termine el lote actual. Mantiene alta la utilización de la GPU con tráfico real irregular, por lo que es estándar en vLLM, TGI y los motores de NIM, y una de las mayores diferencias frente a una herramienta de un solo usuario como Ollama.' },
-          { q: '¿Qué servidor de inferencia tiene mejor observabilidad?', a: 'vLLM expone métricas en su endpoint /metrics y TGI menciona métricas de Prometheus y trazas de OpenTelemetry -- adecuadas para una pila Prometheus/Grafana existente. Según NVIDIA, NIM admite métricas DCGM y propias de NIM mediante su Operator, más adecuadas para una infraestructura centrada en NVIDIA. La documentación de Ollama no describe ningún endpoint de métricas.' },
+          { q: '¿Qué compatibilidad de observabilidad documenta cada servidor de inferencia?', a: 'vLLM expone métricas en su endpoint /metrics y TGI menciona métricas de Prometheus y trazas de OpenTelemetry -- adecuadas para una pila Prometheus/Grafana existente. Según NVIDIA, NIM admite métricas DCGM y propias de NIM mediante su Operator, más adecuadas para una infraestructura centrada en NVIDIA. La documentación de Ollama no describe ningún endpoint de métricas.' },
           { q: '¿Necesitan varios modelos flotas de GPU separadas, o pueden compartir un mismo grupo?', a: 'Un patrón habitual en las empresas que ejecutan más de un modelo es un pool de réplicas separado por modelo en lugar de un pool compartido, porque los modelos de distinto tamaño compiten por la misma memoria GPU. Enruta las solicitudes al pool correcto en la capa de aplicación o de gateway en vez de colocalizar varios modelos en las mismas réplicas de GPU.' },
           { q: '¿Cómo difiere la licencia entre vLLM, TGI y NVIDIA NIM?', a: 'vLLM y Hugging Face TGI tienen licencia Apache 2.0 y son gratuitos a cualquier escala -- solo pagas la infraestructura GPU subyacente. Según la FAQ de NIM de NVIDIA (leída el 23 de diciembre de 2026), el uso de NIM en producción exige una licencia de NVIDIA AI Enterprise desde 4.500 dólares estadounidenses por GPU y año, o aproximadamente 1 dólar por GPU y hora en la nube, además del coste del hardware de la GPU; los miembros del Developer Program pueden autoalojar NIM para investigación y desarrollo en hasta 16 GPU. Confirma los precios vigentes directamente con NVIDIA. Ollama tiene licencia MIT, es gratuito y solo cuenta con soporte de la comunidad.' },
-          { q: '¿Hugging Face TGI sigue recibiendo mantenimiento?', a: 'TGI está en modo mantenimiento. Su README indica que Hugging Face solo acepta correcciones de errores menores, mejoras de documentación y mantenimiento ligero, y el repositorio de GitHub está archivado (solo lectura) con el último push el 21 de marzo de 2026. La última versión es la v3.3.7 de diciembre de 2025, y Hugging Face recomienda vLLM y SGLang a partir de ahora. Los despliegues de TGI existentes siguen funcionando, pero planifica una migración.' },
+          { q: '¿Hugging Face TGI sigue recibiendo mantenimiento?', a: 'TGI está en modo mantenimiento. Su README indica que Hugging Face solo acepta correcciones de errores menores, mejoras de documentación y mantenimiento ligero, y el repositorio de GitHub está archivado (solo lectura) con el último push el 21 de marzo de 2026. La última versión es la v3.3.7 de diciembre de 2025, y Hugging Face recomienda vLLM y SGLang a partir de ahora. Los despliegues de TGI existentes probablemente sigan funcionando, pero planifica una migración.' },
           { q: '¿Cómo se comparan vLLM y TensorRT-LLM?', a: 'vLLM es un motor de servicio general que carga directamente modelos en formato Hugging Face y funciona en GPU de NVIDIA y AMD y en otro hardware. TensorRT-LLM es la biblioteca de inferencia de NVIDIA para GPU de NVIDIA. Las versiones anteriores compilaban un modelo de antemano en un motor TensorRT específico de una GPU; la documentación actual de NVIDIA describe un flujo de trabajo basado en PyTorch en el que se eliminó el backend de motor TensorRT, así que comprueba la versión que despliegas. vLLM suele implicar un despliegue más sencillo y mayor cobertura de hardware y modelos; TensorRT-LLM encaja con equipos comprometidos con las GPU de NVIDIA. Consulta [TensorRT-LLM explicado](/es/power-local-llm/tensorrt-llm-explained).' },
           { q: '¿Qué alternativas hay a vLLM para serving LLM empresarial?', a: 'SGLang es un framework de inferencia de código abierto (Apache-2.0) alojado por LMSYS que su README describe como optimizado para cargas agénticas y serving a gran escala; consulta [SGLang explicado](/es/power-local-llm/sglang-explained). NVIDIA NIM empaqueta vLLM o SGLang con optimizaciones de NVIDIA bajo una licencia de pago, TensorRT-LLM es la biblioteca de NVIDIA para GPU de NVIDIA, y Red Hat AI Inference agrupa vLLM y llm-d con soporte de Red Hat. Red Hat Developer informó el 14 de octubre de 2026 de que las pruebas de Modal con la configuración por defecto encontraron comparables a vLLM y SGLang; compara ambos con tu propio tráfico.' },
           { q: '¿Existe soporte empresarial o alojamiento gestionado para vLLM?', a: 'vLLM en sí es un proyecto de la comunidad. Según Red Hat, su producto Red Hat AI Inference agrupa vLLM y llm-d, cuenta con soporte en Red Hat OpenShift y Red Hat Enterprise Linux, puede ejecutarse en plataformas Linux y Kubernetes de terceros bajo el acuerdo de terceros de Red Hat y se factura por acelerador; la misma página menciona un servicio gestionado de IBM Cloud con pago por token. NVIDIA NIM, que empaqueta vLLM o SGLang, incluye soporte de NVIDIA AI Enterprise. PromptQuorum no probó estas ofertas; confirma el alcance y las condiciones con cada fabricante.' },
-          { q: '¿Hay benchmarks independientes de estos servidores de inferencia?', a: 'PromptQuorum no los midió. Las fuentes de terceros leídas el 23 de diciembre de 2026 difieren: un estudio de arXiv (noviembre de 2025, LLaMA-2 de 7B a 70B) indica un rendimiento de vLLM de hasta 24 veces el de TGI con alta concurrencia y una latencia de cola de TGI menor en escenarios interactivos de un solo usuario; el benchmark de heise iX del 17 de marzo de 2026 (solo se podía leer su resumen) califica a vLLM como el motor más robusto entre vLLM, SGLang y NIM e indica que NIM usa en parte vLLM como backend, de modo que sus ventajas aisladas reflejan más la configuración de hardware que el motor; Red Hat Developer cita pruebas de Modal en las que vLLM y SGLang rinden de forma comparable por defecto. Los resultados dependen del modelo, el hardware y los prompts, así que prueba tu propio tráfico.' },
+          { q: '¿Hay benchmarks independientes de estos servidores de inferencia?', a: 'PromptQuorum no los midió. Las fuentes de terceros leídas el 23 de diciembre de 2026 difieren: un estudio de arXiv (noviembre de 2025, LLaMA-2 de 7B a 70B) indica un rendimiento de vLLM de hasta 24 veces el de TGI con alta concurrencia y una latencia de cola de TGI menor en escenarios interactivos de un solo usuario; el benchmark de heise iX del 17 de marzo de 2026 (solo se podía leer su resumen) califica a vLLM como el motor más robusto entre vLLM, SGLang y NIM e indica que NIM usa en parte vLLM como backend, de modo que, en palabras de heise, sus ventajas aisladas reflejan más una configuración de hardware agresiva que el motor; Red Hat Developer cita pruebas de Modal en las que vLLM y SGLang rinden de forma comparable por defecto. Los resultados dependen del modelo, el hardware y los prompts, así que prueba tu propio tráfico.' },
         ],
       },
       relatedReading: {
@@ -1395,7 +1395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama vs vllm empresarial',
     ],
     leadAnswerBlock:
-      '**O vLLM é um motor de código aberto (Apache 2.0) multi-GPU. Segundo NVIDIA e Hugging Face (lido em 23 de dezembro de 2026), o NIM exige licença paga em produção, o TGI está em manutenção e o Ollama atende uma só máquina. A PromptQuorum não testou isso.**',
+      '**O vLLM é um motor de código aberto (Apache 2.0) multi-GPU. Segundo NVIDIA e Hugging Face (lido em 23 de dezembro de 2026), o NIM exige licença paga em produção, o TGI está em manutenção e a documentação do Ollama cita uma só máquina. A PromptQuorum não testou isso.**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU Cloud (A100/H100)', productCategory: 'cloud-gpu', label: 'Ver preços de GPU corporativa da Lambda Labs' },
       { url: 'https://www.runpod.io/console/signup', productName: 'Runpod GPU em nuvem', productCategory: 'cloud-gpu', label: 'Ver preços da Runpod para testes multi-GPU' },
@@ -1404,7 +1404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Qual servidor de inferência LLM uma empresa deve usar em 2026?',
         answer:
-          'Segundo a documentação de cada projeto (lida em 23 de dezembro de 2026), o vLLM (Apache 2.0) é uma opção de código aberto para serving multi-GPU, o NVIDIA NIM exige licença paga do NVIDIA AI Enterprise em produção e inclui suporte do fornecedor, o Hugging Face TGI está em modo de manutenção e o Ollama documenta um runtime de máquina única. O SGLang é o outro motor de código aberto que a Hugging Face recomenda. A PromptQuorum não testou esses produtos.',
+          'Segundo a documentação de cada projeto (lida em 23 de dezembro de 2026), o vLLM (Apache 2.0) é uma opção de código aberto para serving multi-GPU, o NVIDIA NIM exige licença paga do NVIDIA AI Enterprise em produção e inclui suporte do fornecedor, o Hugging Face TGI está em modo de manutenção e o Ollama documenta um runtime de máquina única. A Hugging Face recomenda vLLM e SGLang, além de motores locais como llama.cpp e MLX. A PromptQuorum não testou esses produtos.',
         bullets: [
           'Código aberto de alto throughput: vLLM -- seu README cita paralelismo tensorial, de pipeline, de dados, de especialistas e de contexto, além de um servidor de API compatível com a OpenAI',
           'Opção legada: TGI -- Apache 2.0, mas seu README indica modo de manutenção, o repositório do GitHub está arquivado (último push em 21 de março de 2026) e a Hugging Face recomenda daqui em diante vLLM e SGLang',
@@ -1422,7 +1422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Entendendo o vLLM', anchor: '#vllm' },
       { label: 'Entendendo o Hugging Face TGI (modo de manutenção)', anchor: '#tgi' },
       { label: 'Entendendo o NVIDIA NIM', anchor: '#nim' },
-      { label: 'Por que o Ollama não é um motor de serving corporativo', anchor: '#ollama-enterprise' },
+      { label: 'Ollama segundo a documentação: um runtime de máquina única', anchor: '#ollama-enterprise' },
       { label: 'Arquitetura: um nó vs multi-node', anchor: '#architecture' },
       { label: 'Como implantar um stack de inferência multi-GPU', anchor: '#deployment-steps' },
       { label: 'Licenciamento e modelo de suporte', anchor: '#licensing-support' },
@@ -1467,7 +1467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Capacidade', 'vLLM', 'TGI', 'NVIDIA NIM', 'Ollama'],
         rows: [
           { Capacidade: 'Licença', vLLM: 'Apache 2.0 / Gratuito', TGI: 'Apache 2.0 / Gratuito', 'NVIDIA NIM': 'NVIDIA AI Enterprise / Pago', Ollama: 'MIT / Gratuito' },
-          { Capacidade: 'Feito para', vLLM: 'Serving de GPU alto throughput', TGI: 'Serving HF legado (manutenção)', 'NVIDIA NIM': 'Stack corporativo NVIDIA pronto', Ollama: 'Um usuário, não multi-tenant' },
+          { Capacidade: 'Feito para', vLLM: 'Serving de GPU alto throughput', TGI: 'Serving HF legado (manutenção)', 'NVIDIA NIM': 'Stack corporativo NVIDIA pronto', Ollama: 'Máquina única (segundo a doc)' },
           { Capacidade: 'Multi-GPU', vLLM: 'Tensor + pipeline paralelo', TGI: 'Tensor paralelo', 'NVIDIA NIM': 'Paralelismo tensorial (por perfil)', Ollama: 'Um nó (conforme a doc)' },
           { Capacidade: 'Continuous batching', vLLM: 'Sim (PagedAttention)', TGI: 'Sim (segundo a doc)', 'NVIDIA NIM': 'Sim (no nível do motor)', Ollama: 'Requisições paralelas (padrão 1)' },
           { Capacidade: 'Quantização', vLLM: 'GPTQ / AWQ / FP8 / INT4', TGI: 'bitsandbytes / GPTQ / AWQ / EETQ / Marlin / FP8', 'NVIDIA NIM': 'Conforme o perfil do modelo', Ollama: 'GGUF Q4-Q8' },
@@ -1475,20 +1475,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Capacidade: 'Modelo de suporte', vLLM: 'Comunidade / GitHub', TGI: 'Modo de manutenção / arquivado', 'NVIDIA NIM': 'Suporte corporativo NVIDIA', Ollama: 'Comunidade (conforme a doc)' },
           { Capacidade: 'Observabilidade', vLLM: 'Métricas Prometheus embutidas', TGI: 'Prometheus + traces OTel', 'NVIDIA NIM': 'Métricas DCGM / próprias do NIM', Ollama: 'Sem endpoint de métricas documentado' },
         ],
-        imageCaption: 'vLLM (Apache 2.0, PagedAttention, paralelismo tensorial + pipeline) vs TGI (Apache 2.0, modo de manutenção) vs NVIDIA NIM (pago em produção, suporte do fabricante) vs Ollama (MIT, nó único, não multiusuário).',
+        imageCaption: 'vLLM (Apache 2.0, PagedAttention, paralelismo tensorial + pipeline) vs TGI (Apache 2.0, modo de manutenção) vs NVIDIA NIM (pago em produção, suporte do fabricante) vs Ollama (MIT, nó único segundo a documentação).',
       },
       vllm: {
         id: 'vllm',
         title: 'Entendendo o vLLM: um motor open source de alto throughput',
         content: [
-          '**O vLLM é um servidor de inferência de código aberto (Apache 2.0) criado para serving LLM multi-GPU de alto throughput.** Segundo o README, ele nasceu no Sky Computing Lab da UC Berkeley e se tornou um dos projetos de IA de código aberto mais ativos.',
+          '**O vLLM é um servidor de inferência de código aberto (Apache 2.0) criado para serving LLM multi-GPU de alto throughput, e o README cita paralelismo tensorial, de pipeline, de dados, de especialistas e de contexto entre suas funções.** Segundo o README, ele nasceu no Sky Computing Lab da UC Berkeley e se tornou um dos projetos de IA de código aberto mais ativos.',
         ],
         items: [
           '**PagedAttention**: gerencia o cache KV em blocos de tamanho fixo em vez de uma alocação contígua por requisição, o que eleva a utilização de memória de GPU alcançável e permite mais requisições concorrentes compartilhando uma GPU.',
           '**Continuous batching**: novas requisições entram em um batch já em execução em vez de esperar o batch atual terminar, mantendo a utilização de GPU alta sob tráfego variável.',
           '**Multi-GPU e multi-nó**: o paralelismo tensorial divide as camadas de um modelo entre as GPUs de um nó; o paralelismo de pipeline divide entre nós para modelos grandes demais para a VRAM de um único nó. O README cita ainda paralelismo de dados, de especialistas e de contexto.',
           '**Quantização**: o README cita FP8, INT8, INT4, GPTQ, AWQ e outros formatos, que reduzem a VRAM por réplica e aumentam o número de réplicas do modelo que uma frota de GPUs fixa consegue hospedar.',
-          '**API compatível com OpenAI**: `vllm serve <model>` expõe um substituto direto da API OpenAI Chat Completions, minimizando o trabalho de integração no lado da aplicação.',
+          '**API compatível com OpenAI**: `vllm serve <model>` expõe uma API compatível com OpenAI (Chat Completions), o que pode reduzir o trabalho de integração no lado da aplicação.',
           'A documentação de Kubernetes do vLLM cita Helm, KServe, llm-d, KubeRay e o production-stack do projeto vLLM, entre outros caminhos. A página não documenta autoscaling; uma abordagem comum é escalar pela profundidade da fila ou pela utilização de GPU, por exemplo com KEDA.',
           '**Hardware**: o README cita suporte a GPUs NVIDIA, AMD e Intel e a CPUs x86, ARM e PowerPC; confirme o status de cada plataforma na documentação específica antes de depender dela.',
         ],
@@ -1498,7 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tgi',
         title: 'Entendendo o Hugging Face TGI: agora em modo de manutenção',
         content: [
-          '**O Hugging Face Text Generation Inference (TGI) é um servidor de inferência de código aberto (Apache 2.0) para modelos do Hugging Face Hub. Seu README indica que ele agora está em modo de manutenção, que o repositório do GitHub está arquivado (somente leitura) com o último push em 21 de março de 2026, e que a Hugging Face recomenda daqui em diante vLLM e SGLang.** Segundo o README, o TGI é usado em produção na Hugging Face para o Hugging Chat, a Inference API e os Inference Endpoints, então os deployments existentes continuam funcionando, mas não espere novas funções.',
+          '**O Hugging Face Text Generation Inference (TGI) é um servidor de inferência de código aberto (Apache 2.0) para modelos do Hugging Face Hub. Segundo o README, ele está em modo de manutenção, o repositório está arquivado (último push em 21 de março de 2026) e a Hugging Face recomenda vLLM e SGLang.** Segundo o README, o TGI é usado em produção na Hugging Face para o Hugging Chat, a Inference API e os Inference Endpoints, o que sugere que os deployments existentes continuam funcionando, mas não espere novas funções.',
         ],
         items: [
           '**Continuous batching**: a documentação do TGI cita o agrupamento contínuo das requisições recebidas para um throughput total maior.',
@@ -1520,16 +1520,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Contêineres de motor com otimizações da NVIDIA**: a documentação da NVIDIA sobre NIM for LLMs (versão 2.1.8 na leitura) afirma que cada imagem de contêiner empacota um motor de código aberto, vLLM ou SGLang, com otimizações da NVIDIA; a mesma [página de visão geral](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/overview.html) afirma que a arquitetura 1.x anterior reunia vários backends em um único contêiner. Confirme qual motor sua versão fixada do NIM usa antes de comparar o throughput com um vLLM hospedado por você.',
           '**Suporte corporativo respaldado pela NVIDIA**: a diferença em relação às opções open source -- um caminho de suporte do fabricante sob uma licença NVIDIA AI Enterprise; confirme no contrato os termos exatos de SLA e disponibilidade.',
           '**NIM Operator para Kubernetes**: a [documentação do operador](https://docs.nvidia.com/nim-operator/latest/index.html) da NVIDIA (versão 3.1.4 na leitura) afirma que um recurso NIMService cria o deployment de Kubernetes de cada serviço NIM, que um recurso NIMCache pode pré-carregar modelos nos nós e que o autoscaling pode usar métricas DCGM ou próprias do NIM.',
-          '**NIM Certified**: a [página enterprise-grade](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) da NVIDIA afirma que o NIM Certified acrescenta uma camada de suporte e empacotamento com correções de CVE e SLAs de segurança, branches de produção isoladas das mudanças upstream, branches de produção prontas para FedRAMP e suporte a execução isolada (air-gapped). São afirmações da NVIDIA que a PromptQuorum não testou, e a página não diz qual licença cobre o NIM Certified.',
+          '**NIM Certified**: a [página enterprise-grade](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) da NVIDIA afirma que o NIM Certified acrescenta uma camada de suporte e empacotamento que menciona correções de CVE e SLAs de segurança, branches de produção isoladas das mudanças upstream de código aberto e branches de produção prontas para FedRAMP; a mesma página informa separadamente que o NIM oferece suporte a execução isolada (air-gapped). São afirmações da NVIDIA que a PromptQuorum não testou, e a página não diz qual licença cobre o NIM Certified.',
           '**Catálogo de modelos**: a NVIDIA mantém um conjunto curado de modelos de pesos abertos pré-empacotados como containers NIM prontos para uso, além de um caminho para empacotar modelos afinados próprios.',
           'A contrapartida é a dependência do fornecedor e o custo de licença: o NIM foi feito para GPUs NVIDIA e, segundo a [FAQ do NIM](https://docs.api.nvidia.com/nim/docs/product) da NVIDIA, lida em 23 de dezembro de 2026, o uso em produção exige uma licença NVIDIA AI Enterprise a partir de US$ 4.500 por GPU por ano, ou cerca de US$ 1 por GPU por hora na nuvem. A mesma FAQ afirma que membros do NVIDIA Developer Program podem hospedar o NIM por conta própria para pesquisa, desenvolvimento de aplicações e experimentação em até 16 GPUs, e que há uma licença de avaliação gratuita de 90 dias. Confirme as condições atuais no [NVIDIA AI Enterprise](https://www.nvidia.com/en-us/data-center/products/ai-enterprise/) antes de orçar, pois os preços de assinatura de software empresarial podem mudar.',
         ],
       },
       ollamaEnterprise: {
         id: 'ollama-enterprise',
-        title: 'Por que o Ollama não é um motor de serving corporativo',
+        title: 'Ollama segundo a documentação: um runtime de máquina única',
         content: [
-          '**A documentação do Ollama descreve um runtime de máquina única, e não um serving de inferência multiusuário empresarial.** Seu README cita o llama.cpp como backend compatível e oferece uma API REST simples e o download de modelos com um único comando, o que serve a um desenvolvedor rodando um modelo em uma máquina.',
+          '**A documentação do Ollama descreve um runtime de máquina única, e não um serving de inferência multiusuário empresarial, e não cita continuous batching, endpoint de métricas nem operador Kubernetes próprio.** Seu README cita o llama.cpp como backend compatível e oferece uma API REST simples e o download de modelos com um único comando, o que serve a um desenvolvedor rodando um modelo em uma máquina.',
         ],
         items: [
           '**Concorrência**: segundo a FAQ, o Ollama trata requisições paralelas por meio de OLLAMA_NUM_PARALLEL (padrão 1 na maioria dos backends) e uma fila de requisições (OLLAMA_MAX_QUEUE, padrão 512), mas sua documentação não cita continuous batching nem gerenciamento de memória no estilo PagedAttention, que vLLM e NIM documentam.',
@@ -1576,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'licensing-support',
         title: 'Licenciamento e modelo de suporte comparados',
         content: [
-          '**A licença é um item que pode mudar bastante o custo total de propriedade entre estas opções.** O vLLM tem licença Apache 2.0 e é gratuito em qualquer escala, assim como o TGI (Apache 2.0, agora arquivado) -- você paga apenas pela infraestrutura de GPU por baixo. Segundo a FAQ do NIM da NVIDIA (lida em 23 de dezembro de 2026), o uso do NIM em produção exige uma licença NVIDIA AI Enterprise a partir de US$ 4.500 por GPU por ano, ou cerca de US$ 1 por GPU por hora na nuvem, além do custo da GPU; pesquisa, desenvolvimento e experimentação em até 16 GPUs são gratuitos para membros do NVIDIA Developer Program. A página de produto da Red Hat afirma que o Red Hat AI Inference, que reúne vLLM e llm-d, é cobrado por acelerador e não publica valor em dólares. Confirme as condições atuais diretamente com cada fornecedor antes de orçar. O Ollama tem licença MIT e é gratuito; sua documentação não cita nenhum nível de suporte empresarial pago, e seus canais de suporte são o GitHub e o Discord da comunidade.',
+          '**A licença é um item que pode mudar bastante o custo total de propriedade entre estas opções, de motores Apache 2.0 gratuitos a uma licença paga do NVIDIA AI Enterprise para o uso do NIM em produção.** O vLLM tem licença Apache 2.0 e é gratuito em qualquer escala, assim como o TGI (Apache 2.0, agora arquivado) -- você paga apenas pela infraestrutura de GPU por baixo. Segundo a FAQ do NIM da NVIDIA (lida em 23 de dezembro de 2026), o uso do NIM em produção exige uma licença NVIDIA AI Enterprise a partir de US$ 4.500 por GPU por ano, ou cerca de US$ 1 por GPU por hora na nuvem, além do custo da GPU; pesquisa, desenvolvimento e experimentação em até 16 GPUs são gratuitos para membros do NVIDIA Developer Program. A página de produto da Red Hat afirma que o Red Hat AI Inference, que reúne vLLM e llm-d, é cobrado por acelerador e não publica valor em dólares. Confirme as condições atuais diretamente com cada fornecedor antes de orçar. O Ollama tem licença MIT e é gratuito; sua documentação não cita nenhum nível de suporte empresarial pago, e seus canais de suporte são o GitHub e o Discord da comunidade. Este é um resumo de declarações dos fornecedores, não aconselhamento jurídico nem de compras.',
           'O modelo de suporte importa tanto quanto o custo de licença em um sistema de produção: o vLLM em si depende de issues do GitHub e de canais da comunidade, sem SLA que a PromptQuorum tenha encontrado; o TGI aceita apenas manutenção menor segundo seu README; o NIM vem com um contrato de suporte da NVIDIA dentro do NVIDIA AI Enterprise; a Red Hat afirma dar suporte ao Red Hat AI Inference no OpenShift e no Red Hat Enterprise Linux; e a documentação do Ollama não cita nenhum caminho de suporte além dos canais da comunidade.',
         ],
       },
@@ -1586,7 +1586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**vLLM e TGI documentam métricas do Prometheus, e o vLLM expõe um endpoint `/metrics` no servidor de API, cobrindo latência das requisições, profundidade da fila, utilização do cache KV da GPU e throughput de tokens.** Conecte isso a uma pilha Prometheus/Grafana existente para dashboards de produção sem instrumentação própria.',
           'Segundo a NVIDIA, o NIM oferece métricas de GPU baseadas em DCGM e métricas próprias do NIM, que seu Operator pode usar para autoscaling -- uma escolha mais adequada se o restante da infraestrutura já for centrado em NVIDIA.',
-          'A documentação do Ollama não descreve nenhum endpoint de métricas, o que condiz com seu design de máquina única, mas é uma lacuna real se você o rodar como infraestrutura compartilhada e precisar ver a latência por requisição com muitos usuários simultâneos.',
+          'A documentação do Ollama não descreve nenhum endpoint de métricas, o que condiz com seu design de máquina única, mas é, na visão da PromptQuorum, uma lacuna se você o rodar como infraestrutura compartilhada e precisar ver a latência por requisição com muitos usuários simultâneos.',
           'A documentação de métricas do vLLM cita, entre outras, `vllm:time_to_first_token_seconds`, `vllm:num_requests_waiting` e `vllm:kv_cache_usage_perc`, que correspondem à latência do primeiro token, à profundidade da fila e à pressão sobre o cache KV.',
         ],
       },
@@ -1594,7 +1594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'when-to-use',
         title: 'Qual servidor de inferência escolher?',
         content: [
-          '**Escolha open source padrão: vLLM** -- comunidade ampla, grande suporte a hardware, ferramentas multi-GPU e lançamentos frequentes.',
+          '**Opção open source para começar: vLLM** -- segundo o README, amplo suporte a hardware e paralelismo multi-GPU; o README o descreve como um dos projetos de IA de código aberto mais ativos.',
           '**Já usa o Hugging Face: ainda assim planeje com vLLM ou SGLang** -- o TGI está em modo de manutenção, mantenha-o apenas em deployments existentes.',
           '**Indicado se você precisa de suporte do fabricante: NVIDIA NIM** -- respaldado pelo fabricante, pronto para uso, com custo de licença.',
           '**Uso em máquina única: Ollama** -- reserve-o para máquinas de desenvolvimento e deployments edge de um único usuário; sua documentação não descreve funções de serving multiusuário.',
@@ -1615,7 +1615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erros comuns ao dimensionar infraestrutura de inferência corporativa',
         items: [
           '**Dimensionar GPUs pela contagem de parâmetros em vez da contagem de requisições concorrentes.** Uma frota de GPU dimensionada só para uma cópia do modelo caber na VRAM não tem margem para usuários concorrentes -- dimensione pela concorrência de pico e depois verifique se o modelo ainda cabe.',
-          '**Implantar o Ollama atrás de um load balancer de produção compartilhado.** Funciona em uma demo com dois usuários; sua documentação não cita funções para um deployment voltado a centenas de usuários.',
+          '**Implantar o Ollama atrás de um load balancer de produção compartilhado.** Sua documentação não cita funções para um deployment voltado a centenas de usuários.',
           '**Escalar pela utilização de CPU.** Pods de inferência em GPU muitas vezes mal movem a utilização de CPU quando a carga muda -- escale pela profundidade da fila ou pela utilização de GPU.',
           '**Ignorar a checagem de licença em imagens antigas do TGI em cache.** Confirme se a tag de imagem baixada corresponde à versão Apache 2.0, não a um build da era HFOIL 1.0 em cache.',
           '**Orçar o NIM sem confirmar os preços atuais por GPU diretamente com a NVIDIA.** Preços de assinatura de software corporativo mudam; uma cotação antiga não é base de orçamento.',
@@ -1654,14 +1654,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quais formatos de quantização cada servidor de inferência suporta?', a: 'O vLLM suporta GPTQ, AWQ, FP8 e INT4. O TGI lista bitsandbytes, GPTQ, AWQ, EETQ, Marlin e FP8. O NVIDIA NIM seleciona a precisão por perfil de modelo e GPU. O Ollama usa o formato GGUF com precisão de Q4 a Q8, voltado a economizar memória em uma única máquina e não a desempenho multiusuário.' },
           { q: 'Como implantar vLLM ou TGI no Kubernetes?', a: 'O vLLM documenta várias rotas para Kubernetes, incluindo um chart do Helm, o KServe e o production-stack do vllm-project. O TGI fornece uma imagem de contêiner que você envolve em seus próprios manifestos. Configure requisições de recursos compatíveis com sua alocação de GPU, defina o autoescalonamento pela profundidade da fila ou pelo uso de GPU em vez da CPU e adicione um ServiceMonitor do Prometheus para coletar o endpoint de métricas.' },
           { q: 'O que é continuous batching e por que importa para serving corporativo?', a: 'O batching contínuo permite que novas requisições entrem em um lote de GPU que já está em execução, em vez de esperar o lote atual terminar. Ele mantém a utilização da GPU alta com tráfego real irregular, por isso é padrão no vLLM, no TGI e nos motores do NIM, e uma das maiores diferenças em relação a uma ferramenta de usuário único como o Ollama.' },
-          { q: 'Qual servidor de inferência tem a melhor observabilidade?', a: 'O vLLM expõe métricas no endpoint /metrics e o TGI cita métricas do Prometheus e tracing com OpenTelemetry -- adequados a uma pilha Prometheus/Grafana existente. Segundo a NVIDIA, o NIM oferece métricas DCGM e próprias do NIM por meio do seu Operator, mais adequadas a uma infraestrutura centrada em NVIDIA. A documentação do Ollama não descreve nenhum endpoint de métricas.' },
+          { q: 'Que suporte a observabilidade cada servidor de inferência documenta?', a: 'O vLLM expõe métricas no endpoint /metrics e o TGI cita métricas do Prometheus e tracing com OpenTelemetry -- adequados a uma pilha Prometheus/Grafana existente. Segundo a NVIDIA, o NIM oferece métricas DCGM e próprias do NIM por meio do seu Operator, mais adequadas a uma infraestrutura centrada em NVIDIA. A documentação do Ollama não descreve nenhum endpoint de métricas.' },
           { q: 'Vários modelos precisam de frotas de GPU separadas, ou podem compartilhar um mesmo pool?', a: 'Um padrão comum em empresas que rodam mais de um modelo é um pool de réplicas separado por modelo em vez de um pool compartilhado, porque modelos de tamanhos diferentes competem pela mesma memória de GPU. Roteie as requisições para o pool correto na camada de aplicação ou de gateway, em vez de colocalizar vários modelos nas mesmas réplicas de GPU.' },
           { q: 'Como o licenciamento difere entre vLLM, TGI e NVIDIA NIM?', a: 'vLLM e Hugging Face TGI têm licença Apache 2.0 e são gratuitos em qualquer escala -- você paga apenas pela infraestrutura de GPU subjacente. Segundo a FAQ do NIM da NVIDIA (lida em 23 de dezembro de 2026), o uso do NIM em produção exige uma licença NVIDIA AI Enterprise a partir de US$ 4.500 por GPU por ano, ou cerca de US$ 1 por GPU por hora na nuvem, além do custo do hardware da GPU; membros do Developer Program podem hospedar o NIM por conta própria para pesquisa e desenvolvimento em até 16 GPUs. Confirme os preços atuais diretamente com a NVIDIA. O Ollama tem licença MIT, é gratuito e conta apenas com suporte da comunidade.' },
-          { q: 'O Hugging Face TGI ainda recebe manutenção?', a: 'O TGI está em modo de manutenção. Seu README afirma que a Hugging Face aceita apenas correções de bugs menores, melhorias de documentação e manutenção leve, e o repositório do GitHub está arquivado (somente leitura) com o último push em 21 de março de 2026. A última versão é a v3.3.7, de dezembro de 2025, e a Hugging Face recomenda daqui em diante vLLM e SGLang. Os deployments existentes do TGI continuam funcionando, mas planeje uma migração.' },
+          { q: 'O Hugging Face TGI ainda recebe manutenção?', a: 'O TGI está em modo de manutenção. Seu README afirma que a Hugging Face aceita apenas correções de bugs menores, melhorias de documentação e manutenção leve, e o repositório do GitHub está arquivado (somente leitura) com o último push em 21 de março de 2026. A última versão é a v3.3.7, de dezembro de 2025, e a Hugging Face recomenda daqui em diante vLLM e SGLang. Os deployments existentes do TGI provavelmente continuam funcionando, mas planeje uma migração.' },
           { q: 'Como o vLLM e o TensorRT-LLM se comparam?', a: 'O vLLM é um motor de serving geral que carrega diretamente modelos no formato Hugging Face e roda em GPUs NVIDIA e AMD e em outros hardwares. O TensorRT-LLM é a biblioteca de inferência da NVIDIA para GPUs NVIDIA. Versões anteriores compilavam um modelo antecipadamente em um motor TensorRT específico de uma GPU; a documentação atual da NVIDIA descreve um fluxo de trabalho baseado em PyTorch no qual o backend de motor TensorRT foi removido, então verifique a versão que você implanta. O vLLM costuma significar um deployment mais simples e maior cobertura de hardware e modelos; o TensorRT-LLM serve a equipes comprometidas com as GPUs NVIDIA. Veja [TensorRT-LLM explicado](/pt/power-local-llm/tensorrt-llm-explained).' },
           { q: 'Quais são as alternativas ao vLLM para serving LLM empresarial?', a: 'O SGLang é um framework de inferência de código aberto (Apache-2.0) hospedado pela LMSYS que seu README descreve como otimizado para cargas agênticas e serving em larga escala; veja [SGLang explicado](/pt/power-local-llm/sglang-explained). O NVIDIA NIM empacota vLLM ou SGLang com otimizações da NVIDIA sob licença paga, o TensorRT-LLM é a biblioteca da NVIDIA para GPUs NVIDIA, e o Red Hat AI Inference reúne vLLM e llm-d com suporte da Red Hat. A Red Hat Developer relatou em 14 de outubro de 2026 que os testes da Modal com configurações padrão consideraram vLLM e SGLang comparáveis; faça o benchmark dos dois com o seu próprio tráfego.' },
           { q: 'Existe suporte empresarial ou hospedagem gerenciada para o vLLM?', a: 'O vLLM em si é um projeto da comunidade. Segundo a Red Hat, seu produto Red Hat AI Inference reúne vLLM e llm-d, tem suporte no Red Hat OpenShift e no Red Hat Enterprise Linux, pode rodar em plataformas Linux e Kubernetes de terceiros sob o acordo de terceiros da Red Hat e é cobrado por acelerador; a mesma página cita um serviço gerenciado da IBM Cloud com cobrança por token. O NVIDIA NIM, que empacota vLLM ou SGLang, vem com o suporte do NVIDIA AI Enterprise. A PromptQuorum não testou essas ofertas; confirme escopo e condições com cada fornecedor.' },
-          { q: 'Existem benchmarks independentes desses servidores de inferência?', a: 'A PromptQuorum não os mediu. As fontes de terceiros lidas em 23 de dezembro de 2026 divergem: um estudo no arXiv (novembro de 2025, LLaMA-2 de 7B a 70B) relata throughput do vLLM até 24 vezes maior que o do TGI sob alta concorrência e latência de cauda menor no TGI em cenários interativos de um único usuário; o benchmark da heise iX de 17 de março de 2026 (só o resumo era legível) chama o vLLM de motor mais robusto entre vLLM, SGLang e NIM e afirma que o NIM usa em parte o vLLM como backend, de modo que suas vantagens isoladas refletem mais a configuração de hardware do que o motor; a Red Hat Developer cita testes da Modal em que vLLM e SGLang têm desempenho comparável por padrão. Os resultados dependem de modelo, hardware e prompts, então teste o seu próprio tráfego.' },
+          { q: 'Existem benchmarks independentes desses servidores de inferência?', a: 'A PromptQuorum não os mediu. As fontes de terceiros lidas em 23 de dezembro de 2026 divergem: um estudo no arXiv (novembro de 2025, LLaMA-2 de 7B a 70B) relata throughput do vLLM até 24 vezes maior que o do TGI sob alta concorrência e latência de cauda menor no TGI em cenários interativos de um único usuário; o benchmark da heise iX de 17 de março de 2026 (só o resumo era legível) chama o vLLM de motor mais robusto entre vLLM, SGLang e NIM e afirma que o NIM usa em parte o vLLM como backend, de modo que, nas palavras da heise, suas vantagens isoladas refletem mais uma configuração de hardware agressiva do que o motor; a Red Hat Developer cita testes da Modal em que vLLM e SGLang têm desempenho comparável por padrão. Os resultados dependem de modelo, hardware e prompts, então teste o seu próprio tráfego.' },
         ],
       },
       relatedReading: {
@@ -1729,7 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ollama vs vllm エンタープライズ',
     ],
     leadAnswerBlock:
-      '**vLLMはエンタープライズのマルチGPUサービング向けのオープンソース(Apache 2.0)エンジンです。2026年12月23日に読み取ったNVIDIAとHugging Faceのドキュメントによると、NIMは本番利用に有償ライセンスが必要で、TGIはメンテナンスモードです。Ollamaは単一マシン向けランタイムと説明されています。PromptQuorumはこれらを検証していません。**',
+      '**vLLMはエンタープライズのマルチGPUサービング向けのオープンソース(Apache 2.0)エンジンです。2026年12月23日に読み取ったNVIDIAとHugging Faceのドキュメントによると、NIMは本番利用に有償ライセンスが必要で、TGIはメンテナンスモードです。Ollamaは単一マシン向けランタイムと説明されています。PromptQuorumはこれらをテストしていません。**',
     affiliateLinks: [
       { url: 'https://lambdalabs.com/service/gpu-cloud', productName: 'Lambda Labs GPU Cloud (A100/H100)', productCategory: 'cloud-gpu', label: 'Lambda Labsのエンタープライズ向けGPU料金を確認' },
       { url: 'https://www.runpod.io/console/signup', productName: 'Runpod クラウドGPU', productCategory: 'cloud-gpu', label: 'マルチGPU検証用にRunpodの料金を確認' },
@@ -1738,7 +1738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: '2026年、企業はどのLLM推論サーバーを使うべきか?',
         answer:
-          '各プロジェクトのドキュメント(2026年12月23日に読み取った内容)によると、vLLM(Apache 2.0)はマルチGPUサービング向けのオープンソースの選択肢で、NVIDIA NIMは本番利用に有償のNVIDIA AI Enterpriseライセンスが必要でベンダーサポートが付属し、Hugging Face TGIはメンテナンスモード、Ollamaは単一マシン向けランタイムと説明されています。SGLangはHugging Faceが推奨するもう一つのオープンソースエンジンです。PromptQuorumはこれらの製品をテストしていません。',
+          '各プロジェクトのドキュメント(2026年12月23日に読み取った内容)によると、vLLM(Apache 2.0)はマルチGPUサービング向けのオープンソースの選択肢で、NVIDIA NIMは本番利用に有償のNVIDIA AI Enterpriseライセンスが必要でベンダーサポートが付属し、Hugging Face TGIはメンテナンスモード、Ollamaは単一マシン向けランタイムと説明されています。Hugging FaceはvLLMとSGLangのほか、llama.cppやMLXなどのローカルエンジンも推奨しています。PromptQuorumはこれらの製品をテストしていません。',
         bullets: [
           '高スループットのオープンソース:vLLM -- READMEにはテンソル、パイプライン、データ、エキスパート、コンテキストの各並列処理とOpenAI互換APIサーバーが記載されています',
           '従来型の選択肢:TGI -- Apache 2.0ですが、READMEにはメンテナンスモードとあり、GitHubリポジトリはアーカイブ済み(最後のpushは2026年3月21日)で、Hugging Faceは今後vLLMとSGLangを推奨しています',
@@ -1756,7 +1756,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'vLLMを理解する', anchor: '#vllm' },
       { label: 'Hugging Face TGIを理解する(メンテナンスモード)', anchor: '#tgi' },
       { label: 'NVIDIA NIMを理解する', anchor: '#nim' },
-      { label: 'Ollamaがエンタープライズ向けサービングエンジンでない理由', anchor: '#ollama-enterprise' },
+      { label: 'Ollamaはドキュメント上、単一マシン向けランタイム', anchor: '#ollama-enterprise' },
       { label: 'シングルノード対マルチノードのアーキテクチャ', anchor: '#architecture' },
       { label: 'マルチGPU推論スタックの導入手順', anchor: '#deployment-steps' },
       { label: 'ライセンスとサポート体制', anchor: '#licensing-support' },
@@ -1801,7 +1801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['項目', 'vLLM', 'TGI', 'NVIDIA NIM', 'Ollama'],
         rows: [
           { 項目: 'ライセンス', vLLM: 'Apache 2.0 / 無料', TGI: 'Apache 2.0 / 無料', 'NVIDIA NIM': 'NVIDIA AI Enterprise / 有償', Ollama: 'MIT / 無料' },
-          { 項目: '設計思想', vLLM: '高スループットGPUサービング', TGI: 'レガシーなHFサービング(保守)', 'NVIDIA NIM': '完成品エンタープライズNVIDIAスタック', Ollama: 'シングルユーザー、非マルチテナント' },
+          { 項目: '設計思想', vLLM: '高スループットGPUサービング', TGI: 'レガシーなHFサービング(保守)', 'NVIDIA NIM': '完成品エンタープライズNVIDIAスタック', Ollama: '単一マシン(ドキュメントより)' },
           { 項目: 'マルチGPU', vLLM: 'テンソル+パイプライン並列', TGI: 'テンソル並列', 'NVIDIA NIM': 'テンソル並列(プロファイル別)', Ollama: 'シングルノード(ドキュメント上)' },
           { 項目: 'Continuous batching', vLLM: '対応(PagedAttention)', TGI: '対応(ドキュメント記載)', 'NVIDIA NIM': '対応(エンジン側)', Ollama: '並列リクエスト(デフォルト1)' },
           { 項目: '量子化', vLLM: 'GPTQ / AWQ / FP8 / INT4', TGI: 'bitsandbytes / GPTQ / AWQ / EETQ / Marlin / FP8', 'NVIDIA NIM': 'モデルプロファイル別', Ollama: 'GGUF Q4-Q8' },
@@ -1809,22 +1809,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 項目: 'サポート体制', vLLM: 'コミュニティ / GitHub', TGI: 'メンテナンスモード / アーカイブ済み', 'NVIDIA NIM': 'NVIDIAエンタープライズサポート', Ollama: 'コミュニティ(ドキュメント上)' },
           { 項目: 'オブザーバビリティ', vLLM: 'Prometheusメトリクス内蔵', TGI: 'Prometheus + OTelトレース', 'NVIDIA NIM': 'DCGM / NIM固有メトリクス', Ollama: 'メトリクスの記載なし' },
         ],
-        imageCaption: 'vLLM(Apache 2.0、PagedAttention、テンソル+パイプライン並列)対TGI(Apache 2.0、メンテナンスモード)対NVIDIA NIM(本番は有償、ベンダーサポート)対Ollama(MIT、単一ノード、マルチテナント非対応)。',
+        imageCaption: 'vLLM(Apache 2.0、PagedAttention、テンソル+パイプライン並列)対TGI(Apache 2.0、メンテナンスモード)対NVIDIA NIM(本番は有償、ベンダーサポート)対Ollama(MIT、ドキュメント上は単一ノード)。',
       },
       vllm: {
         id: 'vllm',
         title: 'vLLMを理解する:高スループットのオープンソースエンジン',
         content: [
-          '**vLLMは、高スループットのマルチGPU LLMサービング向けに作られたオープンソース(Apache 2.0)の推論サーバーです。** READMEによると、UCバークレーのSky Computing Labで開発が始まり、最も活発なオープンソースAIプロジェクトの一つに成長しました。',
+          '**vLLMは、高スループットのマルチGPU LLMサービング向けに作られたオープンソース(Apache 2.0)の推論サーバーで、READMEにはテンソル、パイプライン、データ、エキスパート、コンテキストの各並列化が機能として挙げられています。** READMEによると、UCバークレーのSky Computing Labで開発が始まり、最も活発なオープンソースAIプロジェクトの一つに成長しました。',
         ],
         items: [
           '**PagedAttention**:KVキャッシュをリクエストごとの連続割り当てではなく固定サイズのブロックで管理し、到達可能なGPUメモリ利用率を高め、より多くの同時リクエストが1つのGPUを共有できるようにします。',
           '**Continuous batching**:新しいリクエストが実行中のバッチに合流し、現在のバッチが終わるのを待たないため、変動するトラフィック下でもGPU利用率を高く保てます。',
           '**マルチGPUとマルチノード**:テンソル並列は1つのモデルの層を1ノード内の複数GPUに分割し、パイプライン並列は1ノードのVRAMに収まらないモデルをノード間で分割します。READMEにはデータ並列、エキスパート並列、コンテキスト並列も記載されています。',
           '**量子化**:READMEにはFP8、INT8、INT4、GPTQ、AWQなどの形式が記載されており、レプリカごとのVRAM使用量を減らし、固定のGPUフリートで同時に動かせるモデルレプリカの数を増やせます。',
-          '**OpenAI互換API**:`vllm serve <model>` はOpenAI Chat Completions APIの直接置き換えを提供し、アプリケーション側の統合作業を最小化します。',
+          '**OpenAI互換API**:`vllm serve <model>` はOpenAI互換のAPI(Chat Completions)を提供し、アプリケーション側の統合作業を減らせる場合があります。',
           'vLLMのKubernetesドキュメントには、Helm、KServe、llm-d、KubeRay、vllm-projectのproduction-stackなどが挙げられています。このページにはオートスケーリングの記載はなく、一般的な方法の一つは、KEDAなどでリクエストキューの深さやGPU使用率に応じてスケールすることです。',
-          '**ハードウェアと日本語モデルの例**:READMEにはNVIDIA、AMD、IntelのGPUと、x86、ARM、PowerPCのCPUへの対応が記載されています。各プラットフォームの状況は、頼る前にプラットフォーム別のドキュメントで確認してください。日本語モデルの例として、Llama 3.3 Swallow 70B Instruct v0.4(東京科学大学と産業技術総合研究所)のモデルカード(2026年12月23日に読み取った内容)には`vllm serve "tokyotech-llm/Llama-3.3-Swallow-70B-Instruct-v0.4"`という起動例が載っており、ライセンスはMeta Llama 3.3 Community LicenseとGemma Terms of Useと記載されています。PromptQuorumはこのモデルをテストしていません。',
+          '**ハードウェアと日本語モデルの例**:READMEにはNVIDIA、AMD、IntelのGPUと、x86、ARM、PowerPCのCPUへの対応が記載されています。各プラットフォームの状況は、頼る前にプラットフォーム別のドキュメントで確認してください。日本語モデルの例として、Llama 3.3 Swallow 70B Instruct v0.4(東京科学大学と産業技術総合研究所)のモデルカード(2026年12月23日に読み取った内容)には`vllm serve "tokyotech-llm/Llama-3.3-Swallow-70B-Instruct-v0.4"`という起動例が載っており、ライセンスはMeta Llama 3.3 Community LicenseとGemma Terms of Useと記載されています。商用利用を含む利用条件は、利用前にモデルカードとライセンス全文で各自確認してください。PromptQuorumはこのモデルをテストしていません。',
         ],
         codeBlock: '# 4GPUでテンソル並列を使いモデルを提供\npip install vllm\n\n# --api-keyが保護するのは/v1、/v2、/inference、/cohereのパスのみで、それ以外のエンドポイントは開いたままです。ポートを公開する前にファイアウォールかリバースプロキシを前段に置いてください\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --tensor-parallel-size 4 \\\n  --gpu-memory-utilization 0.9 \\\n  --api-key "$VLLM_API_KEY" \\\n  --host 0.0.0.0 --port 8000',
       },
@@ -1832,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tgi',
         title: 'Hugging Face TGIを理解する:現在はメンテナンスモード',
         content: [
-          '**Hugging Face Text Generation Inference(TGI)は、Hugging Face Hub上のモデル向けのオープンソース(Apache 2.0)の推論サーバーです。READMEによると、現在はメンテナンスモードで、GitHubリポジトリはアーカイブ済み(読み取り専用)、最後のpushは2026年3月21日で、Hugging Faceは今後vLLMとSGLangを推奨しています。** READMEによると、TGIはHugging FaceでHugging Chat、Inference API、Inference Endpointsの本番運用に使われているため、既存のデプロイは動き続けますが、新機能は期待しないでください。',
+          '**Hugging Face Text Generation Inference(TGI)は、Hugging Face Hub上のモデル向けのオープンソース(Apache 2.0)の推論サーバーです。READMEによると、現在はメンテナンスモードで、GitHubリポジトリはアーカイブ済み(読み取り専用)、最後のpushは2026年3月21日で、Hugging Faceは今後vLLMとSGLangを推奨しています。** READMEによると、TGIはHugging FaceでHugging Chat、Inference API、Inference Endpointsの本番運用に使われているため、既存のデプロイは動き続けると考えられますが、新機能は期待しないでください。',
         ],
         items: [
           '**Continuous batching**:TGIのドキュメントには、合計スループットを高めるための受信リクエストのcontinuous batchingが記載されています。',
@@ -1854,16 +1854,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**NVIDIA最適化付きのエンジンコンテナ**:NVIDIAのNIM for LLMsドキュメント(読み取った時点でバージョン2.1.8)によると、各コンテナイメージはオープンソースのエンジン(vLLMまたはSGLang)を1つ、NVIDIA最適化とともにパッケージ化しています。同じ[概要ページ](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/overview.html)によると、以前の1.xアーキテクチャは複数のバックエンドを1つのコンテナにまとめていました。自前のvLLMとスループットを比較する前に、固定したNIMバージョンがどのエンジンを使うかを確認してください。',
           '**NVIDIAによるエンタープライズサポート**:オープンソースにはない差別化要素で、NVIDIA AI Enterpriseライセンスに基づくベンダーサポート窓口です。SLAや稼働率の正確な条件は契約で確認してください。',
           '**Kubernetes向けNIM Operator**:NVIDIAの[オペレーターのドキュメント](https://docs.nvidia.com/nim-operator/latest/index.html)(読み取った時点でバージョン3.1.4)によると、NIMServiceリソースが各NIMサービスのKubernetesデプロイを作成し、NIMCacheリソースがノード上でモデルを事前キャッシュでき、オートスケーリングにはDCGMまたはNIM固有のメトリクスを使えます。',
-          '**NIM Certified**:NVIDIAの[エンタープライズグレードのページ](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html)によると、NIM CertifiedはCVEパッチとセキュリティSLA、アップストリームの変更から切り離された本番ブランチ、FedRAMP対応の本番ブランチ、エアギャップ環境での実行への対応を含むサポートとパッケージングの層を追加します。これらはNVIDIAの記述でPromptQuorumは検証しておらず、ページにはNIM Certifiedがどのライセンスに含まれるかは記載されていません。',
+          '**NIM Certified**:NVIDIAの[エンタープライズグレードのページ](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html)によると、NIM CertifiedはCVEパッチとセキュリティSLA、アップストリームのオープンソースの変更から切り離された本番ブランチ、FedRAMP対応の本番ブランチを挙げるサポートとパッケージングの層を追加します。同じページは、NIMがエアギャップ環境での実行に対応していることも別に記載しています。これらはNVIDIAの記述でPromptQuorumはテストしておらず、ページにはNIM Certifiedがどのライセンスに含まれるかは記載されていません。',
           '**モデルカタログ**:NVIDIAはオープンウェイトモデルを事前パッケージ化したNIMコンテナの厳選セットを維持しており、自社のファインチューニング済みモデルをパッケージ化する経路も用意しています。',
           'トレードオフは、ベンダーへの依存とライセンス費用です。NIMはNVIDIA GPU向けに作られており、NVIDIAの[NIM FAQ](https://docs.api.nvidia.com/nim/docs/product)(2026年12月23日に読み取った内容)によると、本番利用にはNVIDIA AI Enterpriseライセンスが必要で、1GPUあたり年額4,500米ドルから、またはクラウドでは1GPUあたり1時間約1米ドルからです。同じFAQによると、NVIDIA Developer Programのメンバーは最大16GPUで研究、アプリケーション開発、実験のためにNIMを自己ホストでき、90日間の無料評価ライセンスも用意されています。企業向けサブスクリプションの価格は変わることがあるため、予算化の前に[NVIDIA AI Enterprise](https://www.nvidia.com/en-us/data-center/products/ai-enterprise/)で最新の条件を確認してください。',
         ],
       },
       ollamaEnterprise: {
         id: 'ollama-enterprise',
-        title: 'Ollamaがエンタープライズ向けサービングエンジンでない理由',
+        title: 'Ollamaはドキュメント上、単一マシン向けランタイム',
         content: [
-          '**Ollamaのドキュメントが説明しているのは単一マシン向けのランタイムであり、エンタープライズのマルチテナント推論サービングではありません。** READMEにはllama.cppが対応バックエンドとして挙げられ、シンプルなREST APIとコマンド1つでのモデル取得を提供しており、1台のマシンで1つのモデルを動かす開発者には適しています。',
+          '**Ollamaのドキュメントが説明しているのは単一マシン向けのランタイムであり、エンタープライズのマルチテナント推論サービングではなく、continuous batching、メトリクスのエンドポイント、ファーストパーティのKubernetes Operatorも記載されていません。** READMEにはllama.cppが対応バックエンドとして挙げられ、シンプルなREST APIとコマンド1つでのモデル取得を提供しており、1台のマシンで1つのモデルを動かす開発者には適しています。',
         ],
         items: [
           '**同時実行**:FAQによると、Ollamaは並列リクエストをOLLAMA_NUM_PARALLEL(ほとんどのバックエンドでデフォルト1)とリクエストキュー(OLLAMA_MAX_QUEUE、デフォルト512)で処理しますが、vLLMやNIMがドキュメントに記載しているcontinuous batchingやPagedAttention型のメモリ管理は記載されていません。',
@@ -1910,7 +1910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'licensing-support',
         title: 'ライセンスとサポート体制の比較',
         content: [
-          '**ライセンスは、これらの選択肢の間で総所有コストを大きく変えうる項目です。** vLLMはApache 2.0ライセンスであらゆる規模で無料で、TGI(Apache 2.0、現在はアーカイブ済み)も同様で、支払うのは基盤のGPUインフラ分だけです。NVIDIAのNIM FAQ(2026年12月23日に読み取った内容)によると、NIMの本番利用にはNVIDIA AI Enterpriseライセンスが必要で、1GPUあたり年額4,500米ドルから、またはクラウドでは1GPUあたり1時間約1米ドルからで、GPU費用とは別にかかります。NVIDIA Developer Programのメンバーは、最大16GPUでの研究、開発、実験が無料です。Red Hatの製品ページによると、vLLMとllm-dを同梱するRed Hat AI Inferenceはアクセラレーター単位の課金で、ドル建ての金額は公開されていません。予算化の前に、各ベンダーに直接最新の条件を確認してください。OllamaはMITライセンスで無料です。ドキュメントには有償のエンタープライズサポートの区分は記載されておらず、サポート窓口はコミュニティのGitHubとDiscordです。',
+          '**ライセンスは、これらの選択肢の間で総所有コストを大きく変えうる項目で、無料のApache 2.0エンジンから、NIMの本番利用に必要な有償のNVIDIA AI Enterpriseライセンスまで幅があります。** vLLMはApache 2.0ライセンスであらゆる規模で無料で、TGI(Apache 2.0、現在はアーカイブ済み)も同様で、支払うのは基盤のGPUインフラ分だけです。NVIDIAのNIM FAQ(2026年12月23日に読み取った内容)によると、NIMの本番利用にはNVIDIA AI Enterpriseライセンスが必要で、1GPUあたり年額4,500米ドルから、またはクラウドでは1GPUあたり1時間約1米ドルからで、GPU費用とは別にかかります。NVIDIA Developer Programのメンバーは、最大16GPUでの研究、開発、実験が無料です。Red Hatの製品ページによると、vLLMとllm-dを同梱するRed Hat AI Inferenceはアクセラレーター単位の課金で、ドル建ての金額は公開されていません。予算化の前に、各ベンダーに直接最新の条件を確認してください。OllamaはMITライセンスで無料です。ドキュメントには有償のエンタープライズサポートの区分は記載されておらず、サポート窓口はコミュニティのGitHubとDiscordです。これはベンダーの記述の要約であり、法的助言や調達に関する助言ではありません。',
           '本番システムではサポート体制もライセンス費用と同じくらい重要です。vLLM自体はGitHubのissueとコミュニティのチャンネルに頼っており、PromptQuorumが見つけられたSLAはありません。TGIはREADMEによると軽微なメンテナンスのみを受け付けます。NIMはNVIDIA AI Enterpriseの下でNVIDIAのサポート契約が付属します。Red HatはRed Hat AI InferenceをOpenShiftとRed Hat Enterprise Linuxでサポートするとしています。Ollamaのドキュメントにはコミュニティのチャンネル以外のサポート窓口の記載はありません。',
         ],
       },
@@ -1920,7 +1920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**vLLMとTGIはどちらもPrometheusメトリクスをドキュメントに記載しており、vLLMはAPIサーバーに`/metrics`エンドポイントを公開して、リクエストレイテンシ、キューの深さ、GPUのKVキャッシュ使用率、トークンスループットを扱います。** 既存のPrometheus/Grafana環境につなげば、独自の計装なしで本番レベルのダッシュボードを作れます。',
           'NVIDIAによると、NIMはDCGMベースのGPUメトリクスとNIM固有のメトリクスに対応しており、Operatorがこれらをオートスケーリングに利用できます。インフラの他の部分がすでにNVIDIA中心であれば、適した選択です。',
-          'Ollamaのドキュメントにはメトリクスのエンドポイントの記載がありません。単一マシンという設計とは整合しますが、共有インフラとして運用し、多数の同時ユーザーにわたるリクエスト単位のレイテンシを可視化したい場合には、実際の欠落になります。',
+          'Ollamaのドキュメントにはメトリクスのエンドポイントの記載がありません。単一マシンという設計とは整合しますが、共有インフラとして運用し、多数の同時ユーザーにわたるリクエスト単位のレイテンシを可視化したい場合には、PromptQuorumの見方では欠落になります。',
           'vLLMのメトリクスのドキュメントには、`vllm:time_to_first_token_seconds`、`vllm:num_requests_waiting`、`vllm:kv_cache_usage_perc`などが挙げられており、それぞれ最初のトークンまでのレイテンシ、キューの深さ、KVキャッシュの逼迫度に対応します。',
         ],
       },
@@ -1928,7 +1928,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'when-to-use',
         title: 'どの推論サーバーを選ぶべきか',
         content: [
-          '**オープンソースの有力な第一候補:vLLM** -- 大きなコミュニティ、幅広いハードウェア対応、マルチGPUツール、頻繁なリリース。',
+          '**オープンソースで最初に検討できる選択肢:vLLM** -- READMEによると幅広いハードウェア対応とマルチGPU並列化に対応し、READMEは最も活発なオープンソースAIプロジェクトの一つと説明しています。',
           '**すでにHugging Face中心の場合:それでもvLLMまたはSGLangで計画** -- TGIはメンテナンスモードのため、既存デプロイにのみ残してください。',
           '**ベンダーサポートが必要な場合の選択肢:NVIDIA NIM** -- ベンダー支援付きのターンキー導入で、ライセンス費用がかかります。',
           '**単一マシンでの利用:Ollama** -- 開発者のマシンやシングルユーザーのエッジ環境向けにとどめてください。ドキュメントにはマルチテナントのサービング機能の記載がありません。',
@@ -1949,7 +1949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'エンタープライズ推論基盤の見積もりでよくある間違い',
         items: [
           '**同時リクエスト数ではなくパラメータ数でGPUを見積もってしまいます。** モデル1コピーがVRAMに収まるだけの規模のGPUフリートには同時ユーザー向けの余裕がありません -- ピーク並行数で見積もり、その上でモデルがまだ収まるか確認してください。',
-          '**共有の本番ロードバランサーの背後にOllamaをデプロイする。** 2人のユーザーによるデモでは動きますが、数百人規模のデプロイ向けの機能はドキュメントに記載されていません。',
+          '**共有の本番ロードバランサーの背後にOllamaをデプロイする。** 数百人規模のデプロイ向けの機能は、ドキュメントに記載されていません。',
           '**CPU利用率でスケールしてしまいます。** GPU推論PodのCPU使用率は負荷が変わってもほとんど動かないことが多いです -- 代わりにキューの深さやGPU利用率でスケールしてください。',
           '**TGIの古いキャッシュ済みイメージのライセンス確認を怠ってしまいます。** 取得したイメージタグがApache 2.0版に対応しているか、キャッシュされたHFOIL 1.0時代のビルドでないか確認してください。',
           '**GPU単位の最新価格をNVIDIAに直接確認せずにNIMの予算を組んでしまいます。** エンタープライズソフトウェアの購読価格は変動します。古い見積もりは予算の根拠にはなりません。',
@@ -1988,14 +1988,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '各推論サーバーはどの量子化形式に対応していますか?', a: 'vLLMはGPTQ、AWQ、FP8、INT4に対応します。TGIはbitsandbytes、GPTQ、AWQ、EETQ、Marlin、FP8を挙げています。NVIDIA NIMはモデルプロファイルとGPUごとに精度を選びます。OllamaはQ4〜Q8精度のGGUF形式を使い、マルチテナントのスループットではなく単一マシンでのメモリ節約が目的です。' },
           { q: 'vLLMやTGIをKubernetesに展開するにはどうしますか?', a: 'vLLMはHelmチャート、KServe、vllm-projectのproduction-stackなど、複数のKubernetes導入方法を文書化しています。TGIはコンテナイメージを提供しており、独自のマニフェストで包んで使います。GPU割り当てに合わせたリソース要求を設定し、CPUではなくリクエストキュー深度またはGPU使用率でオートスケールし、メトリクスのエンドポイントを収集するPrometheus ServiceMonitorを追加してください。' },
           { q: 'Continuous batchingとは何で、なぜエンタープライズサービングで重要ですか?', a: 'Continuous batchingは、現在のバッチの終了を待たずに、すでに実行中のGPUバッチに新しいリクエストを加えられる仕組みです。不均一な実運用のトラフィックでもGPU使用率を高く保つため、vLLM、TGI、NIM内のエンジンで標準となっており、Ollamaのようなシングルユーザー向けツールとの最大の違いの一つです。' },
-          { q: 'どの推論サーバーが最もオブザーバビリティに優れていますか?', a: 'vLLMは/metricsエンドポイントでメトリクスを公開し、TGIはPrometheusメトリクスとOpenTelemetryトレーシングを記載しており、既存のPrometheus/Grafana環境に適しています。NVIDIAによると、NIMはOperator経由でDCGMとNIM固有のメトリクスに対応し、NVIDIA中心のインフラに向いています。Ollamaのドキュメントにはメトリクスのエンドポイントの説明がありません。' },
+          { q: '各推論サーバーはオブザーバビリティについて何を文書化していますか?', a: 'vLLMは/metricsエンドポイントでメトリクスを公開し、TGIはPrometheusメトリクスとOpenTelemetryトレーシングを記載しており、既存のPrometheus/Grafana環境に適しています。NVIDIAによると、NIMはOperator経由でDCGMとNIM固有のメトリクスに対応し、NVIDIA中心のインフラに向いています。Ollamaのドキュメントにはメトリクスのエンドポイントの説明がありません。' },
           { q: '複数モデルには別々のGPUフリートが必要ですか、それとも1つのプールを共有できますか?', a: '複数のモデルを運用する企業では、サイズの異なるモデルが同じGPUメモリを奪い合うため、共有プール1つではなく、モデルごとに別のレプリカプールを用意するのが一般的なパターンです。複数のモデルを同じGPUレプリカに同居させるのではなく、アプリケーションまたはゲートウェイ層でリクエストを適切なプールに振り分けてください。' },
           { q: 'vLLM、TGI、NVIDIA NIMでライセンスはどう異なりますか?', a: 'vLLMとHugging Face TGIはどちらもApache 2.0ライセンスで、あらゆる規模で無料です。支払うのは基盤のGPUインフラ分だけです。NVIDIAのNIM FAQ(2026年12月23日に読み取った内容)によると、NIMの本番利用にはNVIDIA AI Enterpriseライセンスが必要で、1GPUあたり年額4,500米ドルから、またはクラウドでは1GPUあたり1時間約1米ドルからで、GPUのハードウェア費用とは別にかかります。Developer Programのメンバーは最大16GPUで研究開発のためにNIMを自己ホストできます。最新の価格はNVIDIAに直接確認してください。OllamaはMITライセンスで無料ですが、サポートはコミュニティのみです。' },
-          { q: 'Hugging Face TGIはまだメンテナンスされていますか?', a: 'TGIはメンテナンスモードです。READMEによると、Hugging Faceは軽微なバグ修正、ドキュメントの改善、軽量なメンテナンスのみを受け付けており、GitHubリポジトリはアーカイブ済み(読み取り専用)で、最後のpushは2026年3月21日です。最新リリースは2025年12月のv3.3.7で、Hugging Faceは今後vLLMとSGLangを推奨しています。既存のTGIデプロイは動き続けますが、移行を計画してください。' },
+          { q: 'Hugging Face TGIはまだメンテナンスされていますか?', a: 'TGIはメンテナンスモードです。READMEによると、Hugging Faceは軽微なバグ修正、ドキュメントの改善、軽量なメンテナンスのみを受け付けており、GitHubリポジトリはアーカイブ済み(読み取り専用)で、最後のpushは2026年3月21日です。最新リリースは2025年12月のv3.3.7で、Hugging Faceは今後vLLMとSGLangを推奨しています。既存のTGIデプロイは動き続けると見られますが、移行を計画してください。' },
           { q: 'vLLMとTensorRT-LLMはどう違いますか?', a: 'vLLMは、Hugging Face形式のモデルを直接読み込み、NVIDIAとAMDのGPUやその他のハードウェアで動く汎用のサービングエンジンです。TensorRT-LLMは、NVIDIA GPU向けのNVIDIAの推論ライブラリです。以前のバージョンは、モデルを事前にGPU固有のTensorRTエンジンへコンパイルしていました。NVIDIAの現行ドキュメントは、TensorRTエンジンバックエンドが削除されたPyTorchベースのワークフローを説明しているため、導入するバージョンを確認してください。vLLMは通常、導入が簡単でハードウェアとモデルの対応範囲が広く、TensorRT-LLMはNVIDIA GPUに専念するチームに向きます。[TensorRT-LLMの解説](/ja/power-local-llm/tensorrt-llm-explained)を参照してください。' },
           { q: '企業向けLLMサービングでvLLMの代替になるものは何ですか?', a: 'SGLangは、LMSYSがホストするオープンソース(Apache-2.0)の推論フレームワークで、READMEではエージェント型ワークロードと大規模サービングに最適化されていると説明されています。[SGLangの解説](/ja/power-local-llm/sglang-explained)を参照してください。NVIDIA NIMはNVIDIA最適化を加えたvLLMまたはSGLangを有償ライセンスでパッケージ化し、TensorRT-LLMはNVIDIA GPU向けのNVIDIAのライブラリで、Red Hat AI InferenceはvLLMとllm-dをRed Hatのサポート付きで同梱します。Red Hat Developerは2026年10月14日に、Modalの既定設定でのテストでvLLMとSGLangが同等だったと報告しています。自社のトラフィックで両方をベンチマークしてください。' },
           { q: 'vLLMにエンタープライズサポートやマネージドホスティングはありますか?', a: 'vLLM自体はコミュニティのプロジェクトです。Red Hatによると、同社のRed Hat AI InferenceはvLLMとllm-dを同梱し、Red Hat OpenShiftとRed Hat Enterprise Linuxでサポートされ、Red Hatのサードパーティ契約の下でサードパーティのLinuxやKubernetes上でも動作し、アクセラレーター単位で課金されます。同じページにはトークン単位課金のIBM Cloudのマネージドサービスも記載されています。vLLMまたはSGLangをパッケージ化するNVIDIA NIMには、NVIDIA AI Enterpriseのサポートが付属します。PromptQuorumはこれらのサービスをテストしていません。範囲と条件は各ベンダーに確認してください。' },
-          { q: 'これらの推論サーバーの独立したベンチマークはありますか?', a: 'PromptQuorumはベンチマークを行っていません。2026年12月23日に読み取った第三者の情報源の結果は分かれています。arXivの研究(2025年11月、LLaMA-2 7Bから70B)は、高い同時実行下でvLLMのスループットがTGIの最大24倍で、対話的なシングルユーザーのシナリオではTGIのテールレイテンシが低かったと報告しています。2026年3月17日のheise iXのベンチマーク(要約のみ読めました)は、vLLM、SGLang、NIMの中でvLLMを最も堅牢と評し、NIMは一部でvLLMをバックエンドとして使っており、その部分的な優位はエンジンよりハードウェア構成によるものだとしています。Red Hat Developerは、既定設定でvLLMとSGLangが同等の性能だったModalのテストを引用しています。結果はモデル、ハードウェア、プロンプトに依存するため、自社のトラフィックで試してください。' },
+          { q: 'これらの推論サーバーの独立したベンチマークはありますか?', a: 'PromptQuorumはベンチマークを行っていません。2026年12月23日に読み取った第三者の情報源の結果は分かれています。arXivの研究(2025年11月、LLaMA-2 7Bから70B)は、高い同時実行下でvLLMのスループットがTGIの最大24倍で、対話的なシングルユーザーのシナリオではTGIのテールレイテンシが低かったと報告しています。2026年3月17日のheise iXのベンチマーク(要約のみ読めました)は、vLLM、SGLang、NIMの中でvLLMを最も堅牢と評し、NIMは一部でvLLMをバックエンドとして使っており、その部分的な優位はエンジンよりも積極的なハードウェア構成によるものだ、とheiseは表現しています。Red Hat Developerは、既定設定でvLLMとSGLangが同等の性能だったModalのテストを引用しています。結果はモデル、ハードウェア、プロンプトに依存するため、自社のトラフィックで試してください。' },
         ],
       },
       relatedReading: {
@@ -2072,7 +2072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '2026年企业应该使用哪种LLM推理服务器?',
         answer:
-          '根据各项目的文档（2026年12月23日读取），vLLM（Apache 2.0）是用于多 GPU 服务的开源选项，NVIDIA NIM 在生产环境需要付费的 NVIDIA AI Enterprise 许可并附带厂商支持，Hugging Face TGI 处于维护模式，Ollama 的文档描述的是单机运行时。SGLang 是 Hugging Face 推荐的另一个开源引擎。PromptQuorum 未测试这些产品。',
+          '根据各项目的文档（2026年12月23日读取），vLLM（Apache 2.0）是用于多 GPU 服务的开源选项，NVIDIA NIM 在生产环境需要付费的 NVIDIA AI Enterprise 许可并附带厂商支持，Hugging Face TGI 处于维护模式，Ollama 的文档描述的是单机运行时。Hugging Face 推荐 vLLM 和 SGLang，以及 llama.cpp、MLX 等本地引擎。PromptQuorum 未测试这些产品。',
         bullets: [
           '高吞吐开源方案：vLLM——其 README 列出张量、流水线、数据、专家和上下文并行，以及兼容 OpenAI 的 API 服务器',
           '旧选项：TGI——Apache 2.0，但其 README 说明处于维护模式，GitHub 仓库已归档（最后一次推送为 2026 年 3 月 21 日），Hugging Face 今后推荐 vLLM 和 SGLang',
@@ -2090,7 +2090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '了解vLLM', anchor: '#vllm' },
       { label: '了解 Hugging Face TGI（维护模式）', anchor: '#tgi' },
       { label: '了解NVIDIA NIM', anchor: '#nim' },
-      { label: '为什么Ollama不是企业级服务引擎', anchor: '#ollama-enterprise' },
+      { label: '据文档，Ollama 是单机运行时', anchor: '#ollama-enterprise' },
       { label: '单节点对比多节点架构', anchor: '#architecture' },
       { label: '如何部署多GPU推理栈', anchor: '#deployment-steps' },
       { label: '许可协议与支持模式', anchor: '#licensing-support' },
@@ -2135,7 +2135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['能力', 'vLLM', 'TGI', 'NVIDIA NIM', 'Ollama'],
         rows: [
           { 能力: '许可协议', vLLM: 'Apache 2.0 / 免费', TGI: 'Apache 2.0 / 免费', 'NVIDIA NIM': 'NVIDIA AI Enterprise / 付费', Ollama: 'MIT / 免费' },
-          { 能力: '设计定位', vLLM: '高吞吐量GPU服务', TGI: '遗留 HF 服务（维护模式）', 'NVIDIA NIM': '一体化企业NVIDIA技术栈', Ollama: '单用户,非多租户' },
+          { 能力: '设计定位', vLLM: '高吞吐量GPU服务', TGI: '遗留 HF 服务（维护模式）', 'NVIDIA NIM': '一体化企业NVIDIA技术栈', Ollama: '单机(据文档)' },
           { 能力: '多GPU', vLLM: '张量+流水线并行', TGI: '张量并行', 'NVIDIA NIM': '张量并行（按配置）', Ollama: '单节点（据文档）' },
           { 能力: '连续批处理', vLLM: '支持(PagedAttention)', TGI: '支持（据其文档）', 'NVIDIA NIM': '支持（引擎层面）', Ollama: '并行请求（默认 1）' },
           { 能力: '量化', vLLM: 'GPTQ / AWQ / FP8 / INT4', TGI: 'bitsandbytes / GPTQ / AWQ / EETQ / Marlin / FP8', 'NVIDIA NIM': '按模型配置', Ollama: 'GGUF Q4-Q8' },
@@ -2143,20 +2143,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 能力: '支持模式', vLLM: '社区 / GitHub', TGI: '维护模式 / 已归档', 'NVIDIA NIM': 'NVIDIA 企业支持', Ollama: '社区（据文档）' },
           { 能力: '可观测性', vLLM: '内置Prometheus指标', TGI: 'Prometheus + OTel追踪', 'NVIDIA NIM': 'DCGM / NIM 专属指标', Ollama: '文档未提及指标端点' },
         ],
-        imageCaption: 'vLLM（Apache 2.0、PagedAttention、张量+流水线并行）对比 TGI（Apache 2.0、维护模式）对比 NVIDIA NIM（生产需付费、厂商支持）对比 Ollama（MIT、单节点、不支持多租户）。',
+        imageCaption: 'vLLM（Apache 2.0、PagedAttention、张量+流水线并行）对比 TGI（Apache 2.0、维护模式）对比 NVIDIA NIM（生产需付费、厂商支持）对比 Ollama（MIT、据文档为单节点）。',
       },
       vllm: {
         id: 'vllm',
         title: '了解vLLM:高吞吐量开源引擎',
         content: [
-          '**vLLM 是为高吞吐多 GPU LLM 服务打造的开源（Apache 2.0）推理服务器。** 其 README 说明，它最初由加州大学伯克利分校的 Sky Computing Lab 开发，已成长为最活跃的开源 AI 项目之一。',
+          '**vLLM 是为高吞吐多 GPU LLM 服务打造的开源（Apache 2.0）推理服务器，其 README 将张量、流水线、数据、专家和上下文并行列为功能。** 其 README 说明，它最初由加州大学伯克利分校的 Sky Computing Lab 开发，已成长为最活跃的开源 AI 项目之一。',
         ],
         items: [
           '**PagedAttention**:以固定大小的块管理KV缓存,而非为每个请求分配连续内存,从而提高可达到的GPU内存利用率,让更多并发请求共享一块GPU。',
           '**连续批处理**:新请求加入正在运行的批次,而非等待当前批次结束,从而在流量波动时保持GPU高利用率。',
           '**多 GPU 与多节点**：张量并行把单个模型的层拆分到一个节点内的多块 GPU 上；流水线并行则在节点之间拆分，用于单节点显存装不下的模型。README 还列出数据并行、专家并行和上下文并行。',
           '**量化**：README 列出 FP8、INT8、INT4、GPTQ、AWQ 等格式，可降低每个副本的显存占用，并增加固定 GPU 集群能同时承载的模型副本数量。',
-          '**兼容OpenAI的API**:`vllm serve <model>` 提供OpenAI Chat Completions API的直接替代,最大限度减少应用端集成工作。',
+          '**兼容OpenAI的API**:`vllm serve <model>` 提供兼容OpenAI的API(Chat Completions),可减少应用端集成工作。',
           'vLLM 的 Kubernetes 文档列出 Helm、KServe、llm-d、KubeRay 和 vllm-project 的 production-stack 等途径。该页面未记载自动扩缩容；一种常见做法是按请求队列深度或 GPU 利用率扩缩，例如使用 KEDA。',
           '**硬件**：README 列出对 NVIDIA、AMD 和 Intel GPU 以及 x86、ARM 和 PowerPC CPU 的支持；依赖某个平台之前，请在该平台专属文档中确认其状态。',
         ],
@@ -2166,7 +2166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tgi',
         title: '了解 Hugging Face TGI：现已进入维护模式',
         content: [
-          '**Hugging Face Text Generation Inference（TGI）是面向 Hugging Face Hub 模型的开源（Apache 2.0）推理服务器。其 README 说明它现在处于维护模式，GitHub 仓库已归档（只读），最后一次推送为 2026 年 3 月 21 日，Hugging Face 今后推荐 vLLM 和 SGLang。** 据 README，TGI 在 Hugging Face 内部用于支撑 Hugging Chat、Inference API 和 Inference Endpoints 的生产运行，因此现有部署会继续运行，但不要期待新功能。',
+          '**Hugging Face Text Generation Inference（TGI）是面向 Hugging Face Hub 模型的开源（Apache 2.0）推理服务器。其 README 说明它现在处于维护模式，GitHub 仓库已归档（只读），最后一次推送为 2026 年 3 月 21 日，Hugging Face 今后推荐 vLLM 和 SGLang。** 据 README，TGI 在 Hugging Face 内部用于支撑 Hugging Chat、Inference API 和 Inference Endpoints 的生产运行，由此推断现有部署会继续运行，但不要期待新功能。',
         ],
         items: [
           '**连续批处理**：TGI 的文档列出对传入请求的连续批处理，以提高总吞吐量。',
@@ -2188,16 +2188,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**带 NVIDIA 优化的引擎容器**：NVIDIA 的 NIM for LLMs 文档（读取时为 2.1.8 版）说明，每个容器镜像打包一个开源引擎（vLLM 或 SGLang）和 NVIDIA 优化；同一[概述页面](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/overview.html)说明，早期的 1.x 架构把多个后端捆绑在一个容器中。在与自托管 vLLM 比较吞吐量之前，请确认你固定的 NIM 版本使用的是哪个引擎。',
           '**NVIDIA 提供的企业支持**：相对开源方案的差异点 -- 在 NVIDIA AI Enterprise 许可下的厂商支持渠道；请在合同中确认具体的 SLA 与可用性条款。',
           '**面向 Kubernetes 的 NIM Operator**：NVIDIA 的[Operator 文档](https://docs.nvidia.com/nim-operator/latest/index.html)（读取时为 3.1.4 版）说明，NIMService 资源为每个 NIM 服务创建 Kubernetes 部署，NIMCache 资源可在节点上预缓存模型，自动扩缩容可使用 DCGM 或 NIM 专有指标。',
-          '**NIM Certified**：NVIDIA 的[企业级页面](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html)说明，NIM Certified 增加了一层支持与打包，包括 CVE 修补和安全 SLA、与上游变动隔离的生产分支、面向 FedRAMP 的生产分支，以及对气隙环境运行的支持。这些是 NVIDIA 的表述，PromptQuorum 未测试，且该页面没有说明 NIM Certified 由哪种许可涵盖。',
+          '**NIM Certified**：NVIDIA 的[企业级页面](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html)说明，NIM Certified 增加了一层支持与打包，列出 CVE 修补和安全 SLA、与上游开源变动隔离的生产分支以及面向 FedRAMP 的生产分支；同一页面另行说明 NIM 支持气隙环境运行。这些是 NVIDIA 的表述，PromptQuorum 未测试，且该页面没有说明 NIM Certified 由哪种许可涵盖。',
           '**模型目录**:NVIDIA维护一套精选的开放权重模型,预打包为可直接拉取的NIM容器,并提供打包自有微调模型的途径。',
           '代价是厂商锁定和许可成本：NIM 是为 NVIDIA GPU 打造的，据 NVIDIA 的 [NIM 常见问题](https://docs.api.nvidia.com/nim/docs/product)（2026年12月23日读取），生产使用需要 NVIDIA AI Enterprise 许可，起价为每块 GPU 每年 4,500 美元，或云端每块 GPU 每小时约 1 美元。同一常见问题说明，NVIDIA Developer Program 成员可在最多 16 块 GPU 上自托管 NIM，用于研究、应用开发和实验，并提供免费的 90 天评估许可。由于企业订阅价格可能变化，请在预算前向 [NVIDIA AI Enterprise](https://www.nvidia.com/en-us/data-center/products/ai-enterprise/) 确认最新条款。',
         ],
       },
       ollamaEnterprise: {
         id: 'ollama-enterprise',
-        title: '为什么Ollama不是企业级服务引擎',
+        title: '据文档，Ollama 是单机运行时',
         content: [
-          '**Ollama 的文档描述的是单机运行时，而不是企业级多租户推理服务。** 其 README 把 llama.cpp 列为受支持的后端，并提供简单的 REST API 和一条命令拉取模型，适合在一台机器上运行一个模型的开发者。',
+          '**Ollama 的文档描述的是单机运行时，而不是企业级多租户推理服务，且未列出连续批处理、指标端点或官方 Kubernetes Operator。** 其 README 把 llama.cpp 列为受支持的后端，并提供简单的 REST API 和一条命令拉取模型，适合在一台机器上运行一个模型的开发者。',
         ],
         items: [
           '**并发**：据其常见问题，Ollama 通过 OLLAMA_NUM_PARALLEL（多数后端默认为 1）和请求队列（OLLAMA_MAX_QUEUE，默认 512）处理并行请求，但其文档未列出 vLLM 和 NIM 所记载的连续批处理或 PagedAttention 式内存管理。',
@@ -2244,7 +2244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'licensing-support',
         title: '许可协议与支持模式对比',
         content: [
-          '**许可是一项会在这些选项之间显著改变总拥有成本的开支。** vLLM 采用 Apache 2.0 许可，在任何规模下都免费，TGI（Apache 2.0，现已归档）也是如此——你只需为底层 GPU 基础设施付费。据 NVIDIA 的 NIM 常见问题（2026年12月23日读取），NIM 生产使用需要 NVIDIA AI Enterprise 许可，起价为每块 GPU 每年 4,500 美元，或云端每块 GPU 每小时约 1 美元，且不含 GPU 费用；NVIDIA Developer Program 成员在最多 16 块 GPU 上进行研究、开发和实验是免费的。Red Hat 的产品页面说明，捆绑 vLLM 与 llm-d 的 Red Hat AI Inference 按加速器计费，且未公布美元金额。预算前请直接向各厂商确认最新条款。Ollama 采用 MIT 许可且免费；其文档未列出付费企业支持层级，支持渠道是其社区 GitHub 和 Discord。',
+          '**许可是一项会在这些选项之间显著改变总拥有成本的开支，从免费的 Apache 2.0 引擎到 NIM 生产使用所需的付费 NVIDIA AI Enterprise 许可。** vLLM 采用 Apache 2.0 许可，在任何规模下都免费，TGI（Apache 2.0，现已归档）也是如此——你只需为底层 GPU 基础设施付费。据 NVIDIA 的 NIM 常见问题（2026年12月23日读取），NIM 生产使用需要 NVIDIA AI Enterprise 许可，起价为每块 GPU 每年 4,500 美元，或云端每块 GPU 每小时约 1 美元，且不含 GPU 费用；NVIDIA Developer Program 成员在最多 16 块 GPU 上进行研究、开发和实验是免费的。Red Hat 的产品页面说明，捆绑 vLLM 与 llm-d 的 Red Hat AI Inference 按加速器计费，且未公布美元金额。预算前请直接向各厂商确认最新条款。Ollama 采用 MIT 许可且免费；其文档未列出付费企业支持层级，支持渠道是其社区 GitHub 和 Discord。以上是对厂商表述的汇总，不构成法律或采购建议。',
           '对生产系统来说，支持模式与许可费用同样重要：vLLM 本身依赖 GitHub issue 和社区渠道，PromptQuorum 没有找到相应的 SLA；据其 README，TGI 仅接受轻量维护；NIM 在 NVIDIA AI Enterprise 下附带 NVIDIA 支持合同；Red Hat 表示在 OpenShift 和 Red Hat Enterprise Linux 上支持 Red Hat AI Inference；Ollama 的文档未列出社区渠道之外的支持途径。',
         ],
       },
@@ -2254,7 +2254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**vLLM 和 TGI 的文档都记载了 Prometheus 指标，vLLM 在其 API 服务器上暴露 `/metrics` 端点，涵盖请求延迟、队列深度、GPU KV 缓存利用率和 token 吞吐量。** 接入现有的 Prometheus/Grafana 体系，即可获得生产级仪表盘，无需自定义埋点。',
           '据 NVIDIA 称，NIM 支持基于 DCGM 的 GPU 指标和 NIM 专有指标，其 Operator 可用它们进行自动扩缩容——如果其余基础设施已经以 NVIDIA 为中心，这是更合适的选择。',
-          'Ollama 的文档未描述指标端点，这与其单机设计一致，但如果你把它当作共享基础设施来运行，并需要查看大量并发用户的逐请求延迟，这就是一个真实的缺口。',
+          'Ollama 的文档未描述指标端点，这与其单机设计一致，但如果你把它当作共享基础设施来运行，并需要查看大量并发用户的逐请求延迟，在 PromptQuorum 看来这就是一个缺口。',
           'vLLM 的指标文档列出了 `vllm:time_to_first_token_seconds`、`vllm:num_requests_waiting` 和 `vllm:kv_cache_usage_perc` 等指标，分别对应首 token 延迟、队列深度和 KV 缓存压力。',
         ],
       },
@@ -2262,7 +2262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'when-to-use',
         title: '该选择哪个推理服务器',
         content: [
-          '**开源方案的常见首选：vLLM** -- 社区广泛、硬件支持面广、多 GPU 工具完善、版本更新频繁。',
+          '**可作为起点的开源方案：vLLM** -- 据其 README，硬件支持面广并支持多 GPU 并行；README 称它是最活跃的开源 AI 项目之一。',
           '**已在使用 Hugging Face：仍应规划 vLLM 或 SGLang** -- TGI 已进入维护模式，仅为现有部署保留。',
           '**需要厂商支持时的选择：NVIDIA NIM** -- 有厂商背书、开箱即用，需付许可费用。',
           '**单机使用：Ollama**——仅保留给开发者机器和单用户边缘部署；其文档未描述多租户服务功能。',
@@ -2283,7 +2283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '评估企业推理基础设施规模时的常见错误',
         items: [
           '**按参数量而非并发请求数评估GPU规模。** 仅按一份模型副本能装入显存来评估的GPU集群,没有余量应对并发用户——先按峰值并发评估,再检查模型是否仍能装入。',
-          '**把 Ollama 部署在共享的生产负载均衡器之后。** 在两个用户的演示中可以工作；其文档未列出面向数百用户部署的功能。',
+          '**把 Ollama 部署在共享的生产负载均衡器之后。** 其文档未列出面向数百用户部署的功能。',
           '**按CPU利用率扩缩容。** GPU推理Pod的CPU利用率往往几乎不随负载变化——应改为按队列深度或GPU利用率扩缩容。',
           '**忽略对TGI旧缓存镜像的许可检查。** 请确认拉取的镜像标签对应Apache 2.0版本,而非缓存的HFOIL 1.0时代构建。',
           '**未直接向NVIDIA确认当前每GPU价格就为NIM做预算。** 企业软件订阅价格会变动;过时的报价不能作为预算依据。',
@@ -2322,14 +2322,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '每个推理服务器支持哪些量化格式?', a: 'vLLM 支持 GPTQ、AWQ、FP8 和 INT4。TGI 列出 bitsandbytes、GPTQ、AWQ、EETQ、Marlin 和 FP8。NVIDIA NIM 按模型配置和 GPU 选择精度。Ollama 使用 Q4 到 Q8 精度的 GGUF 格式，目标是节省单机显存，而非多租户吞吐量。' },
           { q: '如何在Kubernetes上部署vLLM或TGI?', a: 'vLLM 记录了多种 Kubernetes 部署途径，包括 Helm chart、KServe 和 vllm-project 的 production-stack。TGI 提供容器镜像，需要您自行用清单封装。请按 GPU 分配设置资源请求，按请求队列深度或 GPU 利用率而非 CPU 配置自动扩缩容，并添加 Prometheus ServiceMonitor 来抓取指标端点。' },
           { q: '什么是连续批处理,为什么它对企业服务很重要?', a: '连续批处理允许新请求加入已在运行的 GPU 批次，而不必等当前批次结束。它能在不均匀的真实流量下保持较高的 GPU 利用率，因此是 vLLM、TGI 和 NIM 内部引擎的标配，也是它们与 Ollama 这类单用户工具之间最大的差异之一。' },
-          { q: '哪个推理服务器的可观测性最好?', a: 'vLLM 在其 /metrics 端点暴露指标，TGI 列出 Prometheus 指标和 OpenTelemetry 追踪——适合现有的 Prometheus/Grafana 体系。据 NVIDIA 称，NIM 通过其 Operator 支持 DCGM 与 NIM 专有指标，更适合以 NVIDIA 为中心的基础设施。Ollama 的文档未描述指标端点。' },
+          { q: '各推理服务器的文档记载了哪些可观测性支持?', a: 'vLLM 在其 /metrics 端点暴露指标，TGI 列出 Prometheus 指标和 OpenTelemetry 追踪——适合现有的 Prometheus/Grafana 体系。据 NVIDIA 称，NIM 通过其 Operator 支持 DCGM 与 NIM 专有指标，更适合以 NVIDIA 为中心的基础设施。Ollama 的文档未描述指标端点。' },
           { q: '多个模型是否需要独立的GPU集群,还是可以共享一个池?', a: '运行多个模型的企业，常见做法是每个模型一个独立的副本池，而不是共用一个池，因为不同大小的模型会争用同一块 GPU 显存。请在应用层或网关层把请求路由到正确的池，而不是把多个模型放在同一批 GPU 副本上。' },
           { q: 'vLLM、TGI和NVIDIA NIM的许可协议有何不同?', a: 'vLLM 和 Hugging Face TGI 都采用 Apache 2.0 许可，在任何规模下都免费——你只需为底层 GPU 基础设施付费。据 NVIDIA 的 NIM 常见问题（2026年12月23日读取），NIM 生产使用需要 NVIDIA AI Enterprise 许可，起价为每块 GPU 每年 4,500 美元，或云端每块 GPU 每小时约 1 美元，且不含 GPU 硬件费用；Developer Program 成员可在最多 16 块 GPU 上自托管 NIM 用于研究和开发。请直接向 NVIDIA 确认最新价格。Ollama 采用 MIT 许可、免费，仅有社区支持。' },
-          { q: 'Hugging Face TGI 还在维护吗？', a: 'TGI 处于维护模式。其 README 说明 Hugging Face 只接受轻微的 bug 修复、文档改进和轻量维护，GitHub 仓库已归档（只读），最后一次推送为 2026 年 3 月 21 日。最近一次发布是 2025 年 12 月的 v3.3.7，Hugging Face 今后推荐 vLLM 和 SGLang。现有 TGI 部署会继续运行，但请规划迁移。' },
+          { q: 'Hugging Face TGI 还在维护吗？', a: 'TGI 处于维护模式。其 README 说明 Hugging Face 只接受轻微的 bug 修复、文档改进和轻量维护，GitHub 仓库已归档（只读），最后一次推送为 2026 年 3 月 21 日。最近一次发布是 2025 年 12 月的 v3.3.7，Hugging Face 今后推荐 vLLM 和 SGLang。现有 TGI 部署很可能会继续运行，但请规划迁移。' },
           { q: 'vLLM 与 TensorRT-LLM 如何比较？', a: 'vLLM 是通用的服务引擎，可直接加载 Hugging Face 格式的模型，并运行在 NVIDIA、AMD GPU 及其他硬件上。TensorRT-LLM 是 NVIDIA 面向 NVIDIA GPU 的推理库。早期版本会把模型预先编译成针对特定 GPU 的 TensorRT 引擎；NVIDIA 当前文档描述的是基于 PyTorch 的工作流，其中 TensorRT 引擎后端已被移除，因此请确认您部署的版本。vLLM 通常意味着部署更简单、硬件与模型覆盖更广；TensorRT-LLM 适合已锁定 NVIDIA GPU 的团队。参见 [TensorRT-LLM 详解](/zh/power-local-llm/tensorrt-llm-explained)。' },
           { q: '企业级 LLM 服务有哪些 vLLM 的替代方案？', a: 'SGLang 是由 LMSYS 托管的开源（Apache-2.0）推理框架，其 README 将其描述为针对智能体工作负载和大规模服务做了优化；参阅[SGLang 详解](/zh/power-local-llm/sglang-explained)。NVIDIA NIM 在付费许可下打包 vLLM 或 SGLang 和 NVIDIA 优化，TensorRT-LLM 是 NVIDIA 面向 NVIDIA GPU 的库，Red Hat AI Inference 则把 vLLM 与 llm-d 和 Red Hat 支持捆绑在一起。Red Hat Developer 在 2026 年 10 月 14 日报告称，Modal 在默认设置下的测试发现 vLLM 与 SGLang 相当；请用你自己的流量对两者做基准测试。' },
           { q: 'vLLM 有企业支持或托管服务吗？', a: 'vLLM 本身是社区项目。据 Red Hat 称，其 Red Hat AI Inference 产品捆绑 vLLM 与 llm-d，在 Red Hat OpenShift 和 Red Hat Enterprise Linux 上受支持，可在 Red Hat 第三方协议下运行于第三方 Linux 和 Kubernetes 上，并按加速器计费；同一页面还列出按 token 计费的 IBM Cloud 托管服务。打包 vLLM 或 SGLang 的 NVIDIA NIM 附带 NVIDIA AI Enterprise 支持。PromptQuorum 未测试这些产品；请向各厂商确认范围和条款。' },
-          { q: '这些推理服务器有独立的基准测试吗？', a: 'PromptQuorum 没有对它们做基准测试。2026年12月23日读取的第三方来源结论不一：一项 arXiv 研究（2025 年 11 月，LLaMA-2 7B 至 70B）报告在高并发下 vLLM 的吞吐量最高可达 TGI 的 24 倍，而在交互式单用户场景中 TGI 的尾部延迟更低；heise iX 2026 年 3 月 17 日的基准测试（只能读到其摘要）称 vLLM 是 vLLM、SGLang 和 NIM 中最稳健的，并称 NIM 部分使用 vLLM 作为后端，其个别领先更多反映的是硬件配置而非引擎；Red Hat Developer 引用了 Modal 的测试，其中 vLLM 与 SGLang 在默认设置下表现相当。结果取决于模型、硬件和提示，请测试你自己的流量。' },
+          { q: '这些推理服务器有独立的基准测试吗？', a: 'PromptQuorum 没有对它们做基准测试。2026年12月23日读取的第三方来源结论不一：一项 arXiv 研究（2025 年 11 月，LLaMA-2 7B 至 70B）报告在高并发下 vLLM 的吞吐量最高可达 TGI 的 24 倍，而在交互式单用户场景中 TGI 的尾部延迟更低；heise iX 2026 年 3 月 17 日的基准测试（只能读到其摘要）称 vLLM 是 vLLM、SGLang 和 NIM 中最稳健的，并称 NIM 部分使用 vLLM 作为后端，按 heise 的说法，其个别领先更多反映的是激进的硬件配置而非引擎；Red Hat Developer 引用了 Modal 的测试，其中 vLLM 与 SGLang 在默认设置下表现相当。结果取决于模型、硬件和提示，请测试你自己的流量。' },
         ],
       },
       relatedReading: {
@@ -2406,7 +2406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'أي خادم استدلال لنماذج اللغة الكبيرة ينبغي أن تستخدمه المؤسسة في 2026؟',
         answer:
-          'وفق وثائق كل مشروع (قُرئ في 23 ديسمبر 2026)، يُعد vLLM (Apache 2.0) خيارًا مفتوح المصدر لخدمة النماذج على عدة وحدات GPU، ويتطلب NVIDIA NIM ترخيص NVIDIA AI Enterprise المدفوع في الإنتاج ويشمل دعم الشركة المصنّعة، وHugging Face TGI في وضع الصيانة، وتصف وثائق Ollama بيئة تشغيل لجهاز واحد. وSGLang هو المحرّك المفتوح المصدر الآخر الذي توصي به Hugging Face. لم تختبر PromptQuorum هذه المنتجات.',
+          'وفق وثائق كل مشروع (قُرئ في 23 ديسمبر 2026)، يُعد vLLM (Apache 2.0) خيارًا مفتوح المصدر لخدمة النماذج على عدة وحدات GPU، ويتطلب NVIDIA NIM ترخيص NVIDIA AI Enterprise المدفوع في الإنتاج ويشمل دعم الشركة المصنّعة، وHugging Face TGI في وضع الصيانة، وتصف وثائق Ollama بيئة تشغيل لجهاز واحد. وتوصي Hugging Face بـ vLLM وSGLang إضافة إلى محركات محلية مثل llama.cpp وMLX. لم تختبر PromptQuorum هذه المنتجات.',
         bullets: [
           'مفتوح المصدر عالي الإنتاجية: vLLM -- يذكر ملف README التوازي الموتري وتوازي خطوط الأنابيب وتوازي البيانات والخبراء والسياق، وخادم API متوافقًا مع OpenAI',
           'خيار قديم: TGI -- Apache 2.0، لكن ملف README يذكر وضع الصيانة، ومستودع GitHub مؤرشف (آخر دفع في 21 مارس 2026)، وتوصي Hugging Face بـ vLLM وSGLang من الآن فصاعدًا',
@@ -2424,7 +2424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'فهم vLLM', anchor: '#vllm' },
       { label: 'فهم Hugging Face TGI (وضع الصيانة)', anchor: '#tgi' },
       { label: 'فهم NVIDIA NIM', anchor: '#nim' },
-      { label: 'لماذا Ollama ليس محرك خدمة مؤسسي', anchor: '#ollama-enterprise' },
+      { label: 'Ollama بحسب وثائقه: بيئة تشغيل لجهاز واحد', anchor: '#ollama-enterprise' },
       { label: 'قرارات البنية: عقدة واحدة مقابل عقد متعددة', anchor: '#architecture' },
       { label: 'كيفية نشر حزمة استدلال متعددة وحدات المعالجة الرسومية', anchor: '#deployment-steps' },
       { label: 'الترخيص ونموذج الدعم', anchor: '#licensing-support' },
@@ -2469,7 +2469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['القدرة', 'vLLM', 'TGI', 'NVIDIA NIM', 'Ollama'],
         rows: [
           { القدرة: 'الترخيص', vLLM: 'Apache 2.0 / مجاني', TGI: 'Apache 2.0 / مجاني', 'NVIDIA NIM': 'NVIDIA AI Enterprise / مدفوع', Ollama: 'MIT / مجاني' },
-          { القدرة: 'الغرض التصميمي', vLLM: 'خدمة GPU عالية الإنتاجية', TGI: 'تقديم HF قديم (وضع الصيانة)', 'NVIDIA NIM': 'حزمة مؤسسية جاهزة من NVIDIA', Ollama: 'مستخدم واحد، لا تعدد مستأجرين' },
+          { القدرة: 'الغرض التصميمي', vLLM: 'خدمة GPU عالية الإنتاجية', TGI: 'تقديم HF قديم (وضع الصيانة)', 'NVIDIA NIM': 'حزمة مؤسسية جاهزة من NVIDIA', Ollama: 'جهاز واحد (حسب الوثائق)' },
           { القدرة: 'متعدد GPU', vLLM: 'توازي موتري + خطوط أنابيب', TGI: 'توازي موتري', 'NVIDIA NIM': 'توازي تنسوري (حسب الملف)', Ollama: 'عقدة واحدة (وفق الوثائق)' },
           { القدرة: 'تجميع مستمر', vLLM: 'نعم (PagedAttention)', TGI: 'نعم (بحسب وثائقه)', 'NVIDIA NIM': 'نعم (على مستوى المحرك)', Ollama: 'طلبات متوازية (الافتراضي 1)' },
           { القدرة: 'التكميم', vLLM: 'GPTQ / AWQ / FP8 / INT4', TGI: 'bitsandbytes / GPTQ / AWQ / EETQ / Marlin / FP8', 'NVIDIA NIM': 'حسب ملف النموذج', Ollama: 'GGUF Q4-Q8' },
@@ -2477,20 +2477,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { القدرة: 'نموذج الدعم', vLLM: 'مجتمعي / GitHub', TGI: 'وضع الصيانة / مؤرشف', 'NVIDIA NIM': 'دعم مؤسسي من NVIDIA', Ollama: 'مجتمعي (وفق الوثائق)' },
           { القدرة: 'قابلية الملاحظة', vLLM: 'مقاييس Prometheus مدمجة', TGI: 'Prometheus + تتبع OTel', 'NVIDIA NIM': 'مقاييس DCGM / خاصة بـ NIM', Ollama: 'لا نقطة مقاييس موثّقة' },
         ],
-        imageCaption: 'vLLM (Apache 2.0، PagedAttention، توازي تنسوري + خط أنابيب) مقابل TGI (Apache 2.0، وضع الصيانة) مقابل NVIDIA NIM (مدفوع في الإنتاج، دعم الشركة) مقابل Ollama (MIT، عقدة واحدة، غير متعدد المستأجرين).',
+        imageCaption: 'vLLM (Apache 2.0، PagedAttention، توازي تنسوري + خط أنابيب) مقابل TGI (Apache 2.0، وضع الصيانة) مقابل NVIDIA NIM (مدفوع في الإنتاج، دعم الشركة) مقابل Ollama (MIT، عقدة واحدة بحسب وثائقه).',
       },
       vllm: {
         id: 'vllm',
         title: 'فهم vLLM: محرك مفتوح المصدر عالي الإنتاجية',
         content: [
-          '**vLLM خادم استدلال مفتوح المصدر (Apache 2.0) صُمّم لخدمة LLM على عدة وحدات GPU بإنتاجية عالية.** وبحسب README الخاص به بدأ تطويره في مختبر Sky Computing Lab بجامعة كاليفورنيا في بيركلي، وأصبح من أكثر مشاريع الذكاء الاصطناعي المفتوحة المصدر نشاطًا.',
+          '**vLLM خادم استدلال مفتوح المصدر (Apache 2.0) صُمّم لخدمة LLM على عدة وحدات GPU بإنتاجية عالية، ويذكر README الخاص به التوازي الموتري وتوازي خط الأنابيب والبيانات والخبراء والسياق ضمن ميزاته.** وبحسب README الخاص به بدأ تطويره في مختبر Sky Computing Lab بجامعة كاليفورنيا في بيركلي، وأصبح من أكثر مشاريع الذكاء الاصطناعي المفتوحة المصدر نشاطًا.',
         ],
         items: [
           '**PagedAttention**: يدير ذاكرة التخزين المؤقت KV في كتل ذات حجم ثابت بدلاً من تخصيص متجاور لكل طلب، ما يرفع استخدام ذاكرة وحدة المعالجة الرسومية القابل للتحقيق ويتيح لمزيد من الطلبات المتزامنة مشاركة وحدة معالجة رسومية واحدة.',
           '**التجميع المستمر**: تنضم الطلبات الجديدة إلى دفعة قيد التشغيل بدلاً من انتظار انتهاء الدفعة الحالية، ما يحافظ على استخدام مرتفع لوحدة المعالجة الرسومية تحت حركة متغيرة.',
           '**عدة GPU وعدة عقد**: يقسّم التوازي الموتري طبقات نموذج واحد على وحدات GPU داخل عقدة واحدة؛ ويقسّم توازي خطوط الأنابيب بين العقد للنماذج التي تكبر عن ذاكرة VRAM لعقدة واحدة. ويذكر README أيضًا توازي البيانات والخبراء والسياق.',
           '**التكميم**: يذكر README الصيغ FP8 وINT8 وINT4 وGPTQ وAWQ وغيرها، وهي تقلّل استهلاك VRAM لكل نسخة وتزيد عدد نسخ النموذج المتزامنة التي يستطيع أسطول GPU ثابت استضافتها.',
-          '**واجهة برمجة تطبيقات متوافقة مع OpenAI**: يوفّر `vllm serve <model>` بديلاً مباشراً لواجهة OpenAI Chat Completions، ما يقلل من عمل التكامل في جانب التطبيق.',
+          '**واجهة برمجة تطبيقات متوافقة مع OpenAI**: يوفّر `vllm serve <model>` واجهة برمجية متوافقة مع OpenAI (Chat Completions)، ما قد يقلل من عمل التكامل في جانب التطبيق.',
           'تذكر وثائق Kubernetes الخاصة بـ vLLM كلًّا من Helm وKServe وllm-d وKubeRay وproduction-stack التابع لمشروع vllm، إلى جانب طرق أخرى. ولا توثّق الصفحة توسيعًا تلقائيًا؛ ومن الأساليب الشائعة التوسيع بحسب عمق قائمة الانتظار أو استخدام GPU، مثلًا باستخدام KEDA.',
           '**العتاد**: يذكر README دعم وحدات GPU من NVIDIA وAMD وIntel ومعالجات x86 وARM وPowerPC؛ فتحقّق من حالة كل منصة في وثائقها الخاصة قبل الاعتماد عليها.',
         ],
@@ -2500,7 +2500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tgi',
         title: 'فهم Hugging Face TGI: الآن في وضع الصيانة',
         content: [
-          '**Hugging Face Text Generation Inference (TGI) خادم استدلال مفتوح المصدر (Apache 2.0) للنماذج الموجودة على Hugging Face Hub. يذكر README أنه في وضع الصيانة الآن، وأن مستودع GitHub مؤرشف (للقراءة فقط) وآخر دفع فيه في 21 مارس 2026، وأن Hugging Face توصي بـ vLLM وSGLang من الآن فصاعدًا.** وبحسب README يُستخدم TGI في الإنتاج داخل Hugging Face لتشغيل Hugging Chat وInference API وInference Endpoints، فتستمر عمليات النشر القائمة، لكن لا تتوقع ميزات جديدة.',
+          '**Hugging Face Text Generation Inference (TGI) خادم استدلال مفتوح المصدر (Apache 2.0) للنماذج الموجودة على Hugging Face Hub. يذكر README أنه في وضع الصيانة الآن، وأن مستودع GitHub مؤرشف (للقراءة فقط) وآخر دفع فيه في 21 مارس 2026، وأن Hugging Face توصي بـ vLLM وSGLang من الآن فصاعدًا.** وبحسب README يُستخدم TGI في الإنتاج داخل Hugging Face لتشغيل Hugging Chat وInference API وInference Endpoints، ما يشير إلى أن عمليات النشر القائمة تستمر، لكن لا تتوقع ميزات جديدة.',
         ],
         items: [
           '**التجميع المستمر**: تذكر وثائق TGI التجميع المستمر للطلبات الواردة لرفع الإنتاجية الإجمالية.',
@@ -2522,16 +2522,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**حاويات المحرّك مع تحسينات NVIDIA**: تذكر وثائق NVIDIA لـ NIM for LLMs (الإصدار 2.1.8 عند القراءة) أن كل صورة حاوية تجمع محرّكًا واحدًا مفتوح المصدر، هو vLLM أو SGLang، مع تحسينات NVIDIA؛ وتذكر [صفحة النظرة العامة](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/overview.html) نفسها أن بنية 1.x السابقة كانت تضم عدة محرّكات خلفية في حاوية واحدة. تحقّق من المحرّك الذي يستخدمه إصدار NIM المثبّت لديك قبل مقارنة الإنتاجية مع vLLM المستضاف ذاتيًا.',
           '**دعم مؤسسي مدعوم من NVIDIA**: الفارق عن الخيارات المفتوحة المصدر -- مسار دعم من الشركة المصنّعة بموجب ترخيص NVIDIA AI Enterprise؛ تحقّق من شروط اتفاقية مستوى الخدمة وزمن التشغيل بدقة في عقدك.',
           '**NIM Operator لـ Kubernetes**: تذكر [وثائق المشغّل](https://docs.nvidia.com/nim-operator/latest/index.html) من NVIDIA (الإصدار 3.1.4 عند القراءة) أن مورد NIMService ينشئ نشر Kubernetes لكل خدمة NIM، وأن مورد NIMCache يستطيع تخزين النماذج مسبقًا على العقد، وأن التوسيع التلقائي يمكنه استخدام مقاييس DCGM أو مقاييس خاصة بـ NIM.',
-          '**NIM Certified**: تذكر [صفحة المستوى المؤسسي](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) من NVIDIA أن NIM Certified يضيف طبقة دعم وتغليف تشمل ترقيع CVE واتفاقيات مستوى الخدمة الأمنية وفروع إنتاج معزولة عن تغيّرات المصدر الأصلي وفروع إنتاج جاهزة لـ FedRAMP ودعم التشغيل في البيئات المعزولة (air-gapped). هذه عبارات من NVIDIA لم تختبرها PromptQuorum، ولا تذكر الصفحة أي ترخيص يغطي NIM Certified.',
+          '**NIM Certified**: تذكر [صفحة المستوى المؤسسي](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html) من NVIDIA أن NIM Certified يضيف طبقة دعم وتغليف تُدرج ترقيع CVE واتفاقيات مستوى الخدمة الأمنية وفروع إنتاج معزولة عن تغيّرات المصدر الأصلي المفتوح وفروع إنتاج جاهزة لـ FedRAMP؛ وتذكر الصفحة نفسها بشكل منفصل أن NIM يدعم التشغيل في البيئات المعزولة (air-gapped). هذه عبارات من NVIDIA لم تختبرها PromptQuorum، ولا تذكر الصفحة أي ترخيص يغطي NIM Certified.',
           '**كتالوج النماذج**: تحافظ NVIDIA على مجموعة منتقاة من النماذج مفتوحة الأوزان المعبّأة مسبقاً كحاويات NIM جاهزة للاستخدام، مع مسار لتعبئة نماذج مخصصة مضبوطة دقيقاً.',
           'المقابل هو الارتباط بالشركة المصنّعة وتكلفة الترخيص: صُمّم NIM لوحدات GPU من NVIDIA، وبحسب [الأسئلة الشائعة لـ NIM](https://docs.api.nvidia.com/nim/docs/product) من NVIDIA (قُرئ في 23 ديسمبر 2026)، يتطلب الاستخدام في الإنتاج ترخيص NVIDIA AI Enterprise بسعر يبدأ من 4,500 دولار أمريكي لكل GPU سنويًا، أو نحو 1 دولار أمريكي لكل GPU في الساعة في السحابة. وتذكر الأسئلة الشائعة نفسها أن أعضاء NVIDIA Developer Program يستطيعون استضافة NIM ذاتيًا للبحث وتطوير التطبيقات والتجريب على ما يصل إلى 16 وحدة GPU، وأن هناك ترخيص تقييم مجانيًا مدته 90 يومًا. تحقّق من الشروط الحالية في [NVIDIA AI Enterprise](https://www.nvidia.com/en-us/data-center/products/ai-enterprise/) قبل وضع الميزانية، لأن أسعار اشتراكات برمجيات المؤسسات قد تتغيّر.',
         ],
       },
       ollamaEnterprise: {
         id: 'ollama-enterprise',
-        title: 'لماذا Ollama ليس محرك خدمة مؤسسي',
+        title: 'Ollama بحسب وثائقه: بيئة تشغيل لجهاز واحد',
         content: [
-          '**تصف وثائق Ollama بيئة تشغيل لجهاز واحد، لا خدمة استدلال متعددة المستأجرين للمؤسسات.** ويذكر README الخاص به أن llama.cpp محرّك مدعوم، ويقدّم واجهة REST API بسيطة وسحب نموذج بأمر واحد، وهذا يناسب مطوّرًا يشغّل نموذجًا واحدًا على جهاز واحد.',
+          '**تصف وثائق Ollama بيئة تشغيل لجهاز واحد، لا خدمة استدلال متعددة المستأجرين للمؤسسات، ولا تذكر التجميع المستمر ولا نقطة نهاية للمقاييس ولا مشغّل Kubernetes رسميًا.** ويذكر README الخاص به أن llama.cpp محرّك مدعوم، ويقدّم واجهة REST API بسيطة وسحب نموذج بأمر واحد، وهذا يناسب مطوّرًا يشغّل نموذجًا واحدًا على جهاز واحد.',
         ],
         items: [
           '**التزامن**: بحسب الأسئلة الشائعة، يعالج Ollama الطلبات المتوازية عبر OLLAMA_NUM_PARALLEL (القيمة الافتراضية 1 في معظم المحركات الخلفية) وقائمة انتظار للطلبات (OLLAMA_MAX_QUEUE، الافتراضي 512)، لكن وثائقه لا تذكر التجميع المستمر ولا إدارة الذاكرة بأسلوب PagedAttention اللذين توثّقهما vLLM وNIM.',
@@ -2578,7 +2578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'licensing-support',
         title: 'مقارنة الترخيص ونموذج الدعم',
         content: [
-          '**الترخيص بند قد يغيّر التكلفة الإجمالية للملكية بين هذه الخيارات بدرجة كبيرة.** vLLM مرخّص بموجب Apache 2.0 ومجاني بأي حجم، وكذلك TGI (Apache 2.0، مؤرشف الآن) -- فلا تدفع إلا ثمن بنية GPU التحتية. وبحسب الأسئلة الشائعة لـ NIM من NVIDIA (قُرئ في 23 ديسمبر 2026)، يتطلب استخدام NIM في الإنتاج ترخيص NVIDIA AI Enterprise بسعر يبدأ من 4,500 دولار أمريكي لكل GPU سنويًا، أو نحو 1 دولار أمريكي لكل GPU في الساعة في السحابة، فوق تكلفة الـ GPU؛ والبحث والتطوير والتجريب على ما يصل إلى 16 وحدة GPU مجانية لأعضاء NVIDIA Developer Program. وتذكر صفحة منتج Red Hat أن Red Hat AI Inference، الذي يضم vLLM وllm-d، يُحتسب سعره لكل مسرّع ولا تنشر مبلغًا بالدولار. تحقّق من الشروط الحالية مباشرة مع كل شركة قبل وضع الميزانية. أما Ollama فمرخّص بموجب MIT ومجاني؛ ولا تذكر وثائقه مستوى دعم مؤسسيًا مدفوعًا، وقنوات دعمه هي GitHub وDiscord المجتمعيان.',
+          '**الترخيص بند قد يغيّر التكلفة الإجمالية للملكية بين هذه الخيارات بدرجة كبيرة، من محركات Apache 2.0 المجانية إلى ترخيص NVIDIA AI Enterprise المدفوع لاستخدام NIM في الإنتاج.** vLLM مرخّص بموجب Apache 2.0 ومجاني بأي حجم، وكذلك TGI (Apache 2.0، مؤرشف الآن) -- فلا تدفع إلا ثمن بنية GPU التحتية. وبحسب الأسئلة الشائعة لـ NIM من NVIDIA (قُرئ في 23 ديسمبر 2026)، يتطلب استخدام NIM في الإنتاج ترخيص NVIDIA AI Enterprise بسعر يبدأ من 4,500 دولار أمريكي لكل GPU سنويًا، أو نحو 1 دولار أمريكي لكل GPU في الساعة في السحابة، فوق تكلفة الـ GPU؛ والبحث والتطوير والتجريب على ما يصل إلى 16 وحدة GPU مجانية لأعضاء NVIDIA Developer Program. وتذكر صفحة منتج Red Hat أن Red Hat AI Inference، الذي يضم vLLM وllm-d، يُحتسب سعره لكل مسرّع ولا تنشر مبلغًا بالدولار. تحقّق من الشروط الحالية مباشرة مع كل شركة قبل وضع الميزانية. أما Ollama فمرخّص بموجب MIT ومجاني؛ ولا تذكر وثائقه مستوى دعم مؤسسيًا مدفوعًا، وقنوات دعمه هي GitHub وDiscord المجتمعيان. هذا ملخص لعبارات الشركات المصنّعة وليس نصيحة قانونية أو نصيحة شراء.',
           'نموذج الدعم لا يقل أهمية عن تكلفة الترخيص في نظام الإنتاج: يعتمد vLLM نفسه على مسائل GitHub وقنوات المجتمع، دون اتفاقية مستوى خدمة عثرت عليها PromptQuorum؛ ولا يقبل TGI سوى صيانة طفيفة بحسب README؛ ويأتي NIM بعقد دعم من NVIDIA ضمن NVIDIA AI Enterprise؛ وتذكر Red Hat أنها تدعم Red Hat AI Inference على OpenShift وRed Hat Enterprise Linux؛ ولا تذكر وثائق Ollama مسار دعم يتجاوز قنوات المجتمع.',
         ],
       },
@@ -2588,7 +2588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يوثّق vLLM وTGI معًا مقاييس Prometheus، ويعرض vLLM نقطة النهاية `/metrics` على خادم API الخاص به، وتغطي زمن استجابة الطلبات وعمق القائمة واستخدام ذاكرة KV المؤقتة في GPU وإنتاجية الرموز.** اربطها بمنظومة Prometheus/Grafana القائمة للحصول على لوحات إنتاجية دون قياس مخصص.',
           'بحسب NVIDIA، يدعم NIM مقاييس GPU المبنية على DCGM ومقاييس خاصة بـ NIM يستطيع مشغّله استخدامها للتوسيع التلقائي -- وهو خيار أنسب إذا كانت بقية البنية التحتية متمحورة حول NVIDIA أصلًا.',
-          'لا تصف وثائق Ollama نقطة نهاية للمقاييس، وهذا يتسق مع تصميمه لجهاز واحد لكنه ثغرة حقيقية إن شغّلته بنية تحتية مشتركة واحتجت إلى رؤية زمن الاستجابة لكل طلب عبر مستخدمين متزامنين كثيرين.',
+          'لا تصف وثائق Ollama نقطة نهاية للمقاييس، وهذا يتسق مع تصميمه لجهاز واحد لكنه، من وجهة نظر PromptQuorum، ثغرة إن شغّلته بنية تحتية مشتركة واحتجت إلى رؤية زمن الاستجابة لكل طلب عبر مستخدمين متزامنين كثيرين.',
           'تذكر وثائق مقاييس vLLM، من بين مقاييس أخرى، `vllm:time_to_first_token_seconds` و`vllm:num_requests_waiting` و`vllm:kv_cache_usage_perc`، وهي تقابل زمن أول رمز وعمق القائمة وضغط ذاكرة KV المؤقتة.',
         ],
       },
@@ -2596,7 +2596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'when-to-use',
         title: 'أي خادم استدلال تختار؟',
         content: [
-          '**خيار افتراضي قوي مفتوح المصدر: vLLM** -- مجتمع واسع ودعم أجهزة واسع وأدوات لعدة GPU وإصدارات متكررة.',
+          '**خيار مفتوح المصدر للبدء: vLLM** -- وبحسب README الخاص به دعم أجهزة واسع وتوازٍ على عدة وحدات GPU، ويصفه README بأنه من أكثر مشاريع الذكاء الاصطناعي المفتوحة المصدر نشاطًا.',
           '**إن كنت على Hugging Face: خطّط مع ذلك على vLLM أو SGLang** -- TGI في وضع الصيانة، فأبقِه للنشرات القائمة فقط.',
           '**مناسب إن احتجت دعم الشركة المصنّعة: NVIDIA NIM** -- مدعوم من الشركة وجاهز للاستخدام، مقابل تكلفة ترخيص.',
           '**الاستخدام على جهاز واحد: Ollama** -- احتفظ به لأجهزة المطوّرين ولعمليات النشر على الحافة بمستخدم واحد؛ ولا تصف وثائقه ميزات خدمة متعددة المستأجرين.',
@@ -2617,7 +2617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'أخطاء شائعة عند تحديد حجم بنية الاستدلال المؤسسية',
         items: [
           '**تحديد حجم وحدات المعالجة الرسومية بناءً على عدد المعاملات بدلاً من عدد الطلبات المتزامنة.** لا يترك أسطول وحدات معالجة رسومات مصمَّم فقط لتتسع نسخة واحدة من النموذج في VRAM أي هامش للمستخدمين المتزامنين -- حدد الحجم عند ذروة التزامن، ثم تحقق من أن النموذج ما زال يتسع.',
-          '**نشر Ollama خلف موازن حمل إنتاجي مشترك.** يعمل في عرض توضيحي بمستخدمين اثنين؛ ولا تذكر وثائقه ميزات لنشر موجّه لمئات المستخدمين.',
+          '**نشر Ollama خلف موازن حمل إنتاجي مشترك.** لا تذكر وثائقه ميزات لنشر موجّه لمئات المستخدمين.',
           '**التوسّع بناءً على استخدام المعالج المركزي.** غالبًا ما تكاد لا تتحرك جرابات الاستدلال العاملة على وحدة معالجة رسومية من حيث استخدام المعالج المركزي مع تغيّر الحمل -- وسّع بناءً على عمق الطابور أو استخدام وحدة المعالجة الرسومية بدلاً من ذلك.',
           '**تجاهل التحقق من الترخيص في صور TGI القديمة المخزَّنة مؤقتاً.** تأكد من أن علامة الصورة المسحوبة تطابق إصدار Apache 2.0، لا نسخة مبنية من حقبة HFOIL 1.0 مخزَّنة مؤقتاً.',
           '**وضع ميزانية لـ NIM دون تأكيد الأسعار الحالية لكل وحدة معالجة رسومية مباشرة من NVIDIA.** تتغير أسعار اشتراكات البرمجيات المؤسسية؛ وعرض سعر قديم ليس أساساً صالحاً للميزانية.',
@@ -2656,14 +2656,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما صيغ التكميم التي يدعمها كل خادم استدلال؟', a: 'يدعم vLLM صيغ GPTQ وAWQ وFP8 وINT4. ويذكر TGI صيغ bitsandbytes وGPTQ وAWQ وEETQ وMarlin وFP8. ويختار NVIDIA NIM الدقة بحسب ملف تعريف النموذج وGPU. ويستخدم Ollama صيغة GGUF بدقة Q4 حتى Q8، بهدف توفير الذاكرة على جهاز واحد لا إنتاجية تعدد المستأجرين.' },
           { q: 'كيف تنشر vLLM أو TGI على Kubernetes؟', a: 'يوثّق vLLM عدة مسارات لـ Kubernetes منها مخطط Helm وKServe وproduction-stack من vllm-project. ويوفّر TGI صورة حاوية تغلّفها بملفاتك الخاصة. اضبط طلبات الموارد بما يطابق تخصيص GPU، واضبط التوسيع التلقائي على عمق الطابور أو استخدام GPU بدل CPU، وأضف Prometheus ServiceMonitor لسحب نقطة نهاية المقاييس.' },
           { q: 'ما هو التجميع المستمر ولماذا يهم في الخدمة المؤسسية؟', a: 'تتيح الدفعات المستمرة للطلبات الجديدة الانضمام إلى دفعة GPU قيد التشغيل بدل انتظار انتهاء الدفعة الحالية. وتبقي استخدام GPU مرتفعًا في ظل حركة فعلية غير منتظمة، ولهذا هي معيار في vLLM وTGI والمحركات داخل NIM، وأحد أكبر الفروق عن أداة لمستخدم واحد مثل Ollama.' },
-          { q: 'أي خادم استدلال يملك أفضل قابلية ملاحظة؟', a: 'يعرض vLLM المقاييس عند نقطة النهاية /metrics ويذكر TGI مقاييس Prometheus وتتبع OpenTelemetry -- وهما مناسبان لمنظومة Prometheus/Grafana القائمة. وبحسب NVIDIA يدعم NIM مقاييس DCGM ومقاييس خاصة بـ NIM عبر مشغّله، وهي أنسب لبنية تحتية متمحورة حول NVIDIA. ولا تصف وثائق Ollama نقطة نهاية للمقاييس.' },
+          { q: 'ما دعم قابلية الملاحظة الذي يوثّقه كل خادم استدلال؟', a: 'يعرض vLLM المقاييس عند نقطة النهاية /metrics ويذكر TGI مقاييس Prometheus وتتبع OpenTelemetry -- وهما مناسبان لمنظومة Prometheus/Grafana القائمة. وبحسب NVIDIA يدعم NIM مقاييس DCGM ومقاييس خاصة بـ NIM عبر مشغّله، وهي أنسب لبنية تحتية متمحورة حول NVIDIA. ولا تصف وثائق Ollama نقطة نهاية للمقاييس.' },
           { q: 'هل تحتاج النماذج المتعددة أساطيل وحدات معالجة رسومية منفصلة، أم يمكنها مشاركة مجموعة واحدة؟', a: 'النمط الشائع في المؤسسات التي تشغّل أكثر من نموذج هو مجموعة نسخ منفصلة لكل نموذج بدل مجموعة مشتركة واحدة، لأن النماذج المختلفة الحجم تتنافس على ذاكرة GPU نفسها. وجّه الطلبات إلى المجموعة الصحيحة على مستوى التطبيق أو البوابة بدل وضع عدة نماذج معًا على نسخ GPU نفسها.' },
           { q: 'كيف يختلف الترخيص بين vLLM وTGI وNVIDIA NIM؟', a: 'ترخيص vLLM وHugging Face TGI كلاهما Apache 2.0 وهما مجانيان بأي حجم -- فلا تدفع إلا ثمن بنية GPU التحتية. وبحسب الأسئلة الشائعة لـ NIM من NVIDIA (قُرئ في 23 ديسمبر 2026)، يتطلب استخدام NIM في الإنتاج ترخيص NVIDIA AI Enterprise بسعر يبدأ من 4,500 دولار أمريكي لكل GPU سنويًا، أو نحو 1 دولار أمريكي لكل GPU في الساعة في السحابة، فوق تكلفة عتاد GPU؛ ويستطيع أعضاء Developer Program استضافة NIM ذاتيًا للبحث والتطوير على ما يصل إلى 16 وحدة GPU. تحقّق من الأسعار الحالية مباشرة مع NVIDIA. أما Ollama فمرخّص بموجب MIT ومجاني ودعمه مجتمعي فقط.' },
-          { q: 'هل ما زال Hugging Face TGI يُصان؟', a: 'TGI في وضع الصيانة. يذكر README الخاص به أن Hugging Face لا تقبل سوى إصلاحات الأخطاء الطفيفة وتحسينات الوثائق والصيانة الخفيفة، وأن مستودع GitHub مؤرشف (للقراءة فقط) وآخر دفع فيه في 21 مارس 2026. وآخر إصدار هو v3.3.7 في ديسمبر 2025، وتوصي Hugging Face بـ vLLM وSGLang من الآن فصاعدًا. تستمر عمليات نشر TGI القائمة في العمل، لكن خطّط للانتقال.' },
+          { q: 'هل ما زال Hugging Face TGI يُصان؟', a: 'TGI في وضع الصيانة. يذكر README الخاص به أن Hugging Face لا تقبل سوى إصلاحات الأخطاء الطفيفة وتحسينات الوثائق والصيانة الخفيفة، وأن مستودع GitHub مؤرشف (للقراءة فقط) وآخر دفع فيه في 21 مارس 2026. وآخر إصدار هو v3.3.7 في ديسمبر 2025، وتوصي Hugging Face بـ vLLM وSGLang من الآن فصاعدًا. من المرجح أن تستمر عمليات نشر TGI القائمة في العمل، لكن خطّط للانتقال.' },
           { q: 'كيف يقارن vLLM بـ TensorRT-LLM؟', a: 'vLLM محرك خدمة عام يحمّل النماذج بصيغة Hugging Face مباشرة ويعمل على وحدات NVIDIA وAMD GPU وعتاد آخر. أما TensorRT-LLM فمكتبة استدلال من NVIDIA لوحدات NVIDIA GPU. كانت الإصدارات السابقة تجمّع النموذج مسبقًا في محرك TensorRT خاص بوحدة GPU محددة؛ وتصف وثائق NVIDIA الحالية سير عمل قائمًا على PyTorch أُزيل فيه محرك TensorRT الخلفي، لذا تحقّق من الإصدار الذي تنشره. يعني vLLM عادةً نشرًا أبسط وتغطية أوسع للعتاد والنماذج؛ ويناسب TensorRT-LLM الفرق الملتزمة بوحدات NVIDIA GPU. راجع [شرح TensorRT-LLM](/ar/power-local-llm/tensorrt-llm-explained).' },
           { q: 'ما بدائل vLLM لخدمة LLM في المؤسسات؟', a: 'SGLang إطار استدلال مفتوح المصدر (Apache-2.0) تستضيفه LMSYS ويصفه README الخاص به بأنه محسّن لأحمال الوكلاء والخدمة واسعة النطاق؛ راجع [شرح SGLang](/ar/power-local-llm/sglang-explained). ويجمع NVIDIA NIM محرّك vLLM أو SGLang مع تحسينات NVIDIA بترخيص مدفوع، وTensorRT-LLM مكتبة NVIDIA لوحدات GPU من NVIDIA، ويضم Red Hat AI Inference كلًّا من vLLM وllm-d مع دعم Red Hat. وأفاد Red Hat Developer في 14 أكتوبر 2026 بأن اختبارات Modal بالإعدادات الافتراضية وجدت vLLM وSGLang متقاربين؛ فاختبر الاثنين بحركة المرور الخاصة بك.' },
           { q: 'هل يتوفر دعم مؤسسي أو استضافة مُدارة لـ vLLM؟', a: 'vLLM نفسه مشروع مجتمعي. وبحسب Red Hat، يضم منتجها Red Hat AI Inference كلًّا من vLLM وllm-d، ويُدعم على Red Hat OpenShift وRed Hat Enterprise Linux، ويمكن تشغيله على منصات Linux وKubernetes من أطراف ثالثة بموجب اتفاقية Red Hat للأطراف الثالثة، ويُحتسب سعره لكل مسرّع؛ وتذكر الصفحة نفسها خدمة مُدارة على IBM Cloud بالدفع لكل رمز. ويأتي NVIDIA NIM، الذي يجمع vLLM أو SGLang، بدعم NVIDIA AI Enterprise. لم تختبر PromptQuorum هذه العروض؛ فتحقّق من النطاق والشروط مع كل شركة.' },
-          { q: 'هل توجد اختبارات أداء مستقلة لخوادم الاستدلال هذه؟', a: 'لم تجرِ PromptQuorum اختبارات أداء لها. وتتباين المصادر الخارجية التي قُرئت في 23 ديسمبر 2026: تفيد دراسة على arXiv (نوفمبر 2025، LLaMA-2 من 7B إلى 70B) بإنتاجية لـ vLLM تصل إلى 24 ضعف TGI تحت تزامن مرتفع وبزمن ذيل أقل لـ TGI في سيناريوهات المستخدم الواحد التفاعلية؛ ويصف اختبار heise iX بتاريخ 17 مارس 2026 (لم يكن مقروءًا سوى ملخصه) vLLM بأنه الأكثر متانة بين vLLM وSGLang وNIM، ويذكر أن NIM يستخدم vLLM جزئيًا محرّكًا خلفيًا وأن تقدمه في بعض الحالات يعكس تهيئة العتاد أكثر مما يعكس المحرّك؛ ويستشهد Red Hat Developer باختبارات Modal التي أدّى فيها vLLM وSGLang أداءً متقاربًا بالإعدادات الافتراضية. تعتمد النتائج على النموذج والعتاد والموجّهات، فاختبر حركة المرور الخاصة بك.' },
+          { q: 'هل توجد اختبارات أداء مستقلة لخوادم الاستدلال هذه؟', a: 'لم تجرِ PromptQuorum اختبارات أداء لها. وتتباين المصادر الخارجية التي قُرئت في 23 ديسمبر 2026: تفيد دراسة على arXiv (نوفمبر 2025، LLaMA-2 من 7B إلى 70B) بإنتاجية لـ vLLM تصل إلى 24 ضعف TGI تحت تزامن مرتفع وبزمن ذيل أقل لـ TGI في سيناريوهات المستخدم الواحد التفاعلية؛ ويصف اختبار heise iX بتاريخ 17 مارس 2026 (لم يكن مقروءًا سوى ملخصه) vLLM بأنه الأكثر متانة بين vLLM وSGLang وNIM، ويذكر أن NIM يستخدم vLLM جزئيًا محرّكًا خلفيًا وأن تقدمه في بعض الحالات يعكس، بحسب تعبير heise، تهيئة عتاد مكثّفة أكثر مما يعكس المحرّك؛ ويستشهد Red Hat Developer باختبارات Modal التي أدّى فيها vLLM وSGLang أداءً متقاربًا بالإعدادات الافتراضية. تعتمد النتائج على النموذج والعتاد والموجّهات، فاختبر حركة المرور الخاصة بك.' },
         ],
       },
       relatedReading: {
@@ -2740,7 +2740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '2026년 기업은 어떤 LLM 추론 서버를 사용해야 합니까?',
         answer:
-          '각 프로젝트 문서(2026년 12월 23일에 읽은 내용)에 따르면 vLLM(Apache 2.0)은 멀티 GPU 서빙을 위한 오픈소스 선택지이고, NVIDIA NIM은 프로덕션에 유료 NVIDIA AI Enterprise 라이선스가 필요하며 벤더 지원이 포함되고, Hugging Face TGI는 유지보수 모드이며, Ollama는 단일 머신 런타임으로 설명됩니다. SGLang은 Hugging Face가 권장하는 또 다른 오픈소스 엔진입니다. PromptQuorum은 이 제품들을 테스트하지 않았습니다.',
+          '각 프로젝트 문서(2026년 12월 23일에 읽은 내용)에 따르면 vLLM(Apache 2.0)은 멀티 GPU 서빙을 위한 오픈소스 선택지이고, NVIDIA NIM은 프로덕션에 유료 NVIDIA AI Enterprise 라이선스가 필요하며 벤더 지원이 포함되고, Hugging Face TGI는 유지보수 모드이며, Ollama는 단일 머신 런타임으로 설명됩니다. Hugging Face는 vLLM과 SGLang, 그리고 llama.cpp, MLX 같은 로컬 엔진을 권장합니다. PromptQuorum은 이 제품들을 테스트하지 않았습니다.',
         bullets: [
           '고처리량 오픈소스: vLLM -- README에는 텐서, 파이프라인, 데이터, 전문가, 컨텍스트 병렬 처리와 OpenAI 호환 API 서버가 나와 있습니다',
           '기존 선택지: TGI -- Apache 2.0이지만 README에는 유지보수 모드로 되어 있고, GitHub 저장소는 보관 처리되었으며(마지막 push는 2026년 3월 21일), Hugging Face는 앞으로 vLLM과 SGLang을 권장합니다',
@@ -2758,7 +2758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'vLLM 이해하기', anchor: '#vllm' },
       { label: 'Hugging Face TGI 이해하기(유지보수 모드)', anchor: '#tgi' },
       { label: 'NVIDIA NIM 이해하기', anchor: '#nim' },
-      { label: 'Ollama가 엔터프라이즈 서빙 엔진이 아닌 이유', anchor: '#ollama-enterprise' },
+      { label: 'Ollama는 문서상 단일 머신 런타임', anchor: '#ollama-enterprise' },
       { label: '단일 노드 vs 멀티 노드 아키텍처', anchor: '#architecture' },
       { label: '멀티 GPU 추론 스택 배포 방법', anchor: '#deployment-steps' },
       { label: '라이선스와 지원 모델', anchor: '#licensing-support' },
@@ -2803,7 +2803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['항목', 'vLLM', 'TGI', 'NVIDIA NIM', 'Ollama'],
         rows: [
           { 항목: '라이선스', vLLM: 'Apache 2.0 / 무료', TGI: 'Apache 2.0 / 무료', 'NVIDIA NIM': 'NVIDIA AI Enterprise / 유료', Ollama: 'MIT / 무료' },
-          { 항목: '설계 목적', vLLM: '고처리량 GPU 서빙', TGI: '레거시 HF 서빙(유지보수)', 'NVIDIA NIM': '완성형 엔터프라이즈 NVIDIA 스택', Ollama: '단일 사용자, 비다중 테넌트' },
+          { 항목: '설계 목적', vLLM: '고처리량 GPU 서빙', TGI: '레거시 HF 서빙(유지보수)', 'NVIDIA NIM': '완성형 엔터프라이즈 NVIDIA 스택', Ollama: '단일 머신(문서 기준)' },
           { 항목: '멀티 GPU', vLLM: '텐서+파이프라인 병렬', TGI: '텐서 병렬', 'NVIDIA NIM': '텐서 병렬(프로필별)', Ollama: '단일 노드(문서 기준)' },
           { 항목: 'Continuous batching', vLLM: '지원(PagedAttention)', TGI: '지원(문서 기준)', 'NVIDIA NIM': '예(엔진 수준)', Ollama: '병렬 요청(기본값 1)' },
           { 항목: '양자화', vLLM: 'GPTQ / AWQ / FP8 / INT4', TGI: 'bitsandbytes / GPTQ / AWQ / EETQ / Marlin / FP8', 'NVIDIA NIM': '모델 프로필별', Ollama: 'GGUF Q4-Q8' },
@@ -2811,22 +2811,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 항목: '지원 모델', vLLM: '커뮤니티 / GitHub', TGI: '유지보수 모드 / 보관됨', 'NVIDIA NIM': 'NVIDIA 엔터프라이즈 지원', Ollama: '커뮤니티(문서 기준)' },
           { 항목: '옵저버빌리티', vLLM: '내장 Prometheus 메트릭', TGI: 'Prometheus + OTel 추적', 'NVIDIA NIM': 'DCGM / NIM 고유 메트릭', Ollama: '메트릭 엔드포인트 문서 없음' },
         ],
-        imageCaption: 'vLLM(Apache 2.0, PagedAttention, 텐서+파이프라인 병렬) 대 TGI(Apache 2.0, 유지보수 모드) 대 NVIDIA NIM(프로덕션 유료, 벤더 지원) 대 Ollama(MIT, 단일 노드, 멀티 테넌트 아님).',
+        imageCaption: 'vLLM(Apache 2.0, PagedAttention, 텐서+파이프라인 병렬) 대 TGI(Apache 2.0, 유지보수 모드) 대 NVIDIA NIM(프로덕션 유료, 벤더 지원) 대 Ollama(MIT, 문서상 단일 노드).',
       },
       vllm: {
         id: 'vllm',
         title: 'vLLM 이해하기: 고처리량 오픈소스 엔진',
         content: [
-          '**vLLM은 고처리량 멀티 GPU LLM 서빙을 위해 만들어진 오픈소스(Apache 2.0) 추론 서버입니다.** README에 따르면 UC 버클리의 Sky Computing Lab에서 개발이 시작되었고, 가장 활발한 오픈소스 AI 프로젝트 중 하나로 성장했습니다.',
+          '**vLLM은 고처리량 멀티 GPU LLM 서빙을 위해 만들어진 오픈소스(Apache 2.0) 추론 서버이며, README에는 텐서, 파이프라인, 데이터, 전문가, 컨텍스트 병렬 처리가 기능으로 나와 있습니다.** README에 따르면 UC 버클리의 Sky Computing Lab에서 개발이 시작되었고, 가장 활발한 오픈소스 AI 프로젝트 중 하나로 성장했습니다.',
         ],
         items: [
           '**PagedAttention**: KV 캐시를 요청마다 연속으로 할당하는 대신 고정 크기 블록으로 관리해, 달성 가능한 GPU 메모리 활용률을 높이고 더 많은 동시 요청이 하나의 GPU를 공유할 수 있게 합니다.',
           '**Continuous batching**: 새 요청이 현재 배치가 끝나기를 기다리지 않고 실행 중인 배치에 합류해, 변동하는 트래픽에서도 GPU 활용률을 높게 유지합니다.',
           '**멀티 GPU와 멀티 노드**: 텐서 병렬 처리는 하나의 모델 레이어를 한 노드 안의 여러 GPU에 나누고, 파이프라인 병렬 처리는 한 노드의 VRAM에 들어가지 않는 모델을 노드 간에 나눕니다. README에는 데이터, 전문가, 컨텍스트 병렬 처리도 나와 있습니다.',
           '**양자화**: README에는 FP8, INT8, INT4, GPTQ, AWQ 등의 형식이 나와 있으며, 복제본당 VRAM 사용량을 줄여 고정된 GPU 플릿이 동시에 호스팅할 수 있는 모델 복제본 수를 늘립니다.',
-          '**OpenAI 호환 API**: `vllm serve <model>` 은 OpenAI Chat Completions API를 그대로 대체할 수 있는 엔드포인트를 제공해 애플리케이션 측 통합 작업을 최소화합니다.',
+          '**OpenAI 호환 API**: `vllm serve <model>` 은 OpenAI 호환 API(Chat Completions)를 제공하며, 애플리케이션 측 통합 작업을 줄이는 데 도움이 될 수 있습니다.',
           'vLLM의 Kubernetes 문서에는 Helm, KServe, llm-d, KubeRay, vllm-project의 production-stack 등이 나와 있습니다. 이 페이지에는 오토스케일링이 기재되어 있지 않으며, 흔한 방식 하나는 KEDA 등으로 요청 큐 깊이나 GPU 사용률에 따라 확장하는 것입니다.',
-          '**하드웨어와 한국어 모델 예시**: README에는 NVIDIA, AMD, Intel GPU와 x86, ARM, PowerPC CPU 지원이 나와 있습니다. 각 플랫폼에 의존하기 전에 플랫폼별 문서에서 상태를 확인하십시오. 한국어 모델의 예로, LG AI Research의 EXAONE 4.0 32B 모델 카드(2026년 12월 23일에 읽은 내용)에는 vLLM이 0.10.0 버전부터 EXAONE 4.0 모델을 공식 지원한다고 나와 있으며, 라이선스는 EXAONE AI Model License Agreement 1.2 - NC로 표기되어 있습니다. 라이선스 이름에 NC(비상업)가 들어 있으므로 기업에서 사용하기 전에 상업적 이용 조건을 직접 확인하십시오. PromptQuorum은 이 모델을 테스트하지 않았습니다.',
+          '**하드웨어와 한국어 모델 예시**: README에는 NVIDIA, AMD, Intel GPU와 x86, ARM, PowerPC CPU 지원이 나와 있습니다. 각 플랫폼에 의존하기 전에 플랫폼별 문서에서 상태를 확인하십시오. 한국어 모델의 예로, LG AI Research의 EXAONE 4.0 32B 모델 카드(2026년 12월 23일에 읽은 내용)에는 vLLM이 0.10.0 버전에서 EXAONE 4.0 모델을 공식 지원한다고 나와 있으며, 라이선스는 EXAONE AI Model License Agreement 1.2 - NC로 표기되어 있습니다. 라이선스 이름에 NC(비상업)가 들어 있으므로 기업에서 사용하기 전에 상업적 이용 조건을 직접 확인하십시오. PromptQuorum은 이 모델을 테스트하지 않았습니다.',
         ],
         codeBlock: '# 4개 GPU에서 텐서 병렬로 모델 서빙\npip install vllm\n\n# --api-key는 /v1, /v2, /inference, /cohere 경로만 보호하며 다른 엔드포인트는 열려 있습니다. 포트를 노출하기 전에 방화벽이나 리버스 프록시를 앞에 두십시오\nvllm serve meta-llama/Llama-3.3-70B-Instruct \\\n  --tensor-parallel-size 4 \\\n  --gpu-memory-utilization 0.9 \\\n  --api-key "$VLLM_API_KEY" \\\n  --host 0.0.0.0 --port 8000',
       },
@@ -2834,7 +2834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tgi',
         title: 'Hugging Face TGI 이해하기: 현재 유지보수 모드',
         content: [
-          '**Hugging Face Text Generation Inference(TGI)는 Hugging Face Hub의 모델을 위한 오픈소스(Apache 2.0) 추론 서버입니다. README에 따르면 이제 유지보수 모드이고, GitHub 저장소는 보관 처리되어(읽기 전용) 마지막 push는 2026년 3월 21일이며, Hugging Face는 앞으로 vLLM과 SGLang을 권장합니다.** README에 따르면 TGI는 Hugging Face 내부에서 Hugging Chat, Inference API, Inference Endpoints를 구동하는 프로덕션에 쓰이므로 기존 배포는 계속 동작하지만 새로운 기능은 기대하지 마십시오.',
+          '**Hugging Face Text Generation Inference(TGI)는 Hugging Face Hub의 모델을 위한 오픈소스(Apache 2.0) 추론 서버입니다. README에 따르면 이제 유지보수 모드이고, GitHub 저장소는 보관 처리되어(읽기 전용) 마지막 push는 2026년 3월 21일이며, Hugging Face는 앞으로 vLLM과 SGLang을 권장합니다.** README에 따르면 TGI는 Hugging Face 내부에서 Hugging Chat, Inference API, Inference Endpoints를 구동하는 프로덕션에 쓰이므로 기존 배포는 계속 동작할 것으로 보이지만 새로운 기능은 기대하지 마십시오.',
         ],
         items: [
           '**Continuous batching**: TGI 문서에는 전체 처리량을 높이기 위한 수신 요청의 continuous batching이 나와 있습니다.',
@@ -2856,16 +2856,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**NVIDIA 최적화가 적용된 엔진 컨테이너**: NVIDIA의 NIM for LLMs 문서(읽은 시점 버전 2.1.8)에 따르면 각 컨테이너 이미지는 오픈소스 엔진 하나(vLLM 또는 SGLang)를 NVIDIA 최적화와 함께 패키징합니다. 같은 [개요 페이지](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/overview.html)에 따르면 이전 1.x 아키텍처는 여러 백엔드를 하나의 컨테이너에 묶었습니다. 직접 호스팅하는 vLLM과 처리량을 비교하기 전에 고정한 NIM 버전이 어떤 엔진을 쓰는지 확인하십시오.',
           '**NVIDIA의 엔터프라이즈 지원**: 오픈소스 옵션과의 차별점으로, NVIDIA AI Enterprise 라이선스에 따른 벤더 지원 경로입니다. 정확한 SLA와 가동률 조건은 계약서에서 확인하십시오.',
           '**Kubernetes용 NIM Operator**: NVIDIA의 [오퍼레이터 문서](https://docs.nvidia.com/nim-operator/latest/index.html)(읽은 시점 버전 3.1.4)에 따르면 NIMService 리소스가 각 NIM 서비스의 Kubernetes 배포를 만들고, NIMCache 리소스가 노드에 모델을 미리 캐시할 수 있으며, 오토스케일링에는 DCGM 또는 NIM 전용 메트릭을 사용할 수 있습니다.',
-          '**NIM Certified**: NVIDIA의 [엔터프라이즈급 페이지](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html)에 따르면 NIM Certified는 CVE 패치와 보안 SLA, 업스트림 변경으로부터 분리된 프로덕션 브랜치, FedRAMP 대응 프로덕션 브랜치, 에어갭 환경 실행 지원을 포함하는 지원 및 패키징 계층을 더합니다. 이는 PromptQuorum이 테스트하지 않은 NVIDIA의 서술이며, 해당 페이지에는 NIM Certified가 어떤 라이선스에 포함되는지 나와 있지 않습니다.',
+          '**NIM Certified**: NVIDIA의 [엔터프라이즈급 페이지](https://docs.nvidia.com/nim/large-language-models/latest/about-nim-llm/enterprise-grade.html)에 따르면 NIM Certified는 CVE 패치와 보안 SLA, 업스트림 오픈소스 변경으로부터 분리된 프로덕션 브랜치, FedRAMP 대응 프로덕션 브랜치를 나열하는 지원 및 패키징 계층을 더합니다. 같은 페이지는 NIM이 에어갭 환경 실행을 지원한다고 별도로 밝힙니다. 이는 PromptQuorum이 테스트하지 않은 NVIDIA의 서술이며, 해당 페이지에는 NIM Certified가 어떤 라이선스에 포함되는지 나와 있지 않습니다.',
           '**모델 카탈로그**: NVIDIA는 오픈 웨이트 모델을 사전 패키징한 NIM 컨테이너의 엄선된 세트를 유지하며, 자체 파인튜닝 모델을 패키징하는 경로도 제공합니다.',
           '대가는 벤더 종속과 라이선스 비용입니다. NIM은 NVIDIA GPU용으로 만들어졌고, NVIDIA의 [NIM FAQ](https://docs.api.nvidia.com/nim/docs/product)(2026년 12월 23일에 읽은 내용)에 따르면 프로덕션 사용에는 NVIDIA AI Enterprise 라이선스가 필요하며 GPU당 연 4,500달러(미국 달러)부터, 또는 클라우드에서 GPU당 시간당 약 1달러부터 시작합니다. 같은 FAQ에 따르면 NVIDIA Developer Program 회원은 최대 16개 GPU에서 연구, 애플리케이션 개발, 실험을 위해 NIM을 직접 호스팅할 수 있고, 90일 무료 평가 라이선스도 제공됩니다. 기업용 구독 가격은 바뀔 수 있으므로 예산을 잡기 전에 [NVIDIA AI Enterprise](https://www.nvidia.com/en-us/data-center/products/ai-enterprise/)에서 최신 조건을 확인하십시오.',
         ],
       },
       ollamaEnterprise: {
         id: 'ollama-enterprise',
-        title: 'Ollama가 엔터프라이즈 서빙 엔진이 아닌 이유',
+        title: 'Ollama는 문서상 단일 머신 런타임',
         content: [
-          '**Ollama 문서가 설명하는 것은 단일 머신 런타임이며, 엔터프라이즈 멀티 테넌트 추론 서빙이 아닙니다.** README에는 llama.cpp가 지원 백엔드로 나와 있고, 간단한 REST API와 명령 하나로 모델을 내려받는 기능을 제공하여 한 대의 머신에서 모델 하나를 돌리는 개발자에게 적합합니다.',
+          '**Ollama 문서가 설명하는 것은 단일 머신 런타임이며, 엔터프라이즈 멀티 테넌트 추론 서빙이 아니고, 연속 배칭·메트릭 엔드포인트·자체 Kubernetes 오퍼레이터도 나와 있지 않습니다.** README에는 llama.cpp가 지원 백엔드로 나와 있고, 간단한 REST API와 명령 하나로 모델을 내려받는 기능을 제공하여 한 대의 머신에서 모델 하나를 돌리는 개발자에게 적합합니다.',
         ],
         items: [
           '**동시성**: FAQ에 따르면 Ollama는 병렬 요청을 OLLAMA_NUM_PARALLEL(대부분의 백엔드에서 기본값 1)과 요청 큐(OLLAMA_MAX_QUEUE, 기본값 512)로 처리하지만, 문서에는 vLLM과 NIM이 기재한 continuous batching이나 PagedAttention 방식의 메모리 관리가 나와 있지 않습니다.',
@@ -2912,7 +2912,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'licensing-support',
         title: '라이선스와 지원 모델 비교',
         content: [
-          '**라이선스는 이 선택지들 사이에서 총소유비용을 크게 바꿀 수 있는 항목입니다.** vLLM은 Apache 2.0 라이선스로 어떤 규모에서도 무료이며 TGI(Apache 2.0, 현재 보관 처리됨)도 마찬가지로, 그 아래의 GPU 인프라 비용만 지불합니다. NVIDIA의 NIM FAQ(2026년 12월 23일에 읽은 내용)에 따르면 NIM의 프로덕션 사용에는 NVIDIA AI Enterprise 라이선스가 필요하며 GPU당 연 4,500달러(미국 달러)부터, 또는 클라우드에서 GPU당 시간당 약 1달러부터 시작하고 GPU 비용은 별도입니다. 최대 16개 GPU에서의 연구, 개발, 실험은 NVIDIA Developer Program 회원에게 무료입니다. Red Hat의 제품 페이지에 따르면 vLLM과 llm-d를 함께 제공하는 Red Hat AI Inference는 가속기 단위로 가격이 책정되며 달러 금액은 공개되어 있지 않습니다. 예산을 잡기 전에 각 벤더에 최신 조건을 직접 확인하십시오. Ollama는 MIT 라이선스이며 무료입니다. 문서에는 유료 엔터프라이즈 지원 등급이 나와 있지 않고, 지원 채널은 커뮤니티 GitHub와 Discord입니다.',
+          '**라이선스는 이 선택지들 사이에서 총소유비용을 크게 바꿀 수 있는 항목이며, 무료 Apache 2.0 엔진부터 NIM 프로덕션 사용에 필요한 유료 NVIDIA AI Enterprise 라이선스까지 폭이 있습니다.** vLLM은 Apache 2.0 라이선스로 어떤 규모에서도 무료이며 TGI(Apache 2.0, 현재 보관 처리됨)도 마찬가지로, 그 아래의 GPU 인프라 비용만 지불합니다. NVIDIA의 NIM FAQ(2026년 12월 23일에 읽은 내용)에 따르면 NIM의 프로덕션 사용에는 NVIDIA AI Enterprise 라이선스가 필요하며 GPU당 연 4,500달러(미국 달러)부터, 또는 클라우드에서 GPU당 시간당 약 1달러부터 시작하고 GPU 비용은 별도입니다. 최대 16개 GPU에서의 연구, 개발, 실험은 NVIDIA Developer Program 회원에게 무료입니다. Red Hat의 제품 페이지에 따르면 vLLM과 llm-d를 함께 제공하는 Red Hat AI Inference는 가속기 단위로 가격이 책정되며 달러 금액은 공개되어 있지 않습니다. 예산을 잡기 전에 각 벤더에 최신 조건을 직접 확인하십시오. Ollama는 MIT 라이선스이며 무료입니다. 문서에는 유료 엔터프라이즈 지원 등급이 나와 있지 않고, 지원 채널은 커뮤니티 GitHub와 Discord입니다. 이는 벤더 서술의 요약이며 법률 또는 구매 조달 자문이 아닙니다.',
           '프로덕션 시스템에서는 지원 모델이 라이선스 비용만큼 중요합니다. vLLM 자체는 GitHub 이슈와 커뮤니티 채널에 의존하며 PromptQuorum이 찾을 수 있었던 SLA는 없습니다. TGI는 README에 따르면 경미한 유지보수만 받습니다. NIM은 NVIDIA AI Enterprise에 따라 NVIDIA 지원 계약이 제공됩니다. Red Hat은 Red Hat AI Inference를 OpenShift와 Red Hat Enterprise Linux에서 지원한다고 밝힙니다. Ollama 문서에는 커뮤니티 채널 외의 지원 경로가 나와 있지 않습니다.',
         ],
       },
@@ -2922,7 +2922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**vLLM과 TGI는 모두 Prometheus 메트릭을 문서에 기재하며, vLLM은 API 서버에 `/metrics` 엔드포인트를 제공해 요청 지연 시간, 큐 깊이, GPU KV 캐시 사용률, 토큰 처리량을 다룹니다.** 기존 Prometheus/Grafana 스택에 연결하면 별도의 계측 없이 프로덕션 수준의 대시보드를 만들 수 있습니다.',
           'NVIDIA에 따르면 NIM은 DCGM 기반 GPU 메트릭과 NIM 전용 메트릭을 지원하며 Operator가 이를 오토스케일링에 쓸 수 있습니다. 나머지 인프라가 이미 NVIDIA 중심이라면 더 잘 맞는 선택입니다.',
-          'Ollama 문서에는 메트릭 엔드포인트가 설명되어 있지 않습니다. 단일 머신 설계와는 맞지만, 공유 인프라로 운영하면서 다수의 동시 사용자에 걸친 요청별 지연 시간을 볼 필요가 있다면 실제 공백이 됩니다.',
+          'Ollama 문서에는 메트릭 엔드포인트가 설명되어 있지 않습니다. 단일 머신 설계와는 맞지만, 공유 인프라로 운영하면서 다수의 동시 사용자에 걸친 요청별 지연 시간을 볼 필요가 있다면 PromptQuorum의 관점에서는 공백이 됩니다.',
           'vLLM의 메트릭 문서에는 `vllm:time_to_first_token_seconds`, `vllm:num_requests_waiting`, `vllm:kv_cache_usage_perc` 등이 나와 있으며, 각각 첫 토큰까지의 지연 시간, 큐 깊이, KV 캐시 압박에 대응합니다.',
         ],
       },
@@ -2930,7 +2930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'when-to-use',
         title: '어떤 추론 서버를 선택해야 할까',
         content: [
-          '**오픈소스의 유력한 기본 선택: vLLM** -- 넓은 커뮤니티, 폭넓은 하드웨어 지원, 멀티 GPU 도구, 잦은 릴리스.',
+          '**시작점으로 삼을 만한 오픈소스: vLLM** -- README에 따르면 폭넓은 하드웨어 지원과 멀티 GPU 병렬 처리를 제공하며, README는 가장 활발한 오픈소스 AI 프로젝트 중 하나라고 설명합니다.',
           '**이미 Hugging Face를 쓴다면: 그래도 vLLM 또는 SGLang으로 계획** -- TGI는 유지보수 모드이므로 기존 배포에만 두십시오.',
           '**벤더 지원이 필요할 때의 선택지: NVIDIA NIM** -- 벤더 지원이 있는 턴키 방식이며 라이선스 비용이 듭니다.',
           '**단일 머신 사용: Ollama** -- 개발자 머신과 단일 사용자 엣지 배포용으로 남겨 두십시오. 문서에는 멀티 테넌트 서빙 기능이 설명되어 있지 않습니다.',
@@ -2951,7 +2951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '엔터프라이즈 추론 인프라 규모 산정 시 흔한 실수',
         items: [
           '**동시 요청 수가 아니라 파라미터 수로 GPU 규모를 산정하는 것.** 모델 사본 하나가 VRAM에 들어가는 것만 기준으로 산정된 GPU 플릿에는 동시 사용자를 위한 여유가 없습니다 -- 피크 동시성을 기준으로 산정한 뒤, 모델이 여전히 들어가는지 확인하십시오.',
-          '**공유 프로덕션 로드 밸런서 뒤에 Ollama를 배포하는 것.** 사용자 두 명의 데모에서는 동작하지만, 문서에는 수백 명 규모의 배포를 위한 기능이 나와 있지 않습니다.',
+          '**공유 프로덕션 로드 밸런서 뒤에 Ollama를 배포하는 것.** 문서에는 수백 명 규모의 배포를 위한 기능이 나와 있지 않습니다.',
           '**CPU 활용률로 스케일링하는 것.** GPU 추론 파드는 부하가 변해도 CPU가 거의 움직이지 않는 경우가 많습니다 -- 대신 큐 깊이나 GPU 활용률로 스케일링하십시오.',
           '**TGI의 오래된 캐시 이미지에 대한 라이선스 확인을 건너뛰는 것.** 가져온 이미지 태그가 Apache 2.0 릴리스에 해당하는지, 캐시된 HFOIL 1.0 시대 빌드가 아닌지 확인하십시오.',
           '**NVIDIA에 직접 GPU당 현재 가격을 확인하지 않고 NIM 예산을 세우는 것.** 엔터프라이즈 소프트웨어 구독 가격은 변동합니다. 오래된 견적은 예산의 근거가 될 수 없습니다.',
@@ -2990,14 +2990,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '각 추론 서버는 어떤 양자화 형식을 지원합니까?', a: 'vLLM은 GPTQ, AWQ, FP8, INT4를 지원합니다. TGI는 bitsandbytes, GPTQ, AWQ, EETQ, Marlin, FP8을 나열합니다. NVIDIA NIM은 모델 프로필과 GPU에 따라 정밀도를 선택합니다. Ollama는 Q4~Q8 정밀도의 GGUF 형식을 사용하며, 멀티 테넌트 처리량이 아니라 단일 머신의 메모리 절감이 목적입니다.' },
           { q: 'vLLM이나 TGI를 Kubernetes에 어떻게 배포합니까?', a: 'vLLM은 Helm 차트, KServe, vllm-project의 production-stack 등 여러 Kubernetes 경로를 문서화합니다. TGI는 컨테이너 이미지를 제공하며 직접 매니페스트로 감싸서 사용합니다. GPU 할당에 맞는 리소스 요청을 설정하고, CPU가 아니라 요청 큐 깊이나 GPU 사용률로 오토스케일링을 구성하며, 메트릭 엔드포인트를 수집할 Prometheus ServiceMonitor를 추가하십시오.' },
           { q: 'Continuous batching이란 무엇이고 엔터프라이즈 서빙에서 왜 중요합니까?', a: '연속 배치는 현재 배치가 끝나기를 기다리지 않고 이미 실행 중인 GPU 배치에 새 요청이 합류하게 해 줍니다. 고르지 않은 실제 트래픽에서도 GPU 사용률을 높게 유지하므로 vLLM, TGI, NIM 내부 엔진에서 표준이며, Ollama 같은 단일 사용자 도구와의 가장 큰 차이 중 하나입니다.' },
-          { q: '어느 추론 서버가 옵저버빌리티가 가장 뛰어납니까?', a: 'vLLM은 /metrics 엔드포인트에서 메트릭을 제공하고 TGI는 Prometheus 메트릭과 OpenTelemetry 트레이싱을 기재하므로 기존 Prometheus/Grafana 스택에 적합합니다. NVIDIA에 따르면 NIM은 Operator를 통해 DCGM과 NIM 전용 메트릭을 지원하며 NVIDIA 중심 인프라에 더 잘 맞습니다. Ollama 문서에는 메트릭 엔드포인트가 설명되어 있지 않습니다.' },
+          { q: '각 추론 서버는 옵저버빌리티 지원을 어떻게 문서화하고 있습니까?', a: 'vLLM은 /metrics 엔드포인트에서 메트릭을 제공하고 TGI는 Prometheus 메트릭과 OpenTelemetry 트레이싱을 기재하므로 기존 Prometheus/Grafana 스택에 적합합니다. NVIDIA에 따르면 NIM은 Operator를 통해 DCGM과 NIM 전용 메트릭을 지원하며 NVIDIA 중심 인프라에 더 잘 맞습니다. Ollama 문서에는 메트릭 엔드포인트가 설명되어 있지 않습니다.' },
           { q: '여러 모델은 별도의 GPU 플릿이 필요합니까, 아니면 하나의 풀을 공유할 수 있습니까?', a: '둘 이상의 모델을 운영하는 기업의 흔한 패턴은 크기가 다른 모델이 같은 GPU 메모리를 두고 경쟁하기 때문에 공유 풀 하나 대신 모델별로 별도의 복제본 풀을 두는 것입니다. 여러 모델을 같은 GPU 복제본에 함께 올리지 말고, 애플리케이션 또는 게이트웨이 계층에서 올바른 풀로 요청을 라우팅하십시오.' },
           { q: 'vLLM, TGI, NVIDIA NIM 간 라이선스는 어떻게 다릅니까?', a: 'vLLM과 Hugging Face TGI는 모두 Apache 2.0 라이선스이며 어떤 규모에서도 무료입니다. 기반 GPU 인프라 비용만 지불합니다. NVIDIA의 NIM FAQ(2026년 12월 23일에 읽은 내용)에 따르면 NIM의 프로덕션 사용에는 NVIDIA AI Enterprise 라이선스가 필요하며 GPU당 연 4,500달러(미국 달러)부터, 또는 클라우드에서 GPU당 시간당 약 1달러부터 시작하고 GPU 하드웨어 비용은 별도입니다. Developer Program 회원은 최대 16개 GPU에서 연구 및 개발을 위해 NIM을 직접 호스팅할 수 있습니다. 최신 가격은 NVIDIA에 직접 확인하십시오. Ollama는 MIT 라이선스이며 무료이고 커뮤니티 지원만 있습니다.' },
-          { q: 'Hugging Face TGI는 아직 유지보수됩니까?', a: 'TGI는 유지보수 모드입니다. README에 따르면 Hugging Face는 경미한 버그 수정, 문서 개선, 가벼운 유지보수만 받으며, GitHub 저장소는 보관 처리되어(읽기 전용) 마지막 push는 2026년 3월 21일입니다. 마지막 릴리스는 2025년 12월의 v3.3.7이며 Hugging Face는 앞으로 vLLM과 SGLang을 권장합니다. 기존 TGI 배포는 계속 동작하지만 이전을 계획하십시오.' },
+          { q: 'Hugging Face TGI는 아직 유지보수됩니까?', a: 'TGI는 유지보수 모드입니다. README에 따르면 Hugging Face는 경미한 버그 수정, 문서 개선, 가벼운 유지보수만 받으며, GitHub 저장소는 보관 처리되어(읽기 전용) 마지막 push는 2026년 3월 21일입니다. 마지막 릴리스는 2025년 12월의 v3.3.7이며 Hugging Face는 앞으로 vLLM과 SGLang을 권장합니다. 기존 TGI 배포는 계속 동작할 것으로 보이지만 이전을 계획하십시오.' },
           { q: 'vLLM과 TensorRT-LLM은 어떻게 다릅니까?', a: 'vLLM은 Hugging Face 형식 모델을 직접 불러오고 NVIDIA와 AMD GPU 및 기타 하드웨어에서 실행되는 범용 서빙 엔진입니다. TensorRT-LLM은 NVIDIA GPU용 NVIDIA의 추론 라이브러리입니다. 이전 버전은 모델을 GPU별 TensorRT 엔진으로 사전에 컴파일했으며, NVIDIA의 현재 문서는 TensorRT 엔진 백엔드가 제거된 PyTorch 기반 워크플로를 설명하므로 배포하는 버전을 확인하십시오. vLLM은 대체로 배포가 더 단순하고 하드웨어·모델 지원 범위가 넓으며, TensorRT-LLM은 NVIDIA GPU에 전념하는 팀에 맞습니다. [TensorRT-LLM 설명](/ko/power-local-llm/tensorrt-llm-explained)을 참고하십시오.' },
           { q: '엔터프라이즈 LLM 서빙에서 vLLM의 대안은 무엇입니까?', a: 'SGLang은 LMSYS가 호스팅하는 오픈소스(Apache-2.0) 추론 프레임워크로, README에서는 에이전트형 워크로드와 대규모 서빙에 최적화되었다고 설명합니다. [SGLang 설명](/ko/power-local-llm/sglang-explained)을 참고하십시오. NVIDIA NIM은 NVIDIA 최적화를 더한 vLLM 또는 SGLang을 유료 라이선스로 패키징하고, TensorRT-LLM은 NVIDIA GPU용 NVIDIA의 라이브러리이며, Red Hat AI Inference는 vLLM과 llm-d를 Red Hat 지원과 함께 제공합니다. Red Hat Developer는 2026년 10월 14일에 Modal의 기본 설정 테스트에서 vLLM과 SGLang이 비슷하게 나왔다고 보고했습니다. 자사 트래픽으로 둘 다 벤치마크하십시오.' },
           { q: 'vLLM에 엔터프라이즈 지원이나 관리형 호스팅이 있습니까?', a: 'vLLM 자체는 커뮤니티 프로젝트입니다. Red Hat에 따르면 Red Hat AI Inference 제품은 vLLM과 llm-d를 함께 제공하고, Red Hat OpenShift와 Red Hat Enterprise Linux에서 지원되며, Red Hat의 제3자 계약에 따라 제3자 Linux 및 Kubernetes에서도 실행할 수 있고, 가속기 단위로 가격이 책정됩니다. 같은 페이지에는 토큰 단위 과금의 IBM Cloud 관리형 서비스도 나와 있습니다. vLLM 또는 SGLang을 패키징하는 NVIDIA NIM에는 NVIDIA AI Enterprise 지원이 제공됩니다. PromptQuorum은 이 서비스들을 테스트하지 않았습니다. 범위와 조건은 각 벤더에 확인하십시오.' },
-          { q: '이 추론 서버들에 대한 독립적인 벤치마크가 있습니까?', a: 'PromptQuorum은 벤치마크하지 않았습니다. 2026년 12월 23일에 읽은 제3자 출처의 결과는 엇갈립니다. arXiv 연구(2025년 11월, LLaMA-2 7B~70B)는 높은 동시성에서 vLLM의 처리량이 TGI의 최대 24배이고, 대화형 단일 사용자 시나리오에서는 TGI의 꼬리 지연이 더 낮았다고 보고합니다. 2026년 3월 17일의 heise iX 벤치마크(요약만 읽을 수 있었음)는 vLLM, SGLang, NIM 중 vLLM을 가장 견고하다고 평가하고, NIM이 일부에서 vLLM을 백엔드로 쓰며 NIM의 부분적 우위는 엔진보다 하드웨어 구성에 따른 것이라고 설명합니다. Red Hat Developer는 기본 설정에서 vLLM과 SGLang이 비슷하게 동작한 Modal 테스트를 인용합니다. 결과는 모델, 하드웨어, 프롬프트에 따라 달라지므로 자사 트래픽으로 시험하십시오.' },
+          { q: '이 추론 서버들에 대한 독립적인 벤치마크가 있습니까?', a: 'PromptQuorum은 벤치마크하지 않았습니다. 2026년 12월 23일에 읽은 제3자 출처의 결과는 엇갈립니다. arXiv 연구(2025년 11월, LLaMA-2 7B~70B)는 높은 동시성에서 vLLM의 처리량이 TGI의 최대 24배이고, 대화형 단일 사용자 시나리오에서는 TGI의 꼬리 지연이 더 낮았다고 보고합니다. 2026년 3월 17일의 heise iX 벤치마크(요약만 읽을 수 있었음)는 vLLM, SGLang, NIM 중 vLLM을 가장 견고하다고 평가하고, NIM이 일부에서 vLLM을 백엔드로 쓰며 NIM의 부분적 우위는 heise의 표현으로 엔진보다 공격적인 하드웨어 구성에 따른 것이라고 설명합니다. Red Hat Developer는 기본 설정에서 vLLM과 SGLang이 비슷하게 동작한 Modal 테스트를 인용합니다. 결과는 모델, 하드웨어, 프롬프트에 따라 달라지므로 자사 트래픽으로 시험하십시오.' },
         ],
       },
       relatedReading: {
