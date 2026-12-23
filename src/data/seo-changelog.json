@@ -138644,5 +138644,157 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "9d0da01e-9c72-48c3-bf19-f553fb11aa5f",
+    "slug": "balcony-solar/balcony-solar-sizing-yield-payback",
+    "date": "2026-12-23T20:05:11.355Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Balcony Solar Sizing & Payback Calculator (2026)",
+        "new": "Balcony Solar Sizing, Yield & Payback by Country (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar sizing, yield and payback by country: panel vs. inverter limits, PVGIS-based yield examples and dated kit prices by market.",
+        "new": "Balcony solar sizing, yield and payback: yield examples (PVGIS, Tokyo study), kit prices read on 23 December 2026 and payback examples for DE, JP, KR."
+      },
+      {
+        "field": "es.title",
+        "old": "Dimensionamiento, rendimiento y amortización de la energía solar de balcón: qué esperar según el país",
+        "new": "Energía solar de balcón: tamaño, rendimiento y amortización por país"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Calculadora de amortización solar de balcón (2026)",
+        "new": "Solar de balcón: amortización y rendimiento por país"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Dimensionamiento, rendimiento y amortización de la energía solar de balcón por país: límites de panel e inversor, ejemplos con PVGIS y precios fechados.",
+        "new": "Amortización solar de balcón: rendimientos con fuente (PVGIS, Tokio), precios de kits leídos el 23 de diciembre de 2026 y ejemplos de Alemania y Japón."
+      },
+      {
+        "field": "pt.title",
+        "old": "Dimensionamento, rendimento e retorno do investimento em energia solar de varanda: o que esperar por país",
+        "new": "Energia solar de varanda: tamanho, rendimento e retorno por país"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Calculadora de retorno de energia solar de varanda (2026)",
+        "new": "Solar de varanda: retorno e rendimento por país (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Dimensionamento, rendimento e retorno da energia solar de varanda por país: limites de painel e inversor, exemplos de rendimento do PVGIS e preços datados.",
+        "new": "Retorno do solar de varanda: rendimentos com fonte (PVGIS, Tóquio), preços de kits lidos em 23 de dezembro de 2026 e exemplos da Alemanha e do Japão."
+      },
+      {
+        "field": "ar.title",
+        "old": "تحديد حجم الطاقة الشمسية للشرفة، والإنتاجية، ومدة استرداد التكلفة: ما يمكن توقعه حسب الدولة",
+        "new": "الطاقة الشمسية للشرفات: الحجم والإنتاج ومدة الاسترداد حسب البلد"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "حاسبة استرداد تكلفة الطاقة الشمسية للشرفة (2026)",
+        "new": "الطاقة الشمسية للشرفات: الإنتاج ومدة الاسترداد"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "تحديد الحجم والإنتاجية والاسترداد للطاقة الشمسية للشرفة حسب الدولة: حدود اللوح والعاكس، أمثلة إنتاجية من PVGIS، وأسعار مؤرَّخة.",
+        "new": "حجم الطاقة الشمسية للشرفات وإنتاجها واستردادها: أمثلة من PVGIS ودراسة طوكيو، وأسعار مجموعات قُرئت في 23 ديسمبر 2026، وأمثلة لألمانيا واليابان وكوريا."
+      },
+      {
+        "field": "ja.title",
+        "old": "バルコニーソーラーのサイジング・発電量・回収期間：国別に見る目安",
+        "new": "バルコニーソーラーの容量・発電量・回収期間を国別に解説"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー サイジング＆回収期間計算（2026年）",
+        "new": "バルコニーソーラーの発電量と回収期間を国別に解説"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "国別のバルコニーソーラーのサイジング・発電量・回収期間:パネルとインバーターの上限、PVGISに基づく発電量の例、日付付きの価格。",
+        "new": "バルコニーソーラーの容量・発電量・回収期間を整理。PVGISと東京都の調査による発電量、2026年12月23日に読み取ったキット価格、日本・ドイツ・韓国の試算例を掲載します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "阳台光伏的容量选择、发电量与回本周期：各国预期一览",
+        "new": "阳台光伏的容量、发电量与回本周期:各国对比"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏容量与回本计算器（2026）",
+        "new": "阳台光伏发电量与回本周期:各国数据对比与算例解读"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "按国家划分的阳台光伏容量、发电量与回本周期估算:面板与逆变器上限、基于PVGIS的发电量示例及标注日期的价格。",
+        "new": "阳台光伏的容量、发电量与回本周期:PVGIS和东京都研究的发电量数据、读取于2026年12月23日的套件价格,以及德国、日本、韩国的回本算例。"
+      },
+      {
+        "field": "fr.title",
+        "old": "Dimensionnement, rendement et amortissement du solaire de balcon : à quoi s\\'attendre selon le pays",
+        "new": "Panneau solaire de balcon : taille, rendement et amortissement par pays"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Calculateur d\\'amortissement solaire de balcon (2026)",
+        "new": "Panneau solaire de balcon : amortissement et rendement"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Dimensionnement, rendement et amortissement du solaire de balcon par pays : limites panneau et onduleur, exemples de rendement PVGIS et prix datés.",
+        "new": "Amortissement panneau solaire de balcon : rendements sourcés (PVGIS, Tokyo), prix de kits lus le 23 décembre 2026 et exemples (Allemagne, Japon)."
+      },
+      {
+        "field": "ko.title",
+        "old": "발코니 태양광 용량 산정, 발전량, 투자회수 기간: 국가별 예상치",
+        "new": "베란다 태양광의 용량·발전량·투자회수 기간: 국가별 비교"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "발코니 태양광 용량 및 투자회수 계산 (2026년)",
+        "new": "베란다 태양광 발전량과 투자회수 기간, 국가별 비교"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "국가별 발코니 태양광 용량 산정, 발전량, 투자회수 기간: 패널·인버터 한도, PVGIS 기반 발전량 예시, 날짜 표기 가격.",
+        "new": "베란다 태양광의 용량, 발전량, 투자회수 기간을 정리했습니다. PVGIS와 도쿄도 연구의 발전량, 2026년 12월 23일에 읽은 키트 가격, 한국·독일·일본 계산 예시를 담았습니다."
+      },
+      {
+        "field": "de.title",
+        "old": "Balkonkraftwerk: Dimensionierung, Ertrag und Amortisation im Länderüberblick",
+        "new": "Balkonkraftwerk: Größe, Ertrag und Amortisation je Land"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk-Rechner für Ertrag und Amortisation (2026)",
+        "new": "Balkonkraftwerk Amortisation, Ertrag und Größe (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Dimensionierung, Ertrag und Amortisation von Balkonkraftwerken nach Land: Modul- und Wechselrichtergrenzen, PVGIS-Ertragsbeispiele und datierte Kit-Preise.",
+        "new": "Balkonkraftwerk Größe, Ertrag, Amortisation: Ertragswerte aus PVGIS und Tokio-Studie, Kitpreise (gelesen am 23. Dezember 2026) und Beispiele für DE und JP."
+      }
+    ],
+    "reason": "Refresh: sourced yield, price and payback tables, new meta in 9 locales (FR amortissement terms first)",
+    "queries": [
+      "balkonkraftwerk amortisation",
+      "amortissement panneau solaire",
+      "amortissement panneaux solaires",
+      "panneau solaire amortissement"
+    ],
+    "baseline": {
+      "position": 10.1,
+      "impressions": 32,
+      "clicks": 1,
+      "ctr": 0.03125,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
