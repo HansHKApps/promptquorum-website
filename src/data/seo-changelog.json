@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -126869,6 +126869,266 @@
       "clicks": 0,
       "ctr": 0,
       "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "07999cdd-2e23-49a4-a44e-eac57d2fd800",
+    "slug": "/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.100Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "A system prompt sets AI behavior for the whole session; a user prompt drives one request. See the difference, API examples, and debug patterns.",
+        "new": "System prompt vs user prompt: one sets standing rules, the other drives each request. See the field names for OpenAI, Anthropic and Gemini, and the limits."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "system prompt vs user prompt",
+      "what is system prompt and user prompt",
+      "difference between system prompt and user prompt"
+    ],
+    "baseline": {
+      "position": 6.71,
+      "impressions": 4386,
+      "clicks": 25,
+      "ctr": 0.005699954400364797,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "0c045891-5830-4f89-b458-b3c506305579",
+    "slug": "/de/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.152Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "System Prompt vs User Prompt: Der Unterschied 2026",
+        "new": "Was ist ein System Prompt? Unterschied zum User Prompt"
+      },
+      {
+        "field": "metaDescription",
+        "old": "System Prompts legen das KI-Verhalten fest; User Prompts steuern jede Anfrage. Unterschied, Interaktion und Beispiele für GPT-6 und Claude erklärt.",
+        "new": "Was ist ein System Prompt? Er setzt feste Regeln für die Sitzung, der User Prompt steuert jede Anfrage. Mit API-Feldern von OpenAI, Anthropic und Gemini."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "system prompt",
+      "system prompt erklärung",
+      "was ist ein system prompt"
+    ],
+    "baseline": {
+      "position": 6.22,
+      "impressions": 459,
+      "clicks": 5,
+      "ctr": 0.010893246187363835,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ca246236-14f6-494d-b195-970baaf9031e",
+    "slug": "/es/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.202Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "¿Qué Es un System Prompt? Diferencias con User Prompt",
+        "new": "¿Qué es un System Prompt? Diferencias con User Prompt"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Un system prompt define cómo se comporta un modelo de IA en toda la sesión; el user prompt controla cada solicitud. Ejemplos y patrones de depuración.",
+        "new": "Qué es un system prompt y en qué se diferencia del user prompt: reglas fijas frente a la tarea de cada petición. Campos de OpenAI, Anthropic y Gemini."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "system prompt",
+      "que es un system prompt",
+      "partes de un system prompt en español"
+    ],
+    "baseline": {
+      "position": 6.41,
+      "impressions": 478,
+      "clicks": 4,
+      "ctr": 0.008368200836820083,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "7df0e1cd-904f-4f60-9abc-843e95c4a19f",
+    "slug": "/zh/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.252Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "系统提示词 vs 用户提示词：2026 区别",
+        "new": "系统提示词 vs 用户提示词：区别与字段名（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "系统提示词定义 AI 的行为。用户提示词处理每次请求。关键区别与 GPT-6 和 Claude 的示例。",
+        "new": "系统提示词设定整个会话的固定规则，用户提示词决定每次请求的任务。附 OpenAI、Anthropic 与 Gemini 的字段名对照及各自的局限。"
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "系统提示"
+    ],
+    "baseline": {
+      "position": 5.76,
+      "impressions": 154,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fdab36eb-63cc-4023-882f-b35ace31acad",
+    "slug": "/pt/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.302Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "System Prompt vs User Prompt: As Diferenças (2026)",
+        "new": "O que é um System Prompt? Diferença para o User Prompt"
+      },
+      {
+        "field": "metaDescription",
+        "old": "System prompt define o comportamento da IA durante toda a sessão; user prompt controla cada solicitação. Diferenças, exemplos de API e depuração.",
+        "new": "O que é um system prompt e como ele difere do user prompt: regras fixas versus a tarefa de cada requisição. Com os campos da OpenAI, Anthropic e Gemini."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "system prompt"
+    ],
+    "baseline": {
+      "position": 6.66,
+      "impressions": 116,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "89b6a3ba-92a1-4d77-9785-e88e18336556",
+    "slug": "/fr/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.352Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Prompt Système vs Prompt Utilisateur : Différences 2026",
+        "new": "Prompt système vs prompt utilisateur : les différences"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Les prompts système définissent le comportement IA. Les prompts utilisateur gèrent chaque requête. Différences clés et exemples pour GPT-6 et Claude.",
+        "new": "Qu'est-ce qu'un prompt système ? Il fixe les règles permanentes, le prompt utilisateur pilote chaque requête. Champs d'OpenAI, Anthropic et Gemini."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "system prompt",
+      "prompt system"
+    ],
+    "baseline": {
+      "position": 6.57,
+      "impressions": 453,
+      "clicks": 3,
+      "ctr": 0.006622516556291391,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "96f03e26-62f9-465e-8792-842a3643a832",
+    "slug": "/ja/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.402Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "システムプロンプトとユーザープロンプトの違いとは",
+        "new": "システムプロンプトとは？ユーザープロンプトとの違い"
+      },
+      {
+        "field": "metaDescription",
+        "old": "システムプロンプトはセッション全体のAI挙動を設定し、ユーザープロンプトは1回のリクエストを指定します。違いとAPI実例、設計の原則を解説します。",
+        "new": "システムプロンプトとは何か。セッション全体の固定ルールを定め、ユーザープロンプトは毎回の依頼を指示します。OpenAI・Anthropic・Geminiのフィールド名と限界も解説。"
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "システムプロンプトとは"
+    ],
+    "baseline": {
+      "position": 6.82,
+      "impressions": 39,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f46f99ed-1d6f-4ddf-b343-b3b405460988",
+    "slug": "/ar/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.453Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "⁨System Prompt⁩ مقابل ⁨User Prompt⁩: دور كل منهما",
+        "new": "ما هو System Prompt؟ الفرق بينه وبين User Prompt"
+      },
+      {
+        "field": "metaDescription",
+        "old": "يحدد system prompt سلوك الذكاء الاصطناعي طوال الجلسة، بينما يدير user prompt كل طلب. الفرق بين GPT وClaude وOllama مع أمثلة API.",
+        "new": "System Prompt يضع قواعد ثابتة للجلسة كلها، وUser Prompt يحدد مهمة كل طلب. تعرّف على حقول OpenAI وAnthropic وGemini وعلى حدود كل منهما."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "when to use system prompts vs user prompts"
+    ],
+    "baseline": {
+      "position": 6.98,
+      "impressions": 97,
+      "clicks": 2,
+      "ctr": 0.020618556701030927,
+      "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ee71f74f-4c7a-4086-b632-5dfe70872833",
+    "slug": "/ko/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference",
+    "date": "2026-12-23T01:00:05.503Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "시스템 프롬프트 vs 사용자 프롬프트: 하나는 세션 전체의 AI 동작을 제어하고, 하나는 각 턴을 이끕니다. API 예제 및 디버그 패턴 포함.",
+        "new": "시스템 프롬프트란 무엇인가: 세션 전체의 고정 규칙을 정하고, 사용자 프롬프트는 매 요청의 작업을 정합니다. OpenAI·Anthropic·Gemini 필드와 한계를 정리했습니다."
+      }
+    ],
+    "reason": "Batch-4 refresh: meta rewritten to the locale query set and current provider fields; page rewritten from primary sources",
+    "queries": [
+      "시스템 프롬프트",
+      "시스템프롬프트",
+      "시스템 프롬프트란"
+    ],
+    "baseline": {
+      "position": 3.7,
+      "impressions": 551,
+      "clicks": 24,
+      "ctr": 0.043557168784029036,
+      "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
   }
