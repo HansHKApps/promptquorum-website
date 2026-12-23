@@ -12,6 +12,7 @@ export const PE_SLUG_TO_KEY: Record<string, string> = {
   'beyond-text-how-to-prompt-with-images': 'prompt-with-images',
   'tokens-costs-limits-economics-of-ai-prompting': 'tokens-costs-limits',
   'system-prompt-vs-user-prompt-whats-the-difference': 'system-prompt-vs-user-prompt',
+  'how-to-write-a-system-prompt': 'how-to-write-a-system-prompt',
   'gpt-claude-or-gemini-how-to-pick-the-right-model': 'gpt-claude-gemini-which-model',
   'how-llms-actually-work': 'how-llms-actually-work',
   'prompt-injection-and-security': 'prompt-injection-and-security',
