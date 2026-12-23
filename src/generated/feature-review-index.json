@@ -2723,5 +2723,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "zeroclaw-review",
     "url": "/power-local-llm/zeroclaw-review"
+  },
+  "olares": {
+    "cluster": "power-local-llm",
+    "urlSlug": "olares-review",
+    "url": "/power-local-llm/olares-review"
   }
 }

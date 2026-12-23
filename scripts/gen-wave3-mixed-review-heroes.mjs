@@ -38,6 +38,20 @@ const APPS = {
       ko: ['ZeroClaw 리뷰: Rust AI 에이전트', ['Rust 실행 파일 하나', '30개 이상의 채팅 채널', 'Ollama 로컬 모델'], '무료'],
     },
   },
+  olares: {
+    version: '1.12.8', license: 'AGPL-3.0', platform: 'Linux · Docker Compose',
+    L: {
+      en: ['Olares Review: Personal Cloud OS for Local AI', ['Runs on your own Linux machine', 'Lares assistant and Router', 'Ollama, vLLM, llama.cpp engines'], 'Free'],
+      de: ['Olares Test: Personal-Cloud-OS für lokale KI', ['Läuft auf eigenem Linux-Rechner', 'Assistent Lares und Router', 'Engines: Ollama, vLLM, llama.cpp'], 'Kostenlos'],
+      es: ['Olares: nube personal con IA local', ['En tu propio equipo Linux', 'Asistente Lares y Router', 'Motores Ollama, vLLM, llama.cpp'], 'Gratis'],
+      fr: ['Olares : cloud personnel avec IA locale', ['Sur votre propre machine Linux', 'Assistant Lares et Router', 'Moteurs Ollama, vLLM, llama.cpp'], 'Gratuit'],
+      ja: ['Olares：個人クラウドOS', ['自分のLinuxマシンで稼働', 'アシスタントLaresとRouter', 'Ollama・vLLMなどに対応'], '無料'],
+      zh: ['Olares 评测：本地 AI 个人云系统', ['运行在自己的 Linux 机器', '助手 Lares 与 Router 网关', '支持 Ollama、vLLM 引擎'], '免费'],
+      pt: ['Olares: nuvem pessoal com IA local', ['Na sua própria máquina Linux', 'Assistente Lares e Router', 'Motores Ollama, vLLM, llama.cpp'], 'Grátis'],
+      ar: ['مراجعة Olares: سحابة شخصية بذكاء محلي', ['يعمل على جهاز Linux خاص بك', 'المساعد Lares وبوابة Router', 'نماذج محلية عبر Ollama'], 'مجاني'],
+      ko: ['Olares 리뷰: 로컬 AI 개인 클라우드', ['내 Linux 머신에서 실행', '어시스턴트 Lares와 Router', 'Ollama·vLLM 엔진 지원'], '무료'],
+    },
+  },
 }
 
 const app = process.env.APP

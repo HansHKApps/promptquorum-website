@@ -1149,6 +1149,7 @@ const HUB_THEMES: Array<{
       'openagent-review',
       'moltis-review',
       'zeroclaw-review',
+      'olares-review',
     ],
   },
   {

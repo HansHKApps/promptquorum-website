@@ -10,6 +10,7 @@
 
 export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'zeroclaw-review',
+  'olares-review',
   'moltis-review',
   'openagent-review',
   'cindy-review',
