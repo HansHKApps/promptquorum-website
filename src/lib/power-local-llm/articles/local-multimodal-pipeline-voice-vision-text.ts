@@ -59,20 +59,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Apple M5 Max 128 GB',
     ],
     leadAnswerBlock:
-      '**A local voice, vision and text pipeline needs about 10 GB of GPU memory with Qwen3-VL 8B as the single vision and text model, or about 16 GB with separate models, summing sizes read on 23 December 2026.** PromptQuorum did not measure this.',
+      '**Listed model sizes add up to about 10 GB with Qwen3-VL 8B as the single vision and text model, or about 16 GB or more with separate models (vendor-listed sizes read on 23 December 2026, before context memory).** PromptQuorum did not measure GPU memory.',
     quickAnswerTop: {
       en: {
         question: 'How do you build a local multimodal AI pipeline with voice, vision, and text in 2026?',
         answer:
-          'Combine four specialized models: whisper.cpp (voice → text), a vision-language model like Gemma 4 E4B or Qwen3-VL (image → text description), an Ollama LLM like Qwen3 8B (text → text reasoning), and Piper TTS (text → speech). A Python async orchestrator detects the input type and routes it to the right model, combining outputs into a coherent response. Summing the sizes listed by whisper.cpp and Ollama (read on 23 December 2026), separate models add up to about 16 GB; Qwen3-VL 8B as one model for images and text brings it to about 10 GB. PromptQuorum did not measure VRAM.',
+          'Combine four specialized models: whisper.cpp (voice → text), a vision-language model like Gemma 4 E4B or Qwen3-VL (image → text description), an Ollama LLM like Qwen3 8B (text → text reasoning), and Piper TTS (text → speech). A Python async orchestrator detects the input type and routes it to the right model, combining outputs into a coherent response. Summing the sizes listed by whisper.cpp and Ollama (read on 23 December 2026), separate models add up to about 16 GB or more (Ollama lists Gemma 4 E4B at 6.6–9.5 GB); Qwen3-VL 8B as one model for images and text brings it to about 10 GB. PromptQuorum did not measure VRAM.',
         bullets: [
           'Voice input: whisper.cpp (Metal on Mac, CUDA on NVIDIA) → text transcript.',
           'Image input: Gemma 4 E4B or Qwen3-VL 8B via Ollama → text description.',
           'Text reasoning: Ollama + Qwen3 8B → response text.',
           'Voice output: Piper TTS (CPU) → audio playback.',
-          'Hardware by listed sizes: a 12 GB GPU fits the single-vision-model setup (about 10 GB); separate models (about 16 GB) need a 24 GB GPU or an Apple Silicon Mac with enough unified memory.',
+          'Hardware by listed sizes: a 12 GB GPU fits the single-vision-model setup (about 10 GB); separate models (about 16 GB or more) need a 24 GB GPU or an Apple Silicon Mac with enough unified memory.',
           'Vision + LLM can share one Ollama instance (Qwen3-VL handles both).',
-          'Sum of listed sizes for separate models: about 16 GB (Whisper large 3.9 GB + Gemma 4 E4B 6.6 GB + Qwen3 8B 5.2 GB) before context memory; Piper runs on the CPU.',
+          'Sum of listed sizes for separate models: about 16 GB or more (Whisper large 3.9 GB + Gemma 4 E4B 6.6–9.5 GB + Qwen3 8B 5.2 GB) before context memory; Piper runs on the CPU.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -103,8 +103,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '**A local multimodal pipeline is four separate models orchestrated together — not a single model like GPT-5.5.** whisper.cpp handles voice, a VLM (Gemma 4 E4B or Qwen3-VL) handles images, an LLM handles text reasoning, and Piper handles speech output. The orchestrator routes inputs to the right model and combines outputs.',
-          '**Qwen3-VL 8B can serve as both the VLM and the text LLM.** It accepts text and images in one model, which reduces the summed model sizes from about 16 GB (separate models) to about 10 GB (Whisper large 3.9 GB + Qwen3-VL 8B 6.2 GB). Qwen\'s model card lists "Text Understanding on par with pure LLMs"; PromptQuorum did not compare it with Qwen3 8B.',
-          '**Hardware by listed sizes:** a 12 GB GPU (RTX 3060 or RTX 4070) fits the single-model setup; separate models (about 16 GB) need a 24 GB GPU such as an RTX 4090 or an Apple Silicon Mac with enough unified memory. Context memory comes on top.',
+          '**Qwen3-VL 8B can serve as both the VLM and the text LLM.** It accepts text and images in one model, which reduces the summed model sizes from about 16 GB or more (separate models) to about 10 GB (Whisper large 3.9 GB + Qwen3-VL 8B 6.2 GB). Qwen\'s model card lists "Text Understanding on par with pure LLMs"; PromptQuorum did not compare it with Qwen3 8B.',
+          '**Hardware by listed sizes:** a 12 GB GPU (RTX 3060 or RTX 4070) fits the single-model setup; separate models (about 16 GB or more) need a 24 GB GPU such as an RTX 4090 or an Apple Silicon Mac with enough unified memory. Context memory comes on top.',
           '**Five practical use cases justify the complexity:** voice-controlled document analysis, visual Q&A with voice interaction, meeting transcription combined with slide analysis, local screen-reader accessibility tools, and local security camera analysis.',
           '**Async orchestration can shorten the wait.** STT and vision can run in parallel when both audio and image inputs are available — the text LLM waits for both, then generates a combined response.',
           '**Streaming LLM output to TTS can reduce perceived latency.** Start generating audio from the first completed sentence while the LLM is still writing the rest of the response.',
@@ -116,14 +116,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'quick-facts',
         title: 'Quick Facts',
         items: [
-          '**Summed sizes, separate models (approximate):** about 16 GB — Whisper large 3.9 GB (whisper.cpp README memory table) + Gemma 4 E4B 6.6 GB + Qwen3 8B 5.2 GB (Ollama download sizes, read on 23 December 2026), before context memory. Piper runs on the CPU. PromptQuorum did not measure VRAM.',
+          '**Summed sizes, separate models (approximate):** about 16 GB or more — Whisper large 3.9 GB (whisper.cpp README memory table) + Gemma 4 E4B 6.6–9.5 GB (the range Ollama lists for the gemma4:e4b tag; at 9.5 GB the sum is about 19 GB) + Qwen3 8B 5.2 GB (Ollama download sizes, read on 23 December 2026), before context memory. Piper runs on the CPU. PromptQuorum did not measure VRAM.',
           '**Simplified stack (approximate):** about 10 GB — Whisper large 3.9 GB + Qwen3-VL 8B 6.2 GB (about 7 GB with Whisper small at 0.85 GB). One vision model handles both image understanding and text reasoning.',
           '**Voice latency (rough estimate, not measured by PromptQuorum; Whisper small, RTX 4070):** ~200–500 ms STT, 500–1500 ms LLM first token.',
           '**Image processing latency (rough estimate; Gemma 4 E4B, RTX 4070):** ~2–5 seconds per image depending on resolution and prompt.',
           '**No real-time video:** the VLMs in this guide process still images, not continuous video streams. For video, extract frames at 1 FPS and process each (the Gemma 4 model card describes video input as sequences of frames).',
           '**Same Ollama instance for VLM + LLM:** Ollama can serve Qwen3-VL as both the vision model and the text model, saving VRAM.',
           '**Native audio is possible with some models:** the Gemma 4 E4B model card (Hugging Face) lists text, image and audio input, while Ollama\'s library lists text and image input for the gemma4 tags (read on 23 December 2026). PromptQuorum did not test audio input, so this guide keeps whisper.cpp for speech.',
-          '**Licences (read on 23 December 2026; other components named in this guide have their own licences):** whisper.cpp MIT (GitHub), Gemma 4 E4B Apache 2.0 (Hugging Face model card), Qwen3 8B and Qwen3-VL 8B Apache 2.0 (Hugging Face model cards), Piper GPL-3.0. The original rhasspy/piper repository is archived on GitHub; development continues in OHF-Voice/piper1-gpl (latest release v1.9.2, published 15 December 2026), also GPL-3.0 — check that licence, and each Piper voice\'s own licence, before shipping Piper in a closed-source product.',
+          '**Licences (read on 23 December 2026; other components named in this guide have their own licences):** whisper.cpp MIT (GitHub), Gemma 4 E4B Apache 2.0 (Hugging Face model card), Qwen3 8B and Qwen3-VL 8B Apache 2.0 (Hugging Face model cards), Piper GPL-3.0. The original rhasspy/piper repository (MIT licence) is archived on GitHub; development continues in OHF-Voice/piper1-gpl (latest release v1.9.2, published 15 December 2026), which is GPL-3.0 — check that licence, and each Piper voice\'s own licence, before shipping Piper in a closed-source product.',
         ],
       },
       whatIsMultimodal: {
@@ -176,55 +176,56 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'component-stack',
         title: 'The Component Stack',
         content:
-          'Full stack with VRAM requirements and role of each component.',
+          'Full stack with listed model sizes and the role of each component.',
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'By the sizes read on 23 December 2026, the separate-model stack adds up to about 16 GB: Whisper large (3.9 GB) + Gemma 4 E4B (6.6 GB) + Qwen3 8B (5.2 GB); Piper TTS runs on the CPU.',
+            text: 'By the sizes read on 23 December 2026, the separate-model stack adds up to about 16 GB or more: Whisper large (3.9 GB) + Gemma 4 E4B (6.6–9.5 GB) + Qwen3 8B (5.2 GB); Piper TTS runs on the CPU.',
           },
           {
             type: 'plain-terms',
             text: 'You can cut the summed size to about 10 GB by using Qwen3-VL 8B (6.2 GB) as both the vision model and the text model — it handles photos and conversation in one model, while Whisper still does voice and Piper still does speech output.',
           },
         ],
-        columns: ['Layer', 'Tool', 'Model', 'VRAM', 'Role'],
+        columns: ['Layer', 'Tool', 'Model', 'Listed size', 'Role'],
         rows: [
           {
             'Layer': 'STT',
             'Tool': 'whisper.cpp',
             'Model': 'Whisper large-v3',
-            'VRAM': '3.9 GB',
+            'Listed size': '3.9 GB',
             'Role': 'Voice → text transcript',
           },
           {
             'Layer': 'Vision',
             'Tool': 'Ollama',
             'Model': 'Gemma 4 E4B',
-            'VRAM': '6.6 GB',
+            'Listed size': '6.6–9.5 GB',
             'Role': 'Image → text description',
           },
           {
             'Layer': 'Reasoning',
             'Tool': 'Ollama',
             'Model': 'Qwen3 8B Q4',
-            'VRAM': '5.2 GB',
+            'Listed size': '5.2 GB',
             'Role': 'Text → text response',
           },
           {
             'Layer': 'TTS',
             'Tool': 'Piper',
             'Model': 'en_US-lessac-medium',
-            'VRAM': 'CPU only',
+            'Listed size': 'CPU only',
             'Role': 'Text → voice output',
           },
           {
             'Layer': 'Total (separate models)',
             'Tool': '',
             'Model': '',
-            'VRAM': '~16 GB',
+            'Listed size': '~16 GB or more',
             'Role': 'Full pipeline',
           },
         ],
+        note: 'Sizes come from the whisper.cpp README memory table and the Ollama library download sizes, read on 23 December 2026. They are vendor-listed sizes added up, not measured VRAM; PromptQuorum did not measure VRAM. The Gemma 4 E4B range (6.6–9.5 GB) is the range Ollama lists for the gemma4:e4b tag; the total uses the 6.6 GB build as its low end.',
         callouts: [
           {
             type: 'tip',
@@ -244,13 +245,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Five hardware configurations, ordered by capability and memory. The "Can Run" column applies the model sizes read on 23 December 2026 (see Quick Facts); PromptQuorum did not test these configurations.',
         columns: ['Tier', 'GPU', 'RAM', 'Can Run'],
         rows: [
-          { 'Tier': 'Entry', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', 'Can Run': 'Whisper small + Qwen3-VL 8B as one model (about 7 GB by listed sizes)' },
-          { 'Tier': 'Mid', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', 'Can Run': 'Whisper large + Qwen3-VL 8B (about 10 GB); separate Gemma 4 E4B + Qwen3 8B (about 16 GB) only by swapping models in and out' },
-          { 'Tier': 'High', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', 'Can Run': 'Separate stack (about 16 GB), or Gemma 4 12B (7.7–8.0 GB download) + Qwen3 8B + Whisper large' },
-          { 'Tier': 'Apple Mid', 'GPU': 'M5 Pro', 'RAM': '48 GB unified', 'Can Run': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (about 15 GB by listed sizes); macOS and other apps use memory too' },
-          { 'Tier': 'Apple High', 'GPU': 'M5 Max', 'RAM': '128 GB unified', 'Can Run': 'Whisper large + Gemma 4 31B (19–20 GB download) + Qwen3 8B, with memory to spare by listed sizes' },
+          { 'Tier': 'Entry', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', 'Can Run': 'Whisper small + Qwen3-VL 8B (about 7 GB)' },
+          { 'Tier': 'Mid', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', 'Can Run': 'Whisper large + Qwen3-VL 8B (about 10 GB)' },
+          { 'Tier': 'High', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', 'Can Run': 'Separate stack (about 16 GB or more)' },
+          { 'Tier': 'Apple Mid', 'GPU': 'M5 Pro', 'RAM': '48 GB unified', 'Can Run': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (about 15 GB)' },
+          { 'Tier': 'Apple High', 'GPU': 'M5 Max', 'RAM': '128 GB unified', 'Can Run': 'Whisper large + Gemma 4 31B + Qwen3 8B' },
         ],
-        note: 'Sizes come from the whisper.cpp README memory table and the Ollama library download sizes (read on 23 December 2026); they are not measured VRAM, and context memory, the operating system and other apps come on top. Apple lists the M5 Pro with 24, 48 or 64 GB and the M5 Max with up to 128 GB of unified memory (apple.com MacBook Pro specifications, read on 23 December 2026).',
+        note: 'Sizes come from the whisper.cpp README memory table and the Ollama library download sizes (read on 23 December 2026); they are not measured VRAM, and context memory, the operating system and other apps come on top. At the Mid tier, separate models (Gemma 4 E4B + Qwen3 8B, about 16 GB or more) fit only by swapping models in and out; at High, Gemma 4 12B (7.7–8.0 GB download) + Qwen3 8B + Whisper large is an alternative; at Apple Mid, macOS and other apps use memory too; at Apple High, Gemma 4 31B is a 19–20 GB download, with memory to spare by listed sizes. Apple lists the M5 Pro with 24, 48 or 64 GB and the M5 Max with up to 128 GB of unified memory (apple.com MacBook Pro specifications, read on 23 December 2026).',
         callouts: [
           {
             type: 'tip',
@@ -275,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-2',
         title: 'Use Case 2: Visual Q&A Assistant',
         content:
-          '**Point a camera at an object or scene, ask a question verbally, and receive a spoken answer.** This use case is the closest local equivalent to Google Lens with voice interaction.',
+          '**Point a camera at an object or scene, ask a question verbally, and receive a spoken answer.** This use case works like Google Lens with voice interaction, but runs on your own hardware.',
         items: [
           '**Applications:** Warehouse inventory (photograph a shelf, ask "How many units of SKU-4429 are present?"), field inspection (photograph machinery damage and ask what is visible; an AI answer is not a safety assessment, so have a qualified person decide whether it is safe to operate), accessibility (describe objects for visually impaired users).',
           '**Implementation:** Capture a camera frame (OpenCV `cv2.VideoCapture(0).read()`), save as JPEG, pass to VLM alongside the Whisper transcript.',
@@ -287,9 +288,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-3',
         title: 'Use Case 3: Meeting Transcription + Slide Analysis',
         content:
-          '**Run Whisper continuously during a meeting to build a transcript, while periodically capturing slide screenshots for VLM analysis. At the end, combine transcript + slide content for a local summary and action items — with no cloud service involved.**',
+          '**Run Whisper continuously during a meeting to build a transcript, while periodically capturing slide screenshots for VLM analysis. At the end, combine transcript + slide content for a local summary and action items — when no component uses a cloud service.**',
         items: [
-          '**STT:** Run faster-whisper in streaming mode during the meeting. Accumulate segments into a transcript buffer.',
+          '**STT:** Run faster-whisper on audio chunks you collect yourself during the meeting; its transcribe function returns segments as a generator. Accumulate segments into a transcript buffer.',
           '**Vision:** Every time a new slide appears (detect via screen capture diff), capture a screenshot and pass to Gemma 4 E4B for description.',
           '**Combination:** At end of meeting (or on-demand), pass transcript + slide descriptions to Qwen3 8B: "Summarize this meeting and list action items. Here is the transcript: [...]. Here are the slide contents: [...]."',
           '**Output:** Voice-read summary (Piper TTS) + text file saved locally.',
@@ -300,7 +301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'use-case-4',
         title: 'Use Case 4: Local Accessibility Tool',
         content:
-          '**A local multimodal pipeline can serve as a screen reader and voice-controlled UI assistant for users with visual or motor impairments — running offline without privacy concerns of cloud accessibility services.**',
+          '**A local multimodal pipeline can serve as a screen reader and voice-controlled UI assistant for users with visual or motor impairments — running offline, so screen content is not sent to a cloud accessibility service as long as no component calls out.**',
         items: [
           '**Screen reader:** capture a screenshot every 2 seconds → Gemma 4 E4B describes what is on screen → Piper reads it aloud. Add voice commands (Whisper) to control what to describe next.',
           '**Voice navigation:** Whisper transcribes voice commands → LLM interprets intent → execute keyboard/mouse actions via pyautogui. No internet required.',
@@ -323,17 +324,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**VLM choice:** Moondream 2 (1.7 GB download on Ollama) for light frame descriptions, or Gemma 4 E4B (6.6 GB download) for richer scene descriptions; PromptQuorum did not measure per-frame speed.',
           '**Hardware note:** Apple lists the Mac mini with M6 at 4 W idle and 70 W maximum power consumption (Apple Support, read on 23 December 2026); PromptQuorum has not measured the draw of this stack.',
         ],
+        callouts: [
+          { type: 'warning', text: 'This is general information, not legal advice. Rules on recording people, cameras and voice or biometric data differ by country (for example GDPR in the EU, BIPA in Illinois, APPI in Japan, PIPL in China, PIPA in Korea); check your local recording and privacy rules and ask a qualified lawyer or your data protection officer. Do not use the vision model to identify named individuals from faces or voices without a lawful basis (GDPR Art. 9 covers biometric data processed to identify a person uniquely).' },
+        ],
       },
       orchestrator: {
         id: 'orchestrator',
         title: 'Building the Python Orchestrator',
         content:
-          'An async Python orchestrator routes inputs to the right model and combines outputs. Using asyncio allows STT and vision processing to run in parallel. The commands follow the whisper.cpp and Piper documentation read on 23 December 2026; PromptQuorum did not run this script as part of this review.',
+          'An async Python orchestrator routes inputs to the right model and combines outputs. Using asyncio allows STT and vision processing to run in parallel. The commands follow the whisper.cpp and Piper documentation read on 23 December 2026; PromptQuorum did not run this script as part of this review. The script deletes each temporary recording and each Piper audio file after use; add your own retention rules if you log transcripts. The loop records the microphone continuously in 5-second windows: tell people nearby before you run it.',
         codeBlock: `#!/usr/bin/env python3
 """Local multimodal orchestrator: voice + vision + text."""
 
 import asyncio
 import base64
+import os
 import re
 import subprocess
 import sys
@@ -353,12 +358,13 @@ PIPER_VOICE = "en_US-lessac-medium"  # python3 -m piper_tts.download_voices en_U
 SAMPLE_RATE = 16000
 
 async def transcribe_audio(audio: np.ndarray) -> str:
-    """Convert audio array to text using whisper.cpp."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
+    """Convert audio array to text using whisper.cpp (the temporary clip is deleted afterwards)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "clip.wav")
+        sf.write(wav_path, audio, SAMPLE_RATE)
         loop = asyncio.get_event_loop()
         result = await loop.run_in_executor(None, lambda: subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", f.name,
+            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", wav_path,
              "--no-timestamps", "--no-prints"],
             capture_output=True, text=True
         ))
@@ -410,15 +416,16 @@ def clean_for_speech(text: str) -> str:
 
 async def speak(text: str) -> None:
     """Convert text to speech using the Piper CLI (loads the voice on every call)."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "answer.wav")
         await asyncio.get_event_loop().run_in_executor(None, lambda: subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name,
+            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", wav_path,
              "--", clean_for_speech(text)],
             check=True
         ))
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
+        data, sr = sf.read(wav_path)  # read into memory; the folder is deleted on exit
+    sd.play(data, sr)
+    sd.wait()
 
 async def process_query(audio: np.ndarray, image_path: str | None = None) -> None:
     """Process a multimodal query: transcribe audio and optionally describe image in parallel."""
@@ -512,7 +519,7 @@ if __name__ == "__main__":
           },
           {
             q: 'What is the minimum GPU VRAM for the full multimodal stack?',
-            a: 'Summing the sizes read on 23 December 2026, a shared-VRAM setup (all models loaded at once) with Whisper large (3.9 GB), Gemma 4 E4B (6.6 GB) and Qwen3 8B (5.2 GB) comes to about 16 GB before context memory. With Qwen3-VL 8B (6.2 GB) replacing both the VLM and the text LLM, Whisper large plus Qwen3-VL 8B is about 10 GB, and about 7 GB with Whisper small. On a 12 GB GPU (RTX 4070) that fits the combined approach; the separate-model stack needs a 24 GB GPU or model swapping. On an 8 GB GPU, use a smaller model or a more aggressive quantization and swap models in and out between vision and text queries. PromptQuorum did not measure VRAM.',
+            a: 'Summing the sizes read on 23 December 2026, a shared-VRAM setup (all models loaded at once) with Whisper large (3.9 GB), Gemma 4 E4B (6.6–9.5 GB) and Qwen3 8B (5.2 GB) comes to about 16 GB or more before context memory (about 19 GB with the 9.5 GB variant). With Qwen3-VL 8B (6.2 GB) replacing both the VLM and the text LLM, Whisper large plus Qwen3-VL 8B is about 10 GB, and about 7 GB with Whisper small. On a 12 GB GPU (RTX 4070) that fits the combined approach; the separate-model stack needs a 24 GB GPU or model swapping. On an 8 GB GPU, use a smaller model or a more aggressive quantization and swap models in and out between vision and text queries. PromptQuorum did not measure VRAM.',
           },
           {
             q: 'Can the multimodal pipeline process PDFs?',
@@ -520,7 +527,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Is the local multimodal pipeline GDPR compliant for medical or legal use?',
-            a: 'A local multimodal pipeline that generates zero network traffic during operation reduces data-transfer risk, but GDPR/HIPAA compliance depends on lawful basis, DPIA, retention policy, and breach procedures—not just data location. To assess compliance: run Wireshark during operation to confirm zero outbound packets from the pipeline process. Log storage is critical — if your orchestrator stores conversation history or image files, those stores are subject to strict retention and access-control requirements. Use ephemeral in-memory storage or encrypted local storage with documented retention policies. For medical/legal use, consult your legal and compliance teams.',
+            a: 'A local multimodal pipeline that generates zero network traffic during operation reduces data-transfer risk, but GDPR/HIPAA compliance depends on lawful basis, DPIA, retention policy, and breach procedures—not just data location. To assess compliance: run Wireshark during operation to confirm zero outbound packets from the pipeline process. Log storage is critical — if your orchestrator stores conversation history or image files, those stores are subject to strict retention and access-control requirements. Use ephemeral in-memory storage or encrypted local storage with documented retention policies. For medical/legal use, consult your legal and compliance teams. This is general information, not legal advice; check the recording and privacy rules of your country.',
           },
           {
             q: 'Can I add web search to the multimodal pipeline?',
@@ -549,13 +556,13 @@ if __name__ == "__main__":
         title: 'Sources',
         items: [
           '[whisper.cpp on GitHub](https://github.com/ggml-org/whisper.cpp) — STT component source, MIT licence and memory table (read on 23 December 2026).',
-          '[faster-whisper on GitHub](https://github.com/SYSTRAN/faster-whisper) — Python STT alternative with built-in VAD for streaming.',
+          '[faster-whisper on GitHub](https://github.com/SYSTRAN/faster-whisper) — Python STT alternative with a Silero VAD filter that skips audio without speech (read on 23 December 2026).',
           '[Gemma 4 in the Ollama library](https://ollama.com/library/gemma4) — download sizes and context windows (read on 23 December 2026).',
           '[Gemma 4 E4B model card on Hugging Face](https://huggingface.co/google/gemma-4-E4B-it) — licence, parameters and input types.',
           '[Qwen3-VL in the Ollama library](https://ollama.com/library/qwen3-vl) and [Qwen3-VL 8B model card](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) — sizes, licence and OCR languages.',
           '[Qwen3 in the Ollama library](https://ollama.com/library/qwen3) and [Qwen3 8B model card](https://huggingface.co/Qwen/Qwen3-8B) — size, licence and thinking mode.',
           '[Ollama documentation](https://docs.ollama.com/faq) — keep_alive and unloading models; [thinking mode](https://docs.ollama.com/capabilities/thinking).',
-          '[Piper TTS (piper1-gpl) on GitHub](https://github.com/OHF-Voice/piper1-gpl) — TTS component, [command-line interface](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [HTTP server](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) and [voice list](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md).',
+          '[Piper TTS (piper1-gpl) on GitHub](https://github.com/OHF-Voice/piper1-gpl) — TTS component, [command-line interface](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [HTTP server](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) and [voice list](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md); the archived original [rhasspy/piper](https://github.com/rhasspy/piper) carries an MIT licence (read on 23 December 2026).',
           '[Coqui TTS on GitHub](https://github.com/coqui-ai/TTS) — Alternative TTS with voice cloning support.',
           '[OpenAI API pricing](https://developers.openai.com/api/docs/pricing) — GPT-5.5 and realtime model list prices (read on 23 December 2026).',
           '[Apple Support: Mac mini power consumption](https://support.apple.com/en-us/103253) and [MacBook Pro specifications](https://www.apple.com/macbook-pro/specs/) — idle and maximum power, memory options.',
@@ -600,7 +607,7 @@ if __name__ == "__main__":
     twitterDescription:
       'Lokale multimodale KI 2026: eine GPT-4V-ähnliche Alternative auf eigener Hardware. Whisper STT + Gemma 4 / Qwen3-VL Vision + Ollama LLM + Piper TTS, mit Modellgrößen, Hardware-Stufen und Python-Code.',
     leadAnswerBlock:
-      '**Eine lokale Pipeline aus Sprache, Bild und Text braucht etwa 10 GB Speicher mit Qwen3-VL 8B allein oder etwa 16 GB mit getrennten Modellen (summierte Größen, gelesen am 23. Dezember 2026).** PromptQuorum hat das nicht gemessen.',
+      '**Gelistete Modellgrößen summieren sich auf etwa 10 GB mit Qwen3-VL 8B allein, mit getrennten Modellen auf etwa 16 GB oder mehr (Herstellerangaben, gelesen am 23. Dezember 2026).** PromptQuorum hat das nicht gemessen.',
     readTime: '18 Min. Lesezeit',
     educationalLevel: 'Advanced',
     sections: {
@@ -609,8 +616,8 @@ if __name__ == "__main__":
         isTldr: true,
         items: [
           '**Eine lokale multimodale Pipeline besteht aus vier getrennten, gemeinsam orchestrierten Modellen — nicht aus einem Einzelmodell wie GPT-5.5.** whisper.cpp verarbeitet Sprache, ein VLM (Gemma 4 E4B oder Qwen3-VL) Bilder, ein LLM das Textreasoning und Piper die Sprachausgabe. Der Orchestrator leitet Eingaben an das richtige Modell weiter und führt die Ausgaben zusammen.',
-          '**Qwen3-VL 8B kann VLM und Text-LLM zugleich sein.** Es nimmt Text und Bilder in einem Modell entgegen und senkt die summierten Modellgrößen von etwa 16 GB (getrennte Modelle) auf etwa 10 GB (Whisper large 3,9 GB + Qwen3-VL 8B 6,2 GB). Laut Modellkarte von Qwen gilt „Text Understanding on par with pure LLMs“; PromptQuorum hat es nicht mit Qwen3 8B verglichen.',
-          '**Hardware nach den angegebenen Größen:** Eine 12-GB-GPU (RTX 3060 oder RTX 4070) passt zum Ein-Modell-Aufbau; getrennte Modelle (etwa 16 GB) brauchen eine 24-GB-GPU wie die RTX 4090 oder einen Apple-Silicon-Mac mit ausreichend Unified Memory. Der Kontextspeicher kommt hinzu.',
+          '**Qwen3-VL 8B kann VLM und Text-LLM zugleich sein.** Es nimmt Text und Bilder in einem Modell entgegen und senkt die summierten Modellgrößen von etwa 16 GB oder mehr (getrennte Modelle) auf etwa 10 GB (Whisper large 3,9 GB + Qwen3-VL 8B 6,2 GB). Laut Modellkarte von Qwen gilt „Text Understanding on par with pure LLMs“; PromptQuorum hat es nicht mit Qwen3 8B verglichen.',
+          '**Hardware nach den angegebenen Größen:** Eine 12-GB-GPU (RTX 3060 oder RTX 4070) passt zum Ein-Modell-Aufbau; getrennte Modelle (etwa 16 GB oder mehr) brauchen eine 24-GB-GPU wie die RTX 4090 oder einen Apple-Silicon-Mac mit ausreichend Unified Memory. Der Kontextspeicher kommt hinzu.',
           '**Fünf praktische Anwendungsfälle rechtfertigen den Aufwand:** sprachgesteuerte Dokumentenanalyse, visuelle Fragen und Antworten mit Spracheingabe, Meeting-Transkription mit Folienanalyse, lokale Screenreader-Werkzeuge zur Barrierefreiheit und lokale Analyse von Überwachungskameras.',
           '**Asynchrone Orchestrierung kann die Wartezeit verkürzen.** STT und Bildanalyse laufen parallel, wenn Audio und Bild vorliegen — das Text-LLM wartet auf beide und erzeugt dann eine gemeinsame Antwort.',
           '**Das Streaming der LLM-Ausgabe an TTS kann die wahrgenommene Wartezeit verkürzen.** Die Audioausgabe beginnt mit dem ersten fertigen Satz, während das LLM den Rest noch schreibt.',
@@ -622,14 +629,14 @@ if __name__ == "__main__":
         id: 'quick-facts',
         title: 'Kurzfakten',
         items: [
-          '**Summierte Größen, getrennte Modelle (ungefähr):** etwa 16 GB — Whisper large 3,9 GB (Speichertabelle in der whisper.cpp-README) + Gemma 4 E4B 6,6 GB + Qwen3 8B 5,2 GB (Download-Größen der Ollama-Bibliothek, gelesen am 23. Dezember 2026), ohne Kontextspeicher. Piper läuft auf der CPU. PromptQuorum hat den VRAM nicht gemessen.',
+          '**Summierte Größen, getrennte Modelle (ungefähr):** etwa 16 GB oder mehr — Whisper large 3,9 GB (Speichertabelle in der whisper.cpp-README) + Gemma 4 E4B 6,6–9,5 GB (Spanne, die Ollama für den Tag gemma4:e4b listet; mit 9,5 GB liegt die Summe bei etwa 19 GB) + Qwen3 8B 5,2 GB (Download-Größen der Ollama-Bibliothek, gelesen am 23. Dezember 2026), ohne Kontextspeicher. Piper läuft auf der CPU. PromptQuorum hat den VRAM nicht gemessen.',
           '**Vereinfachter Stack (ungefähr):** etwa 10 GB — Whisper large 3,9 GB + Qwen3-VL 8B 6,2 GB (etwa 7 GB mit Whisper small bei 0,85 GB). Ein Vision-Modell übernimmt Bildverständnis und Textreasoning.',
           '**Sprach-Latenz (grobe Schätzung, nicht von PromptQuorum gemessen; Whisper small, RTX 4070):** ~200–500 ms STT, 500–1.500 ms bis zum ersten LLM-Token.',
           '**Latenz der Bildverarbeitung (grobe Schätzung; Gemma 4 E4B, RTX 4070):** ~2–5 Sekunden pro Bild, je nach Auflösung und Prompt.',
           '**Kein Echtzeit-Video:** Die VLMs in diesem Leitfaden verarbeiten Einzelbilder, keine fortlaufenden Videostreams. Für Video extrahieren Sie Frames mit 1 FPS und verarbeiten jeden einzeln (die Modellkarte von Gemma 4 beschreibt Video-Eingabe als Frame-Folgen).',
           '**Dieselbe Ollama-Instanz für VLM + LLM:** Ollama kann Qwen3-VL als Vision- und als Textmodell bereitstellen und so Speicher sparen.',
           '**Native Audio-Eingabe ist bei manchen Modellen möglich:** Die Modellkarte von Gemma 4 E4B (Hugging Face) nennt Text-, Bild- und Audio-Eingabe, die Ollama-Bibliothek nennt für die gemma4-Tags Text- und Bild-Eingabe (gelesen am 23. Dezember 2026). PromptQuorum hat die Audio-Eingabe nicht getestet, daher bleibt whisper.cpp in diesem Leitfaden für die Sprache zuständig.',
-          '**Lizenzen (gelesen am 23. Dezember 2026; weitere in diesem Leitfaden genannte Komponenten haben eigene Lizenzen):** whisper.cpp MIT (GitHub), Gemma 4 E4B Apache 2.0 (Modellkarte auf Hugging Face), Qwen3 8B und Qwen3-VL 8B Apache 2.0 (Modellkarten auf Hugging Face), Piper GPL-3.0. Das ursprüngliche Repository rhasspy/piper ist auf GitHub archiviert; die Entwicklung läuft in OHF-Voice/piper1-gpl weiter (neueste Version v1.9.2, veröffentlicht am 15. Dezember 2026), ebenfalls GPL-3.0 — prüfen Sie diese Lizenz und die Lizenz jeder Piper-Stimme, bevor Sie Piper in einem Closed-Source-Produkt ausliefern.',
+          '**Lizenzen (gelesen am 23. Dezember 2026; weitere in diesem Leitfaden genannte Komponenten haben eigene Lizenzen):** whisper.cpp MIT (GitHub), Gemma 4 E4B Apache 2.0 (Modellkarte auf Hugging Face), Qwen3 8B und Qwen3-VL 8B Apache 2.0 (Modellkarten auf Hugging Face), Piper GPL-3.0. Das ursprüngliche Repository rhasspy/piper (MIT-Lizenz) ist auf GitHub archiviert; die Entwicklung läuft in OHF-Voice/piper1-gpl weiter (neueste Version v1.9.2, veröffentlicht am 15. Dezember 2026), das unter GPL-3.0 steht — prüfen Sie diese Lizenz und die Lizenz jeder Piper-Stimme, bevor Sie Piper in einem Closed-Source-Produkt ausliefern.',
         ],
       },
       whatIsMultimodal: {
@@ -675,19 +682,20 @@ if __name__ == "__main__":
       componentStack: {
         id: 'component-stack',
         title: 'Der Component-Stack',
-        content: 'Vollständiger Stack mit Speicherbedarf und der Rolle jeder Komponente.',
+        content: 'Vollständiger Stack mit gelisteten Modellgrößen und der Rolle jeder Komponente.',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Nach den am 23. Dezember 2026 gelesenen Größen summiert sich der Stack mit getrennten Modellen auf etwa 16 GB: Whisper large (3,9 GB) + Gemma 4 E4B (6,6 GB) + Qwen3 8B (5,2 GB); Piper TTS läuft auf der CPU.' },
+          { type: 'one-sentence', text: 'Nach den am 23. Dezember 2026 gelesenen Größen summiert sich der Stack mit getrennten Modellen auf etwa 16 GB oder mehr: Whisper large (3,9 GB) + Gemma 4 E4B (6,6–9,5 GB) + Qwen3 8B (5,2 GB); Piper TTS läuft auf der CPU.' },
           { type: 'plain-terms', text: 'Die summierte Größe sinkt auf etwa 10 GB, wenn Sie Qwen3-VL 8B (6,2 GB) als Vision- und Textmodell zugleich nutzen — es verarbeitet Fotos und Unterhaltung in einem Modell, während Whisper weiter die Sprache und Piper die Sprachausgabe übernimmt.' },
         ],
-        columns: ['Schicht', 'Tool', 'Modell', 'VRAM', 'Rolle'],
+        columns: ['Schicht', 'Tool', 'Modell', 'Gelistete Größe', 'Rolle'],
         rows: [
-          { 'Schicht': 'STT', 'Tool': 'whisper.cpp', 'Modell': 'Whisper large-v3', 'VRAM': '3,9 GB', 'Rolle': 'Sprache → Texttranskript' },
-          { 'Schicht': 'Vision', 'Tool': 'Ollama', 'Modell': 'Gemma 4 E4B', 'VRAM': '6,6 GB', 'Rolle': 'Bild → Textbeschreibung' },
-          { 'Schicht': 'Reasoning', 'Tool': 'Ollama', 'Modell': 'Qwen3 8B Q4', 'VRAM': '5,2 GB', 'Rolle': 'Text → Textantwort' },
-          { 'Schicht': 'TTS', 'Tool': 'Piper', 'Modell': 'en_US-lessac-medium', 'VRAM': 'Nur CPU', 'Rolle': 'Text → Sprachausgabe' },
-          { 'Schicht': 'Gesamt (getrennte Modelle)', 'Tool': '', 'Modell': '', 'VRAM': '~16 GB', 'Rolle': 'Vollständige Pipeline' },
+          { 'Schicht': 'STT', 'Tool': 'whisper.cpp', 'Modell': 'Whisper large-v3', 'Gelistete Größe': '3,9 GB', 'Rolle': 'Sprache → Texttranskript' },
+          { 'Schicht': 'Vision', 'Tool': 'Ollama', 'Modell': 'Gemma 4 E4B', 'Gelistete Größe': '6,6–9,5 GB', 'Rolle': 'Bild → Textbeschreibung' },
+          { 'Schicht': 'Reasoning', 'Tool': 'Ollama', 'Modell': 'Qwen3 8B Q4', 'Gelistete Größe': '5,2 GB', 'Rolle': 'Text → Textantwort' },
+          { 'Schicht': 'TTS', 'Tool': 'Piper', 'Modell': 'en_US-lessac-medium', 'Gelistete Größe': 'Nur CPU', 'Rolle': 'Text → Sprachausgabe' },
+          { 'Schicht': 'Gesamt (getrennte Modelle)', 'Tool': '', 'Modell': '', 'Gelistete Größe': '~16 GB oder mehr', 'Rolle': 'Vollständige Pipeline' },
         ],
+        note: 'Größen aus der Speichertabelle der whisper.cpp-README und den Download-Größen der Ollama-Bibliothek, gelesen am 23. Dezember 2026. Es sind vom Hersteller gelistete Größen, die addiert wurden, kein gemessener VRAM; PromptQuorum hat den VRAM nicht gemessen. Die Spanne für Gemma 4 E4B (6,6–9,5 GB) ist die Spanne, die Ollama für den Tag gemma4:e4b listet; die Gesamtsumme nutzt den 6,6-GB-Build als untere Grenze.',
         callouts: [
           { type: 'tip', text: 'Nutzen Sie Qwen3-VL 8B statt getrenntem Gemma 4 E4B + Qwen3 8B, um die summierte Größe auf etwa 10 GB zu senken. Qwen3-VL übernimmt Bildbeschreibung und Textreasoning in einem Modell, ein separates VLM entfällt.' },
           { type: 'tip', text: 'Alternatives VLM: [Qwen3-VL 8B](/de/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB Download bei Ollama) — laut Modellkarte von Qwen mit OCR für 32 Sprachen; vergleichen Sie es mit Gemma 4 E4B an Ihren eigenen Dokumenten. Einen Versuch wert bei chinesischen, japanischen oder koreanischen Dokumenten.' },
@@ -700,13 +708,13 @@ if __name__ == "__main__":
         content: 'Fünf Hardware-Konfigurationen, nach Leistungsfähigkeit und Speicher geordnet. Die Spalte „Kann ausführen“ wendet die am 23. Dezember 2026 gelesenen Modellgrößen an (siehe Kurzfakten); PromptQuorum hat diese Konfigurationen nicht getestet.',
         columns: ['Stufe', 'GPU', 'RAM', 'Kann ausführen'],
         rows: [
-          { 'Stufe': 'Einsteiger', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', 'Kann ausführen': 'Whisper small + Qwen3-VL 8B als ein Modell (etwa 7 GB nach angegebenen Größen)' },
-          { 'Stufe': 'Mittel', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', 'Kann ausführen': 'Whisper large + Qwen3-VL 8B (etwa 10 GB); getrennte Modelle Gemma 4 E4B + Qwen3 8B (etwa 16 GB) nur durch Ein- und Auslagern' },
-          { 'Stufe': 'Hoch', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', 'Kann ausführen': 'Getrennter Stack (etwa 16 GB) oder Gemma 4 12B (7,7–8,0 GB Download) + Qwen3 8B + Whisper large' },
-          { 'Stufe': 'Apple Mittel', 'GPU': 'M5 Pro', 'RAM': '48 GB Unified', 'Kann ausführen': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (etwa 15 GB nach angegebenen Größen); macOS und andere Apps brauchen ebenfalls Speicher' },
-          { 'Stufe': 'Apple Hoch', 'GPU': 'M5 Max', 'RAM': '128 GB Unified', 'Kann ausführen': 'Whisper large + Gemma 4 31B (19–20 GB Download) + Qwen3 8B, nach angegebenen Größen mit reichlich Reserve' },
+          { 'Stufe': 'Einsteiger', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', 'Kann ausführen': 'Whisper small + Qwen3-VL 8B (etwa 7 GB)' },
+          { 'Stufe': 'Mittel', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', 'Kann ausführen': 'Whisper large + Qwen3-VL 8B (etwa 10 GB)' },
+          { 'Stufe': 'Hoch', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', 'Kann ausführen': 'Getrennter Stack (etwa 16 GB oder mehr)' },
+          { 'Stufe': 'Apple Mittel', 'GPU': 'M5 Pro', 'RAM': '48 GB Unified', 'Kann ausführen': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (etwa 15 GB)' },
+          { 'Stufe': 'Apple Hoch', 'GPU': 'M5 Max', 'RAM': '128 GB Unified', 'Kann ausführen': 'Whisper large + Gemma 4 31B + Qwen3 8B' },
         ],
-        note: 'Die Größen stammen aus der Speichertabelle der whisper.cpp-README und den Download-Größen der Ollama-Bibliothek (gelesen am 23. Dezember 2026); sie sind kein gemessener VRAM, und Kontextspeicher, Betriebssystem und andere Apps kommen hinzu. Apple nennt den M5 Pro mit 24, 48 oder 64 GB und den M5 Max mit bis zu 128 GB Unified Memory (apple.com, MacBook-Pro-Spezifikationen, gelesen am 23. Dezember 2026).',
+        note: 'Die Größen stammen aus der Speichertabelle der whisper.cpp-README und den Download-Größen der Ollama-Bibliothek (gelesen am 23. Dezember 2026); sie sind kein gemessener VRAM, und Kontextspeicher, Betriebssystem und andere Apps kommen hinzu. Auf der Stufe „Mittel“ passen getrennte Modelle (Gemma 4 E4B + Qwen3 8B, etwa 16 GB oder mehr) nur durch Ein- und Auslagern; auf „Hoch“ passen alternativ Gemma 4 12B (7,7–8,0 GB Download) + Qwen3 8B + Whisper large; bei „Apple Mittel“ brauchen macOS und andere Apps ebenfalls Speicher; bei „Apple Hoch“ liegt Gemma 4 31B bei 19–20 GB Download, nach den angegebenen Größen mit reichlich Reserve. Apple nennt den M5 Pro mit 24, 48 oder 64 GB und den M5 Max mit bis zu 128 GB Unified Memory (apple.com, MacBook-Pro-Spezifikationen, gelesen am 23. Dezember 2026).',
         callouts: [
           { type: 'tip', text: 'Ein M5 Max mit 128 GB Unified Memory hat nach den angegebenen Größen Platz für Whisper large (3,9 GB), Gemma 4 31B (19–20 GB Download) und Piper gleichzeitig; PromptQuorum hat das nicht getestet.' },
         ],
@@ -737,9 +745,9 @@ if __name__ == "__main__":
       useCase3: {
         id: 'use-case-3',
         title: 'Use Case 3: Meeting-Transkription + Folienanalyse',
-        content: '**Führen Sie Whisper kontinuierlich während eines Meetings aus, um ein Transkript zu erstellen, während periodisch Folien-Screenshots für die VLM-Analyse aufgenommen werden. Am Ende werden Transkript + Folieninhalt für eine lokale Zusammenfassung kombiniert — ohne Cloud-Dienst.**',
+        content: '**Führen Sie Whisper kontinuierlich während eines Meetings aus, um ein Transkript zu erstellen, während periodisch Folien-Screenshots für die VLM-Analyse aufgenommen werden. Am Ende werden Transkript + Folieninhalt für eine lokale Zusammenfassung kombiniert — sofern keine Komponente einen Cloud-Dienst nutzt.**',
         items: [
-          '**STT:** Führen Sie faster-whisper während des Meetings im Streaming-Modus aus und sammeln Sie die Segmente in einem Transkriptpuffer.',
+          '**STT:** Führen Sie faster-whisper auf Audio-Abschnitten aus, die Sie während des Meetings selbst sammeln; die Funktion transcribe liefert die Segmente als Generator. Sammeln Sie die Segmente in einem Transkriptpuffer.',
           '**Vision:** Sobald eine neue Folie erscheint (per Bildschirmaufnahme-Differenz erkannt), nehmen Sie einen Screenshot auf und übergeben ihn zur Beschreibung an Gemma 4 E4B.',
           '**Kombination:** Am Ende des Meetings (oder auf Abruf) übergeben Sie Transkript + Folienbeschreibungen an Qwen3 8B: „Fasse dieses Meeting zusammen und nenne die Aufgaben. Hier ist das Transkript: [...]. Hier sind die Folieninhalte: [...].“',
           '**Ausgabe:** vorgelesene Zusammenfassung (Piper TTS) + lokal gespeicherte Textdatei.',
@@ -749,7 +757,7 @@ if __name__ == "__main__":
       useCase4: {
         id: 'use-case-4',
         title: 'Use Case 4: Lokales Zugänglichkeitstool',
-        content: '**Eine lokale multimodale Pipeline kann als Screenreader und sprachgesteuerter UI-Assistent für Benutzer mit Seh- oder Motorikbeeinträchtigungen dienen — offline ohne Datenschutzbedenken bei Cloud-Zugänglichkeitsdiensten.**',
+        content: '**Eine lokale multimodale Pipeline kann als Screenreader und sprachgesteuerter UI-Assistent für Benutzer mit Seh- oder Motorikbeeinträchtigungen dienen — offline, sodass Bildschirminhalte nicht an einen Cloud-Zugänglichkeitsdienst gehen, solange keine Komponente nach außen verbindet.**',
         items: [
           '**Screenreader:** alle 2 Sekunden einen Screenshot aufnehmen → Gemma 4 E4B beschreibt den Bildschirminhalt → Piper liest ihn vor. Mit Sprachbefehlen (Whisper) steuern Sie, was als Nächstes beschrieben wird.',
           '**Sprachnavigation:** Whisper transkribiert Sprachbefehle → das LLM erkennt die Absicht → Tastatur- und Mausaktionen per pyautogui ausführen. Kein Internet erforderlich.',
@@ -771,16 +779,20 @@ if __name__ == "__main__":
           '**VLM-Wahl:** Moondream 2 (1,7 GB Download bei Ollama) für leichte Bildbeschreibungen oder Gemma 4 E4B (6,6 GB Download) für ausführlichere Szenenbeschreibungen; PromptQuorum hat die Geschwindigkeit pro Bild nicht gemessen.',
           '**Hardware-Hinweis:** Apple nennt für den Mac mini mit M6 4 W im Leerlauf und 70 W maximale Leistungsaufnahme (Apple Support, gelesen am 23. Dezember 2026); PromptQuorum hat die Leistungsaufnahme dieses Stacks nicht gemessen.',
         ],
+        callouts: [
+          { type: 'warning', text: 'Dies sind allgemeine Informationen, keine Rechtsberatung. Regeln zur Aufnahme von Personen, zu Kameras sowie zu Stimm- oder biometrischen Daten unterscheiden sich je nach Land (zum Beispiel DSGVO in der EU, BIPA in Illinois, APPI in Japan, PIPL in China, PIPA in Südkorea); prüfen Sie die Aufnahme- und Datenschutzregeln vor Ort und fragen Sie eine Rechtsanwältin, einen Rechtsanwalt oder Ihre Datenschutzbeauftragte bzw. Ihren Datenschutzbeauftragten. Nutzen Sie das Vision-Modell nicht, um namentlich benannte Personen anhand von Gesicht oder Stimme zu identifizieren, wenn keine Rechtsgrundlage besteht (Art. 9 DSGVO erfasst biometrische Daten, die verarbeitet werden, um eine Person eindeutig zu identifizieren).' },
+        ],
       },
       orchestrator: {
         id: 'orchestrator',
         title: 'Den Python-Orchestrator aufbauen',
-        content: 'Ein asynchroner Python-Orchestrator leitet Eingaben an das richtige Modell weiter und führt die Ausgaben zusammen. Mit asyncio laufen STT und Bildverarbeitung parallel. Die Befehle folgen der Dokumentation von whisper.cpp und Piper, gelesen am 23. Dezember 2026; PromptQuorum hat dieses Skript im Rahmen dieser Rezension nicht ausgeführt.',
+        content: 'Ein asynchroner Python-Orchestrator leitet Eingaben an das richtige Modell weiter und führt die Ausgaben zusammen. Mit asyncio laufen STT und Bildverarbeitung parallel. Die Befehle folgen der Dokumentation von whisper.cpp und Piper, gelesen am 23. Dezember 2026; PromptQuorum hat dieses Skript im Rahmen dieser Rezension nicht ausgeführt. Das Skript löscht jede temporäre Aufnahme und jede Piper-Audiodatei nach der Nutzung; ergänzen Sie eigene Aufbewahrungsregeln, falls Sie Transkripte protokollieren. Die Schleife nimmt das Mikrofon fortlaufend in 5-Sekunden-Fenstern auf: Informieren Sie Anwesende, bevor Sie sie starten.',
         codeBlock: `#!/usr/bin/env python3
 """Local multimodal orchestrator: voice + vision + text."""
 
 import asyncio
 import base64
+import os
 import re
 import subprocess
 import sys
@@ -800,12 +812,13 @@ PIPER_VOICE = "en_US-lessac-medium"  # python3 -m piper_tts.download_voices en_U
 SAMPLE_RATE = 16000
 
 async def transcribe_audio(audio: np.ndarray) -> str:
-    """Convert audio array to text using whisper.cpp."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
+    """Convert audio array to text using whisper.cpp (the temporary clip is deleted afterwards)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "clip.wav")
+        sf.write(wav_path, audio, SAMPLE_RATE)
         loop = asyncio.get_event_loop()
         result = await loop.run_in_executor(None, lambda: subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", f.name,
+            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", wav_path,
              "--no-timestamps", "--no-prints"],
             capture_output=True, text=True
         ))
@@ -857,15 +870,16 @@ def clean_for_speech(text: str) -> str:
 
 async def speak(text: str) -> None:
     """Convert text to speech using the Piper CLI (loads the voice on every call)."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "answer.wav")
         await asyncio.get_event_loop().run_in_executor(None, lambda: subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name,
+            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", wav_path,
              "--", clean_for_speech(text)],
             check=True
         ))
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
+        data, sr = sf.read(wav_path)  # read into memory; the folder is deleted on exit
+    sd.play(data, sr)
+    sd.wait()
 
 async def process_query(audio: np.ndarray, image_path: str | None = None) -> None:
     """Process a multimodal query: transcribe audio and optionally describe image in parallel."""
@@ -954,7 +968,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Wie viel GPU-VRAM braucht der vollständige multimodale Stack mindestens?',
-            a: 'Summiert man die am 23. Dezember 2026 gelesenen Größen, kommt ein Aufbau mit gemeinsamem VRAM (alle Modelle gleichzeitig geladen) aus Whisper large (3,9 GB), Gemma 4 E4B (6,6 GB) und Qwen3 8B (5,2 GB) auf etwa 16 GB ohne Kontextspeicher. Ersetzt Qwen3-VL 8B (6,2 GB) VLM und Text-LLM, sind Whisper large plus Qwen3-VL 8B etwa 10 GB, mit Whisper small etwa 7 GB. Auf einer 12-GB-GPU (RTX 4070) passt der kombinierte Ansatz; der Stack mit getrennten Modellen braucht eine 24-GB-GPU oder das Auslagern von Modellen. Auf einer 8-GB-GPU nutzen Sie ein kleineres Modell oder stärkere Quantisierung und wechseln zwischen Bild- und Textanfragen die Modelle. PromptQuorum hat den VRAM nicht gemessen.',
+            a: 'Summiert man die am 23. Dezember 2026 gelesenen Größen, kommt ein Aufbau mit gemeinsamem VRAM (alle Modelle gleichzeitig geladen) aus Whisper large (3,9 GB), Gemma 4 E4B (6,6–9,5 GB) und Qwen3 8B (5,2 GB) auf etwa 16 GB oder mehr ohne Kontextspeicher (mit der 9,5-GB-Variante etwa 19 GB). Ersetzt Qwen3-VL 8B (6,2 GB) VLM und Text-LLM, sind Whisper large plus Qwen3-VL 8B etwa 10 GB, mit Whisper small etwa 7 GB. Auf einer 12-GB-GPU (RTX 4070) passt der kombinierte Ansatz; der Stack mit getrennten Modellen braucht eine 24-GB-GPU oder das Auslagern von Modellen. Auf einer 8-GB-GPU nutzen Sie ein kleineres Modell oder stärkere Quantisierung und wechseln zwischen Bild- und Textanfragen die Modelle. PromptQuorum hat den VRAM nicht gemessen.',
           },
           {
             q: 'Kann die multimodale Pipeline PDFs verarbeiten?',
@@ -962,7 +976,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Ist die lokale multimodale Pipeline DSGVO-konform für medizinische oder rechtliche Nutzung?',
-            a: 'Eine lokale multimodale Pipeline ohne Netzwerkverkehr im Betrieb senkt das Risiko bei der Datenübermittlung, ob sie DSGVO-konform ist, hängt jedoch von Rechtsgrundlage, Datenschutz-Folgenabschätzung, Aufbewahrungsfristen und Verfahren bei Datenpannen ab – nicht nur vom Speicherort. Prüfen Sie mit Wireshark, dass der Pipeline-Prozess keine ausgehenden Pakete sendet. Speichert Ihr Orchestrator Gesprächsverläufe oder Bilddateien, unterliegen diese Speicher strengen Aufbewahrungs- und Zugriffsanforderungen; nutzen Sie flüchtigen Arbeitsspeicher oder verschlüsselten lokalen Speicher mit dokumentierten Fristen. Für medizinische oder rechtliche Nutzung ziehen Sie Ihre Rechts- und Compliance-Abteilung hinzu.',
+            a: 'Eine lokale multimodale Pipeline ohne Netzwerkverkehr im Betrieb senkt das Risiko bei der Datenübermittlung, ob sie DSGVO-konform ist, hängt jedoch von Rechtsgrundlage, Datenschutz-Folgenabschätzung, Aufbewahrungsfristen und Verfahren bei Datenpannen ab – nicht nur vom Speicherort. Prüfen Sie mit Wireshark, dass der Pipeline-Prozess keine ausgehenden Pakete sendet. Speichert Ihr Orchestrator Gesprächsverläufe oder Bilddateien, unterliegen diese Speicher strengen Aufbewahrungs- und Zugriffsanforderungen; nutzen Sie flüchtigen Arbeitsspeicher oder verschlüsselten lokalen Speicher mit dokumentierten Fristen. Für medizinische oder rechtliche Nutzung ziehen Sie Ihre Rechts- und Compliance-Abteilung hinzu. Dies sind allgemeine Informationen und keine Rechtsberatung; prüfen Sie die Aufnahme- und Datenschutzregeln Ihres Landes.',
           },
           {
             q: 'Kann ich der multimodalen Pipeline eine Websuche hinzufügen?',
@@ -991,13 +1005,13 @@ if __name__ == "__main__":
         title: 'Quellen',
         items: [
           '[whisper.cpp auf GitHub](https://github.com/ggml-org/whisper.cpp) — Quelle der STT-Komponente, MIT-Lizenz und Speichertabelle (gelesen am 23. Dezember 2026).',
-          '[faster-whisper auf GitHub](https://github.com/SYSTRAN/faster-whisper) — Python-STT-Alternative mit eingebauter VAD für Streaming.',
+          '[faster-whisper auf GitHub](https://github.com/SYSTRAN/faster-whisper) — Python-STT-Alternative mit einem Silero-VAD-Filter, der Abschnitte ohne Sprache überspringt (gelesen am 23. Dezember 2026).',
           '[Gemma 4 in der Ollama-Bibliothek](https://ollama.com/library/gemma4) — Download-Größen und Kontextfenster (gelesen am 23. Dezember 2026).',
           '[Modellkarte Gemma 4 E4B auf Hugging Face](https://huggingface.co/google/gemma-4-E4B-it) — Lizenz, Parameter und Eingabetypen.',
           '[Qwen3-VL in der Ollama-Bibliothek](https://ollama.com/library/qwen3-vl) und [Modellkarte Qwen3-VL 8B](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) — Größen, Lizenz und OCR-Sprachen.',
           '[Qwen3 in der Ollama-Bibliothek](https://ollama.com/library/qwen3) und [Modellkarte Qwen3 8B](https://huggingface.co/Qwen/Qwen3-8B) — Größe, Lizenz und Denkmodus.',
           '[Ollama-Dokumentation](https://docs.ollama.com/faq) — keep_alive und Entladen von Modellen; [Denkmodus](https://docs.ollama.com/capabilities/thinking).',
-          '[Piper TTS (piper1-gpl) auf GitHub](https://github.com/OHF-Voice/piper1-gpl) — TTS-Komponente, [Kommandozeile](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [HTTP-Server](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) und [Stimmenliste](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md).',
+          '[Piper TTS (piper1-gpl) auf GitHub](https://github.com/OHF-Voice/piper1-gpl) — TTS-Komponente, [Kommandozeile](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [HTTP-Server](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) und [Stimmenliste](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md); das archivierte Original [rhasspy/piper](https://github.com/rhasspy/piper) steht unter MIT-Lizenz (gelesen am 23. Dezember 2026).',
           '[Coqui TTS auf GitHub](https://github.com/coqui-ai/TTS) — alternative TTS mit Unterstützung für Stimmklonen.',
           '[OpenAI API-Preise](https://developers.openai.com/api/docs/pricing) — Listenpreise für GPT-5.5 und Realtime-Modelle (gelesen am 23. Dezember 2026).',
           '[Apple Support: Leistungsaufnahme des Mac mini](https://support.apple.com/de-de/103253) und [MacBook-Pro-Spezifikationen](https://www.apple.com/de/macbook-pro/specs/) — Leerlauf- und Höchstleistung, Speicheroptionen.',
@@ -1042,7 +1056,7 @@ if __name__ == "__main__":
     twitterDescription:
       'IA multimodale locale en 2026 : une alternative de type GPT-4V sur votre propre matériel. Whisper STT + vision Gemma 4 / Qwen3-VL + LLM Ollama + Piper TTS, avec tailles de modèles, niveaux de matériel et code Python.',
     leadAnswerBlock:
-      '**Un pipeline local voix, vision et texte demande environ 10 Go de mémoire GPU avec Qwen3-VL 8B comme modèle unique image et texte, ou environ 16 Go avec des modèles séparés (tailles additionnées, lues le 23 décembre 2026).** PromptQuorum ne l\'a pas mesuré.',
+      '**Les tailles de modèles listées s\'additionnent à environ 10 Go avec Qwen3-VL 8B comme modèle unique image et texte, ou à environ 16 Go ou plus avec des modèles séparés (tailles des éditeurs lues le 23 décembre 2026, sans contexte).** PromptQuorum n\'a pas mesuré la mémoire GPU.',
     readTime: '16 min de lecture',
     educationalLevel: 'Advanced',
     sections: {
@@ -1051,8 +1065,8 @@ if __name__ == "__main__":
         isTldr: true,
         items: [
           '**Un pipeline multimodal local réunit quatre modèles distincts orchestrés ensemble — pas un modèle unique comme GPT-5.5.** whisper.cpp gère la voix, un VLM (Gemma 4 E4B ou Qwen3-VL) les images, un LLM le raisonnement textuel et Piper la sortie vocale. L\'orchestrateur dirige les entrées vers le bon modèle et combine les sorties.',
-          '**Qwen3-VL 8B peut être à la fois le VLM et le LLM textuel.** Il accepte texte et images dans un seul modèle, ce qui ramène les tailles de modèles additionnées d\'environ 16 Go (modèles séparés) à environ 10 Go (Whisper large 3,9 Go + Qwen3-VL 8B 6,2 Go). La fiche du modèle de Qwen indique « Text Understanding on par with pure LLMs » ; PromptQuorum ne l\'a pas comparé à Qwen3 8B.',
-          '**Matériel d\'après les tailles indiquées :** un GPU de 12 Go (RTX 3060 ou RTX 4070) convient à la configuration à modèle unique ; des modèles séparés (environ 16 Go) demandent un GPU de 24 Go comme la RTX 4090 ou un Mac Apple Silicon avec assez de mémoire unifiée. La mémoire de contexte s\'y ajoute.',
+          '**Qwen3-VL 8B peut être à la fois le VLM et le LLM textuel.** Il accepte texte et images dans un seul modèle, ce qui ramène les tailles de modèles additionnées d\'environ 16 Go ou plus (modèles séparés) à environ 10 Go (Whisper large 3,9 Go + Qwen3-VL 8B 6,2 Go). La fiche du modèle de Qwen indique « Text Understanding on par with pure LLMs » ; PromptQuorum ne l\'a pas comparé à Qwen3 8B.',
+          '**Matériel d\'après les tailles indiquées :** un GPU de 12 Go (RTX 3060 ou RTX 4070) convient à la configuration à modèle unique ; des modèles séparés (environ 16 Go ou plus) demandent un GPU de 24 Go comme la RTX 4090 ou un Mac Apple Silicon avec assez de mémoire unifiée. La mémoire de contexte s\'y ajoute.',
           '**Cinq cas d\'usage pratiques justifient la complexité :** analyse de documents par commande vocale, questions-réponses visuelles avec interaction vocale, transcription de réunions avec analyse des diapositives, outils locaux de lecture d\'écran pour l\'accessibilité et analyse locale de caméras de surveillance.',
           '**L\'orchestration asynchrone peut raccourcir l\'attente.** STT et vision peuvent tourner en parallèle quand l\'audio et l\'image sont disponibles — le LLM textuel attend les deux, puis génère une réponse combinée.',
           '**Diffuser la sortie du LLM vers le TTS peut réduire l\'attente perçue.** L\'audio démarre dès la première phrase terminée, pendant que le LLM écrit encore la suite.',
@@ -1064,14 +1078,14 @@ if __name__ == "__main__":
         id: 'quick-facts',
         title: 'Faits rapides',
         items: [
-          '**Tailles additionnées, modèles séparés (approximatif) :** environ 16 Go — Whisper large 3,9 Go (tableau de mémoire du README de whisper.cpp) + Gemma 4 E4B 6,6 Go + Qwen3 8B 5,2 Go (tailles de téléchargement de la bibliothèque Ollama, lues le 23 décembre 2026), hors mémoire de contexte. Piper tourne sur le CPU. PromptQuorum n\'a pas mesuré la VRAM.',
+          '**Tailles additionnées, modèles séparés (approximatif) :** environ 16 Go ou plus — Whisper large 3,9 Go (tableau de mémoire du README de whisper.cpp) + Gemma 4 E4B 6,6–9,5 Go (fourchette indiquée par Ollama pour le tag gemma4:e4b ; avec 9,5 Go, la somme atteint environ 19 Go) + Qwen3 8B 5,2 Go (tailles de téléchargement de la bibliothèque Ollama, lues le 23 décembre 2026), hors mémoire de contexte. Piper tourne sur le CPU. PromptQuorum n\'a pas mesuré la VRAM.',
           '**Pile simplifiée (approximatif) :** environ 10 Go — Whisper large 3,9 Go + Qwen3-VL 8B 6,2 Go (environ 7 Go avec Whisper small à 0,85 Go). Un seul modèle de vision gère la compréhension d\'images et le raisonnement textuel.',
           '**Latence vocale (estimation approximative, non mesurée par PromptQuorum ; Whisper small, RTX 4070) :** ~200–500 ms de STT, 500–1 500 ms jusqu\'au premier jeton du LLM.',
           '**Latence du traitement d\'image (estimation approximative ; Gemma 4 E4B, RTX 4070) :** ~2–5 secondes par image selon la résolution et le prompt.',
           '**Pas de vidéo en temps réel :** les VLM de ce guide traitent des images fixes, pas des flux vidéo continus. Pour la vidéo, extrayez des images à 1 FPS et traitez chacune (la fiche du modèle Gemma 4 décrit l\'entrée vidéo comme des séquences d\'images).',
           '**Même instance Ollama pour VLM + LLM :** Ollama peut servir Qwen3-VL comme modèle de vision et comme modèle textuel, ce qui économise de la mémoire.',
           '**L\'audio natif est possible avec certains modèles :** la fiche de Gemma 4 E4B (Hugging Face) indique des entrées texte, image et audio, tandis que la bibliothèque d\'Ollama indique des entrées texte et image pour les tags gemma4 (lu le 23 décembre 2026). PromptQuorum n\'a pas testé l\'entrée audio ; ce guide garde donc whisper.cpp pour la parole.',
-          '**Licences (lues le 23 décembre 2026 ; les autres composants cités dans ce guide ont leurs propres licences) :** whisper.cpp MIT (GitHub), Gemma 4 E4B Apache 2.0 (fiche Hugging Face), Qwen3 8B et Qwen3-VL 8B Apache 2.0 (fiches Hugging Face), Piper GPL-3.0. Le dépôt d\'origine rhasspy/piper est archivé sur GitHub ; le développement continue dans OHF-Voice/piper1-gpl (dernière version v1.9.2, publiée le 15 décembre 2026), également sous GPL-3.0 — vérifiez cette licence, ainsi que celle de chaque voix Piper, avant d\'intégrer Piper à un produit propriétaire.',
+          '**Licences (lues le 23 décembre 2026 ; les autres composants cités dans ce guide ont leurs propres licences) :** whisper.cpp MIT (GitHub), Gemma 4 E4B Apache 2.0 (fiche Hugging Face), Qwen3 8B et Qwen3-VL 8B Apache 2.0 (fiches Hugging Face), Piper GPL-3.0. Le dépôt d\'origine rhasspy/piper (licence MIT) est archivé sur GitHub ; le développement continue dans OHF-Voice/piper1-gpl (dernière version v1.9.2, publiée le 15 décembre 2026), qui est sous GPL-3.0 — vérifiez cette licence, ainsi que celle de chaque voix Piper, avant d\'intégrer Piper à un produit propriétaire.',
         ],
       },
       whatIsMultimodal: {
@@ -1117,19 +1131,20 @@ if __name__ == "__main__":
       componentStack: {
         id: 'component-stack',
         title: 'Le stack de composants',
-        content: 'Pile complète avec la mémoire nécessaire et le rôle de chaque composant.',
+        content: 'Pile complète avec les tailles de modèles listées et le rôle de chaque composant.',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'D\'après les tailles lues le 23 décembre 2026, la pile à modèles séparés s\'additionne à environ 16 Go : Whisper large (3,9 Go) + Gemma 4 E4B (6,6 Go) + Qwen3 8B (5,2 Go) ; Piper TTS tourne sur le CPU.' },
+          { type: 'one-sentence', text: 'D\'après les tailles lues le 23 décembre 2026, la pile à modèles séparés s\'additionne à environ 16 Go ou plus : Whisper large (3,9 Go) + Gemma 4 E4B (6,6–9,5 Go) + Qwen3 8B (5,2 Go) ; Piper TTS tourne sur le CPU.' },
           { type: 'plain-terms', text: 'Vous pouvez ramener la taille additionnée à environ 10 Go en utilisant Qwen3-VL 8B (6,2 Go) comme modèle de vision et de texte à la fois — il gère photos et conversation dans un seul modèle, tandis que Whisper traite toujours la voix et Piper la sortie vocale.' },
         ],
-        columns: ['Couche', 'Outil', 'Modèle', 'VRAM', 'Rôle'],
+        columns: ['Couche', 'Outil', 'Modèle', 'Taille listée', 'Rôle'],
         rows: [
-          { 'Couche': 'STT', 'Outil': 'whisper.cpp', 'Modèle': 'Whisper large-v3', 'VRAM': '3,9 Go', 'Rôle': 'Voix → transcription texte' },
-          { 'Couche': 'Vision', 'Outil': 'Ollama', 'Modèle': 'Gemma 4 E4B', 'VRAM': '6,6 Go', 'Rôle': 'Image → description texte' },
-          { 'Couche': 'Raisonnement', 'Outil': 'Ollama', 'Modèle': 'Qwen3 8B Q4', 'VRAM': '5,2 Go', 'Rôle': 'Texte → réponse texte' },
-          { 'Couche': 'TTS', 'Outil': 'Piper', 'Modèle': 'en_US-lessac-medium', 'VRAM': 'CPU uniquement', 'Rôle': 'Texte → sortie vocale' },
-          { 'Couche': 'Total (modèles séparés)', 'Outil': '', 'Modèle': '', 'VRAM': '~16 Go', 'Rôle': 'Pipeline complet' },
+          { 'Couche': 'STT', 'Outil': 'whisper.cpp', 'Modèle': 'Whisper large-v3', 'Taille listée': '3,9 Go', 'Rôle': 'Voix → transcription texte' },
+          { 'Couche': 'Vision', 'Outil': 'Ollama', 'Modèle': 'Gemma 4 E4B', 'Taille listée': '6,6–9,5 Go', 'Rôle': 'Image → description texte' },
+          { 'Couche': 'Raisonnement', 'Outil': 'Ollama', 'Modèle': 'Qwen3 8B Q4', 'Taille listée': '5,2 Go', 'Rôle': 'Texte → réponse texte' },
+          { 'Couche': 'TTS', 'Outil': 'Piper', 'Modèle': 'en_US-lessac-medium', 'Taille listée': 'CPU uniquement', 'Rôle': 'Texte → sortie vocale' },
+          { 'Couche': 'Total (modèles séparés)', 'Outil': '', 'Modèle': '', 'Taille listée': '~16 Go ou plus', 'Rôle': 'Pipeline complet' },
         ],
+        note: 'Tailles tirées du tableau de mémoire du README de whisper.cpp et des tailles de téléchargement de la bibliothèque Ollama, lues le 23 décembre 2026. Ce sont des tailles indiquées par les éditeurs et additionnées, pas de la VRAM mesurée ; PromptQuorum n\'a pas mesuré la VRAM. La fourchette de Gemma 4 E4B (6,6–9,5 Go) est celle qu\'Ollama indique pour le tag gemma4:e4b ; le total prend le build de 6,6 Go comme borne basse.',
         callouts: [
           { type: 'tip', text: 'Utilisez Qwen3-VL 8B à la place de Gemma 4 E4B + Qwen3 8B séparés pour ramener la taille additionnée à environ 10 Go. Qwen3-VL gère la description d\'images et le raisonnement textuel dans un seul modèle, sans VLM distinct.' },
           { type: 'tip', text: 'VLM alternatif : [Qwen3-VL 8B](/fr/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 Go à télécharger sur Ollama) — la fiche de Qwen indique l\'OCR pour 32 langues ; comparez-le à Gemma 4 E4B sur vos propres documents. À essayer si vous traitez des documents en chinois, japonais ou coréen.' },
@@ -1142,13 +1157,13 @@ if __name__ == "__main__":
         content: 'Cinq configurations matérielles, classées par capacité et mémoire. La colonne « Peut exécuter » applique les tailles de modèles lues le 23 décembre 2026 (voir Faits rapides) ; PromptQuorum n\'a pas testé ces configurations.',
         columns: ['Niveau', 'GPU', 'RAM', 'Peut exécuter'],
         rows: [
-          { 'Niveau': 'Entrée de gamme', 'GPU': 'RTX 3060 12 Go', 'RAM': '16 Go', 'Peut exécuter': 'Whisper small + Qwen3-VL 8B en un seul modèle (environ 7 Go d\'après les tailles indiquées)' },
-          { 'Niveau': 'Milieu de gamme', 'GPU': 'RTX 4070 12 Go', 'RAM': '32 Go', 'Peut exécuter': 'Whisper large + Qwen3-VL 8B (environ 10 Go) ; Gemma 4 E4B + Qwen3 8B séparés (environ 16 Go) seulement en échangeant les modèles' },
-          { 'Niveau': 'Haut de gamme', 'GPU': 'RTX 4090 24 Go', 'RAM': '64 Go', 'Peut exécuter': 'Pile séparée (environ 16 Go), ou Gemma 4 12B (7,7–8,0 Go à télécharger) + Qwen3 8B + Whisper large' },
-          { 'Niveau': 'Apple milieu', 'GPU': 'M5 Pro', 'RAM': '48 Go unifiés', 'Peut exécuter': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (environ 15 Go d\'après les tailles indiquées) ; macOS et les autres applications utilisent aussi de la mémoire' },
-          { 'Niveau': 'Apple haut', 'GPU': 'M5 Max', 'RAM': '128 Go unifiés', 'Peut exécuter': 'Whisper large + Gemma 4 31B (19–20 Go à télécharger) + Qwen3 8B, avec de la marge d\'après les tailles indiquées' },
+          { 'Niveau': 'Entrée de gamme', 'GPU': 'RTX 3060 12 Go', 'RAM': '16 Go', 'Peut exécuter': 'Whisper small + Qwen3-VL 8B (environ 7 Go)' },
+          { 'Niveau': 'Milieu de gamme', 'GPU': 'RTX 4070 12 Go', 'RAM': '32 Go', 'Peut exécuter': 'Whisper large + Qwen3-VL 8B (environ 10 Go)' },
+          { 'Niveau': 'Haut de gamme', 'GPU': 'RTX 4090 24 Go', 'RAM': '64 Go', 'Peut exécuter': 'Pile séparée (environ 16 Go ou plus)' },
+          { 'Niveau': 'Apple milieu', 'GPU': 'M5 Pro', 'RAM': '48 Go unifiés', 'Peut exécuter': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (environ 15 Go)' },
+          { 'Niveau': 'Apple haut', 'GPU': 'M5 Max', 'RAM': '128 Go unifiés', 'Peut exécuter': 'Whisper large + Gemma 4 31B + Qwen3 8B' },
         ],
-        note: 'Les tailles viennent du tableau de mémoire du README de whisper.cpp et des tailles de téléchargement de la bibliothèque Ollama (lues le 23 décembre 2026) ; ce n\'est pas de la VRAM mesurée, et la mémoire de contexte, le système d\'exploitation et les autres applications s\'y ajoutent. Apple indique le M5 Pro avec 24, 48 ou 64 Go et le M5 Max jusqu\'à 128 Go de mémoire unifiée (caractéristiques du MacBook Pro sur apple.com, lues le 23 décembre 2026).',
+        note: 'Les tailles viennent du tableau de mémoire du README de whisper.cpp et des tailles de téléchargement de la bibliothèque Ollama (lues le 23 décembre 2026) ; ce n\'est pas de la VRAM mesurée, et la mémoire de contexte, le système d\'exploitation et les autres applications s\'y ajoutent. Au niveau « Milieu de gamme », des modèles séparés (Gemma 4 E4B + Qwen3 8B, environ 16 Go ou plus) ne tiennent qu\'en échangeant les modèles ; au niveau « Haut de gamme », une alternative est Gemma 4 12B (7,7–8,0 Go à télécharger) + Qwen3 8B + Whisper large ; au niveau « Apple milieu », macOS et les autres applications utilisent aussi de la mémoire ; au niveau « Apple haut », Gemma 4 31B pèse 19–20 Go à télécharger, avec de la marge d\'après les tailles indiquées. Apple indique le M5 Pro avec 24, 48 ou 64 Go et le M5 Max jusqu\'à 128 Go de mémoire unifiée (caractéristiques du MacBook Pro sur apple.com, lues le 23 décembre 2026).',
         callouts: [
           { type: 'tip', text: 'Un M5 Max avec 128 Go de mémoire unifiée a la place pour Whisper large (3,9 Go), Gemma 4 31B (19–20 Go à télécharger) et Piper en même temps, d\'après les tailles indiquées ; PromptQuorum ne l\'a pas testé.' },
         ],
@@ -1179,9 +1194,9 @@ if __name__ == "__main__":
       useCase3: {
         id: 'use-case-3',
         title: 'Cas d\'usage 3 : Transcription de réunion + Analyse de diapositives',
-        content: '**Exécutez Whisper en continu pendant une réunion pour construire une transcription, tout en capturant périodiquement des captures d\'écran de diapositives pour analyse VLM. À la fin, combinez transcription + contenu des diapositives pour un résumé local — sans aucun service cloud.**',
+        content: '**Exécutez Whisper en continu pendant une réunion pour construire une transcription, tout en capturant périodiquement des captures d\'écran de diapositives pour analyse VLM. À la fin, combinez transcription + contenu des diapositives pour un résumé local — tant qu\'aucun composant n\'utilise de service cloud.**',
         items: [
-          '**STT :** lancez faster-whisper en mode streaming pendant la réunion et accumulez les segments dans un tampon de transcription.',
+          '**STT :** lancez faster-whisper sur des tranches audio que vous collectez vous-même pendant la réunion ; sa fonction transcribe renvoie les segments sous forme de générateur. Accumulez les segments dans un tampon de transcription.',
           '**Vision :** chaque fois qu\'une nouvelle diapositive apparaît (détectée par différence de capture d\'écran), prenez une capture et passez-la à Gemma 4 E4B pour description.',
           '**Combinaison :** à la fin de la réunion (ou à la demande), passez transcription + descriptions des diapositives à Qwen3 8B : « Résume cette réunion et liste les actions à mener. Voici la transcription : [...]. Voici le contenu des diapositives : [...]. »',
           '**Sortie :** résumé lu à voix haute (Piper TTS) + fichier texte enregistré en local.',
@@ -1191,7 +1206,7 @@ if __name__ == "__main__":
       useCase4: {
         id: 'use-case-4',
         title: 'Cas d\'usage 4 : Outil d\'accessibilité local',
-        content: '**Un pipeline multimodal local peut servir de lecteur d\'écran et d\'assistant UI à commande vocale pour les utilisateurs ayant des déficiences visuelles ou motrices — fonctionnant hors ligne sans les problèmes de confidentialité des services d\'accessibilité cloud.**',
+        content: '**Un pipeline multimodal local peut servir de lecteur d\'écran et d\'assistant UI à commande vocale pour les utilisateurs ayant des déficiences visuelles ou motrices — fonctionnant hors ligne, de sorte que le contenu de l\'écran ne part pas vers un service d\'accessibilité cloud tant qu\'aucun composant n\'appelle l\'extérieur.**',
         items: [
           '**Lecteur d\'écran :** capture d\'écran toutes les 2 secondes → Gemma 4 E4B décrit ce qui est affiché → Piper le lit à voix haute. Ajoutez des commandes vocales (Whisper) pour choisir ce qu\'il faut décrire ensuite.',
           '**Navigation vocale :** Whisper transcrit les commandes vocales → le LLM interprète l\'intention → exécutez des actions clavier et souris avec pyautogui. Aucun accès à Internet requis.',
@@ -1213,16 +1228,20 @@ if __name__ == "__main__":
           '**Choix du VLM :** Moondream 2 (1,7 Go à télécharger sur Ollama) pour des descriptions d\'images légères, ou Gemma 4 E4B (6,6 Go à télécharger) pour des descriptions de scène plus riches ; PromptQuorum n\'a pas mesuré la vitesse par image.',
           '**Note matériel :** Apple indique pour le Mac mini avec M6 4 W au repos et 70 W de consommation maximale (Assistance Apple, lue le 23 décembre 2026) ; PromptQuorum n\'a pas mesuré la consommation de cette pile.',
         ],
+        callouts: [
+          { type: 'warning', text: 'Ce sont des informations générales, pas un conseil juridique. Les règles sur l\'enregistrement de personnes, les caméras et les données vocales ou biométriques varient selon les pays (par exemple le RGPD dans l\'UE, la BIPA dans l\'Illinois, l\'APPI au Japon, la PIPL en Chine, la PIPA en Corée du Sud) ; vérifiez les règles locales d\'enregistrement et de protection de la vie privée, et demandez conseil à un avocat ou à votre délégué à la protection des données. N\'utilisez pas le modèle de vision pour identifier des personnes nommées à partir de leur visage ou de leur voix sans base légale (l\'article 9 du RGPD couvre les données biométriques traitées pour identifier une personne de façon unique).' },
+        ],
       },
       orchestrator: {
         id: 'orchestrator',
         title: 'Construire l\'orchestrateur Python',
-        content: 'Un orchestrateur Python asynchrone dirige les entrées vers le bon modèle et combine les sorties. Avec asyncio, STT et traitement d\'image tournent en parallèle. Les commandes suivent la documentation de whisper.cpp et de Piper lue le 23 décembre 2026 ; PromptQuorum n\'a pas exécuté ce script dans le cadre de cet avis.',
+        content: 'Un orchestrateur Python asynchrone dirige les entrées vers le bon modèle et combine les sorties. Avec asyncio, STT et traitement d\'image tournent en parallèle. Les commandes suivent la documentation de whisper.cpp et de Piper lue le 23 décembre 2026 ; PromptQuorum n\'a pas exécuté ce script dans le cadre de cet avis. Le script supprime chaque enregistrement temporaire et chaque fichier audio de Piper après usage ; ajoutez vos propres règles de conservation si vous journalisez les transcriptions. La boucle enregistre le microphone en continu par fenêtres de 5 secondes : prévenez les personnes présentes avant de la lancer.',
         codeBlock: `#!/usr/bin/env python3
 """Local multimodal orchestrator: voice + vision + text."""
 
 import asyncio
 import base64
+import os
 import re
 import subprocess
 import sys
@@ -1242,12 +1261,13 @@ PIPER_VOICE = "en_US-lessac-medium"  # python3 -m piper_tts.download_voices en_U
 SAMPLE_RATE = 16000
 
 async def transcribe_audio(audio: np.ndarray) -> str:
-    """Convert audio array to text using whisper.cpp."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
+    """Convert audio array to text using whisper.cpp (the temporary clip is deleted afterwards)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "clip.wav")
+        sf.write(wav_path, audio, SAMPLE_RATE)
         loop = asyncio.get_event_loop()
         result = await loop.run_in_executor(None, lambda: subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", f.name,
+            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", wav_path,
              "--no-timestamps", "--no-prints"],
             capture_output=True, text=True
         ))
@@ -1299,15 +1319,16 @@ def clean_for_speech(text: str) -> str:
 
 async def speak(text: str) -> None:
     """Convert text to speech using the Piper CLI (loads the voice on every call)."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "answer.wav")
         await asyncio.get_event_loop().run_in_executor(None, lambda: subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name,
+            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", wav_path,
              "--", clean_for_speech(text)],
             check=True
         ))
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
+        data, sr = sf.read(wav_path)  # read into memory; the folder is deleted on exit
+    sd.play(data, sr)
+    sd.wait()
 
 async def process_query(audio: np.ndarray, image_path: str | None = None) -> None:
     """Process a multimodal query: transcribe audio and optionally describe image in parallel."""
@@ -1396,7 +1417,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Quelle VRAM minimale faut-il pour la pile multimodale complète ?',
-            a: 'En additionnant les tailles lues le 23 décembre 2026, une configuration à VRAM partagée (tous les modèles chargés en même temps) avec Whisper large (3,9 Go), Gemma 4 E4B (6,6 Go) et Qwen3 8B (5,2 Go) atteint environ 16 Go, hors mémoire de contexte. Si Qwen3-VL 8B (6,2 Go) remplace le VLM et le LLM textuel, Whisper large plus Qwen3-VL 8B font environ 10 Go, et environ 7 Go avec Whisper small. Sur un GPU de 12 Go (RTX 4070), l\'approche combinée convient ; la pile à modèles séparés demande un GPU de 24 Go ou l\'échange de modèles. Sur un GPU de 8 Go, utilisez un modèle plus petit ou une quantification plus agressive et échangez les modèles entre requêtes d\'image et de texte. PromptQuorum n\'a pas mesuré la VRAM.',
+            a: 'En additionnant les tailles lues le 23 décembre 2026, une configuration à VRAM partagée (tous les modèles chargés en même temps) avec Whisper large (3,9 Go), Gemma 4 E4B (6,6–9,5 Go) et Qwen3 8B (5,2 Go) atteint environ 16 Go ou plus, hors mémoire de contexte (environ 19 Go avec la variante de 9,5 Go). Si Qwen3-VL 8B (6,2 Go) remplace le VLM et le LLM textuel, Whisper large plus Qwen3-VL 8B font environ 10 Go, et environ 7 Go avec Whisper small. Sur un GPU de 12 Go (RTX 4070), l\'approche combinée convient ; la pile à modèles séparés demande un GPU de 24 Go ou l\'échange de modèles. Sur un GPU de 8 Go, utilisez un modèle plus petit ou une quantification plus agressive et échangez les modèles entre requêtes d\'image et de texte. PromptQuorum n\'a pas mesuré la VRAM.',
           },
           {
             q: 'Le pipeline multimodal peut-il traiter des PDF ?',
@@ -1404,7 +1425,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Le pipeline multimodal local est-il conforme au RGPD pour un usage médical ou juridique ?',
-            a: 'Un pipeline multimodal local sans trafic réseau en fonctionnement réduit le risque lié au transfert de données, mais la conformité au RGPD dépend de la base légale, de l\'analyse d\'impact (AIPD), de la durée de conservation et des procédures en cas de violation — pas seulement de l\'emplacement des données. Vérifiez avec Wireshark que le processus du pipeline n\'émet aucun paquet sortant. Si votre orchestrateur conserve l\'historique des conversations ou des images, ces stockages sont soumis à des exigences strictes de conservation et d\'accès ; utilisez une mémoire volatile ou un stockage local chiffré avec des durées documentées. Pour un usage médical ou juridique, consultez vos équipes juridique et conformité.',
+            a: 'Un pipeline multimodal local sans trafic réseau en fonctionnement réduit le risque lié au transfert de données, mais la conformité au RGPD dépend de la base légale, de l\'analyse d\'impact (AIPD), de la durée de conservation et des procédures en cas de violation — pas seulement de l\'emplacement des données. Vérifiez avec Wireshark que le processus du pipeline n\'émet aucun paquet sortant. Si votre orchestrateur conserve l\'historique des conversations ou des images, ces stockages sont soumis à des exigences strictes de conservation et d\'accès ; utilisez une mémoire volatile ou un stockage local chiffré avec des durées documentées. Pour un usage médical ou juridique, consultez vos équipes juridique et conformité. Ce sont des informations générales, pas un conseil juridique ; vérifiez les règles d\'enregistrement et de protection des données de votre pays.',
           },
           {
             q: 'Puis-je ajouter une recherche web au pipeline multimodal ?',
@@ -1433,13 +1454,13 @@ if __name__ == "__main__":
         title: 'Sources',
         items: [
           '[whisper.cpp sur GitHub](https://github.com/ggml-org/whisper.cpp) — source du composant STT, licence MIT et tableau de mémoire (lu le 23 décembre 2026).',
-          '[faster-whisper sur GitHub](https://github.com/SYSTRAN/faster-whisper) — alternative STT en Python avec VAD intégrée pour le streaming.',
+          '[faster-whisper sur GitHub](https://github.com/SYSTRAN/faster-whisper) — alternative STT en Python avec un filtre VAD Silero qui ignore les passages sans parole (lu le 23 décembre 2026).',
           '[Gemma 4 dans la bibliothèque Ollama](https://ollama.com/library/gemma4) — tailles de téléchargement et fenêtres de contexte (lues le 23 décembre 2026).',
           '[Fiche du modèle Gemma 4 E4B sur Hugging Face](https://huggingface.co/google/gemma-4-E4B-it) — licence, paramètres et types d\'entrée.',
           '[Qwen3-VL dans la bibliothèque Ollama](https://ollama.com/library/qwen3-vl) et [fiche de Qwen3-VL 8B](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) — tailles, licence et langues d\'OCR.',
           '[Qwen3 dans la bibliothèque Ollama](https://ollama.com/library/qwen3) et [fiche de Qwen3 8B](https://huggingface.co/Qwen/Qwen3-8B) — taille, licence et mode de réflexion.',
           '[Documentation d\'Ollama](https://docs.ollama.com/faq) — keep_alive et déchargement des modèles ; [mode de réflexion](https://docs.ollama.com/capabilities/thinking).',
-          '[Piper TTS (piper1-gpl) sur GitHub](https://github.com/OHF-Voice/piper1-gpl) — composant TTS, [ligne de commande](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [serveur HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) et [liste des voix](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md).',
+          '[Piper TTS (piper1-gpl) sur GitHub](https://github.com/OHF-Voice/piper1-gpl) — composant TTS, [ligne de commande](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [serveur HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) et [liste des voix](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) ; l\'original archivé [rhasspy/piper](https://github.com/rhasspy/piper) est sous licence MIT (lu le 23 décembre 2026).',
           '[Coqui TTS sur GitHub](https://github.com/coqui-ai/TTS) — TTS alternatif avec clonage de voix.',
           '[Tarifs de l\'API OpenAI](https://developers.openai.com/api/docs/pricing) — prix catalogue de GPT-5.5 et des modèles realtime (lus le 23 décembre 2026).',
           '[Assistance Apple : consommation électrique du Mac mini](https://support.apple.com/fr-fr/103253) et [caractéristiques du MacBook Pro](https://www.apple.com/fr/macbook-pro/specs/) — puissance au repos et maximale, options de mémoire.',
@@ -1458,7 +1479,7 @@ if __name__ == "__main__":
           '[Reconnaissance vocale locale 2026 : Whisper.cpp vs faster-whisper](/fr/power-local-llm/local-whisper-stt-comparison) — Analyse approfondie du composant STT.',
           '[Modèles de vision locaux 2026 : LLaVA, Llama 3.2 Vision et Ollama](/fr/power-local-llm/local-vision-models-llava-ollama-2026) — Analyse approfondie du composant vision.',
           '[TTS local et clonage vocal 2026](/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) — Analyse approfondie du composant TTS.',
-          '[Construire un assistant vocal 100 % hors ligne en 2026](/fr/power-local-llm/build-local-voice-assistant-2026) — La version voix uniquement (plus simple, sans vision).',
+          '[Construire un assistant vocal entièrement hors ligne en 2026](/fr/power-local-llm/build-local-voice-assistant-2026) — La version voix uniquement (plus simple, sans vision).',
           '[Guide matériel pour LLMs locaux](/fr/local-llms/local-llm-hardware-guide) — Sélection du matériel pour les pipelines multi-modèles.',
           '[Quantification des LLM expliquée](/fr/local-llms/llm-quantization-explained) — Faire tenir plusieurs modèles dans une VRAM limitée grâce à la quantification.',
           '[Avis sur pyVideoTrans](/fr/power-local-llm/pyvideotrans-review) — une chaîne prête à l\'emploi qui enchaîne reconnaissance vocale, traduction des sous-titres, synthèse vocale et fusion vidéo, avec des moteurs locaux ou cloud ; PromptQuorum ne l\'a pas testée.',
@@ -1484,7 +1505,7 @@ if __name__ == "__main__":
     twitterDescription:
       '2026年のローカルマルチモーダルAI：自分のハードウェアで動くGPT-4V風の代替。Whisper STT＋Gemma 4／Qwen3-VLビジョン＋Ollama LLM＋Piper TTS。モデルサイズ、ハードウェア階層、Pythonコード付き。',
     leadAnswerBlock:
-      '**音声・画像・テキストのローカルパイプラインに必要なGPUメモリは、画像とテキストを1つのモデルで扱うQwen3-VL 8Bなら約10 GB、モデルを分ける場合は約16 GBです（2026年12月23日に読み取ったサイズの合計）。** PromptQuorumは測定していません。',
+      '**記載されたモデルサイズを合計すると、画像とテキストを1つのモデルで扱うQwen3-VL 8Bなら約10 GB、モデルを分ける場合は約16 GB以上になります（提供元が記載したサイズを2026年12月23日に読み取って合計、コンテキスト用メモリは含まない）。** PromptQuorumはGPUメモリを測定していません。',
     readTime: '18分で読める',
     educationalLevel: 'Advanced',
     sections: {
@@ -1493,8 +1514,8 @@ if __name__ == "__main__":
         isTldr: true,
         items: [
           '**ローカルマルチモーダルパイプラインは、4つの別々のモデルをまとめて動かす構成です。GPT-5.5のような単一モデルではありません。** whisper.cppが音声を、VLM（Gemma 4 E4BまたはQwen3-VL）が画像を、LLMがテキスト推論を、Piperが音声出力を担当します。オーケストレーターが入力を適切なモデルへ振り分け、出力を結合します。',
-          '**Qwen3-VL 8Bは、VLMとテキストLLMの両方を1つで兼ねられます。** テキストと画像を1つのモデルで受け付けるため、モデルサイズの合計は約16 GB（別々のモデル）から約10 GB（Whisper large 3.9 GB＋Qwen3-VL 8B 6.2 GB）に下がります。Qwenのモデルカードには「Text Understanding on par with pure LLMs」とあります。PromptQuorumはQwen3 8Bとの比較をしていません。',
-          '**記載サイズから見たハードウェア：** 12 GBのGPU（RTX 3060またはRTX 4070）は1モデル構成に収まります。別々のモデル（約16 GB）には、RTX 4090のような24 GBのGPU、または十分なユニファイドメモリを持つApple Silicon Macが必要です。コンテキスト用のメモリは別に必要です。',
+          '**Qwen3-VL 8Bは、VLMとテキストLLMの両方を1つで兼ねられます。** テキストと画像を1つのモデルで受け付けるため、モデルサイズの合計は約16 GB以上（別々のモデル）から約10 GB（Whisper large 3.9 GB＋Qwen3-VL 8B 6.2 GB）に下がります。Qwenのモデルカードには「Text Understanding on par with pure LLMs」とあります。PromptQuorumはQwen3 8Bとの比較をしていません。',
+          '**記載サイズから見たハードウェア：** 12 GBのGPU（RTX 3060またはRTX 4070）は1モデル構成に収まります。別々のモデル（約16 GB以上）には、RTX 4090のような24 GBのGPU、または十分なユニファイドメモリを持つApple Silicon Macが必要です。コンテキスト用のメモリは別に必要です。',
           '**5つの実用的なユースケースが、この構成の手間に見合います：** 音声操作のドキュメント分析、音声対話付きのビジュアルQ&A、スライド分析を組み合わせた会議の文字起こし、ローカルのスクリーンリーダー（アクセシビリティ）ツール、ローカルの防犯カメラ分析です。',
           '**非同期オーケストレーションで待ち時間を短縮できる場合があります。** 音声と画像の両方があるときは、STTと画像解析を並列に実行できます。テキストLLMは両方を待ってから、まとめた応答を生成します。',
           '**LLMの出力をTTSへストリーミングすると、体感の待ち時間を短くできる場合があります。** LLMが残りを書いている間に、最初に完成した文から音声の生成を始めます。',
@@ -1506,14 +1527,14 @@ if __name__ == "__main__":
         id: 'quick-facts',
         title: 'クイックファクト',
         items: [
-          '**サイズの合計、別々のモデル（概算）：** 約16 GB。Whisper large 3.9 GB（whisper.cpp READMEのメモリ表）＋Gemma 4 E4B 6.6 GB＋Qwen3 8B 5.2 GB（Ollamaライブラリのダウンロードサイズ、2026年12月23日に読み取った）で、コンテキスト用メモリは含みません。PiperはCPUで動きます。PromptQuorumはVRAMを測定していません。',
+          '**サイズの合計、別々のモデル（概算）：** 約16 GB以上。Whisper large 3.9 GB（whisper.cpp READMEのメモリ表）＋Gemma 4 E4B 6.6〜9.5 GB（Ollamaがgemma4:e4bタグに記載する範囲。9.5 GBなら合計は約19 GB）＋Qwen3 8B 5.2 GB（Ollamaライブラリのダウンロードサイズ、2026年12月23日に読み取った）で、コンテキスト用メモリは含みません。PiperはCPUで動きます。PromptQuorumはVRAMを測定していません。',
           '**簡略化したスタック（概算）：** 約10 GB。Whisper large 3.9 GB＋Qwen3-VL 8B 6.2 GB（Whisper small 0.85 GBなら約7 GB）。1つのビジョンモデルが画像理解とテキスト推論を担当します。',
           '**音声レイテンシ（大まかな推定、PromptQuorumは測定していません。Whisper small、RTX 4070）：** STTは約200〜500 ms、LLMの最初のトークンまで500〜1,500 ms。',
           '**画像処理のレイテンシ（大まかな推定。Gemma 4 E4B、RTX 4070）：** 解像度とプロンプトによって、1枚あたり約2〜5秒。',
           '**リアルタイム動画は非対応：** このガイドのVLMは静止画を処理し、連続した動画ストリームは処理しません。動画の場合は1 FPSでフレームを抽出し、1枚ずつ処理します（Gemma 4のモデルカードは動画入力をフレームの並びとして説明しています）。',
           '**VLMとLLMで同じOllamaインスタンスを利用：** OllamaはQwen3-VLをビジョンモデルとテキストモデルの両方として提供でき、メモリを節約できます。',
           '**一部のモデルは音声をそのまま扱えます：** Gemma 4 E4Bのモデルカード（Hugging Face）にはテキスト・画像・音声の入力が記載されていますが、Ollamaのライブラリではgemma4のタグにテキストと画像の入力が記載されています（2026年12月23日に読み取った）。PromptQuorumは音声入力をテストしていないため、このガイドでは音声にwhisper.cppを使います。',
-          '**ライセンス（2026年12月23日に読み取った。このガイドで挙げる他のコンポーネントには別のライセンスがあります）：** whisper.cpp MIT（GitHub）、Gemma 4 E4B Apache 2.0（Hugging Faceのモデルカード）、Qwen3 8BとQwen3-VL 8B Apache 2.0（Hugging Faceのモデルカード）、Piper GPL-3.0。元のrhasspy/piperリポジトリはGitHubでアーカイブされており、開発はOHF-Voice/piper1-gplに移っています（最新リリースはv1.9.2、2026年12月15日公開）。こちらもGPL-3.0です。クローズドソース製品にPiperを組み込む前に、このライセンスと各Piper音声のライセンスを確認してください。',
+          '**ライセンス（2026年12月23日に読み取った。このガイドで挙げる他のコンポーネントには別のライセンスがあります）：** whisper.cpp MIT（GitHub）、Gemma 4 E4B Apache 2.0（Hugging Faceのモデルカード）、Qwen3 8BとQwen3-VL 8B Apache 2.0（Hugging Faceのモデルカード）、Piper GPL-3.0。元のrhasspy/piperリポジトリ（MITライセンス）はGitHubでアーカイブされており、開発はOHF-Voice/piper1-gplに移っています（最新リリースはv1.9.2、2026年12月15日公開）。こちらはGPL-3.0です。クローズドソース製品にPiperを組み込む前に、このライセンスと各Piper音声のライセンスを確認してください。',
         ],
       },
       whatIsMultimodal: {
@@ -1559,19 +1580,20 @@ if __name__ == "__main__":
       componentStack: {
         id: 'component-stack',
         title: 'コンポーネントスタック',
-        content: '必要メモリと各コンポーネントの役割を含む、スタック全体です。',
+        content: '記載されたモデルサイズと各コンポーネントの役割を含む、スタック全体です。',
         snippetBlocks: [
-          { type: 'one-sentence', text: '2026年12月23日に読み取ったサイズでは、別々のモデルを使うスタックの合計は約16 GBです。Whisper large（3.9 GB）＋Gemma 4 E4B（6.6 GB）＋Qwen3 8B（5.2 GB）で、Piper TTSはCPUで動きます。' },
+          { type: 'one-sentence', text: '2026年12月23日に読み取ったサイズでは、別々のモデルを使うスタックの合計は約16 GB以上です。Whisper large（3.9 GB）＋Gemma 4 E4B（6.6〜9.5 GB）＋Qwen3 8B（5.2 GB）で、Piper TTSはCPUで動きます。' },
           { type: 'plain-terms', text: 'Qwen3-VL 8B（6.2 GB）をビジョンモデルとテキストモデルの両方に使えば、合計は約10 GBに下がります。写真と会話を1つのモデルで処理し、音声はWhisper、音声出力はPiperが引き続き担当します。' },
         ],
-        columns: ['層', 'ツール', 'モデル', 'VRAM', '役割'],
+        columns: ['層', 'ツール', 'モデル', '記載サイズ', '役割'],
         rows: [
-          { '層': 'STT', 'ツール': 'whisper.cpp', 'モデル': 'Whisper large-v3', 'VRAM': '3.9 GB', '役割': '音声 → テキスト転写' },
-          { '層': 'ビジョン', 'ツール': 'Ollama', 'モデル': 'Gemma 4 E4B', 'VRAM': '6.6 GB', '役割': '画像 → テキスト説明' },
-          { '層': '推論', 'ツール': 'Ollama', 'モデル': 'Qwen3 8B Q4', 'VRAM': '5.2 GB', '役割': 'テキスト → テキスト応答' },
-          { '層': 'TTS', 'ツール': 'Piper', 'モデル': 'en_US-lessac-medium', 'VRAM': 'CPUのみ', '役割': 'テキスト → 音声出力' },
-          { '層': '合計（別々のモデル）', 'ツール': '', 'モデル': '', 'VRAM': '約16 GB', '役割': 'パイプライン全体' },
+          { '層': 'STT', 'ツール': 'whisper.cpp', 'モデル': 'Whisper large-v3', '記載サイズ': '3.9 GB', '役割': '音声 → テキスト転写' },
+          { '層': 'ビジョン', 'ツール': 'Ollama', 'モデル': 'Gemma 4 E4B', '記載サイズ': '6.6〜9.5 GB', '役割': '画像 → テキスト説明' },
+          { '層': '推論', 'ツール': 'Ollama', 'モデル': 'Qwen3 8B Q4', '記載サイズ': '5.2 GB', '役割': 'テキスト → テキスト応答' },
+          { '層': 'TTS', 'ツール': 'Piper', 'モデル': 'en_US-lessac-medium', '記載サイズ': 'CPUのみ', '役割': 'テキスト → 音声出力' },
+          { '層': '合計（別々のモデル）', 'ツール': '', 'モデル': '', '記載サイズ': '約16 GB以上', '役割': 'パイプライン全体' },
         ],
+        note: 'サイズは、whisper.cpp READMEのメモリ表とOllamaライブラリのダウンロードサイズ（2026年12月23日に読み取った）によるものです。提供元が記載したサイズを足し合わせたもので、実測のVRAMではなく、PromptQuorumはVRAMを測定していません。Gemma 4 E4Bの範囲（6.6〜9.5 GB）はOllamaがgemma4:e4bタグに記載する範囲で、合計の下限には6.6 GBのビルドを使っています。',
         callouts: [
           { type: 'tip', text: 'Gemma 4 E4BとQwen3 8Bを別々に使う代わりにQwen3-VL 8Bを使うと、サイズの合計を約10 GBに抑えられます。Qwen3-VLは画像の説明とテキスト推論を1つのモデルで担当するため、別のVLMは不要です。' },
           { type: 'tip', text: '代替のVLM：[Qwen3-VL 8B](/ja/power-local-llm/local-vision-models-llava-ollama-2026)（Ollamaで6.2 GBのダウンロード）。Qwenのモデルカードには32言語のOCRが記載されています。自分のドキュメントでGemma 4 E4Bと比べてください。中国語、日本語、韓国語のドキュメントを扱うなら試す価値があります。' },
@@ -1584,13 +1606,13 @@ if __name__ == "__main__":
         content: '能力とメモリの順に並べた5つのハードウェア構成です。「実行可能」の列は、2026年12月23日に読み取ったモデルサイズ（クイックファクト参照）を当てはめたものです。PromptQuorumはこれらの構成をテストしていません。',
         columns: ['ティア', 'GPU', 'RAM', '実行可能'],
         rows: [
-          { 'ティア': 'エントリー', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', '実行可能': 'Whisper small＋Qwen3-VL 8Bを1モデルで（記載サイズで約7 GB）' },
-          { 'ティア': 'ミッド', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', '実行可能': 'Whisper large＋Qwen3-VL 8B（約10 GB）。Gemma 4 E4B＋Qwen3 8Bを分ける構成（約16 GB）はモデルの入れ替えが前提' },
-          { 'ティア': 'ハイ', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', '実行可能': '別々のスタック（約16 GB）、またはGemma 4 12B（ダウンロード7.7〜8.0 GB）＋Qwen3 8B＋Whisper large' },
-          { 'ティア': 'Appleミッド', 'GPU': 'M5 Pro', 'RAM': '48 GB統合', '実行可能': 'Whisper large＋Qwen3-VL 8B＋Qwen3 8B（記載サイズで約15 GB）。macOSや他のアプリもメモリを使います' },
-          { 'ティア': 'Appleハイ', 'GPU': 'M5 Max', 'RAM': '128 GB統合', '実行可能': 'Whisper large＋Gemma 4 31B（ダウンロード19〜20 GB）＋Qwen3 8B。記載サイズでは余裕があります' },
+          { 'ティア': 'エントリー', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', '実行可能': 'Whisper small＋Qwen3-VL 8B（約7 GB）' },
+          { 'ティア': 'ミッド', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', '実行可能': 'Whisper large＋Qwen3-VL 8B（約10 GB）' },
+          { 'ティア': 'ハイ', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', '実行可能': '別々のスタック（約16 GB以上）' },
+          { 'ティア': 'Appleミッド', 'GPU': 'M5 Pro', 'RAM': '48 GB統合', '実行可能': 'Whisper large＋Qwen3-VL 8B＋Qwen3 8B（約15 GB）' },
+          { 'ティア': 'Appleハイ', 'GPU': 'M5 Max', 'RAM': '128 GB統合', '実行可能': 'Whisper large＋Gemma 4 31B＋Qwen3 8B' },
         ],
-        note: 'サイズは、whisper.cpp READMEのメモリ表とOllamaライブラリのダウンロードサイズ（2026年12月23日に読み取った）によるもので、実測のVRAMではありません。コンテキスト用メモリ、OS、他のアプリは別に必要です。Appleは、M5 Proを24・48・64 GB、M5 Maxを最大128 GBのユニファイドメモリと記載しています（apple.com MacBook Proの仕様、2026年12月23日に読み取った）。',
+        note: 'サイズは、whisper.cpp READMEのメモリ表とOllamaライブラリのダウンロードサイズ（2026年12月23日に読み取った）によるもので、実測のVRAMではありません。コンテキスト用メモリ、OS、他のアプリは別に必要です。「ミッド」ではGemma 4 E4B＋Qwen3 8Bを分ける構成（約16 GB以上）はモデルの入れ替えが前提、「ハイ」ではGemma 4 12B（ダウンロード7.7〜8.0 GB）＋Qwen3 8B＋Whisper largeも選べます。「Appleミッド」ではmacOSや他のアプリもメモリを使い、「Appleハイ」のGemma 4 31Bはダウンロード19〜20 GBで、記載サイズでは余裕があります。Appleは、M5 Proを24・48・64 GB、M5 Maxを最大128 GBのユニファイドメモリと記載しています（apple.com MacBook Proの仕様、2026年12月23日に読み取った）。',
         callouts: [
           { type: 'tip', text: '128 GBユニファイドメモリのM5 Maxなら、記載サイズでWhisper large（3.9 GB）、Gemma 4 31B（ダウンロード19〜20 GB）、Piperを同時に載せる余裕があります。PromptQuorumはテストしていません。' },
         ],
@@ -1621,9 +1643,9 @@ if __name__ == "__main__":
       useCase3: {
         id: 'use-case-3',
         title: 'ユースケース3：会議転写 + スライド分析',
-        content: '**会議中継続してWhisperを実行して転写を構築しながら、定期的にスライドのスクリーンショットをVLM分析のために取得します。終了時に転写 + スライドコンテンツを組み合わせてローカルサマリーを作成 — クラウドサービスは使いません。**',
+        content: '**会議中継続してWhisperを実行して転写を構築しながら、定期的にスライドのスクリーンショットをVLM分析のために取得します。終了時に転写 + スライドコンテンツを組み合わせてローカルサマリーを作成 — どのコンポーネントもクラウドサービスを使わない場合です。**',
         items: [
-          '**STT：** 会議中はfaster-whisperをストリーミングモードで実行し、セグメントを転写バッファにためます。',
+          '**STT：** 会議中に自分で集めた音声の区切りに対してfaster-whisperを実行します（transcribe関数はセグメントをジェネレーターとして返します）。セグメントを転写バッファにためます。',
           '**ビジョン：** 新しいスライドが表示されたら（画面キャプチャの差分で検出）、スクリーンショットを撮ってGemma 4 E4Bに渡し、説明を得ます。',
           '**結合：** 会議の終了時（またはオンデマンド）に、転写とスライドの説明をQwen3 8Bに渡します：「この会議を要約し、アクション項目を挙げてください。転写：[...]。スライドの内容：[...]。」',
           '**出力：** 音声で読み上げる要約（Piper TTS）と、ローカルに保存するテキストファイル。',
@@ -1633,7 +1655,7 @@ if __name__ == "__main__":
       useCase4: {
         id: 'use-case-4',
         title: 'ユースケース4：ローカルアクセシビリティツール',
-        content: '**ローカルマルチモーダルパイプラインは、視覚または運動障害のあるユーザー向けのスクリーンリーダーおよび音声制御UIアシスタントとして機能できます — クラウドアクセシビリティサービスのプライバシーの懸念なしにオフラインで動作します。**',
+        content: '**ローカルマルチモーダルパイプラインは、視覚または運動障害のあるユーザー向けのスクリーンリーダーおよび音声制御UIアシスタントとして機能できます — オフラインで動作するため、どのコンポーネントも外部へ通信しない限り、画面の内容がクラウドのアクセシビリティサービスへ送られることはありません。**',
         items: [
           '**スクリーンリーダー：** 2秒ごとにスクリーンショットを撮る → Gemma 4 E4Bが画面の内容を説明する → Piperが読み上げます。音声コマンド（Whisper）を加えれば、次に何を説明するかを指示できます。',
           '**音声ナビゲーション：** Whisperが音声コマンドを転写 → LLMが意図を解釈 → pyautoguiでキーボードやマウスの操作を実行します。インターネットは不要です。',
@@ -1655,16 +1677,20 @@ if __name__ == "__main__":
           '**VLMの選択：** 軽いフレーム説明にはMoondream 2（Ollamaで1.7 GBのダウンロード）、より豊かなシーン説明にはGemma 4 E4B（6.6 GBのダウンロード）。PromptQuorumはフレームごとの速度を測定していません。',
           '**ハードウェアの補足：** Appleは、M6搭載のMac miniをアイドル時4 W、最大70 Wの消費電力と記載しています（Appleサポート、2026年12月23日に読み取った）。PromptQuorumはこのスタックの消費電力を測定していません。',
         ],
+        callouts: [
+          { type: 'warning', text: 'これは一般的な情報であり、法的助言ではありません。人の録音、カメラ、音声・生体データに関するルールは国ごとに異なります（たとえばEUのGDPR、イリノイ州のBIPA、日本のAPPI、中国のPIPL、韓国のPIPA）。お住まいの地域の録音・プライバシーのルールを確認し、弁護士またはデータ保護責任者に相談してください。法的根拠がない限り、ビジョンモデルで顔や声から特定の個人を識別しないでください（GDPR第9条は、個人を一意に識別するために処理される生体データを対象とします）。' },
+        ],
       },
       orchestrator: {
         id: 'orchestrator',
         title: 'Pythonオーケストレーターの構築',
-        content: '非同期のPythonオーケストレーターが、入力を適切なモデルへ振り分けて出力を結合します。asyncioを使うと、STTと画像処理を並列に実行できます。コマンドは、2026年12月23日に読み取ったwhisper.cppとPiperのドキュメントに沿っています。PromptQuorumは、このレビューの一環としてこのスクリプトを実行していません。',
+        content: '非同期のPythonオーケストレーターが、入力を適切なモデルへ振り分けて出力を結合します。asyncioを使うと、STTと画像処理を並列に実行できます。コマンドは、2026年12月23日に読み取ったwhisper.cppとPiperのドキュメントに沿っています。PromptQuorumは、このレビューの一環としてこのスクリプトを実行していません。このスクリプトは、使用後に一時的な録音とPiperの音声ファイルを削除します。文字起こしを記録する場合は、自分で保存期間のルールを追加してください。ループはマイクを5秒ごとの区間で連続して録音するため、実行前に周囲の人へ知らせてください。',
         codeBlock: `#!/usr/bin/env python3
 """Local multimodal orchestrator: voice + vision + text."""
 
 import asyncio
 import base64
+import os
 import re
 import subprocess
 import sys
@@ -1684,12 +1710,13 @@ PIPER_VOICE = "en_US-lessac-medium"  # python3 -m piper_tts.download_voices en_U
 SAMPLE_RATE = 16000
 
 async def transcribe_audio(audio: np.ndarray) -> str:
-    """Convert audio array to text using whisper.cpp."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
+    """Convert audio array to text using whisper.cpp (the temporary clip is deleted afterwards)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "clip.wav")
+        sf.write(wav_path, audio, SAMPLE_RATE)
         loop = asyncio.get_event_loop()
         result = await loop.run_in_executor(None, lambda: subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", f.name,
+            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", wav_path,
              "--no-timestamps", "--no-prints"],
             capture_output=True, text=True
         ))
@@ -1741,15 +1768,16 @@ def clean_for_speech(text: str) -> str:
 
 async def speak(text: str) -> None:
     """Convert text to speech using the Piper CLI (loads the voice on every call)."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "answer.wav")
         await asyncio.get_event_loop().run_in_executor(None, lambda: subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name,
+            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", wav_path,
              "--", clean_for_speech(text)],
             check=True
         ))
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
+        data, sr = sf.read(wav_path)  # read into memory; the folder is deleted on exit
+    sd.play(data, sr)
+    sd.wait()
 
 async def process_query(audio: np.ndarray, image_path: str | None = None) -> None:
     """Process a multimodal query: transcribe audio and optionally describe image in parallel."""
@@ -1838,7 +1866,7 @@ if __name__ == "__main__":
           },
           {
             q: 'マルチモーダルスタック全体に必要なGPUのVRAMは最低どれくらいですか？',
-            a: '2026年12月23日に読み取ったサイズを合計すると、VRAMを共有する構成（全モデルを同時に読み込む）は、Whisper large（3.9 GB）、Gemma 4 E4B（6.6 GB）、Qwen3 8B（5.2 GB）で、コンテキスト用メモリを除いて約16 GBです。Qwen3-VL 8B（6.2 GB）がVLMとテキストLLMを兼ねるなら、Whisper largeとの合計で約10 GB、Whisper smallなら約7 GBです。12 GBのGPU（RTX 4070）には兼用の構成が収まります。別々のモデルのスタックには、24 GBのGPUまたはモデルの入れ替えが必要です。8 GBのGPUでは、小さいモデルやより強い量子化を使い、画像とテキストのクエリの間でモデルを入れ替えます。PromptQuorumはVRAMを測定していません。',
+            a: '2026年12月23日に読み取ったサイズを合計すると、VRAMを共有する構成（全モデルを同時に読み込む）は、Whisper large（3.9 GB）、Gemma 4 E4B（6.6〜9.5 GB）、Qwen3 8B（5.2 GB）で、コンテキスト用メモリを除いて約16 GB以上です（9.5 GBのバリアントなら約19 GB）。Qwen3-VL 8B（6.2 GB）がVLMとテキストLLMを兼ねるなら、Whisper largeとの合計で約10 GB、Whisper smallなら約7 GBです。12 GBのGPU（RTX 4070）には兼用の構成が収まります。別々のモデルのスタックには、24 GBのGPUまたはモデルの入れ替えが必要です。8 GBのGPUでは、小さいモデルやより強い量子化を使い、画像とテキストのクエリの間でモデルを入れ替えます。PromptQuorumはVRAMを測定していません。',
           },
           {
             q: 'マルチモーダルパイプラインでPDFを処理できますか？',
@@ -1846,7 +1874,7 @@ if __name__ == "__main__":
           },
           {
             q: 'ローカルのマルチモーダルパイプラインは、医療や法務の用途でGDPRに準拠できますか？',
-            a: '動作中にネットワーク通信が発生しないローカルのパイプラインは、データ転送のリスクを下げますが、GDPRに準拠するかどうかは、法的根拠、データ保護影響評価、保存期間、データ侵害時の手順によって決まり、データの置き場所だけでは決まりません。Wireshark（ネットワーク解析ツール）で、パイプラインのプロセスが外向きのパケットを送っていないか確かめてください。オーケストレーターが会話履歴や画像ファイルを保存する場合、その保存先には厳格な保存期間とアクセス管理の要件が適用されます。揮発性メモリか、保存期間を文書化した暗号化ローカルストレージを使ってください。医療・法務の用途では、法務・コンプライアンス部門に相談してください。',
+            a: '動作中にネットワーク通信が発生しないローカルのパイプラインは、データ転送のリスクを下げますが、GDPRに準拠するかどうかは、法的根拠、データ保護影響評価、保存期間、データ侵害時の手順によって決まり、データの置き場所だけでは決まりません。Wireshark（ネットワーク解析ツール）で、パイプラインのプロセスが外向きのパケットを送っていないか確かめてください。オーケストレーターが会話履歴や画像ファイルを保存する場合、その保存先には厳格な保存期間とアクセス管理の要件が適用されます。揮発性メモリか、保存期間を文書化した暗号化ローカルストレージを使ってください。医療・法務の用途では、法務・コンプライアンス部門に相談してください。これは一般的な情報であり、法的助言ではありません。お住まいの国の録音とプライバシーのルールを確認してください。',
           },
           {
             q: 'マルチモーダルパイプラインにウェブ検索を追加できますか？',
@@ -1875,13 +1903,13 @@ if __name__ == "__main__":
         title: 'ソース',
         items: [
           '[GitHubのwhisper.cpp](https://github.com/ggml-org/whisper.cpp) — STTコンポーネントのソース、MITライセンス、メモリ表（2026年12月23日に読み取った）。',
-          '[GitHubのfaster-whisper](https://github.com/SYSTRAN/faster-whisper) — ストリーミング用のVADを内蔵したPython版STTの代替。',
+          '[GitHubのfaster-whisper](https://github.com/SYSTRAN/faster-whisper) — 音声のない部分を飛ばすSilero VADフィルターを備えたPython版STTの代替（2026年12月23日に読み取った）。',
           '[OllamaライブラリのGemma 4](https://ollama.com/library/gemma4) — ダウンロードサイズとコンテキストウィンドウ（2026年12月23日に読み取った）。',
           '[Hugging FaceのGemma 4 E4Bモデルカード](https://huggingface.co/google/gemma-4-E4B-it) — ライセンス、パラメータ、入力の種類。',
           '[OllamaライブラリのQwen3-VL](https://ollama.com/library/qwen3-vl)と[Qwen3-VL 8Bモデルカード](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) — サイズ、ライセンス、OCR対応言語。',
           '[OllamaライブラリのQwen3](https://ollama.com/library/qwen3)と[Qwen3 8Bモデルカード](https://huggingface.co/Qwen/Qwen3-8B) — サイズ、ライセンス、思考モード。',
           '[Ollamaのドキュメント](https://docs.ollama.com/faq) — keep_aliveとモデルのアンロード、[思考モード](https://docs.ollama.com/capabilities/thinking)。',
-          '[GitHubのPiper TTS（piper1-gpl）](https://github.com/OHF-Voice/piper1-gpl) — TTSコンポーネント、[コマンドライン](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md)、[HTTPサーバー](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md)、[音声一覧](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)。',
+          '[GitHubのPiper TTS（piper1-gpl）](https://github.com/OHF-Voice/piper1-gpl) — TTSコンポーネント、[コマンドライン](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md)、[HTTPサーバー](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md)、[音声一覧](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)。アーカイブされた元の[rhasspy/piper](https://github.com/rhasspy/piper)はMITライセンスです（2026年12月23日に読み取った）。',
           '[GitHubのCoqui TTS](https://github.com/coqui-ai/TTS) — 音声クローニング対応の代替TTS。',
           '[OpenAI APIの料金](https://developers.openai.com/api/docs/pricing) — GPT-5.5とリアルタイムモデルの定価（2026年12月23日に読み取った）。',
           '[Appleサポート：Mac miniの消費電力](https://support.apple.com/ja-jp/103253)と[MacBook Proの仕様](https://www.apple.com/jp/macbook-pro/specs/) — アイドル時と最大の電力、メモリの選択肢。',
@@ -1926,7 +1954,7 @@ if __name__ == "__main__":
     twitterDescription:
       '2026年本地多模态AI：在自己的硬件上运行类似GPT-4V的方案。Whisper STT + Gemma 4 / Qwen3-VL 视觉 + Ollama 大语言模型 + Piper TTS，附模型大小、硬件层级和 Python 代码。',
     leadAnswerBlock:
-      '**语音、视觉和文本的本地流水线，若用 Qwen3-VL 8B 同时处理图像和文本，约需 10 GB 显存；若使用分开的模型，约需 16 GB（模型大小相加，读取于2026年12月23日）。** PromptQuorum 未实测。',
+      '**按列出的模型大小相加，语音、视觉和文本的本地流水线在用 Qwen3-VL 8B 同时处理图像和文本时约为 10 GB；若使用分开的模型，约为 16 GB 或更多（厂商列出的大小，读取于2026年12月23日，不含上下文内存）。** PromptQuorum 未测量 GPU 内存。',
     readTime: '阅读约18分钟',
     educationalLevel: 'Advanced',
     sections: {
@@ -1935,8 +1963,8 @@ if __name__ == "__main__":
         isTldr: true,
         items: [
           '**本地多模态流水线由四个分开的模型协同编排而成，不是 GPT-5.5 那样的单一模型。** whisper.cpp 处理语音，视觉语言模型（Gemma 4 E4B 或 Qwen3-VL）处理图像，大语言模型负责文本推理，Piper 负责语音输出。编排器把输入交给合适的模型，并合并输出。',
-          '**Qwen3-VL 8B 可以同时充当视觉语言模型和文本大语言模型。** 它在一个模型里接受文本和图像，使模型大小之和从约 16 GB（分开的模型）降到约 10 GB（Whisper large 3.9 GB + Qwen3-VL 8B 6.2 GB）。Qwen 的模型卡写明“Text Understanding on par with pure LLMs”；PromptQuorum 未将其与 Qwen3 8B 比较。',
-          '**按列出的大小看硬件：** 12 GB 显卡（RTX 3060 或 RTX 4070）可放下单模型方案；分开的模型（约 16 GB）需要 RTX 4090 这类 24 GB 显卡，或统一内存足够的 Apple Silicon Mac。上下文所需内存另算。',
+          '**Qwen3-VL 8B 可以同时充当视觉语言模型和文本大语言模型。** 它在一个模型里接受文本和图像，使模型大小之和从约 16 GB 或更多（分开的模型）降到约 10 GB（Whisper large 3.9 GB + Qwen3-VL 8B 6.2 GB）。Qwen 的模型卡写明“Text Understanding on par with pure LLMs”；PromptQuorum 未将其与 Qwen3 8B 比较。',
+          '**按列出的大小看硬件：** 12 GB 显卡（RTX 3060 或 RTX 4070）可放下单模型方案；分开的模型（约 16 GB 或更多）需要 RTX 4090 这类 24 GB 显卡，或统一内存足够的 Apple Silicon Mac。上下文所需内存另算。',
           '**五个实用场景值得投入这套复杂度：** 语音控制的文档分析、带语音交互的视觉问答、会议转录加幻灯片分析、本地读屏无障碍工具，以及本地安防摄像头分析。',
           '**异步编排可以缩短等待时间。** 同时有音频和图像输入时，语音识别和视觉分析可以并行，文本大语言模型等两者都完成后再生成合并的回答。',
           '**把大语言模型的输出流式传给 TTS，可以缩短感知到的等待时间。** 大语言模型还在写后面的内容时，就从第一个完整句子开始生成音频。',
@@ -1948,14 +1976,14 @@ if __name__ == "__main__":
         id: 'quick-facts',
         title: '快速概览',
         items: [
-          '**大小之和，分开的模型（约数）：** 约 16 GB，即 Whisper large 3.9 GB（whisper.cpp README 的内存表）+ Gemma 4 E4B 6.6 GB + Qwen3 8B 5.2 GB（Ollama 库的下载大小，读取于2026年12月23日），不含上下文内存。Piper 在 CPU 上运行。PromptQuorum 未测量显存。',
+          '**大小之和，分开的模型（约数）：** 约 16 GB 或更多，即 Whisper large 3.9 GB（whisper.cpp README 的内存表）+ Gemma 4 E4B 6.6–9.5 GB（Ollama 为 gemma4:e4b 标签列出的范围；按 9.5 GB 计，合计约 19 GB）+ Qwen3 8B 5.2 GB（Ollama 库的下载大小，读取于2026年12月23日），不含上下文内存。Piper 在 CPU 上运行。PromptQuorum 未测量显存。',
           '**简化堆栈（约数）：** 约 10 GB，即 Whisper large 3.9 GB + Qwen3-VL 8B 6.2 GB（用 0.85 GB 的 Whisper small 则约 7 GB）。一个视觉模型同时负责图像理解和文本推理。',
           '**语音延迟（粗略估计，非 PromptQuorum 实测；Whisper small，RTX 4070）：** 语音识别约 200–500 毫秒，大语言模型首个 token 500–1,500 毫秒。',
           '**图像处理延迟（粗略估计；Gemma 4 E4B，RTX 4070）：** 每张图约 2–5 秒，取决于分辨率和提示词。',
           '**不支持实时视频：** 本指南中的视觉语言模型处理静态图像，不处理连续视频流。处理视频时，以 1 FPS 抽取帧并逐帧处理（Gemma 4 模型卡把视频输入描述为帧序列）。',
           '**视觉语言模型和大语言模型共用同一个 Ollama 实例：** Ollama 可以让 Qwen3-VL 同时担任视觉模型和文本模型，从而节省内存。',
           '**部分模型支持原生音频：** Gemma 4 E4B 的模型卡（Hugging Face）列出文本、图像和音频输入，而 Ollama 库中 gemma4 标签列出的是文本和图像输入（读取于2026年12月23日）。PromptQuorum 未测试音频输入，因此本指南仍用 whisper.cpp 处理语音。',
-          '**许可证（读取于2026年12月23日；本指南提到的其他组件有各自的许可证）：** whisper.cpp 为 MIT（GitHub），Gemma 4 E4B 为 Apache 2.0（Hugging Face 模型卡），Qwen3 8B 和 Qwen3-VL 8B 为 Apache 2.0（Hugging Face 模型卡），Piper 为 GPL-3.0。原 rhasspy/piper 仓库已在 GitHub 归档，开发转到 OHF-Voice/piper1-gpl（最新版本 v1.9.2，发布于2026年12月15日），同样是 GPL-3.0。在闭源产品中使用 Piper 前，请查看该许可证以及各 Piper 语音自己的许可证。',
+          '**许可证（读取于2026年12月23日；本指南提到的其他组件有各自的许可证）：** whisper.cpp 为 MIT（GitHub），Gemma 4 E4B 为 Apache 2.0（Hugging Face 模型卡），Qwen3 8B 和 Qwen3-VL 8B 为 Apache 2.0（Hugging Face 模型卡），Piper 为 GPL-3.0。原 rhasspy/piper 仓库（MIT 许可证）已在 GitHub 归档，开发转到 OHF-Voice/piper1-gpl（最新版本 v1.9.2，发布于2026年12月15日），其许可证为 GPL-3.0。在闭源产品中使用 Piper 前，请查看该许可证以及各 Piper 语音自己的许可证。',
         ],
       },
       whatIsMultimodal: {
@@ -2001,19 +2029,20 @@ if __name__ == "__main__":
       componentStack: {
         id: 'component-stack',
         title: '组件堆栈',
-        content: '完整堆栈，包括内存需求和各组件的作用。',
+        content: '完整堆栈，包括列出的模型大小和各组件的作用。',
         snippetBlocks: [
-          { type: 'one-sentence', text: '按2026年12月23日读取的大小，分开模型的堆栈合计约 16 GB：Whisper large（3.9 GB）+ Gemma 4 E4B（6.6 GB）+ Qwen3 8B（5.2 GB）；Piper TTS 在 CPU 上运行。' },
+          { type: 'one-sentence', text: '按2026年12月23日读取的大小，分开模型的堆栈合计约 16 GB 或更多：Whisper large（3.9 GB）+ Gemma 4 E4B（6.6–9.5 GB）+ Qwen3 8B（5.2 GB）；Piper TTS 在 CPU 上运行。' },
           { type: 'plain-terms', text: '如果用 Qwen3-VL 8B（6.2 GB）同时作为视觉模型和文本模型，合计可降到约 10 GB：它在一个模型里处理照片和对话，语音仍由 Whisper 负责，语音输出仍由 Piper 负责。' },
         ],
-        columns: ['层', '工具', '模型', '显存', '作用'],
+        columns: ['层', '工具', '模型', '列出的大小', '作用'],
         rows: [
-          { '层': 'STT', '工具': 'whisper.cpp', '模型': 'Whisper large-v3', '显存': '3.9 GB', '作用': '语音 → 文本转录' },
-          { '层': '视觉', '工具': 'Ollama', '模型': 'Gemma 4 E4B', '显存': '6.6 GB', '作用': '图像 → 文本描述' },
-          { '层': '推理', '工具': 'Ollama', '模型': 'Qwen3 8B Q4', '显存': '5.2 GB', '作用': '文本 → 文本回答' },
-          { '层': 'TTS', '工具': 'Piper', '模型': 'en_US-lessac-medium', '显存': '仅 CPU', '作用': '文本 → 语音输出' },
-          { '层': '合计（分开的模型）', '工具': '', '模型': '', '显存': '约 16 GB', '作用': '完整流水线' },
+          { '层': 'STT', '工具': 'whisper.cpp', '模型': 'Whisper large-v3', '列出的大小': '3.9 GB', '作用': '语音 → 文本转录' },
+          { '层': '视觉', '工具': 'Ollama', '模型': 'Gemma 4 E4B', '列出的大小': '6.6–9.5 GB', '作用': '图像 → 文本描述' },
+          { '层': '推理', '工具': 'Ollama', '模型': 'Qwen3 8B Q4', '列出的大小': '5.2 GB', '作用': '文本 → 文本回答' },
+          { '层': 'TTS', '工具': 'Piper', '模型': 'en_US-lessac-medium', '列出的大小': '仅 CPU', '作用': '文本 → 语音输出' },
+          { '层': '合计（分开的模型）', '工具': '', '模型': '', '列出的大小': '约 16 GB 或更多', '作用': '完整流水线' },
         ],
+        note: '大小来自 whisper.cpp README 的内存表和 Ollama 库的下载大小，读取于2026年12月23日。这些是厂商列出的大小相加的结果，不是实测显存；PromptQuorum 未测量显存。Gemma 4 E4B 的范围（6.6–9.5 GB）是 Ollama 为 gemma4:e4b 标签列出的范围；合计的下限按 6.6 GB 的版本计算。',
         callouts: [
           { type: 'tip', text: '用 Qwen3-VL 8B 代替分开的 Gemma 4 E4B + Qwen3 8B，可把大小之和降到约 10 GB。Qwen3-VL 在一个模型里完成图像描述和文本推理，不再需要单独的视觉语言模型。' },
           { type: 'tip', text: '替代的视觉语言模型：[Qwen3-VL 8B](/zh/power-local-llm/local-vision-models-llava-ollama-2026)（Ollama 下载 6.2 GB）。Qwen 的模型卡列出 32 种语言的 OCR；请用自己的文档与 Gemma 4 E4B 对比。如果要处理中文、日文或韩文文档，值得一试。' },
@@ -2026,13 +2055,13 @@ if __name__ == "__main__":
         content: '五种硬件配置，按能力和内存排序。“可运行”一列套用了2026年12月23日读取的模型大小（见快速概览）；PromptQuorum 未测试这些配置。',
         columns: ['层级', 'GPU', '内存', '可运行'],
         rows: [
-          { '层级': '入门', 'GPU': 'RTX 3060 12 GB', '内存': '16 GB', '可运行': 'Whisper small + Qwen3-VL 8B 作为一个模型（按列出的大小约 7 GB）' },
-          { '层级': '中端', 'GPU': 'RTX 4070 12 GB', '内存': '32 GB', '可运行': 'Whisper large + Qwen3-VL 8B（约 10 GB）；分开的 Gemma 4 E4B + Qwen3 8B（约 16 GB）只能靠换入换出模型' },
-          { '层级': '高端', 'GPU': 'RTX 4090 24 GB', '内存': '64 GB', '可运行': '分开的堆栈（约 16 GB），或 Gemma 4 12B（下载 7.7–8.0 GB）+ Qwen3 8B + Whisper large' },
-          { '层级': 'Apple 中端', 'GPU': 'M5 Pro', '内存': '48 GB 统一内存', '可运行': 'Whisper large + Qwen3-VL 8B + Qwen3 8B（按列出的大小约 15 GB）；macOS 和其他应用也占用内存' },
-          { '层级': 'Apple 高端', 'GPU': 'M5 Max', '内存': '128 GB 统一内存', '可运行': 'Whisper large + Gemma 4 31B（下载 19–20 GB）+ Qwen3 8B，按列出的大小还有富余' },
+          { '层级': '入门', 'GPU': 'RTX 3060 12 GB', '内存': '16 GB', '可运行': 'Whisper small + Qwen3-VL 8B（约 7 GB）' },
+          { '层级': '中端', 'GPU': 'RTX 4070 12 GB', '内存': '32 GB', '可运行': 'Whisper large + Qwen3-VL 8B（约 10 GB）' },
+          { '层级': '高端', 'GPU': 'RTX 4090 24 GB', '内存': '64 GB', '可运行': '分开的堆栈（约 16 GB 或更多）' },
+          { '层级': 'Apple 中端', 'GPU': 'M5 Pro', '内存': '48 GB 统一内存', '可运行': 'Whisper large + Qwen3-VL 8B + Qwen3 8B（约 15 GB）' },
+          { '层级': 'Apple 高端', 'GPU': 'M5 Max', '内存': '128 GB 统一内存', '可运行': 'Whisper large + Gemma 4 31B + Qwen3 8B' },
         ],
-        note: '大小来自 whisper.cpp README 的内存表和 Ollama 库的下载大小（读取于2026年12月23日），不是实测显存；上下文内存、操作系统和其他应用另算。Apple 列出 M5 Pro 为 24、48 或 64 GB，M5 Max 最高 128 GB 统一内存（apple.com MacBook Pro 规格，读取于2026年12月23日）。',
+        note: '大小来自 whisper.cpp README 的内存表和 Ollama 库的下载大小（读取于2026年12月23日），不是实测显存；上下文内存、操作系统和其他应用另算。“中端”档中，分开的模型（Gemma 4 E4B + Qwen3 8B，约 16 GB 或更多）只能靠换入换出；“高端”档也可选 Gemma 4 12B（下载 7.7–8.0 GB）+ Qwen3 8B + Whisper large；“Apple 中端”档中 macOS 和其他应用也占用内存；“Apple 高端”档的 Gemma 4 31B 下载大小为 19–20 GB，按列出的大小还有富余。Apple 列出 M5 Pro 为 24、48 或 64 GB，M5 Max 最高 128 GB 统一内存（apple.com MacBook Pro 规格，读取于2026年12月23日）。',
         callouts: [
           { type: 'tip', text: '按列出的大小，128 GB 统一内存的 M5 Max 可同时容纳 Whisper large（3.9 GB）、Gemma 4 31B（下载 19–20 GB）和 Piper；PromptQuorum 未测试。' },
         ],
@@ -2063,9 +2092,9 @@ if __name__ == "__main__":
       useCase3: {
         id: 'use-case-3',
         title: '用例3：会议转录 + 幻灯片分析',
-        content: '**在会议期间持续运行Whisper以构建转录，同时定期捕获幻灯片截图进行VLM分析。结束时，将转录 + 幻灯片内容组合生成本地摘要 — 不涉及任何云服务。**',
+        content: '**在会议期间持续运行Whisper以构建转录，同时定期捕获幻灯片截图进行VLM分析。结束时，将转录 + 幻灯片内容组合生成本地摘要 — 前提是没有任何组件使用云服务。**',
         items: [
-          '**STT：** 会议期间以流式模式运行 faster-whisper，把片段累积到转录缓冲区。',
+          '**STT：** 对会议期间自己收集的音频片段运行 faster-whisper（其 transcribe 函数以生成器形式返回片段），把片段累积到转录缓冲区。',
           '**视觉：** 每当出现新幻灯片（通过屏幕截图差异检测），截取屏幕并交给 Gemma 4 E4B 描述。',
           '**合并：** 会议结束时（或按需），把转录文本和幻灯片描述交给 Qwen3 8B：“总结这次会议并列出行动项。转录文本：[...]。幻灯片内容：[...]。”',
           '**输出：** 语音朗读的摘要（Piper TTS）和保存在本地的文本文件。',
@@ -2075,7 +2104,7 @@ if __name__ == "__main__":
       useCase4: {
         id: 'use-case-4',
         title: '用例4：本地无障碍工具',
-        content: '**本地多模态流水线可以作为屏幕阅读器和语音控制UI助手，为视觉或运动障碍用户服务 — 离线运行，无云端无障碍服务的隐私顾虑。**',
+        content: '**本地多模态流水线可以作为屏幕阅读器和语音控制UI助手，为视觉或运动障碍用户服务 — 离线运行，只要没有任何组件向外联网，屏幕内容就不会发送到云端无障碍服务。**',
         items: [
           '**读屏：** 每 2 秒截一次屏 → Gemma 4 E4B 描述屏幕内容 → Piper 朗读。再加上语音指令（Whisper），可以控制接下来描述什么。',
           '**语音导航：** Whisper 转录语音指令 → 大语言模型理解意图 → 通过 pyautogui 执行键盘和鼠标操作。无需联网。',
@@ -2097,16 +2126,20 @@ if __name__ == "__main__":
           '**视觉模型的选择：** 轻量的画面描述可用 Moondream 2（Ollama 下载 1.7 GB），更丰富的场景描述可用 Gemma 4 E4B（下载 6.6 GB）；PromptQuorum 未测量每帧速度。',
           '**硬件说明：** Apple 列出搭载 M6 的 Mac mini 空闲功耗 4 W、最大功耗 70 W（Apple 支持，读取于2026年12月23日）；PromptQuorum 未测量这套堆栈的功耗。',
         ],
+        callouts: [
+          { type: 'warning', text: '这是一般性信息，不构成法律建议。录制人员、摄像头以及语音或生物识别数据的规则因国家而异（例如欧盟的 GDPR、伊利诺伊州的 BIPA、日本的 APPI、中国的 PIPL、韩国的 PIPA）；请查看当地的录音和隐私规则，并咨询合格的律师或你的数据保护官。没有法律依据时，请勿用视觉模型根据面部或声音识别具名个人（GDPR 第 9 条涵盖为唯一识别个人而处理的生物识别数据）。' },
+        ],
       },
       orchestrator: {
         id: 'orchestrator',
         title: '构建Python编排器',
-        content: '异步 Python 编排器把输入交给合适的模型并合并输出。使用 asyncio 可以让语音识别和图像处理并行运行。命令依据2026年12月23日读取的 whisper.cpp 和 Piper 文档；PromptQuorum 没有在本次点评中运行这个脚本。',
+        content: '异步 Python 编排器把输入交给合适的模型并合并输出。使用 asyncio 可以让语音识别和图像处理并行运行。命令依据2026年12月23日读取的 whisper.cpp 和 Piper 文档；PromptQuorum 没有在本次点评中运行这个脚本。脚本在使用后会删除每个临时录音和每个 Piper 音频文件；如果记录转录文本，请自行补充保存期限规则。循环会以 5 秒为一段持续录制麦克风：运行前请告知在场的人。',
         codeBlock: `#!/usr/bin/env python3
 """Local multimodal orchestrator: voice + vision + text."""
 
 import asyncio
 import base64
+import os
 import re
 import subprocess
 import sys
@@ -2126,12 +2159,13 @@ PIPER_VOICE = "en_US-lessac-medium"  # python3 -m piper_tts.download_voices en_U
 SAMPLE_RATE = 16000
 
 async def transcribe_audio(audio: np.ndarray) -> str:
-    """Convert audio array to text using whisper.cpp."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
+    """Convert audio array to text using whisper.cpp (the temporary clip is deleted afterwards)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "clip.wav")
+        sf.write(wav_path, audio, SAMPLE_RATE)
         loop = asyncio.get_event_loop()
         result = await loop.run_in_executor(None, lambda: subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", f.name,
+            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", wav_path,
              "--no-timestamps", "--no-prints"],
             capture_output=True, text=True
         ))
@@ -2183,15 +2217,16 @@ def clean_for_speech(text: str) -> str:
 
 async def speak(text: str) -> None:
     """Convert text to speech using the Piper CLI (loads the voice on every call)."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "answer.wav")
         await asyncio.get_event_loop().run_in_executor(None, lambda: subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name,
+            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", wav_path,
              "--", clean_for_speech(text)],
             check=True
         ))
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
+        data, sr = sf.read(wav_path)  # read into memory; the folder is deleted on exit
+    sd.play(data, sr)
+    sd.wait()
 
 async def process_query(audio: np.ndarray, image_path: str | None = None) -> None:
     """Process a multimodal query: transcribe audio and optionally describe image in parallel."""
@@ -2280,7 +2315,7 @@ if __name__ == "__main__":
           },
           {
             q: '完整多模态堆栈至少需要多少 GPU 显存？',
-            a: '把2026年12月23日读取的大小相加，共享显存的方案（所有模型同时加载）为 Whisper large（3.9 GB）、Gemma 4 E4B（6.6 GB）和 Qwen3 8B（5.2 GB），不含上下文内存约 16 GB。如果用 Qwen3-VL 8B（6.2 GB）同时替代视觉模型和文本大语言模型，加上 Whisper large 约 10 GB，用 Whisper small 约 7 GB。12 GB 显卡（RTX 4070）可放下合并方案；分开模型的堆栈需要 24 GB 显卡或模型换入换出。8 GB 显卡上请用更小的模型或更激进的量化，并在图像和文本请求之间切换模型。PromptQuorum 未测量显存。',
+            a: '把2026年12月23日读取的大小相加，共享显存的方案（所有模型同时加载）为 Whisper large（3.9 GB）、Gemma 4 E4B（6.6–9.5 GB）和 Qwen3 8B（5.2 GB），不含上下文内存约 16 GB 或更多（按 9.5 GB 的版本约 19 GB）。如果用 Qwen3-VL 8B（6.2 GB）同时替代视觉模型和文本大语言模型，加上 Whisper large 约 10 GB，用 Whisper small 约 7 GB。12 GB 显卡（RTX 4070）可放下合并方案；分开模型的堆栈需要 24 GB 显卡或模型换入换出。8 GB 显卡上请用更小的模型或更激进的量化，并在图像和文本请求之间切换模型。PromptQuorum 未测量显存。',
           },
           {
             q: '多模态流水线能处理 PDF 吗？',
@@ -2288,7 +2323,7 @@ if __name__ == "__main__":
           },
           {
             q: '本地多模态流水线用于医疗或法律场景时符合 GDPR 吗？',
-            a: '运行时没有网络流量的本地多模态流水线会降低数据传输风险，但是否符合 GDPR 取决于法律依据、数据保护影响评估、保存期限和数据泄露处理流程，而不只是数据存放位置。请用 Wireshark 确认流水线进程没有向外发送数据包。如果编排器保存对话历史或图像文件，这些存储适用严格的保存和访问控制要求；请使用易失性内存，或带有书面保存期限的加密本地存储。用于医疗或法律场景时，请咨询法律和合规团队。',
+            a: '运行时没有网络流量的本地多模态流水线会降低数据传输风险，但是否符合 GDPR 取决于法律依据、数据保护影响评估、保存期限和数据泄露处理流程，而不只是数据存放位置。请用 Wireshark 确认流水线进程没有向外发送数据包。如果编排器保存对话历史或图像文件，这些存储适用严格的保存和访问控制要求；请使用易失性内存，或带有书面保存期限的加密本地存储。用于医疗或法律场景时，请咨询法律和合规团队。这是一般性信息，不构成法律建议；请查看你所在国家的录音和隐私规则。',
           },
           {
             q: '可以给多模态流水线加上网络搜索吗？',
@@ -2317,13 +2352,13 @@ if __name__ == "__main__":
         title: '资源',
         items: [
           '[GitHub 上的 whisper.cpp](https://github.com/ggml-org/whisper.cpp) — STT 组件来源、MIT 许可证和内存表（读取于2026年12月23日）。',
-          '[GitHub 上的 faster-whisper](https://github.com/SYSTRAN/faster-whisper) — 内置流式 VAD 的 Python STT 替代方案。',
+          '[GitHub 上的 faster-whisper](https://github.com/SYSTRAN/faster-whisper) — 带有 Silero VAD 过滤器（可跳过无语音部分）的 Python STT 替代方案（读取于2026年12月23日）。',
           '[Ollama 库中的 Gemma 4](https://ollama.com/library/gemma4) — 下载大小和上下文窗口（读取于2026年12月23日）。',
           '[Hugging Face 上的 Gemma 4 E4B 模型卡](https://huggingface.co/google/gemma-4-E4B-it) — 许可证、参数和输入类型。',
           '[Ollama 库中的 Qwen3-VL](https://ollama.com/library/qwen3-vl)和 [Qwen3-VL 8B 模型卡](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) — 大小、许可证和 OCR 语言。',
           '[Ollama 库中的 Qwen3](https://ollama.com/library/qwen3)和 [Qwen3 8B 模型卡](https://huggingface.co/Qwen/Qwen3-8B) — 大小、许可证和思考模式。',
           '[Ollama 文档](https://docs.ollama.com/faq) — keep_alive 和卸载模型；[思考模式](https://docs.ollama.com/capabilities/thinking)。',
-          '[GitHub 上的 Piper TTS（piper1-gpl）](https://github.com/OHF-Voice/piper1-gpl) — TTS 组件、[命令行](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md)、[HTTP 服务器](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md)和[语音列表](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)。',
+          '[GitHub 上的 Piper TTS（piper1-gpl）](https://github.com/OHF-Voice/piper1-gpl) — TTS 组件、[命令行](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md)、[HTTP 服务器](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md)和[语音列表](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)；已归档的原仓库 [rhasspy/piper](https://github.com/rhasspy/piper) 为 MIT 许可证（读取于2026年12月23日）。',
           '[GitHub 上的 Coqui TTS](https://github.com/coqui-ai/TTS) — 支持语音克隆的替代 TTS。',
           '[OpenAI API 价格](https://developers.openai.com/api/docs/pricing) — GPT-5.5 和实时模型的标价（读取于2026年12月23日）。',
           '[Apple 支持：Mac mini 功耗](https://support.apple.com/zh-cn/103253)和 [MacBook Pro 规格](https://www.apple.com/cn/macbook-pro/specs/) — 空闲和最大功耗、内存选项。',
@@ -2399,20 +2434,20 @@ if __name__ == "__main__":
       'Apple M5 Max 128 GB',
     ],
     leadAnswerBlock:
-      '**Un pipeline local de voz, visión y texto necesita unos 10 GB de memoria de GPU con Qwen3-VL 8B como único modelo de imagen y texto, o unos 16 GB con modelos separados (tamaños sumados, leídos el 23 de diciembre de 2026).** PromptQuorum no lo midió.',
+      '**Los tamaños de modelo indicados suman unos 10 GB con Qwen3-VL 8B como único modelo de imagen y texto, o unos 16 GB o más con modelos separados (tamaños de fabricantes leídos el 23 de diciembre de 2026, sin contexto).** PromptQuorum no midió la memoria de GPU.',
     quickAnswerTop: {
       es: {
         question: '¿Cómo construyes un pipeline multimodal de IA local con voz, visión y texto en 2026?',
         answer:
-          'Combina cuatro modelos especializados: whisper.cpp (voz → texto), un modelo de visión y lenguaje como Gemma 4 E4B o Qwen3-VL (imagen → descripción en texto), un LLM de Ollama como Qwen3 8B (texto → razonamiento en texto) y Piper TTS (texto → voz). Un orquestador asíncrono en Python detecta el tipo de entrada, la envía al modelo adecuado y combina las salidas en una respuesta coherente. Sumando los tamaños que indican whisper.cpp y Ollama (leídos el 23 de diciembre de 2026), los modelos separados suman unos 16 GB; con Qwen3-VL 8B como un solo modelo para imágenes y texto, unos 10 GB. PromptQuorum no midió la VRAM.',
+          'Combina cuatro modelos especializados: whisper.cpp (voz → texto), un modelo de visión y lenguaje como Gemma 4 E4B o Qwen3-VL (imagen → descripción en texto), un LLM de Ollama como Qwen3 8B (texto → razonamiento en texto) y Piper TTS (texto → voz). Un orquestador asíncrono en Python detecta el tipo de entrada, la envía al modelo adecuado y combina las salidas en una respuesta coherente. Sumando los tamaños que indican whisper.cpp y Ollama (leídos el 23 de diciembre de 2026), los modelos separados suman unos 16 GB o más (Ollama indica Gemma 4 E4B con 6,6–9,5 GB); con Qwen3-VL 8B como un solo modelo para imágenes y texto, unos 10 GB. PromptQuorum no midió la VRAM.',
         bullets: [
           'Entrada de voz: whisper.cpp (Metal en Mac, CUDA en NVIDIA) → transcripción de texto.',
           'Entrada de imagen: Gemma 4 E4B o Qwen3-VL 8B mediante Ollama → descripción en texto.',
           'Razonamiento con texto: Ollama + Qwen3 8B → texto de respuesta.',
           'Salida de voz: Piper TTS (CPU) → reproducción de audio.',
-          'Hardware según los tamaños indicados: una GPU de 12 GB admite la configuración con un solo modelo de visión (unos 10 GB); los modelos separados (unos 16 GB) necesitan una GPU de 24 GB o un Mac con Apple Silicon con suficiente memoria unificada.',
+          'Hardware según los tamaños indicados: una GPU de 12 GB admite la configuración con un solo modelo de visión (unos 10 GB); los modelos separados (unos 16 GB o más) necesitan una GPU de 24 GB o un Mac con Apple Silicon con suficiente memoria unificada.',
           'La visión y el LLM pueden compartir una instancia de Ollama (Qwen3-VL se encarga de ambos).',
-          'Suma de los tamaños indicados para modelos separados: unos 16 GB (Whisper large 3,9 GB + Gemma 4 E4B 6,6 GB + Qwen3 8B 5,2 GB) sin la memoria de contexto; Piper se ejecuta en la CPU.',
+          'Suma de los tamaños indicados para modelos separados: unos 16 GB o más (Whisper large 3,9 GB + Gemma 4 E4B 6,6–9,5 GB + Qwen3 8B 5,2 GB) sin la memoria de contexto; Piper se ejecuta en la CPU.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -2443,8 +2478,8 @@ if __name__ == "__main__":
         isTldr: true,
         items: [
           '**Un pipeline multimodal local son cuatro modelos distintos orquestados juntos, no un modelo único como GPT-5.5.** whisper.cpp se ocupa de la voz, un VLM (Gemma 4 E4B o Qwen3-VL) de las imágenes, un LLM del razonamiento con texto y Piper de la salida de voz. El orquestador envía las entradas al modelo adecuado y combina las salidas.',
-          '**Qwen3-VL 8B puede ser a la vez el VLM y el LLM de texto.** Acepta texto e imágenes en un solo modelo, lo que reduce la suma de tamaños de unos 16 GB (modelos separados) a unos 10 GB (Whisper large 3,9 GB + Qwen3-VL 8B 6,2 GB). La ficha del modelo de Qwen indica «Text Understanding on par with pure LLMs»; PromptQuorum no lo comparó con Qwen3 8B.',
-          '**Hardware según los tamaños indicados:** una GPU de 12 GB (RTX 3060 o RTX 4070) admite la configuración con un solo modelo; los modelos separados (unos 16 GB) necesitan una GPU de 24 GB como la RTX 4090 o un Mac con Apple Silicon con suficiente memoria unificada. La memoria de contexto se suma.',
+          '**Qwen3-VL 8B puede ser a la vez el VLM y el LLM de texto.** Acepta texto e imágenes en un solo modelo, lo que reduce la suma de tamaños de unos 16 GB o más (modelos separados) a unos 10 GB (Whisper large 3,9 GB + Qwen3-VL 8B 6,2 GB). La ficha del modelo de Qwen indica «Text Understanding on par with pure LLMs»; PromptQuorum no lo comparó con Qwen3 8B.',
+          '**Hardware según los tamaños indicados:** una GPU de 12 GB (RTX 3060 o RTX 4070) admite la configuración con un solo modelo; los modelos separados (unos 16 GB o más) necesitan una GPU de 24 GB como la RTX 4090 o un Mac con Apple Silicon con suficiente memoria unificada. La memoria de contexto se suma.',
           '**Cinco casos de uso prácticos justifican la complejidad:** análisis de documentos por voz, preguntas y respuestas visuales con interacción por voz, transcripción de reuniones con análisis de diapositivas, herramientas locales de lectura de pantalla para accesibilidad y análisis local de cámaras de seguridad.',
           '**La orquestación asíncrona puede acortar la espera.** El reconocimiento de voz y la visión pueden ejecutarse en paralelo cuando hay audio e imagen; el LLM de texto espera a ambos y genera una respuesta combinada.',
           '**Enviar la salida del LLM al TTS en flujo puede reducir la espera percibida.** El audio empieza con la primera frase completa mientras el LLM sigue escribiendo el resto.',
@@ -2456,14 +2491,14 @@ if __name__ == "__main__":
         id: 'quick-facts',
         title: 'Datos rápidos',
         items: [
-          '**Tamaños sumados, modelos separados (aproximado):** unos 16 GB — Whisper large 3,9 GB (tabla de memoria del README de whisper.cpp) + Gemma 4 E4B 6,6 GB + Qwen3 8B 5,2 GB (tamaños de descarga de la biblioteca de Ollama, leídos el 23 de diciembre de 2026), sin la memoria de contexto. Piper se ejecuta en la CPU. PromptQuorum no midió la VRAM.',
+          '**Tamaños sumados, modelos separados (aproximado):** unos 16 GB o más — Whisper large 3,9 GB (tabla de memoria del README de whisper.cpp) + Gemma 4 E4B 6,6–9,5 GB (intervalo que Ollama indica para la etiqueta gemma4:e4b; con 9,5 GB la suma llega a unos 19 GB) + Qwen3 8B 5,2 GB (tamaños de descarga de la biblioteca de Ollama, leídos el 23 de diciembre de 2026), sin la memoria de contexto. Piper se ejecuta en la CPU. PromptQuorum no midió la VRAM.',
           '**Pila simplificada (aproximado):** unos 10 GB — Whisper large 3,9 GB + Qwen3-VL 8B 6,2 GB (unos 7 GB con Whisper small de 0,85 GB). Un solo modelo de visión se encarga de entender imágenes y de razonar con texto.',
           '**Latencia de voz (estimación aproximada, no medida por PromptQuorum; Whisper small, RTX 4070):** ~200–500 ms de STT, 500–1.500 ms hasta el primer token del LLM.',
           '**Latencia del procesamiento de imágenes (estimación aproximada; Gemma 4 E4B, RTX 4070):** ~2–5 segundos por imagen según la resolución y el prompt.',
           '**Sin vídeo en tiempo real:** los VLM de esta guía procesan imágenes fijas, no flujos de vídeo continuos. Para vídeo, extrae fotogramas a 1 FPS y procesa cada uno (la ficha del modelo Gemma 4 describe la entrada de vídeo como secuencias de fotogramas).',
           '**Misma instancia de Ollama para VLM + LLM:** Ollama puede servir Qwen3-VL como modelo de visión y como modelo de texto, lo que ahorra memoria.',
           '**El audio nativo es posible con algunos modelos:** la ficha de Gemma 4 E4B (Hugging Face) indica entrada de texto, imagen y audio, mientras que la biblioteca de Ollama indica entrada de texto e imagen para las etiquetas de gemma4 (leído el 23 de diciembre de 2026). PromptQuorum no probó la entrada de audio, así que esta guía mantiene whisper.cpp para la voz.',
-          '**Licencias (leídas el 23 de diciembre de 2026; otros componentes mencionados en esta guía tienen sus propias licencias):** whisper.cpp MIT (GitHub), Gemma 4 E4B Apache 2.0 (ficha en Hugging Face), Qwen3 8B y Qwen3-VL 8B Apache 2.0 (fichas en Hugging Face), Piper GPL-3.0. El repositorio original rhasspy/piper está archivado en GitHub; el desarrollo continúa en OHF-Voice/piper1-gpl (última versión v1.9.2, publicada el 15 de diciembre de 2026), también GPL-3.0. Revisa esa licencia y la de cada voz de Piper antes de incluir Piper en un producto de código cerrado.',
+          '**Licencias (leídas el 23 de diciembre de 2026; otros componentes mencionados en esta guía tienen sus propias licencias):** whisper.cpp MIT (GitHub), Gemma 4 E4B Apache 2.0 (ficha en Hugging Face), Qwen3 8B y Qwen3-VL 8B Apache 2.0 (fichas en Hugging Face), Piper GPL-3.0. El repositorio original rhasspy/piper (licencia MIT) está archivado en GitHub; el desarrollo continúa en OHF-Voice/piper1-gpl (última versión v1.9.2, publicada el 15 de diciembre de 2026), que usa GPL-3.0. Revisa esa licencia y la de cada voz de Piper antes de incluir Piper en un producto de código cerrado.',
         ],
       },
       whatIsMultimodal: {
@@ -2510,19 +2545,20 @@ if __name__ == "__main__":
       componentStack: {
         id: 'component-stack',
         title: 'El stack de componentes',
-        content: 'Pila completa con la memoria necesaria y el papel de cada componente.',
+        content: 'Pila completa con los tamaños de modelo indicados y el papel de cada componente.',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Según los tamaños leídos el 23 de diciembre de 2026, la pila con modelos separados suma unos 16 GB: Whisper large (3,9 GB) + Gemma 4 E4B (6,6 GB) + Qwen3 8B (5,2 GB); Piper TTS se ejecuta en la CPU.' },
+          { type: 'one-sentence', text: 'Según los tamaños leídos el 23 de diciembre de 2026, la pila con modelos separados suma unos 16 GB o más: Whisper large (3,9 GB) + Gemma 4 E4B (6,6–9,5 GB) + Qwen3 8B (5,2 GB); Piper TTS se ejecuta en la CPU.' },
           { type: 'plain-terms', text: 'Puedes reducir la suma a unos 10 GB usando Qwen3-VL 8B (6,2 GB) como modelo de visión y de texto a la vez: gestiona fotos y conversación en un solo modelo, mientras Whisper sigue encargándose de la voz y Piper de la salida de voz.' },
         ],
-        columns: ['Capa', 'Herramienta', 'Modelo', 'VRAM', 'Rol'],
+        columns: ['Capa', 'Herramienta', 'Modelo', 'Tamaño indicado', 'Rol'],
         rows: [
-          { 'Capa': 'STT', 'Herramienta': 'whisper.cpp', 'Modelo': 'Whisper large-v3', 'VRAM': '3,9 GB', 'Rol': 'Voz → transcripción de texto' },
-          { 'Capa': 'Visión', 'Herramienta': 'Ollama', 'Modelo': 'Gemma 4 E4B', 'VRAM': '6,6 GB', 'Rol': 'Imagen → descripción en texto' },
-          { 'Capa': 'Razonamiento', 'Herramienta': 'Ollama', 'Modelo': 'Qwen3 8B Q4', 'VRAM': '5,2 GB', 'Rol': 'Texto → respuesta en texto' },
-          { 'Capa': 'TTS', 'Herramienta': 'Piper', 'Modelo': 'en_US-lessac-medium', 'VRAM': 'Solo CPU', 'Rol': 'Texto → salida de voz' },
-          { 'Capa': 'Total (modelos separados)', 'Herramienta': '', 'Modelo': '', 'VRAM': '~16 GB', 'Rol': 'Pipeline completo' },
+          { 'Capa': 'STT', 'Herramienta': 'whisper.cpp', 'Modelo': 'Whisper large-v3', 'Tamaño indicado': '3,9 GB', 'Rol': 'Voz → transcripción de texto' },
+          { 'Capa': 'Visión', 'Herramienta': 'Ollama', 'Modelo': 'Gemma 4 E4B', 'Tamaño indicado': '6,6–9,5 GB', 'Rol': 'Imagen → descripción en texto' },
+          { 'Capa': 'Razonamiento', 'Herramienta': 'Ollama', 'Modelo': 'Qwen3 8B Q4', 'Tamaño indicado': '5,2 GB', 'Rol': 'Texto → respuesta en texto' },
+          { 'Capa': 'TTS', 'Herramienta': 'Piper', 'Modelo': 'en_US-lessac-medium', 'Tamaño indicado': 'Solo CPU', 'Rol': 'Texto → salida de voz' },
+          { 'Capa': 'Total (modelos separados)', 'Herramienta': '', 'Modelo': '', 'Tamaño indicado': '~16 GB o más', 'Rol': 'Pipeline completo' },
         ],
+        note: 'Los tamaños proceden de la tabla de memoria del README de whisper.cpp y de los tamaños de descarga de la biblioteca de Ollama, leídos el 23 de diciembre de 2026. Son tamaños indicados por los fabricantes y sumados, no VRAM medida; PromptQuorum no midió la VRAM. El intervalo de Gemma 4 E4B (6,6–9,5 GB) es el que Ollama indica para la etiqueta gemma4:e4b; el total usa la compilación de 6,6 GB como límite inferior.',
         callouts: [
           { type: 'tip', text: 'Usa Qwen3-VL 8B en lugar de Gemma 4 E4B + Qwen3 8B por separado para reducir la suma de tamaños a unos 10 GB. Qwen3-VL gestiona la descripción de imágenes y el razonamiento con texto en un solo modelo, sin necesidad de un VLM aparte.' },
           { type: 'tip', text: 'VLM alternativo: [Qwen3-VL 8B](/es/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB de descarga en Ollama). La ficha de Qwen indica OCR para 32 idiomas; compáralo con Gemma 4 E4B en tus propios documentos. Vale la pena probarlo si procesas documentos en chino, japonés o coreano.' },
@@ -2535,13 +2571,13 @@ if __name__ == "__main__":
         content: 'Cinco configuraciones de hardware, ordenadas por capacidad y memoria. La columna «Puede ejecutar» aplica los tamaños de modelos leídos el 23 de diciembre de 2026 (véase Datos rápidos); PromptQuorum no probó estas configuraciones.',
         columns: ['Nivel', 'GPU', 'RAM', 'Puede ejecutar'],
         rows: [
-          { 'Nivel': 'Básico', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', 'Puede ejecutar': 'Whisper small + Qwen3-VL 8B como un solo modelo (unos 7 GB según los tamaños indicados)' },
-          { 'Nivel': 'Medio', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', 'Puede ejecutar': 'Whisper large + Qwen3-VL 8B (unos 10 GB); Gemma 4 E4B + Qwen3 8B por separado (unos 16 GB) solo intercambiando modelos' },
-          { 'Nivel': 'Alto', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', 'Puede ejecutar': 'Pila separada (unos 16 GB), o Gemma 4 12B (7,7–8,0 GB de descarga) + Qwen3 8B + Whisper large' },
-          { 'Nivel': 'Apple medio', 'GPU': 'M5 Pro', 'RAM': '48 GB unificada', 'Puede ejecutar': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (unos 15 GB según los tamaños indicados); macOS y otras apps también usan memoria' },
-          { 'Nivel': 'Apple alto', 'GPU': 'M5 Max', 'RAM': '128 GB unificada', 'Puede ejecutar': 'Whisper large + Gemma 4 31B (19–20 GB de descarga) + Qwen3 8B, con margen según los tamaños indicados' },
+          { 'Nivel': 'Básico', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', 'Puede ejecutar': 'Whisper small + Qwen3-VL 8B (unos 7 GB)' },
+          { 'Nivel': 'Medio', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', 'Puede ejecutar': 'Whisper large + Qwen3-VL 8B (unos 10 GB)' },
+          { 'Nivel': 'Alto', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', 'Puede ejecutar': 'Pila separada (unos 16 GB o más)' },
+          { 'Nivel': 'Apple medio', 'GPU': 'M5 Pro', 'RAM': '48 GB unificada', 'Puede ejecutar': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (unos 15 GB)' },
+          { 'Nivel': 'Apple alto', 'GPU': 'M5 Max', 'RAM': '128 GB unificada', 'Puede ejecutar': 'Whisper large + Gemma 4 31B + Qwen3 8B' },
         ],
-        note: 'Los tamaños proceden de la tabla de memoria del README de whisper.cpp y de los tamaños de descarga de la biblioteca de Ollama (leídos el 23 de diciembre de 2026); no son VRAM medida, y la memoria de contexto, el sistema operativo y otras apps se suman. Apple indica el M5 Pro con 24, 48 o 64 GB y el M5 Max con hasta 128 GB de memoria unificada (especificaciones del MacBook Pro en apple.com, leídas el 23 de diciembre de 2026).',
+        note: 'Los tamaños proceden de la tabla de memoria del README de whisper.cpp y de los tamaños de descarga de la biblioteca de Ollama (leídos el 23 de diciembre de 2026); no son VRAM medida, y la memoria de contexto, el sistema operativo y otras apps se suman. En el nivel «Medio», los modelos separados (Gemma 4 E4B + Qwen3 8B, unos 16 GB o más) solo caben intercambiando modelos; en «Alto», una alternativa es Gemma 4 12B (7,7–8,0 GB de descarga) + Qwen3 8B + Whisper large; en «Apple medio», macOS y otras apps también usan memoria; en «Apple alto», Gemma 4 31B pesa 19–20 GB de descarga, con margen según los tamaños indicados. Apple indica el M5 Pro con 24, 48 o 64 GB y el M5 Max con hasta 128 GB de memoria unificada (especificaciones del MacBook Pro en apple.com, leídas el 23 de diciembre de 2026).',
         callouts: [
           { type: 'tip', text: 'Un M5 Max con 128 GB de memoria unificada tiene sitio para Whisper large (3,9 GB), Gemma 4 31B (19–20 GB de descarga) y Piper a la vez, según los tamaños indicados; PromptQuorum no lo probó.' },
         ],
@@ -2563,7 +2599,7 @@ if __name__ == "__main__":
         id: 'use-case-2',
         title: 'Caso de uso 2: Asistente de Q&A visual',
         content:
-          '**Apunta una cámara a un objeto o escena, haz una pregunta de forma verbal y recibe una respuesta hablada.** Este caso de uso es el equivalente local más cercano a Google Lens con interacción de voz.',
+          '**Apunta una cámara a un objeto o escena, haz una pregunta de forma verbal y recibe una respuesta hablada.** Este caso de uso funciona como Google Lens con interacción de voz, pero se ejecuta en tu propio hardware.',
         items: [
           '**Aplicaciones:** inventario de almacén (fotografía un estante y pregunta «¿Cuántas unidades de SKU-4429 hay?»), inspección de campo (fotografía daños en maquinaria y pregunta qué se ve; una respuesta de IA no es una evaluación de seguridad, así que una persona cualificada decide si es seguro operar), accesibilidad (describir objetos para personas con discapacidad visual).',
           '**Implementación:** captura un fotograma de la cámara (OpenCV `cv2.VideoCapture(0).read()`), guárdalo como JPEG y pásalo al VLM junto con la transcripción de Whisper.',
@@ -2575,9 +2611,9 @@ if __name__ == "__main__":
         id: 'use-case-3',
         title: 'Caso de uso 3: Transcripción de reunión + análisis de diapositivas',
         content:
-          '**Ejecuta Whisper continuamente durante una reunión para construir una transcripción, mientras capturas periódicamente capturas de pantalla de diapositivas para análisis con VLM. Al final, combina transcripción + contenido de diapositivas para un resumen local y puntos de acción — sin ningún servicio en la nube.**',
+          '**Ejecuta Whisper continuamente durante una reunión para construir una transcripción, mientras capturas periódicamente capturas de pantalla de diapositivas para análisis con VLM. Al final, combina transcripción + contenido de diapositivas para un resumen local y puntos de acción — siempre que ningún componente use un servicio en la nube.**',
         items: [
-          '**STT:** ejecuta faster-whisper en modo de flujo durante la reunión y acumula los segmentos en un búfer de transcripción.',
+          '**STT:** ejecuta faster-whisper sobre fragmentos de audio que tú mismo recoges durante la reunión; su función transcribe devuelve los segmentos como un generador. Acumula los segmentos en un búfer de transcripción.',
           '**Visión:** cada vez que aparezca una diapositiva nueva (detectada por diferencia en la captura de pantalla), captura la pantalla y pásala a Gemma 4 E4B para que la describa.',
           '**Combinación:** al final de la reunión (o bajo demanda), pasa la transcripción + las descripciones de las diapositivas a Qwen3 8B: «Resume esta reunión y enumera las tareas pendientes. Transcripción: [...]. Contenido de las diapositivas: [...].»',
           '**Salida:** resumen leído en voz alta (Piper TTS) + archivo de texto guardado en local.',
@@ -2588,7 +2624,7 @@ if __name__ == "__main__":
         id: 'use-case-4',
         title: 'Caso de uso 4: Herramienta de accesibilidad local',
         content:
-          '**Un pipeline multimodal local puede servir como lector de pantalla y asistente de UI controlado por voz para usuarios con discapacidades visuales o motoras — funcionando sin conexión sin las preocupaciones de privacidad de los servicios de accesibilidad en la nube.**',
+          '**Un pipeline multimodal local puede servir como lector de pantalla y asistente de UI controlado por voz para usuarios con discapacidades visuales o motoras — funcionando sin conexión, de modo que el contenido de la pantalla no se envía a un servicio de accesibilidad en la nube mientras ningún componente se conecte al exterior.**',
         items: [
           '**Lector de pantalla:** captura de pantalla cada 2 segundos → Gemma 4 E4B describe lo que hay en pantalla → Piper lo lee en voz alta. Añade comandos de voz (Whisper) para controlar qué describir a continuación.',
           '**Navegación por voz:** Whisper transcribe los comandos de voz → el LLM interpreta la intención → ejecuta acciones de teclado y ratón con pyautogui. No hace falta internet.',
@@ -2611,16 +2647,20 @@ if __name__ == "__main__":
           '**Elección del VLM:** Moondream 2 (1,7 GB de descarga en Ollama) para descripciones ligeras de fotogramas, o Gemma 4 E4B (6,6 GB de descarga) para descripciones de escena más ricas; PromptQuorum no midió la velocidad por fotograma.',
           '**Nota de hardware:** Apple indica para el Mac mini con M6 4 W en reposo y 70 W de consumo máximo (Soporte de Apple, leído el 23 de diciembre de 2026); PromptQuorum no midió el consumo de esta pila.',
         ],
+        callouts: [
+          { type: 'warning', text: 'Es información general, no asesoramiento jurídico. Las normas sobre grabar personas, cámaras y datos de voz o biométricos varían según el país (por ejemplo, el RGPD en la UE, la BIPA en Illinois, la APPI en Japón, la PIPL en China y la PIPA en Corea); revisa las normas locales de grabación y privacidad y consulta a un abogado o a tu delegado de protección de datos. No uses el modelo de visión para identificar a personas concretas por su rostro o su voz sin una base jurídica (el artículo 9 del RGPD cubre los datos biométricos tratados para identificar de forma única a una persona).' },
+        ],
       },
       orchestrator: {
         id: 'orchestrator',
         title: 'Construyendo el orquestador Python',
-        content: 'Un orquestador asíncrono en Python envía las entradas al modelo adecuado y combina las salidas. Con asyncio, el STT y el procesamiento de imágenes pueden ejecutarse en paralelo. Los comandos siguen la documentación de whisper.cpp y Piper leída el 23 de diciembre de 2026; PromptQuorum no ejecutó este script como parte de esta reseña.',
+        content: 'Un orquestador asíncrono en Python envía las entradas al modelo adecuado y combina las salidas. Con asyncio, el STT y el procesamiento de imágenes pueden ejecutarse en paralelo. Los comandos siguen la documentación de whisper.cpp y Piper leída el 23 de diciembre de 2026; PromptQuorum no ejecutó este script como parte de esta reseña. El script borra cada grabación temporal y cada archivo de audio de Piper después de usarlos; añade tus propias reglas de conservación si registras transcripciones. El bucle graba el micrófono de forma continua en ventanas de 5 segundos: avisa a las personas presentes antes de ejecutarlo.',
         codeBlock: `#!/usr/bin/env python3
 """Local multimodal orchestrator: voice + vision + text."""
 
 import asyncio
 import base64
+import os
 import re
 import subprocess
 import sys
@@ -2640,12 +2680,13 @@ PIPER_VOICE = "en_US-lessac-medium"  # python3 -m piper_tts.download_voices en_U
 SAMPLE_RATE = 16000
 
 async def transcribe_audio(audio: np.ndarray) -> str:
-    """Convert audio array to text using whisper.cpp."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
+    """Convert audio array to text using whisper.cpp (the temporary clip is deleted afterwards)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "clip.wav")
+        sf.write(wav_path, audio, SAMPLE_RATE)
         loop = asyncio.get_event_loop()
         result = await loop.run_in_executor(None, lambda: subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", f.name,
+            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", wav_path,
              "--no-timestamps", "--no-prints"],
             capture_output=True, text=True
         ))
@@ -2697,15 +2738,16 @@ def clean_for_speech(text: str) -> str:
 
 async def speak(text: str) -> None:
     """Convert text to speech using the Piper CLI (loads the voice on every call)."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "answer.wav")
         await asyncio.get_event_loop().run_in_executor(None, lambda: subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name,
+            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", wav_path,
              "--", clean_for_speech(text)],
             check=True
         ))
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
+        data, sr = sf.read(wav_path)  # read into memory; the folder is deleted on exit
+    sd.play(data, sr)
+    sd.wait()
 
 async def process_query(audio: np.ndarray, image_path: str | None = None) -> None:
     """Process a multimodal query: transcribe audio and optionally describe image in parallel."""
@@ -2794,7 +2836,7 @@ if __name__ == "__main__":
           },
           {
             q: '¿Cuál es la VRAM mínima de GPU para la pila multimodal completa?',
-            a: 'Sumando los tamaños leídos el 23 de diciembre de 2026, una configuración con VRAM compartida (todos los modelos cargados a la vez) con Whisper large (3,9 GB), Gemma 4 E4B (6,6 GB) y Qwen3 8B (5,2 GB) llega a unos 16 GB sin la memoria de contexto. Si Qwen3-VL 8B (6,2 GB) sustituye al VLM y al LLM de texto, Whisper large más Qwen3-VL 8B son unos 10 GB, y unos 7 GB con Whisper small. En una GPU de 12 GB (RTX 4070) cabe el enfoque combinado; la pila con modelos separados necesita una GPU de 24 GB o intercambiar modelos. En una GPU de 8 GB, usa un modelo más pequeño o una cuantización más agresiva e intercambia modelos entre consultas de imagen y de texto. PromptQuorum no midió la VRAM.',
+            a: 'Sumando los tamaños leídos el 23 de diciembre de 2026, una configuración con VRAM compartida (todos los modelos cargados a la vez) con Whisper large (3,9 GB), Gemma 4 E4B (6,6–9,5 GB) y Qwen3 8B (5,2 GB) llega a unos 16 GB o más sin la memoria de contexto (unos 19 GB con la variante de 9,5 GB). Si Qwen3-VL 8B (6,2 GB) sustituye al VLM y al LLM de texto, Whisper large más Qwen3-VL 8B son unos 10 GB, y unos 7 GB con Whisper small. En una GPU de 12 GB (RTX 4070) cabe el enfoque combinado; la pila con modelos separados necesita una GPU de 24 GB o intercambiar modelos. En una GPU de 8 GB, usa un modelo más pequeño o una cuantización más agresiva e intercambia modelos entre consultas de imagen y de texto. PromptQuorum no midió la VRAM.',
           },
           {
             q: '¿Puede el pipeline multimodal procesar PDF?',
@@ -2802,7 +2844,7 @@ if __name__ == "__main__":
           },
           {
             q: '¿Es el pipeline multimodal local conforme al RGPD para uso médico o legal?',
-            a: 'Un pipeline multimodal local sin tráfico de red en funcionamiento reduce el riesgo de transferencia de datos, pero el cumplimiento del RGPD depende de la base jurídica, la evaluación de impacto, la política de conservación y los procedimientos ante brechas, no solo de dónde están los datos. Comprueba con Wireshark que el proceso del pipeline no envía paquetes hacia el exterior. Si tu orquestador guarda el historial de conversaciones o archivos de imagen, esos almacenes están sujetos a requisitos estrictos de conservación y control de acceso; usa memoria volátil o almacenamiento local cifrado con plazos documentados. Para uso médico o legal, consulta con tus equipos jurídico y de cumplimiento.',
+            a: 'Un pipeline multimodal local sin tráfico de red en funcionamiento reduce el riesgo de transferencia de datos, pero el cumplimiento del RGPD depende de la base jurídica, la evaluación de impacto, la política de conservación y los procedimientos ante brechas, no solo de dónde están los datos. Comprueba con Wireshark que el proceso del pipeline no envía paquetes hacia el exterior. Si tu orquestador guarda el historial de conversaciones o archivos de imagen, esos almacenes están sujetos a requisitos estrictos de conservación y control de acceso; usa memoria volátil o almacenamiento local cifrado con plazos documentados. Para uso médico o legal, consulta con tus equipos jurídico y de cumplimiento. Es información general, no asesoramiento jurídico; revisa las normas de grabación y privacidad de tu país.',
           },
           {
             q: '¿Puedo añadir búsqueda web al pipeline multimodal?',
@@ -2831,13 +2873,13 @@ if __name__ == "__main__":
         title: 'Fuentes',
         items: [
           '[whisper.cpp en GitHub](https://github.com/ggml-org/whisper.cpp) — fuente del componente de STT, licencia MIT y tabla de memoria (leído el 23 de diciembre de 2026).',
-          '[faster-whisper en GitHub](https://github.com/SYSTRAN/faster-whisper) — alternativa de STT en Python con VAD integrado para flujo.',
+          '[faster-whisper en GitHub](https://github.com/SYSTRAN/faster-whisper) — alternativa de STT en Python con un filtro VAD de Silero que omite los tramos sin voz (leído el 23 de diciembre de 2026).',
           '[Gemma 4 en la biblioteca de Ollama](https://ollama.com/library/gemma4) — tamaños de descarga y ventanas de contexto (leídos el 23 de diciembre de 2026).',
           '[Ficha del modelo Gemma 4 E4B en Hugging Face](https://huggingface.co/google/gemma-4-E4B-it) — licencia, parámetros y tipos de entrada.',
           '[Qwen3-VL en la biblioteca de Ollama](https://ollama.com/library/qwen3-vl) y [ficha de Qwen3-VL 8B](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) — tamaños, licencia e idiomas de OCR.',
           '[Qwen3 en la biblioteca de Ollama](https://ollama.com/library/qwen3) y [ficha de Qwen3 8B](https://huggingface.co/Qwen/Qwen3-8B) — tamaño, licencia y modo de pensamiento.',
           '[Documentación de Ollama](https://docs.ollama.com/faq) — keep_alive y descarga de modelos; [modo de pensamiento](https://docs.ollama.com/capabilities/thinking).',
-          '[Piper TTS (piper1-gpl) en GitHub](https://github.com/OHF-Voice/piper1-gpl) — componente de TTS, [línea de comandos](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [servidor HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) y [lista de voces](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md).',
+          '[Piper TTS (piper1-gpl) en GitHub](https://github.com/OHF-Voice/piper1-gpl) — componente de TTS, [línea de comandos](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [servidor HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) y [lista de voces](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md); el original archivado [rhasspy/piper](https://github.com/rhasspy/piper) tiene licencia MIT (leído el 23 de diciembre de 2026).',
           '[Coqui TTS en GitHub](https://github.com/coqui-ai/TTS) — TTS alternativo con clonación de voz.',
           '[Precios de la API de OpenAI](https://developers.openai.com/api/docs/pricing) — precios de lista de GPT-5.5 y de los modelos realtime (leídos el 23 de diciembre de 2026).',
           '[Soporte de Apple: consumo del Mac mini](https://support.apple.com/es-es/103253) y [especificaciones del MacBook Pro](https://www.apple.com/es/macbook-pro/specs/) — potencia en reposo y máxima, opciones de memoria.',
@@ -2913,20 +2955,20 @@ if __name__ == "__main__":
       'Apple M5 Max 128 GB',
     ],
     leadAnswerBlock:
-      '**Um pipeline local de voz, visão e texto precisa de cerca de 10 GB de memória com o Qwen3-VL 8B sozinho (imagem e texto), ou cerca de 16 GB com modelos separados (tamanhos somados, lidos em 23 de dezembro de 2026).** A PromptQuorum não mediu isso.',
+      '**Os tamanhos listados dos modelos somam cerca de 10 GB com o Qwen3-VL 8B como modelo único de imagem e texto, ou 16 GB ou mais com modelos separados (tamanhos lidos em 23 de dezembro de 2026, sem contexto).** A PromptQuorum não mediu a memória da GPU.',
     quickAnswerTop: {
       pt: {
         question: 'Como você constrói um pipeline multimodal de IA local com voz, visão e texto em 2026?',
         answer:
-          'Combine quatro modelos especializados: whisper.cpp (voz → texto), um modelo de visão e linguagem como Gemma 4 E4B ou Qwen3-VL (imagem → descrição em texto), um LLM do Ollama como o Qwen3 8B (texto → raciocínio em texto) e o Piper TTS (texto → fala). Um orquestrador assíncrono em Python detecta o tipo de entrada, envia ao modelo certo e combina as saídas em uma resposta coerente. Somando os tamanhos listados pelo whisper.cpp e pelo Ollama (lidos em 23 de dezembro de 2026), os modelos separados somam cerca de 16 GB; com o Qwen3-VL 8B como um modelo único para imagens e texto, cerca de 10 GB. A PromptQuorum não mediu a VRAM.',
+          'Combine quatro modelos especializados: whisper.cpp (voz → texto), um modelo de visão e linguagem como Gemma 4 E4B ou Qwen3-VL (imagem → descrição em texto), um LLM do Ollama como o Qwen3 8B (texto → raciocínio em texto) e o Piper TTS (texto → fala). Um orquestrador assíncrono em Python detecta o tipo de entrada, envia ao modelo certo e combina as saídas em uma resposta coerente. Somando os tamanhos listados pelo whisper.cpp e pelo Ollama (lidos em 23 de dezembro de 2026), os modelos separados somam cerca de 16 GB ou mais (o Ollama lista o Gemma 4 E4B com 6,6–9,5 GB); com o Qwen3-VL 8B como um modelo único para imagens e texto, cerca de 10 GB. A PromptQuorum não mediu a VRAM.',
         bullets: [
           'Entrada de voz: whisper.cpp (Metal no Mac, CUDA na NVIDIA) → transcrição em texto.',
           'Entrada de imagem: Gemma 4 E4B ou Qwen3-VL 8B via Ollama → descrição em texto.',
           'Raciocínio com texto: Ollama + Qwen3 8B → texto de resposta.',
           'Saída de voz: Piper TTS (CPU) → reprodução de áudio.',
-          'Hardware pelos tamanhos listados: uma GPU de 12 GB comporta a configuração com um único modelo de visão (cerca de 10 GB); modelos separados (cerca de 16 GB) pedem uma GPU de 24 GB ou um Mac com Apple Silicon com memória unificada suficiente.',
+          'Hardware pelos tamanhos listados: uma GPU de 12 GB comporta a configuração com um único modelo de visão (cerca de 10 GB); modelos separados (cerca de 16 GB ou mais) pedem uma GPU de 24 GB ou um Mac com Apple Silicon com memória unificada suficiente.',
           'Visão e LLM podem compartilhar uma instância do Ollama (o Qwen3-VL faz os dois).',
-          'Soma dos tamanhos listados para modelos separados: cerca de 16 GB (Whisper large 3,9 GB + Gemma 4 E4B 6,6 GB + Qwen3 8B 5,2 GB) sem a memória de contexto; o Piper roda na CPU.',
+          'Soma dos tamanhos listados para modelos separados: cerca de 16 GB ou mais (Whisper large 3,9 GB + Gemma 4 E4B 6,6–9,5 GB + Qwen3 8B 5,2 GB) sem a memória de contexto; o Piper roda na CPU.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -2957,8 +2999,8 @@ if __name__ == "__main__":
         isTldr: true,
         items: [
           '**Um pipeline multimodal local são quatro modelos separados orquestrados juntos, e não um modelo único como o GPT-5.5.** O whisper.cpp cuida da voz, um VLM (Gemma 4 E4B ou Qwen3-VL) das imagens, um LLM do raciocínio com texto e o Piper da saída de voz. O orquestrador envia as entradas ao modelo certo e combina as saídas.',
-          '**O Qwen3-VL 8B pode ser ao mesmo tempo o VLM e o LLM de texto.** Ele aceita texto e imagens em um só modelo, o que reduz a soma dos tamanhos de cerca de 16 GB (modelos separados) para cerca de 10 GB (Whisper large 3,9 GB + Qwen3-VL 8B 6,2 GB). O model card da Qwen indica "Text Understanding on par with pure LLMs"; a PromptQuorum não o comparou com o Qwen3 8B.',
-          '**Hardware pelos tamanhos listados:** uma GPU de 12 GB (RTX 3060 ou RTX 4070) comporta a configuração com um único modelo; modelos separados (cerca de 16 GB) pedem uma GPU de 24 GB, como a RTX 4090, ou um Mac com Apple Silicon com memória unificada suficiente. A memória de contexto vem além disso.',
+          '**O Qwen3-VL 8B pode ser ao mesmo tempo o VLM e o LLM de texto.** Ele aceita texto e imagens em um só modelo, o que reduz a soma dos tamanhos de cerca de 16 GB ou mais (modelos separados) para cerca de 10 GB (Whisper large 3,9 GB + Qwen3-VL 8B 6,2 GB). O model card da Qwen indica "Text Understanding on par with pure LLMs"; a PromptQuorum não o comparou com o Qwen3 8B.',
+          '**Hardware pelos tamanhos listados:** uma GPU de 12 GB (RTX 3060 ou RTX 4070) comporta a configuração com um único modelo; modelos separados (cerca de 16 GB ou mais) pedem uma GPU de 24 GB, como a RTX 4090, ou um Mac com Apple Silicon com memória unificada suficiente. A memória de contexto vem além disso.',
           '**Cinco casos de uso práticos justificam a complexidade:** análise de documentos por voz, perguntas e respostas visuais com interação por voz, transcrição de reuniões com análise de slides, ferramentas locais de leitura de tela para acessibilidade e análise local de câmeras de segurança.',
           '**A orquestração assíncrona pode encurtar a espera.** O reconhecimento de voz e a visão podem rodar em paralelo quando há áudio e imagem; o LLM de texto espera os dois e gera uma resposta combinada.',
           '**Enviar a saída do LLM ao TTS em fluxo pode reduzir a espera percebida.** O áudio começa com a primeira frase completa enquanto o LLM ainda escreve o restante.',
@@ -2970,14 +3012,14 @@ if __name__ == "__main__":
         id: 'quick-facts',
         title: 'Dados rápidos',
         items: [
-          '**Tamanhos somados, modelos separados (aproximado):** cerca de 16 GB — Whisper large 3,9 GB (tabela de memória do README do whisper.cpp) + Gemma 4 E4B 6,6 GB + Qwen3 8B 5,2 GB (tamanhos de download da biblioteca do Ollama, lidos em 23 de dezembro de 2026), sem a memória de contexto. O Piper roda na CPU. A PromptQuorum não mediu a VRAM.',
+          '**Tamanhos somados, modelos separados (aproximado):** cerca de 16 GB ou mais — Whisper large 3,9 GB (tabela de memória do README do whisper.cpp) + Gemma 4 E4B 6,6–9,5 GB (faixa que o Ollama lista para a tag gemma4:e4b; com 9,5 GB a soma chega a cerca de 19 GB) + Qwen3 8B 5,2 GB (tamanhos de download da biblioteca do Ollama, lidos em 23 de dezembro de 2026), sem a memória de contexto. O Piper roda na CPU. A PromptQuorum não mediu a VRAM.',
           '**Pilha simplificada (aproximado):** cerca de 10 GB — Whisper large 3,9 GB + Qwen3-VL 8B 6,2 GB (cerca de 7 GB com o Whisper small de 0,85 GB). Um único modelo de visão cuida da compreensão de imagens e do raciocínio com texto.',
           '**Latência de voz (estimativa aproximada, não medida pela PromptQuorum; Whisper small, RTX 4070):** ~200–500 ms de STT, 500–1.500 ms até o primeiro token do LLM.',
           '**Latência do processamento de imagens (estimativa aproximada; Gemma 4 E4B, RTX 4070):** ~2–5 segundos por imagem, conforme a resolução e o prompt.',
           '**Sem vídeo em tempo real:** os VLMs deste guia processam imagens estáticas, não fluxos de vídeo contínuos. Para vídeo, extraia quadros a 1 FPS e processe cada um (o model card do Gemma 4 descreve a entrada de vídeo como sequências de quadros).',
           '**Mesma instância do Ollama para VLM + LLM:** o Ollama pode servir o Qwen3-VL como modelo de visão e como modelo de texto, economizando memória.',
           '**Áudio nativo é possível em alguns modelos:** o model card do Gemma 4 E4B (Hugging Face) lista entrada de texto, imagem e áudio, enquanto a biblioteca do Ollama lista entrada de texto e imagem para as tags do gemma4 (lido em 23 de dezembro de 2026). A PromptQuorum não testou a entrada de áudio, por isso este guia mantém o whisper.cpp para a fala.',
-          '**Licenças (lidas em 23 de dezembro de 2026; outros componentes citados neste guia têm licenças próprias):** whisper.cpp MIT (GitHub), Gemma 4 E4B Apache 2.0 (model card no Hugging Face), Qwen3 8B e Qwen3-VL 8B Apache 2.0 (model cards no Hugging Face), Piper GPL-3.0. O repositório original rhasspy/piper está arquivado no GitHub; o desenvolvimento continua em OHF-Voice/piper1-gpl (última versão v1.9.2, publicada em 15 de dezembro de 2026), também GPL-3.0. Verifique essa licença e a de cada voz do Piper antes de incluir o Piper em um produto de código fechado.',
+          '**Licenças (lidas em 23 de dezembro de 2026; outros componentes citados neste guia têm licenças próprias):** whisper.cpp MIT (GitHub), Gemma 4 E4B Apache 2.0 (model card no Hugging Face), Qwen3 8B e Qwen3-VL 8B Apache 2.0 (model cards no Hugging Face), Piper GPL-3.0. O repositório original rhasspy/piper (licença MIT) está arquivado no GitHub; o desenvolvimento continua em OHF-Voice/piper1-gpl (última versão v1.9.2, publicada em 15 de dezembro de 2026), que usa GPL-3.0. Verifique essa licença e a de cada voz do Piper antes de incluir o Piper em um produto de código fechado.',
         ],
       },
       whatIsMultimodal: {
@@ -3024,19 +3066,20 @@ if __name__ == "__main__":
       componentStack: {
         id: 'component-stack',
         title: 'O stack de componentes',
-        content: 'Pilha completa com a memória necessária e o papel de cada componente.',
+        content: 'Pilha completa com os tamanhos de modelo listados e o papel de cada componente.',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Pelos tamanhos lidos em 23 de dezembro de 2026, a pilha com modelos separados soma cerca de 16 GB: Whisper large (3,9 GB) + Gemma 4 E4B (6,6 GB) + Qwen3 8B (5,2 GB); o Piper TTS roda na CPU.' },
+          { type: 'one-sentence', text: 'Pelos tamanhos lidos em 23 de dezembro de 2026, a pilha com modelos separados soma cerca de 16 GB ou mais: Whisper large (3,9 GB) + Gemma 4 E4B (6,6–9,5 GB) + Qwen3 8B (5,2 GB); o Piper TTS roda na CPU.' },
           { type: 'plain-terms', text: 'Você pode reduzir a soma para cerca de 10 GB usando o Qwen3-VL 8B (6,2 GB) como modelo de visão e de texto ao mesmo tempo: ele cuida de fotos e conversa em um só modelo, enquanto o Whisper segue com a voz e o Piper com a saída de fala.' },
         ],
-        columns: ['Camada', 'Ferramenta', 'Modelo', 'VRAM', 'Função'],
+        columns: ['Camada', 'Ferramenta', 'Modelo', 'Tamanho listado', 'Função'],
         rows: [
-          { 'Camada': 'STT', 'Ferramenta': 'whisper.cpp', 'Modelo': 'Whisper large-v3', 'VRAM': '3,9 GB', 'Função': 'Voz → transcrição em texto' },
-          { 'Camada': 'Visão', 'Ferramenta': 'Ollama', 'Modelo': 'Gemma 4 E4B', 'VRAM': '6,6 GB', 'Função': 'Imagem → descrição em texto' },
-          { 'Camada': 'Raciocínio', 'Ferramenta': 'Ollama', 'Modelo': 'Qwen3 8B Q4', 'VRAM': '5,2 GB', 'Função': 'Texto → resposta em texto' },
-          { 'Camada': 'TTS', 'Ferramenta': 'Piper', 'Modelo': 'en_US-lessac-medium', 'VRAM': 'Só CPU', 'Função': 'Texto → saída de voz' },
-          { 'Camada': 'Total (modelos separados)', 'Ferramenta': '', 'Modelo': '', 'VRAM': '~16 GB', 'Função': 'Pipeline completo' },
+          { 'Camada': 'STT', 'Ferramenta': 'whisper.cpp', 'Modelo': 'Whisper large-v3', 'Tamanho listado': '3,9 GB', 'Função': 'Voz → transcrição em texto' },
+          { 'Camada': 'Visão', 'Ferramenta': 'Ollama', 'Modelo': 'Gemma 4 E4B', 'Tamanho listado': '6,6–9,5 GB', 'Função': 'Imagem → descrição em texto' },
+          { 'Camada': 'Raciocínio', 'Ferramenta': 'Ollama', 'Modelo': 'Qwen3 8B Q4', 'Tamanho listado': '5,2 GB', 'Função': 'Texto → resposta em texto' },
+          { 'Camada': 'TTS', 'Ferramenta': 'Piper', 'Modelo': 'en_US-lessac-medium', 'Tamanho listado': 'Só CPU', 'Função': 'Texto → saída de voz' },
+          { 'Camada': 'Total (modelos separados)', 'Ferramenta': '', 'Modelo': '', 'Tamanho listado': '~16 GB ou mais', 'Função': 'Pipeline completo' },
         ],
+        note: 'Os tamanhos vêm da tabela de memória do README do whisper.cpp e dos tamanhos de download da biblioteca do Ollama, lidos em 23 de dezembro de 2026. São tamanhos listados pelos fabricantes e somados, não VRAM medida; a PromptQuorum não mediu a VRAM. A faixa do Gemma 4 E4B (6,6–9,5 GB) é a que o Ollama lista para a tag gemma4:e4b; o total usa o build de 6,6 GB como limite inferior.',
         callouts: [
           { type: 'tip', text: 'Use o Qwen3-VL 8B no lugar de Gemma 4 E4B + Qwen3 8B separados para reduzir a soma dos tamanhos para cerca de 10 GB. O Qwen3-VL cuida da descrição de imagens e do raciocínio com texto em um só modelo, sem precisar de um VLM à parte.' },
           { type: 'tip', text: 'VLM alternativo: [Qwen3-VL 8B](/pt/power-local-llm/local-vision-models-llava-ollama-2026) (6,2 GB de download no Ollama). O model card da Qwen indica OCR para 32 idiomas; compare-o com o Gemma 4 E4B nos seus próprios documentos. Vale testar se você processa documentos em chinês, japonês ou coreano.' },
@@ -3049,13 +3092,13 @@ if __name__ == "__main__":
         content: 'Cinco configurações de hardware, ordenadas por capacidade e memória. A coluna "Pode executar" aplica os tamanhos de modelos lidos em 23 de dezembro de 2026 (veja Fatos rápidos); a PromptQuorum não testou estas configurações.',
         columns: ['Nível', 'GPU', 'RAM', 'Pode executar'],
         rows: [
-          { 'Nível': 'Básico', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', 'Pode executar': 'Whisper small + Qwen3-VL 8B como um só modelo (cerca de 7 GB pelos tamanhos listados)' },
-          { 'Nível': 'Médio', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', 'Pode executar': 'Whisper large + Qwen3-VL 8B (cerca de 10 GB); Gemma 4 E4B + Qwen3 8B separados (cerca de 16 GB) só trocando modelos' },
-          { 'Nível': 'Alto', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', 'Pode executar': 'Pilha separada (cerca de 16 GB), ou Gemma 4 12B (7,7–8,0 GB de download) + Qwen3 8B + Whisper large' },
-          { 'Nível': 'Apple médio', 'GPU': 'M5 Pro', 'RAM': '48 GB unificada', 'Pode executar': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (cerca de 15 GB pelos tamanhos listados); o macOS e outros apps também usam memória' },
-          { 'Nível': 'Apple alto', 'GPU': 'M5 Max', 'RAM': '128 GB unificada', 'Pode executar': 'Whisper large + Gemma 4 31B (19–20 GB de download) + Qwen3 8B, com folga pelos tamanhos listados' },
+          { 'Nível': 'Básico', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', 'Pode executar': 'Whisper small + Qwen3-VL 8B (cerca de 7 GB)' },
+          { 'Nível': 'Médio', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', 'Pode executar': 'Whisper large + Qwen3-VL 8B (cerca de 10 GB)' },
+          { 'Nível': 'Alto', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', 'Pode executar': 'Pilha separada (cerca de 16 GB ou mais)' },
+          { 'Nível': 'Apple médio', 'GPU': 'M5 Pro', 'RAM': '48 GB unificada', 'Pode executar': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (cerca de 15 GB)' },
+          { 'Nível': 'Apple alto', 'GPU': 'M5 Max', 'RAM': '128 GB unificada', 'Pode executar': 'Whisper large + Gemma 4 31B + Qwen3 8B' },
         ],
-        note: 'Os tamanhos vêm da tabela de memória do README do whisper.cpp e dos tamanhos de download da biblioteca do Ollama (lidos em 23 de dezembro de 2026); não são VRAM medida, e a memória de contexto, o sistema operacional e outros apps vêm além disso. A Apple lista o M5 Pro com 24, 48 ou 64 GB e o M5 Max com até 128 GB de memória unificada (especificações do MacBook Pro em apple.com, lidas em 23 de dezembro de 2026).',
+        note: 'Os tamanhos vêm da tabela de memória do README do whisper.cpp e dos tamanhos de download da biblioteca do Ollama (lidos em 23 de dezembro de 2026); não são VRAM medida, e a memória de contexto, o sistema operacional e outros apps vêm além disso. No nível «Médio», modelos separados (Gemma 4 E4B + Qwen3 8B, cerca de 16 GB ou mais) só cabem trocando modelos; no «Alto», uma alternativa é Gemma 4 12B (7,7–8,0 GB de download) + Qwen3 8B + Whisper large; no «Apple médio», o macOS e outros apps também usam memória; no «Apple alto», o Gemma 4 31B tem 19–20 GB de download, com folga pelos tamanhos listados. A Apple lista o M5 Pro com 24, 48 ou 64 GB e o M5 Max com até 128 GB de memória unificada (especificações do MacBook Pro em apple.com, lidas em 23 de dezembro de 2026).',
         callouts: [
           { type: 'tip', text: 'Um M5 Max com 128 GB de memória unificada tem espaço para Whisper large (3,9 GB), Gemma 4 31B (19–20 GB de download) e Piper ao mesmo tempo, pelos tamanhos listados; a PromptQuorum não testou.' },
         ],
@@ -3077,7 +3120,7 @@ if __name__ == "__main__":
         id: 'use-case-2',
         title: 'Caso de uso 2: Assistente de Q&A visual',
         content:
-          '**Aponte uma câmera para um objeto ou cena, faça uma pergunta de forma verbal e receba uma resposta falada.** Este caso de uso é o equivalente local mais próximo do Google Lens com interação de voz.',
+          '**Aponte uma câmera para um objeto ou cena, faça uma pergunta de forma verbal e receba uma resposta falada.** Este caso de uso funciona como o Google Lens com interação de voz, mas roda no seu próprio hardware.',
         items: [
           '**Aplicações:** inventário de depósito (fotografe uma prateleira e pergunte "Quantas unidades do SKU-4429 há aqui?"), inspeção de campo (fotografe danos em maquinário e pergunte o que aparece; uma resposta de IA não é uma avaliação de segurança, então uma pessoa qualificada decide se é seguro operar), acessibilidade (descrever objetos para pessoas com deficiência visual).',
           '**Implementação:** capture um quadro da câmera (OpenCV `cv2.VideoCapture(0).read()`), salve como JPEG e passe ao VLM junto com a transcrição do Whisper.',
@@ -3089,9 +3132,9 @@ if __name__ == "__main__":
         id: 'use-case-3',
         title: 'Caso de uso 3: Transcrição de reunião + análise de slides',
         content:
-          '**Rode o Whisper continuamente durante uma reunião para construir uma transcrição, enquanto captura periodicamente capturas de tela de slides para análise com VLM. Ao final, combine transcrição + conteúdo dos slides para um resumo local e itens de ação — sem nenhum serviço na nuvem.**',
+          '**Rode o Whisper continuamente durante uma reunião para construir uma transcrição, enquanto captura periodicamente capturas de tela de slides para análise com VLM. Ao final, combine transcrição + conteúdo dos slides para um resumo local e itens de ação — desde que nenhum componente use um serviço na nuvem.**',
         items: [
-          '**STT:** rode o faster-whisper em modo de fluxo durante a reunião e acumule os segmentos em um buffer de transcrição.',
+          '**STT:** rode o faster-whisper em trechos de áudio que você mesmo coleta durante a reunião; a função transcribe devolve os segmentos como um gerador. Acumule os segmentos em um buffer de transcrição.',
           '**Visão:** sempre que aparecer um slide novo (detectado pela diferença na captura de tela), faça uma captura e passe ao Gemma 4 E4B para descrição.',
           '**Combinação:** no fim da reunião (ou sob demanda), passe a transcrição + as descrições dos slides ao Qwen3 8B: "Resuma esta reunião e liste as tarefas. Transcrição: [...]. Conteúdo dos slides: [...]."',
           '**Saída:** resumo lido em voz alta (Piper TTS) + arquivo de texto salvo localmente.',
@@ -3102,7 +3145,7 @@ if __name__ == "__main__":
         id: 'use-case-4',
         title: 'Caso de uso 4: Ferramenta de acessibilidade local',
         content:
-          '**Um pipeline multimodal local pode servir como leitor de tela e assistente de UI controlado por voz para usuários com deficiências visuais ou motoras — funcionando offline sem as preocupações de privacidade dos serviços de acessibilidade na nuvem.**',
+          '**Um pipeline multimodal local pode servir como leitor de tela e assistente de UI controlado por voz para usuários com deficiências visuais ou motoras — funcionando offline, de modo que o conteúdo da tela não vai para um serviço de acessibilidade na nuvem enquanto nenhum componente se conectar ao exterior.**',
         items: [
           '**Leitor de tela:** captura de tela a cada 2 segundos → o Gemma 4 E4B descreve o que está na tela → o Piper lê em voz alta. Adicione comandos de voz (Whisper) para controlar o que descrever em seguida.',
           '**Navegação por voz:** o Whisper transcreve os comandos de voz → o LLM interpreta a intenção → execute ações de teclado e mouse com pyautogui. Não precisa de internet.',
@@ -3125,16 +3168,20 @@ if __name__ == "__main__":
           '**Escolha do VLM:** Moondream 2 (1,7 GB de download no Ollama) para descrições leves de quadros, ou Gemma 4 E4B (6,6 GB de download) para descrições de cena mais ricas; a PromptQuorum não mediu a velocidade por quadro.',
           '**Nota de hardware:** a Apple lista para o Mac mini com M6 4 W em repouso e 70 W de consumo máximo (Suporte da Apple, lido em 23 de dezembro de 2026); a PromptQuorum não mediu o consumo desta pilha.',
         ],
+        callouts: [
+          { type: 'warning', text: 'Esta é uma informação geral, não aconselhamento jurídico. As regras sobre gravar pessoas, câmeras e dados de voz ou biométricos variam conforme o país (por exemplo, o GDPR na UE, a BIPA em Illinois, a APPI no Japão, a PIPL na China e a PIPA na Coreia); confira as regras locais de gravação e privacidade e consulte um advogado ou o seu encarregado de proteção de dados. Não use o modelo de visão para identificar pessoas nominadas pelo rosto ou pela voz sem uma base legal (o artigo 9 do GDPR abrange dados biométricos tratados para identificar uma pessoa de forma inequívoca).' },
+        ],
       },
       orchestrator: {
         id: 'orchestrator',
         title: 'Construindo o orquestrador Python',
-        content: 'Um orquestrador assíncrono em Python envia as entradas ao modelo certo e combina as saídas. Com o asyncio, o STT e o processamento de imagens podem rodar em paralelo. Os comandos seguem a documentação do whisper.cpp e do Piper lida em 23 de dezembro de 2026; a PromptQuorum não executou este script como parte desta análise.',
+        content: 'Um orquestrador assíncrono em Python envia as entradas ao modelo certo e combina as saídas. Com o asyncio, o STT e o processamento de imagens podem rodar em paralelo. Os comandos seguem a documentação do whisper.cpp e do Piper lida em 23 de dezembro de 2026; a PromptQuorum não executou este script como parte desta análise. O script apaga cada gravação temporária e cada arquivo de áudio do Piper depois do uso; acrescente suas próprias regras de retenção se registrar transcrições. O laço grava o microfone continuamente em janelas de 5 segundos: avise as pessoas presentes antes de executá-lo.',
         codeBlock: `#!/usr/bin/env python3
 """Local multimodal orchestrator: voice + vision + text."""
 
 import asyncio
 import base64
+import os
 import re
 import subprocess
 import sys
@@ -3154,12 +3201,13 @@ PIPER_VOICE = "en_US-lessac-medium"  # python3 -m piper_tts.download_voices en_U
 SAMPLE_RATE = 16000
 
 async def transcribe_audio(audio: np.ndarray) -> str:
-    """Convert audio array to text using whisper.cpp."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
+    """Convert audio array to text using whisper.cpp (the temporary clip is deleted afterwards)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "clip.wav")
+        sf.write(wav_path, audio, SAMPLE_RATE)
         loop = asyncio.get_event_loop()
         result = await loop.run_in_executor(None, lambda: subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", f.name,
+            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", wav_path,
              "--no-timestamps", "--no-prints"],
             capture_output=True, text=True
         ))
@@ -3211,15 +3259,16 @@ def clean_for_speech(text: str) -> str:
 
 async def speak(text: str) -> None:
     """Convert text to speech using the Piper CLI (loads the voice on every call)."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "answer.wav")
         await asyncio.get_event_loop().run_in_executor(None, lambda: subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name,
+            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", wav_path,
              "--", clean_for_speech(text)],
             check=True
         ))
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
+        data, sr = sf.read(wav_path)  # read into memory; the folder is deleted on exit
+    sd.play(data, sr)
+    sd.wait()
 
 async def process_query(audio: np.ndarray, image_path: str | None = None) -> None:
     """Process a multimodal query: transcribe audio and optionally describe image in parallel."""
@@ -3308,7 +3357,7 @@ if __name__ == "__main__":
           },
           {
             q: 'Qual é a VRAM mínima de GPU para a pilha multimodal completa?',
-            a: 'Somando os tamanhos lidos em 23 de dezembro de 2026, uma configuração com VRAM compartilhada (todos os modelos carregados ao mesmo tempo) com Whisper large (3,9 GB), Gemma 4 E4B (6,6 GB) e Qwen3 8B (5,2 GB) chega a cerca de 16 GB sem a memória de contexto. Se o Qwen3-VL 8B (6,2 GB) substituir o VLM e o LLM de texto, Whisper large mais Qwen3-VL 8B são cerca de 10 GB, e cerca de 7 GB com o Whisper small. Em uma GPU de 12 GB (RTX 4070) cabe a abordagem combinada; a pilha com modelos separados pede uma GPU de 24 GB ou a troca de modelos. Em uma GPU de 8 GB, use um modelo menor ou uma quantização mais agressiva e troque os modelos entre consultas de imagem e de texto. A PromptQuorum não mediu a VRAM.',
+            a: 'Somando os tamanhos lidos em 23 de dezembro de 2026, uma configuração com VRAM compartilhada (todos os modelos carregados ao mesmo tempo) com Whisper large (3,9 GB), Gemma 4 E4B (6,6–9,5 GB) e Qwen3 8B (5,2 GB) chega a cerca de 16 GB ou mais sem a memória de contexto (cerca de 19 GB com a variante de 9,5 GB). Se o Qwen3-VL 8B (6,2 GB) substituir o VLM e o LLM de texto, Whisper large mais Qwen3-VL 8B são cerca de 10 GB, e cerca de 7 GB com o Whisper small. Em uma GPU de 12 GB (RTX 4070) cabe a abordagem combinada; a pilha com modelos separados pede uma GPU de 24 GB ou a troca de modelos. Em uma GPU de 8 GB, use um modelo menor ou uma quantização mais agressiva e troque os modelos entre consultas de imagem e de texto. A PromptQuorum não mediu a VRAM.',
           },
           {
             q: 'O pipeline multimodal consegue processar PDFs?',
@@ -3316,7 +3365,7 @@ if __name__ == "__main__":
           },
           {
             q: 'O pipeline multimodal local está em conformidade com a LGPD/GDPR para uso médico ou jurídico?',
-            a: 'Um pipeline multimodal local sem tráfego de rede durante a operação reduz o risco de transferência de dados, mas a conformidade com a LGPD ou o GDPR depende da base legal, do relatório de impacto, da política de retenção e dos procedimentos em caso de violação, e não apenas de onde os dados ficam. Confira com o Wireshark que o processo do pipeline não envia pacotes para fora. Se o seu orquestrador guarda o histórico de conversas ou arquivos de imagem, esses armazenamentos estão sujeitos a requisitos rigorosos de retenção e controle de acesso; use memória volátil ou armazenamento local criptografado com prazos documentados. Para uso médico ou jurídico, consulte suas equipes jurídica e de conformidade.',
+            a: 'Um pipeline multimodal local sem tráfego de rede durante a operação reduz o risco de transferência de dados, mas a conformidade com a LGPD ou o GDPR depende da base legal, do relatório de impacto, da política de retenção e dos procedimentos em caso de violação, e não apenas de onde os dados ficam. Confira com o Wireshark que o processo do pipeline não envia pacotes para fora. Se o seu orquestrador guarda o histórico de conversas ou arquivos de imagem, esses armazenamentos estão sujeitos a requisitos rigorosos de retenção e controle de acesso; use memória volátil ou armazenamento local criptografado com prazos documentados. Para uso médico ou jurídico, consulte suas equipes jurídica e de conformidade. Esta é uma informação geral, não aconselhamento jurídico; confira as regras de gravação e privacidade do seu país.',
           },
           {
             q: 'Posso adicionar busca na web ao pipeline multimodal?',
@@ -3345,13 +3394,13 @@ if __name__ == "__main__":
         title: 'Fontes',
         items: [
           '[whisper.cpp no GitHub](https://github.com/ggml-org/whisper.cpp) — fonte do componente de STT, licença MIT e tabela de memória (lido em 23 de dezembro de 2026).',
-          '[faster-whisper no GitHub](https://github.com/SYSTRAN/faster-whisper) — alternativa de STT em Python com VAD integrado para fluxo.',
+          '[faster-whisper no GitHub](https://github.com/SYSTRAN/faster-whisper) — alternativa de STT em Python com um filtro VAD Silero que ignora trechos sem fala (lido em 23 de dezembro de 2026).',
           '[Gemma 4 na biblioteca do Ollama](https://ollama.com/library/gemma4) — tamanhos de download e janelas de contexto (lidos em 23 de dezembro de 2026).',
           '[Model card do Gemma 4 E4B no Hugging Face](https://huggingface.co/google/gemma-4-E4B-it) — licença, parâmetros e tipos de entrada.',
           '[Qwen3-VL na biblioteca do Ollama](https://ollama.com/library/qwen3-vl) e [model card do Qwen3-VL 8B](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) — tamanhos, licença e idiomas de OCR.',
           '[Qwen3 na biblioteca do Ollama](https://ollama.com/library/qwen3) e [model card do Qwen3 8B](https://huggingface.co/Qwen/Qwen3-8B) — tamanho, licença e modo de pensamento.',
           '[Documentação do Ollama](https://docs.ollama.com/faq) — keep_alive e descarregamento de modelos; [modo de pensamento](https://docs.ollama.com/capabilities/thinking).',
-          '[Piper TTS (piper1-gpl) no GitHub](https://github.com/OHF-Voice/piper1-gpl) — componente de TTS, [linha de comando](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [servidor HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) e [lista de vozes](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md).',
+          '[Piper TTS (piper1-gpl) no GitHub](https://github.com/OHF-Voice/piper1-gpl) — componente de TTS, [linha de comando](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [servidor HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) e [lista de vozes](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md); o original arquivado [rhasspy/piper](https://github.com/rhasspy/piper) tem licença MIT (lido em 23 de dezembro de 2026).',
           '[Coqui TTS no GitHub](https://github.com/coqui-ai/TTS) — TTS alternativo com clonagem de voz.',
           '[Preços da API da OpenAI](https://developers.openai.com/api/docs/pricing) — preços de lista do GPT-5.5 e dos modelos realtime (lidos em 23 de dezembro de 2026).',
           '[Suporte da Apple: consumo do Mac mini](https://support.apple.com/pt-br/103253) e [especificações do MacBook Pro](https://www.apple.com/br/macbook-pro/specs/) — potência em repouso e máxima, opções de memória.',
@@ -3429,20 +3478,20 @@ if __name__ == "__main__":
       'Apple M5 Max 128 GB',
     ],
     leadAnswerBlock:
-      '**يحتاج خط أنابيب محلي للصوت والرؤية والنص إلى نحو 10 غيغابايت من ذاكرة وحدة معالجة الرسومات مع Qwen3-VL 8B كنموذج وحيد للصورة والنص، أو نحو 16 غيغابايت مع نماذج منفصلة (مجموع الأحجام، قُرئ في 23 ديسمبر 2026).** لم تقس PromptQuorum ذلك.',
+      '**تبلغ أحجام النماذج المذكورة مجتمعةً نحو 10 غيغابايت مع Qwen3-VL 8B كنموذج وحيد للصورة والنص، أو نحو 16 غيغابايت أو أكثر مع نماذج منفصلة (أحجام ذكرتها الجهات المطوِّرة، قُرئت في 23 ديسمبر 2026، قبل ذاكرة السياق).** لم تقس PromptQuorum ذاكرة وحدة معالجة الرسومات.',
     quickAnswerTop: {
       ar: {
         question: 'كيف تبني خط أنابيب ذكاء اصطناعي متعدد الوسائط محليًا بالصوت والرؤية والنص في 2026؟',
         answer:
-          'ادمج أربعة نماذج متخصصة: whisper.cpp (الصوت ← النص)، ونموذج رؤية-لغة مثل Gemma 4 E4B أو Qwen3-VL (الصورة ← وصف نصي)، ونموذجًا لغويًا عبر Ollama مثل Qwen3 8B (النص ← استدلال نصي)، وPiper TTS (النص ← كلام). يكشف منسِّق Python غير متزامن نوع المدخل ويوجهه إلى النموذج المناسب ويدمج المخرجات في استجابة متماسكة. بجمع الأحجام التي تذكرها whisper.cpp وOllama (قُرئ في 23 ديسمبر 2026) تبلغ النماذج المنفصلة نحو 16 غيغابايت؛ ومع Qwen3-VL 8B كنموذج واحد للصور والنص تنخفض إلى نحو 10 غيغابايت. لم تقس PromptQuorum ذاكرة VRAM.',
+          'ادمج أربعة نماذج متخصصة: whisper.cpp (الصوت ← النص)، ونموذج رؤية-لغة مثل Gemma 4 E4B أو Qwen3-VL (الصورة ← وصف نصي)، ونموذجًا لغويًا عبر Ollama مثل Qwen3 8B (النص ← استدلال نصي)، وPiper TTS (النص ← كلام). يكشف منسِّق Python غير متزامن نوع المدخل ويوجهه إلى النموذج المناسب ويدمج المخرجات في استجابة متماسكة. بجمع الأحجام التي تذكرها whisper.cpp وOllama (قُرئ في 23 ديسمبر 2026) تبلغ النماذج المنفصلة نحو 16 غيغابايت أو أكثر (تذكر Ollama أن حجم Gemma 4 E4B هو 6.6–9.5 غيغابايت)؛ ومع Qwen3-VL 8B كنموذج واحد للصور والنص تنخفض إلى نحو 10 غيغابايت. لم تقس PromptQuorum ذاكرة VRAM.',
         bullets: [
           'إدخال الصوت: whisper.cpp (Metal على Mac، CUDA على NVIDIA) ← نص مُفرَّغ.',
           'إدخال الصورة: Gemma 4 E4B أو Qwen3-VL 8B عبر Ollama ← وصف نصي.',
           'الاستدلال النصي: Ollama + Qwen3 8B ← نص الاستجابة.',
           'إخراج الصوت: Piper TTS (وحدة المعالجة المركزية) ← تشغيل صوتي.',
-          'الأجهزة بحسب الأحجام المذكورة: تتسع وحدة معالجة رسومات بسعة 12 غيغابايت لإعداد نموذج الرؤية الواحد (نحو 10 غيغابايت)؛ وتحتاج النماذج المنفصلة (نحو 16 غيغابايت) إلى وحدة بسعة 24 غيغابايت أو جهاز Mac بمعالج Apple Silicon وذاكرة موحدة كافية.',
+          'الأجهزة بحسب الأحجام المذكورة: تتسع وحدة معالجة رسومات بسعة 12 غيغابايت لإعداد نموذج الرؤية الواحد (نحو 10 غيغابايت)؛ وتحتاج النماذج المنفصلة (نحو 16 غيغابايت أو أكثر) إلى وحدة بسعة 24 غيغابايت أو جهاز Mac بمعالج Apple Silicon وذاكرة موحدة كافية.',
           'يمكن للرؤية والنموذج اللغوي مشاركة مثيل Ollama واحد (يتولى Qwen3-VL الاثنين).',
-          'مجموع الأحجام المذكورة للنماذج المنفصلة: نحو 16 غيغابايت (Whisper large 3.9 غيغابايت + Gemma 4 E4B 6.6 غيغابايت + Qwen3 8B 5.2 غيغابايت) دون ذاكرة السياق؛ ويعمل Piper على وحدة المعالجة المركزية.',
+          'مجموع الأحجام المذكورة للنماذج المنفصلة: نحو 16 غيغابايت أو أكثر (Whisper large 3.9 غيغابايت + Gemma 4 E4B 6.6–9.5 غيغابايت + Qwen3 8B 5.2 غيغابايت) دون ذاكرة السياق؛ ويعمل Piper على وحدة المعالجة المركزية.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -3473,8 +3522,8 @@ if __name__ == "__main__":
         isTldr: true,
         items: [
           '**خط الأنابيب المحلي متعدد الوسائط هو أربعة نماذج منفصلة تُنسَّق معًا، وليس نموذجًا واحدًا مثل GPT-5.5.** يتولى whisper.cpp الصوت، ونموذج الرؤية واللغة (Gemma 4 E4B أو Qwen3-VL) الصور، والنموذج اللغوي الاستدلال النصي، وPiper إخراج الصوت. يوجّه المنسِّق المدخلات إلى النموذج المناسب ويدمج المخرجات.',
-          '**يمكن لـ Qwen3-VL 8B أن يكون نموذج الرؤية والنموذج النصي معًا.** فهو يقبل النص والصور في نموذج واحد، فينخفض مجموع أحجام النماذج من نحو 16 غيغابايت (نماذج منفصلة) إلى نحو 10 غيغابايت (Whisper large 3.9 غيغابايت + Qwen3-VL 8B 6.2 غيغابايت). تذكر بطاقة نموذج Qwen عبارة "Text Understanding on par with pure LLMs"؛ ولم تقارنه PromptQuorum بـ Qwen3 8B.',
-          '**الأجهزة بحسب الأحجام المذكورة:** تتسع وحدة معالجة رسومات بسعة 12 غيغابايت (RTX 3060 أو RTX 4070) لإعداد النموذج الواحد؛ أما النماذج المنفصلة (نحو 16 غيغابايت) فتحتاج إلى وحدة بسعة 24 غيغابايت مثل RTX 4090 أو جهاز Mac بمعالج Apple Silicon وذاكرة موحدة كافية. وذاكرة السياق تضاف فوق ذلك.',
+          '**يمكن لـ Qwen3-VL 8B أن يكون نموذج الرؤية والنموذج النصي معًا.** فهو يقبل النص والصور في نموذج واحد، فينخفض مجموع أحجام النماذج من نحو 16 غيغابايت أو أكثر (نماذج منفصلة) إلى نحو 10 غيغابايت (Whisper large 3.9 غيغابايت + Qwen3-VL 8B 6.2 غيغابايت). تذكر بطاقة نموذج Qwen عبارة "Text Understanding on par with pure LLMs"؛ ولم تقارنه PromptQuorum بـ Qwen3 8B.',
+          '**الأجهزة بحسب الأحجام المذكورة:** تتسع وحدة معالجة رسومات بسعة 12 غيغابايت (RTX 3060 أو RTX 4070) لإعداد النموذج الواحد؛ أما النماذج المنفصلة (نحو 16 غيغابايت أو أكثر) فتحتاج إلى وحدة بسعة 24 غيغابايت مثل RTX 4090 أو جهاز Mac بمعالج Apple Silicon وذاكرة موحدة كافية. وذاكرة السياق تضاف فوق ذلك.',
           '**خمس حالات استخدام عملية تبرر هذا التعقيد:** تحليل المستندات بالأوامر الصوتية، والأسئلة والأجوبة البصرية مع تفاعل صوتي، ونسخ الاجتماعات مع تحليل الشرائح، وأدوات قراءة الشاشة المحلية لإمكانية الوصول، وتحليل كاميرات المراقبة محليًا.',
           '**قد يقصّر التنسيق غير المتزامن زمن الانتظار.** يمكن تشغيل التعرف على الكلام وتحليل الصورة بالتوازي عند توفر الصوت والصورة؛ ينتظر النموذج النصي كليهما ثم يولّد استجابة مدمجة.',
           '**قد يقلل بث مخرجات النموذج اللغوي إلى TTS زمن الانتظار المحسوس.** يبدأ الصوت من أول جملة مكتملة بينما يواصل النموذج كتابة الباقي.',
@@ -3486,14 +3535,14 @@ if __name__ == "__main__":
         id: 'quick-facts',
         title: 'حقائق سريعة',
         items: [
-          '**الأحجام مجموعة، نماذج منفصلة (تقريبي):** نحو 16 غيغابايت — Whisper large 3.9 غيغابايت (جدول الذاكرة في README الخاص بـ whisper.cpp) + Gemma 4 E4B 6.6 غيغابايت + Qwen3 8B 5.2 غيغابايت (أحجام التنزيل في مكتبة Ollama، قُرئ في 23 ديسمبر 2026) دون ذاكرة السياق. يعمل Piper على وحدة المعالجة المركزية. لم تقس PromptQuorum ذاكرة VRAM.',
+          '**الأحجام مجموعة، نماذج منفصلة (تقريبي):** نحو 16 غيغابايت أو أكثر — Whisper large 3.9 غيغابايت (جدول الذاكرة في README الخاص بـ whisper.cpp) + Gemma 4 E4B 6.6–9.5 غيغابايت (النطاق الذي تذكره Ollama للوسم gemma4:e4b؛ ومع 9.5 غيغابايت يبلغ المجموع نحو 19 غيغابايت) + Qwen3 8B 5.2 غيغابايت (أحجام التنزيل في مكتبة Ollama، قُرئ في 23 ديسمبر 2026) دون ذاكرة السياق. يعمل Piper على وحدة المعالجة المركزية. لم تقس PromptQuorum ذاكرة VRAM.',
           '**المجموعة المبسطة (تقريبي):** نحو 10 غيغابايت — Whisper large 3.9 غيغابايت + Qwen3-VL 8B 6.2 غيغابايت (نحو 7 غيغابايت مع Whisper small بحجم 0.85 غيغابايت). يتولى نموذج رؤية واحد فهم الصور والاستدلال النصي.',
           '**زمن الاستجابة الصوتي (تقدير تقريبي، لم تقِسه PromptQuorum؛ Whisper small، RTX 4070):** نحو 200–500 مللي ثانية للتعرف على الكلام، و500–1500 مللي ثانية حتى أول رمز من النموذج اللغوي.',
           '**زمن معالجة الصور (تقدير تقريبي؛ Gemma 4 E4B، RTX 4070):** نحو 2–5 ثوانٍ للصورة بحسب الدقة والموجّه.',
           '**لا فيديو في الزمن الحقيقي:** تعالج نماذج الرؤية واللغة في هذا الدليل صورًا ثابتة لا تدفقات فيديو متواصلة. للفيديو، استخرج إطارات بمعدل 1 إطار/ثانية وعالج كل إطار (تصف بطاقة نموذج Gemma 4 إدخال الفيديو بأنه متتاليات إطارات).',
           '**مثيل Ollama نفسه للرؤية والنموذج اللغوي:** يستطيع Ollama تقديم Qwen3-VL نموذجَ رؤية ونموذجًا نصيًا معًا، فيوفّر الذاكرة.',
           '**الصوت الأصلي ممكن في بعض النماذج:** تذكر بطاقة Gemma 4 E4B (Hugging Face) إدخال النص والصورة والصوت، بينما تذكر مكتبة Ollama إدخال النص والصورة لوسوم gemma4 (قُرئ في 23 ديسمبر 2026). لم تختبر PromptQuorum إدخال الصوت، لذا يُبقي هذا الدليل whisper.cpp للكلام.',
-          '**التراخيص (قُرئت في 23 ديسمبر 2026؛ وللمكونات الأخرى المذكورة في هذا الدليل تراخيصها الخاصة):** whisper.cpp بترخيص MIT (GitHub)، وGemma 4 E4B بترخيص Apache 2.0 (بطاقة النموذج على Hugging Face)، وQwen3 8B وQwen3-VL 8B بترخيص Apache 2.0 (بطاقتا النموذج على Hugging Face)، وPiper بترخيص GPL-3.0. مستودع rhasspy/piper الأصلي مؤرشف على GitHub؛ ويستمر التطوير في OHF-Voice/piper1-gpl (أحدث إصدار v1.9.2 نُشر في 15 ديسمبر 2026) وهو أيضًا بترخيص GPL-3.0. راجع هذا الترخيص وترخيص كل صوت من أصوات Piper قبل تضمين Piper في منتج مغلق المصدر.',
+          '**التراخيص (قُرئت في 23 ديسمبر 2026؛ وللمكونات الأخرى المذكورة في هذا الدليل تراخيصها الخاصة):** whisper.cpp بترخيص MIT (GitHub)، وGemma 4 E4B بترخيص Apache 2.0 (بطاقة النموذج على Hugging Face)، وQwen3 8B وQwen3-VL 8B بترخيص Apache 2.0 (بطاقتا النموذج على Hugging Face)، وPiper بترخيص GPL-3.0. مستودع rhasspy/piper الأصلي (بترخيص MIT) مؤرشف على GitHub؛ ويستمر التطوير في OHF-Voice/piper1-gpl (أحدث إصدار v1.9.2 نُشر في 15 ديسمبر 2026) وهو بترخيص GPL-3.0. راجع هذا الترخيص وترخيص كل صوت من أصوات Piper قبل تضمين Piper في منتج مغلق المصدر.',
         ],
       },
       whatIsMultimodal: {
@@ -3540,19 +3589,20 @@ if __name__ == "__main__":
       componentStack: {
         id: 'component-stack',
         title: 'مجموعة المكونات',
-        content: 'المجموعة الكاملة مع متطلبات الذاكرة ودور كل مكوّن.',
+        content: 'المجموعة الكاملة مع أحجام النماذج المذكورة ودور كل مكوّن.',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'بحسب الأحجام التي قُرئت في 23 ديسمبر 2026، يبلغ مجموع مجموعة النماذج المنفصلة نحو 16 غيغابايت: Whisper large (3.9 غيغابايت) + Gemma 4 E4B (6.6 غيغابايت) + Qwen3 8B (5.2 غيغابايت)؛ ويعمل Piper TTS على وحدة المعالجة المركزية.' },
+          { type: 'one-sentence', text: 'بحسب الأحجام التي قُرئت في 23 ديسمبر 2026، يبلغ مجموع مجموعة النماذج المنفصلة نحو 16 غيغابايت أو أكثر: Whisper large (3.9 غيغابايت) + Gemma 4 E4B (6.6–9.5 غيغابايت) + Qwen3 8B (5.2 غيغابايت)؛ ويعمل Piper TTS على وحدة المعالجة المركزية.' },
           { type: 'plain-terms', text: 'يمكنك خفض المجموع إلى نحو 10 غيغابايت باستخدام Qwen3-VL 8B (6.2 غيغابايت) نموذجَ رؤية ونموذجًا نصيًا معًا؛ فهو يعالج الصور والمحادثة في نموذج واحد، بينما يواصل Whisper الصوت ويواصل Piper إخراج الكلام.' },
         ],
-        columns: ['الطبقة', 'الأداة', 'النموذج', 'VRAM', 'الدور'],
+        columns: ['الطبقة', 'الأداة', 'النموذج', 'الحجم المذكور', 'الدور'],
         rows: [
-          { 'الطبقة': 'STT', 'الأداة': 'whisper.cpp', 'النموذج': 'Whisper large-v3', 'VRAM': '3.9 غيغابايت', 'الدور': 'الصوت ← نص مفرَّغ' },
-          { 'الطبقة': 'الرؤية', 'الأداة': 'Ollama', 'النموذج': 'Gemma 4 E4B', 'VRAM': '6.6 غيغابايت', 'الدور': 'الصورة ← وصف نصي' },
-          { 'الطبقة': 'الاستدلال', 'الأداة': 'Ollama', 'النموذج': 'Qwen3 8B Q4', 'VRAM': '5.2 غيغابايت', 'الدور': 'النص ← استجابة نصية' },
-          { 'الطبقة': 'TTS', 'الأداة': 'Piper', 'النموذج': 'en_US-lessac-medium', 'VRAM': 'المعالج فقط', 'الدور': 'النص ← إخراج صوتي' },
-          { 'الطبقة': 'الإجمالي (نماذج منفصلة)', 'الأداة': '', 'النموذج': '', 'VRAM': '~16 غيغابايت', 'الدور': 'خط الأنابيب الكامل' },
+          { 'الطبقة': 'STT', 'الأداة': 'whisper.cpp', 'النموذج': 'Whisper large-v3', 'الحجم المذكور': '3.9 غيغابايت', 'الدور': 'الصوت ← نص مفرَّغ' },
+          { 'الطبقة': 'الرؤية', 'الأداة': 'Ollama', 'النموذج': 'Gemma 4 E4B', 'الحجم المذكور': '6.6–9.5 غيغابايت', 'الدور': 'الصورة ← وصف نصي' },
+          { 'الطبقة': 'الاستدلال', 'الأداة': 'Ollama', 'النموذج': 'Qwen3 8B Q4', 'الحجم المذكور': '5.2 غيغابايت', 'الدور': 'النص ← استجابة نصية' },
+          { 'الطبقة': 'TTS', 'الأداة': 'Piper', 'النموذج': 'en_US-lessac-medium', 'الحجم المذكور': 'المعالج فقط', 'الدور': 'النص ← إخراج صوتي' },
+          { 'الطبقة': 'الإجمالي (نماذج منفصلة)', 'الأداة': '', 'النموذج': '', 'الحجم المذكور': '~16 غيغابايت أو أكثر', 'الدور': 'خط الأنابيب الكامل' },
         ],
+        note: 'الأحجام مأخوذة من جدول الذاكرة في README الخاص بـ whisper.cpp ومن أحجام التنزيل في مكتبة Ollama، قُرئت في 23 ديسمبر 2026. وهي أحجام ذكرتها الجهات المطوِّرة وجُمعت، وليست VRAM مقيسة؛ ولم تقس PromptQuorum ذاكرة VRAM. نطاق Gemma 4 E4B (6.6–9.5 غيغابايت) هو النطاق الذي تذكره Ollama للوسم gemma4:e4b؛ ويعتمد المجموع على إصدار 6.6 غيغابايت حدًّا أدنى.',
         callouts: [
           { type: 'tip', text: 'استخدم Qwen3-VL 8B بدلًا من Gemma 4 E4B وQwen3 8B المنفصلين لخفض مجموع الأحجام إلى نحو 10 غيغابايت. يتولى Qwen3-VL وصف الصور والاستدلال النصي في نموذج واحد، فلا حاجة إلى نموذج رؤية منفصل.' },
           { type: 'tip', text: 'نموذج رؤية بديل: [Qwen3-VL 8B](/ar/power-local-llm/local-vision-models-llava-ollama-2026) (تنزيل 6.2 غيغابايت على Ollama). تذكر بطاقة نموذج Qwen دعم OCR لـ 32 لغة؛ قارنه بـ Gemma 4 E4B على مستنداتك. يستحق التجربة إن عالجت مستندات صينية أو يابانية أو كورية.' },
@@ -3565,13 +3615,13 @@ if __name__ == "__main__":
         content: 'خمسة إعدادات للأجهزة مرتبة بحسب القدرة والذاكرة. يطبّق عمود "ما يمكن تشغيله" أحجام النماذج التي قُرئت في 23 ديسمبر 2026 (انظر حقائق سريعة)؛ ولم تختبر PromptQuorum هذه الإعدادات.',
         columns: ['المستوى', 'وحدة الرسومات', 'RAM', 'ما يمكن تشغيله'],
         rows: [
-          { 'المستوى': 'مبتدئ', 'وحدة الرسومات': 'RTX 3060 12 غيغابايت', 'RAM': '16 غيغابايت', 'ما يمكن تشغيله': 'Whisper small + Qwen3-VL 8B كنموذج واحد (نحو 7 غيغابايت بحسب الأحجام المذكورة)' },
-          { 'المستوى': 'متوسط', 'وحدة الرسومات': 'RTX 4070 12 غيغابايت', 'RAM': '32 غيغابايت', 'ما يمكن تشغيله': 'Whisper large + Qwen3-VL 8B (نحو 10 غيغابايت)؛ أما Gemma 4 E4B وQwen3 8B المنفصلان (نحو 16 غيغابايت) فبتبديل النماذج فقط' },
-          { 'المستوى': 'عالٍ', 'وحدة الرسومات': 'RTX 4090 24 غيغابايت', 'RAM': '64 غيغابايت', 'ما يمكن تشغيله': 'المجموعة المنفصلة (نحو 16 غيغابايت)، أو Gemma 4 12B (تنزيل 7.7–8.0 غيغابايت) + Qwen3 8B + Whisper large' },
-          { 'المستوى': 'Apple متوسط', 'وحدة الرسومات': 'M5 Pro', 'RAM': '48 غيغابايت موحدة', 'ما يمكن تشغيله': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (نحو 15 غيغابايت بحسب الأحجام المذكورة)؛ ويستخدم macOS والتطبيقات الأخرى ذاكرة أيضًا' },
-          { 'المستوى': 'Apple عالٍ', 'وحدة الرسومات': 'M5 Max', 'RAM': '128 غيغابايت موحدة', 'ما يمكن تشغيله': 'Whisper large + Gemma 4 31B (تنزيل 19–20 غيغابايت) + Qwen3 8B، مع فائض بحسب الأحجام المذكورة' },
+          { 'المستوى': 'مبتدئ', 'وحدة الرسومات': 'RTX 3060 12 غيغابايت', 'RAM': '16 غيغابايت', 'ما يمكن تشغيله': 'Whisper small + Qwen3-VL 8B (نحو 7 غيغابايت)' },
+          { 'المستوى': 'متوسط', 'وحدة الرسومات': 'RTX 4070 12 غيغابايت', 'RAM': '32 غيغابايت', 'ما يمكن تشغيله': 'Whisper large + Qwen3-VL 8B (نحو 10 غيغابايت)' },
+          { 'المستوى': 'عالٍ', 'وحدة الرسومات': 'RTX 4090 24 غيغابايت', 'RAM': '64 غيغابايت', 'ما يمكن تشغيله': 'مجموعة منفصلة (نحو 16 غيغابايت أو أكثر)' },
+          { 'المستوى': 'Apple متوسط', 'وحدة الرسومات': 'M5 Pro', 'RAM': '48 غيغابايت موحدة', 'ما يمكن تشغيله': 'Whisper large + Qwen3-VL 8B + Qwen3 8B (نحو 15 غيغابايت)' },
+          { 'المستوى': 'Apple عالٍ', 'وحدة الرسومات': 'M5 Max', 'RAM': '128 غيغابايت موحدة', 'ما يمكن تشغيله': 'Whisper large + Gemma 4 31B + Qwen3 8B' },
         ],
-        note: 'الأحجام مأخوذة من جدول الذاكرة في README الخاص بـ whisper.cpp ومن أحجام التنزيل في مكتبة Ollama (قُرئت في 23 ديسمبر 2026)؛ وهي ليست VRAM مقيسة، وتضاف إليها ذاكرة السياق ونظام التشغيل والتطبيقات الأخرى. تذكر Apple معالج M5 Pro بذاكرة 24 أو 48 أو 64 غيغابايت ومعالج M5 Max بذاكرة موحدة حتى 128 غيغابايت (مواصفات MacBook Pro على apple.com، قُرئت في 23 ديسمبر 2026).',
+        note: 'الأحجام مأخوذة من جدول الذاكرة في README الخاص بـ whisper.cpp ومن أحجام التنزيل في مكتبة Ollama (قُرئت في 23 ديسمبر 2026)؛ وهي ليست VRAM مقيسة، وتضاف إليها ذاكرة السياق ونظام التشغيل والتطبيقات الأخرى. في مستوى «متوسط» لا تتسع النماذج المنفصلة (Gemma 4 E4B + Qwen3 8B، نحو 16 غيغابايت أو أكثر) إلا بتبديل النماذج؛ وفي مستوى «عالٍ» بديل ممكن هو Gemma 4 12B (تنزيل 7.7–8.0 غيغابايت) + Qwen3 8B + Whisper large؛ وفي «Apple متوسط» يستخدم macOS والتطبيقات الأخرى ذاكرة أيضًا؛ وفي «Apple عالٍ» حجم تنزيل Gemma 4 31B هو 19–20 غيغابايت، مع فائض بحسب الأحجام المذكورة. تذكر Apple معالج M5 Pro بذاكرة 24 أو 48 أو 64 غيغابايت ومعالج M5 Max بذاكرة موحدة حتى 128 غيغابايت (مواصفات MacBook Pro على apple.com، قُرئت في 23 ديسمبر 2026).',
         callouts: [
           { type: 'tip', text: 'يتسع جهاز M5 Max بذاكرة موحدة 128 غيغابايت لـ Whisper large (3.9 غيغابايت) وGemma 4 31B (تنزيل 19–20 غيغابايت) وPiper معًا بحسب الأحجام المذكورة؛ ولم تختبره PromptQuorum.' },
         ],
@@ -3593,7 +3643,7 @@ if __name__ == "__main__":
         id: 'use-case-2',
         title: 'حالة الاستخدام 2: مساعد الأسئلة والأجوبة البصري',
         content:
-          '**وجِّه الكاميرا نحو كائن أو مشهد، اطرح سؤالًا شفهيًا، واستلم إجابة منطوقة.** هذه حالة الاستخدام الأقرب محليًا إلى Google Lens مع التفاعل الصوتي.',
+          '**وجِّه الكاميرا نحو كائن أو مشهد، اطرح سؤالًا شفهيًا، واستلم إجابة منطوقة.** تعمل حالة الاستخدام هذه مثل Google Lens مع التفاعل الصوتي، لكنها تعمل على جهازك أنت.',
         items: [
           '**التطبيقات:** جرد المستودعات (صوّر رفًّا واسأل "كم وحدة من SKU-4429 موجودة؟")، والفحص الميداني (صوّر تلف آلة واسأل عما يظهر؛ إجابة الذكاء الاصطناعي ليست تقييمًا للسلامة، ويقرر شخص مؤهل ما إذا كان التشغيل آمنًا)، وإمكانية الوصول (وصف الأشياء للمستخدمين ضعاف البصر).',
           '**التنفيذ:** التقط إطارًا من الكاميرا (OpenCV `cv2.VideoCapture(0).read()`)، واحفظه بصيغة JPEG، ومرّره إلى نموذج الرؤية مع النص المفرَّغ من Whisper.',
@@ -3605,9 +3655,9 @@ if __name__ == "__main__":
         id: 'use-case-3',
         title: 'حالة الاستخدام 3: نسخ الاجتماعات + تحليل الشرائح',
         content:
-          '**شغِّل Whisper باستمرار خلال الاجتماع لبناء نص مفرَّغ، مع التقاط لقطات شاشة للشرائح بصفة دورية لتحليل VLM. في النهاية، ادمج النص المفرَّغ + محتوى الشرائح للحصول على ملخص محلي وبنود عمل — دون أي خدمة سحابية.**',
+          '**شغِّل Whisper باستمرار خلال الاجتماع لبناء نص مفرَّغ، مع التقاط لقطات شاشة للشرائح بصفة دورية لتحليل VLM. في النهاية، ادمج النص المفرَّغ + محتوى الشرائح للحصول على ملخص محلي وبنود عمل — بشرط ألا يستخدم أي مكوّن خدمة سحابية.**',
         items: [
-          '**STT:** شغّل faster-whisper في وضع البث أثناء الاجتماع وجمّع المقاطع في مخزن مؤقت للنص.',
+          '**STT:** شغّل faster-whisper على مقاطع صوتية تجمعها بنفسك أثناء الاجتماع؛ وتُرجع دالة transcribe المقاطع النصية على هيئة مولّد. جمّع المقاطع في مخزن مؤقت للنص.',
           '**الرؤية:** كلما ظهرت شريحة جديدة (تُكتشف بفرق لقطات الشاشة) التقط لقطة شاشة ومرّرها إلى Gemma 4 E4B لوصفها.',
           '**الدمج:** في نهاية الاجتماع (أو عند الطلب) مرّر النص المفرَّغ مع أوصاف الشرائح إلى Qwen3 8B: "لخّص هذا الاجتماع واذكر بنود العمل. النص المفرَّغ: [...]. محتوى الشرائح: [...]."',
           '**المخرجات:** ملخص مقروء بصوت مسموع (Piper TTS) + ملف نصي محفوظ محليًا.',
@@ -3618,7 +3668,7 @@ if __name__ == "__main__":
         id: 'use-case-4',
         title: 'حالة الاستخدام 4: أداة إمكانية الوصول المحلية',
         content:
-          '**يمكن لخط الأنابيب متعدد الوسائط المحلي أن يعمل كقارئ شاشة ومساعد واجهة مستخدم بالتحكم الصوتي للمستخدمين ذوي الإعاقات البصرية أو الحركية — يعمل دون اتصال بدون مخاوف خصوصية خدمات إمكانية الوصول السحابية.**',
+          '**يمكن لخط الأنابيب متعدد الوسائط المحلي أن يعمل كقارئ شاشة ومساعد واجهة مستخدم بالتحكم الصوتي للمستخدمين ذوي الإعاقات البصرية أو الحركية — يعمل دون اتصال، فلا يُرسل محتوى الشاشة إلى خدمة إمكانية وصول سحابية ما دام لا يتصل أي مكوّن بالخارج.**',
         items: [
           '**قارئ الشاشة:** لقطة شاشة كل ثانيتين ← يصف Gemma 4 E4B ما على الشاشة ← يقرأه Piper بصوت مسموع. أضف أوامر صوتية (Whisper) للتحكم فيما يُوصف بعد ذلك.',
           '**التنقل الصوتي:** يفرّغ Whisper الأوامر الصوتية ← يفسّر النموذج اللغوي القصد ← نفّذ إجراءات لوحة المفاتيح والفأرة عبر pyautogui. لا حاجة إلى الإنترنت.',
@@ -3641,16 +3691,20 @@ if __name__ == "__main__":
           '**اختيار نموذج الرؤية:** Moondream 2 (تنزيل 1.7 غيغابايت على Ollama) لأوصاف إطارات خفيفة، أو Gemma 4 E4B (تنزيل 6.6 غيغابايت) لأوصاف مشاهد أغنى؛ ولم تقس PromptQuorum السرعة لكل إطار.',
           '**ملاحظة عن الأجهزة:** تذكر Apple لجهاز Mac mini بمعالج M6 استهلاكًا قدره 4 واط في وضع الخمول و70 واط كحد أقصى (دعم Apple، قُرئ في 23 ديسمبر 2026)؛ ولم تقس PromptQuorum استهلاك هذه المجموعة.',
         ],
+        callouts: [
+          { type: 'warning', text: 'هذه معلومات عامة وليست استشارة قانونية. تختلف قواعد تسجيل الأشخاص والكاميرات والبيانات الصوتية أو الحيوية من بلد إلى آخر (مثل GDPR في الاتحاد الأوروبي وBIPA في إلينوي وAPPI في اليابان وPIPL في الصين وPIPA في كوريا)؛ تحقق من القواعد المحلية للتسجيل والخصوصية واسأل محاميًا مؤهلًا أو مسؤول حماية البيانات لديك. لا تستخدم نموذج الرؤية لتحديد هوية أشخاص بأسمائهم من وجوههم أو أصواتهم دون أساس قانوني (تشمل المادة 9 من GDPR البيانات الحيوية التي تُعالَج لتحديد هوية شخص تحديدًا فريدًا).' },
+        ],
       },
       orchestrator: {
         id: 'orchestrator',
         title: 'بناء منسِّق Python',
-        content: 'يوجّه منسِّق Python غير متزامن المدخلات إلى النموذج المناسب ويدمج المخرجات. ويتيح asyncio تشغيل التعرف على الكلام ومعالجة الصور بالتوازي. تتبع الأوامر وثائق whisper.cpp وPiper التي قُرئت في 23 ديسمبر 2026؛ ولم تشغّل PromptQuorum هذا السكربت في إطار هذه المراجعة.',
+        content: 'يوجّه منسِّق Python غير متزامن المدخلات إلى النموذج المناسب ويدمج المخرجات. ويتيح asyncio تشغيل التعرف على الكلام ومعالجة الصور بالتوازي. تتبع الأوامر وثائق whisper.cpp وPiper التي قُرئت في 23 ديسمبر 2026؛ ولم تشغّل PromptQuorum هذا السكربت في إطار هذه المراجعة. يحذف السكربت كل تسجيل مؤقت وكل ملف صوتي من Piper بعد استخدامه؛ أضف قواعد احتفاظ خاصة بك إذا كنت تسجّل النصوص المفرَّغة. تسجّل الحلقة الميكروفون باستمرار في نوافذ مدتها 5 ثوانٍ: أبلغ الحاضرين قبل تشغيلها.',
         codeBlock: `#!/usr/bin/env python3
 """Local multimodal orchestrator: voice + vision + text."""
 
 import asyncio
 import base64
+import os
 import re
 import subprocess
 import sys
@@ -3670,12 +3724,13 @@ PIPER_VOICE = "en_US-lessac-medium"  # python3 -m piper_tts.download_voices en_U
 SAMPLE_RATE = 16000
 
 async def transcribe_audio(audio: np.ndarray) -> str:
-    """Convert audio array to text using whisper.cpp."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
+    """Convert audio array to text using whisper.cpp (the temporary clip is deleted afterwards)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "clip.wav")
+        sf.write(wav_path, audio, SAMPLE_RATE)
         loop = asyncio.get_event_loop()
         result = await loop.run_in_executor(None, lambda: subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", f.name,
+            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", wav_path,
              "--no-timestamps", "--no-prints"],
             capture_output=True, text=True
         ))
@@ -3727,15 +3782,16 @@ def clean_for_speech(text: str) -> str:
 
 async def speak(text: str) -> None:
     """Convert text to speech using the Piper CLI (loads the voice on every call)."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "answer.wav")
         await asyncio.get_event_loop().run_in_executor(None, lambda: subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name,
+            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", wav_path,
              "--", clean_for_speech(text)],
             check=True
         ))
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
+        data, sr = sf.read(wav_path)  # read into memory; the folder is deleted on exit
+    sd.play(data, sr)
+    sd.wait()
 
 async def process_query(audio: np.ndarray, image_path: str | None = None) -> None:
     """Process a multimodal query: transcribe audio and optionally describe image in parallel."""
@@ -3824,7 +3880,7 @@ if __name__ == "__main__":
           },
           {
             q: 'ما الحد الأدنى من VRAM لوحدة الرسومات للمجموعة الكاملة متعددة الوسائط؟',
-            a: 'بجمع الأحجام التي قُرئت في 23 ديسمبر 2026، يبلغ إعداد VRAM المشتركة (كل النماذج محمّلة معًا) المؤلف من Whisper large (3.9 غيغابايت) وGemma 4 E4B (6.6 غيغابايت) وQwen3 8B (5.2 غيغابايت) نحو 16 غيغابايت دون ذاكرة السياق. وإذا حلّ Qwen3-VL 8B (6.2 غيغابايت) محل نموذج الرؤية والنموذج النصي فمع Whisper large يبلغ المجموع نحو 10 غيغابايت، ونحو 7 غيغابايت مع Whisper small. وعلى وحدة 12 غيغابايت (RTX 4070) يتسع النهج المدمج؛ أما مجموعة النماذج المنفصلة فتحتاج إلى وحدة 24 غيغابايت أو إلى تبديل النماذج. وعلى وحدة 8 غيغابايت استخدم نموذجًا أصغر أو تكميمًا أشد وبدّل النماذج بين استعلامات الصور والنصوص. لم تقس PromptQuorum ذاكرة VRAM.',
+            a: 'بجمع الأحجام التي قُرئت في 23 ديسمبر 2026، يبلغ إعداد VRAM المشتركة (كل النماذج محمّلة معًا) المؤلف من Whisper large (3.9 غيغابايت) وGemma 4 E4B (6.6–9.5 غيغابايت) وQwen3 8B (5.2 غيغابايت) نحو 16 غيغابايت أو أكثر دون ذاكرة السياق (ونحو 19 غيغابايت مع إصدار 9.5 غيغابايت). وإذا حلّ Qwen3-VL 8B (6.2 غيغابايت) محل نموذج الرؤية والنموذج النصي فمع Whisper large يبلغ المجموع نحو 10 غيغابايت، ونحو 7 غيغابايت مع Whisper small. وعلى وحدة 12 غيغابايت (RTX 4070) يتسع النهج المدمج؛ أما مجموعة النماذج المنفصلة فتحتاج إلى وحدة 24 غيغابايت أو إلى تبديل النماذج. وعلى وحدة 8 غيغابايت استخدم نموذجًا أصغر أو تكميمًا أشد وبدّل النماذج بين استعلامات الصور والنصوص. لم تقس PromptQuorum ذاكرة VRAM.',
           },
           {
             q: 'هل يستطيع خط الأنابيب متعدد الوسائط معالجة ملفات PDF؟',
@@ -3832,7 +3888,7 @@ if __name__ == "__main__":
           },
           {
             q: 'هل خط الأنابيب المحلي متعدد الوسائط متوافق مع GDPR للاستخدام الطبي أو القانوني؟',
-            a: 'يخفّض خط الأنابيب المحلي الذي لا يولّد حركة شبكية أثناء التشغيل خطر نقل البيانات، لكن التوافق مع GDPR يعتمد على الأساس القانوني وتقييم أثر حماية البيانات وسياسة الاحتفاظ وإجراءات الخروقات، لا على موقع البيانات وحده. تحقق باستخدام Wireshark من أن عملية خط الأنابيب لا ترسل حزمًا إلى الخارج. وإذا كان المنسِّق يخزّن سجل المحادثات أو ملفات الصور فإن هذه المخازن تخضع لمتطلبات صارمة للاحتفاظ والتحكم في الوصول؛ فاستخدم ذاكرة مؤقتة أو تخزينًا محليًا مشفرًا مع مدد احتفاظ موثقة. وللاستخدام الطبي أو القانوني استشر فريقيك القانوني والامتثال.',
+            a: 'يخفّض خط الأنابيب المحلي الذي لا يولّد حركة شبكية أثناء التشغيل خطر نقل البيانات، لكن التوافق مع GDPR يعتمد على الأساس القانوني وتقييم أثر حماية البيانات وسياسة الاحتفاظ وإجراءات الخروقات، لا على موقع البيانات وحده. تحقق باستخدام Wireshark من أن عملية خط الأنابيب لا ترسل حزمًا إلى الخارج. وإذا كان المنسِّق يخزّن سجل المحادثات أو ملفات الصور فإن هذه المخازن تخضع لمتطلبات صارمة للاحتفاظ والتحكم في الوصول؛ فاستخدم ذاكرة مؤقتة أو تخزينًا محليًا مشفرًا مع مدد احتفاظ موثقة. وللاستخدام الطبي أو القانوني استشر فريقيك القانوني والامتثال. هذه معلومات عامة وليست استشارة قانونية؛ راجع قواعد التسجيل والخصوصية في بلدك.',
           },
           {
             q: 'هل يمكنني إضافة بحث على الويب إلى خط الأنابيب متعدد الوسائط؟',
@@ -3861,13 +3917,13 @@ if __name__ == "__main__":
         title: 'المصادر',
         items: [
           '[whisper.cpp على GitHub](https://github.com/ggml-org/whisper.cpp) — مصدر مكوّن STT وترخيص MIT وجدول الذاكرة (قُرئ في 23 ديسمبر 2026).',
-          '[faster-whisper على GitHub](https://github.com/SYSTRAN/faster-whisper) — بديل STT بلغة Python مع VAD مدمج للبث.',
+          '[faster-whisper على GitHub](https://github.com/SYSTRAN/faster-whisper) — بديل STT بلغة Python مع مرشّح Silero VAD يتخطى الأجزاء الخالية من الكلام (قُرئ في 23 ديسمبر 2026).',
           '[Gemma 4 في مكتبة Ollama](https://ollama.com/library/gemma4) — أحجام التنزيل ونوافذ السياق (قُرئت في 23 ديسمبر 2026).',
           '[بطاقة نموذج Gemma 4 E4B على Hugging Face](https://huggingface.co/google/gemma-4-E4B-it) — الترخيص والمعاملات وأنواع الإدخال.',
           '[Qwen3-VL في مكتبة Ollama](https://ollama.com/library/qwen3-vl) و[بطاقة نموذج Qwen3-VL 8B](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) — الأحجام والترخيص ولغات OCR.',
           '[Qwen3 في مكتبة Ollama](https://ollama.com/library/qwen3) و[بطاقة نموذج Qwen3 8B](https://huggingface.co/Qwen/Qwen3-8B) — الحجم والترخيص ووضع التفكير.',
           '[وثائق Ollama](https://docs.ollama.com/faq) — keep_alive وإفراغ النماذج؛ [وضع التفكير](https://docs.ollama.com/capabilities/thinking).',
-          '[Piper TTS (piper1-gpl) على GitHub](https://github.com/OHF-Voice/piper1-gpl) — مكوّن TTS، و[سطر الأوامر](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) و[خادم HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) و[قائمة الأصوات](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md).',
+          '[Piper TTS (piper1-gpl) على GitHub](https://github.com/OHF-Voice/piper1-gpl) — مكوّن TTS، و[سطر الأوامر](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md) و[خادم HTTP](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md) و[قائمة الأصوات](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)؛ والمستودع الأصلي المؤرشف [rhasspy/piper](https://github.com/rhasspy/piper) بترخيص MIT (قُرئ في 23 ديسمبر 2026).',
           '[Coqui TTS على GitHub](https://github.com/coqui-ai/TTS) — TTS بديل يدعم استنساخ الصوت.',
           '[أسعار واجهة OpenAI البرمجية](https://developers.openai.com/api/docs/pricing) — الأسعار المعلنة لـ GPT-5.5 والنماذج الفورية (قُرئت في 23 ديسمبر 2026).',
           '[دعم Apple: استهلاك Mac mini للطاقة](https://support.apple.com/ar-ae/103253) و[مواصفات MacBook Pro](https://www.apple.com/ae-ar/macbook-pro/specs/) — الطاقة في الخمول وعند الحد الأقصى وخيارات الذاكرة.',
@@ -3942,20 +3998,20 @@ if __name__ == "__main__":
       'Apple M5 Max 128 GB',
     ],
     leadAnswerBlock:
-      '**음성·비전·텍스트 로컬 파이프라인에는 Qwen3-VL 8B를 이미지·텍스트 단일 모델로 쓰면 약 10 GB, 모델을 나누면 약 16 GB의 GPU 메모리가 필요합니다(2026년 12월 23일에 읽은 크기를 합산).** PromptQuorum은 직접 측정하지 않았습니다.',
+      '**표시된 모델 크기를 합하면 Qwen3-VL 8B를 이미지·텍스트 단일 모델로 쓸 때 약 10 GB, 모델을 나눌 때 약 16 GB 이상입니다(제공처가 표시한 크기를 2026년 12월 23일에 읽어 합산, 컨텍스트 메모리 제외).** PromptQuorum은 GPU 메모리를 측정하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: '2026년 음성·비전·텍스트를 결합한 로컬 멀티모달 AI 파이프라인은 어떻게 구축합니까?',
         answer:
-          '네 가지 전문 모델을 결합합니다. whisper.cpp(음성 → 텍스트), Gemma 4 E4B 또는 Qwen3-VL 같은 비전-언어 모델(이미지 → 텍스트 설명), Ollama의 Qwen3 8B 같은 LLM(텍스트 → 텍스트 추론), Piper TTS(텍스트 → 음성)입니다. Python 비동기 오케스트레이터가 입력 유형을 감지해 알맞은 모델로 보내고, 출력을 하나의 일관된 응답으로 결합합니다. whisper.cpp와 Ollama가 표시한 크기(2026년 12월 23일에 읽음)를 합하면 모델을 나눌 때 약 16 GB이고, 이미지와 텍스트에 Qwen3-VL 8B 하나를 쓰면 약 10 GB입니다. PromptQuorum은 VRAM을 측정하지 않았습니다.',
+          '네 가지 전문 모델을 결합합니다. whisper.cpp(음성 → 텍스트), Gemma 4 E4B 또는 Qwen3-VL 같은 비전-언어 모델(이미지 → 텍스트 설명), Ollama의 Qwen3 8B 같은 LLM(텍스트 → 텍스트 추론), Piper TTS(텍스트 → 음성)입니다. Python 비동기 오케스트레이터가 입력 유형을 감지해 알맞은 모델로 보내고, 출력을 하나의 일관된 응답으로 결합합니다. whisper.cpp와 Ollama가 표시한 크기(2026년 12월 23일에 읽음)를 합하면 모델을 나눌 때 약 16 GB 이상(Ollama는 Gemma 4 E4B를 6.6–9.5 GB로 표시)이고, 이미지와 텍스트에 Qwen3-VL 8B 하나를 쓰면 약 10 GB입니다. PromptQuorum은 VRAM을 측정하지 않았습니다.',
         bullets: [
           '음성 입력: whisper.cpp(Mac은 Metal, NVIDIA는 CUDA) → 텍스트 전사.',
           '이미지 입력: Ollama를 통한 Gemma 4 E4B 또는 Qwen3-VL 8B → 텍스트 설명.',
           '텍스트 추론: Ollama + Qwen3 8B → 응답 텍스트.',
           '음성 출력: Piper TTS(CPU) → 오디오 재생.',
-          '표시된 크기 기준 하드웨어: 12 GB GPU는 비전 모델 하나로 구성하는 설정(약 10 GB)에 맞고, 모델을 나누는 설정(약 16 GB)에는 24 GB GPU 또는 통합 메모리가 충분한 Apple Silicon Mac이 필요합니다.',
+          '표시된 크기 기준 하드웨어: 12 GB GPU는 비전 모델 하나로 구성하는 설정(약 10 GB)에 맞고, 모델을 나누는 설정(약 16 GB 이상)에는 24 GB GPU 또는 통합 메모리가 충분한 Apple Silicon Mac이 필요합니다.',
           '비전과 LLM은 하나의 Ollama 인스턴스를 공유할 수 있습니다(Qwen3-VL이 둘 다 처리).',
-          '모델을 나눌 때 표시된 크기의 합: 약 16 GB(Whisper large 3.9 GB + Gemma 4 E4B 6.6 GB + Qwen3 8B 5.2 GB), 컨텍스트 메모리 제외. Piper는 CPU에서 실행됩니다.',
+          '모델을 나눌 때 표시된 크기의 합: 약 16 GB 이상(Whisper large 3.9 GB + Gemma 4 E4B 6.6–9.5 GB + Qwen3 8B 5.2 GB), 컨텍스트 메모리 제외. Piper는 CPU에서 실행됩니다.',
         ],
         updatedDate: '2026-12-23',
       },
@@ -3986,8 +4042,8 @@ if __name__ == "__main__":
         isTldr: true,
         items: [
           '**로컬 멀티모달 파이프라인은 GPT-5.5 같은 단일 모델이 아니라, 별개의 모델 네 개를 함께 조율하는 구성입니다.** whisper.cpp가 음성을, VLM(Gemma 4 E4B 또는 Qwen3-VL)이 이미지를, LLM이 텍스트 추론을, Piper가 음성 출력을 맡습니다. 오케스트레이터가 입력을 알맞은 모델로 보내고 출력을 결합합니다.',
-          '**Qwen3-VL 8B는 VLM과 텍스트 LLM을 겸할 수 있습니다.** 텍스트와 이미지를 한 모델에서 받으므로 모델 크기의 합이 약 16 GB(모델 분리)에서 약 10 GB(Whisper large 3.9 GB + Qwen3-VL 8B 6.2 GB)로 줄어듭니다. Qwen의 모델 카드에는 "Text Understanding on par with pure LLMs"라고 적혀 있으며, PromptQuorum은 Qwen3 8B와 비교하지 않았습니다.',
-          '**표시된 크기 기준 하드웨어:** 12 GB GPU(RTX 3060 또는 RTX 4070)는 단일 모델 구성에 맞습니다. 모델을 나누는 구성(약 16 GB)에는 RTX 4090 같은 24 GB GPU 또는 통합 메모리가 충분한 Apple Silicon Mac이 필요합니다. 컨텍스트 메모리는 별도입니다.',
+          '**Qwen3-VL 8B는 VLM과 텍스트 LLM을 겸할 수 있습니다.** 텍스트와 이미지를 한 모델에서 받으므로 모델 크기의 합이 약 16 GB 이상(모델 분리)에서 약 10 GB(Whisper large 3.9 GB + Qwen3-VL 8B 6.2 GB)로 줄어듭니다. Qwen의 모델 카드에는 "Text Understanding on par with pure LLMs"라고 적혀 있으며, PromptQuorum은 Qwen3 8B와 비교하지 않았습니다.',
+          '**표시된 크기 기준 하드웨어:** 12 GB GPU(RTX 3060 또는 RTX 4070)는 단일 모델 구성에 맞습니다. 모델을 나누는 구성(약 16 GB 이상)에는 RTX 4090 같은 24 GB GPU 또는 통합 메모리가 충분한 Apple Silicon Mac이 필요합니다. 컨텍스트 메모리는 별도입니다.',
           '**다섯 가지 실용 사례가 이 복잡성을 정당화합니다.** 음성 제어 문서 분석, 음성 상호작용을 갖춘 시각 Q&A, 회의 전사와 슬라이드 분석의 결합, 로컬 스크린 리더 접근성 도구, 로컬 보안 카메라 분석입니다.',
           '**비동기 오케스트레이션으로 대기 시간을 줄일 수 있습니다.** 오디오와 이미지 입력이 모두 있을 때 STT와 비전을 병렬로 실행할 수 있으며, 텍스트 LLM은 둘을 기다린 뒤 결합된 응답을 생성합니다.',
           '**LLM 출력을 TTS로 스트리밍하면 체감 지연을 줄일 수 있습니다.** LLM이 나머지 응답을 쓰는 동안 첫 번째로 완성된 문장부터 오디오를 생성하기 시작합니다.',
@@ -3999,14 +4055,14 @@ if __name__ == "__main__":
         id: 'quick-facts',
         title: '빠른 사실',
         items: [
-          '**크기의 합, 모델 분리(대략):** 약 16 GB — Whisper large 3.9 GB(whisper.cpp README의 메모리 표) + Gemma 4 E4B 6.6 GB + Qwen3 8B 5.2 GB(Ollama 라이브러리의 다운로드 크기, 2026년 12월 23일에 읽음), 컨텍스트 메모리 제외. Piper는 CPU에서 실행됩니다. PromptQuorum은 VRAM을 측정하지 않았습니다.',
+          '**크기의 합, 모델 분리(대략):** 약 16 GB 이상 — Whisper large 3.9 GB(whisper.cpp README의 메모리 표) + Gemma 4 E4B 6.6–9.5 GB(Ollama가 gemma4:e4b 태그에 표시하는 범위, 9.5 GB이면 합은 약 19 GB) + Qwen3 8B 5.2 GB(Ollama 라이브러리의 다운로드 크기, 2026년 12월 23일에 읽음), 컨텍스트 메모리 제외. Piper는 CPU에서 실행됩니다. PromptQuorum은 VRAM을 측정하지 않았습니다.',
           '**단순화한 스택(대략):** 약 10 GB — Whisper large 3.9 GB + Qwen3-VL 8B 6.2 GB(0.85 GB인 Whisper small을 쓰면 약 7 GB). 비전 모델 하나가 이미지 이해와 텍스트 추론을 맡습니다.',
           '**음성 지연(대략적 추정, PromptQuorum 측정 아님; Whisper small, RTX 4070):** STT 약 200–500 ms, LLM 첫 토큰까지 500–1,500 ms.',
           '**이미지 처리 지연(대략적 추정; Gemma 4 E4B, RTX 4070):** 해상도와 프롬프트에 따라 이미지당 약 2–5초.',
           '**실시간 비디오 미지원:** 이 가이드의 VLM은 정지 이미지를 처리하며 연속 비디오 스트림은 처리하지 않습니다. 비디오는 1 FPS로 프레임을 추출해 하나씩 처리하십시오(Gemma 4 모델 카드는 비디오 입력을 프레임 시퀀스로 설명합니다).',
           '**VLM과 LLM에 같은 Ollama 인스턴스 사용:** Ollama는 Qwen3-VL을 비전 모델과 텍스트 모델로 함께 제공할 수 있어 메모리를 절약합니다.',
           '**일부 모델은 오디오를 직접 받을 수 있습니다:** Gemma 4 E4B 모델 카드(Hugging Face)에는 텍스트·이미지·오디오 입력이 적혀 있지만, Ollama 라이브러리의 gemma4 태그에는 텍스트와 이미지 입력만 적혀 있습니다(2026년 12월 23일에 읽음). PromptQuorum은 오디오 입력을 시험하지 않았으므로, 이 가이드는 음성에 whisper.cpp를 그대로 씁니다.',
-          '**라이선스(2026년 12월 23일에 읽음; 이 가이드에 언급된 다른 구성 요소에는 각자의 라이선스가 있음):** whisper.cpp MIT(GitHub), Gemma 4 E4B Apache 2.0(Hugging Face 모델 카드), Qwen3 8B와 Qwen3-VL 8B Apache 2.0(Hugging Face 모델 카드), Piper GPL-3.0. 원래의 rhasspy/piper 저장소는 GitHub에서 보관 처리되었고, 개발은 OHF-Voice/piper1-gpl에서 이어지고 있습니다(최신 릴리스 v1.9.2, 2026년 12월 15일 게시). 역시 GPL-3.0입니다. 비공개 소스 제품에 Piper를 넣기 전에 이 라이선스와 각 Piper 음성의 라이선스를 확인하십시오.',
+          '**라이선스(2026년 12월 23일에 읽음; 이 가이드에 언급된 다른 구성 요소에는 각자의 라이선스가 있음):** whisper.cpp MIT(GitHub), Gemma 4 E4B Apache 2.0(Hugging Face 모델 카드), Qwen3 8B와 Qwen3-VL 8B Apache 2.0(Hugging Face 모델 카드), Piper GPL-3.0. 원래의 rhasspy/piper 저장소(MIT 라이선스)는 GitHub에서 보관 처리되었고, 개발은 OHF-Voice/piper1-gpl에서 이어지고 있습니다(최신 릴리스 v1.9.2, 2026년 12월 15일 게시). 이쪽은 GPL-3.0입니다. 비공개 소스 제품에 Piper를 넣기 전에 이 라이선스와 각 Piper 음성의 라이선스를 확인하십시오.',
         ],
       },
       whatIsMultimodal: {
@@ -4063,19 +4119,20 @@ if __name__ == "__main__":
       componentStack: {
         id: 'component-stack',
         title: '컴포넌트 스택',
-        content: '필요한 메모리와 각 구성 요소의 역할을 담은 전체 스택입니다.',
+        content: '표시된 모델 크기와 각 구성 요소의 역할을 담은 전체 스택입니다.',
         snippetBlocks: [
-          { type: 'one-sentence', text: '2026년 12월 23일에 읽은 크기로 보면 모델을 나눈 스택의 합은 약 16 GB입니다. Whisper large(3.9 GB) + Gemma 4 E4B(6.6 GB) + Qwen3 8B(5.2 GB)이며, Piper TTS는 CPU에서 실행됩니다.' },
+          { type: 'one-sentence', text: '2026년 12월 23일에 읽은 크기로 보면 모델을 나눈 스택의 합은 약 16 GB 이상입니다. Whisper large(3.9 GB) + Gemma 4 E4B(6.6–9.5 GB) + Qwen3 8B(5.2 GB)이며, Piper TTS는 CPU에서 실행됩니다.' },
           { type: 'plain-terms', text: 'Qwen3-VL 8B(6.2 GB)를 비전 모델과 텍스트 모델로 함께 쓰면 합을 약 10 GB로 줄일 수 있습니다. 사진과 대화를 한 모델에서 처리하고, 음성은 계속 Whisper가, 음성 출력은 Piper가 맡습니다.' },
         ],
-        columns: ['계층', '도구', '모델', 'VRAM', '역할'],
+        columns: ['계층', '도구', '모델', '표시 크기', '역할'],
         rows: [
-          { '계층': 'STT', '도구': 'whisper.cpp', '모델': 'Whisper large-v3', 'VRAM': '3.9 GB', '역할': '음성 → 텍스트 전사' },
-          { '계층': '비전', '도구': 'Ollama', '모델': 'Gemma 4 E4B', 'VRAM': '6.6 GB', '역할': '이미지 → 텍스트 설명' },
-          { '계층': '추론', '도구': 'Ollama', '모델': 'Qwen3 8B Q4', 'VRAM': '5.2 GB', '역할': '텍스트 → 텍스트 응답' },
-          { '계층': 'TTS', '도구': 'Piper', '모델': 'en_US-lessac-medium', 'VRAM': 'CPU만 사용', '역할': '텍스트 → 음성 출력' },
-          { '계층': '합계(모델 분리)', '도구': '', '모델': '', 'VRAM': '~16 GB', '역할': '전체 파이프라인' },
+          { '계층': 'STT', '도구': 'whisper.cpp', '모델': 'Whisper large-v3', '표시 크기': '3.9 GB', '역할': '음성 → 텍스트 전사' },
+          { '계층': '비전', '도구': 'Ollama', '모델': 'Gemma 4 E4B', '표시 크기': '6.6–9.5 GB', '역할': '이미지 → 텍스트 설명' },
+          { '계층': '추론', '도구': 'Ollama', '모델': 'Qwen3 8B Q4', '표시 크기': '5.2 GB', '역할': '텍스트 → 텍스트 응답' },
+          { '계층': 'TTS', '도구': 'Piper', '모델': 'en_US-lessac-medium', '표시 크기': 'CPU만 사용', '역할': '텍스트 → 음성 출력' },
+          { '계층': '합계(모델 분리)', '도구': '', '모델': '', '표시 크기': '~16 GB 이상', '역할': '전체 파이프라인' },
         ],
+        note: '크기는 whisper.cpp README의 메모리 표와 Ollama 라이브러리의 다운로드 크기에서 가져왔으며 2026년 12월 23일에 읽었습니다. 제공처가 표시한 크기를 더한 값이며 측정한 VRAM이 아닙니다. PromptQuorum은 VRAM을 측정하지 않았습니다. Gemma 4 E4B의 범위(6.6–9.5 GB)는 Ollama가 gemma4:e4b 태그에 표시하는 범위이며, 합계의 하한에는 6.6 GB 빌드를 사용했습니다.',
         callouts: [
           { type: 'tip', text: 'Gemma 4 E4B와 Qwen3 8B를 따로 쓰는 대신 Qwen3-VL 8B를 쓰면 크기의 합을 약 10 GB로 줄일 수 있습니다. Qwen3-VL은 이미지 설명과 텍스트 추론을 한 모델에서 처리하므로 별도의 VLM이 필요 없습니다.' },
           { type: 'tip', text: '대체 VLM: [Qwen3-VL 8B](/ko/power-local-llm/local-vision-models-llava-ollama-2026)(Ollama 다운로드 6.2 GB). Qwen의 모델 카드에는 32개 언어 OCR이 적혀 있으니, 직접 가진 문서로 Gemma 4 E4B와 비교해 보십시오. 중국어, 일본어, 한국어 문서를 다룬다면 시험해 볼 만합니다.' },
@@ -4088,13 +4145,13 @@ if __name__ == "__main__":
         content: '능력과 메모리 순으로 정렬한 다섯 가지 하드웨어 구성입니다. "실행 가능" 열에는 2026년 12월 23일에 읽은 모델 크기(빠른 사실 참조)를 적용했으며, PromptQuorum은 이 구성들을 시험하지 않았습니다.',
         columns: ['등급', 'GPU', 'RAM', '실행 가능'],
         rows: [
-          { '등급': '입문', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', '실행 가능': 'Whisper small + Qwen3-VL 8B를 한 모델로(표시된 크기로 약 7 GB)' },
-          { '등급': '중급', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', '실행 가능': 'Whisper large + Qwen3-VL 8B(약 10 GB). Gemma 4 E4B + Qwen3 8B를 나누는 구성(약 16 GB)은 모델을 교체할 때만' },
-          { '등급': '고급', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', '실행 가능': '분리한 스택(약 16 GB), 또는 Gemma 4 12B(다운로드 7.7–8.0 GB) + Qwen3 8B + Whisper large' },
-          { '등급': 'Apple 중급', 'GPU': 'M5 Pro', 'RAM': '48 GB 통합', '실행 가능': 'Whisper large + Qwen3-VL 8B + Qwen3 8B(표시된 크기로 약 15 GB). macOS와 다른 앱도 메모리를 사용' },
-          { '등급': 'Apple 고급', 'GPU': 'M5 Max', 'RAM': '128 GB 통합', '실행 가능': 'Whisper large + Gemma 4 31B(다운로드 19–20 GB) + Qwen3 8B, 표시된 크기로는 여유 있음' },
+          { '등급': '입문', 'GPU': 'RTX 3060 12 GB', 'RAM': '16 GB', '실행 가능': 'Whisper small + Qwen3-VL 8B(약 7 GB)' },
+          { '등급': '중급', 'GPU': 'RTX 4070 12 GB', 'RAM': '32 GB', '실행 가능': 'Whisper large + Qwen3-VL 8B(약 10 GB)' },
+          { '등급': '고급', 'GPU': 'RTX 4090 24 GB', 'RAM': '64 GB', '실행 가능': '분리한 스택(약 16 GB 이상)' },
+          { '등급': 'Apple 중급', 'GPU': 'M5 Pro', 'RAM': '48 GB 통합', '실행 가능': 'Whisper large + Qwen3-VL 8B + Qwen3 8B(약 15 GB)' },
+          { '등급': 'Apple 고급', 'GPU': 'M5 Max', 'RAM': '128 GB 통합', '실행 가능': 'Whisper large + Gemma 4 31B + Qwen3 8B' },
         ],
-        note: '크기는 whisper.cpp README의 메모리 표와 Ollama 라이브러리의 다운로드 크기(2026년 12월 23일에 읽음)에서 가져왔으며 측정한 VRAM이 아닙니다. 컨텍스트 메모리, 운영체제, 다른 앱은 별도입니다. Apple은 M5 Pro를 24·48·64 GB, M5 Max를 최대 128 GB 통합 메모리로 표시합니다(apple.com MacBook Pro 사양, 2026년 12월 23일에 읽음).',
+        note: '크기는 whisper.cpp README의 메모리 표와 Ollama 라이브러리의 다운로드 크기(2026년 12월 23일에 읽음)에서 가져왔으며 측정한 VRAM이 아닙니다. 컨텍스트 메모리, 운영체제, 다른 앱은 별도입니다. “중급” 등급에서는 모델을 나눈 구성(Gemma 4 E4B + Qwen3 8B, 약 16 GB 이상)이 모델을 교체할 때만 가능하고, “고급” 등급에서는 Gemma 4 12B(다운로드 7.7–8.0 GB) + Qwen3 8B + Whisper large도 선택할 수 있습니다. “Apple 중급”에서는 macOS와 다른 앱도 메모리를 사용하며, “Apple 고급”의 Gemma 4 31B는 다운로드 19–20 GB로 표시된 크기로는 여유가 있습니다. Apple은 M5 Pro를 24·48·64 GB, M5 Max를 최대 128 GB 통합 메모리로 표시합니다(apple.com MacBook Pro 사양, 2026년 12월 23일에 읽음).',
         callouts: [
           { type: 'tip', text: '128 GB 통합 메모리의 M5 Max는 표시된 크기로 Whisper large(3.9 GB), Gemma 4 31B(다운로드 19–20 GB), Piper를 동시에 올릴 여유가 있습니다. PromptQuorum은 시험하지 않았습니다.' },
         ],
@@ -4116,7 +4173,7 @@ if __name__ == "__main__":
         id: 'use-case-2',
         title: '사용 사례 2: 시각적 Q&A 어시스턴트',
         content:
-          '**카메라를 물체나 장면에 향하고 음성으로 질문하면 음성 응답을 받습니다.** 이 사용 사례는 음성 상호작용이 가능한 Google Lens에 가장 가까운 로컬 동등물입니다.',
+          '**카메라를 물체나 장면에 향하고 음성으로 질문하면 음성 응답을 받습니다.** 이 사용 사례는 음성 상호작용이 가능한 Google Lens처럼 동작하지만, 내 하드웨어에서 실행됩니다.',
         items: [
           '**활용:** 창고 재고(선반을 촬영하고 "SKU-4429는 몇 개 있습니까?"라고 질문), 현장 점검(기계 손상을 촬영하고 무엇이 보이는지 질문. AI의 답은 안전 평가가 아니므로 작동이 안전한지는 자격을 갖춘 사람이 판단), 접근성(시각 장애인을 위해 사물을 설명).',
           '**구현:** 카메라 프레임을 캡처하고(OpenCV `cv2.VideoCapture(0).read()`), JPEG로 저장한 뒤 Whisper 전사와 함께 VLM에 전달합니다.',
@@ -4128,9 +4185,9 @@ if __name__ == "__main__":
         id: 'use-case-3',
         title: '사용 사례 3: 회의 전사 + 슬라이드 분석',
         content:
-          '**회의 중 Whisper를 지속적으로 실행하여 전사를 구축하고, 주기적으로 슬라이드 스크린샷을 캡처하여 VLM으로 분석합니다. 마지막에 전사 + 슬라이드 내용을 결합하여 로컬 요약과 실행 항목을 생성합니다 — 클라우드 서비스를 사용하지 않습니다.**',
+          '**회의 중 Whisper를 지속적으로 실행하여 전사를 구축하고, 주기적으로 슬라이드 스크린샷을 캡처하여 VLM으로 분석합니다. 마지막에 전사 + 슬라이드 내용을 결합하여 로컬 요약과 실행 항목을 생성합니다 — 어떤 구성 요소도 클라우드 서비스를 쓰지 않는 경우입니다.**',
         items: [
-          '**STT:** 회의 중 faster-whisper를 스트리밍 모드로 실행하고 세그먼트를 전사 버퍼에 쌓습니다.',
+          '**STT:** 회의 중 직접 모은 오디오 조각에 faster-whisper를 실행합니다(transcribe 함수는 세그먼트를 제너레이터로 반환합니다). 세그먼트를 전사 버퍼에 쌓습니다.',
           '**비전:** 새 슬라이드가 나타날 때마다(화면 캡처 차이로 감지) 스크린샷을 찍어 Gemma 4 E4B에 설명을 맡깁니다.',
           '**결합:** 회의가 끝나면(또는 필요할 때) 전사와 슬라이드 설명을 Qwen3 8B에 전달합니다. "이 회의를 요약하고 할 일을 나열하십시오. 전사: [...]. 슬라이드 내용: [...]."',
           '**출력:** 소리 내어 읽는 요약(Piper TTS) + 로컬에 저장된 텍스트 파일.',
@@ -4141,7 +4198,7 @@ if __name__ == "__main__":
         id: 'use-case-4',
         title: '사용 사례 4: 로컬 접근성 도구',
         content:
-          '**로컬 멀티모달 파이프라인은 시각 또는 운동 장애가 있는 사용자를 위한 화면 읽기 도구 및 음성 제어 UI 어시스턴트 역할을 할 수 있습니다 — 클라우드 접근성 서비스의 개인 정보 우려 없이 오프라인으로 작동합니다.**',
+          '**로컬 멀티모달 파이프라인은 시각 또는 운동 장애가 있는 사용자를 위한 화면 읽기 도구 및 음성 제어 UI 어시스턴트 역할을 할 수 있습니다 — 오프라인으로 작동하므로, 어떤 구성 요소도 외부와 통신하지 않는 한 화면 내용이 클라우드 접근성 서비스로 전송되지 않습니다.**',
         items: [
           '**스크린 리더:** 2초마다 스크린샷 → Gemma 4 E4B가 화면 내용을 설명 → Piper가 소리 내어 읽습니다. 음성 명령(Whisper)을 더하면 다음에 무엇을 설명할지 지시할 수 있습니다.',
           '**음성 탐색:** Whisper가 음성 명령을 전사 → LLM이 의도를 해석 → pyautogui로 키보드와 마우스 동작을 실행합니다. 인터넷이 필요 없습니다.',
@@ -4164,16 +4221,20 @@ if __name__ == "__main__":
           '**VLM 선택:** 가벼운 프레임 설명에는 Moondream 2(Ollama 다운로드 1.7 GB), 더 풍부한 장면 설명에는 Gemma 4 E4B(다운로드 6.6 GB). PromptQuorum은 프레임당 속도를 측정하지 않았습니다.',
           '**하드웨어 참고:** Apple은 M6 탑재 Mac mini의 전력 소비를 유휴 4 W, 최대 70 W로 표시합니다(Apple 지원, 2026년 12월 23일에 읽음). PromptQuorum은 이 스택의 소비 전력을 측정하지 않았습니다.',
         ],
+        callouts: [
+          { type: 'warning', text: '이는 일반 정보이며 법률 자문이 아닙니다. 사람 녹음, 카메라, 음성·생체 데이터에 관한 규칙은 나라마다 다릅니다(예: EU의 GDPR, 일리노이주의 BIPA, 일본의 APPI, 중국의 PIPL, 한국의 PIPA). 현지의 녹음·개인정보 규칙을 확인하고 자격을 갖춘 변호사나 개인정보 보호책임자와 상의하십시오. 법적 근거 없이 비전 모델로 얼굴이나 목소리를 통해 특정 개인을 식별하지 마십시오(GDPR 제9조는 개인을 고유하게 식별하기 위해 처리되는 생체 데이터를 다룹니다).' },
+        ],
       },
       orchestrator: {
         id: 'orchestrator',
         title: 'Python 오케스트레이터 구축',
-        content: 'Python 비동기 오케스트레이터가 입력을 알맞은 모델로 보내고 출력을 결합합니다. asyncio를 쓰면 STT와 이미지 처리를 병렬로 실행할 수 있습니다. 명령은 2026년 12월 23일에 읽은 whisper.cpp와 Piper 문서를 따랐으며, PromptQuorum은 이 리뷰의 일환으로 이 스크립트를 실행하지 않았습니다.',
+        content: 'Python 비동기 오케스트레이터가 입력을 알맞은 모델로 보내고 출력을 결합합니다. asyncio를 쓰면 STT와 이미지 처리를 병렬로 실행할 수 있습니다. 명령은 2026년 12월 23일에 읽은 whisper.cpp와 Piper 문서를 따랐으며, PromptQuorum은 이 리뷰의 일환으로 이 스크립트를 실행하지 않았습니다. 이 스크립트는 사용 후 임시 녹음과 Piper 오디오 파일을 삭제합니다. 전사문을 기록한다면 직접 보관 규칙을 추가하십시오. 루프는 마이크를 5초 단위로 계속 녹음하므로, 실행하기 전에 주변 사람들에게 알리십시오.',
         codeBlock: `#!/usr/bin/env python3
 """Local multimodal orchestrator: voice + vision + text."""
 
 import asyncio
 import base64
+import os
 import re
 import subprocess
 import sys
@@ -4193,12 +4254,13 @@ PIPER_VOICE = "en_US-lessac-medium"  # python3 -m piper_tts.download_voices en_U
 SAMPLE_RATE = 16000
 
 async def transcribe_audio(audio: np.ndarray) -> str:
-    """Convert audio array to text using whisper.cpp."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
-        sf.write(f.name, audio, SAMPLE_RATE)
+    """Convert audio array to text using whisper.cpp (the temporary clip is deleted afterwards)."""
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "clip.wav")
+        sf.write(wav_path, audio, SAMPLE_RATE)
         loop = asyncio.get_event_loop()
         result = await loop.run_in_executor(None, lambda: subprocess.run(
-            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", f.name,
+            [WHISPER_BIN, "-m", WHISPER_MODEL, "-l", WHISPER_LANG, "-f", wav_path,
              "--no-timestamps", "--no-prints"],
             capture_output=True, text=True
         ))
@@ -4250,15 +4312,16 @@ def clean_for_speech(text: str) -> str:
 
 async def speak(text: str) -> None:
     """Convert text to speech using the Piper CLI (loads the voice on every call)."""
-    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as f:
+    with tempfile.TemporaryDirectory() as tmp:
+        wav_path = os.path.join(tmp, "answer.wav")
         await asyncio.get_event_loop().run_in_executor(None, lambda: subprocess.run(
-            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", f.name,
+            [sys.executable, "-m", "piper_tts", "-m", PIPER_VOICE, "-f", wav_path,
              "--", clean_for_speech(text)],
             check=True
         ))
-        data, sr = sf.read(f.name)
-        sd.play(data, sr)
-        sd.wait()
+        data, sr = sf.read(wav_path)  # read into memory; the folder is deleted on exit
+    sd.play(data, sr)
+    sd.wait()
 
 async def process_query(audio: np.ndarray, image_path: str | None = None) -> None:
     """Process a multimodal query: transcribe audio and optionally describe image in parallel."""
@@ -4347,7 +4410,7 @@ if __name__ == "__main__":
           },
           {
             q: '전체 멀티모달 스택에 필요한 최소 GPU VRAM은 얼마입니까?',
-            a: '2026년 12월 23일에 읽은 크기를 합하면, 모든 모델을 동시에 로드하는 VRAM 공유 구성은 Whisper large(3.9 GB), Gemma 4 E4B(6.6 GB), Qwen3 8B(5.2 GB)로 컨텍스트 메모리를 제외하고 약 16 GB입니다. Qwen3-VL 8B(6.2 GB)가 VLM과 텍스트 LLM을 대신하면 Whisper large와 합쳐 약 10 GB, Whisper small이면 약 7 GB입니다. 12 GB GPU(RTX 4070)에는 겸용 방식이 맞고, 모델을 나눈 스택에는 24 GB GPU 또는 모델 교체가 필요합니다. 8 GB GPU에서는 더 작은 모델이나 더 강한 양자화를 쓰고, 이미지 쿼리와 텍스트 쿼리 사이에 모델을 교체하십시오. PromptQuorum은 VRAM을 측정하지 않았습니다.',
+            a: '2026년 12월 23일에 읽은 크기를 합하면, 모든 모델을 동시에 로드하는 VRAM 공유 구성은 Whisper large(3.9 GB), Gemma 4 E4B(6.6–9.5 GB), Qwen3 8B(5.2 GB)로 컨텍스트 메모리를 제외하고 약 16 GB 이상입니다(9.5 GB 변형이면 약 19 GB). Qwen3-VL 8B(6.2 GB)가 VLM과 텍스트 LLM을 대신하면 Whisper large와 합쳐 약 10 GB, Whisper small이면 약 7 GB입니다. 12 GB GPU(RTX 4070)에는 겸용 방식이 맞고, 모델을 나눈 스택에는 24 GB GPU 또는 모델 교체가 필요합니다. 8 GB GPU에서는 더 작은 모델이나 더 강한 양자화를 쓰고, 이미지 쿼리와 텍스트 쿼리 사이에 모델을 교체하십시오. PromptQuorum은 VRAM을 측정하지 않았습니다.',
           },
           {
             q: '멀티모달 파이프라인이 PDF를 처리할 수 있습니까?',
@@ -4355,7 +4418,7 @@ if __name__ == "__main__":
           },
           {
             q: '로컬 멀티모달 파이프라인은 의료나 법률 용도에서 GDPR을 준수합니까?',
-            a: '실행 중 네트워크 트래픽이 없는 로컬 멀티모달 파이프라인은 데이터 전송 위험을 낮추지만, GDPR 준수 여부는 데이터 위치만이 아니라 법적 근거, 영향 평가, 보관 정책, 침해 대응 절차에 달려 있습니다. Wireshark로 파이프라인 프로세스가 외부로 패킷을 보내지 않는지 확인하십시오. 오케스트레이터가 대화 기록이나 이미지 파일을 저장한다면 그 저장소에는 엄격한 보관 및 접근 통제 요건이 적용됩니다. 휘발성 메모리 또는 보관 기간을 문서화한 암호화 로컬 저장소를 쓰십시오. 의료나 법률 용도에서는 법무 및 컴플라이언스 팀과 상의하십시오.',
+            a: '실행 중 네트워크 트래픽이 없는 로컬 멀티모달 파이프라인은 데이터 전송 위험을 낮추지만, GDPR 준수 여부는 데이터 위치만이 아니라 법적 근거, 영향 평가, 보관 정책, 침해 대응 절차에 달려 있습니다. Wireshark로 파이프라인 프로세스가 외부로 패킷을 보내지 않는지 확인하십시오. 오케스트레이터가 대화 기록이나 이미지 파일을 저장한다면 그 저장소에는 엄격한 보관 및 접근 통제 요건이 적용됩니다. 휘발성 메모리 또는 보관 기간을 문서화한 암호화 로컬 저장소를 쓰십시오. 의료나 법률 용도에서는 법무 및 컴플라이언스 팀과 상의하십시오. 이는 일반 정보이며 법률 자문이 아닙니다. 거주 국가의 녹음 및 개인정보 규칙을 확인하십시오.',
           },
           {
             q: '멀티모달 파이프라인에 웹 검색을 추가할 수 있습니까?',
@@ -4384,13 +4447,13 @@ if __name__ == "__main__":
         title: '출처',
         items: [
           '[GitHub의 whisper.cpp](https://github.com/ggml-org/whisper.cpp) — STT 구성 요소 소스, MIT 라이선스, 메모리 표(2026년 12월 23일에 읽음).',
-          '[GitHub의 faster-whisper](https://github.com/SYSTRAN/faster-whisper) — 스트리밍용 VAD를 내장한 Python STT 대안.',
+          '[GitHub의 faster-whisper](https://github.com/SYSTRAN/faster-whisper) — 음성이 없는 구간을 건너뛰는 Silero VAD 필터를 갖춘 Python STT 대안(2026년 12월 23일에 읽음).',
           '[Ollama 라이브러리의 Gemma 4](https://ollama.com/library/gemma4) — 다운로드 크기와 컨텍스트 윈도(2026년 12월 23일에 읽음).',
           '[Hugging Face의 Gemma 4 E4B 모델 카드](https://huggingface.co/google/gemma-4-E4B-it) — 라이선스, 매개변수, 입력 유형.',
           '[Ollama 라이브러리의 Qwen3-VL](https://ollama.com/library/qwen3-vl)과 [Qwen3-VL 8B 모델 카드](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) — 크기, 라이선스, OCR 언어.',
           '[Ollama 라이브러리의 Qwen3](https://ollama.com/library/qwen3)과 [Qwen3 8B 모델 카드](https://huggingface.co/Qwen/Qwen3-8B) — 크기, 라이선스, 사고 모드.',
           '[Ollama 문서](https://docs.ollama.com/faq) — keep_alive와 모델 언로드, [사고 모드](https://docs.ollama.com/capabilities/thinking).',
-          '[GitHub의 Piper TTS(piper1-gpl)](https://github.com/OHF-Voice/piper1-gpl) — TTS 구성 요소, [명령줄](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [HTTP 서버](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md), [음성 목록](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md).',
+          '[GitHub의 Piper TTS(piper1-gpl)](https://github.com/OHF-Voice/piper1-gpl) — TTS 구성 요소, [명령줄](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/CLI.md), [HTTP 서버](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/API_HTTP.md), [음성 목록](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md). 보관 처리된 원본 [rhasspy/piper](https://github.com/rhasspy/piper)는 MIT 라이선스입니다(2026년 12월 23일에 읽음).',
           '[GitHub의 Coqui TTS](https://github.com/coqui-ai/TTS) — 음성 클로닝을 지원하는 대체 TTS.',
           '[OpenAI API 가격](https://developers.openai.com/api/docs/pricing) — GPT-5.5와 실시간 모델의 정가(2026년 12월 23일에 읽음).',
           '[Apple 지원: Mac mini 전력 소비](https://support.apple.com/ko-kr/103253)와 [MacBook Pro 사양](https://www.apple.com/kr/macbook-pro/specs/) — 유휴·최대 전력, 메모리 옵션.',
