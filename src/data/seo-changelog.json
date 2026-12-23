@@ -136946,5 +136946,139 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ccefa4a4-b0be-403c-9a48-a3729a59f3ad",
+    "slug": "power-local-llm/firecrawl-review",
+    "date": "2026-12-23T16:44:12.563Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Firecrawl turns websites into LLM-ready markdown or JSON through an AGPL-3.0 API. Self-hosting, Ollama support, pricing and limits explained.",
+        "new": "Firecrawl turns websites into LLM-ready markdown or JSON. What its docs say about the AGPL-3.0 code, Firecrawl Local, self-hosting, Ollama and pricing."
+      },
+      {
+        "field": "de.title",
+        "old": "Firecrawl Review: Open-Source-Web-Daten-API für LLM-Pipelines",
+        "new": "Firecrawl Rezension: Open-Source-Web-Daten-API für LLM-Pipelines"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Firecrawl Review: Open-Source-Scraping-API für LLMs",
+        "new": "Firecrawl Rezension: Kosten, Self-Hosting und Ollama"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Firecrawl ist eine AGPL-3.0-Web-Daten-API, die Websites in LLM-taugliches Markdown oder JSON umwandelt. Self-Hosting, Ollama, Preise und Grenzen erklärt.",
+        "new": "Firecrawl Kosten und Gratis-Plan: Was die Doku zu AGPL-3.0, Firecrawl Local, Self-Hosting und Ollama sagt. Wandelt Websites in Markdown oder JSON um."
+      },
+      {
+        "field": "es.title",
+        "old": "Reseña de Firecrawl: API de datos web de código abierto para pipelines de LLM",
+        "new": "Reseña de Firecrawl: API de datos web de código abierto para LLM"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña de Firecrawl: API de scraping de código abierto",
+        "new": "Reseña de Firecrawl: precio, plan gratis y autoalojamiento"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Firecrawl es una API de datos web AGPL-3.0 que convierte sitios en Markdown o JSON listo para LLM. Autoalojamiento, Ollama, precios y límites explicados.",
+        "new": "Firecrawl convierte sitios web en Markdown o JSON para LLM. Qué dice su documentación sobre AGPL-3.0, Firecrawl Local, autoalojamiento, Ollama y precios."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Firecrawl : API de données web open source pour pipelines LLM",
+        "new": "Avis sur Firecrawl : API open source de données web pour LLM"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Firecrawl : API de scraping web open source",
+        "new": "Avis sur Firecrawl : API de scraping open source pour LLM"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Firecrawl est une API web AGPL-3.0 qui convertit les sites en Markdown ou JSON prêt pour les LLM. Auto-hébergement, Ollama, tarifs et limites.",
+        "new": "Firecrawl convertit des sites en Markdown ou JSON pour LLM. Ce que dit sa documentation sur AGPL-3.0, Firecrawl Local, l\\'auto-hébergement, Ollama, prix."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Firecrawlレビュー：オープンソースのスクレイピングAPI",
+        "new": "Firecrawlレビュー：APIの料金とセルフホスト"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "FirecrawlはWebサイトをLLM向けマークダウンやJSONに変換するAGPL-3.0のWebデータAPIです。セルフホスト、Ollama対応、料金、制限を解説します。",
+        "new": "FirecrawlはWebサイトをLLM向けのマークダウンやJSONに変換するOSSのAPIです。GitHubのAGPL-3.0コード、Firecrawl Local、セルフホスト、Ollama、料金を整理します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Firecrawl评测：面向LLM流水线的开源网页数据API",
+        "new": "Firecrawl点评：面向LLM流水线的开源网页数据API"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Firecrawl评测：面向LLM流水线的开源网页抓取API",
+        "new": "Firecrawl点评：价格、免费额度与自托管方式"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Firecrawl是AGPL-3.0开源网页数据API，可把网站转换为适合LLM的Markdown或JSON。本文解析自托管、Ollama支持、价格与限制。",
+        "new": "Firecrawl可把网站转换为适合LLM的Markdown或JSON。本文整理其文档对AGPL-3.0、Firecrawl Local、自托管、Ollama、价格及云端功能的说明，PromptQuorum未测试。"
+      },
+      {
+        "field": "pt.title",
+        "old": "Análise do Firecrawl: API de dados da web de código aberto para pipelines de LLM",
+        "new": "Resenha do Firecrawl: API open source de dados da web para LLMs"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do Firecrawl: API de scraping de código aberto",
+        "new": "Resenha do Firecrawl: o que é, preços e auto-hospedagem"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Firecrawl é uma API da web AGPL-3.0 que converte sites em Markdown ou JSON pronto para LLM. Auto-hospedagem, Ollama, preços e limites explicados.",
+        "new": "O Firecrawl converte sites em Markdown ou JSON para LLMs. O que a documentação diz sobre AGPL-3.0, Firecrawl Local, auto-hospedagem, Ollama e preços."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Firecrawl: واجهة استخراج ويب مفتوحة المصدر",
+        "new": "مراجعة Firecrawl: الأسعار والاستضافة الذاتية وOllama"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Firecrawl واجهة بيانات ويب مفتوحة المصدر بترخيص AGPL-3.0 تحوّل المواقع إلى Markdown أو JSON جاهز لـ LLM. شرح الاستضافة الذاتية وOllama والأسعار والحدود.",
+        "new": "Firecrawl تحوّل المواقع إلى Markdown أو JSON لـ LLM. ما تقوله وثائقها عن AGPL-3.0 وFirecrawl Local والاستضافة الذاتية وOllama والأسعار."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Firecrawl 리뷰: 오픈소스 웹 스크래핑 API",
+        "new": "Firecrawl 리뷰: 가격, 무료 플랜, 셀프호스팅"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Firecrawl은 웹사이트를 LLM용 마크다운이나 JSON으로 변환하는 AGPL-3.0 웹 데이터 API입니다. 셀프호스팅, Ollama, 요금, 제한을 설명합니다.",
+        "new": "Firecrawl 가격과 무료 플랜을 공식 문서 기준으로 정리했습니다. API, AGPL-3.0, Firecrawl Local, 셀프호스팅, Ollama 지원 여부도 다룹니다."
+      }
+    ],
+    "reason": "Full refresh: new Firecrawl Local section, current pricing, self-hosting security notes, attributed read-dates, query-driven titles and metas in 9 locales, 9 heroes",
+    "queries": [
+      "firecrawl review",
+      "firecrawl kosten",
+      "firecrawl 가격",
+      "firecrawl api",
+      "firecrawl oss",
+      "firecrawl was ist das"
+    ],
+    "baseline": {
+      "position": 8.87,
+      "impressions": 3206,
+      "clicks": 9,
+      "ctr": 0.0028072364316905803,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
