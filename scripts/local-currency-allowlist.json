@@ -48,6 +48,10 @@
     "src/lib/local-llms/articles/chatbox-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan prices of Chatbox AI (Lite, Pro, Pro+, annual-billing equivalents) listed in USD on its pricing page and on every localized pricing page (de, ja, es, fr, pt-PT read 2026-12-23); no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/stirling-pdf-review.ts": {
+      "reason": "All dollar amounts are Stirling PDF Inc. plan prices billed in USD (Free $0, Team $1 per user per month); no retail or hardware prices",
+      "date": "2026-12-23"
     }
   }
 }

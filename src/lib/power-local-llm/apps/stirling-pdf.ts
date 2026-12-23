@@ -1,12 +1,9 @@
-// Local AI App Directory — Stirling PDF: open-core PDF toolkit (desktop app, self-hosted server, API)
-// Added 2026-11-16 from an EXTERNAL research package (app_research.py, research-2026-11-16/packages/stirling-pdf), accepted as is for a process test.
-// Package facts (maker pages, GitHub, search notes) were NOT re-verified by PromptQuorum in this run, except where noted below.
-// Package last update: 2026-11-15 (GitHub last commit); latest release 3.3.0 dated 2026-11-05. 3-month stale warning is OFF.
-// Licence: MIT with exceptions. Raw LICENSE read 2026-11-18: app/proprietary/, app/saas/, engine/, frontend/src/editor/{proprietary,desktop,saas,cloud}/ and frontend/src/processor/ carry separate licences (the engine/ clause is complete, not truncated); everything else is MIT.
-// UPDATE 2026-11-18: price amounts/tiers VERIFIED against stirlingpdf.com/pricing (see `price` comment); the older package note that prices are unpublished was wrong.
-// Still not verified:  RAM/GPU/disk/Java requirements, AI model + OCR engine, telemetry in the current version, account requirement, hosted service.
-// Mapping notes (package -> ToolRecord): categories/platforms were free text in the package and are mapped by hand; interfaces, locality, engine, worksWith, uses and hardware were
-// not in the package and are the minimum honest values (see inline comments).
+// Local AI App Directory — Stirling PDF: open-core PDF toolkit (desktop app, browser via Stirling Cloud, self-hosted server, API)
+// Added 2026-11-16 from an EXTERNAL research package (app_research.py, research-2026-11-16/packages/stirling-pdf); refreshed 2026-12-23 from the maker's pricing, download, docs, privacy-policy, terms and GitHub pages.
+// Last upstream update: 2026-12-21 (latest commit on main, GitHub); latest release v3.6.2 published 2026-12-18. 3-month stale warning is OFF.
+// Licence: MIT with exceptions. LICENSE lists eight directories under the separate Stirling PDF User License (app/proprietary, app/saas, engine/, frontend/src/editor/{proprietary,desktop,saas,cloud}, frontend/src/processor); production use needs a valid User License, internal trial/evaluation/minimal use is allowed without a paid subscription (read 2026-12-23).
+// Not hands-on tested by PromptQuorum; RAM/GPU/disk minimums are not stated in the maker's docs. Locality is hybrid: Local Only desktop mode runs tools on the device, Stirling Cloud sends server tools to the maker, cloud AI uses Anthropic + Voyage AI per the privacy policy.
+// Mapping notes (package -> ToolRecord): categories/platforms were free text in the package and are mapped by hand; interfaces, engine, worksWith, uses and hardware are the minimum honest values (see inline comments).
 
 import type { ToolRecord } from './types'
 
@@ -15,24 +12,24 @@ export const app: ToolRecord = {
   name: 'Stirling PDF',
   categories: ['ocr-document-parsing'], // package: "PDF editor", "Document processing", "Self-hosted" (free text) -> closest repo key
   interfaces: ['desktop', 'web'], // not in package; desktop installers + browser UI served by the self-hosted server
-  locality: 'local', // maker claim only: editor runs on your machine or server; AI-feature data flow not documented (package: unverified)
+  locality: 'hybrid', // docs 2026-12-23: Local Only desktop mode runs on-device; Stirling Cloud server tools and the cloud AI (Anthropic, Voyage AI) leave the device; self-hosted server keeps files on your infrastructure
   platforms: ['win', 'mac', 'linux', 'selfhosted', 'web'], // package: Windows, macOS, Linux, Docker, Kubernetes, Web (self-hosted)
   worksWith: [], // not in package
   engine: 'builtin', // not in package; ships its own processing engine
   license: 'MIT with exceptions (open-core; some directories under separate licenses)',
-  price: 'freemium', // pricing page (stirlingpdf.com/pricing), read 2026-11-18: Free $0/month (1,000 monthly credits), Team $99/month (100 users), Enterprise custom, PDF Processor 1 cent per credit
+  price: 'freemium', // pricing page (stirling.com/pricing), read 2026-12-23: Free $0/month (1,000 automation credits), Team $1/user/month on yearly billing (2,500 credits), Enterprise by quote
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // package: RAM, GPU, disk, Java version not stated
-  stars: 96675, // package value; refresh with npm run refresh-app-stars
+  stars: 99542, // GitHub API 2026-12-23; refresh with npm run refresh-app-stars
   addedDate: '2026-11-16',
   status: 'listed',
   uses: ['docs'], // not in package
-  url: 'stirlingpdf.com',
+  url: 'stirling.com',
   storeLinks: {
-    web: 'https://www.stirlingpdf.com',
+    web: 'https://www.stirling.com',
     github: 'https://github.com/Stirling-Tools/Stirling-PDF',
   },
   installEffort: 'installer',
-  installEvidence: 'Package: release assets include .msi, setup .exe, .dmg, .deb, .rpm and .AppImage; Docker is a single command but needs Docker installed. Not re-checked by PromptQuorum.',
+  installEvidence: 'Desktop install guide and GitHub v3.6.2 release (read 2026-12-23): .msi, setup .exe, .dmg, .deb, .rpm and .AppImage files plus winget and Homebrew packages; Docker is a single command but needs Docker installed.',
   installOn: ['win', 'mac', 'linux'],
   tagline: {
     en: 'Open-core PDF toolkit that edits, converts, OCRs, redacts and batch-processes PDFs on the desktop, on a self-hosted server or through an API.',
@@ -49,15 +46,15 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://www.stirling.com/legal/privacy-policy',
   reviewSlug: 'stirling-pdf-review',
   pqReview: {
-    date: '2026-11-16',
-    version: '3.3.0',
-    versionSourceUrl: 'https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.3.0',
+    date: '2026-12-23',
+    version: '3.6.2',
+    versionSourceUrl: 'https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2',
   },
   // compare (document-parsing segment), read 2026-11-17 from the RAW README (raw.githubusercontent.com/Stirling-Tools/Stirling-PDF/main/README.md):
   //   ocr true <- "50+ PDF tools - Edit, merge, split, sign, redact, convert, OCR, compress, and more."
   //   inputFormats, outputFormats, tableExtraction, boundingBoxes, languageBindings, mcp omitted: the README states none of them (shown as "—", never "no").
   compare: { ocr: true },
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-15', // package: GitHub last commit
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-21', // GitHub: latest commit on main (release v3.6.2 published 2026-12-18)
   lastUpstreamUpdateSource: 'https://github.com/Stirling-Tools/Stirling-PDF',
 }
