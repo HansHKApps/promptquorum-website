@@ -664,7 +664,7 @@
             h2: 'セットアップ：Ollama + Goose を 15 分で',
             items: [
               '<strong>Ollama をインストール。</strong>ollama.com/download からダウンロード（macOS/Windows/Linux）。確認：curl http://127.0.0.1:11434/api/tags',
-              '<strong>ツールコール対応モデルを取得。</strong>選択肢：gemma4:31b、glm-4.7-flash、qwen3.6:27b、qwen3:32b、llama3.3:70b。32 GB ユニファイドメモリまたは 24 GB VRAM があれば、26B〜32B を Q4_K_M で快適に動かせます。',
+              '<strong>ツールコール対応モデルを取得。</strong>選択肢：gemma4:31b、glm-4.7-flash、qwen3.6:27b、qwen3:32b、llama3.3:70b。32 GB ユニファイドメモリまたは 24 GB VRAM があれば、26B〜32B を Q4_K_M で動かせます。',
               '<strong>Goose をインストール。</strong>curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash（macOS/Linux）、または brew install block-goose-cli を実行します。',
               '<strong>Ollama をプロバイダーとして設定。</strong>goose configure → ollama を選択 → モデルとホスト（http://127.0.0.1:11434）を設定。Ollama は OLLAMA_CONTEXT_LENGTH=32768 以上で起動します。',
               '<strong>filesystem MCP サーバーを追加。</strong>goose configure → Add Extension を選ぶか、~/.config/goose/config.yaml に extensions ブロック（type stdio、cmd、args、envs、timeout）を追加します（記事を参照）。',
@@ -821,7 +821,7 @@
             h2: '配置：Ollama + Goose 15 分钟完成',
             items: [
               '<strong>安装 Ollama。</strong>从 ollama.com/download 下载（macOS/Windows/Linux）。验证：curl http://127.0.0.1:11434/api/tags',
-              '<strong>拉取 tool calling 模型。</strong>选择：gemma4:31b、glm-4.7-flash、qwen3.6:27b、qwen3:32b 或 llama3.3:70b。32 GB 统一内存或 24 GB 显存可在 Q4_K_M 下流畅运行 26B～32B。',
+              '<strong>拉取 tool calling 模型。</strong>选择：gemma4:31b、glm-4.7-flash、qwen3.6:27b、qwen3:32b 或 llama3.3:70b。32 GB 统一内存或 24 GB 显存可在 Q4_K_M 下运行 26B～32B。',
               '<strong>安装 Goose。</strong>执行 curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | bash（macOS/Linux），或 brew install block-goose-cli。',
               '<strong>将 Ollama 配置为提供商。</strong>运行 goose configure → 选择 ollama → 设置模型和主机（http://127.0.0.1:11434）。',
               '<strong>添加 filesystem MCP 服务器。</strong>执行 goose configure → Add Extension，或在 ~/.config/goose/config.yaml 中添加 extensions 块（type stdio、cmd、args、envs、timeout，详见文章）。',
@@ -882,7 +882,7 @@
             intro: '工具调用可靠性取决于模型规模和训练，与客户端无关。',
             items: [
               '<strong>Gemma 4 31B</strong>（gemma4:31b）——在 Ollama 库中约 19–20 GB 下载；24 GB 显卡上请用 ollama ps 确认。',
-              '<strong>GLM-4.7 Flash</strong>（glm-4.7-flash）——据报告工具调用可靠性较高，Ollama 库中的上下文为 198K。可在 24 GB GPU 上流畅运行。',
+              '<strong>GLM-4.7 Flash</strong>（glm-4.7-flash）——据报告工具调用可靠性较高，Ollama 库中的上下文为 198K。可在 24 GB GPU 上运行。',
               '<strong>Qwen3.6 27B</strong>（qwen3.6:27b）——均衡全面，适合较长的智能体循环。<strong>Qwen3 32B</strong>（qwen3:32b）：Ollama 库中的上下文为 40K，低于 Ollama 为智能体推荐的 64000 token。Qwen3-Coder 30B 面向代码类智能体工作。',
               '<strong>Llama 3.3 70B</strong>（llama3.3:70b）——上限最高但最重。Q4_K_M 下需 48 GB+ 统一内存或 2x 24 GB GPU。',
               '<strong>MCP 中应避免使用：</strong>7B 以下的模型以及没有显式 tool calling 训练的通用模型。第三方指南称它们会输出格式错误的调用，可能导致循环卡死。'
