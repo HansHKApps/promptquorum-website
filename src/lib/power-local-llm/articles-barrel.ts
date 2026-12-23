@@ -688,6 +688,7 @@ import { article as a_super_agent_party_review } from './articles/super-agent-pa
 import { article as a_trailsnap_review } from './articles/trailsnap-review'
 import { article as a_nocodb_review } from './articles/nocodb-review'
 import { article as a_typebot_review } from './articles/typebot-review'
+import { article as a_tabpilot_review } from './articles/tabpilot-review'
 
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
@@ -1415,6 +1416,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'trailsnap-review': a_trailsnap_review,
   'nocodb-review': a_nocodb_review,
   'typebot-review': a_typebot_review,
+  'tabpilot-review': a_tabpilot_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

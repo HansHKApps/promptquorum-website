@@ -3038,7 +3038,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 53,
+    "totalCount": 54,
     "capped": true
   },
   "Atlarix": {
@@ -3129,6 +3129,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "tabpilot-review",
+        "title": "TabPilot Review: Free Open-Source Browser Control for Your Coding Agent",
+        "url": "/power-local-llm/tabpilot-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cline-review",
         "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
         "url": "/power-local-llm/cline-review",
@@ -3166,17 +3174,9 @@
         "url": "/power-local-llm/longmemory-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "codegpt-review",
-        "title": "CodeGPT Review: The 2.5M-Install VS Code AI Agent Extension",
-        "url": "/power-local-llm/codegpt-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Sourcegraph Cody": {
@@ -3552,7 +3552,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 50,
+    "totalCount": 51,
     "capped": true
   },
   "ShellGPT": {
@@ -9116,7 +9116,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 39,
+    "totalCount": 40,
     "capped": true
   },
   "MaxKB": {
@@ -15592,7 +15592,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 339,
+    "totalCount": 340,
     "capped": true
   },
   "Qdrant": {
@@ -21480,9 +21480,17 @@
         "url": "/power-local-llm/nocobase-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Budibase": {
@@ -21494,9 +21502,17 @@
         "url": "/power-local-llm/budibase-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "ToolJet": {
@@ -21508,9 +21524,17 @@
         "url": "/power-local-llm/tooljet-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Kady": {
@@ -22070,6 +22094,28 @@
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "TabPilot": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "tabpilot-review",
+        "title": "TabPilot Review: Free Open-Source Browser Control for Your Coding Agent",
+        "url": "/power-local-llm/tabpilot-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 2,
