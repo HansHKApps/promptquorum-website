@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -126899,6 +126899,36 @@
       "clicks": 113,
       "ctr": 0.0199,
       "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fbb108e6-ef19-4df4-9e9e-fc4353904666",
+    "slug": "/power-local-llm/voicestudio-review",
+    "date": "2026-12-23T01:02:28.245Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "VoiceStudio review: free AGPL-3.0 local studio for voice cloning, video dubbing, dictation and transcription on Mac, Windows and Linux. Not tested.",
+        "new": "Is VoiceStudio good? Free AGPL-3.0 local voice cloning and dubbing for Mac, Windows and Linux. Pro price, 6 GB VRAM advice, privacy fix. Not tested."
+      }
+    ],
+    "reason": "batch4 refresh: GSC gaps (is voicestudio good, voicestudio pro, requirements, android apk, JA 日本語), 0.6.2 facts, Pro pricing, FAQ 6 to 10, FR title Test to Avis",
+    "queries": [
+      "voicestudio",
+      "is voicestudio good",
+      "voice studio github apk",
+      "voicestudio pro",
+      "voice studio requisitos",
+      "voicestudio 使い方",
+      "voicestudio 日本語"
+    ],
+    "baseline": {
+      "position": 8.85,
+      "impressions": 3027,
+      "clicks": 18,
+      "ctr": 0.005946481665014866,
+      "period": "2026-11-26..2026-12-23 (28d)"
     },
     "deployedAt": null
   }
