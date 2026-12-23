@@ -137719,7 +137719,7 @@
       {
         "field": "de.metaDescription",
         "old": "Utah HB 340 gilt seit 7. Mai 2025: Steckersolar bis 1.200 W, ohne Genehmigung oder Gebühr, UL- oder gleichwertige Zertifizierung. Keine Rechtsberatung.",
-        "new": "Laut Text gilt Utahs HB 340 seit 7. Mai 2025: Steckersolar bis 1.200 W ohne Zustimmung des Versorgers, UL-Zertifizierung nötig. H.B. 29 kann das ändern."
+        "new": "Laut Text gilt Utahs HB 340 seit 7. Mai 2025: Steckersolar bis 1.200 W ohne Versorger-Zustimmung, UL- oder gleichwertige Zertifizierung. H.B. 29 offen."
       },
       {
         "field": "fr.title",
@@ -137729,7 +137729,7 @@
       {
         "field": "fr.metaDescription",
         "old": "La loi HB 340 de l\\'Utah s\\'applique depuis le 7 mai 2025 : solaire branchable jusqu\\'à 1 200 W, sans frais ni accord, certification UL ou équivalente.",
-        "new": "La HB 340 de l’Utah s’applique depuis le 7 mai 2025 : solaire enfichable jusqu’à 1 200 W, sans accord du fournisseur, certifié UL. Le H.B. 29 peut changer."
+        "new": "La HB 340 de l’Utah s’applique depuis le 7 mai 2025 : solaire enfichable jusqu’à 1 200 W, sans accord du fournisseur, certification UL ou équivalente."
       },
       {
         "field": "ja.metaDescription",
@@ -137744,7 +137744,7 @@
       {
         "field": "es.metaDescription",
         "old": "La ley HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación ni tarifas, con certificación UL o equivalente.",
-        "new": "Según el texto, la HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación de la eléctrica, con certificación UL."
+        "new": "Según el texto, la HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación de la eléctrica, con UL o equivalente."
       },
       {
         "field": "pt.metaDescription",
@@ -137759,7 +137759,7 @@
       {
         "field": "ko.metaDescription",
         "old": "유타주 HB 340은 2025년 5월 7일부터 적용됩니다. 1,200W 이하 플러그인 태양광은 전력회사 승인·수수료가 없고 UL 등 인증이 필요합니다. 법률 자문 아님.",
-        "new": "조문에 따르면 유타주 HB 340은 2025년 5월 7일부터 적용됩니다. 1,200W 이하 플러그인 태양광은 전력회사 승인이 없고 UL 등 인증이 필요합니다. H.B. 29가 바꿀 수 있습니다."
+        "new": "조문에 따르면 유타주 HB 340은 2025년 5월 7일부터 적용. 1,200W 이하 플러그인 태양광은 전력회사 승인 불필요, UL 또는 동등 인증 필요. H.B. 29로 변경 가능."
       }
     ],
     "reason": "Full refresh: HB 340 attributed to enrolled text and Utah Code, H.B. 29 (2027) proposal added, certification sources (RMP, UL Solutions, Hoymiles/CSA claim) attributed, EIA rate economics, 9-locale parity, new heroes",
