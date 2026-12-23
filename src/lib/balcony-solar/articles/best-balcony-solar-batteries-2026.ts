@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Key Takeaways', anchor: '#key-takeaways' },
-      { label: 'Comparison Table', anchor: '#comparison-table' },
+      { label: 'Balcony Solar Energy Storage Comparison (2026)', anchor: '#comparison-table' },
       { label: 'Do You Even Need a Battery?', anchor: '#do-you-need-one' },
       { label: 'How PromptQuorum Compared Them', anchor: '#how-we-chose' },
       { label: 'EcoFlow STREAM Ultra: US Page, Price and Stock', anchor: '#best-overall' },
@@ -70,7 +70,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Comparison Table',
+        title: 'Balcony Solar Energy Storage Comparison (2026)',
         rows: [
           { 'Battery': 'EcoFlow STREAM Ultra', 'Capacity': '1.92–11.52 kWh (EcoFlow)', 'US price': '$1,499 (regular $1,599)', 'Local control': 'Only inside a 5000-series Local Mode session', 'US availability': 'Sold out; pre-order; no restock date' },
           { 'Battery': 'BigBlue POWAFREE H1', 'Capacity': '2,560 Wh (BigBlue)', 'US price': '$699.99 sale ($1,399 listed)', 'Local control': 'Wi-Fi app; no local API stated', 'US availability': 'Add To Cart on BigBlue\'s store' },
@@ -259,7 +259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Puntos clave', anchor: '#key-takeaways' },
-      { label: 'Tabla comparativa', anchor: '#comparison-table' },
+      { label: 'Comparativa de almacenamiento de energía solar de balcón (2026)', anchor: '#comparison-table' },
       { label: '¿Realmente necesitas una batería?', anchor: '#do-you-need-one' },
       { label: 'Cómo los comparó PromptQuorum', anchor: '#how-we-chose' },
       { label: 'EcoFlow STREAM Ultra: página de EE. UU., precio y stock', anchor: '#best-overall' },
@@ -287,7 +287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Tabla comparativa',
+        title: 'Comparativa de almacenamiento de energía solar de balcón (2026)',
         rows: [
           { 'Batería': 'EcoFlow STREAM Ultra', 'Capacidad': '1,92–11,52 kWh (EcoFlow)', 'Precio en EE. UU.': '1.499 USD (habitual 1.599 USD)', 'Control local': 'Solo dentro de una sesión Local Mode de la serie 5000', 'Disponibilidad en EE. UU.': 'Agotado; reserva; sin fecha de reposición' },
           { 'Batería': 'BigBlue POWAFREE H1', 'Capacidad': '2.560 Wh (BigBlue)', 'Precio en EE. UU.': '699,99 USD oferta (1.399 USD publicado)', 'Control local': 'App por Wi-Fi; sin API local indicada', 'Disponibilidad en EE. UU.': 'Botón de compra en la tienda de BigBlue' },
@@ -478,7 +478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Pontos principais', anchor: '#key-takeaways' },
-      { label: 'Tabela comparativa', anchor: '#comparison-table' },
+      { label: 'Comparativo de armazenamento de energia solar de varanda (2026)', anchor: '#comparison-table' },
       { label: 'Você realmente precisa de uma bateria?', anchor: '#do-you-need-one' },
       { label: 'Como a PromptQuorum comparou', anchor: '#how-we-chose' },
       { label: 'EcoFlow STREAM Ultra: página nos EUA, preço e estoque', anchor: '#best-overall' },
@@ -506,7 +506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Tabela comparativa',
+        title: 'Comparativo de armazenamento de energia solar de varanda (2026)',
         rows: [
           { 'Bateria': 'EcoFlow STREAM Ultra', 'Capacidade': '1,92–11,52 kWh (EcoFlow)', 'Preço nos EUA': 'US$ 1.499 (regular US$ 1.599)', 'Controle local': 'Só dentro de uma sessão Local Mode da série 5000', 'Disponibilidade nos EUA': 'Esgotado; pré-venda; sem data de reposição' },
           { 'Bateria': 'BigBlue POWAFREE H1', 'Capacidade': '2.560 Wh (BigBlue)', 'Preço nos EUA': 'US$ 699,99 promo (US$ 1.399 listado)', 'Controle local': 'App por Wi-Fi; sem API local informada', 'Disponibilidade nos EUA': 'Botão de compra na loja da BigBlue' },
@@ -697,7 +697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
-      { label: 'جدول المقارنة', anchor: '#comparison-table' },
+      { label: 'جدول مقارنة تخزين الطاقة الشمسية للشرفة (2026)', anchor: '#comparison-table' },
       { label: 'هل تحتاج فعلًا إلى بطارية؟', anchor: '#do-you-need-one' },
       { label: 'كيف أجرت PromptQuorum المقارنة', anchor: '#how-we-chose' },
       { label: 'EcoFlow STREAM Ultra: الصفحة الأمريكية والسعر والمخزون', anchor: '#best-overall' },
@@ -725,7 +725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'جدول المقارنة',
+        title: 'جدول مقارنة تخزين الطاقة الشمسية للشرفة (2026)',
         rows: [
           { 'البطارية': 'EcoFlow STREAM Ultra', 'السعة': '1.92–11.52 kWh (EcoFlow)', 'السعر في أمريكا': '1,499 دولار (المعتاد 1,599 دولار)', 'التحكم المحلي': 'داخل جلسة Local Mode لسلسلة 5000 فقط', 'التوفر في أمريكا': 'نفد؛ حجز مسبق؛ بلا موعد توفير' },
           { 'البطارية': 'BigBlue POWAFREE H1', 'السعة': '2,560 Wh (BigBlue)', 'السعر في أمريكا': '699.99 دولار عرض (المعروض 1,399 دولار)', 'التحكم المحلي': 'تطبيق Wi-Fi؛ لا واجهة محلية مذكورة', 'التوفر في أمريكا': 'زر شراء في متجر BigBlue' },
@@ -916,7 +916,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '重要ポイント', anchor: '#key-takeaways' },
-      { label: '比較表', anchor: '#comparison-table' },
+      { label: 'バルコニーソーラー蓄電池の比較表（2026）', anchor: '#comparison-table' },
       { label: 'そもそもバッテリーは必要ですか', anchor: '#do-you-need-one' },
       { label: 'PromptQuorumの比較方法', anchor: '#how-we-chose' },
       { label: 'EcoFlow STREAM Ultra：米国ページ、価格、在庫', anchor: '#best-overall' },
@@ -944,7 +944,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: '比較表',
+        title: 'バルコニーソーラー蓄電池の比較表（2026）',
         rows: [
           { 'バッテリー': 'EcoFlow STREAM Ultra', '容量': '1.92～11.52 kWh（EcoFlow）', '米国価格': '1,499ドル（通常1,599ドル）', 'ローカル制御': '5000シリーズのLocal Modeセッション内のみ', '米国での入手': '売り切れ、予約注文、再入荷日なし' },
           { 'バッテリー': 'BigBlue POWAFREE H1', '容量': '2,560 Wh（BigBlue）', '米国価格': '699.99ドル（掲載価格1,399ドル）', 'ローカル制御': 'Wi-Fiアプリ、ローカルAPIの記載なし', '米国での入手': 'BigBlueストアに購入ボタン' },
@@ -1136,7 +1136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '核心要点', anchor: '#key-takeaways' },
-      { label: '对比表', anchor: '#comparison-table' },
+      { label: '阳台光伏储能对比表（2026）', anchor: '#comparison-table' },
       { label: '你真的需要电池吗？', anchor: '#do-you-need-one' },
       { label: 'PromptQuorum 的对比方式', anchor: '#how-we-chose' },
       { label: 'EcoFlow STREAM Ultra：美国页面、价格与库存', anchor: '#best-overall' },
@@ -1164,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: '对比表',
+        title: '阳台光伏储能对比表（2026）',
         rows: [
           { '电池': 'EcoFlow STREAM Ultra', '容量': '1.92–11.52 kWh（EcoFlow）', '美国价格': '1,499美元（常规1,599美元）', '本地控制': '仅限5000系列 Local Mode 会话内', '美国供货': '售罄；预订；无补货日期' },
           { '电池': 'BigBlue POWAFREE H1', '容量': '2,560 Wh（BigBlue）', '美国价格': '699.99美元促销（标价1,399美元）', '本地控制': 'Wi-Fi 应用；未说明本地 API', '美国供货': 'BigBlue 商店有购买按钮' },
@@ -1355,7 +1355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Points clés', anchor: '#key-takeaways' },
-      { label: 'Tableau comparatif', anchor: '#comparison-table' },
+      { label: 'Comparatif du stockage d\'énergie solaire de balcon (2026)', anchor: '#comparison-table' },
       { label: 'Avez-vous vraiment besoin d\'une batterie ?', anchor: '#do-you-need-one' },
       { label: 'Comment PromptQuorum a comparé', anchor: '#how-we-chose' },
       { label: 'EcoFlow STREAM Ultra : page américaine, prix et stock', anchor: '#best-overall' },
@@ -1383,7 +1383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Tableau comparatif',
+        title: 'Comparatif du stockage d\'énergie solaire de balcon (2026)',
         rows: [
           { 'Batterie': 'EcoFlow STREAM Ultra', 'Capacité': '1,92–11,52 kWh (EcoFlow)', 'Prix aux États-Unis': '1 499 $US (habituel 1 599 $US)', 'Contrôle local': 'Seulement dans une session Local Mode série 5000', 'Stock aux États-Unis': 'Rupture ; précommande ; pas de date' },
           { 'Batterie': 'BigBlue POWAFREE H1', 'Capacité': '2 560 Wh (BigBlue)', 'Prix aux États-Unis': '699,99 $US promo (1 399 $US affiché)', 'Contrôle local': 'App Wi-Fi ; pas d\'API locale indiquée', 'Stock aux États-Unis': 'Bouton d\'achat sur la boutique BigBlue' },
@@ -1574,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '핵심 내용', anchor: '#key-takeaways' },
-      { label: '비교표', anchor: '#comparison-table' },
+      { label: '발코니 태양광 ESS 비교표(2026)', anchor: '#comparison-table' },
       { label: '배터리가 정말 필요합니까?', anchor: '#do-you-need-one' },
       { label: 'PromptQuorum의 비교 방식', anchor: '#how-we-chose' },
       { label: 'EcoFlow STREAM Ultra: 미국 페이지, 가격, 재고', anchor: '#best-overall' },
@@ -1602,7 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: '비교표',
+        title: '발코니 태양광 ESS 비교표(2026)',
         rows: [
           { '배터리': 'EcoFlow STREAM Ultra', '용량': '1.92–11.52 kWh(EcoFlow)', '미국 가격': '1,499달러(정가 1,599달러)', '로컬 제어': '5000 시리즈 Local Mode 세션 안에서만', '미국 판매 여부': '품절, 예약 주문, 재입고 일정 없음' },
           { '배터리': 'BigBlue POWAFREE H1', '용량': '2,560 Wh(BigBlue)', '미국 가격': '699.99달러 할인(표시 1,399달러)', '로컬 제어': 'Wi-Fi 앱, 로컬 API 언급 없음', '미국 판매 여부': 'BigBlue 스토어에 구매 버튼' },
@@ -1794,7 +1794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Zusammenfassung', anchor: '#key-takeaways' },
-      { label: 'Vergleichstabelle', anchor: '#comparison-table' },
+      { label: 'Vergleichstabelle: Balkonkraftwerk-Speicher 2026', anchor: '#comparison-table' },
       { label: 'Brauchen Sie überhaupt einen Speicher?', anchor: '#do-you-need-one' },
       { label: 'So hat PromptQuorum verglichen', anchor: '#how-we-chose' },
       { label: 'EcoFlow STREAM Ultra: US-Seite, Preis und Bestand', anchor: '#best-overall' },
@@ -1822,7 +1822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       comparisonTable: {
         id: 'comparison-table',
-        title: 'Vergleichstabelle',
+        title: 'Vergleichstabelle: Balkonkraftwerk-Speicher 2026',
         rows: [
           { 'Speicher': 'EcoFlow STREAM Ultra', 'Kapazität': '1,92–11,52 kWh (EcoFlow)', 'US-Preis': '1.499 $ (regulär 1.599 $)', 'Lokale Steuerung': 'Nur in einer Local-Mode-Sitzung der 5000er-Serie', 'US-Verfügbarkeit': 'Ausverkauft; Vorbestellung; kein Termin' },
           { 'Speicher': 'BigBlue POWAFREE H1', 'Kapazität': '2.560 Wh (BigBlue)', 'US-Preis': '699,99 $ Aktion (1.399 $ gelistet)', 'Lokale Steuerung': 'WLAN-App; keine lokale API genannt', 'US-Verfügbarkeit': 'Warenkorb-Button im BigBlue-Shop' },
