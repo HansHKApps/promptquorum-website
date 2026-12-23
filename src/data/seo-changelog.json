@@ -127867,5 +127867,38 @@
       "period": "2026-11-26..2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "1bc01420-196d-4fbf-9367-70fa499b959e",
+    "slug": "/power-local-llm/cozyclay-review",
+    "date": "2026-12-23T03:20:51.628Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "CozyClay is a free, open-source 3D previs studio for the browser that exports shots to AI video models, with an MCP server. Install, privacy, limits.",
+        "new": "Free, open-source 3D previs studio on GitHub, also written Cozy Clay, with an MCP server. Covers 3.3, install, privacy, limits and Studio vs Desktop."
+      },
+      {
+        "field": "faq",
+        "old": "12 FAQs (EN)",
+        "new": "16 FAQs (EN)"
+      }
+    ],
+    "reason": "Full refresh 2026-12-23 to release 3.3.10: Studio vs Desktop, new export, hosted-studio session replays, camera controls/GitHub/3.0-3.3 FAQs, read dates; EN meta targets cozy clay / github queries",
+    "queries": [
+      "cozyclay",
+      "cozy clay github",
+      "cozyclay github",
+      "cozy clay 3.0",
+      "cozy clay ai"
+    ],
+    "baseline": {
+      "position": 7.71,
+      "impressions": 577,
+      "clicks": 4,
+      "ctr": 0.006932409012131715,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
