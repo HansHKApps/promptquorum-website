@@ -137556,5 +137556,73 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "633ca7de-1b14-4ac1-babc-96f8f64a1dbb",
+    "slug": "power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim",
+    "date": "2026-12-23T18:19:21.359Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "vLLM vs TGI vs NVIDIA NIM vs Ollama for enterprise LLM inference: multi-GPU, Kubernetes, licensing cost, and why TGI is now in maintenance mode.",
+        "new": "vLLM, TGI, NVIDIA NIM and Ollama compared for enterprise LLM inference: multi-GPU, Kubernetes, licensing, vLLM alternatives and TGI maintenance mode."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "vLLM vs TGI vs NVIDIA NIM vs Ollama für Enterprise-Inferenz: Multi-GPU-Betrieb, Kubernetes, Lizenzkosten und warum TGI jetzt im Wartungsmodus ist.",
+        "new": "vLLM, TGI, NVIDIA NIM und Ollama im Vergleich für Enterprise-LLM-Inferenz: Multi-GPU, Kubernetes, Lizenzierung, vLLM-Alternativen und TGI im Wartungsmodus."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM et Ollama pour l\\'inférence en entreprise : multi-GPU, Kubernetes, coût des licences et pourquoi TGI est en mode maintenance.",
+        "new": "vLLM, TGI, NVIDIA NIM et Ollama pour l\\'inférence LLM en entreprise : multi-GPU, Kubernetes, licences, alternatives à vLLM et TGI en maintenance."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM y Ollama para inferencia empresarial: multi-GPU, Kubernetes, coste de licencias y por qué TGI está en modo de mantenimiento.",
+        "new": "vLLM, TGI, NVIDIA NIM y Ollama para inferencia LLM empresarial: multi-GPU, Kubernetes, licencias, alternativas a vLLM y TGI en mantenimiento."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "vLLM, TGI, NVIDIA NIM e Ollama para inferência corporativa: multi-GPU, Kubernetes, custo de licenças e por que o TGI está em modo de manutenção.",
+        "new": "vLLM, TGI, NVIDIA NIM e Ollama para inferência LLM empresarial: multi-GPU, Kubernetes, licenciamento, alternativas ao vLLM e TGI em manutenção."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "vLLM、TGI、NVIDIA NIM、Ollamaをエンタープライズ推論で比較。マルチGPU、Kubernetes、ライセンス費用、TGIがメンテナンスモードである理由。",
+        "new": "vLLM、TGI、NVIDIA NIM、Ollamaを企業向けLLM推論で比較。マルチGPU、Kubernetes、ライセンス、vLLMの代替、メンテナンスモードのTGI。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "vLLM、TGI、NVIDIA NIM 与 Ollama 企业推理对比：多 GPU、Kubernetes、许可成本，以及 TGI 为何进入维护模式。",
+        "new": "vLLM、TGI、NVIDIA NIM 与 Ollama 企业级 LLM 推理对比：多 GPU、Kubernetes、许可、vLLM 替代方案与维护模式的 TGI。"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مقارنة vLLM وTGI وNVIDIA NIM وOllama للاستدلال المؤسسي: عدة GPU وKubernetes وتكلفة التراخيص ولماذا دخل TGI وضع الصيانة.",
+        "new": "مقارنة vLLM وTGI وNVIDIA NIM وOllama لاستدلال LLM في المؤسسات: عدة GPU وKubernetes والترخيص وبدائل vLLM وTGI في وضع الصيانة."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "엔터프라이즈 추론용 vLLM, TGI, NVIDIA NIM, Ollama 비교: 멀티 GPU, Kubernetes, 라이선스 비용, TGI가 유지보수 모드인 이유.",
+        "new": "엔터프라이즈 LLM 추론용 vLLM, TGI, NVIDIA NIM, Ollama 비교: 멀티 GPU, Kubernetes, 라이선스, vLLM 대안, 유지보수 모드의 TGI."
+      }
+    ],
+    "reason": "Refresh: attributed vendor claims, vLLM alternatives (SGLang, Red Hat AI Inference) and TGI maintenance mode in meta description, all 9 locales",
+    "queries": [
+      "vllm vs tgi",
+      "nvidia nim vs vllm",
+      "tgi vs vllm",
+      "enterprise llm inference",
+      "vllm alternatives"
+    ],
+    "baseline": {
+      "position": 12.05,
+      "impressions": 1478,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
