@@ -1073,6 +1073,7 @@ const HUB_THEMES: Array<{
       'crewai-review',
       'dify-ai-workflow-builder-review',
       'chattermate-review',
+      'chatwoot-review',
       'flowise-ai-visual-workflow-builder-review',
       'langchain-review',
       'firecrawl-review',
