@@ -448,7 +448,7 @@ import { article as a_voice_ai_writers_cloud_vs_local } from './articles/voice-a
 import { article as a_deepseek_vs_qwen_coding_local_2026 } from './articles/deepseek-vs-qwen-coding-local-2026'
 import { article as a_best_workstation_build_local_ai_2026 } from './articles/best-workstation-build-local-ai-2026'
 import { article as a_best_local_llm_ide_plugins_2026 } from './articles/best-local-llm-ide-plugins-2026'
-import { article as a_best_rag_tools_for_business_documents_2026 } from './articles/best-rag-tools-for-business-documents-2026'
+import { article as a_best_rag_tools_for_business_documents } from './articles/best-rag-tools-for-business-documents'
 import { article as a_enterprise_rag_vector_database_deployment_guide_2026 } from './articles/enterprise-rag-vector-database-deployment-guide-2026'
 import { article as a_wechat_bot_local_llm_personal_assistant_2026 } from './articles/wechat-bot-local-llm-personal-assistant-2026'
 import { article as a_best_web_hosting_2026 } from './articles/best-web-hosting-2026'
@@ -661,6 +661,9 @@ import { article as a_lobsterai_review } from './articles/lobsterai-review'
 import { article as a_docspell_review } from './articles/docspell-review'
 import { article as a_taxhacker_review } from './articles/taxhacker-review'
 import { article as a_morphic_review } from './articles/morphic-review'
+import { article as a_cindy_review } from './articles/cindy-review'
+import { article as a_openagent_review } from './articles/openagent-review'
+import { article as a_moltis_review } from './articles/moltis-review'
 
 export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle>>> = {
   'hermes-agent-review-2026':               a_hermes_agent_review_2026,
@@ -741,7 +744,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'deepseek-vs-qwen-coding-local-2026':                a_deepseek_vs_qwen_coding_local_2026,
   'best-workstation-build-local-ai-2026':              a_best_workstation_build_local_ai_2026,
   'best-local-llm-ide-plugins-2026':                   a_best_local_llm_ide_plugins_2026,
-  'best-rag-tools-for-business-documents-2026':        a_best_rag_tools_for_business_documents_2026,
+  'best-rag-tools-for-business-documents':        a_best_rag_tools_for_business_documents,
   'enterprise-rag-vector-database-deployment-guide-2026': a_enterprise_rag_vector_database_deployment_guide_2026,
   'wechat-bot-local-llm-personal-assistant-2026':      a_wechat_bot_local_llm_personal_assistant_2026,
   // China Sprint 2026-05-26
@@ -1361,6 +1364,9 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'docspell-review': a_docspell_review,
   'taxhacker-review': a_taxhacker_review,
   'morphic-review': a_morphic_review,
+  'cindy-review': a_cindy_review,
+  'openagent-review': a_openagent_review,
+  'moltis-review': a_moltis_review,
 }
 
 // The directory page's "Last updated" date follows the tool list: every 5 tools added after the article's own

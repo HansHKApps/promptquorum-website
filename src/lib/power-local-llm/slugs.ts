@@ -120,7 +120,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'deepseek-vs-qwen-coding-local-2026':          'deepseek-vs-qwen-coding-local-2026',
   'best-workstation-build-local-ai-2026':        'best-workstation-build-local-ai-2026',
   'best-local-llm-ide-plugins-2026':             'best-local-llm-ide-plugins-2026',
-  'best-rag-tools-for-business-documents-2026':  'best-rag-tools-for-business-documents-2026',
+  'best-rag-tools-for-business-documents':  'best-rag-tools-for-business-documents',
   'enterprise-rag-vector-database-deployment-guide': 'enterprise-rag-vector-database-deployment-guide-2026',
   'wechat-bot-local-llm-personal-assistant-2026': 'wechat-bot-local-llm-personal-assistant-2026',
   'local-ai-behind-firewall-offline-2026':        'local-ai-behind-firewall-offline-2026',
@@ -828,4 +828,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'docspell-review': 'docspell-review',
   'taxhacker-review': 'taxhacker-review',
   'morphic-review': 'morphic-review',
+  'cindy-review': 'cindy-review',
+  'openagent-review': 'openagent-review',
+  'moltis-review': 'moltis-review',
 }

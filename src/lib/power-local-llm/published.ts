@@ -9,6 +9,9 @@
 // 2026-05-14: Opened all remaining 20 articles.
 
 export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
+  'moltis-review',
+  'openagent-review',
+  'cindy-review',
   // Cat 0 — Overview & Reference (1)
   // Kept despite the directory itself moving to /directory 2026-09-20: this
   // slug string is still used as a "directory feature is live" gate in
@@ -126,7 +129,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'deepseek-vs-qwen-coding-local-2026',
   'best-workstation-build-local-ai-2026',
   'best-local-llm-ide-plugins-2026',
-  'best-rag-tools-for-business-documents-2026',
+  'best-rag-tools-for-business-documents',
   'wechat-bot-local-llm-personal-assistant-2026',
   'local-ai-behind-firewall-offline-2026',
   'wechat-local-llm-integration-2026',

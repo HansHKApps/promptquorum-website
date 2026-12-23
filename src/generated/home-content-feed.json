@@ -17012,82 +17012,82 @@
   {
     "lang": "en",
     "title": "AutoDL Pricing 2026: A100 80 GB vs Alibaba Cloud & Tencent GPU",
-    "excerpt": "AutoDL GPU pricing 2026: A100 80GB from ¥5.98/hr (~$0.82), RTX 4090 from ¥2.68/hr — cheapest China GPU cloud vs Alibaba Cloud PAI and Tencent Cloud TI.",
+    "excerpt": "Alibaba Cloud GPU pricing vs Tencent Cloud TI and AutoDL: A100, RTX 4090, H100 rates in ¥ and USD (AutoDL via a third-party tracker), plus price rises.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026",
+    "dateModified": "2026-12-23",
+    "url": "/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "AutoDL-Preise 2026: A100 80 GB vs Alibaba Cloud & Tencent GPU",
-    "excerpt": "AutoDL A100 80 GB kostet ¥5,98/Std. (~0,82 $) — günstigste China-GPU-Cloud, vs. ¥8–12/Std. bei Alibaba Cloud PAI und ¥7,5–10/Std. bei Tencent Cloud TI. RTX 4090 ab ¥2,68/Std.",
+    "excerpt": "Alibaba Cloud GPU-Preise vs. Tencent Cloud TI und AutoDL: A100, RTX 4090 und H100 in ¥ und USD (AutoDL laut Drittanbieter-Tracker), plus Erhöhungen.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/de/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026",
+    "dateModified": "2026-12-23",
+    "url": "/de/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Tarifs AutoDL 2026 : A100 80 Go vs Alibaba Cloud & Tencent GPU",
-    "excerpt": "L'A100 80 Go d'AutoDL est à ¥5,98/h (~0,82 $) — le cloud GPU le moins cher de Chine, contre ¥8–12/h chez Alibaba Cloud PAI et ¥7,5–10/h chez Tencent Cloud TI. RTX 4090 dès ¥2,68/h.",
+    "excerpt": "Prix GPU Alibaba Cloud face à Tencent Cloud TI et AutoDL : A100, RTX 4090 et H100 en ¥ et en dollars (AutoDL via un suivi tiers), avec les hausses de prix.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/fr/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026",
+    "dateModified": "2026-12-23",
+    "url": "/fr/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "AutoDL料金2026：A100 80GB vs Alibaba Cloud・テンセントクラウドGPU",
-    "excerpt": "AutoDLのA100 80GBは¥5.98/時間（約0.82ドル）——中国最安のGPUクラウド。Alibaba Cloud PAIの¥8〜12/時間、テンセントクラウドTIの¥7.5〜10/時間より安い。RTX 4090は¥2.68/時間から。",
+    "excerpt": "Alibaba CloudのGPU料金をテンセントクラウドTI・AutoDLと比較。A100・RTX 4090・H100の料金を¥と米ドルで掲載（AutoDLは第三者トラッカー経由）。値上げ通知も解説。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/ja/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026",
+    "dateModified": "2026-12-23",
+    "url": "/ja/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "AutoDL价格2026：A100 80GB对比阿里云与腾讯云GPU",
-    "excerpt": "AutoDL的A100 80GB为¥5.98/时（约0.82美元）——中国最便宜GPU云，低于阿里云PAI的¥8-12/时和腾讯云TI的¥7.5-10/时。RTX 4090低至¥2.68/时。",
+    "excerpt": "阿里云GPU价格对比腾讯云TI与AutoDL：A100、RTX 4090、H100每小时价格，以¥和美元列出（AutoDL来自第三方追踪站），并附涨价通知与计费规则。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/zh/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026",
+    "dateModified": "2026-12-23",
+    "url": "/zh/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Precios de AutoDL 2026: A100 80 GB vs Alibaba Cloud y Tencent GPU",
-    "excerpt": "El A100 80 GB de AutoDL cuesta ¥5,98/h (~$0,82) — la nube GPU más barata de China, frente a ¥8–12/h en Alibaba Cloud PAI y ¥7,5–10/h en Tencent Cloud TI. RTX 4090 desde ¥2,68/h.",
+    "excerpt": "Precios de GPU de Alibaba Cloud frente a Tencent Cloud TI y AutoDL: A100, RTX 4090 y H100 en ¥ y USD (AutoDL según un rastreador externo), y subidas.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/es/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026",
+    "dateModified": "2026-12-23",
+    "url": "/es/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "Preços do AutoDL 2026: A100 80 GB vs Alibaba Cloud e Tencent GPU",
-    "excerpt": "O A100 80 GB do AutoDL custa ¥5,98/h (~US$ 0,82) — a nuvem GPU mais barata da China, contra ¥8–12/h no Alibaba Cloud PAI e ¥7,5–10/h no Tencent Cloud TI. RTX 4090 a partir de ¥2,68/h.",
+    "excerpt": "Preços de GPU da Alibaba Cloud vs Tencent Cloud TI e AutoDL: A100, RTX 4090 e H100 em ¥ e US$ (AutoDL via rastreador de terceiros), com aumentos.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/pt/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026",
+    "dateModified": "2026-12-23",
+    "url": "/pt/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "أسعار ⁨AutoDL⁩ ⁨2026⁩: ⁨A100 80 GB⁩ مقابل ⁨Alibaba Cloud⁩ و⁨Tencent GPU⁩",
-    "excerpt": "A100 80 GB لدى AutoDL بـ ¥5.98/ساعة (نحو 0.82 دولار) — أرخص GPU سحابي صيني، مقابل ¥8–12/ساعة على Alibaba Cloud PAI و¥7.5–10/ساعة على Tencent Cloud TI. RTX 4090 ابتداءً من ¥2.68/ساعة.",
+    "excerpt": "أسعار GPU لدى Alibaba Cloud مقارنةً بـ Tencent Cloud TI وAutoDL: أسعار A100 وRTX 4090 وH100 بالساعة (AutoDL وفق متتبّع من طرف ثالث).",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/ar/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026",
+    "dateModified": "2026-12-23",
+    "url": "/ar/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "AutoDL 가격 2026: A100 80 GB vs Alibaba Cloud & Tencent GPU",
-    "excerpt": "AutoDL A100 80 GB는 ¥5.98/시간(~$0.82) — 중국 최저가 GPU 클라우드로, Alibaba Cloud PAI ¥8–12/시간, Tencent Cloud TI ¥7.5–10/시간보다 저렴. RTX 4090 ¥2.68/시간부터.",
+    "excerpt": "Alibaba Cloud GPU 가격을 Tencent Cloud TI, AutoDL과 비교: A100·RTX 4090·H100 시간당 요금(AutoDL은 제3자 추적 사이트 기준).",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/ko/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026",
+    "dateModified": "2026-12-23",
+    "url": "/ko/local-llms/alibaba-cloud-vs-tencent-cloud-gpu-ai",
     "cluster": "local-llms"
   },
   {
@@ -22924,82 +22924,82 @@
   },
   {
     "lang": "en",
-    "title": "Local LLM Apps & Software Directory: 541 Tools for Running AI Locally",
-    "excerpt": "Compare 541 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
+    "title": "Local LLM Apps & Software Directory: 544 Tools for Running AI Locally",
+    "excerpt": "Compare 544 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "url": "/directory",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
-    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 541 Apps zum lokalen Ausführen",
-    "excerpt": "Lokale KI Software im Vergleich: 541 LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
+    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 544 Apps zum lokalen Ausführen",
+    "excerpt": "Lokale KI Software im Vergleich: 544 LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "url": "/de/directory",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
-    "title": "Répertoire des logiciels et outils LLM locaux : 541 apps pour exécuter l'IA en local",
-    "excerpt": "Comparez 541 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
+    "title": "Répertoire des logiciels et outils LLM locaux : 544 apps pour exécuter l'IA en local",
+    "excerpt": "Comparez 544 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "url": "/fr/directory",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
-    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす541のアプリ＆ツール",
-    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを541件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
+    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす544のアプリ＆ツール",
+    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを544件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "url": "/ja/directory",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
-    "title": "本地AI工具与LLM应用目录：541款软件，在本地运行AI",
-    "excerpt": "想知道本地AI有哪些工具？对比541款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。",
+    "title": "本地AI工具与LLM应用目录：544款软件，在本地运行AI",
+    "excerpt": "想知道本地AI有哪些工具？对比544款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "url": "/zh/directory",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
-    "title": "Directorio de herramientas y software de LLM local: 541 apps para ejecutar IA en local",
-    "excerpt": "Compara 541 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
+    "title": "Directorio de herramientas y software de LLM local: 544 apps para ejecutar IA en local",
+    "excerpt": "Compara 544 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "url": "/es/directory",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
-    "title": "O diretório completo de software de IA e LLM local: 541 apps e ferramentas para executar IA localmente",
-    "excerpt": "Explore 541 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
+    "title": "O diretório completo de software de IA e LLM local: 544 apps e ferramentas para executar IA localmente",
+    "excerpt": "Explore 544 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "url": "/pt/directory",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
-    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 541 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً",
-    "excerpt": "تصفّح 541 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
+    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 544 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً",
+    "excerpt": "تصفّح 544 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "url": "/ar/directory",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
-    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 541개 앱과 도구",
-    "excerpt": "로컬 LLM 프로그램과 로컬 AI 앱 541개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.",
+    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 544개 앱과 도구",
+    "excerpt": "로컬 LLM 프로그램과 로컬 AI 앱 544개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-22",
+    "dateModified": "2026-12-23",
     "url": "/ko/directory",
     "cluster": "power-local-llm"
   },
@@ -26084,82 +26084,82 @@
   {
     "lang": "en",
     "title": "Best RAG Tools for Business Documents 2026: Local & Private AI Compared",
-    "excerpt": "Best RAG tools for business documents 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex compared by category, use case and hardware.",
+    "excerpt": "RAGFlow vs AnythingLLM and more: business RAG tools compared by category, licence, permissions and hardware, from each project's own documentation.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/power-local-llm/best-rag-tools-for-business-documents-2026",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/best-rag-tools-for-business-documents",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Beste RAG-Tools für Geschäftsdokumente 2026: Lokale und private KI im Vergleich",
-    "excerpt": "Beste RAG-Tools für Geschäftsdokumente 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex nach Kategorie, Einsatz, Hardware.",
+    "excerpt": "RAG-Tools für Geschäftsdokumente im Vergleich: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex nach Kategorie, Lizenz, Rechten, Hardware.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/de/power-local-llm/best-rag-tools-for-business-documents-2026",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/best-rag-tools-for-business-documents",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Meilleurs outils RAG pour documents professionnels 2026 : IA locale et privée comparée",
-    "excerpt": "Meilleurs outils RAG pour documents pro 2026 : AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex comparés par catégorie, usage et matériel.",
+    "excerpt": "Outils RAG pour documents pro comparés : AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex par catégorie, licence, droits d'accès et matériel.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/fr/power-local-llm/best-rag-tools-for-business-documents-2026",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/best-rag-tools-for-business-documents",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "ビジネス文書向けベストRAGツール2026年版：ローカル・プライベートAI比較",
-    "excerpt": "ビジネス文書向けRAGツール2026年版：AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndexをカテゴリー・用途・必要ハードウェア別に比較。",
+    "excerpt": "ビジネス文書向けRAGツール比較：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndexをカテゴリー・ライセンス・権限管理・必要ハードウェア別に整理。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/ja/power-local-llm/best-rag-tools-for-business-documents-2026",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/best-rag-tools-for-business-documents",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "2026年商业文档最佳RAG工具：本地与私有AI工具对比",
-    "excerpt": "2026年商业文档最佳RAG工具对比：AnythingLLM、RAGFlow、PrivateGPT、Open WebUI、Dify、LlamaIndex按类别、使用场景与所需硬件全面比较。",
+    "excerpt": "商业文档RAG工具对比：AnythingLLM、RAGFlow、Onyx、Open WebUI、Dify、LlamaIndex按类别、许可证、权限管理与所需硬件比较。",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/zh/power-local-llm/best-rag-tools-for-business-documents-2026",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/best-rag-tools-for-business-documents",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Mejores herramientas RAG para documentos empresariales 2026: IA local y privada comparada",
-    "excerpt": "Mejores herramientas RAG para documentos empresariales 2026: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex por categoría, uso y hardware.",
+    "excerpt": "Herramientas RAG para documentos empresariales: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify y LlamaIndex comparadas por categoría, licencia y hardware.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/es/power-local-llm/best-rag-tools-for-business-documents-2026",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/best-rag-tools-for-business-documents",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Melhores Ferramentas RAG para Documentos Corporativos 2026: IA Local e Privada Comparada",
-    "excerpt": "Melhores ferramentas RAG para documentos corporativos: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI e Dify comparados por categoria e hardware necessário.",
+    "excerpt": "Ferramentas RAG para documentos corporativos comparadas: AnythingLLM, RAGFlow, Onyx, Open WebUI e Dify por categoria, licença, permissões e hardware.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/pt/power-local-llm/best-rag-tools-for-business-documents-2026",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/best-rag-tools-for-business-documents",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "أفضل أدوات RAG لوثائق الشركات 2026: مقارنة الذكاء الاصطناعي المحلي والخاص",
-    "excerpt": "أفضل أدوات RAG لوثائق الشركات 2026: مقارنة AnythingLLM وRAGFlow وPrivateGPT وOpen WebUI وDify وLlamaIndex حسب الفئة وحالة الاستخدام والأجهزة المطلوبة.",
+    "excerpt": "مقارنة أدوات RAG لوثائق الشركات: AnythingLLM وRAGFlow وOnyx وOpen WebUI وDify وLlamaIndex حسب الفئة والترخيص وأذونات الوصول والأجهزة المطلوبة.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/ar/power-local-llm/best-rag-tools-for-business-documents-2026",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/best-rag-tools-for-business-documents",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "2026년 기업 문서를 위한 최고의 RAG 도구: 로컬 및 프라이빗 AI 비교",
-    "excerpt": "2026년 기업 문서용 RAG 도구 비교: AnythingLLM, RAGFlow, PrivateGPT, Open WebUI, Dify, LlamaIndex를 범주·사용 사례·하드웨어별로 비교합니다.",
+    "excerpt": "기업 문서용 RAG 도구 비교: AnythingLLM, RAGFlow, Onyx, Open WebUI, Dify, LlamaIndex를 범주·라이선스·접근 권한·하드웨어별로 비교합니다.",
     "publishDate": "2026-05-26",
-    "dateModified": "2026-11-19",
-    "url": "/ko/power-local-llm/best-rag-tools-for-business-documents-2026",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/best-rag-tools-for-business-documents",
     "cluster": "power-local-llm"
   },
   {
@@ -35723,7 +35723,7 @@
   {
     "lang": "en",
     "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-    "excerpt": "Compare 178 local chat apps and assistants by kind: desktop, mobile, self-hosted web, assistants, roleplay. MCP, Ollama, offline use from official docs.",
+    "excerpt": "Compare 181 local chat apps and assistants by kind: desktop, mobile, self-hosted web, assistants, roleplay. MCP, Ollama, offline use from official docs.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -35732,7 +35732,7 @@
   {
     "lang": "de",
     "title": "Lokale Chat-Apps und Assistenten im Vergleich (2026): Desktop, Mobil, Self-Hosted, Assistenten und Rollenspiel",
-    "excerpt": "178 lokale Chat-Apps und KI-Assistenten nach Art verglichen: Desktop, Handy, Self-Hosted-Web, Assistenten, Rollenspiel. MCP, Ollama, Offline laut Doku.",
+    "excerpt": "181 lokale Chat-Apps und KI-Assistenten nach Art verglichen: Desktop, Handy, Self-Hosted-Web, Assistenten, Rollenspiel. MCP, Ollama, Offline laut Doku.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/de/power-local-llm/local-llm-chat-assistants-compared",
@@ -35741,7 +35741,7 @@
   {
     "lang": "fr",
     "title": "Applications de chat IA locales et assistants : comparatif (2026) — bureau, mobile, auto-hébergé, assistants et jeu de rôle",
-    "excerpt": "Comparez 178 applications de chat IA locales et assistants par type : bureau, mobile, web auto-hébergé, assistants, jeu de rôle. MCP, Ollama, hors ligne.",
+    "excerpt": "Comparez 181 applications de chat IA locales et assistants par type : bureau, mobile, web auto-hébergé, assistants, jeu de rôle. MCP, Ollama, hors ligne.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/fr/power-local-llm/local-llm-chat-assistants-compared",
@@ -35750,7 +35750,7 @@
   {
     "lang": "ja",
     "title": "ローカルチャットアプリとAIアシスタント比較(2026):デスクトップ、モバイル、セルフホスト、アシスタント、ロールプレイ",
-    "excerpt": "ローカルAIチャットアプリとアシスタント178種を種類別に比較:デスクトップ、スマホ、セルフホストWeb、コンパニオン。MCP、Ollama、オフライン対応を公式ドキュメントで整理。",
+    "excerpt": "ローカルAIチャットアプリとアシスタント181種を種類別に比較:デスクトップ、スマホ、セルフホストWeb、コンパニオン。MCP、Ollama、オフライン対応を公式ドキュメントで整理。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/ja/power-local-llm/local-llm-chat-assistants-compared",
@@ -35759,7 +35759,7 @@
   {
     "lang": "zh",
     "title": "本地聊天应用与助手对比(2026):桌面、手机、自托管、助手与角色扮演",
-    "excerpt": "按类型对比178款本地聊天应用与AI助手:桌面、手机、自托管网页、个人助手与角色扮演,涵盖MCP、Ollama和离线使用,依据各项目官方文档整理。",
+    "excerpt": "按类型对比181款本地聊天应用与AI助手:桌面、手机、自托管网页、个人助手与角色扮演,涵盖MCP、Ollama和离线使用,依据各项目官方文档整理。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/zh/power-local-llm/local-llm-chat-assistants-compared",
@@ -35768,7 +35768,7 @@
   {
     "lang": "es",
     "title": "Apps de chat y asistentes locales, comparados (2026): escritorio, móvil, autoalojados, asistentes y rol",
-    "excerpt": "Compara 178 apps de chat y asistentes de IA locales por tipo: escritorio, móvil, web autoalojada, asistentes y rol. MCP, Ollama y offline según la doc.",
+    "excerpt": "Compara 181 apps de chat y asistentes de IA locales por tipo: escritorio, móvil, web autoalojada, asistentes y rol. MCP, Ollama y offline según la doc.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/es/power-local-llm/local-llm-chat-assistants-compared",
@@ -35777,7 +35777,7 @@
   {
     "lang": "pt",
     "title": "Apps de chat locais e assistentes comparados (2026): desktop, celular, self-hosted, assistentes e roleplay",
-    "excerpt": "Compare 178 apps de chat locais e assistentes de IA por tipo: desktop, celular, web self-hosted, assistentes e roleplay. MCP, Ollama e uso offline.",
+    "excerpt": "Compare 181 apps de chat locais e assistentes de IA por tipo: desktop, celular, web self-hosted, assistentes e roleplay. MCP, Ollama e uso offline.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/pt/power-local-llm/local-llm-chat-assistants-compared",
@@ -35786,7 +35786,7 @@
   {
     "lang": "ar",
     "title": "مقارنة تطبيقات الدردشة والمساعدات المحلية (2026): سطح المكتب والجوال والاستضافة الذاتية والمساعدات ولعب الأدوار",
-    "excerpt": "قارن 178 تطبيق دردشة محليًا ومساعدًا حسب النوع: سطح المكتب والجوال والويب المستضاف ذاتيًا والمساعدات ولعب الأدوار، مع MCP وOllama ودون اتصال.",
+    "excerpt": "قارن 181 تطبيق دردشة محليًا ومساعدًا حسب النوع: سطح المكتب والجوال والويب المستضاف ذاتيًا والمساعدات ولعب الأدوار، مع MCP وOllama ودون اتصال.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/ar/power-local-llm/local-llm-chat-assistants-compared",
@@ -35795,7 +35795,7 @@
   {
     "lang": "ko",
     "title": "로컬 채팅 앱·AI 어시스턴트 비교(2026): 데스크톱, 모바일, 셀프 호스팅, 어시스턴트, 롤플레이",
-    "excerpt": "로컬 채팅 앱과 AI 어시스턴트 178개를 종류별로 비교합니다. 데스크톱, 모바일, 셀프 호스팅 웹, 롤플레이와 MCP, Ollama, 오프라인 사용을 공식 문서 기준으로 정리했습니다.",
+    "excerpt": "로컬 채팅 앱과 AI 어시스턴트 181개를 종류별로 비교합니다. 데스크톱, 모바일, 셀프 호스팅 웹, 롤플레이와 MCP, Ollama, 오프라인 사용을 공식 문서 기준으로 정리했습니다.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-23",
     "url": "/ko/power-local-llm/local-llm-chat-assistants-compared",
@@ -35804,7 +35804,7 @@
   {
     "lang": "en",
     "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
-    "excerpt": "Compare 113 local coding and agent tools side by side: coding assistants (Cline, Continue, Aider, Tabby), agent frameworks (CrewAI, LangGraph, AutoGen), autonomous agents and workflow builders (n8n, Dify). Local LLMs, MCP, VS Code, from official docs.",
+    "excerpt": "Compare 116 local coding and agent tools side by side: coding assistants (Cline, Continue, Aider, Tabby), agent frameworks (CrewAI, LangGraph, AutoGen), autonomous agents and workflow builders (n8n, Dify). Local LLMs, MCP, VS Code, from official docs.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/power-local-llm/local-llm-code-development-compared",
@@ -35813,7 +35813,7 @@
   {
     "lang": "de",
     "title": "Lokale Coding-Assistenten, Agenten und Workflow-Tools im Vergleich (2026): IDE-Plugins, Agent-Frameworks und autonome Agenten",
-    "excerpt": "Vergleich von 113 lokalen Coding- und Agenten-Tools: Coding-Assistenten (Cline, Continue, Aider, Tabby), Agent-Frameworks (CrewAI, LangGraph, AutoGen), autonome Agenten und Workflow-Builder (n8n, Dify). Lokale LLMs, MCP, VS Code laut offizieller Doku.",
+    "excerpt": "Vergleich von 116 lokalen Coding- und Agenten-Tools: Coding-Assistenten (Cline, Continue, Aider, Tabby), Agent-Frameworks (CrewAI, LangGraph, AutoGen), autonome Agenten und Workflow-Builder (n8n, Dify). Lokale LLMs, MCP, VS Code laut offizieller Doku.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/de/power-local-llm/local-llm-code-development-compared",
@@ -35822,7 +35822,7 @@
   {
     "lang": "fr",
     "title": "Assistants de code, agents et outils de workflow locaux : comparatif (2026) — plugins IDE, frameworks d'agents et agents autonomes",
-    "excerpt": "Comparez 113 outils locaux de code et d'agents : assistants (Cline, Continue, Aider, Tabby), frameworks d'agents (CrewAI, LangGraph, AutoGen), agents autonomes et constructeurs de workflows (n8n, Dify). LLM locaux, MCP, VS Code, d'après les docs officielles.",
+    "excerpt": "Comparez 116 outils locaux de code et d'agents : assistants (Cline, Continue, Aider, Tabby), frameworks d'agents (CrewAI, LangGraph, AutoGen), agents autonomes et constructeurs de workflows (n8n, Dify). LLM locaux, MCP, VS Code, d'après les docs officielles.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/fr/power-local-llm/local-llm-code-development-compared",
@@ -35831,7 +35831,7 @@
   {
     "lang": "ja",
     "title": "ローカルのコーディングアシスタント・エージェント・ワークフローツール比較(2026):IDEプラグイン、エージェントフレームワーク、自律型エージェント",
-    "excerpt": "ローカルのコーディング/エージェントツール113件を比較:コーディングアシスタント(Cline、Continue、Aider、Tabby)、エージェントフレームワーク(CrewAI、LangGraph、AutoGen)、自律型エージェント、ワークフロービルダー(n8n、Dify)。公式ドキュメントに基づく。",
+    "excerpt": "ローカルのコーディング/エージェントツール116件を比較:コーディングアシスタント(Cline、Continue、Aider、Tabby)、エージェントフレームワーク(CrewAI、LangGraph、AutoGen)、自律型エージェント、ワークフロービルダー(n8n、Dify)。公式ドキュメントに基づく。",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ja/power-local-llm/local-llm-code-development-compared",
@@ -35840,7 +35840,7 @@
   {
     "lang": "zh",
     "title": "本地编程助手、智能体与工作流工具对比(2026):IDE插件、智能体框架与自主智能体",
-    "excerpt": "并排对比113款本地编程与智能体工具:编程助手(Cline、Continue、Aider、Tabby)、智能体框架(CrewAI、LangGraph、AutoGen)、自主智能体与工作流构建器(n8n、Dify)。本地LLM、MCP、VS Code,数据来自官方文档。",
+    "excerpt": "并排对比116款本地编程与智能体工具:编程助手(Cline、Continue、Aider、Tabby)、智能体框架(CrewAI、LangGraph、AutoGen)、自主智能体与工作流构建器(n8n、Dify)。本地LLM、MCP、VS Code,数据来自官方文档。",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/zh/power-local-llm/local-llm-code-development-compared",
@@ -35849,7 +35849,7 @@
   {
     "lang": "es",
     "title": "Comparativa (2026) de asistentes de código, agentes y herramientas de flujo de trabajo locales: plugins de IDE, frameworks de agentes y agentes autónomos",
-    "excerpt": "Compara 113 herramientas locales de código y agentes: asistentes, frameworks, agentes autónomos y constructores de flujos (n8n, Dify), según la documentación oficial.",
+    "excerpt": "Compara 116 herramientas locales de código y agentes: asistentes, frameworks, agentes autónomos y constructores de flujos (n8n, Dify), según la documentación oficial.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/es/power-local-llm/local-llm-code-development-compared",
@@ -35858,7 +35858,7 @@
   {
     "lang": "pt",
     "title": "Assistentes de código, agentes e ferramentas de fluxo de trabalho locais comparados (2026): plugins de IDE, frameworks de agentes e agentes autônomos",
-    "excerpt": "Compare 113 ferramentas locais de código e agentes: assistentes de código (Cline, Continue, Aider, Tabby), frameworks de agentes (CrewAI, LangGraph, AutoGen), agentes autônomos e construtores de fluxo (n8n, Dify). LLMs locais, MCP, VS Code.",
+    "excerpt": "Compare 116 ferramentas locais de código e agentes: assistentes de código (Cline, Continue, Aider, Tabby), frameworks de agentes (CrewAI, LangGraph, AutoGen), agentes autônomos e construtores de fluxo (n8n, Dify). LLMs locais, MCP, VS Code.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/pt/power-local-llm/local-llm-code-development-compared",
@@ -35867,7 +35867,7 @@
   {
     "lang": "ar",
     "title": "مقارنة مساعدات البرمجة المحلية والوكلاء وأدوات سير العمل (2026): إضافات IDE وأطر الوكلاء والوكلاء المستقلة",
-    "excerpt": "قارن 113 أداة برمجة ووكلاء محلية جنبًا إلى جنب: مساعدات البرمجة (Cline وContinue وAider وTabby)، وأطر الوكلاء (CrewAI وLangGraph وAutoGen)، والوكلاء المستقلة وأدوات سير العمل (n8n وDify). نماذج محلية وMCP وVS Code، من الوثائق الرسمية.",
+    "excerpt": "قارن 116 أداة برمجة ووكلاء محلية جنبًا إلى جنب: مساعدات البرمجة (Cline وContinue وAider وTabby)، وأطر الوكلاء (CrewAI وLangGraph وAutoGen)، والوكلاء المستقلة وأدوات سير العمل (n8n وDify). نماذج محلية وMCP وVS Code، من الوثائق الرسمية.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ar/power-local-llm/local-llm-code-development-compared",
@@ -35876,7 +35876,7 @@
   {
     "lang": "ko",
     "title": "로컬 코딩 어시스턴트·에이전트·워크플로 도구 비교(2026): IDE 플러그인, 에이전트 프레임워크, 자율 에이전트",
-    "excerpt": "로컬 코딩·에이전트 도구 113개를 나란히 비교: 코딩 어시스턴트(Cline, Continue, Aider, Tabby), 에이전트 프레임워크(CrewAI, LangGraph, AutoGen), 자율 에이전트, 워크플로 빌더(n8n, Dify). 로컬 LLM, MCP, VS Code, 공식 문서 기준.",
+    "excerpt": "로컬 코딩·에이전트 도구 116개를 나란히 비교: 코딩 어시스턴트(Cline, Continue, Aider, Tabby), 에이전트 프레임워크(CrewAI, LangGraph, AutoGen), 자율 에이전트, 워크플로 빌더(n8n, Dify). 로컬 LLM, MCP, VS Code, 공식 문서 기준.",
     "publishDate": "2026-09-21",
     "dateModified": "2026-12-11",
     "url": "/ko/power-local-llm/local-llm-code-development-compared",
@@ -72411,6 +72411,249 @@
     "publishDate": "2026-12-23",
     "dateModified": "2026-12-23",
     "url": "/ko/power-local-llm/morphic-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Cindy Review: Open-Source AI Agent with Local Model Support",
+    "excerpt": "Cindy is an Apache-2.0 AI agent for desktop and phone with Claude Code, Codex and Pi. Local models via Ollama or LM Studio (beta), install, privacy.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/cindy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Cindy Test: Quelloffener KI-Agent mit Unterstützung für lokale Modelle",
+    "excerpt": "Cindy: KI-Agent (Apache-2.0) für Desktop und Handy mit Claude Code, Codex und Pi. Lokale Modelle via Ollama oder LM Studio (Beta), Setup, Datenschutz.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/cindy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Cindy : agent d’IA open source avec modèles locaux",
+    "excerpt": "Cindy : agent d’IA Apache-2.0 pour bureau et mobile avec Claude Code, Codex et Pi. Modèles locaux via Ollama ou LM Studio (bêta), installation, vie privée.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/cindy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Cindyレビュー：ローカルモデルにも対応するオープンソースAIエージェント",
+    "excerpt": "CindyはClaude Code、Codex、Piを内蔵したApache-2.0のAIエージェントで、PCとスマホで使えます。OllamaやLM Studioのローカルモデル（ベータ）、導入、プライバシーを解説します。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/cindy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Cindy 评测：支持本地模型的开源 AI 智能体",
+    "excerpt": "Cindy 是采用 Apache-2.0 许可的桌面与手机 AI 智能体，内置 Claude Code、Codex 和 Pi。可通过 Ollama 或 LM Studio 使用本地模型（Beta），介绍安装与隐私。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/cindy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Cindy: reseña del agente de IA de código abierto con modelos locales",
+    "excerpt": "Cindy: agente de IA Apache-2.0 para escritorio y móvil con Claude Code, Codex y Pi. Modelos locales con Ollama o LM Studio (beta), instalación, privacidad.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/cindy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Cindy: análise do agente de IA de código aberto com modelos locais",
+    "excerpt": "Cindy: agente de IA Apache-2.0 para desktop e celular com Claude Code, Codex e Pi. Modelos locais via Ollama ou LM Studio (beta), instalação e privacidade.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/cindy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Cindy: وكيل ذكاء اصطناعي مفتوح المصدر يدعم النماذج المحلية",
+    "excerpt": "Cindy وكيل ذكاء اصطناعي برخصة Apache-2.0 للحاسوب والهاتف مع Claude Code وCodex وPi. نماذج محلية عبر Ollama أو LM Studio (تجريبية) والتثبيت.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/cindy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Cindy 리뷰: 로컬 모델을 지원하는 오픈소스 AI 에이전트",
+    "excerpt": "Claude Code, Codex, Pi를 내장한 Apache-2.0 AI 에이전트 Cindy. Ollama·LM Studio 로컬 모델(베타), 설치, 개인정보를 정리했습니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/cindy-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "OpenAgent Review: Self-Hosted AI Assistant with Ollama Support",
+    "excerpt": "OpenAgent is an Apache-2.0 self-hosted AI assistant in one binary: web UI, knowledge base, browser and shell tools, MCP and Ollama. Install and privacy.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/openagent-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "OpenAgent Test: Selbst gehosteter KI-Assistent mit Ollama-Unterstützung",
+    "excerpt": "OpenAgent: selbst gehosteter KI-Assistent (Apache-2.0) in einer Datei mit Web-UI, Wissensbasis, Browser-/Shell-Tools, MCP und Ollama. Setup, Datenschutz.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/openagent-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test d’OpenAgent : assistant d’IA auto-hébergé compatible Ollama",
+    "excerpt": "OpenAgent : assistant d’IA auto-hébergé Apache-2.0 en un binaire, avec interface web, base de connaissances, outils navigateur et shell, MCP et Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/openagent-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "OpenAgentレビュー：Ollama対応の自己ホスト型AIアシスタント",
+    "excerpt": "OpenAgentはApache-2.0の自己ホスト型AIアシスタントで、単一バイナリで動作します。Web画面、ナレッジベース、ブラウザ・シェル操作、MCP、Ollamaに対応。導入とプライバシーを解説します。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/openagent-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "OpenAgent 评测：支持 Ollama 的自托管 AI 助手",
+    "excerpt": "OpenAgent 是采用 Apache-2.0 许可的自托管 AI 助手，单个可执行文件即可运行，带网页界面、知识库、浏览器与 Shell 工具、MCP，并支持 Ollama。介绍安装与隐私。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/openagent-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "OpenAgent: reseña del asistente de IA autoalojado compatible con Ollama",
+    "excerpt": "OpenAgent: asistente de IA autoalojado Apache-2.0 en un binario, con interfaz web, base de conocimiento, herramientas de navegador y shell, MCP y Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/openagent-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "OpenAgent: análise do assistente de IA auto-hospedado compatível com Ollama",
+    "excerpt": "OpenAgent: assistente de IA auto-hospedado Apache-2.0 em um binário, com interface web, base de conhecimento, ferramentas de navegador/shell, MCP e Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/openagent-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة OpenAgent: مساعد ذكاء اصطناعي مستضاف ذاتياً يدعم Ollama",
+    "excerpt": "OpenAgent مساعد ذكاء اصطناعي مستضاف ذاتياً برخصة Apache-2.0 في ملف تنفيذي واحد، بواجهة ويب وقاعدة معرفة وأدوات للمتصفح وسطر الأوامر ودعم MCP وOllama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/openagent-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "OpenAgent 리뷰: Ollama를 지원하는 자체 호스팅 AI 비서",
+    "excerpt": "OpenAgent는 파일 하나로 동작하는 Apache-2.0 자체 호스팅 AI 비서. 웹 화면, 지식 베이스, 브라우저·셸 도구, MCP, Ollama를 지원하며 설치와 개인정보를 정리했습니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/openagent-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Moltis Review: Personal AI Agent Server with Local Model Support",
+    "excerpt": "Moltis is an MIT-licensed personal AI agent server in one Rust binary with voice, memory, sandboxed commands, MCP and chat channels. Works with Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/power-local-llm/moltis-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Moltis Test: Persönlicher KI-Agent-Server mit Unterstützung für lokale Modelle",
+    "excerpt": "Moltis: persönlicher KI-Agent-Server (MIT) in einer Rust-Datei mit Sprache, Gedächtnis, Sandbox-Befehlen, MCP und Chat-Kanälen. Lokale Modelle via Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/de/power-local-llm/moltis-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Moltis : serveur d’agent d’IA personnel avec modèles locaux",
+    "excerpt": "Moltis : serveur d’agent d’IA personnel MIT en un binaire Rust, avec voix, mémoire, commandes en sandbox, MCP et canaux de chat. Modèles locaux via Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/fr/power-local-llm/moltis-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Moltisレビュー：ローカルモデル対応の個人用AIエージェントサーバー",
+    "excerpt": "MoltisはMITライセンスの個人用AIエージェントサーバーで、Rust製の単一バイナリで動作します。音声、記憶、サンドボックス実行、MCP、チャット連携に対応し、Ollamaのローカルモデルも使えます。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ja/power-local-llm/moltis-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Moltis 评测：支持本地模型的个人 AI 智能体服务器",
+    "excerpt": "Moltis 是采用 MIT 许可的个人 AI 智能体服务器，Rust 单一可执行文件，支持语音、记忆、沙箱命令、MCP 和聊天渠道，可通过 Ollama 使用本地模型。介绍安装与隐私。",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/zh/power-local-llm/moltis-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Moltis: reseña del servidor de agente de IA personal con modelos locales",
+    "excerpt": "Moltis: servidor de agente de IA personal MIT en un binario Rust con voz, memoria, comandos en sandbox, MCP y canales de chat. Modelos locales con Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/es/power-local-llm/moltis-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Moltis: análise do servidor de agente de IA pessoal com modelos locais",
+    "excerpt": "Moltis: servidor de agente de IA pessoal MIT em um binário Rust com voz, memória, comandos em sandbox, MCP e canais de chat. Modelos locais via Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/pt/power-local-llm/moltis-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Moltis: خادم وكيل ذكاء اصطناعي شخصي يدعم النماذج المحلية",
+    "excerpt": "Moltis خادم وكيل ذكاء اصطناعي شخصي برخصة MIT في ملف Rust واحد، بدعم الصوت والذاكرة وأوامر البيئة المعزولة وMCP وقنوات الدردشة. نماذج محلية عبر Ollama.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ar/power-local-llm/moltis-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Moltis 리뷰: 로컬 모델을 지원하는 개인용 AI 에이전트 서버",
+    "excerpt": "Rust 파일 하나로 동작하는 MIT 라이선스 개인용 AI 에이전트 서버 Moltis. 음성, 기억, 샌드박스 명령, MCP, 채팅 채널을 지원하며 Ollama 로컬 모델도 씁니다.",
+    "publishDate": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "url": "/ko/power-local-llm/moltis-review",
     "cluster": "power-local-llm"
   },
   {

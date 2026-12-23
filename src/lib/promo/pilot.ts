@@ -235,7 +235,7 @@ export const PILOT_CONTROLS: Readonly<Record<string, string>> = {
   [LL + 'apple-on-device-ai-vs-local-llms']: LL + 'local-ai-agents-langgraph-ollama',
   [LL + 'mobile-local-llms']: LL + 'local-llm-cost-calculator-build-vs-rent-2026',
   [LL + 'best-local-rag-tools']: LL + 'best-laptops-local-llm',
-  [LL + 'llamacpp-vs-ollama-vs-vllm']: LL + 'alibaba-cloud-vs-tencent-cloud-gpu-ai-2026',
+  [LL + 'llamacpp-vs-ollama-vs-vllm']: LL + 'alibaba-cloud-vs-tencent-cloud-gpu-ai',
   [LL + 'lobechat-review']: LL + 'open-webui-vs-sillytavern',
   [LL + 'run-qwen-vl-locally-2026']: LL + 'vram-calculator-local-llm',
   [LL + 'apple-silicon-vs-nvidia-gpu-local-llm']: LL + 'best-local-llms-code-review',

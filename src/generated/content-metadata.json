@@ -2899,8 +2899,8 @@
         }
       ]
     },
-    "alibaba-cloud-vs-tencent-cloud-gpu-ai-2026": {
-      "dateModified": "2026-11-19",
+    "alibaba-cloud-vs-tencent-cloud-gpu-ai": {
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -2918,7 +2918,7 @@
       "images": [
         {
           "url": "/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-pricing-hero-en.webp",
-          "title": "Alibaba vs Tencent vs AutoDL GPU Pricing -- November 2026 hourly rates"
+          "title": "Alibaba vs Tencent vs AutoDL GPU pricing -- AutoDL rates from a tracker last verified 21 April 2026; Tencent list read on 23 December 2026"
         },
         {
           "url": "/images/alibaba-cloud-vs-tencent-cloud-gpu-ai-2026-qwen-performance-hero-en.webp",
@@ -6204,7 +6204,7 @@
       "images": []
     },
     "local-llm-software-directory-2026": {
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 541 listed projects."
+          "title": "The 14 categories of the directory, covering 544 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -7186,8 +7186,8 @@
         }
       ]
     },
-    "best-rag-tools-for-business-documents-2026": {
-      "dateModified": "2026-11-19",
+    "best-rag-tools-for-business-documents": {
+      "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -17506,6 +17506,60 @@
       "images": []
     },
     "morphic-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "cindy-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "openagent-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "moltis-review": {
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-12-23",
