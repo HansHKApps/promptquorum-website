@@ -116,6 +116,10 @@
     "src/lib/prompt-bites/articles/runpod-vs-vastai-pricing.ts": {
       "reason": "All dollar amounts are vendor-billed USD list prices or minimums: Runpod GPU-hour and storage rates, Vast.ai deposit and advertised floor, and the aliteq Vast.ai snapshot; no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/open-paper-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD plan prices on the Open Paper pricing page: Base $0 and Researcher $12 a month, set by Khoj Inc. in USD only (Teams has no price amount shown); no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
