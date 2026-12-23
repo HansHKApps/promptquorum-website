@@ -200,6 +200,10 @@
     "src/lib/power-local-llm/articles/firecrawl-review.ts": {
       "reason": "All dollar amounts are Firecrawl hosted-plan prices that Firecrawl bills in USD only (pricing page states 'Prices in USD'): Free, Hobby, Standard, Growth, Scale and pay-as-you-go steps. No hardware, shop or retail prices appear.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/novita-ai-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices: Novita AI per-token model API rates, Agent Sandbox per-second rates, top-up thresholds and rate-limit tiers, plus Together AI and Fireworks per-token list rates; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
