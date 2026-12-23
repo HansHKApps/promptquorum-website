@@ -13,6 +13,8 @@
 // Privacy wording (privacy.html, updated 2026-10-29): "The app does not include analytics, telemetry, crash reporters, or feature-flag SDKs that phone home." Not verified by PromptQuorum (no traffic inspection, no source audit).
 // Price: free for personal and noncommercial use with all features; commercial use needs a paid per-seat licence from Kennedy Applied Sciences, Inc. quoted by email (no published price).
 // Hardware: 8 GB RAM minimum, GPU optional (CUDA, Metal, Vulkan, CPU fallback), disk ~7 GB (Base) or ~10 GB (Better Quality) for models.
+// 2026-12-23 refresh: facts re-read against stratosort.com (home, privacy.html, docs/NETWORK_TRANSPARENCY.html), the repo LICENSE, SMALL-BUSINESS.md, docs/COMMERCIAL.md, README, CHANGELOG and GitHub Releases. Latest release v5.6.0 (GitHub published_at 2026-12-23T03:06:28Z; changelog dated 2026-12-22), repo pushed 2026-12-23T02:48:56Z, 5 stars; stale warning OFF.
+// Licence now has a small business permission (SMALL-BUSINESS.md): free for companies with fewer than 10 people AND under USD 1,000,000 revenue in the prior tax year, affiliates counted; six org kinds named in the licence text free; organization licence by quote (per seat, paid once, 12 months updates); optional USD 99 supporter licence. HQ country: privacy policy and website state none, hqCountry stays unset.
 // Not checked: accuracy of renaming/sorting, speed, install on each OS, the Install Guide / User Guide / Terms pages, AI_PROVIDERS and MCP_SERVER docs.
 
 import type { ToolRecord } from './types'
@@ -26,10 +28,10 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'], // Windows 10 22H2/11 x64+arm64, macOS 13+ Apple Silicon + Intel, Ubuntu 22.04+ x64+arm64 (AppImage, .deb)
   worksWith: ['llama.cpp', 'GGUF', 'Whisper', 'Ollama', 'LM Studio', 'MCP', 'Claude Desktop', 'Cursor', 'Zed'], // node-llama-cpp runtime; optional own Anthropic/OpenAI-compatible key which may point to a local Ollama or LM Studio endpoint; opt-in MCP server
   engine: 'builtin', // node-llama-cpp (llama.cpp) in-process, bundled llama-server for vision, whisper.cpp for audio; GGUF models downloaded in-app
-  license: 'Source-available (PolyForm Noncommercial 1.0.0)', // LICENSE file read 2026-11-10: personal and other noncommercial use free, commercial use needs a paid licence; site says "Source available"; GitHub API reports NOASSERTION
-  price: 'freemium', // free for personal/noncommercial use with every feature; paid per-seat commercial licence by email quote
+  license: 'Source-available (PolyForm Noncommercial 1.0.0 + small business permission)', // LICENSE, SMALL-BUSINESS.md and docs/COMMERCIAL.md read 2026-12-23: personal and other noncommercial use free, companies under 10 people and under USD 1,000,000 revenue free, larger organizations need a paid licence; GitHub API reports NOASSERTION
+  price: 'freemium', // free for personal/noncommercial use and small businesses with every feature; paid organization licence by quote; optional USD 99 supporter licence (COMMERCIAL.md read 2026-12-23)
   hardware: { ramGb: 8, vramGb: null, cpuOnly: true }, // docs: 8 GB RAM minimum; GPU optional (CUDA/Metal/Vulkan) with CPU fallback; Better Quality profile suggests 16 GB RAM and an 8 GB GPU
-  stars: 2, // GitHub API read 2026-11-10
+  stars: 5, // GitHub API read 2026-12-23
   addedDate: '2026-11-10',
   status: 'listed',
   uses: ['docs'],
@@ -39,7 +41,7 @@ export const app: ToolRecord = {
     web: 'https://stratosort.com',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases v5.1.2 (2026-11-01) checked 2026-11-10: StratoSortStack-Setup-5.1.2.exe and -arm64.exe, StratoSortStack-5.1.2-mac-arm64.dmg and -mac-x64.dmg, StratoSortStack-5.1.2-linux-x86_64.AppImage and -arm64.AppImage, linux amd64/arm64 .deb, SHA-256 checksum files; the AI models (about 7 GB Base) are downloaded inside the app after install',
+  installEvidence: 'GitHub Releases v5.6.0 (2026-12-23) read 2026-12-23: StratoSortStack-Setup-5.6.0.exe and -arm64.exe, StratoSortStack-5.6.0-mac-arm64.dmg and -mac-x64.dmg, StratoSortStack-5.6.0-linux-x86_64.AppImage and -arm64.AppImage, linux amd64/arm64 .deb, SHA-256 checksum files; the AI models (about 7 GB Base) are downloaded inside the app after install',
   tagline: {
     en: 'Desktop app that reads your files, suggests names and folders you can review and undo, and adds semantic search and document chat with local llama.cpp models that work offline once installed',
     de: 'Desktop-App, die Ihre Dateien liest, Namen und Ordner vorschlägt, die Sie prüfen und rückgängig machen können, und semantische Suche sowie Dokument-Chat mit lokalen llama.cpp-Modellen bietet, die nach der Installation offline funktionieren',
@@ -53,13 +55,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'stratosort-review',
   pqReview: {
-    date: '2026-11-10',
-    version: '5.1.2',
+    date: '2026-12-23',
+    version: '5.6.0',
     versionSourceUrl: 'https://github.com/iLevyTate/StratoSortStack/releases/latest',
   },
-  verdict: 'Best for people with messy document, scan, image and audio folders on Mac, Windows or Linux who want AI-suggested names and folders they can review and undo, with local models that run offline after a one-time download of about 7 GB; limited by a noncommercial licence (commercial use needs a paid per-seat licence), an update check that is on by default, a very young public project, and privacy claims PromptQuorum did not test.',
-  lastVerifiedDate: '2026-11-10',
-  lastUpstreamUpdate: '2026-11-21', // GitHub: newer of latest release v5.4.1 (2026-11-19T02:49:45Z) and last push to main (2026-11-21T18:57:34Z); read 2026-11-21 via GitHub API; stale warning OFF
+  verdict: 'Best for people with messy document, scan, image and audio folders on Mac, Windows or Linux who want AI-suggested names and folders they can review and undo, with local models that run offline after a one-time download of about 7 GB; limited by a licence under which larger organizations (10 or more people or USD 1,000,000 or more in revenue) need a paid licence, an update check that is on by default, a short public track record, and privacy claims PromptQuorum did not test.',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-23', // GitHub: latest release v5.6.0 (published_at 2026-12-23T03:06:28Z) and last push to main (2026-12-23T02:48:56Z); read 2026-12-23 via GitHub API; stale warning OFF
   lastUpstreamUpdateSource: 'https://github.com/iLevyTate/StratoSortStack',
   founderReviewedDate: '2026-11-10', // Owner instruction 2026-11-10 ("mark the Maker Notes and the Founder Badge"): Ben Kennedy, Ph.D. sent corrections and a note; drives the Founder-reviewed banner + star. Single review, so no founderReviewDates.
   founder: {
