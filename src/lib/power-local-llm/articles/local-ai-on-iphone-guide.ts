@@ -2090,7 +2090,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'plain-terms',
             text:
-              'Wählen Sie eine Chat-App, laden Sie ein Modell herunter, das zu Ihrem iPhone passt, und heben Sie sich die übrigen Apps in diesem Leitfaden für besondere Aufgaben wie Dokumente, Sprache oder einen Heimserver auf. Preise stammen aus den verlinkten Reviews und Store-Seiten und können sich ändern; prüfen Sie den Store vor dem Kauf.',
+              'Wählen Sie eine Chat-App, laden Sie ein Modell herunter, das zu Ihrem iPhone passt, und heben Sie sich die übrigen Apps in diesem Leitfaden für besondere Aufgaben wie Dokumente, Sprache oder einen Heimserver auf. Preise stammen aus den verlinkten Reviews und Store-Seiten und können sich ändern; prüfen Sie den Store vor dem Kauf. Preise in US-Dollar; die Preise in Deutschland können abweichen.',
           },
         ],
         items: [
@@ -3470,7 +3470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'plain-terms',
             text:
-              'Choisissez une application de conversation, téléchargez un modèle adapté à votre iPhone, et gardez les autres applications de ce guide pour des usages particuliers comme les documents, la voix ou un serveur domestique. Les prix proviennent des analyses liées et des pages de store et peuvent changer ; vérifiez le store avant d\'acheter.',
+              'Choisissez une application de conversation, téléchargez un modèle adapté à votre iPhone, et gardez les autres applications de ce guide pour des usages particuliers comme les documents, la voix ou un serveur domestique. Les prix proviennent des analyses liées et des pages de store et peuvent changer ; vérifiez le store avant d\'acheter. Prix en dollars US ; les prix en France peuvent varier.',
           },
         ],
         items: [
@@ -4850,7 +4850,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'plain-terms',
             text:
-              'チャットアプリを1つ選び、自分のiPhoneに合うモデルを1つダウンロードし、このガイドの他のアプリは、ドキュメント、音声、自宅サーバーといった特別な用途のために取っておいてください。価格はリンク先のレビューとストアページに基づくもので、変更されることがあります。購入前にストアで確認してください。',
+              'チャットアプリを1つ選び、自分のiPhoneに合うモデルを1つダウンロードし、このガイドの他のアプリは、ドキュメント、音声、自宅サーバーといった特別な用途のために取っておいてください。価格はリンク先のレビューとストアページに基づくもので、変更されることがあります。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。購入前にストアで確認してください。',
           },
         ],
         items: [
@@ -7168,7 +7168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'plain-terms',
             text:
-              'Elige una app de chat, descarga un modelo que quepa en tu iPhone y reserva el resto de las apps de esta guía para tareas especiales como documentos, voz o un servidor doméstico. Los precios proceden de las reseñas enlazadas y de las páginas de las tiendas y pueden cambiar; consulta la tienda antes de comprar.',
+              'Elige una app de chat, descarga un modelo que quepa en tu iPhone y reserva el resto de las apps de esta guía para tareas especiales como documentos, voz o un servidor doméstico. Los precios proceden de las reseñas enlazadas y de las páginas de las tiendas y pueden cambiar; consulta la tienda antes de comprar. Los precios en tu país pueden variar según impuestos locales.',
           },
         ],
         items: [
@@ -8548,7 +8548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'plain-terms',
             text:
-              'Escolha um app de chat, baixe um modelo que caiba no seu iPhone e reserve os demais apps deste guia para tarefas especiais, como documentos, voz ou um servidor doméstico. Os preços vêm das análises ligadas e das páginas das lojas e podem mudar; confira na loja antes de comprar.',
+              'Escolha um app de chat, baixe um modelo que caiba no seu iPhone e reserve os demais apps deste guia para tarefas especiais, como documentos, voz ou um servidor doméstico. Os preços vêm das análises ligadas e das páginas das lojas e podem mudar; confira na loja antes de comprar. Preços em dólares americanos; os preços no Brasil podem variar.',
           },
         ],
         items: [
@@ -11308,7 +11308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'plain-terms',
             text:
-              '채팅 앱 하나를 고르고, 내 iPhone에 맞는 모델 하나를 내려받은 뒤, 이 가이드의 나머지 앱은 문서, 음성, 집 서버 같은 특별한 용도에 두십시오. 가격은 연결된 리뷰와 스토어 페이지에서 가져온 것이며 바뀔 수 있습니다. 구매 전에 스토어에서 확인하십시오.',
+              '채팅 앱 하나를 고르고, 내 iPhone에 맞는 모델 하나를 내려받은 뒤, 이 가이드의 나머지 앱은 문서, 음성, 집 서버 같은 특별한 용도에 두십시오. 가격은 연결된 리뷰와 스토어 페이지에서 가져온 것이며 바뀔 수 있습니다. 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다. 구매 전에 스토어에서 확인하십시오.',
           },
         ],
         items: [

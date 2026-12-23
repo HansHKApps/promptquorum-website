@@ -136,6 +136,10 @@
     "src/lib/prompt-bites/articles/cloud-gpu-cost-per-hour.ts": {
       "reason": "All dollar amounts are vendor-billed USD list prices (Runpod, Lambda and DigitalOcean GPU-hour, storage and cluster rates; the Vast.ai advertised floor), third-party marketplace listings priced in USD (aliteq snapshot, Clore.ai listings), arithmetic from those rates (monthly, per-job and break-even figures, including a hypothetical $1,000 purchase price used only as a worked example) and one \"$600\" in a link label to a sibling page; the euro, yen and won figures are billed in those currencies by Hetzner, Cherry Servers, Sakura Internet and NAVER Cloud; no retail or hardware shop prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/sglang-explained.ts": {
+      "reason": "The only dollar amount is the 100 million USD seed round that RadixArk raised, a company funding figure reported in USD and attributed in the text, not a consumer, hardware or retail price.",
+      "date": "2026-12-23"
     }
   }
 }
