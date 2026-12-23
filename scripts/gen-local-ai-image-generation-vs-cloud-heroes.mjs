@@ -19,9 +19,9 @@ const HERO = {
   es: { title: 'Las imágenes con IA local son gratis. Las de la nube son instantáneas. Tu GPU decide.', highlights: ['Apache 2.0: Qwen-Image, FLUX schnell', 'FLUX dev: límites comerciales', 'Nube: Firefly, getimg.ai'] },
   pt: { title: 'Imagens de IA Local São Gratuitas. Imagens de IA na Nuvem São Instantâneas. Sua GPU Decide.', highlights: ['Apache 2.0: Qwen-Image, FLUX schnell', 'FLUX dev: limites comerciais', 'Nuvem: Firefly, getimg.ai'] },
   ja: { title: 'ローカルAI画像生成は無料。クラウドAI画像は即時。決め手はGPUです。', highlights: ['Apache 2.0モデルあり', 'FLUX dev:商用制限', 'クラウド:Firefly'] },
-  ko: { title: '로컬 AI 이미지는 무료입니다. 클라우드 AI 이미지는 즉각적입니다. 선택은 GPU가 결정합니다.', highlights: ['Apache 2.0 모델 있음', 'FLUX dev: 상업 제한', '클라우드: Firefly'] },
+  ko: { title: '로컬 AI 이미지는 무료입니다.\n클라우드 AI 이미지는 즉각적입니다.\n선택은 GPU가 결정합니다.', highlights: ['Apache 2.0 모델 있음', 'FLUX dev: 상업 제한', '클라우드: Firefly'] },
   zh: { title: '本地AI图像免费,云端AI图像即时,你的GPU决定选哪个', highlights: ['Apache 2.0模型', 'FLUX dev商用受限', '云端:Firefly'] },
-  ar: { title: 'توليد الصور بالذكاء الاصطناعي محلياً أم سحابياً', highlights: ['نماذج مفتوحة بتراخيص متفاوتة', 'قيود تجارية في بعض الإصدارات', 'بدائل سحابية بلا إعداد'] },
+  ar: { title: 'الصور بالذكاء الاصطناعي المحلي مجانية، والسحابي فورية، ومعالج الرسوميات (GPU) لديك هو من يقرر', highlights: ['نماذج مفتوحة بتراخيص متفاوتة', 'قيود تجارية في بعض الإصدارات', 'بدائل سحابية بلا إعداد'] },
 }
 const only = process.argv.slice(2).filter((a) => HERO[a])
 let failed = 0
