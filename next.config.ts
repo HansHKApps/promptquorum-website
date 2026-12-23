@@ -80,6 +80,17 @@ const nextConfig: NextConfig = {
         destination: '/:lang/power-local-llm/local-ai-agents-with-mcp',
         permanent: true,
       },
+      // Year dropped from the slug (2026-12-23): best-local-reasoning-model-deepseek-r1-2026 -> best-local-reasoning-model-deepseek-r1 (all 9 locales).
+      {
+        source: '/local-llms/best-local-reasoning-model-deepseek-r1-2026',
+        destination: '/local-llms/best-local-reasoning-model-deepseek-r1',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/local-llms/best-local-reasoning-model-deepseek-r1-2026',
+        destination: '/:lang/local-llms/best-local-reasoning-model-deepseek-r1',
+        permanent: true,
+      },
       // Year dropped from the slug (2026-12-23): best-local-models-tool-calling-2026 -> best-local-models-tool-calling (all 9 locales).
       {
         source: '/power-local-llm/best-local-models-tool-calling-2026',

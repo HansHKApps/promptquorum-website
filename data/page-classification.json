@@ -1418,7 +1418,7 @@
       "notes": []
     },
     {
-      "path": "/local-llms/best-local-reasoning-model-deepseek-r1-2026",
+      "path": "/local-llms/best-local-reasoning-model-deepseek-r1",
       "cluster": "local-llms",
       "role": "affiliate",
       "format": "ranking",
