@@ -4,7 +4,7 @@
 // CozyClay Review: Free Browser Previs Studio for AI Video, With an MCP Server
 // Slug: cozyclay-review
 // Companion to: openmontage-review, web-search-mcp-review, localmcp-review
-// Sources (all read 2026-12-23, no hands-on testing): maker website (home page, Studio page, privacy page effective 2026-11-18, previs-software comparison and guide pages), GitHub repository HaD0Yun/CozyClay
+// Sources (all read 2026-12-23, no hands-on testing): maker website (home page, Studio page, privacy page effective 2026-11-18, previs-software comparison, greybox-to-video, seedance-camera-control and ai-video-canvas pages), GitHub repository HaD0Yun/CozyClay
 // (README, LICENSING.md, CLA.md, docs/privacy.md, mcp/README.md, CHANGELOG), release v3.3.10, the Windows installer release, the macOS release in HaD0Yun/cozyclay-releases, the npm package,
 // and the third-party pages Stork (product page + blog) and MindStudio. The request came from the site owner, not from the maker. Covers the free Studio, not the separate CozyClay Desktop app.
 // Last upstream update 2026-12-22 (last commit on main; latest release v3.3.10 on 2026-12-14) => no stale warning.
@@ -57,7 +57,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Price: free; license AGPL-3.0-or-later.',
           'Exports an AI video reference (a zip with a reference video and prompt), a depth video and an mp4; holding Alt also gives a keyframe pack, still images of depth and normals, a storyboard sheet plus an OTIO list of cuts.',
           'An MCP server and an agent panel let assistants edit the scene live.',
-          'Usage analytics, which the maker describes as anonymous, are on by default and can be turned off; the hosted web studio also records masked session replays.',
+          'Usage analytics, which the maker describes as anonymous, are on by default and can be turned off; the hosted web studio also records session replays of what is on screen (typed inputs and the agent conversation are masked).',
         ],
         updatedDate: '2026-12',
       },
@@ -96,7 +96,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Free and open source under AGPL-3.0-or-later; the maker\'s home page calls the Studio free and open source, and PromptQuorum found no paid Studio plan on the maker\'s pages.',
           'Runs in a Chromium browser. macOS gets a .dmg, Windows an .exe installer, every platform can run npx cozyclay with Node.js 22.19 or newer; a hosted web studio is also open at [cozyclay.org/app](https://cozyclay.org/app/).',
           'An MCP server (npx -y cozyclay mcp) lets Claude Desktop, Claude Code, Cursor and other MCP clients edit the scene.',
-          'Usage analytics, which the maker describes as anonymous, are on by default; opt out with cclay telemetry off or DO_NOT_TRACK=1. The hosted web studio also records masked session replays.',
+          'Usage analytics, which the maker describes as anonymous, are on by default; opt out with cclay telemetry off or DO_NOT_TRACK=1. The hosted web studio also records session replays of what is on screen (typed inputs and the agent conversation are masked).',
           'PromptQuorum has not tested the app. The project is young (repository created in July 2026, latest release 3.3.10 on 14 December 2026) and the maker\'s own comparison page says to expect rough edges.',
         ],
         callouts: [
@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Platform': '[Linux / any OS](https://github.com/HaD0Yun/CozyClay#readme)', 'How to get it': 'Run npx cozyclay (Node.js 22.19+, Chromium)' },
           { 'Platform': '[Hosted web studio](https://cozyclay.org/app/)', 'How to get it': 'Open the studio in a tab, no install' },
         ],
-        note: 'The README documents the npx route for Linux, and the maker\'s install dialog has a Linux tab with Node.js and npx; no Linux installer is listed. The hosted web studio is the maker\'s online copy of the studio; per the privacy page it records masked session replays (see Privacy and Data Flow).',
+        note: 'The README documents the npx route for Linux, and the maker\'s install dialog has a Linux tab with Node.js and npx; no Linux installer is listed. The hosted web studio is the maker\'s online copy of the studio; per the privacy page it records session replays of what is on screen, with typed inputs and the agent conversation masked (see Privacy and Data Flow).',
       },
       requirements: {
         id: 'requirements',
@@ -176,9 +176,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy and Data Flow',
         content: [
           '**CozyClay collects usage analytics by default that it describes as anonymous, says it never collects project content or prompt text, and lets you switch the analytics off.**',
-          'According to the privacy page (effective 18 November 2026), the website uses PostHog (US Cloud) and Cloudflare Web Analytics, with no cookies, and it respects Do-Not-Track. The hosted web studio (/app/) records masked anonymous session replays: the screen with the 3D viewport sampled at a low frame rate, with inputs and the agent conversation masked and no console or network contents. The landing page and the npm package never record replays. The npm package stores one random installation identifier in a local state file and sends bucketed events such as first launch, session length and action counts. Prompt text, asset and file names, project content and local paths are not collected, according to the page; for a prompt sent to the agent, a length bucket and a similarity grade computed against the previous prompt leave the device.',
+          'According to the privacy page (effective 18 November 2026), the website uses PostHog (US Cloud) and Cloudflare Web Analytics, with no cookies, and it respects Do-Not-Track; PostHog keeps a random pseudonymous identifier in the browser\'s localStorage, and the country comes from GeoIP at ingest. The hosted web studio (/app/) records anonymous session replays: the screen with the 3D viewport sampled at a low frame rate, with inputs and the agent conversation masked and no console or network contents. The landing page and the npm package never record replays. The npm package stores one random installation identifier in a local state file and sends bucketed events such as first launch, session length and action counts. Prompt text, asset and file names, project content and local paths are not collected, according to the page; for a prompt sent to the agent, a length bucket and a similarity grade computed against the previous prompt leave the device.',
           'You can opt out with cclay telemetry off, the COZYCLAY_TELEMETRY=0 environment variable, DO_NOT_TRACK=1 or the toggle in the studio top bar. Source checkouts, forks, development servers, CI and tests send nothing, per the maker.',
-          'Agent and model features send your requests to the provider you connect, under that provider\'s terms. The privacy page names PostHog (US Cloud) and Cloudflare (Web Analytics) for the website and, for a hosted motion demo, Google sign-in, Cloudflare R2 storage and Cloudflare Turnstile; the demo keeps your prompt and the generated result for up to 30 days, and the page says it is not open to the public right now. PromptQuorum found no company name, address or governing law on the maker\'s pages or in the README, read on 23 December 2026.',
+          'Agent and model features send your requests to the provider you connect, under that provider\'s terms. The privacy page names PostHog (US Cloud) and Cloudflare (Web Analytics) for the website and, for a hosted motion demo, Google sign-in, Cloudflare R2 storage and Cloudflare Turnstile; the demo receives your Google account\'s email address and basic profile and keeps your prompt and the generated result for up to 30 days, and the page says it is not open to the public right now. PromptQuorum found no company name, address or governing law on the maker\'s pages or in the README, read on 23 December 2026.',
         ],
       },
       whoShouldUse: {
@@ -203,15 +203,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Not a fit: anyone who needs photoreal rendering or lighting design. The maker says the output is a flat clay pass on purpose.',
           'Not a fit: Safari or Firefox users, because the maker says only Chromium browsers are supported.',
           'Not a fit: anyone who wants a finished video from one tool. An external AI video model renders the final clip and has its own cost.',
-          'Not a fit: organizations that cannot use AGPL-licensed software. Per LICENSING.md, modified versions offered over a network must provide their source.',
+          'Not a fit: organizations that cannot use AGPL-licensed software. Per LICENSING.md, modified versions offered over a network must provide their source. This summary of the license is not legal advice.',
           'Unverified: motion quality, collision checks and export quality, including the 3.3 motion writer; the changelog itself lists known limits, such as a motion taking minutes. PromptQuorum has not run the app.',
           'Unverified: which video models follow the exported shots well. The maker\'s site shows Seedance 2.5 examples and says the exports are designed for Seedance, Kling and Veo; no independent test was found.',
           'Unverified: which version the installers run. The Windows release notes say the installer always starts the newest CozyClay.',
-          'Unverified: the company or country behind the project. PromptQuorum found no company name, address or governing law on the maker\'s home, Studio, privacy, comparison and guide pages, in the README, LICENSING.md or CLA.md (read on 23 December 2026); the README credits "Made by Doyun Ha".',
+          'Unverified: the company or country behind the project. PromptQuorum found no company name, address or governing law on the maker\'s home, Studio, privacy and comparison pages or on its [greybox-to-video](https://cozyclay.org/greybox-to-video/), [seedance-camera-control](https://cozyclay.org/seedance-camera-control/) and [ai-video-canvas](https://cozyclay.org/ai-video-canvas/) pages, in the README, LICENSING.md or CLA.md (read on 23 December 2026); the README credits "Made by Doyun Ha".',
           'Unverified: independent reviews or user numbers. The third-party pages PromptQuorum read ([Stork](https://www.stork.ai/en/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) and a README mirror on [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) predate release 3.3.0 or repeat the maker\'s material, so none counted as an independent test of the current version; the maker\'s own comparison page was not treated as independent either.',
           'Unverified: stability. The repository was created in July 2026, and the maker\'s page says to expect rough edges and a fast-moving changelog.',
-          'Unverified: how stiff motion looks in video models. A [Stork blog post](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) warns that feeding rigid 3D proxy animation into video models can give stiff, robotic motion, and the README says the 3.3 reference export hides the figure for that reason. PromptQuorum has not tested either claim.',
-          'Note: contributors sign a CLA that, per LICENSING.md and CLA.md, lets the maintainer offer additional license terms; the code stays open under the AGPL.',
+          'Unverified: how stiff motion looks in video models. A [Stork blog post](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) from October 2026, before release 3.3.0, warns that feeding rigid 3D proxy animation into video models can give stiff, robotic motion, and the README says the 3.3 reference export hides the figure for that reason. PromptQuorum has not tested either claim.',
+          'Note: contributors sign a CLA that, per CLA.md, lets the maintainer license contributions under other terms, including proprietary ones; CLA.md and LICENSING.md say the public source stays available under an open-source license while the project is maintained.',
         ],
       },
       vsAlternatives: {
@@ -223,7 +223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Tool', 'Noted in sources'],
         rows: [
-          { 'Tool': 'CozyClay', 'Noted in sources': 'Free; AGPL-3.0; browser; export for video models' },
+          { 'Tool': 'CozyClay', 'Noted in sources': 'Free under AGPL-3.0; browser; export for video models' },
           { 'Tool': 'Blender', 'Noted in sources': 'Free; GPL; desktop; manual render of a clay pass' },
           { 'Tool': 'Unreal Engine', 'Noted in sources': 'Free for previs; source available; large install' },
           { 'Tool': 'Previs Pro', 'Noted in sources': 'Paid; iPad, iPhone and Mac app' },
@@ -239,7 +239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is CozyClay free?',
-            a: 'Yes, for the Studio. CozyClay Studio is free and open source under AGPL-3.0-or-later, the maker\'s home page calls it free and open source, and PromptQuorum found no paid Studio plan on the maker\'s pages. The AI video model you hand shots to is separate and may charge per generation, the agent panel needs a model provider account or key, and CozyClay Desktop is a separate product.',
+            a: 'Yes, for the Studio: free to use and self-host under the AGPL\'s conditions (see the license answer). CozyClay Studio is free and open source under AGPL-3.0-or-later, the maker\'s home page calls it free and open source, and PromptQuorum found no paid Studio plan on the maker\'s pages. The AI video model you hand shots to is separate and may charge per generation, the agent panel needs a model provider account or key, and CozyClay Desktop is a separate product.',
           },
           {
             q: 'Does CozyClay generate the video itself?',
@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What data does CozyClay collect?',
-            a: 'By default it collects bucketed usage analytics through PostHog, which the maker describes as anonymous, with a random installation identifier, and says it never collects prompt text, file names or project content. The hosted web studio also records masked session replays. You can opt out of the npm package analytics with cclay telemetry off or DO_NOT_TRACK=1.',
+            a: 'By default it collects bucketed usage analytics through PostHog, which the maker describes as anonymous, with a random installation identifier, and says it never collects prompt text, file names or project content. The hosted web studio also records session replays of what is on screen (typed inputs and the agent conversation are masked). You can opt out of the npm package analytics with cclay telemetry off or DO_NOT_TRACK=1.',
           },
           {
             q: 'Which browsers does CozyClay support?',
@@ -275,7 +275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What license does CozyClay use?',
-            a: 'AGPL-3.0-or-later, per LICENSING.md. Modified versions offered over a network must provide their source, so ask your legal team if your organization restricts AGPL software. Contributors sign a CLA that lets the maintainer offer additional license terms.',
+            a: 'AGPL-3.0-or-later, per LICENSING.md. Modified versions offered over a network must provide their source, so ask your legal team if your organization restricts AGPL software. Contributors sign a CLA that lets the maintainer offer additional license terms. This summary of the license is not legal advice.',
           },
           {
             q: 'Has PromptQuorum tested CozyClay?',
@@ -309,7 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**CozyClay is worth a look if you use AI video models and want to fix staging and camera before paying for a generation.**',
           'On paper it covers a lot for a free tool: a 3D stage, an agent that turns a sentence into motion, shots and camera rails, an AI video reference export, an agent panel, an MCP server and installers for macOS and Windows. Development is active, with release 3.3.10 on 14 December 2026 and a commit on 22 December 2026.',
-          'The trade-offs are real. According to the maker, the project is young, runs in Chromium browsers only and produces flat clay-style output on purpose; it also relies on an external video model for the final result. Usage analytics, described by the maker as anonymous, are on by default, the hosted web studio records masked session replays, and PromptQuorum found no company or country behind it. PromptQuorum has not tested the app, so try it on a small scene and check the export in your video model before relying on it.',
+          'The trade-offs are real. According to the maker, the project is young, runs in Chromium browsers only and produces flat clay-style output on purpose; it also relies on an external video model for the final result. Usage analytics, described by the maker as anonymous, are on by default, the hosted web studio records session replays of what is on screen (typed inputs and the agent conversation are masked), and PromptQuorum could not find a company name, address or country on the maker\'s pages. PromptQuorum has not tested the app, so try it on a small scene and check the export in your video model before relying on it.',
         ],
       },
       sources: {
@@ -332,7 +332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, read on 23 December 2026.',
           '[npm package](https://www.npmjs.com/package/cozyclay) — latest published version, read on 23 December 2026.',
           '[Stork: CozyClay 3.0](https://www.stork.ai/en/cozyclay-3-0) — third-party product page, read on 23 December 2026; not treated as an independent test.',
-          '[Stork blog: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) — third-party article on stiff proxy motion, read on 23 December 2026.',
+          '[Stork blog: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) — third-party article from October 2026 (before release 3.3.0) on stiff proxy motion, read on 23 December 2026.',
           '[MindStudio: CozyClay, a free 3D previz tool](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — third-party article from October 2026, read on 23 December 2026.',
         ],
       },
@@ -392,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preis: kostenlos; Lizenz AGPL-3.0-or-later.',
           'Exportiert eine KI-Video-Referenz (ZIP mit Referenzvideo und Prompt), ein Tiefenvideo und eine mp4; mit gedrückter Alt-Taste kommen Keyframe-Paket, Tiefen- und Normalenbilder, ein Storyboard-Bogen und eine OTIO-Schnittliste hinzu.',
           'MCP-Server und Agenten-Panel lassen Assistenten die Szene live bearbeiten.',
-          'Nutzungsstatistik, die der Entwickler als anonym beschreibt, ist standardmäßig an und lässt sich abschalten; das gehostete Web-Studio zeichnet zusätzlich maskierte Sitzungen auf.',
+          'Nutzungsstatistik, die der Entwickler als anonym beschreibt, ist standardmäßig an und lässt sich abschalten; das gehostete Web-Studio zeichnet zusätzlich Sitzungen mit dem Bildschirminhalt auf (Eingaben und Agenten-Unterhaltung sind maskiert).',
         ],
         updatedDate: '2026-12',
       },
@@ -431,7 +431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Kostenlos und Open Source unter AGPL-3.0-or-later; die Startseite des Entwicklers nennt das Studio kostenlos und Open Source, und PromptQuorum fand auf den Seiten des Entwicklers keinen kostenpflichtigen Studio-Tarif.',
           'Läuft in einem Chromium-Browser. Für macOS gibt es eine .dmg, für Windows einen .exe-Installer, auf jeder Plattform funktioniert npx cozyclay mit Node.js 22.19 oder neuer, und ein gehostetes Web-Studio ist unter [cozyclay.org/app](https://cozyclay.org/app/) offen.',
           'Ein MCP-Server (npx -y cozyclay mcp) lässt Claude Desktop, Claude Code, Cursor und andere MCP-Clients die Szene bearbeiten.',
-          'Nutzungsstatistik, die der Entwickler als anonym beschreibt, ist standardmäßig an; Abschalten mit cclay telemetry off oder DO_NOT_TRACK=1. Das gehostete Web-Studio zeichnet zusätzlich maskierte Sitzungen auf.',
+          'Nutzungsstatistik, die der Entwickler als anonym beschreibt, ist standardmäßig an; Abschalten mit cclay telemetry off oder DO_NOT_TRACK=1. Das gehostete Web-Studio zeichnet zusätzlich Sitzungen mit dem Bildschirminhalt auf (Eingaben und Agenten-Unterhaltung sind maskiert).',
           'PromptQuorum hat die App nicht getestet. Das Projekt ist jung (Repository im Juli 2026 angelegt, aktuelles Release 3.3.10 am 14. Dezember 2026), und die Vergleichsseite des Entwicklers weist selbst auf Ecken und Kanten hin.',
         ],
         callouts: [
@@ -468,7 +468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plattform': '[Linux / jedes System](https://github.com/HaD0Yun/CozyClay#readme)', 'So bekommen Sie sie': 'npx cozyclay ausführen (Node.js 22.19+, Chromium)' },
           { 'Plattform': '[Gehostetes Web-Studio](https://cozyclay.org/app/)', 'So bekommen Sie sie': 'Studio im Tab öffnen, ohne Installation' },
         ],
-        note: 'Das README beschreibt den npx-Weg für Linux, und der Installationsdialog des Entwicklers hat einen Linux-Tab mit Node.js und npx; ein Linux-Installer wird nicht aufgeführt. Das gehostete Web-Studio ist die Online-Kopie des Studios auf der Website des Entwicklers; laut Datenschutzseite zeichnet es maskierte Sitzungen auf (siehe Datenschutz und Datenfluss).',
+        note: 'Das README beschreibt den npx-Weg für Linux, und der Installationsdialog des Entwicklers hat einen Linux-Tab mit Node.js und npx; ein Linux-Installer wird nicht aufgeführt. Das gehostete Web-Studio ist die Online-Kopie des Studios auf der Website des Entwicklers; laut Datenschutzseite zeichnet es zusätzlich Sitzungen mit dem Bildschirminhalt auf, wobei Eingaben und Agenten-Unterhaltung maskiert sind (siehe Datenschutz und Datenfluss).',
       },
       requirements: {
         id: 'requirements',
@@ -511,9 +511,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz und Datenfluss',
         content: [
           '**CozyClay erhebt standardmäßig Nutzungsstatistiken, die nach Angabe des Entwicklers anonym sind, erhebt nach eigener Aussage nie Projektinhalte oder Prompt-Texte und lässt die Statistik abschalten.**',
-          'Laut Datenschutzseite (gültig ab 18. November 2026) nutzt die Website PostHog (US Cloud) und Cloudflare Web Analytics, ohne Cookies, und sie beachtet Do-Not-Track. Das gehostete Web-Studio (/app/) zeichnet maskierte anonyme Sitzungen auf: den Bildschirminhalt mit dem 3D-Viewport in niedriger Bildrate, wobei Eingaben und die Agenten-Unterhaltung maskiert sind und weder Konsole noch Netzwerkinhalte erfasst werden. Die Startseite und das npm-Paket zeichnen nie Sitzungen auf. Das npm-Paket speichert eine zufällige Installationskennung in einer lokalen Statusdatei und sendet gebündelte Ereignisse wie ersten Start, Sitzungsdauer und Aktionszahlen. Prompt-Text, Asset- und Dateinamen, Projektinhalt und lokale Pfade werden laut Seite nicht erfasst; für einen an den Agenten gesendeten Prompt verlassen eine Längenklasse und eine Ähnlichkeitsstufe gegenüber dem vorherigen Prompt das Gerät.',
+          'Laut Datenschutzseite (gültig ab 18. November 2026) nutzt die Website PostHog (US Cloud) und Cloudflare Web Analytics, ohne Cookies, und sie beachtet Do-Not-Track; PostHog legt eine zufällige pseudonyme Kennung im localStorage des Browsers ab, und das Land stammt aus GeoIP beim Erfassen. Das gehostete Web-Studio (/app/) zeichnet anonyme Sitzungen auf: den Bildschirminhalt mit dem 3D-Viewport in niedriger Bildrate, wobei Eingaben und die Agenten-Unterhaltung maskiert sind und weder Konsole noch Netzwerkinhalte erfasst werden. Die Startseite und das npm-Paket zeichnen nie Sitzungen auf. Das npm-Paket speichert eine zufällige Installationskennung in einer lokalen Statusdatei und sendet gebündelte Ereignisse wie ersten Start, Sitzungsdauer und Aktionszahlen. Prompt-Text, Asset- und Dateinamen, Projektinhalt und lokale Pfade werden laut Seite nicht erfasst; für einen an den Agenten gesendeten Prompt verlassen eine Längenklasse und eine Ähnlichkeitsstufe gegenüber dem vorherigen Prompt das Gerät.',
           'Sie können mit cclay telemetry off, der Umgebungsvariable COZYCLAY_TELEMETRY=0, DO_NOT_TRACK=1 oder dem Schalter in der oberen Leiste des Studios widersprechen. Quellcode-Checkouts, Forks, Entwicklungsserver, CI und Tests senden laut Entwickler nichts.',
-          'Agenten- und Modellfunktionen senden Ihre Anfragen an den Anbieter, den Sie verbinden, nach dessen Bedingungen. Die Datenschutzseite nennt für die Website PostHog (US Cloud) und Cloudflare (Web Analytics) und für eine gehostete Bewegungs-Demo Google-Anmeldung, Cloudflare R2 als Speicher und Cloudflare Turnstile; die Demo behält Ihren Prompt und das Ergebnis bis zu 30 Tage, und laut Seite ist sie derzeit nicht öffentlich zugänglich. PromptQuorum fand auf den Seiten des Entwicklers und im README keinen Firmennamen, keine Adresse und kein anwendbares Recht (gelesen am 23. Dezember 2026).',
+          'Agenten- und Modellfunktionen senden Ihre Anfragen an den Anbieter, den Sie verbinden, nach dessen Bedingungen. Die Datenschutzseite nennt für die Website PostHog (US Cloud) und Cloudflare (Web Analytics) und für eine gehostete Bewegungs-Demo Google-Anmeldung, Cloudflare R2 als Speicher und Cloudflare Turnstile; die Demo erhält die E-Mail-Adresse und das Basisprofil Ihres Google-Kontos und behält Ihren Prompt und das Ergebnis bis zu 30 Tage, und laut Seite ist sie derzeit nicht öffentlich zugänglich. PromptQuorum fand auf den Seiten des Entwicklers und im README keinen Firmennamen, keine Adresse und kein anwendbares Recht (gelesen am 23. Dezember 2026).',
         ],
       },
       whoShouldUse: {
@@ -538,15 +538,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nicht geeignet: wer fotorealistisches Rendering oder Lichtgestaltung braucht. Laut Entwickler ist die Ausgabe bewusst ein flacher Clay-Durchgang.',
           'Nicht geeignet: Nutzer von Safari oder Firefox, denn laut Entwickler werden nur Chromium-Browser unterstützt.',
           'Nicht geeignet: wer ein fertiges Video aus einem einzigen Werkzeug will. Ein externes KI-Videomodell rendert den fertigen Clip und kostet extra.',
-          'Nicht geeignet: Organisationen, die keine AGPL-lizenzierte Software einsetzen dürfen. Laut LICENSING.md müssen veränderte Versionen, die über ein Netzwerk angeboten werden, ihren Quellcode bereitstellen.',
+          'Nicht geeignet: Organisationen, die keine AGPL-lizenzierte Software einsetzen dürfen. Laut LICENSING.md müssen veränderte Versionen, die über ein Netzwerk angeboten werden, ihren Quellcode bereitstellen. Diese Zusammenfassung der Lizenz ist keine Rechtsberatung.',
           'Ungeprüft: Bewegungsqualität, Kollisionsprüfungen und Exportqualität, einschließlich des Bewegungs-Modells von 3.3; der Changelog nennt selbst bekannte Grenzen, etwa dass eine Bewegung Minuten dauert. PromptQuorum hat die App nicht ausgeführt.',
           'Ungeprüft: welche Videomodelle den exportierten Shots gut folgen. Die Website des Entwicklers zeigt Beispiele mit Seedance 2.5 und sagt, die Exporte seien für Seedance, Kling und Veo gedacht; ein unabhängiger Test wurde nicht gefunden.',
           'Ungeprüft: welche Version die Installer ausführen. Die Windows-Release-Notizen sagen, der Installer starte immer das neueste CozyClay.',
-          'Ungeprüft: die Firma oder das Land hinter dem Projekt. PromptQuorum fand auf den Start-, Studio-, Datenschutz-, Vergleichs- und Ratgeberseiten des Entwicklers, im README, in LICENSING.md und in CLA.md keinen Firmennamen, keine Adresse und kein anwendbares Recht (gelesen am 23. Dezember 2026); das README nennt „Made by Doyun Ha“.',
+          'Ungeprüft: die Firma oder das Land hinter dem Projekt. PromptQuorum fand auf den Start-, Studio-, Datenschutz- und Vergleichsseiten des Entwicklers sowie auf dessen Seiten [greybox-to-video](https://cozyclay.org/greybox-to-video/), [seedance-camera-control](https://cozyclay.org/seedance-camera-control/) und [ai-video-canvas](https://cozyclay.org/ai-video-canvas/), im README, in LICENSING.md und in CLA.md keinen Firmennamen, keine Adresse und kein anwendbares Recht (gelesen am 23. Dezember 2026); das README nennt „Made by Doyun Ha“.',
           'Ungeprüft: unabhängige Rezensionen oder Nutzerzahlen. Die Drittseiten, die PromptQuorum gelesen hat ([Stork](https://www.stork.ai/de/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) und eine README-Kopie auf [ai-tldr.dev](https://ai-tldr.dev/de/tools/cozyclay/)), stammen aus der Zeit vor Release 3.3.0 oder wiederholen das Material des Entwicklers; keine zählte daher als unabhängiger Test der aktuellen Version, und auch die eigene Vergleichsseite des Entwicklers wurde nicht als unabhängig behandelt.',
           'Ungeprüft: Stabilität. Das Repository wurde im Juli 2026 angelegt, und die Seite des Entwicklers weist auf Ecken und Kanten und ein schnelllebiges Changelog hin.',
-          'Ungeprüft: wie steif Bewegung in Videomodellen wirkt. Ein [Stork-Blogbeitrag](https://www.stork.ai/blog/de/the-free-ai-previz-tool-that-fixes-shot-chaos) warnt, starre 3D-Proxy-Animation in Videomodellen könne steife, roboterhafte Bewegung ergeben, und das README sagt, der Referenz-Export von 3.3 blende die Figur deshalb aus. PromptQuorum hat keine der beiden Aussagen getestet.',
-          'Hinweis: Mitwirkende unterzeichnen eine CLA, die laut LICENSING.md und CLA.md dem Maintainer erlaubt, zusätzliche Lizenzbedingungen anzubieten; der Code bleibt unter der AGPL offen.',
+          'Ungeprüft: wie steif Bewegung in Videomodellen wirkt. Ein [Stork-Blogbeitrag](https://www.stork.ai/blog/de/the-free-ai-previz-tool-that-fixes-shot-chaos) vom Oktober 2026, also vor Release 3.3.0, warnt, starre 3D-Proxy-Animation in Videomodellen könne steife, roboterhafte Bewegung ergeben, und das README sagt, der Referenz-Export von 3.3 blende die Figur deshalb aus. PromptQuorum hat keine der beiden Aussagen getestet.',
+          'Hinweis: Mitwirkende unterzeichnen eine CLA, die dem Maintainer laut CLA.md erlaubt, Beiträge auch unter anderen Bedingungen, auch proprietären, zu lizenzieren; laut CLA.md und LICENSING.md bleibt der öffentliche Quellcode unter einer Open-Source-Lizenz verfügbar, solange das Projekt gepflegt wird.',
         ],
       },
       vsAlternatives: {
@@ -558,9 +558,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Werkzeug', 'In den Quellen vermerkt'],
         rows: [
-          { 'Werkzeug': 'CozyClay', 'In den Quellen vermerkt': 'Kostenlos; AGPL-3.0; Browser; Export für Videomodelle' },
-          { 'Werkzeug': 'Blender', 'In den Quellen vermerkt': 'Kostenlos; GPL; Desktop; manuelles Rendern eines Clay-Durchgangs' },
-          { 'Werkzeug': 'Unreal Engine', 'In den Quellen vermerkt': 'Für Previs kostenlos; Quellcode einsehbar; große Installation' },
+          { 'Werkzeug': 'CozyClay', 'In den Quellen vermerkt': 'Kostenlos unter AGPL-3.0; Browser; Export für Videomodelle' },
+          { 'Werkzeug': 'Blender', 'In den Quellen vermerkt': 'Kostenlos; GPL; Desktop; manueller Clay-Render' },
+          { 'Werkzeug': 'Unreal Engine', 'In den Quellen vermerkt': 'Previs kostenlos; Quellcode einsehbar; große Installation' },
           { 'Werkzeug': 'Previs Pro', 'In den Quellen vermerkt': 'Kostenpflichtig; App für iPad, iPhone und Mac' },
           { 'Werkzeug': 'FrameForge', 'In den Quellen vermerkt': 'Kostenpflichtig; Desktop; Storyboard- und Previs-Teams' },
           { 'Werkzeug': 'Cine Tracer', 'In den Quellen vermerkt': 'Kostenpflichtig; Desktop auf Steam; Echtzeit-Licht' },
@@ -574,7 +574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist CozyClay kostenlos?',
-            a: 'Ja, für das Studio. CozyClay Studio ist kostenlos und Open Source unter AGPL-3.0-or-later, die Startseite des Entwicklers nennt es kostenlos und Open Source, und PromptQuorum fand auf den Seiten des Entwicklers keinen kostenpflichtigen Studio-Tarif. Das KI-Videomodell, an das Sie Shots übergeben, ist getrennt und kann pro Generierung kosten, das Agenten-Panel braucht ein Modellanbieter-Konto oder einen Schlüssel, und CozyClay Desktop ist ein separates Produkt.',
+            a: 'Ja, für das Studio: kostenlos nutzbar und selbst betreibbar zu den Bedingungen der AGPL (siehe Lizenz-Antwort). CozyClay Studio ist kostenlos und Open Source unter AGPL-3.0-or-later, die Startseite des Entwicklers nennt es kostenlos und Open Source, und PromptQuorum fand auf den Seiten des Entwicklers keinen kostenpflichtigen Studio-Tarif. Das KI-Videomodell, an das Sie Shots übergeben, ist getrennt und kann pro Generierung kosten, das Agenten-Panel braucht ein Modellanbieter-Konto oder einen Schlüssel, und CozyClay Desktop ist ein separates Produkt.',
           },
           {
             q: 'Erzeugt CozyClay das Video selbst?',
@@ -590,7 +590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Daten erhebt CozyClay?',
-            a: 'Standardmäßig erfasst es gebündelte Nutzungsstatistik über PostHog, die der Entwickler als anonym beschreibt, mit einer zufälligen Installationskennung, und nach eigener Aussage nie Prompt-Text, Dateinamen oder Projektinhalt. Das gehostete Web-Studio zeichnet zusätzlich maskierte Sitzungen auf. Die Statistik des npm-Pakets können Sie mit cclay telemetry off oder DO_NOT_TRACK=1 abschalten.',
+            a: 'Standardmäßig erfasst es gebündelte Nutzungsstatistik über PostHog, die der Entwickler als anonym beschreibt, mit einer zufälligen Installationskennung, und nach eigener Aussage nie Prompt-Text, Dateinamen oder Projektinhalt. Das gehostete Web-Studio zeichnet zusätzlich Sitzungen mit dem Bildschirminhalt auf (Eingaben und Agenten-Unterhaltung sind maskiert). Die Statistik des npm-Pakets können Sie mit cclay telemetry off oder DO_NOT_TRACK=1 abschalten.',
           },
           {
             q: 'Welche Browser unterstützt CozyClay?',
@@ -610,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Lizenz hat CozyClay?',
-            a: 'AGPL-3.0-or-later, laut LICENSING.md. Über ein Netzwerk angebotene geänderte Versionen müssen ihren Quellcode bereitstellen; fragen Sie Ihre Rechtsabteilung, wenn Ihre Organisation AGPL-Software einschränkt. Mitwirkende unterzeichnen eine CLA, die dem Maintainer erlaubt, zusätzliche Lizenzbedingungen anzubieten.',
+            a: 'AGPL-3.0-or-later, laut LICENSING.md. Über ein Netzwerk angebotene geänderte Versionen müssen ihren Quellcode bereitstellen; fragen Sie Ihre Rechtsabteilung, wenn Ihre Organisation AGPL-Software einschränkt. Mitwirkende unterzeichnen eine CLA, die dem Maintainer erlaubt, zusätzliche Lizenzbedingungen anzubieten. Diese Zusammenfassung der Lizenz ist keine Rechtsberatung.',
           },
           {
             q: 'Hat PromptQuorum CozyClay getestet?',
@@ -644,7 +644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**CozyClay ist einen Blick wert, wenn Sie KI-Videomodelle nutzen und Inszenierung und Kamera festlegen möchten, bevor Sie für eine Generierung zahlen.**',
           'Auf dem Papier deckt es für ein kostenloses Werkzeug viel ab: eine 3D-Bühne, einen Agenten, der aus einem Satz Bewegung macht, Shots und Kameraschienen, einen KI-Video-Referenz-Export, ein Agenten-Panel, einen MCP-Server und Installer für macOS und Windows. Die Entwicklung ist aktiv, mit Release 3.3.10 am 14. Dezember 2026 und einem Commit am 22. Dezember 2026.',
-          'Die Abstriche sind real. Laut Entwickler ist das Projekt jung, läuft nur in Chromium-Browsern und erzeugt absichtlich flache Ton-Optik; für das Endergebnis ist zudem ein externes Videomodell nötig. Nutzungsstatistik, die der Entwickler als anonym beschreibt, ist standardmäßig an, das gehostete Web-Studio zeichnet maskierte Sitzungen auf, und PromptQuorum fand keine Firma und kein Land dahinter. PromptQuorum hat die App nicht getestet; probieren Sie sie an einer kleinen Szene aus und prüfen Sie den Export in Ihrem Videomodell, bevor Sie sich darauf verlassen.',
+          'Die Abstriche sind real. Laut Entwickler ist das Projekt jung, läuft nur in Chromium-Browsern und erzeugt absichtlich flache Ton-Optik; für das Endergebnis ist zudem ein externes Videomodell nötig. Nutzungsstatistik, die der Entwickler als anonym beschreibt, ist standardmäßig an, das gehostete Web-Studio zeichnet zusätzlich Sitzungen mit dem Bildschirminhalt auf (Eingaben und Agenten-Unterhaltung sind maskiert), und PromptQuorum fand auf den Seiten des Entwicklers weder Firmenname noch Adresse noch Land. PromptQuorum hat die App nicht getestet; probieren Sie sie an einer kleinen Szene aus und prüfen Sie den Export in Ihrem Videomodell, bevor Sie sich darauf verlassen.',
         ],
       },
       sources: {
@@ -667,7 +667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, gelesen am 23. Dezember 2026.',
           '[npm-Paket](https://www.npmjs.com/package/cozyclay) — neueste veröffentlichte Version, gelesen am 23. Dezember 2026.',
           '[Stork: CozyClay 3.0](https://www.stork.ai/de/cozyclay-3-0) — Produktseite eines Dritten, gelesen am 23. Dezember 2026; nicht als unabhängiger Test gewertet.',
-          '[Stork-Blog: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/de/the-free-ai-previz-tool-that-fixes-shot-chaos) — Artikel eines Dritten zu steifer Proxy-Bewegung, gelesen am 23. Dezember 2026.',
+          '[Stork-Blog: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/de/the-free-ai-previz-tool-that-fixes-shot-chaos) — Artikel eines Dritten vom Oktober 2026 (vor Release 3.3.0) zu steifer Proxy-Bewegung, gelesen am 23. Dezember 2026.',
           '[MindStudio: CozyClay, ein kostenloses 3D-Previz-Werkzeug](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — Artikel eines Dritten vom Oktober 2026, gelesen am 23. Dezember 2026.',
         ],
       },
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Precio: gratis; licencia AGPL-3.0-or-later.',
           'Exporta una referencia de vídeo con IA (un zip con vídeo de referencia y prompt), un vídeo de profundidad y un mp4; con Alt se añaden un paquete de fotogramas clave, imágenes de profundidad y de normales, una hoja de storyboard y una lista de cortes OTIO.',
           'Un servidor MCP y un panel de agente permiten que asistentes editen la escena en vivo.',
-          'Las estadísticas de uso, que el desarrollador describe como anónimas, vienen activadas de forma predeterminada y se pueden desactivar; el estudio web alojado además graba sesiones enmascaradas.',
+          'Las estadísticas de uso, que el desarrollador describe como anónimas, vienen activadas de forma predeterminada y se pueden desactivar; el estudio web alojado además graba sesiones con lo que se ve en pantalla (las entradas y la conversación con el agente están enmascaradas).',
         ],
         updatedDate: '2026-12',
       },
@@ -766,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuito y de código abierto bajo AGPL-3.0-or-later; la página de inicio del desarrollador llama al Studio gratuito y de código abierto, y PromptQuorum no encontró ningún plan de pago del Studio en las páginas del desarrollador.',
           'Funciona en un navegador Chromium. macOS tiene un .dmg, Windows un instalador .exe, cualquier plataforma puede ejecutar npx cozyclay con Node.js 22.19 o posterior, y hay un estudio web alojado en [cozyclay.org/app](https://cozyclay.org/app/).',
           'Un servidor MCP (npx -y cozyclay mcp) permite que Claude Desktop, Claude Code, Cursor y otros clientes MCP editen la escena.',
-          'Las estadísticas de uso, que el desarrollador describe como anónimas, vienen activadas de forma predeterminada; para desactivarlas usa cclay telemetry off o DO_NOT_TRACK=1. El estudio web alojado además graba sesiones enmascaradas.',
+          'Las estadísticas de uso, que el desarrollador describe como anónimas, vienen activadas de forma predeterminada; para desactivarlas usa cclay telemetry off o DO_NOT_TRACK=1. El estudio web alojado además graba sesiones con lo que se ve en pantalla (las entradas y la conversación con el agente están enmascaradas).',
           'PromptQuorum no ha probado la aplicación. El proyecto es joven (repositorio creado en julio de 2026, última versión 3.3.10 el 14 de diciembre de 2026) y la propia página de comparación del desarrollador avisa de que puede haber asperezas.',
         ],
         callouts: [
@@ -803,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': '[Linux / cualquier sistema](https://github.com/HaD0Yun/CozyClay#readme)', 'Cómo conseguirla': 'Ejecutar npx cozyclay (Node.js 22.19+, Chromium)' },
           { 'Plataforma': '[Estudio web alojado](https://cozyclay.org/app/)', 'Cómo conseguirla': 'Abre el estudio en una pestaña, sin instalar' },
         ],
-        note: 'El README documenta la vía npx para Linux, y el diálogo de instalación del desarrollador tiene una pestaña de Linux con Node.js y npx; no se indica ningún instalador para Linux. El estudio web alojado es la copia en línea del estudio en el sitio del desarrollador; según la página de privacidad, graba sesiones enmascaradas (véase Privacidad y flujo de datos).',
+        note: 'El README documenta la vía npx para Linux, y el diálogo de instalación del desarrollador tiene una pestaña de Linux con Node.js y npx; no se indica ningún instalador para Linux. El estudio web alojado es la copia en línea del estudio en el sitio del desarrollador; según la página de privacidad, graba además sesiones con lo que se ve en pantalla, con las entradas y la conversación con el agente enmascaradas (véase Privacidad y flujo de datos).',
       },
       requirements: {
         id: 'requirements',
@@ -846,9 +846,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad y flujo de datos',
         content: [
           '**CozyClay recoge de forma predeterminada estadísticas de uso que describe como anónimas, afirma que nunca recoge el contenido de los proyectos ni el texto de los prompts, y permite desactivar las estadísticas.**',
-          'Según la página de privacidad (en vigor desde el 18 de noviembre de 2026), el sitio usa PostHog (US Cloud) y Cloudflare Web Analytics, sin cookies, y respeta Do-Not-Track. El estudio web alojado (/app/) graba sesiones anónimas enmascaradas: la pantalla con el visor 3D muestreado a baja frecuencia de fotogramas, con las entradas y la conversación con el agente enmascaradas y sin consola ni contenido de red. La página de inicio y el paquete npm nunca graban sesiones. El paquete npm guarda un identificador de instalación aleatorio en un archivo de estado local y envía eventos agrupados como el primer inicio, la duración de la sesión y el número de acciones. Según la página, no se recogen el texto de los prompts, los nombres de recursos y archivos, el contenido de los proyectos ni las rutas locales; de un prompt enviado al agente salen del dispositivo un tramo de longitud y un grado de similitud respecto al prompt anterior.',
+          'Según la página de privacidad (en vigor desde el 18 de noviembre de 2026), el sitio usa PostHog (US Cloud) y Cloudflare Web Analytics, sin cookies, y respeta Do-Not-Track; PostHog guarda un identificador seudónimo aleatorio en el localStorage del navegador y el país procede de GeoIP al recibir los datos. El estudio web alojado (/app/) graba sesiones anónimas: la pantalla con el visor 3D muestreado a baja frecuencia de fotogramas, con las entradas y la conversación con el agente enmascaradas y sin consola ni contenido de red. La página de inicio y el paquete npm nunca graban sesiones. El paquete npm guarda un identificador de instalación aleatorio en un archivo de estado local y envía eventos agrupados como el primer inicio, la duración de la sesión y el número de acciones. Según la página, no se recogen el texto de los prompts, los nombres de recursos y archivos, el contenido de los proyectos ni las rutas locales; de un prompt enviado al agente salen del dispositivo un tramo de longitud y un grado de similitud respecto al prompt anterior.',
           'Puedes desactivarlas con cclay telemetry off, la variable de entorno COZYCLAY_TELEMETRY=0, DO_NOT_TRACK=1 o el interruptor de la barra superior del estudio. Las copias del código fuente, los forks, los servidores de desarrollo, la CI y las pruebas no envían nada, según el desarrollador.',
-          'Las funciones de agente y de modelo envían tus peticiones al proveedor que conectes, según los términos de ese proveedor. La página de privacidad nombra PostHog (US Cloud) y Cloudflare (Web Analytics) para el sitio y, para una demo de movimiento alojada, el inicio de sesión de Google, el almacenamiento Cloudflare R2 y Cloudflare Turnstile; la demo conserva tu prompt y el resultado hasta 30 días, y la página indica que no está abierta al público por ahora. PromptQuorum no encontró nombre de empresa, dirección ni ley aplicable en las páginas del desarrollador ni en el README (leído el 23 de diciembre de 2026).',
+          'Las funciones de agente y de modelo envían tus peticiones al proveedor que conectes, según los términos de ese proveedor. La página de privacidad nombra PostHog (US Cloud) y Cloudflare (Web Analytics) para el sitio y, para una demo de movimiento alojada, el inicio de sesión de Google, el almacenamiento Cloudflare R2 y Cloudflare Turnstile; la demo recibe la dirección de correo y el perfil básico de tu cuenta de Google y conserva tu prompt y el resultado hasta 30 días, y la página indica que no está abierta al público por ahora. PromptQuorum no encontró nombre de empresa, dirección ni ley aplicable en las páginas del desarrollador ni en el README (leído el 23 de diciembre de 2026).',
         ],
       },
       whoShouldUse: {
@@ -873,15 +873,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'No es adecuado: para quien necesite renderizado fotorrealista o diseño de iluminación. El desarrollador dice que la salida es un pase de arcilla plano a propósito.',
           'No es adecuado: para usuarios de Safari o Firefox, porque el desarrollador indica que solo se admiten navegadores Chromium.',
           'No es adecuado: para quien quiera un vídeo terminado desde una sola herramienta. Un modelo de vídeo con IA externo renderiza el clip final y tiene su propio coste.',
-          'No es adecuado: para organizaciones que no pueden usar software con licencia AGPL. Según LICENSING.md, las versiones modificadas ofrecidas por red deben proporcionar su código fuente.',
+          'No es adecuado: para organizaciones que no pueden usar software con licencia AGPL. Según LICENSING.md, las versiones modificadas ofrecidas por red deben proporcionar su código fuente. Este resumen de la licencia no constituye asesoramiento legal.',
           'Sin verificar: la calidad del movimiento, las comprobaciones de colisión y la calidad de la exportación, incluido el modelo redactor de movimiento de la 3.3; el propio registro de cambios enumera límites conocidos, como que un movimiento tarda minutos. PromptQuorum no ha ejecutado la aplicación.',
           'Sin verificar: qué modelos de vídeo siguen bien los planos exportados. El sitio del desarrollador muestra ejemplos con Seedance 2.5 y dice que las exportaciones están pensadas para Seedance, Kling y Veo; no se encontró ninguna prueba independiente.',
           'Sin verificar: qué versión ejecutan los instaladores. Las notas de la versión de Windows dicen que el instalador siempre inicia el CozyClay más reciente.',
-          'Sin verificar: la empresa o el país detrás del proyecto. PromptQuorum no encontró nombre de empresa, dirección ni ley aplicable en las páginas de inicio, Studio, privacidad, comparación y guías del desarrollador, ni en el README, LICENSING.md o CLA.md (leído el 23 de diciembre de 2026); el README indica «Made by Doyun Ha».',
+          'Sin verificar: la empresa o el país detrás del proyecto. PromptQuorum no encontró nombre de empresa, dirección ni ley aplicable en las páginas de inicio, Studio, privacidad y comparación del desarrollador ni en sus páginas [greybox-to-video](https://cozyclay.org/greybox-to-video/), [seedance-camera-control](https://cozyclay.org/seedance-camera-control/) y [ai-video-canvas](https://cozyclay.org/ai-video-canvas/), ni en el README, LICENSING.md o CLA.md (leído el 23 de diciembre de 2026); el README indica «Made by Doyun Ha».',
           'Sin verificar: reseñas independientes o cifras de usuarios. Las páginas de terceros que PromptQuorum leyó ([Stork](https://www.stork.ai/es/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) y una copia del README en [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) son anteriores a la versión 3.3.0 o repiten el material del desarrollador, así que ninguna contó como prueba independiente de la versión actual; la propia página de comparación del desarrollador tampoco se trató como independiente.',
           'Sin verificar: la estabilidad. El repositorio se creó en julio de 2026, y la página del desarrollador avisa de aristas y de un registro de cambios muy dinámico.',
-          'Sin verificar: qué tan rígido se ve el movimiento en los modelos de vídeo. Una [entrada del blog de Stork](https://www.stork.ai/blog/es/the-free-ai-previz-tool-that-fixes-shot-chaos) advierte de que alimentar un modelo de vídeo con animación 3D rígida puede dar un movimiento tieso y robótico, y el README dice que la exportación de referencia de la 3.3 oculta la figura por ese motivo. PromptQuorum no ha probado ninguna de las dos afirmaciones.',
-          'Nota: quienes contribuyen firman un CLA que, según LICENSING.md y CLA.md, permite al mantenedor ofrecer condiciones de licencia adicionales; el código sigue abierto bajo la AGPL.',
+          'Sin verificar: qué tan rígido se ve el movimiento en los modelos de vídeo. Una [entrada del blog de Stork](https://www.stork.ai/blog/es/the-free-ai-previz-tool-that-fixes-shot-chaos) de octubre de 2026, anterior a la versión 3.3.0, advierte de que alimentar un modelo de vídeo con animación 3D rígida puede dar un movimiento tieso y robótico, y el README dice que la exportación de referencia de la 3.3 oculta la figura por ese motivo. PromptQuorum no ha probado ninguna de las dos afirmaciones.',
+          'Nota: quienes contribuyen firman un CLA que, según CLA.md, permite al mantenedor licenciar las contribuciones con otras condiciones, también propietarias; según CLA.md y LICENSING.md, el código público sigue disponible con una licencia de código abierto mientras el proyecto se mantenga.',
         ],
       },
       vsAlternatives: {
@@ -893,13 +893,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Herramienta', 'Indicado en las fuentes'],
         rows: [
-          { 'Herramienta': 'CozyClay', 'Indicado en las fuentes': 'Gratis; AGPL-3.0; navegador; exporta para modelos de vídeo' },
+          { 'Herramienta': 'CozyClay', 'Indicado en las fuentes': 'Gratis bajo AGPL-3.0; navegador; exporta a modelos de vídeo' },
           { 'Herramienta': 'Blender', 'Indicado en las fuentes': 'Gratis; GPL; escritorio; render manual de un pase de arcilla' },
           { 'Herramienta': 'Unreal Engine', 'Indicado en las fuentes': 'Gratis para previs; código disponible; instalación grande' },
           { 'Herramienta': 'Previs Pro', 'Indicado en las fuentes': 'De pago; app para iPad, iPhone y Mac' },
           { 'Herramienta': 'FrameForge', 'Indicado en las fuentes': 'De pago; escritorio; equipos de storyboard y previs' },
           { 'Herramienta': 'Cine Tracer', 'Indicado en las fuentes': 'De pago; escritorio en Steam; iluminación en tiempo real' },
-          { 'Herramienta': 'Higgsfield 3D Jutsu', 'Indicado en las fuentes': 'Suscripción; navegador; alimenta los generadores de Higgsfield' },
+          { 'Herramienta': 'Higgsfield 3D Jutsu', 'Indicado en las fuentes': 'Suscripción; navegador; alimenta generadores de Higgsfield' },
           { 'Herramienta': 'Storyflow', 'Indicado en las fuentes': 'Nivel gratuito y planes de pago; navegador; vista cenital 2D' },
         ],
       },
@@ -909,7 +909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿CozyClay es gratis?',
-            a: 'Sí, para el Studio. CozyClay Studio es gratuito y de código abierto bajo AGPL-3.0-or-later, la página de inicio del desarrollador lo llama gratuito y de código abierto, y PromptQuorum no encontró ningún plan de pago del Studio en las páginas del desarrollador. El modelo de vídeo con IA al que entregas los planos es aparte y puede cobrar por generación, el panel de agente necesita una cuenta o una clave de un proveedor de modelos, y CozyClay Desktop es un producto distinto.',
+            a: 'Sí, para el Studio: gratis de usar y de alojar por tu cuenta según las condiciones de la AGPL (véase la respuesta sobre la licencia). CozyClay Studio es gratuito y de código abierto bajo AGPL-3.0-or-later, la página de inicio del desarrollador lo llama gratuito y de código abierto, y PromptQuorum no encontró ningún plan de pago del Studio en las páginas del desarrollador. El modelo de vídeo con IA al que entregas los planos es aparte y puede cobrar por generación, el panel de agente necesita una cuenta o una clave de un proveedor de modelos, y CozyClay Desktop es un producto distinto.',
           },
           {
             q: '¿CozyClay genera el vídeo por sí mismo?',
@@ -925,7 +925,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué datos recoge CozyClay?',
-            a: 'De forma predeterminada recoge estadísticas de uso agrupadas mediante PostHog, que el desarrollador describe como anónimas, con un identificador de instalación aleatorio, y afirma que nunca recoge texto de prompts, nombres de archivo ni contenido de proyectos. El estudio web alojado además graba sesiones enmascaradas. Puedes desactivar las estadísticas del paquete npm con cclay telemetry off o DO_NOT_TRACK=1.',
+            a: 'De forma predeterminada recoge estadísticas de uso agrupadas mediante PostHog, que el desarrollador describe como anónimas, con un identificador de instalación aleatorio, y afirma que nunca recoge texto de prompts, nombres de archivo ni contenido de proyectos. El estudio web alojado además graba sesiones con lo que se ve en pantalla (las entradas y la conversación con el agente están enmascaradas). Puedes desactivar las estadísticas del paquete npm con cclay telemetry off o DO_NOT_TRACK=1.',
           },
           {
             q: '¿Qué navegadores admite CozyClay?',
@@ -945,7 +945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué licencia usa CozyClay?',
-            a: 'AGPL-3.0-or-later, según LICENSING.md. Las versiones modificadas ofrecidas por una red deben facilitar su código fuente, así que consulta a tu equipo legal si tu organización restringe el software AGPL. Quienes contribuyen firman un CLA que permite al mantenedor ofrecer condiciones de licencia adicionales.',
+            a: 'AGPL-3.0-or-later, según LICENSING.md. Las versiones modificadas ofrecidas por una red deben facilitar su código fuente, así que consulta a tu equipo legal si tu organización restringe el software AGPL. Quienes contribuyen firman un CLA que permite al mantenedor ofrecer condiciones de licencia adicionales. Este resumen de la licencia no constituye asesoramiento legal.',
           },
           {
             q: '¿PromptQuorum ha probado CozyClay?',
@@ -979,7 +979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**CozyClay merece un vistazo si usas modelos de vídeo con IA y quieres fijar la puesta en escena y la cámara antes de pagar una generación.**',
           'Sobre el papel cubre mucho para una herramienta gratuita: un escenario 3D, un agente que convierte una frase en movimiento, planos y raíles de cámara, una exportación de referencia de vídeo con IA, un panel de agente, un servidor MCP e instaladores para macOS y Windows. El desarrollo es activo, con la versión 3.3.10 el 14 de diciembre de 2026 y un commit el 22 de diciembre de 2026.',
-          'Las contrapartidas son reales. Según el desarrollador, el proyecto es joven, solo funciona en navegadores Chromium y produce a propósito un resultado plano tipo arcilla; además depende de un modelo de vídeo externo para el resultado final. Las estadísticas de uso, que el desarrollador describe como anónimas, vienen activadas de forma predeterminada, el estudio web alojado graba sesiones enmascaradas y PromptQuorum no encontró empresa ni país detrás. PromptQuorum no ha probado la aplicación: pruébala con una escena pequeña y comprueba la exportación en tu modelo de vídeo antes de depender de ella.',
+          'Las contrapartidas son reales. Según el desarrollador, el proyecto es joven, solo funciona en navegadores Chromium y produce a propósito un resultado plano tipo arcilla; además depende de un modelo de vídeo externo para el resultado final. Las estadísticas de uso, que el desarrollador describe como anónimas, vienen activadas de forma predeterminada, el estudio web alojado además graba sesiones con lo que se ve en pantalla (las entradas y la conversación con el agente están enmascaradas) y PromptQuorum no encontró nombre de empresa, dirección ni país en las páginas del desarrollador. PromptQuorum no ha probado la aplicación: pruébala con una escena pequeña y comprueba la exportación en tu modelo de vídeo antes de depender de ella.',
         ],
       },
       sources: {
@@ -1002,7 +1002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, leído el 23 de diciembre de 2026.',
           '[Paquete npm](https://www.npmjs.com/package/cozyclay) — última versión publicada, leído el 23 de diciembre de 2026.',
           '[Stork: CozyClay 3.0](https://www.stork.ai/es/cozyclay-3-0) — página de producto de un tercero, leído el 23 de diciembre de 2026; no se trató como prueba independiente.',
-          '[Blog de Stork: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/es/the-free-ai-previz-tool-that-fixes-shot-chaos) — artículo de un tercero sobre el movimiento rígido de proxys, leído el 23 de diciembre de 2026.',
+          '[Blog de Stork: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/es/the-free-ai-previz-tool-that-fixes-shot-chaos) — artículo de un tercero de octubre de 2026 (anterior a la versión 3.3.0) sobre el movimiento rígido de proxys, leído el 23 de diciembre de 2026.',
           '[MindStudio: CozyClay, una herramienta de previz 3D gratuita](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — artículo de un tercero de octubre de 2026, leído el 23 de diciembre de 2026.',
         ],
       },
@@ -1028,7 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Image & Video Generation',
     heroImage: '/images/cozyclay-review-hero-fr.webp',
     title: 'Avis sur CozyClay : studio de previs gratuit dans le navigateur pour la vidéo IA, avec serveur MCP',
-    seoTitle: 'Avis CozyClay : previs gratuit pour vidéo IA, MCP',
+    seoTitle: 'Avis sur CozyClay : previs gratuit pour vidéo IA, MCP',
     intro:
       'CozyClay est un studio de previs 3D gratuit et open source qui fonctionne dans un onglet de navigateur. Vous bloquez une scène, placez les personnages, réglez la caméra et les coupes, puis exportez le plan pour un modèle vidéo IA sous forme de vidéo de référence avec prompt, de vidéo de profondeur ou de mp4. Cet avis s\'appuie sur le site de l\'éditeur, le dépôt GitHub, ses pages de versions et sa page de confidentialité, lus le 23 décembre 2026, et porte sur le Studio gratuit, pas sur l\'application distincte CozyClay Desktop. PromptQuorum n\'a pas testé l\'application en pratique.',
     metaDescription:
@@ -1062,7 +1062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Prix : gratuit ; licence AGPL-3.0-or-later.',
           'Exporte une référence vidéo IA (un zip avec vidéo de référence et prompt), une vidéo de profondeur et un mp4 ; avec Alt, il ajoute un pack d\'images clés, des images de profondeur et de normales, une planche de storyboard et une liste de coupes OTIO.',
           'Un serveur MCP et un panneau d\'agent permettent à des assistants de modifier la scène en direct.',
-          'Les statistiques d\'usage, que l\'éditeur décrit comme anonymes, sont activées par défaut et peuvent être désactivées ; le studio web hébergé enregistre en plus des sessions masquées.',
+          'Les statistiques d\'usage, que l\'éditeur décrit comme anonymes, sont activées par défaut et peuvent être désactivées ; le studio web hébergé enregistre en plus des sessions avec le contenu de l\'écran (champs de saisie et conversation avec l\'agent masqués).',
         ],
         updatedDate: '2026-12',
       },
@@ -1101,7 +1101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuit et open source sous AGPL-3.0-or-later ; la page d\'accueil de l\'éditeur qualifie le Studio de gratuit et open source, et PromptQuorum n\'a trouvé aucune offre payante du Studio sur les pages de l\'éditeur.',
           'Fonctionne dans un navigateur Chromium. macOS dispose d\'un .dmg, Windows d\'un installateur .exe, toutes les plateformes peuvent lancer npx cozyclay avec Node.js 22.19 ou plus récent, et un studio web hébergé est ouvert sur [cozyclay.org/app](https://cozyclay.org/app/).',
           'Un serveur MCP (npx -y cozyclay mcp) permet à Claude Desktop, Claude Code, Cursor et d\'autres clients MCP de modifier la scène.',
-          'Les statistiques d\'usage, que l\'éditeur décrit comme anonymes, sont activées par défaut ; désactivation avec cclay telemetry off ou DO_NOT_TRACK=1. Le studio web hébergé enregistre en plus des sessions masquées.',
+          'Les statistiques d\'usage, que l\'éditeur décrit comme anonymes, sont activées par défaut ; désactivation avec cclay telemetry off ou DO_NOT_TRACK=1. Le studio web hébergé enregistre en plus des sessions avec le contenu de l\'écran (champs de saisie et conversation avec l\'agent masqués).',
           'PromptQuorum n\'a pas testé l\'application. Le projet est jeune (dépôt créé en juillet 2026, dernière version 3.3.10 le 14 décembre 2026) et la page de comparaison de l\'éditeur annonce elle-même des aspérités.',
         ],
         callouts: [
@@ -1138,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plateforme': '[Linux / tout système](https://github.com/HaD0Yun/CozyClay#readme)', 'Comment l\'obtenir': 'Lancer npx cozyclay (Node.js 22.19+, Chromium)' },
           { 'Plateforme': '[Studio web hébergé](https://cozyclay.org/app/)', 'Comment l\'obtenir': 'Ouvrir le studio dans un onglet, sans installation' },
         ],
-        note: 'Le README décrit la voie npx pour Linux, et la boîte de dialogue d\'installation de l\'éditeur propose un onglet Linux avec Node.js et npx ; aucun installateur Linux n\'est indiqué. Le studio web hébergé est la copie en ligne du studio sur le site de l\'éditeur ; selon la page de confidentialité, il enregistre des sessions masquées (voir Confidentialité et flux de données).',
+        note: 'Le README décrit la voie npx pour Linux, et la boîte de dialogue d\'installation de l\'éditeur propose un onglet Linux avec Node.js et npx ; aucun installateur Linux n\'est indiqué. Le studio web hébergé est la copie en ligne du studio sur le site de l\'éditeur ; selon la page de confidentialité, il enregistre en plus des sessions avec le contenu de l\'écran, les champs de saisie et la conversation avec l\'agent étant masqués (voir Confidentialité et flux de données).',
       },
       requirements: {
         id: 'requirements',
@@ -1181,9 +1181,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité et flux de données',
         content: [
           '**CozyClay collecte par défaut des statistiques d\'usage que l\'éditeur décrit comme anonymes, affirme ne jamais collecter le contenu des projets ni le texte des prompts, et permet de désactiver ces statistiques.**',
-          'Selon la page de confidentialité (en vigueur depuis le 18 novembre 2026), le site utilise PostHog (US Cloud) et Cloudflare Web Analytics, sans cookies, et respecte Do-Not-Track. Le studio web hébergé (/app/) enregistre des sessions anonymes masquées : l\'écran avec la vue 3D échantillonnée à faible cadence, les champs de saisie et la conversation avec l\'agent étant masqués, sans console ni contenu réseau. La page d\'accueil et le paquet npm n\'enregistrent jamais de sessions. Le paquet npm stocke un identifiant d\'installation aléatoire dans un fichier d\'état local et envoie des événements regroupés comme le premier lancement, la durée de session et le nombre d\'actions. Selon la page, le texte des prompts, les noms de ressources et de fichiers, le contenu des projets et les chemins locaux ne sont pas collectés ; pour un prompt envoyé à l\'agent, une tranche de longueur et un degré de similarité avec le prompt précédent quittent l\'appareil.',
+          'Selon la page de confidentialité (en vigueur depuis le 18 novembre 2026), le site utilise PostHog (US Cloud) et Cloudflare Web Analytics, sans cookies, et respecte Do-Not-Track ; PostHog conserve un identifiant pseudonyme aléatoire dans le localStorage du navigateur, et le pays provient du GeoIP à la réception. Le studio web hébergé (/app/) enregistre des sessions anonymes : l\'écran avec la vue 3D échantillonnée à faible cadence, les champs de saisie et la conversation avec l\'agent étant masqués, sans console ni contenu réseau. La page d\'accueil et le paquet npm n\'enregistrent jamais de sessions. Le paquet npm stocke un identifiant d\'installation aléatoire dans un fichier d\'état local et envoie des événements regroupés comme le premier lancement, la durée de session et le nombre d\'actions. Selon la page, le texte des prompts, les noms de ressources et de fichiers, le contenu des projets et les chemins locaux ne sont pas collectés ; pour un prompt envoyé à l\'agent, une tranche de longueur et un degré de similarité avec le prompt précédent quittent l\'appareil.',
           'Vous pouvez refuser avec cclay telemetry off, la variable d\'environnement COZYCLAY_TELEMETRY=0, DO_NOT_TRACK=1 ou l\'interrupteur de la barre supérieure du studio. Les copies du code source, les forks, les serveurs de développement, la CI et les tests n\'envoient rien, selon l\'éditeur.',
-          'Les fonctions d\'agent et de modèle envoient vos requêtes au fournisseur que vous connectez, selon ses conditions. La page de confidentialité cite PostHog (US Cloud) et Cloudflare (Web Analytics) pour le site et, pour une démo de mouvement hébergée, la connexion Google, le stockage Cloudflare R2 et Cloudflare Turnstile ; la démo conserve votre prompt et le résultat jusqu\'à 30 jours, et la page indique qu\'elle n\'est pas ouverte au public pour le moment. PromptQuorum n\'a trouvé ni nom de société, ni adresse, ni droit applicable sur les pages de l\'éditeur ni dans le README (lu le 23 décembre 2026).',
+          'Les fonctions d\'agent et de modèle envoient vos requêtes au fournisseur que vous connectez, selon ses conditions. La page de confidentialité cite PostHog (US Cloud) et Cloudflare (Web Analytics) pour le site et, pour une démo de mouvement hébergée, la connexion Google, le stockage Cloudflare R2 et Cloudflare Turnstile ; la démo reçoit l\'adresse e-mail et le profil de base de votre compte Google et conserve votre prompt et le résultat jusqu\'à 30 jours, et la page indique qu\'elle n\'est pas ouverte au public pour le moment. PromptQuorum n\'a trouvé ni nom de société, ni adresse, ni droit applicable sur les pages de l\'éditeur ni dans le README (lu le 23 décembre 2026).',
         ],
       },
       whoShouldUse: {
@@ -1208,15 +1208,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ne convient pas : à qui a besoin d\'un rendu photoréaliste ou d\'un travail de lumière. L\'éditeur indique que la sortie est volontairement une passe d\'argile à plat.',
           'Ne convient pas : aux utilisateurs de Safari ou de Firefox, car l\'éditeur indique que seuls les navigateurs Chromium sont pris en charge.',
           'Ne convient pas : à qui veut une vidéo terminée depuis un seul outil. Un modèle vidéo IA externe rend le clip final et a son propre coût.',
-          'Ne convient pas : aux organisations qui ne peuvent pas utiliser de logiciel sous licence AGPL. Selon LICENSING.md, les versions modifiées proposées via un réseau doivent fournir leur code source.',
+          'Ne convient pas : aux organisations qui ne peuvent pas utiliser de logiciel sous licence AGPL. Selon LICENSING.md, les versions modifiées proposées via un réseau doivent fournir leur code source. Ce résumé de la licence ne constitue pas un conseil juridique.',
           'Non vérifié : la qualité du mouvement, les contrôles de collision et la qualité des exports, y compris le modèle rédacteur de mouvement de la 3.3 ; le journal des modifications cite lui-même des limites connues, comme un mouvement qui prend des minutes. PromptQuorum n\'a pas exécuté l\'application.',
           'Non vérifié : quels modèles vidéo suivent bien les plans exportés. Le site de l\'éditeur montre des exemples Seedance 2.5 et indique que les exports sont conçus pour Seedance, Kling et Veo ; aucun test indépendant n\'a été trouvé.',
           'Non vérifié : quelle version les installateurs exécutent. Les notes de version de Windows indiquent que l\'installateur lance toujours le CozyClay le plus récent.',
-          'Non vérifié : la société ou le pays derrière le projet. PromptQuorum n\'a trouvé ni nom de société, ni adresse, ni droit applicable sur les pages d\'accueil, Studio, confidentialité, comparaison et guides de l\'éditeur, ni dans le README, LICENSING.md ou CLA.md (lu le 23 décembre 2026) ; le README mentionne « Made by Doyun Ha ».',
+          'Non vérifié : la société ou le pays derrière le projet. PromptQuorum n\'a trouvé ni nom de société, ni adresse, ni droit applicable sur les pages d\'accueil, Studio, confidentialité et comparaison de l\'éditeur ni sur ses pages [greybox-to-video](https://cozyclay.org/greybox-to-video/), [seedance-camera-control](https://cozyclay.org/seedance-camera-control/) et [ai-video-canvas](https://cozyclay.org/ai-video-canvas/), ni dans le README, LICENSING.md ou CLA.md (lu le 23 décembre 2026) ; le README mentionne « Made by Doyun Ha ».',
           'Non vérifié : avis indépendants ou nombre d\'utilisateurs. Les pages tierces que PromptQuorum a lues ([Stork](https://www.stork.ai/fr/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) et une copie du README sur [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) sont antérieures à la version 3.3.0 ou reprennent le matériel de l\'éditeur ; aucune n\'a donc compté comme test indépendant de la version actuelle, et la page de comparaison de l\'éditeur lui-même n\'a pas non plus été traitée comme indépendante.',
           'Non vérifié : la stabilité. Le dépôt a été créé en juillet 2026, et la page de l\'éditeur annonce des aspérités et un journal des modifications qui évolue vite.',
-          'Non vérifié : la raideur du mouvement dans les modèles vidéo. Un [article du blog Stork](https://www.stork.ai/blog/fr/the-free-ai-previz-tool-that-fixes-shot-chaos) avertit que nourrir un modèle vidéo d\'une animation 3D rigide peut donner un mouvement raide et robotique, et le README indique que l\'export de référence de la 3.3 masque la figure pour cette raison. PromptQuorum n\'a testé aucune de ces deux affirmations.',
-          'Note : les contributeurs signent un CLA qui, selon LICENSING.md et CLA.md, permet au mainteneur de proposer des conditions de licence supplémentaires ; le code reste ouvert sous l\'AGPL.',
+          'Non vérifié : la raideur du mouvement dans les modèles vidéo. Un [article du blog Stork](https://www.stork.ai/blog/fr/the-free-ai-previz-tool-that-fixes-shot-chaos) d\'octobre 2026, antérieur à la version 3.3.0, avertit que nourrir un modèle vidéo d\'une animation 3D rigide peut donner un mouvement raide et robotique, et le README indique que l\'export de référence de la 3.3 masque la figure pour cette raison. PromptQuorum n\'a testé aucune de ces deux affirmations.',
+          'Note : les contributeurs signent un CLA qui, selon CLA.md, permet au mainteneur de concéder les contributions sous d\'autres conditions, y compris propriétaires ; selon CLA.md et LICENSING.md, le code source public reste disponible sous une licence open source tant que le projet est maintenu.',
         ],
       },
       vsAlternatives: {
@@ -1228,13 +1228,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Outil', 'Noté dans les sources'],
         rows: [
-          { 'Outil': 'CozyClay', 'Noté dans les sources': 'Gratuit ; AGPL-3.0 ; navigateur ; export pour modèles vidéo' },
+          { 'Outil': 'CozyClay', 'Noté dans les sources': 'Gratuit sous AGPL-3.0 ; navigateur ; export modèles vidéo' },
           { 'Outil': 'Blender', 'Noté dans les sources': 'Gratuit ; GPL ; bureau ; rendu manuel d\'une passe d\'argile' },
-          { 'Outil': 'Unreal Engine', 'Noté dans les sources': 'Gratuit pour la previs ; code source disponible ; installation lourde' },
+          { 'Outil': 'Unreal Engine', 'Noté dans les sources': 'Gratuit en previs ; source disponible ; installation lourde' },
           { 'Outil': 'Previs Pro', 'Noté dans les sources': 'Payant ; app iPad, iPhone et Mac' },
           { 'Outil': 'FrameForge', 'Noté dans les sources': 'Payant ; bureau ; équipes storyboard et previs' },
           { 'Outil': 'Cine Tracer', 'Noté dans les sources': 'Payant ; bureau sur Steam ; éclairage en temps réel' },
-          { 'Outil': 'Higgsfield 3D Jutsu', 'Noté dans les sources': 'Abonnement ; navigateur ; alimente les générateurs de Higgsfield' },
+          { 'Outil': 'Higgsfield 3D Jutsu', 'Noté dans les sources': 'Abonnement ; navigateur ; alimente les outils de Higgsfield' },
           { 'Outil': 'Storyflow', 'Noté dans les sources': 'Offre gratuite et payante ; navigateur ; vue 2D de dessus' },
         ],
       },
@@ -1244,7 +1244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'CozyClay est-il gratuit ?',
-            a: 'Oui, pour le Studio. CozyClay Studio est gratuit et open source sous AGPL-3.0-or-later, la page d\'accueil de l\'éditeur le qualifie de gratuit et open source, et PromptQuorum n\'a trouvé aucune offre payante du Studio sur les pages de l\'éditeur. Le modèle vidéo IA auquel vous confiez les plans est séparé et peut facturer chaque génération, le panneau d\'agent demande un compte ou une clé chez un fournisseur de modèle, et CozyClay Desktop est un produit distinct.',
+            a: 'Oui, pour le Studio : gratuit à utiliser et à héberger soi-même selon les conditions de l\'AGPL (voir la réponse sur la licence). CozyClay Studio est gratuit et open source sous AGPL-3.0-or-later, la page d\'accueil de l\'éditeur le qualifie de gratuit et open source, et PromptQuorum n\'a trouvé aucune offre payante du Studio sur les pages de l\'éditeur. Le modèle vidéo IA auquel vous confiez les plans est séparé et peut facturer chaque génération, le panneau d\'agent demande un compte ou une clé chez un fournisseur de modèle, et CozyClay Desktop est un produit distinct.',
           },
           {
             q: 'CozyClay génère-t-il lui-même la vidéo ?',
@@ -1260,7 +1260,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelles données CozyClay collecte-t-il ?',
-            a: 'Par défaut, il collecte des statistiques d\'usage regroupées via PostHog, que l\'éditeur décrit comme anonymes, avec un identifiant d\'installation aléatoire, et affirme ne jamais collecter le texte des prompts, les noms de fichiers ni le contenu des projets. Le studio web hébergé enregistre en plus des sessions masquées. Vous pouvez désactiver les statistiques du paquet npm avec cclay telemetry off ou DO_NOT_TRACK=1.',
+            a: 'Par défaut, il collecte des statistiques d\'usage regroupées via PostHog, que l\'éditeur décrit comme anonymes, avec un identifiant d\'installation aléatoire, et affirme ne jamais collecter le texte des prompts, les noms de fichiers ni le contenu des projets. Le studio web hébergé enregistre en plus des sessions avec le contenu de l\'écran (champs de saisie et conversation avec l\'agent masqués). Vous pouvez désactiver les statistiques du paquet npm avec cclay telemetry off ou DO_NOT_TRACK=1.',
           },
           {
             q: 'Quels navigateurs CozyClay prend-il en charge ?',
@@ -1280,7 +1280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelle licence CozyClay utilise-t-il ?',
-            a: 'AGPL-3.0-or-later, selon LICENSING.md. Les versions modifiées proposées via un réseau doivent fournir leur code source ; demandez à votre service juridique si votre organisation restreint les logiciels AGPL. Les contributeurs signent un CLA qui permet au mainteneur de proposer des conditions de licence supplémentaires.',
+            a: 'AGPL-3.0-or-later, selon LICENSING.md. Les versions modifiées proposées via un réseau doivent fournir leur code source ; demandez à votre service juridique si votre organisation restreint les logiciels AGPL. Les contributeurs signent un CLA qui permet au mainteneur de proposer des conditions de licence supplémentaires. Ce résumé de la licence ne constitue pas un conseil juridique.',
           },
           {
             q: 'PromptQuorum a-t-il testé CozyClay ?',
@@ -1314,7 +1314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**CozyClay mérite un coup d\'œil si vous utilisez des modèles vidéo IA et voulez fixer la mise en scène et la caméra avant de payer une génération.**',
           'Sur le papier, il couvre beaucoup pour un outil gratuit : une scène 3D, un agent qui transforme une phrase en mouvement, des plans et des rails de caméra, un export de référence vidéo IA, un panneau d\'agent, un serveur MCP et des installateurs macOS et Windows. Le développement est actif, avec la version 3.3.10 le 14 décembre 2026 et un commit le 22 décembre 2026.',
-          'Les compromis sont réels. Selon l\'éditeur, le projet est jeune, ne fonctionne que dans des navigateurs Chromium et produit volontairement un rendu plat façon argile ; il dépend aussi d\'un modèle vidéo externe pour le résultat final. Les statistiques d\'usage, que l\'éditeur décrit comme anonymes, sont activées par défaut, le studio web hébergé enregistre des sessions masquées et PromptQuorum n\'a trouvé ni société ni pays derrière lui. PromptQuorum n\'a pas testé l\'application : essayez-la sur une petite scène et vérifiez l\'export dans votre modèle vidéo avant de vous y fier.',
+          'Les compromis sont réels. Selon l\'éditeur, le projet est jeune, ne fonctionne que dans des navigateurs Chromium et produit volontairement un rendu plat façon argile ; il dépend aussi d\'un modèle vidéo externe pour le résultat final. Les statistiques d\'usage, que l\'éditeur décrit comme anonymes, sont activées par défaut, le studio web hébergé enregistre en plus des sessions avec le contenu de l\'écran (champs de saisie et conversation avec l\'agent masqués) et PromptQuorum n\'a trouvé ni nom de société, ni adresse, ni pays sur les pages de l\'éditeur. PromptQuorum n\'a pas testé l\'application : essayez-la sur une petite scène et vérifiez l\'export dans votre modèle vidéo avant de vous y fier.',
         ],
       },
       sources: {
@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, lu le 23 décembre 2026.',
           '[Paquet npm](https://www.npmjs.com/package/cozyclay) — dernière version publiée, lu le 23 décembre 2026.',
           '[Stork : CozyClay 3.0](https://www.stork.ai/fr/cozyclay-3-0) — page produit d\'un tiers, lu le 23 décembre 2026 ; non traité comme test indépendant.',
-          '[Blog Stork : The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/fr/the-free-ai-previz-tool-that-fixes-shot-chaos) — article d\'un tiers sur le mouvement raide des proxys, lu le 23 décembre 2026.',
+          '[Blog Stork : The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/fr/the-free-ai-previz-tool-that-fixes-shot-chaos) — article d\'un tiers d\'octobre 2026 (antérieur à la version 3.3.0) sur le mouvement raide des proxys, lu le 23 décembre 2026.',
           '[MindStudio : CozyClay, un outil de previz 3D gratuit](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — article d\'un tiers d\'octobre 2026, lu le 23 décembre 2026.',
         ],
       },
@@ -1397,7 +1397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '料金：無料。ライセンスはAGPL-3.0-or-later。',
           'AI動画参照（参照動画とプロンプトのzip）、深度動画、mp4を書き出します。Altを押すと、キーフレームパック、深度・法線の静止画、ストーリーボードシート、OTIOカットリストが加わります。',
           'MCPサーバーとエージェントパネルで、アシスタントがシーンをライブで編集できます。',
-          '開発者が匿名と説明する利用統計は既定でオンですが、オフにできます。ホスト型のウェブスタジオはマスク済みのセッションリプレイも記録します。',
+          '開発者が匿名と説明する利用統計は既定でオンですが、オフにできます。ホスト型のウェブスタジオは画面内容のセッションリプレイも記録します（入力欄とエージェントとの会話はマスクされます）。',
         ],
         updatedDate: '2026-12',
       },
@@ -1436,7 +1436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'AGPL-3.0-or-laterの無料オープンソースです。開発者のホームページはStudioを無料のオープンソースとしており、PromptQuorumは開発者のページでStudioの有料プランを見つけられませんでした。',
           'Chromiumブラウザで動きます。macOSには.dmg、Windowsには.exeインストーラーがあり、どのプラットフォームでもNode.js 22.19以降でnpx cozyclayを実行できます。ホスト型のウェブスタジオは[cozyclay.org/app](https://cozyclay.org/app/)で開けます。',
           'MCPサーバー（npx -y cozyclay mcp）により、Claude Desktop、Claude Code、Cursorなどの各種MCPクライアントがシーンを編集できます。',
-          '開発者が匿名と説明する利用統計は既定でオンです。オフにするにはcclay telemetry offまたはDO_NOT_TRACK=1を使います。ホスト型のウェブスタジオはマスク済みのセッションリプレイも記録します。',
+          '開発者が匿名と説明する利用統計は既定でオンです。オフにするにはcclay telemetry offまたはDO_NOT_TRACK=1を使います。ホスト型のウェブスタジオは画面内容のセッションリプレイも記録します（入力欄とエージェントとの会話はマスクされます）。',
           'PromptQuorumはこのアプリをテストしていません。プロジェクトは新しく（リポジトリは2026年7月作成、最新リリース3.3.10は2026年12月14日）、開発者自身の比較ページも粗い部分があることを前提としています。',
         ],
         callouts: [
@@ -1473,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラットフォーム': '[Linux／任意のOS](https://github.com/HaD0Yun/CozyClay#readme)', '入手方法': 'npx cozyclayを実行（Node.js 22.19以降、Chromium）' },
           { 'プラットフォーム': '[ホスト型ウェブスタジオ](https://cozyclay.org/app/)', '入手方法': 'インストール不要でタブから開く' },
         ],
-        note: 'READMEはLinuxではnpx経由の方法を説明しており、開発者のインストール画面にはNode.jsとnpxを使うLinuxタブがあります。Linux用インストーラーは記載がありません。ホスト型ウェブスタジオは開発者のサイト上のオンライン版で、プライバシーページによればマスク済みのセッションリプレイを記録します（「プライバシーとデータの流れ」を参照）。',
+        note: 'READMEはLinuxではnpx経由の方法を説明しており、開発者のインストール画面にはNode.jsとnpxを使うLinuxタブがあります。Linux用インストーラーは記載がありません。ホスト型ウェブスタジオは開発者のサイト上のオンライン版で、プライバシーページによれば画面内容のセッションリプレイも記録し、入力欄とエージェントとの会話はマスクされます（「プライバシーとデータの流れ」を参照）。',
       },
       requirements: {
         id: 'requirements',
@@ -1516,9 +1516,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシーとデータの流れ',
         content: [
           '**CozyClayは既定で（開発者が匿名と説明する）利用統計を収集し、プロジェクトの内容やプロンプトのテキストは収集しないとしており、統計はオフにできます。**',
-          'プライバシーページ（2026年11月18日施行）によれば、サイトはPostHog（US Cloud）とCloudflare Web Analyticsを使い、Cookieは使わず、Do-Not-Trackを尊重します。ホスト型のウェブスタジオ（/app/）は、マスク済みの匿名セッションリプレイを記録します。3Dビューポートを低いフレームレートで取り込んだ画面で、入力欄とエージェントとの会話はマスクされ、コンソールやネットワークの内容は記録されません。ランディングページとnpmパッケージはリプレイを一切記録しません。npmパッケージはランダムなインストール識別子をローカルの状態ファイルに保存し、初回起動、セッション時間、操作回数などの区分化されたイベントを送ります。同ページによれば、プロンプトのテキスト、アセット名やファイル名、プロジェクトの内容、ローカルパスは収集されません。エージェントに送ったプロンプトについては、長さの区分と、直前のプロンプトとの類似度の段階だけが端末から出ます。',
+          'プライバシーページ（2026年11月18日施行）によれば、サイトはPostHog（US Cloud）とCloudflare Web Analyticsを使い、Cookieは使わず、Do-Not-Trackを尊重します。PostHogはランダムな仮名の識別子をブラウザのlocalStorageに保存し、国は取り込み時のGeoIPから得ています。ホスト型のウェブスタジオ（/app/）は、匿名のセッションリプレイを記録します。3Dビューポートを低いフレームレートで取り込んだ画面で、入力欄とエージェントとの会話はマスクされ、コンソールやネットワークの内容は記録されません。ランディングページとnpmパッケージはリプレイを一切記録しません。npmパッケージはランダムなインストール識別子をローカルの状態ファイルに保存し、初回起動、セッション時間、操作回数などの区分化されたイベントを送ります。同ページによれば、プロンプトのテキスト、アセット名やファイル名、プロジェクトの内容、ローカルパスは収集されません。エージェントに送ったプロンプトについては、長さの区分と、直前のプロンプトとの類似度の段階だけが端末から出ます。',
           'cclay telemetry off、環境変数COZYCLAY_TELEMETRY=0、DO_NOT_TRACK=1、またはスタジオ上部バーのスイッチでオプトアウトできます。開発者によれば、ソースのチェックアウト、フォーク、開発サーバー、CI、テストは何も送信しません。',
-          'エージェントとモデルの機能は、接続したプロバイダーの利用条件のもとで、リクエストをそのプロバイダーに送ります。プライバシーページは、サイトについてはPostHog（US Cloud）とCloudflare（Web Analytics）を挙げ、ホスト型のモーションデモについてはGoogleサインイン、Cloudflare R2の保存領域、Cloudflare Turnstileを挙げています。デモはプロンプトと生成結果を最長30日間保持し、同ページによれば現在は一般公開されていません。PromptQuorumは、開発者のページとREADMEで会社名、住所、準拠法を見つけられませんでした（2026年12月23日に読み取り）。',
+          'エージェントとモデルの機能は、接続したプロバイダーの利用条件のもとで、リクエストをそのプロバイダーに送ります。プライバシーページは、サイトについてはPostHog（US Cloud）とCloudflare（Web Analytics）を挙げ、ホスト型のモーションデモについてはGoogleサインイン、Cloudflare R2の保存領域、Cloudflare Turnstileを挙げています。デモはGoogleアカウントのメールアドレスと基本プロフィールを受け取り、プロンプトと生成結果を最長30日間保持し、同ページによれば現在は一般公開されていません。PromptQuorumは、開発者のページとREADMEで会社名、住所、準拠法を見つけられませんでした（2026年12月23日に読み取り）。',
         ],
       },
       whoShouldUse: {
@@ -1543,15 +1543,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '向いていない人：フォトリアルなレンダリングやライティング設計が必要な方。開発者は、出力は意図的にフラットなクレイパスだと述べています。',
           '向いていない人：SafariやFirefoxの利用者。開発者はChromiumブラウザのみ対応としています。',
           '向いていない人：1つのツールで完成動画まで作りたい方。最終クリップは外部のAI動画モデルがレンダリングし、別途費用がかかります。',
-          '向いていない人：AGPLライセンスのソフトウェアを使えない組織。LICENSING.mdによれば、ネットワーク経由で提供する改変版はソースを提供する必要があります。',
+          '向いていない人：AGPLライセンスのソフトウェアを使えない組織。LICENSING.mdによれば、ネットワーク経由で提供する改変版はソースを提供する必要があります。このライセンスの要約は法的助言ではありません。',
           '未確認：モーションの品質、衝突チェック、書き出しの品質（3.3のモーションライターを含む）。変更履歴自体が、モーションに数分かかるなどの既知の制限を挙げています。PromptQuorumはアプリを実行していません。',
           '未確認：書き出したショットにどの動画モデルがよく従うか。開発者のサイトにはSeedance 2.5の例があり、書き出しはSeedance、Kling、Veo向けに設計されているとありますが、独立した検証は見つかりませんでした。',
           '未確認：インストーラーが実行するバージョン。Windowsのリリースノートは、インストーラーが常に最新のCozyClayを起動すると述べています。',
-          '未確認：プロジェクトの背後にある会社や国。PromptQuorumは、開発者のホーム、Studio、プライバシー、比較、ガイドの各ページ、README、LICENSING.md、CLA.mdで会社名、住所、準拠法を見つけられませんでした（2026年12月23日に読み取り）。READMEには「Made by Doyun Ha」とあります。',
+          '未確認：プロジェクトの背後にある会社や国。PromptQuorumは、開発者のホーム、Studio、プライバシー、比較の各ページと、[greybox-to-video](https://cozyclay.org/greybox-to-video/)、[seedance-camera-control](https://cozyclay.org/seedance-camera-control/)、[ai-video-canvas](https://cozyclay.org/ai-video-canvas/)の各ページ、README、LICENSING.md、CLA.mdで会社名、住所、準拠法を見つけられませんでした（2026年12月23日に読み取り）。READMEには「Made by Doyun Ha」とあります。',
           '未確認：独立したレビューやユーザー数。PromptQuorumが読んだ第三者のページ（[Stork](https://www.stork.ai/ja/cozyclay-3-0)、[MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/)、[ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)にあるREADMEの写し）は、リリース3.3.0より前のものか開発者の資料の繰り返しのため、現行バージョンの独立したテストとは数えませんでした。開発者自身の比較ページも独立したものとは扱っていません。',
           '未確認：安定性。リポジトリは2026年7月に作成され、開発者のページは粗い部分があり、変更履歴の更新が速いと述べています。',
-          '未確認：動画モデルでの動きの硬さ。[Storkのブログ記事](https://www.stork.ai/blog/ja/the-free-ai-previz-tool-that-fixes-shot-chaos)は、硬い3Dプロキシのアニメーションを動画モデルに入れると硬くロボットのような動きになりうると警告しており、READMEは3.3の参照書き出しがそのために人形を隠すと述べています。PromptQuorumはどちらの主張もテストしていません。',
-          '注記：コントリビューターはCLAに署名します。LICENSING.mdとCLA.mdによれば、これによりメンテナーは追加のライセンス条件を提示できますが、コードはAGPLのもとで公開されたままです。',
+          '未確認：動画モデルでの動きの硬さ。[Storkのブログ記事](https://www.stork.ai/blog/ja/the-free-ai-previz-tool-that-fixes-shot-chaos)（2026年10月、3.3.0より前）は、硬い3Dプロキシのアニメーションを動画モデルに入れると硬くロボットのような動きになりうると警告しており、READMEは3.3の参照書き出しがそのために人形を隠すと述べています。PromptQuorumはどちらの主張もテストしていません。',
+          '注記：コントリビューターはCLAに署名します。CLA.mdによれば、メンテナーは貢献を独自の条件を含む他のライセンス条件でも提供できます。CLA.mdとLICENSING.mdによれば、プロジェクトが維持されている間、公開ソースはオープンソースライセンスのもとで利用可能なままです。',
         ],
       },
       vsAlternatives: {
@@ -1563,7 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['ツール', '情報源での記載'],
         rows: [
-          { 'ツール': 'CozyClay', '情報源での記載': '無料、AGPL-3.0、ブラウザ、動画モデル向け書き出し' },
+          { 'ツール': 'CozyClay', '情報源での記載': '無料（AGPL-3.0の条件下）、ブラウザ、動画モデル向け書き出し' },
           { 'ツール': 'Blender', '情報源での記載': '無料、GPL、デスクトップ、クレイパスを手動でレンダリング' },
           { 'ツール': 'Unreal Engine', '情報源での記載': 'プリビズなら無料、ソース公開、インストールが大きい' },
           { 'ツール': 'Previs Pro', '情報源での記載': '有料、iPad・iPhone・Macアプリ' },
@@ -1579,7 +1579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'CozyClayは無料ですか？',
-            a: 'はい、Studioについては無料です。CozyClay StudioはAGPL-3.0-or-laterの無料オープンソースで、開発者のホームページも無料のオープンソースとしており、PromptQuorumは開発者のページでStudioの有料プランを見つけられませんでした。ショットを渡すAI動画モデルは別で、生成ごとに料金がかかる場合があり、エージェントパネルにはモデルプロバイダーのアカウントまたはキーが必要で、CozyClay Desktopは別の製品です。',
+            a: 'はい、Studioについては、AGPLの条件のもとで無料で利用でき、自前でホストできます（ライセンスの回答を参照）。CozyClay StudioはAGPL-3.0-or-laterの無料オープンソースで、開発者のホームページも無料のオープンソースとしており、PromptQuorumは開発者のページでStudioの有料プランを見つけられませんでした。ショットを渡すAI動画モデルは別で、生成ごとに料金がかかる場合があり、エージェントパネルにはモデルプロバイダーのアカウントまたはキーが必要で、CozyClay Desktopは別の製品です。',
           },
           {
             q: 'CozyClayは動画自体を生成しますか？',
@@ -1595,7 +1595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'CozyClayはどんなデータを収集しますか？',
-            a: '既定では、PostHogを通じて、開発者が匿名と説明する区分化された利用統計を、ランダムなインストール識別子とともに収集し、プロンプトのテキスト、ファイル名、プロジェクトの内容は収集しないとしています。ホスト型のウェブスタジオはマスク済みのセッションリプレイも記録します。npmパッケージの統計はcclay telemetry offまたはDO_NOT_TRACK=1でオフにできます。',
+            a: '既定では、PostHogを通じて、開発者が匿名と説明する区分化された利用統計を、ランダムなインストール識別子とともに収集し、プロンプトのテキスト、ファイル名、プロジェクトの内容は収集しないとしています。ホスト型のウェブスタジオは画面内容のセッションリプレイも記録します（入力欄とエージェントとの会話はマスクされます）。npmパッケージの統計はcclay telemetry offまたはDO_NOT_TRACK=1でオフにできます。',
           },
           {
             q: 'CozyClayはどのブラウザに対応していますか？',
@@ -1615,7 +1615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'CozyClayのライセンスは何ですか？',
-            a: 'LICENSING.mdによればAGPL-3.0-or-laterです。ネットワーク経由で提供する改変版はソースを提供する必要があるため、組織がAGPLソフトウェアを制限している場合は法務部門に確認してください。コントリビューターはCLAに署名し、これによりメンテナーは追加のライセンス条件を提示できます。',
+            a: 'LICENSING.mdによればAGPL-3.0-or-laterです。ネットワーク経由で提供する改変版はソースを提供する必要があるため、組織がAGPLソフトウェアを制限している場合は法務部門に確認してください。コントリビューターはCLAに署名し、これによりメンテナーは追加のライセンス条件を提示できます。このライセンスの要約は法的助言ではありません。',
           },
           {
             q: 'PromptQuorumはCozyClayを試しましたか？',
@@ -1649,7 +1649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AI動画モデルを使っていて、生成にお金を払う前に演出とカメラを固めたいなら、CozyClayは試す価値があります。**',
           '無料のツールとしては資料上かなり多くをカバーしています。3Dステージ、一文を動きにするエージェント、ショットとカメラレール、AI動画参照の書き出し、エージェントパネル、MCPサーバー、macOSとWindows用インストーラーです。開発は活発で、2026年12月14日にリリース3.3.10、2026年12月22日にコミットがありました。',
-          'トレードオフは現実的です。開発者によれば、プロジェクトは新しく、Chromiumブラウザでしか動かず、出力は意図的に平坦なクレイ調で、最終結果は外部の動画モデルにも依存します。開発者が匿名と説明する統計は既定でオンで、ホスト型のウェブスタジオはマスク済みのセッションリプレイを記録し、PromptQuorumは背後にある会社や国を見つけられませんでした。PromptQuorumはアプリをテストしていないため、小さなシーンで試し、頼る前に動画モデルでの書き出し結果を確認してください。',
+          'トレードオフは現実的です。開発者によれば、プロジェクトは新しく、Chromiumブラウザでしか動かず、出力は意図的に平坦なクレイ調で、最終結果は外部の動画モデルにも依存します。開発者が匿名と説明する統計は既定でオンで、ホスト型のウェブスタジオは画面内容のセッションリプレイも記録し（入力欄とエージェントとの会話はマスクされます）、PromptQuorumは開発者のページで会社名、住所、国を見つけられませんでした。PromptQuorumはアプリをテストしていないため、小さなシーンで試し、頼る前に動画モデルでの書き出し結果を確認してください。',
         ],
       },
       sources: {
@@ -1672,7 +1672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg、2026年12月23日に読み取り。',
           '[npmパッケージ](https://www.npmjs.com/package/cozyclay) — 最新の公開バージョン、2026年12月23日に読み取り。',
           '[Stork：CozyClay 3.0](https://www.stork.ai/ja/cozyclay-3-0) — 第三者の製品ページ、2026年12月23日に読み取り。独立したテストとは扱っていません。',
-          '[Storkブログ：The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/ja/the-free-ai-previz-tool-that-fixes-shot-chaos) — 硬いプロキシの動きに関する第三者の記事、2026年12月23日に読み取り。',
+          '[Storkブログ：The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/ja/the-free-ai-previz-tool-that-fixes-shot-chaos) — 硬いプロキシの動きに関する第三者の記事（2026年10月、3.3.0より前）、2026年12月23日に読み取り。',
           '[MindStudio：CozyClay、無料の3Dプリビズツール](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — 2026年10月の第三者の記事、2026年12月23日に読み取り。',
         ],
       },
@@ -1732,7 +1732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preço: gratuito; licença AGPL-3.0-or-later.',
           'Exporta uma referência de vídeo com IA (um zip com vídeo de referência e prompt), um vídeo de profundidade e um mp4; com Alt entram um pacote de quadros-chave, imagens de profundidade e de normais, uma folha de storyboard e uma lista de cortes OTIO.',
           'Um servidor MCP e um painel de agente permitem que assistentes editem a cena ao vivo.',
-          'As estatísticas de uso, que o desenvolvedor descreve como anônimas, vêm ativadas por padrão e podem ser desativadas; o estúdio web hospedado também grava sessões mascaradas.',
+          'As estatísticas de uso, que o desenvolvedor descreve como anônimas, vêm ativadas por padrão e podem ser desativadas; o estúdio web hospedado também grava sessões com o conteúdo da tela (campos de entrada e conversa com o agente mascarados).',
         ],
         updatedDate: '2026-12',
       },
@@ -1771,7 +1771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Gratuito e de código aberto sob AGPL-3.0-or-later; a página inicial do desenvolvedor chama o Studio de gratuito e de código aberto, e a PromptQuorum não encontrou nenhum plano pago do Studio nas páginas do desenvolvedor.',
           'Roda em um navegador Chromium. O macOS tem um .dmg, o Windows um instalador .exe, todas as plataformas podem executar npx cozyclay com Node.js 22.19 ou mais recente, e há um estúdio web hospedado em [cozyclay.org/app](https://cozyclay.org/app/).',
           'Um servidor MCP (npx -y cozyclay mcp) permite que Claude Desktop, Claude Code, Cursor e outros clientes MCP editem a cena.',
-          'As estatísticas de uso, que o desenvolvedor descreve como anônimas, vêm ativadas por padrão; para desativar, use cclay telemetry off ou DO_NOT_TRACK=1. O estúdio web hospedado também grava sessões mascaradas.',
+          'As estatísticas de uso, que o desenvolvedor descreve como anônimas, vêm ativadas por padrão; para desativar, use cclay telemetry off ou DO_NOT_TRACK=1. O estúdio web hospedado também grava sessões com o conteúdo da tela (campos de entrada e conversa com o agente mascarados).',
           'A PromptQuorum não testou o app. O projeto é jovem (repositório criado em julho de 2026, versão mais recente 3.3.10 em 14 de dezembro de 2026) e a própria página de comparação do desenvolvedor avisa que há arestas.',
         ],
         callouts: [
@@ -1808,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': '[Linux / qualquer sistema](https://github.com/HaD0Yun/CozyClay#readme)', 'Como obter': 'Executar npx cozyclay (Node.js 22.19+, Chromium)' },
           { 'Plataforma': '[Estúdio web hospedado](https://cozyclay.org/app/)', 'Como obter': 'Abrir o estúdio em uma aba, sem instalar' },
         ],
-        note: 'O README documenta o caminho npx para Linux, e a caixa de instalação do desenvolvedor tem uma aba de Linux com Node.js e npx; nenhum instalador para Linux é listado. O estúdio web hospedado é a cópia online do estúdio no site do desenvolvedor; segundo a página de privacidade, ele grava sessões mascaradas (veja Privacidade e fluxo de dados).',
+        note: 'O README documenta o caminho npx para Linux, e a caixa de instalação do desenvolvedor tem uma aba de Linux com Node.js e npx; nenhum instalador para Linux é listado. O estúdio web hospedado é a cópia online do estúdio no site do desenvolvedor; segundo a página de privacidade, ele também grava sessões com o conteúdo da tela, com campos de entrada e conversa com o agente mascarados (veja Privacidade e fluxo de dados).',
       },
       requirements: {
         id: 'requirements',
@@ -1851,9 +1851,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade e fluxo de dados',
         content: [
           '**O CozyClay coleta por padrão estatísticas de uso que descreve como anônimas, afirma que nunca coleta conteúdo de projetos nem texto de prompts e permite desativar as estatísticas.**',
-          'Segundo a página de privacidade (em vigor desde 18 de novembro de 2026), o site usa PostHog (US Cloud) e Cloudflare Web Analytics, sem cookies, e respeita o Do-Not-Track. O estúdio web hospedado (/app/) grava sessões anônimas mascaradas: a tela com a viewport 3D amostrada em baixa taxa de quadros, com campos de entrada e a conversa com o agente mascarados e sem console nem conteúdo de rede. A página inicial e o pacote npm nunca gravam sessões. O pacote npm guarda um identificador de instalação aleatório em um arquivo de estado local e envia eventos agrupados, como primeira inicialização, duração da sessão e número de ações. Segundo a página, não são coletados texto de prompts, nomes de recursos e arquivos, conteúdo de projetos nem caminhos locais; de um prompt enviado ao agente saem do dispositivo uma faixa de comprimento e um grau de similaridade em relação ao prompt anterior.',
+          'Segundo a página de privacidade (em vigor desde 18 de novembro de 2026), o site usa PostHog (US Cloud) e Cloudflare Web Analytics, sem cookies, e respeita o Do-Not-Track; o PostHog guarda um identificador pseudônimo aleatório no localStorage do navegador, e o país vem do GeoIP na ingestão. O estúdio web hospedado (/app/) grava sessões anônimas: a tela com a viewport 3D amostrada em baixa taxa de quadros, com campos de entrada e a conversa com o agente mascarados e sem console nem conteúdo de rede. A página inicial e o pacote npm nunca gravam sessões. O pacote npm guarda um identificador de instalação aleatório em um arquivo de estado local e envia eventos agrupados, como primeira inicialização, duração da sessão e número de ações. Segundo a página, não são coletados texto de prompts, nomes de recursos e arquivos, conteúdo de projetos nem caminhos locais; de um prompt enviado ao agente saem do dispositivo uma faixa de comprimento e um grau de similaridade em relação ao prompt anterior.',
           'Você pode desativar com cclay telemetry off, a variável de ambiente COZYCLAY_TELEMETRY=0, DO_NOT_TRACK=1 ou o botão na barra superior do estúdio. Cópias do código-fonte, forks, servidores de desenvolvimento, CI e testes não enviam nada, segundo o desenvolvedor.',
-          'Os recursos de agente e de modelo enviam suas solicitações ao provedor que você conectar, sob os termos desse provedor. A página de privacidade cita PostHog (US Cloud) e Cloudflare (Web Analytics) para o site e, para uma demo de movimento hospedada, o login do Google, o armazenamento Cloudflare R2 e o Cloudflare Turnstile; a demo guarda seu prompt e o resultado por até 30 dias, e a página diz que ela não está aberta ao público no momento. A PromptQuorum não encontrou nome de empresa, endereço nem legislação aplicável nas páginas do desenvolvedor nem no README (lido em 23 de dezembro de 2026).',
+          'Os recursos de agente e de modelo enviam suas solicitações ao provedor que você conectar, sob os termos desse provedor. A página de privacidade cita PostHog (US Cloud) e Cloudflare (Web Analytics) para o site e, para uma demo de movimento hospedada, o login do Google, o armazenamento Cloudflare R2 e o Cloudflare Turnstile; a demo recebe o endereço de e-mail e o perfil básico da sua conta Google e guarda seu prompt e o resultado por até 30 dias, e a página diz que ela não está aberta ao público no momento. A PromptQuorum não encontrou nome de empresa, endereço nem legislação aplicável nas páginas do desenvolvedor nem no README (lido em 23 de dezembro de 2026).',
         ],
       },
       whoShouldUse: {
@@ -1878,15 +1878,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Não serve: para quem precisa de renderização fotorrealista ou design de iluminação. O desenvolvedor diz que a saída é um passe de argila plano de propósito.',
           'Não serve: para usuários de Safari ou Firefox, porque o desenvolvedor diz que só há suporte a navegadores Chromium.',
           'Não serve: para quem quer um vídeo pronto a partir de uma única ferramenta. Um modelo de vídeo com IA externo renderiza o clipe final e tem custo próprio.',
-          'Não serve: para organizações que não podem usar software sob licença AGPL. Segundo o LICENSING.md, versões modificadas oferecidas por rede devem fornecer seu código-fonte.',
+          'Não serve: para organizações que não podem usar software sob licença AGPL. Segundo o LICENSING.md, versões modificadas oferecidas por rede devem fornecer seu código-fonte. Este resumo da licença não constitui aconselhamento jurídico.',
           'Não verificado: qualidade do movimento, verificações de colisão e qualidade das exportações, incluindo o modelo redator de movimento da 3.3; o próprio changelog lista limites conhecidos, como um movimento levar minutos. A PromptQuorum não executou o app.',
           'Não verificado: quais modelos de vídeo seguem bem os planos exportados. O site do desenvolvedor mostra exemplos com Seedance 2.5 e diz que as exportações foram pensadas para Seedance, Kling e Veo; nenhum teste independente foi encontrado.',
           'Não verificado: qual versão os instaladores executam. As notas de versão do Windows dizem que o instalador sempre inicia o CozyClay mais recente.',
-          'Não verificado: a empresa ou o país por trás do projeto. A PromptQuorum não encontrou nome de empresa, endereço nem legislação aplicável nas páginas inicial, do Studio, de privacidade, de comparação e de guias do desenvolvedor, nem no README, no LICENSING.md ou no CLA.md (lido em 23 de dezembro de 2026); o README traz «Made by Doyun Ha».',
+          'Não verificado: a empresa ou o país por trás do projeto. A PromptQuorum não encontrou nome de empresa, endereço nem legislação aplicável nas páginas inicial, do Studio, de privacidade e de comparação do desenvolvedor nem em suas páginas [greybox-to-video](https://cozyclay.org/greybox-to-video/), [seedance-camera-control](https://cozyclay.org/seedance-camera-control/) e [ai-video-canvas](https://cozyclay.org/ai-video-canvas/), nem no README, no LICENSING.md ou no CLA.md (lido em 23 de dezembro de 2026); o README traz «Made by Doyun Ha».',
           'Não verificado: análises independentes ou números de usuários. As páginas de terceiros que a PromptQuorum leu ([Stork](https://www.stork.ai/pt/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) e uma cópia do README em [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) são anteriores à versão 3.3.0 ou repetem o material do desenvolvedor, então nenhuma contou como teste independente da versão atual; a página de comparação do próprio desenvolvedor também não foi tratada como independente.',
           'Não verificado: estabilidade. O repositório foi criado em julho de 2026, e a página do desenvolvedor avisa de arestas e de um changelog que muda rápido.',
-          'Não verificado: quão rígido fica o movimento em modelos de vídeo. Um [post do blog da Stork](https://www.stork.ai/blog/pt/the-free-ai-previz-tool-that-fixes-shot-chaos) avisa que alimentar um modelo de vídeo com animação 3D rígida pode dar movimento duro e robótico, e o README diz que a exportação de referência da 3.3 esconde a figura por esse motivo. A PromptQuorum não testou nenhuma das duas afirmações.',
-          'Nota: quem contribui assina um CLA que, segundo o LICENSING.md e o CLA.md, permite ao mantenedor oferecer condições de licença adicionais; o código continua aberto sob a AGPL.',
+          'Não verificado: quão rígido fica o movimento em modelos de vídeo. Um [post do blog da Stork](https://www.stork.ai/blog/pt/the-free-ai-previz-tool-that-fixes-shot-chaos) de outubro de 2026, anterior à versão 3.3.0, avisa que alimentar um modelo de vídeo com animação 3D rígida pode dar movimento duro e robótico, e o README diz que a exportação de referência da 3.3 esconde a figura por esse motivo. A PromptQuorum não testou nenhuma das duas afirmações.',
+          'Nota: quem contribui assina um CLA que, segundo o CLA.md, permite ao mantenedor licenciar as contribuições com outras condições, inclusive proprietárias; segundo o CLA.md e o LICENSING.md, o código-fonte público continua disponível sob uma licença de código aberto enquanto o projeto for mantido.',
         ],
       },
       vsAlternatives: {
@@ -1898,7 +1898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Ferramenta', 'Registrado nas fontes'],
         rows: [
-          { 'Ferramenta': 'CozyClay', 'Registrado nas fontes': 'Gratuito; AGPL-3.0; navegador; exporta para modelos de vídeo' },
+          { 'Ferramenta': 'CozyClay', 'Registrado nas fontes': 'Gratuito sob AGPL-3.0; navegador; exporta para vídeo IA' },
           { 'Ferramenta': 'Blender', 'Registrado nas fontes': 'Gratuito; GPL; desktop; render manual de um passe de argila' },
           { 'Ferramenta': 'Unreal Engine', 'Registrado nas fontes': 'Gratuito para previs; código disponível; instalação grande' },
           { 'Ferramenta': 'Previs Pro', 'Registrado nas fontes': 'Pago; app para iPad, iPhone e Mac' },
@@ -1914,7 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O CozyClay é gratuito?',
-            a: 'Sim, para o Studio. O CozyClay Studio é gratuito e de código aberto sob AGPL-3.0-or-later, a página inicial do desenvolvedor o chama de gratuito e de código aberto, e a PromptQuorum não encontrou nenhum plano pago do Studio nas páginas do desenvolvedor. O modelo de vídeo com IA a que você entrega os planos é separado e pode cobrar por geração, o painel de agente precisa de uma conta ou chave de um provedor de modelos, e o CozyClay Desktop é um produto à parte.',
+            a: 'Sim, para o Studio: gratuito para usar e hospedar por conta própria nas condições da AGPL (veja a resposta sobre a licença). O CozyClay Studio é gratuito e de código aberto sob AGPL-3.0-or-later, a página inicial do desenvolvedor o chama de gratuito e de código aberto, e a PromptQuorum não encontrou nenhum plano pago do Studio nas páginas do desenvolvedor. O modelo de vídeo com IA a que você entrega os planos é separado e pode cobrar por geração, o painel de agente precisa de uma conta ou chave de um provedor de modelos, e o CozyClay Desktop é um produto à parte.',
           },
           {
             q: 'O CozyClay gera o vídeo por conta própria?',
@@ -1930,7 +1930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Que dados o CozyClay coleta?',
-            a: 'Por padrão, coleta estatísticas de uso agrupadas via PostHog, que o desenvolvedor descreve como anônimas, com um identificador de instalação aleatório, e afirma que nunca coleta texto de prompts, nomes de arquivos nem conteúdo de projetos. O estúdio web hospedado também grava sessões mascaradas. Você pode desativar as estatísticas do pacote npm com cclay telemetry off ou DO_NOT_TRACK=1.',
+            a: 'Por padrão, coleta estatísticas de uso agrupadas via PostHog, que o desenvolvedor descreve como anônimas, com um identificador de instalação aleatório, e afirma que nunca coleta texto de prompts, nomes de arquivos nem conteúdo de projetos. O estúdio web hospedado também grava sessões com o conteúdo da tela (campos de entrada e conversa com o agente mascarados). Você pode desativar as estatísticas do pacote npm com cclay telemetry off ou DO_NOT_TRACK=1.',
           },
           {
             q: 'Quais navegadores o CozyClay suporta?',
@@ -1950,7 +1950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual licença o CozyClay usa?',
-            a: 'AGPL-3.0-or-later, conforme o LICENSING.md. Versões modificadas oferecidas por uma rede precisam fornecer o código-fonte; consulte seu jurídico se sua organização restringe software AGPL. Quem contribui assina um CLA que permite ao mantenedor oferecer condições de licença adicionais.',
+            a: 'AGPL-3.0-or-later, conforme o LICENSING.md. Versões modificadas oferecidas por uma rede precisam fornecer o código-fonte; consulte seu jurídico se sua organização restringe software AGPL. Quem contribui assina um CLA que permite ao mantenedor oferecer condições de licença adicionais. Este resumo da licença não constitui aconselhamento jurídico.',
           },
           {
             q: 'A PromptQuorum testou o CozyClay?',
@@ -1984,7 +1984,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O CozyClay vale uma olhada se você usa modelos de vídeo com IA e quer definir encenação e câmera antes de pagar por uma geração.**',
           'No papel, ele cobre muito para uma ferramenta gratuita: um palco 3D, um agente que transforma uma frase em movimento, planos e trilhos de câmera, uma exportação de referência de vídeo com IA, um painel de agente, um servidor MCP e instaladores para macOS e Windows. O desenvolvimento é ativo, com a versão 3.3.10 em 14 de dezembro de 2026 e um commit em 22 de dezembro de 2026.',
-          'As contrapartidas são reais. Segundo o desenvolvedor, o projeto é jovem, só roda em navegadores Chromium e produz de propósito uma saída plana estilo argila; além disso, depende de um modelo de vídeo externo para o resultado final. As estatísticas de uso, que o desenvolvedor descreve como anônimas, vêm ativadas por padrão, o estúdio web hospedado grava sessões mascaradas e a PromptQuorum não encontrou empresa nem país por trás dele. A PromptQuorum não testou o app: experimente com uma cena pequena e confira a exportação no seu modelo de vídeo antes de depender dela.',
+          'As contrapartidas são reais. Segundo o desenvolvedor, o projeto é jovem, só roda em navegadores Chromium e produz de propósito uma saída plana estilo argila; além disso, depende de um modelo de vídeo externo para o resultado final. As estatísticas de uso, que o desenvolvedor descreve como anônimas, vêm ativadas por padrão, o estúdio web hospedado também grava sessões com o conteúdo da tela (campos de entrada e conversa com o agente mascarados) e a PromptQuorum não encontrou nome de empresa, endereço nem país nas páginas do desenvolvedor. A PromptQuorum não testou o app: experimente com uma cena pequena e confira a exportação no seu modelo de vídeo antes de depender dela.',
         ],
       },
       sources: {
@@ -2007,7 +2007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, lido em 23 de dezembro de 2026.',
           '[Pacote npm](https://www.npmjs.com/package/cozyclay) — última versão publicada, lido em 23 de dezembro de 2026.',
           '[Stork: CozyClay 3.0](https://www.stork.ai/pt/cozyclay-3-0) — página de produto de terceiros, lido em 23 de dezembro de 2026; não tratado como teste independente.',
-          '[Blog da Stork: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/pt/the-free-ai-previz-tool-that-fixes-shot-chaos) — artigo de terceiros sobre movimento rígido de proxies, lido em 23 de dezembro de 2026.',
+          '[Blog da Stork: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/pt/the-free-ai-previz-tool-that-fixes-shot-chaos) — artigo de terceiros de outubro de 2026 (anterior à versão 3.3.0) sobre movimento rígido de proxies, lido em 23 de dezembro de 2026.',
           '[MindStudio: CozyClay, uma ferramenta de previz 3D gratuita](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — artigo de terceiros de outubro de 2026, lido em 23 de dezembro de 2026.',
         ],
       },
@@ -2067,7 +2067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '价格：免费；许可证 AGPL-3.0-or-later。',
           '可导出 AI 视频参考（含参考视频和提示词的 zip）、深度视频和 mp4；按住 Alt 还会加上关键帧包、深度与法线静态图、分镜表和 OTIO 剪辑列表。',
           'MCP 服务器和智能体面板让助手实时编辑场景。',
-          '开发者称为匿名的使用统计默认开启，可以关闭；托管的网页版工作室还会录制经过遮罩的会话回放。',
+          '开发者称为匿名的使用统计默认开启，可以关闭；托管的网页版工作室还会录制屏幕内容的会话回放（输入框和与智能体的对话被遮罩）。',
         ],
         updatedDate: '2026-12',
       },
@@ -2106,7 +2106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '免费开源，采用 AGPL-3.0-or-later；开发者主页称 Studio 免费开源，PromptQuorum 在开发者页面上没有找到 Studio 的付费方案。',
           '在 Chromium 浏览器中运行。macOS 有 .dmg，Windows 有 .exe 安装包，所有平台都可在 Node.js 22.19 或更高版本下运行 npx cozyclay，另有托管的网页版工作室，地址是 [cozyclay.org/app](https://cozyclay.org/app/)。',
           'MCP 服务器（npx -y cozyclay mcp）让 Claude Desktop、Claude Code、Cursor 等 MCP 客户端编辑场景。',
-          '开发者称为匿名的使用统计默认开启；可用 cclay telemetry off 或 DO_NOT_TRACK=1 关闭。托管的网页版工作室还会录制经过遮罩的会话回放。',
+          '开发者称为匿名的使用统计默认开启；可用 cclay telemetry off 或 DO_NOT_TRACK=1 关闭。托管的网页版工作室还会录制屏幕内容的会话回放（输入框和与智能体的对话被遮罩）。',
           'PromptQuorum 没有测试过这款应用。项目较新（仓库创建于 2026年7月，最新版本 3.3.10 发布于 2026年12月14日），开发者自己的对比页面也提醒会有不够完善之处。',
         ],
         callouts: [
@@ -2143,7 +2143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '平台': '[Linux／任意系统](https://github.com/HaD0Yun/CozyClay#readme)', '获取方式': '运行 npx cozyclay（Node.js 22.19+、Chromium）' },
           { '平台': '[托管网页版工作室](https://cozyclay.org/app/)', '获取方式': '在标签页中打开，无需安装' },
         ],
-        note: 'README 记载了 Linux 上的 npx 方式，开发者的安装对话框也有使用 Node.js 和 npx 的 Linux 标签页；没有列出 Linux 安装包。托管网页版工作室是开发者网站上的在线版本；据隐私页面，它会录制经过遮罩的会话回放（见“隐私与数据流向”）。',
+        note: 'README 记载了 Linux 上的 npx 方式，开发者的安装对话框也有使用 Node.js 和 npx 的 Linux 标签页；没有列出 Linux 安装包。托管网页版工作室是开发者网站上的在线版本；据隐私页面，它还会录制屏幕内容的会话回放，输入框和与智能体的对话被遮罩（见“隐私与数据流向”）。',
       },
       requirements: {
         id: 'requirements',
@@ -2186,9 +2186,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私与数据流向',
         content: [
           '**CozyClay 默认收集开发者称为匿名的使用统计，称从不收集项目内容或提示词文本，并允许关闭统计。**',
-          '据隐私页面（2026年11月18日起生效），网站使用 PostHog（US Cloud）和 Cloudflare Web Analytics，没有 Cookie，并尊重 Do-Not-Track。托管的网页版工作室（/app/）会录制经过遮罩的匿名会话回放：画面中的 3D 视口以较低帧率采样，输入框和与智能体的对话被遮罩，不记录控制台和网络内容。落地页和 npm 包从不录制回放。npm 包会在本地状态文件中保存一个随机安装标识符，并发送分桶事件，如首次启动、会话时长和操作次数。据该页面，不收集提示词文本、素材名和文件名、项目内容及本地路径；对发给智能体的提示词，只有长度区间和相对上一条提示词的相似度等级会离开设备。',
+          '据隐私页面（2026年11月18日起生效），网站使用 PostHog（US Cloud）和 Cloudflare Web Analytics，没有 Cookie，并尊重 Do-Not-Track；PostHog 会在浏览器的 localStorage 中保存一个随机的假名标识符，国家来自接收时的 GeoIP。托管的网页版工作室（/app/）会录制匿名会话回放：画面中的 3D 视口以较低帧率采样，输入框和与智能体的对话被遮罩，不记录控制台和网络内容。落地页和 npm 包从不录制回放。npm 包会在本地状态文件中保存一个随机安装标识符，并发送分桶事件，如首次启动、会话时长和操作次数。据该页面，不收集提示词文本、素材名和文件名、项目内容及本地路径；对发给智能体的提示词，只有长度区间和相对上一条提示词的相似度等级会离开设备。',
           '你可以用 cclay telemetry off、环境变量 COZYCLAY_TELEMETRY=0、DO_NOT_TRACK=1 或工作室顶栏的开关选择退出。据开发者称，源码检出、分叉、开发服务器、CI 和测试不会发送任何数据。',
-          '智能体和模型功能会按你所连接提供商的条款，把请求发送给该提供商。隐私页面列出：网站使用 PostHog（US Cloud）和 Cloudflare（Web Analytics）；托管动作演示使用 Google 登录、Cloudflare R2 存储和 Cloudflare Turnstile，演示会把你的提示词和生成结果保存最长 30 天，页面称该演示目前不对公众开放。PromptQuorum 在开发者页面和 README 中没有找到公司名称、地址或适用法律（读取于 2026年12月23日）。',
+          '智能体和模型功能会按你所连接提供商的条款，把请求发送给该提供商。隐私页面列出：网站使用 PostHog（US Cloud）和 Cloudflare（Web Analytics）；托管动作演示使用 Google 登录、Cloudflare R2 存储和 Cloudflare Turnstile，演示会收到你 Google 账号的电子邮件地址和基本资料，并把你的提示词和生成结果保存最长 30 天，页面称该演示目前不对公众开放。PromptQuorum 在开发者页面和 README 中没有找到公司名称、地址或适用法律（读取于 2026年12月23日）。',
         ],
       },
       whoShouldUse: {
@@ -2213,15 +2213,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '不适合：需要照片级渲染或灯光设计的人。开发者称输出有意只是平面的黏土通道。',
           '不适合：使用 Safari 或 Firefox 的用户，因为开发者称仅支持 Chromium 浏览器。',
           '不适合：希望一个工具直接产出成片的人。最终片段由外部 AI 视频模型渲染，另有费用。',
-          '不适合：不能使用 AGPL 许可软件的组织。据 LICENSING.md，通过网络提供的修改版必须提供其源代码。',
+          '不适合：不能使用 AGPL 许可软件的组织。据 LICENSING.md，通过网络提供的修改版必须提供其源代码。此许可证摘要不构成法律建议。',
           '未核实：动作质量、碰撞检查和导出质量，包括 3.3 的动作撰写模型；更新日志本身列出了已知限制，例如一次动作需要几分钟。PromptQuorum 没有运行这款应用。',
           '未核实：哪些视频模型能很好地遵循导出的镜头。开发者网站展示了 Seedance 2.5 的示例，并称导出针对 Seedance、Kling 和 Veo 设计；没有找到独立测试。',
           '未核实：安装包运行的是哪个版本。Windows 发布说明称安装包总是启动最新的 CozyClay。',
-          '未核实：项目背后的公司或国家。PromptQuorum 在开发者的主页、Studio、隐私、对比和指南页面，以及 README、LICENSING.md 和 CLA.md 中都没有找到公司名称、地址或适用法律（读取于 2026年12月23日）；README 署名“Made by Doyun Ha”。',
+          '未核实：项目背后的公司或国家。PromptQuorum 在开发者的主页、Studio、隐私和对比页面，以及 [greybox-to-video](https://cozyclay.org/greybox-to-video/)、[seedance-camera-control](https://cozyclay.org/seedance-camera-control/) 和 [ai-video-canvas](https://cozyclay.org/ai-video-canvas/) 页面、README、LICENSING.md 和 CLA.md 中都没有找到公司名称、地址或适用法律（读取于 2026年12月23日）；README 署名“Made by Doyun Ha”。',
           '未核实：独立评测或用户数量。PromptQuorum 读过的第三方页面（[Stork](https://www.stork.ai/en/cozyclay-3-0)、[MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/)，以及 [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/) 上的 README 副本）要么早于 3.3.0 版，要么重复开发者的资料，因此都不算对当前版本的独立测试；开发者自己的对比页面也不被视为独立来源。',
           '未核实：稳定性。仓库创建于 2026年7月，开发者页面提醒会有不够完善之处，更新日志变化很快。',
-          '未核实：视频模型中动作有多僵硬。[Stork 的博客文章](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos)提醒，把僵硬的 3D 代理动画直接喂给视频模型，可能得到僵硬、机器人般的动作；README 称 3.3 的参考导出正是为此隐藏人偶。PromptQuorum 没有测试这两种说法。',
-          '说明：贡献者需签署 CLA，据 LICENSING.md 和 CLA.md，它允许维护者提供额外的许可条款；代码仍以 AGPL 开源。',
+          '未核实：视频模型中动作有多僵硬。[Stork 的博客文章](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos)（2026年10月，早于 3.3.0）提醒，把僵硬的 3D 代理动画直接喂给视频模型，可能得到僵硬、机器人般的动作；README 称 3.3 的参考导出正是为此隐藏人偶。PromptQuorum 没有测试这两种说法。',
+          '说明：贡献者需签署 CLA。据 CLA.md，维护者可以用其他条款（包括专有条款）授权这些贡献；据 CLA.md 和 LICENSING.md，只要项目仍在维护，公开源代码就会继续以开源许可提供。',
         ],
       },
       vsAlternatives: {
@@ -2233,7 +2233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['工具', '来源中的记载'],
         rows: [
-          { '工具': 'CozyClay', '来源中的记载': '免费；AGPL-3.0；浏览器；为视频模型导出' },
+          { '工具': 'CozyClay', '来源中的记载': '免费（依 AGPL-3.0）；浏览器；为视频模型导出' },
           { '工具': 'Blender', '来源中的记载': '免费；GPL；桌面；手动渲染黏土通道' },
           { '工具': 'Unreal Engine', '来源中的记载': '预演免费；源码可见；安装体积大' },
           { '工具': 'Previs Pro', '来源中的记载': '付费；iPad、iPhone 和 Mac 应用' },
@@ -2249,7 +2249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'CozyClay 免费吗？',
-            a: '是，指 Studio。CozyClay Studio 免费开源，采用 AGPL-3.0-or-later，开发者主页称其免费开源，PromptQuorum 在开发者页面上没有找到 Studio 的付费方案。你把镜头交给的 AI 视频模型是另外的，可能按次收费；智能体面板需要模型提供商的账号或密钥；CozyClay Desktop 是另一款产品。',
+            a: '是，指 Studio：在 AGPL 条款下可免费使用和自行部署（见许可证一问）。CozyClay Studio 免费开源，采用 AGPL-3.0-or-later，开发者主页称其免费开源，PromptQuorum 在开发者页面上没有找到 Studio 的付费方案。你把镜头交给的 AI 视频模型是另外的，可能按次收费；智能体面板需要模型提供商的账号或密钥；CozyClay Desktop 是另一款产品。',
           },
           {
             q: 'CozyClay 自己生成视频吗？',
@@ -2265,7 +2265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'CozyClay 收集哪些数据？',
-            a: '默认通过 PostHog 收集分桶的使用统计（开发者称其为匿名），并使用随机安装标识符；称从不收集提示词文本、文件名或项目内容。托管的网页版工作室还会录制经过遮罩的会话回放。npm 包的统计可用 cclay telemetry off 或 DO_NOT_TRACK=1 关闭。',
+            a: '默认通过 PostHog 收集分桶的使用统计（开发者称其为匿名），并使用随机安装标识符；称从不收集提示词文本、文件名或项目内容。托管的网页版工作室还会录制屏幕内容的会话回放（输入框和与智能体的对话被遮罩）。npm 包的统计可用 cclay telemetry off 或 DO_NOT_TRACK=1 关闭。',
           },
           {
             q: 'CozyClay 支持哪些浏览器？',
@@ -2285,7 +2285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'CozyClay 使用什么许可证？',
-            a: '据 LICENSING.md，为 AGPL-3.0-or-later。通过网络提供的修改版本必须提供其源代码；如果你所在的组织限制使用 AGPL 软件，请咨询法务。贡献者需签署 CLA，它允许维护者提供额外的许可条款。',
+            a: '据 LICENSING.md，为 AGPL-3.0-or-later。通过网络提供的修改版本必须提供其源代码；如果你所在的组织限制使用 AGPL 软件，请咨询法务。贡献者需签署 CLA，它允许维护者提供额外的许可条款。此许可证摘要不构成法律建议。',
           },
           {
             q: 'PromptQuorum 试用过 CozyClay 吗？',
@@ -2319,7 +2319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**如果你使用 AI 视频模型，并想在为生成付费之前先敲定场面调度和镜头，CozyClay 值得一看。**',
           '就资料而言，作为免费工具它涵盖很多：3D 舞台、能把一句话变成动作的智能体、镜头与摄影轨、AI 视频参考导出、智能体面板、MCP 服务器，以及 macOS 和 Windows 安装包。开发活跃，3.3.10 版发布于 2026年12月14日，并在 2026年12月22日有提交。',
-          '代价也很实际。据开发者称，项目较新，只能在 Chromium 浏览器中运行，输出有意采用平面的黏土风格；最终结果还依赖外部视频模型。开发者称为匿名的统计默认开启，托管的网页版工作室会录制经过遮罩的会话回放，PromptQuorum 也没有找到背后的公司或国家。PromptQuorum 没有测试过这款应用，请先用小场景试用，并在你的视频模型中检查导出效果，再决定是否依赖它。',
+          '代价也很实际。据开发者称，项目较新，只能在 Chromium 浏览器中运行，输出有意采用平面的黏土风格；最终结果还依赖外部视频模型。开发者称为匿名的统计默认开启，托管的网页版工作室还会录制屏幕内容的会话回放（输入框和与智能体的对话被遮罩），PromptQuorum 在开发者页面上没有找到公司名称、地址或国家。PromptQuorum 没有测试过这款应用，请先用小场景试用，并在你的视频模型中检查导出效果，再决定是否依赖它。',
         ],
       },
       sources: {
@@ -2342,7 +2342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg，读取于 2026年12月23日。',
           '[npm 包](https://www.npmjs.com/package/cozyclay) — 最新发布版本，读取于 2026年12月23日。',
           '[Stork：CozyClay 3.0](https://www.stork.ai/en/cozyclay-3-0) — 第三方产品页面，读取于 2026年12月23日；不视为独立测试。',
-          '[Stork 博客：The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) — 第三方关于代理动作僵硬的文章，读取于 2026年12月23日。',
+          '[Stork 博客：The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) — 第三方关于代理动作僵硬的文章（2026年10月，早于 3.3.0），读取于 2026年12月23日。',
           '[MindStudio：CozyClay，免费的 3D 预演工具](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — 2026年10月的第三方文章，读取于 2026年12月23日。',
         ],
       },
@@ -2402,7 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'السعر: مجاني؛ الترخيص AGPL-3.0-or-later.',
           'يصدّر مرجع فيديو بالذكاء الاصطناعي (ملف zip فيه فيديو مرجعي وprompt) وفيديو عمق وملف mp4؛ وبالضغط على Alt تُضاف حزمة إطارات مفتاحية وصور ثابتة للعمق والمتجهات العمودية وورقة ستوريبورد وقائمة قطع OTIO.',
           'خادم MCP ولوحة وكيل يتيحان للمساعدين تعديل المشهد مباشرة.',
-          'إحصاءات الاستخدام التي يصفها المطوّر بأنها مجهولة مفعّلة افتراضيًا ويمكن إيقافها؛ ويسجّل استوديو الويب المستضاف أيضًا إعادات جلسات مقنّعة.',
+          'إحصاءات الاستخدام التي يصفها المطوّر بأنها مجهولة مفعّلة افتراضيًا ويمكن إيقافها؛ ويسجّل استوديو الويب المستضاف أيضًا إعادات جلسات لما يظهر على الشاشة (تُقنَّع المدخلات ومحادثة الوكيل).',
         ],
         updatedDate: '2026-12',
       },
@@ -2441,7 +2441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مجاني ومفتوح المصدر بترخيص AGPL-3.0-or-later؛ تصف الصفحة الرئيسية للمطوّر Studio بأنه مجاني ومفتوح المصدر، ولم تجد PromptQuorum خطة مدفوعة لـ Studio في صفحات المطوّر.',
           'يعمل في متصفح Chromium. يتوفر ملف .dmg لنظام macOS ومثبّت .exe لنظام Windows، ويمكن تشغيل npx cozyclay على كل المنصات مع Node.js 22.19 أو أحدث، كما يوجد استوديو ويب مستضاف على [cozyclay.org/app](https://cozyclay.org/app/).',
           'يتيح خادم MCP (npx -y cozyclay mcp) لـ Claude Desktop وClaude Code وCursor وغيرها من عملاء MCP تعديل المشهد.',
-          'إحصاءات الاستخدام التي يصفها المطوّر بأنها مجهولة مفعّلة افتراضيًا؛ ويمكن إيقافها بالأمر cclay telemetry off أو DO_NOT_TRACK=1. ويسجّل استوديو الويب المستضاف أيضًا إعادات جلسات مقنّعة.',
+          'إحصاءات الاستخدام التي يصفها المطوّر بأنها مجهولة مفعّلة افتراضيًا؛ ويمكن إيقافها بالأمر cclay telemetry off أو DO_NOT_TRACK=1. ويسجّل استوديو الويب المستضاف أيضًا إعادات جلسات لما يظهر على الشاشة (تُقنَّع المدخلات ومحادثة الوكيل).',
           'لم تختبر PromptQuorum التطبيق. المشروع حديث (أُنشئ المستودع في يوليو 2026 وأحدث إصدار 3.3.10 في 14 ديسمبر 2026) وصفحة المقارنة الخاصة بالمطوّر تنبّه هي نفسها إلى وجود جوانب غير مصقولة.',
         ],
         callouts: [
@@ -2478,7 +2478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المنصة': '[Linux / أي نظام](https://github.com/HaD0Yun/CozyClay#readme)', 'كيفية الحصول عليه': 'شغّل npx cozyclay (Node.js 22.19+ وChromium)' },
           { 'المنصة': '[استوديو الويب المستضاف](https://cozyclay.org/app/)', 'كيفية الحصول عليه': 'افتح الاستوديو في تبويب دون تثبيت' },
         ],
-        note: 'يوثّق README طريقة npx لنظام Linux، ولنافذة التثبيت لدى المطوّر تبويب Linux يستخدم Node.js وnpx؛ ولا يُذكر مثبّت لنظام Linux. استوديو الويب المستضاف هو النسخة الإلكترونية من الاستوديو على موقع المطوّر؛ وبحسب صفحة الخصوصية يسجّل إعادات جلسات مقنّعة (انظر الخصوصية وتدفق البيانات).',
+        note: 'يوثّق README طريقة npx لنظام Linux، ولنافذة التثبيت لدى المطوّر تبويب Linux يستخدم Node.js وnpx؛ ولا يُذكر مثبّت لنظام Linux. استوديو الويب المستضاف هو النسخة الإلكترونية من الاستوديو على موقع المطوّر؛ وبحسب صفحة الخصوصية يسجّل أيضًا إعادات جلسات لما يظهر على الشاشة مع تقنيع المدخلات ومحادثة الوكيل (انظر الخصوصية وتدفق البيانات).',
       },
       requirements: {
         id: 'requirements',
@@ -2521,9 +2521,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية وتدفق البيانات',
         content: [
           '**يجمع CozyClay افتراضيًا إحصاءات استخدام يصفها بأنها مجهولة، ويقول إنه لا يجمع أبدًا محتوى المشاريع ولا نصوص الـ prompt، ويتيح إيقاف الإحصاءات.**',
-          'بحسب صفحة الخصوصية (سارية منذ 18 نوفمبر 2026) يستخدم الموقع PostHog (US Cloud) وCloudflare Web Analytics، دون ملفات تعريف ارتباط، ويحترم Do-Not-Track. ويسجّل استوديو الويب المستضاف (/app/) إعادات جلسات مجهولة ومقنّعة: الشاشة مع منفذ العرض ثلاثي الأبعاد بمعدل إطارات منخفض، مع إخفاء المدخلات ومحادثة الوكيل وعدم تسجيل وحدة التحكم ولا محتوى الشبكة. أما الصفحة الرئيسية وحزمة npm فلا تسجّلان إعادات أبدًا. تحفظ حزمة npm معرّف تثبيت عشوائيًا في ملف حالة محلي وترسل أحداثًا مجمّعة في فئات مثل أول تشغيل ومدة الجلسة وعدد الإجراءات. وبحسب الصفحة لا تُجمع نصوص الـ prompt ولا أسماء الأصول والملفات ولا محتوى المشاريع ولا المسارات المحلية؛ وبالنسبة إلى prompt يُرسل إلى الوكيل، تغادر الجهاز فئة طول ودرجة تشابه مقارنةً بالـ prompt السابق.',
+          'بحسب صفحة الخصوصية (سارية منذ 18 نوفمبر 2026) يستخدم الموقع PostHog (US Cloud) وCloudflare Web Analytics، دون ملفات تعريف ارتباط، ويحترم Do-Not-Track؛ ويحتفظ PostHog بمعرّف عشوائي مستعار في localStorage بالمتصفح، ويأتي البلد من GeoIP عند الاستقبال. ويسجّل استوديو الويب المستضاف (/app/) إعادات جلسات مجهولة: الشاشة مع منفذ العرض ثلاثي الأبعاد بمعدل إطارات منخفض، مع إخفاء المدخلات ومحادثة الوكيل وعدم تسجيل وحدة التحكم ولا محتوى الشبكة. أما الصفحة الرئيسية وحزمة npm فلا تسجّلان إعادات أبدًا. تحفظ حزمة npm معرّف تثبيت عشوائيًا في ملف حالة محلي وترسل أحداثًا مجمّعة في فئات مثل أول تشغيل ومدة الجلسة وعدد الإجراءات. وبحسب الصفحة لا تُجمع نصوص الـ prompt ولا أسماء الأصول والملفات ولا محتوى المشاريع ولا المسارات المحلية؛ وبالنسبة إلى prompt يُرسل إلى الوكيل، تغادر الجهاز فئة طول ودرجة تشابه مقارنةً بالـ prompt السابق.',
           'يمكنك الانسحاب عبر cclay telemetry off أو متغير البيئة COZYCLAY_TELEMETRY=0 أو DO_NOT_TRACK=1 أو مفتاح التبديل في الشريط العلوي للاستوديو. ولا ترسل نسخ الشيفرة المصدرية والتفريعات (forks) وخوادم التطوير وCI والاختبارات أي شيء، بحسب المطوّر.',
-          'ترسل ميزات الوكيل والنماذج طلباتك إلى المزوّد الذي تربطه، وفق شروط ذلك المزوّد. تذكر صفحة الخصوصية PostHog (US Cloud) وCloudflare (Web Analytics) للموقع، وللعرض التجريبي المستضاف للحركة تسجيل دخول Google وتخزين Cloudflare R2 وCloudflare Turnstile؛ ويحتفظ العرض بالـ prompt والنتيجة حتى 30 يومًا، وتقول الصفحة إنه غير متاح للجمهور حاليًا. لم تجد PromptQuorum اسم شركة ولا عنوانًا ولا قانونًا واجب التطبيق في صفحات المطوّر ولا في README (قُرئ في 23 ديسمبر 2026).',
+          'ترسل ميزات الوكيل والنماذج طلباتك إلى المزوّد الذي تربطه، وفق شروط ذلك المزوّد. تذكر صفحة الخصوصية PostHog (US Cloud) وCloudflare (Web Analytics) للموقع، وللعرض التجريبي المستضاف للحركة تسجيل دخول Google وتخزين Cloudflare R2 وCloudflare Turnstile؛ ويتلقى العرض عنوان البريد الإلكتروني والملف الأساسي لحساب Google، ويحتفظ بالـ prompt والنتيجة حتى 30 يومًا، وتقول الصفحة إنه غير متاح للجمهور حاليًا. لم تجد PromptQuorum اسم شركة ولا عنوانًا ولا قانونًا واجب التطبيق في صفحات المطوّر ولا في README (قُرئ في 23 ديسمبر 2026).',
         ],
       },
       whoShouldUse: {
@@ -2548,15 +2548,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'لا يناسب: من يحتاج إلى عرض واقعي فوتوغرافي أو تصميم إضاءة. يقول المطوّر إن المخرجات ممر طين مسطّح عن قصد.',
           'لا يناسب: مستخدمي Safari أو Firefox، لأن المطوّر يقول إن متصفحات Chromium فقط مدعومة.',
           'لا يناسب: من يريد فيديو جاهزًا من أداة واحدة. يعرض نموذج فيديو خارجي بالذكاء الاصطناعي المقطع النهائي وله تكلفته الخاصة.',
-          'لا يناسب: المؤسسات التي لا تستطيع استخدام برامج بترخيص AGPL. بحسب LICENSING.md يجب أن توفّر النسخ المعدّلة المقدَّمة عبر الشبكة شيفرتها المصدرية.',
+          'لا يناسب: المؤسسات التي لا تستطيع استخدام برامج بترخيص AGPL. بحسب LICENSING.md يجب أن توفّر النسخ المعدّلة المقدَّمة عبر الشبكة شيفرتها المصدرية. هذا الملخص للترخيص لا يُعد استشارة قانونية.',
           'لم يُتحقق منه: جودة الحركة وفحوص التصادم وجودة التصدير، بما فيها نموذج كاتب الحركة في 3.3؛ ويذكر سجل التغييرات نفسه حدودًا معروفة، منها أن الحركة الواحدة تستغرق دقائق. لم تشغّل PromptQuorum التطبيق.',
           'لم يُتحقق منه: أي نماذج فيديو تتبع اللقطات المصدّرة جيدًا. يعرض موقع المطوّر أمثلة بـ Seedance 2.5 ويقول إن التصديرات مصمّمة لـ Seedance وKling وVeo؛ ولم تجد PromptQuorum اختبارًا مستقلًا.',
           'لم يُتحقق منه: أي إصدار تشغّله المثبّتات. تقول ملاحظات إصدار Windows إن المثبّت يشغّل دائمًا أحدث CozyClay.',
-          'لم يُتحقق منه: الشركة أو البلد وراء المشروع. لم تجد PromptQuorum اسم شركة ولا عنوانًا ولا قانونًا واجب التطبيق في الصفحة الرئيسية للمطوّر وصفحات Studio والخصوصية والمقارنة والأدلة، ولا في README وLICENSING.md وCLA.md (قُرئ في 23 ديسمبر 2026)؛ ويذكر README «Made by Doyun Ha».',
+          'لم يُتحقق منه: الشركة أو البلد وراء المشروع. لم تجد PromptQuorum اسم شركة ولا عنوانًا ولا قانونًا واجب التطبيق في الصفحة الرئيسية للمطوّر وصفحات Studio والخصوصية والمقارنة وصفحات [greybox-to-video](https://cozyclay.org/greybox-to-video/) و[seedance-camera-control](https://cozyclay.org/seedance-camera-control/) و[ai-video-canvas](https://cozyclay.org/ai-video-canvas/)، ولا في README وLICENSING.md وCLA.md (قُرئ في 23 ديسمبر 2026)؛ ويذكر README «Made by Doyun Ha».',
           'لم يُتحقق منه: مراجعات مستقلة أو أعداد المستخدمين. الصفحات الخارجية التي قرأتها PromptQuorum ([Stork](https://www.stork.ai/en/cozyclay-3-0) و[MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) ونسخة من README على [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)) سابقة للإصدار 3.3.0 أو تكرر مواد المطوّر، فلم تُعدّ أيٌّ منها اختبارًا مستقلًا للإصدار الحالي؛ ولم تُعامل صفحة المقارنة الخاصة بالمطوّر كمصدر مستقل.',
           'لم يُتحقق منه: الاستقرار. أُنشئ المستودع في يوليو 2026، وتنبّه صفحة المطوّر إلى جوانب غير مصقولة وسجل تغييرات سريع الحركة.',
-          'لم يُتحقق منه: مدى تصلّب الحركة في نماذج الفيديو. تحذّر [مقالة في مدونة Stork](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) من أن تغذية نماذج الفيديو بحركة ثلاثية الأبعاد صلبة قد تعطي حركة متصلبة تشبه الروبوت، ويقول README إن تصدير المرجع في 3.3 يخفي الدمية لهذا السبب. لم تختبر PromptQuorum أيًّا من الادعاءين.',
-          'ملاحظة: يوقّع المساهمون اتفاقية CLA تتيح للمشرف، بحسب LICENSING.md وCLA.md، تقديم شروط ترخيص إضافية؛ ويبقى الكود مفتوحًا بترخيص AGPL.',
+          'لم يُتحقق منه: مدى تصلّب الحركة في نماذج الفيديو. تحذّر [مقالة في مدونة Stork](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) (من أكتوبر 2026، قبل الإصدار 3.3.0) من أن تغذية نماذج الفيديو بحركة ثلاثية الأبعاد صلبة قد تعطي حركة متصلبة تشبه الروبوت، ويقول README إن تصدير المرجع في 3.3 يخفي الدمية لهذا السبب. لم تختبر PromptQuorum أيًّا من الادعاءين.',
+          'ملاحظة: يوقّع المساهمون اتفاقية CLA تتيح للمشرف، بحسب CLA.md، ترخيص المساهمات بشروط أخرى بما فيها شروط مملوكة؛ وبحسب CLA.md وLICENSING.md يبقى المصدر العام متاحًا بترخيص مفتوح المصدر ما دام المشروع يُصان.',
         ],
       },
       vsAlternatives: {
@@ -2568,7 +2568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['الأداة', 'المذكور في المصادر'],
         rows: [
-          { 'الأداة': 'CozyClay', 'المذكور في المصادر': 'مجاني؛ AGPL-3.0؛ متصفح؛ تصدير لنماذج الفيديو' },
+          { 'الأداة': 'CozyClay', 'المذكور في المصادر': 'مجاني بترخيص AGPL-3.0؛ متصفح؛ تصدير لنماذج الفيديو' },
           { 'الأداة': 'Blender', 'المذكور في المصادر': 'مجاني؛ GPL؛ سطح المكتب؛ عرض يدوي لممر طين' },
           { 'الأداة': 'Unreal Engine', 'المذكور في المصادر': 'مجاني للمعاينة؛ الشيفرة متاحة؛ تثبيت كبير' },
           { 'الأداة': 'Previs Pro', 'المذكور في المصادر': 'مدفوع؛ تطبيق iPad وiPhone وMac' },
@@ -2584,7 +2584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل CozyClay مجاني؟',
-            a: 'نعم، بالنسبة إلى Studio. CozyClay Studio مجاني ومفتوح المصدر بترخيص AGPL-3.0-or-later، وتصفه الصفحة الرئيسية للمطوّر بأنه مجاني ومفتوح المصدر، ولم تجد PromptQuorum خطة مدفوعة لـ Studio في صفحات المطوّر. أما نموذج فيديو الذكاء الاصطناعي الذي تسلّمه اللقطات فمنفصل وقد يتقاضى رسومًا لكل توليد، وتحتاج لوحة الوكيل إلى حساب أو مفتاح لدى مزوّد نماذج، وCozyClay Desktop منتج منفصل.',
+            a: 'نعم، بالنسبة إلى Studio: مجاني للاستخدام والاستضافة الذاتية بشروط AGPL (انظر إجابة الترخيص). CozyClay Studio مجاني ومفتوح المصدر بترخيص AGPL-3.0-or-later، وتصفه الصفحة الرئيسية للمطوّر بأنه مجاني ومفتوح المصدر، ولم تجد PromptQuorum خطة مدفوعة لـ Studio في صفحات المطوّر. أما نموذج فيديو الذكاء الاصطناعي الذي تسلّمه اللقطات فمنفصل وقد يتقاضى رسومًا لكل توليد، وتحتاج لوحة الوكيل إلى حساب أو مفتاح لدى مزوّد نماذج، وCozyClay Desktop منتج منفصل.',
           },
           {
             q: 'هل ينتج CozyClay الفيديو بنفسه؟',
@@ -2600,7 +2600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما البيانات التي يجمعها CozyClay؟',
-            a: 'يجمع افتراضيًا إحصاءات استخدام مجمّعة في فئات عبر PostHog يصفها المطوّر بأنها مجهولة، مع معرّف تثبيت عشوائي، ويقول إنه لا يجمع أبدًا نصوص الـ prompt ولا أسماء الملفات ولا محتوى المشاريع. ويسجّل استوديو الويب المستضاف أيضًا إعادات جلسات مقنّعة. يمكنك إيقاف إحصاءات حزمة npm عبر cclay telemetry off أو DO_NOT_TRACK=1.',
+            a: 'يجمع افتراضيًا إحصاءات استخدام مجمّعة في فئات عبر PostHog يصفها المطوّر بأنها مجهولة، مع معرّف تثبيت عشوائي، ويقول إنه لا يجمع أبدًا نصوص الـ prompt ولا أسماء الملفات ولا محتوى المشاريع. ويسجّل استوديو الويب المستضاف أيضًا إعادات جلسات لما يظهر على الشاشة (تُقنَّع المدخلات ومحادثة الوكيل). يمكنك إيقاف إحصاءات حزمة npm عبر cclay telemetry off أو DO_NOT_TRACK=1.',
           },
           {
             q: 'ما المتصفحات التي يدعمها CozyClay؟',
@@ -2620,7 +2620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما الترخيص الذي يستخدمه CozyClay؟',
-            a: 'AGPL-3.0-or-later بحسب ملف LICENSING.md. يجب أن توفّر النسخ المعدّلة المقدَّمة عبر الشبكة شيفرتها المصدرية؛ استشر فريقك القانوني إذا كانت مؤسستك تقيّد برامج AGPL. يوقّع المساهمون اتفاقية CLA تتيح للمشرف تقديم شروط ترخيص إضافية.',
+            a: 'AGPL-3.0-or-later بحسب ملف LICENSING.md. يجب أن توفّر النسخ المعدّلة المقدَّمة عبر الشبكة شيفرتها المصدرية؛ استشر فريقك القانوني إذا كانت مؤسستك تقيّد برامج AGPL. يوقّع المساهمون اتفاقية CLA تتيح للمشرف تقديم شروط ترخيص إضافية. هذا الملخص للترخيص لا يُعد استشارة قانونية.',
           },
           {
             q: 'هل اختبرت PromptQuorum تطبيق CozyClay؟',
@@ -2654,7 +2654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يستحق CozyClay نظرة إذا كنت تستخدم نماذج فيديو بالذكاء الاصطناعي وتريد تثبيت الإخراج والكاميرا قبل أن تدفع مقابل أي توليد.**',
           'على الورق يغطي الكثير لأداة مجانية: مسرحًا ثلاثي الأبعاد ووكيلًا يحوّل جملة إلى حركة ولقطات وسكك كاميرا وتصدير مرجع فيديو بالذكاء الاصطناعي ولوحة وكيل وخادم MCP ومثبّتات لنظامي macOS وWindows. التطوير نشط، مع الإصدار 3.3.10 في 14 ديسمبر 2026 وcommit في 22 ديسمبر 2026.',
-          'المقايضات حقيقية. بحسب المطوّر، المشروع حديث، ويعمل فقط في متصفحات Chromium، وينتج عمدًا مخرجات مسطّحة بنمط الطين؛ كما يعتمد على نموذج فيديو خارجي للنتيجة النهائية. الإحصاءات التي يصفها المطوّر بأنها مجهولة مفعّلة افتراضيًا، ويسجّل استوديو الويب المستضاف إعادات جلسات مقنّعة، ولم تجد PromptQuorum شركة أو بلدًا وراءه. لم تختبر PromptQuorum التطبيق، فجرّبه على مشهد صغير وتحقق من التصدير في نموذج الفيديو الخاص بك قبل الاعتماد عليه.',
+          'المقايضات حقيقية. بحسب المطوّر، المشروع حديث، ويعمل فقط في متصفحات Chromium، وينتج عمدًا مخرجات مسطّحة بنمط الطين؛ كما يعتمد على نموذج فيديو خارجي للنتيجة النهائية. الإحصاءات التي يصفها المطوّر بأنها مجهولة مفعّلة افتراضيًا، ويسجّل استوديو الويب المستضاف أيضًا إعادات جلسات لما يظهر على الشاشة (تُقنَّع المدخلات ومحادثة الوكيل)، ولم تجد PromptQuorum اسم شركة ولا عنوانًا ولا بلدًا في صفحات المطوّر. لم تختبر PromptQuorum التطبيق، فجرّبه على مشهد صغير وتحقق من التصدير في نموذج الفيديو الخاص بك قبل الاعتماد عليه.',
         ],
       },
       sources: {
@@ -2677,7 +2677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg، قُرئ في 23 ديسمبر 2026.',
           '[حزمة npm](https://www.npmjs.com/package/cozyclay) — آخر إصدار منشور، قُرئ في 23 ديسمبر 2026.',
           '[Stork: CozyClay 3.0](https://www.stork.ai/en/cozyclay-3-0) — صفحة منتج من طرف ثالث، قُرئ في 23 ديسمبر 2026؛ لم تُعامل كاختبار مستقل.',
-          '[مدونة Stork: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) — مقالة من طرف ثالث عن حركة الدمى الوسيطة (proxy) المتصلبة، قُرئ في 23 ديسمبر 2026.',
+          '[مدونة Stork: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/the-free-ai-previz-tool-that-fixes-shot-chaos) — مقالة من طرف ثالث (من أكتوبر 2026، قبل الإصدار 3.3.0) عن حركة الدمى الوسيطة (proxy) المتصلبة، قُرئ في 23 ديسمبر 2026.',
           '[MindStudio: CozyClay، أداة معاينة مسبقة ثلاثية الأبعاد مجانية](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — مقالة من طرف ثالث من أكتوبر 2026، قُرئ في 23 ديسمبر 2026.',
         ],
       },
@@ -2737,7 +2737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '가격: 무료, 라이선스는 AGPL-3.0-or-later입니다.',
           'AI 영상 참조(참조 영상과 프롬프트가 든 zip), 깊이 영상, mp4를 내보냅니다. Alt를 누르면 키프레임 팩, 깊이·노멀 정지 이미지, 스토리보드 시트, OTIO 컷 리스트가 추가됩니다.',
           'MCP 서버와 에이전트 패널로 어시스턴트가 장면을 실시간으로 편집할 수 있습니다.',
-          '개발자가 익명이라고 설명하는 사용 통계는 기본으로 켜져 있으며 끌 수 있습니다. 호스팅되는 웹 스튜디오는 마스킹된 세션 리플레이도 기록합니다.',
+          '개발자가 익명이라고 설명하는 사용 통계는 기본으로 켜져 있으며 끌 수 있습니다. 호스팅되는 웹 스튜디오는 화면에 보이는 내용의 세션 리플레이도 기록합니다(입력란과 에이전트 대화는 마스킹됩니다).',
         ],
         updatedDate: '2026-12',
       },
@@ -2776,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'AGPL-3.0-or-later 무료 오픈소스이며, 개발자 홈페이지는 Studio를 무료 오픈소스로 소개하고 PromptQuorum은 개발자 페이지에서 Studio의 유료 요금제를 찾지 못했습니다.',
           'Chromium 브라우저에서 실행됩니다. macOS는 .dmg, Windows는 .exe 설치 프로그램이 있고, 모든 플랫폼에서 Node.js 22.19 이상으로 npx cozyclay를 실행할 수 있으며, 호스팅되는 웹 스튜디오는 [cozyclay.org/app](https://cozyclay.org/app/)에서 열 수 있습니다.',
           'MCP 서버(npx -y cozyclay mcp)로 Claude Desktop, Claude Code, Cursor 등 MCP 클라이언트가 장면을 편집할 수 있습니다.',
-          '개발자가 익명이라고 설명하는 사용 통계는 기본으로 켜져 있으며 cclay telemetry off 또는 DO_NOT_TRACK=1로 끌 수 있습니다. 호스팅되는 웹 스튜디오는 마스킹된 세션 리플레이도 기록합니다.',
+          '개발자가 익명이라고 설명하는 사용 통계는 기본으로 켜져 있으며 cclay telemetry off 또는 DO_NOT_TRACK=1로 끌 수 있습니다. 호스팅되는 웹 스튜디오는 화면에 보이는 내용의 세션 리플레이도 기록합니다(입력란과 에이전트 대화는 마스킹됩니다).',
           'PromptQuorum은 이 앱을 테스트하지 않았습니다. 프로젝트는 새롭고(저장소는 2026년 7월 생성, 최신 릴리스 3.3.10은 2026년 12월 14일) 개발자의 비교 페이지도 거친 부분이 있을 수 있다고 안내합니다.',
         ],
         callouts: [
@@ -2813,7 +2813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랫폼': '[Linux / 모든 OS](https://github.com/HaD0Yun/CozyClay#readme)', '받는 방법': 'npx cozyclay 실행(Node.js 22.19+, Chromium)' },
           { '플랫폼': '[호스팅 웹 스튜디오](https://cozyclay.org/app/)', '받는 방법': '설치 없이 탭에서 스튜디오 열기' },
         ],
-        note: 'README는 Linux에서 npx 방식을 설명하며, 개발자의 설치 대화상자에는 Node.js와 npx를 쓰는 Linux 탭이 있습니다. Linux 설치 프로그램은 나와 있지 않습니다. 호스팅 웹 스튜디오는 개발자 사이트의 온라인 사본이며, 개인정보 페이지에 따르면 마스킹된 세션 리플레이를 기록합니다(개인정보 보호와 데이터 흐름 참조).',
+        note: 'README는 Linux에서 npx 방식을 설명하며, 개발자의 설치 대화상자에는 Node.js와 npx를 쓰는 Linux 탭이 있습니다. Linux 설치 프로그램은 나와 있지 않습니다. 호스팅 웹 스튜디오는 개발자 사이트의 온라인 사본이며, 개인정보 페이지에 따르면 화면에 보이는 내용의 세션 리플레이도 기록하며 입력란과 에이전트 대화는 마스킹됩니다(개인정보 보호와 데이터 흐름 참조).',
       },
       requirements: {
         id: 'requirements',
@@ -2856,9 +2856,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보 보호와 데이터 흐름',
         content: [
           '**CozyClay는 기본으로 개발자가 익명이라고 설명하는 사용 통계를 수집하고, 프로젝트 내용이나 프롬프트 텍스트는 수집하지 않는다고 밝히며, 통계를 끌 수 있게 합니다.**',
-          '개인정보 페이지(2026년 11월 18일 시행)에 따르면 웹사이트는 PostHog(US Cloud)와 Cloudflare Web Analytics를 사용하며 쿠키는 없고 Do-Not-Track을 존중합니다. 호스팅 웹 스튜디오(/app/)는 마스킹된 익명 세션 리플레이를 기록합니다. 3D 뷰포트를 낮은 프레임 속도로 샘플링한 화면이며, 입력란과 에이전트와의 대화는 마스킹되고 콘솔과 네트워크 내용은 기록하지 않습니다. 랜딩 페이지와 npm 패키지는 리플레이를 기록하지 않습니다. npm 패키지는 무작위 설치 식별자를 로컬 상태 파일에 저장하고 첫 실행, 세션 길이, 동작 횟수 같은 구간화된 이벤트를 전송합니다. 해당 페이지에 따르면 프롬프트 텍스트, 에셋 이름과 파일 이름, 프로젝트 내용, 로컬 경로는 수집하지 않으며, 에이전트에 보낸 프롬프트에 대해서는 길이 구간과 직전 프롬프트와의 유사도 등급만 기기를 떠납니다.',
+          '개인정보 페이지(2026년 11월 18일 시행)에 따르면 웹사이트는 PostHog(US Cloud)와 Cloudflare Web Analytics를 사용하며 쿠키는 없고 Do-Not-Track을 존중합니다. PostHog는 브라우저 localStorage에 무작위 가명 식별자를 보관하며 국가는 수집 시점의 GeoIP에서 가져옵니다. 호스팅 웹 스튜디오(/app/)는 익명 세션 리플레이를 기록합니다. 3D 뷰포트를 낮은 프레임 속도로 샘플링한 화면이며, 입력란과 에이전트와의 대화는 마스킹되고 콘솔과 네트워크 내용은 기록하지 않습니다. 랜딩 페이지와 npm 패키지는 리플레이를 기록하지 않습니다. npm 패키지는 무작위 설치 식별자를 로컬 상태 파일에 저장하고 첫 실행, 세션 길이, 동작 횟수 같은 구간화된 이벤트를 전송합니다. 해당 페이지에 따르면 프롬프트 텍스트, 에셋 이름과 파일 이름, 프로젝트 내용, 로컬 경로는 수집하지 않으며, 에이전트에 보낸 프롬프트에 대해서는 길이 구간과 직전 프롬프트와의 유사도 등급만 기기를 떠납니다.',
           'cclay telemetry off, 환경 변수 COZYCLAY_TELEMETRY=0, DO_NOT_TRACK=1 또는 스튜디오 상단 바의 토글로 수집을 거부할 수 있습니다. 개발자에 따르면 소스 체크아웃, 포크, 개발 서버, CI, 테스트는 아무것도 전송하지 않습니다.',
-          '에이전트와 모델 기능은 연결한 제공자의 약관에 따라 요청을 그 제공자에게 보냅니다. 개인정보 페이지는 웹사이트에 대해 PostHog(US Cloud)와 Cloudflare(Web Analytics)를, 호스팅 모션 데모에 대해 Google 로그인, Cloudflare R2 저장소, Cloudflare Turnstile을 명시합니다. 데모는 프롬프트와 생성 결과를 최대 30일 보관하며, 해당 페이지에 따르면 현재 일반에 공개되어 있지 않습니다. PromptQuorum은 개발자 페이지와 README에서 회사 이름, 주소, 준거법을 찾지 못했습니다(2026년 12월 23일에 읽음).',
+          '에이전트와 모델 기능은 연결한 제공자의 약관에 따라 요청을 그 제공자에게 보냅니다. 개인정보 페이지는 웹사이트에 대해 PostHog(US Cloud)와 Cloudflare(Web Analytics)를, 호스팅 모션 데모에 대해 Google 로그인, Cloudflare R2 저장소, Cloudflare Turnstile을 명시합니다. 데모는 Google 계정의 이메일 주소와 기본 프로필을 받으며 프롬프트와 생성 결과를 최대 30일 보관하며, 해당 페이지에 따르면 현재 일반에 공개되어 있지 않습니다. PromptQuorum은 개발자 페이지와 README에서 회사 이름, 주소, 준거법을 찾지 못했습니다(2026년 12월 23일에 읽음).',
         ],
       },
       whoShouldUse: {
@@ -2883,15 +2883,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '맞지 않음: 포토리얼 렌더링이나 조명 설계가 필요한 분. 개발자는 출력이 의도적으로 평면 클레이 패스라고 말합니다.',
           '맞지 않음: Safari나 Firefox 사용자. 개발자는 Chromium 브라우저만 지원한다고 말합니다.',
           '맞지 않음: 하나의 도구로 완성된 영상을 원하는 분. 최종 클립은 외부 AI 영상 모델이 렌더링하며 별도 비용이 듭니다.',
-          '맞지 않음: AGPL 라이선스 소프트웨어를 사용할 수 없는 조직. LICENSING.md에 따르면 네트워크로 제공하는 수정 버전은 소스를 제공해야 합니다.',
+          '맞지 않음: AGPL 라이선스 소프트웨어를 사용할 수 없는 조직. LICENSING.md에 따르면 네트워크로 제공하는 수정 버전은 소스를 제공해야 합니다. 이 라이선스 요약은 법률 자문이 아닙니다.',
           '확인하지 못함: 모션 품질, 충돌 검사, 내보내기 품질(3.3의 모션 작성 모델 포함). 변경 로그 자체가 모션 하나에 몇 분이 걸린다는 등 알려진 한계를 적고 있습니다. PromptQuorum은 앱을 실행하지 않았습니다.',
           '확인하지 못함: 어떤 영상 모델이 내보낸 샷을 잘 따르는지. 개발자 사이트는 Seedance 2.5 예시를 보여 주고 내보내기가 Seedance, Kling, Veo용으로 설계되었다고 말하지만, 독립적인 테스트는 찾지 못했습니다.',
           '확인하지 못함: 설치 프로그램이 실행하는 버전. Windows 릴리스 노트는 설치 프로그램이 항상 최신 CozyClay를 시작한다고 적고 있습니다.',
-          '확인하지 못함: 프로젝트 뒤의 회사나 국가. PromptQuorum은 개발자의 홈, Studio, 개인정보, 비교, 가이드 페이지와 README, LICENSING.md, CLA.md에서 회사 이름, 주소, 준거법을 찾지 못했습니다(2026년 12월 23일에 읽음). README에는 "Made by Doyun Ha"라고 적혀 있습니다.',
+          '확인하지 못함: 프로젝트 뒤의 회사나 국가. PromptQuorum은 개발자의 홈, Studio, 개인정보, 비교 페이지와 [greybox-to-video](https://cozyclay.org/greybox-to-video/), [seedance-camera-control](https://cozyclay.org/seedance-camera-control/), [ai-video-canvas](https://cozyclay.org/ai-video-canvas/) 페이지, README, LICENSING.md, CLA.md에서 회사 이름, 주소, 준거법을 찾지 못했습니다(2026년 12월 23일에 읽음). README에는 "Made by Doyun Ha"라고 적혀 있습니다.',
           '확인하지 못함: 독립적인 리뷰나 사용자 수. PromptQuorum이 읽은 제3자 페이지([Stork](https://www.stork.ai/ko/cozyclay-3-0), [MindStudio](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/), [ai-tldr.dev](https://ai-tldr.dev/tools/cozyclay/)의 README 사본)는 릴리스 3.3.0 이전이거나 개발자 자료를 되풀이하므로 현재 버전의 독립적인 테스트로 보지 않았고, 개발자 본인의 비교 페이지도 독립적인 출처로 보지 않았습니다.',
           '확인하지 못함: 안정성. 저장소는 2026년 7월에 생성되었고, 개발자 페이지는 거친 부분과 빠르게 바뀌는 변경 로그를 예상하라고 안내합니다.',
-          '확인하지 못함: 영상 모델에서 움직임이 얼마나 뻣뻣해 보이는지. [Stork 블로그 글](https://www.stork.ai/blog/ko/the-free-ai-previz-tool-that-fixes-shot-chaos)은 뻣뻣한 3D 프록시 애니메이션을 영상 모델에 넣으면 뻣뻣하고 로봇 같은 움직임이 나올 수 있다고 경고하며, README는 3.3의 참조 내보내기가 그 때문에 인형을 숨긴다고 설명합니다. PromptQuorum은 두 주장 모두 테스트하지 않았습니다.',
-          '참고: 기여자는 CLA에 서명하며, LICENSING.md와 CLA.md에 따르면 이를 통해 메인테이너가 추가 라이선스 조건을 제공할 수 있습니다. 코드는 계속 AGPL로 공개됩니다.',
+          '확인하지 못함: 영상 모델에서 움직임이 얼마나 뻣뻣해 보이는지. [Stork 블로그 글](https://www.stork.ai/blog/ko/the-free-ai-previz-tool-that-fixes-shot-chaos)(2026년 10월, 3.3.0 이전)은 뻣뻣한 3D 프록시 애니메이션을 영상 모델에 넣으면 뻣뻣하고 로봇 같은 움직임이 나올 수 있다고 경고하며, README는 3.3의 참조 내보내기가 그 때문에 인형을 숨긴다고 설명합니다. PromptQuorum은 두 주장 모두 테스트하지 않았습니다.',
+          '참고: 기여자는 CLA에 서명하며, CLA.md에 따르면 메인테이너는 기여물을 독점 조건을 포함한 다른 조건으로도 라이선스할 수 있습니다. CLA.md와 LICENSING.md에 따르면 프로젝트가 유지되는 동안 공개 소스는 오픈소스 라이선스로 계속 제공됩니다.',
         ],
       },
       vsAlternatives: {
@@ -2903,7 +2903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['도구', '출처에 기재된 내용'],
         rows: [
-          { '도구': 'CozyClay', '출처에 기재된 내용': '무료, AGPL-3.0, 브라우저, 영상 모델용 내보내기' },
+          { '도구': 'CozyClay', '출처에 기재된 내용': '무료(AGPL-3.0 조건), 브라우저, 영상 모델용 내보내기' },
           { '도구': 'Blender', '출처에 기재된 내용': '무료, GPL, 데스크톱, 클레이 패스를 수동 렌더링' },
           { '도구': 'Unreal Engine', '출처에 기재된 내용': '프리비즈는 무료, 소스 공개, 설치 용량 큼' },
           { '도구': 'Previs Pro', '출처에 기재된 내용': '유료, iPad·iPhone·Mac 앱' },
@@ -2919,7 +2919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'CozyClay는 무료입니까?',
-            a: '예, Studio는 무료입니다. CozyClay Studio는 AGPL-3.0-or-later 무료 오픈소스이며 개발자 홈페이지도 무료 오픈소스로 소개하고, PromptQuorum은 개발자 페이지에서 Studio의 유료 요금제를 찾지 못했습니다. 샷을 넘기는 AI 영상 모델은 별개이며 생성마다 요금이 부과될 수 있고, 에이전트 패널에는 모델 제공자의 계정이나 키가 필요하며, CozyClay Desktop은 별도 제품입니다.',
+            a: '예, Studio는 AGPL 조건에 따라 무료로 사용하고 직접 호스팅할 수 있습니다(라이선스 답변 참조). CozyClay Studio는 AGPL-3.0-or-later 무료 오픈소스이며 개발자 홈페이지도 무료 오픈소스로 소개하고, PromptQuorum은 개발자 페이지에서 Studio의 유료 요금제를 찾지 못했습니다. 샷을 넘기는 AI 영상 모델은 별개이며 생성마다 요금이 부과될 수 있고, 에이전트 패널에는 모델 제공자의 계정이나 키가 필요하며, CozyClay Desktop은 별도 제품입니다.',
           },
           {
             q: 'CozyClay가 영상을 직접 생성합니까?',
@@ -2935,7 +2935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'CozyClay는 어떤 데이터를 수집합니까?',
-            a: '기본으로 PostHog를 통해 무작위 설치 식별자와 함께 개발자가 익명이라고 설명하는 구간화된 사용 통계를 수집하며, 프롬프트 텍스트, 파일 이름, 프로젝트 내용은 수집하지 않는다고 밝힙니다. 호스팅 웹 스튜디오는 마스킹된 세션 리플레이도 기록합니다. npm 패키지의 통계는 cclay telemetry off 또는 DO_NOT_TRACK=1로 끌 수 있습니다.',
+            a: '기본으로 PostHog를 통해 무작위 설치 식별자와 함께 개발자가 익명이라고 설명하는 구간화된 사용 통계를 수집하며, 프롬프트 텍스트, 파일 이름, 프로젝트 내용은 수집하지 않는다고 밝힙니다. 호스팅 웹 스튜디오는 화면에 보이는 내용의 세션 리플레이도 기록합니다(입력란과 에이전트 대화는 마스킹됩니다). npm 패키지의 통계는 cclay telemetry off 또는 DO_NOT_TRACK=1로 끌 수 있습니다.',
           },
           {
             q: 'CozyClay는 어떤 브라우저를 지원합니까?',
@@ -2955,7 +2955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'CozyClay는 어떤 라이선스를 사용합니까?',
-            a: 'LICENSING.md에 따르면 AGPL-3.0-or-later입니다. 네트워크로 제공되는 수정본은 소스 코드를 공개해야 하므로, 조직에서 AGPL 소프트웨어를 제한한다면 법무팀에 문의하십시오. 기여자는 메인테이너가 추가 라이선스 조건을 제공할 수 있게 하는 CLA에 서명합니다.',
+            a: 'LICENSING.md에 따르면 AGPL-3.0-or-later입니다. 네트워크로 제공되는 수정본은 소스 코드를 공개해야 하므로, 조직에서 AGPL 소프트웨어를 제한한다면 법무팀에 문의하십시오. 기여자는 메인테이너가 추가 라이선스 조건을 제공할 수 있게 하는 CLA에 서명합니다. 이 라이선스 요약은 법률 자문이 아닙니다.',
           },
           {
             q: 'PromptQuorum은 CozyClay를 직접 사용해 보았습니까?',
@@ -2989,7 +2989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**AI 영상 모델을 쓰면서 생성에 비용을 내기 전에 연출과 카메라를 확정하고 싶다면 CozyClay는 살펴볼 만합니다.**',
           '무료 도구치고 자료상 많은 것을 갖추고 있습니다. 3D 스테이지, 한 문장을 움직임으로 만드는 에이전트, 샷과 카메라 레일, AI 영상 참조 내보내기, 에이전트 패널, MCP 서버, macOS와 Windows 설치 프로그램입니다. 개발은 활발하여 2026년 12월 14일에 릴리스 3.3.10, 2026년 12월 22일에 커밋이 있었습니다.',
-          '절충점도 분명합니다. 개발자에 따르면 프로젝트가 새롭고, Chromium 브라우저에서만 실행되며, 출력은 의도적으로 평면 클레이 스타일입니다. 최종 결과는 외부 영상 모델에도 의존합니다. 개발자가 익명이라고 설명하는 통계는 기본으로 켜져 있고, 호스팅 웹 스튜디오는 마스킹된 세션 리플레이를 기록하며, PromptQuorum은 그 뒤의 회사나 국가를 찾지 못했습니다. PromptQuorum은 앱을 테스트하지 않았으므로, 작은 장면으로 먼저 시도하고 영상 모델에서 내보내기 결과를 확인한 뒤에 의존하시기 바랍니다.',
+          '절충점도 분명합니다. 개발자에 따르면 프로젝트가 새롭고, Chromium 브라우저에서만 실행되며, 출력은 의도적으로 평면 클레이 스타일입니다. 최종 결과는 외부 영상 모델에도 의존합니다. 개발자가 익명이라고 설명하는 통계는 기본으로 켜져 있고, 호스팅 웹 스튜디오는 화면에 보이는 내용의 세션 리플레이도 기록하고(입력란과 에이전트 대화는 마스킹됩니다), PromptQuorum은 개발자 페이지에서 회사 이름, 주소, 국가를 찾지 못했습니다. PromptQuorum은 앱을 테스트하지 않았으므로, 작은 장면으로 먼저 시도하고 영상 모델에서 내보내기 결과를 확인한 뒤에 의존하시기 바랍니다.',
         ],
       },
       sources: {
@@ -3012,7 +3012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[CozyClay.dmg macos-1.0.3](https://github.com/HaD0Yun/cozyclay-releases/releases/tag/macos-1.0.3) — CozyClay.dmg, 2026년 12월 23일에 읽음.',
           '[npm 패키지](https://www.npmjs.com/package/cozyclay) — 최신 게시 버전, 2026년 12월 23일에 읽음.',
           '[Stork: CozyClay 3.0](https://www.stork.ai/ko/cozyclay-3-0) — 제3자 제품 페이지, 2026년 12월 23일에 읽음. 독립적인 테스트로 보지 않음.',
-          '[Stork 블로그: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/ko/the-free-ai-previz-tool-that-fixes-shot-chaos) — 뻣뻣한 프록시 모션에 관한 제3자 글, 2026년 12월 23일에 읽음.',
+          '[Stork 블로그: The Free AI Previz Tool That Fixes Shot Chaos](https://www.stork.ai/blog/ko/the-free-ai-previz-tool-that-fixes-shot-chaos) — 뻣뻣한 프록시 모션에 관한 제3자 글(2026년 10월, 3.3.0 이전), 2026년 12월 23일에 읽음.',
           '[MindStudio: CozyClay, 무료 3D 프리비즈 도구](https://www.mindstudio.ai/blog/cozy-clay-free-3d-previz-tool/) — 2026년 10월의 제3자 글, 2026년 12월 23일에 읽음.',
         ],
       },
