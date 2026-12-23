@@ -403,7 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Stirling PDF im Überblick: Open-Core-PDF-Toolkit für Desktop und Self-Hosting",
     "seoTitle": "Stirling PDF auf Deutsch: Überblick, Preise, Datenschutz",
     "intro": "Stirling PDF ist ein PDF-Toolkit, das als Desktop-App, im Browser über die Cloud des Herstellers, auf einem selbst gehosteten Server oder als API läuft. Dieser Überblick fasst zusammen, was der Hersteller und öffentliche Quellen sagen. PromptQuorum hat die App nicht getestet.",
-    "metaDescription": "Überblick über Stirling PDF, einen Open-Core-PDF-Editor für Desktop, Browser oder Self-Hosting: Tarife, Lizenzgrenzen, Installation, Datenschutz.",
+    "metaDescription": "Überblick über Stirling PDF (StirlingPDF), den Open-Core-PDF-Editor für Desktop, Browser oder Server: Tarife, Lizenzgrenzen, Installation, Datenschutz.",
     "audience": "Privatpersonen, die einen lokalen PDF-Editor suchen, sowie IT- und Entwicklerteams, die selbst gehostete PDF-Automatisierung und API-Verarbeitung benötigen.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Beginner",
