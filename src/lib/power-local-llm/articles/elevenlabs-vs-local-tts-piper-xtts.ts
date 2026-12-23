@@ -20,14 +20,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'ElevenLabs vs local TTS',
     targetKeywords: ['ElevenLabs vs Piper', 'local TTS', 'Piper TTS', 'XTTS v2', 'text-to-speech cloud vs local', 'free TTS', 'voice cloning', 'offline speech synthesis', 'ElevenLabs local alternative', 'Piper TTS alternative'],
     twitterDescription: 'ElevenLabs lists on-premise and on-device as early access (read 23 December 2026). Piper (CPU, GPL-3.0) and XTTS v2 (cloning, non-commercial) run locally.',
-    leadAnswerBlock: '**ElevenLabs is the easiest choice: managed cloud with a free 10,000-credit tier; it lists on-premise and on-device versions as early access.** Piper is the free, CPU-friendly local option; XTTS v2 adds local cloning but needs a GPU and has had no model update since 2023.',
+    leadAnswerBlock: '**For most creators, ElevenLabs is likely the easiest start: managed cloud, free 10,000-credit tier; it lists on-premise and on-device as early access.** Piper is the free, CPU-friendly local option; XTTS v2 adds local cloning but needs a GPU and has had no model update since 2023.',
     quickAnswerTop: {
       en: {
         question: 'Should I use ElevenLabs or local TTS?',
-        answer: 'ElevenLabs is a managed cloud platform — fast, polished, and hands-off, with a free tier and pay-as-you-go API pricing. Local TTS (Piper, XTTS v2) gives you offline control but requires setup, hardware, and operations responsibility. Best overall: ElevenLabs. Best for offline/embedded devices: Piper. Best for local voice cloning: XTTS v2.',
+        answer: 'ElevenLabs is a managed cloud platform — fast, polished, and hands-off, with a free tier and pay-as-you-go API pricing. Local TTS (Piper, XTTS v2) gives you offline control but requires setup, hardware, and operations responsibility. Easiest start for most creators: ElevenLabs. Best for offline/embedded devices: Piper. Best for local voice cloning: XTTS v2.',
         bullets: [
-          'Read on 23 December 2026: ElevenLabs released Eleven v4 (90+ languages) on 28 September 2026. Piper is maintained at OHF-Voice/piper1-gpl (GPL-3.0; latest release v1.9.2, 15 December 2026; its README says the Open Home Foundation is looking for maintainers), while the original rhasspy/piper repository is archived. XTTS v2 has had no model update since December 2023; its weights stay under the non-commercial CPML licence, and the community toolkit fork idiap/coqui-ai-TTS is still updated (v0.29.0, 17 December 2026). XTTS v2 supports 17 languages.',
-          'ElevenLabs lists On-Premise and On-Device deployment as Early Access through a contact form, and VPC deployment on AWS SageMaker or GCP Vertex as available (ElevenLabs blog, 9 April 2026; deployment pages read on 23 December 2026). PromptQuorum found no download or installer for either on [elevenlabs.io/pricing](https://elevenlabs.io/pricing) on 23 December 2026.',
+          'Read on 23 December 2026: ElevenLabs released Eleven v4 (90+ languages) on 28 September 2026 (ElevenLabs X post). Piper is maintained at OHF-Voice/piper1-gpl (GPL-3.0; latest release v1.9.2, 15 December 2026; its README says the Open Home Foundation is looking for maintainers), while the original rhasspy/piper repository is archived. XTTS v2 has had no model update since December 2023; its weights stay under the non-commercial CPML licence, and the community toolkit fork idiap/coqui-ai-TTS is still updated (v0.29.0, 17 December 2026). XTTS v2 supports 17 languages.',
+          'ElevenLabs lists On-Premise and On-Device deployment as Early Access through a contact/waitlist link, and VPC deployment on AWS SageMaker or GCP Vertex as available (ElevenLabs blog, 9 April 2026; deployment pages read on 23 December 2026). PromptQuorum found no download or installer for either on [elevenlabs.io/pricing](https://elevenlabs.io/pricing) on 23 December 2026.',
           'ElevenLabs plans ([elevenlabs.io/pricing](https://elevenlabs.io/pricing), read on 23 December 2026; USD, excluding taxes): Free tier (10,000 credits/month), Starter $6/month (30k credits), Creator $22/month (121k credits), Pro $99/month (600k credits), Scale $299/month, Business $990/month. Also offers pay-as-you-go API credits with no subscription.',
           'ElevenLabs cut self-serve API pricing by up to 55% in May 2026 and introduced pay-as-you-go for developers who don\'t want a monthly plan.',
           'Piper: free, GPL-3.0-licensed engine (voices licensed separately), CPU-friendly, works offline once installed. Individual voice/model licenses can still differ.',
@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/elevenlabs-vs-local-tts-hero-en.webp',
     toc: [
       { label: 'Quick Answer', anchor: 'quick-answer' },
-      { label: 'Our Verdict', anchor: 'short-answer' },
+      { label: 'Verdict', anchor: 'short-answer' },
       { label: 'Key Takeaways', anchor: 'tldr' },
       { label: 'Recommended Path for Most', anchor: 'recommended-path' },
       { label: 'At a Glance', anchor: 'at-a-glance' },
@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         isTldr: true,
         items: [
-          'ElevenLabs is a paid cloud service: free 10,000 credits per month, paid plans from $6/month; it lists on-premise and on-device deployment as Early Access via a contact form (read 23 December 2026).',
+          'ElevenLabs is a paid cloud service: free 10,000 credits per month, paid plans from $6/month; it lists on-premise and on-device deployment as Early Access via a contact/waitlist link (read 23 December 2026).',
           'Piper is free, GPL-3.0-licensed, CPU-friendly and works offline; it is maintained at OHF-Voice/piper1-gpl (v1.9.2).',
           'XTTS v2 clones a voice locally in 17 languages under a non-commercial licence, needs a GPU and has had no model update since December 2023.',
           'Start with ElevenLabs\' free tier; choose Piper for offline or CPU-only needs, and XTTS v2 only if you need local cloning and the licence fits.'
@@ -103,18 +103,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'XTTS v2 has had no model update since December 2023 (its Hugging Face repository was last changed on 11 December 2023). On 3 February 2024 a maintainer of the original coqui-ai/TTS repository wrote "I don\'t plan to continue maintaining the code atm" ([GitHub issue 3488](https://github.com/coqui-ai/TTS/issues/3488)). The weights remain under the non-commercial CPML licence, so the project may be unmaintained — check before relying on it. The community toolkit fork idiap/coqui-ai-TTS is still updated (v0.29.0, 17 December 2026).'
+            text: 'XTTS v2 has had no model update since December 2023 (its Hugging Face repository was last changed on 11 December 2023). On 3 February 2024 a maintainer of the original coqui-ai/TTS repository wrote "I don\'t plan to continue maintaining the code atm. things might change in the future." ([GitHub issue 3488](https://github.com/coqui-ai/TTS/issues/3488)). The weights remain under the non-commercial CPML licence, so the project may be unmaintained — check before relying on it. The community toolkit fork idiap/coqui-ai-TTS is still updated (v0.29.0, 17 December 2026).'
           }
         ]
       },
       intro: {
         id: 'quick-answer',
-        content: 'ElevenLabs is a hosted voice platform. Its current plans bundle text-to-speech with other voice and media features; credits are shared across products. Its free tier lists 10,000 credits per month, while paid plans add commercial-license access and higher allowances. ElevenLabs lists on-premise and on-device deployment as Early Access via a contact form and VPC deployment as available (ElevenLabs blog, 9 April 2026; pages read on 23 December 2026). Check the live pricing page before relying on any amount because features, credits, and pricing can change.\n\nPiper is an open-source local TTS engine. The actively maintained Piper repository (OHF-Voice/piper1-gpl) is GPL-3.0 licensed; an earlier version of the project was MIT-licensed before that repository was archived, so don\'t assume MIT from older sources. Individual voice datasets/checkpoints carry their own licenses and intended use, which can differ from the engine license and from each other. Treat the engine license and the selected voice/model license as separate questions, and confirm both against the current repository before commercial use.\n\nXTTS v2 and other local cloning-capable stacks can give you greater local control, but often require more setup, heavier hardware, and more careful review of model, voice, and commercial-use terms.\n\nThe right decision is therefore not "which voice is best?" It is: **Do you want a production service that abstracts away the infrastructure, or a local speech system that you operate and control?**\n\nPrices in this guide were read on [elevenlabs.io/pricing](https://elevenlabs.io/pricing) on 23 December 2026 — confirm current figures there before deciding, since providers change plans and credit allowances without notice.'
+        content: 'ElevenLabs is a hosted voice platform. Its current plans bundle text-to-speech with other voice and media features; credits are shared across products. Its free tier lists 10,000 credits per month, while paid plans add commercial-license access and higher allowances. ElevenLabs lists on-premise and on-device deployment as Early Access via a contact/waitlist link and VPC deployment as available (ElevenLabs blog, 9 April 2026; pages read on 23 December 2026). Check the live pricing page before relying on any amount because features, credits, and pricing can change.\n\nPiper is an open-source local TTS engine. The actively maintained Piper repository (OHF-Voice/piper1-gpl) is GPL-3.0 licensed; an earlier version of the project was MIT-licensed before that repository was archived, so don\'t assume MIT from older sources. Individual voice datasets/checkpoints carry their own licenses and intended use, which can differ from the engine license and from each other. Treat the engine license and the selected voice/model license as separate questions, and confirm both against the current repository before commercial use.\n\nXTTS v2 and other local cloning-capable stacks can give you greater local control, but often require more setup, heavier hardware, and more careful review of model, voice, and commercial-use terms.\n\nThe right decision is therefore not "which voice is best?" It is: **Do you want a production service that abstracts away the infrastructure, or a local speech system that you operate and control?**\n\nPrices in this guide were read on [elevenlabs.io/pricing](https://elevenlabs.io/pricing) on 23 December 2026 — confirm current figures there before deciding, since providers change plans and credit allowances without notice.'
       },
       shortAnswer: {
         id: 'short-answer',
-        title: 'Our Verdict',
-        content: '🏆 **Best overall:** ElevenLabs — the easiest path to a polished, professional voice with no local setup.\n💰 **Best free/local TTS:** Piper — free, GPL-3.0-licensed, CPU-friendly, and offline-capable.\n🔒 **Best for local voice cloning:** XTTS v2 — clones a voice from a short reference clip on hardware you control.\n⚡ **Best for getting a voiceover today:** ElevenLabs.\n🖥️ **Best for Raspberry Pi / CPU-only:** Piper.\n🧑‍💻 **Best for developers who want maximum local control:** XTTS v2.\n\nFor most creators and businesses, start with ElevenLabs. For offline, privacy-sensitive, or embedded applications, look at Piper. For local voice cloning, investigate XTTS v2 and comparable local models.',
+        title: 'Verdict',
+        content: '🏆 **Easiest start for most creators:** ElevenLabs — the easiest path to a polished, professional voice with no local setup.\n💰 **Best free/local TTS:** Piper — free, GPL-3.0-licensed, CPU-friendly, and offline-capable.\n🔒 **Best for local voice cloning:** XTTS v2 — clones a voice from a short reference clip on hardware you control.\n⚡ **Best for getting a voiceover today:** ElevenLabs.\n🖥️ **Best for Raspberry Pi / CPU-only:** Piper.\n🧑‍💻 **Best for developers who want maximum local control:** XTTS v2.\n\nFor most creators and businesses, start with ElevenLabs. For offline, privacy-sensitive, or embedded applications, look at Piper. For local voice cloning, investigate XTTS v2 and comparable local models.',
         decisionBlock: {
           title: 'Choose your TTS approach',
           cloudIf: [
@@ -320,7 +320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Local TTS trades recurring service spend for upfront setup and ongoing responsibility. That is a great trade when you need control; it is usually a poor trade if you only need a polished voiceover before a publishing deadline.'
           }
         ],
-        blockquote: '**Want full offline control for a voice assistant or embedded product?** Piper is the most accessible local TTS engine for beginners. For voice cloning, Coqui TTS and XTTS v2 offer privacy-first alternatives. [Explore Piper →](https://github.com/OHF-Voice/piper1-gpl)'
+        blockquote: '**Want full offline control for a voice assistant or embedded product?** Piper is a beginner-friendly local TTS engine. For voice cloning, Coqui TTS and XTTS v2 offer alternatives that can run fully on your own hardware. [Explore Piper →](https://github.com/OHF-Voice/piper1-gpl)'
       },
       comparisonTable: {
         id: 'comparison-table',
@@ -389,13 +389,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Dimension: 'CPU-only operation',
-            ElevenLabs: 'Not applicable (cloud-hosted)',
+            ElevenLabs: 'Cloud-hosted; On-Device is enterprise Early Access',
             Piper: 'Excellent — designed for CPU-only use',
             'XTTS v2 or Similar Local Cloning Stack': 'Possible but slow; GPU usually recommended'
           },
           {
             Dimension: 'Raspberry Pi',
-            ElevenLabs: 'Not applicable (cloud-hosted)',
+            ElevenLabs: 'Cloud-hosted; On-Device is enterprise Early Access',
             Piper: 'Excellent — a common deployment target',
             'XTTS v2 or Similar Local Cloning Stack': 'Not practical — GPU-class compute is normally required'
           },
@@ -440,7 +440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '': 'Role', 'Piper': 'Lightweight local TTS engine', 'XTTS v2': 'Local voice-cloning engine' },
           { '': 'Hardware', 'Piper': 'CPU, including Raspberry Pi', 'XTTS v2': 'GPU preferable, substantially heavier' },
           { '': 'Speed', 'Piper': 'Fast', 'XTTS v2': 'Slower, quality- and cloning-focused' },
-          { '': 'Voice cloning', 'Piper': 'No', 'XTTS v2': 'Yes, from a short reference clip' },
+          { '': 'Voice cloning', 'Piper': 'Not built in (see FAQ)', 'XTTS v2': 'Yes, from a short reference clip' },
           { '': 'Multilingual', 'Piper': 'Many community voice packages', 'XTTS v2': '17 languages, with cross-language cloning' },
           { '': 'Complexity', 'Piper': 'Low — a lightweight assistant build', 'XTTS v2': 'Higher — more setup and licensing review' },
         ],
@@ -518,7 +518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Can you run the software or model commercially?** The engine license is not always the whole answer. Check the model/checkpoint and voice-data license too. Piper\'s licensing page says the project grants no license over voice models and that the lessac base voice\'s corpus is licensed for "research and exploration of speech technologies"; many voices are fine-tuned from it, and Piper\'s commercial-use page lists the voices whose whole training chain allows commercial use (read on 23 December 2026).',
           '**Can you use a specific voice?** A downloaded voice, synthetic voice, or cloned voice can have separate rights, consent, contract, and impersonation considerations.',
-          '**Where does data go?** A local stack can keep inference inside your chosen environment if configured that way. A cloud platform processes requests according to its current terms, architecture, and account settings. Confirm the details that apply to your account and use case. ElevenLabs documents data residency in the EU, India and Singapore for Enterprise customers and an optional Zero Retention Mode for eligible API products (ElevenLabs docs, read on 23 December 2026).'
+          '**Where does data go?** A local stack can keep inference inside your chosen environment if configured that way. A cloud platform processes requests according to its current terms, architecture, and account settings. Confirm the details that apply to your account and use case. ElevenLabs documents data residency in the EU, India and Singapore for Enterprise customers and an optional Zero Retention Mode (availability varies; see ElevenLabs docs, read on 23 December 2026).'
         ],
         callouts: [
           {
@@ -561,7 +561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'You need offline operation without an enterprise contract (on-device and on-premise deployment are listed as Early Access).',
           'Your data cannot leave your own infrastructure (VPC deployment runs in your own cloud account; on-premise is listed as Early Access).',
-          'You\'re deploying on Raspberry Pi or other embedded hardware.',
+          'You\'re deploying on embedded hardware and do not qualify for enterprise On-Device Early Access.',
           'You need extremely high-volume local inference where per-request cloud pricing becomes uneconomical.',
           'You want complete control over the inference stack, not just the output.'
         ]
@@ -654,7 +654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can Piper clone voices?',
-            a: 'No. Piper is a lightweight local TTS engine built for speed and low resource use, not voice cloning. If you need cloning, XTTS v2 or a similar cloning-capable stack is the right tool.'
+            a: 'Not as a built-in feature. Piper\'s README and docs (read on 23 December 2026) describe a TTS engine and training of new voices, not cloning from a short reference clip; the README lists a third-party engine that adds OpenVoice V2 cloning on top of Piper. For cloning from a short clip, XTTS v2 documents this directly.'
           },
           {
             q: 'Can XTTS v2 clone a voice?',
@@ -662,7 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can XTTS v2 be used commercially?',
-            a: 'Not for revenue-generating use, under the licence text published with the weights. The Coqui Public Model License 1.0.0 shipped with XTTS v2 lists non-commercial uses (personal use, testing or evaluation by commercial entities, non-commercial research, charitable use) and says that "use for revenue-generating activity" is not a non-commercial purpose (licence text on Hugging Face, read on 23 December 2026). PromptQuorum found no commercial licence offer on [coqui.ai](https://coqui.ai), whose domain showed an expired-registration notice on 23 December 2026. This is not legal advice; check the checkpoint, the voice data and consent separately.'
+            a: 'Not for revenue-generating use, under the licence text published with the weights. The Coqui Public Model License 1.0.0 shipped with XTTS v2 lists non-commercial uses (personal use, testing or evaluation by commercial entities, non-commercial research, charitable use) "only so far as you do not receive any direct or indirect payment" and says that "use for revenue-generating activity" is not a non-commercial purpose (licence text on Hugging Face, read on 23 December 2026). PromptQuorum found no commercial licence offer on [coqui.ai](https://coqui.ai), whose domain showed an expired-registration notice on 23 December 2026 (this may change). This is not legal advice; check the checkpoint, the voice data and consent separately.'
           },
           {
             q: 'Does Piper work without a GPU?',
@@ -678,19 +678,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is there a local version of ElevenLabs (local Eleven Labs model)?',
-            a: 'Only as enterprise early access. ElevenLabs lists On-Premise deployment (own servers with GPUs, aimed at governments, public sector and regulated enterprises) and On-Device deployment (offline voice for vehicles, robots, wearables and consumer devices) as Early Access, requested through a contact form; VPC deployment on AWS SageMaker or GCP Vertex is described as available (ElevenLabs blog, 9 April 2026; deployment pages read on 23 December 2026). The blog expected initial releases in the first half of 2026, and PromptQuorum found no public download or installer on the pricing page. For a model you can download and run yourself, the closest options are Piper (free, GPL-3.0, CPU-friendly, works offline) and XTTS v2 (local voice cloning from a short clip, non-commercial CPML licence, GPU recommended). Neither is an ElevenLabs model, and neither offers its curated voice library or managed service.'
+            a: 'ElevenLabs lists enterprise options: On-Premise and On-Device deployment as Early Access, requested through a contact/waitlist link, and VPC deployment on AWS SageMaker or GCP Vertex as available ElevenLabs lists On-Premise deployment (own servers with GPUs, aimed at governments, public sector and regulated enterprises) and On-Device deployment (offline voice for vehicles, robots, wearables and consumer devices) as Early Access, requested through a contact/waitlist link; VPC deployment on AWS SageMaker or GCP Vertex is described as available (ElevenLabs blog, 9 April 2026; deployment pages read on 23 December 2026). The blog expected initial releases in the first half of 2026, and PromptQuorum found no public download or installer on the pricing page. For a model you can download and run yourself, the closest options are Piper (free, GPL-3.0, CPU-friendly, works offline) and XTTS v2 (local voice cloning from a short clip, non-commercial CPML licence, GPU recommended). Neither is an ElevenLabs model, and neither offers its curated voice library or managed service.'
           },
           {
             q: 'What is a good Piper alternative?',
-            a: 'It depends on what Piper lacks for you. For voice cloning: XTTS v2 (17 languages, non-commercial licence, GPU recommended). For a small free model with 54 fixed voices in 8 languages under a permissive Apache 2.0 licence: Kokoro-82M, although its official repository\'s last push was on 6 August 2025 (GitHub, read on 23 December 2026). For a managed service with cloning and 90+ languages: ElevenLabs. Chatterbox is MIT-licensed, but its repository states "Chatterbox is retired research and is no longer maintained".'
+            a: 'It depends on what Piper lacks for you. For voice cloning: XTTS v2 (17 languages, non-commercial licence, GPU recommended). For a small free model with 54 fixed voices in 8 languages under a permissive Apache 2.0 licence: Kokoro-82M, although its official repository\'s last push was on 6 August 2025 (GitHub, read on 23 December 2026). For a managed service with cloning and 90+ languages: ElevenLabs. Chatterbox is MIT-licensed, but its README states, in a note dated August 2026, "Chatterbox is retired research and is no longer maintained."'
           },
           {
             q: 'Which local TTS has German, Japanese or Korean voices?',
-            a: 'Read on 23 December 2026: Piper\'s voice list names German (de_DE, including the CC0-licensed Thorsten voice), Japanese (ja_JP; the voice needs Piper 1.7.0 or later) and one Korean voice (ko_KR, kss) whose model card names a CC BY-NC-SA 4.0 dataset licence, so check it before commercial use. XTTS v2 lists 17 languages, including German, Japanese and Korean. Kokoro-82M\'s voice list has no German or Korean voices.'
+            a: 'Read on 23 December 2026: Piper\'s voice list names German (de_DE, including the CC0-licensed Thorsten voice), Japanese (ja_JP: hi_fi_captain with a CC BY-NC-SA 4.0 dataset licence, so check it before commercial use, and kokoro with CC0; both need Piper 1.7.0 or later) and one Korean voice (ko_KR, kss) whose model card names a CC BY-NC-SA 4.0 dataset licence, so check it before commercial use. XTTS v2 lists 17 languages, including German, Japanese and Korean. Kokoro-82M\'s voice list has Japanese voices but no German or Korean voices.'
           },
           {
             q: 'Is Piper fast enough for a real-time voice agent?',
-            a: 'Latency depends on hardware, voice and streaming setup, so test your own. For reference, Picovoice, which sells a competing on-device engine, reports 1,720 ms first-token-to-speech for Piper and 335 ms for ElevenLabs streaming in its own benchmark (blog dated 14 July 2026, revised on 18 August 2026); PromptQuorum did not reproduce these figures.'
+            a: 'Latency depends on hardware, voice and streaming setup, so test your own. For reference, Picovoice, which sells a competing on-device engine, reports 1,720 ms first-token-to-speech for Piper and 335 ms for ElevenLabs streaming in its own benchmark (blog dated 14 July 2026, revised on 18 August 2026); PromptQuorum did not reproduce these figures. Picovoice\'s ElevenLabs figure is for the cloud "ElevenLabs Streaming" with no model named, and its Piper figure is an on-device run on unspecified hardware, so the two are not like-for-like.'
           }
         ]
       },
@@ -728,11 +728,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Current plan, credit, and usage information; verify live terms before purchase.'
           },
           {
-            url: 'https://elevenlabs.io/affiliates',
-            title: 'ElevenLabs Affiliate Program',
-            description: 'Official affiliate-program information.'
-          },
-          {
             url: 'https://elevenlabs.io/blog/weve-lowered-api-agents-pricing-and-introduced-pay-as-you-go',
             title: 'ElevenLabs: Lowered API & Agents Pricing, Introduced Pay-As-You-Go',
             description: 'Official announcement of the May 2026 API price cuts (up to 55% on Text to Speech) and the new pay-as-you-go option.'
@@ -745,7 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://elevenlabs.io/on-prem-deployments',
             title: 'ElevenLabs On-Premise Deployments',
-            description: 'Early Access page with contact form; read on 23 December 2026.'
+            description: 'Early Access page with contact/waitlist link; read on 23 December 2026.'
           },
           {
             url: 'https://elevenlabs.io/docs/overview/administration/data-residency',
@@ -987,7 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Can Piper clone voices?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'No. Piper is a lightweight local TTS engine built for speed and low resource use, not voice cloning. If you need cloning, XTTS v2 or a similar cloning-capable stack is the right tool.'
+            'text': 'Not as a built-in feature. Piper\'s README and docs (read on 23 December 2026) describe a TTS engine and training of new voices, not cloning from a short reference clip; the README lists a third-party engine that adds OpenVoice V2 cloning on top of Piper. For cloning from a short clip, XTTS v2 documents this directly.'
           }
         },
         {
@@ -1003,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Can XTTS v2 be used commercially?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Not for revenue-generating use, under the licence text published with the weights. The Coqui Public Model License 1.0.0 shipped with XTTS v2 lists non-commercial uses (personal use, testing or evaluation by commercial entities, non-commercial research, charitable use) and says that "use for revenue-generating activity" is not a non-commercial purpose (licence text on Hugging Face, read on 23 December 2026). PromptQuorum found no commercial licence offer on [coqui.ai](https://coqui.ai), whose domain showed an expired-registration notice on 23 December 2026. This is not legal advice; check the checkpoint, the voice data and consent separately.'
+            'text': 'Not for revenue-generating use, under the licence text published with the weights. The Coqui Public Model License 1.0.0 shipped with XTTS v2 lists non-commercial uses (personal use, testing or evaluation by commercial entities, non-commercial research, charitable use) "only so far as you do not receive any direct or indirect payment" and says that "use for revenue-generating activity" is not a non-commercial purpose (licence text on Hugging Face, read on 23 December 2026). PromptQuorum found no commercial licence offer on [coqui.ai](https://coqui.ai), whose domain showed an expired-registration notice on 23 December 2026 (this may change). This is not legal advice; check the checkpoint, the voice data and consent separately.'
           }
         },
         {
@@ -1035,7 +1030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Is there a local version of ElevenLabs (local Eleven Labs model)?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Only as enterprise early access. ElevenLabs lists On-Premise deployment (own servers with GPUs, aimed at governments, public sector and regulated enterprises) and On-Device deployment (offline voice for vehicles, robots, wearables and consumer devices) as Early Access, requested through a contact form; VPC deployment on AWS SageMaker or GCP Vertex is described as available (ElevenLabs blog, 9 April 2026; deployment pages read on 23 December 2026). The blog expected initial releases in the first half of 2026, and PromptQuorum found no public download or installer on the pricing page. For a model you can download and run yourself, the closest options are Piper (free, GPL-3.0, CPU-friendly, works offline) and XTTS v2 (local voice cloning from a short clip, non-commercial CPML licence, GPU recommended). Neither is an ElevenLabs model, and neither offers its curated voice library or managed service.'
+            'text': 'ElevenLabs lists enterprise options: On-Premise and On-Device deployment as Early Access, requested through a contact/waitlist link, and VPC deployment on AWS SageMaker or GCP Vertex as available ElevenLabs lists On-Premise deployment (own servers with GPUs, aimed at governments, public sector and regulated enterprises) and On-Device deployment (offline voice for vehicles, robots, wearables and consumer devices) as Early Access, requested through a contact/waitlist link; VPC deployment on AWS SageMaker or GCP Vertex is described as available (ElevenLabs blog, 9 April 2026; deployment pages read on 23 December 2026). The blog expected initial releases in the first half of 2026, and PromptQuorum found no public download or installer on the pricing page. For a model you can download and run yourself, the closest options are Piper (free, GPL-3.0, CPU-friendly, works offline) and XTTS v2 (local voice cloning from a short clip, non-commercial CPML licence, GPU recommended). Neither is an ElevenLabs model, and neither offers its curated voice library or managed service.'
           }
         },
         {
@@ -1043,7 +1038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'What is a good Piper alternative?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'It depends on what Piper lacks for you. For voice cloning: XTTS v2 (17 languages, non-commercial licence, GPU recommended). For a small free model with 54 fixed voices in 8 languages under a permissive Apache 2.0 licence: Kokoro-82M, although its official repository\'s last push was on 6 August 2025 (GitHub, read on 23 December 2026). For a managed service with cloning and 90+ languages: ElevenLabs. Chatterbox is MIT-licensed, but its repository states "Chatterbox is retired research and is no longer maintained".'
+            'text': 'It depends on what Piper lacks for you. For voice cloning: XTTS v2 (17 languages, non-commercial licence, GPU recommended). For a small free model with 54 fixed voices in 8 languages under a permissive Apache 2.0 licence: Kokoro-82M, although its official repository\'s last push was on 6 August 2025 (GitHub, read on 23 December 2026). For a managed service with cloning and 90+ languages: ElevenLabs. Chatterbox is MIT-licensed, but its README states, in a note dated August 2026, "Chatterbox is retired research and is no longer maintained."'
           }
         },
         {
@@ -1051,7 +1046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Which local TTS has German, Japanese or Korean voices?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Read on 23 December 2026: Piper\'s voice list names German (de_DE, including the CC0-licensed Thorsten voice), Japanese (ja_JP; the voice needs Piper 1.7.0 or later) and one Korean voice (ko_KR, kss) whose model card names a CC BY-NC-SA 4.0 dataset licence, so check it before commercial use. XTTS v2 lists 17 languages, including German, Japanese and Korean. Kokoro-82M\'s voice list has no German or Korean voices.'
+            'text': 'Read on 23 December 2026: Piper\'s voice list names German (de_DE, including the CC0-licensed Thorsten voice), Japanese (ja_JP: hi_fi_captain with a CC BY-NC-SA 4.0 dataset licence, so check it before commercial use, and kokoro with CC0; both need Piper 1.7.0 or later) and one Korean voice (ko_KR, kss) whose model card names a CC BY-NC-SA 4.0 dataset licence, so check it before commercial use. XTTS v2 lists 17 languages, including German, Japanese and Korean. Kokoro-82M\'s voice list has Japanese voices but no German or Korean voices.'
           }
         },
         {
@@ -1059,7 +1054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Is Piper fast enough for a real-time voice agent?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Latency depends on hardware, voice and streaming setup, so test your own. For reference, Picovoice, which sells a competing on-device engine, reports 1,720 ms first-token-to-speech for Piper and 335 ms for ElevenLabs streaming in its own benchmark (blog dated 14 July 2026, revised on 18 August 2026); PromptQuorum did not reproduce these figures.'
+            'text': 'Latency depends on hardware, voice and streaming setup, so test your own. For reference, Picovoice, which sells a competing on-device engine, reports 1,720 ms first-token-to-speech for Piper and 335 ms for ElevenLabs streaming in its own benchmark (blog dated 14 July 2026, revised on 18 August 2026); PromptQuorum did not reproduce these figures. Picovoice\'s ElevenLabs figure is for the cloud "ElevenLabs Streaming" with no model named, and its Piper figure is an on-device run on unspecified hardware, so the two are not like-for-like.'
           }
         }
       ]
@@ -1085,14 +1080,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'ElevenLabs vs. lokale TTS',
     targetKeywords: ['ElevenLabs vs Piper', 'lokale TTS', 'Piper TTS', 'XTTS v2', 'Text-to-Speech Cloud vs lokal', 'kostenlose TTS', 'Voice Cloning', 'Offline-Sprachsynthese', 'ElevenLabs lokal Alternative', 'Piper TTS Alternative'],
     twitterDescription: 'ElevenLabs führt On-Premise und On-Device als Early Access (gelesen am 23. Dezember 2026). Piper (CPU, GPL-3.0) und XTTS v2 (Cloning, nicht-kommerziell) laufen lokal.',
-    leadAnswerBlock: '**ElevenLabs ist die einfachste Wahl: gemanagte Cloud mit kostenlosem Tarif (10.000 Credits); On-Premise- und On-Device-Versionen führt es als Early Access.** Piper ist die kostenlose, CPU-freundliche lokale Option; XTTS v2 bietet lokales Cloning, braucht aber eine GPU und erhielt seit 2023 kein Modell-Update.',
+    leadAnswerBlock: '**Für die meisten Creator ist ElevenLabs voraussichtlich der einfachste Einstieg: gemanagte Cloud mit kostenlosem Tarif (10.000 Credits); On-Premise- und On-Device-Versionen führt es als Early Access.** Piper ist die kostenlose, CPU-freundliche lokale Option; XTTS v2 bietet lokales Cloning, braucht aber eine GPU und erhielt seit 2023 kein Modell-Update.',
     quickAnswerTop: {
       de: {
         question: 'Soll ich ElevenLabs oder lokale TTS verwenden?',
-        answer: 'ElevenLabs ist eine gemanagte Cloud-Plattform — schnell, ausgereift und ohne Verwaltungsaufwand, mit Gratistarif und nutzungsbasierter API-Abrechnung. Lokale TTS (Piper, XTTS v2) gibt Ihnen Offline-Kontrolle, erfordert aber Einrichtung, Hardware und Betriebsverantwortung. Beste Gesamtwahl: ElevenLabs. Beste Wahl für Offline-/eingebettete Geräte: Piper. Beste Wahl für lokales Voice Cloning: XTTS v2.',
+        answer: 'ElevenLabs ist eine gemanagte Cloud-Plattform — schnell, ausgereift und ohne Verwaltungsaufwand, mit Gratistarif und nutzungsbasierter API-Abrechnung. Lokale TTS (Piper, XTTS v2) gibt Ihnen Offline-Kontrolle, erfordert aber Einrichtung, Hardware und Betriebsverantwortung. Einfachster Einstieg für die meisten Creator: ElevenLabs. Beste Wahl für Offline-/eingebettete Geräte: Piper. Beste Wahl für lokales Voice Cloning: XTTS v2.',
         bullets: [
-          'Gelesen am 23. Dezember 2026: ElevenLabs hat am 28. September 2026 Eleven v4 (90+ Sprachen) veröffentlicht. Piper wird unter OHF-Voice/piper1-gpl gepflegt (GPL-3.0; aktuelles Release v1.9.2, 15. Dezember 2026; laut README sucht die Open Home Foundation Maintainer), das ursprüngliche Repository rhasspy/piper ist archiviert. XTTS v2 hat seit Dezember 2023 kein Modell-Update erhalten; die Gewichte bleiben unter der nicht-kommerziellen CPML-Lizenz, und der Community-Toolkit-Fork idiap/coqui-ai-TTS wird weiter aktualisiert (v0.29.0, 17. Dezember 2026). XTTS v2 unterstützt 17 Sprachen.',
-          'ElevenLabs führt On-Premise- und On-Device-Deployment als Early Access über ein Kontaktformular und VPC-Deployment auf AWS SageMaker oder GCP Vertex als verfügbar (ElevenLabs-Blog, 9. April 2026; Deployment-Seiten gelesen am 23. Dezember 2026). PromptQuorum fand am 23. Dezember 2026 auf [elevenlabs.io/pricing](https://elevenlabs.io/de/pricing) keinen Download und keinen Installer für beides.',
+          'Gelesen am 23. Dezember 2026: ElevenLabs hat am 28. September 2026 Eleven v4 (90+ Sprachen) veröffentlicht (ElevenLabs-Beitrag auf X). Piper wird unter OHF-Voice/piper1-gpl gepflegt (GPL-3.0; aktuelles Release v1.9.2, 15. Dezember 2026; laut README sucht die Open Home Foundation Maintainer), das ursprüngliche Repository rhasspy/piper ist archiviert. XTTS v2 hat seit Dezember 2023 kein Modell-Update erhalten; die Gewichte bleiben unter der nicht-kommerziellen CPML-Lizenz, und der Community-Toolkit-Fork idiap/coqui-ai-TTS wird weiter aktualisiert (v0.29.0, 17. Dezember 2026). XTTS v2 unterstützt 17 Sprachen.',
+          'ElevenLabs führt On-Premise- und On-Device-Deployment als Early Access über einen Kontakt-/Wartelisten-Link und VPC-Deployment auf AWS SageMaker oder GCP Vertex als verfügbar (ElevenLabs-Blog, 9. April 2026; Deployment-Seiten gelesen am 23. Dezember 2026). PromptQuorum fand am 23. Dezember 2026 auf [elevenlabs.io/pricing](https://elevenlabs.io/de/pricing) keinen Download und keinen Installer für beides.',
           'ElevenLabs-Tarife ([elevenlabs.io/pricing](https://elevenlabs.io/de/pricing), gelesen am 23. Dezember 2026; USD, ohne Steuern): Gratistarif (10.000 Credits/Monat), Starter 6 $/Monat (30k Credits), Creator 22 $/Monat (121k Credits), Pro 99 $/Monat (600k Credits), Scale 299 $/Monat, Business 990 $/Monat. Außerdem nutzungsbasierte API-Credits ohne Abo.',
           'ElevenLabs senkte die Self-Serve-API-Preise im Mai 2026 um bis zu 55 % und führte nutzungsbasierte Abrechnung für Entwickler ohne Monatsabo ein.',
           'Piper: kostenlose, GPL-3.0-lizenzierte Engine (Stimmen separat lizenziert), CPU-freundlich, funktioniert nach der Installation offline. Einzelne Stimm-/Modelllizenzen können abweichen.',
@@ -1115,7 +1110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/elevenlabs-vs-local-tts-hero-de.webp',
     toc: [
       { label: 'Kurzantwort', anchor: 'quick-answer' },
-      { label: 'Unser Fazit', anchor: 'short-answer' },
+      { label: 'Fazit', anchor: 'short-answer' },
       { label: 'Zusammenfassung', anchor: 'tldr' },
       { label: 'Empfohlener Weg für die meisten', anchor: 'recommended-path' },
       { label: 'Auf einen Blick', anchor: 'at-a-glance' },
@@ -1159,7 +1154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         isTldr: true,
         items: [
-          'ElevenLabs ist kostenpflichtige Cloud: 10.000 Gratis-Credits pro Monat, bezahlte Tarife ab 6 $/Monat; On-Premise und On-Device führt es als Early Access über ein Kontaktformular (gelesen am 23. Dezember 2026).',
+          'ElevenLabs ist kostenpflichtige Cloud: 10.000 Gratis-Credits pro Monat, bezahlte Tarife ab 6 $/Monat; On-Premise und On-Device führt es als Early Access über einen Kontakt-/Wartelisten-Link (gelesen am 23. Dezember 2026).',
           'Piper ist kostenlos, GPL-3.0-lizenziert, CPU-freundlich und offline nutzbar; es wird unter OHF-Voice/piper1-gpl gepflegt (v1.9.2).',
           'XTTS v2 klont Stimmen lokal in 17 Sprachen unter nicht-kommerzieller Lizenz, braucht eine GPU und erhielt seit Dezember 2023 kein Modell-Update.',
           'Starten Sie mit dem Gratistarif von ElevenLabs; wählen Sie Piper für Offline- oder reine CPU-Anforderungen und XTTS v2 nur, wenn Sie lokales Cloning brauchen und die Lizenz passt.'
@@ -1167,18 +1162,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'XTTS v2 hat seit Dezember 2023 kein Modell-Update erhalten (das Hugging-Face-Repository wurde zuletzt am 11. Dezember 2023 geändert). Am 3. Februar 2024 schrieb ein Maintainer des ursprünglichen Repositorys coqui-ai/TTS: „I don\'t plan to continue maintaining the code atm“ ([GitHub-Issue 3488](https://github.com/coqui-ai/TTS/issues/3488)). Die Gewichte bleiben unter der nicht-kommerziellen CPML-Lizenz, das Projekt ist möglicherweise nicht mehr gepflegt — prüfen Sie das, bevor Sie sich darauf verlassen. Der Community-Toolkit-Fork idiap/coqui-ai-TTS wird weiter aktualisiert (v0.29.0, 17. Dezember 2026).'
+            text: 'XTTS v2 hat seit Dezember 2023 kein Modell-Update erhalten (das Hugging-Face-Repository wurde zuletzt am 11. Dezember 2023 geändert). Am 3. Februar 2024 schrieb ein Maintainer des ursprünglichen Repositorys coqui-ai/TTS: „I don\'t plan to continue maintaining the code atm. things might change in the future.“ ([GitHub-Issue 3488](https://github.com/coqui-ai/TTS/issues/3488)). Die Gewichte bleiben unter der nicht-kommerziellen CPML-Lizenz, das Projekt ist möglicherweise nicht mehr gepflegt — prüfen Sie das, bevor Sie sich darauf verlassen. Der Community-Toolkit-Fork idiap/coqui-ai-TTS wird weiter aktualisiert (v0.29.0, 17. Dezember 2026).'
           }
         ]
       },
       intro: {
         id: 'quick-answer',
-        content: 'ElevenLabs ist eine gehostete Sprachplattform. Die aktuellen Pläne bündeln Text-to-Speech mit anderen Sprach- und Medienfunktionen; Credits werden produktübergreifend geteilt. Der Gratistarif listet 10.000 Credits pro Monat, während bezahlte Pläne kommerziellen Lizenzzugang und höhere Kontingente hinzufügen. Prüfen Sie die aktuelle Preisseite, bevor Sie sich auf einen Betrag verlassen, da sich Funktionen, Credits und Preise ändern können. ElevenLabs führt On-Premise- und On-Device-Deployment als Early Access über ein Kontaktformular und VPC-Deployment als verfügbar (ElevenLabs-Blog, 9. April 2026; Seiten gelesen am 23. Dezember 2026).\n\nPiper ist eine Open-Source-TTS-Engine für den lokalen Betrieb. Das aktiv weiterentwickelte Piper-Repository (OHF-Voice/piper1-gpl) ist GPL-3.0-lizenziert; eine frühere Version des Projekts war MIT-lizenziert, bevor dieses Repository archiviert wurde — gehen Sie also nicht ohne Prüfung von MIT aus. Die Lizenzen und der vorgesehene Verwendungszweck einzelner Sprachdatensätze/Checkpoints können von der Engine-Lizenz und voneinander abweichen. Behandeln Sie die Engine-Lizenz und die Lizenz der ausgewählten Stimme/des Modells als getrennte Fragen und prüfen Sie beide anhand des aktuellen Repositorys, bevor Sie kommerziell einsetzen.\n\nXTTS v2 und andere lokale, klonfähige Stacks können Ihnen mehr lokale Kontrolle geben, erfordern aber oft mehr Einrichtung, stärkere Hardware und eine sorgfältigere Prüfung von Modell-, Stimm- und kommerziellen Nutzungsbedingungen.\n\nDie richtige Entscheidung lautet daher nicht "welche Stimme ist am besten?" Sondern: **Wollen Sie einen Produktionsservice, der die Infrastruktur abstrahiert, oder ein lokales Sprachsystem, das Sie selbst betreiben und kontrollieren?**\n\nDie Preise in diesem Leitfaden wurden am 23. Dezember 2026 auf [elevenlabs.io/pricing](https://elevenlabs.io/de/pricing) gelesen — bestätigen Sie aktuelle Zahlen dort, da Anbieter Pläne und Credit-Kontingente ohne Vorankündigung ändern.'
+        content: 'ElevenLabs ist eine gehostete Sprachplattform. Die aktuellen Pläne bündeln Text-to-Speech mit anderen Sprach- und Medienfunktionen; Credits werden produktübergreifend geteilt. Der Gratistarif listet 10.000 Credits pro Monat, während bezahlte Pläne kommerziellen Lizenzzugang und höhere Kontingente hinzufügen. Prüfen Sie die aktuelle Preisseite, bevor Sie sich auf einen Betrag verlassen, da sich Funktionen, Credits und Preise ändern können. ElevenLabs führt On-Premise- und On-Device-Deployment als Early Access über einen Kontakt-/Wartelisten-Link und VPC-Deployment als verfügbar (ElevenLabs-Blog, 9. April 2026; Seiten gelesen am 23. Dezember 2026).\n\nPiper ist eine Open-Source-TTS-Engine für den lokalen Betrieb. Das aktiv weiterentwickelte Piper-Repository (OHF-Voice/piper1-gpl) ist GPL-3.0-lizenziert; eine frühere Version des Projekts war MIT-lizenziert, bevor dieses Repository archiviert wurde — gehen Sie also nicht ohne Prüfung von MIT aus. Die Lizenzen und der vorgesehene Verwendungszweck einzelner Sprachdatensätze/Checkpoints können von der Engine-Lizenz und voneinander abweichen. Behandeln Sie die Engine-Lizenz und die Lizenz der ausgewählten Stimme/des Modells als getrennte Fragen und prüfen Sie beide anhand des aktuellen Repositorys, bevor Sie kommerziell einsetzen.\n\nXTTS v2 und andere lokale, klonfähige Stacks können Ihnen mehr lokale Kontrolle geben, erfordern aber oft mehr Einrichtung, stärkere Hardware und eine sorgfältigere Prüfung von Modell-, Stimm- und kommerziellen Nutzungsbedingungen.\n\nDie richtige Entscheidung lautet daher nicht "welche Stimme ist am besten?" Sondern: **Wollen Sie einen Produktionsservice, der die Infrastruktur abstrahiert, oder ein lokales Sprachsystem, das Sie selbst betreiben und kontrollieren?**\n\nDie Preise in diesem Leitfaden wurden am 23. Dezember 2026 auf [elevenlabs.io/pricing](https://elevenlabs.io/de/pricing) gelesen — bestätigen Sie aktuelle Zahlen dort, da Anbieter Pläne und Credit-Kontingente ohne Vorankündigung ändern.'
       },
       shortAnswer: {
         id: 'short-answer',
-        title: 'Unser Fazit',
-        content: '🏆 **Beste Gesamtwahl:** ElevenLabs — der einfachste Weg zu einer ausgereiften, professionellen Stimme ohne lokale Einrichtung.\n💰 **Beste kostenlose/lokale TTS:** Piper — kostenlos, GPL-3.0-lizenziert, CPU-freundlich und offline-fähig.\n🔒 **Beste Wahl für lokales Voice Cloning:** XTTS v2 — klont eine Stimme aus einem kurzen Referenzclip auf Hardware, die Sie kontrollieren.\n⚡ **Beste Wahl für ein Voiceover noch heute:** ElevenLabs.\n🖥️ **Beste Wahl für Raspberry Pi / CPU-only:** Piper.\n🧑‍💻 **Beste Wahl für Entwickler mit maximaler lokaler Kontrolle:** XTTS v2.\n\nFür die meisten Creator und Unternehmen: starten Sie mit ElevenLabs. Für Offline-, datenschutzkritische oder eingebettete Anwendungen: schauen Sie sich Piper an. Für lokales Voice Cloning: prüfen Sie XTTS v2 und vergleichbare lokale Modelle.',
+        title: 'Fazit',
+        content: '🏆 **Einfachster Einstieg für die meisten Creator:** ElevenLabs — der einfachste Weg zu einer ausgereiften, professionellen Stimme ohne lokale Einrichtung.\n💰 **Beste kostenlose/lokale TTS:** Piper — kostenlos, GPL-3.0-lizenziert, CPU-freundlich und offline-fähig.\n🔒 **Beste Wahl für lokales Voice Cloning:** XTTS v2 — klont eine Stimme aus einem kurzen Referenzclip auf Hardware, die Sie kontrollieren.\n⚡ **Beste Wahl für ein Voiceover noch heute:** ElevenLabs.\n🖥️ **Beste Wahl für Raspberry Pi / CPU-only:** Piper.\n🧑‍💻 **Beste Wahl für Entwickler mit maximaler lokaler Kontrolle:** XTTS v2.\n\nFür die meisten Creator und Unternehmen: starten Sie mit ElevenLabs. Für Offline-, datenschutzkritische oder eingebettete Anwendungen: schauen Sie sich Piper an. Für lokales Voice Cloning: prüfen Sie XTTS v2 und vergleichbare lokale Modelle.',
         decisionBlock: {
           title: 'Wählen Sie Ihren TTS-Ansatz',
           cloudIf: [
@@ -1385,7 +1380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Lokale TTS tauscht laufende Servicekosten gegen anfängliche Einrichtung und laufende Verantwortung. Das ist ein guter Tausch, wenn Sie Kontrolle brauchen; meist ein schlechter Tausch, wenn Sie nur ein poliertes Voiceover vor einer Veröffentlichungsfrist brauchen.'
           }
         ],
-        blockquote: '**Wollen Sie volle Offline-Kontrolle für einen Sprachassistenten oder ein eingebettetes Produkt?** Piper ist die zugänglichste lokale TTS-Engine für Einsteiger. Für Voice Cloning bieten Coqui TTS und XTTS v2 datenschutzfreundliche Alternativen. [Piper erkunden →](https://github.com/OHF-Voice/piper1-gpl)'
+        blockquote: '**Wollen Sie volle Offline-Kontrolle für einen Sprachassistenten oder ein eingebettetes Produkt?** Piper ist eine einsteigerfreundliche lokale TTS-Engine. Für Voice Cloning bieten Coqui TTS und XTTS v2 Alternativen, die vollständig auf Ihrer eigenen Hardware laufen können. [Piper erkunden →](https://github.com/OHF-Voice/piper1-gpl)'
       },
       comparisonTable: {
         itemHeadings: true,
@@ -1455,13 +1450,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Dimension: 'Reiner CPU-Betrieb',
-            ElevenLabs: 'Nicht zutreffend (Cloud-gehostet)',
+            ElevenLabs: 'Cloud-gehostet; On-Device ist Enterprise-Early-Access',
             Piper: 'Ausgezeichnet — für reinen CPU-Betrieb konzipiert',
             'XTTS v2 or Similar Local Cloning Stack': 'Möglich, aber langsam; GPU meist empfohlen'
           },
           {
             Dimension: 'Raspberry Pi',
-            ElevenLabs: 'Nicht zutreffend (Cloud-gehostet)',
+            ElevenLabs: 'Cloud-gehostet; On-Device ist Enterprise-Early-Access',
             Piper: 'Ausgezeichnet — ein gängiges Einsatzziel',
             'XTTS v2 or Similar Local Cloning Stack': 'Nicht praktikabel — GPU-Klasse-Rechenleistung normalerweise erforderlich'
           },
@@ -1506,7 +1501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '': 'Rolle', 'Piper': 'Leichtgewichtige lokale TTS-Engine', 'XTTS v2': 'Lokale Voice-Cloning-Engine' },
           { '': 'Hardware', 'Piper': 'CPU, auch Raspberry Pi', 'XTTS v2': 'GPU bevorzugt, deutlich schwerer' },
           { '': 'Geschwindigkeit', 'Piper': 'Schnell', 'XTTS v2': 'Langsamer, qualitäts- und cloning-fokussiert' },
-          { '': 'Voice Cloning', 'Piper': 'Nein', 'XTTS v2': 'Ja, aus einem kurzen Referenzclip' },
+          { '': 'Voice Cloning', 'Piper': 'Nicht eingebaut (siehe FAQ)', 'XTTS v2': 'Ja, aus einem kurzen Referenzclip' },
           { '': 'Mehrsprachig', 'Piper': 'Viele Community-Sprachpakete', 'XTTS v2': '17 Sprachen, mit sprachübergreifendem Cloning' },
           { '': 'Komplexität', 'Piper': 'Niedrig — ein leichtgewichtiger Assistent-Aufbau', 'XTTS v2': 'Höher — mehr Einrichtung und Lizenzprüfung' },
         ],
@@ -1584,7 +1579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Dürfen Sie die Software oder das Modell kommerziell betreiben?** Die Engine-Lizenz ist nicht immer die ganze Antwort. Prüfen Sie auch die Lizenz von Modell/Checkpoint und Sprachdaten. Die Lizenzseite von Piper nennt keine Lizenz über die Stimmmodelle; das Korpus der Basisstimme lessac ist für „Forschung und Erkundung von Sprachtechnologien“ lizenziert, viele Stimmen sind davon feinabgestimmt, und die Seite zur kommerziellen Nutzung listet die Stimmen, deren gesamte Trainingskette kommerzielle Nutzung erlaubt (gelesen am 23. Dezember 2026).',
           '**Dürfen Sie eine bestimmte Stimme verwenden?** Eine heruntergeladene, synthetische oder geklonte Stimme kann eigene Rechte-, Einwilligungs-, Vertrags- und Identitätsmissbrauchsfragen mit sich bringen.',
-          '**Wohin gehen die Daten?** Ein lokaler Stack kann die Inferenz innerhalb Ihrer gewählten Umgebung halten, wenn er entsprechend konfiguriert ist. Eine Cloud-Plattform verarbeitet Anfragen gemäß ihren aktuellen Bedingungen, Architektur und Kontoeinstellungen. Bestätigen Sie die für Ihr Konto und Ihren Anwendungsfall geltenden Details. ElevenLabs dokumentiert Datenresidenz in der EU, in Indien und in Singapur für Enterprise-Kunden sowie einen optionalen Zero Retention Mode für berechtigte API-Produkte (ElevenLabs-Dokumentation, gelesen am 23. Dezember 2026).'
+          '**Wohin gehen die Daten?** Ein lokaler Stack kann die Inferenz innerhalb Ihrer gewählten Umgebung halten, wenn er entsprechend konfiguriert ist. Eine Cloud-Plattform verarbeitet Anfragen gemäß ihren aktuellen Bedingungen, Architektur und Kontoeinstellungen. Bestätigen Sie die für Ihr Konto und Ihren Anwendungsfall geltenden Details. ElevenLabs dokumentiert Datenresidenz in der EU, in Indien und in Singapur für Enterprise-Kunden sowie einen optionalen Zero Retention Mode (Verfügbarkeit variiert; siehe ElevenLabs-Dokumentation, gelesen am 23. Dezember 2026).'
         ],
         callouts: [
           {
@@ -1627,7 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Sie brauchen Offline-Betrieb ohne Enterprise-Vertrag (On-Device- und On-Premise-Deployment werden als Early Access geführt).',
           'Ihre Daten dürfen Ihre eigene Infrastruktur nicht verlassen (VPC-Deployment läuft in Ihrem eigenen Cloud-Konto; On-Premise wird als Early Access geführt).',
-          'Sie setzen auf Raspberry Pi oder anderer eingebetteter Hardware ein.',
+          'Sie setzen eingebettete Hardware ein und kommen für den Enterprise-Early-Access für On-Device nicht infrage.',
           'Sie brauchen extrem hochvolumige lokale Inferenz, bei der nutzungsbasierte Cloud-Preise unwirtschaftlich werden.',
           'Sie wollen vollständige Kontrolle über den Inferenz-Stack, nicht nur die Ausgabe.'
         ]
@@ -1720,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann Piper Stimmen klonen?',
-            a: 'Nein. Piper ist eine leichtgewichtige lokale TTS-Engine für Geschwindigkeit und geringen Ressourcenverbrauch, nicht für Voice Cloning. Wenn Sie Cloning brauchen, ist XTTS v2 oder ein ähnlicher klonfähiger Stack das richtige Tool.'
+            a: 'Nicht als eingebaute Funktion. README und Dokumentation von Piper (gelesen am 23. Dezember 2026) beschreiben eine TTS-Engine und das Training neuer Stimmen, kein Klonen aus einem kurzen Referenzclip; die README nennt eine Drittanbieter-Engine, die OpenVoice-V2-Cloning auf Piper aufsetzt. Für Cloning aus einem kurzen Clip dokumentiert XTTS v2 diese Funktion direkt.'
           },
           {
             q: 'Kann XTTS v2 eine Stimme klonen?',
@@ -1728,7 +1723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann XTTS v2 kommerziell genutzt werden?',
-            a: 'Nicht für umsatzbringende Nutzung, nach dem mit den Gewichten veröffentlichten Lizenztext. Die mit XTTS v2 gelieferte Coqui Public Model License 1.0.0 listet nicht-kommerzielle Nutzungen (private Nutzung, Tests oder Evaluation durch kommerzielle Unternehmen, nicht-kommerzielle Forschung, gemeinnützige Nutzung) und sagt, dass „use for revenue-generating activity“ kein nicht-kommerzieller Zweck ist (Lizenztext auf Hugging Face, gelesen am 23. Dezember 2026). PromptQuorum fand auf [coqui.ai](https://coqui.ai) kein kommerzielles Lizenzangebot; die Domain zeigte am 23. Dezember 2026 einen Hinweis auf abgelaufene Registrierung. Das ist keine Rechtsberatung; prüfen Sie Checkpoint, Stimmdaten und Einwilligung getrennt.'
+            a: 'Nicht für umsatzbringende Nutzung, nach dem mit den Gewichten veröffentlichten Lizenztext. Die mit XTTS v2 gelieferte Coqui Public Model License 1.0.0 listet nicht-kommerzielle Nutzungen (private Nutzung, Tests oder Evaluation durch kommerzielle Unternehmen, nicht-kommerzielle Forschung, gemeinnützige Nutzung) mit dem Zusatz „only so far as you do not receive any direct or indirect payment“ und sagt, dass „use for revenue-generating activity“ kein nicht-kommerzieller Zweck ist (Lizenztext auf Hugging Face, gelesen am 23. Dezember 2026). PromptQuorum fand auf [coqui.ai](https://coqui.ai) kein kommerzielles Lizenzangebot; die Domain zeigte am 23. Dezember 2026 einen Hinweis auf abgelaufene Registrierung (kann sich ändern). Das ist keine Rechtsberatung; prüfen Sie Checkpoint, Stimmdaten und Einwilligung getrennt.'
           },
           {
             q: 'Funktioniert Piper ohne GPU?',
@@ -1744,19 +1739,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Gibt es eine lokale Version von ElevenLabs (lokales Eleven-Labs-Modell)?',
-            a: 'Nur als Enterprise-Early-Access. ElevenLabs führt On-Premise-Deployment (eigene Server mit GPUs, ausgerichtet auf Behörden, den öffentlichen Sektor und regulierte Unternehmen) und On-Device-Deployment (Offline-Sprache für Fahrzeuge, Roboter, Wearables und Verbrauchergeräte) als Early Access, anfragbar über ein Kontaktformular; VPC-Deployment auf AWS SageMaker oder GCP Vertex wird als verfügbar beschrieben (ElevenLabs-Blog, 9. April 2026; Deployment-Seiten gelesen am 23. Dezember 2026). Der Blog erwartete erste Veröffentlichungen im ersten Halbjahr 2026, und PromptQuorum fand auf der Preisseite keinen öffentlichen Download oder Installer. Für ein Modell, das Sie selbst herunterladen und betreiben können, sind Piper (kostenlos, GPL-3.0, CPU-freundlich, offline nutzbar) und XTTS v2 (lokales Voice Cloning aus einem kurzen Clip, nicht-kommerzielle CPML-Lizenz, GPU empfohlen) die nächsten Optionen. Beide sind keine ElevenLabs-Modelle und bieten weder dessen kuratierte Stimmbibliothek noch dessen gemanagten Dienst.'
+            a: 'ElevenLabs führt Enterprise-Optionen: On-Premise- und On-Device-Deployment als Early Access (Anfrage über einen Kontakt-/Wartelisten-Link) und VPC-Deployment auf AWS SageMaker oder GCP Vertex als verfügbar (ElevenLabs-Blog, 9. April 2026; Deployment-Seiten gelesen am 23. Dezember 2026). Der Blog erwartete erste Veröffentlichungen im ersten Halbjahr 2026, und PromptQuorum fand auf der Preisseite keinen öffentlichen Download oder Installer. Für ein Modell, das Sie selbst herunterladen und betreiben können, sind Piper (kostenlos, GPL-3.0, CPU-freundlich, offline nutzbar) und XTTS v2 (lokales Voice Cloning aus einem kurzen Clip, nicht-kommerzielle CPML-Lizenz, GPU empfohlen) die nächsten Optionen. Beide sind keine ElevenLabs-Modelle und bieten weder dessen kuratierte Stimmbibliothek noch dessen gemanagten Dienst.'
           },
           {
             q: 'Was ist eine gute Alternative zu Piper?',
-            a: 'Das hängt davon ab, was Ihnen bei Piper fehlt. Für Voice Cloning: XTTS v2 (17 Sprachen, nicht-kommerzielle Lizenz, GPU empfohlen). Für ein kleines kostenloses Modell mit 54 festen Stimmen in 8 Sprachen unter der freizügigen Apache-2.0-Lizenz: Kokoro-82M, dessen offizielles Repository allerdings seit dem 6. August 2025 nicht aktualisiert wurde (GitHub, gelesen am 23. Dezember 2026). Für einen gemanagten Dienst mit Cloning und 90+ Sprachen: ElevenLabs. Chatterbox steht unter MIT-Lizenz, doch sein Repository schreibt: „Chatterbox is retired research and is no longer maintained“.'
+            a: 'Das hängt davon ab, was Ihnen bei Piper fehlt. Für Voice Cloning: XTTS v2 (17 Sprachen, nicht-kommerzielle Lizenz, GPU empfohlen). Für ein kleines kostenloses Modell mit 54 festen Stimmen in 8 Sprachen unter der freizügigen Apache-2.0-Lizenz: Kokoro-82M, dessen offizielles Repository allerdings seit dem 6. August 2025 nicht aktualisiert wurde (GitHub, gelesen am 23. Dezember 2026). Für einen gemanagten Dienst mit Cloning und 90+ Sprachen: ElevenLabs. Chatterbox steht unter MIT-Lizenz, doch seine README schreibt in einem auf August 2026 datierten Hinweis: „Chatterbox is retired research and is no longer maintained.“'
           },
           {
             q: 'Welche Piper-Sprachmodelle und lokalen TTS-Stimmen gibt es für Deutsch, Japanisch oder Koreanisch?',
-            a: 'Gelesen am 23. Dezember 2026: Die Liste der Piper-Sprachmodelle (Stimmen) nennt Deutsch (de_DE, darunter die CC0-lizenzierte Stimme Thorsten), Japanisch (ja_JP; die Stimme braucht Piper 1.7.0 oder neuer) und eine koreanische Stimme (ko_KR, kss), deren Modellkarte eine Datensatzlizenz CC BY-NC-SA 4.0 nennt — prüfen Sie sie vor kommerzieller Nutzung. XTTS v2 listet 17 Sprachen, darunter Deutsch, Japanisch und Koreanisch. Die Stimmliste von Kokoro-82M enthält keine deutschen oder koreanischen Stimmen.'
+            a: 'Gelesen am 23. Dezember 2026: Die Liste der Piper-Sprachmodelle (Stimmen) nennt Deutsch (de_DE, darunter die CC0-lizenzierte Stimme Thorsten), Japanisch (ja_JP: hi_fi_captain mit Datensatzlizenz CC BY-NC-SA 4.0, vor kommerzieller Nutzung prüfen, und kokoro mit CC0; beide brauchen Piper 1.7.0 oder neuer) und eine koreanische Stimme (ko_KR, kss), deren Modellkarte eine Datensatzlizenz CC BY-NC-SA 4.0 nennt — prüfen Sie sie vor kommerzieller Nutzung. XTTS v2 listet 17 Sprachen, darunter Deutsch, Japanisch und Koreanisch. Die Stimmliste von Kokoro-82M enthält japanische Stimmen, aber keine deutschen oder koreanischen.'
           },
           {
             q: 'Ist Piper schnell genug für einen Echtzeit-Sprachagenten?',
-            a: 'Die Latenz hängt von Hardware, Stimme und Streaming-Aufbau ab, testen Sie also selbst. Als Anhaltspunkt: Picovoice, das eine konkurrierende On-Device-Engine verkauft, berichtet in einem eigenen Benchmark 1.720 ms bis zur ersten Sprachausgabe für Piper und 335 ms für ElevenLabs-Streaming (Blog vom 14. Juli 2026, aktualisiert am 18. August 2026); PromptQuorum hat diese Werte nicht nachgemessen.'
+            a: 'Die Latenz hängt von Hardware, Stimme und Streaming-Aufbau ab, testen Sie also selbst. Als Anhaltspunkt: Picovoice, das eine konkurrierende On-Device-Engine verkauft, berichtet in einem eigenen Benchmark 1.720 ms bis zur ersten Sprachausgabe für Piper und 335 ms für ElevenLabs-Streaming (Blog vom 14. Juli 2026, aktualisiert am 18. August 2026); PromptQuorum hat diese Werte nicht nachgemessen. Die ElevenLabs-Zahl von Picovoice betrifft das Cloud-Angebot „ElevenLabs Streaming“ ohne genanntes Modell, die Piper-Zahl einen On-Device-Lauf auf nicht genannter Hardware; beide sind also nicht direkt vergleichbar.'
           }
         ]
       },
@@ -1794,11 +1789,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Aktuelle Tarif-, Credit- und Nutzungsinformationen; live Bedingungen vor dem Kauf prüfen.'
           },
           {
-            url: 'https://elevenlabs.io/affiliates',
-            title: 'ElevenLabs Affiliate-Programm',
-            description: 'Offizielle Informationen zum Affiliate-Programm.'
-          },
-          {
             url: 'https://elevenlabs.io/de/blog/weve-lowered-api-agents-pricing-and-introduced-pay-as-you-go',
             title: 'ElevenLabs: Lowered API & Agents Pricing, Introduced Pay-As-You-Go',
             description: 'Offizielle Ankündigung der API-Preissenkungen vom Mai 2026 (bis zu 55 % bei Text-to-Speech) und der neuen nutzungsbasierten Abrechnung.'
@@ -1811,7 +1801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://elevenlabs.io/de/on-prem-deployments',
             title: 'ElevenLabs On-Premise-Deployments',
-            description: 'Early-Access-Seite mit Kontaktformular; gelesen am 23. Dezember 2026.'
+            description: 'Early-Access-Seite mit Kontakt-/Wartelisten-Link; gelesen am 23. Dezember 2026.'
           },
           {
             url: 'https://elevenlabs.io/docs/overview/administration/data-residency',
@@ -1861,23 +1851,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         links: [
           {
             url: '/de/power-local-llm/coqui-tts-review',
-            title: 'Coqui TTS im Test',
-            description: 'Ein dedizierter Test des Coqui-TTS-Toolkits, einschließlich seines Pflegestatus.'
+            title: 'Coqui TTS Rezension',
+            description: 'Eine dedizierte Rezension des Coqui-TTS-Toolkits, einschließlich seines Pflegestatus.'
           },
           {
             url: '/de/power-local-llm/xtts-v2-review',
-            title: 'XTTS v2 im Test',
-            description: 'Ein dedizierter Test des XTTS-v2-Modells selbst, mit echten Nutzungsbefehlen und seiner nicht-kommerziellen CPML-Lizenz.'
+            title: 'XTTS v2 Rezension',
+            description: 'Eine dedizierte Rezension des XTTS-v2-Modells selbst, mit echten Nutzungsbefehlen und seiner nicht-kommerziellen CPML-Lizenz.'
           },
           {
             url: '/de/power-local-llm/bark-tts-review',
-            title: 'Bark im Test',
-            description: 'Ein dedizierter Test von Sunos MIT-lizenziertem generativem Audio-Modell, das Lachen und andere nicht-sprachliche Laute hinzufügt, aber kein Voice-Cloning unterstützt.'
+            title: 'Bark Rezension',
+            description: 'Eine dedizierte Rezension von Sunos MIT-lizenziertem generativem Audio-Modell, das Lachen und andere nicht-sprachliche Laute hinzufügt, aber kein Voice-Cloning unterstützt.'
           },
           {
             url: '/de/power-local-llm/styletts-2-review',
-            title: 'StyleTTS 2 im Test',
-            description: 'Ein dedizierter Test von Columbia Universitys MIT-lizenziertem, Style-Diffusion-Sprachmodell, einschließlich seiner README-Offenlegungsbedingung und seines Wartungsstatus.'
+            title: 'StyleTTS 2 Rezension',
+            description: 'Eine dedizierte Rezension von Columbia Universitys MIT-lizenziertem, Style-Diffusion-Sprachmodell, einschließlich seiner README-Offenlegungsbedingung und seines Wartungsstatus.'
           },
           {
             url: '/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts',
@@ -2048,7 +2038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Kann Piper Stimmen klonen?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Nein. Piper ist eine leichtgewichtige lokale TTS-Engine für Geschwindigkeit und geringen Ressourcenverbrauch, nicht für Voice Cloning. Wenn Sie Cloning brauchen, ist XTTS v2 oder ein ähnlicher klonfähiger Stack das richtige Tool.'
+            'text': 'Nicht als eingebaute Funktion. README und Dokumentation von Piper (gelesen am 23. Dezember 2026) beschreiben eine TTS-Engine und das Training neuer Stimmen, kein Klonen aus einem kurzen Referenzclip; die README nennt eine Drittanbieter-Engine, die OpenVoice-V2-Cloning auf Piper aufsetzt. Für Cloning aus einem kurzen Clip dokumentiert XTTS v2 diese Funktion direkt.'
           }
         },
         {
@@ -2064,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Kann XTTS v2 kommerziell genutzt werden?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Nicht für umsatzbringende Nutzung, nach dem mit den Gewichten veröffentlichten Lizenztext. Die mit XTTS v2 gelieferte Coqui Public Model License 1.0.0 listet nicht-kommerzielle Nutzungen (private Nutzung, Tests oder Evaluation durch kommerzielle Unternehmen, nicht-kommerzielle Forschung, gemeinnützige Nutzung) und sagt, dass „use for revenue-generating activity“ kein nicht-kommerzieller Zweck ist (Lizenztext auf Hugging Face, gelesen am 23. Dezember 2026). PromptQuorum fand auf [coqui.ai](https://coqui.ai) kein kommerzielles Lizenzangebot; die Domain zeigte am 23. Dezember 2026 einen Hinweis auf abgelaufene Registrierung. Das ist keine Rechtsberatung; prüfen Sie Checkpoint, Stimmdaten und Einwilligung getrennt.'
+            'text': 'Nicht für umsatzbringende Nutzung, nach dem mit den Gewichten veröffentlichten Lizenztext. Die mit XTTS v2 gelieferte Coqui Public Model License 1.0.0 listet nicht-kommerzielle Nutzungen (private Nutzung, Tests oder Evaluation durch kommerzielle Unternehmen, nicht-kommerzielle Forschung, gemeinnützige Nutzung) mit dem Zusatz „only so far as you do not receive any direct or indirect payment“ und sagt, dass „use for revenue-generating activity“ kein nicht-kommerzieller Zweck ist (Lizenztext auf Hugging Face, gelesen am 23. Dezember 2026). PromptQuorum fand auf [coqui.ai](https://coqui.ai) kein kommerzielles Lizenzangebot; die Domain zeigte am 23. Dezember 2026 einen Hinweis auf abgelaufene Registrierung (kann sich ändern). Das ist keine Rechtsberatung; prüfen Sie Checkpoint, Stimmdaten und Einwilligung getrennt.'
           }
         },
         {
@@ -2096,7 +2086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Gibt es eine lokale Version von ElevenLabs (lokales Eleven-Labs-Modell)?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Nur als Enterprise-Early-Access. ElevenLabs führt On-Premise-Deployment (eigene Server mit GPUs, ausgerichtet auf Behörden, den öffentlichen Sektor und regulierte Unternehmen) und On-Device-Deployment (Offline-Sprache für Fahrzeuge, Roboter, Wearables und Verbrauchergeräte) als Early Access, anfragbar über ein Kontaktformular; VPC-Deployment auf AWS SageMaker oder GCP Vertex wird als verfügbar beschrieben (ElevenLabs-Blog, 9. April 2026; Deployment-Seiten gelesen am 23. Dezember 2026). Der Blog erwartete erste Veröffentlichungen im ersten Halbjahr 2026, und PromptQuorum fand auf der Preisseite keinen öffentlichen Download oder Installer. Für ein Modell, das Sie selbst herunterladen und betreiben können, sind Piper (kostenlos, GPL-3.0, CPU-freundlich, offline nutzbar) und XTTS v2 (lokales Voice Cloning aus einem kurzen Clip, nicht-kommerzielle CPML-Lizenz, GPU empfohlen) die nächsten Optionen. Beide sind keine ElevenLabs-Modelle und bieten weder dessen kuratierte Stimmbibliothek noch dessen gemanagten Dienst.'
+            'text': 'ElevenLabs führt Enterprise-Optionen: On-Premise- und On-Device-Deployment als Early Access (Anfrage über einen Kontakt-/Wartelisten-Link) und VPC-Deployment auf AWS SageMaker oder GCP Vertex als verfügbar (ElevenLabs-Blog, 9. April 2026; Deployment-Seiten gelesen am 23. Dezember 2026). Der Blog erwartete erste Veröffentlichungen im ersten Halbjahr 2026, und PromptQuorum fand auf der Preisseite keinen öffentlichen Download oder Installer. Für ein Modell, das Sie selbst herunterladen und betreiben können, sind Piper (kostenlos, GPL-3.0, CPU-freundlich, offline nutzbar) und XTTS v2 (lokales Voice Cloning aus einem kurzen Clip, nicht-kommerzielle CPML-Lizenz, GPU empfohlen) die nächsten Optionen. Beide sind keine ElevenLabs-Modelle und bieten weder dessen kuratierte Stimmbibliothek noch dessen gemanagten Dienst.'
           }
         },
         {
@@ -2104,7 +2094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Was ist eine gute Alternative zu Piper?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Das hängt davon ab, was Ihnen bei Piper fehlt. Für Voice Cloning: XTTS v2 (17 Sprachen, nicht-kommerzielle Lizenz, GPU empfohlen). Für ein kleines kostenloses Modell mit 54 festen Stimmen in 8 Sprachen unter der freizügigen Apache-2.0-Lizenz: Kokoro-82M, dessen offizielles Repository allerdings seit dem 6. August 2025 nicht aktualisiert wurde (GitHub, gelesen am 23. Dezember 2026). Für einen gemanagten Dienst mit Cloning und 90+ Sprachen: ElevenLabs. Chatterbox steht unter MIT-Lizenz, doch sein Repository schreibt: „Chatterbox is retired research and is no longer maintained“.'
+            'text': 'Das hängt davon ab, was Ihnen bei Piper fehlt. Für Voice Cloning: XTTS v2 (17 Sprachen, nicht-kommerzielle Lizenz, GPU empfohlen). Für ein kleines kostenloses Modell mit 54 festen Stimmen in 8 Sprachen unter der freizügigen Apache-2.0-Lizenz: Kokoro-82M, dessen offizielles Repository allerdings seit dem 6. August 2025 nicht aktualisiert wurde (GitHub, gelesen am 23. Dezember 2026). Für einen gemanagten Dienst mit Cloning und 90+ Sprachen: ElevenLabs. Chatterbox steht unter MIT-Lizenz, doch seine README schreibt in einem auf August 2026 datierten Hinweis: „Chatterbox is retired research and is no longer maintained.“'
           }
         },
         {
@@ -2112,7 +2102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Welche Piper-Sprachmodelle und lokalen TTS-Stimmen gibt es für Deutsch, Japanisch oder Koreanisch?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Gelesen am 23. Dezember 2026: Die Liste der Piper-Sprachmodelle (Stimmen) nennt Deutsch (de_DE, darunter die CC0-lizenzierte Stimme Thorsten), Japanisch (ja_JP; die Stimme braucht Piper 1.7.0 oder neuer) und eine koreanische Stimme (ko_KR, kss), deren Modellkarte eine Datensatzlizenz CC BY-NC-SA 4.0 nennt — prüfen Sie sie vor kommerzieller Nutzung. XTTS v2 listet 17 Sprachen, darunter Deutsch, Japanisch und Koreanisch. Die Stimmliste von Kokoro-82M enthält keine deutschen oder koreanischen Stimmen.'
+            'text': 'Gelesen am 23. Dezember 2026: Die Liste der Piper-Sprachmodelle (Stimmen) nennt Deutsch (de_DE, darunter die CC0-lizenzierte Stimme Thorsten), Japanisch (ja_JP: hi_fi_captain mit Datensatzlizenz CC BY-NC-SA 4.0, vor kommerzieller Nutzung prüfen, und kokoro mit CC0; beide brauchen Piper 1.7.0 oder neuer) und eine koreanische Stimme (ko_KR, kss), deren Modellkarte eine Datensatzlizenz CC BY-NC-SA 4.0 nennt — prüfen Sie sie vor kommerzieller Nutzung. XTTS v2 listet 17 Sprachen, darunter Deutsch, Japanisch und Koreanisch. Die Stimmliste von Kokoro-82M enthält japanische Stimmen, aber keine deutschen oder koreanischen.'
           }
         },
         {
@@ -2120,7 +2110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Ist Piper schnell genug für einen Echtzeit-Sprachagenten?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Die Latenz hängt von Hardware, Stimme und Streaming-Aufbau ab, testen Sie also selbst. Als Anhaltspunkt: Picovoice, das eine konkurrierende On-Device-Engine verkauft, berichtet in einem eigenen Benchmark 1.720 ms bis zur ersten Sprachausgabe für Piper und 335 ms für ElevenLabs-Streaming (Blog vom 14. Juli 2026, aktualisiert am 18. August 2026); PromptQuorum hat diese Werte nicht nachgemessen.'
+            'text': 'Die Latenz hängt von Hardware, Stimme und Streaming-Aufbau ab, testen Sie also selbst. Als Anhaltspunkt: Picovoice, das eine konkurrierende On-Device-Engine verkauft, berichtet in einem eigenen Benchmark 1.720 ms bis zur ersten Sprachausgabe für Piper und 335 ms für ElevenLabs-Streaming (Blog vom 14. Juli 2026, aktualisiert am 18. August 2026); PromptQuorum hat diese Werte nicht nachgemessen. Die ElevenLabs-Zahl von Picovoice betrifft das Cloud-Angebot „ElevenLabs Streaming“ ohne genanntes Modell, die Piper-Zahl einen On-Device-Lauf auf nicht genannter Hardware; beide sind also nicht direkt vergleichbar.'
           }
         }
       ]
@@ -2146,14 +2136,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'ElevenLabs vs TTS local',
     targetKeywords: ['ElevenLabs vs Piper', 'TTS local', 'Piper TTS', 'XTTS v2', 'text-to-speech cloud vs local', 'TTS gratuit', 'clonage vocal', 'synthèse vocale hors ligne', 'alternative locale à ElevenLabs', 'alternative à Piper TTS'],
     twitterDescription: 'ElevenLabs liste le déploiement sur site et sur l\'appareil en accès anticipé (lu le 23 décembre 2026). Piper (CPU, GPL-3.0) et XTTS v2 (clonage, non commercial) fonctionnent en local.',
-    leadAnswerBlock: '**ElevenLabs est le choix le plus simple : cloud géré, niveau gratuit de 10 000 crédits, versions sur site et sur appareil en accès anticipé.** Piper est l\'option locale gratuite ; XTTS v2 clone localement mais exige un GPU, sans mise à jour de modèle depuis 2023.',
+    leadAnswerBlock: '**Pour la plupart des créateurs, ElevenLabs est probablement le plus simple : cloud géré, 10 000 crédits gratuits, versions sur site et sur appareil en accès anticipé.** Piper est l\'option locale gratuite ; XTTS v2 clone localement mais exige un GPU, sans mise à jour de modèle depuis 2023.',
     quickAnswerTop: {
       fr: {
         question: 'Dois-je utiliser ElevenLabs ou un TTS local ?',
-        answer: 'ElevenLabs est une plateforme cloud gérée — rapide, aboutie et sans gestion, avec un plan gratuit et une tarification API à l\'usage. Le TTS local (Piper, XTTS v2) vous donne le contrôle hors ligne mais exige configuration, matériel et responsabilité opérationnelle. Meilleur choix global : ElevenLabs. Meilleur pour les appareils hors ligne/embarqués : Piper. Meilleur pour le clonage vocal local : XTTS v2.',
+        answer: 'ElevenLabs est une plateforme cloud gérée — rapide, aboutie et sans gestion, avec un plan gratuit et une tarification API à l\'usage. Le TTS local (Piper, XTTS v2) vous donne le contrôle hors ligne mais exige configuration, matériel et responsabilité opérationnelle. Départ le plus simple pour la plupart des créateurs : ElevenLabs. Meilleur pour les appareils hors ligne/embarqués : Piper. Meilleur pour le clonage vocal local : XTTS v2.',
         bullets: [
-          'Lu le 23 décembre 2026 : ElevenLabs a publié Eleven v4 (90+ langues) le 28 septembre 2026. Piper est maintenu sur OHF-Voice/piper1-gpl (GPL-3.0 ; dernière version v1.9.2, 15 décembre 2026 ; son README indique que l\'Open Home Foundation cherche des mainteneurs), tandis que le dépôt d\'origine rhasspy/piper est archivé. XTTS v2 n\'a reçu aucune mise à jour de modèle depuis décembre 2023 ; ses poids restent sous la licence non commerciale CPML, et le fork communautaire idiap/coqui-ai-TTS est toujours mis à jour (v0.29.0, 17 décembre 2026). XTTS v2 prend en charge 17 langues.',
-          'ElevenLabs liste le déploiement sur site (On-Premise) et sur l\'appareil (On-Device) en accès anticipé (Early Access) via un formulaire de contact, et le déploiement VPC sur AWS SageMaker ou GCP Vertex comme disponible (blog ElevenLabs, 9 avril 2026 ; pages de déploiement lues le 23 décembre 2026). PromptQuorum n\'a trouvé aucun téléchargement ni installateur pour l\'un ou l\'autre sur [elevenlabs.io/pricing](https://elevenlabs.io/fr/pricing) le 23 décembre 2026.',
+          'Lu le 23 décembre 2026 : ElevenLabs a publié Eleven v4 (90+ langues) le 28 septembre 2026 (publication d\'ElevenLabs sur X). Piper est maintenu sur OHF-Voice/piper1-gpl (GPL-3.0 ; dernière version v1.9.2, 15 décembre 2026 ; son README indique que l\'Open Home Foundation cherche des mainteneurs), tandis que le dépôt d\'origine rhasspy/piper est archivé. XTTS v2 n\'a reçu aucune mise à jour de modèle depuis décembre 2023 ; ses poids restent sous la licence non commerciale CPML, et le fork communautaire idiap/coqui-ai-TTS est toujours mis à jour (v0.29.0, 17 décembre 2026). XTTS v2 prend en charge 17 langues.',
+          'ElevenLabs liste le déploiement sur site (On-Premise) et sur l\'appareil (On-Device) en accès anticipé (Early Access) via un lien de contact/liste d\'attente, et le déploiement VPC sur AWS SageMaker ou GCP Vertex comme disponible (blog ElevenLabs, 9 avril 2026 ; pages de déploiement lues le 23 décembre 2026). PromptQuorum n\'a trouvé aucun téléchargement ni installateur pour l\'un ou l\'autre sur [elevenlabs.io/pricing](https://elevenlabs.io/fr/pricing) le 23 décembre 2026.',
           'Forfaits ElevenLabs ([elevenlabs.io/pricing](https://elevenlabs.io/fr/pricing), lu le 23 décembre 2026 ; USD, hors taxes) : plan gratuit (10 000 crédits/mois), Starter 6 $/mois (30k crédits), Creator 22 $/mois (121k crédits), Pro 99 $/mois (600k crédits), Scale 299 $/mois, Business 990 $/mois. Propose aussi des crédits API à l\'usage sans abonnement.',
           'ElevenLabs a réduit ses tarifs API en libre-service jusqu\'à 55 % en mai 2026 et a introduit la facturation à l\'usage pour les développeurs qui ne veulent pas d\'abonnement mensuel.',
           'Piper : moteur gratuit sous licence GPL-3.0 (voix sous licences séparées), adapté CPU, fonctionne hors ligne une fois installé. Les licences de voix/modèle individuelles peuvent différer.',
@@ -2176,7 +2166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/elevenlabs-vs-local-tts-hero-fr.webp',
     toc: [
       { label: 'Réponse rapide', anchor: 'quick-answer' },
-      { label: 'Notre verdict', anchor: 'short-answer' },
+      { label: 'Verdict', anchor: 'short-answer' },
       { label: 'Points clés', anchor: 'tldr' },
       { label: 'Le parcours recommandé pour la plupart', anchor: 'recommended-path' },
       { label: 'En un coup d\'œil', anchor: 'at-a-glance' },
@@ -2220,7 +2210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         isTldr: true,
         items: [
-          'ElevenLabs est un cloud payant : 10 000 crédits gratuits par mois, forfaits payants à partir de 6 $/mois ; il liste le déploiement sur site et sur l\'appareil en accès anticipé via un formulaire de contact (lu le 23 décembre 2026).',
+          'ElevenLabs est un cloud payant : 10 000 crédits gratuits par mois, forfaits payants à partir de 6 $/mois ; il liste le déploiement sur site et sur l\'appareil en accès anticipé via un lien de contact/liste d\'attente (lu le 23 décembre 2026).',
           'Piper est gratuit, sous licence GPL-3.0, adapté au CPU et utilisable hors ligne ; il est maintenu sur OHF-Voice/piper1-gpl (v1.9.2).',
           'XTTS v2 clone une voix en local dans 17 langues sous licence non commerciale, exige un GPU et n\'a reçu aucune mise à jour de modèle depuis décembre 2023.',
           'Commencez par le forfait gratuit d\'ElevenLabs ; choisissez Piper pour un besoin hors ligne ou CPU seul, et XTTS v2 uniquement si vous avez besoin du clonage local et que la licence convient.'
@@ -2228,18 +2218,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'XTTS v2 n\'a reçu aucune mise à jour de modèle depuis décembre 2023 (son dépôt Hugging Face a été modifié pour la dernière fois le 11 décembre 2023). Le 3 février 2024, un mainteneur du dépôt d\'origine coqui-ai/TTS a écrit : « I don\'t plan to continue maintaining the code atm » ([issue GitHub 3488](https://github.com/coqui-ai/TTS/issues/3488)). Les poids restent sous la licence non commerciale CPML ; le projet est peut-être abandonné, vérifiez avant de vous y fier. Le fork communautaire idiap/coqui-ai-TTS est toujours mis à jour (v0.29.0, 17 décembre 2026).'
+            text: 'XTTS v2 n\'a reçu aucune mise à jour de modèle depuis décembre 2023 (son dépôt Hugging Face a été modifié pour la dernière fois le 11 décembre 2023). Le 3 février 2024, un mainteneur du dépôt d\'origine coqui-ai/TTS a écrit : « I don\'t plan to continue maintaining the code atm. things might change in the future. » ([issue GitHub 3488](https://github.com/coqui-ai/TTS/issues/3488)). Les poids restent sous la licence non commerciale CPML ; le projet est peut-être abandonné, vérifiez avant de vous y fier. Le fork communautaire idiap/coqui-ai-TTS est toujours mis à jour (v0.29.0, 17 décembre 2026).'
           }
         ]
       },
       intro: {
         id: 'quick-answer',
-        content: 'ElevenLabs est une plateforme vocale hébergée. Ses plans actuels regroupent la synthèse vocale avec d\'autres fonctionnalités vocales et médias ; les crédits sont partagés entre les produits. Son plan gratuit propose 10 000 crédits par mois, tandis que les plans payants ajoutent l\'accès à la licence commerciale et des quotas plus élevés. Vérifiez la page de tarification en direct avant de vous fier à un montant, car fonctionnalités, crédits et prix peuvent changer. ElevenLabs liste le déploiement sur site et sur l\'appareil en accès anticipé via un formulaire de contact, et le déploiement VPC comme disponible (blog ElevenLabs, 9 avril 2026 ; pages lues le 23 décembre 2026).\n\nPiper est un moteur TTS local open source. Le dépôt activement maintenu (OHF-Voice/piper1-gpl) est sous licence GPL-3.0 ; une version antérieure du projet était sous licence MIT avant que ce dépôt ne soit archivé — ne présumez donc pas la licence MIT sans vérifier. Les licences et l\'usage prévu des jeux de données/checkpoints vocaux individuels peuvent différer de la licence du moteur et entre eux. Traitez la licence du moteur et celle de la voix/du modèle sélectionné comme des questions distinctes, et vérifiez les deux sur le dépôt actuel avant tout usage commercial.\n\nXTTS v2 et d\'autres stacks locaux capables de clonage peuvent vous offrir plus de contrôle local, mais exigent souvent plus de configuration, un matériel plus lourd et un examen plus attentif des conditions de modèle, de voix et d\'usage commercial.\n\nLa bonne décision n\'est donc pas « quelle voix est la meilleure ? ». C\'est : **voulez-vous un service de production qui masque l\'infrastructure, ou un système vocal local que vous exploitez et contrôlez vous-même ?**\n\nLes prix de ce guide ont été lus sur [elevenlabs.io/pricing](https://elevenlabs.io/fr/pricing) le 23 décembre 2026 — confirmez les chiffres actuels sur cette page avant de décider, car les fournisseurs modifient leurs forfaits et leurs crédits sans préavis.'
+        content: 'ElevenLabs est une plateforme vocale hébergée. Ses plans actuels regroupent la synthèse vocale avec d\'autres fonctionnalités vocales et médias ; les crédits sont partagés entre les produits. Son plan gratuit propose 10 000 crédits par mois, tandis que les plans payants ajoutent l\'accès à la licence commerciale et des quotas plus élevés. Vérifiez la page de tarification en direct avant de vous fier à un montant, car fonctionnalités, crédits et prix peuvent changer. ElevenLabs liste le déploiement sur site et sur l\'appareil en accès anticipé via un lien de contact/liste d\'attente, et le déploiement VPC comme disponible (blog ElevenLabs, 9 avril 2026 ; pages lues le 23 décembre 2026).\n\nPiper est un moteur TTS local open source. Le dépôt activement maintenu (OHF-Voice/piper1-gpl) est sous licence GPL-3.0 ; une version antérieure du projet était sous licence MIT avant que ce dépôt ne soit archivé — ne présumez donc pas la licence MIT sans vérifier. Les licences et l\'usage prévu des jeux de données/checkpoints vocaux individuels peuvent différer de la licence du moteur et entre eux. Traitez la licence du moteur et celle de la voix/du modèle sélectionné comme des questions distinctes, et vérifiez les deux sur le dépôt actuel avant tout usage commercial.\n\nXTTS v2 et d\'autres stacks locaux capables de clonage peuvent vous offrir plus de contrôle local, mais exigent souvent plus de configuration, un matériel plus lourd et un examen plus attentif des conditions de modèle, de voix et d\'usage commercial.\n\nLa bonne décision n\'est donc pas « quelle voix est la meilleure ? ». C\'est : **voulez-vous un service de production qui masque l\'infrastructure, ou un système vocal local que vous exploitez et contrôlez vous-même ?**\n\nLes prix de ce guide ont été lus sur [elevenlabs.io/pricing](https://elevenlabs.io/fr/pricing) le 23 décembre 2026 — confirmez les chiffres actuels sur cette page avant de décider, car les fournisseurs modifient leurs forfaits et leurs crédits sans préavis.'
       },
       shortAnswer: {
         id: 'short-answer',
-        title: 'Notre verdict',
-        content: '🏆 **Meilleur choix global :** ElevenLabs — le chemin le plus simple vers une voix professionnelle aboutie, sans configuration locale.\n💰 **Meilleur TTS gratuit/local :** Piper — gratuit, sous licence GPL-3.0, adapté CPU et capable hors ligne.\n🔒 **Meilleur pour le clonage vocal local :** XTTS v2 — clone une voix à partir d\'un court extrait de référence, sur un matériel que vous contrôlez.\n⚡ **Meilleur pour obtenir une voix off dès aujourd\'hui :** ElevenLabs.\n🖥️ **Meilleur pour Raspberry Pi / CPU-only :** Piper.\n🧑‍💻 **Meilleur pour les développeurs voulant un contrôle local maximal :** XTTS v2.\n\nPour la plupart des créateurs et des entreprises, commencez avec ElevenLabs. Pour les usages hors ligne, sensibles en confidentialité ou embarqués, regardez Piper. Pour le clonage vocal local, étudiez XTTS v2 et les modèles locaux comparables.',
+        title: 'Verdict',
+        content: '🏆 **Départ le plus simple pour la plupart des créateurs :** ElevenLabs — le chemin le plus simple vers une voix professionnelle aboutie, sans configuration locale.\n💰 **Meilleur TTS gratuit/local :** Piper — gratuit, sous licence GPL-3.0, adapté CPU et capable hors ligne.\n🔒 **Meilleur pour le clonage vocal local :** XTTS v2 — clone une voix à partir d\'un court extrait de référence, sur un matériel que vous contrôlez.\n⚡ **Meilleur pour obtenir une voix off dès aujourd\'hui :** ElevenLabs.\n🖥️ **Meilleur pour Raspberry Pi / CPU-only :** Piper.\n🧑‍💻 **Meilleur pour les développeurs voulant un contrôle local maximal :** XTTS v2.\n\nPour la plupart des créateurs et des entreprises, commencez avec ElevenLabs. Pour les usages hors ligne, sensibles en confidentialité ou embarqués, regardez Piper. Pour le clonage vocal local, étudiez XTTS v2 et les modèles locaux comparables.',
         decisionBlock: {
           title: 'Choisissez votre approche TTS',
           cloudIf: [
@@ -2446,7 +2436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'Le TTS local échange une dépense de service récurrente contre une configuration initiale et une responsabilité continue. C\'est un bon compromis quand vous avez besoin de contrôle ; c\'est généralement un mauvais compromis si vous avez juste besoin d\'une voix off soignée avant une échéance de publication.'
           }
         ],
-        blockquote: '**Vous voulez un contrôle hors ligne complet pour un assistant vocal ou un produit embarqué ?** Piper est le moteur TTS local le plus accessible pour les débutants. Pour le clonage vocal, Coqui TTS et XTTS v2 offrent des alternatives axées confidentialité. [Explorer Piper →](https://github.com/OHF-Voice/piper1-gpl)'
+        blockquote: '**Vous voulez un contrôle hors ligne complet pour un assistant vocal ou un produit embarqué ?** Piper est un moteur TTS local adapté aux débutants. Pour le clonage vocal, Coqui TTS et XTTS v2 offrent des alternatives pouvant fonctionner entièrement sur votre propre matériel. [Explorer Piper →](https://github.com/OHF-Voice/piper1-gpl)'
       },
       comparisonTable: {
         itemHeadings: true,
@@ -2516,13 +2506,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Dimension: 'Fonctionnement CPU seul',
-            ElevenLabs: 'Non applicable (hébergé cloud)',
+            ElevenLabs: 'Hébergé cloud ; On-Device en accès anticipé (entreprise)',
             Piper: 'Excellent — conçu pour un usage CPU seul',
             'XTTS v2 or Similar Local Cloning Stack': 'Possible mais lent ; GPU généralement recommandé'
           },
           {
             Dimension: 'Raspberry Pi',
-            ElevenLabs: 'Non applicable (hébergé cloud)',
+            ElevenLabs: 'Hébergé cloud ; On-Device en accès anticipé (entreprise)',
             Piper: 'Excellent — une cible de déploiement courante',
             'XTTS v2 or Similar Local Cloning Stack': 'Pas pratique — un calcul de classe GPU est normalement requis'
           },
@@ -2567,7 +2557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '': 'Rôle', 'Piper': 'Moteur TTS local léger', 'XTTS v2': 'Moteur de clonage vocal local' },
           { '': 'Matériel', 'Piper': 'CPU, y compris Raspberry Pi', 'XTTS v2': 'GPU préférable, nettement plus lourd' },
           { '': 'Vitesse', 'Piper': 'Rapide', 'XTTS v2': 'Plus lent, axé qualité et clonage' },
-          { '': 'Clonage vocal', 'Piper': 'Non', 'XTTS v2': 'Oui, à partir d\'un court clip de référence' },
+          { '': 'Clonage vocal', 'Piper': 'Pas intégré (voir FAQ)', 'XTTS v2': 'Oui, à partir d\'un court clip de référence' },
           { '': 'Multilingue', 'Piper': 'Nombreux paquets vocaux communautaires', 'XTTS v2': '17 langues, avec clonage inter-langues' },
           { '': 'Complexité', 'Piper': 'Faible — une construction d\'assistant léger', 'XTTS v2': 'Plus élevée — plus de configuration et d\'examen des licences' },
         ],
@@ -2645,7 +2635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Pouvez-vous exécuter le logiciel ou le modèle commercialement ?** La licence du moteur n\'est pas toujours toute la réponse. Vérifiez aussi la licence du modèle/checkpoint et des données vocales. La page de licences de Piper indique que le projet n\'accorde aucune licence sur les modèles de voix ; le corpus de la voix de base lessac est sous licence pour « la recherche et l\'exploration des technologies vocales », beaucoup de voix en sont dérivées par réglage fin, et la page d\'usage commercial liste les voix dont toute la chaîne d\'entraînement autorise l\'usage commercial (lu le 23 décembre 2026).',
           '**Pouvez-vous utiliser une voix spécifique ?** Une voix téléchargée, synthétique ou clonée peut avoir des droits, un consentement, un contrat et des considérations d\'usurpation d\'identité distincts.',
-          '**Où vont les données ?** Un stack local peut garder l\'inférence dans votre environnement choisi s\'il est configuré ainsi. Une plateforme cloud traite les requêtes selon ses conditions, son architecture et ses paramètres de compte actuels. Confirmez les détails applicables à votre compte et cas d\'usage. ElevenLabs documente une résidence des données dans l\'UE, en Inde et à Singapour pour les clients Enterprise, ainsi qu\'un mode Zero Retention optionnel pour les produits API éligibles (documentation ElevenLabs, lue le 23 décembre 2026).'
+          '**Où vont les données ?** Un stack local peut garder l\'inférence dans votre environnement choisi s\'il est configuré ainsi. Une plateforme cloud traite les requêtes selon ses conditions, son architecture et ses paramètres de compte actuels. Confirmez les détails applicables à votre compte et cas d\'usage. ElevenLabs documente une résidence des données dans l\'UE, en Inde et à Singapour pour les clients Enterprise, ainsi qu\'un mode Zero Retention optionnel (disponibilité variable ; voir la documentation ElevenLabs, lue le 23 décembre 2026).'
         ],
         callouts: [
           {
@@ -2688,7 +2678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Vous avez besoin d\'un fonctionnement hors ligne sans contrat entreprise (le déploiement sur l\'appareil et sur site est listé en accès anticipé).',
           'Vos données ne peuvent pas quitter votre propre infrastructure (le déploiement VPC s\'exécute dans votre propre compte cloud ; le déploiement sur site est listé en accès anticipé).',
-          'Vous déployez sur Raspberry Pi ou autre matériel embarqué.',
+          'Vous déployez sur du matériel embarqué et ne remplissez pas les conditions de l\'accès anticipé On-Device pour entreprises.',
           'Vous avez besoin d\'une inférence locale à très haut volume où la tarification cloud à l\'usage devient non rentable.',
           'Vous voulez un contrôle complet sur le stack d\'inférence, pas seulement la sortie.'
         ]
@@ -2781,7 +2771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Piper peut-il cloner des voix ?',
-            a: 'Non. Piper est un moteur TTS local léger conçu pour la vitesse et une faible utilisation des ressources, pas pour le clonage vocal. Si vous avez besoin de clonage, XTTS v2 ou un stack similaire capable de clonage est le bon outil.'
+            a: 'Pas en fonction intégrée. Le README et la documentation de Piper (lus le 23 décembre 2026) décrivent un moteur TTS et l\'entraînement de nouvelles voix, pas le clonage à partir d\'un court extrait ; le README cite un moteur tiers qui ajoute le clonage OpenVoice V2 par-dessus Piper. Pour le clonage à partir d\'un court extrait, XTTS v2 le documente directement.'
           },
           {
             q: 'XTTS v2 peut-il cloner une voix ?',
@@ -2789,7 +2779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'XTTS v2 peut-il être utilisé commercialement ?',
-            a: 'Pas pour un usage générateur de revenus, d\'après le texte de licence publié avec les poids. La Coqui Public Model License 1.0.0 fournie avec XTTS v2 liste des usages non commerciaux (usage personnel, tests ou évaluation par des entreprises commerciales, recherche non commerciale, usage caritatif) et indique que « use for revenue-generating activity » n\'est pas un but non commercial (texte de licence sur Hugging Face, lu le 23 décembre 2026). PromptQuorum n\'a trouvé aucune offre de licence commerciale sur [coqui.ai](https://coqui.ai), dont le domaine affichait un avis d\'enregistrement expiré le 23 décembre 2026. Ce n\'est pas un conseil juridique ; vérifiez séparément le checkpoint, les données vocales et le consentement.'
+            a: 'Pas pour un usage générateur de revenus, d\'après le texte de licence publié avec les poids. La Coqui Public Model License 1.0.0 fournie avec XTTS v2 liste des usages non commerciaux (usage personnel, tests ou évaluation par des entreprises commerciales, recherche non commerciale, usage caritatif) avec la condition « only so far as you do not receive any direct or indirect payment » et indique que « use for revenue-generating activity » n\'est pas un but non commercial (texte de licence sur Hugging Face, lu le 23 décembre 2026). PromptQuorum n\'a trouvé aucune offre de licence commerciale sur [coqui.ai](https://coqui.ai), dont le domaine affichait un avis d\'enregistrement expiré le 23 décembre 2026 (cela peut changer). Ce n\'est pas un conseil juridique ; vérifiez séparément le checkpoint, les données vocales et le consentement.'
           },
           {
             q: 'Piper fonctionne-t-il sans GPU ?',
@@ -2805,19 +2795,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe-t-il une version locale d\'ElevenLabs (modèle Eleven Labs local) ?',
-            a: 'Seulement en accès anticipé pour les entreprises. ElevenLabs liste le déploiement sur site (serveurs propres avec GPU, destiné aux gouvernements, au secteur public et aux entreprises réglementées) et le déploiement sur l\'appareil (voix hors ligne pour véhicules, robots, objets portés et appareils grand public) en accès anticipé, sur demande via un formulaire de contact ; le déploiement VPC sur AWS SageMaker ou GCP Vertex est décrit comme disponible (blog ElevenLabs, 9 avril 2026 ; pages de déploiement lues le 23 décembre 2026). Le blog attendait de premières versions au premier semestre 2026, et PromptQuorum n\'a trouvé aucun téléchargement ni installateur public sur la page tarifaire. Pour un modèle que vous pouvez télécharger et exécuter vous-même, les options les plus proches sont Piper (gratuit, GPL-3.0, adapté au CPU, fonctionne hors ligne) et XTTS v2 (clonage vocal local à partir d\'un court extrait, licence non commerciale CPML, GPU recommandé). Ni l\'un ni l\'autre n\'est un modèle ElevenLabs, et aucun n\'offre sa bibliothèque de voix ni son service géré.'
+            a: 'ElevenLabs liste des options pour entreprises : déploiement sur site et sur l\'appareil en accès anticipé (demande via un lien de contact/liste d\'attente) et déploiement VPC sur AWS SageMaker ou GCP Vertex comme disponible (blog ElevenLabs, 9 avril 2026 ; pages de déploiement lues le 23 décembre 2026). Le blog attendait de premières versions au premier semestre 2026, et PromptQuorum n\'a trouvé aucun téléchargement ni installateur public sur la page tarifaire. Pour un modèle que vous pouvez télécharger et exécuter vous-même, les options les plus proches sont Piper (gratuit, GPL-3.0, adapté au CPU, fonctionne hors ligne) et XTTS v2 (clonage vocal local à partir d\'un court extrait, licence non commerciale CPML, GPU recommandé). Ni l\'un ni l\'autre n\'est un modèle ElevenLabs, et aucun n\'offre sa bibliothèque de voix ni son service géré.'
           },
           {
             q: 'Quelle est une bonne alternative à Piper ?',
-            a: 'Cela dépend de ce qui vous manque dans Piper. Pour le clonage vocal : XTTS v2 (17 langues, licence non commerciale, GPU recommandé). Pour un petit modèle gratuit de 54 voix fixes en 8 langues sous licence permissive Apache 2.0 : Kokoro-82M, bien que son dépôt officiel n\'ait pas été mis à jour depuis le 6 août 2025 (GitHub, lu le 23 décembre 2026). Pour un service géré avec clonage et 90+ langues : ElevenLabs. Chatterbox est sous licence MIT, mais son dépôt indique : « Chatterbox is retired research and is no longer maintained ».'
+            a: 'Cela dépend de ce qui vous manque dans Piper. Pour le clonage vocal : XTTS v2 (17 langues, licence non commerciale, GPU recommandé). Pour un petit modèle gratuit de 54 voix fixes en 8 langues sous licence permissive Apache 2.0 : Kokoro-82M, bien que son dépôt officiel n\'ait pas été mis à jour depuis le 6 août 2025 (GitHub, lu le 23 décembre 2026). Pour un service géré avec clonage et 90+ langues : ElevenLabs. Chatterbox est sous licence MIT, mais son README indique, dans une note datée d\'août 2026 : « Chatterbox is retired research and is no longer maintained. »'
           },
           {
             q: 'Quel TTS local propose des voix allemandes, japonaises ou coréennes ?',
-            a: 'Lu le 23 décembre 2026 : la liste de voix de Piper cite l\'allemand (de_DE, dont la voix Thorsten sous licence CC0), le japonais (ja_JP ; la voix exige Piper 1.7.0 ou une version ultérieure) et une voix coréenne (ko_KR, kss) dont la fiche de modèle cite une licence de jeu de données CC BY-NC-SA 4.0 : vérifiez-la avant tout usage commercial. XTTS v2 liste 17 langues, dont l\'allemand, le japonais et le coréen. La liste de voix de Kokoro-82M ne contient aucune voix allemande ni coréenne.'
+            a: 'Lu le 23 décembre 2026 : la liste de voix de Piper cite l\'allemand (de_DE, dont la voix Thorsten sous licence CC0), le japonais (ja_JP : hi_fi_captain avec une licence de jeu de données CC BY-NC-SA 4.0, à vérifier avant tout usage commercial, et kokoro sous CC0 ; les deux exigent Piper 1.7.0 ou une version ultérieure) et une voix coréenne (ko_KR, kss) dont la fiche de modèle cite une licence de jeu de données CC BY-NC-SA 4.0 : vérifiez-la avant tout usage commercial. XTTS v2 liste 17 langues, dont l\'allemand, le japonais et le coréen. La liste de voix de Kokoro-82M contient des voix japonaises, mais aucune voix allemande ni coréenne.'
           },
           {
             q: 'Piper est-il assez rapide pour un agent vocal en temps réel ?',
-            a: 'La latence dépend du matériel, de la voix et de la configuration de streaming : testez la vôtre. À titre indicatif, Picovoice, qui vend un moteur concurrent sur l\'appareil, rapporte dans son propre benchmark 1 720 ms jusqu\'à la première parole pour Piper et 335 ms pour le streaming d\'ElevenLabs (blog du 14 juillet 2026, mis à jour le 18 août 2026) ; PromptQuorum n\'a pas reproduit ces chiffres.'
+            a: 'La latence dépend du matériel, de la voix et de la configuration de streaming : testez la vôtre. À titre indicatif, Picovoice, qui vend un moteur concurrent sur l\'appareil, rapporte dans son propre benchmark 1 720 ms jusqu\'à la première parole pour Piper et 335 ms pour le streaming d\'ElevenLabs (blog du 14 juillet 2026, mis à jour le 18 août 2026) ; PromptQuorum n\'a pas reproduit ces chiffres. Le chiffre ElevenLabs de Picovoice concerne le service cloud « ElevenLabs Streaming » sans modèle précisé, et le chiffre Piper une exécution sur l\'appareil sur un matériel non précisé ; les deux ne sont donc pas directement comparables.'
           }
         ]
       },
@@ -2855,11 +2845,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Informations actuelles sur les plans, crédits et usage ; vérifiez les conditions en direct avant achat.'
           },
           {
-            url: 'https://elevenlabs.io/affiliates',
-            title: 'Programme d\'affiliation ElevenLabs',
-            description: 'Informations officielles sur le programme d\'affiliation.'
-          },
-          {
             url: 'https://elevenlabs.io/fr/blog/weve-lowered-api-agents-pricing-and-introduced-pay-as-you-go',
             title: 'ElevenLabs: Lowered API & Agents Pricing, Introduced Pay-As-You-Go',
             description: 'Annonce officielle des baisses de tarifs API de mai 2026 (jusqu\'à 55 % sur la synthèse vocale) et de la nouvelle facturation à l\'usage.'
@@ -2872,7 +2857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://elevenlabs.io/fr/on-prem-deployments',
             title: 'ElevenLabs On-Premise Deployments',
-            description: 'Page d\'accès anticipé avec formulaire de contact ; lue le 23 décembre 2026.'
+            description: 'Page d\'accès anticipé avec lien de contact/liste d\'attente ; lue le 23 décembre 2026.'
           },
           {
             url: 'https://elevenlabs.io/docs/overview/administration/data-residency',
@@ -3109,7 +3094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Piper peut-il cloner des voix ?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Non. Piper est un moteur TTS local léger conçu pour la vitesse et une faible utilisation des ressources, pas pour le clonage vocal. Si vous avez besoin de clonage, XTTS v2 ou un stack similaire capable de clonage est le bon outil.'
+            'text': 'Pas en fonction intégrée. Le README et la documentation de Piper (lus le 23 décembre 2026) décrivent un moteur TTS et l\'entraînement de nouvelles voix, pas le clonage à partir d\'un court extrait ; le README cite un moteur tiers qui ajoute le clonage OpenVoice V2 par-dessus Piper. Pour le clonage à partir d\'un court extrait, XTTS v2 le documente directement.'
           }
         },
         {
@@ -3125,7 +3110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'XTTS v2 peut-il être utilisé commercialement ?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Pas pour un usage générateur de revenus, d\'après le texte de licence publié avec les poids. La Coqui Public Model License 1.0.0 fournie avec XTTS v2 liste des usages non commerciaux (usage personnel, tests ou évaluation par des entreprises commerciales, recherche non commerciale, usage caritatif) et indique que « use for revenue-generating activity » n\'est pas un but non commercial (texte de licence sur Hugging Face, lu le 23 décembre 2026). PromptQuorum n\'a trouvé aucune offre de licence commerciale sur [coqui.ai](https://coqui.ai), dont le domaine affichait un avis d\'enregistrement expiré le 23 décembre 2026. Ce n\'est pas un conseil juridique ; vérifiez séparément le checkpoint, les données vocales et le consentement.'
+            'text': 'Pas pour un usage générateur de revenus, d\'après le texte de licence publié avec les poids. La Coqui Public Model License 1.0.0 fournie avec XTTS v2 liste des usages non commerciaux (usage personnel, tests ou évaluation par des entreprises commerciales, recherche non commerciale, usage caritatif) avec la condition « only so far as you do not receive any direct or indirect payment » et indique que « use for revenue-generating activity » n\'est pas un but non commercial (texte de licence sur Hugging Face, lu le 23 décembre 2026). PromptQuorum n\'a trouvé aucune offre de licence commerciale sur [coqui.ai](https://coqui.ai), dont le domaine affichait un avis d\'enregistrement expiré le 23 décembre 2026 (cela peut changer). Ce n\'est pas un conseil juridique ; vérifiez séparément le checkpoint, les données vocales et le consentement.'
           }
         },
         {
@@ -3157,7 +3142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Existe-t-il une version locale d\'ElevenLabs (modèle Eleven Labs local) ?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Seulement en accès anticipé pour les entreprises. ElevenLabs liste le déploiement sur site (serveurs propres avec GPU, destiné aux gouvernements, au secteur public et aux entreprises réglementées) et le déploiement sur l\'appareil (voix hors ligne pour véhicules, robots, objets portés et appareils grand public) en accès anticipé, sur demande via un formulaire de contact ; le déploiement VPC sur AWS SageMaker ou GCP Vertex est décrit comme disponible (blog ElevenLabs, 9 avril 2026 ; pages de déploiement lues le 23 décembre 2026). Le blog attendait de premières versions au premier semestre 2026, et PromptQuorum n\'a trouvé aucun téléchargement ni installateur public sur la page tarifaire. Pour un modèle que vous pouvez télécharger et exécuter vous-même, les options les plus proches sont Piper (gratuit, GPL-3.0, adapté au CPU, fonctionne hors ligne) et XTTS v2 (clonage vocal local à partir d\'un court extrait, licence non commerciale CPML, GPU recommandé). Ni l\'un ni l\'autre n\'est un modèle ElevenLabs, et aucun n\'offre sa bibliothèque de voix ni son service géré.'
+            'text': 'ElevenLabs liste des options pour entreprises : déploiement sur site et sur l\'appareil en accès anticipé (demande via un lien de contact/liste d\'attente) et déploiement VPC sur AWS SageMaker ou GCP Vertex comme disponible (blog ElevenLabs, 9 avril 2026 ; pages de déploiement lues le 23 décembre 2026). Le blog attendait de premières versions au premier semestre 2026, et PromptQuorum n\'a trouvé aucun téléchargement ni installateur public sur la page tarifaire. Pour un modèle que vous pouvez télécharger et exécuter vous-même, les options les plus proches sont Piper (gratuit, GPL-3.0, adapté au CPU, fonctionne hors ligne) et XTTS v2 (clonage vocal local à partir d\'un court extrait, licence non commerciale CPML, GPU recommandé). Ni l\'un ni l\'autre n\'est un modèle ElevenLabs, et aucun n\'offre sa bibliothèque de voix ni son service géré.'
           }
         },
         {
@@ -3165,7 +3150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Quelle est une bonne alternative à Piper ?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Cela dépend de ce qui vous manque dans Piper. Pour le clonage vocal : XTTS v2 (17 langues, licence non commerciale, GPU recommandé). Pour un petit modèle gratuit de 54 voix fixes en 8 langues sous licence permissive Apache 2.0 : Kokoro-82M, bien que son dépôt officiel n\'ait pas été mis à jour depuis le 6 août 2025 (GitHub, lu le 23 décembre 2026). Pour un service géré avec clonage et 90+ langues : ElevenLabs. Chatterbox est sous licence MIT, mais son dépôt indique : « Chatterbox is retired research and is no longer maintained ».'
+            'text': 'Cela dépend de ce qui vous manque dans Piper. Pour le clonage vocal : XTTS v2 (17 langues, licence non commerciale, GPU recommandé). Pour un petit modèle gratuit de 54 voix fixes en 8 langues sous licence permissive Apache 2.0 : Kokoro-82M, bien que son dépôt officiel n\'ait pas été mis à jour depuis le 6 août 2025 (GitHub, lu le 23 décembre 2026). Pour un service géré avec clonage et 90+ langues : ElevenLabs. Chatterbox est sous licence MIT, mais son README indique, dans une note datée d\'août 2026 : « Chatterbox is retired research and is no longer maintained. »'
           }
         },
         {
@@ -3173,7 +3158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Quel TTS local propose des voix allemandes, japonaises ou coréennes ?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Lu le 23 décembre 2026 : la liste de voix de Piper cite l\'allemand (de_DE, dont la voix Thorsten sous licence CC0), le japonais (ja_JP ; la voix exige Piper 1.7.0 ou une version ultérieure) et une voix coréenne (ko_KR, kss) dont la fiche de modèle cite une licence de jeu de données CC BY-NC-SA 4.0 : vérifiez-la avant tout usage commercial. XTTS v2 liste 17 langues, dont l\'allemand, le japonais et le coréen. La liste de voix de Kokoro-82M ne contient aucune voix allemande ni coréenne.'
+            'text': 'Lu le 23 décembre 2026 : la liste de voix de Piper cite l\'allemand (de_DE, dont la voix Thorsten sous licence CC0), le japonais (ja_JP : hi_fi_captain avec une licence de jeu de données CC BY-NC-SA 4.0, à vérifier avant tout usage commercial, et kokoro sous CC0 ; les deux exigent Piper 1.7.0 ou une version ultérieure) et une voix coréenne (ko_KR, kss) dont la fiche de modèle cite une licence de jeu de données CC BY-NC-SA 4.0 : vérifiez-la avant tout usage commercial. XTTS v2 liste 17 langues, dont l\'allemand, le japonais et le coréen. La liste de voix de Kokoro-82M contient des voix japonaises, mais aucune voix allemande ni coréenne.'
           }
         },
         {
@@ -3181,7 +3166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Piper est-il assez rapide pour un agent vocal en temps réel ?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'La latence dépend du matériel, de la voix et de la configuration de streaming : testez la vôtre. À titre indicatif, Picovoice, qui vend un moteur concurrent sur l\'appareil, rapporte dans son propre benchmark 1 720 ms jusqu\'à la première parole pour Piper et 335 ms pour le streaming d\'ElevenLabs (blog du 14 juillet 2026, mis à jour le 18 août 2026) ; PromptQuorum n\'a pas reproduit ces chiffres.'
+            'text': 'La latence dépend du matériel, de la voix et de la configuration de streaming : testez la vôtre. À titre indicatif, Picovoice, qui vend un moteur concurrent sur l\'appareil, rapporte dans son propre benchmark 1 720 ms jusqu\'à la première parole pour Piper et 335 ms pour le streaming d\'ElevenLabs (blog du 14 juillet 2026, mis à jour le 18 août 2026) ; PromptQuorum n\'a pas reproduit ces chiffres. Le chiffre ElevenLabs de Picovoice concerne le service cloud « ElevenLabs Streaming » sans modèle précisé, et le chiffre Piper une exécution sur l\'appareil sur un matériel non précisé ; les deux ne sont donc pas directement comparables.'
           }
         }
       ]
@@ -3207,14 +3192,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'ElevenLabs对比本地TTS',
     targetKeywords: ['ElevenLabs对比Piper', '本地TTS', 'Piper TTS', 'XTTS v2', '云端与本地文本转语音', '免费TTS', '声音克隆', '离线语音合成', 'ElevenLabs本地替代', 'Piper TTS替代'],
     twitterDescription: 'ElevenLabs 将本地部署和设备端部署列为早期访问(2026 年 12 月 23 日读取)。Piper(CPU、GPL-3.0)和 XTTS v2(克隆、非商业)可在本地运行。',
-    leadAnswerBlock: '**ElevenLabs 是最简单的选择：托管云服务，有 1 万积分的免费额度；它把本地部署和设备端版本列为早期访问。** Piper 是免费、对 CPU 友好的本地方案；XTTS v2 支持本地声音克隆，但需要 GPU，且自 2023 年起没有模型更新。',
+    leadAnswerBlock: '**对大多数创作者而言，ElevenLabs 很可能是最简单的起点：托管云服务，有 1 万积分的免费额度；它把本地部署和设备端版本列为早期访问。** Piper 是免费、对 CPU 友好的本地方案；XTTS v2 支持本地声音克隆，但需要 GPU，且自 2023 年起没有模型更新。',
     quickAnswerTop: {
       zh: {
         question: '我该用ElevenLabs还是本地TTS？',
-        answer: 'ElevenLabs是一个托管云平台——快速、成品化、无需操心，有免费版和按使用付费的API定价。本地TTS（Piper、XTTS v2）能给你离线控制权，但需要搭建、硬件投入和运维责任。综合最佳：ElevenLabs。离线/嵌入式设备最佳：Piper。本地声音克隆最佳：XTTS v2。',
+        answer: 'ElevenLabs是一个托管云平台——快速、成品化、无需操心，有免费版和按使用付费的API定价。本地TTS（Piper、XTTS v2）能给你离线控制权，但需要搭建、硬件投入和运维责任。对大多数创作者最容易上手：ElevenLabs。离线/嵌入式设备最佳：Piper。本地声音克隆最佳：XTTS v2。',
         bullets: [
-          '2026 年 12 月 23 日读取：ElevenLabs 已于 2026 年 9 月 28 日发布 Eleven v4(90 多种语言)。Piper 目前在 OHF-Voice/piper1-gpl 维护(GPL-3.0；最新版本 v1.9.2，2026 年 12 月 15 日；其 README 称 Open Home Foundation 正在寻找维护者)，原 rhasspy/piper 仓库已归档。XTTS v2 自 2023 年 12 月起没有模型更新，权重仍采用非商业的 CPML 许可，社区工具包分支 idiap/coqui-ai-TTS 仍在更新(v0.29.0，2026 年 12 月 17 日)。XTTS v2 支持 17 种语言。',
-          'ElevenLabs 将本地部署(On-Premise)和设备端部署(On-Device)列为早期访问(Early Access)，需通过联系表单申请；并将 AWS SageMaker 或 GCP Vertex 上的 VPC 部署列为可用(ElevenLabs 博客，2026 年 4 月 9 日；部署页面于 2026 年 12 月 23 日读取)。2026 年 12 月 23 日，PromptQuorum 在 [elevenlabs.io/pricing](https://elevenlabs.io/zh/pricing) 上没有找到这两者的下载或安装程序。',
+          '2026 年 12 月 23 日读取：ElevenLabs 已于 2026 年 9 月 28 日发布 Eleven v4(90 多种语言；来源：ElevenLabs 在 X 上的帖子)。Piper 目前在 OHF-Voice/piper1-gpl 维护(GPL-3.0；最新版本 v1.9.2，2026 年 12 月 15 日；其 README 称 Open Home Foundation 正在寻找维护者)，原 rhasspy/piper 仓库已归档。XTTS v2 自 2023 年 12 月起没有模型更新，权重仍采用非商业的 CPML 许可，社区工具包分支 idiap/coqui-ai-TTS 仍在更新(v0.29.0，2026 年 12 月 17 日)。XTTS v2 支持 17 种语言。',
+          'ElevenLabs 将本地部署(On-Premise)和设备端部署(On-Device)列为早期访问(Early Access)，需通过联系/候补名单链接申请；并将 AWS SageMaker 或 GCP Vertex 上的 VPC 部署列为可用(ElevenLabs 博客，2026 年 4 月 9 日；部署页面于 2026 年 12 月 23 日读取)。2026 年 12 月 23 日，PromptQuorum 在 [elevenlabs.io/pricing](https://elevenlabs.io/zh/pricing) 上没有找到这两者的下载或安装程序。',
           'ElevenLabs 套餐（[elevenlabs.io/pricing](https://elevenlabs.io/zh/pricing)，2026 年 12 月 23 日读取；美元，不含税）：免费版（每月1万额度）、Starter每月6美元（3万额度）、Creator每月22美元（12.1万额度）、Pro每月99美元（60万额度）、Scale每月299美元、Business每月990美元。还提供无需订阅的按使用付费API额度。',
           'ElevenLabs于2026年5月将自助API价格最多下调55%，并为不想按月订阅的开发者推出了按使用付费方案。',
           'Piper：免费引擎，采用GPL-3.0许可（语音单独授权），对CPU友好，安装后可离线运行。个别语音/模型许可可能不同。',
@@ -3237,7 +3222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/elevenlabs-vs-local-tts-hero-zh.webp',
     toc: [
       { label: '快速答案', anchor: 'quick-answer' },
-      { label: '我们的结论', anchor: 'short-answer' },
+      { label: '结论', anchor: 'short-answer' },
       { label: '核心要点', anchor: 'tldr' },
       { label: '大多数人的推荐路径', anchor: 'recommended-path' },
       { label: '一览表', anchor: 'at-a-glance' },
@@ -3281,7 +3266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         isTldr: true,
         items: [
-          'ElevenLabs 是付费云服务：每月 1 万免费积分，付费套餐每月 6 美元起；它把本地部署和设备端部署列为早期访问，需通过联系表单申请(2026 年 12 月 23 日读取)。',
+          'ElevenLabs 是付费云服务：每月 1 万免费积分，付费套餐每月 6 美元起；它把本地部署和设备端部署列为早期访问，需通过联系/候补名单链接申请(2026 年 12 月 23 日读取)。',
           'Piper 免费、采用 GPL-3.0 许可、对 CPU 友好，可离线使用；目前在 OHF-Voice/piper1-gpl 维护(v1.9.2)。',
           'XTTS v2 采用非商业许可，支持 17 种语言的本地声音克隆，需要 GPU，且自 2023 年 12 月起没有模型更新。',
           '先用 ElevenLabs 的免费额度；离线或仅有 CPU 的需求选 Piper，只有需要本地克隆且许可合适时才选 XTTS v2。'
@@ -3289,18 +3274,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'XTTS v2 自 2023 年 12 月起没有模型更新(其 Hugging Face 仓库最后一次变更是 2023 年 12 月 11 日)。2024 年 2 月 3 日，原 coqui-ai/TTS 仓库的一名维护者写道：“I don\'t plan to continue maintaining the code atm”([GitHub issue 3488](https://github.com/coqui-ai/TTS/issues/3488))。权重仍采用非商业的 CPML 许可，该项目可能已无人维护，使用前请自行核实。社区工具包分支 idiap/coqui-ai-TTS 仍在更新(v0.29.0，2026 年 12 月 17 日)。'
+            text: 'XTTS v2 自 2023 年 12 月起没有模型更新(其 Hugging Face 仓库最后一次变更是 2023 年 12 月 11 日)。2024 年 2 月 3 日，原 coqui-ai/TTS 仓库的一名维护者写道：“I don\'t plan to continue maintaining the code atm. things might change in the future.”([GitHub issue 3488](https://github.com/coqui-ai/TTS/issues/3488))。权重仍采用非商业的 CPML 许可，该项目可能已无人维护，使用前请自行核实。社区工具包分支 idiap/coqui-ai-TTS 仍在更新(v0.29.0，2026 年 12 月 17 日)。'
           }
         ]
       },
       intro: {
         id: 'quick-answer',
-        content: 'ElevenLabs是一个托管语音平台。它目前的方案将文本转语音与其他语音、媒体功能捆绑在一起；额度在各产品间共享。免费版列出每月1万额度，付费方案则增加商用许可和更高的额度上限。由于功能、额度和价格可能变动，依赖任何数字前请先查阅实时定价页面。 ElevenLabs 将本地部署和设备端部署列为早期访问，需通过联系表单申请，并将 VPC 部署列为可用(ElevenLabs 博客，2026 年 4 月 9 日；页面于 2026 年 12 月 23 日读取)。\n\nPiper是一个开源本地TTS引擎。目前积极维护的仓库（OHF-Voice/piper1-gpl）采用GPL-3.0许可；项目早期版本曾采用MIT许可，但该仓库已被归档，因此不要想当然地认为是MIT许可。各个语音数据集/模型检查点的许可和适用范围可能与引擎许可不同，彼此之间也可能不同。请将引擎许可和所选语音/模型许可视为两个独立的问题，并在商用前对照当前仓库核实两者。\n\nXTTS v2及其他支持本地克隆的技术栈能给你更强的本地控制权，但通常需要更多搭建工作、更强的硬件，以及对模型、语音和商用条款的更细致审查。\n\n因此，真正的决策不是"哪个语音最好？"而是：**你想要一个屏蔽了基础设施细节的生产级服务，还是一个由你自己运维和控制的本地语音系统？**\n\n本指南中的价格于 2026 年 12 月 23 日在 [elevenlabs.io/pricing](https://elevenlabs.io/zh/pricing) 读取——决定之前请到该页面确认当前数字，因为服务商调整套餐和额度时不会提前通知。'
+        content: 'ElevenLabs是一个托管语音平台。它目前的方案将文本转语音与其他语音、媒体功能捆绑在一起；额度在各产品间共享。免费版列出每月1万额度，付费方案则增加商用许可和更高的额度上限。由于功能、额度和价格可能变动，依赖任何数字前请先查阅实时定价页面。ElevenLabs 将本地部署和设备端部署列为早期访问，需通过联系/候补名单链接申请，并将 VPC 部署列为可用(ElevenLabs 博客，2026 年 4 月 9 日；页面于 2026 年 12 月 23 日读取)。\n\nPiper是一个开源本地TTS引擎。目前积极维护的仓库（OHF-Voice/piper1-gpl）采用GPL-3.0许可；项目早期版本曾采用MIT许可，但该仓库已被归档，因此不要想当然地认为是MIT许可。各个语音数据集/模型检查点的许可和适用范围可能与引擎许可不同，彼此之间也可能不同。请将引擎许可和所选语音/模型许可视为两个独立的问题，并在商用前对照当前仓库核实两者。\n\nXTTS v2及其他支持本地克隆的技术栈能给你更强的本地控制权，但通常需要更多搭建工作、更强的硬件，以及对模型、语音和商用条款的更细致审查。\n\n因此，真正的决策不是"哪个语音最好？"而是：**你想要一个屏蔽了基础设施细节的生产级服务，还是一个由你自己运维和控制的本地语音系统？**\n\n本指南中的价格于 2026 年 12 月 23 日在 [elevenlabs.io/pricing](https://elevenlabs.io/zh/pricing) 读取——决定之前请到该页面确认当前数字，因为服务商调整套餐和额度时不会提前通知。'
       },
       shortAnswer: {
         id: 'short-answer',
-        title: '我们的结论',
-        content: '🏆 **综合最佳：** ElevenLabs——无需本地搭建，通往成品级专业语音最简单的路径。\n💰 **最佳免费/本地TTS：** Piper——免费、GPL-3.0许可、对CPU友好、可离线运行。\n🔒 **本地声音克隆最佳：** XTTS v2——在你掌控的硬件上，从一段简短参考音频克隆声音。\n⚡ **今天就要配音的最佳选择：** ElevenLabs。\n🖥️ **树莓派/CPU-only最佳：** Piper。\n🧑‍💻 **追求最大本地控制权的开发者最佳：** XTTS v2。\n\n对大多数创作者和企业来说，从ElevenLabs开始。对离线、隐私敏感或嵌入式应用，看看Piper。对本地声音克隆，研究XTTS v2和同类本地模型。',
+        title: '结论',
+        content: '🏆 **对大多数创作者最容易上手：** ElevenLabs——无需本地搭建，通往成品级专业语音最简单的路径。\n💰 **最佳免费/本地TTS：** Piper——免费、GPL-3.0许可、对CPU友好、可离线运行。\n🔒 **本地声音克隆最佳：** XTTS v2——在你掌控的硬件上，从一段简短参考音频克隆声音。\n⚡ **今天就要配音的最佳选择：** ElevenLabs。\n🖥️ **树莓派/CPU-only最佳：** Piper。\n🧑‍💻 **追求最大本地控制权的开发者最佳：** XTTS v2。\n\n对大多数创作者和企业来说，从ElevenLabs开始。对离线、隐私敏感或嵌入式应用，看看Piper。对本地声音克隆，研究XTTS v2和同类本地模型。',
         decisionBlock: {
           title: '选择你的TTS方案',
           cloudIf: [
@@ -3368,7 +3353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             Situation: '搭建完成后你需要在无网络的情况下生成语音',
             'Better Route': '本地TTS',
-            Why: '推理过程可以完全留在你自己的设备或网络内。'
+            Why: '推理过程可以留在你自己的设备或网络内。'
           },
           {
             Situation: '你在搭建私有语音助手、信息亭或嵌入式产品',
@@ -3505,7 +3490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: '本地TTS是用前期搭建和持续运维责任来换取节省下来的持续服务开销。如果你需要控制权，这是一笔划算的交易；但如果你只是想在截稿前拿到一段成品配音，这通常是一笔不划算的交易。'
           }
         ],
-        blockquote: '**想为语音助手或嵌入式产品实现离线控制？** Piper是最适合新手上手的本地TTS引擎。若要声音克隆，Coqui TTS和XTTS v2提供隐私优先的替代方案。[了解Piper →](https://github.com/OHF-Voice/piper1-gpl)'
+        blockquote: '**想为语音助手或嵌入式产品实现离线控制？** Piper是对新手友好的本地TTS引擎。若要声音克隆，Coqui TTS和XTTS v2提供可完全在你自己硬件上运行的替代方案。[了解Piper →](https://github.com/OHF-Voice/piper1-gpl)'
       },
       comparisonTable: {
         id: 'comparison-table',
@@ -3574,13 +3559,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Dimension: '纯CPU运行',
-            ElevenLabs: '不适用（云端托管）',
+            ElevenLabs: '云端托管；设备端部署为企业早期访问',
             Piper: '出色——专为纯CPU使用设计',
             'XTTS v2 or Similar Local Cloning Stack': '可行但较慢；通常建议使用GPU'
           },
           {
             Dimension: '树莓派',
-            ElevenLabs: '不适用（云端托管）',
+            ElevenLabs: '云端托管；设备端部署为企业早期访问',
             Piper: '出色——常见的部署目标',
             'XTTS v2 or Similar Local Cloning Stack': '不实用——通常需要GPU级算力'
           },
@@ -3625,7 +3610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '': '定位', 'Piper': '轻量级本地TTS引擎', 'XTTS v2': '本地声音克隆引擎' },
           { '': '硬件', 'Piper': 'CPU，含树莓派', 'XTTS v2': '首选GPU，明显更重' },
           { '': '速度', 'Piper': '快', 'XTTS v2': '较慢，注重质量和克隆效果' },
-          { '': '声音克隆', 'Piper': '不支持', 'XTTS v2': '支持，从一段短参考音频即可' },
+          { '': '声音克隆', 'Piper': '未内置(见 FAQ)', 'XTTS v2': '支持，从一段短参考音频即可' },
           { '': '多语言', 'Piper': '众多社区语音包', 'XTTS v2': '17种语言，支持跨语言克隆' },
           { '': '复杂度', 'Piper': '低——轻量级助手项目', 'XTTS v2': '较高——需要更多搭建和许可审查' },
         ],
@@ -3701,9 +3686,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私、许可与同意授权',
         content: '本地部署可以减少发送给第三方的内容量，但并不会自动带来合规性。根据具体用例和司法辖区，你的责任仍可能包括法律依据、数据最小化、留存期限、访问控制、安全性、日志记录、供应商管理和用户权利。\n\n每个语音工作流都要考虑三个独立的问题：',
         items: [
-          '**你能否商业化运行该软件或模型？** 引擎许可并不总是完整答案，还要检查模型/检查点和语音数据的许可。 Piper 的许可页面称项目不对语音模型授予任何许可；基础声音 lessac 的语料仅授权用于“语音技术的研究和探索”，许多声音由它微调而来，而商业用途页面列出了整条训练链都允许商业使用的声音(2026 年 12 月 23 日读取)。',
+          '**你能否商业化运行该软件或模型？** 引擎许可并不总是完整答案，还要检查模型/检查点和语音数据的许可。Piper 的许可页面称项目不对语音模型授予任何许可；基础声音 lessac 的语料仅授权用于“语音技术的研究和探索”，许多声音由它微调而来，而商业用途页面列出了整条训练链都允许商业使用的声音(2026 年 12 月 23 日读取)。',
           '**你能否使用某个特定语音？** 下载的语音、合成语音或克隆语音可能涉及独立的权利、同意授权、合同和冒充相关的考量。',
-          '**数据流向哪里？** 若配置得当，本地技术栈可以将推理过程完全留在你所选定的环境内。云平台则按其现行条款、架构和账户设置处理请求。请确认适用于你账户和用例的具体细节。 ElevenLabs 记录了面向 Enterprise 客户的欧盟、印度和新加坡数据驻留，以及面向符合条件的 API 产品的可选零保留模式(Zero Retention Mode)(ElevenLabs 文档，2026 年 12 月 23 日读取)。'
+          '**数据流向哪里？** 若配置得当，本地技术栈可以将推理过程保留在你所选定的环境内。云平台则按其现行条款、架构和账户设置处理请求。请确认适用于你账户和用例的具体细节。ElevenLabs 记录了面向 Enterprise 客户的欧盟、印度和新加坡数据驻留，以及可选零保留模式(Zero Retention Mode，可用性不一，详见文档)(ElevenLabs 文档，2026 年 12 月 23 日读取)。'
         ],
         callouts: [
           {
@@ -3746,7 +3731,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '你需要离线运行，但没有企业合同(设备端和本地部署被列为早期访问)。',
           '你的数据不能离开自己的基础设施(VPC 部署运行在你自己的云账户中；本地部署被列为早期访问)。',
-          '你要部署在树莓派或其他嵌入式硬件上。',
+          '你要部署在嵌入式硬件上，且不符合企业设备端早期访问的条件。',
           '你需要极高量的本地推理，而按请求计费的云端定价变得不经济。',
           '你想完全掌控推理技术栈，而不只是输出结果。'
         ]
@@ -3839,7 +3824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Piper能克隆声音吗？',
-            a: '不能。Piper是为速度和低资源占用而打造的轻量级本地TTS引擎，不是用来做声音克隆的。如果你需要克隆功能，XTTS v2或类似的支持克隆的技术栈才是合适工具。'
+            a: '不是内置功能。Piper 的 README 和文档(2026 年 12 月 23 日读取)介绍的是 TTS 引擎和新声音的训练，而不是基于短参考音频的克隆；README 列出了一个在 Piper 之上加入 OpenVoice V2 克隆的第三方引擎。需要基于短音频克隆时，XTTS v2 有直接的文档说明。'
           },
           {
             q: 'XTTS v2能克隆声音吗？',
@@ -3847,7 +3832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'XTTS v2能用于商业用途吗？',
-            a: '按随权重发布的许可文本，不能用于产生收入的用途。随 XTTS v2 提供的 Coqui Public Model License 1.0.0 列出了非商业用途(个人使用、商业实体的测试或评估、非商业研究、慈善用途)，并指出“use for revenue-generating activity”不属于非商业目的(Hugging Face 上的许可文本，2026 年 12 月 23 日读取)。PromptQuorum 在 [coqui.ai](https://coqui.ai) 上没有找到商业许可方案，该域名在 2026 年 12 月 23 日显示注册已过期的提示。这不是法律意见；请分别核查检查点、语音数据和授权同意。'
+            a: '按随权重发布的许可文本，不能用于产生收入的用途。随 XTTS v2 提供的 Coqui Public Model License 1.0.0 列出了非商业用途(个人使用、商业实体的测试或评估、非商业研究、慈善用途)，附带条件“only so far as you do not receive any direct or indirect payment”，并指出“use for revenue-generating activity”不属于非商业目的(Hugging Face 上的许可文本，2026 年 12 月 23 日读取)。PromptQuorum 在 [coqui.ai](https://coqui.ai) 上没有找到商业许可方案，该域名在 2026 年 12 月 23 日显示注册已过期的提示(可能会变化)。这不是法律意见；请分别核查检查点、语音数据和授权同意。'
           },
           {
             q: 'Piper不用GPU能运行吗？',
@@ -3863,19 +3848,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '有 ElevenLabs 的本地版本(本地 Eleven Labs 模型)吗？',
-            a: '只有企业级早期访问。ElevenLabs 把本地部署(带 GPU 的自有服务器，面向政府、公共部门和受监管企业)和设备端部署(面向车辆、机器人、可穿戴设备和消费设备的离线语音)列为早期访问，需通过联系表单申请；AWS SageMaker 或 GCP Vertex 上的 VPC 部署被描述为可用(ElevenLabs 博客，2026 年 4 月 9 日；部署页面于 2026 年 12 月 23 日读取)。该博客预计首批版本在 2026 年上半年发布，PromptQuorum 在价格页面上没有找到公开的下载或安装程序。如果需要可以自己下载并运行的模型，最接近的是 Piper(免费、GPL-3.0、对 CPU 友好、可离线使用)和 XTTS v2(用短音频片段做本地声音克隆，非商业 CPML 许可，推荐 GPU)。两者都不是 ElevenLabs 的模型，也不提供它精选的声音库和托管服务。'
+            a: 'ElevenLabs 列出面向企业的选项：本地部署和设备端部署为早期访问(通过联系/候补名单链接申请)，AWS SageMaker 或 GCP Vertex 上的 VPC 部署为可用(ElevenLabs 博客，2026 年 4 月 9 日；部署页面于 2026 年 12 月 23 日读取)。该博客预计首批版本在 2026 年上半年发布，PromptQuorum 在价格页面上没有找到公开的下载或安装程序。如果需要可以自己下载并运行的模型，最接近的是 Piper(免费、GPL-3.0、对 CPU 友好、可离线使用)和 XTTS v2(用短音频片段做本地声音克隆，非商业 CPML 许可，推荐 GPU)。两者都不是 ElevenLabs 的模型，也不提供它精选的声音库和托管服务。'
           },
           {
             q: 'Piper 有什么好的替代方案？',
-            a: '这取决于 Piper 缺少什么。要声音克隆：XTTS v2(17 种语言、非商业许可、推荐 GPU)。要在宽松的 Apache 2.0 许可下使用含 54 种固定声音、8 种语言的小型免费模型：Kokoro-82M，不过其官方仓库自 2025 年 8 月 6 日起没有更新(GitHub，2026 年 12 月 23 日读取)。要带克隆和 90 多种语言的托管服务：ElevenLabs。Chatterbox 采用 MIT 许可，但其仓库写明“Chatterbox is retired research and is no longer maintained”。'
+            a: '这取决于 Piper 缺少什么。要声音克隆：XTTS v2(17 种语言、非商业许可、推荐 GPU)。要在宽松的 Apache 2.0 许可下使用含 54 种固定声音、8 种语言的小型免费模型：Kokoro-82M，不过其官方仓库自 2025 年 8 月 6 日起没有更新(GitHub，2026 年 12 月 23 日读取)。要带克隆和 90 多种语言的托管服务：ElevenLabs。Chatterbox 采用 MIT 许可，但其 README 在一则标注为 2026 年 8 月的说明中写明“Chatterbox is retired research and is no longer maintained.”'
           },
           {
             q: '哪个本地 TTS 有德语、日语或韩语声音？',
-            a: '2026 年 12 月 23 日读取：Piper 的声音列表包含德语(de_DE，含 CC0 许可的 Thorsten 声音)、日语(ja_JP；该声音需要 Piper 1.7.0 或更高版本)和一个韩语声音(ko_KR，kss)，其模型卡注明数据集许可为 CC BY-NC-SA 4.0，商业使用前请核实。XTTS v2 列出 17 种语言，包括德语、日语和韩语。Kokoro-82M 的声音列表中没有德语或韩语声音。'
+            a: '2026 年 12 月 23 日读取：Piper 的声音列表包含德语(de_DE，含 CC0 许可的 Thorsten 声音)、日语(ja_JP：hi_fi_captain 的数据集许可为 CC BY-NC-SA 4.0，商业使用前请核实；kokoro 为 CC0；两者都需要 Piper 1.7.0 或更高版本)和一个韩语声音(ko_KR，kss)，其模型卡注明数据集许可为 CC BY-NC-SA 4.0，商业使用前请核实。XTTS v2 列出 17 种语言，包括德语、日语和韩语。Kokoro-82M 的声音列表中有日语声音，但没有德语或韩语声音。'
           },
           {
             q: 'Piper 的速度足够用于实时语音智能体吗？',
-            a: '延迟取决于硬件、声音和流式配置，请自行测试。作为参考，销售竞争性设备端引擎的 Picovoice 在自己的基准测试中报告，Piper 到首次出声为 1,720 毫秒，ElevenLabs 流式为 335 毫秒(2026 年 7 月 14 日的博客，2026 年 8 月 18 日更新)；PromptQuorum 没有复现这些数字。'
+            a: '延迟取决于硬件、声音和流式配置，请自行测试。作为参考，销售竞争性设备端引擎的 Picovoice 在自己的基准测试中报告，Piper 到首次出声为 1,720 毫秒，ElevenLabs 流式为 335 毫秒(2026 年 7 月 14 日的博客，2026 年 8 月 18 日更新)；PromptQuorum 没有复现这些数字。Picovoice 给出的 ElevenLabs 数字针对未注明模型的云端“ElevenLabs Streaming”，Piper 的数字则是在未说明硬件上的设备端运行，因此两者并非同条件比较。'
           }
         ]
       },
@@ -3913,11 +3898,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: '当前方案、额度和用量信息；购买前请核实实时条款。'
           },
           {
-            url: 'https://elevenlabs.io/affiliates',
-            title: 'ElevenLabs联盟计划',
-            description: '官方联盟计划信息。'
-          },
-          {
             url: 'https://elevenlabs.io/zh/blog/weve-lowered-api-agents-pricing-and-introduced-pay-as-you-go',
             title: 'ElevenLabs: Lowered API & Agents Pricing, Introduced Pay-As-You-Go',
             description: '官方公告：2026年5月的API降价（文本转语音最多降55%）及新的按使用付费方案。'
@@ -3930,7 +3910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://elevenlabs.io/zh/on-prem-deployments',
             title: 'ElevenLabs On-Premise Deployments',
-            description: '带联系表单的早期访问页面；2026 年 12 月 23 日读取。'
+            description: '带联系/候补名单链接的早期访问页面；2026 年 12 月 23 日读取。'
           },
           {
             url: 'https://elevenlabs.io/docs/overview/administration/data-residency',
@@ -4167,7 +4147,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Piper能克隆声音吗？',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '不能。Piper是为速度和低资源占用而打造的轻量级本地TTS引擎，不是用来做声音克隆的。如果你需要克隆功能，XTTS v2或类似的支持克隆的技术栈才是合适工具。'
+            'text': '不是内置功能。Piper 的 README 和文档(2026 年 12 月 23 日读取)介绍的是 TTS 引擎和新声音的训练，而不是基于短参考音频的克隆；README 列出了一个在 Piper 之上加入 OpenVoice V2 克隆的第三方引擎。需要基于短音频克隆时，XTTS v2 有直接的文档说明。'
           }
         },
         {
@@ -4183,7 +4163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'XTTS v2能用于商业用途吗？',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '按随权重发布的许可文本，不能用于产生收入的用途。随 XTTS v2 提供的 Coqui Public Model License 1.0.0 列出了非商业用途(个人使用、商业实体的测试或评估、非商业研究、慈善用途)，并指出“use for revenue-generating activity”不属于非商业目的(Hugging Face 上的许可文本，2026 年 12 月 23 日读取)。PromptQuorum 在 [coqui.ai](https://coqui.ai) 上没有找到商业许可方案，该域名在 2026 年 12 月 23 日显示注册已过期的提示。这不是法律意见；请分别核查检查点、语音数据和授权同意。'
+            'text': '按随权重发布的许可文本，不能用于产生收入的用途。随 XTTS v2 提供的 Coqui Public Model License 1.0.0 列出了非商业用途(个人使用、商业实体的测试或评估、非商业研究、慈善用途)，附带条件“only so far as you do not receive any direct or indirect payment”，并指出“use for revenue-generating activity”不属于非商业目的(Hugging Face 上的许可文本，2026 年 12 月 23 日读取)。PromptQuorum 在 [coqui.ai](https://coqui.ai) 上没有找到商业许可方案，该域名在 2026 年 12 月 23 日显示注册已过期的提示(可能会变化)。这不是法律意见；请分别核查检查点、语音数据和授权同意。'
           }
         },
         {
@@ -4215,7 +4195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '有 ElevenLabs 的本地版本(本地 Eleven Labs 模型)吗？',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '只有企业级早期访问。ElevenLabs 把本地部署(带 GPU 的自有服务器，面向政府、公共部门和受监管企业)和设备端部署(面向车辆、机器人、可穿戴设备和消费设备的离线语音)列为早期访问，需通过联系表单申请；AWS SageMaker 或 GCP Vertex 上的 VPC 部署被描述为可用(ElevenLabs 博客，2026 年 4 月 9 日；部署页面于 2026 年 12 月 23 日读取)。该博客预计首批版本在 2026 年上半年发布，PromptQuorum 在价格页面上没有找到公开的下载或安装程序。如果需要可以自己下载并运行的模型，最接近的是 Piper(免费、GPL-3.0、对 CPU 友好、可离线使用)和 XTTS v2(用短音频片段做本地声音克隆，非商业 CPML 许可，推荐 GPU)。两者都不是 ElevenLabs 的模型，也不提供它精选的声音库和托管服务。'
+            'text': 'ElevenLabs 列出面向企业的选项：本地部署和设备端部署为早期访问(通过联系/候补名单链接申请)，AWS SageMaker 或 GCP Vertex 上的 VPC 部署为可用(ElevenLabs 博客，2026 年 4 月 9 日；部署页面于 2026 年 12 月 23 日读取)。该博客预计首批版本在 2026 年上半年发布，PromptQuorum 在价格页面上没有找到公开的下载或安装程序。如果需要可以自己下载并运行的模型，最接近的是 Piper(免费、GPL-3.0、对 CPU 友好、可离线使用)和 XTTS v2(用短音频片段做本地声音克隆，非商业 CPML 许可，推荐 GPU)。两者都不是 ElevenLabs 的模型，也不提供它精选的声音库和托管服务。'
           }
         },
         {
@@ -4223,7 +4203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Piper 有什么好的替代方案？',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '这取决于 Piper 缺少什么。要声音克隆：XTTS v2(17 种语言、非商业许可、推荐 GPU)。要在宽松的 Apache 2.0 许可下使用含 54 种固定声音、8 种语言的小型免费模型：Kokoro-82M，不过其官方仓库自 2025 年 8 月 6 日起没有更新(GitHub，2026 年 12 月 23 日读取)。要带克隆和 90 多种语言的托管服务：ElevenLabs。Chatterbox 采用 MIT 许可，但其仓库写明“Chatterbox is retired research and is no longer maintained”。'
+            'text': '这取决于 Piper 缺少什么。要声音克隆：XTTS v2(17 种语言、非商业许可、推荐 GPU)。要在宽松的 Apache 2.0 许可下使用含 54 种固定声音、8 种语言的小型免费模型：Kokoro-82M，不过其官方仓库自 2025 年 8 月 6 日起没有更新(GitHub，2026 年 12 月 23 日读取)。要带克隆和 90 多种语言的托管服务：ElevenLabs。Chatterbox 采用 MIT 许可，但其 README 在一则标注为 2026 年 8 月的说明中写明“Chatterbox is retired research and is no longer maintained.”'
           }
         },
         {
@@ -4231,7 +4211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '哪个本地 TTS 有德语、日语或韩语声音？',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '2026 年 12 月 23 日读取：Piper 的声音列表包含德语(de_DE，含 CC0 许可的 Thorsten 声音)、日语(ja_JP；该声音需要 Piper 1.7.0 或更高版本)和一个韩语声音(ko_KR，kss)，其模型卡注明数据集许可为 CC BY-NC-SA 4.0，商业使用前请核实。XTTS v2 列出 17 种语言，包括德语、日语和韩语。Kokoro-82M 的声音列表中没有德语或韩语声音。'
+            'text': '2026 年 12 月 23 日读取：Piper 的声音列表包含德语(de_DE，含 CC0 许可的 Thorsten 声音)、日语(ja_JP：hi_fi_captain 的数据集许可为 CC BY-NC-SA 4.0，商业使用前请核实；kokoro 为 CC0；两者都需要 Piper 1.7.0 或更高版本)和一个韩语声音(ko_KR，kss)，其模型卡注明数据集许可为 CC BY-NC-SA 4.0，商业使用前请核实。XTTS v2 列出 17 种语言，包括德语、日语和韩语。Kokoro-82M 的声音列表中有日语声音，但没有德语或韩语声音。'
           }
         },
         {
@@ -4239,7 +4219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Piper 的速度足够用于实时语音智能体吗？',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '延迟取决于硬件、声音和流式配置，请自行测试。作为参考，销售竞争性设备端引擎的 Picovoice 在自己的基准测试中报告，Piper 到首次出声为 1,720 毫秒，ElevenLabs 流式为 335 毫秒(2026 年 7 月 14 日的博客，2026 年 8 月 18 日更新)；PromptQuorum 没有复现这些数字。'
+            'text': '延迟取决于硬件、声音和流式配置，请自行测试。作为参考，销售竞争性设备端引擎的 Picovoice 在自己的基准测试中报告，Piper 到首次出声为 1,720 毫秒，ElevenLabs 流式为 335 毫秒(2026 年 7 月 14 日的博客，2026 年 8 月 18 日更新)；PromptQuorum 没有复现这些数字。Picovoice 给出的 ElevenLabs 数字针对未注明模型的云端“ElevenLabs Streaming”，Piper 的数字则是在未说明硬件上的设备端运行，因此两者并非同条件比较。'
           }
         }
       ]
@@ -4265,14 +4245,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'ElevenLabs対ローカルTTS',
     targetKeywords: ['ElevenLabs Piper 比較', 'ローカルTTS', 'Piper TTS', 'XTTS v2', 'テキスト読み上げ クラウド対ローカル', '無料TTS', '音声クローン', 'オフライン音声合成', 'ElevenLabs ローカル 代替', 'Piper TTS 代替'],
     twitterDescription: 'ElevenLabsはオンプレミスとオンデバイスを早期アクセスとして掲載(2026年12月23日に読み取り)。Piper(CPU、GPL-3.0)とXTTS v2(クローン、非商用)はローカルで動作します。',
-    leadAnswerBlock: '**ElevenLabsは最も簡単な選択肢です。無料枠(1万クレジット)付きのマネージドクラウドで、オンプレミス版とオンデバイス版は早期アクセスとして掲載されています。** Piperは無料でCPUに軽いローカル選択肢、XTTS v2はローカル音声クローンに対応しますがGPUが必要で、2023年以降モデルの更新はありません。',
+    leadAnswerBlock: '**ほとんどのクリエイターにとって、ElevenLabsはおそらく最も始めやすい選択肢です。無料枠(1万クレジット)付きのマネージドクラウドで、オンプレミス版とオンデバイス版は早期アクセスとして掲載されています。** Piperは無料でCPUに軽いローカル選択肢、XTTS v2はローカル音声クローンに対応しますがGPUが必要で、2023年以降モデルの更新はありません。',
     quickAnswerTop: {
       ja: {
         question: 'ElevenLabsとローカルTTS、どちらを使うべき?',
-        answer: 'ElevenLabsはマネージド型のクラウドプラットフォームで、高速・洗練されていて、手間がかかりません。無料プランと従量課金制のAPI料金があります。ローカルTTS(Piper、XTTS v2)はオフラインでの制御性を提供しますが、セットアップ、ハードウェア、運用責任が必要です。総合的に最良:ElevenLabs。オフライン・組み込み端末に最良:Piper。ローカル音声クローンに最良:XTTS v2。',
+        answer: 'ElevenLabsはマネージド型のクラウドプラットフォームで、高速・洗練されていて、手間がかかりません。無料プランと従量課金制のAPI料金があります。ローカルTTS(Piper、XTTS v2)はオフラインでの制御性を提供しますが、セットアップ、ハードウェア、運用責任が必要です。ほとんどのクリエイターに最も始めやすい:ElevenLabs。オフライン・組み込み端末に最良:Piper。ローカル音声クローンに最良:XTTS v2。',
         bullets: [
-          '2026年12月23日に読み取った内容:ElevenLabsは2026年9月28日にEleven v4(90以上の言語)を公開しました。PiperはOHF-Voice/piper1-gpl(GPL-3.0、最新リリースv1.9.2、2026年12月15日。READMEによるとOpen Home Foundationがメンテナーを募集中)で保守されており、元のrhasspy/piperリポジトリはアーカイブ済みです。XTTS v2は2023年12月以降モデルの更新がなく、重みは非商用のCPMLライセンスのままで、コミュニティのツールキットフォークidiap/coqui-ai-TTSは更新が続いています(v0.29.0、2026年12月17日)。XTTS v2は17言語に対応します。',
-          'ElevenLabsは、オンプレミス(On-Premise)とオンデバイス(On-Device)の展開を問い合わせフォーム経由の早期アクセス(Early Access)として、AWS SageMakerまたはGCP Vertex上のVPC展開を提供中として掲載しています(ElevenLabsブログ、2026年4月9日。展開ページは2026年12月23日に読み取り)。PromptQuorumは2026年12月23日に[elevenlabs.io/pricing](https://elevenlabs.io/ja/pricing)で、どちらのダウンロードやインストーラーも見つけられませんでした。',
+          '2026年12月23日に読み取った内容:ElevenLabsは2026年9月28日にEleven v4(90以上の言語)を公開しました(ElevenLabsのX投稿)。PiperはOHF-Voice/piper1-gpl(GPL-3.0、最新リリースv1.9.2、2026年12月15日。READMEによるとOpen Home Foundationがメンテナーを募集中)で保守されており、元のrhasspy/piperリポジトリはアーカイブ済みです。XTTS v2は2023年12月以降モデルの更新がなく、重みは非商用のCPMLライセンスのままで、コミュニティのツールキットフォークidiap/coqui-ai-TTSは更新が続いています(v0.29.0、2026年12月17日)。XTTS v2は17言語に対応します。',
+          'ElevenLabsは、オンプレミス(On-Premise)とオンデバイス(On-Device)の展開を問い合わせ・ウェイトリスト用リンク経由の早期アクセス(Early Access)として、AWS SageMakerまたはGCP Vertex上のVPC展開を提供中として掲載しています(ElevenLabsブログ、2026年4月9日。展開ページは2026年12月23日に読み取り)。PromptQuorumは2026年12月23日に[elevenlabs.io/pricing](https://elevenlabs.io/ja/pricing)で、どちらのダウンロードやインストーラーも見つけられませんでした。',
           'ElevenLabsのプラン([elevenlabs.io/pricing](https://elevenlabs.io/ja/pricing)、2026年12月23日に読み取り、米ドル、税別):無料プラン(月間10,000クレジット)、Starter月額$6(30,000クレジット)、Creator月額$22(121,000クレジット)、Pro月額$99(600,000クレジット)、Scale月額$299、Business月額$990。サブスクリプション不要の従量課金APIクレジットも提供。',
           'ElevenLabsは2026年5月、セルフサービスAPI料金を最大55%引き下げ、月額サブスクリプションを望まない開発者向けに従量課金制を導入しました。',
           'Piper:無料のGPL-3.0ライセンスエンジン(音声は別ライセンス)、CPUフレンドリー、インストール後はオフラインで動作。個々の音声・モデルのライセンスは異なる場合があります。',
@@ -4339,7 +4319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         isTldr: true,
         items: [
-          'ElevenLabsは有料クラウドです。無料枠は月間10,000クレジットで、有料プランは月額$6から。オンプレミスとオンデバイスは問い合わせフォーム経由の早期アクセスとして掲載されています(2026年12月23日に読み取り)。',
+          'ElevenLabsは有料クラウドです。無料枠は月間10,000クレジットで、有料プランは月額$6から。オンプレミスとオンデバイスは問い合わせ・ウェイトリスト用リンク経由の早期アクセスとして掲載されています(2026年12月23日に読み取り)。',
           'Piperは無料でGPL-3.0ライセンス、CPUに軽く、オフラインで動作します。OHF-Voice/piper1-gpl(v1.9.2)で保守されています。',
           'XTTS v2は非商用ライセンスで17言語のローカル音声クローンに対応しますが、GPUが必要で、2023年12月以降モデルの更新はありません。',
           'まずElevenLabsの無料枠から始め、オフラインやCPUのみならPiper、ローカルクローンが必要でライセンスが合う場合のみXTTS v2を選びます。'
@@ -4347,18 +4327,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'XTTS v2は2023年12月以降モデルの更新がありません(Hugging Faceリポジトリの最終変更は2023年12月11日)。2024年2月3日、元のcoqui-ai/TTSリポジトリのメンテナーは「I don\'t plan to continue maintaining the code atm」と書きました([GitHub issue 3488](https://github.com/coqui-ai/TTS/issues/3488))。重みは非商用のCPMLライセンスのままで、プロジェクトは保守されていない可能性があるため、利用前に確認してください。コミュニティのツールキットフォークidiap/coqui-ai-TTSは更新が続いています(v0.29.0、2026年12月17日)。'
+            text: 'XTTS v2は2023年12月以降モデルの更新がありません(Hugging Faceリポジトリの最終変更は2023年12月11日)。2024年2月3日、元のcoqui-ai/TTSリポジトリのメンテナーは「I don\'t plan to continue maintaining the code atm. things might change in the future.」と書きました([GitHub issue 3488](https://github.com/coqui-ai/TTS/issues/3488))。重みは非商用のCPMLライセンスのままで、プロジェクトは保守されていない可能性があるため、利用前に確認してください。コミュニティのツールキットフォークidiap/coqui-ai-TTSは更新が続いています(v0.29.0、2026年12月17日)。'
           }
         ]
       },
       intro: {
         id: 'quick-answer',
-        content: 'ElevenLabsはホスト型の音声プラットフォームです。現在のプランでは、テキスト読み上げが他の音声・メディア機能とセットになっており、クレジットは製品間で共有されます。無料プランは月間10,000クレジットを提供し、有料プランでは商用ライセンスの利用権と割り当ての増加が追加されます。機能、クレジット、料金は変更される可能性があるため、金額を当てにする前に最新の料金ページを確認してください。 ElevenLabsはオンプレミスとオンデバイスの展開を問い合わせフォーム経由の早期アクセスとして、VPC展開を提供中として掲載しています(ElevenLabsブログ、2026年4月9日。ページは2026年12月23日に読み取り)。\n\nPiperはオープンソースのローカルTTSエンジンです。現在アクティブに開発が続くリポジトリ(OHF-Voice/piper1-gpl)はGPL-3.0ライセンスです。プロジェクトの初期バージョンはMITライセンスでしたが、そのリポジトリはアーカイブ済みのため、MITライセンスだと思い込まないでください。個々の音声データセットやチェックポイントのライセンスと想定用途は、エンジンのライセンスやそれぞれの間でも異なる場合があります。エンジンのライセンスと、選択した音声・モデルのライセンスは別問題として扱い、商用利用前に現行リポジトリで両方を確認してください。\n\nXTTS v2や他のローカルクローン対応スタックは、より高いローカル制御性を提供できますが、多くの場合、より多くのセットアップ、より重いハードウェア、モデル・音声・商用利用条件のより慎重な確認が必要です。\n\nしたがって正しい判断基準は「どの音声が一番優れているか?」ではありません。「インフラを意識せずに済むプロダクションサービスが欲しいのか、それとも自分で運用・制御するローカル音声システムが欲しいのか?」です。\n\n本ガイドの価格は2026年12月23日に[elevenlabs.io/pricing](https://elevenlabs.io/ja/pricing)で読み取ったものです。提供元は予告なくプランやクレジット枠を変更するため、決める前に最新の数字を同ページで確認してください。'
+        content: 'ElevenLabsはホスト型の音声プラットフォームです。現在のプランでは、テキスト読み上げが他の音声・メディア機能とセットになっており、クレジットは製品間で共有されます。無料プランは月間10,000クレジットを提供し、有料プランでは商用ライセンスの利用権と割り当ての増加が追加されます。機能、クレジット、料金は変更される可能性があるため、金額を当てにする前に最新の料金ページを確認してください。ElevenLabsはオンプレミスとオンデバイスの展開を問い合わせ・ウェイトリスト用リンク経由の早期アクセスとして、VPC展開を提供中として掲載しています(ElevenLabsブログ、2026年4月9日。ページは2026年12月23日に読み取り)。\n\nPiperはオープンソースのローカルTTSエンジンです。現在アクティブに開発が続くリポジトリ(OHF-Voice/piper1-gpl)はGPL-3.0ライセンスです。プロジェクトの初期バージョンはMITライセンスでしたが、そのリポジトリはアーカイブ済みのため、MITライセンスだと思い込まないでください。個々の音声データセットやチェックポイントのライセンスと想定用途は、エンジンのライセンスやそれぞれの間でも異なる場合があります。エンジンのライセンスと、選択した音声・モデルのライセンスは別問題として扱い、商用利用前に現行リポジトリで両方を確認してください。\n\nXTTS v2や他のローカルクローン対応スタックは、より高いローカル制御性を提供できますが、多くの場合、より多くのセットアップ、より重いハードウェア、モデル・音声・商用利用条件のより慎重な確認が必要です。\n\nしたがって正しい判断基準は「どの音声が一番優れているか?」ではありません。「インフラを意識せずに済むプロダクションサービスが欲しいのか、それとも自分で運用・制御するローカル音声システムが欲しいのか?」です。\n\n本ガイドの価格は2026年12月23日に[elevenlabs.io/pricing](https://elevenlabs.io/ja/pricing)で読み取ったものです。提供元は予告なくプランやクレジット枠を変更するため、決める前に最新の数字を同ページで確認してください。'
       },
       shortAnswer: {
         id: 'short-answer',
         title: '結論を先に',
-        content: '🏆 **総合的に最良:** ElevenLabs——ローカルセットアップ不要で洗練されたプロ品質の音声への最も簡単な道。\n💰 **最良の無料/ローカルTTS:** Piper——無料、GPL-3.0ライセンス、CPUフレンドリー、オフライン対応。\n🔒 **ローカル音声クローンに最良:** XTTS v2——自分で管理するハードウェア上で、短い参照音声からクローンを作成。\n⚡ **今すぐナレーションが欲しい場合に最良:** ElevenLabs。\n🖥️ **Raspberry Pi・CPU専用に最良:** Piper。\n🧑‍💻 **最大限のローカル制御を求める開発者に最良:** XTTS v2。\n\nほとんどのクリエイターと企業は、ElevenLabsから始めてください。オフライン、プライバシー重視、組み込み用途なら、Piperを検討してください。ローカル音声クローンなら、XTTS v2や同等のローカルモデルを調べてください。',
+        content: '🏆 **ほとんどのクリエイターに最も始めやすい:** ElevenLabs——ローカルセットアップ不要で洗練されたプロ品質の音声への最も簡単な道。\n💰 **最良の無料/ローカルTTS:** Piper——無料、GPL-3.0ライセンス、CPUフレンドリー、オフライン対応。\n🔒 **ローカル音声クローンに最良:** XTTS v2——自分で管理するハードウェア上で、短い参照音声からクローンを作成。\n⚡ **今すぐナレーションが欲しい場合に最良:** ElevenLabs。\n🖥️ **Raspberry Pi・CPU専用に最良:** Piper。\n🧑‍💻 **最大限のローカル制御を求める開発者に最良:** XTTS v2。\n\nほとんどのクリエイターと企業は、ElevenLabsから始めてください。オフライン、プライバシー重視、組み込み用途なら、Piperを検討してください。ローカル音声クローンなら、XTTS v2や同等のローカルモデルを調べてください。',
         decisionBlock: {
           title: 'TTSアプローチを選ぶ',
           cloudIf: [
@@ -4563,7 +4543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'ローカルTTSは、継続的なサービス費用を、先行セットアップと継続的な運用責任と引き換えにします。制御性が必要な場合は良いトレードオフですが、公開締め切り前に洗練されたナレーションが欲しいだけなら、通常は割に合いません。'
           }
         ],
-        blockquote: '**音声アシスタントや組み込み製品で完全なオフライン制御が欲しい?**Piperは初心者にとって最も扱いやすいローカルTTSエンジンです。音声クローンには、Coqui TTSとXTTS v2がプライバシー重視の代替手段になります。[Piperを見る→](https://github.com/OHF-Voice/piper1-gpl)'
+        blockquote: '**音声アシスタントや組み込み製品で完全なオフライン制御が欲しい?**Piperは初心者向けのローカルTTSエンジンです。音声クローンには、Coqui TTSとXTTS v2が、自分のハードウェア上で完全に動かせる代替手段になり得ます。[Piperを見る→](https://github.com/OHF-Voice/piper1-gpl)'
       },
       comparisonTable: {
         id: 'comparison-table',
@@ -4632,13 +4612,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Dimension: 'CPUのみでの動作',
-            ElevenLabs: '該当なし(クラウドホスト)',
+            ElevenLabs: 'クラウドホスト。オンデバイスは企業向け早期アクセス',
             Piper: '優秀——CPUのみでの利用向けに設計',
             'XTTS v2 or Similar Local Cloning Stack': '可能だが低速。通常GPUが推奨される'
           },
           {
             Dimension: 'Raspberry Pi',
-            ElevenLabs: '該当なし(クラウドホスト)',
+            ElevenLabs: 'クラウドホスト。オンデバイスは企業向け早期アクセス',
             Piper: '優秀——一般的なデプロイ先',
             'XTTS v2 or Similar Local Cloning Stack': '実用的ではない——通常GPUクラスの計算資源が必要'
           },
@@ -4683,7 +4663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '': '役割', 'Piper': '軽量なローカルTTSエンジン', 'XTTS v2': 'ローカル音声クローンエンジン' },
           { '': 'ハードウェア', 'Piper': 'Raspberry Piを含むCPU', 'XTTS v2': 'GPUが望ましく、大幅に重い' },
           { '': '速度', 'Piper': '高速', 'XTTS v2': 'より低速。品質とクローンに重点' },
-          { '': '音声クローン', 'Piper': 'なし', 'XTTS v2': 'あり。短い参照クリップから可能' },
+          { '': '音声クローン', 'Piper': '組み込みなし(FAQ参照)', 'XTTS v2': 'あり。短い参照クリップから可能' },
           { '': '多言語対応', 'Piper': '多数のコミュニティ音声パッケージ', 'XTTS v2': '17言語。言語横断クローンに対応' },
           { '': '複雑さ', 'Piper': '低い——軽量なアシスタント構築', 'XTTS v2': '高い——より多くのセットアップとライセンス確認が必要' },
         ],
@@ -4759,9 +4739,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシー、ライセンス、同意',
         content: 'ローカルデプロイは第三者に送信されるコンテンツの量を減らせますが、自動的に法令遵守が達成されるわけではありません。用途と管轄区域によっては、法的根拠、データ最小化、保存期間、アクセス制御、セキュリティ、ログ記録、ベンダー管理、ユーザーの権利といった責任は引き続き自分に残ります。\n\nあらゆる音声ワークフローで重要になる3つの独立した問い。',
         items: [
-          '**そのソフトウェアやモデルを商用利用できるか?**エンジンのライセンスが答えのすべてとは限りません。モデル・チェックポイントと音声データのライセンスも確認してください。 Piperのライセンスページには、プロジェクトは音声モデルにライセンスを付与しないこと、ベース音声lessacのコーパスは「音声技術の研究と探求」向けにライセンスされていること、多くの音声がそれをファインチューニングしていることが記載されています。商用利用ページには、学習チェーン全体で商用利用を認める音声が一覧されています(2026年12月23日に読み取り)。',
+          '**そのソフトウェアやモデルを商用利用できるか?**エンジンのライセンスが答えのすべてとは限りません。モデル・チェックポイントと音声データのライセンスも確認してください。Piperのライセンスページには、プロジェクトは音声モデルにライセンスを付与しないこと、ベース音声lessacのコーパスは「音声技術の研究と探求」向けにライセンスされていること、多くの音声がそれをファインチューニングしていることが記載されています。商用利用ページには、学習チェーン全体で商用利用を認める音声が一覧されています(2026年12月23日に読み取り)。',
           '**特定の音声を使用できるか?**ダウンロードした音声、合成音声、クローンした音声には、それぞれ別個の権利、同意、契約、なりすましに関する考慮事項がある場合があります。',
-          '**データはどこへ送られるか?**ローカルスタックは、そのように構成すれば推論を自分の選んだ環境内に留められます。クラウドプラットフォームは、その時点の規約、アーキテクチャ、アカウント設定に従ってリクエストを処理します。自分のアカウントと用途に適用される詳細を確認してください。 ElevenLabsは、Enterpriseのお客様向けにEU、インド、シンガポールでのデータレジデンシー、および対象のAPI製品向けの任意のZero Retention Modeを文書化しています(ElevenLabsドキュメント、2026年12月23日に読み取り)。'
+          '**データはどこへ送られるか?**ローカルスタックは、そのように構成すれば推論を自分の選んだ環境内に留められます。クラウドプラットフォームは、その時点の規約、アーキテクチャ、アカウント設定に従ってリクエストを処理します。自分のアカウントと用途に適用される詳細を確認してください。ElevenLabsは、Enterpriseのお客様向けにEU、インド、シンガポールでのデータレジデンシー、および任意のZero Retention Mode(提供状況は異なります。ドキュメントを参照)を文書化しています(ElevenLabsドキュメント、2026年12月23日に読み取り)。'
         ],
         callouts: [
           {
@@ -4804,7 +4784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'エンタープライズ契約なしでオフライン動作が必要(オンデバイスとオンプレミスの展開は早期アクセスとして掲載)。',
           'データを自社インフラの外に出せない(VPC展開は自分のクラウドアカウント内で動作し、オンプレミスは早期アクセスとして掲載)。',
-          'Raspberry Piや他の組み込みハードウェアにデプロイしている。',
+          '組み込みハードウェアにデプロイしており、企業向けオンデバイス早期アクセスの対象ではない。',
           'リクエストごとのクラウド料金が採算に合わなくなるほどの、極めて大量のローカル推論が必要。',
           '出力だけでなく、推論スタック全体を完全に制御したい。'
         ]
@@ -4897,7 +4877,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Piperは音声をクローンできますか?',
-            a: 'いいえ。Piperは速度と低リソース消費のために作られた軽量なローカルTTSエンジンであり、音声クローン向けではありません。クローンが必要な場合は、XTTS v2や同様のクローン対応スタックが適切なツールです。'
+            a: '組み込み機能としてはありません。PiperのREADMEとドキュメント(2026年12月23日に読み取り)は、TTSエンジンと新しい音声の学習を説明しており、短い参照音声からのクローンは説明していません。READMEにはPiper上でOpenVoice V2のクローンを加えるサードパーティ製エンジンが載っています。短いクリップからのクローンはXTTS v2が直接文書化しています。'
           },
           {
             q: 'XTTS v2は音声をクローンできますか?',
@@ -4905,7 +4885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'XTTS v2は商用利用できますか?',
-            a: '収益を生む利用には使えません。重みとともに公開されているライセンス文面によるものです。XTTS v2に付属するCoqui Public Model License 1.0.0は、非商用の利用(個人利用、商用企業によるテストや評価、非商用の研究、慈善目的の利用)を列挙し、「use for revenue-generating activity」は非商用の目的ではないと述べています(Hugging Face上のライセンス文面、2026年12月23日に読み取り)。PromptQuorumは[coqui.ai](https://coqui.ai)で商用ライセンスの提供を見つけられず、同ドメインは2026年12月23日にレジストリ登録期限切れの通知を表示していました。これは法的助言ではありません。チェックポイント、音声データ、同意は別々に確認してください。'
+            a: '収益を生む利用には使えません。重みとともに公開されているライセンス文面によるものです。XTTS v2に付属するCoqui Public Model License 1.0.0は、非商用の利用(個人利用、商用企業によるテストや評価、非商用の研究、慈善目的の利用)を「only so far as you do not receive any direct or indirect payment」という条件付きで列挙し、「use for revenue-generating activity」は非商用の目的ではないと述べています(Hugging Face上のライセンス文面、2026年12月23日に読み取り)。PromptQuorumは[coqui.ai](https://coqui.ai)で商用ライセンスの提供を見つけられず、同ドメインは2026年12月23日にレジストリ登録期限切れの通知を表示していました(変わる可能性があります)。これは法的助言ではありません。チェックポイント、音声データ、同意は別々に確認してください。'
           },
           {
             q: 'PiperはGPUなしでも動作しますか?',
@@ -4921,19 +4901,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ElevenLabsのローカル版(ローカルのEleven Labsモデル)はありますか?',
-            a: '企業向けの早期アクセスとしてのみです。ElevenLabsは、オンプレミス展開(GPU搭載の自社サーバー、政府・公共部門・規制対象企業向け)とオンデバイス展開(車両、ロボット、ウェアラブル、民生機器向けのオフライン音声)を、問い合わせフォーム経由の早期アクセスとして掲載し、AWS SageMakerまたはGCP Vertex上のVPC展開は提供中と説明しています(ElevenLabsブログ、2026年4月9日。展開ページは2026年12月23日に読み取り)。ブログは最初のリリースを2026年上半期と見込んでいましたが、PromptQuorumは価格ページで公開のダウンロードやインストーラーを見つけられませんでした。自分でダウンロードして動かせるモデルとして最も近いのは、Piper(無料、GPL-3.0、CPUに軽い、オフライン動作)とXTTS v2(短いクリップからのローカル音声クローン、非商用のCPMLライセンス、GPU推奨)です。どちらもElevenLabsのモデルではなく、同社の厳選された音声ライブラリやマネージドサービスは提供しません。'
+            a: 'ElevenLabsは企業向けの選択肢として、オンプレミスとオンデバイスの展開を早期アクセス(問い合わせ・ウェイトリスト経由)、AWS SageMakerまたはGCP Vertex上のVPC展開を提供中として掲載しています(ElevenLabsブログ、2026年4月9日。展開ページは2026年12月23日に読み取り)。ブログは最初のリリースを2026年上半期と見込んでいましたが、PromptQuorumは価格ページで公開のダウンロードやインストーラーを見つけられませんでした。自分でダウンロードして動かせるモデルとして最も近いのは、Piper(無料、GPL-3.0、CPUに軽い、オフライン動作)とXTTS v2(短いクリップからのローカル音声クローン、非商用のCPMLライセンス、GPU推奨)です。どちらもElevenLabsのモデルではなく、同社の厳選された音声ライブラリやマネージドサービスは提供しません。'
           },
           {
             q: 'Piperの代わりになる良い選択肢は?',
-            a: 'Piperに何が足りないかによります。音声クローンならXTTS v2(17言語、非商用ライセンス、GPU推奨)。寛容なApache 2.0ライセンスで8言語・54音声の小型無料モデルならKokoro-82Mですが、公式リポジトリは2025年8月6日以降更新されていません(GitHub、2026年12月23日に読み取り)。クローン機能と90以上の言語を備えたマネージドサービスならElevenLabs。ChatterboxはMITライセンスですが、リポジトリには「Chatterbox is retired research and is no longer maintained」と記載されています。'
+            a: 'Piperに何が足りないかによります。音声クローンならXTTS v2(17言語、非商用ライセンス、GPU推奨)。寛容なApache 2.0ライセンスで8言語・54音声の小型無料モデルならKokoro-82Mですが、公式リポジトリは2025年8月6日以降更新されていません(GitHub、2026年12月23日に読み取り)。クローン機能と90以上の言語を備えたマネージドサービスならElevenLabs。ChatterboxはMITライセンスですが、READMEには、2026年8月付の注記として「Chatterbox is retired research and is no longer maintained.」と記載されています。'
           },
           {
             q: '日本語・ドイツ語・韓国語の音声があるローカルTTSはどれですか?',
-            a: '2026年12月23日に読み取った内容:Piperの音声一覧には日本語(ja_JP、Piper 1.7.0以降が必要)があり、ドイツ語(de_DE、CC0ライセンスのThorstenを含む)と、韓国語の音声1つ(ko_KR、kss。モデルカードにはデータセットライセンスCC BY-NC-SA 4.0と記載されているため、商用利用の前に確認してください)も載っています。XTTS v2は日本語、ドイツ語、韓国語を含む17言語に対応します。Kokoro-82Mの音声一覧には日本語の音声がありますが、ドイツ語と韓国語の音声はありません。'
+            a: '2026年12月23日に読み取った内容:Piperの音声一覧には日本語(ja_JP:hi_fi_captainはデータセットライセンスがCC BY-NC-SA 4.0のため商用利用の前に確認してください。kokoroはCC0。どちらもPiper 1.7.0以降が必要)があり、ドイツ語(de_DE、CC0ライセンスのThorstenを含む)と、韓国語の音声1つ(ko_KR、kss。モデルカードにはデータセットライセンスCC BY-NC-SA 4.0と記載されているため、商用利用の前に確認してください)も載っています。XTTS v2は日本語、ドイツ語、韓国語を含む17言語に対応します。Kokoro-82Mの音声一覧には日本語の音声がありますが、ドイツ語と韓国語の音声はありません。'
           },
           {
             q: 'Piperはリアルタイムの音声エージェントに使える速さですか?',
-            a: '遅延はハードウェア、音声、ストリーミングの構成によって変わるため、ご自身で確認してください。参考として、競合のオンデバイスエンジンを販売するPicovoiceは、独自のベンチマークで最初の音声が出るまでPiperが1,720ミリ秒、ElevenLabsのストリーミングが335ミリ秒と報告しています(2026年7月14日のブログ、2026年8月18日更新)。PromptQuorumはこの数値を再現していません。'
+            a: '遅延はハードウェア、音声、ストリーミングの構成によって変わるため、ご自身で確認してください。参考として、競合のオンデバイスエンジンを販売するPicovoiceは、独自のベンチマークで最初の音声が出るまでPiperが1,720ミリ秒、ElevenLabsのストリーミングが335ミリ秒と報告しています(2026年7月14日のブログ、2026年8月18日更新)。PromptQuorumはこの数値を再現していません。PicovoiceのElevenLabsの数値は、モデル名が示されていないクラウドの「ElevenLabs Streaming」のもので、Piperの数値は詳細不明のハードウェア上でのオンデバイス実行のものです。両者は同条件の比較ではありません。'
           }
         ]
       },
@@ -4971,11 +4951,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: '現在のプラン、クレジット、利用情報。購入前に最新の規約を確認してください。'
           },
           {
-            url: 'https://elevenlabs.io/affiliates',
-            title: 'ElevenLabsアフィリエイトプログラム',
-            description: '公式アフィリエイトプログラム情報。'
-          },
-          {
             url: 'https://elevenlabs.io/ja/blog/weve-lowered-api-agents-pricing-and-introduced-pay-as-you-go',
             title: 'ElevenLabs: Lowered API & Agents Pricing, Introduced Pay-As-You-Go',
             description: '2026年5月のAPI値下げ(テキスト読み上げ最大55%)と新しい従量課金制についての公式発表。'
@@ -4988,7 +4963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://elevenlabs.io/ja/on-prem-deployments',
             title: 'ElevenLabs On-Premise Deployments',
-            description: '問い合わせフォーム付きの早期アクセスページ。2026年12月23日に読み取り。'
+            description: '問い合わせ・ウェイトリスト用リンク付きの早期アクセスページ。2026年12月23日に読み取り。'
           },
           {
             url: 'https://elevenlabs.io/docs/overview/administration/data-residency',
@@ -5225,7 +5200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Piperは音声をクローンできますか?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'いいえ。Piperは速度と低リソース消費のために作られた軽量なローカルTTSエンジンであり、音声クローン向けではありません。クローンが必要な場合は、XTTS v2や同様のクローン対応スタックが適切なツールです。'
+            'text': '組み込み機能としてはありません。PiperのREADMEとドキュメント(2026年12月23日に読み取り)は、TTSエンジンと新しい音声の学習を説明しており、短い参照音声からのクローンは説明していません。READMEにはPiper上でOpenVoice V2のクローンを加えるサードパーティ製エンジンが載っています。短いクリップからのクローンはXTTS v2が直接文書化しています。'
           }
         },
         {
@@ -5241,7 +5216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'XTTS v2は商用利用できますか?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '収益を生む利用には使えません。重みとともに公開されているライセンス文面によるものです。XTTS v2に付属するCoqui Public Model License 1.0.0は、非商用の利用(個人利用、商用企業によるテストや評価、非商用の研究、慈善目的の利用)を列挙し、「use for revenue-generating activity」は非商用の目的ではないと述べています(Hugging Face上のライセンス文面、2026年12月23日に読み取り)。PromptQuorumは[coqui.ai](https://coqui.ai)で商用ライセンスの提供を見つけられず、同ドメインは2026年12月23日にレジストリ登録期限切れの通知を表示していました。これは法的助言ではありません。チェックポイント、音声データ、同意は別々に確認してください。'
+            'text': '収益を生む利用には使えません。重みとともに公開されているライセンス文面によるものです。XTTS v2に付属するCoqui Public Model License 1.0.0は、非商用の利用(個人利用、商用企業によるテストや評価、非商用の研究、慈善目的の利用)を「only so far as you do not receive any direct or indirect payment」という条件付きで列挙し、「use for revenue-generating activity」は非商用の目的ではないと述べています(Hugging Face上のライセンス文面、2026年12月23日に読み取り)。PromptQuorumは[coqui.ai](https://coqui.ai)で商用ライセンスの提供を見つけられず、同ドメインは2026年12月23日にレジストリ登録期限切れの通知を表示していました(変わる可能性があります)。これは法的助言ではありません。チェックポイント、音声データ、同意は別々に確認してください。'
           }
         },
         {
@@ -5273,7 +5248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'ElevenLabsのローカル版(ローカルのEleven Labsモデル)はありますか?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '企業向けの早期アクセスとしてのみです。ElevenLabsは、オンプレミス展開(GPU搭載の自社サーバー、政府・公共部門・規制対象企業向け)とオンデバイス展開(車両、ロボット、ウェアラブル、民生機器向けのオフライン音声)を、問い合わせフォーム経由の早期アクセスとして掲載し、AWS SageMakerまたはGCP Vertex上のVPC展開は提供中と説明しています(ElevenLabsブログ、2026年4月9日。展開ページは2026年12月23日に読み取り)。ブログは最初のリリースを2026年上半期と見込んでいましたが、PromptQuorumは価格ページで公開のダウンロードやインストーラーを見つけられませんでした。自分でダウンロードして動かせるモデルとして最も近いのは、Piper(無料、GPL-3.0、CPUに軽い、オフライン動作)とXTTS v2(短いクリップからのローカル音声クローン、非商用のCPMLライセンス、GPU推奨)です。どちらもElevenLabsのモデルではなく、同社の厳選された音声ライブラリやマネージドサービスは提供しません。'
+            'text': 'ElevenLabsは企業向けの選択肢として、オンプレミスとオンデバイスの展開を早期アクセス(問い合わせ・ウェイトリスト経由)、AWS SageMakerまたはGCP Vertex上のVPC展開を提供中として掲載しています(ElevenLabsブログ、2026年4月9日。展開ページは2026年12月23日に読み取り)。ブログは最初のリリースを2026年上半期と見込んでいましたが、PromptQuorumは価格ページで公開のダウンロードやインストーラーを見つけられませんでした。自分でダウンロードして動かせるモデルとして最も近いのは、Piper(無料、GPL-3.0、CPUに軽い、オフライン動作)とXTTS v2(短いクリップからのローカル音声クローン、非商用のCPMLライセンス、GPU推奨)です。どちらもElevenLabsのモデルではなく、同社の厳選された音声ライブラリやマネージドサービスは提供しません。'
           }
         },
         {
@@ -5281,7 +5256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Piperの代わりになる良い選択肢は?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Piperに何が足りないかによります。音声クローンならXTTS v2(17言語、非商用ライセンス、GPU推奨)。寛容なApache 2.0ライセンスで8言語・54音声の小型無料モデルならKokoro-82Mですが、公式リポジトリは2025年8月6日以降更新されていません(GitHub、2026年12月23日に読み取り)。クローン機能と90以上の言語を備えたマネージドサービスならElevenLabs。ChatterboxはMITライセンスですが、リポジトリには「Chatterbox is retired research and is no longer maintained」と記載されています。'
+            'text': 'Piperに何が足りないかによります。音声クローンならXTTS v2(17言語、非商用ライセンス、GPU推奨)。寛容なApache 2.0ライセンスで8言語・54音声の小型無料モデルならKokoro-82Mですが、公式リポジトリは2025年8月6日以降更新されていません(GitHub、2026年12月23日に読み取り)。クローン機能と90以上の言語を備えたマネージドサービスならElevenLabs。ChatterboxはMITライセンスですが、READMEには、2026年8月付の注記として「Chatterbox is retired research and is no longer maintained.」と記載されています。'
           }
         },
         {
@@ -5289,7 +5264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '日本語・ドイツ語・韓国語の音声があるローカルTTSはどれですか?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '2026年12月23日に読み取った内容:Piperの音声一覧には日本語(ja_JP、Piper 1.7.0以降が必要)があり、ドイツ語(de_DE、CC0ライセンスのThorstenを含む)と、韓国語の音声1つ(ko_KR、kss。モデルカードにはデータセットライセンスCC BY-NC-SA 4.0と記載されているため、商用利用の前に確認してください)も載っています。XTTS v2は日本語、ドイツ語、韓国語を含む17言語に対応します。Kokoro-82Mの音声一覧には日本語の音声がありますが、ドイツ語と韓国語の音声はありません。'
+            'text': '2026年12月23日に読み取った内容:Piperの音声一覧には日本語(ja_JP:hi_fi_captainはデータセットライセンスがCC BY-NC-SA 4.0のため商用利用の前に確認してください。kokoroはCC0。どちらもPiper 1.7.0以降が必要)があり、ドイツ語(de_DE、CC0ライセンスのThorstenを含む)と、韓国語の音声1つ(ko_KR、kss。モデルカードにはデータセットライセンスCC BY-NC-SA 4.0と記載されているため、商用利用の前に確認してください)も載っています。XTTS v2は日本語、ドイツ語、韓国語を含む17言語に対応します。Kokoro-82Mの音声一覧には日本語の音声がありますが、ドイツ語と韓国語の音声はありません。'
           }
         },
         {
@@ -5297,7 +5272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Piperはリアルタイムの音声エージェントに使える速さですか?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '遅延はハードウェア、音声、ストリーミングの構成によって変わるため、ご自身で確認してください。参考として、競合のオンデバイスエンジンを販売するPicovoiceは、独自のベンチマークで最初の音声が出るまでPiperが1,720ミリ秒、ElevenLabsのストリーミングが335ミリ秒と報告しています(2026年7月14日のブログ、2026年8月18日更新)。PromptQuorumはこの数値を再現していません。'
+            'text': '遅延はハードウェア、音声、ストリーミングの構成によって変わるため、ご自身で確認してください。参考として、競合のオンデバイスエンジンを販売するPicovoiceは、独自のベンチマークで最初の音声が出るまでPiperが1,720ミリ秒、ElevenLabsのストリーミングが335ミリ秒と報告しています(2026年7月14日のブログ、2026年8月18日更新)。PromptQuorumはこの数値を再現していません。PicovoiceのElevenLabsの数値は、モデル名が示されていないクラウドの「ElevenLabs Streaming」のもので、Piperの数値は詳細不明のハードウェア上でのオンデバイス実行のものです。両者は同条件の比較ではありません。'
           }
         }
       ]
@@ -5323,14 +5298,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'ElevenLabs vs TTS local',
     targetKeywords: ['ElevenLabs vs Piper', 'TTS local', 'Piper TTS', 'XTTS v2', 'texto a voz nube vs local', 'TTS gratis', 'clonación de voz', 'síntesis de voz offline', 'alternativa local a ElevenLabs', 'alternativa a Piper TTS'],
     twitterDescription: 'ElevenLabs lista el despliegue en las instalaciones y en el dispositivo como acceso anticipado (leído el 23 de diciembre de 2026). Piper (CPU, GPL-3.0) y XTTS v2 (clonación, no comercial) funcionan en local.',
-    leadAnswerBlock: '**ElevenLabs es la opción más sencilla: nube gestionada con nivel gratuito (10.000 créditos); lista versiones on-premise y on-device como acceso anticipado.** Piper es la opción local gratuita para CPU; XTTS v2 añade clonación local, pero exige GPU y no recibe actualizaciones de modelo desde 2023.',
+    leadAnswerBlock: '**Para la mayoría de creadores, ElevenLabs es probablemente la opción más sencilla: nube gestionada, 10.000 créditos gratis; lista on-premise y on-device como acceso anticipado.** Piper es la opción local gratuita para CPU; XTTS v2 añade clonación local, pero exige GPU y no recibe actualizaciones de modelo desde 2023.',
     quickAnswerTop: {
       es: {
         question: '¿Debería usar ElevenLabs o TTS local?',
-        answer: 'ElevenLabs es una plataforma en la nube gestionada: rápida, pulida y sin necesidad de intervención manual, con nivel gratuito y precios de API por uso. El TTS local (Piper, XTTS v2) te da control offline, pero requiere configuración, hardware y responsabilidad operativa. Mejor opción general: ElevenLabs. Mejor para dispositivos offline/embebidos: Piper. Mejor para clonación de voz local: XTTS v2.',
+        answer: 'ElevenLabs es una plataforma en la nube gestionada: rápida, pulida y sin necesidad de intervención manual, con nivel gratuito y precios de API por uso. El TTS local (Piper, XTTS v2) te da control offline, pero requiere configuración, hardware y responsabilidad operativa. Inicio más sencillo para la mayoría de creadores: ElevenLabs. Mejor para dispositivos offline/embebidos: Piper. Mejor para clonación de voz local: XTTS v2.',
         bullets: [
-          'Leído el 23 de diciembre de 2026: ElevenLabs lanzó Eleven v4 (más de 90 idiomas) el 28 de septiembre de 2026. Piper se mantiene en OHF-Voice/piper1-gpl (GPL-3.0; última versión v1.9.2, 15 de diciembre de 2026; su README dice que la Open Home Foundation busca mantenedores), mientras que el repositorio original rhasspy/piper está archivado. XTTS v2 no recibe actualizaciones de modelo desde diciembre de 2023; sus pesos siguen bajo la licencia no comercial CPML, y el fork comunitario idiap/coqui-ai-TTS se sigue actualizando (v0.29.0, 17 de diciembre de 2026). XTTS v2 admite 17 idiomas.',
-          'ElevenLabs lista el despliegue en las instalaciones (On-Premise) y en el dispositivo (On-Device) como acceso anticipado (Early Access) mediante un formulario de contacto, y el despliegue VPC en AWS SageMaker o GCP Vertex como disponible (blog de ElevenLabs, 9 de abril de 2026; páginas de despliegue leídas el 23 de diciembre de 2026). PromptQuorum no encontró ninguna descarga ni instalador de ninguno de los dos en [elevenlabs.io/pricing](https://elevenlabs.io/es/pricing) el 23 de diciembre de 2026.',
+          'Leído el 23 de diciembre de 2026: ElevenLabs lanzó Eleven v4 (más de 90 idiomas) el 28 de septiembre de 2026 (publicación de ElevenLabs en X). Piper se mantiene en OHF-Voice/piper1-gpl (GPL-3.0; última versión v1.9.2, 15 de diciembre de 2026; su README dice que la Open Home Foundation busca mantenedores), mientras que el repositorio original rhasspy/piper está archivado. XTTS v2 no recibe actualizaciones de modelo desde diciembre de 2023; sus pesos siguen bajo la licencia no comercial CPML, y el fork comunitario idiap/coqui-ai-TTS se sigue actualizando (v0.29.0, 17 de diciembre de 2026). XTTS v2 admite 17 idiomas.',
+          'ElevenLabs lista el despliegue en las instalaciones (On-Premise) y en el dispositivo (On-Device) como acceso anticipado (Early Access) mediante un enlace de contacto/lista de espera, y el despliegue VPC en AWS SageMaker o GCP Vertex como disponible (blog de ElevenLabs, 9 de abril de 2026; páginas de despliegue leídas el 23 de diciembre de 2026). PromptQuorum no encontró ninguna descarga ni instalador de ninguno de los dos en [elevenlabs.io/pricing](https://elevenlabs.io/es/pricing) el 23 de diciembre de 2026.',
           'Planes de ElevenLabs ([elevenlabs.io/pricing](https://elevenlabs.io/es/pricing), leído el 23 de diciembre de 2026; USD, sin impuestos): nivel gratuito (10.000 créditos/mes), Starter 6 $/mes (30k créditos), Creator 22 $/mes (121k créditos), Pro 99 $/mes (600k créditos), Scale 299 $/mes, Business 990 $/mes. También ofrece créditos de API por uso sin suscripción.',
           'ElevenLabs redujo los precios de su API en autoservicio hasta un 55 % en mayo de 2026 e introdujo el pago por uso para desarrolladores que no quieren una suscripción mensual.',
           'Piper: motor gratuito con licencia GPL-3.0 (las voces tienen licencias separadas), apto para CPU, funciona offline una vez instalado. Las licencias de voces/modelos individuales pueden variar.',
@@ -5353,7 +5328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/elevenlabs-vs-local-tts-hero-es.webp',
     toc: [
       { label: 'Respuesta rápida', anchor: 'quick-answer' },
-      { label: 'Nuestro veredicto', anchor: 'short-answer' },
+      { label: 'Veredicto', anchor: 'short-answer' },
       { label: 'Puntos clave', anchor: 'tldr' },
       { label: 'Ruta recomendada para la mayoría', anchor: 'recommended-path' },
       { label: 'De un vistazo', anchor: 'at-a-glance' },
@@ -5397,7 +5372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         isTldr: true,
         items: [
-          'ElevenLabs es una nube de pago: 10.000 créditos gratuitos al mes, planes de pago desde 6 $/mes; lista el despliegue en las instalaciones y en el dispositivo como acceso anticipado mediante un formulario de contacto (leído el 23 de diciembre de 2026).',
+          'ElevenLabs es una nube de pago: 10.000 créditos gratuitos al mes, planes de pago desde 6 $/mes; lista el despliegue en las instalaciones y en el dispositivo como acceso anticipado mediante un enlace de contacto/lista de espera (leído el 23 de diciembre de 2026).',
           'Piper es gratuito, con licencia GPL-3.0, ligero para CPU y funciona sin conexión; se mantiene en OHF-Voice/piper1-gpl (v1.9.2).',
           'XTTS v2 clona una voz en local en 17 idiomas con licencia no comercial, necesita GPU y no recibe actualizaciones del modelo desde diciembre de 2023.',
           'Empieza con el plan gratuito de ElevenLabs; elige Piper si necesitas funcionar sin conexión o solo con CPU, y XTTS v2 solo si necesitas clonación local y la licencia encaja.'
@@ -5405,18 +5380,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'XTTS v2 no recibe actualizaciones de modelo desde diciembre de 2023 (su repositorio de Hugging Face se modificó por última vez el 11 de diciembre de 2023). El 3 de febrero de 2024, un mantenedor del repositorio original coqui-ai/TTS escribió: «I don\'t plan to continue maintaining the code atm» ([issue 3488 de GitHub](https://github.com/coqui-ai/TTS/issues/3488)). Los pesos siguen bajo la licencia no comercial CPML; puede que el proyecto esté sin mantenimiento, así que compruébalo antes de depender de él. El fork comunitario idiap/coqui-ai-TTS se sigue actualizando (v0.29.0, 17 de diciembre de 2026).'
+            text: 'XTTS v2 no recibe actualizaciones de modelo desde diciembre de 2023 (su repositorio de Hugging Face se modificó por última vez el 11 de diciembre de 2023). El 3 de febrero de 2024, un mantenedor del repositorio original coqui-ai/TTS escribió: «I don\'t plan to continue maintaining the code atm. things might change in the future.» ([issue 3488 de GitHub](https://github.com/coqui-ai/TTS/issues/3488)). Los pesos siguen bajo la licencia no comercial CPML; puede que el proyecto esté sin mantenimiento, así que compruébalo antes de depender de él. El fork comunitario idiap/coqui-ai-TTS se sigue actualizando (v0.29.0, 17 de diciembre de 2026).'
           }
         ]
       },
       intro: {
         id: 'quick-answer',
-        content: 'ElevenLabs es una plataforma de voz alojada. Sus planes actuales combinan texto a voz con otras funciones de voz y medios; los créditos se comparten entre productos. Su nivel gratuito ofrece 10.000 créditos al mes, mientras que los planes de pago añaden acceso a licencia comercial y límites más altos. Revisa la página de precios en vivo antes de basarte en cualquier cifra, porque las funciones, los créditos y los precios pueden cambiar. ElevenLabs lista el despliegue en las instalaciones y en el dispositivo como acceso anticipado mediante un formulario de contacto, y el despliegue VPC como disponible (blog de ElevenLabs, 9 de abril de 2026; páginas leídas el 23 de diciembre de 2026).\n\nPiper es un motor de TTS local de código abierto. El repositorio activamente mantenido (OHF-Voice/piper1-gpl) tiene licencia GPL-3.0; una versión anterior del proyecto tenía licencia MIT antes de que ese repositorio quedara archivado, así que no des por hecho la licencia MIT sin verificarlo. Las licencias y el uso previsto de los conjuntos de voces/checkpoints individuales pueden diferir de la licencia del motor y entre sí. Trata la licencia del motor y la licencia de la voz/modelo seleccionado como cuestiones separadas, y verifica ambas contra el repositorio actual antes de un uso comercial.\n\nXTTS v2 y otros stacks locales con capacidad de clonación pueden darte mayor control local, pero suelen requerir más configuración, hardware más potente y una revisión más cuidadosa de los términos del modelo, la voz y el uso comercial.\n\nPor eso, la decisión correcta no es "¿qué voz es mejor?" Es: **¿Quieres un servicio de producción que abstraiga la infraestructura, o un sistema de voz local que tú operes y controles?**\n\nLos precios de esta guía se leyeron en [elevenlabs.io/pricing](https://elevenlabs.io/es/pricing) el 23 de diciembre de 2026; confirma las cifras actuales allí antes de decidir, ya que los proveedores cambian planes y créditos sin previo aviso.'
+        content: 'ElevenLabs es una plataforma de voz alojada. Sus planes actuales combinan texto a voz con otras funciones de voz y medios; los créditos se comparten entre productos. Su nivel gratuito ofrece 10.000 créditos al mes, mientras que los planes de pago añaden acceso a licencia comercial y límites más altos. Revisa la página de precios en vivo antes de basarte en cualquier cifra, porque las funciones, los créditos y los precios pueden cambiar. ElevenLabs lista el despliegue en las instalaciones y en el dispositivo como acceso anticipado mediante un enlace de contacto/lista de espera, y el despliegue VPC como disponible (blog de ElevenLabs, 9 de abril de 2026; páginas leídas el 23 de diciembre de 2026).\n\nPiper es un motor de TTS local de código abierto. El repositorio activamente mantenido (OHF-Voice/piper1-gpl) tiene licencia GPL-3.0; una versión anterior del proyecto tenía licencia MIT antes de que ese repositorio quedara archivado, así que no des por hecho la licencia MIT sin verificarlo. Las licencias y el uso previsto de los conjuntos de voces/checkpoints individuales pueden diferir de la licencia del motor y entre sí. Trata la licencia del motor y la licencia de la voz/modelo seleccionado como cuestiones separadas, y verifica ambas contra el repositorio actual antes de un uso comercial.\n\nXTTS v2 y otros stacks locales con capacidad de clonación pueden darte mayor control local, pero suelen requerir más configuración, hardware más potente y una revisión más cuidadosa de los términos del modelo, la voz y el uso comercial.\n\nPor eso, la decisión correcta no es "¿qué voz es mejor?" Es: **¿Quieres un servicio de producción que abstraiga la infraestructura, o un sistema de voz local que tú operes y controles?**\n\nLos precios de esta guía se leyeron en [elevenlabs.io/pricing](https://elevenlabs.io/es/pricing) el 23 de diciembre de 2026; confirma las cifras actuales allí antes de decidir, ya que los proveedores cambian planes y créditos sin previo aviso.'
       },
       shortAnswer: {
         id: 'short-answer',
-        title: 'Nuestro veredicto',
-        content: '🏆 **Mejor opción general:** ElevenLabs — el camino más sencillo hacia una voz profesional pulida, sin configuración local.\n💰 **Mejor TTS gratis/local:** Piper — gratis, con licencia GPL-3.0, apto para CPU y capaz de funcionar offline.\n🔒 **Mejor para clonación de voz local:** XTTS v2 — clona una voz a partir de un clip de referencia corto en hardware que tú controlas.\n⚡ **Mejor para conseguir una locución hoy mismo:** ElevenLabs.\n🖥️ **Mejor para Raspberry Pi / solo CPU:** Piper.\n🧑‍💻 **Mejor para desarrolladores que quieren máximo control local:** XTTS v2.\n\nPara la mayoría de creadores y empresas, empieza con ElevenLabs. Para aplicaciones offline, sensibles a la privacidad o embebidas, mira Piper. Para clonación de voz local, investiga XTTS v2 y modelos locales comparables.',
+        title: 'Veredicto',
+        content: '🏆 **Inicio más sencillo para la mayoría de creadores:** ElevenLabs — el camino más sencillo hacia una voz profesional pulida, sin configuración local.\n💰 **Mejor TTS gratis/local:** Piper — gratis, con licencia GPL-3.0, apto para CPU y capaz de funcionar offline.\n🔒 **Mejor para clonación de voz local:** XTTS v2 — clona una voz a partir de un clip de referencia corto en hardware que tú controlas.\n⚡ **Mejor para conseguir una locución hoy mismo:** ElevenLabs.\n🖥️ **Mejor para Raspberry Pi / solo CPU:** Piper.\n🧑‍💻 **Mejor para desarrolladores que quieren máximo control local:** XTTS v2.\n\nPara la mayoría de creadores y empresas, empieza con ElevenLabs. Para aplicaciones offline, sensibles a la privacidad o embebidas, mira Piper. Para clonación de voz local, investiga XTTS v2 y modelos locales comparables.',
         decisionBlock: {
           title: 'Elige tu enfoque de TTS',
           cloudIf: [
@@ -5623,7 +5598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'El TTS local cambia el gasto recurrente de un servicio por configuración inicial y responsabilidad continua. Es un gran intercambio cuando necesitas control; suele ser un mal intercambio si solo necesitas una locución pulida antes de una fecha límite de publicación.'
           }
         ],
-        blockquote: '**¿Quieres control offline total para un asistente de voz o un producto embebido?** Piper es el motor de TTS local más accesible para principiantes. Para clonación de voz, Coqui TTS y XTTS v2 ofrecen alternativas centradas en la privacidad. [Explora Piper →](https://github.com/OHF-Voice/piper1-gpl)'
+        blockquote: '**¿Quieres control offline total para un asistente de voz o un producto embebido?** Piper es un motor de TTS local apto para principiantes. Para clonación de voz, Coqui TTS y XTTS v2 ofrecen alternativas que pueden funcionar por completo en tu propio hardware. [Explora Piper →](https://github.com/OHF-Voice/piper1-gpl)'
       },
       comparisonTable: {
         itemHeadings: true,
@@ -5693,13 +5668,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Dimension: 'Funcionamiento solo con CPU',
-            ElevenLabs: 'No aplica (alojado en la nube)',
+            ElevenLabs: 'Alojado en la nube; On-Device: acceso anticipado (empresa)',
             Piper: 'Excelente: diseñado para uso solo con CPU',
             'XTTS v2 or Similar Local Cloning Stack': 'Posible pero lento; se recomienda GPU normalmente'
           },
           {
             Dimension: 'Raspberry Pi',
-            ElevenLabs: 'No aplica (alojado en la nube)',
+            ElevenLabs: 'Alojado en la nube; On-Device: acceso anticipado (empresa)',
             Piper: 'Excelente: un objetivo de despliegue habitual',
             'XTTS v2 or Similar Local Cloning Stack': 'No es práctico: normalmente se requiere cómputo de clase GPU'
           },
@@ -5744,7 +5719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '': 'Rol', 'Piper': 'Motor de TTS local ligero', 'XTTS v2': 'Motor local de clonación de voz' },
           { '': 'Hardware', 'Piper': 'CPU, incluida Raspberry Pi', 'XTTS v2': 'Se prefiere GPU, sustancialmente más pesado' },
           { '': 'Velocidad', 'Piper': 'Rápido', 'XTTS v2': 'Más lento, centrado en calidad y clonación' },
-          { '': 'Clonación de voz', 'Piper': 'No', 'XTTS v2': 'Sí, a partir de un breve clip de referencia' },
+          { '': 'Clonación de voz', 'Piper': 'No integrado (ver FAQ)', 'XTTS v2': 'Sí, a partir de un breve clip de referencia' },
           { '': 'Multilingüe', 'Piper': 'Muchos paquetes de voces comunitarios', 'XTTS v2': '17 idiomas, con clonación entre idiomas' },
           { '': 'Complejidad', 'Piper': 'Baja: una construcción de asistente ligero', 'XTTS v2': 'Mayor: más configuración y revisión de licencias' },
         ],
@@ -5822,7 +5797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**¿Puedes ejecutar el software o el modelo comercialmente?** La licencia del motor no siempre es toda la respuesta. Revisa también la licencia del modelo/checkpoint y de los datos de voz. La página de licencias de Piper indica que el proyecto no concede ninguna licencia sobre los modelos de voz; el corpus de la voz base lessac tiene licencia para «la investigación y la exploración de las tecnologías del habla», muchas voces son ajustes finos de ella, y la página de uso comercial lista las voces cuya cadena de entrenamiento completa permite el uso comercial (leído el 23 de diciembre de 2026).',
           '**¿Puedes usar una voz concreta?** Una voz descargada, sintética o clonada puede tener consideraciones separadas de derechos, consentimiento, contrato y suplantación.',
-          '**¿A dónde van los datos?** Un stack local puede mantener la inferencia dentro de tu entorno elegido si está configurado así. Una plataforma en la nube procesa las solicitudes según sus términos, arquitectura y configuración de cuenta actuales. Confirma los detalles aplicables a tu cuenta y caso de uso. ElevenLabs documenta residencia de datos en la UE, la India y Singapur para clientes Enterprise, y un modo Zero Retention opcional para productos de API elegibles (documentación de ElevenLabs, leída el 23 de diciembre de 2026).'
+          '**¿A dónde van los datos?** Un stack local puede mantener la inferencia dentro de tu entorno elegido si está configurado así. Una plataforma en la nube procesa las solicitudes según sus términos, arquitectura y configuración de cuenta actuales. Confirma los detalles aplicables a tu cuenta y caso de uso. ElevenLabs documenta residencia de datos en la UE, la India y Singapur para clientes Enterprise, y un modo Zero Retention opcional (la disponibilidad varía; consulta la documentación de ElevenLabs, leída el 23 de diciembre de 2026).'
         ],
         callouts: [
           {
@@ -5865,7 +5840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Necesitas funcionamiento sin conexión sin un contrato empresarial (el despliegue en el dispositivo y en las instalaciones figura como acceso anticipado).',
           'Tus datos no pueden salir de tu propia infraestructura (el despliegue VPC se ejecuta en tu propia cuenta en la nube; el despliegue en las instalaciones figura como acceso anticipado).',
-          'Estás desplegando en Raspberry Pi u otro hardware embebido.',
+          'Estás desplegando en hardware embebido y no cumples los requisitos del acceso anticipado On-Device para empresas.',
           'Necesitas inferencia local de volumen extremadamente alto, donde el precio por solicitud en la nube se vuelve poco rentable.',
           'Quieres control total sobre el stack de inferencia, no solo sobre la salida.'
         ]
@@ -5958,7 +5933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puede Piper clonar voces?',
-            a: 'No. Piper es un motor de TTS local ligero construido para la velocidad y el bajo uso de recursos, no para la clonación de voz. Si necesitas clonación, XTTS v2 u otro stack similar con capacidad de clonación es la herramienta adecuada.'
+            a: 'No como función integrada. El README y la documentación de Piper (leídos el 23 de diciembre de 2026) describen un motor TTS y el entrenamiento de voces nuevas, no la clonación a partir de un clip corto; el README cita un motor de terceros que añade clonación OpenVoice V2 sobre Piper. Para clonar desde un clip corto, XTTS v2 lo documenta directamente.'
           },
           {
             q: '¿Puede XTTS v2 clonar una voz?',
@@ -5966,7 +5941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Se puede usar XTTS v2 comercialmente?',
-            a: 'No para uso que genere ingresos, según el texto de licencia publicado con los pesos. La Coqui Public Model License 1.0.0 que acompaña a XTTS v2 lista usos no comerciales (uso personal, pruebas o evaluación por parte de empresas, investigación no comercial, uso benéfico) y dice que «use for revenue-generating activity» no es un fin no comercial (texto de la licencia en Hugging Face, leído el 23 de diciembre de 2026). PromptQuorum no encontró ninguna oferta de licencia comercial en [coqui.ai](https://coqui.ai), cuyo dominio mostraba un aviso de registro caducado el 23 de diciembre de 2026. Esto no es asesoramiento jurídico; revisa por separado el checkpoint, los datos de voz y el consentimiento.'
+            a: 'No para uso que genere ingresos, según el texto de licencia publicado con los pesos. La Coqui Public Model License 1.0.0 que acompaña a XTTS v2 lista usos no comerciales (uso personal, pruebas o evaluación por parte de empresas, investigación no comercial, uso benéfico) con la condición «only so far as you do not receive any direct or indirect payment» y dice que «use for revenue-generating activity» no es un fin no comercial (texto de la licencia en Hugging Face, leído el 23 de diciembre de 2026). PromptQuorum no encontró ninguna oferta de licencia comercial en [coqui.ai](https://coqui.ai), cuyo dominio mostraba un aviso de registro caducado el 23 de diciembre de 2026 (puede cambiar). Esto no es asesoramiento jurídico; revisa por separado el checkpoint, los datos de voz y el consentimiento.'
           },
           {
             q: '¿Funciona Piper sin GPU?',
@@ -5982,19 +5957,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Existe una versión local de ElevenLabs (modelo local de Eleven Labs)?',
-            a: 'Solo como acceso anticipado para empresas. ElevenLabs lista el despliegue en las instalaciones (servidores propios con GPU, dirigido a gobiernos, sector público y empresas reguladas) y el despliegue en el dispositivo (voz sin conexión para vehículos, robots, wearables y dispositivos de consumo) como acceso anticipado, que se solicita mediante un formulario de contacto; el despliegue VPC en AWS SageMaker o GCP Vertex se describe como disponible (blog de ElevenLabs, 9 de abril de 2026; páginas de despliegue leídas el 23 de diciembre de 2026). El blog esperaba las primeras versiones en el primer semestre de 2026, y PromptQuorum no encontró ninguna descarga ni instalador público en la página de precios. Para un modelo que puedas descargar y ejecutar tú mismo, las opciones más cercanas son Piper (gratuito, GPL-3.0, ligero para CPU, funciona sin conexión) y XTTS v2 (clonación de voz local a partir de un clip corto, licencia no comercial CPML, GPU recomendada). Ninguno es un modelo de ElevenLabs, y ninguno ofrece su biblioteca de voces ni su servicio gestionado.'
+            a: 'ElevenLabs lista opciones para empresas: despliegue en las instalaciones y en el dispositivo como acceso anticipado (solicitud mediante un enlace de contacto/lista de espera) y despliegue VPC en AWS SageMaker o GCP Vertex como disponible (blog de ElevenLabs, 9 de abril de 2026; páginas de despliegue leídas el 23 de diciembre de 2026). El blog esperaba las primeras versiones en el primer semestre de 2026, y PromptQuorum no encontró ninguna descarga ni instalador público en la página de precios. Para un modelo que puedas descargar y ejecutar tú mismo, las opciones más cercanas son Piper (gratuito, GPL-3.0, ligero para CPU, funciona sin conexión) y XTTS v2 (clonación de voz local a partir de un clip corto, licencia no comercial CPML, GPU recomendada). Ninguno es un modelo de ElevenLabs, y ninguno ofrece su biblioteca de voces ni su servicio gestionado.'
           },
           {
             q: '¿Cuál es una buena alternativa a Piper?',
-            a: 'Depende de lo que te falte en Piper. Para clonación de voz: XTTS v2 (17 idiomas, licencia no comercial, GPU recomendada). Para un modelo pequeño y gratuito con 54 voces fijas en 8 idiomas bajo la licencia permisiva Apache 2.0: Kokoro-82M, aunque su repositorio oficial no se actualiza desde el 6 de agosto de 2025 (GitHub, leído el 23 de diciembre de 2026). Para un servicio gestionado con clonación y más de 90 idiomas: ElevenLabs. Chatterbox tiene licencia MIT, pero su repositorio indica: «Chatterbox is retired research and is no longer maintained».'
+            a: 'Depende de lo que te falte en Piper. Para clonación de voz: XTTS v2 (17 idiomas, licencia no comercial, GPU recomendada). Para un modelo pequeño y gratuito con 54 voces fijas en 8 idiomas bajo la licencia permisiva Apache 2.0: Kokoro-82M, aunque su repositorio oficial no se actualiza desde el 6 de agosto de 2025 (GitHub, leído el 23 de diciembre de 2026). Para un servicio gestionado con clonación y más de 90 idiomas: ElevenLabs. Chatterbox tiene licencia MIT, pero su README indica, en una nota fechada en agosto de 2026: «Chatterbox is retired research and is no longer maintained.»'
           },
           {
             q: '¿Qué TTS local tiene voces en alemán, japonés o coreano?',
-            a: 'Leído el 23 de diciembre de 2026: la lista de voces de Piper nombra alemán (de_DE, incluida la voz Thorsten con licencia CC0), japonés (ja_JP; la voz requiere Piper 1.7.0 o posterior) y una voz coreana (ko_KR, kss) cuya ficha de modelo cita una licencia de conjunto de datos CC BY-NC-SA 4.0: compruébala antes de un uso comercial. XTTS v2 lista 17 idiomas, entre ellos alemán, japonés y coreano. La lista de voces de Kokoro-82M no incluye voces en alemán ni en coreano.'
+            a: 'Leído el 23 de diciembre de 2026: la lista de voces de Piper nombra alemán (de_DE, incluida la voz Thorsten con licencia CC0), japonés (ja_JP: hi_fi_captain con licencia de conjunto de datos CC BY-NC-SA 4.0, a revisar antes de un uso comercial, y kokoro con CC0; ambas requieren Piper 1.7.0 o posterior) y una voz coreana (ko_KR, kss) cuya ficha de modelo cita una licencia de conjunto de datos CC BY-NC-SA 4.0: compruébala antes de un uso comercial. XTTS v2 lista 17 idiomas, entre ellos alemán, japonés y coreano. La lista de voces de Kokoro-82M incluye voces en japonés, pero no en alemán ni en coreano.'
           },
           {
             q: '¿Es Piper lo bastante rápido para un agente de voz en tiempo real?',
-            a: 'La latencia depende del hardware, de la voz y de la configuración de streaming, así que prueba la tuya. Como referencia, Picovoice, que vende un motor competidor en el dispositivo, informa en su propio benchmark de 1.720 ms hasta el primer audio para Piper y 335 ms para el streaming de ElevenLabs (blog del 14 de julio de 2026, actualizado el 18 de agosto de 2026); PromptQuorum no reprodujo estas cifras.'
+            a: 'La latencia depende del hardware, de la voz y de la configuración de streaming, así que prueba la tuya. Como referencia, Picovoice, que vende un motor competidor en el dispositivo, informa en su propio benchmark de 1.720 ms hasta el primer audio para Piper y 335 ms para el streaming de ElevenLabs (blog del 14 de julio de 2026, actualizado el 18 de agosto de 2026); PromptQuorum no reprodujo estas cifras. La cifra de ElevenLabs de Picovoice corresponde al servicio en la nube «ElevenLabs Streaming» sin modelo indicado, y la de Piper a una ejecución en el dispositivo con hardware sin especificar, por lo que no son directamente comparables.'
           }
         ]
       },
@@ -6032,11 +6007,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Información actual de planes, créditos y uso; verifica los términos en vivo antes de comprar.'
           },
           {
-            url: 'https://elevenlabs.io/affiliates',
-            title: 'Programa de afiliados de ElevenLabs',
-            description: 'Información oficial del programa de afiliados.'
-          },
-          {
             url: 'https://elevenlabs.io/es/blog/weve-lowered-api-agents-pricing-and-introduced-pay-as-you-go',
             title: 'ElevenLabs: Lowered API & Agents Pricing, Introduced Pay-As-You-Go',
             description: 'Anuncio oficial de las rebajas de precios de la API de mayo de 2026 (hasta un 55 % en texto a voz) y el nuevo pago por uso.'
@@ -6049,7 +6019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://elevenlabs.io/es/on-prem-deployments',
             title: 'ElevenLabs On-Premise Deployments',
-            description: 'Página de acceso anticipado con formulario de contacto; leída el 23 de diciembre de 2026.'
+            description: 'Página de acceso anticipado con enlace de contacto/lista de espera; leída el 23 de diciembre de 2026.'
           },
           {
             url: 'https://elevenlabs.io/docs/overview/administration/data-residency',
@@ -6286,7 +6256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '¿Puede Piper clonar voces?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'No. Piper es un motor de TTS local ligero construido para la velocidad y el bajo uso de recursos, no para la clonación de voz. Si necesitas clonación, XTTS v2 u otro stack similar con capacidad de clonación es la herramienta adecuada.'
+            'text': 'No como función integrada. El README y la documentación de Piper (leídos el 23 de diciembre de 2026) describen un motor TTS y el entrenamiento de voces nuevas, no la clonación a partir de un clip corto; el README cita un motor de terceros que añade clonación OpenVoice V2 sobre Piper. Para clonar desde un clip corto, XTTS v2 lo documenta directamente.'
           }
         },
         {
@@ -6302,7 +6272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '¿Se puede usar XTTS v2 comercialmente?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'No para uso que genere ingresos, según el texto de licencia publicado con los pesos. La Coqui Public Model License 1.0.0 que acompaña a XTTS v2 lista usos no comerciales (uso personal, pruebas o evaluación por parte de empresas, investigación no comercial, uso benéfico) y dice que «use for revenue-generating activity» no es un fin no comercial (texto de la licencia en Hugging Face, leído el 23 de diciembre de 2026). PromptQuorum no encontró ninguna oferta de licencia comercial en [coqui.ai](https://coqui.ai), cuyo dominio mostraba un aviso de registro caducado el 23 de diciembre de 2026. Esto no es asesoramiento jurídico; revisa por separado el checkpoint, los datos de voz y el consentimiento.'
+            'text': 'No para uso que genere ingresos, según el texto de licencia publicado con los pesos. La Coqui Public Model License 1.0.0 que acompaña a XTTS v2 lista usos no comerciales (uso personal, pruebas o evaluación por parte de empresas, investigación no comercial, uso benéfico) con la condición «only so far as you do not receive any direct or indirect payment» y dice que «use for revenue-generating activity» no es un fin no comercial (texto de la licencia en Hugging Face, leído el 23 de diciembre de 2026). PromptQuorum no encontró ninguna oferta de licencia comercial en [coqui.ai](https://coqui.ai), cuyo dominio mostraba un aviso de registro caducado el 23 de diciembre de 2026 (puede cambiar). Esto no es asesoramiento jurídico; revisa por separado el checkpoint, los datos de voz y el consentimiento.'
           }
         },
         {
@@ -6334,7 +6304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '¿Existe una versión local de ElevenLabs (modelo local de Eleven Labs)?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Solo como acceso anticipado para empresas. ElevenLabs lista el despliegue en las instalaciones (servidores propios con GPU, dirigido a gobiernos, sector público y empresas reguladas) y el despliegue en el dispositivo (voz sin conexión para vehículos, robots, wearables y dispositivos de consumo) como acceso anticipado, que se solicita mediante un formulario de contacto; el despliegue VPC en AWS SageMaker o GCP Vertex se describe como disponible (blog de ElevenLabs, 9 de abril de 2026; páginas de despliegue leídas el 23 de diciembre de 2026). El blog esperaba las primeras versiones en el primer semestre de 2026, y PromptQuorum no encontró ninguna descarga ni instalador público en la página de precios. Para un modelo que puedas descargar y ejecutar tú mismo, las opciones más cercanas son Piper (gratuito, GPL-3.0, ligero para CPU, funciona sin conexión) y XTTS v2 (clonación de voz local a partir de un clip corto, licencia no comercial CPML, GPU recomendada). Ninguno es un modelo de ElevenLabs, y ninguno ofrece su biblioteca de voces ni su servicio gestionado.'
+            'text': 'ElevenLabs lista opciones para empresas: despliegue en las instalaciones y en el dispositivo como acceso anticipado (solicitud mediante un enlace de contacto/lista de espera) y despliegue VPC en AWS SageMaker o GCP Vertex como disponible (blog de ElevenLabs, 9 de abril de 2026; páginas de despliegue leídas el 23 de diciembre de 2026). El blog esperaba las primeras versiones en el primer semestre de 2026, y PromptQuorum no encontró ninguna descarga ni instalador público en la página de precios. Para un modelo que puedas descargar y ejecutar tú mismo, las opciones más cercanas son Piper (gratuito, GPL-3.0, ligero para CPU, funciona sin conexión) y XTTS v2 (clonación de voz local a partir de un clip corto, licencia no comercial CPML, GPU recomendada). Ninguno es un modelo de ElevenLabs, y ninguno ofrece su biblioteca de voces ni su servicio gestionado.'
           }
         },
         {
@@ -6342,7 +6312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '¿Cuál es una buena alternativa a Piper?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Depende de lo que te falte en Piper. Para clonación de voz: XTTS v2 (17 idiomas, licencia no comercial, GPU recomendada). Para un modelo pequeño y gratuito con 54 voces fijas en 8 idiomas bajo la licencia permisiva Apache 2.0: Kokoro-82M, aunque su repositorio oficial no se actualiza desde el 6 de agosto de 2025 (GitHub, leído el 23 de diciembre de 2026). Para un servicio gestionado con clonación y más de 90 idiomas: ElevenLabs. Chatterbox tiene licencia MIT, pero su repositorio indica: «Chatterbox is retired research and is no longer maintained».'
+            'text': 'Depende de lo que te falte en Piper. Para clonación de voz: XTTS v2 (17 idiomas, licencia no comercial, GPU recomendada). Para un modelo pequeño y gratuito con 54 voces fijas en 8 idiomas bajo la licencia permisiva Apache 2.0: Kokoro-82M, aunque su repositorio oficial no se actualiza desde el 6 de agosto de 2025 (GitHub, leído el 23 de diciembre de 2026). Para un servicio gestionado con clonación y más de 90 idiomas: ElevenLabs. Chatterbox tiene licencia MIT, pero su README indica, en una nota fechada en agosto de 2026: «Chatterbox is retired research and is no longer maintained.»'
           }
         },
         {
@@ -6350,7 +6320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '¿Qué TTS local tiene voces en alemán, japonés o coreano?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Leído el 23 de diciembre de 2026: la lista de voces de Piper nombra alemán (de_DE, incluida la voz Thorsten con licencia CC0), japonés (ja_JP; la voz requiere Piper 1.7.0 o posterior) y una voz coreana (ko_KR, kss) cuya ficha de modelo cita una licencia de conjunto de datos CC BY-NC-SA 4.0: compruébala antes de un uso comercial. XTTS v2 lista 17 idiomas, entre ellos alemán, japonés y coreano. La lista de voces de Kokoro-82M no incluye voces en alemán ni en coreano.'
+            'text': 'Leído el 23 de diciembre de 2026: la lista de voces de Piper nombra alemán (de_DE, incluida la voz Thorsten con licencia CC0), japonés (ja_JP: hi_fi_captain con licencia de conjunto de datos CC BY-NC-SA 4.0, a revisar antes de un uso comercial, y kokoro con CC0; ambas requieren Piper 1.7.0 o posterior) y una voz coreana (ko_KR, kss) cuya ficha de modelo cita una licencia de conjunto de datos CC BY-NC-SA 4.0: compruébala antes de un uso comercial. XTTS v2 lista 17 idiomas, entre ellos alemán, japonés y coreano. La lista de voces de Kokoro-82M incluye voces en japonés, pero no en alemán ni en coreano.'
           }
         },
         {
@@ -6358,7 +6328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '¿Es Piper lo bastante rápido para un agente de voz en tiempo real?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'La latencia depende del hardware, de la voz y de la configuración de streaming, así que prueba la tuya. Como referencia, Picovoice, que vende un motor competidor en el dispositivo, informa en su propio benchmark de 1.720 ms hasta el primer audio para Piper y 335 ms para el streaming de ElevenLabs (blog del 14 de julio de 2026, actualizado el 18 de agosto de 2026); PromptQuorum no reprodujo estas cifras.'
+            'text': 'La latencia depende del hardware, de la voz y de la configuración de streaming, así que prueba la tuya. Como referencia, Picovoice, que vende un motor competidor en el dispositivo, informa en su propio benchmark de 1.720 ms hasta el primer audio para Piper y 335 ms para el streaming de ElevenLabs (blog del 14 de julio de 2026, actualizado el 18 de agosto de 2026); PromptQuorum no reprodujo estas cifras. La cifra de ElevenLabs de Picovoice corresponde al servicio en la nube «ElevenLabs Streaming» sin modelo indicado, y la de Piper a una ejecución en el dispositivo con hardware sin especificar, por lo que no son directamente comparables.'
           }
         }
       ]
@@ -6384,14 +6354,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'ElevenLabs vs TTS local',
     targetKeywords: ['ElevenLabs vs Piper', 'TTS local', 'Piper TTS', 'XTTS v2', 'text-to-speech nuvem vs local', 'TTS gratuito', 'clonagem de voz', 'síntese de fala offline', 'alternativa local ao ElevenLabs', 'alternativa ao Piper TTS'],
     twitterDescription: 'A ElevenLabs lista implantação on-premise e no dispositivo como acesso antecipado (lido em 23 de dezembro de 2026). Piper (CPU, GPL-3.0) e XTTS v2 (clonagem, não comercial) rodam localmente.',
-    leadAnswerBlock: '**A ElevenLabs é a opção mais simples: nuvem gerenciada com plano gratuito (10.000 créditos); lista versões on-premise e no dispositivo como acesso antecipado.** O Piper é a opção local gratuita para CPU; o XTTS v2 adiciona clonagem local, mas exige GPU e não recebe atualização de modelo desde 2023.',
+    leadAnswerBlock: '**Para a maioria dos criadores, a ElevenLabs é provavelmente a mais simples: nuvem gerenciada, 10.000 créditos grátis; lista on-premise e no dispositivo como acesso antecipado.** O Piper é gratuito e leve para CPU; o XTTS v2 clona localmente, mas exige GPU e não recebe atualização de modelo desde 2023.',
     quickAnswerTop: {
       pt: {
         question: 'Devo usar o ElevenLabs ou TTS local?',
-        answer: 'O ElevenLabs é uma plataforma em nuvem gerenciada — rápida, refinada e sem necessidade de operação manual, com plano gratuito e preços de API por uso. O TTS local (Piper, XTTS v2) dá a você controle offline, mas exige configuração, hardware e responsabilidade operacional. Melhor escolha geral: ElevenLabs. Melhor para dispositivos offline/embarcados: Piper. Melhor para clonagem de voz local: XTTS v2.',
+        answer: 'O ElevenLabs é uma plataforma em nuvem gerenciada — rápida, refinada e sem necessidade de operação manual, com plano gratuito e preços de API por uso. O TTS local (Piper, XTTS v2) dá a você controle offline, mas exige configuração, hardware e responsabilidade operacional. Início mais fácil para a maioria dos criadores: ElevenLabs. Melhor para dispositivos offline/embarcados: Piper. Melhor para clonagem de voz local: XTTS v2.',
         bullets: [
-          'Lido em 23 de dezembro de 2026: a ElevenLabs lançou o Eleven v4 (mais de 90 idiomas) em 28 de setembro de 2026. O Piper é mantido em OHF-Voice/piper1-gpl (GPL-3.0; versão mais recente v1.9.2, 15 de dezembro de 2026; o README diz que a Open Home Foundation procura mantenedores), enquanto o repositório original rhasspy/piper está arquivado. O XTTS v2 não recebe atualização de modelo desde dezembro de 2023; seus pesos continuam sob a licença não comercial CPML, e o fork comunitário idiap/coqui-ai-TTS ainda é atualizado (v0.29.0, 17 de dezembro de 2026). O XTTS v2 oferece suporte a 17 idiomas.',
-          'A ElevenLabs lista a implantação on-premise e no dispositivo (On-Device) como acesso antecipado (Early Access) por meio de um formulário de contato, e a implantação VPC na AWS SageMaker ou no GCP Vertex como disponível (blog da ElevenLabs, 9 de abril de 2026; páginas de implantação lidas em 23 de dezembro de 2026). A PromptQuorum não encontrou download nem instalador de nenhuma das duas em [elevenlabs.io/pricing](https://elevenlabs.io/pt/pricing) em 23 de dezembro de 2026.',
+          'Lido em 23 de dezembro de 2026: a ElevenLabs lançou o Eleven v4 (mais de 90 idiomas) em 28 de setembro de 2026 (publicação da ElevenLabs no X). O Piper é mantido em OHF-Voice/piper1-gpl (GPL-3.0; versão mais recente v1.9.2, 15 de dezembro de 2026; o README diz que a Open Home Foundation procura mantenedores), enquanto o repositório original rhasspy/piper está arquivado. O XTTS v2 não recebe atualização de modelo desde dezembro de 2023; seus pesos continuam sob a licença não comercial CPML, e o fork comunitário idiap/coqui-ai-TTS ainda é atualizado (v0.29.0, 17 de dezembro de 2026). O XTTS v2 oferece suporte a 17 idiomas.',
+          'A ElevenLabs lista a implantação on-premise e no dispositivo (On-Device) como acesso antecipado (Early Access) por meio de um link de contato/lista de espera, e a implantação VPC na AWS SageMaker ou no GCP Vertex como disponível (blog da ElevenLabs, 9 de abril de 2026; páginas de implantação lidas em 23 de dezembro de 2026). A PromptQuorum não encontrou download nem instalador de nenhuma das duas em [elevenlabs.io/pricing](https://elevenlabs.io/pt/pricing) em 23 de dezembro de 2026.',
           'Planos da ElevenLabs ([elevenlabs.io/pricing](https://elevenlabs.io/pt/pricing), lido em 23 de dezembro de 2026; USD, sem impostos): plano gratuito (10.000 créditos/mês), Starter $6/mês (30 mil créditos), Creator $22/mês (121 mil créditos), Pro $99/mês (600 mil créditos), Scale $299/mês, Business $990/mês. Também oferece créditos de API por uso sem assinatura.',
           'O ElevenLabs cortou os preços da API self-service em até 55% em maio de 2026 e introduziu o pagamento por uso para desenvolvedores que não querem assinatura mensal.',
           'Piper: engine gratuita licenciada sob GPL-3.0 (vozes com licenças separadas), amigável para CPU, funciona offline após instalado. Licenças de voz/modelo individuais podem variar.',
@@ -6414,7 +6384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/elevenlabs-vs-local-tts-hero-pt.webp',
     toc: [
       { label: 'Resposta Rápida', anchor: 'quick-answer' },
-      { label: 'Nosso Veredito', anchor: 'short-answer' },
+      { label: 'Veredito', anchor: 'short-answer' },
       { label: 'Pontos principais', anchor: 'tldr' },
       { label: 'Caminho Recomendado para a Maioria', anchor: 'recommended-path' },
       { label: 'Visão Geral', anchor: 'at-a-glance' },
@@ -6458,7 +6428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         isTldr: true,
         items: [
-          'A ElevenLabs é nuvem paga: 10.000 créditos gratuitos por mês, planos pagos a partir de $6/mês; lista implantação on-premise e no dispositivo como acesso antecipado por meio de um formulário de contato (lido em 23 de dezembro de 2026).',
+          'A ElevenLabs é nuvem paga: 10.000 créditos gratuitos por mês, planos pagos a partir de $6/mês; lista implantação on-premise e no dispositivo como acesso antecipado por meio de um link de contato/lista de espera (lido em 23 de dezembro de 2026).',
           'O Piper é gratuito, licenciado sob GPL-3.0, leve para CPU e funciona offline; é mantido em OHF-Voice/piper1-gpl (v1.9.2).',
           'O XTTS v2 clona uma voz localmente em 17 idiomas com licença não comercial, exige GPU e não recebe atualização de modelo desde dezembro de 2023.',
           'Comece pelo plano gratuito do ElevenLabs; escolha o Piper para necessidades offline ou só com CPU, e o XTTS v2 apenas se precisar de clonagem local e a licença servir.'
@@ -6466,18 +6436,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'O XTTS v2 não recebe atualização de modelo desde dezembro de 2023 (seu repositório no Hugging Face foi alterado pela última vez em 11 de dezembro de 2023). Em 3 de fevereiro de 2024, um mantenedor do repositório original coqui-ai/TTS escreveu: “I don\'t plan to continue maintaining the code atm” ([issue 3488 no GitHub](https://github.com/coqui-ai/TTS/issues/3488)). Os pesos continuam sob a licença não comercial CPML; o projeto pode estar sem manutenção, então verifique antes de depender dele. O fork comunitário idiap/coqui-ai-TTS ainda é atualizado (v0.29.0, 17 de dezembro de 2026).'
+            text: 'O XTTS v2 não recebe atualização de modelo desde dezembro de 2023 (seu repositório no Hugging Face foi alterado pela última vez em 11 de dezembro de 2023). Em 3 de fevereiro de 2024, um mantenedor do repositório original coqui-ai/TTS escreveu: “I don\'t plan to continue maintaining the code atm. things might change in the future.” ([issue 3488 no GitHub](https://github.com/coqui-ai/TTS/issues/3488)). Os pesos continuam sob a licença não comercial CPML; o projeto pode estar sem manutenção, então verifique antes de depender dele. O fork comunitário idiap/coqui-ai-TTS ainda é atualizado (v0.29.0, 17 de dezembro de 2026).'
           }
         ]
       },
       intro: {
         id: 'quick-answer',
-        content: 'O ElevenLabs é uma plataforma de voz hospedada. Seus planos atuais combinam text-to-speech com outros recursos de voz e mídia; os créditos são compartilhados entre produtos. O plano gratuito lista 10.000 créditos por mês, enquanto os planos pagos adicionam acesso a licença comercial e limites mais altos. Verifique a página de preços ao vivo antes de contar com qualquer valor, porque recursos, créditos e preços podem mudar. A ElevenLabs lista a implantação on-premise e no dispositivo como acesso antecipado por meio de um formulário de contato, e a implantação VPC como disponível (blog da ElevenLabs, 9 de abril de 2026; páginas lidas em 23 de dezembro de 2026).\n\nO Piper é uma engine de TTS local de código aberto. O repositório atualmente mantido (OHF-Voice/piper1-gpl) é licenciado sob GPL-3.0; uma versão anterior do projeto era licenciada sob MIT antes de esse repositório ser arquivado, então não presuma a licença MIT sem verificar. As licenças e o uso pretendido de datasets/checkpoints de vozes individuais podem diferir da licença da engine e entre si. Trate a licença da engine e a licença da voz/modelo selecionado como questões separadas, e verifique ambas no repositório atual antes de uso comercial.\n\nO XTTS v2 e outras stacks locais capazes de clonagem podem dar a você maior controle local, mas geralmente exigem mais configuração, hardware mais pesado e uma revisão mais cuidadosa dos termos de modelo, voz e uso comercial.\n\nA decisão correta, portanto, não é "qual voz é melhor?" É: **Você quer um serviço de produção que abstrai a infraestrutura, ou um sistema de fala local que você opera e controla?**\n\nOs preços deste guia foram lidos em [elevenlabs.io/pricing](https://elevenlabs.io/pt/pricing) em 23 de dezembro de 2026 — confirme os valores atuais lá antes de decidir, pois os provedores mudam planos e franquias de créditos sem aviso.'
+        content: 'O ElevenLabs é uma plataforma de voz hospedada. Seus planos atuais combinam text-to-speech com outros recursos de voz e mídia; os créditos são compartilhados entre produtos. O plano gratuito lista 10.000 créditos por mês, enquanto os planos pagos adicionam acesso a licença comercial e limites mais altos. Verifique a página de preços ao vivo antes de contar com qualquer valor, porque recursos, créditos e preços podem mudar. A ElevenLabs lista a implantação on-premise e no dispositivo como acesso antecipado por meio de um link de contato/lista de espera, e a implantação VPC como disponível (blog da ElevenLabs, 9 de abril de 2026; páginas lidas em 23 de dezembro de 2026).\n\nO Piper é uma engine de TTS local de código aberto. O repositório atualmente mantido (OHF-Voice/piper1-gpl) é licenciado sob GPL-3.0; uma versão anterior do projeto era licenciada sob MIT antes de esse repositório ser arquivado, então não presuma a licença MIT sem verificar. As licenças e o uso pretendido de datasets/checkpoints de vozes individuais podem diferir da licença da engine e entre si. Trate a licença da engine e a licença da voz/modelo selecionado como questões separadas, e verifique ambas no repositório atual antes de uso comercial.\n\nO XTTS v2 e outras stacks locais capazes de clonagem podem dar a você maior controle local, mas geralmente exigem mais configuração, hardware mais pesado e uma revisão mais cuidadosa dos termos de modelo, voz e uso comercial.\n\nA decisão correta, portanto, não é "qual voz é melhor?" É: **Você quer um serviço de produção que abstrai a infraestrutura, ou um sistema de fala local que você opera e controla?**\n\nOs preços deste guia foram lidos em [elevenlabs.io/pricing](https://elevenlabs.io/pt/pricing) em 23 de dezembro de 2026 — confirme os valores atuais lá antes de decidir, pois os provedores mudam planos e franquias de créditos sem aviso.'
       },
       shortAnswer: {
         id: 'short-answer',
-        title: 'Nosso Veredito',
-        content: '🏆 **Melhor escolha geral:** ElevenLabs — o caminho mais fácil para uma voz profissional refinada, sem configuração local.\n💰 **Melhor TTS gratuito/local:** Piper — gratuito, licenciado sob GPL-3.0, amigável para CPU e capaz de rodar offline.\n🔒 **Melhor para clonagem de voz local:** XTTS v2 — clona uma voz a partir de um clipe curto de referência em hardware que você controla.\n⚡ **Melhor para conseguir um voiceover hoje:** ElevenLabs.\n🖥️ **Melhor para Raspberry Pi / apenas CPU:** Piper.\n🧑‍💻 **Melhor para desenvolvedores que querem controle local máximo:** XTTS v2.\n\nPara a maioria dos criadores e empresas, comece com o ElevenLabs. Para aplicações offline, sensíveis à privacidade ou embarcadas, veja o Piper. Para clonagem de voz local, investigue o XTTS v2 e modelos locais comparáveis.',
+        title: 'Veredito',
+        content: '🏆 **Início mais fácil para a maioria dos criadores:** ElevenLabs — o caminho mais fácil para uma voz profissional refinada, sem configuração local.\n💰 **Melhor TTS gratuito/local:** Piper — gratuito, licenciado sob GPL-3.0, amigável para CPU e capaz de rodar offline.\n🔒 **Melhor para clonagem de voz local:** XTTS v2 — clona uma voz a partir de um clipe curto de referência em hardware que você controla.\n⚡ **Melhor para conseguir um voiceover hoje:** ElevenLabs.\n🖥️ **Melhor para Raspberry Pi / apenas CPU:** Piper.\n🧑‍💻 **Melhor para desenvolvedores que querem controle local máximo:** XTTS v2.\n\nPara a maioria dos criadores e empresas, comece com o ElevenLabs. Para aplicações offline, sensíveis à privacidade ou embarcadas, veja o Piper. Para clonagem de voz local, investigue o XTTS v2 e modelos locais comparáveis.',
         decisionBlock: {
           title: 'Escolha sua abordagem de TTS',
           cloudIf: [
@@ -6684,7 +6654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'O TTS local troca gastos recorrentes com serviço por configuração inicial e responsabilidade contínua. Essa é uma ótima troca quando você precisa de controle; geralmente é uma troca ruim se você só precisa de um voiceover refinado antes de um prazo de publicação.'
           }
         ],
-        blockquote: '**Quer controle offline completo para um assistente de voz ou produto embarcado?** O Piper é a engine de TTS local mais acessível para iniciantes. Para clonagem de voz, o Coqui TTS e o XTTS v2 oferecem alternativas focadas em privacidade. [Explore o Piper →](https://github.com/OHF-Voice/piper1-gpl)'
+        blockquote: '**Quer controle offline completo para um assistente de voz ou produto embarcado?** O Piper é uma engine de TTS local amigável para iniciantes. Para clonagem de voz, o Coqui TTS e o XTTS v2 oferecem alternativas que podem rodar totalmente no seu próprio hardware. [Explore o Piper →](https://github.com/OHF-Voice/piper1-gpl)'
       },
       comparisonTable: {
         id: 'comparison-table',
@@ -6753,13 +6723,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Dimension: 'Operação apenas com CPU',
-            ElevenLabs: 'Não aplicável (hospedado em nuvem)',
+            ElevenLabs: 'Hospedado em nuvem; On-Device: acesso antecipado (empresas)',
             Piper: 'Excelente — projetado para uso apenas com CPU',
             'XTTS v2 or Similar Local Cloning Stack': 'Possível, mas lento; GPU geralmente recomendada'
           },
           {
             Dimension: 'Raspberry Pi',
-            ElevenLabs: 'Não aplicável (hospedado em nuvem)',
+            ElevenLabs: 'Hospedado em nuvem; On-Device: acesso antecipado (empresas)',
             Piper: 'Excelente — um alvo comum de implantação',
             'XTTS v2 or Similar Local Cloning Stack': 'Não prático — normalmente requer computação de classe GPU'
           },
@@ -6804,7 +6774,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '': 'Função', 'Piper': 'Engine de TTS local leve', 'XTTS v2': 'Engine local de clonagem de voz' },
           { '': 'Hardware', 'Piper': 'CPU, incluindo Raspberry Pi', 'XTTS v2': 'GPU preferível, substancialmente mais pesada' },
           { '': 'Velocidade', 'Piper': 'Rápida', 'XTTS v2': 'Mais lenta, focada em qualidade e clonagem' },
-          { '': 'Clonagem de voz', 'Piper': 'Não', 'XTTS v2': 'Sim, a partir de um curto clipe de referência' },
+          { '': 'Clonagem de voz', 'Piper': 'Não integrado (ver FAQ)', 'XTTS v2': 'Sim, a partir de um curto clipe de referência' },
           { '': 'Multilíngue', 'Piper': 'Muitos pacotes de voz da comunidade', 'XTTS v2': '17 idiomas, com clonagem entre idiomas' },
           { '': 'Complexidade', 'Piper': 'Baixa — uma construção de assistente leve', 'XTTS v2': 'Maior — mais configuração e revisão de licenciamento' },
         ],
@@ -6882,7 +6852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Você pode rodar o software ou modelo comercialmente?** A licença da engine nem sempre é a resposta completa. Verifique também a licença do modelo/checkpoint e dos dados de voz. A página de licenciamento do Piper diz que o projeto não concede licença sobre os modelos de voz; o corpus da voz base lessac é licenciado para “pesquisa e exploração de tecnologias de fala”, muitas vozes são ajustes finos dela, e a página de uso comercial lista as vozes cuja cadeia de treinamento inteira permite uso comercial (lido em 23 de dezembro de 2026).',
           '**Você pode usar uma voz específica?** Uma voz baixada, voz sintética ou voz clonada pode ter direitos, consentimento, contrato e considerações de personificação separados.',
-          '**Para onde vão os dados?** Uma stack local pode manter a inferência dentro do seu ambiente escolhido, se configurada dessa forma. Uma plataforma em nuvem processa requisições de acordo com seus termos, arquitetura e configurações de conta atuais. Confirme os detalhes que se aplicam à sua conta e caso de uso. A ElevenLabs documenta residência de dados na UE, na Índia e em Singapura para clientes Enterprise, e um modo Zero Retention opcional para produtos de API elegíveis (documentação da ElevenLabs, lida em 23 de dezembro de 2026).'
+          '**Para onde vão os dados?** Uma stack local pode manter a inferência dentro do seu ambiente escolhido, se configurada dessa forma. Uma plataforma em nuvem processa requisições de acordo com seus termos, arquitetura e configurações de conta atuais. Confirme os detalhes que se aplicam à sua conta e caso de uso. A ElevenLabs documenta residência de dados na UE, na Índia e em Singapura para clientes Enterprise, e um modo Zero Retention opcional (a disponibilidade varia; consulte a documentação da ElevenLabs, lida em 23 de dezembro de 2026).'
         ],
         callouts: [
           {
@@ -6925,7 +6895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Você precisa de operação offline sem contrato corporativo (a implantação no dispositivo e on-premise consta como acesso antecipado).',
           'Seus dados não podem sair da sua própria infraestrutura (a implantação VPC roda na sua própria conta de nuvem; a implantação on-premise consta como acesso antecipado).',
-          'Você está implantando em Raspberry Pi ou outro hardware embarcado.',
+          'Você está implantando em hardware embarcado e não atende aos requisitos do acesso antecipado On-Device para empresas.',
           'Você precisa de inferência local de altíssimo volume, onde o preço em nuvem por requisição se torna inviável.',
           'Você quer controle total sobre a stack de inferência, não apenas sobre a saída.'
         ]
@@ -7018,7 +6988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Piper pode clonar vozes?',
-            a: 'Não. O Piper é uma engine de TTS local leve construída para velocidade e baixo uso de recursos, não para clonagem de voz. Se você precisar de clonagem, o XTTS v2 ou uma stack semelhante capaz de clonagem é a ferramenta certa.'
+            a: 'Não como recurso integrado. O README e a documentação do Piper (lidos em 23 de dezembro de 2026) descrevem um motor TTS e o treinamento de novas vozes, não a clonagem a partir de um clipe curto; o README cita um motor de terceiros que adiciona clonagem OpenVoice V2 sobre o Piper. Para clonar a partir de um clipe curto, o XTTS v2 documenta isso diretamente.'
           },
           {
             q: 'O XTTS v2 pode clonar uma voz?',
@@ -7026,7 +6996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O XTTS v2 pode ser usado comercialmente?',
-            a: 'Não para uso que gere receita, segundo o texto de licença publicado com os pesos. A Coqui Public Model License 1.0.0 distribuída com o XTTS v2 lista usos não comerciais (uso pessoal, testes ou avaliação por empresas, pesquisa não comercial, uso beneficente) e diz que “use for revenue-generating activity” não é uma finalidade não comercial (texto da licença no Hugging Face, lido em 23 de dezembro de 2026). A PromptQuorum não encontrou oferta de licença comercial em [coqui.ai](https://coqui.ai), cujo domínio exibia um aviso de registro expirado em 23 de dezembro de 2026. Isto não é aconselhamento jurídico; verifique separadamente o checkpoint, os dados de voz e o consentimento.'
+            a: 'Não para uso que gere receita, segundo o texto de licença publicado com os pesos. A Coqui Public Model License 1.0.0 distribuída com o XTTS v2 lista usos não comerciais (uso pessoal, testes ou avaliação por empresas, pesquisa não comercial, uso beneficente) com a condição “only so far as you do not receive any direct or indirect payment” e diz que “use for revenue-generating activity” não é uma finalidade não comercial (texto da licença no Hugging Face, lido em 23 de dezembro de 2026). A PromptQuorum não encontrou oferta de licença comercial em [coqui.ai](https://coqui.ai), cujo domínio exibia um aviso de registro expirado em 23 de dezembro de 2026 (pode mudar). Isto não é aconselhamento jurídico; verifique separadamente o checkpoint, os dados de voz e o consentimento.'
           },
           {
             q: 'O Piper funciona sem GPU?',
@@ -7042,19 +7012,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe uma versão local da ElevenLabs (modelo local da Eleven Labs)?',
-            a: 'Só como acesso antecipado para empresas. A ElevenLabs lista a implantação on-premise (servidores próprios com GPUs, voltada a governos, setor público e empresas reguladas) e a implantação no dispositivo (voz offline para veículos, robôs, wearables e dispositivos de consumo) como acesso antecipado, solicitado por um formulário de contato; a implantação VPC na AWS SageMaker ou no GCP Vertex é descrita como disponível (blog da ElevenLabs, 9 de abril de 2026; páginas de implantação lidas em 23 de dezembro de 2026). O blog esperava as primeiras versões no primeiro semestre de 2026, e a PromptQuorum não encontrou download nem instalador público na página de preços. Para um modelo que você mesmo possa baixar e executar, as opções mais próximas são o Piper (gratuito, GPL-3.0, leve para CPU, funciona offline) e o XTTS v2 (clonagem de voz local a partir de um clipe curto, licença não comercial CPML, GPU recomendada). Nenhum dos dois é um modelo da ElevenLabs, e nenhum oferece a biblioteca de vozes curada nem o serviço gerenciado dela.'
+            a: 'A ElevenLabs lista opções para empresas: implantação on-premise e no dispositivo como acesso antecipado (solicitação por link de contato/lista de espera) e implantação VPC na AWS SageMaker ou no GCP Vertex como disponível (blog da ElevenLabs, 9 de abril de 2026; páginas de implantação lidas em 23 de dezembro de 2026). O blog esperava as primeiras versões no primeiro semestre de 2026, e a PromptQuorum não encontrou download nem instalador público na página de preços. Para um modelo que você mesmo possa baixar e executar, as opções mais próximas são o Piper (gratuito, GPL-3.0, leve para CPU, funciona offline) e o XTTS v2 (clonagem de voz local a partir de um clipe curto, licença não comercial CPML, GPU recomendada). Nenhum dos dois é um modelo da ElevenLabs, e nenhum oferece a biblioteca de vozes curada nem o serviço gerenciado dela.'
           },
           {
             q: 'Qual é uma boa alternativa ao Piper?',
-            a: 'Depende do que falta para você no Piper. Para clonagem de voz: XTTS v2 (17 idiomas, licença não comercial, GPU recomendada). Para um modelo pequeno e gratuito com 54 vozes fixas em 8 idiomas sob a licença permissiva Apache 2.0: Kokoro-82M, embora seu repositório oficial não seja atualizado desde 6 de agosto de 2025 (GitHub, lido em 23 de dezembro de 2026). Para um serviço gerenciado com clonagem e mais de 90 idiomas: ElevenLabs. O Chatterbox é licenciado sob MIT, mas seu repositório afirma: “Chatterbox is retired research and is no longer maintained”.'
+            a: 'Depende do que falta para você no Piper. Para clonagem de voz: XTTS v2 (17 idiomas, licença não comercial, GPU recomendada). Para um modelo pequeno e gratuito com 54 vozes fixas em 8 idiomas sob a licença permissiva Apache 2.0: Kokoro-82M, embora seu repositório oficial não seja atualizado desde 6 de agosto de 2025 (GitHub, lido em 23 de dezembro de 2026). Para um serviço gerenciado com clonagem e mais de 90 idiomas: ElevenLabs. O Chatterbox é licenciado sob MIT, mas seu README afirma, em uma nota datada de agosto de 2026: “Chatterbox is retired research and is no longer maintained.”'
           },
           {
             q: 'Qual TTS local tem vozes em alemão, japonês ou coreano?',
-            a: 'Lido em 23 de dezembro de 2026: a lista de vozes do Piper cita alemão (de_DE, incluindo a voz Thorsten sob licença CC0), japonês (ja_JP; a voz exige o Piper 1.7.0 ou posterior) e uma voz coreana (ko_KR, kss) cuja ficha do modelo cita uma licença de conjunto de dados CC BY-NC-SA 4.0 — verifique antes de uso comercial. O XTTS v2 lista 17 idiomas, entre eles alemão, japonês e coreano. A lista de vozes do Kokoro-82M não tem vozes em alemão nem em coreano.'
+            a: 'Lido em 23 de dezembro de 2026: a lista de vozes do Piper cita alemão (de_DE, incluindo a voz Thorsten sob licença CC0), japonês (ja_JP: hi_fi_captain com licença de conjunto de dados CC BY-NC-SA 4.0, a verificar antes de uso comercial, e kokoro com CC0; ambas exigem o Piper 1.7.0 ou posterior) e uma voz coreana (ko_KR, kss) cuja ficha do modelo cita uma licença de conjunto de dados CC BY-NC-SA 4.0 — verifique antes de uso comercial. O XTTS v2 lista 17 idiomas, entre eles alemão, japonês e coreano. A lista de vozes do Kokoro-82M tem vozes em japonês, mas não em alemão nem em coreano.'
           },
           {
             q: 'O Piper é rápido o bastante para um agente de voz em tempo real?',
-            a: 'A latência depende do hardware, da voz e da configuração de streaming, então teste a sua. Como referência, a Picovoice, que vende um motor concorrente no dispositivo, relata em seu próprio benchmark 1.720 ms até o primeiro áudio para o Piper e 335 ms para o streaming da ElevenLabs (blog de 14 de julho de 2026, atualizado em 18 de agosto de 2026); a PromptQuorum não reproduziu esses números.'
+            a: 'A latência depende do hardware, da voz e da configuração de streaming, então teste a sua. Como referência, a Picovoice, que vende um motor concorrente no dispositivo, relata em seu próprio benchmark 1.720 ms até o primeiro áudio para o Piper e 335 ms para o streaming da ElevenLabs (blog de 14 de julho de 2026, atualizado em 18 de agosto de 2026); a PromptQuorum não reproduziu esses números. O número da ElevenLabs da Picovoice refere-se ao serviço em nuvem “ElevenLabs Streaming”, sem modelo indicado, e o do Piper a uma execução no dispositivo em hardware não especificado, portanto os dois não são diretamente comparáveis.'
           }
         ]
       },
@@ -7092,11 +7062,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'Informações atuais de plano, crédito e uso; verifique os termos ao vivo antes da compra.'
           },
           {
-            url: 'https://elevenlabs.io/affiliates',
-            title: 'Programa de Afiliados do ElevenLabs',
-            description: 'Informações oficiais do programa de afiliados.'
-          },
-          {
             url: 'https://elevenlabs.io/pt/blog/weve-lowered-api-agents-pricing-and-introduced-pay-as-you-go',
             title: 'ElevenLabs: Lowered API & Agents Pricing, Introduced Pay-As-You-Go',
             description: 'Anúncio oficial dos cortes de preço da API de maio de 2026 (até 55% em text-to-speech) e o novo pagamento por uso.'
@@ -7109,7 +7074,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://elevenlabs.io/pt/on-prem-deployments',
             title: 'ElevenLabs On-Premise Deployments',
-            description: 'Página de acesso antecipado com formulário de contato; lida em 23 de dezembro de 2026.'
+            description: 'Página de acesso antecipado com link de contato/lista de espera; lida em 23 de dezembro de 2026.'
           },
           {
             url: 'https://elevenlabs.io/docs/overview/administration/data-residency',
@@ -7346,7 +7311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'O Piper pode clonar vozes?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Não. O Piper é uma engine de TTS local leve construída para velocidade e baixo uso de recursos, não para clonagem de voz. Se você precisar de clonagem, o XTTS v2 ou uma stack semelhante capaz de clonagem é a ferramenta certa.'
+            'text': 'Não como recurso integrado. O README e a documentação do Piper (lidos em 23 de dezembro de 2026) descrevem um motor TTS e o treinamento de novas vozes, não a clonagem a partir de um clipe curto; o README cita um motor de terceiros que adiciona clonagem OpenVoice V2 sobre o Piper. Para clonar a partir de um clipe curto, o XTTS v2 documenta isso diretamente.'
           }
         },
         {
@@ -7362,7 +7327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'O XTTS v2 pode ser usado comercialmente?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Não para uso que gere receita, segundo o texto de licença publicado com os pesos. A Coqui Public Model License 1.0.0 distribuída com o XTTS v2 lista usos não comerciais (uso pessoal, testes ou avaliação por empresas, pesquisa não comercial, uso beneficente) e diz que “use for revenue-generating activity” não é uma finalidade não comercial (texto da licença no Hugging Face, lido em 23 de dezembro de 2026). A PromptQuorum não encontrou oferta de licença comercial em [coqui.ai](https://coqui.ai), cujo domínio exibia um aviso de registro expirado em 23 de dezembro de 2026. Isto não é aconselhamento jurídico; verifique separadamente o checkpoint, os dados de voz e o consentimento.'
+            'text': 'Não para uso que gere receita, segundo o texto de licença publicado com os pesos. A Coqui Public Model License 1.0.0 distribuída com o XTTS v2 lista usos não comerciais (uso pessoal, testes ou avaliação por empresas, pesquisa não comercial, uso beneficente) com a condição “only so far as you do not receive any direct or indirect payment” e diz que “use for revenue-generating activity” não é uma finalidade não comercial (texto da licença no Hugging Face, lido em 23 de dezembro de 2026). A PromptQuorum não encontrou oferta de licença comercial em [coqui.ai](https://coqui.ai), cujo domínio exibia um aviso de registro expirado em 23 de dezembro de 2026 (pode mudar). Isto não é aconselhamento jurídico; verifique separadamente o checkpoint, os dados de voz e o consentimento.'
           }
         },
         {
@@ -7394,7 +7359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Existe uma versão local da ElevenLabs (modelo local da Eleven Labs)?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Só como acesso antecipado para empresas. A ElevenLabs lista a implantação on-premise (servidores próprios com GPUs, voltada a governos, setor público e empresas reguladas) e a implantação no dispositivo (voz offline para veículos, robôs, wearables e dispositivos de consumo) como acesso antecipado, solicitado por um formulário de contato; a implantação VPC na AWS SageMaker ou no GCP Vertex é descrita como disponível (blog da ElevenLabs, 9 de abril de 2026; páginas de implantação lidas em 23 de dezembro de 2026). O blog esperava as primeiras versões no primeiro semestre de 2026, e a PromptQuorum não encontrou download nem instalador público na página de preços. Para um modelo que você mesmo possa baixar e executar, as opções mais próximas são o Piper (gratuito, GPL-3.0, leve para CPU, funciona offline) e o XTTS v2 (clonagem de voz local a partir de um clipe curto, licença não comercial CPML, GPU recomendada). Nenhum dos dois é um modelo da ElevenLabs, e nenhum oferece a biblioteca de vozes curada nem o serviço gerenciado dela.'
+            'text': 'A ElevenLabs lista opções para empresas: implantação on-premise e no dispositivo como acesso antecipado (solicitação por link de contato/lista de espera) e implantação VPC na AWS SageMaker ou no GCP Vertex como disponível (blog da ElevenLabs, 9 de abril de 2026; páginas de implantação lidas em 23 de dezembro de 2026). O blog esperava as primeiras versões no primeiro semestre de 2026, e a PromptQuorum não encontrou download nem instalador público na página de preços. Para um modelo que você mesmo possa baixar e executar, as opções mais próximas são o Piper (gratuito, GPL-3.0, leve para CPU, funciona offline) e o XTTS v2 (clonagem de voz local a partir de um clipe curto, licença não comercial CPML, GPU recomendada). Nenhum dos dois é um modelo da ElevenLabs, e nenhum oferece a biblioteca de vozes curada nem o serviço gerenciado dela.'
           }
         },
         {
@@ -7402,7 +7367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Qual é uma boa alternativa ao Piper?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Depende do que falta para você no Piper. Para clonagem de voz: XTTS v2 (17 idiomas, licença não comercial, GPU recomendada). Para um modelo pequeno e gratuito com 54 vozes fixas em 8 idiomas sob a licença permissiva Apache 2.0: Kokoro-82M, embora seu repositório oficial não seja atualizado desde 6 de agosto de 2025 (GitHub, lido em 23 de dezembro de 2026). Para um serviço gerenciado com clonagem e mais de 90 idiomas: ElevenLabs. O Chatterbox é licenciado sob MIT, mas seu repositório afirma: “Chatterbox is retired research and is no longer maintained”.'
+            'text': 'Depende do que falta para você no Piper. Para clonagem de voz: XTTS v2 (17 idiomas, licença não comercial, GPU recomendada). Para um modelo pequeno e gratuito com 54 vozes fixas em 8 idiomas sob a licença permissiva Apache 2.0: Kokoro-82M, embora seu repositório oficial não seja atualizado desde 6 de agosto de 2025 (GitHub, lido em 23 de dezembro de 2026). Para um serviço gerenciado com clonagem e mais de 90 idiomas: ElevenLabs. O Chatterbox é licenciado sob MIT, mas seu README afirma, em uma nota datada de agosto de 2026: “Chatterbox is retired research and is no longer maintained.”'
           }
         },
         {
@@ -7410,7 +7375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Qual TTS local tem vozes em alemão, japonês ou coreano?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Lido em 23 de dezembro de 2026: a lista de vozes do Piper cita alemão (de_DE, incluindo a voz Thorsten sob licença CC0), japonês (ja_JP; a voz exige o Piper 1.7.0 ou posterior) e uma voz coreana (ko_KR, kss) cuja ficha do modelo cita uma licença de conjunto de dados CC BY-NC-SA 4.0 — verifique antes de uso comercial. O XTTS v2 lista 17 idiomas, entre eles alemão, japonês e coreano. A lista de vozes do Kokoro-82M não tem vozes em alemão nem em coreano.'
+            'text': 'Lido em 23 de dezembro de 2026: a lista de vozes do Piper cita alemão (de_DE, incluindo a voz Thorsten sob licença CC0), japonês (ja_JP: hi_fi_captain com licença de conjunto de dados CC BY-NC-SA 4.0, a verificar antes de uso comercial, e kokoro com CC0; ambas exigem o Piper 1.7.0 ou posterior) e uma voz coreana (ko_KR, kss) cuja ficha do modelo cita uma licença de conjunto de dados CC BY-NC-SA 4.0 — verifique antes de uso comercial. O XTTS v2 lista 17 idiomas, entre eles alemão, japonês e coreano. A lista de vozes do Kokoro-82M tem vozes em japonês, mas não em alemão nem em coreano.'
           }
         },
         {
@@ -7418,7 +7383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'O Piper é rápido o bastante para um agente de voz em tempo real?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'A latência depende do hardware, da voz e da configuração de streaming, então teste a sua. Como referência, a Picovoice, que vende um motor concorrente no dispositivo, relata em seu próprio benchmark 1.720 ms até o primeiro áudio para o Piper e 335 ms para o streaming da ElevenLabs (blog de 14 de julho de 2026, atualizado em 18 de agosto de 2026); a PromptQuorum não reproduziu esses números.'
+            'text': 'A latência depende do hardware, da voz e da configuração de streaming, então teste a sua. Como referência, a Picovoice, que vende um motor concorrente no dispositivo, relata em seu próprio benchmark 1.720 ms até o primeiro áudio para o Piper e 335 ms para o streaming da ElevenLabs (blog de 14 de julho de 2026, atualizado em 18 de agosto de 2026); a PromptQuorum não reproduziu esses números. O número da ElevenLabs da Picovoice refere-se ao serviço em nuvem “ElevenLabs Streaming”, sem modelo indicado, e o do Piper a uma execução no dispositivo em hardware não especificado, portanto os dois não são diretamente comparáveis.'
           }
         }
       ]
@@ -7444,14 +7409,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'ElevenLabs vs 로컬 TTS',
     targetKeywords: ['ElevenLabs vs Piper', '로컬 TTS', 'Piper TTS', 'XTTS v2', '텍스트 음성 변환 클라우드 vs 로컬', '무료 TTS', '음성 복제', '오프라인 음성 합성', 'ElevenLabs 로컬 대안', 'Piper TTS 대안'],
     twitterDescription: 'ElevenLabs는 온프레미스와 온디바이스를 얼리 액세스로 안내합니다(2026년 12월 23일 읽음). Piper(CPU, GPL-3.0)와 XTTS v2(복제, 비상업)는 로컬에서 실행됩니다.',
-    leadAnswerBlock: '**ElevenLabs가 가장 쉬운 선택입니다. 무료 1만 크레딧이 제공되는 관리형 클라우드이며, 온프레미스·온디바이스 버전은 얼리 액세스로 안내합니다.** Piper는 무료이고 CPU에 가벼운 로컬 선택지, XTTS v2는 로컬 음성 복제를 지원하지만 GPU가 필요하고 2023년 이후 모델 업데이트가 없습니다.',
+    leadAnswerBlock: '**대부분의 크리에이터에게는 ElevenLabs가 가장 쉬운 시작일 가능성이 높습니다. 무료 1만 크레딧이 제공되는 관리형 클라우드이며, 온프레미스·온디바이스 버전은 얼리 액세스로 안내합니다.** Piper는 무료이고 CPU에 가벼운 로컬 선택지, XTTS v2는 로컬 음성 복제를 지원하지만 GPU가 필요하고 2023년 이후 모델 업데이트가 없습니다.',
     quickAnswerTop: {
       ko: {
         question: 'ElevenLabs와 로컬 TTS 중 무엇을 써야 하나요?',
-        answer: 'ElevenLabs는 관리형 클라우드 플랫폼으로, 빠르고 완성도가 높으며 손이 거의 가지 않습니다. 무료 티어와 사용량 기반 API 요금제를 제공합니다. 로컬 TTS(Piper, XTTS v2)는 오프라인 통제권을 제공하지만 설정, 하드웨어, 운영 책임이 필요합니다. 종합적으로 최선: ElevenLabs. 오프라인·임베디드 기기에 최선: Piper. 로컬 음성 복제에 최선: XTTS v2.',
+        answer: 'ElevenLabs는 관리형 클라우드 플랫폼으로, 빠르고 완성도가 높으며 손이 거의 가지 않습니다. 무료 티어와 사용량 기반 API 요금제를 제공합니다. 로컬 TTS(Piper, XTTS v2)는 오프라인 통제권을 제공하지만 설정, 하드웨어, 운영 책임이 필요합니다. 대부분의 크리에이터에게 가장 쉬운 시작: ElevenLabs. 오프라인·임베디드 기기에 최선: Piper. 로컬 음성 복제에 최선: XTTS v2.',
         bullets: [
-          '2026년 12월 23일에 읽은 내용: ElevenLabs는 2026년 9월 28일에 Eleven v4(90개 이상 언어)를 출시했습니다. Piper는 OHF-Voice/piper1-gpl에서 관리되며(GPL-3.0, 최신 릴리스 v1.9.2, 2026년 12월 15일, README에 따르면 Open Home Foundation이 메인테이너를 찾고 있음) 원래의 rhasspy/piper 저장소는 보관(archived) 상태입니다. XTTS v2는 2023년 12월 이후 모델 업데이트가 없고 가중치는 비상업 CPML 라이선스를 유지하며, 커뮤니티 툴킷 포크 idiap/coqui-ai-TTS는 계속 업데이트되고 있습니다(v0.29.0, 2026년 12월 17일). XTTS v2는 17개 언어를 지원합니다.',
-          'ElevenLabs는 온프레미스(On-Premise)와 온디바이스(On-Device) 배포를 문의 양식을 통한 얼리 액세스(Early Access)로, AWS SageMaker 또는 GCP Vertex의 VPC 배포를 이용 가능으로 안내합니다(ElevenLabs 블로그, 2026년 4월 9일, 배포 페이지는 2026년 12월 23일에 읽음). PromptQuorum은 2026년 12월 23일 [elevenlabs.io/pricing](https://elevenlabs.io/ko/pricing)에서 둘 중 어느 쪽의 다운로드나 설치 프로그램도 찾지 못했습니다.',
+          '2026년 12월 23일에 읽은 내용: ElevenLabs는 2026년 9월 28일에 Eleven v4(90개 이상 언어)를 출시했습니다(ElevenLabs의 X 게시물). Piper는 OHF-Voice/piper1-gpl에서 관리되며(GPL-3.0, 최신 릴리스 v1.9.2, 2026년 12월 15일, README에 따르면 Open Home Foundation이 메인테이너를 찾고 있음) 원래의 rhasspy/piper 저장소는 보관(archived) 상태입니다. XTTS v2는 2023년 12월 이후 모델 업데이트가 없고 가중치는 비상업 CPML 라이선스를 유지하며, 커뮤니티 툴킷 포크 idiap/coqui-ai-TTS는 계속 업데이트되고 있습니다(v0.29.0, 2026년 12월 17일). XTTS v2는 17개 언어를 지원합니다.',
+          'ElevenLabs는 온프레미스(On-Premise)와 온디바이스(On-Device) 배포를 문의/대기자 명단 링크를 통한 얼리 액세스(Early Access)로, AWS SageMaker 또는 GCP Vertex의 VPC 배포를 이용 가능으로 안내합니다(ElevenLabs 블로그, 2026년 4월 9일, 배포 페이지는 2026년 12월 23일에 읽음). PromptQuorum은 2026년 12월 23일 [elevenlabs.io/pricing](https://elevenlabs.io/ko/pricing)에서 둘 중 어느 쪽의 다운로드나 설치 프로그램도 찾지 못했습니다.',
           'ElevenLabs 요금제([elevenlabs.io/pricing](https://elevenlabs.io/ko/pricing), 2026년 12월 23일에 읽음, 미국 달러, 세금 별도): 무료 티어(월 10,000 크레딧), Starter 월 $6(3만 크레딧), Creator 월 $22(12만 1천 크레딧), Pro 월 $99(60만 크레딧), Scale 월 $299, Business 월 $990. 구독 없이 쓸 수 있는 사용량 기반 API 크레딧도 제공합니다.',
           'ElevenLabs는 2026년 5월 셀프서비스 API 요금을 최대 55% 인하했고, 월 구독을 원하지 않는 개발자를 위해 사용량 기반 결제를 도입했습니다.',
           'Piper: 무료 GPL-3.0 라이선스 엔진(음성은 별도 라이선스)으로 CPU에 친화적이며, 설치 후에는 오프라인으로 작동합니다. 개별 음성·모델 라이선스는 다를 수 있습니다.',
@@ -7518,7 +7483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         isTldr: true,
         items: [
-          'ElevenLabs는 유료 클라우드입니다. 월 10,000 무료 크레딧이 있고 유료 요금제는 월 $6부터이며, 온프레미스와 온디바이스 배포는 문의 양식을 통한 얼리 액세스로 안내합니다(2026년 12월 23일에 읽음).',
+          'ElevenLabs는 유료 클라우드입니다. 월 10,000 무료 크레딧이 있고 유료 요금제는 월 $6부터이며, 온프레미스와 온디바이스 배포는 문의/대기자 명단 링크를 통한 얼리 액세스로 안내합니다(2026년 12월 23일에 읽음).',
           'Piper는 무료이고 GPL-3.0 라이선스이며 CPU에 가볍고 오프라인으로 동작합니다. OHF-Voice/piper1-gpl(v1.9.2)에서 관리됩니다.',
           'XTTS v2는 비상업 라이선스로 17개 언어의 로컬 음성 복제를 지원하지만 GPU가 필요하고 2023년 12월 이후 모델 업데이트가 없습니다.',
           '먼저 ElevenLabs 무료 요금제로 시작하고, 오프라인이나 CPU 전용이면 Piper를, 로컬 복제가 필요하고 라이선스가 맞을 때만 XTTS v2를 선택하세요.'
@@ -7526,18 +7491,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'XTTS v2는 2023년 12월 이후 모델 업데이트가 없습니다(Hugging Face 저장소의 마지막 변경은 2023년 12월 11일). 2024년 2월 3일 원래 coqui-ai/TTS 저장소의 메인테이너는 "I don\'t plan to continue maintaining the code atm"이라고 썼습니다([GitHub 이슈 3488](https://github.com/coqui-ai/TTS/issues/3488)). 가중치는 비상업 CPML 라이선스를 유지하며 프로젝트가 더 이상 관리되지 않을 수 있으니 사용 전에 확인하세요. 커뮤니티 툴킷 포크 idiap/coqui-ai-TTS는 계속 업데이트되고 있습니다(v0.29.0, 2026년 12월 17일).'
+            text: 'XTTS v2는 2023년 12월 이후 모델 업데이트가 없습니다(Hugging Face 저장소의 마지막 변경은 2023년 12월 11일). 2024년 2월 3일 원래 coqui-ai/TTS 저장소의 메인테이너는 "I don\'t plan to continue maintaining the code atm. things might change in the future."이라고 썼습니다([GitHub 이슈 3488](https://github.com/coqui-ai/TTS/issues/3488)). 가중치는 비상업 CPML 라이선스를 유지하며 프로젝트가 더 이상 관리되지 않을 수 있으니 사용 전에 확인하세요. 커뮤니티 툴킷 포크 idiap/coqui-ai-TTS는 계속 업데이트되고 있습니다(v0.29.0, 2026년 12월 17일).'
           }
         ]
       },
       intro: {
         id: 'quick-answer',
-        content: 'ElevenLabs는 호스팅형 음성 플랫폼입니다. 현재 플랜은 텍스트 음성 변환을 다른 음성·미디어 기능과 묶어 제공하며, 크레딧은 제품 간에 공유됩니다. 무료 티어는 월 10,000 크레딧을 제공하며, 유료 플랜은 상업적 라이선스 이용과 더 많은 허용량을 추가합니다. 기능, 크레딧, 가격은 변경될 수 있으므로 특정 수치에 의존하기 전에 실시간 가격 페이지를 확인하세요. ElevenLabs는 온프레미스와 온디바이스 배포를 문의 양식을 통한 얼리 액세스로, VPC 배포를 이용 가능으로 안내합니다(ElevenLabs 블로그, 2026년 4월 9일, 페이지는 2026년 12월 23일에 읽음).\n\nPiper는 오픈소스 로컬 TTS 엔진입니다. 현재 활발히 유지보수되는 저장소(OHF-Voice/piper1-gpl)는 GPL-3.0 라이선스입니다. 프로젝트 초기 버전은 MIT 라이선스였지만 해당 저장소는 아카이브되었으므로, MIT 라이선스라고 함부로 가정하지 마세요. 개별 음성 데이터셋/체크포인트의 라이선스와 사용 목적은 엔진 라이선스와 다를 수 있고, 서로 간에도 다를 수 있습니다. 엔진 라이선스와 선택한 음성/모델 라이선스는 별개의 문제로 취급하고, 상업적 사용 전에 현재 저장소를 기준으로 둘 다 확인하세요.\n\nXTTS v2와 그 외 로컬 복제가 가능한 스택은 더 큰 로컬 통제권을 제공할 수 있지만, 보통 더 많은 설정, 더 무거운 하드웨어, 모델·음성·상업적 이용 약관에 대한 더 신중한 검토가 필요합니다.\n\n따라서 올바른 질문은 "어떤 음성이 가장 좋은가?"가 아닙니다. 진짜 질문은 다음과 같습니다. **인프라를 대신 처리해주는 프로덕션 서비스를 원하는가, 아니면 직접 운영하고 통제하는 로컬 음성 시스템을 원하는가?**\n\n이 가이드의 가격은 2026년 12월 23일 [elevenlabs.io/pricing](https://elevenlabs.io/ko/pricing)에서 읽은 값입니다. 제공업체는 예고 없이 요금제와 크레딧 한도를 바꾸므로 결정하기 전에 해당 페이지에서 최신 수치를 확인하세요.'
+        content: 'ElevenLabs는 호스팅형 음성 플랫폼입니다. 현재 플랜은 텍스트 음성 변환을 다른 음성·미디어 기능과 묶어 제공하며, 크레딧은 제품 간에 공유됩니다. 무료 티어는 월 10,000 크레딧을 제공하며, 유료 플랜은 상업적 라이선스 이용과 더 많은 허용량을 추가합니다. 기능, 크레딧, 가격은 변경될 수 있으므로 특정 수치에 의존하기 전에 실시간 가격 페이지를 확인하세요. ElevenLabs는 온프레미스와 온디바이스 배포를 문의/대기자 명단 링크를 통한 얼리 액세스로, VPC 배포를 이용 가능으로 안내합니다(ElevenLabs 블로그, 2026년 4월 9일, 페이지는 2026년 12월 23일에 읽음).\n\nPiper는 오픈소스 로컬 TTS 엔진입니다. 현재 활발히 유지보수되는 저장소(OHF-Voice/piper1-gpl)는 GPL-3.0 라이선스입니다. 프로젝트 초기 버전은 MIT 라이선스였지만 해당 저장소는 아카이브되었으므로, MIT 라이선스라고 함부로 가정하지 마세요. 개별 음성 데이터셋/체크포인트의 라이선스와 사용 목적은 엔진 라이선스와 다를 수 있고, 서로 간에도 다를 수 있습니다. 엔진 라이선스와 선택한 음성/모델 라이선스는 별개의 문제로 취급하고, 상업적 사용 전에 현재 저장소를 기준으로 둘 다 확인하세요.\n\nXTTS v2와 그 외 로컬 복제가 가능한 스택은 더 큰 로컬 통제권을 제공할 수 있지만, 보통 더 많은 설정, 더 무거운 하드웨어, 모델·음성·상업적 이용 약관에 대한 더 신중한 검토가 필요합니다.\n\n따라서 올바른 질문은 "어떤 음성이 가장 좋은가?"가 아닙니다. 진짜 질문은 다음과 같습니다. **인프라를 대신 처리해주는 프로덕션 서비스를 원하는가, 아니면 직접 운영하고 통제하는 로컬 음성 시스템을 원하는가?**\n\n이 가이드의 가격은 2026년 12월 23일 [elevenlabs.io/pricing](https://elevenlabs.io/ko/pricing)에서 읽은 값입니다. 제공업체는 예고 없이 요금제와 크레딧 한도를 바꾸므로 결정하기 전에 해당 페이지에서 최신 수치를 확인하세요.'
       },
       shortAnswer: {
         id: 'short-answer',
         title: '간단한 답변',
-        content: '🏆 **종합적으로 최선:** ElevenLabs — 로컬 설정 없이 완성도 높은 전문가급 음성으로 가는 가장 쉬운 길입니다.\n💰 **최선의 무료/로컬 TTS:** Piper — 무료, GPL-3.0 라이선스, CPU 친화적, 오프라인 사용 가능.\n🔒 **로컬 음성 복제에 최선:** XTTS v2 — 직접 관리하는 하드웨어에서 짧은 참조 음성 클립으로 음성을 복제합니다.\n⚡ **오늘 당장 보이스오버가 필요할 때 최선:** ElevenLabs.\n🖥️ **Raspberry Pi·CPU 전용에 최선:** Piper.\n🧑‍💻 **최대한의 로컬 통제권을 원하는 개발자에게 최선:** XTTS v2.\n\n대부분의 크리에이터와 기업은 ElevenLabs부터 시작하세요. 오프라인, 프라이버시 민감, 임베디드 용도라면 Piper를 살펴보세요. 로컬 음성 복제라면 XTTS v2와 비슷한 로컬 모델을 조사해보세요.',
+        content: '🏆 **대부분의 크리에이터에게 가장 쉬운 시작:** ElevenLabs — 로컬 설정 없이 완성도 높은 전문가급 음성으로 가는 가장 쉬운 길입니다.\n💰 **최선의 무료/로컬 TTS:** Piper — 무료, GPL-3.0 라이선스, CPU 친화적, 오프라인 사용 가능.\n🔒 **로컬 음성 복제에 최선:** XTTS v2 — 직접 관리하는 하드웨어에서 짧은 참조 음성 클립으로 음성을 복제합니다.\n⚡ **오늘 당장 보이스오버가 필요할 때 최선:** ElevenLabs.\n🖥️ **Raspberry Pi·CPU 전용에 최선:** Piper.\n🧑‍💻 **최대한의 로컬 통제권을 원하는 개발자에게 최선:** XTTS v2.\n\n대부분의 크리에이터와 기업은 ElevenLabs부터 시작하세요. 오프라인, 프라이버시 민감, 임베디드 용도라면 Piper를 살펴보세요. 로컬 음성 복제라면 XTTS v2와 비슷한 로컬 모델을 조사해보세요.',
         decisionBlock: {
           title: 'TTS 방식을 선택하세요',
           cloudIf: [
@@ -7742,7 +7707,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: '로컬 TTS는 반복되는 서비스 지출을 초기 설정과 지속적인 책임으로 대체합니다. 통제권이 필요할 때는 훌륭한 거래지만, 발행 마감 전에 완성도 높은 보이스오버만 필요하다면 보통 좋지 않은 거래입니다.'
           }
         ],
-        blockquote: '**음성 비서나 임베디드 제품을 위해 완전한 오프라인 통제권을 원하시나요?** Piper는 초보자에게 가장 접근하기 쉬운 로컬 TTS 엔진입니다. 음성 복제라면 Coqui TTS와 XTTS v2가 프라이버시 우선 대안을 제공합니다. [Piper 살펴보기 →](https://github.com/OHF-Voice/piper1-gpl)'
+        blockquote: '**음성 비서나 임베디드 제품을 위해 완전한 오프라인 통제권을 원하시나요?** Piper는 초보자에게 친숙한 로컬 TTS 엔진입니다. 음성 복제라면 Coqui TTS와 XTTS v2가 자체 하드웨어에서 완전히 실행할 수 있는 대안을 제공합니다. [Piper 살펴보기 →](https://github.com/OHF-Voice/piper1-gpl)'
       },
       comparisonTable: {
         id: 'comparison-table',
@@ -7811,13 +7776,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Dimension: 'CPU 전용 작동',
-            ElevenLabs: '해당 없음(클라우드 호스팅)',
+            ElevenLabs: '클라우드 호스팅. 온디바이스는 기업용 얼리 액세스',
             Piper: '매우 우수 — CPU 전용 사용을 위해 설계됨',
             'XTTS v2 or Similar Local Cloning Stack': '가능하지만 느림. GPU를 보통 권장함'
           },
           {
             Dimension: '라즈베리 파이',
-            ElevenLabs: '해당 없음(클라우드 호스팅)',
+            ElevenLabs: '클라우드 호스팅. 온디바이스는 기업용 얼리 액세스',
             Piper: '매우 우수 — 일반적인 배포 대상',
             'XTTS v2 or Similar Local Cloning Stack': '실용적이지 않음 — 일반적으로 GPU급 연산이 필요함'
           },
@@ -7862,7 +7827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '': '역할', 'Piper': '가벼운 로컬 TTS 엔진', 'XTTS v2': '로컬 음성 복제 엔진' },
           { '': '하드웨어', 'Piper': '라즈베리 파이를 포함한 CPU', 'XTTS v2': 'GPU가 바람직하며 상당히 더 무거움' },
           { '': '속도', 'Piper': '빠름', 'XTTS v2': '더 느리며 품질과 복제에 초점' },
-          { '': '음성 복제', 'Piper': '불가', 'XTTS v2': '가능, 짧은 참조 클립으로부터' },
+          { '': '음성 복제', 'Piper': '내장 안 됨(FAQ 참조)', 'XTTS v2': '가능, 짧은 참조 클립으로부터' },
           { '': '다국어', 'Piper': '다수의 커뮤니티 음성 패키지', 'XTTS v2': '언어 간 복제를 포함한 17개 언어' },
           { '': '복잡성', 'Piper': '낮음 — 가벼운 비서 구축', 'XTTS v2': '높음 — 더 많은 설정과 라이선스 검토 필요' },
         ],
@@ -7940,7 +7905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**소프트웨어나 모델을 상업적으로 실행할 수 있는가?** 엔진 라이선스가 항상 전체 답은 아닙니다. 모델/체크포인트와 음성 데이터 라이선스도 함께 확인하세요. Piper의 라이선스 페이지는 프로젝트가 음성 모델에 어떤 라이선스도 부여하지 않으며, 기본 음성 lessac의 코퍼스는 "음성 기술의 연구와 탐구" 용도로 라이선스되어 있고, 많은 음성이 이를 파인튜닝한 것이라고 설명합니다. 상업적 사용 페이지에는 전체 학습 체인이 상업적 사용을 허용하는 음성이 나열되어 있습니다(2026년 12월 23일에 읽음).',
           '**특정 음성을 사용할 수 있는가?** 다운로드한 음성, 합성 음성, 복제된 음성은 각각 별도의 권리, 동의, 계약, 사칭 관련 고려 사항을 가질 수 있습니다.',
-          '**데이터는 어디로 가는가?** 로컬 스택은 그렇게 구성되어 있다면 추론을 선택한 환경 내부에 유지할 수 있습니다. 클라우드 플랫폼은 현재 약관, 아키텍처, 계정 설정에 따라 요청을 처리합니다. 자신의 계정과 사용 사례에 적용되는 세부 사항을 확인하세요. ElevenLabs는 Enterprise 고객을 위한 EU, 인도, 싱가포르의 데이터 레지던시와 대상 API 제품을 위한 선택형 Zero Retention Mode를 문서화하고 있습니다(ElevenLabs 문서, 2026년 12월 23일에 읽음).'
+          '**데이터는 어디로 가는가?** 로컬 스택은 그렇게 구성되어 있다면 추론을 선택한 환경 내부에 유지할 수 있습니다. 클라우드 플랫폼은 현재 약관, 아키텍처, 계정 설정에 따라 요청을 처리합니다. 자신의 계정과 사용 사례에 적용되는 세부 사항을 확인하세요. ElevenLabs는 Enterprise 고객을 위한 EU, 인도, 싱가포르의 데이터 레지던시와 선택형 Zero Retention Mode(제공 여부는 다를 수 있으니 문서 참조)를 문서화하고 있습니다(ElevenLabs 문서, 2026년 12월 23일에 읽음).'
         ],
         callouts: [
           {
@@ -7983,7 +7948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '기업 계약 없이 오프라인 운영이 필요합니다(온디바이스·온프레미스 배포는 얼리 액세스로 안내됩니다).',
           '데이터가 자체 인프라를 벗어날 수 없습니다(VPC 배포는 자신의 클라우드 계정 안에서 실행되고, 온프레미스는 얼리 액세스로 안내됩니다).',
-          '라즈베리 파이 또는 다른 임베디드 하드웨어에 배포하고 있습니다.',
+          '임베디드 하드웨어에 배포하며 기업용 온디바이스 얼리 액세스 대상이 아닙니다.',
           '요청당 클라우드 가격이 비경제적일 만큼 매우 높은 양의 로컬 추론이 필요합니다.',
           '출력물뿐 아니라 추론 스택 전체에 대한 완전한 통제권을 원합니다.'
         ]
@@ -8076,7 +8041,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Piper로 음성을 복제할 수 있나요?',
-            a: '아니요. Piper는 속도와 낮은 리소스 사용을 위해 만들어진 가벼운 로컬 TTS 엔진이며, 음성 복제용이 아닙니다. 복제가 필요하다면 XTTS v2나 유사한 복제 가능 스택이 적합한 도구입니다.'
+            a: '내장 기능으로는 없습니다. Piper의 README와 문서(2026년 12월 23일에 읽음)는 TTS 엔진과 새 음성 학습을 설명할 뿐 짧은 참조 클립 복제는 설명하지 않으며, README에는 Piper 위에 OpenVoice V2 복제를 더한 서드파티 엔진이 나열되어 있습니다. 짧은 클립 복제는 XTTS v2가 직접 문서화하고 있습니다.'
           },
           {
             q: 'XTTS v2로 음성을 복제할 수 있나요?',
@@ -8084,7 +8049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'XTTS v2를 상업적으로 사용할 수 있나요?',
-            a: '수익을 내는 용도로는 안 됩니다. 가중치와 함께 공개된 라이선스 문구에 따른 것입니다. XTTS v2와 함께 제공되는 Coqui Public Model License 1.0.0은 비상업적 용도(개인 사용, 상업 기업의 테스트 또는 평가, 비상업적 연구, 자선 목적 사용)를 열거하고 "use for revenue-generating activity"는 비상업적 목적이 아니라고 명시합니다(Hugging Face의 라이선스 문구, 2026년 12월 23일에 읽음). PromptQuorum은 [coqui.ai](https://coqui.ai)에서 상업 라이선스 제공을 찾지 못했으며, 이 도메인은 2026년 12월 23일에 등록 만료 안내를 표시했습니다. 법률 자문이 아닙니다. 체크포인트, 음성 데이터, 동의는 각각 따로 확인하세요.'
+            a: '수익을 내는 용도로는 안 됩니다. 가중치와 함께 공개된 라이선스 문구에 따른 것입니다. XTTS v2와 함께 제공되는 Coqui Public Model License 1.0.0은 비상업적 용도(개인 사용, 상업 기업의 테스트 또는 평가, 비상업적 연구, 자선 목적 사용)를 "only so far as you do not receive any direct or indirect payment"라는 조건으로 열거하고 "use for revenue-generating activity"는 비상업적 목적이 아니라고 명시합니다(Hugging Face의 라이선스 문구, 2026년 12월 23일에 읽음). PromptQuorum은 [coqui.ai](https://coqui.ai)에서 상업 라이선스 제공을 찾지 못했으며, 이 도메인은 2026년 12월 23일에 등록 만료 안내를 표시했습니다(변경될 수 있음). 법률 자문이 아닙니다. 체크포인트, 음성 데이터, 동의는 각각 따로 확인하세요.'
           },
           {
             q: 'Piper는 GPU 없이 작동하나요?',
@@ -8100,19 +8065,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ElevenLabs의 로컬 버전(로컬 Eleven Labs 모델)이 있나요?',
-            a: '기업용 얼리 액세스로만 있습니다. ElevenLabs는 온프레미스 배포(GPU를 갖춘 자체 서버, 정부·공공 부문·규제 대상 기업 대상)와 온디바이스 배포(차량, 로봇, 웨어러블, 소비자 기기용 오프라인 음성)를 문의 양식으로 신청하는 얼리 액세스로 안내하고, AWS SageMaker 또는 GCP Vertex의 VPC 배포는 이용 가능하다고 설명합니다(ElevenLabs 블로그, 2026년 4월 9일, 배포 페이지는 2026년 12월 23일에 읽음). 블로그는 첫 릴리스를 2026년 상반기로 예상했으며, PromptQuorum은 가격 페이지에서 공개 다운로드나 설치 프로그램을 찾지 못했습니다. 직접 내려받아 실행할 수 있는 모델로는 Piper(무료, GPL-3.0, CPU에 가벼움, 오프라인 동작)와 XTTS v2(짧은 클립으로 로컬 음성 복제, 비상업 CPML 라이선스, GPU 권장)가 가장 가깝습니다. 둘 다 ElevenLabs 모델이 아니며, ElevenLabs의 엄선된 음성 라이브러리나 관리형 서비스도 제공하지 않습니다.'
+            a: 'ElevenLabs는 기업용 옵션으로 온프레미스·온디바이스 배포를 얼리 액세스(문의/대기자 명단 링크로 신청)로, AWS SageMaker 또는 GCP Vertex의 VPC 배포를 이용 가능으로 안내합니다(ElevenLabs 블로그, 2026년 4월 9일, 배포 페이지는 2026년 12월 23일에 읽음). 블로그는 첫 릴리스를 2026년 상반기로 예상했으며, PromptQuorum은 가격 페이지에서 공개 다운로드나 설치 프로그램을 찾지 못했습니다. 직접 내려받아 실행할 수 있는 모델로는 Piper(무료, GPL-3.0, CPU에 가벼움, 오프라인 동작)와 XTTS v2(짧은 클립으로 로컬 음성 복제, 비상업 CPML 라이선스, GPU 권장)가 가장 가깝습니다. 둘 다 ElevenLabs 모델이 아니며, ElevenLabs의 엄선된 음성 라이브러리나 관리형 서비스도 제공하지 않습니다.'
           },
           {
             q: 'Piper의 좋은 대안은 무엇인가요?',
-            a: 'Piper에서 무엇이 부족한지에 따라 다릅니다. 음성 복제라면 XTTS v2(17개 언어, 비상업 라이선스, GPU 권장). 허용적인 Apache 2.0 라이선스로 8개 언어 54개 고정 음성을 갖춘 작은 무료 모델이라면 Kokoro-82M이지만, 공식 저장소는 2025년 8월 6일 이후 업데이트되지 않았습니다(GitHub, 2026년 12월 23일에 읽음). 복제와 90개 이상 언어를 갖춘 관리형 서비스라면 ElevenLabs입니다. Chatterbox는 MIT 라이선스이지만 저장소에는 "Chatterbox is retired research and is no longer maintained"라고 적혀 있습니다.'
+            a: 'Piper에서 무엇이 부족한지에 따라 다릅니다. 음성 복제라면 XTTS v2(17개 언어, 비상업 라이선스, GPU 권장). 허용적인 Apache 2.0 라이선스로 8개 언어 54개 고정 음성을 갖춘 작은 무료 모델이라면 Kokoro-82M이지만, 공식 저장소는 2025년 8월 6일 이후 업데이트되지 않았습니다(GitHub, 2026년 12월 23일에 읽음). 복제와 90개 이상 언어를 갖춘 관리형 서비스라면 ElevenLabs입니다. Chatterbox는 MIT 라이선스이지만 README에는 2026년 8월 자로 표기된 안내로 "Chatterbox is retired research and is no longer maintained."라고 적혀 있습니다.'
           },
           {
             q: '한국어·독일어·일본어 음성이 있는 로컬 TTS는 무엇인가요?',
-            a: '2026년 12월 23일에 읽은 내용: Piper의 음성 목록에는 한국어 음성 1개(ko_KR, kss)가 있으며 모델 카드에는 데이터셋 라이선스 CC BY-NC-SA 4.0이 적혀 있으므로 상업적 사용 전에 확인하세요. 독일어(de_DE, CC0 라이선스의 Thorsten 포함)와 일본어(ja_JP, Piper 1.7.0 이상 필요)도 있습니다. XTTS v2는 한국어, 독일어, 일본어를 포함해 17개 언어를 지원합니다. Kokoro-82M의 음성 목록에는 독일어와 한국어 음성이 없습니다.'
+            a: '2026년 12월 23일에 읽은 내용: Piper의 음성 목록에는 한국어 음성 1개(ko_KR, kss)가 있으며 모델 카드에는 데이터셋 라이선스 CC BY-NC-SA 4.0이 적혀 있으므로 상업적 사용 전에 확인하세요. 독일어(de_DE, CC0 라이선스의 Thorsten 포함)와 일본어(ja_JP: hi_fi_captain은 데이터셋 라이선스가 CC BY-NC-SA 4.0이므로 상업적 사용 전에 확인하세요. kokoro는 CC0이며, 둘 다 Piper 1.7.0 이상 필요)도 있습니다. XTTS v2는 한국어, 독일어, 일본어를 포함해 17개 언어를 지원합니다. Kokoro-82M의 음성 목록에는 일본어 음성이 있지만 독일어와 한국어 음성은 없습니다.'
           },
           {
             q: 'Piper는 실시간 음성 에이전트에 쓸 만큼 빠른가요?',
-            a: '지연 시간은 하드웨어, 음성, 스트리밍 구성에 따라 달라지므로 직접 테스트하세요. 참고로 경쟁 온디바이스 엔진을 판매하는 Picovoice는 자체 벤치마크에서 첫 음성이 나오기까지 Piper는 1,720ms, ElevenLabs 스트리밍은 335ms라고 보고합니다(2026년 7월 14일 블로그, 2026년 8월 18일 업데이트). PromptQuorum은 이 수치를 재현하지 않았습니다.'
+            a: '지연 시간은 하드웨어, 음성, 스트리밍 구성에 따라 달라지므로 직접 테스트하세요. 참고로 경쟁 온디바이스 엔진을 판매하는 Picovoice는 자체 벤치마크에서 첫 음성이 나오기까지 Piper는 1,720ms, ElevenLabs 스트리밍은 335ms라고 보고합니다(2026년 7월 14일 블로그, 2026년 8월 18일 업데이트). PromptQuorum은 이 수치를 재현하지 않았습니다. Picovoice의 ElevenLabs 수치는 모델이 명시되지 않은 클라우드 "ElevenLabs Streaming"의 값이고 Piper 수치는 하드웨어가 명시되지 않은 온디바이스 실행의 값이므로, 두 수치는 같은 조건의 비교가 아닙니다.'
           }
         ]
       },
@@ -8150,11 +8115,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: '현재 플랜, 크레딧, 사용량 정보. 구매 전 실시간 약관을 확인하세요.'
           },
           {
-            url: 'https://elevenlabs.io/affiliates',
-            title: 'ElevenLabs 제휴 프로그램',
-            description: '공식 제휴 프로그램 정보.'
-          },
-          {
             url: 'https://elevenlabs.io/ko/blog/weve-lowered-api-agents-pricing-and-introduced-pay-as-you-go',
             title: 'ElevenLabs: Lowered API & Agents Pricing, Introduced Pay-As-You-Go',
             description: '2026년 5월 API 가격 인하(텍스트 음성 변환 최대 55%)와 새로운 사용량 기반 결제에 대한 공식 발표.'
@@ -8167,7 +8127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://elevenlabs.io/ko/on-prem-deployments',
             title: 'ElevenLabs On-Premise Deployments',
-            description: '문의 양식이 있는 얼리 액세스 페이지, 2026년 12월 23일에 읽음.'
+            description: '문의/대기자 명단 링크가 있는 얼리 액세스 페이지, 2026년 12월 23일에 읽음.'
           },
           {
             url: 'https://elevenlabs.io/docs/overview/administration/data-residency',
@@ -8404,7 +8364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Piper로 음성을 복제할 수 있나요?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '아니요. Piper는 속도와 낮은 리소스 사용을 위해 만들어진 가벼운 로컬 TTS 엔진이며, 음성 복제용이 아닙니다. 복제가 필요하다면 XTTS v2나 유사한 복제 가능 스택이 적합한 도구입니다.'
+            'text': '내장 기능으로는 없습니다. Piper의 README와 문서(2026년 12월 23일에 읽음)는 TTS 엔진과 새 음성 학습을 설명할 뿐 짧은 참조 클립 복제는 설명하지 않으며, README에는 Piper 위에 OpenVoice V2 복제를 더한 서드파티 엔진이 나열되어 있습니다. 짧은 클립 복제는 XTTS v2가 직접 문서화하고 있습니다.'
           }
         },
         {
@@ -8420,7 +8380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'XTTS v2를 상업적으로 사용할 수 있나요?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '수익을 내는 용도로는 안 됩니다. 가중치와 함께 공개된 라이선스 문구에 따른 것입니다. XTTS v2와 함께 제공되는 Coqui Public Model License 1.0.0은 비상업적 용도(개인 사용, 상업 기업의 테스트 또는 평가, 비상업적 연구, 자선 목적 사용)를 열거하고 "use for revenue-generating activity"는 비상업적 목적이 아니라고 명시합니다(Hugging Face의 라이선스 문구, 2026년 12월 23일에 읽음). PromptQuorum은 [coqui.ai](https://coqui.ai)에서 상업 라이선스 제공을 찾지 못했으며, 이 도메인은 2026년 12월 23일에 등록 만료 안내를 표시했습니다. 법률 자문이 아닙니다. 체크포인트, 음성 데이터, 동의는 각각 따로 확인하세요.'
+            'text': '수익을 내는 용도로는 안 됩니다. 가중치와 함께 공개된 라이선스 문구에 따른 것입니다. XTTS v2와 함께 제공되는 Coqui Public Model License 1.0.0은 비상업적 용도(개인 사용, 상업 기업의 테스트 또는 평가, 비상업적 연구, 자선 목적 사용)를 "only so far as you do not receive any direct or indirect payment"라는 조건으로 열거하고 "use for revenue-generating activity"는 비상업적 목적이 아니라고 명시합니다(Hugging Face의 라이선스 문구, 2026년 12월 23일에 읽음). PromptQuorum은 [coqui.ai](https://coqui.ai)에서 상업 라이선스 제공을 찾지 못했으며, 이 도메인은 2026년 12월 23일에 등록 만료 안내를 표시했습니다(변경될 수 있음). 법률 자문이 아닙니다. 체크포인트, 음성 데이터, 동의는 각각 따로 확인하세요.'
           }
         },
         {
@@ -8452,7 +8412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'ElevenLabs의 로컬 버전(로컬 Eleven Labs 모델)이 있나요?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '기업용 얼리 액세스로만 있습니다. ElevenLabs는 온프레미스 배포(GPU를 갖춘 자체 서버, 정부·공공 부문·규제 대상 기업 대상)와 온디바이스 배포(차량, 로봇, 웨어러블, 소비자 기기용 오프라인 음성)를 문의 양식으로 신청하는 얼리 액세스로 안내하고, AWS SageMaker 또는 GCP Vertex의 VPC 배포는 이용 가능하다고 설명합니다(ElevenLabs 블로그, 2026년 4월 9일, 배포 페이지는 2026년 12월 23일에 읽음). 블로그는 첫 릴리스를 2026년 상반기로 예상했으며, PromptQuorum은 가격 페이지에서 공개 다운로드나 설치 프로그램을 찾지 못했습니다. 직접 내려받아 실행할 수 있는 모델로는 Piper(무료, GPL-3.0, CPU에 가벼움, 오프라인 동작)와 XTTS v2(짧은 클립으로 로컬 음성 복제, 비상업 CPML 라이선스, GPU 권장)가 가장 가깝습니다. 둘 다 ElevenLabs 모델이 아니며, ElevenLabs의 엄선된 음성 라이브러리나 관리형 서비스도 제공하지 않습니다.'
+            'text': 'ElevenLabs는 기업용 옵션으로 온프레미스·온디바이스 배포를 얼리 액세스(문의/대기자 명단 링크로 신청)로, AWS SageMaker 또는 GCP Vertex의 VPC 배포를 이용 가능으로 안내합니다(ElevenLabs 블로그, 2026년 4월 9일, 배포 페이지는 2026년 12월 23일에 읽음). 블로그는 첫 릴리스를 2026년 상반기로 예상했으며, PromptQuorum은 가격 페이지에서 공개 다운로드나 설치 프로그램을 찾지 못했습니다. 직접 내려받아 실행할 수 있는 모델로는 Piper(무료, GPL-3.0, CPU에 가벼움, 오프라인 동작)와 XTTS v2(짧은 클립으로 로컬 음성 복제, 비상업 CPML 라이선스, GPU 권장)가 가장 가깝습니다. 둘 다 ElevenLabs 모델이 아니며, ElevenLabs의 엄선된 음성 라이브러리나 관리형 서비스도 제공하지 않습니다.'
           }
         },
         {
@@ -8460,7 +8420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Piper의 좋은 대안은 무엇인가요?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'Piper에서 무엇이 부족한지에 따라 다릅니다. 음성 복제라면 XTTS v2(17개 언어, 비상업 라이선스, GPU 권장). 허용적인 Apache 2.0 라이선스로 8개 언어 54개 고정 음성을 갖춘 작은 무료 모델이라면 Kokoro-82M이지만, 공식 저장소는 2025년 8월 6일 이후 업데이트되지 않았습니다(GitHub, 2026년 12월 23일에 읽음). 복제와 90개 이상 언어를 갖춘 관리형 서비스라면 ElevenLabs입니다. Chatterbox는 MIT 라이선스이지만 저장소에는 "Chatterbox is retired research and is no longer maintained"라고 적혀 있습니다.'
+            'text': 'Piper에서 무엇이 부족한지에 따라 다릅니다. 음성 복제라면 XTTS v2(17개 언어, 비상업 라이선스, GPU 권장). 허용적인 Apache 2.0 라이선스로 8개 언어 54개 고정 음성을 갖춘 작은 무료 모델이라면 Kokoro-82M이지만, 공식 저장소는 2025년 8월 6일 이후 업데이트되지 않았습니다(GitHub, 2026년 12월 23일에 읽음). 복제와 90개 이상 언어를 갖춘 관리형 서비스라면 ElevenLabs입니다. Chatterbox는 MIT 라이선스이지만 README에는 2026년 8월 자로 표기된 안내로 "Chatterbox is retired research and is no longer maintained."라고 적혀 있습니다.'
           }
         },
         {
@@ -8468,7 +8428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': '한국어·독일어·일본어 음성이 있는 로컬 TTS는 무엇인가요?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '2026년 12월 23일에 읽은 내용: Piper의 음성 목록에는 한국어 음성 1개(ko_KR, kss)가 있으며 모델 카드에는 데이터셋 라이선스 CC BY-NC-SA 4.0이 적혀 있으므로 상업적 사용 전에 확인하세요. 독일어(de_DE, CC0 라이선스의 Thorsten 포함)와 일본어(ja_JP, Piper 1.7.0 이상 필요)도 있습니다. XTTS v2는 한국어, 독일어, 일본어를 포함해 17개 언어를 지원합니다. Kokoro-82M의 음성 목록에는 독일어와 한국어 음성이 없습니다.'
+            'text': '2026년 12월 23일에 읽은 내용: Piper의 음성 목록에는 한국어 음성 1개(ko_KR, kss)가 있으며 모델 카드에는 데이터셋 라이선스 CC BY-NC-SA 4.0이 적혀 있으므로 상업적 사용 전에 확인하세요. 독일어(de_DE, CC0 라이선스의 Thorsten 포함)와 일본어(ja_JP: hi_fi_captain은 데이터셋 라이선스가 CC BY-NC-SA 4.0이므로 상업적 사용 전에 확인하세요. kokoro는 CC0이며, 둘 다 Piper 1.7.0 이상 필요)도 있습니다. XTTS v2는 한국어, 독일어, 일본어를 포함해 17개 언어를 지원합니다. Kokoro-82M의 음성 목록에는 일본어 음성이 있지만 독일어와 한국어 음성은 없습니다.'
           }
         },
         {
@@ -8476,7 +8436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'Piper는 실시간 음성 에이전트에 쓸 만큼 빠른가요?',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': '지연 시간은 하드웨어, 음성, 스트리밍 구성에 따라 달라지므로 직접 테스트하세요. 참고로 경쟁 온디바이스 엔진을 판매하는 Picovoice는 자체 벤치마크에서 첫 음성이 나오기까지 Piper는 1,720ms, ElevenLabs 스트리밍은 335ms라고 보고합니다(2026년 7월 14일 블로그, 2026년 8월 18일 업데이트). PromptQuorum은 이 수치를 재현하지 않았습니다.'
+            'text': '지연 시간은 하드웨어, 음성, 스트리밍 구성에 따라 달라지므로 직접 테스트하세요. 참고로 경쟁 온디바이스 엔진을 판매하는 Picovoice는 자체 벤치마크에서 첫 음성이 나오기까지 Piper는 1,720ms, ElevenLabs 스트리밍은 335ms라고 보고합니다(2026년 7월 14일 블로그, 2026년 8월 18일 업데이트). PromptQuorum은 이 수치를 재현하지 않았습니다. Picovoice의 ElevenLabs 수치는 모델이 명시되지 않은 클라우드 "ElevenLabs Streaming"의 값이고 Piper 수치는 하드웨어가 명시되지 않은 온디바이스 실행의 값이므로, 두 수치는 같은 조건의 비교가 아닙니다.'
           }
         }
       ]
@@ -8499,14 +8459,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'ElevenLabs مقابل تحويل النص إلى كلام المحلي',
     targetKeywords: ['ElevenLabs مقابل Piper', 'تحويل نص إلى كلام محلي', 'Piper TTS', 'XTTS v2', 'تحويل النص إلى كلام سحابي مقابل محلي', 'TTS مجاني', 'استنساخ الصوت', 'توليد الكلام دون اتصال بالإنترنت', 'بديل ElevenLabs محلي', 'بديل Piper TTS'],
     twitterDescription: 'تُدرج ElevenLabs النشر داخل المؤسسة (on-premise) وعلى الجهاز كوصول مبكر (قُرئ في 23 ديسمبر 2026). يعمل Piper (CPU، GPL-3.0) وXTTS v2 (استنساخ، غير تجاري) محليًا.',
-    leadAnswerBlock: '**ElevenLabs هي الخيار الأسهل: سحابة مُدارة بخطة مجانية (10,000 رصيد)؛ وتُدرج نسخًا داخل المؤسسة وعلى الجهاز كوصول مبكر (Early Access).** Piper هو الخيار المحلي المجاني الخفيف على المعالج؛ ويضيف XTTS v2 الاستنساخ المحلي لكنه يحتاج إلى GPU ولم يتلقَّ تحديثًا للنموذج منذ 2023.',
+    leadAnswerBlock: '**ElevenLabs هي على الأرجح الخيار الأسهل لمعظم صناع المحتوى: سحابة مُدارة بخطة مجانية (10,000 رصيد)؛ وتُدرج نسخًا داخل المؤسسة وعلى الجهاز كوصول مبكر (Early Access).** Piper هو الخيار المحلي المجاني الخفيف على المعالج؛ ويضيف XTTS v2 الاستنساخ المحلي لكنه يحتاج إلى GPU ولم يتلقَّ تحديثًا للنموذج منذ 2023.',
     quickAnswerTop: {
       ar: {
         question: 'هل يجب أن أستخدم ElevenLabs أم تحويل النص إلى كلام المحلي؟',
-        answer: 'ElevenLabs منصة سحابية مُدارة — سريعة واحترافية ولا تتطلب أي تدخل تشغيلي منك، وتوفر خطة مجانية وتسعير API حسب الاستخدام. أما تحويل النص إلى كلام المحلي (Piper، XTTS v2) فيمنحك تحكمًا محليًا كاملًا دون اتصال بالإنترنت، لكنه يتطلب إعدادًا وأجهزة ومسؤولية تشغيلية. الأفضل بشكل عام: ElevenLabs. الأفضل للأجهزة العاملة دون اتصال بالإنترنت أو المدمجة: Piper. الأفضل لاستنساخ الصوت محليًا: XTTS v2.',
+        answer: 'ElevenLabs منصة سحابية مُدارة — سريعة واحترافية ولا تتطلب أي تدخل تشغيلي منك، وتوفر خطة مجانية وتسعير API حسب الاستخدام. أما تحويل النص إلى كلام المحلي (Piper، XTTS v2) فيمنحك تحكمًا محليًا دون اتصال بالإنترنت، لكنه يتطلب إعدادًا وأجهزة ومسؤولية تشغيلية. الأسهل بداية لمعظم صناع المحتوى: ElevenLabs. الأفضل للأجهزة العاملة دون اتصال بالإنترنت أو المدمجة: Piper. الأفضل لاستنساخ الصوت محليًا: XTTS v2.',
         bullets: [
-          'قُرئ في 23 ديسمبر 2026: أطلقت ElevenLabs نموذج Eleven v4 (أكثر من 90 لغة) في 28 سبتمبر 2026. يُصان Piper في OHF-Voice/piper1-gpl (GPL-3.0؛ أحدث إصدار v1.9.2 بتاريخ 15 ديسمبر 2026؛ ويذكر ملف README أن Open Home Foundation تبحث عن مُصينين)، بينما مستودع rhasspy/piper الأصلي مؤرشف. لم يتلقَّ XTTS v2 تحديثًا للنموذج منذ ديسمبر 2023؛ وتبقى أوزانه تحت رخصة CPML غير التجارية، ولا يزال فرع المجتمع idiap/coqui-ai-TTS يُحدَّث (v0.29.0 بتاريخ 17 ديسمبر 2026). يدعم XTTS v2 17 لغة.',
-          'تُدرج ElevenLabs النشر داخل المؤسسة (On-Premise) وعلى الجهاز (On-Device) كوصول مبكر (Early Access) عبر نموذج اتصال، والنشر في VPC على AWS SageMaker أو GCP Vertex كمتاح (مدونة ElevenLabs، 9 أبريل 2026؛ قُرئت صفحات النشر في 23 ديسمبر 2026). لم تجد PromptQuorum في 23 ديسمبر 2026 أي تنزيل أو مثبّت لأيٍّ منهما على [elevenlabs.io/pricing](https://elevenlabs.io/pricing).',
+          'قُرئ في 23 ديسمبر 2026: أطلقت ElevenLabs نموذج Eleven v4 (أكثر من 90 لغة) في 28 سبتمبر 2026 (منشور ElevenLabs على X). يُصان Piper في OHF-Voice/piper1-gpl (GPL-3.0؛ أحدث إصدار v1.9.2 بتاريخ 15 ديسمبر 2026؛ ويذكر ملف README أن Open Home Foundation تبحث عن مُصينين)، بينما مستودع rhasspy/piper الأصلي مؤرشف. لم يتلقَّ XTTS v2 تحديثًا للنموذج منذ ديسمبر 2023؛ وتبقى أوزانه تحت رخصة CPML غير التجارية، ولا يزال فرع المجتمع idiap/coqui-ai-TTS يُحدَّث (v0.29.0 بتاريخ 17 ديسمبر 2026). يدعم XTTS v2 17 لغة.',
+          'تُدرج ElevenLabs النشر داخل المؤسسة (On-Premise) وعلى الجهاز (On-Device) كوصول مبكر (Early Access) عبر رابط تواصل/قائمة انتظار، والنشر في VPC على AWS SageMaker أو GCP Vertex كمتاح (مدونة ElevenLabs، 9 أبريل 2026؛ قُرئت صفحات النشر في 23 ديسمبر 2026). لم تجد PromptQuorum في 23 ديسمبر 2026 أي تنزيل أو مثبّت لأيٍّ منهما على [elevenlabs.io/pricing](https://elevenlabs.io/pricing).',
           'خطط ElevenLabs ([elevenlabs.io/pricing](https://elevenlabs.io/pricing)، قُرئت في 23 ديسمبر 2026؛ بالدولار الأمريكي، دون الضرائب): خطة مجانية (10,000 رصيد شهريًا)، Starter بسعر 6 دولارات شهريًا (30 ألف رصيد)، Creator بسعر 22 دولارًا شهريًا (121 ألف رصيد)، Pro بسعر 99 دولارًا شهريًا (600 ألف رصيد)، Scale بسعر 299 دولارًا شهريًا، Business بسعر 990 دولارًا شهريًا. يوفر أيضًا أرصدة API حسب الاستخدام دون اشتراك.',
           'خفّض ElevenLabs أسعار واجهة برمجة التطبيقات (API) الذاتية الخدمة بنسبة تصل إلى 55% في مايو 2026، وأطلق نظام الدفع حسب الاستخدام للمطورين الذين لا يريدون اشتراكًا شهريًا.',
           'Piper: محرك مجاني مرخّص بموجب GPL-3.0 (الأصوات مرخّصة بشكل منفصل)، متوافق مع المعالج المركزي، ويعمل دون اتصال بالإنترنت بعد التثبيت. تراخيص الأصوات/النماذج الفردية قد تختلف.',
@@ -8529,7 +8489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/elevenlabs-vs-local-tts-hero-ar.webp',
     toc: [
       { label: 'الإجابة السريعة', anchor: 'quick-answer' },
-      { label: 'خلاصتنا', anchor: 'short-answer' },
+      { label: 'الخلاصة', anchor: 'short-answer' },
       { label: 'النقاط الرئيسية', anchor: 'tldr' },
       { label: 'المسار الموصى به لمعظم القراء', anchor: 'recommended-path' },
       { label: 'نظرة سريعة', anchor: 'at-a-glance' },
@@ -8573,7 +8533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         isTldr: true,
         items: [
-          'ElevenLabs سحابة مدفوعة: 10,000 رصيد مجاني شهريًا وخطط مدفوعة من 6 دولارات شهريًا؛ وتُدرج النشر داخل المؤسسة وعلى الجهاز كوصول مبكر عبر نموذج اتصال (قُرئ في 23 ديسمبر 2026).',
+          'ElevenLabs سحابة مدفوعة: 10,000 رصيد مجاني شهريًا وخطط مدفوعة من 6 دولارات شهريًا؛ وتُدرج النشر داخل المؤسسة وعلى الجهاز كوصول مبكر عبر رابط تواصل/قائمة انتظار (قُرئ في 23 ديسمبر 2026).',
           'Piper مجاني، برخصة GPL-3.0، خفيف على المعالج ويعمل دون اتصال؛ ويُصان في OHF-Voice/piper1-gpl (الإصدار v1.9.2).',
           'يستنسخ XTTS v2 الصوت محليًا في 17 لغة برخصة غير تجارية، ويحتاج GPU، ولم يتلقَّ تحديثًا للنموذج منذ ديسمبر 2023.',
           'ابدأ بالخطة المجانية من ElevenLabs؛ واختر Piper للاحتياج دون اتصال أو بالمعالج فقط، وXTTS v2 فقط إذا احتجت الاستنساخ المحلي وناسبتك الرخصة.'
@@ -8581,18 +8541,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'لم يتلقَّ XTTS v2 تحديثًا للنموذج منذ ديسمبر 2023 (آخر تعديل لمستودعه على Hugging Face كان في 11 ديسمبر 2023). وفي 3 فبراير 2024 كتب أحد مُصيني المستودع الأصلي coqui-ai/TTS: «I don\'t plan to continue maintaining the code atm» ([المسألة 3488 على GitHub](https://github.com/coqui-ai/TTS/issues/3488)). تبقى الأوزان تحت رخصة CPML غير التجارية، وقد يكون المشروع بلا صيانة، فتحقق قبل الاعتماد عليه. ولا يزال فرع المجتمع idiap/coqui-ai-TTS يُحدَّث (v0.29.0 بتاريخ 17 ديسمبر 2026).'
+            text: 'لم يتلقَّ XTTS v2 تحديثًا للنموذج منذ ديسمبر 2023 (آخر تعديل لمستودعه على Hugging Face كان في 11 ديسمبر 2023). وفي 3 فبراير 2024 كتب أحد مُصيني المستودع الأصلي coqui-ai/TTS: «I don\'t plan to continue maintaining the code atm. things might change in the future.» ([المسألة 3488 على GitHub](https://github.com/coqui-ai/TTS/issues/3488)). تبقى الأوزان تحت رخصة CPML غير التجارية، وقد يكون المشروع بلا صيانة، فتحقق قبل الاعتماد عليه. ولا يزال فرع المجتمع idiap/coqui-ai-TTS يُحدَّث (v0.29.0 بتاريخ 17 ديسمبر 2026).'
           }
         ]
       },
       intro: {
         id: 'quick-answer',
-        content: 'ElevenLabs منصة صوتية مُستضافة. تجمع خططها الحالية بين تحويل النص إلى كلام وميزات صوتية وإعلامية أخرى؛ ويتم تقاسم الأرصدة بين المنتجات. تتضمن خطتها المجانية 10,000 رصيد شهريًا، بينما تضيف الخطط المدفوعة وصولًا إلى الترخيص التجاري وحصصًا أعلى. تحقق من صفحة التسعير الحية قبل الاعتماد على أي رقم لأن الميزات والأرصدة والأسعار قابلة للتغيير. تُدرج ElevenLabs النشر داخل المؤسسة وعلى الجهاز كوصول مبكر عبر نموذج اتصال، والنشر في VPC كمتاح (مدونة ElevenLabs، 9 أبريل 2026؛ قُرئت الصفحات في 23 ديسمبر 2026).\n\nPiper محرك تحويل نص إلى كلام محلي مفتوح المصدر. المستودع الذي يخضع للصيانة النشطة حاليًا (OHF-Voice/piper1-gpl) مرخّص بموجب GPL-3.0؛ كانت نسخة سابقة من المشروع مرخّصة بموجب MIT قبل أن يُؤرشف ذلك المستودع، لذا لا تفترض ترخيص MIT دون تحقق. تراخيص واستخدامات ملفات الأصوات ونقاط التحقق الفردية قد تختلف عن ترخيص المحرك وعن بعضها البعض. تعامل مع ترخيص المحرك وترخيص الصوت/النموذج المُختار كمسألتين منفصلتين، وتحقق من كليهما مقابل المستودع الحالي قبل أي استخدام تجاري.\n\nيمكن أن يمنحك XTTS v2 وحزم الاستنساخ المحلية الأخرى تحكمًا محليًا أكبر، لكنها غالبًا ما تتطلب إعدادًا أكثر وأجهزة أثقل ومراجعة أدق لشروط النموذج والصوت والاستخدام التجاري.\n\nلذلك، فإن القرار الصحيح ليس "أي صوت هو الأفضل؟" بل هو: **هل تريد خدمة إنتاجية تُخفي عنك تفاصيل البنية التحتية، أم نظام كلام محلي تُشغّله وتتحكم فيه بنفسك؟**\n\nقُرئت الأسعار في هذا الدليل على [elevenlabs.io/pricing](https://elevenlabs.io/pricing) في 23 ديسمبر 2026 — أكّد الأرقام الحالية هناك قبل أن تقرر، فالمزوّدون يغيّرون الخطط وحصص الأرصدة دون إشعار.'
+        content: 'ElevenLabs منصة صوتية مُستضافة. تجمع خططها الحالية بين تحويل النص إلى كلام وميزات صوتية وإعلامية أخرى؛ ويتم تقاسم الأرصدة بين المنتجات. تتضمن خطتها المجانية 10,000 رصيد شهريًا، بينما تضيف الخطط المدفوعة وصولًا إلى الترخيص التجاري وحصصًا أعلى. تحقق من صفحة التسعير الحية قبل الاعتماد على أي رقم لأن الميزات والأرصدة والأسعار قابلة للتغيير. تُدرج ElevenLabs النشر داخل المؤسسة وعلى الجهاز كوصول مبكر عبر رابط تواصل/قائمة انتظار، والنشر في VPC كمتاح (مدونة ElevenLabs، 9 أبريل 2026؛ قُرئت الصفحات في 23 ديسمبر 2026).\n\nPiper محرك تحويل نص إلى كلام محلي مفتوح المصدر. المستودع الذي يخضع للصيانة النشطة حاليًا (OHF-Voice/piper1-gpl) مرخّص بموجب GPL-3.0؛ كانت نسخة سابقة من المشروع مرخّصة بموجب MIT قبل أن يُؤرشف ذلك المستودع، لذا لا تفترض ترخيص MIT دون تحقق. تراخيص واستخدامات ملفات الأصوات ونقاط التحقق الفردية قد تختلف عن ترخيص المحرك وعن بعضها البعض. تعامل مع ترخيص المحرك وترخيص الصوت/النموذج المُختار كمسألتين منفصلتين، وتحقق من كليهما مقابل المستودع الحالي قبل أي استخدام تجاري.\n\nيمكن أن يمنحك XTTS v2 وحزم الاستنساخ المحلية الأخرى تحكمًا محليًا أكبر، لكنها غالبًا ما تتطلب إعدادًا أكثر وأجهزة أثقل ومراجعة أدق لشروط النموذج والصوت والاستخدام التجاري.\n\nلذلك، فإن القرار الصحيح ليس "أي صوت هو الأفضل؟" بل هو: **هل تريد خدمة إنتاجية تُخفي عنك تفاصيل البنية التحتية، أم نظام كلام محلي تُشغّله وتتحكم فيه بنفسك؟**\n\nقُرئت الأسعار في هذا الدليل على [elevenlabs.io/pricing](https://elevenlabs.io/pricing) في 23 ديسمبر 2026 — أكّد الأرقام الحالية هناك قبل أن تقرر، فالمزوّدون يغيّرون الخطط وحصص الأرصدة دون إشعار.'
       },
       shortAnswer: {
         id: 'short-answer',
-        title: 'خلاصتنا',
-        content: '🏆 **الأفضل بشكل عام:** ElevenLabs — أسهل طريق لصوت احترافي متقن دون أي إعداد محلي.\n💰 **أفضل TTS مجاني/محلي:** Piper — مجاني، مرخّص بموجب GPL-3.0، متوافق مع المعالج المركزي، ويعمل دون اتصال بالإنترنت.\n🔒 **الأفضل لاستنساخ الصوت محليًا:** XTTS v2 — يستنسخ صوتًا من مقطع صوتي مرجعي قصير على أجهزة تتحكم بها بنفسك.\n⚡ **الأفضل للحصول على تعليق صوتي اليوم:** ElevenLabs.\n🖥️ **الأفضل لـ Raspberry Pi / المعالج المركزي فقط:** Piper.\n🧑‍💻 **الأفضل للمطورين الراغبين في أقصى تحكم محلي:** XTTS v2.\n\nبالنسبة لمعظم صناع المحتوى والشركات، ابدأ بـ ElevenLabs. أما للتطبيقات العاملة دون اتصال بالإنترنت أو الحساسة للخصوصية أو المدمجة في الأجهزة، فانظر إلى Piper. وفيما يخص استنساخ الصوت محليًا، ابحث في XTTS v2 والنماذج المحلية المماثلة.',
+        title: 'الخلاصة',
+        content: '🏆 **الأسهل بداية لمعظم صناع المحتوى:** ElevenLabs — أسهل طريق لصوت احترافي متقن دون أي إعداد محلي.\n💰 **أفضل TTS مجاني/محلي:** Piper — مجاني، مرخّص بموجب GPL-3.0، متوافق مع المعالج المركزي، ويعمل دون اتصال بالإنترنت.\n🔒 **الأفضل لاستنساخ الصوت محليًا:** XTTS v2 — يستنسخ صوتًا من مقطع صوتي مرجعي قصير على أجهزة تتحكم بها بنفسك.\n⚡ **الأفضل للحصول على تعليق صوتي اليوم:** ElevenLabs.\n🖥️ **الأفضل لـ Raspberry Pi / المعالج المركزي فقط:** Piper.\n🧑‍💻 **الأفضل للمطورين الراغبين في أقصى تحكم محلي:** XTTS v2.\n\nبالنسبة لمعظم صناع المحتوى والشركات، ابدأ بـ ElevenLabs. أما للتطبيقات العاملة دون اتصال بالإنترنت أو الحساسة للخصوصية أو المدمجة في الأجهزة، فانظر إلى Piper. وفيما يخص استنساخ الصوت محليًا، ابحث في XTTS v2 والنماذج المحلية المماثلة.',
         decisionBlock: {
           title: 'اختر نهج TTS الخاص بك',
           cloudIf: [
@@ -8798,7 +8758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             text: 'يستبدل TTS المحلي الإنفاق المتكرر على الخدمة بإعداد أولي ومسؤولية مستمرة. هذه مفاضلة ممتازة عندما تحتاج إلى التحكم؛ وعادة ما تكون مفاضلة سيئة إذا كنت تحتاج فقط إلى تعليق صوتي احترافي قبل موعد نشر نهائي.'
           }
         ],
-        blockquote: '**تريد تحكمًا كاملًا دون اتصال بالإنترنت لمساعد صوتي أو منتج مدمج؟** يُعد Piper محرك TTS المحلي الأسهل للمبتدئين. أما للاستنساخ الصوتي، فتقدّم Coqui TTS و XTTS v2 بدائل تُقدّم الخصوصية أولاً. [استكشف Piper ←](https://github.com/OHF-Voice/piper1-gpl)'
+        blockquote: '**تريد تحكمًا كاملًا دون اتصال بالإنترنت لمساعد صوتي أو منتج مدمج؟** يُعد Piper محرك TTS محليًا مناسبًا للمبتدئين. أما للاستنساخ الصوتي، فتقدّم Coqui TTS و XTTS v2 بدائل يمكن تشغيلها بالكامل على أجهزتك الخاصة. [استكشف Piper ←](https://github.com/OHF-Voice/piper1-gpl)'
       },
       comparisonTable: {
         id: 'comparison-table',
@@ -8867,13 +8827,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Dimension: 'التشغيل بالمعالج المركزي فقط',
-            ElevenLabs: 'غير قابل للتطبيق (مُستضاف سحابيًا)',
+            ElevenLabs: 'مُستضاف سحابيًا؛ On-Device وصول مبكر للمؤسسات',
             Piper: 'ممتاز — مصمم للاستخدام بالمعالج المركزي فقط',
             'XTTS v2 or Similar Local Cloning Stack': 'ممكن لكنه بطيء؛ يُنصح عادةً باستخدام وحدة معالجة رسومية'
           },
           {
             Dimension: 'Raspberry Pi',
-            ElevenLabs: 'غير قابل للتطبيق (مُستضاف سحابيًا)',
+            ElevenLabs: 'مُستضاف سحابيًا؛ On-Device وصول مبكر للمؤسسات',
             Piper: 'ممتاز — هدف نشر شائع',
             'XTTS v2 or Similar Local Cloning Stack': 'غير عملي — عادةً ما يتطلب حوسبة بمستوى وحدة معالجة رسومية'
           },
@@ -8918,7 +8878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '': 'الدور', 'Piper': 'محرك TTS محلي خفيف', 'XTTS v2': 'محرك استنساخ صوت محلي' },
           { '': 'الأجهزة', 'Piper': 'معالج مركزي، بما في ذلك Raspberry Pi', 'XTTS v2': 'يُفضّل وحدة معالجة رسومية، أثقل بكثير' },
           { '': 'السرعة', 'Piper': 'سريع', 'XTTS v2': 'أبطأ، يركز على الجودة والاستنساخ' },
-          { '': 'استنساخ الصوت', 'Piper': 'لا', 'XTTS v2': 'نعم، من مقطع مرجعي قصير' },
+          { '': 'استنساخ الصوت', 'Piper': 'غير مدمج (انظر الأسئلة الشائعة)', 'XTTS v2': 'نعم، من مقطع مرجعي قصير' },
           { '': 'متعدد اللغات', 'Piper': 'العديد من حزم الأصوات المجتمعية', 'XTTS v2': '17 لغة، مع استنساخ عبر اللغات' },
           { '': 'التعقيد', 'Piper': 'منخفض — بناء مساعد خفيف', 'XTTS v2': 'أعلى — إعداد أكبر ومراجعة ترخيص' },
         ],
@@ -8996,7 +8956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**هل يمكنك تشغيل البرنامج أو النموذج تجاريًا؟** ترخيص المحرك ليس دائمًا الإجابة الكاملة. تحقق أيضًا من ترخيص النموذج/نقطة التحقق وبيانات الصوت. تذكر صفحة التراخيص في Piper أن المشروع لا يمنح رخصة على نماذج الأصوات؛ ومدونة الصوت الأساسي lessac مرخّصة لـ«البحث واستكشاف تقنيات الكلام»، وكثير من الأصوات مضبوطة بدقة منه، وتُدرج صفحة الاستخدام التجاري الأصوات التي تسمح سلسلة تدريبها كاملة بالاستخدام التجاري (قُرئت في 23 ديسمبر 2026).',
           '**هل يمكنك استخدام صوت معين؟** قد يكون للصوت المُنزّل أو الصوت الاصطناعي أو الصوت المُستنسخ حقوق وموافقات وعقود واعتبارات انتحال هوية منفصلة.',
-          '**إلى أين تذهب البيانات؟** يمكن لحزمة محلية أن تُبقي الاستدلال داخل بيئتك المُختارة إذا تم إعدادها لذلك. تعالج المنصة السحابية الطلبات وفقًا لشروطها الحالية وبنيتها وإعدادات حسابك. تأكد من التفاصيل المنطبقة على حسابك وحالة استخدامك. توثّق ElevenLabs إقامة البيانات في الاتحاد الأوروبي والهند وسنغافورة لعملاء Enterprise، ووضع Zero Retention اختياريًا لمنتجات API المؤهلة (وثائق ElevenLabs، قُرئت في 23 ديسمبر 2026).'
+          '**إلى أين تذهب البيانات؟** يمكن لحزمة محلية أن تُبقي الاستدلال داخل بيئتك المُختارة إذا تم إعدادها لذلك. تعالج المنصة السحابية الطلبات وفقًا لشروطها الحالية وبنيتها وإعدادات حسابك. تأكد من التفاصيل المنطبقة على حسابك وحالة استخدامك. توثّق ElevenLabs إقامة البيانات في الاتحاد الأوروبي والهند وسنغافورة لعملاء Enterprise، ووضع Zero Retention اختياريًا (يختلف توفره؛ راجع الوثائق) (وثائق ElevenLabs، قُرئت في 23 ديسمبر 2026).'
         ],
         callouts: [
           {
@@ -9039,7 +8999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'تحتاج إلى العمل دون اتصال بلا عقد مؤسسي (يُدرج النشر على الجهاز وداخل المؤسسة كوصول مبكر).',
           'لا يجوز أن تغادر بياناتك بنيتك التحتية الخاصة (يعمل النشر في VPC داخل حسابك السحابي الخاص؛ ويُدرج النشر داخل المؤسسة كوصول مبكر).',
-          'تنشر على Raspberry Pi أو أجهزة مدمجة أخرى.',
+          'تنشر على أجهزة مدمجة ولا تستوفي شروط الوصول المبكر للنشر على الجهاز للمؤسسات.',
           'تحتاج إلى استدلال محلي عالي الحجم للغاية بحيث يصبح التسعير السحابي لكل طلب غير اقتصادي.',
           'تريد تحكمًا كاملًا في حزمة الاستدلال، لا في المخرجات فقط.'
         ]
@@ -9132,7 +9092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكن لـ Piper استنساخ الأصوات؟',
-            a: 'لا. Piper محرك TTS محلي خفيف مبني للسرعة واستهلاك موارد منخفض، لا لاستنساخ الصوت. إذا احتجت إلى الاستنساخ، فإن XTTS v2 أو حزمة مماثلة قادرة على الاستنساخ هي الأداة المناسبة.'
+            a: 'ليس كميزة مدمجة. يصف README ووثائق Piper (قُرئت في 23 ديسمبر 2026) محرك TTS وتدريب أصوات جديدة، لا الاستنساخ من مقطع مرجعي قصير؛ ويُدرج README محركًا من جهة خارجية يضيف استنساخ OpenVoice V2 فوق Piper. أما الاستنساخ من مقطع قصير فيوثّقه XTTS v2 مباشرة.'
           },
           {
             q: 'هل يمكن لـ XTTS v2 استنساخ صوت؟',
@@ -9140,7 +9100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكن استخدام XTTS v2 تجاريًا؟',
-            a: 'ليس للاستخدام الذي يدرّ إيرادات، وفق نص الرخصة المنشور مع الأوزان. تُدرج رخصة Coqui Public Model License 1.0.0 المرفقة بـ XTTS v2 استخدامات غير تجارية (الاستخدام الشخصي، والاختبار أو التقييم من شركات تجارية، والبحث غير التجاري، والاستخدام الخيري) وتنص على أن «use for revenue-generating activity» ليس غرضًا غير تجاري (نص الرخصة على Hugging Face، قُرئ في 23 ديسمبر 2026). لم تجد PromptQuorum عرض رخصة تجارية على [coqui.ai](https://coqui.ai)، الذي أظهر نطاقه إشعار انتهاء تسجيل في 23 ديسمبر 2026. هذا ليس استشارة قانونية؛ تحقق من نقطة الحفظ وبيانات الصوت والموافقة كلًّا على حدة.'
+            a: 'ليس للاستخدام الذي يدرّ إيرادات، وفق نص الرخصة المنشور مع الأوزان. تُدرج رخصة Coqui Public Model License 1.0.0 المرفقة بـ XTTS v2 استخدامات غير تجارية (الاستخدام الشخصي، والاختبار أو التقييم من شركات تجارية، والبحث غير التجاري، والاستخدام الخيري) بشرط «only so far as you do not receive any direct or indirect payment» وتنص على أن «use for revenue-generating activity» ليس غرضًا غير تجاري (نص الرخصة على Hugging Face، قُرئ في 23 ديسمبر 2026). لم تجد PromptQuorum عرض رخصة تجارية على [coqui.ai](https://coqui.ai)، الذي أظهر نطاقه إشعار انتهاء تسجيل في 23 ديسمبر 2026 (قد يتغير). هذا ليس استشارة قانونية؛ تحقق من نقطة الحفظ وبيانات الصوت والموافقة كلًّا على حدة.'
           },
           {
             q: 'هل يعمل Piper دون وحدة معالجة رسومية؟',
@@ -9156,19 +9116,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل توجد نسخة محلية من ElevenLabs (نموذج Eleven Labs محلي)؟',
-            a: 'فقط كوصول مبكر للمؤسسات. تُدرج ElevenLabs النشر داخل المؤسسة (خوادم خاصة بوحدات GPU، موجّه للحكومات والقطاع العام والمؤسسات الخاضعة للتنظيم) والنشر على الجهاز (صوت دون اتصال للمركبات والروبوتات والأجهزة القابلة للارتداء وأجهزة المستهلكين) كوصول مبكر يُطلب عبر نموذج اتصال؛ ويوصَف النشر في VPC على AWS SageMaker أو GCP Vertex بأنه متاح (مدونة ElevenLabs، 9 أبريل 2026؛ قُرئت صفحات النشر في 23 ديسمبر 2026). توقعت المدونة إصدارات أولية في النصف الأول من 2026، ولم تجد PromptQuorum تنزيلًا أو مثبّتًا عامًا في صفحة الأسعار. وإن أردت نموذجًا يمكنك تنزيله وتشغيله بنفسك، فأقرب الخيارات هي Piper (مجاني، GPL-3.0، خفيف على المعالج، يعمل دون اتصال) وXTTS v2 (استنساخ صوت محلي من مقطع قصير، رخصة CPML غير تجارية، يُوصى بـ GPU). وليس أيٌّ منهما نموذجًا من ElevenLabs، ولا يقدّم مكتبة أصواتها المنتقاة ولا خدمتها المُدارة.'
+            a: 'تُدرج ElevenLabs خيارات للمؤسسات: النشر داخل المؤسسة وعلى الجهاز كوصول مبكر (يُطلب عبر رابط تواصل/قائمة انتظار)، والنشر في VPC على AWS SageMaker أو GCP Vertex كمتاح (مدونة ElevenLabs، 9 أبريل 2026؛ قُرئت صفحات النشر في 23 ديسمبر 2026). توقعت المدونة إصدارات أولية في النصف الأول من 2026، ولم تجد PromptQuorum تنزيلًا أو مثبّتًا عامًا في صفحة الأسعار. وإن أردت نموذجًا يمكنك تنزيله وتشغيله بنفسك، فأقرب الخيارات هي Piper (مجاني، GPL-3.0، خفيف على المعالج، يعمل دون اتصال) وXTTS v2 (استنساخ صوت محلي من مقطع قصير، رخصة CPML غير تجارية، يُوصى بـ GPU). وليس أيٌّ منهما نموذجًا من ElevenLabs، ولا يقدّم مكتبة أصواتها المنتقاة ولا خدمتها المُدارة.'
           },
           {
             q: 'ما بديل جيد لـ Piper؟',
-            a: 'يعتمد ذلك على ما ينقصك في Piper. للاستنساخ الصوتي: XTTS v2 (17 لغة، رخصة غير تجارية، يُوصى بـ GPU). لنموذج صغير ومجاني بـ 54 صوتًا ثابتًا بـ 8 لغات برخصة Apache 2.0 المتساهلة: Kokoro-82M، رغم أن مستودعه الرسمي لم يُحدَّث منذ 6 أغسطس 2025 (GitHub، قُرئ في 23 ديسمبر 2026). لخدمة مُدارة مع الاستنساخ وأكثر من 90 لغة: ElevenLabs. أما Chatterbox فبرخصة MIT، لكن مستودعه يذكر: «Chatterbox is retired research and is no longer maintained».'
+            a: 'يعتمد ذلك على ما ينقصك في Piper. للاستنساخ الصوتي: XTTS v2 (17 لغة، رخصة غير تجارية، يُوصى بـ GPU). لنموذج صغير ومجاني بـ 54 صوتًا ثابتًا بـ 8 لغات برخصة Apache 2.0 المتساهلة: Kokoro-82M، رغم أن مستودعه الرسمي لم يُحدَّث منذ 6 أغسطس 2025 (GitHub، قُرئ في 23 ديسمبر 2026). لخدمة مُدارة مع الاستنساخ وأكثر من 90 لغة: ElevenLabs. أما Chatterbox فبرخصة MIT، لكن README الخاص به يذكر في ملاحظة مؤرخة في أغسطس 2026: «Chatterbox is retired research and is no longer maintained.»'
           },
           {
             q: 'أي TTS محلي يضم أصواتًا ألمانية أو يابانية أو كورية؟',
-            a: 'قُرئ في 23 ديسمبر 2026: تذكر قائمة أصوات Piper الألمانية (de_DE، ومنها صوت Thorsten برخصة CC0) واليابانية (ja_JP؛ يتطلب الصوت Piper 1.7.0 أو أحدث) وصوتًا كوريًا واحدًا (ko_KR، kss) تذكر بطاقة نموذجه رخصة مجموعة بيانات CC BY-NC-SA 4.0 — تحقق منها قبل أي استخدام تجاري. ويُدرج XTTS v2 17 لغة، منها الألمانية واليابانية والكورية. ولا تضم قائمة أصوات Kokoro-82M أصواتًا ألمانية أو كورية.'
+            a: 'قُرئ في 23 ديسمبر 2026: تذكر قائمة أصوات Piper الألمانية (de_DE، ومنها صوت Thorsten برخصة CC0) واليابانية (ja_JP: صوت hi_fi_captain برخصة مجموعة بيانات CC BY-NC-SA 4.0، تحقق منه قبل الاستخدام التجاري، وصوت kokoro برخصة CC0؛ وكلاهما يتطلب Piper 1.7.0 أو أحدث) وصوتًا كوريًا واحدًا (ko_KR، kss) تذكر بطاقة نموذجه رخصة مجموعة بيانات CC BY-NC-SA 4.0 — تحقق منها قبل أي استخدام تجاري. ويُدرج XTTS v2 17 لغة، منها الألمانية واليابانية والكورية. وتضم قائمة أصوات Kokoro-82M أصواتًا يابانية لكنها لا تضم أصواتًا ألمانية أو كورية.'
           },
           {
             q: 'هل Piper سريع بما يكفي لوكيل صوتي فوري؟',
-            a: 'يعتمد زمن الاستجابة على العتاد والصوت وإعداد البث، فاختبر بنفسك. وللمقارنة، تُبلغ Picovoice، التي تبيع محركًا منافسًا على الجهاز، في اختبارها الخاص عن 1,720 مللي ثانية حتى أول كلام لـ Piper و335 مللي ثانية لبث ElevenLabs (مدونة بتاريخ 14 يوليو 2026، حُدّثت في 18 أغسطس 2026)؛ ولم تُعد PromptQuorum إنتاج هذه الأرقام.'
+            a: 'يعتمد زمن الاستجابة على العتاد والصوت وإعداد البث، فاختبر بنفسك. وللمقارنة، تُبلغ Picovoice، التي تبيع محركًا منافسًا على الجهاز، في اختبارها الخاص عن 1,720 مللي ثانية حتى أول كلام لـ Piper و335 مللي ثانية لبث ElevenLabs (مدونة بتاريخ 14 يوليو 2026، حُدّثت في 18 أغسطس 2026)؛ ولم تُعد PromptQuorum إنتاج هذه الأرقام. ويخص رقم ElevenLabs لدى Picovoice خدمة «ElevenLabs Streaming» السحابية دون تسمية نموذج، أما رقم Piper فهو تشغيل على الجهاز بعتاد غير محدد، فلا يُعد الرقمان مقارنة متكافئة.'
           }
         ]
       },
@@ -9206,11 +9166,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             description: 'معلومات الخطط والأرصدة والاستخدام الحالية؛ تحقق من الشروط الحية قبل الشراء.'
           },
           {
-            url: 'https://elevenlabs.io/affiliates',
-            title: 'برنامج الشراكة الخاص بـ ElevenLabs',
-            description: 'معلومات رسمية عن برنامج الشراكة.'
-          },
-          {
             url: 'https://elevenlabs.io/blog/weve-lowered-api-agents-pricing-and-introduced-pay-as-you-go',
             title: 'ElevenLabs: Lowered API & Agents Pricing, Introduced Pay-As-You-Go',
             description: 'الإعلان الرسمي عن تخفيضات أسعار واجهة برمجة التطبيقات في مايو 2026 (حتى 55% على تحويل النص إلى كلام) ونظام الدفع الجديد حسب الاستخدام.'
@@ -9223,7 +9178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             url: 'https://elevenlabs.io/on-prem-deployments',
             title: 'ElevenLabs On-Premise Deployments',
-            description: 'صفحة الوصول المبكر مع نموذج اتصال؛ قُرئت في 23 ديسمبر 2026 (بالإنجليزية).'
+            description: 'صفحة الوصول المبكر مع رابط تواصل/قائمة انتظار؛ قُرئت في 23 ديسمبر 2026 (بالإنجليزية).'
           },
           {
             url: 'https://elevenlabs.io/docs/overview/administration/data-residency',
@@ -9460,7 +9415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'هل يمكن لـ Piper استنساخ الأصوات؟',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'لا. Piper محرك TTS محلي خفيف مبني للسرعة واستهلاك موارد منخفض، لا لاستنساخ الصوت. إذا احتجت إلى الاستنساخ، فإن XTTS v2 أو حزمة مماثلة قادرة على الاستنساخ هي الأداة المناسبة.'
+            'text': 'ليس كميزة مدمجة. يصف README ووثائق Piper (قُرئت في 23 ديسمبر 2026) محرك TTS وتدريب أصوات جديدة، لا الاستنساخ من مقطع مرجعي قصير؛ ويُدرج README محركًا من جهة خارجية يضيف استنساخ OpenVoice V2 فوق Piper. أما الاستنساخ من مقطع قصير فيوثّقه XTTS v2 مباشرة.'
           }
         },
         {
@@ -9476,7 +9431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'هل يمكن استخدام XTTS v2 تجاريًا؟',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'ليس للاستخدام الذي يدرّ إيرادات، وفق نص الرخصة المنشور مع الأوزان. تُدرج رخصة Coqui Public Model License 1.0.0 المرفقة بـ XTTS v2 استخدامات غير تجارية (الاستخدام الشخصي، والاختبار أو التقييم من شركات تجارية، والبحث غير التجاري، والاستخدام الخيري) وتنص على أن «use for revenue-generating activity» ليس غرضًا غير تجاري (نص الرخصة على Hugging Face، قُرئ في 23 ديسمبر 2026). لم تجد PromptQuorum عرض رخصة تجارية على [coqui.ai](https://coqui.ai)، الذي أظهر نطاقه إشعار انتهاء تسجيل في 23 ديسمبر 2026. هذا ليس استشارة قانونية؛ تحقق من نقطة الحفظ وبيانات الصوت والموافقة كلًّا على حدة.'
+            'text': 'ليس للاستخدام الذي يدرّ إيرادات، وفق نص الرخصة المنشور مع الأوزان. تُدرج رخصة Coqui Public Model License 1.0.0 المرفقة بـ XTTS v2 استخدامات غير تجارية (الاستخدام الشخصي، والاختبار أو التقييم من شركات تجارية، والبحث غير التجاري، والاستخدام الخيري) بشرط «only so far as you do not receive any direct or indirect payment» وتنص على أن «use for revenue-generating activity» ليس غرضًا غير تجاري (نص الرخصة على Hugging Face، قُرئ في 23 ديسمبر 2026). لم تجد PromptQuorum عرض رخصة تجارية على [coqui.ai](https://coqui.ai)، الذي أظهر نطاقه إشعار انتهاء تسجيل في 23 ديسمبر 2026 (قد يتغير). هذا ليس استشارة قانونية؛ تحقق من نقطة الحفظ وبيانات الصوت والموافقة كلًّا على حدة.'
           }
         },
         {
@@ -9508,7 +9463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'هل توجد نسخة محلية من ElevenLabs (نموذج Eleven Labs محلي)؟',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'فقط كوصول مبكر للمؤسسات. تُدرج ElevenLabs النشر داخل المؤسسة (خوادم خاصة بوحدات GPU، موجّه للحكومات والقطاع العام والمؤسسات الخاضعة للتنظيم) والنشر على الجهاز (صوت دون اتصال للمركبات والروبوتات والأجهزة القابلة للارتداء وأجهزة المستهلكين) كوصول مبكر يُطلب عبر نموذج اتصال؛ ويوصَف النشر في VPC على AWS SageMaker أو GCP Vertex بأنه متاح (مدونة ElevenLabs، 9 أبريل 2026؛ قُرئت صفحات النشر في 23 ديسمبر 2026). توقعت المدونة إصدارات أولية في النصف الأول من 2026، ولم تجد PromptQuorum تنزيلًا أو مثبّتًا عامًا في صفحة الأسعار. وإن أردت نموذجًا يمكنك تنزيله وتشغيله بنفسك، فأقرب الخيارات هي Piper (مجاني، GPL-3.0، خفيف على المعالج، يعمل دون اتصال) وXTTS v2 (استنساخ صوت محلي من مقطع قصير، رخصة CPML غير تجارية، يُوصى بـ GPU). وليس أيٌّ منهما نموذجًا من ElevenLabs، ولا يقدّم مكتبة أصواتها المنتقاة ولا خدمتها المُدارة.'
+            'text': 'تُدرج ElevenLabs خيارات للمؤسسات: النشر داخل المؤسسة وعلى الجهاز كوصول مبكر (يُطلب عبر رابط تواصل/قائمة انتظار)، والنشر في VPC على AWS SageMaker أو GCP Vertex كمتاح (مدونة ElevenLabs، 9 أبريل 2026؛ قُرئت صفحات النشر في 23 ديسمبر 2026). توقعت المدونة إصدارات أولية في النصف الأول من 2026، ولم تجد PromptQuorum تنزيلًا أو مثبّتًا عامًا في صفحة الأسعار. وإن أردت نموذجًا يمكنك تنزيله وتشغيله بنفسك، فأقرب الخيارات هي Piper (مجاني، GPL-3.0، خفيف على المعالج، يعمل دون اتصال) وXTTS v2 (استنساخ صوت محلي من مقطع قصير، رخصة CPML غير تجارية، يُوصى بـ GPU). وليس أيٌّ منهما نموذجًا من ElevenLabs، ولا يقدّم مكتبة أصواتها المنتقاة ولا خدمتها المُدارة.'
           }
         },
         {
@@ -9516,7 +9471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'ما بديل جيد لـ Piper؟',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'يعتمد ذلك على ما ينقصك في Piper. للاستنساخ الصوتي: XTTS v2 (17 لغة، رخصة غير تجارية، يُوصى بـ GPU). لنموذج صغير ومجاني بـ 54 صوتًا ثابتًا بـ 8 لغات برخصة Apache 2.0 المتساهلة: Kokoro-82M، رغم أن مستودعه الرسمي لم يُحدَّث منذ 6 أغسطس 2025 (GitHub، قُرئ في 23 ديسمبر 2026). لخدمة مُدارة مع الاستنساخ وأكثر من 90 لغة: ElevenLabs. أما Chatterbox فبرخصة MIT، لكن مستودعه يذكر: «Chatterbox is retired research and is no longer maintained».'
+            'text': 'يعتمد ذلك على ما ينقصك في Piper. للاستنساخ الصوتي: XTTS v2 (17 لغة، رخصة غير تجارية، يُوصى بـ GPU). لنموذج صغير ومجاني بـ 54 صوتًا ثابتًا بـ 8 لغات برخصة Apache 2.0 المتساهلة: Kokoro-82M، رغم أن مستودعه الرسمي لم يُحدَّث منذ 6 أغسطس 2025 (GitHub، قُرئ في 23 ديسمبر 2026). لخدمة مُدارة مع الاستنساخ وأكثر من 90 لغة: ElevenLabs. أما Chatterbox فبرخصة MIT، لكن README الخاص به يذكر في ملاحظة مؤرخة في أغسطس 2026: «Chatterbox is retired research and is no longer maintained.»'
           }
         },
         {
@@ -9524,7 +9479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'أي TTS محلي يضم أصواتًا ألمانية أو يابانية أو كورية؟',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'قُرئ في 23 ديسمبر 2026: تذكر قائمة أصوات Piper الألمانية (de_DE، ومنها صوت Thorsten برخصة CC0) واليابانية (ja_JP؛ يتطلب الصوت Piper 1.7.0 أو أحدث) وصوتًا كوريًا واحدًا (ko_KR، kss) تذكر بطاقة نموذجه رخصة مجموعة بيانات CC BY-NC-SA 4.0 — تحقق منها قبل أي استخدام تجاري. ويُدرج XTTS v2 17 لغة، منها الألمانية واليابانية والكورية. ولا تضم قائمة أصوات Kokoro-82M أصواتًا ألمانية أو كورية.'
+            'text': 'قُرئ في 23 ديسمبر 2026: تذكر قائمة أصوات Piper الألمانية (de_DE، ومنها صوت Thorsten برخصة CC0) واليابانية (ja_JP: صوت hi_fi_captain برخصة مجموعة بيانات CC BY-NC-SA 4.0، تحقق منه قبل الاستخدام التجاري، وصوت kokoro برخصة CC0؛ وكلاهما يتطلب Piper 1.7.0 أو أحدث) وصوتًا كوريًا واحدًا (ko_KR، kss) تذكر بطاقة نموذجه رخصة مجموعة بيانات CC BY-NC-SA 4.0 — تحقق منها قبل أي استخدام تجاري. ويُدرج XTTS v2 17 لغة، منها الألمانية واليابانية والكورية. وتضم قائمة أصوات Kokoro-82M أصواتًا يابانية لكنها لا تضم أصواتًا ألمانية أو كورية.'
           }
         },
         {
@@ -9532,7 +9487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'name': 'هل Piper سريع بما يكفي لوكيل صوتي فوري؟',
           'acceptedAnswer': {
             '@type': 'Answer',
-            'text': 'يعتمد زمن الاستجابة على العتاد والصوت وإعداد البث، فاختبر بنفسك. وللمقارنة، تُبلغ Picovoice، التي تبيع محركًا منافسًا على الجهاز، في اختبارها الخاص عن 1,720 مللي ثانية حتى أول كلام لـ Piper و335 مللي ثانية لبث ElevenLabs (مدونة بتاريخ 14 يوليو 2026، حُدّثت في 18 أغسطس 2026)؛ ولم تُعد PromptQuorum إنتاج هذه الأرقام.'
+            'text': 'يعتمد زمن الاستجابة على العتاد والصوت وإعداد البث، فاختبر بنفسك. وللمقارنة، تُبلغ Picovoice، التي تبيع محركًا منافسًا على الجهاز، في اختبارها الخاص عن 1,720 مللي ثانية حتى أول كلام لـ Piper و335 مللي ثانية لبث ElevenLabs (مدونة بتاريخ 14 يوليو 2026، حُدّثت في 18 أغسطس 2026)؛ ولم تُعد PromptQuorum إنتاج هذه الأرقام. ويخص رقم ElevenLabs لدى Picovoice خدمة «ElevenLabs Streaming» السحابية دون تسمية نموذج، أما رقم Piper فهو تشغيل على الجهاز بعتاد غير محدد، فلا يُعد الرقمان مقارنة متكافئة.'
           }
         }
       ]
