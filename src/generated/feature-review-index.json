@@ -2728,5 +2728,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "olares-review",
     "url": "/power-local-llm/olares-review"
+  },
+  "onlyoffice-docs": {
+    "cluster": "power-local-llm",
+    "urlSlug": "onlyoffice-docs-review",
+    "url": "/power-local-llm/onlyoffice-docs-review"
   }
 }

@@ -836,4 +836,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'moltis-review': 'moltis-review',
   'zeroclaw-review': 'zeroclaw-review',
   'olares-review': 'olares-review',
+  'onlyoffice-docs-review': 'onlyoffice-docs-review',
 }

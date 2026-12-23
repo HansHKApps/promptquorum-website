@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 486,
+    "totalCount": 487,
     "capped": true
   },
   "llama.cpp": {
@@ -269,6 +269,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "onlyoffice-docs-review",
+        "title": "ONLYOFFICE Docs Review: Self-Hosted Office Editors and Their Local AI Connection",
+        "url": "/power-local-llm/onlyoffice-docs-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "llm-vision-review",
         "title": "LLM Vision Review: Camera Analysis for Home Assistant With Vision LLMs",
         "url": "/power-local-llm/llm-vision-review",
@@ -330,17 +338,9 @@
         "url": "/power-local-llm/litellm-review",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "locally-uncensored-review",
-        "title": "Locally Uncensored Review: Local Chat, Image, and Video in One App",
-        "url": "/power-local-llm/locally-uncensored-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
-    "totalCount": 28,
+    "totalCount": 29,
     "capped": true
   },
   "TensorRT-LLM": {
@@ -917,6 +917,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "onlyoffice-docs-review",
+        "title": "ONLYOFFICE Docs Review: Self-Hosted Office Editors and Their Local AI Connection",
+        "url": "/power-local-llm/onlyoffice-docs-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "zeroclaw-review",
         "title": "ZeroClaw Review: Personal AI Agent Runtime with Local Model Support",
         "url": "/power-local-llm/zeroclaw-review",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
-        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-22",
-        "tier": "about"
       }
     ],
-    "totalCount": 232,
+    "totalCount": 233,
     "capped": true
   },
   "Atomic Chat": {
@@ -21639,6 +21639,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "ONLYOFFICE Docs": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "onlyoffice-docs-review",
+        "title": "ONLYOFFICE Docs Review: Self-Hosted Office Editors and Their Local AI Connection",
+        "url": "/power-local-llm/onlyoffice-docs-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }

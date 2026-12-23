@@ -52,6 +52,20 @@ const APPS = {
       ko: ['Olares 리뷰: 로컬 AI 개인 클라우드', ['내 Linux 머신에서 실행', '어시스턴트 Lares와 Router', 'Ollama·vLLM 엔진 지원'], '무료'],
     },
   },
+  'onlyoffice-docs': {
+    version: 'v10.0.0', license: 'AGPL-3.0', platform: 'Linux · Windows · Docker',
+    L: {
+      en: ['ONLYOFFICE Docs Review: Self-Hosted Editors', ['Office editors on your server', 'AI plugin for local models', 'Ollama and LM Studio'], 'Free Community'],
+      de: ['ONLYOFFICE Docs Test: Office selbst gehostet', ['Office-Editoren auf Ihrem Server', 'KI-Plugin für lokale Modelle', 'Ollama und LM Studio'], 'Community kostenlos'],
+      es: ['ONLYOFFICE Docs: oficina autoalojada', ['Editores en tu propio servidor', 'Complemento de IA local', 'Ollama y LM Studio'], 'Community gratis'],
+      fr: ['ONLYOFFICE Docs : bureautique auto-hébergée', ['Éditeurs sur votre serveur', 'Module d’IA pour modèles locaux', 'Ollama et LM Studio'], 'Community gratuite'],
+      ja: ['ONLYOFFICE Docs レビュー', ['自分のサーバーで動くエディタ', 'ローカルモデル用AIプラグイン', 'OllamaとLM Studio'], 'Community無料'],
+      zh: ['ONLYOFFICE Docs 评测', ['在自己的服务器上编辑', 'AI 插件连接本地模型', '支持 Ollama、LM Studio'], 'Community 免费'],
+      pt: ['ONLYOFFICE Docs: escritório auto-hospedado', ['Editores no seu servidor', 'Plugin de IA para modelos locais', 'Ollama e LM Studio'], 'Community grátis'],
+      ar: ['مراجعة ONLYOFFICE Docs', ['محررات على خادمك الخاص', 'إضافة ذكاء للنماذج المحلية', 'تتصل بنماذج Ollama'], 'Community مجاني'],
+      ko: ['ONLYOFFICE Docs 리뷰', ['내 서버에서 쓰는 편집기', '로컬 모델용 AI 플러그인', 'Ollama·LM Studio 지원'], 'Community 무료'],
+    },
+  },
 }
 
 const app = process.env.APP

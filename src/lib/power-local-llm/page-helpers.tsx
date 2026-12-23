@@ -1320,6 +1320,7 @@ const HUB_THEMES: Array<{
       'linguister-review',
       'presenton-review',
       'genoffice-review',
+      'onlyoffice-docs-review',
       'screenpipe-review',
       'remynd-review',
       'reactive-resume-review',

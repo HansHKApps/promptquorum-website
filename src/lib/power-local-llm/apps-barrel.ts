@@ -561,6 +561,7 @@ import { app as app_openagent } from './apps/openagent'
 import { app as app_moltis } from './apps/moltis'
 import { app as app_zeroclaw } from './apps/zeroclaw'
 import { app as app_olares } from './apps/olares'
+import { app as app_onlyoffice_docs } from './apps/onlyoffice-docs'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1112,6 +1113,7 @@ export const localAiApps: ToolRecord[] = [
   app_moltis,
   app_zeroclaw,
   app_olares,
+  app_onlyoffice_docs,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length

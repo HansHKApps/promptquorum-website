@@ -482,6 +482,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'moltis': 'moltis',
   'zeroclaw': 'zeroclaw',
   'olares': 'olares',
+  'onlyoffice-docs': 'onlyoffice-docs',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
