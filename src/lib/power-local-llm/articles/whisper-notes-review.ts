@@ -1081,7 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Pour aller plus loin',
         items: [
           '[Outils vocaux locaux comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — synthèse vocale, reconnaissance vocale et agents vocaux côte à côte.',
-          '[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — l’application de transcription réservée au Mac la plus proche.',
+          '[Avis sur MacWhisper](/fr/power-local-llm/macwhisper-review) — l’application de transcription réservée au Mac la plus proche.',
           '[Test de Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — le moteur ouvert derrière de nombreuses applications Whisper locales.',
           '[Créer un assistant vocal local](/fr/power-local-llm/build-local-voice-assistant-2026) — intégrer la reconnaissance vocale à un assistant vocal.',
           '[L’annuaire complet des logiciels de LLM locaux](/fr/directory) — un annuaire plus large d’outils d’IA locale pour toutes les plateformes.',
@@ -1803,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[本地语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 文字转语音、语音转文字和语音智能体并排对比。',
-          '[MacWhisper评测](/zh/power-local-llm/macwhisper-review) — 最接近的仅限Mac的转录应用。',
+          '[MacWhisper点评](/zh/power-local-llm/macwhisper-review) — 最接近的仅限Mac的转录应用。',
           '[Whisper.cpp评测](/zh/power-local-llm/whisper-cpp-review) — 许多本地Whisper应用背后的开放引擎。',
           '[搭建本地语音助手](/zh/power-local-llm/build-local-voice-assistant-2026) — 把语音转文字接入语音助手。',
           '[本地LLM软件完整目录](/zh/directory) — 涵盖各平台本地AI工具的更广泛目录。',

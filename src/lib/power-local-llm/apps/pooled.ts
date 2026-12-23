@@ -53,8 +53,10 @@
 // - hardware: variesByModel — the requirement is combined device memory across the room sufficient to fit whichever
 //   model is chosen, not a fixed per-device floor; WebGPU is required in the browser, but no fixed RAM/VRAM number
 //   applies project-wide, per pooled.run/docs.
-// Last upstream update: 2026-11-03 (GitHub API `pushed_at`, newer than the v2.0.0 release tagged 2026-10-16) →
-// NOT stale (3-month rule: 15 days before this 2026-11-18 check).
+// Last upstream update: 2026-12-13 (GitHub API `pushed_at`, newer than the v2.0.0 release tagged 2026-10-16) →
+// NOT stale (3-month rule: 10 days before the 2026-12-23 refresh read). Refresh 2026-12-23: Pooled was called SwarmLLM until
+// September 2026 (v1.0.0 release notes); README/docs now list 4 models (Qwen3 1.7B, Qwen3.8 27B, Qwen3.6 35B MoE, experimental
+// Qwen3.8 Flash), a Serve API (OpenAI/Anthropic-compatible bridge, Codex CLI/Claude Code/opencode) and host approval for joins.
 
 import type { ToolRecord } from './types'
 
@@ -68,10 +70,10 @@ export const app: ToolRecord = {
   platforms: ['web'],
   worksWith: null,
   engine: 'builtin',
-  license: 'MIT', // github.com/Nehanth/pooled license field, checked 2026-11-18
-  price: 'free', // pooled.run/pricing returns HTTP 404 (checked 2026-11-18); no account or payment required anywhere on the site
+  license: 'MIT', // github.com/Nehanth/pooled license field and LICENSE file, read 2026-12-23
+  price: 'free', // pooled.run/docs/faq (read 2026-12-23): "No. Pooled is MIT-licensed, with no paid tier and no ads."; pooled.run/pricing returns HTTP 404 (read 2026-12-23)
   hardware: { ramGb: null, vramGb: null, cpuOnly: false, variesByModel: true }, // WebGPU required; combined room memory must fit the chosen model, no fixed per-device minimum, per pooled.run/docs
-  stars: 658, // github.com/Nehanth/pooled, checked 2026-11-18
+  stars: 694, // github.com/Nehanth/pooled, read 2026-12-23
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['chat', 'code', 'serve'],
@@ -81,7 +83,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/Nehanth/pooled',
   },
   installEffort: 'hosted',
-  installEvidence: 'pooled.run and pooled.run/docs, checked 2026-11-18: "Nothing to install and no account" — open pooled.run/room, start or join a room with a code/link/QR, pick a model, press "Start the model." The GitHub README restates "There is nothing to install and no account, and no server does any of the thinking." The optional `npx @pooled/cli join <ROOM CODE>` / `npx @pooled/cli serve "<invite link or code>"` commands (Node.js 22+) are a one-command-tier alternative for a headless device or an API bridge, not the primary path.',
+  installEvidence: 'pooled.run and pooled.run/docs, read 2026-12-23: "Nothing to install and no account" — open pooled.run/room, start or join a room with a code/link/QR, pick a model, press "Start the model." The GitHub README restates "There is nothing to install and no account, and no server does any of the thinking." The optional `npx @pooled/cli join <ROOM CODE>` / `npx @pooled/cli serve "<invite link or code>"` commands (Node.js 22+) are a one-command-tier alternative for a headless device or an API bridge, not the primary path.',
   tagline: {
     en: 'Free, open-source (MIT) peer-to-peer LLM inference in the browser — pool several devices\' GPU memory in a room to run large open models with no install and no account',
     de: 'Kostenlose, quelloffene (MIT) Peer-to-Peer-LLM-Inferenz im Browser — bündeln Sie den GPU-Speicher mehrerer Geräte in einem Raum, um große offene Modelle ohne Installation und ohne Konto auszuführen',
@@ -98,12 +100,12 @@ export const app: ToolRecord = {
   // a missing key means not stated there, never false.
   compare: { openaiApi: true, cpuInference: false, distributed: true },
   pqReview: {
-    date: '2026-11-18',
+    date: '2026-12-23',
     version: '2.0.0',
     versionSourceUrl: 'https://github.com/Nehanth/pooled/releases',
   },
-  verdict: 'Best for anyone who wants to try running a large open model across several of their own devices for free, with nothing to install and no account — weaker fit for anyone needing guaranteed prompt privacy (room participants and layer-holding devices can see or partially reconstruct conversation content) or a single-device, offline-only setup.',
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-03', // github.com/Nehanth/pooled API: pushed_at 2026-11-03, newer than the v2.0.0 release tagged 2026-10-16; checked 2026-11-18
+  verdict: 'Worth a look if you want to try running a large open model across several of your own devices for free; per its docs it needs no install and no account. Weaker fit if you need prompt privacy (per its privacy page, the host sees every question and answer and layer-holding devices handle a hidden form of each message) or a single-device, offline-only setup.',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-13', // github.com/Nehanth/pooled API: pushed_at 2026-12-13T21:49:04Z (latest commit ea43f0d6 on main), newer than the v2.0.0 release tagged 2026-10-16; read 2026-12-23. Not stale (10 days)
   lastUpstreamUpdateSource: 'https://github.com/Nehanth/pooled',
 }

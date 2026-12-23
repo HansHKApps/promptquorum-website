@@ -1670,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Test de Page Assist](/fr/local-llms/page-assist-review) — une barre latérale en extension de navigateur qui fonctionne avec Ollama.",
           "[Test de Sidekick](/fr/power-local-llm/sidekick-review) — une appli macOS native, sans rapport, pour discuter avec un LLM local.",
           "[Répertoire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.",
-          "[Test de Nanobrowser](/fr/power-local-llm/nanobrowser-review) — une extension gratuite et open source pour Chrome et Edge dont l'agent clique et saisit du texte dans votre propre navigateur, avec un modèle cloud ou un modèle local Ollama ou LM Studio.",
+          "[Avis sur Nanobrowser](/fr/power-local-llm/nanobrowser-review) — une extension gratuite et open source pour Chrome et Edge dont l'agent clique et saisit du texte dans votre propre navigateur, avec un modèle cloud ou un modèle local Ollama ou LM Studio.",
           "[Test de BrowserOS](/fr/power-local-llm/browseros-review) — un navigateur IA open source capable de discuter avec des modèles locaux."
         ]
       }
@@ -2468,7 +2468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Análise do Page Assist](/pt/local-llms/page-assist-review) — uma barra lateral em extensão de navegador que funciona com o Ollama.",
           "[Análise do Sidekick](/pt/power-local-llm/sidekick-review) — um app nativo para macOS, sem relação com o LastBrowser, para conversar com um LLM local.",
           "[Diretório de software LLM local](/pt/directory) — o catálogo completo de ferramentas de IA local.",
-          "[Análise do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — uma extensão gratuita e de código aberto para Chrome e Edge cujo agente clica e digita no seu próprio navegador, com um modelo na nuvem ou um modelo local do Ollama ou do LM Studio.",
+          "[Resenha do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — uma extensão gratuita e de código aberto para Chrome e Edge cujo agente clica e digita no seu próprio navegador, com um modelo na nuvem ou um modelo local do Ollama ou do LM Studio.",
           "[Análise do BrowserOS](/pt/power-local-llm/browseros-review) — um navegador com IA de código aberto que conversa com modelos locais."
         ]
       }
@@ -3266,7 +3266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Page Assist 评测](/zh/local-llms/page-assist-review) — 可配合 Ollama 使用的浏览器扩展侧边栏。",
           "[Sidekick 评测](/zh/power-local-llm/sidekick-review) — 与之无关的原生 macOS 应用，用于与本地 LLM 聊天。",
           "[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。",
-          "[Nanobrowser评测](/zh/power-local-llm/nanobrowser-review) — 适用于 Chrome 和 Edge 的免费开源扩展，其智能体在您自己的浏览器中点击和输入，可搭配云端模型或本地 Ollama、LM Studio 模型。",
+          "[Nanobrowser点评](/zh/power-local-llm/nanobrowser-review) — 适用于 Chrome 和 Edge 的免费开源扩展，其智能体在您自己的浏览器中点击和输入，可搭配云端模型或本地 Ollama、LM Studio 模型。",
           "[BrowserOS 评测](/zh/power-local-llm/browseros-review) — 可与本地模型聊天的开源 AI 浏览器。"
         ]
       }

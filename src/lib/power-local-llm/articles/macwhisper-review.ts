@@ -1455,10 +1455,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Beginner',
     audience: '希望通过精美的图形应用而非命令行工具进行本地语音转文字的Mac用户',
     primaryTerm: 'MacWhisper',
-    title: 'MacWhisper评测:Mac本地语音转文字应用',
-    seoTitle: 'MacWhisper评测:Mac本地STT应用',
+    title: 'MacWhisper点评:Mac本地语音转文字应用',
+    seoTitle: 'MacWhisper点评:Mac本地STT应用',
     intro: "MacWhisper是[macwhisper.com](https://www.macwhisper.com)上的一款macOS应用,由[Good Snooze](https://goodsnooze.gumroad.com/l/macwhisper)开发,使用OpenAI的Whisper模型和Nvidia的Parakeet模型转录音频、视频文件、会议录音和实时听写——运行在你自己的Mac上而非通过云端API。它提供免费版,以及在[Good Snooze的Gumroad页面](https://goodsnooze.gumroad.com/l/macwhisper)直接销售的**一次性购买**(非订阅)的Pro版,此外还有一个采用不同定价结构的独立Mac App Store条目(\"Whisper Transcription\"),详见下文。本评测是MacWhisper在[Local LLM Software Directory](https://www.promptquorum.com/directory)条目的配套内容,并将其与本站已评测过的两款面向开发者的本地语音转文字工具进行比较:[whisper.cpp](/zh/power-local-llm/whisper-cpp-review)和[faster-whisper](/zh/power-local-llm/faster-whisper-review)。",
-    metaDescription: "MacWhisper评测2026:使用Whisper和Nvidia Parakeet模型的Mac本地语音转文字应用。免费版对比一次性64欧元的Pro版、App Store定价、下载链接,以及与whisper.cpp、faster-whisper的比较。",
+    metaDescription: "MacWhisper点评2026:使用Whisper和Nvidia Parakeet模型的Mac本地语音转文字应用。免费版对比一次性64欧元的Pro版、App Store定价、下载链接,以及与whisper.cpp、faster-whisper的比较。",
     readTime: '阅读时间:10分钟',
     targetKeywords: [
       'macwhisper 评测',

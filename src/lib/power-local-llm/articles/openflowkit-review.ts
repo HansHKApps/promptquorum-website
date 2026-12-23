@@ -649,7 +649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Weiterlesen",
         "items": [
-          "[Next AI Draw.io im Test](/de/power-local-llm/next-ai-draw-io-review) — eine von KI gezeichnete Diagramm-Fläche mit MCP.",
+          "[Next-AI-Draw.io-Rezension](/de/power-local-llm/next-ai-draw-io-review) — eine von KI gezeichnete Diagramm-Fläche mit MCP.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Tools."
         ]
       }
@@ -1297,7 +1297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Next AI Draw.io](/fr/power-local-llm/next-ai-draw-io-review) — un canevas de diagrammes dessiné par IA avec MCP.",
+          "[Avis sur Next AI Draw.io](/fr/power-local-llm/next-ai-draw-io-review) — un canevas de diagrammes dessiné par IA avec MCP.",
           "[Annuaire des applis d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -1945,7 +1945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "相关阅读",
         "items": [
-          "[Next AI Draw.io 评测](/zh/power-local-llm/next-ai-draw-io-review) — 由 AI 绘制、支持 MCP 的图表画布。",
+          "[Next AI Draw.io 点评](/zh/power-local-llm/next-ai-draw-io-review) — 由 AI 绘制、支持 MCP 的图表画布。",
           "[本地 AI 应用目录](/zh/directory) — 更多本地 AI 工具。"
         ]
       }

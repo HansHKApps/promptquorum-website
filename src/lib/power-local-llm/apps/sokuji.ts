@@ -1,14 +1,13 @@
 // Local AI App Directory — Sokuji (layer: live two-way speech translation for bilingual meetings; desktop app + Chrome/Edge extension; cloud AI providers or, per the maker, on-device recognition, translation and speech models)
-// Added 2026-11-18 at the owner's request (ranked list). No maker outreach — independent PromptQuorum entry; no founder-review badge. NOT hands-on tested.
-// Sources read 2026-11-18: sokuji.kizuna.ai (home, /download, /local-ai, /privacy, /docs/privacy dated 14 November 2026, /docs/terms), GitHub repository kizuna-ai-lab/sokuji
-// (API metadata, README, LICENSE, releases v0.50.1 to v0.50.4 with asset lists, commits, docs/privacy-policy.html).
+// Added 2026-11-18 at the owner's request (ranked list); refreshed 2026-12-23. No maker outreach — independent PromptQuorum entry; no founder-review badge. NOT hands-on tested.
+// Sources read 2026-12-23: sokuji.kizuna.ai (home, /download, /local-ai, /privacy, /docs/privacy and /docs/terms both updated 21 November 2026, /docs/commerce dated 6 October 2026, /mobile/version.json), GitHub repository kizuna-ai-lab/sokuji
+// (API metadata, README, LICENSE, releases v0.51.0 to v0.59.0 with asset lists, commits, docs/privacy-policy.html), App Store listing id6829729599, Chrome Web Store listing.
 // Notes:
-// - Stars: GitHub API 1505 on 2026-11-18 (owner's list said 1,497). Repo created 2025-04-14, owner is the organization Kizuna AI Lab.
+// - Stars: refreshed with refresh-app-stars on 2026-12-23 (was 1505 on 2026-11-18). Repo created 2025-04-14, owner is the organization Kizuna AI Lab.
 // - License: AGPL-3.0 (LICENSE file, GitHub API). The maker's account server is not open source (privacy page: "Our account server is not open source").
-// - Version: v0.50.4, published 2026-11-16 (non-prerelease). Last commit on main 2026-11-18T08:20Z.
-// - Install: v0.50.4 ships Sokuji-0.50.4.Setup.exe (+ store-installer.exe), Sokuji-0.50.4-arm64.pkg and -x64.pkg (macOS), sokuji_0.50.4_amd64.deb and _arm64.deb, Sokuji-0.50.4-x86_64.AppImage and -arm64.AppImage,
-//   sokuji-extension-0.50.4.zip; download page also links the Chrome Web Store, Microsoft Edge Add-ons and a Microsoft Store listing. Windows needs VB-CABLE installed separately, Linux needs PulseAudio or PipeWire
-//   plus pulseaudio-utils. Maker statements (NOT checked): Windows installer code-signed via SignPath Foundation, macOS app signed and notarized.
+// - Version: v0.59.0, published 2026-12-23 (non-prerelease); 13 stable releases between 2026-11-19 and 2026-12-23. Last commit on main 2026-12-23.
+// - Install: v0.59.0 ships the Windows setup EXE, arm64 and x64 macOS PKG, amd64 and arm64 DEB, x86_64 and arm64 AppImage and the extension ZIP (as v0.50.4 did); download page also links the Chrome Web Store, Microsoft Edge Add-ons and a Microsoft Store listing. Windows needs VB-CABLE installed separately, Linux needs PulseAudio or PipeWire
+//   plus pulseaudio-utils. Maker statements (NOT verified): Windows installer code-signed via SignPath Foundation, macOS app signed and notarized.
 // - engine = 'builtin': on-device ASR, translation and speech run inside the app (sherpa-onnx WASM, Transformers.js, WebGPU); models are downloaded once. PromptQuorum did NOT run any of it.
 // - locality 'hybrid': the app works with cloud providers (OpenAI, Gemini, Soniox, Palabra.ai, Doubao AST 2.0, Qwen LiveTranslate, OpenAI-compatible endpoints, an optional Kizuna AI account) AND with on-device models.
 //   Maker statement (privacy page): with on-device models meeting content never leaves the device; the "Online" engines in local inference (Edge TTS, Bing Translator) send text to Microsoft when no on-device model
@@ -22,8 +21,10 @@
 // - Commerce Disclosure (https://sokuji.kizuna.ai/docs/commerce, 特定商取引法に基づく表記, updated 2026-10-06): operator "Kizuna AI Lab"; address and phone "disclosed on request" (not published); prepaid balance in USD
 //   (5 to 100 USD per purchase, valid 1 year, refund of unused balance within 14 days); desktop requirements Windows 10+, macOS 13+, Linux (Ubuntu 20.04+ recommended), extension Chrome/Edge 116+.
 //   It also names an individual as operations manager; PromptQuorum does not repeat that name.
-// - Mobile: the privacy policy mentions a mobile application; the download page and the README list no mobile download, so platforms stay desktop plus browser extension.
-// Last upstream update: 2026-11-18 (last commit on main, GitHub API 2026-11-18; latest release v0.50.4 on 2026-11-16) → NOT stale (3-month rule).
+// - Mobile (changed 2026-12-23): the maker's download page and https://sokuji.kizuna.ai/mobile/version.json list an iOS app (App Store id6829729599, version 1.7.1, iOS 16.4+) and an Android app (APK 1.7.1 or Google Play closed test); the README platform list still names only desktop and browser.
+//   PromptQuorum did not install either, so platforms/interfaces carry ios, android and mobile as the maker's listing, not as a tested fact.
+// Possible tagline drift: the tagline below still says desktop app plus Chrome/Edge extension and does not name the mobile apps (left unchanged in this run; list for the next round).
+// Last upstream update: 2026-12-23 (last commit on main and release v0.59.0, GitHub 2026-12-23) → NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -31,15 +32,15 @@ export const app: ToolRecord = {
   slug: 'sokuji',
   name: 'Sokuji',
   categories: ['speech-to-text', 'subtitles-dubbing', 'translation'],
-  interfaces: ['desktop'], // desktop app; the Chrome/Edge extension is counted under platforms 'web'
+  interfaces: ['desktop', 'mobile'], // desktop app; the Chrome/Edge extension is counted under platforms 'web'; mobile apps per the maker's download page
   locality: 'hybrid', // cloud providers or on-device models (maker); optional Microsoft online engines, usage statistics and update checks use the network
-  platforms: ['mac', 'win', 'linux', 'web'], // README: Windows, macOS, Linux desktop + Chrome and Edge browser extension
+  platforms: ['mac', 'win', 'linux', 'web', 'ios', 'android'], // README: Windows, macOS, Linux desktop + Chrome and Edge browser extension; ios/android per the maker's download page and mobile/version.json (2026-12-23)
   worksWith: ['OpenAI', 'Google Gemini', 'Soniox', 'Palabra.ai', 'Doubao', 'Qwen LiveTranslate', 'Whisper', 'Opus-MT', 'Zoom', 'Google Meet', 'Microsoft Teams', 'Discord'], // README + website
   engine: 'builtin', // on-device recognition, translation and speech models run inside the app; cloud providers are optional
   license: 'AGPL-3.0', // LICENSE file and GitHub API
   price: 'free', // free app; cloud use billed by the provider or from a prepaid Kizuna AI balance; on-device models are free
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // no memory minimum published; README: on-device models need no expensive GPU
-  stars: 1505,
+  stars: 1602,
   addedDate: '2026-11-18',
   status: 'listed',
   uses: ['audio'],
@@ -47,11 +48,12 @@ export const app: ToolRecord = {
   storeLinks: {
     github: 'https://github.com/kizuna-ai-lab/sokuji',
     web: 'https://sokuji.kizuna.ai',
+    appStore: 'https://apps.apple.com/app/id6829729599',
   },
   hqCountry: 'JP',
   hqCountrySource: 'https://sokuji.kizuna.ai/docs/terms',
   installEffort: 'installer',
-  installEvidence: 'On 2026-11-18 the GitHub release v0.50.4 listed Sokuji-0.50.4.Setup.exe (Windows), Sokuji-0.50.4-arm64.pkg and Sokuji-0.50.4-x64.pkg (macOS), sokuji_0.50.4_amd64.deb and sokuji_0.50.4_arm64.deb and two AppImages (Linux), plus sokuji-extension-0.50.4.zip. The download page also links the Chrome Web Store and Microsoft Edge Add-ons for the browser extension. Windows needs VB-CABLE installed separately.',
+  installEvidence: 'On 2026-12-23 the GitHub release v0.59.0 listed a Windows setup EXE, arm64 and x64 macOS PKG installers, amd64 and arm64 DEB packages and two AppImages (Linux), plus the extension ZIP. The download page also links the Chrome Web Store and Microsoft Edge Add-ons for the browser extension. Windows needs VB-CABLE installed separately.',
   tagline: {
     en: 'Open-source live speech translation for bilingual meetings: desktop app and Chrome/Edge extension, with cloud AI providers or on-device models that, according to the maker, run without a network once downloaded. According to the maker, the app is free (AGPL-3.0); cloud providers are billed separately',
     de: 'Quelloffene Live-Sprachübersetzung für zweisprachige Meetings: Desktop-App und Chrome-/Edge-Erweiterung, mit Cloud-KI-Anbietern oder laut Hersteller mit Modellen auf dem Gerät, die nach dem Download ohne Netzwerk laufen. Laut Hersteller ist die App kostenlos (AGPL-3.0); Cloud-Anbieter werden separat abgerechnet',
@@ -65,13 +67,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'sokuji-review',
   pqReview: {
-    date: '2026-11-18',
-    version: '0.50.4',
-    versionSourceUrl: 'https://github.com/kizuna-ai-lab/sokuji/releases/tag/v0.50.4',
+    date: '2026-12-23',
+    version: '0.59.0',
+    versionSourceUrl: 'https://github.com/kizuna-ai-lab/sokuji/releases/tag/v0.59.0',
   },
-  // Comparison attributes: each value verified against the project's README on 2026-11-18; a missing key = not stated there, never false.
+  // Comparison attributes: each value read in the project's README on 2026-12-23; a missing key = not stated there, never false.
   compare: { realtime: true, cpuUsable: true }, // README: real-time two-way speech translation; on-device models run on existing CPU and integrated graphics, no expensive GPU needed
-  lastVerifiedDate: '2026-11-18',
-  lastUpstreamUpdate: '2026-11-18', // last commit on main 2026-11-18T08:20:53Z (GitHub API 2026-11-18); latest release v0.50.4 published 2026-11-16
-  lastUpstreamUpdateSource: 'https://github.com/kizuna-ai-lab/sokuji (last commit 2026-11-18; latest release v0.50.4, 2026-11-16)',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-23', // last commit on main and release v0.59.0 both 2026-12-23 (GitHub, read 2026-12-23)
+  lastUpstreamUpdateSource: 'https://github.com/kizuna-ai-lab/sokuji (last commit 2026-12-23; latest release v0.59.0, 2026-12-23)',
 }

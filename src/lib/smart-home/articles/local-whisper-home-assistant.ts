@@ -882,7 +882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**MacWhisper ist eine Mac-Desktop-App und keine Home-Assistant-Komponente: Für Assist nutzen Sie die Whisper-App oder einen anderen Wyoming-Sprache-zu-Text-Server.** [MacWhisper](https://www.macwhisper.com) transkribiert Audio, Video, Meetings und Systemaudio lokal auf Ihrem Mac; die Website erwähnt weder Home Assistant noch das Wyoming-Protokoll.',
         items: [
-          'MacWhisper für Dateien, Meetings und Diktat am Mac: [MacWhisper-Test](/de/power-local-llm/macwhisper-review).',
+          'MacWhisper für Dateien, Meetings und Diktat am Mac: [MacWhisper-Rezension](/de/power-local-llm/macwhisper-review).',
           'Die Engines im direkten Vergleich: [Vergleich lokaler Whisper-STT](/de/power-local-llm/local-whisper-stt-comparison).',
         ],
       },
@@ -938,7 +938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[whisper.cpp-Test](/de/power-local-llm/whisper-cpp-review) — die C/C++-Engine und ihre GPU-Backends',
           '[Piper-TTS-Test](/de/power-local-llm/piper-tts-review) — Stimmen und Ressourcenbedarf',
           '[Vergleich lokaler Whisper-STT](/de/power-local-llm/local-whisper-stt-comparison) — Engines im Vergleich',
-          '[MacWhisper-Test](/de/power-local-llm/macwhisper-review) — die Mac-Desktop-App',
+          '[MacWhisper-Rezension](/de/power-local-llm/macwhisper-review) — die Mac-Desktop-App',
         ],
       },
     },
@@ -1895,7 +1895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Test de whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — le moteur C/C++ et ses backends GPU',
           '[Test de Piper TTS](/fr/power-local-llm/piper-tts-review) — voix et ressources',
           '[Comparatif des STT Whisper locaux](/fr/power-local-llm/local-whisper-stt-comparison) — moteurs côte à côte',
-          '[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — l’app de bureau Mac',
+          '[Avis sur MacWhisper](/fr/power-local-llm/macwhisper-review) — l’app de bureau Mac',
         ],
       },
     },
@@ -2796,7 +2796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**MacWhisper 是 Mac 桌面应用，不是 Home Assistant 组件：Assist 请使用 Whisper 应用或其他 Wyoming 语音识别服务器。** [MacWhisper](https://www.macwhisper.com) 在你的 Mac 上本地转写音频、视频、会议和系统音频；其官网没有提到 Home Assistant 或 Wyoming 协议。',
         items: [
-          '在 Mac 上处理文件、会议和听写，可使用 MacWhisper：[MacWhisper 评测](/zh/power-local-llm/macwhisper-review)。',
+          '在 Mac 上处理文件、会议和听写，可使用 MacWhisper：[MacWhisper 点评](/zh/power-local-llm/macwhisper-review)。',
           '并排对比各引擎：[本地 Whisper 语音识别对比](/zh/power-local-llm/local-whisper-stt-comparison)。',
         ],
       },
@@ -2852,7 +2852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[whisper.cpp 评测](/zh/power-local-llm/whisper-cpp-review) — C/C++ 引擎及其 GPU 后端',
           '[Piper TTS 评测](/zh/power-local-llm/piper-tts-review) — 语音与资源占用',
           '[本地 Whisper 语音识别对比](/zh/power-local-llm/local-whisper-stt-comparison) — 引擎并排对比',
-          '[MacWhisper 评测](/zh/power-local-llm/macwhisper-review) — Mac 桌面应用',
+          '[MacWhisper 点评](/zh/power-local-llm/macwhisper-review) — Mac 桌面应用',
         ],
       },
     },

@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-22',
     theme: 'Overview & Reference',
     title: 'Qwen3 Local Deployment: Complete Production Guide (2026)',
@@ -52,7 +52,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'AOOSTAR GEM12 Pro OCuLink',
     ],
     leadAnswerBlock:
-      '**Qwen3 (the previous Qwen generation, still widely deployed) dense sizes are 0.6B, 1.7B, 4B, 8B, 14B, and 32B — there is no 7B model. The closest is Qwen3-8B (pull `qwen3:8b`); if you searched "Qwen3 7B", you want the 8B. Qwen3\'s largest dense model is 32B; for a 72B-class model use Qwen2.5-72B. Qwen3 8B and 14B fit consumer GPUs via Ollama or vLLM with a Docker Compose API server. Qwen3 32B (20 GB download) needs a 24 GB card such as the RTX 4090 — RTX 4090 used sold listings were $2,575–3,010 (median $2,860) against a $1,599 MSRP, per the [InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (US market: eBay US sold listings, October 2026, 216 sales; checked 2026-11-27). Qwen 3.6 is a newer release than Qwen3, published as a 27B dense model (pull `qwen3.6:27b`) and a 35B-A3B mixture-of-experts model (`qwen3.6:35b`); the 27B fits the same 24 GB VRAM tier as Qwen3 32B and is worth evaluating alongside it; [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`) is newer still and is not covered by the hardware table here. Qwen2.5-72B in Ollama\'s default Q4_K_M build is a 47 GB download, which leaves little room for context on two 24 GB cards; plan for a short context, partial CPU offload, a larger card, or cloud rental — two RTX 4090s cost about $5.22 per day in GPU amortization alone (2 × $2,860 median used listing ÷ 1,095 days over 3 years, excluding electricity and other parts), versus $0.35–0.59/hr for a 48 GB A40 on [Runpod](https://www.runpod.io/pricing) (checked 2026-11-27).**',
+      '**Qwen3 (the previous Qwen generation, still widely deployed) dense sizes are 0.6B, 1.7B, 4B, 8B, 14B, and 32B — there is no 7B model. The closest is Qwen3-8B (pull `qwen3:8b`); if you searched "Qwen3 7B", you want the 8B. Qwen3\'s largest dense model is 32B; for a 72B-class model use Qwen2.5-72B. Qwen3 8B and 14B fit consumer GPUs via Ollama or vLLM with a Docker Compose API server. Qwen3 32B (20 GB download) needs a 24 GB card such as the RTX 4090 — RTX 4090 used sold listings were $2,575–3,010 (median $2,860) against a $1,599 MSRP, per the [InsiderLLM tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (US market: eBay US sold listings, October 2026, 216 sales; checked 2026-11-27). Qwen 3.6 is a newer release than Qwen3, published as a 27B dense model (pull `qwen3.6:27b`) and a 35B-A3B mixture-of-experts model (`qwen3.6:35b`); the 27B fits the same 24 GB VRAM tier as Qwen3 32B and is worth evaluating alongside it; [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`) is newer still and is not covered by the hardware table here. Qwen2.5-72B in Ollama\'s default Q4_K_M build is a 47 GB download, which leaves little room for context on two 24 GB cards; plan for a short context, partial CPU offload, a larger card, or cloud rental — two RTX 4090s cost about $5.22 per day in GPU amortization alone (2 × $2,860 median used listing ÷ 1,095 days over 3 years, excluding electricity and other parts), versus $0.59/hr for a 48 GB A40 on [Runpod](https://www.runpod.io/pricing) (read on 23 December 2026).**',
     quickAnswerTop: {
       en: {
         question: 'How do I deploy Qwen models in production locally?',
@@ -63,7 +63,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Qwen3 14B: RTX 4060 Ti 16 GB; price not tracked here',
           'Qwen3 32B: RTX 4090 24 GB, used sold listings $2,575–3,010 (US sold listings, October 2026, InsiderLLM)',
           'Qwen 3.6 27B: newer generation, same 24 GB tier as Qwen3 32B (`qwen3.6:27b`)',
-          'Qwen2.5-72B: 2× RTX 4090 is tight; Runpod A100 80 GB $1.19–2.19/hr (2026-11-27)',
+          'Qwen2.5-72B: 2× RTX 4090 is tight; Runpod A100 80 GB $2.09–2.19/hr (read on 23 December 2026)',
           'Mini PC option: Minisforum UM890 Pro (CPU), listed at $439.90, sold out on 2026-11-27',
         ],
         updatedDate: '2026-11',
@@ -92,7 +92,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Qwen2.5-72B (47 GB default download) is tight on two RTX 4090s; alternatives are a high-RAM CPU build or cloud rental — two RTX 4090s cost about $5.22/day in GPU amortization alone (2 × $2,860 ÷ 1,095 days)',
           'A Docker Compose stack with Ollama + Open WebUI exposes an OpenAI-compatible API; add Nginx with TLS and authentication for remote access',
           'Always-on Qwen servers: Minisforum UM890 Pro (Qwen3 8B on CPU; listed at $439.90, sold out on 2026-11-27) or AOOSTAR GEM12 Pro OCuLink + RTX 4060 Ti 16 GB (GPU price not tracked here)',
-          'Cloud fallback: a Runpod A40 48 GB ($0.35–0.59/hr, 2026-11-27) is as tight for the 47 GB build as two 4090s; the A100 80 GB ($1.19–2.19/hr) leaves headroom',
+          'Cloud fallback: a Runpod A40 48 GB ($0.59/hr, read on 23 December 2026) is as tight for the 47 GB build as two 4090s; the A100 80 GB ($2.09–2.19/hr) leaves headroom',
           'This guide covers production deployment; for basic Ollama setup see the Qwen beginner guide',
         ],
       },
@@ -256,7 +256,7 @@ volumes:
           'Check your motherboard manual for how two GPUs share PCIe lanes; many consumer boards give the second long slot fewer lanes',
           'The RTX 4090 has no NVLink connector, so two RTX 4090s communicate over PCIe only; NVLink bridges exist for some earlier cards such as the RTX 3090',
           'vLLM is an alternative inference engine that uses tensor parallelism; consider it for many concurrent requests. The command below uses the [AWQ build](https://huggingface.co/Qwen/Qwen2.5-72B-Instruct-AWQ), which is under the Qwen license (not Apache-2.0). The command publishes port 8000 on localhost only; do not expose it without authentication. This guide has not tested its memory fit on two 24 GB cards; lower `--max-model-len` if you run out of memory',
-          'For occasional Qwen2.5-72B use, renting costs less upfront: Runpod lists an A100 80 GB at $1.19–2.19/hr (2026-11-27), while two used RTX 4090 cards alone are about $5,720 at the median (InsiderLLM, US sold listings, October 2026)',
+          'For occasional Qwen2.5-72B use, renting costs less upfront: Runpod lists an A100 80 GB at $2.09–2.19/hr (read on 23 December 2026), while two used RTX 4090 cards alone are about $5,720 at the median (InsiderLLM, US sold listings, October 2026)',
         ],
         codeBlock: `# vLLM multi-GPU alternative (better for high-traffic 72B)
 docker run --gpus all \\
@@ -298,7 +298,7 @@ docker run --gpus all \\
         id: 'cost-comparison',
         title: 'Cost Comparison: Self-Hosted vs Alibaba Cloud vs Runpod',
         content:
-          '**Self-hosting tends to pay off only under sustained load; for occasional use, renting a cloud GPU usually costs less than buying.** The table below amortizes the GPU price alone over 3 years (illustrative; electricity and other parts are not tracked). At the median used RTX 4090 sale price of $2,860 that is $2.61 per day ($2,860 ÷ 1,095 days), equal to about 4.4 to 7.5 hours per day of a Runpod A40 rental at $0.59 or $0.35/hr ([Runpod pricing](https://www.runpod.io/pricing), secure and community cloud, checked 2026-11-27).',
+          '**Self-hosting tends to pay off only under sustained load; for occasional use, renting a cloud GPU usually costs less than buying.** The table below amortizes the GPU price alone over 3 years (illustrative; electricity and other parts are not tracked). At the median used RTX 4090 sale price of $2,860 that is $2.61 per day ($2,860 ÷ 1,095 days), equal to about 4.4 hours per day of a Runpod A40 rental at $0.59/hr ([Runpod pricing](https://www.runpod.io/pricing), Secure Cloud, read on 23 December 2026).',
         columns: ['Option', 'Qwen3 8B cost/day', 'Qwen2.5-72B cost/day', 'Upfront cost', 'Best for'],
         rows: [
           {
@@ -323,9 +323,9 @@ docker run --gpus all \\
             '4': '72B always-on with other workstation use',
           },
           {
-            '0': 'Runpod A40 48 GB ($0.35–0.59/hr)',
-            '1': '$0.35–0.59 (1 hr)',
-            '2': '$0.35–0.59 (1 hr)',
+            '0': 'Runpod A40 48 GB ($0.59/hr)',
+            '1': '$0.59 (1 hr)',
+            '2': '$0.59 (1 hr)',
             '3': '$0 upfront, pay per hour',
             '4': 'Burst use, testing; tight for 72B Q4_K_M',
           },
@@ -349,7 +349,7 @@ docker run --gpus all \\
             url: 'https://www.runpod.io',
             productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
-            priceRange: 'A40 from $0.35/hr (2026-11-27)',
+            priceRange: 'A40 from $0.59/hr (read on 23 December 2026)',
             label: 'Start on Runpod →',
           },
           {
@@ -402,7 +402,7 @@ docker run --gpus all \\
             'You already have a desktop GPU with 12+ GB VRAM sitting idle',
           ],
           cloudIf: [
-            'Qwen2.5-72B for occasional use (< 4 hours/day) — renting (Runpod A100 80 GB, $1.19–2.19/hr) avoids a large hardware purchase',
+            'Qwen2.5-72B for occasional use (< 4 hours/day) — renting (Runpod A100 80 GB, $2.09–2.19/hr) avoids a large hardware purchase',
             'You need to test Qwen2.5-72B before committing to a hardware purchase',
             'Your usage is bursty — with hourly rental you stop paying for the GPU when you stop the instance (storage can still be billed)',
             'You are outside the US/EU and shipping costs or import duties make hardware expensive',
@@ -411,11 +411,11 @@ docker run --gpus all \\
             'Qwen3 8B daily: Minisforum UM890 Pro',
             'Qwen3 14B daily: AOOSTAR + RTX 4060 Ti (GPU price not tracked here)',
             'Qwen3 32B daily: compact ATX + used RTX 4090 (used sold listings $2,575–3,010; build total not tracked)',
-            'Qwen2.5-72B occasional: Runpod A100 80 GB ($1.19–2.19/hr)',
+            'Qwen2.5-72B occasional: Runpod A100 80 GB ($2.09–2.19/hr)',
           ],
         },
         imageCaption:
-          'Self-hosted vs cloud decision tree for Qwen: self-host when usage is sustained (a Minisforum UM890 Pro for Qwen3 8B; a used RTX 4090 for Qwen3 32B, GPU alone $2,575–3,010 in used sold listings per the InsiderLLM, US sold listings, October 2026); use cloud like a Runpod A100 80 GB ($1.19–2.19/hr, 2026-11-27) for occasional Qwen2.5-72B runs.',
+          'Self-hosted vs cloud decision tree for Qwen: self-host when usage is sustained (a Minisforum UM890 Pro for Qwen3 8B; a used RTX 4090 for Qwen3 32B, GPU alone $2,575–3,010 in used sold listings per the InsiderLLM, US sold listings, October 2026); use cloud like a Runpod A100 80 GB ($2.09–2.19/hr, read on 23 December 2026) for occasional Qwen2.5-72B runs.',
       },
       internalLinks: {
         id: 'see-also',
@@ -453,7 +453,7 @@ docker run --gpus all \\
           },
           {
             q: 'Is Alibaba Cloud cheaper than Runpod for Qwen inference?',
-            a: 'This guide has no verified Alibaba Cloud PAI price, so it makes no price comparison; check the current vendor pages. [Runpod](https://www.runpod.io/pricing) listed an A40 48 GB at $0.35/hr (community cloud) and $0.59/hr (secure cloud) when checked on 2026-11-27.',
+            a: 'This guide has no verified Alibaba Cloud PAI price, so it makes no price comparison; check the current vendor pages. [Runpod](https://www.runpod.io/pricing) lists an A40 48 GB at $0.59/hr (Secure Cloud), read on 23 December 2026, and no Community Cloud rates.',
           },
           {
             q: 'How much power does an always-on Qwen server use?',
@@ -519,7 +519,7 @@ docker run --gpus all \\
           name: 'Is Alibaba Cloud cheaper than Runpod for Qwen inference?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'This guide has no verified Alibaba Cloud PAI price, so it makes no price comparison; check the current vendor pages. [Runpod](https://www.runpod.io/pricing) listed an A40 48 GB at $0.35/hr (community cloud) and $0.59/hr (secure cloud) when checked on 2026-11-27.',
+            text: 'This guide has no verified Alibaba Cloud PAI price, so it makes no price comparison; check the current vendor pages. [Runpod](https://www.runpod.io/pricing) lists an A40 48 GB at $0.59/hr (Secure Cloud), read on 23 December 2026, and no Community Cloud rates.',
           },
         },
         {
@@ -549,7 +549,7 @@ docker run --gpus all \\
       url: 'https://www.promptquorum.com/power-local-llm/qwen-local-deployment-complete-guide-2026',
       inLanguage: 'en',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -591,7 +591,7 @@ docker run --gpus all \\
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-22',
     theme: 'Overview & Reference',
     title: 'Qwen3 Lokales Deployment: Vollständiger Produktionsleitfaden (2026)',
@@ -630,7 +630,7 @@ docker run --gpus all \\
     audience:
       'Entwickler und Self-Hoster, die Qwen-Modelle produktiv betreiben möchten — mit persistentem API-Server, Multi-GPU-Build oder Always-On-Miniserver.',
     leadAnswerBlock:
-      '**Die Dense-Größen von Qwen3 (Vorgängergeneration, weiterhin stark verbreitet) sind 0,6B, 1,7B, 4B, 8B, 14B und 32B — es gibt kein 7B-Modell. Am nächsten kommt Qwen3-8B (Pull `qwen3:8b`); wer nach "Qwen3 7B" gesucht hat, meint das 8B. Das größte Qwen3-Dense-Modell ist 32B; für ein Modell der 72B-Klasse nutzen Sie Qwen2.5-72B. Qwen3 8B und 14B passen auf Consumer-GPUs und lassen sich via Ollama oder vLLM in einem Docker-Compose-API-Server betreiben. Qwen3 32B (20 GB Download) braucht eine 24-GB-Karte wie die RTX 4090. Gebrauchte RTX 4090 wurden laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (US-Markt: verkaufte eBay-US-Angebote, Oktober 2026, 216 Verkäufe; geprüft am 2026-11-27) für 2.575–3.010 US-Dollar verkauft (Median 2.860 US-Dollar), bei einer UVP von 1.599 US-Dollar (US-Preise in USD). Qwen 3.6 ist neuer als Qwen3 und erhältlich als dichtes 27B-Modell (`qwen3.6:27b`) und als Mixture-of-Experts-Modell 35B-A3B (`qwen3.6:35b`); das 27B passt in dieselbe 24-GB-VRAM-Stufe wie Qwen3 32B und ist einen Vergleich wert; noch neuer ist [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`), das die Hardware-Tabelle hier nicht abdeckt. Qwen2.5-72B ist im Ollama-Standard-Build (Q4_K_M) 47 GB groß und lässt auf zwei 24-GB-Karten wenig Platz für Kontext; planen Sie kurzen Kontext, teilweises CPU-Offloading, eine größere Karte oder Cloud-Miete ein — zwei RTX 4090 kosten allein an GPU-Abschreibung rund 5,22 US-Dollar pro Tag (2 × 2.860 US-Dollar Median-Gebrauchtpreis ÷ 1.095 Tage bei 3 Jahren, ohne Strom und übrige Teile), bei [Runpod](https://www.runpod.io/pricing) kostet eine A40 mit 48 GB 0,35–0,59 US-Dollar/Stunde (geprüft am 2026-11-27).**',
+      '**Die Dense-Größen von Qwen3 (Vorgängergeneration, weiterhin stark verbreitet) sind 0,6B, 1,7B, 4B, 8B, 14B und 32B — es gibt kein 7B-Modell. Am nächsten kommt Qwen3-8B (Pull `qwen3:8b`); wer nach "Qwen3 7B" gesucht hat, meint das 8B. Das größte Qwen3-Dense-Modell ist 32B; für ein Modell der 72B-Klasse nutzen Sie Qwen2.5-72B. Qwen3 8B und 14B passen auf Consumer-GPUs und lassen sich via Ollama oder vLLM in einem Docker-Compose-API-Server betreiben. Qwen3 32B (20 GB Download) braucht eine 24-GB-Karte wie die RTX 4090. Gebrauchte RTX 4090 wurden laut [InsiderLLM-Tracker](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (US-Markt: verkaufte eBay-US-Angebote, Oktober 2026, 216 Verkäufe; geprüft am 2026-11-27) für 2.575–3.010 US-Dollar verkauft (Median 2.860 US-Dollar), bei einer UVP von 1.599 US-Dollar (US-Preise in USD). Qwen 3.6 ist neuer als Qwen3 und erhältlich als dichtes 27B-Modell (`qwen3.6:27b`) und als Mixture-of-Experts-Modell 35B-A3B (`qwen3.6:35b`); das 27B passt in dieselbe 24-GB-VRAM-Stufe wie Qwen3 32B und ist einen Vergleich wert; noch neuer ist [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`), das die Hardware-Tabelle hier nicht abdeckt. Qwen2.5-72B ist im Ollama-Standard-Build (Q4_K_M) 47 GB groß und lässt auf zwei 24-GB-Karten wenig Platz für Kontext; planen Sie kurzen Kontext, teilweises CPU-Offloading, eine größere Karte oder Cloud-Miete ein — zwei RTX 4090 kosten allein an GPU-Abschreibung rund 5,22 US-Dollar pro Tag (2 × 2.860 US-Dollar Median-Gebrauchtpreis ÷ 1.095 Tage bei 3 Jahren, ohne Strom und übrige Teile), bei [Runpod](https://www.runpod.io/pricing) kostet eine A40 mit 48 GB 0,59 US-Dollar/Stunde (gelesen am 23. Dezember 2026).**',
     quickAnswerTop: {
       de: {
         question: 'Wie setze ich Qwen-Modelle lokal produktiv ein?',
@@ -640,7 +640,7 @@ docker run --gpus all \\
           'Qwen3 8B: RTX 3060 12 GB (rund 6 GB VRAM nötig); Gebrauchtpreis hier nicht erfasst',
           'Qwen3 14B: RTX 4060 Ti 16 GB; Preis hier nicht erfasst',
           'Qwen3 32B: RTX 4090 24 GB, gebraucht verkauft 2.575–3.010 US-Dollar (InsiderLLM, in den USA verkauft, Oktober 2026) (Vorgängergeneration; neuer: Qwen 3.6 27B, `qwen3.6:27b`, gleiche 24-GB-Stufe)',
-          'Qwen2.5-72B: 2× RTX 4090 knapp; Runpod A100 80 GB 1,19–2,19 US-Dollar/h (2026-11-27)',
+          'Qwen2.5-72B: 2× RTX 4090 knapp; Runpod A100 80 GB 2,09–2,19 US-Dollar/h (gelesen am 23. Dezember 2026)',
           'Mini-PC-Option: Minisforum UM890 Pro (CPU), 439,90 US-Dollar, am 2026-11-27 ausverkauft',
         ],
         updatedDate: '2026-11',
@@ -657,7 +657,7 @@ docker run --gpus all \\
           'Qwen2.5-72B (47 GB Standard-Download) ist auf zwei RTX 4090 knapp; Alternativen sind ein CPU-Build mit viel RAM oder Cloud-Miete',
           'Docker-Compose-Stack mit Ollama + Open WebUI; für den Fernzugriff Nginx mit TLS und Authentifizierung ergänzen',
           'Always-On-Server: Minisforum UM890 Pro (Qwen3 8B auf CPU; 439,90 US-Dollar, am 2026-11-27 ausverkauft) oder AOOSTAR GEM12+ Pro mit OCuLink + RTX 4060 Ti 16 GB (GPU-Preis hier nicht erfasst)',
-          'Cloud-Fallback: Eine Runpod A40 48 GB (0,35–0,59 US-Dollar/h, 2026-11-27) ist für den 47-GB-Build so knapp wie zwei 4090; die A100 80 GB (1,19–2,19 US-Dollar/h) bietet Reserve',
+          'Cloud-Fallback: Eine Runpod A40 48 GB (0,59 US-Dollar/h, gelesen am 23. Dezember 2026) ist für den 47-GB-Build so knapp wie zwei 4090; die A100 80 GB (2,09–2,19 US-Dollar/h) bietet Reserve',
         ],
       },
       snippets: {
@@ -733,7 +733,7 @@ docker run --gpus all \\
           },
           {
             q: 'Ist Alibaba Cloud günstiger als Runpod für Qwen-Inferenz?',
-            a: 'Für Alibaba Cloud PAI liegt diesem Leitfaden kein verifizierter Preis vor, daher gibt es keinen Preisvergleich; prüfen Sie die aktuellen Anbieterseiten. [Runpod](https://www.runpod.io/pricing) listete bei der Prüfung am 2026-11-27 eine A40 mit 48 GB zu 0,35 US-Dollar/h (Community Cloud) und 0,59 US-Dollar/h (Secure Cloud).',
+            a: 'Für Alibaba Cloud PAI liegt diesem Leitfaden kein verifizierter Preis vor, daher gibt es keinen Preisvergleich; prüfen Sie die aktuellen Anbieterseiten. [Runpod](https://www.runpod.io/pricing) listet laut Preisseite, gelesen am 23. Dezember 2026, eine A40 mit 48 GB zu 0,59 US-Dollar/h (Secure Cloud) und keine Community-Cloud-Preise.',
           },
           {
             q: 'Wie viel Strom verbraucht ein Always-On-Qwen-Server?',
@@ -766,7 +766,7 @@ docker run --gpus all \\
       url: 'https://www.promptquorum.com/de/power-local-llm/qwen-local-deployment-complete-guide-2026',
       inLanguage: 'de',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -783,7 +783,7 @@ docker run --gpus all \\
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-22',
     theme: 'Overview & Reference',
     title: 'Déploiement Local de Qwen3 : Guide Complet de Production (2026)',
@@ -822,7 +822,7 @@ docker run --gpus all \\
     audience:
       'Développeurs et auto-hébergeurs déployant des modèles Qwen en production — serveurs API persistants, builds multi-GPU ou mini-serveurs toujours actifs.',
     leadAnswerBlock:
-      '**Les tailles denses de Qwen3 (génération précédente, encore très déployée) sont 0,6B, 1,7B, 4B, 8B, 14B et 32B — il n\'existe pas de modèle 7B. Le plus proche est Qwen3-8B (pull `qwen3:8b`) ; si vous avez cherché « Qwen3 7B », c\'est le 8B qu\'il vous faut. Le plus grand modèle dense de Qwen3 est le 32B ; pour un modèle de classe 72B, utilisez Qwen2.5-72B. Qwen3 8B et 14B tiennent sur des GPU grand public et peuvent être servis via Ollama ou vLLM avec un serveur API Docker Compose. Qwen3 32B (téléchargement de 20 Go) demande une carte de 24 Go comme la RTX 4090. Les RTX 4090 d\'occasion se sont vendues entre 2 575 et 3 010 $ (médiane 2 860 $) pour un prix public de 1 599 $, selon le [suivi InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (marché américain : annonces eBay US vendues, octobre 2026, 216 ventes ; vérifié le 2026-11-27 ; prix en USD). Qwen 3.6 est plus récent que Qwen3 ; il est disponible en modèle dense 27B (`qwen3.6:27b`) et en modèle à mélange d\'experts 35B-A3B (`qwen3.6:35b`) ; le 27B tient dans le même palier de 24 Go de VRAM que Qwen3 32B et mérite d\'être comparé ; [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`), plus récent encore, n\'est pas couvert par le tableau matériel. Le build par défaut (Q4_K_M) de Qwen2.5-72B dans Ollama pèse 47 Go et laisse peu de place au contexte sur deux cartes de 24 Go ; prévoyez un contexte court, un déport partiel sur CPU, une carte plus grande ou la location cloud — deux RTX 4090 coûtent environ 5,22 $ par jour en amortissement du seul GPU (2 × 2 860 $ de médiane d\'occasion ÷ 1 095 jours sur 3 ans, hors électricité et autres composants), contre 0,35–0,59 $/heure pour une A40 48 Go chez [Runpod](https://www.runpod.io/pricing) (vérifié le 2026-11-27).**',
+      '**Les tailles denses de Qwen3 (génération précédente, encore très déployée) sont 0,6B, 1,7B, 4B, 8B, 14B et 32B — il n\'existe pas de modèle 7B. Le plus proche est Qwen3-8B (pull `qwen3:8b`) ; si vous avez cherché « Qwen3 7B », c\'est le 8B qu\'il vous faut. Le plus grand modèle dense de Qwen3 est le 32B ; pour un modèle de classe 72B, utilisez Qwen2.5-72B. Qwen3 8B et 14B tiennent sur des GPU grand public et peuvent être servis via Ollama ou vLLM avec un serveur API Docker Compose. Qwen3 32B (téléchargement de 20 Go) demande une carte de 24 Go comme la RTX 4090. Les RTX 4090 d\'occasion se sont vendues entre 2 575 et 3 010 $ (médiane 2 860 $) pour un prix public de 1 599 $, selon le [suivi InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (marché américain : annonces eBay US vendues, octobre 2026, 216 ventes ; vérifié le 2026-11-27 ; prix en USD). Qwen 3.6 est plus récent que Qwen3 ; il est disponible en modèle dense 27B (`qwen3.6:27b`) et en modèle à mélange d\'experts 35B-A3B (`qwen3.6:35b`) ; le 27B tient dans le même palier de 24 Go de VRAM que Qwen3 32B et mérite d\'être comparé ; [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`), plus récent encore, n\'est pas couvert par le tableau matériel. Le build par défaut (Q4_K_M) de Qwen2.5-72B dans Ollama pèse 47 Go et laisse peu de place au contexte sur deux cartes de 24 Go ; prévoyez un contexte court, un déport partiel sur CPU, une carte plus grande ou la location cloud — deux RTX 4090 coûtent environ 5,22 $ par jour en amortissement du seul GPU (2 × 2 860 $ de médiane d\'occasion ÷ 1 095 jours sur 3 ans, hors électricité et autres composants), contre 0,59 $/heure pour une A40 48 Go chez [Runpod](https://www.runpod.io/pricing) (lu le 23 décembre 2026).**',
     quickAnswerTop: {
       fr: {
         question: 'Comment déployer des modèles Qwen en production localement ?',
@@ -832,7 +832,7 @@ docker run --gpus all \\
           'Qwen3 8B : RTX 3060 12 Go (environ 6 Go de VRAM requis) ; prix d\'occasion non suivi ici',
           'Qwen3 14B : RTX 4060 Ti 16 Go ; prix non suivi ici',
           'Qwen3 32B : RTX 4090 24 Go, occasion vendue 2 575–3 010 $ (InsiderLLM, ventes aux États-Unis, octobre 2026) (génération précédente ; plus récent : Qwen 3.6 27B, `qwen3.6:27b`, même palier de 24 Go)',
-          'Qwen2.5-72B : 2× RTX 4090 juste ; Runpod A100 80 Go 1,19–2,19 $/h (2026-11-27)',
+          'Qwen2.5-72B : 2× RTX 4090 juste ; Runpod A100 80 Go 2,09–2,19 $/h (lu le 23 décembre 2026)',
           'Mini PC : Minisforum UM890 Pro (CPU), affiché 439,90 $, épuisé le 2026-11-27',
         ],
         updatedDate: '2026-11',
@@ -849,7 +849,7 @@ docker run --gpus all \\
           'Qwen2.5-72B (47 Go par défaut) est à l\'étroit sur deux RTX 4090 ; sinon, build CPU avec beaucoup de RAM ou location cloud',
           'Un stack Docker Compose avec Ollama + Open WebUI ; ajoutez Nginx avec TLS et authentification pour l\'accès distant',
           'Serveur toujours actif : Minisforum UM890 Pro (439,90 $, épuisé le 2026-11-27) ou AOOSTAR GEM12+ Pro OCuLink + RTX 4060 Ti (prix du GPU non suivi ici)',
-          'Cloud de secours : une A40 48 Go Runpod (0,35–0,59 $/h, 2026-11-27) est aussi juste que deux 4090 pour le build de 47 Go ; l\'A100 80 Go (1,19–2,19 $/h) offre de la marge',
+          'Cloud de secours : une A40 48 Go Runpod (0,59 $/h, lu le 23 décembre 2026) est aussi juste que deux 4090 pour le build de 47 Go ; l\'A100 80 Go (2,09–2,19 $/h) offre de la marge',
         ],
       },
       snippets: {
@@ -887,7 +887,7 @@ docker run --gpus all \\
           },
           {
             q: 'Alibaba Cloud est-il moins cher que Runpod pour l\'inférence Qwen ?',
-            a: 'Ce guide ne dispose d\'aucun prix vérifié pour Alibaba Cloud PAI et ne fait donc pas de comparaison ; consultez les pages tarifaires actuelles. Lors de la vérification du 2026-11-27, [Runpod](https://www.runpod.io/pricing) affichait une A40 48 Go à 0,35 $/h (Community Cloud) et 0,59 $/h (Secure Cloud).',
+            a: 'Ce guide ne dispose d\'aucun prix vérifié pour Alibaba Cloud PAI et ne fait donc pas de comparaison ; consultez les pages tarifaires actuelles. [Runpod](https://www.runpod.io/pricing) affiche, sur sa page tarifaire lue le 23 décembre 2026, une A40 48 Go à 0,59 $/h (Secure Cloud) et aucun tarif Community Cloud.',
           },
           {
             q: 'Quelle consommation électrique pour un serveur Qwen toujours actif ?',
@@ -928,7 +928,7 @@ docker run --gpus all \\
       url: 'https://www.promptquorum.com/fr/power-local-llm/qwen-local-deployment-complete-guide-2026',
       inLanguage: 'fr',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -945,7 +945,7 @@ docker run --gpus all \\
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-22',
     theme: 'Overview & Reference',
     title: 'Qwen3ローカルデプロイ完全ガイド（2026）：本番運用',
@@ -984,7 +984,7 @@ docker run --gpus all \\
     audience:
       'Qwenモデルを本番環境でデプロイする開発者・セルフホスター。永続的なAPIサーバー、マルチGPUビルド、常時稼働ミニPCサーバーを構築する方。',
     leadAnswerBlock:
-      '**Qwen3（前世代で今も広く使われている）のdenseモデルは0.6B・1.7B・4B・8B・14B・32Bで、7Bモデルは存在しません。最も近いのはQwen3-8B（`qwen3:8b`をpull）で、「Qwen3 7B」を探していた場合はこの8Bが該当します。Qwen3の最大denseモデルは32Bで、72Bクラスが必要な場合はQwen2.5-72Bを使用します。Qwen3 8Bと14BはコンシューマーGPUに収まり、OllamaまたはvLLMを使ったDocker Compose APIサーバーで利用できます。Qwen3 32B（ダウンロード20GB）にはRTX 4090のような24GBカードが必要です。中古のRTX 4090の販売実績は、[InsiderLLMトラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（米国市場：eBay USの成約データ、2026年10月、216件、2026-11-27確認）によると$2,575〜3,010（中央値$2,860）で、メーカー希望価格は$1,599でした（米国価格・USD表記で、日本の価格は異なる場合があります）。Qwen 3.6はQwen3より新しいリリースで、27Bのdenseモデル（`qwen3.6:27b`）と35B-A3BのMoEモデル（`qwen3.6:35b`）として提供されています。27BはQwen3 32Bと同じ24GB VRAM階層に収まり、比較する価値があります。さらに新しい[Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)（`qwen3.8:27b`）は、本ガイドのハードウェア表の対象外です。Qwen2.5-72BはOllama標準のQ4_K_M版が47GBあり、24GBカード2枚ではコンテキスト用の余裕がほとんどありません。短いコンテキスト、一部のCPUオフロード、より大きいカード、またはクラウド利用を想定してください。RTX 4090を2枚使う場合、GPUの償却だけで1日あたり約$5.22です（中古中央値$2,860 × 2 ÷ 1,095日、3年換算、電気代とその他の部品は除く）。[Runpod](https://www.runpod.io/pricing)の48GB A40は1時間あたり$0.35〜0.59です（2026-11-27確認、米ドル表記）。**',
+      '**Qwen3（前世代で今も広く使われている）のdenseモデルは0.6B・1.7B・4B・8B・14B・32Bで、7Bモデルは存在しません。最も近いのはQwen3-8B（`qwen3:8b`をpull）で、「Qwen3 7B」を探していた場合はこの8Bが該当します。Qwen3の最大denseモデルは32Bで、72Bクラスが必要な場合はQwen2.5-72Bを使用します。Qwen3 8Bと14BはコンシューマーGPUに収まり、OllamaまたはvLLMを使ったDocker Compose APIサーバーで利用できます。Qwen3 32B（ダウンロード20GB）にはRTX 4090のような24GBカードが必要です。中古のRTX 4090の販売実績は、[InsiderLLMトラッカー](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（米国市場：eBay USの成約データ、2026年10月、216件、2026-11-27確認）によると$2,575〜3,010（中央値$2,860）で、メーカー希望価格は$1,599でした（米国価格・USD表記で、日本の価格は異なる場合があります）。Qwen 3.6はQwen3より新しいリリースで、27Bのdenseモデル（`qwen3.6:27b`）と35B-A3BのMoEモデル（`qwen3.6:35b`）として提供されています。27BはQwen3 32Bと同じ24GB VRAM階層に収まり、比較する価値があります。さらに新しい[Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)（`qwen3.8:27b`）は、本ガイドのハードウェア表の対象外です。Qwen2.5-72BはOllama標準のQ4_K_M版が47GBあり、24GBカード2枚ではコンテキスト用の余裕がほとんどありません。短いコンテキスト、一部のCPUオフロード、より大きいカード、またはクラウド利用を想定してください。RTX 4090を2枚使う場合、GPUの償却だけで1日あたり約$5.22です（中古中央値$2,860 × 2 ÷ 1,095日、3年換算、電気代とその他の部品は除く）。[Runpod](https://www.runpod.io/pricing)の48GB A40は1時間あたり$0.59です（2026年12月23日に読み取った、米ドル表記）。**',
     quickAnswerTop: {
       ja: {
         question: 'Qwenモデルをローカルで本番運用するには？',
@@ -994,7 +994,7 @@ docker run --gpus all \\
           'Qwen3 8B：RTX 3060 12GB（VRAM約6GB必要）、中古価格はここでは未追跡',
           'Qwen3 14B：RTX 4060 Ti 16GB、価格はここでは未追跡',
           'Qwen3 32B：RTX 4090 24GB、中古販売実績$2,575〜3,010（InsiderLLM、米国の成約価格、2026年10月）（前世代。より新しいQwen 3.6 27B（`qwen3.6:27b`）も同じ24GB階層）',
-          'Qwen2.5-72B：RTX 4090×2は余裕なし。Runpod A100 80GBは$1.19〜2.19/時（2026-11-27）',
+          'Qwen2.5-72B：RTX 4090×2は余裕なし。Runpod A100 80GBは$2.09〜2.19/時（2026年12月23日に読み取った）',
           'ミニPC案：Minisforum UM890 Pro（CPU）、表示価格$439.90、2026-11-27時点で在庫切れ',
         ],
         updatedDate: '2026-11',
@@ -1011,7 +1011,7 @@ docker run --gpus all \\
           'Qwen2.5-72B（標準版47GB）はRTX 4090×2でも余裕がありません。代替は大容量RAMのCPUビルドかクラウド',
           'Docker ComposeスタックはOllama + Open WebUI。リモートアクセスにはTLSと認証付きのNginxを追加',
           '常時稼働サーバー：Minisforum UM890 Pro（$439.90、2026-11-27時点で在庫切れ）またはAOOSTAR GEM12+ Pro OCuLink + RTX 4060 Ti（GPU価格はここでは未追跡）',
-          'クラウド代替：Runpod A40 48GB（$0.35〜0.59/時、2026-11-27）は47GB版には4090×2と同じく余裕なし。A100 80GB（$1.19〜2.19/時）なら余裕あり',
+          'クラウド代替：Runpod A40 48GB（$0.59/時、2026年12月23日に読み取った）は47GB版には4090×2と同じく余裕なし。A100 80GB（$2.09〜2.19/時）なら余裕あり',
         ],
       },
       snippets: {
@@ -1049,7 +1049,7 @@ docker run --gpus all \\
           },
           {
             q: 'Alibaba CloudとRunpodはどちらが安い？',
-            a: '本ガイドにはAlibaba Cloud PAIの確認済み価格がないため、価格比較はしません。各社の最新の料金ページを確認してください。2026-11-27の確認時点で、[Runpod](https://www.runpod.io/pricing)の48GB A40はコミュニティクラウドが$0.35/時、セキュアクラウドが$0.59/時でした。',
+            a: '本ガイドにはAlibaba Cloud PAIの確認済み価格がないため、価格比較はしません。各社の最新の料金ページを確認してください。2026年12月23日に読み取った[Runpod](https://www.runpod.io/pricing)の料金ページでは、48GB A40はセキュアクラウドが$0.59/時で、コミュニティクラウドの料金は掲載されていません。',
           },
           {
             q: '常時稼働Qwenサーバーの消費電力は？',
@@ -1095,7 +1095,7 @@ docker run --gpus all \\
       url: 'https://www.promptquorum.com/ja/power-local-llm/qwen-local-deployment-complete-guide-2026',
       inLanguage: 'ja',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -1112,7 +1112,7 @@ docker run --gpus all \\
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-22',
     theme: 'Overview & Reference',
     title: 'Qwen3本地部署完整指南（2026）：生产环境',
@@ -1151,7 +1151,7 @@ docker run --gpus all \\
     audience:
       '在生产环境中部署Qwen模型的开发者和自托管用户——包括持久API服务器、多GPU构建或全天候运行的迷你PC服务器。',
     leadAnswerBlock:
-      '**Qwen3（上一代，仍被广泛部署）的dense系列为0.6B、1.7B、4B、8B、14B和32B——没有7B型号。最接近的是Qwen3-8B（拉取`qwen3:8b`）；如果你搜索的是"Qwen3 7B"，你要的其实是8B。Qwen3最大的dense型号是32B；如需72B级别的模型，请使用Qwen2.5-72B。Qwen3 8B和14B能放进消费级GPU，可通过Ollama或vLLM搭配Docker Compose API服务器使用。Qwen3 32B（下载 20 GB）需要 RTX 4090 这类 24GB 显卡。据 [InsiderLLM 追踪器](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（美国市场：eBay US 已成交数据，2026年10月，216笔，核对于 2026-11-27），二手 RTX 4090 的成交价为 $2,575–3,010（中位数 $2,860），官方建议零售价为 $1,599（美国价格，USD 计价）。Qwen 3.6是比Qwen3更新的版本，提供27B dense模型（`qwen3.6:27b`）和35B-A3B混合专家模型（`qwen3.6:35b`）；27B与Qwen3 32B处于同一24GB显存档位，值得一并评估；更新的 [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)（`qwen3.8:27b`）不在本指南硬件表范围内。Qwen2.5-72B 在 Ollama 中的默认 Q4_K_M 版本为 47 GB，在两张 24GB 显卡上几乎没有上下文余量，需要缩短上下文、部分卸载到 CPU、换更大显卡或租用云端——两张 RTX 4090 仅 GPU 摊销每天约 $5.22（二手中位数 $2,860 × 2 ÷ 1,095 天，按 3 年计，不含电费和其他部件），[Runpod](https://www.runpod.io/pricing) 的 A40 48GB 为每小时 $0.35–0.59（核对于 2026-11-27）。**',
+      '**Qwen3（上一代，仍被广泛部署）的dense系列为0.6B、1.7B、4B、8B、14B和32B——没有7B型号。最接近的是Qwen3-8B（拉取`qwen3:8b`）；如果你搜索的是"Qwen3 7B"，你要的其实是8B。Qwen3最大的dense型号是32B；如需72B级别的模型，请使用Qwen2.5-72B。Qwen3 8B和14B能放进消费级GPU，可通过Ollama或vLLM搭配Docker Compose API服务器使用。Qwen3 32B（下载 20 GB）需要 RTX 4090 这类 24GB 显卡。据 [InsiderLLM 追踪器](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)（美国市场：eBay US 已成交数据，2026年10月，216笔，核对于 2026-11-27），二手 RTX 4090 的成交价为 $2,575–3,010（中位数 $2,860），官方建议零售价为 $1,599（美国价格，USD 计价）。Qwen 3.6是比Qwen3更新的版本，提供27B dense模型（`qwen3.6:27b`）和35B-A3B混合专家模型（`qwen3.6:35b`）；27B与Qwen3 32B处于同一24GB显存档位，值得一并评估；更新的 [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)（`qwen3.8:27b`）不在本指南硬件表范围内。Qwen2.5-72B 在 Ollama 中的默认 Q4_K_M 版本为 47 GB，在两张 24GB 显卡上几乎没有上下文余量，需要缩短上下文、部分卸载到 CPU、换更大显卡或租用云端——两张 RTX 4090 仅 GPU 摊销每天约 $5.22（二手中位数 $2,860 × 2 ÷ 1,095 天，按 3 年计，不含电费和其他部件），[Runpod](https://www.runpod.io/pricing) 的 A40 48GB 为每小时 $0.59（读取于 2026 年 12 月 23 日）。**',
     quickAnswerTop: {
       zh: {
         question: '如何在本地生产环境中部署Qwen模型？',
@@ -1161,7 +1161,7 @@ docker run --gpus all \\
           'Qwen3 8B：RTX 3060 12GB（约需6GB显存），二手价格此处未跟踪',
           'Qwen3 14B：RTX 4060 Ti 16GB，价格此处未跟踪',
           'Qwen3 32B：RTX 4090 24GB，二手成交价 $2,575–3,010（InsiderLLM，美国成交价，2026年10月）（上一代；更新的Qwen 3.6 27B（`qwen3.6:27b`）同属24GB档位）',
-          'Qwen2.5-72B：双RTX 4090很紧张；Runpod A100 80GB 每小时 $1.19–2.19（2026-11-27）',
+          'Qwen2.5-72B：双RTX 4090很紧张；Runpod A100 80GB 每小时 $2.09–2.19（读取于 2026 年 12 月 23 日）',
           '迷你PC方案：Minisforum UM890 Pro（CPU），标价 $439.90，2026-11-27 时缺货',
         ],
         updatedDate: '2026-11',
@@ -1178,7 +1178,7 @@ docker run --gpus all \\
           'Qwen2.5-72B（默认下载 47 GB）在双RTX 4090上很紧张；替代方案是大内存 CPU 主机或云端租用',
           'Docker Compose堆栈运行 Ollama + Open WebUI；远程访问请加启用 TLS 和认证的 Nginx',
           '全天候服务器：Minisforum UM890 Pro（CPU运行Qwen3 8B；$439.90，2026-11-27 时缺货）或AOOSTAR GEM12+ Pro OCuLink + RTX 4060 Ti（GPU 价格此处未跟踪）',
-          '云端备选：Runpod A40 48GB（每小时 $0.35–0.59，2026-11-27）运行 47 GB 版本同双4090一样紧张；A100 80GB（每小时 $1.19–2.19）有余量',
+          '云端备选：Runpod A40 48GB（每小时 $0.59，读取于 2026 年 12 月 23 日）运行 47 GB 版本同双4090一样紧张；A100 80GB（每小时 $2.09–2.19）有余量',
           '本指南涵盖生产环境部署；基础Ollama配置请参见Qwen入门指南',
         ],
       },
@@ -1235,7 +1235,7 @@ docker run --gpus all \\
           },
           {
             q: '阿里云和Runpod哪个更便宜？',
-            a: '本指南没有经过核实的阿里云 PAI 价格，因此不做价格比较；请查看各厂商当前价格页。2026-11-27 核对时，[Runpod](https://www.runpod.io/pricing) 的 A40 48GB 在社区云为每小时 $0.35，安全云为每小时 $0.59。',
+            a: '本指南没有经过核实的阿里云 PAI 价格，因此不做价格比较；请查看各厂商当前价格页。[Runpod](https://www.runpod.io/pricing) 定价页面（读取于 2026 年 12 月 23 日）列出 A40 48GB 在安全云为每小时 $0.59，未列出社区云价格。',
           },
           {
             q: '全天候Qwen服务器消耗多少电力？',
@@ -1285,7 +1285,7 @@ docker run --gpus all \\
       url: 'https://www.promptquorum.com/zh/power-local-llm/qwen-local-deployment-complete-guide-2026',
       inLanguage: 'zh',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -1302,7 +1302,7 @@ docker run --gpus all \\
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-22',
     theme: 'Overview & Reference',
     title: 'Despliegue Local de Qwen3: Guía Completa de Producción (2026)',
@@ -1341,7 +1341,7 @@ docker run --gpus all \\
       'AOOSTAR GEM12 Pro OCuLink',
     ],
     leadAnswerBlock:
-      '**Los tamaños densos de Qwen3 (generación anterior, aún muy desplegada) son 0,6B, 1,7B, 4B, 8B, 14B y 32B — no existe un modelo 7B. El más cercano es Qwen3-8B (haz pull de `qwen3:8b`); si buscabas "Qwen3 7B", lo que quieres es el 8B. El mayor modelo denso de Qwen3 es el 32B; para un modelo de clase 72B usa Qwen2.5-72B. Qwen3 8B y 14B caben en GPUs de consumo y se pueden servir con Ollama o vLLM y un servidor API Docker Compose. Qwen3 32B (descarga de 20 GB) necesita una tarjeta de 24 GB como la RTX 4090. Las RTX 4090 de segunda mano se vendieron entre $2.575 y $3.010 (mediana $2.860) frente a un PVP de $1.599, según el [rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (mercado de EE. UU.: ventas completadas en eBay US, octubre de 2026, 216 ventas; consultado el 2026-11-27; precios en USD; los precios en tu país pueden variar según impuestos locales). Qwen 3.6 es posterior a Qwen3 y está disponible como modelo denso de 27B (`qwen3.6:27b`) y como modelo de mezcla de expertos 35B-A3B (`qwen3.6:35b`); el 27B cabe en el mismo nivel de 24 GB de VRAM que Qwen3 32B y merece una comparación; [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`) es aún más reciente y no figura en la tabla de hardware. La versión por defecto (Q4_K_M) de Qwen2.5-72B en Ollama es una descarga de 47 GB y deja poco margen para el contexto en dos tarjetas de 24 GB; prevé un contexto corto, descarga parcial a la CPU, una tarjeta mayor o alquiler en la nube — dos RTX 4090 cuestan unos $5,22 por día solo en amortización de las GPU (2 × $2.860 de mediana de segunda mano ÷ 1.095 días en 3 años, sin electricidad ni otras piezas), frente a $0,35–0,59/hr por una A40 de 48 GB en [Runpod](https://www.runpod.io/pricing) (consultado el 2026-11-27).**',
+      '**Los tamaños densos de Qwen3 (generación anterior, aún muy desplegada) son 0,6B, 1,7B, 4B, 8B, 14B y 32B — no existe un modelo 7B. El más cercano es Qwen3-8B (haz pull de `qwen3:8b`); si buscabas "Qwen3 7B", lo que quieres es el 8B. El mayor modelo denso de Qwen3 es el 32B; para un modelo de clase 72B usa Qwen2.5-72B. Qwen3 8B y 14B caben en GPUs de consumo y se pueden servir con Ollama o vLLM y un servidor API Docker Compose. Qwen3 32B (descarga de 20 GB) necesita una tarjeta de 24 GB como la RTX 4090. Las RTX 4090 de segunda mano se vendieron entre $2.575 y $3.010 (mediana $2.860) frente a un PVP de $1.599, según el [rastreador de InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (mercado de EE. UU.: ventas completadas en eBay US, octubre de 2026, 216 ventas; consultado el 2026-11-27; precios en USD; los precios en tu país pueden variar según impuestos locales). Qwen 3.6 es posterior a Qwen3 y está disponible como modelo denso de 27B (`qwen3.6:27b`) y como modelo de mezcla de expertos 35B-A3B (`qwen3.6:35b`); el 27B cabe en el mismo nivel de 24 GB de VRAM que Qwen3 32B y merece una comparación; [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`) es aún más reciente y no figura en la tabla de hardware. La versión por defecto (Q4_K_M) de Qwen2.5-72B en Ollama es una descarga de 47 GB y deja poco margen para el contexto en dos tarjetas de 24 GB; prevé un contexto corto, descarga parcial a la CPU, una tarjeta mayor o alquiler en la nube — dos RTX 4090 cuestan unos $5,22 por día solo en amortización de las GPU (2 × $2.860 de mediana de segunda mano ÷ 1.095 días en 3 años, sin electricidad ni otras piezas), frente a $0,59/hr por una A40 de 48 GB en [Runpod](https://www.runpod.io/pricing) (leído el 23 de diciembre de 2026).**',
     quickAnswerTop: {
       es: {
         question: '¿Cómo despliego modelos Qwen en producción localmente?',
@@ -1351,7 +1351,7 @@ docker run --gpus all \\
           'Qwen3 8B: RTX 3060 12 GB (unos 6 GB de VRAM); precio de segunda mano no registrado aquí',
           'Qwen3 14B: RTX 4060 Ti 16 GB; precio no registrado aquí',
           'Qwen3 32B: RTX 4090 24 GB, segunda mano vendida $2.575–3.010 (InsiderLLM, ventas en EE. UU., octubre de 2026) (generación anterior; más reciente: Qwen 3.6 27B, `qwen3.6:27b`, mismo nivel de 24 GB)',
-          'Qwen2.5-72B: 2× RTX 4090 va justo; Runpod A100 80 GB $1,19–2,19/hr (2026-11-27)',
+          'Qwen2.5-72B: 2× RTX 4090 va justo; Runpod A100 80 GB $2,09–2,19/hr (leído el 23 de diciembre de 2026)',
           'Opción mini PC: Minisforum UM890 Pro (CPU), a $439,90, agotado el 2026-11-27',
         ],
         updatedDate: '2026-11',
@@ -1379,7 +1379,7 @@ docker run --gpus all \\
           'Qwen2.5-72B (descarga por defecto de 47 GB) va justo en dos RTX 4090; las alternativas son un build CPU con mucha RAM o la nube — dos RTX 4090 cuestan unos $5,22/día solo en amortización de las GPU (2 × $2.860 ÷ 1.095 días)',
           'Un stack Docker Compose con Ollama + Open WebUI expone una API compatible con OpenAI; para acceso remoto añade Nginx con TLS y autenticación',
           'Servidores Qwen siempre activos: Minisforum UM890 Pro (Qwen3 8B en CPU; a $439,90, agotado el 2026-11-27) o AOOSTAR GEM12 Pro OCuLink + RTX 4060 Ti 16 GB (precio de la GPU no registrado aquí)',
-          'Alternativa en la nube: una Runpod A40 48 GB ($0,35–0,59/hr, 2026-11-27) va tan justa para la versión de 47 GB como dos 4090; la A100 80 GB ($1,19–2,19/hr) deja margen',
+          'Alternativa en la nube: una Runpod A40 48 GB ($0,59/hr, leído el 23 de diciembre de 2026) va tan justa para la versión de 47 GB como dos 4090; la A100 80 GB ($2,09–2,19/hr) deja margen',
           'Esta guía cubre el despliegue en producción; para la configuración básica con Ollama consulta la guía para principiantes de Qwen',
         ],
       },
@@ -1543,7 +1543,7 @@ volumes:
           'Revisa el manual de tu placa base para ver cómo comparten líneas PCIe dos GPUs; muchas placas de consumo dan menos líneas a la segunda ranura larga',
           'La RTX 4090 no tiene conector NVLink, así que dos RTX 4090 se comunican solo por PCIe; los puentes NVLink existen para algunas tarjetas anteriores, como la RTX 3090',
           'vLLM es un motor de inferencia alternativo con paralelismo tensorial; considéralo para muchas solicitudes concurrentes. El comando de abajo usa la [versión AWQ](https://huggingface.co/Qwen/Qwen2.5-72B-Instruct-AWQ), bajo la licencia Qwen (no Apache-2.0). El comando publica el puerto 8000 solo en localhost; no lo expongas sin autenticación. Esta guía no ha probado si cabe en dos tarjetas de 24 GB; reduce `--max-model-len` si te quedas sin memoria',
-          'Para uso ocasional de Qwen2.5-72B, alquilar cuesta menos de entrada: Runpod lista una A100 80 GB a $1,19–2,19/hr (2026-11-27), mientras que solo dos RTX 4090 de segunda mano cuestan unos $5.720 con la mediana (InsiderLLM, ventas en EE. UU., octubre de 2026)',
+          'Para uso ocasional de Qwen2.5-72B, alquilar cuesta menos de entrada: Runpod lista una A100 80 GB a $2,09–2,19/hr (leído el 23 de diciembre de 2026), mientras que solo dos RTX 4090 de segunda mano cuestan unos $5.720 con la mediana (InsiderLLM, ventas en EE. UU., octubre de 2026)',
         ],
         codeBlock: `# vLLM multi-GPU alternative (better for high-traffic 72B)
 docker run --gpus all \\
@@ -1585,7 +1585,7 @@ docker run --gpus all \\
         id: 'cost-comparison',
         title: 'Comparación de costes: self-hosted vs Alibaba Cloud vs Runpod',
         content:
-          '**El self-hosting suele compensar solo con carga sostenida; para uso ocasional, alquilar una GPU en la nube normalmente cuesta menos que comprarla.** La tabla amortiza solo el precio de la GPU en 3 años (ilustrativo; la electricidad y las demás piezas no se registran). Con la mediana de venta de la RTX 4090 de segunda mano ($2.860) son $2,61 por día ($2.860 ÷ 1.095 días), equivalentes a entre 4,4 y 7,5 horas diarias de alquiler de una Runpod A40 a $0,59 o $0,35/hr ([precios de Runpod](https://www.runpod.io/pricing), nube segura y comunitaria, consultado el 2026-11-27).',
+          '**El self-hosting suele compensar solo con carga sostenida; para uso ocasional, alquilar una GPU en la nube normalmente cuesta menos que comprarla.** La tabla amortiza solo el precio de la GPU en 3 años (ilustrativo; la electricidad y las demás piezas no se registran). Con la mediana de venta de la RTX 4090 de segunda mano ($2.860) son $2,61 por día ($2.860 ÷ 1.095 días), equivalentes a unas 4,4 horas diarias de alquiler de una Runpod A40 a $0,59/hr ([precios de Runpod](https://www.runpod.io/pricing), nube segura, leído el 23 de diciembre de 2026).',
         columns: ['Opción', 'Coste Qwen3 8B/día', 'Coste Qwen2.5-72B/día', 'Coste inicial', 'Mejor para'],
         rows: [
           {
@@ -1610,9 +1610,9 @@ docker run --gpus all \\
             '4': '72B siempre activo con otro uso de workstation',
           },
           {
-            '0': 'Runpod A40 48 GB ($0,35–0,59/hr)',
-            '1': '$0,35–0,59 (1 hr)',
-            '2': '$0,35–0,59 (1 hr)',
+            '0': 'Runpod A40 48 GB ($0,59/hr)',
+            '1': '$0,59 (1 hr)',
+            '2': '$0,59 (1 hr)',
             '3': '$0 inicial, pago por hora',
             '4': 'Uso puntual, pruebas; justo para 72B Q4_K_M',
           },
@@ -1636,7 +1636,7 @@ docker run --gpus all \\
             url: 'https://www.runpod.io',
             productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
-            priceRange: 'A40 desde $0,35/hr (2026-11-27)',
+            priceRange: 'A40 desde $0,59/hr (leído el 23 de diciembre de 2026)',
             label: 'Empieza en Runpod →',
           },
           {
@@ -1689,7 +1689,7 @@ docker run --gpus all \\
             'Ya tienes una GPU de escritorio con 12+ GB de VRAM sin usar',
           ],
           cloudIf: [
-            'Qwen2.5-72B para uso ocasional (< 4 horas/día) — alquilar (Runpod A100 80 GB, $1,19–2,19/hr) evita una gran compra de hardware',
+            'Qwen2.5-72B para uso ocasional (< 4 horas/día) — alquilar (Runpod A100 80 GB, $2,09–2,19/hr) evita una gran compra de hardware',
             'Necesitas probar Qwen2.5-72B antes de comprometerte con una compra de hardware',
             'Tu uso es irregular: con alquiler por hora dejas de pagar la GPU al detener la instancia (el almacenamiento puede seguir cobrándose)',
             'Estás fuera de EE.UU./UE y los costes de envío o aranceles de importación encarecen el hardware',
@@ -1698,11 +1698,11 @@ docker run --gpus all \\
             'Qwen3 8B a diario: Minisforum UM890 Pro',
             'Qwen3 14B a diario: AOOSTAR + RTX 4060 Ti (precio de la GPU no registrado aquí)',
             'Qwen3 32B a diario: ATX compacto + RTX 4090 (segunda mano vendida $2.575–3.010; total del build no registrado)',
-            'Qwen2.5-72B ocasional: Runpod A100 80 GB ($1,19–2,19/hr)',
+            'Qwen2.5-72B ocasional: Runpod A100 80 GB ($2,09–2,19/hr)',
           ],
         },
         imageCaption:
-          'Árbol de decisión autoalojado vs nube para Qwen: autoaloja si el uso es sostenido (un Minisforum UM890 Pro para Qwen3 8B; una RTX 4090 de segunda mano para Qwen3 32B, solo la GPU a $2.575–3.010 vendida según el InsiderLLM, ventas en EE. UU., octubre de 2026); usa la nube, como una Runpod A100 80 GB ($1,19–2,19/hr, 2026-11-27), para Qwen2.5-72B ocasional.',
+          'Árbol de decisión autoalojado vs nube para Qwen: autoaloja si el uso es sostenido (un Minisforum UM890 Pro para Qwen3 8B; una RTX 4090 de segunda mano para Qwen3 32B, solo la GPU a $2.575–3.010 vendida según el InsiderLLM, ventas en EE. UU., octubre de 2026); usa la nube, como una Runpod A100 80 GB ($2,09–2,19/hr, leído el 23 de diciembre de 2026), para Qwen2.5-72B ocasional.',
       },
       internalLinks: {
         id: 'see-also',
@@ -1740,7 +1740,7 @@ docker run --gpus all \\
           },
           {
             q: '¿Es Alibaba Cloud más barato que Runpod para la inferencia de Qwen?',
-            a: 'Esta guía no tiene un precio verificado de Alibaba Cloud PAI, así que no hace comparación de precios; consulta las páginas actuales de cada proveedor. Al consultarlo el 2026-11-27, [Runpod](https://www.runpod.io/pricing) listaba una A40 48 GB a $0,35/hr (nube comunitaria) y $0,59/hr (nube segura).',
+            a: 'Esta guía no tiene un precio verificado de Alibaba Cloud PAI, así que no hace comparación de precios; consulta las páginas actuales de cada proveedor. [Runpod](https://www.runpod.io/pricing) lista, en su página de precios leída el 23 de diciembre de 2026, una A40 48 GB a $0,59/hr (nube segura) y ninguna tarifa de nube comunitaria.',
           },
           {
             q: '¿Cuánta electricidad consume un servidor Qwen siempre activo?',
@@ -1798,7 +1798,7 @@ docker run --gpus all \\
           name: '¿Es Alibaba Cloud más barato que Runpod para la inferencia de Qwen?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Esta guía no tiene un precio verificado de Alibaba Cloud PAI, así que no hace comparación de precios; consulta las páginas actuales de cada proveedor. Al consultarlo el 2026-11-27, [Runpod](https://www.runpod.io/pricing) listaba una A40 48 GB a $0,35/hr (nube comunitaria) y $0,59/hr (nube segura).',
+            text: 'Esta guía no tiene un precio verificado de Alibaba Cloud PAI, así que no hace comparación de precios; consulta las páginas actuales de cada proveedor. [Runpod](https://www.runpod.io/pricing) lista, en su página de precios leída el 23 de diciembre de 2026, una A40 48 GB a $0,59/hr (nube segura) y ninguna tarifa de nube comunitaria.',
           },
         },
         {
@@ -1828,7 +1828,7 @@ docker run --gpus all \\
       url: 'https://www.promptquorum.com/es/power-local-llm/qwen-local-deployment-complete-guide-2026',
       inLanguage: 'es',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -1871,7 +1871,7 @@ docker run --gpus all \\
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-22',
     theme: 'Overview & Reference',
     title: 'Implantação Local do Qwen3: Guia Completo de Produção (2026)',
@@ -1910,7 +1910,7 @@ docker run --gpus all \\
       'AOOSTAR GEM12 Pro OCuLink',
     ],
     leadAnswerBlock:
-      '**Os tamanhos densos do Qwen3 (geração anterior, ainda muito usada) são 0,6B, 1,7B, 4B, 8B, 14B e 32B — não existe um modelo 7B. O mais próximo é o Qwen3-8B (faça pull de `qwen3:8b`); se você buscou "Qwen3 7B", é o 8B que você quer. O maior modelo denso do Qwen3 é o 32B; para um modelo da classe 72B use o Qwen2.5-72B. Qwen3 8B e 14B cabem em GPUs de consumo e podem ser servidos via Ollama ou vLLM com um servidor API Docker Compose. O Qwen3 32B (download de 20 GB) precisa de uma placa de 24 GB como a RTX 4090. As RTX 4090 usadas foram vendidas entre US$ 2.575 e US$ 3.010 (mediana US$ 2.860) contra um preço sugerido de US$ 1.599, segundo o [rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (mercado dos EUA: vendas concluídas no eBay US, outubro de 2026, 216 vendas; verificado em 2026-11-27; os preços no Brasil podem variar bastante devido a impostos de importação). O Qwen 3.6 é posterior ao Qwen3 e está disponível como modelo denso de 27B (`qwen3.6:27b`) e como modelo de mistura de especialistas 35B-A3B (`qwen3.6:35b`); o 27B cabe na mesma faixa de 24 GB de VRAM do Qwen3 32B e vale a comparação; o [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`) é ainda mais novo e não está na tabela de hardware. A versão padrão (Q4_K_M) do Qwen2.5-72B no Ollama é um download de 47 GB e deixa pouco espaço para contexto em duas placas de 24 GB; planeje contexto curto, offload parcial para a CPU, uma placa maior ou aluguel na nuvem — duas RTX 4090 custam cerca de US$ 5,22 por dia só em amortização das GPUs (2 × US$ 2.860 de mediana de usadas ÷ 1.095 dias em 3 anos, sem eletricidade e outras peças), contra US$ 0,35–0,59/h por uma A40 de 48 GB na [Runpod](https://www.runpod.io/pricing) (verificado em 2026-11-27).**',
+      '**Os tamanhos densos do Qwen3 (geração anterior, ainda muito usada) são 0,6B, 1,7B, 4B, 8B, 14B e 32B — não existe um modelo 7B. O mais próximo é o Qwen3-8B (faça pull de `qwen3:8b`); se você buscou "Qwen3 7B", é o 8B que você quer. O maior modelo denso do Qwen3 é o 32B; para um modelo da classe 72B use o Qwen2.5-72B. Qwen3 8B e 14B cabem em GPUs de consumo e podem ser servidos via Ollama ou vLLM com um servidor API Docker Compose. O Qwen3 32B (download de 20 GB) precisa de uma placa de 24 GB como a RTX 4090. As RTX 4090 usadas foram vendidas entre US$ 2.575 e US$ 3.010 (mediana US$ 2.860) contra um preço sugerido de US$ 1.599, segundo o [rastreador da InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (mercado dos EUA: vendas concluídas no eBay US, outubro de 2026, 216 vendas; verificado em 2026-11-27; os preços no Brasil podem variar bastante devido a impostos de importação). O Qwen 3.6 é posterior ao Qwen3 e está disponível como modelo denso de 27B (`qwen3.6:27b`) e como modelo de mistura de especialistas 35B-A3B (`qwen3.6:35b`); o 27B cabe na mesma faixa de 24 GB de VRAM do Qwen3 32B e vale a comparação; o [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`) é ainda mais novo e não está na tabela de hardware. A versão padrão (Q4_K_M) do Qwen2.5-72B no Ollama é um download de 47 GB e deixa pouco espaço para contexto em duas placas de 24 GB; planeje contexto curto, offload parcial para a CPU, uma placa maior ou aluguel na nuvem — duas RTX 4090 custam cerca de US$ 5,22 por dia só em amortização das GPUs (2 × US$ 2.860 de mediana de usadas ÷ 1.095 dias em 3 anos, sem eletricidade e outras peças), contra US$ 0,59/h por uma A40 de 48 GB na [Runpod](https://www.runpod.io/pricing) (lido em 23 de dezembro de 2026).**',
     quickAnswerTop: {
       pt: {
         question: 'Como implanto modelos Qwen em produção localmente?',
@@ -1920,7 +1920,7 @@ docker run --gpus all \\
           'Qwen3 8B: RTX 3060 12 GB (cerca de 6 GB de VRAM); preço de usada não rastreado aqui',
           'Qwen3 14B: RTX 4060 Ti 16 GB; preço não rastreado aqui',
           'Qwen3 32B: RTX 4090 24 GB, usada vendida US$ 2.575–3.010 (InsiderLLM, vendas nos EUA, outubro de 2026) (geração anterior; mais recente: Qwen 3.6 27B, `qwen3.6:27b`, mesma faixa de 24 GB)',
-          'Qwen2.5-72B: 2× RTX 4090 fica apertado; Runpod A100 80 GB US$ 1,19–2,19/h (2026-11-27)',
+          'Qwen2.5-72B: 2× RTX 4090 fica apertado; Runpod A100 80 GB US$ 2,09–2,19/h (lido em 23 de dezembro de 2026)',
           'Opção mini PC: Minisforum UM890 Pro (CPU), a US$ 439,90, esgotado em 2026-11-27',
         ],
         updatedDate: '2026-11',
@@ -1948,7 +1948,7 @@ docker run --gpus all \\
           'Qwen2.5-72B (download padrão de 47 GB) fica apertado em duas RTX 4090; as alternativas são um build de CPU com muita RAM ou a nuvem — duas RTX 4090 custam cerca de US$ 5,22/dia só em amortização das GPUs (2 × US$ 2.860 ÷ 1.095 dias)',
           'Um stack Docker Compose com Ollama + Open WebUI expõe uma API compatível com OpenAI; para acesso remoto, adicione o Nginx com TLS e autenticação',
           'Servidores Qwen sempre ativos: Minisforum UM890 Pro (Qwen3 8B em CPU; a US$ 439,90, esgotado em 2026-11-27) ou AOOSTAR GEM12 Pro OCuLink + RTX 4060 Ti 16 GB (preço da GPU não rastreado aqui)',
-          'Alternativa na nuvem: uma Runpod A40 48 GB (US$ 0,35–0,59/h, 2026-11-27) fica tão apertada para a versão de 47 GB quanto duas 4090; a A100 80 GB (US$ 1,19–2,19/h) dá folga',
+          'Alternativa na nuvem: uma Runpod A40 48 GB (US$ 0,59/h, lido em 23 de dezembro de 2026) fica tão apertada para a versão de 47 GB quanto duas 4090; a A100 80 GB (US$ 2,09–2,19/h) dá folga',
           'Este guia cobre a implantação em produção; para a configuração básica com Ollama consulte o guia para iniciantes do Qwen',
         ],
       },
@@ -2112,7 +2112,7 @@ volumes:
           'Consulte o manual da placa-mãe para ver como duas GPUs dividem as linhas PCIe; muitas placas de consumo dão menos linhas ao segundo slot longo',
           'A RTX 4090 não tem conector NVLink, então duas RTX 4090 se comunicam apenas por PCIe; as pontes NVLink existem para algumas placas anteriores, como a RTX 3090',
           'O vLLM é um motor de inferência alternativo com paralelismo tensorial; considere-o para muitas requisições simultâneas. O comando abaixo usa a [versão AWQ](https://huggingface.co/Qwen/Qwen2.5-72B-Instruct-AWQ), sob a licença Qwen (não Apache-2.0). O comando publica a porta 8000 apenas no localhost; não a exponha sem autenticação. Este guia não testou se ela cabe em duas placas de 24 GB; reduza `--max-model-len` se faltar memória',
-          'Para uso ocasional do Qwen2.5-72B, alugar custa menos de entrada: a Runpod lista uma A100 80 GB a US$ 1,19–2,19/h (2026-11-27), enquanto só duas RTX 4090 usadas custam cerca de US$ 5.720 pela mediana (InsiderLLM, vendas nos EUA, outubro de 2026)',
+          'Para uso ocasional do Qwen2.5-72B, alugar custa menos de entrada: a Runpod lista uma A100 80 GB a US$ 2,09–2,19/h (lido em 23 de dezembro de 2026), enquanto só duas RTX 4090 usadas custam cerca de US$ 5.720 pela mediana (InsiderLLM, vendas nos EUA, outubro de 2026)',
         ],
         codeBlock: `# vLLM multi-GPU alternative (better for high-traffic 72B)
 docker run --gpus all \\
@@ -2154,7 +2154,7 @@ docker run --gpus all \\
         id: 'cost-comparison',
         title: 'Comparação de custos: self-hosted vs Alibaba Cloud vs Runpod',
         content:
-          '**O self-hosting costuma compensar só com carga sustentada; para uso ocasional, alugar uma GPU na nuvem geralmente custa menos do que comprar.** A tabela amortiza apenas o preço da GPU em 3 anos (ilustrativo; eletricidade e demais peças não são rastreadas). Com a mediana de venda da RTX 4090 usada (US$ 2.860) são US$ 2,61 por dia (US$ 2.860 ÷ 1.095 dias), equivalentes a entre 4,4 e 7,5 horas por dia de aluguel de uma Runpod A40 a US$ 0,59 ou US$ 0,35/h ([preços da Runpod](https://www.runpod.io/pricing), nuvem segura e comunitária, verificado em 2026-11-27).',
+          '**O self-hosting costuma compensar só com carga sustentada; para uso ocasional, alugar uma GPU na nuvem geralmente custa menos do que comprar.** A tabela amortiza apenas o preço da GPU em 3 anos (ilustrativo; eletricidade e demais peças não são rastreadas). Com a mediana de venda da RTX 4090 usada (US$ 2.860) são US$ 2,61 por dia (US$ 2.860 ÷ 1.095 dias), equivalentes a cerca de 4,4 horas por dia de aluguel de uma Runpod A40 a US$ 0,59/h ([preços da Runpod](https://www.runpod.io/pricing), nuvem segura, lido em 23 de dezembro de 2026).',
         columns: ['Opção', 'Custo Qwen3 8B/dia', 'Custo Qwen2.5-72B/dia', 'Custo inicial', 'Melhor para'],
         rows: [
           {
@@ -2179,9 +2179,9 @@ docker run --gpus all \\
             '4': '72B sempre ativo com outro uso de workstation',
           },
           {
-            '0': 'Runpod A40 48 GB (US$ 0,35–0,59/h)',
-            '1': 'US$ 0,35–0,59 (1 h)',
-            '2': 'US$ 0,35–0,59 (1 h)',
+            '0': 'Runpod A40 48 GB (US$ 0,59/h)',
+            '1': 'US$ 0,59 (1 h)',
+            '2': 'US$ 0,59 (1 h)',
             '3': 'US$ 0 inicial, pagamento por hora',
             '4': 'Uso pontual, testes; apertado para 72B Q4_K_M',
           },
@@ -2205,7 +2205,7 @@ docker run --gpus all \\
             url: 'https://www.runpod.io',
             productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
-            priceRange: 'A40 a partir de US$ 0,35/h (2026-11-27)',
+            priceRange: 'A40 a partir de US$ 0,59/h (lido em 23 de dezembro de 2026)',
             label: 'Comece na Runpod →',
           },
           {
@@ -2258,7 +2258,7 @@ docker run --gpus all \\
             'Você já tem uma GPU de desktop com 12+ GB de VRAM parada',
           ],
           cloudIf: [
-            'Qwen2.5-72B para uso ocasional (< 4 horas/dia) — alugar (Runpod A100 80 GB, US$ 1,19–2,19/h) evita uma grande compra de hardware',
+            'Qwen2.5-72B para uso ocasional (< 4 horas/dia) — alugar (Runpod A100 80 GB, US$ 2,09–2,19/h) evita uma grande compra de hardware',
             'Você precisa testar o Qwen2.5-72B antes de se comprometer com uma compra de hardware',
             'Seu uso é irregular: no aluguel por hora, você para de pagar pela GPU ao parar a instância (o armazenamento ainda pode ser cobrado)',
             'Você está fora dos EUA/UE e os custos de frete ou impostos de importação encarecem o hardware',
@@ -2267,11 +2267,11 @@ docker run --gpus all \\
             'Qwen3 8B diariamente: Minisforum UM890 Pro',
             'Qwen3 14B diariamente: AOOSTAR + RTX 4060 Ti (preço da GPU não rastreado aqui)',
             'Qwen3 32B diariamente: ATX compacto + RTX 4090 (usada vendida US$ 2.575–3.010; total do build não rastreado)',
-            'Qwen2.5-72B ocasional: Runpod A100 80 GB (US$ 1,19–2,19/h)',
+            'Qwen2.5-72B ocasional: Runpod A100 80 GB (US$ 2,09–2,19/h)',
           ],
         },
         imageCaption:
-          'Árvore de decisão auto-hospedado vs nuvem para o Qwen: auto-hospede se o uso for sustentado (um Minisforum UM890 Pro para o Qwen3 8B; uma RTX 4090 usada para o Qwen3 32B, só a GPU a US$ 2.575–3.010 vendida segundo o InsiderLLM, vendas nos EUA, outubro de 2026); use a nuvem, como uma Runpod A100 80 GB (US$ 1,19–2,19/h, 2026-11-27), para o Qwen2.5-72B ocasional.',
+          'Árvore de decisão auto-hospedado vs nuvem para o Qwen: auto-hospede se o uso for sustentado (um Minisforum UM890 Pro para o Qwen3 8B; uma RTX 4090 usada para o Qwen3 32B, só a GPU a US$ 2.575–3.010 vendida segundo o InsiderLLM, vendas nos EUA, outubro de 2026); use a nuvem, como uma Runpod A100 80 GB (US$ 2,09–2,19/h, lido em 23 de dezembro de 2026), para o Qwen2.5-72B ocasional.',
       },
       internalLinks: {
         id: 'see-also',
@@ -2309,7 +2309,7 @@ docker run --gpus all \\
           },
           {
             q: 'A Alibaba Cloud é mais barata do que a Runpod para a inferência do Qwen?',
-            a: 'Este guia não tem um preço verificado da Alibaba Cloud PAI, por isso não faz comparação de preços; consulte as páginas atuais dos provedores. Na verificação de 2026-11-27, a [Runpod](https://www.runpod.io/pricing) listava uma A40 48 GB a US$ 0,35/h (nuvem comunitária) e US$ 0,59/h (nuvem segura).',
+            a: 'Este guia não tem um preço verificado da Alibaba Cloud PAI, por isso não faz comparação de preços; consulte as páginas atuais dos provedores. A [Runpod](https://www.runpod.io/pricing) lista, em sua página de preços lida em 23 de dezembro de 2026, uma A40 48 GB a US$ 0,59/h (nuvem segura) e nenhuma tarifa de nuvem comunitária.',
           },
           {
             q: 'Quanta eletricidade consome um servidor Qwen sempre ativo?',
@@ -2367,7 +2367,7 @@ docker run --gpus all \\
           name: 'A Alibaba Cloud é mais barata do que a Runpod para a inferência do Qwen?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Este guia não tem um preço verificado da Alibaba Cloud PAI, por isso não faz comparação de preços; consulte as páginas atuais dos provedores. Na verificação de 2026-11-27, a [Runpod](https://www.runpod.io/pricing) listava uma A40 48 GB a US$ 0,35/h (nuvem comunitária) e US$ 0,59/h (nuvem segura).',
+            text: 'Este guia não tem um preço verificado da Alibaba Cloud PAI, por isso não faz comparação de preços; consulte as páginas atuais dos provedores. A [Runpod](https://www.runpod.io/pricing) lista, em sua página de preços lida em 23 de dezembro de 2026, uma A40 48 GB a US$ 0,59/h (nuvem segura) e nenhuma tarifa de nuvem comunitária.',
           },
         },
         {
@@ -2397,7 +2397,7 @@ docker run --gpus all \\
       url: 'https://www.promptquorum.com/pt/power-local-llm/qwen-local-deployment-complete-guide-2026',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -2441,7 +2441,7 @@ docker run --gpus all \\
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-22',
     theme: 'Overview & Reference',
     title: 'نشر ⁨Qwen3⁩ محليًا: الدليل الكامل للإنتاج ⁨2026⁩',
@@ -2480,7 +2480,7 @@ docker run --gpus all \\
       'AOOSTAR GEM12 Pro OCuLink',
     ],
     leadAnswerBlock:
-      '**أحجام Qwen3 الكثيفة (الجيل السابق، ولا يزال منتشرًا على نطاق واسع) هي 0.6B و1.7B و4B و8B و14B و32B — لا يوجد نموذج 7B. الأقرب هو Qwen3-8B (نفّذ `qwen3:8b` عبر pull)؛ إذا بحثت عن "Qwen3 7B" فأنت تريد نموذج 8B. أكبر نموذج كثيف في Qwen3 هو 32B؛ ولنموذج من فئة 72B استخدم Qwen2.5-72B. يتسع Qwen3 8B و14B في وحدات GPU الاستهلاكية ويمكن تقديمهما عبر Ollama أو vLLM مع خادم API بـ Docker Compose. أما Qwen3 32B (تنزيل 20 جيجابايت) فيحتاج بطاقة بسعة 24 جيجابايت مثل RTX 4090. بيعت بطاقات RTX 4090 المستعملة بين $2,575 و$3,010 (الوسيط $2,860) مقابل السعر الرسمي المقترح $1,599، وفق [متتبع InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (السوق الأمريكي: مبيعات مكتملة على eBay US، أكتوبر 2026، 216 عملية بيع؛ تم التحقق في 2026-11-27؛ الأسعار بالدولار الأمريكي وقد تختلف حسب السوق والرسوم الجمركية). Qwen 3.6 أحدث من Qwen3، ويصدر كنموذج كثيف بحجم 27B (`qwen3.6:27b`) وكنموذج مزيج خبراء 35B-A3B (`qwen3.6:35b`)؛ ويتسع نموذج 27B في فئة 24 جيجابايت من VRAM نفسها مثل Qwen3 32B ويستحق المقارنة؛ أما [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`) فأحدث منه ولا يشمله جدول الأجهزة. النسخة الافتراضية (Q4_K_M) من Qwen2.5-72B في Ollama تنزيلها 47 جيجابايت، وهي تترك هامشًا ضئيلًا للسياق على بطاقتين بسعة 24 جيجابايت؛ توقّع سياقًا قصيرًا أو تحميلًا جزئيًا على المعالج أو بطاقة أكبر أو استئجارًا سحابيًا — بطاقتا RTX 4090 تكلفان نحو $5.22 يوميًا كإهلاك للبطاقات وحدها (2 × $2,860 وسيط سعر المستعمل ÷ 1,095 يومًا على 3 سنوات، دون الكهرباء والقطع الأخرى)، مقارنةً بـ $0.35–0.59 للساعة لبطاقة A40 بسعة 48 جيجابايت على [Runpod](https://www.runpod.io/pricing) (تم التحقق في 2026-11-27).**',
+      '**أحجام Qwen3 الكثيفة (الجيل السابق، ولا يزال منتشرًا على نطاق واسع) هي 0.6B و1.7B و4B و8B و14B و32B — لا يوجد نموذج 7B. الأقرب هو Qwen3-8B (نفّذ `qwen3:8b` عبر pull)؛ إذا بحثت عن "Qwen3 7B" فأنت تريد نموذج 8B. أكبر نموذج كثيف في Qwen3 هو 32B؛ ولنموذج من فئة 72B استخدم Qwen2.5-72B. يتسع Qwen3 8B و14B في وحدات GPU الاستهلاكية ويمكن تقديمهما عبر Ollama أو vLLM مع خادم API بـ Docker Compose. أما Qwen3 32B (تنزيل 20 جيجابايت) فيحتاج بطاقة بسعة 24 جيجابايت مثل RTX 4090. بيعت بطاقات RTX 4090 المستعملة بين $2,575 و$3,010 (الوسيط $2,860) مقابل السعر الرسمي المقترح $1,599، وفق [متتبع InsiderLLM](https://insiderllm.com/guides/nvidia-gpu-prices-rising/) (السوق الأمريكي: مبيعات مكتملة على eBay US، أكتوبر 2026، 216 عملية بيع؛ تم التحقق في 2026-11-27؛ الأسعار بالدولار الأمريكي وقد تختلف حسب السوق والرسوم الجمركية). Qwen 3.6 أحدث من Qwen3، ويصدر كنموذج كثيف بحجم 27B (`qwen3.6:27b`) وكنموذج مزيج خبراء 35B-A3B (`qwen3.6:35b`)؛ ويتسع نموذج 27B في فئة 24 جيجابايت من VRAM نفسها مثل Qwen3 32B ويستحق المقارنة؛ أما [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B) (`qwen3.8:27b`) فأحدث منه ولا يشمله جدول الأجهزة. النسخة الافتراضية (Q4_K_M) من Qwen2.5-72B في Ollama تنزيلها 47 جيجابايت، وهي تترك هامشًا ضئيلًا للسياق على بطاقتين بسعة 24 جيجابايت؛ توقّع سياقًا قصيرًا أو تحميلًا جزئيًا على المعالج أو بطاقة أكبر أو استئجارًا سحابيًا — بطاقتا RTX 4090 تكلفان نحو $5.22 يوميًا كإهلاك للبطاقات وحدها (2 × $2,860 وسيط سعر المستعمل ÷ 1,095 يومًا على 3 سنوات، دون الكهرباء والقطع الأخرى)، مقارنةً بـ $0.59 للساعة لبطاقة A40 بسعة 48 جيجابايت على [Runpod](https://www.runpod.io/pricing) (قُرئ في 23 ديسمبر 2026).**',
     quickAnswerTop: {
       ar: {
         question: 'كيف أنشر نماذج Qwen في الإنتاج محليًا؟',
@@ -2490,7 +2490,7 @@ docker run --gpus all \\
           'Qwen3 8B: RTX 3060 12 جيجابايت (يحتاج نحو 6 جيجابايت VRAM)؛ سعر المستعمل غير متتبَّع هنا',
           'Qwen3 14B: RTX 4060 Ti 16 جيجابايت؛ السعر غير متتبَّع هنا',
           'Qwen3 32B: RTX 4090 24 جيجابايت، مستعملة مباعة $2,575–3,010 (InsiderLLM، مبيعات أمريكية، أكتوبر 2026) (الجيل السابق؛ الأحدث: Qwen 3.6 27B، `qwen3.6:27b`، فئة 24 جيجابايت نفسها)',
-          'Qwen2.5-72B: بطاقتا RTX 4090 بهامش ضيق؛ Runpod A100 80 جيجابايت $1.19–2.19/ساعة (2026-11-27)',
+          'Qwen2.5-72B: بطاقتا RTX 4090 بهامش ضيق؛ Runpod A100 80 جيجابايت $2.09–2.19/ساعة (قُرئ في 23 ديسمبر 2026)',
           'خيار mini PC: Minisforum UM890 Pro (معالج)، بسعر معروض $439.90 ونافد في 2026-11-27',
         ],
         updatedDate: '2026-11',
@@ -2518,7 +2518,7 @@ docker run --gpus all \\
           'Qwen2.5-72B (التنزيل الافتراضي 47 جيجابايت) هامشه ضيق على بطاقتي RTX 4090؛ والبدائل بناء على المعالج بذاكرة RAM كبيرة أو السحابة — بطاقتا RTX 4090 تكلفان نحو $5.22/يوم كإهلاك للبطاقات وحدها (2 × $2,860 ÷ 1,095 يومًا)',
           'حزمة Docker Compose مع Ollama + Open WebUI تعرض API متوافقة مع OpenAI؛ وللوصول عن بُعد أضف Nginx مع TLS ومصادقة',
           'خوادم Qwen الدائمة التشغيل: Minisforum UM890 Pro (Qwen3 8B على المعالج؛ بسعر $439.90 ونافد في 2026-11-27) أو AOOSTAR GEM12 Pro OCuLink + RTX 4060 Ti 16 جيجابايت (سعر GPU غير متتبَّع هنا)',
-          'البديل السحابي: بطاقة Runpod A40 48 جيجابايت ($0.35–0.59/ساعة، 2026-11-27) ضيقة على نسخة 47 جيجابايت مثل بطاقتي 4090؛ أما A100 80 جيجابايت ($1.19–2.19/ساعة) فتترك هامشًا',
+          'البديل السحابي: بطاقة Runpod A40 48 جيجابايت ($0.59/ساعة، قُرئ في 23 ديسمبر 2026) ضيقة على نسخة 47 جيجابايت مثل بطاقتي 4090؛ أما A100 80 جيجابايت ($2.09–2.19/ساعة) فتترك هامشًا',
           'هذا الدليل يغطي النشر في الإنتاج؛ للإعداد الأساسي مع Ollama راجع دليل Qwen للمبتدئين',
         ],
       },
@@ -2643,14 +2643,14 @@ docker exec -it ollama ollama run qwen2.5:72b`,
         id: 'cost-comparison',
         title: 'مقارنة التكاليف: self-hosted مقابل السحابة',
         content: [
-          'تُهلَك أسعار الأجهزة على 3 سنوات (افتراض)، وتكلفة الكهرباء تقديرية بافتراض استهلاك 12–45 واط وسعر $0.16 لكل كيلوواط·ساعة. أسعار Runpod من [صفحة الأسعار](https://www.runpod.io/pricing) بتاريخ 2026-11-27.',
+          'تُهلَك أسعار الأجهزة على 3 سنوات (افتراض)، وتكلفة الكهرباء تقديرية بافتراض استهلاك 12–45 واط وسعر $0.16 لكل كيلوواط·ساعة. أسعار Runpod من [صفحة الأسعار](https://www.runpod.io/pricing) قُرئت في 23 ديسمبر 2026.',
         ],
         columns: ['الخيار', 'تكلفة الجهاز', 'تكلفة الكهرباء', 'التكلفة اليومية المُهلَكة', 'أفضل لـ'],
         rows: [
           { 'الخيار': 'UM890 Pro (Qwen3 8B، معالج)', 'تكلفة الجهاز': '$439.90', 'تكلفة الكهرباء': '~$0.05–0.17/يوم', 'التكلفة اليومية المُهلَكة': '~$0.45–0.57', 'أفضل لـ': 'الاستخدام المنخفض، دائم التشغيل' },
           { 'الخيار': 'RTX 3060 (Qwen3 8B، GPU)', 'تكلفة الجهاز': 'غير متتبَّعة', 'تكلفة الكهرباء': 'غير متتبَّعة', 'التكلفة اليومية المُهلَكة': 'غير متتبَّعة', 'أفضل لـ': 'الاستخدام المتوسط، استجابة أسرع' },
           { 'الخيار': 'RTX 4090 (Qwen3 32B)', 'تكلفة الجهاز': '$2,575–3,010 (البطاقة وحدها)', 'تكلفة الكهرباء': 'غير متتبَّعة', 'التكلفة اليومية المُهلَكة': '~$2.61 (البطاقة وحدها: $2,860 ÷ 1,095 يومًا)', 'أفضل لـ': 'الاستخدام الكثيف، نماذج كبيرة' },
-          { 'الخيار': 'Runpod A40 48 جيجابايت', 'تكلفة الجهاز': '$0 (مستأجر)', 'تكلفة الكهرباء': 'مدرجة', 'التكلفة اليومية المُهلَكة': '$0.35–0.59/ساعة', 'أفضل لـ': 'الاستخدام العرضي؛ ضيق لنموذج 72B' },
+          { 'الخيار': 'Runpod A40 48 جيجابايت', 'تكلفة الجهاز': '$0 (مستأجر)', 'تكلفة الكهرباء': 'مدرجة', 'التكلفة اليومية المُهلَكة': '$0.59/ساعة', 'أفضل لـ': 'الاستخدام العرضي؛ ضيق لنموذج 72B' },
         ],
         affiliateLinks: [
           { url: 'https://www.amazon.com/s?k=minisforum+um890+pro', productName: 'Minisforum UM890 Pro', productCategory: 'mini-pc', priceRange: 'غير متتبَّع', label: 'Minisforum UM890 Pro على Amazon' },
@@ -2687,7 +2687,7 @@ docker exec -it ollama ollama run qwen2.5:72b`,
             'Qwen3 14B → RTX 4060 Ti 16 جيجابايت',
             'Qwen3 32B → RTX 4090 24 جيجابايت',
             'Qwen2.5-72B مع استخدام كثيف → بطاقة 80 جيجابايت، أو RTX 4090 × 2 بهامش ضيق',
-            'Qwen2.5-72B مع استخدام عرضي → Runpod A100 80 جيجابايت ($1.19–2.19/ساعة)',
+            'Qwen2.5-72B مع استخدام عرضي → Runpod A100 80 جيجابايت ($2.09–2.19/ساعة)',
           ],
           cloudIf: [
             'Qwen2.5-72B للتجريب السريع → Runpod لتجنب الاستثمار في الجهاز',
@@ -2699,7 +2699,7 @@ docker exec -it ollama ollama run qwen2.5:72b`,
           ],
         },
         imageCaption:
-          'شجرة قرار الاستضافة الذاتية مقابل السحابة لـQwen: استضف محليًا إذا كان الاستخدام متواصلًا (Minisforum UM890 Pro لـQwen3 8B، أو RTX 4090 مستعملة لـQwen3 32B بسعر البطاقة وحدها 2,575–3,010 دولارًا للمستعملة المباعة وفق InsiderLLM، مبيعات أمريكية، أكتوبر 2026)؛ استخدم السحابة مثل Runpod A100 80 جيجابايت بسعر 1.19–2.19 دولار/ساعة (2026-11-27) لاستخدام Qwen2.5-72B العرضي.',
+          'شجرة قرار الاستضافة الذاتية مقابل السحابة لـQwen: استضف محليًا إذا كان الاستخدام متواصلًا (Minisforum UM890 Pro لـQwen3 8B، أو RTX 4090 مستعملة لـQwen3 32B بسعر البطاقة وحدها 2,575–3,010 دولارًا للمستعملة المباعة وفق InsiderLLM، مبيعات أمريكية، أكتوبر 2026)؛ استخدم السحابة مثل Runpod A100 80 جيجابايت بسعر 2.09–2.19 دولار/ساعة (قُرئ في 23 ديسمبر 2026) لاستخدام Qwen2.5-72B العرضي.',
       },
       internalLinks: {
         id: 'internal-links',
@@ -2814,7 +2814,7 @@ docker exec -it ollama ollama run qwen2.5:72b`,
       url: 'https://www.promptquorum.com/ar/power-local-llm/qwen-local-deployment-complete-guide-2026',
       inLanguage: 'ar',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -2857,7 +2857,7 @@ docker exec -it ollama ollama run qwen2.5:72b`,
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-11-27',
+    dateModified: '2026-12-23',
     next_refresh_due: '2027-05-22',
     theme: 'Overview & Reference',
     title: 'Qwen3 로컬 배포 완전 가이드 (2026): 프로덕션',
@@ -2896,7 +2896,7 @@ docker exec -it ollama ollama run qwen2.5:72b`,
       'AOOSTAR GEM12 Pro OCuLink',
     ],
     leadAnswerBlock:
-      '**Qwen3(이전 세대, 여전히 널리 배포됨) dense 모델은 0.6B, 1.7B, 4B, 8B, 14B, 32B이며 — 7B 모델은 없습니다. 가장 가까운 것은 Qwen3-8B(`qwen3:8b` pull)이며, "Qwen3 7B"를 검색했다면 8B를 원하는 것입니다. Qwen3의 최대 dense 모델은 32B이고, 72B급 모델이 필요하면 Qwen2.5-72B를 사용하세요. Qwen3 8B 및 14B는 소비자용 GPU에 들어가며 Ollama 또는 vLLM과 Docker Compose API 서버로 제공할 수 있습니다. Qwen3 32B(다운로드 20 GB)에는 RTX 4090 같은 24 GB 카드가 필요합니다. 중고 RTX 4090은 [InsiderLLM 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(미국 시장: eBay US 판매 완료 데이터, 2026년 10월, 216건, 2026-11-27 확인)에 따르면 $2,575~$3,010(중앙값 $2,860)에 판매되었으며 권장 소비자가는 $1,599입니다(미국 가격이며 USD 기준이고 지역별로 다를 수 있습니다). Qwen 3.6은 Qwen3보다 새로운 릴리스로, 27B dense 모델(`qwen3.6:27b`)과 35B-A3B 전문가 혼합 모델(`qwen3.6:35b`)로 제공됩니다. 27B는 Qwen3 32B와 같은 24 GB VRAM 티어에 들어가므로 함께 비교해 볼 만합니다. 더 새로운 [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)(`qwen3.8:27b`)는 이 하드웨어 표에 포함되지 않습니다. Ollama 기본 Q4_K_M 빌드의 Qwen2.5-72B는 47 GB 다운로드라서 24 GB 카드 두 장에서는 컨텍스트 여유가 거의 없습니다. 짧은 컨텍스트, 일부 CPU 오프로딩, 더 큰 카드 또는 클라우드 대여를 고려해야 합니다 — RTX 4090 두 장은 GPU 감가상각만으로 하루 약 $5.22이며(중고 중앙값 $2,860 × 2 ÷ 1,095일, 3년 기준, 전기료와 다른 부품 제외), [Runpod](https://www.runpod.io/pricing)의 48 GB A40은 시간당 $0.35~$0.59입니다(2026-11-27 확인).**',
+      '**Qwen3(이전 세대, 여전히 널리 배포됨) dense 모델은 0.6B, 1.7B, 4B, 8B, 14B, 32B이며 — 7B 모델은 없습니다. 가장 가까운 것은 Qwen3-8B(`qwen3:8b` pull)이며, "Qwen3 7B"를 검색했다면 8B를 원하는 것입니다. Qwen3의 최대 dense 모델은 32B이고, 72B급 모델이 필요하면 Qwen2.5-72B를 사용하세요. Qwen3 8B 및 14B는 소비자용 GPU에 들어가며 Ollama 또는 vLLM과 Docker Compose API 서버로 제공할 수 있습니다. Qwen3 32B(다운로드 20 GB)에는 RTX 4090 같은 24 GB 카드가 필요합니다. 중고 RTX 4090은 [InsiderLLM 트래커](https://insiderllm.com/guides/nvidia-gpu-prices-rising/)(미국 시장: eBay US 판매 완료 데이터, 2026년 10월, 216건, 2026-11-27 확인)에 따르면 $2,575~$3,010(중앙값 $2,860)에 판매되었으며 권장 소비자가는 $1,599입니다(미국 가격이며 USD 기준이고 지역별로 다를 수 있습니다). Qwen 3.6은 Qwen3보다 새로운 릴리스로, 27B dense 모델(`qwen3.6:27b`)과 35B-A3B 전문가 혼합 모델(`qwen3.6:35b`)로 제공됩니다. 27B는 Qwen3 32B와 같은 24 GB VRAM 티어에 들어가므로 함께 비교해 볼 만합니다. 더 새로운 [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)(`qwen3.8:27b`)는 이 하드웨어 표에 포함되지 않습니다. Ollama 기본 Q4_K_M 빌드의 Qwen2.5-72B는 47 GB 다운로드라서 24 GB 카드 두 장에서는 컨텍스트 여유가 거의 없습니다. 짧은 컨텍스트, 일부 CPU 오프로딩, 더 큰 카드 또는 클라우드 대여를 고려해야 합니다 — RTX 4090 두 장은 GPU 감가상각만으로 하루 약 $5.22이며(중고 중앙값 $2,860 × 2 ÷ 1,095일, 3년 기준, 전기료와 다른 부품 제외), [Runpod](https://www.runpod.io/pricing)의 48 GB A40은 시간당 $0.59입니다(2026년 12월 23일에 읽음).**',
     quickAnswerTop: {
       ko: {
         question: 'Qwen 모델을 로컬 프로덕션 환경에 어떻게 배포합니까?',
@@ -2905,8 +2905,8 @@ docker exec -it ollama ollama run qwen2.5:72b`,
         bullets: [
           'Qwen3 8B: RTX 3060 12 GB (VRAM 약 6 GB 필요), 중고 가격은 여기서 추적하지 않음',
           'Qwen3 14B: RTX 4060 Ti 16 GB, 가격은 여기서 추적하지 않음',
-          'Qwen3 32B: RTX 4090 24 GB, 중고 판매가 $2,575~$3,010 (InsiderLLM, 미국 판매가, 2026년 10월) (이전 세대. 더 새로운 Qwen 3.6 27B, `qwen3.6:27b`, 같은 24 GB 티어)',
-          'Qwen2.5-72B: RTX 4090 두 장은 빠듯함. Runpod A100 80 GB $1.19~2.19/시간 (2026-11-27)',
+          'Qwen3 32B: RTX 4090 24 GB, 중고 판매가 $2,575~$3,010 (InsiderLLM, 미국 판매가, 2026년 10월; 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다) (이전 세대. 더 새로운 Qwen 3.6 27B, `qwen3.6:27b`, 같은 24 GB 티어)',
+          'Qwen2.5-72B: RTX 4090 두 장은 빠듯함. Runpod A100 80 GB $2.09~2.19/시간 (2026년 12월 23일에 읽음)',
           'mini PC 옵션: Minisforum UM890 Pro (CPU), 표시가 $439.90, 2026-11-27 품절',
         ],
         updatedDate: '2026-11',
@@ -2934,7 +2934,7 @@ docker exec -it ollama ollama run qwen2.5:72b`,
           'Qwen2.5-72B(기본 다운로드 47 GB)는 RTX 4090 두 장에서도 빠듯합니다. 대안은 대용량 RAM CPU 빌드나 클라우드입니다 — RTX 4090 두 장은 GPU 감가상각만으로 하루 약 $5.22(2 × $2,860 ÷ 1,095일)',
           'Ollama + Open WebUI로 구성된 Docker Compose 스택은 OpenAI 호환 API를 노출하며, 원격 접속에는 TLS와 인증이 적용된 Nginx를 추가합니다',
           'Qwen 상시 가동 서버: Minisforum UM890 Pro (Qwen3 8B CPU 실행, $439.90, 2026-11-27 품절) 또는 AOOSTAR GEM12 Pro OCuLink + RTX 4060 Ti 16 GB (GPU 가격은 여기서 추적하지 않음)',
-          '클라우드 대안: Runpod A40 48 GB($0.35~0.59/시간, 2026-11-27)는 47 GB 빌드에는 4090 두 장만큼 빠듯하며, A100 80 GB($1.19~2.19/시간)는 여유가 있습니다',
+          '클라우드 대안: Runpod A40 48 GB($0.59/시간, 2026년 12월 23일에 읽음)는 47 GB 빌드에는 4090 두 장만큼 빠듯하며, A100 80 GB($2.09~2.19/시간)는 여유가 있습니다',
           '이 가이드는 프로덕션 배포를 다루며, Ollama 기초 설정은 Qwen 입문 가이드를 참조하십시오',
         ],
       },
@@ -3098,7 +3098,7 @@ volumes:
           '두 GPU가 PCIe 레인을 어떻게 나누는지 메인보드 설명서를 확인하십시오. 많은 소비자용 보드는 두 번째 긴 슬롯에 더 적은 레인을 할당합니다',
           'RTX 4090에는 NVLink 커넥터가 없어 RTX 4090 두 장은 PCIe로만 통신하며, NVLink 브리지는 RTX 3090 같은 일부 이전 카드에 있습니다',
           'vLLM은 텐서 병렬성을 사용하는 대체 추론 엔진으로, 동시 요청이 많을 때 고려할 수 있습니다. 아래 명령은 [AWQ 빌드](https://huggingface.co/Qwen/Qwen2.5-72B-Instruct-AWQ)를 사용하며, 라이선스는 Apache-2.0이 아닌 Qwen 라이선스입니다. 이 명령은 8000 포트를 localhost에만 게시하므로, 인증 없이 외부에 노출하지 마십시오. 24 GB 카드 두 장에 들어가는지는 이 가이드에서 테스트하지 않았으므로, 메모리가 부족하면 `--max-model-len`을 낮추십시오',
-          'Qwen2.5-72B를 가끔 쓴다면 대여가 초기 비용이 적습니다. Runpod는 A100 80 GB를 $1.19~2.19/시간(2026-11-27)으로 안내하며, 중고 RTX 4090 두 장은 카드만 중앙값 기준 약 $5,720입니다(InsiderLLM, 미국 판매가, 2026년 10월)',
+          'Qwen2.5-72B를 가끔 쓴다면 대여가 초기 비용이 적습니다. Runpod는 A100 80 GB를 $2.09~2.19/시간(2026년 12월 23일에 읽음)으로 안내하며, 중고 RTX 4090 두 장은 카드만 중앙값 기준 약 $5,720입니다(InsiderLLM, 미국 판매가, 2026년 10월)',
         ],
         codeBlock: `# vLLM multi-GPU alternative (better for high-traffic 72B)
 docker run --gpus all \\
@@ -3140,7 +3140,7 @@ docker run --gpus all \\
         id: 'cost-comparison',
         title: '비용 비교: self-hosted vs Alibaba Cloud vs Runpod',
         content:
-          '**self-hosting은 대체로 지속적인 부하에서 이득이며, 비정기 사용에는 클라우드 GPU 대여가 구매보다 보통 저렴합니다.** 아래 표는 GPU 가격만 3년으로 감가상각합니다(예시이며 전기료와 다른 부품은 추적하지 않음). 중고 RTX 4090 판매가 중앙값 $2,860 기준으로 하루 $2.61($2,860 ÷ 1,095일)이며, 이는 시간당 $0.59 또는 $0.35의 Runpod A40을 하루 약 4.4~7.5시간 대여하는 비용에 해당합니다([Runpod 요금](https://www.runpod.io/pricing), 시큐어·커뮤니티 클라우드, 2026-11-27 확인).',
+          '**self-hosting은 대체로 지속적인 부하에서 이득이며, 비정기 사용에는 클라우드 GPU 대여가 구매보다 보통 저렴합니다.** 아래 표는 GPU 가격만 3년으로 감가상각합니다(예시이며 전기료와 다른 부품은 추적하지 않음). 중고 RTX 4090 판매가 중앙값 $2,860 기준으로 하루 $2.61($2,860 ÷ 1,095일)이며, 이는 시간당 $0.59의 Runpod A40을 하루 약 4.4시간 대여하는 비용에 해당합니다([Runpod 요금](https://www.runpod.io/pricing), 시큐어 클라우드, 2026년 12월 23일에 읽음).',
         columns: ['옵션', 'Qwen3 8B 하루 비용', 'Qwen2.5-72B 하루 비용', '초기 비용', '최적 용도'],
         rows: [
           {
@@ -3165,9 +3165,9 @@ docker run --gpus all \\
             '4': '72B 상시 가동, 워크스테이션 병행 사용',
           },
           {
-            '0': 'Runpod A40 48 GB ($0.35~0.59/시간)',
-            '1': '$0.35~0.59 (1시간)',
-            '2': '$0.35~0.59 (1시간)',
+            '0': 'Runpod A40 48 GB ($0.59/시간)',
+            '1': '$0.59 (1시간)',
+            '2': '$0.59 (1시간)',
             '3': '초기 비용 $0, 시간제 지불',
             '4': '비정기 사용·테스트. 72B Q4_K_M에는 빠듯함',
           },
@@ -3191,7 +3191,7 @@ docker run --gpus all \\
             url: 'https://www.runpod.io',
             productName: 'Runpod GPU Cloud',
             productCategory: 'cloud-gpu',
-            priceRange: 'A40 $0.35/시간부터 (2026-11-27)',
+            priceRange: 'A40 $0.59/시간부터 (2026년 12월 23일에 읽음)',
             label: 'Runpod 시작하기 →',
           },
           {
@@ -3244,7 +3244,7 @@ docker run --gpus all \\
             '이미 12 GB 이상 VRAM의 데스크톱 GPU를 유휴 상태로 보유',
           ],
           cloudIf: [
-            'Qwen2.5-72B 비정기 사용 (하루 4시간 미만) — 대여(Runpod A100 80 GB, $1.19~2.19/시간)로 큰 하드웨어 구매를 피할 수 있음',
+            'Qwen2.5-72B 비정기 사용 (하루 4시간 미만) — 대여(Runpod A100 80 GB, $2.09~2.19/시간)로 큰 하드웨어 구매를 피할 수 있음',
             '하드웨어 구매 전 Qwen2.5-72B를 테스트해야 하는 경우',
             '사용이 불규칙한 경우 — 시간제 대여는 인스턴스를 중지하면 GPU 요금이 멈춤(스토리지는 계속 과금될 수 있음)',
             '미국/EU 외 지역에 있고 배송비 또는 수입 관세로 하드웨어 비용이 증가하는 경우',
@@ -3253,11 +3253,11 @@ docker run --gpus all \\
             '매일 Qwen3 8B: Minisforum UM890 Pro',
             '매일 Qwen3 14B: AOOSTAR + RTX 4060 Ti (GPU 가격은 여기서 추적하지 않음)',
             '매일 Qwen3 32B: 컴팩트 ATX + RTX 4090 (중고 판매가 $2,575~$3,010, 빌드 총액은 추적하지 않음)',
-            '비정기 Qwen2.5-72B: Runpod A100 80 GB ($1.19~2.19/시간)',
+            '비정기 Qwen2.5-72B: Runpod A100 80 GB ($2.09~2.19/시간)',
           ],
         },
         imageCaption:
-          'Qwen 자체 호스팅 vs 클라우드 결정 트리: 지속적으로 사용한다면 자체 호스팅(Qwen3 8B는 Minisforum UM890 Pro, Qwen3 32B는 중고 RTX 4090, GPU만 중고 판매가 $2,575~$3,010, InsiderLLM, 미국 판매가, 2026년 10월); 간헐적인 Qwen2.5-72B 사용은 Runpod A100 80GB($1.19~2.19/시간, 2026-11-27) 같은 클라우드를 사용하세요.',
+          'Qwen 자체 호스팅 vs 클라우드 결정 트리: 지속적으로 사용한다면 자체 호스팅(Qwen3 8B는 Minisforum UM890 Pro, Qwen3 32B는 중고 RTX 4090, GPU만 중고 판매가 $2,575~$3,010, InsiderLLM, 미국 판매가, 2026년 10월); 간헐적인 Qwen2.5-72B 사용은 Runpod A100 80GB($2.09~2.19/시간, 2026년 12월 23일에 읽음) 같은 클라우드를 사용하세요.',
       },
       internalLinks: {
         id: 'see-also',
@@ -3295,7 +3295,7 @@ docker run --gpus all \\
           },
           {
             q: 'Qwen 추론에서 Alibaba Cloud가 Runpod보다 저렴합니까?',
-            a: '이 가이드에는 확인된 Alibaba Cloud PAI 가격이 없어 가격을 비교하지 않습니다. 각 업체의 최신 요금 페이지를 확인하십시오. 2026-11-27 확인 시 [Runpod](https://www.runpod.io/pricing)의 A40 48 GB는 커뮤니티 클라우드 $0.35/시간, 시큐어 클라우드 $0.59/시간이었습니다.',
+            a: '이 가이드에는 확인된 Alibaba Cloud PAI 가격이 없어 가격을 비교하지 않습니다. 각 업체의 최신 요금 페이지를 확인하십시오. 2026년 12월 23일에 읽은 [Runpod](https://www.runpod.io/pricing) 요금 페이지에는 A40 48 GB가 시큐어 클라우드 $0.59/시간으로 게시되어 있고, 커뮤니티 클라우드 요금은 게시되어 있지 않습니다.',
           },
           {
             q: '상시 가동 Qwen 서버는 전기를 얼마나 사용합니까?',
@@ -3353,7 +3353,7 @@ docker run --gpus all \\
           name: 'Qwen 추론에서 Alibaba Cloud가 Runpod보다 저렴합니까?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: '이 가이드에는 확인된 Alibaba Cloud PAI 가격이 없어 가격을 비교하지 않습니다. 각 업체의 최신 요금 페이지를 확인하십시오. 2026-11-27 확인 시 [Runpod](https://www.runpod.io/pricing)의 A40 48 GB는 커뮤니티 클라우드 $0.35/시간, 시큐어 클라우드 $0.59/시간이었습니다.',
+            text: '이 가이드에는 확인된 Alibaba Cloud PAI 가격이 없어 가격을 비교하지 않습니다. 각 업체의 최신 요금 페이지를 확인하십시오. 2026년 12월 23일에 읽은 [Runpod](https://www.runpod.io/pricing) 요금 페이지에는 A40 48 GB가 시큐어 클라우드 $0.59/시간으로 게시되어 있고, 커뮤니티 클라우드 요금은 게시되어 있지 않습니다.',
           },
         },
         {
@@ -3383,7 +3383,7 @@ docker run --gpus all \\
       url: 'https://www.promptquorum.com/ko/power-local-llm/qwen-local-deployment-complete-guide-2026',
       inLanguage: 'ko',
       datePublished: '2026-05-26',
-      dateModified: '2026-11-27',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',

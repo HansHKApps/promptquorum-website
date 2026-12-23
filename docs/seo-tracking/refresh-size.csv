@@ -1561,3 +1561,13 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch5,/balcony-solar/balcony-solar-china-2027,2311,2772,2342,1881,101.3,81.4,3,518e2150f,33a31b224
 2026-12-23,batch5,/prompt-bites/cloud-gpu-cost-per-hour,1199,2896,2348,651,195.8,54.3,3,449a986f1,2250212b4
 2026-12-23,batch5,/power-local-llm/memex-review,2740,4110,2312,942,84.4,34.4,3,333762c45,b3f70c156
+2026-12-23,batch5,/local-llms/local-llm-vs-cloud-gpu-cost,2702,3753,1395,344,51.6,12.7,2,861ae3687,2a6800dce
+2026-12-23,batch6,/power-local-llm/rescript-review,3158,3737,707,128,22.4,4.1,1,346ffa6b2,0bc8c5062
+2026-12-23,batch6,/power-local-llm/local-llm-code-review-ci-cd,4933,6208,1898,623,38.5,12.6,9,ea118342f,6d6db2f13
+2026-12-23,batch6,/power-local-llm/sokuji-review,3667,4598,1191,260,32.5,7.1,2,ea118342f,4933d6df9
+2026-12-23,batch6,/power-local-llm/papersgpt-review,2971,4709,2145,407,72.2,13.7,6,6d5f9793b,96f6e2703
+2026-12-23,batch6,/power-local-llm/minutes-review,3313,3751,759,321,22.9,9.7,4,6d5f9793b,e72c8bbee
+2026-12-23,batch6,https://www.promptquorum.com/power-local-llm/openhuman-review,2085,3193,1262,154,60.5,7.4,2,6d5f9793b,17558da52
+2026-12-23,batch6,https://www.promptquorum.com/power-local-llm/reactive-resume-review,1949,2800,988,137,50.7,7.0,5,dacd4955a,75803134b
+2026-12-23,batch6,/power-local-llm/pooled-review,2528,4000,1957,485,77.4,19.2,1,dacd4955a,6a29af999
+2026-12-23,batch6,/power-local-llm/labelme-review,2598,3231,807,174,31.1,6.7,1,5d4b84e2e,b01874e14

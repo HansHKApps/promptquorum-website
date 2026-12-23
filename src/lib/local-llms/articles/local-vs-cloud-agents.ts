@@ -1009,7 +1009,7 @@ schema: {
             '[Guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide) — Recomendações de GPU e hardware para cargas de trabalho de agentes',
             '[LLMs Locais vs ChatGPT Plus](/pt/local-llms/local-llms-vs-chatgpt-plus) — Comparação de custos: assinatura vs inferência local',
             '[Melhores modelos open-source para Ollama](/pt/local-llms/top-open-source-models-ollama) — Os melhores modelos para implantação de agentes locais',
-            '[Análise do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — um exemplo da escolha híbrida: o mesmo agente de navegador pode usar um modelo na nuvem ou um modelo local do Ollama ou do LM Studio.',
+            '[Resenha do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — um exemplo da escolha híbrida: o mesmo agente de navegador pode usar um modelo na nuvem ou um modelo local do Ollama ou do LM Studio.',
           ],
         },
         sources: {
@@ -1556,7 +1556,7 @@ schema: {
             '[LLMs locaux vs ChatGPT Plus](/fr/local-llms/local-llms-vs-chatgpt-plus) — Comparaison coûts : abonnement vs inférence locale',
             '[Meilleurs modèles Open Source pour Ollama](/fr/local-llms/top-open-source-models-ollama) — Meilleurs modèles pour déploiement agents locaux',
             '[Pourquoi les entreprises utilisent les LLMs locaux](/fr/local-llms/why-enterprises-use-local-llms) — Analyse coûts, conformité et contrôle',
-            '[Test de Nanobrowser](/fr/power-local-llm/nanobrowser-review) — un exemple de choix hybride : le même agent de navigateur peut utiliser un modèle cloud ou un modèle local Ollama ou LM Studio.',
+            '[Avis sur Nanobrowser](/fr/power-local-llm/nanobrowser-review) — un exemple de choix hybride : le même agent de navigateur peut utiliser un modèle cloud ou un modèle local Ollama ou LM Studio.',
           ],
         },
         sources: {
@@ -2180,7 +2180,7 @@ schema: {
             '[本地LLM vs ChatGPT Plus](/zh/local-llms/local-llms-vs-chatgpt-plus) — 成本对比: 订阅 vs 本地推论',
             '[Ollama顶级开源模型](/zh/local-llms/top-open-source-models-ollama) — 本地代理部署最佳模型',
             '[企业为何使用本地LLM](/zh/local-llms/why-enterprises-use-local-llms) — 成本、合规和控制分析',
-            '[Nanobrowser评测](/zh/power-local-llm/nanobrowser-review) — 混合方案的一个例子：同一个浏览器智能体既可使用云端模型，也可使用本地 Ollama 或 LM Studio 模型。',
+            '[Nanobrowser点评](/zh/power-local-llm/nanobrowser-review) — 混合方案的一个例子：同一个浏览器智能体既可使用云端模型，也可使用本地 Ollama 或 LM Studio 模型。',
           ],
         },
         sources: {

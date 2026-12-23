@@ -1096,7 +1096,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Paperclip 管理智能体而不是智能体本身，因此最接近的对比对象是其他智能体编排工具和工作台。完整目录见[本地 AI 目录](/zh/directory)。',
         items: [
           '**OpenClaw** — Paperclip 可以雇用的智能体；README 写道 "If OpenClaw is an employee, Paperclip is the company"（如果 OpenClaw 是员工，Paperclip 就是公司）。见 [OpenClaw 评测](/zh/power-local-llm/openclaw-review)。',
-          '**MyAgents** — 免费的桌面工作台，运行智能体运行环境并安排周期性任务，提供 macOS 和 Windows 安装程序。见 [MyAgents 评测](/zh/power-local-llm/myagents-review)。',
+          '**MyAgents** — 免费的桌面工作台，运行智能体运行环境并安排周期性任务，提供 macOS 和 Windows 安装程序。见 [MyAgents 点评](/zh/power-local-llm/myagents-review)。',
           '**OpenWork** — 基于 OpenCode 的免费桌面应用，AI 智能体在您自己的文件上工作。见 [OpenWork 评测](/zh/power-local-llm/openwork-review)。',
           '**CrewAI** — 用于构建基于角色的多智能体工作流的代码框架，而不是现成的仪表盘。见 [CrewAI 评测](/zh/power-local-llm/crewai-review)。',
         ],
@@ -1151,7 +1151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[本地 AI 目录](/zh/directory) — 本文所属的完整目录，包含 Paperclip 条目。',
-          '[MyAgents 评测](/zh/power-local-llm/myagents-review) — 面向智能体运行环境和周期性任务的免费桌面工作台。',
+          '[MyAgents 点评](/zh/power-local-llm/myagents-review) — 面向智能体运行环境和周期性任务的免费桌面工作台。',
           '[OpenWork 评测](/zh/power-local-llm/openwork-review) — 面向您自己文件的免费桌面智能体应用。',
         ],
       },

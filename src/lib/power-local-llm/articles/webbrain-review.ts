@@ -2226,7 +2226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Nanobrowser 评测](/zh/power-local-llm/nanobrowser-review) — 另一款开源智能体扩展。',
+          '[Nanobrowser 点评](/zh/power-local-llm/nanobrowser-review) — 另一款开源智能体扩展。',
           '[BrowserOS 评测](/zh/power-local-llm/browseros-review) — 内置 AI 智能体的 Chromium 浏览器。',
           '[Browser Use 评测](/zh/power-local-llm/browser-use-review) — 面向开发者的浏览器自动化。',
           '[本地 LLM 软件完整目录](/zh/directory) — 更多本地 AI 工具。',
@@ -2597,7 +2597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[Análise do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — outra extensão de agente de código aberto.',
+          '[Resenha do Nanobrowser](/pt/power-local-llm/nanobrowser-review) — outra extensão de agente de código aberto.',
           '[Análise do BrowserOS](/pt/power-local-llm/browseros-review) — um navegador Chromium com agente de IA integrado.',
           '[Análise do Browser Use](/pt/power-local-llm/browser-use-review) — automação de navegador para desenvolvedores.',
           '[O diretório completo de software para LLMs locais](/pt/directory) — mais ferramentas de IA local.',

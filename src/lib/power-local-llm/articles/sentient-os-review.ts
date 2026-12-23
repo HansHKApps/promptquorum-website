@@ -1328,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'À lire aussi',
         items: [
-          '[Test de Screenpipe](/fr/power-local-llm/screenpipe-review) — un historique consultable de votre écran et de votre audio.',
+          '[Avis sur Screenpipe](/fr/power-local-llm/screenpipe-review) — un historique consultable de votre écran et de votre audio.',
           '[Test de Halo](/fr/power-local-llm/halo-review) — un poste de travail IA de bureau avec agents.',
           '[Test de Dayflow](/fr/power-local-llm/dayflow-review) — une chronologie Mac de votre journée de travail.',
           '[Annuaire des applications d’IA locale](/fr/directory) — d’autres outils d’IA locale.',
@@ -1992,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Screenpipe 评测](/zh/power-local-llm/screenpipe-review) — 可搜索的屏幕与音频历史。',
+          '[Screenpipe 点评](/zh/power-local-llm/screenpipe-review) — 可搜索的屏幕与音频历史。',
           '[Halo 评测](/zh/power-local-llm/halo-review) — 带智能体的桌面 AI 工作站。',
           '[Dayflow 评测](/zh/power-local-llm/dayflow-review) — 记录工作日的 Mac 时间线应用。',
           '[本地 AI 应用目录](/zh/directory) — 更多本地 AI 工具。',

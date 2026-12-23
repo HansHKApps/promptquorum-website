@@ -1,0 +1,1011 @@
+
+## 2026-12-23 (vs origin/main)
+- Rescript Video Editor Review: Cut Video by Editing Text
+- Rescript 1.2.6 is a browser and desktop editor that transcribes video or audio with Whisper, lets you cut the footage by deleting words, and can respeak a line in the original speaker’s voice. According to its website and README, transcription, editing and export run on your own device and nothing i
+- Rescript is a source-available editor that cuts video and audio by deleting words in a Whisper transcript. Free for noncommercial use. Maker claims only.
+- Rescript: a source-available video and audio editor that cuts footage as you delete words from a Whisper transcript, with speaker labels and optional voice-cloned line fixes. Maker claims, untested.
+- Repository created in July 2026; according to GitHub, read on 23 December 2026, version 1.2.6 was released on 15 December 2026 and the last commit on the main branch was on 21 December 2026.
+- It is developed in the open at [github.com/wassgha/rescript](https://github.com/wassgha/rescript), where the licence file credits Wassim Gharbi and contributors. The repository was created in July 2026; version 1.2.6 appeared on 15 December 2026 and the last commit on the main branch was on 21 Decem
+- The v1.2.6 release lists a DMG for macOS on Apple Silicon and on Intel, a setup EXE for Windows, and an AppImage and a DEB package for Linux. The README says desktop builds update themselves from GitHub Releases and that the macOS builds are signed and notarized.
+- The list comes from the README and the website. The web app needs SharedArrayBuffer and uses WebGPU for transcription when it is available, falling back to WASM. The transcription languages listed in the source code are English, Spanish, French, German, Portuguese, Chinese and Swedish. Regenerate do
+- Whisper Base or Small; Parakeet v3 (source code)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1.3 GB
+- 7 listed; Japanese and Korean not among them
+- **Rescript is first a transcript editor; the timeline, filler removal, speaker labels and voice regeneration sit around it.** All items below are maker claims from the website, the README and the release notes, except the model, language and filler-word lists, which are read from the source files.
+- Cleanup: one click removes "um", "uh" and similar fillers, and another removes silences of 0.3 seconds or more across the whole file. The filler-word lists in the source code cover English, German, French, Spanish, Portuguese and Chinese; no Japanese or Korean list is included.
+- Transcription: Whisper Base or Whisper Small with word timestamps (the source code also lists a Parakeet v3 model), or import an existing SRT, VTT or JSON caption file instead. The languages listed in the source code are English, Spanish, French, German, Portuguese, Chinese and Swedish; Japanese and
+- Speakers: automatic speaker labels group the transcript by who is talking, and speakers can be renamed. The v1.2.6 release notes add a setting for the expected number of speakers and a re-transcribe action that uses the updated speaker settings.
+- Interface languages: German, English, Spanish, French, Italian, Japanese, Korean, Portuguese, Swedish and Chinese (Simplified and Traditional), according to the v1.2.5 and v1.2.6 release notes.
+- Not a fit: production work that needs noise removal, recording, multitrack editing, effects, team collaboration or styled burned-in captions. The maker’s own [comparison with Descript](https://www.getrescript.com/vs/descript) says Rescript has none of these and exports SRT or VTT for captions.
+- Not a fit: Japanese or Korean speech, if you need Rescript to transcribe it. Neither language is on the transcription list in the source code; importing SRT, VTT or JSON captions made elsewhere is the alternative the maker describes, and PromptQuorum did not test it.
+- GitHub lists version 1.2.3 on 3 October 2026, 1.2.4 on 5 October 2026, 1.2.5 on 29 October 2026 and 1.2.6 on 15 December 2026, with commits on the main branch as recently as 21 December 2026 (read on 23 December 2026). The 1.2.6 notes list improved speaker diarization, a setting for the expected num
+- According to the maker, in a browser (Chromium-based recommended) and as desktop apps for macOS (Apple Silicon and Intel), Windows and Linux. The v1.2.6 release lists a DMG, a setup EXE, an AppImage and a DEB package.
+- The maker calls the project open source, but the licence is PolyForm Noncommercial 1.0.0, which bars commercial use, so PromptQuorum describes it as source-available. The code is public on GitHub and free for noncommercial use; commercial use needs a paid licence. Some third-party listings read on 2
+- How much does a commercial licence for Rescript cost?
+- The maker publishes no price. According to its terms and home page, read on 23 December 2026, commercial use needs a separate paid licence that you request from the author, and the home page says optional paid features may be added later. PromptQuorum found no figure on any page it read and did not 
+- Does Rescript transcribe Japanese or Korean?
+- Not according to its source code. The transcription languages listed at v1.2.6 are English, Spanish, French, German, Portuguese, Chinese and Swedish, and the filler-word lists cover the same languages except Swedish. Japanese and Korean are interface languages only. Importing SRT, VTT or JSON captio
+- Is Rescript an alternative to Descript?
+- The maker presents it as one for transcript-based cutting: its [comparison page](https://www.getrescript.com/vs/descript) says Descript also records, collaborates, repairs audio and edits multitrack, and that Rescript does none of these. PromptQuorum has not compared the two apps and does not cover 
+- On paper it covers a lot: word-level cuts, filler and silence removal, speaker labels, voice regeneration and exports for other editors. Development is active, with four releases between 3 October and 15 December 2026 and a commit on 21 December 2026, according to GitHub (read on 23 December 2026).
+- [Rescript website](https://getrescript.com) — features, FAQ and downloads, read on 23 December 2026.
+- [Privacy Policy](https://www.getrescript.com/privacy) — what stays on the device and what is collected, dated 8 August 2026, read on 23 December 2026.
+- [Terms of Use](https://www.getrescript.com/terms) — licence, governing law and contact, dated 8 August 2026, read on 23 December 2026.
+- [Acceptable Use Policy](https://www.getrescript.com/acceptable-use) — consent rules for Regenerate and licence limits, read on 23 December 2026.
+- [Regenerate page](https://www.getrescript.com/regenerate-speech) — languages, voice model and bundle sizes, read on 23 December 2026.
+- [GitHub repository](https://github.com/wassgha/rescript) — licence, creation date and last commit, read on 23 December 2026.
+- [README](https://github.com/wassgha/rescript#readme) — features, stack, telemetry and licence, read on 23 December 2026.
+- [GitHub releases](https://github.com/wassgha/rescript/releases) — release dates, packages and the v1.2.6 notes, read on 23 December 2026.
+- [Source files](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — model list, transcription languages and filler-word lists at v1.2.6, read on 23 December 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — what the maker says Rescript does not do, read on 23 December 2026.
+- Rescript 1.2.6 ist ein Editor für Browser und Desktop, der Video oder Audio mit Whisper transkribiert, das Material beim Löschen von Wörtern schneidet und eine Zeile mit der Stimme des ursprünglichen Sprechers neu sprechen kann. Laut Website und README laufen Transkription, Bearbeitung und Export au
+- Rescript schneidet Video und Audio durch Löschen von Wörtern im Whisper-Transkript. Kostenlos für nicht kommerzielle Nutzung. Laut Hersteller, ungetestet.
+- Rescript: Video- und Audio-Editor mit einsehbarem Quellcode, der beim Löschen von Wörtern aus einem Whisper-Transkript das Material schneidet. Herstellerangaben, ungetestet.
+- Repository im Juli 2026 angelegt; laut GitHub (gelesen am 23. Dezember 2026) erschien Version 1.2.6 am 15. Dezember 2026, der letzte Commit auf dem Hauptzweig stammt vom 21. Dezember 2026.
+- Er wird offen unter [github.com/wassgha/rescript](https://github.com/wassgha/rescript) entwickelt, wo die Lizenzdatei Wassim Gharbi und Mitwirkende nennt. Das Repository wurde im Juli 2026 angelegt; Version 1.2.6 erschien am 15. Dezember 2026, und der letzte Commit auf dem Hauptzweig stammt vom 21. 
+- Die Version v1.2.6 listet ein DMG für macOS auf Apple Silicon und Intel, eine Setup-EXE für Windows sowie ein AppImage und ein DEB-Paket für Linux. Laut README aktualisieren sich die Desktop-Builds über GitHub Releases selbst, und die macOS-Builds sind signiert und notarisiert.
+- Die Liste stammt aus README und Website. Die Web-App benötigt SharedArrayBuffer und nutzt für die Transkription WebGPU, sofern verfügbar, sonst WASM. Die in den Quelldateien aufgeführten Transkriptionssprachen sind Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Chinesisch und Schwedisch. R
+- Whisper Base oder Small; Parakeet v3 (Quellcode)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1,3 GB
+- 7 gelistet; Japanisch und Koreanisch nicht dabei
+- **Rescript ist zuerst ein Transkript-Editor; Zeitleiste, Füllwort-Entfernung, Sprecherlabels und Stimmregeneration ergänzen ihn.** Alle folgenden Punkte sind Herstellerangaben aus Website, README und Release-Notes, außer den Listen zu Modellen, Sprachen und Füllwörtern, die aus den Quelldateien gele
+- Bereinigung: Ein Klick entfernt „um“, „uh“ und ähnliche Füllwörter, ein weiterer entfernt Pausen ab 0,3 Sekunden in der ganzen Datei. Die Füllwort-Listen in den Quelldateien decken Englisch, Deutsch, Französisch, Spanisch, Portugiesisch und Chinesisch ab (für Deutsch etwa „äh“ und „ähm“); eine japan
+- Transkription: Whisper Base oder Whisper Small mit Wortzeitmarken (die Quelldateien nennen zusätzlich ein Modell Parakeet v3), oder stattdessen eine vorhandene SRT-, VTT- oder JSON-Untertiteldatei importieren. Aufgeführt sind in den Quelldateien Englisch, Spanisch, Französisch, Deutsch, Portugiesisc
+- Sprecher: Automatische Sprecherlabels gruppieren das Transkript danach, wer spricht, und Sprecher lassen sich umbenennen. Die Release-Notes zu v1.2.6 ergänzen eine Einstellung für die erwartete Sprecherzahl und eine Aktion zum erneuten Transkribieren mit den aktualisierten Sprechereinstellungen.
+- Oberflächensprachen: Deutsch, Englisch, Spanisch, Französisch, Italienisch, Japanisch, Koreanisch, Portugiesisch, Schwedisch und Chinesisch (vereinfacht und traditionell), laut den Release-Notes zu v1.2.5 und v1.2.6.
+- Nicht geeignet: Produktionsarbeit, die Rauschentfernung, Aufnahme, Mehrspurbearbeitung, Effekte, Teamzusammenarbeit oder gestaltete eingebrannte Untertitel braucht. Der [Vergleich des Herstellers mit Descript](https://www.getrescript.com/vs/descript) sagt, dass Rescript nichts davon bietet und Unter
+- Nicht geeignet: japanische oder koreanische Sprache, wenn Rescript sie transkribieren soll. Keine der beiden steht auf der Transkriptionsliste in den Quelldateien; SRT-, VTT- oder JSON-Untertitel aus anderen Werkzeugen zu importieren ist die vom Hersteller beschriebene Alternative, und PromptQuorum 
+- GitHub listet Version 1.2.3 am 3. Oktober 2026, 1.2.4 am 5. Oktober 2026, 1.2.5 am 29. Oktober 2026 und 1.2.6 am 15. Dezember 2026, mit Commits auf dem Hauptzweig zuletzt am 21. Dezember 2026 (gelesen am 23. Dezember 2026). Die Notes zu 1.2.6 nennen genauere Sprechererkennung, eine Einstellung für d
+- Laut Hersteller im Browser (Chromium-basiert empfohlen) und als Desktop-App für macOS (Apple Silicon und Intel), Windows und Linux. Die Version 1.2.6 listet ein DMG, eine Setup-EXE, ein AppImage und ein DEB-Paket.
+- Der Hersteller nennt das Projekt Open Source, doch die Lizenz ist PolyForm Noncommercial 1.0.0, die kommerzielle Nutzung ausschließt; PromptQuorum beschreibt es daher als Quellcode-einsehbar (source-available). Der Code ist auf GitHub öffentlich und für nicht kommerzielle Nutzung kostenlos; kommerzi
+- Was kostet eine kommerzielle Lizenz für Rescript?
+- Der Hersteller veröffentlicht keinen Preis. Laut Nutzungsbedingungen und Startseite, gelesen am 23. Dezember 2026, braucht kommerzielle Nutzung eine separate kostenpflichtige Lizenz, die Sie beim Autor anfragen, und die Startseite sagt, dass später optionale kostenpflichtige Funktionen hinzukommen k
+- Transkribiert Rescript Japanisch oder Koreanisch?
+- Laut Quellcode nicht. Die zu v1.2.6 aufgeführten Transkriptionssprachen sind Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Chinesisch und Schwedisch, und die Füllwort-Listen decken dieselben Sprachen außer Schwedisch ab. Japanisch und Koreanisch sind nur Oberflächensprachen. SRT-, VTT- od
+- Ist Rescript eine Alternative zu Descript?
+- Der Hersteller stellt es für das Schneiden per Transkript so dar: Seine [Vergleichsseite](https://www.getrescript.com/vs/descript) sagt, dass Descript zusätzlich aufnimmt, zusammenarbeitet, Audio repariert und mehrspurig bearbeitet und dass Rescript nichts davon tut. PromptQuorum hat die beiden Apps
+- Auf dem Papier deckt es viel ab: wortgenaue Schnitte, Entfernung von Füllwörtern und Pausen, Sprecherlabels, Stimmregeneration und Exporte für andere Editoren. Die Entwicklung ist aktiv, mit vier Releases zwischen dem 3. Oktober und 15. Dezember 2026 und einem Commit am 21. Dezember 2026, laut GitHu
+- [Rescript-Website](https://getrescript.com) — Funktionen, FAQ und Downloads, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://www.getrescript.com/privacy) — was auf dem Gerät bleibt und was erhoben wird, Stand 8. August 2026, gelesen am 23. Dezember 2026.
+- [Nutzungsbedingungen](https://www.getrescript.com/terms) — Lizenz, anwendbares Recht und Kontakt, Stand 8. August 2026, gelesen am 23. Dezember 2026.
+- [Richtlinie zur zulässigen Nutzung](https://www.getrescript.com/acceptable-use) — Einwilligungsregeln für Regenerate und Lizenzgrenzen, gelesen am 23. Dezember 2026.
+- [Regenerate-Seite](https://www.getrescript.com/regenerate-speech) — Sprachen, Stimmmodell und Paketgrößen, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/wassgha/rescript) — Lizenz, Erstellungsdatum und letzter Commit, gelesen am 23. Dezember 2026.
+- [README](https://github.com/wassgha/rescript#readme) — Funktionen, Technik, Telemetrie und Lizenz, gelesen am 23. Dezember 2026.
+- [GitHub Releases](https://github.com/wassgha/rescript/releases) — Release-Daten, Pakete und die Notes zu v1.2.6, gelesen am 23. Dezember 2026.
+- [Quelldateien](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — Modellliste, Transkriptionssprachen und Füllwort-Listen zu v1.2.6, gelesen am 23. Dezember 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — was Rescript laut Hersteller nicht kann, gelesen am 23. Dezember 2026.
+- Rescript 1.2.6 est un éditeur pour navigateur et bureau qui transcrit une vidéo ou un audio avec Whisper, coupe les images quand vous supprimez des mots et peut redire une phrase avec la voix du locuteur d’origine. Selon son site et son README, la transcription, le montage et l’export s’exécutent su
+- Rescript : éditeur vidéo et audio à code source disponible qui coupe les images quand vous supprimez des mots d’une transcription Whisper. Déclarations du fabricant, non testées.
+- Dépôt créé en juillet 2026 ; selon GitHub (lu le 23 décembre 2026), la version 1.2.6 est sortie le 15 décembre 2026 et le dernier commit sur la branche principale date du 21 décembre 2026.
+- Il est développé en ouvert sur [github.com/wassgha/rescript](https://github.com/wassgha/rescript), où le fichier de licence cite Wassim Gharbi et les contributeurs. Le dépôt a été créé en juillet 2026 ; la version 1.2.6 est sortie le 15 décembre 2026 et le dernier commit sur la branche principale da
+- La version v1.2.6 propose un DMG pour macOS sur Apple Silicon et Intel, un EXE d’installation pour Windows, ainsi qu’un AppImage et un paquet DEB pour Linux. Selon le README, les builds de bureau se mettent à jour via GitHub Releases et les builds macOS sont signés et notarisés.
+- La liste vient du README et du site. L’application web exige SharedArrayBuffer et utilise WebGPU pour la transcription quand il est disponible, avec repli sur WASM. Les langues de transcription listées dans les fichiers sources sont l’anglais, l’espagnol, le français, l’allemand, le portugais, le ch
+- Whisper Base ou Small ; Parakeet v3 (code source)
+- Base ~200 Mo, Small ~600 Mo, Parakeet ~1,3 Go
+- 7 listées ; ni japonais ni coréen
+- **Rescript est d’abord un éditeur de transcription ; la timeline, le retrait des mots parasites, les étiquettes de locuteurs et la régénération de voix s’y ajoutent.** Tous les points ci-dessous sont des déclarations du fabricant, tirées du site, du README et des notes de version, sauf les listes de
+- Nettoyage : un clic retire « um », « uh » et les mots parasites similaires, un autre retire les silences de 0,3 seconde ou plus dans tout le fichier. Les listes de mots parasites des fichiers sources couvrent l’anglais, l’allemand, le français, l’espagnol, le portugais et le chinois ; il n’y a pas d
+- Transcription : Whisper Base ou Whisper Small avec horodatage par mot (les fichiers sources listent aussi un modèle Parakeet v3), ou import d’un fichier de sous-titres SRT, VTT ou JSON existant. Les fichiers sources listent l’anglais, l’espagnol, le français, l’allemand, le portugais, le chinois et 
+- Locuteurs : des étiquettes automatiques regroupent la transcription selon qui parle, et les locuteurs peuvent être renommés. Les notes de la v1.2.6 ajoutent un réglage pour le nombre de locuteurs attendu et une action de retranscription avec les réglages de locuteurs mis à jour.
+- Langues de l’interface : allemand, anglais, espagnol, français, italien, japonais, coréen, portugais, suédois et chinois (simplifié et traditionnel), selon les notes de version des v1.2.5 et v1.2.6.
+- Ne convient pas : un travail de production qui exige réduction de bruit, enregistrement, montage multipiste, effets, collaboration d’équipe ou sous-titres incrustés stylisés. La [comparaison du fabricant avec Descript](https://www.getrescript.com/vs/descript) indique que Rescript n’offre rien de cel
+- Ne convient pas : la parole en japonais ou en coréen, si vous voulez que Rescript la transcrive. Aucune de ces langues ne figure dans la liste de transcription des fichiers sources ; importer des sous-titres SRT, VTT ou JSON produits ailleurs est l’alternative décrite par le fabricant, et PromptQuor
+- GitHub liste la version 1.2.3 le 3 octobre 2026, la 1.2.4 le 5 octobre 2026, la 1.2.5 le 29 octobre 2026 et la 1.2.6 le 15 décembre 2026, avec des commits sur la branche principale jusqu’au 21 décembre 2026 (lu le 23 décembre 2026). Les notes de la 1.2.6 citent une diarisation des locuteurs amélioré
+- Selon le fabricant, dans un navigateur (basé sur Chromium recommandé) et en application de bureau pour macOS (Apple Silicon et Intel), Windows et Linux. La version 1.2.6 propose un DMG, un EXE d’installation, un AppImage et un paquet DEB.
+- Le fabricant qualifie le projet d’open source, mais la licence est PolyForm Noncommercial 1.0.0, qui interdit l’usage commercial ; PromptQuorum le décrit donc comme à code source disponible. Le code est public sur GitHub et gratuit pour un usage non commercial ; l’usage commercial exige une licence 
+- Combien coûte une licence commerciale de Rescript ?
+- Le fabricant ne publie aucun prix. Selon ses conditions d’utilisation et sa page d’accueil, lues le 23 décembre 2026, un usage commercial exige une licence payante distincte, à demander à l’auteur, et la page d’accueil indique que des fonctions payantes facultatives pourraient s’ajouter plus tard. P
+- Rescript transcrit-il le japonais ou le coréen ?
+- Pas selon son code source. Les langues de transcription listées pour la v1.2.6 sont l’anglais, l’espagnol, le français, l’allemand, le portugais, le chinois et le suédois, et les listes de mots parasites couvrent les mêmes langues, sauf le suédois. Le japonais et le coréen ne sont que des langues d’
+- Rescript est-il une alternative à Descript ?
+- Le fabricant le présente ainsi pour le montage par la transcription : sa [page de comparaison](https://www.getrescript.com/vs/descript) indique que Descript enregistre aussi, permet la collaboration, répare l’audio et gère le multipiste, et que Rescript ne fait rien de cela. PromptQuorum n’a pas com
+- Sur le papier, il couvre beaucoup : coupes au mot près, retrait des mots parasites et des silences, étiquettes de locuteurs, régénération de voix et exports pour d’autres logiciels de montage. Le développement est actif, avec quatre versions entre le 3 octobre et le 15 décembre 2026 et un commit le 
+- [Site de Rescript](https://getrescript.com) — fonctionnalités, FAQ et téléchargements, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://www.getrescript.com/privacy) — ce qui reste sur l’appareil et ce qui est collecté, datée du 8 août 2026, lue le 23 décembre 2026.
+- [Conditions d’utilisation](https://www.getrescript.com/terms) — licence, droit applicable et contact, datées du 8 août 2026, lues le 23 décembre 2026.
+- [Politique d’usage acceptable](https://www.getrescript.com/acceptable-use) — règles de consentement pour Regenerate et limites de licence, lue le 23 décembre 2026.
+- [Page Regenerate](https://www.getrescript.com/regenerate-speech) — langues, modèle de voix et tailles des packs, lue le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/wassgha/rescript) — licence, date de création et dernier commit, lu le 23 décembre 2026.
+- [README](https://github.com/wassgha/rescript#readme) — fonctionnalités, technologies, télémétrie et licence, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/wassgha/rescript/releases) — dates de versions, paquets et notes de la v1.2.6, lues le 23 décembre 2026.
+- [Fichiers sources](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — liste des modèles, langues de transcription et listes de mots parasites de la v1.2.6, lus le 23 décembre 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — ce que Rescript ne fait pas selon le fabricant, lu le 23 décembre 2026.
+- Rescript 1.2.6 es un editor para navegador y escritorio que transcribe vídeo o audio con Whisper, corta el material cuando borras palabras y puede volver a decir una frase con la voz del hablante original. Según su sitio web y su README, la transcripción, la edición y la exportación se ejecutan en t
+- Rescript: editor de vídeo y audio con el código fuente disponible que corta el material al borrar palabras de una transcripción de Whisper. Declaraciones del fabricante, sin probar.
+- Repositorio creado en julio de 2026; según GitHub (leído el 23 de diciembre de 2026), la versión 1.2.6 salió el 15 de diciembre de 2026 y el último commit en la rama principal fue el 21 de diciembre de 2026.
+- Lo que sigue sin verificar
+- Se desarrolla en abierto en [github.com/wassgha/rescript](https://github.com/wassgha/rescript), donde el archivo de licencia cita a Wassim Gharbi y a los colaboradores. El repositorio se creó en julio de 2026; la versión 1.2.6 apareció el 15 de diciembre de 2026 y el último commit en la rama princip
+- La versión v1.2.6 incluye un DMG para macOS en Apple Silicon e Intel, un EXE de instalación para Windows y un AppImage y un paquete DEB para Linux. Según el README, las compilaciones de escritorio se actualizan solas desde GitHub Releases y las de macOS están firmadas y notarizadas.
+- La lista procede del README y del sitio web. La app web necesita SharedArrayBuffer y usa WebGPU para la transcripción cuando está disponible, con WASM como alternativa. Los idiomas de transcripción que figuran en los archivos fuente son inglés, español, francés, alemán, portugués, chino y sueco. Reg
+- Whisper Base o Small; Parakeet v3 (código fuente)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1,3 GB
+- 7 listados; sin japonés ni coreano
+- **Rescript es ante todo un editor de transcripciones; la línea de tiempo, la eliminación de muletillas, las etiquetas de hablantes y la regeneración de voz giran a su alrededor.** Todos los puntos siguientes son afirmaciones del fabricante tomadas del sitio web, del README y de las notas de versión,
+- Limpieza: un clic quita "um", "uh" y muletillas parecidas, y otro quita los silencios de 0,3 segundos o más en todo el archivo. Las listas de muletillas de los archivos fuente cubren inglés, alemán, francés, español, portugués y chino; no hay lista japonesa ni coreana.
+- Transcripción: Whisper Base o Whisper Small con marcas de tiempo por palabra (los archivos fuente listan además un modelo Parakeet v3), o importa en su lugar un archivo de subtítulos SRT, VTT o JSON existente. Los archivos fuente listan inglés, español, francés, alemán, portugués, chino y sueco; el 
+- Hablantes: las etiquetas automáticas agrupan la transcripción según quién habla, y los hablantes se pueden renombrar. Las notas de la v1.2.6 añaden un ajuste para el número esperado de hablantes y una acción de retranscripción con los ajustes de hablantes actualizados.
+- Idiomas de la interfaz: alemán, inglés, español, francés, italiano, japonés, coreano, portugués, sueco y chino (simplificado y tradicional), según las notas de las versiones v1.2.5 y v1.2.6.
+- Lo que sigue sin verificar
+- No encaja: un trabajo de producción que necesite reducción de ruido, grabación, edición multipista, efectos, colaboración en equipo o subtítulos incrustados con estilo. La [comparación del fabricante con Descript](https://www.getrescript.com/vs/descript) dice que Rescript no ofrece nada de eso y exp
+- No encaja: voz en japonés o coreano, si quieres que Rescript la transcriba. Ninguno de los dos idiomas figura en la lista de transcripción de los archivos fuente; importar subtítulos SRT, VTT o JSON hechos con otras herramientas es la alternativa que describe el fabricante, y PromptQuorum no la prob
+- GitHub lista la versión 1.2.3 el 3 de octubre de 2026, la 1.2.4 el 5 de octubre de 2026, la 1.2.5 el 29 de octubre de 2026 y la 1.2.6 el 15 de diciembre de 2026, con commits en la rama principal hasta el 21 de diciembre de 2026 (leído el 23 de diciembre de 2026). Las notas de la 1.2.6 citan una diar
+- Según el fabricante, en un navegador (se recomienda uno basado en Chromium) y como aplicación de escritorio para macOS (Apple Silicon e Intel), Windows y Linux. La versión 1.2.6 lista un DMG, un EXE de instalación, un AppImage y un paquete DEB.
+- El fabricante llama al proyecto de código abierto, pero la licencia es PolyForm Noncommercial 1.0.0, que prohíbe el uso comercial, así que PromptQuorum lo describe como de código fuente disponible. El código es público en GitHub y gratuito para uso no comercial; el uso comercial requiere una licenci
+- ¿Cuánto cuesta una licencia comercial de Rescript?
+- El fabricante no publica ningún precio. Según sus términos de uso y su página de inicio, leídos el 23 de diciembre de 2026, el uso comercial requiere una licencia de pago aparte que se solicita al autor, y la página de inicio dice que más adelante podrían añadirse funciones de pago opcionales. Promp
+- ¿Transcribe Rescript japonés o coreano?
+- No, según su código fuente. Los idiomas de transcripción listados en la v1.2.6 son inglés, español, francés, alemán, portugués, chino y sueco, y las listas de muletillas cubren los mismos idiomas salvo el sueco. El japonés y el coreano son solo idiomas de la interfaz. Importar subtítulos SRT, VTT o 
+- ¿Es Rescript una alternativa a Descript?
+- El fabricante lo presenta así para cortar por transcripción: su [página de comparación](https://www.getrescript.com/vs/descript) dice que Descript además graba, permite colaborar, repara audio y edita en multipista, y que Rescript no hace nada de eso. PromptQuorum no ha comparado las dos aplicacione
+- Sobre el papel cubre mucho: cortes palabra a palabra, eliminación de muletillas y silencios, etiquetas de hablantes, regeneración de voz y exportaciones para otros editores. El desarrollo está activo, con cuatro versiones entre el 3 de octubre y el 15 de diciembre de 2026 y un commit el 21 de diciem
+- [Sitio web de Rescript](https://getrescript.com) — funciones, preguntas frecuentes y descargas, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://www.getrescript.com/privacy) — qué se queda en el dispositivo y qué se recopila, con fecha del 8 de agosto de 2026, leída el 23 de diciembre de 2026.
+- [Términos de uso](https://www.getrescript.com/terms) — licencia, ley aplicable y contacto, con fecha del 8 de agosto de 2026, leídos el 23 de diciembre de 2026.
+- [Política de uso aceptable](https://www.getrescript.com/acceptable-use) — reglas de consentimiento para Regenerate y límites de la licencia, leída el 23 de diciembre de 2026.
+- [Página de Regenerate](https://www.getrescript.com/regenerate-speech) — idiomas, modelo de voz y tamaños de los paquetes, leída el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/wassgha/rescript) — licencia, fecha de creación y último commit, leído el 23 de diciembre de 2026.
+- [README](https://github.com/wassgha/rescript#readme) — funciones, tecnología, telemetría y licencia, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/wassgha/rescript/releases) — fechas de versiones, paquetes y las notas de la v1.2.6, leídas el 23 de diciembre de 2026.
+- [Archivos fuente](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — lista de modelos, idiomas de transcripción y listas de muletillas de la v1.2.6, leídos el 23 de diciembre de 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — lo que Rescript no hace según el fabricante, leído el 23 de diciembre de 2026.
+- O Rescript 1.2.6 é um editor para navegador e desktop que transcreve vídeo ou áudio com o Whisper, corta o material quando você apaga palavras e pode refazer uma fala com a voz do falante original. Segundo o site e o README, a transcrição, a edição e a exportação rodam no seu próprio dispositivo e n
+- Rescript: editor de vídeo e áudio com código-fonte disponível que corta o material ao apagar palavras de uma transcrição do Whisper. Declarações do fabricante, sem teste.
+- Repositório criado em julho de 2026; segundo o GitHub (lido em 23 de dezembro de 2026), a versão 1.2.6 saiu em 15 de dezembro de 2026 e o último commit no ramo principal foi em 21 de dezembro de 2026.
+- O que continua sem verificação
+- Ele é desenvolvido abertamente em [github.com/wassgha/rescript](https://github.com/wassgha/rescript), onde o arquivo de licença cita Wassim Gharbi e colaboradores. O repositório foi criado em julho de 2026; a versão 1.2.6 apareceu em 15 de dezembro de 2026 e o último commit no ramo principal foi em 
+- A versão v1.2.6 lista um DMG para macOS em Apple Silicon e Intel, um EXE de instalação para Windows e um AppImage e um pacote DEB para Linux. Segundo o README, os builds desktop se atualizam sozinhos pelo GitHub Releases e os builds para macOS são assinados e notarizados.
+- A lista vem do README e do site. O app web precisa de SharedArrayBuffer e usa WebGPU na transcrição quando disponível, com WASM como alternativa. Os idiomas de transcrição listados nos arquivos-fonte são inglês, espanhol, francês, alemão, português, chinês e sueco. O Regenerate baixa um pacote de vo
+- Whisper Base ou Small; Parakeet v3 (código-fonte)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1,3 GB
+- 7 listados; sem japonês nem coreano
+- **O Rescript é antes de tudo um editor de transcrições; a linha do tempo, a remoção de vícios de linguagem, os rótulos de falantes e a regeneração de voz ficam ao redor dele.** Todos os itens abaixo são afirmações do fabricante, tiradas do site, do README e das notas de versão, exceto as listas de m
+- Limpeza: um clique remove "um", "uh" e vícios parecidos, e outro remove silêncios de 0,3 segundo ou mais no arquivo inteiro. As listas de vícios de linguagem nos arquivos-fonte cobrem inglês, alemão, francês, espanhol, português e chinês; não há lista em japonês nem em coreano.
+- Transcrição: Whisper Base ou Whisper Small com marcas de tempo por palavra (os arquivos-fonte listam também um modelo Parakeet v3), ou importe um arquivo de legendas SRT, VTT ou JSON já existente. Os arquivos-fonte listam inglês, espanhol, francês, alemão, português, chinês e sueco; japonês e corean
+- Falantes: rótulos automáticos agrupam a transcrição por quem está falando, e os falantes podem ser renomeados. As notas da v1.2.6 acrescentam um ajuste para o número esperado de falantes e uma ação de retranscrição com os ajustes de falantes atualizados.
+- Idiomas da interface: alemão, inglês, espanhol, francês, italiano, japonês, coreano, português, sueco e chinês (simplificado e tradicional), segundo as notas das versões v1.2.5 e v1.2.6.
+- O que continua sem verificação
+- Não serve: trabalho de produção que exija remoção de ruído, gravação, edição multipista, efeitos, colaboração em equipe ou legendas embutidas estilizadas. A [comparação do fabricante com o Descript](https://www.getrescript.com/vs/descript) diz que o Rescript não oferece nada disso e exporta legendas
+- Não serve: fala em japonês ou coreano, se você quiser que o Rescript a transcreva. Nenhum dos dois idiomas consta na lista de transcrição dos arquivos-fonte; importar legendas SRT, VTT ou JSON feitas em outras ferramentas é a alternativa que o fabricante descreve, e a PromptQuorum não a testou.
+- O GitHub lista a versão 1.2.3 em 3 de outubro de 2026, a 1.2.4 em 5 de outubro de 2026, a 1.2.5 em 29 de outubro de 2026 e a 1.2.6 em 15 de dezembro de 2026, com commits no ramo principal até 21 de dezembro de 2026 (lido em 23 de dezembro de 2026). As notas da 1.2.6 citam diarização de falantes melh
+- Segundo o fabricante, em um navegador (recomenda-se um baseado em Chromium) e como aplicativo de desktop para macOS (Apple Silicon e Intel), Windows e Linux. A versão 1.2.6 lista um DMG, um EXE de instalação, um AppImage e um pacote DEB.
+- O fabricante chama o projeto de código aberto, mas a licença é a PolyForm Noncommercial 1.0.0, que proíbe o uso comercial, então a PromptQuorum o descreve como de código-fonte disponível. O código é público no GitHub e gratuito para uso não comercial; o uso comercial exige uma licença paga. Algumas 
+- Quanto custa uma licença comercial do Rescript?
+- O fabricante não publica nenhum preço. Segundo os termos de uso e a página inicial, lidos em 23 de dezembro de 2026, o uso comercial exige uma licença paga separada, pedida ao autor, e a página inicial diz que recursos pagos opcionais podem ser acrescentados depois. A PromptQuorum não encontrou valo
+- O Rescript transcreve japonês ou coreano?
+- Não, segundo o código-fonte. Os idiomas de transcrição listados na v1.2.6 são inglês, espanhol, francês, alemão, português, chinês e sueco, e as listas de vícios de linguagem cobrem os mesmos idiomas, exceto o sueco. Japonês e coreano são apenas idiomas da interface. Importar legendas SRT, VTT ou JS
+- O Rescript é uma alternativa ao Descript?
+- O fabricante o apresenta assim para cortar por transcrição: sua [página de comparação](https://www.getrescript.com/vs/descript) diz que o Descript também grava, permite colaboração, repara áudio e edita em várias faixas, e que o Rescript não faz nada disso. A PromptQuorum não comparou os dois apps e
+- No papel ele cobre muita coisa: cortes palavra por palavra, remoção de vícios de linguagem e silêncios, rótulos de falantes, regeneração de voz e exportações para outros editores. O desenvolvimento está ativo, com quatro versões entre 3 de outubro e 15 de dezembro de 2026 e um commit em 21 de dezemb
+- [Site do Rescript](https://getrescript.com) — recursos, perguntas frequentes e downloads, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://www.getrescript.com/privacy) — o que fica no dispositivo e o que é coletado, datada de 8 de agosto de 2026, lida em 23 de dezembro de 2026.
+- [Termos de uso](https://www.getrescript.com/terms) — licença, lei aplicável e contato, datados de 8 de agosto de 2026, lidos em 23 de dezembro de 2026.
+- [Política de uso aceitável](https://www.getrescript.com/acceptable-use) — regras de consentimento para o Regenerate e limites da licença, lida em 23 de dezembro de 2026.
+- [Página do Regenerate](https://www.getrescript.com/regenerate-speech) — idiomas, modelo de voz e tamanhos dos pacotes, lida em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/wassgha/rescript) — licença, data de criação e último commit, lido em 23 de dezembro de 2026.
+- [README](https://github.com/wassgha/rescript#readme) — recursos, tecnologia, telemetria e licença, lido em 23 de dezembro de 2026.
+- [Versões do GitHub](https://github.com/wassgha/rescript/releases) — datas de versões, pacotes e as notas da v1.2.6, lidas em 23 de dezembro de 2026.
+- [Arquivos-fonte](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — lista de modelos, idiomas de transcrição e listas de vícios de linguagem da v1.2.6, lidos em 23 de dezembro de 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — o que o Rescript não faz segundo o fabricante, lido em 23 de dezembro de 2026.
+- Rescript 1.2.6は、Whisperで動画や音声を文字起こしし、単語を削除するだけで映像をカットでき、元の話者の声でセリフを言い直すこともできる、ブラウザ／デスクトップ向けのエディターです。公式サイトとREADMEによると、文字起こし・編集・書き出しはすべて手元のデバイス上で行われ、何もアップロードされません。ライセンスはPolyForm Noncommercial 1.0.0のため、商用利用には有償ライセンスが必要です。本レビューは公式サイト、リリース情報を含むGitHubリポジトリ、プライバシー・利用規約・許容される利用のページに基づき、2026年12月23日に読み取りました。P
+- Rescriptは、Whisperの文字起こしから単語を削除して動画・音声をカットできるソース公開型エディターです。非商用は無料。メーカーの記載を整理しました。
+- Rescript：Whisperの文字起こしから単語を削除して映像をカットできるソース公開型の動画・音声エディター。話者ラベルと声のクローンによるセリフ修正に対応。メーカーの記載。
+- リポジトリは2026年7月に作成され、GitHubによると（2026年12月23日に読み取った）、バージョン1.2.6は2026年12月15日に公開、メインブランチの最終コミットは2026年12月21日です。
+- [github.com/wassgha/rescript](https://github.com/wassgha/rescript)で公開開発されており、ライセンスファイルにはWassim Gharbi氏と貢献者の名前が記されています。リポジトリは2026年7月に作成され、バージョン1.2.6は2026年12月15日に公開、メインブランチの最終コミットは2026年12月21日です（GitHub、2026年12月23日に読み取った情報）。開発は活発で、放置プロジェクトの警告は該当しません。メーカーはこのプロジェクトをオープンソースと呼んでいますが、ライセンスが商用利用を禁じているため、Promp
+- v1.2.6のリリースには、Apple SiliconとIntel向けのmacOS用DMG、Windows用セットアップEXE、Linux用のAppImageとDEBパッケージが並んでいます。READMEによると、デスクトップ版はGitHub Releasesから自動更新され、macOS版は署名・公証済みです。
+- 一覧はREADMEと公式サイトに基づきます。Webアプリは SharedArrayBuffer を必要とし、利用可能ならWebGPUで文字起こしを行い、なければWASMにフォールバックします。リポジトリのソースファイルに記載された文字起こし言語は、英語、スペイン語、フランス語、ドイツ語、ポルトガル語、中国語、スウェーデン語です。Regenerateは言語ごとに音声バンドルをダウンロードし、メーカーによると高速モデルは約140 MB、高品質モデルは約360 MBです。PromptQuorumはメモリ使用量や速度を測定していません。Parakeet v3モデル、モデルサイズ、言語リストは、公式サイ
+- Whisper BaseまたはSmall、Parakeet v3（ソースコード）
+- Base約200 MB、Small約600 MB、Parakeet約1.3 GB
+- **Rescriptはまず文字起こしエディターであり、タイムライン、フィラー除去、話者ラベル、音声の再生成がその周りに加わります。** 以下は、公式サイト、README、リリースノートに基づくメーカーの主張です。ただしモデル、言語、フィラーのリストはソースファイルから読み取った内容です。
+- クリーンアップ：ワンクリックで「um」「uh」などのフィラーを除去し、別のワンクリックでファイル全体の0.3秒以上の無音を除去します。ソースファイルのフィラー語リストは英語、ドイツ語、フランス語、スペイン語、ポルトガル語、中国語が対象で、日本語と韓国語のリストはありません。
+- 文字起こし：単語タイムスタンプ付きのWhisper BaseまたはWhisper Small（ソースファイルにはParakeet v3モデルも記載）。既存のSRT・VTT・JSON字幕ファイルを読み込むこともできます。ソースファイルに記載の言語は英語、スペイン語、フランス語、ドイツ語、ポルトガル語、中国語、スウェーデン語で、日本語と韓国語は含まれません。
+- 話者：自動の話者ラベルが文字起こしを話している人ごとにまとめ、話者名の変更もできます。v1.2.6のリリースノートでは、想定する話者数の設定と、更新した話者設定での再文字起こし操作が加わりました。
+- インターフェース言語：ドイツ語、英語、スペイン語、フランス語、イタリア語、日本語、韓国語、ポルトガル語、スウェーデン語、中国語（簡体字・繁体字）。v1.2.5とv1.2.6のリリースノートによります。
+- 向かない人：ノイズ除去、録音、マルチトラック編集、エフェクト、チーム共同作業、装飾付きの焼き込み字幕が必要な制作現場。メーカー自身の[Descriptとの比較ページ](https://www.getrescript.com/vs/descript)は、Rescriptにこれらはなく、字幕はSRTまたはVTTで書き出すと述べています。
+- 向かない人：日本語または韓国語の音声をRescriptで文字起こししたい人。ソースファイルの文字起こし言語リストに、どちらの言語もありません。他のツールで作ったSRT・VTT・JSON字幕を読み込むのがメーカーの説明する代替手段ですが、PromptQuorumは試していません。
+- GitHubには、バージョン1.2.3が2026年10月3日、1.2.4が2026年10月5日、1.2.5が2026年10月29日、1.2.6が2026年12月15日と記載され、メインブランチのコミットは2026年12月21日まであります（2026年12月23日に読み取った）。1.2.6のノートには、話者分離の精度向上、想定話者数の設定、再文字起こし操作、スウェーデン語、ParakeetのWebGPU修正が挙げられています。デスクトップアプリはGitHub Releasesで更新を確認します。
+- メーカーによると、ブラウザ（Chromiumベース推奨）と、macOS（Apple SiliconおよびIntel）・Windows・Linux向けのデスクトップアプリで動作します。v1.2.6のリリースにはDMG、セットアップEXE、AppImage、DEBパッケージが掲載されています。
+- メーカーはオープンソースと呼んでいますが、ライセンスは商用利用を禁じるPolyForm Noncommercial 1.0.0であるため、PromptQuorumはソース公開型と表現しています。コードはGitHubで公開され、非商用利用は無料です。商用利用には有償ライセンスが必要です。2026年12月23日に読み取った一部の第三者の掲載ページは、コードをMITライセンスと説明していますが、LICENSEファイルはPolyForm Noncommercial 1.0.0を示し、READMEは、MITで公開済みの旧リリースはそのバージョンに限りMITのままだとしています。
+- メーカーは価格を公開していません。2026年12月23日に読み取った利用規約とトップページによると、商用利用には作者に依頼する別の有償ライセンスが必要で、トップページはオプションの有料機能が後から追加される可能性があるとしています。PromptQuorumは読んだどのページにも金額を見つけられず、メーカーにも問い合わせていません。
+- Rescriptは日本語の文字起こしに対応していますか？
+- ソースコードによると対応していません。v1.2.6に記載された文字起こし言語は英語、スペイン語、フランス語、ドイツ語、ポルトガル語、中国語、スウェーデン語で、フィラー語リストもスウェーデン語を除き同じ言語が対象です。日本語と韓国語はインターフェース言語としてのみ使えます。他のツールで作ったSRT・VTT・JSON字幕を読み込むのがメーカーの説明する代替手段で、PromptQuorumは試していません。
+- RescriptはDescriptの代わりになりますか？
+- メーカーは、文字起こしによるカットについてはそうだとしています。[比較ページ](https://www.getrescript.com/vs/descript)は、Descriptには録音、共同作業、音声修復、マルチトラック編集もあるが、Rescriptにはどれもないと述べています。PromptQuorumは2つのアプリを比較しておらず、ここではDescriptの機能や価格を扱いません。
+- 仕様の上では、単語単位のカット、フィラーと無音の除去、話者ラベル、音声の再生成、他の編集ソフト向け書き出しと、幅広くカバーしています。開発は活発で、2026年10月3日から12月15日の間に4回のリリースがあり、2026年12月21日にもコミットがあります（GitHub、2026年12月23日に読み取った情報）。
+- [Rescript公式サイト](https://getrescript.com) — 機能、FAQ、ダウンロード。2026年12月23日に読み取った。
+- [プライバシーポリシー](https://www.getrescript.com/privacy) — デバイスに留まるものと収集されるもの。2026年8月8日付、2026年12月23日に読み取った。
+- [利用規約](https://www.getrescript.com/terms) — ライセンス、準拠法、連絡先。2026年8月8日付、2026年12月23日に読み取った。
+- [許容される利用ポリシー](https://www.getrescript.com/acceptable-use) — Regenerateの同意ルールとライセンスの制限。2026年12月23日に読み取った。
+- [Regenerateのページ](https://www.getrescript.com/regenerate-speech) — 対応言語、音声モデル、バンドルサイズ。2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/wassgha/rescript) — ライセンス、作成日、最終コミット。2026年12月23日に読み取った。
+- [README](https://github.com/wassgha/rescript#readme) — 機能、技術構成、テレメトリー、ライセンス。2026年12月23日に読み取った。
+- [GitHubリリース](https://github.com/wassgha/rescript/releases) — リリース日、パッケージ、v1.2.6のリリースノート。2026年12月23日に読み取った。
+- [ソースファイル](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — v1.2.6のモデル一覧、文字起こし言語、フィラー語リスト。2026年12月23日に読み取った。
+- [RescriptとDescriptの比較](https://www.getrescript.com/vs/descript) — メーカーがRescriptにないと述べている機能。2026年12月23日に読み取った。
+- Rescript 1.2.6 是一款浏览器和桌面编辑器，用 Whisper 转写视频或音频，删除文字即可剪掉对应画面，还能用原说话人的声音重说一句台词。根据其官网和 README，转写、编辑和导出都在你自己的设备上完成，不会上传任何内容。许可证为 PolyForm Noncommercial 1.0.0，商业使用需要付费许可。本点评基于官网、含发布记录的 GitHub 仓库，以及隐私、条款和可接受使用页面，读取日期为 2026 年 12 月 23 日。PromptQuorum 没有实际测试过该应用。
+- Rescript 是一款源码可见的编辑器，在 Whisper 转写文本中删除词语即可剪辑视频和音频，非商业使用免费。以下整理了厂商的说法和未核实的部分。
+- Rescript：源码可见的视频和音频编辑器，在 Whisper 转写文本中删除词语即可剪掉画面，带说话人标签和克隆声音的台词修正。厂商的说法。
+- 仓库创建于 2026 年 7 月；据 GitHub（读取于 2026 年 12 月 23 日），1.2.6 版本发布于 2026 年 12 月 15 日，主分支最后一次提交在 2026 年 12 月 21 日。
+- 它在 [github.com/wassgha/rescript](https://github.com/wassgha/rescript) 公开开发，许可证文件署名为 Wassim Gharbi 和贡献者。仓库创建于 2026 年 7 月；1.2.6 版本发布于 2026 年 12 月 15 日，主分支最后一次提交在 2026 年 12 月 21 日（GitHub，读取于 2026 年 12 月 23 日），因此开发活跃，不适用停滞项目警告。厂商称该项目为开源；由于许可证禁止商业使用，PromptQuorum 将其描述为源码可见。官网和隐私页面没有写明公司名称、地址或运营者信息，只提到一个独立
+- v1.2.6 版本提供适用于 Apple Silicon 和 Intel 的 macOS DMG、Windows 安装程序 EXE，以及 Linux 的 AppImage 和 DEB 包。README 称桌面版会通过 GitHub Releases 自动更新，macOS 版已签名并经过公证。
+- 以下清单来自 README 和官网。Web 应用需要 SharedArrayBuffer，转写时在可用时使用 WebGPU，否则回退到 WASM。源文件中列出的转写语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语。Regenerate 会为每种语言下载一个语音包：据厂商称，较快的模型约 140 MB，质量更高的模型约 360 MB。PromptQuorum 没有测量内存占用或速度。Parakeet v3 模型、模型大小和语言列表来自 [v1.2.6 的源文件](https://github.com/wassgha/rescript/tree/v1.2.6/lib)，而非官网或 READ
+- Whisper Base 或 Small；Parakeet v3（源码）
+- Base 约 200 MB，Small 约 600 MB，Parakeet 约 1.3 GB
+- **Rescript 首先是一款转写文本编辑器；时间线、口头禅清理、说话人标签和语音重新生成都围绕它展开。** 以下各项为厂商在官网、README 和发布说明中的说法，但模型、语言和口头禅列表读取自源文件。
+- 清理：一键去除 "um"、"uh" 等口头禅，另一键去除整个文件中 0.3 秒以上的静音。源文件中的口头禅列表涵盖英语、德语、法语、西班牙语、葡萄牙语和中文，没有日语或韩语列表。
+- 转写：带逐词时间戳的 Whisper Base 或 Whisper Small（源文件还列出 Parakeet v3 模型），也可改为导入现有的 SRT、VTT 或 JSON 字幕文件。源文件列出的语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语；日语和韩语不在其中。
+- 说话人：自动说话人标签按发言人对转写文本分组，说话人可以重命名。v1.2.6 发布说明新增了预期说话人数设置，以及使用更新后的说话人设置重新转写的操作。
+- 界面语言：德语、英语、西班牙语、法语、意大利语、日语、韩语、葡萄牙语、瑞典语和中文（简体和繁体），依据 v1.2.5 和 v1.2.6 发布说明。
+- 不适合：需要降噪、录制、多轨编辑、特效、团队协作或带样式的内嵌字幕的制作工作。厂商自己的[与 Descript 对比页面](https://www.getrescript.com/vs/descript)称 Rescript 没有这些功能，字幕以 SRT 或 VTT 导出。
+- 不适合：希望用 Rescript 转写日语或韩语语音的人。源文件的转写语言列表中没有这两种语言；导入在其他工具中生成的 SRT、VTT 或 JSON 字幕是厂商描述的替代办法，PromptQuorum 没有测试过。
+- GitHub 显示 1.2.3 版本发布于 2026 年 10 月 3 日，1.2.4 于 2026 年 10 月 5 日，1.2.5 于 2026 年 10 月 29 日，1.2.6 于 2026 年 12 月 15 日，主分支最近一次提交在 2026 年 12 月 21 日（读取于 2026 年 12 月 23 日）。1.2.6 的说明列出了改进的说话人区分、预期说话人数设置、重新转写操作、瑞典语和 Parakeet WebGPU 修复。桌面应用会向 GitHub Releases 检查更新。
+- 据厂商称，可在浏览器中运行（推荐基于 Chromium 的浏览器），也有适用于 macOS（Apple Silicon 和 Intel）、Windows 和 Linux 的桌面应用。v1.2.6 版本列出了 DMG、安装 EXE、AppImage 和 DEB 包。
+- 厂商称该项目是开源的，但其许可证是禁止商业使用的 PolyForm Noncommercial 1.0.0，因此 PromptQuorum 将其描述为源码可见（source-available）。代码在 GitHub 上公开，非商业使用免费；商业使用需要付费许可。2026 年 12 月 23 日读取的一些第三方列表把该代码描述为 MIT 许可；LICENSE 文件写的是 PolyForm Noncommercial 1.0.0，README 称此前以 MIT 发布的旧版本仅这些版本仍为 MIT。
+- 厂商没有公布价格。据 2026 年 12 月 23 日读取的使用条款和首页，商业使用需要向作者另行申请付费许可，首页还称以后可能增加可选的付费功能。PromptQuorum 在读取的所有页面中都没有找到具体金额，也没有联系厂商。
+- 据源代码，v1.2.6 列出的转写语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语，口头禅列表涵盖相同语言（瑞典语除外）。日语和韩语只是界面语言。导入在其他工具中生成的 SRT、VTT 或 JSON 字幕是厂商描述的替代办法；PromptQuorum 没有测试过。
+- Rescript 可以替代 Descript 吗？
+- 厂商把它定位为基于转写文本剪辑的替代品：其[对比页面](https://www.getrescript.com/vs/descript)称 Descript 还能录制、协作、修复音频和多轨编辑，而 Rescript 都没有这些功能。PromptQuorum 没有对比过这两款应用，这里也不涉及 Descript 的功能或价格。
+- 从纸面上看，它覆盖面很广：逐词剪切、口头禅和静音清理、说话人标签、语音重新生成，以及面向其他剪辑软件的导出。开发活跃，2026 年 10 月 3 日至 12 月 15 日之间发布了四个版本，2026 年 12 月 21 日仍有提交（GitHub，读取于 2026 年 12 月 23 日）。
+- [Rescript 官网](https://getrescript.com) — 功能、常见问题和下载，读取于 2026 年 12 月 23 日。
+- [隐私政策](https://www.getrescript.com/privacy) — 哪些内容留在设备上、收集哪些数据，日期为 2026 年 8 月 8 日，读取于 2026 年 12 月 23 日。
+- [使用条款](https://www.getrescript.com/terms) — 许可证、适用法律和联系方式，日期为 2026 年 8 月 8 日，读取于 2026 年 12 月 23 日。
+- [可接受使用政策](https://www.getrescript.com/acceptable-use) — Regenerate 的同意规则和许可证限制，读取于 2026 年 12 月 23 日。
+- [Regenerate 页面](https://www.getrescript.com/regenerate-speech) — 语言、语音模型和语音包大小，读取于 2026 年 12 月 23 日。
+- [GitHub 仓库](https://github.com/wassgha/rescript) — 许可证、创建日期和最后一次提交，读取于 2026 年 12 月 23 日。
+- [README](https://github.com/wassgha/rescript#readme) — 功能、技术栈、遥测和许可证，读取于 2026 年 12 月 23 日。
+- [GitHub 发布页](https://github.com/wassgha/rescript/releases) — 发布日期、安装包和 v1.2.6 发布说明，读取于 2026 年 12 月 23 日。
+- [源文件](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — v1.2.6 的模型列表、转写语言和口头禅列表，读取于 2026 年 12 月 23 日。
+- [Rescript 与 Descript 对比](https://www.getrescript.com/vs/descript) — 厂商称 Rescript 不具备的功能，读取于 2026 年 12 月 23 日。
+- Rescript 리뷰: 전사 텍스트로 영상을 편집하는 도구
+- Rescript 1.2.6은 Whisper로 영상이나 오디오를 전사하고, 단어를 지우면 해당 장면이 잘리며, 원래 화자의 목소리로 문장을 다시 말하게 할 수도 있는 브라우저·데스크톱 편집기입니다. 공식 웹사이트와 README에 따르면 전사, 편집, 내보내기가 모두 사용자의 기기에서 실행되며 아무것도 업로드되지 않습니다. 라이선스는 PolyForm Noncommercial 1.0.0이므로 상업적 이용에는 유료 라이선스가 필요합니다. 이 리뷰는 공식 웹사이트, 릴리스가 포함된 GitHub 저장소, 개인정보·이용 약관·허용 가능한 사용 
+- Rescript는 Whisper 전사 텍스트에서 단어를 지우면 영상과 오디오가 잘리는 소스 공개형 편집기입니다. 비상업적 이용은 무료입니다. 제조사의 설명을 정리했습니다.
+- Rescript: Whisper 전사 텍스트에서 단어를 지우면 장면이 잘리는 소스 공개형 영상·오디오 편집기로, 화자 구분과 복제 음성 문장 수정을 지원합니다. 제조사의 설명.
+- 저장소는 2026년 7월에 만들어졌고, GitHub에 따르면(2026년 12월 23일에 읽음) 버전 1.2.6은 2026년 12월 15일에 나왔으며, 메인 브랜치의 마지막 커밋은 2026년 12월 21일입니다.
+- [github.com/wassgha/rescript](https://github.com/wassgha/rescript)에서 공개적으로 개발되며, 라이선스 파일에는 Wassim Gharbi와 기여자가 명시되어 있습니다. 저장소는 2026년 7월에 만들어졌고 버전 1.2.6은 2026년 12월 15일에 나왔으며 메인 브랜치의 마지막 커밋은 2026년 12월 21일(GitHub, 2026년 12월 23일에 읽음)이므로, 개발은 활발하고 방치된 프로젝트 경고는 적용되지 않습니다. 제조사는 이 프로젝트를 오픈 소스라고 부르지만 라이선스가 상
+- v1.2.6 릴리스에는 Apple Silicon과 Intel용 macOS DMG, Windows용 설치 EXE, Linux용 AppImage와 DEB 패키지가 있습니다. README에 따르면 데스크톱 빌드는 GitHub Releases에서 자동으로 업데이트되며 macOS 빌드는 서명 및 공증되었습니다.
+- 이 목록은 README와 웹사이트에서 가져왔습니다. 웹 앱은 SharedArrayBuffer가 필요하고 가능하면 WebGPU로 전사하며 그렇지 않으면 WASM으로 대체합니다. 소스 파일에 나열된 전사 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 중국어, 스웨덴어입니다. Regenerate는 언어마다 음성 번들을 내려받으며, 제조사에 따르면 빠른 모델은 약 140 MB, 고품질 모델은 약 360 MB입니다. PromptQuorum은 메모리 사용량이나 속도를 측정하지 않았습니다. Parakeet v3 모델, 모델 크기, 언
+- Whisper Base 또는 Small, Parakeet v3(소스 코드)
+- Base 약 200 MB, Small 약 600 MB, Parakeet 약 1.3 GB
+- **Rescript는 먼저 전사 텍스트 편집기이며, 타임라인, 군말 제거, 화자 구분, 음성 재생성이 그 주변에 있습니다.** 아래 항목은 웹사이트, README, 릴리스 노트에 나온 제조사의 주장입니다. 다만 모델, 언어, 군말 목록은 소스 파일에서 읽은 내용입니다.
+- 정리: 한 번의 클릭으로 "um", "uh" 같은 군말을 제거하고, 다른 한 번의 클릭으로 파일 전체의 0.3초 이상 무음을 제거합니다. 소스 파일의 군말 목록은 영어, 독일어, 프랑스어, 스페인어, 포르투갈어, 중국어를 다루며 한국어와 일본어 목록은 없습니다.
+- 전사: 단어별 타임스탬프가 있는 Whisper Base 또는 Whisper Small(소스 파일에는 Parakeet v3 모델도 나열)을 쓰거나, 기존 SRT, VTT, JSON 자막 파일을 대신 불러옵니다. 소스 파일에 나열된 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 중국어, 스웨덴어이며 한국어와 일본어는 없습니다.
+- 화자: 자동 화자 구분이 전사 텍스트를 말하는 사람별로 묶으며 화자 이름을 바꿀 수 있습니다. v1.2.6 릴리스 노트에는 예상 화자 수 설정과, 갱신된 화자 설정으로 다시 전사하는 동작이 추가되었다고 나옵니다.
+- 인터페이스 언어: 독일어, 영어, 스페인어, 프랑스어, 이탈리아어, 일본어, 한국어, 포르투갈어, 스웨덴어, 중국어(간체·번체). v1.2.5와 v1.2.6 릴리스 노트 기준입니다.
+- 적합하지 않음: 노이즈 제거, 녹음, 멀티트랙 편집, 효과, 팀 협업, 스타일이 적용된 번인 자막이 필요한 제작 작업. 제조사 자체의 [Descript 비교 페이지](https://www.getrescript.com/vs/descript)는 Rescript에 이런 기능이 없고 자막은 SRT나 VTT로 내보낸다고 밝힙니다.
+- 적합하지 않음: 한국어나 일본어 음성을 Rescript로 전사하려는 경우. 소스 파일의 전사 언어 목록에 두 언어 모두 없습니다. 다른 도구로 만든 SRT, VTT, JSON 자막을 불러오는 것이 제조사가 설명하는 대안이지만 PromptQuorum은 테스트하지 않았습니다.
+- GitHub에는 버전 1.2.3이 2026년 10월 3일, 1.2.4가 2026년 10월 5일, 1.2.5가 2026년 10월 29일, 1.2.6이 2026년 12월 15일로 기재되어 있고, 메인 브랜치 커밋은 2026년 12월 21일까지 있습니다(2026년 12월 23일에 읽음). 1.2.6 노트에는 화자 구분 정확도 개선, 예상 화자 수 설정, 재전사 동작, 스웨덴어, Parakeet WebGPU 수정이 나열되어 있습니다. 데스크톱 앱은 GitHub Releases에서 업데이트를 확인합니다.
+- 제조사에 따르면 브라우저(Chromium 기반 권장)와 macOS(Apple Silicon 및 Intel), Windows, Linux용 데스크톱 앱에서 실행됩니다. v1.2.6 릴리스에는 DMG, 설치용 EXE, AppImage, DEB 패키지가 올라와 있습니다.
+- 제조사는 이 프로젝트를 오픈소스라고 부르지만, 라이선스는 상업적 이용을 금지하는 PolyForm Noncommercial 1.0.0이므로 PromptQuorum은 이를 소스 공개형(source-available)으로 설명합니다. 코드는 GitHub에 공개되어 있으며 비상업적 이용은 무료이고, 상업적 이용에는 유료 라이선스가 필요합니다. 2026년 12월 23일에 읽은 일부 제3자 목록은 코드를 MIT 라이선스라고 설명하지만, LICENSE 파일은 PolyForm Noncommercial 1.0.0을 명시하고 README는 MIT로 
+- Rescript의 상업용 라이선스는 얼마입니까?
+- 제조사는 가격을 공개하지 않습니다. 2026년 12월 23일에 읽은 이용 약관과 홈페이지에 따르면 상업적 이용에는 작성자에게 요청하는 별도의 유료 라이선스가 필요하며, 홈페이지는 선택형 유료 기능이 나중에 추가될 수 있다고 밝힙니다. PromptQuorum은 읽은 어떤 페이지에서도 금액을 찾지 못했고 제조사에 문의하지도 않았습니다.
+- 소스 코드에 따르면 지원하지 않습니다. v1.2.6에 나열된 전사 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 중국어, 스웨덴어이며, 군말 목록도 스웨덴어를 제외한 같은 언어를 다룹니다. 한국어와 일본어는 인터페이스 언어로만 쓸 수 있습니다. 다른 도구로 만든 SRT, VTT, JSON 자막을 불러오는 것이 제조사가 설명하는 대안이며, PromptQuorum은 테스트하지 않았습니다.
+- Rescript는 Descript의 대안입니까?
+- 제조사는 전사로 자르는 작업에 한해 그렇게 소개합니다. [비교 페이지](https://www.getrescript.com/vs/descript)는 Descript가 녹음, 협업, 오디오 복원, 멀티트랙 편집도 하지만 Rescript에는 그런 기능이 없다고 밝힙니다. PromptQuorum은 두 앱을 비교하지 않았으며 여기서 Descript의 기능이나 가격은 다루지 않습니다.
+- 문서상으로는 단어 단위 컷, 군말과 무음 제거, 화자 구분, 음성 재생성, 다른 편집 소프트웨어용 내보내기까지 폭넓게 다룹니다. 개발은 활발해서 2026년 10월 3일부터 12월 15일 사이에 네 번의 릴리스가 있었고 2026년 12월 21일에도 커밋이 있었습니다(GitHub, 2026년 12월 23일에 읽음).
+- [Rescript 웹사이트](https://getrescript.com) — 기능, FAQ, 다운로드. 2026년 12월 23일에 읽은 페이지.
+- [개인정보 처리방침](https://www.getrescript.com/privacy) — 기기에 남는 데이터와 수집되는 데이터. 2026년 8월 8일자, 2026년 12월 23일에 읽은 페이지.
+- [이용 약관](https://www.getrescript.com/terms) — 라이선스, 준거법, 연락처. 2026년 8월 8일자, 2026년 12월 23일에 읽은 페이지.
+- [허용 가능한 사용 정책](https://www.getrescript.com/acceptable-use) — Regenerate의 동의 규칙과 라이선스 제한. 2026년 12월 23일에 읽은 페이지.
+- [Regenerate 페이지](https://www.getrescript.com/regenerate-speech) — 지원 언어, 음성 모델, 번들 크기. 2026년 12월 23일에 읽은 페이지.
+- [GitHub 저장소](https://github.com/wassgha/rescript) — 라이선스, 생성일, 마지막 커밋. 2026년 12월 23일에 읽은 페이지.
+- [README](https://github.com/wassgha/rescript#readme) — 기능, 기술 구성, 원격 측정, 라이선스. 2026년 12월 23일에 읽은 페이지.
+- [GitHub 릴리스](https://github.com/wassgha/rescript/releases) — 릴리스 날짜, 패키지, v1.2.6 노트. 2026년 12월 23일에 읽은 페이지.
+- [소스 파일](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — v1.2.6의 모델 목록, 전사 언어, 군말 목록. 2026년 12월 23일에 읽은 페이지.
+- [Rescript와 Descript 비교](https://www.getrescript.com/vs/descript) — 제조사가 Rescript에 없다고 밝힌 기능. 2026년 12월 23일에 읽은 페이지.
+- Rescript 1.2.6 محرر للمتصفح وسطح المكتب يفرّغ الفيديو أو الصوت بنموذج Whisper، ويقصّ المقطع عند حذف الكلمات من النص، ويمكنه إعادة نطق جملة بصوت المتحدث الأصلي. وبحسب موقعه الرسمي وملف README، تتم عمليات التفريغ والتحرير والتصدير على جهازك ولا يُرفع أي شيء. الترخيص هو PolyForm Noncommercial 1.0.0، لذ
+- Rescript محرر متاح الشيفرة المصدرية يقصّ الفيديو والصوت بحذف كلمات من نص Whisper المفرَّغ. مجاني للاستخدام غير التجاري ما تذكره الشركة المصنِّعة.
+- Rescript: محرر فيديو وصوت متاح الشيفرة المصدرية يقصّ المقطع عند حذف كلمات من نص Whisper المفرَّغ، مع تمييز المتحدثين وتصحيح الجمل بصوت مستنسَخ. ما تذكره الشركة المصنِّعة.
+- أُنشئ المستودع في يوليو 2026؛ وبحسب GitHub (قُرئ في 23 ديسمبر 2026) صدر الإصدار 1.2.6 في 15 ديسمبر 2026، وكان آخر تعديل على الفرع الرئيسي في 21 ديسمبر 2026.
+- يُطوَّر علنًا على [github.com/wassgha/rescript](https://github.com/wassgha/rescript)، حيث يذكر ملف الترخيص Wassim Gharbi والمساهمين. أُنشئ المستودع في يوليو 2026؛ وظهر الإصدار 1.2.6 في 15 ديسمبر 2026، وكان آخر تعديل على الفرع الرئيسي في 21 ديسمبر 2026 (GitHub، قُرئ في 23 ديسمبر 2026)، فالتطوير نشط و
+- يعرض الإصدار v1.2.6 ملف DMG لنظام macOS على Apple Silicon وIntel، وملف EXE للتثبيت على Windows، وحزمتي AppImage وDEB لنظام Linux. وبحسب README تتحدّث نسخ سطح المكتب ذاتيًا عبر GitHub Releases، ونسخ macOS موقَّعة وموثَّقة (notarized).
+- القائمة مأخوذة من README والموقع. يحتاج تطبيق الويب إلى SharedArrayBuffer ويستخدم WebGPU في التفريغ عند توفره، مع الرجوع إلى WASM. ولغات التفريغ المدرجة في ملفات المصدر هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والصينية والسويدية. وتنزّل Regenerate حزمة صوت لكل لغة: نحو 140 MB للنماذ
+- Whisper Base أو Small؛ وParakeet v3 (الشيفرة)
+- Base نحو 200 MB وSmall نحو 600 MB وParakeet نحو 1.3 GB
+- 7 مدرجة؛ بلا العربية واليابانية والكورية
+- **Rescript محرر نص مفرَّغ في المقام الأول؛ أما الخط الزمني وإزالة كلمات الحشو وتمييز المتحدثين وإعادة توليد الصوت فتحيط به.** كل ما يلي ادعاءات من الشركة المصنِّعة مأخوذة من الموقع وREADME وملاحظات الإصدار، عدا قوائم النماذج واللغات وكلمات الحشو فهي مقروءة من ملفات المصدر.
+- التنظيف: نقرة واحدة تزيل "um" و"uh" وكلمات الحشو المشابهة، وأخرى تزيل الصمت الذي يبلغ 0.3 ثانية أو أكثر في الملف كله. وتغطي قوائم كلمات الحشو في ملفات المصدر الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية والصينية؛ ولا توجد قائمة عربية أو يابانية أو كورية.
+- التفريغ: Whisper Base أو Whisper Small مع طوابع زمنية لكل كلمة (وتدرج ملفات المصدر أيضًا نموذج Parakeet v3)، أو استيراد ملف ترجمة SRT أو VTT أو JSON موجود بدلًا من ذلك. واللغات المدرجة في ملفات المصدر هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والصينية والسويدية؛ أما العربية والياباني
+- المتحدثون: يجمّع تمييز المتحدثين التلقائي النص حسب من يتكلم، ويمكن إعادة تسمية المتحدثين. وتضيف ملاحظات الإصدار v1.2.6 إعدادًا لعدد المتحدثين المتوقع وإجراءً لإعادة التفريغ بإعدادات المتحدثين المحدَّثة.
+- لغات الواجهة: الألمانية والإنجليزية والإسبانية والفرنسية والإيطالية واليابانية والكورية والبرتغالية والسويدية والصينية (المبسطة والتقليدية)، بحسب ملاحظات الإصدارين v1.2.5 وv1.2.6.
+- غير مناسب: العمل الإنتاجي الذي يحتاج إلى إزالة الضوضاء أو التسجيل أو التحرير متعدد المسارات أو المؤثرات أو التعاون الجماعي أو الترجمات المدمجة بالتنسيق. وتقول [صفحة المقارنة مع Descript](https://www.getrescript.com/vs/descript) لدى الشركة المصنِّعة نفسها إن Rescript لا يوفر شيئًا من ذلك ويصدّر الترج
+- غير مناسب: التفريغ العربي أو الياباني أو الكوري إن أردت أن يفرّغه Rescript. فهذه اللغات ليست في قائمة التفريغ بملفات المصدر؛ واستيراد ترجمات SRT أو VTT أو JSON المصنوعة في أدوات أخرى هو البديل الذي تصفه الشركة المصنِّعة، ولم تختبره PromptQuorum.
+- يعرض GitHub الإصدار 1.2.3 في 3 أكتوبر 2026 والإصدار 1.2.4 في 5 أكتوبر 2026 والإصدار 1.2.5 في 29 أكتوبر 2026 والإصدار 1.2.6 في 15 ديسمبر 2026، مع تعديلات على الفرع الرئيسي حتى 21 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026). وتذكر ملاحظات 1.2.6 تحسين تمييز المتحدثين وإعدادًا لعدد المتحدثين المتوقع وإجراءً لإ
+- بحسب الشركة المصنِّعة، يعمل في المتصفح (يُنصح بمتصفح مبني على Chromium) وكتطبيق سطح مكتب لنظام macOS (Apple Silicon وIntel) وWindows وLinux. يسرد إصدار v1.2.6 ملف DMG وملف EXE للتثبيت وAppImage وحزمة DEB.
+- تصف الشركة المصنِّعة المشروع بأنه مفتوح المصدر، لكن ترخيصه PolyForm Noncommercial 1.0.0 الذي يمنع الاستخدام التجاري، ولذلك تصفه PromptQuorum بأنه متاح المصدر (source-available). الشيفرة علنية على GitHub والاستخدام غير التجاري مجاني، أما الاستخدام التجاري فيتطلب ترخيصًا مدفوعًا. وتصف بعض القوائم الخا
+- كم يبلغ سعر الترخيص التجاري لـ Rescript؟
+- لا تنشر الشركة المصنِّعة أي سعر. وبحسب شروط الاستخدام والصفحة الرئيسية، المقروءتين في 23 ديسمبر 2026، يتطلب الاستخدام التجاري ترخيصًا مدفوعًا منفصلًا يُطلب من المؤلف، وتقول الصفحة الرئيسية إن ميزات مدفوعة اختيارية قد تُضاف لاحقًا. ولم تجد PromptQuorum أي رقم في الصفحات التي قرأتها ولم تتواصل مع الشر
+- هل يفرّغ Rescript اللغة العربية؟
+- لا، بحسب شيفرته المصدرية. لغات التفريغ المدرجة في الإصدار v1.2.6 هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والصينية والسويدية، وتغطي قوائم كلمات الحشو اللغات نفسها ما عدا السويدية. والعربية واليابانية والكورية ليست من لغات التفريغ؛ واليابانية والكورية من لغات الواجهة فقط، أما العربية
+- هل Rescript بديل لـ Descript؟
+- تقدمه الشركة المصنِّعة كذلك للقص عبر النص المفرَّغ: فتقول [صفحة المقارنة](https://www.getrescript.com/vs/descript) لديها إن Descript يسجّل أيضًا ويتيح التعاون ويصلح الصوت ويحرر على مسارات متعددة، وإن Rescript لا يفعل شيئًا من ذلك. لم تقارن PromptQuorum بين التطبيقين ولا تتناول هنا ميزات Descript ولا
+- على الورق يغطي الكثير: قصّ كلمةً كلمة، وإزالة كلمات الحشو والصمت، وتمييز المتحدثين، وإعادة توليد الصوت، وتصديرًا لبرامج مونتاج أخرى. والتطوير نشط، مع أربعة إصدارات بين 3 أكتوبر و15 ديسمبر 2026 وتعديل في 21 ديسمبر 2026، بحسب GitHub (قُرئ في 23 ديسمبر 2026).
+- [موقع Rescript](https://getrescript.com) — الميزات والأسئلة الشائعة والتنزيلات، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://www.getrescript.com/privacy) — ما يبقى على الجهاز وما يُجمع، مؤرخة في 8 أغسطس 2026، قُرئت في 23 ديسمبر 2026.
+- [شروط الاستخدام](https://www.getrescript.com/terms) — الترخيص والقانون الحاكم وجهة الاتصال، مؤرخة في 8 أغسطس 2026، قُرئت في 23 ديسمبر 2026.
+- [سياسة الاستخدام المقبول](https://www.getrescript.com/acceptable-use) — قواعد الموافقة لميزة Regenerate وحدود الترخيص، قُرئت في 23 ديسمبر 2026.
+- [صفحة Regenerate](https://www.getrescript.com/regenerate-speech) — اللغات ونموذج الصوت وأحجام الحزم، قُرئت في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/wassgha/rescript) — الترخيص وتاريخ الإنشاء وآخر تعديل، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/wassgha/rescript#readme) — الميزات والتقنيات والقياس عن بُعد والترخيص، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/wassgha/rescript/releases) — تواريخ الإصدارات والحزم وملاحظات v1.2.6، قُرئت في 23 ديسمبر 2026.
+- [ملفات المصدر](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — قائمة النماذج ولغات التفريغ وقوائم كلمات الحشو في الإصدار v1.2.6، قُرئت في 23 ديسمبر 2026.
+- [Rescript مقابل Descript](https://www.getrescript.com/vs/descript) — ما تقول الشركة المصنِّعة إن Rescript لا يفعله، قُرئت في 23 ديسمبر 2026.
+
+## 2026-12-23 (vs origin/main)
+- Rescript Video Editor Review: Cut Video by Editing Text
+- Rescript 1.2.6 is a browser and desktop editor that transcribes video or audio with Whisper, lets you cut the footage by deleting words, and can respeak a line in the original speaker’s voice. According to its website and README, transcription, editing and export run on your own device and nothing i
+- Rescript is a source-available editor that cuts video and audio by deleting words in a Whisper transcript. Free for noncommercial use. Maker claims only.
+- Rescript: a source-available video and audio editor that cuts footage as you delete words from a Whisper transcript, with speaker labels and optional voice-cloned line fixes. Maker claims, untested.
+- **According to the maker (read on 23 December 2026), Rescript is a source-available editor, free for noncommercial use, that transcribes video and audio with Whisper on your own device and cuts the footage as you delete words.** PromptQuorum has not tested the app.
+- Repository created in July 2026; according to GitHub, read on 23 December 2026, version 1.2.6 was released on 15 December 2026 and the last commit on the main branch was on 21 December 2026.
+- It is developed in the open at [github.com/wassgha/rescript](https://github.com/wassgha/rescript), where the licence file credits Wassim Gharbi and contributors. The repository was created in July 2026; version 1.2.6 appeared on 15 December 2026 and the last commit on the main branch was on 21 Decem
+- The v1.2.6 release lists a DMG for macOS on Apple Silicon and on Intel, a setup EXE for Windows, and an AppImage and a DEB package for Linux. The README says desktop builds update themselves from GitHub Releases and that the macOS builds are signed and notarized.
+- The list comes from the README and the website. The web app needs SharedArrayBuffer and uses WebGPU for transcription when it is available, falling back to WASM. The transcription languages listed in the source code are English, Spanish, French, German, Portuguese, Chinese and Swedish. Regenerate do
+- Whisper Base or Small; Parakeet v3 (source code)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1.3 GB
+- 7 listed; Japanese and Korean not among them
+- **Rescript is first a transcript editor; the timeline, filler removal, speaker labels and voice regeneration sit around it.** All items below are maker claims from the website, the README and the release notes, except the model, language and filler-word lists, which are read from the source files.
+- Cleanup: one click removes "um", "uh" and similar fillers, and another removes silences of 0.3 seconds or more across the whole file. The filler-word lists in the source code cover English, German, French, Spanish, Portuguese and Chinese; no Japanese or Korean list is included.
+- Transcription: Whisper Base or Whisper Small with word timestamps (the source code also lists a Parakeet v3 model), or import an existing SRT, VTT or JSON caption file instead. The languages listed in the source code are English, Spanish, French, German, Portuguese, Chinese and Swedish; Japanese and
+- Speakers: automatic speaker labels group the transcript by who is talking, and speakers can be renamed. The v1.2.6 release notes add a setting for the expected number of speakers and a re-transcribe action that uses the updated speaker settings.
+- Interface languages: German, English, Spanish, French, Italian, Japanese, Korean, Portuguese, Swedish and Chinese (Simplified and Traditional), according to the v1.2.5 and v1.2.6 release notes.
+- Not a fit: production work that needs noise removal, recording, multitrack editing, effects, team collaboration or styled burned-in captions. The maker’s own [comparison with Descript](https://www.getrescript.com/vs/descript) says Rescript has none of these and exports SRT or VTT for captions.
+- Not a fit: Japanese or Korean speech, if you need Rescript to transcribe it. Neither language is on the transcription list in the source code; importing SRT, VTT or JSON captions made elsewhere is the alternative the maker describes, and PromptQuorum did not test it.
+- GitHub lists version 1.2.3 on 3 October 2026, 1.2.4 on 5 October 2026, 1.2.5 on 29 October 2026 and 1.2.6 on 15 December 2026, with commits on the main branch as recently as 21 December 2026 (read on 23 December 2026). The 1.2.6 notes list improved speaker diarization, a setting for the expected num
+- According to the maker, in a browser (Chromium-based recommended) and as desktop apps for macOS (Apple Silicon and Intel), Windows and Linux. The v1.2.6 release lists a DMG, a setup EXE, an AppImage and a DEB package.
+- The maker calls the project open source, but the licence is PolyForm Noncommercial 1.0.0, which bars commercial use, so PromptQuorum describes it as source-available. The code is public on GitHub and free for noncommercial use; commercial use needs a paid licence. Some third-party listings read on 2
+- How much does a commercial licence for Rescript cost?
+- The maker publishes no price. According to its terms and home page, read on 23 December 2026, commercial use needs a separate paid licence that you request from the author, and the home page says optional paid features may be added later. PromptQuorum found no figure on any page it read and did not 
+- Does Rescript transcribe Japanese or Korean?
+- Not according to its source code. The transcription languages listed at v1.2.6 are English, Spanish, French, German, Portuguese, Chinese and Swedish, and the filler-word lists cover the same languages except Swedish. Japanese and Korean are interface languages only. Importing SRT, VTT or JSON captio
+- Is Rescript an alternative to Descript?
+- The maker presents it as one for transcript-based cutting: its [comparison page](https://www.getrescript.com/vs/descript) says Descript also records, collaborates, repairs audio and edits multitrack, and that Rescript does none of these. PromptQuorum has not compared the two apps and does not cover 
+- On paper it covers a lot: word-level cuts, filler and silence removal, speaker labels, voice regeneration and exports for other editors. Development is active, with four releases between 3 October and 15 December 2026 and a commit on 21 December 2026, according to GitHub (read on 23 December 2026).
+- [Rescript website](https://getrescript.com) — features, FAQ and downloads, read on 23 December 2026.
+- [Privacy Policy](https://www.getrescript.com/privacy) — what stays on the device and what is collected, dated 8 August 2026, read on 23 December 2026.
+- [Terms of Use](https://www.getrescript.com/terms) — licence, governing law and contact, dated 8 August 2026, read on 23 December 2026.
+- [Acceptable Use Policy](https://www.getrescript.com/acceptable-use) — consent rules for Regenerate and licence limits, read on 23 December 2026.
+- [Regenerate page](https://www.getrescript.com/regenerate-speech) — languages, voice model and bundle sizes, read on 23 December 2026.
+- [GitHub repository](https://github.com/wassgha/rescript) — licence, creation date and last commit, read on 23 December 2026.
+- [README](https://github.com/wassgha/rescript#readme) — features, stack, telemetry and licence, read on 23 December 2026.
+- [GitHub releases](https://github.com/wassgha/rescript/releases) — release dates, packages and the v1.2.6 notes, read on 23 December 2026.
+- [Source files](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — model list, transcription languages and filler-word lists at v1.2.6, read on 23 December 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — what the maker says Rescript does not do, read on 23 December 2026.
+- Rescript 1.2.6 ist ein Editor für Browser und Desktop, der Video oder Audio mit Whisper transkribiert, das Material beim Löschen von Wörtern schneidet und eine Zeile mit der Stimme des ursprünglichen Sprechers neu sprechen kann. Laut Website und README laufen Transkription, Bearbeitung und Export au
+- Rescript schneidet Video und Audio durch Löschen von Wörtern im Whisper-Transkript. Kostenlos für nicht kommerzielle Nutzung. Laut Hersteller, ungetestet.
+- Rescript: Video- und Audio-Editor mit einsehbarem Quellcode, der beim Löschen von Wörtern aus einem Whisper-Transkript das Material schneidet. Herstellerangaben, ungetestet.
+- **Laut Hersteller (gelesen am 23. Dezember 2026) ist Rescript ein Editor mit einsehbarem Quellcode, kostenlos für nicht kommerzielle Nutzung, der Video und Audio mit Whisper auf Ihrem Gerät transkribiert und das Material beim Löschen von Wörtern schneidet.** PromptQuorum hat die App nicht getestet.
+- Repository im Juli 2026 angelegt; laut GitHub (gelesen am 23. Dezember 2026) erschien Version 1.2.6 am 15. Dezember 2026, der letzte Commit auf dem Hauptzweig stammt vom 21. Dezember 2026.
+- Er wird offen unter [github.com/wassgha/rescript](https://github.com/wassgha/rescript) entwickelt, wo die Lizenzdatei Wassim Gharbi und Mitwirkende nennt. Das Repository wurde im Juli 2026 angelegt; Version 1.2.6 erschien am 15. Dezember 2026, und der letzte Commit auf dem Hauptzweig stammt vom 21. 
+- Die Version v1.2.6 listet ein DMG für macOS auf Apple Silicon und Intel, eine Setup-EXE für Windows sowie ein AppImage und ein DEB-Paket für Linux. Laut README aktualisieren sich die Desktop-Builds über GitHub Releases selbst, und die macOS-Builds sind signiert und notarisiert.
+- Die Liste stammt aus README und Website. Die Web-App benötigt SharedArrayBuffer und nutzt für die Transkription WebGPU, sofern verfügbar, sonst WASM. Die in den Quelldateien aufgeführten Transkriptionssprachen sind Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Chinesisch und Schwedisch. R
+- Whisper Base oder Small; Parakeet v3 (Quellcode)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1,3 GB
+- 7 gelistet; Japanisch und Koreanisch nicht dabei
+- **Rescript ist zuerst ein Transkript-Editor; Zeitleiste, Füllwort-Entfernung, Sprecherlabels und Stimmregeneration ergänzen ihn.** Alle folgenden Punkte sind Herstellerangaben aus Website, README und Release-Notes, außer den Listen zu Modellen, Sprachen und Füllwörtern, die aus den Quelldateien gele
+- Bereinigung: Ein Klick entfernt „um“, „uh“ und ähnliche Füllwörter, ein weiterer entfernt Pausen ab 0,3 Sekunden in der ganzen Datei. Die Füllwort-Listen in den Quelldateien decken Englisch, Deutsch, Französisch, Spanisch, Portugiesisch und Chinesisch ab (für Deutsch etwa „äh“ und „ähm“); eine japan
+- Transkription: Whisper Base oder Whisper Small mit Wortzeitmarken (die Quelldateien nennen zusätzlich ein Modell Parakeet v3), oder stattdessen eine vorhandene SRT-, VTT- oder JSON-Untertiteldatei importieren. Aufgeführt sind in den Quelldateien Englisch, Spanisch, Französisch, Deutsch, Portugiesisc
+- Sprecher: Automatische Sprecherlabels gruppieren das Transkript danach, wer spricht, und Sprecher lassen sich umbenennen. Die Release-Notes zu v1.2.6 ergänzen eine Einstellung für die erwartete Sprecherzahl und eine Aktion zum erneuten Transkribieren mit den aktualisierten Sprechereinstellungen.
+- Oberflächensprachen: Deutsch, Englisch, Spanisch, Französisch, Italienisch, Japanisch, Koreanisch, Portugiesisch, Schwedisch und Chinesisch (vereinfacht und traditionell), laut den Release-Notes zu v1.2.5 und v1.2.6.
+- Nicht geeignet: Produktionsarbeit, die Rauschentfernung, Aufnahme, Mehrspurbearbeitung, Effekte, Teamzusammenarbeit oder gestaltete eingebrannte Untertitel braucht. Der [Vergleich des Herstellers mit Descript](https://www.getrescript.com/vs/descript) sagt, dass Rescript nichts davon bietet und Unter
+- Nicht geeignet: japanische oder koreanische Sprache, wenn Rescript sie transkribieren soll. Keine der beiden steht auf der Transkriptionsliste in den Quelldateien; SRT-, VTT- oder JSON-Untertitel aus anderen Werkzeugen zu importieren ist die vom Hersteller beschriebene Alternative, und PromptQuorum 
+- GitHub listet Version 1.2.3 am 3. Oktober 2026, 1.2.4 am 5. Oktober 2026, 1.2.5 am 29. Oktober 2026 und 1.2.6 am 15. Dezember 2026, mit Commits auf dem Hauptzweig zuletzt am 21. Dezember 2026 (gelesen am 23. Dezember 2026). Die Notes zu 1.2.6 nennen genauere Sprechererkennung, eine Einstellung für d
+- Laut Hersteller im Browser (Chromium-basiert empfohlen) und als Desktop-App für macOS (Apple Silicon und Intel), Windows und Linux. Die Version 1.2.6 listet ein DMG, eine Setup-EXE, ein AppImage und ein DEB-Paket.
+- Der Hersteller nennt das Projekt Open Source, doch die Lizenz ist PolyForm Noncommercial 1.0.0, die kommerzielle Nutzung ausschließt; PromptQuorum beschreibt es daher als Quellcode-einsehbar (source-available). Der Code ist auf GitHub öffentlich und für nicht kommerzielle Nutzung kostenlos; kommerzi
+- Was kostet eine kommerzielle Lizenz für Rescript?
+- Der Hersteller veröffentlicht keinen Preis. Laut Nutzungsbedingungen und Startseite, gelesen am 23. Dezember 2026, braucht kommerzielle Nutzung eine separate kostenpflichtige Lizenz, die Sie beim Autor anfragen, und die Startseite sagt, dass später optionale kostenpflichtige Funktionen hinzukommen k
+- Transkribiert Rescript Japanisch oder Koreanisch?
+- Laut Quellcode nicht. Die zu v1.2.6 aufgeführten Transkriptionssprachen sind Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Chinesisch und Schwedisch, und die Füllwort-Listen decken dieselben Sprachen außer Schwedisch ab. Japanisch und Koreanisch sind nur Oberflächensprachen. SRT-, VTT- od
+- Ist Rescript eine Alternative zu Descript?
+- Der Hersteller stellt es für das Schneiden per Transkript so dar: Seine [Vergleichsseite](https://www.getrescript.com/vs/descript) sagt, dass Descript zusätzlich aufnimmt, zusammenarbeitet, Audio repariert und mehrspurig bearbeitet und dass Rescript nichts davon tut. PromptQuorum hat die beiden Apps
+- Auf dem Papier deckt es viel ab: wortgenaue Schnitte, Entfernung von Füllwörtern und Pausen, Sprecherlabels, Stimmregeneration und Exporte für andere Editoren. Die Entwicklung ist aktiv, mit vier Releases zwischen dem 3. Oktober und 15. Dezember 2026 und einem Commit am 21. Dezember 2026, laut GitHu
+- [Rescript-Website](https://getrescript.com) — Funktionen, FAQ und Downloads, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://www.getrescript.com/privacy) — was auf dem Gerät bleibt und was erhoben wird, Stand 8. August 2026, gelesen am 23. Dezember 2026.
+- [Nutzungsbedingungen](https://www.getrescript.com/terms) — Lizenz, anwendbares Recht und Kontakt, Stand 8. August 2026, gelesen am 23. Dezember 2026.
+- [Richtlinie zur zulässigen Nutzung](https://www.getrescript.com/acceptable-use) — Einwilligungsregeln für Regenerate und Lizenzgrenzen, gelesen am 23. Dezember 2026.
+- [Regenerate-Seite](https://www.getrescript.com/regenerate-speech) — Sprachen, Stimmmodell und Paketgrößen, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/wassgha/rescript) — Lizenz, Erstellungsdatum und letzter Commit, gelesen am 23. Dezember 2026.
+- [README](https://github.com/wassgha/rescript#readme) — Funktionen, Technik, Telemetrie und Lizenz, gelesen am 23. Dezember 2026.
+- [GitHub Releases](https://github.com/wassgha/rescript/releases) — Release-Daten, Pakete und die Notes zu v1.2.6, gelesen am 23. Dezember 2026.
+- [Quelldateien](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — Modellliste, Transkriptionssprachen und Füllwort-Listen zu v1.2.6, gelesen am 23. Dezember 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — was Rescript laut Hersteller nicht kann, gelesen am 23. Dezember 2026.
+- Rescript 1.2.6 est un éditeur pour navigateur et bureau qui transcrit une vidéo ou un audio avec Whisper, coupe les images quand vous supprimez des mots et peut redire une phrase avec la voix du locuteur d’origine. Selon son site et son README, la transcription, le montage et l’export s’exécutent su
+- Rescript : éditeur vidéo et audio à code source disponible qui coupe les images quand vous supprimez des mots d’une transcription Whisper. Déclarations du fabricant, non testées.
+- **Rescript est un éditeur à code source disponible, gratuit hors usage commercial, qui transcrit vidéo et audio avec Whisper sur votre appareil et coupe les images en supprimant des mots, selon le fabricant (lu le 23 décembre 2026).** Non testé par PromptQuorum.
+- Dépôt créé en juillet 2026 ; selon GitHub (lu le 23 décembre 2026), la version 1.2.6 est sortie le 15 décembre 2026 et le dernier commit sur la branche principale date du 21 décembre 2026.
+- Il est développé en ouvert sur [github.com/wassgha/rescript](https://github.com/wassgha/rescript), où le fichier de licence cite Wassim Gharbi et les contributeurs. Le dépôt a été créé en juillet 2026 ; la version 1.2.6 est sortie le 15 décembre 2026 et le dernier commit sur la branche principale da
+- La version v1.2.6 propose un DMG pour macOS sur Apple Silicon et Intel, un EXE d’installation pour Windows, ainsi qu’un AppImage et un paquet DEB pour Linux. Selon le README, les builds de bureau se mettent à jour via GitHub Releases et les builds macOS sont signés et notarisés.
+- La liste vient du README et du site. L’application web exige SharedArrayBuffer et utilise WebGPU pour la transcription quand il est disponible, avec repli sur WASM. Les langues de transcription listées dans les fichiers sources sont l’anglais, l’espagnol, le français, l’allemand, le portugais, le ch
+- Whisper Base ou Small ; Parakeet v3 (code source)
+- Base ~200 Mo, Small ~600 Mo, Parakeet ~1,3 Go
+- 7 listées ; ni japonais ni coréen
+- **Rescript est d’abord un éditeur de transcription ; la timeline, le retrait des mots parasites, les étiquettes de locuteurs et la régénération de voix s’y ajoutent.** Tous les points ci-dessous sont des déclarations du fabricant, tirées du site, du README et des notes de version, sauf les listes de
+- Nettoyage : un clic retire « um », « uh » et les mots parasites similaires, un autre retire les silences de 0,3 seconde ou plus dans tout le fichier. Les listes de mots parasites des fichiers sources couvrent l’anglais, l’allemand, le français, l’espagnol, le portugais et le chinois ; il n’y a pas d
+- Transcription : Whisper Base ou Whisper Small avec horodatage par mot (les fichiers sources listent aussi un modèle Parakeet v3), ou import d’un fichier de sous-titres SRT, VTT ou JSON existant. Les fichiers sources listent l’anglais, l’espagnol, le français, l’allemand, le portugais, le chinois et 
+- Locuteurs : des étiquettes automatiques regroupent la transcription selon qui parle, et les locuteurs peuvent être renommés. Les notes de la v1.2.6 ajoutent un réglage pour le nombre de locuteurs attendu et une action de retranscription avec les réglages de locuteurs mis à jour.
+- Langues de l’interface : allemand, anglais, espagnol, français, italien, japonais, coréen, portugais, suédois et chinois (simplifié et traditionnel), selon les notes de version des v1.2.5 et v1.2.6.
+- Ne convient pas : un travail de production qui exige réduction de bruit, enregistrement, montage multipiste, effets, collaboration d’équipe ou sous-titres incrustés stylisés. La [comparaison du fabricant avec Descript](https://www.getrescript.com/vs/descript) indique que Rescript n’offre rien de cel
+- Ne convient pas : la parole en japonais ou en coréen, si vous voulez que Rescript la transcrive. Aucune de ces langues ne figure dans la liste de transcription des fichiers sources ; importer des sous-titres SRT, VTT ou JSON produits ailleurs est l’alternative décrite par le fabricant, et PromptQuor
+- GitHub liste la version 1.2.3 le 3 octobre 2026, la 1.2.4 le 5 octobre 2026, la 1.2.5 le 29 octobre 2026 et la 1.2.6 le 15 décembre 2026, avec des commits sur la branche principale jusqu’au 21 décembre 2026 (lu le 23 décembre 2026). Les notes de la 1.2.6 citent une diarisation des locuteurs amélioré
+- Selon le fabricant, dans un navigateur (basé sur Chromium recommandé) et en application de bureau pour macOS (Apple Silicon et Intel), Windows et Linux. La version 1.2.6 propose un DMG, un EXE d’installation, un AppImage et un paquet DEB.
+- Le fabricant qualifie le projet d’open source, mais la licence est PolyForm Noncommercial 1.0.0, qui interdit l’usage commercial ; PromptQuorum le décrit donc comme à code source disponible. Le code est public sur GitHub et gratuit pour un usage non commercial ; l’usage commercial exige une licence 
+- Combien coûte une licence commerciale de Rescript ?
+- Le fabricant ne publie aucun prix. Selon ses conditions d’utilisation et sa page d’accueil, lues le 23 décembre 2026, un usage commercial exige une licence payante distincte, à demander à l’auteur, et la page d’accueil indique que des fonctions payantes facultatives pourraient s’ajouter plus tard. P
+- Rescript transcrit-il le japonais ou le coréen ?
+- Pas selon son code source. Les langues de transcription listées pour la v1.2.6 sont l’anglais, l’espagnol, le français, l’allemand, le portugais, le chinois et le suédois, et les listes de mots parasites couvrent les mêmes langues, sauf le suédois. Le japonais et le coréen ne sont que des langues d’
+- Rescript est-il une alternative à Descript ?
+- Le fabricant le présente ainsi pour le montage par la transcription : sa [page de comparaison](https://www.getrescript.com/vs/descript) indique que Descript enregistre aussi, permet la collaboration, répare l’audio et gère le multipiste, et que Rescript ne fait rien de cela. PromptQuorum n’a pas com
+- Sur le papier, il couvre beaucoup : coupes au mot près, retrait des mots parasites et des silences, étiquettes de locuteurs, régénération de voix et exports pour d’autres logiciels de montage. Le développement est actif, avec quatre versions entre le 3 octobre et le 15 décembre 2026 et un commit le 
+- [Site de Rescript](https://getrescript.com) — fonctionnalités, FAQ et téléchargements, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://www.getrescript.com/privacy) — ce qui reste sur l’appareil et ce qui est collecté, datée du 8 août 2026, lue le 23 décembre 2026.
+- [Conditions d’utilisation](https://www.getrescript.com/terms) — licence, droit applicable et contact, datées du 8 août 2026, lues le 23 décembre 2026.
+- [Politique d’usage acceptable](https://www.getrescript.com/acceptable-use) — règles de consentement pour Regenerate et limites de licence, lue le 23 décembre 2026.
+- [Page Regenerate](https://www.getrescript.com/regenerate-speech) — langues, modèle de voix et tailles des packs, lue le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/wassgha/rescript) — licence, date de création et dernier commit, lu le 23 décembre 2026.
+- [README](https://github.com/wassgha/rescript#readme) — fonctionnalités, technologies, télémétrie et licence, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/wassgha/rescript/releases) — dates de versions, paquets et notes de la v1.2.6, lues le 23 décembre 2026.
+- [Fichiers sources](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — liste des modèles, langues de transcription et listes de mots parasites de la v1.2.6, lus le 23 décembre 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — ce que Rescript ne fait pas selon le fabricant, lu le 23 décembre 2026.
+- Rescript 1.2.6 es un editor para navegador y escritorio que transcribe vídeo o audio con Whisper, corta el material cuando borras palabras y puede volver a decir una frase con la voz del hablante original. Según su sitio web y su README, la transcripción, la edición y la exportación se ejecutan en t
+- Rescript: editor de vídeo y audio con el código fuente disponible que corta el material al borrar palabras de una transcripción de Whisper. Declaraciones del fabricante, sin probar.
+- **Según el fabricante (leído el 23 de diciembre de 2026), Rescript es un editor con código fuente disponible, gratis para uso no comercial, que transcribe vídeo y audio con Whisper en tu dispositivo y corta el material al borrar palabras.** PromptQuorum no ha probado la aplicación.
+- Repositorio creado en julio de 2026; según GitHub (leído el 23 de diciembre de 2026), la versión 1.2.6 salió el 15 de diciembre de 2026 y el último commit en la rama principal fue el 21 de diciembre de 2026.
+- Lo que sigue sin verificar
+- Se desarrolla en abierto en [github.com/wassgha/rescript](https://github.com/wassgha/rescript), donde el archivo de licencia cita a Wassim Gharbi y a los colaboradores. El repositorio se creó en julio de 2026; la versión 1.2.6 apareció el 15 de diciembre de 2026 y el último commit en la rama princip
+- La versión v1.2.6 incluye un DMG para macOS en Apple Silicon e Intel, un EXE de instalación para Windows y un AppImage y un paquete DEB para Linux. Según el README, las compilaciones de escritorio se actualizan solas desde GitHub Releases y las de macOS están firmadas y notarizadas.
+- La lista procede del README y del sitio web. La app web necesita SharedArrayBuffer y usa WebGPU para la transcripción cuando está disponible, con WASM como alternativa. Los idiomas de transcripción que figuran en los archivos fuente son inglés, español, francés, alemán, portugués, chino y sueco. Reg
+- Whisper Base o Small; Parakeet v3 (código fuente)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1,3 GB
+- 7 listados; sin japonés ni coreano
+- **Rescript es ante todo un editor de transcripciones; la línea de tiempo, la eliminación de muletillas, las etiquetas de hablantes y la regeneración de voz giran a su alrededor.** Todos los puntos siguientes son afirmaciones del fabricante tomadas del sitio web, del README y de las notas de versión,
+- Limpieza: un clic quita "um", "uh" y muletillas parecidas, y otro quita los silencios de 0,3 segundos o más en todo el archivo. Las listas de muletillas de los archivos fuente cubren inglés, alemán, francés, español, portugués y chino; no hay lista japonesa ni coreana.
+- Transcripción: Whisper Base o Whisper Small con marcas de tiempo por palabra (los archivos fuente listan además un modelo Parakeet v3), o importa en su lugar un archivo de subtítulos SRT, VTT o JSON existente. Los archivos fuente listan inglés, español, francés, alemán, portugués, chino y sueco; el 
+- Hablantes: las etiquetas automáticas agrupan la transcripción según quién habla, y los hablantes se pueden renombrar. Las notas de la v1.2.6 añaden un ajuste para el número esperado de hablantes y una acción de retranscripción con los ajustes de hablantes actualizados.
+- Idiomas de la interfaz: alemán, inglés, español, francés, italiano, japonés, coreano, portugués, sueco y chino (simplificado y tradicional), según las notas de las versiones v1.2.5 y v1.2.6.
+- Lo que sigue sin verificar
+- No encaja: un trabajo de producción que necesite reducción de ruido, grabación, edición multipista, efectos, colaboración en equipo o subtítulos incrustados con estilo. La [comparación del fabricante con Descript](https://www.getrescript.com/vs/descript) dice que Rescript no ofrece nada de eso y exp
+- No encaja: voz en japonés o coreano, si quieres que Rescript la transcriba. Ninguno de los dos idiomas figura en la lista de transcripción de los archivos fuente; importar subtítulos SRT, VTT o JSON hechos con otras herramientas es la alternativa que describe el fabricante, y PromptQuorum no la prob
+- GitHub lista la versión 1.2.3 el 3 de octubre de 2026, la 1.2.4 el 5 de octubre de 2026, la 1.2.5 el 29 de octubre de 2026 y la 1.2.6 el 15 de diciembre de 2026, con commits en la rama principal hasta el 21 de diciembre de 2026 (leído el 23 de diciembre de 2026). Las notas de la 1.2.6 citan una diar
+- Según el fabricante, en un navegador (se recomienda uno basado en Chromium) y como aplicación de escritorio para macOS (Apple Silicon e Intel), Windows y Linux. La versión 1.2.6 lista un DMG, un EXE de instalación, un AppImage y un paquete DEB.
+- El fabricante llama al proyecto de código abierto, pero la licencia es PolyForm Noncommercial 1.0.0, que prohíbe el uso comercial, así que PromptQuorum lo describe como de código fuente disponible. El código es público en GitHub y gratuito para uso no comercial; el uso comercial requiere una licenci
+- ¿Cuánto cuesta una licencia comercial de Rescript?
+- El fabricante no publica ningún precio. Según sus términos de uso y su página de inicio, leídos el 23 de diciembre de 2026, el uso comercial requiere una licencia de pago aparte que se solicita al autor, y la página de inicio dice que más adelante podrían añadirse funciones de pago opcionales. Promp
+- ¿Transcribe Rescript japonés o coreano?
+- No, según su código fuente. Los idiomas de transcripción listados en la v1.2.6 son inglés, español, francés, alemán, portugués, chino y sueco, y las listas de muletillas cubren los mismos idiomas salvo el sueco. El japonés y el coreano son solo idiomas de la interfaz. Importar subtítulos SRT, VTT o 
+- ¿Es Rescript una alternativa a Descript?
+- El fabricante lo presenta así para cortar por transcripción: su [página de comparación](https://www.getrescript.com/vs/descript) dice que Descript además graba, permite colaborar, repara audio y edita en multipista, y que Rescript no hace nada de eso. PromptQuorum no ha comparado las dos aplicacione
+- Sobre el papel cubre mucho: cortes palabra a palabra, eliminación de muletillas y silencios, etiquetas de hablantes, regeneración de voz y exportaciones para otros editores. El desarrollo está activo, con cuatro versiones entre el 3 de octubre y el 15 de diciembre de 2026 y un commit el 21 de diciem
+- [Sitio web de Rescript](https://getrescript.com) — funciones, preguntas frecuentes y descargas, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://www.getrescript.com/privacy) — qué se queda en el dispositivo y qué se recopila, con fecha del 8 de agosto de 2026, leída el 23 de diciembre de 2026.
+- [Términos de uso](https://www.getrescript.com/terms) — licencia, ley aplicable y contacto, con fecha del 8 de agosto de 2026, leídos el 23 de diciembre de 2026.
+- [Política de uso aceptable](https://www.getrescript.com/acceptable-use) — reglas de consentimiento para Regenerate y límites de la licencia, leída el 23 de diciembre de 2026.
+- [Página de Regenerate](https://www.getrescript.com/regenerate-speech) — idiomas, modelo de voz y tamaños de los paquetes, leída el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/wassgha/rescript) — licencia, fecha de creación y último commit, leído el 23 de diciembre de 2026.
+- [README](https://github.com/wassgha/rescript#readme) — funciones, tecnología, telemetría y licencia, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/wassgha/rescript/releases) — fechas de versiones, paquetes y las notas de la v1.2.6, leídas el 23 de diciembre de 2026.
+- [Archivos fuente](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — lista de modelos, idiomas de transcripción y listas de muletillas de la v1.2.6, leídos el 23 de diciembre de 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — lo que Rescript no hace según el fabricante, leído el 23 de diciembre de 2026.
+- O Rescript 1.2.6 é um editor para navegador e desktop que transcreve vídeo ou áudio com o Whisper, corta o material quando você apaga palavras e pode refazer uma fala com a voz do falante original. Segundo o site e o README, a transcrição, a edição e a exportação rodam no seu próprio dispositivo e n
+- Rescript: editor de vídeo e áudio com código-fonte disponível que corta o material ao apagar palavras de uma transcrição do Whisper. Declarações do fabricante, sem teste.
+- **Segundo o fabricante (lido em 23 de dezembro de 2026), o Rescript é um editor com código-fonte disponível, grátis para uso não comercial, que transcreve vídeo e áudio com Whisper no seu dispositivo e corta o material ao apagar palavras.** A PromptQuorum não testou o app.
+- Repositório criado em julho de 2026; segundo o GitHub (lido em 23 de dezembro de 2026), a versão 1.2.6 saiu em 15 de dezembro de 2026 e o último commit no ramo principal foi em 21 de dezembro de 2026.
+- O que continua sem verificação
+- Ele é desenvolvido abertamente em [github.com/wassgha/rescript](https://github.com/wassgha/rescript), onde o arquivo de licença cita Wassim Gharbi e colaboradores. O repositório foi criado em julho de 2026; a versão 1.2.6 apareceu em 15 de dezembro de 2026 e o último commit no ramo principal foi em 
+- A versão v1.2.6 lista um DMG para macOS em Apple Silicon e Intel, um EXE de instalação para Windows e um AppImage e um pacote DEB para Linux. Segundo o README, os builds desktop se atualizam sozinhos pelo GitHub Releases e os builds para macOS são assinados e notarizados.
+- A lista vem do README e do site. O app web precisa de SharedArrayBuffer e usa WebGPU na transcrição quando disponível, com WASM como alternativa. Os idiomas de transcrição listados nos arquivos-fonte são inglês, espanhol, francês, alemão, português, chinês e sueco. O Regenerate baixa um pacote de vo
+- Whisper Base ou Small; Parakeet v3 (código-fonte)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1,3 GB
+- 7 listados; sem japonês nem coreano
+- **O Rescript é antes de tudo um editor de transcrições; a linha do tempo, a remoção de vícios de linguagem, os rótulos de falantes e a regeneração de voz ficam ao redor dele.** Todos os itens abaixo são afirmações do fabricante, tiradas do site, do README e das notas de versão, exceto as listas de m
+- Limpeza: um clique remove "um", "uh" e vícios parecidos, e outro remove silêncios de 0,3 segundo ou mais no arquivo inteiro. As listas de vícios de linguagem nos arquivos-fonte cobrem inglês, alemão, francês, espanhol, português e chinês; não há lista em japonês nem em coreano.
+- Transcrição: Whisper Base ou Whisper Small com marcas de tempo por palavra (os arquivos-fonte listam também um modelo Parakeet v3), ou importe um arquivo de legendas SRT, VTT ou JSON já existente. Os arquivos-fonte listam inglês, espanhol, francês, alemão, português, chinês e sueco; japonês e corean
+- Falantes: rótulos automáticos agrupam a transcrição por quem está falando, e os falantes podem ser renomeados. As notas da v1.2.6 acrescentam um ajuste para o número esperado de falantes e uma ação de retranscrição com os ajustes de falantes atualizados.
+- Idiomas da interface: alemão, inglês, espanhol, francês, italiano, japonês, coreano, português, sueco e chinês (simplificado e tradicional), segundo as notas das versões v1.2.5 e v1.2.6.
+- O que continua sem verificação
+- Não serve: trabalho de produção que exija remoção de ruído, gravação, edição multipista, efeitos, colaboração em equipe ou legendas embutidas estilizadas. A [comparação do fabricante com o Descript](https://www.getrescript.com/vs/descript) diz que o Rescript não oferece nada disso e exporta legendas
+- Não serve: fala em japonês ou coreano, se você quiser que o Rescript a transcreva. Nenhum dos dois idiomas consta na lista de transcrição dos arquivos-fonte; importar legendas SRT, VTT ou JSON feitas em outras ferramentas é a alternativa que o fabricante descreve, e a PromptQuorum não a testou.
+- O GitHub lista a versão 1.2.3 em 3 de outubro de 2026, a 1.2.4 em 5 de outubro de 2026, a 1.2.5 em 29 de outubro de 2026 e a 1.2.6 em 15 de dezembro de 2026, com commits no ramo principal até 21 de dezembro de 2026 (lido em 23 de dezembro de 2026). As notas da 1.2.6 citam diarização de falantes melh
+- Segundo o fabricante, em um navegador (recomenda-se um baseado em Chromium) e como aplicativo de desktop para macOS (Apple Silicon e Intel), Windows e Linux. A versão 1.2.6 lista um DMG, um EXE de instalação, um AppImage e um pacote DEB.
+- O fabricante chama o projeto de código aberto, mas a licença é a PolyForm Noncommercial 1.0.0, que proíbe o uso comercial, então a PromptQuorum o descreve como de código-fonte disponível. O código é público no GitHub e gratuito para uso não comercial; o uso comercial exige uma licença paga. Algumas 
+- Quanto custa uma licença comercial do Rescript?
+- O fabricante não publica nenhum preço. Segundo os termos de uso e a página inicial, lidos em 23 de dezembro de 2026, o uso comercial exige uma licença paga separada, pedida ao autor, e a página inicial diz que recursos pagos opcionais podem ser acrescentados depois. A PromptQuorum não encontrou valo
+- O Rescript transcreve japonês ou coreano?
+- Não, segundo o código-fonte. Os idiomas de transcrição listados na v1.2.6 são inglês, espanhol, francês, alemão, português, chinês e sueco, e as listas de vícios de linguagem cobrem os mesmos idiomas, exceto o sueco. Japonês e coreano são apenas idiomas da interface. Importar legendas SRT, VTT ou JS
+- O Rescript é uma alternativa ao Descript?
+- O fabricante o apresenta assim para cortar por transcrição: sua [página de comparação](https://www.getrescript.com/vs/descript) diz que o Descript também grava, permite colaboração, repara áudio e edita em várias faixas, e que o Rescript não faz nada disso. A PromptQuorum não comparou os dois apps e
+- No papel ele cobre muita coisa: cortes palavra por palavra, remoção de vícios de linguagem e silêncios, rótulos de falantes, regeneração de voz e exportações para outros editores. O desenvolvimento está ativo, com quatro versões entre 3 de outubro e 15 de dezembro de 2026 e um commit em 21 de dezemb
+- [Site do Rescript](https://getrescript.com) — recursos, perguntas frequentes e downloads, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://www.getrescript.com/privacy) — o que fica no dispositivo e o que é coletado, datada de 8 de agosto de 2026, lida em 23 de dezembro de 2026.
+- [Termos de uso](https://www.getrescript.com/terms) — licença, lei aplicável e contato, datados de 8 de agosto de 2026, lidos em 23 de dezembro de 2026.
+- [Política de uso aceitável](https://www.getrescript.com/acceptable-use) — regras de consentimento para o Regenerate e limites da licença, lida em 23 de dezembro de 2026.
+- [Página do Regenerate](https://www.getrescript.com/regenerate-speech) — idiomas, modelo de voz e tamanhos dos pacotes, lida em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/wassgha/rescript) — licença, data de criação e último commit, lido em 23 de dezembro de 2026.
+- [README](https://github.com/wassgha/rescript#readme) — recursos, tecnologia, telemetria e licença, lido em 23 de dezembro de 2026.
+- [Versões do GitHub](https://github.com/wassgha/rescript/releases) — datas de versões, pacotes e as notas da v1.2.6, lidas em 23 de dezembro de 2026.
+- [Arquivos-fonte](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — lista de modelos, idiomas de transcrição e listas de vícios de linguagem da v1.2.6, lidos em 23 de dezembro de 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — o que o Rescript não faz segundo o fabricante, lido em 23 de dezembro de 2026.
+- Rescript 1.2.6は、Whisperで動画や音声を文字起こしし、単語を削除するだけで映像をカットでき、元の話者の声でセリフを言い直すこともできる、ブラウザ／デスクトップ向けのエディターです。公式サイトとREADMEによると、文字起こし・編集・書き出しはすべて手元のデバイス上で行われ、何もアップロードされません。ライセンスはPolyForm Noncommercial 1.0.0のため、商用利用には有償ライセンスが必要です。本レビューは公式サイト、リリース情報を含むGitHubリポジトリ、プライバシー・利用規約・許容される利用のページに基づき、2026年12月23日に読み取りました。P
+- Rescriptは、Whisperの文字起こしから単語を削除して動画・音声をカットできるソース公開型エディターです。非商用は無料。メーカーの記載を整理しました。
+- Rescript：Whisperの文字起こしから単語を削除して映像をカットできるソース公開型の動画・音声エディター。話者ラベルと声のクローンによるセリフ修正に対応。メーカーの記載。
+- **Rescriptは、非商用は無料のソース公開型エディターで、メーカーによると（2026年12月23日に読み取った情報）、手元のデバイス上でWhisperにより動画・音声を文字起こしし、文字起こしから単語を削除すると映像をカットします。** ブラウザおよびmacOS・Windows・Linux向けデスクトップアプリで動作し、話者の声でセリフを言い直すことができ、動画・音声・字幕・他の編集ソフト向けタイムラインを書き出せます。商用利用には有償ライセンスが必要で、PromptQuorumは実機で検証していません。
+- リポジトリは2026年7月に作成され、GitHubによると（2026年12月23日に読み取った）、バージョン1.2.6は2026年12月15日に公開、メインブランチの最終コミットは2026年12月21日です。
+- [github.com/wassgha/rescript](https://github.com/wassgha/rescript)で公開開発されており、ライセンスファイルにはWassim Gharbi氏と貢献者の名前が記されています。リポジトリは2026年7月に作成され、バージョン1.2.6は2026年12月15日に公開、メインブランチの最終コミットは2026年12月21日です（GitHub、2026年12月23日に読み取った情報）。開発は活発で、放置プロジェクトの警告は該当しません。メーカーはこのプロジェクトをオープンソースと呼んでいますが、ライセンスが商用利用を禁じているため、Promp
+- v1.2.6のリリースには、Apple SiliconとIntel向けのmacOS用DMG、Windows用セットアップEXE、Linux用のAppImageとDEBパッケージが並んでいます。READMEによると、デスクトップ版はGitHub Releasesから自動更新され、macOS版は署名・公証済みです。
+- 一覧はREADMEと公式サイトに基づきます。Webアプリは SharedArrayBuffer を必要とし、利用可能ならWebGPUで文字起こしを行い、なければWASMにフォールバックします。リポジトリのソースファイルに記載された文字起こし言語は、英語、スペイン語、フランス語、ドイツ語、ポルトガル語、中国語、スウェーデン語です。Regenerateは言語ごとに音声バンドルをダウンロードし、メーカーによると高速モデルは約140 MB、高品質モデルは約360 MBです。PromptQuorumはメモリ使用量や速度を測定していません。Parakeet v3モデル、モデルサイズ、言語リストは、公式サイ
+- Whisper BaseまたはSmall、Parakeet v3（ソースコード）
+- Base約200 MB、Small約600 MB、Parakeet約1.3 GB
+- **Rescriptはまず文字起こしエディターであり、タイムライン、フィラー除去、話者ラベル、音声の再生成がその周りに加わります。** 以下は、公式サイト、README、リリースノートに基づくメーカーの主張です。ただしモデル、言語、フィラーのリストはソースファイルから読み取った内容です。
+- クリーンアップ：ワンクリックで「um」「uh」などのフィラーを除去し、別のワンクリックでファイル全体の0.3秒以上の無音を除去します。ソースファイルのフィラー語リストは英語、ドイツ語、フランス語、スペイン語、ポルトガル語、中国語が対象で、日本語と韓国語のリストはありません。
+- 文字起こし：単語タイムスタンプ付きのWhisper BaseまたはWhisper Small（ソースファイルにはParakeet v3モデルも記載）。既存のSRT・VTT・JSON字幕ファイルを読み込むこともできます。ソースファイルに記載の言語は英語、スペイン語、フランス語、ドイツ語、ポルトガル語、中国語、スウェーデン語で、日本語と韓国語は含まれません。
+- 話者：自動の話者ラベルが文字起こしを話している人ごとにまとめ、話者名の変更もできます。v1.2.6のリリースノートでは、想定する話者数の設定と、更新した話者設定での再文字起こし操作が加わりました。
+- インターフェース言語：ドイツ語、英語、スペイン語、フランス語、イタリア語、日本語、韓国語、ポルトガル語、スウェーデン語、中国語（簡体字・繁体字）。v1.2.5とv1.2.6のリリースノートによります。
+- 向かない人：ノイズ除去、録音、マルチトラック編集、エフェクト、チーム共同作業、装飾付きの焼き込み字幕が必要な制作現場。メーカー自身の[Descriptとの比較ページ](https://www.getrescript.com/vs/descript)は、Rescriptにこれらはなく、字幕はSRTまたはVTTで書き出すと述べています。
+- 向かない人：日本語または韓国語の音声をRescriptで文字起こししたい人。ソースファイルの文字起こし言語リストに、どちらの言語もありません。他のツールで作ったSRT・VTT・JSON字幕を読み込むのがメーカーの説明する代替手段ですが、PromptQuorumは試していません。
+- GitHubには、バージョン1.2.3が2026年10月3日、1.2.4が2026年10月5日、1.2.5が2026年10月29日、1.2.6が2026年12月15日と記載され、メインブランチのコミットは2026年12月21日まであります（2026年12月23日に読み取った）。1.2.6のノートには、話者分離の精度向上、想定話者数の設定、再文字起こし操作、スウェーデン語、ParakeetのWebGPU修正が挙げられています。デスクトップアプリはGitHub Releasesで更新を確認します。
+- メーカーによると、ブラウザ（Chromiumベース推奨）と、macOS（Apple SiliconおよびIntel）・Windows・Linux向けのデスクトップアプリで動作します。v1.2.6のリリースにはDMG、セットアップEXE、AppImage、DEBパッケージが掲載されています。
+- メーカーはオープンソースと呼んでいますが、ライセンスは商用利用を禁じるPolyForm Noncommercial 1.0.0であるため、PromptQuorumはソース公開型と表現しています。コードはGitHubで公開され、非商用利用は無料です。商用利用には有償ライセンスが必要です。2026年12月23日に読み取った一部の第三者の掲載ページは、コードをMITライセンスと説明していますが、LICENSEファイルはPolyForm Noncommercial 1.0.0を示し、READMEは、MITで公開済みの旧リリースはそのバージョンに限りMITのままだとしています。
+- メーカーは価格を公開していません。2026年12月23日に読み取った利用規約とトップページによると、商用利用には作者に依頼する別の有償ライセンスが必要で、トップページはオプションの有料機能が後から追加される可能性があるとしています。PromptQuorumは読んだどのページにも金額を見つけられず、メーカーにも問い合わせていません。
+- Rescriptは日本語の文字起こしに対応していますか？
+- ソースコードによると対応していません。v1.2.6に記載された文字起こし言語は英語、スペイン語、フランス語、ドイツ語、ポルトガル語、中国語、スウェーデン語で、フィラー語リストもスウェーデン語を除き同じ言語が対象です。日本語と韓国語はインターフェース言語としてのみ使えます。他のツールで作ったSRT・VTT・JSON字幕を読み込むのがメーカーの説明する代替手段で、PromptQuorumは試していません。
+- RescriptはDescriptの代わりになりますか？
+- メーカーは、文字起こしによるカットについてはそうだとしています。[比較ページ](https://www.getrescript.com/vs/descript)は、Descriptには録音、共同作業、音声修復、マルチトラック編集もあるが、Rescriptにはどれもないと述べています。PromptQuorumは2つのアプリを比較しておらず、ここではDescriptの機能や価格を扱いません。
+- 仕様の上では、単語単位のカット、フィラーと無音の除去、話者ラベル、音声の再生成、他の編集ソフト向け書き出しと、幅広くカバーしています。開発は活発で、2026年10月3日から12月15日の間に4回のリリースがあり、2026年12月21日にもコミットがあります（GitHub、2026年12月23日に読み取った情報）。
+- [Rescript公式サイト](https://getrescript.com) — 機能、FAQ、ダウンロード。2026年12月23日に読み取った。
+- [プライバシーポリシー](https://www.getrescript.com/privacy) — デバイスに留まるものと収集されるもの。2026年8月8日付、2026年12月23日に読み取った。
+- [利用規約](https://www.getrescript.com/terms) — ライセンス、準拠法、連絡先。2026年8月8日付、2026年12月23日に読み取った。
+- [許容される利用ポリシー](https://www.getrescript.com/acceptable-use) — Regenerateの同意ルールとライセンスの制限。2026年12月23日に読み取った。
+- [Regenerateのページ](https://www.getrescript.com/regenerate-speech) — 対応言語、音声モデル、バンドルサイズ。2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/wassgha/rescript) — ライセンス、作成日、最終コミット。2026年12月23日に読み取った。
+- [README](https://github.com/wassgha/rescript#readme) — 機能、技術構成、テレメトリー、ライセンス。2026年12月23日に読み取った。
+- [GitHubリリース](https://github.com/wassgha/rescript/releases) — リリース日、パッケージ、v1.2.6のリリースノート。2026年12月23日に読み取った。
+- [ソースファイル](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — v1.2.6のモデル一覧、文字起こし言語、フィラー語リスト。2026年12月23日に読み取った。
+- [RescriptとDescriptの比較](https://www.getrescript.com/vs/descript) — メーカーがRescriptにないと述べている機能。2026年12月23日に読み取った。
+- Rescript 1.2.6 是一款浏览器和桌面编辑器，用 Whisper 转写视频或音频，删除文字即可剪掉对应画面，还能用原说话人的声音重说一句台词。根据其官网和 README，转写、编辑和导出都在你自己的设备上完成，不会上传任何内容。许可证为 PolyForm Noncommercial 1.0.0，商业使用需要付费许可。本点评基于官网、含发布记录的 GitHub 仓库，以及隐私、条款和可接受使用页面，读取日期为 2026 年 12 月 23 日。PromptQuorum 没有实际测试过该应用。
+- Rescript 是一款源码可见的编辑器，在 Whisper 转写文本中删除词语即可剪辑视频和音频，非商业使用免费。以下整理了厂商的说法和未核实的部分。
+- Rescript：源码可见的视频和音频编辑器，在 Whisper 转写文本中删除词语即可剪掉画面，带说话人标签和克隆声音的台词修正。厂商的说法。
+- **Rescript 是一款源码可见、非商业使用免费的编辑器，据厂商称（读取于 2026 年 12 月 23 日）用 Whisper 在你自己的设备上转写视频和音频，在转写文本中删除词语即可剪掉对应画面。** 它可在浏览器中运行，也有适用于 macOS、Windows 和 Linux 的桌面应用，能用说话人的声音重说一句台词，并导出视频、音频、字幕或供其他剪辑软件使用的时间线。商业使用需要付费许可，PromptQuorum 没有测试过该应用。
+- 仓库创建于 2026 年 7 月；据 GitHub（读取于 2026 年 12 月 23 日），1.2.6 版本发布于 2026 年 12 月 15 日，主分支最后一次提交在 2026 年 12 月 21 日。
+- 它在 [github.com/wassgha/rescript](https://github.com/wassgha/rescript) 公开开发，许可证文件署名为 Wassim Gharbi 和贡献者。仓库创建于 2026 年 7 月；1.2.6 版本发布于 2026 年 12 月 15 日，主分支最后一次提交在 2026 年 12 月 21 日（GitHub，读取于 2026 年 12 月 23 日），因此开发活跃，不适用停滞项目警告。厂商称该项目为开源；由于许可证禁止商业使用，PromptQuorum 将其描述为源码可见。官网和隐私页面没有写明公司名称、地址或运营者信息，只提到一个独立
+- v1.2.6 版本提供适用于 Apple Silicon 和 Intel 的 macOS DMG、Windows 安装程序 EXE，以及 Linux 的 AppImage 和 DEB 包。README 称桌面版会通过 GitHub Releases 自动更新，macOS 版已签名并经过公证。
+- 以下清单来自 README 和官网。Web 应用需要 SharedArrayBuffer，转写时在可用时使用 WebGPU，否则回退到 WASM。源文件中列出的转写语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语。Regenerate 会为每种语言下载一个语音包：据厂商称，较快的模型约 140 MB，质量更高的模型约 360 MB。PromptQuorum 没有测量内存占用或速度。Parakeet v3 模型、模型大小和语言列表来自 [v1.2.6 的源文件](https://github.com/wassgha/rescript/tree/v1.2.6/lib)，而非官网或 READ
+- Whisper Base 或 Small；Parakeet v3（源码）
+- Base 约 200 MB，Small 约 600 MB，Parakeet 约 1.3 GB
+- **Rescript 首先是一款转写文本编辑器；时间线、口头禅清理、说话人标签和语音重新生成都围绕它展开。** 以下各项为厂商在官网、README 和发布说明中的说法，但模型、语言和口头禅列表读取自源文件。
+- 清理：一键去除 "um"、"uh" 等口头禅，另一键去除整个文件中 0.3 秒以上的静音。源文件中的口头禅列表涵盖英语、德语、法语、西班牙语、葡萄牙语和中文，没有日语或韩语列表。
+- 转写：带逐词时间戳的 Whisper Base 或 Whisper Small（源文件还列出 Parakeet v3 模型），也可改为导入现有的 SRT、VTT 或 JSON 字幕文件。源文件列出的语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语；日语和韩语不在其中。
+- 说话人：自动说话人标签按发言人对转写文本分组，说话人可以重命名。v1.2.6 发布说明新增了预期说话人数设置，以及使用更新后的说话人设置重新转写的操作。
+- 界面语言：德语、英语、西班牙语、法语、意大利语、日语、韩语、葡萄牙语、瑞典语和中文（简体和繁体），依据 v1.2.5 和 v1.2.6 发布说明。
+- 不适合：需要降噪、录制、多轨编辑、特效、团队协作或带样式的内嵌字幕的制作工作。厂商自己的[与 Descript 对比页面](https://www.getrescript.com/vs/descript)称 Rescript 没有这些功能，字幕以 SRT 或 VTT 导出。
+- 不适合：希望用 Rescript 转写日语或韩语语音的人。源文件的转写语言列表中没有这两种语言；导入在其他工具中生成的 SRT、VTT 或 JSON 字幕是厂商描述的替代办法，PromptQuorum 没有测试过。
+- GitHub 显示 1.2.3 版本发布于 2026 年 10 月 3 日，1.2.4 于 2026 年 10 月 5 日，1.2.5 于 2026 年 10 月 29 日，1.2.6 于 2026 年 12 月 15 日，主分支最近一次提交在 2026 年 12 月 21 日（读取于 2026 年 12 月 23 日）。1.2.6 的说明列出了改进的说话人区分、预期说话人数设置、重新转写操作、瑞典语和 Parakeet WebGPU 修复。桌面应用会向 GitHub Releases 检查更新。
+- 据厂商称，可在浏览器中运行（推荐基于 Chromium 的浏览器），也有适用于 macOS（Apple Silicon 和 Intel）、Windows 和 Linux 的桌面应用。v1.2.6 版本列出了 DMG、安装 EXE、AppImage 和 DEB 包。
+- 厂商称该项目是开源的，但其许可证是禁止商业使用的 PolyForm Noncommercial 1.0.0，因此 PromptQuorum 将其描述为源码可见（source-available）。代码在 GitHub 上公开，非商业使用免费；商业使用需要付费许可。2026 年 12 月 23 日读取的一些第三方列表把该代码描述为 MIT 许可；LICENSE 文件写的是 PolyForm Noncommercial 1.0.0，README 称此前以 MIT 发布的旧版本仅这些版本仍为 MIT。
+- 厂商没有公布价格。据 2026 年 12 月 23 日读取的使用条款和首页，商业使用需要向作者另行申请付费许可，首页还称以后可能增加可选的付费功能。PromptQuorum 在读取的所有页面中都没有找到具体金额，也没有联系厂商。
+- 据源代码，v1.2.6 列出的转写语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语，口头禅列表涵盖相同语言（瑞典语除外）。日语和韩语只是界面语言。导入在其他工具中生成的 SRT、VTT 或 JSON 字幕是厂商描述的替代办法；PromptQuorum 没有测试过。
+- Rescript 可以替代 Descript 吗？
+- 厂商把它定位为基于转写文本剪辑的替代品：其[对比页面](https://www.getrescript.com/vs/descript)称 Descript 还能录制、协作、修复音频和多轨编辑，而 Rescript 都没有这些功能。PromptQuorum 没有对比过这两款应用，这里也不涉及 Descript 的功能或价格。
+- 从纸面上看，它覆盖面很广：逐词剪切、口头禅和静音清理、说话人标签、语音重新生成，以及面向其他剪辑软件的导出。开发活跃，2026 年 10 月 3 日至 12 月 15 日之间发布了四个版本，2026 年 12 月 21 日仍有提交（GitHub，读取于 2026 年 12 月 23 日）。
+- [Rescript 官网](https://getrescript.com) — 功能、常见问题和下载，读取于 2026 年 12 月 23 日。
+- [隐私政策](https://www.getrescript.com/privacy) — 哪些内容留在设备上、收集哪些数据，日期为 2026 年 8 月 8 日，读取于 2026 年 12 月 23 日。
+- [使用条款](https://www.getrescript.com/terms) — 许可证、适用法律和联系方式，日期为 2026 年 8 月 8 日，读取于 2026 年 12 月 23 日。
+- [可接受使用政策](https://www.getrescript.com/acceptable-use) — Regenerate 的同意规则和许可证限制，读取于 2026 年 12 月 23 日。
+- [Regenerate 页面](https://www.getrescript.com/regenerate-speech) — 语言、语音模型和语音包大小，读取于 2026 年 12 月 23 日。
+- [GitHub 仓库](https://github.com/wassgha/rescript) — 许可证、创建日期和最后一次提交，读取于 2026 年 12 月 23 日。
+- [README](https://github.com/wassgha/rescript#readme) — 功能、技术栈、遥测和许可证，读取于 2026 年 12 月 23 日。
+- [GitHub 发布页](https://github.com/wassgha/rescript/releases) — 发布日期、安装包和 v1.2.6 发布说明，读取于 2026 年 12 月 23 日。
+- [源文件](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — v1.2.6 的模型列表、转写语言和口头禅列表，读取于 2026 年 12 月 23 日。
+- [Rescript 与 Descript 对比](https://www.getrescript.com/vs/descript) — 厂商称 Rescript 不具备的功能，读取于 2026 年 12 月 23 日。
+- Rescript 리뷰: 전사 텍스트로 영상을 편집하는 도구
+- Rescript 1.2.6은 Whisper로 영상이나 오디오를 전사하고, 단어를 지우면 해당 장면이 잘리며, 원래 화자의 목소리로 문장을 다시 말하게 할 수도 있는 브라우저·데스크톱 편집기입니다. 공식 웹사이트와 README에 따르면 전사, 편집, 내보내기가 모두 사용자의 기기에서 실행되며 아무것도 업로드되지 않습니다. 라이선스는 PolyForm Noncommercial 1.0.0이므로 상업적 이용에는 유료 라이선스가 필요합니다. 이 리뷰는 공식 웹사이트, 릴리스가 포함된 GitHub 저장소, 개인정보·이용 약관·허용 가능한 사용 
+- Rescript는 Whisper 전사 텍스트에서 단어를 지우면 영상과 오디오가 잘리는 소스 공개형 편집기입니다. 비상업적 이용은 무료입니다. 제조사의 설명을 정리했습니다.
+- Rescript: Whisper 전사 텍스트에서 단어를 지우면 장면이 잘리는 소스 공개형 영상·오디오 편집기로, 화자 구분과 복제 음성 문장 수정을 지원합니다. 제조사의 설명.
+- **Rescript는 비상업적 이용은 무료인 소스 공개형 편집기로, 제조사에 따르면(2026년 12월 23일에 읽음) 사용자의 기기에서 Whisper로 영상과 오디오를 전사하고 전사 텍스트에서 단어를 지우면 해당 장면을 자릅니다.** 브라우저와 macOS·Windows·Linux용 데스크톱 앱에서 실행되며, 화자의 목소리로 문장을 다시 말하게 할 수 있고, 영상·오디오·자막·다른 편집 소프트웨어용 타임라인을 내보냅니다. 상업적 이용에는 유료 라이선스가 필요하며 PromptQuorum은 앱을 테스트하지 않았습니다.
+- 저장소는 2026년 7월에 만들어졌고, GitHub에 따르면(2026년 12월 23일에 읽음) 버전 1.2.6은 2026년 12월 15일에 나왔으며, 메인 브랜치의 마지막 커밋은 2026년 12월 21일입니다.
+- [github.com/wassgha/rescript](https://github.com/wassgha/rescript)에서 공개적으로 개발되며, 라이선스 파일에는 Wassim Gharbi와 기여자가 명시되어 있습니다. 저장소는 2026년 7월에 만들어졌고 버전 1.2.6은 2026년 12월 15일에 나왔으며 메인 브랜치의 마지막 커밋은 2026년 12월 21일(GitHub, 2026년 12월 23일에 읽음)이므로, 개발은 활발하고 방치된 프로젝트 경고는 적용되지 않습니다. 제조사는 이 프로젝트를 오픈 소스라고 부르지만 라이선스가 상
+- v1.2.6 릴리스에는 Apple Silicon과 Intel용 macOS DMG, Windows용 설치 EXE, Linux용 AppImage와 DEB 패키지가 있습니다. README에 따르면 데스크톱 빌드는 GitHub Releases에서 자동으로 업데이트되며 macOS 빌드는 서명 및 공증되었습니다.
+- 이 목록은 README와 웹사이트에서 가져왔습니다. 웹 앱은 SharedArrayBuffer가 필요하고 가능하면 WebGPU로 전사하며 그렇지 않으면 WASM으로 대체합니다. 소스 파일에 나열된 전사 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 중국어, 스웨덴어입니다. Regenerate는 언어마다 음성 번들을 내려받으며, 제조사에 따르면 빠른 모델은 약 140 MB, 고품질 모델은 약 360 MB입니다. PromptQuorum은 메모리 사용량이나 속도를 측정하지 않았습니다. Parakeet v3 모델, 모델 크기, 언
+- Whisper Base 또는 Small, Parakeet v3(소스 코드)
+- Base 약 200 MB, Small 약 600 MB, Parakeet 약 1.3 GB
+- **Rescript는 먼저 전사 텍스트 편집기이며, 타임라인, 군말 제거, 화자 구분, 음성 재생성이 그 주변에 있습니다.** 아래 항목은 웹사이트, README, 릴리스 노트에 나온 제조사의 주장입니다. 다만 모델, 언어, 군말 목록은 소스 파일에서 읽은 내용입니다.
+- 정리: 한 번의 클릭으로 "um", "uh" 같은 군말을 제거하고, 다른 한 번의 클릭으로 파일 전체의 0.3초 이상 무음을 제거합니다. 소스 파일의 군말 목록은 영어, 독일어, 프랑스어, 스페인어, 포르투갈어, 중국어를 다루며 한국어와 일본어 목록은 없습니다.
+- 전사: 단어별 타임스탬프가 있는 Whisper Base 또는 Whisper Small(소스 파일에는 Parakeet v3 모델도 나열)을 쓰거나, 기존 SRT, VTT, JSON 자막 파일을 대신 불러옵니다. 소스 파일에 나열된 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 중국어, 스웨덴어이며 한국어와 일본어는 없습니다.
+- 화자: 자동 화자 구분이 전사 텍스트를 말하는 사람별로 묶으며 화자 이름을 바꿀 수 있습니다. v1.2.6 릴리스 노트에는 예상 화자 수 설정과, 갱신된 화자 설정으로 다시 전사하는 동작이 추가되었다고 나옵니다.
+- 인터페이스 언어: 독일어, 영어, 스페인어, 프랑스어, 이탈리아어, 일본어, 한국어, 포르투갈어, 스웨덴어, 중국어(간체·번체). v1.2.5와 v1.2.6 릴리스 노트 기준입니다.
+- 적합하지 않음: 노이즈 제거, 녹음, 멀티트랙 편집, 효과, 팀 협업, 스타일이 적용된 번인 자막이 필요한 제작 작업. 제조사 자체의 [Descript 비교 페이지](https://www.getrescript.com/vs/descript)는 Rescript에 이런 기능이 없고 자막은 SRT나 VTT로 내보낸다고 밝힙니다.
+- 적합하지 않음: 한국어나 일본어 음성을 Rescript로 전사하려는 경우. 소스 파일의 전사 언어 목록에 두 언어 모두 없습니다. 다른 도구로 만든 SRT, VTT, JSON 자막을 불러오는 것이 제조사가 설명하는 대안이지만 PromptQuorum은 테스트하지 않았습니다.
+- GitHub에는 버전 1.2.3이 2026년 10월 3일, 1.2.4가 2026년 10월 5일, 1.2.5가 2026년 10월 29일, 1.2.6이 2026년 12월 15일로 기재되어 있고, 메인 브랜치 커밋은 2026년 12월 21일까지 있습니다(2026년 12월 23일에 읽음). 1.2.6 노트에는 화자 구분 정확도 개선, 예상 화자 수 설정, 재전사 동작, 스웨덴어, Parakeet WebGPU 수정이 나열되어 있습니다. 데스크톱 앱은 GitHub Releases에서 업데이트를 확인합니다.
+- 제조사에 따르면 브라우저(Chromium 기반 권장)와 macOS(Apple Silicon 및 Intel), Windows, Linux용 데스크톱 앱에서 실행됩니다. v1.2.6 릴리스에는 DMG, 설치용 EXE, AppImage, DEB 패키지가 올라와 있습니다.
+- 제조사는 이 프로젝트를 오픈소스라고 부르지만, 라이선스는 상업적 이용을 금지하는 PolyForm Noncommercial 1.0.0이므로 PromptQuorum은 이를 소스 공개형(source-available)으로 설명합니다. 코드는 GitHub에 공개되어 있으며 비상업적 이용은 무료이고, 상업적 이용에는 유료 라이선스가 필요합니다. 2026년 12월 23일에 읽은 일부 제3자 목록은 코드를 MIT 라이선스라고 설명하지만, LICENSE 파일은 PolyForm Noncommercial 1.0.0을 명시하고 README는 MIT로 
+- Rescript의 상업용 라이선스는 얼마입니까?
+- 제조사는 가격을 공개하지 않습니다. 2026년 12월 23일에 읽은 이용 약관과 홈페이지에 따르면 상업적 이용에는 작성자에게 요청하는 별도의 유료 라이선스가 필요하며, 홈페이지는 선택형 유료 기능이 나중에 추가될 수 있다고 밝힙니다. PromptQuorum은 읽은 어떤 페이지에서도 금액을 찾지 못했고 제조사에 문의하지도 않았습니다.
+- 소스 코드에 따르면 지원하지 않습니다. v1.2.6에 나열된 전사 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 중국어, 스웨덴어이며, 군말 목록도 스웨덴어를 제외한 같은 언어를 다룹니다. 한국어와 일본어는 인터페이스 언어로만 쓸 수 있습니다. 다른 도구로 만든 SRT, VTT, JSON 자막을 불러오는 것이 제조사가 설명하는 대안이며, PromptQuorum은 테스트하지 않았습니다.
+- Rescript는 Descript의 대안입니까?
+- 제조사는 전사로 자르는 작업에 한해 그렇게 소개합니다. [비교 페이지](https://www.getrescript.com/vs/descript)는 Descript가 녹음, 협업, 오디오 복원, 멀티트랙 편집도 하지만 Rescript에는 그런 기능이 없다고 밝힙니다. PromptQuorum은 두 앱을 비교하지 않았으며 여기서 Descript의 기능이나 가격은 다루지 않습니다.
+- 문서상으로는 단어 단위 컷, 군말과 무음 제거, 화자 구분, 음성 재생성, 다른 편집 소프트웨어용 내보내기까지 폭넓게 다룹니다. 개발은 활발해서 2026년 10월 3일부터 12월 15일 사이에 네 번의 릴리스가 있었고 2026년 12월 21일에도 커밋이 있었습니다(GitHub, 2026년 12월 23일에 읽음).
+- [Rescript 웹사이트](https://getrescript.com) — 기능, FAQ, 다운로드. 2026년 12월 23일에 읽은 페이지.
+- [개인정보 처리방침](https://www.getrescript.com/privacy) — 기기에 남는 데이터와 수집되는 데이터. 2026년 8월 8일자, 2026년 12월 23일에 읽은 페이지.
+- [이용 약관](https://www.getrescript.com/terms) — 라이선스, 준거법, 연락처. 2026년 8월 8일자, 2026년 12월 23일에 읽은 페이지.
+- [허용 가능한 사용 정책](https://www.getrescript.com/acceptable-use) — Regenerate의 동의 규칙과 라이선스 제한. 2026년 12월 23일에 읽은 페이지.
+- [Regenerate 페이지](https://www.getrescript.com/regenerate-speech) — 지원 언어, 음성 모델, 번들 크기. 2026년 12월 23일에 읽은 페이지.
+- [GitHub 저장소](https://github.com/wassgha/rescript) — 라이선스, 생성일, 마지막 커밋. 2026년 12월 23일에 읽은 페이지.
+- [README](https://github.com/wassgha/rescript#readme) — 기능, 기술 구성, 원격 측정, 라이선스. 2026년 12월 23일에 읽은 페이지.
+- [GitHub 릴리스](https://github.com/wassgha/rescript/releases) — 릴리스 날짜, 패키지, v1.2.6 노트. 2026년 12월 23일에 읽은 페이지.
+- [소스 파일](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — v1.2.6의 모델 목록, 전사 언어, 군말 목록. 2026년 12월 23일에 읽은 페이지.
+- [Rescript와 Descript 비교](https://www.getrescript.com/vs/descript) — 제조사가 Rescript에 없다고 밝힌 기능. 2026년 12월 23일에 읽은 페이지.
+- Rescript 1.2.6 محرر للمتصفح وسطح المكتب يفرّغ الفيديو أو الصوت بنموذج Whisper، ويقصّ المقطع عند حذف الكلمات من النص، ويمكنه إعادة نطق جملة بصوت المتحدث الأصلي. وبحسب موقعه الرسمي وملف README، تتم عمليات التفريغ والتحرير والتصدير على جهازك ولا يُرفع أي شيء. الترخيص هو PolyForm Noncommercial 1.0.0، لذ
+- Rescript محرر متاح الشيفرة المصدرية يقصّ الفيديو والصوت بحذف كلمات من نص Whisper المفرَّغ. مجاني للاستخدام غير التجاري ما تذكره الشركة المصنِّعة.
+- Rescript: محرر فيديو وصوت متاح الشيفرة المصدرية يقصّ المقطع عند حذف كلمات من نص Whisper المفرَّغ، مع تمييز المتحدثين وتصحيح الجمل بصوت مستنسَخ. ما تذكره الشركة المصنِّعة.
+- **بحسب الشركة المصنِّعة (قُرئ في 23 ديسمبر 2026)، Rescript محرر متاح الشيفرة المصدرية، مجاني للاستخدام غير التجاري، يفرّغ الفيديو والصوت بنموذج Whisper على جهازك ويقصّ المقطع عند حذف الكلمات من النص.** لم تختبر PromptQuorum التطبيق.
+- أُنشئ المستودع في يوليو 2026؛ وبحسب GitHub (قُرئ في 23 ديسمبر 2026) صدر الإصدار 1.2.6 في 15 ديسمبر 2026، وكان آخر تعديل على الفرع الرئيسي في 21 ديسمبر 2026.
+- يُطوَّر علنًا على [github.com/wassgha/rescript](https://github.com/wassgha/rescript)، حيث يذكر ملف الترخيص Wassim Gharbi والمساهمين. أُنشئ المستودع في يوليو 2026؛ وظهر الإصدار 1.2.6 في 15 ديسمبر 2026، وكان آخر تعديل على الفرع الرئيسي في 21 ديسمبر 2026 (GitHub، قُرئ في 23 ديسمبر 2026)، فالتطوير نشط و
+- يعرض الإصدار v1.2.6 ملف DMG لنظام macOS على Apple Silicon وIntel، وملف EXE للتثبيت على Windows، وحزمتي AppImage وDEB لنظام Linux. وبحسب README تتحدّث نسخ سطح المكتب ذاتيًا عبر GitHub Releases، ونسخ macOS موقَّعة وموثَّقة (notarized).
+- القائمة مأخوذة من README والموقع. يحتاج تطبيق الويب إلى SharedArrayBuffer ويستخدم WebGPU في التفريغ عند توفره، مع الرجوع إلى WASM. ولغات التفريغ المدرجة في ملفات المصدر هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والصينية والسويدية. وتنزّل Regenerate حزمة صوت لكل لغة: نحو 140 MB للنماذ
+- Whisper Base أو Small؛ وParakeet v3 (الشيفرة)
+- Base نحو 200 MB وSmall نحو 600 MB وParakeet نحو 1.3 GB
+- 7 مدرجة؛ بلا العربية واليابانية والكورية
+- **Rescript محرر نص مفرَّغ في المقام الأول؛ أما الخط الزمني وإزالة كلمات الحشو وتمييز المتحدثين وإعادة توليد الصوت فتحيط به.** كل ما يلي ادعاءات من الشركة المصنِّعة مأخوذة من الموقع وREADME وملاحظات الإصدار، عدا قوائم النماذج واللغات وكلمات الحشو فهي مقروءة من ملفات المصدر.
+- التنظيف: نقرة واحدة تزيل "um" و"uh" وكلمات الحشو المشابهة، وأخرى تزيل الصمت الذي يبلغ 0.3 ثانية أو أكثر في الملف كله. وتغطي قوائم كلمات الحشو في ملفات المصدر الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية والصينية؛ ولا توجد قائمة عربية أو يابانية أو كورية.
+- التفريغ: Whisper Base أو Whisper Small مع طوابع زمنية لكل كلمة (وتدرج ملفات المصدر أيضًا نموذج Parakeet v3)، أو استيراد ملف ترجمة SRT أو VTT أو JSON موجود بدلًا من ذلك. واللغات المدرجة في ملفات المصدر هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والصينية والسويدية؛ أما العربية والياباني
+- المتحدثون: يجمّع تمييز المتحدثين التلقائي النص حسب من يتكلم، ويمكن إعادة تسمية المتحدثين. وتضيف ملاحظات الإصدار v1.2.6 إعدادًا لعدد المتحدثين المتوقع وإجراءً لإعادة التفريغ بإعدادات المتحدثين المحدَّثة.
+- لغات الواجهة: الألمانية والإنجليزية والإسبانية والفرنسية والإيطالية واليابانية والكورية والبرتغالية والسويدية والصينية (المبسطة والتقليدية)، بحسب ملاحظات الإصدارين v1.2.5 وv1.2.6.
+- غير مناسب: العمل الإنتاجي الذي يحتاج إلى إزالة الضوضاء أو التسجيل أو التحرير متعدد المسارات أو المؤثرات أو التعاون الجماعي أو الترجمات المدمجة بالتنسيق. وتقول [صفحة المقارنة مع Descript](https://www.getrescript.com/vs/descript) لدى الشركة المصنِّعة نفسها إن Rescript لا يوفر شيئًا من ذلك ويصدّر الترج
+- غير مناسب: التفريغ العربي أو الياباني أو الكوري إن أردت أن يفرّغه Rescript. فهذه اللغات ليست في قائمة التفريغ بملفات المصدر؛ واستيراد ترجمات SRT أو VTT أو JSON المصنوعة في أدوات أخرى هو البديل الذي تصفه الشركة المصنِّعة، ولم تختبره PromptQuorum.
+- يعرض GitHub الإصدار 1.2.3 في 3 أكتوبر 2026 والإصدار 1.2.4 في 5 أكتوبر 2026 والإصدار 1.2.5 في 29 أكتوبر 2026 والإصدار 1.2.6 في 15 ديسمبر 2026، مع تعديلات على الفرع الرئيسي حتى 21 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026). وتذكر ملاحظات 1.2.6 تحسين تمييز المتحدثين وإعدادًا لعدد المتحدثين المتوقع وإجراءً لإ
+- بحسب الشركة المصنِّعة، يعمل في المتصفح (يُنصح بمتصفح مبني على Chromium) وكتطبيق سطح مكتب لنظام macOS (Apple Silicon وIntel) وWindows وLinux. يسرد إصدار v1.2.6 ملف DMG وملف EXE للتثبيت وAppImage وحزمة DEB.
+- تصف الشركة المصنِّعة المشروع بأنه مفتوح المصدر، لكن ترخيصه PolyForm Noncommercial 1.0.0 الذي يمنع الاستخدام التجاري، ولذلك تصفه PromptQuorum بأنه متاح المصدر (source-available). الشيفرة علنية على GitHub والاستخدام غير التجاري مجاني، أما الاستخدام التجاري فيتطلب ترخيصًا مدفوعًا. وتصف بعض القوائم الخا
+- كم يبلغ سعر الترخيص التجاري لـ Rescript؟
+- لا تنشر الشركة المصنِّعة أي سعر. وبحسب شروط الاستخدام والصفحة الرئيسية، المقروءتين في 23 ديسمبر 2026، يتطلب الاستخدام التجاري ترخيصًا مدفوعًا منفصلًا يُطلب من المؤلف، وتقول الصفحة الرئيسية إن ميزات مدفوعة اختيارية قد تُضاف لاحقًا. ولم تجد PromptQuorum أي رقم في الصفحات التي قرأتها ولم تتواصل مع الشر
+- هل يفرّغ Rescript اللغة العربية؟
+- لا، بحسب شيفرته المصدرية. لغات التفريغ المدرجة في الإصدار v1.2.6 هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والصينية والسويدية، وتغطي قوائم كلمات الحشو اللغات نفسها ما عدا السويدية. والعربية واليابانية والكورية ليست من لغات التفريغ؛ واليابانية والكورية من لغات الواجهة فقط، أما العربية
+- هل Rescript بديل لـ Descript؟
+- تقدمه الشركة المصنِّعة كذلك للقص عبر النص المفرَّغ: فتقول [صفحة المقارنة](https://www.getrescript.com/vs/descript) لديها إن Descript يسجّل أيضًا ويتيح التعاون ويصلح الصوت ويحرر على مسارات متعددة، وإن Rescript لا يفعل شيئًا من ذلك. لم تقارن PromptQuorum بين التطبيقين ولا تتناول هنا ميزات Descript ولا
+- على الورق يغطي الكثير: قصّ كلمةً كلمة، وإزالة كلمات الحشو والصمت، وتمييز المتحدثين، وإعادة توليد الصوت، وتصديرًا لبرامج مونتاج أخرى. والتطوير نشط، مع أربعة إصدارات بين 3 أكتوبر و15 ديسمبر 2026 وتعديل في 21 ديسمبر 2026، بحسب GitHub (قُرئ في 23 ديسمبر 2026).
+- [موقع Rescript](https://getrescript.com) — الميزات والأسئلة الشائعة والتنزيلات، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://www.getrescript.com/privacy) — ما يبقى على الجهاز وما يُجمع، مؤرخة في 8 أغسطس 2026، قُرئت في 23 ديسمبر 2026.
+- [شروط الاستخدام](https://www.getrescript.com/terms) — الترخيص والقانون الحاكم وجهة الاتصال، مؤرخة في 8 أغسطس 2026، قُرئت في 23 ديسمبر 2026.
+- [سياسة الاستخدام المقبول](https://www.getrescript.com/acceptable-use) — قواعد الموافقة لميزة Regenerate وحدود الترخيص، قُرئت في 23 ديسمبر 2026.
+- [صفحة Regenerate](https://www.getrescript.com/regenerate-speech) — اللغات ونموذج الصوت وأحجام الحزم، قُرئت في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/wassgha/rescript) — الترخيص وتاريخ الإنشاء وآخر تعديل، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/wassgha/rescript#readme) — الميزات والتقنيات والقياس عن بُعد والترخيص، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/wassgha/rescript/releases) — تواريخ الإصدارات والحزم وملاحظات v1.2.6، قُرئت في 23 ديسمبر 2026.
+- [ملفات المصدر](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — قائمة النماذج ولغات التفريغ وقوائم كلمات الحشو في الإصدار v1.2.6، قُرئت في 23 ديسمبر 2026.
+- [Rescript مقابل Descript](https://www.getrescript.com/vs/descript) — ما تقول الشركة المصنِّعة إن Rescript لا يفعله، قُرئت في 23 ديسمبر 2026.
+
+## 2026-12-23 (vs origin/main)
+- Rescript Video Editor Review: Cut Video by Editing Text
+- Rescript 1.2.6 is a browser and desktop editor that transcribes video or audio with Whisper, lets you cut the footage by deleting words, and can respeak a line in the original speaker’s voice. According to its website and README, transcription, editing and export run on your own device and nothing i
+- Rescript is a source-available editor that cuts video and audio by deleting words in a Whisper transcript. Free for noncommercial use. Maker claims only.
+- Rescript: a source-available video and audio editor that cuts footage as you delete words from a Whisper transcript, with speaker labels and optional voice-cloned line fixes. Maker claims, untested.
+- **According to the maker (read on 23 December 2026), Rescript is a source-available editor, free for noncommercial use, that transcribes video and audio with Whisper on your own device and cuts the footage as you delete words.** PromptQuorum has not tested the app.
+- Repository created in July 2026; according to GitHub, read on 23 December 2026, version 1.2.6 was released on 15 December 2026 and the last commit on the main branch was on 21 December 2026.
+- It is developed in the open at [github.com/wassgha/rescript](https://github.com/wassgha/rescript), where the licence file credits Wassim Gharbi and contributors. The repository was created in July 2026; version 1.2.6 appeared on 15 December 2026 and the last commit on the main branch was on 21 Decem
+- The v1.2.6 release lists a DMG for macOS on Apple Silicon and on Intel, a setup EXE for Windows, and an AppImage and a DEB package for Linux. The README says desktop builds update themselves from GitHub Releases and that the macOS builds are signed and notarized.
+- The list comes from the README and the website. The web app needs SharedArrayBuffer and uses WebGPU for transcription when it is available, falling back to WASM. The transcription languages listed in the source code are English, Spanish, French, German, Portuguese, Chinese and Swedish. Regenerate do
+- Whisper Base or Small; Parakeet v3 (source code)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1.3 GB
+- 7 listed; Japanese and Korean not among them
+- **Rescript is first a transcript editor; the timeline, filler removal, speaker labels and voice regeneration sit around it.** All items below are maker claims from the website, the README and the release notes, except the model, language and filler-word lists, which are read from the source files.
+- Cleanup: one click removes "um", "uh" and similar fillers, and another removes silences of 0.3 seconds or more across the whole file. The filler-word lists in the source code cover English, German, French, Spanish, Portuguese and Chinese; no Japanese or Korean list is included.
+- Transcription: Whisper Base or Whisper Small with word timestamps (the source code also lists a Parakeet v3 model), or import an existing SRT, VTT or JSON caption file instead. The languages listed in the source code are English, Spanish, French, German, Portuguese, Chinese and Swedish; Japanese and
+- Speakers: automatic speaker labels group the transcript by who is talking, and speakers can be renamed. The v1.2.6 release notes add a setting for the expected number of speakers and a re-transcribe action that uses the updated speaker settings.
+- Interface languages: German, English, Spanish, French, Italian, Japanese, Korean, Portuguese, Swedish and Chinese (Simplified and Traditional), according to the v1.2.5 and v1.2.6 release notes.
+- Not a fit: production work that needs noise removal, recording, multitrack editing, effects, team collaboration or styled burned-in captions. The maker’s own [comparison with Descript](https://www.getrescript.com/vs/descript) says Rescript has none of these and exports SRT or VTT for captions.
+- Not a fit: Japanese or Korean speech, if you need Rescript to transcribe it. Neither language is on the transcription list in the source code; importing SRT, VTT or JSON captions made elsewhere is the alternative the maker describes, and PromptQuorum did not test it.
+- GitHub lists version 1.2.3 on 3 October 2026, 1.2.4 on 5 October 2026, 1.2.5 on 29 October 2026 and 1.2.6 on 15 December 2026, with commits on the main branch as recently as 21 December 2026 (read on 23 December 2026). The 1.2.6 notes list improved speaker diarization, a setting for the expected num
+- According to the maker, in a browser (Chromium-based recommended) and as desktop apps for macOS (Apple Silicon and Intel), Windows and Linux. The v1.2.6 release lists a DMG, a setup EXE, an AppImage and a DEB package.
+- The maker calls the project open source, but the licence is PolyForm Noncommercial 1.0.0, which bars commercial use, so PromptQuorum describes it as source-available. The code is public on GitHub and free for noncommercial use; commercial use needs a paid licence. Some third-party listings read on 2
+- How much does a commercial licence for Rescript cost?
+- The maker publishes no price. According to its terms and home page, read on 23 December 2026, commercial use needs a separate paid licence that you request from the author, and the home page says optional paid features may be added later. PromptQuorum found no figure on any page it read and did not 
+- Does Rescript transcribe Japanese or Korean?
+- Not according to its source code. The transcription languages listed at v1.2.6 are English, Spanish, French, German, Portuguese, Chinese and Swedish, and the filler-word lists cover the same languages except Swedish. Japanese and Korean are interface languages only. Importing SRT, VTT or JSON captio
+- Is Rescript an alternative to Descript?
+- The maker presents it as one for transcript-based cutting: its [comparison page](https://www.getrescript.com/vs/descript) says Descript also records, collaborates, repairs audio and edits multitrack, and that Rescript does none of these. PromptQuorum has not compared the two apps and does not cover 
+- On paper it covers a lot: word-level cuts, filler and silence removal, speaker labels, voice regeneration and exports for other editors. Development is active, with four releases between 3 October and 15 December 2026 and a commit on 21 December 2026, according to GitHub (read on 23 December 2026).
+- [Rescript website](https://getrescript.com) — features, FAQ and downloads, read on 23 December 2026.
+- [Privacy Policy](https://www.getrescript.com/privacy) — what stays on the device and what is collected, dated 8 August 2026, read on 23 December 2026.
+- [Terms of Use](https://www.getrescript.com/terms) — licence, governing law and contact, dated 8 August 2026, read on 23 December 2026.
+- [Acceptable Use Policy](https://www.getrescript.com/acceptable-use) — consent rules for Regenerate and licence limits, read on 23 December 2026.
+- [Regenerate page](https://www.getrescript.com/regenerate-speech) — languages, voice model and bundle sizes, read on 23 December 2026.
+- [GitHub repository](https://github.com/wassgha/rescript) — licence, creation date and last commit, read on 23 December 2026.
+- [README](https://github.com/wassgha/rescript#readme) — features, stack, telemetry and licence, read on 23 December 2026.
+- [GitHub releases](https://github.com/wassgha/rescript/releases) — release dates, packages and the v1.2.6 notes, read on 23 December 2026.
+- [Source files](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — model list, transcription languages and filler-word lists at v1.2.6, read on 23 December 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — what the maker says Rescript does not do, read on 23 December 2026.
+- Rescript 1.2.6 ist ein Editor für Browser und Desktop, der Video oder Audio mit Whisper transkribiert, das Material beim Löschen von Wörtern schneidet und eine Zeile mit der Stimme des ursprünglichen Sprechers neu sprechen kann. Laut Website und README laufen Transkription, Bearbeitung und Export au
+- Rescript schneidet Video und Audio durch Löschen von Wörtern im Whisper-Transkript. Kostenlos für nicht kommerzielle Nutzung. Laut Hersteller, ungetestet.
+- Rescript: Video- und Audio-Editor mit einsehbarem Quellcode, der beim Löschen von Wörtern aus einem Whisper-Transkript das Material schneidet. Herstellerangaben, ungetestet.
+- **Laut Hersteller (gelesen am 23. Dezember 2026) ist Rescript ein Editor mit einsehbarem Quellcode, kostenlos für nicht kommerzielle Nutzung, der Video und Audio mit Whisper auf Ihrem Gerät transkribiert und das Material beim Löschen von Wörtern schneidet.** PromptQuorum hat die App nicht getestet.
+- Repository im Juli 2026 angelegt; laut GitHub (gelesen am 23. Dezember 2026) erschien Version 1.2.6 am 15. Dezember 2026, der letzte Commit auf dem Hauptzweig stammt vom 21. Dezember 2026.
+- Er wird offen unter [github.com/wassgha/rescript](https://github.com/wassgha/rescript) entwickelt, wo die Lizenzdatei Wassim Gharbi und Mitwirkende nennt. Das Repository wurde im Juli 2026 angelegt; Version 1.2.6 erschien am 15. Dezember 2026, und der letzte Commit auf dem Hauptzweig stammt vom 21. 
+- Die Version v1.2.6 listet ein DMG für macOS auf Apple Silicon und Intel, eine Setup-EXE für Windows sowie ein AppImage und ein DEB-Paket für Linux. Laut README aktualisieren sich die Desktop-Builds über GitHub Releases selbst, und die macOS-Builds sind signiert und notarisiert.
+- Die Liste stammt aus README und Website. Die Web-App benötigt SharedArrayBuffer und nutzt für die Transkription WebGPU, sofern verfügbar, sonst WASM. Die in den Quelldateien aufgeführten Transkriptionssprachen sind Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Chinesisch und Schwedisch. R
+- Whisper Base oder Small; Parakeet v3 (Quellcode)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1,3 GB
+- 7 gelistet; Japanisch und Koreanisch nicht dabei
+- **Rescript ist zuerst ein Transkript-Editor; Zeitleiste, Füllwort-Entfernung, Sprecherlabels und Stimmregeneration ergänzen ihn.** Alle folgenden Punkte sind Herstellerangaben aus Website, README und Release-Notes, außer den Listen zu Modellen, Sprachen und Füllwörtern, die aus den Quelldateien gele
+- Bereinigung: Ein Klick entfernt „um“, „uh“ und ähnliche Füllwörter, ein weiterer entfernt Pausen ab 0,3 Sekunden in der ganzen Datei. Die Füllwort-Listen in den Quelldateien decken Englisch, Deutsch, Französisch, Spanisch, Portugiesisch und Chinesisch ab (für Deutsch etwa „äh“ und „ähm“); eine japan
+- Transkription: Whisper Base oder Whisper Small mit Wortzeitmarken (die Quelldateien nennen zusätzlich ein Modell Parakeet v3), oder stattdessen eine vorhandene SRT-, VTT- oder JSON-Untertiteldatei importieren. Aufgeführt sind in den Quelldateien Englisch, Spanisch, Französisch, Deutsch, Portugiesisc
+- Sprecher: Automatische Sprecherlabels gruppieren das Transkript danach, wer spricht, und Sprecher lassen sich umbenennen. Die Release-Notes zu v1.2.6 ergänzen eine Einstellung für die erwartete Sprecherzahl und eine Aktion zum erneuten Transkribieren mit den aktualisierten Sprechereinstellungen.
+- Oberflächensprachen: Deutsch, Englisch, Spanisch, Französisch, Italienisch, Japanisch, Koreanisch, Portugiesisch, Schwedisch und Chinesisch (vereinfacht und traditionell), laut den Release-Notes zu v1.2.5 und v1.2.6.
+- Nicht geeignet: Produktionsarbeit, die Rauschentfernung, Aufnahme, Mehrspurbearbeitung, Effekte, Teamzusammenarbeit oder gestaltete eingebrannte Untertitel braucht. Der [Vergleich des Herstellers mit Descript](https://www.getrescript.com/vs/descript) sagt, dass Rescript nichts davon bietet und Unter
+- Nicht geeignet: japanische oder koreanische Sprache, wenn Rescript sie transkribieren soll. Keine der beiden steht auf der Transkriptionsliste in den Quelldateien; SRT-, VTT- oder JSON-Untertitel aus anderen Werkzeugen zu importieren ist die vom Hersteller beschriebene Alternative, und PromptQuorum 
+- GitHub listet Version 1.2.3 am 3. Oktober 2026, 1.2.4 am 5. Oktober 2026, 1.2.5 am 29. Oktober 2026 und 1.2.6 am 15. Dezember 2026, mit Commits auf dem Hauptzweig zuletzt am 21. Dezember 2026 (gelesen am 23. Dezember 2026). Die Notes zu 1.2.6 nennen genauere Sprechererkennung, eine Einstellung für d
+- Laut Hersteller im Browser (Chromium-basiert empfohlen) und als Desktop-App für macOS (Apple Silicon und Intel), Windows und Linux. Die Version 1.2.6 listet ein DMG, eine Setup-EXE, ein AppImage und ein DEB-Paket.
+- Der Hersteller nennt das Projekt Open Source, doch die Lizenz ist PolyForm Noncommercial 1.0.0, die kommerzielle Nutzung ausschließt; PromptQuorum beschreibt es daher als Quellcode-einsehbar (source-available). Der Code ist auf GitHub öffentlich und für nicht kommerzielle Nutzung kostenlos; kommerzi
+- Was kostet eine kommerzielle Lizenz für Rescript?
+- Der Hersteller veröffentlicht keinen Preis. Laut Nutzungsbedingungen und Startseite, gelesen am 23. Dezember 2026, braucht kommerzielle Nutzung eine separate kostenpflichtige Lizenz, die Sie beim Autor anfragen, und die Startseite sagt, dass später optionale kostenpflichtige Funktionen hinzukommen k
+- Transkribiert Rescript Japanisch oder Koreanisch?
+- Laut Quellcode nicht. Die zu v1.2.6 aufgeführten Transkriptionssprachen sind Englisch, Spanisch, Französisch, Deutsch, Portugiesisch, Chinesisch und Schwedisch, und die Füllwort-Listen decken dieselben Sprachen außer Schwedisch ab. Japanisch und Koreanisch sind nur Oberflächensprachen. SRT-, VTT- od
+- Ist Rescript eine Alternative zu Descript?
+- Der Hersteller stellt es für das Schneiden per Transkript so dar: Seine [Vergleichsseite](https://www.getrescript.com/vs/descript) sagt, dass Descript zusätzlich aufnimmt, zusammenarbeitet, Audio repariert und mehrspurig bearbeitet und dass Rescript nichts davon tut. PromptQuorum hat die beiden Apps
+- Auf dem Papier deckt es viel ab: wortgenaue Schnitte, Entfernung von Füllwörtern und Pausen, Sprecherlabels, Stimmregeneration und Exporte für andere Editoren. Die Entwicklung ist aktiv, mit vier Releases zwischen dem 3. Oktober und 15. Dezember 2026 und einem Commit am 21. Dezember 2026, laut GitHu
+- [Rescript-Website](https://getrescript.com) — Funktionen, FAQ und Downloads, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://www.getrescript.com/privacy) — was auf dem Gerät bleibt und was erhoben wird, Stand 8. August 2026, gelesen am 23. Dezember 2026.
+- [Nutzungsbedingungen](https://www.getrescript.com/terms) — Lizenz, anwendbares Recht und Kontakt, Stand 8. August 2026, gelesen am 23. Dezember 2026.
+- [Richtlinie zur zulässigen Nutzung](https://www.getrescript.com/acceptable-use) — Einwilligungsregeln für Regenerate und Lizenzgrenzen, gelesen am 23. Dezember 2026.
+- [Regenerate-Seite](https://www.getrescript.com/regenerate-speech) — Sprachen, Stimmmodell und Paketgrößen, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/wassgha/rescript) — Lizenz, Erstellungsdatum und letzter Commit, gelesen am 23. Dezember 2026.
+- [README](https://github.com/wassgha/rescript#readme) — Funktionen, Technik, Telemetrie und Lizenz, gelesen am 23. Dezember 2026.
+- [GitHub Releases](https://github.com/wassgha/rescript/releases) — Release-Daten, Pakete und die Notes zu v1.2.6, gelesen am 23. Dezember 2026.
+- [Quelldateien](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — Modellliste, Transkriptionssprachen und Füllwort-Listen zu v1.2.6, gelesen am 23. Dezember 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — was Rescript laut Hersteller nicht kann, gelesen am 23. Dezember 2026.
+- Rescript 1.2.6 est un éditeur pour navigateur et bureau qui transcrit une vidéo ou un audio avec Whisper, coupe les images quand vous supprimez des mots et peut redire une phrase avec la voix du locuteur d’origine. Selon son site et son README, la transcription, le montage et l’export s’exécutent su
+- Rescript : éditeur vidéo et audio à code source disponible qui coupe les images quand vous supprimez des mots d’une transcription Whisper. Déclarations du fabricant, non testées.
+- **Rescript est un éditeur à code source disponible, gratuit hors usage commercial, qui transcrit vidéo et audio avec Whisper sur votre appareil et coupe les images en supprimant des mots, selon le fabricant (lu le 23 décembre 2026).** Non testé par PromptQuorum.
+- Dépôt créé en juillet 2026 ; selon GitHub (lu le 23 décembre 2026), la version 1.2.6 est sortie le 15 décembre 2026 et le dernier commit sur la branche principale date du 21 décembre 2026.
+- Il est développé en ouvert sur [github.com/wassgha/rescript](https://github.com/wassgha/rescript), où le fichier de licence cite Wassim Gharbi et les contributeurs. Le dépôt a été créé en juillet 2026 ; la version 1.2.6 est sortie le 15 décembre 2026 et le dernier commit sur la branche principale da
+- La version v1.2.6 propose un DMG pour macOS sur Apple Silicon et Intel, un EXE d’installation pour Windows, ainsi qu’un AppImage et un paquet DEB pour Linux. Selon le README, les builds de bureau se mettent à jour via GitHub Releases et les builds macOS sont signés et notarisés.
+- La liste vient du README et du site. L’application web exige SharedArrayBuffer et utilise WebGPU pour la transcription quand il est disponible, avec repli sur WASM. Les langues de transcription listées dans les fichiers sources sont l’anglais, l’espagnol, le français, l’allemand, le portugais, le ch
+- Whisper Base ou Small ; Parakeet v3 (code source)
+- Base ~200 Mo, Small ~600 Mo, Parakeet ~1,3 Go
+- 7 listées ; ni japonais ni coréen
+- **Rescript est d’abord un éditeur de transcription ; la timeline, le retrait des mots parasites, les étiquettes de locuteurs et la régénération de voix s’y ajoutent.** Tous les points ci-dessous sont des déclarations du fabricant, tirées du site, du README et des notes de version, sauf les listes de
+- Nettoyage : un clic retire « um », « uh » et les mots parasites similaires, un autre retire les silences de 0,3 seconde ou plus dans tout le fichier. Les listes de mots parasites des fichiers sources couvrent l’anglais, l’allemand, le français, l’espagnol, le portugais et le chinois ; il n’y a pas d
+- Transcription : Whisper Base ou Whisper Small avec horodatage par mot (les fichiers sources listent aussi un modèle Parakeet v3), ou import d’un fichier de sous-titres SRT, VTT ou JSON existant. Les fichiers sources listent l’anglais, l’espagnol, le français, l’allemand, le portugais, le chinois et 
+- Locuteurs : des étiquettes automatiques regroupent la transcription selon qui parle, et les locuteurs peuvent être renommés. Les notes de la v1.2.6 ajoutent un réglage pour le nombre de locuteurs attendu et une action de retranscription avec les réglages de locuteurs mis à jour.
+- Langues de l’interface : allemand, anglais, espagnol, français, italien, japonais, coréen, portugais, suédois et chinois (simplifié et traditionnel), selon les notes de version des v1.2.5 et v1.2.6.
+- Ne convient pas : un travail de production qui exige réduction de bruit, enregistrement, montage multipiste, effets, collaboration d’équipe ou sous-titres incrustés stylisés. La [comparaison du fabricant avec Descript](https://www.getrescript.com/vs/descript) indique que Rescript n’offre rien de cel
+- Ne convient pas : la parole en japonais ou en coréen, si vous voulez que Rescript la transcrive. Aucune de ces langues ne figure dans la liste de transcription des fichiers sources ; importer des sous-titres SRT, VTT ou JSON produits ailleurs est l’alternative décrite par le fabricant, et PromptQuor
+- GitHub liste la version 1.2.3 le 3 octobre 2026, la 1.2.4 le 5 octobre 2026, la 1.2.5 le 29 octobre 2026 et la 1.2.6 le 15 décembre 2026, avec des commits sur la branche principale jusqu’au 21 décembre 2026 (lu le 23 décembre 2026). Les notes de la 1.2.6 citent une diarisation des locuteurs amélioré
+- Selon le fabricant, dans un navigateur (basé sur Chromium recommandé) et en application de bureau pour macOS (Apple Silicon et Intel), Windows et Linux. La version 1.2.6 propose un DMG, un EXE d’installation, un AppImage et un paquet DEB.
+- Le fabricant qualifie le projet d’open source, mais la licence est PolyForm Noncommercial 1.0.0, qui interdit l’usage commercial ; PromptQuorum le décrit donc comme à code source disponible. Le code est public sur GitHub et gratuit pour un usage non commercial ; l’usage commercial exige une licence 
+- Combien coûte une licence commerciale de Rescript ?
+- Le fabricant ne publie aucun prix. Selon ses conditions d’utilisation et sa page d’accueil, lues le 23 décembre 2026, un usage commercial exige une licence payante distincte, à demander à l’auteur, et la page d’accueil indique que des fonctions payantes facultatives pourraient s’ajouter plus tard. P
+- Rescript transcrit-il le japonais ou le coréen ?
+- Pas selon son code source. Les langues de transcription listées pour la v1.2.6 sont l’anglais, l’espagnol, le français, l’allemand, le portugais, le chinois et le suédois, et les listes de mots parasites couvrent les mêmes langues, sauf le suédois. Le japonais et le coréen ne sont que des langues d’
+- Rescript est-il une alternative à Descript ?
+- Le fabricant le présente ainsi pour le montage par la transcription : sa [page de comparaison](https://www.getrescript.com/vs/descript) indique que Descript enregistre aussi, permet la collaboration, répare l’audio et gère le multipiste, et que Rescript ne fait rien de cela. PromptQuorum n’a pas com
+- Sur le papier, il couvre beaucoup : coupes au mot près, retrait des mots parasites et des silences, étiquettes de locuteurs, régénération de voix et exports pour d’autres logiciels de montage. Le développement est actif, avec quatre versions entre le 3 octobre et le 15 décembre 2026 et un commit le 
+- [Site de Rescript](https://getrescript.com) — fonctionnalités, FAQ et téléchargements, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://www.getrescript.com/privacy) — ce qui reste sur l’appareil et ce qui est collecté, datée du 8 août 2026, lue le 23 décembre 2026.
+- [Conditions d’utilisation](https://www.getrescript.com/terms) — licence, droit applicable et contact, datées du 8 août 2026, lues le 23 décembre 2026.
+- [Politique d’usage acceptable](https://www.getrescript.com/acceptable-use) — règles de consentement pour Regenerate et limites de licence, lue le 23 décembre 2026.
+- [Page Regenerate](https://www.getrescript.com/regenerate-speech) — langues, modèle de voix et tailles des packs, lue le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/wassgha/rescript) — licence, date de création et dernier commit, lu le 23 décembre 2026.
+- [README](https://github.com/wassgha/rescript#readme) — fonctionnalités, technologies, télémétrie et licence, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/wassgha/rescript/releases) — dates de versions, paquets et notes de la v1.2.6, lues le 23 décembre 2026.
+- [Fichiers sources](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — liste des modèles, langues de transcription et listes de mots parasites de la v1.2.6, lus le 23 décembre 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — ce que Rescript ne fait pas selon le fabricant, lu le 23 décembre 2026.
+- Rescript 1.2.6 es un editor para navegador y escritorio que transcribe vídeo o audio con Whisper, corta el material cuando borras palabras y puede volver a decir una frase con la voz del hablante original. Según su sitio web y su README, la transcripción, la edición y la exportación se ejecutan en t
+- Rescript: editor de vídeo y audio con el código fuente disponible que corta el material al borrar palabras de una transcripción de Whisper. Declaraciones del fabricante, sin probar.
+- **Según el fabricante (leído el 23 de diciembre de 2026), Rescript es un editor con código fuente disponible, gratis para uso no comercial, que transcribe vídeo y audio con Whisper en tu dispositivo y corta el material al borrar palabras.** PromptQuorum no ha probado la aplicación.
+- Repositorio creado en julio de 2026; según GitHub (leído el 23 de diciembre de 2026), la versión 1.2.6 salió el 15 de diciembre de 2026 y el último commit en la rama principal fue el 21 de diciembre de 2026.
+- Lo que sigue sin verificar
+- Se desarrolla en abierto en [github.com/wassgha/rescript](https://github.com/wassgha/rescript), donde el archivo de licencia cita a Wassim Gharbi y a los colaboradores. El repositorio se creó en julio de 2026; la versión 1.2.6 apareció el 15 de diciembre de 2026 y el último commit en la rama princip
+- La versión v1.2.6 incluye un DMG para macOS en Apple Silicon e Intel, un EXE de instalación para Windows y un AppImage y un paquete DEB para Linux. Según el README, las compilaciones de escritorio se actualizan solas desde GitHub Releases y las de macOS están firmadas y notarizadas.
+- La lista procede del README y del sitio web. La app web necesita SharedArrayBuffer y usa WebGPU para la transcripción cuando está disponible, con WASM como alternativa. Los idiomas de transcripción que figuran en los archivos fuente son inglés, español, francés, alemán, portugués, chino y sueco. Reg
+- Whisper Base o Small; Parakeet v3 (código fuente)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1,3 GB
+- 7 listados; sin japonés ni coreano
+- **Rescript es ante todo un editor de transcripciones; la línea de tiempo, la eliminación de muletillas, las etiquetas de hablantes y la regeneración de voz giran a su alrededor.** Todos los puntos siguientes son afirmaciones del fabricante tomadas del sitio web, del README y de las notas de versión,
+- Limpieza: un clic quita "um", "uh" y muletillas parecidas, y otro quita los silencios de 0,3 segundos o más en todo el archivo. Las listas de muletillas de los archivos fuente cubren inglés, alemán, francés, español, portugués y chino; no hay lista japonesa ni coreana.
+- Transcripción: Whisper Base o Whisper Small con marcas de tiempo por palabra (los archivos fuente listan además un modelo Parakeet v3), o importa en su lugar un archivo de subtítulos SRT, VTT o JSON existente. Los archivos fuente listan inglés, español, francés, alemán, portugués, chino y sueco; el 
+- Hablantes: las etiquetas automáticas agrupan la transcripción según quién habla, y los hablantes se pueden renombrar. Las notas de la v1.2.6 añaden un ajuste para el número esperado de hablantes y una acción de retranscripción con los ajustes de hablantes actualizados.
+- Idiomas de la interfaz: alemán, inglés, español, francés, italiano, japonés, coreano, portugués, sueco y chino (simplificado y tradicional), según las notas de las versiones v1.2.5 y v1.2.6.
+- Lo que sigue sin verificar
+- No encaja: un trabajo de producción que necesite reducción de ruido, grabación, edición multipista, efectos, colaboración en equipo o subtítulos incrustados con estilo. La [comparación del fabricante con Descript](https://www.getrescript.com/vs/descript) dice que Rescript no ofrece nada de eso y exp
+- No encaja: voz en japonés o coreano, si quieres que Rescript la transcriba. Ninguno de los dos idiomas figura en la lista de transcripción de los archivos fuente; importar subtítulos SRT, VTT o JSON hechos con otras herramientas es la alternativa que describe el fabricante, y PromptQuorum no la prob
+- GitHub lista la versión 1.2.3 el 3 de octubre de 2026, la 1.2.4 el 5 de octubre de 2026, la 1.2.5 el 29 de octubre de 2026 y la 1.2.6 el 15 de diciembre de 2026, con commits en la rama principal hasta el 21 de diciembre de 2026 (leído el 23 de diciembre de 2026). Las notas de la 1.2.6 citan una diar
+- Según el fabricante, en un navegador (se recomienda uno basado en Chromium) y como aplicación de escritorio para macOS (Apple Silicon e Intel), Windows y Linux. La versión 1.2.6 lista un DMG, un EXE de instalación, un AppImage y un paquete DEB.
+- El fabricante llama al proyecto de código abierto, pero la licencia es PolyForm Noncommercial 1.0.0, que prohíbe el uso comercial, así que PromptQuorum lo describe como de código fuente disponible. El código es público en GitHub y gratuito para uso no comercial; el uso comercial requiere una licenci
+- ¿Cuánto cuesta una licencia comercial de Rescript?
+- El fabricante no publica ningún precio. Según sus términos de uso y su página de inicio, leídos el 23 de diciembre de 2026, el uso comercial requiere una licencia de pago aparte que se solicita al autor, y la página de inicio dice que más adelante podrían añadirse funciones de pago opcionales. Promp
+- ¿Transcribe Rescript japonés o coreano?
+- No, según su código fuente. Los idiomas de transcripción listados en la v1.2.6 son inglés, español, francés, alemán, portugués, chino y sueco, y las listas de muletillas cubren los mismos idiomas salvo el sueco. El japonés y el coreano son solo idiomas de la interfaz. Importar subtítulos SRT, VTT o 
+- ¿Es Rescript una alternativa a Descript?
+- El fabricante lo presenta así para cortar por transcripción: su [página de comparación](https://www.getrescript.com/vs/descript) dice que Descript además graba, permite colaborar, repara audio y edita en multipista, y que Rescript no hace nada de eso. PromptQuorum no ha comparado las dos aplicacione
+- Sobre el papel cubre mucho: cortes palabra a palabra, eliminación de muletillas y silencios, etiquetas de hablantes, regeneración de voz y exportaciones para otros editores. El desarrollo está activo, con cuatro versiones entre el 3 de octubre y el 15 de diciembre de 2026 y un commit el 21 de diciem
+- [Sitio web de Rescript](https://getrescript.com) — funciones, preguntas frecuentes y descargas, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://www.getrescript.com/privacy) — qué se queda en el dispositivo y qué se recopila, con fecha del 8 de agosto de 2026, leída el 23 de diciembre de 2026.
+- [Términos de uso](https://www.getrescript.com/terms) — licencia, ley aplicable y contacto, con fecha del 8 de agosto de 2026, leídos el 23 de diciembre de 2026.
+- [Política de uso aceptable](https://www.getrescript.com/acceptable-use) — reglas de consentimiento para Regenerate y límites de la licencia, leída el 23 de diciembre de 2026.
+- [Página de Regenerate](https://www.getrescript.com/regenerate-speech) — idiomas, modelo de voz y tamaños de los paquetes, leída el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/wassgha/rescript) — licencia, fecha de creación y último commit, leído el 23 de diciembre de 2026.
+- [README](https://github.com/wassgha/rescript#readme) — funciones, tecnología, telemetría y licencia, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/wassgha/rescript/releases) — fechas de versiones, paquetes y las notas de la v1.2.6, leídas el 23 de diciembre de 2026.
+- [Archivos fuente](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — lista de modelos, idiomas de transcripción y listas de muletillas de la v1.2.6, leídos el 23 de diciembre de 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — lo que Rescript no hace según el fabricante, leído el 23 de diciembre de 2026.
+- O Rescript 1.2.6 é um editor para navegador e desktop que transcreve vídeo ou áudio com o Whisper, corta o material quando você apaga palavras e pode refazer uma fala com a voz do falante original. Segundo o site e o README, a transcrição, a edição e a exportação rodam no seu próprio dispositivo e n
+- Rescript: editor de vídeo e áudio com código-fonte disponível que corta o material ao apagar palavras de uma transcrição do Whisper. Declarações do fabricante, sem teste.
+- **Segundo o fabricante (lido em 23 de dezembro de 2026), o Rescript é um editor com código-fonte disponível, grátis para uso não comercial, que transcreve vídeo e áudio com Whisper no seu dispositivo e corta o material ao apagar palavras.** A PromptQuorum não testou o app.
+- Repositório criado em julho de 2026; segundo o GitHub (lido em 23 de dezembro de 2026), a versão 1.2.6 saiu em 15 de dezembro de 2026 e o último commit no ramo principal foi em 21 de dezembro de 2026.
+- O que continua sem verificação
+- Ele é desenvolvido abertamente em [github.com/wassgha/rescript](https://github.com/wassgha/rescript), onde o arquivo de licença cita Wassim Gharbi e colaboradores. O repositório foi criado em julho de 2026; a versão 1.2.6 apareceu em 15 de dezembro de 2026 e o último commit no ramo principal foi em 
+- A versão v1.2.6 lista um DMG para macOS em Apple Silicon e Intel, um EXE de instalação para Windows e um AppImage e um pacote DEB para Linux. Segundo o README, os builds desktop se atualizam sozinhos pelo GitHub Releases e os builds para macOS são assinados e notarizados.
+- A lista vem do README e do site. O app web precisa de SharedArrayBuffer e usa WebGPU na transcrição quando disponível, com WASM como alternativa. Os idiomas de transcrição listados nos arquivos-fonte são inglês, espanhol, francês, alemão, português, chinês e sueco. O Regenerate baixa um pacote de vo
+- Whisper Base ou Small; Parakeet v3 (código-fonte)
+- Base ~200 MB, Small ~600 MB, Parakeet ~1,3 GB
+- 7 listados; sem japonês nem coreano
+- **O Rescript é antes de tudo um editor de transcrições; a linha do tempo, a remoção de vícios de linguagem, os rótulos de falantes e a regeneração de voz ficam ao redor dele.** Todos os itens abaixo são afirmações do fabricante, tiradas do site, do README e das notas de versão, exceto as listas de m
+- Limpeza: um clique remove "um", "uh" e vícios parecidos, e outro remove silêncios de 0,3 segundo ou mais no arquivo inteiro. As listas de vícios de linguagem nos arquivos-fonte cobrem inglês, alemão, francês, espanhol, português e chinês; não há lista em japonês nem em coreano.
+- Transcrição: Whisper Base ou Whisper Small com marcas de tempo por palavra (os arquivos-fonte listam também um modelo Parakeet v3), ou importe um arquivo de legendas SRT, VTT ou JSON já existente. Os arquivos-fonte listam inglês, espanhol, francês, alemão, português, chinês e sueco; japonês e corean
+- Falantes: rótulos automáticos agrupam a transcrição por quem está falando, e os falantes podem ser renomeados. As notas da v1.2.6 acrescentam um ajuste para o número esperado de falantes e uma ação de retranscrição com os ajustes de falantes atualizados.
+- Idiomas da interface: alemão, inglês, espanhol, francês, italiano, japonês, coreano, português, sueco e chinês (simplificado e tradicional), segundo as notas das versões v1.2.5 e v1.2.6.
+- O que continua sem verificação
+- Não serve: trabalho de produção que exija remoção de ruído, gravação, edição multipista, efeitos, colaboração em equipe ou legendas embutidas estilizadas. A [comparação do fabricante com o Descript](https://www.getrescript.com/vs/descript) diz que o Rescript não oferece nada disso e exporta legendas
+- Não serve: fala em japonês ou coreano, se você quiser que o Rescript a transcreva. Nenhum dos dois idiomas consta na lista de transcrição dos arquivos-fonte; importar legendas SRT, VTT ou JSON feitas em outras ferramentas é a alternativa que o fabricante descreve, e a PromptQuorum não a testou.
+- O GitHub lista a versão 1.2.3 em 3 de outubro de 2026, a 1.2.4 em 5 de outubro de 2026, a 1.2.5 em 29 de outubro de 2026 e a 1.2.6 em 15 de dezembro de 2026, com commits no ramo principal até 21 de dezembro de 2026 (lido em 23 de dezembro de 2026). As notas da 1.2.6 citam diarização de falantes melh
+- Segundo o fabricante, em um navegador (recomenda-se um baseado em Chromium) e como aplicativo de desktop para macOS (Apple Silicon e Intel), Windows e Linux. A versão 1.2.6 lista um DMG, um EXE de instalação, um AppImage e um pacote DEB.
+- O fabricante chama o projeto de código aberto, mas a licença é a PolyForm Noncommercial 1.0.0, que proíbe o uso comercial, então a PromptQuorum o descreve como de código-fonte disponível. O código é público no GitHub e gratuito para uso não comercial; o uso comercial exige uma licença paga. Algumas 
+- Quanto custa uma licença comercial do Rescript?
+- O fabricante não publica nenhum preço. Segundo os termos de uso e a página inicial, lidos em 23 de dezembro de 2026, o uso comercial exige uma licença paga separada, pedida ao autor, e a página inicial diz que recursos pagos opcionais podem ser acrescentados depois. A PromptQuorum não encontrou valo
+- O Rescript transcreve japonês ou coreano?
+- Não, segundo o código-fonte. Os idiomas de transcrição listados na v1.2.6 são inglês, espanhol, francês, alemão, português, chinês e sueco, e as listas de vícios de linguagem cobrem os mesmos idiomas, exceto o sueco. Japonês e coreano são apenas idiomas da interface. Importar legendas SRT, VTT ou JS
+- O Rescript é uma alternativa ao Descript?
+- O fabricante o apresenta assim para cortar por transcrição: sua [página de comparação](https://www.getrescript.com/vs/descript) diz que o Descript também grava, permite colaboração, repara áudio e edita em várias faixas, e que o Rescript não faz nada disso. A PromptQuorum não comparou os dois apps e
+- No papel ele cobre muita coisa: cortes palavra por palavra, remoção de vícios de linguagem e silêncios, rótulos de falantes, regeneração de voz e exportações para outros editores. O desenvolvimento está ativo, com quatro versões entre 3 de outubro e 15 de dezembro de 2026 e um commit em 21 de dezemb
+- [Site do Rescript](https://getrescript.com) — recursos, perguntas frequentes e downloads, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://www.getrescript.com/privacy) — o que fica no dispositivo e o que é coletado, datada de 8 de agosto de 2026, lida em 23 de dezembro de 2026.
+- [Termos de uso](https://www.getrescript.com/terms) — licença, lei aplicável e contato, datados de 8 de agosto de 2026, lidos em 23 de dezembro de 2026.
+- [Política de uso aceitável](https://www.getrescript.com/acceptable-use) — regras de consentimento para o Regenerate e limites da licença, lida em 23 de dezembro de 2026.
+- [Página do Regenerate](https://www.getrescript.com/regenerate-speech) — idiomas, modelo de voz e tamanhos dos pacotes, lida em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/wassgha/rescript) — licença, data de criação e último commit, lido em 23 de dezembro de 2026.
+- [README](https://github.com/wassgha/rescript#readme) — recursos, tecnologia, telemetria e licença, lido em 23 de dezembro de 2026.
+- [Versões do GitHub](https://github.com/wassgha/rescript/releases) — datas de versões, pacotes e as notas da v1.2.6, lidas em 23 de dezembro de 2026.
+- [Arquivos-fonte](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — lista de modelos, idiomas de transcrição e listas de vícios de linguagem da v1.2.6, lidos em 23 de dezembro de 2026.
+- [Rescript vs Descript](https://www.getrescript.com/vs/descript) — o que o Rescript não faz segundo o fabricante, lido em 23 de dezembro de 2026.
+- Rescript 1.2.6は、Whisperで動画や音声を文字起こしし、単語を削除するだけで映像をカットでき、元の話者の声でセリフを言い直すこともできる、ブラウザ／デスクトップ向けのエディターです。公式サイトとREADMEによると、文字起こし・編集・書き出しはすべて手元のデバイス上で行われ、何もアップロードされません。ライセンスはPolyForm Noncommercial 1.0.0のため、商用利用には有償ライセンスが必要です。本レビューは公式サイト、リリース情報を含むGitHubリポジトリ、プライバシー・利用規約・許容される利用のページに基づき、2026年12月23日に読み取りました。P
+- Rescriptは、Whisperの文字起こしから単語を削除して動画・音声をカットできるソース公開型エディターです。非商用は無料。メーカーの記載を整理しました。
+- Rescript：Whisperの文字起こしから単語を削除して映像をカットできるソース公開型の動画・音声エディター。話者ラベルと声のクローンによるセリフ修正に対応。メーカーの記載。
+- **Rescriptは、非商用は無料のソース公開型エディターで、メーカーによると（2026年12月23日に読み取った情報）、手元のデバイス上でWhisperにより動画・音声を文字起こしし、文字起こしから単語を削除すると映像をカットします。** ブラウザおよびmacOS・Windows・Linux向けデスクトップアプリで動作し、話者の声でセリフを言い直すことができ、動画・音声・字幕・他の編集ソフト向けタイムラインを書き出せます。商用利用には有償ライセンスが必要で、PromptQuorumは実機で検証していません。
+- リポジトリは2026年7月に作成され、GitHubによると（2026年12月23日に読み取った）、バージョン1.2.6は2026年12月15日に公開、メインブランチの最終コミットは2026年12月21日です。
+- [github.com/wassgha/rescript](https://github.com/wassgha/rescript)で公開開発されており、ライセンスファイルにはWassim Gharbi氏と貢献者の名前が記されています。リポジトリは2026年7月に作成され、バージョン1.2.6は2026年12月15日に公開、メインブランチの最終コミットは2026年12月21日です（GitHub、2026年12月23日に読み取った情報）。開発は活発で、放置プロジェクトの警告は該当しません。メーカーはこのプロジェクトをオープンソースと呼んでいますが、ライセンスが商用利用を禁じているため、Promp
+- v1.2.6のリリースには、Apple SiliconとIntel向けのmacOS用DMG、Windows用セットアップEXE、Linux用のAppImageとDEBパッケージが並んでいます。READMEによると、デスクトップ版はGitHub Releasesから自動更新され、macOS版は署名・公証済みです。
+- 一覧はREADMEと公式サイトに基づきます。Webアプリは SharedArrayBuffer を必要とし、利用可能ならWebGPUで文字起こしを行い、なければWASMにフォールバックします。リポジトリのソースファイルに記載された文字起こし言語は、英語、スペイン語、フランス語、ドイツ語、ポルトガル語、中国語、スウェーデン語です。Regenerateは言語ごとに音声バンドルをダウンロードし、メーカーによると高速モデルは約140 MB、高品質モデルは約360 MBです。PromptQuorumはメモリ使用量や速度を測定していません。Parakeet v3モデル、モデルサイズ、言語リストは、公式サイ
+- Whisper BaseまたはSmall、Parakeet v3（ソースコード）
+- Base約200 MB、Small約600 MB、Parakeet約1.3 GB
+- **Rescriptはまず文字起こしエディターであり、タイムライン、フィラー除去、話者ラベル、音声の再生成がその周りに加わります。** 以下は、公式サイト、README、リリースノートに基づくメーカーの主張です。ただしモデル、言語、フィラーのリストはソースファイルから読み取った内容です。
+- クリーンアップ：ワンクリックで「um」「uh」などのフィラーを除去し、別のワンクリックでファイル全体の0.3秒以上の無音を除去します。ソースファイルのフィラー語リストは英語、ドイツ語、フランス語、スペイン語、ポルトガル語、中国語が対象で、日本語と韓国語のリストはありません。
+- 文字起こし：単語タイムスタンプ付きのWhisper BaseまたはWhisper Small（ソースファイルにはParakeet v3モデルも記載）。既存のSRT・VTT・JSON字幕ファイルを読み込むこともできます。ソースファイルに記載の言語は英語、スペイン語、フランス語、ドイツ語、ポルトガル語、中国語、スウェーデン語で、日本語と韓国語は含まれません。
+- 話者：自動の話者ラベルが文字起こしを話している人ごとにまとめ、話者名の変更もできます。v1.2.6のリリースノートでは、想定する話者数の設定と、更新した話者設定での再文字起こし操作が加わりました。
+- インターフェース言語：ドイツ語、英語、スペイン語、フランス語、イタリア語、日本語、韓国語、ポルトガル語、スウェーデン語、中国語（簡体字・繁体字）。v1.2.5とv1.2.6のリリースノートによります。
+- 向かない人：ノイズ除去、録音、マルチトラック編集、エフェクト、チーム共同作業、装飾付きの焼き込み字幕が必要な制作現場。メーカー自身の[Descriptとの比較ページ](https://www.getrescript.com/vs/descript)は、Rescriptにこれらはなく、字幕はSRTまたはVTTで書き出すと述べています。
+- 向かない人：日本語または韓国語の音声をRescriptで文字起こししたい人。ソースファイルの文字起こし言語リストに、どちらの言語もありません。他のツールで作ったSRT・VTT・JSON字幕を読み込むのがメーカーの説明する代替手段ですが、PromptQuorumは試していません。
+- GitHubには、バージョン1.2.3が2026年10月3日、1.2.4が2026年10月5日、1.2.5が2026年10月29日、1.2.6が2026年12月15日と記載され、メインブランチのコミットは2026年12月21日まであります（2026年12月23日に読み取った）。1.2.6のノートには、話者分離の精度向上、想定話者数の設定、再文字起こし操作、スウェーデン語、ParakeetのWebGPU修正が挙げられています。デスクトップアプリはGitHub Releasesで更新を確認します。
+- メーカーによると、ブラウザ（Chromiumベース推奨）と、macOS（Apple SiliconおよびIntel）・Windows・Linux向けのデスクトップアプリで動作します。v1.2.6のリリースにはDMG、セットアップEXE、AppImage、DEBパッケージが掲載されています。
+- メーカーはオープンソースと呼んでいますが、ライセンスは商用利用を禁じるPolyForm Noncommercial 1.0.0であるため、PromptQuorumはソース公開型と表現しています。コードはGitHubで公開され、非商用利用は無料です。商用利用には有償ライセンスが必要です。2026年12月23日に読み取った一部の第三者の掲載ページは、コードをMITライセンスと説明していますが、LICENSEファイルはPolyForm Noncommercial 1.0.0を示し、READMEは、MITで公開済みの旧リリースはそのバージョンに限りMITのままだとしています。
+- メーカーは価格を公開していません。2026年12月23日に読み取った利用規約とトップページによると、商用利用には作者に依頼する別の有償ライセンスが必要で、トップページはオプションの有料機能が後から追加される可能性があるとしています。PromptQuorumは読んだどのページにも金額を見つけられず、メーカーにも問い合わせていません。
+- Rescriptは日本語の文字起こしに対応していますか？
+- ソースコードによると対応していません。v1.2.6に記載された文字起こし言語は英語、スペイン語、フランス語、ドイツ語、ポルトガル語、中国語、スウェーデン語で、フィラー語リストもスウェーデン語を除き同じ言語が対象です。日本語と韓国語はインターフェース言語としてのみ使えます。他のツールで作ったSRT・VTT・JSON字幕を読み込むのがメーカーの説明する代替手段で、PromptQuorumは試していません。
+- RescriptはDescriptの代わりになりますか？
+- メーカーは、文字起こしによるカットについてはそうだとしています。[比較ページ](https://www.getrescript.com/vs/descript)は、Descriptには録音、共同作業、音声修復、マルチトラック編集もあるが、Rescriptにはどれもないと述べています。PromptQuorumは2つのアプリを比較しておらず、ここではDescriptの機能や価格を扱いません。
+- 仕様の上では、単語単位のカット、フィラーと無音の除去、話者ラベル、音声の再生成、他の編集ソフト向け書き出しと、幅広くカバーしています。開発は活発で、2026年10月3日から12月15日の間に4回のリリースがあり、2026年12月21日にもコミットがあります（GitHub、2026年12月23日に読み取った情報）。
+- [Rescript公式サイト](https://getrescript.com) — 機能、FAQ、ダウンロード。2026年12月23日に読み取った。
+- [プライバシーポリシー](https://www.getrescript.com/privacy) — デバイスに留まるものと収集されるもの。2026年8月8日付、2026年12月23日に読み取った。
+- [利用規約](https://www.getrescript.com/terms) — ライセンス、準拠法、連絡先。2026年8月8日付、2026年12月23日に読み取った。
+- [許容される利用ポリシー](https://www.getrescript.com/acceptable-use) — Regenerateの同意ルールとライセンスの制限。2026年12月23日に読み取った。
+- [Regenerateのページ](https://www.getrescript.com/regenerate-speech) — 対応言語、音声モデル、バンドルサイズ。2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/wassgha/rescript) — ライセンス、作成日、最終コミット。2026年12月23日に読み取った。
+- [README](https://github.com/wassgha/rescript#readme) — 機能、技術構成、テレメトリー、ライセンス。2026年12月23日に読み取った。
+- [GitHubリリース](https://github.com/wassgha/rescript/releases) — リリース日、パッケージ、v1.2.6のリリースノート。2026年12月23日に読み取った。
+- [ソースファイル](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — v1.2.6のモデル一覧、文字起こし言語、フィラー語リスト。2026年12月23日に読み取った。
+- [RescriptとDescriptの比較](https://www.getrescript.com/vs/descript) — メーカーがRescriptにないと述べている機能。2026年12月23日に読み取った。
+- Rescript 1.2.6 是一款浏览器和桌面编辑器，用 Whisper 转写视频或音频，删除文字即可剪掉对应画面，还能用原说话人的声音重说一句台词。根据其官网和 README，转写、编辑和导出都在你自己的设备上完成，不会上传任何内容。许可证为 PolyForm Noncommercial 1.0.0，商业使用需要付费许可。本点评基于官网、含发布记录的 GitHub 仓库，以及隐私、条款和可接受使用页面，读取日期为 2026 年 12 月 23 日。PromptQuorum 没有实际测试过该应用。
+- Rescript 是一款源码可见的编辑器，在 Whisper 转写文本中删除词语即可剪辑视频和音频，非商业使用免费。以下整理了厂商的说法和未核实的部分。
+- Rescript：源码可见的视频和音频编辑器，在 Whisper 转写文本中删除词语即可剪掉画面，带说话人标签和克隆声音的台词修正。厂商的说法。
+- **Rescript 是一款源码可见、非商业使用免费的编辑器，据厂商称（读取于 2026 年 12 月 23 日）用 Whisper 在你自己的设备上转写视频和音频，在转写文本中删除词语即可剪掉对应画面。** 它可在浏览器中运行，也有适用于 macOS、Windows 和 Linux 的桌面应用，能用说话人的声音重说一句台词，并导出视频、音频、字幕或供其他剪辑软件使用的时间线。商业使用需要付费许可，PromptQuorum 没有测试过该应用。
+- 仓库创建于 2026 年 7 月；据 GitHub（读取于 2026 年 12 月 23 日），1.2.6 版本发布于 2026 年 12 月 15 日，主分支最后一次提交在 2026 年 12 月 21 日。
+- 它在 [github.com/wassgha/rescript](https://github.com/wassgha/rescript) 公开开发，许可证文件署名为 Wassim Gharbi 和贡献者。仓库创建于 2026 年 7 月；1.2.6 版本发布于 2026 年 12 月 15 日，主分支最后一次提交在 2026 年 12 月 21 日（GitHub，读取于 2026 年 12 月 23 日），因此开发活跃，不适用停滞项目警告。厂商称该项目为开源；由于许可证禁止商业使用，PromptQuorum 将其描述为源码可见。官网和隐私页面没有写明公司名称、地址或运营者信息，只提到一个独立
+- v1.2.6 版本提供适用于 Apple Silicon 和 Intel 的 macOS DMG、Windows 安装程序 EXE，以及 Linux 的 AppImage 和 DEB 包。README 称桌面版会通过 GitHub Releases 自动更新，macOS 版已签名并经过公证。
+- 以下清单来自 README 和官网。Web 应用需要 SharedArrayBuffer，转写时在可用时使用 WebGPU，否则回退到 WASM。源文件中列出的转写语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语。Regenerate 会为每种语言下载一个语音包：据厂商称，较快的模型约 140 MB，质量更高的模型约 360 MB。PromptQuorum 没有测量内存占用或速度。Parakeet v3 模型、模型大小和语言列表来自 [v1.2.6 的源文件](https://github.com/wassgha/rescript/tree/v1.2.6/lib)，而非官网或 READ
+- Whisper Base 或 Small；Parakeet v3（源码）
+- Base 约 200 MB，Small 约 600 MB，Parakeet 约 1.3 GB
+- **Rescript 首先是一款转写文本编辑器；时间线、口头禅清理、说话人标签和语音重新生成都围绕它展开。** 以下各项为厂商在官网、README 和发布说明中的说法，但模型、语言和口头禅列表读取自源文件。
+- 清理：一键去除 "um"、"uh" 等口头禅，另一键去除整个文件中 0.3 秒以上的静音。源文件中的口头禅列表涵盖英语、德语、法语、西班牙语、葡萄牙语和中文，没有日语或韩语列表。
+- 转写：带逐词时间戳的 Whisper Base 或 Whisper Small（源文件还列出 Parakeet v3 模型），也可改为导入现有的 SRT、VTT 或 JSON 字幕文件。源文件列出的语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语；日语和韩语不在其中。
+- 说话人：自动说话人标签按发言人对转写文本分组，说话人可以重命名。v1.2.6 发布说明新增了预期说话人数设置，以及使用更新后的说话人设置重新转写的操作。
+- 界面语言：德语、英语、西班牙语、法语、意大利语、日语、韩语、葡萄牙语、瑞典语和中文（简体和繁体），依据 v1.2.5 和 v1.2.6 发布说明。
+- 不适合：需要降噪、录制、多轨编辑、特效、团队协作或带样式的内嵌字幕的制作工作。厂商自己的[与 Descript 对比页面](https://www.getrescript.com/vs/descript)称 Rescript 没有这些功能，字幕以 SRT 或 VTT 导出。
+- 不适合：希望用 Rescript 转写日语或韩语语音的人。源文件的转写语言列表中没有这两种语言；导入在其他工具中生成的 SRT、VTT 或 JSON 字幕是厂商描述的替代办法，PromptQuorum 没有测试过。
+- GitHub 显示 1.2.3 版本发布于 2026 年 10 月 3 日，1.2.4 于 2026 年 10 月 5 日，1.2.5 于 2026 年 10 月 29 日，1.2.6 于 2026 年 12 月 15 日，主分支最近一次提交在 2026 年 12 月 21 日（读取于 2026 年 12 月 23 日）。1.2.6 的说明列出了改进的说话人区分、预期说话人数设置、重新转写操作、瑞典语和 Parakeet WebGPU 修复。桌面应用会向 GitHub Releases 检查更新。
+- 据厂商称，可在浏览器中运行（推荐基于 Chromium 的浏览器），也有适用于 macOS（Apple Silicon 和 Intel）、Windows 和 Linux 的桌面应用。v1.2.6 版本列出了 DMG、安装 EXE、AppImage 和 DEB 包。
+- 厂商称该项目是开源的，但其许可证是禁止商业使用的 PolyForm Noncommercial 1.0.0，因此 PromptQuorum 将其描述为源码可见（source-available）。代码在 GitHub 上公开，非商业使用免费；商业使用需要付费许可。2026 年 12 月 23 日读取的一些第三方列表把该代码描述为 MIT 许可；LICENSE 文件写的是 PolyForm Noncommercial 1.0.0，README 称此前以 MIT 发布的旧版本仅这些版本仍为 MIT。
+- 厂商没有公布价格。据 2026 年 12 月 23 日读取的使用条款和首页，商业使用需要向作者另行申请付费许可，首页还称以后可能增加可选的付费功能。PromptQuorum 在读取的所有页面中都没有找到具体金额，也没有联系厂商。
+- 据源代码，v1.2.6 列出的转写语言为英语、西班牙语、法语、德语、葡萄牙语、中文和瑞典语，口头禅列表涵盖相同语言（瑞典语除外）。日语和韩语只是界面语言。导入在其他工具中生成的 SRT、VTT 或 JSON 字幕是厂商描述的替代办法；PromptQuorum 没有测试过。
+- Rescript 可以替代 Descript 吗？
+- 厂商把它定位为基于转写文本剪辑的替代品：其[对比页面](https://www.getrescript.com/vs/descript)称 Descript 还能录制、协作、修复音频和多轨编辑，而 Rescript 都没有这些功能。PromptQuorum 没有对比过这两款应用，这里也不涉及 Descript 的功能或价格。
+- 从纸面上看，它覆盖面很广：逐词剪切、口头禅和静音清理、说话人标签、语音重新生成，以及面向其他剪辑软件的导出。开发活跃，2026 年 10 月 3 日至 12 月 15 日之间发布了四个版本，2026 年 12 月 21 日仍有提交（GitHub，读取于 2026 年 12 月 23 日）。
+- [Rescript 官网](https://getrescript.com) — 功能、常见问题和下载，读取于 2026 年 12 月 23 日。
+- [隐私政策](https://www.getrescript.com/privacy) — 哪些内容留在设备上、收集哪些数据，日期为 2026 年 8 月 8 日，读取于 2026 年 12 月 23 日。
+- [使用条款](https://www.getrescript.com/terms) — 许可证、适用法律和联系方式，日期为 2026 年 8 月 8 日，读取于 2026 年 12 月 23 日。
+- [可接受使用政策](https://www.getrescript.com/acceptable-use) — Regenerate 的同意规则和许可证限制，读取于 2026 年 12 月 23 日。
+- [Regenerate 页面](https://www.getrescript.com/regenerate-speech) — 语言、语音模型和语音包大小，读取于 2026 年 12 月 23 日。
+- [GitHub 仓库](https://github.com/wassgha/rescript) — 许可证、创建日期和最后一次提交，读取于 2026 年 12 月 23 日。
+- [README](https://github.com/wassgha/rescript#readme) — 功能、技术栈、遥测和许可证，读取于 2026 年 12 月 23 日。
+- [GitHub 发布页](https://github.com/wassgha/rescript/releases) — 发布日期、安装包和 v1.2.6 发布说明，读取于 2026 年 12 月 23 日。
+- [源文件](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — v1.2.6 的模型列表、转写语言和口头禅列表，读取于 2026 年 12 月 23 日。
+- [Rescript 与 Descript 对比](https://www.getrescript.com/vs/descript) — 厂商称 Rescript 不具备的功能，读取于 2026 年 12 月 23 日。
+- Rescript 리뷰: 전사 텍스트로 영상을 편집하는 도구
+- Rescript 1.2.6은 Whisper로 영상이나 오디오를 전사하고, 단어를 지우면 해당 장면이 잘리며, 원래 화자의 목소리로 문장을 다시 말하게 할 수도 있는 브라우저·데스크톱 편집기입니다. 공식 웹사이트와 README에 따르면 전사, 편집, 내보내기가 모두 사용자의 기기에서 실행되며 아무것도 업로드되지 않습니다. 라이선스는 PolyForm Noncommercial 1.0.0이므로 상업적 이용에는 유료 라이선스가 필요합니다. 이 리뷰는 공식 웹사이트, 릴리스가 포함된 GitHub 저장소, 개인정보·이용 약관·허용 가능한 사용 
+- Rescript는 Whisper 전사 텍스트에서 단어를 지우면 영상과 오디오가 잘리는 소스 공개형 편집기입니다. 비상업적 이용은 무료입니다. 제조사의 설명을 정리했습니다.
+- Rescript: Whisper 전사 텍스트에서 단어를 지우면 장면이 잘리는 소스 공개형 영상·오디오 편집기로, 화자 구분과 복제 음성 문장 수정을 지원합니다. 제조사의 설명.
+- **Rescript는 비상업적 이용은 무료인 소스 공개형 편집기로, 제조사에 따르면(2026년 12월 23일에 읽음) 사용자의 기기에서 Whisper로 영상과 오디오를 전사하고 전사 텍스트에서 단어를 지우면 해당 장면을 자릅니다.** 브라우저와 macOS·Windows·Linux용 데스크톱 앱에서 실행되며, 화자의 목소리로 문장을 다시 말하게 할 수 있고, 영상·오디오·자막·다른 편집 소프트웨어용 타임라인을 내보냅니다. 상업적 이용에는 유료 라이선스가 필요하며 PromptQuorum은 앱을 테스트하지 않았습니다.
+- 저장소는 2026년 7월에 만들어졌고, GitHub에 따르면(2026년 12월 23일에 읽음) 버전 1.2.6은 2026년 12월 15일에 나왔으며, 메인 브랜치의 마지막 커밋은 2026년 12월 21일입니다.
+- [github.com/wassgha/rescript](https://github.com/wassgha/rescript)에서 공개적으로 개발되며, 라이선스 파일에는 Wassim Gharbi와 기여자가 명시되어 있습니다. 저장소는 2026년 7월에 만들어졌고 버전 1.2.6은 2026년 12월 15일에 나왔으며 메인 브랜치의 마지막 커밋은 2026년 12월 21일(GitHub, 2026년 12월 23일에 읽음)이므로, 개발은 활발하고 방치된 프로젝트 경고는 적용되지 않습니다. 제조사는 이 프로젝트를 오픈 소스라고 부르지만 라이선스가 상
+- v1.2.6 릴리스에는 Apple Silicon과 Intel용 macOS DMG, Windows용 설치 EXE, Linux용 AppImage와 DEB 패키지가 있습니다. README에 따르면 데스크톱 빌드는 GitHub Releases에서 자동으로 업데이트되며 macOS 빌드는 서명 및 공증되었습니다.
+- 이 목록은 README와 웹사이트에서 가져왔습니다. 웹 앱은 SharedArrayBuffer가 필요하고 가능하면 WebGPU로 전사하며 그렇지 않으면 WASM으로 대체합니다. 소스 파일에 나열된 전사 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 중국어, 스웨덴어입니다. Regenerate는 언어마다 음성 번들을 내려받으며, 제조사에 따르면 빠른 모델은 약 140 MB, 고품질 모델은 약 360 MB입니다. PromptQuorum은 메모리 사용량이나 속도를 측정하지 않았습니다. Parakeet v3 모델, 모델 크기, 언
+- Whisper Base 또는 Small, Parakeet v3(소스 코드)
+- Base 약 200 MB, Small 약 600 MB, Parakeet 약 1.3 GB
+- **Rescript는 먼저 전사 텍스트 편집기이며, 타임라인, 군말 제거, 화자 구분, 음성 재생성이 그 주변에 있습니다.** 아래 항목은 웹사이트, README, 릴리스 노트에 나온 제조사의 주장입니다. 다만 모델, 언어, 군말 목록은 소스 파일에서 읽은 내용입니다.
+- 정리: 한 번의 클릭으로 "um", "uh" 같은 군말을 제거하고, 다른 한 번의 클릭으로 파일 전체의 0.3초 이상 무음을 제거합니다. 소스 파일의 군말 목록은 영어, 독일어, 프랑스어, 스페인어, 포르투갈어, 중국어를 다루며 한국어와 일본어 목록은 없습니다.
+- 전사: 단어별 타임스탬프가 있는 Whisper Base 또는 Whisper Small(소스 파일에는 Parakeet v3 모델도 나열)을 쓰거나, 기존 SRT, VTT, JSON 자막 파일을 대신 불러옵니다. 소스 파일에 나열된 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 중국어, 스웨덴어이며 한국어와 일본어는 없습니다.
+- 화자: 자동 화자 구분이 전사 텍스트를 말하는 사람별로 묶으며 화자 이름을 바꿀 수 있습니다. v1.2.6 릴리스 노트에는 예상 화자 수 설정과, 갱신된 화자 설정으로 다시 전사하는 동작이 추가되었다고 나옵니다.
+- 인터페이스 언어: 독일어, 영어, 스페인어, 프랑스어, 이탈리아어, 일본어, 한국어, 포르투갈어, 스웨덴어, 중국어(간체·번체). v1.2.5와 v1.2.6 릴리스 노트 기준입니다.
+- 적합하지 않음: 노이즈 제거, 녹음, 멀티트랙 편집, 효과, 팀 협업, 스타일이 적용된 번인 자막이 필요한 제작 작업. 제조사 자체의 [Descript 비교 페이지](https://www.getrescript.com/vs/descript)는 Rescript에 이런 기능이 없고 자막은 SRT나 VTT로 내보낸다고 밝힙니다.
+- 적합하지 않음: 한국어나 일본어 음성을 Rescript로 전사하려는 경우. 소스 파일의 전사 언어 목록에 두 언어 모두 없습니다. 다른 도구로 만든 SRT, VTT, JSON 자막을 불러오는 것이 제조사가 설명하는 대안이지만 PromptQuorum은 테스트하지 않았습니다.
+- GitHub에는 버전 1.2.3이 2026년 10월 3일, 1.2.4가 2026년 10월 5일, 1.2.5가 2026년 10월 29일, 1.2.6이 2026년 12월 15일로 기재되어 있고, 메인 브랜치 커밋은 2026년 12월 21일까지 있습니다(2026년 12월 23일에 읽음). 1.2.6 노트에는 화자 구분 정확도 개선, 예상 화자 수 설정, 재전사 동작, 스웨덴어, Parakeet WebGPU 수정이 나열되어 있습니다. 데스크톱 앱은 GitHub Releases에서 업데이트를 확인합니다.
+- 제조사에 따르면 브라우저(Chromium 기반 권장)와 macOS(Apple Silicon 및 Intel), Windows, Linux용 데스크톱 앱에서 실행됩니다. v1.2.6 릴리스에는 DMG, 설치용 EXE, AppImage, DEB 패키지가 올라와 있습니다.
+- 제조사는 이 프로젝트를 오픈소스라고 부르지만, 라이선스는 상업적 이용을 금지하는 PolyForm Noncommercial 1.0.0이므로 PromptQuorum은 이를 소스 공개형(source-available)으로 설명합니다. 코드는 GitHub에 공개되어 있으며 비상업적 이용은 무료이고, 상업적 이용에는 유료 라이선스가 필요합니다. 2026년 12월 23일에 읽은 일부 제3자 목록은 코드를 MIT 라이선스라고 설명하지만, LICENSE 파일은 PolyForm Noncommercial 1.0.0을 명시하고 README는 MIT로 
+- Rescript의 상업용 라이선스는 얼마입니까?
+- 제조사는 가격을 공개하지 않습니다. 2026년 12월 23일에 읽은 이용 약관과 홈페이지에 따르면 상업적 이용에는 작성자에게 요청하는 별도의 유료 라이선스가 필요하며, 홈페이지는 선택형 유료 기능이 나중에 추가될 수 있다고 밝힙니다. PromptQuorum은 읽은 어떤 페이지에서도 금액을 찾지 못했고 제조사에 문의하지도 않았습니다.
+- 소스 코드에 따르면 지원하지 않습니다. v1.2.6에 나열된 전사 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 중국어, 스웨덴어이며, 군말 목록도 스웨덴어를 제외한 같은 언어를 다룹니다. 한국어와 일본어는 인터페이스 언어로만 쓸 수 있습니다. 다른 도구로 만든 SRT, VTT, JSON 자막을 불러오는 것이 제조사가 설명하는 대안이며, PromptQuorum은 테스트하지 않았습니다.
+- Rescript는 Descript의 대안입니까?
+- 제조사는 전사로 자르는 작업에 한해 그렇게 소개합니다. [비교 페이지](https://www.getrescript.com/vs/descript)는 Descript가 녹음, 협업, 오디오 복원, 멀티트랙 편집도 하지만 Rescript에는 그런 기능이 없다고 밝힙니다. PromptQuorum은 두 앱을 비교하지 않았으며 여기서 Descript의 기능이나 가격은 다루지 않습니다.
+- 문서상으로는 단어 단위 컷, 군말과 무음 제거, 화자 구분, 음성 재생성, 다른 편집 소프트웨어용 내보내기까지 폭넓게 다룹니다. 개발은 활발해서 2026년 10월 3일부터 12월 15일 사이에 네 번의 릴리스가 있었고 2026년 12월 21일에도 커밋이 있었습니다(GitHub, 2026년 12월 23일에 읽음).
+- [Rescript 웹사이트](https://getrescript.com) — 기능, FAQ, 다운로드. 2026년 12월 23일에 읽은 페이지.
+- [개인정보 처리방침](https://www.getrescript.com/privacy) — 기기에 남는 데이터와 수집되는 데이터. 2026년 8월 8일자, 2026년 12월 23일에 읽은 페이지.
+- [이용 약관](https://www.getrescript.com/terms) — 라이선스, 준거법, 연락처. 2026년 8월 8일자, 2026년 12월 23일에 읽은 페이지.
+- [허용 가능한 사용 정책](https://www.getrescript.com/acceptable-use) — Regenerate의 동의 규칙과 라이선스 제한. 2026년 12월 23일에 읽은 페이지.
+- [Regenerate 페이지](https://www.getrescript.com/regenerate-speech) — 지원 언어, 음성 모델, 번들 크기. 2026년 12월 23일에 읽은 페이지.
+- [GitHub 저장소](https://github.com/wassgha/rescript) — 라이선스, 생성일, 마지막 커밋. 2026년 12월 23일에 읽은 페이지.
+- [README](https://github.com/wassgha/rescript#readme) — 기능, 기술 구성, 원격 측정, 라이선스. 2026년 12월 23일에 읽은 페이지.
+- [GitHub 릴리스](https://github.com/wassgha/rescript/releases) — 릴리스 날짜, 패키지, v1.2.6 노트. 2026년 12월 23일에 읽은 페이지.
+- [소스 파일](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — v1.2.6의 모델 목록, 전사 언어, 군말 목록. 2026년 12월 23일에 읽은 페이지.
+- [Rescript와 Descript 비교](https://www.getrescript.com/vs/descript) — 제조사가 Rescript에 없다고 밝힌 기능. 2026년 12월 23일에 읽은 페이지.
+- Rescript 1.2.6 محرر للمتصفح وسطح المكتب يفرّغ الفيديو أو الصوت بنموذج Whisper، ويقصّ المقطع عند حذف الكلمات من النص، ويمكنه إعادة نطق جملة بصوت المتحدث الأصلي. وبحسب موقعه الرسمي وملف README، تتم عمليات التفريغ والتحرير والتصدير على جهازك ولا يُرفع أي شيء. الترخيص هو PolyForm Noncommercial 1.0.0، لذ
+- Rescript محرر متاح الشيفرة المصدرية يقصّ الفيديو والصوت بحذف كلمات من نص Whisper المفرَّغ. مجاني للاستخدام غير التجاري ما تذكره الشركة المصنِّعة.
+- Rescript: محرر فيديو وصوت متاح الشيفرة المصدرية يقصّ المقطع عند حذف كلمات من نص Whisper المفرَّغ، مع تمييز المتحدثين وتصحيح الجمل بصوت مستنسَخ. ما تذكره الشركة المصنِّعة.
+- **بحسب الشركة المصنِّعة (قُرئ في 23 ديسمبر 2026)، Rescript محرر متاح الشيفرة المصدرية، مجاني للاستخدام غير التجاري، يفرّغ الفيديو والصوت بنموذج Whisper على جهازك ويقصّ المقطع عند حذف الكلمات من النص.** لم تختبر PromptQuorum التطبيق.
+- أُنشئ المستودع في يوليو 2026؛ وبحسب GitHub (قُرئ في 23 ديسمبر 2026) صدر الإصدار 1.2.6 في 15 ديسمبر 2026، وكان آخر تعديل على الفرع الرئيسي في 21 ديسمبر 2026.
+- يُطوَّر علنًا على [github.com/wassgha/rescript](https://github.com/wassgha/rescript)، حيث يذكر ملف الترخيص Wassim Gharbi والمساهمين. أُنشئ المستودع في يوليو 2026؛ وظهر الإصدار 1.2.6 في 15 ديسمبر 2026، وكان آخر تعديل على الفرع الرئيسي في 21 ديسمبر 2026 (GitHub، قُرئ في 23 ديسمبر 2026)، فالتطوير نشط و
+- يعرض الإصدار v1.2.6 ملف DMG لنظام macOS على Apple Silicon وIntel، وملف EXE للتثبيت على Windows، وحزمتي AppImage وDEB لنظام Linux. وبحسب README تتحدّث نسخ سطح المكتب ذاتيًا عبر GitHub Releases، ونسخ macOS موقَّعة وموثَّقة (notarized).
+- القائمة مأخوذة من README والموقع. يحتاج تطبيق الويب إلى SharedArrayBuffer ويستخدم WebGPU في التفريغ عند توفره، مع الرجوع إلى WASM. ولغات التفريغ المدرجة في ملفات المصدر هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والصينية والسويدية. وتنزّل Regenerate حزمة صوت لكل لغة: نحو 140 MB للنماذ
+- Whisper Base أو Small؛ وParakeet v3 (الشيفرة)
+- Base نحو 200 MB وSmall نحو 600 MB وParakeet نحو 1.3 GB
+- 7 مدرجة؛ بلا العربية واليابانية والكورية
+- **Rescript محرر نص مفرَّغ في المقام الأول؛ أما الخط الزمني وإزالة كلمات الحشو وتمييز المتحدثين وإعادة توليد الصوت فتحيط به.** كل ما يلي ادعاءات من الشركة المصنِّعة مأخوذة من الموقع وREADME وملاحظات الإصدار، عدا قوائم النماذج واللغات وكلمات الحشو فهي مقروءة من ملفات المصدر.
+- التنظيف: نقرة واحدة تزيل "um" و"uh" وكلمات الحشو المشابهة، وأخرى تزيل الصمت الذي يبلغ 0.3 ثانية أو أكثر في الملف كله. وتغطي قوائم كلمات الحشو في ملفات المصدر الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية والصينية؛ ولا توجد قائمة عربية أو يابانية أو كورية.
+- التفريغ: Whisper Base أو Whisper Small مع طوابع زمنية لكل كلمة (وتدرج ملفات المصدر أيضًا نموذج Parakeet v3)، أو استيراد ملف ترجمة SRT أو VTT أو JSON موجود بدلًا من ذلك. واللغات المدرجة في ملفات المصدر هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والصينية والسويدية؛ أما العربية والياباني
+- المتحدثون: يجمّع تمييز المتحدثين التلقائي النص حسب من يتكلم، ويمكن إعادة تسمية المتحدثين. وتضيف ملاحظات الإصدار v1.2.6 إعدادًا لعدد المتحدثين المتوقع وإجراءً لإعادة التفريغ بإعدادات المتحدثين المحدَّثة.
+- لغات الواجهة: الألمانية والإنجليزية والإسبانية والفرنسية والإيطالية واليابانية والكورية والبرتغالية والسويدية والصينية (المبسطة والتقليدية)، بحسب ملاحظات الإصدارين v1.2.5 وv1.2.6.
+- غير مناسب: العمل الإنتاجي الذي يحتاج إلى إزالة الضوضاء أو التسجيل أو التحرير متعدد المسارات أو المؤثرات أو التعاون الجماعي أو الترجمات المدمجة بالتنسيق. وتقول [صفحة المقارنة مع Descript](https://www.getrescript.com/vs/descript) لدى الشركة المصنِّعة نفسها إن Rescript لا يوفر شيئًا من ذلك ويصدّر الترج
+- غير مناسب: التفريغ العربي أو الياباني أو الكوري إن أردت أن يفرّغه Rescript. فهذه اللغات ليست في قائمة التفريغ بملفات المصدر؛ واستيراد ترجمات SRT أو VTT أو JSON المصنوعة في أدوات أخرى هو البديل الذي تصفه الشركة المصنِّعة، ولم تختبره PromptQuorum.
+- يعرض GitHub الإصدار 1.2.3 في 3 أكتوبر 2026 والإصدار 1.2.4 في 5 أكتوبر 2026 والإصدار 1.2.5 في 29 أكتوبر 2026 والإصدار 1.2.6 في 15 ديسمبر 2026، مع تعديلات على الفرع الرئيسي حتى 21 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026). وتذكر ملاحظات 1.2.6 تحسين تمييز المتحدثين وإعدادًا لعدد المتحدثين المتوقع وإجراءً لإ
+- بحسب الشركة المصنِّعة، يعمل في المتصفح (يُنصح بمتصفح مبني على Chromium) وكتطبيق سطح مكتب لنظام macOS (Apple Silicon وIntel) وWindows وLinux. يسرد إصدار v1.2.6 ملف DMG وملف EXE للتثبيت وAppImage وحزمة DEB.
+- تصف الشركة المصنِّعة المشروع بأنه مفتوح المصدر، لكن ترخيصه PolyForm Noncommercial 1.0.0 الذي يمنع الاستخدام التجاري، ولذلك تصفه PromptQuorum بأنه متاح المصدر (source-available). الشيفرة علنية على GitHub والاستخدام غير التجاري مجاني، أما الاستخدام التجاري فيتطلب ترخيصًا مدفوعًا. وتصف بعض القوائم الخا
+- كم يبلغ سعر الترخيص التجاري لـ Rescript؟
+- لا تنشر الشركة المصنِّعة أي سعر. وبحسب شروط الاستخدام والصفحة الرئيسية، المقروءتين في 23 ديسمبر 2026، يتطلب الاستخدام التجاري ترخيصًا مدفوعًا منفصلًا يُطلب من المؤلف، وتقول الصفحة الرئيسية إن ميزات مدفوعة اختيارية قد تُضاف لاحقًا. ولم تجد PromptQuorum أي رقم في الصفحات التي قرأتها ولم تتواصل مع الشر
+- هل يفرّغ Rescript اللغة العربية؟
+- لا، بحسب شيفرته المصدرية. لغات التفريغ المدرجة في الإصدار v1.2.6 هي الإنجليزية والإسبانية والفرنسية والألمانية والبرتغالية والصينية والسويدية، وتغطي قوائم كلمات الحشو اللغات نفسها ما عدا السويدية. والعربية واليابانية والكورية ليست من لغات التفريغ؛ واليابانية والكورية من لغات الواجهة فقط، أما العربية
+- هل Rescript بديل لـ Descript؟
+- تقدمه الشركة المصنِّعة كذلك للقص عبر النص المفرَّغ: فتقول [صفحة المقارنة](https://www.getrescript.com/vs/descript) لديها إن Descript يسجّل أيضًا ويتيح التعاون ويصلح الصوت ويحرر على مسارات متعددة، وإن Rescript لا يفعل شيئًا من ذلك. لم تقارن PromptQuorum بين التطبيقين ولا تتناول هنا ميزات Descript ولا
+- على الورق يغطي الكثير: قصّ كلمةً كلمة، وإزالة كلمات الحشو والصمت، وتمييز المتحدثين، وإعادة توليد الصوت، وتصديرًا لبرامج مونتاج أخرى. والتطوير نشط، مع أربعة إصدارات بين 3 أكتوبر و15 ديسمبر 2026 وتعديل في 21 ديسمبر 2026، بحسب GitHub (قُرئ في 23 ديسمبر 2026).
+- [موقع Rescript](https://getrescript.com) — الميزات والأسئلة الشائعة والتنزيلات، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://www.getrescript.com/privacy) — ما يبقى على الجهاز وما يُجمع، مؤرخة في 8 أغسطس 2026، قُرئت في 23 ديسمبر 2026.
+- [شروط الاستخدام](https://www.getrescript.com/terms) — الترخيص والقانون الحاكم وجهة الاتصال، مؤرخة في 8 أغسطس 2026، قُرئت في 23 ديسمبر 2026.
+- [سياسة الاستخدام المقبول](https://www.getrescript.com/acceptable-use) — قواعد الموافقة لميزة Regenerate وحدود الترخيص، قُرئت في 23 ديسمبر 2026.
+- [صفحة Regenerate](https://www.getrescript.com/regenerate-speech) — اللغات ونموذج الصوت وأحجام الحزم، قُرئت في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/wassgha/rescript) — الترخيص وتاريخ الإنشاء وآخر تعديل، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/wassgha/rescript#readme) — الميزات والتقنيات والقياس عن بُعد والترخيص، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/wassgha/rescript/releases) — تواريخ الإصدارات والحزم وملاحظات v1.2.6، قُرئت في 23 ديسمبر 2026.
+- [ملفات المصدر](https://github.com/wassgha/rescript/tree/v1.2.6/lib) — قائمة النماذج ولغات التفريغ وقوائم كلمات الحشو في الإصدار v1.2.6، قُرئت في 23 ديسمبر 2026.
+- [Rescript مقابل Descript](https://www.getrescript.com/vs/descript) — ما تقول الشركة المصنِّعة إن Rescript لا يفعله، قُرئت في 23 ديسمبر 2026.

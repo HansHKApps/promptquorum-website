@@ -1,0 +1,879 @@
+
+## 2026-12-23 (vs origin/main)
+- Sokuji 0.59.0 is an open-source desktop app and Chrome and Edge extension that translates speech live in both directions for bilingual meetings; the maker’s download page also lists a mobile app. It works with cloud AI providers or, according to the maker, with recognition, translation and speech mo
+- Sokuji is an open-source live speech translation app for bilingual meetings, using cloud AI or on-device models. What the maker says, what is unverified.
+- Sokuji: an open-source live speech translation app for bilingual meetings, on desktop, as a Chrome and Edge extension and, per the maker, on mobile. What the maker states.
+- **Sokuji is an open-source app that translates speech live in both directions for bilingual meetings, using cloud AI providers or, according to the maker, on-device models.** It runs on desktop and in Chrome and Edge. According to the maker, it is free. PromptQuorum has not tested it.
+- Licensed under AGPL-3.0; according to the maker the app is free, and on-device models need no account and no API key.
+- The desktop app acts as a virtual microphone on Windows, macOS and Linux; the Chrome and Edge extension works on supported meeting sites; the maker’s download page also lists iOS and Android apps.
+- Version 0.59.0 was released on 23 December 2026 and the last commit on the main branch was on 23 December 2026.
+- What PromptQuorum Could Not Verify
+- Install a desktop app from the GitHub releases page (setup EXE for Windows, PKG for macOS, DEB or AppImage for Linux), add the extension for Chrome or Edge from the store, or, according to the maker’s download page, use the iOS or Android app.
+- Usage statistics and error reports go to PostHog, and the privacy policy dated 21 November 2026 says the apps have no in-app switch to turn them off.
+- It is developed in the open at [github.com/kizuna-ai-lab/sokuji](https://github.com/kizuna-ai-lab/sokuji). The repository was created in April 2025; GitHub lists 13 releases between 19 November and 23 December 2026, the newest being version 0.59.0 on 23 December 2026, and the last commit on the main
+- According to the maker, Sokuji sits between you and your meeting app like a microphone: your speech is recognised, translated and spoken or shown as subtitles in the other language, and what the other side says comes back as subtitles or read aloud to you. A two-way mode detects which of two chosen 
+- **You can install Sokuji as a desktop app from the packages on its GitHub releases page, or add its extension to Chrome or Edge from the store; the maker’s download page lists both, and it also lists mobile apps.**
+- The v0.59.0 release lists a setup EXE for Windows, PKG installers for macOS on Apple silicon and on Intel, DEB packages and AppImages for Linux on x64 and arm64, and the extension as a ZIP. The download page says the Windows installer is code-signed through the SignPath Foundation and the macOS app 
+- [Chrome](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak)
+- [iOS](https://apps.apple.com/app/id6829729599)
+- App Store; version 1.7.1 per maker’s version file
+- [Android](https://sokuji.kizuna.ai/download)
+- APK 1.7.1 or Google Play closed test
+- Download from the [GitHub releases page](https://github.com/kizuna-ai-lab/sokuji/releases/latest) or the maker’s [download page](https://sokuji.kizuna.ai/download). PromptQuorum did not run any installer or app and did not check whether they are signed or notarized; those statements are the maker’s.
+- **Sokuji needs Windows, macOS or Linux for the desktop app, or Chromium 116 or newer for the extension; PromptQuorum found no memory or GPU minimum on the maker’s pages.**
+- The maker’s [Commerce Disclosure](https://sokuji.kizuna.ai/docs/commerce) page lists Windows 10 or later, macOS 13 or later and Linux (Ubuntu 20.04 or later recommended) for the desktop app, and also lists a stable broadband connection and a microphone; its Local AI page says on-device models work w
+- iOS 16.4 or later (App Store listing)
+- **Sokuji is built around live speech translation in meetings; the virtual microphone, subtitles and provider choice sit around it.** All items below are maker claims from the website, the README, the release notes and the App Store listing.
+- Two-way translation: set two languages and Sokuji detects which one is spoken and translates in both directions; the README attributes this mode to Soniox and says it covers more than 60 languages, while the website says 35+ translation languages and the README lists 99+ recognition, 55+ translation
+- Face-to-face and subtitle modes: according to the website, two people at one computer can each wear one earbud and hear only the translation into their language, or both read the same screen as subtitles; subtitle mode can be shared so the other side can read along.
+- History and notes (desktop): according to the release notes, every session is kept on your computer with its transcript, translations and recording, can be searched and exported, and notes with topics, decisions and to-dos can be written with your own OpenAI key or by Kizuna AI from your balance; re
+- Version 0.59.0: according to its release notes, a separate Translate switch for what you say and what the other side says, and an optional “Review before speaking” check that holds each translated sentence until you choose Send or Skip; it is off by default.
+- On-device models: according to the README, 44 speech recognition, 75 translation and 137 speech synthesis models, including Whisper-family recognition, Opus-MT language pairs, multilingual language models such as Qwen and TranslateGemma, and engines such as Piper and Coqui, run through WASM and WebG
+- Cloud providers: the README table lists OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, OpenAI-compatible endpoints (desktop only) and a Kizuna AI account, and the website says ten-plus providers; the privacy policy and release notes also name Qwen LiveTranslate and Gemini Transcribe. The
+- Mobile: according to its App Store listing, the iOS app shows live subtitles, has a face-to-face mode, can show subtitles over other apps and charges sessions to your account balance; PromptQuorum did not install it.
+- The privacy policy, last updated 21 November 2026, lists the exceptions. With a Kizuna AI account, a voice sample recorded for voice cloning passes through the maker’s server on its way to Soniox and is discarded afterwards; the transcript text of a session for which Kizuna AI writes meeting notes p
+- The “Online” engines in local inference, Edge TTS for speech and Bing Translator, do not run on your computer. According to the maker they are used automatically when no on-device model is ready, or when you choose them, and the text to be spoken or translated is then sent to Microsoft. Other connec
+- What PromptQuorum Could Not Verify
+- Not a fit: situations where a mistranslation matters. The maker’s own page says a large hosted model is still ahead of on-device models on accuracy and latency, and that for a high-stakes call you will probably want one; its terms of service say translations may contain errors and should not be reli
+- Not a fit: anyone who needs usage statistics switched off. The privacy policy dated 21 November 2026 says there is currently no in-app setting to disable them.
+- Unverified: whether the Windows installer is code-signed and the macOS app is notarized; these are the maker’s statements, and the SignPath Foundation project page that PromptQuorum read lists Sokuji as a project but says nothing about a specific installer.
+- Unverified: the mobile apps. The maker’s download page and the App Store list them, but the README platform list names only desktop and browser, and PromptQuorum did not install the mobile apps.
+- Unverified: company details beyond the name Kizuna AI Lab (the Commerce Disclosure page says the address is disclosed on request; no registration number found) and independent reviews: the Chrome Web Store listing, the SourceForge mirror page and a Substack post, read on 23 December 2026, contain no
+- Meeting platforms also offer their own translation. According to [Microsoft’s support page](https://support.microsoft.com/en-us/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260), live translated captions in Teams meetings are part of Teams Premium and Micros
+- AGPL-3.0; desktop, browser, mobile; live two-way translation
+- The app is free and open source under AGPL-3.0, according to the maker, and on-device models cost nothing. Cloud providers are billed by the provider when you use your own key. A Kizuna AI account uses a prepaid balance in US dollars; the Commerce Disclosure page lists top-ups of 5 to 100 US dollars
+- According to the maker, no: meeting content goes straight to the provider you picked. The exceptions it lists are voice-clone samples, meeting-note transcripts and recordings transcribed in History when you use a Kizuna AI account, which pass through its server and are not stored. PromptQuorum did n
+- The privacy policy dated 21 November 2026 says there is currently no in-app switch to turn them off. An older privacy policy file in the repository describes an opt-out, so check the setting in the app before you rely on either.
+- GitHub lists 13 releases between 19 November and 23 December 2026, from version 0.51.0 to 0.59.0, which was published on 23 December 2026; the last commit on the main branch was also on 23 December 2026.
+- According to the maker’s Commerce Disclosure page, the desktop app needs Windows 10 or later, macOS 13 or later, or Linux (Ubuntu 20.04 or later recommended). The Chrome and Edge extension needs Chromium 116 or newer, and the App Store listing says iOS 16.4 or later. PromptQuorum found no memory or 
+- Where is the Sokuji GitHub repository, and where do I download Sokuji?
+- The code is at github.com/kizuna-ai-lab/sokuji under AGPL-3.0, according to the repository. The maker’s download page and the GitHub releases page list the desktop installers, the extension is in the Chrome Web Store and Edge Add-ons, and the download page also lists mobile apps. PromptQuorum did no
+- Does Sokuji have a mobile app?
+- According to the maker’s download page and version file, yes: an iOS app on the App Store and an Android app as an APK or a Google Play closed test, both at version 1.7.1 on 23 December 2026. The README platform list names only desktop and browser, and PromptQuorum did not install the mobile apps.
+- What does the name Sokuji mean?
+- The README writes the name as 即時 and calls Sokuji the maker’s flagship tool for real-time communication across languages. It explains Kizuna, the maker’s name, as meaning “bond” in Japanese. PromptQuorum found no further definition in the pages it read.
+- On paper it covers a lot: a virtual microphone for any app, subtitles, two-way language detection, several cloud providers, local models, a desktop History with notes and an open code base. Development is active, with 13 releases between 19 November and 23 December 2026.
+- [Sokuji website](https://sokuji.kizuna.ai) — features and scenarios, read on 23 December 2026.
+- [Download page](https://sokuji.kizuna.ai/download) — platforms, install requirements and signing statements, read on 23 December 2026.
+- [Mobile version file](https://sokuji.kizuna.ai/mobile/version.json) — mobile app versions and install routes, read on 23 December 2026.
+- [Local AI page](https://sokuji.kizuna.ai/local-ai) — on-device models and the maker’s comparison with cloud models, read on 23 December 2026.
+- [Privacy summary](https://sokuji.kizuna.ai/privacy) — where meeting content goes, read on 23 December 2026.
+- [Privacy Policy](https://sokuji.kizuna.ai/docs/privacy) — data collected and retention, last updated 21 November 2026, read on 23 December 2026.
+- [Terms of Service](https://sokuji.kizuna.ai/docs/terms) — provider, balance, governing law and venue, last updated 21 November 2026, read on 23 December 2026.
+- [Commerce Disclosure](https://sokuji.kizuna.ai/docs/commerce) — operator, prepaid balance terms and system requirements, presented by the maker as a notice under Japanese law and dated 6 October 2026, read on 23 December 2026.
+- [GitHub repository](https://github.com/kizuna-ai-lab/sokuji) — licence, creation date and last commit, read on 23 December 2026.
+- [README](https://github.com/kizuna-ai-lab/sokuji#readme) — features, providers, model counts, install and privacy notes, read on 23 December 2026.
+- [GitHub releases](https://github.com/kizuna-ai-lab/sokuji/releases) — release dates, packages for v0.59.0 and release notes for v0.51.0 and v0.59.0, read on 23 December 2026.
+- [Older privacy policy file](https://github.com/kizuna-ai-lab/sokuji/blob/main/docs/privacy-policy.html) — extension privacy policy dated 3 June 2025, read on 23 December 2026.
+- [SignPath Foundation project page](https://signpath.org/projects/sokuji) — lists Sokuji as a code-signing project, read on 23 December 2026.
+- [Chrome Web Store listing](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak) — extension version, update date and rating, read on 23 December 2026.
+- [App Store listing](https://apps.apple.com/app/id6829729599) — iOS app description, requirements and version history, read on 23 December 2026.
+- [Microsoft support: live captions in Teams](https://support.microsoft.com/en-us/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260) — licences for translated captions, read on 23 December 2026.
+- [Google support: translated captions in Meet](https://support.google.com/meet/answer/10964115) — Workspace editions for translated captions, read on 23 December 2026.
+- Sokuji 0.59.0 ist eine quelloffene Desktop-App und Erweiterung für Chrome und Edge, die Sprache für zweisprachige Meetings live in beide Richtungen übersetzt; die Download-Seite des Herstellers nennt außerdem eine mobile App. Sie arbeitet mit Cloud-KI-Anbietern oder laut Hersteller mit Modellen für 
+- Sokuji: quelloffene App für Live-Sprachübersetzung in zweisprachigen Meetings, per Cloud oder auf dem Gerät. Was der Hersteller sagt, was offen ist.
+- Sokuji: quelloffene App für Live-Sprachübersetzung in zweisprachigen Meetings, am Desktop, als Erweiterung für Chrome und Edge und laut Hersteller mobil. Was der Hersteller angibt.
+- **Sokuji ist eine quelloffene App, die Sprache für zweisprachige Meetings live in beide Richtungen übersetzt, mit Cloud-KI-Anbietern oder laut Hersteller mit Modellen auf dem Gerät.** Sie läuft am Desktop und in Chrome und Edge. Laut Hersteller ist sie kostenlos. PromptQuorum hat sie nicht getestet.
+- Lizenziert unter AGPL-3.0; laut Hersteller ist die App kostenlos, und Modelle auf dem Gerät brauchen weder Konto noch API-Schlüssel.
+- Die Desktop-App dient unter Windows, macOS und Linux als virtuelles Mikrofon; die Erweiterung für Chrome und Edge funktioniert auf unterstützten Meeting-Seiten; die Download-Seite des Herstellers nennt außerdem Apps für iOS und Android.
+- Version 0.59.0 erschien am 23. Dezember 2026, der letzte Commit auf dem Hauptzweig stammt vom 23. Dezember 2026.
+- Was PromptQuorum nicht überprüfen konnte
+- Installieren Sie eine Desktop-App von der GitHub-Releases-Seite (Setup-EXE für Windows, PKG für macOS, DEB oder AppImage für Linux), fügen Sie die Erweiterung für Chrome oder Edge aus dem Store hinzu oder nutzen Sie laut Download-Seite des Herstellers die App für iOS oder Android.
+- Nutzungsstatistiken und Fehlerberichte gehen an PostHog, und die Datenschutzerklärung vom 21. November 2026 sagt, dass die Apps keinen Schalter zum Abschalten haben.
+- Sie wird offen auf [github.com/kizuna-ai-lab/sokuji](https://github.com/kizuna-ai-lab/sokuji) entwickelt. Das Repository wurde im April 2025 angelegt; GitHub listet 13 Releases zwischen dem 19. November und dem 23. Dezember 2026, das neueste ist Version 0.59.0 vom 23. Dezember 2026, und der letzte C
+- Laut Hersteller sitzt Sokuji wie ein Mikrofon zwischen Ihnen und Ihrer Meeting-App: Ihre Sprache wird erkannt, übersetzt und in der anderen Sprache gesprochen oder als Untertitel angezeigt, und was die Gegenseite sagt, kommt als Untertitel oder vorgelesen zu Ihnen zurück. Ein Zwei-Wege-Modus erkennt
+- **Sie können Sokuji als Desktop-App aus den Paketen auf der GitHub-Releases-Seite installieren oder die Erweiterung für Chrome oder Edge aus dem Store hinzufügen; die Download-Seite des Herstellers nennt beides und außerdem mobile Apps.**
+- Das Release v0.59.0 listet eine Setup-EXE für Windows, PKG-Installer für macOS auf Apple Silicon und Intel, DEB-Pakete und AppImages für Linux auf x64 und arm64 sowie die Erweiterung als ZIP. Die Download-Seite sagt, der Windows-Installer sei über die SignPath Foundation codesigniert und die macOS-A
+- [Chrome](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=de)
+- [iOS](https://apps.apple.com/de/app/id6829729599)
+- App Store; Version 1.7.1 laut Versionsdatei
+- [Android](https://sokuji.kizuna.ai/de/download)
+- APK 1.7.1 oder Google-Play-Closed-Test
+- Laden Sie die App von der [GitHub-Releases-Seite](https://github.com/kizuna-ai-lab/sokuji/releases/latest) oder der [Download-Seite](https://sokuji.kizuna.ai/de/download) des Herstellers herunter. PromptQuorum hat keinen Installer und keine App ausgeführt und nicht geprüft, ob sie signiert oder nota
+- **Sokuji braucht für die Desktop-App Windows, macOS oder Linux, für die Erweiterung Chromium 116 oder neuer; PromptQuorum hat auf den Seiten des Herstellers kein Minimum für Arbeitsspeicher oder GPU gefunden.**
+- Die Seite [Commerce Disclosure](https://sokuji.kizuna.ai/de/docs/commerce) des Herstellers nennt für die Desktop-App Windows 10 oder neuer, macOS 13 oder neuer und Linux (Ubuntu 20.04 oder neuer empfohlen) und führt außerdem eine stabile Breitbandverbindung und ein Mikrofon auf; seine Seite zu lokal
+- iOS 16.4 oder neuer (App-Store-Eintrag)
+- **Sokuji ist auf Live-Sprachübersetzung in Meetings ausgelegt; virtuelles Mikrofon, Untertitel und Anbieterauswahl ergänzen das.** Alle folgenden Punkte sind Angaben des Herstellers aus Website, README, Release Notes und App-Store-Eintrag.
+- Zwei-Wege-Übersetzung: Sie legen zwei Sprachen fest, und Sokuji erkennt, welche gesprochen wird, und übersetzt in beide Richtungen; die README ordnet diesen Modus Soniox zu und nennt mehr als 60 Sprachen, während die Website 35+ Übersetzungssprachen nennt und die README 99+ Sprachen für die Erkennun
+- Gespräch vor Ort und Untertitelmodus: Laut Website können zwei Personen an einem Computer je einen Ohrhörer tragen und nur die Übersetzung in ihre Sprache hören oder beide denselben Bildschirm als Untertitel lesen; der Untertitelmodus lässt sich teilen, damit die Gegenseite mitlesen kann.
+- Chronik und Notizen (Desktop): Laut Release Notes wird jede Sitzung mit Transkript, Übersetzungen und Aufnahme auf Ihrem Computer gespeichert, lässt sich durchsuchen und exportieren, und Notizen mit Themen, Entscheidungen und Aufgaben lassen sich mit Ihrem eigenen OpenAI-Schlüssel oder von Kizuna AI
+- Version 0.59.0: Laut ihren Release Notes ein eigener Übersetzungsschalter für das, was Sie sagen, und das, was die Gegenseite sagt, sowie eine optionale Prüfung „Review before speaking“, die jeden übersetzten Satz zurückhält, bis Sie „Send“ oder „Skip“ wählen; sie ist standardmäßig aus.
+- Modelle auf dem Gerät: Laut README 44 Modelle für Spracherkennung, 75 für Übersetzung und 137 für Sprachsynthese, darunter Erkennung der Whisper-Familie, Opus-MT-Sprachpaare, mehrsprachige Sprachmodelle wie Qwen und TranslateGemma sowie Engines wie Piper und Coqui; sie laufen über WASM und WebGPU.
+- Cloud-Anbieter: Die README-Tabelle nennt OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, OpenAI-kompatible Endpunkte (nur Desktop) und ein Kizuna-AI-Konto, und die Website spricht von mehr als zehn Anbietern; Datenschutzerklärung und Release Notes nennen außerdem Qwen LiveTranslate und Ge
+- Mobil: Laut App-Store-Eintrag zeigt die iOS-App Live-Untertitel, hat einen Modus für Gespräche vor Ort, kann Untertitel über anderen Apps einblenden und belastet Sitzungen Ihrem Kontoguthaben; PromptQuorum hat sie nicht installiert.
+- Die Datenschutzerklärung, zuletzt aktualisiert am 21. November 2026, nennt die Ausnahmen. Mit einem Kizuna-AI-Konto läuft eine für das Stimmklonen aufgenommene Stimmprobe über den Server des Herstellers zu Soniox und wird danach verworfen; der Transkripttext einer Sitzung, für die Kizuna AI Meeting-
+- Die „Online“-Engines der lokalen Inferenz, Edge TTS für Sprache und Bing Translator, laufen nicht auf Ihrem Rechner. Laut Hersteller werden sie automatisch genutzt, wenn kein Modell auf dem Gerät bereit ist oder wenn Sie sie wählen, und der zu sprechende oder zu übersetzende Text geht dann an Micros
+- Was PromptQuorum nicht überprüfen konnte
+- Nicht geeignet: Situationen, in denen eine Fehlübersetzung zählt. Die Seite des Herstellers sagt selbst, ein großes gehostetes Modell sei bei Genauigkeit und Latenz Modellen auf dem Gerät noch voraus, und für ein folgenreiches Gespräch werde man wohl eines davon wollen; seine Nutzungsbedingungen sag
+- Nicht geeignet: wer Nutzungsstatistiken abgeschaltet haben muss. Die Datenschutzerklärung vom 21. November 2026 sagt, es gebe derzeit keine Einstellung in der App, um sie zu deaktivieren.
+- Nicht überprüft: ob der Windows-Installer codesigniert und die macOS-App notarisiert ist; das sind Angaben des Herstellers, und die gelesene Projektseite der SignPath Foundation führt Sokuji als Projekt auf, sagt aber nichts zu einem bestimmten Installer.
+- Nicht überprüft: die mobilen Apps. Die Download-Seite des Herstellers und der App Store nennen sie, die README-Plattformliste führt aber nur Desktop und Browser auf, und PromptQuorum hat die mobilen Apps nicht installiert.
+- Nicht überprüft: Firmendetails über den Namen Kizuna AI Lab hinaus (laut Seite Commerce Disclosure wird die Anschrift auf Anfrage mitgeteilt; keine Registernummer gefunden) sowie unabhängige Tests: Der Eintrag im Chrome Web Store, die SourceForge-Spiegelseite und ein Substack-Beitrag, gelesen am 23.
+- Meeting-Plattformen bieten auch eigene Übersetzung. Laut der [Support-Seite von Microsoft](https://support.microsoft.com/de-de/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260) gehören live übersetzte Untertitel in Teams-Meetings zu Teams Premium und Microso
+- AGPL-3.0; Desktop, Browser, mobil; Live-Übersetzung beidseitig
+- Laut Hersteller ist die App kostenlos und quelloffen unter AGPL-3.0, und Modelle auf dem Gerät kosten nichts. Cloud-Anbieter rechnen bei eigenem Schlüssel selbst ab. Ein Kizuna-AI-Konto nutzt ein vorausbezahltes Guthaben in US-Dollar; die Seite Commerce Disclosure nennt Aufladungen von 5 bis 100 US-
+- Laut Hersteller nein: Meeting-Inhalte gehen direkt zum gewählten Anbieter. Die genannten Ausnahmen sind Stimmproben zum Klonen, Transkripte für Meeting-Notizen und in der Chronik transkribierte Aufnahmen bei einem Kizuna-AI-Konto; sie laufen über den Server des Herstellers und werden nicht gespeiche
+- Die Datenschutzerklärung vom 21. November 2026 sagt, es gebe derzeit keinen Schalter in der App, um sie abzuschalten. Eine ältere Datenschutzdatei im Repository beschreibt ein Opt-out; prüfen Sie daher die Einstellung in der App, bevor Sie sich auf eine der beiden Angaben verlassen.
+- GitHub listet 13 Releases zwischen dem 19. November und dem 23. Dezember 2026, von Version 0.51.0 bis 0.59.0, die am 23. Dezember 2026 veröffentlicht wurde; der letzte Commit auf dem Hauptzweig stammt ebenfalls vom 23. Dezember 2026.
+- Laut der Seite „Commerce Disclosure“ des Herstellers braucht die Desktop-App Windows 10 oder neuer, macOS 13 oder neuer oder Linux (Ubuntu 20.04 oder neuer empfohlen). Die Erweiterung für Chrome und Edge braucht Chromium 116 oder neuer, und laut App-Store-Eintrag die iOS-App iOS 16.4 oder neuer. Pro
+- Wo liegt das Sokuji-GitHub-Repository, und wo lade ich Sokuji herunter?
+- Der Code liegt laut Repository unter AGPL-3.0 auf github.com/kizuna-ai-lab/sokuji. Die Download-Seite des Herstellers und die GitHub-Releases-Seite listen die Desktop-Installer, die Erweiterung gibt es im Chrome Web Store und bei Edge Add-ons, und die Download-Seite nennt außerdem mobile Apps. Promp
+- Gibt es Sokuji als mobile App?
+- Laut Download-Seite und Versionsdatei des Herstellers ja: eine iOS-App im App Store und eine Android-App als APK oder Google-Play-Closed-Test, beide in Version 1.7.1 am 23. Dezember 2026. Die README-Plattformliste führt nur Desktop und Browser auf, und PromptQuorum hat die mobilen Apps nicht install
+- Was bedeutet der Name Sokuji?
+- Die README schreibt den Namen als 即時 und nennt Sokuji das Vorzeigewerkzeug des Herstellers für Echtzeit-Kommunikation über Sprachgrenzen hinweg. Den Namen Kizuna des Herstellers erklärt sie als „Band“ auf Japanisch. Eine weitere Definition hat PromptQuorum auf den gelesenen Seiten nicht gefunden.
+- Auf dem Papier deckt es viel ab: ein virtuelles Mikrofon für jede App, Untertitel, laut Hersteller die Erkennung der gesprochenen Sprache in beide Richtungen, mehrere Cloud-Anbieter, lokale Modelle, eine Chronik mit Notizen am Desktop und eine offene Codebasis. Die Entwicklung ist aktiv, mit 13 Rele
+- [Sokuji-Website](https://sokuji.kizuna.ai/de) — Funktionen und Einsatzszenarien, gelesen am 23. Dezember 2026.
+- [Download-Seite](https://sokuji.kizuna.ai/de/download) — Plattformen, Installationsvoraussetzungen und Angaben zur Signierung, gelesen am 23. Dezember 2026.
+- [Versionsdatei der mobilen Apps](https://sokuji.kizuna.ai/mobile/version.json) — Versionen und Installationswege der mobilen Apps, gelesen am 23. Dezember 2026.
+- [Seite zu lokaler KI](https://sokuji.kizuna.ai/de/local-ai) — Modelle auf dem Gerät und der Vergleich des Herstellers mit Cloud-Modellen, gelesen am 23. Dezember 2026.
+- [Datenschutz-Zusammenfassung](https://sokuji.kizuna.ai/de/privacy) — wohin Meeting-Inhalte gehen, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://sokuji.kizuna.ai/de/docs/privacy) — erhobene Daten und Speicherdauer, zuletzt aktualisiert am 21. November 2026, gelesen am 23. Dezember 2026.
+- [Nutzungsbedingungen](https://sokuji.kizuna.ai/de/docs/terms) — Anbieter, Guthaben, anwendbares Recht und Gerichtsstand, zuletzt aktualisiert am 21. November 2026, gelesen am 23. Dezember 2026.
+- [Commerce Disclosure](https://sokuji.kizuna.ai/de/docs/commerce) — Betreiber, Bedingungen des Guthabens und Systemanforderungen, vom Hersteller als Angabe nach japanischem Recht bezeichnet und auf den 6. Oktober 2026 datiert, gelesen am 23. Dezember 2026.
+- [GitHub-Repository](https://github.com/kizuna-ai-lab/sokuji) — Lizenz, Erstellungsdatum und letzter Commit, gelesen am 23. Dezember 2026.
+- [README](https://github.com/kizuna-ai-lab/sokuji#readme) — Funktionen, Anbieter, Modellzahlen, Installation und Datenschutzhinweise, gelesen am 23. Dezember 2026.
+- [GitHub Releases](https://github.com/kizuna-ai-lab/sokuji/releases) — Release-Daten, Pakete zu v0.59.0 und Release Notes zu v0.51.0 und v0.59.0, gelesen am 23. Dezember 2026.
+- [Ältere Datenschutzdatei](https://github.com/kizuna-ai-lab/sokuji/blob/main/docs/privacy-policy.html) — Datenschutzerklärung der Erweiterung vom 3. Juni 2025, gelesen am 23. Dezember 2026.
+- [Projektseite der SignPath Foundation](https://signpath.org/projects/sokuji) — führt Sokuji als Projekt für Code-Signierung auf, gelesen am 23. Dezember 2026.
+- [Eintrag im Chrome Web Store](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=de) — Version der Erweiterung, Aktualisierungsdatum und Bewertung, gelesen am 23. Dezember 2026.
+- [App-Store-Eintrag](https://apps.apple.com/de/app/id6829729599) — Beschreibung der iOS-App, Anforderungen und Versionsverlauf, gelesen am 23. Dezember 2026.
+- [Microsoft-Support: Live-Untertitel in Teams](https://support.microsoft.com/de-de/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260) — Lizenzen für übersetzte Untertitel, gelesen am 23. Dezember 2026.
+- [Google-Support: übersetzte Untertitel in Meet](https://support.google.com/meet/answer/10964115?hl=de) — Workspace-Editionen für übersetzte Untertitel, gelesen am 23. Dezember 2026.
+- Sokuji 0.59.0 est une application de bureau et une extension Chrome et Edge, à code source ouvert, qui traduit la parole en direct dans les deux sens pour des réunions bilingues ; la page de téléchargement de l’éditeur mentionne aussi une application mobile. Elle fonctionne avec des fournisseurs d’I
+- Sokuji : appli open source de traduction vocale en direct pour réunions bilingues, cloud ou sur l’appareil. Ce que dit l’éditeur, ce qui reste ouvert.
+- Sokuji : appli open source de traduction vocale en direct pour réunions bilingues, en application de bureau, extension Chrome et Edge et, selon l’éditeur, sur mobile. Ce que dit l’éditeur.
+- **Sokuji est une application open source qui traduit la parole en direct dans les deux sens en réunion bilingue, avec des IA cloud ou, selon l’éditeur, des modèles sur l’appareil.** Elle tourne sur ordinateur et dans Chrome et Edge. Gratuite selon l’éditeur. PromptQuorum ne l’a pas testée.
+- Sous licence AGPL-3.0 ; selon l’éditeur, l’application est gratuite et les modèles sur l’appareil ne demandent ni compte ni clé d’API.
+- L’application de bureau joue le rôle de micro virtuel sous Windows, macOS et Linux ; l’extension Chrome et Edge fonctionne sur les sites de réunion pris en charge ; la page de téléchargement de l’éditeur mentionne aussi des applications iOS et Android.
+- La version 0.59.0 est sortie le 23 décembre 2026 et le dernier commit sur la branche principale date du 23 décembre 2026.
+- Ce que PromptQuorum n’a pas pu vérifier
+- Sokuji est une application à code source ouvert qui traduit la parole en direct dans les deux sens pour des réunions bilingues, avec des fournisseurs d’IA cloud ou, selon l’éditeur, des modèles qui tournent sur votre propre appareil.
+- Imaginez un interprète entre vous et votre application de réunion : Sokuji écoute, traduit, puis prononce le résultat par un micro virtuel ou l’affiche en sous-titres. Vous choisissez si la reconnaissance, la traduction et la synthèse vocale viennent d’un fournisseur cloud ou de modèles sur votre or
+- Installez une application de bureau depuis la page des versions GitHub (installateur EXE pour Windows, PKG pour macOS, DEB ou AppImage pour Linux), ajoutez l’extension Chrome ou Edge depuis la boutique, ou, selon la page de téléchargement de l’éditeur, utilisez l’application iOS ou Android.
+- Selon l’éditeur, le contenu des réunions va directement de votre appareil au fournisseur choisi, et avec des modèles sur l’appareil uniquement il reste sur votre ordinateur ; la page de confidentialité cite les exceptions, dont les moteurs en ligne de Microsoft.
+- Les statistiques d’usage et les rapports d’erreur vont à PostHog, et la politique de confidentialité du 21 novembre 2026 indique que les applications n’ont pas d’interrupteur pour les désactiver.
+- PromptQuorum n’a pas testé l’application ; la précision de reconnaissance, la qualité de traduction, la latence et la vitesse des modèles sur l’appareil ne sont donc pas vérifiées.
+- La page de confidentialité indique qu’avec des modèles sur l’appareil, le contenu des réunions ne quitte jamais votre ordinateur une fois les modèles téléchargés. PromptQuorum n’a pas examiné le trafic réseau et ne peut donc que rapporter cette affirmation de l’éditeur.
+- Elle est développée ouvertement sur [github.com/kizuna-ai-lab/sokuji](https://github.com/kizuna-ai-lab/sokuji). Le dépôt a été créé en avril 2025 ; GitHub liste 13 versions entre le 19 novembre et le 23 décembre 2026, la plus récente étant la version 0.59.0 du 23 décembre 2026, et le dernier commit 
+- Selon l’éditeur, Sokuji se place comme un micro entre vous et votre application de réunion : votre voix est reconnue, traduite et prononcée dans l’autre langue ou affichée en sous-titres, et ce que dit l’autre partie revient vers vous en sous-titres ou lu à voix haute. Un mode bidirectionnel détecte
+- PromptQuorum n’a pas exécuté l’application et n’a vérifié ni la précision de reconnaissance, ni la qualité de traduction, ni la latence, ni la vitesse des modèles sur l’appareil.
+- **Vous pouvez installer Sokuji en application de bureau à partir des paquets de la page des versions GitHub, ou ajouter l’extension Chrome ou Edge depuis la boutique ; la page de téléchargement de l’éditeur mentionne les deux et aussi des applications mobiles.**
+- La version v0.59.0 liste un installateur EXE pour Windows, des installateurs PKG pour macOS sur Apple Silicon et Intel, des paquets DEB et des AppImage pour Linux en x64 et arm64, ainsi que l’extension en ZIP. La page de téléchargement indique que l’installateur Windows est signé via la SignPath Fou
+- Installateur EXE (VB-CABLE à part)
+- [Chrome](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=fr)
+- [iOS](https://apps.apple.com/fr/app/id6829729599)
+- App Store ; version 1.7.1 selon le fichier de version
+- [Android](https://sokuji.kizuna.ai/fr/download)
+- APK 1.7.1 ou test fermé Google Play
+- Téléchargez l’application depuis la [page des versions GitHub](https://github.com/kizuna-ai-lab/sokuji/releases/latest) ou la [page de téléchargement](https://sokuji.kizuna.ai/fr/download) de l’éditeur. PromptQuorum n’a exécuté aucun installateur ni aucune application et n’a pas vérifié s’ils sont s
+- **Sokuji demande Windows, macOS ou Linux pour l’application de bureau et Chromium 116 ou plus récent pour l’extension ; PromptQuorum n’a trouvé aucun minimum de mémoire ou de GPU sur les pages de l’éditeur.**
+- La page [Commerce Disclosure](https://sokuji.kizuna.ai/fr/docs/commerce) de l’éditeur indique pour l’application de bureau Windows 10 ou plus récent, macOS 13 ou plus récent et Linux (Ubuntu 20.04 ou plus récent recommandé), et ajoute une connexion haut débit stable et un microphone ; sa page sur l’
+- iOS 16.4 ou plus récent (fiche App Store)
+- Téléchargés une fois ; pas de GPU coûteux (README)
+- Il faut un fournisseur pour traduire : des modèles sur l’appareil, votre propre clé d’API ou un compte Kizuna AI. Selon l’éditeur, aucun n’est requis pour installer l’application, et ni compte ni clé n’est nécessaire avec votre propre clé ou des modèles sur l’appareil.
+- **Sokuji est conçu pour la traduction vocale en direct en réunion ; micro virtuel, sous-titres et choix du fournisseur s’y ajoutent.** Tous les points suivants sont des affirmations de l’éditeur tirées du site, du README, des notes de version et de la fiche de l’App Store.
+- Traduction bidirectionnelle : vous fixez deux langues, et Sokuji détecte laquelle est parlée et traduit dans les deux sens ; le README associe ce mode à Soniox et cite plus de 60 langues, alors que le site mentionne plus de 35 langues de traduction et que le README liste plus de 99 langues pour la r
+- Traduire votre propre voix : l’autre partie entend la traduction par un micro virtuel dans Zoom, Google Meet, Microsoft Teams, Discord ou toute application où l’on peut choisir un microphone.
+- Traduire ce que disent les autres : l’extension traduit le son de l’onglet de la réunion, l’application de bureau le son du système, en sous-titres en direct ou lu à voix haute.
+- Conversation en face à face et mode sous-titres : selon le site, deux personnes devant un même ordinateur peuvent porter chacune une oreillette et n’entendre que la traduction dans leur langue, ou lire toutes deux le même écran en sous-titres ; le mode sous-titres peut être partagé pour que l’autre 
+- Historique et notes (bureau) : selon les notes de version, chaque session est enregistrée sur votre ordinateur avec transcription, traductions et enregistrement, peut être recherchée et exportée, et des notes avec sujets, décisions et tâches peuvent être générées avec votre propre clé OpenAI ou par 
+- Version 0.59.0 : selon ses notes de version, un interrupteur de traduction distinct pour ce que vous dites et pour ce que dit l’autre partie, et une vérification facultative « Review before speaking » qui retient chaque phrase traduite jusqu’à ce que vous choisissiez « Send » ou « Skip » ; elle est 
+- Modèles sur l’appareil : selon le README, 44 modèles de reconnaissance vocale, 75 de traduction et 137 de synthèse vocale, dont la reconnaissance de la famille Whisper, des paires de langues Opus-MT, des modèles de langage multilingues comme Qwen et TranslateGemma et des moteurs comme Piper et Coqui
+- Fournisseurs cloud : le tableau du README cite OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, des points d’accès compatibles OpenAI (bureau uniquement) et un compte Kizuna AI, et le site parle de plus de dix fournisseurs ; la politique de confidentialité et les notes de version citent au
+- Outils audio : suppression de bruit par IA, suppression d’écho et un passage direct pour vous entendre vous-même.
+- Mobile : selon la fiche de l’App Store, l’application iOS affiche des sous-titres en direct, propose un mode conversation en face à face, peut superposer des sous-titres à d’autres applications et débite les sessions de votre solde de compte ; PromptQuorum ne l’a pas installée.
+- Traduire une réunion envoie la voix d’autres personnes au fournisseur choisi, et le clonage de voix traite la voix d’une personne. Informez les participants à l’avance, vérifiez les règles de votre employeur et de la plateforme de réunion, et obtenez un consentement avant de cloner la voix de quelqu
+- **Selon l’éditeur, le contenu des réunions va directement de votre appareil au fournisseur d’IA choisi, jamais via Kizuna AI, et avec des modèles sur l’appareil uniquement il reste sur votre ordinateur ; PromptQuorum n’a pas examiné le trafic réseau et ne peut pas le confirmer.**
+- La politique de confidentialité, mise à jour le 21 novembre 2026, cite les exceptions. Avec un compte Kizuna AI, un échantillon de voix enregistré pour le clonage de voix passe par le serveur de l’éditeur jusqu’à Soniox puis est supprimé ; le texte de transcription d’une session pour laquelle Kizuna
+- Les moteurs « en ligne » de l’inférence locale, Edge TTS pour la voix et Bing Translator, ne tournent pas sur votre ordinateur. Selon l’éditeur, ils sont utilisés automatiquement lorsqu’aucun modèle sur l’appareil n’est prêt ou lorsque vous les choisissez, et le texte à prononcer ou à traduire part 
+- Selon l’éditeur, les statistiques d’usage et les rapports d’erreur vont à PostHog aux États-Unis et sont reliés, après connexion, à l’identifiant de compte, à l’adresse e-mail et au nom ; la politique indique qu’il n’y a actuellement aucun interrupteur dans l’application pour les désactiver. Un comp
+- Le code source des applications est public sur GitHub, ce qui permet d’examiner le flux de données ; le serveur de comptes de l’éditeur n’est pas open source.
+- Ce que PromptQuorum n’a pas pu vérifier
+- **Sokuji convient mal à certaines situations, et plusieurs affirmations ne sont pas vérifiées.**
+- Peu adapté : les situations où une erreur de traduction compte. La page de l’éditeur indique elle-même qu’un grand modèle hébergé reste devant les modèles sur l’appareil en précision et en latence et que, pour une conversation lourde de conséquences, on voudra probablement l’un d’eux ; ses condition
+- Peu adapté : qui doit pouvoir désactiver les statistiques d’usage. La politique de confidentialité du 21 novembre 2026 indique qu’il n’existe actuellement aucun réglage dans l’application pour le faire.
+- Non vérifié : précision de reconnaissance, qualité de traduction, latence et vitesse des modèles sur l’appareil sur des portables courants. PromptQuorum n’a pas exécuté l’application.
+- Non vérifié : l’affirmation qu’avec des modèles sur l’appareil rien ne quitte l’appareil, hormis les moteurs en ligne de Microsoft, les téléchargements de modèles, les vérifications de mises à jour et les statistiques d’usage ; PromptQuorum n’a pas examiné le trafic réseau.
+- Non vérifié : si l’installateur Windows est signé et l’application macOS notarisée ; ce sont des affirmations de l’éditeur, et la page de projet de la SignPath Foundation lue liste Sokuji comme projet mais ne dit rien d’un installateur précis.
+- Peu clair : le dépôt contient encore un fichier de confidentialité de l’extension daté du 3 juin 2025 qui décrit les analyses comme optionnelles avec un interrupteur dans l’application, alors que la politique actuelle dit qu’il n’y en a pas ; PromptQuorum considère la politique actuelle comme celle 
+- Non vérifié : les applications mobiles. La page de téléchargement de l’éditeur et l’App Store les mentionnent, mais la liste des plateformes du README ne cite que le bureau et le navigateur, et PromptQuorum n’a pas installé les applications mobiles.
+- Non vérifié : les détails de l’entreprise au-delà du nom Kizuna AI Lab (selon la page Commerce Disclosure, l’adresse est communiquée sur demande ; aucun numéro d’immatriculation trouvé) ainsi que les tests indépendants : la fiche du Chrome Web Store, la page miroir SourceForge et un article Substack
+- **Sokuji recoupe des outils qui transcrivent ou sous-titrent la parole, mais il est conçu pour la traduction en direct en réunion ; PromptQuorum ne l’a pas comparé en pratique à ces outils.** Les outils suivants figurent dans l’annuaire et sont décrits d’après leurs propres avis.
+- Les plateformes de réunion proposent aussi leur propre traduction. Selon la [page d’assistance de Microsoft](https://support.microsoft.com/fr-fr/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260), les sous-titres traduits en direct dans les réunions Teams rel
+- AGPL-3.0 ; bureau, navigateur, mobile ; traduction en direct dans les deux sens
+- MIT ; Mac/Windows ; notes de réunion issues de la transcription
+- Selon l’éditeur, oui une fois les modèles sur l’appareil téléchargés : reconnaissance, traduction et synthèse vocale tournent alors sans réseau sur votre ordinateur. Selon la page de confidentialité, les moteurs « en ligne » Edge TTS et Bing Translator ont besoin du réseau et envoient du texte à Mic
+- Selon l’éditeur, l’application est gratuite et open source sous AGPL-3.0, et les modèles sur l’appareil ne coûtent rien. Les fournisseurs cloud facturent eux-mêmes avec votre propre clé. Un compte Kizuna AI utilise un solde prépayé en dollars américains ; la page Commerce Disclosure cite des recharg
+- L’application de bureau se déclare comme un microphone, de sorte que toute application où l’on peut choisir un microphone peut l’utiliser. Selon la page de téléchargement, l’extension est conçue pour Zoom, Google Meet, Microsoft Teams, Slack, Discord, Jitsi Meet, Whereby, Gather Town et Yandex Telem
+- Selon l’éditeur, non : le contenu des réunions va directement au fournisseur choisi. Les exceptions citées sont les échantillons de voix pour le clonage, les transcriptions pour les notes de réunion et les enregistrements transcrits dans l’historique avec un compte Kizuna AI ; ils passent par le ser
+- La politique de confidentialité du 21 novembre 2026 indique qu’il n’y a actuellement aucun interrupteur dans l’application pour les désactiver. Un ancien fichier de confidentialité du dépôt décrit une désactivation possible ; vérifiez donc le réglage dans l’application avant de vous fier à l’une ou 
+- GitHub liste 13 versions entre le 19 novembre et le 23 décembre 2026, de la version 0.51.0 à la 0.59.0, publiée le 23 décembre 2026 ; le dernier commit sur la branche principale date lui aussi du 23 décembre 2026.
+- Selon la page « Commerce Disclosure » de l’éditeur, l’application de bureau demande Windows 10 ou plus récent, macOS 13 ou plus récent ou Linux (Ubuntu 20.04 ou plus récent recommandé). L’extension Chrome et Edge demande Chromium 116 ou plus récent et, selon la fiche de l’App Store, l’application iO
+- Faut-il un compte ou une clé d’API pour Sokuji ?
+- Selon l’éditeur, aucun compte n’est nécessaire avec votre propre clé d’API ou des modèles sur l’appareil, et rien de tout cela n’est requis pour simplement installer l’application. Pour traduire, il faut l’une de trois sources : des modèles sur l’appareil, votre propre clé d’API chez un fournisseur 
+- Le README et la documentation de l’éditeur citent OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, Qwen LiveTranslate, des points d’accès compatibles OpenAI (bureau uniquement), un compte Kizuna AI et l’inférence locale sur l’appareil. Le clonage de voix est indiqué pour Palabra.ai, Doubao
+- Que fait le mode bidirectionnel ?
+- Selon l’éditeur, vous réglez deux langues, et Sokuji détecte laquelle est parlée et traduit dans les deux sens, en voix traduite ou en sous-titres en direct. Le README associe ce mode à Soniox et cite plus de 60 langues. PromptQuorum n’a testé ni la détection de la langue ni la qualité de traduction
+- Sokuji demande-t-il un logiciel audio supplémentaire ?
+- Selon la page de téléchargement, le micro virtuel demande VB-CABLE sous Windows, installé séparément ; sous macOS, le pilote audio est fourni avec l’installateur ; sous Linux, l’application crée le micro virtuel via PulseAudio ou PipeWire et demande pulseaudio-utils. L’extension ne fonctionne que su
+- Les modèles sur l’appareil valent-ils les modèles cloud ?
+- PromptQuorum ne l’a pas mesuré. La page IA locale de l’éditeur indique elle-même qu’un grand modèle hébergé reste devant les modèles sur l’appareil en précision et en latence et que, pour une conversation importante, vous voudrez probablement l’un d’eux. Les modèles sur l’appareil se téléchargent un
+- Où se trouve le dépôt GitHub de Sokuji et où le télécharger ?
+- Selon le dépôt, le code est sous AGPL-3.0 sur github.com/kizuna-ai-lab/sokuji. La page de téléchargement de l’éditeur et la page des versions GitHub listent les installateurs de bureau, l’extension est dans le Chrome Web Store et chez Edge Add-ons, et la page de téléchargement mentionne aussi des ap
+- Existe-t-il une application mobile Sokuji ?
+- Selon la page de téléchargement et le fichier de version de l’éditeur, oui : une application iOS dans l’App Store et une application Android en APK ou en test fermé Google Play, toutes deux en version 1.7.1 le 23 décembre 2026. La liste des plateformes du README ne cite que le bureau et le navigateu
+- Que signifie le nom Sokuji ?
+- Le README écrit le nom 即時 et présente Sokuji comme l’outil phare de l’éditeur pour la communication en temps réel au-delà des langues. Il explique le nom Kizuna de l’éditeur comme « lien » en japonais. PromptQuorum n’a pas trouvé d’autre définition sur les pages lues.
+- **Sokuji vaut un coup d’œil si vous tenez des réunions bilingues et voulez une traduction en direct dans les deux sens par application de bureau ou extension de navigateur, avec le choix entre fournisseurs cloud et, selon l’éditeur, modèles sur l’appareil.**
+- Sur le papier, il couvre beaucoup : un micro virtuel pour toute application, des sous-titres, selon l’éditeur la détection de la langue parlée dans les deux sens, plusieurs fournisseurs cloud, des modèles locaux, un historique avec notes sur le bureau et une base de code ouverte. Le développement es
+- Les compromis sont réels : l’éditeur dit lui-même que la qualité sur l’appareil reste derrière les grands modèles hébergés, la politique actuelle dit que les statistiques d’usage ne se désactivent pas dans l’application, et PromptQuorum n’a rien testé. Essayez-le dans une conversation sans grand enj
+- [Site de Sokuji](https://sokuji.kizuna.ai/fr) — fonctionnalités et scénarios d’usage, lu le 23 décembre 2026.
+- [Page de téléchargement](https://sokuji.kizuna.ai/fr/download) — plateformes, prérequis d’installation et indications de signature, lu le 23 décembre 2026.
+- [Fichier de version des applications mobiles](https://sokuji.kizuna.ai/mobile/version.json) — versions et modes d’installation des applications mobiles, lu le 23 décembre 2026.
+- [Page IA locale](https://sokuji.kizuna.ai/fr/local-ai) — modèles sur l’appareil et comparaison de l’éditeur avec les modèles cloud, lu le 23 décembre 2026.
+- [Résumé de confidentialité](https://sokuji.kizuna.ai/fr/privacy) — où va le contenu des réunions, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://sokuji.kizuna.ai/fr/docs/privacy) — données collectées et durées de conservation, mise à jour le 21 novembre 2026, lu le 23 décembre 2026.
+- [Conditions d’utilisation](https://sokuji.kizuna.ai/fr/docs/terms) — fournisseur, crédits, droit applicable et juridiction, mises à jour le 21 novembre 2026, lu le 23 décembre 2026.
+- [Commerce Disclosure](https://sokuji.kizuna.ai/fr/docs/commerce) — exploitant, conditions du solde et configuration requise, présenté par l’éditeur comme une mention au titre du droit japonais et daté du 6 octobre 2026, lu le 23 décembre 2026.
+- [Dépôt GitHub](https://github.com/kizuna-ai-lab/sokuji) — licence, date de création et dernier commit, lu le 23 décembre 2026.
+- [README](https://github.com/kizuna-ai-lab/sokuji#readme) — fonctionnalités, fournisseurs, nombres de modèles, installation et notes de confidentialité, lu le 23 décembre 2026.
+- [Versions GitHub](https://github.com/kizuna-ai-lab/sokuji/releases) — dates de version, paquets de la v0.59.0 et notes de version des v0.51.0 et v0.59.0, lu le 23 décembre 2026.
+- [Ancien fichier de confidentialité](https://github.com/kizuna-ai-lab/sokuji/blob/main/docs/privacy-policy.html) — politique de confidentialité de l’extension du 3 juin 2025, lu le 23 décembre 2026.
+- [Page de projet de la SignPath Foundation](https://signpath.org/projects/sokuji) — liste Sokuji comme projet de signature de code, lu le 23 décembre 2026.
+- [Fiche du Chrome Web Store](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=fr) — version de l’extension, date de mise à jour et note, lu le 23 décembre 2026.
+- [Fiche de l’App Store](https://apps.apple.com/fr/app/id6829729599) — description de l’application iOS, prérequis et historique des versions, lu le 23 décembre 2026.
+- [Assistance Microsoft : sous-titres en direct dans Teams](https://support.microsoft.com/fr-fr/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260) — licences pour les sous-titres traduits, lu le 23 décembre 2026.
+- [Assistance Google : sous-titres traduits dans Meet](https://support.google.com/meet/answer/10964115?hl=fr) — éditions Workspace pour les sous-titres traduits, lu le 23 décembre 2026.
+- Sokuji 0.59.0 es una aplicación de escritorio y una extensión para Chrome y Edge, de código abierto, que traduce voz en directo en ambos sentidos para reuniones bilingües; la página de descarga del desarrollador menciona además una aplicación móvil. Funciona con proveedores de IA en la nube o, según
+- Sokuji: app de código abierto de traducción de voz en directo para reuniones bilingües, en la nube o en el dispositivo. Lo que dice el desarrollador.
+- Sokuji: aplicación de código abierto de traducción de voz en directo para reuniones bilingües, en escritorio, extensión de Chrome y Edge y, según el desarrollador, en móvil. Qué dice el desarrollador.
+- **Sokuji es una app de código abierto que traduce voz en directo en ambos sentidos en reuniones bilingües, con IA en la nube o, según el desarrollador, modelos en el dispositivo.** Funciona en escritorio, Chrome y Edge. Es gratis, según el desarrollador. PromptQuorum no la probó.
+- Sokuji es una aplicación de traducción de voz en directo para reuniones, desarrollada abiertamente en GitHub por Kizuna AI Lab. Es para quienes hablan a través de una barrera de idioma y quieren voz traducida o subtítulos en las aplicaciones que ya usan.
+- Licencia AGPL-3.0; según el desarrollador, la aplicación es gratuita y los modelos en el dispositivo no requieren cuenta ni clave de API.
+- Según el desarrollador, un modo bidireccional detecta cuál de dos idiomas elegidos se habla y traduce en ambos sentidos, como voz traducida o subtítulos en directo.
+- Funciona con proveedores en la nube como OpenAI, Google Gemini, Soniox, Palabra.ai y Doubao AST 2.0, o con modelos en el dispositivo; el uso en la nube lo cobra el proveedor o se descuenta de un saldo prepagado de Kizuna AI.
+- La aplicación de escritorio actúa como micrófono virtual en Windows, macOS y Linux; la extensión de Chrome y Edge funciona en los sitios de reuniones compatibles; la página de descarga del desarrollador menciona además aplicaciones para iOS y Android.
+- La versión 0.59.0 salió el 23 de diciembre de 2026 y el último commit en la rama principal es del 23 de diciembre de 2026.
+- Lo que PromptQuorum no pudo verificar
+- Sokuji es una aplicación de código abierto que traduce voz en directo en ambos sentidos para reuniones bilingües, con proveedores de IA en la nube o, según el desarrollador, con modelos que se ejecutan en tu propio dispositivo.
+- Piensa en un intérprete entre tú y tu aplicación de reuniones: Sokuji escucha, traduce y dice el resultado por un micrófono virtual o lo muestra como subtítulos. Tú eliges si el reconocimiento, la traducción y la voz sintética vienen de un proveedor en la nube o de modelos en tu ordenador.
+- Instala una aplicación de escritorio desde la página de versiones de GitHub (instalador EXE para Windows, PKG para macOS, DEB o AppImage para Linux), añade la extensión de Chrome o Edge desde la tienda o, según la página de descarga del desarrollador, usa la aplicación de iOS o Android.
+- Elige un proveedor: tu propia clave de API, una cuenta prepagada de Kizuna AI o modelos en el dispositivo que, según el desarrollador, no necesitan cuenta ni clave.
+- Según el desarrollador, el contenido de las reuniones va directamente de tu dispositivo al proveedor elegido, y con modelos solo en el dispositivo se queda en tu ordenador; la página de privacidad nombra las excepciones, entre ellas los motores en línea de Microsoft.
+- Las estadísticas de uso y los informes de errores van a PostHog, y la política de privacidad del 21 de noviembre de 2026 indica que las aplicaciones no tienen un interruptor para desactivarlos.
+- PromptQuorum no ha probado la aplicación; la precisión del reconocimiento, la calidad de la traducción, la latencia y la velocidad de los modelos en el dispositivo no están verificadas.
+- La página de privacidad dice que, con modelos en el dispositivo, el contenido de las reuniones nunca sale de tu ordenador una vez descargados los modelos. PromptQuorum no ha examinado el tráfico de red, así que solo puede trasladar esto como una afirmación del desarrollador.
+- Se desarrolla abiertamente en [github.com/kizuna-ai-lab/sokuji](https://github.com/kizuna-ai-lab/sokuji). El repositorio se creó en abril de 2025; GitHub lista 13 versiones entre el 19 de noviembre y el 23 de diciembre de 2026, la más reciente es la 0.59.0 del 23 de diciembre de 2026, y el último co
+- Según el desarrollador, Sokuji se coloca como un micrófono entre tú y tu aplicación de reuniones: tu voz se reconoce, se traduce y se dice en el otro idioma o se muestra como subtítulos, y lo que dice la otra parte te llega como subtítulos o leído en voz alta. Un modo bidireccional detecta cuál de d
+- PromptQuorum no ejecutó la aplicación y no verificó la precisión del reconocimiento, la calidad de la traducción, la latencia ni la velocidad de los modelos en el dispositivo.
+- **Puedes instalar Sokuji como aplicación de escritorio desde los paquetes de la página de versiones de GitHub o añadir la extensión de Chrome o Edge desde la tienda; la página de descarga del desarrollador menciona ambas y también aplicaciones móviles.**
+- La versión v0.59.0 lista un instalador EXE para Windows, instaladores PKG para macOS en Apple Silicon e Intel, paquetes DEB y AppImage para Linux en x64 y arm64, y la extensión en ZIP. La página de descarga dice que el instalador de Windows está firmado a través de la SignPath Foundation y que la ap
+- Instalador EXE (VB-CABLE aparte)
+- [Chrome](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=es)
+- Extensión de la Chrome Web Store
+- [iOS](https://apps.apple.com/es/app/id6829729599)
+- App Store; versión 1.7.1 según el archivo de versión
+- [Android](https://sokuji.kizuna.ai/es/download)
+- APK 1.7.1 o prueba cerrada de Google Play
+- Descarga la aplicación desde la [página de versiones de GitHub](https://github.com/kizuna-ai-lab/sokuji/releases/latest) o la [página de descarga](https://sokuji.kizuna.ai/es/download) del desarrollador. PromptQuorum no ejecutó ningún instalador ni ninguna aplicación y no comprobó si están firmados 
+- **Sokuji necesita Windows, macOS o Linux para la aplicación de escritorio y Chromium 116 o posterior para la extensión; PromptQuorum no encontró ningún mínimo de memoria o GPU en las páginas del desarrollador.**
+- La página [Commerce Disclosure](https://sokuji.kizuna.ai/es/docs/commerce) del desarrollador indica para la aplicación de escritorio Windows 10 o posterior, macOS 13 o posterior y Linux (se recomienda Ubuntu 20.04 o posterior), y añade una conexión de banda ancha estable y un micrófono; su página so
+- iOS 16.4 o posterior (ficha de la App Store)
+- No se encontró ningún mínimo
+- Para traducir hace falta un proveedor: modelos en el dispositivo, tu propia clave de API o una cuenta de Kizuna AI. Según el desarrollador, ninguno es necesario para instalar la aplicación, y no hace falta cuenta con tu propia clave o con modelos en el dispositivo.
+- **Sokuji está pensado para la traducción de voz en directo en reuniones; el micrófono virtual, los subtítulos y la elección de proveedor lo complementan.** Todos los puntos siguientes son afirmaciones del desarrollador tomadas del sitio web, el README, las notas de versión y la ficha de la App Store
+- Traducción bidireccional: fijas dos idiomas, y Sokuji detecta cuál se habla y traduce en ambos sentidos; el README asocia este modo con Soniox y cita más de 60 idiomas, mientras que el sitio web menciona más de 35 idiomas de traducción y el README lista más de 99 idiomas para el reconocimiento, más 
+- Traducir tu propia voz: la otra parte oye la traducción por un micrófono virtual en Zoom, Google Meet, Microsoft Teams, Discord o cualquier aplicación en la que puedas elegir un micrófono.
+- Conversación presencial y modo de subtítulos: según el sitio web, dos personas ante un mismo ordenador pueden llevar un auricular cada una y oír solo la traducción a su idioma, o leer ambas la misma pantalla como subtítulos; el modo de subtítulos se puede compartir para que la otra parte lo siga.
+- Historial y notas (escritorio): según las notas de versión, cada sesión se guarda en tu ordenador con transcripción, traducciones y grabación, se puede buscar y exportar, y las notas con temas, decisiones y tareas se pueden generar con tu propia clave de OpenAI o por Kizuna AI desde tu saldo; las gr
+- Versión 0.59.0: según sus notas de versión, un interruptor de traducción independiente para lo que dices tú y lo que dice la otra parte, y una revisión opcional «Review before speaking» que retiene cada frase traducida hasta que eliges «Send» o «Skip»; está desactivada por defecto.
+- Modelos en el dispositivo: según el README, 44 modelos de reconocimiento de voz, 75 de traducción y 137 de síntesis de voz, entre ellos reconocimiento de la familia Whisper, pares de idiomas Opus-MT, modelos de lenguaje multilingües como Qwen y TranslateGemma y motores como Piper y Coqui; se ejecuta
+- Proveedores en la nube: la tabla del README cita OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, puntos de acceso compatibles con OpenAI (solo escritorio) y una cuenta de Kizuna AI, y el sitio web habla de más de diez proveedores; la política de privacidad y las notas de versión citan ade
+- Herramientas de audio: supresión de ruido con IA, supresión de eco y una función de paso directo para oírte a ti mismo.
+- Interfaz: 30 idiomas de interfaz, un modo sencillo para la configuración y un modo avanzado con visualización de la forma de onda.
+- Móvil: según la ficha de la App Store, la aplicación de iOS muestra subtítulos en directo, tiene un modo de conversación presencial, puede superponer subtítulos sobre otras aplicaciones y descuenta las sesiones del saldo de tu cuenta; PromptQuorum no la instaló.
+- Traducir una reunión envía la voz de otras personas al proveedor elegido, y la clonación de voz trata la voz de una persona. Avisa de antemano a los participantes, revisa las normas de tu empleador y de la plataforma de reuniones y obtén consentimiento antes de clonar la voz de alguien. Esto es info
+- **Según el desarrollador, el contenido de las reuniones va directamente de tu dispositivo al proveedor de IA elegido, nunca a través de Kizuna AI, y con modelos solo en el dispositivo se queda en tu ordenador; PromptQuorum no examinó el tráfico de red y no puede confirmarlo.**
+- La política de privacidad, actualizada el 21 de noviembre de 2026, nombra las excepciones. Con una cuenta de Kizuna AI, una muestra de voz grabada para la clonación de voz pasa por el servidor del desarrollador hasta Soniox y luego se descarta; el texto de la transcripción de una sesión para la que 
+- Los motores «en línea» de la inferencia local, Edge TTS para la voz y Bing Translator, no se ejecutan en tu ordenador. Según el desarrollador, se usan automáticamente cuando no hay ningún modelo en el dispositivo listo o cuando los eliges, y el texto que se va a decir o traducir se envía entonces a 
+- Según el desarrollador, las estadísticas de uso y los informes de errores van a PostHog en Estados Unidos y, tras iniciar sesión, se vinculan al identificador de cuenta, el correo electrónico y el nombre; la política dice que actualmente no hay ningún interruptor en la aplicación para desactivarlos.
+- El código fuente de las aplicaciones es público en GitHub, de modo que el flujo de datos puede examinarse; el servidor de cuentas del desarrollador no es de código abierto.
+- Lo que PromptQuorum no pudo verificar
+- **Sokuji encaja mal en algunas situaciones, y varias afirmaciones no están verificadas.**
+- Poco adecuada: situaciones en las que importa una traducción errónea. La página del desarrollador dice ella misma que un modelo grande alojado sigue por delante de los modelos en el dispositivo en precisión y latencia y que, para una conversación de peso, probablemente querrás uno de ellos; sus cond
+- Poco adecuada: quien necesite poder desactivar las estadísticas de uso. La política de privacidad del 21 de noviembre de 2026 dice que actualmente no hay ningún ajuste en la aplicación para hacerlo.
+- No verificado: precisión del reconocimiento, calidad de la traducción, latencia y velocidad de los modelos en el dispositivo en portátiles habituales. PromptQuorum no ejecutó la aplicación.
+- No verificado: la afirmación de que con modelos en el dispositivo nada sale del dispositivo, aparte de los motores en línea de Microsoft, las descargas de modelos, las comprobaciones de actualizaciones y las estadísticas de uso; PromptQuorum no examinó el tráfico de red.
+- No verificado: si el instalador de Windows está firmado y la aplicación de macOS notarizada; son afirmaciones del desarrollador, y la página de proyecto de la SignPath Foundation que se leyó lista Sokuji como proyecto pero no dice nada de un instalador concreto.
+- Poco claro: el repositorio aún contiene un archivo de privacidad de la extensión del 3 de junio de 2025 que describe los análisis como opcionales con un interruptor en la aplicación, mientras que la política actual dice que no lo hay; PromptQuorum trata la política actual como la que manda.
+- No verificado: las aplicaciones móviles. La página de descarga del desarrollador y la App Store las mencionan, pero la lista de plataformas del README solo cita escritorio y navegador, y PromptQuorum no instaló las aplicaciones móviles.
+- No verificado: los datos de la empresa más allá del nombre Kizuna AI Lab (según la página Commerce Disclosure, la dirección se facilita si se solicita; no se encontró número de registro) y las pruebas independientes: la ficha de la Chrome Web Store, la página espejo de SourceForge y una publicación 
+- **Sokuji se solapa con herramientas que transcriben o subtitulan voz, pero está pensado para la traducción en directo en reuniones; PromptQuorum no lo comparó en la práctica con ellas.** Las herramientas siguientes figuran en el directorio y se describen a partir de sus propias reseñas.
+- Las plataformas de reuniones también ofrecen traducción propia. Según la [página de soporte de Microsoft](https://support.microsoft.com/es-es/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260), los subtítulos traducidos en directo en reuniones de Teams forman
+- AGPL-3.0; escritorio, navegador, móvil; traducción en directo en ambos sentidos
+- MIT; Mac/Windows/Linux; transcripción local con Whisper
+- Según el desarrollador, sí una vez descargados los modelos en el dispositivo: el reconocimiento, la traducción y la síntesis de voz se ejecutan entonces sin red en tu ordenador. Según la página de privacidad, los motores «en línea» Edge TTS y Bing Translator necesitan red y envían texto a Microsoft,
+- Según el desarrollador, la aplicación es gratuita y de código abierto con licencia AGPL-3.0, y los modelos en el dispositivo no cuestan nada. Los proveedores en la nube cobran ellos mismos si usas tu propia clave. Una cuenta de Kizuna AI usa un saldo prepagado en dólares estadounidenses; la página C
+- La aplicación de escritorio se presenta como un micrófono, así que cualquier aplicación en la que puedas elegir un micrófono puede usarla. Según la página de descarga, la extensión está pensada para Zoom, Google Meet, Microsoft Teams, Slack, Discord, Jitsi Meet, Whereby, Gather Town y Yandex Telemos
+- ¿Envía Sokuji mis reuniones a Kizuna AI?
+- Según el desarrollador, no: el contenido de las reuniones va directamente al proveedor elegido. Las excepciones citadas son las muestras de voz para clonar, las transcripciones para notas de reunión y las grabaciones transcritas en el historial con una cuenta de Kizuna AI; pasan por el servidor del 
+- La política de privacidad del 21 de noviembre de 2026 dice que actualmente no hay ningún interruptor en la aplicación para desactivarlas. Un archivo de privacidad más antiguo del repositorio describe una opción de desactivación; comprueba por tanto el ajuste en la aplicación antes de fiarte de una u
+- ¿Con qué frecuencia se actualiza Sokuji?
+- GitHub lista 13 versiones entre el 19 de noviembre y el 23 de diciembre de 2026, de la 0.51.0 a la 0.59.0, publicada el 23 de diciembre de 2026; el último commit en la rama principal también es del 23 de diciembre de 2026.
+- Según la página «Commerce Disclosure» del desarrollador, la aplicación de escritorio necesita Windows 10 o posterior, macOS 13 o posterior o Linux (se recomienda Ubuntu 20.04 o posterior). La extensión de Chrome y Edge necesita Chromium 116 o posterior y, según la ficha de la App Store, la aplicació
+- Según el desarrollador, no hace falta cuenta con tu propia clave de API o con modelos en el dispositivo, y nada de eso es necesario solo para instalar la aplicación. Para traducir necesitas una de tres fuentes: modelos en el dispositivo, tu propia clave de API de un proveedor en la nube o una cuenta
+- El README y la documentación del desarrollador nombran OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, Qwen LiveTranslate, puntos de acceso compatibles con OpenAI (solo escritorio), una cuenta de Kizuna AI y la inferencia local en el dispositivo. La clonación de voz se indica para Palabra
+- Según el desarrollador, configuras dos idiomas, y Sokuji detecta cuál se habla y traduce en ambos sentidos, como voz traducida o subtítulos en directo. El README asocia este modo con Soniox y cita más de 60 idiomas. PromptQuorum no probó ni la detección del idioma ni la calidad de la traducción.
+- Según la página de descarga, el micrófono virtual necesita VB-CABLE en Windows, que se instala aparte; en macOS el controlador de audio viene con el instalador; en Linux la aplicación crea el micrófono virtual mediante PulseAudio o PipeWire y necesita pulseaudio-utils. La extensión solo funciona en 
+- ¿Qué tal están los modelos en el dispositivo frente a los de la nube?
+- PromptQuorum no lo midió. La página de IA local del desarrollador dice ella misma que un modelo grande alojado sigue por delante de los modelos en el dispositivo en precisión y latencia y que, para una conversación importante, probablemente querrás uno de ellos. Los modelos en el dispositivo se desc
+- ¿Dónde está el repositorio de GitHub de Sokuji y dónde lo descargo?
+- Según el repositorio, el código está bajo AGPL-3.0 en github.com/kizuna-ai-lab/sokuji. La página de descarga del desarrollador y la página de versiones de GitHub listan los instaladores de escritorio, la extensión está en la Chrome Web Store y en Edge Add-ons, y la página de descarga menciona además
+- ¿Hay una aplicación móvil de Sokuji?
+- Según la página de descarga y el archivo de versión del desarrollador, sí: una aplicación de iOS en la App Store y una de Android como APK o prueba cerrada de Google Play, ambas en la versión 1.7.1 el 23 de diciembre de 2026. La lista de plataformas del README solo cita escritorio y navegador, y Pro
+- ¿Qué significa el nombre Sokuji?
+- El README escribe el nombre como 即時 y presenta Sokuji como la herramienta insignia del desarrollador para la comunicación en tiempo real entre idiomas. Explica el nombre Kizuna del desarrollador como «vínculo» en japonés. PromptQuorum no encontró otra definición en las páginas leídas.
+- **Sokuji merece un vistazo si tienes reuniones bilingües y quieres traducción en directo en ambos sentidos con una aplicación de escritorio o una extensión de navegador, con la opción de elegir entre proveedores en la nube y, según el desarrollador, modelos en el dispositivo.**
+- Sobre el papel cubre mucho: un micrófono virtual para cualquier aplicación, subtítulos, según el desarrollador la detección del idioma hablado en ambos sentidos, varios proveedores en la nube, modelos locales, un historial con notas en escritorio y una base de código abierta. El desarrollo es activo
+- Las contrapartidas son reales: el propio desarrollador dice que la calidad en el dispositivo va por detrás de los grandes modelos alojados, la política actual dice que las estadísticas de uso no se pueden desactivar en la aplicación, y PromptQuorum no probó nada. Pruébalo en una conversación sin dem
+- [Sitio web de Sokuji](https://sokuji.kizuna.ai/es) — funciones y casos de uso, leído el 23 de diciembre de 2026.
+- [Página de descarga](https://sokuji.kizuna.ai/es/download) — plataformas, requisitos de instalación e indicaciones de firma, leído el 23 de diciembre de 2026.
+- [Archivo de versión de las aplicaciones móviles](https://sokuji.kizuna.ai/mobile/version.json) — versiones y formas de instalación de las aplicaciones móviles, leído el 23 de diciembre de 2026.
+- [Página de IA local](https://sokuji.kizuna.ai/es/local-ai) — modelos en el dispositivo y comparación del desarrollador con los modelos en la nube, leído el 23 de diciembre de 2026.
+- [Resumen de privacidad](https://sokuji.kizuna.ai/es/privacy) — adónde va el contenido de las reuniones, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://sokuji.kizuna.ai/es/docs/privacy) — datos recogidos y plazos de conservación, actualizada el 21 de noviembre de 2026, leído el 23 de diciembre de 2026.
+- [Condiciones de uso](https://sokuji.kizuna.ai/es/docs/terms) — proveedor, créditos, ley aplicable y jurisdicción, actualizadas el 21 de noviembre de 2026, leído el 23 de diciembre de 2026.
+- [Commerce Disclosure](https://sokuji.kizuna.ai/es/docs/commerce) — operador, condiciones del saldo y requisitos del sistema, presentada por el desarrollador como declaración conforme a la ley japonesa y fechada el 6 de octubre de 2026, leído el 23 de diciembre de 2026.
+- [Repositorio de GitHub](https://github.com/kizuna-ai-lab/sokuji) — licencia, fecha de creación y último commit, leído el 23 de diciembre de 2026.
+- [README](https://github.com/kizuna-ai-lab/sokuji#readme) — funciones, proveedores, cifras de modelos, instalación y notas de privacidad, leído el 23 de diciembre de 2026.
+- [Versiones de GitHub](https://github.com/kizuna-ai-lab/sokuji/releases) — fechas de versión, paquetes de la v0.59.0 y notas de versión de la v0.51.0 y la v0.59.0, leído el 23 de diciembre de 2026.
+- [Archivo de privacidad antiguo](https://github.com/kizuna-ai-lab/sokuji/blob/main/docs/privacy-policy.html) — política de privacidad de la extensión del 3 de junio de 2025, leído el 23 de diciembre de 2026.
+- [Página de proyecto de la SignPath Foundation](https://signpath.org/projects/sokuji) — lista Sokuji como proyecto de firma de código, leído el 23 de diciembre de 2026.
+- [Ficha de la Chrome Web Store](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=es) — versión de la extensión, fecha de actualización y valoración, leído el 23 de diciembre de 2026.
+- [Ficha de la App Store](https://apps.apple.com/es/app/id6829729599) — descripción de la aplicación de iOS, requisitos e historial de versiones, leído el 23 de diciembre de 2026.
+- [Soporte de Microsoft: subtítulos en directo en Teams](https://support.microsoft.com/es-es/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260) — licencias para los subtítulos traducidos, leído el 23 de diciembre de 2026.
+- [Soporte de Google: subtítulos traducidos en Meet](https://support.google.com/meet/answer/10964115?hl=es) — ediciones de Workspace para los subtítulos traducidos, leído el 23 de diciembre de 2026.
+- O Sokuji 0.59.0 é um aplicativo de desktop e uma extensão para Chrome e Edge, de código aberto, que traduz a fala ao vivo nos dois sentidos em reuniões bilíngues; a página de download do desenvolvedor cita também um aplicativo móvel. Ele funciona com provedores de IA na nuvem ou, segundo o desenvolv
+- Sokuji: app de código aberto de tradução de fala ao vivo em reuniões bilíngues, na nuvem ou no dispositivo. O que o desenvolvedor diz e o que falta.
+- Sokuji: aplicativo de código aberto de tradução de fala ao vivo para reuniões bilíngues, no desktop, como extensão do Chrome e Edge e, segundo o desenvolvedor, no celular. O que o desenvolvedor afirma.
+- **O Sokuji é um app de código aberto que traduz fala ao vivo nos dois sentidos em reuniões bilíngues, com IA na nuvem ou, segundo o desenvolvedor, modelos no dispositivo.** Roda no desktop, Chrome e Edge. Segundo o desenvolvedor, é gratuito. A PromptQuorum não o testou.
+- O Sokuji é um aplicativo de tradução de fala ao vivo para reuniões, desenvolvido abertamente no GitHub pela Kizuna AI Lab. Ele serve para quem conversa além de uma barreira de idioma e quer voz traduzida ou legendas nos aplicativos que já usa.
+- Licença AGPL-3.0; segundo o desenvolvedor, o aplicativo é gratuito e os modelos no dispositivo não exigem conta nem chave de API.
+- Segundo o desenvolvedor, um modo bidirecional detecta qual de dois idiomas escolhidos está sendo falado e traduz nos dois sentidos, como voz traduzida ou legendas ao vivo.
+- O aplicativo de desktop atua como microfone virtual no Windows, macOS e Linux; a extensão do Chrome e Edge funciona em sites de reunião compatíveis; a página de download do desenvolvedor cita também aplicativos para iOS e Android.
+- A versão 0.59.0 saiu em 23 de dezembro de 2026 e o último commit no ramo principal é de 23 de dezembro de 2026.
+- O que a PromptQuorum não conseguiu verificar
+- Pense num intérprete entre você e o seu aplicativo de reunião: o Sokuji escuta, traduz e fala o resultado por um microfone virtual ou o mostra como legendas. Você escolhe se o reconhecimento, a tradução e a voz sintética vêm de um provedor na nuvem ou de modelos no seu computador.
+- Instale um aplicativo de desktop pela página de versões do GitHub (instalador EXE para Windows, PKG para macOS, DEB ou AppImage para Linux), adicione a extensão do Chrome ou Edge pela loja ou, segundo a página de download do desenvolvedor, use o aplicativo para iOS ou Android.
+- Segundo o desenvolvedor, o conteúdo das reuniões vai direto do seu dispositivo para o provedor escolhido e, com modelos apenas no dispositivo, fica no seu computador; a página de privacidade cita as exceções, entre elas os mecanismos online da Microsoft.
+- Estatísticas de uso e relatórios de erro vão para a PostHog, e a política de privacidade de 21 de novembro de 2026 diz que os aplicativos não têm uma chave para desligá-los.
+- A PromptQuorum não testou o aplicativo; precisão do reconhecimento, qualidade da tradução, latência e velocidade dos modelos no dispositivo, portanto, não foram verificadas.
+- A página de privacidade diz que, com modelos no dispositivo, o conteúdo das reuniões nunca sai do seu computador depois que os modelos são baixados. A PromptQuorum não inspecionou o tráfego de rede e só pode repassar isso como afirmação do desenvolvedor.
+- **O Sokuji é um aplicativo de tradução de fala ao vivo da Kizuna AI Lab, publicado como aplicativo de desktop para Windows, macOS e Linux e como extensão de navegador para Chrome e Edge, com licença AGPL-3.0.**
+- Ele é desenvolvido abertamente em [github.com/kizuna-ai-lab/sokuji](https://github.com/kizuna-ai-lab/sokuji). O repositório foi criado em abril de 2025; o GitHub lista 13 versões entre 19 de novembro e 23 de dezembro de 2026, a mais recente é a 0.59.0 de 23 de dezembro de 2026, e o último commit no 
+- Segundo o desenvolvedor, o Sokuji fica como um microfone entre você e o seu aplicativo de reunião: sua fala é reconhecida, traduzida e dita no outro idioma ou mostrada como legendas, e o que a outra parte diz volta para você como legendas ou lido em voz alta. Um modo bidirecional detecta qual de doi
+- A PromptQuorum não executou o aplicativo e não verificou precisão do reconhecimento, qualidade da tradução, latência nem velocidade dos modelos no dispositivo.
+- **Você pode instalar o Sokuji como aplicativo de desktop a partir dos pacotes da página de versões do GitHub ou adicionar a extensão do Chrome ou Edge pela loja; a página de download do desenvolvedor cita as duas e também aplicativos móveis.**
+- A versão v0.59.0 lista um instalador EXE para Windows, instaladores PKG para macOS em Apple Silicon e Intel, pacotes DEB e AppImage para Linux em x64 e arm64, e a extensão em ZIP. A página de download diz que o instalador do Windows é assinado pela SignPath Foundation e que o aplicativo do macOS é a
+- Instalador EXE (VB-CABLE à parte)
+- [Chrome](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=pt-BR)
+- [iOS](https://apps.apple.com/br/app/id6829729599)
+- App Store; versão 1.7.1 segundo o arquivo de versão
+- [Android](https://sokuji.kizuna.ai/pt/download)
+- APK 1.7.1 ou teste fechado do Google Play
+- Baixe o aplicativo pela [página de versões do GitHub](https://github.com/kizuna-ai-lab/sokuji/releases/latest) ou pela [página de download](https://sokuji.kizuna.ai/pt/download) do desenvolvedor. A PromptQuorum não executou nenhum instalador nem aplicativo e não verificou se estão assinados ou notar
+- **O Sokuji exige Windows, macOS ou Linux para o aplicativo de desktop e Chromium 116 ou posterior para a extensão; a PromptQuorum não encontrou nenhum mínimo de memória ou GPU nas páginas do desenvolvedor.**
+- A página [Commerce Disclosure](https://sokuji.kizuna.ai/pt/docs/commerce) do desenvolvedor indica para o aplicativo de desktop Windows 10 ou posterior, macOS 13 ou posterior e Linux (recomenda-se Ubuntu 20.04 ou posterior), e acrescenta uma conexão de banda larga estável e um microfone; a página del
+- Chrome e Edge, Chromium 116 ou posterior
+- iOS 16.4 ou posterior (página da App Store)
+- É preciso um provedor para traduzir: modelos no dispositivo, sua própria chave de API ou uma conta da Kizuna AI. Segundo o desenvolvedor, nenhum é necessário para instalar o aplicativo, e não é preciso conta com sua própria chave ou com modelos no dispositivo.
+- **O Sokuji foi feito para a tradução de fala ao vivo em reuniões; microfone virtual, legendas e escolha de provedor complementam isso.** Todos os pontos a seguir são afirmações do desenvolvedor tiradas do site, do README, das notas de versão e da página da App Store.
+- Tradução bidirecional: você define dois idiomas, e o Sokuji detecta qual está sendo falado e traduz nos dois sentidos; o README associa esse modo à Soniox e cita mais de 60 idiomas, enquanto o site menciona mais de 35 idiomas de tradução e o README lista mais de 99 idiomas para reconhecimento, mais 
+- Traduzir a sua própria voz: a outra parte ouve a tradução por um microfone virtual no Zoom, Google Meet, Microsoft Teams, Discord ou em qualquer aplicativo em que se possa escolher um microfone.
+- Traduzir o que os outros dizem: a extensão traduz o áudio da aba da reunião e o aplicativo de desktop o áudio do sistema, como legendas ao vivo ou lido em voz alta.
+- Conversa presencial e modo de legendas: segundo o site, duas pessoas diante de um mesmo computador podem usar um fone cada uma e ouvir só a tradução para o seu idioma, ou ler as duas a mesma tela como legendas; o modo de legendas pode ser compartilhado para que a outra parte acompanhe.
+- Histórico e notas (desktop): segundo as notas de versão, cada sessão é salva no seu computador com transcrição, traduções e gravação, pode ser pesquisada e exportada, e notas com tópicos, decisões e tarefas podem ser geradas com a sua própria chave da OpenAI ou pela Kizuna AI a partir do seu saldo; 
+- Versão 0.59.0: segundo as notas de versão, uma chave de tradução separada para o que você diz e para o que a outra parte diz, e uma revisão opcional «Review before speaking» que retém cada frase traduzida até você escolher «Send» ou «Skip»; ela vem desligada por padrão.
+- Modelos no dispositivo: segundo o README, 44 modelos de reconhecimento de fala, 75 de tradução e 137 de síntese de voz, entre eles reconhecimento da família Whisper, pares de idiomas Opus-MT, modelos de linguagem multilíngues como Qwen e TranslateGemma e motores como Piper e Coqui; rodam via WASM e 
+- Provedores na nuvem: a tabela do README cita OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, endpoints compatíveis com a OpenAI (só desktop) e uma conta da Kizuna AI, e o site fala em mais de dez provedores; a política de privacidade e as notas de versão citam também Qwen LiveTranslate e 
+- Ferramentas de áudio: supressão de ruído por IA, supressão de eco e uma passagem direta para você ouvir a si mesmo.
+- Interface: 30 idiomas de interface, um modo simples para a configuração e um modo avançado com exibição da forma de onda.
+- Celular: segundo a página da App Store, o aplicativo de iOS mostra legendas ao vivo, tem um modo de conversa presencial, pode sobrepor legendas a outros aplicativos e debita as sessões do saldo da sua conta; a PromptQuorum não o instalou.
+- Traduzir uma reunião envia a voz de outras pessoas ao provedor escolhido, e a clonagem de voz trata a voz de uma pessoa. Avise os participantes com antecedência, confira as regras do seu empregador e da plataforma de reunião e obtenha consentimento antes de clonar a voz de alguém. Isto é informação 
+- **Segundo o desenvolvedor, o conteúdo das reuniões vai direto do seu dispositivo ao provedor de IA escolhido, nunca pela Kizuna AI, e com modelos apenas no dispositivo fica no seu computador; a PromptQuorum não inspecionou o tráfego de rede e não pode confirmar isso.**
+- A política de privacidade, atualizada em 21 de novembro de 2026, cita as exceções. Com uma conta da Kizuna AI, uma amostra de voz gravada para a clonagem de voz passa pelo servidor do desenvolvedor até a Soniox e depois é descartada; o texto da transcrição de uma sessão para a qual a Kizuna AI escre
+- Os mecanismos «online» da inferência local, Edge TTS para voz e Bing Translator, não rodam no seu computador. Segundo o desenvolvedor, são usados automaticamente quando nenhum modelo no dispositivo está pronto ou quando você os escolhe, e o texto a ser falado ou traduzido vai então para a Microsoft.
+- Segundo o desenvolvedor, estatísticas de uso e relatórios de erro vão para a PostHog nos Estados Unidos e, após o login, são vinculados ao identificador da conta, ao e-mail e ao nome; a política diz que atualmente não há nenhuma chave no aplicativo para desligá-los. Uma conta da Kizuna AI guarda e-m
+- O código-fonte dos aplicativos é público no GitHub, então o fluxo de dados pode ser examinado; o servidor de contas do desenvolvedor não é de código aberto.
+- O que a PromptQuorum não conseguiu verificar
+- **O Sokuji encaixa mal em algumas situações, e várias afirmações não foram verificadas.**
+- Pouco adequado: situações em que uma tradução errada importa. A página do desenvolvedor diz ela mesma que um modelo grande hospedado ainda está à frente dos modelos no dispositivo em precisão e latência e que, para uma conversa de peso, você provavelmente vai querer um deles; os termos de uso dizem 
+- Pouco adequado: quem precisa poder desligar as estatísticas de uso. A política de privacidade de 21 de novembro de 2026 diz que atualmente não há nenhuma configuração no aplicativo para isso.
+- Não verificado: precisão do reconhecimento, qualidade da tradução, latência e velocidade dos modelos no dispositivo em notebooks comuns. A PromptQuorum não executou o aplicativo.
+- Não verificado: a afirmação de que com modelos no dispositivo nada sai do dispositivo, além dos mecanismos online da Microsoft, downloads de modelos, verificações de atualização e estatísticas de uso; a PromptQuorum não inspecionou o tráfego de rede.
+- Não verificado: se o instalador do Windows é assinado e o aplicativo do macOS notarizado; são afirmações do desenvolvedor, e a página de projeto da SignPath Foundation que foi lida lista o Sokuji como projeto, mas não diz nada sobre um instalador específico.
+- Pouco claro: o repositório ainda contém um arquivo de privacidade da extensão de 3 de junho de 2025 que descreve as análises como opcionais, com uma chave no aplicativo, enquanto a política atual diz que não há; a PromptQuorum trata a política atual como a que vale.
+- Não verificado: os aplicativos móveis. A página de download do desenvolvedor e a App Store os citam, mas a lista de plataformas do README só menciona desktop e navegador, e a PromptQuorum não instalou os aplicativos móveis.
+- Não verificado: detalhes da empresa além do nome Kizuna AI Lab (segundo a página Commerce Disclosure, o endereço é informado mediante solicitação; nenhum número de registro encontrado) e testes independentes: a página da Chrome Web Store, a página espelho do SourceForge e uma publicação no Substack,
+- Sokuji em comparação com alternativas
+- **O Sokuji se sobrepõe a ferramentas que transcrevem ou legendam fala, mas foi feito para a tradução ao vivo em reuniões; a PromptQuorum não o comparou na prática com elas.** As ferramentas a seguir estão no diretório e são descritas com base nas próprias análises.
+- As plataformas de reunião também oferecem tradução própria. Segundo a [página de suporte da Microsoft](https://support.microsoft.com/pt-br/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260), as legendas traduzidas ao vivo em reuniões do Teams fazem parte do T
+- AGPL-3.0; desktop, navegador, celular; tradução ao vivo nos dois sentidos
+- MIT; Mac/Windows/Linux; transcrição local com Whisper
+- MIT; Mac/Windows; notas de reunião a partir da transcrição
+- Segundo o desenvolvedor, sim, depois que os modelos no dispositivo são baixados: reconhecimento, tradução e síntese de voz rodam então sem rede no seu computador. Segundo a página de privacidade, os mecanismos «online» Edge TTS e Bing Translator precisam de rede e enviam texto à Microsoft, e o aplic
+- Segundo o desenvolvedor, o aplicativo é gratuito e de código aberto sob a AGPL-3.0, e os modelos no dispositivo não custam nada. Os provedores na nuvem cobram por conta própria se você usa sua chave. Uma conta da Kizuna AI usa um saldo pré-pago em dólares americanos; a página Commerce Disclosure cit
+- O aplicativo de desktop se apresenta como um microfone, então qualquer aplicativo em que se possa escolher um microfone pode usá-lo. Segundo a página de download, a extensão foi feita para Zoom, Google Meet, Microsoft Teams, Slack, Discord, Jitsi Meet, Whereby, Gather Town e Yandex Telemost.
+- Segundo o desenvolvedor, não: o conteúdo das reuniões vai direto ao provedor escolhido. As exceções citadas são amostras de voz para clonagem, transcrições para notas de reunião e gravações transcritas no histórico com uma conta da Kizuna AI; elas passam pelo servidor do desenvolvedor e não são arma
+- Posso desligar as estatísticas de uso?
+- A política de privacidade de 21 de novembro de 2026 diz que atualmente não há nenhuma chave no aplicativo para desligá-las. Um arquivo de privacidade mais antigo do repositório descreve uma opção de desativação; confira portanto a configuração no aplicativo antes de confiar em uma ou outra indicação
+- O GitHub lista 13 versões entre 19 de novembro e 23 de dezembro de 2026, da 0.51.0 à 0.59.0, publicada em 23 de dezembro de 2026; o último commit no ramo principal também é de 23 de dezembro de 2026.
+- Em quais sistemas o Sokuji roda?
+- Segundo a página «Commerce Disclosure» do desenvolvedor, o aplicativo de desktop exige Windows 10 ou posterior, macOS 13 ou posterior ou Linux (recomenda-se Ubuntu 20.04 ou posterior). A extensão do Chrome e Edge exige Chromium 116 ou posterior e, segundo a página da App Store, o aplicativo de iOS e
+- Preciso de uma conta ou de uma chave de API para o Sokuji?
+- Segundo o desenvolvedor, não é preciso conta com sua própria chave de API ou com modelos no dispositivo, e nada disso é necessário só para instalar o aplicativo. Para traduzir, você precisa de uma de três fontes: modelos no dispositivo, sua própria chave de API de um provedor na nuvem ou uma conta p
+- Quais provedores de tradução o Sokuji aceita?
+- O README e a documentação do desenvolvedor citam OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, Qwen LiveTranslate, endpoints compatíveis com a OpenAI (só desktop), uma conta da Kizuna AI e a inferência local no dispositivo. A clonagem de voz é indicada para Palabra.ai, Doubao AST 2.0 e 
+- O que faz o modo bidirecional?
+- Segundo o desenvolvedor, você define dois idiomas, e o Sokuji detecta qual está sendo falado e traduz nos dois sentidos, como voz traduzida ou legendas ao vivo. O README associa esse modo à Soniox e cita mais de 60 idiomas. A PromptQuorum não testou nem a detecção do idioma nem a qualidade da traduç
+- O Sokuji exige software de áudio adicional?
+- Segundo a página de download, o microfone virtual exige o VB-CABLE no Windows, instalado à parte; no macOS o driver de áudio vem com o instalador; no Linux o aplicativo cria o microfone virtual via PulseAudio ou PipeWire e exige pulseaudio-utils. A extensão só funciona em sites de reunião compatívei
+- Como os modelos no dispositivo se comparam aos da nuvem?
+- A PromptQuorum não mediu isso. A página de IA local do desenvolvedor diz ela mesma que um modelo grande hospedado ainda está à frente dos modelos no dispositivo em precisão e latência e que, para uma conversa importante, você provavelmente vai querer um deles. Os modelos no dispositivo são baixados 
+- Onde fica o repositório do Sokuji no GitHub e onde baixo o aplicativo?
+- Segundo o repositório, o código está sob a AGPL-3.0 em github.com/kizuna-ai-lab/sokuji. A página de download do desenvolvedor e a página de versões do GitHub listam os instaladores de desktop, a extensão está na Chrome Web Store e no Edge Add-ons, e a página de download cita também aplicativos móvei
+- Existe um aplicativo móvel do Sokuji?
+- Segundo a página de download e o arquivo de versão do desenvolvedor, sim: um aplicativo de iOS na App Store e um de Android como APK ou teste fechado do Google Play, ambos na versão 1.7.1 em 23 de dezembro de 2026. A lista de plataformas do README só cita desktop e navegador, e a PromptQuorum não in
+- O que significa o nome Sokuji?
+- O README escreve o nome como 即時 e apresenta o Sokuji como a ferramenta principal do desenvolvedor para comunicação em tempo real entre idiomas. Ele explica o nome Kizuna do desenvolvedor como «laço» em japonês. A PromptQuorum não encontrou outra definição nas páginas lidas.
+- **O Sokuji vale uma olhada se você faz reuniões bilíngues e quer tradução ao vivo nos dois sentidos por aplicativo de desktop ou extensão de navegador, com a opção entre provedores na nuvem e, segundo o desenvolvedor, modelos no dispositivo.**
+- No papel, ele cobre muita coisa: microfone virtual para qualquer aplicativo, legendas, segundo o desenvolvedor a detecção do idioma falado nos dois sentidos, vários provedores na nuvem, modelos locais, um histórico com notas no desktop e uma base de código aberta. O desenvolvimento está ativo, com 1
+- As contrapartidas são reais: o próprio desenvolvedor diz que a qualidade no dispositivo fica atrás dos grandes modelos hospedados, a política atual diz que as estatísticas de uso não podem ser desligadas no aplicativo, e a PromptQuorum não testou nada. Experimente numa conversa sem muito em jogo e c
+- [Site do Sokuji](https://sokuji.kizuna.ai/pt) — recursos e cenários de uso, lido em 23 de dezembro de 2026.
+- [Página de download](https://sokuji.kizuna.ai/pt/download) — plataformas, requisitos de instalação e indicações de assinatura, lido em 23 de dezembro de 2026.
+- [Arquivo de versão dos aplicativos móveis](https://sokuji.kizuna.ai/mobile/version.json) — versões e formas de instalação dos aplicativos móveis, lido em 23 de dezembro de 2026.
+- [Página de IA local](https://sokuji.kizuna.ai/pt/local-ai) — modelos no dispositivo e a comparação do desenvolvedor com modelos na nuvem, lido em 23 de dezembro de 2026.
+- [Resumo de privacidade](https://sokuji.kizuna.ai/pt/privacy) — para onde vai o conteúdo das reuniões, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://sokuji.kizuna.ai/pt/docs/privacy) — dados coletados e prazos de retenção, atualizada em 21 de novembro de 2026, lido em 23 de dezembro de 2026.
+- [Termos de uso](https://sokuji.kizuna.ai/pt/docs/terms) — fornecedor, créditos, lei aplicável e foro, atualizados em 21 de novembro de 2026, lido em 23 de dezembro de 2026.
+- [Commerce Disclosure](https://sokuji.kizuna.ai/pt/docs/commerce) — operador, condições do saldo e requisitos de sistema, apresentada pelo desenvolvedor como divulgação conforme a lei japonesa e datada de 6 de outubro de 2026, lido em 23 de dezembro de 2026.
+- [Repositório do GitHub](https://github.com/kizuna-ai-lab/sokuji) — licença, data de criação e último commit, lido em 23 de dezembro de 2026.
+- [README](https://github.com/kizuna-ai-lab/sokuji#readme) — recursos, provedores, números de modelos, instalação e notas de privacidade, lido em 23 de dezembro de 2026.
+- [Versões do GitHub](https://github.com/kizuna-ai-lab/sokuji/releases) — datas de versão, pacotes da v0.59.0 e notas de versão da v0.51.0 e da v0.59.0, lido em 23 de dezembro de 2026.
+- [Arquivo de privacidade antigo](https://github.com/kizuna-ai-lab/sokuji/blob/main/docs/privacy-policy.html) — política de privacidade da extensão de 3 de junho de 2025, lido em 23 de dezembro de 2026.
+- [Página de projeto da SignPath Foundation](https://signpath.org/projects/sokuji) — lista o Sokuji como projeto de assinatura de código, lido em 23 de dezembro de 2026.
+- [Página da Chrome Web Store](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=pt-BR) — versão da extensão, data de atualização e avaliação, lido em 23 de dezembro de 2026.
+- [Página da App Store](https://apps.apple.com/br/app/id6829729599) — descrição do aplicativo de iOS, requisitos e histórico de versões, lido em 23 de dezembro de 2026.
+- [Suporte da Microsoft: legendas ao vivo no Teams](https://support.microsoft.com/pt-br/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260) — licenças para legendas traduzidas, lido em 23 de dezembro de 2026.
+- [Suporte do Google: legendas traduzidas no Meet](https://support.google.com/meet/answer/10964115?hl=pt-BR) — edições do Workspace para legendas traduzidas, lido em 23 de dezembro de 2026.
+- Sokuji 0.59.0は、バイリンガル会議で音声を双方向にリアルタイム翻訳する、オープンソースのデスクトップアプリとChrome・Edge拡張機能です。開発元のダウンロードページにはモバイルアプリも記載されています。クラウドAIプロバイダーのほか、開発元の説明では、音声認識・翻訳・音声合成のモデルを自分の端末で動かすこともできます。ライセンスはAGPL-3.0です。このレビューは、公式サイト、GitHubリポジトリとそのリリース、プライバシーと利用規約のページ、App Storeの掲載ページを、2026年12月23日に読み取った内容に基づいています。PromptQuorumはアプリを実際に
+- Sokujiはバイリンガル会議向けのオープンソースのリアルタイム音声翻訳アプリで、クラウドまたはオンデバイスモデルで動きます。開発元の説明と未確認の点をまとめました。
+- Sokuji：バイリンガル会議向けのオープンソースのリアルタイム音声翻訳アプリ。デスクトップ、Chrome・Edge拡張機能、開発元によればモバイルでも使えます。開発元の説明をまとめました。
+- **Sokujiは、バイリンガル会議で音声を双方向にリアルタイム翻訳するオープンソースのアプリで、クラウドAIプロバイダー、または開発元の説明ではオンデバイスモデルを使います。** デスクトップとChrome・Edgeで動きます。開発元によれば無料です。PromptQuorumはこのアプリを試していません。
+- ライセンスはAGPL-3.0です。開発元によればアプリは無料で、オンデバイスモデルにはアカウントもAPIキーも不要です。
+- デスクトップアプリはWindows・macOS・Linuxで仮想マイクとして働き、Chrome・Edge拡張機能は対応する会議サイトで動きます。開発元のダウンロードページにはiOSとAndroidのアプリも記載されています。
+- バージョン0.59.0は2026年12月23日にリリースされ、メインブランチの最新コミットは2026年12月23日です。
+- あなたと会議アプリのあいだに通訳が入るようなものです。Sokujiが聞き取って翻訳し、結果を仮想マイクから話すか、字幕として表示します。音声認識・翻訳・音声合成をクラウドプロバイダーに任せるか、自分のパソコン上のモデルで動かすかは選べます。
+- GitHubのリリースページからデスクトップアプリ（Windowsはセットアップ用EXE、macOSはPKG、LinuxはDEBまたはAppImage）を入れるか、ストアからChrome・Edge拡張機能を追加します。開発元のダウンロードページによれば、iOS・Androidアプリも使えます。
+- プロバイダーを選びます。自分のAPIキー、Kizuna AIのプリペイドアカウント、または開発元によればアカウントもキーも不要なオンデバイスモデルです。
+- 開発元によれば、会議の内容は端末から選んだプロバイダーへ直接送られ、オンデバイスモデルだけを使う場合はパソコンの中にとどまります。プライバシーページはMicrosoftのオンラインエンジンなどの例外を挙げています。
+- 利用統計とエラーレポートはPostHogに送られ、2026年11月21日付のプライバシーポリシーには、アプリにこれをオフにするスイッチはないと書かれています。
+- プライバシーページには、オンデバイスモデルを使う場合、モデルのダウンロード後は会議の内容がパソコンの外に出ないと書かれています。PromptQuorumはネットワーク通信を調べていないため、開発元の記述として伝えるにとどまります。
+- **Sokujiは、Kizuna AI Labが公開しているリアルタイム音声翻訳アプリで、Windows・macOS・Linux向けデスクトップアプリとChrome・Edge向けブラウザ拡張機能として、AGPL-3.0のもとで配布されています。**
+- 開発は[github.com/kizuna-ai-lab/sokuji](https://github.com/kizuna-ai-lab/sokuji)で公開されています。リポジトリは2025年4月に作成され、GitHubには2026年11月19日から2026年12月23日までに13件のリリースがあり、最新は2026年12月23日のバージョン0.59.0、メインブランチの最新コミットも2026年12月23日です。開発は活発で、放置プロジェクトの警告は当てはまりません。2026年11月21日更新の利用規約はKizuna AI Labを提供者とし、準拠法は日本法、専属的な管轄裁判所は東京の裁判所
+- 開発元によれば、Sokujiはあなたと会議アプリのあいだのマイクとして働きます。あなたの音声を認識して翻訳し、相手の言語で話すか字幕として表示し、相手の発言も字幕または読み上げで返します。双方向モードは選んだ2つの言語のどちらが話されているかを検出し、双方向に翻訳します。READMEと開発元のドキュメントは、その手段としてOpenAI、Google Gemini、Palabra.ai、Doubao AST 2.0、Soniox、Qwen LiveTranslate、OpenAI互換エンドポイント、Kizuna AIアカウント、端末上の推論（「Local Inference」）を挙げています。リ
+- **Sokujiは、GitHubのリリースページのパッケージからデスクトップアプリとして入れるか、ストアからChrome・Edge拡張機能を追加して使います。開発元のダウンロードページにはこの両方に加えてモバイルアプリも記載されています。**
+- リリースv0.59.0には、Windows用のセットアップEXE、Apple SiliconとIntel向けのmacOS用PKGインストーラー、x64とarm64向けのLinux用DEBパッケージとAppImage、拡張機能のZIPが並んでいます。ダウンロードページには、WindowsインストーラーはSignPath Foundationを通じてコード署名され、macOSアプリは署名と公証が済んでいると書かれています。Chrome Web Storeの掲載ページはバージョン0.58.0（2026年12月16日更新）を表示しています。
+- [Chrome](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=ja)
+- [iOS](https://apps.apple.com/jp/app/id6829729599)
+- App Store（バージョンファイルでは1.7.1）
+- [Android](https://sokuji.kizuna.ai/ja/download)
+- APK 1.7.1またはGoogle Playクローズドテスト
+- [GitHubのリリースページ](https://github.com/kizuna-ai-lab/sokuji/releases/latest)または開発元の[ダウンロードページ](https://sokuji.kizuna.ai/ja/download)から入手します。PromptQuorumはインストーラーもアプリも実行しておらず、署名や公証の有無も確認していません。これらは開発元の記述です。
+- **Sokujiのデスクトップアプリに必要なのはWindows、macOS、Linuxのいずれかで、拡張機能にはChromium 116以降が必要です。PromptQuorumは、開発元のページでメモリやGPUの最小要件を見つけられませんでした。**
+- 開発元の[Commerce Disclosure](https://sokuji.kizuna.ai/ja/docs/commerce)ページは、デスクトップアプリの対象としてWindows 10以降、macOS 13以降、Linux（Ubuntu 20.04以降を推奨）を挙げ、安定したブロードバンド接続とマイクも挙げています。ローカルAIのページには、オンデバイスモデルはダウンロード後にネットワークなしで動くと書かれています。ダウンロードページによれば、仮想マイクにはWindowsでVB-CABLEが必要で別途インストールします。macOSではオーディオドライバーがインストーラーに含まれ、L
+- Chrome・Edge、Chromium 116以降
+- iOS 16.4以降（App Storeの掲載ページ）
+- 一度ダウンロード、高価なGPU不要（README）
+- 翻訳にはプロバイダーが必要です。オンデバイスモデル、自分のAPIキー、またはKizuna AIアカウントのいずれかです。開発元によれば、インストールにはどれも不要で、自分のキーやオンデバイスモデルで使うならアカウントも不要です。
+- **Sokujiは会議でのリアルタイム音声翻訳のために作られており、仮想マイク、字幕、プロバイダーの選択がそれを補います。** 以下はすべて、公式サイト、README、リリースノート、App Storeの掲載ページにある開発元の記述です。
+- 双方向翻訳：2つの言語を設定すると、Sokujiがどちらが話されているかを検出して双方向に翻訳します。READMEはこのモードをSonioxに結びつけて60以上の言語を挙げていますが、公式サイトは翻訳35言語以上、READMEは認識99言語以上・翻訳55言語以上・音声合成53言語としており、出典によって数字が異なります。
+- 自分の声を翻訳：ZoomやGoogle Meet、Microsoft Teams、Discordなど、マイクを選べるアプリで、相手が仮想マイク経由で翻訳を聞きます。
+- 相手の発言を翻訳：拡張機能は会議タブの音声を、デスクトップアプリはシステム音声を、リアルタイム字幕または読み上げで翻訳します。
+- 対面での会話と字幕モード：公式サイトによれば、1台のパソコンを囲む2人がそれぞれイヤホンを片方ずつ着けて自分の言語の翻訳だけを聞くか、同じ画面の字幕を2人で読めます。字幕モードは共有して相手に見せることもできます。
+- 履歴とノート（デスクトップ）：リリースノートによれば、各セッションは文字起こし、翻訳、録音とともにパソコンに保存され、検索とエクスポートができます。話題・決定事項・タスクを含むノートは、自分のOpenAIキーか、残高を使ったKizuna AIで作れ、ほかで録音した音声はSoniox経由で取り込めます。
+- バージョン0.59.0：リリースノートによれば、自分の発言と相手の発言で翻訳をそれぞれオン・オフできるスイッチと、翻訳された各文を「Send」か「Skip」を選ぶまで保留する任意の確認機能「Review before speaking」が加わりました。後者は初期設定でオフです。
+- オンデバイスモデル：READMEによれば、音声認識44、翻訳75、音声合成137のモデルがあり、Whisper系の認識、Opus-MTの言語ペア、QwenやTranslateGemmaなどの多言語言語モデル、PiperやCoquiなどのエンジンを含みます。WASMとWebGPUで動きます。
+- クラウドプロバイダー：READMEの表にはOpenAI、Google Gemini、Palabra.ai、Doubao AST 2.0、Soniox、OpenAI互換エンドポイント（デスクトップのみ）、Kizuna AIアカウントが挙がり、公式サイトは10社以上としています。プライバシーポリシーとリリースノートはQwen LiveTranslateとGemini Transcribeも挙げています。READMEは、Palabra.ai、Doubao AST 2.0、Sonioxで音声クローンができるとしています。
+- 音声ツール：AIノイズ抑制、エコー抑制、自分の声を聞くためのパススルー。
+- インターフェース：30の表示言語、セットアップ用のシンプルモード、波形表示のある詳細モード。日本語では、開発元の[日本語サイト](https://sokuji.kizuna.ai/ja)、[日本語のREADME](https://github.com/kizuna-ai-lab/sokuji/blob/main/docs/README.ja.md)、日本語に対応するApp Storeの掲載ページが読み取れました。
+- モバイル：App Storeの掲載ページによれば、iOSアプリはリアルタイム字幕を表示し、対面会話モードがあり、ほかのアプリの上に字幕を重ねて表示でき、セッションはアカウント残高から差し引かれます。PromptQuorumはインストールしていません。
+- 会議を翻訳すると、ほかの参加者の声が選んだプロバイダーに送られ、音声クローンは特定の人の声を処理します。事前に参加者へ知らせ、勤務先と会議プラットフォームのルールを確認し、誰かの声をクローンする前に同意を得てください。これは一般的な情報であり、法的助言ではありません。
+- **開発元によれば、会議の内容は端末から選んだAIプロバイダーへ直接送られ、Kizuna AIを経由することはなく、オンデバイスモデルだけを使う場合はパソコンの中にとどまります。PromptQuorumはネットワーク通信を調べておらず、確認できません。**
+- 2026年11月21日更新のプライバシーポリシーは、例外を挙げています。Kizuna AIアカウントを使う場合、音声クローン用に録音した声のサンプルは開発元のサーバー経由でSonioxに送られ、その後破棄されます。Kizuna AIが会議ノートを書くセッションの文字起こしテキストはサーバー経由でOpenAIに送られ、保存されません。履歴でKizuna AIが文字起こしする録音はサーバー経由でSonioxに送られ、保存されませんが、請求のためジョブの記録は残ります。アカウントがなければ、自分のキーかオンデバイスモデルを使います。ポリシーによれば、モバイルアプリはKizuna AIアカウント経由で
+- ローカル推論の「オンライン」エンジンである音声用のEdge TTSとBing Translatorは、パソコン上では動きません。開発元によれば、使えるオンデバイスモデルがないときや自分で選んだときに自動で使われ、話す、または翻訳するテキストはMicrosoftに送られます。会議の内容を含まないその他の通信は、モデルのダウンロード、アップデートの確認、使用中のSonioxまたはQwenサービスへの遅延測定、利用統計とエラーレポートです。ポリシーはSonioxのリージョンとして米国、EU、日本、インドを挙げ、Qwenで北京リージョンを選ぶかVolcengineを使うと、中国本土でもデータが処理され
+- 開発元によれば、利用統計とエラーレポートは米国のPostHogに送られ、ログイン後はアカウントID、メールアドレス、名前と結びつきます。ポリシーは、現在アプリにこれをオフにするスイッチはないとしています。Kizuna AIアカウントはメールアドレス、ログイン記録、残高と利用状況、Stripeから受け取る支払い情報を保持します。開発元は、データを販売も貸与もせず、モデルの学習にも使わないとしています。
+- **Sokujiが向かない場面があり、いくつかの記述は未確認です。**
+- 向かない：誤訳が重大な結果につながる場面。開発元のページ自体が、精度と遅延では大規模なホスト型モデルがまだオンデバイスモデルを上回り、重要な会話ではそちらを使いたくなるだろうと書いています。利用規約も、翻訳には誤りが含まれることがあり、重要な連絡、法的文書、医療情報、安全に関わる用途の唯一の根拠にしてはならないとしています。
+- 向かない：利用統計をオフにする必要がある人。2026年11月21日付のプライバシーポリシーは、現在アプリにこれをオフにする設定はないとしています。
+- 未確認：一般的なノートパソコンでの認識精度、翻訳品質、遅延、オンデバイスモデルの速度。PromptQuorumはアプリを実行していません。
+- 未確認：オンデバイスモデルを使えば、Microsoftのオンラインエンジン、モデルのダウンロード、アップデートの確認、利用統計を除いて何も端末から出ないという記述。PromptQuorumはネットワーク通信を調べていません。
+- 未確認：Windowsインストーラーがコード署名され、macOSアプリが公証されているかどうか。これらは開発元の記述で、読み取ったSignPath Foundationのプロジェクトページは、Sokujiをプロジェクトとして挙げているものの、特定のインストーラーには触れていません。
+- 不明確：リポジトリには、2025年6月3日付の拡張機能のプライバシーファイルが残っており、分析はオプトインでアプリ内にスイッチがあると書かれていますが、現行ポリシーはスイッチはないとしています。PromptQuorumは現行ポリシーを優先します。
+- 未確認：モバイルアプリ。開発元のダウンロードページとApp Storeには記載がありますが、READMEの対応プラットフォーム一覧にはデスクトップとブラウザしかなく、PromptQuorumはモバイルアプリをインストールしていません。
+- 未確認：Kizuna AI Lab以外の会社情報（Commerce Disclosureページによれば住所は請求があれば開示、登記番号は見つからず）と、第三者による検証。2026年12月23日に読み取ったChrome Web Storeの掲載ページ、SourceForgeのミラーページ、Substackの投稿には実際に使った検証が含まれておらず、Chromeの掲載ページは8件の評価で星4.6です。
+- **Sokujiは、音声を文字起こしや字幕にするツールと重なりますが、会議でのリアルタイム翻訳のために作られています。PromptQuorumはこれらのツールと実際に比べてはいません。** 以下のツールはディレクトリに載っており、それぞれのレビューをもとに説明しています。
+- 会議プラットフォームにも独自の翻訳機能があります。[Microsoftのサポートページ](https://support.microsoft.com/ja-jp/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260)によれば、Teams会議のリアルタイム翻訳字幕はTeams PremiumとMicrosoft Copilotの一部で、[Googleのサポートページ](https://support.google.com/meet/answer/10964115?hl=
+- AGPL-3.0、デスクトップ・ブラウザ・モバイル、双方向リアルタイム翻訳
+- MIT、Mac/Windows/Linux、ローカルWhisper文字起こし
+- MIT、Mac/Windows、文字起こしからの議事メモ
+- 開発元によれば、オンデバイスモデルをダウンロードしたあとは動きます。音声認識、翻訳、音声合成がパソコン上でネットワークなしに実行されます。プライバシーページによれば、「オンライン」エンジンのEdge TTSとBing Translatorにはネットワークが必要でMicrosoftにテキストを送り、アプリはアップデートと統計のための通信も続けます。PromptQuorumは試していません。
+- 開発元によれば、アプリは無料でAGPL-3.0のオープンソースであり、オンデバイスモデルに費用はかかりません。自分のキーを使えば、クラウドプロバイダーが各自で課金します。Kizuna AIアカウントは米ドルのプリペイド残高を使い、Commerce Disclosureページは5〜100米ドルのチャージ、有効期間1年、未使用残高の14日以内の返金を挙げ、規約は有効期間7日の試用クレジットに触れています。PromptQuorumはアカウントを作っていません。
+- デスクトップアプリはマイクとして自分を登録するため、マイクを選べるアプリならどれでも使えます。ダウンロードページによれば、拡張機能はZoom、Google Meet、Microsoft Teams、Slack、Discord、Jitsi Meet、Whereby、Gather Town、Yandex Telemost向けに作られています。
+- Sokujiは会議をKizuna AIに送りますか？
+- 開発元によれば、送りません。会議の内容は選んだプロバイダーへ直接送られます。挙げられている例外は、Kizuna AIアカウントでの音声クローン用の声のサンプル、会議ノート用の文字起こし、履歴で文字起こしする録音で、開発元のサーバー経由になりますが保存されません。PromptQuorumはネットワーク通信を調べていません。
+- 2026年11月21日付のプライバシーポリシーは、現在アプリにこれをオフにするスイッチはないとしています。リポジトリの古いプライバシーファイルにはオプトアウトの記述があるため、どちらかの記述に頼る前にアプリの設定を確認してください。
+- GitHubには、2026年11月19日から2026年12月23日までに13件のリリースがあり、バージョン0.51.0から0.59.0まで、最新の0.59.0は2026年12月23日にリリースされました。メインブランチの最新コミットも2026年12月23日です。
+- 開発元の「Commerce Disclosure」ページによれば、デスクトップアプリにはWindows 10以降、macOS 13以降、またはLinux（Ubuntu 20.04以降を推奨）が必要です。Chrome・Edge拡張機能にはChromium 116以降が必要で、App Storeの掲載ページによればiOSアプリにはiOS 16.4以降が必要です。PromptQuorumはメモリやGPUの最小要件を見つけられず、メモリ使用量も速度も測っていません。
+- SokujiにはアカウントやAPIキーが必要ですか？
+- 開発元によれば、自分のAPIキーやオンデバイスモデルで使うならアカウントは不要で、インストールだけならどちらも必要ありません。翻訳するには、オンデバイスモデル、クラウドプロバイダーの自分のAPIキー、Kizuna AIのプリペイドアカウントのいずれかが必要です。
+- READMEと開発元のドキュメントは、OpenAI、Google Gemini、Palabra.ai、Doubao AST 2.0、Soniox、Qwen LiveTranslate、OpenAI互換エンドポイント（デスクトップのみ）、Kizuna AIアカウント、端末上のローカル推論を挙げています。音声クローンはPalabra.ai、Doubao AST 2.0、Sonioxで挙げられています。開発元によれば、その場合の会議の内容は選んだプロバイダーへ送られます。
+- 開発元によれば、2つの言語を設定すると、Sokujiがどちらが話されているかを検出し、翻訳音声またはリアルタイム字幕として双方向に翻訳します。READMEはこのモードをSonioxに結びつけて60以上の言語を挙げています。PromptQuorumは言語検出も翻訳品質も試していません。
+- ダウンロードページによれば、仮想マイクにはWindowsでVB-CABLEが必要で別途インストールします。macOSではオーディオドライバーがインストーラーに付属し、LinuxではPulseAudioまたはPipeWireで仮想マイクを作り、pulseaudio-utilsが必要です。拡張機能は対応する会議サイトでしか動かないため、ほかのアプリにはデスクトップアプリが必要です。
+- PromptQuorumは測っていません。開発元のローカルAIのページ自体が、精度と遅延では大規模なホスト型モデルがまだオンデバイスモデルを上回り、重要な会話ではそちらを使いたくなるだろうと書いています。オンデバイスモデルは一度ダウンロードすれば使え、READMEによれば高価なGPUは不要です。
+- SokujiのGitHubリポジトリはどこで、どこからダウンロードしますか？
+- リポジトリによれば、コードはgithub.com/kizuna-ai-lab/sokujiでAGPL-3.0のもとにあります。デスクトップ用インストーラーは開発元のダウンロードページとGitHubのリリースページに並び、拡張機能はChrome Web StoreとEdgeアドオンにあり、ダウンロードページにはモバイルアプリも記載されています。PromptQuorumはどれも実行していません。
+- 開発元のダウンロードページとバージョンファイルによれば、あります。App StoreのiOSアプリと、APKまたはGoogle PlayクローズドテストのAndroidアプリで、どちらも2026年12月23日時点でバージョン1.7.1です。READMEの対応プラットフォーム一覧にはデスクトップとブラウザしかなく、PromptQuorumはモバイルアプリをインストールしていません。
+- READMEは名前を「即時」と表記し、Sokujiを言語を越えたリアルタイムのコミュニケーションのための開発元の主力ツールとしています。開発元の名前Kizunaは、日本語の「絆」を意味するとREADMEは説明しています。読み取ったページには、ほかの定義は見つかりませんでした。
+- **バイリンガル会議があり、デスクトップアプリかブラウザ拡張機能で双方向のリアルタイム翻訳を使いたい人は、クラウドプロバイダーと、開発元の説明ではオンデバイスモデルのどちらも選べるSokujiを見てみる価値があります。**
+- 紙の上では多くをカバーしています。どのアプリでも使える仮想マイク、字幕、開発元によれば話されている言語を双方向に検出する機能、複数のクラウドプロバイダー、ローカルモデル、デスクトップの履歴とノート、公開されたコードベースです。開発は活発で、2026年11月19日から2026年12月23日までに13件のリリースがありました。
+- トレードオフは現実的です。開発元自身がオンデバイスの品質は大規模なホスト型モデルに及ばないとしており、現行ポリシーは利用統計をアプリ内でオフにできないとしており、PromptQuorumは何も試していません。重要度の低い会話で試し、頼る前に両方の言語で認識と翻訳を確かめてください。
+- [Sokujiの公式サイト](https://sokuji.kizuna.ai/ja)：機能と利用シーン、2026年12月23日に読み取った。
+- [ダウンロードページ](https://sokuji.kizuna.ai/ja/download)：対応プラットフォーム、インストール要件、署名に関する記述、2026年12月23日に読み取った。
+- [モバイルアプリのバージョンファイル](https://sokuji.kizuna.ai/mobile/version.json)：モバイルアプリのバージョンと入手経路、2026年12月23日に読み取った。
+- [ローカルAIのページ](https://sokuji.kizuna.ai/ja/local-ai)：オンデバイスモデルと、開発元によるクラウドモデルとの比較、2026年12月23日に読み取った。
+- [プライバシーの概要](https://sokuji.kizuna.ai/ja/privacy)：会議の内容の送信先、2026年12月23日に読み取った。
+- [プライバシーポリシー](https://sokuji.kizuna.ai/ja/docs/privacy)：収集するデータと保持期間、2026年11月21日更新、2026年12月23日に読み取った。
+- [利用規約](https://sokuji.kizuna.ai/ja/docs/terms)：提供者、クレジット、準拠法と管轄、2026年11月21日更新、2026年12月23日に読み取った。
+- [Commerce Disclosure](https://sokuji.kizuna.ai/ja/docs/commerce)：運営者、残高の条件、システム要件。開発元が日本法に基づく表示としており、日付は2026年10月6日、2026年12月23日に読み取った。
+- [GitHubリポジトリ](https://github.com/kizuna-ai-lab/sokuji)：ライセンス、作成日、最新コミット、2026年12月23日に読み取った。
+- [README](https://github.com/kizuna-ai-lab/sokuji#readme)：機能、プロバイダー、モデル数、インストール、プライバシーに関する記述、2026年12月23日に読み取った。
+- [日本語のREADME](https://github.com/kizuna-ai-lab/sokuji/blob/main/docs/README.ja.md)：日本語版の概要、2026年12月23日に読み取った。
+- [GitHubのリリース](https://github.com/kizuna-ai-lab/sokuji/releases)：リリース日、v0.59.0のパッケージ、v0.51.0とv0.59.0のリリースノート、2026年12月23日に読み取った。
+- [古いプライバシーファイル](https://github.com/kizuna-ai-lab/sokuji/blob/main/docs/privacy-policy.html)：2025年6月3日付の拡張機能のプライバシーポリシー、2026年12月23日に読み取った。
+- [SignPath Foundationのプロジェクトページ](https://signpath.org/projects/sokuji)：Sokujiをコード署名の対象プロジェクトとして掲載、2026年12月23日に読み取った。
+- [Chrome Web Storeの掲載ページ](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=ja)：拡張機能のバージョン、更新日、評価、2026年12月23日に読み取った。
+- [App Storeの掲載ページ](https://apps.apple.com/jp/app/id6829729599)：iOSアプリの説明、要件、バージョン履歴、2026年12月23日に読み取った。
+- [Microsoftサポート：Teamsのライブ字幕](https://support.microsoft.com/ja-jp/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260)：翻訳字幕に必要なライセンス、2026年12月23日に読み取った。
+- [Googleサポート：Meetの翻訳字幕](https://support.google.com/meet/answer/10964115?hl=ja)：翻訳字幕に対応するWorkspaceエディション、2026年12月23日に読み取った。
+- Sokuji 0.59.0 是一款开源的桌面应用，同时提供 Chrome 和 Edge 扩展，可在双语会议中双向实时翻译语音；开发者的下载页还列出了移动应用。它既能使用云端 AI 服务商，据开发者称也能运行在你自己设备上的语音识别、翻译和语音合成模型。许可证为 AGPL-3.0。本解读基于官方网站、GitHub 仓库及其发布版本、隐私和条款页面以及 App Store 页面，均读取于 2026 年 12 月 23 日。PromptQuorum 没有实际测试过这款应用。
+- Sokuji 是面向双语会议的开源实时语音翻译应用，可用云端服务商或设备端模型。梳理开发者的说法、尚未核实的内容，并说明安装方式、隐私与数据流向。
+- Sokuji：面向双语会议的开源实时语音翻译应用，提供桌面应用、Chrome 和 Edge 扩展，据开发者称还有移动应用。开发者说法汇总。
+- **Sokuji 是一款开源应用，可在双语会议中双向实时翻译语音，使用云端 AI 服务商，据开发者称也可使用设备端模型。** 它可在桌面以及 Chrome 和 Edge 中运行。据开发者称，它免费。PromptQuorum 没有测试过它。
+- Sokuji 是面向会议的实时语音翻译应用，由 Kizuna AI Lab 在 GitHub 上公开开发。适合跨语言交流、希望在已在使用的应用里获得翻译语音或字幕的人。
+- 许可证为 AGPL-3.0；据开发者称，应用免费，设备端模型无需账户或 API 密钥。
+- 据开发者称，双向模式会检测所选两种语言中正在说的是哪一种，并双向翻译，输出为翻译语音或实时字幕。
+- 可搭配 OpenAI、Google Gemini、Soniox、Palabra.ai、Doubao AST 2.0 等云端服务商，或使用设备端模型；云端用量由服务商收费，或从预付的 Kizuna AI 余额中扣除。
+- 桌面应用在 Windows、macOS 和 Linux 上充当虚拟麦克风；Chrome 和 Edge 扩展可在受支持的会议网站上使用；开发者的下载页还列出了 iOS 和 Android 应用。
+- 0.59.0 版本发布于 2026 年 12 月 23 日，主分支最近一次提交为 2026 年 12 月 23 日。
+- 把它想成你和会议应用之间的一位口译员：Sokuji 听、译，再通过虚拟麦克风说出结果，或以字幕显示。语音识别、翻译和语音合成来自云端服务商还是你电脑上的模型，由你选择。
+- 从 GitHub 发布页安装桌面应用（Windows 为安装程序 EXE，macOS 为 PKG，Linux 为 DEB 或 AppImage），从应用商店添加 Chrome 或 Edge 扩展，或按开发者下载页的说法使用 iOS 或 Android 应用。
+- 选择服务商：你自己的 API 密钥、预付的 Kizuna AI 账户，或据开发者称无需账户和密钥的设备端模型。
+- 据开发者称，会议内容直接从你的设备发送到所选服务商，仅使用设备端模型时则留在你的电脑上；隐私页面列出了例外，包括 Microsoft 的在线引擎。
+- 使用统计和错误报告会发送到 PostHog，2026 年 11 月 21 日的隐私政策称应用中没有关闭它们的开关。
+- 隐私页面称，使用设备端模型时，模型下载完成后会议内容不会离开你的电脑。PromptQuorum 没有检查网络流量，因此只能转述开发者的说法。
+- **Sokuji 是 Kizuna AI Lab 的实时语音翻译应用，以 Windows、macOS 和 Linux 桌面应用以及 Chrome、Edge 浏览器扩展的形式发布，许可证为 AGPL-3.0。**
+- 它在 [github.com/kizuna-ai-lab/sokuji](https://github.com/kizuna-ai-lab/sokuji) 上公开开发。仓库创建于 2025 年 4 月；GitHub 列出了 2026 年 11 月 19 日至 2026 年 12 月 23 日之间的 13 个版本，最新为 2026 年 12 月 23 日的 0.59.0 版，主分支最近一次提交为 2026 年 12 月 23 日；开发仍然活跃，不适用“项目已无人维护”的警告。2026 年 11 月 21 日更新的服务条款将 Kizuna AI Lab 列为提供方，适用日本法律，专属管辖法院为东京
+- 据开发者称，Sokuji 像一个麦克风那样位于你和会议应用之间：你的语音被识别、翻译，并以另一种语言说出或显示为字幕，对方所说的内容则以字幕或朗读的方式回到你这里。双向模式会检测所选两种语言中正在说的是哪一种，并双向翻译。README 和开发者文档列出了 OpenAI、Google Gemini、Palabra.ai、Doubao AST 2.0、Soniox、Qwen LiveTranslate、兼容 OpenAI 的端点、Kizuna AI 账户以及设备端推理（“Local Inference”）作为实现方式。据发布说明，0.51.0 版为桌面应用加入了包含录音和会议笔记的历史记录（“Hi
+- **你可以从 GitHub 发布页的安装包安装 Sokuji 桌面应用，或从应用商店添加 Chrome 或 Edge 扩展；开发者的下载页列出了这两种方式，还列出了移动应用。**
+- v0.59.0 版本列出了 Windows 的安装程序 EXE、适用于 Apple Silicon 和 Intel 的 macOS PKG 安装包、适用于 x64 和 arm64 的 Linux DEB 包和 AppImage，以及 ZIP 格式的扩展。下载页称 Windows 安装程序通过 SignPath Foundation 进行代码签名，macOS 应用已签名并公证。Chrome 应用商店页面显示版本为 0.58.0，更新于 2026 年 12 月 16 日。
+- [Chrome](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=zh-CN)
+- [iOS](https://apps.apple.com/app/id6829729599)
+- [Android](https://sokuji.kizuna.ai/zh/download)
+- APK 1.7.1 或 Google Play 封闭测试
+- 可从 [GitHub 发布页](https://github.com/kizuna-ai-lab/sokuji/releases/latest)或开发者的[下载页](https://sokuji.kizuna.ai/zh/download)下载。PromptQuorum 没有运行任何安装程序或应用，也没有核实它们是否已签名或公证；这些说法来自开发者。
+- **Sokuji 桌面应用需要 Windows、macOS 或 Linux，扩展需要 Chromium 116 或更高版本；PromptQuorum 在开发者页面上没有找到内存或 GPU 的最低要求。**
+- 开发者的 [Commerce Disclosure](https://sokuji.kizuna.ai/zh/docs/commerce) 页面为桌面应用列出 Windows 10 或更高版本、macOS 13 或更高版本和 Linux（建议 Ubuntu 20.04 或更高版本），另列出稳定的宽带连接和麦克风；其本地 AI 页面称，设备端模型下载后无需网络即可运行。据下载页，虚拟麦克风在 Windows 上需要 VB-CABLE，需另行安装；macOS 上音频驱动包含在安装程序中；Linux 上应用通过 PulseAudio 或 PipeWire 创建虚拟麦克风，并需要 pulseaudio
+- Windows 10+、macOS 13+、Ubuntu 20.04+（建议）
+- iOS 16.4 或更高（App Store 页面）
+- 翻译需要一个服务商：设备端模型、你自己的 API 密钥或 Kizuna AI 账户。据开发者称，安装时三者都不需要，使用自己的密钥或设备端模型时也不需要账户。
+- **Sokuji 为会议中的实时语音翻译而设计，虚拟麦克风、字幕和服务商选择是补充。** 以下各项均为开发者在官网、README、发布说明和 App Store 页面中的说法。
+- 双向翻译：设定两种语言，Sokuji 会检测正在说的是哪一种并双向翻译；README 将此模式与 Soniox 关联，并列出 60 多种语言，而官网称翻译支持 35 种以上语言，README 则列出识别 99 种以上、翻译 55 种以上、语音合成 53 种语言，所以不同来源的数字并不一致。
+- 翻译你自己的声音：对方通过虚拟麦克风在 Zoom、Google Meet、Microsoft Teams、Discord 或任何可选择麦克风的应用中听到译文。
+- 翻译他人所说的内容：扩展翻译会议标签页的音频，桌面应用翻译系统音频，输出为实时字幕或朗读。
+- 面对面交流和字幕模式：据官网，两个人围着一台电脑，可以各戴一只耳机、只听自己语言的译文，或共同阅读同一块屏幕上的字幕；字幕模式可以分享给对方查看。
+- 历史记录和笔记（桌面）：据发布说明，每次会话的转写、译文和录音都保存在你的电脑上，可搜索和导出；包含主题、决定和待办事项的笔记可用你自己的 OpenAI 密钥生成，或由 Kizuna AI 从你的余额中生成；在别处录制的音频可通过 Soniox 导入。
+- 0.59.0 版：据其发布说明，可以分别开关“你说的话”和“对方说的话”的翻译，并有一个可选的“Review before speaking”检查，会扣留每个译句，直到你选择“Send”或“Skip”；默认关闭。
+- 设备端模型：据 README，有 44 个语音识别模型、75 个翻译模型和 137 个语音合成模型，包括 Whisper 系列识别、Opus-MT 语言对、Qwen 和 TranslateGemma 等多语言模型，以及 Piper 和 Coqui 等引擎；通过 WASM 和 WebGPU 运行。
+- 云端服务商：README 表格列出 OpenAI、Google Gemini、Palabra.ai、Doubao AST 2.0、Soniox、兼容 OpenAI 的端点（仅桌面）和 Kizuna AI 账户，官网称有十多家服务商；隐私政策和发布说明还提到 Qwen LiveTranslate 和 Gemini Transcribe。README 称 Palabra.ai、Doubao AST 2.0 和 Soniox 支持声音克隆。
+- 音频工具：AI 降噪、回声消除，以及用于听到自己声音的直通功能。
+- 界面：30 种界面语言、用于设置的简易模式，以及带波形显示的高级模式。
+- 移动端：据 App Store 页面，iOS 应用显示实时字幕，有面对面对话模式，可在其他应用上叠加字幕，会话从你的账户余额中扣费；PromptQuorum 没有安装它。
+- 翻译会议会把其他人的语音发送给所选服务商，声音克隆则会处理一个人的声音。请事先告知与会者，核对你的雇主和会议平台的规定，并在克隆任何人的声音前取得同意。以上为一般性信息，不构成法律意见。
+- **据开发者称，会议内容直接从你的设备发送到所选 AI 服务商，不经过 Kizuna AI，仅使用设备端模型时则留在你的电脑上；PromptQuorum 没有检查网络流量，无法确认这一点。**
+- 2026 年 11 月 21 日更新的隐私政策列出了例外。使用 Kizuna AI 账户时，为声音克隆录制的语音样本会经开发者的服务器发送到 Soniox，之后被丢弃；由 Kizuna AI 撰写会议笔记的会话，其转写文本会经服务器发送到 OpenAI，不会被存储；由 Kizuna AI 在历史记录中转写的录音会经服务器发送到 Soniox，不会被存储，但会保留一条用于计费的任务记录。没有账户时，你使用自己的密钥或设备端模型。据该政策，移动应用通过 Kizuna AI 账户使用 Soniox，并在首次发送语音前征求你的许可。
+- 本地推理的“在线”引擎，即用于语音的 Edge TTS 和 Bing Translator，不在你的电脑上运行。据开发者称，当没有可用的设备端模型或你主动选择时，它们会被自动使用，要朗读或翻译的文本随后会发送到 Microsoft。其他不含会议内容的连接包括模型下载、更新检查、对所用 Soniox 或 Qwen 服务的延迟测量，以及使用统计和错误报告。该政策列出了位于美国、欧盟、日本和印度的 Soniox 区域，并称如果你为 Qwen 选择北京区域或使用 Volcengine，数据也可能在中国大陆处理。
+- 据开发者称，使用统计和错误报告会发送到美国的 PostHog，登录后与账户 ID、电子邮件地址和姓名关联；该政策称目前应用中没有关闭它们的开关。Kizuna AI 账户会保存电子邮件地址、登录记录、余额和使用情况，以及从 Stripe 收到的支付数据；开发者声明不出售或出租数据，也不用其训练模型。
+- 应用的源代码在 GitHub 上公开，因此数据流向可以检查；开发者的账户服务器不是开源的。
+- 不太合适：译错会造成后果的场合。开发者的页面本身就称，在准确度和延迟上，大型托管模型仍领先于设备端模型，对重要的对话你可能会想用前者；其服务条款称译文可能有错误，不应作为关键沟通、法律文件、医疗信息或安全相关用途的唯一依据。
+- 不太合适：必须能关闭使用统计的人。2026 年 11 月 21 日的隐私政策称，目前应用中没有可以关闭它的设置。
+- 未核实：使用设备端模型时，除 Microsoft 在线引擎、模型下载、更新检查和使用统计外没有任何内容离开设备的说法；PromptQuorum 没有检查网络流量。
+- 未核实：Windows 安装程序是否已代码签名、macOS 应用是否已公证；这些是开发者的说法，已读取的 SignPath Foundation 项目页面把 Sokuji 列为项目，但没有说明具体的安装程序。
+- 不明确：仓库中仍有一份 2025 年 6 月 3 日的扩展隐私文件，称分析为可选加入、应用内有开关，而现行政策称没有开关；PromptQuorum 以现行政策为准。
+- 未核实：移动应用。开发者的下载页和 App Store 都列出了它们，但 README 的平台列表只有桌面和浏览器，PromptQuorum 没有安装移动应用。
+- 未核实：除 Kizuna AI Lab 这一名称之外的公司信息（据 Commerce Disclosure 页面，地址在收到请求后提供；未找到注册号）以及独立点评：Chrome 应用商店页面、SourceForge 镜像页面和一篇 Substack 文章（均读取于 2026 年 12 月 23 日）都没有实际使用的测试，Chrome 页面显示 8 个评分、4.6 星。
+- **Sokuji 与转写或为语音加字幕的工具有重叠，但它是为会议中的实时翻译而设计的；PromptQuorum 没有把它与这些工具做实际对比。** 以下工具收录在目录中，描述依据它们各自的点评。
+- 会议平台也提供自带的翻译。据 [Microsoft 支持页面](https://support.microsoft.com/zh-cn/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260)，Teams 会议中的实时翻译字幕属于 Teams Premium 和 Microsoft Copilot；[Google 支持页面](https://support.google.com/meet/answer/10964115?hl=zh-CN)则列出了 Meet 翻译字幕所需
+- AGPL-3.0；桌面、浏览器、移动；双向实时翻译
+- MIT；Mac/Windows；由转写生成会议笔记
+- 据开发者称，设备端模型下载后可以：语音识别、翻译和语音合成随后在你的电脑上无需网络运行。据隐私页面，“在线”引擎 Edge TTS 和 Bing Translator 需要网络并会把文本发送给 Microsoft，应用也仍会为更新和统计建立连接。PromptQuorum 没有测试过这一点。
+- 据开发者称，应用免费，并以 AGPL-3.0 开源，设备端模型不收费。使用自己的密钥时，云端服务商自行收费。Kizuna AI 账户使用以美元计的预付余额；Commerce Disclosure 页面列出 5 至 100 美元的充值、一年有效期，以及未使用余额 14 天内可退款，条款还提到有效期七天的试用额度。PromptQuorum 没有创建账户。
+- 桌面应用把自己注册为麦克风，因此任何可以选择麦克风的应用都可以使用。据下载页，扩展面向 Zoom、Google Meet、Microsoft Teams、Slack、Discord、Jitsi Meet、Whereby、Gather Town 和 Yandex Telemost 设计。
+- 据开发者称不会：会议内容直接发送到所选服务商。所列例外是使用 Kizuna AI 账户时用于克隆的声音样本、用于会议笔记的转写文本，以及在历史记录中转写的录音；它们经开发者的服务器传输，不会被存储。PromptQuorum 没有检查网络流量。
+- 2026 年 11 月 21 日的隐私政策称，目前应用中没有关闭它们的开关。仓库中较旧的隐私文件描述了退出选项；因此在依赖任一说法之前，请先查看应用中的设置。
+- GitHub 列出了 2026 年 11 月 19 日至 2026 年 12 月 23 日之间的 13 个版本，从 0.51.0 到 0.59.0，其中 0.59.0 发布于 2026 年 12 月 23 日；主分支最近一次提交同样是 2026 年 12 月 23 日。
+- 据开发者的“Commerce Disclosure”页面，桌面应用需要 Windows 10 或更高版本、macOS 13 或更高版本，或 Linux（建议 Ubuntu 20.04 或更高版本）。Chrome 和 Edge 扩展需要 Chromium 116 或更高版本，据 App Store 页面，iOS 应用需要 iOS 16.4 或更高版本。PromptQuorum 没有找到内存或 GPU 的最低要求，也没有测量内存占用或速度。
+- 据开发者称，使用自己的 API 密钥或设备端模型时不需要账户，仅安装应用也不需要这两者。要翻译，你需要三种来源之一：设备端模型、你在云端服务商处的 API 密钥，或预付的 Kizuna AI 账户。
+- README 和开发者文档列出了 OpenAI、Google Gemini、Palabra.ai、Doubao AST 2.0、Soniox、Qwen LiveTranslate、兼容 OpenAI 的端点（仅桌面）、Kizuna AI 账户和设备端本地推理。声音克隆列在 Palabra.ai、Doubao AST 2.0 和 Soniox 之下。据开发者称，此时会议内容会发送到你所选的服务商。
+- 据开发者称，你设定两种语言，Sokuji 会检测正在说的是哪一种并双向翻译，输出为翻译语音或实时字幕。README 将此模式与 Soniox 关联，并列出 60 多种语言。PromptQuorum 没有测试语言检测，也没有测试翻译质量。
+- 据下载页，虚拟麦克风在 Windows 上需要 VB-CABLE，需另行安装；macOS 上音频驱动随安装程序提供；Linux 上应用通过 PulseAudio 或 PipeWire 创建虚拟麦克风，并需要 pulseaudio-utils。扩展只能在受支持的会议网站上使用；其他应用需要桌面应用。
+- PromptQuorum 没有测量过。开发者的本地 AI 页面本身就称，在准确度和延迟上，大型托管模型仍领先于设备端模型，对重要的对话你可能会想用前者。设备端模型只需下载一次，据 README 不需要昂贵的 GPU。
+- Sokuji 的 GitHub 仓库在哪里，从哪里下载？
+- 据仓库，代码以 AGPL-3.0 发布在 github.com/kizuna-ai-lab/sokuji。开发者的下载页和 GitHub 发布页列出了桌面安装程序，扩展在 Chrome 应用商店和 Edge 加载项中，下载页还列出了移动应用。PromptQuorum 没有运行其中任何一个。
+- 据开发者的下载页和版本文件，有：App Store 上的 iOS 应用，以及以 APK 或 Google Play 封闭测试提供的 Android 应用，两者在 2026 年 12 月 23 日均为 1.7.1 版。README 的平台列表只有桌面和浏览器，PromptQuorum 没有安装移动应用。
+- README 把名字写作“即時”，并称 Sokuji 是开发者用于跨语言实时沟通的旗舰工具。README 把开发者的名字 Kizuna 解释为日语中的“羁绊”。PromptQuorum 在已读取的页面上没有找到其他定义。
+- **如果你有双语会议，并希望通过桌面应用或浏览器扩展获得双向实时翻译，且想在云端服务商和（据开发者称）设备端模型之间选择，Sokuji 值得一看。**
+- 从纸面上看，它覆盖面很广：适用于任何应用的虚拟麦克风、字幕、据开发者称可双向检测所说语言的功能、多家云端服务商、本地模型、桌面端带笔记的历史记录，以及公开的代码库。开发活跃，2026 年 11 月 19 日至 2026 年 12 月 23 日之间有 13 个版本。
+- 代价是真实的：开发者自己称设备端质量落后于大型托管模型，现行政策称应用中无法关闭使用统计，而 PromptQuorum 没有测试任何内容。请先在不太重要的对话中试用，并在依赖它之前检查两种语言的识别和翻译。
+- [Sokuji 官方网站](https://sokuji.kizuna.ai/zh) — 功能与使用场景，读取于 2026 年 12 月 23 日。
+- [下载页](https://sokuji.kizuna.ai/zh/download) — 平台、安装要求和签名说法，读取于 2026 年 12 月 23 日。
+- [移动应用版本文件](https://sokuji.kizuna.ai/mobile/version.json) — 移动应用的版本和安装途径，读取于 2026 年 12 月 23 日。
+- [本地 AI 页面](https://sokuji.kizuna.ai/zh/local-ai) — 设备端模型以及开发者与云端模型的对比，读取于 2026 年 12 月 23 日。
+- [隐私概要](https://sokuji.kizuna.ai/zh/privacy) — 会议内容的去向，读取于 2026 年 12 月 23 日。
+- [隐私政策](https://sokuji.kizuna.ai/zh/docs/privacy) — 收集的数据和保留期限，2026 年 11 月 21 日更新，读取于 2026 年 12 月 23 日。
+- [服务条款](https://sokuji.kizuna.ai/zh/docs/terms) — 提供方、额度、适用法律和管辖，2026 年 11 月 21 日更新，读取于 2026 年 12 月 23 日。
+- [Commerce Disclosure](https://sokuji.kizuna.ai/zh/docs/commerce) — 运营方、余额条款和系统要求，开发者称依据日本法律提供，日期为 2026 年 10 月 6 日，读取于 2026 年 12 月 23 日。
+- [GitHub 仓库](https://github.com/kizuna-ai-lab/sokuji) — 许可证、创建日期和最近一次提交，读取于 2026 年 12 月 23 日。
+- [README](https://github.com/kizuna-ai-lab/sokuji#readme) — 功能、服务商、模型数量、安装和隐私说明，读取于 2026 年 12 月 23 日。
+- [GitHub 发布页](https://github.com/kizuna-ai-lab/sokuji/releases) — 发布日期、v0.59.0 的安装包以及 v0.51.0 和 v0.59.0 的发布说明，读取于 2026 年 12 月 23 日。
+- [较旧的隐私文件](https://github.com/kizuna-ai-lab/sokuji/blob/main/docs/privacy-policy.html) — 2025 年 6 月 3 日的扩展隐私政策，读取于 2026 年 12 月 23 日。
+- [SignPath Foundation 项目页面](https://signpath.org/projects/sokuji) — 将 Sokuji 列为代码签名项目，读取于 2026 年 12 月 23 日。
+- [Chrome 应用商店页面](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=zh-CN) — 扩展版本、更新日期和评分，读取于 2026 年 12 月 23 日。
+- [App Store 页面](https://apps.apple.com/app/id6829729599) — iOS 应用的说明、要求和版本历史，读取于 2026 年 12 月 23 日。
+- [Microsoft 支持：Teams 实时字幕](https://support.microsoft.com/zh-cn/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260) — 翻译字幕所需的许可，读取于 2026 年 12 月 23 日。
+- [Google 支持：Meet 翻译字幕](https://support.google.com/meet/answer/10964115?hl=zh-CN) — 翻译字幕所需的 Workspace 版本，读取于 2026 年 12 月 23 日。
+- Sokuji 0.59.0은 이중 언어 회의에서 음성을 양방향으로 실시간 번역하는 오픈소스 데스크톱 앱이자 Chrome·Edge 확장 프로그램이며, 개발사의 다운로드 페이지에는 모바일 앱도 나와 있습니다. 클라우드 AI 제공업체와 함께 쓸 수 있고, 개발사 설명에 따르면 음성 인식, 번역, 음성 합성 모델을 사용자 기기에서 직접 실행할 수도 있습니다. 라이선스는 AGPL-3.0입니다. 이 리뷰는 공식 웹사이트, GitHub 저장소와 릴리스, 개인정보 및 이용약관 페이지, App Store 페이지를 바탕으로 하며, 모두 2026년 12
+- Sokuji는 이중 언어 회의를 위한 오픈소스 실시간 음성 번역 앱으로, 클라우드 또는 기기 내 모델을 지원합니다. 개발사의 설명과 미확인 내용을 정리했습니다.
+- Sokuji: 이중 언어 회의를 위한 오픈소스 실시간 음성 번역 앱. 데스크톱 앱, Chrome·Edge 확장 프로그램, 개발사에 따르면 모바일 앱도 제공합니다. 개발사의 설명을 정리했습니다.
+- **Sokuji는 이중 언어 회의에서 음성을 양방향으로 실시간 번역하는 오픈소스 앱으로, 클라우드 AI 제공업체 또는 개발사 설명에 따르면 기기 내 모델을 사용합니다.** 데스크톱과 Chrome·Edge에서 실행됩니다. 개발사에 따르면 무료입니다. PromptQuorum은 이 앱을 테스트하지 않았습니다.
+- Sokuji는 무엇이며 누구를 위한 앱인가요?
+- Sokuji는 회의용 실시간 음성 번역 앱으로, Kizuna AI Lab이 GitHub에서 공개적으로 개발합니다. 언어 장벽을 넘어 대화하면서 이미 쓰는 앱 안에서 번역 음성이나 자막을 쓰고 싶은 사람에게 맞습니다.
+- 라이선스는 AGPL-3.0이며, 개발사에 따르면 앱은 무료이고 기기 내 모델에는 계정이나 API 키가 필요하지 않습니다.
+- 개발사에 따르면 양방향 모드는 선택한 두 언어 중 어느 쪽이 말해지는지 감지해 번역 음성 또는 실시간 자막으로 양방향 번역합니다.
+- OpenAI, Google Gemini, Soniox, Palabra.ai, Doubao AST 2.0 같은 클라우드 제공업체 또는 기기 내 모델과 함께 작동하며, 클라우드 사용 요금은 제공업체가 청구하거나 선불 Kizuna AI 잔액에서 차감됩니다.
+- 데스크톱 앱은 Windows, macOS, Linux에서 가상 마이크로 작동하고, Chrome·Edge 확장 프로그램은 지원되는 회의 사이트에서 작동하며, 개발사의 다운로드 페이지에는 iOS와 Android 앱도 나와 있습니다.
+- 버전 0.59.0은 2026년 12월 23일에 릴리스되었고, 메인 브랜치의 마지막 커밋은 2026년 12월 23일입니다.
+- 나와 회의 앱 사이에 통역사가 한 명 있다고 생각하면 됩니다. Sokuji가 듣고 번역한 뒤 결과를 가상 마이크로 말하거나 자막으로 보여 줍니다. 음성 인식, 번역, 음성 합성을 클라우드 제공업체에 맡길지 내 컴퓨터의 모델로 돌릴지는 사용자가 고릅니다.
+- GitHub 릴리스 페이지에서 데스크톱 앱(Windows는 설치용 EXE, macOS는 PKG, Linux는 DEB 또는 AppImage)을 설치하거나, 스토어에서 Chrome 또는 Edge 확장 프로그램을 추가하거나, 개발사 다운로드 페이지에 따라 iOS·Android 앱을 사용합니다.
+- 제공업체를 고릅니다. 자신의 API 키, 선불 Kizuna AI 계정, 또는 개발사에 따르면 계정과 키가 필요 없는 기기 내 모델입니다.
+- 개발사에 따르면 회의 내용은 기기에서 선택한 제공업체로 직접 전송되고, 기기 내 모델만 쓰면 컴퓨터 안에 머뭅니다. 개인정보 페이지는 Microsoft의 온라인 엔진 등 예외를 밝힙니다.
+- 사용 통계와 오류 보고서는 PostHog로 전송되며, 2026년 11월 21일자 개인정보 처리방침은 앱에 이를 끌 수 있는 스위치가 없다고 밝힙니다.
+- 개인정보 페이지는 기기 내 모델을 쓰면 모델 다운로드 후 회의 내용이 컴퓨터 밖으로 나가지 않는다고 밝힙니다. PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로 개발사의 설명으로만 전달할 수 있습니다.
+- **Sokuji는 Kizuna AI Lab의 실시간 음성 번역 앱으로, Windows·macOS·Linux용 데스크톱 앱과 Chrome·Edge용 브라우저 확장 프로그램으로 AGPL-3.0 라이선스에 따라 배포됩니다.**
+- 개발은 [github.com/kizuna-ai-lab/sokuji](https://github.com/kizuna-ai-lab/sokuji)에서 공개적으로 이루어집니다. 저장소는 2025년 4월에 만들어졌고, GitHub에는 2026년 11월 19일부터 2026년 12월 23일 사이에 13개의 릴리스가 나와 있으며 최신은 2026년 12월 23일의 버전 0.59.0이고 메인 브랜치의 마지막 커밋도 2026년 12월 23일입니다. 개발이 활발하므로 방치된 프로젝트 경고는 해당하지 않습니다. 2026년 11월 21일에 갱신된 이용약관은
+- 개발사에 따르면 Sokuji는 나와 회의 앱 사이에서 마이크처럼 작동합니다. 내 음성을 인식해 번역한 뒤 상대 언어로 말하거나 자막으로 보여 주고, 상대가 하는 말도 자막이나 음성 읽기로 돌려줍니다. 양방향 모드는 선택한 두 언어 중 어느 쪽이 말해지는지 감지해 양방향으로 번역합니다. README와 개발사 문서는 이를 위한 수단으로 OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, Qwen LiveTranslate, OpenAI 호환 엔드포인트, Kizuna AI 계정, 기기 
+- **Sokuji는 GitHub 릴리스 페이지의 패키지로 데스크톱 앱을 설치하거나 스토어에서 Chrome 또는 Edge 확장 프로그램을 추가해 사용합니다. 개발사의 다운로드 페이지에는 이 둘과 함께 모바일 앱도 나와 있습니다.**
+- 릴리스 v0.59.0에는 Windows용 설치 EXE, Apple Silicon과 Intel용 macOS PKG 설치 프로그램, x64와 arm64용 Linux DEB 패키지와 AppImage, ZIP 형식의 확장 프로그램이 올라 있습니다. 다운로드 페이지는 Windows 설치 프로그램이 SignPath Foundation을 통해 코드 서명되고 macOS 앱은 서명과 공증을 마쳤다고 밝힙니다. Chrome 웹 스토어 페이지에는 2026년 12월 16일에 갱신된 버전 0.58.0이 표시됩니다.
+- [Chrome](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=ko)
+- [iOS](https://apps.apple.com/kr/app/id6829729599)
+- [Android](https://sokuji.kizuna.ai/ko/download)
+- APK 1.7.1 또는 Google Play 비공개 테스트
+- [GitHub 릴리스 페이지](https://github.com/kizuna-ai-lab/sokuji/releases/latest) 또는 개발사의 [다운로드 페이지](https://sokuji.kizuna.ai/ko/download)에서 받을 수 있습니다. PromptQuorum은 설치 프로그램이나 앱을 실행하지 않았으며 서명이나 공증 여부도 확인하지 않았습니다. 이 내용은 개발사의 설명입니다.
+- **Sokuji 데스크톱 앱에는 Windows, macOS, Linux 중 하나가 필요하고 확장 프로그램에는 Chromium 116 이상이 필요합니다. PromptQuorum은 개발사 페이지에서 메모리나 GPU 최소 사양을 찾지 못했습니다.**
+- 개발사의 [Commerce Disclosure](https://sokuji.kizuna.ai/ko/docs/commerce) 페이지는 데스크톱 앱 대상으로 Windows 10 이상, macOS 13 이상, Linux(Ubuntu 20.04 이상 권장)를 들고 안정적인 브로드밴드 연결과 마이크도 함께 적었습니다. 로컬 AI 페이지는 기기 내 모델이 다운로드 후 네트워크 없이 작동한다고 밝힙니다. 다운로드 페이지에 따르면 가상 마이크에는 Windows에서 VB-CABLE이 필요하며 따로 설치해야 하고, macOS에서는 오디오 드라이버가
+- Windows 10+, macOS 13+, Ubuntu 20.04+ (권장)
+- Chrome·Edge, Chromium 116 이상
+- iOS 16.4 이상 (App Store 페이지)
+- 번역에는 제공업체가 필요합니다. 기기 내 모델, 자신의 API 키, 또는 Kizuna AI 계정 중 하나입니다. 개발사에 따르면 설치에는 셋 다 필요하지 않으며, 자신의 키나 기기 내 모델로 쓸 때는 계정도 필요 없습니다.
+- **Sokuji는 회의에서의 실시간 음성 번역을 위해 만들어졌으며, 가상 마이크, 자막, 제공업체 선택이 이를 보완합니다.** 아래 내용은 모두 공식 웹사이트, README, 릴리스 노트, App Store 페이지에 있는 개발사의 설명입니다.
+- 양방향 번역: 두 언어를 정하면 Sokuji가 어느 쪽이 말해지는지 감지해 양방향으로 번역합니다. README는 이 모드를 Soniox와 연결해 60개 이상의 언어를 들지만, 웹사이트는 번역 35개 이상 언어를, README는 인식 99개 이상, 번역 55개 이상, 음성 합성 53개 언어를 적어 출처에 따라 수치가 다릅니다.
+- 내 목소리 번역: Zoom, Google Meet, Microsoft Teams, Discord 등 마이크를 고를 수 있는 앱에서 상대가 가상 마이크를 통해 번역을 듣습니다.
+- 상대가 하는 말 번역: 확장 프로그램은 회의 탭의 오디오를, 데스크톱 앱은 시스템 오디오를 실시간 자막 또는 음성 읽기로 번역합니다.
+- 대면 대화와 자막 모드: 웹사이트에 따르면 컴퓨터 한 대를 두고 마주한 두 사람이 이어폰을 한쪽씩 끼고 자기 언어의 번역만 듣거나, 같은 화면의 자막을 함께 읽을 수 있습니다. 자막 모드는 상대가 볼 수 있도록 공유할 수도 있습니다.
+- 기록과 노트(데스크톱): 릴리스 노트에 따르면 각 세션은 전사, 번역, 녹음과 함께 컴퓨터에 저장되고 검색과 내보내기가 가능합니다. 주제, 결정, 할 일이 담긴 노트는 자신의 OpenAI 키 또는 잔액을 쓰는 Kizuna AI로 만들 수 있고, 다른 곳에서 녹음한 오디오는 Soniox를 통해 가져올 수 있습니다.
+- 버전 0.59.0: 릴리스 노트에 따르면 내가 하는 말과 상대가 하는 말의 번역을 각각 켜고 끄는 스위치와, 번역된 각 문장을 "Send" 또는 "Skip"을 고를 때까지 붙잡아 두는 선택 기능 "Review before speaking"이 추가되었습니다. 후자는 기본값이 꺼짐입니다.
+- 기기 내 모델: README에 따르면 음성 인식 44개, 번역 75개, 음성 합성 137개 모델이 있으며, Whisper 계열 인식, Opus-MT 언어쌍, Qwen과 TranslateGemma 같은 다국어 언어 모델, Piper와 Coqui 같은 엔진을 포함합니다. WASM과 WebGPU로 실행됩니다.
+- 클라우드 제공업체: README 표는 OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, OpenAI 호환 엔드포인트(데스크톱만), Kizuna AI 계정을 들고 웹사이트는 10곳 이상이라고 합니다. 개인정보 처리방침과 릴리스 노트는 Qwen LiveTranslate와 Gemini Transcribe도 언급합니다. README는 Palabra.ai, Doubao AST 2.0, Soniox에서 음성 복제가 가능하다고 적었습니다.
+- 오디오 도구: AI 노이즈 억제, 에코 억제, 내 목소리를 들을 수 있는 패스스루.
+- 인터페이스: 30개 표시 언어, 설정용 간단 모드, 파형 표시가 있는 고급 모드. 한국어로는 개발사의 [한국어 사이트](https://sokuji.kizuna.ai/ko), Chrome 웹 스토어의 한국어 표시, 한국어를 지원하는 App Store 페이지를 읽을 수 있었으며, 한국어 README는 찾지 못했습니다.
+- 모바일: App Store 페이지에 따르면 iOS 앱은 실시간 자막을 표시하고, 대면 대화 모드가 있으며, 다른 앱 위에 자막을 겹쳐 보여 줄 수 있고, 세션 요금은 계정 잔액에서 차감됩니다. PromptQuorum은 설치하지 않았습니다.
+- 회의를 번역하면 다른 사람들의 음성이 선택한 제공업체로 전송되고, 음성 복제는 한 사람의 목소리를 처리합니다. 미리 참석자에게 알리고, 소속 조직과 회의 플랫폼의 규칙을 확인하며, 누군가의 목소리를 복제하기 전에 동의를 받으십시오. 이는 일반적인 정보이며 법률 자문이 아닙니다.
+- **개발사에 따르면 회의 내용은 기기에서 선택한 AI 제공업체로 직접 전송되며 Kizuna AI를 거치지 않고, 기기 내 모델만 쓰면 컴퓨터 안에 머뭅니다. PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로 이를 확인할 수 없습니다.**
+- 2026년 11월 21일에 갱신된 개인정보 처리방침은 예외를 밝힙니다. Kizuna AI 계정을 쓰면 음성 복제를 위해 녹음한 음성 샘플은 개발사 서버를 거쳐 Soniox로 전송된 뒤 폐기되고, Kizuna AI가 회의 노트를 작성하는 세션의 전사 텍스트는 서버를 거쳐 OpenAI로 전송되며 저장되지 않으며, Kizuna AI가 기록에서 전사하는 녹음은 서버를 거쳐 Soniox로 전송되고 저장되지 않지만 요금 청구를 위한 작업 기록은 남습니다. 계정이 없으면 자신의 키나 기기 내 모델을 씁니다. 처리방침에 따르면 모바일 앱은 Kiz
+- 로컬 추론의 "온라인" 엔진인 음성용 Edge TTS와 Bing Translator는 내 컴퓨터에서 실행되지 않습니다. 개발사에 따르면 사용할 수 있는 기기 내 모델이 없거나 사용자가 고를 때 자동으로 쓰이며, 이때 말하거나 번역할 텍스트가 Microsoft로 전송됩니다. 회의 내용이 담기지 않는 그 밖의 연결은 모델 다운로드, 업데이트 확인, 사용 중인 Soniox 또는 Qwen 서비스에 대한 지연 시간 측정, 사용 통계와 오류 보고서입니다. 처리방침은 Soniox 리전으로 미국, 유럽연합, 일본, 인도를 들고, Qwen에 베이징
+- 개발사에 따르면 사용 통계와 오류 보고서는 미국의 PostHog로 전송되고 로그인 후에는 계정 ID, 이메일 주소, 이름과 연결됩니다. 처리방침은 현재 앱에 이를 끌 수 있는 스위치가 없다고 밝힙니다. Kizuna AI 계정은 이메일 주소, 로그인 기록, 잔액과 사용 내역, Stripe에서 받은 결제 데이터를 보관합니다. 개발사는 데이터를 판매하거나 대여하지 않으며 모델 학습에도 쓰지 않는다고 밝힙니다.
+- 앱의 소스 코드는 GitHub에 공개되어 있어 데이터 흐름을 검토할 수 있습니다. 개발사의 계정 서버는 오픈소스가 아닙니다.
+- **Sokuji가 맞지 않는 상황이 있으며, 몇몇 설명은 확인되지 않았습니다.**
+- 적합하지 않음: 오역이 중대한 결과를 낳는 상황. 개발사 페이지 스스로 정확도와 지연 시간에서는 대형 호스팅 모델이 아직 기기 내 모델보다 앞서며 중요한 대화에서는 그쪽을 쓰고 싶을 것이라고 적었고, 이용약관은 번역에 오류가 있을 수 있으며 중요한 의사소통, 법률 문서, 의료 정보, 안전과 관련된 용도의 유일한 근거로 삼아서는 안 된다고 밝힙니다.
+- 적합하지 않음: 사용 통계를 꺼야 하는 사람. 2026년 11월 21일자 개인정보 처리방침은 현재 앱에 이를 끄는 설정이 없다고 밝힙니다.
+- 미확인: 일반적인 노트북에서의 인식 정확도, 번역 품질, 지연 시간, 기기 내 모델의 속도. PromptQuorum은 앱을 실행하지 않았습니다.
+- 미확인: 기기 내 모델을 쓰면 Microsoft 온라인 엔진, 모델 다운로드, 업데이트 확인, 사용 통계를 빼고는 아무것도 기기를 떠나지 않는다는 설명. PromptQuorum은 네트워크 트래픽을 조사하지 않았습니다.
+- 미확인: Windows 설치 프로그램이 코드 서명되고 macOS 앱이 공증되었는지 여부. 이는 개발사의 설명이며, 읽은 SignPath Foundation 프로젝트 페이지는 Sokuji를 프로젝트로 나열하지만 특정 설치 프로그램에 대해서는 말하지 않습니다.
+- 불명확: 저장소에는 2025년 6월 3일자 확장 프로그램 개인정보 파일이 남아 있어 분석이 옵트인이며 앱에 스위치가 있다고 적혀 있지만, 현재 처리방침은 스위치가 없다고 밝힙니다. PromptQuorum은 현재 처리방침을 기준으로 삼습니다.
+- 미확인: 모바일 앱. 개발사 다운로드 페이지와 App Store에는 나와 있지만 README의 지원 플랫폼 목록에는 데스크톱과 브라우저만 있으며, PromptQuorum은 모바일 앱을 설치하지 않았습니다.
+- 미확인: Kizuna AI Lab이라는 이름 외의 회사 정보(Commerce Disclosure 페이지에 따르면 주소는 요청 시 공개, 등록번호는 찾지 못함)와 독립적인 검증. 2026년 12월 23일에 읽은 Chrome 웹 스토어 페이지, SourceForge 미러 페이지, Substack 게시물에는 실제 사용 테스트가 없고, Chrome 페이지는 평점 8건에 별 4.6개를 표시합니다.
+- **Sokuji는 음성을 전사하거나 자막으로 만드는 도구와 겹치지만 회의에서의 실시간 번역을 위해 만들어졌습니다. PromptQuorum은 이 도구들과 직접 비교해 보지 않았습니다.** 아래 도구는 디렉터리에 있으며 각 도구의 리뷰를 바탕으로 설명합니다.
+- 회의 플랫폼도 자체 번역 기능을 제공합니다. [Microsoft 지원 페이지](https://support.microsoft.com/ko-kr/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260)에 따르면 Teams 회의의 실시간 번역 자막은 Teams Premium과 Microsoft Copilot에 포함되고, [Google 지원 페이지](https://support.google.com/meet/answer/1096411
+- AGPL-3.0, 데스크톱·브라우저·모바일, 양방향 실시간 번역
+- 개발사에 따르면 기기 내 모델을 내려받은 뒤에는 작동합니다. 음성 인식, 번역, 음성 합성이 네트워크 없이 컴퓨터에서 실행됩니다. 개인정보 페이지에 따르면 "온라인" 엔진인 Edge TTS와 Bing Translator는 네트워크가 필요하고 Microsoft로 텍스트를 보내며, 앱은 업데이트와 통계를 위한 연결도 계속 만듭니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- 개발사에 따르면 앱은 무료이며 AGPL-3.0 오픈소스이고 기기 내 모델은 비용이 들지 않습니다. 자신의 키를 쓰면 클라우드 제공업체가 직접 요금을 청구합니다. Kizuna AI 계정은 미국 달러 선불 잔액을 쓰며, Commerce Disclosure 페이지는 5~100달러 충전, 유효기간 1년, 사용하지 않은 잔액의 14일 이내 환불을 들고, 약관은 유효기간 7일의 체험 크레딧을 언급합니다. PromptQuorum은 계정을 만들지 않았습니다.
+- 데스크톱 앱은 자신을 마이크로 등록하므로 마이크를 고를 수 있는 앱이면 어디서든 쓸 수 있습니다. 다운로드 페이지에 따르면 확장 프로그램은 Zoom, Google Meet, Microsoft Teams, Slack, Discord, Jitsi Meet, Whereby, Gather Town, Yandex Telemost용으로 만들어졌습니다.
+- Sokuji는 내 회의를 Kizuna AI로 보내나요?
+- 개발사에 따르면 보내지 않습니다. 회의 내용은 선택한 제공업체로 직접 전송됩니다. 밝혀진 예외는 Kizuna AI 계정으로 쓸 때의 복제용 음성 샘플, 회의 노트용 전사 텍스트, 기록에서 전사하는 녹음이며, 개발사 서버를 거치지만 저장되지 않습니다. PromptQuorum은 네트워크 트래픽을 조사하지 않았습니다.
+- 2026년 11월 21일자 개인정보 처리방침은 현재 앱에 이를 끄는 스위치가 없다고 밝힙니다. 저장소의 오래된 개인정보 파일에는 옵트아웃이 적혀 있으므로, 어느 쪽 설명이든 믿기 전에 앱의 설정을 확인하십시오.
+- GitHub에는 2026년 11월 19일부터 2026년 12월 23일 사이에 버전 0.51.0부터 0.59.0까지 13개의 릴리스가 있으며, 0.59.0은 2026년 12월 23일에 나왔습니다. 메인 브랜치의 마지막 커밋도 2026년 12월 23일입니다.
+- 개발사의 "Commerce Disclosure" 페이지에 따르면 데스크톱 앱에는 Windows 10 이상, macOS 13 이상, 또는 Linux(Ubuntu 20.04 이상 권장)가 필요합니다. Chrome·Edge 확장 프로그램에는 Chromium 116 이상이 필요하고, App Store 페이지에 따르면 iOS 앱에는 iOS 16.4 이상이 필요합니다. PromptQuorum은 메모리나 GPU 최소 사양을 찾지 못했고 메모리 사용량과 속도도 측정하지 않았습니다.
+- Sokuji에 계정이나 API 키가 필요한가요?
+- 개발사에 따르면 자신의 API 키나 기기 내 모델로 쓸 때는 계정이 필요 없고, 설치만 하는 데는 둘 다 필요하지 않습니다. 번역하려면 세 가지 중 하나가 필요합니다. 기기 내 모델, 클라우드 제공업체의 자신의 API 키, 선불 Kizuna AI 계정입니다.
+- Sokuji는 어떤 번역 제공업체를 지원하나요?
+- README와 개발사 문서는 OpenAI, Google Gemini, Palabra.ai, Doubao AST 2.0, Soniox, Qwen LiveTranslate, OpenAI 호환 엔드포인트(데스크톱만), Kizuna AI 계정, 기기 내 로컬 추론을 듭니다. 음성 복제는 Palabra.ai, Doubao AST 2.0, Soniox에 대해 나와 있습니다. 개발사에 따르면 이때 회의 내용은 사용자가 고른 제공업체로 갑니다.
+- 개발사에 따르면 두 언어를 정하면 Sokuji가 어느 쪽이 말해지는지 감지해 번역 음성 또는 실시간 자막으로 양방향 번역합니다. README는 이 모드를 Soniox와 연결해 60개 이상의 언어를 듭니다. PromptQuorum은 언어 감지도 번역 품질도 테스트하지 않았습니다.
+- Sokuji에 추가 오디오 소프트웨어가 필요한가요?
+- 다운로드 페이지에 따르면 가상 마이크에는 Windows에서 VB-CABLE이 필요하며 따로 설치해야 하고, macOS에서는 오디오 드라이버가 설치 프로그램에 들어 있으며, Linux에서는 앱이 PulseAudio 또는 PipeWire로 가상 마이크를 만들고 pulseaudio-utils가 필요합니다. 확장 프로그램은 지원되는 회의 사이트에서만 작동하므로 다른 앱에는 데스크톱 앱이 필요합니다.
+- 기기 내 모델은 클라우드 모델과 비교해 어떤가요?
+- PromptQuorum은 측정하지 않았습니다. 개발사의 로컬 AI 페이지 스스로 정확도와 지연 시간에서는 대형 호스팅 모델이 아직 기기 내 모델보다 앞서며 중요한 대화에서는 그쪽을 쓰고 싶을 것이라고 적었습니다. 기기 내 모델은 한 번 내려받으며 README에 따르면 고가 GPU가 필요하지 않습니다.
+- Sokuji의 GitHub 저장소는 어디에 있고 어디서 내려받나요?
+- 저장소에 따르면 코드는 github.com/kizuna-ai-lab/sokuji에서 AGPL-3.0으로 공개되어 있습니다. 개발사 다운로드 페이지와 GitHub 릴리스 페이지에 데스크톱 설치 프로그램이 있고, 확장 프로그램은 Chrome 웹 스토어와 Edge 부가 기능에 있으며, 다운로드 페이지에는 모바일 앱도 나와 있습니다. PromptQuorum은 어느 것도 실행하지 않았습니다.
+- 개발사의 다운로드 페이지와 버전 파일에 따르면 있습니다. App Store의 iOS 앱과 APK 또는 Google Play 비공개 테스트로 제공되는 Android 앱이며, 둘 다 2026년 12월 23일 기준 버전 1.7.1입니다. README의 지원 플랫폼 목록에는 데스크톱과 브라우저만 있으며, PromptQuorum은 모바일 앱을 설치하지 않았습니다.
+- README는 이름을 即時로 적고 Sokuji를 언어를 넘어선 실시간 소통을 위한 개발사의 대표 도구라고 소개합니다. 개발사 이름인 Kizuna는 일본어로 "유대"라는 뜻이라고 README가 설명합니다. PromptQuorum은 읽은 페이지에서 다른 정의를 찾지 못했습니다.
+- **이중 언어 회의를 하면서 데스크톱 앱이나 브라우저 확장 프로그램으로 양방향 실시간 번역을 쓰고 싶고, 클라우드 제공업체와 개발사 설명에 따른 기기 내 모델 중에서 고르고 싶다면 Sokuji는 살펴볼 만합니다.**
+- 문서상으로는 많은 것을 다룹니다. 어떤 앱에서든 쓰는 가상 마이크, 자막, 개발사에 따르면 말해지는 언어를 양방향으로 감지하는 기능, 여러 클라우드 제공업체, 로컬 모델, 데스크톱의 노트가 있는 기록, 공개된 코드베이스입니다. 개발은 활발해서 2026년 11월 19일부터 2026년 12월 23일 사이에 13개의 릴리스가 있었습니다.
+- 대가는 분명합니다. 개발사 스스로 기기 내 품질이 대형 호스팅 모델에 못 미친다고 밝히고, 현재 처리방침은 사용 통계를 앱에서 끌 수 없다고 밝히며, PromptQuorum은 아무것도 테스트하지 않았습니다. 부담이 적은 대화에서 먼저 써 보고, 의존하기 전에 두 언어의 인식과 번역을 확인하십시오.
+- [Sokuji 웹사이트](https://sokuji.kizuna.ai/ko) — 기능과 사용 시나리오, 2026년 12월 23일에 읽음.
+- [다운로드 페이지](https://sokuji.kizuna.ai/ko/download) — 플랫폼, 설치 요구 사항, 서명 관련 설명, 2026년 12월 23일에 읽음.
+- [모바일 앱 버전 파일](https://sokuji.kizuna.ai/mobile/version.json) — 모바일 앱의 버전과 설치 경로, 2026년 12월 23일에 읽음.
+- [로컬 AI 페이지](https://sokuji.kizuna.ai/ko/local-ai) — 기기 내 모델과 개발사의 클라우드 모델 비교, 2026년 12월 23일에 읽음.
+- [개인정보 요약](https://sokuji.kizuna.ai/ko/privacy) — 회의 내용이 가는 곳, 2026년 12월 23일에 읽음.
+- [개인정보 처리방침](https://sokuji.kizuna.ai/ko/docs/privacy) — 수집 데이터와 보관 기간, 2026년 11월 21일 갱신, 2026년 12월 23일에 읽음.
+- [이용약관](https://sokuji.kizuna.ai/ko/docs/terms) — 제공자, 크레딧, 준거법과 관할, 2026년 11월 21일 갱신, 2026년 12월 23일에 읽음.
+- [Commerce Disclosure](https://sokuji.kizuna.ai/ko/docs/commerce) — 운영자, 잔액 조건, 시스템 요구 사항. 개발사가 일본 법에 따른 표기라고 설명하며 2026년 10월 6일자로 표시, 2026년 12월 23일에 읽음.
+- [GitHub 저장소](https://github.com/kizuna-ai-lab/sokuji) — 라이선스, 생성일, 마지막 커밋, 2026년 12월 23일에 읽음.
+- [README](https://github.com/kizuna-ai-lab/sokuji#readme) — 기능, 제공업체, 모델 수, 설치, 개인정보 관련 설명, 2026년 12월 23일에 읽음.
+- [GitHub 릴리스](https://github.com/kizuna-ai-lab/sokuji/releases) — 릴리스 날짜, v0.59.0 패키지, v0.51.0과 v0.59.0 릴리스 노트, 2026년 12월 23일에 읽음.
+- [오래된 개인정보 파일](https://github.com/kizuna-ai-lab/sokuji/blob/main/docs/privacy-policy.html) — 2025년 6월 3일자 확장 프로그램 개인정보 처리방침, 2026년 12월 23일에 읽음.
+- [SignPath Foundation 프로젝트 페이지](https://signpath.org/projects/sokuji) — Sokuji를 코드 서명 대상 프로젝트로 나열, 2026년 12월 23일에 읽음.
+- [Chrome 웹 스토어 페이지](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=ko) — 확장 프로그램 버전, 갱신일, 평점, 2026년 12월 23일에 읽음.
+- [App Store 페이지](https://apps.apple.com/kr/app/id6829729599) — iOS 앱 설명, 요구 사항, 버전 기록, 2026년 12월 23일에 읽음.
+- [Microsoft 지원: Teams 실시간 자막](https://support.microsoft.com/ko-kr/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260) — 번역 자막에 필요한 라이선스, 2026년 12월 23일에 읽음.
+- [Google 지원: Meet 번역 자막](https://support.google.com/meet/answer/10964115?hl=ko) — 번역 자막에 대응하는 Workspace 에디션, 2026년 12월 23일에 읽음.
+- إصدار Sokuji 0.59.0 تطبيق مفتوح المصدر لسطح المكتب مع إضافة لمتصفحي Chrome وEdge، يترجم الكلام فوريًا في الاتجاهين في الاجتماعات ثنائية اللغة، وتذكر صفحة التنزيل لدى المطوّر تطبيقًا للهاتف أيضًا. يعمل مع مزوّدي ذكاء اصطناعي سحابيين، وبحسب المطوّر يمكنه أيضًا تشغيل نماذج التعرّف على الكلام والترجمة و
+- Sokuji تطبيق مفتوح المصدر للترجمة الصوتية الفورية في الاجتماعات ثنائية اللغة، بمزوّدين سحابيين أو نماذج على الجهاز. ما يقوله المطوّر وما بقي مفتوحًا.
+- Sokuji: تطبيق مفتوح المصدر للترجمة الصوتية الفورية في الاجتماعات ثنائية اللغة، لسطح المكتب وإضافة لمتصفحي Chrome وEdge، وبحسب المطوّر للهاتف أيضًا. ما يقوله المطوّر.
+- **Sokuji تطبيق مفتوح المصدر يترجم الكلام فوريًا في الاتجاهين في الاجتماعات ثنائية اللغة، بمزوّدي ذكاء اصطناعي سحابيين أو، بحسب المطوّر، بنماذج على الجهاز.** يعمل على سطح المكتب وفي Chrome وEdge. وبحسب المطوّر هو مجاني. لم تختبره PromptQuorum.
+- Sokuji تطبيق للترجمة الصوتية الفورية في الاجتماعات، تطوّره Kizuna AI Lab علنًا على GitHub. يناسب من يتحدثون عبر حاجز لغوي ويريدون صوتًا مترجمًا أو ترجمة نصية مرئية داخل التطبيقات التي يستخدمونها أصلًا.
+- الترخيص AGPL-3.0؛ وبحسب المطوّر التطبيق مجاني ولا تحتاج النماذج على الجهاز إلى حساب أو مفتاح API.
+- بحسب المطوّر، يكتشف الوضع ثنائي الاتجاه أيّ لغتين من اللغتين المختارتين يجري التحدث بها ويترجم في الاتجاهين، صوتًا مترجمًا أو ترجمة نصية مباشرة.
+- يعمل مع مزوّدين سحابيين مثل OpenAI وGoogle Gemini وSoniox وPalabra.ai وDoubao AST 2.0 أو مع نماذج على الجهاز؛ ويُحاسَب الاستخدام السحابي من المزوّد أو من رصيد Kizuna AI المدفوع مسبقًا.
+- يعمل تطبيق سطح المكتب كميكروفون افتراضي على Windows وmacOS وLinux؛ وتعمل إضافة Chrome وEdge على مواقع الاجتماعات المدعومة؛ وتذكر صفحة التنزيل لدى المطوّر تطبيقين لنظامي iOS وAndroid أيضًا.
+- صدر الإصدار 0.59.0 في 23 ديسمبر 2026، وآخر إيداع (commit) على الفرع الرئيسي في 23 ديسمبر 2026.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- تخيّل مترجمًا فوريًا بينك وبين تطبيق الاجتماعات: يستمع Sokuji ويترجم ثم ينطق الناتج عبر ميكروفون افتراضي أو يعرضه ترجمةً نصية. وأنت تختار هل يأتي التعرّف على الكلام والترجمة وتوليد الصوت من مزوّد سحابي أم من نماذج على حاسوبك.
+- ثبّت تطبيق سطح المكتب من صفحة إصدارات GitHub (مثبّت EXE لنظام Windows، وPKG لنظام macOS، وDEB أو AppImage لنظام Linux)، أو أضف إضافة Chrome أو Edge من المتجر، أو استخدم تطبيق iOS أو Android بحسب صفحة التنزيل لدى المطوّر.
+- اختر مزوّدًا: مفتاح API الخاص بك، أو حسابًا مدفوعًا مسبقًا لدى Kizuna AI، أو نماذج على الجهاز لا تحتاج بحسب المطوّر إلى حساب أو مفتاح.
+- بحسب المطوّر، ينتقل محتوى الاجتماعات مباشرة من جهازك إلى المزوّد الذي اخترته، وإذا استخدمت نماذج على الجهاز فقط فإنه يبقى على حاسوبك؛ وتذكر صفحة الخصوصية استثناءات، منها محركات Microsoft عبر الإنترنت.
+- تُرسَل إحصاءات الاستخدام وتقارير الأخطاء إلى PostHog، وتقول سياسة الخصوصية بتاريخ 21 نوفمبر 2026 إن التطبيقات لا تملك مفتاحًا لإيقافها.
+- لم تختبر PromptQuorum التطبيق، لذلك لم يجرِ التحقق من دقة التعرّف وجودة الترجمة وزمن الاستجابة وسرعة النماذج على الجهاز.
+- تقول صفحة الخصوصية إن محتوى الاجتماعات لا يغادر حاسوبك أبدًا عند استخدام نماذج على الجهاز بعد تنزيلها. لم تفحص PromptQuorum حركة الشبكة، لذلك لا تستطيع سوى نقل هذا بوصفه قولًا للمطوّر.
+- **Sokuji تطبيق للترجمة الصوتية الفورية من Kizuna AI Lab، يُوزَّع تطبيقًا لسطح المكتب على Windows وmacOS وLinux وإضافةً لمتصفحي Chrome وEdge، بترخيص AGPL-3.0.**
+- يجري تطويره علنًا على [github.com/kizuna-ai-lab/sokuji](https://github.com/kizuna-ai-lab/sokuji). أُنشئ المستودع في أبريل 2025؛ ويسرد GitHub ثلاثة عشر إصدارًا بين 19 نوفمبر 2026 و23 ديسمبر 2026، أحدثها الإصدار 0.59.0 في 23 ديسمبر 2026، وآخر إيداع على الفرع الرئيسي في 23 ديسمبر 2026؛ فالتطوير نشط ولا
+- بحسب المطوّر، يقف Sokuji كميكروفون بينك وبين تطبيق الاجتماعات: يُتعرَّف على كلامك ويُترجَم ويُنطَق بلغة أخرى أو يُعرض ترجمةً نصية، وما يقوله الطرف الآخر يعود إليك ترجمةً نصية أو مقروءًا بصوت عالٍ. ويكتشف وضع ثنائي الاتجاه أيّ لغتين من اللغتين المختارتين يجري التحدث بها ويترجم في الاتجاهين. وتذكر REA
+- **يمكنك تثبيت Sokuji تطبيقًا لسطح المكتب من حزم صفحة إصدارات GitHub، أو إضافة إضافة Chrome أو Edge من المتجر؛ وتذكر صفحة التنزيل لدى المطوّر الطريقتين وتذكر أيضًا تطبيقات الهاتف.**
+- يسرد الإصدار v0.59.0 مثبّت EXE لنظام Windows، ومثبّتات PKG لنظام macOS على Apple Silicon وIntel، وحزم DEB وAppImage لنظام Linux على x64 وarm64، والإضافة بصيغة ZIP. وتقول صفحة التنزيل إن مثبّت Windows موقَّع رقميًا عبر SignPath Foundation وإن تطبيق macOS موقَّع وموثَّق. وتعرض صفحة متجر Chrome الإلكتر
+- مثبّت EXE (VB-CABLE منفصل)
+- [Chrome](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=ar)
+- إضافة من متجر Chrome الإلكتروني
+- [iOS](https://apps.apple.com/sa/app/id6829729599)
+- App Store؛ الإصدار 1.7.1 بحسب ملف الإصدار
+- [Android](https://sokuji.kizuna.ai/ar/download)
+- APK 1.7.1 أو اختبار مغلق على Google Play
+- نزّل من [صفحة إصدارات GitHub](https://github.com/kizuna-ai-lab/sokuji/releases/latest) أو من [صفحة التنزيل](https://sokuji.kizuna.ai/ar/download) لدى المطوّر. لم تشغّل PromptQuorum أي مثبّت ولا أي تطبيق ولم تتحقق من كونها موقَّعة أو موثَّقة؛ هذه الأقوال من المطوّر.
+- **يحتاج تطبيق سطح المكتب في Sokuji إلى Windows أو macOS أو Linux، وتحتاج الإضافة إلى Chromium 116 أو أحدث؛ ولم تجد PromptQuorum في صفحات المطوّر حدًّا أدنى للذاكرة أو لوحدة معالجة الرسومات.**
+- تذكر صفحة [Commerce Disclosure](https://sokuji.kizuna.ai/ar/docs/commerce) لدى المطوّر لتطبيق سطح المكتب نظام Windows 10 أو أحدث وmacOS 13 أو أحدث وLinux (يُنصح بـ Ubuntu 20.04 أو أحدث)، وتضيف اتصال نطاق عريض مستقرًّا وميكروفونًا؛ وتقول صفحته عن الذكاء الاصطناعي المحلي إن النماذج على الجهاز تعمل بلا
+- Windows 10+، macOS 13+، Ubuntu 20.04+ (موصى به)
+- iOS 16.4 أو أحدث (صفحة App Store)
+- VB-CABLE، يُثبَّت منفصلًا
+- PulseAudio أو PipeWire، pulseaudio-utils
+- تنزيل مرة واحدة؛ بلا GPU باهظة (README)
+- تحتاج الترجمة إلى مزوّد: نماذج على الجهاز أو مفتاح API الخاص بك أو حساب Kizuna AI. وبحسب المطوّر لا يلزم أيٌّ منها للتثبيت، ولا يلزم حساب عند الاستخدام بمفتاحك أو بنماذج على الجهاز.
+- **صُمّم Sokuji للترجمة الصوتية الفورية في الاجتماعات، ويكمّله ميكروفون افتراضي وترجمة نصية مباشرة واختيار المزوّد.** كل ما يلي من أقوال المطوّر في الموقع وREADME وملاحظات الإصدار وصفحة App Store.
+- الترجمة ثنائية الاتجاه: تحدّد لغتين فيكتشف Sokuji أيتهما يجري التحدث بها ويترجم في الاتجاهين؛ وتربط README هذا الوضع بـ Soniox وتذكر أكثر من 60 لغة، بينما يذكر الموقع أكثر من 35 لغة ترجمة وتسرد README أكثر من 99 لغة للتعرّف وأكثر من 55 للترجمة و53 لتوليد الصوت، فالأرقام تختلف بحسب المصدر.
+- ترجمة صوتك: يسمع الطرف الآخر الترجمة عبر ميكروفون افتراضي في Zoom وGoogle Meet وMicrosoft Teams وDiscord أو أي تطبيق يمكنك فيه اختيار ميكروفون.
+- ترجمة ما يقوله الآخرون: تترجم الإضافة صوت تبويب الاجتماع، ويترجم تطبيق سطح المكتب صوت النظام، ترجمةً نصية مباشرة أو مقروءةً بصوت عالٍ.
+- المحادثة وجهًا لوجه ووضع الترجمة النصية: بحسب الموقع، يمكن لشخصين أمام حاسوب واحد أن يضع كلٌّ منهما سماعة أذن فيسمع ترجمة لغته فقط، أو أن يقرآ معًا الشاشة نفسها ترجمةً نصية؛ ويمكن مشاركة وضع الترجمة النصية ليتابعه الطرف الآخر.
+- السجل والملاحظات (سطح المكتب): بحسب ملاحظات الإصدار، تُحفظ كل جلسة على حاسوبك مع النص المفرَّغ والترجمات والتسجيل، ويمكن البحث فيها وتصديرها؛ ويمكن إنشاء ملاحظات تضم الموضوعات والقرارات والمهام بمفتاح OpenAI الخاص بك أو عبر Kizuna AI من رصيدك؛ ويمكن استيراد التسجيلات المصنوعة في مكان آخر عبر Soniox.
+- الإصدار 0.59.0: بحسب ملاحظات إصداره، مفتاح ترجمة مستقل لما تقوله أنت ولما يقوله الطرف الآخر، ومراجعة اختيارية "Review before speaking" تحبس كل جملة مترجمة حتى تختار "Send" أو "Skip"؛ وهي متوقفة افتراضيًا.
+- النماذج على الجهاز: بحسب README، 44 نموذجًا للتعرّف على الكلام و75 للترجمة و137 لتوليد الصوت، منها تعرّف من عائلة Whisper وأزواج لغات Opus-MT ونماذج لغوية متعددة اللغات مثل Qwen وTranslateGemma ومحركات مثل Piper وCoqui؛ وتعمل عبر WASM وWebGPU.
+- المزوّدون السحابيون: يذكر جدول README كلًّا من OpenAI وGoogle Gemini وPalabra.ai وDoubao AST 2.0 وSoniox ونقاط وصول متوافقة مع OpenAI (على سطح المكتب فقط) وحساب Kizuna AI، ويتحدث الموقع عن أكثر من عشرة مزوّدين؛ وتذكر سياسة الخصوصية وملاحظات الإصدار أيضًا Qwen LiveTranslate وGemini Transcribe. وتذكر 
+- أدوات الصوت: كتم الضوضاء بالذكاء الاصطناعي وكتم الصدى وتمرير مباشر لسماع صوتك أنت.
+- الواجهة: 30 لغة للواجهة، ووضع بسيط للإعداد ووضع متقدم بعرض الموجة الصوتية.
+- الهاتف: بحسب صفحة App Store، يعرض تطبيق iOS ترجمة نصية مباشرة، وفيه وضع للمحادثة وجهًا لوجه، ويمكنه عرض الترجمة النصية فوق تطبيقات أخرى، وتُخصم الجلسات من رصيد حسابك؛ ولم تثبّته PromptQuorum.
+- ترجمة اجتماع ترسل أصوات أشخاص آخرين إلى المزوّد المختار، واستنساخ الصوت يعالج صوت شخص بعينه. أبلغ المشاركين مسبقًا، وراجع قواعد جهة عملك ومنصة الاجتماعات، واحصل على الموافقة قبل استنساخ صوت أي شخص. هذه معلومات عامة وليست استشارة قانونية.
+- **بحسب المطوّر، ينتقل محتوى الاجتماعات مباشرة من جهازك إلى مزوّد الذكاء الاصطناعي الذي اخترته ولا يمرّ عبر Kizuna AI أبدًا، وإذا استخدمت نماذج على الجهاز فقط فإنه يبقى على حاسوبك؛ لم تفحص PromptQuorum حركة الشبكة ولا تستطيع تأكيد ذلك.**
+- تذكر سياسة الخصوصية، المحدَّثة في 21 نوفمبر 2026، الاستثناءات. عند استخدام حساب Kizuna AI، تمرّ عيّنة صوت مسجَّلة لاستنساخ الصوت عبر خادم المطوّر إلى Soniox ثم تُتلف؛ ويمرّ نص التفريغ لجلسة تكتب لها Kizuna AI ملاحظات اجتماع عبر الخادم إلى OpenAI ولا يُخزَّن؛ ويمرّ تسجيل تفرّغه Kizuna AI في السجل عبر
+- محركات "الإنترنت" في الاستدلال المحلي، أي Edge TTS للصوت وBing Translator، لا تعمل على حاسوبك. وبحسب المطوّر تُستخدم تلقائيًا حين لا يكون هناك نموذج جاهز على الجهاز أو حين تختارها، ويُرسَل النص المراد نطقه أو ترجمته عندئذٍ إلى Microsoft. وتشمل الاتصالات الأخرى التي لا تحمل محتوى اجتماعات تنزيل النما
+- بحسب المطوّر، تُرسَل إحصاءات الاستخدام وتقارير الأخطاء إلى PostHog في الولايات المتحدة وتُربط بعد تسجيل الدخول بمعرّف الحساب والبريد الإلكتروني والاسم؛ وتقول السياسة إنه لا يوجد حاليًا في التطبيق مفتاح لإيقافها. ويحتفظ حساب Kizuna AI بالبريد الإلكتروني وسجلات الدخول والرصيد والاستخدام وبيانات الدفع 
+- الشيفرة المصدرية للتطبيقات علنية على GitHub، فيمكن فحص تدفق البيانات؛ أما خادم الحسابات لدى المطوّر فليس مفتوح المصدر.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- **لا يناسب Sokuji بعض المواقف، وتبقى عدة أقوال غير متحقَّق منها.**
+- غير مناسب: المواقف التي تهمّ فيها الترجمة الخاطئة. تقول صفحة المطوّر نفسها إن نموذجًا كبيرًا مستضافًا ما زال متقدمًا على النماذج على الجهاز في الدقة وزمن الاستجابة وإنك على الأرجح ستريده في محادثة مهمة؛ وتقول شروط الاستخدام إن الترجمات قد تتضمن أخطاء ولا ينبغي أن تكون الأساس الوحيد للاتصالات الحرجة 
+- غير مناسب: من يحتاج إلى إيقاف إحصاءات الاستخدام. تقول سياسة الخصوصية بتاريخ 21 نوفمبر 2026 إنه لا يوجد حاليًا في التطبيق إعداد لذلك.
+- غير متحقَّق منه: القول إن شيئًا لا يغادر الجهاز عند استخدام نماذج على الجهاز، باستثناء محركات Microsoft عبر الإنترنت وتنزيل النماذج وفحص التحديثات وإحصاءات الاستخدام؛ لم تفحص PromptQuorum حركة الشبكة.
+- غير متحقَّق منه: هل مثبّت Windows موقَّع رقميًا وهل تطبيق macOS موثَّق؛ هذه أقوال المطوّر، وصفحة مشروع SignPath Foundation المقروءة تسرد Sokuji مشروعًا لكنها لا تقول شيئًا عن مثبّت بعينه.
+- غير واضح: ما زال في المستودع ملف خصوصية للإضافة بتاريخ 3 يونيو 2025 يصف التحليلات بأنها اختيارية بمفتاح داخل التطبيق، بينما تقول السياسة الحالية إنه لا يوجد مفتاح؛ وتعدّ PromptQuorum السياسة الحالية هي المعتمدة.
+- غير متحقَّق منه: تطبيقا الهاتف. تذكرهما صفحة التنزيل لدى المطوّر وApp Store، لكن قائمة المنصات في README لا تذكر سوى سطح المكتب والمتصفح، ولم تثبّت PromptQuorum تطبيقي الهاتف.
+- غير متحقَّق منه: تفاصيل الشركة غير الاسم Kizuna AI Lab (بحسب صفحة Commerce Disclosure يُقدَّم العنوان عند الطلب؛ ولم يُعثر على رقم تسجيل) والاختبارات المستقلة: صفحة متجر Chrome الإلكتروني وصفحة النسخة المرآة على SourceForge ومنشور على Substack، قُرئت في 23 ديسمبر 2026، لا تتضمن اختبارًا عمليًا، وتعر
+- **يتقاطع Sokuji مع أدوات تفرّغ الكلام نصًّا أو تضع له ترجمة نصية، لكنه مصمَّم للترجمة الفورية في الاجتماعات؛ ولم تقارنه PromptQuorum عمليًا بها.** الأدوات التالية في الدليل وتُوصف استنادًا إلى مراجعاتها الخاصة.
+- تقدّم منصات الاجتماعات أيضًا ترجمتها الخاصة. بحسب [صفحة دعم Microsoft](https://support.microsoft.com/ar-sa/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260) تندرج الترجمة النصية المباشرة في اجتماعات Teams ضمن Teams Premium وMicrosoft Copilot، وتذكر [صفحة دعم
+- AGPL-3.0؛ سطح المكتب والمتصفح والهاتف؛ ترجمة فورية في الاتجاهين
+- مغلق المصدر؛ Windows/Mac؛ ترجمة نصية وترجمة
+- هل يعمل Sokuji دون اتصال؟
+- بحسب المطوّر نعم، بعد تنزيل النماذج على الجهاز: يعمل التعرّف على الكلام والترجمة وتوليد الصوت حينئذٍ بلا شبكة على حاسوبك. وبحسب صفحة الخصوصية، يحتاج محركا "الإنترنت" Edge TTS وBing Translator إلى الشبكة ويرسلان النص إلى Microsoft، ويواصل التطبيق إجراء اتصالات للتحديثات والإحصاءات. لم تختبر PromptQuo
+- بحسب المطوّر، التطبيق مجاني ومفتوح المصدر بترخيص AGPL-3.0، والنماذج على الجهاز بلا تكلفة. ويحاسب المزوّدون السحابيون بأنفسهم عند استخدام مفتاحك. ويستخدم حساب Kizuna AI رصيدًا مدفوعًا مسبقًا بالدولار الأمريكي؛ وتذكر صفحة Commerce Disclosure عمليات شحن من 5 إلى 100 دولار أمريكي بصلاحية سنة واحدة واستر
+- يسجّل تطبيق سطح المكتب نفسه ميكروفونًا، فيمكن لأي تطبيق تختار فيه ميكروفونًا أن يستخدمه. وبحسب صفحة التنزيل، صُنعت الإضافة لـ Zoom وGoogle Meet وMicrosoft Teams وSlack وDiscord وJitsi Meet وWhereby وGather Town وYandex Telemost.
+- بحسب المطوّر لا: ينتقل محتوى الاجتماعات مباشرة إلى المزوّد المختار. والاستثناءات المذكورة هي عيّنات الصوت للاستنساخ ونصوص التفريغ لملاحظات الاجتماعات والتسجيلات المفرَّغة في السجل عند استخدام حساب Kizuna AI؛ وتمرّ عبر خادم المطوّر ولا تُخزَّن. لم تفحص PromptQuorum حركة الشبكة.
+- تقول سياسة الخصوصية بتاريخ 21 نوفمبر 2026 إنه لا يوجد حاليًا في التطبيق مفتاح لإيقافها. ويصف ملف خصوصية أقدم في المستودع خيارًا للانسحاب؛ لذا افحص الإعداد داخل التطبيق قبل الاعتماد على أي من القولين.
+- يسرد GitHub ثلاثة عشر إصدارًا بين 19 نوفمبر 2026 و23 ديسمبر 2026، من الإصدار 0.51.0 إلى 0.59.0 الذي صدر في 23 ديسمبر 2026؛ وآخر إيداع على الفرع الرئيسي في 23 ديسمبر 2026 أيضًا.
+- بحسب صفحة "Commerce Disclosure" لدى المطوّر، يحتاج تطبيق سطح المكتب إلى Windows 10 أو أحدث أو macOS 13 أو أحدث أو Linux (يُنصح بـ Ubuntu 20.04 أو أحدث). وتحتاج إضافة Chrome وEdge إلى Chromium 116 أو أحدث، وبحسب صفحة App Store يحتاج تطبيق iOS إلى iOS 16.4 أو أحدث. لم تجد PromptQuorum حدًّا أدنى للذاك
+- بحسب المطوّر لا يلزم حساب عند الاستخدام بمفتاح API الخاص بك أو بنماذج على الجهاز، ولا يلزم أيٌّ منهما لمجرد التثبيت. وللترجمة تحتاج إلى مصدر من ثلاثة: نماذج على الجهاز أو مفتاح API الخاص بك لدى مزوّد سحابي أو حساب Kizuna AI مدفوع مسبقًا.
+- تذكر README ووثائق المطوّر OpenAI وGoogle Gemini وPalabra.ai وDoubao AST 2.0 وSoniox وQwen LiveTranslate ونقاط وصول متوافقة مع OpenAI (على سطح المكتب فقط) وحساب Kizuna AI والاستدلال المحلي على الجهاز. ويُذكر استنساخ الصوت لدى Palabra.ai وDoubao AST 2.0 وSoniox. وبحسب المطوّر ينتقل محتوى الاجتماعات ع
+- بحسب المطوّر، تحدّد لغتين فيكتشف Sokuji أيتهما يجري التحدث بها ويترجم في الاتجاهين، صوتًا مترجمًا أو ترجمة نصية مباشرة. وتربط README هذا الوضع بـ Soniox وتذكر أكثر من 60 لغة. لم تختبر PromptQuorum اكتشاف اللغة ولا جودة الترجمة.
+- هل يحتاج Sokuji إلى برنامج صوت إضافي؟
+- بحسب صفحة التنزيل، يحتاج الميكروفون الافتراضي على Windows إلى VB-CABLE ويُثبَّت منفصلًا؛ وعلى macOS يأتي مشغّل الصوت مع المثبّت؛ وعلى Linux ينشئ التطبيق الميكروفون الافتراضي عبر PulseAudio أو PipeWire ويحتاج إلى pulseaudio-utils. وتعمل الإضافة على مواقع الاجتماعات المدعومة فقط؛ أما التطبيقات الأخرى 
+- كيف تقارن النماذج على الجهاز بالنماذج السحابية؟
+- لم تقِس PromptQuorum ذلك. تقول صفحة الذكاء الاصطناعي المحلي لدى المطوّر نفسها إن نموذجًا كبيرًا مستضافًا ما زال متقدمًا على النماذج على الجهاز في الدقة وزمن الاستجابة وإنك على الأرجح ستريده في محادثة مهمة. وتُنزَّل النماذج على الجهاز مرة واحدة ولا تحتاج بحسب README إلى وحدة معالجة رسومات باهظة.
+- أين مستودع Sokuji على GitHub ومن أين أنزّله؟
+- بحسب المستودع، الشيفرة بترخيص AGPL-3.0 على github.com/kizuna-ai-lab/sokuji. وتسرد صفحة التنزيل لدى المطوّر وصفحة إصدارات GitHub مثبّتات سطح المكتب، وتوجد الإضافة في متجر Chrome الإلكتروني وEdge Add-ons، وتذكر صفحة التنزيل أيضًا تطبيقات الهاتف. لم تشغّل PromptQuorum أيًّا منها.
+- هل يوجد تطبيق Sokuji للهاتف؟
+- بحسب صفحة التنزيل وملف الإصدار لدى المطوّر نعم: تطبيق iOS على App Store وتطبيق Android بصيغة APK أو اختبار مغلق على Google Play، وكلاهما بالإصدار 1.7.1 في 23 ديسمبر 2026. وقائمة المنصات في README لا تذكر سوى سطح المكتب والمتصفح، ولم تثبّت PromptQuorum تطبيقي الهاتف.
+- تكتب README الاسم هكذا: 即時، وتصف Sokuji بأنه الأداة الرئيسية لدى المطوّر للتواصل الفوري عبر اللغات. وتشرح اسم المطوّر Kizuna بأنه "الرابطة" بالياباني. ولم تجد PromptQuorum تعريفًا آخر في الصفحات المقروءة.
+- **يستحق Sokuji نظرة إن كنت تعقد اجتماعات ثنائية اللغة وتريد ترجمة فورية في الاتجاهين عبر تطبيق سطح المكتب أو إضافة المتصفح، مع الاختيار بين مزوّدين سحابيين ونماذج على الجهاز بحسب المطوّر.**
+- على الورق يغطي الكثير: ميكروفون افتراضي لأي تطبيق، وترجمة نصية مباشرة، واكتشاف اللغة المنطوقة في الاتجاهين بحسب المطوّر، وعدة مزوّدين سحابيين، ونماذج محلية، وسجل بملاحظات على سطح المكتب، وشيفرة مفتوحة. والتطوير نشط، بثلاثة عشر إصدارًا بين 19 نوفمبر 2026 و23 ديسمبر 2026.
+- المقايضات حقيقية: يقول المطوّر نفسه إن الجودة على الجهاز أدنى من النماذج الكبيرة المستضافة، وتقول السياسة الحالية إن إحصاءات الاستخدام لا يمكن إيقافها في التطبيق، ولم تختبر PromptQuorum شيئًا. جرّبه في محادثة لا يترتب عليها الكثير، وافحص التعرّف والترجمة في اللغتين قبل الاعتماد عليه.
+- [موقع Sokuji](https://sokuji.kizuna.ai/ar) — الميزات وسيناريوهات الاستخدام، قُرئ في 23 ديسمبر 2026.
+- [صفحة التنزيل](https://sokuji.kizuna.ai/ar/download) — المنصات ومتطلبات التثبيت وأقوال التوقيع، قُرئت في 23 ديسمبر 2026.
+- [ملف إصدارات تطبيقي الهاتف](https://sokuji.kizuna.ai/mobile/version.json) — إصدارات تطبيقي الهاتف وطرق تثبيتهما، قُرئ في 23 ديسمبر 2026.
+- [صفحة الذكاء الاصطناعي المحلي](https://sokuji.kizuna.ai/ar/local-ai) — النماذج على الجهاز ومقارنة المطوّر مع النماذج السحابية، قُرئت في 23 ديسمبر 2026.
+- [ملخص الخصوصية](https://sokuji.kizuna.ai/ar/privacy) — وجهة محتوى الاجتماعات، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://sokuji.kizuna.ai/ar/docs/privacy) — البيانات المجمَّعة ومدد الاحتفاظ، محدَّثة في 21 نوفمبر 2026، قُرئت في 23 ديسمبر 2026.
+- [شروط الاستخدام](https://sokuji.kizuna.ai/ar/docs/terms) — الجهة المقدِّمة والأرصدة والقانون المنطبق والاختصاص القضائي، محدَّثة في 21 نوفمبر 2026، قُرئت في 23 ديسمبر 2026.
+- [Commerce Disclosure](https://sokuji.kizuna.ai/ar/docs/commerce) — الجهة المشغِّلة وشروط الرصيد ومتطلبات النظام، يصفها المطوّر بأنها إفصاح بموجب القانون الياباني ومؤرَّخة في 6 أكتوبر 2026، قُرئت في 23 ديسمبر 2026.
+- [مستودع GitHub](https://github.com/kizuna-ai-lab/sokuji) — الترخيص وتاريخ الإنشاء وآخر إيداع، قُرئ في 23 ديسمبر 2026.
+- [README](https://github.com/kizuna-ai-lab/sokuji#readme) — الميزات والمزوّدون وأعداد النماذج والتثبيت وملاحظات الخصوصية، قُرئ في 23 ديسمبر 2026.
+- [إصدارات GitHub](https://github.com/kizuna-ai-lab/sokuji/releases) — تواريخ الإصدارات وحزم v0.59.0 وملاحظات إصدار v0.51.0 وv0.59.0، قُرئت في 23 ديسمبر 2026.
+- [ملف الخصوصية الأقدم](https://github.com/kizuna-ai-lab/sokuji/blob/main/docs/privacy-policy.html) — سياسة خصوصية الإضافة بتاريخ 3 يونيو 2025، قُرئ في 23 ديسمبر 2026.
+- [صفحة مشروع SignPath Foundation](https://signpath.org/projects/sokuji) — تسرد Sokuji مشروعًا للتوقيع الرقمي للشيفرة، قُرئت في 23 ديسمبر 2026.
+- [صفحة متجر Chrome الإلكتروني](https://chromewebstore.google.com/detail/sokuji-ai-meeting-transla/ppmihnhelgfpjomhjhpecobloelicnak?hl=ar) — إصدار الإضافة وتاريخ التحديث والتقييم، قُرئت في 23 ديسمبر 2026.
+- [صفحة App Store](https://apps.apple.com/sa/app/id6829729599) — وصف تطبيق iOS ومتطلباته وسجل إصداراته، قُرئت في 23 ديسمبر 2026.
+- [دعم Microsoft: الترجمة النصية المباشرة في Teams](https://support.microsoft.com/ar-sa/office/use-live-captions-in-a-microsoft-teams-meeting-4be2d304-f675-4b57-8347-cbd000a21260) — التراخيص اللازمة للترجمة النصية المترجمة، قُرئت في 23 ديسمبر 2026.
+- [دعم Google: الترجمة النصية في Meet](https://support.google.com/meet/answer/10964115?hl=ar) — إصدارات Workspace للترجمة النصية، قُرئت في 23 ديسمبر 2026.
