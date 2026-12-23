@@ -8,7 +8,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     title: 'Best 14B Model for Coding?',
     dateModified: '2026-12-23',
     seoTitle: 'Best 14B LLM Models 2026: Coding and General Use',
-    metaDescription: 'Best 14B LLM for coding: Qwen2.5-Coder 14B, 89.6% HumanEval (Qwen-reported), ~10 GB VRAM. Newer 9–12B models, Qwen3 14B and Phi-4 compared on Ollama.',
+    metaDescription: 'Best 14B LLM for coding? Qwen2.5-Coder 14B has the highest HumanEval of 3 models (89.6%, Qwen-reported), ~10 GB VRAM. Newer 9–12B models compared.',
     heroImage: '/images/best-14b-models-coding-humaneval-comparison-hero-en.webp',
     publishDate: '2026-05-18',
     freshness_tier: 'semi_annual',
@@ -32,11 +32,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     ],
     is_living_page: false,
     leadAnswerBlock:
-      'Qwen2.5-Coder 14B has the highest HumanEval score of three 14B-class coding models compared here (89.6%, Qwen-reported) and needs about 10 GB VRAM, but it dates from 2024; newer models such as Gemma 4 12B publish LiveCodeBench v6 results instead (72.0%, Google, read on 23 December 2026).',
+      'Qwen2.5-Coder 14B has the highest HumanEval of three 14B-class coding models compared here (89.6%, Qwen-reported) and needs about 10 GB VRAM at short context, but it dates from 2024; newer models such as Gemma 4 12B publish LiveCodeBench v6 results (72.0%, Google, read on 23 December 2026).',
     quickAnswerTop: {
       en: {
         question: 'Best 14B model for coding?',
-        answer: 'Qwen2.5-Coder 14B has the highest HumanEval score of the three 14B-class coding models compared here: 89.6% in Qwen\'s own report, against 81.1% for DeepSeek-Coder-V2-Lite and 67.7% for StarCoder2 15B. The qwen2.5-coder:14b download is 9.0 GB; plan for about 10 GB VRAM. The model dates from 2024, and newer 9–12B models publish LiveCodeBench v6 scores instead (read on 23 December 2026).',
+        answer: 'Qwen2.5-Coder 14B has the highest HumanEval score of the three 14B-class coding models compared here: 89.6% in Qwen\'s own report, against 81.1% for DeepSeek-Coder-V2-Lite and 67.7% for StarCoder2 15B. The qwen2.5-coder:14b download is 9.0 GB; plan for about 10 GB VRAM at short context. The model dates from 2024, and newer 9–12B models publish LiveCodeBench v6 scores instead (read on 23 December 2026).',
         bullets: [
           'Qwen2.5-Coder 14B Instruct: 89.6% HumanEval, 9.0 GB download (ollama run qwen2.5-coder:14b)',
           'DeepSeek-Coder-V2-Lite (16B MoE, 2.4B active): 81.1% HumanEval, 8.9 GB download',
@@ -90,7 +90,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Qwen2.5-Coder 14B Instruct scores 89.6% on HumanEval in Qwen\'s own report, the highest of the three models compared here, and needs about 10 GB VRAM (9.0 GB download)',
+          'Qwen2.5-Coder 14B Instruct scores 89.6% on HumanEval in Qwen\'s own report, the highest of the three models compared here, and needs about 10 GB VRAM at short context (9.0 GB download)',
           'DeepSeek-Coder-V2-Lite is a 16B mixture-of-experts model (2.4B active parameters) that scores 81.1% on HumanEval from an 8.9 GB download',
           'StarCoder2 15B Instruct scores 67.7% on HumanEval and trails both models on this benchmark',
           'Qwen2.5-Coder 14B dates from 2024: Google reports 72.0% on LiveCodeBench v6 for Gemma 4 12B and Qwen reports 65.6% for Qwen3.5 9B, both smaller downloads (read on 23 December 2026)',
@@ -99,11 +99,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Qwen2.5-Coder 14B Instruct scores 89.6% on HumanEval in Qwen\'s own report, the highest of the three 14B-class coding models compared here, and needs about 10 GB VRAM; Qwen3-Coder has no 14B dense variant.',
+            text: 'Qwen2.5-Coder 14B Instruct scores 89.6% on HumanEval in Qwen\'s own report, the highest of the three 14B-class coding models compared here, and needs about 10 GB VRAM at short context; Qwen3-Coder has no 14B dense variant.',
           },
           {
             type: 'plain-terms',
-            text: 'To run a 14B coding model locally, pick Qwen2.5-Coder 14B for the best HumanEval score or DeepSeek-Coder-V2-Lite as a MoE alternative; both need about 10 GB VRAM. Newer models such as Gemma 4 12B and Qwen3.5 9B publish LiveCodeBench v6 scores, which cannot be compared directly.',
+            text: 'To run a 14B coding model locally, pick Qwen2.5-Coder 14B for the best HumanEval score or DeepSeek-Coder-V2-Lite as a MoE alternative; both need about 10 GB VRAM at short context. Newer models such as Gemma 4 12B and Qwen3.5 9B publish LiveCodeBench v6 scores, which cannot be compared directly.',
           },
         ],
       },
@@ -112,8 +112,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Qwen2.5-Coder-14B-Instruct scores 89.6% on HumanEval in the <a href="https://arxiv.org/abs/2409.12186" class="text-primary hover:underline">Qwen2.5-Coder technical report</a>, the highest of the three models compared here.</strong> These are vendor-reported instruct-model results, not PromptQuorum measurements and not Q4_K_M results; quantized local builds can score slightly differently.',
           'DeepSeek-Coder-V2-Lite-Instruct scores 81.1% in the same table. It is a mixture-of-experts model with 16B total and 2.4B active parameters, so it is not a dense 14B model, but its 8.9 GB Ollama download puts it in the same VRAM class. The 8.5-point HumanEval gap favours Qwen; DeepSeek is a reasonable alternative if you already use it.',
-          'StarCoder2-15B-Instruct-v0.1 scores 67.7% in the same table. It was trained on The Stack v2 and suits repository-oriented work, but on HumanEval it trails both models above.',
-          'The same table lists LiveCodeBench scores (questions from July to November 2024): 23.4% for Qwen2.5-Coder 14B, 16.3% for DeepSeek-Coder-V2-Lite and 12.1% for StarCoder2 15B. The ranking matches HumanEval.',
+          'StarCoder2-15B-Instruct-v0.1 scores 67.7% in the same table. It was trained on The Stack v2, but on HumanEval it trails both models above.',
+          'The same table lists LiveCodeBench scores (questions from July 2024): 23.4% for Qwen2.5-Coder 14B, 16.3% for DeepSeek-Coder-V2-Lite and 12.1% for StarCoder2 15B. The ranking matches HumanEval.',
         ],
         columns: [
           'Model',
@@ -127,13 +127,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Model': 'StarCoder2 15B', 'HumanEval (instruct)': '67.7%', 'LiveCodeBench': '12.1%', 'Architecture': '15B dense' },
         ],
         image: '/images/best-14b-models-coding-humaneval-comparison-hero-en.webp',
-        imageCaption: 'Best 14B Models for Coding -- HumanEval (instruct, vendor-reported)',
+        imageCaption: '14B Models for Coding -- HumanEval (instruct, vendor-reported)',
       },
       newer: {
         title: 'Newer Models Near 14B Publish LiveCodeBench v6 Scores',
         content: [
-          '<strong>Qwen2.5-Coder 14B dates from 2024, and newer models in the same VRAM class publish LiveCodeBench v6 scores instead of HumanEval.</strong> Google\'s <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">Gemma 4 12B model card</a> lists 72.0% on LiveCodeBench v6 and the <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">Qwen3.5-9B model card</a> lists 65.6% (both read on 23 December 2026). Both Ollama downloads are smaller than the 9.0 GB of Qwen2.5-Coder 14B, which leaves more room for context.',
-          'The newest 14B model in the Ollama library is <a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (ministral-3:14b, 9.1 GB, 256K context). Mistral\'s <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">model card</a> lists 64.6% on LiveCodeBench for the reasoning variant but no coding benchmark for the instruct variant, so the table shows none. Qwen3-Coder has no 14B, and the Qwen3.5 library on Ollama lists 9B and 27B but no 14B.',
+          '<strong>Qwen2.5-Coder 14B dates from 2024, and newer models in the same VRAM class publish LiveCodeBench v6 scores instead of HumanEval.</strong> Google\'s <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">Gemma 4 12B model card</a> lists 72.0% on LiveCodeBench v6 and the <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">Qwen3.5-9B model card</a> lists 65.6% (both read on 23 December 2026). Both Ollama downloads are smaller than the 9.0 GB of Qwen2.5-Coder 14B.',
+          '<a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (ministral-3:14b, 9.1 GB, 256K context) is a recent 14B model in the Ollama library. Mistral\'s <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">model card</a> lists 64.6% on LiveCodeBench for the reasoning variant but no coding benchmark for the instruct variant, so the table shows none. Qwen3-Coder has no 14B, and the Qwen3.5 library on Ollama lists 9B and 27B but no 14B.',
           'LiveCodeBench v6 and HumanEval are different benchmarks, run by different vendors with their own settings, and PromptQuorum has not run any of these models, so the scores are each vendor\'s claim and not a ranking. According to its model card, Qwen3.5 9B operates in thinking mode by default, which adds output tokens before the answer.',
         ],
         columns: ['Model', 'Ollama tag', 'Download', 'Context', 'LiveCodeBench v6'],
@@ -180,7 +180,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Can Qwen2.5-Coder 14B run on 8 GB VRAM?',
-            a: 'Not reliably. At Q4_K_M the model requires ~10 GB VRAM. You could use Q3_K_M to squeeze it into 8 GB, but the quality drop is noticeable. A better option for 8 GB VRAM is Qwen2.5-Coder 7B or DeepSeek Coder 7B.',
+            a: 'Not reliably. At Q4_K_M the model needs about 10 GB VRAM at short context. The Q3_K_M file is 7.3 GB in the Ollama library (read on 23 December 2026), so it could fit 8 GB only at very short context. Smaller quantizations generally give up some quality for size; PromptQuorum has not measured how much for this model. A better option for 8 GB VRAM is Qwen2.5-Coder 7B or DeepSeek Coder 7B.',
           },
           {
             q: 'How does Qwen2.5-Coder 14B compare to DeepSeek-Coder-V2-Lite on real tasks?',
@@ -192,7 +192,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What quantization should I use for a 14B coding model?',
-            a: 'Q4_K_M is the common default: it keeps most of the FP16 quality at well under half the memory, though the loss varies by model and task. Q5_K_M adds about 1 GB VRAM for a slightly higher quality ceiling, worth it only if you have 12+ GB VRAM and run short context lengths.',
+            a: 'Q4_K_M is the common default: it keeps most of the FP16 quality at well under half the memory, though the loss varies by model and task. Q5_K_M is listed at 11 GB on the Ollama tags page for qwen2.5-coder:14b (read on 23 December 2026), about 2 GB more than the 9.0 GB of Q4_K_M, so on a 12 GB card there is little room for context; it only makes sense with 16 GB or more.',
           },
           {
             q: 'Is there a Qwen3-Coder 14B model?',
@@ -200,7 +200,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Is there a newer model than Qwen2.5-Coder 14B for a 12 GB card?',
-            a: 'Yes. Gemma 4 12B (gemma4:12b, download 7.7–8.0 GB) and Qwen3.5 9B (qwen3.5:9b, download 6.6–7.6 GB) fit a 12 GB card with more room for context, and Ministral 3 14B (ministral-3:14b, download 9.1 GB) is the newest 14B on Ollama. Their vendors publish LiveCodeBench v6 scores (72.0% for Gemma 4 12B, 65.6% for Qwen3.5 9B), not HumanEval, so PromptQuorum cannot rank them against Qwen2.5-Coder 14B (read on 23 December 2026).',
+            a: 'Yes. Gemma 4 12B (gemma4:12b, download 7.7–8.0 GB) and Qwen3.5 9B (qwen3.5:9b, download 6.6–7.6 GB) fit a 12 GB card with a smaller weights download, and Ministral 3 14B (ministral-3:14b, download 9.1 GB) is a recent 14B model on Ollama. Their vendors publish LiveCodeBench v6 scores (72.0% for Gemma 4 12B, 65.6% for Qwen3.5 9B), not HumanEval, so PromptQuorum cannot rank them against Qwen2.5-Coder 14B (read on 23 December 2026).',
           },
         ],
       },
@@ -222,18 +222,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Model Comparisons',
     title: 'Bestes 14B-Modell für Coding?',
     seoTitle: 'Beste 14B-LLM-Modelle 2026: Coding und Allgemeinnutzung',
-    metaDescription: 'Bestes 14B-LLM fürs Coding: Qwen2.5-Coder 14B, 89,6 % HumanEval (Qwen-Angabe), ~10 GB VRAM. Neuere 9–12B-Modelle, Qwen3 14B und Phi-4 im Ollama-Vergleich.',
+    metaDescription: 'Bestes 14B-LLM fürs Coding? Qwen2.5-Coder 14B: höchster HumanEval von 3 Modellen (89,6 %, Qwen-Angabe), ~10 GB VRAM. Neuere 9–12B-Modelle im Vergleich.',
     heroImage: '/images/best-14b-models-coding-humaneval-comparison-hero-de.webp',
     publishDate: '2026-05-18',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-23',
     leadAnswerBlock:
-      'Qwen2.5-Coder 14B hat unter den drei hier verglichenen 14B-Coding-Modellen den höchsten HumanEval-Wert (89,6 %, Qwen-Angabe) und braucht etwa 10 GB VRAM, stammt aber aus 2024; neuere Modelle wie Gemma 4 12B nennen stattdessen LiveCodeBench-v6-Werte (72,0 %, Google, gelesen am 23. Dezember 2026).',
+      'Qwen2.5-Coder 14B hat unter den drei hier verglichenen 14B-Coding-Modellen den höchsten HumanEval-Wert (89,6 %, Qwen-Angabe) und braucht bei kurzem Kontext etwa 10 GB VRAM, stammt aber aus 2024; neuere Modelle wie Gemma 4 12B nennen stattdessen LiveCodeBench-v6-Werte (72,0 %, Google, gelesen am 23. Dezember 2026).',
     quickAnswerTop: {
       de: {
         question: 'Bestes 14B-Modell für Coding?',
-        answer: 'Qwen2.5-Coder 14B hat unter den drei hier verglichenen 14B-Coding-Modellen den höchsten HumanEval-Wert: 89,6 % in Qwens eigenem Bericht, gegenüber 81,1 % für DeepSeek-Coder-V2-Lite und 67,7 % für StarCoder2 15B. Der Download von qwen2.5-coder:14b ist 9,0 GB groß; planen Sie etwa 10 GB VRAM ein. Das Modell stammt aus 2024; neuere 9–12B-Modelle nennen stattdessen LiveCodeBench-v6-Werte (gelesen am 23. Dezember 2026).',
+        answer: 'Qwen2.5-Coder 14B hat unter den drei hier verglichenen 14B-Coding-Modellen den höchsten HumanEval-Wert: 89,6 % in Qwens eigenem Bericht, gegenüber 81,1 % für DeepSeek-Coder-V2-Lite und 67,7 % für StarCoder2 15B. Der Download von qwen2.5-coder:14b ist 9,0 GB groß; planen Sie bei kurzem Kontext etwa 10 GB VRAM ein. Das Modell stammt aus 2024; neuere 9–12B-Modelle nennen stattdessen LiveCodeBench-v6-Werte (gelesen am 23. Dezember 2026).',
         bullets: [
           'Qwen2.5-Coder 14B Instruct: 89,6 % HumanEval, 9,0 GB Download (ollama run qwen2.5-coder:14b)',
           'DeepSeek-Coder-V2-Lite (16B MoE, 2,4B aktiv): 81,1 % HumanEval, 8,9 GB Download',
@@ -247,7 +247,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Qwen2.5-Coder 14B Instruct erzielt in Qwens eigenem Bericht 89,6 % auf HumanEval, den höchsten Wert der drei hier verglichenen Modelle, und braucht etwa 10 GB VRAM (9,0 GB Download)',
+          'Qwen2.5-Coder 14B Instruct erzielt in Qwens eigenem Bericht 89,6 % auf HumanEval, den höchsten Wert der drei hier verglichenen Modelle, und braucht bei kurzem Kontext etwa 10 GB VRAM (9,0 GB Download)',
           'DeepSeek-Coder-V2-Lite ist ein 16B-Mixture-of-Experts-Modell (2,4B aktive Parameter) und erzielt 81,1 % auf HumanEval bei 8,9 GB Download',
           'StarCoder2 15B Instruct erzielt 67,7 % auf HumanEval und liegt bei diesem Benchmark hinter beiden Modellen',
           'Qwen2.5-Coder 14B stammt aus 2024: Google nennt 72,0 % auf LiveCodeBench v6 für Gemma 4 12B, Qwen nennt 65,6 % für Qwen3.5 9B; beide Downloads sind kleiner (gelesen am 23. Dezember 2026)',
@@ -256,11 +256,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Qwen2.5-Coder 14B Instruct erzielt in Qwens eigenem Bericht 89,6 % auf HumanEval, den höchsten Wert der drei hier verglichenen 14B-Coding-Modelle, und braucht etwa 10 GB VRAM; Qwen3-Coder gibt es nicht als dichtes 14B-Modell.',
+            text: 'Qwen2.5-Coder 14B Instruct erzielt in Qwens eigenem Bericht 89,6 % auf HumanEval, den höchsten Wert der drei hier verglichenen 14B-Coding-Modelle, und braucht bei kurzem Kontext etwa 10 GB VRAM; Qwen3-Coder gibt es nicht als dichtes 14B-Modell.',
           },
           {
             type: 'plain-terms',
-            text: 'Für ein lokales 14B-Coding-Modell wählen Sie Qwen2.5-Coder 14B für den besten HumanEval-Wert oder DeepSeek-Coder-V2-Lite als MoE-Alternative; beide brauchen etwa 10 GB VRAM. Neuere Modelle wie Gemma 4 12B und Qwen3.5 9B nennen LiveCodeBench-v6-Werte, die sich nicht direkt vergleichen lassen.',
+            text: 'Für ein lokales 14B-Coding-Modell wählen Sie Qwen2.5-Coder 14B für den besten HumanEval-Wert oder DeepSeek-Coder-V2-Lite als MoE-Alternative; beide brauchen bei kurzem Kontext etwa 10 GB VRAM. Neuere Modelle wie Gemma 4 12B und Qwen3.5 9B nennen LiveCodeBench-v6-Werte, die sich nicht direkt vergleichen lassen.',
           },
         ],
       },
@@ -269,8 +269,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Qwen2.5-Coder-14B-Instruct erzielt im <a href="https://arxiv.org/abs/2409.12186" class="text-primary hover:underline">Qwen2.5-Coder-Technical-Report</a> 89,6 % auf HumanEval, den höchsten Wert der drei hier verglichenen Modelle.</strong> Es sind vom Hersteller berichtete Instruct-Ergebnisse, keine PromptQuorum-Messungen und keine Q4_K_M-Ergebnisse; quantisierte lokale Builds können leicht abweichen.',
           'DeepSeek-Coder-V2-Lite-Instruct erzielt in derselben Tabelle 81,1 %. Es ist ein Mixture-of-Experts-Modell mit 16B Gesamt- und 2,4B aktiven Parametern, also kein dichtes 14B-Modell, doch der 8,9-GB-Ollama-Download ordnet es in dieselbe VRAM-Klasse ein. Der Abstand von 8,5 Punkten auf HumanEval spricht für Qwen; DeepSeek bleibt eine vernünftige Alternative, wenn Sie es bereits nutzen.',
-          'StarCoder2-15B-Instruct-v0.1 erzielt in derselben Tabelle 67,7 %. Es wurde auf The Stack v2 trainiert und eignet sich für repository-orientierte Arbeit, liegt auf HumanEval aber hinter beiden oben genannten Modellen.',
-          'Dieselbe Tabelle nennt auch LiveCodeBench-Werte (Aufgaben von Juli bis November 2024): 23,4 % für Qwen2.5-Coder 14B, 16,3 % für DeepSeek-Coder-V2-Lite und 12,1 % für StarCoder2 15B. Die Reihenfolge entspricht der von HumanEval.',
+          'StarCoder2-15B-Instruct-v0.1 erzielt in derselben Tabelle 67,7 %. Es wurde auf The Stack v2 trainiert, liegt auf HumanEval aber hinter beiden oben genannten Modellen.',
+          'Dieselbe Tabelle nennt auch LiveCodeBench-Werte (Aufgaben ab Juli 2024): 23,4 % für Qwen2.5-Coder 14B, 16,3 % für DeepSeek-Coder-V2-Lite und 12,1 % für StarCoder2 15B. Die Reihenfolge entspricht der von HumanEval.',
         ],
         columns: [
           'Modell',
@@ -284,13 +284,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modell': 'StarCoder2 15B', 'HumanEval (Instruct)': '67,7 %', 'LiveCodeBench': '12,1 %', 'Architektur': '15B dicht' },
         ],
         image: '/images/best-14b-models-coding-humaneval-comparison-hero-de.webp',
-        imageCaption: 'Beste 14B-Modelle für Coding -- HumanEval (Instruct, Herstellerangaben)',
+        imageCaption: '14B-Modelle für Coding -- HumanEval (Instruct, Herstellerangaben)',
       },
       newer: {
         title: 'Neuere Modelle um 14B nennen LiveCodeBench-v6-Werte',
         content: [
-          '<strong>Qwen2.5-Coder 14B stammt aus 2024, und neuere Modelle derselben VRAM-Klasse nennen LiveCodeBench-v6-Werte statt HumanEval.</strong> Googles <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">Modellkarte von Gemma 4 12B</a> nennt 72,0 % auf LiveCodeBench v6, die <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">Modellkarte von Qwen3.5-9B</a> 65,6 % (beide gelesen am 23. Dezember 2026). Beide Ollama-Downloads sind kleiner als die 9,0 GB von Qwen2.5-Coder 14B und lassen mehr Platz für Kontext.',
-          'Das neueste 14B-Modell in der Ollama-Bibliothek ist <a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (ministral-3:14b, 9,1 GB, 256K Kontext). Mistrals <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">Modellkarte</a> nennt 64,6 % auf LiveCodeBench für die Reasoning-Variante, aber keinen Coding-Benchmark für die Instruct-Variante, daher zeigt die Tabelle keinen Wert. Qwen3-Coder gibt es nicht als 14B, und die Qwen3.5-Bibliothek auf Ollama führt 9B und 27B, aber kein 14B.',
+          '<strong>Qwen2.5-Coder 14B stammt aus 2024, und neuere Modelle derselben VRAM-Klasse nennen LiveCodeBench-v6-Werte statt HumanEval.</strong> Googles <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">Modellkarte von Gemma 4 12B</a> nennt 72,0 % auf LiveCodeBench v6, die <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">Modellkarte von Qwen3.5-9B</a> 65,6 % (beide gelesen am 23. Dezember 2026). Beide Ollama-Downloads sind kleiner als die 9,0 GB von Qwen2.5-Coder 14B.',
+          '<a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (ministral-3:14b, 9,1 GB, 256K Kontext) ist ein aktuelles 14B-Modell in der Ollama-Bibliothek. Mistrals <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">Modellkarte</a> nennt 64,6 % auf LiveCodeBench für die Reasoning-Variante, aber keinen Coding-Benchmark für die Instruct-Variante, daher zeigt die Tabelle keinen Wert. Qwen3-Coder gibt es nicht als 14B, und die Qwen3.5-Bibliothek auf Ollama führt 9B und 27B, aber kein 14B.',
           'LiveCodeBench v6 und HumanEval sind verschiedene Benchmarks, von verschiedenen Herstellern mit eigenen Einstellungen durchgeführt, und PromptQuorum hat keines dieser Modelle selbst ausgeführt; die Werte sind daher Herstellerangaben und keine Rangliste. Laut Modellkarte arbeitet Qwen3.5 9B standardmäßig im Thinking-Modus, was vor der Antwort zusätzliche Ausgabe-Tokens erzeugt.',
         ],
         columns: ['Modell', 'Ollama-Tag', 'Download', 'Kontext', 'LiveCodeBench v6'],
@@ -337,7 +337,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Kann Qwen2.5-Coder 14B mit 8 GB VRAM betrieben werden?',
-            a: 'Nicht zuverlässig. Bei Q4_K_M benötigt das Modell ~10 GB VRAM. Mit Q3_K_M könnte es in 8 GB passen, aber der Qualitätsabfall ist spürbar. Eine bessere Option für 8 GB VRAM ist Qwen2.5-Coder 7B oder DeepSeek Coder 7B.',
+            a: 'Nicht zuverlässig. Bei Q4_K_M braucht das Modell bei kurzem Kontext etwa 10 GB VRAM. Die Q3_K_M-Datei ist in der Ollama-Bibliothek 7,3 GB groß (gelesen am 23. Dezember 2026) und könnte daher nur bei sehr kurzem Kontext in 8 GB passen. Kleinere Quantisierungen opfern in der Regel etwas Qualität für weniger Größe; wie viel es bei diesem Modell ist, hat PromptQuorum nicht gemessen. Eine bessere Option für 8 GB VRAM ist Qwen2.5-Coder 7B oder DeepSeek Coder 7B.',
           },
           {
             q: 'Wie verhalten sich Qwen2.5-Coder 14B und DeepSeek-Coder-V2-Lite bei realen Aufgaben?',
@@ -349,7 +349,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Welche Quantisierung sollte ich für ein 14B-Coding-Modell verwenden?',
-            a: 'Q4_K_M ist der übliche Standard: Es behält den Großteil der FP16-Qualität bei deutlich weniger als der Hälfte des Speichers, wobei der Verlust je nach Modell und Aufgabe variiert. Q5_K_M braucht etwa 1 GB mehr VRAM für eine etwas höhere Qualitätsgrenze und lohnt sich nur bei 12+ GB VRAM und kurzen Kontextlängen.',
+            a: 'Q4_K_M ist der übliche Standard: Es behält den Großteil der FP16-Qualität bei deutlich weniger als der Hälfte des Speichers, wobei der Verlust je nach Modell und Aufgabe variiert. Q5_K_M wird auf der Ollama-Tags-Seite von qwen2.5-coder:14b mit 11 GB geführt (gelesen am 23. Dezember 2026), etwa 2 GB mehr als die 9,0 GB von Q4_K_M; auf einer 12-GB-Karte bleibt damit wenig Platz für Kontext, sinnvoll ist es erst ab 16 GB oder mehr.',
           },
           {
             q: 'Gibt es ein Qwen3-Coder-14B-Modell?',
@@ -357,7 +357,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Gibt es ein neueres Modell als Qwen2.5-Coder 14B für eine 12-GB-Karte?',
-            a: 'Ja. Gemma 4 12B (gemma4:12b, Download 7,7–8,0 GB) und Qwen3.5 9B (qwen3.5:9b, Download 6,6–7,6 GB) passen auf eine 12-GB-Karte und lassen mehr Platz für Kontext; Ministral 3 14B (ministral-3:14b, Download 9,1 GB) ist das neueste 14B-Modell auf Ollama. Ihre Hersteller nennen LiveCodeBench-v6-Werte (72,0 % für Gemma 4 12B, 65,6 % für Qwen3.5 9B), keinen HumanEval-Wert; PromptQuorum kann sie daher nicht gegen Qwen2.5-Coder 14B einordnen (gelesen am 23. Dezember 2026).',
+            a: 'Ja. Gemma 4 12B (gemma4:12b, Download 7,7–8,0 GB) und Qwen3.5 9B (qwen3.5:9b, Download 6,6–7,6 GB) passen auf eine 12-GB-Karte und haben einen kleineren Gewichte-Download; Ministral 3 14B (ministral-3:14b, Download 9,1 GB) ist ein aktuelles 14B-Modell auf Ollama. Ihre Hersteller nennen LiveCodeBench-v6-Werte (72,0 % für Gemma 4 12B, 65,6 % für Qwen3.5 9B), keinen HumanEval-Wert; PromptQuorum kann sie daher nicht gegen Qwen2.5-Coder 14B einordnen (gelesen am 23. Dezember 2026).',
           },
         ],
       },
@@ -378,18 +378,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Model Comparisons',
     title: 'Meilleur modèle 14B pour le coding ?',
     seoTitle: 'Meilleurs LLM 14B en 2026 : coding et usage général',
-    metaDescription: 'Meilleur LLM 14B pour coder : Qwen2.5-Coder 14B, 89,6 % HumanEval (chiffre Qwen), ~10 Go de VRAM. Modèles récents de 9–12B, Qwen3 14B, Phi-4 sur Ollama.',
+    metaDescription: 'Meilleur LLM 14B pour coder ? Qwen2.5-Coder 14B a le HumanEval le plus élevé de 3 modèles (89,6 %, chiffre Qwen), ~10 Go de VRAM. Modèles 9–12B comparés.',
     heroImage: '/images/best-14b-models-coding-humaneval-comparison-hero-fr.webp',
     publishDate: '2026-05-18',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-23',
     leadAnswerBlock:
-      'Qwen2.5-Coder 14B a le meilleur score HumanEval de trois modèles de code 14B comparés (89,6 %, chiffre Qwen) pour environ 10 Go de VRAM, mais date de 2024 ; des modèles récents comme Gemma 4 12B publient LiveCodeBench v6 (72,0 %, Google, lu le 23 décembre 2026).',
+      'Qwen2.5-Coder 14B a le meilleur score HumanEval de trois modèles de code 14B comparés (89,6 %, chiffre Qwen) pour environ 10 Go de VRAM (contexte court), mais date de 2024 ; Gemma 4 12B, plus récent, publie LiveCodeBench v6 (72,0 %, Google, lu le 23 décembre 2026).',
     quickAnswerTop: {
       fr: {
         question: 'Meilleur modèle 14B pour le coding ?',
-        answer: 'Qwen2.5-Coder 14B obtient le meilleur score HumanEval des trois modèles de code 14B comparés ici : 89,6 % dans le rapport de Qwen, contre 81,1 % pour DeepSeek-Coder-V2-Lite et 67,7 % pour StarCoder2 15B. Le téléchargement de qwen2.5-coder:14b pèse 9,0 Go ; prévoyez environ 10 Go de VRAM. Le modèle date de 2024 ; des modèles récents de 9 à 12B publient plutôt des scores LiveCodeBench v6 (lu le 23 décembre 2026).',
+        answer: 'Qwen2.5-Coder 14B obtient le meilleur score HumanEval des trois modèles de code 14B comparés ici : 89,6 % dans le rapport de Qwen, contre 81,1 % pour DeepSeek-Coder-V2-Lite et 67,7 % pour StarCoder2 15B. Le téléchargement de qwen2.5-coder:14b pèse 9,0 Go ; prévoyez environ 10 Go de VRAM avec un contexte court. Le modèle date de 2024 ; des modèles récents de 9 à 12B publient plutôt des scores LiveCodeBench v6 (lu le 23 décembre 2026).',
         bullets: [
           'Qwen2.5-Coder 14B Instruct : 89,6 % HumanEval, 9,0 Go à télécharger (ollama run qwen2.5-coder:14b)',
           'DeepSeek-Coder-V2-Lite (16B MoE, 2,4B actifs) : 81,1 % HumanEval, 8,9 Go à télécharger',
@@ -403,7 +403,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Qwen2.5-Coder 14B Instruct obtient 89,6 % sur HumanEval dans le rapport de Qwen, le meilleur score des trois modèles comparés ici, et demande environ 10 Go de VRAM (9,0 Go à télécharger)',
+          'Qwen2.5-Coder 14B Instruct obtient 89,6 % sur HumanEval dans le rapport de Qwen, le meilleur score des trois modèles comparés ici, et demande environ 10 Go de VRAM avec un contexte court (9,0 Go à télécharger)',
           'DeepSeek-Coder-V2-Lite est un modèle 16B à mélange d\'experts (2,4B de paramètres actifs) qui obtient 81,1 % sur HumanEval pour 8,9 Go à télécharger',
           'StarCoder2 15B Instruct obtient 67,7 % sur HumanEval et reste derrière les deux autres sur ce benchmark',
           'Qwen2.5-Coder 14B date de 2024 : Google annonce 72,0 % sur LiveCodeBench v6 pour Gemma 4 12B et Qwen 65,6 % pour Qwen3.5 9B, deux téléchargements plus petits (lu le 23 décembre 2026)',
@@ -412,11 +412,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Qwen2.5-Coder 14B Instruct obtient 89,6 % sur HumanEval dans le rapport de Qwen, le meilleur score des trois modèles de coding 14B comparés ici, et nécessite environ 10 Go de VRAM ; Qwen3-Coder n\'existe pas en version dense 14B.',
+            text: 'Qwen2.5-Coder 14B Instruct obtient 89,6 % sur HumanEval dans le rapport de Qwen, le meilleur score des trois modèles de coding 14B comparés ici, et nécessite environ 10 Go de VRAM avec un contexte court ; Qwen3-Coder n\'existe pas en version dense 14B.',
           },
           {
             type: 'plain-terms',
-            text: 'Pour un modèle de code 14B en local, choisissez Qwen2.5-Coder 14B pour le meilleur score HumanEval ou DeepSeek-Coder-V2-Lite comme alternative MoE ; les deux demandent environ 10 Go de VRAM. Des modèles récents comme Gemma 4 12B et Qwen3.5 9B publient des scores LiveCodeBench v6, qui ne se comparent pas directement.',
+            text: 'Pour un modèle de code 14B en local, choisissez Qwen2.5-Coder 14B pour le meilleur score HumanEval ou DeepSeek-Coder-V2-Lite comme alternative MoE ; les deux demandent environ 10 Go de VRAM avec un contexte court. Des modèles récents comme Gemma 4 12B et Qwen3.5 9B publient des scores LiveCodeBench v6, qui ne se comparent pas directement.',
           },
         ],
       },
@@ -425,8 +425,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Qwen2.5-Coder-14B-Instruct obtient 89,6 % sur HumanEval dans le <a href="https://arxiv.org/abs/2409.12186" class="text-primary hover:underline">rapport technique Qwen2.5-Coder</a>, le meilleur score des trois modèles comparés ici.</strong> Ce sont des résultats instruct publiés par l\'éditeur, pas des mesures PromptQuorum ni des résultats en Q4_K_M ; les versions locales quantifiées peuvent donner des scores légèrement différents.',
           'DeepSeek-Coder-V2-Lite-Instruct obtient 81,1 % dans le même tableau. C\'est un modèle à mélange d\'experts de 16B au total et 2,4B actifs, donc pas un modèle dense de 14B, mais son téléchargement Ollama de 8,9 Go le place dans la même classe de VRAM. L\'écart de 8,5 points sur HumanEval favorise Qwen ; DeepSeek reste une alternative raisonnable si vous l\'utilisez déjà.',
-          'StarCoder2-15B-Instruct-v0.1 obtient 67,7 % dans le même tableau. Entraîné sur The Stack v2, il convient au travail orienté dépôts de code, mais sur HumanEval il reste derrière les deux modèles ci-dessus.',
-          'Le même tableau donne aussi des scores LiveCodeBench (questions de juillet à novembre 2024) : 23,4 % pour Qwen2.5-Coder 14B, 16,3 % pour DeepSeek-Coder-V2-Lite et 12,1 % pour StarCoder2 15B. L\'ordre est le même qu\'avec HumanEval.',
+          'StarCoder2-15B-Instruct-v0.1 obtient 67,7 % dans le même tableau. Entraîné sur The Stack v2, il reste sur HumanEval derrière les deux modèles ci-dessus.',
+          'Le même tableau donne aussi des scores LiveCodeBench (questions à partir de juillet 2024) : 23,4 % pour Qwen2.5-Coder 14B, 16,3 % pour DeepSeek-Coder-V2-Lite et 12,1 % pour StarCoder2 15B. L\'ordre est le même qu\'avec HumanEval.',
         ],
         columns: [
           'Modèle',
@@ -440,13 +440,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modèle': 'StarCoder2 15B', 'HumanEval (instruct)': '67,7 %', 'LiveCodeBench': '12,1 %', 'Architecture': '15B dense' },
         ],
         image: '/images/best-14b-models-coding-humaneval-comparison-hero-fr.webp',
-        imageCaption: 'Meilleurs modèles 14B pour le code -- HumanEval (instruct, chiffres éditeurs)',
+        imageCaption: 'Modèles 14B pour le code -- HumanEval (instruct, chiffres éditeurs)',
       },
       newer: {
         title: 'Les modèles récents autour de 14B publient des scores LiveCodeBench v6',
         content: [
-          '<strong>Qwen2.5-Coder 14B date de 2024, et les modèles plus récents de la même classe de VRAM publient des scores LiveCodeBench v6 au lieu de HumanEval.</strong> La <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">fiche de Gemma 4 12B</a> de Google indique 72,0 % sur LiveCodeBench v6 et la <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">fiche de Qwen3.5-9B</a> 65,6 % (toutes deux lues le 23 décembre 2026). Les deux téléchargements Ollama sont plus petits que les 9,0 Go de Qwen2.5-Coder 14B, ce qui laisse plus de place au contexte.',
-          'Le modèle 14B le plus récent de la bibliothèque Ollama est <a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (ministral-3:14b, 9,1 Go, contexte 256K). La <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">fiche</a> de Mistral indique 64,6 % sur LiveCodeBench pour la variante raisonnement, mais aucun benchmark de code pour la variante instruct ; le tableau n\'en affiche donc pas. Qwen3-Coder n\'existe pas en 14B, et la bibliothèque Qwen3.5 d\'Ollama propose 9B et 27B mais pas de 14B.',
+          '<strong>Qwen2.5-Coder 14B date de 2024, et les modèles plus récents de la même classe de VRAM publient des scores LiveCodeBench v6 au lieu de HumanEval.</strong> La <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">fiche de Gemma 4 12B</a> de Google indique 72,0 % sur LiveCodeBench v6 et la <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">fiche de Qwen3.5-9B</a> 65,6 % (toutes deux lues le 23 décembre 2026). Les deux téléchargements Ollama sont plus petits que les 9,0 Go de Qwen2.5-Coder 14B.',
+          '<a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (ministral-3:14b, 9,1 Go, contexte 256K) est un modèle 14B récent de la bibliothèque Ollama. La <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">fiche</a> de Mistral indique 64,6 % sur LiveCodeBench pour la variante raisonnement, mais aucun benchmark de code pour la variante instruct ; le tableau n\'en affiche donc pas. Qwen3-Coder n\'existe pas en 14B, et la bibliothèque Qwen3.5 d\'Ollama propose 9B et 27B mais pas de 14B.',
           'LiveCodeBench v6 et HumanEval sont des benchmarks différents, exécutés par des éditeurs différents avec leurs propres réglages, et PromptQuorum n\'a exécuté aucun de ces modèles ; les scores sont donc des annonces d\'éditeur, pas un classement. Selon sa fiche, Qwen3.5 9B fonctionne par défaut en mode réflexion, ce qui ajoute des tokens de sortie avant la réponse.',
         ],
         columns: ['Modèle', 'Tag Ollama', 'Téléchargement', 'Contexte', 'LiveCodeBench v6'],
@@ -493,7 +493,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qwen2.5-Coder 14B peut-il fonctionner avec 8 Go de VRAM ?',
-            a: 'Pas de manière fiable. En Q4_K_M, le modèle nécessite ~10 Go de VRAM. En Q3_K_M il pourrait tenir en 8 Go, mais la baisse de qualité est perceptible. Une meilleure option pour 8 Go de VRAM est Qwen2.5-Coder 7B ou DeepSeek Coder 7B.',
+            a: 'Pas de manière fiable. En Q4_K_M, le modèle demande environ 10 Go de VRAM avec un contexte court. Le fichier Q3_K_M pèse 7,3 Go dans la bibliothèque Ollama (lu le 23 décembre 2026) ; il ne pourrait donc tenir en 8 Go qu\'avec un contexte très court. Les quantifications plus petites sacrifient en général un peu de qualité au profit de la taille ; PromptQuorum n\'a pas mesuré l\'ampleur de cette perte pour ce modèle. Une meilleure option pour 8 Go de VRAM est Qwen2.5-Coder 7B ou DeepSeek Coder 7B.',
           },
           {
             q: 'Comment se comparent Qwen2.5-Coder 14B et DeepSeek-Coder-V2-Lite sur des tâches réelles ?',
@@ -505,7 +505,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quelle quantification utiliser pour un modèle de coding 14B ?',
-            a: 'Q4_K_M est le choix courant : il conserve l\'essentiel de la qualité FP16 pour bien moins de la moitié de la mémoire, la perte variant selon le modèle et la tâche. Q5_K_M ajoute environ 1 Go de VRAM pour un plafond de qualité légèrement plus haut, utile seulement avec 12 Go+ de VRAM et des contextes courts.',
+            a: 'Q4_K_M est le choix courant : il conserve l\'essentiel de la qualité FP16 pour bien moins de la moitié de la mémoire, la perte variant selon le modèle et la tâche. Q5_K_M est indiqué à 11 Go sur la page des tags Ollama de qwen2.5-coder:14b (lue le 23 décembre 2026), soit environ 2 Go de plus que les 9,0 Go de Q4_K_M ; sur une carte de 12 Go, il reste donc peu de place pour le contexte, et il n\'a de sens qu\'à partir de 16 Go.',
           },
           {
             q: 'Existe-t-il un modèle Qwen3-Coder 14B ?',
@@ -513,7 +513,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Existe-t-il un modèle plus récent que Qwen2.5-Coder 14B pour une carte de 12 Go ?',
-            a: 'Oui. Gemma 4 12B (gemma4:12b, téléchargement 7,7–8,0 Go) et Qwen3.5 9B (qwen3.5:9b, téléchargement 6,6–7,6 Go) tiennent sur une carte de 12 Go avec plus de place pour le contexte, et Ministral 3 14B (ministral-3:14b, téléchargement 9,1 Go) est le 14B le plus récent sur Ollama. Leurs éditeurs publient des scores LiveCodeBench v6 (72,0 % pour Gemma 4 12B, 65,6 % pour Qwen3.5 9B) et non HumanEval ; PromptQuorum ne peut donc pas les classer face à Qwen2.5-Coder 14B (lu le 23 décembre 2026).',
+            a: 'Oui. Gemma 4 12B (gemma4:12b, téléchargement 7,7–8,0 Go) et Qwen3.5 9B (qwen3.5:9b, téléchargement 6,6–7,6 Go) tiennent sur une carte de 12 Go avec un téléchargement de poids plus petit, et Ministral 3 14B (ministral-3:14b, téléchargement 9,1 Go) est un 14B récent sur Ollama. Leurs éditeurs publient des scores LiveCodeBench v6 (72,0 % pour Gemma 4 12B, 65,6 % pour Qwen3.5 9B) et non HumanEval ; PromptQuorum ne peut donc pas les classer face à Qwen2.5-Coder 14B (lu le 23 décembre 2026).',
           },
         ],
       },
@@ -534,18 +534,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Model Comparisons',
     title: 'コーディングに最適な14Bモデルは？',
     seoTitle: '最適な14B LLM 2026：コーディングと汎用向け',
-    metaDescription: 'コーディング向け14B LLMはQwen2.5-Coder 14B（HumanEval 89.6%・Qwen公表値、約10 GB VRAM）。新しい9〜12Bモデル、Qwen3 14B、Phi-4をOllamaで比較。',
+    metaDescription: 'Qwen2.5-Coder 14Bは比較した3モデル中HumanEvalが最高（89.6%・Qwen公表値）、約10 GB VRAM。新しい9〜12Bモデル、Qwen3 14B、Phi-4もOllamaで比較。',
     heroImage: '/images/best-14b-models-coding-humaneval-comparison-hero-ja.webp',
     publishDate: '2026-05-18',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-23',
     leadAnswerBlock:
-      'Qwen2.5-Coder 14Bは、ここで比較する14B級コーディングモデル3つの中でHumanEvalが最も高く（89.6%、Qwen公表値）、約10 GBのVRAMが必要ですが、2024年のモデルです。Gemma 4 12Bなど新しいモデルはHumanEvalではなくLiveCodeBench v6の結果を公表しています（72.0%、Google、2026年12月23日に読み取り）。',
+      'Qwen2.5-Coder 14Bは、ここで比較する14B級コーディングモデル3つの中でHumanEvalが最も高く（89.6%、Qwen公表値）、短いコンテキストで約10 GBのVRAMが必要ですが、2024年のモデルです。Gemma 4 12Bなど新しいモデルはHumanEvalではなくLiveCodeBench v6の結果を公表しています（72.0%、Google、2026年12月23日に読み取り）。',
     quickAnswerTop: {
       ja: {
         question: 'コーディングに最適な14Bモデルは？',
-        answer: 'Qwen2.5-Coder 14Bは、ここで比較する14B級コーディングモデル3つの中でHumanEvalが最も高く、Qwen自身のレポートで89.6%です（DeepSeek-Coder-V2-Liteは81.1%、StarCoder2 15Bは67.7%）。qwen2.5-coder:14bのダウンロードは9.0 GBなので、約10 GBのVRAMを見込んでください。2024年のモデルで、新しい9〜12BモデルはLiveCodeBench v6のスコアを公表しています（2026年12月23日に読み取り）。',
+        answer: 'Qwen2.5-Coder 14Bは、ここで比較する14B級コーディングモデル3つの中でHumanEvalが最も高く、Qwen自身のレポートで89.6%です（DeepSeek-Coder-V2-Liteは81.1%、StarCoder2 15Bは67.7%）。qwen2.5-coder:14bのダウンロードは9.0 GBなので、短いコンテキストで約10 GBのVRAMを見込んでください。2024年のモデルで、新しい9〜12BモデルはLiveCodeBench v6のスコアを公表しています（2026年12月23日に読み取り）。',
         bullets: [
           'Qwen2.5-Coder 14B Instruct：HumanEval 89.6%、ダウンロード9.0 GB（ollama run qwen2.5-coder:14b）',
           'DeepSeek-Coder-V2-Lite（16B MoE、アクティブ2.4B）：HumanEval 81.1%、ダウンロード8.9 GB',
@@ -559,7 +559,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Qwen2.5-Coder 14B InstructはQwen自身のレポートでHumanEval 89.6%と、比較した3モデルで最高で、約10 GBのVRAM（ダウンロード9.0 GB）が必要です',
+          'Qwen2.5-Coder 14B InstructはQwen自身のレポートでHumanEval 89.6%と、比較した3モデルで最高で、短いコンテキストで約10 GBのVRAM（ダウンロード9.0 GB）が必要です',
           'DeepSeek-Coder-V2-Liteは16BのMixture-of-Expertsモデル（アクティブパラメータ2.4B）で、8.9 GBのダウンロードでHumanEval 81.1%です',
           'StarCoder2 15B InstructはHumanEval 67.7%で、このベンチマークでは両モデルに及びません',
           'Qwen2.5-Coder 14Bは2024年のモデルです。GoogleはGemma 4 12BのLiveCodeBench v6を72.0%、QwenはQwen3.5 9Bを65.6%と公表しており、どちらもダウンロードは小さめです（2026年12月23日に読み取り）',
@@ -568,11 +568,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Qwen2.5-Coder 14B Instructは、Qwen自身のレポートでHumanEval 89.6%を記録し、ここで比較した3つの14Bコーディングモデルの中で最高で、約10 GBのVRAMが必要です。Qwen3-Coderには密な14Bモデルはありません。',
+            text: 'Qwen2.5-Coder 14B Instructは、Qwen自身のレポートでHumanEval 89.6%を記録し、ここで比較した3つの14Bコーディングモデルの中で最高で、短いコンテキストで約10 GBのVRAMが必要です。Qwen3-Coderには密な14Bモデルはありません。',
           },
           {
             type: 'plain-terms',
-            text: '14Bのコーディングモデルをローカルで動かすなら、HumanEvalが最も高いQwen2.5-Coder 14B、またはMoEの代替としてDeepSeek-Coder-V2-Liteを選びます。どちらも約10 GBのVRAMが必要です。Gemma 4 12BやQwen3.5 9BなどはLiveCodeBench v6のスコアを公表しており、直接は比較できません。',
+            text: '14Bのコーディングモデルをローカルで動かすなら、HumanEvalが最も高いQwen2.5-Coder 14B、またはMoEの代替としてDeepSeek-Coder-V2-Liteを選びます。どちらも短いコンテキストで約10 GBのVRAMが必要です。Gemma 4 12BやQwen3.5 9BなどはLiveCodeBench v6のスコアを公表しており、直接は比較できません。',
           },
         ],
       },
@@ -581,8 +581,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Qwen2.5-Coder-14B-Instructは、<a href="https://arxiv.org/abs/2409.12186" class="text-primary hover:underline">Qwen2.5-Coder技術レポート</a>でHumanEval 89.6%を記録し、比較した3モデルで最高です。</strong>これは各社公表のinstruct結果であり、PromptQuorumの実測でもQ4_K_Mの結果でもありません。量子化したローカル版では多少異なる場合があります。',
           'DeepSeek-Coder-V2-Lite-Instructは同じ表で81.1%です。総パラメータ16B・アクティブ2.4BのMixture-of-Expertsモデルで、密な14Bモデルではありませんが、Ollamaのダウンロードが8.9 GBのため同じVRAMクラスに入ります。HumanEvalの8.5ポイント差はQwenに有利で、すでに使っているならDeepSeekも妥当な代替です。',
-          'StarCoder2-15B-Instruct-v0.1は同じ表で67.7%です。The Stack v2で学習されリポジトリ指向の作業に向きますが、HumanEvalでは上の2モデルに及びません。',
-          '同じ表にはLiveCodeBenchのスコア（2024年7月〜11月の問題）もあります。Qwen2.5-Coder 14Bは23.4%、DeepSeek-Coder-V2-Liteは16.3%、StarCoder2 15Bは12.1%で、順位はHumanEvalと同じです。',
+          'StarCoder2-15B-Instruct-v0.1は同じ表で67.7%です。The Stack v2で学習されていますが、HumanEvalでは上の2モデルに及びません。',
+          '同じ表にはLiveCodeBenchのスコア（2024年7月以降の問題）もあります。Qwen2.5-Coder 14Bは23.4%、DeepSeek-Coder-V2-Liteは16.3%、StarCoder2 15Bは12.1%で、順位はHumanEvalと同じです。',
         ],
         columns: [
           'モデル',
@@ -596,13 +596,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'モデル': 'StarCoder2 15B', 'HumanEval（instruct）': '67.7%', 'LiveCodeBench': '12.1%', 'アーキテクチャ': '15B（密）' },
         ],
         image: '/images/best-14b-models-coding-humaneval-comparison-hero-ja.webp',
-        imageCaption: 'コーディング向け最適14Bモデル -- HumanEval（instruct、各社公表値）',
+        imageCaption: 'コーディング向け14Bモデル -- HumanEval（instruct、各社公表値）',
       },
       newer: {
         title: '14B前後の新しいモデルはLiveCodeBench v6のスコアを公表',
         content: [
-          '<strong>Qwen2.5-Coder 14Bは2024年のモデルで、同じVRAMクラスの新しいモデルはHumanEvalではなくLiveCodeBench v6のスコアを公表しています。</strong>Googleの<a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">Gemma 4 12Bのモデルカード</a>は72.0%、<a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">Qwen3.5-9Bのモデルカード</a>は65.6%とLiveCodeBench v6の値を載せています（いずれも2026年12月23日に読み取り）。どちらのOllamaダウンロードもQwen2.5-Coder 14Bの9.0 GBより小さく、コンテキストに回せる余裕が大きくなります。',
-          'Ollamaライブラリで最も新しい14Bモデルは<a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a>（ministral-3:14b、9.1 GB、コンテキスト256K）です。Mistralの<a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">モデルカード</a>はreasoning版のLiveCodeBenchを64.6%と載せていますが、instruct版にはコーディングのベンチマークがないため、表には値を入れていません。Qwen3-Coderに14Bはなく、OllamaのQwen3.5ライブラリには9Bと27Bはあるものの14Bはありません。',
+          '<strong>Qwen2.5-Coder 14Bは2024年のモデルで、同じVRAMクラスの新しいモデルはHumanEvalではなくLiveCodeBench v6のスコアを公表しています。</strong>Googleの<a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">Gemma 4 12Bのモデルカード</a>は72.0%、<a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">Qwen3.5-9Bのモデルカード</a>は65.6%とLiveCodeBench v6の値を載せています（いずれも2026年12月23日に読み取り）。どちらのOllamaダウンロードもQwen2.5-Coder 14Bの9.0 GBより小さくなっています。',
+          '<a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a>（ministral-3:14b、9.1 GB、コンテキスト256K）は、Ollamaライブラリにある比較的新しい14Bモデルです。Mistralの<a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">モデルカード</a>はreasoning版のLiveCodeBenchを64.6%と載せていますが、instruct版にはコーディングのベンチマークがないため、表には値を入れていません。Qwen3-Coderに14Bはなく、OllamaのQwen3.5ライブラリには9Bと27Bはあるものの14Bはありません。',
           'LiveCodeBench v6とHumanEvalは別のベンチマークで、各社が独自の設定で実行した値です。PromptQuorumはこれらのモデルを実行していないため、数値は各社の主張であり順位表ではありません。モデルカードによると、Qwen3.5 9Bは標準でthinkingモードで動作し、回答の前に出力トークンが増えます。',
         ],
         columns: ['モデル', 'Ollamaタグ', 'ダウンロード', 'コンテキスト', 'LiveCodeBench v6'],
@@ -627,7 +627,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '汎用14Bモデルのおすすめ：Qwen3 14BとPhi-4',
         content: [
           '<strong>コーディング以外の用途では、Ollamaの主な汎用14BモデルはQwen3 14B（qwen3:14b、ダウンロード9.3 GB、コンテキスト40K）とPhi-4（phi4:14b、9.1 GB、コンテキスト16K）です。</strong>どちらも標準のQ4量子化で12 GBカードに収まり、上記のコーディング向けモデルと同じVRAMクラスです。',
-          '<a href="https://arxiv.org/abs/2505.09388" class="text-primary hover:underline">Qwen3の技術レポート</a>では、Qwen3-14Bの非thinkingモードのLiveCodeBench v5は29.0、Phi-4は25.2で、Qwenはthinking有効時を63.5と公表しています。<a href="https://huggingface.co/Qwen/Qwen3-14B" class="text-primary hover:underline">Qwen3-14Bのモデルカード</a>は100以上の言語と方言への対応を挙げており、<a href="https://huggingface.co/microsoft/phi-4" class="text-primary hover:underline">Phi-4のモデルカード</a>はPhi-4が主に英語のテキストで学習され、英語以外では性能が下がると述べています（いずれも2026年12月23日に読み取り）。日本語で使う場合は、この記述が目安になります。PromptQuorumは汎用モデル同士の直接のベンチマークは行っていません。',
+          '<a href="https://arxiv.org/abs/2505.09388" class="text-primary hover:underline">Qwen3の技術レポート</a>では、Qwen3-14Bの非thinkingモードのLiveCodeBench v5は29.0、Phi-4は25.2で、Qwenはthinking有効時を63.5と公表しています。<a href="https://huggingface.co/Qwen/Qwen3-14B" class="text-primary hover:underline">Qwen3-14Bのモデルカード</a>は100以上の言語と方言への対応を挙げており、<a href="https://huggingface.co/microsoft/phi-4" class="text-primary hover:underline">Phi-4のモデルカード</a>はPhi-4が主に英語のテキストで学習され、英語以外では性能が下がると述べています（いずれも2026年12月23日に読み取り）。PromptQuorumは汎用モデル同士の直接のベンチマークは行っていません。',
         ],
         columns: ['モデル', 'Ollamaタグ', 'ダウンロード', 'コンテキスト'],
         rows: [
@@ -649,7 +649,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qwen2.5-Coder 14Bは8 GB VRAMで動作しますか？',
-            a: '確実には動作しません。Q4_K_Mではモデルに~10 GB VRAMが必要です。Q3_K_Mなら8 GBに収まりますが品質低下が目立ちます。8 GB VRAMにはQwen2.5-Coder 7BまたはDeepSeek Coder 7Bがより良い選択肢です。',
+            a: '確実には動作しません。Q4_K_Mでは、短いコンテキストで約10 GBのVRAMが必要です。Q3_K_MのファイルはOllamaライブラリで7.3 GBのため（2026年12月23日に読み取り）、非常に短いコンテキストに限って8 GBに収められる可能性があります。量子化を小さくすると一般にサイズと引き換えに品質が下がりますが、このモデルでどの程度かはPromptQuorumでは測定していません。8 GB VRAMにはQwen2.5-Coder 7BまたはDeepSeek Coder 7Bがより良い選択肢です。',
           },
           {
             q: 'Qwen2.5-Coder 14BとDeepSeek-Coder-V2-Liteは実際のタスクでどう違いますか？',
@@ -661,7 +661,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '14Bコーディングモデルにはどの量子化を使うべきですか？',
-            a: 'Q4_K_Mが一般的な標準です。FP16の品質の大部分を保ちつつメモリは半分をかなり下回りますが、損失はモデルやタスクによって異なります。Q5_K_Mは約1 GB多くVRAMを使い品質の上限がわずかに上がるため、12 GB以上のVRAMで短いコンテキストの場合にのみ価値があります。',
+            a: 'Q4_K_Mが一般的な標準です。FP16の品質の大部分を保ちつつメモリは半分をかなり下回りますが、損失はモデルやタスクによって異なります。Q5_K_MはOllamaライブラリ（qwen2.5-coder:14bのタグページ、2026年12月23日に読み取り）で11 GBと表記され、Q4_K_M（9.0 GB）より約2 GB大きいため、12 GBカードでは余裕がほとんどありません。16 GB以上の場合に限り検討する価値があります。',
           },
           {
             q: 'Qwen3-Coder 14Bモデルは存在しますか？',
@@ -669,7 +669,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '12 GBカード向けに、Qwen2.5-Coder 14Bより新しいモデルはありますか？',
-            a: 'はい。Gemma 4 12B（gemma4:12b、ダウンロード7.7〜8.0 GB）とQwen3.5 9B（qwen3.5:9b、ダウンロード6.6〜7.6 GB）は12 GBカードに収まり、コンテキストの余裕も大きくなります。Ministral 3 14B（ministral-3:14b、ダウンロード9.1 GB）はOllamaで最も新しい14Bです。各社が公表しているのはHumanEvalではなくLiveCodeBench v6のスコア（Gemma 4 12Bは72.0%、Qwen3.5 9Bは65.6%）なので、PromptQuorumはQwen2.5-Coder 14Bとの順位付けはできません（2026年12月23日に読み取り）。',
+            a: 'はい。Gemma 4 12B（gemma4:12b、ダウンロード7.7〜8.0 GB）とQwen3.5 9B（qwen3.5:9b、ダウンロード6.6〜7.6 GB）は12 GBカードに収まり、重みのダウンロードも小さくなっています。Ministral 3 14B（ministral-3:14b、ダウンロード9.1 GB）はOllamaにある比較的新しい14Bです。各社が公表しているのはHumanEvalではなくLiveCodeBench v6のスコア（Gemma 4 12Bは72.0%、Qwen3.5 9Bは65.6%）なので、PromptQuorumはQwen2.5-Coder 14Bとの順位付けはできません（2026年12月23日に読み取り）。',
           },
         ],
       },
@@ -690,18 +690,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Model Comparisons',
     title: '编程最佳14B模型是哪款？',
     seoTitle: '2026年最佳14B模型（LLM）：编程与通用场景对比',
-    metaDescription: '编程首选14B大模型是Qwen2.5-Coder 14B：HumanEval 89.6%（Qwen公布），约10 GB显存。另比较较新的9–12B模型、Qwen3 14B与Phi-4（Ollama）。',
+    metaDescription: '编程用14B模型：Qwen2.5-Coder 14B 在三款对比模型中 HumanEval 最高（89.6%，Qwen公布），约10 GB显存。另比较较新的9–12B模型、Qwen3 14B与Phi-4（Ollama）。',
     heroImage: '/images/best-14b-models-coding-humaneval-comparison-hero-zh.webp',
     publishDate: '2026-05-18',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-23',
     leadAnswerBlock:
-      '在这里比较的三款14B级编程模型中，Qwen2.5-Coder 14B 的 HumanEval 得分最高（89.6%，Qwen公布），约需10 GB显存，但它发布于2024年；Gemma 4 12B 等较新的模型改为公布 LiveCodeBench v6 成绩（72.0%，Google，2026年12月23日阅读）。',
+      '在这里比较的三款14B级编程模型中，Qwen2.5-Coder 14B 的 HumanEval 得分最高（89.6%，Qwen公布），在较短上下文下约需10 GB显存，但它发布于2024年；Gemma 4 12B 等较新的模型改为公布 LiveCodeBench v6 成绩（72.0%，Google，2026年12月23日阅读）。',
     quickAnswerTop: {
       zh: {
         question: '编程最佳14B模型是哪款？',
-        answer: '在这里比较的三款14B级编程模型中，Qwen2.5-Coder 14B 的 HumanEval 得分最高：Qwen 自己的报告给出 89.6%，DeepSeek-Coder-V2-Lite 为 81.1%，StarCoder2 15B 为 67.7%。qwen2.5-coder:14b 的下载大小为 9.0 GB，请预留约 10 GB 显存。该模型发布于2024年，较新的9–12B模型改为公布 LiveCodeBench v6 成绩（2026年12月23日阅读）。',
+        answer: '在这里比较的三款14B级编程模型中，Qwen2.5-Coder 14B 的 HumanEval 得分最高：Qwen 自己的报告给出 89.6%，DeepSeek-Coder-V2-Lite 为 81.1%，StarCoder2 15B 为 67.7%。qwen2.5-coder:14b 的下载大小为 9.0 GB，较短上下文下请预留约 10 GB 显存。该模型发布于2024年，较新的9–12B模型改为公布 LiveCodeBench v6 成绩（2026年12月23日阅读）。',
         bullets: [
           'Qwen2.5-Coder 14B Instruct：HumanEval 89.6%，下载 9.0 GB（ollama run qwen2.5-coder:14b）',
           'DeepSeek-Coder-V2-Lite（16B MoE，激活 2.4B）：HumanEval 81.1%，下载 8.9 GB',
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '在 Qwen 自己的报告中，Qwen2.5-Coder 14B Instruct 的 HumanEval 为 89.6%，是本文对比的三款模型中最高的，需要约 10 GB 显存（下载 9.0 GB）',
+          '在 Qwen 自己的报告中，Qwen2.5-Coder 14B Instruct 的 HumanEval 为 89.6%，是本文对比的三款模型中最高的，在较短上下文下需要约 10 GB 显存（下载 9.0 GB）',
           'DeepSeek-Coder-V2-Lite 是 16B 混合专家模型（2.4B 激活参数），下载 8.9 GB，HumanEval 为 81.1%',
           'StarCoder2 15B Instruct 的 HumanEval 为 67.7%，在该基准上落后于另外两款',
           'Qwen2.5-Coder 14B 发布于2024年：Google 公布 Gemma 4 12B 的 LiveCodeBench v6 为 72.0%，Qwen 公布 Qwen3.5 9B 为 65.6%，两者下载体积都更小（2026年12月23日阅读）',
@@ -724,11 +724,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '在 Qwen 自己的报告中，Qwen2.5-Coder 14B Instruct 的 HumanEval 为 89.6%，是本文对比的三款 14B 编程模型中最高的，需要约 10 GB 显存；Qwen3-Coder 没有 14B 稠密版本。',
+            text: '在 Qwen 自己的报告中，Qwen2.5-Coder 14B Instruct 的 HumanEval 为 89.6%，是本文对比的三款 14B 编程模型中最高的，在较短上下文下需要约 10 GB 显存；Qwen3-Coder 没有 14B 稠密版本。',
           },
           {
             type: 'plain-terms',
-            text: '想在本地运行14B编程模型，可选 HumanEval 得分最高的 Qwen2.5-Coder 14B，或作为 MoE 替代的 DeepSeek-Coder-V2-Lite；两者都需要约 10 GB 显存。Gemma 4 12B 和 Qwen3.5 9B 等较新模型公布的是 LiveCodeBench v6 成绩，无法直接比较。',
+            text: '想在本地运行14B编程模型，可选 HumanEval 得分最高的 Qwen2.5-Coder 14B，或作为 MoE 替代的 DeepSeek-Coder-V2-Lite；两者在较短上下文下都需要约 10 GB 显存。Gemma 4 12B 和 Qwen3.5 9B 等较新模型公布的是 LiveCodeBench v6 成绩，无法直接比较。',
           },
         ],
       },
@@ -737,8 +737,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>在<a href="https://arxiv.org/abs/2409.12186" class="text-primary hover:underline">Qwen2.5-Coder 技术报告</a>中，Qwen2.5-Coder-14B-Instruct 的 HumanEval 为 89.6%，是本文对比的三款模型中最高的。</strong>这些是厂商公布的 instruct 结果，并非 PromptQuorum 实测，也不是 Q4_K_M 的结果；量化后的本地版本得分可能略有不同。',
           'DeepSeek-Coder-V2-Lite-Instruct 在同一张表中为 81.1%。它是总参数 16B、激活 2.4B 的混合专家模型，不是稠密 14B 模型，但 8.9 GB 的 Ollama 下载使其属于同一显存档次。HumanEval 上 8.5 分的差距对 Qwen 有利；如果你已经在用 DeepSeek，它仍是合理的替代。',
-          'StarCoder2-15B-Instruct-v0.1 在同一张表中为 67.7%。它基于 The Stack v2 训练，适合面向代码仓库的工作，但在 HumanEval 上落后于上述两款模型。',
-          '同一张表还列出了 LiveCodeBench 成绩（2024年7月至11月的题目）：Qwen2.5-Coder 14B 为 23.4%，DeepSeek-Coder-V2-Lite 为 16.3%，StarCoder2 15B 为 12.1%。排名与 HumanEval 一致。',
+          'StarCoder2-15B-Instruct-v0.1 在同一张表中为 67.7%。它基于 The Stack v2 训练，但在 HumanEval 上落后于上述两款模型。',
+          '同一张表还列出了 LiveCodeBench 成绩（2024年7月起的题目）：Qwen2.5-Coder 14B 为 23.4%，DeepSeek-Coder-V2-Lite 为 16.3%，StarCoder2 15B 为 12.1%。排名与 HumanEval 一致。',
         ],
         columns: [
           '模型',
@@ -752,13 +752,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '模型': 'StarCoder2 15B', 'HumanEval（instruct）': '67.7%', 'LiveCodeBench': '12.1%', '架构': '15B 稠密' },
         ],
         image: '/images/best-14b-models-coding-humaneval-comparison-hero-zh.webp',
-        imageCaption: '编程最佳14B模型 -- HumanEval（instruct，厂商公布）',
+        imageCaption: '编程用14B模型 -- HumanEval（instruct，厂商公布）',
       },
       newer: {
         title: '14B附近的较新模型公布的是 LiveCodeBench v6 成绩',
         content: [
-          '<strong>Qwen2.5-Coder 14B 发布于2024年，同一显存档位的较新模型公布的是 LiveCodeBench v6 成绩，而不是 HumanEval。</strong>Google 的<a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">Gemma 4 12B 模型卡</a>列出 LiveCodeBench v6 为 72.0%，<a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">Qwen3.5-9B 模型卡</a>列出 65.6%（均于2026年12月23日阅读）。两者的 Ollama 下载体积都小于 Qwen2.5-Coder 14B 的 9.0 GB，为上下文留出更多空间。',
-          'Ollama 库中最新的14B模型是<a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a>（ministral-3:14b，9.1 GB，256K 上下文）。Mistral 的<a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">模型卡</a>给出推理版本的 LiveCodeBench 为 64.6%，但 instruct 版本没有编程基准，因此表中未列数值。Qwen3-Coder 没有14B版本，Ollama 上的 Qwen3.5 库有 9B 和 27B，但没有 14B。',
+          '<strong>Qwen2.5-Coder 14B 发布于2024年，同一显存档位的较新模型公布的是 LiveCodeBench v6 成绩，而不是 HumanEval。</strong>Google 的<a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">Gemma 4 12B 模型卡</a>列出 LiveCodeBench v6 为 72.0%，<a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">Qwen3.5-9B 模型卡</a>列出 65.6%（均于2026年12月23日阅读）。两者的 Ollama 下载体积都小于 Qwen2.5-Coder 14B 的 9.0 GB。',
+          '<a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a>（ministral-3:14b，9.1 GB，256K 上下文）是 Ollama 库中较新的14B模型。Mistral 的<a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">模型卡</a>给出推理版本的 LiveCodeBench 为 64.6%，但 instruct 版本没有编程基准，因此表中未列数值。Qwen3-Coder 没有14B版本，Ollama 上的 Qwen3.5 库有 9B 和 27B，但没有 14B。',
           'LiveCodeBench v6 与 HumanEval 是不同的基准，由不同厂商按各自设置运行，PromptQuorum 没有运行过这些模型，因此这些数值只是各厂商的说法，不是排名。根据其模型卡，Qwen3.5 9B 默认运行在思考模式，会在回答前多产生输出令牌。',
         ],
         columns: ['模型', 'Ollama标签', '下载大小', '上下文', 'LiveCodeBench v6'],
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qwen2.5-Coder 14B 能在8 GB VRAM 上运行吗？',
-            a: '不能可靠运行。Q4_K_M 下模型需要约10 GB VRAM。使用 Q3_K_M 可以勉强塞入8 GB，但质量下降明显。8 GB VRAM 的更好选择是 Qwen2.5-Coder 7B 或 DeepSeek Coder 7B。',
+            a: '不能可靠运行。Q4_K_M 下模型在较短上下文时需要约 10 GB VRAM。Q3_K_M 文件在 Ollama 库中为 7.3 GB（2026年12月23日阅读），因此只有在上下文非常短时才有可能装进 8 GB。更小的量化通常会以质量换体积；对该模型损失多少，PromptQuorum 没有测量。8 GB VRAM 的更好选择是 Qwen2.5-Coder 7B 或 DeepSeek Coder 7B。',
           },
           {
             q: 'Qwen2.5-Coder 14B 和 DeepSeek-Coder-V2-Lite 在实际任务上有何差异？',
@@ -817,7 +817,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '14B编程模型应使用哪种量化？',
-            a: 'Q4_K_M 是常用的默认选择：它以远不到一半的内存保留 FP16 的大部分质量，但损失因模型和任务而异。Q5_K_M 多占约 1 GB 显存，质量上限略高，仅在有 12 GB 以上显存且上下文较短时才值得。',
+            a: 'Q4_K_M 是常用的默认选择：它以远不到一半的内存保留 FP16 的大部分质量，但损失因模型和任务而异。Q5_K_M 在 Ollama 库中标注为 11 GB（qwen2.5-coder:14b 标签页，2026年12月23日阅读），比 Q4_K_M 的 9.0 GB 大约多 2 GB，因此在 12 GB 显卡上几乎没有留给上下文的空间；只有 16 GB 或更多显存时才有意义。',
           },
           {
             q: '有Qwen3-Coder 14B模型吗？',
@@ -825,7 +825,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '针对12 GB显卡，有比 Qwen2.5-Coder 14B 更新的模型吗？',
-            a: '有。Gemma 4 12B（gemma4:12b，下载 7.7–8.0 GB）和 Qwen3.5 9B（qwen3.5:9b，下载 6.6–7.6 GB）都能装进 12 GB 显卡，并为上下文留出更多空间；Ministral 3 14B（ministral-3:14b，下载 9.1 GB）是 Ollama 上最新的14B模型。它们的厂商公布的是 LiveCodeBench v6 成绩（Gemma 4 12B 为 72.0%，Qwen3.5 9B 为 65.6%），而不是 HumanEval，因此 PromptQuorum 无法将它们与 Qwen2.5-Coder 14B 排名比较（2026年12月23日阅读）。',
+            a: '有。Gemma 4 12B（gemma4:12b，下载 7.7–8.0 GB）和 Qwen3.5 9B（qwen3.5:9b，下载 6.6–7.6 GB）都能装进 12 GB 显卡，权重下载体积也更小；Ministral 3 14B（ministral-3:14b，下载 9.1 GB）是 Ollama 上较新的14B模型。它们的厂商公布的是 LiveCodeBench v6 成绩（Gemma 4 12B 为 72.0%，Qwen3.5 9B 为 65.6%），而不是 HumanEval，因此 PromptQuorum 无法将它们与 Qwen2.5-Coder 14B 排名比较（2026年12月23日阅读）。',
           },
         ],
       },
@@ -846,18 +846,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Model Comparisons',
     title: '¿El mejor modelo 14B para coding?',
     seoTitle: 'Mejores LLM de 14B en 2026: coding y uso general',
-    metaDescription: 'Mejor LLM de 14B para coding: Qwen2.5-Coder 14B, 89,6 % en HumanEval (cifra de Qwen), ~10 GB de VRAM. Modelos nuevos de 9–12B, Qwen3 14B y Phi-4 en Ollama.',
+    metaDescription: '¿Mejor LLM de 14B para coding? Qwen2.5-Coder 14B tiene el HumanEval más alto de 3 modelos (89,6 %, según Qwen), ~10 GB de VRAM. Modelos 9–12B comparados.',
     heroImage: '/images/best-14b-models-coding-humaneval-comparison-hero-es.webp',
     publishDate: '2026-05-18',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-23',
     leadAnswerBlock:
-      'Qwen2.5-Coder 14B obtiene la mejor puntuación HumanEval de tres modelos de código de 14B (89,6 %, cifra de Qwen) con unos 10 GB de VRAM, pero es de 2024; modelos nuevos como Gemma 4 12B publican LiveCodeBench v6 (72,0 %, Google, leído el 23 de diciembre de 2026).',
+      'Qwen2.5-Coder 14B obtiene la mejor puntuación HumanEval de tres modelos de código 14B (89,6 %, cifra de Qwen) con unos 10 GB de VRAM (contexto corto), pero de 2024; Gemma 4 12B, más nuevo, publica LiveCodeBench v6 (72,0 %, Google, leído el 23 de diciembre de 2026).',
     quickAnswerTop: {
       es: {
         question: '¿Cuál es el mejor modelo 14B para coding?',
-        answer: 'Qwen2.5-Coder 14B tiene la puntuación más alta en HumanEval de los tres modelos de código de 14B comparados aquí: 89,6 % en el informe de Qwen, frente a 81,1 % de DeepSeek-Coder-V2-Lite y 67,7 % de StarCoder2 15B. La descarga de qwen2.5-coder:14b ocupa 9,0 GB; cuenta con unos 10 GB de VRAM. El modelo es de 2024, y los modelos más nuevos de 9–12B publican en cambio resultados de LiveCodeBench v6 (leído el 23 de diciembre de 2026).',
+        answer: 'Qwen2.5-Coder 14B tiene la puntuación más alta en HumanEval de los tres modelos de código de 14B comparados aquí: 89,6 % en el informe de Qwen, frente a 81,1 % de DeepSeek-Coder-V2-Lite y 67,7 % de StarCoder2 15B. La descarga de qwen2.5-coder:14b ocupa 9,0 GB; con contexto corto, cuenta con unos 10 GB de VRAM. El modelo es de 2024, y los modelos más nuevos de 9–12B publican en cambio resultados de LiveCodeBench v6 (leído el 23 de diciembre de 2026).',
         bullets: [
           'Qwen2.5-Coder 14B Instruct: 89,6 % HumanEval, descarga de 9,0 GB (ollama run qwen2.5-coder:14b)',
           'DeepSeek-Coder-V2-Lite (16B MoE, 2,4B activos): 81,1 % HumanEval, descarga de 8,9 GB',
@@ -871,7 +871,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Qwen2.5-Coder 14B Instruct obtiene 89,6 % en HumanEval en el informe de Qwen, la cifra más alta de los tres modelos comparados aquí, y necesita unos 10 GB de VRAM (descarga de 9,0 GB)',
+          'Qwen2.5-Coder 14B Instruct obtiene 89,6 % en HumanEval en el informe de Qwen, la cifra más alta de los tres modelos comparados aquí, y necesita unos 10 GB de VRAM con contexto corto (descarga de 9,0 GB)',
           'DeepSeek-Coder-V2-Lite es un modelo de mezcla de expertos de 16B (2,4B de parámetros activos) que obtiene 81,1 % en HumanEval con una descarga de 8,9 GB',
           'StarCoder2 15B Instruct obtiene 67,7 % en HumanEval y queda por detrás de ambos en este benchmark',
           'Qwen2.5-Coder 14B es de 2024: Google indica 72,0 % en LiveCodeBench v6 para Gemma 4 12B y Qwen 65,6 % para Qwen3.5 9B, ambas descargas más pequeñas (leído el 23 de diciembre de 2026)',
@@ -880,11 +880,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Qwen2.5-Coder 14B Instruct obtiene 89,6 % en HumanEval en el propio informe de Qwen, la cifra más alta de los tres modelos de coding 14B comparados aquí, y necesita unos 10 GB de VRAM; Qwen3-Coder no tiene versión densa de 14B.',
+            text: 'Qwen2.5-Coder 14B Instruct obtiene 89,6 % en HumanEval en el propio informe de Qwen, la cifra más alta de los tres modelos de coding 14B comparados aquí, y necesita unos 10 GB de VRAM con contexto corto; Qwen3-Coder no tiene versión densa de 14B.',
           },
           {
             type: 'plain-terms',
-            text: 'Para ejecutar un modelo de código de 14B en local, elige Qwen2.5-Coder 14B por la mejor puntuación en HumanEval o DeepSeek-Coder-V2-Lite como alternativa MoE; ambos necesitan unos 10 GB de VRAM. Modelos más nuevos como Gemma 4 12B y Qwen3.5 9B publican resultados de LiveCodeBench v6, que no se pueden comparar directamente.',
+            text: 'Para ejecutar un modelo de código de 14B en local, elige Qwen2.5-Coder 14B por la mejor puntuación en HumanEval o DeepSeek-Coder-V2-Lite como alternativa MoE; ambos necesitan unos 10 GB de VRAM con contexto corto. Modelos más nuevos como Gemma 4 12B y Qwen3.5 9B publican resultados de LiveCodeBench v6, que no se pueden comparar directamente.',
           },
         ],
       },
@@ -893,8 +893,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Qwen2.5-Coder-14B-Instruct obtiene 89,6 % en HumanEval en el <a href="https://arxiv.org/abs/2409.12186" class="text-primary hover:underline">informe técnico de Qwen2.5-Coder</a>, la cifra más alta de los tres modelos comparados aquí.</strong> Son resultados instruct publicados por el fabricante, no mediciones de PromptQuorum ni resultados en Q4_K_M; las versiones locales cuantizadas pueden puntuar algo distinto.',
           'DeepSeek-Coder-V2-Lite-Instruct obtiene 81,1 % en la misma tabla. Es un modelo de mezcla de expertos con 16B en total y 2,4B activos, por lo que no es un modelo denso de 14B, pero su descarga de 8,9 GB en Ollama lo sitúa en la misma clase de VRAM. La diferencia de 8,5 puntos en HumanEval favorece a Qwen; DeepSeek sigue siendo una alternativa razonable si ya lo usas.',
-          'StarCoder2-15B-Instruct-v0.1 obtiene 67,7 % en la misma tabla. Se entrenó con The Stack v2 y encaja en trabajo orientado a repositorios, pero en HumanEval queda por detrás de los dos anteriores.',
-          'La misma tabla incluye resultados de LiveCodeBench (preguntas de julio a noviembre de 2024): 23,4 % para Qwen2.5-Coder 14B, 16,3 % para DeepSeek-Coder-V2-Lite y 12,1 % para StarCoder2 15B. El orden coincide con el de HumanEval.',
+          'StarCoder2-15B-Instruct-v0.1 obtiene 67,7 % en la misma tabla. Se entrenó con The Stack v2, pero en HumanEval queda por detrás de los dos anteriores.',
+          'La misma tabla incluye resultados de LiveCodeBench (preguntas a partir de julio de 2024): 23,4 % para Qwen2.5-Coder 14B, 16,3 % para DeepSeek-Coder-V2-Lite y 12,1 % para StarCoder2 15B. El orden coincide con el de HumanEval.',
         ],
         columns: [
           'Modelo',
@@ -908,13 +908,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modelo': 'StarCoder2 15B', 'HumanEval (instruct)': '67,7 %', 'LiveCodeBench': '12,1 %', 'Arquitectura': '15B denso' },
         ],
         image: '/images/best-14b-models-coding-humaneval-comparison-hero-es.webp',
-        imageCaption: 'Mejores modelos 14B para programar -- HumanEval (instruct, cifras del fabricante)',
+        imageCaption: 'Modelos 14B para programar -- HumanEval (instruct, cifras del fabricante)',
       },
       newer: {
         title: 'Los modelos nuevos cercanos a 14B publican resultados de LiveCodeBench v6',
         content: [
-          '<strong>Qwen2.5-Coder 14B es de 2024, y los modelos más nuevos de la misma clase de VRAM publican resultados de LiveCodeBench v6 en lugar de HumanEval.</strong> La <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">ficha de Gemma 4 12B</a> de Google indica 72,0 % en LiveCodeBench v6 y la <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">ficha de Qwen3.5-9B</a> 65,6 % (ambas leídas el 23 de diciembre de 2026). Las dos descargas de Ollama son más pequeñas que los 9,0 GB de Qwen2.5-Coder 14B, lo que deja más espacio para el contexto.',
-          'El modelo de 14B más reciente de la biblioteca de Ollama es <a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (ministral-3:14b, 9,1 GB, contexto de 256K). La <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">ficha</a> de Mistral indica 64,6 % en LiveCodeBench para la variante de razonamiento, pero ningún benchmark de código para la variante instruct, por lo que la tabla no muestra ninguno. Qwen3-Coder no existe en 14B, y la biblioteca Qwen3.5 de Ollama lista 9B y 27B, pero no 14B.',
+          '<strong>Qwen2.5-Coder 14B es de 2024, y los modelos más nuevos de la misma clase de VRAM publican resultados de LiveCodeBench v6 en lugar de HumanEval.</strong> La <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">ficha de Gemma 4 12B</a> de Google indica 72,0 % en LiveCodeBench v6 y la <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">ficha de Qwen3.5-9B</a> 65,6 % (ambas leídas el 23 de diciembre de 2026). Las dos descargas de Ollama son más pequeñas que los 9,0 GB de Qwen2.5-Coder 14B.',
+          '<a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (ministral-3:14b, 9,1 GB, contexto de 256K) es un modelo de 14B reciente de la biblioteca de Ollama. La <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">ficha</a> de Mistral indica 64,6 % en LiveCodeBench para la variante de razonamiento, pero ningún benchmark de código para la variante instruct, por lo que la tabla no muestra ninguno. Qwen3-Coder no existe en 14B, y la biblioteca Qwen3.5 de Ollama lista 9B y 27B, pero no 14B.',
           'LiveCodeBench v6 y HumanEval son benchmarks distintos, ejecutados por fabricantes distintos con sus propios ajustes, y PromptQuorum no ha ejecutado ninguno de estos modelos; por eso las cifras son afirmaciones de cada fabricante y no una clasificación. Según su ficha, Qwen3.5 9B funciona por defecto en modo de razonamiento, lo que añade tokens de salida antes de la respuesta.',
         ],
         columns: ['Modelo', 'Etiqueta de Ollama', 'Descarga', 'Contexto', 'LiveCodeBench v6'],
@@ -961,7 +961,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Puede Qwen2.5-Coder 14B correr con 8 GB de VRAM?',
-            a: 'No de forma fiable. En Q4_K_M el modelo necesita ~10 GB de VRAM. Podrías usar Q3_K_M para ajustarlo a 8 GB, pero la caída de calidad es notable. Una mejor opción para 8 GB de VRAM es Qwen2.5-Coder 7B o DeepSeek Coder 7B.',
+            a: 'No de forma fiable. En Q4_K_M el modelo necesita unos 10 GB de VRAM con contexto corto. El archivo Q3_K_M ocupa 7,3 GB en la biblioteca de Ollama (leído el 23 de diciembre de 2026), por lo que solo podría caber en 8 GB con un contexto muy corto. Las cuantizaciones más pequeñas suelen sacrificar algo de calidad por tamaño; PromptQuorum no ha medido cuánta con este modelo. Una mejor opción para 8 GB de VRAM es Qwen2.5-Coder 7B o DeepSeek Coder 7B.',
           },
           {
             q: '¿Cómo se compara Qwen2.5-Coder 14B con DeepSeek-Coder-V2-Lite en tareas reales?',
@@ -973,7 +973,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué cuantización debo usar para un modelo de coding 14B?',
-            a: 'Q4_K_M es el valor habitual: conserva la mayor parte de la calidad FP16 con bastante menos de la mitad de la memoria, aunque la pérdida varía según el modelo y la tarea. Q5_K_M añade aproximadamente 1 GB de VRAM para un techo de calidad algo mayor, y solo compensa con 12+ GB de VRAM y contextos cortos.',
+            a: 'Q4_K_M es el valor habitual: conserva la mayor parte de la calidad FP16 con bastante menos de la mitad de la memoria, aunque la pérdida varía según el modelo y la tarea. Q5_K_M figura con 11 GB en la página de etiquetas de Ollama de qwen2.5-coder:14b (leída el 23 de diciembre de 2026), unos 2 GB más que los 9,0 GB de Q4_K_M; en una tarjeta de 12 GB queda poco espacio para el contexto, así que solo tiene sentido con 16 GB o más.',
           },
           {
             q: '¿Existe un modelo Qwen3-Coder 14B?',
@@ -981,7 +981,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Hay un modelo más nuevo que Qwen2.5-Coder 14B para una tarjeta de 12 GB?',
-            a: 'Sí. Gemma 4 12B (gemma4:12b, descarga 7,7–8,0 GB) y Qwen3.5 9B (qwen3.5:9b, descarga 6,6–7,6 GB) caben en una tarjeta de 12 GB con más espacio para el contexto, y Ministral 3 14B (ministral-3:14b, descarga 9,1 GB) es el 14B más reciente en Ollama. Sus fabricantes publican resultados de LiveCodeBench v6 (72,0 % para Gemma 4 12B, 65,6 % para Qwen3.5 9B), no de HumanEval, así que PromptQuorum no puede clasificarlos frente a Qwen2.5-Coder 14B (leído el 23 de diciembre de 2026).',
+            a: 'Sí. Gemma 4 12B (gemma4:12b, descarga 7,7–8,0 GB) y Qwen3.5 9B (qwen3.5:9b, descarga 6,6–7,6 GB) caben en una tarjeta de 12 GB con una descarga de pesos más pequeña, y Ministral 3 14B (ministral-3:14b, descarga 9,1 GB) es un 14B reciente en Ollama. Sus fabricantes publican resultados de LiveCodeBench v6 (72,0 % para Gemma 4 12B, 65,6 % para Qwen3.5 9B), no de HumanEval, así que PromptQuorum no puede clasificarlos frente a Qwen2.5-Coder 14B (leído el 23 de diciembre de 2026).',
           },
         ],
       },
@@ -1002,18 +1002,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Model Comparisons',
     title: 'Qual é o melhor modelo 14B para programação?',
     seoTitle: 'Melhores LLMs de 14B em 2026: programação e uso geral',
-    metaDescription: 'Melhor LLM de 14B para programar: Qwen2.5-Coder 14B, 89,6% no HumanEval (dado da Qwen), ~10 GB de VRAM. Modelos novos de 9–12B, Qwen3 14B e Phi-4.',
+    metaDescription: 'Melhor LLM de 14B para programar? O Qwen2.5-Coder 14B tem o maior HumanEval de 3 modelos (89,6%, dado da Qwen), ~10 GB de VRAM. Modelos 9–12B comparados.',
     heroImage: '/images/best-14b-models-coding-humaneval-comparison-hero-pt.webp',
     publishDate: '2026-05-18',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-23',
     leadAnswerBlock:
-      'O Qwen2.5-Coder 14B tem a melhor pontuação no HumanEval de três modelos de código de 14B (89,6%, número da Qwen) com cerca de 10 GB de VRAM, mas é de 2024; modelos novos, como o Gemma 4 12B, publicam LiveCodeBench v6 (72,0%, Google, lido em 23 de dezembro de 2026).',
+      'O Qwen2.5-Coder 14B tem o maior HumanEval entre três modelos de código 14B (89,6%, número da Qwen) e usa uns 10 GB de VRAM em contexto curto, mas de 2024; Gemma 4 12B, mais novo, publica LiveCodeBench v6 (72,0%, Google, lido em 23 de dezembro de 2026).',
     quickAnswerTop: {
       pt: {
         question: 'Qual é o melhor modelo 14B para programação?',
-        answer: 'O Qwen2.5-Coder 14B tem a maior pontuação no HumanEval entre os três modelos de código de 14B comparados aqui: 89,6% no relatório da própria Qwen, contra 81,1% do DeepSeek-Coder-V2-Lite e 67,7% do StarCoder2 15B. O download do qwen2.5-coder:14b tem 9,0 GB; conte com cerca de 10 GB de VRAM. O modelo é de 2024, e modelos mais novos de 9–12B publicam resultados do LiveCodeBench v6 (lido em 23 de dezembro de 2026).',
+        answer: 'O Qwen2.5-Coder 14B tem a maior pontuação no HumanEval entre os três modelos de código de 14B comparados aqui: 89,6% no relatório da própria Qwen, contra 81,1% do DeepSeek-Coder-V2-Lite e 67,7% do StarCoder2 15B. O download do qwen2.5-coder:14b tem 9,0 GB; com contexto curto, conte com cerca de 10 GB de VRAM. O modelo é de 2024, e modelos mais novos de 9–12B publicam resultados do LiveCodeBench v6 (lido em 23 de dezembro de 2026).',
         bullets: [
           'Qwen2.5-Coder 14B Instruct: 89,6% HumanEval, download de 9,0 GB (ollama run qwen2.5-coder:14b)',
           'DeepSeek-Coder-V2-Lite (16B MoE, 2,4B ativos): 81,1% HumanEval, download de 8,9 GB',
@@ -1027,7 +1027,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'O Qwen2.5-Coder 14B Instruct marca 89,6% no HumanEval no relatório da Qwen, a maior pontuação entre os três modelos comparados aqui, e precisa de cerca de 10 GB de VRAM (download de 9,0 GB)',
+          'O Qwen2.5-Coder 14B Instruct marca 89,6% no HumanEval no relatório da Qwen, a maior pontuação entre os três modelos comparados aqui, e precisa de cerca de 10 GB de VRAM com contexto curto (download de 9,0 GB)',
           'O DeepSeek-Coder-V2-Lite é um modelo de mistura de especialistas de 16B (2,4B de parâmetros ativos) que marca 81,1% no HumanEval com um download de 8,9 GB',
           'O StarCoder2 15B Instruct marca 67,7% no HumanEval e fica atrás dos dois outros nesse benchmark',
           'O Qwen2.5-Coder 14B é de 2024: o Google informa 72,0% no LiveCodeBench v6 para o Gemma 4 12B e a Qwen informa 65,6% para o Qwen3.5 9B, ambos com downloads menores (lido em 23 de dezembro de 2026)',
@@ -1036,11 +1036,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O Qwen2.5-Coder 14B Instruct marca 89,6% no HumanEval no relatório da própria Qwen, a maior pontuação entre os três modelos de programação 14B comparados aqui, e precisa de cerca de 10 GB de VRAM; o Qwen3-Coder não tem versão densa de 14B.',
+            text: 'O Qwen2.5-Coder 14B Instruct marca 89,6% no HumanEval no relatório da própria Qwen, a maior pontuação entre os três modelos de programação 14B comparados aqui, e precisa de cerca de 10 GB de VRAM com contexto curto; o Qwen3-Coder não tem versão densa de 14B.',
           },
           {
             type: 'plain-terms',
-            text: 'Para rodar um modelo de código de 14B localmente, escolha o Qwen2.5-Coder 14B pela melhor pontuação no HumanEval ou o DeepSeek-Coder-V2-Lite como alternativa MoE; ambos precisam de cerca de 10 GB de VRAM. Modelos mais novos, como o Gemma 4 12B e o Qwen3.5 9B, publicam resultados do LiveCodeBench v6, que não podem ser comparados diretamente.',
+            text: 'Para rodar um modelo de código de 14B localmente, escolha o Qwen2.5-Coder 14B pela melhor pontuação no HumanEval ou o DeepSeek-Coder-V2-Lite como alternativa MoE; ambos precisam de cerca de 10 GB de VRAM com contexto curto. Modelos mais novos, como o Gemma 4 12B e o Qwen3.5 9B, publicam resultados do LiveCodeBench v6, que não podem ser comparados diretamente.',
           },
         ],
       },
@@ -1049,8 +1049,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>O Qwen2.5-Coder-14B-Instruct marca 89,6% no HumanEval no <a href="https://arxiv.org/abs/2409.12186" class="text-primary hover:underline">relatório técnico do Qwen2.5-Coder</a>, a maior pontuação entre os três modelos comparados aqui.</strong> São resultados instruct divulgados pelo fabricante, não medições da PromptQuorum nem resultados em Q4_K_M; builds locais quantizados podem pontuar um pouco diferente.',
           'O DeepSeek-Coder-V2-Lite-Instruct marca 81,1% na mesma tabela. É um modelo de mistura de especialistas com 16B no total e 2,4B ativos, portanto não é um modelo denso de 14B, mas seu download de 8,9 GB no Ollama o coloca na mesma classe de VRAM. A diferença de 8,5 pontos no HumanEval favorece a Qwen; o DeepSeek continua sendo uma alternativa razoável se você já o usa.',
-          'O StarCoder2-15B-Instruct-v0.1 marca 67,7% na mesma tabela. Foi treinado no The Stack v2 e serve para trabalho orientado a repositórios, mas no HumanEval fica atrás dos dois modelos acima.',
-          'A mesma tabela traz também resultados do LiveCodeBench (questões de julho a novembro de 2024): 23,4% para o Qwen2.5-Coder 14B, 16,3% para o DeepSeek-Coder-V2-Lite e 12,1% para o StarCoder2 15B. A ordem é a mesma do HumanEval.',
+          'O StarCoder2-15B-Instruct-v0.1 marca 67,7% na mesma tabela. Foi treinado no The Stack v2, mas no HumanEval fica atrás dos dois modelos acima.',
+          'A mesma tabela traz também resultados do LiveCodeBench (questões a partir de julho de 2024): 23,4% para o Qwen2.5-Coder 14B, 16,3% para o DeepSeek-Coder-V2-Lite e 12,1% para o StarCoder2 15B. A ordem é a mesma do HumanEval.',
         ],
         columns: [
           'Modelo',
@@ -1064,13 +1064,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modelo': 'StarCoder2 15B', 'HumanEval (instruct)': '67,7%', 'LiveCodeBench': '12,1%', 'Arquitetura': '15B denso' },
         ],
         image: '/images/best-14b-models-coding-humaneval-comparison-hero-pt.webp',
-        imageCaption: 'Melhores modelos 14B para programação -- HumanEval (instruct, números do fabricante)',
+        imageCaption: 'Modelos 14B para programação -- HumanEval (instruct, números do fabricante)',
       },
       newer: {
         title: 'Modelos novos perto de 14B publicam resultados do LiveCodeBench v6',
         content: [
-          '<strong>O Qwen2.5-Coder 14B é de 2024, e modelos mais novos da mesma classe de VRAM publicam resultados do LiveCodeBench v6 em vez do HumanEval.</strong> A <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">ficha do Gemma 4 12B</a> do Google indica 72,0% no LiveCodeBench v6 e a <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">ficha do Qwen3.5-9B</a> 65,6% (ambas lidas em 23 de dezembro de 2026). Os dois downloads do Ollama são menores que os 9,0 GB do Qwen2.5-Coder 14B, o que deixa mais espaço para contexto.',
-          'O modelo de 14B mais recente da biblioteca do Ollama é o <a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (ministral-3:14b, 9,1 GB, contexto de 256K). A <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">ficha</a> da Mistral indica 64,6% no LiveCodeBench para a variante de raciocínio, mas nenhum benchmark de código para a variante instruct, por isso a tabela não mostra nenhum. O Qwen3-Coder não existe em 14B, e a biblioteca Qwen3.5 no Ollama lista 9B e 27B, mas não 14B.',
+          '<strong>O Qwen2.5-Coder 14B é de 2024, e modelos mais novos da mesma classe de VRAM publicam resultados do LiveCodeBench v6 em vez do HumanEval.</strong> A <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">ficha do Gemma 4 12B</a> do Google indica 72,0% no LiveCodeBench v6 e a <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">ficha do Qwen3.5-9B</a> 65,6% (ambas lidas em 23 de dezembro de 2026). Os dois downloads do Ollama são menores que os 9,0 GB do Qwen2.5-Coder 14B.',
+          'O <a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (ministral-3:14b, 9,1 GB, contexto de 256K) é um modelo de 14B recente da biblioteca do Ollama. A <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">ficha</a> da Mistral indica 64,6% no LiveCodeBench para a variante de raciocínio, mas nenhum benchmark de código para a variante instruct, por isso a tabela não mostra nenhum. O Qwen3-Coder não existe em 14B, e a biblioteca Qwen3.5 no Ollama lista 9B e 27B, mas não 14B.',
           'LiveCodeBench v6 e HumanEval são benchmarks diferentes, executados por fabricantes diferentes com configurações próprias, e a PromptQuorum não executou nenhum desses modelos; por isso os números são afirmações de cada fabricante e não um ranking. Segundo a ficha, o Qwen3.5 9B opera por padrão em modo de raciocínio, o que adiciona tokens de saída antes da resposta.',
         ],
         columns: ['Modelo', 'Tag do Ollama', 'Download', 'Contexto', 'LiveCodeBench v6'],
@@ -1117,7 +1117,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'O Qwen2.5-Coder 14B pode rodar com 8 GB de VRAM?',
-            a: 'Não de forma confiável. Em Q4_K_M o modelo requer ~10 GB de VRAM. Você poderia usar Q3_K_M para encaixá-lo em 8 GB, mas a queda de qualidade é perceptível. Uma opção melhor para 8 GB de VRAM é Qwen2.5-Coder 7B ou DeepSeek Coder 7B.',
+            a: 'Não de forma confiável. Em Q4_K_M o modelo precisa de cerca de 10 GB de VRAM com contexto curto. O arquivo Q3_K_M tem 7,3 GB na biblioteca do Ollama (lido em 23 de dezembro de 2026), então só poderia caber em 8 GB com contexto bem curto. Quantizações menores costumam trocar um pouco de qualidade por tamanho; a PromptQuorum não mediu quanto isso pesa neste modelo. Uma opção melhor para 8 GB de VRAM é Qwen2.5-Coder 7B ou DeepSeek Coder 7B.',
           },
           {
             q: 'Como Qwen2.5-Coder 14B se compara ao DeepSeek-Coder-V2-Lite em tarefas reais?',
@@ -1129,7 +1129,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qual quantização devo usar para um modelo de programação 14B?',
-            a: 'O Q4_K_M é o padrão comum: mantém a maior parte da qualidade FP16 com bem menos da metade da memória, embora a perda varie conforme o modelo e a tarefa. O Q5_K_M acrescenta cerca de 1 GB de VRAM para um teto de qualidade um pouco maior, e só vale a pena com 12+ GB de VRAM e contextos curtos.',
+            a: 'O Q4_K_M é o padrão comum: mantém a maior parte da qualidade FP16 com bem menos da metade da memória, embora a perda varie conforme o modelo e a tarefa. O Q5_K_M aparece com 11 GB na página de tags do Ollama do qwen2.5-coder:14b (lida em 23 de dezembro de 2026), cerca de 2 GB a mais que os 9,0 GB do Q4_K_M; em uma placa de 12 GB sobra pouco espaço para contexto, então só faz sentido com 16 GB ou mais.',
           },
           {
             q: 'Existe um modelo Qwen3-Coder 14B?',
@@ -1137,7 +1137,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Existe um modelo mais novo que o Qwen2.5-Coder 14B para uma placa de 12 GB?',
-            a: 'Sim. O Gemma 4 12B (gemma4:12b, download 7,7–8,0 GB) e o Qwen3.5 9B (qwen3.5:9b, download 6,6–7,6 GB) cabem em uma placa de 12 GB com mais espaço para contexto, e o Ministral 3 14B (ministral-3:14b, download 9,1 GB) é o 14B mais recente no Ollama. Seus fabricantes publicam resultados do LiveCodeBench v6 (72,0% para o Gemma 4 12B, 65,6% para o Qwen3.5 9B), não do HumanEval, então a PromptQuorum não pode classificá-los frente ao Qwen2.5-Coder 14B (lido em 23 de dezembro de 2026).',
+            a: 'Sim. O Gemma 4 12B (gemma4:12b, download 7,7–8,0 GB) e o Qwen3.5 9B (qwen3.5:9b, download 6,6–7,6 GB) cabem em uma placa de 12 GB com um download de pesos menor, e o Ministral 3 14B (ministral-3:14b, download 9,1 GB) é um 14B recente no Ollama. Seus fabricantes publicam resultados do LiveCodeBench v6 (72,0% para o Gemma 4 12B, 65,6% para o Qwen3.5 9B), não do HumanEval, então a PromptQuorum não pode classificá-los frente ao Qwen2.5-Coder 14B (lido em 23 de dezembro de 2026).',
           },
         ],
       },
@@ -1158,18 +1158,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Model Comparisons',
     title: 'أفضل نموذج ⁨14B⁩ للبرمجة؟',
     seoTitle: 'أفضل نماذج ⁨14B⁩ لعام ⁨2026⁩: للبرمجة والاستخدام العام',
-    metaDescription: 'أفضل نموذج ⁨14B⁩ للبرمجة: ⁨Qwen2.5-Coder 14B⁩ بنسبة ‏⁨89.6%⁩ في ⁨HumanEval⁩ (حسب Qwen) ونحو ⁨10 GB VRAM⁩. مقارنة مع نماذج أحدث على ⁨Ollama⁩.',
+    metaDescription: 'نموذج ⁨14B⁩ للبرمجة؟ ⁨Qwen2.5-Coder 14B⁩ الأعلى في ⁨HumanEval⁩ بين 3 نماذج (‏⁨89.6%⁩ حسب Qwen) ونحو ⁨10 GB VRAM⁩. مقارنة مع نماذج أحدث على ⁨Ollama⁩.',
     heroImage: '/images/best-14b-models-coding-humaneval-comparison-hero-ar.webp',
     publishDate: '2026-05-18',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-23',
     leadAnswerBlock:
-      'يملك Qwen2.5-Coder 14B أعلى نتيجة HumanEval بين ثلاثة نماذج برمجة بحجم 14B (89.6% بحسب Qwen) ويحتاج نحو 10 GB VRAM، لكنه يعود إلى 2024؛ وتنشر نماذج أحدث مثل Gemma 4 12B نتائج LiveCodeBench v6 (72.0% بحسب Google، قُرئ في 23 ديسمبر 2026).',
+      'يملك Qwen2.5-Coder 14B أعلى نتيجة HumanEval بين ثلاثة نماذج برمجة بحجم 14B (89.6% بحسب Qwen) ويحتاج نحو 10 GB VRAM مع سياق قصير، لكنه يعود إلى 2024؛ وتنشر نماذج أحدث مثل Gemma 4 12B نتائج LiveCodeBench v6 (72.0% بحسب Google، قُرئ في 23 ديسمبر 2026).',
     quickAnswerTop: {
       ar: {
         question: 'ما أفضل نموذج 14B للبرمجة؟',
-        answer: 'يملك Qwen2.5-Coder 14B أعلى نتيجة HumanEval بين نماذج البرمجة الثلاثة بحجم 14B المقارنة هنا: 89.6% في تقرير Qwen نفسه، مقابل 81.1% لـ DeepSeek-Coder-V2-Lite و67.7% لـ StarCoder2 15B. حجم تنزيل qwen2.5-coder:14b هو 9.0 GB، لذا خطّط لنحو 10 GB VRAM. النموذج يعود إلى عام 2024، وتنشر النماذج الأحدث بحجم 9–12B نتائج LiveCodeBench v6 بدلًا من ذلك (قُرئ في 23 ديسمبر 2026).',
+        answer: 'يملك Qwen2.5-Coder 14B أعلى نتيجة HumanEval بين نماذج البرمجة الثلاثة بحجم 14B المقارنة هنا: 89.6% في تقرير Qwen نفسه، مقابل 81.1% لـ DeepSeek-Coder-V2-Lite و67.7% لـ StarCoder2 15B. حجم تنزيل qwen2.5-coder:14b هو 9.0 GB، لذا خطّط لنحو 10 GB VRAM مع سياق قصير. النموذج يعود إلى عام 2024، وتنشر النماذج الأحدث بحجم 9–12B نتائج LiveCodeBench v6 بدلًا من ذلك (قُرئ في 23 ديسمبر 2026).',
         bullets: [
           'Qwen2.5-Coder 14B Instruct: ‏89.6% HumanEval، تنزيل 9.0 GB (ollama run qwen2.5-coder:14b)',
           'DeepSeek-Coder-V2-Lite (‏16B MoE، منها 2.4B نشطة): ‏81.1% HumanEval، تنزيل 8.9 GB',
@@ -1183,7 +1183,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'يسجّل Qwen2.5-Coder 14B Instruct نسبة 89.6% في HumanEval في تقرير Qwen نفسه، وهي الأعلى بين النماذج الثلاثة المقارنة هنا، ويحتاج نحو 10 GB VRAM (تنزيل 9.0 GB)',
+          'يسجّل Qwen2.5-Coder 14B Instruct نسبة 89.6% في HumanEval في تقرير Qwen نفسه، وهي الأعلى بين النماذج الثلاثة المقارنة هنا، ويحتاج نحو 10 GB VRAM مع سياق قصير (تنزيل 9.0 GB)',
           'DeepSeek-Coder-V2-Lite نموذج مزيج خبراء بحجم 16B (‏2.4B معاملات نشطة) يسجّل 81.1% في HumanEval بتنزيل 8.9 GB',
           'يسجّل StarCoder2 15B Instruct نسبة 67.7% في HumanEval ويتأخر عن النموذجين الآخرين في هذا المقياس',
           'يعود Qwen2.5-Coder 14B إلى عام 2024: تنشر Google نسبة 72.0% في LiveCodeBench v6 لـ Gemma 4 12B، وتنشر Qwen نسبة 65.6% لـ Qwen3.5 9B، وتنزيل كل منهما أصغر (قُرئ في 23 ديسمبر 2026)',
@@ -1192,11 +1192,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'يسجّل Qwen2.5-Coder 14B Instruct نسبة 89.6% في HumanEval في تقرير Qwen نفسه، وهي الأعلى بين نماذج البرمجة الثلاثة بحجم 14B المقارنة هنا، ويحتاج نحو 10 GB VRAM؛ ولا توجد نسخة كثيفة بحجم 14B من Qwen3-Coder.',
+            text: 'يسجّل Qwen2.5-Coder 14B Instruct نسبة 89.6% في HumanEval في تقرير Qwen نفسه، وهي الأعلى بين نماذج البرمجة الثلاثة بحجم 14B المقارنة هنا، ويحتاج نحو 10 GB VRAM مع سياق قصير؛ ولا توجد نسخة كثيفة بحجم 14B من Qwen3-Coder.',
           },
           {
             type: 'plain-terms',
-            text: 'لتشغيل نموذج برمجة بحجم 14B محليًا، اختر Qwen2.5-Coder 14B لأعلى نتيجة HumanEval أو DeepSeek-Coder-V2-Lite كبديل بمزيج الخبراء؛ يحتاج كلاهما نحو 10 GB VRAM. تنشر نماذج أحدث مثل Gemma 4 12B وQwen3.5 9B نتائج LiveCodeBench v6 التي لا يمكن مقارنتها مباشرة.',
+            text: 'لتشغيل نموذج برمجة بحجم 14B محليًا، اختر Qwen2.5-Coder 14B لأعلى نتيجة HumanEval أو DeepSeek-Coder-V2-Lite كبديل بمزيج الخبراء؛ يحتاج كلاهما نحو 10 GB VRAM مع سياق قصير. تنشر نماذج أحدث مثل Gemma 4 12B وQwen3.5 9B نتائج LiveCodeBench v6 التي لا يمكن مقارنتها مباشرة.',
           },
         ],
       },
@@ -1205,8 +1205,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>يسجّل Qwen2.5-Coder-14B-Instruct نسبة 89.6% في HumanEval في <a href="https://arxiv.org/abs/2409.12186" class="text-primary hover:underline">التقرير التقني لـ Qwen2.5-Coder</a>، وهي الأعلى بين النماذج الثلاثة المقارنة هنا.</strong> هذه نتائج instruct أعلنتها الشركة المطورة، وليست قياسات من PromptQuorum ولا نتائج Q4_K_M؛ وقد تختلف الدرجات قليلًا في النسخ المحلية المكمّمة.',
           'يسجّل DeepSeek-Coder-V2-Lite-Instruct نسبة 81.1% في الجدول نفسه. وهو نموذج مزيج خبراء بإجمالي 16B و2.4B نشطة، فليس نموذجًا كثيفًا بحجم 14B، لكن تنزيله في Ollama (‏8.9 GB) يضعه في فئة VRAM نفسها. فارق 8.5 نقطة في HumanEval لصالح Qwen؛ ويبقى DeepSeek بديلًا معقولًا إن كنت تستخدمه بالفعل.',
-          'يسجّل StarCoder2-15B-Instruct-v0.1 نسبة 67.7% في الجدول نفسه. تم تدريبه على The Stack v2 ويناسب العمل الموجّه إلى المستودعات، لكنه يتأخر في HumanEval عن النموذجين السابقين.',
-          'يعرض الجدول نفسه أيضًا نتائج LiveCodeBench (أسئلة من يوليو إلى نوفمبر 2024): ‏23.4% لـ Qwen2.5-Coder 14B و16.3% لـ DeepSeek-Coder-V2-Lite و12.1% لـ StarCoder2 15B. الترتيب نفسه كما في HumanEval.',
+          'يسجّل StarCoder2-15B-Instruct-v0.1 نسبة 67.7% في الجدول نفسه. تم تدريبه على The Stack v2، لكنه يتأخر في HumanEval عن النموذجين السابقين.',
+          'يعرض الجدول نفسه أيضًا نتائج LiveCodeBench (أسئلة من يوليو 2024): ‏23.4% لـ Qwen2.5-Coder 14B و16.3% لـ DeepSeek-Coder-V2-Lite و12.1% لـ StarCoder2 15B. الترتيب نفسه كما في HumanEval.',
         ],
         columns: [
           'النموذج',
@@ -1220,13 +1220,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'النموذج': 'StarCoder2 15B', 'HumanEval (instruct)': '67.7%', 'LiveCodeBench': '‏12.1%', 'البنية': '15B كثيف' },
         ],
         image: '/images/best-14b-models-coding-humaneval-comparison-hero-ar.webp',
-        imageCaption: 'أفضل نماذج 14B للبرمجة -- HumanEval (instruct، أرقام الشركات)',
+        imageCaption: 'نماذج 14B للبرمجة -- HumanEval (instruct، أرقام الشركات)',
       },
       newer: {
         title: 'النماذج الأحدث قرب 14B تنشر نتائج LiveCodeBench v6',
         content: [
-          '<strong>يعود Qwen2.5-Coder 14B إلى عام 2024، وتنشر النماذج الأحدث في فئة VRAM نفسها نتائج LiveCodeBench v6 بدلًا من HumanEval.</strong> تذكر <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">بطاقة نموذج Gemma 4 12B</a> من Google نسبة 72.0% في LiveCodeBench v6، وتذكر <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">بطاقة نموذج Qwen3.5-9B</a> نسبة 65.6% (قُرئتا في 23 ديسمبر 2026). تنزيلا Ollama كلاهما أصغر من 9.0 GB لـ Qwen2.5-Coder 14B، مما يترك مساحة أكبر للسياق.',
-          'أحدث نموذج 14B في مكتبة Ollama هو <a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (‏ministral-3:14b، ‏9.1 GB، سياق 256K). تذكر <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">بطاقة النموذج</a> من Mistral نسبة 64.6% في LiveCodeBench للنسخة الاستدلالية، لكن لا مقياس برمجة للنسخة instruct، لذا لا يعرض الجدول قيمة لها. لا يوجد Qwen3-Coder بحجم 14B، وتضم مكتبة Qwen3.5 على Ollama الحجمين 9B و27B دون 14B.',
+          '<strong>يعود Qwen2.5-Coder 14B إلى عام 2024، وتنشر النماذج الأحدث في فئة VRAM نفسها نتائج LiveCodeBench v6 بدلًا من HumanEval.</strong> تذكر <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">بطاقة نموذج Gemma 4 12B</a> من Google نسبة 72.0% في LiveCodeBench v6، وتذكر <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">بطاقة نموذج Qwen3.5-9B</a> نسبة 65.6% (قُرئتا في 23 ديسمبر 2026). تنزيلا Ollama كلاهما أصغر من 9.0 GB لـ Qwen2.5-Coder 14B.',
+          '<a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a> (‏ministral-3:14b، ‏9.1 GB، سياق 256K) نموذج 14B حديث في مكتبة Ollama. تذكر <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">بطاقة النموذج</a> من Mistral نسبة 64.6% في LiveCodeBench للنسخة الاستدلالية، لكن لا مقياس برمجة للنسخة instruct، لذا لا يعرض الجدول قيمة لها. لا يوجد Qwen3-Coder بحجم 14B، وتضم مكتبة Qwen3.5 على Ollama الحجمين 9B و27B دون 14B.',
           'LiveCodeBench v6 وHumanEval مقياسان مختلفان، تشغّلهما شركات مختلفة بإعداداتها الخاصة، ولم تشغّل PromptQuorum أيًّا من هذه النماذج، لذا فالأرقام ادعاءات كل شركة وليست ترتيبًا. بحسب بطاقة النموذج، يعمل Qwen3.5 9B افتراضيًا في وضع التفكير، مما يضيف رموز إخراج قبل الإجابة.',
         ],
         columns: ['النموذج', 'وسم Ollama', 'حجم التنزيل', 'السياق', 'LiveCodeBench v6'],
@@ -1273,7 +1273,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يمكن تشغيل Qwen2.5-Coder 14B بـ 8 GB من VRAM؟',
-            a: 'ليس باستمرار. يحتاج النموذج عند Q4_K_M إلى ~10 GB من VRAM. يمكنك استخدام Q3_K_M لضغطه في 8 GB، لكن تراجع الجودة ملحوظ. الخيار الأفضل لـ 8 GB من VRAM هو Qwen2.5-Coder 7B أو DeepSeek Coder 7B.',
+            a: 'ليس باستمرار. يحتاج النموذج عند Q4_K_M إلى نحو 10 GB من VRAM مع سياق قصير. يبلغ حجم ملف Q3_K_M ‏7.3 GB في مكتبة Ollama (قُرئ في 23 ديسمبر 2026)، لذا قد يتسع في 8 GB مع سياق قصير جدًا فقط. عادةً ما تتنازل التكميمات الأصغر عن بعض الجودة مقابل الحجم؛ ولم تقس PromptQuorum مقدار ذلك في هذا النموذج. الخيار الأفضل لـ 8 GB من VRAM هو Qwen2.5-Coder 7B أو DeepSeek Coder 7B.',
           },
           {
             q: 'كيف يقارن Qwen2.5-Coder 14B بـ DeepSeek-Coder-V2-Lite في المهام الفعلية؟',
@@ -1285,7 +1285,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما التكميم الذي يجب استخدامه لنموذج برمجة 14B؟',
-            a: 'يُعد Q4_K_M الخيار الشائع: يحتفظ بمعظم جودة FP16 بأقل بكثير من نصف الذاكرة، مع اختلاف الفقد بحسب النموذج والمهمة. ويضيف Q5_K_M نحو 1 GB من VRAM لسقف جودة أعلى قليلًا، ولا يستحق ذلك إلا مع 12 GB VRAM أو أكثر وسياقات قصيرة.',
+            a: 'يُعد Q4_K_M الخيار الشائع: يحتفظ بمعظم جودة FP16 بأقل بكثير من نصف الذاكرة، مع اختلاف الفقد بحسب النموذج والمهمة. ويُدرَج Q5_K_M في مكتبة Ollama بحجم 11 GB (صفحة وسوم qwen2.5-coder:14b، قُرئت في 23 ديسمبر 2026)، أي أكبر بنحو 2 GB من Q4_K_M (9.0 GB)، لذا لا تترك بطاقة 12 GB مساحة تُذكر للسياق؛ ولا يكون منطقيًا إلا مع 16 GB أو أكثر.',
           },
           {
             q: 'هل يوجد نموذج Qwen3-Coder 14B؟',
@@ -1293,7 +1293,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يوجد نموذج أحدث من Qwen2.5-Coder 14B لبطاقة 12 GB؟',
-            a: 'نعم. يتسع Gemma 4 12B (‏gemma4:12b، تنزيل ‏7.7–8.0 GB) وQwen3.5 9B (‏qwen3.5:9b، تنزيل ‏6.6–7.6 GB) في بطاقة 12 GB مع مساحة أكبر للسياق، وMinistral 3 14B (‏ministral-3:14b، تنزيل ‏9.1 GB) هو أحدث نموذج 14B على Ollama. تنشر الشركات المطورة نتائج LiveCodeBench v6 (‏72.0% لـ Gemma 4 12B و65.6% لـ Qwen3.5 9B) لا HumanEval، لذا لا تستطيع PromptQuorum ترتيبها مقابل Qwen2.5-Coder 14B (قُرئ في 23 ديسمبر 2026).',
+            a: 'نعم. يتسع Gemma 4 12B (‏gemma4:12b، تنزيل ‏7.7–8.0 GB) وQwen3.5 9B (‏qwen3.5:9b، تنزيل ‏6.6–7.6 GB) في بطاقة 12 GB بتنزيل أوزان أصغر، وMinistral 3 14B (‏ministral-3:14b، تنزيل ‏9.1 GB) نموذج 14B حديث على Ollama. تنشر الشركات المطورة نتائج LiveCodeBench v6 (‏72.0% لـ Gemma 4 12B و65.6% لـ Qwen3.5 9B) لا HumanEval، لذا لا تستطيع PromptQuorum ترتيبها مقابل Qwen2.5-Coder 14B (قُرئ في 23 ديسمبر 2026).',
           },
         ],
       },
@@ -1313,19 +1313,19 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Model Comparisons',
     title: '코딩에 최적인 14B 모델은 무엇입니까?',
-    seoTitle: '2026 최고의 14B LLM 모델: 코딩·범용 추천 비교',
-    metaDescription: '코딩용 14B LLM은 Qwen2.5-Coder 14B: HumanEval 89.6%(Qwen 발표), VRAM 약 10 GB. 최신 9~12B 모델과 Ollama 기준 비교.',
+    seoTitle: '2026 코딩·범용 14B LLM 모델 비교: 최신 9~12B 포함',
+    metaDescription: '비교한 3개 코딩 모델 중 Qwen2.5-Coder 14B의 HumanEval이 최고(89.6%, Qwen 발표), VRAM 약 10 GB. 최신 9~12B 모델도 Ollama 기준 비교.',
     heroImage: '/images/best-14b-models-coding-humaneval-comparison-hero-ko.webp',
     publishDate: '2026-05-18',
     dateModified: '2026-12-23',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-23',
     leadAnswerBlock:
-      'Qwen2.5-Coder 14B는 여기서 비교한 14B급 코딩 모델 3종 중 HumanEval 점수가 가장 높고(89.6%, Qwen 발표) VRAM 약 10 GB가 필요하지만, 2024년 모델입니다. Gemma 4 12B 같은 최신 모델은 HumanEval 대신 LiveCodeBench v6 결과를 공개합니다(72.0%, Google, 2026년 12월 23일에 읽음).',
+      'Qwen2.5-Coder 14B는 여기서 비교한 14B급 코딩 모델 3종 중 HumanEval 점수가 가장 높고(89.6%, Qwen 발표) 짧은 컨텍스트에서 VRAM 약 10 GB가 필요하지만, 2024년 모델입니다. Gemma 4 12B 같은 최신 모델은 HumanEval 대신 LiveCodeBench v6 결과를 공개합니다(72.0%, Google, 2026년 12월 23일에 읽음).',
     quickAnswerTop: {
       ko: {
         question: '코딩에 최적인 14B 모델은 무엇입니까?',
-        answer: 'Qwen2.5-Coder 14B는 여기서 비교한 14B급 코딩 모델 3종 중 HumanEval 점수가 가장 높습니다. Qwen 자체 보고서에서 89.6%이고, DeepSeek-Coder-V2-Lite는 81.1%, StarCoder2 15B는 67.7%입니다. qwen2.5-coder:14b 다운로드는 9.0 GB이므로 VRAM 약 10 GB를 확보하십시오. 2024년 모델이며, 최신 9~12B 모델은 LiveCodeBench v6 점수를 공개합니다(2026년 12월 23일에 읽음).',
+        answer: 'Qwen2.5-Coder 14B는 여기서 비교한 14B급 코딩 모델 3종 중 HumanEval 점수가 가장 높습니다. Qwen 자체 보고서에서 89.6%이고, DeepSeek-Coder-V2-Lite는 81.1%, StarCoder2 15B는 67.7%입니다. qwen2.5-coder:14b 다운로드는 9.0 GB이므로 짧은 컨텍스트 기준 VRAM 약 10 GB를 확보하십시오. 2024년 모델이며, 최신 9~12B 모델은 LiveCodeBench v6 점수를 공개합니다(2026년 12월 23일에 읽음).',
         bullets: [
           'Qwen2.5-Coder 14B Instruct: HumanEval 89.6%, 다운로드 9.0 GB(ollama run qwen2.5-coder:14b)',
           'DeepSeek-Coder-V2-Lite(16B MoE, 활성 2.4B): HumanEval 81.1%, 다운로드 8.9 GB',
@@ -1339,7 +1339,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Qwen2.5-Coder 14B Instruct는 Qwen 자체 보고서에서 HumanEval 89.6%로 비교한 세 모델 중 가장 높으며, 약 10 GB VRAM(다운로드 9.0 GB)이 필요합니다',
+          'Qwen2.5-Coder 14B Instruct는 Qwen 자체 보고서에서 HumanEval 89.6%로 비교한 세 모델 중 가장 높으며, 짧은 컨텍스트에서 약 10 GB VRAM(다운로드 9.0 GB)이 필요합니다',
           'DeepSeek-Coder-V2-Lite는 16B 전문가 혼합 모델(활성 파라미터 2.4B)로 8.9 GB 다운로드에 HumanEval 81.1%를 기록합니다',
           'StarCoder2 15B Instruct는 HumanEval 67.7%로 이 벤치마크에서 나머지 두 모델에 뒤처집니다',
           'Qwen2.5-Coder 14B는 2024년 모델입니다. Google은 Gemma 4 12B의 LiveCodeBench v6를 72.0%, Qwen은 Qwen3.5 9B를 65.6%로 발표했으며, 둘 다 다운로드 크기가 더 작습니다(2026년 12월 23일에 읽음)',
@@ -1348,11 +1348,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Qwen2.5-Coder 14B Instruct는 Qwen 자체 보고서에서 HumanEval 89.6%로 비교한 14B급 코딩 모델 세 개 중 가장 높으며, 약 10 GB VRAM이 필요합니다.',
+            text: 'Qwen2.5-Coder 14B Instruct는 Qwen 자체 보고서에서 HumanEval 89.6%로 비교한 14B급 코딩 모델 세 개 중 가장 높으며, 짧은 컨텍스트에서 약 10 GB VRAM이 필요합니다.',
           },
           {
             type: 'plain-terms',
-            text: '14B 코딩 모델을 로컬에서 실행하려면 HumanEval 점수가 가장 높은 Qwen2.5-Coder 14B 또는 MoE 대안인 DeepSeek-Coder-V2-Lite를 고르십시오. 둘 다 VRAM 약 10 GB가 필요합니다. Gemma 4 12B와 Qwen3.5 9B 같은 최신 모델은 LiveCodeBench v6 점수를 공개하며 직접 비교할 수 없습니다.',
+            text: '14B 코딩 모델을 로컬에서 실행하려면 HumanEval 점수가 가장 높은 Qwen2.5-Coder 14B 또는 MoE 대안인 DeepSeek-Coder-V2-Lite를 고르십시오. 둘 다 짧은 컨텍스트에서 VRAM 약 10 GB가 필요합니다. Gemma 4 12B와 Qwen3.5 9B 같은 최신 모델은 LiveCodeBench v6 점수를 공개하며 직접 비교할 수 없습니다.',
           },
         ],
       },
@@ -1361,8 +1361,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Qwen2.5-Coder-14B-Instruct는 <a href="https://arxiv.org/abs/2409.12186" class="text-primary hover:underline">Qwen2.5-Coder 기술 보고서</a>에서 HumanEval 89.6%를 기록하여 비교한 세 모델 중 가장 높습니다.</strong> 이는 제조사가 발표한 instruct 결과이며 PromptQuorum 실측도, Q4_K_M 결과도 아닙니다. 양자화된 로컬 빌드는 점수가 다소 다를 수 있습니다.',
           'DeepSeek-Coder-V2-Lite-Instruct는 같은 표에서 81.1%입니다. 총 16B, 활성 2.4B 파라미터의 전문가 혼합 모델이라 밀집 14B 모델은 아니지만, 8.9 GB Ollama 다운로드로 같은 VRAM 등급에 속합니다. HumanEval 8.5점 차이는 Qwen에 유리하며, 이미 사용 중이라면 DeepSeek도 합리적인 대안입니다.',
-          'StarCoder2-15B-Instruct-v0.1은 같은 표에서 67.7%입니다. The Stack v2로 학습되어 저장소 중심 작업에 적합하지만 HumanEval에서는 위 두 모델에 뒤처집니다.',
-          '같은 표에는 LiveCodeBench 점수(2024년 7월~11월 문제)도 있습니다. Qwen2.5-Coder 14B는 23.4%, DeepSeek-Coder-V2-Lite는 16.3%, StarCoder2 15B는 12.1%이며 순위는 HumanEval과 같습니다.',
+          'StarCoder2-15B-Instruct-v0.1은 같은 표에서 67.7%입니다. The Stack v2로 학습되었지만 HumanEval에서는 위 두 모델에 뒤처집니다.',
+          '같은 표에는 LiveCodeBench 점수(2024년 7월 이후 문제)도 있습니다. Qwen2.5-Coder 14B는 23.4%, DeepSeek-Coder-V2-Lite는 16.3%, StarCoder2 15B는 12.1%이며 순위는 HumanEval과 같습니다.',
         ],
         columns: [
           '모델',
@@ -1376,13 +1376,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '모델': 'StarCoder2 15B', 'HumanEval(instruct)': '67.7%', 'LiveCodeBench': '12.1%', '아키텍처': '15B 밀집' },
         ],
         image: '/images/best-14b-models-coding-humaneval-comparison-hero-ko.webp',
-        imageCaption: '코딩을 위한 최고의 14B 모델 -- HumanEval(instruct, 제조사 발표)',
+        imageCaption: '코딩을 위한 14B 모델 -- HumanEval(instruct, 제조사 발표)',
       },
       newer: {
         title: '14B 안팎의 최신 모델은 LiveCodeBench v6 점수를 공개합니다',
         content: [
-          '<strong>Qwen2.5-Coder 14B는 2024년 모델이며, 같은 VRAM 구간의 최신 모델은 HumanEval 대신 LiveCodeBench v6 점수를 공개합니다.</strong> Google의 <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">Gemma 4 12B 모델 카드</a>에는 LiveCodeBench v6 72.0%, <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">Qwen3.5-9B 모델 카드</a>에는 65.6%가 적혀 있습니다(모두 2026년 12월 23일에 읽음). 두 모델의 Ollama 다운로드는 Qwen2.5-Coder 14B의 9.0 GB보다 작아 컨텍스트에 쓸 여유가 더 큽니다.',
-          'Ollama 라이브러리에서 가장 최신인 14B 모델은 <a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a>(ministral-3:14b, 9.1 GB, 컨텍스트 256K)입니다. Mistral의 <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">모델 카드</a>에는 추론 버전의 LiveCodeBench가 64.6%로 적혀 있지만 instruct 버전에는 코딩 벤치마크가 없어 표에는 값을 넣지 않았습니다. Qwen3-Coder에는 14B가 없고, Ollama의 Qwen3.5 라이브러리에는 9B와 27B는 있지만 14B는 없습니다.',
+          '<strong>Qwen2.5-Coder 14B는 2024년 모델이며, 같은 VRAM 구간의 최신 모델은 HumanEval 대신 LiveCodeBench v6 점수를 공개합니다.</strong> Google의 <a href="https://huggingface.co/google/gemma-4-12B-it" class="text-primary hover:underline">Gemma 4 12B 모델 카드</a>에는 LiveCodeBench v6 72.0%, <a href="https://huggingface.co/Qwen/Qwen3.5-9B" class="text-primary hover:underline">Qwen3.5-9B 모델 카드</a>에는 65.6%가 적혀 있습니다(모두 2026년 12월 23일에 읽음). 두 모델의 Ollama 다운로드는 Qwen2.5-Coder 14B의 9.0 GB보다 작습니다.',
+          '<a href="https://ollama.com/library/ministral-3" class="text-primary hover:underline">Ministral 3 14B</a>(ministral-3:14b, 9.1 GB, 컨텍스트 256K)는 Ollama 라이브러리에 있는 비교적 최신 14B 모델입니다. Mistral의 <a href="https://huggingface.co/mistralai/Ministral-3-14B-Instruct-2512" class="text-primary hover:underline">모델 카드</a>에는 추론 버전의 LiveCodeBench가 64.6%로 적혀 있지만 instruct 버전에는 코딩 벤치마크가 없어 표에는 값을 넣지 않았습니다. Qwen3-Coder에는 14B가 없고, Ollama의 Qwen3.5 라이브러리에는 9B와 27B는 있지만 14B는 없습니다.',
           'LiveCodeBench v6와 HumanEval은 서로 다른 벤치마크이며 각 제조사가 자체 설정으로 실행한 값입니다. PromptQuorum은 이 모델들을 실행하지 않았으므로 수치는 각 제조사의 주장일 뿐 순위가 아닙니다. 모델 카드에 따르면 Qwen3.5 9B는 기본적으로 thinking 모드로 동작하여 답변 전에 출력 토큰이 늘어납니다.',
         ],
         columns: ['모델', 'Ollama 태그', '다운로드', '컨텍스트', 'LiveCodeBench v6'],
@@ -1407,7 +1407,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '범용 14B 모델 추천: Qwen3 14B와 Phi-4',
         content: [
           '<strong>코딩 외 용도에서 Ollama의 주요 범용 14B 모델은 Qwen3 14B(qwen3:14b, 다운로드 9.3 GB, 컨텍스트 40K)와 Phi-4(phi4:14b, 9.1 GB, 컨텍스트 16K)입니다.</strong> 두 모델 모두 기본 Q4 양자화에서 12 GB 카드에 들어가며, 위의 코딩 모델과 같은 VRAM 구간입니다.',
-          '<a href="https://arxiv.org/abs/2505.09388" class="text-primary hover:underline">Qwen3 기술 보고서</a>에서 Qwen3-14B의 비thinking 모드 LiveCodeBench v5는 29.0, Phi-4는 25.2이며, Qwen은 thinking 활성화 시 63.5를 발표했습니다. <a href="https://huggingface.co/Qwen/Qwen3-14B" class="text-primary hover:underline">Qwen3-14B 모델 카드</a>에는 100개 이상의 언어와 방언 지원이 적혀 있고, <a href="https://huggingface.co/microsoft/phi-4" class="text-primary hover:underline">Phi-4 모델 카드</a>에는 Phi-4가 주로 영어 텍스트로 학습되어 다른 언어에서는 성능이 떨어진다고 적혀 있습니다(모두 2026년 12월 23일에 읽음). 한국어로 사용할 때 이 기술이 참고가 됩니다. PromptQuorum은 범용 모델 간 직접 벤치마크를 실행하지 않았습니다.',
+          '<a href="https://arxiv.org/abs/2505.09388" class="text-primary hover:underline">Qwen3 기술 보고서</a>에서 Qwen3-14B의 비thinking 모드 LiveCodeBench v5는 29.0, Phi-4는 25.2이며, Qwen은 thinking 활성화 시 63.5를 발표했습니다. <a href="https://huggingface.co/Qwen/Qwen3-14B" class="text-primary hover:underline">Qwen3-14B 모델 카드</a>에는 100개 이상의 언어와 방언 지원이 적혀 있고, <a href="https://huggingface.co/microsoft/phi-4" class="text-primary hover:underline">Phi-4 모델 카드</a>에는 Phi-4가 주로 영어 텍스트로 학습되어 다른 언어에서는 성능이 떨어진다고 적혀 있습니다(모두 2026년 12월 23일에 읽음). PromptQuorum은 범용 모델 간 직접 벤치마크를 실행하지 않았습니다.',
         ],
         columns: ['모델', 'Ollama 태그', '다운로드', '컨텍스트'],
         rows: [
@@ -1429,7 +1429,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qwen2.5-Coder 14B를 8 GB VRAM에서 실행할 수 있습니까?',
-            a: '안정적으로는 불가능합니다. Q4_K_M에서 모델은 ~10 GB VRAM이 필요합니다. Q3_K_M을 사용하면 8 GB에 넣을 수 있지만 품질 저하가 눈에 띕니다. 8 GB VRAM에는 Qwen2.5-Coder 7B 또는 DeepSeek Coder 7B가 더 나은 선택입니다.',
+            a: '안정적으로는 불가능합니다. Q4_K_M에서 모델은 짧은 컨텍스트 기준 VRAM 약 10 GB가 필요합니다. Q3_K_M 파일은 Ollama 라이브러리에서 7.3 GB이므로(2026년 12월 23일에 읽음) 매우 짧은 컨텍스트에서만 8 GB에 들어갈 가능성이 있습니다. 더 작은 양자화는 일반적으로 크기를 위해 품질 일부를 희생하며, 이 모델에서 그 정도는 PromptQuorum이 측정하지 않았습니다. 8 GB VRAM에는 Qwen2.5-Coder 7B 또는 DeepSeek Coder 7B가 더 나은 선택입니다.',
           },
           {
             q: 'Qwen2.5-Coder 14B와 DeepSeek-Coder-V2-Lite는 실제 작업에서 어떻게 다릅니까?',
@@ -1441,7 +1441,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '14B 코딩 모델에는 어떤 양자화를 사용해야 합니까?',
-            a: 'Q4_K_M이 일반적인 기본값입니다. FP16 품질 대부분을 절반에 훨씬 못 미치는 메모리로 유지하지만, 손실은 모델과 작업에 따라 다릅니다. Q5_K_M은 VRAM을 약 1 GB 더 사용하며 품질 상한이 약간 높아지므로 12 GB 이상 VRAM에 짧은 컨텍스트일 때만 가치가 있습니다.',
+            a: 'Q4_K_M이 일반적인 기본값입니다. FP16 품질 대부분을 절반에 훨씬 못 미치는 메모리로 유지하지만, 손실은 모델과 작업에 따라 다릅니다. Q5_K_M은 Ollama 라이브러리에서 11 GB로 표기되며(qwen2.5-coder:14b 태그 페이지, 2026년 12월 23일에 읽음), Q4_K_M(9.0 GB)보다 약 2 GB 큽니다. 따라서 12 GB 카드에서는 컨텍스트에 쓸 여유가 거의 없고, 16 GB 이상일 때만 의미가 있습니다.',
           },
           {
             q: 'Qwen3-Coder 14B 모델이 존재합니까?',
@@ -1449,7 +1449,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '12 GB 카드용으로 Qwen2.5-Coder 14B보다 최신인 모델이 있습니까?',
-            a: '예. Gemma 4 12B(gemma4:12b, 다운로드 7.7~8.0 GB)와 Qwen3.5 9B(qwen3.5:9b, 다운로드 6.6~7.6 GB)는 12 GB 카드에 들어가며 컨텍스트 여유도 더 큽니다. Ministral 3 14B(ministral-3:14b, 다운로드 9.1 GB)는 Ollama에서 가장 최신인 14B입니다. 각 제조사가 공개한 것은 HumanEval이 아니라 LiveCodeBench v6 점수(Gemma 4 12B는 72.0%, Qwen3.5 9B는 65.6%)이므로 PromptQuorum은 Qwen2.5-Coder 14B와 순위를 매길 수 없습니다(2026년 12월 23일에 읽음).',
+            a: '예. Gemma 4 12B(gemma4:12b, 다운로드 7.7~8.0 GB)와 Qwen3.5 9B(qwen3.5:9b, 다운로드 6.6~7.6 GB)는 12 GB 카드에 들어가며 가중치 다운로드도 더 작습니다. Ministral 3 14B(ministral-3:14b, 다운로드 9.1 GB)는 Ollama에 있는 비교적 최신 14B입니다. 각 제조사가 공개한 것은 HumanEval이 아니라 LiveCodeBench v6 점수(Gemma 4 12B는 72.0%, Qwen3.5 9B는 65.6%)이므로 PromptQuorum은 Qwen2.5-Coder 14B와 순위를 매길 수 없습니다(2026년 12월 23일에 읽음).',
           },
         ],
       },
