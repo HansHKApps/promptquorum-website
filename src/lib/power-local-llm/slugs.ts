@@ -837,4 +837,13 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'cindy-review': 'cindy-review',
   'openagent-review': 'openagent-review',
   'moltis-review': 'moltis-review',
+  'deeix-chat-review': 'deeix-chat-review',
+  'octop-review': 'octop-review',
+  'bitterbot-review': 'bitterbot-review',
+  'zeroclaw-review': 'zeroclaw-review',
+  'olares-review': 'olares-review',
+  'onlyoffice-docs-review': 'onlyoffice-docs-review',
+  'agenvoy-review': 'agenvoy-review',
+  'laya-review': 'laya-review',
+  'super-agent-party-review': 'super-agent-party-review',
 }
