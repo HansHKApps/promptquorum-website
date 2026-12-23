@@ -196,6 +196,10 @@
     "src/lib/power-local-llm/articles/enterprise-rag-vector-database-deployment-guide-2026.ts": {
       "reason": "All dollar amounts are vendor-billed USD SaaS plan prices from Pinecone, Zilliz Cloud, Weaviate Cloud and Actian VectorAI DB pricing pages (USD only); no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/firecrawl-review.ts": {
+      "reason": "All dollar amounts are Firecrawl hosted-plan prices that Firecrawl bills in USD only (pricing page states 'Prices in USD'): Free, Hobby, Standard, Growth, Scale and pay-as-you-go steps. No hardware, shop or retail prices appear.",
+      "date": "2026-12-23"
     }
   }
 }
