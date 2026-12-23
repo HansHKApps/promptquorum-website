@@ -85,15 +85,15 @@ const quietRows = (() => {
 const QUIET_COUNT = quietRows.length
 type QuietLabels = { archived: string; delisted: string; changelog: string; archive: string }
 const QUIET_LABELS: Record<string, QuietLabels> = {
-  en: { archived: 'archived on GitHub', delisted: 'delisted', changelog: 'official changelog', archive: 'archived copy of the official changelog' },
-  de: { archived: 'auf GitHub archiviert', delisted: 'ausgelistet', changelog: 'offizielles Changelog', archive: 'archivierte Kopie des offiziellen Changelogs' },
-  fr: { archived: 'archivé sur GitHub', delisted: 'retiré du catalogue', changelog: 'journal des modifications officiel', archive: 'copie archivée du journal des modifications officiel' },
-  es: { archived: 'archivado en GitHub', delisted: 'retirada del catálogo', changelog: 'registro de cambios oficial', archive: 'copia archivada del registro de cambios oficial' },
-  ja: { archived: 'GitHubでアーカイブ済み', delisted: '掲載終了', changelog: '公式の変更履歴', archive: '公式変更履歴のアーカイブ版' },
-  zh: { archived: 'GitHub 已归档', delisted: '已下架', changelog: '官方更新日志', archive: '官方更新日志的存档副本' },
-  pt: { archived: 'arquivado no GitHub', delisted: 'removida do catálogo', changelog: 'registro de alterações oficial', archive: 'cópia arquivada do registro de alterações oficial' },
-  ar: { archived: 'مؤرشف على GitHub', delisted: 'أُزيلت من القوائم', changelog: 'سجل التغييرات الرسمي', archive: 'نسخة مؤرشفة من سجل التغييرات الرسمي' },
-  ko: { archived: 'GitHub에서 보관됨', delisted: '목록에서 제거됨', changelog: '공식 변경 이력', archive: '공식 변경 이력의 보관본' },
+  en: { archived: 'archived on GitHub', delisted: 'no longer downloadable from official channels, per its review', changelog: 'official changelog', archive: 'archived copy of the official changelog' },
+  de: { archived: 'auf GitHub archiviert', delisted: 'laut Rezension nicht mehr über offizielle Kanäle erhältlich', changelog: 'offizielles Changelog', archive: 'archivierte Kopie des offiziellen Changelogs' },
+  fr: { archived: 'archivé sur GitHub', delisted: 'selon son avis, n\'est plus disponible par les canaux officiels', changelog: 'journal des modifications officiel', archive: 'copie archivée du journal des modifications officiel' },
+  es: { archived: 'archivado en GitHub', delisted: 'según su reseña, ya no está disponible en los canales oficiales', changelog: 'registro de cambios oficial', archive: 'copia archivada del registro de cambios oficial' },
+  ja: { archived: 'GitHubでアーカイブ済み', delisted: 'レビューによると公式の経路ではもう入手できない', changelog: '公式の変更履歴', archive: '公式変更履歴のアーカイブ版' },
+  zh: { archived: 'GitHub 已归档', delisted: '据其点评，已无法通过官方渠道获取', changelog: '官方更新日志', archive: '官方更新日志的存档副本' },
+  pt: { archived: 'arquivado no GitHub', delisted: 'segundo a análise, não está mais disponível nos canais oficiais', changelog: 'registro de alterações oficial', archive: 'cópia arquivada do registro de alterações oficial' },
+  ar: { archived: 'مؤرشف على GitHub', delisted: 'بحسب مراجعته لم يعد متاحاً عبر القنوات الرسمية', changelog: 'سجل التغييرات الرسمي', archive: 'نسخة مؤرشفة من سجل التغييرات الرسمي' },
+  ko: { archived: 'GitHub에서 보관됨', delisted: '리뷰에 따르면 공식 경로에서 구할 수 없음', changelog: '공식 변경 이력', archive: '공식 변경 이력의 보관본' },
 }
 const QUIET = (lang: Language): string[] => {
   const L = QUIET_LABELS[lang] ?? QUIET_LABELS.en
@@ -101,12 +101,15 @@ const QUIET = (lang: Language): string[] => {
     const label = r.reviewPath ? `[${localName(r.name, lang)}](${lang === 'en' ? '' : `/${lang}`}${r.reviewPath})` : localName(r.name, lang)
     const day = formatDisplayDate(r.date, lang)
     const date = lang === 'fr' ? day.replace(/^1 /, '1er ') : day
+    const sep = lang === 'ar' ? '، ' : lang === 'ja' || lang === 'zh' ? '、' : ', '
     const notes = [
       r.archived ? L.archived : '',
-      r.delisted ? L.delisted : '',
       r.source === 'play' ? 'Google Play' : r.source === 'changelog' ? L.changelog : r.source === 'archive' ? L.archive : '',
-    ].filter(Boolean)
-    return `${label} — ${date}${notes.length ? ` (${notes.join(lang === 'ar' ? '، ' : lang === 'ja' || lang === 'zh' ? '、' : ', ')})` : ''}`
+    ].filter(Boolean).join(sep)
+    // The delisted note is a whole clause, so it is separated from the source note by a semicolon.
+    const semi = lang === 'ar' ? '؛ ' : lang === 'ja' || lang === 'zh' ? '；' : lang === 'fr' ? ' ; ' : '; '
+    const all = [r.delisted ? L.delisted : '', notes].filter(Boolean).join(semi)
+    return `${label} — ${date}${all ? ` (${all})` : ''}`
   })
 }
 
@@ -175,6 +178,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'What This Comparison Cannot Tell You', anchor: 'limitations' },
       { label: 'Frequently Asked Questions', anchor: 'faq' },
       { label: 'Sources', anchor: 'sources' },
+
+      { label: 'Related Reading', anchor: 'related-reading' },
     ],
     sections: {
       tldr: {
@@ -473,6 +478,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Was dieser Vergleich nicht leisten kann', anchor: 'limitations' },
       { label: 'Häufig gestellte Fragen', anchor: 'faq' },
       { label: 'Quellen', anchor: 'sources' },
+
+      { label: 'Weiterführende Artikel', anchor: 'related-reading' },
     ],
     sections: {
       tldr: {
@@ -771,6 +778,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Ce que cette comparaison ne peut pas vous dire', anchor: 'limitations' },
       { label: 'Questions fréquentes', anchor: 'faq' },
       { label: 'Sources', anchor: 'sources' },
+
+      { label: 'À lire aussi', anchor: 'related-reading' },
     ],
     sections: {
       tldr: {
@@ -1069,6 +1078,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Lo que esta comparativa no puede decirte', anchor: 'limitations' },
       { label: 'Preguntas frecuentes', anchor: 'faq' },
       { label: 'Fuentes', anchor: 'sources' },
+
+      { label: 'Lecturas relacionadas', anchor: 'related-reading' },
     ],
     sections: {
       tldr: {
@@ -1367,6 +1378,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'この比較で分からないこと', anchor: 'limitations' },
       { label: 'よくある質問', anchor: 'faq' },
       { label: '出典', anchor: 'sources' },
+
+      { label: '関連記事', anchor: 'related-reading' },
     ],
     sections: {
       tldr: {
@@ -1665,6 +1678,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '本对比无法告诉你的事', anchor: 'limitations' },
       { label: '常见问题', anchor: 'faq' },
       { label: '资料来源', anchor: 'sources' },
+
+      { label: '相关阅读', anchor: 'related-reading' },
     ],
     sections: {
       tldr: {
@@ -1963,6 +1978,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'O que esta comparação não pode dizer', anchor: 'limitations' },
       { label: 'Perguntas frequentes', anchor: 'faq' },
       { label: 'Fontes', anchor: 'sources' },
+
+      { label: 'Leituras relacionadas', anchor: 'related-reading' },
     ],
     sections: {
       tldr: {
@@ -2261,6 +2278,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'ما لا تستطيع هذه المقارنة إخبارك به', anchor: 'limitations' },
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
       { label: 'المصادر', anchor: 'sources' },
+
+      { label: 'قراءات ذات صلة', anchor: 'related-reading' },
     ],
     sections: {
       tldr: {
@@ -2559,6 +2578,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '이 비교가 알려 주지 못하는 것', anchor: 'limitations' },
       { label: '자주 묻는 질문', anchor: 'faq' },
       { label: '출처', anchor: 'sources' },
+
+      { label: '관련 글', anchor: 'related-reading' },
     ],
     sections: {
       tldr: {
