@@ -128,6 +128,10 @@
     "src/lib/power-local-llm/articles/humla-review.ts": {
       "reason": "The only dollar amount is the vendor-set USD price of Humla Cloud ($5 per user per month, billed via Stripe, per humla.team and the README); the Personal plan is free; no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/libretranslate-review.ts": {
+      "reason": "All dollar amounts are the vendor-billed USD plan prices of the hosted LibreTranslate API (Starter 14, Pro 29, Business 58 USD per month, billed by the portal operator in USD); the software itself is free; no hardware, shop or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
