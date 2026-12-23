@@ -481,7 +481,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Quantization & VRAM',
     heroImage: '/images/how-much-vram-for-local-llm-overview-hero-ja.webp',
-    title: 'ローカルLLMにはどれくらいのVRAMが必要ですか？',
+    title: 'ローカルLLMに必要なVRAM量は？',
     seoTitle: 'ローカルLLMのVRAM目安：容量別とコンテキスト 2026',
     metaDescription: 'VRAMにはモデルファイルとコンテキストキャッシュが載ります。Ollamaライブラリのダウンロードサイズから、4GBから48GBまでのカードごとの目安とQ4_K_Mの計算を整理しました。',
     publishDate: '2026-05-18',
@@ -639,7 +639,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Quantization & VRAM',
     heroImage: '/images/how-much-vram-for-local-llm-overview-hero-zh.webp',
-    title: '本地大模型需要多少显存？',
+    title: '运行本地LLM需要多少显存？',
     seoTitle: '本地大模型需要多少显存？按档位与上下文 2026',
     metaDescription: '显存要装下模型文件和随提示词变长而增长的上下文缓存。依据 Ollama 模型库的下载大小，给出 4 GB 到 48 GB 显卡的分档和 Q4_K_M 推算。',
     publishDate: '2026-05-18',
@@ -650,7 +650,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       '显存要装下模型文件，以及随提示词变长而增长的上下文缓存。据 Ollama 模型库（读取于2026年12月23日），Q4_K_M 下载大小为：Llama 3.2 3B 为 2.0 GB，Llama 3.1 8B 为 4.9 GB，Qwen3 14B 为 9.3 GB。',
     quickAnswerTop: {
       zh: {
-        question: '本地大模型需要多少显存？',
+        question: '运行本地LLM需要多少显存？',
         answer: '据 Ollama 模型库（读取于2026年12月23日），Q4_K_M 下载大小为：Llama 3.2 3B 为 2.0 GB，Llama 3.1 8B 为 4.9 GB，Qwen3 14B 为 9.3 GB，Llama 3.3 70B 为 43 GB。再加上上下文缓存：据 PromptQuorum 推算，Qwen3 14B 每 1,000 个令牌约 0.16 GB。同时为驱动和显示留出余量。',
         bullets: [
           '4 GB：Llama 3.2 3B（下载 2.0 GB）',
@@ -795,7 +795,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     designSkin: 'hub',
     theme: 'Quantization & VRAM',
     heroImage: '/images/how-much-vram-for-local-llm-overview-hero-pt.webp',
-    title: 'De quanta VRAM você precisa para um LLM local?',
+    title: 'Quanta VRAM você precisa para um LLM local?',
     seoTitle: 'Quanta VRAM para um LLM local? Faixas e contexto 2026',
     metaDescription: 'A VRAM comporta o arquivo do modelo e um cache de contexto. Tamanhos de download do Ollama para placas de 4 a 48 GB, conta em Q4_K_M e cache por contexto.',
     publishDate: '2026-05-18',
@@ -806,7 +806,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       'A VRAM comporta o arquivo do modelo e um cache de contexto que cresce com o prompt. Segundo a biblioteca do Ollama (lido em 23 de dezembro de 2026), Q4_K_M ocupa 2,0 GB (Llama 3.2 3B), 4,9 GB (Llama 3.1 8B), 9,3 GB (Qwen3 14B).',
     quickAnswerTop: {
       pt: {
-        question: 'De quanta VRAM você precisa para um LLM local?',
+        question: 'Quanta VRAM você precisa para um LLM local?',
         answer: 'Segundo a biblioteca do Ollama (lido em 23 de dezembro de 2026), os downloads Q4_K_M são 2,0 GB para o Llama 3.2 3B, 4,9 GB para o Llama 3.1 8B, 9,3 GB para o Qwen3 14B e 43 GB para o Llama 3.3 70B. Some o cache de contexto, cerca de 0,16 GB a cada 1.000 tokens com o Qwen3 14B segundo a conta da PromptQuorum, e deixe folga para o driver e a tela.',
         bullets: [
           '4 GB: Llama 3.2 3B (2,0 GB de download)',
