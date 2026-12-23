@@ -1,0 +1,423 @@
+
+## 2026-12-23 (vs origin/main)
+- does libretranslate use ai
+- libretranslate hardware requirements
+- **LibreTranslate is a free, open-source (AGPL-3.0) translation server with a web UI and REST API; per its README it is self-hosted and runs on the Argos Translate engine.** Version 1.11.0 is from 14 December 2026. Based on written sources read on 23 December 2026, not tested.
+- According to its docs, the REST API covers translation, language detection, file translation and language lists; no API key is needed unless key checks are switched on.
+- Per the docs, languages are models loaded at start-up: the default loads all available ones and `--load-only` limits them.
+- The hosted API is a separate paid service with no free key, according to the project\'s portal.
+- Version 1.11.0 is from 14 December 2026, and the docs list no hardware requirements. PromptQuorum did not test any of this.
+- Maintenance: version 1.11.0 is dated 14 December 2026 ([GitHub releases](https://github.com/LibreTranslate/LibreTranslate/releases), read on 23 December 2026) and the repository last changed on 22 December 2026. The release notes list one fix, for a gunicorn worker exit hang.
+- Gaps: the docs list no hardware requirements (a hosting vendor\'s template gives sizing, see below), there is no installer, and this review has no translation-quality benchmark.
+- Current version **1.11.0**, released on 14 December 2026 ([GitHub releases](https://github.com/LibreTranslate/LibreTranslate/releases), read on 23 December 2026); the repository last changed on 22 December 2026. You need a terminal and Python or Docker. PromptQuorum found no .dmg, .exe, store listin
+- 1.11.0 on 14 December 2026; repository 22 December
+- The language count is from the public site\'s language list, read on 23 December 2026 (51 language codes), and changes as models are added. A self-hosted server offers the languages it loaded. "Not stated" means unknown, not unsupported.
+- Version 1.10.0 (24 November 2026) added glossaries according to its [release notes](https://github.com/LibreTranslate/LibreTranslate/releases/tag/v1.10.0), and the [API docs](https://docs.libretranslate.com/guides/api_usage/) describe a `glossary` parameter with up to 200 entries. The docs also desc
+- **By default a self-hosted LibreTranslate installs support for all available languages, and `--load-only` limits which ones load.** The [docs\' language page](https://docs.libretranslate.com/guides/supported_languages/) lists 98 language pairs with model sizes from 62 to 272 MB, including 115 MB eac
+- The docs list no RAM, disk or CPU requirements. [Railway](https://railway.com/deploy/libretranslate-translation), a hosting vendor, gives its own template sizing (read on 23 December 2026): 1 vCPU, 2 GB RAM and 1 GB storage for 3 languages; 2 vCPU, 4 GB and 3 GB for 11 languages; 8 GB or more RAM an
+- GPU acceleration is described with a separate Docker Compose file for CUDA 12.4.1 and the NVIDIA Docker runtime, so the pip quick start runs without a GPU. Defaults to know: the server listens on 127.0.0.1 only, uses four threads and has no character or request limits until you set them. For product
+- For the hosted service, the [privacy policy](https://portal.libretranslate.com/privacy.html), dated 23 September 2025 and read on 23 December 2026, says it does not store or log translation texts, records IP addresses together with API keys for 2 days to prevent abuse, uses Stripe for payments and u
+- Release 1.10.0 on 24 November and 1.11.0 on 14 December 2026; commits to 22 December.
+- The 1.11.0 notes list one fix. Recent commits mix code fixes and interface translations.
+- The closest translation tools in the directory are the engine LibreTranslate is built on, a book translation pipeline and an iPhone app. LTEngine, from the same GitHub organization, is not in the directory and is listed because its README describes a LibreTranslate-compatible API.
+- [LTEngine](https://github.com/LibreTranslate/LTEngine)
+- LibreTranslate-compatible API; LLMs via llama.cpp
+- Not for a server you run: key checks are off by default, and `--api-keys` switches them on. To make a key mandatory, the docs say to set `--req-limit 0` together with `--api-keys`. The hosted API on the project\'s portal needs a paid key.
+- The API reference lists `/translate_file` and `/detect`, and setting the source to `auto` detects the language. The public instance\'s settings, read on 23 December 2026, list these file formats: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt and .pdf. A self-hosted server can switch file transl
+- Does LibreTranslate use AI?
+- LibreTranslate translates with Argos Translate, which according to its [README](https://github.com/argosopentech/argos-translate) uses OpenNMT for translations. The same GitHub organization publishes [LTEngine](https://github.com/LibreTranslate/LTEngine), which its README describes as a local AI tra
+- How accurate is LibreTranslate?
+- PromptQuorum has no accuracy benchmark and did not test translation quality. The Argos Translate README notes that translating through an intermediate language costs some quality. [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate), a competing commer
+- Is LibreTranslate totally free?
+- There is no charge for the code, which is licensed under AGPL-3.0, and running it yourself costs only your own server. The hosted API on libretranslate.com needs a paid key: the [portal](https://portal.libretranslate.com) lists $14, $29 and $58 a month, each call limited to 2,000 characters, with no
+- How do I download and update LibreTranslate?
+- There is no installer or download page. Per the [docs](https://docs.libretranslate.com/guides/installation/), install with `pip install libretranslate` or run the Docker image, and update with `pip install -U libretranslate` or `docker pull libretranslate/libretranslate`; language models update sepa
+- What are the hardware requirements for LibreTranslate (RAM and disk space)?
+- The docs state no requirement. Their [language page](https://docs.libretranslate.com/guides/supported_languages/) lists model sizes of 62 to 272 MB per pair (read on 23 December 2026). The hosting vendor [Railway](https://railway.com/deploy/libretranslate-translation) gives sizing in its own templat
+- Can I use LibreTranslate from Python?
+- The package installs from [PyPI](https://pypi.org/project/libretranslate/) and requires Python 3.8 or newer according to the docs. The [API docs](https://docs.libretranslate.com/guides/api_usage/) list language bindings, including a Python one, and any HTTP client can call the `/translate` endpoint.
+- LibreTranslate suits readers who want to host a free, open-source translation server with a web interface for people and a REST API for software. It has an AGPL-3.0 license, a PyPI package (1.11.0, released on 14 December 2026), Docker, Compose and Helm paths, and the repository was still changing o
+- The caveats are scope and verification: there is no installer, the docs list no hardware requirements, and PromptQuorum did not test the quality and privacy claims. The hosted API plans are a separate paid service. Before building on it, try one language pair with a small text.
+- [PyPI project page](https://pypi.org/project/libretranslate/) — version 1.11.0 and its upload date.
+- [Hosted-service privacy policy](https://portal.libretranslate.com/privacy.html) — data handling and postal address, dated 23 September 2025.
+- [GitHub releases](https://github.com/LibreTranslate/LibreTranslate/releases) — versions 1.10.0 and 1.11.0 with release notes and dates.
+- [Language models page](https://docs.libretranslate.com/guides/supported_languages/) — language pairs and model sizes.
+- [Argos Translate repository](https://github.com/argosopentech/argos-translate) — README on the OpenNMT engine and pivot translation.
+- [LTEngine repository](https://github.com/LibreTranslate/LTEngine) — README of the LLM-based, LibreTranslate-compatible server.
+- [Railway template](https://railway.com/deploy/libretranslate-translation) — a hosting vendor\'s sizing figures.
+- [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate) — a competing vendor\'s view on accuracy, dated 19 March 2026.
+- [mustafa.net homelab write-up](https://mustafa.net/tools/ai/libretranslate/) — an independent user\'s impressions.
+- LibreTranslate Rezension: Kostenloser Übersetzungsserver
+- libretranslate übersetzungsserver
+- libretranslate hardware-anforderungen
+- **LibreTranslate ist ein kostenloser Open-Source-Übersetzungsserver (AGPL-3.0) mit Weboberfläche und REST-API; laut README läuft er selbst gehostet auf der Argos-Translate-Engine.** Version 1.11.0 stammt vom 14. Dezember 2026. Beruht auf schriftlichen Quellen, gelesen am 23. Dezember 2026, nicht get
+- Laut Dokumentation deckt die REST-API Übersetzung, Spracherkennung, Dateiübersetzung und Sprachlisten ab; ein API-Schlüssel ist nur nötig, wenn Sie die Schlüsselprüfung einschalten.
+- Laut Dokumentation sind Sprachen Modelle, die beim Start geladen werden: standardmäßig alle verfügbaren, mit `--load-only` weniger.
+- Die gehostete API ist laut dem Portal des Projekts ein separater, kostenpflichtiger Dienst ohne kostenlosen Schlüssel.
+- Version 1.11.0 stammt vom 14. Dezember 2026, und die Dokumentation nennt keine Hardware-Anforderungen. PromptQuorum hat nichts davon getestet.
+- Wartung: Version 1.11.0 ist auf den 14. Dezember 2026 datiert ([GitHub-Releases](https://github.com/LibreTranslate/LibreTranslate/releases), gelesen am 23. Dezember 2026), das Repository wurde zuletzt am 22. Dezember 2026 geändert. Die Release-Notizen nennen eine einzige Korrektur, für ein Hängen be
+- Lücken: Die Dokumentation nennt keine Hardware-Anforderungen (die Vorlage eines Hosting-Anbieters nennt Richtwerte, siehe unten), es gibt kein Installationsprogramm, und diese Rezension enthält keinen Maßstab für die Übersetzungsqualität.
+- Aktuelle Version **1.11.0**, veröffentlicht am 14. Dezember 2026 ([GitHub-Releases](https://github.com/LibreTranslate/LibreTranslate/releases), gelesen am 23. Dezember 2026); das Repository wurde zuletzt am 22. Dezember 2026 geändert. Sie brauchen ein Terminal und Python oder Docker. PromptQuorum fa
+- Version 1.11.0 am 14. Dezember 2026; Repository 22. Dezember
+- Die Sprachanzahl stammt aus der Sprachliste der öffentlichen Website, gelesen am 23. Dezember 2026 (51 Sprachcodes), und ändert sich mit neuen Modellen. Ein selbst gehosteter Server bietet die Sprachen, die er geladen hat. „Nicht angegeben“ bedeutet unbekannt, nicht nicht unterstützt.
+- Version 1.10.0 (24. November 2026) führte laut den [Release-Notizen](https://github.com/LibreTranslate/LibreTranslate/releases/tag/v1.10.0) Glossare ein, und die [API-Dokumentation](https://docs.libretranslate.com/guides/api_usage/) beschreibt einen Parameter `glossary` mit bis zu 200 Einträgen. Die
+- **Standardmäßig installiert ein selbst gehostetes LibreTranslate die Unterstützung für alle verfügbaren Sprachen, und `--load-only` begrenzt, welche geladen werden.** Die [Sprachseite der Dokumentation](https://docs.libretranslate.com/guides/supported_languages/) listet 98 Sprachpaare mit Modellgröß
+- Die Dokumentation nennt keine Anforderungen an RAM, Speicherplatz oder CPU. [Railway](https://railway.com/deploy/libretranslate-translation), ein Hosting-Anbieter, nennt in seiner eigenen Vorlage Richtwerte (gelesen am 23. Dezember 2026): 1 vCPU, 2 GB RAM und 1 GB Speicher für 3 Sprachen; 2 vCPU, 4 
+- GPU-Beschleunigung wird über eine eigene Docker-Compose-Datei für CUDA 12.4.1 und die NVIDIA-Docker-Laufzeit beschrieben, sodass die Kurzanleitung mit pip ohne GPU läuft. Gut zu wissen: Der Server lauscht nur auf 127.0.0.1, nutzt vier Threads und hat keine Zeichen- oder Anfragelimits, bis Sie sie se
+- Version 1.10.0 am 24. November und 1.11.0 am 14. Dezember 2026; Commits bis 22. Dezember.
+- Die Notizen zu 1.11.0 nennen eine Korrektur. Neuere Commits mischen Code-Korrekturen und Oberflächenübersetzungen.
+- Die nächsten Übersetzungstools im Verzeichnis sind die Engine, auf der LibreTranslate aufbaut, eine Pipeline für Buchübersetzung und eine iPhone-App. LTEngine aus derselben GitHub-Organisation ist nicht im Verzeichnis und steht hier, weil das README eine zu LibreTranslate kompatible API beschreibt.
+- [LTEngine](https://github.com/LibreTranslate/LTEngine)
+- LibreTranslate-kompatible API; LLMs über llama.cpp
+- Nicht für einen Server, den Sie selbst betreiben: Die Schlüsselprüfung ist standardmäßig aus, und `--api-keys` schaltet sie ein. Um einen Schlüssel zur Pflicht zu machen, sollen laut Dokumentation `--req-limit 0` und `--api-keys` zusammen gesetzt werden. Die gehostete API im Portal des Projekts brau
+- Die API-Referenz listet `/translate_file` und `/detect`, und die Quellsprache `auto` erkennt die Sprache. Die Einstellungen der öffentlichen Instanz, gelesen am 23. Dezember 2026, nennen diese Dateiformate: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt und .pdf. Ein selbst gehosteter Server kan
+- LibreTranslate übersetzt mit Argos Translate, das laut seinem [README](https://github.com/argosopentech/argos-translate) OpenNMT für Übersetzungen verwendet. Dieselbe GitHub-Organisation veröffentlicht [LTEngine](https://github.com/LibreTranslate/LTEngine), das ihr README als lokale KI-Übersetzungs-
+- Wie genau ist LibreTranslate?
+- PromptQuorum hat keinen Genauigkeits-Benchmark und die Übersetzungsqualität nicht getestet. Das Argos-Translate-README nennt für Übersetzungen über eine Zwischensprache einen gewissen Qualitätsverlust. [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translat
+- Ist LibreTranslate komplett kostenlos?
+- Die Software ist unter AGPL-3.0 kostenlos, und das Selbsthosten kostet nur Ihren eigenen Server. Die gehostete API auf libretranslate.com braucht einen kostenpflichtigen Schlüssel: Das [Portal](https://portal.libretranslate.com) nennt 14, 29 und 58 US-Dollar im Monat, je Aufruf höchstens 2.000 Zeich
+- Wie lade ich LibreTranslate herunter und aktualisiere es?
+- Es gibt kein Installationsprogramm und keine Download-Seite. Laut [Dokumentation](https://docs.libretranslate.com/guides/installation/) installieren Sie es mit `pip install libretranslate` oder starten das Docker-Image und aktualisieren mit `pip install -U libretranslate` oder `docker pull libretran
+- Wie viel RAM und Speicherplatz braucht LibreTranslate?
+- Die Dokumentation nennt keine Anforderung. Ihre [Sprachseite](https://docs.libretranslate.com/guides/supported_languages/) listet Modellgrößen von 62 bis 272 MB je Paar (gelesen am 23. Dezember 2026). Der Hosting-Anbieter [Railway](https://railway.com/deploy/libretranslate-translation) nennt in sein
+- Kann ich LibreTranslate aus Python nutzen?
+- Das Paket wird von [PyPI](https://pypi.org/project/libretranslate/) installiert und verlangt laut Dokumentation Python 3.8 oder neuer. Die [API-Dokumentation](https://docs.libretranslate.com/guides/api_usage/) listet Sprachanbindungen auf, darunter eine für Python, und jeder HTTP-Client kann den End
+- LibreTranslate passt zu Lesern, die einen kostenlosen Open-Source-Übersetzungsserver selbst hosten wollen, mit Weboberfläche für Menschen und REST-API für Software. Es hat eine AGPL-3.0-Lizenz, ein PyPI-Paket (1.11.0, veröffentlicht am 14. Dezember 2026), Docker-, Compose- und Helm-Wege, und das Rep
+- Die Vorbehalte betreffen Umfang und Prüfung: Es gibt kein Installationsprogramm, die Dokumentation nennt keine Hardware-Anforderungen, und PromptQuorum hat die Aussagen zu Qualität und Datenschutz nicht getestet. Die Tarife der gehosteten API sind ein separater, kostenpflichtiger Dienst. Probieren S
+- [PyPI-Projektseite](https://pypi.org/project/libretranslate/) — Version 1.11.0 und Upload-Datum.
+- [GitHub-Releases](https://github.com/LibreTranslate/LibreTranslate/releases) — Versionen 1.10.0 und 1.11.0 mit Release-Notizen und Daten.
+- [Seite zu den Sprachmodellen](https://docs.libretranslate.com/guides/supported_languages/) — Sprachpaare und Modellgrößen.
+- [Argos-Translate-Repository](https://github.com/argosopentech/argos-translate) — README zur OpenNMT-Engine und zur Übersetzung über Zwischensprachen.
+- [LTEngine-Repository](https://github.com/LibreTranslate/LTEngine) — README des LLM-basierten, zu LibreTranslate kompatiblen Servers.
+- [Railway-Vorlage](https://railway.com/deploy/libretranslate-translation) — Richtwerte eines Hosting-Anbieters.
+- [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate) — Sicht eines konkurrierenden Anbieters zur Genauigkeit, vom 19. März 2026.
+- [Homelab-Bericht auf mustafa.net](https://mustafa.net/tools/ai/libretranslate/) — Eindrücke eines unabhängigen Nutzers.
+- Avis sur LibreTranslate : API de traduction gratuite à héberger soi-même, avec interface web
+- Avis sur LibreTranslate : traducteur gratuit auto-hébergé
+- LibreTranslate est un serveur de traduction automatique gratuit et open source (AGPL-3.0) : vous l\'installez avec pip ou Docker, il fournit une interface web et une API REST sur votre propre machine, et son moteur de traduction est la bibliothèque Argos Translate. Le texte est donc traduit par des 
+- Avis sur LibreTranslate : API de traduction AGPL-3.0 gratuite avec interface web à héberger soi-même, basée sur Argos Translate. pip ou Docker. Non testé.
+- Avis sur LibreTranslate : serveur de traduction open source gratuit avec interface web et API REST. Installation, confidentialité, offres hébergées, limites, alternatives.
+- libretranslate télécharger
+- libretranslate utilise-t-il l\'ia
+- libretranslate configuration matérielle requise
+- **LibreTranslate est un serveur de traduction gratuit et open source (AGPL-3.0), avec interface web et API REST ; selon son README, il s\'auto-héberge et utilise le moteur Argos Translate.** Version 1.11.0 du 14 décembre 2026. D\'après des sources lues le 23 décembre 2026, sans test.
+- D\'après sa documentation, l\'API REST couvre la traduction, la détection de langue, la traduction de fichiers et la liste des langues ; aucune clé d\'API n\'est nécessaire tant que la vérification des clés n\'est pas activée.
+- Selon la documentation, les langues sont des modèles chargés au démarrage : par défaut tous ceux disponibles, moins avec `--load-only`.
+- L\'API hébergée est un service payant distinct, sans clé gratuite, d\'après le portail du projet.
+- La version 1.11.0 date du 14 décembre 2026, et la documentation n\'indique aucune exigence matérielle. PromptQuorum n\'a rien testé de tout cela.
+- Maintenance : la version 1.11.0 date du 14 décembre 2026 ([versions GitHub](https://github.com/LibreTranslate/LibreTranslate/releases), lues le 23 décembre 2026) et le dépôt a été modifié pour la dernière fois le 22 décembre 2026. Les notes de version indiquent une seule correction, pour un blocage 
+- Lacunes : la documentation n\'indique aucune exigence matérielle (le modèle d\'un hébergeur donne des ordres de grandeur, voir plus bas), il n\'y a pas d\'installeur et cet avis ne contient aucune mesure de la qualité de traduction.
+- Version actuelle **1.11.0**, publiée le 14 décembre 2026 ([versions GitHub](https://github.com/LibreTranslate/LibreTranslate/releases), lues le 23 décembre 2026) ; le dépôt a été modifié pour la dernière fois le 22 décembre 2026. Il faut un terminal et Python ou Docker. PromptQuorum n\'a trouvé ni .
+- Version 1.11.0 le 14 décembre 2026 ; dépôt le 22 décembre
+- Le nombre de langues vient de la liste des langues du site public, lue le 23 décembre 2026 (51 codes de langue), et change à mesure que des modèles sont ajoutés. Un serveur auto-hébergé propose les langues qu\'il a chargées. « Non indiqué » signifie inconnu, pas non pris en charge.
+- **LibreTranslate est un service de traduction que vous exploitez vous-même, et non un modèle de traduction à part entière.** Le README le décrit comme une API de traduction automatique gratuite et open source, entièrement auto-hébergée et qui, contrairement à d\'autres API, ne repose pas sur des log
+- Le projet est porté par une communauté : le site cite LibreTranslate Contributors, et l\'interface est traduite via Weblate. Le nom désigne aussi une API hébergée payante exploitée depuis le site du projet. La fiche sur [Localhosted](https://localhosted.com/libretranslate), un annuaire indépendant, 
+- La version 1.10.0 (24 novembre 2026) a ajouté les glossaires selon ses [notes de version](https://github.com/LibreTranslate/LibreTranslate/releases/tag/v1.10.0), et la [documentation de l\'API](https://docs.libretranslate.com/guides/api_usage/) décrit un paramètre `glossary` allant jusqu\'à 200 entr
+- **Par défaut, un LibreTranslate auto-hébergé installe la prise en charge de toutes les langues disponibles, et `--load-only` limite celles qui sont chargées.** La [page des langues de la documentation](https://docs.libretranslate.com/guides/supported_languages/) liste 98 paires de langues avec des m
+- La documentation n\'indique aucune exigence de RAM, de disque ou de processeur. [Railway](https://railway.com/deploy/libretranslate-translation), un hébergeur, donne dans son propre modèle des ordres de grandeur (lus le 23 décembre 2026) : 1 vCPU, 2 Go de RAM et 1 Go de stockage pour 3 langues ; 2 v
+- L\'accélération GPU est décrite avec un fichier Docker Compose distinct pour CUDA 12.4.1 et l\'environnement d\'exécution Docker NVIDIA, si bien que le démarrage rapide avec pip fonctionne sans GPU. À savoir : le serveur n\'écoute que sur 127.0.0.1, utilise quatre threads et n\'a aucune limite de ca
+- Version 1.10.0 le 24 novembre et 1.11.0 le 14 décembre 2026 ; commits jusqu\'au 22 décembre.
+- Les notes de 1.11.0 indiquent une correction. Les commits récents mêlent corrections de code et traductions de l\'interface.
+- Les outils de traduction les plus proches dans l\'annuaire sont le moteur sur lequel repose LibreTranslate, un pipeline de traduction de livres et une application iPhone. LTEngine, de la même organisation GitHub, n\'est pas dans l\'annuaire et figure ici parce que son README décrit une API compatibl
+- [LTEngine](https://github.com/LibreTranslate/LTEngine)
+- Serveur de traduction LLM
+- API compatible LibreTranslate ; LLM via llama.cpp
+- Pas pour un serveur que vous exécutez vous-même : la vérification des clés est désactivée par défaut, et `--api-keys` l\'active. Pour rendre une clé obligatoire, la documentation indique de définir `--req-limit 0` avec `--api-keys`. L\'API hébergée du portail du projet exige une clé payante.
+- La référence de l\'API liste `/translate_file` et `/detect`, et la source `auto` détecte la langue. Les paramètres de l\'instance publique, lus le 23 décembre 2026, indiquent ces formats de fichier : .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt et .pdf. Un serveur auto-hébergé peut désactiver 
+- LibreTranslate utilise-t-il l\'IA ?
+- LibreTranslate traduit avec Argos Translate, qui, d\'après son [README](https://github.com/argosopentech/argos-translate), utilise OpenNMT pour les traductions. La même organisation GitHub publie [LTEngine](https://github.com/LibreTranslate/LTEngine), que son README décrit comme une API de traductio
+- LibreTranslate est-il précis ?
+- PromptQuorum n\'a pas de mesure de précision et n\'a pas testé la qualité de traduction. Le README d\'Argos Translate indique qu\'une traduction par une langue intermédiaire fait perdre un peu de qualité. [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-trans
+- LibreTranslate est-il entièrement gratuit ?
+- Le logiciel est gratuit sous AGPL-3.0, et l\'auto-hébergement ne coûte que votre propre serveur. L\'API hébergée de libretranslate.com exige une clé payante : le [portail](https://portal.libretranslate.com) affiche 14, 29 et 58 dollars US par mois, avec 2 000 caractères maximum par appel et aucune c
+- Comment télécharger et mettre à jour LibreTranslate ?
+- Il n\'y a ni installeur ni page de téléchargement. D\'après la [documentation](https://docs.libretranslate.com/guides/installation/), on l\'installe avec `pip install libretranslate` ou l\'image Docker, et on le met à jour avec `pip install -U libretranslate` ou `docker pull libretranslate/libretran
+- De combien de RAM et d\'espace disque LibreTranslate a-t-il besoin ?
+- La documentation n\'indique aucune exigence. Sa [page des langues](https://docs.libretranslate.com/guides/supported_languages/) liste des modèles de 62 à 272 Mo par paire (lue le 23 décembre 2026). L\'hébergeur [Railway](https://railway.com/deploy/libretranslate-translation) indique dans son propre 
+- Puis-je utiliser LibreTranslate depuis Python ?
+- Le paquet s\'installe depuis [PyPI](https://pypi.org/project/libretranslate/) et demande Python 3.8 ou plus récent selon la documentation. La [documentation de l\'API](https://docs.libretranslate.com/guides/api_usage/) liste des liaisons de langage, dont une pour Python, et tout client HTTP peut app
+- LibreTranslate convient à qui veut héberger soi-même un serveur de traduction gratuit et open source, avec une interface web pour les personnes et une API REST pour les logiciels. Il a une licence AGPL-3.0, un paquet PyPI (1.11.0, publié le 14 décembre 2026), des voies Docker, Compose et Helm, et le
+- Les réserves portent sur le périmètre et la vérification : il n\'y a pas d\'installeur, la documentation n\'indique aucune exigence matérielle, et PromptQuorum n\'a pas testé les affirmations sur la qualité et la confidentialité. Les offres de l\'API hébergée forment un service payant distinct. Avan
+- [Page du projet sur PyPI](https://pypi.org/project/libretranslate/) — version 1.11.0 et date de mise en ligne.
+- [Versions GitHub](https://github.com/LibreTranslate/LibreTranslate/releases) — versions 1.10.0 et 1.11.0 avec notes de version et dates.
+- [Page des modèles de langue](https://docs.libretranslate.com/guides/supported_languages/) — paires de langues et tailles des modèles.
+- [Dépôt d\'Argos Translate](https://github.com/argosopentech/argos-translate) — README sur le moteur OpenNMT et la traduction par langue intermédiaire.
+- [Dépôt LTEngine](https://github.com/LibreTranslate/LTEngine) — README du serveur à base de LLM compatible avec LibreTranslate.
+- [Modèle Railway](https://railway.com/deploy/libretranslate-translation) — ordres de grandeur d\'un hébergeur.
+- [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate) — point de vue d\'un éditeur concurrent sur la précision, daté du 19 mars 2026.
+- [Compte rendu de homelab sur mustafa.net](https://mustafa.net/tools/ai/libretranslate/) — impressions d\'un utilisateur indépendant.
+- [Avis sur Argos Translate](/fr/power-local-llm/argos-translate-review) — la bibliothèque de traduction hors ligne open source derrière le moteur de LibreTranslate.
+- [Avis sur TranslateBooksWithLLMs](/fr/power-local-llm/translate-books-with-llms-review) — traduire des livres entiers avec un modèle local ou cloud.
+- [Avis sur On-Device AI Translator](/fr/power-local-llm/on-device-ai-translator-review) — traduction hors ligne par modèle de langage pour iPhone.
+- **LibreTranslateは、WebインターフェースとREST APIを備えた無料のオープンソース（AGPL-3.0）翻訳サーバーで、READMEによれば自分でホストし、Argos Translateエンジンで動きます。** バージョン1.11.0は2026年12月14日付です。2026年12月23日に読み取った文書に基づき、テストはしていません。
+- ドキュメントによれば、REST APIは翻訳、言語検出、ファイル翻訳、言語一覧を備え、キー確認を有効にしない限りAPIキーは不要です。
+- ドキュメントによれば、言語は起動時に読み込まれるモデルで、既定では利用可能なものすべてを読み込み、`--load-only`で絞り込めます。
+- プロジェクトのポータルによれば、ホスト型APIは別の有料サービスで、無料キーはありません。
+- バージョン1.11.0は2026年12月14日付で、ドキュメントにハードウェア要件の記載はありません。PromptQuorumはこれらをテストしていません。
+- メンテナンス：バージョン1.11.0は2026年12月14日付（[GitHubのリリース](https://github.com/LibreTranslate/LibreTranslate/releases)、2026年12月23日に読み取り）で、リポジトリの最終更新は2026年12月22日です。リリースノートに載っている修正は、Gunicornワーカーの終了時にハングする問題への1件です。
+- 不明な点：ドキュメントにハードウェア要件の記載がなく（ホスティング事業者のテンプレートが目安を示しています。後述）、インストーラーもなく、このレビューでは翻訳品質のベンチマークもありません。
+- 現在のバージョンは**1.11.0**で、2026年12月14日にリリースされました（[GitHubのリリース](https://github.com/LibreTranslate/LibreTranslate/releases)、2026年12月23日に読み取り）。リポジトリの最終更新は2026年12月22日です。ターミナルとPythonまたはDockerが必要です。PromptQuorumは.dmg、.exe、ストアの掲載ページ、リリース添付ファイルを見つけられませんでした。プライバシーポリシーはホスト型サービスに関するもので、自分のサーバーには適用されません。
+- 1.11.0は2026年12月14日、リポジトリは12月22日に更新
+- 言語数は2026年12月23日に読み取った公開サイトの言語一覧（言語コード51個）に基づき、モデルが追加されると変わります。セルフホストのサーバーは読み込んだ言語を提供します。記載のない項目は未対応ではなく不明を意味します。
+- バージョン1.10.0（2026年11月24日）では、[リリースノート](https://github.com/LibreTranslate/LibreTranslate/releases/tag/v1.10.0)によれば用語集が追加され、[APIドキュメント](https://docs.libretranslate.com/guides/api_usage/)には最大200件のエントリを指定できる`glossary`パラメーターが記載されています。ドキュメントにはさらに[MCPサーバー](https://docs.libretranslate.com/guides/mcp_server/)（
+- `libretranslate`を実行します。既定では127.0.0.1のポート5000で待ち受けます。`--load-only en,ja`を付けると読み込む言語が減り、起動が速くなります。ドキュメントの言語ページには、英語と日本語の相互のモデル（112〜115 MB）が載っています。
+- **既定では、セルフホストのLibreTranslateは利用可能なすべての言語のサポートをインストールし、`--load-only`で読み込む言語を絞れます。** [ドキュメントの言語ページ](https://docs.libretranslate.com/guides/supported_languages/)には98の言語ペアとモデルサイズ（62〜272 MB）が載っており、英語から日本語、英語から韓国語はそれぞれ115 MBです（2026年12月23日に読み取り）。同日の公開サイトの言語一覧には言語コードが51個ありました。直接のペアがない場合、ドキュメントによればプログラムは通常は英
+- ドキュメントにRAM、ディスク、CPUの要件の記載はありません。ホスティング事業者の[Railway](https://railway.com/deploy/libretranslate-translation)は、自社のテンプレートで次の目安を示しています（2026年12月23日に読み取り）：3言語で1 vCPU、RAM 2 GB、ストレージ1 GB、11言語で2 vCPU、4 GB、3 GB、30言語超でRAM 8 GB以上とストレージ約10 GB。これは第三者の数値でありプロジェクトのものではなく、PromptQuorumはテストしていません。
+- GPUによる高速化は、CUDA 12.4.1とNVIDIA Dockerランタイム向けの別のDocker Composeファイルで説明されているため、pipのクイックスタートはGPUなしで動きます。知っておきたい既定値：サーバーは127.0.0.1でのみ待ち受け、スレッドは4つで、設定するまで文字数やリクエスト数の制限はありません。本番運用については、[インストールガイド](https://docs.libretranslate.com/guides/installation/)がメモリリークを避けるためにGunicornまたはDockerでの実行を勧めています。
+- 1.10.0は11月24日、1.11.0は2026年12月14日にリリース。コミットは12月22日まで。
+- 1.11.0のノートに載る修正は1件。最近のコミットにはコード修正とインターフェース翻訳が混在。
+- ディレクトリで最も近い翻訳ツールは、LibreTranslateの土台となるエンジン、書籍翻訳パイプライン、iPhoneアプリです。同じGitHub組織のLTEngineはディレクトリにはありませんが、READMEがLibreTranslate互換のAPIを説明しているため掲載しています。
+- [LTEngine](https://github.com/LibreTranslate/LTEngine)
+- LibreTranslate互換API。llama.cppでLLM利用
+- 自分で運用するサーバーでは不要です。キー確認は既定でオフで、`--api-keys`でオンにできます。キーを必須にするには、ドキュメントによれば`--req-limit 0`を`--api-keys`と併せて設定します。プロジェクトのポータルのホスト型APIには有料キーが必要です。
+- APIリファレンスには`/translate_file`と`/detect`があり、ソースを`auto`にすると言語を検出します。2026年12月23日に読み取った公開インスタンスの設定には、.txt、.odt、.odp、.docx、.pptx、.epub、.html、.srt、.pdfのファイル形式が挙げられています。セルフホストのサーバーでは`--disable-files-translation`でファイル翻訳をオフにできます。PromptQuorumはこれらの形式をテストしていません。
+- LibreTranslateはAIを使っていますか？
+- LibreTranslateはArgos Translateで翻訳し、その[README](https://github.com/argosopentech/argos-translate)によればArgos Translateは翻訳にOpenNMTを使っています。同じGitHub組織は[LTEngine](https://github.com/LibreTranslate/LTEngine)も公開しており、そのREADMEはllama.cpp経由の大規模言語モデルを使うローカルAI翻訳APIで、LibreTranslateと互換だと説明しています。PromptQuorumは両方を2026年1
+- LibreTranslateの精度はどのくらいですか？
+- PromptQuorumには精度のベンチマークがなく、翻訳品質もテストしていません。Argos TranslateのREADMEは、中間言語を経由する翻訳では品質がいくらか下がると述べています。競合の商用ベンダーである[MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate)は2026年3月19日に、精度は言語ペアによって異なり、技術・法務・リソースの少ないペアでは安定しないと書いており、独立した[ホームラボの記事](https://mustafa.ne
+- ソフトウェアはAGPL-3.0で無料で、セルフホストにかかるのは自分のサーバー費用だけです。libretranslate.comのホスト型APIは有料キーが必要で、[ポータル](https://portal.libretranslate.com)には月額14ドル、29ドル、58ドル、1回の呼び出しにつき2,000文字の上限、無料キーなしと記載されています（2026年12月23日に読み取り。ベンダーが米ドルで請求）。ポータルのFAQは、同じ性能のサーバーを運用する費用がキー1つより高くなることがあると述べています。AGPLはネットワークサービスに条件を課すため、先にライセンスを読んでください。こ
+- LibreTranslateをダウンロードして更新するには？
+- インストーラーもダウンロードページもありません。[ドキュメント](https://docs.libretranslate.com/guides/installation/)によれば、`pip install libretranslate`で導入するかDockerイメージを実行し、`pip install -U libretranslate`または`docker pull libretranslate/libretranslate`で更新します。言語モデルは`--update-models`で別に更新します。2026年12月23日に読み取った最新のGitHubリリースは1.11.0で、添付ファイ
+- LibreTranslateに必要なRAMとディスク容量は？
+- ドキュメントに要件の記載はありません。[言語ページ](https://docs.libretranslate.com/guides/supported_languages/)にはペアごとに62〜272 MBのモデルサイズが載っています（2026年12月23日に読み取り）。ホスティング事業者の[Railway](https://railway.com/deploy/libretranslate-translation)は自社テンプレートで、3言語でRAM 2 GB、11言語で4 GB、30言語超で8 GB以上としています。PromptQuorumはメモリ使用量を測定していません。
+- LibreTranslateをPythonから使えますか？
+- パッケージは[PyPI](https://pypi.org/project/libretranslate/)から導入でき、ドキュメントによればPython 3.8以降が必要です。[APIドキュメント](https://docs.libretranslate.com/guides/api_usage/)には、Python用を含む言語バインディングが載っており、どのHTTPクライアントからでも`/translate`エンドポイントを呼び出せます。PromptQuorumはバインディングをテストしていません。
+- 無料のオープンソース翻訳サーバーを自分でホストし、人向けのWebインターフェースとソフトウェア向けのREST APIを使いたい人にLibreTranslateは向いています。AGPL-3.0ライセンス、PyPIパッケージ（2026年12月14日リリースの1.11.0）、Docker、Compose、Helmの導入手順があり、リポジトリは2026年12月22日にも更新されていました（2026年12月23日に読み取り）。
+- 注意点は範囲と検証です。インストーラーがなく、ドキュメントにハードウェア要件の記載がなく、品質とプライバシーに関する記述はPromptQuorumがテストしていません。ホスト型APIのプランは別の有料サービスです。使い始める前に、小さなテキストで言語ペアを1つ試してください。
+- [PyPIのプロジェクトページ](https://pypi.org/project/libretranslate/) — バージョン1.11.0とアップロード日。
+- [GitHubのリリース](https://github.com/LibreTranslate/LibreTranslate/releases) — バージョン1.10.0と1.11.0のリリースノートと日付。
+- [言語モデルのページ](https://docs.libretranslate.com/guides/supported_languages/) — 言語ペアとモデルサイズ。
+- [Argos Translateのリポジトリ](https://github.com/argosopentech/argos-translate) — OpenNMTエンジンと中間言語経由の翻訳に関するREADME。
+- [LTEngineのリポジトリ](https://github.com/LibreTranslate/LTEngine) — LLMベースでLibreTranslate互換のサーバーのREADME。
+- [Railwayのテンプレート](https://railway.com/deploy/libretranslate-translation) — ホスティング事業者の目安の数値。
+- [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate) — 競合ベンダーの精度に関する見解、2026年3月19日付。
+- [mustafa.netのホームラボの記事](https://mustafa.net/tools/ai/libretranslate/) — 独立したユーザーの印象。
+- LibreTranslate点评：可自行托管的免费翻译API与网页界面
+- LibreTranslate点评：免费自托管的翻译服务器
+- LibreTranslate 是一个免费、开源（AGPL-3.0）的机器翻译服务器：你可以用 pip 或 Docker 安装，它会在你自己的机器上提供网页界面和 REST API，翻译引擎是 Argos Translate 库，因此文本由你下载的模型翻译，而不是由 Google 或 Azure 翻译。该项目还在 [libretranslate.com](https://libretranslate.com) 运营一项付费托管 API。本点评汇总官网、文档、PyPI 页面、GitHub 仓库和托管服务隐私政策的说明，介绍安装需要做什么，并与目录中的其他翻译工具作比较。
+- LibreTranslate点评：基于 Argos Translate、可自行托管的免费 AGPL-3.0 翻译 API 与网页界面，pip 或 Docker 安装，另有付费托管方案。未做实测。
+- LibreTranslate点评：带网页界面和 REST API 的免费开源翻译服务器。安装、隐私、托管方案、局限与替代品。
+- **LibreTranslate 是带网页界面和 REST API 的免费开源（AGPL-3.0）翻译服务器；据其 README，它由你自行托管，使用 Argos Translate 引擎。** 1.11.0 版发布于 2026 年 12 月 14 日。内容基于 2026 年 12 月 23 日读取的书面资料，未做实测。
+- 据其文档，REST API 涵盖翻译、语言检测、文件翻译和语言列表；除非开启密钥检查，否则不需要 API 密钥。
+- 据文档，语言是启动时加载的模型：默认加载全部可用语言，可用 `--load-only` 减少。
+- 据项目的门户页面，托管 API 是另一项付费服务，没有免费密钥。
+- 1.11.0 版发布于 2026 年 12 月 14 日，文档没有写明硬件要求。PromptQuorum 没有测试其中任何内容。
+- 维护：1.11.0 版发布于 2026 年 12 月 14 日（[GitHub 发布页](https://github.com/LibreTranslate/LibreTranslate/releases)，2026 年 12 月 23 日读取），仓库最近一次变更在 2026 年 12 月 22 日。发布说明只列出一项修复，针对 Gunicorn 工作进程退出时卡住的问题。
+- 空白：文档没有写明硬件要求（托管服务商的模板给出了参考配置，见下文），没有安装程序，本点评也没有对翻译质量做基准测试。
+- 当前版本为 **1.11.0**，发布于 2026 年 12 月 14 日（[GitHub 发布页](https://github.com/LibreTranslate/LibreTranslate/releases)，2026 年 12 月 23 日读取）；仓库最近一次变更在 2026 年 12 月 22 日。需要终端以及 Python 或 Docker。PromptQuorum 没有找到 .dmg、.exe、应用商店页面或发布附件。隐私政策针对托管服务，不适用于你自己的服务器。
+- 1.11.0 于 2026 年 12 月 14 日发布；仓库 12 月 22 日有变更
+- 语言数量来自 2026 年 12 月 23 日读取的公开网站语言列表（51 个语言代码），会随模型增加而变化。自托管服务器提供它已加载的语言。未提及的项目表示未知，而不是不支持。
+- **LibreTranslate 是你自己运行的翻译服务，本身不是一个翻译模型。** README 称它是免费开源的机器翻译 API，完全自托管，并且与其他 API 不同，不依赖 Google 或 Azure 之类的专有软件；引擎是开源的 [Argos Translate](https://github.com/argosopentech/argos-translate) 库，PromptQuorum 在 [Argos Translate 点评](/zh/power-local-llm/argos-translate-review)中单独介绍。LibreTranslate 在其上增加了网页界面
+- 该项目由社区共建：网站署名为 LibreTranslate Contributors，界面通过 Weblate 翻译。这个名称也用于项目自己网站运营的付费托管 API。独立目录 [Localhosted](https://localhosted.com/libretranslate) 上的条目并非由项目方认领。本点评只依据书面资料，没有亲自实测，因此不评价翻译质量和速度。
+- 据[发布说明](https://github.com/LibreTranslate/LibreTranslate/releases/tag/v1.10.0)，1.10.0 版（2026 年 11 月 24 日）加入了术语表，[API 文档](https://docs.libretranslate.com/guides/api_usage/)描述了最多可含 200 个条目的 `glossary` 参数。文档还介绍了 [MCP 服务器](https://docs.libretranslate.com/guides/mcp_server/)（npm 包 `@libretranslate/mcp`），
+- **默认情况下，自托管的 LibreTranslate 会安装所有可用语言的支持，`--load-only` 可限制加载哪些语言。**文档的[语言页面](https://docs.libretranslate.com/guides/supported_languages/)列出 98 个语言对，模型大小为 62 至 272 MB，其中英语到日语、英语到韩语各为 115 MB（2026 年 12 月 23 日读取）。当天公开网站的语言列表有 51 个语言代码。没有直接语言对时，文档说程序通常会经由英语中转，[Argos Translate 的 README](https://github.com
+- 文档没有写明内存、磁盘或 CPU 要求。托管服务商 [Railway](https://railway.com/deploy/libretranslate-translation) 在自己的模板中给出了参考配置（2026 年 12 月 23 日读取）：3 种语言需要 1 个 vCPU、2 GB 内存和 1 GB 存储；11 种语言需要 2 个 vCPU、4 GB 和 3 GB；30 多种语言需要至少 8 GB 内存和约 10 GB 存储。这些是第三方的数字，不是项目本身的，PromptQuorum 没有测试。
+- GPU 加速通过面向 CUDA 12.4.1 和 NVIDIA Docker 运行时的单独 Docker Compose 文件说明，因此 pip 快速入门无需 GPU 即可运行。需要了解的默认值：服务器只监听 127.0.0.1，使用四个线程，在你设置之前没有字符数或请求数限制。生产环境中，[安装指南](https://docs.libretranslate.com/guides/installation/)建议使用 Gunicorn 或 Docker，以避免内存泄漏。
+- 1.10.0 于 11 月 24 日、1.11.0 于 12 月 14 日发布；提交持续到 12 月 22 日。
+- 1.11.0 的说明只列一项修复。近期提交既有代码修复，也有界面翻译。
+- 目录中最接近的翻译工具是 LibreTranslate 所基于的引擎、一条书籍翻译流水线和一款 iPhone 应用。同一 GitHub 组织的 LTEngine 不在目录中，列在这里是因为其 README 描述了与 LibreTranslate 兼容的 API。
+- [LTEngine](https://github.com/LibreTranslate/LTEngine)
+- 兼容 LibreTranslate 的 API；经 llama.cpp 用 LLM
+- 自己运行的服务器不需要：密钥检查默认关闭，用 `--api-keys` 开启。要让密钥成为必需，文档说应同时设置 `--req-limit 0` 和 `--api-keys`。项目门户的托管 API 需要付费密钥。
+- API 参考列出了 `/translate_file` 和 `/detect`，源语言设为 `auto` 即可检测语言。2026 年 12 月 23 日读取的公开实例设置列出了这些文件格式：.txt、.odt、.odp、.docx、.pptx、.epub、.html、.srt 和 .pdf。自托管服务器可用 `--disable-files-translation` 关闭文件翻译。PromptQuorum 没有测试这些格式。
+- LibreTranslate 通过 Argos Translate 翻译，据其 [README](https://github.com/argosopentech/argos-translate)，Argos Translate 使用 OpenNMT 进行翻译。同一 GitHub 组织还发布 [LTEngine](https://github.com/LibreTranslate/LTEngine)，其 README 称它是经 llama.cpp 使用大语言模型、与 LibreTranslate 兼容的本地 AI 翻译 API。PromptQuorum 于 2026 年 12 月 23 日读取
+- PromptQuorum 没有准确度基准，也没有测试翻译质量。Argos Translate 的 README 指出，经由中间语言翻译会损失一些质量。竞争对手的商业厂商 [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate) 在 2026 年 3 月 19 日写道，准确度因语言对而异，在技术、法律和低资源语言对上不够稳定；一篇独立的[家庭实验室文章](https://mustafa.net/tools/ai/libretranslate/)则认为复杂
+- 软件按 AGPL-3.0 免费，自托管只需承担你自己的服务器成本。libretranslate.com 的托管 API 需要付费密钥：[门户](https://portal.libretranslate.com)列出每月 $14、$29 和 $58，每次调用限 2,000 个字符，没有免费密钥（2026 年 12 月 23 日读取；由厂商以美元计费）。门户的 FAQ 称，同等性能的服务器成本可能高于一个密钥。请先阅读许可证，因为 AGPL 对网络服务附有条件；这不构成法律意见。
+- 没有安装程序，也没有下载页面。据[文档](https://docs.libretranslate.com/guides/installation/)，用 `pip install libretranslate` 安装或运行 Docker 镜像，并用 `pip install -U libretranslate` 或 `docker pull libretranslate/libretranslate` 更新；语言模型用 `--update-models` 单独更新。2026 年 12 月 23 日读取的最新 GitHub 发布是 1.11.0，没有附件。PromptQuorum 没有运行这些更
+- LibreTranslate 需要多少内存和磁盘空间？
+- 文档没有写明要求。其[语言页面](https://docs.libretranslate.com/guides/supported_languages/)列出每个语言对 62 至 272 MB 的模型大小（2026 年 12 月 23 日读取）。托管服务商 [Railway](https://railway.com/deploy/libretranslate-translation) 在自己的模板中给出：3 种语言 2 GB 内存，11 种语言 4 GB，30 多种语言至少 8 GB。PromptQuorum 没有测量内存占用。
+- 可以在 Python 中使用 LibreTranslate 吗？
+- 该包可从 [PyPI](https://pypi.org/project/libretranslate/) 安装，据文档需要 Python 3.8 或更高版本。[API 文档](https://docs.libretranslate.com/guides/api_usage/)列出了多种语言绑定，其中包括 Python，任何 HTTP 客户端也都可以调用 `/translate` 端点。PromptQuorum 没有测试这些绑定。
+- 如果你想自行托管一个免费的开源翻译服务器，既有面向人的网页界面，也有面向软件的 REST API，LibreTranslate 是合适的选择。它采用 AGPL-3.0 许可证，有 PyPI 包（2026 年 12 月 14 日发布的 1.11.0）以及 Docker、Compose 和 Helm 部署方式，仓库在 2026 年 12 月 22 日仍有变更（2026 年 12 月 23 日读取）。
+- 需要注意的是范围和核实：没有安装程序，文档没有写明硬件要求，关于质量和隐私的说法 PromptQuorum 没有测试。托管 API 方案是另一项付费服务。基于它构建之前，请先用一小段文字试一个语言对。
+- [PyPI 项目页面](https://pypi.org/project/libretranslate/) — 1.11.0 版及上传日期。
+- [GitHub 发布页](https://github.com/LibreTranslate/LibreTranslate/releases) — 1.10.0 和 1.11.0 版的发布说明与日期。
+- [语言模型页面](https://docs.libretranslate.com/guides/supported_languages/) — 语言对与模型大小。
+- [Argos Translate 仓库](https://github.com/argosopentech/argos-translate) — 关于 OpenNMT 引擎和经中间语言翻译的 README。
+- [LTEngine 仓库](https://github.com/LibreTranslate/LTEngine) — 基于 LLM、与 LibreTranslate 兼容的服务器的 README。
+- [Railway 模板](https://railway.com/deploy/libretranslate-translation) — 托管服务商给出的参考配置。
+- [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate) — 竞争对手厂商对准确度的看法，日期为 2026 年 3 月 19 日。
+- [mustafa.net 家庭实验室文章](https://mustafa.net/tools/ai/libretranslate/) — 一位独立用户的印象。
+- [Argos Translate 点评](/zh/power-local-llm/argos-translate-review)——LibreTranslate 引擎背后的开源离线翻译库。
+- [TranslateBooksWithLLMs 点评](/zh/power-local-llm/translate-books-with-llms-review)——用本地或云端模型翻译整本书。
+- [On-Device AI Translator 点评](/zh/power-local-llm/on-device-ai-translator-review)——适用于 iPhone 的离线语言模型翻译。
+- libretranslate requisitos de hardware
+- **LibreTranslate es un servidor de traducción gratuito y de código abierto (AGPL-3.0) con interfaz web y API REST; según su README se autoaloja y usa Argos Translate.** La versión 1.11.0 es del 14 de diciembre de 2026. Basado en fuentes leídas el 23 de diciembre, sin pruebas.
+- Según su documentación, la API REST cubre traducción, detección de idioma, traducción de archivos y listas de idiomas; no hace falta clave de API salvo que actives la comprobación de claves.
+- Según la documentación, los idiomas son modelos que se cargan al arrancar: por defecto todos los disponibles, menos con `--load-only`.
+- La API alojada es un servicio de pago aparte y sin clave gratuita, según el portal del proyecto.
+- La versión 1.11.0 es del 14 de diciembre de 2026 y la documentación no indica requisitos de hardware. PromptQuorum no probó nada de esto.
+- Mantenimiento: la versión 1.11.0 es del 14 de diciembre de 2026 ([versiones de GitHub](https://github.com/LibreTranslate/LibreTranslate/releases), leídas el 23 de diciembre de 2026) y el repositorio se modificó por última vez el 22 de diciembre de 2026. Las notas de la versión indican una sola corre
+- Lagunas: la documentación no indica requisitos de hardware (la plantilla de un proveedor de alojamiento da cifras orientativas, ver más abajo), no hay instalador y esta reseña no incluye ninguna medición de la calidad de traducción.
+- Versión actual **1.11.0**, publicada el 14 de diciembre de 2026 ([versiones de GitHub](https://github.com/LibreTranslate/LibreTranslate/releases), leídas el 23 de diciembre de 2026); el repositorio se modificó por última vez el 22 de diciembre de 2026. Necesitas un terminal y Python o Docker. Prompt
+- Versión 1.11.0 el 14 de diciembre de 2026; repositorio el 22 de diciembre
+- El número de idiomas procede de la lista de idiomas del sitio público, leída el 23 de diciembre de 2026 (51 códigos de idioma), y cambia al añadirse modelos. Un servidor autoalojado ofrece los idiomas que ha cargado. «No indicado» significa desconocido, no incompatible.
+- La versión 1.10.0 (24 de noviembre de 2026) añadió glosarios según sus [notas de la versión](https://github.com/LibreTranslate/LibreTranslate/releases/tag/v1.10.0), y la [documentación de la API](https://docs.libretranslate.com/guides/api_usage/) describe un parámetro `glossary` de hasta 200 entrada
+- **Por defecto, un LibreTranslate autoalojado instala la compatibilidad con todos los idiomas disponibles, y `--load-only` limita cuáles se cargan.** La [página de idiomas de la documentación](https://docs.libretranslate.com/guides/supported_languages/) enumera 98 pares de idiomas con modelos de 62 a
+- La documentación no indica requisitos de RAM, disco ni CPU. [Railway](https://railway.com/deploy/libretranslate-translation), un proveedor de alojamiento, da en su propia plantilla cifras orientativas (leídas el 23 de diciembre de 2026): 1 vCPU, 2 GB de RAM y 1 GB de almacenamiento para 3 idiomas; 2
+- La aceleración por GPU se describe con un archivo Docker Compose aparte para CUDA 12.4.1 y el entorno de ejecución de NVIDIA para Docker, así que el inicio rápido con pip funciona sin GPU. Conviene saber que el servidor solo escucha en 127.0.0.1, usa cuatro hilos y no tiene límites de caracteres ni 
+- Versión 1.10.0 el 24 de noviembre y 1.11.0 el 14 de diciembre de 2026; commits hasta el 22 de diciembre.
+- Las notas de 1.11.0 indican una corrección. Los commits recientes mezclan correcciones de código y traducciones de la interfaz.
+- Las herramientas de traducción más cercanas del directorio son el motor en el que se basa LibreTranslate, una canalización para traducir libros y una aplicación para iPhone. LTEngine, de la misma organización de GitHub, no está en el directorio y aparece aquí porque su README describe una API compat
+- [LTEngine](https://github.com/LibreTranslate/LTEngine)
+- Servidor de traducción con LLM
+- API compatible con LibreTranslate; LLM vía llama.cpp
+- No para un servidor que ejecutas tú: la comprobación de claves está desactivada por defecto y `--api-keys` la activa. Para hacer obligatoria una clave, la documentación indica fijar `--req-limit 0` junto con `--api-keys`. La API alojada del portal del proyecto exige una clave de pago.
+- La referencia de la API enumera `/translate_file` y `/detect`, y el origen `auto` detecta el idioma. Los ajustes de la instancia pública, leídos el 23 de diciembre de 2026, enumeran estos formatos de archivo: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt y .pdf. Un servidor autoalojado puede de
+- LibreTranslate traduce con Argos Translate, que según su [README](https://github.com/argosopentech/argos-translate) usa OpenNMT para las traducciones. La misma organización de GitHub publica [LTEngine](https://github.com/LibreTranslate/LTEngine), que su README describe como una API de traducción con
+- ¿Qué precisión tiene LibreTranslate?
+- PromptQuorum no tiene un benchmark de precisión y no probó la calidad de traducción. El README de Argos Translate señala que traducir a través de un idioma intermedio cuesta algo de calidad. [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate), un prov
+- ¿LibreTranslate es totalmente gratis?
+- El software es gratuito bajo AGPL-3.0 y autoalojarlo solo cuesta tu propio servidor. La API alojada de libretranslate.com exige una clave de pago: el [portal](https://portal.libretranslate.com) enumera 14, 29 y 58 dólares estadounidenses al mes, con un límite de 2.000 caracteres por llamada y sin cl
+- ¿Cómo descargo y actualizo LibreTranslate?
+- No hay instalador ni página de descarga. Según la [documentación](https://docs.libretranslate.com/guides/installation/), se instala con `pip install libretranslate` o ejecutando la imagen de Docker, y se actualiza con `pip install -U libretranslate` o `docker pull libretranslate/libretranslate`; los
+- ¿Cuánta RAM y espacio en disco necesita LibreTranslate?
+- La documentación no indica ningún requisito. Su [página de idiomas](https://docs.libretranslate.com/guides/supported_languages/) enumera modelos de 62 a 272 MB por par (leída el 23 de diciembre de 2026). El proveedor de alojamiento [Railway](https://railway.com/deploy/libretranslate-translation) ind
+- ¿Puedo usar LibreTranslate desde Python?
+- El paquete se instala desde [PyPI](https://pypi.org/project/libretranslate/) y, según la documentación, requiere Python 3.8 o posterior. La [documentación de la API](https://docs.libretranslate.com/guides/api_usage/) enumera enlaces para varios lenguajes, entre ellos Python, y cualquier cliente HTTP
+- LibreTranslate encaja con quien quiere autoalojar un servidor de traducción gratuito y de código abierto, con interfaz web para personas y API REST para software. Tiene licencia AGPL-3.0, un paquete en PyPI (1.11.0, publicado el 14 de diciembre de 2026), vías con Docker, Compose y Helm, y el reposit
+- Las salvedades son el alcance y la verificación: no hay instalador, la documentación no indica requisitos de hardware y PromptQuorum no probó las afirmaciones sobre calidad y privacidad. Los planes de la API alojada son un servicio de pago aparte. Antes de construir sobre él, prueba un par de idioma
+- [Página del proyecto en PyPI](https://pypi.org/project/libretranslate/) — versión 1.11.0 y fecha de subida.
+- [Versiones de GitHub](https://github.com/LibreTranslate/LibreTranslate/releases) — versiones 1.10.0 y 1.11.0 con notas y fechas.
+- [Página de modelos de idioma](https://docs.libretranslate.com/guides/supported_languages/) — pares de idiomas y tamaños de modelo.
+- [Repositorio de Argos Translate](https://github.com/argosopentech/argos-translate) — README sobre el motor OpenNMT y la traducción por idioma intermedio.
+- [Repositorio de LTEngine](https://github.com/LibreTranslate/LTEngine) — README del servidor basado en LLM y compatible con LibreTranslate.
+- [Plantilla de Railway](https://railway.com/deploy/libretranslate-translation) — cifras orientativas de un proveedor de alojamiento.
+- [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate) — opinión de un proveedor competidor sobre la precisión, del 19 de marzo de 2026.
+- [Artículo de homelab en mustafa.net](https://mustafa.net/tools/ai/libretranslate/) — impresiones de un usuario independiente.
+- libretranslate requisitos de hardware
+- **O LibreTranslate é um servidor de tradução gratuito e de código aberto (AGPL-3.0) com interface web e API REST; segundo o README, é auto-hospedado e usa o Argos Translate.** Versão 1.11.0, de 14 de dezembro de 2026. Baseado em fontes lidas em 23 de dezembro, sem testes.
+- Segundo a documentação, a API REST cobre tradução, detecção de idioma, tradução de arquivos e listas de idiomas; não é preciso chave de API, a menos que você ative a verificação de chaves.
+- Segundo a documentação, os idiomas são modelos carregados na inicialização: por padrão todos os disponíveis, menos com `--load-only`.
+- A API hospedada é um serviço pago à parte e sem chave gratuita, segundo o portal do projeto.
+- A versão 1.11.0 é de 14 de dezembro de 2026 e a documentação não informa requisitos de hardware. A PromptQuorum não testou nada disso.
+- Manutenção: a versão 1.11.0 é de 14 de dezembro de 2026 ([versões do GitHub](https://github.com/LibreTranslate/LibreTranslate/releases), lidas em 23 de dezembro de 2026) e o repositório foi alterado pela última vez em 22 de dezembro de 2026. As notas da versão listam uma única correção, para um trav
+- Lacunas: a documentação não informa requisitos de hardware (o modelo de um provedor de hospedagem dá valores de referência, veja abaixo), não há instalador e esta análise não traz nenhuma medição da qualidade de tradução.
+- Versão atual **1.11.0**, lançada em 14 de dezembro de 2026 ([versões do GitHub](https://github.com/LibreTranslate/LibreTranslate/releases), lidas em 23 de dezembro de 2026); o repositório foi alterado pela última vez em 22 de dezembro de 2026. Você precisa de um terminal e de Python ou Docker. A Pro
+- Versão 1.11.0 em 14 de dezembro de 2026; repositório em 22 de dezembro
+- O número de idiomas vem da lista de idiomas do site público, lida em 23 de dezembro de 2026 (51 códigos de idioma), e muda conforme modelos são adicionados. Um servidor auto-hospedado oferece os idiomas que carregou. "Não informado" significa desconhecido, não sem suporte.
+- A versão 1.10.0 (24 de novembro de 2026) adicionou glossários segundo suas [notas da versão](https://github.com/LibreTranslate/LibreTranslate/releases/tag/v1.10.0), e a [documentação da API](https://docs.libretranslate.com/guides/api_usage/) descreve um parâmetro `glossary` com até 200 entradas. A d
+- **Por padrão, um LibreTranslate auto-hospedado instala suporte a todos os idiomas disponíveis, e `--load-only` limita quais são carregados.** A [página de idiomas da documentação](https://docs.libretranslate.com/guides/supported_languages/) lista 98 pares de idiomas com modelos de 62 a 272 MB, inclu
+- A documentação não informa requisitos de RAM, disco nem CPU. A [Railway](https://railway.com/deploy/libretranslate-translation), um provedor de hospedagem, dá em seu próprio modelo valores de referência (lidos em 23 de dezembro de 2026): 1 vCPU, 2 GB de RAM e 1 GB de armazenamento para 3 idiomas; 2 
+- A aceleração por GPU é descrita com um arquivo Docker Compose separado para CUDA 12.4.1 e o runtime NVIDIA do Docker, então o início rápido com pip roda sem GPU. Vale saber: o servidor escuta apenas em 127.0.0.1, usa quatro threads e não tem limites de caracteres ou de requisições até você defini-lo
+- Versão 1.10.0 em 24 de novembro e 1.11.0 em 14 de dezembro de 2026; commits até 22 de dezembro.
+- As notas da 1.11.0 listam uma correção. Os commits recentes misturam correções de código e traduções da interface.
+- As ferramentas de tradução mais próximas no diretório são o mecanismo em que o LibreTranslate se baseia, um pipeline de tradução de livros e um aplicativo para iPhone. O LTEngine, da mesma organização do GitHub, não está no diretório e aparece aqui porque seu README descreve uma API compatível com o
+- [LTEngine](https://github.com/LibreTranslate/LTEngine)
+- Servidor de tradução com LLM
+- API compatível com LibreTranslate; LLMs via llama.cpp
+- Não para um servidor que você mesmo executa: a verificação de chaves vem desativada e `--api-keys` a ativa. Para tornar uma chave obrigatória, a documentação manda definir `--req-limit 0` junto com `--api-keys`. A API hospedada do portal do projeto exige uma chave paga.
+- A referência da API lista `/translate_file` e `/detect`, e a origem `auto` detecta o idioma. As configurações da instância pública, lidas em 23 de dezembro de 2026, listam estes formatos de arquivo: .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt e .pdf. Um servidor auto-hospedado pode desativar 
+- O LibreTranslate traduz com o Argos Translate, que, segundo seu [README](https://github.com/argosopentech/argos-translate), usa o OpenNMT para as traduções. A mesma organização do GitHub publica o [LTEngine](https://github.com/LibreTranslate/LTEngine), que seu README descreve como uma API de traduçã
+- Qual é a precisão do LibreTranslate?
+- A PromptQuorum não tem benchmark de precisão e não testou a qualidade da tradução. O README do Argos Translate observa que traduzir por um idioma intermediário custa alguma qualidade. A [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate), uma forneced
+- O LibreTranslate é totalmente gratuito?
+- O software é gratuito sob a AGPL-3.0 e hospedá-lo por conta própria custa apenas o seu servidor. A API hospedada do libretranslate.com exige uma chave paga: o [portal](https://portal.libretranslate.com) lista 14, 29 e 58 dólares americanos por mês, com limite de 2.000 caracteres por chamada e sem ch
+- Como baixo e atualizo o LibreTranslate?
+- Não há instalador nem página de download. Segundo a [documentação](https://docs.libretranslate.com/guides/installation/), instala-se com `pip install libretranslate` ou executando a imagem do Docker, e atualiza-se com `pip install -U libretranslate` ou `docker pull libretranslate/libretranslate`; os
+- De quanta RAM e espaço em disco o LibreTranslate precisa?
+- A documentação não informa nenhum requisito. Sua [página de idiomas](https://docs.libretranslate.com/guides/supported_languages/) lista modelos de 62 a 272 MB por par (lida em 23 de dezembro de 2026). O provedor de hospedagem [Railway](https://railway.com/deploy/libretranslate-translation) indica em
+- Posso usar o LibreTranslate com Python?
+- O pacote é instalado pelo [PyPI](https://pypi.org/project/libretranslate/) e, segundo a documentação, exige Python 3.8 ou mais recente. A [documentação da API](https://docs.libretranslate.com/guides/api_usage/) lista bindings para várias linguagens, inclusive Python, e qualquer cliente HTTP pode cha
+- O LibreTranslate serve para quem quer hospedar por conta própria um servidor de tradução gratuito e de código aberto, com interface web para pessoas e API REST para software. Tem licença AGPL-3.0, um pacote no PyPI (1.11.0, lançado em 14 de dezembro de 2026), caminhos com Docker, Compose e Helm, e o
+- As ressalvas são o escopo e a verificação: não há instalador, a documentação não informa requisitos de hardware e a PromptQuorum não testou as afirmações sobre qualidade e privacidade. Os planos da API hospedada são um serviço pago à parte. Antes de construir sobre ele, teste um par de idiomas com u
+- [Página do projeto no PyPI](https://pypi.org/project/libretranslate/) — versão 1.11.0 e data de envio.
+- [Versões do GitHub](https://github.com/LibreTranslate/LibreTranslate/releases) — versões 1.10.0 e 1.11.0 com notas e datas.
+- [Página de modelos de idioma](https://docs.libretranslate.com/guides/supported_languages/) — pares de idiomas e tamanhos dos modelos.
+- [Repositório do Argos Translate](https://github.com/argosopentech/argos-translate) — README sobre o mecanismo OpenNMT e a tradução por idioma intermediário.
+- [Repositório do LTEngine](https://github.com/LibreTranslate/LTEngine) — README do servidor baseado em LLM e compatível com o LibreTranslate.
+- [Modelo da Railway](https://railway.com/deploy/libretranslate-translation) — valores de referência de um provedor de hospedagem.
+- [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate) — opinião de uma fornecedora concorrente sobre a precisão, de 19 de março de 2026.
+- [Artigo de homelab no mustafa.net](https://mustafa.net/tools/ai/libretranslate/) — impressões de um usuário independente.
+- هل يستخدم libretranslate الذكاء الاصطناعي
+- libretranslate متطلبات العتاد
+- **LibreTranslate خادم ترجمة مجاني ومفتوح المصدر (AGPL-3.0) بواجهة ويب وREST API؛ وبحسب ملف README هو مستضاف ذاتيًا ويعمل بمحرك Argos Translate.** الإصدار 1.11.0 بتاريخ 14 ديسمبر 2026. يستند إلى مصادر مكتوبة قُرئت في 23 ديسمبر 2026، دون اختبار.
+- بحسب وثائقه، تغطي REST API الترجمة وكشف اللغة وترجمة الملفات وقوائم اللغات؛ ولا حاجة إلى مفتاح API ما لم تفعّل التحقق من المفاتيح.
+- بحسب الوثائق، اللغات نماذج تُحمَّل عند البدء: كل المتاح افتراضيًا، وأقل منها عبر `--load-only`.
+- بحسب بوابة المشروع، واجهة API المستضافة خدمة مدفوعة منفصلة بلا مفتاح مجاني.
+- الإصدار 1.11.0 بتاريخ 14 ديسمبر 2026، ولا تذكر الوثائق متطلبات للعتاد. لم يختبر PromptQuorum أيًّا من هذا.
+- الصيانة: الإصدار 1.11.0 بتاريخ 14 ديسمبر 2026 ([إصدارات GitHub](https://github.com/LibreTranslate/LibreTranslate/releases)، قُرئت في 23 ديسمبر 2026)، وآخر تعديل على المستودع في 22 ديسمبر 2026. وتذكر ملاحظات الإصدار إصلاحًا واحدًا، لتعليق عند إنهاء عامل Gunicorn.
+- الثغرات: لا تذكر الوثائق متطلبات للعتاد (ويعطي قالب مزوّد استضافة أرقامًا استرشادية، انظر أدناه)، ولا يوجد مثبّت، ولا تتضمن هذه المراجعة قياسًا لجودة الترجمة.
+- الإصدار الحالي **1.11.0**، صدر في 14 ديسمبر 2026 ([إصدارات GitHub](https://github.com/LibreTranslate/LibreTranslate/releases)، قُرئت في 23 ديسمبر 2026)؛ وآخر تعديل على المستودع في 22 ديسمبر 2026. يلزم طرفية مع Python أو Docker؛ ولم يجد PromptQuorum ملف .dmg أو .exe أو صفحة متجر أو ملفات مرفقة بالإصد
+- الإصدار 1.11.0 في 14 ديسمبر 2026؛ والمستودع في 22 ديسمبر
+- عدد اللغات مأخوذ من قائمة اللغات في الموقع العام، قُرئت في 23 ديسمبر 2026 (51 رمز لغة)، ويتغير مع إضافة النماذج. ويقدّم الخادم المستضاف ذاتيًا اللغات التي حمّلها. وعبارة «غير مذكور» تعني غير معروف لا غير مدعوم.
+- **LibreTranslate خدمة ترجمة تشغّلها بنفسك، وليس نموذج ترجمة خاصًا به.** يصفه README بأنه واجهة ترجمة آلية مجانية ومفتوحة المصدر ومستضافة ذاتيًا بالكامل، ولا تعتمد، خلافًا لواجهات أخرى، على برمجيات مملوكة مثل Google أو Azure؛ والمحرك هو مكتبة [Argos Translate](https://github.com/argosopentech/argos-t
+- أضاف الإصدار 1.10.0 (24 نوفمبر 2026) القواميس المصطلحية بحسب [ملاحظات الإصدار](https://github.com/LibreTranslate/LibreTranslate/releases/tag/v1.10.0)، وتصف [وثائق API](https://docs.libretranslate.com/guides/api_usage/) معاملًا باسم `glossary` يصل إلى 200 مدخل. وتصف الوثائق أيضًا [خادم MCP](https://d
+- **افتراضيًا يثبّت LibreTranslate المستضاف ذاتيًا دعم كل اللغات المتاحة، ويحدّ `--load-only` اللغات التي تُحمَّل.** تسرد [صفحة اللغات في الوثائق](https://docs.libretranslate.com/guides/supported_languages/) 98 زوج لغات بأحجام نماذج من 62 إلى 272 MB، منها 115 MB لكل من الإنجليزية إلى اليابانية والإنجل
+- لا تذكر الوثائق أي متطلب للذاكرة أو القرص أو المعالج. ويعطي مزوّد الاستضافة [Railway](https://railway.com/deploy/libretranslate-translation) في قالبه الخاص أرقامًا استرشادية (قُرئت في 23 ديسمبر 2026): معالج افتراضي واحد وذاكرة 2 GB وتخزين 1 GB لثلاث لغات؛ ومعالجان و4 GB و3 GB لإحدى عشرة لغة؛ وذاكرة 
+- ويُوصف تسريع GPU عبر ملف Docker Compose منفصل لـ CUDA 12.4.1 وبيئة Docker من NVIDIA، لذا يعمل البدء السريع بـ pip دون GPU. قيم افتراضية تستحق المعرفة: يستمع الخادم على 127.0.0.1 فقط، ويستخدم 4 خيوط، ولا يفرض حدًّا للأحرف أو الطلبات حتى تضبطه. وللإنتاج يوصي [دليل التثبيت](https://docs.libretranslate.
+- الإصدار 1.10.0 في 24 نوفمبر و1.11.0 في 14 ديسمبر 2026؛ والإيداعات حتى 22 ديسمبر.
+- تذكر ملاحظات 1.11.0 إصلاحًا واحدًا. وتخلط الإيداعات الأخيرة بين إصلاحات الشيفرة وترجمات الواجهة.
+- أقرب أدوات الترجمة في الدليل هي المحرك الذي يقوم عليه LibreTranslate، ومسار لترجمة الكتب، وتطبيق iPhone. أما LTEngine من مؤسسة GitHub نفسها فليس في الدليل، ويرد هنا لأن README الخاص به يصف واجهة API متوافقة مع LibreTranslate.
+- [LTEngine](https://github.com/LibreTranslate/LTEngine)
+- خادم ترجمة بنماذج لغوية كبيرة
+- API متوافقة مع LibreTranslate؛ ونماذج عبر llama.cpp
+- لا يلزم لخادم تشغّله بنفسك: التحقق من المفاتيح معطّل افتراضيًا ويفعّله `--api-keys`. ولجعل المفتاح إلزاميًا تقول الوثائق بضبط `--req-limit 0` مع `--api-keys`. أما واجهة API المستضافة في بوابة المشروع فتتطلب مفتاحًا مدفوعًا.
+- يسرد مرجع API المسارين `/translate_file` و`/detect`، ويكشف ضبط المصدر على `auto` اللغة. وتسرد إعدادات النسخة العامة، التي قُرئت في 23 ديسمبر 2026، هذه الصيغ: ‎.txt و.odt و.odp و.docx و.pptx و.epub و.html و.srt و.pdf. ويمكن للخادم المستضاف ذاتيًا تعطيل ترجمة الملفات بـ `--disable-files-translation`. 
+- هل يستخدم LibreTranslate الذكاء الاصطناعي؟
+- يترجم LibreTranslate عبر Argos Translate الذي يستخدم بحسب [README](https://github.com/argosopentech/argos-translate) الخاص به OpenNMT في الترجمة. وتنشر مؤسسة GitHub نفسها [LTEngine](https://github.com/LibreTranslate/LTEngine)، الذي يصفه README الخاص به بأنه واجهة API للترجمة بالذكاء الاصطناعي المحلي
+- ما مدى دقة LibreTranslate؟
+- لا يملك PromptQuorum مقياسًا للدقة ولم يختبر جودة الترجمة. ويشير README الخاص بـ Argos Translate إلى أن الترجمة عبر لغة وسيطة تفقد بعض الجودة. وكتبت [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate)، وهي جهة تجارية منافسة، في 19 مارس 2026 أن الدقة ت
+- هل LibreTranslate مجاني تمامًا؟
+- البرنامج مجاني بترخيص AGPL-3.0، واستضافته بنفسك لا تكلف سوى خادمك. أما واجهة API المستضافة في libretranslate.com فتتطلب مفتاحًا مدفوعًا: تعرض [البوابة](https://portal.libretranslate.com) 14 و29 و58 دولارًا أمريكيًا شهريًا، وبحد 2,000 حرف لكل استدعاء، ولا مفتاح مجانيًا (قُرئت في 23 ديسمبر 2026؛ ويحاس
+- كيف أنزّل LibreTranslate وأحدّثه؟
+- لا يوجد مثبّت ولا صفحة تنزيل. بحسب [الوثائق](https://docs.libretranslate.com/guides/installation/) يُثبَّت بـ `pip install libretranslate` أو بتشغيل صورة Docker، ويُحدَّث بـ `pip install -U libretranslate` أو `docker pull libretranslate/libretranslate`؛ وتُحدَّث نماذج اللغات منفصلة بـ `--update-mode
+- كم تحتاج LibreTranslate من الذاكرة ومساحة القرص؟
+- لا تذكر الوثائق أي متطلب. وتسرد [صفحة اللغات](https://docs.libretranslate.com/guides/supported_languages/) فيها أحجام نماذج من 62 إلى 272 MB لكل زوج (قُرئت في 23 ديسمبر 2026). ويذكر مزوّد الاستضافة [Railway](https://railway.com/deploy/libretranslate-translation) في قالبه الخاص ذاكرة 2 GB لثلاث لغات 
+- هل يمكنني استخدام LibreTranslate من Python؟
+- تُثبَّت الحزمة من [PyPI](https://pypi.org/project/libretranslate/) وتتطلب بحسب الوثائق Python 3.8 أو أحدث. وتسرد [وثائق API](https://docs.libretranslate.com/guides/api_usage/) ارتباطات للغات برمجة عدة، منها Python، ويمكن لأي عميل HTTP استدعاء المسار `/translate`. لم يختبر PromptQuorum هذه الارتباطات
+- يناسب LibreTranslate من يريد استضافة خادم ترجمة مجاني ومفتوح المصدر بنفسه، بواجهة ويب للناس وREST API للبرمجيات. له ترخيص AGPL-3.0 وحزمة على PyPI (1.11.0 الصادرة في 14 ديسمبر 2026) ومسارات Docker وCompose وHelm، وكان المستودع لا يزال يتغير في 22 ديسمبر 2026 (قُرئ في 23 ديسمبر 2026).
+- التحفظات هي النطاق والتحقق: لا يوجد مثبّت، ولا تذكر الوثائق متطلبات للعتاد، ولم يختبر PromptQuorum الادعاءات المتعلقة بالجودة والخصوصية. وخطط واجهة API المستضافة خدمة مدفوعة منفصلة. قبل أن تبني عليه، جرّب زوج لغات واحدًا بنص صغير.
+- [صفحة المشروع على PyPI](https://pypi.org/project/libretranslate/) — الإصدار 1.11.0 وتاريخ الرفع.
+- [إصدارات GitHub](https://github.com/LibreTranslate/LibreTranslate/releases) — الإصداران 1.10.0 و1.11.0 مع ملاحظات الإصدار وتواريخه.
+- [صفحة نماذج اللغات](https://docs.libretranslate.com/guides/supported_languages/) — أزواج اللغات وأحجام النماذج.
+- [مستودع Argos Translate](https://github.com/argosopentech/argos-translate) — README عن محرك OpenNMT والترجمة عبر لغة وسيطة.
+- [مستودع LTEngine](https://github.com/LibreTranslate/LTEngine) — README الخادم المعتمد على نماذج لغوية كبيرة والمتوافق مع LibreTranslate.
+- [قالب Railway](https://railway.com/deploy/libretranslate-translation) — أرقام استرشادية من مزوّد استضافة.
+- [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate) — رأي جهة منافسة في الدقة، بتاريخ 19 مارس 2026.
+- [مقال homelab على mustafa.net](https://mustafa.net/tools/ai/libretranslate/) — انطباعات مستخدم مستقل.
+- libretranslate 하드웨어 요구 사항
+- **LibreTranslate는 웹 인터페이스와 REST API를 갖춘 무료 오픈소스(AGPL-3.0) 번역 서버이며, README에 따르면 직접 호스팅하고 Argos Translate 엔진으로 동작합니다.** 1.11.0 버전은 2026년 12월 14일자입니다. 2026년 12월 23일에 읽은 문서에 근거하며 직접 테스트하지 않았습니다.
+- 문서에 따르면 REST API는 번역, 언어 감지, 파일 번역, 언어 목록을 제공하며, 키 검사를 켜지 않으면 API 키가 필요 없습니다.
+- 문서에 따르면 언어는 시작할 때 불러오는 모델이며 기본값은 사용 가능한 전부이고, `--load-only`로 줄일 수 있습니다.
+- 프로젝트 포털에 따르면 호스팅 API는 별도의 유료 서비스이며 무료 키는 없습니다.
+- 1.11.0 버전은 2026년 12월 14일자이며 문서에는 하드웨어 요구 사항이 없습니다. PromptQuorum은 이 중 어느 것도 테스트하지 않았습니다.
+- 유지보수: 1.11.0 버전은 2026년 12월 14일자이고([GitHub 릴리스](https://github.com/LibreTranslate/LibreTranslate/releases), 2026년 12월 23일에 읽음) 저장소는 2026년 12월 22일에 마지막으로 변경되었습니다. 릴리스 노트에는 Gunicorn 워커 종료 시 멈춤 문제에 대한 수정 한 건만 나와 있습니다.
+- 공백: 문서에 하드웨어 요구 사항이 없고(호스팅 업체의 템플릿이 참고 사양을 제시합니다, 아래 참조), 설치 프로그램이 없으며, 이 리뷰에는 번역 품질 벤치마크가 없습니다.
+- 현재 버전은 **1.11.0**이며 2026년 12월 14일에 릴리스되었습니다([GitHub 릴리스](https://github.com/LibreTranslate/LibreTranslate/releases), 2026년 12월 23일에 읽음). 저장소는 2026년 12월 22일에 마지막으로 변경되었습니다. 터미널과 Python 또는 Docker가 필요합니다. PromptQuorum은 .dmg, .exe, 스토어 등록 정보, 릴리스 첨부 파일을 찾지 못했습니다. 개인정보처리방침은 호스팅 서비스에 관한 것이며 내 서버에는 적용되지 않습
+- 2026년 12월 14일 1.11.0 릴리스, 저장소는 12월 22일 변경
+- 언어 수는 2026년 12월 23일에 읽은 공개 사이트의 언어 목록(언어 코드 51개) 기준이며 모델이 추가되면 달라집니다. 셀프 호스팅 서버는 불러온 언어를 제공합니다. 언급이 없는 항목은 지원 안 함이 아니라 알 수 없음을 뜻합니다.
+- 1.10.0 버전(2026년 11월 24일)은 [릴리스 노트](https://github.com/LibreTranslate/LibreTranslate/releases/tag/v1.10.0)에 따르면 용어집을 추가했고, [API 문서](https://docs.libretranslate.com/guides/api_usage/)는 최대 200개 항목을 담는 `glossary` 매개변수를 설명합니다. 문서는 또한 [MCP 서버](https://docs.libretranslate.com/guides/mcp_server/)(npm 패키지 `@
+- `libretranslate`를 실행합니다. 기본적으로 127.0.0.1의 5000번 포트에서 대기합니다. `--load-only en,ko`를 붙이면 불러오는 언어가 줄어 더 빨리 시작합니다.문서의 언어 페이지에는 영어와 한국어 사이의 모델(113~115 MB)이 나와 있습니다.
+- **기본적으로 셀프 호스팅 LibreTranslate는 사용 가능한 모든 언어의 지원을 설치하며, `--load-only`로 불러올 언어를 제한할 수 있습니다.** [문서의 언어 페이지](https://docs.libretranslate.com/guides/supported_languages/)에는 98개 언어 쌍과 62~272 MB의 모델 크기가 나와 있으며, 영어에서 일본어, 영어에서 한국어는 각각 115 MB입니다(2026년 12월 23일에 읽음). 같은 날 공개 사이트의 언어 목록에는 언어 코드가 51개 있었습니다. 직접 쌍
+- 문서에는 RAM, 디스크, CPU 요구 사항이 없습니다. 호스팅 업체 [Railway](https://railway.com/deploy/libretranslate-translation)는 자체 템플릿에서 참고 사양을 제시합니다(2026년 12월 23일에 읽음). 3개 언어에 1 vCPU, RAM 2 GB, 저장소 1 GB, 11개 언어에 2 vCPU, 4 GB, 3 GB, 30개 이상의 언어에 RAM 8 GB 이상과 저장소 약 10 GB입니다. 이는 프로젝트가 아닌 제3자의 수치이며 PromptQuorum은 테스트하지 않았습니다.
+- GPU 가속은 CUDA 12.4.1과 NVIDIA Docker 런타임용 별도 Docker Compose 파일로 설명되어 있어, pip 빠른 시작은 GPU 없이 실행됩니다. 알아 둘 기본값: 서버는 127.0.0.1에서만 대기하고, 스레드 4개를 사용하며, 설정하기 전에는 글자 수나 요청 수 제한이 없습니다. 프로덕션에서는 [설치 가이드](https://docs.libretranslate.com/guides/installation/)가 메모리 누수를 피하기 위해 Gunicorn 또는 Docker로 실행하라고 권합니다.
+- 1.10.0은 11월 24일, 1.11.0은 2026년 12월 14일 릴리스. 커밋은 12월 22일까지.
+- 1.11.0 노트에는 수정 한 건. 최근 커밋은 코드 수정과 인터페이스 번역이 섞여 있음.
+- 디렉터리에서 가장 가까운 번역 도구는 LibreTranslate가 기반으로 삼는 엔진, 책 번역 파이프라인, iPhone 앱입니다. 같은 GitHub 조직의 LTEngine은 디렉터리에는 없지만, README가 LibreTranslate와 호환되는 API를 설명하므로 함께 싣습니다.
+- [LTEngine](https://github.com/LibreTranslate/LTEngine)
+- LibreTranslate 호환 API. llama.cpp로 LLM 사용
+- 직접 운영하는 서버에는 필요 없습니다. 키 검사는 기본적으로 꺼져 있으며 `--api-keys`로 켤 수 있습니다. 키를 필수로 만들려면 문서에 따라 `--req-limit 0`을 `--api-keys`와 함께 설정합니다. 프로젝트 포털의 호스팅 API에는 유료 키가 필요합니다.
+- API 레퍼런스에는 `/translate_file`과 `/detect`가 있고, 원본을 `auto`로 설정하면 언어를 감지합니다. 2026년 12월 23일에 읽은 공개 인스턴스 설정에는 .txt, .odt, .odp, .docx, .pptx, .epub, .html, .srt, .pdf 파일 형식이 나와 있습니다. 셀프 호스팅 서버는 `--disable-files-translation`으로 파일 번역을 끌 수 있습니다. PromptQuorum은 이 형식들을 테스트하지 않았습니다.
+- LibreTranslate는 AI를 사용합니까?
+- LibreTranslate는 Argos Translate로 번역하며, Argos Translate는 [README](https://github.com/argosopentech/argos-translate)에 따르면 번역에 OpenNMT를 사용합니다. 같은 GitHub 조직은 [LTEngine](https://github.com/LibreTranslate/LTEngine)도 공개하는데, 그 README는 llama.cpp를 통한 대규모 언어 모델 기반의 로컬 AI 번역 API이며 LibreTranslate와 호환된다고 설명합니다. P
+- LibreTranslate는 얼마나 정확합니까?
+- PromptQuorum에는 정확도 벤치마크가 없고 번역 품질을 테스트하지 않았습니다. Argos Translate README는 중간 언어를 거치는 번역에서 품질이 어느 정도 떨어진다고 밝힙니다. 경쟁 상용 업체인 [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate)은 2026년 3월 19일에 정확도가 언어 쌍에 따라 다르고 기술, 법률, 자료가 적은 언어 쌍에서 덜 일정하다고 썼으며, 독립적인 [홈랩 글]
+- LibreTranslate는 완전히 무료입니까?
+- 소프트웨어는 AGPL-3.0에 따라 무료이며, 직접 호스팅하면 자신의 서버 비용만 듭니다. libretranslate.com의 호스팅 API에는 유료 키가 필요합니다. [포털](https://portal.libretranslate.com)에는 월 14달러, 29달러, 58달러, 호출당 2,000자 제한, 무료 키 없음이 나와 있습니다(2026년 12월 23일에 읽음. 업체가 미국 달러로 청구). 포털 FAQ는 같은 성능의 서버 비용이 키 하나보다 클 수 있다고 말합니다. AGPL은 네트워크 서비스에 조건을 붙이므로 먼저 라이선스를 
+- LibreTranslate를 어떻게 내려받고 업데이트합니까?
+- 설치 프로그램도 다운로드 페이지도 없습니다. [문서](https://docs.libretranslate.com/guides/installation/)에 따르면 `pip install libretranslate`로 설치하거나 Docker 이미지를 실행하고, `pip install -U libretranslate` 또는 `docker pull libretranslate/libretranslate`로 업데이트합니다. 언어 모델은 `--update-models`로 따로 업데이트합니다. 2026년 12월 23일에 읽은 GitHub 최신 릴리
+- LibreTranslate에는 RAM과 디스크가 얼마나 필요합니까?
+- 문서에는 요구 사항이 나와 있지 않습니다. [언어 페이지](https://docs.libretranslate.com/guides/supported_languages/)에는 쌍마다 62~272 MB의 모델 크기가 나와 있습니다(2026년 12월 23일에 읽음). 호스팅 업체 [Railway](https://railway.com/deploy/libretranslate-translation)는 자체 템플릿에서 3개 언어에 RAM 2 GB, 11개 언어에 4 GB, 30개 이상의 언어에 8 GB 이상을 제시합니다. PromptQuorum은
+- Python에서 LibreTranslate를 쓸 수 있습니까?
+- 패키지는 [PyPI](https://pypi.org/project/libretranslate/)에서 설치하며 문서에 따르면 Python 3.8 이상이 필요합니다. [API 문서](https://docs.libretranslate.com/guides/api_usage/)에는 Python을 포함한 여러 언어의 바인딩이 나와 있고, 어떤 HTTP 클라이언트로도 `/translate` 엔드포인트를 호출할 수 있습니다. PromptQuorum은 바인딩을 테스트하지 않았습니다.
+- 사람을 위한 웹 인터페이스와 소프트웨어를 위한 REST API를 갖춘 무료 오픈소스 번역 서버를 직접 호스팅하고 싶다면 LibreTranslate가 적합합니다. AGPL-3.0 라이선스, PyPI 패키지(2026년 12월 14일에 릴리스된 1.11.0), Docker, Compose, Helm 경로가 있고, 저장소는 2026년 12월 22일에도 변경이 이어지고 있었습니다(2026년 12월 23일에 읽음).
+- 주의할 점은 범위와 검증입니다. 설치 프로그램이 없고, 문서에 하드웨어 요구 사항이 없으며, 품질과 개인정보에 관한 주장은 PromptQuorum이 테스트하지 않았습니다. 호스팅 API 요금제는 별도의 유료입니다. 무언가를 구축하기 전에 작은 텍스트로 언어 쌍 하나를 먼저 시험해 보십시오.
+- [PyPI 프로젝트 페이지](https://pypi.org/project/libretranslate/) — 1.11.0 버전과 업로드 날짜.
+- [GitHub 릴리스](https://github.com/LibreTranslate/LibreTranslate/releases) — 1.10.0과 1.11.0 버전의 릴리스 노트와 날짜.
+- [언어 모델 페이지](https://docs.libretranslate.com/guides/supported_languages/) — 언어 쌍과 모델 크기.
+- [Argos Translate 저장소](https://github.com/argosopentech/argos-translate) — OpenNMT 엔진과 중간 언어 경유 번역에 관한 README.
+- [LTEngine 저장소](https://github.com/LibreTranslate/LTEngine) — LLM 기반이며 LibreTranslate와 호환되는 서버의 README.
+- [Railway 템플릿](https://railway.com/deploy/libretranslate-translation) — 호스팅 업체의 참고 사양.
+- [MachineTranslation.com](https://www.machinetranslation.com/blog/libretranslate-vs-google-translate) — 경쟁 업체의 정확도 관련 견해, 2026년 3월 19일자.
+- [mustafa.net 홈랩 글](https://mustafa.net/tools/ai/libretranslate/) — 독립 사용자의 인상.

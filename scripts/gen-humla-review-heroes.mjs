@@ -20,14 +20,14 @@ const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
 const L = {
-  en: {"hl": ["Records calls without a bot", "Local Whisper + Ollama offline", "Free & open source, Mac only"], "price": "Price", "priceV": "Free", "lic": "License", "licV": "MIT", "plat": "Platform", "platV": "Mac", "footer": "PromptQuorum Guide"},
-  de: {"hl": ["Nimmt Calls ohne Bot auf", "Whisper + Ollama offline", "Kostenlos, quelloffen, nur Mac"], "price": "Preis", "priceV": "Kostenlos", "lic": "Lizenz", "licV": "MIT", "plat": "Plattform", "platV": "Mac", "footer": "PromptQuorum-Leitfaden"},
-  fr: {"hl": ["Enregistre sans robot", "Whisper + Ollama hors ligne", "Gratuit, open source, Mac"], "price": "Prix", "priceV": "Gratuit", "lic": "Licence", "licV": "MIT", "plat": "Plateforme", "platV": "Mac", "footer": "Guide PromptQuorum"},
-  es: {"hl": ["Graba llamadas sin bot", "Whisper + Ollama sin conexión", "Gratis, código abierto, Mac"], "price": "Precio", "priceV": "Gratis", "lic": "Licencia", "licV": "MIT", "plat": "Plataforma", "platV": "Mac", "footer": "Guía de PromptQuorum"},
-  pt: {"hl": ["Grava chamadas sem bot", "Whisper + Ollama offline", "Grátis, código aberto, Mac"], "price": "Preço", "priceV": "Grátis", "lic": "Licença", "licV": "MIT", "plat": "Plataforma", "platV": "Mac", "footer": "Guia PromptQuorum"},
+  en: {"hl": ["Records calls without a bot", "Offline possible with Whisper + Ollama", "Free & open source, Mac only"], "price": "Price", "priceV": "Free", "lic": "License", "licV": "MIT", "plat": "Platform", "platV": "Mac", "footer": "PromptQuorum Guide"},
+  de: {"hl": ["Nimmt Calls ohne Bot auf", "Offline möglich mit Whisper + Ollama", "Kostenlos, quelloffen, nur Mac"], "price": "Preis", "priceV": "Kostenlos", "lic": "Lizenz", "licV": "MIT", "plat": "Plattform", "platV": "Mac", "footer": "PromptQuorum-Leitfaden"},
+  fr: {"hl": ["Enregistre sans robot", "Hors ligne possible avec Ollama", "Gratuit, open source, Mac"], "price": "Prix", "priceV": "Gratuit", "lic": "Licence", "licV": "MIT", "plat": "Plateforme", "platV": "Mac", "footer": "Guide PromptQuorum"},
+  es: {"hl": ["Graba llamadas sin bot", "Sin conexión posible con Ollama", "Gratis, código abierto, Mac"], "price": "Precio", "priceV": "Gratis", "lic": "Licencia", "licV": "MIT", "plat": "Plataforma", "platV": "Mac", "footer": "Guía de PromptQuorum"},
+  pt: {"hl": ["Grava chamadas sem bot", "Offline possível com Ollama", "Grátis, código aberto, Mac"], "price": "Preço", "priceV": "Grátis", "lic": "Licença", "licV": "MIT", "plat": "Plataforma", "platV": "Mac", "footer": "Guia PromptQuorum"},
   ja: {"hl": ["ボットなしで通話を録音", "完全オフライン動作も可", "無料・OSS、Mac専用"], "price": "価格", "priceV": "無料", "lic": "ライセンス", "licV": "MIT", "plat": "プラットフォーム", "platV": "Mac", "footer": "PromptQuorumガイド"},
   zh: {"hl": ["无需机器人即可录音", "可完全离线运行", "免费开源，仅限Mac"], "price": "价格", "priceV": "免费", "lic": "许可证", "licV": "MIT", "plat": "平台", "platV": "Mac", "footer": "PromptQuorum 指南"},
-  ar: {"hl": ["يسجّل المكالمات بلا بوت", "Whisper وOllama دون إنترنت", "مجاني ومفتوح، لـ Mac فقط"], "price": "السعر", "priceV": "مجاني", "lic": "الرخصة", "licV": "MIT", "plat": "المنصة", "platV": "Mac", "footer": "دليل PromptQuorum"},
+  ar: {"hl": ["يسجّل المكالمات بلا بوت", "قد يعمل دون إنترنت بنماذج محلية", "مجاني ومفتوح، لـ Mac فقط"], "price": "السعر", "priceV": "مجاني", "lic": "الرخصة", "licV": "MIT", "plat": "المنصة", "platV": "Mac", "footer": "دليل PromptQuorum"},
   ko: {"hl": ["봇 없이 통화 녹음", "완전 오프라인 가능", "무료 오픈소스, Mac 전용"], "price": "가격", "priceV": "무료", "lic": "라이선스", "licV": "MIT", "plat": "플랫폼", "platV": "Mac", "footer": "PromptQuorum 가이드"},
 }
 
