@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -138173,6 +138173,119 @@
     "baseline": {
       "position": 26,
       "impressions": 24,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "81f0773a-bf9f-4fa5-9ccd-ea8d443f9af3",
+    "slug": "balcony-solar/balcony-vs-rooftop-solar",
+    "date": "2026-12-23T20:15:31.475Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Balcony Solar vs. Rooftop Solar: Key Differences Explained",
+        "new": "Balcony Solar vs Rooftop Solar: Cost, Yield and Rules"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar vs. rooftop solar compared on installation, ownership, scale, and who each option actually suits — a decision framework, not a spec-sheet showdown.",
+        "new": "Balcony vs rooftop solar compared on cost, yield, payback, permits and safety, with figures from Verbraucherzentrale, Bundesnetzagentur and EnergySage."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Solar de balcón vs. solar en tejado: diferencias clave",
+        "new": "Solar de balcón o tejado: costes, producción y normas"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Comparamos la energía solar de balcón y la solar en el tejado según instalación, propiedad, escala y a quién le conviene cada opción — un marco de decisión, no una comparación de fichas técnicas.",
+        "new": "Solar de balcón y de tejado comparadas: coste, producción, amortización, trámites y seguridad, con cifras de la Verbraucherzentrale y la Bundesnetzagentur."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Solar de varanda vs. solar no telhado: diferenças principais",
+        "new": "Solar de varanda ou telhado: custo, geração e regras"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Energia solar de varanda vs. solar no telhado comparadas em instalação, propriedade, escala e para quem cada opção realmente serve — um framework de decisão, não uma comparação de ficha técnica.",
+        "new": "Solar de varanda e de telhado comparadas: custo, geração, retorno, registro e segurança, com números da Verbraucherzentrale e da Bundesnetzagentur."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "الطاقة الشمسية للشرفة مقابل السطح: الفروقات الرئيسية",
+        "new": "الطاقة الشمسية للشرفة مقابل السطح: التكلفة والقواعد"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مقارنة بين الطاقة الشمسية للشرفة والطاقة الشمسية للسطح من حيث التركيب والملكية والحجم ومن يناسبه كل خيار — إطار قرار وليس مقارنة مواصفات فقط.",
+        "new": "مقارنة الطاقة الشمسية للشرفة والسطح من حيث التكلفة والإنتاج والاسترداد والتسجيل والسلامة، بأرقام من Verbraucherzentrale وBundesnetzagentur."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "バルコニーソーラー vs. 屋根置きソーラー：主な違いを解説",
+        "new": "バルコニーソーラーと屋根置きの比較：費用・発電量・規則"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "バルコニーソーラー vs. 屋根置きソーラーを、設置、所有権、規模、それぞれ誰に向いているかで比較 — スペック競争ではなく、意思決定のためのフレームワーク。",
+        "new": "バルコニーソーラーと屋根置きソーラーを費用・発電量・回収期間・届出・安全性で比較。Verbraucherzentrale、Bundesnetzagenturなどの出典付きの数字を掲載。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "阳台光伏 vs. 屋顶光伏：关键差异解析",
+        "new": "阳台光伏与屋顶光伏对比：成本、发电量、规则与安全"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "阳台光伏 vs. 屋顶光伏，从安装方式、所有权、规模以及各自适合谁的角度进行比较——这是一个决策框架，而非参数对比大战。",
+        "new": "从成本、发电量、回收期、备案和安全对比阳台光伏与屋顶光伏，数字来自 Verbraucherzentrale、Bundesnetzagentur 和 EnergySage，并标明出处与读取日期。"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Solaire de balcon vs. solaire de toiture : différences clés expliquées",
+        "new": "Solaire de balcon ou toiture : coût, rendement, règles"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Solaire de balcon vs. solaire de toiture comparés sur l\\'installation, la propriété, l\\'échelle et à qui chaque option convient réellement — un cadre de décision, pas un duel de fiches techniques.",
+        "new": "Solaire de balcon ou de toiture : coût, rendement, amortissement, démarches et sécurité, avec des chiffres de Verbraucherzentrale et Bundesnetzagentur."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "발코니 태양광 vs. 지붕 태양광: 핵심 차이점 설명",
+        "new": "발코니 태양광과 지붕 태양광 비교: 비용·발전량·규정"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "설치, 소유권, 규모, 그리고 각 옵션이 실제로 누구에게 적합한지를 기준으로 발코니 태양광과 지붕 태양광을 비교 — 사양 대결이 아니라 의사결정 프레임워크.",
+        "new": "발코니 태양광과 지붕 태양광을 비용, 발전량, 회수 기간, 신고, 안전성으로 비교합니다. Verbraucherzentrale와 Bundesnetzagentur 등 출처 기반 수치를 담았습니다."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Balkonkraftwerk vs. Dachanlage: Wichtigste Unterschiede erklärt",
+        "new": "Unterschied Balkonkraftwerk und PV-Anlage: Kosten, Ertrag"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk vs. Dachanlage: Vergleich nach Installation, Eigentum, Leistung und Zielgruppe — ein Entscheidungsrahmen, kein Datenblattvergleich.",
+        "new": "Balkonkraftwerk und Dachanlage im Vergleich: Kosten, Ertrag, Amortisation, Anmeldung, Sicherheit, mit Zahlen von Verbraucherzentrale und Bundesnetzagentur."
+      }
+    ],
+    "reason": "Full refresh: sourced costs, yield, payback, incentives (EEG 2027 passed), permits and safety, Japan and Korea cases, FAQ for differences and railing efficiency queries, new heroes; meta retitled for cost, yield, rules",
+    "queries": [
+      "how is a balcony solar system different from a full rooftop solar system?",
+      "balcony energy storage systems vs. traditional rooftop solar systems",
+      "solar canopy vs. rooftop solar",
+      "was ist der unterschied zwischen einem balkonkraftwerk und einer vollständigen pv-anlage?",
+      "wie effizient sind pv-module im balkongeländer im vergleich zu dachmodulen?"
+    ],
+    "baseline": {
+      "position": 8.07,
+      "impressions": 71,
       "clicks": 0,
       "ctr": 0,
       "period": "28d to 2026-12-23"
