@@ -200,6 +200,10 @@
     "src/lib/power-local-llm/articles/firecrawl-review.ts": {
       "reason": "All dollar amounts are Firecrawl hosted-plan prices that Firecrawl bills in USD only (pricing page states 'Prices in USD'): Free, Hobby, Standard, Growth, Scale and pay-as-you-go steps. No hardware, shop or retail prices appear.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/enterprise-llm-inference-servers-vllm-tgi-nim-2026.ts": {
+      "reason": "All dollar amounts are vendor-billed USD prices from NVIDIA: the NVIDIA AI Enterprise licence for NIM, from 4,500 USD per GPU per year or about 1 USD per GPU per hour in the cloud, per NVIDIA's NIM FAQ; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
