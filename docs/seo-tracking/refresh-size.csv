@@ -1593,3 +1593,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch6,/power-local-llm/local-llm-knowledge-retrieval-compared,1897,2941,1257,213,66.3,11.2,0,a48e32b82,f052043d8
 2026-12-23,batch6,/prompt-bites/is-balcony-solar-legal-maine,945,2517,2036,464,215.4,49.1,0,2b6224174,4632bd2da
 2026-12-23,batch6,/prompt-bites/is-balcony-solar-legal-utah,1095,2994,2204,305,201.3,27.9,1,19d0a471d,1c5ee70b1
+2026-12-23,batch6,/balcony-solar/balcony-vs-rooftop-solar,1651,3629,3117,1139,188.8,69.0,0,c2a5c9037,3cd59f30a
