@@ -996,6 +996,7 @@ const HUB_THEMES: Array<{
       'unstructured-review',
       'stirling-pdf-review',
       'snapotter-review',
+      'aipoch-open-science-review',
       'morphic-review',
     ],
   },

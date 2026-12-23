@@ -2649,6 +2649,11 @@
     "urlSlug": "snapotter-review",
     "url": "/power-local-llm/snapotter-review"
   },
+  "aipoch-open-science": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aipoch-open-science-review",
+    "url": "/power-local-llm/aipoch-open-science-review"
+  },
   "photonix": {
     "cluster": "power-local-llm",
     "urlSlug": "photonix-review",
