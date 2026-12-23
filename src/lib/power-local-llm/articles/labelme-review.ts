@@ -366,7 +366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               'No. The source code and the PyPI package are GPL-3.0, but the app is distributed under the maker\'s license agreement, which forbids redistribution and reverse engineering.',
           },
           {
-            q: 'How do I start Labelme and where are the annotation files saved?',
+            q: 'How do I install Labelme with pip, start it and find the JSON files?',
             a: 'For the pip package, the README says to run labelme to open the window, or labelme followed by a folder name to open every image in that folder. It lists --output to choose where the annotation files go and --with-image-data to embed the image in the JSON. The maker\'s site says the JSON files are saved next to the images. The standalone app needs no terminal.',
           },
           {
@@ -1995,7 +1995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'いいえ。ソースコードとPyPIパッケージはGPL-3.0ですが、アプリは開発元のライセンス契約の下で配布され、再配布とリバースエンジニアリングが禁じられています。',
           },
           {
-            q: 'Labelmeはどう起動し、アノテーションファイルはどこに保存されますか？',
+            q: 'Labelmeの使い方は？pipでインストールして起動し、JSONの保存先を知るには？',
             a: 'pipパッケージの場合、READMEはlabelmeでウィンドウを開くか、labelmeにフォルダ名を続けてそのフォルダ内のすべての画像を開くよう案内しています。アノテーションファイルの保存先を選ぶ--outputと、画像をJSONに埋め込む--with-image-dataも挙げられています。開発元のサイトによると、JSONファイルは画像の隣に保存されます。スタンドアロンアプリにターミナルは不要です。',
           },
           {
