@@ -1564,3 +1564,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch5,/local-llms/local-llm-vs-cloud-gpu-cost,2702,3753,1395,344,51.6,12.7,2,861ae3687,2a6800dce
 2026-12-23,batch6,/power-local-llm/local-llm-code-review-ci-cd,4933,6208,1898,623,38.5,12.6,9,ea118342f,6d6db2f13
 2026-12-23,batch6,/power-local-llm/sokuji-review,3667,4598,1191,260,32.5,7.1,2,ea118342f,4933d6df9
+2026-12-23,batch6,https://www.promptquorum.com/power-local-llm/reactive-resume-review,1949,2800,988,137,50.7,7.0,5,dacd4955a,75803134b
