@@ -1556,6 +1556,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,hubs,/prompt-engineering,2682,2392,677,967,25.2,36.1,,399fa0b7b,d851b5801
 2026-12-23,hubs,/smart-home,384,376,0,8,0.0,2.1,,21c8f7ec4,b378b5a6e
 2026-12-23,hubs,/balcony-solar,375,375,16,16,4.3,4.3,1,b378b5a6e,b55b7acdf
+2026-12-23,batch5,/balcony-solar/balcony-solar-spain-latam,1454,2621,2325,1158,159.9,79.6,2,518e2150f,f0c504e33
 2026-12-23,batch5,/balcony-solar/best-balcony-solar-batteries-2026,1932,3201,2649,1380,137.1,71.4,3,97a948afb,736048485
 2026-12-23,batch5,/balcony-solar/balcony-solar-china-2027,2311,2772,2342,1881,101.3,81.4,3,518e2150f,33a31b224
 2026-12-23,batch5,/prompt-bites/cloud-gpu-cost-per-hour,1199,2896,2348,651,195.8,54.3,3,449a986f1,2250212b4
