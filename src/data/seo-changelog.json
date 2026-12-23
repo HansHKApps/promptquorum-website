@@ -136794,5 +136794,115 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "680f839a-6cc4-44e1-8f76-17421f70be2f",
+    "slug": "prompt-bites/local-ai-trend-2027-data-sovereignty-compliance",
+    "date": "2026-12-23T16:38:27.891Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Local AI Trends 2027, Part 9: The Regulatory Calendar | Prompt Bites",
+        "new": "Local AI Trends 2027, Part 9: Regulatory Calendar"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Part 9 of 10: the Digital Omnibus moved EU AI Act high-risk dates to December 2027 and August 2028; plus Data Act cloud-switching rules and data localization.",
+        "new": "Part 9 of 10: per the European Commission, EU AI Act high-risk rules apply from 2 December 2027 and 2 August 2028; plus Data Act, Japan and Korea."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lokale KI-Trends 2027, Teil 9: Der regulatorische Kalender | Prompt Bites",
+        "new": "Lokale KI-Trends 2027, Teil 9: Regulatorischer Kalender"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Teil 9 von 10: Der Digital Omnibus verschiebt die Hochrisiko-Fristen des EU AI Act auf Dezember 2027 und August 2028 — plus Data Act und Datenlokalisierung.",
+        "new": "Teil 9 von 10: Laut EU-Kommission gelten die Hochrisiko-Regeln des EU AI Act ab 2. Dezember 2027 und 2. August 2028; plus Data Act, Japan und Korea."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Tendances de l'IA locale 2027, partie 9 : le calendrier réglementaire | Prompt Bites",
+        "new": "IA locale 2027, partie 9 : le calendrier réglementaire"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Partie 9/10 : l'omnibus numérique reporte les échéances à haut risque de l'AI Act à décembre 2027 et août 2028, avec le Data Act et la localisation des données.",
+        "new": "Partie 9/10 : selon la Commission européenne, l'AI Act applique ses règles à haut risque dès le 2 décembre 2027 et le 2 août 2028 ; Data Act, Japon, Corée."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカルAIトレンド2027 第9回:規制カレンダー | Prompt Bites",
+        "new": "ローカルAIトレンド2027 第9回:規制カレンダー"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "第9回/全10回:Digital OmnibusによりEU AI Actの高リスク義務は2027年12月と2028年8月に延期。Data Actやデータローカライゼーションも解説。",
+        "new": "全10回の第9回:欧州委員会によると、EU AI Actの高リスク規則は2027年12月2日と2028年8月2日から適用。データ法の乗り換え規則、日本・韓国のAI法も整理。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "本地AI趋势2027,第9篇:监管日历 | Prompt Bites",
+        "new": "本地AI趋势2027第9篇:欧盟及各国监管日历与期限"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "第9篇(共10篇):Digital Omnibus将欧盟AI法案的高风险义务推迟至2027年12月和2028年8月;另含《数据法案》云切换规则与数据本地化。",
+        "new": "第9篇(共10篇):据欧盟委员会,欧盟AI法案的高风险规则自2027年12月2日和2028年8月2日起适用;另含数据法转换规则及日本、韩国AI法。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Tendencias de IA local 2027, parte 9: el calendario regulatorio | Prompt Bites",
+        "new": "Tendencias IA local 2027, parte 9: calendario regulatorio"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Parte 9 de 10: el Digital Omnibus aplaza los plazos de alto riesgo de la Ley de IA de la UE a diciembre de 2027 y agosto de 2028, más Data Act y localización.",
+        "new": "Parte 9/10: según la Comisión Europea, la Ley de IA de la UE aplica sus normas de alto riesgo desde el 2 de diciembre de 2027 y el 2 de agosto de 2028."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Tendências de IA local 2027, parte 9: o calendário regulatório | Prompt Bites",
+        "new": "Tendências IA local 2027, parte 9: calendário regulatório"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Parte 9 de 10: o Digital Omnibus adiou os prazos de alto risco da Lei de IA da UE para dezembro de 2027 e agosto de 2028, com Data Act e localização de dados.",
+        "new": "Parte 9 de 10: segundo a Comissão Europeia, as regras de alto risco da Lei de IA da UE se aplicam a partir de 2 de dezembro de 2027 e 2 de agosto de 2028."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "اتجاهات الذكاء الاصطناعي المحلي 2027، الجزء 9: التقويم التنظيمي | Prompt Bites",
+        "new": "اتجاهات الذكاء الاصطناعي المحلي 2027: التقويم التنظيمي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "الجزء 9 من 10: أجّل Digital Omnibus مواعيد المخاطر العالية في قانون الذكاء الاصطناعي الأوروبي إلى ديسمبر 2027 وأغسطس 2028، مع Data Act وتوطين البيانات.",
+        "new": "الجزء 9 من 10: بحسب المفوضية الأوروبية، تسري قواعد الأنظمة عالية المخاطر في قانون الذكاء الاصطناعي الأوروبي من 2 ديسمبر 2027 و2 أغسطس 2028."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 AI 트렌드 2027, 9부: 규제 일정 | Prompt Bites",
+        "new": "로컬 AI 트렌드 2027, 9편: 규제 일정과 주요 날짜"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "10부작 중 9부: Digital Omnibus로 EU AI 법의 고위험 의무가 2027년 12월과 2028년 8월로 연기됐습니다. Data Act와 데이터 현지화도 다룹니다.",
+        "new": "10편 중 9편: 유럽연합 집행위원회에 따르면 EU AI 법의 고위험 규칙은 2027년 12월 2일과 2028년 8월 2일부터 적용되며, 데이터법과 한일 AI법도 다룹니다."
+      }
+    ],
+    "reason": "Full refresh from primary sources: new calendar table, Japan/Korea section, shorter lead, seoTitle/meta rewritten in 9 locales, 9 heroes regenerated",
+    "queries": [
+      "new laws going into effect in 2027",
+      "national ai strategy regulation local market"
+    ],
+    "baseline": {
+      "position": 11.42,
+      "impressions": 31,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
