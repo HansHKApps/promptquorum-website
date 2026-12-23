@@ -481,6 +481,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'openagent': 'openagent',
   'moltis': 'moltis',
   'deeix-chat': 'deeix-chat',
+  'octop': 'octop',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

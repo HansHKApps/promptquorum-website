@@ -835,4 +835,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'openagent-review': 'openagent-review',
   'moltis-review': 'moltis-review',
   'deeix-chat-review': 'deeix-chat-review',
+  'octop-review': 'octop-review',
 }

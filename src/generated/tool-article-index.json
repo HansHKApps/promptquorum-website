@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 484,
+    "totalCount": 485,
     "capped": true
   },
   "llama.cpp": {
@@ -21580,6 +21580,28 @@
         "slug": "deeix-chat-review",
         "title": "DEEIX Chat Review: Self-Hosted Multi-User AI Workspace",
         "url": "/power-local-llm/deeix-chat-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Octop": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "octop-review",
+        "title": "Octop Review: Self-Hosted Multi-Agent AI Assistant",
+        "url": "/power-local-llm/octop-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       }

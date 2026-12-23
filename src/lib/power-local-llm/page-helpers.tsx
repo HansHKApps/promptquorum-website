@@ -1149,6 +1149,7 @@ const HUB_THEMES: Array<{
       'openagent-review',
       'moltis-review',
       'deeix-chat-review',
+      'octop-review',
     ],
   },
   {

@@ -46,10 +46,10 @@ const APPS = {
       es: ['Octop: asistente multiagente autoalojado', ['Instaladores de escritorio y Docker', 'Ollama y muchas apps de chat', 'Panel web multiusuario'], 'Gratis'],
       fr: ['Octop : assistant multi-agents auto-hébergé', ['Installateurs de bureau et Docker', 'Ollama et de nombreuses applis de chat', 'Tableau de bord web multi-utilisateur'], 'Gratuit'],
       ja: ['Octop：セルフホスト型マルチエージェント', ['デスクトップ版とDocker', 'Ollamaと多数のチャットアプリ', 'マルチユーザーのWeb管理画面'], '無料'],
-      zh: ['Octop 评测：自托管多智能体助手', ['桌面安装包与 Docker', '支持 Ollama 与多种聊天应用', '多用户 Web 控制台'], '免费'],
+      zh: ['Octop 评测：自托管 AI 助手', ['桌面安装包与 Docker', '支持 Ollama 与多种聊天应用', '多用户 Web 控制台'], '免费'],
       pt: ['Octop: assistente multiagente autohospedado', ['Instaladores de desktop e Docker', 'Ollama e vários apps de chat', 'Painel web multiusuário'], 'Grátis'],
       ar: ['مراجعة Octop: مساعد متعدد الوكلاء مستضاف ذاتياً', ['مثبّتات مكتبية وDocker', 'Ollama وتطبيقات دردشة كثيرة', 'لوحة ويب متعددة المستخدمين'], 'مجاني'],
-      ko: ['Octop 리뷰: 자체 호스팅 멀티 에이전트', ['데스크톱 설치 파일과 Docker', 'Ollama와 다양한 채팅 앱', '다중 사용자 웹 대시보드'], '무료'],
+      ko: ['Octop 리뷰: 자체 호스팅 AI', ['데스크톱 설치 파일과 Docker', 'Ollama와 다양한 채팅 앱', '다중 사용자 웹 대시보드'], '무료'],
     },
   },
   bitterbot: {
