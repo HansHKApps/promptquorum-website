@@ -1148,6 +1148,9 @@ const HUB_THEMES: Array<{
       'lobsterai-review',
       'openagent-review',
       'moltis-review',
+      'agenvoy-review',
+      'laya-review',
+      'super-agent-party-review',
     ],
   },
   {
