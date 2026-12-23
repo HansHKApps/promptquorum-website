@@ -208,7 +208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Tool': 'OpenMontage', 'Platforms': 'Windows/macOS/Linux', 'Price': 'Free, AGPL-3.0', 'Best For': 'Agent-run finished videos' },
           { 'Tool': '[ComfyUI](/power-local-llm/comfyui-review)', 'Platforms': 'Windows/macOS/Linux', 'Price': 'Free, GPL-3.0', 'Best For': 'Node-based generation workflows' },
-          { 'Tool': '[AnimateDiff](/power-local-llm/animatediff-video-generation-guide-2026)', 'Platforms': 'Windows/macOS/Linux', 'Price': 'Free, Apache 2.0', 'Best For': 'Clips from text prompts' },
+          { 'Tool': '[AnimateDiff](/power-local-llm/animatediff-video-generation-guide)', 'Platforms': 'Windows/macOS/Linux', 'Price': 'Free, Apache 2.0', 'Best For': 'Clips from text prompts' },
           { 'Tool': '[Locally Uncensored](/power-local-llm/locally-uncensored-review)', 'Platforms': 'Windows/Linux', 'Price': 'Free, optional cloud', 'Best For': 'One-installer chat and media' },
         ],
         note: 'Pick OpenMontage when you want the whole production managed by an assistant; pick ComfyUI or AnimateDiff when you only need to generate clips.',
@@ -449,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Tool': 'OpenMontage', 'Plattformen': 'Windows/macOS/Linux', 'Preis': 'Kostenlos, AGPL-3.0', 'Am besten für': 'Fertige Videos per Agent' },
           { 'Tool': '[ComfyUI](/de/power-local-llm/comfyui-review)', 'Plattformen': 'Windows/macOS/Linux', 'Preis': 'Kostenlos, GPL-3.0', 'Am besten für': 'Knotenbasierte Workflows' },
-          { 'Tool': '[AnimateDiff](/de/power-local-llm/animatediff-video-generation-guide-2026)', 'Plattformen': 'Windows/macOS/Linux', 'Preis': 'Kostenlos, Apache 2.0', 'Am besten für': 'Clips aus Textprompts' },
+          { 'Tool': '[AnimateDiff](/de/power-local-llm/animatediff-video-generation-guide)', 'Plattformen': 'Windows/macOS/Linux', 'Preis': 'Kostenlos, Apache 2.0', 'Am besten für': 'Clips aus Textprompts' },
           { 'Tool': '[Locally Uncensored](/de/power-local-llm/locally-uncensored-review)', 'Plattformen': 'Windows/Linux', 'Preis': 'Kostenlos, optionale Cloud', 'Am besten für': 'Chat und Medien, ein Installer' },
         ],
         note: 'Wählen Sie OpenMontage, wenn ein Assistent die gesamte Produktion steuern soll; wählen Sie ComfyUI oder AnimateDiff, wenn Sie nur Clips erzeugen müssen.',
@@ -690,7 +690,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Outil': 'OpenMontage', 'Plateformes': 'Windows/macOS/Linux', 'Prix': 'Gratuit, AGPL-3.0', 'Idéal pour': 'Vidéos finies par agent' },
           { 'Outil': '[ComfyUI](/fr/power-local-llm/comfyui-review)', 'Plateformes': 'Windows/macOS/Linux', 'Prix': 'Gratuit, GPL-3.0', 'Idéal pour': 'Workflows à nœuds' },
-          { 'Outil': '[AnimateDiff](/fr/power-local-llm/animatediff-video-generation-guide-2026)', 'Plateformes': 'Windows/macOS/Linux', 'Prix': 'Gratuit, Apache 2.0', 'Idéal pour': 'Clips depuis du texte' },
+          { 'Outil': '[AnimateDiff](/fr/power-local-llm/animatediff-video-generation-guide)', 'Plateformes': 'Windows/macOS/Linux', 'Prix': 'Gratuit, Apache 2.0', 'Idéal pour': 'Clips depuis du texte' },
           { 'Outil': '[Locally Uncensored](/fr/power-local-llm/locally-uncensored-review)', 'Plateformes': 'Windows/Linux', 'Prix': 'Gratuit, cloud en option', 'Idéal pour': 'Chat et médias, un installateur' },
         ],
         note: 'Choisissez OpenMontage si vous voulez qu’un assistant gère toute la production ; choisissez ComfyUI ou AnimateDiff si vous n’avez qu’à générer des clips.',
@@ -931,7 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Herramienta': 'OpenMontage', 'Plataformas': 'Windows/macOS/Linux', 'Precio': 'Gratis, AGPL-3.0', 'Ideal para': 'Vídeos terminados por agente' },
           { 'Herramienta': '[ComfyUI](/es/power-local-llm/comfyui-review)', 'Plataformas': 'Windows/macOS/Linux', 'Precio': 'Gratis, GPL-3.0', 'Ideal para': 'Flujos basados en nodos' },
-          { 'Herramienta': '[AnimateDiff](/es/power-local-llm/animatediff-video-generation-guide-2026)', 'Plataformas': 'Windows/macOS/Linux', 'Precio': 'Gratis, Apache 2.0', 'Ideal para': 'Clips desde texto' },
+          { 'Herramienta': '[AnimateDiff](/es/power-local-llm/animatediff-video-generation-guide)', 'Plataformas': 'Windows/macOS/Linux', 'Precio': 'Gratis, Apache 2.0', 'Ideal para': 'Clips desde texto' },
           { 'Herramienta': '[Locally Uncensored](/es/power-local-llm/locally-uncensored-review)', 'Plataformas': 'Windows/Linux', 'Precio': 'Gratis, nube opcional', 'Ideal para': 'Chat y medios, un instalador' },
         ],
         note: 'Elige OpenMontage si quieres que un asistente gestione toda la producción; elige ComfyUI o AnimateDiff si solo necesitas generar clips.',
@@ -1172,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'ツール': 'OpenMontage', '対応': 'Windows/macOS/Linux', '価格': '無料、AGPL-3.0', '向いている用途': 'エージェントによる完成動画' },
           { 'ツール': '[ComfyUI](/ja/power-local-llm/comfyui-review)', '対応': 'Windows/macOS/Linux', '価格': '無料、GPL-3.0', '向いている用途': 'ノード式の生成ワークフロー' },
-          { 'ツール': '[AnimateDiff](/ja/power-local-llm/animatediff-video-generation-guide-2026)', '対応': 'Windows/macOS/Linux', '価格': '無料、Apache 2.0', '向いている用途': 'テキストからのクリップ' },
+          { 'ツール': '[AnimateDiff](/ja/power-local-llm/animatediff-video-generation-guide)', '対応': 'Windows/macOS/Linux', '価格': '無料、Apache 2.0', '向いている用途': 'テキストからのクリップ' },
           { 'ツール': '[Locally Uncensored](/ja/power-local-llm/locally-uncensored-review)', '対応': 'Windows/Linux', '価格': '無料、クラウドは任意', '向いている用途': '1つのインストーラーでチャットとメディア' },
         ],
         note: '制作全体をアシスタントに任せたいならOpenMontage、クリップを生成するだけならComfyUIかAnimateDiffを選んでください。',
@@ -1413,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '工具': 'OpenMontage', '平台': 'Windows/macOS/Linux', '价格': '免费，AGPL-3.0', '最适合': '智能体制作成片' },
           { '工具': '[ComfyUI](/zh/power-local-llm/comfyui-review)', '平台': 'Windows/macOS/Linux', '价格': '免费，GPL-3.0', '最适合': '节点式生成工作流' },
-          { '工具': '[AnimateDiff](/zh/power-local-llm/animatediff-video-generation-guide-2026)', '平台': 'Windows/macOS/Linux', '价格': '免费，Apache 2.0', '最适合': '由文本提示生成片段' },
+          { '工具': '[AnimateDiff](/zh/power-local-llm/animatediff-video-generation-guide)', '平台': 'Windows/macOS/Linux', '价格': '免费，Apache 2.0', '最适合': '由文本提示生成片段' },
           { '工具': '[Locally Uncensored](/zh/power-local-llm/locally-uncensored-review)', '平台': 'Windows/Linux', '价格': '免费，云端可选', '最适合': '一个安装包搞定聊天和媒体' },
         ],
         note: '想让助手管理整个制作流程就选 OpenMontage；只需要生成片段则选 ComfyUI 或 AnimateDiff。',
@@ -1654,7 +1654,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Ferramenta': 'OpenMontage', 'Plataformas': 'Windows/macOS/Linux', 'Preço': 'Grátis, AGPL-3.0', 'Ideal para': 'Vídeos prontos por agente' },
           { 'Ferramenta': '[ComfyUI](/pt/power-local-llm/comfyui-review)', 'Plataformas': 'Windows/macOS/Linux', 'Preço': 'Grátis, GPL-3.0', 'Ideal para': 'Fluxos baseados em nós' },
-          { 'Ferramenta': '[AnimateDiff](/pt/power-local-llm/animatediff-video-generation-guide-2026)', 'Plataformas': 'Windows/macOS/Linux', 'Preço': 'Grátis, Apache 2.0', 'Ideal para': 'Clipes a partir de texto' },
+          { 'Ferramenta': '[AnimateDiff](/pt/power-local-llm/animatediff-video-generation-guide)', 'Plataformas': 'Windows/macOS/Linux', 'Preço': 'Grátis, Apache 2.0', 'Ideal para': 'Clipes a partir de texto' },
           { 'Ferramenta': '[Locally Uncensored](/pt/power-local-llm/locally-uncensored-review)', 'Plataformas': 'Windows/Linux', 'Preço': 'Grátis, nuvem opcional', 'Ideal para': 'Chat e mídia, um instalador' },
         ],
         note: 'Escolha o OpenMontage se quiser que um assistente gerencie toda a produção; escolha o ComfyUI ou o AnimateDiff se só precisar gerar clipes.',
@@ -1895,7 +1895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'الأداة': 'OpenMontage', 'المنصات': 'Windows/macOS/Linux', 'السعر': 'مجاني، AGPL-3.0', 'الأنسب لـ': 'فيديوهات جاهزة بالوكيل' },
           { 'الأداة': '[ComfyUI](/ar/power-local-llm/comfyui-review)', 'المنصات': 'Windows/macOS/Linux', 'السعر': 'مجاني، GPL-3.0', 'الأنسب لـ': 'مسارات توليد بالعقد' },
-          { 'الأداة': '[AnimateDiff](/ar/power-local-llm/animatediff-video-generation-guide-2026)', 'المنصات': 'Windows/macOS/Linux', 'السعر': 'مجاني، Apache 2.0', 'الأنسب لـ': 'مقاطع من أوامر نصية' },
+          { 'الأداة': '[AnimateDiff](/ar/power-local-llm/animatediff-video-generation-guide)', 'المنصات': 'Windows/macOS/Linux', 'السعر': 'مجاني، Apache 2.0', 'الأنسب لـ': 'مقاطع من أوامر نصية' },
           { 'الأداة': '[Locally Uncensored](/ar/power-local-llm/locally-uncensored-review)', 'المنصات': 'Windows/Linux', 'السعر': 'مجاني، سحابة اختيارية', 'الأنسب لـ': 'دردشة ووسائط بمثبّت واحد' },
         ],
         note: 'اختر OpenMontage إذا أردت أن يدير مساعد الإنتاج بأكمله؛ واختر ComfyUI أو AnimateDiff إذا كنت تحتاج فقط إلى توليد المقاطع.',
@@ -2136,7 +2136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '도구': 'OpenMontage', '플랫폼': 'Windows/macOS/Linux', '가격': '무료, AGPL-3.0', '적합한 용도': '에이전트가 완성하는 영상' },
           { '도구': '[ComfyUI](/ko/power-local-llm/comfyui-review)', '플랫폼': 'Windows/macOS/Linux', '가격': '무료, GPL-3.0', '적합한 용도': '노드 기반 생성 워크플로' },
-          { '도구': '[AnimateDiff](/ko/power-local-llm/animatediff-video-generation-guide-2026)', '플랫폼': 'Windows/macOS/Linux', '가격': '무료, Apache 2.0', '적합한 용도': '텍스트 프롬프트 기반 클립' },
+          { '도구': '[AnimateDiff](/ko/power-local-llm/animatediff-video-generation-guide)', '플랫폼': 'Windows/macOS/Linux', '가격': '무료, Apache 2.0', '적합한 용도': '텍스트 프롬프트 기반 클립' },
           { '도구': '[Locally Uncensored](/ko/power-local-llm/locally-uncensored-review)', '플랫폼': 'Windows/Linux', '가격': '무료, 클라우드는 선택', '적합한 용도': '설치 한 번으로 채팅과 미디어' },
         ],
         note: '어시스턴트가 제작 전체를 관리하기를 원하면 OpenMontage를, 클립만 생성하면 된다면 ComfyUI나 AnimateDiff를 선택하십시오.',
