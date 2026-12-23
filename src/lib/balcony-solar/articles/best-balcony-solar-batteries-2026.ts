@@ -59,7 +59,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'A battery is optional. EnergySage (page dated 9 November 2026) puts an 800 W plug-in system at roughly 70–110 kWh a month and typical savings at $13–21 a month; whether storage pays back depends on your tariff.',
+          'A battery is optional: EnergySage (page dated 9 November 2026) puts an 800 W plug-in system at roughly 70–110 kWh a month.',
           'EcoFlow STREAM Ultra: $1,499 on EcoFlow\'s US page (regular price $1,599), shown as sold out and as a pre-order item with no restock date, read on 23 December 2026.',
           'EcoFlow\'s US page names Utah, Maryland, Connecticut and Colorado for plug-in installation in one note, while its footnotes say sale and plug-and-play installation are available in Utah only (H.B. 340); the two statements differ.',
           'BigBlue\'s store lists the POWAFREE Balcony Solar H1 (2,560 Wh) at $699.99 against a listed $1,399.00, with Add To Cart, read on 23 December 2026; the page states no US state rules and no local API.',
@@ -276,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Una batería es opcional. EnergySage (actualizado el 9 de noviembre de 2026) sitúa un sistema enchufable de 800 W en unos 70–110 kWh al mes y el ahorro típico en 13–21 USD al mes; que el almacenamiento se amortice depende de tu tarifa.',
+          'Una batería es opcional: EnergySage (página del 9 de noviembre de 2026) sitúa un sistema enchufable de 800 W en unos 70–110 kWh al mes.',
           'EcoFlow STREAM Ultra: 1.499 USD en la página de EcoFlow para EE. UU. (precio habitual 1.599 USD), figura como agotado y como artículo de reserva sin fecha de reposición, leído el 23 de diciembre de 2026.',
           'La página de EcoFlow para EE. UU. nombra Utah, Maryland, Connecticut y Colorado para la instalación enchufable en una nota, mientras que sus notas al pie dicen que la venta y la instalación plug-and-play solo están disponibles en Utah (H.B. 340); las dos afirmaciones difieren.',
           'La tienda de BigBlue lista el POWAFREE Balcony Solar H1 (2.560 Wh) a 699,99 USD frente a 1.399,00 USD de precio publicado, con botón de compra, leído el 23 de diciembre de 2026; la página no indica normas estatales de EE. UU. ni API local.',
@@ -495,7 +495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Uma bateria é opcional. A EnergySage (atualizada em 9 de novembro de 2026) estima um sistema plug-in de 800 W em cerca de 70–110 kWh por mês e a economia típica em US$ 13–21 por mês; se o armazenamento se paga depende da sua tarifa.',
+          'Uma bateria é opcional: a EnergySage (página de 9 de novembro de 2026) estima um sistema plug-in de 800 W em cerca de 70–110 kWh por mês.',
           'EcoFlow STREAM Ultra: US$ 1.499 na página da EcoFlow nos EUA (preço regular US$ 1.599), exibido como esgotado e como item de pré-venda sem data de reposição, lido em 23 de dezembro de 2026.',
           'A página da EcoFlow nos EUA cita Utah, Maryland, Connecticut e Colorado para a instalação plug-in em uma nota, enquanto as notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340); as duas afirmações diferem.',
           'A loja da BigBlue lista o POWAFREE Balcony Solar H1 (2.560 Wh) a US$ 699,99 contra um preço listado de US$ 1.399,00, com botão de compra, lido em 23 de dezembro de 2026; a página não informa regras estaduais dos EUA nem API local.',
@@ -933,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'バッテリーは任意です。EnergySage（2026年11月9日更新）は、800 Wのプラグイン式システムの発電量を月およそ70～110 kWh、一般的な節約額を月13～21ドルとしています。蓄電が元を取れるかは電気料金プラン次第です。',
+          'バッテリーは任意です。EnergySage（2026年11月9日付のページ）は、800 Wのプラグイン式システムの発電量を月およそ70～110 kWhとしています。',
           'EcoFlow STREAM Ultra：EcoFlowの米国ページで1,499ドル（通常価格1,599ドル）、売り切れかつ予約注文扱いで、再入荷日の記載はありません（2026年12月23日閲覧）。',
           'EcoFlowの米国ページは、注記ではプラグイン設置が可能な州としてユタ、メリーランド、コネチカット、コロラドを挙げる一方、脚注では販売とプラグアンドプレイ設置はユタ州のみとしています（H.B. 340）。2つの記載は一致しません。',
           'BigBlueのストアはPOWAFREE Balcony Solar H1（2,560 Wh）を掲載価格1,399.00ドルに対し699.99ドルで表示し、購入ボタンがあります（2026年12月23日閲覧）。米国の州規則やローカルAPIについての記載はありません。',
@@ -1372,7 +1372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Une batterie est facultative. EnergySage (mis à jour le 9 novembre 2026) estime un système plug-in de 800 W à environ 70–110 kWh par mois et l\'économie typique à 13–21 $US par mois ; l\'amortissement du stockage dépend de votre tarif.',
+          'Une batterie est facultative : EnergySage (page du 9 novembre 2026) estime un système plug-in de 800 W à environ 70–110 kWh par mois.',
           'EcoFlow STREAM Ultra : 1 499 $US sur la page américaine d\'EcoFlow (prix habituel 1 599 $US), affiché en rupture de stock et en précommande sans date de réapprovisionnement, lu le 23 décembre 2026.',
           'La page américaine d\'EcoFlow cite l\'Utah, le Maryland, le Connecticut et le Colorado pour l\'installation plug-in dans une note, alors que ses notes de bas de page indiquent que la vente et l\'installation plug-and-play ne sont disponibles qu\'en Utah (H.B. 340) ; les deux affirmations diffèrent.',
           'La boutique de BigBlue affiche le POWAFREE Balcony Solar H1 (2 560 Wh) à 699,99 $US contre 1 399,00 $US de prix affiché, avec un bouton d\'achat, lu le 23 décembre 2026 ; la page n\'indique ni règles d\'État américaines ni API locale.',
@@ -1811,7 +1811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Ein Speicher ist optional. EnergySage (aktualisiert am 9. November 2026) beziffert eine 800-W-Steckeranlage auf etwa 70–110 kWh im Monat und die typische Ersparnis auf 13–21 US-Dollar im Monat; ob sich ein Speicher lohnt, hängt von Ihrem Tarif ab.',
+          'Ein Speicher ist optional: EnergySage (Seite vom 9. November 2026) beziffert eine 800-W-Steckeranlage auf etwa 70–110 kWh im Monat.',
           'EcoFlow STREAM Ultra: 1.499 US-Dollar auf EcoFlows US-Seite (regulärer Preis 1.599 US-Dollar), als ausverkauft und als Vorbestellartikel ohne Nachschubtermin angezeigt, gelesen am 23. Dezember 2026.',
           'EcoFlows US-Seite nennt in einem Hinweis Utah, Maryland, Connecticut und Colorado für die Plug-in-Installation, während die Fußnoten sagen, Verkauf und Plug-and-Play-Installation seien nur in Utah verfügbar (H.B. 340); die beiden Angaben unterscheiden sich.',
           'BigBlues Shop führt das POWAFREE Balcony Solar H1 (2.560 Wh) mit 699,99 US-Dollar gegenüber einem gelisteten Preis von 1.399,00 US-Dollar und Warenkorb-Button, gelesen am 23. Dezember 2026; die Seite nennt weder US-Bundesstaatsregeln noch eine lokale API.',
