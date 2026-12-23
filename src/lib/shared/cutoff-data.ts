@@ -10,14 +10,15 @@
  *  - hasLiveSearchDefault: true only where the provider's own page says the
  *    product searches the web automatically for end users. API tools that
  *    the developer must switch on are NOT counted as default-on.
- *  - searchLayer: 'Not named by provider' when the provider page does not name
- *    its search partner; never filled in from press or third-party guesses.
+ *  - searchLayer: 'Provider per query not stated' when the provider page says a
+ *    product searches the web but does not say which search provider handles a
+ *    given query; never filled in from press or third-party guesses.
  *
  * Pages read on 2026-12-23.
  */
 
 export type SearchLayer =
-  | 'Not named by provider'
+  | 'Provider per query not stated'
   | 'Tool-use only'
   | 'None built in';
 
@@ -44,7 +45,7 @@ const NOT_STATED = 'Not stated on page read';
 const CLAUDE_URL = 'https://platform.claude.com/docs/en/models/overview';
 const OPENAI_URL = 'https://developers.openai.com/api/docs/models';
 const OPENAI_SEARCH_NOTE =
-  'The ChatGPT search help page says ChatGPT may search the web automatically; it does not name the search partner.';
+  'The ChatGPT search help page says ChatGPT may search the web automatically and that ChatGPT search sometimes partners with other search providers; it links the privacy policies of Microsoft and Shopify and does not say which provider handles a given search.';
 const CLAUDE_SEARCH_NOTE = 'Anthropic documents web search as a tool the developer adds to the request.';
 const GEMINI_SEARCH_NOTE =
   'Google documents Grounding with Google Search as a tool the developer adds. The Gemini app was not covered by the pages read.';
@@ -89,8 +90,8 @@ export const CLOUD_MODELS: ModelCutoffEntry[] = [
     searchNote: CLAUDE_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: CLAUDE_URL,
-    sourceNote: 'Per the Anthropic model overview, read on 2026-12-23: June 2026; status "Active (legacy)" (previous generation).',
+    sourceUrl: 'https://platform.claude.com/docs/en/models/opus-5-5/overview',
+    sourceNote: 'Per the Anthropic Claude Opus 5.5 page, read on 2026-12-23: reliable and training data cutoff June 2026, status "Active (legacy)", released September 22, 2026. The Claude Sonnet 5.5 page (https://platform.claude.com/docs/en/models/sonnet-5-5/overview) states June 2026 and "Active (legacy)", released September 28, 2026.',
   },
   {
     modelName: 'GPT-6.3 Astra',
@@ -98,7 +99,7 @@ export const CLOUD_MODELS: ModelCutoffEntry[] = [
     cutoffDate: '2026-05',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Not named by provider',
+    searchLayer: 'Provider per query not stated',
     searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
@@ -111,7 +112,7 @@ export const CLOUD_MODELS: ModelCutoffEntry[] = [
     cutoffDate: '2026-06',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Not named by provider',
+    searchLayer: 'Provider per query not stated',
     searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
@@ -124,7 +125,7 @@ export const CLOUD_MODELS: ModelCutoffEntry[] = [
     cutoffDate: '2026-06',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Not named by provider',
+    searchLayer: 'Provider per query not stated',
     searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
@@ -137,7 +138,7 @@ export const CLOUD_MODELS: ModelCutoffEntry[] = [
     cutoffDate: '2026-05',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Not named by provider',
+    searchLayer: 'Provider per query not stated',
     searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
@@ -145,17 +146,17 @@ export const CLOUD_MODELS: ModelCutoffEntry[] = [
     sourceNote: 'Per the OpenAI models page, read on 2026-12-23: knowledge cutoff May 18, 2026.',
   },
   {
-    modelName: 'GPT-6.2 Astra (previous generation)',
+    modelName: 'GPT-6.2 Astra',
     vendor: 'OpenAI',
     cutoffDate: '2026-05',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Not named by provider',
+    searchLayer: 'Provider per query not stated',
     searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: OPENAI_URL,
-    sourceNote: 'Per the OpenAI model page, read on 2026-12-23: knowledge cutoff May 18, 2026; GPT-6.3 Astra is the newer Astra model.',
+    sourceUrl: 'https://developers.openai.com/api/docs/models/gpt-6.2-astra',
+    sourceNote: 'Per the OpenAI model page, read on 2026-12-23: knowledge cutoff May 18, 2026; the page states no status.',
   },
   {
     modelName: 'GPT-4o (deprecated)',
@@ -163,7 +164,7 @@ export const CLOUD_MODELS: ModelCutoffEntry[] = [
     cutoffDate: '2023-10',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Not named by provider',
+    searchLayer: 'Provider per query not stated',
     searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
@@ -316,7 +317,7 @@ export const LOCAL_MODELS: ModelCutoffEntry[] = [
     license: 'Open weights',
     deployment: 'Both',
     sourceUrl: 'https://huggingface.co/Qwen/Qwen4-35B-A3B',
-    sourceNote: 'The Hugging Face model cards read on 2026-12-23 (Apache 2.0) state no knowledge cutoff.',
+    sourceNote: 'The Hugging Face model cards read on 2026-12-23 (Qwen4-35B-A3B and https://huggingface.co/Qwen/Qwen3.8-27B, Apache 2.0) state no knowledge cutoff.',
   },
   {
     modelName: 'Mistral 5 Flash',
@@ -329,7 +330,7 @@ export const LOCAL_MODELS: ModelCutoffEntry[] = [
     license: 'Open weights',
     deployment: 'Both',
     sourceUrl: 'https://docs.mistral.ai/models/mistral-5-flash',
-    sourceNote: 'The Mistral model page, read on 2026-12-23, lists the Mistral Ecosystem Open Weight License and states no knowledge cutoff.',
+    sourceNote: 'The Mistral model page, read on 2026-12-23, lists the Mistral Ecosystem Open Weight License, describes a 422B-parameter mixture-of-experts model with 24B active parameters, gives no local-run guidance and states no knowledge cutoff.',
   },
 ];
 
