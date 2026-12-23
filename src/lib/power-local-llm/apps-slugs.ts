@@ -499,6 +499,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'nocodb': 'nocodb',
   'typebot': 'typebot',
   'chatwoot': 'chatwoot',
+  'fastgpt': 'fastgpt',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

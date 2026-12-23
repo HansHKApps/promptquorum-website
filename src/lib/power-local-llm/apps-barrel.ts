@@ -578,6 +578,7 @@ import { app as app_trailsnap } from './apps/trailsnap'
 import { app as app_nocodb } from './apps/nocodb'
 import { app as app_typebot } from './apps/typebot'
 import { app as app_chatwoot } from './apps/chatwoot'
+import { app as app_fastgpt } from './apps/fastgpt'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1146,6 +1147,7 @@ export const localAiApps: ToolRecord[] = [
   app_nocodb,
   app_typebot,
   app_chatwoot,
+  app_fastgpt,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
