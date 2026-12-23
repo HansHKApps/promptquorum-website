@@ -1,0 +1,1416 @@
+
+## 2026-12-23 (vs origin/main)
+- Labelme Review: Image Annotation Tool, Offline AI, MCP
+- Labelme is a desktop tool for drawing and editing annotations on images, such as polygons, rectangles and points, to prepare training data for computer-vision models. It comes in two forms: an open-source Python package without a license fee and a paid standalone app. The maker says AI models draft 
+- Labelme review: image annotation tool for Windows, macOS, Linux. Install by pip or app, JSON output, offline AI and MCP per the maker. Not tested.
+- Labelme annotates images on your own computer, with offline SAM AI drafts and an MCP link for AI agents, per the maker. Open-source package plus a paid app.
+- **Labelme is an image annotation tool for macOS, Windows and Linux that saves annotations as JSON files.** According to its maker, offline AI models can draft the shapes. The source code is GPL-3.0; a paid app adds AI-agent access, per the maker. PromptQuorum has not tested it.
+- Two forms: an open-source package (GPL-3.0) without a license fee, per the maker, and a paid standalone app under the maker\'s license agreement.
+- Seven shape tools, flags and notes, per the maker; output is plain JSON files.
+- What PromptQuorum Could Not Verify
+- Version 7.11.1 is the latest release (25 November 2026), and GitHub showed a commit on 23 December 2026, so no stale-project warning applies.
+- Downloading the standalone app needs a sign-in with a labelme.io account, and the app runs as a 3-day trial until you enter a license key.
+- The open-source package carries no license fee, per the maker, but needs a Python setup; the standalone app is a one-time purchase.
+- PromptQuorum has not tested the app, and the sources state no RAM or GPU minimums, although the 7.11.0 changelog says AI now runs on the GPU.
+- Version 7.11.1 was released on 25 November 2026 and is the latest GitHub release; PyPI lists the same version. Version 7 of the pip package needs Python 3.12 or newer and uses PySide6 (Qt6); a v6.3.x line receives critical fixes only, per the README.
+- The download page lists a .dmg for Apple Silicon and Intel Macs, a Microsoft Store listing, an .msi installer and a portable EXE for Windows x64, and an AppImage for Linux x64; the installation guide labels the portable EXE beta. The guide marks downloads as sign-in required. Windows may show a "Win
+- The installation guide says Labelme supports operating system versions that are not end-of-life. AI model weights download on first use, and no download sizes are given. For air-gapped setups, the maker\'s homepage says to download the models on a connected computer first or to request an offline pa
+- Not stated as a minimum; 7.11.0 changelog: AI runs on GPU
+- AI tools added in 7.10.0 (13 November 2026), per the changelog: AI-Find All, which finds similar objects from one example box; an AI-Segment preview of the next click; and Convert To, which turns AI masks into editable polygons.
+- An interface in 21 languages, including Japanese, Korean and German, per the README.
+- The policy, last updated 3 December 2026, says the app checks the license key offline and does not check for updates. It does go online to download the AI models you choose. The files come from a Cloudflare-hosted Labelme server or, as a fallback, from GitHub or Hugging Face, which see your IP addre
+- According to the policy, application telemetry is opt-in. It covers app opens, trial status, Buy clicks, license activation and unexpected errors, goes to PostHog under a random ID, and can be switched off from the app menu. The website uses Google Analytics and PostHog, and sign-up stores referral 
+- **According to the maker, the open-source package has no license fee under GPL-3.0, and the standalone app is a one-time purchase under the maker\'s license agreement.**
+- Open-source package: no license fee, per the maker; installed with pip. The maker says it has the same annotation tools and AI models as the app.
+- Trial and refund: 3 days with no credit card, excluding the dataset toolkit. The pricing page says to email the maker\'s support within 14 days of payment for a full refund, and the license agreement says a refund ends the license for that purchase.
+- Prices are in US dollars on the maker\'s pricing page, read on 23 December 2026, and VAT may apply; Paddle is named as the payment processor. The pricing page says one license covers one named person on all their own computers and allows commercial use for internal annotation and dataset work within
+- Python users who are happy with the open-source package and a terminal.
+- What PromptQuorum Could Not Verify
+- Unverified: the homepage figures of 920+ paid licenses and a 4.9 rating from 146 reviews are the maker\'s own statements; the homepage says the reviews are on Gumroad. PromptQuorum did not confirm them.
+- Unverified: how long the standalone app receives updates. The README calls the app \"a one-time payment for lifetime access\", while the pricing page lists Pro with one year of updates and a separate Lifetime plan.
+- **Labelme is a single-user desktop annotator. PromptQuorum has not compared it hands-on with the alternatives below.** Their details come from their GitHub descriptions, read on 23 December 2026.
+- A guide published in 2022 by V7, a vendor of its own annotation platform, lists limits of Labelme: no easy collaboration, no export to formats such as YOLO and no dataset management. The maker\'s site now lists YOLO export in the Pro toolkit, and PromptQuorum did not test any of these points.
+- Nothing stops working. You keep every release from your year of updates, and the app checks the license key offline. The pricing page says you can renew for another year at 25% off from your dashboard or switch to Pro Lifetime.
+- How do I start Labelme and where are the annotation files saved?
+- For the pip package, the README says to run labelme to open the window, or labelme followed by a folder name to open every image in that folder. It lists --output to choose where the annotation files go and --with-image-data to embed the image in the JSON. The maker\'s site says the JSON files are s
+- Can I convert Labelme JSON to COCO or Pascal VOC?
+- The README lists export of VOC-format and COCO-format datasets, and its instance_segmentation example folder holds the labelme2coco.py and labelme2voc.py scripts (read on 23 December 2026). A 2022 guide by V7 names the same two scripts. According to the maker\'s site, the Pro toolkit of the standalo
+- Which training tools read Labelme JSON files?
+- Ultralytics says its Platform reads Labelme JSON files directly from a zipped folder, as long as each JSON file\'s imagePath points at an image inside the zip. Roboflow\'s guide describes uploading Labelme annotations and exporting them as COCO or Pascal VOC. PromptQuorum did not try either.
+- It has a long track record, with a first version in 2016 and a repository commit on 23 December 2026. It also offers an open-source route without a license fee, offline AI drafting by the maker\'s account, and plain JSON output. The paid app removes the Python setup.
+- [Labelme website](https://labelme.io) — maker\'s description of the app, AI models, agents and offline use, read on 23 December 2026.
+- [Pricing page](https://labelme.io/pricing) — plans, prices, trial, refund and license terms, read on 23 December 2026.
+- [Download page](https://labelme.io/download) — per-OS downloads, version 7.11.1 and Windows notice, read on 23 December 2026.
+- [Installation guide](https://www.labelme.io/docs/install-labelme-app) — install steps, sign-in, trial and license key, read on 23 December 2026.
+- [Changelog](https://labelme.io/changelog) — Pro AI-agent feature, shape tools and the 7.10.0 and 7.11.0 entries, read on 23 December 2026.
+- [Privacy policy](https://labelme.io/privacy-policy) — data flow, telemetry, agents, operator based in Japan; last updated 3 December 2026, read on 23 December 2026.
+- [License agreement](https://labelme.io/eula) — license scope, restrictions, model licenses and governing law; dated 22 December 2026, read on 23 December 2026.
+- [About page](https://labelme.io/about) — maker background and open-source history, read on 23 December 2026.
+- [Labelme GitHub repository](https://github.com/wkentaro/labelme) — project description, GPL-3.0 license, last commit, README and example scripts, read on 23 December 2026.
+- [Release v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — latest release version and date, read on 23 December 2026.
+- [PyPI package page](https://pypi.org/project/labelme/) — latest version and Python requirement, read on 23 December 2026.
+- [CVAT repository](https://github.com/cvat-ai/cvat), [Label Studio repository](https://github.com/HumanSignal/label-studio) and [X-AnyLabeling repository](https://github.com/CVHub520/X-AnyLabeling) — licenses and descriptions of the alternatives, read on 23 December 2026.
+- [V7 guide to Labelme](https://v7labs.com/blog/labelme-guide) — 2022 guide listing Labelme limits, read on 23 December 2026.
+- [Roboflow guide to Labelme](https://blog.roboflow.com/labelme/) — installing Labelme and converting its JSON to COCO or Pascal VOC, read on 23 December 2026.
+- [Ultralytics Platform: import Labelme annotations](https://docs.ultralytics.com/platform/integrations/labelme) — states that the Platform reads Labelme JSON directly, read on 23 December 2026.
+- Labelme-Rezension: Annotations-Tool, Offline-KI, MCP
+- Labelme ist ein Desktop-Werkzeug, mit dem Sie Annotationen auf Bildern zeichnen und bearbeiten, etwa Polygone, Rechtecke und Punkte, um Trainingsdaten für Computer-Vision-Modelle vorzubereiten. Es gibt zwei Varianten: ein Open-Source-Python-Paket ohne Lizenzgebühr und eine kostenpflichtige eigenstän
+- Labelme-Rezension: Bildannotation für Windows, macOS, Linux. Installation per pip oder App, JSON-Ausgabe, laut Hersteller Offline-KI und MCP. Ungetestet.
+- Labelme annotiert Bilder auf Ihrem Computer, laut Hersteller mit Offline-KI-Entwürfen (SAM) und MCP-Anbindung für KI-Agenten. Open-Source-Paket plus Bezahl-App.
+- **Labelme ist ein Werkzeug zur Bildannotation für macOS, Windows und Linux und speichert Annotationen als JSON-Dateien.** Laut Hersteller können Offline-KI-Modelle die Formen entwerfen. Der Quellcode steht unter GPL-3.0; eine kostenpflichtige App ergänzt laut Hersteller den KI-Agenten-Zugang. Prompt
+- Zwei Varianten: ein Open-Source-Paket (GPL-3.0) ohne Lizenzgebühr laut Hersteller und eine kostenpflichtige eigenständige App unter der Lizenzvereinbarung des Herstellers.
+- Sieben Formwerkzeuge, Markierungen und Notizen laut Hersteller; die Ausgabe sind einfache JSON-Dateien.
+- Was PromptQuorum nicht überprüfen konnte
+- Version 7.11.1 ist das neueste Release (25. November 2026), und GitHub zeigte am 23. Dezember 2026 einen Commit, daher gilt keine Warnung vor einem verwaisten Projekt.
+- Für den Download der eigenständigen App ist die Anmeldung mit einem labelme.io-Konto nötig, und die App läuft als 3-Tage-Test, bis Sie einen Lizenzschlüssel eingeben.
+- Das Open-Source-Paket hat laut Hersteller keine Lizenzgebühr, verlangt aber eine Python-Einrichtung; die eigenständige App ist ein Einmalkauf.
+- PromptQuorum hat die App nicht getestet, und die Quellen nennen keine Mindestanforderungen an RAM oder GPU, obwohl das Änderungsprotokoll zu 7.11.0 sagt, die KI laufe jetzt auf der GPU.
+- Version 7.11.1 erschien am 25. November 2026 und ist das neueste GitHub-Release; PyPI führt dieselbe Version. Version 7 des pip-Pakets benötigt Python 3.12 oder neuer und nutzt PySide6 (Qt6); laut README erhält ein Zweig v6.3.x nur kritische Korrekturen.
+- Die Download-Seite nennt eine .dmg für Macs mit Apple Silicon und Intel, einen Eintrag im Microsoft Store, ein .msi-Installationsprogramm und eine portable EXE für Windows x64 sowie ein AppImage für Linux x64; die Installationsanleitung kennzeichnet die portable EXE als Beta. Laut Installationsanlei
+- Laut Installationsanleitung unterstützt Labelme Betriebssystemversionen, deren Support nicht abgelaufen ist. KI-Modellgewichte werden bei der ersten Nutzung heruntergeladen, Downloadgrößen werden nicht angegeben. Für Umgebungen ohne Netzanbindung rät die Startseite des Herstellers, die Modelle zuers
+- Nicht als Minimum angegeben; 7.11.0: KI läuft auf GPU
+- KI-Werkzeuge aus Version 7.10.0 (13. November 2026) laut Änderungsprotokoll: „AI-Find All“ findet ähnliche Objekte anhand eines Beispielrahmens, „AI-Segment“ zeigt eine Vorschau des nächsten Klicks, und „Convert To“ wandelt KI-Masken in bearbeitbare Polygone um.
+- Eine Oberfläche in 21 Sprachen, laut README darunter Deutsch, Japanisch und Koreanisch.
+- Die Erklärung, zuletzt aktualisiert am 3. Dezember 2026, sagt, dass die App den Lizenzschlüssel offline prüft und nicht nach Updates sucht. Sie geht aber online, um die von Ihnen gewählten KI-Modelle herunterzuladen. Die Dateien stammen von einem bei Cloudflare gehosteten Labelme-Server oder, als Au
+- Laut Erklärung ist die Telemetrie der Anwendung freiwillig. Sie umfasst das Öffnen der App, den Teststatus, Klicks auf „Kaufen“, die Lizenzaktivierung und unerwartete Fehler, geht unter einer zufälligen ID an PostHog und lässt sich im App-Menü abschalten. Die Website nutzt Google Analytics und PostH
+- **Laut Hersteller hat das Open-Source-Paket unter GPL-3.0 keine Lizenzgebühr, und die eigenständige App ist ein Einmalkauf unter der Lizenzvereinbarung des Herstellers.**
+- Open-Source-Paket: laut Hersteller ohne Lizenzgebühr, Installation mit pip. Laut Hersteller bietet es dieselben Annotationswerkzeuge und KI-Modelle wie die App.
+- Test und Erstattung: 3 Tage ohne Kreditkarte, ohne das Datensatz-Toolkit. Laut Preisseite können Sie den Support des Herstellers innerhalb von 14 Tagen nach der Zahlung per E-Mail um eine volle Erstattung bitten, und laut Lizenzvereinbarung beendet eine Erstattung die Lizenz für diesen Kauf.
+- Die Preise stehen in US-Dollar auf der Preisseite des Herstellers, gelesen am 23. Dezember 2026, und es kann Mehrwertsteuer anfallen; als Zahlungsabwickler wird Paddle genannt. Laut Preisseite gilt eine Lizenz für eine namentlich genannte Person auf allen ihren eigenen Computern und erlaubt die komm
+- Python-Nutzer, denen das Open-Source-Paket und ein Terminal genügen.
+- Was PromptQuorum nicht überprüfen konnte
+- Ungeprüft: Die Zahlen auf der Startseite (mehr als 920 bezahlte Lizenzen, Bewertung 4,9 aus 146 Rezensionen) sind Angaben des Herstellers; laut Startseite stehen die Rezensionen bei Gumroad. PromptQuorum hat sie nicht bestätigt.
+- Ungeprüft: wie lange die eigenständige App Updates erhält. Die README nennt die App „a one-time payment for lifetime access“, während die Preisseite Pro mit einem Jahr Updates und einen separaten Lifetime-Tarif aufführt.
+- **Labelme ist ein Desktop-Annotationswerkzeug für eine Person. PromptQuorum hat es nicht praktisch mit den folgenden Alternativen verglichen.** Deren Angaben stammen aus ihren GitHub-Beschreibungen, gelesen am 23. Dezember 2026.
+- Eine Anleitung von V7 aus dem Jahr 2022, einem Anbieter einer eigenen Annotationsplattform, nennt als Grenzen von Labelme: keine einfache Zusammenarbeit, keinen Export in Formate wie YOLO und keine Datensatzverwaltung. Die Website des Herstellers führt YOLO-Export inzwischen im Pro-Toolkit auf, und 
+- Nichts hört auf zu funktionieren. Sie behalten jedes Release aus Ihrem Update-Jahr, und die App prüft den Lizenzschlüssel offline. Laut Preisseite können Sie über Ihr Dashboard ein weiteres Jahr mit 25 % Rabatt verlängern oder zu Pro Lifetime wechseln.
+- Wie starte ich Labelme, und wo werden die Annotationsdateien gespeichert?
+- Für das pip-Paket nennt die README den Befehl labelme, der das Fenster öffnet, oder labelme gefolgt von einem Ordnernamen, um alle Bilder darin zu öffnen. Sie führt --output auf, um den Speicherort der Annotationsdateien zu wählen, und --with-image-data, um das Bild in die JSON-Datei einzubetten. La
+- Kann ich Labelme-JSON in COCO oder Pascal VOC umwandeln?
+- Die README führt den Export von Datensätzen im VOC- und im COCO-Format auf, und ihr Beispielordner instance_segmentation enthält die Skripte labelme2coco.py und labelme2voc.py (gelesen am 23. Dezember 2026). Eine Anleitung von V7 aus dem Jahr 2022 nennt dieselben beiden Skripte. Laut der Website des
+- Welche Trainingswerkzeuge lesen Labelme-JSON-Dateien?
+- Laut Ultralytics liest die Ultralytics Platform Labelme-JSON-Dateien direkt aus einem gezippten Ordner, solange der imagePath jeder JSON-Datei auf ein Bild im ZIP zeigt. Die Anleitung von Roboflow beschreibt, wie man Labelme-Annotationen hochlädt und als COCO oder Pascal VOC exportiert. PromptQuorum
+- Es hat eine lange Geschichte, mit einer ersten Version 2016 und einem Commit im Repository am 23. Dezember 2026. Dazu kommen ein Open-Source-Weg ohne Lizenzgebühr, nach Angaben des Herstellers KI-Entwürfe offline und einfache JSON-Ausgabe. Die Bezahl-App erspart die Python-Einrichtung.
+- [Labelme-Website](https://labelme.io) — Beschreibung des Herstellers zu App, KI-Modellen, Agenten und Offline-Nutzung, gelesen am 23. Dezember 2026.
+- [Preisseite](https://labelme.io/pricing) — Tarife, Preise, Test, Erstattung und Lizenzbedingungen, gelesen am 23. Dezember 2026.
+- [Download-Seite](https://labelme.io/download) — Downloads je System, Version 7.11.1 und Windows-Hinweis, gelesen am 23. Dezember 2026.
+- [Installationsanleitung](https://www.labelme.io/docs/install-labelme-app) — Installationsschritte, Anmeldung, Test und Lizenzschlüssel, gelesen am 23. Dezember 2026.
+- [Änderungsprotokoll](https://labelme.io/changelog) — Pro-Funktion für KI-Agenten, Formwerkzeuge und die Einträge zu 7.10.0 und 7.11.0, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://labelme.io/privacy-policy) — Datenfluss, Telemetrie, Agenten, Betreiber mit Sitz in Japan; zuletzt aktualisiert am 3. Dezember 2026, gelesen am 23. Dezember 2026.
+- [Lizenzvereinbarung](https://labelme.io/eula) — Lizenzumfang, Einschränkungen, Modelllizenzen und anwendbares Recht; datiert 22. Dezember 2026, gelesen am 23. Dezember 2026.
+- [Seite „Über uns“](https://labelme.io/about) — Hintergrund des Herstellers und Open-Source-Geschichte, gelesen am 23. Dezember 2026.
+- [Labelme-GitHub-Repository](https://github.com/wkentaro/labelme) — Projektbeschreibung, GPL-3.0-Lizenz, letzter Commit, README und Beispielskripte, gelesen am 23. Dezember 2026.
+- [Release v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — Version und Datum des neuesten Releases, gelesen am 23. Dezember 2026.
+- [PyPI-Paketseite](https://pypi.org/project/labelme/) — neueste Version und Python-Voraussetzung, gelesen am 23. Dezember 2026.
+- [CVAT-Repository](https://github.com/cvat-ai/cvat), [Label-Studio-Repository](https://github.com/HumanSignal/label-studio) und [X-AnyLabeling-Repository](https://github.com/CVHub520/X-AnyLabeling) — Lizenzen und Beschreibungen der Alternativen, gelesen am 23. Dezember 2026.
+- [V7-Anleitung zu Labelme](https://v7labs.com/blog/labelme-guide) — englische Anleitung von 2022 mit den Grenzen von Labelme, gelesen am 23. Dezember 2026.
+- [Roboflow-Anleitung zu Labelme](https://blog.roboflow.com/labelme/) — englische Anleitung zur Installation und zur Umwandlung des JSON in COCO oder Pascal VOC, gelesen am 23. Dezember 2026.
+- [Ultralytics Platform: Labelme-Annotationen importieren](https://docs.ultralytics.com/de/platform/integrations/labelme) — nennt, dass die Platform Labelme-JSON direkt einliest, gelesen am 23. Dezember 2026.
+- Reseña de Labelme: anotación de imágenes, IA offline, MCP
+- Labelme es una herramienta de escritorio para dibujar y editar anotaciones en imágenes, como polígonos, rectángulos y puntos, y así preparar datos de entrenamiento para modelos de visión por computador. Existe en dos formas: un paquete de Python de código abierto sin cuota de licencia y una app inde
+- Reseña de Labelme: anotación de imágenes en Windows, macOS y Linux. Instalación con pip o app, JSON, IA offline y MCP según el fabricante. Sin probar.
+- Labelme anota imágenes en tu propio equipo, con borradores de IA sin conexión (SAM) y conexión MCP para agentes, según el fabricante. Paquete abierto más app de pago.
+- **Labelme es una herramienta de anotación de imágenes para macOS, Windows y Linux que guarda anotaciones como JSON.** Según su fabricante, modelos de IA sin conexión proponen las formas y una app de pago añade acceso para agentes de IA. Código fuente GPL-3.0. PromptQuorum no la probó.
+- Dos formas: un paquete de código abierto (GPL-3.0) sin cuota de licencia, según el fabricante, y una app independiente de pago con el acuerdo de licencia del fabricante.
+- Siete herramientas de formas, marcas y notas, según el fabricante; la salida son archivos JSON sencillos.
+- Lo que PromptQuorum no pudo verificar
+- La versión 7.11.1 es la más reciente (25 de noviembre de 2026) y GitHub mostraba un commit el 23 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.
+- Para descargar la app independiente hay que iniciar sesión con una cuenta de labelme.io, y la app funciona como prueba de 3 días hasta que introduces una clave de licencia.
+- El paquete de código abierto no tiene cuota de licencia, según el fabricante, pero requiere configurar Python; la app independiente es una compra única.
+- PromptQuorum no ha probado la app y las fuentes no indican requisitos mínimos de RAM ni de GPU, aunque el registro de cambios de la 7.11.0 dice que la IA ahora se ejecuta en la GPU.
+- La versión 7.11.1 se publicó el 25 de noviembre de 2026 y es la última versión de GitHub; PyPI indica la misma versión. La versión 7 del paquete pip requiere Python 3.12 o posterior y usa PySide6 (Qt6); según el README, la rama v6.3.x solo recibe correcciones críticas.
+- La página de descarga ofrece un .dmg para Mac con Apple Silicon e Intel, una ficha de Microsoft Store, un instalador .msi y un EXE portátil para Windows x64, y un AppImage para Linux x64; la guía de instalación marca el EXE portátil como beta. La guía indica que las descargas requieren iniciar sesió
+- La guía de instalación dice que Labelme admite versiones de sistema operativo que no han llegado al final de su soporte. Los pesos de los modelos de IA se descargan la primera vez que se usan y no se dan tamaños de descarga. Para equipos aislados de la red, la página de inicio del fabricante dice qu
+- Sin mínimo indicado; 7.11.0: la IA usa la GPU
+- Herramientas de IA añadidas en la 7.10.0 (13 de noviembre de 2026), según el registro de cambios: AI-Find All, que busca objetos similares a partir de un recuadro de ejemplo; una vista previa de AI-Segment del siguiente clic; y Convert To, que convierte máscaras de IA en polígonos editables.
+- Una interfaz en 21 idiomas, entre ellos español, japonés y coreano, según el README.
+- La política, actualizada por última vez el 3 de diciembre de 2026, dice que la app comprueba la clave de licencia sin conexión y no busca actualizaciones. Sí se conecta para descargar los modelos de IA que elijas. Los archivos vienen de un servidor de Labelme alojado en Cloudflare o, como alternativ
+- Según la política, la telemetría de la aplicación es opcional. Abarca las aperturas de la app, el estado de la prueba, los clics en Comprar, la activación de la licencia y los errores inesperados, va a PostHog con un identificador aleatorio y puede desactivarse desde el menú de la app. El sitio web 
+- **Según el fabricante, el paquete de código abierto no tiene cuota de licencia con GPL-3.0, y la app independiente es una compra única con el acuerdo de licencia del fabricante.**
+- Paquete de código abierto: sin cuota de licencia, según el fabricante; se instala con pip. El fabricante dice que tiene las mismas herramientas de anotación y modelos de IA que la app.
+- Prueba y reembolso: 3 días sin tarjeta de crédito, sin el kit de herramientas de conjuntos de datos. La página de precios dice que se escriba al soporte del fabricante en los 14 días siguientes al pago para pedir un reembolso completo, y el acuerdo de licencia dice que un reembolso pone fin a la lic
+- Los precios están en dólares estadounidenses en la página de precios del fabricante, leída el 23 de diciembre de 2026, y puede aplicarse IVA; Paddle figura como procesador de pagos. Según la página de precios, una licencia cubre a una persona con nombre en todos sus propios equipos y permite el uso 
+- Usuarios de Python a quienes les basta el paquete de código abierto y una terminal.
+- Lo que PromptQuorum no pudo verificar
+- Sin verificar: las cifras de la página de inicio (más de 920 licencias de pago y una valoración de 4.9 con 146 reseñas) son afirmaciones del fabricante; según la página de inicio, las reseñas están en Gumroad. PromptQuorum no las confirmó.
+- Sin verificar: durante cuánto tiempo recibe actualizaciones la app independiente. El README la llama «a one-time payment for lifetime access», mientras que la página de precios lista Pro con un año de actualizaciones y un plan Lifetime aparte.
+- **Labelme es un anotador de escritorio para una sola persona. PromptQuorum no lo ha comparado en la práctica con las alternativas siguientes.** Sus datos proceden de sus descripciones en GitHub, leídas el 23 de diciembre de 2026.
+- Una guía publicada en 2022 por V7, un proveedor de su propia plataforma de anotación, enumera límites de Labelme: sin colaboración sencilla, sin exportación a formatos como YOLO y sin gestión de conjuntos de datos. El sitio del fabricante ahora lista la exportación a YOLO en el kit Pro, y PromptQuor
+- No deja de funcionar nada. Conservas todas las versiones de tu año de actualizaciones y la app comprueba la clave de licencia sin conexión. Según la página de precios, puedes renovar otro año con un 25 % de descuento desde tu panel o cambiar a Pro Lifetime.
+- ¿Cómo inicio Labelme y dónde se guardan los archivos de anotación?
+- Para el paquete pip, el README dice que se ejecute labelme para abrir la ventana, o labelme seguido del nombre de una carpeta para abrir todas las imágenes de esa carpeta. Lista --output para elegir dónde van los archivos de anotación y --with-image-data para incrustar la imagen en el JSON. El sitio
+- ¿Puedo convertir el JSON de Labelme a COCO o Pascal VOC?
+- El README lista la exportación de conjuntos de datos en formato VOC y COCO, y su carpeta de ejemplo instance_segmentation contiene los scripts labelme2coco.py y labelme2voc.py (leído el 23 de diciembre de 2026). Una guía de V7 de 2022 nombra los mismos dos scripts. Según el sitio del fabricante, el 
+- ¿Qué herramientas de entrenamiento leen archivos JSON de Labelme?
+- Ultralytics dice que su Platform lee archivos JSON de Labelme directamente desde una carpeta comprimida, siempre que el imagePath de cada JSON apunte a una imagen dentro del zip. La guía de Roboflow describe cómo subir anotaciones de Labelme y exportarlas como COCO o Pascal VOC. PromptQuorum no prob
+- Tiene una larga trayectoria, con una primera versión en 2016 y un commit en el repositorio el 23 de diciembre de 2026. Ofrece además una vía de código abierto sin cuota de licencia, borradores de IA sin conexión según el fabricante y salida en JSON sencillo. La app de pago elimina la configuración d
+- [Sitio web de Labelme](https://labelme.io) — descripción del fabricante de la app, los modelos de IA, los agentes y el uso sin conexión, leído el 23 de diciembre de 2026.
+- [Página de precios](https://labelme.io/pricing) — planes, precios, prueba, reembolso y condiciones de licencia, leída el 23 de diciembre de 2026.
+- [Página de descarga](https://labelme.io/download) — descargas por sistema, versión 7.11.1 y aviso de Windows, leída el 23 de diciembre de 2026.
+- [Guía de instalación](https://www.labelme.io/docs/install-labelme-app) — pasos de instalación, inicio de sesión, prueba y clave de licencia, leída el 23 de diciembre de 2026.
+- [Registro de cambios](https://labelme.io/changelog) — función Pro para agentes de IA, herramientas de formas y las entradas de la 7.10.0 y la 7.11.0, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://labelme.io/privacy-policy) — flujo de datos, telemetría, agentes y responsable con sede en Japón; actualizada por última vez el 3 de diciembre de 2026, leída el 23 de diciembre de 2026.
+- [Acuerdo de licencia](https://labelme.io/eula) — alcance de la licencia, restricciones, licencias de modelos y ley aplicable; fechado el 22 de diciembre de 2026, leído el 23 de diciembre de 2026.
+- [Página Acerca de](https://labelme.io/about) — trayectoria del fabricante e historia de código abierto, leída el 23 de diciembre de 2026.
+- [Repositorio de Labelme en GitHub](https://github.com/wkentaro/labelme) — descripción del proyecto, licencia GPL-3.0, último commit, README y scripts de ejemplo, leído el 23 de diciembre de 2026.
+- [Versión v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — versión y fecha de la última publicación, leída el 23 de diciembre de 2026.
+- [Página del paquete en PyPI](https://pypi.org/project/labelme/) — última versión y requisito de Python, leída el 23 de diciembre de 2026.
+- [Repositorio de CVAT](https://github.com/cvat-ai/cvat), [repositorio de Label Studio](https://github.com/HumanSignal/label-studio) y [repositorio de X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — licencias y descripciones de las alternativas, leídos el 23 de diciembre de 2026.
+- [Guía de V7 sobre Labelme](https://v7labs.com/blog/labelme-guide) — guía en inglés de 2022 con los límites de Labelme, leída el 23 de diciembre de 2026.
+- [Guía de Roboflow sobre Labelme](https://blog.roboflow.com/labelme/) — guía en inglés para instalar Labelme y convertir su JSON a COCO o Pascal VOC, leída el 23 de diciembre de 2026.
+- [Ultralytics Platform: importar anotaciones de Labelme](https://docs.ultralytics.com/es/platform/integrations/labelme) — indica que la Platform lee el JSON de Labelme directamente, leída el 23 de diciembre de 2026.
+- Avis sur Labelme : annotation d\'images avec modèles d\'IA hors ligne et accès pour agents IA
+- Avis sur Labelme : annotation d\'images, IA hors ligne, MCP
+- Labelme est un outil de bureau pour dessiner et modifier des annotations sur des images, comme des polygones, des rectangles et des points, afin de préparer des données d\'entraînement pour des modèles de vision par ordinateur. Il existe sous deux formes : un paquet Python open source sans frais de 
+- Avis sur Labelme : annotation d\'images pour Windows, macOS, Linux. Installation par pip ou appli, JSON, IA hors ligne et MCP selon l\'éditeur. Non testé.
+- Labelme annote les images sur votre ordinateur, avec des brouillons d\'IA hors ligne (SAM) et un lien MCP pour agents IA, selon l\'éditeur. Paquet open source et appli payante.
+- **Labelme est un outil d\'annotation d\'images pour macOS, Windows et Linux qui enregistre les annotations en JSON.** Selon son éditeur, des modèles d\'IA hors ligne proposent les formes et une appli payante ajoute l\'accès aux agents IA. Code source sous GPL-3.0. PromptQuorum ne l\'a pas testé.
+- Deux formes : un paquet open source (GPL-3.0) sans frais de licence, selon l\'éditeur, et une application autonome payante sous le contrat de licence de l\'éditeur.
+- Sept outils de formes, des indicateurs et des notes, selon l\'éditeur ; la sortie est composée de fichiers JSON simples.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- La version 7.11.1 est la dernière publiée (25 novembre 2026), et GitHub affichait un commit le 23 décembre 2026 : aucun avertissement de projet à l\'abandon ne s\'applique.
+- Le téléchargement de l\'application autonome exige de se connecter avec un compte labelme.io, et l\'application fonctionne en essai de 3 jours jusqu\'à la saisie d\'une clé de licence.
+- Le paquet open source n\'a pas de frais de licence, selon l\'éditeur, mais demande une installation de Python ; l\'application autonome est un achat unique.
+- PromptQuorum n\'a pas testé l\'application, et les sources n\'indiquent aucun minimum de RAM ou de GPU, bien que le journal des modifications de la 7.11.0 dise que l\'IA s\'exécute désormais sur le GPU.
+- La version 7.11.1 est sortie le 25 novembre 2026 et c\'est la dernière version GitHub ; PyPI indique la même version. La version 7 du paquet pip exige Python 3.12 ou plus récent et utilise PySide6 (Qt6) ; d\'après le README, une branche v6.3.x ne reçoit que des correctifs critiques.
+- La page de téléchargement propose un .dmg pour les Mac Apple Silicon et Intel, une fiche Microsoft Store, un installateur .msi et un EXE portable pour Windows x64, et un AppImage pour Linux x64 ; le guide d\'installation qualifie l\'EXE portable de bêta. Le guide indique que les téléchargements exig
+- Le guide d\'installation précise que Labelme prend en charge les versions de système d\'exploitation dont le support n\'est pas terminé. Les poids des modèles d\'IA se téléchargent à la première utilisation, sans taille de téléchargement indiquée. Pour les environnements isolés du réseau, la page d\
+- Minimum non indiqué ; 7.11.0 : l\'IA utilise le GPU
+- Outils d\'IA ajoutés en 7.10.0 (13 novembre 2026), selon le journal des modifications : AI-Find All, qui trouve des objets similaires à partir d\'un cadre d\'exemple ; un aperçu AI-Segment du clic suivant ; et Convert To, qui transforme des masques d\'IA en polygones modifiables.
+- Une interface en 21 langues, dont le français, le japonais et le coréen, selon le README.
+- La politique, mise à jour le 3 décembre 2026, indique que l\'application vérifie la clé de licence hors ligne et ne recherche pas de mises à jour. Elle se connecte en revanche pour télécharger les modèles d\'IA que vous choisissez. Les fichiers viennent d\'un serveur Labelme hébergé chez Cloudflare 
+- Selon la politique, la télémétrie de l\'application est facultative. Elle couvre les ouvertures de l\'application, l\'état de l\'essai, les clics sur Acheter, l\'activation de la licence et les erreurs inattendues, part vers PostHog sous un identifiant aléatoire et peut être désactivée depuis le men
+- **Selon l\'éditeur, le paquet open source n\'a pas de frais de licence sous GPL-3.0, et l\'application autonome est un achat unique sous le contrat de licence de l\'éditeur.**
+- Paquet open source : sans frais de licence, selon l\'éditeur ; installé avec pip. L\'éditeur affirme qu\'il offre les mêmes outils d\'annotation et modèles d\'IA que l\'application.
+- Essai et remboursement : 3 jours sans carte bancaire, hors boîte à outils de jeux de données. La page des tarifs dit d\'écrire à l\'assistance de l\'éditeur dans les 14 jours suivant le paiement pour un remboursement intégral, et le contrat de licence précise qu\'un remboursement met fin à la licenc
+- Les prix sont en dollars américains sur la page de tarifs de l\'éditeur, lue le 23 décembre 2026, et la TVA peut s\'appliquer ; Paddle est cité comme prestataire de paiement. Selon la page des tarifs, une licence couvre une personne nommée sur tous ses propres ordinateurs et autorise l\'usage commer
+- Les utilisateurs de Python que le paquet open source et un terminal ne dérangent pas.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Non vérifié : les chiffres de la page d\'accueil (plus de 920 licences payantes et une note de 4,9 sur 146 avis) sont des déclarations de l\'éditeur ; selon la page d\'accueil, les avis se trouvent sur Gumroad. PromptQuorum ne les a pas confirmés.
+- Non vérifié : la durée pendant laquelle l\'application autonome reçoit des mises à jour. Le README parle de « a one-time payment for lifetime access », alors que la page des tarifs présente Pro avec un an de mises à jour et une offre Lifetime distincte.
+- **Labelme est un outil d\'annotation de bureau pour une seule personne. PromptQuorum ne l\'a pas comparé en pratique aux alternatives ci-dessous.** Leurs informations proviennent de leurs descriptions GitHub, lues le 23 décembre 2026.
+- Un guide publié en 2022 par V7, un éditeur de sa propre plateforme d\'annotation, énumère des limites de Labelme : pas de collaboration simple, pas d\'export vers des formats comme YOLO et pas de gestion de jeux de données. Le site de l\'éditeur cite désormais l\'export YOLO dans la boîte à outils P
+- Rien ne cesse de fonctionner. Vous gardez chaque version de votre année de mises à jour, et l\'application vérifie la clé de licence hors ligne. Selon la page des tarifs, vous pouvez renouveler pour une année de plus avec 25 % de réduction depuis votre tableau de bord ou passer à Pro Lifetime.
+- Comment lancer Labelme et où sont enregistrés les fichiers d\'annotation ?
+- Pour le paquet pip, le README indique d\'exécuter labelme pour ouvrir la fenêtre, ou labelme suivi d\'un nom de dossier pour ouvrir toutes les images de ce dossier. Il liste --output pour choisir l\'emplacement des fichiers d\'annotation et --with-image-data pour intégrer l\'image dans le JSON. Selo
+- Puis-je convertir le JSON de Labelme en COCO ou en Pascal VOC ?
+- Le README liste l\'export de jeux de données aux formats VOC et COCO, et son dossier d\'exemple instance_segmentation contient les scripts labelme2coco.py et labelme2voc.py (lu le 23 décembre 2026). Un guide de V7 de 2022 cite les deux mêmes scripts. Selon le site de l\'éditeur, la boîte à outils Pr
+- Quels outils d\'entraînement lisent les fichiers JSON de Labelme ?
+- Ultralytics indique que sa Platform lit directement les fichiers JSON de Labelme depuis un dossier compressé, à condition que l\'imagePath de chaque JSON pointe vers une image du zip. Le guide de Roboflow décrit comment téléverser des annotations Labelme et les exporter en COCO ou en Pascal VOC. Pro
+- Il a une longue histoire, avec une première version en 2016 et un commit dans le dépôt le 23 décembre 2026. Il offre aussi une voie open source sans frais de licence, des brouillons d\'IA hors ligne selon l\'éditeur et une sortie JSON simple. L\'application payante supprime l\'installation de Python
+- Les compromis sont réels. C\'est une personne sur un poste de bureau, sans fonctions de collaboration décrites. Les besoins matériels et la vitesse ne sont pas vérifiés, le téléchargement exige une connexion, et les fonctions d\'agents peuvent transmettre des données d\'image à un fournisseur cloud.
+- [Site de Labelme](https://labelme.io) — description par l\'éditeur de l\'application, des modèles d\'IA, des agents et de l\'usage hors ligne, lu le 23 décembre 2026.
+- [Page des tarifs](https://labelme.io/pricing) — offres, prix, essai, remboursement et conditions de licence, lu le 23 décembre 2026.
+- [Page de téléchargement](https://labelme.io/download) — téléchargements par système, version 7.11.1 et avis Windows, lu le 23 décembre 2026.
+- [Guide d\'installation](https://www.labelme.io/docs/install-labelme-app) — étapes d\'installation, connexion, essai et clé de licence, lu le 23 décembre 2026.
+- [Journal des modifications](https://labelme.io/changelog) — fonction Pro pour agents IA, outils de formes et entrées 7.10.0 et 7.11.0, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://labelme.io/privacy-policy) — flux de données, télémétrie, agents et exploitant établi au Japon ; mise à jour le 3 décembre 2026, lu le 23 décembre 2026.
+- [Contrat de licence](https://labelme.io/eula) — étendue de la licence, restrictions, licences des modèles et droit applicable ; daté du 22 décembre 2026, lu le 23 décembre 2026.
+- [Page À propos](https://labelme.io/about) — parcours de l\'éditeur et histoire open source, lu le 23 décembre 2026.
+- [Dépôt GitHub de Labelme](https://github.com/wkentaro/labelme) — description du projet, licence GPL-3.0, dernier commit, README et scripts d\'exemple, lu le 23 décembre 2026.
+- [Version v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — version et date de la dernière publication, lu le 23 décembre 2026.
+- [Page du paquet PyPI](https://pypi.org/project/labelme/) — dernière version et version de Python requise, lu le 23 décembre 2026.
+- [Dépôt de CVAT](https://github.com/cvat-ai/cvat), [dépôt de Label Studio](https://github.com/HumanSignal/label-studio) et [dépôt de X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — licences et descriptions des alternatives, lu le 23 décembre 2026.
+- [Guide de V7 sur Labelme](https://v7labs.com/blog/labelme-guide) — guide en anglais de 2022 énumérant les limites de Labelme, lu le 23 décembre 2026.
+- [Guide de Roboflow sur Labelme](https://blog.roboflow.com/labelme/) — guide en anglais pour installer Labelme et convertir son JSON en COCO ou Pascal VOC, lu le 23 décembre 2026.
+- [Ultralytics Platform : importer des annotations Labelme](https://docs.ultralytics.com/fr/platform/integrations/labelme) — indique que la Platform lit directement le JSON de Labelme, lu le 23 décembre 2026.
+- Labelmeは、画像にポリゴン、矩形、点などのアノテーションを描いて編集し、コンピュータビジョンモデル向けの学習データを用意するデスクトップツールです。ライセンス料のないオープンソースPythonパッケージと、有料のスタンドアロンアプリの2種類があります。開発元によると、AIモデルがオフラインでお使いのコンピュータ上で図形の下書きを作ります。このレビューは、開発元のサイトとポリシー、GitHubリポジトリとそのリリースをもとに、2026年12月23日に読み取った内容です。PromptQuorumはこのアプリを実際には試していません。
+- Labelmeとは何かを解説するレビュー。画像アノテーションツールのインストール方法（pipまたはアプリ）、JSON出力、料金、プライバシーを開発元の情報から整理します。
+- Labelmeは自分のコンピュータで画像にアノテーションを付けるツール。開発元によると、オフラインのSAMによる下書きとAIエージェント向けMCP連携を備え、オープンソース版と有料アプリがあります。
+- **Labelmeは、macOS、Windows、Linux向けの画像アノテーションツールで、アノテーションをJSONファイルとして保存します。** 開発元によると、オフラインのAIモデルが図形の下書きを作り、有料アプリがAIエージェント連携を加えます。ソースコードはGPL-3.0です。PromptQuorumは試していません。
+- 2種類：開発元によるとライセンス料のないオープンソースパッケージ（GPL-3.0）と、開発元のライセンス契約に基づく有料のスタンドアロンアプリ。
+- 開発元によると7種類の図形ツール、フラグ、メモ。出力は単純なJSONファイル。
+- バージョン7.11.1が最新リリース（2026年11月25日）で、GitHubには2026年12月23日にコミットが表示されていたため、放置プロジェクトの警告は該当しません。
+- スタンドアロンアプリのダウンロードにはlabelme.ioアカウントでのサインインが必要で、ライセンスキーを入力するまで3日間の試用として動作します。
+- オープンソースパッケージは開発元によるとライセンス料がかかりませんがPythonの環境構築が必要で、スタンドアロンアプリは買い切りです。
+- PromptQuorumはアプリを試しておらず、情報源にRAMやGPUの最低要件の記載はありませんが、7.11.0の変更履歴はAIがGPUで動くようになったと述べています。
+- バージョン7.11.1は2026年11月25日にリリースされ、GitHubの最新リリースで、PyPIも同じバージョンを掲載しています。pipパッケージのバージョン7にはPython 3.12以降が必要で、PySide6（Qt6）を使います。READMEによると、v6.3.xの系統には重大な修正だけが提供されます。
+- ダウンロードページには、Apple SiliconとIntel Mac向けの.dmg、Microsoft Storeのページ、Windows x64向けの.msiインストーラーとポータブルEXE、Linux x64向けのAppImageが並んでいます。インストールガイドはポータブルEXEをベータ版としています。ガイドは、ダウンロードにサインインが必要としています。Windowsでは「WindowsによってPCが保護されました」という警告が出ることがあり、開発元は発行元に「Kentaro Wada」が含まれることを確認し、Windowsセキュリティは無効にしないよう案内しています。GitHubリ
+- インストールガイドは、サポートが終了していないバージョンのOSに対応するとしています。AIモデルの重みは初回利用時にダウンロードされ、ダウンロードサイズは記載されていません。ネットワークから隔離された環境については、開発元のトップページが、接続できるコンピュータで先にモデルをダウンロードするか、サポートにオフラインパックを依頼するよう案内しています。7.11.0の変更履歴は、SAM 3のテキストプロンプトが8秒から1秒になり、AIがGPUで動くようになったと述べていますが、GPUの型番は挙げていません。
+- 最低要件は記載なし。7.11.0：AIはGPUで動作
+- 7.10.0（2026年11月13日）で追加されたAIツール（変更履歴による）：1つの例示枠から類似オブジェクトを探すAI-Find All、次のクリックのプレビューを出すAI-Segment、AIマスクを編集可能なポリゴンに変換するConvert To。
+- 21言語のインターフェース。READMEによると日本語、韓国語、ドイツ語を含み、LANG=ja_JP.UTF-8 labelme のように環境変数LANGを指定して日本語で起動できます。
+- 2026年12月3日に更新されたポリシーは、アプリがライセンスキーをオフラインで確認し、アップデートの確認は行わないとしています。一方、選択したAIモデルのダウンロードのためにはオンラインに接続します。ファイルはCloudflare上のLabelmeサーバーから、代替としてGitHubまたはHugging Faceから取得され、これらはお使いのIPアドレスを確認できます。
+- ポリシーによると、アプリのテレメトリーは任意です。アプリの起動、試用状態、購入ボタンのクリック、ライセンス認証、予期しないエラーが対象で、ランダムなIDでPostHogに送られ、アプリのメニューから止められます。サイトはGoogle AnalyticsとPostHogを使い、登録時には流入元の情報が保存されます。決済はPaddleが販売代行業者として処理します。ポリシーは、運営者が日本を拠点とし、委託先が米国を含む他の国でもデータを処理すると述べています。
+- **開発元によると、オープンソースパッケージはGPL-3.0でライセンス料がかからず、スタンドアロンアプリは開発元のライセンス契約に基づく買い切りです。**
+- オープンソースパッケージ：開発元によるとライセンス料なしで、pipからインストール。開発元によると、アノテーションツールとAIモデルはアプリと同じです。
+- 試用と返金：クレジットカード不要の3日間（データセットツールキットを除く）。価格ページは、支払いから14日以内に開発元のサポートへメールすれば全額返金と述べ、ライセンス契約は、返金するとその購入のライセンスが終了すると述べています。
+- 価格は開発元の価格ページに米ドルで記載されたもので、2026年12月23日に読み取った内容です。付加価値税がかかる場合があり、決済代行業者としてPaddleが挙げられています。価格ページによると、1つのライセンスは、記名された1人が自分のすべてのコンピュータで使え、自組織内のアノテーションとデータセット作業での商用利用を認めています。ライセンス契約の日付は2026年12月22日です。ライセンス契約は、アプリの再販、再配布、リバースエンジニアリングを禁じています。GPL-3.0はソースコードとPyPIパッケージに適用され、この契約には適用されないこと、AIモデルは別にライセンスされることが記され
+- オープンソースのパッケージとターミナルで十分なPythonユーザー。
+- 未確認：トップページの数字（920件超の有料ライセンス、146件のレビューで評価4.9）は開発元自身の発表で、トップページによるとレビューはGumroadにあります。PromptQuorumは裏付けを取っていません。
+- 未確認：スタンドアロンアプリがいつまでアップデートを受けられるか。READMEはアプリを「a one-time payment for lifetime access」としていますが、価格ページはProを1年分のアップデート付き、別にLifetimeプランがあるとしています。
+- **Labelmeは1人用のデスクトップ型アノテーションツールです。PromptQuorumは、以下の代替ツールと実際に比較してはいません。** その内容は各GitHubの説明文によるもので、2026年12月23日に読み取った内容です。
+- 2022年にV7（独自のアノテーションプラットフォームの提供元）が公開したガイドは、Labelmeの限界として、簡単な共同作業ができないこと、YOLOなどの形式にエクスポートできないこと、データセット管理がないことを挙げています。開発元のサイトは現在、YOLOエクスポートをProツールキットに挙げており、PromptQuorumはこれらの点をどれも試していません。
+- 使えなくなることはありません。アップデート期間中のリリースはすべて使い続けられ、アプリはライセンスキーをオフラインで確認します。価格ページによると、ダッシュボードから25％引きでもう1年分を更新するか、Pro Lifetimeに切り替えられます。
+- Labelmeはどう起動し、アノテーションファイルはどこに保存されますか？
+- pipパッケージの場合、READMEはlabelmeでウィンドウを開くか、labelmeにフォルダ名を続けてそのフォルダ内のすべての画像を開くよう案内しています。アノテーションファイルの保存先を選ぶ--outputと、画像をJSONに埋め込む--with-image-dataも挙げられています。開発元のサイトによると、JSONファイルは画像の隣に保存されます。スタンドアロンアプリにターミナルは不要です。
+- LabelmeのJSONをCOCOやPascal VOCに変換できますか？
+- READMEはVOC形式とCOCO形式のデータセットのエクスポートを挙げており、examples/instance_segmentationフォルダにlabelme2coco.pyとlabelme2voc.pyのスクリプトがあります（2026年12月23日に読み取った）。V7の2022年のガイドも同じ2つのスクリプトを挙げています。開発元のサイトによると、スタンドアロンアプリのProツールキットはYOLO、YOLO-OBB、Pascal VOCにエクスポートします。
+- LabelmeのJSONファイルを読み込める学習ツールはどれですか？
+- Ultralyticsによると、各JSONファイルのimagePathがzip内の画像を指していれば、Ultralytics PlatformはzipフォルダからLabelmeのJSONファイルを直接読み込みます。RoboflowのガイドはLabelmeのアノテーションをアップロードし、COCOやPascal VOCとしてエクスポートする方法を説明しています。PromptQuorumはどちらも試していません。
+- 2016年に最初のバージョンが出た長い実績があり、リポジトリには2026年12月23日のコミットがあります。ライセンス料のないオープンソースの入り口があり、開発元によればAIによる下書きはオフラインで動き、出力は単純なJSONです。有料アプリはPythonの環境構築を不要にします。
+- [Labelme公式サイト](https://labelme.io) — 開発元によるアプリ、AIモデル、エージェント、オフライン利用の説明。2026年12月23日に読み取った。
+- [価格ページ](https://labelme.io/pricing) — プラン、価格、試用、返金、ライセンス条件。2026年12月23日に読み取った。
+- [ダウンロードページ](https://labelme.io/download) — OS別のダウンロード、バージョン7.11.1、Windowsの注意書き。2026年12月23日に読み取った。
+- [インストールガイド](https://www.labelme.io/docs/install-labelme-app) — インストール手順、サインイン、試用、ライセンスキー。2026年12月23日に読み取った。
+- [変更履歴](https://labelme.io/changelog) — ProのAIエージェント機能、図形ツール、7.10.0と7.11.0の項目。2026年12月23日に読み取った。
+- [プライバシーポリシー](https://labelme.io/privacy-policy) — データの流れ、テレメトリー、エージェント、日本を拠点とする運営者。2026年12月3日更新、2026年12月23日に読み取った。
+- [ライセンス契約](https://labelme.io/eula) — ライセンスの範囲、制限、モデルのライセンス、準拠法。2026年12月22日付、2026年12月23日に読み取った。
+- [About ページ](https://labelme.io/about) — 開発者の経歴とオープンソースの歴史。2026年12月23日に読み取った。
+- [LabelmeのGitHubリポジトリ](https://github.com/wkentaro/labelme) — プロジェクトの説明、GPL-3.0ライセンス、最新コミット、README、サンプルスクリプト。2026年12月23日に読み取った。
+- [リリースv7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 最新リリースのバージョンと日付。2026年12月23日に読み取った。
+- [PyPIのパッケージページ](https://pypi.org/project/labelme/) — 最新バージョンとPythonの要件。2026年12月23日に読み取った。
+- [CVATのリポジトリ](https://github.com/cvat-ai/cvat)、[Label Studioのリポジトリ](https://github.com/HumanSignal/label-studio)、[X-AnyLabelingのリポジトリ](https://github.com/CVHub520/X-AnyLabeling) — 代替ツールのライセンスと説明。2026年12月23日に読み取った。
+- [V7のLabelmeガイド](https://v7labs.com/blog/labelme-guide) — Labelmeの限界を挙げた2022年の英語のガイド。2026年12月23日に読み取った。
+- [RoboflowのLabelmeガイド](https://blog.roboflow.com/labelme/) — Labelmeのインストールと、そのJSONのCOCOやPascal VOCへの変換を説明する英語のガイド。2026年12月23日に読み取った。
+- [Ultralytics Platform：Labelmeアノテーションのインポート](https://docs.ultralytics.com/ja/platform/integrations/labelme) — PlatformがLabelmeのJSONを直接読み込むと記載。2026年12月23日に読み取った。
+- O Labelme é uma ferramenta de desktop para desenhar e editar anotações em imagens, como polígonos, retângulos e pontos, a fim de preparar dados de treinamento para modelos de visão computacional. Ele existe em duas formas: um pacote Python de código aberto sem taxa de licença e um app independente p
+- Análise do Labelme: anotação de imagens no Windows, macOS e Linux. Instalação por pip ou app, JSON, IA offline e MCP segundo o fabricante. Sem teste.
+- O Labelme anota imagens no seu próprio computador, com rascunhos de IA offline (SAM) e conexão MCP para agentes, segundo o fabricante. Pacote aberto mais app pago.
+- **O Labelme é uma ferramenta de anotação de imagens para macOS, Windows e Linux que salva anotações em JSON.** Segundo o fabricante, modelos de IA offline rascunham as formas e um app pago acrescenta acesso a agentes de IA. Código-fonte sob GPL-3.0. A PromptQuorum não o testou.
+- Duas formas: um pacote de código aberto (GPL-3.0) sem taxa de licença, segundo o fabricante, e um app independente pago sob o contrato de licença do fabricante.
+- Sete ferramentas de formas, marcações e notas, segundo o fabricante; a saída são arquivos JSON simples.
+- O que a PromptQuorum não conseguiu verificar
+- A versão 7.11.1 é a mais recente (25 de novembro de 2026) e o GitHub mostrava um commit em 23 de dezembro de 2026, então o aviso de projeto abandonado não se aplica.
+- Baixar o app independente exige entrar com uma conta do labelme.io, e o app funciona como teste de 3 dias até você digitar uma chave de licença.
+- O pacote de código aberto não tem taxa de licença, segundo o fabricante, mas exige uma configuração de Python; o app independente é uma compra única.
+- A PromptQuorum não testou o app, e as fontes não indicam requisitos mínimos de RAM ou de GPU, embora o registro de alterações da 7.11.0 diga que a IA agora roda na GPU.
+- A versão 7.11.1 foi lançada em 25 de novembro de 2026 e é a versão mais recente do GitHub; o PyPI lista a mesma versão. A versão 7 do pacote pip exige Python 3.12 ou mais recente e usa PySide6 (Qt6); segundo o README, a linha v6.3.x recebe apenas correções críticas.
+- A página de download lista um .dmg para Macs com Apple Silicon e Intel, uma página na Microsoft Store, um instalador .msi e um EXE portátil para Windows x64 e um AppImage para Linux x64; o guia de instalação marca o EXE portátil como beta. O guia indica que os downloads exigem login. O Windows pode 
+- O guia de instalação diz que o Labelme oferece suporte a versões de sistema operacional que não chegaram ao fim do suporte. Os pesos dos modelos de IA são baixados no primeiro uso, sem tamanhos de download informados. Para ambientes isolados da rede, a página inicial do fabricante diz para baixar os
+- Mínimo não informado; 7.11.0: a IA usa a GPU
+- Ferramentas de IA adicionadas na 7.10.0 (13 de novembro de 2026), segundo o registro de alterações: AI-Find All, que encontra objetos semelhantes a partir de uma caixa de exemplo; uma prévia do AI-Segment para o próximo clique; e Convert To, que transforma máscaras de IA em polígonos editáveis.
+- Uma interface em 21 idiomas, incluindo português, japonês e coreano, segundo o README.
+- A política, atualizada pela última vez em 3 de dezembro de 2026, diz que o app verifica a chave de licença offline e não procura atualizações. Ele se conecta, porém, para baixar os modelos de IA que você escolher. Os arquivos vêm de um servidor do Labelme hospedado na Cloudflare ou, como alternativa
+- Segundo a política, a telemetria do aplicativo é opcional. Ela abrange aberturas do app, status do teste, cliques em Comprar, ativação da licença e erros inesperados, vai para o PostHog com um identificador aleatório e pode ser desligada no menu do app. O site usa Google Analytics e PostHog, e o cad
+- **Segundo o fabricante, o pacote de código aberto não tem taxa de licença sob a GPL-3.0, e o app independente é uma compra única sob o contrato de licença do fabricante.**
+- Pacote de código aberto: sem taxa de licença, segundo o fabricante; instalado com pip. O fabricante diz que ele tem as mesmas ferramentas de anotação e modelos de IA que o app.
+- Teste e reembolso: 3 dias sem cartão de crédito, sem o kit de ferramentas de conjuntos de dados. A página de preços diz para escrever ao suporte do fabricante em até 14 dias após o pagamento para pedir reembolso integral, e o contrato de licença diz que um reembolso encerra a licença dessa compra.
+- Os preços estão em dólares americanos na página de preços do fabricante, lida em 23 de dezembro de 2026, e pode incidir imposto; a Paddle é citada como processadora de pagamentos. Segundo a página de preços, uma licença cobre uma pessoa nomeada em todos os seus próprios computadores e permite uso co
+- Usuários de Python para quem o pacote de código aberto e um terminal bastam.
+- O que a PromptQuorum não conseguiu verificar
+- Não verificado: os números da página inicial (mais de 920 licenças pagas e nota 4,9 em 146 avaliações) são declarações do fabricante; segundo a página inicial, as avaliações estão no Gumroad. A PromptQuorum não as confirmou.
+- Não verificado: por quanto tempo o app independente recebe atualizações. O README chama o app de «a one-time payment for lifetime access», enquanto a página de preços lista o Pro com um ano de atualizações e um plano Lifetime separado.
+- **O Labelme é um anotador de desktop para uma pessoa. A PromptQuorum não o comparou na prática com as alternativas abaixo.** Os dados delas vêm das descrições no GitHub, lidas em 23 de dezembro de 2026.
+- Um guia publicado em 2022 pela V7, fornecedora de uma plataforma própria de anotação, lista limites do Labelme: sem colaboração simples, sem exportação para formatos como YOLO e sem gerenciamento de conjuntos de dados. O site do fabricante agora lista a exportação para YOLO no kit Pro, e a PromptQuo
+- Nada deixa de funcionar. Você mantém todas as versões do seu ano de atualizações, e o app verifica a chave de licença offline. Segundo a página de preços, você pode renovar por mais um ano com 25% de desconto pelo seu painel ou mudar para o Pro Lifetime.
+- Como inicio o Labelme e onde os arquivos de anotação são salvos?
+- Para o pacote pip, o README diz para executar labelme e abrir a janela, ou labelme seguido do nome de uma pasta para abrir todas as imagens dela. Ele lista --output para escolher onde ficam os arquivos de anotação e --with-image-data para embutir a imagem no JSON. Segundo o site do fabricante, os ar
+- Posso converter o JSON do Labelme para COCO ou Pascal VOC?
+- O README lista a exportação de conjuntos de dados nos formatos VOC e COCO, e a pasta de exemplo instance_segmentation traz os scripts labelme2coco.py e labelme2voc.py (lido em 23 de dezembro de 2026). Um guia da V7 de 2022 cita os mesmos dois scripts. Segundo o site do fabricante, o kit Pro do app i
+- Quais ferramentas de treinamento leem arquivos JSON do Labelme?
+- A Ultralytics diz que a sua Platform lê arquivos JSON do Labelme diretamente de uma pasta compactada, desde que o imagePath de cada JSON aponte para uma imagem dentro do zip. O guia da Roboflow descreve como enviar anotações do Labelme e exportá-las como COCO ou Pascal VOC. A PromptQuorum não testou
+- Ele tem uma longa trajetória, com uma primeira versão em 2016 e um commit no repositório em 23 de dezembro de 2026. Também oferece um caminho de código aberto sem taxa de licença, rascunhos de IA offline segundo o fabricante e saída em JSON simples. O app pago elimina a configuração do Python.
+- [Site do Labelme](https://labelme.io) — descrição do fabricante sobre o app, os modelos de IA, os agentes e o uso offline, lido em 23 de dezembro de 2026.
+- [Página de preços](https://labelme.io/pricing) — planos, preços, teste, reembolso e termos de licença, lida em 23 de dezembro de 2026.
+- [Página de download](https://labelme.io/download) — downloads por sistema, versão 7.11.1 e aviso do Windows, lida em 23 de dezembro de 2026.
+- [Guia de instalação](https://www.labelme.io/docs/install-labelme-app) — passos de instalação, login, teste e chave de licença, lido em 23 de dezembro de 2026.
+- [Registro de alterações](https://labelme.io/changelog) — recurso Pro de agentes de IA, ferramentas de formas e as entradas da 7.10.0 e da 7.11.0, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://labelme.io/privacy-policy) — fluxo de dados, telemetria, agentes e operador sediado no Japão; atualizada em 3 de dezembro de 2026, lida em 23 de dezembro de 2026.
+- [Contrato de licença](https://labelme.io/eula) — alcance da licença, restrições, licenças dos modelos e lei aplicável; datado de 22 de dezembro de 2026, lido em 23 de dezembro de 2026.
+- [Página Sobre](https://labelme.io/about) — histórico do fabricante e história do código aberto, lida em 23 de dezembro de 2026.
+- [Repositório do Labelme no GitHub](https://github.com/wkentaro/labelme) — descrição do projeto, licença GPL-3.0, último commit, README e scripts de exemplo, lido em 23 de dezembro de 2026.
+- [Versão v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — versão e data do lançamento mais recente, lida em 23 de dezembro de 2026.
+- [Página do pacote no PyPI](https://pypi.org/project/labelme/) — versão mais recente e requisito de Python, lida em 23 de dezembro de 2026.
+- [Repositório do CVAT](https://github.com/cvat-ai/cvat), [repositório do Label Studio](https://github.com/HumanSignal/label-studio) e [repositório do X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — licenças e descrições das alternativas, lidos em 23 de dezembro de 2026.
+- [Guia da V7 sobre o Labelme](https://v7labs.com/blog/labelme-guide) — guia em inglês de 2022 com os limites do Labelme, lido em 23 de dezembro de 2026.
+- [Guia da Roboflow sobre o Labelme](https://blog.roboflow.com/labelme/) — guia em inglês para instalar o Labelme e converter seu JSON para COCO ou Pascal VOC, lido em 23 de dezembro de 2026.
+- [Ultralytics Platform: importar anotações do Labelme](https://docs.ultralytics.com/pt/platform/integrations/labelme) — informa que a Platform lê o JSON do Labelme diretamente, lida em 23 de dezembro de 2026.
+- Labelme 点评：支持离线 AI 模型和 AI 智能体接入的图像标注工具
+- Labelme 点评：图像标注工具、离线 AI 与 MCP
+- Labelme 是一款桌面工具，用来在图像上绘制和编辑多边形、矩形、点等标注，为计算机视觉模型准备训练数据。它有两种形式：据开发者称无许可费的开源 Python 包，以及付费的独立应用。开发者称，AI 模型会在您的电脑上离线生成形状草稿。本点评依据开发者的网站和政策、GitHub 仓库及其版本发布，读取于 2026 年 12 月 23 日。PromptQuorum 没有实际测试过这款应用。
+- Labelme 点评：支持 Windows、macOS、Linux 的图像标注工具。介绍 pip 与应用安装方式、JSON 输出、开发者称的离线 AI 与 MCP 接入、价格和隐私政策，未实测。
+- Labelme 在您自己的电脑上标注图像，据开发者称提供离线 SAM 草稿和面向 AI 智能体的 MCP 接入，分开源包和付费应用两种形式。
+- **Labelme 是适用于 macOS、Windows 和 Linux 的图像标注工具，把标注保存为 JSON 文件。** 据开发者称，离线 AI 模型可生成形状草稿，付费应用则增加 AI 智能体接入。源代码为 GPL-3.0。PromptQuorum 没有测试过它。
+- 两种形式：据开发者称无许可费的开源包（GPL-3.0），以及遵循开发者许可协议的付费独立应用。
+- 据开发者称有七种形状工具、标记和备注；输出为普通 JSON 文件。
+- 最新版本为 7.11.1（2026 年 11 月 25 日发布），GitHub 上在 2026 年 12 月 23 日显示有提交，因此不触发停更警告。
+- 下载独立应用需要用 labelme.io 账号登录，应用在输入许可证密钥前以 3 天试用模式运行。
+- 据开发者称，开源包无许可费，但需要配置 Python 环境；独立应用是一次性购买。
+- PromptQuorum 没有测试过这款应用，来源也没有给出内存或 GPU 的最低要求，不过 7.11.0 更新日志称 AI 现在在 GPU 上运行。
+- 7.11.1 版于 2026 年 11 月 25 日发布，是 GitHub 上的最新版本，PyPI 列出的也是同一版本。pip 包的第 7 版需要 Python 3.12 或更高版本并使用 PySide6（Qt6）；据 README，v6.3.x 分支只接收关键修复。
+- 下载页列出了适用于 Apple Silicon 和 Intel Mac 的 .dmg、Microsoft Store 页面、Windows x64 的 .msi 安装程序和便携版 EXE，以及 Linux x64 的 AppImage；安装指南把便携版 EXE 标为测试版。指南标明下载需要登录。Windows 可能弹出“Windows 已保护你的电脑”警告；开发者提示先确认发布者包含“Kentaro Wada”，且不要关闭 Windows 安全中心。GitHub 仓库没有列出发布附件（2026 年 12 月 23 日读取），所以安装程序来自 labelme.io。README 还称部分 Lin
+- 安装指南说，Labelme 支持尚未终止支持的操作系统版本。AI 模型权重在首次使用时下载，没有给出下载大小。对于隔离网络的环境，开发者首页建议先在联网电脑上下载模型，或向支持团队索取离线包。7.11.0 更新日志称，SAM 3 文本提示由 8 秒缩短到 1 秒，AI 现在在您的 GPU 上运行，但没有给出 GPU 型号。
+- 未说明最低要求；7.11.0：AI 用 GPU 运行
+- 7.10.0（2026 年 11 月 13 日）新增的 AI 工具（据更新日志）：用一个示例框查找相似对象的 AI-Find All，预览下一次点击结果的 AI-Segment，以及把 AI 掩码转换为可编辑多边形的 Convert To。
+- 提供 21 种语言的界面，据 README 包括中文、日语和韩语。
+- 该政策最后更新于 2026 年 12 月 3 日，称应用离线校验许可证密钥，也不检查更新。不过它会联网下载您选择的 AI 模型。文件来自托管在 Cloudflare 上的 Labelme 服务器，备用来源是 GitHub 或 Hugging Face，它们能看到您的 IP 地址。
+- 据政策称，应用遥测是可选的。它涵盖应用打开、试用状态、购买按钮点击、许可证激活和意外错误，以随机 ID 发送给 PostHog，可在应用菜单中关闭。网站使用 Google Analytics 和 PostHog，注册时会保存来源信息。Paddle 作为登记商户处理付款。政策称运营者位于日本，其服务商在包括美国在内的其他国家处理数据。
+- **据开发者称，开源包以 GPL-3.0 提供且无许可费，独立应用则是遵循开发者许可协议的一次性购买。**
+- 开源包：据开发者称无许可费，用 pip 安装。开发者称它的标注工具和 AI 模型与应用相同。
+- 试用与退款：3 天试用，无需信用卡，不含数据集工具包。价格页称，付款后 14 天内发邮件给开发者的支持团队可申请全额退款；许可协议称，退款会终止该次购买的许可。
+- 价格为开发者价格页上的美元价格，读取于 2026 年 12 月 23 日，可能另加增值税；Paddle 被列为支付处理方。据价格页，一份许可证覆盖一位具名用户在其自己所有电脑上使用，并允许在自己的组织内用于内部标注和数据集工作的商业用途。许可协议的日期为 2026 年 12 月 22 日。许可协议禁止转售、再分发和逆向工程该应用。协议称 GPL-3.0 适用于源代码和 PyPI 包，不适用于协议本身，AI 模型另行授权；SAM 3 适用 Meta 的 SAM License，并有其自身的使用限制。适用日本法律，由东京法院管辖，消费者所在地法院的权利除外。
+- 未核实：首页上的数字（920 多份付费许可证、146 条评价平均 4.9 分）是开发者自己的说法；据首页，这些评价在 Gumroad 上。PromptQuorum 没有证实。
+- 未核实：独立应用能获得多长时间的更新。README 把该应用称为“a one-time payment for lifetime access”，而价格页把 Pro 列为含一年更新，另有单独的 Lifetime 方案。
+- **Labelme 是单人使用的桌面标注工具。PromptQuorum 没有把它与下列替代方案做过实际对比。** 它们的信息来自各自的 GitHub 简介，读取于 2026 年 12 月 23 日。
+- V7（自有标注平台的提供方）2022 年发布的指南列出了 Labelme 的局限：没有简便的协作、不能导出为 YOLO 等格式、没有数据集管理。开发者网站现在把 YOLO 导出列在 Pro 工具包中，PromptQuorum 没有测试其中任何一点。
+- 不会有任何功能失效。您保留更新期内的所有版本，应用离线校验许可证密钥。据价格页，您可以在控制台中以 75% 的价格续订一年，或改选 Pro Lifetime。
+- 对于 pip 包，README 说明运行 labelme 即可打开窗口，运行 labelme 加文件夹名则打开该文件夹中的所有图像。它列出了用于选择标注文件保存位置的 --output，以及把图像嵌入 JSON 的 --with-image-data。据开发者网站，JSON 文件保存在图像旁边。独立应用不需要终端。
+- 可以把 Labelme 的 JSON 转换成 COCO 或 Pascal VOC 吗？
+- README 列出了 VOC 和 COCO 格式数据集的导出，其 instance_segmentation 示例文件夹里有 labelme2coco.py 和 labelme2voc.py 脚本（读取于 2026 年 12 月 23 日）。V7 2022 年的指南提到了同样两个脚本。据开发者网站，独立应用的 Pro 工具包可导出为 YOLO、YOLO-OBB 和 Pascal VOC。
+- 哪些训练工具能读取 Labelme 的 JSON 文件？
+- 据 Ultralytics，只要每个 JSON 文件的 imagePath 指向 zip 内的图像，Ultralytics Platform 就能直接从压缩文件夹读取 Labelme 的 JSON 文件。Roboflow 的指南介绍了如何上传 Labelme 标注并导出为 COCO 或 Pascal VOC。PromptQuorum 两者都没有试过。
+- 它有很长的历史，第一个版本出现于 2016 年，仓库在 2026 年 12 月 23 日仍有提交。它还提供无许可费的开源途径、据开发者称可离线运行的 AI 草稿，以及普通 JSON 输出。付费应用省去了 Python 配置。
+- [Labelme 官网](https://labelme.io) — 开发者对应用、AI 模型、智能体和离线使用的说明，读取于 2026 年 12 月 23 日。
+- [价格页](https://labelme.io/pricing) — 方案、价格、试用、退款和许可条款，读取于 2026 年 12 月 23 日。
+- [下载页](https://labelme.io/download) — 各系统下载、7.11.1 版和 Windows 提示，读取于 2026 年 12 月 23 日。
+- [安装指南](https://www.labelme.io/docs/install-labelme-app) — 安装步骤、登录、试用和许可证密钥，读取于 2026 年 12 月 23 日。
+- [更新日志](https://labelme.io/changelog) — Pro 的 AI 智能体功能、形状工具以及 7.10.0 和 7.11.0 条目，读取于 2026 年 12 月 23 日。
+- [隐私政策](https://labelme.io/privacy-policy) — 数据流向、遥测、智能体、位于日本的运营者；最后更新于 2026 年 12 月 3 日，读取于 2026 年 12 月 23 日。
+- [许可协议](https://labelme.io/eula) — 许可范围、限制、模型许可和适用法律；日期为 2026 年 12 月 22 日，读取于 2026 年 12 月 23 日。
+- [关于页面](https://labelme.io/about) — 开发者背景和开源历史，读取于 2026 年 12 月 23 日。
+- [Labelme GitHub 仓库](https://github.com/wkentaro/labelme) — 项目简介、GPL-3.0 许可证、最新提交、README 和示例脚本，读取于 2026 年 12 月 23 日。
+- [v7.11.1 版本发布](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 最新版本号和日期，读取于 2026 年 12 月 23 日。
+- [PyPI 包页面](https://pypi.org/project/labelme/) — 最新版本和 Python 要求，读取于 2026 年 12 月 23 日。
+- [CVAT 仓库](https://github.com/cvat-ai/cvat)、[Label Studio 仓库](https://github.com/HumanSignal/label-studio)和 [X-AnyLabeling 仓库](https://github.com/CVHub520/X-AnyLabeling) — 替代方案的许可证和简介，读取于 2026 年 12 月 23 日。
+- [V7 的 Labelme 指南](https://v7labs.com/blog/labelme-guide) — 列出 Labelme 局限的 2022 年英文指南，读取于 2026 年 12 月 23 日。
+- [Roboflow 的 Labelme 指南](https://blog.roboflow.com/labelme/) — 介绍安装 Labelme 并把其 JSON 转换为 COCO 或 Pascal VOC 的英文指南，读取于 2026 年 12 月 23 日。
+- [Ultralytics Platform：导入 Labelme 标注](https://docs.ultralytics.com/zh/platform/integrations/labelme) — 说明 Platform 可直接读取 Labelme 的 JSON，读取于 2026 年 12 月 23 日。
+- مراجعة Labelme: تعليق الصور، ذكاء اصطناعي دون اتصال
+- Labelme أداة لسطح المكتب لرسم التعليقات التوضيحية على الصور وتحريرها، مثل المضلعات والمستطيلات والنقاط، لإعداد بيانات تدريب لنماذج الرؤية الحاسوبية. تأتي بشكلين: حزمة Python مفتوحة المصدر بلا رسوم ترخيص بحسب الجهة المطوّرة، وتطبيق مستقل مدفوع. تقول الجهة المطوّرة إن نماذج الذكاء الاصطناعي ترسم مسودا
+- مراجعة Labelme لأداة تعليق الصور: التثبيت عبر pip أو التطبيق، مخرجات JSON، ذكاء اصطناعي دون اتصال وMCP بحسب المطوّر، الأسعار والخصوصية. لم تُختبر.
+- Labelme يعلّق الصور على حاسوبك مع مسودات SAM دون اتصال وربط MCP لوكلاء الذكاء الاصطناعي بحسب الجهة المطوّرة. حزمة مفتوحة المصدر وتطبيق مدفوع.
+- **Labelme أداة لتعليق الصور على macOS وWindows وLinux تحفظ التعليقات كملفات JSON.** بحسب الجهة المطوّرة، تقترح نماذج ذكاء اصطناعي تعمل دون اتصال مسودات الأشكال، ويضيف تطبيق مدفوع وصول وكلاء الذكاء الاصطناعي. الشيفرة المصدرية بترخيص GPL-3.0. لم تختبره PromptQuorum.
+- شكلان: حزمة مفتوحة المصدر (GPL-3.0) بلا رسوم ترخيص بحسب الجهة المطوّرة، وتطبيق مستقل مدفوع بموجب اتفاقية ترخيص الجهة المطوّرة.
+- سبع أدوات للأشكال وعلامات وملاحظات بحسب الجهة المطوّرة؛ المخرجات ملفات JSON بسيطة.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- الإصدار 7.11.1 هو الأحدث (25 نوفمبر 2026)، وأظهر GitHub وجود commit في 23 ديسمبر 2026، فلا ينطبق تحذير المشروع المهجور.
+- تنزيل التطبيق المستقل يتطلب تسجيل الدخول بحساب labelme.io، ويعمل التطبيق كتجربة لمدة 3 أيام حتى تدخل مفتاح ترخيص.
+- الحزمة مفتوحة المصدر بلا رسوم ترخيص بحسب الجهة المطوّرة لكنها تحتاج إلى إعداد Python؛ والتطبيق المستقل عملية شراء لمرة واحدة.
+- لم تختبر PromptQuorum التطبيق، ولا تذكر المصادر حدًا أدنى لمتطلبات الذاكرة أو GPU، مع أن سجل تغييرات 7.11.0 يقول إن الذكاء الاصطناعي يعمل الآن على GPU.
+- صدر الإصدار 7.11.1 في 25 نوفمبر 2026 وهو أحدث إصدار على GitHub، وتعرض PyPI الإصدار نفسه. يتطلب الإصدار 7 من حزمة pip لغة Python 3.12 أو أحدث ويستخدم PySide6 (Qt6)؛ وبحسب README يتلقى فرع v6.3.x إصلاحات حرجة فقط.
+- تعرض صفحة التنزيل ملف .dmg لأجهزة Mac بمعالج Apple Silicon وIntel، وصفحة في Microsoft Store، ومثبّت .msi وملف EXE محمولًا لنظام Windows x64، وملف AppImage لنظام Linux x64؛ ويصف دليل التثبيت ملف EXE المحمول بأنه نسخة بيتا. يشير الدليل إلى أن التنزيلات تتطلب تسجيل الدخول. قد يعرض Windows تحذير «Window
+- يقول دليل التثبيت إن Labelme يدعم إصدارات أنظمة التشغيل التي لم ينتهِ دعمها. تُنزَّل أوزان نماذج الذكاء الاصطناعي عند أول استخدام دون ذكر أحجام التنزيل. وللبيئات المعزولة عن الشبكة تنصح الصفحة الرئيسية للجهة المطوّرة بتنزيل النماذج أولًا على حاسوب متصل أو طلب حزمة دون اتصال من الدعم. ويقول سجل تغيير
+- لا حد أدنى؛ 7.11.0: الذكاء الاصطناعي على GPU
+- أدوات ذكاء اصطناعي أُضيفت في 7.10.0 (13 نوفمبر 2026) بحسب سجل التغييرات: AI-Find All الذي يجد أجسامًا مشابهة انطلاقًا من مربع مثال واحد، ومعاينة AI-Segment للنقرة التالية، وConvert To الذي يحوّل أقنعة الذكاء الاصطناعي إلى مضلعات قابلة للتحرير.
+- واجهة بـ 21 لغة، منها العربية واليابانية والكورية بحسب README.
+- تقول السياسة، المحدّثة آخر مرة في 3 ديسمبر 2026، إن التطبيق يتحقق من مفتاح الترخيص دون اتصال ولا يبحث عن تحديثات. لكنه يتصل بالإنترنت لتنزيل نماذج الذكاء الاصطناعي التي تختارها. تأتي الملفات من خادم Labelme المستضاف لدى Cloudflare أو، كبديل، من GitHub أو Hugging Face اللذين يريان عنوان IP الخاص بك.
+- بحسب السياسة، قياسات الاستخدام في التطبيق اختيارية. تشمل فتح التطبيق وحالة التجربة والنقر على الشراء وتفعيل الترخيص والأخطاء غير المتوقعة، وتُرسل إلى PostHog بمعرّف عشوائي، ويمكن إيقافها من قائمة التطبيق. يستخدم الموقع Google Analytics وPostHog، ويحفظ التسجيل بيانات المصدر. تعالج Paddle المدفوعات بص
+- **بحسب الجهة المطوّرة، الحزمة مفتوحة المصدر بلا رسوم ترخيص بموجب GPL-3.0، والتطبيق المستقل عملية شراء لمرة واحدة بموجب اتفاقية ترخيص الجهة المطوّرة.**
+- الحزمة مفتوحة المصدر: بلا رسوم ترخيص بحسب الجهة المطوّرة، وتُثبَّت عبر pip. تقول الجهة المطوّرة إن فيها أدوات التعليق ونماذج الذكاء الاصطناعي نفسها الموجودة في التطبيق.
+- التجربة والاسترداد: 3 أيام دون بطاقة ائتمان وبدون حزمة أدوات مجموعات البيانات. تقول صفحة الأسعار أن تراسل دعم الجهة المطوّرة خلال 14 يومًا من الدفع لطلب استرداد كامل، وتقول اتفاقية الترخيص إن الاسترداد ينهي ترخيص تلك الصفقة.
+- الأسعار بالدولار الأمريكي في صفحة أسعار الجهة المطوّرة، قُرئت في 23 ديسمبر 2026، وقد تُضاف ضريبة القيمة المضافة؛ وتُذكر Paddle معالجًا للمدفوعات. بحسب صفحة الأسعار، يغطي الترخيص الواحد شخصًا مسمّى على جميع حواسيبه الخاصة ويسمح بالاستخدام التجاري في أعمال التعليق ومجموعات البيانات الداخلية داخل مؤسست
+- مستخدمو Python الذين تكفيهم الحزمة مفتوحة المصدر وطرفية.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- غير متحقَّق منه: أرقام الصفحة الرئيسية (أكثر من 920 ترخيصًا مدفوعًا وتقييم 4.9 من 146 مراجعة) هي أقوال الجهة المطوّرة؛ وبحسب الصفحة الرئيسية توجد المراجعات على Gumroad. لم تؤكدها PromptQuorum.
+- غير متحقَّق منه: مدة تلقي التطبيق المستقل للتحديثات. يصف README التطبيق بأنه «a one-time payment for lifetime access»، بينما تعرض صفحة الأسعار Pro بسنة من التحديثات وخطة Lifetime منفصلة.
+- **Labelme أداة تعليق لسطح المكتب لمستخدم واحد. لم تقارنه PromptQuorum عمليًا بالبدائل التالية.** مصدر تفاصيلها أوصافها على GitHub، وقد قُرئت في 23 ديسمبر 2026.
+- يعدّد دليل نشرته V7 عام 2022، وهي جهة تقدم منصة تعليق خاصة بها، حدودًا لـ Labelme: لا تعاون سهلًا، ولا تصديرًا إلى صيغ مثل YOLO، ولا إدارة لمجموعات البيانات. يذكر موقع الجهة المطوّرة الآن التصدير إلى YOLO ضمن حزمة Pro، ولم تختبر PromptQuorum أيًّا من هذه النقاط.
+- لا يتوقف شيء عن العمل. تحتفظ بكل إصدار صدر خلال سنة تحديثاتك، ويتحقق التطبيق من مفتاح الترخيص دون اتصال. بحسب صفحة الأسعار يمكنك التجديد لسنة أخرى بخصم 25% من لوحة التحكم أو التحويل إلى Pro Lifetime.
+- كيف أشغّل Labelme وأين تُحفظ ملفات التعليقات؟
+- بالنسبة إلى حزمة pip، يقول README أن تشغّل الأمر labelme لفتح النافذة، أو labelme متبوعًا باسم مجلد لفتح كل الصور فيه. ويذكر الخيار --output لاختيار مكان ملفات التعليقات والخيار --with-image-data لتضمين الصورة في ملف JSON. وبحسب موقع الجهة المطوّرة تُحفظ ملفات JSON بجانب الصور. التطبيق المستقل لا يح
+- هل يمكنني تحويل JSON من Labelme إلى COCO أو Pascal VOC؟
+- يذكر README تصدير مجموعات البيانات بصيغتي VOC وCOCO، ويضم مجلد المثال instance_segmentation السكربتين labelme2coco.py وlabelme2voc.py (قُرئ في 23 ديسمبر 2026). ويذكر دليل V7 لعام 2022 السكربتين نفسيهما. وبحسب موقع الجهة المطوّرة تصدّر حزمة Pro في التطبيق المستقل إلى YOLO وYOLO-OBB وPascal VOC.
+- ما أدوات التدريب التي تقرأ ملفات JSON من Labelme؟
+- تقول Ultralytics إن منصتها تقرأ ملفات JSON من Labelme مباشرة من مجلد مضغوط، بشرط أن يشير imagePath في كل ملف JSON إلى صورة داخل ملف zip. ويصف دليل Roboflow رفع تعليقات Labelme وتصديرها بصيغة COCO أو Pascal VOC. لم تجرّب PromptQuorum أيًّا منهما.
+- له سجل طويل، بنسخة أولى عام 2016 وcommit في المستودع في 23 ديسمبر 2026. ويقدّم أيضًا طريقًا مفتوح المصدر بلا رسوم ترخيص ومسودات ذكاء اصطناعي تعمل دون اتصال بحسب الجهة المطوّرة ومخرجات JSON بسيطة. ويُغني التطبيق المدفوع عن إعداد Python.
+- [موقع Labelme](https://labelme.io) — وصف الجهة المطوّرة للتطبيق ونماذج الذكاء الاصطناعي والوكلاء والاستخدام دون اتصال، قُرئ في 23 ديسمبر 2026.
+- [صفحة الأسعار](https://labelme.io/pricing) — الخطط والأسعار والتجربة والاسترداد وشروط الترخيص، قُرئ في 23 ديسمبر 2026.
+- [صفحة التنزيل](https://labelme.io/download) — التنزيلات لكل نظام والإصدار 7.11.1 وتنبيه Windows، قُرئ في 23 ديسمبر 2026.
+- [دليل التثبيت](https://www.labelme.io/docs/install-labelme-app) — خطوات التثبيت وتسجيل الدخول والتجربة ومفتاح الترخيص، قُرئ في 23 ديسمبر 2026.
+- [سجل التغييرات](https://labelme.io/changelog) — ميزة وكلاء الذكاء الاصطناعي في Pro وأدوات الأشكال وبنود 7.10.0 و7.11.0، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://labelme.io/privacy-policy) — تدفق البيانات وقياسات الاستخدام والوكلاء والمشغّل المقيم في اليابان؛ آخر تحديث 3 ديسمبر 2026، قُرئ في 23 ديسمبر 2026.
+- [اتفاقية الترخيص](https://labelme.io/eula) — نطاق الترخيص والقيود وتراخيص النماذج والقانون الحاكم؛ بتاريخ 22 ديسمبر 2026، قُرئ في 23 ديسمبر 2026.
+- [صفحة حول](https://labelme.io/about) — خلفية الجهة المطوّرة وتاريخ المصدر المفتوح، قُرئ في 23 ديسمبر 2026.
+- [مستودع Labelme على GitHub](https://github.com/wkentaro/labelme) — وصف المشروع وترخيص GPL-3.0 وآخر commit وREADME وسكربتات الأمثلة، قُرئ في 23 ديسمبر 2026.
+- [الإصدار v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — رقم أحدث إصدار وتاريخه، قُرئ في 23 ديسمبر 2026.
+- [صفحة الحزمة على PyPI](https://pypi.org/project/labelme/) — أحدث إصدار ومتطلب Python، قُرئ في 23 ديسمبر 2026.
+- [مستودع CVAT](https://github.com/cvat-ai/cvat) و[مستودع Label Studio](https://github.com/HumanSignal/label-studio) و[مستودع X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — تراخيص البدائل وأوصافها، قُرئ في 23 ديسمبر 2026.
+- [دليل V7 عن Labelme](https://v7labs.com/blog/labelme-guide) — دليل إنجليزي لعام 2022 يعدّد حدود Labelme، قُرئ في 23 ديسمبر 2026.
+- [دليل Roboflow عن Labelme](https://blog.roboflow.com/labelme/) — دليل إنجليزي لتثبيت Labelme وتحويل JSON إلى COCO أو Pascal VOC، قُرئ في 23 ديسمبر 2026.
+- [Ultralytics Platform: استيراد تعليقات Labelme](https://docs.ultralytics.com/ar/platform/integrations/labelme) — يذكر أن المنصة تقرأ JSON من Labelme مباشرة، قُرئ في 23 ديسمبر 2026.
+- Labelme 리뷰: 이미지 어노테이션, 설치, 오프라인 AI
+- Labelme는 이미지에 다각형, 사각형, 점 같은 어노테이션을 그리고 편집해 컴퓨터 비전 모델용 학습 데이터를 준비하는 데스크톱 도구입니다. 라이선스 비용이 없다고 제작사가 밝힌 오픈소스 Python 패키지와 유료 독립 실행형 앱, 두 가지 형태가 있습니다. 제작사는 AI 모델이 사용자의 컴퓨터에서 오프라인으로 도형 초안을 만든다고 설명합니다. 이 리뷰는 제작사의 웹사이트와 정책, GitHub 저장소와 릴리스를 바탕으로 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 이 앱을 직접 테스트하지 않았습니다.
+- Labelme 리뷰: 이미지 어노테이션 도구의 pip·앱 설치, JSON 출력, 제작사가 밝힌 오프라인 AI, 가격, 개인정보. 직접 테스트하지 않았습니다.
+- Labelme는 내 컴퓨터에서 이미지에 어노테이션을 붙이는 도구로, 제작사에 따르면 오프라인 SAM 초안과 AI 에이전트용 MCP 연동을 제공합니다. 오픈소스 패키지와 유료 앱이 있습니다.
+- **Labelme는 macOS, Windows, Linux용 이미지 어노테이션 도구로, 어노테이션을 JSON 파일로 저장합니다.** 제작사에 따르면 오프라인 AI 모델이 도형 초안을 만들고, 유료 앱이 AI 에이전트 연동을 더합니다. 소스 코드는 GPL-3.0입니다. PromptQuorum은 테스트하지 않았습니다.
+- 두 가지 형태: 제작사에 따르면 라이선스 비용이 없는 오픈소스 패키지(GPL-3.0)와 제작사 라이선스 계약에 따른 유료 독립 실행형 앱.
+- 제작사에 따르면 일곱 가지 도형 도구, 플래그, 메모를 제공하며 출력은 일반 JSON 파일입니다.
+- 버전 7.11.1이 최신 릴리스(2026년 11월 25일)이고 GitHub에 2026년 12월 23일 커밋이 표시되어, 방치된 프로젝트 경고는 해당되지 않습니다.
+- 독립 실행형 앱을 내려받으려면 labelme.io 계정으로 로그인해야 하며, 라이선스 키를 입력하기 전까지 3일 체험판으로 동작합니다.
+- 오픈소스 패키지는 제작사에 따르면 라이선스 비용이 없지만 Python 환경 설정이 필요하고, 독립 실행형 앱은 일회성 구매입니다.
+- PromptQuorum은 앱을 테스트하지 않았고, 출처에는 RAM이나 GPU 최소 요구 사항이 나와 있지 않지만 7.11.0 변경 내역은 AI가 이제 GPU에서 실행된다고 설명합니다.
+- 버전 7.11.1은 2026년 11월 25일에 공개되었으며 GitHub 최신 릴리스이고, PyPI에도 같은 버전이 올라와 있습니다. pip 패키지 버전 7은 Python 3.12 이상이 필요하고 PySide6(Qt6)를 사용하며, README에 따르면 v6.3.x 계열은 중대한 수정만 받습니다.
+- 다운로드 페이지에는 Apple Silicon 및 Intel Mac용 .dmg, Microsoft Store 등록 페이지, Windows x64용 .msi 설치 프로그램과 포터블 EXE, Linux x64용 AppImage가 나열되어 있습니다. 설치 가이드는 포터블 EXE를 베타로 표시합니다. 가이드는 다운로드에 로그인이 필요하다고 표시합니다. Windows에서 "Windows의 PC 보호" 경고가 나타날 수 있으며, 제작사는 게시자에 "Kentaro Wada"가 포함되어 있는지 확인하고 Windows 보안을 끄지 말라고 안내합니다.
+- 설치 가이드는 Labelme가 지원 종료되지 않은 운영체제 버전을 지원한다고 설명합니다. AI 모델 가중치는 처음 사용할 때 내려받으며 내려받는 크기는 나와 있지 않습니다. 망 분리 환경에 대해 제작사 홈페이지는 연결된 컴퓨터에서 모델을 먼저 내려받거나 지원팀에 오프라인 팩을 요청하라고 안내합니다. 7.11.0 변경 내역은 SAM 3 텍스트 프롬프트가 8초에서 1초로 줄었고 AI가 이제 사용자의 GPU에서 실행된다고 설명하지만 GPU 모델은 밝히지 않습니다.
+- 최소 사양 기재 없음, 7.11.0: AI는 GPU에서 실행
+- 7.10.0(2026년 11월 13일)에서 추가된 AI 도구(변경 내역 기준): 예시 상자 하나로 비슷한 객체를 찾는 AI-Find All, 다음 클릭의 미리보기를 보여 주는 AI-Segment, AI 마스크를 편집 가능한 다각형으로 바꾸는 Convert To.
+- 21개 언어 인터페이스로, README에 따르면 한국어, 일본어, 독일어가 포함됩니다. README의 예시는 LANG=ja_JP.UTF-8 labelme처럼 LANG 환경 변수로 언어를 지정합니다.
+- 2026년 12월 3일에 마지막으로 갱신된 처리방침은 앱이 라이선스 키를 오프라인으로 확인하고 업데이트를 확인하지 않는다고 밝힙니다. 다만 사용자가 선택한 AI 모델을 내려받기 위해서는 온라인으로 연결합니다. 파일은 Cloudflare에 호스팅된 Labelme 서버에서, 대체 경로로는 GitHub 또는 Hugging Face에서 오며, 이들은 사용자의 IP 주소를 볼 수 있습니다.
+- 처리방침에 따르면 앱 원격 측정은 선택 사항입니다. 앱 실행, 체험 상태, 구매 버튼 클릭, 라이선스 활성화, 예기치 않은 오류가 대상이며 임의의 ID로 PostHog에 전송되고 앱 메뉴에서 끌 수 있습니다. 웹사이트는 Google Analytics와 PostHog를 사용하고, 가입 시 유입 경로 정보가 저장됩니다. 결제는 Paddle이 판매 대행자로서 처리합니다. 처리방침은 운영자가 일본에 기반을 두고 있으며 위탁 업체가 미국을 포함한 다른 나라에서도 데이터를 처리한다고 밝힙니다.
+- **제작사에 따르면 오픈소스 패키지는 GPL-3.0으로 라이선스 비용이 없고, 독립 실행형 앱은 제작사 라이선스 계약에 따른 일회성 구매입니다.**
+- 오픈소스 패키지: 제작사에 따르면 라이선스 비용이 없으며 pip으로 설치합니다. 제작사는 어노테이션 도구와 AI 모델이 앱과 같다고 설명합니다.
+- 체험과 환불: 신용카드 없이 3일간 체험(데이터셋 툴킷 제외). 가격 페이지는 결제 후 14일 이내에 제작사 지원팀에 이메일로 요청하면 전액 환불된다고 설명하며, 라이선스 계약은 환불하면 해당 구매의 라이선스가 종료된다고 밝힙니다.
+- 가격은 제작사 가격 페이지에 표시된 미국 달러 기준이며 2026년 12월 23일에 읽은 내용이고, 부가가치세가 붙을 수 있으며 결제 처리업체로 Paddle이 명시되어 있습니다. 가격 페이지에 따르면 라이선스 하나는 실명 사용자 1인이 본인의 모든 컴퓨터에서 쓸 수 있고, 본인 조직 안의 어노테이션과 데이터셋 작업에 한해 상업적 사용을 허용합니다. 라이선스 계약의 날짜는 2026년 12월 22일입니다. 라이선스 계약은 앱의 재판매, 재배포, 리버스 엔지니어링을 금지합니다. 계약은 GPL-3.0이 소스 코드와 PyPI 패키지에 적용되고
+- 오픈소스 패키지와 터미널로 충분한 Python 사용자.
+- 확인하지 못함: 홈페이지의 수치(유료 라이선스 920건 이상, 리뷰 146건 평점 4.9)는 제작사 자체 주장이며, 홈페이지에 따르면 리뷰는 Gumroad에 있습니다. PromptQuorum은 이를 확인하지 않았습니다.
+- 확인하지 못함: 독립 실행형 앱이 얼마나 오래 업데이트를 받는지. README는 앱을 \"a one-time payment for lifetime access\"라고 부르지만, 가격 페이지는 Pro를 1년 업데이트 포함으로, 별도의 Lifetime 플랜을 따로 나열합니다.
+- **Labelme는 1인용 데스크톱 어노테이션 도구입니다. PromptQuorum은 아래 대안들과 직접 비교해 보지 않았습니다.** 대안의 정보는 각 GitHub 설명에서 가져왔으며 2026년 12월 23일에 읽은 내용입니다.
+- 독자적인 어노테이션 플랫폼을 제공하는 V7이 2022년에 공개한 가이드는 Labelme의 한계로 손쉬운 협업이 없고, YOLO 같은 형식으로 내보낼 수 없으며, 데이터셋 관리가 없다는 점을 꼽습니다. 제작사 사이트는 이제 YOLO 내보내기를 Pro 툴킷에 나열하며, PromptQuorum은 이 가운데 어느 것도 테스트하지 않았습니다.
+- 작동이 멈추는 것은 없습니다. 업데이트 기간 중 나온 모든 릴리스를 계속 사용할 수 있고, 앱은 라이선스 키를 오프라인으로 확인합니다. 가격 페이지에 따르면 대시보드에서 25% 할인된 가격으로 1년을 연장하거나 Pro Lifetime으로 전환할 수 있습니다.
+- Labelme는 어떻게 시작하며 어노테이션 파일은 어디에 저장됩니까?
+- pip 패키지의 경우 README는 labelme를 실행하면 창이 열리고, labelme 뒤에 폴더 이름을 붙이면 그 폴더의 모든 이미지가 열린다고 안내합니다. 어노테이션 파일 위치를 고르는 --output과 이미지를 JSON에 포함하는 --with-image-data 옵션도 나열합니다. 제작사 사이트에 따르면 JSON 파일은 이미지 옆에 저장됩니다. 독립 실행형 앱은 터미널이 필요하지 않습니다.
+- Labelme JSON을 COCO나 Pascal VOC로 변환할 수 있습니까?
+- README는 VOC와 COCO 형식 데이터셋 내보내기를 나열하며, examples/instance_segmentation 폴더에 labelme2coco.py와 labelme2voc.py 스크립트가 있습니다(2026년 12월 23일에 읽음). V7의 2022년 가이드도 같은 두 스크립트를 언급합니다. 제작사 사이트에 따르면 독립 실행형 앱의 Pro 툴킷은 YOLO, YOLO-OBB, Pascal VOC로 내보냅니다.
+- 어떤 학습 도구가 Labelme JSON 파일을 읽습니까?
+- Ultralytics에 따르면 Ultralytics Platform은 각 JSON 파일의 imagePath가 zip 안의 이미지를 가리키는 한 압축 폴더에서 Labelme JSON 파일을 직접 읽습니다. Roboflow 가이드는 Labelme 어노테이션을 업로드해 COCO나 Pascal VOC로 내보내는 방법을 설명합니다. PromptQuorum은 어느 쪽도 시도하지 않았습니다.
+- 2016년 첫 버전이 나온 오랜 이력이 있고, 저장소에는 2026년 12월 23일 커밋이 있습니다. 라이선스 비용이 없는 오픈소스 경로, 제작사 설명에 따른 오프라인 AI 초안, 일반 JSON 출력도 제공합니다. 유료 앱은 Python 설정을 없애 줍니다.
+- [Labelme 웹사이트](https://labelme.io) — 앱, AI 모델, 에이전트, 오프라인 사용에 대한 제작사의 설명, 2026년 12월 23일에 읽은 자료.
+- [가격 페이지](https://labelme.io/pricing) — 플랜, 가격, 체험, 환불, 라이선스 조건, 2026년 12월 23일에 읽은 자료.
+- [다운로드 페이지](https://labelme.io/download) — 운영체제별 다운로드, 버전 7.11.1, Windows 안내, 2026년 12월 23일에 읽은 자료.
+- [설치 가이드](https://www.labelme.io/docs/install-labelme-app) — 설치 단계, 로그인, 체험, 라이선스 키, 2026년 12월 23일에 읽은 자료.
+- [변경 내역](https://labelme.io/changelog) — Pro의 AI 에이전트 기능, 도형 도구, 7.10.0과 7.11.0 항목, 2026년 12월 23일에 읽은 자료.
+- [개인정보 처리방침](https://labelme.io/privacy-policy) — 데이터 흐름, 원격 측정, 에이전트, 일본에 기반을 둔 운영자, 2026년 12월 3일 갱신, 2026년 12월 23일에 읽은 자료.
+- [라이선스 계약](https://labelme.io/eula) — 라이선스 범위, 제한, 모델 라이선스, 준거법, 2026년 12월 22일자, 2026년 12월 23일에 읽은 자료.
+- [소개 페이지](https://labelme.io/about) — 제작자 배경과 오픈소스 역사, 2026년 12월 23일에 읽은 자료.
+- [Labelme GitHub 저장소](https://github.com/wkentaro/labelme) — 프로젝트 설명, GPL-3.0 라이선스, 최근 커밋, README, 예제 스크립트, 2026년 12월 23일에 읽은 자료.
+- [릴리스 v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 최신 릴리스 버전과 날짜, 2026년 12월 23일에 읽은 자료.
+- [PyPI 패키지 페이지](https://pypi.org/project/labelme/) — 최신 버전과 Python 요구 사항, 2026년 12월 23일에 읽은 자료.
+- [CVAT 저장소](https://github.com/cvat-ai/cvat), [Label Studio 저장소](https://github.com/HumanSignal/label-studio), [X-AnyLabeling 저장소](https://github.com/CVHub520/X-AnyLabeling) — 대안의 라이선스와 설명, 2026년 12월 23일에 읽은 자료.
+- [V7의 Labelme 가이드](https://v7labs.com/blog/labelme-guide) — Labelme의 한계를 나열한 2022년 영문 가이드, 2026년 12월 23일에 읽은 자료.
+- [Roboflow의 Labelme 가이드](https://blog.roboflow.com/labelme/) — Labelme 설치와 JSON의 COCO·Pascal VOC 변환을 설명하는 영문 가이드, 2026년 12월 23일에 읽은 자료.
+- [Ultralytics Platform: Labelme 어노테이션 가져오기](https://docs.ultralytics.com/ko/platform/integrations/labelme) — Platform이 Labelme JSON을 직접 읽는다고 설명, 2026년 12월 23일에 읽은 자료.
+
+## 2026-12-23 (vs origin/main)
+- Labelme Review: Image Annotation Tool, Offline AI, MCP
+- Labelme is a desktop tool for drawing and editing annotations on images, such as polygons, rectangles and points, to prepare training data for computer-vision models. It comes in two forms: an open-source Python package without a license fee and a paid standalone app. The maker says AI models draft 
+- Labelme review: image annotation tool for Windows, macOS, Linux. Install by pip or app, JSON output, offline AI and MCP per the maker. Not tested.
+- Labelme annotates images on your own computer, with offline SAM AI drafts and an MCP link for AI agents, per the maker. Open-source package plus a paid app.
+- **Labelme is an image annotation tool for macOS, Windows and Linux that saves annotations as JSON files.** According to its maker, offline AI models can draft the shapes. The source code is GPL-3.0; a paid app adds AI-agent access, per the maker. PromptQuorum has not tested it.
+- Two forms: an open-source package (GPL-3.0) without a license fee, per the maker, and a paid standalone app under the maker\'s license agreement.
+- Seven shape tools, flags and notes, per the maker; output is plain JSON files.
+- What PromptQuorum Could Not Verify
+- Version 7.11.1 is the latest release (25 November 2026), and GitHub showed a commit on 23 December 2026, so no stale-project warning applies.
+- Downloading the standalone app needs a sign-in with a labelme.io account, and the app runs as a 3-day trial until you enter a license key.
+- The open-source package carries no license fee, per the maker, but needs a Python setup; the standalone app is a one-time purchase.
+- PromptQuorum has not tested the app, and the sources state no RAM or GPU minimums, although the 7.11.0 changelog says AI now runs on the GPU.
+- Version 7.11.1 was released on 25 November 2026 and is the latest GitHub release; PyPI lists the same version. Version 7 of the pip package needs Python 3.12 or newer and uses PySide6 (Qt6); a v6.3.x line receives critical fixes only, per the README.
+- The download page lists a .dmg for Apple Silicon and Intel Macs, a Microsoft Store listing, an .msi installer and a portable EXE for Windows x64, and an AppImage for Linux x64; the installation guide labels the portable EXE beta. The guide marks downloads as sign-in required. Windows may show a "Win
+- The installation guide says Labelme supports operating system versions that are not end-of-life. AI model weights download on first use, and no download sizes are given. For air-gapped setups, the maker\'s homepage says to download the models on a connected computer first or to request an offline pa
+- Not stated as a minimum; 7.11.0 changelog: AI runs on GPU
+- AI tools added in 7.10.0 (13 November 2026), per the changelog: AI-Find All, which finds similar objects from one example box; an AI-Segment preview of the next click; and Convert To, which turns AI masks into editable polygons.
+- An interface in 21 languages, including Japanese, Korean and German, per the README.
+- The policy, dated 3 December 2026, says the app checks the license key offline and does not check for updates. It does go online to download the AI models you choose. The files come from a Cloudflare-hosted Labelme server or, as a fallback, from GitHub or Hugging Face, which see your IP address.
+- According to the policy, application telemetry is opt-in. It covers app opens, trial status, Buy clicks, license activation and unexpected errors, goes to PostHog under a random ID, and can be switched off from the app menu. The website uses Google Analytics and PostHog, and sign-up stores referral 
+- **According to the maker, the open-source package has no license fee under GPL-3.0, and the standalone app is a one-time purchase under the maker\'s license agreement.**
+- Open-source package: no license fee, per the maker; installed with pip. The maker says it has the same annotation tools and AI models as the app.
+- Trial and refund: 3 days with no credit card, excluding the dataset toolkit. The pricing page says to email the maker\'s support within 14 days of payment for a full refund, and the license agreement says a refund ends the license for that purchase.
+- Prices are in US dollars on the maker\'s pricing page, read on 23 December 2026, and VAT may apply; Paddle is named as the payment processor. The pricing page says one license covers one named person on all their own computers and allows commercial use for internal annotation and dataset work within
+- Python users who are happy with the open-source package and a terminal.
+- What PromptQuorum Could Not Verify
+- Unverified: the homepage figures of 920+ paid licenses and a 4.9 rating from 146 reviews are the maker\'s own statements; the homepage says the reviews are on Gumroad. PromptQuorum did not confirm them.
+- Unverified: how long the standalone app receives updates. The README calls the app \"a one-time payment for lifetime access\", while the pricing page lists Pro with one year of updates and a separate Lifetime plan.
+- **Labelme is a single-user desktop annotator. PromptQuorum has not compared it hands-on with the alternatives below.** Their details come from their GitHub descriptions, read on 23 December 2026.
+- A guide published in 2022 by V7, a vendor of its own annotation platform, lists limits of Labelme: no easy collaboration, no export to formats such as YOLO and no dataset management. The maker\'s site now lists YOLO export in the Pro toolkit, and PromptQuorum did not test any of these points.
+- Nothing stops working. You keep every release from your year of updates, and the app checks the license key offline. The pricing page says you can renew for another year at 25% off from your dashboard or switch to Pro Lifetime.
+- How do I start Labelme and where are the annotation files saved?
+- For the pip package, the README says to run labelme to open the window, or labelme followed by a folder name to open every image in that folder. It lists --output to choose where the annotation files go and --with-image-data to embed the image in the JSON. The maker\'s site says the JSON files are s
+- Can I convert Labelme JSON to COCO or Pascal VOC?
+- The README lists export of VOC-format and COCO-format datasets, and its instance_segmentation example folder holds the labelme2coco.py and labelme2voc.py scripts (read on 23 December 2026). A 2022 guide by V7 names the same two scripts. According to the maker\'s site, the Pro toolkit of the standalo
+- Which training tools read Labelme JSON files?
+- According to Ultralytics, its Platform can import a zip of Labelme JSON files without conversion, provided the imagePath field in each JSON names an image that sits in the same zip. Roboflow\'s guide describes uploading Labelme annotations and exporting them as COCO or Pascal VOC. PromptQuorum did n
+- It has a long track record, with a first version in 2016 and a repository commit on 23 December 2026. It also offers an open-source route without a license fee, offline AI drafting by the maker\'s account, and plain JSON output. The paid app removes the Python setup.
+- [Labelme website](https://labelme.io) — maker\'s description of the app, AI models, agents and offline use, read on 23 December 2026.
+- [Pricing page](https://labelme.io/pricing) — plans, prices, trial, refund and license terms, read on 23 December 2026.
+- [Download page](https://labelme.io/download) — per-OS downloads, version 7.11.1 and Windows notice, read on 23 December 2026.
+- [Installation guide](https://www.labelme.io/docs/install-labelme-app) — install steps, sign-in, trial and license key, read on 23 December 2026.
+- [Changelog](https://labelme.io/changelog) — Pro AI-agent feature, shape tools and the 7.10.0 and 7.11.0 entries, read on 23 December 2026.
+- [Privacy policy](https://labelme.io/privacy-policy) — data flow, telemetry, agents, operator based in Japan; dated 3 December 2026, read on 23 December 2026.
+- [License agreement](https://labelme.io/eula) — license scope, restrictions, model licenses and governing law; dated 22 December 2026, read on 23 December 2026.
+- [About page](https://labelme.io/about) — maker background and open-source history, read on 23 December 2026.
+- [Labelme GitHub repository](https://github.com/wkentaro/labelme) — project description, GPL-3.0 license, last commit, README and example scripts, read on 23 December 2026.
+- [Release v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — latest release version and date, read on 23 December 2026.
+- [PyPI package page](https://pypi.org/project/labelme/) — latest version and Python requirement, read on 23 December 2026.
+- [CVAT repository](https://github.com/cvat-ai/cvat), [Label Studio repository](https://github.com/HumanSignal/label-studio) and [X-AnyLabeling repository](https://github.com/CVHub520/X-AnyLabeling) — licenses and descriptions of the alternatives, read on 23 December 2026.
+- [V7 guide to Labelme](https://v7labs.com/blog/labelme-guide) — 2022 guide listing Labelme limits, read on 23 December 2026.
+- [Roboflow guide to Labelme](https://blog.roboflow.com/labelme/) — installing Labelme and converting its JSON to COCO or Pascal VOC, read on 23 December 2026.
+- [Ultralytics Platform: import Labelme annotations](https://docs.ultralytics.com/platform/integrations/labelme) — states that the Platform reads Labelme JSON directly, read on 23 December 2026.
+- Labelme-Rezension: Annotations-Tool, Offline-KI, MCP
+- Labelme ist ein Desktop-Werkzeug, mit dem Sie Annotationen auf Bildern zeichnen und bearbeiten, etwa Polygone, Rechtecke und Punkte, um Trainingsdaten für Computer-Vision-Modelle vorzubereiten. Es gibt zwei Varianten: ein Open-Source-Python-Paket ohne Lizenzgebühr und eine kostenpflichtige eigenstän
+- Labelme-Rezension: Bildannotation für Windows, macOS, Linux. Installation per pip oder App, JSON-Ausgabe, laut Hersteller Offline-KI und MCP. Ungetestet.
+- Labelme annotiert Bilder auf Ihrem Computer, laut Hersteller mit Offline-KI-Entwürfen (SAM) und MCP-Anbindung für KI-Agenten. Open-Source-Paket plus Bezahl-App.
+- **Labelme ist ein Werkzeug zur Bildannotation für macOS, Windows und Linux und speichert Annotationen als JSON-Dateien.** Laut Hersteller können Offline-KI-Modelle die Formen entwerfen. Der Quellcode steht unter GPL-3.0; eine kostenpflichtige App ergänzt laut Hersteller den KI-Agenten-Zugang. Prompt
+- Zwei Varianten: ein Open-Source-Paket (GPL-3.0) ohne Lizenzgebühr laut Hersteller und eine kostenpflichtige eigenständige App unter der Lizenzvereinbarung des Herstellers.
+- Sieben Formwerkzeuge, Markierungen und Notizen laut Hersteller; die Ausgabe sind einfache JSON-Dateien.
+- Was PromptQuorum nicht überprüfen konnte
+- Version 7.11.1 ist das neueste Release (25. November 2026), und GitHub zeigte am 23. Dezember 2026 einen Commit, daher gilt keine Warnung vor einem verwaisten Projekt.
+- Für den Download der eigenständigen App ist die Anmeldung mit einem labelme.io-Konto nötig, und die App läuft als 3-Tage-Test, bis Sie einen Lizenzschlüssel eingeben.
+- Das Open-Source-Paket hat laut Hersteller keine Lizenzgebühr, verlangt aber eine Python-Einrichtung; die eigenständige App ist ein Einmalkauf.
+- PromptQuorum hat die App nicht getestet, und die Quellen nennen keine Mindestanforderungen an RAM oder GPU, obwohl das Änderungsprotokoll zu 7.11.0 sagt, die KI laufe jetzt auf der GPU.
+- Version 7.11.1 erschien am 25. November 2026 und ist das neueste GitHub-Release; PyPI führt dieselbe Version. Version 7 des pip-Pakets benötigt Python 3.12 oder neuer und nutzt PySide6 (Qt6); laut README erhält ein Zweig v6.3.x nur kritische Korrekturen.
+- Die Download-Seite nennt eine .dmg für Macs mit Apple Silicon und Intel, einen Eintrag im Microsoft Store, ein .msi-Installationsprogramm und eine portable EXE für Windows x64 sowie ein AppImage für Linux x64; die Installationsanleitung kennzeichnet die portable EXE als Beta. Laut Installationsanlei
+- Laut Installationsanleitung unterstützt Labelme Betriebssystemversionen, deren Support nicht abgelaufen ist. KI-Modellgewichte werden bei der ersten Nutzung heruntergeladen, Downloadgrößen werden nicht angegeben. Für Umgebungen ohne Netzanbindung rät die Startseite des Herstellers, die Modelle zuers
+- Nicht als Minimum angegeben; 7.11.0: KI läuft auf GPU
+- KI-Werkzeuge aus Version 7.10.0 (13. November 2026) laut Änderungsprotokoll: „AI-Find All“ findet ähnliche Objekte anhand eines Beispielrahmens, „AI-Segment“ zeigt eine Vorschau des nächsten Klicks, und „Convert To“ wandelt KI-Masken in bearbeitbare Polygone um.
+- Eine Oberfläche in 21 Sprachen, laut README darunter Deutsch, Japanisch und Koreanisch.
+- Die Erklärung, zuletzt aktualisiert am 3. Dezember 2026, sagt, dass die App den Lizenzschlüssel offline prüft und nicht nach Updates sucht. Sie geht aber online, um die von Ihnen gewählten KI-Modelle herunterzuladen. Die Dateien stammen von einem bei Cloudflare gehosteten Labelme-Server oder, als Au
+- Laut Erklärung ist die Telemetrie der Anwendung freiwillig. Sie umfasst das Öffnen der App, den Teststatus, Klicks auf „Kaufen“, die Lizenzaktivierung und unerwartete Fehler, geht unter einer zufälligen ID an PostHog und lässt sich im App-Menü abschalten. Die Website nutzt Google Analytics und PostH
+- **Laut Hersteller hat das Open-Source-Paket unter GPL-3.0 keine Lizenzgebühr, und die eigenständige App ist ein Einmalkauf unter der Lizenzvereinbarung des Herstellers.**
+- Open-Source-Paket: laut Hersteller ohne Lizenzgebühr, Installation mit pip. Laut Hersteller bietet es dieselben Annotationswerkzeuge und KI-Modelle wie die App.
+- Test und Erstattung: 3 Tage ohne Kreditkarte, ohne das Datensatz-Toolkit. Laut Preisseite können Sie den Support des Herstellers innerhalb von 14 Tagen nach der Zahlung per E-Mail um eine volle Erstattung bitten, und laut Lizenzvereinbarung beendet eine Erstattung die Lizenz für diesen Kauf.
+- Die Preise stehen in US-Dollar auf der Preisseite des Herstellers, gelesen am 23. Dezember 2026, und es kann Mehrwertsteuer anfallen; als Zahlungsabwickler wird Paddle genannt. Laut Preisseite gilt eine Lizenz für eine namentlich genannte Person auf allen ihren eigenen Computern und erlaubt die komm
+- Python-Nutzer, denen das Open-Source-Paket und ein Terminal genügen.
+- Was PromptQuorum nicht überprüfen konnte
+- Ungeprüft: Die Zahlen auf der Startseite (mehr als 920 bezahlte Lizenzen, Bewertung 4,9 aus 146 Rezensionen) sind Angaben des Herstellers; laut Startseite stehen die Rezensionen bei Gumroad. PromptQuorum hat sie nicht bestätigt.
+- Ungeprüft: wie lange die eigenständige App Updates erhält. Die README nennt die App „a one-time payment for lifetime access“, während die Preisseite Pro mit einem Jahr Updates und einen separaten Lifetime-Tarif aufführt.
+- **Labelme ist ein Desktop-Annotationswerkzeug für eine Person. PromptQuorum hat es nicht praktisch mit den folgenden Alternativen verglichen.** Deren Angaben stammen aus ihren GitHub-Beschreibungen, gelesen am 23. Dezember 2026.
+- Eine Anleitung von V7 aus dem Jahr 2022, einem Anbieter einer eigenen Annotationsplattform, nennt als Grenzen von Labelme: keine einfache Zusammenarbeit, keinen Export in Formate wie YOLO und keine Datensatzverwaltung. Die Website des Herstellers führt YOLO-Export inzwischen im Pro-Toolkit auf, und 
+- Nichts hört auf zu funktionieren. Sie behalten jedes Release aus Ihrem Update-Jahr, und die App prüft den Lizenzschlüssel offline. Laut Preisseite können Sie über Ihr Dashboard ein weiteres Jahr mit 25 % Rabatt verlängern oder zu Pro Lifetime wechseln.
+- Wie starte ich Labelme, und wo werden die Annotationsdateien gespeichert?
+- Für das pip-Paket nennt die README den Befehl labelme, der das Fenster öffnet, oder labelme gefolgt von einem Ordnernamen, um alle Bilder darin zu öffnen. Sie führt --output auf, um den Speicherort der Annotationsdateien zu wählen, und --with-image-data, um das Bild in die JSON-Datei einzubetten. La
+- Kann ich Labelme-JSON in COCO oder Pascal VOC umwandeln?
+- Die README führt den Export von Datensätzen im VOC- und im COCO-Format auf, und ihr Beispielordner instance_segmentation enthält die Skripte labelme2coco.py und labelme2voc.py (gelesen am 23. Dezember 2026). Eine Anleitung von V7 aus dem Jahr 2022 nennt dieselben beiden Skripte. Laut der Website des
+- Welche Trainingswerkzeuge lesen Labelme-JSON-Dateien?
+- Laut Ultralytics kann die Ultralytics Platform ein ZIP mit Labelme-JSON-Dateien ohne Umwandlung importieren, sofern das Feld imagePath in jeder JSON-Datei ein Bild nennt, das im selben ZIP liegt. Die Anleitung von Roboflow beschreibt, wie man Labelme-Annotationen hochlädt und als COCO oder Pascal VO
+- Es hat eine lange Geschichte, mit einer ersten Version 2016 und einem Commit im Repository am 23. Dezember 2026. Dazu kommen ein Open-Source-Weg ohne Lizenzgebühr, nach Angaben des Herstellers KI-Entwürfe offline und einfache JSON-Ausgabe. Die Bezahl-App erspart die Python-Einrichtung.
+- [Labelme-Website](https://labelme.io) — Beschreibung des Herstellers zu App, KI-Modellen, Agenten und Offline-Nutzung, gelesen am 23. Dezember 2026.
+- [Preisseite](https://labelme.io/pricing) — Tarife, Preise, Test, Erstattung und Lizenzbedingungen, gelesen am 23. Dezember 2026.
+- [Download-Seite](https://labelme.io/download) — Downloads je System, Version 7.11.1 und Windows-Hinweis, gelesen am 23. Dezember 2026.
+- [Installationsanleitung](https://www.labelme.io/docs/install-labelme-app) — Installationsschritte, Anmeldung, Test und Lizenzschlüssel, gelesen am 23. Dezember 2026.
+- [Änderungsprotokoll](https://labelme.io/changelog) — Pro-Funktion für KI-Agenten, Formwerkzeuge und die Einträge zu 7.10.0 und 7.11.0, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://labelme.io/privacy-policy) — Datenfluss, Telemetrie, Agenten, Betreiber mit Sitz in Japan; zuletzt aktualisiert am 3. Dezember 2026, gelesen am 23. Dezember 2026.
+- [Lizenzvereinbarung](https://labelme.io/eula) — Lizenzumfang, Einschränkungen, Modelllizenzen und anwendbares Recht; datiert 22. Dezember 2026, gelesen am 23. Dezember 2026.
+- [Seite „Über uns“](https://labelme.io/about) — Hintergrund des Herstellers und Open-Source-Geschichte, gelesen am 23. Dezember 2026.
+- [Labelme-GitHub-Repository](https://github.com/wkentaro/labelme) — Projektbeschreibung, GPL-3.0-Lizenz, letzter Commit, README und Beispielskripte, gelesen am 23. Dezember 2026.
+- [Release v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — Version und Datum des neuesten Releases, gelesen am 23. Dezember 2026.
+- [PyPI-Paketseite](https://pypi.org/project/labelme/) — neueste Version und Python-Voraussetzung, gelesen am 23. Dezember 2026.
+- [CVAT-Repository](https://github.com/cvat-ai/cvat), [Label-Studio-Repository](https://github.com/HumanSignal/label-studio) und [X-AnyLabeling-Repository](https://github.com/CVHub520/X-AnyLabeling) — Lizenzen und Beschreibungen der Alternativen, gelesen am 23. Dezember 2026.
+- [V7-Anleitung zu Labelme](https://v7labs.com/blog/labelme-guide) — englische Anleitung von 2022 mit den Grenzen von Labelme, gelesen am 23. Dezember 2026.
+- [Roboflow-Anleitung zu Labelme](https://blog.roboflow.com/labelme/) — englische Anleitung zur Installation und zur Umwandlung des JSON in COCO oder Pascal VOC, gelesen am 23. Dezember 2026.
+- [Ultralytics Platform: Labelme-Annotationen importieren](https://docs.ultralytics.com/de/platform/integrations/labelme) — nennt, dass die Platform Labelme-JSON direkt einliest, gelesen am 23. Dezember 2026.
+- Reseña de Labelme: anotación de imágenes, IA offline, MCP
+- Labelme es una herramienta de escritorio para dibujar y editar anotaciones en imágenes, como polígonos, rectángulos y puntos, y así preparar datos de entrenamiento para modelos de visión por computador. Existe en dos formas: un paquete de Python de código abierto sin cuota de licencia y una app inde
+- Reseña de Labelme: anotación de imágenes en Windows, macOS y Linux. Instalación con pip o app, JSON, IA offline y MCP según el fabricante. Sin probar.
+- Labelme anota imágenes en tu propio equipo, con borradores de IA sin conexión (SAM) y conexión MCP para agentes, según el fabricante. Paquete abierto más app de pago.
+- **Labelme es una herramienta de anotación de imágenes para macOS, Windows y Linux que guarda anotaciones como JSON.** Según su fabricante, modelos de IA sin conexión proponen las formas y una app de pago añade acceso para agentes de IA. Código fuente GPL-3.0. PromptQuorum no la probó.
+- Dos formas: un paquete de código abierto (GPL-3.0) sin cuota de licencia, según el fabricante, y una app independiente de pago con el acuerdo de licencia del fabricante.
+- Siete herramientas de formas, marcas y notas, según el fabricante; la salida son archivos JSON sencillos.
+- Lo que PromptQuorum no pudo verificar
+- La versión 7.11.1 es la más reciente (25 de noviembre de 2026) y GitHub mostraba un commit el 23 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.
+- Para descargar la app independiente hay que iniciar sesión con una cuenta de labelme.io, y la app funciona como prueba de 3 días hasta que introduces una clave de licencia.
+- El paquete de código abierto no tiene cuota de licencia, según el fabricante, pero requiere configurar Python; la app independiente es una compra única.
+- PromptQuorum no ha probado la app y las fuentes no indican requisitos mínimos de RAM ni de GPU, aunque el registro de cambios de la 7.11.0 dice que la IA ahora se ejecuta en la GPU.
+- La versión 7.11.1 se publicó el 25 de noviembre de 2026 y es la última versión de GitHub; PyPI indica la misma versión. La versión 7 del paquete pip requiere Python 3.12 o posterior y usa PySide6 (Qt6); según el README, la rama v6.3.x solo recibe correcciones críticas.
+- La página de descarga ofrece un .dmg para Mac con Apple Silicon e Intel, una ficha de Microsoft Store, un instalador .msi y un EXE portátil para Windows x64, y un AppImage para Linux x64; la guía de instalación marca el EXE portátil como beta. La guía indica que las descargas requieren iniciar sesió
+- La guía de instalación dice que Labelme admite versiones de sistema operativo que no han llegado al final de su soporte. Los pesos de los modelos de IA se descargan la primera vez que se usan y no se dan tamaños de descarga. Para equipos aislados de la red, la página de inicio del fabricante dice qu
+- Sin mínimo indicado; 7.11.0: la IA usa la GPU
+- Herramientas de IA añadidas en la 7.10.0 (13 de noviembre de 2026), según el registro de cambios: AI-Find All, que busca objetos similares a partir de un recuadro de ejemplo; una vista previa de AI-Segment del siguiente clic; y Convert To, que convierte máscaras de IA en polígonos editables.
+- Una interfaz en 21 idiomas, entre ellos español, japonés y coreano, según el README.
+- La política, actualizada por última vez el 3 de diciembre de 2026, dice que la app comprueba la clave de licencia sin conexión y no busca actualizaciones. Sí se conecta para descargar los modelos de IA que elijas. Los archivos vienen de un servidor de Labelme alojado en Cloudflare o, como alternativ
+- Según la política, la telemetría de la aplicación es opcional. Abarca las aperturas de la app, el estado de la prueba, los clics en Comprar, la activación de la licencia y los errores inesperados, va a PostHog con un identificador aleatorio y puede desactivarse desde el menú de la app. El sitio web 
+- **Según el fabricante, el paquete de código abierto no tiene cuota de licencia con GPL-3.0, y la app independiente es una compra única con el acuerdo de licencia del fabricante.**
+- Paquete de código abierto: sin cuota de licencia, según el fabricante; se instala con pip. El fabricante dice que tiene las mismas herramientas de anotación y modelos de IA que la app.
+- Prueba y reembolso: 3 días sin tarjeta de crédito, sin el kit de herramientas de conjuntos de datos. La página de precios dice que se escriba al soporte del fabricante en los 14 días siguientes al pago para pedir un reembolso completo, y el acuerdo de licencia dice que un reembolso pone fin a la lic
+- Los precios están en dólares estadounidenses en la página de precios del fabricante, leída el 23 de diciembre de 2026, y puede aplicarse IVA; Paddle figura como procesador de pagos. Según la página de precios, una licencia cubre a una persona con nombre en todos sus propios equipos y permite el uso 
+- Usuarios de Python a quienes les basta el paquete de código abierto y una terminal.
+- Lo que PromptQuorum no pudo verificar
+- Sin verificar: las cifras de la página de inicio (más de 920 licencias de pago y una valoración de 4.9 con 146 reseñas) son afirmaciones del fabricante; según la página de inicio, las reseñas están en Gumroad. PromptQuorum no las confirmó.
+- Sin verificar: durante cuánto tiempo recibe actualizaciones la app independiente. El README la llama «a one-time payment for lifetime access», mientras que la página de precios lista Pro con un año de actualizaciones y un plan Lifetime aparte.
+- **Labelme es un anotador de escritorio para una sola persona. PromptQuorum no lo ha comparado en la práctica con las alternativas siguientes.** Sus datos proceden de sus descripciones en GitHub, leídas el 23 de diciembre de 2026.
+- Una guía publicada en 2022 por V7, un proveedor de su propia plataforma de anotación, enumera límites de Labelme: sin colaboración sencilla, sin exportación a formatos como YOLO y sin gestión de conjuntos de datos. El sitio del fabricante ahora lista la exportación a YOLO en el kit Pro, y PromptQuor
+- No deja de funcionar nada. Conservas todas las versiones de tu año de actualizaciones y la app comprueba la clave de licencia sin conexión. Según la página de precios, puedes renovar otro año con un 25 % de descuento desde tu panel o cambiar a Pro Lifetime.
+- ¿Cómo inicio Labelme y dónde se guardan los archivos de anotación?
+- Para el paquete pip, el README dice que se ejecute labelme para abrir la ventana, o labelme seguido del nombre de una carpeta para abrir todas las imágenes de esa carpeta. Lista --output para elegir dónde van los archivos de anotación y --with-image-data para incrustar la imagen en el JSON. El sitio
+- ¿Puedo convertir el JSON de Labelme a COCO o Pascal VOC?
+- El README lista la exportación de conjuntos de datos en formato VOC y COCO, y su carpeta de ejemplo instance_segmentation contiene los scripts labelme2coco.py y labelme2voc.py (leído el 23 de diciembre de 2026). Una guía de V7 de 2022 nombra los mismos dos scripts. Según el sitio del fabricante, el 
+- ¿Qué herramientas de entrenamiento leen archivos JSON de Labelme?
+- Ultralytics dice que su Platform lee archivos JSON de Labelme directamente desde una carpeta comprimida, siempre que el imagePath de cada JSON apunte a una imagen dentro del zip. La guía de Roboflow describe cómo subir anotaciones de Labelme y exportarlas como COCO o Pascal VOC. PromptQuorum no prob
+- Tiene una larga trayectoria, con una primera versión en 2016 y un commit en el repositorio el 23 de diciembre de 2026. Ofrece además una vía de código abierto sin cuota de licencia, borradores de IA sin conexión según el fabricante y salida en JSON sencillo. La app de pago elimina la configuración d
+- [Sitio web de Labelme](https://labelme.io) — descripción del fabricante de la app, los modelos de IA, los agentes y el uso sin conexión, leído el 23 de diciembre de 2026.
+- [Página de precios](https://labelme.io/pricing) — planes, precios, prueba, reembolso y condiciones de licencia, leída el 23 de diciembre de 2026.
+- [Página de descarga](https://labelme.io/download) — descargas por sistema, versión 7.11.1 y aviso de Windows, leída el 23 de diciembre de 2026.
+- [Guía de instalación](https://www.labelme.io/docs/install-labelme-app) — pasos de instalación, inicio de sesión, prueba y clave de licencia, leída el 23 de diciembre de 2026.
+- [Registro de cambios](https://labelme.io/changelog) — función Pro para agentes de IA, herramientas de formas y las entradas de la 7.10.0 y la 7.11.0, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://labelme.io/privacy-policy) — flujo de datos, telemetría, agentes y responsable con sede en Japón; actualizada por última vez el 3 de diciembre de 2026, leída el 23 de diciembre de 2026.
+- [Acuerdo de licencia](https://labelme.io/eula) — alcance de la licencia, restricciones, licencias de modelos y ley aplicable; fechado el 22 de diciembre de 2026, leído el 23 de diciembre de 2026.
+- [Página Acerca de](https://labelme.io/about) — trayectoria del fabricante e historia de código abierto, leída el 23 de diciembre de 2026.
+- [Repositorio de Labelme en GitHub](https://github.com/wkentaro/labelme) — descripción del proyecto, licencia GPL-3.0, último commit, README y scripts de ejemplo, leído el 23 de diciembre de 2026.
+- [Versión v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — versión y fecha de la última publicación, leída el 23 de diciembre de 2026.
+- [Página del paquete en PyPI](https://pypi.org/project/labelme/) — última versión y requisito de Python, leída el 23 de diciembre de 2026.
+- [Repositorio de CVAT](https://github.com/cvat-ai/cvat), [repositorio de Label Studio](https://github.com/HumanSignal/label-studio) y [repositorio de X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — licencias y descripciones de las alternativas, leídos el 23 de diciembre de 2026.
+- [Guía de V7 sobre Labelme](https://v7labs.com/blog/labelme-guide) — guía en inglés de 2022 con los límites de Labelme, leída el 23 de diciembre de 2026.
+- [Guía de Roboflow sobre Labelme](https://blog.roboflow.com/labelme/) — guía en inglés para instalar Labelme y convertir su JSON a COCO o Pascal VOC, leída el 23 de diciembre de 2026.
+- [Ultralytics Platform: importar anotaciones de Labelme](https://docs.ultralytics.com/es/platform/integrations/labelme) — indica que la Platform lee el JSON de Labelme directamente, leída el 23 de diciembre de 2026.
+- Avis sur Labelme : annotation d\'images avec modèles d\'IA hors ligne et accès pour agents IA
+- Avis sur Labelme : annotation d\'images, IA hors ligne, MCP
+- Labelme est un outil de bureau pour dessiner et modifier des annotations sur des images, comme des polygones, des rectangles et des points, afin de préparer des données d\'entraînement pour des modèles de vision par ordinateur. Il existe sous deux formes : un paquet Python open source sans frais de 
+- Avis sur Labelme : annotation d\'images pour Windows, macOS, Linux. Installation par pip ou appli, JSON, IA hors ligne et MCP selon l\'éditeur. Non testé.
+- Labelme annote les images sur votre ordinateur, avec des brouillons d\'IA hors ligne (SAM) et un lien MCP pour agents IA, selon l\'éditeur. Paquet open source et appli payante.
+- **Labelme est un outil d\'annotation d\'images pour macOS, Windows et Linux qui enregistre les annotations en JSON.** Selon son éditeur, des modèles d\'IA hors ligne proposent les formes et une appli payante ajoute l\'accès aux agents IA. Code source sous GPL-3.0. PromptQuorum ne l\'a pas testé.
+- Deux formes : un paquet open source (GPL-3.0) sans frais de licence, selon l\'éditeur, et une application autonome payante sous le contrat de licence de l\'éditeur.
+- Sept outils de formes, des indicateurs et des notes, selon l\'éditeur ; la sortie est composée de fichiers JSON simples.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- La version 7.11.1 est la dernière publiée (25 novembre 2026), et GitHub affichait un commit le 23 décembre 2026 : aucun avertissement de projet à l\'abandon ne s\'applique.
+- Le téléchargement de l\'application autonome exige de se connecter avec un compte labelme.io, et l\'application fonctionne en essai de 3 jours jusqu\'à la saisie d\'une clé de licence.
+- Le paquet open source n\'a pas de frais de licence, selon l\'éditeur, mais demande une installation de Python ; l\'application autonome est un achat unique.
+- PromptQuorum n\'a pas testé l\'application, et les sources n\'indiquent aucun minimum de RAM ou de GPU, bien que le journal des modifications de la 7.11.0 dise que l\'IA s\'exécute désormais sur le GPU.
+- La version 7.11.1 est sortie le 25 novembre 2026 et c\'est la dernière version GitHub ; PyPI indique la même version. La version 7 du paquet pip exige Python 3.12 ou plus récent et utilise PySide6 (Qt6) ; d\'après le README, une branche v6.3.x ne reçoit que des correctifs critiques.
+- La page de téléchargement propose un .dmg pour les Mac Apple Silicon et Intel, une fiche Microsoft Store, un installateur .msi et un EXE portable pour Windows x64, et un AppImage pour Linux x64 ; le guide d\'installation qualifie l\'EXE portable de bêta. Le guide indique que les téléchargements exig
+- Le guide d\'installation précise que Labelme prend en charge les versions de système d\'exploitation dont le support n\'est pas terminé. Les poids des modèles d\'IA se téléchargent à la première utilisation, sans taille de téléchargement indiquée. Pour les environnements isolés du réseau, la page d\
+- Minimum non indiqué ; 7.11.0 : l\'IA utilise le GPU
+- Outils d\'IA ajoutés en 7.10.0 (13 novembre 2026), selon le journal des modifications : AI-Find All, qui trouve des objets similaires à partir d\'un cadre d\'exemple ; un aperçu AI-Segment du clic suivant ; et Convert To, qui transforme des masques d\'IA en polygones modifiables.
+- Une interface en 21 langues, dont le français, le japonais et le coréen, selon le README.
+- La politique, mise à jour le 3 décembre 2026, indique que l\'application vérifie la clé de licence hors ligne et ne recherche pas de mises à jour. Elle se connecte en revanche pour télécharger les modèles d\'IA que vous choisissez. Les fichiers viennent d\'un serveur Labelme hébergé chez Cloudflare 
+- Selon la politique, la télémétrie de l\'application est facultative. Elle couvre les ouvertures de l\'application, l\'état de l\'essai, les clics sur Acheter, l\'activation de la licence et les erreurs inattendues, part vers PostHog sous un identifiant aléatoire et peut être désactivée depuis le men
+- **Selon l\'éditeur, le paquet open source n\'a pas de frais de licence sous GPL-3.0, et l\'application autonome est un achat unique sous le contrat de licence de l\'éditeur.**
+- Paquet open source : sans frais de licence, selon l\'éditeur ; installé avec pip. L\'éditeur affirme qu\'il offre les mêmes outils d\'annotation et modèles d\'IA que l\'application.
+- Essai et remboursement : 3 jours sans carte bancaire, hors boîte à outils de jeux de données. La page des tarifs dit d\'écrire à l\'assistance de l\'éditeur dans les 14 jours suivant le paiement pour un remboursement intégral, et le contrat de licence précise qu\'un remboursement met fin à la licenc
+- Les prix sont en dollars américains sur la page de tarifs de l\'éditeur, lue le 23 décembre 2026, et la TVA peut s\'appliquer ; Paddle est cité comme prestataire de paiement. Selon la page des tarifs, une licence couvre une personne nommée sur tous ses propres ordinateurs et autorise l\'usage commer
+- Les utilisateurs de Python que le paquet open source et un terminal ne dérangent pas.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Non vérifié : les chiffres de la page d\'accueil (plus de 920 licences payantes et une note de 4,9 sur 146 avis) sont des déclarations de l\'éditeur ; selon la page d\'accueil, les avis se trouvent sur Gumroad. PromptQuorum ne les a pas confirmés.
+- Non vérifié : la durée pendant laquelle l\'application autonome reçoit des mises à jour. Le README parle de « a one-time payment for lifetime access », alors que la page des tarifs présente Pro avec un an de mises à jour et une offre Lifetime distincte.
+- **Labelme est un outil d\'annotation de bureau pour une seule personne. PromptQuorum ne l\'a pas comparé en pratique aux alternatives ci-dessous.** Leurs informations proviennent de leurs descriptions GitHub, lues le 23 décembre 2026.
+- Un guide publié en 2022 par V7, un éditeur de sa propre plateforme d\'annotation, énumère des limites de Labelme : pas de collaboration simple, pas d\'export vers des formats comme YOLO et pas de gestion de jeux de données. Le site de l\'éditeur cite désormais l\'export YOLO dans la boîte à outils P
+- Rien ne cesse de fonctionner. Vous gardez chaque version de votre année de mises à jour, et l\'application vérifie la clé de licence hors ligne. Selon la page des tarifs, vous pouvez renouveler pour une année de plus avec 25 % de réduction depuis votre tableau de bord ou passer à Pro Lifetime.
+- Comment lancer Labelme et où sont enregistrés les fichiers d\'annotation ?
+- Pour le paquet pip, le README indique d\'exécuter labelme pour ouvrir la fenêtre, ou labelme suivi d\'un nom de dossier pour ouvrir toutes les images de ce dossier. Il liste --output pour choisir l\'emplacement des fichiers d\'annotation et --with-image-data pour intégrer l\'image dans le JSON. Selo
+- Puis-je convertir le JSON de Labelme en COCO ou en Pascal VOC ?
+- Le README liste l\'export de jeux de données aux formats VOC et COCO, et son dossier d\'exemple instance_segmentation contient les scripts labelme2coco.py et labelme2voc.py (lu le 23 décembre 2026). Un guide de V7 de 2022 cite les deux mêmes scripts. Selon le site de l\'éditeur, la boîte à outils Pr
+- Quels outils d\'entraînement lisent les fichiers JSON de Labelme ?
+- Ultralytics indique que sa Platform lit directement les fichiers JSON de Labelme depuis un dossier compressé, à condition que l\'imagePath de chaque JSON pointe vers une image du zip. Le guide de Roboflow décrit comment téléverser des annotations Labelme et les exporter en COCO ou en Pascal VOC. Pro
+- Il a une longue histoire, avec une première version en 2016 et un commit dans le dépôt le 23 décembre 2026. Il offre aussi une voie open source sans frais de licence, des brouillons d\'IA hors ligne selon l\'éditeur et une sortie JSON simple. L\'application payante supprime l\'installation de Python
+- Les compromis sont réels. C\'est une personne sur un poste de bureau, sans fonctions de collaboration décrites. Les besoins matériels et la vitesse ne sont pas vérifiés, le téléchargement exige une connexion, et les fonctions d\'agents peuvent transmettre des données d\'image à un fournisseur cloud.
+- [Site de Labelme](https://labelme.io) — description par l\'éditeur de l\'application, des modèles d\'IA, des agents et de l\'usage hors ligne, lu le 23 décembre 2026.
+- [Page des tarifs](https://labelme.io/pricing) — offres, prix, essai, remboursement et conditions de licence, lu le 23 décembre 2026.
+- [Page de téléchargement](https://labelme.io/download) — téléchargements par système, version 7.11.1 et avis Windows, lu le 23 décembre 2026.
+- [Guide d\'installation](https://www.labelme.io/docs/install-labelme-app) — étapes d\'installation, connexion, essai et clé de licence, lu le 23 décembre 2026.
+- [Journal des modifications](https://labelme.io/changelog) — fonction Pro pour agents IA, outils de formes et entrées 7.10.0 et 7.11.0, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://labelme.io/privacy-policy) — flux de données, télémétrie, agents et exploitant établi au Japon ; mise à jour le 3 décembre 2026, lu le 23 décembre 2026.
+- [Contrat de licence](https://labelme.io/eula) — étendue de la licence, restrictions, licences des modèles et droit applicable ; daté du 22 décembre 2026, lu le 23 décembre 2026.
+- [Page À propos](https://labelme.io/about) — parcours de l\'éditeur et histoire open source, lu le 23 décembre 2026.
+- [Dépôt GitHub de Labelme](https://github.com/wkentaro/labelme) — description du projet, licence GPL-3.0, dernier commit, README et scripts d\'exemple, lu le 23 décembre 2026.
+- [Version v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — version et date de la dernière publication, lu le 23 décembre 2026.
+- [Page du paquet PyPI](https://pypi.org/project/labelme/) — dernière version et version de Python requise, lu le 23 décembre 2026.
+- [Dépôt de CVAT](https://github.com/cvat-ai/cvat), [dépôt de Label Studio](https://github.com/HumanSignal/label-studio) et [dépôt de X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — licences et descriptions des alternatives, lu le 23 décembre 2026.
+- [Guide de V7 sur Labelme](https://v7labs.com/blog/labelme-guide) — guide en anglais de 2022 énumérant les limites de Labelme, lu le 23 décembre 2026.
+- [Guide de Roboflow sur Labelme](https://blog.roboflow.com/labelme/) — guide en anglais pour installer Labelme et convertir son JSON en COCO ou Pascal VOC, lu le 23 décembre 2026.
+- [Ultralytics Platform : importer des annotations Labelme](https://docs.ultralytics.com/fr/platform/integrations/labelme) — indique que la Platform lit directement le JSON de Labelme, lu le 23 décembre 2026.
+- Labelmeは、画像にポリゴン、矩形、点などのアノテーションを描いて編集し、コンピュータビジョンモデル向けの学習データを用意するデスクトップツールです。ライセンス料のないオープンソースPythonパッケージと、有料のスタンドアロンアプリの2種類があります。開発元によると、AIモデルがオフラインでお使いのコンピュータ上で図形の下書きを作ります。このレビューは、開発元のサイトとポリシー、GitHubリポジトリとそのリリースをもとに、2026年12月23日に読み取った内容です。PromptQuorumはこのアプリを実際には試していません。
+- Labelmeとは何かを解説するレビュー。画像アノテーションツールのインストール方法（pipまたはアプリ）、JSON出力、料金、プライバシーを開発元の情報から整理します。
+- Labelmeは自分のコンピュータで画像にアノテーションを付けるツール。開発元によると、オフラインのSAMによる下書きとAIエージェント向けMCP連携を備え、オープンソース版と有料アプリがあります。
+- **Labelmeは、macOS、Windows、Linux向けの画像アノテーションツールで、アノテーションをJSONファイルとして保存します。** 開発元によると、オフラインのAIモデルが図形の下書きを作り、有料アプリがAIエージェント連携を加えます。ソースコードはGPL-3.0です。PromptQuorumは試していません。
+- 2種類：開発元によるとライセンス料のないオープンソースパッケージ（GPL-3.0）と、開発元のライセンス契約に基づく有料のスタンドアロンアプリ。
+- 開発元によると7種類の図形ツール、フラグ、メモ。出力は単純なJSONファイル。
+- バージョン7.11.1が最新リリース（2026年11月25日）で、GitHubには2026年12月23日にコミットが表示されていたため、放置プロジェクトの警告は該当しません。
+- スタンドアロンアプリのダウンロードにはlabelme.ioアカウントでのサインインが必要で、ライセンスキーを入力するまで3日間の試用として動作します。
+- オープンソースパッケージは開発元によるとライセンス料がかかりませんがPythonの環境構築が必要で、スタンドアロンアプリは買い切りです。
+- PromptQuorumはアプリを試しておらず、情報源にRAMやGPUの最低要件の記載はありませんが、7.11.0の変更履歴はAIがGPUで動くようになったと述べています。
+- バージョン7.11.1は2026年11月25日にリリースされ、GitHubの最新リリースで、PyPIも同じバージョンを掲載しています。pipパッケージのバージョン7にはPython 3.12以降が必要で、PySide6（Qt6）を使います。READMEによると、v6.3.xの系統には重大な修正だけが提供されます。
+- ダウンロードページには、Apple SiliconとIntel Mac向けの.dmg、Microsoft Storeのページ、Windows x64向けの.msiインストーラーとポータブルEXE、Linux x64向けのAppImageが並んでいます。インストールガイドはポータブルEXEをベータ版としています。ガイドは、ダウンロードにサインインが必要としています。Windowsでは「WindowsによってPCが保護されました」という警告が出ることがあり、開発元は発行元に「Kentaro Wada」が含まれることを確認し、Windowsセキュリティは無効にしないよう案内しています。GitHubリ
+- インストールガイドは、サポートが終了していないバージョンのOSに対応するとしています。AIモデルの重みは初回利用時にダウンロードされ、ダウンロードサイズは記載されていません。ネットワークから隔離された環境については、開発元のトップページが、接続できるコンピュータで先にモデルをダウンロードするか、サポートにオフラインパックを依頼するよう案内しています。7.11.0の変更履歴は、SAM 3のテキストプロンプトが8秒から1秒になり、AIがGPUで動くようになったと述べていますが、GPUの型番は挙げていません。
+- 最低要件は記載なし。7.11.0：AIはGPUで動作
+- 7.10.0（2026年11月13日）で追加されたAIツール（変更履歴による）：1つの例示枠から類似オブジェクトを探すAI-Find All、次のクリックのプレビューを出すAI-Segment、AIマスクを編集可能なポリゴンに変換するConvert To。
+- 21言語のインターフェース。READMEによると日本語、韓国語、ドイツ語を含み、LANG=ja_JP.UTF-8 labelme のように環境変数LANGを指定して日本語で起動できます。
+- 2026年12月3日に更新されたポリシーは、アプリがライセンスキーをオフラインで確認し、アップデートの確認は行わないとしています。一方、選択したAIモデルのダウンロードのためにはオンラインに接続します。ファイルはCloudflare上のLabelmeサーバーから、代替としてGitHubまたはHugging Faceから取得され、これらはお使いのIPアドレスを確認できます。
+- ポリシーによると、アプリのテレメトリーは任意です。アプリの起動、試用状態、購入ボタンのクリック、ライセンス認証、予期しないエラーが対象で、ランダムなIDでPostHogに送られ、アプリのメニューから止められます。サイトはGoogle AnalyticsとPostHogを使い、登録時には流入元の情報が保存されます。決済はPaddleが販売代行業者として処理します。ポリシーは、運営者が日本を拠点とし、委託先が米国を含む他の国でもデータを処理すると述べています。
+- **開発元によると、オープンソースパッケージはGPL-3.0でライセンス料がかからず、スタンドアロンアプリは開発元のライセンス契約に基づく買い切りです。**
+- オープンソースパッケージ：開発元によるとライセンス料なしで、pipからインストール。開発元によると、アノテーションツールとAIモデルはアプリと同じです。
+- 試用と返金：クレジットカード不要の3日間（データセットツールキットを除く）。価格ページは、支払いから14日以内に開発元のサポートへメールすれば全額返金と述べ、ライセンス契約は、返金するとその購入のライセンスが終了すると述べています。
+- 価格は開発元の価格ページに米ドルで記載されたもので、2026年12月23日に読み取った内容です。付加価値税がかかる場合があり、決済代行業者としてPaddleが挙げられています。価格ページによると、1つのライセンスは、記名された1人が自分のすべてのコンピュータで使え、自組織内のアノテーションとデータセット作業での商用利用を認めています。ライセンス契約の日付は2026年12月22日です。ライセンス契約は、アプリの再販、再配布、リバースエンジニアリングを禁じています。GPL-3.0はソースコードとPyPIパッケージに適用され、この契約には適用されないこと、AIモデルは別にライセンスされることが記され
+- オープンソースのパッケージとターミナルで十分なPythonユーザー。
+- 未確認：トップページの数字（920件超の有料ライセンス、146件のレビューで評価4.9）は開発元自身の発表で、トップページによるとレビューはGumroadにあります。PromptQuorumは裏付けを取っていません。
+- 未確認：スタンドアロンアプリがいつまでアップデートを受けられるか。READMEはアプリを「a one-time payment for lifetime access」としていますが、価格ページはProを1年分のアップデート付き、別にLifetimeプランがあるとしています。
+- **Labelmeは1人用のデスクトップ型アノテーションツールです。PromptQuorumは、以下の代替ツールと実際に比較してはいません。** その内容は各GitHubの説明文によるもので、2026年12月23日に読み取った内容です。
+- 2022年にV7（独自のアノテーションプラットフォームの提供元）が公開したガイドは、Labelmeの限界として、簡単な共同作業ができないこと、YOLOなどの形式にエクスポートできないこと、データセット管理がないことを挙げています。開発元のサイトは現在、YOLOエクスポートをProツールキットに挙げており、PromptQuorumはこれらの点をどれも試していません。
+- 使えなくなることはありません。アップデート期間中のリリースはすべて使い続けられ、アプリはライセンスキーをオフラインで確認します。価格ページによると、ダッシュボードから25％引きでもう1年分を更新するか、Pro Lifetimeに切り替えられます。
+- Labelmeはどう起動し、アノテーションファイルはどこに保存されますか？
+- pipパッケージの場合、READMEはlabelmeでウィンドウを開くか、labelmeにフォルダ名を続けてそのフォルダ内のすべての画像を開くよう案内しています。アノテーションファイルの保存先を選ぶ--outputと、画像をJSONに埋め込む--with-image-dataも挙げられています。開発元のサイトによると、JSONファイルは画像の隣に保存されます。スタンドアロンアプリにターミナルは不要です。
+- LabelmeのJSONをCOCOやPascal VOCに変換できますか？
+- READMEはVOC形式とCOCO形式のデータセットのエクスポートを挙げており、examples/instance_segmentationフォルダにlabelme2coco.pyとlabelme2voc.pyのスクリプトがあります（2026年12月23日に読み取った）。V7の2022年のガイドも同じ2つのスクリプトを挙げています。開発元のサイトによると、スタンドアロンアプリのProツールキットはYOLO、YOLO-OBB、Pascal VOCにエクスポートします。
+- LabelmeのJSONファイルを読み込める学習ツールはどれですか？
+- Ultralyticsによると、各JSONファイルのimagePathがzip内の画像を指していれば、Ultralytics PlatformはzipフォルダからLabelmeのJSONファイルを直接読み込みます。RoboflowのガイドはLabelmeのアノテーションをアップロードし、COCOやPascal VOCとしてエクスポートする方法を説明しています。PromptQuorumはどちらも試していません。
+- 2016年に最初のバージョンが出た長い実績があり、リポジトリには2026年12月23日のコミットがあります。ライセンス料のないオープンソースの入り口があり、開発元によればAIによる下書きはオフラインで動き、出力は単純なJSONです。有料アプリはPythonの環境構築を不要にします。
+- [Labelme公式サイト](https://labelme.io) — 開発元によるアプリ、AIモデル、エージェント、オフライン利用の説明。2026年12月23日に読み取った。
+- [価格ページ](https://labelme.io/pricing) — プラン、価格、試用、返金、ライセンス条件。2026年12月23日に読み取った。
+- [ダウンロードページ](https://labelme.io/download) — OS別のダウンロード、バージョン7.11.1、Windowsの注意書き。2026年12月23日に読み取った。
+- [インストールガイド](https://www.labelme.io/docs/install-labelme-app) — インストール手順、サインイン、試用、ライセンスキー。2026年12月23日に読み取った。
+- [変更履歴](https://labelme.io/changelog) — ProのAIエージェント機能、図形ツール、7.10.0と7.11.0の項目。2026年12月23日に読み取った。
+- [プライバシーポリシー](https://labelme.io/privacy-policy) — データの流れ、テレメトリー、エージェント、日本を拠点とする運営者。2026年12月3日更新、2026年12月23日に読み取った。
+- [ライセンス契約](https://labelme.io/eula) — ライセンスの範囲、制限、モデルのライセンス、準拠法。2026年12月22日付、2026年12月23日に読み取った。
+- [About ページ](https://labelme.io/about) — 開発者の経歴とオープンソースの歴史。2026年12月23日に読み取った。
+- [LabelmeのGitHubリポジトリ](https://github.com/wkentaro/labelme) — プロジェクトの説明、GPL-3.0ライセンス、最新コミット、README、サンプルスクリプト。2026年12月23日に読み取った。
+- [リリースv7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 最新リリースのバージョンと日付。2026年12月23日に読み取った。
+- [PyPIのパッケージページ](https://pypi.org/project/labelme/) — 最新バージョンとPythonの要件。2026年12月23日に読み取った。
+- [CVATのリポジトリ](https://github.com/cvat-ai/cvat)、[Label Studioのリポジトリ](https://github.com/HumanSignal/label-studio)、[X-AnyLabelingのリポジトリ](https://github.com/CVHub520/X-AnyLabeling) — 代替ツールのライセンスと説明。2026年12月23日に読み取った。
+- [V7のLabelmeガイド](https://v7labs.com/blog/labelme-guide) — Labelmeの限界を挙げた2022年の英語のガイド。2026年12月23日に読み取った。
+- [RoboflowのLabelmeガイド](https://blog.roboflow.com/labelme/) — Labelmeのインストールと、そのJSONのCOCOやPascal VOCへの変換を説明する英語のガイド。2026年12月23日に読み取った。
+- [Ultralytics Platform：Labelmeアノテーションのインポート](https://docs.ultralytics.com/ja/platform/integrations/labelme) — PlatformがLabelmeのJSONを直接読み込むと記載。2026年12月23日に読み取った。
+- O Labelme é uma ferramenta de desktop para desenhar e editar anotações em imagens, como polígonos, retângulos e pontos, a fim de preparar dados de treinamento para modelos de visão computacional. Ele existe em duas formas: um pacote Python de código aberto sem taxa de licença e um app independente p
+- Análise do Labelme: anotação de imagens no Windows, macOS e Linux. Instalação por pip ou app, JSON, IA offline e MCP segundo o fabricante. Sem teste.
+- O Labelme anota imagens no seu próprio computador, com rascunhos de IA offline (SAM) e conexão MCP para agentes, segundo o fabricante. Pacote aberto mais app pago.
+- **O Labelme é uma ferramenta de anotação de imagens para macOS, Windows e Linux que salva anotações em JSON.** Segundo o fabricante, modelos de IA offline rascunham as formas e um app pago acrescenta acesso a agentes de IA. Código-fonte sob GPL-3.0. A PromptQuorum não o testou.
+- Duas formas: um pacote de código aberto (GPL-3.0) sem taxa de licença, segundo o fabricante, e um app independente pago sob o contrato de licença do fabricante.
+- Sete ferramentas de formas, marcações e notas, segundo o fabricante; a saída são arquivos JSON simples.
+- O que a PromptQuorum não conseguiu verificar
+- A versão 7.11.1 é a mais recente (25 de novembro de 2026) e o GitHub mostrava um commit em 23 de dezembro de 2026, então o aviso de projeto abandonado não se aplica.
+- Baixar o app independente exige entrar com uma conta do labelme.io, e o app funciona como teste de 3 dias até você digitar uma chave de licença.
+- O pacote de código aberto não tem taxa de licença, segundo o fabricante, mas exige uma configuração de Python; o app independente é uma compra única.
+- A PromptQuorum não testou o app, e as fontes não indicam requisitos mínimos de RAM ou de GPU, embora o registro de alterações da 7.11.0 diga que a IA agora roda na GPU.
+- A versão 7.11.1 foi lançada em 25 de novembro de 2026 e é a versão mais recente do GitHub; o PyPI lista a mesma versão. A versão 7 do pacote pip exige Python 3.12 ou mais recente e usa PySide6 (Qt6); segundo o README, a linha v6.3.x recebe apenas correções críticas.
+- A página de download lista um .dmg para Macs com Apple Silicon e Intel, uma página na Microsoft Store, um instalador .msi e um EXE portátil para Windows x64 e um AppImage para Linux x64; o guia de instalação marca o EXE portátil como beta. O guia indica que os downloads exigem login. O Windows pode 
+- O guia de instalação diz que o Labelme oferece suporte a versões de sistema operacional que não chegaram ao fim do suporte. Os pesos dos modelos de IA são baixados no primeiro uso, sem tamanhos de download informados. Para ambientes isolados da rede, a página inicial do fabricante diz para baixar os
+- Mínimo não informado; 7.11.0: a IA usa a GPU
+- Ferramentas de IA adicionadas na 7.10.0 (13 de novembro de 2026), segundo o registro de alterações: AI-Find All, que encontra objetos semelhantes a partir de uma caixa de exemplo; uma prévia do AI-Segment para o próximo clique; e Convert To, que transforma máscaras de IA em polígonos editáveis.
+- Uma interface em 21 idiomas, incluindo português, japonês e coreano, segundo o README.
+- A política, atualizada pela última vez em 3 de dezembro de 2026, diz que o app verifica a chave de licença offline e não procura atualizações. Ele se conecta, porém, para baixar os modelos de IA que você escolher. Os arquivos vêm de um servidor do Labelme hospedado na Cloudflare ou, como alternativa
+- Segundo a política, a telemetria do aplicativo é opcional. Ela abrange aberturas do app, status do teste, cliques em Comprar, ativação da licença e erros inesperados, vai para o PostHog com um identificador aleatório e pode ser desligada no menu do app. O site usa Google Analytics e PostHog, e o cad
+- **Segundo o fabricante, o pacote de código aberto não tem taxa de licença sob a GPL-3.0, e o app independente é uma compra única sob o contrato de licença do fabricante.**
+- Pacote de código aberto: sem taxa de licença, segundo o fabricante; instalado com pip. O fabricante diz que ele tem as mesmas ferramentas de anotação e modelos de IA que o app.
+- Teste e reembolso: 3 dias sem cartão de crédito, sem o kit de ferramentas de conjuntos de dados. A página de preços diz para escrever ao suporte do fabricante em até 14 dias após o pagamento para pedir reembolso integral, e o contrato de licença diz que um reembolso encerra a licença dessa compra.
+- Os preços estão em dólares americanos na página de preços do fabricante, lida em 23 de dezembro de 2026, e pode incidir imposto; a Paddle é citada como processadora de pagamentos. Segundo a página de preços, uma licença cobre uma pessoa nomeada em todos os seus próprios computadores e permite uso co
+- Usuários de Python para quem o pacote de código aberto e um terminal bastam.
+- O que a PromptQuorum não conseguiu verificar
+- Não verificado: os números da página inicial (mais de 920 licenças pagas e nota 4,9 em 146 avaliações) são declarações do fabricante; segundo a página inicial, as avaliações estão no Gumroad. A PromptQuorum não as confirmou.
+- Não verificado: por quanto tempo o app independente recebe atualizações. O README chama o app de «a one-time payment for lifetime access», enquanto a página de preços lista o Pro com um ano de atualizações e um plano Lifetime separado.
+- **O Labelme é um anotador de desktop para uma pessoa. A PromptQuorum não o comparou na prática com as alternativas abaixo.** Os dados delas vêm das descrições no GitHub, lidas em 23 de dezembro de 2026.
+- Um guia publicado em 2022 pela V7, fornecedora de uma plataforma própria de anotação, lista limites do Labelme: sem colaboração simples, sem exportação para formatos como YOLO e sem gerenciamento de conjuntos de dados. O site do fabricante agora lista a exportação para YOLO no kit Pro, e a PromptQuo
+- Nada deixa de funcionar. Você mantém todas as versões do seu ano de atualizações, e o app verifica a chave de licença offline. Segundo a página de preços, você pode renovar por mais um ano com 25% de desconto pelo seu painel ou mudar para o Pro Lifetime.
+- Como inicio o Labelme e onde os arquivos de anotação são salvos?
+- Para o pacote pip, o README diz para executar labelme e abrir a janela, ou labelme seguido do nome de uma pasta para abrir todas as imagens dela. Ele lista --output para escolher onde ficam os arquivos de anotação e --with-image-data para embutir a imagem no JSON. Segundo o site do fabricante, os ar
+- Posso converter o JSON do Labelme para COCO ou Pascal VOC?
+- O README lista a exportação de conjuntos de dados nos formatos VOC e COCO, e a pasta de exemplo instance_segmentation traz os scripts labelme2coco.py e labelme2voc.py (lido em 23 de dezembro de 2026). Um guia da V7 de 2022 cita os mesmos dois scripts. Segundo o site do fabricante, o kit Pro do app i
+- Quais ferramentas de treinamento leem arquivos JSON do Labelme?
+- A Ultralytics diz que a sua Platform lê arquivos JSON do Labelme diretamente de uma pasta compactada, desde que o imagePath de cada JSON aponte para uma imagem dentro do zip. O guia da Roboflow descreve como enviar anotações do Labelme e exportá-las como COCO ou Pascal VOC. A PromptQuorum não testou
+- Ele tem uma longa trajetória, com uma primeira versão em 2016 e um commit no repositório em 23 de dezembro de 2026. Também oferece um caminho de código aberto sem taxa de licença, rascunhos de IA offline segundo o fabricante e saída em JSON simples. O app pago elimina a configuração do Python.
+- [Site do Labelme](https://labelme.io) — descrição do fabricante sobre o app, os modelos de IA, os agentes e o uso offline, lido em 23 de dezembro de 2026.
+- [Página de preços](https://labelme.io/pricing) — planos, preços, teste, reembolso e termos de licença, lida em 23 de dezembro de 2026.
+- [Página de download](https://labelme.io/download) — downloads por sistema, versão 7.11.1 e aviso do Windows, lida em 23 de dezembro de 2026.
+- [Guia de instalação](https://www.labelme.io/docs/install-labelme-app) — passos de instalação, login, teste e chave de licença, lido em 23 de dezembro de 2026.
+- [Registro de alterações](https://labelme.io/changelog) — recurso Pro de agentes de IA, ferramentas de formas e as entradas da 7.10.0 e da 7.11.0, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://labelme.io/privacy-policy) — fluxo de dados, telemetria, agentes e operador sediado no Japão; atualizada em 3 de dezembro de 2026, lida em 23 de dezembro de 2026.
+- [Contrato de licença](https://labelme.io/eula) — alcance da licença, restrições, licenças dos modelos e lei aplicável; datado de 22 de dezembro de 2026, lido em 23 de dezembro de 2026.
+- [Página Sobre](https://labelme.io/about) — histórico do fabricante e história do código aberto, lida em 23 de dezembro de 2026.
+- [Repositório do Labelme no GitHub](https://github.com/wkentaro/labelme) — descrição do projeto, licença GPL-3.0, último commit, README e scripts de exemplo, lido em 23 de dezembro de 2026.
+- [Versão v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — versão e data do lançamento mais recente, lida em 23 de dezembro de 2026.
+- [Página do pacote no PyPI](https://pypi.org/project/labelme/) — versão mais recente e requisito de Python, lida em 23 de dezembro de 2026.
+- [Repositório do CVAT](https://github.com/cvat-ai/cvat), [repositório do Label Studio](https://github.com/HumanSignal/label-studio) e [repositório do X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — licenças e descrições das alternativas, lidos em 23 de dezembro de 2026.
+- [Guia da V7 sobre o Labelme](https://v7labs.com/blog/labelme-guide) — guia em inglês de 2022 com os limites do Labelme, lido em 23 de dezembro de 2026.
+- [Guia da Roboflow sobre o Labelme](https://blog.roboflow.com/labelme/) — guia em inglês para instalar o Labelme e converter seu JSON para COCO ou Pascal VOC, lido em 23 de dezembro de 2026.
+- [Ultralytics Platform: importar anotações do Labelme](https://docs.ultralytics.com/pt/platform/integrations/labelme) — informa que a Platform lê o JSON do Labelme diretamente, lida em 23 de dezembro de 2026.
+- Labelme 点评：支持离线 AI 模型和 AI 智能体接入的图像标注工具
+- Labelme 点评：图像标注工具、离线 AI 与 MCP
+- Labelme 是一款桌面工具，用来在图像上绘制和编辑多边形、矩形、点等标注，为计算机视觉模型准备训练数据。它有两种形式：据开发者称无许可费的开源 Python 包，以及付费的独立应用。开发者称，AI 模型会在您的电脑上离线生成形状草稿。本点评依据开发者的网站和政策、GitHub 仓库及其版本发布，读取于 2026 年 12 月 23 日。PromptQuorum 没有实际测试过这款应用。
+- Labelme 点评：支持 Windows、macOS、Linux 的图像标注工具。介绍 pip 与应用安装方式、JSON 输出、开发者称的离线 AI 与 MCP 接入、价格和隐私政策，未实测。
+- Labelme 在您自己的电脑上标注图像，据开发者称提供离线 SAM 草稿和面向 AI 智能体的 MCP 接入，分开源包和付费应用两种形式。
+- **Labelme 是适用于 macOS、Windows 和 Linux 的图像标注工具，把标注保存为 JSON 文件。** 据开发者称，离线 AI 模型可生成形状草稿，付费应用则增加 AI 智能体接入。源代码为 GPL-3.0。PromptQuorum 没有测试过它。
+- 两种形式：据开发者称无许可费的开源包（GPL-3.0），以及遵循开发者许可协议的付费独立应用。
+- 据开发者称有七种形状工具、标记和备注；输出为普通 JSON 文件。
+- 最新版本为 7.11.1（2026 年 11 月 25 日发布），GitHub 上在 2026 年 12 月 23 日显示有提交，因此不触发停更警告。
+- 下载独立应用需要用 labelme.io 账号登录，应用在输入许可证密钥前以 3 天试用模式运行。
+- 据开发者称，开源包无许可费，但需要配置 Python 环境；独立应用是一次性购买。
+- PromptQuorum 没有测试过这款应用，来源也没有给出内存或 GPU 的最低要求，不过 7.11.0 更新日志称 AI 现在在 GPU 上运行。
+- 7.11.1 版于 2026 年 11 月 25 日发布，是 GitHub 上的最新版本，PyPI 列出的也是同一版本。pip 包的第 7 版需要 Python 3.12 或更高版本并使用 PySide6（Qt6）；据 README，v6.3.x 分支只接收关键修复。
+- 下载页列出了适用于 Apple Silicon 和 Intel Mac 的 .dmg、Microsoft Store 页面、Windows x64 的 .msi 安装程序和便携版 EXE，以及 Linux x64 的 AppImage；安装指南把便携版 EXE 标为测试版。指南标明下载需要登录。Windows 可能弹出“Windows 已保护你的电脑”警告；开发者提示先确认发布者包含“Kentaro Wada”，且不要关闭 Windows 安全中心。GitHub 仓库没有列出发布附件（2026 年 12 月 23 日读取），所以安装程序来自 labelme.io。README 还称部分 Lin
+- 安装指南说，Labelme 支持尚未终止支持的操作系统版本。AI 模型权重在首次使用时下载，没有给出下载大小。对于隔离网络的环境，开发者首页建议先在联网电脑上下载模型，或向支持团队索取离线包。7.11.0 更新日志称，SAM 3 文本提示由 8 秒缩短到 1 秒，AI 现在在您的 GPU 上运行，但没有给出 GPU 型号。
+- 未说明最低要求；7.11.0：AI 用 GPU 运行
+- 7.10.0（2026 年 11 月 13 日）新增的 AI 工具（据更新日志）：用一个示例框查找相似对象的 AI-Find All，预览下一次点击结果的 AI-Segment，以及把 AI 掩码转换为可编辑多边形的 Convert To。
+- 提供 21 种语言的界面，据 README 包括中文、日语和韩语。
+- 该政策最后更新于 2026 年 12 月 3 日，称应用离线校验许可证密钥，也不检查更新。不过它会联网下载您选择的 AI 模型。文件来自托管在 Cloudflare 上的 Labelme 服务器，备用来源是 GitHub 或 Hugging Face，它们能看到您的 IP 地址。
+- 据政策称，应用遥测是可选的。它涵盖应用打开、试用状态、购买按钮点击、许可证激活和意外错误，以随机 ID 发送给 PostHog，可在应用菜单中关闭。网站使用 Google Analytics 和 PostHog，注册时会保存来源信息。Paddle 作为登记商户处理付款。政策称运营者位于日本，其服务商在包括美国在内的其他国家处理数据。
+- **据开发者称，开源包以 GPL-3.0 提供且无许可费，独立应用则是遵循开发者许可协议的一次性购买。**
+- 开源包：据开发者称无许可费，用 pip 安装。开发者称它的标注工具和 AI 模型与应用相同。
+- 试用与退款：3 天试用，无需信用卡，不含数据集工具包。价格页称，付款后 14 天内发邮件给开发者的支持团队可申请全额退款；许可协议称，退款会终止该次购买的许可。
+- 价格为开发者价格页上的美元价格，读取于 2026 年 12 月 23 日，可能另加增值税；Paddle 被列为支付处理方。据价格页，一份许可证覆盖一位具名用户在其自己所有电脑上使用，并允许在自己的组织内用于内部标注和数据集工作的商业用途。许可协议的日期为 2026 年 12 月 22 日。许可协议禁止转售、再分发和逆向工程该应用。协议称 GPL-3.0 适用于源代码和 PyPI 包，不适用于协议本身，AI 模型另行授权；SAM 3 适用 Meta 的 SAM License，并有其自身的使用限制。适用日本法律，由东京法院管辖，消费者所在地法院的权利除外。
+- 未核实：首页上的数字（920 多份付费许可证、146 条评价平均 4.9 分）是开发者自己的说法；据首页，这些评价在 Gumroad 上。PromptQuorum 没有证实。
+- 未核实：独立应用能获得多长时间的更新。README 把该应用称为“a one-time payment for lifetime access”，而价格页把 Pro 列为含一年更新，另有单独的 Lifetime 方案。
+- **Labelme 是单人使用的桌面标注工具。PromptQuorum 没有把它与下列替代方案做过实际对比。** 它们的信息来自各自的 GitHub 简介，读取于 2026 年 12 月 23 日。
+- V7（自有标注平台的提供方）2022 年发布的指南列出了 Labelme 的局限：没有简便的协作、不能导出为 YOLO 等格式、没有数据集管理。开发者网站现在把 YOLO 导出列在 Pro 工具包中，PromptQuorum 没有测试其中任何一点。
+- 不会有任何功能失效。您保留更新期内的所有版本，应用离线校验许可证密钥。据价格页，您可以在控制台中以 75% 的价格续订一年，或改选 Pro Lifetime。
+- 对于 pip 包，README 说明运行 labelme 即可打开窗口，运行 labelme 加文件夹名则打开该文件夹中的所有图像。它列出了用于选择标注文件保存位置的 --output，以及把图像嵌入 JSON 的 --with-image-data。据开发者网站，JSON 文件保存在图像旁边。独立应用不需要终端。
+- 可以把 Labelme 的 JSON 转换成 COCO 或 Pascal VOC 吗？
+- README 列出了 VOC 和 COCO 格式数据集的导出，其 instance_segmentation 示例文件夹里有 labelme2coco.py 和 labelme2voc.py 脚本（读取于 2026 年 12 月 23 日）。V7 2022 年的指南提到了同样两个脚本。据开发者网站，独立应用的 Pro 工具包可导出为 YOLO、YOLO-OBB 和 Pascal VOC。
+- 哪些训练工具能读取 Labelme 的 JSON 文件？
+- 据 Ultralytics，只要每个 JSON 文件的 imagePath 指向 zip 内的图像，Ultralytics Platform 就能直接从压缩文件夹读取 Labelme 的 JSON 文件。Roboflow 的指南介绍了如何上传 Labelme 标注并导出为 COCO 或 Pascal VOC。PromptQuorum 两者都没有试过。
+- 它有很长的历史，第一个版本出现于 2016 年，仓库在 2026 年 12 月 23 日仍有提交。它还提供无许可费的开源途径、据开发者称可离线运行的 AI 草稿，以及普通 JSON 输出。付费应用省去了 Python 配置。
+- [Labelme 官网](https://labelme.io) — 开发者对应用、AI 模型、智能体和离线使用的说明，读取于 2026 年 12 月 23 日。
+- [价格页](https://labelme.io/pricing) — 方案、价格、试用、退款和许可条款，读取于 2026 年 12 月 23 日。
+- [下载页](https://labelme.io/download) — 各系统下载、7.11.1 版和 Windows 提示，读取于 2026 年 12 月 23 日。
+- [安装指南](https://www.labelme.io/docs/install-labelme-app) — 安装步骤、登录、试用和许可证密钥，读取于 2026 年 12 月 23 日。
+- [更新日志](https://labelme.io/changelog) — Pro 的 AI 智能体功能、形状工具以及 7.10.0 和 7.11.0 条目，读取于 2026 年 12 月 23 日。
+- [隐私政策](https://labelme.io/privacy-policy) — 数据流向、遥测、智能体、位于日本的运营者；最后更新于 2026 年 12 月 3 日，读取于 2026 年 12 月 23 日。
+- [许可协议](https://labelme.io/eula) — 许可范围、限制、模型许可和适用法律；日期为 2026 年 12 月 22 日，读取于 2026 年 12 月 23 日。
+- [关于页面](https://labelme.io/about) — 开发者背景和开源历史，读取于 2026 年 12 月 23 日。
+- [Labelme GitHub 仓库](https://github.com/wkentaro/labelme) — 项目简介、GPL-3.0 许可证、最新提交、README 和示例脚本，读取于 2026 年 12 月 23 日。
+- [v7.11.1 版本发布](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 最新版本号和日期，读取于 2026 年 12 月 23 日。
+- [PyPI 包页面](https://pypi.org/project/labelme/) — 最新版本和 Python 要求，读取于 2026 年 12 月 23 日。
+- [CVAT 仓库](https://github.com/cvat-ai/cvat)、[Label Studio 仓库](https://github.com/HumanSignal/label-studio)和 [X-AnyLabeling 仓库](https://github.com/CVHub520/X-AnyLabeling) — 替代方案的许可证和简介，读取于 2026 年 12 月 23 日。
+- [V7 的 Labelme 指南](https://v7labs.com/blog/labelme-guide) — 列出 Labelme 局限的 2022 年英文指南，读取于 2026 年 12 月 23 日。
+- [Roboflow 的 Labelme 指南](https://blog.roboflow.com/labelme/) — 介绍安装 Labelme 并把其 JSON 转换为 COCO 或 Pascal VOC 的英文指南，读取于 2026 年 12 月 23 日。
+- [Ultralytics Platform：导入 Labelme 标注](https://docs.ultralytics.com/zh/platform/integrations/labelme) — 说明 Platform 可直接读取 Labelme 的 JSON，读取于 2026 年 12 月 23 日。
+- مراجعة Labelme: تعليق الصور، ذكاء اصطناعي دون اتصال
+- Labelme أداة لسطح المكتب لرسم التعليقات التوضيحية على الصور وتحريرها، مثل المضلعات والمستطيلات والنقاط، لإعداد بيانات تدريب لنماذج الرؤية الحاسوبية. تأتي بشكلين: حزمة Python مفتوحة المصدر بلا رسوم ترخيص بحسب الجهة المطوّرة، وتطبيق مستقل مدفوع. تقول الجهة المطوّرة إن نماذج الذكاء الاصطناعي ترسم مسودا
+- مراجعة Labelme لأداة تعليق الصور: التثبيت عبر pip أو التطبيق، مخرجات JSON، ذكاء اصطناعي دون اتصال وMCP بحسب المطوّر، الأسعار والخصوصية. لم تُختبر.
+- Labelme يعلّق الصور على حاسوبك مع مسودات SAM دون اتصال وربط MCP لوكلاء الذكاء الاصطناعي بحسب الجهة المطوّرة. حزمة مفتوحة المصدر وتطبيق مدفوع.
+- **Labelme أداة لتعليق الصور على macOS وWindows وLinux تحفظ التعليقات كملفات JSON.** بحسب الجهة المطوّرة، تقترح نماذج ذكاء اصطناعي تعمل دون اتصال مسودات الأشكال، ويضيف تطبيق مدفوع وصول وكلاء الذكاء الاصطناعي. الشيفرة المصدرية بترخيص GPL-3.0. لم تختبره PromptQuorum.
+- شكلان: حزمة مفتوحة المصدر (GPL-3.0) بلا رسوم ترخيص بحسب الجهة المطوّرة، وتطبيق مستقل مدفوع بموجب اتفاقية ترخيص الجهة المطوّرة.
+- سبع أدوات للأشكال وعلامات وملاحظات بحسب الجهة المطوّرة؛ المخرجات ملفات JSON بسيطة.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- الإصدار 7.11.1 هو الأحدث (25 نوفمبر 2026)، وأظهر GitHub وجود commit في 23 ديسمبر 2026، فلا ينطبق تحذير المشروع المهجور.
+- تنزيل التطبيق المستقل يتطلب تسجيل الدخول بحساب labelme.io، ويعمل التطبيق كتجربة لمدة 3 أيام حتى تدخل مفتاح ترخيص.
+- الحزمة مفتوحة المصدر بلا رسوم ترخيص بحسب الجهة المطوّرة لكنها تحتاج إلى إعداد Python؛ والتطبيق المستقل عملية شراء لمرة واحدة.
+- لم تختبر PromptQuorum التطبيق، ولا تذكر المصادر حدًا أدنى لمتطلبات الذاكرة أو GPU، مع أن سجل تغييرات 7.11.0 يقول إن الذكاء الاصطناعي يعمل الآن على GPU.
+- صدر الإصدار 7.11.1 في 25 نوفمبر 2026 وهو أحدث إصدار على GitHub، وتعرض PyPI الإصدار نفسه. يتطلب الإصدار 7 من حزمة pip لغة Python 3.12 أو أحدث ويستخدم PySide6 (Qt6)؛ وبحسب README يتلقى فرع v6.3.x إصلاحات حرجة فقط.
+- تعرض صفحة التنزيل ملف .dmg لأجهزة Mac بمعالج Apple Silicon وIntel، وصفحة في Microsoft Store، ومثبّت .msi وملف EXE محمولًا لنظام Windows x64، وملف AppImage لنظام Linux x64؛ ويصف دليل التثبيت ملف EXE المحمول بأنه نسخة بيتا. يشير الدليل إلى أن التنزيلات تتطلب تسجيل الدخول. قد يعرض Windows تحذير «Window
+- يقول دليل التثبيت إن Labelme يدعم إصدارات أنظمة التشغيل التي لم ينتهِ دعمها. تُنزَّل أوزان نماذج الذكاء الاصطناعي عند أول استخدام دون ذكر أحجام التنزيل. وللبيئات المعزولة عن الشبكة تنصح الصفحة الرئيسية للجهة المطوّرة بتنزيل النماذج أولًا على حاسوب متصل أو طلب حزمة دون اتصال من الدعم. ويقول سجل تغيير
+- لا حد أدنى؛ 7.11.0: الذكاء الاصطناعي على GPU
+- أدوات ذكاء اصطناعي أُضيفت في 7.10.0 (13 نوفمبر 2026) بحسب سجل التغييرات: AI-Find All الذي يجد أجسامًا مشابهة انطلاقًا من مربع مثال واحد، ومعاينة AI-Segment للنقرة التالية، وConvert To الذي يحوّل أقنعة الذكاء الاصطناعي إلى مضلعات قابلة للتحرير.
+- واجهة بـ 21 لغة، منها العربية واليابانية والكورية بحسب README.
+- تقول السياسة، المحدّثة آخر مرة في 3 ديسمبر 2026، إن التطبيق يتحقق من مفتاح الترخيص دون اتصال ولا يبحث عن تحديثات. لكنه يتصل بالإنترنت لتنزيل نماذج الذكاء الاصطناعي التي تختارها. تأتي الملفات من خادم Labelme المستضاف لدى Cloudflare أو، كبديل، من GitHub أو Hugging Face اللذين يريان عنوان IP الخاص بك.
+- بحسب السياسة، قياسات الاستخدام في التطبيق اختيارية. تشمل فتح التطبيق وحالة التجربة والنقر على الشراء وتفعيل الترخيص والأخطاء غير المتوقعة، وتُرسل إلى PostHog بمعرّف عشوائي، ويمكن إيقافها من قائمة التطبيق. يستخدم الموقع Google Analytics وPostHog، ويحفظ التسجيل بيانات المصدر. تعالج Paddle المدفوعات بص
+- **بحسب الجهة المطوّرة، الحزمة مفتوحة المصدر بلا رسوم ترخيص بموجب GPL-3.0، والتطبيق المستقل عملية شراء لمرة واحدة بموجب اتفاقية ترخيص الجهة المطوّرة.**
+- الحزمة مفتوحة المصدر: بلا رسوم ترخيص بحسب الجهة المطوّرة، وتُثبَّت عبر pip. تقول الجهة المطوّرة إن فيها أدوات التعليق ونماذج الذكاء الاصطناعي نفسها الموجودة في التطبيق.
+- التجربة والاسترداد: 3 أيام دون بطاقة ائتمان وبدون حزمة أدوات مجموعات البيانات. تقول صفحة الأسعار أن تراسل دعم الجهة المطوّرة خلال 14 يومًا من الدفع لطلب استرداد كامل، وتقول اتفاقية الترخيص إن الاسترداد ينهي ترخيص تلك الصفقة.
+- الأسعار بالدولار الأمريكي في صفحة أسعار الجهة المطوّرة، قُرئت في 23 ديسمبر 2026، وقد تُضاف ضريبة القيمة المضافة؛ وتُذكر Paddle معالجًا للمدفوعات. بحسب صفحة الأسعار، يغطي الترخيص الواحد شخصًا مسمّى على جميع حواسيبه الخاصة ويسمح بالاستخدام التجاري في أعمال التعليق ومجموعات البيانات الداخلية داخل مؤسست
+- مستخدمو Python الذين تكفيهم الحزمة مفتوحة المصدر وطرفية.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- غير متحقَّق منه: أرقام الصفحة الرئيسية (أكثر من 920 ترخيصًا مدفوعًا وتقييم 4.9 من 146 مراجعة) هي أقوال الجهة المطوّرة؛ وبحسب الصفحة الرئيسية توجد المراجعات على Gumroad. لم تؤكدها PromptQuorum.
+- غير متحقَّق منه: مدة تلقي التطبيق المستقل للتحديثات. يصف README التطبيق بأنه «a one-time payment for lifetime access»، بينما تعرض صفحة الأسعار Pro بسنة من التحديثات وخطة Lifetime منفصلة.
+- **Labelme أداة تعليق لسطح المكتب لمستخدم واحد. لم تقارنه PromptQuorum عمليًا بالبدائل التالية.** مصدر تفاصيلها أوصافها على GitHub، وقد قُرئت في 23 ديسمبر 2026.
+- يعدّد دليل نشرته V7 عام 2022، وهي جهة تقدم منصة تعليق خاصة بها، حدودًا لـ Labelme: لا تعاون سهلًا، ولا تصديرًا إلى صيغ مثل YOLO، ولا إدارة لمجموعات البيانات. يذكر موقع الجهة المطوّرة الآن التصدير إلى YOLO ضمن حزمة Pro، ولم تختبر PromptQuorum أيًّا من هذه النقاط.
+- لا يتوقف شيء عن العمل. تحتفظ بكل إصدار صدر خلال سنة تحديثاتك، ويتحقق التطبيق من مفتاح الترخيص دون اتصال. بحسب صفحة الأسعار يمكنك التجديد لسنة أخرى بخصم 25% من لوحة التحكم أو التحويل إلى Pro Lifetime.
+- كيف أشغّل Labelme وأين تُحفظ ملفات التعليقات؟
+- بالنسبة إلى حزمة pip، يقول README أن تشغّل الأمر labelme لفتح النافذة، أو labelme متبوعًا باسم مجلد لفتح كل الصور فيه. ويذكر الخيار --output لاختيار مكان ملفات التعليقات والخيار --with-image-data لتضمين الصورة في ملف JSON. وبحسب موقع الجهة المطوّرة تُحفظ ملفات JSON بجانب الصور. التطبيق المستقل لا يح
+- هل يمكنني تحويل JSON من Labelme إلى COCO أو Pascal VOC؟
+- يذكر README تصدير مجموعات البيانات بصيغتي VOC وCOCO، ويضم مجلد المثال instance_segmentation السكربتين labelme2coco.py وlabelme2voc.py (قُرئ في 23 ديسمبر 2026). ويذكر دليل V7 لعام 2022 السكربتين نفسيهما. وبحسب موقع الجهة المطوّرة تصدّر حزمة Pro في التطبيق المستقل إلى YOLO وYOLO-OBB وPascal VOC.
+- ما أدوات التدريب التي تقرأ ملفات JSON من Labelme؟
+- تقول Ultralytics إن منصتها تقرأ ملفات JSON من Labelme مباشرة من مجلد مضغوط، بشرط أن يشير imagePath في كل ملف JSON إلى صورة داخل ملف zip. ويصف دليل Roboflow رفع تعليقات Labelme وتصديرها بصيغة COCO أو Pascal VOC. لم تجرّب PromptQuorum أيًّا منهما.
+- له سجل طويل، بنسخة أولى عام 2016 وcommit في المستودع في 23 ديسمبر 2026. ويقدّم أيضًا طريقًا مفتوح المصدر بلا رسوم ترخيص ومسودات ذكاء اصطناعي تعمل دون اتصال بحسب الجهة المطوّرة ومخرجات JSON بسيطة. ويُغني التطبيق المدفوع عن إعداد Python.
+- [موقع Labelme](https://labelme.io) — وصف الجهة المطوّرة للتطبيق ونماذج الذكاء الاصطناعي والوكلاء والاستخدام دون اتصال، قُرئ في 23 ديسمبر 2026.
+- [صفحة الأسعار](https://labelme.io/pricing) — الخطط والأسعار والتجربة والاسترداد وشروط الترخيص، قُرئ في 23 ديسمبر 2026.
+- [صفحة التنزيل](https://labelme.io/download) — التنزيلات لكل نظام والإصدار 7.11.1 وتنبيه Windows، قُرئ في 23 ديسمبر 2026.
+- [دليل التثبيت](https://www.labelme.io/docs/install-labelme-app) — خطوات التثبيت وتسجيل الدخول والتجربة ومفتاح الترخيص، قُرئ في 23 ديسمبر 2026.
+- [سجل التغييرات](https://labelme.io/changelog) — ميزة وكلاء الذكاء الاصطناعي في Pro وأدوات الأشكال وبنود 7.10.0 و7.11.0، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://labelme.io/privacy-policy) — تدفق البيانات وقياسات الاستخدام والوكلاء والمشغّل المقيم في اليابان؛ آخر تحديث 3 ديسمبر 2026، قُرئ في 23 ديسمبر 2026.
+- [اتفاقية الترخيص](https://labelme.io/eula) — نطاق الترخيص والقيود وتراخيص النماذج والقانون الحاكم؛ بتاريخ 22 ديسمبر 2026، قُرئ في 23 ديسمبر 2026.
+- [صفحة حول](https://labelme.io/about) — خلفية الجهة المطوّرة وتاريخ المصدر المفتوح، قُرئ في 23 ديسمبر 2026.
+- [مستودع Labelme على GitHub](https://github.com/wkentaro/labelme) — وصف المشروع وترخيص GPL-3.0 وآخر commit وREADME وسكربتات الأمثلة، قُرئ في 23 ديسمبر 2026.
+- [الإصدار v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — رقم أحدث إصدار وتاريخه، قُرئ في 23 ديسمبر 2026.
+- [صفحة الحزمة على PyPI](https://pypi.org/project/labelme/) — أحدث إصدار ومتطلب Python، قُرئ في 23 ديسمبر 2026.
+- [مستودع CVAT](https://github.com/cvat-ai/cvat) و[مستودع Label Studio](https://github.com/HumanSignal/label-studio) و[مستودع X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — تراخيص البدائل وأوصافها، قُرئ في 23 ديسمبر 2026.
+- [دليل V7 عن Labelme](https://v7labs.com/blog/labelme-guide) — دليل إنجليزي لعام 2022 يعدّد حدود Labelme، قُرئ في 23 ديسمبر 2026.
+- [دليل Roboflow عن Labelme](https://blog.roboflow.com/labelme/) — دليل إنجليزي لتثبيت Labelme وتحويل JSON إلى COCO أو Pascal VOC، قُرئ في 23 ديسمبر 2026.
+- [Ultralytics Platform: استيراد تعليقات Labelme](https://docs.ultralytics.com/ar/platform/integrations/labelme) — يذكر أن المنصة تقرأ JSON من Labelme مباشرة، قُرئ في 23 ديسمبر 2026.
+- Labelme 리뷰: 이미지 어노테이션, 설치, 오프라인 AI
+- Labelme는 이미지에 다각형, 사각형, 점 같은 어노테이션을 그리고 편집해 컴퓨터 비전 모델용 학습 데이터를 준비하는 데스크톱 도구입니다. 라이선스 비용이 없다고 제작사가 밝힌 오픈소스 Python 패키지와 유료 독립 실행형 앱, 두 가지 형태가 있습니다. 제작사는 AI 모델이 사용자의 컴퓨터에서 오프라인으로 도형 초안을 만든다고 설명합니다. 이 리뷰는 제작사의 웹사이트와 정책, GitHub 저장소와 릴리스를 바탕으로 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 이 앱을 직접 테스트하지 않았습니다.
+- Labelme 리뷰: 이미지 어노테이션 도구의 pip·앱 설치, JSON 출력, 제작사가 밝힌 오프라인 AI, 가격, 개인정보. 직접 테스트하지 않았습니다.
+- Labelme는 내 컴퓨터에서 이미지에 어노테이션을 붙이는 도구로, 제작사에 따르면 오프라인 SAM 초안과 AI 에이전트용 MCP 연동을 제공합니다. 오픈소스 패키지와 유료 앱이 있습니다.
+- **Labelme는 macOS, Windows, Linux용 이미지 어노테이션 도구로, 어노테이션을 JSON 파일로 저장합니다.** 제작사에 따르면 오프라인 AI 모델이 도형 초안을 만들고, 유료 앱이 AI 에이전트 연동을 더합니다. 소스 코드는 GPL-3.0입니다. PromptQuorum은 테스트하지 않았습니다.
+- 두 가지 형태: 제작사에 따르면 라이선스 비용이 없는 오픈소스 패키지(GPL-3.0)와 제작사 라이선스 계약에 따른 유료 독립 실행형 앱.
+- 제작사에 따르면 일곱 가지 도형 도구, 플래그, 메모를 제공하며 출력은 일반 JSON 파일입니다.
+- 버전 7.11.1이 최신 릴리스(2026년 11월 25일)이고 GitHub에 2026년 12월 23일 커밋이 표시되어, 방치된 프로젝트 경고는 해당되지 않습니다.
+- 독립 실행형 앱을 내려받으려면 labelme.io 계정으로 로그인해야 하며, 라이선스 키를 입력하기 전까지 3일 체험판으로 동작합니다.
+- 오픈소스 패키지는 제작사에 따르면 라이선스 비용이 없지만 Python 환경 설정이 필요하고, 독립 실행형 앱은 일회성 구매입니다.
+- PromptQuorum은 앱을 테스트하지 않았고, 출처에는 RAM이나 GPU 최소 요구 사항이 나와 있지 않지만 7.11.0 변경 내역은 AI가 이제 GPU에서 실행된다고 설명합니다.
+- 버전 7.11.1은 2026년 11월 25일에 공개되었으며 GitHub 최신 릴리스이고, PyPI에도 같은 버전이 올라와 있습니다. pip 패키지 버전 7은 Python 3.12 이상이 필요하고 PySide6(Qt6)를 사용하며, README에 따르면 v6.3.x 계열은 중대한 수정만 받습니다.
+- 다운로드 페이지에는 Apple Silicon 및 Intel Mac용 .dmg, Microsoft Store 등록 페이지, Windows x64용 .msi 설치 프로그램과 포터블 EXE, Linux x64용 AppImage가 나열되어 있습니다. 설치 가이드는 포터블 EXE를 베타로 표시합니다. 가이드는 다운로드에 로그인이 필요하다고 표시합니다. Windows에서 "Windows의 PC 보호" 경고가 나타날 수 있으며, 제작사는 게시자에 "Kentaro Wada"가 포함되어 있는지 확인하고 Windows 보안을 끄지 말라고 안내합니다.
+- 설치 가이드는 Labelme가 지원 종료되지 않은 운영체제 버전을 지원한다고 설명합니다. AI 모델 가중치는 처음 사용할 때 내려받으며 내려받는 크기는 나와 있지 않습니다. 망 분리 환경에 대해 제작사 홈페이지는 연결된 컴퓨터에서 모델을 먼저 내려받거나 지원팀에 오프라인 팩을 요청하라고 안내합니다. 7.11.0 변경 내역은 SAM 3 텍스트 프롬프트가 8초에서 1초로 줄었고 AI가 이제 사용자의 GPU에서 실행된다고 설명하지만 GPU 모델은 밝히지 않습니다.
+- 최소 사양 기재 없음, 7.11.0: AI는 GPU에서 실행
+- 7.10.0(2026년 11월 13일)에서 추가된 AI 도구(변경 내역 기준): 예시 상자 하나로 비슷한 객체를 찾는 AI-Find All, 다음 클릭의 미리보기를 보여 주는 AI-Segment, AI 마스크를 편집 가능한 다각형으로 바꾸는 Convert To.
+- 21개 언어 인터페이스로, README에 따르면 한국어, 일본어, 독일어가 포함됩니다. README의 예시는 LANG=ja_JP.UTF-8 labelme처럼 LANG 환경 변수로 언어를 지정합니다.
+- 2026년 12월 3일에 마지막으로 갱신된 처리방침은 앱이 라이선스 키를 오프라인으로 확인하고 업데이트를 확인하지 않는다고 밝힙니다. 다만 사용자가 선택한 AI 모델을 내려받기 위해서는 온라인으로 연결합니다. 파일은 Cloudflare에 호스팅된 Labelme 서버에서, 대체 경로로는 GitHub 또는 Hugging Face에서 오며, 이들은 사용자의 IP 주소를 볼 수 있습니다.
+- 처리방침에 따르면 앱 원격 측정은 선택 사항입니다. 앱 실행, 체험 상태, 구매 버튼 클릭, 라이선스 활성화, 예기치 않은 오류가 대상이며 임의의 ID로 PostHog에 전송되고 앱 메뉴에서 끌 수 있습니다. 웹사이트는 Google Analytics와 PostHog를 사용하고, 가입 시 유입 경로 정보가 저장됩니다. 결제는 Paddle이 판매 대행자로서 처리합니다. 처리방침은 운영자가 일본에 기반을 두고 있으며 위탁 업체가 미국을 포함한 다른 나라에서도 데이터를 처리한다고 밝힙니다.
+- **제작사에 따르면 오픈소스 패키지는 GPL-3.0으로 라이선스 비용이 없고, 독립 실행형 앱은 제작사 라이선스 계약에 따른 일회성 구매입니다.**
+- 오픈소스 패키지: 제작사에 따르면 라이선스 비용이 없으며 pip으로 설치합니다. 제작사는 어노테이션 도구와 AI 모델이 앱과 같다고 설명합니다.
+- 체험과 환불: 신용카드 없이 3일간 체험(데이터셋 툴킷 제외). 가격 페이지는 결제 후 14일 이내에 제작사 지원팀에 이메일로 요청하면 전액 환불된다고 설명하며, 라이선스 계약은 환불하면 해당 구매의 라이선스가 종료된다고 밝힙니다.
+- 가격은 제작사 가격 페이지에 표시된 미국 달러 기준이며 2026년 12월 23일에 읽은 내용이고, 부가가치세가 붙을 수 있으며 결제 처리업체로 Paddle이 명시되어 있습니다. 가격 페이지에 따르면 라이선스 하나는 실명 사용자 1인이 본인의 모든 컴퓨터에서 쓸 수 있고, 본인 조직 안의 어노테이션과 데이터셋 작업에 한해 상업적 사용을 허용합니다. 라이선스 계약의 날짜는 2026년 12월 22일입니다. 라이선스 계약은 앱의 재판매, 재배포, 리버스 엔지니어링을 금지합니다. 계약은 GPL-3.0이 소스 코드와 PyPI 패키지에 적용되고
+- 오픈소스 패키지와 터미널로 충분한 Python 사용자.
+- 확인하지 못함: 홈페이지의 수치(유료 라이선스 920건 이상, 리뷰 146건 평점 4.9)는 제작사 자체 주장이며, 홈페이지에 따르면 리뷰는 Gumroad에 있습니다. PromptQuorum은 이를 확인하지 않았습니다.
+- 확인하지 못함: 독립 실행형 앱이 얼마나 오래 업데이트를 받는지. README는 앱을 \"a one-time payment for lifetime access\"라고 부르지만, 가격 페이지는 Pro를 1년 업데이트 포함으로, 별도의 Lifetime 플랜을 따로 나열합니다.
+- **Labelme는 1인용 데스크톱 어노테이션 도구입니다. PromptQuorum은 아래 대안들과 직접 비교해 보지 않았습니다.** 대안의 정보는 각 GitHub 설명에서 가져왔으며 2026년 12월 23일에 읽은 내용입니다.
+- 독자적인 어노테이션 플랫폼을 제공하는 V7이 2022년에 공개한 가이드는 Labelme의 한계로 손쉬운 협업이 없고, YOLO 같은 형식으로 내보낼 수 없으며, 데이터셋 관리가 없다는 점을 꼽습니다. 제작사 사이트는 이제 YOLO 내보내기를 Pro 툴킷에 나열하며, PromptQuorum은 이 가운데 어느 것도 테스트하지 않았습니다.
+- 작동이 멈추는 것은 없습니다. 업데이트 기간 중 나온 모든 릴리스를 계속 사용할 수 있고, 앱은 라이선스 키를 오프라인으로 확인합니다. 가격 페이지에 따르면 대시보드에서 25% 할인된 가격으로 1년을 연장하거나 Pro Lifetime으로 전환할 수 있습니다.
+- Labelme는 어떻게 시작하며 어노테이션 파일은 어디에 저장됩니까?
+- pip 패키지의 경우 README는 labelme를 실행하면 창이 열리고, labelme 뒤에 폴더 이름을 붙이면 그 폴더의 모든 이미지가 열린다고 안내합니다. 어노테이션 파일 위치를 고르는 --output과 이미지를 JSON에 포함하는 --with-image-data 옵션도 나열합니다. 제작사 사이트에 따르면 JSON 파일은 이미지 옆에 저장됩니다. 독립 실행형 앱은 터미널이 필요하지 않습니다.
+- Labelme JSON을 COCO나 Pascal VOC로 변환할 수 있습니까?
+- README는 VOC와 COCO 형식 데이터셋 내보내기를 나열하며, examples/instance_segmentation 폴더에 labelme2coco.py와 labelme2voc.py 스크립트가 있습니다(2026년 12월 23일에 읽음). V7의 2022년 가이드도 같은 두 스크립트를 언급합니다. 제작사 사이트에 따르면 독립 실행형 앱의 Pro 툴킷은 YOLO, YOLO-OBB, Pascal VOC로 내보냅니다.
+- 어떤 학습 도구가 Labelme JSON 파일을 읽습니까?
+- Ultralytics에 따르면 Ultralytics Platform은 각 JSON 파일의 imagePath가 zip 안의 이미지를 가리키는 한 압축 폴더에서 Labelme JSON 파일을 직접 읽습니다. Roboflow 가이드는 Labelme 어노테이션을 업로드해 COCO나 Pascal VOC로 내보내는 방법을 설명합니다. PromptQuorum은 어느 쪽도 시도하지 않았습니다.
+- 2016년 첫 버전이 나온 오랜 이력이 있고, 저장소에는 2026년 12월 23일 커밋이 있습니다. 라이선스 비용이 없는 오픈소스 경로, 제작사 설명에 따른 오프라인 AI 초안, 일반 JSON 출력도 제공합니다. 유료 앱은 Python 설정을 없애 줍니다.
+- [Labelme 웹사이트](https://labelme.io) — 앱, AI 모델, 에이전트, 오프라인 사용에 대한 제작사의 설명, 2026년 12월 23일에 읽은 자료.
+- [가격 페이지](https://labelme.io/pricing) — 플랜, 가격, 체험, 환불, 라이선스 조건, 2026년 12월 23일에 읽은 자료.
+- [다운로드 페이지](https://labelme.io/download) — 운영체제별 다운로드, 버전 7.11.1, Windows 안내, 2026년 12월 23일에 읽은 자료.
+- [설치 가이드](https://www.labelme.io/docs/install-labelme-app) — 설치 단계, 로그인, 체험, 라이선스 키, 2026년 12월 23일에 읽은 자료.
+- [변경 내역](https://labelme.io/changelog) — Pro의 AI 에이전트 기능, 도형 도구, 7.10.0과 7.11.0 항목, 2026년 12월 23일에 읽은 자료.
+- [개인정보 처리방침](https://labelme.io/privacy-policy) — 데이터 흐름, 원격 측정, 에이전트, 일본에 기반을 둔 운영자, 2026년 12월 3일 갱신, 2026년 12월 23일에 읽은 자료.
+- [라이선스 계약](https://labelme.io/eula) — 라이선스 범위, 제한, 모델 라이선스, 준거법, 2026년 12월 22일자, 2026년 12월 23일에 읽은 자료.
+- [소개 페이지](https://labelme.io/about) — 제작자 배경과 오픈소스 역사, 2026년 12월 23일에 읽은 자료.
+- [Labelme GitHub 저장소](https://github.com/wkentaro/labelme) — 프로젝트 설명, GPL-3.0 라이선스, 최근 커밋, README, 예제 스크립트, 2026년 12월 23일에 읽은 자료.
+- [릴리스 v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 최신 릴리스 버전과 날짜, 2026년 12월 23일에 읽은 자료.
+- [PyPI 패키지 페이지](https://pypi.org/project/labelme/) — 최신 버전과 Python 요구 사항, 2026년 12월 23일에 읽은 자료.
+- [CVAT 저장소](https://github.com/cvat-ai/cvat), [Label Studio 저장소](https://github.com/HumanSignal/label-studio), [X-AnyLabeling 저장소](https://github.com/CVHub520/X-AnyLabeling) — 대안의 라이선스와 설명, 2026년 12월 23일에 읽은 자료.
+- [V7의 Labelme 가이드](https://v7labs.com/blog/labelme-guide) — Labelme의 한계를 나열한 2022년 영문 가이드, 2026년 12월 23일에 읽은 자료.
+- [Roboflow의 Labelme 가이드](https://blog.roboflow.com/labelme/) — Labelme 설치와 JSON의 COCO·Pascal VOC 변환을 설명하는 영문 가이드, 2026년 12월 23일에 읽은 자료.
+- [Ultralytics Platform: Labelme 어노테이션 가져오기](https://docs.ultralytics.com/ko/platform/integrations/labelme) — Platform이 Labelme JSON을 직접 읽는다고 설명, 2026년 12월 23일에 읽은 자료.
+
+## 2026-12-23 (vs origin/main)
+- Labelme Review: Image Annotation Tool, Offline AI, MCP
+- Labelme is a desktop tool for drawing and editing annotations on images, such as polygons, rectangles and points, to prepare training data for computer-vision models. It comes in two forms: an open-source Python package without a license fee and a paid standalone app. The maker says AI models draft 
+- Labelme review: image annotation tool for Windows, macOS, Linux. Install by pip or app, JSON output, offline AI and MCP per the maker. Not tested.
+- Labelme annotates images on your own computer, with offline SAM AI drafts and an MCP link for AI agents, per the maker. Open-source package plus a paid app.
+- **Labelme is an image annotation tool for macOS, Windows and Linux that saves annotations as JSON files.** According to its maker, offline AI models can draft the shapes. The source code is GPL-3.0; a paid app adds AI-agent access, per the maker. PromptQuorum has not tested it.
+- Two forms: an open-source package (GPL-3.0) without a license fee, per the maker, and a paid standalone app under the maker\'s license agreement.
+- Seven shape tools, flags and notes, per the maker; output is plain JSON files.
+- What PromptQuorum Could Not Verify
+- Version 7.11.1 is the latest release (25 November 2026), and GitHub showed a commit on 23 December 2026, so no stale-project warning applies.
+- Downloading the standalone app needs a sign-in with a labelme.io account, and the app runs as a 3-day trial until you enter a license key.
+- The open-source package carries no license fee, per the maker, but needs a Python setup; the standalone app is a one-time purchase.
+- PromptQuorum has not tested the app, and the sources state no RAM or GPU minimums, although the 7.11.0 changelog says AI now runs on the GPU.
+- Version 7.11.1 was released on 25 November 2026 and is the latest GitHub release; PyPI lists the same version. Version 7 of the pip package needs Python 3.12 or newer and uses PySide6 (Qt6); a v6.3.x line receives critical fixes only, per the README.
+- The download page lists a .dmg for Apple Silicon and Intel Macs, a Microsoft Store listing, an .msi installer and a portable EXE for Windows x64, and an AppImage for Linux x64; the installation guide labels the portable EXE beta. The guide marks downloads as sign-in required. Windows may show a "Win
+- The installation guide says Labelme supports operating system versions that are not end-of-life. AI model weights download on first use, and no download sizes are given. For air-gapped setups, the maker\'s homepage says to download the models on a connected computer first or to request an offline pa
+- Not stated as a minimum; 7.11.0 changelog: AI runs on GPU
+- AI tools added in 7.10.0 (13 November 2026), per the changelog: AI-Find All, which finds similar objects from one example box; an AI-Segment preview of the next click; and Convert To, which turns AI masks into editable polygons.
+- An interface in 21 languages, including Japanese, Korean and German, per the README.
+- The policy, dated 3 December 2026, says the app checks the license key offline and does not check for updates. It does go online to download the AI models you choose. The files come from a Cloudflare-hosted Labelme server or, as a fallback, from GitHub or Hugging Face, which see your IP address.
+- According to the policy, application telemetry is opt-in. It covers app opens, trial status, Buy clicks, license activation and unexpected errors, goes to PostHog under a random ID, and can be switched off from the app menu. The website uses Google Analytics and PostHog, and sign-up stores referral 
+- **According to the maker, the open-source package has no license fee under GPL-3.0, and the standalone app is a one-time purchase under the maker\'s license agreement.**
+- Open-source package: no license fee, per the maker; installed with pip. The maker says it has the same annotation tools and AI models as the app.
+- Trial and refund: 3 days with no credit card, excluding the dataset toolkit. The pricing page says to email the maker\'s support within 14 days of payment for a full refund, and the license agreement says a refund ends the license for that purchase.
+- Prices are in US dollars on the maker\'s pricing page, read on 23 December 2026, and VAT may apply; Paddle is named as the payment processor. The pricing page says one license covers one named person on all their own computers and allows commercial use for internal annotation and dataset work within
+- Python users who are happy with the open-source package and a terminal.
+- What PromptQuorum Could Not Verify
+- Unverified: the homepage figures of 920+ paid licenses and a 4.9 rating from 146 reviews are the maker\'s own statements; the homepage says the reviews are on Gumroad. PromptQuorum did not confirm them.
+- Unverified: how long the standalone app receives updates. The README calls the app \"a one-time payment for lifetime access\", while the pricing page lists Pro with one year of updates and a separate Lifetime plan.
+- **Labelme is a single-user desktop annotator. PromptQuorum has not compared it hands-on with the alternatives below.** Their details come from their GitHub descriptions, read on 23 December 2026.
+- A guide published in 2022 by V7, a vendor of its own annotation platform, lists limits of Labelme: no easy collaboration, no export to formats such as YOLO and no dataset management. The maker\'s site now lists YOLO export in the Pro toolkit, and PromptQuorum did not test any of these points.
+- Nothing stops working. You keep every release from your year of updates, and the app checks the license key offline. The pricing page says you can renew for another year at 25% off from your dashboard or switch to Pro Lifetime.
+- How do I install Labelme with pip, start it and find the JSON files?
+- For the pip package, the README says to run labelme to open the window, or labelme followed by a folder name to open every image in that folder. It lists --output to choose where the annotation files go and --with-image-data to embed the image in the JSON. The maker\'s site says the JSON files are s
+- Can I convert Labelme JSON to COCO or Pascal VOC?
+- The README lists export of VOC-format and COCO-format datasets, and its instance_segmentation example folder holds the labelme2coco.py and labelme2voc.py scripts (read on 23 December 2026). A 2022 guide by V7 names the same two scripts. According to the maker\'s site, the Pro toolkit of the standalo
+- Which training tools read Labelme JSON files?
+- According to Ultralytics, its Platform can import a zip of Labelme JSON files without conversion, provided the imagePath field in each JSON names an image that sits in the same zip. Roboflow\'s guide describes uploading Labelme annotations and exporting them as COCO or Pascal VOC. PromptQuorum did n
+- It has a long track record, with a first version in 2016 and a repository commit on 23 December 2026. It also offers an open-source route without a license fee, offline AI drafting by the maker\'s account, and plain JSON output. The paid app removes the Python setup.
+- [Labelme website](https://labelme.io) — maker\'s description of the app, AI models, agents and offline use, read on 23 December 2026.
+- [Pricing page](https://labelme.io/pricing) — plans, prices, trial, refund and license terms, read on 23 December 2026.
+- [Download page](https://labelme.io/download) — per-OS downloads, version 7.11.1 and Windows notice, read on 23 December 2026.
+- [Installation guide](https://www.labelme.io/docs/install-labelme-app) — install steps, sign-in, trial and license key, read on 23 December 2026.
+- [Changelog](https://labelme.io/changelog) — Pro AI-agent feature, shape tools and the 7.10.0 and 7.11.0 entries, read on 23 December 2026.
+- [Privacy policy](https://labelme.io/privacy-policy) — data flow, telemetry, agents, operator based in Japan; dated 3 December 2026, read on 23 December 2026.
+- [License agreement](https://labelme.io/eula) — license scope, restrictions, model licenses and governing law; dated 22 December 2026, read on 23 December 2026.
+- [About page](https://labelme.io/about) — maker background and open-source history, read on 23 December 2026.
+- [Labelme GitHub repository](https://github.com/wkentaro/labelme) — project description, GPL-3.0 license, last commit, README and example scripts, read on 23 December 2026.
+- [Release v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — latest release version and date, read on 23 December 2026.
+- [PyPI package page](https://pypi.org/project/labelme/) — latest version and Python requirement, read on 23 December 2026.
+- [CVAT repository](https://github.com/cvat-ai/cvat), [Label Studio repository](https://github.com/HumanSignal/label-studio) and [X-AnyLabeling repository](https://github.com/CVHub520/X-AnyLabeling) — licenses and descriptions of the alternatives, read on 23 December 2026.
+- [V7 guide to Labelme](https://v7labs.com/blog/labelme-guide) — 2022 guide listing Labelme limits, read on 23 December 2026.
+- [Roboflow guide to Labelme](https://blog.roboflow.com/labelme/) — installing Labelme and converting its JSON to COCO or Pascal VOC, read on 23 December 2026.
+- [Ultralytics Platform: import Labelme annotations](https://docs.ultralytics.com/platform/integrations/labelme) — states that the Platform reads Labelme JSON directly, read on 23 December 2026.
+- Labelme-Rezension: Annotations-Tool, Offline-KI, MCP
+- Labelme ist ein Desktop-Werkzeug, mit dem Sie Annotationen auf Bildern zeichnen und bearbeiten, etwa Polygone, Rechtecke und Punkte, um Trainingsdaten für Computer-Vision-Modelle vorzubereiten. Es gibt zwei Varianten: ein Open-Source-Python-Paket ohne Lizenzgebühr und eine kostenpflichtige eigenstän
+- Labelme-Rezension: Bildannotation für Windows, macOS, Linux. Installation per pip oder App, JSON-Ausgabe, laut Hersteller Offline-KI und MCP. Ungetestet.
+- Labelme annotiert Bilder auf Ihrem Computer, laut Hersteller mit Offline-KI-Entwürfen (SAM) und MCP-Anbindung für KI-Agenten. Open-Source-Paket plus Bezahl-App.
+- **Labelme ist ein Werkzeug zur Bildannotation für macOS, Windows und Linux und speichert Annotationen als JSON-Dateien.** Laut Hersteller können Offline-KI-Modelle die Formen entwerfen. Der Quellcode steht unter GPL-3.0; eine kostenpflichtige App ergänzt laut Hersteller den KI-Agenten-Zugang. Prompt
+- Zwei Varianten: ein Open-Source-Paket (GPL-3.0) ohne Lizenzgebühr laut Hersteller und eine kostenpflichtige eigenständige App unter der Lizenzvereinbarung des Herstellers.
+- Sieben Formwerkzeuge, Markierungen und Notizen laut Hersteller; die Ausgabe sind einfache JSON-Dateien.
+- Was PromptQuorum nicht überprüfen konnte
+- Version 7.11.1 ist das neueste Release (25. November 2026), und GitHub zeigte am 23. Dezember 2026 einen Commit, daher gilt keine Warnung vor einem verwaisten Projekt.
+- Für den Download der eigenständigen App ist die Anmeldung mit einem labelme.io-Konto nötig, und die App läuft als 3-Tage-Test, bis Sie einen Lizenzschlüssel eingeben.
+- Das Open-Source-Paket hat laut Hersteller keine Lizenzgebühr, verlangt aber eine Python-Einrichtung; die eigenständige App ist ein Einmalkauf.
+- PromptQuorum hat die App nicht getestet, und die Quellen nennen keine Mindestanforderungen an RAM oder GPU, obwohl das Änderungsprotokoll zu 7.11.0 sagt, die KI laufe jetzt auf der GPU.
+- Version 7.11.1 erschien am 25. November 2026 und ist das neueste GitHub-Release; PyPI führt dieselbe Version. Version 7 des pip-Pakets benötigt Python 3.12 oder neuer und nutzt PySide6 (Qt6); laut README erhält ein Zweig v6.3.x nur kritische Korrekturen.
+- Die Download-Seite nennt eine .dmg für Macs mit Apple Silicon und Intel, einen Eintrag im Microsoft Store, ein .msi-Installationsprogramm und eine portable EXE für Windows x64 sowie ein AppImage für Linux x64; die Installationsanleitung kennzeichnet die portable EXE als Beta. Laut Installationsanlei
+- Laut Installationsanleitung unterstützt Labelme Betriebssystemversionen, deren Support nicht abgelaufen ist. KI-Modellgewichte werden bei der ersten Nutzung heruntergeladen, Downloadgrößen werden nicht angegeben. Für Umgebungen ohne Netzanbindung rät die Startseite des Herstellers, die Modelle zuers
+- Nicht als Minimum angegeben; 7.11.0: KI läuft auf GPU
+- KI-Werkzeuge aus Version 7.10.0 (13. November 2026) laut Änderungsprotokoll: „AI-Find All“ findet ähnliche Objekte anhand eines Beispielrahmens, „AI-Segment“ zeigt eine Vorschau des nächsten Klicks, und „Convert To“ wandelt KI-Masken in bearbeitbare Polygone um.
+- Eine Oberfläche in 21 Sprachen, laut README darunter Deutsch, Japanisch und Koreanisch.
+- Die Erklärung, zuletzt aktualisiert am 3. Dezember 2026, sagt, dass die App den Lizenzschlüssel offline prüft und nicht nach Updates sucht. Sie geht aber online, um die von Ihnen gewählten KI-Modelle herunterzuladen. Die Dateien stammen von einem bei Cloudflare gehosteten Labelme-Server oder, als Au
+- Laut Erklärung ist die Telemetrie der Anwendung freiwillig. Sie umfasst das Öffnen der App, den Teststatus, Klicks auf „Kaufen“, die Lizenzaktivierung und unerwartete Fehler, geht unter einer zufälligen ID an PostHog und lässt sich im App-Menü abschalten. Die Website nutzt Google Analytics und PostH
+- **Laut Hersteller hat das Open-Source-Paket unter GPL-3.0 keine Lizenzgebühr, und die eigenständige App ist ein Einmalkauf unter der Lizenzvereinbarung des Herstellers.**
+- Open-Source-Paket: laut Hersteller ohne Lizenzgebühr, Installation mit pip. Laut Hersteller bietet es dieselben Annotationswerkzeuge und KI-Modelle wie die App.
+- Test und Erstattung: 3 Tage ohne Kreditkarte, ohne das Datensatz-Toolkit. Laut Preisseite können Sie den Support des Herstellers innerhalb von 14 Tagen nach der Zahlung per E-Mail um eine volle Erstattung bitten, und laut Lizenzvereinbarung beendet eine Erstattung die Lizenz für diesen Kauf.
+- Die Preise stehen in US-Dollar auf der Preisseite des Herstellers, gelesen am 23. Dezember 2026, und es kann Mehrwertsteuer anfallen; als Zahlungsabwickler wird Paddle genannt. Laut Preisseite gilt eine Lizenz für eine namentlich genannte Person auf allen ihren eigenen Computern und erlaubt die komm
+- Python-Nutzer, denen das Open-Source-Paket und ein Terminal genügen.
+- Was PromptQuorum nicht überprüfen konnte
+- Ungeprüft: Die Zahlen auf der Startseite (mehr als 920 bezahlte Lizenzen, Bewertung 4,9 aus 146 Rezensionen) sind Angaben des Herstellers; laut Startseite stehen die Rezensionen bei Gumroad. PromptQuorum hat sie nicht bestätigt.
+- Ungeprüft: wie lange die eigenständige App Updates erhält. Die README nennt die App „a one-time payment for lifetime access“, während die Preisseite Pro mit einem Jahr Updates und einen separaten Lifetime-Tarif aufführt.
+- **Labelme ist ein Desktop-Annotationswerkzeug für eine Person. PromptQuorum hat es nicht praktisch mit den folgenden Alternativen verglichen.** Deren Angaben stammen aus ihren GitHub-Beschreibungen, gelesen am 23. Dezember 2026.
+- Eine Anleitung von V7 aus dem Jahr 2022, einem Anbieter einer eigenen Annotationsplattform, nennt als Grenzen von Labelme: keine einfache Zusammenarbeit, keinen Export in Formate wie YOLO und keine Datensatzverwaltung. Die Website des Herstellers führt YOLO-Export inzwischen im Pro-Toolkit auf, und 
+- Nichts hört auf zu funktionieren. Sie behalten jedes Release aus Ihrem Update-Jahr, und die App prüft den Lizenzschlüssel offline. Laut Preisseite können Sie über Ihr Dashboard ein weiteres Jahr mit 25 % Rabatt verlängern oder zu Pro Lifetime wechseln.
+- Wie starte ich Labelme, und wo werden die Annotationsdateien gespeichert?
+- Für das pip-Paket nennt die README den Befehl labelme, der das Fenster öffnet, oder labelme gefolgt von einem Ordnernamen, um alle Bilder darin zu öffnen. Sie führt --output auf, um den Speicherort der Annotationsdateien zu wählen, und --with-image-data, um das Bild in die JSON-Datei einzubetten. La
+- Kann ich Labelme-JSON in COCO oder Pascal VOC umwandeln?
+- Die README führt den Export von Datensätzen im VOC- und im COCO-Format auf, und ihr Beispielordner instance_segmentation enthält die Skripte labelme2coco.py und labelme2voc.py (gelesen am 23. Dezember 2026). Eine Anleitung von V7 aus dem Jahr 2022 nennt dieselben beiden Skripte. Laut der Website des
+- Welche Trainingswerkzeuge lesen Labelme-JSON-Dateien?
+- Laut Ultralytics kann die Ultralytics Platform ein ZIP mit Labelme-JSON-Dateien ohne Umwandlung importieren, sofern das Feld imagePath in jeder JSON-Datei ein Bild nennt, das im selben ZIP liegt. Die Anleitung von Roboflow beschreibt, wie man Labelme-Annotationen hochlädt und als COCO oder Pascal VO
+- Es hat eine lange Geschichte, mit einer ersten Version 2016 und einem Commit im Repository am 23. Dezember 2026. Dazu kommen ein Open-Source-Weg ohne Lizenzgebühr, nach Angaben des Herstellers KI-Entwürfe offline und einfache JSON-Ausgabe. Die Bezahl-App erspart die Python-Einrichtung.
+- [Labelme-Website](https://labelme.io) — Beschreibung des Herstellers zu App, KI-Modellen, Agenten und Offline-Nutzung, gelesen am 23. Dezember 2026.
+- [Preisseite](https://labelme.io/pricing) — Tarife, Preise, Test, Erstattung und Lizenzbedingungen, gelesen am 23. Dezember 2026.
+- [Download-Seite](https://labelme.io/download) — Downloads je System, Version 7.11.1 und Windows-Hinweis, gelesen am 23. Dezember 2026.
+- [Installationsanleitung](https://www.labelme.io/docs/install-labelme-app) — Installationsschritte, Anmeldung, Test und Lizenzschlüssel, gelesen am 23. Dezember 2026.
+- [Änderungsprotokoll](https://labelme.io/changelog) — Pro-Funktion für KI-Agenten, Formwerkzeuge und die Einträge zu 7.10.0 und 7.11.0, gelesen am 23. Dezember 2026.
+- [Datenschutzerklärung](https://labelme.io/privacy-policy) — Datenfluss, Telemetrie, Agenten, Betreiber mit Sitz in Japan; zuletzt aktualisiert am 3. Dezember 2026, gelesen am 23. Dezember 2026.
+- [Lizenzvereinbarung](https://labelme.io/eula) — Lizenzumfang, Einschränkungen, Modelllizenzen und anwendbares Recht; datiert 22. Dezember 2026, gelesen am 23. Dezember 2026.
+- [Seite „Über uns“](https://labelme.io/about) — Hintergrund des Herstellers und Open-Source-Geschichte, gelesen am 23. Dezember 2026.
+- [Labelme-GitHub-Repository](https://github.com/wkentaro/labelme) — Projektbeschreibung, GPL-3.0-Lizenz, letzter Commit, README und Beispielskripte, gelesen am 23. Dezember 2026.
+- [Release v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — Version und Datum des neuesten Releases, gelesen am 23. Dezember 2026.
+- [PyPI-Paketseite](https://pypi.org/project/labelme/) — neueste Version und Python-Voraussetzung, gelesen am 23. Dezember 2026.
+- [CVAT-Repository](https://github.com/cvat-ai/cvat), [Label-Studio-Repository](https://github.com/HumanSignal/label-studio) und [X-AnyLabeling-Repository](https://github.com/CVHub520/X-AnyLabeling) — Lizenzen und Beschreibungen der Alternativen, gelesen am 23. Dezember 2026.
+- [V7-Anleitung zu Labelme](https://v7labs.com/blog/labelme-guide) — englische Anleitung von 2022 mit den Grenzen von Labelme, gelesen am 23. Dezember 2026.
+- [Roboflow-Anleitung zu Labelme](https://blog.roboflow.com/labelme/) — englische Anleitung zur Installation und zur Umwandlung des JSON in COCO oder Pascal VOC, gelesen am 23. Dezember 2026.
+- [Ultralytics Platform: Labelme-Annotationen importieren](https://docs.ultralytics.com/de/platform/integrations/labelme) — nennt, dass die Platform Labelme-JSON direkt einliest, gelesen am 23. Dezember 2026.
+- Reseña de Labelme: anotación de imágenes, IA offline, MCP
+- Labelme es una herramienta de escritorio para dibujar y editar anotaciones en imágenes, como polígonos, rectángulos y puntos, y así preparar datos de entrenamiento para modelos de visión por computador. Existe en dos formas: un paquete de Python de código abierto sin cuota de licencia y una app inde
+- Reseña de Labelme: anotación de imágenes en Windows, macOS y Linux. Instalación con pip o app, JSON, IA offline y MCP según el fabricante. Sin probar.
+- Labelme anota imágenes en tu propio equipo, con borradores de IA sin conexión (SAM) y conexión MCP para agentes, según el fabricante. Paquete abierto más app de pago.
+- **Labelme es una herramienta de anotación de imágenes para macOS, Windows y Linux que guarda anotaciones como JSON.** Según su fabricante, modelos de IA sin conexión proponen las formas y una app de pago añade acceso para agentes de IA. Código fuente GPL-3.0. PromptQuorum no la probó.
+- Dos formas: un paquete de código abierto (GPL-3.0) sin cuota de licencia, según el fabricante, y una app independiente de pago con el acuerdo de licencia del fabricante.
+- Siete herramientas de formas, marcas y notas, según el fabricante; la salida son archivos JSON sencillos.
+- Lo que PromptQuorum no pudo verificar
+- La versión 7.11.1 es la más reciente (25 de noviembre de 2026) y GitHub mostraba un commit el 23 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.
+- Para descargar la app independiente hay que iniciar sesión con una cuenta de labelme.io, y la app funciona como prueba de 3 días hasta que introduces una clave de licencia.
+- El paquete de código abierto no tiene cuota de licencia, según el fabricante, pero requiere configurar Python; la app independiente es una compra única.
+- PromptQuorum no ha probado la app y las fuentes no indican requisitos mínimos de RAM ni de GPU, aunque el registro de cambios de la 7.11.0 dice que la IA ahora se ejecuta en la GPU.
+- La versión 7.11.1 se publicó el 25 de noviembre de 2026 y es la última versión de GitHub; PyPI indica la misma versión. La versión 7 del paquete pip requiere Python 3.12 o posterior y usa PySide6 (Qt6); según el README, la rama v6.3.x solo recibe correcciones críticas.
+- La página de descarga ofrece un .dmg para Mac con Apple Silicon e Intel, una ficha de Microsoft Store, un instalador .msi y un EXE portátil para Windows x64, y un AppImage para Linux x64; la guía de instalación marca el EXE portátil como beta. La guía indica que las descargas requieren iniciar sesió
+- La guía de instalación dice que Labelme admite versiones de sistema operativo que no han llegado al final de su soporte. Los pesos de los modelos de IA se descargan la primera vez que se usan y no se dan tamaños de descarga. Para equipos aislados de la red, la página de inicio del fabricante dice qu
+- Sin mínimo indicado; 7.11.0: la IA usa la GPU
+- Herramientas de IA añadidas en la 7.10.0 (13 de noviembre de 2026), según el registro de cambios: AI-Find All, que busca objetos similares a partir de un recuadro de ejemplo; una vista previa de AI-Segment del siguiente clic; y Convert To, que convierte máscaras de IA en polígonos editables.
+- Una interfaz en 21 idiomas, entre ellos español, japonés y coreano, según el README.
+- La política, actualizada por última vez el 3 de diciembre de 2026, dice que la app comprueba la clave de licencia sin conexión y no busca actualizaciones. Sí se conecta para descargar los modelos de IA que elijas. Los archivos vienen de un servidor de Labelme alojado en Cloudflare o, como alternativ
+- Según la política, la telemetría de la aplicación es opcional. Abarca las aperturas de la app, el estado de la prueba, los clics en Comprar, la activación de la licencia y los errores inesperados, va a PostHog con un identificador aleatorio y puede desactivarse desde el menú de la app. El sitio web 
+- **Según el fabricante, el paquete de código abierto no tiene cuota de licencia con GPL-3.0, y la app independiente es una compra única con el acuerdo de licencia del fabricante.**
+- Paquete de código abierto: sin cuota de licencia, según el fabricante; se instala con pip. El fabricante dice que tiene las mismas herramientas de anotación y modelos de IA que la app.
+- Prueba y reembolso: 3 días sin tarjeta de crédito, sin el kit de herramientas de conjuntos de datos. La página de precios dice que se escriba al soporte del fabricante en los 14 días siguientes al pago para pedir un reembolso completo, y el acuerdo de licencia dice que un reembolso pone fin a la lic
+- Los precios están en dólares estadounidenses en la página de precios del fabricante, leída el 23 de diciembre de 2026, y puede aplicarse IVA; Paddle figura como procesador de pagos. Según la página de precios, una licencia cubre a una persona con nombre en todos sus propios equipos y permite el uso 
+- Usuarios de Python a quienes les basta el paquete de código abierto y una terminal.
+- Lo que PromptQuorum no pudo verificar
+- Sin verificar: las cifras de la página de inicio (más de 920 licencias de pago y una valoración de 4.9 con 146 reseñas) son afirmaciones del fabricante; según la página de inicio, las reseñas están en Gumroad. PromptQuorum no las confirmó.
+- Sin verificar: durante cuánto tiempo recibe actualizaciones la app independiente. El README la llama «a one-time payment for lifetime access», mientras que la página de precios lista Pro con un año de actualizaciones y un plan Lifetime aparte.
+- **Labelme es un anotador de escritorio para una sola persona. PromptQuorum no lo ha comparado en la práctica con las alternativas siguientes.** Sus datos proceden de sus descripciones en GitHub, leídas el 23 de diciembre de 2026.
+- Una guía publicada en 2022 por V7, un proveedor de su propia plataforma de anotación, enumera límites de Labelme: sin colaboración sencilla, sin exportación a formatos como YOLO y sin gestión de conjuntos de datos. El sitio del fabricante ahora lista la exportación a YOLO en el kit Pro, y PromptQuor
+- No deja de funcionar nada. Conservas todas las versiones de tu año de actualizaciones y la app comprueba la clave de licencia sin conexión. Según la página de precios, puedes renovar otro año con un 25 % de descuento desde tu panel o cambiar a Pro Lifetime.
+- ¿Cómo inicio Labelme y dónde se guardan los archivos de anotación?
+- Para el paquete pip, el README dice que se ejecute labelme para abrir la ventana, o labelme seguido del nombre de una carpeta para abrir todas las imágenes de esa carpeta. Lista --output para elegir dónde van los archivos de anotación y --with-image-data para incrustar la imagen en el JSON. El sitio
+- ¿Puedo convertir el JSON de Labelme a COCO o Pascal VOC?
+- El README lista la exportación de conjuntos de datos en formato VOC y COCO, y su carpeta de ejemplo instance_segmentation contiene los scripts labelme2coco.py y labelme2voc.py (leído el 23 de diciembre de 2026). Una guía de V7 de 2022 nombra los mismos dos scripts. Según el sitio del fabricante, el 
+- ¿Qué herramientas de entrenamiento leen archivos JSON de Labelme?
+- Ultralytics dice que su Platform lee archivos JSON de Labelme directamente desde una carpeta comprimida, siempre que el imagePath de cada JSON apunte a una imagen dentro del zip. La guía de Roboflow describe cómo subir anotaciones de Labelme y exportarlas como COCO o Pascal VOC. PromptQuorum no prob
+- Tiene una larga trayectoria, con una primera versión en 2016 y un commit en el repositorio el 23 de diciembre de 2026. Ofrece además una vía de código abierto sin cuota de licencia, borradores de IA sin conexión según el fabricante y salida en JSON sencillo. La app de pago elimina la configuración d
+- [Sitio web de Labelme](https://labelme.io) — descripción del fabricante de la app, los modelos de IA, los agentes y el uso sin conexión, leído el 23 de diciembre de 2026.
+- [Página de precios](https://labelme.io/pricing) — planes, precios, prueba, reembolso y condiciones de licencia, leída el 23 de diciembre de 2026.
+- [Página de descarga](https://labelme.io/download) — descargas por sistema, versión 7.11.1 y aviso de Windows, leída el 23 de diciembre de 2026.
+- [Guía de instalación](https://www.labelme.io/docs/install-labelme-app) — pasos de instalación, inicio de sesión, prueba y clave de licencia, leída el 23 de diciembre de 2026.
+- [Registro de cambios](https://labelme.io/changelog) — función Pro para agentes de IA, herramientas de formas y las entradas de la 7.10.0 y la 7.11.0, leído el 23 de diciembre de 2026.
+- [Política de privacidad](https://labelme.io/privacy-policy) — flujo de datos, telemetría, agentes y responsable con sede en Japón; actualizada por última vez el 3 de diciembre de 2026, leída el 23 de diciembre de 2026.
+- [Acuerdo de licencia](https://labelme.io/eula) — alcance de la licencia, restricciones, licencias de modelos y ley aplicable; fechado el 22 de diciembre de 2026, leído el 23 de diciembre de 2026.
+- [Página Acerca de](https://labelme.io/about) — trayectoria del fabricante e historia de código abierto, leída el 23 de diciembre de 2026.
+- [Repositorio de Labelme en GitHub](https://github.com/wkentaro/labelme) — descripción del proyecto, licencia GPL-3.0, último commit, README y scripts de ejemplo, leído el 23 de diciembre de 2026.
+- [Versión v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — versión y fecha de la última publicación, leída el 23 de diciembre de 2026.
+- [Página del paquete en PyPI](https://pypi.org/project/labelme/) — última versión y requisito de Python, leída el 23 de diciembre de 2026.
+- [Repositorio de CVAT](https://github.com/cvat-ai/cvat), [repositorio de Label Studio](https://github.com/HumanSignal/label-studio) y [repositorio de X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — licencias y descripciones de las alternativas, leídos el 23 de diciembre de 2026.
+- [Guía de V7 sobre Labelme](https://v7labs.com/blog/labelme-guide) — guía en inglés de 2022 con los límites de Labelme, leída el 23 de diciembre de 2026.
+- [Guía de Roboflow sobre Labelme](https://blog.roboflow.com/labelme/) — guía en inglés para instalar Labelme y convertir su JSON a COCO o Pascal VOC, leída el 23 de diciembre de 2026.
+- [Ultralytics Platform: importar anotaciones de Labelme](https://docs.ultralytics.com/es/platform/integrations/labelme) — indica que la Platform lee el JSON de Labelme directamente, leída el 23 de diciembre de 2026.
+- Avis sur Labelme : annotation d\'images avec modèles d\'IA hors ligne et accès pour agents IA
+- Avis sur Labelme : annotation d\'images, IA hors ligne, MCP
+- Labelme est un outil de bureau pour dessiner et modifier des annotations sur des images, comme des polygones, des rectangles et des points, afin de préparer des données d\'entraînement pour des modèles de vision par ordinateur. Il existe sous deux formes : un paquet Python open source sans frais de 
+- Avis sur Labelme : annotation d\'images pour Windows, macOS, Linux. Installation par pip ou appli, JSON, IA hors ligne et MCP selon l\'éditeur. Non testé.
+- Labelme annote les images sur votre ordinateur, avec des brouillons d\'IA hors ligne (SAM) et un lien MCP pour agents IA, selon l\'éditeur. Paquet open source et appli payante.
+- **Labelme est un outil d\'annotation d\'images pour macOS, Windows et Linux qui enregistre les annotations en JSON.** Selon son éditeur, des modèles d\'IA hors ligne proposent les formes et une appli payante ajoute l\'accès aux agents IA. Code source sous GPL-3.0. PromptQuorum ne l\'a pas testé.
+- Deux formes : un paquet open source (GPL-3.0) sans frais de licence, selon l\'éditeur, et une application autonome payante sous le contrat de licence de l\'éditeur.
+- Sept outils de formes, des indicateurs et des notes, selon l\'éditeur ; la sortie est composée de fichiers JSON simples.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- La version 7.11.1 est la dernière publiée (25 novembre 2026), et GitHub affichait un commit le 23 décembre 2026 : aucun avertissement de projet à l\'abandon ne s\'applique.
+- Le téléchargement de l\'application autonome exige de se connecter avec un compte labelme.io, et l\'application fonctionne en essai de 3 jours jusqu\'à la saisie d\'une clé de licence.
+- Le paquet open source n\'a pas de frais de licence, selon l\'éditeur, mais demande une installation de Python ; l\'application autonome est un achat unique.
+- PromptQuorum n\'a pas testé l\'application, et les sources n\'indiquent aucun minimum de RAM ou de GPU, bien que le journal des modifications de la 7.11.0 dise que l\'IA s\'exécute désormais sur le GPU.
+- La version 7.11.1 est sortie le 25 novembre 2026 et c\'est la dernière version GitHub ; PyPI indique la même version. La version 7 du paquet pip exige Python 3.12 ou plus récent et utilise PySide6 (Qt6) ; d\'après le README, une branche v6.3.x ne reçoit que des correctifs critiques.
+- La page de téléchargement propose un .dmg pour les Mac Apple Silicon et Intel, une fiche Microsoft Store, un installateur .msi et un EXE portable pour Windows x64, et un AppImage pour Linux x64 ; le guide d\'installation qualifie l\'EXE portable de bêta. Le guide indique que les téléchargements exig
+- Le guide d\'installation précise que Labelme prend en charge les versions de système d\'exploitation dont le support n\'est pas terminé. Les poids des modèles d\'IA se téléchargent à la première utilisation, sans taille de téléchargement indiquée. Pour les environnements isolés du réseau, la page d\
+- Minimum non indiqué ; 7.11.0 : l\'IA utilise le GPU
+- Outils d\'IA ajoutés en 7.10.0 (13 novembre 2026), selon le journal des modifications : AI-Find All, qui trouve des objets similaires à partir d\'un cadre d\'exemple ; un aperçu AI-Segment du clic suivant ; et Convert To, qui transforme des masques d\'IA en polygones modifiables.
+- Une interface en 21 langues, dont le français, le japonais et le coréen, selon le README.
+- La politique, mise à jour le 3 décembre 2026, indique que l\'application vérifie la clé de licence hors ligne et ne recherche pas de mises à jour. Elle se connecte en revanche pour télécharger les modèles d\'IA que vous choisissez. Les fichiers viennent d\'un serveur Labelme hébergé chez Cloudflare 
+- Selon la politique, la télémétrie de l\'application est facultative. Elle couvre les ouvertures de l\'application, l\'état de l\'essai, les clics sur Acheter, l\'activation de la licence et les erreurs inattendues, part vers PostHog sous un identifiant aléatoire et peut être désactivée depuis le men
+- **Selon l\'éditeur, le paquet open source n\'a pas de frais de licence sous GPL-3.0, et l\'application autonome est un achat unique sous le contrat de licence de l\'éditeur.**
+- Paquet open source : sans frais de licence, selon l\'éditeur ; installé avec pip. L\'éditeur affirme qu\'il offre les mêmes outils d\'annotation et modèles d\'IA que l\'application.
+- Essai et remboursement : 3 jours sans carte bancaire, hors boîte à outils de jeux de données. La page des tarifs dit d\'écrire à l\'assistance de l\'éditeur dans les 14 jours suivant le paiement pour un remboursement intégral, et le contrat de licence précise qu\'un remboursement met fin à la licenc
+- Les prix sont en dollars américains sur la page de tarifs de l\'éditeur, lue le 23 décembre 2026, et la TVA peut s\'appliquer ; Paddle est cité comme prestataire de paiement. Selon la page des tarifs, une licence couvre une personne nommée sur tous ses propres ordinateurs et autorise l\'usage commer
+- Les utilisateurs de Python que le paquet open source et un terminal ne dérangent pas.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Non vérifié : les chiffres de la page d\'accueil (plus de 920 licences payantes et une note de 4,9 sur 146 avis) sont des déclarations de l\'éditeur ; selon la page d\'accueil, les avis se trouvent sur Gumroad. PromptQuorum ne les a pas confirmés.
+- Non vérifié : la durée pendant laquelle l\'application autonome reçoit des mises à jour. Le README parle de « a one-time payment for lifetime access », alors que la page des tarifs présente Pro avec un an de mises à jour et une offre Lifetime distincte.
+- **Labelme est un outil d\'annotation de bureau pour une seule personne. PromptQuorum ne l\'a pas comparé en pratique aux alternatives ci-dessous.** Leurs informations proviennent de leurs descriptions GitHub, lues le 23 décembre 2026.
+- Un guide publié en 2022 par V7, un éditeur de sa propre plateforme d\'annotation, énumère des limites de Labelme : pas de collaboration simple, pas d\'export vers des formats comme YOLO et pas de gestion de jeux de données. Le site de l\'éditeur cite désormais l\'export YOLO dans la boîte à outils P
+- Rien ne cesse de fonctionner. Vous gardez chaque version de votre année de mises à jour, et l\'application vérifie la clé de licence hors ligne. Selon la page des tarifs, vous pouvez renouveler pour une année de plus avec 25 % de réduction depuis votre tableau de bord ou passer à Pro Lifetime.
+- Comment lancer Labelme et où sont enregistrés les fichiers d\'annotation ?
+- Pour le paquet pip, le README indique d\'exécuter labelme pour ouvrir la fenêtre, ou labelme suivi d\'un nom de dossier pour ouvrir toutes les images de ce dossier. Il liste --output pour choisir l\'emplacement des fichiers d\'annotation et --with-image-data pour intégrer l\'image dans le JSON. Selo
+- Puis-je convertir le JSON de Labelme en COCO ou en Pascal VOC ?
+- Le README liste l\'export de jeux de données aux formats VOC et COCO, et son dossier d\'exemple instance_segmentation contient les scripts labelme2coco.py et labelme2voc.py (lu le 23 décembre 2026). Un guide de V7 de 2022 cite les deux mêmes scripts. Selon le site de l\'éditeur, la boîte à outils Pr
+- Quels outils d\'entraînement lisent les fichiers JSON de Labelme ?
+- Ultralytics indique que sa Platform lit directement les fichiers JSON de Labelme depuis un dossier compressé, à condition que l\'imagePath de chaque JSON pointe vers une image du zip. Le guide de Roboflow décrit comment téléverser des annotations Labelme et les exporter en COCO ou en Pascal VOC. Pro
+- Il a une longue histoire, avec une première version en 2016 et un commit dans le dépôt le 23 décembre 2026. Il offre aussi une voie open source sans frais de licence, des brouillons d\'IA hors ligne selon l\'éditeur et une sortie JSON simple. L\'application payante supprime l\'installation de Python
+- Les compromis sont réels. C\'est une personne sur un poste de bureau, sans fonctions de collaboration décrites. Les besoins matériels et la vitesse ne sont pas vérifiés, le téléchargement exige une connexion, et les fonctions d\'agents peuvent transmettre des données d\'image à un fournisseur cloud.
+- [Site de Labelme](https://labelme.io) — description par l\'éditeur de l\'application, des modèles d\'IA, des agents et de l\'usage hors ligne, lu le 23 décembre 2026.
+- [Page des tarifs](https://labelme.io/pricing) — offres, prix, essai, remboursement et conditions de licence, lu le 23 décembre 2026.
+- [Page de téléchargement](https://labelme.io/download) — téléchargements par système, version 7.11.1 et avis Windows, lu le 23 décembre 2026.
+- [Guide d\'installation](https://www.labelme.io/docs/install-labelme-app) — étapes d\'installation, connexion, essai et clé de licence, lu le 23 décembre 2026.
+- [Journal des modifications](https://labelme.io/changelog) — fonction Pro pour agents IA, outils de formes et entrées 7.10.0 et 7.11.0, lu le 23 décembre 2026.
+- [Politique de confidentialité](https://labelme.io/privacy-policy) — flux de données, télémétrie, agents et exploitant établi au Japon ; mise à jour le 3 décembre 2026, lu le 23 décembre 2026.
+- [Contrat de licence](https://labelme.io/eula) — étendue de la licence, restrictions, licences des modèles et droit applicable ; daté du 22 décembre 2026, lu le 23 décembre 2026.
+- [Page À propos](https://labelme.io/about) — parcours de l\'éditeur et histoire open source, lu le 23 décembre 2026.
+- [Dépôt GitHub de Labelme](https://github.com/wkentaro/labelme) — description du projet, licence GPL-3.0, dernier commit, README et scripts d\'exemple, lu le 23 décembre 2026.
+- [Version v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — version et date de la dernière publication, lu le 23 décembre 2026.
+- [Page du paquet PyPI](https://pypi.org/project/labelme/) — dernière version et version de Python requise, lu le 23 décembre 2026.
+- [Dépôt de CVAT](https://github.com/cvat-ai/cvat), [dépôt de Label Studio](https://github.com/HumanSignal/label-studio) et [dépôt de X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — licences et descriptions des alternatives, lu le 23 décembre 2026.
+- [Guide de V7 sur Labelme](https://v7labs.com/blog/labelme-guide) — guide en anglais de 2022 énumérant les limites de Labelme, lu le 23 décembre 2026.
+- [Guide de Roboflow sur Labelme](https://blog.roboflow.com/labelme/) — guide en anglais pour installer Labelme et convertir son JSON en COCO ou Pascal VOC, lu le 23 décembre 2026.
+- [Ultralytics Platform : importer des annotations Labelme](https://docs.ultralytics.com/fr/platform/integrations/labelme) — indique que la Platform lit directement le JSON de Labelme, lu le 23 décembre 2026.
+- Labelmeは、画像にポリゴン、矩形、点などのアノテーションを描いて編集し、コンピュータビジョンモデル向けの学習データを用意するデスクトップツールです。ライセンス料のないオープンソースPythonパッケージと、有料のスタンドアロンアプリの2種類があります。開発元によると、AIモデルがオフラインでお使いのコンピュータ上で図形の下書きを作ります。このレビューは、開発元のサイトとポリシー、GitHubリポジトリとそのリリースをもとに、2026年12月23日に読み取った内容です。PromptQuorumはこのアプリを実際には試していません。
+- Labelmeとは何かを解説するレビュー。画像アノテーションツールのインストール方法（pipまたはアプリ）、JSON出力、料金、プライバシーを開発元の情報から整理します。
+- Labelmeは自分のコンピュータで画像にアノテーションを付けるツール。開発元によると、オフラインのSAMによる下書きとAIエージェント向けMCP連携を備え、オープンソース版と有料アプリがあります。
+- **Labelmeは、macOS、Windows、Linux向けの画像アノテーションツールで、アノテーションをJSONファイルとして保存します。** 開発元によると、オフラインのAIモデルが図形の下書きを作り、有料アプリがAIエージェント連携を加えます。ソースコードはGPL-3.0です。PromptQuorumは試していません。
+- 2種類：開発元によるとライセンス料のないオープンソースパッケージ（GPL-3.0）と、開発元のライセンス契約に基づく有料のスタンドアロンアプリ。
+- 開発元によると7種類の図形ツール、フラグ、メモ。出力は単純なJSONファイル。
+- バージョン7.11.1が最新リリース（2026年11月25日）で、GitHubには2026年12月23日にコミットが表示されていたため、放置プロジェクトの警告は該当しません。
+- スタンドアロンアプリのダウンロードにはlabelme.ioアカウントでのサインインが必要で、ライセンスキーを入力するまで3日間の試用として動作します。
+- オープンソースパッケージは開発元によるとライセンス料がかかりませんがPythonの環境構築が必要で、スタンドアロンアプリは買い切りです。
+- PromptQuorumはアプリを試しておらず、情報源にRAMやGPUの最低要件の記載はありませんが、7.11.0の変更履歴はAIがGPUで動くようになったと述べています。
+- バージョン7.11.1は2026年11月25日にリリースされ、GitHubの最新リリースで、PyPIも同じバージョンを掲載しています。pipパッケージのバージョン7にはPython 3.12以降が必要で、PySide6（Qt6）を使います。READMEによると、v6.3.xの系統には重大な修正だけが提供されます。
+- ダウンロードページには、Apple SiliconとIntel Mac向けの.dmg、Microsoft Storeのページ、Windows x64向けの.msiインストーラーとポータブルEXE、Linux x64向けのAppImageが並んでいます。インストールガイドはポータブルEXEをベータ版としています。ガイドは、ダウンロードにサインインが必要としています。Windowsでは「WindowsによってPCが保護されました」という警告が出ることがあり、開発元は発行元に「Kentaro Wada」が含まれることを確認し、Windowsセキュリティは無効にしないよう案内しています。GitHubリ
+- インストールガイドは、サポートが終了していないバージョンのOSに対応するとしています。AIモデルの重みは初回利用時にダウンロードされ、ダウンロードサイズは記載されていません。ネットワークから隔離された環境については、開発元のトップページが、接続できるコンピュータで先にモデルをダウンロードするか、サポートにオフラインパックを依頼するよう案内しています。7.11.0の変更履歴は、SAM 3のテキストプロンプトが8秒から1秒になり、AIがGPUで動くようになったと述べていますが、GPUの型番は挙げていません。
+- 最低要件は記載なし。7.11.0：AIはGPUで動作
+- 7.10.0（2026年11月13日）で追加されたAIツール（変更履歴による）：1つの例示枠から類似オブジェクトを探すAI-Find All、次のクリックのプレビューを出すAI-Segment、AIマスクを編集可能なポリゴンに変換するConvert To。
+- 21言語のインターフェース。READMEによると日本語、韓国語、ドイツ語を含み、LANG=ja_JP.UTF-8 labelme のように環境変数LANGを指定して日本語で起動できます。
+- 2026年12月3日に更新されたポリシーは、アプリがライセンスキーをオフラインで確認し、アップデートの確認は行わないとしています。一方、選択したAIモデルのダウンロードのためにはオンラインに接続します。ファイルはCloudflare上のLabelmeサーバーから、代替としてGitHubまたはHugging Faceから取得され、これらはお使いのIPアドレスを確認できます。
+- ポリシーによると、アプリのテレメトリーは任意です。アプリの起動、試用状態、購入ボタンのクリック、ライセンス認証、予期しないエラーが対象で、ランダムなIDでPostHogに送られ、アプリのメニューから止められます。サイトはGoogle AnalyticsとPostHogを使い、登録時には流入元の情報が保存されます。決済はPaddleが販売代行業者として処理します。ポリシーは、運営者が日本を拠点とし、委託先が米国を含む他の国でもデータを処理すると述べています。
+- **開発元によると、オープンソースパッケージはGPL-3.0でライセンス料がかからず、スタンドアロンアプリは開発元のライセンス契約に基づく買い切りです。**
+- オープンソースパッケージ：開発元によるとライセンス料なしで、pipからインストール。開発元によると、アノテーションツールとAIモデルはアプリと同じです。
+- 試用と返金：クレジットカード不要の3日間（データセットツールキットを除く）。価格ページは、支払いから14日以内に開発元のサポートへメールすれば全額返金と述べ、ライセンス契約は、返金するとその購入のライセンスが終了すると述べています。
+- 価格は開発元の価格ページに米ドルで記載されたもので、2026年12月23日に読み取った内容です。付加価値税がかかる場合があり、決済代行業者としてPaddleが挙げられています。価格ページによると、1つのライセンスは、記名された1人が自分のすべてのコンピュータで使え、自組織内のアノテーションとデータセット作業での商用利用を認めています。ライセンス契約の日付は2026年12月22日です。ライセンス契約は、アプリの再販、再配布、リバースエンジニアリングを禁じています。GPL-3.0はソースコードとPyPIパッケージに適用され、この契約には適用されないこと、AIモデルは別にライセンスされることが記され
+- オープンソースのパッケージとターミナルで十分なPythonユーザー。
+- 未確認：トップページの数字（920件超の有料ライセンス、146件のレビューで評価4.9）は開発元自身の発表で、トップページによるとレビューはGumroadにあります。PromptQuorumは裏付けを取っていません。
+- 未確認：スタンドアロンアプリがいつまでアップデートを受けられるか。READMEはアプリを「a one-time payment for lifetime access」としていますが、価格ページはProを1年分のアップデート付き、別にLifetimeプランがあるとしています。
+- **Labelmeは1人用のデスクトップ型アノテーションツールです。PromptQuorumは、以下の代替ツールと実際に比較してはいません。** その内容は各GitHubの説明文によるもので、2026年12月23日に読み取った内容です。
+- 2022年にV7（独自のアノテーションプラットフォームの提供元）が公開したガイドは、Labelmeの限界として、簡単な共同作業ができないこと、YOLOなどの形式にエクスポートできないこと、データセット管理がないことを挙げています。開発元のサイトは現在、YOLOエクスポートをProツールキットに挙げており、PromptQuorumはこれらの点をどれも試していません。
+- 使えなくなることはありません。アップデート期間中のリリースはすべて使い続けられ、アプリはライセンスキーをオフラインで確認します。価格ページによると、ダッシュボードから25％引きでもう1年分を更新するか、Pro Lifetimeに切り替えられます。
+- Labelmeの使い方は？pipでインストールして起動し、JSONの保存先を知るには？
+- pipパッケージの場合、READMEはlabelmeでウィンドウを開くか、labelmeにフォルダ名を続けてそのフォルダ内のすべての画像を開くよう案内しています。アノテーションファイルの保存先を選ぶ--outputと、画像をJSONに埋め込む--with-image-dataも挙げられています。開発元のサイトによると、JSONファイルは画像の隣に保存されます。スタンドアロンアプリにターミナルは不要です。
+- LabelmeのJSONをCOCOやPascal VOCに変換できますか？
+- READMEはVOC形式とCOCO形式のデータセットのエクスポートを挙げており、examples/instance_segmentationフォルダにlabelme2coco.pyとlabelme2voc.pyのスクリプトがあります（2026年12月23日に読み取った）。V7の2022年のガイドも同じ2つのスクリプトを挙げています。開発元のサイトによると、スタンドアロンアプリのProツールキットはYOLO、YOLO-OBB、Pascal VOCにエクスポートします。
+- LabelmeのJSONファイルを読み込める学習ツールはどれですか？
+- Ultralyticsによると、各JSONファイルのimagePathがzip内の画像を指していれば、Ultralytics PlatformはzipフォルダからLabelmeのJSONファイルを直接読み込みます。RoboflowのガイドはLabelmeのアノテーションをアップロードし、COCOやPascal VOCとしてエクスポートする方法を説明しています。PromptQuorumはどちらも試していません。
+- 2016年に最初のバージョンが出た長い実績があり、リポジトリには2026年12月23日のコミットがあります。ライセンス料のないオープンソースの入り口があり、開発元によればAIによる下書きはオフラインで動き、出力は単純なJSONです。有料アプリはPythonの環境構築を不要にします。
+- [Labelme公式サイト](https://labelme.io) — 開発元によるアプリ、AIモデル、エージェント、オフライン利用の説明。2026年12月23日に読み取った。
+- [価格ページ](https://labelme.io/pricing) — プラン、価格、試用、返金、ライセンス条件。2026年12月23日に読み取った。
+- [ダウンロードページ](https://labelme.io/download) — OS別のダウンロード、バージョン7.11.1、Windowsの注意書き。2026年12月23日に読み取った。
+- [インストールガイド](https://www.labelme.io/docs/install-labelme-app) — インストール手順、サインイン、試用、ライセンスキー。2026年12月23日に読み取った。
+- [変更履歴](https://labelme.io/changelog) — ProのAIエージェント機能、図形ツール、7.10.0と7.11.0の項目。2026年12月23日に読み取った。
+- [プライバシーポリシー](https://labelme.io/privacy-policy) — データの流れ、テレメトリー、エージェント、日本を拠点とする運営者。2026年12月3日更新、2026年12月23日に読み取った。
+- [ライセンス契約](https://labelme.io/eula) — ライセンスの範囲、制限、モデルのライセンス、準拠法。2026年12月22日付、2026年12月23日に読み取った。
+- [About ページ](https://labelme.io/about) — 開発者の経歴とオープンソースの歴史。2026年12月23日に読み取った。
+- [LabelmeのGitHubリポジトリ](https://github.com/wkentaro/labelme) — プロジェクトの説明、GPL-3.0ライセンス、最新コミット、README、サンプルスクリプト。2026年12月23日に読み取った。
+- [リリースv7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 最新リリースのバージョンと日付。2026年12月23日に読み取った。
+- [PyPIのパッケージページ](https://pypi.org/project/labelme/) — 最新バージョンとPythonの要件。2026年12月23日に読み取った。
+- [CVATのリポジトリ](https://github.com/cvat-ai/cvat)、[Label Studioのリポジトリ](https://github.com/HumanSignal/label-studio)、[X-AnyLabelingのリポジトリ](https://github.com/CVHub520/X-AnyLabeling) — 代替ツールのライセンスと説明。2026年12月23日に読み取った。
+- [V7のLabelmeガイド](https://v7labs.com/blog/labelme-guide) — Labelmeの限界を挙げた2022年の英語のガイド。2026年12月23日に読み取った。
+- [RoboflowのLabelmeガイド](https://blog.roboflow.com/labelme/) — Labelmeのインストールと、そのJSONのCOCOやPascal VOCへの変換を説明する英語のガイド。2026年12月23日に読み取った。
+- [Ultralytics Platform：Labelmeアノテーションのインポート](https://docs.ultralytics.com/ja/platform/integrations/labelme) — PlatformがLabelmeのJSONを直接読み込むと記載。2026年12月23日に読み取った。
+- O Labelme é uma ferramenta de desktop para desenhar e editar anotações em imagens, como polígonos, retângulos e pontos, a fim de preparar dados de treinamento para modelos de visão computacional. Ele existe em duas formas: um pacote Python de código aberto sem taxa de licença e um app independente p
+- Análise do Labelme: anotação de imagens no Windows, macOS e Linux. Instalação por pip ou app, JSON, IA offline e MCP segundo o fabricante. Sem teste.
+- O Labelme anota imagens no seu próprio computador, com rascunhos de IA offline (SAM) e conexão MCP para agentes, segundo o fabricante. Pacote aberto mais app pago.
+- **O Labelme é uma ferramenta de anotação de imagens para macOS, Windows e Linux que salva anotações em JSON.** Segundo o fabricante, modelos de IA offline rascunham as formas e um app pago acrescenta acesso a agentes de IA. Código-fonte sob GPL-3.0. A PromptQuorum não o testou.
+- Duas formas: um pacote de código aberto (GPL-3.0) sem taxa de licença, segundo o fabricante, e um app independente pago sob o contrato de licença do fabricante.
+- Sete ferramentas de formas, marcações e notas, segundo o fabricante; a saída são arquivos JSON simples.
+- O que a PromptQuorum não conseguiu verificar
+- A versão 7.11.1 é a mais recente (25 de novembro de 2026) e o GitHub mostrava um commit em 23 de dezembro de 2026, então o aviso de projeto abandonado não se aplica.
+- Baixar o app independente exige entrar com uma conta do labelme.io, e o app funciona como teste de 3 dias até você digitar uma chave de licença.
+- O pacote de código aberto não tem taxa de licença, segundo o fabricante, mas exige uma configuração de Python; o app independente é uma compra única.
+- A PromptQuorum não testou o app, e as fontes não indicam requisitos mínimos de RAM ou de GPU, embora o registro de alterações da 7.11.0 diga que a IA agora roda na GPU.
+- A versão 7.11.1 foi lançada em 25 de novembro de 2026 e é a versão mais recente do GitHub; o PyPI lista a mesma versão. A versão 7 do pacote pip exige Python 3.12 ou mais recente e usa PySide6 (Qt6); segundo o README, a linha v6.3.x recebe apenas correções críticas.
+- A página de download lista um .dmg para Macs com Apple Silicon e Intel, uma página na Microsoft Store, um instalador .msi e um EXE portátil para Windows x64 e um AppImage para Linux x64; o guia de instalação marca o EXE portátil como beta. O guia indica que os downloads exigem login. O Windows pode 
+- O guia de instalação diz que o Labelme oferece suporte a versões de sistema operacional que não chegaram ao fim do suporte. Os pesos dos modelos de IA são baixados no primeiro uso, sem tamanhos de download informados. Para ambientes isolados da rede, a página inicial do fabricante diz para baixar os
+- Mínimo não informado; 7.11.0: a IA usa a GPU
+- Ferramentas de IA adicionadas na 7.10.0 (13 de novembro de 2026), segundo o registro de alterações: AI-Find All, que encontra objetos semelhantes a partir de uma caixa de exemplo; uma prévia do AI-Segment para o próximo clique; e Convert To, que transforma máscaras de IA em polígonos editáveis.
+- Uma interface em 21 idiomas, incluindo português, japonês e coreano, segundo o README.
+- A política, atualizada pela última vez em 3 de dezembro de 2026, diz que o app verifica a chave de licença offline e não procura atualizações. Ele se conecta, porém, para baixar os modelos de IA que você escolher. Os arquivos vêm de um servidor do Labelme hospedado na Cloudflare ou, como alternativa
+- Segundo a política, a telemetria do aplicativo é opcional. Ela abrange aberturas do app, status do teste, cliques em Comprar, ativação da licença e erros inesperados, vai para o PostHog com um identificador aleatório e pode ser desligada no menu do app. O site usa Google Analytics e PostHog, e o cad
+- **Segundo o fabricante, o pacote de código aberto não tem taxa de licença sob a GPL-3.0, e o app independente é uma compra única sob o contrato de licença do fabricante.**
+- Pacote de código aberto: sem taxa de licença, segundo o fabricante; instalado com pip. O fabricante diz que ele tem as mesmas ferramentas de anotação e modelos de IA que o app.
+- Teste e reembolso: 3 dias sem cartão de crédito, sem o kit de ferramentas de conjuntos de dados. A página de preços diz para escrever ao suporte do fabricante em até 14 dias após o pagamento para pedir reembolso integral, e o contrato de licença diz que um reembolso encerra a licença dessa compra.
+- Os preços estão em dólares americanos na página de preços do fabricante, lida em 23 de dezembro de 2026, e pode incidir imposto; a Paddle é citada como processadora de pagamentos. Segundo a página de preços, uma licença cobre uma pessoa nomeada em todos os seus próprios computadores e permite uso co
+- Usuários de Python para quem o pacote de código aberto e um terminal bastam.
+- O que a PromptQuorum não conseguiu verificar
+- Não verificado: os números da página inicial (mais de 920 licenças pagas e nota 4,9 em 146 avaliações) são declarações do fabricante; segundo a página inicial, as avaliações estão no Gumroad. A PromptQuorum não as confirmou.
+- Não verificado: por quanto tempo o app independente recebe atualizações. O README chama o app de «a one-time payment for lifetime access», enquanto a página de preços lista o Pro com um ano de atualizações e um plano Lifetime separado.
+- **O Labelme é um anotador de desktop para uma pessoa. A PromptQuorum não o comparou na prática com as alternativas abaixo.** Os dados delas vêm das descrições no GitHub, lidas em 23 de dezembro de 2026.
+- Um guia publicado em 2022 pela V7, fornecedora de uma plataforma própria de anotação, lista limites do Labelme: sem colaboração simples, sem exportação para formatos como YOLO e sem gerenciamento de conjuntos de dados. O site do fabricante agora lista a exportação para YOLO no kit Pro, e a PromptQuo
+- Nada deixa de funcionar. Você mantém todas as versões do seu ano de atualizações, e o app verifica a chave de licença offline. Segundo a página de preços, você pode renovar por mais um ano com 25% de desconto pelo seu painel ou mudar para o Pro Lifetime.
+- Como inicio o Labelme e onde os arquivos de anotação são salvos?
+- Para o pacote pip, o README diz para executar labelme e abrir a janela, ou labelme seguido do nome de uma pasta para abrir todas as imagens dela. Ele lista --output para escolher onde ficam os arquivos de anotação e --with-image-data para embutir a imagem no JSON. Segundo o site do fabricante, os ar
+- Posso converter o JSON do Labelme para COCO ou Pascal VOC?
+- O README lista a exportação de conjuntos de dados nos formatos VOC e COCO, e a pasta de exemplo instance_segmentation traz os scripts labelme2coco.py e labelme2voc.py (lido em 23 de dezembro de 2026). Um guia da V7 de 2022 cita os mesmos dois scripts. Segundo o site do fabricante, o kit Pro do app i
+- Quais ferramentas de treinamento leem arquivos JSON do Labelme?
+- A Ultralytics diz que a sua Platform lê arquivos JSON do Labelme diretamente de uma pasta compactada, desde que o imagePath de cada JSON aponte para uma imagem dentro do zip. O guia da Roboflow descreve como enviar anotações do Labelme e exportá-las como COCO ou Pascal VOC. A PromptQuorum não testou
+- Ele tem uma longa trajetória, com uma primeira versão em 2016 e um commit no repositório em 23 de dezembro de 2026. Também oferece um caminho de código aberto sem taxa de licença, rascunhos de IA offline segundo o fabricante e saída em JSON simples. O app pago elimina a configuração do Python.
+- [Site do Labelme](https://labelme.io) — descrição do fabricante sobre o app, os modelos de IA, os agentes e o uso offline, lido em 23 de dezembro de 2026.
+- [Página de preços](https://labelme.io/pricing) — planos, preços, teste, reembolso e termos de licença, lida em 23 de dezembro de 2026.
+- [Página de download](https://labelme.io/download) — downloads por sistema, versão 7.11.1 e aviso do Windows, lida em 23 de dezembro de 2026.
+- [Guia de instalação](https://www.labelme.io/docs/install-labelme-app) — passos de instalação, login, teste e chave de licença, lido em 23 de dezembro de 2026.
+- [Registro de alterações](https://labelme.io/changelog) — recurso Pro de agentes de IA, ferramentas de formas e as entradas da 7.10.0 e da 7.11.0, lido em 23 de dezembro de 2026.
+- [Política de privacidade](https://labelme.io/privacy-policy) — fluxo de dados, telemetria, agentes e operador sediado no Japão; atualizada em 3 de dezembro de 2026, lida em 23 de dezembro de 2026.
+- [Contrato de licença](https://labelme.io/eula) — alcance da licença, restrições, licenças dos modelos e lei aplicável; datado de 22 de dezembro de 2026, lido em 23 de dezembro de 2026.
+- [Página Sobre](https://labelme.io/about) — histórico do fabricante e história do código aberto, lida em 23 de dezembro de 2026.
+- [Repositório do Labelme no GitHub](https://github.com/wkentaro/labelme) — descrição do projeto, licença GPL-3.0, último commit, README e scripts de exemplo, lido em 23 de dezembro de 2026.
+- [Versão v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — versão e data do lançamento mais recente, lida em 23 de dezembro de 2026.
+- [Página do pacote no PyPI](https://pypi.org/project/labelme/) — versão mais recente e requisito de Python, lida em 23 de dezembro de 2026.
+- [Repositório do CVAT](https://github.com/cvat-ai/cvat), [repositório do Label Studio](https://github.com/HumanSignal/label-studio) e [repositório do X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — licenças e descrições das alternativas, lidos em 23 de dezembro de 2026.
+- [Guia da V7 sobre o Labelme](https://v7labs.com/blog/labelme-guide) — guia em inglês de 2022 com os limites do Labelme, lido em 23 de dezembro de 2026.
+- [Guia da Roboflow sobre o Labelme](https://blog.roboflow.com/labelme/) — guia em inglês para instalar o Labelme e converter seu JSON para COCO ou Pascal VOC, lido em 23 de dezembro de 2026.
+- [Ultralytics Platform: importar anotações do Labelme](https://docs.ultralytics.com/pt/platform/integrations/labelme) — informa que a Platform lê o JSON do Labelme diretamente, lida em 23 de dezembro de 2026.
+- Labelme 点评：支持离线 AI 模型和 AI 智能体接入的图像标注工具
+- Labelme 点评：图像标注工具、离线 AI 与 MCP
+- Labelme 是一款桌面工具，用来在图像上绘制和编辑多边形、矩形、点等标注，为计算机视觉模型准备训练数据。它有两种形式：据开发者称无许可费的开源 Python 包，以及付费的独立应用。开发者称，AI 模型会在您的电脑上离线生成形状草稿。本点评依据开发者的网站和政策、GitHub 仓库及其版本发布，读取于 2026 年 12 月 23 日。PromptQuorum 没有实际测试过这款应用。
+- Labelme 点评：支持 Windows、macOS、Linux 的图像标注工具。介绍 pip 与应用安装方式、JSON 输出、开发者称的离线 AI 与 MCP 接入、价格和隐私政策，未实测。
+- Labelme 在您自己的电脑上标注图像，据开发者称提供离线 SAM 草稿和面向 AI 智能体的 MCP 接入，分开源包和付费应用两种形式。
+- **Labelme 是适用于 macOS、Windows 和 Linux 的图像标注工具，把标注保存为 JSON 文件。** 据开发者称，离线 AI 模型可生成形状草稿，付费应用则增加 AI 智能体接入。源代码为 GPL-3.0。PromptQuorum 没有测试过它。
+- 两种形式：据开发者称无许可费的开源包（GPL-3.0），以及遵循开发者许可协议的付费独立应用。
+- 据开发者称有七种形状工具、标记和备注；输出为普通 JSON 文件。
+- 最新版本为 7.11.1（2026 年 11 月 25 日发布），GitHub 上在 2026 年 12 月 23 日显示有提交，因此不触发停更警告。
+- 下载独立应用需要用 labelme.io 账号登录，应用在输入许可证密钥前以 3 天试用模式运行。
+- 据开发者称，开源包无许可费，但需要配置 Python 环境；独立应用是一次性购买。
+- PromptQuorum 没有测试过这款应用，来源也没有给出内存或 GPU 的最低要求，不过 7.11.0 更新日志称 AI 现在在 GPU 上运行。
+- 7.11.1 版于 2026 年 11 月 25 日发布，是 GitHub 上的最新版本，PyPI 列出的也是同一版本。pip 包的第 7 版需要 Python 3.12 或更高版本并使用 PySide6（Qt6）；据 README，v6.3.x 分支只接收关键修复。
+- 下载页列出了适用于 Apple Silicon 和 Intel Mac 的 .dmg、Microsoft Store 页面、Windows x64 的 .msi 安装程序和便携版 EXE，以及 Linux x64 的 AppImage；安装指南把便携版 EXE 标为测试版。指南标明下载需要登录。Windows 可能弹出“Windows 已保护你的电脑”警告；开发者提示先确认发布者包含“Kentaro Wada”，且不要关闭 Windows 安全中心。GitHub 仓库没有列出发布附件（2026 年 12 月 23 日读取），所以安装程序来自 labelme.io。README 还称部分 Lin
+- 安装指南说，Labelme 支持尚未终止支持的操作系统版本。AI 模型权重在首次使用时下载，没有给出下载大小。对于隔离网络的环境，开发者首页建议先在联网电脑上下载模型，或向支持团队索取离线包。7.11.0 更新日志称，SAM 3 文本提示由 8 秒缩短到 1 秒，AI 现在在您的 GPU 上运行，但没有给出 GPU 型号。
+- 未说明最低要求；7.11.0：AI 用 GPU 运行
+- 7.10.0（2026 年 11 月 13 日）新增的 AI 工具（据更新日志）：用一个示例框查找相似对象的 AI-Find All，预览下一次点击结果的 AI-Segment，以及把 AI 掩码转换为可编辑多边形的 Convert To。
+- 提供 21 种语言的界面，据 README 包括中文、日语和韩语。
+- 该政策最后更新于 2026 年 12 月 3 日，称应用离线校验许可证密钥，也不检查更新。不过它会联网下载您选择的 AI 模型。文件来自托管在 Cloudflare 上的 Labelme 服务器，备用来源是 GitHub 或 Hugging Face，它们能看到您的 IP 地址。
+- 据政策称，应用遥测是可选的。它涵盖应用打开、试用状态、购买按钮点击、许可证激活和意外错误，以随机 ID 发送给 PostHog，可在应用菜单中关闭。网站使用 Google Analytics 和 PostHog，注册时会保存来源信息。Paddle 作为登记商户处理付款。政策称运营者位于日本，其服务商在包括美国在内的其他国家处理数据。
+- **据开发者称，开源包以 GPL-3.0 提供且无许可费，独立应用则是遵循开发者许可协议的一次性购买。**
+- 开源包：据开发者称无许可费，用 pip 安装。开发者称它的标注工具和 AI 模型与应用相同。
+- 试用与退款：3 天试用，无需信用卡，不含数据集工具包。价格页称，付款后 14 天内发邮件给开发者的支持团队可申请全额退款；许可协议称，退款会终止该次购买的许可。
+- 价格为开发者价格页上的美元价格，读取于 2026 年 12 月 23 日，可能另加增值税；Paddle 被列为支付处理方。据价格页，一份许可证覆盖一位具名用户在其自己所有电脑上使用，并允许在自己的组织内用于内部标注和数据集工作的商业用途。许可协议的日期为 2026 年 12 月 22 日。许可协议禁止转售、再分发和逆向工程该应用。协议称 GPL-3.0 适用于源代码和 PyPI 包，不适用于协议本身，AI 模型另行授权；SAM 3 适用 Meta 的 SAM License，并有其自身的使用限制。适用日本法律，由东京法院管辖，消费者所在地法院的权利除外。
+- 未核实：首页上的数字（920 多份付费许可证、146 条评价平均 4.9 分）是开发者自己的说法；据首页，这些评价在 Gumroad 上。PromptQuorum 没有证实。
+- 未核实：独立应用能获得多长时间的更新。README 把该应用称为“a one-time payment for lifetime access”，而价格页把 Pro 列为含一年更新，另有单独的 Lifetime 方案。
+- **Labelme 是单人使用的桌面标注工具。PromptQuorum 没有把它与下列替代方案做过实际对比。** 它们的信息来自各自的 GitHub 简介，读取于 2026 年 12 月 23 日。
+- V7（自有标注平台的提供方）2022 年发布的指南列出了 Labelme 的局限：没有简便的协作、不能导出为 YOLO 等格式、没有数据集管理。开发者网站现在把 YOLO 导出列在 Pro 工具包中，PromptQuorum 没有测试其中任何一点。
+- 不会有任何功能失效。您保留更新期内的所有版本，应用离线校验许可证密钥。据价格页，您可以在控制台中以 75% 的价格续订一年，或改选 Pro Lifetime。
+- 对于 pip 包，README 说明运行 labelme 即可打开窗口，运行 labelme 加文件夹名则打开该文件夹中的所有图像。它列出了用于选择标注文件保存位置的 --output，以及把图像嵌入 JSON 的 --with-image-data。据开发者网站，JSON 文件保存在图像旁边。独立应用不需要终端。
+- 可以把 Labelme 的 JSON 转换成 COCO 或 Pascal VOC 吗？
+- README 列出了 VOC 和 COCO 格式数据集的导出，其 instance_segmentation 示例文件夹里有 labelme2coco.py 和 labelme2voc.py 脚本（读取于 2026 年 12 月 23 日）。V7 2022 年的指南提到了同样两个脚本。据开发者网站，独立应用的 Pro 工具包可导出为 YOLO、YOLO-OBB 和 Pascal VOC。
+- 哪些训练工具能读取 Labelme 的 JSON 文件？
+- 据 Ultralytics，只要每个 JSON 文件的 imagePath 指向 zip 内的图像，Ultralytics Platform 就能直接从压缩文件夹读取 Labelme 的 JSON 文件。Roboflow 的指南介绍了如何上传 Labelme 标注并导出为 COCO 或 Pascal VOC。PromptQuorum 两者都没有试过。
+- 它有很长的历史，第一个版本出现于 2016 年，仓库在 2026 年 12 月 23 日仍有提交。它还提供无许可费的开源途径、据开发者称可离线运行的 AI 草稿，以及普通 JSON 输出。付费应用省去了 Python 配置。
+- [Labelme 官网](https://labelme.io) — 开发者对应用、AI 模型、智能体和离线使用的说明，读取于 2026 年 12 月 23 日。
+- [价格页](https://labelme.io/pricing) — 方案、价格、试用、退款和许可条款，读取于 2026 年 12 月 23 日。
+- [下载页](https://labelme.io/download) — 各系统下载、7.11.1 版和 Windows 提示，读取于 2026 年 12 月 23 日。
+- [安装指南](https://www.labelme.io/docs/install-labelme-app) — 安装步骤、登录、试用和许可证密钥，读取于 2026 年 12 月 23 日。
+- [更新日志](https://labelme.io/changelog) — Pro 的 AI 智能体功能、形状工具以及 7.10.0 和 7.11.0 条目，读取于 2026 年 12 月 23 日。
+- [隐私政策](https://labelme.io/privacy-policy) — 数据流向、遥测、智能体、位于日本的运营者；最后更新于 2026 年 12 月 3 日，读取于 2026 年 12 月 23 日。
+- [许可协议](https://labelme.io/eula) — 许可范围、限制、模型许可和适用法律；日期为 2026 年 12 月 22 日，读取于 2026 年 12 月 23 日。
+- [关于页面](https://labelme.io/about) — 开发者背景和开源历史，读取于 2026 年 12 月 23 日。
+- [Labelme GitHub 仓库](https://github.com/wkentaro/labelme) — 项目简介、GPL-3.0 许可证、最新提交、README 和示例脚本，读取于 2026 年 12 月 23 日。
+- [v7.11.1 版本发布](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 最新版本号和日期，读取于 2026 年 12 月 23 日。
+- [PyPI 包页面](https://pypi.org/project/labelme/) — 最新版本和 Python 要求，读取于 2026 年 12 月 23 日。
+- [CVAT 仓库](https://github.com/cvat-ai/cvat)、[Label Studio 仓库](https://github.com/HumanSignal/label-studio)和 [X-AnyLabeling 仓库](https://github.com/CVHub520/X-AnyLabeling) — 替代方案的许可证和简介，读取于 2026 年 12 月 23 日。
+- [V7 的 Labelme 指南](https://v7labs.com/blog/labelme-guide) — 列出 Labelme 局限的 2022 年英文指南，读取于 2026 年 12 月 23 日。
+- [Roboflow 的 Labelme 指南](https://blog.roboflow.com/labelme/) — 介绍安装 Labelme 并把其 JSON 转换为 COCO 或 Pascal VOC 的英文指南，读取于 2026 年 12 月 23 日。
+- [Ultralytics Platform：导入 Labelme 标注](https://docs.ultralytics.com/zh/platform/integrations/labelme) — 说明 Platform 可直接读取 Labelme 的 JSON，读取于 2026 年 12 月 23 日。
+- مراجعة Labelme: تعليق الصور، ذكاء اصطناعي دون اتصال
+- Labelme أداة لسطح المكتب لرسم التعليقات التوضيحية على الصور وتحريرها، مثل المضلعات والمستطيلات والنقاط، لإعداد بيانات تدريب لنماذج الرؤية الحاسوبية. تأتي بشكلين: حزمة Python مفتوحة المصدر بلا رسوم ترخيص بحسب الجهة المطوّرة، وتطبيق مستقل مدفوع. تقول الجهة المطوّرة إن نماذج الذكاء الاصطناعي ترسم مسودا
+- مراجعة Labelme لأداة تعليق الصور: التثبيت عبر pip أو التطبيق، مخرجات JSON، ذكاء اصطناعي دون اتصال وMCP بحسب المطوّر، الأسعار والخصوصية. لم تُختبر.
+- Labelme يعلّق الصور على حاسوبك مع مسودات SAM دون اتصال وربط MCP لوكلاء الذكاء الاصطناعي بحسب الجهة المطوّرة. حزمة مفتوحة المصدر وتطبيق مدفوع.
+- **Labelme أداة لتعليق الصور على macOS وWindows وLinux تحفظ التعليقات كملفات JSON.** بحسب الجهة المطوّرة، تقترح نماذج ذكاء اصطناعي تعمل دون اتصال مسودات الأشكال، ويضيف تطبيق مدفوع وصول وكلاء الذكاء الاصطناعي. الشيفرة المصدرية بترخيص GPL-3.0. لم تختبره PromptQuorum.
+- شكلان: حزمة مفتوحة المصدر (GPL-3.0) بلا رسوم ترخيص بحسب الجهة المطوّرة، وتطبيق مستقل مدفوع بموجب اتفاقية ترخيص الجهة المطوّرة.
+- سبع أدوات للأشكال وعلامات وملاحظات بحسب الجهة المطوّرة؛ المخرجات ملفات JSON بسيطة.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- الإصدار 7.11.1 هو الأحدث (25 نوفمبر 2026)، وأظهر GitHub وجود commit في 23 ديسمبر 2026، فلا ينطبق تحذير المشروع المهجور.
+- تنزيل التطبيق المستقل يتطلب تسجيل الدخول بحساب labelme.io، ويعمل التطبيق كتجربة لمدة 3 أيام حتى تدخل مفتاح ترخيص.
+- الحزمة مفتوحة المصدر بلا رسوم ترخيص بحسب الجهة المطوّرة لكنها تحتاج إلى إعداد Python؛ والتطبيق المستقل عملية شراء لمرة واحدة.
+- لم تختبر PromptQuorum التطبيق، ولا تذكر المصادر حدًا أدنى لمتطلبات الذاكرة أو GPU، مع أن سجل تغييرات 7.11.0 يقول إن الذكاء الاصطناعي يعمل الآن على GPU.
+- صدر الإصدار 7.11.1 في 25 نوفمبر 2026 وهو أحدث إصدار على GitHub، وتعرض PyPI الإصدار نفسه. يتطلب الإصدار 7 من حزمة pip لغة Python 3.12 أو أحدث ويستخدم PySide6 (Qt6)؛ وبحسب README يتلقى فرع v6.3.x إصلاحات حرجة فقط.
+- تعرض صفحة التنزيل ملف .dmg لأجهزة Mac بمعالج Apple Silicon وIntel، وصفحة في Microsoft Store، ومثبّت .msi وملف EXE محمولًا لنظام Windows x64، وملف AppImage لنظام Linux x64؛ ويصف دليل التثبيت ملف EXE المحمول بأنه نسخة بيتا. يشير الدليل إلى أن التنزيلات تتطلب تسجيل الدخول. قد يعرض Windows تحذير «Window
+- يقول دليل التثبيت إن Labelme يدعم إصدارات أنظمة التشغيل التي لم ينتهِ دعمها. تُنزَّل أوزان نماذج الذكاء الاصطناعي عند أول استخدام دون ذكر أحجام التنزيل. وللبيئات المعزولة عن الشبكة تنصح الصفحة الرئيسية للجهة المطوّرة بتنزيل النماذج أولًا على حاسوب متصل أو طلب حزمة دون اتصال من الدعم. ويقول سجل تغيير
+- لا حد أدنى؛ 7.11.0: الذكاء الاصطناعي على GPU
+- أدوات ذكاء اصطناعي أُضيفت في 7.10.0 (13 نوفمبر 2026) بحسب سجل التغييرات: AI-Find All الذي يجد أجسامًا مشابهة انطلاقًا من مربع مثال واحد، ومعاينة AI-Segment للنقرة التالية، وConvert To الذي يحوّل أقنعة الذكاء الاصطناعي إلى مضلعات قابلة للتحرير.
+- واجهة بـ 21 لغة، منها العربية واليابانية والكورية بحسب README.
+- تقول السياسة، المحدّثة آخر مرة في 3 ديسمبر 2026، إن التطبيق يتحقق من مفتاح الترخيص دون اتصال ولا يبحث عن تحديثات. لكنه يتصل بالإنترنت لتنزيل نماذج الذكاء الاصطناعي التي تختارها. تأتي الملفات من خادم Labelme المستضاف لدى Cloudflare أو، كبديل، من GitHub أو Hugging Face اللذين يريان عنوان IP الخاص بك.
+- بحسب السياسة، قياسات الاستخدام في التطبيق اختيارية. تشمل فتح التطبيق وحالة التجربة والنقر على الشراء وتفعيل الترخيص والأخطاء غير المتوقعة، وتُرسل إلى PostHog بمعرّف عشوائي، ويمكن إيقافها من قائمة التطبيق. يستخدم الموقع Google Analytics وPostHog، ويحفظ التسجيل بيانات المصدر. تعالج Paddle المدفوعات بص
+- **بحسب الجهة المطوّرة، الحزمة مفتوحة المصدر بلا رسوم ترخيص بموجب GPL-3.0، والتطبيق المستقل عملية شراء لمرة واحدة بموجب اتفاقية ترخيص الجهة المطوّرة.**
+- الحزمة مفتوحة المصدر: بلا رسوم ترخيص بحسب الجهة المطوّرة، وتُثبَّت عبر pip. تقول الجهة المطوّرة إن فيها أدوات التعليق ونماذج الذكاء الاصطناعي نفسها الموجودة في التطبيق.
+- التجربة والاسترداد: 3 أيام دون بطاقة ائتمان وبدون حزمة أدوات مجموعات البيانات. تقول صفحة الأسعار أن تراسل دعم الجهة المطوّرة خلال 14 يومًا من الدفع لطلب استرداد كامل، وتقول اتفاقية الترخيص إن الاسترداد ينهي ترخيص تلك الصفقة.
+- الأسعار بالدولار الأمريكي في صفحة أسعار الجهة المطوّرة، قُرئت في 23 ديسمبر 2026، وقد تُضاف ضريبة القيمة المضافة؛ وتُذكر Paddle معالجًا للمدفوعات. بحسب صفحة الأسعار، يغطي الترخيص الواحد شخصًا مسمّى على جميع حواسيبه الخاصة ويسمح بالاستخدام التجاري في أعمال التعليق ومجموعات البيانات الداخلية داخل مؤسست
+- مستخدمو Python الذين تكفيهم الحزمة مفتوحة المصدر وطرفية.
+- ما لم تتمكن PromptQuorum من التحقق منه
+- غير متحقَّق منه: أرقام الصفحة الرئيسية (أكثر من 920 ترخيصًا مدفوعًا وتقييم 4.9 من 146 مراجعة) هي أقوال الجهة المطوّرة؛ وبحسب الصفحة الرئيسية توجد المراجعات على Gumroad. لم تؤكدها PromptQuorum.
+- غير متحقَّق منه: مدة تلقي التطبيق المستقل للتحديثات. يصف README التطبيق بأنه «a one-time payment for lifetime access»، بينما تعرض صفحة الأسعار Pro بسنة من التحديثات وخطة Lifetime منفصلة.
+- **Labelme أداة تعليق لسطح المكتب لمستخدم واحد. لم تقارنه PromptQuorum عمليًا بالبدائل التالية.** مصدر تفاصيلها أوصافها على GitHub، وقد قُرئت في 23 ديسمبر 2026.
+- يعدّد دليل نشرته V7 عام 2022، وهي جهة تقدم منصة تعليق خاصة بها، حدودًا لـ Labelme: لا تعاون سهلًا، ولا تصديرًا إلى صيغ مثل YOLO، ولا إدارة لمجموعات البيانات. يذكر موقع الجهة المطوّرة الآن التصدير إلى YOLO ضمن حزمة Pro، ولم تختبر PromptQuorum أيًّا من هذه النقاط.
+- لا يتوقف شيء عن العمل. تحتفظ بكل إصدار صدر خلال سنة تحديثاتك، ويتحقق التطبيق من مفتاح الترخيص دون اتصال. بحسب صفحة الأسعار يمكنك التجديد لسنة أخرى بخصم 25% من لوحة التحكم أو التحويل إلى Pro Lifetime.
+- كيف أشغّل Labelme وأين تُحفظ ملفات التعليقات؟
+- بالنسبة إلى حزمة pip، يقول README أن تشغّل الأمر labelme لفتح النافذة، أو labelme متبوعًا باسم مجلد لفتح كل الصور فيه. ويذكر الخيار --output لاختيار مكان ملفات التعليقات والخيار --with-image-data لتضمين الصورة في ملف JSON. وبحسب موقع الجهة المطوّرة تُحفظ ملفات JSON بجانب الصور. التطبيق المستقل لا يح
+- هل يمكنني تحويل JSON من Labelme إلى COCO أو Pascal VOC؟
+- يذكر README تصدير مجموعات البيانات بصيغتي VOC وCOCO، ويضم مجلد المثال instance_segmentation السكربتين labelme2coco.py وlabelme2voc.py (قُرئ في 23 ديسمبر 2026). ويذكر دليل V7 لعام 2022 السكربتين نفسيهما. وبحسب موقع الجهة المطوّرة تصدّر حزمة Pro في التطبيق المستقل إلى YOLO وYOLO-OBB وPascal VOC.
+- ما أدوات التدريب التي تقرأ ملفات JSON من Labelme؟
+- تقول Ultralytics إن منصتها تقرأ ملفات JSON من Labelme مباشرة من مجلد مضغوط، بشرط أن يشير imagePath في كل ملف JSON إلى صورة داخل ملف zip. ويصف دليل Roboflow رفع تعليقات Labelme وتصديرها بصيغة COCO أو Pascal VOC. لم تجرّب PromptQuorum أيًّا منهما.
+- له سجل طويل، بنسخة أولى عام 2016 وcommit في المستودع في 23 ديسمبر 2026. ويقدّم أيضًا طريقًا مفتوح المصدر بلا رسوم ترخيص ومسودات ذكاء اصطناعي تعمل دون اتصال بحسب الجهة المطوّرة ومخرجات JSON بسيطة. ويُغني التطبيق المدفوع عن إعداد Python.
+- [موقع Labelme](https://labelme.io) — وصف الجهة المطوّرة للتطبيق ونماذج الذكاء الاصطناعي والوكلاء والاستخدام دون اتصال، قُرئ في 23 ديسمبر 2026.
+- [صفحة الأسعار](https://labelme.io/pricing) — الخطط والأسعار والتجربة والاسترداد وشروط الترخيص، قُرئ في 23 ديسمبر 2026.
+- [صفحة التنزيل](https://labelme.io/download) — التنزيلات لكل نظام والإصدار 7.11.1 وتنبيه Windows، قُرئ في 23 ديسمبر 2026.
+- [دليل التثبيت](https://www.labelme.io/docs/install-labelme-app) — خطوات التثبيت وتسجيل الدخول والتجربة ومفتاح الترخيص، قُرئ في 23 ديسمبر 2026.
+- [سجل التغييرات](https://labelme.io/changelog) — ميزة وكلاء الذكاء الاصطناعي في Pro وأدوات الأشكال وبنود 7.10.0 و7.11.0، قُرئ في 23 ديسمبر 2026.
+- [سياسة الخصوصية](https://labelme.io/privacy-policy) — تدفق البيانات وقياسات الاستخدام والوكلاء والمشغّل المقيم في اليابان؛ آخر تحديث 3 ديسمبر 2026، قُرئ في 23 ديسمبر 2026.
+- [اتفاقية الترخيص](https://labelme.io/eula) — نطاق الترخيص والقيود وتراخيص النماذج والقانون الحاكم؛ بتاريخ 22 ديسمبر 2026، قُرئ في 23 ديسمبر 2026.
+- [صفحة حول](https://labelme.io/about) — خلفية الجهة المطوّرة وتاريخ المصدر المفتوح، قُرئ في 23 ديسمبر 2026.
+- [مستودع Labelme على GitHub](https://github.com/wkentaro/labelme) — وصف المشروع وترخيص GPL-3.0 وآخر commit وREADME وسكربتات الأمثلة، قُرئ في 23 ديسمبر 2026.
+- [الإصدار v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — رقم أحدث إصدار وتاريخه، قُرئ في 23 ديسمبر 2026.
+- [صفحة الحزمة على PyPI](https://pypi.org/project/labelme/) — أحدث إصدار ومتطلب Python، قُرئ في 23 ديسمبر 2026.
+- [مستودع CVAT](https://github.com/cvat-ai/cvat) و[مستودع Label Studio](https://github.com/HumanSignal/label-studio) و[مستودع X-AnyLabeling](https://github.com/CVHub520/X-AnyLabeling) — تراخيص البدائل وأوصافها، قُرئ في 23 ديسمبر 2026.
+- [دليل V7 عن Labelme](https://v7labs.com/blog/labelme-guide) — دليل إنجليزي لعام 2022 يعدّد حدود Labelme، قُرئ في 23 ديسمبر 2026.
+- [دليل Roboflow عن Labelme](https://blog.roboflow.com/labelme/) — دليل إنجليزي لتثبيت Labelme وتحويل JSON إلى COCO أو Pascal VOC، قُرئ في 23 ديسمبر 2026.
+- [Ultralytics Platform: استيراد تعليقات Labelme](https://docs.ultralytics.com/ar/platform/integrations/labelme) — يذكر أن المنصة تقرأ JSON من Labelme مباشرة، قُرئ في 23 ديسمبر 2026.
+- Labelme 리뷰: 이미지 어노테이션, 설치, 오프라인 AI
+- Labelme는 이미지에 다각형, 사각형, 점 같은 어노테이션을 그리고 편집해 컴퓨터 비전 모델용 학습 데이터를 준비하는 데스크톱 도구입니다. 라이선스 비용이 없다고 제작사가 밝힌 오픈소스 Python 패키지와 유료 독립 실행형 앱, 두 가지 형태가 있습니다. 제작사는 AI 모델이 사용자의 컴퓨터에서 오프라인으로 도형 초안을 만든다고 설명합니다. 이 리뷰는 제작사의 웹사이트와 정책, GitHub 저장소와 릴리스를 바탕으로 2026년 12월 23일에 읽은 내용입니다. PromptQuorum은 이 앱을 직접 테스트하지 않았습니다.
+- Labelme 리뷰: 이미지 어노테이션 도구의 pip·앱 설치, JSON 출력, 제작사가 밝힌 오프라인 AI, 가격, 개인정보. 직접 테스트하지 않았습니다.
+- Labelme는 내 컴퓨터에서 이미지에 어노테이션을 붙이는 도구로, 제작사에 따르면 오프라인 SAM 초안과 AI 에이전트용 MCP 연동을 제공합니다. 오픈소스 패키지와 유료 앱이 있습니다.
+- **Labelme는 macOS, Windows, Linux용 이미지 어노테이션 도구로, 어노테이션을 JSON 파일로 저장합니다.** 제작사에 따르면 오프라인 AI 모델이 도형 초안을 만들고, 유료 앱이 AI 에이전트 연동을 더합니다. 소스 코드는 GPL-3.0입니다. PromptQuorum은 테스트하지 않았습니다.
+- 두 가지 형태: 제작사에 따르면 라이선스 비용이 없는 오픈소스 패키지(GPL-3.0)와 제작사 라이선스 계약에 따른 유료 독립 실행형 앱.
+- 제작사에 따르면 일곱 가지 도형 도구, 플래그, 메모를 제공하며 출력은 일반 JSON 파일입니다.
+- 버전 7.11.1이 최신 릴리스(2026년 11월 25일)이고 GitHub에 2026년 12월 23일 커밋이 표시되어, 방치된 프로젝트 경고는 해당되지 않습니다.
+- 독립 실행형 앱을 내려받으려면 labelme.io 계정으로 로그인해야 하며, 라이선스 키를 입력하기 전까지 3일 체험판으로 동작합니다.
+- 오픈소스 패키지는 제작사에 따르면 라이선스 비용이 없지만 Python 환경 설정이 필요하고, 독립 실행형 앱은 일회성 구매입니다.
+- PromptQuorum은 앱을 테스트하지 않았고, 출처에는 RAM이나 GPU 최소 요구 사항이 나와 있지 않지만 7.11.0 변경 내역은 AI가 이제 GPU에서 실행된다고 설명합니다.
+- 버전 7.11.1은 2026년 11월 25일에 공개되었으며 GitHub 최신 릴리스이고, PyPI에도 같은 버전이 올라와 있습니다. pip 패키지 버전 7은 Python 3.12 이상이 필요하고 PySide6(Qt6)를 사용하며, README에 따르면 v6.3.x 계열은 중대한 수정만 받습니다.
+- 다운로드 페이지에는 Apple Silicon 및 Intel Mac용 .dmg, Microsoft Store 등록 페이지, Windows x64용 .msi 설치 프로그램과 포터블 EXE, Linux x64용 AppImage가 나열되어 있습니다. 설치 가이드는 포터블 EXE를 베타로 표시합니다. 가이드는 다운로드에 로그인이 필요하다고 표시합니다. Windows에서 "Windows의 PC 보호" 경고가 나타날 수 있으며, 제작사는 게시자에 "Kentaro Wada"가 포함되어 있는지 확인하고 Windows 보안을 끄지 말라고 안내합니다.
+- 설치 가이드는 Labelme가 지원 종료되지 않은 운영체제 버전을 지원한다고 설명합니다. AI 모델 가중치는 처음 사용할 때 내려받으며 내려받는 크기는 나와 있지 않습니다. 망 분리 환경에 대해 제작사 홈페이지는 연결된 컴퓨터에서 모델을 먼저 내려받거나 지원팀에 오프라인 팩을 요청하라고 안내합니다. 7.11.0 변경 내역은 SAM 3 텍스트 프롬프트가 8초에서 1초로 줄었고 AI가 이제 사용자의 GPU에서 실행된다고 설명하지만 GPU 모델은 밝히지 않습니다.
+- 최소 사양 기재 없음, 7.11.0: AI는 GPU에서 실행
+- 7.10.0(2026년 11월 13일)에서 추가된 AI 도구(변경 내역 기준): 예시 상자 하나로 비슷한 객체를 찾는 AI-Find All, 다음 클릭의 미리보기를 보여 주는 AI-Segment, AI 마스크를 편집 가능한 다각형으로 바꾸는 Convert To.
+- 21개 언어 인터페이스로, README에 따르면 한국어, 일본어, 독일어가 포함됩니다. README의 예시는 LANG=ja_JP.UTF-8 labelme처럼 LANG 환경 변수로 언어를 지정합니다.
+- 2026년 12월 3일에 마지막으로 갱신된 처리방침은 앱이 라이선스 키를 오프라인으로 확인하고 업데이트를 확인하지 않는다고 밝힙니다. 다만 사용자가 선택한 AI 모델을 내려받기 위해서는 온라인으로 연결합니다. 파일은 Cloudflare에 호스팅된 Labelme 서버에서, 대체 경로로는 GitHub 또는 Hugging Face에서 오며, 이들은 사용자의 IP 주소를 볼 수 있습니다.
+- 처리방침에 따르면 앱 원격 측정은 선택 사항입니다. 앱 실행, 체험 상태, 구매 버튼 클릭, 라이선스 활성화, 예기치 않은 오류가 대상이며 임의의 ID로 PostHog에 전송되고 앱 메뉴에서 끌 수 있습니다. 웹사이트는 Google Analytics와 PostHog를 사용하고, 가입 시 유입 경로 정보가 저장됩니다. 결제는 Paddle이 판매 대행자로서 처리합니다. 처리방침은 운영자가 일본에 기반을 두고 있으며 위탁 업체가 미국을 포함한 다른 나라에서도 데이터를 처리한다고 밝힙니다.
+- **제작사에 따르면 오픈소스 패키지는 GPL-3.0으로 라이선스 비용이 없고, 독립 실행형 앱은 제작사 라이선스 계약에 따른 일회성 구매입니다.**
+- 오픈소스 패키지: 제작사에 따르면 라이선스 비용이 없으며 pip으로 설치합니다. 제작사는 어노테이션 도구와 AI 모델이 앱과 같다고 설명합니다.
+- 체험과 환불: 신용카드 없이 3일간 체험(데이터셋 툴킷 제외). 가격 페이지는 결제 후 14일 이내에 제작사 지원팀에 이메일로 요청하면 전액 환불된다고 설명하며, 라이선스 계약은 환불하면 해당 구매의 라이선스가 종료된다고 밝힙니다.
+- 가격은 제작사 가격 페이지에 표시된 미국 달러 기준이며 2026년 12월 23일에 읽은 내용이고, 부가가치세가 붙을 수 있으며 결제 처리업체로 Paddle이 명시되어 있습니다. 가격 페이지에 따르면 라이선스 하나는 실명 사용자 1인이 본인의 모든 컴퓨터에서 쓸 수 있고, 본인 조직 안의 어노테이션과 데이터셋 작업에 한해 상업적 사용을 허용합니다. 라이선스 계약의 날짜는 2026년 12월 22일입니다. 라이선스 계약은 앱의 재판매, 재배포, 리버스 엔지니어링을 금지합니다. 계약은 GPL-3.0이 소스 코드와 PyPI 패키지에 적용되고
+- 오픈소스 패키지와 터미널로 충분한 Python 사용자.
+- 확인하지 못함: 홈페이지의 수치(유료 라이선스 920건 이상, 리뷰 146건 평점 4.9)는 제작사 자체 주장이며, 홈페이지에 따르면 리뷰는 Gumroad에 있습니다. PromptQuorum은 이를 확인하지 않았습니다.
+- 확인하지 못함: 독립 실행형 앱이 얼마나 오래 업데이트를 받는지. README는 앱을 \"a one-time payment for lifetime access\"라고 부르지만, 가격 페이지는 Pro를 1년 업데이트 포함으로, 별도의 Lifetime 플랜을 따로 나열합니다.
+- **Labelme는 1인용 데스크톱 어노테이션 도구입니다. PromptQuorum은 아래 대안들과 직접 비교해 보지 않았습니다.** 대안의 정보는 각 GitHub 설명에서 가져왔으며 2026년 12월 23일에 읽은 내용입니다.
+- 독자적인 어노테이션 플랫폼을 제공하는 V7이 2022년에 공개한 가이드는 Labelme의 한계로 손쉬운 협업이 없고, YOLO 같은 형식으로 내보낼 수 없으며, 데이터셋 관리가 없다는 점을 꼽습니다. 제작사 사이트는 이제 YOLO 내보내기를 Pro 툴킷에 나열하며, PromptQuorum은 이 가운데 어느 것도 테스트하지 않았습니다.
+- 작동이 멈추는 것은 없습니다. 업데이트 기간 중 나온 모든 릴리스를 계속 사용할 수 있고, 앱은 라이선스 키를 오프라인으로 확인합니다. 가격 페이지에 따르면 대시보드에서 25% 할인된 가격으로 1년을 연장하거나 Pro Lifetime으로 전환할 수 있습니다.
+- Labelme는 어떻게 시작하며 어노테이션 파일은 어디에 저장됩니까?
+- pip 패키지의 경우 README는 labelme를 실행하면 창이 열리고, labelme 뒤에 폴더 이름을 붙이면 그 폴더의 모든 이미지가 열린다고 안내합니다. 어노테이션 파일 위치를 고르는 --output과 이미지를 JSON에 포함하는 --with-image-data 옵션도 나열합니다. 제작사 사이트에 따르면 JSON 파일은 이미지 옆에 저장됩니다. 독립 실행형 앱은 터미널이 필요하지 않습니다.
+- Labelme JSON을 COCO나 Pascal VOC로 변환할 수 있습니까?
+- README는 VOC와 COCO 형식 데이터셋 내보내기를 나열하며, examples/instance_segmentation 폴더에 labelme2coco.py와 labelme2voc.py 스크립트가 있습니다(2026년 12월 23일에 읽음). V7의 2022년 가이드도 같은 두 스크립트를 언급합니다. 제작사 사이트에 따르면 독립 실행형 앱의 Pro 툴킷은 YOLO, YOLO-OBB, Pascal VOC로 내보냅니다.
+- 어떤 학습 도구가 Labelme JSON 파일을 읽습니까?
+- Ultralytics에 따르면 Ultralytics Platform은 각 JSON 파일의 imagePath가 zip 안의 이미지를 가리키는 한 압축 폴더에서 Labelme JSON 파일을 직접 읽습니다. Roboflow 가이드는 Labelme 어노테이션을 업로드해 COCO나 Pascal VOC로 내보내는 방법을 설명합니다. PromptQuorum은 어느 쪽도 시도하지 않았습니다.
+- 2016년 첫 버전이 나온 오랜 이력이 있고, 저장소에는 2026년 12월 23일 커밋이 있습니다. 라이선스 비용이 없는 오픈소스 경로, 제작사 설명에 따른 오프라인 AI 초안, 일반 JSON 출력도 제공합니다. 유료 앱은 Python 설정을 없애 줍니다.
+- [Labelme 웹사이트](https://labelme.io) — 앱, AI 모델, 에이전트, 오프라인 사용에 대한 제작사의 설명, 2026년 12월 23일에 읽은 자료.
+- [가격 페이지](https://labelme.io/pricing) — 플랜, 가격, 체험, 환불, 라이선스 조건, 2026년 12월 23일에 읽은 자료.
+- [다운로드 페이지](https://labelme.io/download) — 운영체제별 다운로드, 버전 7.11.1, Windows 안내, 2026년 12월 23일에 읽은 자료.
+- [설치 가이드](https://www.labelme.io/docs/install-labelme-app) — 설치 단계, 로그인, 체험, 라이선스 키, 2026년 12월 23일에 읽은 자료.
+- [변경 내역](https://labelme.io/changelog) — Pro의 AI 에이전트 기능, 도형 도구, 7.10.0과 7.11.0 항목, 2026년 12월 23일에 읽은 자료.
+- [개인정보 처리방침](https://labelme.io/privacy-policy) — 데이터 흐름, 원격 측정, 에이전트, 일본에 기반을 둔 운영자, 2026년 12월 3일 갱신, 2026년 12월 23일에 읽은 자료.
+- [라이선스 계약](https://labelme.io/eula) — 라이선스 범위, 제한, 모델 라이선스, 준거법, 2026년 12월 22일자, 2026년 12월 23일에 읽은 자료.
+- [소개 페이지](https://labelme.io/about) — 제작자 배경과 오픈소스 역사, 2026년 12월 23일에 읽은 자료.
+- [Labelme GitHub 저장소](https://github.com/wkentaro/labelme) — 프로젝트 설명, GPL-3.0 라이선스, 최근 커밋, README, 예제 스크립트, 2026년 12월 23일에 읽은 자료.
+- [릴리스 v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 최신 릴리스 버전과 날짜, 2026년 12월 23일에 읽은 자료.
+- [PyPI 패키지 페이지](https://pypi.org/project/labelme/) — 최신 버전과 Python 요구 사항, 2026년 12월 23일에 읽은 자료.
+- [CVAT 저장소](https://github.com/cvat-ai/cvat), [Label Studio 저장소](https://github.com/HumanSignal/label-studio), [X-AnyLabeling 저장소](https://github.com/CVHub520/X-AnyLabeling) — 대안의 라이선스와 설명, 2026년 12월 23일에 읽은 자료.
+- [V7의 Labelme 가이드](https://v7labs.com/blog/labelme-guide) — Labelme의 한계를 나열한 2022년 영문 가이드, 2026년 12월 23일에 읽은 자료.
+- [Roboflow의 Labelme 가이드](https://blog.roboflow.com/labelme/) — Labelme 설치와 JSON의 COCO·Pascal VOC 변환을 설명하는 영문 가이드, 2026년 12월 23일에 읽은 자료.
+- [Ultralytics Platform: Labelme 어노테이션 가져오기](https://docs.ultralytics.com/ko/platform/integrations/labelme) — Platform이 Labelme JSON을 직접 읽는다고 설명, 2026년 12월 23일에 읽은 자료.

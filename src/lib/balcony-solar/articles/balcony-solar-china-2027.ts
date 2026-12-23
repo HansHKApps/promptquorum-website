@@ -105,7 +105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The 2026 figure is a forecast, not a count; PromptQuorum found no 2026 installation data. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) quotes a Trina Household representative saying the balcony PV market is still at an early stage without clear installation and acceptance standards. OFweek names Germany\'s more than 1 million registered systems (mid-2025) as the reference for where China\'s market could head; that comparison is the author\'s framing, not a finding of this page.',
         ],
         callouts: [
-          { type: 'warning', text: 'The figures for 2024 to 2026 come from Trina\'s household brand alone (reported by OFweek on 25 May 2026); no official or independent statistic was found, and the 2026 figure is a projection.' },
+          { type: 'warning', text: 'The figures for 2024 to 2026 come from Trina\'s household brand alone (reported by OFweek on 25 May 2026); no official or independent statistic was found, and OFweek reports all three as the brand\'s own expectation, not as counts.' },
         ],
       },
       demandBarriers: {
@@ -244,7 +244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Die Zahl für 2026 ist eine Prognose, keine Zählung; PromptQuorum fand keine Installationsdaten für 2026. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) zitiert eine Vertreterin oder einen Vertreter von Trina Household mit der Aussage, der Markt für Balkon-PV stehe noch am Anfang und es gebe keine klaren Installations- und Abnahmestandards. OFweek nennt Deutschlands mehr als 1 Million registrierte Anlagen (Mitte 2025) als Referenz dafür, wohin sich Chinas Markt entwickeln könnte; dieser Vergleich ist die Darstellung des Autors, kein Befund dieser Seite.',
         ],
         callouts: [
-          { type: 'warning', text: 'Die Zahlen für 2024 bis 2026 stammen allein von der Haushaltsmarke von Trina (von OFweek am 25. Mai 2026 berichtet); eine amtliche oder unabhängige Statistik wurde nicht gefunden, und die Zahl für 2026 ist eine Projektion.' },
+          { type: 'warning', text: 'Die Zahlen für 2024 bis 2026 stammen allein von der Haushaltsmarke von Trina (von OFweek am 25. Mai 2026 berichtet); eine amtliche oder unabhängige Statistik wurde nicht gefunden, und OFweek berichtet alle drei als Erwartung der Marke selbst, nicht als Zählung.' },
         ],
       },
       demandBarriers: {
@@ -383,7 +383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La cifra de 2026 es una previsión, no un recuento; PromptQuorum no encontró datos de instalaciones de 2026. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cita a un representante de Trina Household que afirma que el mercado de solar de balcón sigue en una fase temprana, sin normas claras de instalación y recepción. OFweek cita los más de 1 millón de sistemas registrados en Alemania (mediados de 2025) como referencia de hacia dónde podría ir el mercado chino; esa comparación es el planteamiento del autor, no una conclusión de esta página.',
         ],
         callouts: [
-          { type: 'warning', text: 'Las cifras de 2024 a 2026 proceden únicamente de la marca de solar residencial de Trina (recogidas por OFweek el 25 de mayo de 2026); no se encontró ninguna estadística oficial ni independiente, y la cifra de 2026 es una proyección.' },
+          { type: 'warning', text: 'Las cifras de 2024 a 2026 proceden únicamente de la marca de solar residencial de Trina (recogidas por OFweek el 25 de mayo de 2026); no se encontró ninguna estadística oficial ni independiente, y OFweek recoge las tres como expectativa de la propia marca, no como recuento.' },
         ],
       },
       demandBarriers: {
@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le chiffre de 2026 est une prévision, pas un décompte ; PromptQuorum n\'a pas trouvé de données d\'installations pour 2026. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cite un représentant de Trina Household qui affirme que le marché du solaire de balcon en est à ses débuts, sans normes claires d\'installation et de réception. OFweek cite les plus d\'un million de systèmes enregistrés en Allemagne (mi-2025) comme repère de la direction que pourrait prendre le marché chinois ; cette comparaison est celle de l\'auteur, pas une conclusion de cette page.',
         ],
         callouts: [
-          { type: 'warning', text: 'Les chiffres de 2024 à 2026 viennent uniquement de la marque de photovoltaïque résidentiel de Trina (rapportés par OFweek le 25 mai 2026) ; aucune statistique officielle ou indépendante n\'a été trouvée, et le chiffre de 2026 est une projection.' },
+          { type: 'warning', text: 'Les chiffres de 2024 à 2026 viennent uniquement de la marque de photovoltaïque résidentiel de Trina (rapportés par OFweek le 25 mai 2026) ; aucune statistique officielle ou indépendante n\'a été trouvée, et OFweek rapporte les trois comme l\'attente de la marque elle-même, pas comme un décompte.' },
         ],
       },
       demandBarriers: {
@@ -661,7 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'رقم 2026 توقع وليس عدًّا؛ ولم تجد PromptQuorum بيانات تركيبات لعام 2026. وتنقل [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) عن ممثل لـ Trina Household أن سوق الطاقة الشمسية للشرفات ما زالت في مرحلة مبكرة ولا توجد معايير واضحة للتركيب والاستلام. وتورد OFweek أكثر من مليون نظام مسجل في ألمانيا (منتصف 2025) مرجعًا لاتجاه محتمل للسوق الصينية؛ وهذه المقارنة من طرح الكاتب وليست استنتاجًا لهذه الصفحة.',
         ],
         callouts: [
-          { type: 'warning', text: 'أرقام 2024-2026 مصدرها الوحيد توقع علامة Trina للأنظمة الكهروضوئية المنزلية (نقلته OFweek في 25 مايو 2026)؛ ولم يُعثر على إحصاء رسمي أو مستقل، ورقم 2026 توقع.' },
+          { type: 'warning', text: 'أرقام 2024-2026 مصدرها الوحيد توقع علامة Trina للأنظمة الكهروضوئية المنزلية (نقلته OFweek في 25 مايو 2026)؛ ولم يُعثر على إحصاء رسمي أو مستقل، وتنقل OFweek الأرقام الثلاثة بوصفها توقع العلامة نفسها لا عدًّا فعليًا.' },
         ],
       },
       demandBarriers: {
@@ -800,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026年の数字は集計ではなく見通しです。PromptQuorumは2026年の設置データを見つけられませんでした。[China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)は、Trina Householdの担当者が、バルコニー太陽光市場はまだ初期段階で、設置や検収の明確な規格がないと述べたと伝えています。OFweekは、ドイツで登録されたシステムが100万台を超えたこと（2025年半ば）を、中国市場の行き先の目安として挙げています。この比較は筆者の見立てであり、このページの結論ではありません。',
         ],
         callouts: [
-          { type: 'warning', text: '2024〜2026年の数字は、天合富家（Trinaの家庭用太陽光ブランド）の見通し（OFweek、2026年5月25日報道）のみに基づきます。公式または独立した統計は見つからず、2026年の数字は見通しです。' },
+          { type: 'warning', text: '2024〜2026年の数字は、天合富家（Trinaの家庭用太陽光ブランド）の見通し（OFweek、2026年5月25日報道）のみに基づきます。公式または独立した統計は見つからず、OFweekは3年分とも同ブランド自身の見通しとして報じており、実数ではありません。' },
         ],
       },
       demandBarriers: {
@@ -939,7 +939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026년 수치는 집계가 아니라 전망입니다. PromptQuorum은 2026년 설치 데이터를 찾지 못했습니다. [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)는 Trina Household 담당자가 베란다 태양광 시장은 아직 초기이며 설치·검수의 명확한 표준이 없다고 말했다고 전합니다. OFweek은 독일에 등록된 시스템이 100만 대를 넘었다는 점(2025년 중반)을 중국 시장이 향할 수 있는 방향의 참고로 듭니다. 이 비교는 저자의 구도이며 이 페이지의 결론이 아닙니다.',
         ],
         callouts: [
-          { type: 'warning', text: '2024~2026년 수치는 Trina 가정용 태양광 브랜드의 전망(OFweek, 2026년 5월 25일 보도)에서만 나옵니다. 공식 또는 독립된 통계는 찾지 못했으며 2026년 수치는 전망입니다.' },
+          { type: 'warning', text: '2024~2026년 수치는 Trina 가정용 태양광 브랜드의 전망(OFweek, 2026년 5월 25일 보도)에서만 나옵니다. 공식 또는 독립된 통계는 찾지 못했으며 OFweek은 세 수치 모두를 해당 브랜드 자체의 전망으로 전하며 집계가 아닙니다.' },
         ],
       },
       demandBarriers: {
@@ -1079,7 +1079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O número de 2026 é uma previsão, não uma contagem; a PromptQuorum não encontrou dados de instalações de 2026. O [China City Daily](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html) cita um representante da Trina Household que afirma que o mercado de solar de varanda ainda está em fase inicial, sem normas claras de instalação e recebimento. A OFweek cita os mais de 1 milhão de sistemas registrados na Alemanha (meados de 2025) como referência de para onde o mercado chinês poderia ir; essa comparação é enquadramento do autor, não conclusão desta página.',
         ],
         callouts: [
-          { type: 'warning', text: 'Os números de 2024 a 2026 vêm apenas da marca de solar residencial da Trina (relatados pela OFweek em 25 de maio de 2026); nenhuma estatística oficial ou independente foi encontrada, e o número de 2026 é uma projeção.' },
+          { type: 'warning', text: 'Os números de 2024 a 2026 vêm apenas da marca de solar residencial da Trina (relatados pela OFweek em 25 de maio de 2026); nenhuma estatística oficial ou independente foi encontrada, e a OFweek relata os três como expectativa da própria marca, não como contagem.' },
         ],
       },
       demandBarriers: {
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '2026年的数字是预测，不是统计；PromptQuorum没有找到2026年的装机量数据。[中国城市报](https://paper.people.com.cn/zgcsb/pc/content/202609/21/content_30182336.html)引述天合富家相关负责人的话，称阳台光伏市场仍处早期，安装和验收尚无明确标准。OFweek把德国登记的系统超过100万套（2025年年中）作为中国市场可能走向的参照；这一比较是作者的角度，不是本页的结论。',
         ],
         callouts: [
-          { type: 'warning', text: '2024至2026年的数字仅出自天合富家（天合光能旗下户用光伏品牌）的预测（OFweek，2026年5月25日报道）；未找到官方或独立统计，2026年的数字是预测。' },
+          { type: 'warning', text: '2024至2026年的数字仅出自天合富家（天合光能旗下户用光伏品牌）的预测（OFweek，2026年5月25日报道）；未找到官方或独立统计，OFweek将三个数字均作为该品牌自身的预期转述，并非统计数。' },
         ],
       },
       demandBarriers: {
