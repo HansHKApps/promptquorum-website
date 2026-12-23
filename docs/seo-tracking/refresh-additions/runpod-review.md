@@ -1,0 +1,658 @@
+
+## 2026-12-23 (vs origin/main)
+- Runpod rents NVIDIA GPUs by the second, either as Pods (a GPU container you control) or as Serverless endpoints (workers that scale to zero). If you are comparing the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers) for running open-weight models, Runpod\'s pricing page, read on
+- Runpod review: Pods vs Serverless, Secure Cloud prices as listed by Runpod, per-second billing, storage costs and refund terms to check before you top up.
+- Runpod: per-second GPU billing, Pods and Serverless, Secure Cloud rates, storage costs and refund terms, read from Runpod\'s own documentation.
+- **According to Runpod\'s pricing page (read on 23 December 2026), Runpod rents GPUs per second as Pods or Serverless; an RTX 4090 Pod is $0.89/hr.** PromptQuorum did not test it; per Runpod\'s docs: 8.4/10, held back by non-refundable credits and storage fees. → [Check Runpod GPU pricing](https://ww
+- Yes for renting GPUs by the hour or second without a contract, with caveats on cost control and data sensitivity. According to Runpod\'s docs and pricing page, read on 23 December 2026 (PromptQuorum did not test this), Pods give you a GPU container, Serverless runs workers that scale to zero with a 
+- Pods (Runpod pricing page): RTX 4090 $0.89/hr, H100 SXM $4.39/hr, H200 $5.29/hr
+- Serverless (per hour): 24 GB GPUs from $0.75, H100 80 GB $5.89, scaling to zero when idle
+- Billing: per second, no ingress or egress fees; credits are non-refundable under Runpod\'s terms
+- Storage is billed separately: network volume $0.09/GB/month, volume disk $0.20/GB/month while stopped
+- Runpod rents NVIDIA GPUs billed per second, as Pods for persistent work or Serverless endpoints that scale to zero; per its docs, Community Cloud no longer accepts new hosts.
+- Instead of buying a graphics card, you rent one over the internet and pay only for the seconds it runs. A Pod is a rented machine you log in to. Serverless is a rented machine that switches itself on when a request arrives and off when it is idle. Secure Cloud is the data-center tier; Community Clou
+- You are comfortable paying Secure Cloud rates; the pricing page, read on 23 December 2026, lists no Community Cloud rates
+- You process sensitive personal data and need certification scope confirmed for your own workload (Runpod says compliance coverage can vary by workload, region and provider)
+- RTX 4090 Pod from $0.89/hr (Secure Cloud)
+- **PromptQuorum assessment, based on Runpod\'s own pricing page, documentation and terms, read on 23 December 2026 — not a hands-on lab test of the service.** Scores reflect fit for running or fine-tuning open-weight LLMs.
+- Per-second billing and a wide GPU range; idle storage adds up
+- Secure Cloud in T3/T4 data centers; a stopped Pod\'s GPU can be taken
+- Pricing page lists RTX A5000 up to B300
+- Detailed docs on billing, storage and Serverless; release notes to 9 December 2026
+- Runpod sells GPU time per second, in two products: Pods and Serverless (pricing page, read on 23 December 2026)
+- Pods on the pricing page: RTX 4090 $0.89/hr, A100 PCIe $2.09/hr, H100 SXM $4.39/hr, H200 $5.29/hr; no Community Cloud rates are listed
+- Storage is separate: network volume $0.09/GB/month, volume disk $0.20/GB/month while the Pod is stopped
+- Runpod\'s docs say you can start with as little as $10 and a new Pod needs one hour of credits; credits are non-refundable, and a Pod with no network volume is terminated if the balance reaches zero
+- Secure Cloud runs in T3/T4 data centers; Runpod\'s docs say Community Cloud no longer accepts new hosts, and its security docs do not describe Community Cloud
+- **Use Runpod if you want to rent a specific GPU by the second, and you are willing to watch storage charges and your credit balance.** Its pricing page, read on 23 December 2026, lists Pod GPUs from the RTX A5000 to the B300, with an RTX 4090 at $0.89/hr. For a one-off fine-tuning run or a weekend o
+- Individual providers (Runpod: "vetted"); closed to new hosts
+- **Cold starts:** per Runpod\'s Serverless pricing docs, a worker is billed from start until it fully stops, including cold start and model loading into GPU memory; image pull time and a scaled-down idle worker are not billed. Runpod documents FlashBoot as retaining worker state after spin-down for f
+- **Active workers:** the default is 0. Setting 1 or more removes cold starts but, per the docs, incurs charges continuously, including when there are no jobs. Defaults per the docs: idle timeout 5 seconds (console), max workers 3.
+- **Docker:** per the docs, Runpod runs Docker for you, so you cannot spin up your own Docker instance or use Docker Compose on a Pod.
+- **Stopped Pods:** per the docs, stopping a Pod releases the GPU; if another user rents it while the Pod is stopped, the GPU is occupied when you restart. Runpod recommends network volumes so data can move to another Pod.
+- **Pods are priced per GPU per hour and billed per second; the pricing page lists Secure Cloud rates only, with no Community Cloud column.** All prices are USD from [Runpod\'s pricing page](https://www.runpod.io/pricing), read on 23 December 2026 (the page is dated 15 December 2026), and can change.
+- **Storage:** container disk $0.10/GB/month (not charged while a Pod is stopped, per the docs); volume disk $0.10 while running and $0.20 while stopped; network volume $0.09 standard and $0.14 high-performance. Runpod\'s Serverless docs still list $0.07 and $0.05, so Runpod\'s own pages differ; confi
+- **Global volumes:** per Runpod\'s docs, the first 100 GB is free, then $0.09/GB/month, plus request fees of $0.005 per 1,000 write and list requests and $0.0005 per 1,000 read requests; file semantics are limited (no file locking).
+- **Arithmetic, not a quote:** an 8-hour RTX 4090 session is 8 × $0.89 = $7.12. A 100 GB network volume at $0.09 is $9.00 per month whether or not a Pod is running, and a 100 GB volume disk on a stopped Pod is $20.00 per month.
+- **Credits:** prepaid; the billing docs say there is no formal minimum and you can start with as little as $10, prepaid cards must deposit at least $100 per transaction, and a new Pod needs at least one hour of credits for its configuration. Runpod\'s terms state that, except as set out in them, all 
+- **Zero balance:** running Pods are stopped. A Pod with a network volume keeps its data; a Pod without one is terminated and its data cannot be recovered. Network volume storage keeps accruing while Pods are stopped, and the volume may eventually be deleted.
+- **Traffic and limits:** the docs state no ingress or egress fees. The default spending limit is $80 per hour across all resources and rises with account usage.
+- **No spot tier:** Runpod\'s pricing FAQ says it does not offer spot or preemptible instances; the docs say savings plans can no longer be purchased.
+- **Facts only, from Runpod\'s documentation, compliance page and terms, read on 23 December 2026: payment is prepaid credit, Secure Cloud is hosted in T3/T4 data centers, and Community Cloud uses individual compute providers.** PromptQuorum has not audited Runpod or its hosts.
+- **Billing model:** prepaid credits; per-second billing for compute and storage; credits cannot be withdrawn, and the terms (last updated March 24, 2026) state that, except as set out in them, all fees are non-refundable; auto-pay needs a saved card.
+- **Where hardware comes from:** Secure Cloud runs in T3/T4 data centers. Community Cloud connects individual compute providers to users through what Runpod calls a vetted, peer-to-peer system; Runpod\'s docs say it no longer accepts new hosts, while existing Community Cloud resources remain available
+- **Host responsibility:** the terms say Runpod has no responsibility for the actions of hosts and makes no specific uptime warranties for Community Cloud offerings.
+- **Certifications:** Runpod\'s compliance page says it has completed SOC 2 Type II and SOC 3 examinations and holds an ISO/IEC 27001:2022 certificate (valid to 26 August 2029) for its information-security management system, and that coverage can vary by workload, region, provider and deployment model
+- **GDPR:** the docs state GDPR compliance for data processed in European data center regions and list no specific locations. The privacy policy (last updated August 7, 2025) says Runpod is headquartered in the United States and that personal data may be transferred to and processed there.
+- **Refunds and credits:** none beyond the terms\' non-refundable statement above; Runpod\'s docs say savings plans are deprecated and existing ones are non-refundable.
+- Wide GPU range, from the RTX A5000 to the B300 on the pricing page
+- Clear Pod price list: hourly rate, VRAM and per-second billing for each GPU
+- Stopped-Pod volume disk costs $0.20/GB/month; network storage accrues even with no Pod running
+- Community Cloud is closed to new hosts and has no rates on the pricing page; the security docs do not describe it
+- A stopped Pod\'s GPU can be rented by someone else, so a restart may need a different GPU
+- **Create an account on [runpod.io](https://www.runpod.io/), add prepaid credits, then pick a Pod template or deploy a Serverless endpoint.** Check the live prices before you commit; the figures here were read on 23 December 2026.
+- Step 1: create a Runpod account and add credits (the docs say you can start with as little as $10, a new Pod needs one hour of credits, and prepaid cards need $100 per transaction).
+- Step 2: pick a GPU from the model-fit table above; keep sensitive data on Secure Cloud, since Community Cloud no longer takes new hosts and its security is not described.
+- **This review was not hands-on tested by PromptQuorum.** PromptQuorum did not rent GPUs, run benchmarks, or measure tokens per second or cold-start times for this page. It is built from Runpod\'s own pages, read on 23 December 2026.
+- **Provider-stated:** prices, billing granularity, storage types, defaults, terms and security statements from [Runpod pricing](https://www.runpod.io/pricing), [Pod pricing docs](https://docs.runpod.io/pods/pricing), [billing docs](https://docs.runpod.io/get-started/billing-information), [Pods overvi
+- **Latest vendor update read:** Runpod\'s [release notes](https://docs.runpod.io/release-notes) list their newest entry on 9 December 2026 (Pod lifecycle controls and Ray Clusters in beta). Runpod is a cloud service, so there is no app version to date.
+- **Not verified:** data-center location per Pod, Community Cloud security posture, Serverless per-second rates beyond the pricing page, and FlashBoot cold-start timings.
+- The Runpod pricing page, read on 23 December 2026, lists the RTX 4090 at $0.89 per hour for a Pod. Serverless lists 24 GB class GPUs separately; the 4090 is $1.34 per hour there. The page lists no Community Cloud rate for it. Prices can change, so check the live page.
+- Per Runpod\'s docs, Secure Cloud runs in T3/T4 data centers aimed at production use, while Community Cloud connects individual compute providers to users through what Runpod describes as a vetted, peer-to-peer system. Runpod says it no longer accepts new hosts for Community Cloud, its pricing page l
+- Compute and storage are billed per second from prepaid credits, with no ingress or egress fees. The billing docs say you can start with as little as $10, a new Pod needs one hour of credits and prepaid cards must deposit at least $100 per transaction; Runpod\'s terms state that fees are non-refundab
+- The docs say FlashBoot reduces cold starts by retaining worker state after spin-down, allowing faster revival than a fresh boot. Runpod\'s product page claims sub-200 ms cold starts and the docs publish no timing numbers; PromptQuorum did not measure any.
+- No. The pricing page, read on 23 December 2026, lists container disk at $0.10 per GB per month, volume disk at $0.10 while running and $0.20 while stopped, and network storage at $0.09 (standard) or $0.14 (high-performance) per GB per month. Runpod\'s Serverless docs still show $0.07 and $0.05 for n
+- Runpod\'s security and compliance page states GDPR compliance for data processed in European data center regions, without listing locations, and its compliance page says it maintains a GDPR program. PromptQuorum has not audited this; review the data processing terms before using personal data. Wheth
+- The billing docs say credits are non-refundable, cannot be withdrawn once deposited, and can only be used for Runpod services; Runpod\'s terms state that, except as set out in them, all fees are non-refundable. Add only what you expect to use. This is not legal advice; consumer rights depend on wher
+- Does Runpod still offer Community Cloud?
+- Per Runpod\'s Choose a Pod docs, read on 23 December 2026, Runpod is no longer accepting new hosts for Community Cloud, and existing Community Cloud resources remain available. The pricing page lists no Community Cloud rates, so check what the console offers before planning around it. PromptQuorum d
+- What happens to my GPU when I stop a Pod?
+- Per Runpod\'s docs, stopping a Pod releases the GPU, and you are still charged for volume disk storage while it is stopped. If another user rents the GPU in the meantime, it is occupied when you restart. Runpod recommends network volumes so your data can move to another Pod. PromptQuorum did not tes
+- Runpod Review: Pricing, Pods vs Serverless and Real Costs
+- Runpod rents NVIDIA GPUs billed per second, as Pods or Serverless endpoints. According to its pricing page, read on 23 December 2026, an RTX 4090 Pod costs $0.89/hr on Secure Cloud; the page lists no Community Cloud rates. Credits are prepaid and, per Runpod\'s terms, non-refundable. PromptQuorum\'s
+- Runpod Rezension: Preise, Pods vs. Serverless, Kosten
+- Runpod Rezension: Preise, Pods, Serverless, Kosten
+- Runpod vermietet NVIDIA-GPUs sekundengenau, entweder als Pods (ein GPU-Container, den Sie selbst steuern) oder als Serverless-Endpunkte (Worker, die auf null skalieren). Wer die [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) für Open-Weight-Modelle vergleicht: Die Preissei
+- Runpod-Rezension: Pods vs. Serverless, Secure-Cloud-Preise laut Runpod, Abrechnung pro Sekunde, Speicherkosten und Erstattungsregeln vor dem Aufladen.
+- Runpod: sekundengenaue GPU-Abrechnung, Pods und Serverless, Secure-Cloud-Preise, Speicherkosten und Erstattungsregeln, gelesen in der Runpod-Dokumentation.
+- **Laut der Preisseite von Runpod (gelesen am 23. Dezember 2026) vermietet Runpod GPUs sekundengenau als Pods oder Serverless; ein RTX-4090-Pod kostet 0,89 $/Std.** PromptQuorum hat es nicht getestet; nach der Runpod-Dokumentation 8,4/10, gebremst durch nicht erstattbares Guthaben und Speichergebühre
+- Ja, um GPUs ohne Vertrag stunden- oder sekundenweise zu mieten, mit Vorbehalten bei Kostenkontrolle und Datensensibilität. Laut Runpod-Dokumentation und Preisseite (gelesen am 23. Dezember 2026; PromptQuorum hat es nicht getestet) bieten Pods einen GPU-Container, Serverless Worker, die auf null skal
+- Pods (Preisseite von Runpod): RTX 4090 0,89 $/Std., H100 SXM 4,39 $/Std., H200 5,29 $/Std.
+- Serverless (pro Stunde): 24-GB-GPUs ab 0,75 $, H100 80 GB 5,89 $, im Leerlauf Skalierung auf null
+- Abrechnung: pro Sekunde, keine Ingress- oder Egress-Gebühren; Guthaben ist laut Runpod-Bedingungen nicht erstattbar
+- Speicher wird separat berechnet: Netzwerk-Volume 0,09 $/GB/Monat, Volume-Disk 0,20 $/GB/Monat im gestoppten Zustand
+- Runpod vermietet NVIDIA-GPUs sekundengenau abgerechnet, als Pods für dauerhafte Arbeit oder als Serverless-Endpunkte, die auf null skalieren; laut Dokumentation nimmt Community Cloud keine neuen Hosts mehr auf.
+- Statt eine Grafikkarte zu kaufen, mieten Sie eine über das Internet und zahlen nur für die Sekunden, in denen sie läuft. Ein Pod ist eine gemietete Maschine, auf die Sie sich einloggen. Serverless ist eine gemietete Maschine, die sich bei einer Anfrage selbst einschaltet und im Leerlauf ausschaltet.
+- Sie zahlen gern Secure-Cloud-Preise; die Preisseite (gelesen am 23. Dezember 2026) nennt keine Community-Cloud-Preise
+- Sie verarbeiten sensible personenbezogene Daten und müssen den Zertifizierungsumfang für Ihre eigene Last klären (laut Runpod hängt die Compliance-Abdeckung von Workload, Region und Anbieter ab)
+- RTX-4090-Pod ab 0,89 $/Std. (Secure Cloud)
+- **Bewertung von PromptQuorum auf Grundlage der Preisseite, Dokumentation und Bedingungen von Runpod (gelesen am 23. Dezember 2026) – kein praktischer Labortest des Dienstes.** Die Werte zeigen die Eignung zum Betrieb oder Fine-Tuning von Open-Weight-LLMs.
+- Sekundenabrechnung und große GPU-Auswahl; Speicher im Leerlauf summiert sich
+- Secure Cloud in T3/T4-Rechenzentren; die GPU eines gestoppten Pods kann weg sein
+- Preisseite listet RTX A5000 bis B300
+- Ausführliche Doku zu Abrechnung, Speicher und Serverless; Release Notes bis 9. Dez. 2026
+- Flexible GPU-Miete; Speicher, Guthaben und Datensensibilität selbst im Blick behalten
+- Runpod verkauft GPU-Zeit pro Sekunde, in zwei Produkten: Pods und Serverless (Preisseite, gelesen am 23. Dezember 2026)
+- Pods laut Preisseite: RTX 4090 0,89 $/Std., A100 PCIe 2,09 $/Std., H100 SXM 4,39 $/Std., H200 5,29 $/Std.; Community-Cloud-Preise sind nicht aufgeführt
+- Speicher kostet extra: Netzwerk-Volume 0,09 $/GB/Monat, Volume-Disk 0,20 $/GB/Monat, solange der Pod gestoppt ist
+- Laut Runpod-Dokumentation kann man mit nur 10 $ starten, und ein neuer Pod braucht Guthaben für eine Stunde; Guthaben ist nicht erstattbar, und ein Pod ohne Netzwerk-Volume wird bei Guthaben null beendet
+- Secure Cloud läuft in T3/T4-Rechenzentren; laut Runpod-Dokumentation nimmt Community Cloud keine neuen Hosts mehr auf, und die Sicherheitsdoku beschreibt sie nicht
+- **Nutzen Sie Runpod, wenn Sie eine bestimmte GPU sekundengenau mieten wollen und bereit sind, Speichergebühren und Ihr Guthaben im Blick zu behalten.** Die Preisseite (gelesen am 23. Dezember 2026) listet Pod-GPUs von der RTX A5000 bis zur B300, die RTX 4090 mit 0,89 $/Std. Für einen einmaligen Fine
+- Einzelne Anbieter (Runpod: „geprüft“); keine neuen Hosts mehr
+- **Kaltstarts:** Laut der Serverless-Preisdokumentation von Runpod wird ein Worker vom Start bis zum vollständigen Stopp abgerechnet, einschließlich Kaltstart und Laden des Modells in den GPU-Speicher; das Abrufen des Images und ein heruntergefahrener Leerlauf-Worker werden nicht berechnet. Runpod be
+- **Aktive Worker:** Der Standard ist 0. Ein Wert ab 1 beseitigt Kaltstarts, verursacht laut Dokumentation aber dauerhaft Kosten, auch wenn keine Jobs anliegen. Standardwerte laut Dokumentation: Leerlauf-Timeout 5 Sekunden (Konsole), maximal 3 Worker.
+- **Docker:** Laut Dokumentation betreibt Runpod Docker für Sie, daher können Sie auf einem Pod keine eigene Docker-Instanz starten und kein Docker Compose verwenden.
+- **Gestoppte Pods:** Laut Dokumentation gibt das Stoppen eines Pods die GPU frei; mietet sie in der Zwischenzeit ein anderer Nutzer, ist sie beim Neustart belegt. Runpod empfiehlt Netzwerk-Volumes, damit Daten auf einen anderen Pod wechseln können.
+- **Pods werden pro GPU und Stunde bepreist und sekundengenau abgerechnet; die Preisseite listet nur Secure-Cloud-Preise, ohne Community-Cloud-Spalte.** Alle Preise in USD von der [Preisseite von Runpod](https://www.runpod.io/pricing), gelesen am 23. Dezember 2026 (Seite datiert 15. Dezember 2026); Än
+- **Speicher:** Container-Disk 0,10 $/GB/Monat (laut Dokumentation bei gestopptem Pod nicht berechnet); Volume-Disk 0,10 $ im Betrieb und 0,20 $ im gestoppten Zustand; Netzwerk-Volume 0,09 $ Standard und 0,14 $ Hochleistung. Die Serverless-Dokumentation nennt noch 0,07 $ und 0,05 $, Runpods eigene Sei
+- **Globale Volumes:** Laut Runpod-Dokumentation sind die ersten 100 GB kostenlos, danach 0,09 $/GB/Monat, zuzüglich Anfragegebühren von 0,005 $ pro 1.000 Schreib- und Listenanfragen und 0,0005 $ pro 1.000 Leseanfragen; die Dateisemantik ist eingeschränkt (kein Dateisperren).
+- **Rechenbeispiel, kein Angebot:** Eine 8-Stunden-Sitzung mit der RTX 4090 kostet 8 × 0,89 $ = 7,12 $. Ein 100-GB-Netzwerk-Volume zu 0,09 $ kostet 9,00 $ pro Monat, egal ob ein Pod läuft, und eine 100-GB-Volume-Disk eines gestoppten Pods 20,00 $ pro Monat.
+- **Guthaben:** vorausbezahlt; laut Abrechnungsdokumentation gibt es kein formales Minimum, man kann mit nur 10 $ starten, Prepaid-Karten müssen mindestens 100 $ pro Transaktion einzahlen, und ein neuer Pod braucht Guthaben für mindestens eine Stunde seiner Konfiguration. Laut Runpod-Bedingungen sind 
+- **Guthaben null:** Laufende Pods werden gestoppt. Ein Pod mit Netzwerk-Volume behält seine Daten; ein Pod ohne Netzwerk-Volume wird beendet, und seine Daten sind nicht wiederherstellbar. Der Netzwerk-Volume-Speicher läuft weiter auf, während Pods gestoppt sind, und das Volume kann irgendwann gelösch
+- **Datenverkehr und Limits:** Laut Dokumentation keine Ingress- oder Egress-Gebühren. Das Standard-Ausgabenlimit liegt bei 80 $ pro Stunde über alle Ressourcen und steigt mit der Kontonutzung.
+- **Kein Spot-Tarif:** Laut FAQ der Preisseite bietet Runpod keine Spot- oder unterbrechbaren Instanzen; laut Dokumentation können Savings Plans nicht mehr gekauft werden.
+- **Nur Fakten, aus Runpods Dokumentation, Compliance-Seite und Bedingungen (gelesen am 23. Dezember 2026): Bezahlt wird mit Guthaben, Secure Cloud liegt in T3/T4-Rechenzentren, Community Cloud nutzt einzelne Compute-Anbieter.** PromptQuorum hat Runpod und dessen Hosts nicht geprüft.
+- **Abrechnungsmodell:** Guthaben im Voraus; Abrechnung pro Sekunde für Compute und Speicher; Guthaben kann nicht ausgezahlt werden, und laut den Bedingungen (zuletzt aktualisiert am 24. März 2026) sind Entgelte, soweit dort nichts anderes steht, nicht erstattbar; Auto-Pay braucht eine gespeicherte Ka
+- **Woher die Hardware kommt:** Die Secure Cloud läuft in T3/T4-Rechenzentren. Die Community Cloud verbindet einzelne Compute-Anbieter mit Nutzern über ein System, das Runpod als geprüft und Peer-to-Peer beschreibt; laut Dokumentation nimmt Runpod keine neuen Hosts mehr auf, bestehende Community-Cloud
+- **Verantwortung der Hosts:** Laut den Bedingungen trägt Runpod keine Verantwortung für das Handeln der Hosts und gibt keine spezifischen Verfügbarkeitszusagen für Community-Cloud-Angebote.
+- **Zertifizierungen:** Laut Compliance-Seite hat Runpod SOC-2-Type-II- und SOC-3-Prüfungen abgeschlossen und hält ein ISO/IEC-27001:2022-Zertifikat (gültig bis 26. August 2029) für sein Informationssicherheits-Managementsystem; die Abdeckung kann je nach Workload, Region, Anbieter und Bereitstellungs
+- **DSGVO:** Die Dokumentation gibt DSGVO-Konformität für Daten an, die in europäischen Rechenzentrumsregionen verarbeitet werden, und nennt keine konkreten Standorte. Laut Datenschutzerklärung (zuletzt aktualisiert am 7. August 2025) hat Runpod seinen Sitz in den Vereinigten Staaten, und personenbezo
+- **Erstattungen und Guthaben:** nichts über die obige Aussage der Bedingungen zur Nichterstattung hinaus; laut Runpod-Dokumentation sind Savings Plans veraltet, und bestehende sind nicht erstattbar.
+- Große GPU-Auswahl, auf der Preisseite von der RTX A5000 bis zur B300
+- Übersichtliche Pod-Preisliste: Stundenpreis, VRAM und Sekundenabrechnung je GPU
+- Volume-Disk eines gestoppten Pods kostet 0,20 $/GB/Monat; Netzwerkspeicher läuft auch ohne Pod auf
+- Community Cloud ist für neue Hosts geschlossen und hat keine Preise auf der Preisseite; die Sicherheitsdoku beschreibt sie nicht
+- Die GPU eines gestoppten Pods kann von anderen gemietet werden; ein Neustart braucht dann evtl. eine andere GPU
+- **Erstellen Sie ein Konto auf [runpod.io](https://www.runpod.io/), laden Sie Guthaben auf und wählen Sie dann eine Pod-Vorlage oder stellen Sie einen Serverless-Endpunkt bereit.** Prüfen Sie vor der Entscheidung die aktuellen Preise; die Angaben hier wurden am 23. Dezember 2026 gelesen.
+- Schritt 1: Runpod-Konto erstellen und Guthaben aufladen (laut Dokumentation reichen 10 $ zum Start, ein neuer Pod braucht Guthaben für eine Stunde, Prepaid-Karten brauchen 100 $ pro Transaktion).
+- Schritt 2: GPU anhand der Modell-Tabelle oben wählen; sensible Daten gehören in die Secure Cloud, da Community Cloud keine neuen Hosts mehr aufnimmt und ihre Sicherheit nicht beschrieben ist.
+- **Diese Rezension wurde von PromptQuorum nicht praktisch getestet.** PromptQuorum hat für diese Seite keine GPUs gemietet, keine Benchmarks ausgeführt und weder Token pro Sekunde noch Kaltstartzeiten gemessen. Sie beruht auf Runpods eigenen Seiten, gelesen am 23. Dezember 2026.
+- **Vom Anbieter angegeben:** Preise, Abrechnungsgranularität, Speichertypen, Standardwerte, Bedingungen und Sicherheitsaussagen aus [Runpod-Preise](https://www.runpod.io/pricing), [Pod-Preisdoku](https://docs.runpod.io/pods/pricing), [Abrechnungsdoku](https://docs.runpod.io/get-started/billing-inform
+- **Letztes Anbieter-Update gelesen:** Die [Release Notes](https://docs.runpod.io/release-notes) von Runpod nennen den neuesten Eintrag am 9. Dezember 2026 (Pod-Lifecycle-Steuerung und Ray Clusters als Beta). Runpod ist ein Cloud-Dienst, daher gibt es keine App-Version zu datieren.
+- **Nicht verifiziert:** Rechenzentrumsstandort je Pod, Sicherheitslage der Community Cloud, Serverless-Sekundenpreise über die Preisseite hinaus und FlashBoot-Kaltstartzeiten.
+- Die Preisseite von Runpod (gelesen am 23. Dezember 2026) listet die RTX 4090 mit 0,89 $ pro Stunde für einen Pod. Serverless führt 24-GB-GPUs separat; die 4090 kostet dort 1,34 $ pro Stunde. Einen Community-Cloud-Preis nennt die Seite dafür nicht. Preise können sich ändern, prüfen Sie die aktuelle S
+- Laut Runpod-Dokumentation läuft Secure Cloud in T3/T4-Rechenzentren für den Produktivbetrieb, während Community Cloud einzelne Compute-Anbieter mit Nutzern über ein System verbindet, das Runpod als geprüft und Peer-to-Peer beschreibt. Runpod nimmt dafür keine neuen Hosts mehr auf, die Preisseite nen
+- Compute und Speicher werden pro Sekunde vom Guthaben abgerechnet, ohne Ingress- oder Egress-Gebühren. Laut Abrechnungsdokumentation kann man mit nur 10 $ starten, ein neuer Pod braucht Guthaben für eine Stunde, und Prepaid-Karten müssen mindestens 100 $ pro Transaktion einzahlen; laut Runpod-Bedingu
+- Laut Dokumentation verringert FlashBoot Kaltstarts, indem der Worker-Zustand nach dem Herunterfahren erhalten bleibt und so schneller wieder anläuft als ein frischer Start. Die Produktseite von Runpod nennt Kaltstarts unter 200 ms, die Dokumentation veröffentlicht keine Zeiten; PromptQuorum hat nich
+- Ist Runpod-Speicher kostenlos?
+- Nein. Die Preisseite (gelesen am 23. Dezember 2026) listet Container-Disk mit 0,10 $ pro GB und Monat, Volume-Disk mit 0,10 $ im Betrieb und 0,20 $ im gestoppten Zustand sowie Netzwerkspeicher mit 0,09 $ (Standard) oder 0,14 $ (Hochleistung) pro GB und Monat. Die Serverless-Dokumentation nennt für N
+- Die Sicherheits- und Compliance-Seite von Runpod gibt DSGVO-Konformität für Daten an, die in europäischen Rechenzentrumsregionen verarbeitet werden, ohne Standorte zu nennen, und laut Compliance-Seite führt Runpod ein DSGVO-Programm. PromptQuorum hat das nicht geprüft; prüfen Sie vor der Nutzung per
+- Laut Abrechnungsdokumentation ist Guthaben nicht erstattbar, nach der Einzahlung nicht auszahlbar und nur für Runpod-Dienste nutzbar; laut Runpod-Bedingungen sind Entgelte, soweit dort nichts anderes steht, nicht erstattbar. Laden Sie nur auf, was Sie voraussichtlich nutzen. Das ist keine Rechtsbera
+- Bietet Runpod noch Community Cloud an?
+- Laut der Choose-a-Pod-Dokumentation von Runpod (gelesen am 23. Dezember 2026) nimmt Runpod keine neuen Hosts mehr für Community Cloud auf; bestehende Community-Cloud-Ressourcen bleiben verfügbar. Die Preisseite nennt keine Community-Cloud-Preise, prüfen Sie daher in der Konsole, was angeboten wird, 
+- Was passiert mit meiner GPU, wenn ich einen Pod stoppe?
+- Laut Runpod-Dokumentation gibt das Stoppen eines Pods die GPU frei, und für den Volume-Disk-Speicher fallen auch im gestoppten Zustand weiter Kosten an. Mietet ein anderer Nutzer die GPU in der Zwischenzeit, ist sie beim Neustart belegt. Runpod empfiehlt Netzwerk-Volumes, damit Ihre Daten auf einen 
+- Runpod Rezension: Preise, Pods vs. Serverless, Kosten
+- Runpod vermietet NVIDIA-GPUs sekundengenau abgerechnet, als Pods oder Serverless-Endpunkte. Laut seiner Preisseite (gelesen am 23. Dezember 2026) kostet ein RTX-4090-Pod 0,89 $/Std. in der Secure Cloud; Community-Cloud-Preise listet die Seite nicht. Guthaben ist im Voraus bezahlt und laut Runpod-Bed
+- Avis sur Runpod : prix, Pods vs Serverless, coûts réels
+- Avis sur Runpod : prix, Pods, Serverless, coûts réels
+- Runpod loue des GPU NVIDIA à la seconde, soit sous forme de Pods (un conteneur GPU que vous contrôlez), soit sous forme de points de terminaison Serverless (des workers qui redescendent à zéro). Si vous comparez les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) 
+- Avis sur Runpod : Pods vs Serverless, prix Secure Cloud selon Runpod, facturation à la seconde, stockage et remboursement avant de recharger.
+- Runpod : facturation GPU à la seconde, Pods et Serverless, tarifs Secure Cloud, coûts de stockage et remboursement, lus dans la documentation de Runpod.
+- **Selon la page de tarifs de Runpod (lue le 23 décembre 2026), Runpod loue des GPU à la seconde ; un Pod RTX 4090 coûte 0,89 $/h.** Non testé par PromptQuorum ; note 8,4/10 d\'après la documentation, freinée par les crédits non remboursables. → [Tarifs GPU de Runpod](https://www.runpod.io/pricing)
+- Oui pour louer des GPU à l\'heure ou à la seconde sans contrat, avec des réserves sur le contrôle des coûts et la sensibilité des données. Selon la documentation et la page de tarifs de Runpod (lues le 23 décembre 2026 ; PromptQuorum ne l\'a pas testé), les Pods fournissent un conteneur GPU, Serverl
+- Pods (page de tarifs de Runpod) : RTX 4090 0,89 $/h, H100 SXM 4,39 $/h, H200 5,29 $/h
+- Serverless (par heure) : GPU de 24 Go à partir de 0,75 $, H100 80 Go 5,89 $, retour à zéro au repos
+- Facturation : à la seconde, sans frais d\'entrée ni de sortie ; crédits non remboursables selon les conditions de Runpod
+- Le stockage est facturé à part : volume réseau 0,09 $/Go/mois, disque de volume 0,20 $/Go/mois à l\'arrêt
+- Runpod loue des GPU NVIDIA facturés à la seconde, en Pods pour un travail persistant ou en points de terminaison Serverless qui redescendent à zéro ; selon sa documentation, Community Cloud n\'accepte plus de nouveaux hôtes.
+- Au lieu d\'acheter une carte graphique, vous en louez une par Internet et ne payez que les secondes où elle tourne. Un Pod est une machine louée sur laquelle vous vous connectez. Serverless est une machine louée qui s\'allume seule à l\'arrivée d\'une requête et s\'éteint au repos. Secure Cloud est 
+- Vous acceptez les tarifs Secure Cloud ; la page de tarifs (lue le 23 décembre 2026) n\'indique aucun tarif Community Cloud
+- Vous traitez des données personnelles sensibles et devez faire confirmer le périmètre des certifications pour votre propre charge (Runpod indique que la couverture de conformité peut varier selon la charge, la région et le fournisseur)
+- Pod RTX 4090 à partir de 0,89 $/h (Secure Cloud)
+- **Évaluation de PromptQuorum, fondée sur la page de tarifs, la documentation et les conditions de Runpod (lues le 23 décembre 2026) — et non sur un test pratique en laboratoire du service.** Les notes reflètent l\'adéquation pour exécuter ou affiner des LLM à poids ouverts.
+- Facturation à la seconde et large choix de GPU ; le stockage inactif s\'accumule
+- Secure Cloud en centres T3/T4 ; le GPU d\'un Pod arrêté peut être repris
+- La page de tarifs liste de la RTX A5000 à la B300
+- Documentation détaillée sur la facturation, le stockage et Serverless ; notes de version jusqu\'au 9 déc. 2026
+- Location de GPU flexible ; stockage, crédits et sensibilité des données à surveiller
+- Runpod vend du temps GPU à la seconde, en deux produits : Pods et Serverless (page de tarifs, lue le 23 décembre 2026)
+- Pods sur la page de tarifs : RTX 4090 0,89 $/h, A100 PCIe 2,09 $/h, H100 SXM 4,39 $/h, H200 5,29 $/h ; aucun tarif Community Cloud n\'est indiqué
+- Le stockage est à part : volume réseau 0,09 $/Go/mois, disque de volume 0,20 $/Go/mois tant que le Pod est arrêté
+- Selon la documentation de Runpod, on peut commencer avec 10 $ seulement et un nouveau Pod exige une heure de crédits ; les crédits ne sont pas remboursables, et un Pod sans volume réseau est supprimé si le solde atteint zéro
+- Secure Cloud tourne dans des centres de données T3/T4 ; selon la documentation de Runpod, Community Cloud n\'accepte plus de nouveaux hôtes, et sa documentation de sécurité ne le décrit pas
+- **Utilisez Runpod si vous voulez louer un GPU précis à la seconde et que vous acceptez de surveiller les frais de stockage et votre solde de crédits.** Sa page de tarifs (lue le 23 décembre 2026) liste des GPU de Pod de la RTX A5000 à la B300, avec la RTX 4090 à 0,89 $/h. Pour un affinage ponctuel o
+- Fournisseurs individuels (Runpod : « sélectionnés ») ; plus de nouveaux hôtes
+- **Démarrages à froid :** selon la documentation tarifaire Serverless de Runpod, un worker est facturé du démarrage à l\'arrêt complet, y compris le démarrage à froid et le chargement du modèle en mémoire GPU ; le téléchargement de l\'image et un worker inactif réduit à zéro ne sont pas facturés. Run
+- **Workers actifs :** la valeur par défaut est 0. En définir 1 ou plus supprime les démarrages à froid mais, selon la documentation, entraîne une facturation continue, y compris sans tâche. Valeurs par défaut selon la documentation : délai d\'inactivité de 5 secondes (console), 3 workers maximum.
+- **Docker :** selon la documentation, Runpod exécute Docker pour vous ; vous ne pouvez donc pas lancer votre propre instance Docker ni utiliser Docker Compose sur un Pod.
+- **Pods arrêtés :** selon la documentation, arrêter un Pod libère le GPU ; si un autre utilisateur le loue pendant l\'arrêt, le GPU est occupé au redémarrage. Runpod recommande les volumes réseau pour que les données puissent passer sur un autre Pod.
+- **Les Pods sont tarifés par GPU et par heure et facturés à la seconde ; la page de tarifs ne liste que des tarifs Secure Cloud, sans colonne Community Cloud.** Tous les prix sont en USD, tirés de la [page de tarifs de Runpod](https://www.runpod.io/pricing), lue le 23 décembre 2026 (page datée du 15 
+- **Stockage :** disque de conteneur 0,10 $/Go/mois (non facturé à l\'arrêt du Pod, selon la documentation) ; disque de volume 0,10 $ en marche et 0,20 $ à l\'arrêt ; volume réseau 0,09 $ en standard et 0,14 $ en haute performance. La documentation Serverless affiche encore 0,07 $ et 0,05 $ : les page
+- **Volumes globaux :** selon la documentation de Runpod, les 100 premiers Go sont gratuits, puis 0,09 $/Go/mois, plus des frais de requêtes de 0,005 $ pour 1 000 requêtes d\'écriture et de liste et de 0,0005 $ pour 1 000 requêtes de lecture ; la sémantique des fichiers est limitée (pas de verrouillag
+- **Calcul, pas un devis :** une session de 8 heures sur RTX 4090 coûte 8 × 0,89 $ = 7,12 $. Un volume réseau de 100 Go à 0,09 $ coûte 9,00 $ par mois, qu\'un Pod tourne ou non, et un disque de volume de 100 Go sur un Pod arrêté 20,00 $ par mois.
+- **Crédits :** prépayés ; selon la documentation de facturation, il n\'y a pas de minimum formel et on peut commencer avec 10 $ seulement, les cartes prépayées doivent déposer au moins 100 $ par transaction, et un nouveau Pod exige au moins une heure de crédits pour sa configuration. Selon les condit
+- **Solde à zéro :** les Pods en cours sont arrêtés. Un Pod avec volume réseau conserve ses données ; un Pod sans volume réseau est supprimé et ses données sont irrécupérables. Le stockage du volume réseau continue d\'être facturé tant que les Pods sont arrêtés, et le volume peut finir par être suppri
+- **Trafic et limites :** la documentation indique l\'absence de frais d\'entrée et de sortie. La limite de dépenses par défaut est de 80 $ par heure pour toutes les ressources et augmente avec l\'usage du compte.
+- **Pas d\'offre spot :** la FAQ tarifaire de Runpod indique que Runpod ne propose pas d\'instances spot ou préemptibles ; selon la documentation, les plans d\'économies ne peuvent plus être achetés.
+- **Faits uniquement, tirés de la documentation, de la page de conformité et des conditions de Runpod (lues le 23 décembre 2026) : le paiement se fait par crédits prépayés, Secure Cloud est hébergé dans des centres de données T3/T4 et Community Cloud utilise des fournisseurs de calcul individuels.** P
+- **Modèle de facturation :** crédits prépayés ; facturation à la seconde pour le calcul et le stockage ; les crédits ne peuvent pas être retirés et, selon les conditions (dernière mise à jour le 24 mars 2026), sauf disposition contraire tous les frais ne sont pas remboursables ; le paiement automatiq
+- **Origine du matériel :** Secure Cloud tourne dans des centres de données T3/T4. Community Cloud met en relation des fournisseurs de calcul individuels et des utilisateurs via ce que Runpod appelle un système pair à pair sélectionné ; selon la documentation, Runpod n\'accepte plus de nouveaux hôtes,
+- **Responsabilité des hôtes :** selon les conditions, Runpod n\'assume aucune responsabilité pour les actes des hôtes et ne donne aucune garantie de disponibilité spécifique pour les offres Community Cloud.
+- **Certifications :** la page de conformité de Runpod indique avoir achevé les examens SOC 2 Type II et SOC 3 et détenir un certificat ISO/IEC 27001:2022 (valable jusqu\'au 26 août 2029) pour son système de management de la sécurité de l\'information, avec une couverture pouvant varier selon la charg
+- **RGPD :** la documentation affirme la conformité au RGPD pour les données traitées dans les régions de centres de données européens, sans citer d\'emplacements précis. Selon la politique de confidentialité (dernière mise à jour le 7 août 2025), Runpod a son siège aux États-Unis et des données perso
+- **Remboursements et crédits :** rien au-delà de la mention de non-remboursement des conditions ci-dessus ; selon la documentation de Runpod, les plans d\'économies sont abandonnés et les plans existants ne sont pas remboursables.
+- Large choix de GPU, de la RTX A5000 à la B300 sur la page de tarifs
+- Liste de prix de Pods claire : tarif horaire, VRAM et facturation à la seconde par GPU
+- Le disque de volume d\'un Pod arrêté coûte 0,20 $/Go/mois ; le stockage réseau continue de courir sans Pod
+- Community Cloud est fermé aux nouveaux hôtes et sans tarif sur la page de tarifs ; la documentation de sécurité ne le décrit pas
+- Le GPU d\'un Pod arrêté peut être loué par quelqu\'un d\'autre ; un redémarrage peut exiger un autre GPU
+- **Créez un compte sur [runpod.io](https://www.runpod.io/), ajoutez des crédits prépayés, puis choisissez un modèle de Pod ou déployez un point de terminaison Serverless.** Vérifiez les prix en direct avant de vous engager ; les chiffres ici ont été lus le 23 décembre 2026.
+- Étape 1 : créez un compte Runpod et ajoutez des crédits (selon la documentation, on peut commencer avec 10 $ seulement, un nouveau Pod exige une heure de crédits et les cartes prépayées demandent 100 $ par transaction).
+- Étape 2 : choisissez un GPU dans le tableau d\'adéquation des modèles ci-dessus ; gardez les données sensibles sur Secure Cloud, car Community Cloud n\'accepte plus de nouveaux hôtes et sa sécurité n\'est pas décrite.
+- **Cet avis n\'a pas été testé en pratique par PromptQuorum.** PromptQuorum n\'a pas loué de GPU, exécuté de benchmarks ni mesuré de jetons par seconde ou de temps de démarrage à froid pour cette page. Il repose sur les pages de Runpod, lues le 23 décembre 2026.
+- **Déclaré par le fournisseur :** prix, granularité de facturation, types de stockage, valeurs par défaut, conditions et déclarations de sécurité tirés de [tarifs Runpod](https://www.runpod.io/pricing), [documentation des prix des Pods](https://docs.runpod.io/pods/pricing), [documentation de facturat
+- **Dernière mise à jour du fournisseur lue :** les [notes de version](https://docs.runpod.io/release-notes) de Runpod listent leur entrée la plus récente au 9 décembre 2026 (contrôles du cycle de vie des Pods et Ray Clusters en bêta). Runpod est un service cloud : il n\'y a pas de version d\'applicat
+- **Non vérifié :** emplacement des centres de données par Pod, posture de sécurité de Community Cloud, tarifs Serverless à la seconde au-delà de la page de tarifs et délais de démarrage à froid de FlashBoot.
+- Combien coûte une RTX 4090 chez Runpod ?
+- La page de tarifs de Runpod (lue le 23 décembre 2026) liste la RTX 4090 à 0,89 $ par heure pour un Pod. Serverless liste séparément les GPU de la classe 24 Go ; la 4090 y est à 1,34 $ par heure. La page n\'indique aucun tarif Community Cloud pour elle. Les prix peuvent changer : consultez la page en
+- Selon la documentation de Runpod, Secure Cloud tourne dans des centres de données T3/T4 destinés à la production, tandis que Community Cloud met en relation des fournisseurs de calcul individuels et des utilisateurs via ce que Runpod décrit comme un système pair à pair sélectionné. Runpod n\'accepte
+- Le calcul et le stockage sont facturés à la seconde sur des crédits prépayés, sans frais d\'entrée ni de sortie. Selon la documentation de facturation, on peut commencer avec 10 $ seulement, un nouveau Pod exige une heure de crédits et les cartes prépayées doivent déposer au moins 100 $ par transact
+- Selon la documentation, FlashBoot réduit les démarrages à froid en conservant l\'état du worker après l\'arrêt, ce qui permet un redémarrage plus rapide qu\'un démarrage à neuf. La page produit de Runpod annonce des démarrages à froid sous 200 ms et la documentation ne publie aucun chiffre ; PromptQ
+- Non. La page de tarifs (lue le 23 décembre 2026) liste le disque de conteneur à 0,10 $ par Go et par mois, le disque de volume à 0,10 $ en marche et 0,20 $ à l\'arrêt, et le stockage réseau à 0,09 $ (standard) ou 0,14 $ (haute performance) par Go et par mois. La documentation Serverless affiche enco
+- La page de sécurité et de conformité de Runpod affirme la conformité au RGPD pour les données traitées dans les régions de centres de données européens, sans citer d\'emplacements, et sa page de conformité indique un programme RGPD. PromptQuorum ne l\'a pas audité ; examinez les conditions de traite
+- Puis-je obtenir le remboursement de crédits Runpod inutilisés ?
+- Selon la documentation de facturation, les crédits ne sont pas remboursables, ne peuvent pas être retirés une fois déposés et ne servent qu\'aux services Runpod ; selon les conditions de Runpod, sauf disposition contraire, tous les frais ne sont pas remboursables. N\'ajoutez que ce que vous comptez 
+- Runpod propose-t-il encore Community Cloud ?
+- Selon la documentation Choose a Pod de Runpod (lue le 23 décembre 2026), Runpod n\'accepte plus de nouveaux hôtes pour Community Cloud, et les ressources Community Cloud existantes restent disponibles. La page de tarifs n\'indique aucun tarif Community Cloud : vérifiez ce que propose la console avan
+- Que devient mon GPU quand j\'arrête un Pod ?
+- Selon la documentation de Runpod, arrêter un Pod libère le GPU, et le stockage du disque de volume reste facturé pendant l\'arrêt. Si un autre utilisateur loue le GPU entre-temps, il est occupé au redémarrage. Runpod recommande les volumes réseau pour que vos données puissent passer sur un autre Pod
+- Avis sur Runpod : prix, Pods vs Serverless, coûts réels
+- Runpod loue des GPU NVIDIA facturés à la seconde, en Pods ou en points de terminaison Serverless. Selon sa page de tarifs (lue le 23 décembre 2026), un Pod RTX 4090 coûte 0,89 $/h sur Secure Cloud ; la page n\'indique aucun tarif Community Cloud. Les crédits sont prépayés et, selon les conditions de
+- Análisis de Runpod: precios, Pods vs Serverless y costes
+- Análisis de Runpod: precios, Pods, Serverless, costes
+- Runpod alquila GPUs NVIDIA por segundos, ya sea como Pods (un contenedor con GPU que controlas tú) o como endpoints Serverless (workers que escalan a cero). Si estás comparando los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) para ejecutar modelos de pesos ab
+- Análisis de Runpod: Pods vs Serverless, precios de Secure Cloud según Runpod, facturación por segundo, almacenamiento y reembolsos antes de recargar.
+- Runpod: facturación de GPU por segundo, Pods y Serverless, tarifas de Secure Cloud, costes de almacenamiento y reembolsos, leídos en la documentación de Runpod.
+- **Según la página de precios de Runpod (leída el 23 de diciembre de 2026), Runpod alquila GPUs por segundo (Pods o Serverless); un Pod con RTX 4090 cuesta 0,89 $/h.** Sin pruebas de PromptQuorum; según los docs, 8,4/10, por créditos no reembolsables. → [Precios de GPU de Runpod](https://www.runpod.i
+- Sí para alquilar GPUs por horas o segundos sin contrato, con salvedades sobre el control de costes y la sensibilidad de los datos. Según los docs y la página de precios de Runpod (leídos el 23 de diciembre de 2026; PromptQuorum no lo probó), los Pods ofrecen un contenedor con GPU, Serverless ejecuta
+- Pods (página de precios de Runpod): RTX 4090 0,89 $/h, H100 SXM 4,39 $/h, H200 5,29 $/h
+- Serverless (por hora): GPUs de 24 GB desde 0,75 $, H100 80 GB 5,89 $, escalado a cero en reposo
+- Facturación: por segundo, sin cargos de entrada ni salida; los créditos no son reembolsables según los términos de Runpod
+- El almacenamiento se factura aparte: volumen de red 0,09 $/GB/mes, disco de volumen 0,20 $/GB/mes mientras está detenido
+- Runpod alquila GPUs NVIDIA facturadas por segundo, como Pods para trabajo persistente o endpoints Serverless que escalan a cero; según sus docs, Community Cloud ya no admite nuevos anfitriones.
+- En lugar de comprar una tarjeta gráfica, alquilas una por internet y pagas solo los segundos que funciona. Un Pod es una máquina alquilada a la que te conectas. Serverless es una máquina alquilada que se enciende sola cuando llega una petición y se apaga en reposo. Secure Cloud es el nivel de centro
+- Te vale pagar las tarifas de Secure Cloud; la página de precios (leída el 23 de diciembre de 2026) no lista tarifas de Community Cloud
+- Procesas datos personales sensibles y necesitas confirmar el alcance de las certificaciones para tu propia carga (Runpod indica que la cobertura de cumplimiento puede variar según la carga, la región y el proveedor)
+- Pod con RTX 4090 desde 0,89 $/h (Secure Cloud)
+- **Evaluación de PromptQuorum, basada en la página de precios, los docs y los términos de Runpod (leídos el 23 de diciembre de 2026); no es una prueba práctica de laboratorio del servicio.** Las puntuaciones reflejan la idoneidad para ejecutar o ajustar LLM de pesos abiertos.
+- Facturación por segundo y gran variedad de GPU; el almacenamiento inactivo suma
+- Secure Cloud en centros T3/T4; la GPU de un Pod detenido puede ocuparse
+- La página de precios lista de la RTX A5000 a la B300
+- Docs detallados de facturación, almacenamiento y Serverless; notas de versión hasta el 9 dic. 2026
+- Alquiler flexible de GPU; vigila almacenamiento, créditos y sensibilidad de datos
+- Runpod vende tiempo de GPU por segundo, en dos productos: Pods y Serverless (página de precios, leída el 23 de diciembre de 2026)
+- Pods en la página de precios: RTX 4090 0,89 $/h, A100 PCIe 2,09 $/h, H100 SXM 4,39 $/h, H200 5,29 $/h; no se listan tarifas de Community Cloud
+- El almacenamiento va aparte: volumen de red 0,09 $/GB/mes, disco de volumen 0,20 $/GB/mes mientras el Pod está detenido
+- Los docs de Runpod dicen que puedes empezar con solo 10 $ y que un Pod nuevo necesita una hora de créditos; los créditos no son reembolsables y un Pod sin volumen de red se termina si el saldo llega a cero
+- Secure Cloud funciona en centros de datos T3/T4; según los docs de Runpod, Community Cloud ya no admite nuevos anfitriones y su documentación de seguridad no lo describe
+- **Usa Runpod si quieres alquilar una GPU concreta por segundos y estás dispuesto a vigilar los cargos de almacenamiento y tu saldo de créditos.** Su página de precios (leída el 23 de diciembre de 2026) lista GPUs de Pod desde la RTX A5000 hasta la B300, con la RTX 4090 a 0,89 $/h. Para un ajuste fin
+- Proveedores individuales (Runpod: «verificados»); sin nuevos anfitriones
+- **Arranques en frío:** según los docs de precios de Serverless de Runpod, un worker se factura desde que arranca hasta que se detiene del todo, incluido el arranque en frío y la carga del modelo en la memoria de la GPU; la descarga de la imagen y un worker inactivo reducido a cero no se facturan. Ru
+- **Workers activos:** el valor por defecto es 0. Fijar 1 o más elimina los arranques en frío pero, según los docs, genera cargos continuos, incluso cuando no hay trabajos. Valores por defecto según los docs: tiempo de espera inactivo de 5 segundos (consola), máximo de 3 workers.
+- **Docker:** según los docs, Runpod ejecuta Docker por ti, así que no puedes lanzar tu propia instancia de Docker ni usar Docker Compose en un Pod.
+- **Pods detenidos:** según los docs, detener un Pod libera la GPU; si otro usuario la alquila mientras tanto, estará ocupada cuando reinicies. Runpod recomienda los volúmenes de red para que los datos puedan pasar a otro Pod.
+- **Los Pods se tarifan por GPU y hora y se facturan por segundo; la página de precios lista solo tarifas de Secure Cloud, sin columna de Community Cloud.** Todos los precios son USD de la [página de precios de Runpod](https://www.runpod.io/pricing), leída el 23 de diciembre de 2026 (la página está fe
+- **Almacenamiento:** disco de contenedor 0,10 $/GB/mes (no se cobra con el Pod detenido, según los docs); disco de volumen 0,10 $ en marcha y 0,20 $ detenido; volumen de red 0,09 $ estándar y 0,14 $ de alto rendimiento. Los docs de Serverless aún listan 0,07 $ y 0,05 $, así que las páginas de Runpod 
+- **Volúmenes globales:** según los docs de Runpod, los primeros 100 GB son gratis, luego 0,09 $/GB/mes, más cargos por peticiones de 0,005 $ por cada 1.000 de escritura y listado y 0,0005 $ por cada 1.000 de lectura; la semántica de archivos es limitada (sin bloqueo de archivos).
+- **Aritmética, no un presupuesto:** una sesión de 8 horas con la RTX 4090 son 8 × 0,89 $ = 7,12 $. Un volumen de red de 100 GB a 0,09 $ cuesta 9,00 $ al mes tanto si hay un Pod en marcha como si no, y un disco de volumen de 100 GB en un Pod detenido, 20,00 $ al mes.
+- **Créditos:** prepago; los docs de facturación dicen que no hay mínimo formal y que puedes empezar con solo 10 $, que las tarjetas prepago deben depositar al menos 100 $ por transacción y que un Pod nuevo necesita al menos una hora de créditos para su configuración. Según los términos de Runpod, sal
+- **Saldo cero:** los Pods en ejecución se detienen. Un Pod con volumen de red conserva sus datos; uno sin volumen se termina y sus datos no se pueden recuperar. El almacenamiento del volumen de red sigue acumulando cargos mientras los Pods están detenidos, y el volumen puede acabar eliminándose.
+- **Tráfico y límites:** los docs indican que no hay cargos de entrada ni salida. El límite de gasto por defecto es de 80 $ por hora entre todos los recursos y sube con el uso de la cuenta.
+- **Sin nivel spot:** la FAQ de precios de Runpod dice que no ofrece instancias spot ni interrumpibles; según los docs, los planes de ahorro ya no se pueden comprar.
+- **Solo hechos, de los docs, la página de cumplimiento y los términos de Runpod (leídos el 23 de diciembre de 2026): el pago es crédito prepago, Secure Cloud está alojado en centros de datos T3/T4 y Community Cloud usa proveedores de cómputo individuales.** PromptQuorum no ha auditado a Runpod ni a s
+- **Modelo de facturación:** créditos prepago; facturación por segundo del cómputo y el almacenamiento; los créditos no se pueden retirar y, según los términos (última actualización el 24 de marzo de 2026), salvo lo que ellos establecen, todas las tarifas no son reembolsables; el pago automático neces
+- **Origen del hardware:** Secure Cloud funciona en centros de datos T3/T4. Community Cloud conecta a proveedores de cómputo individuales con los usuarios mediante lo que Runpod llama un sistema entre pares verificado; según los docs, Runpod ya no admite nuevos anfitriones y los recursos existentes de
+- **Responsabilidad de los anfitriones:** según los términos, Runpod no asume responsabilidad por los actos de los anfitriones y no da garantías específicas de disponibilidad para las ofertas de Community Cloud.
+- **Certificaciones:** la página de cumplimiento de Runpod dice que ha completado los exámenes SOC 2 Tipo II y SOC 3 y que tiene un certificado ISO/IEC 27001:2022 (válido hasta el 26 de agosto de 2029) para su sistema de gestión de seguridad de la información, y que la cobertura puede variar según la 
+- **RGPD (GDPR):** los docs afirman el cumplimiento del RGPD para los datos procesados en regiones de centros de datos europeos y no listan ubicaciones concretas. Según la política de privacidad (última actualización el 7 de agosto de 2025), Runpod tiene su sede en Estados Unidos y los datos personale
+- **Reembolsos y créditos:** nada más allá de lo no reembolsable de los términos descrito arriba; según los docs de Runpod, los planes de ahorro están obsoletos y los existentes no son reembolsables.
+- Amplia gama de GPU, de la RTX A5000 a la B300 en la página de precios
+- Lista de precios de Pods clara: tarifa por hora, VRAM y facturación por segundo por GPU
+- El disco de volumen de un Pod detenido cuesta 0,20 $/GB/mes; el almacenamiento de red acumula cargos sin Pod
+- Community Cloud está cerrado a nuevos anfitriones y sin tarifas en la página de precios; los docs de seguridad no lo describen
+- La GPU de un Pod detenido puede alquilarla otra persona; un reinicio puede requerir otra GPU
+- **Crea una cuenta en [runpod.io](https://www.runpod.io/), añade créditos prepago y luego elige una plantilla de Pod o despliega un endpoint Serverless.** Consulta los precios en vivo antes de comprometerte; las cifras de aquí se leyeron el 23 de diciembre de 2026.
+- Paso 1: crea una cuenta de Runpod y añade créditos (los docs dicen que puedes empezar con solo 10 $, que un Pod nuevo necesita una hora de créditos y que las tarjetas prepago piden 100 $ por transacción).
+- Paso 2: elige una GPU de la tabla de modelos de arriba; deja los datos sensibles en Secure Cloud, porque Community Cloud ya no admite nuevos anfitriones y su seguridad no está descrita.
+- **PromptQuorum no probó este análisis en la práctica.** PromptQuorum no alquiló GPUs, no ejecutó benchmarks ni midió tokens por segundo ni tiempos de arranque en frío para esta página. Se basa en las páginas de Runpod, leídas el 23 de diciembre de 2026.
+- **Declarado por el proveedor:** precios, granularidad de facturación, tipos de almacenamiento, valores por defecto, términos y afirmaciones de seguridad de [precios de Runpod](https://www.runpod.io/pricing), [docs de precios de Pods](https://docs.runpod.io/pods/pricing), [docs de facturación](https:
+- **Última actualización del proveedor leída:** las [notas de versión](https://docs.runpod.io/release-notes) de Runpod listan su entrada más reciente el 9 de diciembre de 2026 (controles del ciclo de vida de Pods y Ray Clusters en beta). Runpod es un servicio en la nube, así que no hay versión de app 
+- **No verificado:** ubicación de los centros de datos por Pod, postura de seguridad de Community Cloud, tarifas por segundo de Serverless más allá de la página de precios y tiempos de arranque en frío de FlashBoot.
+- La página de precios de Runpod (leída el 23 de diciembre de 2026) lista la RTX 4090 a 0,89 $ por hora para un Pod. Serverless lista aparte las GPUs de la clase de 24 GB; la 4090 cuesta allí 1,34 $ por hora. La página no lista una tarifa de Community Cloud para ella. Los precios pueden cambiar, así q
+- Según los docs de Runpod, Secure Cloud funciona en centros de datos T3/T4 pensados para producción, mientras que Community Cloud conecta a proveedores de cómputo individuales con los usuarios mediante lo que Runpod describe como un sistema entre pares verificado. Runpod ya no admite nuevos anfitrion
+- El cómputo y el almacenamiento se facturan por segundo con créditos prepago, sin cargos de entrada ni salida. Los docs de facturación dicen que puedes empezar con solo 10 $, que un Pod nuevo necesita una hora de créditos y que las tarjetas prepago deben depositar al menos 100 $ por transacción; segú
+- Según los docs, FlashBoot reduce los arranques en frío conservando el estado del worker tras apagarse, lo que permite reactivarlo más rápido que con un arranque desde cero. La página de producto de Runpod anuncia arranques en frío por debajo de 200 ms y los docs no publican tiempos; PromptQuorum no 
+- No. La página de precios (leída el 23 de diciembre de 2026) lista el disco de contenedor a 0,10 $ por GB al mes, el disco de volumen a 0,10 $ en marcha y 0,20 $ detenido, y el almacenamiento de red a 0,09 $ (estándar) o 0,14 $ (alto rendimiento) por GB al mes. Los docs de Serverless aún muestran 0,0
+- ¿Qué dicen los docs de Runpod sobre el RGPD?
+- La página de seguridad y cumplimiento de Runpod afirma el cumplimiento del RGPD para los datos procesados en regiones de centros de datos europeos, sin listar ubicaciones, y su página de cumplimiento dice que mantiene un programa de RGPD. PromptQuorum no lo ha auditado; revisa los términos de tratam
+- ¿Puedo obtener un reembolso de los créditos de Runpod sin usar?
+- Los docs de facturación dicen que los créditos no son reembolsables, no se pueden retirar una vez depositados y solo valen para servicios de Runpod; según los términos de Runpod, salvo lo que ellos establecen, todas las tarifas no son reembolsables. Añade solo lo que esperas usar. Esto no es asesora
+- ¿Sigue ofreciendo Runpod Community Cloud?
+- Según los docs Choose a Pod de Runpod (leídos el 23 de diciembre de 2026), Runpod ya no acepta nuevos anfitriones para Community Cloud, y los recursos existentes de Community Cloud siguen disponibles. La página de precios no lista tarifas de Community Cloud, así que mira qué ofrece la consola antes 
+- ¿Qué pasa con mi GPU cuando detengo un Pod?
+- Según los docs de Runpod, detener un Pod libera la GPU y el almacenamiento del disco de volumen se sigue cobrando mientras está detenido. Si otro usuario alquila la GPU mientras tanto, estará ocupada cuando reinicies. Runpod recomienda los volúmenes de red para que tus datos puedan pasar a otro Pod.
+- Análisis de Runpod: precios, Pods vs Serverless y costes
+- Runpod alquila GPUs NVIDIA facturadas por segundo, como Pods o endpoints Serverless. Según su página de precios (leída el 23 de diciembre de 2026), un Pod con RTX 4090 cuesta 0,89 $/h en Secure Cloud; la página no lista tarifas de Community Cloud. Los créditos son de prepago y, según los términos de
+- Runpodレビュー：料金、Pod・Serverless、実際のコスト
+- Runpodレビュー：料金とPod・Serverless
+- Runpodは、NVIDIA GPUを秒単位で借りられるサービスです。自分で操作できるGPUコンテナの「Pod」と、ゼロまでスケールダウンする「Serverless」エンドポイントの2種類があります。オープンウェイトモデルを動かす[おすすめクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)を比較している方に向けて、2026年12月23日に読み取ったRunpodの料金ページでは、PodのGPUとしてRTX A5000からB300までが並び、RTX 4090は1時間あたり0.89ドルです。このレビューでは、2つの課金製品、Run
+- Runpodレビュー：PodとServerlessの違い、Runpod公式ページに基づくSecure Cloudの料金、秒単位課金、ストレージ料金、返金条件、GPU在庫なしの扱いを解説。
+- Runpod：秒単位のGPU課金、PodとServerless、Secure Cloudの料金、ストレージ料金と返金条件を、Runpod公式ドキュメントに基づいて解説。
+- **2026年12月23日に読み取ったRunpodの料金ページによると、Runpodは秒単位でGPUを貸し出し、PodとServerlessの2製品があり、RTX 4090のPodは1時間0.89ドルです。** PromptQuorumは実機テストをしておらず、Runpodのドキュメントに基づく評価は8.4/10です。返金不可のクレジットとストレージ料金が減点要素です。→ [RunpodのGPU料金を確認](https://www.runpod.io/pricing)
+- 契約なしで時間単位・秒単位でGPUを借りたい場合には向いていますが、コスト管理とデータの機密性には注意が必要です。2026年12月23日に読み取ったRunpodのドキュメントと料金ページによると（PromptQuorumは実機テストをしていません）、PodはGPUコンテナ、Serverlessはゼロまでスケールダウンするワーカーで、ドキュメント化されたvLLMワーカーがあり、課金は秒単位でingressとegressの料金はありません。Secure CloudはT3/T4データセンターで稼働します。Community Cloudは現在も存在しますが、Runpodは新規ホストの受け入れを終了して
+- Pod（Runpod料金ページ）：RTX 4090は1時間0.89ドル、H100 SXMは4.39ドル、H200は5.29ドル
+- Serverless（1時間あたり）：24GB GPUは0.75ドルから、H100 80GBは5.89ドル。アイドル時はゼロまでスケールダウン
+- 課金：秒単位、ingress/egress料金なし。クレジットはRunpodの利用規約により返金不可
+- ストレージは別料金：ネットワークボリュームは月額GBあたり0.09ドル、停止中のボリュームディスクは0.20ドル
+- RunpodはNVIDIA GPUを秒単位課金で貸し出すサービスで、常駐作業向けのPodと、ゼロまでスケールダウンするServerlessエンドポイントがあります。ドキュメントによると、Community Cloudは新規ホストを受け入れていません。
+- グラフィックスカードを買う代わりに、インターネット経由で借りて、動いた秒数分だけ支払います。Podはログインして使う借り物のマシンです。Serverlessはリクエストが来ると自動で起動し、使われないときは止まるマシンです。Secure Cloudはデータセンター向けの階層で、他の人が所有するハードウェアを使うCommunity Cloudは機密性の低い作業にのみ向いています。
+- Secure Cloudの料金を払える（2026年12月23日に読み取った料金ページには、Community Cloudの料金が載っていません）
+- 機微な個人データを扱い、自分の用途での認証の適用範囲を確認する必要がある（Runpodは、コンプライアンスの対象範囲はワークロード、リージョン、提供者によって異なる場合があると述べています）
+- RTX 4090のPodは1時間0.89ドルから（Secure Cloud）
+- **PromptQuorumの評価です。2026年12月23日に読み取ったRunpod公式の料金ページ、ドキュメント、利用規約に基づくもので、サービスの実機ラボテストではありません。** スコアは、オープンウェイトLLMの実行やファインチューニングへの適合度を示します。
+- 秒単位課金とGPUの種類の多さは魅力。アイドル中のストレージ料金がかさむ
+- Secure CloudはT3/T4データセンター。停止したPodのGPUは他の人に使われることがある
+- 料金ページにRTX A5000からB300まで掲載
+- 課金、ストレージ、Serverlessの詳しい資料。リリースノートは2026年12月9日まで
+- RunpodはGPU時間を秒単位で販売し、PodとServerlessの2製品があります（料金ページ、2026年12月23日に読み取った）
+- 料金ページのPod：RTX 4090は1時間0.89ドル、A100 PCIeは2.09ドル、H100 SXMは4.39ドル、H200は5.29ドル。Community Cloudの料金は掲載なし
+- ストレージは別料金：ネットワークボリュームは月額GBあたり0.09ドル、Pod停止中のボリュームディスクは0.20ドル
+- Runpodのドキュメントによると、10ドルから始められ、新しいPodには1時間分のクレジットが必要です。クレジットは返金不可で、ネットワークボリュームのないPodは残高がゼロになると終了されます
+- Secure CloudはT3/T4データセンターで稼働。ドキュメントによると、Community Cloudは新規ホストを受け入れておらず、セキュリティのドキュメントにも説明がありません
+- **特定のGPUを秒単位で借りたく、ストレージ料金とクレジット残高を自分で見張れるなら、Runpodは有力な選択肢です。** 2026年12月23日に読み取った料金ページには、PodのGPUとしてRTX A5000からB300までが並び、RTX 4090は1時間0.89ドルです。1回限りのファインチューニングや週末のテストなら、秒単位課金により使った分だけの支払いで済みます。\n\n**Runpodは、すべての項目で最安だから選ぶものではありません。GPUの種類、秒単位課金、ドキュメント化されたServerless vLLMの手順が、返金ポリシーよりも重要なときに選ぶサービスです。** クレジ
+- 個人提供者（Runpod説明：「審査済み」）。新規ホストの受け入れは終了
+- **コールドスタート：** RunpodのServerless料金ドキュメントによると、ワーカーは起動から完全停止まで課金され、コールドスタートとモデルのGPUメモリへの読み込みも含まれます。イメージの取得と、ゼロまで縮小したアイドルのワーカーは課金されません。RunpodはFlashBootを、スピンダウン後にワーカーの状態を保持して復帰を速める機能と説明しています。製品ページには200ミリ秒未満のコールドスタートとありますが、PromptQuorumは測定しておらず、ドキュメントにも所要時間の数値はありません。
+- **アクティブワーカー：** 既定値は0です。1以上にするとコールドスタートはなくなりますが、ドキュメントによると、ジョブがないときも含めて継続的に課金されます。ドキュメント記載の既定値：アイドルタイムアウトは5秒（コンソール）、最大ワーカー数は3です。
+- **Docker：** ドキュメントによると、RunpodがDockerを代わりに実行するため、Pod上で独自のDockerインスタンスを起動したり、Docker Composeを使ったりすることはできません。
+- **停止したPod：** ドキュメントによると、Podを停止するとGPUが解放されます。停止中に別のユーザーがそのGPUを借りると、再起動時にそのGPUは使用中になっています。Runpodは、データを別のPodに移せるよう、ネットワークボリュームの利用を勧めています。
+- **Podは1GPUあたりの時間単価で表示され、秒単位で課金されます。料金ページに載っているのはSecure Cloudの料金のみで、Community Cloudの列はありません。** すべての料金はUSDで、2026年12月23日に読み取った[Runpodの料金ページ](https://www.runpod.io/pricing)（ページの日付は2026年12月15日）によるものです。変更される可能性があります。
+- **ストレージ：** コンテナディスクは月額GBあたり0.10ドル（ドキュメントによるとPod停止中は課金されません）。ボリュームディスクは稼働中0.10ドル、停止中0.20ドル。ネットワークボリュームは標準0.09ドル、高性能0.14ドル。Serverlessのドキュメントには今も0.07ドルと0.05ドルの記載があり、Runpod自身のページで食い違っているため、購入前に確認してください。
+- **グローバルボリューム：** Runpodのドキュメントによると、最初の100GBは無料で、それ以降は月額GBあたり0.09ドル。さらにリクエスト料金として、書き込み・一覧1,000件あたり0.005ドル、読み取り1,000件あたり0.0005ドルがかかります。ファイルの扱いに制限があり、ファイルロックは使えません。
+- **見積もりではなく計算例：** RTX 4090を8時間使うと、8 × 0.89ドル = 7.12ドルです。100GBのネットワークボリュームは0.09ドル換算で、Podが動いているかどうかにかかわらず月額9.00ドル、停止したPod上の100GBボリュームディスクは月額20.00ドルです。
+- **クレジット：** プリペイド制です。課金ドキュメントによると、正式な最低額はなく10ドルから始められ、プリペイドカードは1回の入金で100ドル以上が必要、新しいPodには構成に応じて少なくとも1時間分のクレジットが必要です。Runpodの利用規約には、規約に定める場合を除き、すべての料金は返金不可とあります。クレジットは引き出せません。
+- **残高ゼロ：** 稼働中のPodは停止されます。ネットワークボリュームのあるPodはデータが残りますが、ないPodは終了され、データは復元できません。ネットワークボリュームのストレージ料金は、Podが停止中でも発生し続け、ボリュームはいずれ削除されることがあります。
+- **トラフィックと上限：** ドキュメントにはingressとegressの料金はないと記載されています。既定の支出上限は、全リソース合計で1時間80ドルで、アカウントの利用状況に応じて引き上げられます。
+- **スポット料金なし：** Runpodの料金ページのFAQには、スポットや中断可能なインスタンスは提供していないとあります。ドキュメントによると、セービングプランは新規購入できなくなっています。
+- **2026年12月23日に読み取ったRunpodのドキュメント、コンプライアンスページ、利用規約に基づく事実のみ：支払いはプリペイドクレジット、Secure CloudはT3/T4データセンターに設置され、Community Cloudは個人のコンピュート提供者を利用します。** PromptQuorumは、Runpodやそのホストを監査していません。
+- **課金モデル：** プリペイドクレジット。コンピュートとストレージは秒単位で課金。クレジットは引き出せず、利用規約（最終更新2026年3月24日）には、規約に定める場合を除きすべての料金は返金不可とあります。自動支払いには保存済みカードが必要です。
+- **ハードウェアの出どころ：** Secure CloudはT3/T4データセンターで稼働します。Community Cloudは、Runpodが審査済みのピアツーピアシステムと呼ぶ仕組みで、個人のコンピュート提供者とユーザーをつなぎます。ドキュメントによると、Runpodは新規ホストの受け入れを終了しており、既存のCommunity Cloudリソースは引き続き利用できます。
+- **ホストの責任：** 利用規約によると、Runpodはホストの行為について責任を負わず、Community Cloudの提供について具体的な稼働率の保証もしていません。
+- **認証：** Runpodのコンプライアンスページによると、SOC 2 Type IIとSOC 3の審査を完了し、情報セキュリティマネジメントシステムについてISO/IEC 27001:2022の認証（2029年8月26日まで有効）を取得しており、対象範囲はワークロード、リージョン、提供者、デプロイ形態によって異なる場合があります。セキュリティのドキュメントは、SOC 2、ISO 27001、PCI DSSをSecure Cloudのインフラパートナーに帰属させており、Community Cloudのセキュリティについては説明がありません。
+- **GDPR：** ドキュメントには、欧州のデータセンターリージョンで処理されるデータについてGDPRに準拠すると記載されていますが、具体的な所在地は挙げられていません。プライバシーポリシー（最終更新2025年8月7日）には、Runpodの本社は米国にあり、個人データは米国に移転されて処理されることがあるとあります。
+- **返金とクレジット：** 上記の利用規約の返金不可の記載以外はありません。Runpodのドキュメントによると、セービングプランは廃止されており、既存のものも返金不可です。
+- 料金ページにRTX A5000からB300まで幅広いGPUを掲載
+- Podの料金表が明快：GPUごとの時間単価、VRAM、秒単位課金
+- 停止中のPodのボリュームディスクは月額GBあたり0.20ドル。ネットワークストレージはPodがなくても発生
+- Community Cloudは新規ホストの受け入れを終了し、料金ページに料金なし。セキュリティのドキュメントにも説明がない
+- 停止したPodのGPUは他の人に借りられることがあり、再起動時に別のGPUが必要になる場合がある
+- **[runpod.io](https://www.runpod.io/)でアカウントを作成し、プリペイドクレジットを追加してから、Podテンプレートを選ぶか、Serverlessエンドポイントをデプロイします。** 申し込む前に最新の料金を確認してください。ここに記載した数値は2026年12月23日に読み取ったものです。
+- ステップ1：Runpodアカウントを作成し、クレジットを追加します（ドキュメントによると10ドルから始められ、新しいPodには1時間分のクレジットが必要で、プリペイドカードは1回の入金で100ドルが必要）。
+- ステップ2：上のモデル適合表からGPUを選びます。機微なデータはSecure Cloudに置いてください。Community Cloudは新規ホストの受け入れを終了しており、セキュリティの説明もありません。
+- **このレビューは、PromptQuorumが実機で検証したものではありません。** PromptQuorumは、このページのためにGPUを借りたり、ベンチマークを実行したり、毎秒トークン数やコールドスタート時間を測定したりしていません。2026年12月23日に読み取ったRunpod公式ページに基づいています。
+- **プロバイダーの記載：** 料金、課金単位、ストレージの種類、既定値、利用規約、セキュリティに関する記述は、[Runpodの料金ページ](https://www.runpod.io/pricing)、[Podの料金ドキュメント](https://docs.runpod.io/pods/pricing)、[課金ドキュメント](https://docs.runpod.io/get-started/billing-information)、[Podの概要](https://docs.runpod.io/pods/overview)、[Choose a Pod](https://docs.runpo
+- **読み取ったベンダーの最新アップデート：** Runpodの[リリースノート](https://docs.runpod.io/release-notes)の最新エントリは2026年12月9日です（Podのライフサイクル制御とRay Clustersがベータ）。Runpodはクラウドサービスのため、日付を記載するアプリのバージョンはありません。
+- **未確認：** Podごとのデータセンターの所在地、Community Cloudのセキュリティ体制、料金ページ以外のServerlessの秒単位料金、FlashBootのコールドスタート所要時間。
+- 2026年12月23日に読み取ったRunpodの料金ページでは、RTX 4090のPodは1時間0.89ドルです。Serverlessでは24GBクラスのGPUが別に掲載されており、4090は1時間1.34ドルです。Community Cloudの料金は載っていません。料金は変更される可能性があるため、最新のページをご確認ください。
+- Runpodのドキュメントによると、Secure Cloudは本番利用向けのT3/T4データセンターで稼働し、Community CloudはRunpodが審査済みと説明するピアツーピアシステムで個人のコンピュート提供者とユーザーをつなぎます。Runpodは新規ホストの受け入れを終了しており、料金ページにはCommunity Cloudの料金がなく、セキュリティのドキュメントにも説明がないため、機微なデータは置かないでください。
+- コンピュートとストレージは、プリペイドクレジットから秒単位で課金され、ingressとegressの料金はありません。課金ドキュメントによると、10ドルから始められ、新しいPodには1時間分のクレジットが必要で、プリペイドカードは1回の入金で100ドル以上が必要です。Runpodの利用規約には、規約に定める場合を除き料金は返金不可とあります。
+- ドキュメントによると、FlashBootはスピンダウン後にワーカーの状態を保持することでコールドスタートを減らし、通常の起動よりも速く復帰できるようにします。Runpodの製品ページには200ミリ秒未満のコールドスタートとありますが、ドキュメントには所要時間の数値がなく、PromptQuorumも測定していません。
+- いいえ。2026年12月23日に読み取った料金ページでは、コンテナディスクは月額GBあたり0.10ドル、ボリュームディスクは稼働中0.10ドル・停止中0.20ドル、ネットワークストレージは標準0.09ドル・高性能0.14ドルと記載されています。Serverlessのドキュメントにはネットワークボリュームの0.07ドルと0.05ドルが残っているため、購入前に確認してください。
+- Runpodのセキュリティとコンプライアンスのページには、欧州のデータセンターリージョンで処理されるデータについてGDPRに準拠すると記載されていますが、所在地は示されていません。コンプライアンスページにはGDPRプログラムを維持しているとあります。PromptQuorumはこれを監査していません。個人データを使う前に、データ処理条項を確認してください。お使いの用途が適法かどうかは、ご自身の適法根拠、データ処理契約、および必要な移転手段によって決まります。Runpodの本社は米国にあるためです。
+- 課金ドキュメントによると、クレジットは返金不可で、一度入金すると引き出すことはできず、Runpodのサービスにのみ使えます。利用規約にも、規約に定める場合を除きすべての料金は返金不可とあります。使う予定の分だけチャージしてください。これは法的助言ではなく、消費者としての権利は居住地によって異なります。
+- RunpodのCommunity Cloudは今も利用できますか？
+- 2026年12月23日に読み取ったRunpodのChoose a Podのドキュメントによると、RunpodはCommunity Cloudの新規ホストの受け入れを終了しており、既存のCommunity Cloudリソースは引き続き利用できます。料金ページにはCommunity Cloudの料金がないため、前提にする前にコンソールで何が選べるかを確認してください。PromptQuorumは検証していません。
+- Podを停止するとGPUが「在庫なし」になることはありますか？
+- Runpodのドキュメントによると、Podを停止するとGPUは解放され、停止中もボリュームディスクのストレージ料金は発生します。その間に別のユーザーがGPUを借りると、再起動時にそのGPUは使用中で、「在庫なし」のように見えることがあります。Runpodはデータを別のPodに移せるよう、ネットワークボリュームの利用を勧めています。PromptQuorumは検証していません。
+- Runpodレビュー：料金、Pod・Serverless、実際のコスト
+- Runpodは、NVIDIA GPUを秒単位課金で、PodまたはServerlessエンドポイントとして貸し出しています。2026年12月23日に読み取った料金ページによると、RTX 4090のPodはSecure Cloudで1時間0.89ドルで、Community Cloudの料金は掲載されていません。クレジットはプリペイドで、Runpodの利用規約上は返金不可です。PromptQuorumの評価は総合8.4/10で、Runpod公式の料金ページとドキュメントに基づくものであり、実機テストではありません。
+- Runpod 点评：价格、Pod 与 Serverless、真实成本
+- Runpod 点评：价格与 Pod、Serverless
+- Runpod 按秒出租 NVIDIA GPU，形式有两种：Pod（由你控制的 GPU 容器）和 Serverless 端点（可缩减到零的工作节点）。如果你正在对比运行开源权重模型的[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)，其定价页（2026年12月23日阅读）列出的 Pod GPU 从 RTX A5000 到 B300，RTX 4090 为每小时 $0.89。本点评涵盖两种计费产品、Runpod 文档对 Secure Cloud 与 Community Cloud（已不再接收新主机）的说明、数据处理，以及容易被忽略的
+- Runpod 点评：Pod 与 Serverless 的区别、Runpod 页面所列的 Secure Cloud 价格、按秒计费、存储成本和退款条款，充值前先看。
+- Runpod：GPU 按秒计费，Pod 与 Serverless，Secure Cloud 价格、存储成本与退款条款，依据 Runpod 官方文档。
+- **据 Runpod 定价页（2026年12月23日阅读），Runpod 按秒出租 GPU，有 Pod 和 Serverless 两种产品，RTX 4090 的 Pod 为 $0.89/小时。** PromptQuorum 没有实测；依据 Runpod 文档评为 8.4/10，扣分点是不可退款的额度和存储费用。→ [查看 Runpod GPU 价格](https://www.runpod.io/pricing)
+- 适合：无需合同，按小时或按秒租用 GPU，但要注意成本控制和数据敏感性。据 Runpod 文档和定价页（2026年12月23日阅读；PromptQuorum 没有实测），Pod 提供 GPU 容器，Serverless 运行可缩减到零的工作节点，并提供有文档说明的 vLLM 工作节点，按秒计费，不收入站或出站流量费。Secure Cloud 运行在 T3/T4 数据中心；Community Cloud 仍然存在，但 Runpod 已不再接收新主机。
+- Pod（Runpod 定价页）：RTX 4090 为 $0.89/小时，H100 SXM 为 $4.39/小时，H200 为 $5.29/小时
+- Serverless（按小时）：24 GB GPU 起价 $0.75，H100 80 GB 为 $5.89，空闲时缩减到零
+- 计费：按秒，不收入站或出站流量费；据 Runpod 条款，额度不可退款
+- 存储另计：网络卷每月每 GB $0.09；停止状态的卷磁盘每月每 GB $0.20
+- Runpod 按秒出租 NVIDIA GPU，分为适合持久工作的 Pod 和可缩减到零的 Serverless 端点；据其文档，Community Cloud 已不再接收新主机。
+- 你不必买显卡，而是通过互联网租一张，只为它运行的秒数付费。Pod 是你登录使用的租用机器。Serverless 是请求到来时自动开机、空闲时自动关机的租用机器。Secure Cloud 是数据中心层级；Community Cloud 使用他人拥有的硬件，只适合非敏感工作。
+- 你可以接受 Secure Cloud 的价格；定价页（2026年12月23日阅读）没有列出 Community Cloud 的价格
+- 你处理敏感个人数据，并需要确认认证范围是否覆盖自己的工作负载（Runpod 称合规覆盖范围可能因工作负载、地区和提供者而异）
+- RTX 4090 的 Pod 起价 $0.89/小时（Secure Cloud）
+- **PromptQuorum 评估，依据 Runpod 自己的定价页、文档和条款（2026年12月23日阅读），并非对该服务的实机测试。** 评分反映其用于运行或微调开源权重 LLM 的适配程度。
+- Secure Cloud 在 T3/T4 数据中心；已停止 Pod 的 GPU 可能被他人占用
+- 计费、存储和 Serverless 文档详细；发布说明更新到 2026年12月9日
+- Runpod 按秒出售 GPU 时间，有两种产品：Pod 和 Serverless（定价页，2026年12月23日阅读）
+- 定价页上的 Pod：RTX 4090 $0.89/小时，A100 PCIe $2.09/小时，H100 SXM $4.39/小时，H200 $5.29/小时；未列出 Community Cloud 价格
+- 存储另计：网络卷每月每 GB $0.09，Pod 停止期间的卷磁盘每月每 GB $0.20
+- 据 Runpod 文档，最低 $10 即可开始，新建 Pod 需要一小时的额度；额度不可退款，余额归零时，没有网络卷的 Pod 会被终止
+- Secure Cloud 运行在 T3/T4 数据中心；据 Runpod 文档，Community Cloud 已不再接收新主机，其安全文档也没有对它的描述
+- **如果你想按秒租用指定型号的 GPU，并愿意留意存储费用和额度余额，就选 Runpod。** 其定价页（2026年12月23日阅读）列出的 Pod GPU 从 RTX A5000 到 B300，RTX 4090 为 $0.89/小时。对于一次性微调或周末测试，按秒计费意味着你只为实际用到的分钟付费。\n\n**选择 Runpod 并不是因为它每一项都最便宜；而是当 GPU 种类、按秒计费和有文档的 Serverless vLLM 路径比退款政策更重要时，它才是合适的选择。** 据 Runpod 条款额度不可退款，已停止 Pod 的 GPU 也可能被其他用户租走，因此请把模型权重放在网络卷上。
+- 个人提供者（Runpod：“经审核”）；已停止接收新主机
+- **冷启动：** 据 Runpod 的 Serverless 计费文档，工作节点从启动到完全停止都会计费，包括冷启动和把模型加载进 GPU 显存的时间；拉取镜像的时间和已缩减到零的空闲节点不计费。Runpod 的文档说明 FlashBoot 会在节点缩容后保留其状态，以便更快恢复；其产品页宣称冷启动低于 200 毫秒，PromptQuorum 没有测量，文档也没有给出时间数据。
+- **活跃工作节点：** 默认值为 0。设为 1 或更多可消除冷启动，但据文档所述会持续计费，包括没有任务的时候。文档所列默认值：空闲超时 5 秒（控制台），最大工作节点数 3。
+- **Docker：** 据文档，Runpod 替你运行 Docker，因此你不能在 Pod 上启动自己的 Docker 实例，也不能使用 Docker Compose。
+- **已停止的 Pod：** 据文档，停止 Pod 会释放 GPU；如果其间有其他用户租走该 GPU，重启时它就会被占用。Runpod 建议使用网络卷，以便数据可以转移到另一个 Pod。
+- **Pod 按每张 GPU 每小时定价、按秒计费；定价页只列出 Secure Cloud 的价格，没有 Community Cloud 一列。** 所有价格均为美元，来自 [Runpod 定价页](https://www.runpod.io/pricing)，2026年12月23日阅读（页面标注日期为 2026年12月15日），可能变动。
+- **存储：** 容器磁盘每月每 GB $0.10（据文档，Pod 停止期间不计费）；卷磁盘运行时 $0.10、停止时 $0.20；网络卷标准版 $0.09、高性能版 $0.14。Serverless 文档仍列出 $0.07 和 $0.05，Runpod 自己的页面并不一致，下单前请确认。
+- **全局卷：** 据 Runpod 文档，前 100 GB 免费，之后每月每 GB $0.09，另按请求收费：每 1,000 次写入和列表请求 $0.005，每 1,000 次读取请求 $0.0005；文件语义有限（不支持文件锁）。
+- **算术示例，不是报价：** 8 小时的 RTX 4090 会话为 8 × $0.89 = $7.12。100 GB 的网络卷按 $0.09 计算，无论 Pod 是否运行，每月都是 $9.00；已停止 Pod 上 100 GB 的卷磁盘每月为 $20.00。
+- **额度：** 预付制；计费文档称没有正式的最低额，最低 $10 即可开始，预付卡每笔至少充值 $100，新建 Pod 至少需要其配置一小时的额度。Runpod 的条款称，除条款另有规定外，所有费用均不可退款；额度也不能提现。
+- **余额为零：** 运行中的 Pod 会被停止。带网络卷的 Pod 保留数据；没有网络卷的 Pod 会被终止，数据无法恢复。Pod 停止期间，网络卷存储仍会继续计费，卷最终也可能被删除。
+- **流量与限额：** 文档称不收入站或出站流量费。默认消费上限为所有资源合计每小时 $80，并随账户使用情况而提高。
+- **没有 Spot 档：** Runpod 定价页的常见问题称不提供 Spot 或可抢占实例；据文档，储蓄计划已无法再购买。
+- **仅陈述事实，来自 Runpod 文档、合规页面和条款（2026年12月23日阅读）：付款方式是预付额度，Secure Cloud 托管在 T3/T4 数据中心，Community Cloud 使用个人算力提供者。** PromptQuorum 未对 Runpod 或其主机方进行审计。
+- **计费模式：** 预付额度；计算和存储均按秒计费；额度不能提现，条款（最后更新于 2026年3月24日）称除条款另有规定外所有费用均不可退款；自动支付需要保存的银行卡。
+- **硬件来源：** Secure Cloud 运行在 T3/T4 数据中心。Community Cloud 通过 Runpod 所称经审核的点对点系统，把个人算力提供者与用户连接起来；据文档，Runpod 已不再接收新主机，现有的 Community Cloud 资源仍可使用。
+- **主机方的责任：** 据条款，Runpod 不对主机方的行为负责，也不对 Community Cloud 的产品作出具体的可用时间保证。
+- **认证：** Runpod 的合规页面称，其已完成 SOC 2 Type II 和 SOC 3 审查，并就其信息安全管理体系持有 ISO/IEC 27001:2022 证书（有效期至 2029年8月26日），且覆盖范围可能因工作负载、地区、提供者和部署方式而异。安全文档把 SOC 2、ISO 27001 和 PCI DSS 归于 Secure Cloud 的基础设施合作伙伴，并未描述 Community Cloud 的安全性。
+- **GDPR：** 文档称在欧洲数据中心区域处理的数据符合 GDPR，但没有列出具体地点。隐私政策（最后更新于 2025年8月7日）称 Runpod 总部位于美国，个人数据可能被传输到美国并在那里处理。
+- **退款与额度：** 除上述条款中的不可退款说明外没有其他规定；据 Runpod 文档，储蓄计划已停用，现有计划不可退款。
+- GPU 范围广，定价页上从 RTX A5000 到 B300
+- Pod 价目表清晰：每款 GPU 的小时价、显存和按秒计费
+- 已停止 Pod 的卷磁盘每月每 GB $0.20；即使没有 Pod 运行，网络存储也会持续计费
+- Community Cloud 已不再接收新主机，定价页没有它的价格；安全文档也没有描述
+- 已停止 Pod 的 GPU 可能被别人租走，重启时可能需要换一张 GPU
+- **在 [runpod.io](https://www.runpod.io/) 创建账户，充值预付额度，然后选择 Pod 模板或部署 Serverless 端点。** 在决定之前请查看最新价格；这里的数字于 2026年12月23日阅读。
+- 第 1 步：创建 Runpod 账户并充值（文档称最低 $10 即可开始，新建 Pod 需要一小时的额度，预付卡每笔需充值 $100）。
+- 第 2 步：参照上面的模型适配表选择 GPU；敏感数据请放在 Secure Cloud 上，因为 Community Cloud 已不再接收新主机，其安全性也没有描述。
+- **本点评未经 PromptQuorum 实机测试。** PromptQuorum 没有为本页租用 GPU、运行基准测试，也没有测量每秒 token 数或冷启动时间。内容基于 Runpod 自己的页面，2026年12月23日阅读。
+- **厂商声明：** 价格、计费粒度、存储类型、默认值、条款和安全声明，来自 [Runpod 定价页](https://www.runpod.io/pricing)、[Pod 定价文档](https://docs.runpod.io/pods/pricing)、[计费文档](https://docs.runpod.io/get-started/billing-information)、[Pod 概览](https://docs.runpod.io/pods/overview)、[Choose a Pod](https://docs.runpod.io/pods/choose-a-pod)、[网络
+- **已阅读的厂商最新更新：** Runpod 的[发布说明](https://docs.runpod.io/release-notes)最新条目为 2026年12月9日（Pod 生命周期控制和 Ray Clusters 测试版）。Runpod 是云服务，没有可标注日期的应用版本。
+- **未核实：** 每个 Pod 的数据中心位置、Community Cloud 的安全状况、定价页之外的 Serverless 按秒费率，以及 FlashBoot 的冷启动时间。
+- Runpod 定价页（2026年12月23日阅读）列出 RTX 4090 的 Pod 为每小时 $0.89。Serverless 单独列出 24 GB 级 GPU；4090 在那里为每小时 $1.34。该页面没有列出它的 Community Cloud 价格。价格可能变动，请查看最新页面。
+- 据 Runpod 文档，Secure Cloud 运行在面向生产使用的 T3/T4 数据中心，而 Community Cloud 通过 Runpod 所称经审核的点对点系统把个人算力提供者与用户连接起来。Runpod 已不再为 Community Cloud 接收新主机，其定价页没有列出 Community Cloud 价格，安全文档也没有描述它，因此敏感数据不要放在上面。
+- 计算和存储均按秒从预付额度中扣费，不收入站或出站流量费。计费文档称最低 $10 即可开始，新建 Pod 需要一小时的额度，预付卡每笔至少充值 $100；Runpod 的条款称，除条款另有规定外，费用均不可退款。
+- 文档称 FlashBoot 通过在缩容后保留工作节点状态来减少冷启动，恢复速度比全新启动更快。Runpod 的产品页宣称冷启动低于 200 毫秒，文档没有公布时间数据；PromptQuorum 也没有测量过。
+- 不免费。定价页（2026年12月23日阅读）列出容器磁盘每月每 GB $0.10，卷磁盘运行时 $0.10、停止时 $0.20，网络存储标准版 $0.09、高性能版 $0.14。Serverless 文档对网络卷仍写着 $0.07 和 $0.05，下单前请确认。
+- Runpod 的安全与合规页称，在欧洲数据中心区域处理的数据符合 GDPR，但没有列出具体地点，其合规页面还称维持着 GDPR 方案。PromptQuorum 未对此进行审计；使用个人数据之前请先审阅数据处理条款。你的使用是否合规，取决于你自己的合法性基础、数据处理协议以及任何跨境传输机制，因为 Runpod 总部位于美国。
+- 计费文档称额度不可退款，存入后不能提现，只能用于 Runpod 的服务；Runpod 的条款也称，除条款另有规定外，所有费用均不可退款。请只充值你预计会用到的金额。这不构成法律意见；消费者权利取决于你所在的地区。
+- Runpod 还提供 Community Cloud 吗？
+- 据 Runpod 的 Choose a Pod 文档（2026年12月23日阅读），Runpod 已不再为 Community Cloud 接收新主机，现有的 Community Cloud 资源仍可使用。定价页没有列出 Community Cloud 价格，因此在围绕它做计划之前，请先在控制台确认实际提供什么。PromptQuorum 没有测试过。
+- 据 Runpod 文档，停止 Pod 会释放 GPU，停止期间卷磁盘存储仍会计费。如果其间有其他用户租走该 GPU，重启时它就会被占用。Runpod 建议使用网络卷，以便你的数据可以转移到另一个 Pod。PromptQuorum 没有测试过。
+- Runpod 点评：价格、Pod 与 Serverless、真实成本
+- Runpod 按秒出租 NVIDIA GPU，提供 Pod 和 Serverless 端点。据其定价页（2026年12月23日阅读），RTX 4090 的 Pod 在 Secure Cloud 为 $0.89/小时，页面没有列出 Community Cloud 价格。额度为预付，据 Runpod 条款不可退款。PromptQuorum 的评估基于 Runpod 自己的定价页和文档而非实机测试，综合评分 8.4/10。
+- Runpod 가격 리뷰: Pod·Serverless·실제 비용
+- Runpod 가격 리뷰: Pod, Serverless, 비용
+- Runpod는 NVIDIA GPU를 초 단위로 대여하는 서비스로, 직접 제어하는 GPU 컨테이너인 Pod와 사용량이 없으면 0으로 줄어드는 Serverless 엔드포인트 두 가지 방식을 제공합니다. 오픈 웨이트 모델을 돌릴 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)를 비교 중이라면, 2026년 12월 23일에 읽은 Runpod 가격 페이지에는 Pod용 GPU가 RTX A5000부터 B300까지 올라 있고 RTX 4090은 시간당 $0.89입니다. 이 리뷰는 
+- Runpod 가격 리뷰: Pod와 Serverless 차이, Runpod 페이지에 실린 Secure Cloud 요금, 초 단위 과금, 스토리지 비용, 환불 조건을 충전 전에 확인하세요.
+- Runpod 가격: 초 단위 GPU 과금, Pod와 Serverless, Secure Cloud 요금, 스토리지 비용, 환불 조건을 Runpod 공식 문서 기준으로 정리했습니다.
+- **2026년 12월 23일에 읽은 Runpod 가격 페이지에 따르면 Runpod는 GPU를 초 단위로 대여하며 Pod와 Serverless 두 제품이 있고, RTX 4090 Pod는 시간당 $0.89입니다.** PromptQuorum은 직접 테스트하지 않았으며, Runpod 문서 기준 평가는 8.4/10입니다. 환불되지 않는 크레딧과 스토리지 요금이 감점 요인입니다. → [Runpod GPU 가격 확인](https://www.runpod.io/pricing)
+- 계약 없이 시간 단위 또는 초 단위로 GPU를 빌리는 용도에는 적합하지만, 비용 관리와 데이터 민감도에는 주의가 필요합니다. 2026년 12월 23일에 읽은 Runpod 문서와 가격 페이지에 따르면(PromptQuorum은 직접 테스트하지 않았습니다) Pod는 GPU 컨테이너를, Serverless는 0까지 줄어드는 워커와 문서화된 vLLM 워커를 제공하며, 과금은 초 단위이고 수신·송신 트래픽 요금이 없습니다. Secure Cloud는 T3/T4 데이터 센터에서 운영됩니다. Community Cloud는 아직 존재하지만 Runpo
+- Pod(Runpod 가격 페이지): RTX 4090 시간당 $0.89, H100 SXM $4.39, H200 $5.29
+- Serverless(시간당): 24 GB GPU $0.75부터, H100 80 GB $5.89, 유휴 시 0으로 축소
+- 과금: 초 단위, 수신·송신 트래픽 요금 없음, 크레딧은 Runpod 약관상 환불 불가
+- 스토리지는 별도 과금: 네트워크 볼륨 월 GB당 $0.09, 중지된 볼륨 디스크 월 GB당 $0.20
+- Runpod는 NVIDIA GPU를 초 단위로 대여하는 서비스로, 지속 작업용 Pod와 0까지 줄어드는 Serverless 엔드포인트를 제공합니다. 문서에 따르면 Community Cloud는 신규 호스트를 받지 않습니다.
+- 그래픽 카드를 사는 대신 인터넷으로 빌리고, 실제로 작동한 초 단위 시간만큼만 비용을 냅니다. Pod는 직접 접속하는 대여 머신입니다. Serverless는 요청이 오면 스스로 켜지고 쉬면 꺼지는 대여 머신입니다. Secure Cloud는 데이터 센터 등급이고, 다른 사람이 소유한 하드웨어를 쓰는 Community Cloud는 민감하지 않은 작업에만 적합합니다.
+- Secure Cloud 요금을 지불할 수 있습니다(2026년 12월 23일에 읽은 가격 페이지에는 Community Cloud 요금이 없습니다)
+- 민감한 개인정보를 처리하며 자신의 워크로드에 대한 인증 범위를 확인해야 합니다(Runpod는 규정 준수 범위가 워크로드, 지역, 제공자에 따라 다를 수 있다고 밝힙니다)
+- RTX 4090 Pod 시간당 $0.89부터(Secure Cloud)
+- **PromptQuorum 평가이며, 2026년 12월 23일에 읽은 Runpod의 공식 가격 페이지, 문서, 약관을 근거로 합니다. 서비스를 직접 실험실에서 테스트한 결과가 아닙니다.** 점수는 오픈 웨이트 LLM 실행 및 파인튜닝에 대한 적합도를 반영합니다.
+- 초 단위 과금과 다양한 GPU는 장점이지만 유휴 스토리지 비용이 쌓임
+- Secure Cloud는 T3/T4 데이터 센터, 중지한 Pod의 GPU는 다른 사용자가 쓸 수 있음
+- 가격 페이지에 RTX A5000부터 B300까지 표시
+- 과금, 스토리지, Serverless 문서가 상세함, 릴리스 노트는 2026년 12월 9일까지
+- Runpod는 GPU 시간을 초 단위로 판매하며, Pod와 Serverless 두 제품이 있습니다(가격 페이지, 2026년 12월 23일에 읽음)
+- 가격 페이지의 Pod: RTX 4090 시간당 $0.89, A100 PCIe $2.09, H100 SXM $4.39, H200 $5.29. Community Cloud 요금은 표시되지 않음
+- 스토리지는 별도: 네트워크 볼륨 월 GB당 $0.09, Pod 중지 중 볼륨 디스크는 월 GB당 $0.20
+- Runpod 문서에 따르면 $10부터 시작할 수 있고 새 Pod에는 1시간 분량의 크레딧이 필요합니다. 크레딧은 환불되지 않으며, 네트워크 볼륨이 없는 Pod는 잔액이 0이 되면 종료됩니다
+- Secure Cloud는 T3/T4 데이터 센터에서 운영되며, 문서에 따르면 Community Cloud는 신규 호스트를 받지 않고 보안 문서에도 설명이 없습니다
+- **특정 GPU를 초 단위로 빌리고 싶고, 스토리지 요금과 크레딧 잔액을 직접 챙길 의향이 있다면 Runpod를 사용하십시오.** 2026년 12월 23일에 읽은 가격 페이지에는 Pod용 GPU가 RTX A5000부터 B300까지 표시되어 있고, RTX 4090은 시간당 $0.89입니다. 일회성 파인튜닝이나 주말 테스트라면 초 단위 과금 덕분에 실제로 사용한 시간만큼만 비용을 냅니다.\n\n**Runpod가 모든 항목에서 가장 저렴해서 맞는 선택인 것은 아닙니다. GPU 종류, 초 단위 과금, 문서화된 Serverless vLLM 
+- 개인 제공자(Runpod 설명: "검증됨"), 신규 호스트 접수 종료
+- **콜드 스타트:** Runpod의 Serverless 가격 문서에 따르면 워커는 시작부터 완전히 멈출 때까지 과금되며, 콜드 스타트와 모델을 GPU 메모리에 올리는 시간도 포함됩니다. 이미지 가져오기와 0으로 줄어든 유휴 워커는 과금되지 않습니다. Runpod는 FlashBoot를 스핀다운 후에도 워커 상태를 유지해 더 빠르게 되살리는 기능으로 설명합니다. 제품 페이지에는 200ms 미만의 콜드 스타트라고 되어 있으나 PromptQuorum은 측정하지 않았고, 문서에도 시간 수치가 없습니다.
+- **액티브 워커:** 기본값은 0입니다. 1 이상으로 설정하면 콜드 스타트가 사라지지만, 문서에 따르면 작업이 없을 때도 계속 요금이 발생합니다. 문서에 나온 기본값: 유휴 타임아웃 5초(콘솔), 최대 워커 3개.
+- **Docker:** 문서에 따르면 Runpod가 Docker를 대신 실행하므로, Pod에서 자체 Docker 인스턴스를 띄우거나 Docker Compose를 사용할 수 없습니다.
+- **중지한 Pod:** 문서에 따르면 Pod를 중지하면 GPU가 반환됩니다. 그 사이 다른 사용자가 GPU를 빌리면 다시 시작할 때 해당 GPU는 사용 중입니다. Runpod는 데이터를 다른 Pod로 옮길 수 있도록 네트워크 볼륨 사용을 권장합니다.
+- **Pod는 GPU당 시간 단위로 가격이 매겨지고 초 단위로 과금됩니다. 가격 페이지에는 Secure Cloud 요금만 있고 Community Cloud 열은 없습니다.** 모든 가격은 USD이며 2026년 12월 23일에 읽은 [Runpod 가격 페이지](https://www.runpod.io/pricing)(페이지 표기일 2026년 12월 15일) 기준이고, 변경될 수 있습니다.
+- **스토리지:** 컨테이너 디스크 월 GB당 $0.10(문서에 따르면 Pod 중지 중에는 과금되지 않음), 볼륨 디스크는 실행 중 $0.10, 중지 중 $0.20, 네트워크 볼륨은 표준 $0.09, 고성능 $0.14입니다. Serverless 문서에는 아직 $0.07과 $0.05가 적혀 있어 Runpod 자체 페이지가 서로 다르므로, 결제 전에 확인하십시오.
+- **글로벌 볼륨:** Runpod 문서에 따르면 처음 100 GB는 무료이고 이후 월 GB당 $0.09이며, 요청 요금으로 쓰기·목록 1,000건당 $0.005, 읽기 1,000건당 $0.0005가 추가됩니다. 파일 의미 체계가 제한적이어서 파일 잠금을 지원하지 않습니다.
+- **견적이 아닌 산술 예시:** RTX 4090으로 8시간 세션은 8 × $0.89 = $7.12입니다. 월 GB당 $0.09인 100 GB 네트워크 볼륨은 Pod 실행 여부와 관계없이 월 $9.00이고, 중지한 Pod의 100 GB 볼륨 디스크는 월 $20.00입니다.
+- **크레딧:** 선불이며, 과금 문서에는 공식 최소 금액이 없고 $10부터 시작할 수 있으며, 선불 카드는 거래당 최소 $100를 충전해야 하고, 새 Pod를 시작하려면 해당 구성의 최소 1시간 분량 크레딧이 필요하다고 나와 있습니다. Runpod 약관에는 약관에 정한 경우를 제외하고 모든 요금이 환불되지 않는다고 되어 있으며, 크레딧은 인출할 수 없습니다.
+- **잔액 0:** 실행 중인 Pod가 중지됩니다. 네트워크 볼륨이 있는 Pod는 데이터가 유지되고, 없는 Pod는 종료되어 데이터를 복구할 수 없습니다. 네트워크 볼륨 스토리지는 Pod가 중지된 동안에도 계속 요금이 발생하며, 볼륨은 결국 삭제될 수 있습니다.
+- **트래픽과 한도:** 문서에는 수신·송신 트래픽 요금이 없다고 명시되어 있습니다. 기본 지출 한도는 전체 리소스 합산 시간당 $80이며 계정 사용 이력에 따라 올라갑니다.
+- **스팟 요금제 없음:** Runpod 가격 페이지의 FAQ는 스팟 또는 선점형 인스턴스를 제공하지 않는다고 밝히며, 문서에 따르면 절약형 요금제(savings plan)는 더 이상 구매할 수 없습니다.
+- **2026년 12월 23일에 읽은 Runpod 문서, 규정 준수 페이지, 약관 기준의 사실만 정리합니다. 결제는 선불 크레딧이고, Secure Cloud는 T3/T4 데이터 센터에서 호스팅되며, Community Cloud는 개인 컴퓨팅 제공자를 사용합니다.** PromptQuorum은 Runpod나 호스트를 감사하지 않았습니다.
+- **과금 모델:** 선불 크레딧, 컴퓨팅과 스토리지 모두 초 단위 과금, 크레딧은 인출할 수 없으며, 약관(최종 갱신 2026년 3월 24일)에는 약관에 정한 경우를 제외하고 모든 요금이 환불되지 않는다고 되어 있습니다. 자동 결제에는 저장된 카드가 필요합니다.
+- **하드웨어 출처:** Secure Cloud는 T3/T4 데이터 센터에서 운영됩니다. Community Cloud는 Runpod가 검증된 피어 투 피어 시스템이라고 부르는 방식으로 개인 컴퓨팅 제공자와 사용자를 연결합니다. 문서에 따르면 Runpod는 신규 호스트를 더 이상 받지 않으며 기존 Community Cloud 리소스는 계속 사용할 수 있습니다.
+- **호스트의 책임:** 약관에 따르면 Runpod는 호스트의 행위에 책임을 지지 않으며 Community Cloud 제공물에 대해 구체적인 가동 시간 보증을 하지 않습니다.
+- **인증:** Runpod의 규정 준수 페이지에 따르면 SOC 2 Type II와 SOC 3 심사를 마쳤고, 정보 보안 관리 체계에 대해 ISO/IEC 27001:2022 인증서(2029년 8월 26일까지 유효)를 보유하며, 적용 범위는 워크로드, 지역, 제공자, 배포 모델에 따라 다를 수 있습니다. 보안 문서는 SOC 2, ISO 27001, PCI DSS를 Secure Cloud 인프라 파트너의 것으로 설명하며 Community Cloud의 보안은 설명하지 않습니다.
+- **GDPR:** 문서에는 유럽 데이터 센터 지역에서 처리되는 데이터에 대해 GDPR 준수가 명시되어 있으나 구체적인 위치는 나와 있지 않습니다. 개인정보 처리방침(최종 갱신 2025년 8월 7일)은 Runpod의 본사가 미국에 있으며 개인 데이터가 미국으로 이전되어 처리될 수 있다고 밝힙니다.
+- **환불과 크레딧:** 위에 적은 약관의 환불 불가 외에는 없으며, Runpod 문서에 따르면 절약형 요금제는 단종되었고 기존 요금제도 환불되지 않습니다.
+- 가격 페이지 기준 RTX A5000부터 B300까지 폭넓은 GPU 구성
+- Pod 가격표가 명확함: GPU별 시간당 요금, VRAM, 초 단위 과금
+- 중지된 Pod의 볼륨 디스크는 월 GB당 $0.20, 네트워크 스토리지는 Pod가 없어도 요금 발생
+- Community Cloud는 신규 호스트 접수가 종료되었고 가격 페이지에 요금이 없으며 보안 문서에도 설명이 없음
+- 중지한 Pod의 GPU를 다른 사용자가 빌릴 수 있어, 다시 시작할 때 다른 GPU가 필요할 수 있음
+- **[runpod.io](https://www.runpod.io/)에서 계정을 만들고 선불 크레딧을 충전한 다음, Pod 템플릿을 고르거나 Serverless 엔드포인트를 배포하십시오.** 결정하기 전에 실시간 가격을 확인하십시오. 여기 수치는 2026년 12월 23일에 읽은 값입니다.
+- 1단계: Runpod 계정을 만들고 크레딧을 충전합니다(문서에는 $10부터 시작할 수 있고, 새 Pod에는 1시간 분량의 크레딧이 필요하며, 선불 카드는 거래당 $100가 필요하다고 나와 있습니다).
+- 2단계: 위의 모델 적합 표를 보고 GPU를 고릅니다. Community Cloud는 신규 호스트를 받지 않고 보안 설명도 없으므로 민감한 데이터는 Secure Cloud에 두십시오.
+- **이 리뷰는 PromptQuorum이 직접 테스트한 것이 아닙니다.** PromptQuorum은 이 페이지를 위해 GPU를 대여하거나 벤치마크를 실행하거나 초당 토큰 수 또는 콜드 스타트 시간을 측정하지 않았습니다. 2026년 12월 23일에 읽은 Runpod의 공식 페이지를 근거로 작성했습니다.
+- **제공업체 명시 정보:** 가격, 과금 단위, 스토리지 유형, 기본값, 약관, 보안 관련 설명은 [Runpod 가격](https://www.runpod.io/pricing), [Pod 가격 문서](https://docs.runpod.io/pods/pricing), [과금 문서](https://docs.runpod.io/get-started/billing-information), [Pod 개요](https://docs.runpod.io/pods/overview), [Choose a Pod](https://docs.runpod.io/
+- **읽은 제공업체의 최신 업데이트:** Runpod [릴리스 노트](https://docs.runpod.io/release-notes)의 가장 최근 항목은 2026년 12월 9일입니다(Pod 수명 주기 제어와 Ray Clusters 베타). Runpod는 클라우드 서비스이므로 날짜를 적을 앱 버전이 없습니다.
+- **확인하지 못한 항목:** Pod별 데이터 센터 위치, Community Cloud 보안 상태, 가격 페이지 외의 Serverless 초 단위 요금, FlashBoot 콜드 스타트 시간.
+- Runpod 가격은 얼마이고 RTX 4090은 얼마입니까?
+- 2026년 12월 23일에 읽은 Runpod 가격 페이지에는 RTX 4090 Pod가 시간당 $0.89로 표시되어 있습니다. Serverless는 24 GB급 GPU를 따로 표시하며, 4090은 시간당 $1.34입니다. 이 페이지에는 Community Cloud 요금이 없습니다. 가격은 변경될 수 있으므로 실시간 페이지를 확인하십시오.
+- Runpod 문서에 따르면 Secure Cloud는 프로덕션 용도를 겨냥한 T3/T4 데이터 센터에서 운영되고, Community Cloud는 Runpod가 검증되었다고 설명하는 피어 투 피어 시스템으로 개인 컴퓨팅 제공자와 사용자를 연결합니다. Runpod는 Community Cloud의 신규 호스트를 더 이상 받지 않고, 가격 페이지에도 요금이 없으며, 보안 문서에도 설명이 없으므로 민감한 데이터는 올리지 마십시오.
+- 컴퓨팅과 스토리지는 선불 크레딧에서 초 단위로 과금되며 수신·송신 트래픽 요금은 없습니다. 과금 문서에는 $10부터 시작할 수 있고, 새 Pod에는 1시간 분량의 크레딧이 필요하며, 선불 카드는 거래당 최소 $100를 충전해야 한다고 나와 있습니다. Runpod 약관에는 약관에 정한 경우를 제외하고 요금이 환불되지 않는다고 되어 있습니다.
+- 문서에 따르면 FlashBoot는 스핀다운 후에도 워커 상태를 유지해 새로 부팅하는 것보다 더 빠르게 되살려 콜드 스타트를 줄입니다. Runpod 제품 페이지에는 200ms 미만의 콜드 스타트라고 되어 있으나 문서에는 시간 수치가 없고, PromptQuorum도 측정하지 않았습니다.
+- 아닙니다. 2026년 12월 23일에 읽은 가격 페이지에는 컨테이너 디스크 월 GB당 $0.10, 볼륨 디스크 실행 중 $0.10 및 중지 중 $0.20, 네트워크 스토리지 표준 $0.09 및 고성능 $0.14로 표시되어 있습니다. Serverless 문서에는 네트워크 볼륨 $0.07과 $0.05가 아직 남아 있으니 결제 전에 확인하십시오.
+- Runpod의 보안 및 규정 준수 페이지에는 유럽 데이터 센터 지역에서 처리되는 데이터에 대해 GDPR 준수가 명시되어 있으나 위치는 나와 있지 않고, 규정 준수 페이지에는 GDPR 프로그램을 운영한다고 되어 있습니다. PromptQuorum은 이를 감사하지 않았으므로, 개인정보를 사용하기 전에 데이터 처리 약관을 검토하십시오. 귀하의 사용이 적법한지는 귀하 자신의 법적 근거, 데이터 처리 계약, 그리고 필요한 이전 수단에 따라 달라집니다. Runpod의 본사가 미국에 있기 때문입니다.
+- 과금 문서에는 크레딧이 환불되지 않으며, 한 번 충전하면 인출할 수 없고 Runpod 서비스에만 사용할 수 있다고 나와 있습니다. Runpod 서비스 약관에도 약관에 정한 경우를 제외하고 모든 요금이 환불되지 않는다고 되어 있습니다. 사용할 예정인 만큼만 충전하십시오. 이것은 법률 자문이 아니며, 소비자 권리는 거주 지역에 따라 다릅니다.
+- Runpod에서 Community Cloud를 아직 쓸 수 있습니까?
+- 2026년 12월 23일에 읽은 Runpod의 Choose a Pod 문서에 따르면 Runpod는 Community Cloud의 신규 호스트를 더 이상 받지 않으며 기존 Community Cloud 리소스는 계속 사용할 수 있습니다. 가격 페이지에는 Community Cloud 요금이 없으므로, 계획을 세우기 전에 콘솔에서 실제로 무엇을 제공하는지 확인하십시오. PromptQuorum은 테스트하지 않았습니다.
+- Runpod 문서에 따르면 Pod를 중지하면 GPU가 반환되며, 중지 중에도 볼륨 디스크 스토리지 요금은 계속 발생합니다. 그 사이 다른 사용자가 GPU를 빌리면 다시 시작할 때 사용 중입니다. Runpod는 데이터를 다른 Pod로 옮길 수 있도록 네트워크 볼륨 사용을 권장합니다. PromptQuorum은 테스트하지 않았습니다.
+- Runpod 가격 리뷰: Pod·Serverless·실제 비용
+- Runpod는 Pod 또는 Serverless 엔드포인트로 NVIDIA GPU를 초 단위로 과금해 대여합니다. 2026년 12월 23일에 읽은 가격 페이지에 따르면 RTX 4090 Pod는 Secure Cloud에서 시간당 $0.89이며, 페이지에 Community Cloud 요금은 없습니다. 크레딧은 선불이며 Runpod 약관상 환불되지 않습니다. PromptQuorum의 평가는 직접 테스트가 아닌 Runpod의 공식 가격 페이지와 문서를 근거로 종합 8.4/10점입니다.
+- Análise da Runpod: preços, Pods vs Serverless e custos
+- Análise da Runpod: preços, Pods, Serverless e custos
+- A Runpod aluga GPUs NVIDIA por segundo, como Pods (um contêiner com GPU que você controla) ou como endpoints Serverless (workers que escalam a zero). Se você compara os [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) para rodar modelos de pesos abertos, a página d
+- Análise da Runpod: Pods vs Serverless, preços do Secure Cloud segundo a Runpod, cobrança por segundo, armazenamento e reembolso antes de recarregar.
+- Runpod: cobrança de GPU por segundo, Pods e Serverless, tarifas do Secure Cloud, custos de armazenamento e reembolso, lidos na documentação da Runpod.
+- **Segundo a página de preços da Runpod (lida em 23 de dezembro de 2026), a Runpod aluga GPUs por segundo (Pods ou Serverless); um Pod com RTX 4090 custa US$ 0,89/h.** Sem testes da PromptQuorum; pela documentação, 8,4/10, por créditos não reembolsáveis. → [Preços de GPU da Runpod](https://www.runpod
+- Sim, para alugar GPUs por hora ou segundo sem contrato, com ressalvas sobre controle de custos e sensibilidade dos dados. Segundo a documentação e a página de preços da Runpod (lidas em 23 de dezembro de 2026; a PromptQuorum não testou), os Pods oferecem um contêiner com GPU, o Serverless roda worke
+- Pods (página de preços da Runpod): RTX 4090 US$ 0,89/h, H100 SXM US$ 4,39/h, H200 US$ 5,29/h
+- Serverless (por hora): GPUs de 24 GB a partir de US$ 0,75, H100 80 GB US$ 5,89, escalando a zero quando ocioso
+- Cobrança: por segundo, sem taxas de entrada ou saída; créditos não reembolsáveis pelos termos da Runpod
+- O armazenamento é cobrado à parte: volume de rede US$ 0,09/GB/mês, disco de volume US$ 0,20/GB/mês enquanto parado
+- A Runpod aluga GPUs NVIDIA cobradas por segundo, como Pods para trabalho persistente ou endpoints Serverless que escalam a zero; segundo a documentação, o Community Cloud não aceita mais novos hosts.
+- Em vez de comprar uma placa de vídeo, você aluga uma pela internet e paga só pelos segundos em que ela roda. Um Pod é uma máquina alugada em que você faz login. O Serverless é uma máquina alugada que liga sozinha quando chega uma requisição e desliga quando fica ociosa. O Secure Cloud é o nível em d
+- Você aceita pagar as tarifas do Secure Cloud; a página de preços (lida em 23 de dezembro de 2026) não lista tarifas do Community Cloud
+- Você processa dados pessoais sensíveis e precisa confirmar o escopo das certificações para a sua própria carga (a Runpod diz que a cobertura de conformidade pode variar conforme a carga, a região e o provedor)
+- Pod com RTX 4090 a partir de US$ 0,89/h (Secure Cloud)
+- **Avaliação da PromptQuorum, com base na página de preços, na documentação e nos termos da Runpod (lidos em 23 de dezembro de 2026); não é um teste prático de laboratório do serviço.** As notas refletem a adequação para rodar ou ajustar LLMs de pesos abertos.
+- Cobrança por segundo e ampla escolha de GPU; o armazenamento ocioso soma
+- Secure Cloud em data centers T3/T4; a GPU de um Pod parado pode ser ocupada
+- A página de preços lista da RTX A5000 à B300
+- Documentação detalhada de cobrança, armazenamento e Serverless; notas de versão até 9 dez. 2026
+- Aluguel flexível de GPU; cuide de armazenamento, créditos e sensibilidade dos dados
+- A Runpod vende tempo de GPU por segundo, em dois produtos: Pods e Serverless (página de preços, lida em 23 de dezembro de 2026)
+- Pods na página de preços: RTX 4090 US$ 0,89/h, A100 PCIe US$ 2,09/h, H100 SXM US$ 4,39/h, H200 US$ 5,29/h; nenhuma tarifa do Community Cloud é listada
+- O armazenamento é separado: volume de rede US$ 0,09/GB/mês, disco de volume US$ 0,20/GB/mês enquanto o Pod está parado
+- Segundo a documentação da Runpod, dá para começar com apenas US$ 10 e um novo Pod exige uma hora de créditos; os créditos não são reembolsáveis, e um Pod sem volume de rede é encerrado se o saldo chegar a zero
+- O Secure Cloud roda em data centers T3/T4; segundo a documentação da Runpod, o Community Cloud não aceita mais novos hosts, e a documentação de segurança não o descreve
+- **Use a Runpod se quiser alugar uma GPU específica por segundo e estiver disposto a acompanhar as taxas de armazenamento e o saldo de créditos.** A página de preços (lida em 23 de dezembro de 2026) lista GPUs de Pod da RTX A5000 até a B300, com a RTX 4090 a US$ 0,89/h. Para um ajuste fino pontual ou
+- Provedores individuais (Runpod: «selecionados»); sem novos hosts
+- **Cold starts:** segundo a documentação de preços do Serverless da Runpod, um worker é cobrado do início até parar por completo, incluindo o cold start e o carregamento do modelo na memória da GPU; o download da imagem e um worker ocioso reduzido a zero não são cobrados. A Runpod descreve o FlashBoo
+- **Workers ativos:** o padrão é 0. Definir 1 ou mais elimina os cold starts, mas, segundo a documentação, gera cobrança contínua, inclusive quando não há jobs. Padrões segundo a documentação: tempo limite de ociosidade de 5 segundos (console), máximo de 3 workers.
+- **Docker:** segundo a documentação, a Runpod executa o Docker por você, então não é possível iniciar sua própria instância do Docker nem usar o Docker Compose em um Pod.
+- **Pods parados:** segundo a documentação, parar um Pod libera a GPU; se outro usuário a alugar enquanto isso, ela estará ocupada quando você reiniciar. A Runpod recomenda volumes de rede para que os dados possam passar para outro Pod.
+- **Os Pods são precificados por GPU e por hora e cobrados por segundo; a página de preços lista apenas tarifas do Secure Cloud, sem coluna do Community Cloud.** Todos os preços são em USD, da [página de preços da Runpod](https://www.runpod.io/pricing), lida em 23 de dezembro de 2026 (página datada de
+- **Armazenamento:** disco de contêiner US$ 0,10/GB/mês (não cobrado com o Pod parado, segundo a documentação); disco de volume US$ 0,10 em execução e US$ 0,20 parado; volume de rede US$ 0,09 padrão e US$ 0,14 de alto desempenho. A documentação do Serverless ainda lista US$ 0,07 e US$ 0,05, então as p
+- **Volumes globais:** segundo a documentação da Runpod, os primeiros 100 GB são grátis, depois US$ 0,09/GB/mês, mais taxas de requisição de US$ 0,005 por 1.000 de escrita e listagem e US$ 0,0005 por 1.000 de leitura; a semântica de arquivos é limitada (sem bloqueio de arquivos).
+- **Aritmética, não uma cotação:** uma sessão de 8 horas com a RTX 4090 são 8 × US$ 0,89 = US$ 7,12. Um volume de rede de 100 GB a US$ 0,09 custa US$ 9,00 por mês, com ou sem Pod em execução, e um disco de volume de 100 GB em um Pod parado, US$ 20,00 por mês.
+- **Créditos:** pré-pagos; a documentação de cobrança diz que não há mínimo formal e que dá para começar com apenas US$ 10, que cartões pré-pagos precisam depositar ao menos US$ 100 por transação e que um novo Pod exige pelo menos uma hora de créditos para a sua configuração. Pelos termos da Runpod, s
+- **Saldo zero:** os Pods em execução são parados. Um Pod com volume de rede mantém seus dados; um Pod sem volume é encerrado e seus dados não podem ser recuperados. O armazenamento em volume de rede continua sendo cobrado enquanto os Pods estão parados, e o volume pode acabar sendo excluído.
+- **Tráfego e limites:** a documentação indica que não há taxas de entrada nem de saída. O limite de gastos padrão é de US$ 80 por hora somando todos os recursos e sobe com o uso da conta.
+- **Sem nível spot:** o FAQ de preços da Runpod diz que ela não oferece instâncias spot ou preemptivas; segundo a documentação, os planos de economia não podem mais ser comprados.
+- **Apenas fatos, da documentação, da página de conformidade e dos termos da Runpod (lidos em 23 de dezembro de 2026): o pagamento é crédito pré-pago, o Secure Cloud fica em data centers T3/T4 e o Community Cloud usa provedores de computação individuais.** A PromptQuorum não auditou a Runpod nem seus 
+- **Modelo de cobrança:** créditos pré-pagos; cobrança por segundo de computação e armazenamento; os créditos não podem ser sacados e, pelos termos (última atualização em 24 de março de 2026), salvo o que eles estabelecem, todas as taxas não são reembolsáveis; o pagamento automático exige um cartão sa
+- **De onde vem o hardware:** o Secure Cloud roda em data centers T3/T4. O Community Cloud conecta provedores individuais de computação aos usuários por meio do que a Runpod chama de sistema peer-to-peer selecionado; segundo a documentação, a Runpod não aceita mais novos hosts, e os recursos existente
+- **Responsabilidade dos hosts:** pelos termos, a Runpod não se responsabiliza pelos atos dos hosts e não dá garantias específicas de disponibilidade para as ofertas do Community Cloud.
+- **Certificações:** a página de conformidade da Runpod diz que ela concluiu as avaliações SOC 2 Tipo II e SOC 3 e tem um certificado ISO/IEC 27001:2022 (válido até 26 de agosto de 2029) para o seu sistema de gestão de segurança da informação, e que a cobertura pode variar conforme a carga, a região, 
+- **GDPR:** a documentação afirma conformidade com o GDPR para dados processados em regiões de data center europeias e não lista locais específicos. Segundo a política de privacidade (última atualização em 7 de agosto de 2025), a Runpod tem sede nos Estados Unidos e dados pessoais podem ser transferid
+- **Reembolsos e créditos:** nada além da declaração de não reembolso dos termos acima; segundo a documentação da Runpod, os planos de economia foram descontinuados e os existentes não são reembolsáveis.
+- Ampla variedade de GPUs, da RTX A5000 à B300 na página de preços
+- Lista de preços de Pods clara: tarifa por hora, VRAM e cobrança por segundo por GPU
+- O disco de volume de um Pod parado custa US$ 0,20/GB/mês; o armazenamento em rede acumula mesmo sem Pod
+- O Community Cloud está fechado a novos hosts e sem tarifas na página de preços; a documentação de segurança não o descreve
+- A GPU de um Pod parado pode ser alugada por outra pessoa; um reinício pode exigir outra GPU
+- **Crie uma conta em [runpod.io](https://www.runpod.io/), adicione créditos pré-pagos e depois escolha um template de Pod ou implante um endpoint Serverless.** Confira os preços atuais antes de se comprometer; os números aqui foram lidos em 23 de dezembro de 2026.
+- Passo 1: crie uma conta na Runpod e adicione créditos (a documentação diz que dá para começar com apenas US$ 10, que um novo Pod exige uma hora de créditos e que cartões pré-pagos pedem US$ 100 por transação).
+- Passo 2: escolha uma GPU na tabela de modelos acima; mantenha os dados sensíveis no Secure Cloud, pois o Community Cloud não aceita mais novos hosts e sua segurança não é descrita.
+- **Esta análise não foi testada na prática pela PromptQuorum.** A PromptQuorum não alugou GPUs, não rodou benchmarks nem mediu tokens por segundo ou tempos de cold start para esta página. Ela se baseia nas páginas da própria Runpod, lidas em 23 de dezembro de 2026.
+- **Declarado pelo provedor:** preços, granularidade de cobrança, tipos de armazenamento, padrões, termos e afirmações de segurança de [preços da Runpod](https://www.runpod.io/pricing), [documentação de preços dos Pods](https://docs.runpod.io/pods/pricing), [documentação de cobrança](https://docs.runp
+- **Última atualização do provedor lida:** as [notas de versão](https://docs.runpod.io/release-notes) da Runpod listam a entrada mais recente em 9 de dezembro de 2026 (controles do ciclo de vida de Pods e Ray Clusters em beta). A Runpod é um serviço de nuvem, então não há versão de app a datar.
+- **Não verificado:** localização dos data centers por Pod, postura de segurança do Community Cloud, tarifas por segundo do Serverless além da página de preços e tempos de cold start do FlashBoot.
+- A página de preços da Runpod (lida em 23 de dezembro de 2026) lista a RTX 4090 a US$ 0,89 por hora para um Pod. O Serverless lista separadamente as GPUs da classe de 24 GB; a 4090 custa US$ 1,34 por hora ali. A página não lista tarifa do Community Cloud para ela. Os preços podem mudar, então confira
+- Segundo a documentação da Runpod, o Secure Cloud roda em data centers T3/T4 voltados à produção, enquanto o Community Cloud conecta provedores individuais de computação aos usuários por meio do que a Runpod descreve como um sistema peer-to-peer selecionado. A Runpod não aceita mais novos hosts para 
+- Computação e armazenamento são cobrados por segundo de créditos pré-pagos, sem taxas de entrada ou saída. A documentação de cobrança diz que dá para começar com apenas US$ 10, que um novo Pod exige uma hora de créditos e que cartões pré-pagos devem depositar ao menos US$ 100 por transação; pelos ter
+- Segundo a documentação, o FlashBoot reduz os cold starts retendo o estado do worker após o desligamento, o que permite reativá-lo mais rápido que uma inicialização do zero. A página do produto da Runpod anuncia cold starts abaixo de 200 ms e a documentação não publica tempos; a PromptQuorum não medi
+- Não. A página de preços (lida em 23 de dezembro de 2026) lista o disco de contêiner a US$ 0,10 por GB ao mês, o disco de volume a US$ 0,10 em execução e US$ 0,20 parado, e o armazenamento em rede a US$ 0,09 (padrão) ou US$ 0,14 (alto desempenho) por GB ao mês. A documentação do Serverless ainda most
+- A página de segurança e conformidade da Runpod afirma conformidade com o GDPR para dados processados em regiões de data center europeias, sem listar locais, e a página de conformidade diz que ela mantém um programa de GDPR. A PromptQuorum não auditou isso; revise os termos de tratamento de dados ant
+- Posso pedir reembolso de créditos da Runpod não usados?
+- A documentação de cobrança diz que os créditos não são reembolsáveis, não podem ser sacados depois de depositados e só servem para serviços da Runpod; pelos termos da Runpod, salvo o que eles estabelecem, todas as taxas não são reembolsáveis. Adicione só o que espera usar. Isto não é aconselhamento 
+- A Runpod ainda oferece o Community Cloud?
+- Segundo a documentação Choose a Pod da Runpod (lida em 23 de dezembro de 2026), a Runpod não aceita mais novos hosts para o Community Cloud, e os recursos existentes do Community Cloud continuam disponíveis. A página de preços não lista tarifas do Community Cloud; veja o que o console oferece antes 
+- O que acontece com a minha GPU quando paro um Pod?
+- Segundo a documentação da Runpod, parar um Pod libera a GPU, e o armazenamento do disco de volume continua sendo cobrado enquanto ele está parado. Se outro usuário alugar a GPU nesse intervalo, ela estará ocupada quando você reiniciar. A Runpod recomenda volumes de rede para que seus dados possam pa
+- Análise da Runpod: preços, Pods vs Serverless e custos
+- A Runpod aluga GPUs NVIDIA cobradas por segundo, como Pods ou endpoints Serverless. Segundo a página de preços (lida em 23 de dezembro de 2026), um Pod com RTX 4090 custa US$ 0,89/h no Secure Cloud; a página não lista tarifas do Community Cloud. Os créditos são pré-pagos e, pelos termos da Runpod, n
+- مراجعة Runpod: الأسعار وPods وServerless والتكاليف
+- مراجعة Runpod: الأسعار وPods وServerless
+- تؤجّر Runpod وحدات NVIDIA GPU بالثانية، إما على شكل Pods (حاوية GPU تتحكم بها) أو نقاط نهاية Serverless (عمّال يتقلصون إلى الصفر). إذا كنت تقارن [أفضل مزودي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers) لتشغيل النماذج مفتوحة الأوزان، فإن صفحة أسعار Runpod (قُرئت في 23 ديسمبر 2026) تدرج 
+- مراجعة Runpod: الفرق بين Pods وServerless، وأسعار Secure Cloud كما تعرضها Runpod، والفوترة بالثانية، وتكاليف التخزين، وشروط الاسترداد قبل الشحن.
+- Runpod: فوترة GPU بالثانية، وPods وServerless، وأسعار Secure Cloud، وتكاليف التخزين وشروط الاسترداد، بحسب وثائق Runpod الرسمية.
+- **بحسب صفحة أسعار Runpod (قُرئت في 23 ديسمبر 2026)، تؤجّر Runpod وحدات GPU بالثانية بصيغة Pods أو Serverless، وسعر Pod بوحدة RTX 4090 هو $0.89/ساعة.** لم تختبر PromptQuorum الخدمة؛ وبحسب وثائق Runpod تقييمها 8.4/10، ويخفضه الرصيد غير القابل للاسترداد ورسوم التخزين. ← [اطّلع على أسعار GPU لدى Runpod]
+- نعم، لاستئجار وحدات GPU بالساعة أو بالثانية دون عقد، مع تحفظات على ضبط التكاليف وحساسية البيانات. بحسب وثائق Runpod وصفحة أسعارها (قُرئت في 23 ديسمبر 2026؛ ولم تختبر PromptQuorum ذلك)، توفر Pods حاوية GPU، وتشغّل Serverless عمّالًا يتقلصون إلى الصفر مع عامل vLLM موثّق، والفوترة بالثانية دون رسوم دخو
+- Pods (صفحة أسعار Runpod): RTX 4090 بـ $0.89/ساعة، وH100 SXM بـ $4.39/ساعة، وH200 بـ $5.29/ساعة
+- Serverless (للساعة): وحدات GPU بسعة 24 GB من $0.75، وH100 80 GB بـ $5.89، وتتقلص إلى الصفر عند الخمول
+- الفوترة: بالثانية، دون رسوم دخول أو خروج؛ والرصيد غير قابل للاسترداد بحسب شروط Runpod
+- التخزين يُحتسب منفصلًا: الحجم الشبكي $0.09 لكل GB شهريًا، وقرص الحجم أثناء الإيقاف $0.20 لكل GB شهريًا
+- تؤجّر Runpod وحدات NVIDIA GPU بفوترة بالثانية، بصيغة Pods للعمل المستمر أو نقاط نهاية Serverless تتقلص إلى الصفر؛ وبحسب وثائقها لم تعد Community Cloud تقبل مضيفين جددًا.
+- بدلًا من شراء بطاقة رسومات، تستأجر واحدة عبر الإنترنت وتدفع فقط مقابل الثواني التي تعمل فيها. الـ Pod جهاز مستأجر تسجّل الدخول إليه. أما Serverless فهو جهاز مستأجر يعمل تلقائيًا عند وصول طلب ويتوقف عند الخمول. Secure Cloud هي الفئة القائمة في مراكز البيانات؛ أما Community Cloud التي تستخدم عتادًا يم
+- يناسبك دفع أسعار Secure Cloud؛ فصفحة الأسعار (قُرئت في 23 ديسمبر 2026) لا تدرج أسعار Community Cloud
+- تعالج بيانات شخصية حساسة وتحتاج إلى التأكد من نطاق الشهادات لحمل العمل الخاص بك (تذكر Runpod أن تغطية الامتثال قد تختلف بحسب حمل العمل والمنطقة والمزوّد)
+- Pod بوحدة RTX 4090 من $0.89/ساعة (Secure Cloud)
+- **تقييم PromptQuorum، استنادًا إلى صفحة أسعار Runpod ووثائقها وشروطها (قُرئت في 23 ديسمبر 2026) — وليس اختبارًا معمليًا عمليًا للخدمة.** تعكس الدرجات مدى ملاءمتها لتشغيل نماذج LLM مفتوحة الأوزان أو ضبطها.
+- فوترة بالثانية وتنوّع كبير في GPU؛ والتخزين الخامل يتراكم
+- Secure Cloud في مراكز T3/T4؛ وقد تُشغَل وحدة GPU الخاصة بـ Pod موقوف
+- تدرج صفحة الأسعار من RTX A5000 حتى B300
+- وثائق مفصلة عن الفوترة والتخزين وServerless؛ وملاحظات الإصدار حتى 9 ديسمبر 2026
+- تأجير GPU مرن؛ راقب التخزين والرصيد وحساسية البيانات
+- تبيع Runpod وقت GPU بالثانية في منتجين: Pods وServerless (صفحة الأسعار، قُرئت في 23 ديسمبر 2026)
+- Pods بحسب صفحة الأسعار: RTX 4090 بـ $0.89/ساعة، وA100 PCIe بـ $2.09/ساعة، وH100 SXM بـ $4.39/ساعة، وH200 بـ $5.29/ساعة؛ ولا تُدرج أسعار Community Cloud
+- التخزين منفصل: الحجم الشبكي $0.09 لكل GB شهريًا، وقرص الحجم $0.20 لكل GB شهريًا ما دام الـ Pod موقوفًا
+- تقول وثائق Runpod إنه يمكنك البدء بـ $10 فقط وإن الـ Pod الجديد يحتاج إلى رصيد ساعة واحدة؛ والرصيد غير قابل للاسترداد، ويُنهى الـ Pod الذي بلا حجم شبكي إذا بلغ الرصيد صفرًا
+- يعمل Secure Cloud في مراكز بيانات T3/T4؛ وبحسب وثائق Runpod لم تعد Community Cloud تقبل مضيفين جددًا، ولا تصفها وثائق الأمان
+- **استخدم Runpod إذا أردت استئجار وحدة GPU محددة بالثانية وكنت مستعدًا لمراقبة رسوم التخزين ورصيدك.** تدرج صفحة أسعارها (قُرئت في 23 ديسمبر 2026) وحدات GPU للـ Pods من RTX A5000 حتى B300، وتضع RTX 4090 عند $0.89/ساعة. وفي حالة جلسة ضبط دقيق لمرة واحدة أو عطلة أسبوع للاختبار، تعني الفوترة بالثانية أنك
+- مزودون أفراد (Runpod: «خاضعون للفحص»)؛ ولا تقبل مضيفين جددًا
+- **البدء البارد:** بحسب وثائق تسعير Serverless لدى Runpod، يُفوتَر العامل منذ بدء التشغيل حتى توقفه تمامًا، بما في ذلك البدء البارد وتحميل النموذج في ذاكرة GPU؛ ولا يُفوتَر سحب الصورة ولا العامل الخامل المتقلص إلى الصفر. تصف Runpod FlashBoot بأنه يحتفظ بحالة العامل بعد إيقافه لإحيائه أسرع؛ وتزعم صفحة
+- **العمّال النشطون:** القيمة الافتراضية 0. وتعيين 1 أو أكثر يزيل البدء البارد لكنه، بحسب الوثائق، يُحمّل رسومًا باستمرار، حتى عند عدم وجود مهام. القيم الافتراضية بحسب الوثائق: مهلة الخمول 5 ثوانٍ (في وحدة التحكم)، وأقصى عدد عمّال 3.
+- **Docker:** بحسب الوثائق، تشغّل Runpod الـ Docker نيابةً عنك، ولذلك لا يمكنك تشغيل نسخة Docker خاصة بك ولا استخدام Docker Compose على Pod.
+- **الـ Pods الموقوفة:** بحسب الوثائق، يؤدي إيقاف الـ Pod إلى تحرير وحدة GPU؛ وإذا استأجرها مستخدم آخر أثناء ذلك، فستكون مشغولة عند إعادة التشغيل. وتوصي Runpod بالأحجام الشبكية ليتسنى نقل البيانات إلى Pod آخر.
+- **تُسعَّر الـ Pods لكل وحدة GPU في الساعة وتُفوتَر بالثانية؛ وتدرج صفحة الأسعار أسعار Secure Cloud فقط، دون عمود لـ Community Cloud.** جميع الأسعار بالدولار الأمريكي من [صفحة أسعار Runpod](https://www.runpod.io/pricing)، قُرئت في 23 ديسمبر 2026 (والصفحة مؤرخة في 15 ديسمبر 2026)، وقد تتغير.
+- **التخزين:** قرص الحاوية $0.10 لكل GB شهريًا (لا يُحتسب أثناء إيقاف الـ Pod بحسب الوثائق)؛ وقرص الحجم $0.10 أثناء التشغيل و$0.20 أثناء الإيقاف؛ والحجم الشبكي $0.09 للقياسي و$0.14 عالي الأداء. ولا تزال وثائق Serverless تذكر $0.07 و$0.05، فصفحات Runpod نفسها غير متطابقة؛ فتأكد عند الدفع.
+- **الأحجام العامة:** بحسب وثائق Runpod، أول 100 GB مجانية ثم $0.09 لكل GB شهريًا، إضافةً إلى رسوم الطلبات: $0.005 لكل 1,000 طلب كتابة وإدراج و$0.0005 لكل 1,000 طلب قراءة؛ ودلالات الملفات محدودة (لا قفل للملفات).
+- **حساب توضيحي لا عرض سعر:** جلسة RTX 4090 لمدة 8 ساعات تساوي 8 × $0.89 = $7.12. وحجم شبكي بسعة 100 GB بسعر $0.09 يكلّف $9.00 شهريًا سواء كان هناك Pod يعمل أم لا، وقرص حجم بسعة 100 GB على Pod موقوف يكلّف $20.00 شهريًا.
+- **الرصيد:** مدفوع مسبقًا؛ تقول وثائق الفوترة إنه لا يوجد حد أدنى رسمي ويمكنك البدء بـ $10 فقط، وإن البطاقات المسبقة الدفع يجب أن تودع $100 على الأقل في كل معاملة، وإن الـ Pod الجديد يحتاج إلى رصيد ساعة واحدة على الأقل لتهيئته. وتنص شروط Runpod على أن جميع الرسوم، ما لم تُحدَّد خلاف ذلك فيها، غير قاب
+- **الرصيد الصفري:** تُوقف الـ Pods العاملة. الـ Pod الذي يملك حجمًا شبكيًا يحتفظ ببياناته؛ أما الذي لا يملكه فيُنهى ولا يمكن استرداد بياناته. ويستمر تراكم رسوم تخزين الحجم الشبكي أثناء توقف الـ Pods، وقد يُحذف الحجم في النهاية.
+- **الحركة والحدود:** تذكر الوثائق عدم وجود رسوم دخول أو خروج. وحد الإنفاق الافتراضي $80 في الساعة عبر جميع الموارد، ويرتفع بحسب استخدام الحساب.
+- **لا فئة Spot:** تذكر الأسئلة الشائعة في صفحة أسعار Runpod أنها لا تقدم نسخًا فورية (spot) أو قابلة للمقاطعة؛ وبحسب الوثائق لم يعد بالإمكان شراء خطط التوفير.
+- **وقائع فقط، من وثائق Runpod وصفحة الامتثال والشروط (قُرئت في 23 ديسمبر 2026): الدفع برصيد مسبق، وSecure Cloud مستضافة في مراكز بيانات T3/T4، وCommunity Cloud تستخدم مزودي حوسبة أفرادًا.** لم تُجرِ PromptQuorum تدقيقًا على Runpod أو مضيفيها.
+- **نموذج الفوترة:** رصيد مدفوع مسبقًا؛ وفوترة بالثانية للحوسبة والتخزين؛ ولا يمكن سحب الرصيد، وتنص الشروط (آخر تحديث في 24 مارس 2026) على أن جميع الرسوم، ما لم تُحدَّد خلاف ذلك فيها، غير قابلة للاسترداد؛ ويتطلب الدفع التلقائي بطاقة محفوظة.
+- **مصدر العتاد:** يعمل Secure Cloud في مراكز بيانات T3/T4. ويربط Community Cloud مزودي حوسبة أفرادًا بالمستخدمين عبر ما تسميه Runpod نظام نظير إلى نظير خاضعًا للفحص؛ وبحسب الوثائق لم تعد Runpod تقبل مضيفين جددًا، وتظل موارد Community Cloud الحالية متاحة.
+- **مسؤولية المضيفين:** بحسب الشروط، لا تتحمل Runpod مسؤولية تصرفات المضيفين ولا تقدّم ضمانات محددة لوقت التشغيل لعروض Community Cloud.
+- **الشهادات:** تذكر صفحة الامتثال لدى Runpod أنها أكملت فحوص SOC 2 النوع الثاني وSOC 3، وتحمل شهادة ISO/IEC 27001:2022 (سارية حتى 26 أغسطس 2029) لنظام إدارة أمن المعلومات لديها، وأن التغطية قد تختلف بحسب حمل العمل والمنطقة والمزوّد ونموذج النشر. وتنسب وثائق الأمان SOC 2 وISO 27001 وPCI DSS إلى شركاء 
+- **GDPR:** تذكر الوثائق الامتثال لـ GDPR للبيانات المعالجة في مناطق مراكز البيانات الأوروبية ولا تُدرج مواقع محددة. وتذكر سياسة الخصوصية (آخر تحديث في 7 أغسطس 2025) أن مقر Runpod في الولايات المتحدة وأن البيانات الشخصية قد تُنقل إليها وتُعالج هناك.
+- **الاسترداد والرصيد:** لا شيء يتجاوز نص عدم الاسترداد في الشروط أعلاه؛ وبحسب وثائق Runpod أُلغيت خطط التوفير والخطط القائمة غير قابلة للاسترداد.
+- تنوع كبير في GPU، من RTX A5000 حتى B300 في صفحة الأسعار
+- قائمة أسعار واضحة للـ Pods: سعر الساعة والذاكرة VRAM والفوترة بالثانية لكل GPU
+- قرص الحجم لـ Pod موقوف يكلّف $0.20 لكل GB شهريًا؛ والتخزين الشبكي يتراكم حتى بلا Pod
+- Community Cloud مغلقة أمام المضيفين الجدد ولا أسعار لها في صفحة الأسعار؛ ولا تصفها وثائق الأمان
+- قد يستأجر شخص آخر وحدة GPU الخاصة بـ Pod موقوف، فقد تحتاج إعادة التشغيل إلى وحدة GPU مختلفة
+- **أنشئ حسابًا على [runpod.io](https://www.runpod.io/)، وأضف رصيدًا مدفوعًا مسبقًا، ثم اختر قالب Pod أو انشر نقطة نهاية Serverless.** تحقق من الأسعار الحالية قبل الالتزام؛ والأرقام هنا قُرئت في 23 ديسمبر 2026.
+- الخطوة 1: أنشئ حساب Runpod وأضف رصيدًا (تقول الوثائق إنه يمكنك البدء بـ $10 فقط، وإن الـ Pod الجديد يحتاج إلى رصيد ساعة واحدة، وإن البطاقات المسبقة الدفع تحتاج إلى $100 لكل معاملة).
+- الخطوة 2: اختر وحدة GPU من جدول ملاءمة النماذج أعلاه؛ واحتفظ بالبيانات الحساسة على Secure Cloud، لأن Community Cloud لم تعد تقبل مضيفين جددًا ولا يُوصف أمانها.
+- **لم تختبر PromptQuorum هذه المراجعة عمليًا.** لم تستأجر PromptQuorum وحدات GPU لهذه الصفحة، ولم تشغّل اختبارات أداء، ولم تقس الرموز في الثانية ولا أزمنة البدء البارد. وهي مبنية على صفحات Runpod نفسها، التي قُرئت في 23 ديسمبر 2026.
+- **ما ذكره المزوّد:** الأسعار ودقة الفوترة وأنواع التخزين والقيم الافتراضية والشروط والبيانات الأمنية، من [أسعار Runpod](https://www.runpod.io/pricing) و[وثائق أسعار الـ Pods](https://docs.runpod.io/pods/pricing) و[وثائق الفوترة](https://docs.runpod.io/get-started/billing-information) و[نظرة عامة على
+- **آخر تحديث للمزوّد جرت قراءته:** تذكر [ملاحظات الإصدار](https://docs.runpod.io/release-notes) لدى Runpod أحدث إدخال بتاريخ 9 ديسمبر 2026 (ضوابط دورة حياة الـ Pods وRay Clusters بصيغة تجريبية). وRunpod خدمة سحابية، فلا يوجد إصدار تطبيق يمكن تأريخه.
+- **لم يُتحقق منه:** موقع مركز البيانات لكل Pod، والوضع الأمني لـ Community Cloud، وأسعار Serverless بالثانية خارج صفحة الأسعار، وأزمنة البدء البارد لـ FlashBoot.
+- كم تكلفة RTX 4090 على Runpod؟
+- تدرج صفحة أسعار Runpod (قُرئت في 23 ديسمبر 2026) وحدة RTX 4090 عند $0.89 للساعة لـ Pod. وتدرج Serverless وحدات GPU بسعة 24 GB بشكل منفصل؛ وسعر 4090 هناك $1.34 للساعة. ولا تدرج الصفحة سعرًا لها في Community Cloud. قد تتغير الأسعار، فتحقق من الصفحة الحالية.
+- بحسب وثائق Runpod، يعمل Secure Cloud في مراكز بيانات T3/T4 موجّهة للإنتاج، بينما تربط Community Cloud مزودي حوسبة أفرادًا بالمستخدمين عبر ما تصفه Runpod بأنه نظام نظير إلى نظير خاضع للفحص. ولم تعد Runpod تقبل مضيفين جددًا لـ Community Cloud، ولا تدرج صفحة الأسعار لها أسعارًا، ولا تصفها وثائق الأمان،
+- تُفوتَر الحوسبة والتخزين بالثانية من رصيد مدفوع مسبقًا، دون رسوم دخول أو خروج. تقول وثائق الفوترة إنه يمكنك البدء بـ $10 فقط، وإن الـ Pod الجديد يحتاج إلى رصيد ساعة واحدة، وإن البطاقات المسبقة الدفع يجب أن تودع $100 على الأقل في كل معاملة؛ وتنص شروط Runpod على أن الرسوم، ما لم تُحدَّد خلاف ذلك فيها،
+- تقول الوثائق إن FlashBoot يقلل حالات البدء البارد بالاحتفاظ بحالة العامل بعد إيقافه، مما يتيح إحياءً أسرع من التشغيل من الصفر. وتزعم صفحة منتج Runpod بدءًا باردًا دون 200 مللي ثانية ولا تنشر الوثائق أي أزمنة؛ ولم تقس PromptQuorum شيئًا منها.
+- لا. تدرج صفحة الأسعار (قُرئت في 23 ديسمبر 2026) قرص الحاوية بـ $0.10 لكل GB شهريًا، وقرص الحجم بـ $0.10 أثناء التشغيل و$0.20 أثناء الإيقاف، والتخزين الشبكي بـ $0.09 (قياسي) أو $0.14 (عالي الأداء) لكل GB شهريًا. ولا تزال وثائق Serverless تعرض $0.07 و$0.05 للأحجام الشبكية، فتأكد عند الدفع.
+- تذكر صفحة الأمان والامتثال لدى Runpod الامتثال لـ GDPR للبيانات المعالجة في مناطق مراكز البيانات الأوروبية دون ذكر المواقع، وتذكر صفحة الامتثال أنها تحتفظ ببرنامج GDPR. لم تدقق PromptQuorum في ذلك؛ فراجع شروط معالجة البيانات قبل استخدام بيانات شخصية. وتعتمد سلامة استخدامك على أساسك القانوني الخاص وا
+- هل يمكنني استرداد رصيد Runpod غير المستخدم؟
+- تقول وثائق الفوترة إن الرصيد غير قابل للاسترداد ولا يمكن سحبه بعد إيداعه ولا يُستخدم إلا في خدمات Runpod؛ وتنص شروط Runpod على أن جميع الرسوم، ما لم تُحدَّد خلاف ذلك فيها، غير قابلة للاسترداد. أضف فقط ما تتوقع استخدامه. هذا ليس استشارة قانونية؛ وحقوق المستهلك تعتمد على مكان إقامتك.
+- هل ما زالت Runpod تقدّم Community Cloud؟
+- بحسب وثائق Choose a Pod لدى Runpod (قُرئت في 23 ديسمبر 2026)، لم تعد Runpod تقبل مضيفين جددًا لـ Community Cloud، وتظل موارد Community Cloud الحالية متاحة. ولا تدرج صفحة الأسعار أسعارًا لها، فتحقق مما تعرضه وحدة التحكم قبل أن تبني خطتك عليها. لم تختبر PromptQuorum ذلك.
+- ماذا يحدث لوحدة GPU الخاصة بي عند إيقاف Pod؟
+- بحسب وثائق Runpod، يؤدي إيقاف الـ Pod إلى تحرير وحدة GPU، ويستمر احتساب تخزين قرص الحجم أثناء الإيقاف. وإذا استأجر مستخدم آخر وحدة GPU في هذه الأثناء، فستكون مشغولة عند إعادة التشغيل. وتوصي Runpod بالأحجام الشبكية ليتسنى نقل بياناتك إلى Pod آخر. لم تختبر PromptQuorum ذلك.
+- مراجعة Runpod: الأسعار وPods وServerless والتكاليف
+- تؤجّر Runpod وحدات NVIDIA GPU بفوترة بالثانية، بصيغة Pods أو نقاط نهاية Serverless. وبحسب صفحة أسعارها (قُرئت في 23 ديسمبر 2026)، يكلّف Pod بوحدة RTX 4090 مبلغ $0.89/ساعة في Secure Cloud؛ ولا تدرج الصفحة أسعار Community Cloud. الرصيد مدفوع مسبقًا وغير قابل للاسترداد بحسب شروط Runpod. وتقييم PromptQu
