@@ -128688,5 +128688,65 @@
       "period": "2026-11-26 to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "34bc2d4a-ec79-48ba-b015-0df54b2996a4",
+    "slug": "/power-local-llm/best-cloud-gpu-providers",
+    "date": "2026-12-23T07:44:26.799Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Cloud GPU Providers Compared 2026: Runpod, Vast.ai, Clore, Novita, Vultr and More",
+        "new": "Cloud GPU Providers 2026: PromptQuorum's Picks for Runpod, Vast.ai, Clore, Vultr and More"
+      },
+      {
+        "field": "seoTitle",
+        "old": "Cloud GPU Providers Compared 2026: Runpod, Vast.ai, Clore",
+        "new": "Cloud GPU Providers 2026: PromptQuorum's Picks and Prices"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: attributed picks title/seoTitle (PromptQuorum's Picks, no unattributed superlative), meta description with read-date, prices re-read, new local-market section and cost FAQs (EN)",
+    "queries": [
+      "best cloud gpu services",
+      "best cloud gpu",
+      "best cloud gpu provider",
+      "best cloud gpu for llm",
+      "cloud gpu providers",
+      "cloud gpu server pricing"
+    ],
+    "baseline": {
+      "position": 13.25,
+      "impressions": 7708,
+      "clicks": 24,
+      "ctr": 0.0031136481577581734,
+      "period": "28d 2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "3f44a82c-3762-4ace-be79-2e9a610c12ab",
+    "slug": "/ko/power-local-llm/best-cloud-gpu-providers",
+    "date": "2026-12-23T07:44:31.003Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "클라우드 GPU 제공업체 비교 2026: Runpod·Vast.ai",
+        "new": "GPU 클라우드 비교 2026: Runpod·Vast.ai 가격"
+      }
+    ],
+    "reason": "Refresh 2026-12-23: KO seoTitle and meta aligned to query 'GPU 클라우드 가격 비교'",
+    "queries": [
+      "gpu 클라우드 추천",
+      "gpu 클라우드 가격 비교",
+      "gpu server cloud"
+    ],
+    "baseline": {
+      "position": 8.6,
+      "impressions": 491,
+      "clicks": 8,
+      "ctr": 0.016293279022403257,
+      "period": "28d 2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
