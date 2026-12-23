@@ -1,0 +1,3469 @@
+
+## 2026-12-23 (vs origin/main)
+- Dedicated GPU Server Hosting 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) and LumaDock
+- Dedicated GPU Server Hosting 2026: Cherry, Database Mart
+- GPU server hosting means renting a whole GPU machine (dedicated, bare metal or a GPU VPS) on a fixed term, instead of paying by the hour on one of the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers). This page compares four hosts from their own official pages, read on 23 Decemb
+- Dedicated GPU server hosting compared: Cherry Servers A100 from $2.160/hr, Database Mart (GPU Mart) H100 from $2,099/mo, CUDO now clusters only.
+- Dedicated GPU server hosting in 2026: CUDO Compute states it closed its public on-demand platform, Cherry Servers and Database Mart (GPU Mart) publish prices, LumaDock could not be read.
+- dedicated gpu server hosting
+- **According to each provider\'s own page, read on 23 December 2026, Cherry Servers lists an A100 80GB from $2.160/hr (waiting list) and Database Mart (also sold as GPU Mart) an H100 80GB from $2,099/mo on 24 months.** CUDO Compute says its on-demand platform closed.
+- Which GPU server host should you use: CUDO, Cherry Servers, Database Mart (GPU Mart) or LumaDock?
+- According to their own pages, read on 23 December 2026: Cherry Servers suits hourly or fixed-term dedicated servers, with a stated 15-day refund window in its terms, but most GPU models sit on a waiting list. Database Mart, which also sells as GPU Mart, lists 37 GPU plans (RTX 5060 to H100, USA only
+- CUDO Compute: its docs state the public on-demand platform closed on 31 March 2026; clusters start at 128 GPUs via a sales form, no published prices
+- Cherry Servers: A100 80GB from $2.160/hr ($1,516.00/mo, waiting list), A2 16GB from $0.218/hr; prices default to EUR on the page, the USD values are its currency toggle
+- Database Mart (GPU Mart): 37 GPU plans in the USA; H100 80GB $2,599/mo on 1 month, $2,099/mo on 24 months; RTX 5090 32GB VPS $419/mo on 24 months
+- LumaDock: its official pages returned HTTP 403 and could not be read, so nothing is claimed about its plans
+- All scores are PromptQuorum assessments from the providers\' own pages, not a hands-on lab test
+- How PromptQuorum evaluates
+- CUDO Compute\'s documentation states it closed its public on-demand platform on 31 March 2026, while Cherry Servers and Database Mart (also sold as GPU Mart) rent dedicated GPU servers at published prices and LumaDock\'s pages could not be read.
+- Quick decision guide. PromptQuorum assessment from the providers\' own pages, read on 23 December 2026: Cherry Servers and Database Mart are the two options here with readable, published prices; CUDO Compute is for large clusters only.
+- You want a large published GPU range on monthly terms (Database Mart lists 37 plans)
+- You expected CUDO Compute to rent single GPUs on demand: its docs state the public on-demand platform closed on 31 March 2026
+- You need instant delivery: Cherry Servers\' GPU page gives both "up to 24 hours" and "24 to 72 hours" depending on region
+- You need your data handled under EU data-protection terms: Database Mart\'s privacy policy says it does not represent compliance with non-US frameworks such as GDPR
+- You need plans and prices for LumaDock: its official pages could not be read
+- **PromptQuorum assessment from each provider\'s official pages, read on 23 December 2026. This is not a hands-on lab test; PromptQuorum did not rent or benchmark these servers.** Scores weigh fit for someone who wants to run an LLM on a rented GPU server, so a cluster-only seller scores low on self-
+- 9/10, Blackwell and newer
+- PromptQuorum assessment, not a hands-on lab test. Reliability (uptime, network speed, real-world throughput) was not measured, so it carries no score; Database Mart\'s SLA page was read, but an SLA text is a promise, not evidence. Overall (scored criteria only) is the average of the scored criteria,
+- CUDO Compute: its [docs](https://docs.cudocompute.com/) state the public on-demand platform closed on 31 March 2026; clusters begin at 128 GPUs through a request form, no prices published
+- Cherry Servers: GPU "from" rates run from $0.218/hr (A2) to $2.160/hr (A100) on its USD toggle; most models are on a waiting list; its terms give a 15-day refund window with conditions
+- Database Mart (GPU Mart): 37 GPU plans, USA only, monthly pricing on 1, 3, 12 and 24-month terms; the H100 costs $2,599/mo on 1 month and $2,099/mo on 24 months
+- On Cherry\'s listed rates, a monthly price only beats hourly billing above roughly 584 to 590 hours a month for most cards (702 for the A100), PromptQuorum arithmetic
+- LumaDock: plans and prices not covered because its official pages returned HTTP 403 and could not be read
+- Prices are from each official page, read on 23 December 2026, and change often
+- **Pick Cherry Servers for hourly or fixed-term dedicated servers with optional GPUs, from a provider with EU sites (which site hosts which GPU is not stated), and Database Mart (also sold as GPU Mart) for a wide published GPU range (37 plans) on monthly terms in the USA.** Both publish prices and le
+- **Billing model:** Cherry Servers lists hourly and fixed-term billing. Database Mart lists 1, 3, 12 and 24-month terms, and the monthly price falls as the term gets longer. Check the minimum term per plan: its RTX Pro 4000, 5000 and 6000 VPS plans are offered only on 3, 12 and 24-month terms.
+- **Delivery:** Cherry Servers\' GPU page states deployment takes "up to 24 hours" in one place and "24 to 72 hours depending on your preferred region" in another, while its homepage advertises 12-minute deploys for pre-built servers. Database Mart advertises a 15-minute fastest deploy in general, wit
+- **Costs beyond the headline rate:** Database Mart\'s plan page lists a $39 one-time setup fee on add-ons; Hetzner, an alternative below, charges a setup fee on the GPU servers on its GPU price page. None of the Cherry Servers or Database Mart GPU pages states whether prices include VAT, so check the
+- Pricing: What Each Host Lists
+- **Every number below comes from the provider\'s own page, read on 23 December 2026, in USD.** Cherry Servers shows EUR by default and carries USD values behind its currency toggle; the table uses the USD values and the items give the EUR prices. Cherry rates are "from" prices. Database Mart\'s plan 
+- $2.160/hr, $1,516.00/mo, waiting list
+- $0.733/hr, $432.26/mo, waiting list
+- $0.474/hr, $277.13/mo, waiting list
+- $419/mo (24 mo), $539 (1 mo)
+- $649/mo (24 mo), $749 (3 mo)
+- $409/mo (24 mo), $549 (1 mo)
+- $1,559/mo (24 mo), $1,699 (1 mo)
+- $2,099/mo (24 mo), $2,599 (1 mo)
+- Cherry Servers on its default EUR view: A100 80GB from €2.019/hr or €1,416.82/mo, A40 €0.685/hr or €403.98/mo, A10 €0.443/hr or €259.00/mo, A2 €0.204/hr or €119.00/mo. Of these four, only the A2 shows "Configure Server"; the other three show "Join waiting list".
+- Cherry Servers also lists three base servers where a GPU is optional (AMD Ryzen 7700X, AMD EPYC 7402P and Intel Gold 6230R), each from €0.272/hr or €135.15/mo ($0.291/hr, $144.61/mo); the Ryzen takes up to 1 GPU and the EPYC up to 2.
+- Database Mart also lists multi-GPU plans, for example 2x RTX 4090 at $729/mo, 2x RTX 5090 at $859/mo and 4x A100 40GB at $1,899/mo on 24 months. Some other plans on the page show a sale price with the old price struck through, so confirm the term before comparing.
+- Hourly versus monthly on Cherry\'s listed rates (PromptQuorum arithmetic): the A100 at $2.160/hr for 730 hours would be $1,576.80, against $1,516.00 listed monthly, so a flat month saves about 4%. For the A2, A10 and A40, the monthly price is about 80% of 730 hourly hours. The monthly price therefor
+- GPU Mart is a brand of Database Mart LLC according to gpu-mart.com, so the plans on [databasemart.com](https://www.databasemart.com/gpu-server) and [gpu-mart.com](https://www.gpu-mart.com/) belong to the same company.
+- LumaDock: no price is given because the official pages returned HTTP 403 and could not be read; check [lumadock.com](https://lumadock.com/) directly.
+- Two 24 GB cards do not behave like one 48 GB card: the model must be split across GPUs, which adds setup work. A model larger than the VRAM can spill into system RAM in some runtimes, which slows generation; PromptQuorum did not measure by how much.
+- **Not a fit:** a few hours of GPU time, or a burst of parallel jobs; hourly providers suit those better. A stopped server that still bills is the usual surprise, so check what each plan charges while idle.
+- **Facts only, from the providers\' own pages read on 23 December 2026.** PromptQuorum did not test uptime or support, and did not read every page of each provider\'s site.
+- **Refunds, Cherry Servers:** its terms of service say a client who has not breached the terms can request a refund within 15 days of an order, and Cherry commits to pay it within 7 days, less set-up fees, non-standard components and third-party licences. They state no refund for the remaining prepai
+- **Billing, Cherry Servers:** hourly and fixed-term billing; 20+ payment methods including crypto; refunds go back in the currency paid. The terms say the lowest-priced servers for new crypto-paying clients need identity verification or a EUR 100 top-up.
+- **SLA and credits, Database Mart:** its SLA page states 99.9% network and platform uptime; the remedy is a service credit (three times the defined additional downtime, capped at the monthly charge of the affected service), applied to future invoices only and not paid in cash, and claims are due with
+- **Billing, CUDO Compute:** no prices are published; its terms of service state the laws of England and Wales govern unless agreed otherwise, with commitments set in the order form or SLA documents. The SLA page was not read.
+- **Where the hardware is:** Cherry Servers\' homepage lists Lithuania, Amsterdam, Chicago, Singapore, Stockholm, Frankfurt and Tokyo, while its GPU page shows only a Lithuania flag; Database Mart\'s data-center page lists Dallas, Texas and Kansas City, Missouri, with no tier rating or certification n
+- **Company and law, Cherry Servers:** its terms name UAB "Cherry servers", a Lithuanian company with its registered office in Šiauliai, under Lithuanian law with arbitration in Vilnius (unless the client is a consumer).
+- **Data handling, Cherry Servers:** states each server is a private machine, with DDoS protection by default and backup storage on its GPU page; its terms of service say Cherry Servers does not provide back-up services and that backups are the client\'s responsibility, so confirm which applies to you
+- **Data handling, Database Mart:** its privacy policy says Database Mart LLC is a US company operating under US law, that it does not represent compliance with non-US data protection frameworks such as GDPR, and that it offers no data processing addendums. It says it does not sell, rent or share cust
+- **Data handling, CUDO Compute:** states GDPR-aligned operations and sovereign data residency enforcement on its [cluster page](https://www.cudocompute.com/products/clusters) (vendor self-claims not verified by PromptQuorum; whether your use is GDPR-compliant depends on your own obligations as data c
+- **LumaDock:** its pages could not be read (HTTP 403), so nothing about its data handling, locations or refunds is covered here. Read its terms yourself before moving data to it.
+- Cherry Servers: hourly or fixed-term billing, EU sites listed (GPU location not stated), refund window of 15 days in its terms
+- Database Mart (GPU Mart): 37 published GPU plans from RTX 5060 to H100, with online ordering and a stated 99.9% SLA
+- Cherry Servers: most listed GPU models show a waiting list, and delivery is "up to 24 hours" to "24 to 72 hours" by region
+- Database Mart: US locations only, no GDPR representation in its privacy policy, and SLA remedies are credits, not cash
+- CUDO Compute: states its public on-demand platform closed on 31 March 2026; clusters start at 128 GPUs
+- LumaDock: pages could not be read
+- 4. Database Mart: pick a plan and billing term; the monthly price changes with the term.
+- 6. LumaDock: open the site and check the plan, price, location and refund terms yourself.
+- **Hetzner dedicated GPU servers:** according to [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), read on 23 December 2026, the GEX45 (RTX PRO 4000, 24 GB) costs €214.00/mo plus €209.00 setup and the GEX63 (RTX PRO 6000, 96 GB) €999.00/mo plus €999.00 setup, excluding VAT, in H
+- How PromptQuorum evaluates
+- **PromptQuorum did not rent, benchmark or hands-on test any server on this page.** Everything is read from the providers\' own official pages on 23 December 2026.
+- **Provider-stated:** GPU models, prices, billing terms, locations, refund and SLA terms and security statements, read from [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) and [CUDO Compute](https://docs.cudocompute.com/)
+- **Not read:** LumaDock, whose official pages returned HTTP 403, CUDO Compute\'s SLA page, and Database Mart\'s terms of service, which returned a 404.
+- **PromptQuorum assessment:** the scorecard, the hourly-versus-monthly arithmetic, the VRAM fit table (arithmetic from this site\'s own cheat sheet) and the buy or skip guidance.
+- CUDO Compute\'s documentation states that its public on-demand platform closed on 31 March 2026, and its cluster page says deployments begin at 128 GPUs through a request form (read on 23 December 2026).
+- According to its page, read on 23 December 2026, Cherry Servers lists "from" rates of $2.160/hr ($1,516.00/mo) for an A100 80GB, $0.733/hr for an A40 48GB, $0.474/hr for an A10 24GB and $0.218/hr for an A2 16GB on its USD toggle; the default view is in EUR. Several models show a waiting list.
+- Where are Cherry Servers data centers and how fast is delivery?
+- Cherry Servers\' homepage lists Lithuania, Amsterdam, Chicago, Singapore, Stockholm, Frankfurt and Tokyo; the GPU page shows only Lithuania and does not say which GPU is where. Its GPU page gives both "up to 24 hours" and "24 to 72 hours depending on your preferred region" for delivery.
+- Its terms of service say a client who has not breached the terms can request a refund within 15 days of an order, less set-up fees, non-standard components and third-party licences, and no refund for a remaining prepaid fixed term unless agreed in writing. Its homepage advertises a 15-day money-back
+- Is GPU Mart the same as Database Mart?
+- According to gpu-mart.com, GPU Mart is a brand of Database Mart LLC, a company founded in 2005 with its address in League City, Texas, and databasemart.com lists it among its brands (read on 23 December 2026). Both sites sell GPU servers under that one company.
+- Database Mart\'s plan data lists the Enterprise Dedicated H100 80GB at $2,599 per month on a 1-month term, $2,399 on 3 months, $2,199 on 12 months and $2,099 on 24 months (read on 23 December 2026). The plan card shows the 24-month figure.
+- Where are Database Mart GPU servers located, and what does it promise?
+- All 37 listed plans are in the USA; its data-center page names Dallas, Texas and Kansas City, Missouri. Its SLA page states 99.9% uptime with credits only, and its privacy policy says it does not represent compliance with non-US data protection frameworks such as GDPR (read on 23 December 2026).
+- What could be read about LumaDock\'s GPU VPS plans?
+- Nothing. Its official pages returned HTTP 403 and could not be read, so PromptQuorum makes no claim about its plans, prices, locations or terms. Read its terms and refund policy yourself.
+- Only if the GPU is busy most of the month. On Cherry Servers\' listed rates, PromptQuorum arithmetic puts the break-even at roughly 584 to 590 hours a month for the A2, A10 and A40 and about 702 hours for the A100; below that, hourly billing costs less. Database Mart lists monthly terms and no hourl
+- Dedicated GPU Server Hosting 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) and LumaDock
+- A comparison of four GPU server hosts from their official pages, read on 23 December 2026. CUDO Compute states its public on-demand platform closed on 31 March 2026; Cherry Servers lists an A100 80GB from $2.160 per hour; Database Mart (also sold as GPU Mart) lists an H100 80GB at $2,599 per month o
+- Dedizierter GPU-Server mieten 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) und LumaDock
+- GPU-Server mieten 2026: Cherry, Database Mart, CUDO
+- GPU-Server-Hosting bedeutet, eine ganze GPU-Maschine (dediziert, Bare Metal oder als GPU VPS) für eine feste Laufzeit zu mieten, statt stundenweise bei einem der [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) zu zahlen. Diese Seite vergleicht vier Hoster anhand ihrer eigen
+- GPU-Server mieten im Vergleich: Cherry Servers A100 ab 2,160 $/Std., Database Mart (GPU Mart) H100 ab 2.099 $/Monat, CUDO nur noch Cluster ab 128 GPUs.
+- Dedizierte GPU-Server 2026: CUDO Compute gibt die Schließung der öffentlichen On-Demand-Plattform an, Cherry Servers und Database Mart (GPU Mart) veröffentlichen Preise, LumaDock war nicht lesbar.
+- **Laut den eigenen Seiten der Anbieter (gelesen am 23. Dezember 2026) listet Cherry Servers eine A100 80GB ab 2,160 $/Std. (Warteliste), Database Mart (auch als GPU Mart verkauft) eine H100 80GB ab 2.099 $/Monat bei 24 Monaten.** CUDO Compute gibt an, die On-Demand-Plattform geschlossen zu haben.
+- Welchen GPU-Server-Hoster sollten Sie nutzen: CUDO, Cherry Servers, Database Mart (GPU Mart) oder LumaDock?
+- Laut den eigenen Seiten, gelesen am 23. Dezember 2026: Cherry Servers passt für dedizierte Server stündlich oder mit fester Laufzeit, mit einer in den AGB genannten Erstattungsfrist von 15 Tagen, aber die meisten GPU-Modelle stehen auf einer Warteliste. Database Mart, das auch als GPU Mart verkauft,
+- CUDO Compute: laut Doku ist die öffentliche On-Demand-Plattform seit 31. März 2026 geschlossen; Cluster ab 128 GPUs über ein Vertriebsformular, keine veröffentlichten Preise
+- Cherry Servers: A100 80GB ab 2,160 $/Std. (1.516,00 $/Monat, Warteliste), A2 16GB ab 0,218 $/Std.; die Seite zeigt standardmäßig EUR, die USD-Werte stammen aus dem Währungsumschalter
+- Database Mart (GPU Mart): 37 GPU-Tarife in den USA; H100 80GB 2.599 $/Monat bei 1 Monat, 2.099 $/Monat bei 24 Monaten; RTX 5090 32GB VPS 419 $/Monat bei 24 Monaten
+- LumaDock: die offiziellen Seiten lieferten HTTP 403 und konnten nicht gelesen werden, daher keine Aussage zu den Tarifen
+- Alle Bewertungen sind PromptQuorum-Einschätzungen aus den eigenen Seiten der Anbieter, kein praktischer Labortest
+- Wie PromptQuorum bewertet
+- Die Dokumentation von CUDO Compute gibt an, dass die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen wurde, während Cherry Servers und Database Mart (auch als GPU Mart verkauft) dedizierte GPU-Server zu veröffentlichten Preisen vermieten und die Seiten von LumaDock nicht gelesen werden 
+- Ein GPU-Server-Hoster vermietet Ihnen eine ganze Maschine mit Grafikkarte für einen festen Zeitraum, meist einen Monat oder länger, statt stundenweise abzurechnen. Das passt zu einem Modell, das den ganzen Tag läuft. Für ein kurzes Experiment passt es schlecht, weil Sie die Zeit bezahlen, ob die GPU
+- Schnelle Entscheidungshilfe. Einschätzung von PromptQuorum aus den eigenen Seiten der Anbieter, gelesen am 23. Dezember 2026: Cherry Servers und Database Mart sind hier die beiden Optionen mit lesbaren, veröffentlichten Preisen; CUDO Compute ist nur für große Cluster gedacht.
+- **GPU-Server mieten, wenn:**
+- Ihr Modell oder Ihre API den größten Teil des Tages läuft und ein fester Monatspreis die stündliche Abrechnung schlägt
+- Sie einen Anbieter mit EU-Standorten wollen (Cherry Servers nennt Litauen, Stockholm, Amsterdam und Frankfurt; die GPU-Seite sagt nicht, welche GPU wo steht)
+- Sie eine große veröffentlichte GPU-Auswahl mit Monatslaufzeiten wollen (Database Mart listet 37 Tarife)
+- Sie eine GPU nur für wenige Stunden brauchen; mieten Sie dann stündlich, siehe die [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers)
+- Sie erwartet haben, bei CUDO Compute einzelne GPUs auf Abruf zu mieten: laut Doku wurde die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen
+- Sie sofortige Bereitstellung brauchen: Die GPU-Seite von Cherry Servers nennt je nach Region sowohl „bis zu 24 Stunden“ als auch „24 bis 72 Stunden“
+- Sie Ihre Daten unter EU-Datenschutzbedingungen verarbeiten lassen müssen: Die Datenschutzerklärung von Database Mart sagt, dass keine Konformität mit außerhalb der USA geltenden Rahmen wie der DSGVO zugesichert wird
+- Sie Tarife und Preise von LumaDock brauchen: dessen offizielle Seiten konnten nicht gelesen werden
+- **Einschätzung von PromptQuorum aus den offiziellen Seiten jedes Anbieters, gelesen am 23. Dezember 2026. Das ist kein praktischer Labortest; PromptQuorum hat diese Server weder gemietet noch gemessen.** Die Noten gewichten die Eignung für alle, die ein LLM auf einem gemieteten GPU-Server betreiben 
+- 2/10, keine veröffentlicht
+- Belege zur Zuverlässigkeit
+- Einfachheit der Einrichtung
+- 9/10, Blackwell und neuer
+- 6/10, FAQ und AGB gelesen
+- Einschätzung von PromptQuorum, kein praktischer Labortest. Zuverlässigkeit (Verfügbarkeit, Netzwerkgeschwindigkeit, reale Durchsatzwerte) wurde nicht gemessen und erhält daher keine Note; die SLA-Seite von Database Mart wurde gelesen, ein SLA-Text ist aber ein Versprechen, kein Beleg. Gesamt (nur be
+- CUDO Compute: Die [Doku](https://docs.cudocompute.com/) gibt an, dass die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen wurde; Cluster beginnen bei 128 GPUs über ein Anfrageformular, keine veröffentlichten Preise
+- Cherry Servers: GPU-Preise „ab“ reichen im USD-Umschalter von 0,218 $/Std. (A2) bis 2,160 $/Std. (A100); die meisten Modelle stehen auf einer Warteliste; die AGB nennen eine Erstattungsfrist von 15 Tagen mit Bedingungen
+- Database Mart (GPU Mart): 37 GPU-Tarife, nur USA, Monatspreise bei Laufzeiten von 1, 3, 12 und 24 Monaten; die H100 kostet 2.599 $/Monat bei 1 Monat und 2.099 $/Monat bei 24 Monaten
+- Bei den gelisteten Cherry-Preisen schlägt der Monatspreis die Stundenabrechnung erst ab etwa 584 bis 590 Stunden im Monat (bei der A100 ab 702), Rechnung von PromptQuorum
+- LumaDock: Tarife und Preise nicht behandelt, weil die offiziellen Seiten HTTP 403 lieferten und nicht gelesen werden konnten
+- Ein 70B-Modell in Q4 braucht laut dem [VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) dieser Website rund 44 GB VRAM, passt also auf eine 48-GB- oder 80-GB-Karte
+- Preise stammen von der jeweiligen offiziellen Seite, gelesen am 23. Dezember 2026, und ändern sich oft
+- **Wählen Sie Cherry Servers für dedizierte Server mit optionalen GPUs, stündlich oder mit fester Laufzeit, bei einem Anbieter mit EU-Standorten (welcher Standort welche GPU hostet, ist nicht angegeben), und Database Mart (auch als GPU Mart verkauft) für eine große veröffentlichte GPU-Auswahl (37 Tar
+- **Ein GPU-Server-Hoster gibt Ihnen eine Maschine für einen festen Zeitraum statt eines stündlichen Anteils an einem gemeinsamen Pool.** Der Tausch: weniger Flexibilität gegen einen niedrigeren Pauschalpreis. Für die Stundenseite des Vergleichs siehe die Tabelle [Cloud-GPU-Kosten pro Stunde](/de/prom
+- **GPU VPS:** eine virtuelle Maschine mit angehängter GPU. Database Mart listet acht GPU-VPS-Tarife, von einer RTX 5060 8 GB bis zu einer RTX Pro 6000 96 GB.
+- **Cluster:** viele GPUs, die vom Anbieter verbunden und betrieben werden. CUDO Compute verkauft das, ab 128 GPUs.
+- **Abrechnungsmodell:** Cherry Servers listet stündliche und feste Laufzeiten. Database Mart listet Laufzeiten von 1, 3, 12 und 24 Monaten, und der Monatspreis sinkt mit längerer Laufzeit. Prüfen Sie die Mindestlaufzeit je Tarif: Die VPS-Tarife RTX Pro 4000, 5000 und 6000 gibt es nur mit 3, 12 und 24
+- **Bereitstellung:** Die GPU-Seite von Cherry Servers nennt an einer Stelle „bis zu 24 Stunden“ und an anderer „24 bis 72 Stunden je nach gewünschter Region“; die Startseite bewirbt 12-Minuten-Deployments für vorkonfigurierte Server. Database Mart bewirbt allgemein ein 15-Minuten-Deployment, ohne Zei
+- **Kosten jenseits des Grundpreises:** Auf der Tarifseite von Database Mart steht für Add-ons eine einmalige Einrichtungsgebühr von 39 $; Hetzner, eine Alternative weiter unten, berechnet auf den GPU-Servern seiner GPU-Preisseite eine Einrichtungsgebühr. Weder die GPU-Seiten von Cherry Servers noch d
+- Preise: Was jeder Hoster listet
+- **Jede Zahl unten stammt von der eigenen Seite des Anbieters, gelesen am 23. Dezember 2026, in USD.** Cherry Servers zeigt standardmäßig EUR und führt USD-Werte hinter seinem Währungsumschalter; die Tabelle nutzt die USD-Werte, die Punkte darunter nennen die EUR-Preise. Cherry-Preise sind „ab“-Preis
+- Nicht veröffentlicht, Formular
+- 2,160 $/Std., 1.516,00 $/Mon., Warteliste
+- 0,733 $/Std., 432,26 $/Mon., Warteliste
+- 0,474 $/Std., 277,13 $/Mon., Warteliste
+- 0,218 $/Std., 127,33 $/Mon.
+- 419 $/Mon. (24 Mon.), 539 $ (1 Mon.)
+- 649 $/Mon. (24 Mon.), 749 $ (3 Mon.)
+- 409 $/Mon. (24 Mon.), 549 $ (1 Mon.)
+- 1.559 $/Mon. (24 Mon.), 1.699 $ (1 Mon.)
+- 2.099 $/Mon. (24 Mon.), 2.599 $ (1 Mon.)
+- Cherry Servers in der EUR-Standardansicht: A100 80GB ab 2,019 €/Std. oder 1.416,82 €/Monat, A40 0,685 €/Std. oder 403,98 €/Monat, A10 0,443 €/Std. oder 259,00 €/Monat, A2 0,204 €/Std. oder 119,00 €/Monat. Von diesen vier zeigt nur die A2 „Configure Server“; die anderen drei zeigen „Join waiting list
+- Cherry Servers listet außerdem drei Basisserver mit optionaler GPU (AMD Ryzen 7700X, AMD EPYC 7402P und Intel Gold 6230R), je ab 0,272 €/Std. oder 135,15 €/Monat (0,291 $/Std., 144,61 $/Monat); der Ryzen nimmt bis zu 1 GPU auf, der EPYC bis zu 2.
+- Database Mart listet auch Multi-GPU-Tarife, zum Beispiel 2x RTX 4090 für 729 $/Monat, 2x RTX 5090 für 859 $/Monat und 4x A100 40GB für 1.899 $/Monat bei 24 Monaten. Einige andere Tarife zeigen einen Aktionspreis mit durchgestrichenem Altpreis; bestätigen Sie die Laufzeit, bevor Sie vergleichen.
+- Stunde gegen Monat bei den gelisteten Cherry-Preisen (Rechnung von PromptQuorum): Die A100 zu 2,160 $/Std. über 730 Stunden ergäbe 1.576,80 $, gegenüber 1.516,00 $ Monatspreis; ein fester Monat spart also etwa 4 %. Bei A2, A10 und A40 liegt der Monatspreis bei rund 80 % von 730 Stundenpreisen. Der M
+- GPU Mart ist laut gpu-mart.com eine Marke der Database Mart LLC; die Tarife auf [databasemart.com](https://www.databasemart.com/gpu-server) und [gpu-mart.com](https://www.gpu-mart.com/) gehören also zum selben Unternehmen.
+- LumaDock: Es wird kein Preis genannt, weil die offiziellen Seiten HTTP 403 lieferten und nicht gelesen werden konnten; prüfen Sie [lumadock.com](https://lumadock.com/) direkt.
+- **Der VRAM bestimmt die Modellgröße, und der [VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) dieser Website nennt für DeepSeek-R1-Distills etwa 9,5 GB (14B), 20,5 GB (32B) und 44 GB (70B) bei der Quantisierung Q4_K_M.** Diese Werte sind Gewichte plus ein kleiner Zuschlag; ei
+- Einschätzung von PromptQuorum aus VRAM-Rechnung, kein gemessener Benchmark: Es wird keine Tokens-pro-Sekunde-Zahl genannt, weil PromptQuorum diese Server nicht getestet hat.
+- Ein gemieteter Server nutzt dieselbe Software wie ein lokaler Rechner. Um ein Modell zuerst auszuprobieren, folgen Sie der Anleitung [Ollama installieren](/de/local-llms/how-to-install-ollama); für einen gemeinsamen API-Server siehe [vLLM erklärt](/de/power-local-llm/vllm-explained).
+- Zwei 24-GB-Karten verhalten sich nicht wie eine 48-GB-Karte: Das Modell muss auf die GPUs aufgeteilt werden, was Einrichtungsaufwand bedeutet. Ein Modell, das größer als der VRAM ist, kann in manchen Laufzeiten in den Arbeitsspeicher auslagern, was die Erzeugung verlangsamt; PromptQuorum hat nicht g
+- **Dauerhaft laufende Inferenz-API:** ein Modell von 14B bis 70B, das ganztägig ein internes Tool bedient, wo ein fester Monatspreis planbar ist.
+- **Lange Fine-Tuning-Läufe:** mehrtägige Jobs auf einer einzelnen Karte mit 48 GB bis 96 GB, bei denen auch die Stundenabrechnung ins Gewicht fiele.
+- **Training auf großen Clustern:** der Hauptfall für CUDO Compute, ab 128 GPUs über seinen Vertriebsprozess.
+- **Nicht geeignet:** wenige Stunden GPU-Zeit oder eine Welle paralleler Jobs; stündliche Anbieter passen dafür besser. Ein gestoppter Server, der weiter abgerechnet wird, ist die übliche Überraschung; prüfen Sie daher, was jeder Tarif im Leerlauf berechnet.
+- **Nur Fakten, von den eigenen Seiten der Anbieter, gelesen am 23. Dezember 2026.** PromptQuorum hat weder Verfügbarkeit noch Support getestet und nicht jede Seite jedes Anbieters gelesen.
+- **Erstattung, Cherry Servers:** Laut seinen AGB kann ein Kunde, der nicht gegen die Bedingungen verstoßen hat, innerhalb von 15 Tagen nach der Bestellung eine Erstattung beantragen; Cherry sagt die Zahlung innerhalb von 7 Tagen zu, abzüglich Einrichtungsgebühren, Nicht-Standard-Komponenten und Dritt
+- **Abrechnung, Cherry Servers:** stündliche und feste Laufzeiten; über 20 Zahlungsarten inklusive Krypto; Erstattungen gehen in der gezahlten Währung zurück. Laut AGB brauchen die günstigsten Server für Neukunden mit Kryptozahlung eine Identitätsprüfung oder eine Aufladung von 100 EUR.
+- **SLA und Gutschriften, Database Mart:** Seine SLA-Seite nennt 99,9 % Netzwerk- und Plattformverfügbarkeit; die Abhilfe ist eine Servicegutschrift (das Dreifache der definierten zusätzlichen Ausfallzeit, begrenzt auf die Monatsgebühr des betroffenen Dienstes), nur auf künftige Rechnungen angerechnet
+- **Abrechnung, CUDO Compute:** Es werden keine Preise veröffentlicht; laut seinen Nutzungsbedingungen gilt das Recht von England und Wales, sofern nichts anderes vereinbart ist, mit Zusagen im Bestellformular oder in SLA-Dokumenten. Die SLA-Seite wurde nicht gelesen.
+- **Wo die Hardware steht:** Die Startseite von Cherry Servers nennt Litauen, Amsterdam, Chicago, Singapur, Stockholm, Frankfurt und Tokio, die GPU-Seite zeigt aber nur eine Litauen-Flagge; die Rechenzentrumsseite von Database Mart nennt Dallas, Texas und Kansas City, Missouri, ohne Tier-Einstufung od
+- **Unternehmen und Recht, Cherry Servers:** Seine AGB nennen UAB „Cherry servers“, ein litauisches Unternehmen mit Sitz in Šiauliai, nach litauischem Recht mit Schiedsverfahren in Vilnius (außer bei Verbrauchern).
+- **Datenhandhabung, Cherry Servers:** nennt jeden Server eine private Maschine, mit DDoS-Schutz standardmäßig und Backup-Speicher auf seiner GPU-Seite; seine AGB sagen aber, Cherry Servers biete keine Backup-Dienste an und Backups seien Sache des Kunden. Klären Sie also, was für Ihren Server gilt.
+- **Datenhandhabung, Database Mart:** Seine Datenschutzerklärung sagt, Database Mart LLC sei ein US-Unternehmen, das nach US-Recht arbeitet, sichere keine Konformität mit außerhalb der USA geltenden Datenschutzrahmen wie der DSGVO zu und biete keine Auftragsverarbeitungsverträge an. Es verkaufe, vermi
+- **Datenhandhabung, CUDO Compute:** nennt auf seiner [Cluster-Seite](https://www.cudocompute.com/products/clusters) DSGVO-konforme Abläufe („GDPR-aligned“) und erzwungene souveräne Datenresidenz (Eigenangaben des Anbieters, von PromptQuorum nicht geprüft; ob Ihre Nutzung DSGVO-konform ist, hängt von 
+- **LumaDock:** Die Seiten konnten nicht gelesen werden (HTTP 403), daher wird hier nichts zu Datenhandhabung, Standorten oder Erstattungen behandelt. Lesen Sie die Bedingungen selbst, bevor Sie Daten dorthin verlagern.
+- Legen Sie keine regulierten oder personenbezogenen Daten bei einem Hoster ab, bevor Sie dessen Datenschutzerklärung und Auftragsverarbeitungsbedingungen gelesen haben. Das ist keine Rechtsberatung.
+- **Feste Laufzeiten tauschen Flexibilität gegen einen Pauschalpreis.**
+- Cherry Servers: stündliche oder feste Abrechnung, EU-Standorte gelistet (GPU-Standort nicht angegeben), Erstattungsfrist von 15 Tagen in den AGB
+- Database Mart (GPU Mart): 37 veröffentlichte GPU-Tarife von RTX 5060 bis H100, mit Online-Bestellung und einem genannten SLA von 99,9 %
+- Ein fester Monatspreis passt zu einem Dauerbetrieb
+- Cherry Servers: die meisten gelisteten GPU-Modelle zeigen eine Warteliste, und die Bereitstellung dauert je nach Region „bis zu 24 Stunden“ bis „24 bis 72 Stunden“
+- Database Mart: nur Standorte in den USA, in der Datenschutzerklärung keine DSGVO-Zusicherung, und SLA-Abhilfe sind Gutschriften, kein Geld
+- LumaDock: Seiten konnten nicht gelesen werden
+- Bezahlte Leerlaufzeit, wenn die GPU nicht ausgelastet ist
+- **Prüfen Sie vor der Bestellung den aktuellen Preis und die Mindestlaufzeit auf der Seite des Anbieters.**
+- 1. Wählen Sie die benötigte Modellgröße und dann die VRAM-Klasse aus der Passungstabelle oben.
+- 2. Öffnen Sie die Anbieterseite und prüfen Sie GPU, Standort und Mindestlaufzeit genau.
+- 3. Cherry Servers: Bei GPUs mit Warteliste müssen Sie sich auf die Liste setzen; Modelle mit „Configure Server“ lassen sich bestellen.
+- 4. Database Mart: Wählen Sie Tarif und Laufzeit; der Monatspreis ändert sich mit der Laufzeit.
+- 5. CUDO Compute: Füllen Sie das Anfrageformular auf der Cluster-Seite aus; erwarten Sie ein Vertriebsgespräch.
+- 6. LumaDock: Öffnen Sie die Website und prüfen Sie Tarif, Preis, Standort und Erstattungsbedingungen selbst.
+- **Wenn eine feste Laufzeit nicht passt, gibt es stündliche Angebote, größere Clouds und den Hardware-Kauf.**
+- **Dedizierte GPU-Server von Hetzner:** Laut [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), gelesen am 23. Dezember 2026, kostet der GEX45 (RTX PRO 4000, 24 GB) 214,00 €/Monat plus 209,00 € Einrichtung und der GEX63 (RTX PRO 6000, 96 GB) 999,00 €/Monat plus 999,00 € Einrichtu
+- **Stündliche Marktplatzpreise:** [Vast.ai-Rezension](/de/power-local-llm/vast-ai-review).
+- **Mieten oder kaufen:** [GPU-Cloud mieten oder On-Prem kaufen](/de/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **Server kaufen:** [Kaufratgeber für Enterprise-GPU-Server](/de/local-llms/enterprise-gpu-server-buying-guide-2026).
+- **Mehr als eine Karte:** [Multi-GPU für lokale LLMs](/de/local-llms/multi-gpu-local-llms).
+- Wie PromptQuorum bewertet
+- **PromptQuorum hat keinen Server auf dieser Seite gemietet, gemessen oder praktisch getestet.** Alles wurde am 23. Dezember 2026 von den offiziellen Seiten der Anbieter gelesen.
+- **Vom Anbieter angegeben:** GPU-Modelle, Preise, Abrechnungsbedingungen, Standorte, Erstattungs- und SLA-Bedingungen sowie Sicherheitsangaben, gelesen bei [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) und [CUDO Compute
+- **Nicht gelesen:** LumaDock, dessen offizielle Seiten HTTP 403 lieferten, die SLA-Seite von CUDO Compute und die Nutzungsbedingungen von Database Mart, die einen 404 lieferten.
+- **Einschätzung von PromptQuorum:** die Scorecard, die Rechnung Stunde gegen Monat, die VRAM-Passungstabelle (Rechnung aus dem eigenen Spickzettel dieser Website) und die Kaufen-oder-Überspringen-Hinweise.
+- Vermietet CUDO Compute noch GPUs stundenweise?
+- Die Dokumentation von CUDO Compute gibt an, dass die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen wurde, und die Cluster-Seite nennt Bereitstellungen ab 128 GPUs über ein Anfrageformular (gelesen am 23. Dezember 2026).
+- Laut seiner Seite, gelesen am 23. Dezember 2026, listet Cherry Servers Preise „ab“ 2,160 $/Std. (1.516,00 $/Monat) für eine A100 80GB, 0,733 $/Std. für eine A40 48GB, 0,474 $/Std. für eine A10 24GB und 0,218 $/Std. für eine A2 16GB im USD-Umschalter; die Standardansicht ist in EUR. Mehrere Modelle z
+- Wo stehen die Rechenzentren von Cherry Servers, und wie schnell wird geliefert?
+- Die Startseite von Cherry Servers nennt Litauen, Amsterdam, Chicago, Singapur, Stockholm, Frankfurt und Tokio; die GPU-Seite zeigt nur Litauen und sagt nicht, welche GPU wo steht. Für die Lieferung nennt sie sowohl „bis zu 24 Stunden“ als auch „24 bis 72 Stunden je nach gewünschter Region“.
+- Gibt es bei Cherry Servers eine Geld-zurück-Garantie?
+- Laut AGB kann ein Kunde, der nicht gegen die Bedingungen verstoßen hat, innerhalb von 15 Tagen nach der Bestellung eine Erstattung beantragen, abzüglich Einrichtungsgebühren, Nicht-Standard-Komponenten und Drittlizenzen; für eine restliche vorausbezahlte feste Laufzeit gibt es keine Erstattung, sofe
+- Ist GPU Mart dasselbe wie Database Mart?
+- Laut gpu-mart.com ist GPU Mart eine Marke der Database Mart LLC, eines 2005 gegründeten Unternehmens mit Adresse in League City, Texas, und databasemart.com führt sie unter seinen Marken (gelesen am 23. Dezember 2026). Beide Seiten verkaufen GPU-Server unter diesem einen Unternehmen.
+- Die Tarifdaten von Database Mart nennen für die Enterprise Dedicated H100 80GB 2.599 $ pro Monat bei 1 Monat, 2.399 $ bei 3 Monaten, 2.199 $ bei 12 Monaten und 2.099 $ bei 24 Monaten (gelesen am 23. Dezember 2026). Die Tarifkarte zeigt den 24-Monats-Wert.
+- Wo stehen die GPU-Server von Database Mart, und was sagt der Anbieter zu?
+- Alle 37 gelisteten Tarife liegen in den USA; die Rechenzentrumsseite nennt Dallas, Texas und Kansas City, Missouri. Die SLA-Seite nennt 99,9 % Verfügbarkeit mit reinen Gutschriften, und die Datenschutzerklärung sagt, dass keine Konformität mit außerhalb der USA geltenden Datenschutzrahmen wie der DS
+- Ein 70B-Modell in Q4_K_M braucht laut dem VRAM-Spickzettel dieser Website rund 44 GB VRAM; eine 48-GB-Karte ist also knapp, und eine 80-GB-Karte (A100, H100) passt mit Reserve. Das ist VRAM-Rechnung, keine Geschwindigkeitsmessung.
+- Was konnte zu den GPU-VPS-Tarifen von LumaDock gelesen werden?
+- Nichts. Die offiziellen Seiten lieferten HTTP 403 und konnten nicht gelesen werden, daher macht PromptQuorum keine Aussage zu Tarifen, Preisen, Standorten oder Bedingungen. Lesen Sie die Bedingungen und die Erstattungsregel selbst.
+- Nur wenn die GPU den größten Teil des Monats ausgelastet ist. Bei den gelisteten Preisen von Cherry Servers liegt der Break-even laut Rechnung von PromptQuorum bei etwa 584 bis 590 Stunden im Monat für A2, A10 und A40 und bei rund 702 Stunden für die A100; darunter ist die Stundenabrechnung günstige
+- [Beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — der Hub, zu dem diese Seite gehört
+- [Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour) — Preisvergleich pro Stunde
+- [Runpod vs. Vast.ai Preise](/de/prompt-bites/runpod-vs-vastai-pricing) — zwei Stunden-Marktplätze
+- [Kaufen-oder-Mieten-Rechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — ab wann sich Mieten nicht mehr lohnt
+- [Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm) — Modellgröße zur Karte passend wählen
+- Dedizierter GPU-Server mieten 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) und LumaDock
+- Ein Vergleich von vier GPU-Server-Hostern anhand ihrer offiziellen Seiten, gelesen am 23. Dezember 2026. CUDO Compute gibt an, die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen zu haben; Cherry Servers listet eine A100 80GB ab 2,160 $ pro Stunde; Database Mart (auch als GPU Mart verka
+- Hébergement de serveurs GPU dédiés en 2026 : CUDO Compute, Cherry Servers, Database Mart (GPU Mart) et LumaDock
+- Serveur GPU dédié 2026 : Cherry, Database Mart, CUDO
+- L\'hébergement de serveurs GPU consiste à louer une machine GPU entière (dédiée, bare metal ou GPU VPS) pour une durée fixe, au lieu de payer à l\'heure chez l\'un des [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers). Cette page compare quatre hébergeurs d\'après l
+- Serveur GPU dédié comparé : Cherry Servers A100 dès 2,160 $/h, Database Mart (GPU Mart) H100 dès 2 099 $/mois, CUDO réservé aux clusters de 128 GPU.
+- Serveurs GPU dédiés en 2026 : CUDO Compute indique avoir fermé sa plateforme à la demande, Cherry Servers et Database Mart (GPU Mart) publient leurs prix, LumaDock n\'était pas lisible.
+- **D\'après leurs pages officielles (lues le 23 décembre 2026), Cherry Servers liste une A100 80GB dès 2,160 $/h (liste d\'attente), Database Mart (alias GPU Mart) une H100 80GB dès 2 099 $/mois sur 24 mois.** CUDO Compute indique avoir fermé son offre à la demande.
+- Quel hébergeur de serveurs GPU choisir : CUDO, Cherry Servers, Database Mart (GPU Mart) ou LumaDock ?
+- D\'après leurs propres pages, lues le 23 décembre 2026 : Cherry Servers convient aux serveurs dédiés à l\'heure ou à durée fixe, avec un délai de remboursement de 15 jours indiqué dans ses conditions, mais la plupart des modèles GPU sont sur liste d\'attente. Database Mart, qui vend aussi sous le no
+- CUDO Compute : sa documentation indique que la plateforme publique à la demande est fermée depuis le 31 mars 2026 ; clusters dès 128 GPU via un formulaire commercial, aucun prix publié
+- Cherry Servers : A100 80GB dès 2,160 $/h (1 516,00 $/mois, liste d\'attente), A2 16GB dès 0,218 $/h ; la page affiche l\'euro par défaut, les valeurs en dollars viennent de son sélecteur de devise
+- Database Mart (GPU Mart) : 37 offres GPU aux États-Unis ; H100 80GB à 2 599 $/mois sur 1 mois, 2 099 $/mois sur 24 mois ; RTX 5090 32GB VPS à 419 $/mois sur 24 mois
+- LumaDock : les pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues ; aucune affirmation sur ses offres
+- Toutes les notes sont des évaluations de PromptQuorum d\'après les pages des fournisseurs, pas un test pratique en laboratoire
+- Comment PromptQuorum évalue
+- La documentation de CUDO Compute indique que sa plateforme publique à la demande a fermé le 31 mars 2026, tandis que Cherry Servers et Database Mart (aussi vendu sous le nom GPU Mart) louent des serveurs GPU dédiés à des prix publiés et que les pages de LumaDock n\'ont pas pu être lues.
+- Un hébergeur de serveurs GPU vous loue une machine entière avec une carte graphique pour une durée fixe, en général un mois ou plus, au lieu de facturer à l\'heure. Cela convient à un modèle qui tourne toute la journée. Cela convient mal à une expérience courte, car vous payez le temps que le GPU so
+- Guide de décision rapide. Évaluation de PromptQuorum d\'après les pages des fournisseurs, lues le 23 décembre 2026 : Cherry Servers et Database Mart sont les deux options ici dont les prix publiés sont lisibles ; CUDO Compute vise uniquement les grands clusters.
+- **Louer un serveur GPU si :**
+- Votre modèle ou votre API tourne la plus grande partie de la journée, de sorte qu\'un prix mensuel fixe bat la facturation à l\'heure
+- Vous voulez un fournisseur avec des sites dans l\'UE (Cherry Servers cite la Lituanie, Stockholm, Amsterdam et Francfort ; la page GPU n\'indique pas quel GPU se trouve où)
+- Vous voulez un large choix de GPU publié sur des durées mensuelles (Database Mart liste 37 offres)
+- Vous avez besoin d\'un GPU pour quelques heures ; louez plutôt à l\'heure, voir les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers)
+- Vous pensiez que CUDO Compute loue des GPU à l\'unité à la demande : sa documentation indique que la plateforme publique à la demande a fermé le 31 mars 2026
+- Vous avez besoin d\'une livraison immédiate : la page GPU de Cherry Servers indique à la fois « jusqu\'à 24 heures » et « 24 à 72 heures » selon la région
+- Vous devez traiter vos données selon les règles européennes de protection des données : la politique de confidentialité de Database Mart indique qu\'elle ne garantit pas la conformité à des cadres hors États-Unis comme le RGPD
+- Vous avez besoin des offres et des prix de LumaDock : ses pages officielles n\'ont pas pu être lues
+- **Évaluation de PromptQuorum d\'après les pages officielles de chaque fournisseur, lues le 23 décembre 2026. Ce n\'est pas un test pratique en laboratoire ; PromptQuorum n\'a ni loué ni mesuré ces serveurs.** Les notes pèsent l\'adéquation pour quelqu\'un qui veut faire tourner un LLM sur un serveur
+- Facilité de mise en route
+- Évaluation de PromptQuorum, pas un test pratique en laboratoire. La fiabilité (disponibilité, débit réseau, performances réelles) n\'a pas été mesurée et n\'a donc aucune note ; la page SLA de Database Mart a été lue, mais un texte de SLA est une promesse, pas une preuve. Le global (critères notés u
+- CUDO Compute : sa [documentation](https://docs.cudocompute.com/) indique que la plateforme publique à la demande a fermé le 31 mars 2026 ; les clusters commencent à 128 GPU via un formulaire de demande, aucun prix publié
+- Cherry Servers : les tarifs GPU « à partir de » vont de 0,218 $/h (A2) à 2,160 $/h (A100) dans son sélecteur en dollars ; la plupart des modèles sont sur liste d\'attente ; ses conditions prévoient un délai de remboursement de 15 jours, sous conditions
+- Database Mart (GPU Mart) : 37 offres GPU, États-Unis uniquement, prix mensuels sur des durées de 1, 3, 12 et 24 mois ; la H100 coûte 2 599 $/mois sur 1 mois et 2 099 $/mois sur 24 mois
+- Aux tarifs listés par Cherry, un prix mensuel ne bat la facturation à l\'heure qu\'au-delà d\'environ 584 à 590 heures par mois pour la plupart des cartes (702 pour l\'A100), calcul de PromptQuorum
+- LumaDock : offres et prix non couverts, car ses pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues
+- Un modèle 70B en Q4 demande environ 44 Go de VRAM selon l\'[aide-mémoire VRAM](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de ce site ; une carte de 48 Go ou 80 Go convient donc
+- Les prix viennent de chaque page officielle, lue le 23 décembre 2026, et changent souvent
+- **Choisissez Cherry Servers pour des serveurs dédiés à l\'heure ou à durée fixe avec GPU en option, chez un fournisseur avec des sites dans l\'UE (le site hébergeant tel GPU n\'est pas indiqué), et Database Mart (aussi vendu sous le nom GPU Mart) pour un large choix de GPU publié (37 offres) sur des
+- **Un hébergeur de serveurs GPU vous donne une machine pour une durée fixe, au lieu d\'une tranche horaire d\'un pool partagé.** Le compromis : moins de flexibilité contre un tarif forfaitaire plus bas. Pour le côté horaire de la comparaison, voir le tableau du [coût du GPU cloud par heure](/fr/promp
+- **GPU VPS :** une machine virtuelle avec un GPU attaché. Database Mart liste huit offres GPU VPS, de la RTX 5060 8 GB à la RTX Pro 6000 96 GB.
+- **Cluster :** de nombreux GPU reliés et exploités par le fournisseur. CUDO Compute vend cela, à partir de 128 GPU.
+- **Modèle de facturation :** Cherry Servers liste la facturation à l\'heure et à durée fixe. Database Mart liste des durées de 1, 3, 12 et 24 mois, et le prix mensuel baisse quand la durée s\'allonge. Vérifiez la durée minimale de chaque offre : ses offres VPS RTX Pro 4000, 5000 et 6000 n\'existent q
+- **Livraison :** la page GPU de Cherry Servers indique « jusqu\'à 24 heures » à un endroit et « 24 à 72 heures selon la région souhaitée » à un autre, tandis que sa page d\'accueil annonce des déploiements en 12 minutes pour des serveurs préconfigurés. Database Mart annonce en général un déploiement 
+- **Coûts au-delà du tarif affiché :** la page d\'offres de Database Mart mentionne des frais d\'installation uniques de 39 $ pour les options ; Hetzner, une alternative plus bas, facture des frais d\'installation sur les serveurs GPU de sa page de prix GPU. Les pages GPU de Cherry Servers et de Datab
+- Tarifs : ce que chaque hébergeur liste
+- **Chaque chiffre ci-dessous vient de la page du fournisseur lui-même, lue le 23 décembre 2026, en USD.** Cherry Servers affiche l\'euro par défaut et garde des valeurs en dollars derrière son sélecteur de devise ; le tableau utilise les valeurs en dollars, et les points ci-dessous donnent les prix e
+- 2,160 $/h, 1 516,00 $/mois, liste d\'attente
+- 0,733 $/h, 432,26 $/mois, liste d\'attente
+- 0,474 $/h, 277,13 $/mois, liste d\'attente
+- 419 $/mois (24 mois), 539 $ (1 mois)
+- 649 $/mois (24 mois), 749 $ (3 mois)
+- 409 $/mois (24 mois), 549 $ (1 mois)
+- 1 559 $/mois (24 mois), 1 699 $ (1 mois)
+- 2 099 $/mois (24 mois), 2 599 $ (1 mois)
+- Cherry Servers dans sa vue par défaut en euros : A100 80GB dès 2,019 €/h ou 1 416,82 €/mois, A40 0,685 €/h ou 403,98 €/mois, A10 0,443 €/h ou 259,00 €/mois, A2 0,204 €/h ou 119,00 €/mois. Parmi ces quatre, seule l\'A2 affiche « Configure Server » ; les trois autres affichent « Join waiting list ».
+- Cherry Servers liste aussi trois serveurs de base avec GPU en option (AMD Ryzen 7700X, AMD EPYC 7402P et Intel Gold 6230R), chacun dès 0,272 €/h ou 135,15 €/mois (0,291 $/h, 144,61 $/mois) ; le Ryzen accepte jusqu\'à 1 GPU et l\'EPYC jusqu\'à 2.
+- Database Mart liste aussi des offres multi-GPU, par exemple 2x RTX 4090 à 729 $/mois, 2x RTX 5090 à 859 $/mois et 4x A100 40GB à 1 899 $/mois sur 24 mois. Quelques autres offres de la page affichent un prix promotionnel avec l\'ancien prix barré ; confirmez la durée avant de comparer.
+- Heure contre mois aux tarifs listés par Cherry (calcul de PromptQuorum) : l\'A100 à 2,160 $/h sur 730 heures ferait 1 576,80 $, contre 1 516,00 $ listés au mois ; un mois fixe fait donc gagner environ 4 %. Pour l\'A2, l\'A10 et l\'A40, le prix mensuel représente environ 80 % de 730 heures facturées.
+- GPU Mart est une marque de Database Mart LLC selon gpu-mart.com ; les offres de [databasemart.com](https://www.databasemart.com/gpu-server) et de [gpu-mart.com](https://www.gpu-mart.com/) appartiennent donc à la même société.
+- LumaDock : aucun prix n\'est donné, car les pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues ; consultez directement [lumadock.com](https://lumadock.com/).
+- CUDO Compute ne liste aucun prix ; un ancien article de blog de CUDO datant d\'avant la fermeture de la plateforme n\'est pas utilisé comme prix actuel.
+- **La VRAM décide de la taille du modèle, et l\'[aide-mémoire VRAM](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de ce site situe les distillations DeepSeek-R1 à environ 9,5 Go (14B), 20,5 Go (32B) et 44 Go (70B) en quantification Q4_K_M.** Ces chiffres correspondent aux poids plus une petit
+- Évaluation de PromptQuorum fondée sur un calcul de VRAM, pas sur un benchmark mesuré : aucun chiffre de tokens par seconde n\'est donné, car PromptQuorum n\'a pas testé ces serveurs.
+- Un serveur loué exécute les mêmes logiciels qu\'une machine locale. Pour essayer d\'abord un modèle, suivez [comment installer Ollama](/fr/local-llms/how-to-install-ollama) ; pour un serveur d\'API partagé, voir [vLLM expliqué](/fr/power-local-llm/vllm-explained).
+- Deux cartes de 24 Go ne se comportent pas comme une carte de 48 Go : le modèle doit être réparti entre les GPU, ce qui demande un travail de configuration. Un modèle plus grand que la VRAM peut déborder dans la mémoire vive avec certains moteurs, ce qui ralentit la génération ; PromptQuorum n\'a pas
+- **Un serveur GPU à durée fixe convient aux charges qui tournent longtemps ; une expérience courte coûte moins cher à l\'heure ailleurs.**
+- **API d\'inférence toujours active :** un modèle de 14B à 70B qui sert un outil interne toute la journée, où un tarif mensuel fixe est prévisible.
+- **Longs entraînements de fine-tuning :** des jobs de plusieurs jours sur une seule carte de 48 Go à 96 Go, où la facturation à l\'heure s\'additionnerait aussi.
+- **GPU privé pour des tests sensibles :** une machine entière pour un seul client, comme Cherry Servers décrit ses serveurs dédiés (ce n\'est pas une garantie de protection des données, voir Risques et confiance).
+- **Entraînement sur grand cluster :** le cas principal où CUDO Compute s\'applique, à partir de 128 GPU via son processus commercial.
+- **Mal adapté :** quelques heures de GPU, ou une rafale de jobs parallèles ; les fournisseurs à l\'heure conviennent mieux. Un serveur arrêté mais encore facturé est la surprise habituelle ; vérifiez donc ce que chaque offre facture à l\'arrêt.
+- **Des faits uniquement, tirés des pages des fournisseurs lues le 23 décembre 2026.** PromptQuorum n\'a pas testé la disponibilité ni le support, et n\'a pas lu toutes les pages du site de chaque fournisseur.
+- **Remboursements, Cherry Servers :** d\'après ses conditions générales, un client qui a respecté les conditions peut demander un remboursement dans les 15 jours suivant une commande, et Cherry s\'engage à le verser sous 7 jours, déduction faite des frais d\'installation, des composants hors standard
+- **Facturation, Cherry Servers :** facturation à l\'heure et à durée fixe ; plus de 20 moyens de paiement, dont la crypto ; les remboursements reviennent dans la devise payée. Ses conditions précisent que les serveurs les moins chers pour les nouveaux clients payant en crypto demandent une vérificati
+- **SLA et crédits, Database Mart :** sa page SLA indique 99,9 % de disponibilité réseau et plateforme ; le recours est un crédit de service (trois fois l\'indisponibilité supplémentaire définie, plafonné à la charge mensuelle du service concerné), appliqué uniquement aux factures futures et jamais ve
+- **Facturation, CUDO Compute :** aucun prix n\'est publié ; ses conditions d\'utilisation indiquent que le droit d\'Angleterre et du pays de Galles s\'applique sauf accord contraire, avec des engagements fixés dans le bon de commande ou les documents SLA. La page SLA n\'a pas été lue.
+- **Où se trouve le matériel :** la page d\'accueil de Cherry Servers cite la Lituanie, Amsterdam, Chicago, Singapour, Stockholm, Francfort et Tokyo, alors que sa page GPU n\'affiche qu\'un drapeau lituanien ; la page des centres de données de Database Mart cite Dallas (Texas) et Kansas City (Missouri
+- **Société et droit, Cherry Servers :** ses conditions désignent UAB « Cherry servers », société lituanienne dont le siège est à Šiauliai, soumise au droit lituanien avec arbitrage à Vilnius (sauf pour un consommateur).
+- **Traitement des données, Cherry Servers :** indique que chaque serveur est une machine privée, avec protection DDoS par défaut et stockage de sauvegarde sur sa page GPU ; ses conditions générales précisent toutefois que Cherry Servers ne fournit aucun service de sauvegarde et que les sauvegardes in
+- **Traitement des données, Database Mart :** sa politique de confidentialité indique que Database Mart LLC est une société américaine soumise au droit américain, qu\'elle ne garantit pas la conformité à des cadres de protection des données hors États-Unis comme le RGPD et qu\'elle ne propose pas d\'a
+- **Traitement des données, CUDO Compute :** indique sur sa [page clusters](https://www.cudocompute.com/products/clusters) des opérations alignées sur le RGPD (« GDPR-aligned ») et une résidence des données souveraine appliquée (déclarations du fournisseur, non vérifiées par PromptQuorum ; la conformi
+- **LumaDock :** ses pages n\'ont pas pu être lues (HTTP 403) ; rien n\'est donc couvert ici sur son traitement des données, ses sites ou ses remboursements. Lisez ses conditions vous-même avant d\'y transférer des données.
+- Ne placez aucune donnée réglementée ou personnelle chez un hébergeur avant d\'avoir lu sa politique de confidentialité et ses conditions de traitement des données. Ceci n\'est pas un conseil juridique.
+- **L\'hébergement à durée fixe échange de la flexibilité contre un prix forfaitaire.**
+- Cherry Servers : facturation à l\'heure ou à durée fixe, sites UE listés (site GPU non indiqué), délai de remboursement de 15 jours dans ses conditions
+- Database Mart (GPU Mart) : 37 offres GPU publiées de la RTX 5060 à la H100, avec commande en ligne et un SLA de 99,9 % indiqué
+- Un coût mensuel fixe convient à un modèle toujours actif
+- Cherry Servers : la plupart des modèles GPU listés affichent une liste d\'attente, et la livraison va de « jusqu\'à 24 heures » à « 24 à 72 heures » selon la région
+- Database Mart : sites aux États-Unis uniquement, aucune garantie RGPD dans sa politique de confidentialité, et les recours SLA sont des crédits, pas de l\'argent
+- CUDO Compute : indique avoir fermé sa plateforme publique à la demande le 31 mars 2026 ; clusters dès 128 GPU
+- LumaDock : pages non lisibles
+- Heures creuses payées si le GPU n\'est pas occupé
+- **Vérifiez le prix actuel et la durée minimale sur la page du fournisseur avant de commander.**
+- 1. Choisissez la taille de modèle voulue, puis la classe de VRAM dans le tableau d\'adéquation ci-dessus.
+- 3. Cherry Servers : pour les GPU en liste d\'attente, il faut s\'y inscrire ; les modèles « Configure Server » peuvent être commandés.
+- 4. Database Mart : choisissez une offre et une durée ; le prix mensuel change selon la durée.
+- 5. CUDO Compute : remplissez le formulaire de demande sur la page clusters ; attendez-vous à un échange commercial.
+- **Si une durée fixe ne convient pas, il existe des offres à l\'heure, de plus grands clouds et l\'achat de matériel.**
+- **Serveurs GPU dédiés de Hetzner :** d\'après [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), lu le 23 décembre 2026, le GEX45 (RTX PRO 4000, 24 Go) coûte 214,00 €/mois plus 209,00 € d\'installation et le GEX63 (RTX PRO 6000, 96 Go) 999,00 €/mois plus 999,00 € d\'installation
+- **GPU cloud à l\'heure chez un fournisseur régional :** [GPU cloud de Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **Tarifs horaires de place de marché :** [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).
+- **Louer ou acheter :** [louer du GPU cloud ou acheter sur site](/fr/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- Comment PromptQuorum évalue
+- **PromptQuorum n\'a loué, mesuré ni testé en pratique aucun serveur de cette page.** Tout est lu sur les pages officielles des fournisseurs le 23 décembre 2026.
+- **Indiqué par le fournisseur :** modèles de GPU, prix, conditions de facturation, sites, remboursements, SLA et déclarations de sécurité, lus chez [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) et [CUDO Compute](https:/
+- **Non lu :** LumaDock, dont les pages officielles ont renvoyé une erreur HTTP 403, la page SLA de CUDO Compute et les conditions d\'utilisation de Database Mart, qui ont renvoyé une erreur 404.
+- **Évaluation de PromptQuorum :** la notation, le calcul heure contre mois, le tableau d\'adéquation VRAM (calcul fondé sur l\'aide-mémoire de ce site) et les conseils d\'achat ou d\'abstention.
+- **Non mesuré :** disponibilité, débit réseau, délai de réponse du support et tokens par seconde.
+- La documentation de CUDO Compute indique que sa plateforme publique à la demande a fermé le 31 mars 2026, et sa page clusters précise que les déploiements commencent à 128 GPU via un formulaire de demande (lu le 23 décembre 2026).
+- Combien coûte un serveur GPU chez Cherry Servers ?
+- D\'après sa page, lue le 23 décembre 2026, Cherry Servers liste des tarifs « à partir de » 2,160 $/h (1 516,00 $/mois) pour une A100 80GB, 0,733 $/h pour une A40 48GB, 0,474 $/h pour une A10 24GB et 0,218 $/h pour une A2 16GB dans son sélecteur en dollars ; la vue par défaut est en euros. Plusieurs 
+- Où sont les centres de données de Cherry Servers et quelle est la rapidité de livraison ?
+- La page d\'accueil de Cherry Servers cite la Lituanie, Amsterdam, Chicago, Singapour, Stockholm, Francfort et Tokyo ; la page GPU n\'affiche que la Lituanie et n\'indique pas quel GPU se trouve où. Elle donne à la fois « jusqu\'à 24 heures » et « 24 à 72 heures selon la région souhaitée » pour la li
+- D\'après ses conditions générales, un client qui a respecté les conditions peut demander un remboursement dans les 15 jours suivant une commande, déduction faite des frais d\'installation, des composants hors standard et des licences tierces ; elles excluent un remboursement de la période prépayée r
+- GPU Mart est-il identique à Database Mart ?
+- D\'après gpu-mart.com, GPU Mart est une marque de Database Mart LLC, société fondée en 2005 et domiciliée à League City (Texas), et databasemart.com la cite parmi ses marques (lu le 23 décembre 2026). Les deux sites vendent des serveurs GPU sous cette même société.
+- Combien coûte une H100 chez Database Mart ?
+- Les données de plan de Database Mart donnent la Enterprise Dedicated H100 80GB à 2 599 $ par mois sur 1 mois, 2 399 $ sur 3 mois, 2 199 $ sur 12 mois et 2 099 $ sur 24 mois (lu le 23 décembre 2026). La carte de plan affiche la valeur sur 24 mois.
+- Où sont les serveurs GPU de Database Mart et que promet l\'hébergeur ?
+- Les 37 offres listées sont toutes aux États-Unis ; sa page des centres de données cite Dallas (Texas) et Kansas City (Missouri). Sa page SLA indique 99,9 % de disponibilité avec des crédits uniquement, et sa politique de confidentialité indique qu\'elle ne garantit pas la conformité à des cadres de 
+- Un modèle 70B en Q4_K_M demande environ 44 Go de VRAM selon l\'aide-mémoire VRAM de ce site : une carte de 48 Go est donc juste, et une carte de 80 Go (A100, H100) convient avec de la marge. C\'est un calcul de VRAM, pas une mesure de vitesse.
+- Qu\'a-t-on pu lire sur les offres GPU VPS de LumaDock ?
+- Rien. Ses pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues ; PromptQuorum n\'affirme donc rien sur ses offres, prix, sites ou conditions. Lisez vous-même ses conditions et sa politique de remboursement.
+- Un serveur GPU coûte-t-il moins cher que des GPU cloud à l\'heure ?
+- Seulement si le GPU est occupé la plus grande partie du mois. Aux tarifs listés par Cherry Servers, le calcul de PromptQuorum situe le seuil à environ 584 à 590 heures par mois pour l\'A2, l\'A10 et l\'A40 et à environ 702 heures pour l\'A100 ; en dessous, la facturation à l\'heure coûte moins. Data
+- [Meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) — le hub auquel appartient cette page
+- [GPU cloud de Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU cloud régional à l\'heure
+- [Coût du GPU cloud par heure](/fr/prompt-bites/cloud-gpu-cost-per-hour) — comparaison des prix horaires
+- [Runpod contre Vast.ai : tarifs](/fr/prompt-bites/runpod-vs-vastai-pricing) — deux places de marché à l\'heure
+- [Calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quand la location cesse d\'être rentable
+- [Combien de VRAM faut-il pour un LLM local](/fr/local-llms/how-much-vram-local-llm) — adapter la taille du modèle à une carte
+- [Comment installer Ollama](/fr/local-llms/how-to-install-ollama) — exécuter un modèle sur un serveur loué
+- [vLLM expliqué](/fr/power-local-llm/vllm-explained) — servir un modèle comme une API
+- Hébergement de serveurs GPU dédiés en 2026 : CUDO Compute, Cherry Servers, Database Mart (GPU Mart) et LumaDock
+- Une comparaison de quatre hébergeurs de serveurs GPU d\'après leurs pages officielles, lues le 23 décembre 2026. CUDO Compute indique avoir fermé sa plateforme publique à la demande le 31 mars 2026 ; Cherry Servers liste une A100 80GB dès 2,160 $ l\'heure ; Database Mart (aussi vendu sous le nom GPU
+- Alojamiento de servidores GPU dedicados en 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) y LumaDock
+- Servidor GPU dedicado 2026: Cherry, Database Mart, CUDO
+- El alojamiento de servidores GPU consiste en alquilar una máquina GPU completa (dedicada, bare metal o GPU VPS) por un plazo fijo, en lugar de pagar por hora en uno de los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers). Esta página compara cuatro hosts a partir
+- Servidor GPU dedicado comparado: Cherry Servers A100 desde 2,160 $/h, Database Mart (GPU Mart) H100 desde 2.099 $/mes, CUDO solo clústeres de 128 GPU.
+- Servidores GPU dedicados en 2026: CUDO Compute indica que cerró su plataforma bajo demanda, Cherry Servers y Database Mart (GPU Mart) publican precios, LumaDock no se pudo leer.
+- Desarrolladores y equipos pequeños que quieren un servidor GPU de plazo fijo para inferencia o fine-tuning de LLM
+- **Según sus páginas web (leídas el 23 de diciembre de 2026), Cherry Servers lista una A100 80GB desde 2,160 $/h (lista de espera) y Database Mart (alias GPU Mart) una H100 80GB desde 2.099 $/mes a 24 meses.** CUDO Compute dice haber cerrado su plataforma bajo demanda.
+- ¿Qué host de servidores GPU deberías usar: CUDO, Cherry Servers, Database Mart (GPU Mart) o LumaDock?
+- Según sus propias páginas, leídas el 23 de diciembre de 2026: Cherry Servers encaja con servidores dedicados por hora o a plazo fijo, con un plazo de reembolso de 15 días indicado en sus condiciones, pero la mayoría de los modelos GPU están en lista de espera. Database Mart, que también vende como G
+- CUDO Compute: su documentación indica que la plataforma pública bajo demanda cerró el 31 de marzo de 2026; clústeres desde 128 GPU mediante un formulario comercial, sin precios publicados
+- Cherry Servers: A100 80GB desde 2,160 $/h (1.516,00 $/mes, lista de espera), A2 16GB desde 0,218 $/h; la página muestra euros por defecto, los valores en dólares vienen de su selector de moneda
+- Database Mart (GPU Mart): 37 planes GPU en EE. UU.; H100 80GB a 2.599 $/mes a 1 mes, 2.099 $/mes a 24 meses; RTX 5090 32GB VPS a 419 $/mes a 24 meses
+- LumaDock: las páginas oficiales devolvieron HTTP 403 y no se pudieron leer, así que no se afirma nada sobre sus planes
+- Todas las puntuaciones son valoraciones de PromptQuorum a partir de las páginas de los proveedores, no una prueba práctica de laboratorio
+- La documentación de CUDO Compute indica que su plataforma pública bajo demanda cerró el 31 de marzo de 2026, mientras que Cherry Servers y Database Mart (también vendido como GPU Mart) alquilan servidores GPU dedicados a precios publicados y las páginas de LumaDock no se pudieron leer.
+- Un host de servidores GPU te alquila una máquina entera con tarjeta gráfica por un periodo fijo, normalmente un mes o más, en lugar de facturar por hora. Eso encaja con un modelo que funciona todo el día. Encaja mal con un experimento corto, porque pagas el tiempo esté la GPU ocupada o no.
+- Guía rápida de decisión. Valoración de PromptQuorum a partir de las páginas de los proveedores, leídas el 23 de diciembre de 2026: Cherry Servers y Database Mart son las dos opciones aquí con precios publicados legibles; CUDO Compute es solo para clústeres grandes.
+- **Alquila un servidor GPU si:**
+- Tu modelo o API funciona la mayor parte del día, de modo que un precio mensual fijo supera la facturación por hora
+- Quieres un servidor dedicado, que Cherry Servers describe como una máquina privada con todo el hardware para un usuario
+- Quieres un proveedor con sedes en la UE (Cherry Servers lista Lituania, Estocolmo, Ámsterdam y Fráncfort; la página GPU no indica qué GPU está dónde)
+- Quieres una gran gama de GPU publicada con plazos mensuales (Database Mart lista 37 planes)
+- Necesitas una GPU durante unas horas; alquila por hora, consulta los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers)
+- Esperabas que CUDO Compute alquilara GPU sueltas bajo demanda: su documentación indica que la plataforma pública bajo demanda cerró el 31 de marzo de 2026
+- Necesitas entrega inmediata: la página GPU de Cherry Servers da tanto «hasta 24 horas» como «24 a 72 horas» según la región
+- Necesitas tratar tus datos con condiciones europeas de protección de datos: la política de privacidad de Database Mart indica que no declara cumplimiento de marcos de fuera de EE. UU. como el RGPD
+- Necesitas planes y precios de LumaDock: sus páginas oficiales no se pudieron leer
+- **Valoración de PromptQuorum a partir de las páginas oficiales de cada proveedor, leídas el 23 de diciembre de 2026. No es una prueba práctica de laboratorio; PromptQuorum no alquiló ni midió estos servidores.** Las notas pesan la idoneidad para quien quiere ejecutar un LLM en un servidor GPU alquil
+- Facilidad de puesta en marcha
+- 6/10, FAQ y términos leídos
+- Total (solo criterios puntuados)
+- Valoración de PromptQuorum, no una prueba práctica de laboratorio. La fiabilidad (disponibilidad, velocidad de red, rendimiento real) no se midió y por eso carece de nota; la página de SLA de Database Mart se leyó, pero un texto de SLA es una promesa, no una prueba. El total (solo criterios puntuado
+- CUDO Compute: su [documentación](https://docs.cudocompute.com/) indica que la plataforma pública bajo demanda cerró el 31 de marzo de 2026; los clústeres empiezan en 128 GPU mediante un formulario de solicitud, sin precios publicados
+- Cherry Servers: las tarifas GPU «desde» van de 0,218 $/h (A2) a 2,160 $/h (A100) en su selector en dólares; la mayoría de los modelos están en lista de espera; sus condiciones dan un plazo de reembolso de 15 días, con requisitos
+- Database Mart (GPU Mart): 37 planes GPU, solo EE. UU., precios mensuales con plazos de 1, 3, 12 y 24 meses; la H100 cuesta 2.599 $/mes a 1 mes y 2.099 $/mes a 24 meses
+- Con las tarifas listadas por Cherry, el precio mensual solo supera a la facturación por hora a partir de unas 584 a 590 horas al mes en la mayoría de las tarjetas (702 en la A100), cálculo de PromptQuorum
+- LumaDock: planes y precios no tratados porque sus páginas oficiales devolvieron HTTP 403 y no se pudieron leer
+- Un modelo de 70B en Q4 necesita unos 44 GB de VRAM según la [guía rápida de VRAM](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de este sitio, así que le sirve una tarjeta de 48 GB o de 80 GB
+- Los precios vienen de cada página oficial, leída el 23 de diciembre de 2026, y cambian con frecuencia
+- **Elige Cherry Servers para servidores dedicados por hora o a plazo fijo con GPU opcional, en un proveedor con sedes en la UE (no se indica qué sede aloja cada GPU), y Database Mart (también vendido como GPU Mart) para una gran gama de GPU publicada (37 planes) con plazos mensuales en EE. UU.** Ambo
+- **Un host de servidores GPU te da una máquina por un periodo fijo, en vez de una porción horaria de un grupo compartido.** El intercambio: flexibilidad por una tarifa plana más baja. Para el lado horario de la comparación, consulta la tabla del [coste de GPU en la nube por hora](/es/prompt-bites/clo
+- **Servidor dedicado:** una máquina física entera para ti, sin virtualización. Cherry Servers describe cada servidor como una máquina privada con todo el hardware para un usuario.
+- **GPU VPS:** una máquina virtual con una GPU asociada. Database Mart lista ocho planes GPU VPS, de una RTX 5060 de 8 GB a una RTX Pro 6000 de 96 GB.
+- **Clúster:** muchas GPU conectadas y operadas por el proveedor. CUDO Compute vende esto, desde 128 GPU.
+- **Modelo de facturación:** Cherry Servers lista facturación por hora y a plazo fijo. Database Mart lista plazos de 1, 3, 12 y 24 meses, y el precio mensual baja cuanto más largo es el plazo. Comprueba el plazo mínimo de cada plan: sus planes VPS RTX Pro 4000, 5000 y 6000 solo existen a 3, 12 y 24 me
+- **Entrega:** la página GPU de Cherry Servers dice «hasta 24 horas» en un sitio y «24 a 72 horas según la región preferida» en otro, mientras que su página de inicio anuncia despliegues en 12 minutos para servidores preconfigurados. Database Mart anuncia en general un despliegue de 15 minutos, sin ti
+- **Costes más allá de la tarifa principal:** la página de planes de Database Mart indica una cuota de instalación única de 39 $ en los complementos; Hetzner, una alternativa más abajo, cobra una cuota de instalación en los servidores GPU de su página de precios GPU. Las páginas GPU de Cherry Servers 
+- Precios: lo que lista cada host
+- **Cada cifra de abajo viene de la página del propio proveedor, leída el 23 de diciembre de 2026, en USD.** Cherry Servers muestra euros por defecto y guarda valores en dólares tras su selector de moneda; la tabla usa los valores en dólares y los puntos de abajo dan los precios en euros. Las tarifas 
+- 2,160 $/h, 1.516,00 $/mes, lista de espera
+- 0,733 $/h, 432,26 $/mes, lista de espera
+- 0,474 $/h, 277,13 $/mes, lista de espera
+- 419 $/mes (24 m), 539 $ (1 m)
+- 649 $/mes (24 m), 749 $ (3 m)
+- 409 $/mes (24 m), 549 $ (1 m)
+- 1.559 $/mes (24 m), 1.699 $ (1 m)
+- 2.099 $/mes (24 m), 2.599 $ (1 m)
+- Cherry Servers en su vista predeterminada en euros: A100 80GB desde 2,019 €/h o 1.416,82 €/mes, A40 0,685 €/h o 403,98 €/mes, A10 0,443 €/h o 259,00 €/mes, A2 0,204 €/h o 119,00 €/mes. De estas cuatro, solo la A2 muestra «Configure Server»; las otras tres muestran «Join waiting list».
+- Cherry Servers también lista tres servidores base con GPU opcional (AMD Ryzen 7700X, AMD EPYC 7402P e Intel Gold 6230R), cada uno desde 0,272 €/h o 135,15 €/mes (0,291 $/h, 144,61 $/mes); el Ryzen admite hasta 1 GPU y el EPYC hasta 2.
+- Database Mart también lista planes multi-GPU, por ejemplo 2x RTX 4090 a 729 $/mes, 2x RTX 5090 a 859 $/mes y 4x A100 40GB a 1.899 $/mes a 24 meses. Algunos otros planes de la página muestran un precio de oferta con el precio anterior tachado; confirma el plazo antes de comparar.
+- Hora frente a mes con las tarifas listadas por Cherry (cálculo de PromptQuorum): la A100 a 2,160 $/h durante 730 horas serían 1.576,80 $, frente a 1.516,00 $ listados al mes; un mes fijo ahorra así un 4 % aproximadamente. En la A2, la A10 y la A40, el precio mensual ronda el 80 % de 730 horas factur
+- GPU Mart es una marca de Database Mart LLC según gpu-mart.com; los planes de [databasemart.com](https://www.databasemart.com/gpu-server) y de [gpu-mart.com](https://www.gpu-mart.com/) pertenecen, por tanto, a la misma empresa.
+- LumaDock: no se da precio porque las páginas oficiales devolvieron HTTP 403 y no se pudieron leer; consulta [lumadock.com](https://lumadock.com/) directamente.
+- CUDO Compute no lista precios; una entrada antigua del blog de CUDO, anterior al cierre de la plataforma, no se usa como precio actual.
+- Qué modelos caben en estas GPU
+- **La VRAM decide el tamaño del modelo, y la [guía rápida de VRAM](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de este sitio sitúa las destilaciones de DeepSeek-R1 en unos 9,5 GB (14B), 20,5 GB (32B) y 44 GB (70B) con la cuantización Q4_K_M.** Esas cifras son los pesos más un pequeño margen
+- Valoración de PromptQuorum a partir de aritmética de VRAM, no un benchmark medido: no se da ninguna cifra de tokens por segundo porque PromptQuorum no probó estos servidores.
+- Dos tarjetas de 24 GB no se comportan como una de 48 GB: el modelo debe repartirse entre las GPU, lo que añade trabajo de configuración. Un modelo mayor que la VRAM puede desbordarse a la memoria del sistema en algunos motores, lo que ralentiza la generación; PromptQuorum no midió cuánto.
+- **Un servidor GPU de plazo fijo encaja con cargas que funcionan durante mucho tiempo; un experimento corto sale más barato por hora en otro sitio.**
+- **Ejecuciones largas de fine-tuning:** trabajos de varios días en una sola tarjeta de 48 GB a 96 GB, donde la facturación por hora también se acumularía.
+- **GPU privada para pruebas sensibles:** una máquina entera para un cliente, como Cherry Servers describe sus servidores dedicados (no es una garantía de protección de datos, consulta Riesgo y confianza).
+- **Entrenamiento en clústeres grandes:** el caso principal en que aplica CUDO Compute, desde 128 GPU mediante su proceso comercial.
+- **No encaja:** unas pocas horas de GPU o una ráfaga de trabajos en paralelo; los proveedores por hora sirven mejor. Un servidor detenido que sigue facturando es la sorpresa habitual; comprueba qué cobra cada plan en reposo.
+- **Solo hechos, de las páginas de los propios proveedores leídas el 23 de diciembre de 2026.** PromptQuorum no probó la disponibilidad ni el soporte, y no leyó todas las páginas del sitio de cada proveedor.
+- **Reembolsos, Cherry Servers:** según sus condiciones de servicio, un cliente que ha cumplido las condiciones puede solicitar un reembolso en los 15 días posteriores a un pedido, y Cherry se compromete a pagarlo en 7 días, menos cuotas de instalación, componentes fuera de estándar y licencias de ter
+- **Facturación, Cherry Servers:** facturación por hora y a plazo fijo; más de 20 métodos de pago, incluidas criptomonedas; los reembolsos vuelven en la moneda pagada. Sus condiciones indican que los servidores más baratos para clientes nuevos que pagan en cripto requieren verificación de identidad o 
+- **SLA y créditos, Database Mart:** su página de SLA indica 99,9 % de disponibilidad de red y plataforma; la compensación es un crédito de servicio (tres veces la indisponibilidad adicional definida, limitado al cargo mensual del servicio afectado), aplicado solo a facturas futuras y jamás pagado en 
+- **Facturación, CUDO Compute:** no se publican precios; sus condiciones de servicio indican que rige la ley de Inglaterra y Gales salvo pacto en contrario, con compromisos fijados en el formulario de pedido o en documentos de SLA. La página de SLA no se leyó.
+- **Dónde está el hardware:** la página de inicio de Cherry Servers lista Lituania, Ámsterdam, Chicago, Singapur, Estocolmo, Fráncfort y Tokio, mientras que su página GPU muestra solo una bandera de Lituania; la página de centros de datos de Database Mart lista Dallas (Texas) y Kansas City (Misuri), s
+- **Empresa y ley, Cherry Servers:** sus condiciones nombran a UAB «Cherry servers», empresa lituana con domicilio en Šiauliai, bajo ley lituana con arbitraje en Vilna (salvo para consumidores).
+- **Tratamiento de datos, Cherry Servers:** indica que cada servidor es una máquina privada, con protección DDoS por defecto y almacenamiento de copias de seguridad en su página GPU; sus condiciones de servicio dicen, sin embargo, que Cherry Servers no ofrece servicios de copia de seguridad y que las 
+- **Tratamiento de datos, Database Mart:** su política de privacidad indica que Database Mart LLC es una empresa estadounidense que opera bajo la ley de EE. UU., que no declara cumplimiento de marcos de protección de datos de fuera de EE. UU. como el RGPD y que no ofrece adendas de tratamiento de dato
+- **Tratamiento de datos, CUDO Compute:** indica en su [página de clústeres](https://www.cudocompute.com/products/clusters) operaciones alineadas con el RGPD («GDPR-aligned») y residencia de datos soberana impuesta (declaraciones del proveedor, no verificadas por PromptQuorum; que tu uso cumpla el RGP
+- **LumaDock:** sus páginas no se pudieron leer (HTTP 403), así que aquí no se trata su manejo de datos, sedes ni reembolsos. Lee sus condiciones tú mismo antes de trasladar datos allí.
+- No pongas datos regulados ni personales en ningún host hasta haber leído su política de privacidad y sus condiciones de tratamiento de datos. Esto no es asesoramiento jurídico.
+- **El alojamiento de plazo fijo cambia flexibilidad por un precio plano.**
+- Cherry Servers: facturación por hora o a plazo fijo, sedes de la UE listadas (ubicación de la GPU sin indicar), plazo de reembolso de 15 días en sus condiciones
+- Database Mart (GPU Mart): 37 planes GPU publicados de la RTX 5060 a la H100, con pedido en línea y un SLA de 99,9 % indicado
+- Servidores dedicados: Cherry Servers describe cada uno como una máquina privada para un cliente
+- Un coste mensual fijo encaja con un modelo siempre activo
+- Cherry Servers: la mayoría de los modelos GPU listados muestran lista de espera, y la entrega va de «hasta 24 horas» a «24 a 72 horas» según la región
+- Database Mart: solo sedes en EE. UU., sin declaración de RGPD en su política de privacidad, y la compensación del SLA son créditos, no dinero
+- CUDO Compute: indica que cerró su plataforma pública bajo demanda el 31 de marzo de 2026; clústeres desde 128 GPU
+- LumaDock: páginas no legibles
+- Pagar horas de inactividad si la GPU no está ocupada
+- **Comprueba el precio actual y el plazo mínimo en la página del proveedor antes de pedir.**
+- 2. Abre la página del proveedor y comprueba la GPU exacta, la sede y el plazo mínimo.
+- 3. Cherry Servers: las GPU con lista de espera requieren apuntarte a ella; los modelos con «Configure Server» se pueden pedir.
+- 4. Database Mart: elige un plan y un plazo; el precio mensual cambia con el plazo.
+- 5. CUDO Compute: rellena el formulario de solicitud de la página de clústeres; espera una conversación comercial.
+- 6. LumaDock: abre el sitio y comprueba tú mismo el plan, el precio, la sede y las condiciones de reembolso.
+- **Si un plazo fijo no encaja, hay opciones por hora, nubes mayores y la compra de hardware.**
+- **Servidores GPU dedicados de Hetzner:** según [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), leído el 23 de diciembre de 2026, el GEX45 (RTX PRO 4000, 24 GB) cuesta 214,00 €/mes más 209,00 € de instalación y el GEX63 (RTX PRO 6000, 96 GB) 999,00 €/mes más 999,00 € de instal
+- **GPU en la nube por hora con un proveedor regional:** [GPU cloud de Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **Precios por hora de un marketplace:** [reseña de Vast.ai](/es/power-local-llm/vast-ai-review).
+- **Alquilar o comprar:** [alquilar GPU en la nube o comprar on-prem](/es/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **Más de una tarjeta:** [LLM locales multi-GPU](/es/local-llms/multi-gpu-local-llms).
+- **PromptQuorum no alquiló, midió ni probó en la práctica ningún servidor de esta página.** Todo se lee de las páginas oficiales de los proveedores el 23 de diciembre de 2026.
+- **Indicado por el proveedor:** modelos de GPU, precios, condiciones de facturación, sedes, reembolsos, SLA y declaraciones de seguridad, leídos en [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) y [CUDO Compute](https://
+- **No leído:** LumaDock, cuyas páginas oficiales devolvieron HTTP 403, la página de SLA de CUDO Compute y las condiciones de servicio de Database Mart, que devolvieron un 404.
+- **Valoración de PromptQuorum:** la puntuación, el cálculo hora frente a mes, la tabla de ajuste de VRAM (aritmética a partir de la guía rápida de este sitio) y la guía de comprar o evitar.
+- **No medido:** disponibilidad, velocidad de red, tiempo de respuesta del soporte y tokens por segundo.
+- ¿CUDO Compute sigue alquilando GPU por hora?
+- La documentación de CUDO Compute indica que su plataforma pública bajo demanda cerró el 31 de marzo de 2026, y su página de clústeres dice que los despliegues empiezan en 128 GPU mediante un formulario de solicitud (leído el 23 de diciembre de 2026).
+- ¿Cuánto cuesta un servidor GPU de Cherry Servers?
+- Según su página, leída el 23 de diciembre de 2026, Cherry Servers lista tarifas «desde» de 2,160 $/h (1.516,00 $/mes) para una A100 80GB, 0,733 $/h para una A40 48GB, 0,474 $/h para una A10 24GB y 0,218 $/h para una A2 16GB en su selector en dólares; la vista predeterminada está en euros. Varios mod
+- ¿Dónde están los centros de datos de Cherry Servers y qué tan rápida es la entrega?
+- La página de inicio de Cherry Servers lista Lituania, Ámsterdam, Chicago, Singapur, Estocolmo, Fráncfort y Tokio; la página GPU muestra solo Lituania y no indica qué GPU está dónde. Para la entrega da tanto «hasta 24 horas» como «24 a 72 horas según la región preferida».
+- ¿Cherry Servers ofrece garantía de devolución del dinero?
+- Según sus condiciones de servicio, un cliente que ha cumplido las condiciones puede solicitar un reembolso en los 15 días posteriores a un pedido, menos cuotas de instalación, componentes fuera de estándar y licencias de terceros; las condiciones excluyen reembolso del plazo prepagado restante, salv
+- ¿GPU Mart es lo mismo que Database Mart?
+- Según gpu-mart.com, GPU Mart es una marca de Database Mart LLC, empresa fundada en 2005 con dirección en League City (Texas), y databasemart.com la lista entre sus marcas (leído el 23 de diciembre de 2026). Ambos sitios venden servidores GPU bajo esa misma empresa.
+- Los datos de plan de Database Mart dan la Enterprise Dedicated H100 80GB a 2.599 $ al mes a 1 mes, 2.399 $ a 3 meses, 2.199 $ a 12 meses y 2.099 $ a 24 meses (leído el 23 de diciembre de 2026). La tarjeta del plan muestra la cifra a 24 meses.
+- ¿Dónde están los servidores GPU de Database Mart y qué promete el proveedor?
+- Los 37 planes listados están todos en EE. UU.; su página de centros de datos nombra Dallas (Texas) y Kansas City (Misuri). Su página de SLA indica 99,9 % de disponibilidad con créditos como única compensación, y su política de privacidad dice que no declara cumplimiento de marcos de protección de da
+- ¿Puede un servidor GPU alquilado ejecutar un modelo de 70B?
+- Un modelo de 70B en Q4_K_M necesita unos 44 GB de VRAM según la guía rápida de VRAM de este sitio, así que una tarjeta de 48 GB va justa y una de 80 GB (A100, H100) cabe con margen. Es aritmética de VRAM, no una medición de velocidad.
+- ¿Qué se pudo leer sobre los planes GPU VPS de LumaDock?
+- Nada. Sus páginas oficiales devolvieron HTTP 403 y no se pudieron leer, así que PromptQuorum no afirma nada sobre sus planes, precios, sedes o condiciones. Lee tú mismo sus condiciones y su política de reembolso.
+- ¿Un servidor GPU sale más barato que las GPU en la nube por hora?
+- Solo si la GPU está ocupada la mayor parte del mes. Con las tarifas listadas por Cherry Servers, el cálculo de PromptQuorum sitúa el punto de equilibrio en unas 584 a 590 horas al mes para la A2, la A10 y la A40 y en unas 702 horas para la A100; por debajo, la facturación por hora cuesta menos. Data
+- [Mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) — el hub al que pertenece esta página
+- [GPU cloud de Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU en la nube regional por hora
+- [Coste de GPU en la nube por hora](/es/prompt-bites/cloud-gpu-cost-per-hour) — comparación de precios por hora
+- [Runpod frente a Vast.ai: precios](/es/prompt-bites/runpod-vs-vastai-pricing) — dos marketplaces por hora
+- [Calculadora comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — cuándo alquilar deja de compensar
+- Alojamiento de servidores GPU dedicados en 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) y LumaDock
+- Una comparación de cuatro hosts de servidores GPU a partir de sus páginas web, leídas el 23 de diciembre de 2026. CUDO Compute indica que cerró su plataforma pública bajo demanda el 31 de marzo de 2026; Cherry Servers lista una A100 80GB desde 2,160 $ la hora; Database Mart (también vendido como GPU
+- 専用GPUサーバーホスティング2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）、LumaDock
+- GPUサーバー ホスティング 2026：CUDO Compute
+- GPUサーバーホスティングとは、GPUマシン1台を固定期間で借りる方式です。[おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)のように1時間ごとに支払う方式とは異なります。このページでは、2026年12月23日に読み取った各社の公式ページをもとに、CUDO Compute、Cherry Servers、Database Mart（公式サイトによるとGPU Martは同社のブランドの1つ）、LumaDockの4社を比べます。結果は一様ではありません。CUDO Computeは、公開オンデマンドプラットフォームを20
+- GPUサーバーホスティングを比較。Cherry ServersはA100が1時間2.160ドルから、Database Mart（GPU Mart）はH100が月2,099ドルから。CUDOはクラスター専用です。
+- 専用GPUサーバー2026：CUDO Computeは公開オンデマンド終了と表示、Cherry ServersとDatabase Mart（GPU Mart）は料金を公開、LumaDockは読み取れませんでした。
+- LLMの推論やファインチューニング用に、期間固定のGPUサーバーを探している開発者と小規模チーム
+- **各社の公式ページ（2026年12月23日に読み取った内容）によると、Cherry ServersはA100 80GBを1時間2.160ドルから（順番待ち）、Database Mart（GPU Martとしても販売）はH100 80GBを24か月契約で月2,099ドルから掲載しています。** CUDO Computeはオンデマンドを終了したと述べています。
+- GPUサーバーホストはどれを選ぶべきか：CUDO、Cherry Servers、Database Mart（GPU Mart）、LumaDock？
+- 各社の公式ページ（2026年12月23日に読み取った内容）によると、Cherry Serversは時間課金または期間固定の専用サーバー向けで、利用規約に15日間の返金申請期間がありますが、ほとんどのGPUは順番待ちです。Database Mart（GPU Martとしても販売）は37のGPUプラン（RTX 5060からH100まで、米国のみ）を月額契約で掲載し、SLAページは稼働率99.9%を示しますが、補償はクレジットのみです。CUDO Computeは公開オンデマンドプラットフォームを2026年3月31日に終了したと述べており、128GPU以上のクラスター向けです。LumaDockのページ
+- CUDO Compute：ドキュメントによると公開オンデマンドは2026年3月31日に終了。クラスターは128GPUから、営業フォーム経由で、料金は非公開
+- Cherry Servers：A100 80GBは1時間2.160ドルから（月1,516.00ドル、順番待ち）、A2 16GBは1時間0.218ドルから。ページの初期表示はユーロで、ドル表記は通貨切替の値です
+- Database Mart（GPU Mart）：米国に37のGPUプラン。H100 80GBは1か月契約で月2,599ドル、24か月契約で月2,099ドル。RTX 5090 32GB VPSは24か月契約で月419ドル
+- LumaDock：公式ページがHTTP 403を返し読み取れなかったため、プランについては何も述べません
+- スコアはすべて各社の公式ページに基づくPromptQuorumの評価で、ラボでの実機テストではありません
+- CUDO Computeのドキュメントは公開オンデマンドプラットフォームを2026年3月31日に終了したと述べており、Cherry ServersとDatabase Mart（GPU Martとしても販売）は公開料金で専用GPUサーバーを貸し出し、LumaDockのページは読み取れませんでした。
+- GPUサーバーホストは、グラフィックスカード付きのマシン1台を、時間課金ではなく月単位以上の固定期間で貸します。1日中動かすモデルには合います。短い実験には向きません。GPUが使われていなくても期間分の料金がかかるためです。
+- 簡易ガイドです。2026年12月23日に読み取った各社の公式ページに基づくPromptQuorumの評価では、料金が読めるのはCherry ServersとDatabase Martの2社で、CUDO Computeは大規模クラスター専用です。
+- モデルやAPIが1日の大半動いていて、月額固定が時間課金より安くなる
+- 専用サーバーが欲しい。Cherry Serversは、1ユーザーが全ハードウェアを使えるプライベートなマシンと説明しています
+- EU拠点のプロバイダーが欲しい（Cherry Serversはリトアニア、ストックホルム、アムステルダム、フランクフルトを掲載。どのGPUがどこにあるかはGPUページに記載なし）
+- 月額契約で選べるGPUの幅が広いホストが欲しい（Database Martは37プランを掲載）
+- GPUが数時間だけ必要。時間単位のレンタルを選んでください。[おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)を参照
+- CUDO Computeで単体GPUをオンデマンドで借りられると期待していた。ドキュメントによると公開オンデマンドは2026年3月31日に終了しています
+- すぐに使いたい。Cherry ServersのGPUページは、地域によって「最大24時間」と「24〜72時間」の両方を記載しています
+- データをEUのデータ保護条件で扱う必要がある。Database Martのプライバシーポリシーは、GDPRなど米国外の枠組みへの適合を表明しないと述べています
+- LumaDockのプランと料金が必要。公式ページは読み取れませんでした
+- **2026年12月23日に読み取った各社の公式ページに基づくPromptQuorumの評価です。ラボでの実機テストではなく、PromptQuorumはこれらのサーバーを借りたり計測したりしていません。** LLMをレンタルGPUサーバーで動かしたい人への適合度で採点しているため、クラスター専用の販売元はセルフサービス系の項目で低くなります。LumaDockは公式ページが読み取れなかったため採点していません。
+- PromptQuorumの評価であり、ラボでの実機テストではありません。信頼性（稼働率、ネットワーク速度、実測スループット）は計測していないため採点していません。Database MartのSLAページは読みましたが、SLAの文面は約束であって実績の証拠ではありません。総合（採点した項目のみ）は、採点した項目の平均を丸めた値です。CUDOとDatabase Martは4項目（サポート／ドキュメントは評価なし）、Cherryは5項目です。
+- CUDO Compute：[ドキュメント](https://docs.cudocompute.com/)によると公開オンデマンドは2026年3月31日に終了。クラスターは128GPUから問い合わせフォーム経由で、料金は非公開
+- Cherry Servers：GPUの「from」料金は、ドル表示の切替でA2の1時間0.218ドルからA100の2.160ドルまで。ほとんどのモデルが順番待ちで、規約には条件付きの15日間の返金申請期間あり
+- Database Mart（GPU Mart）：37のGPUプラン、米国のみ。1・3・12・24か月の契約期間ごとの月額。H100は1か月契約で月2,599ドル、24か月契約で月2,099ドル
+- Cherryの掲載料金で計算すると、月額が時間課金より安くなるのは、多くのカードで月およそ584〜590時間以上（A100は702時間以上）の場合です（PromptQuorumの計算）
+- LumaDock：公式ページがHTTP 403を返して読み取れなかったため、プランと料金は扱っていません
+- 70BモデルのQ4は、このサイトの[VRAM早見表](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)によると約44GBのVRAMが必要なので、48GBまたは80GBのカードで動きます
+- 料金は2026年12月23日に読み取った各公式ページの値で、頻繁に変わります
+- **時間課金または期間固定の専用サーバーでGPUを任意で付けたいならEU拠点のあるCherry Servers（どの拠点にどのGPUがあるかは記載なし）、広いGPUの選択肢（37プラン）を米国の月額契約で借りたいならDatabase Mart（GPU Martとしても販売）です。** どちらも料金を公開し、営業との話し合いなしで開発者が注文できます。利用規約によると、Cherry Serversは注文から15日以内の返金申請を受け付けますが、A100、A40、A10、A16は順番待ちの表示です。Database MartはH100とRTX Pro 6000 96GBまで掲載し、プランデータでは
+- **GPUサーバーホストは、共有プールの1時間分ではなく、マシン1台を固定期間で貸します。** 柔軟性と引き換えに、月額を安く抑える方式です。時間課金側の比較は、[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)の表を参照してください。
+- **専用サーバー：** 物理マシン1台を仮想化なしで占有します。Cherry Serversは、各サーバーを1ユーザー用に全ハードウェアを使えるプライベートなマシンと説明しています。
+- **GPU VPS：** GPUを割り当てた仮想マシンです。Database MartはRTX 5060 8GBからRTX Pro 6000 96GBまで、8つのGPU VPSプランを掲載しています。
+- **クラスター：** 多数のGPUを接続してプロバイダーが運用します。CUDO Computeが販売しており、128GPUからです。
+- **課金方式：** Cherry Serversは時間課金と期間固定を掲載しています。Database Martは1・3・12・24か月の契約期間を掲載し、期間が長いほど月額が下がります。プランごとの最短期間を確認してください。RTX Pro 4000、5000、6000のVPSプランは3・12・24か月契約のみです。
+- **提供までの時間：** Cherry ServersのGPUページは、ある箇所では「最大24時間」、別の箇所では「希望の地域によって24〜72時間」と記載し、トップページでは構成済みサーバーの12分デプロイを宣伝しています。Database Martは全体として最短15分のデプロイを宣伝していますが、プラン別の時間はありません。
+- **表示料金以外の費用：** Database Martのプランページには、アドオンに1回限り39ドルのセットアップ費用の記載があります。後述の代替サービスのHetznerは、GPU料金ページのGPUサーバーにセットアップ費用がかかります。Cherry ServersとDatabase MartのGPUページは、料金に消費税が含まれるかを示していないため、注文前に請求総額を調べてください。
+- **以下の数値はすべて、2026年12月23日に読み取ったプロバイダー自身のページに基づくUSD建てです。** Cherry Serversは初期表示がユーロで、通貨切替の裏にドルの値があります。表はドルの値を使い、下の項目にユーロ料金を載せています。Cherryの料金は「from」価格です。Database Martのプランデータは契約期間（1・3・12・24か月）ごとの月額を載せており、プランカードの価格は24か月契約の値に一致します。表は24か月契約の価格を先に、1か月契約の価格を後に示します。他のホストとの時間単位のレンタル比較は、[RunpodとVast.aiの料金比較](/ja/p
+- $2.160/時、$1,516.00/月、順番待ち
+- $1,559/月（24か月）、$1,699（1か月）
+- $2,099/月（24か月）、$2,599（1か月）
+- Cherry Serversの初期表示（ユーロ）：A100 80GBは1時間2.019ユーロまたは月1,416.82ユーロから、A40は1時間0.685ユーロまたは月403.98ユーロ、A10は1時間0.443ユーロまたは月259.00ユーロ、A2は1時間0.204ユーロまたは月119.00ユーロ。この4つのうち「Configure Server」と表示されるのはA2のみで、残り3つは「Join waiting list」です。
+- Cherry ServersはGPUを任意で付けられるベースサーバー3種（AMD Ryzen 7700X、AMD EPYC 7402P、Intel Gold 6230R）も掲載しており、いずれも1時間0.272ユーロまたは月135.15ユーロから（0.291ドル/時、144.61ドル/月）。Ryzenは最大1GPU、EPYCは最大2GPUです。
+- Database MartはマルチGPUプランも掲載しています。例として、24か月契約で2x RTX 4090が月729ドル、2x RTX 5090が月859ドル、4x A100 40GBが月1,899ドルです。ページには旧価格に取り消し線を付けたセール価格のプランもあるため、比較の前に契約期間を確認してください。
+- Cherryの掲載料金での時間課金と月額の比較（PromptQuorumの計算）：A100を1時間2.160ドルで730時間使うと1,576.80ドルで、掲載の月額1,516.00ドルとの差は約4%です。A2、A10、A40では、月額は730時間分の約80%です。したがって月額が有利になるのは、これらのカードで月およそ584〜590時間以上、A100で702時間以上の場合です。
+- gpu-mart.comによると、GPU MartはDatabase Mart LLCのブランドです。[databasemart.com](https://www.databasemart.com/gpu-server)と[gpu-mart.com](https://www.gpu-mart.com/)のプランは同じ会社のものです。
+- LumaDock：公式ページがHTTP 403を返して読み取れなかったため、料金は記載しません。[lumadock.com](https://lumadock.com/)を直接ご覧ください。
+- CUDO Computeは料金を掲載していません。プラットフォーム終了前の古いCUDOブログ記事は、現在の料金としては使っていません。
+- **モデルの大きさはVRAMで決まります。このサイトの[VRAM早見表](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)では、DeepSeek-R1の蒸留モデルはQ4_K_M量子化で約9.5GB（14B）、20.5GB（32B）、44GB（70B）です。** これは重みに少しの余裕を加えた値で、長いコンテキストにはさらに必要です。一般的な考え方は[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)をご覧ください。
+- VRAMの計算に基づくPromptQuorumの評価で、実測のベンチマークではありません。PromptQuorumはこれらのサーバーをテストしていないため、トークン毎秒の数値は載せていません。
+- 借りたサーバーはローカルマシンと同じソフトウェアを動かします。先にモデルを試すなら[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)、共有APIサーバーなら[vLLMの解説](/ja/power-local-llm/vllm-explained)を参照してください。
+- 24GBのカード2枚は48GBのカード1枚と同じには動きません。モデルをGPU間で分割する必要があり、設定の手間が増えます。VRAMより大きいモデルは、ランタイムによってはシステムメモリにあふれて生成が遅くなります。どの程度遅くなるかはPromptQuorumは測っていません。
+- **期間固定のGPUサーバーは長時間動かす用途に向きます。短い実験は他社の時間課金のほうが安く済みます。**
+- **常時稼働の推論API：** 14Bから70Bのモデルで社内ツールを1日中動かす用途。月額固定なら費用を見通しやすくなります。
+- **長時間のファインチューニング：** 48GBから96GBのカード1枚で数日かかるジョブ。時間課金でも費用がかさむ用途です。
+- **機密性のあるテスト用のプライベートGPU：** Cherry Serversが専用サーバーについて述べるように、1顧客でマシン1台を使えます（データ保護の保証ではありません。リスクと信頼性を参照）。
+- **大規模クラスターでの学習：** CUDO Computeが当てはまる主な用途で、営業窓口を通じて128GPU以上から。
+- **向かない用途：** 数時間のGPU利用や、並列ジョブの急増。時間課金のプロバイダーのほうが適しています。停止してもサーバーに課金が続くのはよくある落とし穴なので、各プランが停止中にどう課金するかを調べてください。
+- **2026年12月23日に読み取った各社の公式ページに基づく事実のみです。** PromptQuorumは稼働率とサポートをテストしておらず、各社サイトのすべてのページを読んだわけではありません。
+- **返金、Cherry Servers：** 利用規約によると、規約に違反していない顧客は注文から15日以内に返金を申請でき、Cherryは7日以内に支払うとしています。ただしセットアップ費用、特別仕様の部品、第三者ライセンスは差し引かれます。残りの前払い固定期間は、書面で別段の合意がない限り返金されないと記載されています。トップページは15日間の返金保証を宣伝していますが、GPUページには記載がありません。
+- **課金、Cherry Servers：** 時間課金と期間固定。暗号資産を含む20種類以上の支払い方法。返金は支払った通貨で戻ります。規約によると、暗号資産で支払う新規顧客向けの最安サーバーには、本人確認または100ユーロのチャージが必要です。
+- **SLAとクレジット、Database Mart：** SLAページはネットワークとプラットフォームの稼働率99.9%を示しています。補償はサービスクレジット（定義された追加ダウンタイムの3倍、対象サービスの月額料金が上限）で、将来の請求にのみ適用され現金では払われません。申請は営業日8日以内です。定期メンテナンスや顧客が構成したAI/MLワークロードなどが除外されています。プランページに返金ポリシーの記載はなく、利用規約ページは404を返しました。
+- **課金、CUDO Compute：** 料金は公開されていません。利用規約によると、別段の合意がなければイングランド・ウェールズ法が適用され、約束事項は注文書またはSLA文書で定めるとされています。SLAページは読んでいません。
+- **ハードウェアの所在：** Cherry Serversのトップページはリトアニア、アムステルダム、シカゴ、シンガポール、ストックホルム、フランクフルト、東京を掲載していますが、GPUページに表示されるのはリトアニアの旗のみです。Database Martのデータセンターのページはテキサス州ダラスとミズーリ州カンザスシティを掲載し、ティア等級や認証の記載はありません。CUDO Computeは北米、欧州、英国、中東・北アフリカにISO 27001認証施設があると述べています。
+- **会社と準拠法、Cherry Servers：** 規約はシャウレイに登記上の所在地を置くリトアニアの会社UAB「Cherry servers」を挙げ、リトアニア法に基づきビリニュスで仲裁を行うとしています（消費者を除く）。
+- **データの扱い、Cherry Servers：** 各サーバーはプライベートなマシンで、DDoS保護が標準で付き、GPUページにバックアップ用ストレージの記載があります。一方、利用規約はCherry Serversがバックアップサービスを提供せず、バックアップは顧客の責任だと述べています。ご自身のサーバーにどちらが当てはまるかを確かめてください。
+- **データの扱い、Database Mart：** プライバシーポリシーによると、Database Mart LLCは米国法に基づいて運営される米国の会社で、GDPRなど米国外のデータ保護の枠組みへの適合は表明せず、データ処理契約も提供しません。顧客のコンテンツをマーケティング目的で第三者に販売・貸与・共有することはなく、サポート、違反対応、法的要請の場合を除いてアクセスしないと述べています。
+- **データの扱い、CUDO Compute：** [クラスターのページ](https://www.cudocompute.com/products/clusters)で、GDPRに沿った運用とデータ所在地の主権の徹底を述べています（ベンダーの自己申告でPromptQuorumは検証していません。GDPRに適合するかは、あなた自身のデータ管理者としての義務によります）。
+- **LumaDock：** ページは読み取れなかった（HTTP 403）ため、データの扱い、拠点、返金については何も述べません。データを移す前に、ご自身で規約をお読みください。
+- 規制対象データや個人データは、プライバシーポリシーとデータ処理条件を読むまでどのホストにも置かないでください。これは法的助言ではありません。
+- **期間固定のホスティングは、柔軟性と引き換えに月額を固定します。**
+- Cherry Servers：時間課金または期間固定、EU拠点を掲載（GPUの所在地は記載なし）、規約に15日間の返金申請期間
+- Database Mart（GPU Mart）：RTX 5060からH100まで37のGPUプランを公開、オンライン注文、SLA 99.9%を記載
+- 専用サーバー：Cherry Serversは各サーバーを1顧客用のプライベートなマシンと説明
+- Cherry Servers：掲載GPUの多くが順番待ちで、提供は地域により「最大24時間」から「24〜72時間」
+- Database Mart：拠点は米国のみ、プライバシーポリシーにGDPRの表明なし、SLAの補償は現金ではなくクレジット
+- CUDO Compute：公開オンデマンドプラットフォームを2026年3月31日に終了したと述べている。クラスターは128GPUから
+- **注文する前に、プロバイダー自身のページで最新の料金と最短期間を調べてください。**
+- 1. 必要なモデルの大きさを決め、上の適合表からVRAMのクラスを選びます。
+- 2. プロバイダーのページを開き、GPU、所在地、最短期間を正確に調べます。
+- 3. Cherry Servers：順番待ちのGPUはリストへの登録が必要です。「Configure Server」のモデルは注文できます。
+- 4. Database Mart：プランと契約期間を選びます。月額は契約期間で変わります。
+- 5. CUDO Compute：クラスターのページの問い合わせフォームに入力します。営業との話し合いになります。
+- 6. LumaDock：サイトを開き、プラン、料金、所在地、返金条件をご自身で調べます。
+- **期間固定が合わない場合は、時間課金のサービス、大手クラウド、ハードウェアの購入があります。**
+- **国内データセンターのGPUサーバー：** ソフトバンクの[AIデータセンター GPUサーバー](https://www.softbank.jp/biz/services/ai/ai-data-center/)は、同社のページによるとA100を1枚から1分単位で利用でき、サーバーとストレージはすべて日本国内のデータセンターにあり、ISO 27001の第三者認証を取得しているとのことです（2026年12月23日に読み取った内容）。さくらインターネットの[高火力](https://www.sakura.ad.jp/services/koukaryoku/)は、国内データセンターのH100・H20
+- **Hetznerの専用GPUサーバー：** [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu)（2026年12月23日に読み取った内容）によると、GEX45（RTX PRO 4000、24GB）は月214.00ユーロにセットアップ費用209.00ユーロ、GEX63（RTX PRO 6000、96GB）は月999.00ユーロにセットアップ費用999.00ユーロで、いずれも付加価値税抜き、ヘルシンキです。
+- **地域クラウドの時間課金GPU：** [Vultr、DigitalOcean、UpCloudのGPUクラウド](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)。
+- **マーケットプレイスの時間単位料金：** [Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)。
+- **借りるか買うか：** [GPUクラウドのレンタルとオンプレ購入の比較](/ja/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai)。
+- **サーバーを買う：** [エンタープライズGPUサーバー購入ガイド](/ja/local-llms/enterprise-gpu-server-buying-guide-2026)。
+- **カードを複数使う：** [マルチGPUのローカルLLM](/ja/local-llms/multi-gpu-local-llms)。
+- **PromptQuorumは、このページのどのサーバーも借りておらず、計測も実機テストもしていません。** すべて2026年12月23日に各社の公式ページから読み取った内容です。
+- **プロバイダーの記載：** GPUモデル、料金、課金条件、所在地、返金・SLAの条件、セキュリティに関する記載。[Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)、[Database Mart](https://www.databasemart.com/gpu-server)、[CUDO Compute](https://docs.cudocompute.com/)の各ページから読み取りました。規約、SLA、プライバシーのページがある場合はそれも含みます。
+- **読み取れなかったもの：** 公式ページがHTTP 403を返したLumaDock、CUDO ComputeのSLAページ、404を返したDatabase Martの利用規約。
+- **PromptQuorumの評価：** スコアカード、時間課金と月額の計算、VRAM適合表（このサイトの早見表からの計算）、借りる・見送るの判断ガイド。
+- **計測していないもの：** 稼働率、ネットワーク速度、サポートの応答時間、トークン毎秒。
+- CUDO Computeは今もGPUを時間単位で貸していますか？
+- CUDO Computeのドキュメントは、公開オンデマンドプラットフォームを2026年3月31日に終了したと述べ、クラスターのページは導入が128GPUから問い合わせフォーム経由だと記しています（2026年12月23日に読み取った内容）。
+- 同社ページ（2026年12月23日に読み取った内容）によると、ドル表示の切替で、A100 80GBは1時間2.160ドルから（月1,516.00ドル）、A40 48GBは0.733ドル、A10 24GBは0.474ドル、A2 16GBは0.218ドルからです。初期表示はユーロです。順番待ちのモデルが複数あります。
+- Cherry Serversのデータセンターはどこで、提供までどのくらいかかりますか？
+- トップページはリトアニア、アムステルダム、シカゴ、シンガポール、ストックホルム、フランクフルト、東京を掲載しています。GPUページに表示されるのはリトアニアのみで、どのGPUがどこにあるかは記載がありません。提供時間は「最大24時間」と「希望の地域によって24〜72時間」の両方が記載されています。
+- 利用規約によると、規約に違反していない顧客は注文から15日以内に返金を申請でき、セットアップ費用、特別仕様の部品、第三者ライセンスは差し引かれます。残りの前払い固定期間は、書面で別段の合意がない限り返金されません。トップページは15日間の返金保証を宣伝しています（2026年12月23日に読み取った内容）。
+- GPU MartはDatabase Martと同じですか？
+- gpu-mart.comによると、GPU Martは2005年創業でテキサス州リーグシティに所在するDatabase Mart LLCのブランドで、databasemart.comも同社のブランドの1つとして掲載しています（2026年12月23日に読み取った内容）。両サイトは同じ会社のGPUサーバーを販売しています。
+- Database Martのプランデータでは、Enterprise Dedicated H100 80GBは1か月契約で月2,599ドル、3か月契約で2,399ドル、12か月契約で2,199ドル、24か月契約で2,099ドルです（2026年12月23日に読み取った内容）。プランカードには24か月契約の値が表示されます。
+- Database MartのGPUサーバーはどこにあり、何を約束していますか？
+- 掲載されている37のプランはすべて米国で、データセンターのページはテキサス州ダラスとミズーリ州カンザスシティを挙げています。SLAページは稼働率99.9%でクレジットのみ、プライバシーポリシーはGDPRなど米国外のデータ保護の枠組みへの適合を表明しないと述べています（2026年12月23日に読み取った内容）。
+- レンタルのGPUサーバーで70Bモデルは動きますか？
+- 70BモデルのQ4_K_Mは、このサイトのVRAM早見表によると約44GBのVRAMが必要です。48GBのカードはぎりぎり、80GBのカード（A100、H100）なら余裕を持って動きます。これはVRAMの計算で、速度の実測ではありません。
+- LumaDockのGPU VPSプランについて何が読み取れましたか？
+- 何も読み取れませんでした。公式ページがHTTP 403を返したため、PromptQuorumはプラン、料金、所在地、条件について何も述べません。規約と返金ポリシーはご自身でお読みください。
+- GPUサーバーは時間課金のクラウドGPUより安いですか？
+- GPUが月の大半で稼働している場合のみです。Cherry Serversの掲載料金では、PromptQuorumの計算で損益分岐点はA2、A10、A40が月およそ584〜590時間、A100が約702時間で、それ未満なら時間課金のほうが安くなります。Database Martは月額契約を掲載しており、読んだページに時間単価はありませんでした。料金は2026年12月23日に読み取った各社のページの値で、スコアはPromptQuorumの評価です。
+- [おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — このページが属するハブ
+- [Vultr、DigitalOcean、UpCloudのGPUクラウド](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 時間課金の地域GPUクラウド
+- [RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing) — 時間課金の2つのマーケットプレイス
+- [購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — レンタルが割に合わなくなる境目
+- [ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm) — モデルの大きさに合うカードを選ぶ
+- [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) — レンタルサーバーでモデルを動かす
+- 専用GPUサーバーホスティング2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）、LumaDock
+- GPUサーバーホスト4社を、2026年12月23日に読み取った公式ページから比較しました。CUDO Computeは公開オンデマンドプラットフォームを2026年3月31日に終了したと述べています。Cherry ServersはA100 80GBを1時間2.160ドルから掲載し、Database Mart（GPU Martとしても販売）はH100 80GBを1か月契約で月2,599ドル、24か月契約で月2,099ドルと掲載しています。LumaDockのページは読み取れませんでした。評価は各社の採点項目の平均（それぞれ4、5、4項目で、4.0、7.0、8.0 / 10）で、PromptQuorum
+- GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）与 LumaDock
+- GPU服务器托管2026：Cherry Servers等对比
+- GPU 服务器托管是指按固定期限租用一整台 GPU 机器（独享服务器、裸金属或 GPU VPS），而不是像[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)那样按小时付费。本页依据各家官方页面（读取于 2026 年 12 月 23 日）比较四家托管商：CUDO Compute、Cherry Servers、Database Mart（其官网称 GPU Mart 是旗下品牌之一）和 LumaDock。结果并不一致。CUDO Compute 称其公共按需平台已于 2026 年 3 月 31 日关闭，现在通过销售表单出售 GPU 集
+- GPU服务器托管对比：Cherry Servers A100 每小时 $2.160 起，Database Mart（GPU Mart）H100 每月 $2,099 起，CUDO 仅提供集群。
+- 2026 年独享 GPU 服务器：CUDO Compute 称已关闭公共按需平台，Cherry Servers 和 Database Mart（GPU Mart）公布价格，LumaDock 无法读取。
+- 想为 LLM 推理或微调租用固定期限 GPU 服务器的开发者和小团队
+- **据各家官方页面（读取于 2026 年 12 月 23 日），Cherry Servers 列出 A100 80GB 每小时 $2.160 起（需排队），Database Mart（亦以 GPU Mart 名义销售）列出 H100 80GB 24 个月期每月 $2,099 起。** CUDO Compute 称已关闭按需平台。
+- 该选哪家 GPU 服务器托管商：CUDO、Cherry Servers、Database Mart（GPU Mart）还是 LumaDock？
+- 据各家官方页面（读取于 2026 年 12 月 23 日）：Cherry Servers 适合按小时或固定期限的独享服务器，其条款给出 15 天退款申请期，但多数 GPU 型号需排队。Database Mart（亦以 GPU Mart 名义销售）列出 37 个 GPU 套餐（RTX 5060 到 H100，仅限美国），按月期限计费；其 SLA 页面写明 99.9% 可用性，但补偿仅为抵扣额度。CUDO Compute 称其公共按需平台已于 2026 年 3 月 31 日关闭，因此只适合 128 块 GPU 及以上的集群。LumaDock 的页面无法读取。PromptQuorum 没有测试过这些
+- CUDO Compute：其文档称公共按需平台已于 2026 年 3 月 31 日关闭；集群 128 块 GPU 起，通过销售表单咨询，未公布价格
+- Cherry Servers：A100 80GB 每小时 $2.160 起（每月 $1,516.00，需排队），A2 16GB 每小时 $0.218 起；页面默认显示欧元，美元数值来自其货币切换
+- Database Mart（GPU Mart）：美国 37 个 GPU 套餐；H100 80GB 1 个月期每月 $2,599，24 个月期每月 $2,099；RTX 5090 32GB VPS 24 个月期每月 $419
+- LumaDock：官方页面返回 HTTP 403，无法读取，因此不对其套餐作任何说明
+- 所有评分均为 PromptQuorum 依据各家官方页面作出的评估，不是实验室实测
+- CUDO Compute 的文档称其公共按需平台已于 2026 年 3 月 31 日关闭，而 Cherry Servers 和 Database Mart（亦以 GPU Mart 名义销售）以公布的价格出租独享 GPU 服务器，LumaDock 的页面无法读取。
+- GPU 服务器托管商把一整台带显卡的机器按固定期限出租，通常为一个月或更久，而不是按小时计费。这适合全天运行的模型，不适合短期实验，因为无论 GPU 是否繁忙，你都要为这段时间付费。
+- 快速决策指南。PromptQuorum 依据各家官方页面（读取于 2026 年 12 月 23 日）的评估：Cherry Servers 和 Database Mart 是这里仅有的两家价格可读的选项；CUDO Compute 只面向大型集群。
+- 你的模型或 API 大部分时间都在运行，固定月费比按小时计费更划算
+- 你想要独享服务器，Cherry Servers 将其描述为由一位用户独享全部硬件的私有机器
+- 你想要在欧盟设有站点的服务商（Cherry Servers 列出立陶宛、斯德哥尔摩、阿姆斯特丹和法兰克福；GPU 页面未说明哪种 GPU 在哪里）
+- 你想要按月期限、型号选择丰富的托管商（Database Mart 列出 37 个套餐）
+- 你只需要几小时的 GPU；请改用按小时租用，参见[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)
+- 你以为 CUDO Compute 可以按需租用单块 GPU：其文档称公共按需平台已于 2026 年 3 月 31 日关闭
+- 你需要立即交付：Cherry Servers 的 GPU 页面按地区同时给出“最长 24 小时”和“24 至 72 小时”
+- 你需要按欧盟数据保护条款处理数据：Database Mart 的隐私政策称其不声明符合 GDPR 等美国以外的框架
+- 你需要 LumaDock 的套餐和价格：其官方页面无法读取
+- **PromptQuorum 依据各家官方页面（读取于 2026 年 12 月 23 日）的评估。这不是实验室实测；PromptQuorum 没有租用或测试这些服务器。** 评分衡量的是想在租用 GPU 服务器上运行 LLM 的人的适配度，因此只卖集群的服务商在自助类标准上得分较低。LumaDock 因官方页面无法读取而未评分。
+- PromptQuorum 的评估，不是实验室实测。可靠性（可用性、网络速度、实际吞吐）没有测量，因此不评分；Database Mart 的 SLA 页面已读，但 SLA 文本是承诺，不是实绩证明。总分（仅计已评分项）是已评分项的平均值并四舍五入：CUDO 和 Database Mart 为四项（支持 / 文档未评估），Cherry 为五项。
+- CUDO Compute：其[文档](https://docs.cudocompute.com/)称公共按需平台已于 2026 年 3 月 31 日关闭；集群 128 块 GPU 起，通过咨询表单，未公布价格
+- Cherry Servers：GPU“起”价在其美元切换下从 $0.218/小时（A2）到 $2.160/小时（A100）；多数型号需排队；条款给出附条件的 15 天退款申请期
+- Database Mart（GPU Mart）：37 个 GPU 套餐，仅限美国，按 1、3、12、24 个月期限计月费；H100 在 1 个月期为每月 $2,599，24 个月期为每月 $2,099
+- 按 Cherry 列出的价格，多数显卡每月约 584 至 590 小时以上，月付才比按小时更便宜（A100 为 702 小时），为 PromptQuorum 的计算
+- LumaDock：官方页面返回 HTTP 403，无法读取，因此不涉及套餐和价格
+- 据本站的 [VRAM 速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)，70B 模型在 Q4 下约需 44 GB 显存，所以 48 GB 或 80 GB 的卡可以放下
+- 价格来自各家官方页面（读取于 2026 年 12 月 23 日），变动频繁
+- **想要按小时或固定期限、可选 GPU 的独享服务器，并希望服务商在欧盟设有站点（哪个站点放哪种 GPU 未说明），选 Cherry Servers；想在美国按月期限租用型号丰富的 GPU（37 个套餐），选 Database Mart（亦以 GPU Mart 名义销售）。** 两家都公布价格，开发者无需销售沟通即可下单。据其服务条款，Cherry Servers 受理下单后 15 天内的退款申请，但其 A100、A40、A10 和 A16 条目显示需排队。Database Mart 列出最高到 H100 和 RTX Pro 6000 96 GB 的显卡；其套餐数据显示 H100 在 1 个月
+- **GPU 服务器托管商给你一台固定期限的机器，而不是共享资源池里按小时切出的一份。** 用灵活性换更低的固定费率。按小时的对比请看[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)表。
+- **独享服务器：** 一整台物理机归你使用，没有虚拟化。Cherry Servers 将每台服务器描述为由一位用户独享全部硬件的私有机器。
+- **集群：** 由服务商连接并运营的大量 GPU。CUDO Compute 出售此类服务，128 块 GPU 起。
+- **计费模式：** Cherry Servers 列出按小时和固定期限计费。Database Mart 列出 1、3、12、24 个月期限，期限越长月费越低。请查看各套餐的最短期限：其 RTX Pro 4000、5000、6000 VPS 套餐只有 3、12、24 个月期限。
+- **交付：** Cherry Servers 的 GPU 页面一处写“最长 24 小时”，另一处写“视所选地区 24 至 72 小时”，其首页则宣传预配置服务器 12 分钟部署。Database Mart 总体宣传最快 15 分钟部署，没有按套餐的时间。
+- **标价之外的费用：** Database Mart 的套餐页面对附加项列出一次性 $39 开通费；下文的替代方案 Hetzner 对其 GPU 价格页上的 GPU 服务器收取开通费。Cherry Servers 和 Database Mart 的 GPU 页面都没有说明价格是否含增值税，下单前请核对账单总额。
+- **下列每个数字都来自服务商自己的页面（读取于 2026 年 12 月 23 日），以美元计。** Cherry Servers 默认显示欧元，美元数值在货币切换之后；表格使用美元数值，下方条目给出欧元价格。Cherry 的费率是“起”价。Database Mart 的套餐数据按期限（1、3、12、24 个月）给出月费，套餐卡片上的价格等于 24 个月期的数值；表格先列 24 个月期价格，再列 1 个月期价格。与其他托管商的按小时租用对比，请看 [Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)和[购买与租用成本
+- $2.160/小时，$1,516.00/月，需排队
+- $1,559/月（24 个月），$1,699（1 个月）
+- $2,099/月（24 个月），$2,599（1 个月）
+- Cherry Servers 默认欧元视图：A100 80GB 每小时 €2.019 或每月 €1,416.82 起，A40 每小时 €0.685 或每月 €403.98，A10 每小时 €0.443 或每月 €259.00，A2 每小时 €0.204 或每月 €119.00。这四款中只有 A2 显示“Configure Server”，其余三款显示“Join waiting list”。
+- Cherry Servers 还列出三款可选 GPU 的基础服务器（AMD Ryzen 7700X、AMD EPYC 7402P、Intel Gold 6230R），均为每小时 €0.272 或每月 €135.15 起（$0.291/小时，$144.61/月）；Ryzen 最多 1 块 GPU，EPYC 最多 2 块。
+- Database Mart 还列出多 GPU 套餐，例如 24 个月期的 2x RTX 4090 每月 $729，2x RTX 5090 每月 $859，4x A100 40GB 每月 $1,899。页面上其他一些套餐显示带划线原价的促销价，比较前请先确认期限。
+- 按 Cherry 列出的费率比较小时与月付（PromptQuorum 的计算）：A100 每小时 $2.160 用满 730 小时为 $1,576.80，而列出的月价为 $1,516.00，包月约省 4%。A2、A10、A40 的月价约为 730 小时费用的 80%。因此月付只有在这几款卡每月约 584 至 590 小时以上、A100 每月 702 小时以上时才更划算。
+- 据 gpu-mart.com，GPU Mart 是 Database Mart LLC 的品牌；[databasemart.com](https://www.databasemart.com/gpu-server) 和 [gpu-mart.com](https://www.gpu-mart.com/) 上的套餐属于同一家公司。
+- LumaDock：官方页面返回 HTTP 403，无法读取，因此不给出价格；请直接查看 [lumadock.com](https://lumadock.com/)。
+- CUDO Compute 没有列出价格；平台关闭之前的旧 CUDO 博客文章不作为当前价格使用。
+- **显存决定模型大小，本站的 [VRAM 速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)给出 DeepSeek-R1 蒸馏模型在 Q4_K_M 量化下约为 9.5 GB（14B）、20.5 GB（32B）和 44 GB（70B）。** 这些数字是权重加一点余量；长上下文需要更多。通用方法请看[本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm)。
+- PromptQuorum 基于显存计算的评估，不是实测基准：因为 PromptQuorum 没有测试这些服务器，所以不给出每秒 token 数。
+- 租用的服务器运行的软件与本地机器相同。想先试模型，请按[如何安装 Ollama](/zh/local-llms/how-to-install-ollama)操作；需要共享的 API 服务器，请看 [vLLM 详解](/zh/power-local-llm/vllm-explained)。
+- 两块 24 GB 的卡并不等于一块 48 GB 的卡：模型必须拆分到多块 GPU 上，会增加配置工作。模型大于显存时，某些运行时会溢出到系统内存，使生成变慢；PromptQuorum 没有测量慢多少。
+- **固定期限的 GPU 服务器适合长时间运行的工作负载；短期实验在别处按小时计费更便宜。**
+- **常开的推理 API：** 一个 14B 到 70B 的模型全天为内部工具提供服务，固定月费便于预估。
+- **长时间微调：** 在单块 48 GB 到 96 GB 的卡上跑数天的任务，按小时计费同样会累积成高额。
+- **用于敏感测试的私有 GPU：** 一整台机器只给一位客户，正如 Cherry Servers 对其独享服务器的描述（不是数据保护保证，见风险与信任）。
+- **大型集群训练：** CUDO Compute 适用的主要场景，通过其销售流程，128 块 GPU 起。
+- **不适合：** 只需要几小时 GPU，或突发的并行任务；按小时计费的服务商更合适。服务器停机后仍在计费是常见的意外，请查看各套餐在空闲时如何收费。
+- **只列事实，来自服务商自己的页面（读取于 2026 年 12 月 23 日）。** PromptQuorum 没有测试可用性和支持，也没有读完每家服务商网站的所有页面。
+- **退款，Cherry Servers：** 据其服务条款，未违反条款的客户可在下单后 15 天内申请退款，Cherry 承诺在 7 天内支付，但会扣除开通费、非标准部件和第三方许可费。条款称，除非书面另有约定，剩余的预付固定期限不退款。其首页宣传 15 天退款保证；GPU 页面没有这样的说明。
+- **计费，Cherry Servers：** 按小时和固定期限计费；20 多种支付方式，包括加密货币；退款以所付币种退回。条款称，以加密货币付款的新客户购买最低价服务器，需要身份验证或充值 100 欧元。
+- **SLA 与抵扣额度，Database Mart：** 其 SLA 页面写明网络和平台可用性 99.9%；补偿是服务抵扣额度（所定义额外停机时间的三倍，上限为受影响服务的月费），仅用于以后的账单，不以现金支付；索赔须在 8 个工作日内提出。排除项包括计划内维护和客户配置的 AI/ML 工作负载。套餐页面没有退款政策，其服务条款页面返回 404。
+- **计费，CUDO Compute：** 未公布价格；其服务条款称，除非另有约定，适用英格兰和威尔士法律，承诺以订单或 SLA 文件为准。SLA 页面未读。
+- **硬件在哪里：** Cherry Servers 首页列出立陶宛、阿姆斯特丹、芝加哥、新加坡、斯德哥尔摩、法兰克福和东京，但其 GPU 页面只显示立陶宛旗帜；Database Mart 的数据中心页面列出得克萨斯州达拉斯和密苏里州堪萨斯城，未标明等级或认证；CUDO Compute 称在北美、欧洲、英国和中东北非拥有获 ISO 27001 认证的设施。
+- **公司与适用法律，Cherry Servers：** 其条款写明 UAB“Cherry servers”是注册地在希奥利艾的立陶宛公司，适用立陶宛法律，在维尔纽斯仲裁（消费者除外）。
+- **数据处理，Cherry Servers：** 称每台服务器都是私有机器，默认有 DDoS 防护，GPU 页面提到备份存储；但其服务条款称 Cherry Servers 不提供备份服务，备份由客户自己负责，请确认哪一条适用于你的服务器。
+- **数据处理，Database Mart：** 其隐私政策称 Database Mart LLC 是依美国法律运营的美国公司，不声明符合 GDPR 等美国以外的数据保护框架，也不提供数据处理附录。它称不会为营销目的向第三方出售、出租或共享客户内容，仅在支持、违规或法律要求时才会访问。
+- **数据处理，CUDO Compute：** 在其[集群页面](https://www.cudocompute.com/products/clusters)称有符合 GDPR 的运营和强制的主权数据驻留（供应商自述，PromptQuorum 未验证；你的使用是否合规 GDPR，取决于你作为数据控制者自身的义务）。
+- **LumaDock：** 页面无法读取（HTTP 403），因此本页不涉及其数据处理、站点或退款。把数据迁过去之前，请自行阅读其条款。
+- 在读完隐私政策和数据处理条款之前，不要把受监管数据或个人数据放到任何托管商上。这不是法律建议。
+- Cherry Servers：按小时或固定期限计费，列有欧盟站点（GPU 位置未说明），条款中有 15 天退款申请期
+- Database Mart（GPU Mart）：公布 37 个 GPU 套餐，从 RTX 5060 到 H100，在线下单，并写明 99.9% SLA
+- 独享服务器：Cherry Servers 将每台描述为一位客户独享的私有机器
+- Cherry Servers：多数列出的 GPU 型号需排队，按地区交付从“最长 24 小时”到“24 至 72 小时”
+- Database Mart：站点仅在美国，隐私政策未作 GDPR 声明，SLA 补偿是抵扣额度而非现金
+- CUDO Compute：称公共按需平台已于 2026 年 3 月 31 日关闭；集群 128 块 GPU 起
+- **下单前，请在服务商自己的页面上核对当前价格和最短期限。**
+- 1. 先确定所需的模型大小，再根据上面的适配表选择显存档位。
+- 2. 打开服务商页面，核对确切的 GPU、位置和最短期限。
+- 3. Cherry Servers：标有排队的 GPU 需要加入等待名单；显示“Configure Server”的型号可以下单。
+- 4. Database Mart：选择套餐和计费期限；月费随期限变化。
+- 5. CUDO Compute：填写集群页面上的咨询表单，会有销售沟通。
+- 6. LumaDock：打开网站，自行核对套餐、价格、位置和退款条款。
+- **如果固定期限不合适，还有按小时计费的选项、更大的云和直接购买硬件。**
+- **Hetzner 独享 GPU 服务器：** 据 [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu)（读取于 2026 年 12 月 23 日），GEX45（RTX PRO 4000，24 GB）每月 €214.00，开通费 €209.00；GEX63（RTX PRO 6000，96 GB）每月 €999.00，开通费 €999.00；均不含增值税，位于赫尔辛基。
+- **地区云服务商按小时的 GPU 云：** [Vultr、DigitalOcean 和 UpCloud 的 GPU 云](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)。
+- **按小时计价的市场：** [Vast.ai 点评](/zh/power-local-llm/vast-ai-review)。
+- **租用还是购买：** [租用 GPU 云与自建本地部署的对比](/zh/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai)。
+- **不止一块卡：** [多 GPU 本地 LLM](/zh/local-llms/multi-gpu-local-llms)。
+- **PromptQuorum 没有租用、测量或实际测试本页的任何服务器。** 一切均读取自各服务商的官方页面（读取于 2026 年 12 月 23 日）。
+- **服务商自述：** GPU 型号、价格、计费条款、位置、退款和 SLA 条款以及安全说明，读取自 [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)、[Database Mart](https://www.databasemart.com/gpu-server) 和 [CUDO Compute](https://docs.cudocompute.com/)，包括其条款、SLA 和隐私页面（如有）。
+- **未读取：** 官方页面返回 HTTP 403 的 LumaDock、CUDO Compute 的 SLA 页面，以及返回 404 的 Database Mart 服务条款。
+- **PromptQuorum 的评估：** 评分卡、小时与月付的计算、显存适配表（根据本站速查表计算）以及适合使用或建议跳过的指引。
+- **未测量：** 可用性、网络速度、支持响应时间和每秒 token 数。
+- CUDO Compute 的文档称其公共按需平台已于 2026 年 3 月 31 日关闭，集群页面称部署从 128 块 GPU 起，通过咨询表单（读取于 2026 年 12 月 23 日）。
+- 据其页面（读取于 2026 年 12 月 23 日），在美元切换下，Cherry Servers 的“起”价为：A100 80GB 每小时 $2.160（每月 $1,516.00），A40 48GB 每小时 $0.733，A10 24GB 每小时 $0.474，A2 16GB 每小时 $0.218；默认视图为欧元。多个型号需排队。
+- Cherry Servers 的数据中心在哪里，交付有多快？
+- Cherry Servers 首页列出立陶宛、阿姆斯特丹、芝加哥、新加坡、斯德哥尔摩、法兰克福和东京；GPU 页面只显示立陶宛，没有说明哪种 GPU 在哪里。交付方面，其 GPU 页面同时写有“最长 24 小时”和“视所选地区 24 至 72 小时”。
+- 据其服务条款，未违反条款的客户可在下单后 15 天内申请退款，扣除开通费、非标准部件和第三方许可费；除非书面另有约定，剩余的预付固定期限不退款。其首页宣传 15 天退款保证（读取于 2026 年 12 月 23 日）。
+- GPU Mart 和 Database Mart 是同一家吗？
+- 据 gpu-mart.com，GPU Mart 是 Database Mart LLC 的品牌，该公司成立于 2005 年，地址在得克萨斯州联盟城（League City），databasemart.com 也把它列为旗下品牌之一（读取于 2026 年 12 月 23 日）。两个网站都在这同一家公司名下销售 GPU 服务器。
+- Database Mart 的套餐数据列出 Enterprise Dedicated H100 80GB：1 个月期每月 $2,599，3 个月期 $2,399，12 个月期 $2,199，24 个月期 $2,099（读取于 2026 年 12 月 23 日）。套餐卡片显示的是 24 个月期数值。
+- Database Mart 的 GPU 服务器在哪里，它承诺了什么？
+- 列出的 37 个套餐全部在美国；其数据中心页面列出得克萨斯州达拉斯和密苏里州堪萨斯城。SLA 页面写明 99.9% 可用性，补偿仅为抵扣额度；隐私政策称其不声明符合 GDPR 等美国以外的数据保护框架（读取于 2026 年 12 月 23 日）。
+- 据本站的显存速查表，70B 模型在 Q4_K_M 下约需 44 GB 显存，所以 48 GB 的卡较紧，80 GB 的卡（A100、H100）有余量。这是显存计算，不是速度测量。
+- 关于 LumaDock 的 GPU VPS 套餐能读取到什么？
+- 什么都没有。其官方页面返回 HTTP 403，无法读取，因此 PromptQuorum 不对其套餐、价格、位置或条款作任何说明。请自行阅读其条款和退款政策。
+- 只有在 GPU 每月大部分时间都在忙时才便宜。按 Cherry Servers 列出的费率，PromptQuorum 的计算把盈亏平衡点定在 A2、A10 和 A40 每月约 584 至 590 小时、A100 约 702 小时；低于这个时长，按小时计费更便宜。Database Mart 列出按月期限，所读页面上没有小时费率。价格来自各服务商的页面（读取于 2026 年 12 月 23 日）；评分是 PromptQuorum 的评估。
+- [最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers) — 本页所属的枢纽页
+- [Vultr、DigitalOcean 和 UpCloud 的 GPU 云](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 按小时的地区 GPU 云
+- [云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour) — 按小时价格对比
+- [购买与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 租用何时不再划算
+- [本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm) — 让模型大小匹配显卡
+- [vLLM 详解](/zh/power-local-llm/vllm-explained) — 把模型作为 API 提供
+- GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）与 LumaDock
+- 依据四家 GPU 服务器托管商的官方页面（读取于 2026 年 12 月 23 日）所作的比较。CUDO Compute 称其公共按需平台已于 2026 年 3 月 31 日关闭；Cherry Servers 列出 A100 80GB 每小时 $2.160 起；Database Mart（亦以 GPU Mart 名义销售）列出 H100 80GB 1 个月期每月 $2,599、24 个月期 $2,099；LumaDock 的页面无法读取。评分是各服务商已评分标准的平均值（分别为 4、5、4 项；4.0、7.0、8.0 分，满分 10），为 PromptQuorum 的评估，不是实测。
+- 전용 GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart(GPU Mart), LumaDock
+- GPU 서버 호스팅 2026: Cherry·Database Mart
+- GPU 서버 호스팅은 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)처럼 시간 단위로 내는 대신, GPU 서버 한 대(전용 서버, 베어메탈 또는 GPU VPS)를 고정 기간으로 빌리는 방식입니다. 이 페이지는 2026년 12월 23일에 읽은 각 사 공식 페이지를 바탕으로 CUDO Compute, Cherry Servers, Database Mart(공식 사이트에 따르면 GPU Mart는 이 회사의 브랜드 중 하나), LumaDock 네 곳을 비교합니다. 결과는 고
+- GPU 서버 호스팅 비교: Cherry Servers A100은 시간당 $2.160부터, Database Mart(GPU Mart) H100은 월 $2,099부터, CUDO는 클러스터 전용입니다.
+- 2026 전용 GPU 서버: CUDO Compute는 공개 온디맨드 종료를 밝혔고, Cherry Servers와 Database Mart(GPU Mart)는 가격을 공개하며, LumaDock은 읽을 수 없었습니다.
+- LLM 추론이나 파인튜닝용으로 기간 고정형 GPU 서버를 찾는 개발자와 소규모 팀
+- **각 사 공식 페이지(2026년 12월 23일에 읽은 내용)에 따르면 Cherry Servers는 A100 80GB를 시간당 $2.160부터(대기 목록), Database Mart(GPU Mart로도 판매)는 H100 80GB를 24개월 약정 월 $2,099부터 게시합니다.** CUDO Compute는 온디맨드를 종료했다고 밝혔습니다.
+- 어떤 GPU 서버 호스트를 써야 할까요: CUDO, Cherry Servers, Database Mart(GPU Mart), LumaDock?
+- 각 사 공식 페이지(2026년 12월 23일에 읽은 내용)에 따르면, Cherry Servers는 시간 단위 또는 기간 고정 전용 서버에 맞고 약관에 15일 환불 신청 기간이 있지만 대부분의 GPU 모델이 대기 목록에 있습니다. Database Mart(GPU Mart로도 판매)는 37개 GPU 플랜(RTX 5060부터 H100까지, 미국 전용)을 월 단위 약정으로 게시하고, SLA 페이지는 가동률 99.9%를 밝히지만 보상은 크레딧뿐입니다. CUDO Compute는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔으
+- CUDO Compute: 문서에 따르면 공개 온디맨드 플랫폼은 2026년 3월 31일 종료. 클러스터는 128 GPU부터 영업 양식으로 문의, 가격 비공개
+- Cherry Servers: A100 80GB는 시간당 $2.160부터(월 $1,516.00, 대기 목록), A2 16GB는 시간당 $0.218부터. 페이지 기본 표시는 유로이고 달러 값은 통화 전환 값입니다
+- Database Mart(GPU Mart): 미국 내 37개 GPU 플랜. H100 80GB는 1개월 약정 월 $2,599, 24개월 약정 월 $2,099. RTX 5090 32GB VPS는 24개월 약정 월 $419
+- LumaDock: 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 플랜에 대해 아무것도 주장하지 않습니다
+- 모든 점수는 각 사 공식 페이지를 바탕으로 한 PromptQuorum의 평가이며 실험실 실측이 아닙니다
+- CUDO Compute 문서는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔고, Cherry Servers와 Database Mart(GPU Mart로도 판매)는 공개 가격으로 전용 GPU 서버를 빌려주며, LumaDock 페이지는 읽을 수 없었습니다.
+- GPU 서버 호스트는 그래픽카드가 달린 서버 한 대를 시간 단위 과금 대신 보통 한 달 이상의 고정 기간으로 빌려줍니다. 하루 종일 도는 모델에는 맞습니다. 짧은 실험에는 맞지 않습니다. GPU가 놀고 있어도 그 기간만큼 요금을 내기 때문입니다.
+- 빠른 판단 가이드입니다. 2026년 12월 23일에 읽은 각 사 공식 페이지를 바탕으로 한 PromptQuorum의 평가에서, 가격을 읽을 수 있는 곳은 Cherry Servers와 Database Mart 두 곳이고 CUDO Compute는 대형 클러스터 전용입니다.
+- 모델이나 API가 하루 대부분 돌아서 월 정액이 시간 과금보다 유리한 경우
+- 전용 서버가 필요한 경우. Cherry Servers는 사용자 한 명이 모든 하드웨어를 쓰는 개인 서버라고 설명합니다
+- EU 거점이 있는 업체를 원하는 경우(Cherry Servers는 리투아니아, 스톡홀름, 암스테르담, 프랑크푸르트를 게시하며 어떤 GPU가 어디에 있는지는 GPU 페이지에 없습니다)
+- 월 단위 약정으로 GPU 선택 폭이 넓은 곳을 원하는 경우(Database Mart는 37개 플랜 게시)
+- GPU가 몇 시간만 필요한 경우. 시간 단위로 빌리십시오. [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)를 참고하십시오
+- CUDO Compute에서 GPU 한 장을 온디맨드로 빌릴 수 있다고 기대한 경우. 문서에 따르면 공개 온디맨드 플랫폼은 2026년 3월 31일 종료되었습니다
+- 즉시 사용이 필요한 경우. Cherry Servers의 GPU 페이지는 지역에 따라 "최대 24시간"과 "24~72시간"을 모두 안내합니다
+- 데이터를 EU 개인정보 보호 조건으로 처리해야 하는 경우. Database Mart의 개인정보 처리방침은 GDPR 같은 미국 밖의 체계에 대한 준수를 표명하지 않는다고 밝힙니다
+- LumaDock의 플랜과 가격이 필요한 경우. 공식 페이지를 읽을 수 없었습니다
+- **2026년 12월 23일에 읽은 각 사 공식 페이지를 바탕으로 한 PromptQuorum의 평가입니다. 실험실 실측이 아니며 PromptQuorum은 이 서버들을 빌리거나 벤치마크하지 않았습니다.** 임대 GPU 서버에서 LLM을 돌리려는 사람에게 얼마나 맞는지로 점수를 매겼기 때문에, 클러스터만 파는 업체는 셀프서비스 항목에서 낮게 나옵니다. LumaDock은 공식 페이지를 읽을 수 없어 점수를 매기지 않았습니다.
+- PromptQuorum의 평가이며 실험실 실측이 아닙니다. 신뢰성(가동률, 네트워크 속도, 실제 처리량)은 측정하지 않았으므로 점수가 없습니다. Database Mart의 SLA 페이지는 읽었지만 SLA 문구는 약속일 뿐 실적 증거가 아닙니다. 종합(점수 항목만)은 점수를 매긴 항목의 평균을 반올림한 값입니다. CUDO와 Database Mart는 4개 항목(지원 / 문서는 평가 안 함), Cherry는 5개 항목입니다.
+- CUDO Compute: [문서](https://docs.cudocompute.com/)에 따르면 공개 온디맨드 플랫폼은 2026년 3월 31일 종료. 클러스터는 128 GPU부터 문의 양식으로, 가격 비공개
+- Cherry Servers: GPU "from" 요금은 달러 전환 기준 A2 시간당 $0.218부터 A100 $2.160까지. 대부분 모델이 대기 목록이며 약관에 조건부 15일 환불 신청 기간이 있음
+- Database Mart(GPU Mart): 37개 GPU 플랜, 미국 전용, 1·3·12·24개월 약정별 월 요금. H100은 1개월 약정 월 $2,599, 24개월 약정 월 $2,099
+- Cherry의 게시 요금으로 계산하면 월정액이 시간 과금보다 유리해지는 것은 대부분의 카드에서 월 약 584~590시간 이상(A100은 702시간 이상)일 때입니다(PromptQuorum의 계산)
+- LumaDock: 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 플랜과 가격은 다루지 않음
+- 이 사이트의 [VRAM 요약표](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)에 따르면 70B 모델의 Q4는 약 44GB의 VRAM이 필요하므로 48GB 또는 80GB 카드에 들어갑니다
+- 가격은 2026년 12월 23일에 읽은 각 공식 페이지의 값이며 자주 바뀝니다
+- **시간 단위 또는 기간 고정 전용 서버에 GPU를 선택 사항으로 붙이고 EU 거점이 있는 업체(어느 거점에 어떤 GPU가 있는지는 안내 없음)를 원하면 Cherry Servers, 미국에서 월 단위 약정으로 넓은 GPU 선택 폭(37개 플랜)을 원하면 Database Mart(GPU Mart로도 판매)입니다.** 두 곳 모두 가격을 공개하고 영업 통화 없이 개발자가 주문할 수 있습니다. 서비스 약관에 따르면 Cherry Servers는 주문 후 15일 이내 환불 신청을 받지만 A100, A40, A10, A16 목록은 대기 목록으
+- **GPU 서버 호스트는 공유 풀에서 시간 단위로 떼어 주는 대신 서버 한 대를 고정 기간 동안 줍니다.** 유연성을 내주고 더 낮은 정액 요금을 얻는 거래입니다. 시간 단위 비교는 [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour) 표를 참고하십시오.
+- **전용 서버:** 가상화 없이 물리 서버 한 대를 독점합니다. Cherry Servers는 각 서버를 사용자 한 명이 모든 하드웨어를 쓰는 개인 서버라고 설명합니다.
+- **GPU VPS:** GPU가 연결된 가상 서버입니다. Database Mart는 RTX 5060 8GB부터 RTX Pro 6000 96GB까지 GPU VPS 플랜 8개를 게시합니다.
+- **클러스터:** 업체가 연결해 운영하는 다수의 GPU입니다. CUDO Compute가 판매하며 128 GPU부터 시작합니다.
+- **과금 방식:** Cherry Servers는 시간 단위와 기간 고정 과금을 게시합니다. Database Mart는 1·3·12·24개월 약정을 게시하며 약정이 길수록 월 요금이 내려갑니다. 플랜별 최소 기간을 보십시오. RTX Pro 4000, 5000, 6000 VPS 플랜은 3·12·24개월 약정만 있습니다.
+- **제공 시간:** Cherry Servers의 GPU 페이지는 한 곳에서는 "최대 24시간", 다른 곳에서는 "희망 지역에 따라 24~72시간"이라고 하며, 홈페이지는 사전 구성 서버의 12분 배포를 홍보합니다. Database Mart는 전반적으로 최단 15분 배포를 홍보하지만 플랜별 시간은 없습니다.
+- **표시 요금 외 비용:** Database Mart의 플랜 페이지는 추가 항목에 1회성 설치비 $39를 표시합니다. 아래 대안인 Hetzner는 GPU 가격 페이지의 GPU 서버에 설치비를 부과합니다. Cherry Servers와 Database Mart의 GPU 페이지는 가격에 부가세가 포함되는지 밝히지 않으므로 주문 전에 청구 총액을 살펴보십시오.
+- **아래의 모든 수치는 2026년 12월 23일에 읽은 업체 자체 페이지에 근거한 USD 기준입니다.** Cherry Servers는 기본 표시가 유로이고 달러 값은 통화 전환 뒤에 있습니다. 표는 달러 값을 쓰고 아래 항목에 유로 가격을 적었습니다. Cherry 요금은 "from" 가격입니다. Database Mart의 플랜 데이터는 약정(1·3·12·24개월)별 월 요금을 게시하며 플랜 카드의 가격은 24개월 약정 값과 같습니다. 표는 24개월 약정 가격을 먼저, 1개월 약정 가격을 뒤에 보여 줍니다. 다른 호스트와의 시간 단위
+- $2.160/시간, $1,516.00/월, 대기 목록
+- $0.733/시간, $432.26/월, 대기 목록
+- $0.474/시간, $277.13/월, 대기 목록
+- $1,559/월(24개월), $1,699(1개월)
+- $2,099/월(24개월), $2,599(1개월)
+- Cherry Servers 기본 유로 화면: A100 80GB는 시간당 €2.019 또는 월 €1,416.82부터, A40은 시간당 €0.685 또는 월 €403.98, A10은 시간당 €0.443 또는 월 €259.00, A2는 시간당 €0.204 또는 월 €119.00입니다. 이 네 가지 중 "Configure Server"가 표시되는 것은 A2뿐이고 나머지 셋은 "Join waiting list"입니다.
+- Cherry Servers는 GPU를 선택 사항으로 붙이는 기본 서버 3종(AMD Ryzen 7700X, AMD EPYC 7402P, Intel Gold 6230R)도 게시하며 모두 시간당 €0.272 또는 월 €135.15부터입니다($0.291/시간, $144.61/월). Ryzen은 GPU 최대 1개, EPYC는 최대 2개입니다.
+- Database Mart는 멀티 GPU 플랜도 게시합니다. 예를 들어 24개월 약정으로 2x RTX 4090은 월 $729, 2x RTX 5090은 월 $859, 4x A100 40GB는 월 $1,899입니다. 페이지의 다른 일부 플랜은 이전 가격에 취소선을 그은 할인 가격을 보여 주므로 비교 전에 약정 기간을 살펴보십시오.
+- Cherry의 게시 요금으로 본 시간 과금 대 월정액(PromptQuorum의 계산): A100을 시간당 $2.160으로 730시간 쓰면 $1,576.80이고 게시된 월 요금은 $1,516.00이라 한 달 정액이 약 4% 쌉니다. A2, A10, A40은 월 요금이 730시간 요금의 약 80%입니다. 따라서 월정액이 유리해지는 것은 이 카드들에서 월 약 584~590시간 이상, A100에서 702시간 이상일 때입니다.
+- gpu-mart.com에 따르면 GPU Mart는 Database Mart LLC의 브랜드입니다. [databasemart.com](https://www.databasemart.com/gpu-server)과 [gpu-mart.com](https://www.gpu-mart.com/)의 플랜은 같은 회사의 것입니다.
+- LumaDock: 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 가격을 적지 않습니다. [lumadock.com](https://lumadock.com/)을 직접 보십시오.
+- CUDO Compute는 가격을 게시하지 않습니다. 플랫폼 종료 전의 오래된 CUDO 블로그 글은 현재 가격으로 쓰지 않았습니다.
+- **VRAM이 모델 크기를 결정하며, 이 사이트의 [VRAM 요약표](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)는 DeepSeek-R1 증류 모델을 Q4_K_M 양자화에서 약 9.5GB(14B), 20.5GB(32B), 44GB(70B)로 봅니다.** 이 수치는 가중치에 작은 여유를 더한 값이며 긴 컨텍스트는 더 필요합니다. 일반적인 방법은 [로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm)을 참고하십시오.
+- VRAM 계산에 근거한 PromptQuorum의 평가이며 실측 벤치마크가 아닙니다. PromptQuorum은 이 서버들을 테스트하지 않았으므로 초당 토큰 수는 제시하지 않습니다.
+- 빌린 서버도 로컬 머신과 같은 소프트웨어를 실행합니다. 먼저 모델을 써 보려면 [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)을, 공유 API 서버는 [vLLM 설명](/ko/power-local-llm/vllm-explained)을 참고하십시오.
+- 24GB 카드 두 장은 48GB 카드 한 장처럼 동작하지 않습니다. 모델을 GPU에 나눠 올려야 해서 설정 작업이 늘어납니다. VRAM보다 큰 모델은 일부 런타임에서 시스템 메모리로 넘쳐 생성이 느려질 수 있으며, 얼마나 느려지는지는 PromptQuorum이 측정하지 않았습니다.
+- **기간 고정 GPU 서버는 오래 도는 워크로드에 맞습니다. 짧은 실험은 다른 곳의 시간 과금이 더 쌉니다.**
+- **상시 가동 추론 API:** 14B~70B 모델이 내부 도구를 하루 종일 서비스하는 경우로, 월 정액이면 예측하기 쉽습니다.
+- **긴 파인튜닝:** 48GB~96GB 카드 한 장에서 며칠씩 도는 작업으로, 시간 과금이어도 비용이 쌓입니다.
+- **민감한 테스트용 개인 GPU:** Cherry Servers가 전용 서버를 설명하듯 고객 한 명이 서버 한 대를 씁니다(데이터 보호 보증은 아닙니다. 위험과 신뢰 참고).
+- **대형 클러스터 학습:** CUDO Compute가 해당되는 주된 사례로, 영업 절차를 통해 128 GPU 이상부터입니다.
+- **맞지 않는 경우:** 몇 시간의 GPU 시간이나 병렬 작업의 폭주. 시간 단위 업체가 더 맞습니다. 서버를 정지해도 요금이 계속 나오는 것이 흔한 함정이므로, 각 플랜이 정지 중에 어떻게 과금하는지 살펴보십시오.
+- **2026년 12월 23일에 읽은 각 업체 자체 페이지의 사실만 적습니다.** PromptQuorum은 가동률과 지원을 테스트하지 않았고 각 업체 사이트의 모든 페이지를 읽지는 않았습니다.
+- **환불, Cherry Servers:** 서비스 약관에 따르면 약관을 위반하지 않은 고객은 주문 후 15일 이내에 환불을 신청할 수 있고, Cherry는 7일 이내 지급을 약속하며 설치비, 비표준 부품, 제3자 라이선스는 차감됩니다. 남은 선불 고정 기간은 서면으로 달리 합의하지 않는 한 환불이 없다고 명시합니다. 홈페이지는 15일 환불 보증을 홍보하지만 GPU 페이지에는 없습니다.
+- **과금, Cherry Servers:** 시간 단위와 기간 고정 과금, 암호화폐를 포함한 20가지 이상의 결제 수단, 환불은 결제한 통화로 돌려줍니다. 약관에 따르면 암호화폐로 결제하는 신규 고객이 최저가 서버를 쓰려면 본인 확인 또는 100유로 충전이 필요합니다.
+- **SLA와 크레딧, Database Mart:** SLA 페이지는 네트워크와 플랫폼 가동률 99.9%를 밝힙니다. 보상은 서비스 크레딧(정의된 추가 중단 시간의 3배, 해당 서비스 월 요금이 상한)이며 이후 청구서에만 적용되고 현금으로 지급되지 않습니다. 청구는 영업일 8일 이내에 해야 합니다. 예정된 점검과 고객이 구성한 AI/ML 워크로드 등이 제외됩니다. 플랜 페이지에는 환불 정책이 없고 이용약관 페이지는 404를 반환했습니다.
+- **과금, CUDO Compute:** 가격이 공개되지 않았고, 이용약관에 따르면 달리 합의하지 않는 한 잉글랜드 및 웨일스 법이 적용되며 약속은 주문서나 SLA 문서에서 정합니다. SLA 페이지는 읽지 않았습니다.
+- **하드웨어 위치:** Cherry Servers 홈페이지는 리투아니아, 암스테르담, 시카고, 싱가포르, 스톡홀름, 프랑크푸르트, 도쿄를 게시하지만 GPU 페이지에는 리투아니아 깃발만 보입니다. Database Mart의 데이터센터 페이지는 텍사스주 댈러스와 미주리주 캔자스시티를 게시하며 티어 등급이나 인증은 없습니다. CUDO Compute는 북미, 유럽, 영국, 중동·북아프리카에 ISO 27001 인증 시설이 있다고 밝힙니다.
+- **회사와 준거법, Cherry Servers:** 약관은 샤울레이에 등록 주소를 둔 리투아니아 회사 UAB "Cherry servers"를 명시하며, 리투아니아 법을 따르고 빌뉴스에서 중재합니다(소비자 제외).
+- **데이터 처리, Cherry Servers:** 각 서버가 개인 서버이며 DDoS 보호가 기본이고 GPU 페이지에 백업 스토리지가 있다고 밝힙니다. 그러나 서비스 약관은 Cherry Servers가 백업 서비스를 제공하지 않으며 백업은 고객 책임이라고 밝히므로, 귀하의 서버에 어느 쪽이 적용되는지 살펴보십시오.
+- **데이터 처리, Database Mart:** 개인정보 처리방침에 따르면 Database Mart LLC는 미국 법에 따라 운영되는 미국 회사로, GDPR 같은 미국 밖의 데이터 보호 체계에 대한 준수를 표명하지 않으며 데이터 처리 부속서를 제공하지 않습니다. 고객 콘텐츠를 마케팅 목적으로 제3자에게 판매, 임대, 공유하지 않고, 지원, 위반, 법적 요청의 경우에만 접근한다고 밝힙니다.
+- **데이터 처리, CUDO Compute:** [클러스터 페이지](https://www.cudocompute.com/products/clusters)에서 GDPR에 맞춘 운영과 데이터 주권 거주 이행을 밝힙니다(업체의 자기 주장이며 PromptQuorum이 검증하지 않았습니다. GDPR 준수 여부는 데이터 관리자로서 귀하의 의무에 달려 있습니다).
+- **LumaDock:** 페이지를 읽을 수 없었으므로(HTTP 403) 데이터 처리, 위치, 환불에 대해서는 다루지 않습니다. 데이터를 옮기기 전에 직접 약관을 읽으십시오.
+- 개인정보 처리방침과 데이터 처리 조건을 읽기 전에는 규제 대상 데이터나 개인 데이터를 어떤 호스트에도 올리지 마십시오. 법률 자문이 아닙니다.
+- **기간 고정 호스팅은 유연성을 내주고 정액 요금을 얻습니다.**
+- Cherry Servers: 시간 단위 또는 기간 고정 과금, EU 거점 게시(GPU 위치는 안내 없음), 약관에 15일 환불 신청 기간
+- Database Mart(GPU Mart): RTX 5060부터 H100까지 37개 GPU 플랜 공개, 온라인 주문, SLA 99.9% 명시
+- 전용 서버: Cherry Servers는 각 서버를 고객 한 명을 위한 개인 서버로 설명
+- Cherry Servers: 게시된 GPU 모델 대부분이 대기 목록이고, 지역에 따라 "최대 24시간"에서 "24~72시간"이 걸림
+- Database Mart: 미국 거점뿐이고, 개인정보 처리방침에 GDPR 표명이 없으며, SLA 보상은 현금이 아닌 크레딧
+- CUDO Compute: 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝힘. 클러스터는 128 GPU부터
+- **주문 전에 업체 자체 페이지에서 최신 가격과 최소 기간을 살펴보십시오.**
+- 1. 필요한 모델 크기를 정한 뒤 위의 적합 표에서 VRAM 등급을 고릅니다.
+- 2. 업체 페이지를 열어 정확한 GPU, 위치, 최소 기간을 살펴봅니다.
+- 3. Cherry Servers: 대기 목록 GPU는 대기 목록에 등록해야 하며 "Configure Server" 모델은 주문할 수 있습니다.
+- 4. Database Mart: 플랜과 약정 기간을 고릅니다. 월 요금은 약정 기간에 따라 달라집니다.
+- 5. CUDO Compute: 클러스터 페이지의 문의 양식을 작성합니다. 영업 상담이 이어집니다.
+- 6. LumaDock: 사이트를 열어 플랜, 가격, 위치, 환불 조건을 직접 조사합니다.
+- **기간 고정이 맞지 않으면 시간 단위 서비스, 더 큰 클라우드, 하드웨어 구매가 있습니다.**
+- **국내 클라우드의 GPU 서버:** 네이버 클라우드 플랫폼의 [GPU 서버](https://www.ncloud.com/product/compute/gpuServer)는 해당 페이지에 따르면 월 또는 시간 단위로 사용할 수 있으며, GPU 서버는 정지해도 요금이 정상적으로 청구되고 정지 시 요금 할인이 적용되지 않는다고 안내합니다. 로컬 스토리지는 인스턴스 정지나 장애 시 데이터가 삭제되는 비영구 스토리지라고 밝힙니다(2026년 12월 23일에 읽은 내용). 해외 호스트를 쓰기 전에 이런 정지 중 과금과 저장소 조건을 비교하십시오.
+- **Hetzner 전용 GPU 서버:** [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu)(2026년 12월 23일에 읽은 내용)에 따르면 GEX45(RTX PRO 4000, 24GB)는 월 €214.00에 설치비 €209.00, GEX63(RTX PRO 6000, 96GB)은 월 €999.00에 설치비 €999.00이며, 모두 부가세 별도이고 헬싱키에 있습니다.
+- **지역 클라우드의 시간 단위 GPU:** [Vultr, DigitalOcean, UpCloud의 GPU 클라우드](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **마켓플레이스 시간 단위 가격:** [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review).
+- **임대 대 구매:** [GPU 클라우드 임대와 온프레미스 구매 비교](/ko/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **PromptQuorum은 이 페이지의 어떤 서버도 빌리거나 벤치마크하거나 직접 테스트하지 않았습니다.** 모든 내용은 2026년 12월 23일에 각 업체 공식 페이지에서 읽은 것입니다.
+- **업체 기재:** GPU 모델, 가격, 과금 조건, 위치, 환불·SLA 조건, 보안 관련 기재를 [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server), [CUDO Compute](https://docs.cudocompute.com/)에서 읽었습니다. 약관, SLA, 개인정보 페이지가 있으면 포함합니다.
+- **읽지 못한 것:** 공식 페이지가 HTTP 403을 반환한 LumaDock, CUDO Compute의 SLA 페이지, 404를 반환한 Database Mart 이용약관.
+- **PromptQuorum의 평가:** 점수표, 시간 과금 대 월정액 계산, VRAM 적합 표(이 사이트 요약표를 바탕으로 한 계산), 구매/건너뛰기 가이드.
+- **측정하지 않은 것:** 가동률, 네트워크 속도, 지원 응답 시간, 초당 토큰 수.
+- CUDO Compute는 지금도 GPU를 시간 단위로 빌려주나요?
+- CUDO Compute 문서는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔고, 클러스터 페이지는 배포가 128 GPU부터 문의 양식을 통한다고 안내합니다(2026년 12월 23일에 읽은 내용).
+- Cherry Servers의 GPU 서버는 얼마인가요?
+- 해당 페이지(2026년 12월 23일에 읽은 내용)에 따르면 달러 전환 기준 A100 80GB는 시간당 $2.160부터(월 $1,516.00), A40 48GB는 $0.733, A10 24GB는 $0.474, A2 16GB는 $0.218부터입니다. 기본 표시는 유로입니다. 여러 모델이 대기 목록입니다.
+- Cherry Servers 데이터센터는 어디에 있고 제공은 얼마나 빠른가요?
+- 홈페이지는 리투아니아, 암스테르담, 시카고, 싱가포르, 스톡홀름, 프랑크푸르트, 도쿄를 게시합니다. GPU 페이지에는 리투아니아만 보이고 어떤 GPU가 어디에 있는지는 안내가 없습니다. 제공 시간은 "최대 24시간"과 "희망 지역에 따라 24~72시간"이 모두 적혀 있습니다.
+- Cherry Servers에 환불 보증이 있나요?
+- 서비스 약관에 따르면 약관을 위반하지 않은 고객은 주문 후 15일 이내에 환불을 신청할 수 있고 설치비, 비표준 부품, 제3자 라이선스는 차감됩니다. 남은 선불 고정 기간은 서면으로 달리 합의하지 않는 한 환불되지 않습니다. 홈페이지는 15일 환불 보증을 홍보합니다(2026년 12월 23일에 읽은 내용).
+- GPU Mart는 Database Mart와 같은 곳인가요?
+- gpu-mart.com에 따르면 GPU Mart는 2005년에 설립되어 텍사스주 리그시티에 주소를 둔 Database Mart LLC의 브랜드이며, databasemart.com도 이를 자사 브랜드 중 하나로 게시합니다(2026년 12월 23일에 읽은 내용). 두 사이트는 같은 회사의 GPU 서버를 판매합니다.
+- Database Mart의 H100은 얼마인가요?
+- Database Mart의 플랜 데이터에 따르면 Enterprise Dedicated H100 80GB는 1개월 약정 월 $2,599, 3개월 약정 $2,399, 12개월 약정 $2,199, 24개월 약정 $2,099입니다(2026년 12월 23일에 읽은 내용). 플랜 카드에는 24개월 약정 값이 표시됩니다.
+- Database Mart의 GPU 서버는 어디에 있고 무엇을 약속하나요?
+- 게시된 37개 플랜은 모두 미국에 있으며 데이터센터 페이지는 텍사스주 댈러스와 미주리주 캔자스시티를 명시합니다. SLA 페이지는 가동률 99.9%에 보상은 크레딧뿐이라고 밝히고, 개인정보 처리방침은 GDPR 같은 미국 밖의 데이터 보호 체계에 대한 준수를 표명하지 않는다고 밝힙니다(2026년 12월 23일에 읽은 내용).
+- 임대한 GPU 서버에서 70B 모델을 돌릴 수 있나요?
+- 이 사이트의 VRAM 요약표에 따르면 70B 모델의 Q4_K_M은 약 44GB의 VRAM이 필요하므로 48GB 카드는 빠듯하고 80GB 카드(A100, H100)는 여유 있게 들어갑니다. VRAM 계산이며 속도 측정이 아닙니다.
+- LumaDock의 GPU VPS 플랜에 대해 무엇을 읽을 수 있었나요?
+- 아무것도 읽지 못했습니다. 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 PromptQuorum은 플랜, 가격, 위치, 조건에 대해 아무것도 주장하지 않습니다. 약관과 환불 정책은 직접 읽으십시오.
+- GPU 서버가 시간 단위 클라우드 GPU보다 싼가요?
+- GPU가 한 달의 대부분 바쁠 때만 그렇습니다. Cherry Servers의 게시 요금으로 PromptQuorum이 계산한 손익분기는 A2, A10, A40이 월 약 584~590시간, A100이 약 702시간이며, 그보다 적으면 시간 과금이 더 쌉니다. Database Mart는 월 단위 약정을 게시하며 읽은 페이지에 시간당 요금은 없었습니다. 가격은 2026년 12월 23일에 읽은 각 업체 페이지의 값이고 점수는 PromptQuorum의 평가입니다.
+- [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) — 이 페이지가 속한 허브
+- [Vultr, DigitalOcean, UpCloud의 GPU 클라우드](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 시간 단위 지역 GPU 클라우드
+- [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour) — 시간 단위 가격 비교
+- [Runpod 대 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 시간 단위 마켓플레이스 두 곳
+- [구매 대 임대 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 임대가 더 이상 이득이 아닌 시점
+- [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — 임대 서버에서 모델 실행하기
+- [vLLM 설명](/ko/power-local-llm/vllm-explained) — 모델을 API로 제공하기
+- 전용 GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart(GPU Mart), LumaDock
+- GPU 서버 호스트 네 곳을 2026년 12월 23일에 읽은 공식 페이지로 비교했습니다. CUDO Compute는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔습니다. Cherry Servers는 A100 80GB를 시간당 $2.160부터 게시하고, Database Mart(GPU Mart로도 판매)는 H100 80GB를 1개월 약정 월 $2,599, 24개월 약정 $2,099로 게시합니다. LumaDock 페이지는 읽을 수 없었습니다. 평가는 각 업체의 점수 항목 평균(각각 4, 5, 4개 항목, 4.0, 7.0
+- Hospedagem de servidores GPU dedicados em 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) e LumaDock
+- Servidor GPU dedicado 2026: Cherry, Database Mart, CUDO
+- Hospedagem de servidores GPU é alugar uma máquina GPU inteira (dedicada, bare metal ou GPU VPS) por um prazo fixo, em vez de pagar por hora em um dos [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers). Esta página compara quatro hosts a partir das próprias páginas we
+- Servidor GPU dedicado comparado: Cherry Servers A100 desde US$ 2,160/h, Database Mart (GPU Mart) H100 desde US$ 2.099/mês, CUDO só clusters de 128 GPUs.
+- Servidores GPU dedicados em 2026: a CUDO Compute informa que encerrou a plataforma sob demanda, Cherry Servers e Database Mart (GPU Mart) publicam preços, LumaDock não pôde ser lida.
+- Desenvolvedores e equipes pequenas que querem um servidor GPU de prazo fixo para inferência ou fine-tuning de LLM
+- **Segundo as páginas web (lidas em 23 de dezembro de 2026), a Cherry Servers lista A100 80GB desde US$ 2,160/h (lista de espera) e a Database Mart (GPU Mart) H100 80GB desde US$ 2.099/mês (24 meses).** A CUDO Compute diz ter encerrado o serviço sob demanda.
+- Qual host de servidores GPU você deve usar: CUDO, Cherry Servers, Database Mart (GPU Mart) ou LumaDock?
+- Segundo as próprias páginas, lidas em 23 de dezembro de 2026: a Cherry Servers serve para servidores dedicados por hora ou de prazo fixo, com prazo de reembolso de 15 dias nos termos, mas a maioria dos modelos de GPU está em lista de espera. A Database Mart, que também vende como GPU Mart, lista 37 
+- CUDO Compute: a documentação informa que a plataforma pública sob demanda foi encerrada em 31 de março de 2026; clusters a partir de 128 GPUs por um formulário comercial, sem preços publicados
+- Cherry Servers: A100 80GB desde US$ 2,160/h (US$ 1.516,00/mês, lista de espera), A2 16GB desde US$ 0,218/h; a página mostra euros por padrão, os valores em dólar vêm do seletor de moeda
+- Database Mart (GPU Mart): 37 planos de GPU nos EUA; H100 80GB a US$ 2.599/mês em 1 mês, US$ 2.099/mês em 24 meses; RTX 5090 32GB VPS a US$ 419/mês em 24 meses
+- LumaDock: as páginas oficiais retornaram HTTP 403 e não puderam ser lidas, então nada se afirma sobre seus planos
+- Todas as notas são avaliações da PromptQuorum a partir das páginas dos provedores, não um teste prático de laboratório
+- Como a PromptQuorum avalia
+- A documentação da CUDO Compute informa que a plataforma pública sob demanda foi encerrada em 31 de março de 2026, enquanto Cherry Servers e Database Mart (também vendida como GPU Mart) alugam servidores GPU dedicados a preços publicados e as páginas da LumaDock não puderam ser lidas.
+- Um host de servidores GPU aluga uma máquina inteira com placa de vídeo por um período fixo, geralmente um mês ou mais, em vez de cobrar por hora. Isso combina com um modelo que roda o dia todo. Combina mal com um experimento curto, porque você paga o tempo esteja a GPU ocupada ou não.
+- Guia rápido de decisão. Avaliação da PromptQuorum a partir das páginas dos provedores, lidas em 23 de dezembro de 2026: Cherry Servers e Database Mart são as duas opções aqui com preços publicados legíveis; a CUDO Compute é só para clusters grandes.
+- **Alugue um servidor GPU se:**
+- Seu modelo ou API roda a maior parte do dia, de modo que um preço mensal fixo supera a cobrança por hora
+- Você quer um servidor dedicado, que a Cherry Servers descreve como uma máquina privada com todo o hardware para um usuário
+- Você quer um provedor com sedes na UE (a Cherry Servers lista Lituânia, Estocolmo, Amsterdã e Frankfurt; a página de GPU não diz qual GPU fica onde)
+- Você quer uma ampla gama de GPUs publicada com prazos mensais (a Database Mart lista 37 planos)
+- Você precisa de uma GPU por poucas horas; alugue por hora, veja os [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers)
+- Você esperava que a CUDO Compute alugasse GPUs avulsas sob demanda: a documentação informa que a plataforma pública sob demanda foi encerrada em 31 de março de 2026
+- Você precisa de entrega imediata: a página de GPU da Cherry Servers informa tanto «até 24 horas» quanto «24 a 72 horas» conforme a região
+- Você precisa tratar seus dados sob regras europeias de proteção de dados: a política de privacidade da Database Mart informa que não declara conformidade com marcos de fora dos EUA, como o GDPR
+- Você precisa de planos e preços da LumaDock: as páginas oficiais dela não puderam ser lidas
+- **Avaliação da PromptQuorum a partir das páginas oficiais de cada provedor, lidas em 23 de dezembro de 2026. Não é um teste prático de laboratório; a PromptQuorum não alugou nem mediu esses servidores.** As notas pesam a adequação para quem quer rodar um LLM em um servidor GPU alugado, então um vend
+- 3/10, a partir de 128 GPUs
+- Geral (só critérios com nota)
+- Avaliação da PromptQuorum, não um teste prático de laboratório. A confiabilidade (disponibilidade, velocidade de rede, desempenho real) não foi medida e por isso fica sem nota; a página de SLA da Database Mart foi lida, mas um texto de SLA é uma promessa, não uma evidência. O geral (só critérios com
+- Cherry Servers: as tarifas de GPU «a partir de» vão de US$ 0,218/h (A2) a US$ 2,160/h (A100) no seletor em dólar; a maioria dos modelos está em lista de espera; os termos dão um prazo de reembolso de 15 dias, com condições
+- Database Mart (GPU Mart): 37 planos de GPU, só nos EUA, preços mensais com prazos de 1, 3, 12 e 24 meses; a H100 custa US$ 2.599/mês em 1 mês e US$ 2.099/mês em 24 meses
+- Nas tarifas listadas pela Cherry, o preço mensal só vence a cobrança por hora acima de cerca de 584 a 590 horas por mês na maioria das placas (702 na A100), cálculo da PromptQuorum
+- LumaDock: planos e preços não tratados porque as páginas oficiais retornaram HTTP 403 e não puderam ser lidas
+- Um modelo de 70B em Q4 precisa de cerca de 44 GB de VRAM segundo o [guia rápido de VRAM](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) deste site, então uma placa de 48 GB ou 80 GB serve
+- Os preços vêm de cada página oficial, lida em 23 de dezembro de 2026, e mudam com frequência
+- **Escolha a Cherry Servers para servidores dedicados por hora ou de prazo fixo com GPU opcional, em um provedor com sedes na UE (não se informa qual sede hospeda cada GPU), e a Database Mart (também vendida como GPU Mart) para uma ampla gama de GPUs publicada (37 planos) com prazos mensais nos EUA.*
+- **Um host de servidores GPU entrega uma máquina por um período fixo, em vez de uma fatia horária de um pool compartilhado.** A troca: flexibilidade por uma tarifa fixa menor. Para o lado horário da comparação, veja a tabela de [custo de GPU na nuvem por hora](/pt/prompt-bites/cloud-gpu-cost-per-hour
+- **Servidor dedicado:** uma máquina física inteira para você, sem virtualização. A Cherry Servers descreve cada servidor como uma máquina privada com todo o hardware para um usuário.
+- **GPU VPS:** uma máquina virtual com uma GPU associada. A Database Mart lista oito planos de GPU VPS, de uma RTX 5060 de 8 GB a uma RTX Pro 6000 de 96 GB.
+- **Cluster:** muitas GPUs conectadas e operadas pelo provedor. A CUDO Compute vende isso, a partir de 128 GPUs.
+- **Modelo de cobrança:** a Cherry Servers lista cobrança por hora e de prazo fixo. A Database Mart lista prazos de 1, 3, 12 e 24 meses, e o preço mensal cai conforme o prazo cresce. Confira o prazo mínimo de cada plano: seus planos VPS RTX Pro 4000, 5000 e 6000 só existem em 3, 12 e 24 meses.
+- **Entrega:** a página de GPU da Cherry Servers diz «até 24 horas» em um ponto e «24 a 72 horas conforme a região preferida» em outro, enquanto a página inicial anuncia implantações em 12 minutos para servidores pré-configurados. A Database Mart anuncia em geral uma implantação de 15 minutos, sem tem
+- **Custos além da tarifa principal:** a página de planos da Database Mart indica uma taxa de instalação única de US$ 39 nos complementos; a Hetzner, uma alternativa abaixo, cobra taxa de instalação nos servidores GPU da sua página de preços de GPU. As páginas de GPU da Cherry Servers e da Database Ma
+- Preços: o que cada host lista
+- **Cada número abaixo vem da página do próprio provedor, lida em 23 de dezembro de 2026, em USD.** A Cherry Servers mostra euros por padrão e guarda valores em dólar atrás do seletor de moeda; a tabela usa os valores em dólar e os itens abaixo dão os preços em euros. As tarifas da Cherry são preços «
+- US$ 2,160/h, US$ 1.516,00/mês, espera
+- US$ 0,733/h, US$ 432,26/mês, espera
+- US$ 0,474/h, US$ 277,13/mês, espera
+- US$ 0,218/h, US$ 127,33/mês
+- US$ 419/mês (24 m), US$ 539 (1 m)
+- US$ 649/mês (24 m), US$ 749 (3 m)
+- US$ 409/mês (24 m), US$ 549 (1 m)
+- US$ 1.559/mês (24 m), US$ 1.699 (1 m)
+- US$ 2.099/mês (24 m), US$ 2.599 (1 m)
+- Cherry Servers na visão padrão em euros: A100 80GB desde €2,019/h ou €1.416,82/mês, A40 €0,685/h ou €403,98/mês, A10 €0,443/h ou €259,00/mês, A2 €0,204/h ou €119,00/mês. Dessas quatro, só a A2 mostra «Configure Server»; as outras três mostram «Join waiting list». Os preços não são em reais; impostos
+- A Cherry Servers também lista três servidores-base com GPU opcional (AMD Ryzen 7700X, AMD EPYC 7402P e Intel Gold 6230R), cada um desde €0,272/h ou €135,15/mês (US$ 0,291/h, US$ 144,61/mês); o Ryzen aceita até 1 GPU e o EPYC até 2.
+- A Database Mart também lista planos multi-GPU, por exemplo 2x RTX 4090 a US$ 729/mês, 2x RTX 5090 a US$ 859/mês e 4x A100 40GB a US$ 1.899/mês em 24 meses. Alguns outros planos da página mostram preço promocional com o preço antigo riscado; confirme o prazo antes de comparar.
+- Hora contra mês nas tarifas listadas pela Cherry (cálculo da PromptQuorum): a A100 a US$ 2,160/h por 730 horas daria US$ 1.576,80, contra US$ 1.516,00 listados por mês; um mês fixo economiza cerca de 4%. Na A2, na A10 e na A40, o preço mensal fica perto de 80% de 730 horas cobradas. O preço mensal s
+- A GPU Mart é uma marca da Database Mart LLC segundo gpu-mart.com; os planos de [databasemart.com](https://www.databasemart.com/gpu-server) e de [gpu-mart.com](https://www.gpu-mart.com/) pertencem, portanto, à mesma empresa.
+- LumaDock: nenhum preço é dado porque as páginas oficiais retornaram HTTP 403 e não puderam ser lidas; consulte [lumadock.com](https://lumadock.com/) diretamente.
+- **A VRAM decide o tamanho do modelo, e o [guia rápido de VRAM](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) deste site coloca as destilações do DeepSeek-R1 em cerca de 9,5 GB (14B), 20,5 GB (32B) e 44 GB (70B) na quantização Q4_K_M.** Esses números são os pesos mais uma pequena margem; um c
+- Avaliação da PromptQuorum a partir de aritmética de VRAM, não um benchmark medido: nenhum valor de tokens por segundo é dado porque a PromptQuorum não testou esses servidores.
+- Duas placas de 24 GB não se comportam como uma de 48 GB: o modelo precisa ser dividido entre as GPUs, o que dá trabalho de configuração. Um modelo maior que a VRAM pode transbordar para a memória do sistema em alguns motores, o que deixa a geração mais lenta; a PromptQuorum não mediu quanto.
+- **Um servidor GPU de prazo fixo combina com cargas que rodam por muito tempo; um experimento curto sai mais barato por hora em outro lugar.**
+- **API de inferência sempre ativa:** um modelo de 14B a 70B atendendo uma ferramenta interna o dia todo, onde uma tarifa mensal fixa é previsível.
+- **Execuções longas de fine-tuning:** trabalhos de vários dias em uma única placa de 48 GB a 96 GB, onde a cobrança por hora também somaria bastante.
+- **GPU privada para testes sensíveis:** uma máquina inteira para um cliente, como a Cherry Servers descreve seus servidores dedicados (não é garantia de proteção de dados, veja Riscos e confiança).
+- **Treinamento em clusters grandes:** o caso principal em que a CUDO Compute se aplica, a partir de 128 GPUs pelo processo comercial.
+- **Não serve:** poucas horas de GPU ou uma rajada de jobs paralelos; provedores por hora atendem melhor. Um servidor parado que continua cobrando é a surpresa comum; confira o que cada plano cobra em repouso.
+- **Só fatos, das páginas dos próprios provedores lidas em 23 de dezembro de 2026.** A PromptQuorum não testou disponibilidade nem suporte e não leu todas as páginas do site de cada provedor.
+- **Reembolsos, Cherry Servers:** segundo seus termos de serviço, um cliente que cumpriu os termos pode pedir reembolso em até 15 dias após um pedido, e a Cherry se compromete a pagar em 7 dias, menos taxas de instalação, componentes fora do padrão e licenças de terceiros. Os termos excluem reembolso 
+- **Cobrança, Cherry Servers:** cobrança por hora e de prazo fixo; mais de 20 formas de pagamento, incluindo cripto; os reembolsos voltam na moeda paga. Os termos dizem que os servidores mais baratos para clientes novos que pagam em cripto exigem verificação de identidade ou um depósito de 100 EUR.
+- **SLA e créditos, Database Mart:** a página de SLA informa 99,9% de disponibilidade de rede e plataforma; a compensação é um crédito de serviço (três vezes a indisponibilidade adicional definida, limitado à cobrança mensal do serviço afetado), aplicado só a faturas futuras e jamais pago em dinheiro;
+- **Cobrança, CUDO Compute:** nenhum preço é publicado; os termos de serviço informam que vale a lei da Inglaterra e do País de Gales salvo acordo em contrário, com compromissos fixados no formulário de pedido ou em documentos de SLA. A página de SLA não foi lida.
+- **Onde está o hardware:** a página inicial da Cherry Servers lista Lituânia, Amsterdã, Chicago, Singapura, Estocolmo, Frankfurt e Tóquio, enquanto a página de GPU mostra só uma bandeira da Lituânia; a página de data centers da Database Mart lista Dallas (Texas) e Kansas City (Missouri), sem nível Ti
+- **Empresa e lei, Cherry Servers:** os termos nomeiam a UAB «Cherry servers», empresa lituana com sede em Šiauliai, sob lei lituana com arbitragem em Vilnius (exceto para consumidores).
+- **Tratamento de dados, Cherry Servers:** informa que cada servidor é uma máquina privada, com proteção DDoS por padrão e armazenamento de backup na página de GPU; os termos de serviço dizem, porém, que a Cherry Servers não oferece serviços de backup e que os backups são responsabilidade do cliente; 
+- **Tratamento de dados, Database Mart:** a política de privacidade informa que a Database Mart LLC é uma empresa americana que opera sob a lei dos EUA, que não declara conformidade com marcos de proteção de dados de fora dos EUA como o GDPR e que não oferece aditivos de tratamento de dados. Afirma qu
+- **Tratamento de dados, CUDO Compute:** informa na [página de clusters](https://www.cudocompute.com/products/clusters) operações alinhadas ao GDPR («GDPR-aligned») e residência de dados soberana aplicada (declarações do fornecedor, não verificadas pela PromptQuorum; se o seu uso está em conformidade 
+- **LumaDock:** as páginas não puderam ser lidas (HTTP 403), então aqui não se trata de tratamento de dados, sedes nem reembolsos. Leia os termos dela você mesmo antes de mover dados para lá.
+- Não coloque dados regulados ou pessoais em nenhum host antes de ler a política de privacidade e os termos de tratamento de dados. Isto não é aconselhamento jurídico.
+- **A hospedagem de prazo fixo troca flexibilidade por um preço fixo.**
+- Cherry Servers: cobrança por hora ou de prazo fixo, sedes da UE listadas (local da GPU não informado), prazo de reembolso de 15 dias nos termos
+- Database Mart (GPU Mart): 37 planos de GPU publicados da RTX 5060 à H100, com pedido online e SLA de 99,9% informado
+- Servidores dedicados: a Cherry Servers descreve cada um como uma máquina privada para um cliente
+- Um custo mensal fixo combina com um modelo sempre ativo
+- Cherry Servers: a maioria dos modelos de GPU listados mostra lista de espera, e a entrega vai de «até 24 horas» a «24 a 72 horas» conforme a região
+- Database Mart: só sedes nos EUA, sem declaração de GDPR na política de privacidade, e a compensação do SLA são créditos, não dinheiro
+- CUDO Compute: informa que encerrou a plataforma pública sob demanda em 31 de março de 2026; clusters a partir de 128 GPUs
+- LumaDock: páginas não legíveis
+- Pagar horas ociosas se a GPU não estiver ocupada
+- **Confira o preço atual e o prazo mínimo na página do provedor antes de contratar.**
+- 1. Escolha o tamanho de modelo de que precisa e depois a classe de VRAM na tabela de encaixe acima.
+- 2. Abra a página do provedor e confira a GPU exata, a sede e o prazo mínimo.
+- 3. Cherry Servers: GPUs com lista de espera exigem que você entre nela; modelos com «Configure Server» podem ser contratados.
+- 4. Database Mart: escolha um plano e um prazo; o preço mensal muda com o prazo.
+- 5. CUDO Compute: preencha o formulário de solicitação na página de clusters; espere uma conversa comercial.
+- 6. LumaDock: abra o site e confira você mesmo o plano, o preço, a sede e as condições de reembolso.
+- **Servidores GPU dedicados da Hetzner:** segundo [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), lido em 23 de dezembro de 2026, o GEX45 (RTX PRO 4000, 24 GB) custa €214,00/mês mais €209,00 de instalação e o GEX63 (RTX PRO 6000, 96 GB) €999,00/mês mais €999,00 de instalação, 
+- **GPU na nuvem por hora com um provedor regional:** [GPU cloud da Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **Preços por hora de um marketplace:** [resenha da Vast.ai](/pt/power-local-llm/vast-ai-review).
+- **Alugar ou comprar:** [alugar GPU na nuvem ou comprar on-prem](/pt/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **Comprar um servidor:** [guia de compra de servidores GPU corporativos](/pt/local-llms/enterprise-gpu-server-buying-guide-2026).
+- Como a PromptQuorum avalia
+- **A PromptQuorum não alugou, mediu nem testou na prática nenhum servidor desta página.** Tudo é lido nas páginas oficiais dos provedores em 23 de dezembro de 2026.
+- **Informado pelo provedor:** modelos de GPU, preços, condições de cobrança, sedes, reembolsos, SLA e declarações de segurança, lidos em [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) e [CUDO Compute](https://docs.cudoco
+- **Não lido:** a LumaDock, cujas páginas oficiais retornaram HTTP 403, a página de SLA da CUDO Compute e os termos de serviço da Database Mart, que retornaram 404.
+- **Avaliação da PromptQuorum:** o scorecard, o cálculo hora contra mês, a tabela de encaixe de VRAM (aritmética a partir do guia rápido deste site) e a orientação de comprar ou evitar.
+- **Não medido:** disponibilidade, velocidade de rede, tempo de resposta do suporte e tokens por segundo.
+- A documentação da CUDO Compute informa que a plataforma pública sob demanda foi encerrada em 31 de março de 2026, e a página de clusters diz que as implantações começam em 128 GPUs por um formulário de solicitação (lido em 23 de dezembro de 2026).
+- Quanto custa um servidor GPU da Cherry Servers?
+- Segundo a página, lida em 23 de dezembro de 2026, a Cherry Servers lista tarifas «a partir de» US$ 2,160/h (US$ 1.516,00/mês) para uma A100 80GB, US$ 0,733/h para uma A40 48GB, US$ 0,474/h para uma A10 24GB e US$ 0,218/h para uma A2 16GB no seletor em dólar; a visão padrão é em euros. Vários modelos
+- Onde ficam os data centers da Cherry Servers e qual a velocidade de entrega?
+- A página inicial da Cherry Servers lista Lituânia, Amsterdã, Chicago, Singapura, Estocolmo, Frankfurt e Tóquio; a página de GPU mostra só a Lituânia e não diz qual GPU fica onde. Para a entrega, informa tanto «até 24 horas» quanto «24 a 72 horas conforme a região preferida».
+- A Cherry Servers tem garantia de devolução do dinheiro?
+- Segundo os termos de serviço, um cliente que cumpriu os termos pode pedir reembolso em até 15 dias após um pedido, menos taxas de instalação, componentes fora do padrão e licenças de terceiros; os termos excluem reembolso do prazo prepago restante, salvo acordo por escrito. A página inicial anuncia 
+- GPU Mart é o mesmo que Database Mart?
+- Segundo gpu-mart.com, a GPU Mart é uma marca da Database Mart LLC, empresa fundada em 2005 com endereço em League City (Texas), e databasemart.com a lista entre suas marcas (lido em 23 de dezembro de 2026). Os dois sites vendem servidores GPU sob essa mesma empresa.
+- Os dados de plano da Database Mart dão a Enterprise Dedicated H100 80GB a US$ 2.599 por mês em 1 mês, US$ 2.399 em 3 meses, US$ 2.199 em 12 meses e US$ 2.099 em 24 meses (lido em 23 de dezembro de 2026). O cartão do plano mostra o valor de 24 meses.
+- Onde ficam os servidores GPU da Database Mart e o que o provedor promete?
+- Os 37 planos listados ficam todos nos EUA; a página de data centers cita Dallas (Texas) e Kansas City (Missouri). A página de SLA informa 99,9% de disponibilidade com créditos como única compensação, e a política de privacidade diz que não declara conformidade com marcos de proteção de dados de fora
+- Um servidor GPU alugado roda um modelo de 70B?
+- Um modelo de 70B em Q4_K_M precisa de cerca de 44 GB de VRAM segundo o guia rápido de VRAM deste site, então uma placa de 48 GB fica justa e uma de 80 GB (A100, H100) cabe com folga. É aritmética de VRAM, não uma medição de velocidade.
+- O que foi possível ler sobre os planos de GPU VPS da LumaDock?
+- Nada. As páginas oficiais retornaram HTTP 403 e não puderam ser lidas, então a PromptQuorum não afirma nada sobre planos, preços, sedes ou condições. Leia você mesmo os termos e a política de reembolso.
+- Um servidor GPU sai mais barato que GPUs na nuvem por hora?
+- Só se a GPU ficar ocupada a maior parte do mês. Nas tarifas listadas pela Cherry Servers, o cálculo da PromptQuorum põe o ponto de equilíbrio em cerca de 584 a 590 horas por mês para A2, A10 e A40 e em cerca de 702 horas para a A100; abaixo disso, a cobrança por hora custa menos. A Database Mart lis
+- [Melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — o hub a que esta página pertence
+- [GPU cloud da Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU na nuvem regional por hora
+- [Runpod vs Vast.ai: preços](/pt/prompt-bites/runpod-vs-vastai-pricing) — dois marketplaces por hora
+- [Calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quando alugar deixa de compensar
+- [Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm) — ajuste o tamanho do modelo a uma placa
+- Hospedagem de servidores GPU dedicados em 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) e LumaDock
+- Uma comparação de quatro hosts de servidores GPU a partir de suas páginas web, lidas em 23 de dezembro de 2026. A CUDO Compute informa que encerrou a plataforma pública sob demanda em 31 de março de 2026; a Cherry Servers lista uma A100 80GB desde US$ 2,160 por hora; a Database Mart (também vendida 
+- استضافة خوادم GPU المخصصة 2026: CUDO Compute وCherry Servers وDatabase Mart (GPU Mart) وLumaDock
+- استضافة خوادم GPU المخصصة 2026: Cherry وDatabase Mart
+- استضافة خوادم GPU تعني استئجار جهاز GPU كامل (مخصص أو Bare Metal أو GPU VPS) لمدة ثابتة، بدلًا من الدفع بالساعة لدى أحد [أفضل مزودي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers). تقارن هذه الصفحة أربعة مضيفين اعتمادًا على صفحاتهم الرسمية التي قُرئت في 23 ديسمبر 2026: CUDO Compute وCherr
+- مقارنة استضافة خوادم GPU: A100 لدى Cherry Servers من $2.160 للساعة، وH100 لدى Database Mart (GPU Mart) من $2,099 شهريًا، وCUDO عناقيد فقط.
+- خوادم GPU المخصصة 2026: تذكر CUDO Compute إغلاق منصة الطلب الفوري، وتنشر Cherry Servers وDatabase Mart (GPU Mart) أسعارها، وتعذّرت قراءة LumaDock.
+- المطورون والفرق الصغيرة الذين يريدون خادم GPU بمدة ثابتة لاستدلال LLM أو الضبط الدقيق
+- **وفق الصفحات الرسمية لكل مزوّد (قُرئت في 23 ديسمبر 2026)، تُدرج Cherry Servers بطاقة A100 80GB من $2.160 للساعة (قائمة انتظار)، وتُدرج Database Mart (وتُباع أيضًا باسم GPU Mart) بطاقة H100 80GB من $2,099 شهريًا لمدة 24 شهرًا.** وتذكر CUDO Compute أنها أغلقت منصة الطلب الفوري.
+- أي مضيف خوادم GPU تختار: CUDO أم Cherry Servers أم Database Mart (GPU Mart) أم LumaDock؟
+- وفق صفحاتها الرسمية التي قُرئت في 23 ديسمبر 2026: تناسب Cherry Servers الخوادم المخصصة بالساعة أو بمدة ثابتة، وتذكر شروطها مهلة طلب استرداد مدتها 15 يومًا، لكن معظم طرازات GPU في قائمة انتظار. أما Database Mart، التي تُباع أيضًا باسم GPU Mart، فتُدرج 37 باقة GPU (من RTX 5060 إلى H100، في الولايات ال
+- CUDO Compute: تذكر وثائقها أن المنصة العامة للطلب الفوري أُغلقت في 31 مارس 2026؛ العناقيد من 128 وحدة GPU عبر نموذج مبيعات، ولا أسعار منشورة
+- Cherry Servers: A100 80GB من $2.160 للساعة ($1,516.00 شهريًا، قائمة انتظار)، وA2 16GB من $0.218 للساعة؛ تعرض الصفحة اليورو افتراضيًا وقيم الدولار من مبدّل العملة
+- Database Mart (GPU Mart): 37 باقة GPU في الولايات المتحدة؛ H100 80GB بسعر $2,599 شهريًا لمدة شهر و$2,099 شهريًا لمدة 24 شهرًا؛ وRTX 5090 32GB VPS بسعر $419 شهريًا لمدة 24 شهرًا
+- LumaDock: أعادت صفحاتها الرسمية الخطأ HTTP 403 ولم يمكن قراءتها، لذلك لا يُزعم شيء عن باقاتها
+- جميع الدرجات تقييمات من PromptQuorum اعتمادًا على صفحات المزودين الرسمية، وليست اختبارًا عمليًا في مختبر
+- تذكر وثائق CUDO Compute أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026، بينما تؤجّر Cherry Servers وDatabase Mart (التي تُباع أيضًا باسم GPU Mart) خوادم GPU مخصصة بأسعار منشورة، وتعذّرت قراءة صفحات LumaDock.
+- يؤجّر لك مضيف خوادم GPU جهازًا كاملًا ببطاقة رسوميات لمدة ثابتة، عادةً شهر أو أكثر، بدلًا من الفوترة بالساعة. يناسب هذا نموذجًا يعمل طوال اليوم. ولا يناسب تجربة قصيرة، لأنك تدفع عن المدة سواء كانت GPU مشغولة أم لا.
+- دليل قرار سريع. تقييم PromptQuorum اعتمادًا على صفحات المزودين الرسمية التي قُرئت في 23 ديسمبر 2026: Cherry Servers وDatabase Mart هما الخياران الوحيدان هنا ذوا الأسعار المنشورة المقروءة؛ أما CUDO Compute فللعناقيد الكبيرة فقط.
+- كان نموذجك أو واجهتك البرمجية تعمل معظم اليوم، فيتفوق السعر الشهري الثابت على الفوترة بالساعة
+- أردت خادمًا مخصصًا، وتصفه Cherry Servers بأنه جهاز خاص بكامل العتاد لمستخدم واحد
+- أردت مزودًا بمواقع في الاتحاد الأوروبي (تذكر Cherry Servers ليتوانيا وستوكهولم وأمستردام وفرانكفورت؛ ولا تبيّن صفحة GPU أي بطاقة في أي موقع)
+- أردت تشكيلة GPU كبيرة منشورة بمدد شهرية (تُدرج Database Mart 37 باقة)
+- كنت تحتاج GPU لبضع ساعات؛ استأجر بالساعة بدلًا من ذلك، انظر [أفضل مزودي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers)
+- توقعت أن تؤجّر CUDO Compute بطاقات مفردة عند الطلب: تذكر وثائقها أن المنصة العامة للطلب الفوري أُغلقت في 31 مارس 2026
+- تحتاج تسليمًا فوريًا: تذكر صفحة GPU لدى Cherry Servers كلًّا من «حتى 24 ساعة» و«من 24 إلى 72 ساعة» بحسب المنطقة
+- تحتاج معالجة بياناتك وفق شروط حماية البيانات الأوروبية: تذكر سياسة الخصوصية لدى Database Mart أنها لا تقرّ بالامتثال لأطر خارج الولايات المتحدة مثل GDPR
+- تحتاج باقات LumaDock وأسعارها: تعذّرت قراءة صفحاتها الرسمية
+- **تقييم PromptQuorum اعتمادًا على الصفحات الرسمية لكل مزود، التي قُرئت في 23 ديسمبر 2026. هذا ليس اختبارًا عمليًا في مختبر؛ لم تستأجر PromptQuorum هذه الخوادم ولم تقِس أداءها.** تزن الدرجات الملاءمة لمن يريد تشغيل LLM على خادم GPU مستأجر، لذا يحصل بائع العناقيد فقط على درجات منخفضة في معايير الخدمة 
+- 9/10، Blackwell وما بعدها
+- 6/10، قُرئت الأسئلة والشروط
+- تقييم PromptQuorum وليس اختبارًا عمليًا في مختبر. لم تُقَس الموثوقية (التوافر وسرعة الشبكة والإنتاجية الفعلية)، لذلك لا درجة لها؛ وقد قُرئت صفحة اتفاقية مستوى الخدمة لدى Database Mart، لكن نص الاتفاقية وعد وليس دليلًا. الإجمالي (المعايير المقيَّمة فقط) هو متوسط المعايير المقيَّمة مقرّبًا: أربعة معاي
+- CUDO Compute: تذكر [الوثائق](https://docs.cudocompute.com/) أن المنصة العامة للطلب الفوري أُغلقت في 31 مارس 2026؛ تبدأ العناقيد من 128 وحدة GPU عبر نموذج طلب، ولا أسعار منشورة
+- Cherry Servers: تتراوح أسعار GPU «من» بين $0.218 للساعة (A2) و$2.160 للساعة (A100) في مبدّل الدولار؛ معظم الطرازات في قائمة انتظار؛ وتذكر شروطها مهلة استرداد مدتها 15 يومًا بشروط
+- Database Mart (GPU Mart): 37 باقة GPU، في الولايات المتحدة فقط، بأسعار شهرية لمدد 1 و3 و12 و24 شهرًا؛ تكلّف H100 مبلغ $2,599 شهريًا لمدة شهر و$2,099 شهريًا لمدة 24 شهرًا
+- وفق أسعار Cherry المدرجة، لا يتفوق السعر الشهري على الفوترة بالساعة إلا فوق نحو 584 إلى 590 ساعة شهريًا لمعظم البطاقات (702 لبطاقة A100)، وهذا حساب من PromptQuorum
+- LumaDock: لا تتناول الصفحة باقاتها وأسعارها لأن صفحاتها الرسمية أعادت HTTP 403 ولم يمكن قراءتها
+- يحتاج نموذج 70B بتكميم Q4 إلى نحو 44 جيجابايت من VRAM وفق [ملخص VRAM](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) في هذا الموقع، لذا تناسبه بطاقة 48 جيجابايت أو 80 جيجابايت
+- الأسعار من كل صفحة رسمية قُرئت في 23 ديسمبر 2026، وتتغير كثيرًا
+- **اختر Cherry Servers للخوادم المخصصة بالساعة أو بمدة ثابتة مع GPU اختيارية، لدى مزود بمواقع في الاتحاد الأوروبي (لا يُبيَّن أي موقع يستضيف أي GPU)، واختر Database Mart (التي تُباع أيضًا باسم GPU Mart) لتشكيلة GPU كبيرة منشورة (37 باقة) بمدد شهرية في الولايات المتحدة.** كلاهما ينشر الأسعار ويتيح للم
+- **يمنحك مضيف خوادم GPU جهازًا لمدة ثابتة بدلًا من شريحة بالساعة من مجموعة مشتركة.** المقايضة: مرونة أقل مقابل سعر ثابت أدنى. لجانب الساعة في المقارنة، انظر جدول [تكلفة GPU السحابي بالساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour).
+- **الخادم المخصص:** جهاز فيزيائي كامل لك دون محاكاة افتراضية. تصف Cherry Servers كل خادم بأنه جهاز خاص بكامل العتاد لمستخدم واحد.
+- **GPU VPS:** جهاز افتراضي مزوّد ببطاقة GPU. تُدرج Database Mart ثماني باقات GPU VPS، من RTX 5060 بسعة 8 جيجابايت إلى RTX Pro 6000 بسعة 96 جيجابايت.
+- **العنقود:** عدد كبير من وحدات GPU مترابطة ويشغّلها المزود. تبيع CUDO Compute هذا النوع، بدءًا من 128 وحدة GPU.
+- **نموذج الفوترة:** تُدرج Cherry Servers الفوترة بالساعة والمدة الثابتة. وتُدرج Database Mart مددًا من 1 و3 و12 و24 شهرًا، ويقلّ السعر الشهري كلما طالت المدة. راجع الحد الأدنى للمدة لكل باقة: باقات VPS من RTX Pro 4000 و5000 و6000 متاحة فقط بمدد 3 و12 و24 شهرًا.
+- **التسليم:** تذكر صفحة GPU لدى Cherry Servers «حتى 24 ساعة» في موضع و«من 24 إلى 72 ساعة بحسب المنطقة المفضلة» في موضع آخر، بينما تعلن صفحتها الرئيسية عن نشر خلال 12 دقيقة للخوادم المهيأة مسبقًا. تعلن Database Mart عمومًا عن أسرع نشر خلال 15 دقيقة دون أزمنة لكل باقة.
+- **تكاليف تتجاوز السعر المعلن:** تذكر صفحة باقات Database Mart رسم إعداد لمرة واحدة بقيمة $39 على الإضافات؛ أما Hetzner، وهي بديل أدناه، فتفرض رسم إعداد على خوادم GPU في صفحة أسعار GPU لديها. لا تذكر صفحات GPU لدى Cherry Servers وDatabase Mart ما إذا كانت الأسعار تشمل ضريبة القيمة المضافة، فراجع إجما
+- الأسعار: ما يدرجه كل مضيف
+- **كل رقم أدناه من صفحة المزود نفسه التي قُرئت في 23 ديسمبر 2026، بالدولار الأمريكي.** تعرض Cherry Servers اليورو افتراضيًا وتحمل قيم الدولار خلف مبدّل العملة؛ يستخدم الجدول قيم الدولار وتذكر البنود أدناه أسعار اليورو. أسعار Cherry أسعار «من». تذكر بيانات باقات Database Mart سعرًا شهريًا لكل مدة (1 و
+- $2.160/ساعة، $1,516.00/شهر، انتظار
+- $0.733/ساعة، $432.26/شهر، انتظار
+- $0.474/ساعة، $277.13/شهر، انتظار
+- $419/شهر (24 شهرًا)، $539 (شهر)
+- $649/شهر (24 شهرًا)، $749 (3 أشهر)
+- $409/شهر (24 شهرًا)، $549 (شهر)
+- $1,559/شهر (24 شهرًا)، $1,699 (شهر)
+- $2,099/شهر (24 شهرًا)، $2,599 (شهر)
+- Cherry Servers في عرض اليورو الافتراضي: A100 80GB من €2.019 للساعة أو €1,416.82 شهريًا، وA40 بسعر €0.685 للساعة أو €403.98 شهريًا، وA10 بسعر €0.443 للساعة أو €259.00 شهريًا، وA2 بسعر €0.204 للساعة أو €119.00 شهريًا. من هذه الأربعة تعرض A2 وحدها «Configure Server»، وتعرض الثلاثة الأخرى «Join waiting 
+- تُدرج Cherry Servers أيضًا ثلاثة خوادم أساسية تكون فيها GPU اختيارية (AMD Ryzen 7700X وAMD EPYC 7402P وIntel Gold 6230R)، كلٌّ منها من €0.272 للساعة أو €135.15 شهريًا ($0.291 للساعة، $144.61 شهريًا)؛ يتسع Ryzen لوحدة GPU واحدة وEPYC لوحدتين.
+- تُدرج Database Mart أيضًا باقات متعددة GPU، مثل 2x RTX 4090 بسعر $729 شهريًا، و2x RTX 5090 بسعر $859 شهريًا، و4x A100 40GB بسعر $1,899 شهريًا لمدة 24 شهرًا. تعرض بعض الباقات الأخرى في الصفحة سعر تخفيض مع شطب السعر القديم؛ تأكد من المدة قبل المقارنة.
+- الساعة مقابل الشهر وفق أسعار Cherry المدرجة (حساب PromptQuorum): بطاقة A100 بسعر $2.160 للساعة على مدى 730 ساعة تساوي $1,576.80، مقابل $1,516.00 مدرجة شهريًا، فيوفّر الشهر الثابت نحو 4%. وفي A2 وA10 وA40 يبلغ السعر الشهري نحو 80% من 730 ساعة مفوترة. إذن لا يتفوق السعر الشهري إلا فوق نحو 584 إلى 590 
+- وفق gpu-mart.com، GPU Mart علامة تجارية لشركة Database Mart LLC؛ فباقات [databasemart.com](https://www.databasemart.com/gpu-server) و[gpu-mart.com](https://www.gpu-mart.com/) تعود إلى الشركة نفسها.
+- LumaDock: لا يُذكر سعر لأن الصفحات الرسمية أعادت HTTP 403 ولم يمكن قراءتها؛ راجع [lumadock.com](https://lumadock.com/) مباشرة.
+- لا تدرج CUDO Compute أسعارًا؛ ولا تُستخدم تدوينة CUDO أقدم من إغلاق المنصة بوصفها سعرًا حاليًا.
+- **تحدد VRAM حجم النموذج، ويضع [ملخص VRAM](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) في هذا الموقع نماذج DeepSeek-R1 المقطّرة عند نحو 9.5 جيجابايت (14B) و20.5 جيجابايت (32B) و44 جيجابايت (70B) بتكميم Q4_K_M.** هذه الأرقام أوزان مع هامش صغير؛ والسياق الطويل يحتاج أكثر. للطريقة العامة، انظر
+- 32B، بالكاد (نحو 20.5 GB)
+- تقييم PromptQuorum من حساب VRAM وليس معيارًا مقيسًا: لا يُذكر رقم للرموز في الثانية لأن PromptQuorum لم تختبر هذه الخوادم.
+- يشغّل الخادم المستأجر البرمجيات نفسها التي تعمل على جهاز محلي. لتجربة نموذج أولًا، اتبع [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)؛ ولخادم واجهة برمجية مشترك، انظر [شرح vLLM](/ar/power-local-llm/vllm-explained).
+- بطاقتان بسعة 24 جيجابايت لا تعملان كبطاقة واحدة بسعة 48 جيجابايت: يجب تقسيم النموذج على وحدات GPU، وهذا يضيف عمل إعداد. وقد يفيض النموذج الأكبر من VRAM إلى ذاكرة النظام في بعض بيئات التشغيل، فيبطؤ التوليد؛ ولم تقِس PromptQuorum مقدار ذلك.
+- **يناسب خادم GPU بمدة ثابتة أحمال العمل التي تعمل لفترات طويلة؛ والتجربة القصيرة أرخص بالساعة في مكان آخر.**
+- **واجهة استدلال تعمل دائمًا:** نموذج من 14B إلى 70B يخدم أداة داخلية طوال اليوم، حيث يسهل التنبؤ بسعر شهري ثابت.
+- **عمليات ضبط دقيق طويلة:** مهام تمتد أيامًا على بطاقة واحدة بسعة 48 إلى 96 جيجابايت، حيث تتراكم الفوترة بالساعة أيضًا.
+- **GPU خاصة لاختبارات حساسة:** جهاز كامل لعميل واحد، كما تصف Cherry Servers خوادمها المخصصة (وهذا ليس ضمانًا لحماية البيانات، انظر المخاطر والثقة).
+- **تدريب على عناقيد كبيرة:** الحالة الرئيسية التي تنطبق فيها CUDO Compute، من 128 وحدة GPU عبر عملية المبيعات لديها.
+- **غير مناسب:** بضع ساعات من GPU أو دفعة مهام متوازية؛ فالمزودون بالساعة أنسب لذلك. والمفاجأة المعتادة خادم متوقف يستمر في الفوترة، فراجع ما تحاسب عليه كل باقة أثناء الخمول.
+- **وقائع فقط، من صفحات المزودين أنفسهم التي قُرئت في 23 ديسمبر 2026.** لم تختبر PromptQuorum التوافر ولا الدعم، ولم تقرأ كل صفحة في موقع كل مزود.
+- **الاسترداد، Cherry Servers:** وفق شروط خدمتها، يمكن للعميل الذي لم يخالف الشروط طلب استرداد خلال 15 يومًا من الطلب، وتلتزم Cherry بالدفع خلال 7 أيام بعد خصم رسوم الإعداد والمكونات غير القياسية وتراخيص الأطراف الثالثة. وتنص على عدم استرداد المدة الثابتة المدفوعة مسبقًا المتبقية ما لم يُتفق كتابةً عل
+- **الفوترة، Cherry Servers:** فوترة بالساعة وبمدة ثابتة؛ أكثر من 20 وسيلة دفع منها العملات المشفرة؛ ويعود الاسترداد بالعملة المدفوعة. تقول الشروط إن أرخص الخوادم للعملاء الجدد الذين يدفعون بالعملات المشفرة تتطلب التحقق من الهوية أو شحن 100 يورو.
+- **اتفاقية مستوى الخدمة والأرصدة، Database Mart:** تذكر صفحتها توافر الشبكة والمنصة بنسبة 99.9%؛ والتعويض رصيد خدمة (ثلاثة أضعاف وقت التوقف الإضافي المعرَّف، بحد أقصى الرسم الشهري للخدمة المتأثرة) يُطبَّق على الفواتير المستقبلية فقط ولا يُدفع نقدًا، والمطالبات خلال 8 أيام عمل. وتدرج استثناءات منها ال
+- **الفوترة، CUDO Compute:** لا أسعار منشورة؛ وتذكر شروط خدمتها أن قوانين إنجلترا وويلز هي الحاكمة ما لم يُتفق على غير ذلك، مع تحديد الالتزامات في نموذج الطلب أو وثائق اتفاقية مستوى الخدمة. لم تُقرأ صفحة اتفاقية مستوى الخدمة.
+- **أين العتاد:** تذكر الصفحة الرئيسية لـ Cherry Servers ليتوانيا وأمستردام وشيكاغو وسنغافورة وستوكهولم وفرانكفورت وطوكيو، بينما تعرض صفحة GPU علم ليتوانيا فقط؛ وتذكر صفحة مراكز بيانات Database Mart دالاس بولاية تكساس وكانساس سيتي بولاية ميزوري دون تصنيف Tier أو شهادات؛ وتذكر CUDO Compute منشآت حاصلة 
+- **الشركة والقانون، Cherry Servers:** تسمّي شروطها UAB «Cherry servers»، شركة ليتوانية مقرها المسجل في شياولياي، وفق القانون الليتواني مع تحكيم في فيلنيوس (ما لم يكن العميل مستهلكًا).
+- **التعامل مع البيانات، Cherry Servers:** تذكر أن كل خادم جهاز خاص، مع حماية من DDoS افتراضيًا ومساحة نسخ احتياطي في صفحة GPU؛ لكن شروط خدمتها تقول إن Cherry Servers لا تقدّم خدمات نسخ احتياطي وإن النسخ الاحتياطي مسؤولية العميل، فتأكد مما ينطبق على خادمك.
+- **التعامل مع البيانات، Database Mart:** تذكر سياسة الخصوصية أن Database Mart LLC شركة أمريكية تعمل وفق القانون الأمريكي، وأنها لا تقرّ بالامتثال لأطر حماية بيانات خارج الولايات المتحدة مثل GDPR، ولا تقدّم ملاحق معالجة بيانات. وتقول إنها لا تبيع محتوى العملاء ولا تؤجّره ولا تشاركه مع أطراف ثالثة لأغر
+- **التعامل مع البيانات، CUDO Compute:** تذكر في [صفحة العناقيد](https://www.cudocompute.com/products/clusters) عمليات متوافقة مع GDPR («GDPR-aligned») وفرض إقامة سيادية للبيانات (ادعاءات ذاتية من المورّد لم تتحقق منها PromptQuorum، ويعتمد امتثال استخدامك لـ GDPR على التزاماتك أنت بصفتك مسؤول معالجة ا
+- **LumaDock:** تعذّرت قراءة صفحاتها (HTTP 403)، لذا لا تتناول هذه الصفحة تعاملها مع البيانات أو مواقعها أو الاسترداد لديها. اقرأ شروطها بنفسك قبل نقل بيانات إليها.
+- لا تضع بيانات خاضعة للتنظيم أو بيانات شخصية لدى أي مضيف قبل أن تقرأ سياسة خصوصيته وشروط معالجة البيانات لديه. هذا ليس استشارة قانونية.
+- **الاستضافة بمدة ثابتة تقايض المرونة بسعر ثابت.**
+- Cherry Servers: فوترة بالساعة أو بمدة ثابتة، ومواقع أوروبية مدرجة (موقع GPU غير مذكور)، ومهلة استرداد 15 يومًا في شروطها
+- Database Mart (GPU Mart): 37 باقة GPU منشورة من RTX 5060 إلى H100، مع طلب عبر الإنترنت واتفاقية مستوى خدمة بنسبة 99.9% مذكورة
+- الخوادم المخصصة: تصف Cherry Servers كلًّا منها بأنه جهاز خاص لعميل واحد
+- Cherry Servers: معظم طرازات GPU المدرجة في قائمة انتظار، والتسليم من «حتى 24 ساعة» إلى «من 24 إلى 72 ساعة» بحسب المنطقة
+- Database Mart: مواقع في الولايات المتحدة فقط، ولا إقرار بـ GDPR في سياسة الخصوصية، وتعويض اتفاقية مستوى الخدمة أرصدة لا نقد
+- CUDO Compute: تذكر أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026؛ والعناقيد من 128 وحدة GPU
+- LumaDock: تعذّرت قراءة صفحاتها
+- دفع ثمن ساعات الخمول إذا لم تكن GPU مشغولة
+- **راجع السعر الحالي والحد الأدنى للمدة في صفحة المزود نفسه قبل الطلب.**
+- 2. افتح صفحة المزود وراجع الـ GPU بالتحديد والموقع والحد الأدنى للمدة.
+- 3. Cherry Servers: البطاقات المعلّمة بقائمة انتظار تتطلب الانضمام إليها؛ والطرازات التي تعرض «Configure Server» يمكن طلبها.
+- 4. Database Mart: اختر باقة ومدة فوترة؛ يتغير السعر الشهري بتغير المدة.
+- 5. CUDO Compute: املأ نموذج الطلب في صفحة العناقيد؛ وتوقّع محادثة مع المبيعات.
+- 6. LumaDock: افتح الموقع وراجع الباقة والسعر والموقع وشروط الاسترداد بنفسك.
+- **إن لم تناسبك المدة الثابتة، فهناك خيارات بالساعة وسحابات أكبر وشراء العتاد.**
+- **خوادم GPU المخصصة لدى Hetzner:** وفق [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu) كما قُرئ في 23 ديسمبر 2026، يكلّف GEX45 (RTX PRO 4000، سعة 24 جيجابايت) €214.00 شهريًا مع رسم إعداد €209.00، ويكلّف GEX63 (RTX PRO 6000، سعة 96 جيجابايت) €999.00 شهريًا مع رسم إعداد €999.00،
+- **GPU سحابي بالساعة لدى مزود سحابي إقليمي:** [GPU السحابي لدى Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **أسعار سوق بالساعة:** [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review).
+- **الإيجار مقابل الشراء:** [استئجار GPU سحابي مقابل الشراء محليًا](/ar/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **أكثر من بطاقة واحدة:** [LLM محلية بعدة GPU](/ar/local-llms/multi-gpu-local-llms).
+- **لم تستأجر PromptQuorum أي خادم في هذه الصفحة ولم تقِس أداءه ولم تختبره عمليًا.** كل شيء مقروء من الصفحات الرسمية للمزودين في 23 ديسمبر 2026.
+- **ما ذكره المزود:** طرازات GPU والأسعار وشروط الفوترة والمواقع وشروط الاسترداد واتفاقية مستوى الخدمة وبيانات الأمان، مقروءة من [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) و[Database Mart](https://www.databasemart.com/gpu-server) و[CUDO Compute](https://docs.cudocompute.com/
+- **ما لم يُقرأ:** LumaDock التي أعادت صفحاتها الرسمية HTTP 403، وصفحة اتفاقية مستوى الخدمة لدى CUDO Compute، وشروط خدمة Database Mart التي أعادت 404.
+- **تقييم PromptQuorum:** بطاقة التقييم، وحساب الساعة مقابل الشهر، وجدول ملاءمة VRAM (حساب من ملخص هذا الموقع)، وإرشاد الشراء أو التخطي.
+- **ما لم يُقَس:** التوافر وسرعة الشبكة وزمن استجابة الدعم والرموز في الثانية.
+- هل لا تزال CUDO Compute تؤجّر وحدات GPU بالساعة؟
+- تذكر وثائق CUDO Compute أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026، وتقول صفحة العناقيد إن النشر يبدأ من 128 وحدة GPU عبر نموذج طلب (قُرئ في 23 ديسمبر 2026).
+- وفق صفحتها كما قُرئت في 23 ديسمبر 2026، تُدرج Cherry Servers أسعار «من» بقيمة $2.160 للساعة ($1,516.00 شهريًا) لبطاقة A100 80GB، و$0.733 للساعة لـ A40 48GB، و$0.474 للساعة لـ A10 24GB، و$0.218 للساعة لـ A2 16GB في مبدّل الدولار؛ والعرض الافتراضي باليورو. تُظهر عدة طرازات قائمة انتظار.
+- أين مراكز بيانات Cherry Servers وما سرعة التسليم؟
+- تذكر الصفحة الرئيسية لـ Cherry Servers ليتوانيا وأمستردام وشيكاغو وسنغافورة وستوكهولم وفرانكفورت وطوكيو؛ وتعرض صفحة GPU ليتوانيا فقط ولا تبيّن أي بطاقة في أي موقع. وتذكر للتسليم كلًّا من «حتى 24 ساعة» و«من 24 إلى 72 ساعة بحسب المنطقة المفضلة».
+- وفق شروط خدمتها، يمكن للعميل الذي لم يخالف الشروط طلب استرداد خلال 15 يومًا من الطلب بعد خصم رسوم الإعداد والمكونات غير القياسية وتراخيص الأطراف الثالثة؛ ولا استرداد للمدة الثابتة المدفوعة مسبقًا المتبقية ما لم يُتفق كتابةً على خلاف ذلك. وتعلن صفحتها الرئيسية عن ضمان استرداد لمدة 15 يومًا (قُرئ في 2
+- هل GPU Mart هي نفسها Database Mart؟
+- وفق gpu-mart.com، GPU Mart علامة تجارية لشركة Database Mart LLC، وهي شركة تأسست عام 2005 وعنوانها في ليغ سيتي بولاية تكساس، ويدرجها databasemart.com ضمن علاماته (قُرئ في 23 ديسمبر 2026). يبيع الموقعان خوادم GPU تحت هذه الشركة نفسها.
+- تذكر بيانات باقة Database Mart أن Enterprise Dedicated H100 80GB بسعر $2,599 شهريًا لمدة شهر، و$2,399 لمدة 3 أشهر، و$2,199 لمدة 12 شهرًا، و$2,099 لمدة 24 شهرًا (قُرئ في 23 ديسمبر 2026). تعرض بطاقة الباقة قيمة 24 شهرًا.
+- أين خوادم GPU لدى Database Mart وماذا تعد؟
+- جميع الباقات الـ 37 المدرجة في الولايات المتحدة؛ وتذكر صفحة مراكز البيانات دالاس بولاية تكساس وكانساس سيتي بولاية ميزوري. تذكر صفحة اتفاقية مستوى الخدمة توافرًا بنسبة 99.9% مع أرصدة فقط، وتقول سياسة الخصوصية إنها لا تقرّ بالامتثال لأطر حماية بيانات خارج الولايات المتحدة مثل GDPR (قُرئ في 23 ديسمبر 2
+- هل يستطيع خادم GPU مستأجر تشغيل نموذج 70B؟
+- يحتاج نموذج 70B بتكميم Q4_K_M إلى نحو 44 جيجابايت من VRAM وفق ملخص VRAM في هذا الموقع، لذا تكون بطاقة 48 جيجابايت بالكاد كافية وبطاقة 80 جيجابايت (A100 أو H100) كافية بهامش. هذا حساب VRAM وليس قياسًا للسرعة.
+- ماذا أمكن قراءته عن باقات GPU VPS لدى LumaDock؟
+- لا شيء. أعادت صفحاتها الرسمية HTTP 403 ولم يمكن قراءتها، لذلك لا تدّعي PromptQuorum شيئًا عن باقاتها أو أسعارها أو مواقعها أو شروطها. اقرأ شروطها وسياسة الاسترداد بنفسك.
+- فقط إذا كانت GPU مشغولة معظم الشهر. وفق أسعار Cherry Servers المدرجة، يضع حساب PromptQuorum نقطة التعادل عند نحو 584 إلى 590 ساعة شهريًا لـ A2 وA10 وA40 ونحو 702 ساعة لـ A100؛ وتحت ذلك تكون الفوترة بالساعة أقل تكلفة. تُدرج Database Mart مددًا شهرية ولا سعر ساعة في الصفحات المقروءة. الأسعار من صفحة ك
+- [أفضل مزودي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers) — المحور الذي تنتمي إليه هذه الصفحة
+- [GPU السحابي لدى Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU سحابي إقليمي بالساعة
+- [تكلفة GPU السحابي بالساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour) — مقارنة الأسعار بالساعة
+- [مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) — سوقان بالساعة
+- [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — متى يتوقف الإيجار عن الجدوى
+- [كم VRAM يحتاج LLM محلي](/ar/local-llms/how-much-vram-local-llm) — طابِق حجم النموذج مع البطاقة
+- [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) — شغّل نموذجًا على خادم مستأجر
+- [شرح vLLM](/ar/power-local-llm/vllm-explained) — قدّم نموذجًا كواجهة برمجية
+- استضافة خوادم GPU المخصصة 2026: CUDO Compute وCherry Servers وDatabase Mart (GPU Mart) وLumaDock
+- مقارنة بين أربعة مضيفي خوادم GPU اعتمادًا على صفحاتهم الرسمية التي قُرئت في 23 ديسمبر 2026. تذكر CUDO Compute أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026؛ وتُدرج Cherry Servers بطاقة A100 80GB من $2.160 للساعة؛ وتُدرج Database Mart (التي تُباع أيضًا باسم GPU Mart) بطاقة H100 80GB بسعر $2,59
+
+## 2026-12-23 (vs origin/main)
+- Dedicated GPU Server Hosting 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) and LumaDock
+- Dedicated GPU Server Hosting 2026: Cherry, Database Mart
+- GPU server hosting means renting a whole GPU machine (dedicated, bare metal or a GPU VPS) on a fixed term, instead of paying by the hour on one of the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers). This page compares four hosts from their own official pages, read on 23 Decemb
+- Dedicated GPU server hosting compared: Cherry Servers A100 from $2.160/hr, Database Mart (GPU Mart) H100 from $2,099/mo, CUDO now clusters only.
+- Dedicated GPU server hosting in 2026: CUDO Compute states it closed its public on-demand platform, Cherry Servers and Database Mart (GPU Mart) publish prices, LumaDock could not be read.
+- dedicated gpu server hosting
+- **According to each provider\'s own page, read on 23 December 2026, Cherry Servers lists an A100 80GB from $2.160/hr (waiting list) and Database Mart (also sold as GPU Mart) an H100 80GB from $2,099/mo on 24 months.** CUDO Compute says its on-demand platform closed.
+- Which GPU server host should you use: CUDO, Cherry Servers, Database Mart (GPU Mart) or LumaDock?
+- According to their own pages, read on 23 December 2026: Cherry Servers suits hourly or fixed-term dedicated servers, with a stated 15-day refund window in its terms, but most GPU models sit on a waiting list. Database Mart, which also sells as GPU Mart, lists 37 GPU plans (RTX 5060 to H100, USA only
+- CUDO Compute: its docs state the public on-demand platform closed on 31 March 2026; clusters start at 128 GPUs via a sales form, no published prices
+- Cherry Servers: A100 80GB from $2.160/hr ($1,516.00/mo, waiting list), A2 16GB from $0.218/hr; prices default to EUR on the page, the USD values are its currency toggle
+- Database Mart (GPU Mart): 37 GPU plans in the USA; H100 80GB $2,599/mo on 1 month, $2,099/mo on 24 months; RTX 5090 32GB VPS $419/mo on 24 months
+- LumaDock: its official pages returned HTTP 403 and could not be read, so nothing is claimed about its plans
+- All scores are PromptQuorum assessments from the providers\' own pages, not a hands-on lab test
+- How PromptQuorum evaluates
+- CUDO Compute\'s documentation states it closed its public on-demand platform on 31 March 2026, while Cherry Servers and Database Mart (also sold as GPU Mart) rent dedicated GPU servers at published prices and LumaDock\'s pages could not be read.
+- Quick decision guide. PromptQuorum assessment from the providers\' own pages, read on 23 December 2026: Cherry Servers and Database Mart are the two options here with readable, published prices; CUDO Compute is for large clusters only.
+- You want a large published GPU range on monthly terms (Database Mart lists 37 plans)
+- You expected CUDO Compute to rent single GPUs on demand: its docs state the public on-demand platform closed on 31 March 2026
+- You need instant delivery: Cherry Servers\' GPU page gives both "up to 24 hours" and "24 to 72 hours" depending on region
+- You need your data handled under EU data-protection terms: Database Mart\'s privacy policy says it does not represent compliance with non-US frameworks such as GDPR
+- You need plans and prices for LumaDock: its official pages could not be read
+- **PromptQuorum assessment from each provider\'s official pages, read on 23 December 2026. This is not a hands-on lab test; PromptQuorum did not rent or benchmark these servers.** Scores weigh fit for someone who wants to run an LLM on a rented GPU server, so a cluster-only seller scores low on self-
+- 9/10, Blackwell and newer
+- PromptQuorum assessment, not a hands-on lab test. Reliability (uptime, network speed, real-world throughput) was not measured, so it carries no score; Database Mart\'s SLA page was read, but an SLA text is a promise, not evidence. Overall (scored criteria only) is the average of the scored criteria,
+- CUDO Compute: its [docs](https://docs.cudocompute.com/) state the public on-demand platform closed on 31 March 2026; clusters begin at 128 GPUs through a request form, no prices published
+- Cherry Servers: GPU "from" rates run from $0.218/hr (A2) to $2.160/hr (A100) on its USD toggle; most models are on a waiting list; its terms give a 15-day refund window with conditions
+- Database Mart (GPU Mart): 37 GPU plans, USA only, monthly pricing on 1, 3, 12 and 24-month terms; the H100 costs $2,599/mo on 1 month and $2,099/mo on 24 months
+- On Cherry\'s listed rates, a monthly price only beats hourly billing above roughly 584 to 590 hours a month for most cards (702 for the A100), PromptQuorum arithmetic
+- LumaDock: plans and prices not covered because its official pages returned HTTP 403 and could not be read
+- Prices are from each official page, read on 23 December 2026, and change often
+- **Pick Cherry Servers for hourly or fixed-term dedicated servers with optional GPUs, from a provider with EU sites (which site hosts which GPU is not stated), and Database Mart (also sold as GPU Mart) for a wide published GPU range (37 plans) on monthly terms in the USA.** Both publish prices and le
+- **Billing model:** Cherry Servers lists hourly and fixed-term billing. Database Mart lists 1, 3, 12 and 24-month terms, and the monthly price falls as the term gets longer. Check the minimum term per plan: its RTX Pro 4000, 5000 and 6000 VPS plans are offered only on 3, 12 and 24-month terms.
+- **Delivery:** Cherry Servers\' GPU page states deployment takes "up to 24 hours" in one place and "24 to 72 hours depending on your preferred region" in another, while its homepage advertises 12-minute deploys for pre-built servers. Database Mart advertises a 15-minute fastest deploy in general, wit
+- **Costs beyond the headline rate:** Database Mart\'s plan page lists a $39 one-time setup fee on add-ons; Hetzner, an alternative below, charges a setup fee on the GPU servers on its GPU price page. None of the Cherry Servers or Database Mart GPU pages states whether prices include VAT, so check the
+- Pricing: What Each Host Lists
+- **Every number below comes from the provider\'s own page, read on 23 December 2026, in USD.** Cherry Servers shows EUR by default and carries USD values behind its currency toggle; the table uses the USD values and the items give the EUR prices. Cherry rates are "from" prices. Database Mart\'s plan 
+- $2.160/hr, $1,516.00/mo, waiting list
+- $0.733/hr, $432.26/mo, waiting list
+- $0.474/hr, $277.13/mo, waiting list
+- $419/mo (24 mo), $539 (1 mo)
+- $649/mo (24 mo), $749 (3 mo)
+- $409/mo (24 mo), $549 (1 mo)
+- $1,559/mo (24 mo), $1,699 (1 mo)
+- $2,099/mo (24 mo), $2,599 (1 mo)
+- Cherry Servers on its default EUR view: A100 80GB from €2.019/hr or €1,416.82/mo, A40 €0.685/hr or €403.98/mo, A10 €0.443/hr or €259.00/mo, A2 €0.204/hr or €119.00/mo. Of these four, only the A2 shows "Configure Server"; the other three show "Join waiting list".
+- Cherry Servers also lists three base servers where a GPU is optional (AMD Ryzen 7700X, AMD EPYC 7402P and Intel Gold 6230R), each from €0.272/hr or €135.15/mo ($0.291/hr, $144.61/mo); the Ryzen takes up to 1 GPU and the EPYC up to 2.
+- Database Mart also lists multi-GPU plans, for example 2x RTX 4090 at $729/mo, 2x RTX 5090 at $859/mo and 4x A100 40GB at $1,899/mo on 24 months. Some other plans on the page show a sale price with the old price struck through, so confirm the term before comparing.
+- Hourly versus monthly on Cherry\'s listed rates (PromptQuorum arithmetic): the A100 at $2.160/hr for 730 hours would be $1,576.80, against $1,516.00 listed monthly, so a flat month saves about 4%. For the A2, A10 and A40, the monthly price is about 80% of 730 hourly hours. The monthly price therefor
+- GPU Mart is a brand of Database Mart LLC according to gpu-mart.com, so the plans on [databasemart.com](https://www.databasemart.com/gpu-server) and [gpu-mart.com](https://www.gpu-mart.com/) belong to the same company.
+- LumaDock: no price is given because the official pages returned HTTP 403 and could not be read; check [lumadock.com](https://lumadock.com/) directly.
+- Two 24 GB cards do not behave like one 48 GB card: the model must be split across GPUs, which adds setup work. A model larger than the VRAM can spill into system RAM in some runtimes, which slows generation; PromptQuorum did not measure by how much.
+- **Not a fit:** a few hours of GPU time, or a burst of parallel jobs; hourly providers suit those better. A stopped server that still bills is the usual surprise, so check what each plan charges while idle.
+- **Facts only, from the providers\' own pages read on 23 December 2026.** PromptQuorum did not test uptime or support, and did not read every page of each provider\'s site.
+- **Refunds, Cherry Servers:** its terms of service say a client who has not breached the terms can request a refund within 15 days of an order, and Cherry commits to pay it within 7 days, less set-up fees, non-standard components and third-party licences. They state no refund for the remaining prepai
+- **Billing, Cherry Servers:** hourly and fixed-term billing; 20+ payment methods including crypto; refunds go back in the currency paid. The terms say the lowest-priced servers for new crypto-paying clients need identity verification or a EUR 100 top-up.
+- **SLA and credits, Database Mart:** its SLA page states 99.9% network and platform uptime; the remedy is a service credit (three times the defined additional downtime, capped at the monthly charge of the affected service), applied to future invoices only and not paid in cash, and claims are due with
+- **Billing, CUDO Compute:** no prices are published; its terms of service state the laws of England and Wales govern unless agreed otherwise, with commitments set in the order form or SLA documents. The SLA page was not read.
+- **Where the hardware is:** Cherry Servers\' homepage lists Lithuania, Amsterdam, Chicago, Singapore, Stockholm, Frankfurt and Tokyo, while its GPU page shows only a Lithuania flag; Database Mart\'s data-center page lists Dallas, Texas and Kansas City, Missouri, with no tier rating or certification n
+- **Company and law, Cherry Servers:** its terms name UAB "Cherry servers", a Lithuanian company with its registered office in Šiauliai, under Lithuanian law with arbitration in Vilnius (unless the client is a consumer).
+- **Data handling, Cherry Servers:** states each server is a private machine, with DDoS protection by default and backup storage on its GPU page; its terms of service say Cherry Servers does not provide back-up services and that backups are the client\'s responsibility, so confirm which applies to you
+- **Data handling, Database Mart:** its privacy policy says Database Mart LLC is a US company operating under US law, that it does not represent compliance with non-US data protection frameworks such as GDPR, and that it offers no data processing addendums. It says it does not sell, rent or share cust
+- **Data handling, CUDO Compute:** states GDPR-aligned operations and sovereign data residency enforcement on its [cluster page](https://www.cudocompute.com/products/clusters) (vendor self-claims not verified by PromptQuorum; whether your use is GDPR-compliant depends on your own obligations as data c
+- **LumaDock:** its pages could not be read (HTTP 403), so nothing about its data handling, locations or refunds is covered here. Read its terms yourself before moving data to it.
+- Cherry Servers: hourly or fixed-term billing, EU sites listed (GPU location not stated), refund window of 15 days in its terms
+- Database Mart (GPU Mart): 37 published GPU plans from RTX 5060 to H100, with online ordering and a stated 99.9% SLA
+- Cherry Servers: most listed GPU models show a waiting list, and delivery is "up to 24 hours" to "24 to 72 hours" by region
+- Database Mart: US locations only, no GDPR representation in its privacy policy, and SLA remedies are credits, not cash
+- CUDO Compute: states its public on-demand platform closed on 31 March 2026; clusters start at 128 GPUs
+- LumaDock: pages could not be read
+- 4. Database Mart: pick a plan and billing term; the monthly price changes with the term.
+- 6. LumaDock: open the site and check the plan, price, location and refund terms yourself.
+- **Hetzner dedicated GPU servers:** according to [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), read on 23 December 2026, the GEX45 (RTX PRO 4000, 24 GB) costs €214.00/mo plus €209.00 setup and the GEX63 (RTX PRO 6000, 96 GB) €999.00/mo plus €999.00 setup, excluding VAT, in H
+- How PromptQuorum evaluates
+- **PromptQuorum did not rent, benchmark or hands-on test any server on this page.** Everything is read from the providers\' own official pages on 23 December 2026.
+- **Provider-stated:** GPU models, prices, billing terms, locations, refund and SLA terms and security statements, read from [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) and [CUDO Compute](https://docs.cudocompute.com/)
+- **Not read:** LumaDock, whose official pages returned HTTP 403, CUDO Compute\'s SLA page, and Database Mart\'s terms of service, which returned a 404.
+- **PromptQuorum assessment:** the scorecard, the hourly-versus-monthly arithmetic, the VRAM fit table (arithmetic from this site\'s own cheat sheet) and the buy or skip guidance.
+- CUDO Compute\'s documentation states that its public on-demand platform closed on 31 March 2026, and its cluster page says deployments begin at 128 GPUs through a request form (read on 23 December 2026).
+- According to its page, read on 23 December 2026, Cherry Servers lists "from" rates of $2.160/hr ($1,516.00/mo) for an A100 80GB, $0.733/hr for an A40 48GB, $0.474/hr for an A10 24GB and $0.218/hr for an A2 16GB on its USD toggle; the default view is in EUR. Several models show a waiting list.
+- Where are Cherry Servers data centers and how fast is delivery?
+- Cherry Servers\' homepage lists Lithuania, Amsterdam, Chicago, Singapore, Stockholm, Frankfurt and Tokyo; the GPU page shows only Lithuania and does not say which GPU is where. Its GPU page gives both "up to 24 hours" and "24 to 72 hours depending on your preferred region" for delivery.
+- Its terms of service say a client who has not breached the terms can request a refund within 15 days of an order, less set-up fees, non-standard components and third-party licences, and no refund for a remaining prepaid fixed term unless agreed in writing. Its homepage advertises a 15-day money-back
+- Is GPU Mart the same as Database Mart?
+- According to gpu-mart.com, GPU Mart is a brand of Database Mart LLC, a company founded in 2005 with its address in League City, Texas, and databasemart.com lists it among its brands (read on 23 December 2026). Both sites sell GPU servers under that one company.
+- Database Mart\'s plan data lists the Enterprise Dedicated H100 80GB at $2,599 per month on a 1-month term, $2,399 on 3 months, $2,199 on 12 months and $2,099 on 24 months (read on 23 December 2026). The plan card shows the 24-month figure.
+- Where are Database Mart GPU servers located, and what does it promise?
+- All 37 listed plans are in the USA; its data-center page names Dallas, Texas and Kansas City, Missouri. Its SLA page states 99.9% uptime with credits only, and its privacy policy says it does not represent compliance with non-US data protection frameworks such as GDPR (read on 23 December 2026).
+- What could be read about LumaDock\'s GPU VPS plans?
+- Nothing. Its official pages returned HTTP 403 and could not be read, so PromptQuorum makes no claim about its plans, prices, locations or terms. Read its terms and refund policy yourself.
+- Only if the GPU is busy most of the month. On Cherry Servers\' listed rates, PromptQuorum arithmetic puts the break-even at roughly 584 to 590 hours a month for the A2, A10 and A40 and about 702 hours for the A100; below that, hourly billing costs less. Database Mart lists monthly terms and no hourl
+- Dedicated GPU Server Hosting 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) and LumaDock
+- A comparison of four GPU server hosts from their official pages, read on 23 December 2026. CUDO Compute states its public on-demand platform closed on 31 March 2026; Cherry Servers lists an A100 80GB from $2.160 per hour; Database Mart (also sold as GPU Mart) lists an H100 80GB at $2,599 per month o
+- Dedizierter GPU-Server mieten 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) und LumaDock
+- GPU-Server mieten 2026: Cherry, Database Mart, CUDO
+- GPU-Server-Hosting bedeutet, eine ganze GPU-Maschine (dediziert, Bare Metal oder als GPU VPS) für eine feste Laufzeit zu mieten, statt stundenweise bei einem der [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) zu zahlen. Diese Seite vergleicht vier Hoster anhand ihrer eigen
+- GPU-Server mieten im Vergleich: Cherry Servers A100 ab 2,160 $/Std., Database Mart (GPU Mart) H100 ab 2.099 $/Monat, CUDO nur noch Cluster ab 128 GPUs.
+- Dedizierte GPU-Server 2026: CUDO Compute gibt die Schließung der öffentlichen On-Demand-Plattform an, Cherry Servers und Database Mart (GPU Mart) veröffentlichen Preise, LumaDock war nicht lesbar.
+- **Laut den eigenen Seiten der Anbieter (gelesen am 23. Dezember 2026) listet Cherry Servers eine A100 80GB ab 2,160 $/Std. (Warteliste), Database Mart (auch als GPU Mart verkauft) eine H100 80GB ab 2.099 $/Monat bei 24 Monaten.** CUDO Compute gibt an, die On-Demand-Plattform geschlossen zu haben.
+- Welchen GPU-Server-Hoster sollten Sie nutzen: CUDO, Cherry Servers, Database Mart (GPU Mart) oder LumaDock?
+- Laut den eigenen Seiten, gelesen am 23. Dezember 2026: Cherry Servers passt für dedizierte Server stündlich oder mit fester Laufzeit, mit einer in den AGB genannten Erstattungsfrist von 15 Tagen, aber die meisten GPU-Modelle stehen auf einer Warteliste. Database Mart, das auch als GPU Mart verkauft,
+- CUDO Compute: laut Doku ist die öffentliche On-Demand-Plattform seit 31. März 2026 geschlossen; Cluster ab 128 GPUs über ein Vertriebsformular, keine veröffentlichten Preise
+- Cherry Servers: A100 80GB ab 2,160 $/Std. (1.516,00 $/Monat, Warteliste), A2 16GB ab 0,218 $/Std.; die Seite zeigt standardmäßig EUR, die USD-Werte stammen aus dem Währungsumschalter
+- Database Mart (GPU Mart): 37 GPU-Tarife in den USA; H100 80GB 2.599 $/Monat bei 1 Monat, 2.099 $/Monat bei 24 Monaten; RTX 5090 32GB VPS 419 $/Monat bei 24 Monaten
+- LumaDock: die offiziellen Seiten lieferten HTTP 403 und konnten nicht gelesen werden, daher keine Aussage zu den Tarifen
+- Alle Bewertungen sind PromptQuorum-Einschätzungen aus den eigenen Seiten der Anbieter, kein praktischer Labortest
+- Wie PromptQuorum bewertet
+- Die Dokumentation von CUDO Compute gibt an, dass die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen wurde, während Cherry Servers und Database Mart (auch als GPU Mart verkauft) dedizierte GPU-Server zu veröffentlichten Preisen vermieten und die Seiten von LumaDock nicht gelesen werden 
+- Ein GPU-Server-Hoster vermietet Ihnen eine ganze Maschine mit Grafikkarte für einen festen Zeitraum, meist einen Monat oder länger, statt stundenweise abzurechnen. Das passt zu einem Modell, das den ganzen Tag läuft. Für ein kurzes Experiment passt es schlecht, weil Sie die Zeit bezahlen, ob die GPU
+- Schnelle Entscheidungshilfe. Einschätzung von PromptQuorum aus den eigenen Seiten der Anbieter, gelesen am 23. Dezember 2026: Cherry Servers und Database Mart sind hier die beiden Optionen mit lesbaren, veröffentlichten Preisen; CUDO Compute ist nur für große Cluster gedacht.
+- **GPU-Server mieten, wenn:**
+- Ihr Modell oder Ihre API den größten Teil des Tages läuft und ein fester Monatspreis die stündliche Abrechnung schlägt
+- Sie einen Anbieter mit EU-Standorten wollen (Cherry Servers nennt Litauen, Stockholm, Amsterdam und Frankfurt; die GPU-Seite sagt nicht, welche GPU wo steht)
+- Sie eine große veröffentlichte GPU-Auswahl mit Monatslaufzeiten wollen (Database Mart listet 37 Tarife)
+- Sie eine GPU nur für wenige Stunden brauchen; mieten Sie dann stündlich, siehe die [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers)
+- Sie erwartet haben, bei CUDO Compute einzelne GPUs auf Abruf zu mieten: laut Doku wurde die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen
+- Sie sofortige Bereitstellung brauchen: Die GPU-Seite von Cherry Servers nennt je nach Region sowohl „bis zu 24 Stunden“ als auch „24 bis 72 Stunden“
+- Sie Ihre Daten unter EU-Datenschutzbedingungen verarbeiten lassen müssen: Die Datenschutzerklärung von Database Mart sagt, dass keine Konformität mit außerhalb der USA geltenden Rahmen wie der DSGVO zugesichert wird
+- Sie Tarife und Preise von LumaDock brauchen: dessen offizielle Seiten konnten nicht gelesen werden
+- **Einschätzung von PromptQuorum aus den offiziellen Seiten jedes Anbieters, gelesen am 23. Dezember 2026. Das ist kein praktischer Labortest; PromptQuorum hat diese Server weder gemietet noch gemessen.** Die Noten gewichten die Eignung für alle, die ein LLM auf einem gemieteten GPU-Server betreiben 
+- 2/10, keine veröffentlicht
+- Belege zur Zuverlässigkeit
+- Einfachheit der Einrichtung
+- 9/10, Blackwell und neuer
+- 6/10, FAQ und AGB gelesen
+- Einschätzung von PromptQuorum, kein praktischer Labortest. Zuverlässigkeit (Verfügbarkeit, Netzwerkgeschwindigkeit, reale Durchsatzwerte) wurde nicht gemessen und erhält daher keine Note; die SLA-Seite von Database Mart wurde gelesen, ein SLA-Text ist aber ein Versprechen, kein Beleg. Gesamt (nur be
+- CUDO Compute: Die [Doku](https://docs.cudocompute.com/) gibt an, dass die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen wurde; Cluster beginnen bei 128 GPUs über ein Anfrageformular, keine veröffentlichten Preise
+- Cherry Servers: GPU-Preise „ab“ reichen im USD-Umschalter von 0,218 $/Std. (A2) bis 2,160 $/Std. (A100); die meisten Modelle stehen auf einer Warteliste; die AGB nennen eine Erstattungsfrist von 15 Tagen mit Bedingungen
+- Database Mart (GPU Mart): 37 GPU-Tarife, nur USA, Monatspreise bei Laufzeiten von 1, 3, 12 und 24 Monaten; die H100 kostet 2.599 $/Monat bei 1 Monat und 2.099 $/Monat bei 24 Monaten
+- Bei den gelisteten Cherry-Preisen schlägt der Monatspreis die Stundenabrechnung erst ab etwa 584 bis 590 Stunden im Monat (bei der A100 ab 702), Rechnung von PromptQuorum
+- LumaDock: Tarife und Preise nicht behandelt, weil die offiziellen Seiten HTTP 403 lieferten und nicht gelesen werden konnten
+- Ein 70B-Modell in Q4 braucht laut dem [VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) dieser Website rund 44 GB VRAM, passt also auf eine 48-GB- oder 80-GB-Karte
+- Preise stammen von der jeweiligen offiziellen Seite, gelesen am 23. Dezember 2026, und ändern sich oft
+- **Wählen Sie Cherry Servers für dedizierte Server mit optionalen GPUs, stündlich oder mit fester Laufzeit, bei einem Anbieter mit EU-Standorten (welcher Standort welche GPU hostet, ist nicht angegeben), und Database Mart (auch als GPU Mart verkauft) für eine große veröffentlichte GPU-Auswahl (37 Tar
+- **Ein GPU-Server-Hoster gibt Ihnen eine Maschine für einen festen Zeitraum statt eines stündlichen Anteils an einem gemeinsamen Pool.** Der Tausch: weniger Flexibilität gegen einen niedrigeren Pauschalpreis. Für die Stundenseite des Vergleichs siehe die Tabelle [Cloud-GPU-Kosten pro Stunde](/de/prom
+- **GPU VPS:** eine virtuelle Maschine mit angehängter GPU. Database Mart listet acht GPU-VPS-Tarife, von einer RTX 5060 8 GB bis zu einer RTX Pro 6000 96 GB.
+- **Cluster:** viele GPUs, die vom Anbieter verbunden und betrieben werden. CUDO Compute verkauft das, ab 128 GPUs.
+- **Abrechnungsmodell:** Cherry Servers listet stündliche und feste Laufzeiten. Database Mart listet Laufzeiten von 1, 3, 12 und 24 Monaten, und der Monatspreis sinkt mit längerer Laufzeit. Prüfen Sie die Mindestlaufzeit je Tarif: Die VPS-Tarife RTX Pro 4000, 5000 und 6000 gibt es nur mit 3, 12 und 24
+- **Bereitstellung:** Die GPU-Seite von Cherry Servers nennt an einer Stelle „bis zu 24 Stunden“ und an anderer „24 bis 72 Stunden je nach gewünschter Region“; die Startseite bewirbt 12-Minuten-Deployments für vorkonfigurierte Server. Database Mart bewirbt allgemein ein 15-Minuten-Deployment, ohne Zei
+- **Kosten jenseits des Grundpreises:** Auf der Tarifseite von Database Mart steht für Add-ons eine einmalige Einrichtungsgebühr von 39 $; Hetzner, eine Alternative weiter unten, berechnet auf den GPU-Servern seiner GPU-Preisseite eine Einrichtungsgebühr. Weder die GPU-Seiten von Cherry Servers noch d
+- Preise: Was jeder Hoster listet
+- **Jede Zahl unten stammt von der eigenen Seite des Anbieters, gelesen am 23. Dezember 2026, in USD.** Cherry Servers zeigt standardmäßig EUR und führt USD-Werte hinter seinem Währungsumschalter; die Tabelle nutzt die USD-Werte, die Punkte darunter nennen die EUR-Preise. Cherry-Preise sind „ab“-Preis
+- Nicht veröffentlicht, Formular
+- 2,160 $/Std., 1.516,00 $/Mon., Warteliste
+- 0,733 $/Std., 432,26 $/Mon., Warteliste
+- 0,474 $/Std., 277,13 $/Mon., Warteliste
+- 0,218 $/Std., 127,33 $/Mon.
+- 419 $/Mon. (24 Mon.), 539 $ (1 Mon.)
+- 649 $/Mon. (24 Mon.), 749 $ (3 Mon.)
+- 409 $/Mon. (24 Mon.), 549 $ (1 Mon.)
+- 1.559 $/Mon. (24 Mon.), 1.699 $ (1 Mon.)
+- 2.099 $/Mon. (24 Mon.), 2.599 $ (1 Mon.)
+- Cherry Servers in der EUR-Standardansicht: A100 80GB ab 2,019 €/Std. oder 1.416,82 €/Monat, A40 0,685 €/Std. oder 403,98 €/Monat, A10 0,443 €/Std. oder 259,00 €/Monat, A2 0,204 €/Std. oder 119,00 €/Monat. Von diesen vier zeigt nur die A2 „Configure Server“; die anderen drei zeigen „Join waiting list
+- Cherry Servers listet außerdem drei Basisserver mit optionaler GPU (AMD Ryzen 7700X, AMD EPYC 7402P und Intel Gold 6230R), je ab 0,272 €/Std. oder 135,15 €/Monat (0,291 $/Std., 144,61 $/Monat); der Ryzen nimmt bis zu 1 GPU auf, der EPYC bis zu 2.
+- Database Mart listet auch Multi-GPU-Tarife, zum Beispiel 2x RTX 4090 für 729 $/Monat, 2x RTX 5090 für 859 $/Monat und 4x A100 40GB für 1.899 $/Monat bei 24 Monaten. Einige andere Tarife zeigen einen Aktionspreis mit durchgestrichenem Altpreis; bestätigen Sie die Laufzeit, bevor Sie vergleichen.
+- Stunde gegen Monat bei den gelisteten Cherry-Preisen (Rechnung von PromptQuorum): Die A100 zu 2,160 $/Std. über 730 Stunden ergäbe 1.576,80 $, gegenüber 1.516,00 $ Monatspreis; ein fester Monat spart also etwa 4 %. Bei A2, A10 und A40 liegt der Monatspreis bei rund 80 % von 730 Stundenpreisen. Der M
+- GPU Mart ist laut gpu-mart.com eine Marke der Database Mart LLC; die Tarife auf [databasemart.com](https://www.databasemart.com/gpu-server) und [gpu-mart.com](https://www.gpu-mart.com/) gehören also zum selben Unternehmen.
+- LumaDock: Es wird kein Preis genannt, weil die offiziellen Seiten HTTP 403 lieferten und nicht gelesen werden konnten; prüfen Sie [lumadock.com](https://lumadock.com/) direkt.
+- **Der VRAM bestimmt die Modellgröße, und der [VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) dieser Website nennt für DeepSeek-R1-Distills etwa 9,5 GB (14B), 20,5 GB (32B) und 44 GB (70B) bei der Quantisierung Q4_K_M.** Diese Werte sind Gewichte plus ein kleiner Zuschlag; ei
+- Einschätzung von PromptQuorum aus VRAM-Rechnung, kein gemessener Benchmark: Es wird keine Tokens-pro-Sekunde-Zahl genannt, weil PromptQuorum diese Server nicht getestet hat.
+- Ein gemieteter Server nutzt dieselbe Software wie ein lokaler Rechner. Um ein Modell zuerst auszuprobieren, folgen Sie der Anleitung [Ollama installieren](/de/local-llms/how-to-install-ollama); für einen gemeinsamen API-Server siehe [vLLM erklärt](/de/power-local-llm/vllm-explained).
+- Zwei 24-GB-Karten verhalten sich nicht wie eine 48-GB-Karte: Das Modell muss auf die GPUs aufgeteilt werden, was Einrichtungsaufwand bedeutet. Ein Modell, das größer als der VRAM ist, kann in manchen Laufzeiten in den Arbeitsspeicher auslagern, was die Erzeugung verlangsamt; PromptQuorum hat nicht g
+- **Dauerhaft laufende Inferenz-API:** ein Modell von 14B bis 70B, das ganztägig ein internes Tool bedient, wo ein fester Monatspreis planbar ist.
+- **Lange Fine-Tuning-Läufe:** mehrtägige Jobs auf einer einzelnen Karte mit 48 GB bis 96 GB, bei denen auch die Stundenabrechnung ins Gewicht fiele.
+- **Training auf großen Clustern:** der Hauptfall für CUDO Compute, ab 128 GPUs über seinen Vertriebsprozess.
+- **Nicht geeignet:** wenige Stunden GPU-Zeit oder eine Welle paralleler Jobs; stündliche Anbieter passen dafür besser. Ein gestoppter Server, der weiter abgerechnet wird, ist die übliche Überraschung; prüfen Sie daher, was jeder Tarif im Leerlauf berechnet.
+- **Nur Fakten, von den eigenen Seiten der Anbieter, gelesen am 23. Dezember 2026.** PromptQuorum hat weder Verfügbarkeit noch Support getestet und nicht jede Seite jedes Anbieters gelesen.
+- **Erstattung, Cherry Servers:** Laut seinen AGB kann ein Kunde, der nicht gegen die Bedingungen verstoßen hat, innerhalb von 15 Tagen nach der Bestellung eine Erstattung beantragen; Cherry sagt die Zahlung innerhalb von 7 Tagen zu, abzüglich Einrichtungsgebühren, Nicht-Standard-Komponenten und Dritt
+- **Abrechnung, Cherry Servers:** stündliche und feste Laufzeiten; über 20 Zahlungsarten inklusive Krypto; Erstattungen gehen in der gezahlten Währung zurück. Laut AGB brauchen die günstigsten Server für Neukunden mit Kryptozahlung eine Identitätsprüfung oder eine Aufladung von 100 EUR.
+- **SLA und Gutschriften, Database Mart:** Seine SLA-Seite nennt 99,9 % Netzwerk- und Plattformverfügbarkeit; die Abhilfe ist eine Servicegutschrift (das Dreifache der definierten zusätzlichen Ausfallzeit, begrenzt auf die Monatsgebühr des betroffenen Dienstes), nur auf künftige Rechnungen angerechnet
+- **Abrechnung, CUDO Compute:** Es werden keine Preise veröffentlicht; laut seinen Nutzungsbedingungen gilt das Recht von England und Wales, sofern nichts anderes vereinbart ist, mit Zusagen im Bestellformular oder in SLA-Dokumenten. Die SLA-Seite wurde nicht gelesen.
+- **Wo die Hardware steht:** Die Startseite von Cherry Servers nennt Litauen, Amsterdam, Chicago, Singapur, Stockholm, Frankfurt und Tokio, die GPU-Seite zeigt aber nur eine Litauen-Flagge; die Rechenzentrumsseite von Database Mart nennt Dallas, Texas und Kansas City, Missouri, ohne Tier-Einstufung od
+- **Unternehmen und Recht, Cherry Servers:** Seine AGB nennen UAB „Cherry servers“, ein litauisches Unternehmen mit Sitz in Šiauliai, nach litauischem Recht mit Schiedsverfahren in Vilnius (außer bei Verbrauchern).
+- **Datenhandhabung, Cherry Servers:** nennt jeden Server eine private Maschine, mit DDoS-Schutz standardmäßig und Backup-Speicher auf seiner GPU-Seite; seine AGB sagen aber, Cherry Servers biete keine Backup-Dienste an und Backups seien Sache des Kunden. Klären Sie also, was für Ihren Server gilt.
+- **Datenhandhabung, Database Mart:** Seine Datenschutzerklärung sagt, Database Mart LLC sei ein US-Unternehmen, das nach US-Recht arbeitet, sichere keine Konformität mit außerhalb der USA geltenden Datenschutzrahmen wie der DSGVO zu und biete keine Auftragsverarbeitungsverträge an. Es verkaufe, vermi
+- **Datenhandhabung, CUDO Compute:** nennt auf seiner [Cluster-Seite](https://www.cudocompute.com/products/clusters) DSGVO-konforme Abläufe („GDPR-aligned“) und erzwungene souveräne Datenresidenz (Eigenangaben des Anbieters, von PromptQuorum nicht geprüft; ob Ihre Nutzung DSGVO-konform ist, hängt von 
+- **LumaDock:** Die Seiten konnten nicht gelesen werden (HTTP 403), daher wird hier nichts zu Datenhandhabung, Standorten oder Erstattungen behandelt. Lesen Sie die Bedingungen selbst, bevor Sie Daten dorthin verlagern.
+- Legen Sie keine regulierten oder personenbezogenen Daten bei einem Hoster ab, bevor Sie dessen Datenschutzerklärung und Auftragsverarbeitungsbedingungen gelesen haben. Das ist keine Rechtsberatung.
+- **Feste Laufzeiten tauschen Flexibilität gegen einen Pauschalpreis.**
+- Cherry Servers: stündliche oder feste Abrechnung, EU-Standorte gelistet (GPU-Standort nicht angegeben), Erstattungsfrist von 15 Tagen in den AGB
+- Database Mart (GPU Mart): 37 veröffentlichte GPU-Tarife von RTX 5060 bis H100, mit Online-Bestellung und einem genannten SLA von 99,9 %
+- Ein fester Monatspreis passt zu einem Dauerbetrieb
+- Cherry Servers: die meisten gelisteten GPU-Modelle zeigen eine Warteliste, und die Bereitstellung dauert je nach Region „bis zu 24 Stunden“ bis „24 bis 72 Stunden“
+- Database Mart: nur Standorte in den USA, in der Datenschutzerklärung keine DSGVO-Zusicherung, und SLA-Abhilfe sind Gutschriften, kein Geld
+- LumaDock: Seiten konnten nicht gelesen werden
+- Bezahlte Leerlaufzeit, wenn die GPU nicht ausgelastet ist
+- **Prüfen Sie vor der Bestellung den aktuellen Preis und die Mindestlaufzeit auf der Seite des Anbieters.**
+- 1. Wählen Sie die benötigte Modellgröße und dann die VRAM-Klasse aus der Passungstabelle oben.
+- 2. Öffnen Sie die Anbieterseite und prüfen Sie GPU, Standort und Mindestlaufzeit genau.
+- 3. Cherry Servers: Bei GPUs mit Warteliste müssen Sie sich auf die Liste setzen; Modelle mit „Configure Server“ lassen sich bestellen.
+- 4. Database Mart: Wählen Sie Tarif und Laufzeit; der Monatspreis ändert sich mit der Laufzeit.
+- 5. CUDO Compute: Füllen Sie das Anfrageformular auf der Cluster-Seite aus; erwarten Sie ein Vertriebsgespräch.
+- 6. LumaDock: Öffnen Sie die Website und prüfen Sie Tarif, Preis, Standort und Erstattungsbedingungen selbst.
+- **Wenn eine feste Laufzeit nicht passt, gibt es stündliche Angebote, größere Clouds und den Hardware-Kauf.**
+- **Dedizierte GPU-Server von Hetzner:** Laut [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), gelesen am 23. Dezember 2026, kostet der GEX45 (RTX PRO 4000, 24 GB) 214,00 €/Monat plus 209,00 € Einrichtung und der GEX63 (RTX PRO 6000, 96 GB) 999,00 €/Monat plus 999,00 € Einrichtu
+- **Stündliche Marktplatzpreise:** [Vast.ai-Rezension](/de/power-local-llm/vast-ai-review).
+- **Mieten oder kaufen:** [GPU-Cloud mieten oder On-Prem kaufen](/de/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **Server kaufen:** [Kaufratgeber für Enterprise-GPU-Server](/de/local-llms/enterprise-gpu-server-buying-guide-2026).
+- **Mehr als eine Karte:** [Multi-GPU für lokale LLMs](/de/local-llms/multi-gpu-local-llms).
+- Wie PromptQuorum bewertet
+- **PromptQuorum hat keinen Server auf dieser Seite gemietet, gemessen oder praktisch getestet.** Alles wurde am 23. Dezember 2026 von den offiziellen Seiten der Anbieter gelesen.
+- **Vom Anbieter angegeben:** GPU-Modelle, Preise, Abrechnungsbedingungen, Standorte, Erstattungs- und SLA-Bedingungen sowie Sicherheitsangaben, gelesen bei [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) und [CUDO Compute
+- **Nicht gelesen:** LumaDock, dessen offizielle Seiten HTTP 403 lieferten, die SLA-Seite von CUDO Compute und die Nutzungsbedingungen von Database Mart, die einen 404 lieferten.
+- **Einschätzung von PromptQuorum:** die Scorecard, die Rechnung Stunde gegen Monat, die VRAM-Passungstabelle (Rechnung aus dem eigenen Spickzettel dieser Website) und die Kaufen-oder-Überspringen-Hinweise.
+- Vermietet CUDO Compute noch GPUs stundenweise?
+- Die Dokumentation von CUDO Compute gibt an, dass die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen wurde, und die Cluster-Seite nennt Bereitstellungen ab 128 GPUs über ein Anfrageformular (gelesen am 23. Dezember 2026).
+- Laut seiner Seite, gelesen am 23. Dezember 2026, listet Cherry Servers Preise „ab“ 2,160 $/Std. (1.516,00 $/Monat) für eine A100 80GB, 0,733 $/Std. für eine A40 48GB, 0,474 $/Std. für eine A10 24GB und 0,218 $/Std. für eine A2 16GB im USD-Umschalter; die Standardansicht ist in EUR. Mehrere Modelle z
+- Wo stehen die Rechenzentren von Cherry Servers, und wie schnell wird geliefert?
+- Die Startseite von Cherry Servers nennt Litauen, Amsterdam, Chicago, Singapur, Stockholm, Frankfurt und Tokio; die GPU-Seite zeigt nur Litauen und sagt nicht, welche GPU wo steht. Für die Lieferung nennt sie sowohl „bis zu 24 Stunden“ als auch „24 bis 72 Stunden je nach gewünschter Region“.
+- Gibt es bei Cherry Servers eine Geld-zurück-Garantie?
+- Laut AGB kann ein Kunde, der nicht gegen die Bedingungen verstoßen hat, innerhalb von 15 Tagen nach der Bestellung eine Erstattung beantragen, abzüglich Einrichtungsgebühren, Nicht-Standard-Komponenten und Drittlizenzen; für eine restliche vorausbezahlte feste Laufzeit gibt es keine Erstattung, sofe
+- Ist GPU Mart dasselbe wie Database Mart?
+- Laut gpu-mart.com ist GPU Mart eine Marke der Database Mart LLC, eines 2005 gegründeten Unternehmens mit Adresse in League City, Texas, und databasemart.com führt sie unter seinen Marken (gelesen am 23. Dezember 2026). Beide Seiten verkaufen GPU-Server unter diesem einen Unternehmen.
+- Die Tarifdaten von Database Mart nennen für die Enterprise Dedicated H100 80GB 2.599 $ pro Monat bei 1 Monat, 2.399 $ bei 3 Monaten, 2.199 $ bei 12 Monaten und 2.099 $ bei 24 Monaten (gelesen am 23. Dezember 2026). Die Tarifkarte zeigt den 24-Monats-Wert.
+- Wo stehen die GPU-Server von Database Mart, und was sagt der Anbieter zu?
+- Alle 37 gelisteten Tarife liegen in den USA; die Rechenzentrumsseite nennt Dallas, Texas und Kansas City, Missouri. Die SLA-Seite nennt 99,9 % Verfügbarkeit mit reinen Gutschriften, und die Datenschutzerklärung sagt, dass keine Konformität mit außerhalb der USA geltenden Datenschutzrahmen wie der DS
+- Ein 70B-Modell in Q4_K_M braucht laut dem VRAM-Spickzettel dieser Website rund 44 GB VRAM; eine 48-GB-Karte ist also knapp, und eine 80-GB-Karte (A100, H100) passt mit Reserve. Das ist VRAM-Rechnung, keine Geschwindigkeitsmessung.
+- Was konnte zu den GPU-VPS-Tarifen von LumaDock gelesen werden?
+- Nichts. Die offiziellen Seiten lieferten HTTP 403 und konnten nicht gelesen werden, daher macht PromptQuorum keine Aussage zu Tarifen, Preisen, Standorten oder Bedingungen. Lesen Sie die Bedingungen und die Erstattungsregel selbst.
+- Nur wenn die GPU den größten Teil des Monats ausgelastet ist. Bei den gelisteten Preisen von Cherry Servers liegt der Break-even laut Rechnung von PromptQuorum bei etwa 584 bis 590 Stunden im Monat für A2, A10 und A40 und bei rund 702 Stunden für die A100; darunter ist die Stundenabrechnung günstige
+- [Beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — der Hub, zu dem diese Seite gehört
+- [Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour) — Preisvergleich pro Stunde
+- [Runpod vs. Vast.ai Preise](/de/prompt-bites/runpod-vs-vastai-pricing) — zwei Stunden-Marktplätze
+- [Kaufen-oder-Mieten-Rechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — ab wann sich Mieten nicht mehr lohnt
+- [Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm) — Modellgröße zur Karte passend wählen
+- Dedizierter GPU-Server mieten 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) und LumaDock
+- Ein Vergleich von vier GPU-Server-Hostern anhand ihrer offiziellen Seiten, gelesen am 23. Dezember 2026. CUDO Compute gibt an, die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen zu haben; Cherry Servers listet eine A100 80GB ab 2,160 $ pro Stunde; Database Mart (auch als GPU Mart verka
+- Hébergement de serveurs GPU dédiés en 2026 : CUDO Compute, Cherry Servers, Database Mart (GPU Mart) et LumaDock
+- Serveur GPU dédié 2026 : Cherry, Database Mart, CUDO
+- L\'hébergement de serveurs GPU consiste à louer une machine GPU entière (dédiée, bare metal ou GPU VPS) pour une durée fixe, au lieu de payer à l\'heure chez l\'un des [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers). Cette page compare quatre hébergeurs d\'après l
+- Serveur GPU dédié comparé : Cherry Servers A100 dès 2,160 $/h, Database Mart (GPU Mart) H100 dès 2 099 $/mois, CUDO réservé aux clusters de 128 GPU.
+- Serveurs GPU dédiés en 2026 : CUDO Compute indique avoir fermé sa plateforme à la demande, Cherry Servers et Database Mart (GPU Mart) publient leurs prix, LumaDock n\'était pas lisible.
+- **D\'après leurs pages officielles (lues le 23 décembre 2026), Cherry Servers liste une A100 80GB dès 2,160 $/h (liste d\'attente), Database Mart (alias GPU Mart) une H100 80GB dès 2 099 $/mois sur 24 mois.** CUDO Compute indique avoir fermé son offre à la demande.
+- Quel hébergeur de serveurs GPU choisir : CUDO, Cherry Servers, Database Mart (GPU Mart) ou LumaDock ?
+- D\'après leurs propres pages, lues le 23 décembre 2026 : Cherry Servers convient aux serveurs dédiés à l\'heure ou à durée fixe, avec un délai de remboursement de 15 jours indiqué dans ses conditions, mais la plupart des modèles GPU sont sur liste d\'attente. Database Mart, qui vend aussi sous le no
+- CUDO Compute : sa documentation indique que la plateforme publique à la demande est fermée depuis le 31 mars 2026 ; clusters dès 128 GPU via un formulaire commercial, aucun prix publié
+- Cherry Servers : A100 80GB dès 2,160 $/h (1 516,00 $/mois, liste d\'attente), A2 16GB dès 0,218 $/h ; la page affiche l\'euro par défaut, les valeurs en dollars viennent de son sélecteur de devise
+- Database Mart (GPU Mart) : 37 offres GPU aux États-Unis ; H100 80GB à 2 599 $/mois sur 1 mois, 2 099 $/mois sur 24 mois ; RTX 5090 32GB VPS à 419 $/mois sur 24 mois
+- LumaDock : les pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues ; aucune affirmation sur ses offres
+- Toutes les notes sont des évaluations de PromptQuorum d\'après les pages des fournisseurs, pas un test pratique en laboratoire
+- Comment PromptQuorum évalue
+- La documentation de CUDO Compute indique que sa plateforme publique à la demande a fermé le 31 mars 2026, tandis que Cherry Servers et Database Mart (aussi vendu sous le nom GPU Mart) louent des serveurs GPU dédiés à des prix publiés et que les pages de LumaDock n\'ont pas pu être lues.
+- Un hébergeur de serveurs GPU vous loue une machine entière avec une carte graphique pour une durée fixe, en général un mois ou plus, au lieu de facturer à l\'heure. Cela convient à un modèle qui tourne toute la journée. Cela convient mal à une expérience courte, car vous payez le temps que le GPU so
+- Guide de décision rapide. Évaluation de PromptQuorum d\'après les pages des fournisseurs, lues le 23 décembre 2026 : Cherry Servers et Database Mart sont les deux options ici dont les prix publiés sont lisibles ; CUDO Compute vise uniquement les grands clusters.
+- **Louer un serveur GPU si :**
+- Votre modèle ou votre API tourne la plus grande partie de la journée, de sorte qu\'un prix mensuel fixe bat la facturation à l\'heure
+- Vous voulez un fournisseur avec des sites dans l\'UE (Cherry Servers cite la Lituanie, Stockholm, Amsterdam et Francfort ; la page GPU n\'indique pas quel GPU se trouve où)
+- Vous voulez un large choix de GPU publié sur des durées mensuelles (Database Mart liste 37 offres)
+- Vous avez besoin d\'un GPU pour quelques heures ; louez plutôt à l\'heure, voir les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers)
+- Vous pensiez que CUDO Compute loue des GPU à l\'unité à la demande : sa documentation indique que la plateforme publique à la demande a fermé le 31 mars 2026
+- Vous avez besoin d\'une livraison immédiate : la page GPU de Cherry Servers indique à la fois « jusqu\'à 24 heures » et « 24 à 72 heures » selon la région
+- Vous devez traiter vos données selon les règles européennes de protection des données : la politique de confidentialité de Database Mart indique qu\'elle ne garantit pas la conformité à des cadres hors États-Unis comme le RGPD
+- Vous avez besoin des offres et des prix de LumaDock : ses pages officielles n\'ont pas pu être lues
+- **Évaluation de PromptQuorum d\'après les pages officielles de chaque fournisseur, lues le 23 décembre 2026. Ce n\'est pas un test pratique en laboratoire ; PromptQuorum n\'a ni loué ni mesuré ces serveurs.** Les notes pèsent l\'adéquation pour quelqu\'un qui veut faire tourner un LLM sur un serveur
+- Facilité de mise en route
+- Évaluation de PromptQuorum, pas un test pratique en laboratoire. La fiabilité (disponibilité, débit réseau, performances réelles) n\'a pas été mesurée et n\'a donc aucune note ; la page SLA de Database Mart a été lue, mais un texte de SLA est une promesse, pas une preuve. Le global (critères notés u
+- CUDO Compute : sa [documentation](https://docs.cudocompute.com/) indique que la plateforme publique à la demande a fermé le 31 mars 2026 ; les clusters commencent à 128 GPU via un formulaire de demande, aucun prix publié
+- Cherry Servers : les tarifs GPU « à partir de » vont de 0,218 $/h (A2) à 2,160 $/h (A100) dans son sélecteur en dollars ; la plupart des modèles sont sur liste d\'attente ; ses conditions prévoient un délai de remboursement de 15 jours, sous conditions
+- Database Mart (GPU Mart) : 37 offres GPU, États-Unis uniquement, prix mensuels sur des durées de 1, 3, 12 et 24 mois ; la H100 coûte 2 599 $/mois sur 1 mois et 2 099 $/mois sur 24 mois
+- Aux tarifs listés par Cherry, un prix mensuel ne bat la facturation à l\'heure qu\'au-delà d\'environ 584 à 590 heures par mois pour la plupart des cartes (702 pour l\'A100), calcul de PromptQuorum
+- LumaDock : offres et prix non couverts, car ses pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues
+- Un modèle 70B en Q4 demande environ 44 Go de VRAM selon l\'[aide-mémoire VRAM](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de ce site ; une carte de 48 Go ou 80 Go convient donc
+- Les prix viennent de chaque page officielle, lue le 23 décembre 2026, et changent souvent
+- **Choisissez Cherry Servers pour des serveurs dédiés à l\'heure ou à durée fixe avec GPU en option, chez un fournisseur avec des sites dans l\'UE (le site hébergeant tel GPU n\'est pas indiqué), et Database Mart (aussi vendu sous le nom GPU Mart) pour un large choix de GPU publié (37 offres) sur des
+- **Un hébergeur de serveurs GPU vous donne une machine pour une durée fixe, au lieu d\'une tranche horaire d\'un pool partagé.** Le compromis : moins de flexibilité contre un tarif forfaitaire plus bas. Pour le côté horaire de la comparaison, voir le tableau du [coût du GPU cloud par heure](/fr/promp
+- **GPU VPS :** une machine virtuelle avec un GPU attaché. Database Mart liste huit offres GPU VPS, de la RTX 5060 8 GB à la RTX Pro 6000 96 GB.
+- **Cluster :** de nombreux GPU reliés et exploités par le fournisseur. CUDO Compute vend cela, à partir de 128 GPU.
+- **Modèle de facturation :** Cherry Servers liste la facturation à l\'heure et à durée fixe. Database Mart liste des durées de 1, 3, 12 et 24 mois, et le prix mensuel baisse quand la durée s\'allonge. Vérifiez la durée minimale de chaque offre : ses offres VPS RTX Pro 4000, 5000 et 6000 n\'existent q
+- **Livraison :** la page GPU de Cherry Servers indique « jusqu\'à 24 heures » à un endroit et « 24 à 72 heures selon la région souhaitée » à un autre, tandis que sa page d\'accueil annonce des déploiements en 12 minutes pour des serveurs préconfigurés. Database Mart annonce en général un déploiement 
+- **Coûts au-delà du tarif affiché :** la page d\'offres de Database Mart mentionne des frais d\'installation uniques de 39 $ pour les options ; Hetzner, une alternative plus bas, facture des frais d\'installation sur les serveurs GPU de sa page de prix GPU. Les pages GPU de Cherry Servers et de Datab
+- Tarifs : ce que chaque hébergeur liste
+- **Chaque chiffre ci-dessous vient de la page du fournisseur lui-même, lue le 23 décembre 2026, en USD.** Cherry Servers affiche l\'euro par défaut et garde des valeurs en dollars derrière son sélecteur de devise ; le tableau utilise les valeurs en dollars, et les points ci-dessous donnent les prix e
+- 2,160 $/h, 1 516,00 $/mois, liste d\'attente
+- 0,733 $/h, 432,26 $/mois, liste d\'attente
+- 0,474 $/h, 277,13 $/mois, liste d\'attente
+- 419 $/mois (24 mois), 539 $ (1 mois)
+- 649 $/mois (24 mois), 749 $ (3 mois)
+- 409 $/mois (24 mois), 549 $ (1 mois)
+- 1 559 $/mois (24 mois), 1 699 $ (1 mois)
+- 2 099 $/mois (24 mois), 2 599 $ (1 mois)
+- Cherry Servers dans sa vue par défaut en euros : A100 80GB dès 2,019 €/h ou 1 416,82 €/mois, A40 0,685 €/h ou 403,98 €/mois, A10 0,443 €/h ou 259,00 €/mois, A2 0,204 €/h ou 119,00 €/mois. Parmi ces quatre, seule l\'A2 affiche « Configure Server » ; les trois autres affichent « Join waiting list ».
+- Cherry Servers liste aussi trois serveurs de base avec GPU en option (AMD Ryzen 7700X, AMD EPYC 7402P et Intel Gold 6230R), chacun dès 0,272 €/h ou 135,15 €/mois (0,291 $/h, 144,61 $/mois) ; le Ryzen accepte jusqu\'à 1 GPU et l\'EPYC jusqu\'à 2.
+- Database Mart liste aussi des offres multi-GPU, par exemple 2x RTX 4090 à 729 $/mois, 2x RTX 5090 à 859 $/mois et 4x A100 40GB à 1 899 $/mois sur 24 mois. Quelques autres offres de la page affichent un prix promotionnel avec l\'ancien prix barré ; confirmez la durée avant de comparer.
+- Heure contre mois aux tarifs listés par Cherry (calcul de PromptQuorum) : l\'A100 à 2,160 $/h sur 730 heures ferait 1 576,80 $, contre 1 516,00 $ listés au mois ; un mois fixe fait donc gagner environ 4 %. Pour l\'A2, l\'A10 et l\'A40, le prix mensuel représente environ 80 % de 730 heures facturées.
+- GPU Mart est une marque de Database Mart LLC selon gpu-mart.com ; les offres de [databasemart.com](https://www.databasemart.com/gpu-server) et de [gpu-mart.com](https://www.gpu-mart.com/) appartiennent donc à la même société.
+- LumaDock : aucun prix n\'est donné, car les pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues ; consultez directement [lumadock.com](https://lumadock.com/).
+- CUDO Compute ne liste aucun prix ; un ancien article de blog de CUDO datant d\'avant la fermeture de la plateforme n\'est pas utilisé comme prix actuel.
+- **La VRAM décide de la taille du modèle, et l\'[aide-mémoire VRAM](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de ce site situe les distillations DeepSeek-R1 à environ 9,5 Go (14B), 20,5 Go (32B) et 44 Go (70B) en quantification Q4_K_M.** Ces chiffres correspondent aux poids plus une petit
+- Évaluation de PromptQuorum fondée sur un calcul de VRAM, pas sur un benchmark mesuré : aucun chiffre de tokens par seconde n\'est donné, car PromptQuorum n\'a pas testé ces serveurs.
+- Un serveur loué exécute les mêmes logiciels qu\'une machine locale. Pour essayer d\'abord un modèle, suivez [comment installer Ollama](/fr/local-llms/how-to-install-ollama) ; pour un serveur d\'API partagé, voir [vLLM expliqué](/fr/power-local-llm/vllm-explained).
+- Deux cartes de 24 Go ne se comportent pas comme une carte de 48 Go : le modèle doit être réparti entre les GPU, ce qui demande un travail de configuration. Un modèle plus grand que la VRAM peut déborder dans la mémoire vive avec certains moteurs, ce qui ralentit la génération ; PromptQuorum n\'a pas
+- **Un serveur GPU à durée fixe convient aux charges qui tournent longtemps ; une expérience courte coûte moins cher à l\'heure ailleurs.**
+- **API d\'inférence toujours active :** un modèle de 14B à 70B qui sert un outil interne toute la journée, où un tarif mensuel fixe est prévisible.
+- **Longs entraînements de fine-tuning :** des jobs de plusieurs jours sur une seule carte de 48 Go à 96 Go, où la facturation à l\'heure s\'additionnerait aussi.
+- **GPU privé pour des tests sensibles :** une machine entière pour un seul client, comme Cherry Servers décrit ses serveurs dédiés (ce n\'est pas une garantie de protection des données, voir Risques et confiance).
+- **Entraînement sur grand cluster :** le cas principal où CUDO Compute s\'applique, à partir de 128 GPU via son processus commercial.
+- **Mal adapté :** quelques heures de GPU, ou une rafale de jobs parallèles ; les fournisseurs à l\'heure conviennent mieux. Un serveur arrêté mais encore facturé est la surprise habituelle ; vérifiez donc ce que chaque offre facture à l\'arrêt.
+- **Des faits uniquement, tirés des pages des fournisseurs lues le 23 décembre 2026.** PromptQuorum n\'a pas testé la disponibilité ni le support, et n\'a pas lu toutes les pages du site de chaque fournisseur.
+- **Remboursements, Cherry Servers :** d\'après ses conditions générales, un client qui a respecté les conditions peut demander un remboursement dans les 15 jours suivant une commande, et Cherry s\'engage à le verser sous 7 jours, déduction faite des frais d\'installation, des composants hors standard
+- **Facturation, Cherry Servers :** facturation à l\'heure et à durée fixe ; plus de 20 moyens de paiement, dont la crypto ; les remboursements reviennent dans la devise payée. Ses conditions précisent que les serveurs les moins chers pour les nouveaux clients payant en crypto demandent une vérificati
+- **SLA et crédits, Database Mart :** sa page SLA indique 99,9 % de disponibilité réseau et plateforme ; le recours est un crédit de service (trois fois l\'indisponibilité supplémentaire définie, plafonné à la charge mensuelle du service concerné), appliqué uniquement aux factures futures et jamais ve
+- **Facturation, CUDO Compute :** aucun prix n\'est publié ; ses conditions d\'utilisation indiquent que le droit d\'Angleterre et du pays de Galles s\'applique sauf accord contraire, avec des engagements fixés dans le bon de commande ou les documents SLA. La page SLA n\'a pas été lue.
+- **Où se trouve le matériel :** la page d\'accueil de Cherry Servers cite la Lituanie, Amsterdam, Chicago, Singapour, Stockholm, Francfort et Tokyo, alors que sa page GPU n\'affiche qu\'un drapeau lituanien ; la page des centres de données de Database Mart cite Dallas (Texas) et Kansas City (Missouri
+- **Société et droit, Cherry Servers :** ses conditions désignent UAB « Cherry servers », société lituanienne dont le siège est à Šiauliai, soumise au droit lituanien avec arbitrage à Vilnius (sauf pour un consommateur).
+- **Traitement des données, Cherry Servers :** indique que chaque serveur est une machine privée, avec protection DDoS par défaut et stockage de sauvegarde sur sa page GPU ; ses conditions générales précisent toutefois que Cherry Servers ne fournit aucun service de sauvegarde et que les sauvegardes in
+- **Traitement des données, Database Mart :** sa politique de confidentialité indique que Database Mart LLC est une société américaine soumise au droit américain, qu\'elle ne garantit pas la conformité à des cadres de protection des données hors États-Unis comme le RGPD et qu\'elle ne propose pas d\'a
+- **Traitement des données, CUDO Compute :** indique sur sa [page clusters](https://www.cudocompute.com/products/clusters) des opérations alignées sur le RGPD (« GDPR-aligned ») et une résidence des données souveraine appliquée (déclarations du fournisseur, non vérifiées par PromptQuorum ; la conformi
+- **LumaDock :** ses pages n\'ont pas pu être lues (HTTP 403) ; rien n\'est donc couvert ici sur son traitement des données, ses sites ou ses remboursements. Lisez ses conditions vous-même avant d\'y transférer des données.
+- Ne placez aucune donnée réglementée ou personnelle chez un hébergeur avant d\'avoir lu sa politique de confidentialité et ses conditions de traitement des données. Ceci n\'est pas un conseil juridique.
+- **L\'hébergement à durée fixe échange de la flexibilité contre un prix forfaitaire.**
+- Cherry Servers : facturation à l\'heure ou à durée fixe, sites UE listés (site GPU non indiqué), délai de remboursement de 15 jours dans ses conditions
+- Database Mart (GPU Mart) : 37 offres GPU publiées de la RTX 5060 à la H100, avec commande en ligne et un SLA de 99,9 % indiqué
+- Un coût mensuel fixe convient à un modèle toujours actif
+- Cherry Servers : la plupart des modèles GPU listés affichent une liste d\'attente, et la livraison va de « jusqu\'à 24 heures » à « 24 à 72 heures » selon la région
+- Database Mart : sites aux États-Unis uniquement, aucune garantie RGPD dans sa politique de confidentialité, et les recours SLA sont des crédits, pas de l\'argent
+- CUDO Compute : indique avoir fermé sa plateforme publique à la demande le 31 mars 2026 ; clusters dès 128 GPU
+- LumaDock : pages non lisibles
+- Heures creuses payées si le GPU n\'est pas occupé
+- **Vérifiez le prix actuel et la durée minimale sur la page du fournisseur avant de commander.**
+- 1. Choisissez la taille de modèle voulue, puis la classe de VRAM dans le tableau d\'adéquation ci-dessus.
+- 3. Cherry Servers : pour les GPU en liste d\'attente, il faut s\'y inscrire ; les modèles « Configure Server » peuvent être commandés.
+- 4. Database Mart : choisissez une offre et une durée ; le prix mensuel change selon la durée.
+- 5. CUDO Compute : remplissez le formulaire de demande sur la page clusters ; attendez-vous à un échange commercial.
+- **Si une durée fixe ne convient pas, il existe des offres à l\'heure, de plus grands clouds et l\'achat de matériel.**
+- **Serveurs GPU dédiés de Hetzner :** d\'après [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), lu le 23 décembre 2026, le GEX45 (RTX PRO 4000, 24 Go) coûte 214,00 €/mois plus 209,00 € d\'installation et le GEX63 (RTX PRO 6000, 96 Go) 999,00 €/mois plus 999,00 € d\'installation
+- **GPU cloud à l\'heure chez un fournisseur régional :** [GPU cloud de Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **Tarifs horaires de place de marché :** [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).
+- **Louer ou acheter :** [louer du GPU cloud ou acheter sur site](/fr/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- Comment PromptQuorum évalue
+- **PromptQuorum n\'a loué, mesuré ni testé en pratique aucun serveur de cette page.** Tout est lu sur les pages officielles des fournisseurs le 23 décembre 2026.
+- **Indiqué par le fournisseur :** modèles de GPU, prix, conditions de facturation, sites, remboursements, SLA et déclarations de sécurité, lus chez [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) et [CUDO Compute](https:/
+- **Non lu :** LumaDock, dont les pages officielles ont renvoyé une erreur HTTP 403, la page SLA de CUDO Compute et les conditions d\'utilisation de Database Mart, qui ont renvoyé une erreur 404.
+- **Évaluation de PromptQuorum :** la notation, le calcul heure contre mois, le tableau d\'adéquation VRAM (calcul fondé sur l\'aide-mémoire de ce site) et les conseils d\'achat ou d\'abstention.
+- **Non mesuré :** disponibilité, débit réseau, délai de réponse du support et tokens par seconde.
+- La documentation de CUDO Compute indique que sa plateforme publique à la demande a fermé le 31 mars 2026, et sa page clusters précise que les déploiements commencent à 128 GPU via un formulaire de demande (lu le 23 décembre 2026).
+- Combien coûte un serveur GPU chez Cherry Servers ?
+- D\'après sa page, lue le 23 décembre 2026, Cherry Servers liste des tarifs « à partir de » 2,160 $/h (1 516,00 $/mois) pour une A100 80GB, 0,733 $/h pour une A40 48GB, 0,474 $/h pour une A10 24GB et 0,218 $/h pour une A2 16GB dans son sélecteur en dollars ; la vue par défaut est en euros. Plusieurs 
+- Où sont les centres de données de Cherry Servers et quelle est la rapidité de livraison ?
+- La page d\'accueil de Cherry Servers cite la Lituanie, Amsterdam, Chicago, Singapour, Stockholm, Francfort et Tokyo ; la page GPU n\'affiche que la Lituanie et n\'indique pas quel GPU se trouve où. Elle donne à la fois « jusqu\'à 24 heures » et « 24 à 72 heures selon la région souhaitée » pour la li
+- D\'après ses conditions générales, un client qui a respecté les conditions peut demander un remboursement dans les 15 jours suivant une commande, déduction faite des frais d\'installation, des composants hors standard et des licences tierces ; elles excluent un remboursement de la période prépayée r
+- GPU Mart est-il identique à Database Mart ?
+- D\'après gpu-mart.com, GPU Mart est une marque de Database Mart LLC, société fondée en 2005 et domiciliée à League City (Texas), et databasemart.com la cite parmi ses marques (lu le 23 décembre 2026). Les deux sites vendent des serveurs GPU sous cette même société.
+- Combien coûte une H100 chez Database Mart ?
+- Les données de plan de Database Mart donnent la Enterprise Dedicated H100 80GB à 2 599 $ par mois sur 1 mois, 2 399 $ sur 3 mois, 2 199 $ sur 12 mois et 2 099 $ sur 24 mois (lu le 23 décembre 2026). La carte de plan affiche la valeur sur 24 mois.
+- Où sont les serveurs GPU de Database Mart et que promet l\'hébergeur ?
+- Les 37 offres listées sont toutes aux États-Unis ; sa page des centres de données cite Dallas (Texas) et Kansas City (Missouri). Sa page SLA indique 99,9 % de disponibilité avec des crédits uniquement, et sa politique de confidentialité indique qu\'elle ne garantit pas la conformité à des cadres de 
+- Un modèle 70B en Q4_K_M demande environ 44 Go de VRAM selon l\'aide-mémoire VRAM de ce site : une carte de 48 Go est donc juste, et une carte de 80 Go (A100, H100) convient avec de la marge. C\'est un calcul de VRAM, pas une mesure de vitesse.
+- Qu\'a-t-on pu lire sur les offres GPU VPS de LumaDock ?
+- Rien. Ses pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues ; PromptQuorum n\'affirme donc rien sur ses offres, prix, sites ou conditions. Lisez vous-même ses conditions et sa politique de remboursement.
+- Un serveur GPU coûte-t-il moins cher que des GPU cloud à l\'heure ?
+- Seulement si le GPU est occupé la plus grande partie du mois. Aux tarifs listés par Cherry Servers, le calcul de PromptQuorum situe le seuil à environ 584 à 590 heures par mois pour l\'A2, l\'A10 et l\'A40 et à environ 702 heures pour l\'A100 ; en dessous, la facturation à l\'heure coûte moins. Data
+- [Meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) — le hub auquel appartient cette page
+- [GPU cloud de Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU cloud régional à l\'heure
+- [Coût du GPU cloud par heure](/fr/prompt-bites/cloud-gpu-cost-per-hour) — comparaison des prix horaires
+- [Runpod contre Vast.ai : tarifs](/fr/prompt-bites/runpod-vs-vastai-pricing) — deux places de marché à l\'heure
+- [Calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quand la location cesse d\'être rentable
+- [Combien de VRAM faut-il pour un LLM local](/fr/local-llms/how-much-vram-local-llm) — adapter la taille du modèle à une carte
+- [Comment installer Ollama](/fr/local-llms/how-to-install-ollama) — exécuter un modèle sur un serveur loué
+- [vLLM expliqué](/fr/power-local-llm/vllm-explained) — servir un modèle comme une API
+- Hébergement de serveurs GPU dédiés en 2026 : CUDO Compute, Cherry Servers, Database Mart (GPU Mart) et LumaDock
+- Une comparaison de quatre hébergeurs de serveurs GPU d\'après leurs pages officielles, lues le 23 décembre 2026. CUDO Compute indique avoir fermé sa plateforme publique à la demande le 31 mars 2026 ; Cherry Servers liste une A100 80GB dès 2,160 $ l\'heure ; Database Mart (aussi vendu sous le nom GPU
+- Alojamiento de servidores GPU dedicados en 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) y LumaDock
+- Servidor GPU dedicado 2026: Cherry, Database Mart, CUDO
+- El alojamiento de servidores GPU consiste en alquilar una máquina GPU completa (dedicada, bare metal o GPU VPS) por un plazo fijo, en lugar de pagar por hora en uno de los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers). Esta página compara cuatro hosts a partir
+- Servidor GPU dedicado comparado: Cherry Servers A100 desde 2,160 $/h, Database Mart (GPU Mart) H100 desde 2.099 $/mes, CUDO solo clústeres de 128 GPU.
+- Servidores GPU dedicados en 2026: CUDO Compute indica que cerró su plataforma bajo demanda, Cherry Servers y Database Mart (GPU Mart) publican precios, LumaDock no se pudo leer.
+- Desarrolladores y equipos pequeños que quieren un servidor GPU de plazo fijo para inferencia o fine-tuning de LLM
+- **Según sus páginas web (leídas el 23 de diciembre de 2026), Cherry Servers lista una A100 80GB desde 2,160 $/h (lista de espera) y Database Mart (alias GPU Mart) una H100 80GB desde 2.099 $/mes a 24 meses.** CUDO Compute dice haber cerrado su plataforma bajo demanda.
+- ¿Qué host de servidores GPU deberías usar: CUDO, Cherry Servers, Database Mart (GPU Mart) o LumaDock?
+- Según sus propias páginas, leídas el 23 de diciembre de 2026: Cherry Servers encaja con servidores dedicados por hora o a plazo fijo, con un plazo de reembolso de 15 días indicado en sus condiciones, pero la mayoría de los modelos GPU están en lista de espera. Database Mart, que también vende como G
+- CUDO Compute: su documentación indica que la plataforma pública bajo demanda cerró el 31 de marzo de 2026; clústeres desde 128 GPU mediante un formulario comercial, sin precios publicados
+- Cherry Servers: A100 80GB desde 2,160 $/h (1.516,00 $/mes, lista de espera), A2 16GB desde 0,218 $/h; la página muestra euros por defecto, los valores en dólares vienen de su selector de moneda
+- Database Mart (GPU Mart): 37 planes GPU en EE. UU.; H100 80GB a 2.599 $/mes a 1 mes, 2.099 $/mes a 24 meses; RTX 5090 32GB VPS a 419 $/mes a 24 meses
+- LumaDock: las páginas oficiales devolvieron HTTP 403 y no se pudieron leer, así que no se afirma nada sobre sus planes
+- Todas las puntuaciones son valoraciones de PromptQuorum a partir de las páginas de los proveedores, no una prueba práctica de laboratorio
+- La documentación de CUDO Compute indica que su plataforma pública bajo demanda cerró el 31 de marzo de 2026, mientras que Cherry Servers y Database Mart (también vendido como GPU Mart) alquilan servidores GPU dedicados a precios publicados y las páginas de LumaDock no se pudieron leer.
+- Un host de servidores GPU te alquila una máquina entera con tarjeta gráfica por un periodo fijo, normalmente un mes o más, en lugar de facturar por hora. Eso encaja con un modelo que funciona todo el día. Encaja mal con un experimento corto, porque pagas el tiempo esté la GPU ocupada o no.
+- Guía rápida de decisión. Valoración de PromptQuorum a partir de las páginas de los proveedores, leídas el 23 de diciembre de 2026: Cherry Servers y Database Mart son las dos opciones aquí con precios publicados legibles; CUDO Compute es solo para clústeres grandes.
+- **Alquila un servidor GPU si:**
+- Tu modelo o API funciona la mayor parte del día, de modo que un precio mensual fijo supera la facturación por hora
+- Quieres un servidor dedicado, que Cherry Servers describe como una máquina privada con todo el hardware para un usuario
+- Quieres un proveedor con sedes en la UE (Cherry Servers lista Lituania, Estocolmo, Ámsterdam y Fráncfort; la página GPU no indica qué GPU está dónde)
+- Quieres una gran gama de GPU publicada con plazos mensuales (Database Mart lista 37 planes)
+- Necesitas una GPU durante unas horas; alquila por hora, consulta los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers)
+- Esperabas que CUDO Compute alquilara GPU sueltas bajo demanda: su documentación indica que la plataforma pública bajo demanda cerró el 31 de marzo de 2026
+- Necesitas entrega inmediata: la página GPU de Cherry Servers da tanto «hasta 24 horas» como «24 a 72 horas» según la región
+- Necesitas tratar tus datos con condiciones europeas de protección de datos: la política de privacidad de Database Mart indica que no declara cumplimiento de marcos de fuera de EE. UU. como el RGPD
+- Necesitas planes y precios de LumaDock: sus páginas oficiales no se pudieron leer
+- **Valoración de PromptQuorum a partir de las páginas oficiales de cada proveedor, leídas el 23 de diciembre de 2026. No es una prueba práctica de laboratorio; PromptQuorum no alquiló ni midió estos servidores.** Las notas pesan la idoneidad para quien quiere ejecutar un LLM en un servidor GPU alquil
+- Facilidad de puesta en marcha
+- 6/10, FAQ y términos leídos
+- Total (solo criterios puntuados)
+- Valoración de PromptQuorum, no una prueba práctica de laboratorio. La fiabilidad (disponibilidad, velocidad de red, rendimiento real) no se midió y por eso carece de nota; la página de SLA de Database Mart se leyó, pero un texto de SLA es una promesa, no una prueba. El total (solo criterios puntuado
+- CUDO Compute: su [documentación](https://docs.cudocompute.com/) indica que la plataforma pública bajo demanda cerró el 31 de marzo de 2026; los clústeres empiezan en 128 GPU mediante un formulario de solicitud, sin precios publicados
+- Cherry Servers: las tarifas GPU «desde» van de 0,218 $/h (A2) a 2,160 $/h (A100) en su selector en dólares; la mayoría de los modelos están en lista de espera; sus condiciones dan un plazo de reembolso de 15 días, con requisitos
+- Database Mart (GPU Mart): 37 planes GPU, solo EE. UU., precios mensuales con plazos de 1, 3, 12 y 24 meses; la H100 cuesta 2.599 $/mes a 1 mes y 2.099 $/mes a 24 meses
+- Con las tarifas listadas por Cherry, el precio mensual solo supera a la facturación por hora a partir de unas 584 a 590 horas al mes en la mayoría de las tarjetas (702 en la A100), cálculo de PromptQuorum
+- LumaDock: planes y precios no tratados porque sus páginas oficiales devolvieron HTTP 403 y no se pudieron leer
+- Un modelo de 70B en Q4 necesita unos 44 GB de VRAM según la [guía rápida de VRAM](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de este sitio, así que le sirve una tarjeta de 48 GB o de 80 GB
+- Los precios vienen de cada página oficial, leída el 23 de diciembre de 2026, y cambian con frecuencia
+- **Elige Cherry Servers para servidores dedicados por hora o a plazo fijo con GPU opcional, en un proveedor con sedes en la UE (no se indica qué sede aloja cada GPU), y Database Mart (también vendido como GPU Mart) para una gran gama de GPU publicada (37 planes) con plazos mensuales en EE. UU.** Ambo
+- **Un host de servidores GPU te da una máquina por un periodo fijo, en vez de una porción horaria de un grupo compartido.** El intercambio: flexibilidad por una tarifa plana más baja. Para el lado horario de la comparación, consulta la tabla del [coste de GPU en la nube por hora](/es/prompt-bites/clo
+- **Servidor dedicado:** una máquina física entera para ti, sin virtualización. Cherry Servers describe cada servidor como una máquina privada con todo el hardware para un usuario.
+- **GPU VPS:** una máquina virtual con una GPU asociada. Database Mart lista ocho planes GPU VPS, de una RTX 5060 de 8 GB a una RTX Pro 6000 de 96 GB.
+- **Clúster:** muchas GPU conectadas y operadas por el proveedor. CUDO Compute vende esto, desde 128 GPU.
+- **Modelo de facturación:** Cherry Servers lista facturación por hora y a plazo fijo. Database Mart lista plazos de 1, 3, 12 y 24 meses, y el precio mensual baja cuanto más largo es el plazo. Comprueba el plazo mínimo de cada plan: sus planes VPS RTX Pro 4000, 5000 y 6000 solo existen a 3, 12 y 24 me
+- **Entrega:** la página GPU de Cherry Servers dice «hasta 24 horas» en un sitio y «24 a 72 horas según la región preferida» en otro, mientras que su página de inicio anuncia despliegues en 12 minutos para servidores preconfigurados. Database Mart anuncia en general un despliegue de 15 minutos, sin ti
+- **Costes más allá de la tarifa principal:** la página de planes de Database Mart indica una cuota de instalación única de 39 $ en los complementos; Hetzner, una alternativa más abajo, cobra una cuota de instalación en los servidores GPU de su página de precios GPU. Las páginas GPU de Cherry Servers 
+- Precios: lo que lista cada host
+- **Cada cifra de abajo viene de la página del propio proveedor, leída el 23 de diciembre de 2026, en USD.** Cherry Servers muestra euros por defecto y guarda valores en dólares tras su selector de moneda; la tabla usa los valores en dólares y los puntos de abajo dan los precios en euros. Las tarifas 
+- 2,160 $/h, 1.516,00 $/mes, lista de espera
+- 0,733 $/h, 432,26 $/mes, lista de espera
+- 0,474 $/h, 277,13 $/mes, lista de espera
+- 419 $/mes (24 m), 539 $ (1 m)
+- 649 $/mes (24 m), 749 $ (3 m)
+- 409 $/mes (24 m), 549 $ (1 m)
+- 1.559 $/mes (24 m), 1.699 $ (1 m)
+- 2.099 $/mes (24 m), 2.599 $ (1 m)
+- Cherry Servers en su vista predeterminada en euros: A100 80GB desde 2,019 €/h o 1.416,82 €/mes, A40 0,685 €/h o 403,98 €/mes, A10 0,443 €/h o 259,00 €/mes, A2 0,204 €/h o 119,00 €/mes. De estas cuatro, solo la A2 muestra «Configure Server»; las otras tres muestran «Join waiting list».
+- Cherry Servers también lista tres servidores base con GPU opcional (AMD Ryzen 7700X, AMD EPYC 7402P e Intel Gold 6230R), cada uno desde 0,272 €/h o 135,15 €/mes (0,291 $/h, 144,61 $/mes); el Ryzen admite hasta 1 GPU y el EPYC hasta 2.
+- Database Mart también lista planes multi-GPU, por ejemplo 2x RTX 4090 a 729 $/mes, 2x RTX 5090 a 859 $/mes y 4x A100 40GB a 1.899 $/mes a 24 meses. Algunos otros planes de la página muestran un precio de oferta con el precio anterior tachado; confirma el plazo antes de comparar.
+- Hora frente a mes con las tarifas listadas por Cherry (cálculo de PromptQuorum): la A100 a 2,160 $/h durante 730 horas serían 1.576,80 $, frente a 1.516,00 $ listados al mes; un mes fijo ahorra así un 4 % aproximadamente. En la A2, la A10 y la A40, el precio mensual ronda el 80 % de 730 horas factur
+- GPU Mart es una marca de Database Mart LLC según gpu-mart.com; los planes de [databasemart.com](https://www.databasemart.com/gpu-server) y de [gpu-mart.com](https://www.gpu-mart.com/) pertenecen, por tanto, a la misma empresa.
+- LumaDock: no se da precio porque las páginas oficiales devolvieron HTTP 403 y no se pudieron leer; consulta [lumadock.com](https://lumadock.com/) directamente.
+- CUDO Compute no lista precios; una entrada antigua del blog de CUDO, anterior al cierre de la plataforma, no se usa como precio actual.
+- Qué modelos caben en estas GPU
+- **La VRAM decide el tamaño del modelo, y la [guía rápida de VRAM](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de este sitio sitúa las destilaciones de DeepSeek-R1 en unos 9,5 GB (14B), 20,5 GB (32B) y 44 GB (70B) con la cuantización Q4_K_M.** Esas cifras son los pesos más un pequeño margen
+- Valoración de PromptQuorum a partir de aritmética de VRAM, no un benchmark medido: no se da ninguna cifra de tokens por segundo porque PromptQuorum no probó estos servidores.
+- Dos tarjetas de 24 GB no se comportan como una de 48 GB: el modelo debe repartirse entre las GPU, lo que añade trabajo de configuración. Un modelo mayor que la VRAM puede desbordarse a la memoria del sistema en algunos motores, lo que ralentiza la generación; PromptQuorum no midió cuánto.
+- **Un servidor GPU de plazo fijo encaja con cargas que funcionan durante mucho tiempo; un experimento corto sale más barato por hora en otro sitio.**
+- **Ejecuciones largas de fine-tuning:** trabajos de varios días en una sola tarjeta de 48 GB a 96 GB, donde la facturación por hora también se acumularía.
+- **GPU privada para pruebas sensibles:** una máquina entera para un cliente, como Cherry Servers describe sus servidores dedicados (no es una garantía de protección de datos, consulta Riesgo y confianza).
+- **Entrenamiento en clústeres grandes:** el caso principal en que aplica CUDO Compute, desde 128 GPU mediante su proceso comercial.
+- **No encaja:** unas pocas horas de GPU o una ráfaga de trabajos en paralelo; los proveedores por hora sirven mejor. Un servidor detenido que sigue facturando es la sorpresa habitual; comprueba qué cobra cada plan en reposo.
+- **Solo hechos, de las páginas de los propios proveedores leídas el 23 de diciembre de 2026.** PromptQuorum no probó la disponibilidad ni el soporte, y no leyó todas las páginas del sitio de cada proveedor.
+- **Reembolsos, Cherry Servers:** según sus condiciones de servicio, un cliente que ha cumplido las condiciones puede solicitar un reembolso en los 15 días posteriores a un pedido, y Cherry se compromete a pagarlo en 7 días, menos cuotas de instalación, componentes fuera de estándar y licencias de ter
+- **Facturación, Cherry Servers:** facturación por hora y a plazo fijo; más de 20 métodos de pago, incluidas criptomonedas; los reembolsos vuelven en la moneda pagada. Sus condiciones indican que los servidores más baratos para clientes nuevos que pagan en cripto requieren verificación de identidad o 
+- **SLA y créditos, Database Mart:** su página de SLA indica 99,9 % de disponibilidad de red y plataforma; la compensación es un crédito de servicio (tres veces la indisponibilidad adicional definida, limitado al cargo mensual del servicio afectado), aplicado solo a facturas futuras y jamás pagado en 
+- **Facturación, CUDO Compute:** no se publican precios; sus condiciones de servicio indican que rige la ley de Inglaterra y Gales salvo pacto en contrario, con compromisos fijados en el formulario de pedido o en documentos de SLA. La página de SLA no se leyó.
+- **Dónde está el hardware:** la página de inicio de Cherry Servers lista Lituania, Ámsterdam, Chicago, Singapur, Estocolmo, Fráncfort y Tokio, mientras que su página GPU muestra solo una bandera de Lituania; la página de centros de datos de Database Mart lista Dallas (Texas) y Kansas City (Misuri), s
+- **Empresa y ley, Cherry Servers:** sus condiciones nombran a UAB «Cherry servers», empresa lituana con domicilio en Šiauliai, bajo ley lituana con arbitraje en Vilna (salvo para consumidores).
+- **Tratamiento de datos, Cherry Servers:** indica que cada servidor es una máquina privada, con protección DDoS por defecto y almacenamiento de copias de seguridad en su página GPU; sus condiciones de servicio dicen, sin embargo, que Cherry Servers no ofrece servicios de copia de seguridad y que las 
+- **Tratamiento de datos, Database Mart:** su política de privacidad indica que Database Mart LLC es una empresa estadounidense que opera bajo la ley de EE. UU., que no declara cumplimiento de marcos de protección de datos de fuera de EE. UU. como el RGPD y que no ofrece adendas de tratamiento de dato
+- **Tratamiento de datos, CUDO Compute:** indica en su [página de clústeres](https://www.cudocompute.com/products/clusters) operaciones alineadas con el RGPD («GDPR-aligned») y residencia de datos soberana impuesta (declaraciones del proveedor, no verificadas por PromptQuorum; que tu uso cumpla el RGP
+- **LumaDock:** sus páginas no se pudieron leer (HTTP 403), así que aquí no se trata su manejo de datos, sedes ni reembolsos. Lee sus condiciones tú mismo antes de trasladar datos allí.
+- No pongas datos regulados ni personales en ningún host hasta haber leído su política de privacidad y sus condiciones de tratamiento de datos. Esto no es asesoramiento jurídico.
+- **El alojamiento de plazo fijo cambia flexibilidad por un precio plano.**
+- Cherry Servers: facturación por hora o a plazo fijo, sedes de la UE listadas (ubicación de la GPU sin indicar), plazo de reembolso de 15 días en sus condiciones
+- Database Mart (GPU Mart): 37 planes GPU publicados de la RTX 5060 a la H100, con pedido en línea y un SLA de 99,9 % indicado
+- Servidores dedicados: Cherry Servers describe cada uno como una máquina privada para un cliente
+- Un coste mensual fijo encaja con un modelo siempre activo
+- Cherry Servers: la mayoría de los modelos GPU listados muestran lista de espera, y la entrega va de «hasta 24 horas» a «24 a 72 horas» según la región
+- Database Mart: solo sedes en EE. UU., sin declaración de RGPD en su política de privacidad, y la compensación del SLA son créditos, no dinero
+- CUDO Compute: indica que cerró su plataforma pública bajo demanda el 31 de marzo de 2026; clústeres desde 128 GPU
+- LumaDock: páginas no legibles
+- Pagar horas de inactividad si la GPU no está ocupada
+- **Comprueba el precio actual y el plazo mínimo en la página del proveedor antes de pedir.**
+- 2. Abre la página del proveedor y comprueba la GPU exacta, la sede y el plazo mínimo.
+- 3. Cherry Servers: las GPU con lista de espera requieren apuntarte a ella; los modelos con «Configure Server» se pueden pedir.
+- 4. Database Mart: elige un plan y un plazo; el precio mensual cambia con el plazo.
+- 5. CUDO Compute: rellena el formulario de solicitud de la página de clústeres; espera una conversación comercial.
+- 6. LumaDock: abre el sitio y comprueba tú mismo el plan, el precio, la sede y las condiciones de reembolso.
+- **Si un plazo fijo no encaja, hay opciones por hora, nubes mayores y la compra de hardware.**
+- **Servidores GPU dedicados de Hetzner:** según [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), leído el 23 de diciembre de 2026, el GEX45 (RTX PRO 4000, 24 GB) cuesta 214,00 €/mes más 209,00 € de instalación y el GEX63 (RTX PRO 6000, 96 GB) 999,00 €/mes más 999,00 € de instal
+- **GPU en la nube por hora con un proveedor regional:** [GPU cloud de Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **Precios por hora de un marketplace:** [reseña de Vast.ai](/es/power-local-llm/vast-ai-review).
+- **Alquilar o comprar:** [alquilar GPU en la nube o comprar on-prem](/es/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **Más de una tarjeta:** [LLM locales multi-GPU](/es/local-llms/multi-gpu-local-llms).
+- **PromptQuorum no alquiló, midió ni probó en la práctica ningún servidor de esta página.** Todo se lee de las páginas oficiales de los proveedores el 23 de diciembre de 2026.
+- **Indicado por el proveedor:** modelos de GPU, precios, condiciones de facturación, sedes, reembolsos, SLA y declaraciones de seguridad, leídos en [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) y [CUDO Compute](https://
+- **No leído:** LumaDock, cuyas páginas oficiales devolvieron HTTP 403, la página de SLA de CUDO Compute y las condiciones de servicio de Database Mart, que devolvieron un 404.
+- **Valoración de PromptQuorum:** la puntuación, el cálculo hora frente a mes, la tabla de ajuste de VRAM (aritmética a partir de la guía rápida de este sitio) y la guía de comprar o evitar.
+- **No medido:** disponibilidad, velocidad de red, tiempo de respuesta del soporte y tokens por segundo.
+- ¿CUDO Compute sigue alquilando GPU por hora?
+- La documentación de CUDO Compute indica que su plataforma pública bajo demanda cerró el 31 de marzo de 2026, y su página de clústeres dice que los despliegues empiezan en 128 GPU mediante un formulario de solicitud (leído el 23 de diciembre de 2026).
+- ¿Cuánto cuesta un servidor GPU de Cherry Servers?
+- Según su página, leída el 23 de diciembre de 2026, Cherry Servers lista tarifas «desde» de 2,160 $/h (1.516,00 $/mes) para una A100 80GB, 0,733 $/h para una A40 48GB, 0,474 $/h para una A10 24GB y 0,218 $/h para una A2 16GB en su selector en dólares; la vista predeterminada está en euros. Varios mod
+- ¿Dónde están los centros de datos de Cherry Servers y qué tan rápida es la entrega?
+- La página de inicio de Cherry Servers lista Lituania, Ámsterdam, Chicago, Singapur, Estocolmo, Fráncfort y Tokio; la página GPU muestra solo Lituania y no indica qué GPU está dónde. Para la entrega da tanto «hasta 24 horas» como «24 a 72 horas según la región preferida».
+- ¿Cherry Servers ofrece garantía de devolución del dinero?
+- Según sus condiciones de servicio, un cliente que ha cumplido las condiciones puede solicitar un reembolso en los 15 días posteriores a un pedido, menos cuotas de instalación, componentes fuera de estándar y licencias de terceros; las condiciones excluyen reembolso del plazo prepagado restante, salv
+- ¿GPU Mart es lo mismo que Database Mart?
+- Según gpu-mart.com, GPU Mart es una marca de Database Mart LLC, empresa fundada en 2005 con dirección en League City (Texas), y databasemart.com la lista entre sus marcas (leído el 23 de diciembre de 2026). Ambos sitios venden servidores GPU bajo esa misma empresa.
+- Los datos de plan de Database Mart dan la Enterprise Dedicated H100 80GB a 2.599 $ al mes a 1 mes, 2.399 $ a 3 meses, 2.199 $ a 12 meses y 2.099 $ a 24 meses (leído el 23 de diciembre de 2026). La tarjeta del plan muestra la cifra a 24 meses.
+- ¿Dónde están los servidores GPU de Database Mart y qué promete el proveedor?
+- Los 37 planes listados están todos en EE. UU.; su página de centros de datos nombra Dallas (Texas) y Kansas City (Misuri). Su página de SLA indica 99,9 % de disponibilidad con créditos como única compensación, y su política de privacidad dice que no declara cumplimiento de marcos de protección de da
+- ¿Puede un servidor GPU alquilado ejecutar un modelo de 70B?
+- Un modelo de 70B en Q4_K_M necesita unos 44 GB de VRAM según la guía rápida de VRAM de este sitio, así que una tarjeta de 48 GB va justa y una de 80 GB (A100, H100) cabe con margen. Es aritmética de VRAM, no una medición de velocidad.
+- ¿Qué se pudo leer sobre los planes GPU VPS de LumaDock?
+- Nada. Sus páginas oficiales devolvieron HTTP 403 y no se pudieron leer, así que PromptQuorum no afirma nada sobre sus planes, precios, sedes o condiciones. Lee tú mismo sus condiciones y su política de reembolso.
+- ¿Un servidor GPU sale más barato que las GPU en la nube por hora?
+- Solo si la GPU está ocupada la mayor parte del mes. Con las tarifas listadas por Cherry Servers, el cálculo de PromptQuorum sitúa el punto de equilibrio en unas 584 a 590 horas al mes para la A2, la A10 y la A40 y en unas 702 horas para la A100; por debajo, la facturación por hora cuesta menos. Data
+- [Mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) — el hub al que pertenece esta página
+- [GPU cloud de Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU en la nube regional por hora
+- [Coste de GPU en la nube por hora](/es/prompt-bites/cloud-gpu-cost-per-hour) — comparación de precios por hora
+- [Runpod frente a Vast.ai: precios](/es/prompt-bites/runpod-vs-vastai-pricing) — dos marketplaces por hora
+- [Calculadora comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — cuándo alquilar deja de compensar
+- Alojamiento de servidores GPU dedicados en 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) y LumaDock
+- Una comparación de cuatro hosts de servidores GPU a partir de sus páginas web, leídas el 23 de diciembre de 2026. CUDO Compute indica que cerró su plataforma pública bajo demanda el 31 de marzo de 2026; Cherry Servers lista una A100 80GB desde 2,160 $ la hora; Database Mart (también vendido como GPU
+- 専用GPUサーバーホスティング2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）、LumaDock
+- GPUサーバー ホスティング 2026：CUDO Compute
+- GPUサーバーホスティングとは、GPUマシン1台を固定期間で借りる方式です。[おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)のように1時間ごとに支払う方式とは異なります。このページでは、2026年12月23日に読み取った各社の公式ページをもとに、CUDO Compute、Cherry Servers、Database Mart（公式サイトによるとGPU Martは同社のブランドの1つ）、LumaDockの4社を比べます。結果は一様ではありません。CUDO Computeは、公開オンデマンドプラットフォームを20
+- GPUサーバーホスティングを比較。Cherry ServersはA100が1時間2.160ドルから、Database Mart（GPU Mart）はH100が月2,099ドルから。CUDOはクラスター専用です。
+- 専用GPUサーバー2026：CUDO Computeは公開オンデマンド終了と表示、Cherry ServersとDatabase Mart（GPU Mart）は料金を公開、LumaDockは読み取れませんでした。
+- LLMの推論やファインチューニング用に、期間固定のGPUサーバーを探している開発者と小規模チーム
+- **各社の公式ページ（2026年12月23日に読み取った内容）によると、Cherry ServersはA100 80GBを1時間2.160ドルから（順番待ち）、Database Mart（GPU Martとしても販売）はH100 80GBを24か月契約で月2,099ドルから掲載しています。** CUDO Computeはオンデマンドを終了したと述べています。
+- GPUサーバーホストはどれを選ぶべきか：CUDO、Cherry Servers、Database Mart（GPU Mart）、LumaDock？
+- 各社の公式ページ（2026年12月23日に読み取った内容）によると、Cherry Serversは時間課金または期間固定の専用サーバー向けで、利用規約に15日間の返金申請期間がありますが、ほとんどのGPUは順番待ちです。Database Mart（GPU Martとしても販売）は37のGPUプラン（RTX 5060からH100まで、米国のみ）を月額契約で掲載し、SLAページは稼働率99.9%を示しますが、補償はクレジットのみです。CUDO Computeは公開オンデマンドプラットフォームを2026年3月31日に終了したと述べており、128GPU以上のクラスター向けです。LumaDockのページ
+- CUDO Compute：ドキュメントによると公開オンデマンドは2026年3月31日に終了。クラスターは128GPUから、営業フォーム経由で、料金は非公開
+- Cherry Servers：A100 80GBは1時間2.160ドルから（月1,516.00ドル、順番待ち）、A2 16GBは1時間0.218ドルから。ページの初期表示はユーロで、ドル表記は通貨切替の値です
+- Database Mart（GPU Mart）：米国に37のGPUプラン。H100 80GBは1か月契約で月2,599ドル、24か月契約で月2,099ドル。RTX 5090 32GB VPSは24か月契約で月419ドル
+- LumaDock：公式ページがHTTP 403を返し読み取れなかったため、プランについては何も述べません
+- スコアはすべて各社の公式ページに基づくPromptQuorumの評価で、ラボでの実機テストではありません
+- CUDO Computeのドキュメントは公開オンデマンドプラットフォームを2026年3月31日に終了したと述べており、Cherry ServersとDatabase Mart（GPU Martとしても販売）は公開料金で専用GPUサーバーを貸し出し、LumaDockのページは読み取れませんでした。
+- GPUサーバーホストは、グラフィックスカード付きのマシン1台を、時間課金ではなく月単位以上の固定期間で貸します。1日中動かすモデルには合います。短い実験には向きません。GPUが使われていなくても期間分の料金がかかるためです。
+- 簡易ガイドです。2026年12月23日に読み取った各社の公式ページに基づくPromptQuorumの評価では、料金が読めるのはCherry ServersとDatabase Martの2社で、CUDO Computeは大規模クラスター専用です。
+- モデルやAPIが1日の大半動いていて、月額固定が時間課金より安くなる
+- 専用サーバーが欲しい。Cherry Serversは、1ユーザーが全ハードウェアを使えるプライベートなマシンと説明しています
+- EU拠点のプロバイダーが欲しい（Cherry Serversはリトアニア、ストックホルム、アムステルダム、フランクフルトを掲載。どのGPUがどこにあるかはGPUページに記載なし）
+- 月額契約で選べるGPUの幅が広いホストが欲しい（Database Martは37プランを掲載）
+- GPUが数時間だけ必要。時間単位のレンタルを選んでください。[おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)を参照
+- CUDO Computeで単体GPUをオンデマンドで借りられると期待していた。ドキュメントによると公開オンデマンドは2026年3月31日に終了しています
+- すぐに使いたい。Cherry ServersのGPUページは、地域によって「最大24時間」と「24〜72時間」の両方を記載しています
+- データをEUのデータ保護条件で扱う必要がある。Database Martのプライバシーポリシーは、GDPRなど米国外の枠組みへの適合を表明しないと述べています
+- LumaDockのプランと料金が必要。公式ページは読み取れませんでした
+- **2026年12月23日に読み取った各社の公式ページに基づくPromptQuorumの評価です。ラボでの実機テストではなく、PromptQuorumはこれらのサーバーを借りたり計測したりしていません。** LLMをレンタルGPUサーバーで動かしたい人への適合度で採点しているため、クラスター専用の販売元はセルフサービス系の項目で低くなります。LumaDockは公式ページが読み取れなかったため採点していません。
+- PromptQuorumの評価であり、ラボでの実機テストではありません。信頼性（稼働率、ネットワーク速度、実測スループット）は計測していないため採点していません。Database MartのSLAページは読みましたが、SLAの文面は約束であって実績の証拠ではありません。総合（採点した項目のみ）は、採点した項目の平均を丸めた値です。CUDOとDatabase Martは4項目（サポート／ドキュメントは評価なし）、Cherryは5項目です。
+- CUDO Compute：[ドキュメント](https://docs.cudocompute.com/)によると公開オンデマンドは2026年3月31日に終了。クラスターは128GPUから問い合わせフォーム経由で、料金は非公開
+- Cherry Servers：GPUの「from」料金は、ドル表示の切替でA2の1時間0.218ドルからA100の2.160ドルまで。ほとんどのモデルが順番待ちで、規約には条件付きの15日間の返金申請期間あり
+- Database Mart（GPU Mart）：37のGPUプラン、米国のみ。1・3・12・24か月の契約期間ごとの月額。H100は1か月契約で月2,599ドル、24か月契約で月2,099ドル
+- Cherryの掲載料金で計算すると、月額が時間課金より安くなるのは、多くのカードで月およそ584〜590時間以上（A100は702時間以上）の場合です（PromptQuorumの計算）
+- LumaDock：公式ページがHTTP 403を返して読み取れなかったため、プランと料金は扱っていません
+- 70BモデルのQ4は、このサイトの[VRAM早見表](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)によると約44GBのVRAMが必要なので、48GBまたは80GBのカードで動きます
+- 料金は2026年12月23日に読み取った各公式ページの値で、頻繁に変わります
+- **時間課金または期間固定の専用サーバーでGPUを任意で付けたいならEU拠点のあるCherry Servers（どの拠点にどのGPUがあるかは記載なし）、広いGPUの選択肢（37プラン）を米国の月額契約で借りたいならDatabase Mart（GPU Martとしても販売）です。** どちらも料金を公開し、営業との話し合いなしで開発者が注文できます。利用規約によると、Cherry Serversは注文から15日以内の返金申請を受け付けますが、A100、A40、A10、A16は順番待ちの表示です。Database MartはH100とRTX Pro 6000 96GBまで掲載し、プランデータでは
+- **GPUサーバーホストは、共有プールの1時間分ではなく、マシン1台を固定期間で貸します。** 柔軟性と引き換えに、月額を安く抑える方式です。時間課金側の比較は、[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)の表を参照してください。
+- **専用サーバー：** 物理マシン1台を仮想化なしで占有します。Cherry Serversは、各サーバーを1ユーザー用に全ハードウェアを使えるプライベートなマシンと説明しています。
+- **GPU VPS：** GPUを割り当てた仮想マシンです。Database MartはRTX 5060 8GBからRTX Pro 6000 96GBまで、8つのGPU VPSプランを掲載しています。
+- **クラスター：** 多数のGPUを接続してプロバイダーが運用します。CUDO Computeが販売しており、128GPUからです。
+- **課金方式：** Cherry Serversは時間課金と期間固定を掲載しています。Database Martは1・3・12・24か月の契約期間を掲載し、期間が長いほど月額が下がります。プランごとの最短期間を確認してください。RTX Pro 4000、5000、6000のVPSプランは3・12・24か月契約のみです。
+- **提供までの時間：** Cherry ServersのGPUページは、ある箇所では「最大24時間」、別の箇所では「希望の地域によって24〜72時間」と記載し、トップページでは構成済みサーバーの12分デプロイを宣伝しています。Database Martは全体として最短15分のデプロイを宣伝していますが、プラン別の時間はありません。
+- **表示料金以外の費用：** Database Martのプランページには、アドオンに1回限り39ドルのセットアップ費用の記載があります。後述の代替サービスのHetznerは、GPU料金ページのGPUサーバーにセットアップ費用がかかります。Cherry ServersとDatabase MartのGPUページは、料金に消費税が含まれるかを示していないため、注文前に請求総額を調べてください。
+- **以下の数値はすべて、2026年12月23日に読み取ったプロバイダー自身のページに基づくUSD建てです。** Cherry Serversは初期表示がユーロで、通貨切替の裏にドルの値があります。表はドルの値を使い、下の項目にユーロ料金を載せています。Cherryの料金は「from」価格です。Database Martのプランデータは契約期間（1・3・12・24か月）ごとの月額を載せており、プランカードの価格は24か月契約の値に一致します。表は24か月契約の価格を先に、1か月契約の価格を後に示します。他のホストとの時間単位のレンタル比較は、[RunpodとVast.aiの料金比較](/ja/p
+- $2.160/時、$1,516.00/月、順番待ち
+- $1,559/月（24か月）、$1,699（1か月）
+- $2,099/月（24か月）、$2,599（1か月）
+- Cherry Serversの初期表示（ユーロ）：A100 80GBは1時間2.019ユーロまたは月1,416.82ユーロから、A40は1時間0.685ユーロまたは月403.98ユーロ、A10は1時間0.443ユーロまたは月259.00ユーロ、A2は1時間0.204ユーロまたは月119.00ユーロ。この4つのうち「Configure Server」と表示されるのはA2のみで、残り3つは「Join waiting list」です。
+- Cherry ServersはGPUを任意で付けられるベースサーバー3種（AMD Ryzen 7700X、AMD EPYC 7402P、Intel Gold 6230R）も掲載しており、いずれも1時間0.272ユーロまたは月135.15ユーロから（0.291ドル/時、144.61ドル/月）。Ryzenは最大1GPU、EPYCは最大2GPUです。
+- Database MartはマルチGPUプランも掲載しています。例として、24か月契約で2x RTX 4090が月729ドル、2x RTX 5090が月859ドル、4x A100 40GBが月1,899ドルです。ページには旧価格に取り消し線を付けたセール価格のプランもあるため、比較の前に契約期間を確認してください。
+- Cherryの掲載料金での時間課金と月額の比較（PromptQuorumの計算）：A100を1時間2.160ドルで730時間使うと1,576.80ドルで、掲載の月額1,516.00ドルとの差は約4%です。A2、A10、A40では、月額は730時間分の約80%です。したがって月額が有利になるのは、これらのカードで月およそ584〜590時間以上、A100で702時間以上の場合です。
+- gpu-mart.comによると、GPU MartはDatabase Mart LLCのブランドです。[databasemart.com](https://www.databasemart.com/gpu-server)と[gpu-mart.com](https://www.gpu-mart.com/)のプランは同じ会社のものです。
+- LumaDock：公式ページがHTTP 403を返して読み取れなかったため、料金は記載しません。[lumadock.com](https://lumadock.com/)を直接ご覧ください。
+- CUDO Computeは料金を掲載していません。プラットフォーム終了前の古いCUDOブログ記事は、現在の料金としては使っていません。
+- **モデルの大きさはVRAMで決まります。このサイトの[VRAM早見表](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)では、DeepSeek-R1の蒸留モデルはQ4_K_M量子化で約9.5GB（14B）、20.5GB（32B）、44GB（70B）です。** これは重みに少しの余裕を加えた値で、長いコンテキストにはさらに必要です。一般的な考え方は[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)をご覧ください。
+- VRAMの計算に基づくPromptQuorumの評価で、実測のベンチマークではありません。PromptQuorumはこれらのサーバーをテストしていないため、トークン毎秒の数値は載せていません。
+- 借りたサーバーはローカルマシンと同じソフトウェアを動かします。先にモデルを試すなら[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)、共有APIサーバーなら[vLLMの解説](/ja/power-local-llm/vllm-explained)を参照してください。
+- 24GBのカード2枚は48GBのカード1枚と同じには動きません。モデルをGPU間で分割する必要があり、設定の手間が増えます。VRAMより大きいモデルは、ランタイムによってはシステムメモリにあふれて生成が遅くなります。どの程度遅くなるかはPromptQuorumは測っていません。
+- **期間固定のGPUサーバーは長時間動かす用途に向きます。短い実験は他社の時間課金のほうが安く済みます。**
+- **常時稼働の推論API：** 14Bから70Bのモデルで社内ツールを1日中動かす用途。月額固定なら費用を見通しやすくなります。
+- **長時間のファインチューニング：** 48GBから96GBのカード1枚で数日かかるジョブ。時間課金でも費用がかさむ用途です。
+- **機密性のあるテスト用のプライベートGPU：** Cherry Serversが専用サーバーについて述べるように、1顧客でマシン1台を使えます（データ保護の保証ではありません。リスクと信頼性を参照）。
+- **大規模クラスターでの学習：** CUDO Computeが当てはまる主な用途で、営業窓口を通じて128GPU以上から。
+- **向かない用途：** 数時間のGPU利用や、並列ジョブの急増。時間課金のプロバイダーのほうが適しています。停止してもサーバーに課金が続くのはよくある落とし穴なので、各プランが停止中にどう課金するかを調べてください。
+- **2026年12月23日に読み取った各社の公式ページに基づく事実のみです。** PromptQuorumは稼働率とサポートをテストしておらず、各社サイトのすべてのページを読んだわけではありません。
+- **返金、Cherry Servers：** 利用規約によると、規約に違反していない顧客は注文から15日以内に返金を申請でき、Cherryは7日以内に支払うとしています。ただしセットアップ費用、特別仕様の部品、第三者ライセンスは差し引かれます。残りの前払い固定期間は、書面で別段の合意がない限り返金されないと記載されています。トップページは15日間の返金保証を宣伝していますが、GPUページには記載がありません。
+- **課金、Cherry Servers：** 時間課金と期間固定。暗号資産を含む20種類以上の支払い方法。返金は支払った通貨で戻ります。規約によると、暗号資産で支払う新規顧客向けの最安サーバーには、本人確認または100ユーロのチャージが必要です。
+- **SLAとクレジット、Database Mart：** SLAページはネットワークとプラットフォームの稼働率99.9%を示しています。補償はサービスクレジット（定義された追加ダウンタイムの3倍、対象サービスの月額料金が上限）で、将来の請求にのみ適用され現金では払われません。申請は営業日8日以内です。定期メンテナンスや顧客が構成したAI/MLワークロードなどが除外されています。プランページに返金ポリシーの記載はなく、利用規約ページは404を返しました。
+- **課金、CUDO Compute：** 料金は公開されていません。利用規約によると、別段の合意がなければイングランド・ウェールズ法が適用され、約束事項は注文書またはSLA文書で定めるとされています。SLAページは読んでいません。
+- **ハードウェアの所在：** Cherry Serversのトップページはリトアニア、アムステルダム、シカゴ、シンガポール、ストックホルム、フランクフルト、東京を掲載していますが、GPUページに表示されるのはリトアニアの旗のみです。Database Martのデータセンターのページはテキサス州ダラスとミズーリ州カンザスシティを掲載し、ティア等級や認証の記載はありません。CUDO Computeは北米、欧州、英国、中東・北アフリカにISO 27001認証施設があると述べています。
+- **会社と準拠法、Cherry Servers：** 規約はシャウレイに登記上の所在地を置くリトアニアの会社UAB「Cherry servers」を挙げ、リトアニア法に基づきビリニュスで仲裁を行うとしています（消費者を除く）。
+- **データの扱い、Cherry Servers：** 各サーバーはプライベートなマシンで、DDoS保護が標準で付き、GPUページにバックアップ用ストレージの記載があります。一方、利用規約はCherry Serversがバックアップサービスを提供せず、バックアップは顧客の責任だと述べています。ご自身のサーバーにどちらが当てはまるかを確かめてください。
+- **データの扱い、Database Mart：** プライバシーポリシーによると、Database Mart LLCは米国法に基づいて運営される米国の会社で、GDPRなど米国外のデータ保護の枠組みへの適合は表明せず、データ処理契約も提供しません。顧客のコンテンツをマーケティング目的で第三者に販売・貸与・共有することはなく、サポート、違反対応、法的要請の場合を除いてアクセスしないと述べています。
+- **データの扱い、CUDO Compute：** [クラスターのページ](https://www.cudocompute.com/products/clusters)で、GDPRに沿った運用とデータ所在地の主権の徹底を述べています（ベンダーの自己申告でPromptQuorumは検証していません。GDPRに適合するかは、あなた自身のデータ管理者としての義務によります）。
+- **LumaDock：** ページは読み取れなかった（HTTP 403）ため、データの扱い、拠点、返金については何も述べません。データを移す前に、ご自身で規約をお読みください。
+- 規制対象データや個人データは、プライバシーポリシーとデータ処理条件を読むまでどのホストにも置かないでください。これは法的助言ではありません。
+- **期間固定のホスティングは、柔軟性と引き換えに月額を固定します。**
+- Cherry Servers：時間課金または期間固定、EU拠点を掲載（GPUの所在地は記載なし）、規約に15日間の返金申請期間
+- Database Mart（GPU Mart）：RTX 5060からH100まで37のGPUプランを公開、オンライン注文、SLA 99.9%を記載
+- 専用サーバー：Cherry Serversは各サーバーを1顧客用のプライベートなマシンと説明
+- Cherry Servers：掲載GPUの多くが順番待ちで、提供は地域により「最大24時間」から「24〜72時間」
+- Database Mart：拠点は米国のみ、プライバシーポリシーにGDPRの表明なし、SLAの補償は現金ではなくクレジット
+- CUDO Compute：公開オンデマンドプラットフォームを2026年3月31日に終了したと述べている。クラスターは128GPUから
+- **注文する前に、プロバイダー自身のページで最新の料金と最短期間を調べてください。**
+- 1. 必要なモデルの大きさを決め、上の適合表からVRAMのクラスを選びます。
+- 2. プロバイダーのページを開き、GPU、所在地、最短期間を正確に調べます。
+- 3. Cherry Servers：順番待ちのGPUはリストへの登録が必要です。「Configure Server」のモデルは注文できます。
+- 4. Database Mart：プランと契約期間を選びます。月額は契約期間で変わります。
+- 5. CUDO Compute：クラスターのページの問い合わせフォームに入力します。営業との話し合いになります。
+- 6. LumaDock：サイトを開き、プラン、料金、所在地、返金条件をご自身で調べます。
+- **期間固定が合わない場合は、時間課金のサービス、大手クラウド、ハードウェアの購入があります。**
+- **国内データセンターのGPUサーバー：** ソフトバンクの[AIデータセンター GPUサーバー](https://www.softbank.jp/biz/services/ai/ai-data-center/)は、同社のページによるとA100を1枚から1分単位で利用でき、サーバーとストレージはすべて日本国内のデータセンターにあり、ISO 27001の第三者認証を取得しているとのことです（2026年12月23日に読み取った内容）。さくらインターネットの[高火力](https://www.sakura.ad.jp/services/koukaryoku/)は、国内データセンターのH100・H20
+- **Hetznerの専用GPUサーバー：** [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu)（2026年12月23日に読み取った内容）によると、GEX45（RTX PRO 4000、24GB）は月214.00ユーロにセットアップ費用209.00ユーロ、GEX63（RTX PRO 6000、96GB）は月999.00ユーロにセットアップ費用999.00ユーロで、いずれも付加価値税抜き、ヘルシンキです。
+- **地域クラウドの時間課金GPU：** [Vultr、DigitalOcean、UpCloudのGPUクラウド](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)。
+- **マーケットプレイスの時間単位料金：** [Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)。
+- **借りるか買うか：** [GPUクラウドのレンタルとオンプレ購入の比較](/ja/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai)。
+- **サーバーを買う：** [エンタープライズGPUサーバー購入ガイド](/ja/local-llms/enterprise-gpu-server-buying-guide-2026)。
+- **カードを複数使う：** [マルチGPUのローカルLLM](/ja/local-llms/multi-gpu-local-llms)。
+- **PromptQuorumは、このページのどのサーバーも借りておらず、計測も実機テストもしていません。** すべて2026年12月23日に各社の公式ページから読み取った内容です。
+- **プロバイダーの記載：** GPUモデル、料金、課金条件、所在地、返金・SLAの条件、セキュリティに関する記載。[Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)、[Database Mart](https://www.databasemart.com/gpu-server)、[CUDO Compute](https://docs.cudocompute.com/)の各ページから読み取りました。規約、SLA、プライバシーのページがある場合はそれも含みます。
+- **読み取れなかったもの：** 公式ページがHTTP 403を返したLumaDock、CUDO ComputeのSLAページ、404を返したDatabase Martの利用規約。
+- **PromptQuorumの評価：** スコアカード、時間課金と月額の計算、VRAM適合表（このサイトの早見表からの計算）、借りる・見送るの判断ガイド。
+- **計測していないもの：** 稼働率、ネットワーク速度、サポートの応答時間、トークン毎秒。
+- CUDO Computeは今もGPUを時間単位で貸していますか？
+- CUDO Computeのドキュメントは、公開オンデマンドプラットフォームを2026年3月31日に終了したと述べ、クラスターのページは導入が128GPUから問い合わせフォーム経由だと記しています（2026年12月23日に読み取った内容）。
+- 同社ページ（2026年12月23日に読み取った内容）によると、ドル表示の切替で、A100 80GBは1時間2.160ドルから（月1,516.00ドル）、A40 48GBは0.733ドル、A10 24GBは0.474ドル、A2 16GBは0.218ドルからです。初期表示はユーロです。順番待ちのモデルが複数あります。
+- Cherry Serversのデータセンターはどこで、提供までどのくらいかかりますか？
+- トップページはリトアニア、アムステルダム、シカゴ、シンガポール、ストックホルム、フランクフルト、東京を掲載しています。GPUページに表示されるのはリトアニアのみで、どのGPUがどこにあるかは記載がありません。提供時間は「最大24時間」と「希望の地域によって24〜72時間」の両方が記載されています。
+- 利用規約によると、規約に違反していない顧客は注文から15日以内に返金を申請でき、セットアップ費用、特別仕様の部品、第三者ライセンスは差し引かれます。残りの前払い固定期間は、書面で別段の合意がない限り返金されません。トップページは15日間の返金保証を宣伝しています（2026年12月23日に読み取った内容）。
+- GPU MartはDatabase Martと同じですか？
+- gpu-mart.comによると、GPU Martは2005年創業でテキサス州リーグシティに所在するDatabase Mart LLCのブランドで、databasemart.comも同社のブランドの1つとして掲載しています（2026年12月23日に読み取った内容）。両サイトは同じ会社のGPUサーバーを販売しています。
+- Database Martのプランデータでは、Enterprise Dedicated H100 80GBは1か月契約で月2,599ドル、3か月契約で2,399ドル、12か月契約で2,199ドル、24か月契約で2,099ドルです（2026年12月23日に読み取った内容）。プランカードには24か月契約の値が表示されます。
+- Database MartのGPUサーバーはどこにあり、何を約束していますか？
+- 掲載されている37のプランはすべて米国で、データセンターのページはテキサス州ダラスとミズーリ州カンザスシティを挙げています。SLAページは稼働率99.9%でクレジットのみ、プライバシーポリシーはGDPRなど米国外のデータ保護の枠組みへの適合を表明しないと述べています（2026年12月23日に読み取った内容）。
+- レンタルのGPUサーバーで70Bモデルは動きますか？
+- 70BモデルのQ4_K_Mは、このサイトのVRAM早見表によると約44GBのVRAMが必要です。48GBのカードはぎりぎり、80GBのカード（A100、H100）なら余裕を持って動きます。これはVRAMの計算で、速度の実測ではありません。
+- LumaDockのGPU VPSプランについて何が読み取れましたか？
+- 何も読み取れませんでした。公式ページがHTTP 403を返したため、PromptQuorumはプラン、料金、所在地、条件について何も述べません。規約と返金ポリシーはご自身でお読みください。
+- GPUサーバーは時間課金のクラウドGPUより安いですか？
+- GPUが月の大半で稼働している場合のみです。Cherry Serversの掲載料金では、PromptQuorumの計算で損益分岐点はA2、A10、A40が月およそ584〜590時間、A100が約702時間で、それ未満なら時間課金のほうが安くなります。Database Martは月額契約を掲載しており、読んだページに時間単価はありませんでした。料金は2026年12月23日に読み取った各社のページの値で、スコアはPromptQuorumの評価です。
+- [おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — このページが属するハブ
+- [Vultr、DigitalOcean、UpCloudのGPUクラウド](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 時間課金の地域GPUクラウド
+- [RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing) — 時間課金の2つのマーケットプレイス
+- [購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — レンタルが割に合わなくなる境目
+- [ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm) — モデルの大きさに合うカードを選ぶ
+- [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) — レンタルサーバーでモデルを動かす
+- 専用GPUサーバーホスティング2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）、LumaDock
+- GPUサーバーホスト4社を、2026年12月23日に読み取った公式ページから比較しました。CUDO Computeは公開オンデマンドプラットフォームを2026年3月31日に終了したと述べています。Cherry ServersはA100 80GBを1時間2.160ドルから掲載し、Database Mart（GPU Martとしても販売）はH100 80GBを1か月契約で月2,599ドル、24か月契約で月2,099ドルと掲載しています。LumaDockのページは読み取れませんでした。評価は各社の採点項目の平均（それぞれ4、5、4項目で、4.0、7.0、8.0 / 10）で、PromptQuorum
+- GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）与 LumaDock
+- GPU服务器托管2026：Cherry Servers等对比
+- GPU 服务器托管是指按固定期限租用一整台 GPU 机器（独享服务器、裸金属或 GPU VPS），而不是像[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)那样按小时付费。本页依据各家官方页面（读取于 2026 年 12 月 23 日）比较四家托管商：CUDO Compute、Cherry Servers、Database Mart（其官网称 GPU Mart 是旗下品牌之一）和 LumaDock。结果并不一致。CUDO Compute 称其公共按需平台已于 2026 年 3 月 31 日关闭，现在通过销售表单出售 GPU 集
+- GPU服务器托管对比：Cherry Servers A100 每小时 $2.160 起，Database Mart（GPU Mart）H100 每月 $2,099 起，CUDO 仅提供集群。
+- 2026 年独享 GPU 服务器：CUDO Compute 称已关闭公共按需平台，Cherry Servers 和 Database Mart（GPU Mart）公布价格，LumaDock 无法读取。
+- 想为 LLM 推理或微调租用固定期限 GPU 服务器的开发者和小团队
+- **据各家官方页面（读取于 2026 年 12 月 23 日），Cherry Servers 列出 A100 80GB 每小时 $2.160 起（需排队），Database Mart（亦以 GPU Mart 名义销售）列出 H100 80GB 24 个月期每月 $2,099 起。** CUDO Compute 称已关闭按需平台。
+- 该选哪家 GPU 服务器托管商：CUDO、Cherry Servers、Database Mart（GPU Mart）还是 LumaDock？
+- 据各家官方页面（读取于 2026 年 12 月 23 日）：Cherry Servers 适合按小时或固定期限的独享服务器，其条款给出 15 天退款申请期，但多数 GPU 型号需排队。Database Mart（亦以 GPU Mart 名义销售）列出 37 个 GPU 套餐（RTX 5060 到 H100，仅限美国），按月期限计费；其 SLA 页面写明 99.9% 可用性，但补偿仅为抵扣额度。CUDO Compute 称其公共按需平台已于 2026 年 3 月 31 日关闭，因此只适合 128 块 GPU 及以上的集群。LumaDock 的页面无法读取。PromptQuorum 没有测试过这些
+- CUDO Compute：其文档称公共按需平台已于 2026 年 3 月 31 日关闭；集群 128 块 GPU 起，通过销售表单咨询，未公布价格
+- Cherry Servers：A100 80GB 每小时 $2.160 起（每月 $1,516.00，需排队），A2 16GB 每小时 $0.218 起；页面默认显示欧元，美元数值来自其货币切换
+- Database Mart（GPU Mart）：美国 37 个 GPU 套餐；H100 80GB 1 个月期每月 $2,599，24 个月期每月 $2,099；RTX 5090 32GB VPS 24 个月期每月 $419
+- LumaDock：官方页面返回 HTTP 403，无法读取，因此不对其套餐作任何说明
+- 所有评分均为 PromptQuorum 依据各家官方页面作出的评估，不是实验室实测
+- CUDO Compute 的文档称其公共按需平台已于 2026 年 3 月 31 日关闭，而 Cherry Servers 和 Database Mart（亦以 GPU Mart 名义销售）以公布的价格出租独享 GPU 服务器，LumaDock 的页面无法读取。
+- GPU 服务器托管商把一整台带显卡的机器按固定期限出租，通常为一个月或更久，而不是按小时计费。这适合全天运行的模型，不适合短期实验，因为无论 GPU 是否繁忙，你都要为这段时间付费。
+- 快速决策指南。PromptQuorum 依据各家官方页面（读取于 2026 年 12 月 23 日）的评估：Cherry Servers 和 Database Mart 是这里仅有的两家价格可读的选项；CUDO Compute 只面向大型集群。
+- 你的模型或 API 大部分时间都在运行，固定月费比按小时计费更划算
+- 你想要独享服务器，Cherry Servers 将其描述为由一位用户独享全部硬件的私有机器
+- 你想要在欧盟设有站点的服务商（Cherry Servers 列出立陶宛、斯德哥尔摩、阿姆斯特丹和法兰克福；GPU 页面未说明哪种 GPU 在哪里）
+- 你想要按月期限、型号选择丰富的托管商（Database Mart 列出 37 个套餐）
+- 你只需要几小时的 GPU；请改用按小时租用，参见[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)
+- 你以为 CUDO Compute 可以按需租用单块 GPU：其文档称公共按需平台已于 2026 年 3 月 31 日关闭
+- 你需要立即交付：Cherry Servers 的 GPU 页面按地区同时给出“最长 24 小时”和“24 至 72 小时”
+- 你需要按欧盟数据保护条款处理数据：Database Mart 的隐私政策称其不声明符合 GDPR 等美国以外的框架
+- 你需要 LumaDock 的套餐和价格：其官方页面无法读取
+- **PromptQuorum 依据各家官方页面（读取于 2026 年 12 月 23 日）的评估。这不是实验室实测；PromptQuorum 没有租用或测试这些服务器。** 评分衡量的是想在租用 GPU 服务器上运行 LLM 的人的适配度，因此只卖集群的服务商在自助类标准上得分较低。LumaDock 因官方页面无法读取而未评分。
+- PromptQuorum 的评估，不是实验室实测。可靠性（可用性、网络速度、实际吞吐）没有测量，因此不评分；Database Mart 的 SLA 页面已读，但 SLA 文本是承诺，不是实绩证明。总分（仅计已评分项）是已评分项的平均值并四舍五入：CUDO 和 Database Mart 为四项（支持 / 文档未评估），Cherry 为五项。
+- CUDO Compute：其[文档](https://docs.cudocompute.com/)称公共按需平台已于 2026 年 3 月 31 日关闭；集群 128 块 GPU 起，通过咨询表单，未公布价格
+- Cherry Servers：GPU“起”价在其美元切换下从 $0.218/小时（A2）到 $2.160/小时（A100）；多数型号需排队；条款给出附条件的 15 天退款申请期
+- Database Mart（GPU Mart）：37 个 GPU 套餐，仅限美国，按 1、3、12、24 个月期限计月费；H100 在 1 个月期为每月 $2,599，24 个月期为每月 $2,099
+- 按 Cherry 列出的价格，多数显卡每月约 584 至 590 小时以上，月付才比按小时更便宜（A100 为 702 小时），为 PromptQuorum 的计算
+- LumaDock：官方页面返回 HTTP 403，无法读取，因此不涉及套餐和价格
+- 据本站的 [VRAM 速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)，70B 模型在 Q4 下约需 44 GB 显存，所以 48 GB 或 80 GB 的卡可以放下
+- 价格来自各家官方页面（读取于 2026 年 12 月 23 日），变动频繁
+- **想要按小时或固定期限、可选 GPU 的独享服务器，并希望服务商在欧盟设有站点（哪个站点放哪种 GPU 未说明），选 Cherry Servers；想在美国按月期限租用型号丰富的 GPU（37 个套餐），选 Database Mart（亦以 GPU Mart 名义销售）。** 两家都公布价格，开发者无需销售沟通即可下单。据其服务条款，Cherry Servers 受理下单后 15 天内的退款申请，但其 A100、A40、A10 和 A16 条目显示需排队。Database Mart 列出最高到 H100 和 RTX Pro 6000 96 GB 的显卡；其套餐数据显示 H100 在 1 个月
+- **GPU 服务器托管商给你一台固定期限的机器，而不是共享资源池里按小时切出的一份。** 用灵活性换更低的固定费率。按小时的对比请看[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)表。
+- **独享服务器：** 一整台物理机归你使用，没有虚拟化。Cherry Servers 将每台服务器描述为由一位用户独享全部硬件的私有机器。
+- **集群：** 由服务商连接并运营的大量 GPU。CUDO Compute 出售此类服务，128 块 GPU 起。
+- **计费模式：** Cherry Servers 列出按小时和固定期限计费。Database Mart 列出 1、3、12、24 个月期限，期限越长月费越低。请查看各套餐的最短期限：其 RTX Pro 4000、5000、6000 VPS 套餐只有 3、12、24 个月期限。
+- **交付：** Cherry Servers 的 GPU 页面一处写“最长 24 小时”，另一处写“视所选地区 24 至 72 小时”，其首页则宣传预配置服务器 12 分钟部署。Database Mart 总体宣传最快 15 分钟部署，没有按套餐的时间。
+- **标价之外的费用：** Database Mart 的套餐页面对附加项列出一次性 $39 开通费；下文的替代方案 Hetzner 对其 GPU 价格页上的 GPU 服务器收取开通费。Cherry Servers 和 Database Mart 的 GPU 页面都没有说明价格是否含增值税，下单前请核对账单总额。
+- **下列每个数字都来自服务商自己的页面（读取于 2026 年 12 月 23 日），以美元计。** Cherry Servers 默认显示欧元，美元数值在货币切换之后；表格使用美元数值，下方条目给出欧元价格。Cherry 的费率是“起”价。Database Mart 的套餐数据按期限（1、3、12、24 个月）给出月费，套餐卡片上的价格等于 24 个月期的数值；表格先列 24 个月期价格，再列 1 个月期价格。与其他托管商的按小时租用对比，请看 [Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)和[购买与租用成本
+- $2.160/小时，$1,516.00/月，需排队
+- $1,559/月（24 个月），$1,699（1 个月）
+- $2,099/月（24 个月），$2,599（1 个月）
+- Cherry Servers 默认欧元视图：A100 80GB 每小时 €2.019 或每月 €1,416.82 起，A40 每小时 €0.685 或每月 €403.98，A10 每小时 €0.443 或每月 €259.00，A2 每小时 €0.204 或每月 €119.00。这四款中只有 A2 显示“Configure Server”，其余三款显示“Join waiting list”。
+- Cherry Servers 还列出三款可选 GPU 的基础服务器（AMD Ryzen 7700X、AMD EPYC 7402P、Intel Gold 6230R），均为每小时 €0.272 或每月 €135.15 起（$0.291/小时，$144.61/月）；Ryzen 最多 1 块 GPU，EPYC 最多 2 块。
+- Database Mart 还列出多 GPU 套餐，例如 24 个月期的 2x RTX 4090 每月 $729，2x RTX 5090 每月 $859，4x A100 40GB 每月 $1,899。页面上其他一些套餐显示带划线原价的促销价，比较前请先确认期限。
+- 按 Cherry 列出的费率比较小时与月付（PromptQuorum 的计算）：A100 每小时 $2.160 用满 730 小时为 $1,576.80，而列出的月价为 $1,516.00，包月约省 4%。A2、A10、A40 的月价约为 730 小时费用的 80%。因此月付只有在这几款卡每月约 584 至 590 小时以上、A100 每月 702 小时以上时才更划算。
+- 据 gpu-mart.com，GPU Mart 是 Database Mart LLC 的品牌；[databasemart.com](https://www.databasemart.com/gpu-server) 和 [gpu-mart.com](https://www.gpu-mart.com/) 上的套餐属于同一家公司。
+- LumaDock：官方页面返回 HTTP 403，无法读取，因此不给出价格；请直接查看 [lumadock.com](https://lumadock.com/)。
+- CUDO Compute 没有列出价格；平台关闭之前的旧 CUDO 博客文章不作为当前价格使用。
+- **显存决定模型大小，本站的 [VRAM 速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)给出 DeepSeek-R1 蒸馏模型在 Q4_K_M 量化下约为 9.5 GB（14B）、20.5 GB（32B）和 44 GB（70B）。** 这些数字是权重加一点余量；长上下文需要更多。通用方法请看[本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm)。
+- PromptQuorum 基于显存计算的评估，不是实测基准：因为 PromptQuorum 没有测试这些服务器，所以不给出每秒 token 数。
+- 租用的服务器运行的软件与本地机器相同。想先试模型，请按[如何安装 Ollama](/zh/local-llms/how-to-install-ollama)操作；需要共享的 API 服务器，请看 [vLLM 详解](/zh/power-local-llm/vllm-explained)。
+- 两块 24 GB 的卡并不等于一块 48 GB 的卡：模型必须拆分到多块 GPU 上，会增加配置工作。模型大于显存时，某些运行时会溢出到系统内存，使生成变慢；PromptQuorum 没有测量慢多少。
+- **固定期限的 GPU 服务器适合长时间运行的工作负载；短期实验在别处按小时计费更便宜。**
+- **常开的推理 API：** 一个 14B 到 70B 的模型全天为内部工具提供服务，固定月费便于预估。
+- **长时间微调：** 在单块 48 GB 到 96 GB 的卡上跑数天的任务，按小时计费同样会累积成高额。
+- **用于敏感测试的私有 GPU：** 一整台机器只给一位客户，正如 Cherry Servers 对其独享服务器的描述（不是数据保护保证，见风险与信任）。
+- **大型集群训练：** CUDO Compute 适用的主要场景，通过其销售流程，128 块 GPU 起。
+- **不适合：** 只需要几小时 GPU，或突发的并行任务；按小时计费的服务商更合适。服务器停机后仍在计费是常见的意外，请查看各套餐在空闲时如何收费。
+- **只列事实，来自服务商自己的页面（读取于 2026 年 12 月 23 日）。** PromptQuorum 没有测试可用性和支持，也没有读完每家服务商网站的所有页面。
+- **退款，Cherry Servers：** 据其服务条款，未违反条款的客户可在下单后 15 天内申请退款，Cherry 承诺在 7 天内支付，但会扣除开通费、非标准部件和第三方许可费。条款称，除非书面另有约定，剩余的预付固定期限不退款。其首页宣传 15 天退款保证；GPU 页面没有这样的说明。
+- **计费，Cherry Servers：** 按小时和固定期限计费；20 多种支付方式，包括加密货币；退款以所付币种退回。条款称，以加密货币付款的新客户购买最低价服务器，需要身份验证或充值 100 欧元。
+- **SLA 与抵扣额度，Database Mart：** 其 SLA 页面写明网络和平台可用性 99.9%；补偿是服务抵扣额度（所定义额外停机时间的三倍，上限为受影响服务的月费），仅用于以后的账单，不以现金支付；索赔须在 8 个工作日内提出。排除项包括计划内维护和客户配置的 AI/ML 工作负载。套餐页面没有退款政策，其服务条款页面返回 404。
+- **计费，CUDO Compute：** 未公布价格；其服务条款称，除非另有约定，适用英格兰和威尔士法律，承诺以订单或 SLA 文件为准。SLA 页面未读。
+- **硬件在哪里：** Cherry Servers 首页列出立陶宛、阿姆斯特丹、芝加哥、新加坡、斯德哥尔摩、法兰克福和东京，但其 GPU 页面只显示立陶宛旗帜；Database Mart 的数据中心页面列出得克萨斯州达拉斯和密苏里州堪萨斯城，未标明等级或认证；CUDO Compute 称在北美、欧洲、英国和中东北非拥有获 ISO 27001 认证的设施。
+- **公司与适用法律，Cherry Servers：** 其条款写明 UAB“Cherry servers”是注册地在希奥利艾的立陶宛公司，适用立陶宛法律，在维尔纽斯仲裁（消费者除外）。
+- **数据处理，Cherry Servers：** 称每台服务器都是私有机器，默认有 DDoS 防护，GPU 页面提到备份存储；但其服务条款称 Cherry Servers 不提供备份服务，备份由客户自己负责，请确认哪一条适用于你的服务器。
+- **数据处理，Database Mart：** 其隐私政策称 Database Mart LLC 是依美国法律运营的美国公司，不声明符合 GDPR 等美国以外的数据保护框架，也不提供数据处理附录。它称不会为营销目的向第三方出售、出租或共享客户内容，仅在支持、违规或法律要求时才会访问。
+- **数据处理，CUDO Compute：** 在其[集群页面](https://www.cudocompute.com/products/clusters)称有符合 GDPR 的运营和强制的主权数据驻留（供应商自述，PromptQuorum 未验证；你的使用是否合规 GDPR，取决于你作为数据控制者自身的义务）。
+- **LumaDock：** 页面无法读取（HTTP 403），因此本页不涉及其数据处理、站点或退款。把数据迁过去之前，请自行阅读其条款。
+- 在读完隐私政策和数据处理条款之前，不要把受监管数据或个人数据放到任何托管商上。这不是法律建议。
+- Cherry Servers：按小时或固定期限计费，列有欧盟站点（GPU 位置未说明），条款中有 15 天退款申请期
+- Database Mart（GPU Mart）：公布 37 个 GPU 套餐，从 RTX 5060 到 H100，在线下单，并写明 99.9% SLA
+- 独享服务器：Cherry Servers 将每台描述为一位客户独享的私有机器
+- Cherry Servers：多数列出的 GPU 型号需排队，按地区交付从“最长 24 小时”到“24 至 72 小时”
+- Database Mart：站点仅在美国，隐私政策未作 GDPR 声明，SLA 补偿是抵扣额度而非现金
+- CUDO Compute：称公共按需平台已于 2026 年 3 月 31 日关闭；集群 128 块 GPU 起
+- **下单前，请在服务商自己的页面上核对当前价格和最短期限。**
+- 1. 先确定所需的模型大小，再根据上面的适配表选择显存档位。
+- 2. 打开服务商页面，核对确切的 GPU、位置和最短期限。
+- 3. Cherry Servers：标有排队的 GPU 需要加入等待名单；显示“Configure Server”的型号可以下单。
+- 4. Database Mart：选择套餐和计费期限；月费随期限变化。
+- 5. CUDO Compute：填写集群页面上的咨询表单，会有销售沟通。
+- 6. LumaDock：打开网站，自行核对套餐、价格、位置和退款条款。
+- **如果固定期限不合适，还有按小时计费的选项、更大的云和直接购买硬件。**
+- **Hetzner 独享 GPU 服务器：** 据 [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu)（读取于 2026 年 12 月 23 日），GEX45（RTX PRO 4000，24 GB）每月 €214.00，开通费 €209.00；GEX63（RTX PRO 6000，96 GB）每月 €999.00，开通费 €999.00；均不含增值税，位于赫尔辛基。
+- **地区云服务商按小时的 GPU 云：** [Vultr、DigitalOcean 和 UpCloud 的 GPU 云](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)。
+- **按小时计价的市场：** [Vast.ai 点评](/zh/power-local-llm/vast-ai-review)。
+- **租用还是购买：** [租用 GPU 云与自建本地部署的对比](/zh/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai)。
+- **不止一块卡：** [多 GPU 本地 LLM](/zh/local-llms/multi-gpu-local-llms)。
+- **PromptQuorum 没有租用、测量或实际测试本页的任何服务器。** 一切均读取自各服务商的官方页面（读取于 2026 年 12 月 23 日）。
+- **服务商自述：** GPU 型号、价格、计费条款、位置、退款和 SLA 条款以及安全说明，读取自 [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)、[Database Mart](https://www.databasemart.com/gpu-server) 和 [CUDO Compute](https://docs.cudocompute.com/)，包括其条款、SLA 和隐私页面（如有）。
+- **未读取：** 官方页面返回 HTTP 403 的 LumaDock、CUDO Compute 的 SLA 页面，以及返回 404 的 Database Mart 服务条款。
+- **PromptQuorum 的评估：** 评分卡、小时与月付的计算、显存适配表（根据本站速查表计算）以及适合使用或建议跳过的指引。
+- **未测量：** 可用性、网络速度、支持响应时间和每秒 token 数。
+- CUDO Compute 的文档称其公共按需平台已于 2026 年 3 月 31 日关闭，集群页面称部署从 128 块 GPU 起，通过咨询表单（读取于 2026 年 12 月 23 日）。
+- 据其页面（读取于 2026 年 12 月 23 日），在美元切换下，Cherry Servers 的“起”价为：A100 80GB 每小时 $2.160（每月 $1,516.00），A40 48GB 每小时 $0.733，A10 24GB 每小时 $0.474，A2 16GB 每小时 $0.218；默认视图为欧元。多个型号需排队。
+- Cherry Servers 的数据中心在哪里，交付有多快？
+- Cherry Servers 首页列出立陶宛、阿姆斯特丹、芝加哥、新加坡、斯德哥尔摩、法兰克福和东京；GPU 页面只显示立陶宛，没有说明哪种 GPU 在哪里。交付方面，其 GPU 页面同时写有“最长 24 小时”和“视所选地区 24 至 72 小时”。
+- 据其服务条款，未违反条款的客户可在下单后 15 天内申请退款，扣除开通费、非标准部件和第三方许可费；除非书面另有约定，剩余的预付固定期限不退款。其首页宣传 15 天退款保证（读取于 2026 年 12 月 23 日）。
+- GPU Mart 和 Database Mart 是同一家吗？
+- 据 gpu-mart.com，GPU Mart 是 Database Mart LLC 的品牌，该公司成立于 2005 年，地址在得克萨斯州联盟城（League City），databasemart.com 也把它列为旗下品牌之一（读取于 2026 年 12 月 23 日）。两个网站都在这同一家公司名下销售 GPU 服务器。
+- Database Mart 的套餐数据列出 Enterprise Dedicated H100 80GB：1 个月期每月 $2,599，3 个月期 $2,399，12 个月期 $2,199，24 个月期 $2,099（读取于 2026 年 12 月 23 日）。套餐卡片显示的是 24 个月期数值。
+- Database Mart 的 GPU 服务器在哪里，它承诺了什么？
+- 列出的 37 个套餐全部在美国；其数据中心页面列出得克萨斯州达拉斯和密苏里州堪萨斯城。SLA 页面写明 99.9% 可用性，补偿仅为抵扣额度；隐私政策称其不声明符合 GDPR 等美国以外的数据保护框架（读取于 2026 年 12 月 23 日）。
+- 据本站的显存速查表，70B 模型在 Q4_K_M 下约需 44 GB 显存，所以 48 GB 的卡较紧，80 GB 的卡（A100、H100）有余量。这是显存计算，不是速度测量。
+- 关于 LumaDock 的 GPU VPS 套餐能读取到什么？
+- 什么都没有。其官方页面返回 HTTP 403，无法读取，因此 PromptQuorum 不对其套餐、价格、位置或条款作任何说明。请自行阅读其条款和退款政策。
+- 只有在 GPU 每月大部分时间都在忙时才便宜。按 Cherry Servers 列出的费率，PromptQuorum 的计算把盈亏平衡点定在 A2、A10 和 A40 每月约 584 至 590 小时、A100 约 702 小时；低于这个时长，按小时计费更便宜。Database Mart 列出按月期限，所读页面上没有小时费率。价格来自各服务商的页面（读取于 2026 年 12 月 23 日）；评分是 PromptQuorum 的评估。
+- [最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers) — 本页所属的枢纽页
+- [Vultr、DigitalOcean 和 UpCloud 的 GPU 云](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 按小时的地区 GPU 云
+- [云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour) — 按小时价格对比
+- [购买与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 租用何时不再划算
+- [本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm) — 让模型大小匹配显卡
+- [vLLM 详解](/zh/power-local-llm/vllm-explained) — 把模型作为 API 提供
+- GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart（GPU Mart）与 LumaDock
+- 依据四家 GPU 服务器托管商的官方页面（读取于 2026 年 12 月 23 日）所作的比较。CUDO Compute 称其公共按需平台已于 2026 年 3 月 31 日关闭；Cherry Servers 列出 A100 80GB 每小时 $2.160 起；Database Mart（亦以 GPU Mart 名义销售）列出 H100 80GB 1 个月期每月 $2,599、24 个月期 $2,099；LumaDock 的页面无法读取。评分是各服务商已评分标准的平均值（分别为 4、5、4 项；4.0、7.0、8.0 分，满分 10），为 PromptQuorum 的评估，不是实测。
+- 전용 GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart(GPU Mart), LumaDock
+- GPU 서버 호스팅 2026: Cherry·Database Mart
+- GPU 서버 호스팅은 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)처럼 시간 단위로 내는 대신, GPU 서버 한 대(전용 서버, 베어메탈 또는 GPU VPS)를 고정 기간으로 빌리는 방식입니다. 이 페이지는 2026년 12월 23일에 읽은 각 사 공식 페이지를 바탕으로 CUDO Compute, Cherry Servers, Database Mart(공식 사이트에 따르면 GPU Mart는 이 회사의 브랜드 중 하나), LumaDock 네 곳을 비교합니다. 결과는 고
+- GPU 서버 호스팅 비교: Cherry Servers A100은 시간당 $2.160부터, Database Mart(GPU Mart) H100은 월 $2,099부터, CUDO는 클러스터 전용입니다.
+- 2026 전용 GPU 서버: CUDO Compute는 공개 온디맨드 종료를 밝혔고, Cherry Servers와 Database Mart(GPU Mart)는 가격을 공개하며, LumaDock은 읽을 수 없었습니다.
+- LLM 추론이나 파인튜닝용으로 기간 고정형 GPU 서버를 찾는 개발자와 소규모 팀
+- **각 사 공식 페이지(2026년 12월 23일에 읽은 내용)에 따르면 Cherry Servers는 A100 80GB를 시간당 $2.160부터(대기 목록), Database Mart(GPU Mart로도 판매)는 H100 80GB를 24개월 약정 월 $2,099부터 게시합니다.** CUDO Compute는 온디맨드를 종료했다고 밝혔습니다.
+- 어떤 GPU 서버 호스트를 써야 할까요: CUDO, Cherry Servers, Database Mart(GPU Mart), LumaDock?
+- 각 사 공식 페이지(2026년 12월 23일에 읽은 내용)에 따르면, Cherry Servers는 시간 단위 또는 기간 고정 전용 서버에 맞고 약관에 15일 환불 신청 기간이 있지만 대부분의 GPU 모델이 대기 목록에 있습니다. Database Mart(GPU Mart로도 판매)는 37개 GPU 플랜(RTX 5060부터 H100까지, 미국 전용)을 월 단위 약정으로 게시하고, SLA 페이지는 가동률 99.9%를 밝히지만 보상은 크레딧뿐입니다. CUDO Compute는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔으
+- CUDO Compute: 문서에 따르면 공개 온디맨드 플랫폼은 2026년 3월 31일 종료. 클러스터는 128 GPU부터 영업 양식으로 문의, 가격 비공개
+- Cherry Servers: A100 80GB는 시간당 $2.160부터(월 $1,516.00, 대기 목록), A2 16GB는 시간당 $0.218부터. 페이지 기본 표시는 유로이고 달러 값은 통화 전환 값입니다
+- Database Mart(GPU Mart): 미국 내 37개 GPU 플랜. H100 80GB는 1개월 약정 월 $2,599, 24개월 약정 월 $2,099. RTX 5090 32GB VPS는 24개월 약정 월 $419
+- LumaDock: 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 플랜에 대해 아무것도 주장하지 않습니다
+- 모든 점수는 각 사 공식 페이지를 바탕으로 한 PromptQuorum의 평가이며 실험실 실측이 아닙니다
+- CUDO Compute 문서는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔고, Cherry Servers와 Database Mart(GPU Mart로도 판매)는 공개 가격으로 전용 GPU 서버를 빌려주며, LumaDock 페이지는 읽을 수 없었습니다.
+- GPU 서버 호스트는 그래픽카드가 달린 서버 한 대를 시간 단위 과금 대신 보통 한 달 이상의 고정 기간으로 빌려줍니다. 하루 종일 도는 모델에는 맞습니다. 짧은 실험에는 맞지 않습니다. GPU가 놀고 있어도 그 기간만큼 요금을 내기 때문입니다.
+- 빠른 판단 가이드입니다. 2026년 12월 23일에 읽은 각 사 공식 페이지를 바탕으로 한 PromptQuorum의 평가에서, 가격을 읽을 수 있는 곳은 Cherry Servers와 Database Mart 두 곳이고 CUDO Compute는 대형 클러스터 전용입니다.
+- 모델이나 API가 하루 대부분 돌아서 월 정액이 시간 과금보다 유리한 경우
+- 전용 서버가 필요한 경우. Cherry Servers는 사용자 한 명이 모든 하드웨어를 쓰는 개인 서버라고 설명합니다
+- EU 거점이 있는 업체를 원하는 경우(Cherry Servers는 리투아니아, 스톡홀름, 암스테르담, 프랑크푸르트를 게시하며 어떤 GPU가 어디에 있는지는 GPU 페이지에 없습니다)
+- 월 단위 약정으로 GPU 선택 폭이 넓은 곳을 원하는 경우(Database Mart는 37개 플랜 게시)
+- GPU가 몇 시간만 필요한 경우. 시간 단위로 빌리십시오. [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)를 참고하십시오
+- CUDO Compute에서 GPU 한 장을 온디맨드로 빌릴 수 있다고 기대한 경우. 문서에 따르면 공개 온디맨드 플랫폼은 2026년 3월 31일 종료되었습니다
+- 즉시 사용이 필요한 경우. Cherry Servers의 GPU 페이지는 지역에 따라 "최대 24시간"과 "24~72시간"을 모두 안내합니다
+- 데이터를 EU 개인정보 보호 조건으로 처리해야 하는 경우. Database Mart의 개인정보 처리방침은 GDPR 같은 미국 밖의 체계에 대한 준수를 표명하지 않는다고 밝힙니다
+- LumaDock의 플랜과 가격이 필요한 경우. 공식 페이지를 읽을 수 없었습니다
+- **2026년 12월 23일에 읽은 각 사 공식 페이지를 바탕으로 한 PromptQuorum의 평가입니다. 실험실 실측이 아니며 PromptQuorum은 이 서버들을 빌리거나 벤치마크하지 않았습니다.** 임대 GPU 서버에서 LLM을 돌리려는 사람에게 얼마나 맞는지로 점수를 매겼기 때문에, 클러스터만 파는 업체는 셀프서비스 항목에서 낮게 나옵니다. LumaDock은 공식 페이지를 읽을 수 없어 점수를 매기지 않았습니다.
+- PromptQuorum의 평가이며 실험실 실측이 아닙니다. 신뢰성(가동률, 네트워크 속도, 실제 처리량)은 측정하지 않았으므로 점수가 없습니다. Database Mart의 SLA 페이지는 읽었지만 SLA 문구는 약속일 뿐 실적 증거가 아닙니다. 종합(점수 항목만)은 점수를 매긴 항목의 평균을 반올림한 값입니다. CUDO와 Database Mart는 4개 항목(지원 / 문서는 평가 안 함), Cherry는 5개 항목입니다.
+- CUDO Compute: [문서](https://docs.cudocompute.com/)에 따르면 공개 온디맨드 플랫폼은 2026년 3월 31일 종료. 클러스터는 128 GPU부터 문의 양식으로, 가격 비공개
+- Cherry Servers: GPU "from" 요금은 달러 전환 기준 A2 시간당 $0.218부터 A100 $2.160까지. 대부분 모델이 대기 목록이며 약관에 조건부 15일 환불 신청 기간이 있음
+- Database Mart(GPU Mart): 37개 GPU 플랜, 미국 전용, 1·3·12·24개월 약정별 월 요금. H100은 1개월 약정 월 $2,599, 24개월 약정 월 $2,099
+- Cherry의 게시 요금으로 계산하면 월정액이 시간 과금보다 유리해지는 것은 대부분의 카드에서 월 약 584~590시간 이상(A100은 702시간 이상)일 때입니다(PromptQuorum의 계산)
+- LumaDock: 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 플랜과 가격은 다루지 않음
+- 이 사이트의 [VRAM 요약표](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)에 따르면 70B 모델의 Q4는 약 44GB의 VRAM이 필요하므로 48GB 또는 80GB 카드에 들어갑니다
+- 가격은 2026년 12월 23일에 읽은 각 공식 페이지의 값이며 자주 바뀝니다
+- **시간 단위 또는 기간 고정 전용 서버에 GPU를 선택 사항으로 붙이고 EU 거점이 있는 업체(어느 거점에 어떤 GPU가 있는지는 안내 없음)를 원하면 Cherry Servers, 미국에서 월 단위 약정으로 넓은 GPU 선택 폭(37개 플랜)을 원하면 Database Mart(GPU Mart로도 판매)입니다.** 두 곳 모두 가격을 공개하고 영업 통화 없이 개발자가 주문할 수 있습니다. 서비스 약관에 따르면 Cherry Servers는 주문 후 15일 이내 환불 신청을 받지만 A100, A40, A10, A16 목록은 대기 목록으
+- **GPU 서버 호스트는 공유 풀에서 시간 단위로 떼어 주는 대신 서버 한 대를 고정 기간 동안 줍니다.** 유연성을 내주고 더 낮은 정액 요금을 얻는 거래입니다. 시간 단위 비교는 [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour) 표를 참고하십시오.
+- **전용 서버:** 가상화 없이 물리 서버 한 대를 독점합니다. Cherry Servers는 각 서버를 사용자 한 명이 모든 하드웨어를 쓰는 개인 서버라고 설명합니다.
+- **GPU VPS:** GPU가 연결된 가상 서버입니다. Database Mart는 RTX 5060 8GB부터 RTX Pro 6000 96GB까지 GPU VPS 플랜 8개를 게시합니다.
+- **클러스터:** 업체가 연결해 운영하는 다수의 GPU입니다. CUDO Compute가 판매하며 128 GPU부터 시작합니다.
+- **과금 방식:** Cherry Servers는 시간 단위와 기간 고정 과금을 게시합니다. Database Mart는 1·3·12·24개월 약정을 게시하며 약정이 길수록 월 요금이 내려갑니다. 플랜별 최소 기간을 보십시오. RTX Pro 4000, 5000, 6000 VPS 플랜은 3·12·24개월 약정만 있습니다.
+- **제공 시간:** Cherry Servers의 GPU 페이지는 한 곳에서는 "최대 24시간", 다른 곳에서는 "희망 지역에 따라 24~72시간"이라고 하며, 홈페이지는 사전 구성 서버의 12분 배포를 홍보합니다. Database Mart는 전반적으로 최단 15분 배포를 홍보하지만 플랜별 시간은 없습니다.
+- **표시 요금 외 비용:** Database Mart의 플랜 페이지는 추가 항목에 1회성 설치비 $39를 표시합니다. 아래 대안인 Hetzner는 GPU 가격 페이지의 GPU 서버에 설치비를 부과합니다. Cherry Servers와 Database Mart의 GPU 페이지는 가격에 부가세가 포함되는지 밝히지 않으므로 주문 전에 청구 총액을 살펴보십시오.
+- **아래의 모든 수치는 2026년 12월 23일에 읽은 업체 자체 페이지에 근거한 USD 기준입니다.** Cherry Servers는 기본 표시가 유로이고 달러 값은 통화 전환 뒤에 있습니다. 표는 달러 값을 쓰고 아래 항목에 유로 가격을 적었습니다. Cherry 요금은 "from" 가격입니다. Database Mart의 플랜 데이터는 약정(1·3·12·24개월)별 월 요금을 게시하며 플랜 카드의 가격은 24개월 약정 값과 같습니다. 표는 24개월 약정 가격을 먼저, 1개월 약정 가격을 뒤에 보여 줍니다. 다른 호스트와의 시간 단위
+- $2.160/시간, $1,516.00/월, 대기 목록
+- $0.733/시간, $432.26/월, 대기 목록
+- $0.474/시간, $277.13/월, 대기 목록
+- $1,559/월(24개월), $1,699(1개월)
+- $2,099/월(24개월), $2,599(1개월)
+- Cherry Servers 기본 유로 화면: A100 80GB는 시간당 €2.019 또는 월 €1,416.82부터, A40은 시간당 €0.685 또는 월 €403.98, A10은 시간당 €0.443 또는 월 €259.00, A2는 시간당 €0.204 또는 월 €119.00입니다. 이 네 가지 중 "Configure Server"가 표시되는 것은 A2뿐이고 나머지 셋은 "Join waiting list"입니다.
+- Cherry Servers는 GPU를 선택 사항으로 붙이는 기본 서버 3종(AMD Ryzen 7700X, AMD EPYC 7402P, Intel Gold 6230R)도 게시하며 모두 시간당 €0.272 또는 월 €135.15부터입니다($0.291/시간, $144.61/월). Ryzen은 GPU 최대 1개, EPYC는 최대 2개입니다.
+- Database Mart는 멀티 GPU 플랜도 게시합니다. 예를 들어 24개월 약정으로 2x RTX 4090은 월 $729, 2x RTX 5090은 월 $859, 4x A100 40GB는 월 $1,899입니다. 페이지의 다른 일부 플랜은 이전 가격에 취소선을 그은 할인 가격을 보여 주므로 비교 전에 약정 기간을 살펴보십시오.
+- Cherry의 게시 요금으로 본 시간 과금 대 월정액(PromptQuorum의 계산): A100을 시간당 $2.160으로 730시간 쓰면 $1,576.80이고 게시된 월 요금은 $1,516.00이라 한 달 정액이 약 4% 쌉니다. A2, A10, A40은 월 요금이 730시간 요금의 약 80%입니다. 따라서 월정액이 유리해지는 것은 이 카드들에서 월 약 584~590시간 이상, A100에서 702시간 이상일 때입니다.
+- gpu-mart.com에 따르면 GPU Mart는 Database Mart LLC의 브랜드입니다. [databasemart.com](https://www.databasemart.com/gpu-server)과 [gpu-mart.com](https://www.gpu-mart.com/)의 플랜은 같은 회사의 것입니다.
+- LumaDock: 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 가격을 적지 않습니다. [lumadock.com](https://lumadock.com/)을 직접 보십시오.
+- CUDO Compute는 가격을 게시하지 않습니다. 플랫폼 종료 전의 오래된 CUDO 블로그 글은 현재 가격으로 쓰지 않았습니다.
+- **VRAM이 모델 크기를 결정하며, 이 사이트의 [VRAM 요약표](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)는 DeepSeek-R1 증류 모델을 Q4_K_M 양자화에서 약 9.5GB(14B), 20.5GB(32B), 44GB(70B)로 봅니다.** 이 수치는 가중치에 작은 여유를 더한 값이며 긴 컨텍스트는 더 필요합니다. 일반적인 방법은 [로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm)을 참고하십시오.
+- VRAM 계산에 근거한 PromptQuorum의 평가이며 실측 벤치마크가 아닙니다. PromptQuorum은 이 서버들을 테스트하지 않았으므로 초당 토큰 수는 제시하지 않습니다.
+- 빌린 서버도 로컬 머신과 같은 소프트웨어를 실행합니다. 먼저 모델을 써 보려면 [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)을, 공유 API 서버는 [vLLM 설명](/ko/power-local-llm/vllm-explained)을 참고하십시오.
+- 24GB 카드 두 장은 48GB 카드 한 장처럼 동작하지 않습니다. 모델을 GPU에 나눠 올려야 해서 설정 작업이 늘어납니다. VRAM보다 큰 모델은 일부 런타임에서 시스템 메모리로 넘쳐 생성이 느려질 수 있으며, 얼마나 느려지는지는 PromptQuorum이 측정하지 않았습니다.
+- **기간 고정 GPU 서버는 오래 도는 워크로드에 맞습니다. 짧은 실험은 다른 곳의 시간 과금이 더 쌉니다.**
+- **상시 가동 추론 API:** 14B~70B 모델이 내부 도구를 하루 종일 서비스하는 경우로, 월 정액이면 예측하기 쉽습니다.
+- **긴 파인튜닝:** 48GB~96GB 카드 한 장에서 며칠씩 도는 작업으로, 시간 과금이어도 비용이 쌓입니다.
+- **민감한 테스트용 개인 GPU:** Cherry Servers가 전용 서버를 설명하듯 고객 한 명이 서버 한 대를 씁니다(데이터 보호 보증은 아닙니다. 위험과 신뢰 참고).
+- **대형 클러스터 학습:** CUDO Compute가 해당되는 주된 사례로, 영업 절차를 통해 128 GPU 이상부터입니다.
+- **맞지 않는 경우:** 몇 시간의 GPU 시간이나 병렬 작업의 폭주. 시간 단위 업체가 더 맞습니다. 서버를 정지해도 요금이 계속 나오는 것이 흔한 함정이므로, 각 플랜이 정지 중에 어떻게 과금하는지 살펴보십시오.
+- **2026년 12월 23일에 읽은 각 업체 자체 페이지의 사실만 적습니다.** PromptQuorum은 가동률과 지원을 테스트하지 않았고 각 업체 사이트의 모든 페이지를 읽지는 않았습니다.
+- **환불, Cherry Servers:** 서비스 약관에 따르면 약관을 위반하지 않은 고객은 주문 후 15일 이내에 환불을 신청할 수 있고, Cherry는 7일 이내 지급을 약속하며 설치비, 비표준 부품, 제3자 라이선스는 차감됩니다. 남은 선불 고정 기간은 서면으로 달리 합의하지 않는 한 환불이 없다고 명시합니다. 홈페이지는 15일 환불 보증을 홍보하지만 GPU 페이지에는 없습니다.
+- **과금, Cherry Servers:** 시간 단위와 기간 고정 과금, 암호화폐를 포함한 20가지 이상의 결제 수단, 환불은 결제한 통화로 돌려줍니다. 약관에 따르면 암호화폐로 결제하는 신규 고객이 최저가 서버를 쓰려면 본인 확인 또는 100유로 충전이 필요합니다.
+- **SLA와 크레딧, Database Mart:** SLA 페이지는 네트워크와 플랫폼 가동률 99.9%를 밝힙니다. 보상은 서비스 크레딧(정의된 추가 중단 시간의 3배, 해당 서비스 월 요금이 상한)이며 이후 청구서에만 적용되고 현금으로 지급되지 않습니다. 청구는 영업일 8일 이내에 해야 합니다. 예정된 점검과 고객이 구성한 AI/ML 워크로드 등이 제외됩니다. 플랜 페이지에는 환불 정책이 없고 이용약관 페이지는 404를 반환했습니다.
+- **과금, CUDO Compute:** 가격이 공개되지 않았고, 이용약관에 따르면 달리 합의하지 않는 한 잉글랜드 및 웨일스 법이 적용되며 약속은 주문서나 SLA 문서에서 정합니다. SLA 페이지는 읽지 않았습니다.
+- **하드웨어 위치:** Cherry Servers 홈페이지는 리투아니아, 암스테르담, 시카고, 싱가포르, 스톡홀름, 프랑크푸르트, 도쿄를 게시하지만 GPU 페이지에는 리투아니아 깃발만 보입니다. Database Mart의 데이터센터 페이지는 텍사스주 댈러스와 미주리주 캔자스시티를 게시하며 티어 등급이나 인증은 없습니다. CUDO Compute는 북미, 유럽, 영국, 중동·북아프리카에 ISO 27001 인증 시설이 있다고 밝힙니다.
+- **회사와 준거법, Cherry Servers:** 약관은 샤울레이에 등록 주소를 둔 리투아니아 회사 UAB "Cherry servers"를 명시하며, 리투아니아 법을 따르고 빌뉴스에서 중재합니다(소비자 제외).
+- **데이터 처리, Cherry Servers:** 각 서버가 개인 서버이며 DDoS 보호가 기본이고 GPU 페이지에 백업 스토리지가 있다고 밝힙니다. 그러나 서비스 약관은 Cherry Servers가 백업 서비스를 제공하지 않으며 백업은 고객 책임이라고 밝히므로, 귀하의 서버에 어느 쪽이 적용되는지 살펴보십시오.
+- **데이터 처리, Database Mart:** 개인정보 처리방침에 따르면 Database Mart LLC는 미국 법에 따라 운영되는 미국 회사로, GDPR 같은 미국 밖의 데이터 보호 체계에 대한 준수를 표명하지 않으며 데이터 처리 부속서를 제공하지 않습니다. 고객 콘텐츠를 마케팅 목적으로 제3자에게 판매, 임대, 공유하지 않고, 지원, 위반, 법적 요청의 경우에만 접근한다고 밝힙니다.
+- **데이터 처리, CUDO Compute:** [클러스터 페이지](https://www.cudocompute.com/products/clusters)에서 GDPR에 맞춘 운영과 데이터 주권 거주 이행을 밝힙니다(업체의 자기 주장이며 PromptQuorum이 검증하지 않았습니다. GDPR 준수 여부는 데이터 관리자로서 귀하의 의무에 달려 있습니다).
+- **LumaDock:** 페이지를 읽을 수 없었으므로(HTTP 403) 데이터 처리, 위치, 환불에 대해서는 다루지 않습니다. 데이터를 옮기기 전에 직접 약관을 읽으십시오.
+- 개인정보 처리방침과 데이터 처리 조건을 읽기 전에는 규제 대상 데이터나 개인 데이터를 어떤 호스트에도 올리지 마십시오. 법률 자문이 아닙니다.
+- **기간 고정 호스팅은 유연성을 내주고 정액 요금을 얻습니다.**
+- Cherry Servers: 시간 단위 또는 기간 고정 과금, EU 거점 게시(GPU 위치는 안내 없음), 약관에 15일 환불 신청 기간
+- Database Mart(GPU Mart): RTX 5060부터 H100까지 37개 GPU 플랜 공개, 온라인 주문, SLA 99.9% 명시
+- 전용 서버: Cherry Servers는 각 서버를 고객 한 명을 위한 개인 서버로 설명
+- Cherry Servers: 게시된 GPU 모델 대부분이 대기 목록이고, 지역에 따라 "최대 24시간"에서 "24~72시간"이 걸림
+- Database Mart: 미국 거점뿐이고, 개인정보 처리방침에 GDPR 표명이 없으며, SLA 보상은 현금이 아닌 크레딧
+- CUDO Compute: 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝힘. 클러스터는 128 GPU부터
+- **주문 전에 업체 자체 페이지에서 최신 가격과 최소 기간을 살펴보십시오.**
+- 1. 필요한 모델 크기를 정한 뒤 위의 적합 표에서 VRAM 등급을 고릅니다.
+- 2. 업체 페이지를 열어 정확한 GPU, 위치, 최소 기간을 살펴봅니다.
+- 3. Cherry Servers: 대기 목록 GPU는 대기 목록에 등록해야 하며 "Configure Server" 모델은 주문할 수 있습니다.
+- 4. Database Mart: 플랜과 약정 기간을 고릅니다. 월 요금은 약정 기간에 따라 달라집니다.
+- 5. CUDO Compute: 클러스터 페이지의 문의 양식을 작성합니다. 영업 상담이 이어집니다.
+- 6. LumaDock: 사이트를 열어 플랜, 가격, 위치, 환불 조건을 직접 조사합니다.
+- **기간 고정이 맞지 않으면 시간 단위 서비스, 더 큰 클라우드, 하드웨어 구매가 있습니다.**
+- **국내 클라우드의 GPU 서버:** 네이버 클라우드 플랫폼의 [GPU 서버](https://www.ncloud.com/product/compute/gpuServer)는 해당 페이지에 따르면 월 또는 시간 단위로 사용할 수 있으며, GPU 서버는 정지해도 요금이 정상적으로 청구되고 정지 시 요금 할인이 적용되지 않는다고 안내합니다. 로컬 스토리지는 인스턴스 정지나 장애 시 데이터가 삭제되는 비영구 스토리지라고 밝힙니다(2026년 12월 23일에 읽은 내용). 해외 호스트를 쓰기 전에 이런 정지 중 과금과 저장소 조건을 비교하십시오.
+- **Hetzner 전용 GPU 서버:** [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu)(2026년 12월 23일에 읽은 내용)에 따르면 GEX45(RTX PRO 4000, 24GB)는 월 €214.00에 설치비 €209.00, GEX63(RTX PRO 6000, 96GB)은 월 €999.00에 설치비 €999.00이며, 모두 부가세 별도이고 헬싱키에 있습니다.
+- **지역 클라우드의 시간 단위 GPU:** [Vultr, DigitalOcean, UpCloud의 GPU 클라우드](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **마켓플레이스 시간 단위 가격:** [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review).
+- **임대 대 구매:** [GPU 클라우드 임대와 온프레미스 구매 비교](/ko/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **PromptQuorum은 이 페이지의 어떤 서버도 빌리거나 벤치마크하거나 직접 테스트하지 않았습니다.** 모든 내용은 2026년 12월 23일에 각 업체 공식 페이지에서 읽은 것입니다.
+- **업체 기재:** GPU 모델, 가격, 과금 조건, 위치, 환불·SLA 조건, 보안 관련 기재를 [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server), [CUDO Compute](https://docs.cudocompute.com/)에서 읽었습니다. 약관, SLA, 개인정보 페이지가 있으면 포함합니다.
+- **읽지 못한 것:** 공식 페이지가 HTTP 403을 반환한 LumaDock, CUDO Compute의 SLA 페이지, 404를 반환한 Database Mart 이용약관.
+- **PromptQuorum의 평가:** 점수표, 시간 과금 대 월정액 계산, VRAM 적합 표(이 사이트 요약표를 바탕으로 한 계산), 구매/건너뛰기 가이드.
+- **측정하지 않은 것:** 가동률, 네트워크 속도, 지원 응답 시간, 초당 토큰 수.
+- CUDO Compute는 지금도 GPU를 시간 단위로 빌려주나요?
+- CUDO Compute 문서는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔고, 클러스터 페이지는 배포가 128 GPU부터 문의 양식을 통한다고 안내합니다(2026년 12월 23일에 읽은 내용).
+- Cherry Servers의 GPU 서버는 얼마인가요?
+- 해당 페이지(2026년 12월 23일에 읽은 내용)에 따르면 달러 전환 기준 A100 80GB는 시간당 $2.160부터(월 $1,516.00), A40 48GB는 $0.733, A10 24GB는 $0.474, A2 16GB는 $0.218부터입니다. 기본 표시는 유로입니다. 여러 모델이 대기 목록입니다.
+- Cherry Servers 데이터센터는 어디에 있고 제공은 얼마나 빠른가요?
+- 홈페이지는 리투아니아, 암스테르담, 시카고, 싱가포르, 스톡홀름, 프랑크푸르트, 도쿄를 게시합니다. GPU 페이지에는 리투아니아만 보이고 어떤 GPU가 어디에 있는지는 안내가 없습니다. 제공 시간은 "최대 24시간"과 "희망 지역에 따라 24~72시간"이 모두 적혀 있습니다.
+- Cherry Servers에 환불 보증이 있나요?
+- 서비스 약관에 따르면 약관을 위반하지 않은 고객은 주문 후 15일 이내에 환불을 신청할 수 있고 설치비, 비표준 부품, 제3자 라이선스는 차감됩니다. 남은 선불 고정 기간은 서면으로 달리 합의하지 않는 한 환불되지 않습니다. 홈페이지는 15일 환불 보증을 홍보합니다(2026년 12월 23일에 읽은 내용).
+- GPU Mart는 Database Mart와 같은 곳인가요?
+- gpu-mart.com에 따르면 GPU Mart는 2005년에 설립되어 텍사스주 리그시티에 주소를 둔 Database Mart LLC의 브랜드이며, databasemart.com도 이를 자사 브랜드 중 하나로 게시합니다(2026년 12월 23일에 읽은 내용). 두 사이트는 같은 회사의 GPU 서버를 판매합니다.
+- Database Mart의 H100은 얼마인가요?
+- Database Mart의 플랜 데이터에 따르면 Enterprise Dedicated H100 80GB는 1개월 약정 월 $2,599, 3개월 약정 $2,399, 12개월 약정 $2,199, 24개월 약정 $2,099입니다(2026년 12월 23일에 읽은 내용). 플랜 카드에는 24개월 약정 값이 표시됩니다.
+- Database Mart의 GPU 서버는 어디에 있고 무엇을 약속하나요?
+- 게시된 37개 플랜은 모두 미국에 있으며 데이터센터 페이지는 텍사스주 댈러스와 미주리주 캔자스시티를 명시합니다. SLA 페이지는 가동률 99.9%에 보상은 크레딧뿐이라고 밝히고, 개인정보 처리방침은 GDPR 같은 미국 밖의 데이터 보호 체계에 대한 준수를 표명하지 않는다고 밝힙니다(2026년 12월 23일에 읽은 내용).
+- 임대한 GPU 서버에서 70B 모델을 돌릴 수 있나요?
+- 이 사이트의 VRAM 요약표에 따르면 70B 모델의 Q4_K_M은 약 44GB의 VRAM이 필요하므로 48GB 카드는 빠듯하고 80GB 카드(A100, H100)는 여유 있게 들어갑니다. VRAM 계산이며 속도 측정이 아닙니다.
+- LumaDock의 GPU VPS 플랜에 대해 무엇을 읽을 수 있었나요?
+- 아무것도 읽지 못했습니다. 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 PromptQuorum은 플랜, 가격, 위치, 조건에 대해 아무것도 주장하지 않습니다. 약관과 환불 정책은 직접 읽으십시오.
+- GPU 서버가 시간 단위 클라우드 GPU보다 싼가요?
+- GPU가 한 달의 대부분 바쁠 때만 그렇습니다. Cherry Servers의 게시 요금으로 PromptQuorum이 계산한 손익분기는 A2, A10, A40이 월 약 584~590시간, A100이 약 702시간이며, 그보다 적으면 시간 과금이 더 쌉니다. Database Mart는 월 단위 약정을 게시하며 읽은 페이지에 시간당 요금은 없었습니다. 가격은 2026년 12월 23일에 읽은 각 업체 페이지의 값이고 점수는 PromptQuorum의 평가입니다.
+- [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) — 이 페이지가 속한 허브
+- [Vultr, DigitalOcean, UpCloud의 GPU 클라우드](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 시간 단위 지역 GPU 클라우드
+- [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour) — 시간 단위 가격 비교
+- [Runpod 대 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 시간 단위 마켓플레이스 두 곳
+- [구매 대 임대 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 임대가 더 이상 이득이 아닌 시점
+- [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — 임대 서버에서 모델 실행하기
+- [vLLM 설명](/ko/power-local-llm/vllm-explained) — 모델을 API로 제공하기
+- 전용 GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart(GPU Mart), LumaDock
+- GPU 서버 호스트 네 곳을 2026년 12월 23일에 읽은 공식 페이지로 비교했습니다. CUDO Compute는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔습니다. Cherry Servers는 A100 80GB를 시간당 $2.160부터 게시하고, Database Mart(GPU Mart로도 판매)는 H100 80GB를 1개월 약정 월 $2,599, 24개월 약정 $2,099로 게시합니다. LumaDock 페이지는 읽을 수 없었습니다. 평가는 각 업체의 점수 항목 평균(각각 4, 5, 4개 항목, 4.0, 7.0
+- Hospedagem de servidores GPU dedicados em 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) e LumaDock
+- Servidor GPU dedicado 2026: Cherry, Database Mart, CUDO
+- Hospedagem de servidores GPU é alugar uma máquina GPU inteira (dedicada, bare metal ou GPU VPS) por um prazo fixo, em vez de pagar por hora em um dos [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers). Esta página compara quatro hosts a partir das próprias páginas we
+- Servidor GPU dedicado comparado: Cherry Servers A100 desde US$ 2,160/h, Database Mart (GPU Mart) H100 desde US$ 2.099/mês, CUDO só clusters de 128 GPUs.
+- Servidores GPU dedicados em 2026: a CUDO Compute informa que encerrou a plataforma sob demanda, Cherry Servers e Database Mart (GPU Mart) publicam preços, LumaDock não pôde ser lida.
+- Desenvolvedores e equipes pequenas que querem um servidor GPU de prazo fixo para inferência ou fine-tuning de LLM
+- **Segundo as páginas web (lidas em 23 de dezembro de 2026), a Cherry Servers lista A100 80GB desde US$ 2,160/h (lista de espera) e a Database Mart (GPU Mart) H100 80GB desde US$ 2.099/mês (24 meses).** A CUDO Compute diz ter encerrado o serviço sob demanda.
+- Qual host de servidores GPU você deve usar: CUDO, Cherry Servers, Database Mart (GPU Mart) ou LumaDock?
+- Segundo as próprias páginas, lidas em 23 de dezembro de 2026: a Cherry Servers serve para servidores dedicados por hora ou de prazo fixo, com prazo de reembolso de 15 dias nos termos, mas a maioria dos modelos de GPU está em lista de espera. A Database Mart, que também vende como GPU Mart, lista 37 
+- CUDO Compute: a documentação informa que a plataforma pública sob demanda foi encerrada em 31 de março de 2026; clusters a partir de 128 GPUs por um formulário comercial, sem preços publicados
+- Cherry Servers: A100 80GB desde US$ 2,160/h (US$ 1.516,00/mês, lista de espera), A2 16GB desde US$ 0,218/h; a página mostra euros por padrão, os valores em dólar vêm do seletor de moeda
+- Database Mart (GPU Mart): 37 planos de GPU nos EUA; H100 80GB a US$ 2.599/mês em 1 mês, US$ 2.099/mês em 24 meses; RTX 5090 32GB VPS a US$ 419/mês em 24 meses
+- LumaDock: as páginas oficiais retornaram HTTP 403 e não puderam ser lidas, então nada se afirma sobre seus planos
+- Todas as notas são avaliações da PromptQuorum a partir das páginas dos provedores, não um teste prático de laboratório
+- Como a PromptQuorum avalia
+- A documentação da CUDO Compute informa que a plataforma pública sob demanda foi encerrada em 31 de março de 2026, enquanto Cherry Servers e Database Mart (também vendida como GPU Mart) alugam servidores GPU dedicados a preços publicados e as páginas da LumaDock não puderam ser lidas.
+- Um host de servidores GPU aluga uma máquina inteira com placa de vídeo por um período fixo, geralmente um mês ou mais, em vez de cobrar por hora. Isso combina com um modelo que roda o dia todo. Combina mal com um experimento curto, porque você paga o tempo esteja a GPU ocupada ou não.
+- Guia rápido de decisão. Avaliação da PromptQuorum a partir das páginas dos provedores, lidas em 23 de dezembro de 2026: Cherry Servers e Database Mart são as duas opções aqui com preços publicados legíveis; a CUDO Compute é só para clusters grandes.
+- **Alugue um servidor GPU se:**
+- Seu modelo ou API roda a maior parte do dia, de modo que um preço mensal fixo supera a cobrança por hora
+- Você quer um servidor dedicado, que a Cherry Servers descreve como uma máquina privada com todo o hardware para um usuário
+- Você quer um provedor com sedes na UE (a Cherry Servers lista Lituânia, Estocolmo, Amsterdã e Frankfurt; a página de GPU não diz qual GPU fica onde)
+- Você quer uma ampla gama de GPUs publicada com prazos mensais (a Database Mart lista 37 planos)
+- Você precisa de uma GPU por poucas horas; alugue por hora, veja os [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers)
+- Você esperava que a CUDO Compute alugasse GPUs avulsas sob demanda: a documentação informa que a plataforma pública sob demanda foi encerrada em 31 de março de 2026
+- Você precisa de entrega imediata: a página de GPU da Cherry Servers informa tanto «até 24 horas» quanto «24 a 72 horas» conforme a região
+- Você precisa tratar seus dados sob regras europeias de proteção de dados: a política de privacidade da Database Mart informa que não declara conformidade com marcos de fora dos EUA, como o GDPR
+- Você precisa de planos e preços da LumaDock: as páginas oficiais dela não puderam ser lidas
+- **Avaliação da PromptQuorum a partir das páginas oficiais de cada provedor, lidas em 23 de dezembro de 2026. Não é um teste prático de laboratório; a PromptQuorum não alugou nem mediu esses servidores.** As notas pesam a adequação para quem quer rodar um LLM em um servidor GPU alugado, então um vend
+- 3/10, a partir de 128 GPUs
+- Geral (só critérios com nota)
+- Avaliação da PromptQuorum, não um teste prático de laboratório. A confiabilidade (disponibilidade, velocidade de rede, desempenho real) não foi medida e por isso fica sem nota; a página de SLA da Database Mart foi lida, mas um texto de SLA é uma promessa, não uma evidência. O geral (só critérios com
+- Cherry Servers: as tarifas de GPU «a partir de» vão de US$ 0,218/h (A2) a US$ 2,160/h (A100) no seletor em dólar; a maioria dos modelos está em lista de espera; os termos dão um prazo de reembolso de 15 dias, com condições
+- Database Mart (GPU Mart): 37 planos de GPU, só nos EUA, preços mensais com prazos de 1, 3, 12 e 24 meses; a H100 custa US$ 2.599/mês em 1 mês e US$ 2.099/mês em 24 meses
+- Nas tarifas listadas pela Cherry, o preço mensal só vence a cobrança por hora acima de cerca de 584 a 590 horas por mês na maioria das placas (702 na A100), cálculo da PromptQuorum
+- LumaDock: planos e preços não tratados porque as páginas oficiais retornaram HTTP 403 e não puderam ser lidas
+- Um modelo de 70B em Q4 precisa de cerca de 44 GB de VRAM segundo o [guia rápido de VRAM](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) deste site, então uma placa de 48 GB ou 80 GB serve
+- Os preços vêm de cada página oficial, lida em 23 de dezembro de 2026, e mudam com frequência
+- **Escolha a Cherry Servers para servidores dedicados por hora ou de prazo fixo com GPU opcional, em um provedor com sedes na UE (não se informa qual sede hospeda cada GPU), e a Database Mart (também vendida como GPU Mart) para uma ampla gama de GPUs publicada (37 planos) com prazos mensais nos EUA.*
+- **Um host de servidores GPU entrega uma máquina por um período fixo, em vez de uma fatia horária de um pool compartilhado.** A troca: flexibilidade por uma tarifa fixa menor. Para o lado horário da comparação, veja a tabela de [custo de GPU na nuvem por hora](/pt/prompt-bites/cloud-gpu-cost-per-hour
+- **Servidor dedicado:** uma máquina física inteira para você, sem virtualização. A Cherry Servers descreve cada servidor como uma máquina privada com todo o hardware para um usuário.
+- **GPU VPS:** uma máquina virtual com uma GPU associada. A Database Mart lista oito planos de GPU VPS, de uma RTX 5060 de 8 GB a uma RTX Pro 6000 de 96 GB.
+- **Cluster:** muitas GPUs conectadas e operadas pelo provedor. A CUDO Compute vende isso, a partir de 128 GPUs.
+- **Modelo de cobrança:** a Cherry Servers lista cobrança por hora e de prazo fixo. A Database Mart lista prazos de 1, 3, 12 e 24 meses, e o preço mensal cai conforme o prazo cresce. Confira o prazo mínimo de cada plano: seus planos VPS RTX Pro 4000, 5000 e 6000 só existem em 3, 12 e 24 meses.
+- **Entrega:** a página de GPU da Cherry Servers diz «até 24 horas» em um ponto e «24 a 72 horas conforme a região preferida» em outro, enquanto a página inicial anuncia implantações em 12 minutos para servidores pré-configurados. A Database Mart anuncia em geral uma implantação de 15 minutos, sem tem
+- **Custos além da tarifa principal:** a página de planos da Database Mart indica uma taxa de instalação única de US$ 39 nos complementos; a Hetzner, uma alternativa abaixo, cobra taxa de instalação nos servidores GPU da sua página de preços de GPU. As páginas de GPU da Cherry Servers e da Database Ma
+- Preços: o que cada host lista
+- **Cada número abaixo vem da página do próprio provedor, lida em 23 de dezembro de 2026, em USD.** A Cherry Servers mostra euros por padrão e guarda valores em dólar atrás do seletor de moeda; a tabela usa os valores em dólar e os itens abaixo dão os preços em euros. As tarifas da Cherry são preços «
+- US$ 2,160/h, US$ 1.516,00/mês, espera
+- US$ 0,733/h, US$ 432,26/mês, espera
+- US$ 0,474/h, US$ 277,13/mês, espera
+- US$ 0,218/h, US$ 127,33/mês
+- US$ 419/mês (24 m), US$ 539 (1 m)
+- US$ 649/mês (24 m), US$ 749 (3 m)
+- US$ 409/mês (24 m), US$ 549 (1 m)
+- US$ 1.559/mês (24 m), US$ 1.699 (1 m)
+- US$ 2.099/mês (24 m), US$ 2.599 (1 m)
+- Cherry Servers na visão padrão em euros: A100 80GB desde €2,019/h ou €1.416,82/mês, A40 €0,685/h ou €403,98/mês, A10 €0,443/h ou €259,00/mês, A2 €0,204/h ou €119,00/mês. Dessas quatro, só a A2 mostra «Configure Server»; as outras três mostram «Join waiting list». Os preços não são em reais; impostos
+- A Cherry Servers também lista três servidores-base com GPU opcional (AMD Ryzen 7700X, AMD EPYC 7402P e Intel Gold 6230R), cada um desde €0,272/h ou €135,15/mês (US$ 0,291/h, US$ 144,61/mês); o Ryzen aceita até 1 GPU e o EPYC até 2.
+- A Database Mart também lista planos multi-GPU, por exemplo 2x RTX 4090 a US$ 729/mês, 2x RTX 5090 a US$ 859/mês e 4x A100 40GB a US$ 1.899/mês em 24 meses. Alguns outros planos da página mostram preço promocional com o preço antigo riscado; confirme o prazo antes de comparar.
+- Hora contra mês nas tarifas listadas pela Cherry (cálculo da PromptQuorum): a A100 a US$ 2,160/h por 730 horas daria US$ 1.576,80, contra US$ 1.516,00 listados por mês; um mês fixo economiza cerca de 4%. Na A2, na A10 e na A40, o preço mensal fica perto de 80% de 730 horas cobradas. O preço mensal s
+- A GPU Mart é uma marca da Database Mart LLC segundo gpu-mart.com; os planos de [databasemart.com](https://www.databasemart.com/gpu-server) e de [gpu-mart.com](https://www.gpu-mart.com/) pertencem, portanto, à mesma empresa.
+- LumaDock: nenhum preço é dado porque as páginas oficiais retornaram HTTP 403 e não puderam ser lidas; consulte [lumadock.com](https://lumadock.com/) diretamente.
+- **A VRAM decide o tamanho do modelo, e o [guia rápido de VRAM](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) deste site coloca as destilações do DeepSeek-R1 em cerca de 9,5 GB (14B), 20,5 GB (32B) e 44 GB (70B) na quantização Q4_K_M.** Esses números são os pesos mais uma pequena margem; um c
+- Avaliação da PromptQuorum a partir de aritmética de VRAM, não um benchmark medido: nenhum valor de tokens por segundo é dado porque a PromptQuorum não testou esses servidores.
+- Duas placas de 24 GB não se comportam como uma de 48 GB: o modelo precisa ser dividido entre as GPUs, o que dá trabalho de configuração. Um modelo maior que a VRAM pode transbordar para a memória do sistema em alguns motores, o que deixa a geração mais lenta; a PromptQuorum não mediu quanto.
+- **Um servidor GPU de prazo fixo combina com cargas que rodam por muito tempo; um experimento curto sai mais barato por hora em outro lugar.**
+- **API de inferência sempre ativa:** um modelo de 14B a 70B atendendo uma ferramenta interna o dia todo, onde uma tarifa mensal fixa é previsível.
+- **Execuções longas de fine-tuning:** trabalhos de vários dias em uma única placa de 48 GB a 96 GB, onde a cobrança por hora também somaria bastante.
+- **GPU privada para testes sensíveis:** uma máquina inteira para um cliente, como a Cherry Servers descreve seus servidores dedicados (não é garantia de proteção de dados, veja Riscos e confiança).
+- **Treinamento em clusters grandes:** o caso principal em que a CUDO Compute se aplica, a partir de 128 GPUs pelo processo comercial.
+- **Não serve:** poucas horas de GPU ou uma rajada de jobs paralelos; provedores por hora atendem melhor. Um servidor parado que continua cobrando é a surpresa comum; confira o que cada plano cobra em repouso.
+- **Só fatos, das páginas dos próprios provedores lidas em 23 de dezembro de 2026.** A PromptQuorum não testou disponibilidade nem suporte e não leu todas as páginas do site de cada provedor.
+- **Reembolsos, Cherry Servers:** segundo seus termos de serviço, um cliente que cumpriu os termos pode pedir reembolso em até 15 dias após um pedido, e a Cherry se compromete a pagar em 7 dias, menos taxas de instalação, componentes fora do padrão e licenças de terceiros. Os termos excluem reembolso 
+- **Cobrança, Cherry Servers:** cobrança por hora e de prazo fixo; mais de 20 formas de pagamento, incluindo cripto; os reembolsos voltam na moeda paga. Os termos dizem que os servidores mais baratos para clientes novos que pagam em cripto exigem verificação de identidade ou um depósito de 100 EUR.
+- **SLA e créditos, Database Mart:** a página de SLA informa 99,9% de disponibilidade de rede e plataforma; a compensação é um crédito de serviço (três vezes a indisponibilidade adicional definida, limitado à cobrança mensal do serviço afetado), aplicado só a faturas futuras e jamais pago em dinheiro;
+- **Cobrança, CUDO Compute:** nenhum preço é publicado; os termos de serviço informam que vale a lei da Inglaterra e do País de Gales salvo acordo em contrário, com compromissos fixados no formulário de pedido ou em documentos de SLA. A página de SLA não foi lida.
+- **Onde está o hardware:** a página inicial da Cherry Servers lista Lituânia, Amsterdã, Chicago, Singapura, Estocolmo, Frankfurt e Tóquio, enquanto a página de GPU mostra só uma bandeira da Lituânia; a página de data centers da Database Mart lista Dallas (Texas) e Kansas City (Missouri), sem nível Ti
+- **Empresa e lei, Cherry Servers:** os termos nomeiam a UAB «Cherry servers», empresa lituana com sede em Šiauliai, sob lei lituana com arbitragem em Vilnius (exceto para consumidores).
+- **Tratamento de dados, Cherry Servers:** informa que cada servidor é uma máquina privada, com proteção DDoS por padrão e armazenamento de backup na página de GPU; os termos de serviço dizem, porém, que a Cherry Servers não oferece serviços de backup e que os backups são responsabilidade do cliente; 
+- **Tratamento de dados, Database Mart:** a política de privacidade informa que a Database Mart LLC é uma empresa americana que opera sob a lei dos EUA, que não declara conformidade com marcos de proteção de dados de fora dos EUA como o GDPR e que não oferece aditivos de tratamento de dados. Afirma qu
+- **Tratamento de dados, CUDO Compute:** informa na [página de clusters](https://www.cudocompute.com/products/clusters) operações alinhadas ao GDPR («GDPR-aligned») e residência de dados soberana aplicada (declarações do fornecedor, não verificadas pela PromptQuorum; se o seu uso está em conformidade 
+- **LumaDock:** as páginas não puderam ser lidas (HTTP 403), então aqui não se trata de tratamento de dados, sedes nem reembolsos. Leia os termos dela você mesmo antes de mover dados para lá.
+- Não coloque dados regulados ou pessoais em nenhum host antes de ler a política de privacidade e os termos de tratamento de dados. Isto não é aconselhamento jurídico.
+- **A hospedagem de prazo fixo troca flexibilidade por um preço fixo.**
+- Cherry Servers: cobrança por hora ou de prazo fixo, sedes da UE listadas (local da GPU não informado), prazo de reembolso de 15 dias nos termos
+- Database Mart (GPU Mart): 37 planos de GPU publicados da RTX 5060 à H100, com pedido online e SLA de 99,9% informado
+- Servidores dedicados: a Cherry Servers descreve cada um como uma máquina privada para um cliente
+- Um custo mensal fixo combina com um modelo sempre ativo
+- Cherry Servers: a maioria dos modelos de GPU listados mostra lista de espera, e a entrega vai de «até 24 horas» a «24 a 72 horas» conforme a região
+- Database Mart: só sedes nos EUA, sem declaração de GDPR na política de privacidade, e a compensação do SLA são créditos, não dinheiro
+- CUDO Compute: informa que encerrou a plataforma pública sob demanda em 31 de março de 2026; clusters a partir de 128 GPUs
+- LumaDock: páginas não legíveis
+- Pagar horas ociosas se a GPU não estiver ocupada
+- **Confira o preço atual e o prazo mínimo na página do provedor antes de contratar.**
+- 1. Escolha o tamanho de modelo de que precisa e depois a classe de VRAM na tabela de encaixe acima.
+- 2. Abra a página do provedor e confira a GPU exata, a sede e o prazo mínimo.
+- 3. Cherry Servers: GPUs com lista de espera exigem que você entre nela; modelos com «Configure Server» podem ser contratados.
+- 4. Database Mart: escolha um plano e um prazo; o preço mensal muda com o prazo.
+- 5. CUDO Compute: preencha o formulário de solicitação na página de clusters; espere uma conversa comercial.
+- 6. LumaDock: abra o site e confira você mesmo o plano, o preço, a sede e as condições de reembolso.
+- **Servidores GPU dedicados da Hetzner:** segundo [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), lido em 23 de dezembro de 2026, o GEX45 (RTX PRO 4000, 24 GB) custa €214,00/mês mais €209,00 de instalação e o GEX63 (RTX PRO 6000, 96 GB) €999,00/mês mais €999,00 de instalação, 
+- **GPU na nuvem por hora com um provedor regional:** [GPU cloud da Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **Preços por hora de um marketplace:** [resenha da Vast.ai](/pt/power-local-llm/vast-ai-review).
+- **Alugar ou comprar:** [alugar GPU na nuvem ou comprar on-prem](/pt/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **Comprar um servidor:** [guia de compra de servidores GPU corporativos](/pt/local-llms/enterprise-gpu-server-buying-guide-2026).
+- Como a PromptQuorum avalia
+- **A PromptQuorum não alugou, mediu nem testou na prática nenhum servidor desta página.** Tudo é lido nas páginas oficiais dos provedores em 23 de dezembro de 2026.
+- **Informado pelo provedor:** modelos de GPU, preços, condições de cobrança, sedes, reembolsos, SLA e declarações de segurança, lidos em [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) e [CUDO Compute](https://docs.cudoco
+- **Não lido:** a LumaDock, cujas páginas oficiais retornaram HTTP 403, a página de SLA da CUDO Compute e os termos de serviço da Database Mart, que retornaram 404.
+- **Avaliação da PromptQuorum:** o scorecard, o cálculo hora contra mês, a tabela de encaixe de VRAM (aritmética a partir do guia rápido deste site) e a orientação de comprar ou evitar.
+- **Não medido:** disponibilidade, velocidade de rede, tempo de resposta do suporte e tokens por segundo.
+- A documentação da CUDO Compute informa que a plataforma pública sob demanda foi encerrada em 31 de março de 2026, e a página de clusters diz que as implantações começam em 128 GPUs por um formulário de solicitação (lido em 23 de dezembro de 2026).
+- Quanto custa um servidor GPU da Cherry Servers?
+- Segundo a página, lida em 23 de dezembro de 2026, a Cherry Servers lista tarifas «a partir de» US$ 2,160/h (US$ 1.516,00/mês) para uma A100 80GB, US$ 0,733/h para uma A40 48GB, US$ 0,474/h para uma A10 24GB e US$ 0,218/h para uma A2 16GB no seletor em dólar; a visão padrão é em euros. Vários modelos
+- Onde ficam os data centers da Cherry Servers e qual a velocidade de entrega?
+- A página inicial da Cherry Servers lista Lituânia, Amsterdã, Chicago, Singapura, Estocolmo, Frankfurt e Tóquio; a página de GPU mostra só a Lituânia e não diz qual GPU fica onde. Para a entrega, informa tanto «até 24 horas» quanto «24 a 72 horas conforme a região preferida».
+- A Cherry Servers tem garantia de devolução do dinheiro?
+- Segundo os termos de serviço, um cliente que cumpriu os termos pode pedir reembolso em até 15 dias após um pedido, menos taxas de instalação, componentes fora do padrão e licenças de terceiros; os termos excluem reembolso do prazo prepago restante, salvo acordo por escrito. A página inicial anuncia 
+- GPU Mart é o mesmo que Database Mart?
+- Segundo gpu-mart.com, a GPU Mart é uma marca da Database Mart LLC, empresa fundada em 2005 com endereço em League City (Texas), e databasemart.com a lista entre suas marcas (lido em 23 de dezembro de 2026). Os dois sites vendem servidores GPU sob essa mesma empresa.
+- Os dados de plano da Database Mart dão a Enterprise Dedicated H100 80GB a US$ 2.599 por mês em 1 mês, US$ 2.399 em 3 meses, US$ 2.199 em 12 meses e US$ 2.099 em 24 meses (lido em 23 de dezembro de 2026). O cartão do plano mostra o valor de 24 meses.
+- Onde ficam os servidores GPU da Database Mart e o que o provedor promete?
+- Os 37 planos listados ficam todos nos EUA; a página de data centers cita Dallas (Texas) e Kansas City (Missouri). A página de SLA informa 99,9% de disponibilidade com créditos como única compensação, e a política de privacidade diz que não declara conformidade com marcos de proteção de dados de fora
+- Um servidor GPU alugado roda um modelo de 70B?
+- Um modelo de 70B em Q4_K_M precisa de cerca de 44 GB de VRAM segundo o guia rápido de VRAM deste site, então uma placa de 48 GB fica justa e uma de 80 GB (A100, H100) cabe com folga. É aritmética de VRAM, não uma medição de velocidade.
+- O que foi possível ler sobre os planos de GPU VPS da LumaDock?
+- Nada. As páginas oficiais retornaram HTTP 403 e não puderam ser lidas, então a PromptQuorum não afirma nada sobre planos, preços, sedes ou condições. Leia você mesmo os termos e a política de reembolso.
+- Um servidor GPU sai mais barato que GPUs na nuvem por hora?
+- Só se a GPU ficar ocupada a maior parte do mês. Nas tarifas listadas pela Cherry Servers, o cálculo da PromptQuorum põe o ponto de equilíbrio em cerca de 584 a 590 horas por mês para A2, A10 e A40 e em cerca de 702 horas para a A100; abaixo disso, a cobrança por hora custa menos. A Database Mart lis
+- [Melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — o hub a que esta página pertence
+- [GPU cloud da Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU na nuvem regional por hora
+- [Runpod vs Vast.ai: preços](/pt/prompt-bites/runpod-vs-vastai-pricing) — dois marketplaces por hora
+- [Calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quando alugar deixa de compensar
+- [Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm) — ajuste o tamanho do modelo a uma placa
+- Hospedagem de servidores GPU dedicados em 2026: CUDO Compute, Cherry Servers, Database Mart (GPU Mart) e LumaDock
+- Uma comparação de quatro hosts de servidores GPU a partir de suas páginas web, lidas em 23 de dezembro de 2026. A CUDO Compute informa que encerrou a plataforma pública sob demanda em 31 de março de 2026; a Cherry Servers lista uma A100 80GB desde US$ 2,160 por hora; a Database Mart (também vendida 
+- استضافة خوادم GPU المخصصة 2026: CUDO Compute وCherry Servers وDatabase Mart (GPU Mart) وLumaDock
+- استضافة خوادم GPU المخصصة 2026: Cherry وDatabase Mart
+- استضافة خوادم GPU تعني استئجار جهاز GPU كامل (مخصص أو Bare Metal أو GPU VPS) لمدة ثابتة، بدلًا من الدفع بالساعة لدى أحد [أفضل مزودي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers). تقارن هذه الصفحة أربعة مضيفين اعتمادًا على صفحاتهم الرسمية التي قُرئت في 23 ديسمبر 2026: CUDO Compute وCherr
+- مقارنة استضافة خوادم GPU: A100 لدى Cherry Servers من $2.160 للساعة، وH100 لدى Database Mart (GPU Mart) من $2,099 شهريًا، وCUDO عناقيد فقط.
+- خوادم GPU المخصصة 2026: تذكر CUDO Compute إغلاق منصة الطلب الفوري، وتنشر Cherry Servers وDatabase Mart (GPU Mart) أسعارها، وتعذّرت قراءة LumaDock.
+- المطورون والفرق الصغيرة الذين يريدون خادم GPU بمدة ثابتة لاستدلال LLM أو الضبط الدقيق
+- **وفق الصفحات الرسمية لكل مزوّد (قُرئت في 23 ديسمبر 2026)، تُدرج Cherry Servers بطاقة A100 80GB من $2.160 للساعة (قائمة انتظار)، وتُدرج Database Mart (وتُباع أيضًا باسم GPU Mart) بطاقة H100 80GB من $2,099 شهريًا لمدة 24 شهرًا.** وتذكر CUDO Compute أنها أغلقت منصة الطلب الفوري.
+- أي مضيف خوادم GPU تختار: CUDO أم Cherry Servers أم Database Mart (GPU Mart) أم LumaDock؟
+- وفق صفحاتها الرسمية التي قُرئت في 23 ديسمبر 2026: تناسب Cherry Servers الخوادم المخصصة بالساعة أو بمدة ثابتة، وتذكر شروطها مهلة طلب استرداد مدتها 15 يومًا، لكن معظم طرازات GPU في قائمة انتظار. أما Database Mart، التي تُباع أيضًا باسم GPU Mart، فتُدرج 37 باقة GPU (من RTX 5060 إلى H100، في الولايات ال
+- CUDO Compute: تذكر وثائقها أن المنصة العامة للطلب الفوري أُغلقت في 31 مارس 2026؛ العناقيد من 128 وحدة GPU عبر نموذج مبيعات، ولا أسعار منشورة
+- Cherry Servers: A100 80GB من $2.160 للساعة ($1,516.00 شهريًا، قائمة انتظار)، وA2 16GB من $0.218 للساعة؛ تعرض الصفحة اليورو افتراضيًا وقيم الدولار من مبدّل العملة
+- Database Mart (GPU Mart): 37 باقة GPU في الولايات المتحدة؛ H100 80GB بسعر $2,599 شهريًا لمدة شهر و$2,099 شهريًا لمدة 24 شهرًا؛ وRTX 5090 32GB VPS بسعر $419 شهريًا لمدة 24 شهرًا
+- LumaDock: أعادت صفحاتها الرسمية الخطأ HTTP 403 ولم يمكن قراءتها، لذلك لا يُزعم شيء عن باقاتها
+- جميع الدرجات تقييمات من PromptQuorum اعتمادًا على صفحات المزودين الرسمية، وليست اختبارًا عمليًا في مختبر
+- تذكر وثائق CUDO Compute أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026، بينما تؤجّر Cherry Servers وDatabase Mart (التي تُباع أيضًا باسم GPU Mart) خوادم GPU مخصصة بأسعار منشورة، وتعذّرت قراءة صفحات LumaDock.
+- يؤجّر لك مضيف خوادم GPU جهازًا كاملًا ببطاقة رسوميات لمدة ثابتة، عادةً شهر أو أكثر، بدلًا من الفوترة بالساعة. يناسب هذا نموذجًا يعمل طوال اليوم. ولا يناسب تجربة قصيرة، لأنك تدفع عن المدة سواء كانت GPU مشغولة أم لا.
+- دليل قرار سريع. تقييم PromptQuorum اعتمادًا على صفحات المزودين الرسمية التي قُرئت في 23 ديسمبر 2026: Cherry Servers وDatabase Mart هما الخياران الوحيدان هنا ذوا الأسعار المنشورة المقروءة؛ أما CUDO Compute فللعناقيد الكبيرة فقط.
+- كان نموذجك أو واجهتك البرمجية تعمل معظم اليوم، فيتفوق السعر الشهري الثابت على الفوترة بالساعة
+- أردت خادمًا مخصصًا، وتصفه Cherry Servers بأنه جهاز خاص بكامل العتاد لمستخدم واحد
+- أردت مزودًا بمواقع في الاتحاد الأوروبي (تذكر Cherry Servers ليتوانيا وستوكهولم وأمستردام وفرانكفورت؛ ولا تبيّن صفحة GPU أي بطاقة في أي موقع)
+- أردت تشكيلة GPU كبيرة منشورة بمدد شهرية (تُدرج Database Mart 37 باقة)
+- كنت تحتاج GPU لبضع ساعات؛ استأجر بالساعة بدلًا من ذلك، انظر [أفضل مزودي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers)
+- توقعت أن تؤجّر CUDO Compute بطاقات مفردة عند الطلب: تذكر وثائقها أن المنصة العامة للطلب الفوري أُغلقت في 31 مارس 2026
+- تحتاج تسليمًا فوريًا: تذكر صفحة GPU لدى Cherry Servers كلًّا من «حتى 24 ساعة» و«من 24 إلى 72 ساعة» بحسب المنطقة
+- تحتاج معالجة بياناتك وفق شروط حماية البيانات الأوروبية: تذكر سياسة الخصوصية لدى Database Mart أنها لا تقرّ بالامتثال لأطر خارج الولايات المتحدة مثل GDPR
+- تحتاج باقات LumaDock وأسعارها: تعذّرت قراءة صفحاتها الرسمية
+- **تقييم PromptQuorum اعتمادًا على الصفحات الرسمية لكل مزود، التي قُرئت في 23 ديسمبر 2026. هذا ليس اختبارًا عمليًا في مختبر؛ لم تستأجر PromptQuorum هذه الخوادم ولم تقِس أداءها.** تزن الدرجات الملاءمة لمن يريد تشغيل LLM على خادم GPU مستأجر، لذا يحصل بائع العناقيد فقط على درجات منخفضة في معايير الخدمة 
+- 9/10، Blackwell وما بعدها
+- 6/10، قُرئت الأسئلة والشروط
+- تقييم PromptQuorum وليس اختبارًا عمليًا في مختبر. لم تُقَس الموثوقية (التوافر وسرعة الشبكة والإنتاجية الفعلية)، لذلك لا درجة لها؛ وقد قُرئت صفحة اتفاقية مستوى الخدمة لدى Database Mart، لكن نص الاتفاقية وعد وليس دليلًا. الإجمالي (المعايير المقيَّمة فقط) هو متوسط المعايير المقيَّمة مقرّبًا: أربعة معاي
+- CUDO Compute: تذكر [الوثائق](https://docs.cudocompute.com/) أن المنصة العامة للطلب الفوري أُغلقت في 31 مارس 2026؛ تبدأ العناقيد من 128 وحدة GPU عبر نموذج طلب، ولا أسعار منشورة
+- Cherry Servers: تتراوح أسعار GPU «من» بين $0.218 للساعة (A2) و$2.160 للساعة (A100) في مبدّل الدولار؛ معظم الطرازات في قائمة انتظار؛ وتذكر شروطها مهلة استرداد مدتها 15 يومًا بشروط
+- Database Mart (GPU Mart): 37 باقة GPU، في الولايات المتحدة فقط، بأسعار شهرية لمدد 1 و3 و12 و24 شهرًا؛ تكلّف H100 مبلغ $2,599 شهريًا لمدة شهر و$2,099 شهريًا لمدة 24 شهرًا
+- وفق أسعار Cherry المدرجة، لا يتفوق السعر الشهري على الفوترة بالساعة إلا فوق نحو 584 إلى 590 ساعة شهريًا لمعظم البطاقات (702 لبطاقة A100)، وهذا حساب من PromptQuorum
+- LumaDock: لا تتناول الصفحة باقاتها وأسعارها لأن صفحاتها الرسمية أعادت HTTP 403 ولم يمكن قراءتها
+- يحتاج نموذج 70B بتكميم Q4 إلى نحو 44 جيجابايت من VRAM وفق [ملخص VRAM](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) في هذا الموقع، لذا تناسبه بطاقة 48 جيجابايت أو 80 جيجابايت
+- الأسعار من كل صفحة رسمية قُرئت في 23 ديسمبر 2026، وتتغير كثيرًا
+- **اختر Cherry Servers للخوادم المخصصة بالساعة أو بمدة ثابتة مع GPU اختيارية، لدى مزود بمواقع في الاتحاد الأوروبي (لا يُبيَّن أي موقع يستضيف أي GPU)، واختر Database Mart (التي تُباع أيضًا باسم GPU Mart) لتشكيلة GPU كبيرة منشورة (37 باقة) بمدد شهرية في الولايات المتحدة.** كلاهما ينشر الأسعار ويتيح للم
+- **يمنحك مضيف خوادم GPU جهازًا لمدة ثابتة بدلًا من شريحة بالساعة من مجموعة مشتركة.** المقايضة: مرونة أقل مقابل سعر ثابت أدنى. لجانب الساعة في المقارنة، انظر جدول [تكلفة GPU السحابي بالساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour).
+- **الخادم المخصص:** جهاز فيزيائي كامل لك دون محاكاة افتراضية. تصف Cherry Servers كل خادم بأنه جهاز خاص بكامل العتاد لمستخدم واحد.
+- **GPU VPS:** جهاز افتراضي مزوّد ببطاقة GPU. تُدرج Database Mart ثماني باقات GPU VPS، من RTX 5060 بسعة 8 جيجابايت إلى RTX Pro 6000 بسعة 96 جيجابايت.
+- **العنقود:** عدد كبير من وحدات GPU مترابطة ويشغّلها المزود. تبيع CUDO Compute هذا النوع، بدءًا من 128 وحدة GPU.
+- **نموذج الفوترة:** تُدرج Cherry Servers الفوترة بالساعة والمدة الثابتة. وتُدرج Database Mart مددًا من 1 و3 و12 و24 شهرًا، ويقلّ السعر الشهري كلما طالت المدة. راجع الحد الأدنى للمدة لكل باقة: باقات VPS من RTX Pro 4000 و5000 و6000 متاحة فقط بمدد 3 و12 و24 شهرًا.
+- **التسليم:** تذكر صفحة GPU لدى Cherry Servers «حتى 24 ساعة» في موضع و«من 24 إلى 72 ساعة بحسب المنطقة المفضلة» في موضع آخر، بينما تعلن صفحتها الرئيسية عن نشر خلال 12 دقيقة للخوادم المهيأة مسبقًا. تعلن Database Mart عمومًا عن أسرع نشر خلال 15 دقيقة دون أزمنة لكل باقة.
+- **تكاليف تتجاوز السعر المعلن:** تذكر صفحة باقات Database Mart رسم إعداد لمرة واحدة بقيمة $39 على الإضافات؛ أما Hetzner، وهي بديل أدناه، فتفرض رسم إعداد على خوادم GPU في صفحة أسعار GPU لديها. لا تذكر صفحات GPU لدى Cherry Servers وDatabase Mart ما إذا كانت الأسعار تشمل ضريبة القيمة المضافة، فراجع إجما
+- الأسعار: ما يدرجه كل مضيف
+- **كل رقم أدناه من صفحة المزود نفسه التي قُرئت في 23 ديسمبر 2026، بالدولار الأمريكي.** تعرض Cherry Servers اليورو افتراضيًا وتحمل قيم الدولار خلف مبدّل العملة؛ يستخدم الجدول قيم الدولار وتذكر البنود أدناه أسعار اليورو. أسعار Cherry أسعار «من». تذكر بيانات باقات Database Mart سعرًا شهريًا لكل مدة (1 و
+- $2.160/ساعة، $1,516.00/شهر، انتظار
+- $0.733/ساعة، $432.26/شهر، انتظار
+- $0.474/ساعة، $277.13/شهر، انتظار
+- $419/شهر (24 شهرًا)، $539 (شهر)
+- $649/شهر (24 شهرًا)، $749 (3 أشهر)
+- $409/شهر (24 شهرًا)، $549 (شهر)
+- $1,559/شهر (24 شهرًا)، $1,699 (شهر)
+- $2,099/شهر (24 شهرًا)، $2,599 (شهر)
+- Cherry Servers في عرض اليورو الافتراضي: A100 80GB من €2.019 للساعة أو €1,416.82 شهريًا، وA40 بسعر €0.685 للساعة أو €403.98 شهريًا، وA10 بسعر €0.443 للساعة أو €259.00 شهريًا، وA2 بسعر €0.204 للساعة أو €119.00 شهريًا. من هذه الأربعة تعرض A2 وحدها «Configure Server»، وتعرض الثلاثة الأخرى «Join waiting 
+- تُدرج Cherry Servers أيضًا ثلاثة خوادم أساسية تكون فيها GPU اختيارية (AMD Ryzen 7700X وAMD EPYC 7402P وIntel Gold 6230R)، كلٌّ منها من €0.272 للساعة أو €135.15 شهريًا ($0.291 للساعة، $144.61 شهريًا)؛ يتسع Ryzen لوحدة GPU واحدة وEPYC لوحدتين.
+- تُدرج Database Mart أيضًا باقات متعددة GPU، مثل 2x RTX 4090 بسعر $729 شهريًا، و2x RTX 5090 بسعر $859 شهريًا، و4x A100 40GB بسعر $1,899 شهريًا لمدة 24 شهرًا. تعرض بعض الباقات الأخرى في الصفحة سعر تخفيض مع شطب السعر القديم؛ تأكد من المدة قبل المقارنة.
+- الساعة مقابل الشهر وفق أسعار Cherry المدرجة (حساب PromptQuorum): بطاقة A100 بسعر $2.160 للساعة على مدى 730 ساعة تساوي $1,576.80، مقابل $1,516.00 مدرجة شهريًا، فيوفّر الشهر الثابت نحو 4%. وفي A2 وA10 وA40 يبلغ السعر الشهري نحو 80% من 730 ساعة مفوترة. إذن لا يتفوق السعر الشهري إلا فوق نحو 584 إلى 590 
+- وفق gpu-mart.com، GPU Mart علامة تجارية لشركة Database Mart LLC؛ فباقات [databasemart.com](https://www.databasemart.com/gpu-server) و[gpu-mart.com](https://www.gpu-mart.com/) تعود إلى الشركة نفسها.
+- LumaDock: لا يُذكر سعر لأن الصفحات الرسمية أعادت HTTP 403 ولم يمكن قراءتها؛ راجع [lumadock.com](https://lumadock.com/) مباشرة.
+- لا تدرج CUDO Compute أسعارًا؛ ولا تُستخدم تدوينة CUDO أقدم من إغلاق المنصة بوصفها سعرًا حاليًا.
+- **تحدد VRAM حجم النموذج، ويضع [ملخص VRAM](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) في هذا الموقع نماذج DeepSeek-R1 المقطّرة عند نحو 9.5 جيجابايت (14B) و20.5 جيجابايت (32B) و44 جيجابايت (70B) بتكميم Q4_K_M.** هذه الأرقام أوزان مع هامش صغير؛ والسياق الطويل يحتاج أكثر. للطريقة العامة، انظر
+- 32B، بالكاد (نحو 20.5 GB)
+- تقييم PromptQuorum من حساب VRAM وليس معيارًا مقيسًا: لا يُذكر رقم للرموز في الثانية لأن PromptQuorum لم تختبر هذه الخوادم.
+- يشغّل الخادم المستأجر البرمجيات نفسها التي تعمل على جهاز محلي. لتجربة نموذج أولًا، اتبع [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)؛ ولخادم واجهة برمجية مشترك، انظر [شرح vLLM](/ar/power-local-llm/vllm-explained).
+- بطاقتان بسعة 24 جيجابايت لا تعملان كبطاقة واحدة بسعة 48 جيجابايت: يجب تقسيم النموذج على وحدات GPU، وهذا يضيف عمل إعداد. وقد يفيض النموذج الأكبر من VRAM إلى ذاكرة النظام في بعض بيئات التشغيل، فيبطؤ التوليد؛ ولم تقِس PromptQuorum مقدار ذلك.
+- **يناسب خادم GPU بمدة ثابتة أحمال العمل التي تعمل لفترات طويلة؛ والتجربة القصيرة أرخص بالساعة في مكان آخر.**
+- **واجهة استدلال تعمل دائمًا:** نموذج من 14B إلى 70B يخدم أداة داخلية طوال اليوم، حيث يسهل التنبؤ بسعر شهري ثابت.
+- **عمليات ضبط دقيق طويلة:** مهام تمتد أيامًا على بطاقة واحدة بسعة 48 إلى 96 جيجابايت، حيث تتراكم الفوترة بالساعة أيضًا.
+- **GPU خاصة لاختبارات حساسة:** جهاز كامل لعميل واحد، كما تصف Cherry Servers خوادمها المخصصة (وهذا ليس ضمانًا لحماية البيانات، انظر المخاطر والثقة).
+- **تدريب على عناقيد كبيرة:** الحالة الرئيسية التي تنطبق فيها CUDO Compute، من 128 وحدة GPU عبر عملية المبيعات لديها.
+- **غير مناسب:** بضع ساعات من GPU أو دفعة مهام متوازية؛ فالمزودون بالساعة أنسب لذلك. والمفاجأة المعتادة خادم متوقف يستمر في الفوترة، فراجع ما تحاسب عليه كل باقة أثناء الخمول.
+- **وقائع فقط، من صفحات المزودين أنفسهم التي قُرئت في 23 ديسمبر 2026.** لم تختبر PromptQuorum التوافر ولا الدعم، ولم تقرأ كل صفحة في موقع كل مزود.
+- **الاسترداد، Cherry Servers:** وفق شروط خدمتها، يمكن للعميل الذي لم يخالف الشروط طلب استرداد خلال 15 يومًا من الطلب، وتلتزم Cherry بالدفع خلال 7 أيام بعد خصم رسوم الإعداد والمكونات غير القياسية وتراخيص الأطراف الثالثة. وتنص على عدم استرداد المدة الثابتة المدفوعة مسبقًا المتبقية ما لم يُتفق كتابةً عل
+- **الفوترة، Cherry Servers:** فوترة بالساعة وبمدة ثابتة؛ أكثر من 20 وسيلة دفع منها العملات المشفرة؛ ويعود الاسترداد بالعملة المدفوعة. تقول الشروط إن أرخص الخوادم للعملاء الجدد الذين يدفعون بالعملات المشفرة تتطلب التحقق من الهوية أو شحن 100 يورو.
+- **اتفاقية مستوى الخدمة والأرصدة، Database Mart:** تذكر صفحتها توافر الشبكة والمنصة بنسبة 99.9%؛ والتعويض رصيد خدمة (ثلاثة أضعاف وقت التوقف الإضافي المعرَّف، بحد أقصى الرسم الشهري للخدمة المتأثرة) يُطبَّق على الفواتير المستقبلية فقط ولا يُدفع نقدًا، والمطالبات خلال 8 أيام عمل. وتدرج استثناءات منها ال
+- **الفوترة، CUDO Compute:** لا أسعار منشورة؛ وتذكر شروط خدمتها أن قوانين إنجلترا وويلز هي الحاكمة ما لم يُتفق على غير ذلك، مع تحديد الالتزامات في نموذج الطلب أو وثائق اتفاقية مستوى الخدمة. لم تُقرأ صفحة اتفاقية مستوى الخدمة.
+- **أين العتاد:** تذكر الصفحة الرئيسية لـ Cherry Servers ليتوانيا وأمستردام وشيكاغو وسنغافورة وستوكهولم وفرانكفورت وطوكيو، بينما تعرض صفحة GPU علم ليتوانيا فقط؛ وتذكر صفحة مراكز بيانات Database Mart دالاس بولاية تكساس وكانساس سيتي بولاية ميزوري دون تصنيف Tier أو شهادات؛ وتذكر CUDO Compute منشآت حاصلة 
+- **الشركة والقانون، Cherry Servers:** تسمّي شروطها UAB «Cherry servers»، شركة ليتوانية مقرها المسجل في شياولياي، وفق القانون الليتواني مع تحكيم في فيلنيوس (ما لم يكن العميل مستهلكًا).
+- **التعامل مع البيانات، Cherry Servers:** تذكر أن كل خادم جهاز خاص، مع حماية من DDoS افتراضيًا ومساحة نسخ احتياطي في صفحة GPU؛ لكن شروط خدمتها تقول إن Cherry Servers لا تقدّم خدمات نسخ احتياطي وإن النسخ الاحتياطي مسؤولية العميل، فتأكد مما ينطبق على خادمك.
+- **التعامل مع البيانات، Database Mart:** تذكر سياسة الخصوصية أن Database Mart LLC شركة أمريكية تعمل وفق القانون الأمريكي، وأنها لا تقرّ بالامتثال لأطر حماية بيانات خارج الولايات المتحدة مثل GDPR، ولا تقدّم ملاحق معالجة بيانات. وتقول إنها لا تبيع محتوى العملاء ولا تؤجّره ولا تشاركه مع أطراف ثالثة لأغر
+- **التعامل مع البيانات، CUDO Compute:** تذكر في [صفحة العناقيد](https://www.cudocompute.com/products/clusters) عمليات متوافقة مع GDPR («GDPR-aligned») وفرض إقامة سيادية للبيانات (ادعاءات ذاتية من المورّد لم تتحقق منها PromptQuorum، ويعتمد امتثال استخدامك لـ GDPR على التزاماتك أنت بصفتك مسؤول معالجة ا
+- **LumaDock:** تعذّرت قراءة صفحاتها (HTTP 403)، لذا لا تتناول هذه الصفحة تعاملها مع البيانات أو مواقعها أو الاسترداد لديها. اقرأ شروطها بنفسك قبل نقل بيانات إليها.
+- لا تضع بيانات خاضعة للتنظيم أو بيانات شخصية لدى أي مضيف قبل أن تقرأ سياسة خصوصيته وشروط معالجة البيانات لديه. هذا ليس استشارة قانونية.
+- **الاستضافة بمدة ثابتة تقايض المرونة بسعر ثابت.**
+- Cherry Servers: فوترة بالساعة أو بمدة ثابتة، ومواقع أوروبية مدرجة (موقع GPU غير مذكور)، ومهلة استرداد 15 يومًا في شروطها
+- Database Mart (GPU Mart): 37 باقة GPU منشورة من RTX 5060 إلى H100، مع طلب عبر الإنترنت واتفاقية مستوى خدمة بنسبة 99.9% مذكورة
+- الخوادم المخصصة: تصف Cherry Servers كلًّا منها بأنه جهاز خاص لعميل واحد
+- Cherry Servers: معظم طرازات GPU المدرجة في قائمة انتظار، والتسليم من «حتى 24 ساعة» إلى «من 24 إلى 72 ساعة» بحسب المنطقة
+- Database Mart: مواقع في الولايات المتحدة فقط، ولا إقرار بـ GDPR في سياسة الخصوصية، وتعويض اتفاقية مستوى الخدمة أرصدة لا نقد
+- CUDO Compute: تذكر أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026؛ والعناقيد من 128 وحدة GPU
+- LumaDock: تعذّرت قراءة صفحاتها
+- دفع ثمن ساعات الخمول إذا لم تكن GPU مشغولة
+- **راجع السعر الحالي والحد الأدنى للمدة في صفحة المزود نفسه قبل الطلب.**
+- 2. افتح صفحة المزود وراجع الـ GPU بالتحديد والموقع والحد الأدنى للمدة.
+- 3. Cherry Servers: البطاقات المعلّمة بقائمة انتظار تتطلب الانضمام إليها؛ والطرازات التي تعرض «Configure Server» يمكن طلبها.
+- 4. Database Mart: اختر باقة ومدة فوترة؛ يتغير السعر الشهري بتغير المدة.
+- 5. CUDO Compute: املأ نموذج الطلب في صفحة العناقيد؛ وتوقّع محادثة مع المبيعات.
+- 6. LumaDock: افتح الموقع وراجع الباقة والسعر والموقع وشروط الاسترداد بنفسك.
+- **إن لم تناسبك المدة الثابتة، فهناك خيارات بالساعة وسحابات أكبر وشراء العتاد.**
+- **خوادم GPU المخصصة لدى Hetzner:** وفق [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu) كما قُرئ في 23 ديسمبر 2026، يكلّف GEX45 (RTX PRO 4000، سعة 24 جيجابايت) €214.00 شهريًا مع رسم إعداد €209.00، ويكلّف GEX63 (RTX PRO 6000، سعة 96 جيجابايت) €999.00 شهريًا مع رسم إعداد €999.00،
+- **GPU سحابي بالساعة لدى مزود سحابي إقليمي:** [GPU السحابي لدى Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **أسعار سوق بالساعة:** [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review).
+- **الإيجار مقابل الشراء:** [استئجار GPU سحابي مقابل الشراء محليًا](/ar/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **أكثر من بطاقة واحدة:** [LLM محلية بعدة GPU](/ar/local-llms/multi-gpu-local-llms).
+- **لم تستأجر PromptQuorum أي خادم في هذه الصفحة ولم تقِس أداءه ولم تختبره عمليًا.** كل شيء مقروء من الصفحات الرسمية للمزودين في 23 ديسمبر 2026.
+- **ما ذكره المزود:** طرازات GPU والأسعار وشروط الفوترة والمواقع وشروط الاسترداد واتفاقية مستوى الخدمة وبيانات الأمان، مقروءة من [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) و[Database Mart](https://www.databasemart.com/gpu-server) و[CUDO Compute](https://docs.cudocompute.com/
+- **ما لم يُقرأ:** LumaDock التي أعادت صفحاتها الرسمية HTTP 403، وصفحة اتفاقية مستوى الخدمة لدى CUDO Compute، وشروط خدمة Database Mart التي أعادت 404.
+- **تقييم PromptQuorum:** بطاقة التقييم، وحساب الساعة مقابل الشهر، وجدول ملاءمة VRAM (حساب من ملخص هذا الموقع)، وإرشاد الشراء أو التخطي.
+- **ما لم يُقَس:** التوافر وسرعة الشبكة وزمن استجابة الدعم والرموز في الثانية.
+- هل لا تزال CUDO Compute تؤجّر وحدات GPU بالساعة؟
+- تذكر وثائق CUDO Compute أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026، وتقول صفحة العناقيد إن النشر يبدأ من 128 وحدة GPU عبر نموذج طلب (قُرئ في 23 ديسمبر 2026).
+- وفق صفحتها كما قُرئت في 23 ديسمبر 2026، تُدرج Cherry Servers أسعار «من» بقيمة $2.160 للساعة ($1,516.00 شهريًا) لبطاقة A100 80GB، و$0.733 للساعة لـ A40 48GB، و$0.474 للساعة لـ A10 24GB، و$0.218 للساعة لـ A2 16GB في مبدّل الدولار؛ والعرض الافتراضي باليورو. تُظهر عدة طرازات قائمة انتظار.
+- أين مراكز بيانات Cherry Servers وما سرعة التسليم؟
+- تذكر الصفحة الرئيسية لـ Cherry Servers ليتوانيا وأمستردام وشيكاغو وسنغافورة وستوكهولم وفرانكفورت وطوكيو؛ وتعرض صفحة GPU ليتوانيا فقط ولا تبيّن أي بطاقة في أي موقع. وتذكر للتسليم كلًّا من «حتى 24 ساعة» و«من 24 إلى 72 ساعة بحسب المنطقة المفضلة».
+- وفق شروط خدمتها، يمكن للعميل الذي لم يخالف الشروط طلب استرداد خلال 15 يومًا من الطلب بعد خصم رسوم الإعداد والمكونات غير القياسية وتراخيص الأطراف الثالثة؛ ولا استرداد للمدة الثابتة المدفوعة مسبقًا المتبقية ما لم يُتفق كتابةً على خلاف ذلك. وتعلن صفحتها الرئيسية عن ضمان استرداد لمدة 15 يومًا (قُرئ في 2
+- هل GPU Mart هي نفسها Database Mart؟
+- وفق gpu-mart.com، GPU Mart علامة تجارية لشركة Database Mart LLC، وهي شركة تأسست عام 2005 وعنوانها في ليغ سيتي بولاية تكساس، ويدرجها databasemart.com ضمن علاماته (قُرئ في 23 ديسمبر 2026). يبيع الموقعان خوادم GPU تحت هذه الشركة نفسها.
+- تذكر بيانات باقة Database Mart أن Enterprise Dedicated H100 80GB بسعر $2,599 شهريًا لمدة شهر، و$2,399 لمدة 3 أشهر، و$2,199 لمدة 12 شهرًا، و$2,099 لمدة 24 شهرًا (قُرئ في 23 ديسمبر 2026). تعرض بطاقة الباقة قيمة 24 شهرًا.
+- أين خوادم GPU لدى Database Mart وماذا تعد؟
+- جميع الباقات الـ 37 المدرجة في الولايات المتحدة؛ وتذكر صفحة مراكز البيانات دالاس بولاية تكساس وكانساس سيتي بولاية ميزوري. تذكر صفحة اتفاقية مستوى الخدمة توافرًا بنسبة 99.9% مع أرصدة فقط، وتقول سياسة الخصوصية إنها لا تقرّ بالامتثال لأطر حماية بيانات خارج الولايات المتحدة مثل GDPR (قُرئ في 23 ديسمبر 2
+- هل يستطيع خادم GPU مستأجر تشغيل نموذج 70B؟
+- يحتاج نموذج 70B بتكميم Q4_K_M إلى نحو 44 جيجابايت من VRAM وفق ملخص VRAM في هذا الموقع، لذا تكون بطاقة 48 جيجابايت بالكاد كافية وبطاقة 80 جيجابايت (A100 أو H100) كافية بهامش. هذا حساب VRAM وليس قياسًا للسرعة.
+- ماذا أمكن قراءته عن باقات GPU VPS لدى LumaDock؟
+- لا شيء. أعادت صفحاتها الرسمية HTTP 403 ولم يمكن قراءتها، لذلك لا تدّعي PromptQuorum شيئًا عن باقاتها أو أسعارها أو مواقعها أو شروطها. اقرأ شروطها وسياسة الاسترداد بنفسك.
+- فقط إذا كانت GPU مشغولة معظم الشهر. وفق أسعار Cherry Servers المدرجة، يضع حساب PromptQuorum نقطة التعادل عند نحو 584 إلى 590 ساعة شهريًا لـ A2 وA10 وA40 ونحو 702 ساعة لـ A100؛ وتحت ذلك تكون الفوترة بالساعة أقل تكلفة. تُدرج Database Mart مددًا شهرية ولا سعر ساعة في الصفحات المقروءة. الأسعار من صفحة ك
+- [أفضل مزودي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers) — المحور الذي تنتمي إليه هذه الصفحة
+- [GPU السحابي لدى Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU سحابي إقليمي بالساعة
+- [تكلفة GPU السحابي بالساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour) — مقارنة الأسعار بالساعة
+- [مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) — سوقان بالساعة
+- [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — متى يتوقف الإيجار عن الجدوى
+- [كم VRAM يحتاج LLM محلي](/ar/local-llms/how-much-vram-local-llm) — طابِق حجم النموذج مع البطاقة
+- [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) — شغّل نموذجًا على خادم مستأجر
+- [شرح vLLM](/ar/power-local-llm/vllm-explained) — قدّم نموذجًا كواجهة برمجية
+- استضافة خوادم GPU المخصصة 2026: CUDO Compute وCherry Servers وDatabase Mart (GPU Mart) وLumaDock
+- مقارنة بين أربعة مضيفي خوادم GPU اعتمادًا على صفحاتهم الرسمية التي قُرئت في 23 ديسمبر 2026. تذكر CUDO Compute أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026؛ وتُدرج Cherry Servers بطاقة A100 80GB من $2.160 للساعة؛ وتُدرج Database Mart (التي تُباع أيضًا باسم GPU Mart) بطاقة H100 80GB بسعر $2,59
+
+## 2026-12-23 (vs origin/main)
+- Dedicated GPU Server Hosting 2026: CUDO, Cherry, Database Mart
+- Dedicated GPU Server Hosting 2026: Cherry, Database Mart
+- GPU server hosting means renting a whole GPU machine (dedicated, bare metal or a GPU VPS) on a fixed term, instead of paying by the hour on one of the [best cloud GPU providers](/power-local-llm/best-cloud-gpu-providers). This page compares four hosts from their own official pages, read on 23 Decemb
+- Dedicated GPU server hosting compared: Cherry Servers A100 from $2.160/hr, Database Mart (GPU Mart) H100 from $2,099/mo, CUDO now clusters only.
+- Dedicated GPU server hosting in 2026: CUDO Compute states it closed its public on-demand platform, Cherry Servers and Database Mart (GPU Mart) publish prices, LumaDock could not be read.
+- dedicated gpu server hosting
+- **According to each provider\'s page, read on 23 December 2026, Cherry Servers lists an A100 80GB from $2.160/hr (waiting list) and Database Mart (GPU Mart) an H100 80GB from $2,099/mo on 24 months.** CUDO Compute says it closed on-demand.
+- Which GPU server host should you use: CUDO, Cherry Servers, Database Mart (GPU Mart) or LumaDock?
+- According to their own pages, read on 23 December 2026: Cherry Servers suits hourly or fixed-term dedicated servers, with a stated 15-day refund window in its terms, but most GPU models sit on a waiting list. Database Mart, which also sells as GPU Mart, lists 37 GPU plans (RTX 5060 to H100, USA only
+- CUDO Compute: docs state its public on-demand platform closed on 31 March 2026; clusters start at 128 GPUs
+- Cherry Servers: A100 80GB from $2.160/hr ($1,516.00/mo, waiting list), A2 16GB from $0.218/hr; prices default to EUR on the page, the USD values are its currency toggle
+- Database Mart (GPU Mart): 37 GPU plans in the USA; H100 80GB $2,599/mo on 1 month, $2,099/mo on 24 months; RTX 5090 32GB VPS $419/mo on 24 months
+- LumaDock: its official pages returned HTTP 403 and could not be read, so nothing is claimed about its plans
+- All scores are PromptQuorum assessments from the providers\' own pages, not a hands-on lab test
+- How PromptQuorum evaluates
+- CUDO Compute\'s documentation states it closed its public on-demand platform on 31 March 2026, while Cherry Servers and Database Mart (also sold as GPU Mart) rent dedicated GPU servers at published prices and LumaDock\'s pages could not be read.
+- Quick decision guide. PromptQuorum assessment from the providers\' own pages, read on 23 December 2026: Cherry Servers and Database Mart are the two options here with readable, published prices; CUDO Compute is for large clusters only.
+- You want a large published GPU range on monthly terms (Database Mart lists 37 plans)
+- You expected CUDO Compute to rent single GPUs on demand: its docs state the public on-demand platform closed on 31 March 2026
+- You need instant delivery: Cherry Servers\' GPU page gives both "up to 24 hours" and "24 to 72 hours" depending on region
+- You need your data handled under EU data-protection terms: Database Mart\'s privacy policy says it does not represent compliance with non-US frameworks such as GDPR
+- You need plans and prices for LumaDock: its official pages could not be read
+- **PromptQuorum assessment from each provider\'s official pages, read on 23 December 2026. This is not a hands-on lab test; PromptQuorum did not rent or benchmark these servers.** Scores weigh fit for someone who wants to run an LLM on a rented GPU server, so a cluster-only seller scores low on self-
+- 9/10, Blackwell and newer
+- PromptQuorum assessment, not a hands-on lab test. Reliability (uptime, network speed, real-world throughput) was not measured, so it carries no score; Database Mart\'s SLA page was read, but an SLA text is a promise, not evidence. Overall (scored criteria only) is the average of the scored criteria,
+- CUDO Compute: its [docs](https://docs.cudocompute.com/) state the public on-demand platform closed on 31 March 2026; clusters begin at 128 GPUs through a request form, no prices published
+- Cherry Servers: GPU "from" rates run from $0.218/hr (A2) to $2.160/hr (A100) on its USD toggle; most models are on a waiting list; its terms give a 15-day refund window with conditions
+- Database Mart (GPU Mart): 37 GPU plans, USA only, monthly pricing on 1, 3, 12 and 24-month terms; the H100 costs $2,599/mo on 1 month and $2,099/mo on 24 months
+- On Cherry\'s listed rates, a monthly price only beats hourly billing above roughly 584 to 590 hours a month for most cards (702 for the A100), PromptQuorum arithmetic
+- LumaDock: plans and prices not covered because its official pages returned HTTP 403 and could not be read
+- Prices are from each official page, read on 23 December 2026, and change often
+- **Pick Cherry Servers for hourly or fixed-term dedicated servers with optional GPUs, from a provider with EU sites (which site hosts which GPU is not stated), and Database Mart (also sold as GPU Mart) for a wide published GPU range (37 plans) on monthly terms in the USA.** Both publish prices and le
+- **Billing model:** Cherry Servers lists hourly and fixed-term billing. Database Mart lists 1, 3, 12 and 24-month terms, and the monthly price falls as the term gets longer. Check the minimum term per plan: its RTX Pro 4000, 5000 and 6000 VPS plans are offered only on 3, 12 and 24-month terms.
+- **Delivery:** Cherry Servers\' GPU page states deployment takes "up to 24 hours" in one place and "24 to 72 hours depending on your preferred region" in another, while its homepage advertises 12-minute deploys for pre-built servers. Database Mart advertises a 15-minute fastest deploy in general, wit
+- **Costs beyond the headline rate:** Database Mart\'s plan page lists a $39 one-time setup fee on add-ons; Hetzner, an alternative below, charges a setup fee on the GPU servers on its GPU price page. None of the Cherry Servers or Database Mart GPU pages states whether prices include VAT, so check the
+- Pricing: What Each Host Lists
+- **Every number below comes from the provider\'s own page, read on 23 December 2026, in USD.** Cherry Servers shows EUR by default and carries USD values behind its currency toggle; the table uses the USD values and the items give the EUR prices. Cherry rates are "from" prices. Database Mart\'s plan 
+- $2.160/hr, $1,516.00/mo, waiting list
+- $0.733/hr, $432.26/mo, waiting list
+- $0.474/hr, $277.13/mo, waiting list
+- $419/mo (24 mo), $539 (1 mo)
+- $649/mo (24 mo), $749 (3 mo)
+- $409/mo (24 mo), $549 (1 mo)
+- $1,559/mo (24 mo), $1,699 (1 mo)
+- $2,099/mo (24 mo), $2,599 (1 mo)
+- Cherry Servers on its default EUR view: A100 80GB from €2.019/hr or €1,416.82/mo, A40 €0.685/hr or €403.98/mo, A10 €0.443/hr or €259.00/mo, A2 €0.204/hr or €119.00/mo. Of these four, only the A2 shows "Configure Server"; the other three show "Join waiting list".
+- Cherry Servers also lists three base servers where a GPU is optional (AMD Ryzen 7700X, AMD EPYC 7402P and Intel Gold 6230R), each from €0.272/hr or €135.15/mo ($0.291/hr, $144.61/mo); the Ryzen takes up to 1 GPU and the EPYC up to 2.
+- Database Mart also lists multi-GPU plans, for example 2x RTX 4090 at $729/mo, 2x RTX 5090 at $859/mo and 4x A100 40GB at $1,899/mo on 24 months. Some other plans on the page show a sale price with the old price struck through, so confirm the term before comparing.
+- Hourly versus monthly on Cherry\'s listed rates (PromptQuorum arithmetic): the A100 at $2.160/hr for 730 hours would be $1,576.80, against $1,516.00 listed monthly, so a flat month saves about 4%. For the A2, A10 and A40, the monthly price is about 80% of 730 hourly hours. The monthly price therefor
+- GPU Mart is a brand of Database Mart LLC according to gpu-mart.com, so the plans on [databasemart.com](https://www.databasemart.com/gpu-server) and [gpu-mart.com](https://www.gpu-mart.com/) belong to the same company.
+- LumaDock: no price is given because the official pages returned HTTP 403 and could not be read; check [lumadock.com](https://lumadock.com/) directly.
+- Two 24 GB cards do not behave like one 48 GB card: the model must be split across GPUs, which adds setup work. A model larger than the VRAM can spill into system RAM in some runtimes, which slows generation; PromptQuorum did not measure by how much.
+- **Not a fit:** a few hours of GPU time, or a burst of parallel jobs; hourly providers suit those better. A stopped server that still bills is the usual surprise, so check what each plan charges while idle.
+- **Facts only, from the providers\' own pages read on 23 December 2026.** PromptQuorum did not test uptime or support, and did not read every page of each provider\'s site.
+- **Refunds, Cherry Servers:** its terms of service say a client who has not breached the terms can request a refund within 15 days of an order, and Cherry commits to pay it within 7 days, less set-up fees, non-standard components and third-party licences. They state no refund for the remaining prepai
+- **Billing, Cherry Servers:** hourly and fixed-term billing; 20+ payment methods including crypto; refunds go back in the currency paid. The terms say the lowest-priced servers for new crypto-paying clients need identity verification or a EUR 100 top-up.
+- **SLA and credits, Database Mart:** its SLA page states 99.9% network and platform uptime; the remedy is a service credit (three times the defined additional downtime, capped at the monthly charge of the affected service), applied to future invoices only and not paid in cash, and claims are due with
+- **Billing, CUDO Compute:** no prices are published; its terms of service state the laws of England and Wales govern unless agreed otherwise, with commitments set in the order form or SLA documents. The SLA page was not read.
+- **Where the hardware is:** Cherry Servers\' homepage lists Lithuania, Amsterdam, Chicago, Singapore, Stockholm, Frankfurt and Tokyo, while its GPU page shows only a Lithuania flag; Database Mart\'s data-center page lists Dallas, Texas and Kansas City, Missouri, with no tier rating or certification n
+- **Company and law, Cherry Servers:** its terms name UAB "Cherry servers", a Lithuanian company with its registered office in Šiauliai, under Lithuanian law with arbitration in Vilnius (unless the client is a consumer).
+- **Data handling, Cherry Servers:** states each server is a private machine, with DDoS protection by default and backup storage on its GPU page; its terms of service say Cherry Servers does not provide back-up services and that backups are the client\'s responsibility, so confirm which applies to you
+- **Data handling, Database Mart:** its privacy policy says Database Mart LLC is a US company operating under US law, that it does not represent compliance with non-US data protection frameworks such as GDPR, and that it offers no data processing addendums. It says it does not sell, rent or share cust
+- **Data handling, CUDO Compute:** states GDPR-aligned operations and sovereign data residency enforcement on its [cluster page](https://www.cudocompute.com/products/clusters) (vendor self-claims not verified by PromptQuorum; whether your use is GDPR-compliant depends on your own obligations as data c
+- **LumaDock:** its pages could not be read (HTTP 403), so nothing about its data handling, locations or refunds is covered here. Read its terms yourself before moving data to it.
+- Cherry Servers: hourly or fixed-term billing, EU sites listed (GPU location not stated), refund window of 15 days in its terms
+- Database Mart (GPU Mart): 37 published GPU plans from RTX 5060 to H100, with online ordering and a stated 99.9% SLA
+- Cherry Servers: most listed GPU models show a waiting list, and delivery is "up to 24 hours" to "24 to 72 hours" by region
+- Database Mart: US locations only, no GDPR representation in its privacy policy, and SLA remedies are credits, not cash
+- CUDO Compute: states its public on-demand platform closed on 31 March 2026; clusters start at 128 GPUs
+- LumaDock: pages could not be read
+- 4. Database Mart: pick a plan and billing term; the monthly price changes with the term.
+- 6. LumaDock: open the site and check the plan, price, location and refund terms yourself.
+- **Hetzner dedicated GPU servers:** according to [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), read on 23 December 2026, the GEX45 (RTX PRO 4000, 24 GB) costs €214.00/mo plus €209.00 setup and the GEX63 (RTX PRO 6000, 96 GB) €999.00/mo plus €999.00 setup, excluding VAT, in H
+- How PromptQuorum evaluates
+- **PromptQuorum did not rent, benchmark or hands-on test any server on this page.** Everything is read from the providers\' own official pages on 23 December 2026.
+- **Provider-stated:** GPU models, prices, billing terms, locations, refund and SLA terms and security statements, read from [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) and [CUDO Compute](https://docs.cudocompute.com/)
+- **Not read:** LumaDock, whose official pages returned HTTP 403, CUDO Compute\'s SLA page, and Database Mart\'s terms of service, which returned a 404.
+- **PromptQuorum assessment:** the scorecard, the hourly-versus-monthly arithmetic, the VRAM fit table (arithmetic from this site\'s own cheat sheet) and the buy or skip guidance.
+- CUDO Compute\'s documentation states that its public on-demand platform closed on 31 March 2026, and its cluster page says deployments begin at 128 GPUs through a request form (read on 23 December 2026).
+- According to its page, read on 23 December 2026, Cherry Servers lists "from" rates of $2.160/hr ($1,516.00/mo) for an A100 80GB, $0.733/hr for an A40 48GB, $0.474/hr for an A10 24GB and $0.218/hr for an A2 16GB on its USD toggle; the default view is in EUR. Several models show a waiting list.
+- Where are Cherry Servers data centers and how fast is delivery?
+- Cherry Servers\' homepage lists Lithuania, Amsterdam, Chicago, Singapore, Stockholm, Frankfurt and Tokyo; the GPU page shows only Lithuania and does not say which GPU is where. Its GPU page gives both "up to 24 hours" and "24 to 72 hours depending on your preferred region" for delivery.
+- Its terms of service say a client who has not breached the terms can request a refund within 15 days of an order, less set-up fees, non-standard components and third-party licences, and no refund for a remaining prepaid fixed term unless agreed in writing. Its homepage advertises a 15-day money-back
+- Is GPU Mart the same as Database Mart?
+- According to gpu-mart.com, GPU Mart (also written gpu-mart or GPUMart) is a brand of Database Mart LLC, a company founded in 2005 with its address in League City, Texas, and databasemart.com lists it among its brands (read on 23 December 2026). Both sites sell GPU servers under that one company.
+- Database Mart\'s plan data lists the Enterprise Dedicated H100 80GB at $2,599 per month on a 1-month term, $2,399 on 3 months, $2,199 on 12 months and $2,099 on 24 months (read on 23 December 2026). The plan card shows the 24-month figure.
+- Where are Database Mart GPU servers located, and what does it promise?
+- All 37 listed plans are in the USA; its data-center page names Dallas, Texas and Kansas City, Missouri. Its SLA page states 99.9% uptime with credits only, and its privacy policy says it does not represent compliance with non-US data protection frameworks such as GDPR (read on 23 December 2026).
+- What could be read about LumaDock\'s GPU VPS plans?
+- Nothing. Its official pages returned HTTP 403 and could not be read, so PromptQuorum makes no claim about its plans, prices, locations or terms. Read its terms and refund policy yourself.
+- Only if the GPU is busy most of the month. On Cherry Servers\' listed rates, PromptQuorum arithmetic puts the break-even at roughly 584 to 590 hours a month for the A2, A10 and A40 and about 702 hours for the A100; below that, hourly billing costs less. Database Mart lists monthly terms and no hourl
+- Dedicated GPU Server Hosting 2026: CUDO, Cherry, Database Mart
+- A comparison of four GPU server hosts from their official pages, read on 23 December 2026. CUDO Compute states its public on-demand platform closed on 31 March 2026; Cherry Servers lists an A100 80GB from $2.160 per hour; Database Mart (also sold as GPU Mart) lists an H100 80GB at $2,599 per month o
+- GPU-Server mieten 2026: CUDO, Cherry Servers, Database Mart
+- GPU-Server mieten 2026: Cherry, Database Mart, CUDO
+- GPU-Server-Hosting bedeutet, eine ganze GPU-Maschine (dediziert, Bare Metal oder als GPU VPS) für eine feste Laufzeit zu mieten, statt stundenweise bei einem der [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) zu zahlen. Diese Seite vergleicht vier Hoster anhand ihrer eigen
+- GPU-Server mieten im Vergleich: Cherry Servers A100 ab 2,160 $/Std., Database Mart (GPU Mart) H100 ab 2.099 $/Monat, CUDO nur noch Cluster ab 128 GPUs.
+- Dedizierte GPU-Server 2026: CUDO Compute gibt die Schließung der öffentlichen On-Demand-Plattform an, Cherry Servers und Database Mart (GPU Mart) veröffentlichen Preise, LumaDock war nicht lesbar.
+- **Laut den Seiten der Anbieter (gelesen am 23. Dezember 2026) listet Cherry Servers die A100 80GB ab 2,160 $/Std. (Warteliste), Database Mart (GPU Mart) die H100 80GB ab 2.099 $/Monat (24 Monate).** CUDO Compute nennt das Ende der On-Demand-Plattform.
+- Welchen GPU-Server-Hoster sollten Sie nutzen: CUDO, Cherry Servers, Database Mart (GPU Mart) oder LumaDock?
+- Laut den eigenen Seiten, gelesen am 23. Dezember 2026: Cherry Servers passt für dedizierte Server stündlich oder mit fester Laufzeit, mit einer in den AGB genannten Erstattungsfrist von 15 Tagen, aber die meisten GPU-Modelle stehen auf einer Warteliste. Database Mart, das auch als GPU Mart verkauft,
+- CUDO Compute: seit 31. März 2026 keine öffentliche On-Demand-Plattform (Doku)
+- Cherry Servers: A100 80GB ab 2,160 $/Std. (1.516,00 $/Monat, Warteliste), A2 16GB ab 0,218 $/Std.; die Seite zeigt standardmäßig EUR, die USD-Werte stammen aus dem Währungsumschalter
+- Database Mart (GPU Mart): 37 GPU-Tarife in den USA; H100 80GB 2.599 $/Monat bei 1 Monat, 2.099 $/Monat bei 24 Monaten; RTX 5090 32GB VPS 419 $/Monat bei 24 Monaten
+- LumaDock: die offiziellen Seiten lieferten HTTP 403 und konnten nicht gelesen werden, daher keine Aussage zu den Tarifen
+- Alle Bewertungen sind PromptQuorum-Einschätzungen aus den eigenen Seiten der Anbieter, kein praktischer Labortest
+- Wie PromptQuorum bewertet
+- Die Dokumentation von CUDO Compute gibt an, dass die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen wurde, während Cherry Servers und Database Mart (auch als GPU Mart verkauft) dedizierte GPU-Server zu veröffentlichten Preisen vermieten und die Seiten von LumaDock nicht gelesen werden 
+- Ein GPU-Server-Hoster vermietet Ihnen eine ganze Maschine mit Grafikkarte für einen festen Zeitraum, meist einen Monat oder länger, statt stundenweise abzurechnen. Das passt zu einem Modell, das den ganzen Tag läuft. Für ein kurzes Experiment passt es schlecht, weil Sie die Zeit bezahlen, ob die GPU
+- Schnelle Entscheidungshilfe. Einschätzung von PromptQuorum aus den eigenen Seiten der Anbieter, gelesen am 23. Dezember 2026: Cherry Servers und Database Mart sind hier die beiden Optionen mit lesbaren, veröffentlichten Preisen; CUDO Compute ist nur für große Cluster gedacht.
+- **GPU-Server mieten, wenn:**
+- Ihr Modell oder Ihre API den größten Teil des Tages läuft und ein fester Monatspreis die stündliche Abrechnung schlägt
+- Sie einen Anbieter mit EU-Standorten wollen (Cherry Servers nennt Litauen, Stockholm, Amsterdam und Frankfurt; die GPU-Seite sagt nicht, welche GPU wo steht)
+- Sie eine große veröffentlichte GPU-Auswahl mit Monatslaufzeiten wollen (Database Mart listet 37 Tarife)
+- Sie eine GPU nur für wenige Stunden brauchen; mieten Sie dann stündlich, siehe die [besten Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers)
+- Sie erwartet haben, bei CUDO Compute einzelne GPUs auf Abruf zu mieten: laut Doku wurde die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen
+- Sie sofortige Bereitstellung brauchen: Die GPU-Seite von Cherry Servers nennt je nach Region sowohl „bis zu 24 Stunden“ als auch „24 bis 72 Stunden“
+- Sie Ihre Daten unter EU-Datenschutzbedingungen verarbeiten lassen müssen: Die Datenschutzerklärung von Database Mart sagt, dass keine Konformität mit außerhalb der USA geltenden Rahmen wie der DSGVO zugesichert wird
+- Sie Tarife und Preise von LumaDock brauchen: dessen offizielle Seiten konnten nicht gelesen werden
+- **Einschätzung von PromptQuorum aus den offiziellen Seiten jedes Anbieters, gelesen am 23. Dezember 2026. Das ist kein praktischer Labortest; PromptQuorum hat diese Server weder gemietet noch gemessen.** Die Noten gewichten die Eignung für alle, die ein LLM auf einem gemieteten GPU-Server betreiben 
+- 2/10, keine veröffentlicht
+- Belege zur Zuverlässigkeit
+- Einfachheit der Einrichtung
+- 9/10, Blackwell und neuer
+- 6/10, FAQ und AGB gelesen
+- Einschätzung von PromptQuorum, kein praktischer Labortest. Zuverlässigkeit (Verfügbarkeit, Netzwerkgeschwindigkeit, reale Durchsatzwerte) wurde nicht gemessen und erhält daher keine Note; die SLA-Seite von Database Mart wurde gelesen, ein SLA-Text ist aber ein Versprechen, kein Beleg. Gesamt (nur be
+- CUDO Compute: Laut [Doku](https://docs.cudocompute.com/) seit 31. März 2026 keine öffentliche On-Demand-Plattform; Cluster ab 128 GPUs, keine Preise
+- Cherry Servers: GPU-Preise „ab“ reichen im USD-Umschalter von 0,218 $/Std. (A2) bis 2,160 $/Std. (A100); die meisten Modelle stehen auf einer Warteliste; die AGB nennen eine Erstattungsfrist von 15 Tagen mit Bedingungen
+- Database Mart (GPU Mart): 37 GPU-Tarife, nur USA, Monatspreise bei Laufzeiten von 1, 3, 12 und 24 Monaten; die H100 kostet 2.599 $/Monat bei 1 Monat und 2.099 $/Monat bei 24 Monaten
+- Bei den gelisteten Cherry-Preisen schlägt der Monatspreis die Stundenabrechnung erst ab etwa 584 bis 590 Stunden im Monat (bei der A100 ab 702), Rechnung von PromptQuorum
+- LumaDock: Tarife und Preise nicht behandelt, weil die offiziellen Seiten HTTP 403 lieferten und nicht gelesen werden konnten
+- Ein 70B-Modell in Q4 braucht laut dem [VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) dieser Website rund 44 GB VRAM, passt also auf eine 48-GB- oder 80-GB-Karte
+- Preise stammen von der jeweiligen offiziellen Seite, gelesen am 23. Dezember 2026, und ändern sich oft
+- **Wählen Sie Cherry Servers für dedizierte Server mit optionalen GPUs, stündlich oder mit fester Laufzeit, bei einem Anbieter mit EU-Standorten (welcher Standort welche GPU hostet, ist nicht angegeben), und Database Mart (auch als GPU Mart verkauft) für eine große veröffentlichte GPU-Auswahl (37 Tar
+- **Ein GPU-Server-Hoster gibt Ihnen eine Maschine für einen festen Zeitraum statt eines stündlichen Anteils an einem gemeinsamen Pool.** Der Tausch: weniger Flexibilität gegen einen niedrigeren Pauschalpreis. Für die Stundenseite des Vergleichs siehe die Tabelle [Cloud-GPU-Kosten pro Stunde](/de/prom
+- **GPU VPS:** eine virtuelle Maschine mit angehängter GPU. Database Mart listet acht GPU-VPS-Tarife, von einer RTX 5060 8 GB bis zu einer RTX Pro 6000 96 GB.
+- **Cluster:** viele GPUs, die vom Anbieter verbunden und betrieben werden. CUDO Compute verkauft das, ab 128 GPUs.
+- **Abrechnungsmodell:** Cherry Servers listet stündliche und feste Laufzeiten. Database Mart listet Laufzeiten von 1, 3, 12 und 24 Monaten, und der Monatspreis sinkt mit längerer Laufzeit. Prüfen Sie die Mindestlaufzeit je Tarif: Die VPS-Tarife RTX Pro 4000, 5000 und 6000 gibt es nur mit 3, 12 und 24
+- **Bereitstellung:** Die GPU-Seite von Cherry Servers nennt an einer Stelle „bis zu 24 Stunden“ und an anderer „24 bis 72 Stunden je nach gewünschter Region“; die Startseite bewirbt 12-Minuten-Deployments für vorkonfigurierte Server. Database Mart bewirbt allgemein ein 15-Minuten-Deployment, ohne Zei
+- **Kosten jenseits des Grundpreises:** Auf der Tarifseite von Database Mart steht für Add-ons eine einmalige Einrichtungsgebühr von 39 $; Hetzner, eine Alternative weiter unten, berechnet auf den GPU-Servern seiner GPU-Preisseite eine Einrichtungsgebühr. Weder die GPU-Seiten von Cherry Servers noch d
+- Preise: Was jeder Hoster listet
+- **Jede Zahl unten stammt von der eigenen Seite des Anbieters, gelesen am 23. Dezember 2026, in USD.** Cherry Servers zeigt standardmäßig EUR und führt USD-Werte hinter seinem Währungsumschalter; die Tabelle nutzt die USD-Werte, die Punkte darunter nennen die EUR-Preise. Cherry-Preise sind „ab“-Preis
+- Nicht veröffentlicht, Formular
+- 2,160 $/Std., 1.516,00 $/Mon., Warteliste
+- 0,733 $/Std., 432,26 $/Mon., Warteliste
+- 0,474 $/Std., 277,13 $/Mon., Warteliste
+- 0,218 $/Std., 127,33 $/Mon.
+- 419 $/Mon. (24 Mon.), 539 $ (1 Mon.)
+- 649 $/Mon. (24 Mon.), 749 $ (3 Mon.)
+- 409 $/Mon. (24 Mon.), 549 $ (1 Mon.)
+- 1.559 $/Mon. (24 Mon.), 1.699 $ (1 Mon.)
+- 2.099 $/Mon. (24 Mon.), 2.599 $ (1 Mon.)
+- Cherry Servers in der EUR-Standardansicht: A100 80GB ab 2,019 €/Std. oder 1.416,82 €/Monat, A40 0,685 €/Std. oder 403,98 €/Monat, A10 0,443 €/Std. oder 259,00 €/Monat, A2 0,204 €/Std. oder 119,00 €/Monat. Von diesen vier zeigt nur die A2 „Configure Server“; die anderen drei zeigen „Join waiting list
+- Cherry Servers listet außerdem drei Basisserver mit optionaler GPU (AMD Ryzen 7700X, AMD EPYC 7402P und Intel Gold 6230R), je ab 0,272 €/Std. oder 135,15 €/Monat (0,291 $/Std., 144,61 $/Monat); der Ryzen nimmt bis zu 1 GPU auf, der EPYC bis zu 2.
+- Database Mart listet auch Multi-GPU-Tarife, zum Beispiel 2x RTX 4090 für 729 $/Monat, 2x RTX 5090 für 859 $/Monat und 4x A100 40GB für 1.899 $/Monat bei 24 Monaten. Einige andere Tarife zeigen einen Aktionspreis mit durchgestrichenem Altpreis; bestätigen Sie die Laufzeit, bevor Sie vergleichen.
+- Stunde gegen Monat bei den gelisteten Cherry-Preisen (Rechnung von PromptQuorum): Die A100 zu 2,160 $/Std. über 730 Stunden ergäbe 1.576,80 $, gegenüber 1.516,00 $ Monatspreis; ein fester Monat spart also etwa 4 %. Bei A2, A10 und A40 liegt der Monatspreis bei rund 80 % von 730 Stundenpreisen. Der M
+- GPU Mart ist laut gpu-mart.com eine Marke der Database Mart LLC; die Tarife auf [databasemart.com](https://www.databasemart.com/gpu-server) und [gpu-mart.com](https://www.gpu-mart.com/) gehören also zum selben Unternehmen.
+- LumaDock: Es wird kein Preis genannt, weil die offiziellen Seiten HTTP 403 lieferten und nicht gelesen werden konnten; prüfen Sie [lumadock.com](https://lumadock.com/) direkt.
+- **Der VRAM bestimmt die Modellgröße, und der [VRAM-Spickzettel](/de/prompt-bites/deepseek-r1-distill-vram-cheatsheet) dieser Website nennt für DeepSeek-R1-Distills etwa 9,5 GB (14B), 20,5 GB (32B) und 44 GB (70B) bei der Quantisierung Q4_K_M.** Diese Werte sind Gewichte plus ein kleiner Zuschlag; ei
+- Einschätzung von PromptQuorum aus VRAM-Rechnung, kein gemessener Benchmark: Es wird keine Tokens-pro-Sekunde-Zahl genannt, weil PromptQuorum diese Server nicht getestet hat.
+- Ein gemieteter Server nutzt dieselbe Software wie ein lokaler Rechner. Um ein Modell zuerst auszuprobieren, folgen Sie der Anleitung [Ollama installieren](/de/local-llms/how-to-install-ollama); für einen gemeinsamen API-Server siehe [vLLM erklärt](/de/power-local-llm/vllm-explained).
+- Zwei 24-GB-Karten verhalten sich nicht wie eine 48-GB-Karte: Das Modell muss auf die GPUs aufgeteilt werden, was Einrichtungsaufwand bedeutet. Ein Modell, das größer als der VRAM ist, kann in manchen Laufzeiten in den Arbeitsspeicher auslagern, was die Erzeugung verlangsamt; PromptQuorum hat nicht g
+- **Dauerhaft laufende Inferenz-API:** ein Modell von 14B bis 70B, das ganztägig ein internes Tool bedient, wo ein fester Monatspreis planbar ist.
+- **Lange Fine-Tuning-Läufe:** mehrtägige Jobs auf einer einzelnen Karte mit 48 GB bis 96 GB, bei denen auch die Stundenabrechnung ins Gewicht fiele.
+- **Training auf großen Clustern:** der Hauptfall für CUDO Compute, ab 128 GPUs über seinen Vertriebsprozess.
+- **Nicht geeignet:** wenige Stunden GPU-Zeit oder eine Welle paralleler Jobs; stündliche Anbieter passen dafür besser. Ein gestoppter Server, der weiter abgerechnet wird, ist die übliche Überraschung; prüfen Sie daher, was jeder Tarif im Leerlauf berechnet.
+- **Nur Fakten, von den eigenen Seiten der Anbieter, gelesen am 23. Dezember 2026.** PromptQuorum hat weder Verfügbarkeit noch Support getestet und nicht jede Seite jedes Anbieters gelesen.
+- **Erstattung, Cherry Servers:** Laut seinen AGB kann ein Kunde, der nicht gegen die Bedingungen verstoßen hat, innerhalb von 15 Tagen nach der Bestellung eine Erstattung beantragen; Cherry sagt die Zahlung innerhalb von 7 Tagen zu, abzüglich Einrichtungsgebühren, Nicht-Standard-Komponenten und Dritt
+- **Abrechnung, Cherry Servers:** stündliche und feste Laufzeiten; über 20 Zahlungsarten inklusive Krypto; Erstattungen gehen in der gezahlten Währung zurück. Laut AGB brauchen die günstigsten Server für Neukunden mit Kryptozahlung eine Identitätsprüfung oder eine Aufladung von 100 EUR.
+- **SLA und Gutschriften, Database Mart:** Seine SLA-Seite nennt 99,9 % Netzwerk- und Plattformverfügbarkeit; die Abhilfe ist eine Servicegutschrift (das Dreifache der definierten zusätzlichen Ausfallzeit, begrenzt auf die Monatsgebühr des betroffenen Dienstes), nur auf künftige Rechnungen angerechnet
+- **Abrechnung, CUDO Compute:** Es werden keine Preise veröffentlicht; laut seinen Nutzungsbedingungen gilt das Recht von England und Wales, sofern nichts anderes vereinbart ist, mit Zusagen im Bestellformular oder in SLA-Dokumenten. Die SLA-Seite wurde nicht gelesen.
+- **Wo die Hardware steht:** Die Startseite von Cherry Servers nennt Litauen, Amsterdam, Chicago, Singapur, Stockholm, Frankfurt und Tokio, die GPU-Seite zeigt aber nur eine Litauen-Flagge; die Rechenzentrumsseite von Database Mart nennt Dallas, Texas und Kansas City, Missouri, ohne Tier-Einstufung od
+- **Unternehmen und Recht, Cherry Servers:** Seine AGB nennen UAB „Cherry servers“, ein litauisches Unternehmen mit Sitz in Šiauliai, nach litauischem Recht mit Schiedsverfahren in Vilnius (außer bei Verbrauchern).
+- **Datenhandhabung, Cherry Servers:** nennt jeden Server eine private Maschine, mit DDoS-Schutz standardmäßig und Backup-Speicher auf seiner GPU-Seite; seine AGB sagen aber, Cherry Servers biete keine Backup-Dienste an und Backups seien Sache des Kunden. Klären Sie also, was für Ihren Server gilt.
+- **Datenhandhabung, Database Mart:** Seine Datenschutzerklärung sagt, Database Mart LLC sei ein US-Unternehmen, das nach US-Recht arbeitet, sichere keine Konformität mit außerhalb der USA geltenden Datenschutzrahmen wie der DSGVO zu und biete keine Auftragsverarbeitungsverträge an. Es verkaufe, vermi
+- **Datenhandhabung, CUDO Compute:** nennt auf seiner [Cluster-Seite](https://www.cudocompute.com/products/clusters) DSGVO-konforme Abläufe („GDPR-aligned“) und erzwungene souveräne Datenresidenz (Eigenangaben des Anbieters, von PromptQuorum nicht geprüft; ob Ihre Nutzung DSGVO-konform ist, hängt von 
+- **LumaDock:** Die Seiten konnten nicht gelesen werden (HTTP 403), daher wird hier nichts zu Datenhandhabung, Standorten oder Erstattungen behandelt. Lesen Sie die Bedingungen selbst, bevor Sie Daten dorthin verlagern.
+- Legen Sie keine regulierten oder personenbezogenen Daten bei einem Hoster ab, bevor Sie dessen Datenschutzerklärung und Auftragsverarbeitungsbedingungen gelesen haben. Das ist keine Rechtsberatung.
+- **Feste Laufzeiten tauschen Flexibilität gegen einen Pauschalpreis.**
+- Cherry Servers: stündliche oder feste Abrechnung, EU-Standorte gelistet (GPU-Standort nicht angegeben), Erstattungsfrist von 15 Tagen in den AGB
+- Database Mart (GPU Mart): 37 veröffentlichte GPU-Tarife von RTX 5060 bis H100, mit Online-Bestellung und einem genannten SLA von 99,9 %
+- Ein fester Monatspreis passt zu einem Dauerbetrieb
+- Cherry Servers: die meisten gelisteten GPU-Modelle zeigen eine Warteliste, und die Bereitstellung dauert je nach Region „bis zu 24 Stunden“ bis „24 bis 72 Stunden“
+- Database Mart: nur Standorte in den USA, in der Datenschutzerklärung keine DSGVO-Zusicherung, und SLA-Abhilfe sind Gutschriften, kein Geld
+- LumaDock: Seiten konnten nicht gelesen werden
+- Bezahlte Leerlaufzeit, wenn die GPU nicht ausgelastet ist
+- **Prüfen Sie vor der Bestellung den aktuellen Preis und die Mindestlaufzeit auf der Seite des Anbieters.**
+- 1. Wählen Sie die benötigte Modellgröße und dann die VRAM-Klasse aus der Passungstabelle oben.
+- 2. Öffnen Sie die Anbieterseite und prüfen Sie GPU, Standort und Mindestlaufzeit genau.
+- 3. Cherry Servers: Bei GPUs mit Warteliste müssen Sie sich auf die Liste setzen; Modelle mit „Configure Server“ lassen sich bestellen.
+- 4. Database Mart: Wählen Sie Tarif und Laufzeit; der Monatspreis ändert sich mit der Laufzeit.
+- 5. CUDO Compute: Füllen Sie das Anfrageformular auf der Cluster-Seite aus; erwarten Sie ein Vertriebsgespräch.
+- 6. LumaDock: Öffnen Sie die Website und prüfen Sie Tarif, Preis, Standort und Erstattungsbedingungen selbst.
+- **Wenn eine feste Laufzeit nicht passt, gibt es stündliche Angebote, größere Clouds und den Hardware-Kauf.**
+- **Dedizierte GPU-Server von Hetzner:** Laut [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), gelesen am 23. Dezember 2026, kostet der GEX45 (RTX PRO 4000, 24 GB) 214,00 €/Monat plus 209,00 € Einrichtung und der GEX63 (RTX PRO 6000, 96 GB) 999,00 €/Monat plus 999,00 € Einrichtu
+- **Stündliche Marktplatzpreise:** [Vast.ai-Rezension](/de/power-local-llm/vast-ai-review).
+- **Mieten oder kaufen:** [GPU-Cloud mieten oder On-Prem kaufen](/de/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **Server kaufen:** [Kaufratgeber für Enterprise-GPU-Server](/de/local-llms/enterprise-gpu-server-buying-guide-2026).
+- **Mehr als eine Karte:** [Multi-GPU für lokale LLMs](/de/local-llms/multi-gpu-local-llms).
+- Wie PromptQuorum bewertet
+- **PromptQuorum hat keinen Server auf dieser Seite gemietet, gemessen oder praktisch getestet.** Alles wurde am 23. Dezember 2026 von den offiziellen Seiten der Anbieter gelesen.
+- **Vom Anbieter angegeben:** GPU-Modelle, Preise, Abrechnungsbedingungen, Standorte, Erstattungs- und SLA-Bedingungen sowie Sicherheitsangaben, gelesen bei [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) und [CUDO Compute
+- **Nicht gelesen:** LumaDock, dessen offizielle Seiten HTTP 403 lieferten, die SLA-Seite von CUDO Compute und die Nutzungsbedingungen von Database Mart, die einen 404 lieferten.
+- **Einschätzung von PromptQuorum:** die Scorecard, die Rechnung Stunde gegen Monat, die VRAM-Passungstabelle (Rechnung aus dem eigenen Spickzettel dieser Website) und die Kaufen-oder-Überspringen-Hinweise.
+- Vermietet CUDO Compute noch GPUs stundenweise?
+- Die Dokumentation von CUDO Compute gibt an, dass die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen wurde, und die Cluster-Seite nennt Bereitstellungen ab 128 GPUs über ein Anfrageformular (gelesen am 23. Dezember 2026).
+- Laut seiner Seite, gelesen am 23. Dezember 2026, listet Cherry Servers Preise „ab“ 2,160 $/Std. (1.516,00 $/Monat) für eine A100 80GB, 0,733 $/Std. für eine A40 48GB, 0,474 $/Std. für eine A10 24GB und 0,218 $/Std. für eine A2 16GB im USD-Umschalter; die Standardansicht ist in EUR. Mehrere Modelle z
+- Wo stehen die Rechenzentren von Cherry Servers, und wie schnell wird geliefert?
+- Die Startseite von Cherry Servers nennt Litauen, Amsterdam, Chicago, Singapur, Stockholm, Frankfurt und Tokio; die GPU-Seite zeigt nur Litauen und sagt nicht, welche GPU wo steht. Für die Lieferung nennt sie sowohl „bis zu 24 Stunden“ als auch „24 bis 72 Stunden je nach gewünschter Region“.
+- Gibt es bei Cherry Servers eine Geld-zurück-Garantie?
+- Laut AGB kann ein Kunde, der nicht gegen die Bedingungen verstoßen hat, innerhalb von 15 Tagen nach der Bestellung eine Erstattung beantragen, abzüglich Einrichtungsgebühren, Nicht-Standard-Komponenten und Drittlizenzen; für eine restliche vorausbezahlte feste Laufzeit gibt es keine Erstattung, sofe
+- Ist GPU Mart dasselbe wie Database Mart?
+- Laut gpu-mart.com ist GPU Mart eine Marke der Database Mart LLC, eines 2005 gegründeten Unternehmens mit Adresse in League City, Texas, und databasemart.com führt sie unter seinen Marken (gelesen am 23. Dezember 2026). Beide Seiten verkaufen GPU-Server unter diesem einen Unternehmen.
+- Die Tarifdaten von Database Mart nennen für die Enterprise Dedicated H100 80GB 2.599 $ pro Monat bei 1 Monat, 2.399 $ bei 3 Monaten, 2.199 $ bei 12 Monaten und 2.099 $ bei 24 Monaten (gelesen am 23. Dezember 2026). Die Tarifkarte zeigt den 24-Monats-Wert.
+- Wo stehen die GPU-Server von Database Mart, und was sagt der Anbieter zu?
+- Alle 37 gelisteten Tarife liegen in den USA; die Rechenzentrumsseite nennt Dallas, Texas und Kansas City, Missouri. Die SLA-Seite nennt 99,9 % Verfügbarkeit mit reinen Gutschriften, und die Datenschutzerklärung sagt, dass keine Konformität mit außerhalb der USA geltenden Datenschutzrahmen wie der DS
+- Ein 70B-Modell in Q4_K_M braucht laut dem VRAM-Spickzettel dieser Website rund 44 GB VRAM; eine 48-GB-Karte ist also knapp, und eine 80-GB-Karte (A100, H100) passt mit Reserve. Das ist VRAM-Rechnung, keine Geschwindigkeitsmessung.
+- Was konnte zu den GPU-VPS-Tarifen von LumaDock gelesen werden?
+- Nichts. Die offiziellen Seiten lieferten HTTP 403 und konnten nicht gelesen werden, daher macht PromptQuorum keine Aussage zu Tarifen, Preisen, Standorten oder Bedingungen. Lesen Sie die Bedingungen und die Erstattungsregel selbst.
+- Nur wenn die GPU den größten Teil des Monats ausgelastet ist. Bei den gelisteten Preisen von Cherry Servers liegt der Break-even laut Rechnung von PromptQuorum bei etwa 584 bis 590 Stunden im Monat für A2, A10 und A40 und bei rund 702 Stunden für die A100; darunter ist die Stundenabrechnung günstige
+- [Beste Cloud-GPU-Anbieter](/de/power-local-llm/best-cloud-gpu-providers) — der Hub, zu dem diese Seite gehört
+- [Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour) — Preisvergleich pro Stunde
+- [Runpod vs. Vast.ai Preise](/de/prompt-bites/runpod-vs-vastai-pricing) — zwei Stunden-Marktplätze
+- [Kaufen-oder-Mieten-Rechner](/de/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — ab wann sich Mieten nicht mehr lohnt
+- [Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm) — Modellgröße zur Karte passend wählen
+- GPU-Server mieten 2026: CUDO, Cherry Servers, Database Mart
+- Ein Vergleich von vier GPU-Server-Hostern anhand ihrer offiziellen Seiten, gelesen am 23. Dezember 2026. CUDO Compute gibt an, die öffentliche On-Demand-Plattform am 31. März 2026 geschlossen zu haben; Cherry Servers listet eine A100 80GB ab 2,160 $ pro Stunde; Database Mart (auch als GPU Mart verka
+- Serveur GPU dédié 2026 : CUDO, Cherry Servers, Database Mart
+- Serveur GPU dédié 2026 : Cherry, Database Mart, CUDO
+- L\'hébergement de serveurs GPU consiste à louer une machine GPU entière (dédiée, bare metal ou GPU VPS) pour une durée fixe, au lieu de payer à l\'heure chez l\'un des [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers). Cette page compare quatre hébergeurs d\'après l
+- Serveur GPU dédié comparé : Cherry Servers A100 dès 2,160 $/h, Database Mart (GPU Mart) H100 dès 2 099 $/mois, CUDO réservé aux clusters de 128 GPU.
+- Serveurs GPU dédiés en 2026 : CUDO Compute indique avoir fermé sa plateforme à la demande, Cherry Servers et Database Mart (GPU Mart) publient leurs prix, LumaDock n\'était pas lisible.
+- **D\'après leurs pages (lues le 23 décembre 2026), Cherry Servers liste l\'A100 80GB dès 2,160 $/h (liste d\'attente), Database Mart (GPU Mart) la H100 80GB dès 2 099 $/mois (24 mois).** CUDO Compute indique avoir fermé l\'offre à la demande.
+- Quel hébergeur de serveurs GPU choisir : CUDO, Cherry Servers, Database Mart (GPU Mart) ou LumaDock ?
+- D\'après leurs propres pages, lues le 23 décembre 2026 : Cherry Servers convient aux serveurs dédiés à l\'heure ou à durée fixe, avec un délai de remboursement de 15 jours indiqué dans ses conditions, mais la plupart des modèles GPU sont sur liste d\'attente. Database Mart, qui vend aussi sous le no
+- CUDO Compute : plateforme à la demande fermée le 31 mars 2026 (documentation) ; clusters dès 128 GPU
+- Cherry Servers : A100 80GB dès 2,160 $/h (1 516,00 $/mois, liste d\'attente), A2 16GB dès 0,218 $/h ; la page affiche l\'euro par défaut, les valeurs en dollars viennent de son sélecteur de devise
+- Database Mart (GPU Mart) : 37 offres GPU aux États-Unis ; H100 80GB à 2 599 $/mois sur 1 mois, 2 099 $/mois sur 24 mois ; RTX 5090 32GB VPS à 419 $/mois sur 24 mois
+- LumaDock : les pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues ; aucune affirmation sur ses offres
+- Toutes les notes sont des évaluations de PromptQuorum d\'après les pages des fournisseurs, pas un test pratique en laboratoire
+- Comment PromptQuorum évalue
+- La documentation de CUDO Compute indique que sa plateforme publique à la demande a fermé le 31 mars 2026, tandis que Cherry Servers et Database Mart (aussi vendu sous le nom GPU Mart) louent des serveurs GPU dédiés à des prix publiés et que les pages de LumaDock n\'ont pas pu être lues.
+- Un hébergeur de serveurs GPU vous loue une machine entière avec une carte graphique pour une durée fixe, en général un mois ou plus, au lieu de facturer à l\'heure. Cela convient à un modèle qui tourne toute la journée. Cela convient mal à une expérience courte, car vous payez le temps que le GPU so
+- Guide de décision rapide. Évaluation de PromptQuorum d\'après les pages des fournisseurs, lues le 23 décembre 2026 : Cherry Servers et Database Mart sont les deux options ici dont les prix publiés sont lisibles ; CUDO Compute vise uniquement les grands clusters.
+- **Louer un serveur GPU si :**
+- Votre modèle ou votre API tourne la plus grande partie de la journée, de sorte qu\'un prix mensuel fixe bat la facturation à l\'heure
+- Vous voulez un fournisseur avec des sites dans l\'UE (Cherry Servers cite la Lituanie, Stockholm, Amsterdam et Francfort ; la page GPU n\'indique pas quel GPU se trouve où)
+- Vous voulez un large choix de GPU publié sur des durées mensuelles (Database Mart liste 37 offres)
+- Vous avez besoin d\'un GPU pour quelques heures ; louez plutôt à l\'heure, voir les [meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers)
+- Vous pensiez que CUDO Compute loue des GPU à l\'unité à la demande : sa documentation indique que la plateforme publique à la demande a fermé le 31 mars 2026
+- Vous avez besoin d\'une livraison immédiate : la page GPU de Cherry Servers indique à la fois « jusqu\'à 24 heures » et « 24 à 72 heures » selon la région
+- Vous devez traiter vos données selon les règles européennes de protection des données : la politique de confidentialité de Database Mart indique qu\'elle ne garantit pas la conformité à des cadres hors États-Unis comme le RGPD
+- Vous avez besoin des offres et des prix de LumaDock : ses pages officielles n\'ont pas pu être lues
+- **Évaluation de PromptQuorum d\'après les pages officielles de chaque fournisseur, lues le 23 décembre 2026. Ce n\'est pas un test pratique en laboratoire ; PromptQuorum n\'a ni loué ni mesuré ces serveurs.** Les notes pèsent l\'adéquation pour quelqu\'un qui veut faire tourner un LLM sur un serveur
+- Facilité de mise en route
+- Évaluation de PromptQuorum, pas un test pratique en laboratoire. La fiabilité (disponibilité, débit réseau, performances réelles) n\'a pas été mesurée et n\'a donc aucune note ; la page SLA de Database Mart a été lue, mais un texte de SLA est une promesse, pas une preuve. Le global (critères notés u
+- CUDO Compute : sa [documentation](https://docs.cudocompute.com/) indique que la plateforme publique à la demande a fermé le 31 mars 2026 ; les clusters commencent à 128 GPU via un formulaire de demande, aucun prix publié
+- Cherry Servers : les tarifs GPU « à partir de » vont de 0,218 $/h (A2) à 2,160 $/h (A100) dans son sélecteur en dollars ; la plupart des modèles sont sur liste d\'attente ; ses conditions prévoient un délai de remboursement de 15 jours, sous conditions
+- Database Mart (GPU Mart) : 37 offres GPU, États-Unis uniquement, prix mensuels sur des durées de 1, 3, 12 et 24 mois ; la H100 coûte 2 599 $/mois sur 1 mois et 2 099 $/mois sur 24 mois
+- Aux tarifs listés par Cherry, un prix mensuel ne bat la facturation à l\'heure qu\'au-delà d\'environ 584 à 590 heures par mois pour la plupart des cartes (702 pour l\'A100), calcul de PromptQuorum
+- LumaDock : offres et prix non couverts, car ses pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues
+- Un modèle 70B en Q4 demande environ 44 Go de VRAM selon l\'[aide-mémoire VRAM](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de ce site ; une carte de 48 Go ou 80 Go convient donc
+- Les prix viennent de chaque page officielle, lue le 23 décembre 2026, et changent souvent
+- **Choisissez Cherry Servers pour des serveurs dédiés à l\'heure ou à durée fixe avec GPU en option, chez un fournisseur avec des sites dans l\'UE (le site hébergeant tel GPU n\'est pas indiqué), et Database Mart (aussi vendu sous le nom GPU Mart) pour un large choix de GPU publié (37 offres) sur des
+- **Un hébergeur de serveurs GPU vous donne une machine pour une durée fixe, au lieu d\'une tranche horaire d\'un pool partagé.** Le compromis : moins de flexibilité contre un tarif forfaitaire plus bas. Pour le côté horaire de la comparaison, voir le tableau du [coût du GPU cloud par heure](/fr/promp
+- **GPU VPS :** une machine virtuelle avec un GPU attaché. Database Mart liste huit offres GPU VPS, de la RTX 5060 8 GB à la RTX Pro 6000 96 GB.
+- **Cluster :** de nombreux GPU reliés et exploités par le fournisseur. CUDO Compute vend cela, à partir de 128 GPU.
+- **Modèle de facturation :** Cherry Servers liste la facturation à l\'heure et à durée fixe. Database Mart liste des durées de 1, 3, 12 et 24 mois, et le prix mensuel baisse quand la durée s\'allonge. Vérifiez la durée minimale de chaque offre : ses offres VPS RTX Pro 4000, 5000 et 6000 n\'existent q
+- **Livraison :** la page GPU de Cherry Servers indique « jusqu\'à 24 heures » à un endroit et « 24 à 72 heures selon la région souhaitée » à un autre, tandis que sa page d\'accueil annonce des déploiements en 12 minutes pour des serveurs préconfigurés. Database Mart annonce en général un déploiement 
+- **Coûts au-delà du tarif affiché :** la page d\'offres de Database Mart mentionne des frais d\'installation uniques de 39 $ pour les options ; Hetzner, une alternative plus bas, facture des frais d\'installation sur les serveurs GPU de sa page de prix GPU. Les pages GPU de Cherry Servers et de Datab
+- Tarifs : ce que chaque hébergeur liste
+- **Chaque chiffre ci-dessous vient de la page du fournisseur lui-même, lue le 23 décembre 2026, en USD.** Cherry Servers affiche l\'euro par défaut et garde des valeurs en dollars derrière son sélecteur de devise ; le tableau utilise les valeurs en dollars, et les points ci-dessous donnent les prix e
+- 2,160 $/h, 1 516,00 $/mois, liste d\'attente
+- 0,733 $/h, 432,26 $/mois, liste d\'attente
+- 0,474 $/h, 277,13 $/mois, liste d\'attente
+- 419 $/mois (24 mois), 539 $ (1 mois)
+- 649 $/mois (24 mois), 749 $ (3 mois)
+- 409 $/mois (24 mois), 549 $ (1 mois)
+- 1 559 $/mois (24 mois), 1 699 $ (1 mois)
+- 2 099 $/mois (24 mois), 2 599 $ (1 mois)
+- Cherry Servers dans sa vue par défaut en euros : A100 80GB dès 2,019 €/h ou 1 416,82 €/mois, A40 0,685 €/h ou 403,98 €/mois, A10 0,443 €/h ou 259,00 €/mois, A2 0,204 €/h ou 119,00 €/mois. Parmi ces quatre, seule l\'A2 affiche « Configure Server » ; les trois autres affichent « Join waiting list ».
+- Cherry Servers liste aussi trois serveurs de base avec GPU en option (AMD Ryzen 7700X, AMD EPYC 7402P et Intel Gold 6230R), chacun dès 0,272 €/h ou 135,15 €/mois (0,291 $/h, 144,61 $/mois) ; le Ryzen accepte jusqu\'à 1 GPU et l\'EPYC jusqu\'à 2.
+- Database Mart liste aussi des offres multi-GPU, par exemple 2x RTX 4090 à 729 $/mois, 2x RTX 5090 à 859 $/mois et 4x A100 40GB à 1 899 $/mois sur 24 mois. Quelques autres offres de la page affichent un prix promotionnel avec l\'ancien prix barré ; confirmez la durée avant de comparer.
+- Heure contre mois aux tarifs listés par Cherry (calcul de PromptQuorum) : l\'A100 à 2,160 $/h sur 730 heures ferait 1 576,80 $, contre 1 516,00 $ listés au mois ; un mois fixe fait donc gagner environ 4 %. Pour l\'A2, l\'A10 et l\'A40, le prix mensuel représente environ 80 % de 730 heures facturées.
+- GPU Mart est une marque de Database Mart LLC selon gpu-mart.com ; les offres de [databasemart.com](https://www.databasemart.com/gpu-server) et de [gpu-mart.com](https://www.gpu-mart.com/) appartiennent donc à la même société.
+- LumaDock : aucun prix n\'est donné, car les pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues ; consultez directement [lumadock.com](https://lumadock.com/).
+- CUDO Compute ne liste aucun prix ; un ancien article de blog de CUDO datant d\'avant la fermeture de la plateforme n\'est pas utilisé comme prix actuel.
+- **La VRAM décide de la taille du modèle, et l\'[aide-mémoire VRAM](/fr/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de ce site situe les distillations DeepSeek-R1 à environ 9,5 Go (14B), 20,5 Go (32B) et 44 Go (70B) en quantification Q4_K_M.** Ces chiffres correspondent aux poids plus une petit
+- Évaluation de PromptQuorum fondée sur un calcul de VRAM, pas sur un benchmark mesuré : aucun chiffre de tokens par seconde n\'est donné, car PromptQuorum n\'a pas testé ces serveurs.
+- Un serveur loué exécute les mêmes logiciels qu\'une machine locale. Pour essayer d\'abord un modèle, suivez [comment installer Ollama](/fr/local-llms/how-to-install-ollama) ; pour un serveur d\'API partagé, voir [vLLM expliqué](/fr/power-local-llm/vllm-explained).
+- Deux cartes de 24 Go ne se comportent pas comme une carte de 48 Go : le modèle doit être réparti entre les GPU, ce qui demande un travail de configuration. Un modèle plus grand que la VRAM peut déborder dans la mémoire vive avec certains moteurs, ce qui ralentit la génération ; PromptQuorum n\'a pas
+- **Un serveur GPU à durée fixe convient aux charges qui tournent longtemps ; une expérience courte coûte moins cher à l\'heure ailleurs.**
+- **API d\'inférence toujours active :** un modèle de 14B à 70B qui sert un outil interne toute la journée, où un tarif mensuel fixe est prévisible.
+- **Longs entraînements de fine-tuning :** des jobs de plusieurs jours sur une seule carte de 48 Go à 96 Go, où la facturation à l\'heure s\'additionnerait aussi.
+- **GPU privé pour des tests sensibles :** une machine entière pour un seul client, comme Cherry Servers décrit ses serveurs dédiés (ce n\'est pas une garantie de protection des données, voir Risques et confiance).
+- **Entraînement sur grand cluster :** le cas principal où CUDO Compute s\'applique, à partir de 128 GPU via son processus commercial.
+- **Mal adapté :** quelques heures de GPU, ou une rafale de jobs parallèles ; les fournisseurs à l\'heure conviennent mieux. Un serveur arrêté mais encore facturé est la surprise habituelle ; vérifiez donc ce que chaque offre facture à l\'arrêt.
+- **Des faits uniquement, tirés des pages des fournisseurs lues le 23 décembre 2026.** PromptQuorum n\'a pas testé la disponibilité ni le support, et n\'a pas lu toutes les pages du site de chaque fournisseur.
+- **Remboursements, Cherry Servers :** d\'après ses conditions générales, un client qui a respecté les conditions peut demander un remboursement dans les 15 jours suivant une commande, et Cherry s\'engage à le verser sous 7 jours, déduction faite des frais d\'installation, des composants hors standard
+- **Facturation, Cherry Servers :** facturation à l\'heure et à durée fixe ; plus de 20 moyens de paiement, dont la crypto ; les remboursements reviennent dans la devise payée. Ses conditions précisent que les serveurs les moins chers pour les nouveaux clients payant en crypto demandent une vérificati
+- **SLA et crédits, Database Mart :** sa page SLA indique 99,9 % de disponibilité réseau et plateforme ; le recours est un crédit de service (trois fois l\'indisponibilité supplémentaire définie, plafonné à la charge mensuelle du service concerné), appliqué uniquement aux factures futures et jamais ve
+- **Facturation, CUDO Compute :** aucun prix n\'est publié ; ses conditions d\'utilisation indiquent que le droit d\'Angleterre et du pays de Galles s\'applique sauf accord contraire, avec des engagements fixés dans le bon de commande ou les documents SLA. La page SLA n\'a pas été lue.
+- **Où se trouve le matériel :** la page d\'accueil de Cherry Servers cite la Lituanie, Amsterdam, Chicago, Singapour, Stockholm, Francfort et Tokyo, alors que sa page GPU n\'affiche qu\'un drapeau lituanien ; la page des centres de données de Database Mart cite Dallas (Texas) et Kansas City (Missouri
+- **Société et droit, Cherry Servers :** ses conditions désignent UAB « Cherry servers », société lituanienne dont le siège est à Šiauliai, soumise au droit lituanien avec arbitrage à Vilnius (sauf pour un consommateur).
+- **Traitement des données, Cherry Servers :** indique que chaque serveur est une machine privée, avec protection DDoS par défaut et stockage de sauvegarde sur sa page GPU ; ses conditions générales précisent toutefois que Cherry Servers ne fournit aucun service de sauvegarde et que les sauvegardes in
+- **Traitement des données, Database Mart :** sa politique de confidentialité indique que Database Mart LLC est une société américaine soumise au droit américain, qu\'elle ne garantit pas la conformité à des cadres de protection des données hors États-Unis comme le RGPD et qu\'elle ne propose pas d\'a
+- **Traitement des données, CUDO Compute :** indique sur sa [page clusters](https://www.cudocompute.com/products/clusters) des opérations alignées sur le RGPD (« GDPR-aligned ») et une résidence des données souveraine appliquée (déclarations du fournisseur, non vérifiées par PromptQuorum ; la conformi
+- **LumaDock :** ses pages n\'ont pas pu être lues (HTTP 403) ; rien n\'est donc couvert ici sur son traitement des données, ses sites ou ses remboursements. Lisez ses conditions vous-même avant d\'y transférer des données.
+- Ne placez aucune donnée réglementée ou personnelle chez un hébergeur avant d\'avoir lu sa politique de confidentialité et ses conditions de traitement des données. Ceci n\'est pas un conseil juridique.
+- **L\'hébergement à durée fixe échange de la flexibilité contre un prix forfaitaire.**
+- Cherry Servers : facturation à l\'heure ou à durée fixe, sites UE listés (site GPU non indiqué), délai de remboursement de 15 jours dans ses conditions
+- Database Mart (GPU Mart) : 37 offres GPU publiées de la RTX 5060 à la H100, avec commande en ligne et un SLA de 99,9 % indiqué
+- Un coût mensuel fixe convient à un modèle toujours actif
+- Cherry Servers : la plupart des modèles GPU listés affichent une liste d\'attente, et la livraison va de « jusqu\'à 24 heures » à « 24 à 72 heures » selon la région
+- Database Mart : sites aux États-Unis uniquement, aucune garantie RGPD dans sa politique de confidentialité, et les recours SLA sont des crédits, pas de l\'argent
+- CUDO Compute : indique avoir fermé sa plateforme publique à la demande le 31 mars 2026 ; clusters dès 128 GPU
+- LumaDock : pages non lisibles
+- Heures creuses payées si le GPU n\'est pas occupé
+- **Vérifiez le prix actuel et la durée minimale sur la page du fournisseur avant de commander.**
+- 1. Choisissez la taille de modèle voulue, puis la classe de VRAM dans le tableau d\'adéquation ci-dessus.
+- 3. Cherry Servers : pour les GPU en liste d\'attente, il faut s\'y inscrire ; les modèles « Configure Server » peuvent être commandés.
+- 4. Database Mart : choisissez une offre et une durée ; le prix mensuel change selon la durée.
+- 5. CUDO Compute : remplissez le formulaire de demande sur la page clusters ; attendez-vous à un échange commercial.
+- **Si une durée fixe ne convient pas, il existe des offres à l\'heure, de plus grands clouds et l\'achat de matériel.**
+- **Serveurs GPU dédiés de Hetzner :** d\'après [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), lu le 23 décembre 2026, le GEX45 (RTX PRO 4000, 24 Go) coûte 214,00 €/mois plus 209,00 € d\'installation et le GEX63 (RTX PRO 6000, 96 Go) 999,00 €/mois plus 999,00 € d\'installation
+- **GPU cloud à l\'heure chez un fournisseur régional :** [GPU cloud de Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **Tarifs horaires de place de marché :** [avis sur Vast.ai](/fr/power-local-llm/vast-ai-review).
+- **Louer ou acheter :** [louer du GPU cloud ou acheter sur site](/fr/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- Comment PromptQuorum évalue
+- **PromptQuorum n\'a loué, mesuré ni testé en pratique aucun serveur de cette page.** Tout est lu sur les pages officielles des fournisseurs le 23 décembre 2026.
+- **Indiqué par le fournisseur :** modèles de GPU, prix, conditions de facturation, sites, remboursements, SLA et déclarations de sécurité, lus chez [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) et [CUDO Compute](https:/
+- **Non lu :** LumaDock, dont les pages officielles ont renvoyé une erreur HTTP 403, la page SLA de CUDO Compute et les conditions d\'utilisation de Database Mart, qui ont renvoyé une erreur 404.
+- **Évaluation de PromptQuorum :** la notation, le calcul heure contre mois, le tableau d\'adéquation VRAM (calcul fondé sur l\'aide-mémoire de ce site) et les conseils d\'achat ou d\'abstention.
+- **Non mesuré :** disponibilité, débit réseau, délai de réponse du support et tokens par seconde.
+- La documentation de CUDO Compute indique que sa plateforme publique à la demande a fermé le 31 mars 2026, et sa page clusters précise que les déploiements commencent à 128 GPU via un formulaire de demande (lu le 23 décembre 2026).
+- Combien coûte un serveur GPU chez Cherry Servers ?
+- D\'après sa page, lue le 23 décembre 2026, Cherry Servers liste des tarifs « à partir de » 2,160 $/h (1 516,00 $/mois) pour une A100 80GB, 0,733 $/h pour une A40 48GB, 0,474 $/h pour une A10 24GB et 0,218 $/h pour une A2 16GB dans son sélecteur en dollars ; la vue par défaut est en euros. Plusieurs 
+- Où sont les centres de données de Cherry Servers et quelle est la rapidité de livraison ?
+- La page d\'accueil de Cherry Servers cite la Lituanie, Amsterdam, Chicago, Singapour, Stockholm, Francfort et Tokyo ; la page GPU n\'affiche que la Lituanie et n\'indique pas quel GPU se trouve où. Elle donne à la fois « jusqu\'à 24 heures » et « 24 à 72 heures selon la région souhaitée » pour la li
+- D\'après ses conditions générales, un client qui a respecté les conditions peut demander un remboursement dans les 15 jours suivant une commande, déduction faite des frais d\'installation, des composants hors standard et des licences tierces ; elles excluent un remboursement de la période prépayée r
+- GPU Mart est-il identique à Database Mart ?
+- D\'après gpu-mart.com, GPU Mart est une marque de Database Mart LLC, société fondée en 2005 et domiciliée à League City (Texas), et databasemart.com la cite parmi ses marques (lu le 23 décembre 2026). Les deux sites vendent des serveurs GPU sous cette même société.
+- Combien coûte une H100 chez Database Mart ?
+- Les données de plan de Database Mart donnent la Enterprise Dedicated H100 80GB à 2 599 $ par mois sur 1 mois, 2 399 $ sur 3 mois, 2 199 $ sur 12 mois et 2 099 $ sur 24 mois (lu le 23 décembre 2026). La carte de plan affiche la valeur sur 24 mois.
+- Où sont les serveurs GPU de Database Mart et que promet l\'hébergeur ?
+- Les 37 offres listées sont toutes aux États-Unis ; sa page des centres de données cite Dallas (Texas) et Kansas City (Missouri). Sa page SLA indique 99,9 % de disponibilité avec des crédits uniquement, et sa politique de confidentialité indique qu\'elle ne garantit pas la conformité à des cadres de 
+- Un modèle 70B en Q4_K_M demande environ 44 Go de VRAM selon l\'aide-mémoire VRAM de ce site : une carte de 48 Go est donc juste, et une carte de 80 Go (A100, H100) convient avec de la marge. C\'est un calcul de VRAM, pas une mesure de vitesse.
+- Qu\'a-t-on pu lire sur les offres GPU VPS de LumaDock ?
+- Rien. Ses pages officielles ont renvoyé une erreur HTTP 403 et n\'ont pas pu être lues ; PromptQuorum n\'affirme donc rien sur ses offres, prix, sites ou conditions. Lisez vous-même ses conditions et sa politique de remboursement.
+- Un serveur GPU coûte-t-il moins cher que des GPU cloud à l\'heure ?
+- Seulement si le GPU est occupé la plus grande partie du mois. Aux tarifs listés par Cherry Servers, le calcul de PromptQuorum situe le seuil à environ 584 à 590 heures par mois pour l\'A2, l\'A10 et l\'A40 et à environ 702 heures pour l\'A100 ; en dessous, la facturation à l\'heure coûte moins. Data
+- [Meilleurs fournisseurs de GPU cloud](/fr/power-local-llm/best-cloud-gpu-providers) — le hub auquel appartient cette page
+- [GPU cloud de Vultr, DigitalOcean et UpCloud](/fr/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU cloud régional à l\'heure
+- [Coût du GPU cloud par heure](/fr/prompt-bites/cloud-gpu-cost-per-hour) — comparaison des prix horaires
+- [Runpod contre Vast.ai : tarifs](/fr/prompt-bites/runpod-vs-vastai-pricing) — deux places de marché à l\'heure
+- [Calculateur acheter ou louer](/fr/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quand la location cesse d\'être rentable
+- [Combien de VRAM faut-il pour un LLM local](/fr/local-llms/how-much-vram-local-llm) — adapter la taille du modèle à une carte
+- [Comment installer Ollama](/fr/local-llms/how-to-install-ollama) — exécuter un modèle sur un serveur loué
+- [vLLM expliqué](/fr/power-local-llm/vllm-explained) — servir un modèle comme une API
+- Serveur GPU dédié 2026 : CUDO, Cherry Servers, Database Mart
+- Une comparaison de quatre hébergeurs de serveurs GPU d\'après leurs pages officielles, lues le 23 décembre 2026. CUDO Compute indique avoir fermé sa plateforme publique à la demande le 31 mars 2026 ; Cherry Servers liste une A100 80GB dès 2,160 $ l\'heure ; Database Mart (aussi vendu sous le nom GPU
+- Servidor GPU dedicado 2026: CUDO, Cherry Servers, Database Mart
+- Servidor GPU dedicado 2026: Cherry, Database Mart, CUDO
+- El alojamiento de servidores GPU consiste en alquilar una máquina GPU completa (dedicada, bare metal o GPU VPS) por un plazo fijo, en lugar de pagar por hora en uno de los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers). Esta página compara cuatro hosts a partir
+- Servidor GPU dedicado comparado: Cherry Servers A100 desde 2,160 $/h, Database Mart (GPU Mart) H100 desde 2.099 $/mes, CUDO solo clústeres de 128 GPU.
+- Servidores GPU dedicados en 2026: CUDO Compute indica que cerró su plataforma bajo demanda, Cherry Servers y Database Mart (GPU Mart) publican precios, LumaDock no se pudo leer.
+- Desarrolladores y equipos pequeños que quieren un servidor GPU de plazo fijo para inferencia o fine-tuning de LLM
+- **Según sus webs (leídas el 23 de diciembre de 2026), Cherry Servers lista la A100 80GB desde 2,160 $/h (en espera) y Database Mart (GPU Mart) la H100 80GB desde 2.099 $/mes a 24 meses.** CUDO Compute dice haber cerrado su servicio bajo demanda.
+- ¿Qué host de servidores GPU deberías usar: CUDO, Cherry Servers, Database Mart (GPU Mart) o LumaDock?
+- Según sus propias páginas, leídas el 23 de diciembre de 2026: Cherry Servers encaja con servidores dedicados por hora o a plazo fijo, con un plazo de reembolso de 15 días indicado en sus condiciones, pero la mayoría de los modelos GPU están en lista de espera. Database Mart, que también vende como G
+- CUDO Compute: plataforma bajo demanda cerrada el 31 de marzo de 2026 (su documentación)
+- Cherry Servers: A100 80GB desde 2,160 $/h (1.516,00 $/mes, lista de espera), A2 16GB desde 0,218 $/h; la página muestra euros por defecto, los valores en dólares vienen de su selector de moneda
+- Database Mart (GPU Mart): 37 planes GPU en EE. UU.; H100 80GB a 2.599 $/mes a 1 mes, 2.099 $/mes a 24 meses; RTX 5090 32GB VPS a 419 $/mes a 24 meses
+- LumaDock: las páginas oficiales devolvieron HTTP 403 y no se pudieron leer, así que no se afirma nada sobre sus planes
+- Todas las puntuaciones son valoraciones de PromptQuorum a partir de las páginas de los proveedores, no una prueba práctica de laboratorio
+- La documentación de CUDO Compute indica que su plataforma pública bajo demanda cerró el 31 de marzo de 2026, mientras que Cherry Servers y Database Mart (también vendido como GPU Mart) alquilan servidores GPU dedicados a precios publicados y las páginas de LumaDock no se pudieron leer.
+- Un host de servidores GPU te alquila una máquina entera con tarjeta gráfica por un periodo fijo, normalmente un mes o más, en lugar de facturar por hora. Eso encaja con un modelo que funciona todo el día. Encaja mal con un experimento corto, porque pagas el tiempo esté la GPU ocupada o no.
+- Guía rápida de decisión. Valoración de PromptQuorum a partir de las páginas de los proveedores, leídas el 23 de diciembre de 2026: Cherry Servers y Database Mart son las dos opciones aquí con precios publicados legibles; CUDO Compute es solo para clústeres grandes.
+- **Alquila un servidor GPU si:**
+- Tu modelo o API funciona la mayor parte del día, de modo que un precio mensual fijo supera la facturación por hora
+- Quieres un servidor dedicado, que Cherry Servers describe como una máquina privada con todo el hardware para un usuario
+- Quieres un proveedor con sedes en la UE (Cherry Servers lista Lituania, Estocolmo, Ámsterdam y Fráncfort; la página GPU no indica qué GPU está dónde)
+- Quieres una gran gama de GPU publicada con plazos mensuales (Database Mart lista 37 planes)
+- Necesitas una GPU durante unas horas; alquila por hora, consulta los [mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers)
+- Esperabas que CUDO Compute alquilara GPU sueltas bajo demanda: su documentación indica que la plataforma pública bajo demanda cerró el 31 de marzo de 2026
+- Necesitas entrega inmediata: la página GPU de Cherry Servers da tanto «hasta 24 horas» como «24 a 72 horas» según la región
+- Necesitas tratar tus datos con condiciones europeas de protección de datos: la política de privacidad de Database Mart indica que no declara cumplimiento de marcos de fuera de EE. UU. como el RGPD
+- Necesitas planes y precios de LumaDock: sus páginas oficiales no se pudieron leer
+- **Valoración de PromptQuorum a partir de las páginas oficiales de cada proveedor, leídas el 23 de diciembre de 2026. No es una prueba práctica de laboratorio; PromptQuorum no alquiló ni midió estos servidores.** Las notas pesan la idoneidad para quien quiere ejecutar un LLM en un servidor GPU alquil
+- Facilidad de puesta en marcha
+- 6/10, FAQ y términos leídos
+- Total (solo criterios puntuados)
+- Valoración de PromptQuorum, no una prueba práctica de laboratorio. La fiabilidad (disponibilidad, velocidad de red, rendimiento real) no se midió y por eso carece de nota; la página de SLA de Database Mart se leyó, pero un texto de SLA es una promesa, no una prueba. El total (solo criterios puntuado
+- CUDO Compute: según su [documentación](https://docs.cudocompute.com/), plataforma bajo demanda cerrada el 31 de marzo de 2026; clústeres desde 128 GPU, sin precios
+- Cherry Servers: las tarifas GPU «desde» van de 0,218 $/h (A2) a 2,160 $/h (A100) en su selector en dólares; la mayoría de los modelos están en lista de espera; sus condiciones dan un plazo de reembolso de 15 días, con requisitos
+- Database Mart (GPU Mart): 37 planes GPU, solo EE. UU., precios mensuales con plazos de 1, 3, 12 y 24 meses; la H100 cuesta 2.599 $/mes a 1 mes y 2.099 $/mes a 24 meses
+- Con las tarifas listadas por Cherry, el precio mensual solo supera a la facturación por hora a partir de unas 584 a 590 horas al mes en la mayoría de las tarjetas (702 en la A100), cálculo de PromptQuorum
+- LumaDock: planes y precios no tratados porque sus páginas oficiales devolvieron HTTP 403 y no se pudieron leer
+- Un modelo de 70B en Q4 necesita unos 44 GB de VRAM según la [guía rápida de VRAM](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de este sitio, así que le sirve una tarjeta de 48 GB o de 80 GB
+- Los precios vienen de cada página oficial, leída el 23 de diciembre de 2026, y cambian con frecuencia
+- **Elige Cherry Servers para servidores dedicados por hora o a plazo fijo con GPU opcional, en un proveedor con sedes en la UE (no se indica qué sede aloja cada GPU), y Database Mart (también vendido como GPU Mart) para una gran gama de GPU publicada (37 planes) con plazos mensuales en EE. UU.** Ambo
+- **Un host de servidores GPU te da una máquina por un periodo fijo, en vez de una porción horaria de un grupo compartido.** El intercambio: flexibilidad por una tarifa plana más baja. Para el lado horario de la comparación, consulta la tabla del [coste de GPU en la nube por hora](/es/prompt-bites/clo
+- **Servidor dedicado:** una máquina física entera para ti, sin virtualización. Cherry Servers describe cada servidor como una máquina privada con todo el hardware para un usuario.
+- **GPU VPS:** una máquina virtual con una GPU asociada. Database Mart lista ocho planes GPU VPS, de una RTX 5060 de 8 GB a una RTX Pro 6000 de 96 GB.
+- **Clúster:** muchas GPU conectadas y operadas por el proveedor. CUDO Compute vende esto, desde 128 GPU.
+- **Modelo de facturación:** Cherry Servers lista facturación por hora y a plazo fijo. Database Mart lista plazos de 1, 3, 12 y 24 meses, y el precio mensual baja cuanto más largo es el plazo. Comprueba el plazo mínimo de cada plan: sus planes VPS RTX Pro 4000, 5000 y 6000 solo existen a 3, 12 y 24 me
+- **Entrega:** la página GPU de Cherry Servers dice «hasta 24 horas» en un sitio y «24 a 72 horas según la región preferida» en otro, mientras que su página de inicio anuncia despliegues en 12 minutos para servidores preconfigurados. Database Mart anuncia en general un despliegue de 15 minutos, sin ti
+- **Costes más allá de la tarifa principal:** la página de planes de Database Mart indica una cuota de instalación única de 39 $ en los complementos; Hetzner, una alternativa más abajo, cobra una cuota de instalación en los servidores GPU de su página de precios GPU. Las páginas GPU de Cherry Servers 
+- Precios: lo que lista cada host
+- **Cada cifra de abajo viene de la página del propio proveedor, leída el 23 de diciembre de 2026, en USD.** Cherry Servers muestra euros por defecto y guarda valores en dólares tras su selector de moneda; la tabla usa los valores en dólares y los puntos de abajo dan los precios en euros. Las tarifas 
+- 2,160 $/h, 1.516,00 $/mes, lista de espera
+- 0,733 $/h, 432,26 $/mes, lista de espera
+- 0,474 $/h, 277,13 $/mes, lista de espera
+- 419 $/mes (24 m), 539 $ (1 m)
+- 649 $/mes (24 m), 749 $ (3 m)
+- 409 $/mes (24 m), 549 $ (1 m)
+- 1.559 $/mes (24 m), 1.699 $ (1 m)
+- 2.099 $/mes (24 m), 2.599 $ (1 m)
+- Cherry Servers en su vista predeterminada en euros: A100 80GB desde 2,019 €/h o 1.416,82 €/mes, A40 0,685 €/h o 403,98 €/mes, A10 0,443 €/h o 259,00 €/mes, A2 0,204 €/h o 119,00 €/mes. De estas cuatro, solo la A2 muestra «Configure Server»; las otras tres muestran «Join waiting list».
+- Cherry Servers también lista tres servidores base con GPU opcional (AMD Ryzen 7700X, AMD EPYC 7402P e Intel Gold 6230R), cada uno desde 0,272 €/h o 135,15 €/mes (0,291 $/h, 144,61 $/mes); el Ryzen admite hasta 1 GPU y el EPYC hasta 2.
+- Database Mart también lista planes multi-GPU, por ejemplo 2x RTX 4090 a 729 $/mes, 2x RTX 5090 a 859 $/mes y 4x A100 40GB a 1.899 $/mes a 24 meses. Algunos otros planes de la página muestran un precio de oferta con el precio anterior tachado; confirma el plazo antes de comparar.
+- Hora frente a mes con las tarifas listadas por Cherry (cálculo de PromptQuorum): la A100 a 2,160 $/h durante 730 horas serían 1.576,80 $, frente a 1.516,00 $ listados al mes; un mes fijo ahorra así un 4 % aproximadamente. En la A2, la A10 y la A40, el precio mensual ronda el 80 % de 730 horas factur
+- GPU Mart es una marca de Database Mart LLC según gpu-mart.com; los planes de [databasemart.com](https://www.databasemart.com/gpu-server) y de [gpu-mart.com](https://www.gpu-mart.com/) pertenecen, por tanto, a la misma empresa.
+- LumaDock: no se da precio porque las páginas oficiales devolvieron HTTP 403 y no se pudieron leer; consulta [lumadock.com](https://lumadock.com/) directamente.
+- CUDO Compute no lista precios; una entrada antigua del blog de CUDO, anterior al cierre de la plataforma, no se usa como precio actual.
+- Qué modelos caben en estas GPU
+- **La VRAM decide el tamaño del modelo, y la [guía rápida de VRAM](/es/prompt-bites/deepseek-r1-distill-vram-cheatsheet) de este sitio sitúa las destilaciones de DeepSeek-R1 en unos 9,5 GB (14B), 20,5 GB (32B) y 44 GB (70B) con la cuantización Q4_K_M.** Esas cifras son los pesos más un pequeño margen
+- Valoración de PromptQuorum a partir de aritmética de VRAM, no un benchmark medido: no se da ninguna cifra de tokens por segundo porque PromptQuorum no probó estos servidores.
+- Dos tarjetas de 24 GB no se comportan como una de 48 GB: el modelo debe repartirse entre las GPU, lo que añade trabajo de configuración. Un modelo mayor que la VRAM puede desbordarse a la memoria del sistema en algunos motores, lo que ralentiza la generación; PromptQuorum no midió cuánto.
+- **Un servidor GPU de plazo fijo encaja con cargas que funcionan durante mucho tiempo; un experimento corto sale más barato por hora en otro sitio.**
+- **Ejecuciones largas de fine-tuning:** trabajos de varios días en una sola tarjeta de 48 GB a 96 GB, donde la facturación por hora también se acumularía.
+- **GPU privada para pruebas sensibles:** una máquina entera para un cliente, como Cherry Servers describe sus servidores dedicados (no es una garantía de protección de datos, consulta Riesgo y confianza).
+- **Entrenamiento en clústeres grandes:** el caso principal en que aplica CUDO Compute, desde 128 GPU mediante su proceso comercial.
+- **No encaja:** unas pocas horas de GPU o una ráfaga de trabajos en paralelo; los proveedores por hora sirven mejor. Un servidor detenido que sigue facturando es la sorpresa habitual; comprueba qué cobra cada plan en reposo.
+- **Solo hechos, de las páginas de los propios proveedores leídas el 23 de diciembre de 2026.** PromptQuorum no probó la disponibilidad ni el soporte, y no leyó todas las páginas del sitio de cada proveedor.
+- **Reembolsos, Cherry Servers:** según sus condiciones de servicio, un cliente que ha cumplido las condiciones puede solicitar un reembolso en los 15 días posteriores a un pedido, y Cherry se compromete a pagarlo en 7 días, menos cuotas de instalación, componentes fuera de estándar y licencias de ter
+- **Facturación, Cherry Servers:** facturación por hora y a plazo fijo; más de 20 métodos de pago, incluidas criptomonedas; los reembolsos vuelven en la moneda pagada. Sus condiciones indican que los servidores más baratos para clientes nuevos que pagan en cripto requieren verificación de identidad o 
+- **SLA y créditos, Database Mart:** su página de SLA indica 99,9 % de disponibilidad de red y plataforma; la compensación es un crédito de servicio (tres veces la indisponibilidad adicional definida, limitado al cargo mensual del servicio afectado), aplicado solo a facturas futuras y jamás pagado en 
+- **Facturación, CUDO Compute:** no se publican precios; sus condiciones de servicio indican que rige la ley de Inglaterra y Gales salvo pacto en contrario, con compromisos fijados en el formulario de pedido o en documentos de SLA. La página de SLA no se leyó.
+- **Dónde está el hardware:** la página de inicio de Cherry Servers lista Lituania, Ámsterdam, Chicago, Singapur, Estocolmo, Fráncfort y Tokio, mientras que su página GPU muestra solo una bandera de Lituania; la página de centros de datos de Database Mart lista Dallas (Texas) y Kansas City (Misuri), s
+- **Empresa y ley, Cherry Servers:** sus condiciones nombran a UAB «Cherry servers», empresa lituana con domicilio en Šiauliai, bajo ley lituana con arbitraje en Vilna (salvo para consumidores).
+- **Tratamiento de datos, Cherry Servers:** indica que cada servidor es una máquina privada, con protección DDoS por defecto y almacenamiento de copias de seguridad en su página GPU; sus condiciones de servicio dicen, sin embargo, que Cherry Servers no ofrece servicios de copia de seguridad y que las 
+- **Tratamiento de datos, Database Mart:** su política de privacidad indica que Database Mart LLC es una empresa estadounidense que opera bajo la ley de EE. UU., que no declara cumplimiento de marcos de protección de datos de fuera de EE. UU. como el RGPD y que no ofrece adendas de tratamiento de dato
+- **Tratamiento de datos, CUDO Compute:** indica en su [página de clústeres](https://www.cudocompute.com/products/clusters) operaciones alineadas con el RGPD («GDPR-aligned») y residencia de datos soberana impuesta (declaraciones del proveedor, no verificadas por PromptQuorum; que tu uso cumpla el RGP
+- **LumaDock:** sus páginas no se pudieron leer (HTTP 403), así que aquí no se trata su manejo de datos, sedes ni reembolsos. Lee sus condiciones tú mismo antes de trasladar datos allí.
+- No pongas datos regulados ni personales en ningún host hasta haber leído su política de privacidad y sus condiciones de tratamiento de datos. Esto no es asesoramiento jurídico.
+- **El alojamiento de plazo fijo cambia flexibilidad por un precio plano.**
+- Cherry Servers: facturación por hora o a plazo fijo, sedes de la UE listadas (ubicación de la GPU sin indicar), plazo de reembolso de 15 días en sus condiciones
+- Database Mart (GPU Mart): 37 planes GPU publicados de la RTX 5060 a la H100, con pedido en línea y un SLA de 99,9 % indicado
+- Servidores dedicados: Cherry Servers describe cada uno como una máquina privada para un cliente
+- Un coste mensual fijo encaja con un modelo siempre activo
+- Cherry Servers: la mayoría de los modelos GPU listados muestran lista de espera, y la entrega va de «hasta 24 horas» a «24 a 72 horas» según la región
+- Database Mart: solo sedes en EE. UU., sin declaración de RGPD en su política de privacidad, y la compensación del SLA son créditos, no dinero
+- CUDO Compute: indica que cerró su plataforma pública bajo demanda el 31 de marzo de 2026; clústeres desde 128 GPU
+- LumaDock: páginas no legibles
+- Pagar horas de inactividad si la GPU no está ocupada
+- **Comprueba el precio actual y el plazo mínimo en la página del proveedor antes de pedir.**
+- 2. Abre la página del proveedor y comprueba la GPU exacta, la sede y el plazo mínimo.
+- 3. Cherry Servers: las GPU con lista de espera requieren apuntarte a ella; los modelos con «Configure Server» se pueden pedir.
+- 4. Database Mart: elige un plan y un plazo; el precio mensual cambia con el plazo.
+- 5. CUDO Compute: rellena el formulario de solicitud de la página de clústeres; espera una conversación comercial.
+- 6. LumaDock: abre el sitio y comprueba tú mismo el plan, el precio, la sede y las condiciones de reembolso.
+- **Si un plazo fijo no encaja, hay opciones por hora, nubes mayores y la compra de hardware.**
+- **Servidores GPU dedicados de Hetzner:** según [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), leído el 23 de diciembre de 2026, el GEX45 (RTX PRO 4000, 24 GB) cuesta 214,00 €/mes más 209,00 € de instalación y el GEX63 (RTX PRO 6000, 96 GB) 999,00 €/mes más 999,00 € de instal
+- **GPU en la nube por hora con un proveedor regional:** [GPU cloud de Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **Precios por hora de un marketplace:** [reseña de Vast.ai](/es/power-local-llm/vast-ai-review).
+- **Alquilar o comprar:** [alquilar GPU en la nube o comprar on-prem](/es/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **Más de una tarjeta:** [LLM locales multi-GPU](/es/local-llms/multi-gpu-local-llms).
+- **PromptQuorum no alquiló, midió ni probó en la práctica ningún servidor de esta página.** Todo se lee de las páginas oficiales de los proveedores el 23 de diciembre de 2026.
+- **Indicado por el proveedor:** modelos de GPU, precios, condiciones de facturación, sedes, reembolsos, SLA y declaraciones de seguridad, leídos en [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) y [CUDO Compute](https://
+- **No leído:** LumaDock, cuyas páginas oficiales devolvieron HTTP 403, la página de SLA de CUDO Compute y las condiciones de servicio de Database Mart, que devolvieron un 404.
+- **Valoración de PromptQuorum:** la puntuación, el cálculo hora frente a mes, la tabla de ajuste de VRAM (aritmética a partir de la guía rápida de este sitio) y la guía de comprar o evitar.
+- **No medido:** disponibilidad, velocidad de red, tiempo de respuesta del soporte y tokens por segundo.
+- ¿CUDO Compute sigue alquilando GPU por hora?
+- La documentación de CUDO Compute indica que su plataforma pública bajo demanda cerró el 31 de marzo de 2026, y su página de clústeres dice que los despliegues empiezan en 128 GPU mediante un formulario de solicitud (leído el 23 de diciembre de 2026).
+- ¿Cuánto cuesta un servidor GPU de Cherry Servers?
+- Según su página, leída el 23 de diciembre de 2026, Cherry Servers lista tarifas «desde» de 2,160 $/h (1.516,00 $/mes) para una A100 80GB, 0,733 $/h para una A40 48GB, 0,474 $/h para una A10 24GB y 0,218 $/h para una A2 16GB en su selector en dólares; la vista predeterminada está en euros. Varios mod
+- ¿Dónde están los centros de datos de Cherry Servers y qué tan rápida es la entrega?
+- La página de inicio de Cherry Servers lista Lituania, Ámsterdam, Chicago, Singapur, Estocolmo, Fráncfort y Tokio; la página GPU muestra solo Lituania y no indica qué GPU está dónde. Para la entrega da tanto «hasta 24 horas» como «24 a 72 horas según la región preferida».
+- ¿Cherry Servers ofrece garantía de devolución del dinero?
+- Según sus condiciones de servicio, un cliente que ha cumplido las condiciones puede solicitar un reembolso en los 15 días posteriores a un pedido, menos cuotas de instalación, componentes fuera de estándar y licencias de terceros; las condiciones excluyen reembolso del plazo prepagado restante, salv
+- ¿GPU Mart es lo mismo que Database Mart?
+- Según gpu-mart.com, GPU Mart es una marca de Database Mart LLC, empresa fundada en 2005 con dirección en League City (Texas), y databasemart.com la lista entre sus marcas (leído el 23 de diciembre de 2026). Ambos sitios venden servidores GPU bajo esa misma empresa.
+- Los datos de plan de Database Mart dan la Enterprise Dedicated H100 80GB a 2.599 $ al mes a 1 mes, 2.399 $ a 3 meses, 2.199 $ a 12 meses y 2.099 $ a 24 meses (leído el 23 de diciembre de 2026). La tarjeta del plan muestra la cifra a 24 meses.
+- ¿Dónde están los servidores GPU de Database Mart y qué promete el proveedor?
+- Los 37 planes listados están todos en EE. UU.; su página de centros de datos nombra Dallas (Texas) y Kansas City (Misuri). Su página de SLA indica 99,9 % de disponibilidad con créditos como única compensación, y su política de privacidad dice que no declara cumplimiento de marcos de protección de da
+- ¿Puede un servidor GPU alquilado ejecutar un modelo de 70B?
+- Un modelo de 70B en Q4_K_M necesita unos 44 GB de VRAM según la guía rápida de VRAM de este sitio, así que una tarjeta de 48 GB va justa y una de 80 GB (A100, H100) cabe con margen. Es aritmética de VRAM, no una medición de velocidad.
+- ¿Qué se pudo leer sobre los planes GPU VPS de LumaDock?
+- Nada. Sus páginas oficiales devolvieron HTTP 403 y no se pudieron leer, así que PromptQuorum no afirma nada sobre sus planes, precios, sedes o condiciones. Lee tú mismo sus condiciones y su política de reembolso.
+- ¿Un servidor GPU sale más barato que las GPU en la nube por hora?
+- Solo si la GPU está ocupada la mayor parte del mes. Con las tarifas listadas por Cherry Servers, el cálculo de PromptQuorum sitúa el punto de equilibrio en unas 584 a 590 horas al mes para la A2, la A10 y la A40 y en unas 702 horas para la A100; por debajo, la facturación por hora cuesta menos. Data
+- [Mejores proveedores de GPU en la nube](/es/power-local-llm/best-cloud-gpu-providers) — el hub al que pertenece esta página
+- [GPU cloud de Vultr, DigitalOcean y UpCloud](/es/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU en la nube regional por hora
+- [Coste de GPU en la nube por hora](/es/prompt-bites/cloud-gpu-cost-per-hour) — comparación de precios por hora
+- [Runpod frente a Vast.ai: precios](/es/prompt-bites/runpod-vs-vastai-pricing) — dos marketplaces por hora
+- [Calculadora comprar o alquilar](/es/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — cuándo alquilar deja de compensar
+- Servidor GPU dedicado 2026: CUDO, Cherry Servers, Database Mart
+- Una comparación de cuatro hosts de servidores GPU a partir de sus páginas web, leídas el 23 de diciembre de 2026. CUDO Compute indica que cerró su plataforma pública bajo demanda el 31 de marzo de 2026; Cherry Servers lista una A100 80GB desde 2,160 $ la hora; Database Mart (también vendido como GPU
+- 専用GPUサーバーホスティング2026：CUDO、Cherry Servers、Database Mart
+- GPUサーバー ホスティング 2026：CUDO Compute
+- GPUサーバーホスティングとは、GPUマシン1台を固定期間で借りる方式です。[おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)のように1時間ごとに支払う方式とは異なります。このページでは、2026年12月23日に読み取った各社の公式ページをもとに、CUDO Compute、Cherry Servers、Database Mart（公式サイトによるとGPU Martは同社のブランドの1つ）、LumaDockの4社を比べます。結果は一様ではありません。CUDO Computeは、公開オンデマンドプラットフォームを20
+- GPUサーバーホスティングを比較。Cherry ServersはA100が1時間2.160ドルから、Database Mart（GPU Mart）はH100が月2,099ドルから。CUDOは128GPU以上向けです。
+- 専用GPUサーバー2026：CUDO Computeは公開オンデマンド終了と表示、Cherry ServersとDatabase Mart（GPU Mart）は料金を公開、LumaDockは読み取れませんでした。
+- LLMの推論やファインチューニング用に、期間固定のGPUサーバーを探している開発者と小規模チーム
+- **各社の公式ページ（2026年12月23日に読み取った内容）によると、Cherry ServersはA100 80GBを1時間2.160ドルから（順番待ち）、Database Mart（GPU Martとしても販売）はH100 80GBを24か月契約で月2,099ドルから掲載しています。** CUDO Computeはオンデマンドを終了したと述べています。
+- GPUサーバーホストはどれを選ぶべきか：CUDO、Cherry Servers、Database Mart（GPU Mart）、LumaDock？
+- 各社の公式ページ（2026年12月23日に読み取った内容）によると、Cherry Serversは時間課金または期間固定の専用サーバー向けで、利用規約に15日間の返金申請期間がありますが、ほとんどのGPUは順番待ちです。Database Mart（GPU Martとしても販売）は37のGPUプラン（RTX 5060からH100まで、米国のみ）を月額契約で掲載し、SLAページは稼働率99.9%を示しますが、補償はクレジットのみです。CUDO Computeは公開オンデマンドプラットフォームを2026年3月31日に終了したと述べており、128GPU以上のクラスター向けです。LumaDockのページ
+- CUDO Compute：公開オンデマンドは2026年3月31日に終了（ドキュメント）、クラスターは128GPUから
+- Cherry Servers：A100 80GBは1時間2.160ドルから（月1,516.00ドル、順番待ち）、A2 16GBは1時間0.218ドルから。ページの初期表示はユーロで、ドル表記は通貨切替の値です
+- Database Mart（GPU Mart）：米国に37のGPUプラン。H100 80GBは1か月契約で月2,599ドル、24か月契約で月2,099ドル。RTX 5090 32GB VPSは24か月契約で月419ドル
+- LumaDock：公式ページがHTTP 403を返し読み取れなかったため、プランについては何も述べません
+- スコアはすべて各社の公式ページに基づくPromptQuorumの評価で、ラボでの実機テストではありません
+- CUDO Computeのドキュメントは公開オンデマンドプラットフォームを2026年3月31日に終了したと述べており、Cherry ServersとDatabase Mart（GPU Martとしても販売）は公開料金で専用GPUサーバーを貸し出し、LumaDockのページは読み取れませんでした。
+- GPUサーバーホストは、グラフィックスカード付きのマシン1台を、時間課金ではなく月単位以上の固定期間で貸します。1日中動かすモデルには合います。短い実験には向きません。GPUが使われていなくても期間分の料金がかかるためです。
+- 簡易ガイドです。2026年12月23日に読み取った各社の公式ページに基づくPromptQuorumの評価では、料金が読めるのはCherry ServersとDatabase Martの2社で、CUDO Computeは大規模クラスター専用です。
+- モデルやAPIが1日の大半動いていて、月額固定が時間課金より安くなる
+- 専用サーバーが欲しい。Cherry Serversは、1ユーザーが全ハードウェアを使えるプライベートなマシンと説明しています
+- EU拠点のプロバイダーが欲しい（Cherry Serversはリトアニア、ストックホルム、アムステルダム、フランクフルトを掲載。どのGPUがどこにあるかはGPUページに記載なし）
+- 月額契約で選べるGPUの幅が広いホストが欲しい（Database Martは37プランを掲載）
+- GPUが数時間だけ必要。時間単位のレンタルを選んでください。[おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)を参照
+- CUDO Computeで単体GPUをオンデマンドで借りられると期待していた。ドキュメントによると公開オンデマンドは2026年3月31日に終了しています
+- すぐに使いたい。Cherry ServersのGPUページは、地域によって「最大24時間」と「24〜72時間」の両方を記載しています
+- データをEUのデータ保護条件で扱う必要がある。Database Martのプライバシーポリシーは、GDPRなど米国外の枠組みへの適合を表明しないと述べています
+- LumaDockのプランと料金が必要。公式ページは読み取れませんでした
+- **2026年12月23日に読み取った各社の公式ページに基づくPromptQuorumの評価です。ラボでの実機テストではなく、PromptQuorumはこれらのサーバーを借りたり計測したりしていません。** LLMをレンタルGPUサーバーで動かしたい人への適合度で採点しているため、クラスター専用の販売元はセルフサービス系の項目で低くなります。LumaDockは公式ページが読み取れなかったため採点していません。
+- PromptQuorumの評価であり、ラボでの実機テストではありません。信頼性（稼働率、ネットワーク速度、実測スループット）は計測していないため採点していません。Database MartのSLAページは読みましたが、SLAの文面は約束であって実績の証拠ではありません。総合（採点した項目のみ）は、採点した項目の平均を丸めた値です。CUDOとDatabase Martは4項目（サポート／ドキュメントは評価なし）、Cherryは5項目です。
+- CUDO Compute：[ドキュメント](https://docs.cudocompute.com/)によると公開オンデマンドは2026年3月31日に終了。クラスターは128GPUから問い合わせフォーム経由で、料金は非公開
+- Cherry Servers：GPUの「from」料金は、ドル表示の切替でA2の1時間0.218ドルからA100の2.160ドルまで。ほとんどのモデルが順番待ちで、規約には条件付きの15日間の返金申請期間あり
+- Database Mart（GPU Mart）：37のGPUプラン、米国のみ。1・3・12・24か月の契約期間ごとの月額。H100は1か月契約で月2,599ドル、24か月契約で月2,099ドル
+- Cherryの掲載料金で計算すると、月額が時間課金より安くなるのは、多くのカードで月およそ584〜590時間以上（A100は702時間以上）の場合です（PromptQuorumの計算）
+- LumaDock：公式ページがHTTP 403を返して読み取れなかったため、プランと料金は扱っていません
+- 70BモデルのQ4は、このサイトの[VRAM早見表](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)によると約44GBのVRAMが必要なので、48GBまたは80GBのカードで動きます
+- 料金は2026年12月23日に読み取った各公式ページの値で、頻繁に変わります
+- **時間課金または期間固定の専用サーバーでGPUを任意で付けたいならEU拠点のあるCherry Servers（どの拠点にどのGPUがあるかは記載なし）、広いGPUの選択肢（37プラン）を米国の月額契約で借りたいならDatabase Mart（GPU Martとしても販売）です。** どちらも料金を公開し、営業との話し合いなしで開発者が注文できます。利用規約によると、Cherry Serversは注文から15日以内の返金申請を受け付けますが、A100、A40、A10、A16は順番待ちの表示です。Database MartはH100とRTX Pro 6000 96GBまで掲載し、プランデータでは
+- **GPUサーバーホストは、共有プールの1時間分ではなく、マシン1台を固定期間で貸します。** 柔軟性と引き換えに、月額を安く抑える方式です。時間課金側の比較は、[クラウドGPUの1時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)の表を参照してください。
+- **専用サーバー：** 物理マシン1台を仮想化なしで占有します。Cherry Serversは、各サーバーを1ユーザー用に全ハードウェアを使えるプライベートなマシンと説明しています。
+- **GPU VPS：** GPUを割り当てた仮想マシンです。Database MartはRTX 5060 8GBからRTX Pro 6000 96GBまで、8つのGPU VPSプランを掲載しています。
+- **クラスター：** 多数のGPUを接続してプロバイダーが運用します。CUDO Computeが販売しており、128GPUからです。
+- **課金方式：** Cherry Serversは時間課金と期間固定を掲載しています。Database Martは1・3・12・24か月の契約期間を掲載し、期間が長いほど月額が下がります。プランごとの最短期間を確認してください。RTX Pro 4000、5000、6000のVPSプランは3・12・24か月契約のみです。
+- **提供までの時間：** Cherry ServersのGPUページは、ある箇所では「最大24時間」、別の箇所では「希望の地域によって24〜72時間」と記載し、トップページでは構成済みサーバーの12分デプロイを宣伝しています。Database Martは全体として最短15分のデプロイを宣伝していますが、プラン別の時間はありません。
+- **表示料金以外の費用：** Database Martのプランページには、アドオンに1回限り39ドルのセットアップ費用の記載があります。後述の代替サービスのHetznerは、GPU料金ページのGPUサーバーにセットアップ費用がかかります。Cherry ServersとDatabase MartのGPUページは、料金に消費税が含まれるかを示していないため、注文前に請求総額を調べてください。
+- **以下の数値はすべて、2026年12月23日に読み取ったプロバイダー自身のページに基づくUSD建てです。** Cherry Serversは初期表示がユーロで、通貨切替の裏にドルの値があります。表はドルの値を使い、下の項目にユーロ料金を載せています。Cherryの料金は「from」価格です。Database Martのプランデータは契約期間（1・3・12・24か月）ごとの月額を載せており、プランカードの価格は24か月契約の値に一致します。表は24か月契約の価格を先に、1か月契約の価格を後に示します。他のホストとの時間単位のレンタル比較は、[RunpodとVast.aiの料金比較](/ja/p
+- $2.160/時、$1,516.00/月、順番待ち
+- $1,559/月（24か月）、$1,699（1か月）
+- $2,099/月（24か月）、$2,599（1か月）
+- Cherry Serversの初期表示（ユーロ）：A100 80GBは1時間2.019ユーロまたは月1,416.82ユーロから、A40は1時間0.685ユーロまたは月403.98ユーロ、A10は1時間0.443ユーロまたは月259.00ユーロ、A2は1時間0.204ユーロまたは月119.00ユーロ。この4つのうち「Configure Server」と表示されるのはA2のみで、残り3つは「Join waiting list」です。
+- Cherry ServersはGPUを任意で付けられるベースサーバー3種（AMD Ryzen 7700X、AMD EPYC 7402P、Intel Gold 6230R）も掲載しており、いずれも1時間0.272ユーロまたは月135.15ユーロから（0.291ドル/時、144.61ドル/月）。Ryzenは最大1GPU、EPYCは最大2GPUです。
+- Database MartはマルチGPUプランも掲載しています。例として、24か月契約で2x RTX 4090が月729ドル、2x RTX 5090が月859ドル、4x A100 40GBが月1,899ドルです。ページには旧価格に取り消し線を付けたセール価格のプランもあるため、比較の前に契約期間を確認してください。
+- Cherryの掲載料金での時間課金と月額の比較（PromptQuorumの計算）：A100を1時間2.160ドルで730時間使うと1,576.80ドルで、掲載の月額1,516.00ドルとの差は約4%です。A2、A10、A40では、月額は730時間分の約80%です。したがって月額が有利になるのは、これらのカードで月およそ584〜590時間以上、A100で702時間以上の場合です。
+- gpu-mart.comによると、GPU MartはDatabase Mart LLCのブランドです。[databasemart.com](https://www.databasemart.com/gpu-server)と[gpu-mart.com](https://www.gpu-mart.com/)のプランは同じ会社のものです。
+- LumaDock：公式ページがHTTP 403を返して読み取れなかったため、料金は記載しません。[lumadock.com](https://lumadock.com/)を直接ご覧ください。
+- CUDO Computeは料金を掲載していません。プラットフォーム終了前の古いCUDOブログ記事は、現在の料金としては使っていません。
+- **モデルの大きさはVRAMで決まります。このサイトの[VRAM早見表](/ja/prompt-bites/deepseek-r1-distill-vram-cheatsheet)では、DeepSeek-R1の蒸留モデルはQ4_K_M量子化で約9.5GB（14B）、20.5GB（32B）、44GB（70B）です。** これは重みに少しの余裕を加えた値で、長いコンテキストにはさらに必要です。一般的な考え方は[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)をご覧ください。
+- VRAMの計算に基づくPromptQuorumの評価で、実測のベンチマークではありません。PromptQuorumはこれらのサーバーをテストしていないため、トークン毎秒の数値は載せていません。
+- 借りたサーバーはローカルマシンと同じソフトウェアを動かします。先にモデルを試すなら[Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama)、共有APIサーバーなら[vLLMの解説](/ja/power-local-llm/vllm-explained)を参照してください。
+- 24GBのカード2枚は48GBのカード1枚と同じには動きません。モデルをGPU間で分割する必要があり、設定の手間が増えます。VRAMより大きいモデルは、ランタイムによってはシステムメモリにあふれて生成が遅くなります。どの程度遅くなるかはPromptQuorumは測っていません。
+- **期間固定のGPUサーバーは長時間動かす用途に向きます。短い実験は他社の時間課金のほうが安く済みます。**
+- **常時稼働の推論API：** 14Bから70Bのモデルで社内ツールを1日中動かす用途。月額固定なら費用を見通しやすくなります。
+- **長時間のファインチューニング：** 48GBから96GBのカード1枚で数日かかるジョブ。時間課金でも費用がかさむ用途です。
+- **機密性のあるテスト用のプライベートGPU：** Cherry Serversが専用サーバーについて述べるように、1顧客でマシン1台を使えます（データ保護の保証ではありません。リスクと信頼性を参照）。
+- **大規模クラスターでの学習：** CUDO Computeが当てはまる主な用途で、営業窓口を通じて128GPU以上から。
+- **向かない用途：** 数時間のGPU利用や、並列ジョブの急増。時間課金のプロバイダーのほうが適しています。停止してもサーバーに課金が続くのはよくある落とし穴なので、各プランが停止中にどう課金するかを調べてください。
+- **2026年12月23日に読み取った各社の公式ページに基づく事実のみです。** PromptQuorumは稼働率とサポートをテストしておらず、各社サイトのすべてのページを読んだわけではありません。
+- **返金、Cherry Servers：** 利用規約によると、規約に違反していない顧客は注文から15日以内に返金を申請でき、Cherryは7日以内に支払うとしています。ただしセットアップ費用、特別仕様の部品、第三者ライセンスは差し引かれます。残りの前払い固定期間は、書面で別段の合意がない限り返金されないと記載されています。トップページは15日間の返金保証を宣伝していますが、GPUページには記載がありません。
+- **課金、Cherry Servers：** 時間課金と期間固定。暗号資産を含む20種類以上の支払い方法。返金は支払った通貨で戻ります。規約によると、暗号資産で支払う新規顧客向けの最安サーバーには、本人確認または100ユーロのチャージが必要です。
+- **SLAとクレジット、Database Mart：** SLAページはネットワークとプラットフォームの稼働率99.9%を示しています。補償はサービスクレジット（定義された追加ダウンタイムの3倍、対象サービスの月額料金が上限）で、将来の請求にのみ適用され現金では払われません。申請は営業日8日以内です。定期メンテナンスや顧客が構成したAI/MLワークロードなどが除外されています。プランページに返金ポリシーの記載はなく、利用規約ページは404を返しました。
+- **課金、CUDO Compute：** 料金は公開されていません。利用規約によると、別段の合意がなければイングランド・ウェールズ法が適用され、約束事項は注文書またはSLA文書で定めるとされています。SLAページは読んでいません。
+- **ハードウェアの所在：** Cherry Serversのトップページはリトアニア、アムステルダム、シカゴ、シンガポール、ストックホルム、フランクフルト、東京を掲載していますが、GPUページに表示されるのはリトアニアの旗のみです。Database Martのデータセンターのページはテキサス州ダラスとミズーリ州カンザスシティを掲載し、ティア等級や認証の記載はありません。CUDO Computeは北米、欧州、英国、中東・北アフリカにISO 27001認証施設があると述べています。
+- **会社と準拠法、Cherry Servers：** 規約はシャウレイに登記上の所在地を置くリトアニアの会社UAB「Cherry servers」を挙げ、リトアニア法に基づきビリニュスで仲裁を行うとしています（消費者を除く）。
+- **データの扱い、Cherry Servers：** 各サーバーはプライベートなマシンで、DDoS保護が標準で付き、GPUページにバックアップ用ストレージの記載があります。一方、利用規約はCherry Serversがバックアップサービスを提供せず、バックアップは顧客の責任だと述べています。ご自身のサーバーにどちらが当てはまるかを確かめてください。
+- **データの扱い、Database Mart：** プライバシーポリシーによると、Database Mart LLCは米国法に基づいて運営される米国の会社で、GDPRなど米国外のデータ保護の枠組みへの適合は表明せず、データ処理契約も提供しません。顧客のコンテンツをマーケティング目的で第三者に販売・貸与・共有することはなく、サポート、違反対応、法的要請の場合を除いてアクセスしないと述べています。
+- **データの扱い、CUDO Compute：** [クラスターのページ](https://www.cudocompute.com/products/clusters)で、GDPRに沿った運用とデータ所在地の主権の徹底を述べています（ベンダーの自己申告でPromptQuorumは検証していません。GDPRに適合するかは、あなた自身のデータ管理者としての義務によります）。
+- **LumaDock：** ページは読み取れなかった（HTTP 403）ため、データの扱い、拠点、返金については何も述べません。データを移す前に、ご自身で規約をお読みください。
+- 規制対象データや個人データは、プライバシーポリシーとデータ処理条件を読むまでどのホストにも置かないでください。これは法的助言ではありません。
+- **期間固定のホスティングは、柔軟性と引き換えに月額を固定します。**
+- Cherry Servers：時間課金または期間固定、EU拠点を掲載（GPUの所在地は記載なし）、規約に15日間の返金申請期間
+- Database Mart（GPU Mart）：RTX 5060からH100まで37のGPUプランを公開、オンライン注文、SLA 99.9%を記載
+- 専用サーバー：Cherry Serversは各サーバーを1顧客用のプライベートなマシンと説明
+- Cherry Servers：掲載GPUの多くが順番待ちで、提供は地域により「最大24時間」から「24〜72時間」
+- Database Mart：拠点は米国のみ、プライバシーポリシーにGDPRの表明なし、SLAの補償は現金ではなくクレジット
+- CUDO Compute：公開オンデマンドプラットフォームを2026年3月31日に終了したと述べている。クラスターは128GPUから
+- **注文する前に、プロバイダー自身のページで最新の料金と最短期間を調べてください。**
+- 1. 必要なモデルの大きさを決め、上の適合表からVRAMのクラスを選びます。
+- 2. プロバイダーのページを開き、GPU、所在地、最短期間を正確に調べます。
+- 3. Cherry Servers：順番待ちのGPUはリストへの登録が必要です。「Configure Server」のモデルは注文できます。
+- 4. Database Mart：プランと契約期間を選びます。月額は契約期間で変わります。
+- 5. CUDO Compute：クラスターのページの問い合わせフォームに入力します。営業との話し合いになります。
+- 6. LumaDock：サイトを開き、プラン、料金、所在地、返金条件をご自身で調べます。
+- **期間固定が合わない場合は、時間課金のサービス、大手クラウド、ハードウェアの購入があります。**
+- **国内データセンターのGPUサーバー：** ソフトバンクの[AIデータセンター GPUサーバー](https://www.softbank.jp/biz/services/ai/ai-data-center/)は、同社のページによるとA100を1枚から1分単位で利用でき、サーバーとストレージはすべて日本国内のデータセンターにあり、ISO 27001の第三者認証を取得しているとのことです（2026年12月23日に読み取った内容）。さくらインターネットの[高火力](https://www.sakura.ad.jp/services/koukaryoku/)は、国内データセンターのH100・H20
+- **Hetznerの専用GPUサーバー：** [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu)（2026年12月23日に読み取った内容）によると、GEX45（RTX PRO 4000、24GB）は月214.00ユーロにセットアップ費用209.00ユーロ、GEX63（RTX PRO 6000、96GB）は月999.00ユーロにセットアップ費用999.00ユーロで、いずれも付加価値税抜き、ヘルシンキです。
+- **地域クラウドの時間課金GPU：** [Vultr、DigitalOcean、UpCloudのGPUクラウド](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)。
+- **マーケットプレイスの時間単位料金：** [Vast.aiレビュー](/ja/power-local-llm/vast-ai-review)。
+- **借りるか買うか：** [GPUクラウドのレンタルとオンプレ購入の比較](/ja/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai)。
+- **サーバーを買う：** [エンタープライズGPUサーバー購入ガイド](/ja/local-llms/enterprise-gpu-server-buying-guide-2026)。
+- **カードを複数使う：** [マルチGPUのローカルLLM](/ja/local-llms/multi-gpu-local-llms)。
+- **PromptQuorumは、このページのどのサーバーも借りておらず、計測も実機テストもしていません。** すべて2026年12月23日に各社の公式ページから読み取った内容です。
+- **プロバイダーの記載：** GPUモデル、料金、課金条件、所在地、返金・SLAの条件、セキュリティに関する記載。[Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)、[Database Mart](https://www.databasemart.com/gpu-server)、[CUDO Compute](https://docs.cudocompute.com/)の各ページから読み取りました。規約、SLA、プライバシーのページがある場合はそれも含みます。
+- **読み取れなかったもの：** 公式ページがHTTP 403を返したLumaDock、CUDO ComputeのSLAページ、404を返したDatabase Martの利用規約。
+- **PromptQuorumの評価：** スコアカード、時間課金と月額の計算、VRAM適合表（このサイトの早見表からの計算）、借りる・見送るの判断ガイド。
+- **計測していないもの：** 稼働率、ネットワーク速度、サポートの応答時間、トークン毎秒。
+- CUDO Computeは今もGPUを時間単位で貸していますか？
+- CUDO Computeのドキュメントは、公開オンデマンドプラットフォームを2026年3月31日に終了したと述べ、クラスターのページは導入が128GPUから問い合わせフォーム経由だと記しています（2026年12月23日に読み取った内容）。
+- 同社ページ（2026年12月23日に読み取った内容）によると、ドル表示の切替で、A100 80GBは1時間2.160ドルから（月1,516.00ドル）、A40 48GBは0.733ドル、A10 24GBは0.474ドル、A2 16GBは0.218ドルからです。初期表示はユーロです。順番待ちのモデルが複数あります。
+- Cherry Serversのデータセンターはどこで、提供までどのくらいかかりますか？
+- トップページはリトアニア、アムステルダム、シカゴ、シンガポール、ストックホルム、フランクフルト、東京を掲載しています。GPUページに表示されるのはリトアニアのみで、どのGPUがどこにあるかは記載がありません。提供時間は「最大24時間」と「希望の地域によって24〜72時間」の両方が記載されています。
+- 利用規約によると、規約に違反していない顧客は注文から15日以内に返金を申請でき、セットアップ費用、特別仕様の部品、第三者ライセンスは差し引かれます。残りの前払い固定期間は、書面で別段の合意がない限り返金されません。トップページは15日間の返金保証を宣伝しています（2026年12月23日に読み取った内容）。
+- GPU MartはDatabase Martと同じですか？
+- gpu-mart.comによると、GPU Martは2005年創業でテキサス州リーグシティに所在するDatabase Mart LLCのブランドで、databasemart.comも同社のブランドの1つとして掲載しています（2026年12月23日に読み取った内容）。両サイトは同じ会社のGPUサーバーを販売しています。
+- Database Martのプランデータでは、Enterprise Dedicated H100 80GBは1か月契約で月2,599ドル、3か月契約で2,399ドル、12か月契約で2,199ドル、24か月契約で2,099ドルです（2026年12月23日に読み取った内容）。プランカードには24か月契約の値が表示されます。
+- Database MartのGPUサーバーはどこにあり、何を約束していますか？
+- 掲載されている37のプランはすべて米国で、データセンターのページはテキサス州ダラスとミズーリ州カンザスシティを挙げています。SLAページは稼働率99.9%でクレジットのみ、プライバシーポリシーはGDPRなど米国外のデータ保護の枠組みへの適合を表明しないと述べています（2026年12月23日に読み取った内容）。
+- レンタルのGPUサーバーで70Bモデルは動きますか？
+- 70BモデルのQ4_K_Mは、このサイトのVRAM早見表によると約44GBのVRAMが必要です。48GBのカードはぎりぎり、80GBのカード（A100、H100）なら余裕を持って動きます。これはVRAMの計算で、速度の実測ではありません。
+- LumaDockのGPU VPSプランについて何が読み取れましたか？
+- 何も読み取れませんでした。公式ページがHTTP 403を返したため、PromptQuorumはプラン、料金、所在地、条件について何も述べません。規約と返金ポリシーはご自身でお読みください。
+- GPUサーバーは時間課金のクラウドGPUより安いですか？
+- GPUが月の大半で稼働している場合のみです。Cherry Serversの掲載料金では、PromptQuorumの計算で損益分岐点はA2、A10、A40が月およそ584〜590時間、A100が約702時間で、それ未満なら時間課金のほうが安くなります。Database Martは月額契約を掲載しており、読んだページに時間単価はありませんでした。料金は2026年12月23日に読み取った各社のページの値で、スコアはPromptQuorumの評価です。
+- [おすすめのクラウドGPUプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers) — このページが属するハブ
+- [Vultr、DigitalOcean、UpCloudのGPUクラウド](/ja/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 時間課金の地域GPUクラウド
+- [RunpodとVast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing) — 時間課金の2つのマーケットプレイス
+- [購入とレンタルのコスト計算ツール](/ja/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — レンタルが割に合わなくなる境目
+- [ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm) — モデルの大きさに合うカードを選ぶ
+- [Ollamaのインストール方法](/ja/local-llms/how-to-install-ollama) — レンタルサーバーでモデルを動かす
+- 専用GPUサーバーホスティング2026：CUDO、Cherry Servers、Database Mart
+- GPUサーバーホスト4社を、2026年12月23日に読み取った公式ページから比較しました。CUDO Computeは公開オンデマンドプラットフォームを2026年3月31日に終了したと述べています。Cherry ServersはA100 80GBを1時間2.160ドルから掲載し、Database Mart（GPU Martとしても販売）はH100 80GBを1か月契約で月2,599ドル、24か月契約で月2,099ドルと掲載しています。LumaDockのページは読み取れませんでした。評価は各社の採点項目の平均（それぞれ4、5、4項目で、4.0、7.0、8.0 / 10）で、PromptQuorum
+- GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart
+- GPU服务器托管2026：Cherry Servers等对比
+- GPU 服务器托管是指按固定期限租用一整台 GPU 机器（独享服务器、裸金属或 GPU VPS），而不是像[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)那样按小时付费。本页依据各家官方页面（读取于 2026 年 12 月 23 日）比较四家托管商：CUDO Compute、Cherry Servers、Database Mart（其官网称 GPU Mart 是旗下品牌之一）和 LumaDock。结果并不一致。CUDO Compute 称其公共按需平台已于 2026 年 3 月 31 日关闭，现在通过销售表单出售 GPU 集
+- GPU服务器托管对比：Cherry Servers A100 每小时 $2.160 起，Database Mart（GPU Mart）H100 每月 $2,099 起，CUDO 仅提供集群。
+- 2026 年独享 GPU 服务器：CUDO Compute 称已关闭公共按需平台，Cherry Servers 和 Database Mart（GPU Mart）公布价格，LumaDock 无法读取。
+- 想为 LLM 推理或微调租用固定期限 GPU 服务器的开发者和小团队
+- **据各家官方页面（读取于 2026 年 12 月 23 日），Cherry Servers 列出 A100 80GB 每小时 $2.160 起（需排队），Database Mart（亦以 GPU Mart 名义销售）列出 H100 80GB 24 个月期每月 $2,099 起。** CUDO Compute 称已关闭按需平台。
+- 该选哪家 GPU 服务器托管商：CUDO、Cherry Servers、Database Mart（GPU Mart）还是 LumaDock？
+- 据各家官方页面（读取于 2026 年 12 月 23 日）：Cherry Servers 适合按小时或固定期限的独享服务器，其条款给出 15 天退款申请期，但多数 GPU 型号需排队。Database Mart（亦以 GPU Mart 名义销售）列出 37 个 GPU 套餐（RTX 5060 到 H100，仅限美国），按月期限计费；其 SLA 页面写明 99.9% 可用性，但补偿仅为抵扣额度。CUDO Compute 称其公共按需平台已于 2026 年 3 月 31 日关闭，因此只适合 128 块 GPU 及以上的集群。LumaDock 的页面无法读取。PromptQuorum 没有测试过这些
+- CUDO Compute：文档称公共按需平台已于 2026 年 3 月 31 日关闭；集群 128 块 GPU 起
+- Cherry Servers：A100 80GB 每小时 $2.160 起（每月 $1,516.00，需排队），A2 16GB 每小时 $0.218 起；页面默认显示欧元，美元数值来自其货币切换
+- Database Mart（GPU Mart）：美国 37 个 GPU 套餐；H100 80GB 1 个月期每月 $2,599，24 个月期每月 $2,099；RTX 5090 32GB VPS 24 个月期每月 $419
+- LumaDock：官方页面返回 HTTP 403，无法读取，因此不对其套餐作任何说明
+- 所有评分均为 PromptQuorum 依据各家官方页面作出的评估，不是实验室实测
+- CUDO Compute 的文档称其公共按需平台已于 2026 年 3 月 31 日关闭，而 Cherry Servers 和 Database Mart（亦以 GPU Mart 名义销售）以公布的价格出租独享 GPU 服务器，LumaDock 的页面无法读取。
+- GPU 服务器托管商把一整台带显卡的机器按固定期限出租，通常为一个月或更久，而不是按小时计费。这适合全天运行的模型，不适合短期实验，因为无论 GPU 是否繁忙，你都要为这段时间付费。
+- 快速决策指南。PromptQuorum 依据各家官方页面（读取于 2026 年 12 月 23 日）的评估：Cherry Servers 和 Database Mart 是这里仅有的两家价格可读的选项；CUDO Compute 只面向大型集群。
+- 你的模型或 API 大部分时间都在运行，固定月费比按小时计费更划算
+- 你想要独享服务器，Cherry Servers 将其描述为由一位用户独享全部硬件的私有机器
+- 你想要在欧盟设有站点的服务商（Cherry Servers 列出立陶宛、斯德哥尔摩、阿姆斯特丹和法兰克福；GPU 页面未说明哪种 GPU 在哪里）
+- 你想要按月期限、型号选择丰富的托管商（Database Mart 列出 37 个套餐）
+- 你只需要几小时的 GPU；请改用按小时租用，参见[最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers)
+- 你以为 CUDO Compute 可以按需租用单块 GPU：其文档称公共按需平台已于 2026 年 3 月 31 日关闭
+- 你需要立即交付：Cherry Servers 的 GPU 页面按地区同时给出“最长 24 小时”和“24 至 72 小时”
+- 你需要按欧盟数据保护条款处理数据：Database Mart 的隐私政策称其不声明符合 GDPR 等美国以外的框架
+- 你需要 LumaDock 的套餐和价格：其官方页面无法读取
+- **PromptQuorum 依据各家官方页面（读取于 2026 年 12 月 23 日）的评估。这不是实验室实测；PromptQuorum 没有租用或测试这些服务器。** 评分衡量的是想在租用 GPU 服务器上运行 LLM 的人的适配度，因此只卖集群的服务商在自助类标准上得分较低。LumaDock 因官方页面无法读取而未评分。
+- PromptQuorum 的评估，不是实验室实测。可靠性（可用性、网络速度、实际吞吐）没有测量，因此不评分；Database Mart 的 SLA 页面已读，但 SLA 文本是承诺，不是实绩证明。总分（仅计已评分项）是已评分项的平均值并四舍五入：CUDO 和 Database Mart 为四项（支持 / 文档未评估），Cherry 为五项。
+- CUDO Compute：其[文档](https://docs.cudocompute.com/)称公共按需平台已于 2026 年 3 月 31 日关闭；集群 128 块 GPU 起，通过咨询表单，未公布价格
+- Cherry Servers：GPU“起”价在其美元切换下从 $0.218/小时（A2）到 $2.160/小时（A100）；多数型号需排队；条款给出附条件的 15 天退款申请期
+- Database Mart（GPU Mart）：37 个 GPU 套餐，仅限美国，按 1、3、12、24 个月期限计月费；H100 在 1 个月期为每月 $2,599，24 个月期为每月 $2,099
+- 按 Cherry 列出的价格，多数显卡每月约 584 至 590 小时以上，月付才比按小时更便宜（A100 为 702 小时），为 PromptQuorum 的计算
+- LumaDock：官方页面返回 HTTP 403，无法读取，因此不涉及套餐和价格
+- 据本站的 [VRAM 速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)，70B 模型在 Q4 下约需 44 GB 显存，所以 48 GB 或 80 GB 的卡可以放下
+- 价格来自各家官方页面（读取于 2026 年 12 月 23 日），变动频繁
+- **想要按小时或固定期限、可选 GPU 的独享服务器，并希望服务商在欧盟设有站点（哪个站点放哪种 GPU 未说明），选 Cherry Servers；想在美国按月期限租用型号丰富的 GPU（37 个套餐），选 Database Mart（亦以 GPU Mart 名义销售）。** 两家都公布价格，开发者无需销售沟通即可下单。据其服务条款，Cherry Servers 受理下单后 15 天内的退款申请，但其 A100、A40、A10 和 A16 条目显示需排队。Database Mart 列出最高到 H100 和 RTX Pro 6000 96 GB 的显卡；其套餐数据显示 H100 在 1 个月
+- **GPU 服务器托管商给你一台固定期限的机器，而不是共享资源池里按小时切出的一份。** 用灵活性换更低的固定费率。按小时的对比请看[云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)表。
+- **独享服务器：** 一整台物理机归你使用，没有虚拟化。Cherry Servers 将每台服务器描述为由一位用户独享全部硬件的私有机器。
+- **集群：** 由服务商连接并运营的大量 GPU。CUDO Compute 出售此类服务，128 块 GPU 起。
+- **计费模式：** Cherry Servers 列出按小时和固定期限计费。Database Mart 列出 1、3、12、24 个月期限，期限越长月费越低。请查看各套餐的最短期限：其 RTX Pro 4000、5000、6000 VPS 套餐只有 3、12、24 个月期限。
+- **交付：** Cherry Servers 的 GPU 页面一处写“最长 24 小时”，另一处写“视所选地区 24 至 72 小时”，其首页则宣传预配置服务器 12 分钟部署。Database Mart 总体宣传最快 15 分钟部署，没有按套餐的时间。
+- **标价之外的费用：** Database Mart 的套餐页面对附加项列出一次性 $39 开通费；下文的替代方案 Hetzner 对其 GPU 价格页上的 GPU 服务器收取开通费。Cherry Servers 和 Database Mart 的 GPU 页面都没有说明价格是否含增值税，下单前请核对账单总额。
+- **下列每个数字都来自服务商自己的页面（读取于 2026 年 12 月 23 日），以美元计。** Cherry Servers 默认显示欧元，美元数值在货币切换之后；表格使用美元数值，下方条目给出欧元价格。Cherry 的费率是“起”价。Database Mart 的套餐数据按期限（1、3、12、24 个月）给出月费，套餐卡片上的价格等于 24 个月期的数值；表格先列 24 个月期价格，再列 1 个月期价格。与其他托管商的按小时租用对比，请看 [Runpod 与 Vast.ai 价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing)和[购买与租用成本
+- $2.160/小时，$1,516.00/月，需排队
+- $1,559/月（24 个月），$1,699（1 个月）
+- $2,099/月（24 个月），$2,599（1 个月）
+- Cherry Servers 默认欧元视图：A100 80GB 每小时 €2.019 或每月 €1,416.82 起，A40 每小时 €0.685 或每月 €403.98，A10 每小时 €0.443 或每月 €259.00，A2 每小时 €0.204 或每月 €119.00。这四款中只有 A2 显示“Configure Server”，其余三款显示“Join waiting list”。
+- Cherry Servers 还列出三款可选 GPU 的基础服务器（AMD Ryzen 7700X、AMD EPYC 7402P、Intel Gold 6230R），均为每小时 €0.272 或每月 €135.15 起（$0.291/小时，$144.61/月）；Ryzen 最多 1 块 GPU，EPYC 最多 2 块。
+- Database Mart 还列出多 GPU 套餐，例如 24 个月期的 2x RTX 4090 每月 $729，2x RTX 5090 每月 $859，4x A100 40GB 每月 $1,899。页面上其他一些套餐显示带划线原价的促销价，比较前请先确认期限。
+- 按 Cherry 列出的费率比较小时与月付（PromptQuorum 的计算）：A100 每小时 $2.160 用满 730 小时为 $1,576.80，而列出的月价为 $1,516.00，包月约省 4%。A2、A10、A40 的月价约为 730 小时费用的 80%。因此月付只有在这几款卡每月约 584 至 590 小时以上、A100 每月 702 小时以上时才更划算。
+- 据 gpu-mart.com，GPU Mart 是 Database Mart LLC 的品牌；[databasemart.com](https://www.databasemart.com/gpu-server) 和 [gpu-mart.com](https://www.gpu-mart.com/) 上的套餐属于同一家公司。
+- LumaDock：官方页面返回 HTTP 403，无法读取，因此不给出价格；请直接查看 [lumadock.com](https://lumadock.com/)。
+- CUDO Compute 没有列出价格；平台关闭之前的旧 CUDO 博客文章不作为当前价格使用。
+- **显存决定模型大小，本站的 [VRAM 速查表](/zh/prompt-bites/deepseek-r1-distill-vram-cheatsheet)给出 DeepSeek-R1 蒸馏模型在 Q4_K_M 量化下约为 9.5 GB（14B）、20.5 GB（32B）和 44 GB（70B）。** 这些数字是权重加一点余量；长上下文需要更多。通用方法请看[本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm)。
+- PromptQuorum 基于显存计算的评估，不是实测基准：因为 PromptQuorum 没有测试这些服务器，所以不给出每秒 token 数。
+- 租用的服务器运行的软件与本地机器相同。想先试模型，请按[如何安装 Ollama](/zh/local-llms/how-to-install-ollama)操作；需要共享的 API 服务器，请看 [vLLM 详解](/zh/power-local-llm/vllm-explained)。
+- 两块 24 GB 的卡并不等于一块 48 GB 的卡：模型必须拆分到多块 GPU 上，会增加配置工作。模型大于显存时，某些运行时会溢出到系统内存，使生成变慢；PromptQuorum 没有测量慢多少。
+- **固定期限的 GPU 服务器适合长时间运行的工作负载；短期实验在别处按小时计费更便宜。**
+- **常开的推理 API：** 一个 14B 到 70B 的模型全天为内部工具提供服务，固定月费便于预估。
+- **长时间微调：** 在单块 48 GB 到 96 GB 的卡上跑数天的任务，按小时计费同样会累积成高额。
+- **用于敏感测试的私有 GPU：** 一整台机器只给一位客户，正如 Cherry Servers 对其独享服务器的描述（不是数据保护保证，见风险与信任）。
+- **大型集群训练：** CUDO Compute 适用的主要场景，通过其销售流程，128 块 GPU 起。
+- **不适合：** 只需要几小时 GPU，或突发的并行任务；按小时计费的服务商更合适。服务器停机后仍在计费是常见的意外，请查看各套餐在空闲时如何收费。
+- **只列事实，来自服务商自己的页面（读取于 2026 年 12 月 23 日）。** PromptQuorum 没有测试可用性和支持，也没有读完每家服务商网站的所有页面。
+- **退款，Cherry Servers：** 据其服务条款，未违反条款的客户可在下单后 15 天内申请退款，Cherry 承诺在 7 天内支付，但会扣除开通费、非标准部件和第三方许可费。条款称，除非书面另有约定，剩余的预付固定期限不退款。其首页宣传 15 天退款保证；GPU 页面没有这样的说明。
+- **计费，Cherry Servers：** 按小时和固定期限计费；20 多种支付方式，包括加密货币；退款以所付币种退回。条款称，以加密货币付款的新客户购买最低价服务器，需要身份验证或充值 100 欧元。
+- **SLA 与抵扣额度，Database Mart：** 其 SLA 页面写明网络和平台可用性 99.9%；补偿是服务抵扣额度（所定义额外停机时间的三倍，上限为受影响服务的月费），仅用于以后的账单，不以现金支付；索赔须在 8 个工作日内提出。排除项包括计划内维护和客户配置的 AI/ML 工作负载。套餐页面没有退款政策，其服务条款页面返回 404。
+- **计费，CUDO Compute：** 未公布价格；其服务条款称，除非另有约定，适用英格兰和威尔士法律，承诺以订单或 SLA 文件为准。SLA 页面未读。
+- **硬件在哪里：** Cherry Servers 首页列出立陶宛、阿姆斯特丹、芝加哥、新加坡、斯德哥尔摩、法兰克福和东京，但其 GPU 页面只显示立陶宛旗帜；Database Mart 的数据中心页面列出得克萨斯州达拉斯和密苏里州堪萨斯城，未标明等级或认证；CUDO Compute 称在北美、欧洲、英国和中东北非拥有获 ISO 27001 认证的设施。
+- **公司与适用法律，Cherry Servers：** 其条款写明 UAB“Cherry servers”是注册地在希奥利艾的立陶宛公司，适用立陶宛法律，在维尔纽斯仲裁（消费者除外）。
+- **数据处理，Cherry Servers：** 称每台服务器都是私有机器，默认有 DDoS 防护，GPU 页面提到备份存储；但其服务条款称 Cherry Servers 不提供备份服务，备份由客户自己负责，请确认哪一条适用于你的服务器。
+- **数据处理，Database Mart：** 其隐私政策称 Database Mart LLC 是依美国法律运营的美国公司，不声明符合 GDPR 等美国以外的数据保护框架，也不提供数据处理附录。它称不会为营销目的向第三方出售、出租或共享客户内容，仅在支持、违规或法律要求时才会访问。
+- **数据处理，CUDO Compute：** 在其[集群页面](https://www.cudocompute.com/products/clusters)称有符合 GDPR 的运营和强制的主权数据驻留（供应商自述，PromptQuorum 未验证；你的使用是否合规 GDPR，取决于你作为数据控制者自身的义务）。
+- **LumaDock：** 页面无法读取（HTTP 403），因此本页不涉及其数据处理、站点或退款。把数据迁过去之前，请自行阅读其条款。
+- 在读完隐私政策和数据处理条款之前，不要把受监管数据或个人数据放到任何托管商上。这不是法律建议。
+- Cherry Servers：按小时或固定期限计费，列有欧盟站点（GPU 位置未说明），条款中有 15 天退款申请期
+- Database Mart（GPU Mart）：公布 37 个 GPU 套餐，从 RTX 5060 到 H100，在线下单，并写明 99.9% SLA
+- 独享服务器：Cherry Servers 将每台描述为一位客户独享的私有机器
+- Cherry Servers：多数列出的 GPU 型号需排队，按地区交付从“最长 24 小时”到“24 至 72 小时”
+- Database Mart：站点仅在美国，隐私政策未作 GDPR 声明，SLA 补偿是抵扣额度而非现金
+- CUDO Compute：称公共按需平台已于 2026 年 3 月 31 日关闭；集群 128 块 GPU 起
+- **下单前，请在服务商自己的页面上核对当前价格和最短期限。**
+- 1. 先确定所需的模型大小，再根据上面的适配表选择显存档位。
+- 2. 打开服务商页面，核对确切的 GPU、位置和最短期限。
+- 3. Cherry Servers：标有排队的 GPU 需要加入等待名单；显示“Configure Server”的型号可以下单。
+- 4. Database Mart：选择套餐和计费期限；月费随期限变化。
+- 5. CUDO Compute：填写集群页面上的咨询表单，会有销售沟通。
+- 6. LumaDock：打开网站，自行核对套餐、价格、位置和退款条款。
+- **如果固定期限不合适，还有按小时计费的选项、更大的云和直接购买硬件。**
+- **Hetzner 独享 GPU 服务器：** 据 [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu)（读取于 2026 年 12 月 23 日），GEX45（RTX PRO 4000，24 GB）每月 €214.00，开通费 €209.00；GEX63（RTX PRO 6000，96 GB）每月 €999.00，开通费 €999.00；均不含增值税，位于赫尔辛基。
+- **地区云服务商按小时的 GPU 云：** [Vultr、DigitalOcean 和 UpCloud 的 GPU 云](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud)。
+- **按小时计价的市场：** [Vast.ai 点评](/zh/power-local-llm/vast-ai-review)。
+- **租用还是购买：** [租用 GPU 云与自建本地部署的对比](/zh/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai)。
+- **不止一块卡：** [多 GPU 本地 LLM](/zh/local-llms/multi-gpu-local-llms)。
+- **PromptQuorum 没有租用、测量或实际测试本页的任何服务器。** 一切均读取自各服务商的官方页面（读取于 2026 年 12 月 23 日）。
+- **服务商自述：** GPU 型号、价格、计费条款、位置、退款和 SLA 条款以及安全说明，读取自 [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers)、[Database Mart](https://www.databasemart.com/gpu-server) 和 [CUDO Compute](https://docs.cudocompute.com/)，包括其条款、SLA 和隐私页面（如有）。
+- **未读取：** 官方页面返回 HTTP 403 的 LumaDock、CUDO Compute 的 SLA 页面，以及返回 404 的 Database Mart 服务条款。
+- **PromptQuorum 的评估：** 评分卡、小时与月付的计算、显存适配表（根据本站速查表计算）以及适合使用或建议跳过的指引。
+- **未测量：** 可用性、网络速度、支持响应时间和每秒 token 数。
+- CUDO Compute 的文档称其公共按需平台已于 2026 年 3 月 31 日关闭，集群页面称部署从 128 块 GPU 起，通过咨询表单（读取于 2026 年 12 月 23 日）。
+- 据其页面（读取于 2026 年 12 月 23 日），在美元切换下，Cherry Servers 的“起”价为：A100 80GB 每小时 $2.160（每月 $1,516.00），A40 48GB 每小时 $0.733，A10 24GB 每小时 $0.474，A2 16GB 每小时 $0.218；默认视图为欧元。多个型号需排队。
+- Cherry Servers 的数据中心在哪里，交付有多快？
+- Cherry Servers 首页列出立陶宛、阿姆斯特丹、芝加哥、新加坡、斯德哥尔摩、法兰克福和东京；GPU 页面只显示立陶宛，没有说明哪种 GPU 在哪里。交付方面，其 GPU 页面同时写有“最长 24 小时”和“视所选地区 24 至 72 小时”。
+- 据其服务条款，未违反条款的客户可在下单后 15 天内申请退款，扣除开通费、非标准部件和第三方许可费；除非书面另有约定，剩余的预付固定期限不退款。其首页宣传 15 天退款保证（读取于 2026 年 12 月 23 日）。
+- GPU Mart 和 Database Mart 是同一家吗？
+- 据 gpu-mart.com，GPU Mart 是 Database Mart LLC 的品牌，该公司成立于 2005 年，地址在得克萨斯州联盟城（League City），databasemart.com 也把它列为旗下品牌之一（读取于 2026 年 12 月 23 日）。两个网站都在这同一家公司名下销售 GPU 服务器。
+- Database Mart 的套餐数据列出 Enterprise Dedicated H100 80GB：1 个月期每月 $2,599，3 个月期 $2,399，12 个月期 $2,199，24 个月期 $2,099（读取于 2026 年 12 月 23 日）。套餐卡片显示的是 24 个月期数值。
+- Database Mart 的 GPU 服务器在哪里，它承诺了什么？
+- 列出的 37 个套餐全部在美国；其数据中心页面列出得克萨斯州达拉斯和密苏里州堪萨斯城。SLA 页面写明 99.9% 可用性，补偿仅为抵扣额度；隐私政策称其不声明符合 GDPR 等美国以外的数据保护框架（读取于 2026 年 12 月 23 日）。
+- 据本站的显存速查表，70B 模型在 Q4_K_M 下约需 44 GB 显存，所以 48 GB 的卡较紧，80 GB 的卡（A100、H100）有余量。这是显存计算，不是速度测量。
+- 关于 LumaDock 的 GPU VPS 套餐能读取到什么？
+- 什么都没有。其官方页面返回 HTTP 403，无法读取，因此 PromptQuorum 不对其套餐、价格、位置或条款作任何说明。请自行阅读其条款和退款政策。
+- 只有在 GPU 每月大部分时间都在忙时才便宜。按 Cherry Servers 列出的费率，PromptQuorum 的计算把盈亏平衡点定在 A2、A10 和 A40 每月约 584 至 590 小时、A100 约 702 小时；低于这个时长，按小时计费更便宜。Database Mart 列出按月期限，所读页面上没有小时费率。价格来自各服务商的页面（读取于 2026 年 12 月 23 日）；评分是 PromptQuorum 的评估。
+- [最佳云 GPU 服务商](/zh/power-local-llm/best-cloud-gpu-providers) — 本页所属的枢纽页
+- [Vultr、DigitalOcean 和 UpCloud 的 GPU 云](/zh/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 按小时的地区 GPU 云
+- [云 GPU 每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour) — 按小时价格对比
+- [购买与租用成本计算器](/zh/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 租用何时不再划算
+- [本地 LLM 需要多少显存](/zh/local-llms/how-much-vram-local-llm) — 让模型大小匹配显卡
+- [vLLM 详解](/zh/power-local-llm/vllm-explained) — 把模型作为 API 提供
+- GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart
+- 依据四家 GPU 服务器托管商的官方页面（读取于 2026 年 12 月 23 日）所作的比较。CUDO Compute 称其公共按需平台已于 2026 年 3 月 31 日关闭；Cherry Servers 列出 A100 80GB 每小时 $2.160 起；Database Mart（亦以 GPU Mart 名义销售）列出 H100 80GB 1 个月期每月 $2,599、24 个月期 $2,099；LumaDock 的页面无法读取。评分是各服务商已评分标准的平均值（分别为 4、5、4 项；4.0、7.0、8.0 分，满分 10），为 PromptQuorum 的评估，不是实测。
+- 전용 GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart
+- GPU 서버 호스팅 2026: Cherry·Database Mart
+- GPU 서버 호스팅은 [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)처럼 시간 단위로 내는 대신, GPU 서버 한 대(전용 서버, 베어메탈 또는 GPU VPS)를 고정 기간으로 빌리는 방식입니다. 이 페이지는 2026년 12월 23일에 읽은 각 사 공식 페이지를 바탕으로 CUDO Compute, Cherry Servers, Database Mart(공식 사이트에 따르면 GPU Mart는 이 회사의 브랜드 중 하나), LumaDock 네 곳을 비교합니다. 결과는 고
+- GPU 서버 호스팅 비교: Cherry Servers A100은 시간당 $2.160부터, Database Mart(GPU Mart) H100은 월 $2,099부터, CUDO는 클러스터 전용입니다.
+- 2026 전용 GPU 서버: CUDO Compute는 공개 온디맨드 종료를 밝혔고, Cherry Servers와 Database Mart(GPU Mart)는 가격을 공개하며, LumaDock은 읽을 수 없었습니다.
+- LLM 추론이나 파인튜닝용으로 기간 고정형 GPU 서버를 찾는 개발자와 소규모 팀
+- **각 사 공식 페이지(2026년 12월 23일에 읽은 내용)에 따르면 Cherry Servers는 A100 80GB를 시간당 $2.160부터(대기 목록), Database Mart(GPU Mart로도 판매)는 H100 80GB를 24개월 약정 월 $2,099부터 게시합니다.** CUDO Compute는 온디맨드를 종료했다고 밝혔습니다.
+- 어떤 GPU 서버 호스트를 써야 할까요: CUDO, Cherry Servers, Database Mart(GPU Mart), LumaDock?
+- 각 사 공식 페이지(2026년 12월 23일에 읽은 내용)에 따르면, Cherry Servers는 시간 단위 또는 기간 고정 전용 서버에 맞고 약관에 15일 환불 신청 기간이 있지만 대부분의 GPU 모델이 대기 목록에 있습니다. Database Mart(GPU Mart로도 판매)는 37개 GPU 플랜(RTX 5060부터 H100까지, 미국 전용)을 월 단위 약정으로 게시하고, SLA 페이지는 가동률 99.9%를 밝히지만 보상은 크레딧뿐입니다. CUDO Compute는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔으
+- CUDO Compute: 공개 온디맨드 종료(2026년 3월 31일, 문서), 클러스터는 128 GPU부터
+- Cherry Servers: A100 80GB는 시간당 $2.160부터(월 $1,516.00, 대기 목록), A2 16GB는 시간당 $0.218부터. 페이지 기본 표시는 유로이고 달러 값은 통화 전환 값입니다
+- Database Mart(GPU Mart): 미국 내 37개 GPU 플랜. H100 80GB는 1개월 약정 월 $2,599, 24개월 약정 월 $2,099. RTX 5090 32GB VPS는 24개월 약정 월 $419
+- LumaDock: 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 플랜에 대해 아무것도 주장하지 않습니다
+- 모든 점수는 각 사 공식 페이지를 바탕으로 한 PromptQuorum의 평가이며 실험실 실측이 아닙니다
+- CUDO Compute 문서는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔고, Cherry Servers와 Database Mart(GPU Mart로도 판매)는 공개 가격으로 전용 GPU 서버를 빌려주며, LumaDock 페이지는 읽을 수 없었습니다.
+- GPU 서버 호스트는 그래픽카드가 달린 서버 한 대를 시간 단위 과금 대신 보통 한 달 이상의 고정 기간으로 빌려줍니다. 하루 종일 도는 모델에는 맞습니다. 짧은 실험에는 맞지 않습니다. GPU가 놀고 있어도 그 기간만큼 요금을 내기 때문입니다.
+- 빠른 판단 가이드입니다. 2026년 12월 23일에 읽은 각 사 공식 페이지를 바탕으로 한 PromptQuorum의 평가에서, 가격을 읽을 수 있는 곳은 Cherry Servers와 Database Mart 두 곳이고 CUDO Compute는 대형 클러스터 전용입니다.
+- 모델이나 API가 하루 대부분 돌아서 월 정액이 시간 과금보다 유리한 경우
+- 전용 서버가 필요한 경우. Cherry Servers는 사용자 한 명이 모든 하드웨어를 쓰는 개인 서버라고 설명합니다
+- EU 거점이 있는 업체를 원하는 경우(Cherry Servers는 리투아니아, 스톡홀름, 암스테르담, 프랑크푸르트를 게시하며 어떤 GPU가 어디에 있는지는 GPU 페이지에 없습니다)
+- 월 단위 약정으로 GPU 선택 폭이 넓은 곳을 원하는 경우(Database Mart는 37개 플랜 게시)
+- GPU가 몇 시간만 필요한 경우. 시간 단위로 빌리십시오. [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)를 참고하십시오
+- CUDO Compute에서 GPU 한 장을 온디맨드로 빌릴 수 있다고 기대한 경우. 문서에 따르면 공개 온디맨드 플랫폼은 2026년 3월 31일 종료되었습니다
+- 즉시 사용이 필요한 경우. Cherry Servers의 GPU 페이지는 지역에 따라 "최대 24시간"과 "24~72시간"을 모두 안내합니다
+- 데이터를 EU 개인정보 보호 조건으로 처리해야 하는 경우. Database Mart의 개인정보 처리방침은 GDPR 같은 미국 밖의 체계에 대한 준수를 표명하지 않는다고 밝힙니다
+- LumaDock의 플랜과 가격이 필요한 경우. 공식 페이지를 읽을 수 없었습니다
+- **2026년 12월 23일에 읽은 각 사 공식 페이지를 바탕으로 한 PromptQuorum의 평가입니다. 실험실 실측이 아니며 PromptQuorum은 이 서버들을 빌리거나 벤치마크하지 않았습니다.** 임대 GPU 서버에서 LLM을 돌리려는 사람에게 얼마나 맞는지로 점수를 매겼기 때문에, 클러스터만 파는 업체는 셀프서비스 항목에서 낮게 나옵니다. LumaDock은 공식 페이지를 읽을 수 없어 점수를 매기지 않았습니다.
+- PromptQuorum의 평가이며 실험실 실측이 아닙니다. 신뢰성(가동률, 네트워크 속도, 실제 처리량)은 측정하지 않았으므로 점수가 없습니다. Database Mart의 SLA 페이지는 읽었지만 SLA 문구는 약속일 뿐 실적 증거가 아닙니다. 종합(점수 항목만)은 점수를 매긴 항목의 평균을 반올림한 값입니다. CUDO와 Database Mart는 4개 항목(지원 / 문서는 평가 안 함), Cherry는 5개 항목입니다.
+- CUDO Compute: [문서](https://docs.cudocompute.com/)에 따르면 공개 온디맨드 플랫폼은 2026년 3월 31일 종료. 클러스터는 128 GPU부터 문의 양식으로, 가격 비공개
+- Cherry Servers: GPU "from" 요금은 달러 전환 기준 A2 시간당 $0.218부터 A100 $2.160까지. 대부분 모델이 대기 목록이며 약관에 조건부 15일 환불 신청 기간이 있음
+- Database Mart(GPU Mart): 37개 GPU 플랜, 미국 전용, 1·3·12·24개월 약정별 월 요금. H100은 1개월 약정 월 $2,599, 24개월 약정 월 $2,099
+- Cherry의 게시 요금으로 계산하면 월정액이 시간 과금보다 유리해지는 것은 대부분의 카드에서 월 약 584~590시간 이상(A100은 702시간 이상)일 때입니다(PromptQuorum의 계산)
+- LumaDock: 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 플랜과 가격은 다루지 않음
+- 이 사이트의 [VRAM 요약표](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)에 따르면 70B 모델의 Q4는 약 44GB의 VRAM이 필요하므로 48GB 또는 80GB 카드에 들어갑니다
+- 가격은 2026년 12월 23일에 읽은 각 공식 페이지의 값이며 자주 바뀝니다
+- **시간 단위 또는 기간 고정 전용 서버에 GPU를 선택 사항으로 붙이고 EU 거점이 있는 업체(어느 거점에 어떤 GPU가 있는지는 안내 없음)를 원하면 Cherry Servers, 미국에서 월 단위 약정으로 넓은 GPU 선택 폭(37개 플랜)을 원하면 Database Mart(GPU Mart로도 판매)입니다.** 두 곳 모두 가격을 공개하고 영업 통화 없이 개발자가 주문할 수 있습니다. 서비스 약관에 따르면 Cherry Servers는 주문 후 15일 이내 환불 신청을 받지만 A100, A40, A10, A16 목록은 대기 목록으
+- **GPU 서버 호스트는 공유 풀에서 시간 단위로 떼어 주는 대신 서버 한 대를 고정 기간 동안 줍니다.** 유연성을 내주고 더 낮은 정액 요금을 얻는 거래입니다. 시간 단위 비교는 [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour) 표를 참고하십시오.
+- **전용 서버:** 가상화 없이 물리 서버 한 대를 독점합니다. Cherry Servers는 각 서버를 사용자 한 명이 모든 하드웨어를 쓰는 개인 서버라고 설명합니다.
+- **GPU VPS:** GPU가 연결된 가상 서버입니다. Database Mart는 RTX 5060 8GB부터 RTX Pro 6000 96GB까지 GPU VPS 플랜 8개를 게시합니다.
+- **클러스터:** 업체가 연결해 운영하는 다수의 GPU입니다. CUDO Compute가 판매하며 128 GPU부터 시작합니다.
+- **과금 방식:** Cherry Servers는 시간 단위와 기간 고정 과금을 게시합니다. Database Mart는 1·3·12·24개월 약정을 게시하며 약정이 길수록 월 요금이 내려갑니다. 플랜별 최소 기간을 보십시오. RTX Pro 4000, 5000, 6000 VPS 플랜은 3·12·24개월 약정만 있습니다.
+- **제공 시간:** Cherry Servers의 GPU 페이지는 한 곳에서는 "최대 24시간", 다른 곳에서는 "희망 지역에 따라 24~72시간"이라고 하며, 홈페이지는 사전 구성 서버의 12분 배포를 홍보합니다. Database Mart는 전반적으로 최단 15분 배포를 홍보하지만 플랜별 시간은 없습니다.
+- **표시 요금 외 비용:** Database Mart의 플랜 페이지는 추가 항목에 1회성 설치비 $39를 표시합니다. 아래 대안인 Hetzner는 GPU 가격 페이지의 GPU 서버에 설치비를 부과합니다. Cherry Servers와 Database Mart의 GPU 페이지는 가격에 부가세가 포함되는지 밝히지 않으므로 주문 전에 청구 총액을 살펴보십시오.
+- **아래의 모든 수치는 2026년 12월 23일에 읽은 업체 자체 페이지에 근거한 USD 기준입니다.** Cherry Servers는 기본 표시가 유로이고 달러 값은 통화 전환 뒤에 있습니다. 표는 달러 값을 쓰고 아래 항목에 유로 가격을 적었습니다. Cherry 요금은 "from" 가격입니다. Database Mart의 플랜 데이터는 약정(1·3·12·24개월)별 월 요금을 게시하며 플랜 카드의 가격은 24개월 약정 값과 같습니다. 표는 24개월 약정 가격을 먼저, 1개월 약정 가격을 뒤에 보여 줍니다. 다른 호스트와의 시간 단위
+- $2.160/시간, $1,516.00/월, 대기 목록
+- $0.733/시간, $432.26/월, 대기 목록
+- $0.474/시간, $277.13/월, 대기 목록
+- $1,559/월(24개월), $1,699(1개월)
+- $2,099/월(24개월), $2,599(1개월)
+- Cherry Servers 기본 유로 화면: A100 80GB는 시간당 €2.019 또는 월 €1,416.82부터, A40은 시간당 €0.685 또는 월 €403.98, A10은 시간당 €0.443 또는 월 €259.00, A2는 시간당 €0.204 또는 월 €119.00입니다. 이 네 가지 중 "Configure Server"가 표시되는 것은 A2뿐이고 나머지 셋은 "Join waiting list"입니다.
+- Cherry Servers는 GPU를 선택 사항으로 붙이는 기본 서버 3종(AMD Ryzen 7700X, AMD EPYC 7402P, Intel Gold 6230R)도 게시하며 모두 시간당 €0.272 또는 월 €135.15부터입니다($0.291/시간, $144.61/월). Ryzen은 GPU 최대 1개, EPYC는 최대 2개입니다.
+- Database Mart는 멀티 GPU 플랜도 게시합니다. 예를 들어 24개월 약정으로 2x RTX 4090은 월 $729, 2x RTX 5090은 월 $859, 4x A100 40GB는 월 $1,899입니다. 페이지의 다른 일부 플랜은 이전 가격에 취소선을 그은 할인 가격을 보여 주므로 비교 전에 약정 기간을 살펴보십시오.
+- Cherry의 게시 요금으로 본 시간 과금 대 월정액(PromptQuorum의 계산): A100을 시간당 $2.160으로 730시간 쓰면 $1,576.80이고 게시된 월 요금은 $1,516.00이라 한 달 정액이 약 4% 쌉니다. A2, A10, A40은 월 요금이 730시간 요금의 약 80%입니다. 따라서 월정액이 유리해지는 것은 이 카드들에서 월 약 584~590시간 이상, A100에서 702시간 이상일 때입니다.
+- gpu-mart.com에 따르면 GPU Mart는 Database Mart LLC의 브랜드입니다. [databasemart.com](https://www.databasemart.com/gpu-server)과 [gpu-mart.com](https://www.gpu-mart.com/)의 플랜은 같은 회사의 것입니다.
+- LumaDock: 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 가격을 적지 않습니다. [lumadock.com](https://lumadock.com/)을 직접 보십시오.
+- CUDO Compute는 가격을 게시하지 않습니다. 플랫폼 종료 전의 오래된 CUDO 블로그 글은 현재 가격으로 쓰지 않았습니다.
+- **VRAM이 모델 크기를 결정하며, 이 사이트의 [VRAM 요약표](/ko/prompt-bites/deepseek-r1-distill-vram-cheatsheet)는 DeepSeek-R1 증류 모델을 Q4_K_M 양자화에서 약 9.5GB(14B), 20.5GB(32B), 44GB(70B)로 봅니다.** 이 수치는 가중치에 작은 여유를 더한 값이며 긴 컨텍스트는 더 필요합니다. 일반적인 방법은 [로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm)을 참고하십시오.
+- VRAM 계산에 근거한 PromptQuorum의 평가이며 실측 벤치마크가 아닙니다. PromptQuorum은 이 서버들을 테스트하지 않았으므로 초당 토큰 수는 제시하지 않습니다.
+- 빌린 서버도 로컬 머신과 같은 소프트웨어를 실행합니다. 먼저 모델을 써 보려면 [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama)을, 공유 API 서버는 [vLLM 설명](/ko/power-local-llm/vllm-explained)을 참고하십시오.
+- 24GB 카드 두 장은 48GB 카드 한 장처럼 동작하지 않습니다. 모델을 GPU에 나눠 올려야 해서 설정 작업이 늘어납니다. VRAM보다 큰 모델은 일부 런타임에서 시스템 메모리로 넘쳐 생성이 느려질 수 있으며, 얼마나 느려지는지는 PromptQuorum이 측정하지 않았습니다.
+- **기간 고정 GPU 서버는 오래 도는 워크로드에 맞습니다. 짧은 실험은 다른 곳의 시간 과금이 더 쌉니다.**
+- **상시 가동 추론 API:** 14B~70B 모델이 내부 도구를 하루 종일 서비스하는 경우로, 월 정액이면 예측하기 쉽습니다.
+- **긴 파인튜닝:** 48GB~96GB 카드 한 장에서 며칠씩 도는 작업으로, 시간 과금이어도 비용이 쌓입니다.
+- **민감한 테스트용 개인 GPU:** Cherry Servers가 전용 서버를 설명하듯 고객 한 명이 서버 한 대를 씁니다(데이터 보호 보증은 아닙니다. 위험과 신뢰 참고).
+- **대형 클러스터 학습:** CUDO Compute가 해당되는 주된 사례로, 영업 절차를 통해 128 GPU 이상부터입니다.
+- **맞지 않는 경우:** 몇 시간의 GPU 시간이나 병렬 작업의 폭주. 시간 단위 업체가 더 맞습니다. 서버를 정지해도 요금이 계속 나오는 것이 흔한 함정이므로, 각 플랜이 정지 중에 어떻게 과금하는지 살펴보십시오.
+- **2026년 12월 23일에 읽은 각 업체 자체 페이지의 사실만 적습니다.** PromptQuorum은 가동률과 지원을 테스트하지 않았고 각 업체 사이트의 모든 페이지를 읽지는 않았습니다.
+- **환불, Cherry Servers:** 서비스 약관에 따르면 약관을 위반하지 않은 고객은 주문 후 15일 이내에 환불을 신청할 수 있고, Cherry는 7일 이내 지급을 약속하며 설치비, 비표준 부품, 제3자 라이선스는 차감됩니다. 남은 선불 고정 기간은 서면으로 달리 합의하지 않는 한 환불이 없다고 명시합니다. 홈페이지는 15일 환불 보증을 홍보하지만 GPU 페이지에는 없습니다.
+- **과금, Cherry Servers:** 시간 단위와 기간 고정 과금, 암호화폐를 포함한 20가지 이상의 결제 수단, 환불은 결제한 통화로 돌려줍니다. 약관에 따르면 암호화폐로 결제하는 신규 고객이 최저가 서버를 쓰려면 본인 확인 또는 100유로 충전이 필요합니다.
+- **SLA와 크레딧, Database Mart:** SLA 페이지는 네트워크와 플랫폼 가동률 99.9%를 밝힙니다. 보상은 서비스 크레딧(정의된 추가 중단 시간의 3배, 해당 서비스 월 요금이 상한)이며 이후 청구서에만 적용되고 현금으로 지급되지 않습니다. 청구는 영업일 8일 이내에 해야 합니다. 예정된 점검과 고객이 구성한 AI/ML 워크로드 등이 제외됩니다. 플랜 페이지에는 환불 정책이 없고 이용약관 페이지는 404를 반환했습니다.
+- **과금, CUDO Compute:** 가격이 공개되지 않았고, 이용약관에 따르면 달리 합의하지 않는 한 잉글랜드 및 웨일스 법이 적용되며 약속은 주문서나 SLA 문서에서 정합니다. SLA 페이지는 읽지 않았습니다.
+- **하드웨어 위치:** Cherry Servers 홈페이지는 리투아니아, 암스테르담, 시카고, 싱가포르, 스톡홀름, 프랑크푸르트, 도쿄를 게시하지만 GPU 페이지에는 리투아니아 깃발만 보입니다. Database Mart의 데이터센터 페이지는 텍사스주 댈러스와 미주리주 캔자스시티를 게시하며 티어 등급이나 인증은 없습니다. CUDO Compute는 북미, 유럽, 영국, 중동·북아프리카에 ISO 27001 인증 시설이 있다고 밝힙니다.
+- **회사와 준거법, Cherry Servers:** 약관은 샤울레이에 등록 주소를 둔 리투아니아 회사 UAB "Cherry servers"를 명시하며, 리투아니아 법을 따르고 빌뉴스에서 중재합니다(소비자 제외).
+- **데이터 처리, Cherry Servers:** 각 서버가 개인 서버이며 DDoS 보호가 기본이고 GPU 페이지에 백업 스토리지가 있다고 밝힙니다. 그러나 서비스 약관은 Cherry Servers가 백업 서비스를 제공하지 않으며 백업은 고객 책임이라고 밝히므로, 귀하의 서버에 어느 쪽이 적용되는지 살펴보십시오.
+- **데이터 처리, Database Mart:** 개인정보 처리방침에 따르면 Database Mart LLC는 미국 법에 따라 운영되는 미국 회사로, GDPR 같은 미국 밖의 데이터 보호 체계에 대한 준수를 표명하지 않으며 데이터 처리 부속서를 제공하지 않습니다. 고객 콘텐츠를 마케팅 목적으로 제3자에게 판매, 임대, 공유하지 않고, 지원, 위반, 법적 요청의 경우에만 접근한다고 밝힙니다.
+- **데이터 처리, CUDO Compute:** [클러스터 페이지](https://www.cudocompute.com/products/clusters)에서 GDPR에 맞춘 운영과 데이터 주권 거주 이행을 밝힙니다(업체의 자기 주장이며 PromptQuorum이 검증하지 않았습니다. GDPR 준수 여부는 데이터 관리자로서 귀하의 의무에 달려 있습니다).
+- **LumaDock:** 페이지를 읽을 수 없었으므로(HTTP 403) 데이터 처리, 위치, 환불에 대해서는 다루지 않습니다. 데이터를 옮기기 전에 직접 약관을 읽으십시오.
+- 개인정보 처리방침과 데이터 처리 조건을 읽기 전에는 규제 대상 데이터나 개인 데이터를 어떤 호스트에도 올리지 마십시오. 법률 자문이 아닙니다.
+- **기간 고정 호스팅은 유연성을 내주고 정액 요금을 얻습니다.**
+- Cherry Servers: 시간 단위 또는 기간 고정 과금, EU 거점 게시(GPU 위치는 안내 없음), 약관에 15일 환불 신청 기간
+- Database Mart(GPU Mart): RTX 5060부터 H100까지 37개 GPU 플랜 공개, 온라인 주문, SLA 99.9% 명시
+- 전용 서버: Cherry Servers는 각 서버를 고객 한 명을 위한 개인 서버로 설명
+- Cherry Servers: 게시된 GPU 모델 대부분이 대기 목록이고, 지역에 따라 "최대 24시간"에서 "24~72시간"이 걸림
+- Database Mart: 미국 거점뿐이고, 개인정보 처리방침에 GDPR 표명이 없으며, SLA 보상은 현금이 아닌 크레딧
+- CUDO Compute: 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝힘. 클러스터는 128 GPU부터
+- **주문 전에 업체 자체 페이지에서 최신 가격과 최소 기간을 살펴보십시오.**
+- 1. 필요한 모델 크기를 정한 뒤 위의 적합 표에서 VRAM 등급을 고릅니다.
+- 2. 업체 페이지를 열어 정확한 GPU, 위치, 최소 기간을 살펴봅니다.
+- 3. Cherry Servers: 대기 목록 GPU는 대기 목록에 등록해야 하며 "Configure Server" 모델은 주문할 수 있습니다.
+- 4. Database Mart: 플랜과 약정 기간을 고릅니다. 월 요금은 약정 기간에 따라 달라집니다.
+- 5. CUDO Compute: 클러스터 페이지의 문의 양식을 작성합니다. 영업 상담이 이어집니다.
+- 6. LumaDock: 사이트를 열어 플랜, 가격, 위치, 환불 조건을 직접 조사합니다.
+- **기간 고정이 맞지 않으면 시간 단위 서비스, 더 큰 클라우드, 하드웨어 구매가 있습니다.**
+- **국내 클라우드의 GPU 서버:** 네이버 클라우드 플랫폼의 [GPU 서버](https://www.ncloud.com/product/compute/gpuServer)는 해당 페이지에 따르면 월 또는 시간 단위로 사용할 수 있으며, GPU 서버는 정지해도 요금이 정상적으로 청구되고 정지 시 요금 할인이 적용되지 않는다고 안내합니다. 로컬 스토리지는 인스턴스 정지나 장애 시 데이터가 삭제되는 비영구 스토리지라고 밝힙니다(2026년 12월 23일에 읽은 내용). 해외 호스트를 쓰기 전에 이런 정지 중 과금과 저장소 조건을 비교하십시오.
+- **Hetzner 전용 GPU 서버:** [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu)(2026년 12월 23일에 읽은 내용)에 따르면 GEX45(RTX PRO 4000, 24GB)는 월 €214.00에 설치비 €209.00, GEX63(RTX PRO 6000, 96GB)은 월 €999.00에 설치비 €999.00이며, 모두 부가세 별도이고 헬싱키에 있습니다.
+- **지역 클라우드의 시간 단위 GPU:** [Vultr, DigitalOcean, UpCloud의 GPU 클라우드](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **마켓플레이스 시간 단위 가격:** [Vast.ai 리뷰](/ko/power-local-llm/vast-ai-review).
+- **임대 대 구매:** [GPU 클라우드 임대와 온프레미스 구매 비교](/ko/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **PromptQuorum은 이 페이지의 어떤 서버도 빌리거나 벤치마크하거나 직접 테스트하지 않았습니다.** 모든 내용은 2026년 12월 23일에 각 업체 공식 페이지에서 읽은 것입니다.
+- **업체 기재:** GPU 모델, 가격, 과금 조건, 위치, 환불·SLA 조건, 보안 관련 기재를 [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server), [CUDO Compute](https://docs.cudocompute.com/)에서 읽었습니다. 약관, SLA, 개인정보 페이지가 있으면 포함합니다.
+- **읽지 못한 것:** 공식 페이지가 HTTP 403을 반환한 LumaDock, CUDO Compute의 SLA 페이지, 404를 반환한 Database Mart 이용약관.
+- **PromptQuorum의 평가:** 점수표, 시간 과금 대 월정액 계산, VRAM 적합 표(이 사이트 요약표를 바탕으로 한 계산), 구매/건너뛰기 가이드.
+- **측정하지 않은 것:** 가동률, 네트워크 속도, 지원 응답 시간, 초당 토큰 수.
+- CUDO Compute는 지금도 GPU를 시간 단위로 빌려주나요?
+- CUDO Compute 문서는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔고, 클러스터 페이지는 배포가 128 GPU부터 문의 양식을 통한다고 안내합니다(2026년 12월 23일에 읽은 내용).
+- Cherry Servers의 GPU 서버는 얼마인가요?
+- 해당 페이지(2026년 12월 23일에 읽은 내용)에 따르면 달러 전환 기준 A100 80GB는 시간당 $2.160부터(월 $1,516.00), A40 48GB는 $0.733, A10 24GB는 $0.474, A2 16GB는 $0.218부터입니다. 기본 표시는 유로입니다. 여러 모델이 대기 목록입니다.
+- Cherry Servers 데이터센터는 어디에 있고 제공은 얼마나 빠른가요?
+- 홈페이지는 리투아니아, 암스테르담, 시카고, 싱가포르, 스톡홀름, 프랑크푸르트, 도쿄를 게시합니다. GPU 페이지에는 리투아니아만 보이고 어떤 GPU가 어디에 있는지는 안내가 없습니다. 제공 시간은 "최대 24시간"과 "희망 지역에 따라 24~72시간"이 모두 적혀 있습니다.
+- Cherry Servers에 환불 보증이 있나요?
+- 서비스 약관에 따르면 약관을 위반하지 않은 고객은 주문 후 15일 이내에 환불을 신청할 수 있고 설치비, 비표준 부품, 제3자 라이선스는 차감됩니다. 남은 선불 고정 기간은 서면으로 달리 합의하지 않는 한 환불되지 않습니다. 홈페이지는 15일 환불 보증을 홍보합니다(2026년 12월 23일에 읽은 내용).
+- GPU Mart는 Database Mart와 같은 곳인가요?
+- gpu-mart.com에 따르면 GPU Mart는 2005년에 설립되어 텍사스주 리그시티에 주소를 둔 Database Mart LLC의 브랜드이며, databasemart.com도 이를 자사 브랜드 중 하나로 게시합니다(2026년 12월 23일에 읽은 내용). 두 사이트는 같은 회사의 GPU 서버를 판매합니다.
+- Database Mart의 H100은 얼마인가요?
+- Database Mart의 플랜 데이터에 따르면 Enterprise Dedicated H100 80GB는 1개월 약정 월 $2,599, 3개월 약정 $2,399, 12개월 약정 $2,199, 24개월 약정 $2,099입니다(2026년 12월 23일에 읽은 내용). 플랜 카드에는 24개월 약정 값이 표시됩니다.
+- Database Mart의 GPU 서버는 어디에 있고 무엇을 약속하나요?
+- 게시된 37개 플랜은 모두 미국에 있으며 데이터센터 페이지는 텍사스주 댈러스와 미주리주 캔자스시티를 명시합니다. SLA 페이지는 가동률 99.9%에 보상은 크레딧뿐이라고 밝히고, 개인정보 처리방침은 GDPR 같은 미국 밖의 데이터 보호 체계에 대한 준수를 표명하지 않는다고 밝힙니다(2026년 12월 23일에 읽은 내용).
+- 임대한 GPU 서버에서 70B 모델을 돌릴 수 있나요?
+- 이 사이트의 VRAM 요약표에 따르면 70B 모델의 Q4_K_M은 약 44GB의 VRAM이 필요하므로 48GB 카드는 빠듯하고 80GB 카드(A100, H100)는 여유 있게 들어갑니다. VRAM 계산이며 속도 측정이 아닙니다.
+- LumaDock의 GPU VPS 플랜에 대해 무엇을 읽을 수 있었나요?
+- 아무것도 읽지 못했습니다. 공식 페이지가 HTTP 403을 반환해 읽을 수 없었으므로 PromptQuorum은 플랜, 가격, 위치, 조건에 대해 아무것도 주장하지 않습니다. 약관과 환불 정책은 직접 읽으십시오.
+- GPU 서버가 시간 단위 클라우드 GPU보다 싼가요?
+- GPU가 한 달의 대부분 바쁠 때만 그렇습니다. Cherry Servers의 게시 요금으로 PromptQuorum이 계산한 손익분기는 A2, A10, A40이 월 약 584~590시간, A100이 약 702시간이며, 그보다 적으면 시간 과금이 더 쌉니다. Database Mart는 월 단위 약정을 게시하며 읽은 페이지에 시간당 요금은 없었습니다. 가격은 2026년 12월 23일에 읽은 각 업체 페이지의 값이고 점수는 PromptQuorum의 평가입니다.
+- [최고의 클라우드 GPU 제공업체](/ko/power-local-llm/best-cloud-gpu-providers) — 이 페이지가 속한 허브
+- [Vultr, DigitalOcean, UpCloud의 GPU 클라우드](/ko/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — 시간 단위 지역 GPU 클라우드
+- [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour) — 시간 단위 가격 비교
+- [Runpod 대 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing) — 시간 단위 마켓플레이스 두 곳
+- [구매 대 임대 비용 계산기](/ko/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — 임대가 더 이상 이득이 아닌 시점
+- [Ollama 설치 방법](/ko/local-llms/how-to-install-ollama) — 임대 서버에서 모델 실행하기
+- [vLLM 설명](/ko/power-local-llm/vllm-explained) — 모델을 API로 제공하기
+- 전용 GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart
+- GPU 서버 호스트 네 곳을 2026년 12월 23일에 읽은 공식 페이지로 비교했습니다. CUDO Compute는 공개 온디맨드 플랫폼을 2026년 3월 31일에 종료했다고 밝혔습니다. Cherry Servers는 A100 80GB를 시간당 $2.160부터 게시하고, Database Mart(GPU Mart로도 판매)는 H100 80GB를 1개월 약정 월 $2,599, 24개월 약정 $2,099로 게시합니다. LumaDock 페이지는 읽을 수 없었습니다. 평가는 각 업체의 점수 항목 평균(각각 4, 5, 4개 항목, 4.0, 7.0
+- Servidor GPU dedicado 2026: CUDO, Cherry Servers, Database Mart
+- Servidor GPU dedicado 2026: Cherry, Database Mart, CUDO
+- Hospedagem de servidores GPU é alugar uma máquina GPU inteira (dedicada, bare metal ou GPU VPS) por um prazo fixo, em vez de pagar por hora em um dos [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers). Esta página compara quatro hosts a partir das próprias páginas we
+- Servidor GPU dedicado comparado: Cherry Servers A100 desde US$ 2,160/h, Database Mart (GPU Mart) H100 desde US$ 2.099/mês, CUDO só clusters de 128 GPUs.
+- Servidores GPU dedicados em 2026: a CUDO Compute informa que encerrou a plataforma sob demanda, Cherry Servers e Database Mart (GPU Mart) publicam preços, LumaDock não pôde ser lida.
+- Desenvolvedores e equipes pequenas que querem um servidor GPU de prazo fixo para inferência ou fine-tuning de LLM
+- **Segundo suas páginas (lidas em 23 de dezembro de 2026), a Cherry Servers lista A100 80GB desde US$ 2,160/h (em espera) e a Database Mart (GPU Mart) H100 80GB desde US$ 2.099/mês (24 meses).** A CUDO Compute diz ter encerrado o serviço sob demanda.
+- Qual host de servidores GPU você deve usar: CUDO, Cherry Servers, Database Mart (GPU Mart) ou LumaDock?
+- Segundo as próprias páginas, lidas em 23 de dezembro de 2026: a Cherry Servers serve para servidores dedicados por hora ou de prazo fixo, com prazo de reembolso de 15 dias nos termos, mas a maioria dos modelos de GPU está em lista de espera. A Database Mart, que também vende como GPU Mart, lista 37 
+- CUDO Compute: plataforma sob demanda encerrada em 31 de março de 2026 (documentação)
+- Cherry Servers: A100 80GB desde US$ 2,160/h (US$ 1.516,00/mês, lista de espera), A2 16GB desde US$ 0,218/h; a página mostra euros por padrão, os valores em dólar vêm do seletor de moeda
+- Database Mart (GPU Mart): 37 planos de GPU nos EUA; H100 80GB a US$ 2.599/mês em 1 mês, US$ 2.099/mês em 24 meses; RTX 5090 32GB VPS a US$ 419/mês em 24 meses
+- LumaDock: as páginas oficiais retornaram HTTP 403 e não puderam ser lidas, então nada se afirma sobre seus planos
+- Todas as notas são avaliações da PromptQuorum a partir das páginas dos provedores, não um teste prático de laboratório
+- Como a PromptQuorum avalia
+- A documentação da CUDO Compute informa que a plataforma pública sob demanda foi encerrada em 31 de março de 2026, enquanto Cherry Servers e Database Mart (também vendida como GPU Mart) alugam servidores GPU dedicados a preços publicados e as páginas da LumaDock não puderam ser lidas.
+- Um host de servidores GPU aluga uma máquina inteira com placa de vídeo por um período fixo, geralmente um mês ou mais, em vez de cobrar por hora. Isso combina com um modelo que roda o dia todo. Combina mal com um experimento curto, porque você paga o tempo esteja a GPU ocupada ou não.
+- Guia rápido de decisão. Avaliação da PromptQuorum a partir das páginas dos provedores, lidas em 23 de dezembro de 2026: Cherry Servers e Database Mart são as duas opções aqui com preços publicados legíveis; a CUDO Compute é só para clusters grandes.
+- **Alugue um servidor GPU se:**
+- Seu modelo ou API roda a maior parte do dia, de modo que um preço mensal fixo supera a cobrança por hora
+- Você quer um servidor dedicado, que a Cherry Servers descreve como uma máquina privada com todo o hardware para um usuário
+- Você quer um provedor com sedes na UE (a Cherry Servers lista Lituânia, Estocolmo, Amsterdã e Frankfurt; a página de GPU não diz qual GPU fica onde)
+- Você quer uma ampla gama de GPUs publicada com prazos mensais (a Database Mart lista 37 planos)
+- Você precisa de uma GPU por poucas horas; alugue por hora, veja os [melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers)
+- Você esperava que a CUDO Compute alugasse GPUs avulsas sob demanda: a documentação informa que a plataforma pública sob demanda foi encerrada em 31 de março de 2026
+- Você precisa de entrega imediata: a página de GPU da Cherry Servers informa tanto «até 24 horas» quanto «24 a 72 horas» conforme a região
+- Você precisa tratar seus dados sob regras europeias de proteção de dados: a política de privacidade da Database Mart informa que não declara conformidade com marcos de fora dos EUA, como o GDPR
+- Você precisa de planos e preços da LumaDock: as páginas oficiais dela não puderam ser lidas
+- **Avaliação da PromptQuorum a partir das páginas oficiais de cada provedor, lidas em 23 de dezembro de 2026. Não é um teste prático de laboratório; a PromptQuorum não alugou nem mediu esses servidores.** As notas pesam a adequação para quem quer rodar um LLM em um servidor GPU alugado, então um vend
+- 3/10, a partir de 128 GPUs
+- Geral (só critérios com nota)
+- Avaliação da PromptQuorum, não um teste prático de laboratório. A confiabilidade (disponibilidade, velocidade de rede, desempenho real) não foi medida e por isso fica sem nota; a página de SLA da Database Mart foi lida, mas um texto de SLA é uma promessa, não uma evidência. O geral (só critérios com
+- CUDO Compute: segundo a [documentação](https://docs.cudocompute.com/), plataforma sob demanda encerrada em 31 de março de 2026; clusters desde 128 GPUs, sem preços
+- Cherry Servers: as tarifas de GPU «a partir de» vão de US$ 0,218/h (A2) a US$ 2,160/h (A100) no seletor em dólar; a maioria dos modelos está em lista de espera; os termos dão um prazo de reembolso de 15 dias, com condições
+- Database Mart (GPU Mart): 37 planos de GPU, só nos EUA, preços mensais com prazos de 1, 3, 12 e 24 meses; a H100 custa US$ 2.599/mês em 1 mês e US$ 2.099/mês em 24 meses
+- Nas tarifas listadas pela Cherry, o preço mensal só vence a cobrança por hora acima de cerca de 584 a 590 horas por mês na maioria das placas (702 na A100), cálculo da PromptQuorum
+- LumaDock: planos e preços não tratados porque as páginas oficiais retornaram HTTP 403 e não puderam ser lidas
+- Um modelo de 70B em Q4 precisa de cerca de 44 GB de VRAM segundo o [guia rápido de VRAM](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) deste site, então uma placa de 48 GB ou 80 GB serve
+- Os preços vêm de cada página oficial, lida em 23 de dezembro de 2026, e mudam com frequência
+- **Escolha a Cherry Servers para servidores dedicados por hora ou de prazo fixo com GPU opcional, em um provedor com sedes na UE (não se informa qual sede hospeda cada GPU), e a Database Mart (também vendida como GPU Mart) para uma ampla gama de GPUs publicada (37 planos) com prazos mensais nos EUA.*
+- **Um host de servidores GPU entrega uma máquina por um período fixo, em vez de uma fatia horária de um pool compartilhado.** A troca: flexibilidade por uma tarifa fixa menor. Para o lado horário da comparação, veja a tabela de [custo de GPU na nuvem por hora](/pt/prompt-bites/cloud-gpu-cost-per-hour
+- **Servidor dedicado:** uma máquina física inteira para você, sem virtualização. A Cherry Servers descreve cada servidor como uma máquina privada com todo o hardware para um usuário.
+- **GPU VPS:** uma máquina virtual com uma GPU associada. A Database Mart lista oito planos de GPU VPS, de uma RTX 5060 de 8 GB a uma RTX Pro 6000 de 96 GB.
+- **Cluster:** muitas GPUs conectadas e operadas pelo provedor. A CUDO Compute vende isso, a partir de 128 GPUs.
+- **Modelo de cobrança:** a Cherry Servers lista cobrança por hora e de prazo fixo. A Database Mart lista prazos de 1, 3, 12 e 24 meses, e o preço mensal cai conforme o prazo cresce. Confira o prazo mínimo de cada plano: seus planos VPS RTX Pro 4000, 5000 e 6000 só existem em 3, 12 e 24 meses.
+- **Entrega:** a página de GPU da Cherry Servers diz «até 24 horas» em um ponto e «24 a 72 horas conforme a região preferida» em outro, enquanto a página inicial anuncia implantações em 12 minutos para servidores pré-configurados. A Database Mart anuncia em geral uma implantação de 15 minutos, sem tem
+- **Custos além da tarifa principal:** a página de planos da Database Mart indica uma taxa de instalação única de US$ 39 nos complementos; a Hetzner, uma alternativa abaixo, cobra taxa de instalação nos servidores GPU da sua página de preços de GPU. As páginas de GPU da Cherry Servers e da Database Ma
+- Preços: o que cada host lista
+- **Cada número abaixo vem da página do próprio provedor, lida em 23 de dezembro de 2026, em USD.** A Cherry Servers mostra euros por padrão e guarda valores em dólar atrás do seletor de moeda; a tabela usa os valores em dólar e os itens abaixo dão os preços em euros. As tarifas da Cherry são preços «
+- US$ 2,160/h, US$ 1.516,00/mês, espera
+- US$ 0,733/h, US$ 432,26/mês, espera
+- US$ 0,474/h, US$ 277,13/mês, espera
+- US$ 0,218/h, US$ 127,33/mês
+- US$ 419/mês (24 m), US$ 539 (1 m)
+- US$ 649/mês (24 m), US$ 749 (3 m)
+- US$ 409/mês (24 m), US$ 549 (1 m)
+- US$ 1.559/mês (24 m), US$ 1.699 (1 m)
+- US$ 2.099/mês (24 m), US$ 2.599 (1 m)
+- Cherry Servers na visão padrão em euros: A100 80GB desde €2,019/h ou €1.416,82/mês, A40 €0,685/h ou €403,98/mês, A10 €0,443/h ou €259,00/mês, A2 €0,204/h ou €119,00/mês. Dessas quatro, só a A2 mostra «Configure Server»; as outras três mostram «Join waiting list». Os preços não são em reais; impostos
+- A Cherry Servers também lista três servidores-base com GPU opcional (AMD Ryzen 7700X, AMD EPYC 7402P e Intel Gold 6230R), cada um desde €0,272/h ou €135,15/mês (US$ 0,291/h, US$ 144,61/mês); o Ryzen aceita até 1 GPU e o EPYC até 2.
+- A Database Mart também lista planos multi-GPU, por exemplo 2x RTX 4090 a US$ 729/mês, 2x RTX 5090 a US$ 859/mês e 4x A100 40GB a US$ 1.899/mês em 24 meses. Alguns outros planos da página mostram preço promocional com o preço antigo riscado; confirme o prazo antes de comparar.
+- Hora contra mês nas tarifas listadas pela Cherry (cálculo da PromptQuorum): a A100 a US$ 2,160/h por 730 horas daria US$ 1.576,80, contra US$ 1.516,00 listados por mês; um mês fixo economiza cerca de 4%. Na A2, na A10 e na A40, o preço mensal fica perto de 80% de 730 horas cobradas. O preço mensal s
+- A GPU Mart é uma marca da Database Mart LLC segundo gpu-mart.com; os planos de [databasemart.com](https://www.databasemart.com/gpu-server) e de [gpu-mart.com](https://www.gpu-mart.com/) pertencem, portanto, à mesma empresa.
+- LumaDock: nenhum preço é dado porque as páginas oficiais retornaram HTTP 403 e não puderam ser lidas; consulte [lumadock.com](https://lumadock.com/) diretamente.
+- **A VRAM decide o tamanho do modelo, e o [guia rápido de VRAM](/pt/prompt-bites/deepseek-r1-distill-vram-cheatsheet) deste site coloca as destilações do DeepSeek-R1 em cerca de 9,5 GB (14B), 20,5 GB (32B) e 44 GB (70B) na quantização Q4_K_M.** Esses números são os pesos mais uma pequena margem; um c
+- Avaliação da PromptQuorum a partir de aritmética de VRAM, não um benchmark medido: nenhum valor de tokens por segundo é dado porque a PromptQuorum não testou esses servidores.
+- Duas placas de 24 GB não se comportam como uma de 48 GB: o modelo precisa ser dividido entre as GPUs, o que dá trabalho de configuração. Um modelo maior que a VRAM pode transbordar para a memória do sistema em alguns motores, o que deixa a geração mais lenta; a PromptQuorum não mediu quanto.
+- **Um servidor GPU de prazo fixo combina com cargas que rodam por muito tempo; um experimento curto sai mais barato por hora em outro lugar.**
+- **API de inferência sempre ativa:** um modelo de 14B a 70B atendendo uma ferramenta interna o dia todo, onde uma tarifa mensal fixa é previsível.
+- **Execuções longas de fine-tuning:** trabalhos de vários dias em uma única placa de 48 GB a 96 GB, onde a cobrança por hora também somaria bastante.
+- **GPU privada para testes sensíveis:** uma máquina inteira para um cliente, como a Cherry Servers descreve seus servidores dedicados (não é garantia de proteção de dados, veja Riscos e confiança).
+- **Treinamento em clusters grandes:** o caso principal em que a CUDO Compute se aplica, a partir de 128 GPUs pelo processo comercial.
+- **Não serve:** poucas horas de GPU ou uma rajada de jobs paralelos; provedores por hora atendem melhor. Um servidor parado que continua cobrando é a surpresa comum; confira o que cada plano cobra em repouso.
+- **Só fatos, das páginas dos próprios provedores lidas em 23 de dezembro de 2026.** A PromptQuorum não testou disponibilidade nem suporte e não leu todas as páginas do site de cada provedor.
+- **Reembolsos, Cherry Servers:** segundo seus termos de serviço, um cliente que cumpriu os termos pode pedir reembolso em até 15 dias após um pedido, e a Cherry se compromete a pagar em 7 dias, menos taxas de instalação, componentes fora do padrão e licenças de terceiros. Os termos excluem reembolso 
+- **Cobrança, Cherry Servers:** cobrança por hora e de prazo fixo; mais de 20 formas de pagamento, incluindo cripto; os reembolsos voltam na moeda paga. Os termos dizem que os servidores mais baratos para clientes novos que pagam em cripto exigem verificação de identidade ou um depósito de 100 EUR.
+- **SLA e créditos, Database Mart:** a página de SLA informa 99,9% de disponibilidade de rede e plataforma; a compensação é um crédito de serviço (três vezes a indisponibilidade adicional definida, limitado à cobrança mensal do serviço afetado), aplicado só a faturas futuras e jamais pago em dinheiro;
+- **Cobrança, CUDO Compute:** nenhum preço é publicado; os termos de serviço informam que vale a lei da Inglaterra e do País de Gales salvo acordo em contrário, com compromissos fixados no formulário de pedido ou em documentos de SLA. A página de SLA não foi lida.
+- **Onde está o hardware:** a página inicial da Cherry Servers lista Lituânia, Amsterdã, Chicago, Singapura, Estocolmo, Frankfurt e Tóquio, enquanto a página de GPU mostra só uma bandeira da Lituânia; a página de data centers da Database Mart lista Dallas (Texas) e Kansas City (Missouri), sem nível Ti
+- **Empresa e lei, Cherry Servers:** os termos nomeiam a UAB «Cherry servers», empresa lituana com sede em Šiauliai, sob lei lituana com arbitragem em Vilnius (exceto para consumidores).
+- **Tratamento de dados, Cherry Servers:** informa que cada servidor é uma máquina privada, com proteção DDoS por padrão e armazenamento de backup na página de GPU; os termos de serviço dizem, porém, que a Cherry Servers não oferece serviços de backup e que os backups são responsabilidade do cliente; 
+- **Tratamento de dados, Database Mart:** a política de privacidade informa que a Database Mart LLC é uma empresa americana que opera sob a lei dos EUA, que não declara conformidade com marcos de proteção de dados de fora dos EUA como o GDPR e que não oferece aditivos de tratamento de dados. Afirma qu
+- **Tratamento de dados, CUDO Compute:** informa na [página de clusters](https://www.cudocompute.com/products/clusters) operações alinhadas ao GDPR («GDPR-aligned») e residência de dados soberana aplicada (declarações do fornecedor, não verificadas pela PromptQuorum; se o seu uso está em conformidade 
+- **LumaDock:** as páginas não puderam ser lidas (HTTP 403), então aqui não se trata de tratamento de dados, sedes nem reembolsos. Leia os termos dela você mesmo antes de mover dados para lá.
+- Não coloque dados regulados ou pessoais em nenhum host antes de ler a política de privacidade e os termos de tratamento de dados. Isto não é aconselhamento jurídico.
+- **A hospedagem de prazo fixo troca flexibilidade por um preço fixo.**
+- Cherry Servers: cobrança por hora ou de prazo fixo, sedes da UE listadas (local da GPU não informado), prazo de reembolso de 15 dias nos termos
+- Database Mart (GPU Mart): 37 planos de GPU publicados da RTX 5060 à H100, com pedido online e SLA de 99,9% informado
+- Servidores dedicados: a Cherry Servers descreve cada um como uma máquina privada para um cliente
+- Um custo mensal fixo combina com um modelo sempre ativo
+- Cherry Servers: a maioria dos modelos de GPU listados mostra lista de espera, e a entrega vai de «até 24 horas» a «24 a 72 horas» conforme a região
+- Database Mart: só sedes nos EUA, sem declaração de GDPR na política de privacidade, e a compensação do SLA são créditos, não dinheiro
+- CUDO Compute: informa que encerrou a plataforma pública sob demanda em 31 de março de 2026; clusters a partir de 128 GPUs
+- LumaDock: páginas não legíveis
+- Pagar horas ociosas se a GPU não estiver ocupada
+- **Confira o preço atual e o prazo mínimo na página do provedor antes de contratar.**
+- 1. Escolha o tamanho de modelo de que precisa e depois a classe de VRAM na tabela de encaixe acima.
+- 2. Abra a página do provedor e confira a GPU exata, a sede e o prazo mínimo.
+- 3. Cherry Servers: GPUs com lista de espera exigem que você entre nela; modelos com «Configure Server» podem ser contratados.
+- 4. Database Mart: escolha um plano e um prazo; o preço mensal muda com o prazo.
+- 5. CUDO Compute: preencha o formulário de solicitação na página de clusters; espere uma conversa comercial.
+- 6. LumaDock: abra o site e confira você mesmo o plano, o preço, a sede e as condições de reembolso.
+- **Servidores GPU dedicados da Hetzner:** segundo [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu), lido em 23 de dezembro de 2026, o GEX45 (RTX PRO 4000, 24 GB) custa €214,00/mês mais €209,00 de instalação e o GEX63 (RTX PRO 6000, 96 GB) €999,00/mês mais €999,00 de instalação, 
+- **GPU na nuvem por hora com um provedor regional:** [GPU cloud da Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **Preços por hora de um marketplace:** [resenha da Vast.ai](/pt/power-local-llm/vast-ai-review).
+- **Alugar ou comprar:** [alugar GPU na nuvem ou comprar on-prem](/pt/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **Comprar um servidor:** [guia de compra de servidores GPU corporativos](/pt/local-llms/enterprise-gpu-server-buying-guide-2026).
+- Como a PromptQuorum avalia
+- **A PromptQuorum não alugou, mediu nem testou na prática nenhum servidor desta página.** Tudo é lido nas páginas oficiais dos provedores em 23 de dezembro de 2026.
+- **Informado pelo provedor:** modelos de GPU, preços, condições de cobrança, sedes, reembolsos, SLA e declarações de segurança, lidos em [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers), [Database Mart](https://www.databasemart.com/gpu-server) e [CUDO Compute](https://docs.cudoco
+- **Não lido:** a LumaDock, cujas páginas oficiais retornaram HTTP 403, a página de SLA da CUDO Compute e os termos de serviço da Database Mart, que retornaram 404.
+- **Avaliação da PromptQuorum:** o scorecard, o cálculo hora contra mês, a tabela de encaixe de VRAM (aritmética a partir do guia rápido deste site) e a orientação de comprar ou evitar.
+- **Não medido:** disponibilidade, velocidade de rede, tempo de resposta do suporte e tokens por segundo.
+- A documentação da CUDO Compute informa que a plataforma pública sob demanda foi encerrada em 31 de março de 2026, e a página de clusters diz que as implantações começam em 128 GPUs por um formulário de solicitação (lido em 23 de dezembro de 2026).
+- Quanto custa um servidor GPU da Cherry Servers?
+- Segundo a página, lida em 23 de dezembro de 2026, a Cherry Servers lista tarifas «a partir de» US$ 2,160/h (US$ 1.516,00/mês) para uma A100 80GB, US$ 0,733/h para uma A40 48GB, US$ 0,474/h para uma A10 24GB e US$ 0,218/h para uma A2 16GB no seletor em dólar; a visão padrão é em euros. Vários modelos
+- Onde ficam os data centers da Cherry Servers e qual a velocidade de entrega?
+- A página inicial da Cherry Servers lista Lituânia, Amsterdã, Chicago, Singapura, Estocolmo, Frankfurt e Tóquio; a página de GPU mostra só a Lituânia e não diz qual GPU fica onde. Para a entrega, informa tanto «até 24 horas» quanto «24 a 72 horas conforme a região preferida».
+- A Cherry Servers tem garantia de devolução do dinheiro?
+- Segundo os termos de serviço, um cliente que cumpriu os termos pode pedir reembolso em até 15 dias após um pedido, menos taxas de instalação, componentes fora do padrão e licenças de terceiros; os termos excluem reembolso do prazo prepago restante, salvo acordo por escrito. A página inicial anuncia 
+- GPU Mart é o mesmo que Database Mart?
+- Segundo gpu-mart.com, a GPU Mart é uma marca da Database Mart LLC, empresa fundada em 2005 com endereço em League City (Texas), e databasemart.com a lista entre suas marcas (lido em 23 de dezembro de 2026). Os dois sites vendem servidores GPU sob essa mesma empresa.
+- Os dados de plano da Database Mart dão a Enterprise Dedicated H100 80GB a US$ 2.599 por mês em 1 mês, US$ 2.399 em 3 meses, US$ 2.199 em 12 meses e US$ 2.099 em 24 meses (lido em 23 de dezembro de 2026). O cartão do plano mostra o valor de 24 meses.
+- Onde ficam os servidores GPU da Database Mart e o que o provedor promete?
+- Os 37 planos listados ficam todos nos EUA; a página de data centers cita Dallas (Texas) e Kansas City (Missouri). A página de SLA informa 99,9% de disponibilidade com créditos como única compensação, e a política de privacidade diz que não declara conformidade com marcos de proteção de dados de fora
+- Um servidor GPU alugado roda um modelo de 70B?
+- Um modelo de 70B em Q4_K_M precisa de cerca de 44 GB de VRAM segundo o guia rápido de VRAM deste site, então uma placa de 48 GB fica justa e uma de 80 GB (A100, H100) cabe com folga. É aritmética de VRAM, não uma medição de velocidade.
+- O que foi possível ler sobre os planos de GPU VPS da LumaDock?
+- Nada. As páginas oficiais retornaram HTTP 403 e não puderam ser lidas, então a PromptQuorum não afirma nada sobre planos, preços, sedes ou condições. Leia você mesmo os termos e a política de reembolso.
+- Um servidor GPU sai mais barato que GPUs na nuvem por hora?
+- Só se a GPU ficar ocupada a maior parte do mês. Nas tarifas listadas pela Cherry Servers, o cálculo da PromptQuorum põe o ponto de equilíbrio em cerca de 584 a 590 horas por mês para A2, A10 e A40 e em cerca de 702 horas para a A100; abaixo disso, a cobrança por hora custa menos. A Database Mart lis
+- [Melhores provedores de GPU na nuvem](/pt/power-local-llm/best-cloud-gpu-providers) — o hub a que esta página pertence
+- [GPU cloud da Vultr, DigitalOcean e UpCloud](/pt/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU na nuvem regional por hora
+- [Runpod vs Vast.ai: preços](/pt/prompt-bites/runpod-vs-vastai-pricing) — dois marketplaces por hora
+- [Calculadora de comprar ou alugar](/pt/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — quando alugar deixa de compensar
+- [Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm) — ajuste o tamanho do modelo a uma placa
+- Servidor GPU dedicado 2026: CUDO, Cherry Servers, Database Mart
+- Uma comparação de quatro hosts de servidores GPU a partir de suas páginas web, lidas em 23 de dezembro de 2026. A CUDO Compute informa que encerrou a plataforma pública sob demanda em 31 de março de 2026; a Cherry Servers lista uma A100 80GB desde US$ 2,160 por hora; a Database Mart (também vendida 
+- استضافة خوادم GPU 2026: CUDO، Cherry، Database Mart
+- استضافة خوادم GPU المخصصة 2026: Cherry وDatabase Mart
+- استضافة خوادم GPU تعني استئجار جهاز GPU كامل (مخصص أو Bare Metal أو GPU VPS) لمدة ثابتة، بدلًا من الدفع بالساعة لدى أحد [أفضل مزودي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers). تقارن هذه الصفحة أربعة مضيفين اعتمادًا على صفحاتهم الرسمية التي قُرئت في 23 ديسمبر 2026: CUDO Compute وCherr
+- مقارنة استضافة خوادم GPU: A100 لدى Cherry Servers من $2.160 للساعة، وH100 لدى Database Mart (GPU Mart) من $2,099 شهريًا، وCUDO عناقيد فقط.
+- خوادم GPU المخصصة 2026: تذكر CUDO Compute إغلاق منصة الطلب الفوري، وتنشر Cherry Servers وDatabase Mart (GPU Mart) أسعارها، وتعذّرت قراءة LumaDock.
+- المطورون والفرق الصغيرة الذين يريدون خادم GPU بمدة ثابتة لاستدلال LLM أو الضبط الدقيق
+- **وفق الصفحات الرسمية لكل مزوّد (قُرئت في 23 ديسمبر 2026)، تُدرج Cherry Servers بطاقة A100 80GB من $2.160 للساعة (قائمة انتظار)، وتُدرج Database Mart (وتُباع أيضًا باسم GPU Mart) بطاقة H100 80GB من $2,099 شهريًا لمدة 24 شهرًا.** وتذكر CUDO Compute أنها أغلقت منصة الطلب الفوري.
+- أي مضيف خوادم GPU تختار: CUDO أم Cherry Servers أم Database Mart (GPU Mart) أم LumaDock؟
+- وفق صفحاتها الرسمية التي قُرئت في 23 ديسمبر 2026: تناسب Cherry Servers الخوادم المخصصة بالساعة أو بمدة ثابتة، وتذكر شروطها مهلة طلب استرداد مدتها 15 يومًا، لكن معظم طرازات GPU في قائمة انتظار. أما Database Mart، التي تُباع أيضًا باسم GPU Mart، فتُدرج 37 باقة GPU (من RTX 5060 إلى H100، في الولايات ال
+- CUDO Compute: تذكر وثائقها إغلاق منصة الطلب الفوري في 31 مارس 2026
+- Cherry Servers: A100 80GB من $2.160 للساعة ($1,516.00 شهريًا، قائمة انتظار)، وA2 16GB من $0.218 للساعة؛ تعرض الصفحة اليورو افتراضيًا وقيم الدولار من مبدّل العملة
+- Database Mart (GPU Mart): 37 باقة GPU في الولايات المتحدة؛ H100 80GB بسعر $2,599 شهريًا لمدة شهر و$2,099 شهريًا لمدة 24 شهرًا؛ وRTX 5090 32GB VPS بسعر $419 شهريًا لمدة 24 شهرًا
+- LumaDock: أعادت صفحاتها الرسمية الخطأ HTTP 403 ولم يمكن قراءتها، لذلك لا يُزعم شيء عن باقاتها
+- جميع الدرجات تقييمات من PromptQuorum اعتمادًا على صفحات المزودين الرسمية، وليست اختبارًا عمليًا في مختبر
+- تذكر وثائق CUDO Compute أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026، بينما تؤجّر Cherry Servers وDatabase Mart (التي تُباع أيضًا باسم GPU Mart) خوادم GPU مخصصة بأسعار منشورة، وتعذّرت قراءة صفحات LumaDock.
+- يؤجّر لك مضيف خوادم GPU جهازًا كاملًا ببطاقة رسوميات لمدة ثابتة، عادةً شهر أو أكثر، بدلًا من الفوترة بالساعة. يناسب هذا نموذجًا يعمل طوال اليوم. ولا يناسب تجربة قصيرة، لأنك تدفع عن المدة سواء كانت GPU مشغولة أم لا.
+- دليل قرار سريع. تقييم PromptQuorum اعتمادًا على صفحات المزودين الرسمية التي قُرئت في 23 ديسمبر 2026: Cherry Servers وDatabase Mart هما الخياران الوحيدان هنا ذوا الأسعار المنشورة المقروءة؛ أما CUDO Compute فللعناقيد الكبيرة فقط.
+- كان نموذجك أو واجهتك البرمجية تعمل معظم اليوم، فيتفوق السعر الشهري الثابت على الفوترة بالساعة
+- أردت خادمًا مخصصًا، وتصفه Cherry Servers بأنه جهاز خاص بكامل العتاد لمستخدم واحد
+- أردت مزودًا بمواقع في الاتحاد الأوروبي (تذكر Cherry Servers ليتوانيا وستوكهولم وأمستردام وفرانكفورت؛ ولا تبيّن صفحة GPU أي بطاقة في أي موقع)
+- أردت تشكيلة GPU كبيرة منشورة بمدد شهرية (تُدرج Database Mart 37 باقة)
+- كنت تحتاج GPU لبضع ساعات؛ استأجر بالساعة بدلًا من ذلك، انظر [أفضل مزودي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers)
+- توقعت أن تؤجّر CUDO Compute بطاقات مفردة عند الطلب: تذكر وثائقها أن المنصة العامة للطلب الفوري أُغلقت في 31 مارس 2026
+- تحتاج تسليمًا فوريًا: تذكر صفحة GPU لدى Cherry Servers كلًّا من «حتى 24 ساعة» و«من 24 إلى 72 ساعة» بحسب المنطقة
+- تحتاج معالجة بياناتك وفق شروط حماية البيانات الأوروبية: تذكر سياسة الخصوصية لدى Database Mart أنها لا تقرّ بالامتثال لأطر خارج الولايات المتحدة مثل GDPR
+- تحتاج باقات LumaDock وأسعارها: تعذّرت قراءة صفحاتها الرسمية
+- **تقييم PromptQuorum اعتمادًا على الصفحات الرسمية لكل مزود، التي قُرئت في 23 ديسمبر 2026. هذا ليس اختبارًا عمليًا في مختبر؛ لم تستأجر PromptQuorum هذه الخوادم ولم تقِس أداءها.** تزن الدرجات الملاءمة لمن يريد تشغيل LLM على خادم GPU مستأجر، لذا يحصل بائع العناقيد فقط على درجات منخفضة في معايير الخدمة 
+- 9/10، Blackwell وما بعدها
+- 6/10، قُرئت الأسئلة والشروط
+- تقييم PromptQuorum وليس اختبارًا عمليًا في مختبر. لم تُقَس الموثوقية (التوافر وسرعة الشبكة والإنتاجية الفعلية)، لذلك لا درجة لها؛ وقد قُرئت صفحة اتفاقية مستوى الخدمة لدى Database Mart، لكن نص الاتفاقية وعد وليس دليلًا. الإجمالي (المعايير المقيَّمة فقط) هو متوسط المعايير المقيَّمة مقرّبًا: أربعة معاي
+- CUDO Compute: تذكر [الوثائق](https://docs.cudocompute.com/) أن المنصة العامة للطلب الفوري أُغلقت في 31 مارس 2026؛ تبدأ العناقيد من 128 وحدة GPU عبر نموذج طلب، ولا أسعار منشورة
+- Cherry Servers: تتراوح أسعار GPU «من» بين $0.218 للساعة (A2) و$2.160 للساعة (A100) في مبدّل الدولار؛ معظم الطرازات في قائمة انتظار؛ وتذكر شروطها مهلة استرداد مدتها 15 يومًا بشروط
+- Database Mart (GPU Mart): 37 باقة GPU، في الولايات المتحدة فقط، بأسعار شهرية لمدد 1 و3 و12 و24 شهرًا؛ تكلّف H100 مبلغ $2,599 شهريًا لمدة شهر و$2,099 شهريًا لمدة 24 شهرًا
+- وفق أسعار Cherry المدرجة، لا يتفوق السعر الشهري على الفوترة بالساعة إلا فوق نحو 584 إلى 590 ساعة شهريًا لمعظم البطاقات (702 لبطاقة A100)، وهذا حساب من PromptQuorum
+- LumaDock: لا تتناول الصفحة باقاتها وأسعارها لأن صفحاتها الرسمية أعادت HTTP 403 ولم يمكن قراءتها
+- يحتاج نموذج 70B بتكميم Q4 إلى نحو 44 جيجابايت من VRAM وفق [ملخص VRAM](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) في هذا الموقع، لذا تناسبه بطاقة 48 جيجابايت أو 80 جيجابايت
+- الأسعار من كل صفحة رسمية قُرئت في 23 ديسمبر 2026، وتتغير كثيرًا
+- **اختر Cherry Servers للخوادم المخصصة بالساعة أو بمدة ثابتة مع GPU اختيارية، لدى مزود بمواقع في الاتحاد الأوروبي (لا يُبيَّن أي موقع يستضيف أي GPU)، واختر Database Mart (التي تُباع أيضًا باسم GPU Mart) لتشكيلة GPU كبيرة منشورة (37 باقة) بمدد شهرية في الولايات المتحدة.** كلاهما ينشر الأسعار ويتيح للم
+- **يمنحك مضيف خوادم GPU جهازًا لمدة ثابتة بدلًا من شريحة بالساعة من مجموعة مشتركة.** المقايضة: مرونة أقل مقابل سعر ثابت أدنى. لجانب الساعة في المقارنة، انظر جدول [تكلفة GPU السحابي بالساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour).
+- **الخادم المخصص:** جهاز فيزيائي كامل لك دون محاكاة افتراضية. تصف Cherry Servers كل خادم بأنه جهاز خاص بكامل العتاد لمستخدم واحد.
+- **GPU VPS:** جهاز افتراضي مزوّد ببطاقة GPU. تُدرج Database Mart ثماني باقات GPU VPS، من RTX 5060 بسعة 8 جيجابايت إلى RTX Pro 6000 بسعة 96 جيجابايت.
+- **العنقود:** عدد كبير من وحدات GPU مترابطة ويشغّلها المزود. تبيع CUDO Compute هذا النوع، بدءًا من 128 وحدة GPU.
+- **نموذج الفوترة:** تُدرج Cherry Servers الفوترة بالساعة والمدة الثابتة. وتُدرج Database Mart مددًا من 1 و3 و12 و24 شهرًا، ويقلّ السعر الشهري كلما طالت المدة. راجع الحد الأدنى للمدة لكل باقة: باقات VPS من RTX Pro 4000 و5000 و6000 متاحة فقط بمدد 3 و12 و24 شهرًا.
+- **التسليم:** تذكر صفحة GPU لدى Cherry Servers «حتى 24 ساعة» في موضع و«من 24 إلى 72 ساعة بحسب المنطقة المفضلة» في موضع آخر، بينما تعلن صفحتها الرئيسية عن نشر خلال 12 دقيقة للخوادم المهيأة مسبقًا. تعلن Database Mart عمومًا عن أسرع نشر خلال 15 دقيقة دون أزمنة لكل باقة.
+- **تكاليف تتجاوز السعر المعلن:** تذكر صفحة باقات Database Mart رسم إعداد لمرة واحدة بقيمة $39 على الإضافات؛ أما Hetzner، وهي بديل أدناه، فتفرض رسم إعداد على خوادم GPU في صفحة أسعار GPU لديها. لا تذكر صفحات GPU لدى Cherry Servers وDatabase Mart ما إذا كانت الأسعار تشمل ضريبة القيمة المضافة، فراجع إجما
+- الأسعار: ما يدرجه كل مضيف
+- **كل رقم أدناه من صفحة المزود نفسه التي قُرئت في 23 ديسمبر 2026، بالدولار الأمريكي.** تعرض Cherry Servers اليورو افتراضيًا وتحمل قيم الدولار خلف مبدّل العملة؛ يستخدم الجدول قيم الدولار وتذكر البنود أدناه أسعار اليورو. أسعار Cherry أسعار «من». تذكر بيانات باقات Database Mart سعرًا شهريًا لكل مدة (1 و
+- $2.160/ساعة، $1,516.00/شهر، انتظار
+- $0.733/ساعة، $432.26/شهر، انتظار
+- $0.474/ساعة، $277.13/شهر، انتظار
+- $419/شهر (24 شهرًا)، $539 (شهر)
+- $649/شهر (24 شهرًا)، $749 (3 أشهر)
+- $409/شهر (24 شهرًا)، $549 (شهر)
+- $1,559/شهر (24 شهرًا)، $1,699 (شهر)
+- $2,099/شهر (24 شهرًا)، $2,599 (شهر)
+- Cherry Servers في عرض اليورو الافتراضي: A100 80GB من €2.019 للساعة أو €1,416.82 شهريًا، وA40 بسعر €0.685 للساعة أو €403.98 شهريًا، وA10 بسعر €0.443 للساعة أو €259.00 شهريًا، وA2 بسعر €0.204 للساعة أو €119.00 شهريًا. من هذه الأربعة تعرض A2 وحدها «Configure Server»، وتعرض الثلاثة الأخرى «Join waiting 
+- تُدرج Cherry Servers أيضًا ثلاثة خوادم أساسية تكون فيها GPU اختيارية (AMD Ryzen 7700X وAMD EPYC 7402P وIntel Gold 6230R)، كلٌّ منها من €0.272 للساعة أو €135.15 شهريًا ($0.291 للساعة، $144.61 شهريًا)؛ يتسع Ryzen لوحدة GPU واحدة وEPYC لوحدتين.
+- تُدرج Database Mart أيضًا باقات متعددة GPU، مثل 2x RTX 4090 بسعر $729 شهريًا، و2x RTX 5090 بسعر $859 شهريًا، و4x A100 40GB بسعر $1,899 شهريًا لمدة 24 شهرًا. تعرض بعض الباقات الأخرى في الصفحة سعر تخفيض مع شطب السعر القديم؛ تأكد من المدة قبل المقارنة.
+- الساعة مقابل الشهر وفق أسعار Cherry المدرجة (حساب PromptQuorum): بطاقة A100 بسعر $2.160 للساعة على مدى 730 ساعة تساوي $1,576.80، مقابل $1,516.00 مدرجة شهريًا، فيوفّر الشهر الثابت نحو 4%. وفي A2 وA10 وA40 يبلغ السعر الشهري نحو 80% من 730 ساعة مفوترة. إذن لا يتفوق السعر الشهري إلا فوق نحو 584 إلى 590 
+- وفق gpu-mart.com، GPU Mart علامة تجارية لشركة Database Mart LLC؛ فباقات [databasemart.com](https://www.databasemart.com/gpu-server) و[gpu-mart.com](https://www.gpu-mart.com/) تعود إلى الشركة نفسها.
+- LumaDock: لا يُذكر سعر لأن الصفحات الرسمية أعادت HTTP 403 ولم يمكن قراءتها؛ راجع [lumadock.com](https://lumadock.com/) مباشرة.
+- لا تدرج CUDO Compute أسعارًا؛ ولا تُستخدم تدوينة CUDO أقدم من إغلاق المنصة بوصفها سعرًا حاليًا.
+- **تحدد VRAM حجم النموذج، ويضع [ملخص VRAM](/ar/prompt-bites/deepseek-r1-distill-vram-cheatsheet) في هذا الموقع نماذج DeepSeek-R1 المقطّرة عند نحو 9.5 جيجابايت (14B) و20.5 جيجابايت (32B) و44 جيجابايت (70B) بتكميم Q4_K_M.** هذه الأرقام أوزان مع هامش صغير؛ والسياق الطويل يحتاج أكثر. للطريقة العامة، انظر
+- 32B، بالكاد (نحو 20.5 GB)
+- تقييم PromptQuorum من حساب VRAM وليس معيارًا مقيسًا: لا يُذكر رقم للرموز في الثانية لأن PromptQuorum لم تختبر هذه الخوادم.
+- يشغّل الخادم المستأجر البرمجيات نفسها التي تعمل على جهاز محلي. لتجربة نموذج أولًا، اتبع [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama)؛ ولخادم واجهة برمجية مشترك، انظر [شرح vLLM](/ar/power-local-llm/vllm-explained).
+- بطاقتان بسعة 24 جيجابايت لا تعملان كبطاقة واحدة بسعة 48 جيجابايت: يجب تقسيم النموذج على وحدات GPU، وهذا يضيف عمل إعداد. وقد يفيض النموذج الأكبر من VRAM إلى ذاكرة النظام في بعض بيئات التشغيل، فيبطؤ التوليد؛ ولم تقِس PromptQuorum مقدار ذلك.
+- **يناسب خادم GPU بمدة ثابتة أحمال العمل التي تعمل لفترات طويلة؛ والتجربة القصيرة أرخص بالساعة في مكان آخر.**
+- **واجهة استدلال تعمل دائمًا:** نموذج من 14B إلى 70B يخدم أداة داخلية طوال اليوم، حيث يسهل التنبؤ بسعر شهري ثابت.
+- **عمليات ضبط دقيق طويلة:** مهام تمتد أيامًا على بطاقة واحدة بسعة 48 إلى 96 جيجابايت، حيث تتراكم الفوترة بالساعة أيضًا.
+- **GPU خاصة لاختبارات حساسة:** جهاز كامل لعميل واحد، كما تصف Cherry Servers خوادمها المخصصة (وهذا ليس ضمانًا لحماية البيانات، انظر المخاطر والثقة).
+- **تدريب على عناقيد كبيرة:** الحالة الرئيسية التي تنطبق فيها CUDO Compute، من 128 وحدة GPU عبر عملية المبيعات لديها.
+- **غير مناسب:** بضع ساعات من GPU أو دفعة مهام متوازية؛ فالمزودون بالساعة أنسب لذلك. والمفاجأة المعتادة خادم متوقف يستمر في الفوترة، فراجع ما تحاسب عليه كل باقة أثناء الخمول.
+- **وقائع فقط، من صفحات المزودين أنفسهم التي قُرئت في 23 ديسمبر 2026.** لم تختبر PromptQuorum التوافر ولا الدعم، ولم تقرأ كل صفحة في موقع كل مزود.
+- **الاسترداد، Cherry Servers:** وفق شروط خدمتها، يمكن للعميل الذي لم يخالف الشروط طلب استرداد خلال 15 يومًا من الطلب، وتلتزم Cherry بالدفع خلال 7 أيام بعد خصم رسوم الإعداد والمكونات غير القياسية وتراخيص الأطراف الثالثة. وتنص على عدم استرداد المدة الثابتة المدفوعة مسبقًا المتبقية ما لم يُتفق كتابةً عل
+- **الفوترة، Cherry Servers:** فوترة بالساعة وبمدة ثابتة؛ أكثر من 20 وسيلة دفع منها العملات المشفرة؛ ويعود الاسترداد بالعملة المدفوعة. تقول الشروط إن أرخص الخوادم للعملاء الجدد الذين يدفعون بالعملات المشفرة تتطلب التحقق من الهوية أو شحن 100 يورو.
+- **اتفاقية مستوى الخدمة والأرصدة، Database Mart:** تذكر صفحتها توافر الشبكة والمنصة بنسبة 99.9%؛ والتعويض رصيد خدمة (ثلاثة أضعاف وقت التوقف الإضافي المعرَّف، بحد أقصى الرسم الشهري للخدمة المتأثرة) يُطبَّق على الفواتير المستقبلية فقط ولا يُدفع نقدًا، والمطالبات خلال 8 أيام عمل. وتدرج استثناءات منها ال
+- **الفوترة، CUDO Compute:** لا أسعار منشورة؛ وتذكر شروط خدمتها أن قوانين إنجلترا وويلز هي الحاكمة ما لم يُتفق على غير ذلك، مع تحديد الالتزامات في نموذج الطلب أو وثائق اتفاقية مستوى الخدمة. لم تُقرأ صفحة اتفاقية مستوى الخدمة.
+- **أين العتاد:** تذكر الصفحة الرئيسية لـ Cherry Servers ليتوانيا وأمستردام وشيكاغو وسنغافورة وستوكهولم وفرانكفورت وطوكيو، بينما تعرض صفحة GPU علم ليتوانيا فقط؛ وتذكر صفحة مراكز بيانات Database Mart دالاس بولاية تكساس وكانساس سيتي بولاية ميزوري دون تصنيف Tier أو شهادات؛ وتذكر CUDO Compute منشآت حاصلة 
+- **الشركة والقانون، Cherry Servers:** تسمّي شروطها UAB «Cherry servers»، شركة ليتوانية مقرها المسجل في شياولياي، وفق القانون الليتواني مع تحكيم في فيلنيوس (ما لم يكن العميل مستهلكًا).
+- **التعامل مع البيانات، Cherry Servers:** تذكر أن كل خادم جهاز خاص، مع حماية من DDoS افتراضيًا ومساحة نسخ احتياطي في صفحة GPU؛ لكن شروط خدمتها تقول إن Cherry Servers لا تقدّم خدمات نسخ احتياطي وإن النسخ الاحتياطي مسؤولية العميل، فتأكد مما ينطبق على خادمك.
+- **التعامل مع البيانات، Database Mart:** تذكر سياسة الخصوصية أن Database Mart LLC شركة أمريكية تعمل وفق القانون الأمريكي، وأنها لا تقرّ بالامتثال لأطر حماية بيانات خارج الولايات المتحدة مثل GDPR، ولا تقدّم ملاحق معالجة بيانات. وتقول إنها لا تبيع محتوى العملاء ولا تؤجّره ولا تشاركه مع أطراف ثالثة لأغر
+- **التعامل مع البيانات، CUDO Compute:** تذكر في [صفحة العناقيد](https://www.cudocompute.com/products/clusters) عمليات متوافقة مع GDPR («GDPR-aligned») وفرض إقامة سيادية للبيانات (ادعاءات ذاتية من المورّد لم تتحقق منها PromptQuorum، ويعتمد امتثال استخدامك لـ GDPR على التزاماتك أنت بصفتك مسؤول معالجة ا
+- **LumaDock:** تعذّرت قراءة صفحاتها (HTTP 403)، لذا لا تتناول هذه الصفحة تعاملها مع البيانات أو مواقعها أو الاسترداد لديها. اقرأ شروطها بنفسك قبل نقل بيانات إليها.
+- لا تضع بيانات خاضعة للتنظيم أو بيانات شخصية لدى أي مضيف قبل أن تقرأ سياسة خصوصيته وشروط معالجة البيانات لديه. هذا ليس استشارة قانونية.
+- **الاستضافة بمدة ثابتة تقايض المرونة بسعر ثابت.**
+- Cherry Servers: فوترة بالساعة أو بمدة ثابتة، ومواقع أوروبية مدرجة (موقع GPU غير مذكور)، ومهلة استرداد 15 يومًا في شروطها
+- Database Mart (GPU Mart): 37 باقة GPU منشورة من RTX 5060 إلى H100، مع طلب عبر الإنترنت واتفاقية مستوى خدمة بنسبة 99.9% مذكورة
+- الخوادم المخصصة: تصف Cherry Servers كلًّا منها بأنه جهاز خاص لعميل واحد
+- Cherry Servers: معظم طرازات GPU المدرجة في قائمة انتظار، والتسليم من «حتى 24 ساعة» إلى «من 24 إلى 72 ساعة» بحسب المنطقة
+- Database Mart: مواقع في الولايات المتحدة فقط، ولا إقرار بـ GDPR في سياسة الخصوصية، وتعويض اتفاقية مستوى الخدمة أرصدة لا نقد
+- CUDO Compute: تذكر أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026؛ والعناقيد من 128 وحدة GPU
+- LumaDock: تعذّرت قراءة صفحاتها
+- دفع ثمن ساعات الخمول إذا لم تكن GPU مشغولة
+- **راجع السعر الحالي والحد الأدنى للمدة في صفحة المزود نفسه قبل الطلب.**
+- 2. افتح صفحة المزود وراجع الـ GPU بالتحديد والموقع والحد الأدنى للمدة.
+- 3. Cherry Servers: البطاقات المعلّمة بقائمة انتظار تتطلب الانضمام إليها؛ والطرازات التي تعرض «Configure Server» يمكن طلبها.
+- 4. Database Mart: اختر باقة ومدة فوترة؛ يتغير السعر الشهري بتغير المدة.
+- 5. CUDO Compute: املأ نموذج الطلب في صفحة العناقيد؛ وتوقّع محادثة مع المبيعات.
+- 6. LumaDock: افتح الموقع وراجع الباقة والسعر والموقع وشروط الاسترداد بنفسك.
+- **إن لم تناسبك المدة الثابتة، فهناك خيارات بالساعة وسحابات أكبر وشراء العتاد.**
+- **خوادم GPU المخصصة لدى Hetzner:** وفق [hetzner.com](https://www.hetzner.com/dedicated-rootserver/matrix-gpu) كما قُرئ في 23 ديسمبر 2026، يكلّف GEX45 (RTX PRO 4000، سعة 24 جيجابايت) €214.00 شهريًا مع رسم إعداد €209.00، ويكلّف GEX63 (RTX PRO 6000، سعة 96 جيجابايت) €999.00 شهريًا مع رسم إعداد €999.00،
+- **GPU سحابي بالساعة لدى مزود سحابي إقليمي:** [GPU السحابي لدى Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud).
+- **أسعار سوق بالساعة:** [مراجعة Vast.ai](/ar/power-local-llm/vast-ai-review).
+- **الإيجار مقابل الشراء:** [استئجار GPU سحابي مقابل الشراء محليًا](/ar/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai).
+- **أكثر من بطاقة واحدة:** [LLM محلية بعدة GPU](/ar/local-llms/multi-gpu-local-llms).
+- **لم تستأجر PromptQuorum أي خادم في هذه الصفحة ولم تقِس أداءه ولم تختبره عمليًا.** كل شيء مقروء من الصفحات الرسمية للمزودين في 23 ديسمبر 2026.
+- **ما ذكره المزود:** طرازات GPU والأسعار وشروط الفوترة والمواقع وشروط الاسترداد واتفاقية مستوى الخدمة وبيانات الأمان، مقروءة من [Cherry Servers](https://www.cherryservers.com/dedicated-gpu-servers) و[Database Mart](https://www.databasemart.com/gpu-server) و[CUDO Compute](https://docs.cudocompute.com/
+- **ما لم يُقرأ:** LumaDock التي أعادت صفحاتها الرسمية HTTP 403، وصفحة اتفاقية مستوى الخدمة لدى CUDO Compute، وشروط خدمة Database Mart التي أعادت 404.
+- **تقييم PromptQuorum:** بطاقة التقييم، وحساب الساعة مقابل الشهر، وجدول ملاءمة VRAM (حساب من ملخص هذا الموقع)، وإرشاد الشراء أو التخطي.
+- **ما لم يُقَس:** التوافر وسرعة الشبكة وزمن استجابة الدعم والرموز في الثانية.
+- هل لا تزال CUDO Compute تؤجّر وحدات GPU بالساعة؟
+- تذكر وثائق CUDO Compute أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026، وتقول صفحة العناقيد إن النشر يبدأ من 128 وحدة GPU عبر نموذج طلب (قُرئ في 23 ديسمبر 2026).
+- وفق صفحتها كما قُرئت في 23 ديسمبر 2026، تُدرج Cherry Servers أسعار «من» بقيمة $2.160 للساعة ($1,516.00 شهريًا) لبطاقة A100 80GB، و$0.733 للساعة لـ A40 48GB، و$0.474 للساعة لـ A10 24GB، و$0.218 للساعة لـ A2 16GB في مبدّل الدولار؛ والعرض الافتراضي باليورو. تُظهر عدة طرازات قائمة انتظار.
+- أين مراكز بيانات Cherry Servers وما سرعة التسليم؟
+- تذكر الصفحة الرئيسية لـ Cherry Servers ليتوانيا وأمستردام وشيكاغو وسنغافورة وستوكهولم وفرانكفورت وطوكيو؛ وتعرض صفحة GPU ليتوانيا فقط ولا تبيّن أي بطاقة في أي موقع. وتذكر للتسليم كلًّا من «حتى 24 ساعة» و«من 24 إلى 72 ساعة بحسب المنطقة المفضلة».
+- وفق شروط خدمتها، يمكن للعميل الذي لم يخالف الشروط طلب استرداد خلال 15 يومًا من الطلب بعد خصم رسوم الإعداد والمكونات غير القياسية وتراخيص الأطراف الثالثة؛ ولا استرداد للمدة الثابتة المدفوعة مسبقًا المتبقية ما لم يُتفق كتابةً على خلاف ذلك. وتعلن صفحتها الرئيسية عن ضمان استرداد لمدة 15 يومًا (قُرئ في 2
+- هل GPU Mart هي نفسها Database Mart؟
+- وفق gpu-mart.com، GPU Mart علامة تجارية لشركة Database Mart LLC، وهي شركة تأسست عام 2005 وعنوانها في ليغ سيتي بولاية تكساس، ويدرجها databasemart.com ضمن علاماته (قُرئ في 23 ديسمبر 2026). يبيع الموقعان خوادم GPU تحت هذه الشركة نفسها.
+- تذكر بيانات باقة Database Mart أن Enterprise Dedicated H100 80GB بسعر $2,599 شهريًا لمدة شهر، و$2,399 لمدة 3 أشهر، و$2,199 لمدة 12 شهرًا، و$2,099 لمدة 24 شهرًا (قُرئ في 23 ديسمبر 2026). تعرض بطاقة الباقة قيمة 24 شهرًا.
+- أين خوادم GPU لدى Database Mart وماذا تعد؟
+- جميع الباقات الـ 37 المدرجة في الولايات المتحدة؛ وتذكر صفحة مراكز البيانات دالاس بولاية تكساس وكانساس سيتي بولاية ميزوري. تذكر صفحة اتفاقية مستوى الخدمة توافرًا بنسبة 99.9% مع أرصدة فقط، وتقول سياسة الخصوصية إنها لا تقرّ بالامتثال لأطر حماية بيانات خارج الولايات المتحدة مثل GDPR (قُرئ في 23 ديسمبر 2
+- هل يستطيع خادم GPU مستأجر تشغيل نموذج 70B؟
+- يحتاج نموذج 70B بتكميم Q4_K_M إلى نحو 44 جيجابايت من VRAM وفق ملخص VRAM في هذا الموقع، لذا تكون بطاقة 48 جيجابايت بالكاد كافية وبطاقة 80 جيجابايت (A100 أو H100) كافية بهامش. هذا حساب VRAM وليس قياسًا للسرعة.
+- ماذا أمكن قراءته عن باقات GPU VPS لدى LumaDock؟
+- لا شيء. أعادت صفحاتها الرسمية HTTP 403 ولم يمكن قراءتها، لذلك لا تدّعي PromptQuorum شيئًا عن باقاتها أو أسعارها أو مواقعها أو شروطها. اقرأ شروطها وسياسة الاسترداد بنفسك.
+- فقط إذا كانت GPU مشغولة معظم الشهر. وفق أسعار Cherry Servers المدرجة، يضع حساب PromptQuorum نقطة التعادل عند نحو 584 إلى 590 ساعة شهريًا لـ A2 وA10 وA40 ونحو 702 ساعة لـ A100؛ وتحت ذلك تكون الفوترة بالساعة أقل تكلفة. تُدرج Database Mart مددًا شهرية ولا سعر ساعة في الصفحات المقروءة. الأسعار من صفحة ك
+- [أفضل مزودي GPU السحابي](/ar/power-local-llm/best-cloud-gpu-providers) — المحور الذي تنتمي إليه هذه الصفحة
+- [GPU السحابي لدى Vultr وDigitalOcean وUpCloud](/ar/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud) — GPU سحابي إقليمي بالساعة
+- [تكلفة GPU السحابي بالساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour) — مقارنة الأسعار بالساعة
+- [مقارنة أسعار Runpod وVast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) — سوقان بالساعة
+- [حاسبة الشراء مقابل الإيجار](/ar/local-llms/local-llm-cost-calculator-build-vs-rent-2026) — متى يتوقف الإيجار عن الجدوى
+- [كم VRAM يحتاج LLM محلي](/ar/local-llms/how-much-vram-local-llm) — طابِق حجم النموذج مع البطاقة
+- [كيفية تثبيت Ollama](/ar/local-llms/how-to-install-ollama) — شغّل نموذجًا على خادم مستأجر
+- [شرح vLLM](/ar/power-local-llm/vllm-explained) — قدّم نموذجًا كواجهة برمجية
+- استضافة خوادم GPU 2026: CUDO، Cherry، Database Mart
+- مقارنة بين أربعة مضيفي خوادم GPU اعتمادًا على صفحاتهم الرسمية التي قُرئت في 23 ديسمبر 2026. تذكر CUDO Compute أن منصتها العامة للطلب الفوري أُغلقت في 31 مارس 2026؛ وتُدرج Cherry Servers بطاقة A100 80GB من $2.160 للساعة؛ وتُدرج Database Mart (التي تُباع أيضًا باسم GPU Mart) بطاقة H100 80GB بسعر $2,59

@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -137835,6 +137835,238 @@
     "baseline": {
       "position": 8.3,
       "impressions": 694,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "01f96b02-db0f-48cc-bc9c-82385e51fb2f",
+    "slug": "power-local-llm/gpu-server-hosting-cudo-cherry-database-mart",
+    "date": "2026-12-23T18:40:48.672Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "GPU Server Hosting 2026: CUDO Compute, Cherry Servers, Database Mart (and LumaDock GPU VPS)",
+        "new": "Dedicated GPU Server Hosting 2026: CUDO, Cherry, Database Mart"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "GPU Server Hosting 2026: CUDO, Cherry, Database Mart",
+        "new": "Dedicated GPU Server Hosting 2026: Cherry, Database Mart"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "GPU server hosting 2026: CUDO says it closed on-demand, Cherry lists A100 from $2.362/hr, Database Mart H100 $1,039.60/mo first term (renews $2,599).",
+        "new": "Dedicated GPU server hosting compared: Cherry Servers A100 from $2.160/hr, Database Mart (GPU Mart) H100 from $2,099/mo, CUDO now clusters only."
+      },
+      {
+        "field": "de.title",
+        "old": "GPU-Server-Hosting 2026: CUDO Compute, Cherry Servers, Database Mart (und LumaDock GPU VPS)",
+        "new": "GPU-Server mieten 2026: CUDO, Cherry Servers, Database Mart"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "GPU-Server-Hosting 2026: CUDO, Cherry, Database Mart",
+        "new": "GPU-Server mieten 2026: Cherry, Database Mart, CUDO"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "GPU-Server-Hosting 2026: CUDO nach eigenen Angaben ohne On-Demand, Cherry A100 ab 2,362 $/Std., Database Mart H100 1.039,60 $/Mo. im 1. Term (danach 2.599 $).",
+        "new": "GPU-Server mieten im Vergleich: Cherry Servers A100 ab 2,160 $/Std., Database Mart (GPU Mart) H100 ab 2.099 $/Monat, CUDO nur noch Cluster ab 128 GPUs."
+      },
+      {
+        "field": "fr.title",
+        "old": "Hébergement de serveurs GPU 2026 : CUDO Compute, Cherry Servers, Database Mart (et LumaDock GPU VPS)",
+        "new": "Serveur GPU dédié 2026 : CUDO, Cherry Servers, Database Mart"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Serveurs GPU dédiés 2026 : CUDO, Cherry, Database Mart",
+        "new": "Serveur GPU dédié 2026 : Cherry, Database Mart, CUDO"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Serveurs GPU 2026 : CUDO indique avoir fermé son offre à la demande, Cherry propose l\\'A100 dès 2,362 $/h, Database Mart H100 à 1 039,60 $/mois (puis 2 599 $).",
+        "new": "Serveur GPU dédié comparé : Cherry Servers A100 dès 2,160 $/h, Database Mart (GPU Mart) H100 dès 2 099 $/mois, CUDO réservé aux clusters de 128 GPU."
+      },
+      {
+        "field": "es.title",
+        "old": "Alojamiento de servidores con GPU 2026: CUDO Compute, Cherry Servers, Database Mart (y GPU VPS de LumaDock)",
+        "new": "Servidor GPU dedicado 2026: CUDO, Cherry Servers, Database Mart"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Servidores con GPU 2026: CUDO, Cherry y Database Mart",
+        "new": "Servidor GPU dedicado 2026: Cherry, Database Mart, CUDO"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Servidores con GPU 2026: CUDO indica que cerró el on-demand, Cherry A100 desde US$ 2,362/h, Database Mart H100 US$ 1.039,60/mes (renueva US$ 2.599).",
+        "new": "Servidor GPU dedicado comparado: Cherry Servers A100 desde 2,160 $/h, Database Mart (GPU Mart) H100 desde 2.099 $/mes, CUDO solo clústeres de 128 GPU."
+      },
+      {
+        "field": "ja.title",
+        "old": "GPUサーバーホスティング（2026）：CUDO Compute、Cherry Servers、Database Mart（とLumaDock GPU VPS）",
+        "new": "専用GPUサーバーホスティング2026：CUDO、Cherry Servers、Database Mart"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "GPUサーバーホスティング比較2026：CUDOなど",
+        "new": "GPUサーバー ホスティング 2026：CUDO Compute"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GPUサーバーホスティング2026：CUDOは公式にオンデマンド終了と表示、CherryはA100が1時間2.362ドルから、Database MartはH100が初回月1,039.60ドル（更新後2,599ドル）。",
+        "new": "GPUサーバーホスティングを比較。Cherry ServersはA100が1時間2.160ドルから、Database Mart（GPU Mart）はH100が月2,099ドルから。CUDOは128GPU以上向けです。"
+      },
+      {
+        "field": "zh.title",
+        "old": "GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart（及 LumaDock GPU VPS）",
+        "new": "GPU 服务器托管 2026：CUDO Compute、Cherry Servers、Database Mart"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "GPU服务器托管2026：CUDO、Cherry等",
+        "new": "GPU服务器托管2026：Cherry Servers等对比"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "GPU 服务器托管 2026：CUDO 称已关闭按需平台，Cherry A100 每小时 $2.362 起，Database Mart H100 首期每月 $1,039.60（续费 $2,599）。",
+        "new": "GPU服务器托管对比：Cherry Servers A100 每小时 $2.160 起，Database Mart（GPU Mart）H100 每月 $2,099 起，CUDO 仅提供集群。"
+      },
+      {
+        "field": "ko.title",
+        "old": "GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart (및 LumaDock GPU VPS)",
+        "new": "전용 GPU 서버 호스팅 2026: CUDO Compute, Cherry Servers, Database Mart"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "GPU 서버 호스팅 2026: CUDO·Cherry 등",
+        "new": "GPU 서버 호스팅 2026: Cherry·Database Mart"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "GPU 서버 호스팅 2026: CUDO는 온디맨드를 종료했다고 밝힘, Cherry A100 시간당 $2.362부터, Database Mart H100 첫 약정 월 $1,039.60(갱신 $2,599).",
+        "new": "GPU 서버 호스팅 비교: Cherry Servers A100은 시간당 $2.160부터, Database Mart(GPU Mart) H100은 월 $2,099부터, CUDO는 클러스터 전용입니다."
+      },
+      {
+        "field": "pt.title",
+        "old": "Hospedagem de Servidor GPU 2026: CUDO Compute, Cherry Servers, Database Mart (e GPU VPS da LumaDock)",
+        "new": "Servidor GPU dedicado 2026: CUDO, Cherry Servers, Database Mart"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Hospedagem de GPU 2026: CUDO, Cherry, Database Mart",
+        "new": "Servidor GPU dedicado 2026: Cherry, Database Mart, CUDO"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Hospedagem de GPU 2026: a CUDO diz ter encerrado o sob demanda, Cherry A100 a partir de US$ 2,362/h, Database Mart H100 US$ 1.039,60/mês (renova US$ 2.599).",
+        "new": "Servidor GPU dedicado comparado: Cherry Servers A100 desde US$ 2,160/h, Database Mart (GPU Mart) H100 desde US$ 2.099/mês, CUDO só clusters de 128 GPUs."
+      },
+      {
+        "field": "ar.title",
+        "old": "استضافة خوادم GPU 2026: CUDO Compute وCherry Servers وDatabase Mart (وLumaDock GPU VPS)",
+        "new": "استضافة خوادم GPU 2026: CUDO، Cherry، Database Mart"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "استضافة خوادم GPU 2026: CUDO وCherry وDatabase Mart",
+        "new": "استضافة خوادم GPU المخصصة 2026: Cherry وDatabase Mart"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "استضافة خوادم GPU 2026: CUDO تذكر أنها أغلقت الطلب الفوري، وCherry تُدرج A100 من $2.362/ساعة، وDatabase Mart H100 بـ $1,039.60/شهر أولًا (يتجدد $2,599).",
+        "new": "مقارنة استضافة خوادم GPU: A100 لدى Cherry Servers من $2.160 للساعة، وH100 لدى Database Mart (GPU Mart) من $2,099 شهريًا، وCUDO عناقيد فقط."
+      }
+    ],
+    "reason": "Full refresh: provider pages read 2026-12-23, new EN title/meta/lead from GSC queries (dedicated gpu server hosting, gpu mart), per-term prices, risk section, local examples",
+    "queries": [
+      "dedicated gpu server hosting",
+      "gpu server hosting",
+      "gpu mart",
+      "gpu-mart",
+      "gpumart",
+      "lumadock"
+    ],
+    "baseline": {
+      "position": 28.85,
+      "impressions": 328,
+      "clicks": 1,
+      "ctr": 0.003048780487804878,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "48ba1fb6-ea0c-4c2a-a076-f7ad8ba79658",
+    "slug": "prompt-bites/is-balcony-solar-legal-utah",
+    "date": "2026-12-23T19:07:22.504Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Utah HB 340 has applied since May 7, 2025: plug-in solar up to 1,200 W, no utility approval or fees, UL or equivalent lab certification. Not legal advice.",
+        "new": "Per its text, Utah HB 340 has applied since May 7, 2025: plug-in solar to 1,200 W, no utility approval, UL or equal certification. H.B. 29 may change it."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Utah HB 340 gilt seit 7. Mai 2025: Steckersolar bis 1.200 W, ohne Genehmigung oder Gebühr, UL- oder gleichwertige Zertifizierung. Keine Rechtsberatung.",
+        "new": "Laut Text gilt Utahs HB 340 seit 7. Mai 2025: Steckersolar bis 1.200 W ohne Versorger-Zustimmung, UL- oder gleichwertige Zertifizierung. H.B. 29 offen."
+      },
+      {
+        "field": "fr.title",
+        "old": "Le solaire de balcon est-il légal dans l'Utah ?",
+        "new": "Le solaire de balcon est-il légal dans l’Utah ?"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "La loi HB 340 de l\\'Utah s\\'applique depuis le 7 mai 2025 : solaire branchable jusqu\\'à 1 200 W, sans frais ni accord, certification UL ou équivalente.",
+        "new": "La HB 340 de l’Utah s’applique depuis le 7 mai 2025 : solaire enfichable jusqu’à 1 200 W, sans accord du fournisseur, certification UL ou équivalente."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ユタ州HB 340は2025年5月7日から適用。1,200Wまでのプラグイン式ソーラーは電力会社の承認や手数料が不要で、UL等の認証が必要。法的助言ではありません。",
+        "new": "条文によると、ユタ州HB 340は2025年5月7日から適用。1,200Wまでのプラグイン式ソーラーは電力会社の承認が不要で、UL等の認証が必要。H.B. 29で変わる可能性があります。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "犹他州HB 340自2025年5月7日起适用：1,200瓦以内的插电式太阳能无需电力公司批准或付费，需UL或等效实验室认证。本文非法律意见。",
+        "new": "据条文，犹他州HB 340自2025年5月7日起适用：1,200瓦以内的插电式太阳能无需电力公司批准，需UL或等效实验室认证。H.B. 29可能带来变化。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "La ley HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación ni tarifas, con certificación UL o equivalente.",
+        "new": "Según el texto, la HB 340 de Utah rige desde el 7 de mayo de 2025: solar enchufable hasta 1200 W, sin aprobación de la eléctrica, con UL o equivalente."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A lei HB 340 de Utah vale desde 7 de maio de 2025: solar plug-in até 1.200 W, sem aprovação nem taxas da concessionária, certificação UL ou equivalente.",
+        "new": "Segundo o texto, a HB 340 de Utah vale desde 7 de maio de 2025: solar plug-in até 1.200 W, sem aprovação da concessionária, certificação UL ou equivalente."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "يسري HB 340 في يوتا منذ 7 مايو 2025: طاقة شمسية قابلة للتوصيل حتى 1,200 واط دون موافقة أو رسوم من الشركة، مع اعتماد UL أو معادل. ليست استشارة قانونية.",
+        "new": "وفق نصه يسري HB 340 في يوتا منذ 7 مايو 2025: طاقة شمسية قابلة للتوصيل حتى 1,200 واط دون موافقة الشركة، مع اعتماد UL أو معادل. وقد يغيّره H.B. 29."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "유타주 HB 340은 2025년 5월 7일부터 적용됩니다. 1,200W 이하 플러그인 태양광은 전력회사 승인·수수료가 없고 UL 등 인증이 필요합니다. 법률 자문 아님.",
+        "new": "조문에 따르면 유타주 HB 340은 2025년 5월 7일부터 적용. 1,200W 이하 플러그인 태양광은 전력회사 승인 불필요, UL 또는 동등 인증 필요. H.B. 29로 변경 가능."
+      }
+    ],
+    "reason": "Full refresh: HB 340 attributed to enrolled text and Utah Code, H.B. 29 (2027) proposal added, certification sources (RMP, UL Solutions, Hoymiles/CSA claim) attributed, EIA rate economics, 9-locale parity, new heroes",
+    "queries": [
+      "balcony solar utah",
+      "utah balcony solar law",
+      "utah plug in solar law",
+      "is plug in solar legal in utah",
+      "utah plug in solar"
+    ],
+    "baseline": {
+      "position": 19.42,
+      "impressions": 103,
       "clicks": 0,
       "ctr": 0,
       "period": "28d to 2026-12-23"
