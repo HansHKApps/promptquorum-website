@@ -1437,7 +1437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures associées',
         items: [
           '[Outils vocaux et audio locaux comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — synthèse vocale, reconnaissance vocale et agents vocaux côte à côte.',
-          "[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — l'app de transcription plus complète.",
+          "[Avis sur MacWhisper](/fr/power-local-llm/macwhisper-review) — l'app de transcription plus complète.",
           '[Test de Whisper Notes](/fr/power-local-llm/whisper-notes-review) — une alternative iPhone et Mac avec étiquettes de locuteurs.',
           '[Test de Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — le moteur ouvert derrière de nombreuses apps Whisper locales.',
           "[Le Local LLM Software Directory complet](/fr/directory) — un répertoire plus large d'outils d'IA locale sur toutes les plateformes.",
@@ -2395,7 +2395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[本地语音和音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 文字转语音、语音转文字和语音代理并排比较。',
-          '[MacWhisper评测](/zh/power-local-llm/macwhisper-review) — 功能更多的转录应用。',
+          '[MacWhisper点评](/zh/power-local-llm/macwhisper-review) — 功能更多的转录应用。',
           '[Whisper Notes评测](/zh/power-local-llm/whisper-notes-review) — 带说话人标注的iPhone和Mac替代方案。',
           '[Whisper.cpp评测](/zh/power-local-llm/whisper-cpp-review) — 许多本地Whisper应用背后的开放引擎。',
           '[完整的Local LLM Software Directory](/zh/directory) — 涵盖多个平台的本地AI工具的更广泛目录。',

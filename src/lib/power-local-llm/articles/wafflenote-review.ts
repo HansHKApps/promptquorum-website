@@ -570,7 +570,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lectures associées',
         items: [
           '[Outils vocaux et audio locaux comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — les outils de parole côte à côte.',
-          '[Test de Meetily](/fr/power-local-llm/meetily-review) — un assistant de réunion local et open source.',
+          '[Avis sur Meetily](/fr/power-local-llm/meetily-review) — un assistant de réunion local et open source.',
           '[Test de Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — un moteur ouvert pour exécuter Whisper en local.',
           '[L’annuaire complet des logiciels Local LLM](/fr/directory) — d’autres outils d’IA locale.',
         ],
@@ -1326,7 +1326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[本地语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 语音工具并排比较。',
-          '[Meetily 评测](/zh/power-local-llm/meetily-review) — 开源的本地会议助手。',
+          '[Meetily 点评](/zh/power-local-llm/meetily-review) — 开源的本地会议助手。',
           '[Whisper.cpp 评测](/zh/power-local-llm/whisper-cpp-review) — 在本地运行 Whisper 的开放引擎。',
           '[完整的本地 LLM 软件目录](/zh/directory) — 更多本地 AI 工具。',
         ],

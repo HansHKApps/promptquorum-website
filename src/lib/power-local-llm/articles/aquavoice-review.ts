@@ -1777,7 +1777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "美元价格：Free（2,000 词），Pro 年付每月 10 美元（月付 12 美元），Max 年付每月 19 美元（月付 24 美元）",
         ],
         callouts: [
-          { type: 'note', text: 'AquaVoice 为本次评测向 PromptQuorum 提供了免费使用权限，除此之外没有任何付费。如果你更倾向于完全本地运行的语音转文字，请参阅 [MacWhisper 评测](/zh/power-local-llm/macwhisper-review)。' },
+          { type: 'note', text: 'AquaVoice 为本次评测向 PromptQuorum 提供了免费使用权限，除此之外没有任何付费。如果你更倾向于完全本地运行的语音转文字，请参阅 [MacWhisper 点评](/zh/power-local-llm/macwhisper-review)。' },
         ],
       },
       overview: {
@@ -1973,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[MacWhisper 评测：Mac 上的本地语音转文字](/zh/power-local-llm/macwhisper-review) — 在 Mac 上完全本地的转录和听写。',
+          '[MacWhisper 点评：Mac 上的本地语音转文字](/zh/power-local-llm/macwhisper-review) — 在 Mac 上完全本地的转录和听写。',
           '[Whisper.cpp 评测](/zh/power-local-llm/whisper-cpp-review) — 面向开发者的免费开源语音转文字工具。',
           '[faster-whisper 评测](/zh/power-local-llm/faster-whisper-review) — 一个 Python 语音转文字库。',
         ],

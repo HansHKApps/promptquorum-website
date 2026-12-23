@@ -675,7 +675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Weiterlesen",
         "items": [
           "[Lokale Sprach- und Audio-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-voice-audio-compared) — Sprachwerkzeuge nebeneinander.",
-          "[Anarlog im Test](/de/power-local-llm/anarlog-review) — ein quelloffenes Meeting-Notizbuch ohne Bot.",
+          "[Anarlog-Rezension](/de/power-local-llm/anarlog-review) — ein quelloffenes Meeting-Notizbuch ohne Bot.",
           "[Verzeichnis lokaler KI-Apps](/de/directory) — weitere lokale KI-Werkzeuge."
         ]
       }
@@ -1347,7 +1347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Lectures associées",
         "items": [
           "[Outils vocaux et audio locaux comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — les outils de parole côte à côte.",
-          "[Test d’Anarlog](/fr/power-local-llm/anarlog-review) — un bloc-notes de réunion open source sans robot.",
+          "[Avis sur Anarlog](/fr/power-local-llm/anarlog-review) — un bloc-notes de réunion open source sans robot.",
           "[Annuaire des apps d’IA locale](/fr/directory) — d’autres outils d’IA locale."
         ]
       }
@@ -2019,7 +2019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "相关阅读",
         "items": [
           "[本地语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 语音工具并排比较。",
-          "[Anarlog 评测](/zh/power-local-llm/anarlog-review) — 开源、无需机器人的会议笔记应用。",
+          "[Anarlog 点评](/zh/power-local-llm/anarlog-review) — 开源、无需机器人的会议笔记应用。",
           "[本地 AI 应用目录](/zh/directory) — 更多本地 AI 工具。"
         ]
       }

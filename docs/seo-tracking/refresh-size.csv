@@ -1561,3 +1561,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-23,batch5,/balcony-solar/balcony-solar-china-2027,2311,2772,2342,1881,101.3,81.4,3,518e2150f,33a31b224
 2026-12-23,batch5,/prompt-bites/cloud-gpu-cost-per-hour,1199,2896,2348,651,195.8,54.3,3,449a986f1,2250212b4
 2026-12-23,batch5,/power-local-llm/memex-review,2740,4110,2312,942,84.4,34.4,3,333762c45,b3f70c156
+2026-12-23,batch5,/local-llms/local-llm-vs-cloud-gpu-cost,2702,3753,1395,344,51.6,12.7,2,861ae3687,2a6800dce

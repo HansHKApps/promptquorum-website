@@ -853,20 +853,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-11',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/anarlog-review-hero-fr.webp',
-    title: 'Test d’Anarlog : notes de réunion IA open source, ex-Hyprnote',
-    seoTitle: 'Test d’Anarlog : notes de réunion IA sans robot (Hyprnote)',
+    title: 'Avis sur Anarlog : notes de réunion IA open source, ex-Hyprnote',
+    seoTitle: 'Avis sur Anarlog : notes de réunion IA (ex-Hyprnote)',
     intro:
       'Anarlog est un bloc-notes IA open source pour réunions, édité par [Fastrepl, Inc.](https://anarlog.so), disponible sur macOS, Windows et Linux, qui enregistre le son de votre ordinateur sans envoyer de robot dans l’appel. Ce test s’appuie sur le site officiel, la documentation, la politique de confidentialité et le dépôt GitHub, consultés le 24 octobre 2026 ; PromptQuorum n’a pas testé l’application en conditions réelles.',
     metaDescription:
-      'Test d’Anarlog : bloc-notes IA open source sans robot, ex-Hyprnote. Enregistre sur l’appareil, fonctionne en local sur Mac Apple Silicon ; non testé.',
+      'Avis sur Anarlog : bloc-notes IA open source sans robot, ex-Hyprnote. Enregistre sur l’appareil, fonctionne en local sur Mac Apple Silicon ; non testé.',
     twitterDescription:
-      'Test d’Anarlog : notes de réunion IA open source sans robot, ex-Hyprnote. Ce qui tourne en local, ce qui part dans le cloud et ce qui reste non confirmé.',
+      'Avis sur Anarlog : notes de réunion IA open source sans robot, ex-Hyprnote. Ce qui tourne en local, ce qui part dans le cloud et ce qui reste non confirmé.',
     audience:
       'Les personnes qui prennent elles-mêmes leurs notes de réunion, veulent des résumés IA sans robot dans l’appel et doivent savoir ce qui tourne en local, ce qui est payant et ce que les sources laissent ouvert.',
     readTime: '7 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'test Anarlog',
+    primaryTerm: 'avis Anarlog',
     targetKeywords: [
       'test anarlog',
       'hyprnote anarlog',
@@ -1105,8 +1105,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Test de Meetily](/fr/power-local-llm/meetily-review) — un outil de notes de réunion local et open source qui résume via Ollama.',
-          '[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — une application Mac de transcription locale Whisper et Parakeet.',
+          '[Avis sur Meetily](/fr/power-local-llm/meetily-review) — un outil de notes de réunion local et open source qui résume via Ollama.',
+          '[Avis sur MacWhisper](/fr/power-local-llm/macwhisper-review) — une application Mac de transcription locale Whisper et Parakeet.',
           '[Comparatif des outils voix et audio](/fr/power-local-llm/local-llm-voice-audio-compared) — le comparatif de catégorie auquel appartient ce test.',
           '[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
         ],
@@ -1925,20 +1925,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-11',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/anarlog-review-hero-zh.webp',
-    title: 'Anarlog 评测：开源 AI 会议笔记，前身为 Hyprnote',
-    seoTitle: 'Anarlog 评测：无机器人会议笔记（原Hyprnote）',
+    title: 'Anarlog 点评：开源 AI 会议笔记，前身为 Hyprnote',
+    seoTitle: 'Anarlog 点评：无机器人会议笔记（原Hyprnote）',
     intro:
       'Anarlog 是 [Fastrepl, Inc.](https://anarlog.so) 推出的开源 AI 会议笔记应用，支持 macOS、Windows 和 Linux，无需向会议派出机器人即可录制电脑音频。本评测基于官网、文档、隐私政策和 GitHub 仓库（2026 年 10 月 24 日核对）；PromptQuorum 未对该应用做实际测试。',
     metaDescription:
-      'Anarlog 评测：前身为 Hyprnote 的开源 AI 会议笔记，无需会议机器人。在本机录音，Apple Silicon Mac 上可本地处理；未经实测。',
+      'Anarlog 点评：前身为 Hyprnote 的开源 AI 会议笔记，无需会议机器人。在本机录音，Apple Silicon Mac 上可本地处理；未经实测。',
     twitterDescription:
-      'Anarlog 评测：前身为 Hyprnote 的无机器人开源 AI 会议笔记。哪些在本地运行、哪些会发送到云端、哪些尚未证实。',
+      'Anarlog 点评：前身为 Hyprnote 的无机器人开源 AI 会议笔记。哪些在本地运行、哪些会发送到云端、哪些尚未证实。',
     audience:
       '自己记录会议、想用无机器人 AI 摘要，并需要了解哪些环节在本地运行、哪些要付费、哪些来源没有说明的读者。',
     readTime: '阅读约7分钟',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'Anarlog 评测',
+    primaryTerm: 'Anarlog 点评',
     targetKeywords: [
       'anarlog 评测',
       'hyprnote anarlog',
@@ -2177,8 +2177,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Meetily 评测](/zh/power-local-llm/meetily-review) — 通过 Ollama 生成摘要的本地开源会议记录工具。',
-          '[MacWhisper 评测](/zh/power-local-llm/macwhisper-review) — 使用本地 Whisper 和 Parakeet 转写的 Mac 应用。',
+          '[Meetily 点评](/zh/power-local-llm/meetily-review) — 通过 Ollama 生成摘要的本地开源会议记录工具。',
+          '[MacWhisper 点评](/zh/power-local-llm/macwhisper-review) — 使用本地 Whisper 和 Parakeet 转写的 Mac 应用。',
           '[语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 本评测所属的类别对比。',
           '[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。',
         ],
