@@ -2718,5 +2718,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "moltis-review",
     "url": "/power-local-llm/moltis-review"
+  },
+  "super-agent-party": {
+    "cluster": "power-local-llm",
+    "urlSlug": "super-agent-party-review",
+    "url": "/power-local-llm/super-agent-party-review"
   }
 }

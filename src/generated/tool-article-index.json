@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 484,
+    "totalCount": 485,
     "capped": true
   },
   "llama.cpp": {
@@ -3937,22 +3937,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "super-agent-party-review",
+        "title": "Super Agent Party Review: Self-Hosted AI Desktop Companion with Local Model Support",
+        "url": "/power-local-llm/super-agent-party-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "snug-protocol-review",
         "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
         "url": "/power-local-llm/snug-protocol-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "autogpt-local-review-2026",
-        "title": "AutoGPT Review: Classic Agent vs. Hosted Platform",
-        "url": "/power-local-llm/autogpt-local-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Flowise": {
@@ -5696,7 +5696,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 266,
+    "totalCount": 267,
     "capped": true
   },
   "Piper TTS": {
@@ -7572,7 +7572,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 28,
+    "totalCount": 29,
     "capped": true
   },
   "AUTOMATIC1111": {
@@ -15568,7 +15568,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 331,
+    "totalCount": 332,
     "capped": true
   },
   "Qdrant": {
@@ -21571,6 +21571,20 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "Super Agent Party": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "super-agent-party-review",
+        "title": "Super Agent Party Review: Self-Hosted AI Desktop Companion with Local Model Support",
+        "url": "/power-local-llm/super-agent-party-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }
