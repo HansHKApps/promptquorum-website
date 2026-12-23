@@ -42,7 +42,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Is Amuse worth trying if you want a free local AI image and video generator on Windows?',
-        answer: 'It is worth a trial if you have a Windows 10 or 11 PC with a graphics card of 8 GB of video memory or more, or a Ryzen AI PC. It costs nothing, but the speed, compatibility and privacy statements come from the maker, and the project releases new versions every few days.',
+        answer: 'It is worth a trial if you have a Windows 10 or 11 PC with a graphics card of 8 GB of video memory or more, or a Ryzen AI PC. According to the maker, it costs nothing, but the speed, compatibility and privacy statements come from the maker, and the project releases new versions every few days.',
         bullets: [
           'Check the hardware first: Windows 10 (1809 or later) or 11, a Vulkan-capable GPU, 8 GB of video memory for smaller image models and 16 GB or more for video, per the maker.',
           'Download the installer only from the official GitHub release page linked from the website, and read each model’s licence before using generated images commercially.',
@@ -72,10 +72,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Amuse is a free Windows app that generates images, video, music, speech and text with open models on your own graphics card or Ryzen AI NPU, according to its maker.' },
-          { type: 'plain-terms', text: 'You install one Windows program, download the AI models you want, and your own PC creates the pictures and clips instead of a cloud service.' },
+          { type: 'plain-terms', text: 'You install one Windows program, download the AI models you want, and, according to the maker, your own PC creates the pictures and clips instead of a cloud service.' },
         ],
         items: [
-          'Price: free. The source code is Apache 2.0; compiled releases come under the Amuse 2.0 License, and each downloaded model has its own licence.',
+          'Price: free, according to the maker. The source code is Apache 2.0; compiled releases come under the Amuse 2.0 License, and each downloaded model has its own licence.',
           'Requirements, per the maker: Windows 10 (1809 or later) or Windows 11, 64-bit; 8 GB of video memory for smaller image models and 16 GB or more recommended for video; the installer is about 400 MB and a few models need about 20 GB of free disk space.',
           'Hardware, per the maker: NVIDIA (CUDA or Vulkan), AMD (ROCm on newer Radeon cards, otherwise Vulkan) and Intel (Vulkan); since version 4.4.0 also image, music and video models on Ryzen AI NPUs, which the maker has tested on one chip.',
           'Studios: image (text, image, edit, inpaint, outpaint), video, audio (music, speech, voice cloning, transcription) and text chat with tools, with model families such as FLUX, Qwen Image, Z-Image, Wan, Stable Diffusion and ACE-Step.',
@@ -107,7 +107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Attribute: 'Licence of the source code', Amuse: 'Apache 2.0' },
           { Attribute: 'Licence of compiled releases', Amuse: 'Amuse 2.0 License' },
           { Attribute: 'Operating system', Amuse: 'Windows 10 (1809+) and 11' },
-          { Attribute: 'Where it runs', Amuse: 'On your PC: GPU or Ryzen AI NPU' },
+          { Attribute: 'Where it runs', Amuse: 'On your PC: GPU or Ryzen AI NPU, per the maker' },
           { Attribute: 'Works offline', Amuse: 'Yes, after model downloads, per the maker' },
           { Attribute: 'Inpainting', Amuse: 'Yes, inpaint and outpaint' },
           { Attribute: 'Video generation', Amuse: 'Yes' },
@@ -184,7 +184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Who makes Amuse?', a: 'The Amuse website names no company or person. The GitHub project sits under the user account saddam213, the licence file for compiled releases names TensorStack Limited as copyright holder and New Zealand law, and the TensorStack site calls Amuse its reference app. PromptQuorum did not verify the legal entity beyond these pages.' },
           { q: 'Does Amuse run on AMD graphics cards?', a: 'According to the maker, yes: newer Radeon cards use ROCm for images, video and language models, and Vulkan covers other AMD cards, with support varying by GPU and driver. Ryzen AI PCs with an XDNA 2 NPU can also run chat, transcription and, since version 4.4.0, image, music and video models on the NPU. PromptQuorum tested no AMD hardware.' },
-          { q: 'Is Amuse free, and can I use the images commercially?', a: 'Amuse is free. The licence says content you create is yours for any lawful purpose, including commercial use, but each model has its own licence and some restrict commercial use, so check the model you used.' },
+          { q: 'Is Amuse free, and can I use the images commercially?', a: 'According to the maker, Amuse is free. The licence says content you create is yours for any lawful purpose, including commercial use, but each model has its own licence and some restrict commercial use, so check the model you used.' },
           { q: 'Does Amuse work on Mac or Linux?', a: 'No. The maker states there is currently no macOS or Linux version; it is a native Windows application.' },
           { q: 'Does Amuse send my prompts anywhere?', a: 'The maker says generation runs entirely on your PC and prompts, images, recordings and documents stay there. Models, backends and updates are downloaded, and optional online tools such as web search send part of a question to an online service and ask first. PromptQuorum did not verify this with a network capture.' },
           { q: 'How much video memory does Amuse need?', a: 'The maker says 8 GB for smaller image models and 16 GB or more recommended for video and larger models; lower quality levels (Q4, Q8) and the memory modes help larger models fit on smaller cards.' },
@@ -254,7 +254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Lohnt sich Amuse, wenn Sie einen kostenlosen lokalen KI-Bild- und Videogenerator für Windows suchen?',
-        answer: 'Ein Test lohnt sich, wenn Sie einen PC mit Windows 10 oder 11 und einer Grafikkarte mit mindestens 8 GB Videospeicher oder einen Ryzen-AI-PC haben. Die App kostet nichts, aber die Angaben zu Tempo, Kompatibilität und Datenschutz stammen vom Entwickler, und das Projekt veröffentlicht alle paar Tage neue Versionen.',
+        answer: 'Ein Test lohnt sich, wenn Sie einen PC mit Windows 10 oder 11 und einer Grafikkarte mit mindestens 8 GB Videospeicher oder einen Ryzen-AI-PC haben. Die App kostet laut Entwickler nichts, aber die Angaben zu Tempo, Kompatibilität und Datenschutz stammen vom Entwickler, und das Projekt veröffentlicht alle paar Tage neue Versionen.',
         bullets: [
           'Prüfen Sie zuerst die Hardware: Windows 10 (1809 oder neuer) oder 11, eine Vulkan-fähige GPU, laut Entwickler 8 GB Videospeicher für kleinere Bildmodelle und 16 GB oder mehr für Video.',
           'Laden Sie das Installationsprogramm nur von der offiziellen GitHub-Release-Seite, die auf der Website verlinkt ist, und lesen Sie die Lizenz jedes Modells, bevor Sie erzeugte Bilder kommerziell nutzen.',
@@ -284,10 +284,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Amuse ist eine kostenlose Windows-App, die laut Entwickler Bilder, Video, Musik, Sprache und Text mit offenen Modellen auf Ihrer eigenen Grafikkarte oder Ryzen-AI-NPU erzeugt.' },
-          { type: 'plain-terms', text: 'Sie installieren ein Windows-Programm, laden die gewünschten KI-Modelle herunter, und Ihr eigener PC erstellt die Bilder und Clips, statt dass ein Cloud-Dienst es tut.' },
+          { type: 'plain-terms', text: 'Sie installieren ein Windows-Programm, laden die gewünschten KI-Modelle herunter, und laut Entwickler erstellt Ihr eigener PC die Bilder und Clips, statt dass ein Cloud-Dienst es tut.' },
         ],
         items: [
-          'Preis: kostenlos. Der Quellcode steht unter Apache 2.0; kompilierte Versionen unterliegen der Amuse 2.0 License, und jedes heruntergeladene Modell hat eine eigene Lizenz.',
+          'Preis: laut Entwickler kostenlos. Der Quellcode steht unter Apache 2.0; kompilierte Versionen unterliegen der Amuse 2.0 License, und jedes heruntergeladene Modell hat eine eigene Lizenz.',
           'Voraussetzungen laut Entwickler: Windows 10 (1809 oder neuer) oder Windows 11, 64 Bit; 8 GB Videospeicher für kleinere Bildmodelle, für Video werden 16 GB oder mehr empfohlen; das Installationsprogramm ist rund 400 MB groß, und einige Modelle brauchen etwa 20 GB freien Speicherplatz.',
           'Hardware laut Entwickler: NVIDIA (CUDA oder Vulkan), AMD (ROCm auf neueren Radeon-Karten, sonst Vulkan) und Intel (Vulkan); seit Version 4.4.0 auch Bild-, Musik- und Videomodelle auf Ryzen-AI-NPUs, die der Entwickler auf einem Chip getestet hat.',
           'Studios: Bild (Text, Bild, Bearbeiten, Inpaint, Outpaint), Video, Audio (Musik, Sprache, Stimmklonen, Transkription) und Text-Chat mit Werkzeugen, mit Modellfamilien wie FLUX, Qwen Image, Z-Image, Wan, Stable Diffusion und ACE-Step.',
@@ -319,7 +319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Merkmal: 'Lizenz des Quellcodes', Amuse: 'Apache 2.0' },
           { Merkmal: 'Lizenz der kompilierten Versionen', Amuse: 'Amuse 2.0 License' },
           { Merkmal: 'Betriebssystem', Amuse: 'Windows 10 (1809+) und 11' },
-          { Merkmal: 'Wo es läuft', Amuse: 'Auf Ihrem PC: GPU oder Ryzen-AI-NPU' },
+          { Merkmal: 'Wo es läuft', Amuse: 'Auf Ihrem PC: GPU oder Ryzen-AI-NPU, laut Entwickler' },
           { Merkmal: 'Offline nutzbar', Amuse: 'Ja, nach Modell-Downloads, laut Entwickler' },
           { Merkmal: 'Inpainting', Amuse: 'Ja, Inpaint und Outpaint' },
           { Merkmal: 'Videogenerierung', Amuse: 'Ja' },
@@ -396,7 +396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Wer steckt hinter Amuse?', a: 'Die Amuse-Website nennt weder ein Unternehmen noch eine Person. Das GitHub-Projekt liegt unter dem Benutzerkonto saddam213, die Lizenzdatei der kompilierten Versionen nennt TensorStack Limited als Inhaber der Urheberrechte und neuseeländisches Recht, und die TensorStack-Website nennt Amuse ihre Referenz-App. PromptQuorum hat die rechtliche Einheit über diese Seiten hinaus nicht geprüft.' },
           { q: 'Läuft Amuse auf AMD-Grafikkarten?', a: 'Laut Entwickler ja: Neuere Radeon-Karten nutzen ROCm für Bilder, Video und Sprachmodelle, und Vulkan deckt andere AMD-Karten ab, wobei die Unterstützung von GPU und Treiber abhängt. Ryzen-AI-PCs mit XDNA-2-NPU können außerdem Chat, Transkription und seit Version 4.4.0 Bild-, Musik- und Videomodelle auf der NPU ausführen. PromptQuorum hat keine AMD-Hardware getestet.' },
-          { q: 'Ist Amuse kostenlos, und darf ich die Bilder kommerziell nutzen?', a: 'Amuse ist kostenlos. Die Lizenz sagt, erstellte Inhalte gehörten Ihnen für jeden rechtmäßigen Zweck, auch kommerziell, aber jedes Modell hat eine eigene Lizenz, und einige schränken die kommerzielle Nutzung ein; prüfen Sie also das verwendete Modell.' },
+          { q: 'Ist Amuse kostenlos, und darf ich die Bilder kommerziell nutzen?', a: 'Laut Entwickler ist Amuse kostenlos. Die Lizenz sagt, erstellte Inhalte gehörten Ihnen für jeden rechtmäßigen Zweck, auch kommerziell, aber jedes Modell hat eine eigene Lizenz, und einige schränken die kommerzielle Nutzung ein; prüfen Sie also das verwendete Modell.' },
           { q: 'Funktioniert Amuse auf Mac oder Linux?', a: 'Nein. Der Entwickler gibt an, dass es derzeit keine Version für macOS oder Linux gibt; es ist eine native Windows-Anwendung.' },
           { q: 'Sendet Amuse meine Prompts irgendwohin?', a: 'Der Entwickler sagt, die Erzeugung laufe vollständig auf Ihrem PC, und Prompts, Bilder, Aufnahmen und Dokumente blieben dort. Modelle, Backends und Updates werden heruntergeladen, und optionale Online-Werkzeuge wie die Websuche senden einen Teil einer Frage an einen Online-Dienst und fragen vorher nach. PromptQuorum hat das nicht per Netzwerkmitschnitt überprüft.' },
           { q: 'Wie viel Videospeicher braucht Amuse?', a: 'Der Entwickler nennt 8 GB für kleinere Bildmodelle und empfiehlt 16 GB oder mehr für Video und größere Modelle; niedrigere Qualitätsstufen (Q4, Q8) und die Speichermodi helfen, größere Modelle auf kleineren Karten unterzubringen.' },
@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Amuse vaut-il le coup si vous cherchez un générateur d’images et de vidéo IA local gratuit sous Windows ?',
-        answer: 'Un essai se justifie si vous avez un PC Windows 10 ou 11 avec une carte graphique d’au moins 8 Go de mémoire vidéo, ou un PC Ryzen AI. Il ne coûte rien, mais les indications sur la vitesse, la compatibilité et la confidentialité viennent du développeur, et le projet publie de nouvelles versions tous les quelques jours.',
+        answer: 'Un essai se justifie si vous avez un PC Windows 10 ou 11 avec une carte graphique d’au moins 8 Go de mémoire vidéo, ou un PC Ryzen AI. Selon le développeur, il ne coûte rien, mais les indications sur la vitesse, la compatibilité et la confidentialité viennent du développeur, et le projet publie de nouvelles versions tous les quelques jours.',
         bullets: [
           'Vérifiez d’abord le matériel : Windows 10 (1809 ou plus récent) ou 11, un GPU compatible Vulkan, selon le développeur 8 Go de mémoire vidéo pour les petits modèles d’image et 16 Go ou plus pour la vidéo.',
           'Téléchargez l’installateur uniquement depuis la page de versions GitHub officielle liée au site, et lisez la licence de chaque modèle avant d’utiliser des images générées à des fins commerciales.',
@@ -496,10 +496,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Amuse est une application Windows gratuite qui génère images, vidéo, musique, voix et texte avec des modèles ouverts sur votre propre carte graphique ou NPU Ryzen AI, selon son développeur.' },
-          { type: 'plain-terms', text: 'Vous installez un programme Windows, téléchargez les modèles d’IA voulus, et c’est votre propre PC qui crée les images et les clips, au lieu d’un service cloud.' },
+          { type: 'plain-terms', text: 'Vous installez un programme Windows, téléchargez les modèles d’IA voulus, et, selon le développeur, c’est votre propre PC qui crée les images et les clips, au lieu d’un service cloud.' },
         ],
         items: [
-          'Prix : gratuit. Le code source est sous Apache 2.0 ; les versions compilées relèvent de l’Amuse 2.0 License, et chaque modèle téléchargé a sa propre licence.',
+          'Prix : gratuit, selon le développeur. Le code source est sous Apache 2.0 ; les versions compilées relèvent de l’Amuse 2.0 License, et chaque modèle téléchargé a sa propre licence.',
           'Prérequis selon le développeur : Windows 10 (1809 ou plus récent) ou Windows 11, 64 bits ; 8 Go de mémoire vidéo pour les petits modèles d’image et 16 Go ou plus recommandés pour la vidéo ; l’installateur fait environ 400 Mo et quelques modèles demandent environ 20 Go d’espace disque libre.',
           'Matériel selon le développeur : NVIDIA (CUDA ou Vulkan), AMD (ROCm sur les cartes Radeon récentes, sinon Vulkan) et Intel (Vulkan) ; depuis la version 4.4.0 aussi des modèles d’image, de musique et de vidéo sur NPU Ryzen AI, testés par le développeur sur une seule puce.',
           'Studios : image (texte, image, retouche, inpaint, outpaint), vidéo, audio (musique, voix, clonage de voix, transcription) et chat texte avec outils, avec des familles de modèles comme FLUX, Qwen Image, Z-Image, Wan, Stable Diffusion et ACE-Step.',
@@ -531,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Attribut: 'Licence du code source', Amuse: 'Apache 2.0' },
           { Attribut: 'Licence des versions compilées', Amuse: 'Amuse 2.0 License' },
           { Attribut: 'Système d’exploitation', Amuse: 'Windows 10 (1809+) et 11' },
-          { Attribut: 'Où il s’exécute', Amuse: 'Sur votre PC : GPU ou NPU Ryzen AI' },
+          { Attribut: 'Où il s’exécute', Amuse: 'Sur votre PC : GPU ou NPU Ryzen AI, selon le développeur' },
           { Attribut: 'Fonctionne hors ligne', Amuse: 'Oui, après les téléchargements, selon le développeur' },
           { Attribut: 'Inpainting', Amuse: 'Oui, inpaint et outpaint' },
           { Attribut: 'Génération de vidéo', Amuse: 'Oui' },
@@ -608,7 +608,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Qui est derrière Amuse ?', a: 'Le site d’Amuse ne nomme ni entreprise ni personne. Le projet GitHub appartient au compte utilisateur saddam213, le fichier de licence des versions compilées nomme TensorStack Limited comme titulaire des droits d’auteur et le droit néo-zélandais, et le site de TensorStack appelle Amuse son application de référence. PromptQuorum n’a pas vérifié l’entité juridique au-delà de ces pages.' },
           { q: 'Amuse fonctionne-t-il sur les cartes graphiques AMD ?', a: 'Selon le développeur, oui : les cartes Radeon récentes utilisent ROCm pour les images, la vidéo et les modèles de langage, et Vulkan couvre les autres cartes AMD, la prise en charge variant selon le GPU et le pilote. Les PC Ryzen AI dotés d’un NPU XDNA 2 peuvent aussi exécuter chat, transcription et, depuis la version 4.4.0, des modèles d’image, de musique et de vidéo sur le NPU. PromptQuorum n’a testé aucun matériel AMD.' },
-          { q: 'Amuse est-il gratuit, et puis-je utiliser les images à des fins commerciales ?', a: 'Amuse est gratuit. La licence indique que les contenus créés vous appartiennent pour tout usage licite, y compris commercial, mais chaque modèle a sa propre licence et certaines limitent l’usage commercial ; vérifiez donc le modèle utilisé.' },
+          { q: 'Amuse est-il gratuit, et puis-je utiliser les images à des fins commerciales ?', a: 'Selon le développeur, Amuse est gratuit. La licence indique que les contenus créés vous appartiennent pour tout usage licite, y compris commercial, mais chaque modèle a sa propre licence et certaines limitent l’usage commercial ; vérifiez donc le modèle utilisé.' },
           { q: 'Amuse fonctionne-t-il sur Mac ou Linux ?', a: 'Non. Le développeur indique qu’il n’existe pour l’instant pas de version pour macOS ni Linux ; c’est une application Windows native.' },
           { q: 'Amuse envoie-t-il mes requêtes quelque part ?', a: 'Le développeur dit que la génération s’exécute entièrement sur votre PC et que requêtes, images, enregistrements et documents y restent. Modèles, backends et mises à jour sont téléchargés, et des outils en ligne facultatifs comme la recherche web envoient une partie d’une question à un service en ligne en demandant d’abord. PromptQuorum ne l’a pas vérifié par une capture réseau.' },
           { q: 'De combien de mémoire vidéo Amuse a-t-il besoin ?', a: 'Le développeur indique 8 Go pour les petits modèles d’image et recommande 16 Go ou plus pour la vidéo et les gros modèles ; des niveaux de qualité plus bas (Q4, Q8) et les modes mémoire aident les gros modèles à tenir sur de plus petites cartes.' },
@@ -678,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'WindowsでローカルAIによる無料の画像・動画生成を試したいなら、Amuseは試す価値がありますか？',
-        answer: 'ビデオメモリ8GB以上のグラフィックスカードを積んだWindows 10または11のPC、もしくはRyzen AI PCがあれば、試す価値があります。料金はかかりませんが、速度・互換性・プライバシーに関する説明は開発元によるもので、プロジェクトは数日おきに新バージョンを公開しています。',
+        answer: 'ビデオメモリ8GB以上のグラフィックスカードを積んだWindows 10または11のPC、もしくはRyzen AI PCがあれば、試す価値があります。開発元によると料金はかかりませんが、速度・互換性・プライバシーに関する説明は開発元によるもので、プロジェクトは数日おきに新バージョンを公開しています。',
         bullets: [
           'まずハードウェアを確認してください。開発元によると、Windows 10（1809以降）または11、Vulkan対応GPU、小さめの画像モデルにはビデオメモリ8GB、動画には16GB以上が必要です。',
           'インストーラーは、公式サイトからリンクされているGitHubのリリースページからのみ入手し、生成画像を商用利用する前に各モデルのライセンスを確認してください。',
@@ -708,10 +708,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Amuseは、開発元によると、手元のグラフィックスカードやRyzen AI NPU上でオープンなモデルを使い、画像・動画・音楽・音声・テキストを生成する無料のWindowsアプリです。' },
-          { type: 'plain-terms', text: 'Windows用のプログラムを1つインストールして必要なAIモデルをダウンロードすると、クラウドサービスではなく、お使いのPC自身が画像やクリップを作ります。' },
+          { type: 'plain-terms', text: 'Windows用のプログラムを1つインストールして必要なAIモデルをダウンロードすると、開発元の説明では、クラウドサービスではなく、お使いのPC自身が画像やクリップを作ります。' },
         ],
         items: [
-          '価格：無料。ソースコードはApache 2.0で、コンパイル済みリリースにはAmuse 2.0 Licenseが適用され、ダウンロードする各モデルには個別のライセンスがあります。',
+          '価格：無料（開発元の説明）。ソースコードはApache 2.0で、コンパイル済みリリースにはAmuse 2.0 Licenseが適用され、ダウンロードする各モデルには個別のライセンスがあります。',
           '開発元によると必要な環境：Windows 10（1809以降）またはWindows 11（64ビット）。小さめの画像モデルにはビデオメモリ8GB、動画には16GB以上を推奨。インストーラーは約400MBで、いくつかのモデルには約20GBの空き容量が必要です。',
           '開発元によるハードウェア：NVIDIA（CUDAまたはVulkan）、AMD（新しいRadeonはROCm、それ以外はVulkan）、Intel（Vulkan）。バージョン4.4.0からはRyzen AI NPU上の画像・音楽・動画モデルにも対応しますが、開発元のテストは1つのチップのみです。',
           'スタジオ：画像（テキスト、画像、編集、インペイント、アウトペイント）、動画、音声（音楽、音声、ボイスクローン、文字起こし）、ツール付きのテキストチャット。FLUX、Qwen Image、Z-Image、Wan、Stable Diffusion、ACE-Stepなどのモデルファミリーを扱います。',
@@ -743,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 項目: 'ソースコードのライセンス', Amuse: 'Apache 2.0' },
           { 項目: 'コンパイル済みリリースのライセンス', Amuse: 'Amuse 2.0 License' },
           { 項目: '対応OS', Amuse: 'Windows 10（1809以降）と11' },
-          { 項目: '実行場所', Amuse: 'お使いのPC上：GPUまたはRyzen AI NPU' },
+          { 項目: '実行場所', Amuse: 'お使いのPC上：GPUまたはRyzen AI NPU（開発元の説明）' },
           { 項目: 'オフライン動作', Amuse: '可（モデル取得後、開発元の説明）' },
           { 項目: 'インペイント', Amuse: '可（インペイントとアウトペイント）' },
           { 項目: '動画生成', Amuse: '可' },
@@ -820,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Amuseは誰が作っていますか？', a: 'Amuseの公式サイトには企業名も個人名も記載されていません。GitHubプロジェクトはユーザーアカウントsaddam213の下にあり、コンパイル済みリリースのライセンスファイルは著作権者としてTensorStack Limitedを、準拠法としてニュージーランド法を挙げ、TensorStackのサイトはAmuseをリファレンスアプリと呼んでいます。PromptQuorumは、これらのページ以上に法人の実体を確認していません。' },
           { q: 'AmuseはAMDのグラフィックスカードで動きますか？', a: '開発元によると動きます。新しいRadeonは画像・動画・言語モデルにROCmを使い、ほかのAMDカードはVulkanで動作し、対応状況はGPUとドライバーによって異なります。XDNA 2 NPUを備えたRyzen AI PCでは、チャットと文字起こしに加え、バージョン4.4.0から画像・音楽・動画のモデルもNPUで動かせます。PromptQuorumはAMDのハードウェアをテストしていません。' },
-          { q: 'Amuseは無料ですか？生成画像は商用利用できますか？', a: 'Amuseは無料です。ライセンスは、作成したコンテンツは商用を含むあらゆる適法な目的に使えるとしていますが、各モデルには独自のライセンスがあり、商用利用を制限するものもあるため、使用したモデルを確認してください。' },
+          { q: 'Amuseは無料ですか？生成画像は商用利用できますか？', a: '開発元によると、Amuseは無料です。ライセンスは、作成したコンテンツは商用を含むあらゆる適法な目的に使えるとしていますが、各モデルには独自のライセンスがあり、商用利用を制限するものもあるため、使用したモデルを確認してください。' },
           { q: 'AmuseはMacやLinuxで動きますか？', a: 'いいえ。開発元は、現時点でmacOS版・Linux版はなく、ネイティブのWindowsアプリケーションだと述べています。' },
           { q: 'Amuseはプロンプトをどこかに送りますか？', a: '開発元は、生成はすべてPC上で実行され、プロンプト・画像・録音・文書はそこにとどまると述べています。モデル・バックエンド・更新はダウンロードされ、ウェブ検索などの任意のオンラインツールは質問の一部をオンラインのサービスに送りますが、先に確認を求めます。PromptQuorumはネットワークキャプチャでこれを確認していません。' },
           { q: 'Amuseにはどのくらいのビデオメモリが必要ですか？', a: '開発元によると、小さめの画像モデルには8GB、動画や大きなモデルには16GB以上を推奨しています。低めの品質レベル（Q4、Q8）とメモリモードは、大きなモデルを小さなカードに収める助けになります。' },
@@ -890,7 +890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: '如果想在 Windows 上找一款免费的本地 AI 图像和视频生成器，Amuse 值得一试吗？',
-        answer: '如果你有显存至少 8 GB 的显卡并运行 Windows 10 或 11，或者有一台 Ryzen AI PC，值得一试。它不收费，但速度、兼容性和隐私方面的说法都来自开发者，而且项目每隔几天就会发布新版本。',
+        answer: '如果你有显存至少 8 GB 的显卡并运行 Windows 10 或 11，或者有一台 Ryzen AI PC，值得一试。据开发者介绍它不收费，但速度、兼容性和隐私方面的说法都来自开发者，而且项目每隔几天就会发布新版本。',
         bullets: [
           '先确认硬件：据开发者介绍，需要 Windows 10（1809 或更新）或 11、支持 Vulkan 的 GPU，较小的图像模型需 8 GB 显存，视频需 16 GB 或以上。',
           '只从官网链接的官方 GitHub 发布页下载安装程序，并在商用生成图像前阅读每个模型的许可。',
@@ -920,10 +920,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: '据开发者介绍，Amuse 是一款免费的 Windows 应用，用开放模型在你自己的显卡或 Ryzen AI NPU 上生成图像、视频、音乐、语音和文本。' },
-          { type: 'plain-terms', text: '你安装一个 Windows 程序，下载想要的 AI 模型，图片和视频片段就由你自己的 PC 来生成，而不是由云服务生成。' },
+          { type: 'plain-terms', text: '你安装一个 Windows 程序，下载想要的 AI 模型，据开发者介绍，图片和视频片段就由你自己的 PC 来生成，而不是由云服务生成。' },
         ],
         items: [
-          '价格：免费。源代码采用 Apache 2.0；编译发行版适用 Amuse 2.0 License，下载的每个模型都有各自的许可。',
+          '价格：免费（据开发者介绍）。源代码采用 Apache 2.0；编译发行版适用 Amuse 2.0 License，下载的每个模型都有各自的许可。',
           '据开发者介绍的要求：Windows 10（1809 或更新）或 Windows 11，64 位；较小的图像模型需 8 GB 显存，视频建议 16 GB 或以上；安装程序约 400 MB，几个模型约需 20 GB 可用磁盘空间。',
           '据开发者介绍的硬件：NVIDIA（CUDA 或 Vulkan）、AMD（较新的 Radeon 用 ROCm，其余用 Vulkan）和 Intel（Vulkan）；自 4.4.0 版起还支持 Ryzen AI NPU 上的图像、音乐和视频模型，开发者只在一款芯片上测试过。',
           '工作室：图像（文本、图像、编辑、局部重绘、外延）、视频、音频（音乐、语音、声音克隆、转写）以及带工具的文本聊天，涵盖 FLUX、Qwen Image、Z-Image、Wan、Stable Diffusion 和 ACE-Step 等模型系列。',
@@ -955,7 +955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 属性: '源代码许可', Amuse: 'Apache 2.0' },
           { 属性: '编译发行版许可', Amuse: 'Amuse 2.0 License' },
           { 属性: '操作系统', Amuse: 'Windows 10（1809+）和 11' },
-          { 属性: '运行位置', Amuse: '在你的 PC 上：GPU 或 Ryzen AI NPU' },
+          { 属性: '运行位置', Amuse: '在你的 PC 上：GPU 或 Ryzen AI NPU，据开发者介绍' },
           { 属性: '可离线使用', Amuse: '是，模型下载后，据开发者介绍' },
           { 属性: '局部重绘', Amuse: '是，含局部重绘和外延' },
           { 属性: '视频生成', Amuse: '是' },
@@ -1032,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Amuse 是谁做的？', a: 'Amuse 官网没有提及任何公司或个人。GitHub 项目位于用户账号 saddam213 名下，编译发行版的许可文件将 TensorStack Limited 列为版权持有人并适用新西兰法律，TensorStack 的网站称 Amuse 是其参考应用。除这些页面外，PromptQuorum 没有核实其法律主体。' },
           { q: 'Amuse 能在 AMD 显卡上运行吗？', a: '据开发者介绍，可以：较新的 Radeon 显卡用 ROCm 运行图像、视频和语言模型，其他 AMD 显卡走 Vulkan，支持情况因 GPU 和驱动而异。配备 XDNA 2 NPU 的 Ryzen AI PC 还可在 NPU 上运行聊天、转写，以及自 4.4.0 版起的图像、音乐和视频模型。PromptQuorum 没有测试任何 AMD 硬件。' },
-          { q: 'Amuse 免费吗？生成的图像可以商用吗？', a: 'Amuse 免费。许可称你创作的内容可用于任何合法目的，包括商业用途，但每个模型都有各自的许可，其中一些限制商业使用，所以请核对你所用的模型。' },
+          { q: 'Amuse 免费吗？生成的图像可以商用吗？', a: '据开发者介绍，Amuse 免费。许可称你创作的内容可用于任何合法目的，包括商业用途，但每个模型都有各自的许可，其中一些限制商业使用，所以请核对你所用的模型。' },
           { q: 'Amuse 能在 Mac 或 Linux 上用吗？', a: '不能。开发者表示目前没有 macOS 或 Linux 版本，它是一款原生 Windows 应用。' },
           { q: 'Amuse 会把我的提示词发到别处吗？', a: '开发者称，生成完全在你的 PC 上运行，提示词、图像、录音和文档都留在本机。模型、后端和更新需要下载，网页搜索等可选在线工具会把问题的一部分发送到在线服务，并会先询问。PromptQuorum 没有用网络抓包验证这一点。' },
           { q: 'Amuse 需要多少显存？', a: '开发者称，较小的图像模型需 8 GB，视频和较大的模型建议 16 GB 或以上；较低的质量级别（Q4、Q8）和内存模式有助于让较大的模型装进较小的显卡。' },
@@ -1102,7 +1102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Vale la pena probar Amuse si buscas un generador de imágenes y vídeo con IA local y gratuito para Windows?',
-        answer: 'Vale la pena probarlo si tienes un PC con Windows 10 u 11 y una tarjeta gráfica con 8 GB o más de memoria de vídeo, o un PC Ryzen AI. No cuesta nada, pero lo que dice sobre velocidad, compatibilidad y privacidad viene del desarrollador, y el proyecto publica versiones nuevas cada pocos días.',
+        answer: 'Vale la pena probarlo si tienes un PC con Windows 10 u 11 y una tarjeta gráfica con 8 GB o más de memoria de vídeo, o un PC Ryzen AI. Según el desarrollador no cuesta nada, pero lo que dice sobre velocidad, compatibilidad y privacidad viene del desarrollador, y el proyecto publica versiones nuevas cada pocos días.',
         bullets: [
           'Comprueba primero el hardware: Windows 10 (1809 o posterior) u 11, una GPU compatible con Vulkan, según el desarrollador 8 GB de memoria de vídeo para modelos de imagen pequeños y 16 GB o más para vídeo.',
           'Descarga el instalador solo desde la página oficial de versiones de GitHub enlazada desde el sitio web y lee la licencia de cada modelo antes de usar imágenes generadas con fines comerciales.',
@@ -1132,10 +1132,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Amuse es una app gratuita para Windows que genera imágenes, vídeo, música, voz y texto con modelos abiertos en tu propia tarjeta gráfica o NPU Ryzen AI, según su desarrollador.' },
-          { type: 'plain-terms', text: 'Instalas un programa de Windows, descargas los modelos de IA que quieras, y tu propio PC crea las imágenes y los clips en lugar de un servicio en la nube.' },
+          { type: 'plain-terms', text: 'Instalas un programa de Windows, descargas los modelos de IA que quieras, y, según el desarrollador, tu propio PC crea las imágenes y los clips en lugar de un servicio en la nube.' },
         ],
         items: [
-          'Precio: gratis. El código fuente tiene licencia Apache 2.0; las versiones compiladas se rigen por la Amuse 2.0 License, y cada modelo descargado tiene su propia licencia.',
+          'Precio: gratis, según el desarrollador. El código fuente tiene licencia Apache 2.0; las versiones compiladas se rigen por la Amuse 2.0 License, y cada modelo descargado tiene su propia licencia.',
           'Requisitos según el desarrollador: Windows 10 (1809 o posterior) o Windows 11, de 64 bits; 8 GB de memoria de vídeo para modelos de imagen pequeños y 16 GB o más recomendados para vídeo; el instalador ocupa unos 400 MB y algunos modelos necesitan unos 20 GB de espacio libre en disco.',
           'Hardware según el desarrollador: NVIDIA (CUDA o Vulkan), AMD (ROCm en Radeon recientes, si no Vulkan) e Intel (Vulkan); desde la versión 4.4.0 también modelos de imagen, música y vídeo en NPU Ryzen AI, que el desarrollador probó en un solo chip.',
           'Estudios: imagen (texto, imagen, edición, inpaint, outpaint), vídeo, audio (música, voz, clonación de voz, transcripción) y chat de texto con herramientas, con familias de modelos como FLUX, Qwen Image, Z-Image, Wan, Stable Diffusion y ACE-Step.',
@@ -1167,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Atributo: 'Licencia del código fuente', Amuse: 'Apache 2.0' },
           { Atributo: 'Licencia de las versiones compiladas', Amuse: 'Amuse 2.0 License' },
           { Atributo: 'Sistema operativo', Amuse: 'Windows 10 (1809+) y 11' },
-          { Atributo: 'Dónde se ejecuta', Amuse: 'En tu PC: GPU o NPU Ryzen AI' },
+          { Atributo: 'Dónde se ejecuta', Amuse: 'En tu PC: GPU o NPU Ryzen AI, según el desarrollador' },
           { Atributo: 'Funciona sin conexión', Amuse: 'Sí, tras descargar modelos, según el desarrollador' },
           { Atributo: 'Inpainting', Amuse: 'Sí, inpaint y outpaint' },
           { Atributo: 'Generación de vídeo', Amuse: 'Sí' },
@@ -1244,7 +1244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '¿Quién está detrás de Amuse?', a: 'El sitio web de Amuse no nombra ninguna empresa ni persona. El proyecto de GitHub está bajo la cuenta de usuario saddam213, el archivo de licencia de las versiones compiladas nombra a TensorStack Limited como titular de los derechos de autor y la ley de Nueva Zelanda, y el sitio de TensorStack llama a Amuse su app de referencia. PromptQuorum no verificó la entidad jurídica más allá de estas páginas.' },
           { q: '¿Funciona Amuse en tarjetas gráficas AMD?', a: 'Según el desarrollador, sí: las Radeon recientes usan ROCm para imágenes, vídeo y modelos de lenguaje, y Vulkan cubre otras tarjetas AMD, con un soporte que varía según la GPU y el controlador. Los PC Ryzen AI con NPU XDNA 2 también pueden ejecutar chat, transcripción y, desde la versión 4.4.0, modelos de imagen, música y vídeo en la NPU. PromptQuorum no probó ningún hardware AMD.' },
-          { q: '¿Es gratis Amuse y puedo usar las imágenes con fines comerciales?', a: 'Amuse es gratis. La licencia dice que el contenido que creas es tuyo para cualquier fin lícito, incluido el comercial, pero cada modelo tiene su propia licencia y algunas restringen el uso comercial, así que comprueba el modelo que usaste.' },
+          { q: '¿Es gratis Amuse y puedo usar las imágenes con fines comerciales?', a: 'Según el desarrollador, Amuse es gratis. La licencia dice que el contenido que creas es tuyo para cualquier fin lícito, incluido el comercial, pero cada modelo tiene su propia licencia y algunas restringen el uso comercial, así que comprueba el modelo que usaste.' },
           { q: '¿Funciona Amuse en Mac o Linux?', a: 'No. El desarrollador indica que por ahora no hay versión para macOS ni Linux; es una aplicación nativa de Windows.' },
           { q: '¿Envía Amuse mis prompts a algún sitio?', a: 'El desarrollador dice que la generación se ejecuta por completo en tu PC y que los prompts, las imágenes, las grabaciones y los documentos se quedan allí. Se descargan modelos, backends y actualizaciones, y las herramientas en línea opcionales como la búsqueda web envían parte de una pregunta a un servicio en línea y piden confirmación antes. PromptQuorum no lo verificó con una captura de red.' },
           { q: '¿Cuánta memoria de vídeo necesita Amuse?', a: 'El desarrollador indica 8 GB para modelos de imagen pequeños y recomienda 16 GB o más para vídeo y modelos grandes; los niveles de calidad más bajos (Q4, Q8) y los modos de memoria ayudan a que los modelos grandes quepan en tarjetas más pequeñas.' },
@@ -1314,7 +1314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Vale a pena testar o Amuse se você quer um gerador de imagens e vídeo com IA local e gratuito no Windows?',
-        answer: 'Vale um teste se você tem um PC com Windows 10 ou 11 e uma placa de vídeo com 8 GB ou mais de memória de vídeo, ou um PC Ryzen AI. Ele não custa nada, mas as informações sobre velocidade, compatibilidade e privacidade vêm do desenvolvedor, e o projeto lança versões novas a cada poucos dias.',
+        answer: 'Vale um teste se você tem um PC com Windows 10 ou 11 e uma placa de vídeo com 8 GB ou mais de memória de vídeo, ou um PC Ryzen AI. Segundo o desenvolvedor, ele não custa nada, mas as informações sobre velocidade, compatibilidade e privacidade vêm do desenvolvedor, e o projeto lança versões novas a cada poucos dias.',
         bullets: [
           'Confira primeiro o hardware: Windows 10 (1809 ou posterior) ou 11, uma GPU compatível com Vulkan, segundo o desenvolvedor 8 GB de memória de vídeo para modelos de imagem menores e 16 GB ou mais para vídeo.',
           'Baixe o instalador só da página oficial de versões do GitHub, linkada no site, e leia a licença de cada modelo antes de usar imagens geradas comercialmente.',
@@ -1344,10 +1344,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'O Amuse é um app gratuito para Windows que gera imagens, vídeo, música, voz e texto com modelos abertos na sua própria placa de vídeo ou NPU Ryzen AI, segundo o desenvolvedor.' },
-          { type: 'plain-terms', text: 'Você instala um programa do Windows, baixa os modelos de IA que quiser, e o seu próprio PC cria as imagens e os clipes, em vez de um serviço na nuvem.' },
+          { type: 'plain-terms', text: 'Você instala um programa do Windows, baixa os modelos de IA que quiser, e, segundo o desenvolvedor, o seu próprio PC cria as imagens e os clipes, em vez de um serviço na nuvem.' },
         ],
         items: [
-          'Preço: grátis. O código-fonte é Apache 2.0; as versões compiladas seguem a Amuse 2.0 License, e cada modelo baixado tem a sua própria licença.',
+          'Preço: grátis, segundo o desenvolvedor. O código-fonte é Apache 2.0; as versões compiladas seguem a Amuse 2.0 License, e cada modelo baixado tem a sua própria licença.',
           'Requisitos segundo o desenvolvedor: Windows 10 (1809 ou posterior) ou Windows 11, 64 bits; 8 GB de memória de vídeo para modelos de imagem menores e 16 GB ou mais recomendados para vídeo; o instalador tem cerca de 400 MB e alguns modelos precisam de cerca de 20 GB de espaço livre em disco.',
           'Hardware segundo o desenvolvedor: NVIDIA (CUDA ou Vulkan), AMD (ROCm em Radeon mais novas, senão Vulkan) e Intel (Vulkan); desde a versão 4.4.0 também modelos de imagem, música e vídeo em NPUs Ryzen AI, que o desenvolvedor testou em um único chip.',
           'Estúdios: imagem (texto, imagem, edição, inpaint, outpaint), vídeo, áudio (música, voz, clonagem de voz, transcrição) e chat de texto com ferramentas, com famílias de modelos como FLUX, Qwen Image, Z-Image, Wan, Stable Diffusion e ACE-Step.',
@@ -1379,7 +1379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Atributo: 'Licença do código-fonte', Amuse: 'Apache 2.0' },
           { Atributo: 'Licença das versões compiladas', Amuse: 'Amuse 2.0 License' },
           { Atributo: 'Sistema operacional', Amuse: 'Windows 10 (1809+) e 11' },
-          { Atributo: 'Onde roda', Amuse: 'No seu PC: GPU ou NPU Ryzen AI' },
+          { Atributo: 'Onde roda', Amuse: 'No seu PC: GPU ou NPU Ryzen AI, segundo o desenvolvedor' },
           { Atributo: 'Funciona offline', Amuse: 'Sim, após baixar modelos, segundo o desenvolvedor' },
           { Atributo: 'Inpainting', Amuse: 'Sim, inpaint e outpaint' },
           { Atributo: 'Geração de vídeo', Amuse: 'Sim' },
@@ -1456,7 +1456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Quem está por trás do Amuse?', a: 'O site do Amuse não cita nenhuma empresa nem pessoa. O projeto no GitHub fica sob a conta de usuário saddam213, o arquivo de licença das versões compiladas cita a TensorStack Limited como titular dos direitos autorais e a lei da Nova Zelândia, e o site da TensorStack chama o Amuse de seu app de referência. A PromptQuorum não verificou a entidade jurídica além dessas páginas.' },
           { q: 'O Amuse roda em placas de vídeo AMD?', a: 'Segundo o desenvolvedor, sim: as Radeon mais novas usam ROCm para imagens, vídeo e modelos de linguagem, e o Vulkan cobre outras placas AMD, com suporte que varia conforme a GPU e o driver. PCs Ryzen AI com NPU XDNA 2 também podem rodar chat, transcrição e, desde a versão 4.4.0, modelos de imagem, música e vídeo na NPU. A PromptQuorum não testou nenhum hardware AMD.' },
-          { q: 'O Amuse é grátis e posso usar as imagens comercialmente?', a: 'O Amuse é grátis. A licença diz que o conteúdo que você cria é seu para qualquer finalidade lícita, inclusive comercial, mas cada modelo tem a sua própria licença e algumas restringem o uso comercial, então confira o modelo que você usou.' },
+          { q: 'O Amuse é grátis e posso usar as imagens comercialmente?', a: 'Segundo o desenvolvedor, o Amuse é grátis. A licença diz que o conteúdo que você cria é seu para qualquer finalidade lícita, inclusive comercial, mas cada modelo tem a sua própria licença e algumas restringem o uso comercial, então confira o modelo que você usou.' },
           { q: 'O Amuse funciona no Mac ou no Linux?', a: 'Não. O desenvolvedor informa que por enquanto não há versão para macOS nem Linux; é um aplicativo nativo do Windows.' },
           { q: 'O Amuse envia meus prompts para algum lugar?', a: 'O desenvolvedor diz que a geração roda inteiramente no seu PC e que prompts, imagens, gravações e documentos ficam lá. Modelos, backends e atualizações são baixados, e ferramentas online opcionais, como a busca na web, enviam parte de uma pergunta a um serviço online e pedem confirmação antes. A PromptQuorum não verificou isso com uma captura de rede.' },
           { q: 'De quanta memória de vídeo o Amuse precisa?', a: 'O desenvolvedor indica 8 GB para modelos de imagem menores e recomenda 16 GB ou mais para vídeo e modelos maiores; níveis de qualidade menores (Q4, Q8) e os modos de memória ajudam modelos maiores a caber em placas menores.' },
@@ -1526,7 +1526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'هل يستحق Amuse التجربة إن كنت تبحث عن مولّد صور وفيديو مجاني بالذكاء الاصطناعي المحلي على ويندوز؟',
-        answer: 'يستحق التجربة إن كان لديك حاسوب بويندوز 10 أو 11 وبطاقة رسوميات بذاكرة فيديو 8 GB أو أكثر، أو حاسوب Ryzen AI. لا يكلّف شيئًا، لكن ما يُقال عن السرعة والتوافق والخصوصية مصدره المطوّر، ويصدر المشروع إصدارات جديدة كل بضعة أيام.',
+        answer: 'يستحق التجربة إن كان لديك حاسوب بويندوز 10 أو 11 وبطاقة رسوميات بذاكرة فيديو 8 GB أو أكثر، أو حاسوب Ryzen AI. لا يكلّف شيئًا بحسب المطوّر، لكن ما يُقال عن السرعة والتوافق والخصوصية مصدره المطوّر، ويصدر المشروع إصدارات جديدة كل بضعة أيام.',
         bullets: [
           'تحقق من العتاد أولًا: ويندوز 10 (الإصدار 1809 أو أحدث) أو 11، ومعالج رسوميات يدعم Vulkan، وبحسب المطوّر 8 GB من ذاكرة الفيديو للنماذج الصغيرة للصور و16 GB أو أكثر للفيديو.',
           'نزّل المثبّت من صفحة إصدارات GitHub الرسمية المرتبطة بالموقع فقط، واقرأ ترخيص كل نموذج قبل استخدام الصور المولَّدة تجاريًا.',
@@ -1556,10 +1556,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Amuse تطبيق مجاني لويندوز يولّد الصور والفيديو والموسيقى والصوت والنص بنماذج مفتوحة على بطاقة الرسوميات أو وحدة Ryzen AI NPU لديك، بحسب مطوّره.' },
-          { type: 'plain-terms', text: 'تثبّت برنامجًا واحدًا على ويندوز وتنزّل نماذج الذكاء الاصطناعي التي تريدها، فيصنع حاسوبك نفسه الصور والمقاطع بدلًا من خدمة سحابية.' },
+          { type: 'plain-terms', text: 'تثبّت برنامجًا واحدًا على ويندوز وتنزّل نماذج الذكاء الاصطناعي التي تريدها، فيصنع حاسوبك نفسه، بحسب المطوّر، الصور والمقاطع بدلًا من خدمة سحابية.' },
         ],
         items: [
-          'السعر: مجاني. الشيفرة المصدرية بترخيص Apache 2.0؛ وتخضع الإصدارات المترجمة لـ Amuse 2.0 License، ولكل نموذج منزَّل ترخيصه الخاص.',
+          'السعر: مجاني بحسب المطوّر. الشيفرة المصدرية بترخيص Apache 2.0؛ وتخضع الإصدارات المترجمة لـ Amuse 2.0 License، ولكل نموذج منزَّل ترخيصه الخاص.',
           'المتطلبات بحسب المطوّر: ويندوز 10 (الإصدار 1809 أو أحدث) أو ويندوز 11، بنظام 64 بت؛ 8 GB من ذاكرة الفيديو للنماذج الصغيرة للصور ويُوصى بـ 16 GB أو أكثر للفيديو؛ حجم المثبّت نحو 400 MB، وتحتاج بضعة نماذج إلى نحو 20 GB من المساحة الحرة.',
           'العتاد بحسب المطوّر: NVIDIA (CUDA أو Vulkan) وAMD (ROCm على بطاقات Radeon الأحدث وإلا Vulkan) وIntel (Vulkan)؛ ومنذ الإصدار 4.4.0 أيضًا نماذج الصور والموسيقى والفيديو على وحدات Ryzen AI NPU، وقد اختبرها المطوّر على شريحة واحدة.',
           'الاستوديوهات: الصور (نص، صورة، تحرير، inpaint، outpaint) والفيديو والصوت (موسيقى، كلام، استنساخ الصوت، تفريغ) ودردشة نصية مع أدوات، مع عائلات نماذج مثل FLUX وQwen Image وZ-Image وWan وStable Diffusion وACE-Step.',
@@ -1591,7 +1591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { السمة: 'ترخيص الشيفرة المصدرية', Amuse: 'Apache 2.0' },
           { السمة: 'ترخيص الإصدارات المترجمة', Amuse: 'Amuse 2.0 License' },
           { السمة: 'نظام التشغيل', Amuse: 'ويندوز 10 (1809+) و11' },
-          { السمة: 'مكان التشغيل', Amuse: 'على حاسوبك: GPU أو Ryzen AI NPU' },
+          { السمة: 'مكان التشغيل', Amuse: 'على حاسوبك: GPU أو Ryzen AI NPU، بحسب المطوّر' },
           { السمة: 'يعمل دون اتصال', Amuse: 'نعم، بعد تنزيل النماذج، بحسب المطوّر' },
           { السمة: 'Inpainting', Amuse: 'نعم، inpaint وoutpaint' },
           { السمة: 'توليد الفيديو', Amuse: 'نعم' },
@@ -1668,7 +1668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'من يقف وراء Amuse؟', a: 'لا يذكر موقع Amuse أي شركة أو شخص. مشروع GitHub تحت حساب المستخدم saddam213، وملف ترخيص الإصدارات المترجمة يذكر TensorStack Limited صاحبةً لحقوق النشر وقانون نيوزيلندا، ويصف موقع TensorStack التطبيق Amuse بأنه تطبيقه المرجعي. لم تتحقق PromptQuorum من الكيان القانوني خارج هذه الصفحات.' },
           { q: 'هل يعمل Amuse على بطاقات AMD؟', a: 'بحسب المطوّر، نعم: تستخدم بطاقات Radeon الأحدث ROCm للصور والفيديو والنماذج اللغوية، ويغطي Vulkan بطاقات AMD الأخرى، ويختلف الدعم باختلاف معالج الرسوميات وبرنامج التشغيل. كما يمكن لحواسيب Ryzen AI المزوّدة بوحدة XDNA 2 NPU تشغيل الدردشة والتفريغ، ومنذ الإصدار 4.4.0 نماذج الصور والموسيقى والفيديو، على وحدة NPU. لم تختبر PromptQuorum أي عتاد من AMD.' },
-          { q: 'هل Amuse مجاني، وهل يمكنني استخدام الصور تجاريًا؟', a: 'Amuse مجاني. يقول الترخيص إن المحتوى الذي تنشئه ملك لك لأي غرض مشروع، بما فيه التجاري، لكن لكل نموذج ترخيصه الخاص ويقيّد بعضها الاستخدام التجاري، فتحقق من النموذج الذي استخدمته.' },
+          { q: 'هل Amuse مجاني، وهل يمكنني استخدام الصور تجاريًا؟', a: 'بحسب المطوّر، Amuse مجاني. يقول الترخيص إن المحتوى الذي تنشئه ملك لك لأي غرض مشروع، بما فيه التجاري، لكن لكل نموذج ترخيصه الخاص ويقيّد بعضها الاستخدام التجاري، فتحقق من النموذج الذي استخدمته.' },
           { q: 'هل يعمل Amuse على Mac أو لينكس؟', a: 'لا. يذكر المطوّر أنه لا يوجد حاليًا إصدار لـ macOS أو لينكس؛ فهو تطبيق أصلي لويندوز.' },
           { q: 'هل يرسل Amuse مطالباتي إلى أي مكان؟', a: 'يقول المطوّر إن التوليد يعمل بالكامل على حاسوبك وإن المطالبات والصور والتسجيلات والمستندات تبقى هناك. تُنزَّل النماذج والواجهات الخلفية والتحديثات، وترسل أدوات الاتصال الاختيارية مثل البحث في الويب جزءًا من سؤال إلى خدمة على الإنترنت وتطلب الإذن أولًا. لم تتحقق PromptQuorum من ذلك بالتقاط حركة الشبكة.' },
           { q: 'كم ذاكرة فيديو يحتاج Amuse؟', a: 'يذكر المطوّر 8 GB للنماذج الصغيرة للصور ويوصي بـ 16 GB أو أكثر للفيديو والنماذج الأكبر؛ وتساعد مستويات الجودة الأدنى (Q4 وQ8) وأوضاع الذاكرة على إدخال النماذج الأكبر في بطاقات أصغر.' },
@@ -1738,7 +1738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: 'Windows에서 무료 로컬 AI 이미지·영상 생성기를 찾는다면 Amuse를 써 볼 만한가요?',
-        answer: '비디오 메모리 8GB 이상의 그래픽카드를 갖춘 Windows 10 또는 11 PC, 또는 Ryzen AI PC가 있다면 써 볼 만합니다. 비용은 들지 않지만 속도, 호환성, 개인정보 보호에 관한 설명은 개발자의 말이며, 프로젝트는 며칠마다 새 버전을 공개합니다.',
+        answer: '비디오 메모리 8GB 이상의 그래픽카드를 갖춘 Windows 10 또는 11 PC, 또는 Ryzen AI PC가 있다면 써 볼 만합니다. 개발자 설명에 따르면 비용은 들지 않지만 속도, 호환성, 개인정보 보호에 관한 설명은 개발자의 말이며, 프로젝트는 며칠마다 새 버전을 공개합니다.',
         bullets: [
           '먼저 하드웨어를 확인하십시오. 개발자에 따르면 Windows 10(1809 이상) 또는 11, Vulkan을 지원하는 GPU, 작은 이미지 모델에는 비디오 메모리 8GB, 영상에는 16GB 이상이 필요합니다.',
           '설치 프로그램은 웹사이트에 링크된 공식 GitHub 릴리스 페이지에서만 받고, 생성한 이미지를 상업적으로 쓰기 전에 각 모델의 라이선스를 읽으십시오.',
@@ -1768,10 +1768,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         snippetBlocks: [
           { type: 'one-sentence', text: 'Amuse는 개발자에 따르면 내 그래픽카드 또는 Ryzen AI NPU에서 오픈 모델로 이미지, 영상, 음악, 음성, 텍스트를 생성하는 무료 Windows 앱입니다.' },
-          { type: 'plain-terms', text: 'Windows용 프로그램을 하나 설치하고 원하는 AI 모델을 내려받으면, 클라우드 서비스가 아니라 내 PC가 직접 이미지와 클립을 만듭니다.' },
+          { type: 'plain-terms', text: 'Windows용 프로그램을 하나 설치하고 원하는 AI 모델을 내려받으면, 개발자 설명에 따르면 클라우드 서비스가 아니라 내 PC가 직접 이미지와 클립을 만듭니다.' },
         ],
         items: [
-          '가격: 무료. 소스 코드는 Apache 2.0이며, 컴파일된 릴리스에는 Amuse 2.0 License가 적용되고, 내려받는 각 모델에는 별도의 라이선스가 있습니다.',
+          '가격: 무료(개발자 설명). 소스 코드는 Apache 2.0이며, 컴파일된 릴리스에는 Amuse 2.0 License가 적용되고, 내려받는 각 모델에는 별도의 라이선스가 있습니다.',
           '개발자에 따른 요구 사항: Windows 10(1809 이상) 또는 Windows 11(64비트). 작은 이미지 모델에는 비디오 메모리 8GB, 영상에는 16GB 이상 권장. 설치 프로그램은 약 400MB이며 일부 모델에는 약 20GB의 여유 디스크 공간이 필요합니다.',
           '개발자에 따른 하드웨어: NVIDIA(CUDA 또는 Vulkan), AMD(최신 Radeon은 ROCm, 그 밖에는 Vulkan), Intel(Vulkan). 버전 4.4.0부터 Ryzen AI NPU의 이미지·음악·영상 모델도 지원하며, 개발자는 이를 한 가지 칩에서 테스트했습니다.',
           '스튜디오: 이미지(텍스트, 이미지, 편집, 인페인트, 아웃페인트), 영상, 오디오(음악, 음성, 음성 복제, 받아쓰기), 도구를 쓰는 텍스트 채팅. FLUX, Qwen Image, Z-Image, Wan, Stable Diffusion, ACE-Step 등의 모델 계열을 다룹니다.',
@@ -1803,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 항목: '소스 코드 라이선스', Amuse: 'Apache 2.0' },
           { 항목: '컴파일된 릴리스 라이선스', Amuse: 'Amuse 2.0 License' },
           { 항목: '운영체제', Amuse: 'Windows 10(1809+) 및 11' },
-          { 항목: '실행 위치', Amuse: '내 PC: GPU 또는 Ryzen AI NPU' },
+          { 항목: '실행 위치', Amuse: '내 PC: GPU 또는 Ryzen AI NPU(개발자 설명)' },
           { 항목: '오프라인 사용', Amuse: '가능, 모델 다운로드 후(개발자 설명)' },
           { 항목: '인페인팅', Amuse: '가능, 인페인트와 아웃페인트' },
           { 항목: '영상 생성', Amuse: '가능' },
@@ -1880,7 +1880,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Amuse는 누가 만드나요?', a: 'Amuse 웹사이트에는 회사나 개인의 이름이 없습니다. GitHub 프로젝트는 사용자 계정 saddam213 아래에 있고, 컴파일된 릴리스의 라이선스 파일은 저작권자로 TensorStack Limited를, 준거법으로 뉴질랜드 법을 명시하며, TensorStack 사이트는 Amuse를 참조 앱이라고 부릅니다. PromptQuorum은 이 페이지들 이상으로 법인 실체를 확인하지 않았습니다.' },
           { q: 'Amuse는 AMD 그래픽카드에서 동작하나요?', a: '개발자에 따르면 동작합니다. 최신 Radeon은 이미지, 영상, 언어 모델에 ROCm을 쓰고, 다른 AMD 카드는 Vulkan으로 동작하며, 지원 여부는 GPU와 드라이버에 따라 다릅니다. XDNA 2 NPU를 갖춘 Ryzen AI PC에서는 채팅과 받아쓰기에 더해, 버전 4.4.0부터 이미지·음악·영상 모델도 NPU에서 실행할 수 있습니다. PromptQuorum은 AMD 하드웨어를 테스트하지 않았습니다.' },
-          { q: 'Amuse는 무료인가요? 이미지를 상업적으로 써도 되나요?', a: 'Amuse는 무료입니다. 라이선스는 만든 콘텐츠를 상업적 용도를 포함해 모든 적법한 목적에 쓸 수 있다고 밝히지만, 각 모델에는 별도의 라이선스가 있고 일부는 상업적 사용을 제한하므로 사용한 모델을 확인하십시오.' },
+          { q: 'Amuse는 무료인가요? 이미지를 상업적으로 써도 되나요?', a: '개발자 설명에 따르면 Amuse는 무료입니다. 라이선스는 만든 콘텐츠를 상업적 용도를 포함해 모든 적법한 목적에 쓸 수 있다고 밝히지만, 각 모델에는 별도의 라이선스가 있고 일부는 상업적 사용을 제한하므로 사용한 모델을 확인하십시오.' },
           { q: 'Amuse는 Mac이나 Linux에서 동작하나요?', a: '아니요. 개발자는 현재 macOS나 Linux 버전이 없으며 네이티브 Windows 애플리케이션이라고 밝힙니다.' },
           { q: 'Amuse는 내 프롬프트를 어딘가로 보내나요?', a: '개발자는 생성이 전적으로 내 PC에서 실행되며 프롬프트, 이미지, 녹음, 문서가 거기에 머문다고 말합니다. 모델, 백엔드, 업데이트는 내려받으며, 웹 검색 같은 선택형 온라인 도구는 질문의 일부를 온라인 서비스로 보내되 먼저 묻습니다. PromptQuorum은 네트워크 캡처로 이를 확인하지 않았습니다.' },
           { q: 'Amuse에는 비디오 메모리가 얼마나 필요한가요?', a: '개발자에 따르면 작은 이미지 모델에는 8GB, 영상과 큰 모델에는 16GB 이상을 권장합니다. 낮은 품질 수준(Q4, Q8)과 메모리 모드는 큰 모델을 작은 카드에 맞추는 데 도움이 됩니다.' },
