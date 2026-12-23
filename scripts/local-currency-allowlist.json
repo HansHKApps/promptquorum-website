@@ -40,6 +40,10 @@
     "src/lib/power-local-llm/articles/voicestudio-review.ts": {
       "reason": "All dollar amounts are VoiceStudio Pro prices (yearly and Lifetime, launch and list) billed by the vendor in USD only and shown in USD on its Pro page; no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/local-llms/articles/chatbox-review.ts": {
+      "reason": "All dollar amounts are vendor-billed USD plan prices of Chatbox AI (Lite, Pro, Pro+, annual-billing equivalents) listed in USD on its pricing page and on every localized pricing page (de, ja, es, fr, pt-PT read 2026-12-23); no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }
