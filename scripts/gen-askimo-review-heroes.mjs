@@ -20,15 +20,15 @@ const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
 const L = {
-  en: {"hl": ["Local + cloud models, one app", "RAG over your files, offline", "Launches Claude Code, Codex CLI"], "price": "Price", "priceV": "Free", "lic": "License", "licV": "AGPL-3.0", "plat": "Platforms", "platV": "Mac/Win/Linux", "footer": "PromptQuorum Guide"},
-  de: {"hl": ["Lokale + Cloud-Modelle, eine App", "RAG über eigene Dateien, offline", "Startet Claude Code, Codex CLI"], "price": "Preis", "priceV": "Gratis", "lic": "Lizenz", "licV": "AGPL-3.0", "plat": "Plattformen", "platV": "Mac/Win/Linux", "footer": "PromptQuorum-Leitfaden"},
-  fr: {"hl": ["Modèles locaux + cloud, une app", "RAG sur vos fichiers, hors ligne", "Lance Claude Code, Codex CLI"], "price": "Prix", "priceV": "Gratuit", "lic": "Licence", "licV": "AGPL-3.0", "plat": "Plateformes", "platV": "Mac/Win/Linux", "footer": "Guide PromptQuorum"},
-  es: {"hl": ["Modelos locales y en la nube", "RAG sobre tus archivos, sin conexión", "Lanza Claude Code, Codex CLI"], "price": "Precio", "priceV": "Gratis", "lic": "Licencia", "licV": "AGPL-3.0", "plat": "Plataformas", "platV": "Mac/Win/Linux", "footer": "Guía de PromptQuorum"},
-  pt: {"hl": ["Modelos locais e em nuvem, um app", "RAG sobre seus arquivos, offline", "Inicia Claude Code, Codex CLI"], "price": "Preço", "priceV": "Grátis", "lic": "Licença", "licV": "AGPL-3.0", "plat": "Plataformas", "platV": "Mac/Win/Linux", "footer": "Guia PromptQuorum"},
-  ja: {"hl": ["ローカル+クラウド対応", "ファイルをRAG検索、オフライン", "Claude Code等を起動"], "price": "価格", "priceV": "無料", "lic": "ライセンス", "licV": "AGPL-3.0", "plat": "対応OS", "platV": "Mac/Win/Linux", "footer": "PromptQuorumガイド"},
-  zh: {"hl": ["本地+云端模型，一个应用", "文件RAG检索，可离线", "可启动Claude Code等"], "price": "价格", "priceV": "免费", "lic": "许可证", "licV": "AGPL-3.0", "plat": "支持平台", "platV": "Mac/Win/Linux", "footer": "PromptQuorum 指南"},
-  ar: {"hl": ["نماذج محلية وسحابية، تطبيق واحد", "بحث RAG في ملفاتك دون اتصال", "يشغّل Claude Code وغيرها"], "price": "السعر", "priceV": "مجاني", "lic": "الرخصة", "licV": "AGPL-3.0", "plat": "المنصات", "platV": "Mac/Win/Linux", "footer": "دليل PromptQuorum"},
-  ko: {"hl": ["로컬+클라우드 모델, 하나의 앱", "파일 RAG 검색, 오프라인", "Claude Code 등 실행"], "price": "가격", "priceV": "무료", "lic": "라이선스", "licV": "AGPL-3.0", "plat": "플랫폼", "platV": "Mac/Win/Linux", "footer": "PromptQuorum 가이드"},
+  en: {"hl": ["Local + cloud models, one app", "Indexes your files on-device", "Launches Claude Code, Codex CLI"], "price": "Price", "priceV": "Free", "lic": "License", "licV": "AGPL-3.0", "plat": "Platforms", "platV": "Mac/Win/Linux", "footer": "PromptQuorum Guide"},
+  de: {"hl": ["Lokale + Cloud-Modelle, eine App", "Indiziert Dateien auf dem Gerät", "Startet Claude Code, Codex CLI"], "price": "Preis", "priceV": "Gratis", "lic": "Lizenz", "licV": "AGPL-3.0", "plat": "Plattformen", "platV": "Mac/Win/Linux", "footer": "PromptQuorum-Leitfaden"},
+  fr: {"hl": ["Modèles locaux + cloud, une app", "Indexe vos fichiers sur l'appareil", "Lance Claude Code, Codex CLI"], "price": "Prix", "priceV": "Gratuit", "lic": "Licence", "licV": "AGPL-3.0", "plat": "Plateformes", "platV": "Mac/Win/Linux", "footer": "Guide PromptQuorum"},
+  es: {"hl": ["Modelos locales y en la nube", "Indexa tus archivos en el equipo", "Lanza Claude Code, Codex CLI"], "price": "Precio", "priceV": "Gratis", "lic": "Licencia", "licV": "AGPL-3.0", "plat": "Plataformas", "platV": "Mac/Win/Linux", "footer": "Guía de PromptQuorum"},
+  pt: {"hl": ["Modelos locais e em nuvem, um app", "Indexa seus arquivos no dispositivo", "Inicia Claude Code, Codex CLI"], "price": "Preço", "priceV": "Grátis", "lic": "Licença", "licV": "AGPL-3.0", "plat": "Plataformas", "platV": "Mac/Win/Linux", "footer": "Guia PromptQuorum"},
+  ja: {"hl": ["ローカル+クラウド対応", "ファイルを端末上で索引化", "Claude Code等を起動"], "price": "価格", "priceV": "無料", "lic": "ライセンス", "licV": "AGPL-3.0", "plat": "対応OS", "platV": "Mac/Win/Linux", "footer": "PromptQuorumガイド"},
+  zh: {"hl": ["本地+云端模型，一个应用", "文件在本机建立索引", "可启动Claude Code等"], "price": "价格", "priceV": "免费", "lic": "许可证", "licV": "AGPL-3.0", "plat": "支持平台", "platV": "Mac/Win/Linux", "footer": "PromptQuorum 指南"},
+  ar: {"hl": ["نماذج محلية وسحابية، تطبيق واحد", "يفهرس ملفاتك على جهازك", "يشغّل Claude Code وغيرها"], "price": "السعر", "priceV": "مجاني", "lic": "الرخصة", "licV": "AGPL-3.0", "plat": "المنصات", "platV": "Mac/Win/Linux", "footer": "دليل PromptQuorum"},
+  ko: {"hl": ["로컬+클라우드 모델, 하나의 앱", "파일을 기기에서 인덱싱", "Claude Code 등 실행"], "price": "가격", "priceV": "무료", "lic": "라이선스", "licV": "AGPL-3.0", "plat": "플랫폼", "platV": "Mac/Win/Linux", "footer": "PromptQuorum 가이드"},
 }
 
 let generated = 0
