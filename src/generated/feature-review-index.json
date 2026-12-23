@@ -2654,6 +2654,11 @@
     "urlSlug": "photonix-review",
     "url": "/power-local-llm/photonix-review"
   },
+  "penecho": {
+    "cluster": "power-local-llm",
+    "urlSlug": "penecho-review",
+    "url": "/power-local-llm/penecho-review"
+  },
   "meme-search": {
     "cluster": "power-local-llm",
     "urlSlug": "meme-search-review",

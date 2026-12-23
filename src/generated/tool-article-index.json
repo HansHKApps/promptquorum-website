@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 478,
+    "totalCount": 479,
     "capped": true
   },
   "llama.cpp": {
@@ -9116,7 +9116,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 37,
+    "totalCount": 38,
     "capped": true
   },
   "MaxKB": {
@@ -21279,6 +21279,20 @@
     "totalCount": 1,
     "capped": false
   },
+  "PenEcho": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "penecho-review",
+        "title": "PenEcho Review: Agent Workspace With an AI Canvas",
+        "url": "/power-local-llm/penecho-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "Meme Search": {
     "articles": [
       {
@@ -21288,9 +21302,17 @@
         "url": "/power-local-llm/meme-search-review",
         "dateModified": "2026-12-23",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Lingarr": {
