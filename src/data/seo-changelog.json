@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -127601,6 +127601,54 @@
       "clicks": 31,
       "ctr": 0.0074304889741131355,
       "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "47b73704-9e68-4196-9199-4cd9395fe113",
+    "slug": "/power-local-llm/local-llm-images-video-compared",
+    "date": "2026-12-23T02:21:09.241Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Local Image, Video & Vision Tools Compared 2026",
+        "new": "Local AI Image, Video & Vision Tools Compared 2026"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Compare {IV_TOTAL} local image tools side by side: image and video generation (AUTOMATIC1111, ComfyUI, Fooocus, InvokeAI and more) and vision and OCR models. Licenses, platforms, inpainting, extensions, API and more, from official documentation.",
+        "new": "Compare {IV_TOTAL} local image tools by job: image and video generation (ComfyUI, Fooocus, Draw Things) or vision, OCR and photo apps. Licenses, platforms, video."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 이미지·영상·비전 도구 비교 2026",
+        "new": "로컬 이미지 모델·영상 모델·비전 도구 비교 2026"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカル画像・動画・ビジョンツール比較2026",
+        "new": "ローカルLLMの画像・動画生成・ビジョンツール比較2026"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "本地图像、视频与视觉工具对比2026",
+        "new": "本地AI图像、视频与视觉工具对比2026:许可证、平台"
+      }
+    ],
+    "reason": "Full refresh: video-models section (licences, VRAM from model cards), derived licence/price/maintenance lists, hybrid-run caveat, read-form dates; titles/metas adapted to GSC queries",
+    "queries": [
+      "best local image to video model",
+      "로컬 이미지 모델",
+      "로컬 영상 모델",
+      "lokale llm bildgenerierung",
+      "ローカルllm 画像生成"
+    ],
+    "baseline": {
+      "position": 8.44,
+      "impressions": 1947,
+      "clicks": 29,
+      "ctr": 0.014894709809964048,
+      "period": "28d 2026-11-26 to 2026-12-23, all 9 locale URLs"
     },
     "deployedAt": null
   }
