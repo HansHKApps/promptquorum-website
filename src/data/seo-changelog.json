@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -135899,6 +135899,135 @@
       "impressions": 4372,
       "clicks": 66,
       "ctr": 0.015096065873741994,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "09ff3467-276d-4a40-bccb-5d318725fdbb",
+    "slug": "power-local-llm/browser-use-review",
+    "date": "2026-12-23T16:16:50.327Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Browser Use Review: Open-Source Browser Agent, Pricing",
+        "new": "Browser Use Review: Pricing, Python Library, Open Source"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Browser Use is an MIT-licensed Python library and CLI that lets an AI model drive a browser. Local or hosted models, cloud pricing, privacy; untested.",
+        "new": "Browser Use is a Python library and CLI that lets an AI model drive a browser. MIT license per its README, cloud pricing, privacy and limits. Untested."
+      },
+      {
+        "field": "de.title",
+        "old": "Browser Use im Test: Open-Source-KI-Browser-Agent für Python",
+        "new": "Browser Use Rezension: Open-Source-KI-Browser-Agent für Python"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Browser Use Rezension: Open-Source-Browser-Agent, Preise",
+        "new": "Browser Use Rezension: Preise, Python-Bibliothek, Kosten"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Browser Use: MIT-lizenzierte Python-Bibliothek und CLI, mit der ein KI-Modell einen Browser steuert. Lokale oder gehostete Modelle, Preise, Datenschutz.",
+        "new": "Was ist Browser Use? Python-Bibliothek und CLI, mit der ein KI-Modell einen Browser steuert. Lizenz laut README MIT, Cloud-Kosten, Datenschutz. Ungetestet."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Análisis de Browser Use: agente de navegador y precios",
+        "new": "Análisis de Browser Use: precios, Python y código abierto"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Browser Use es una biblioteca de Python y CLI con licencia MIT para que una IA controle un navegador. Modelos locales o alojados, precios y privacidad.",
+        "new": "Browser Use: biblioteca de Python y CLI para que una IA maneje un navegador. Licencia MIT según el README, precios de la nube, privacidad. Sin probar."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Browser Use : agent de navigateur IA open source pour Python",
+        "new": "Avis sur Browser Use : agent de navigateur IA open source pour Python"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Browser Use : agent de navigateur open source",
+        "new": "Avis sur Browser Use : tarifs, Python et open source"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Browser Use : bibliothèque Python et CLI sous licence MIT pour piloter un navigateur avec une IA. Modèles locaux ou hébergés, tarifs, confidentialité.",
+        "new": "Browser Use : bibliothèque Python et CLI pour piloter un navigateur avec une IA. Licence MIT selon le README, tarifs du cloud, confidentialité. Non testé."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Browser Use レビュー：ブラウザエージェントと料金",
+        "new": "Browser Use レビュー：料金とPython・OSS"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Browser UseはAIモデルにブラウザを操作させるMITライセンスのPythonライブラリ兼CLIです。ローカル／ホスト型モデル、クラウド料金、プライバシーを整理。未検証。",
+        "new": "Browser UseはAIモデルにブラウザを操作させるPythonライブラリ兼CLIです。READMEによるMITライセンス、クラウド料金、プライバシー、制約を整理。未テスト。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do Browser Use: agente de navegador e preços",
+        "new": "Análise do Browser Use: preços, Python, código aberto"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Browser Use é uma biblioteca Python e CLI com licença MIT para um modelo de IA controlar um navegador. Modelos locais ou hospedados, preços, privacidade.",
+        "new": "Browser Use: biblioteca Python e CLI para uma IA controlar um navegador. Licença MIT segundo o README, preços da nuvem, privacidade. Não testado."
+      },
+      {
+        "field": "zh.title",
+        "old": "Browser Use 评测：面向 Python 的开源 AI 浏览器智能体",
+        "new": "Browser Use 点评：面向 Python 的开源 AI 浏览器智能体"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Browser Use 评测：开源浏览器智能体与价格",
+        "new": "Browser Use 点评：价格、Python 库与开源"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Browser Use 是采用 MIT 许可证的 Python 库和命令行工具，可让 AI 模型驱动浏览器。本地或托管模型、云端价格、隐私情况；未经测试。",
+        "new": "Browser Use 是让 AI 模型驱动浏览器的 Python 库和命令行工具。据 README 为 MIT 许可证，含云端价格、隐私和局限；未经测试。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Browser Use: وكيل متصفح مفتوح المصدر والأسعار",
+        "new": "مراجعة Browser Use: الأسعار وPython والمصدر المفتوح"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Browser Use مكتبة Python وأداة CLI برخصة MIT تتيح لنموذج ذكاء اصطناعي تشغيل متصفح. نماذج محلية أو مستضافة، أسعار السحابة، الخصوصية؛ دون اختبار.",
+        "new": "Browser Use مكتبة Python وأداة CLI تتيح لنموذج ذكاء اصطناعي تشغيل متصفح. رخصة MIT وفق README وأسعار السحابة والخصوصية والحدود؛ دون اختبار."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Browser Use 리뷰: 오픈소스 브라우저 에이전트와 가격",
+        "new": "Browser Use 리뷰: 가격, Python 라이브러리, 오픈소스"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Browser Use는 AI 모델이 브라우저를 조작하게 하는 MIT 라이선스 Python 라이브러리이자 CLI입니다. 로컬·호스팅 모델, 클라우드 요금, 개인정보. 미검증.",
+        "new": "Browser Use는 AI 모델이 브라우저를 조작하게 하는 Python 라이브러리이자 CLI입니다. README상 MIT 라이선스, 클라우드 가격, 개인정보, 한계. 미테스트."
+      }
+    ],
+    "reason": "Refresh for 1.0.12: pricing, Python, open source terms in seoTitle, attributed descriptions, de/fr/zh titles renamed to untested wording",
+    "queries": [
+      "browser use",
+      "browser use pricing",
+      "browser use free",
+      "browser use python",
+      "browser use cost",
+      "browser use github"
+    ],
+    "baseline": {
+      "position": 14.9,
+      "impressions": 566,
+      "clicks": 1,
+      "ctr": 0.0017667844522968198,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
