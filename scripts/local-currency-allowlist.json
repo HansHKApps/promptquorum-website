@@ -88,6 +88,10 @@
     "src/lib/power-local-llm/articles/clore-ai-review.ts": {
       "reason": "All dollar amounts are vendor-billed or listing USD prices: Clore.ai deposit and withdrawal minimums, host listing prices read from the Clore.ai marketplace API, USDT/USDC stablecoin amounts; no hardware or retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/xberg-review.ts": {
+      "reason": "Only dollar amounts are Xberg plan list prices (Early Stage $99/month, Pro $890/month, billed annually) billed by the vendor in USD; Core is free and no hardware or retail price appears.",
+      "date": "2026-12-23"
     }
   }
 }

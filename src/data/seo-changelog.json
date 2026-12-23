@@ -129175,5 +129175,38 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "e6c62db5-72f5-4945-9cc2-bc31ea6a1b3f",
+    "slug": "/power-local-llm/xberg-review",
+    "date": "2026-12-23T08:53:11.096Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Test de Xberg : intelligence documentaire open source pour pipelines LLM et RAG",
+        "new": "Avis sur Xberg : intelligence documentaire open source pour pipelines LLM et RAG"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Xberg : extraction de documents open source",
+        "new": "Avis sur Xberg : extraction de documents open source"
+      }
+    ],
+    "reason": "Refresh: v1.5.5, published plans and prices, imprint entity, demo and Intel Mac corrections, OCR/HWP/Open WebUI FAQs, local PDF parser links, DE/FR/AR heroes",
+    "queries": [
+      "xberg",
+      "xberg github",
+      "xberg ocr",
+      "xberg docs",
+      "xberg python"
+    ],
+    "baseline": {
+      "position": 8.33,
+      "impressions": 1135,
+      "clicks": 7,
+      "ctr": 0.006167400881057269,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
