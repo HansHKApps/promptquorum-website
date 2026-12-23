@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -130524,6 +130524,133 @@
       "clicks": 2,
       "ctr": 0.012578616352201259,
       "period": "2026-11-26..2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2cd4983b-b896-40d2-b142-4ee84b1a28a9",
+    "slug": "/power-local-llm/askimo-review",
+    "date": "2026-12-23T11:25:04.519Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Askimo review: free, open-source (AGPL-3.0) desktop AI chat client for macOS, Windows, Linux. Connects to Ollama, LM Studio, and cloud providers; runs coding agents.",
+        "new": "Askimo desktop app review: free, open-source (AGPL-3.0) AI chat client for macOS, Windows, Linux with Ollama, LM Studio, cloud providers, RAG, agent CLIs."
+      },
+      {
+        "field": "de.title",
+        "old": "Askimo Review: Desktop-KI-Chat-Client für lokale und Cloud-Modelle",
+        "new": "Askimo Rezension: Desktop-KI-Chat-Client für lokale und Cloud-Modelle"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Askimo Review: Lokaler + Cloud KI-Desktop-Chat-Client",
+        "new": "Askimo Rezension: Lokaler + Cloud KI-Desktop-Chat-Client"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Askimo Review: kostenloser, quelloffener (AGPL-3.0) Desktop-KI-Chat-Client für macOS, Windows, Linux. Verbindet sich mit Ollama, LM Studio und Cloud-Anbietern; startet Coding-Agenten.",
+        "new": "Askimo Rezension: kostenloser, quelloffener (AGPL-3.0) KI-Chat-Client für macOS, Windows, Linux mit Ollama, LM Studio, Cloud, RAG und Agenten-CLIs."
+      },
+      {
+        "field": "fr.title",
+        "old": "Askimo Review : client de chat IA de bureau pour modèles locaux et cloud",
+        "new": "Avis sur Askimo : client de chat IA de bureau pour modèles locaux et cloud"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Askimo Review : client de chat IA local + cloud",
+        "new": "Avis sur Askimo : client de chat IA local + cloud"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Askimo review : client de chat IA de bureau gratuit et open source (AGPL-3.0) pour macOS, Windows, Linux. Se connecte à Ollama, LM Studio et des fournisseurs cloud ; lance des agents de code.",
+        "new": "Avis sur Askimo : client de chat IA de bureau gratuit et open source (AGPL-3.0) pour macOS, Windows, Linux, avec Ollama, LM Studio, cloud et RAG."
+      },
+      {
+        "field": "es.title",
+        "old": "Askimo Review: cliente de chat de IA de escritorio para modelos locales y en la nube",
+        "new": "Reseña de Askimo: cliente de chat de IA de escritorio para modelos locales y en la nube"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Askimo Review: chat de IA de escritorio local + nube",
+        "new": "Reseña de Askimo: chat de IA de escritorio local + nube"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Askimo review: cliente de chat de IA de escritorio gratuito y de código abierto (AGPL-3.0) para macOS, Windows, Linux. Se conecta a Ollama, LM Studio y proveedores en la nube; ejecuta agentes de código.",
+        "new": "Reseña de Askimo: cliente de chat de IA de escritorio gratuito y de código abierto (AGPL-3.0) para macOS, Windows y Linux, con Ollama, LM Studio y RAG."
+      },
+      {
+        "field": "pt.title",
+        "old": "Askimo Review: cliente de chat de IA de desktop para modelos locais e em nuvem",
+        "new": "Review do Askimo: cliente de chat de IA de desktop para modelos locais e em nuvem"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Askimo Review: chat de IA de desktop local + nuvem",
+        "new": "Review do Askimo: chat de IA de desktop local + nuvem"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Askimo review: cliente de chat de IA de desktop gratuito e de código aberto (AGPL-3.0) para macOS, Windows, Linux. Conecta-se a Ollama, LM Studio e provedores em nuvem; executa agentes de código.",
+        "new": "Review do Askimo: cliente de chat de IA de desktop gratuito e de código aberto (AGPL-3.0) para macOS, Windows e Linux, com Ollama, LM Studio, nuvem e RAG."
+      },
+      {
+        "field": "ja.title",
+        "old": "Askimoレビュー：ローカル・クラウド対応デスクトップAIチャットクライアント",
+        "new": "Askimoレビュー：ローカル・クラウド対応のデスクトップAIチャット"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Askimoレビュー：macOS、Windows、Linux向けの無料・オープンソース（AGPL-3.0）デスクトップAIチャットクライアント。Ollama、LM Studio、クラウドプロバイダーに接続し、コーディングエージェントを実行。",
+        "new": "Askimoレビュー：macOS・Windows・Linux対応の無料オープンソース（AGPL-3.0）デスクトップAIチャットアプリ。Ollama、LM Studio、クラウド、RAG、エージェントCLIに対応。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Askimo 评测：支持本地与云端模型的桌面 AI 聊天客户端",
+        "new": "Askimo 点评：支持本地与云端模型的桌面 AI 聊天客户端"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Askimo 评测：本地 + 云端 AI 桌面聊天客户端",
+        "new": "Askimo 点评：本地 + 云端 AI 桌面聊天客户端"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Askimo 评测：面向 macOS、Windows、Linux 的免费开源（AGPL-3.0）桌面 AI 聊天客户端。可连接 Ollama、LM Studio 及云端提供商，并可运行编码智能体。",
+        "new": "Askimo 点评：免费开源（AGPL-3.0）桌面 AI 聊天应用，支持 macOS、Windows、Linux，可连接 Ollama、LM Studio、云端模型，并提供 RAG 与智能体 CLI。"
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Askimo: عميل دردشة ذكاء اصطناعي لسطح المكتب للنماذج المحلية والسحابية",
+        "new": "مراجعة Askimo: عميل دردشة ذكاء اصطناعي لسطح المكتب مع نماذج محلية أو سحابية"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Askimo: عميل دردشة ذكاء اصطناعي مجاني ومفتوح المصدر (AGPL-3.0) لسطح المكتب يعمل على macOS وWindows وLinux. يتصل بـ Ollama وLM Studio ومزودي الخدمات السحابية، ويشغّل وكلاء الترميز.",
+        "new": "مراجعة Askimo: عميل دردشة ذكاء اصطناعي لسطح المكتب، مجاني ومفتوح المصدر (AGPL-3.0)، على macOS وWindows وLinux، مع Ollama وLM Studio وRAG."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Askimo 리뷰: macOS, Windows, Linux용 무료 오픈소스(AGPL-3.0) 데스크톱 AI 채팅 클라이언트. Ollama, LM Studio 및 클라우드 제공업체에 연결되고 코딩 에이전트를 실행합니다.",
+        "new": "Askimo 리뷰: macOS·Windows·Linux용 무료 오픈소스(AGPL-3.0) 데스크톱 AI 채팅 앱. Ollama, LM Studio, 클라우드, RAG, 에이전트 CLI를 지원합니다."
+      }
+    ],
+    "reason": "Refresh: meta/title review per locale, Rezension/Avis sur/Reseña/点评 wording, desktop app phrase added, content refresh v1.5.6",
+    "queries": [
+      "askimo",
+      "askimo desktop",
+      "askimo ai",
+      "askimo app"
+    ],
+    "baseline": {
+      "position": 4.9,
+      "impressions": 881,
+      "clicks": 4,
+      "ctr": 0.004540295119182747,
+      "period": "28d to 2026-12-23"
     },
     "deployedAt": null
   }
