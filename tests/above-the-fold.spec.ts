@@ -25,7 +25,7 @@
 //   PQ_ATF_TAKEAWAYS    "first" (default) or "all"
 //   PQ_CHROMIUM_PATH    path to a Chromium binary (sandboxes without the Playwright browser download)
 
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Page } from './fixtures'
 import { changedArticleFiles, articleUrlPath } from '../scripts/changed-article-files.mjs'
 
 const ALL_LOCALES = ['en', 'de', 'fr', 'ja', 'zh', 'es', 'pt', 'ar', 'ko']
