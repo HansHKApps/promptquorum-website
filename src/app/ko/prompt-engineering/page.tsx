@@ -3,6 +3,7 @@ import { translations } from '@/translations'
 import { PromptEngineeringHub } from '@/components/PromptEngineeringHub'
 import { PeHubTemplate, usesPeHubTemplate } from '@/lib/prompt-engineering/hub-template'
 import { buildPEHubData } from '@/lib/prompt-engineering/hub-data'
+import { buildPeHubJsonLd } from '@/lib/prompt-engineering/hub-jsonld'
 import { generateAlternates } from '@/lib/hreflang'
 import { PATH_PREFIX_LANGS, ogLocale } from '@/lib/i18n/constants'
 
@@ -17,7 +18,7 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       title: t.promptEngineeringHubTitle,
       description: t.promptEngineeringHubOgDescription ?? t.promptEngineeringHubDescription,
-      images: [{ url: '/og-image.png', alt: 'PromptQuorum' }],
+      images: [{ url: '/images/prompt-engineering-hub-overview-hero-ko.webp', width: 1200, height: 675, alt: t.promptEngineeringHubTitle }],
       type: 'website',
       siteName: 'PromptQuorum',
       ...ogLocale(lang),
@@ -33,7 +34,15 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function EsPromptEngineeringPage() {
   const hubData = buildPEHubData('ko')
 
-  if (usesPeHubTemplate('ko')) return <PeHubTemplate lang="ko" {...hubData} />
+  const jsonLd = buildPeHubJsonLd('ko', hubData.titlesMap)
+
+  if (usesPeHubTemplate('ko'))
+    return (
+      <>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <PeHubTemplate lang="ko" {...hubData} />
+      </>
+    )
 
   return <PromptEngineeringHub initialLang="ko" {...hubData} />
 }

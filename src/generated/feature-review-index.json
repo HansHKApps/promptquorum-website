@@ -2604,6 +2604,11 @@
     "urlSlug": "aloe-scribe-review",
     "url": "/power-local-llm/aloe-scribe-review"
   },
+  "synfu": {
+    "cluster": "power-local-llm",
+    "urlSlug": "synfu-review",
+    "url": "/power-local-llm/synfu-review"
+  },
   "voicely": {
     "cluster": "power-local-llm",
     "urlSlug": "voicely-review",
@@ -2648,6 +2653,21 @@
     "cluster": "power-local-llm",
     "urlSlug": "snapotter-review",
     "url": "/power-local-llm/snapotter-review"
+  },
+  "wake": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wake-review",
+    "url": "/power-local-llm/wake-review"
+  },
+  "holaos": {
+    "cluster": "power-local-llm",
+    "urlSlug": "holaos-review",
+    "url": "/power-local-llm/holaos-review"
+  },
+  "terax": {
+    "cluster": "power-local-llm",
+    "urlSlug": "terax-review",
+    "url": "/power-local-llm/terax-review"
   },
   "wren-ai": {
     "cluster": "power-local-llm",
@@ -2833,5 +2853,40 @@
     "cluster": "power-local-llm",
     "urlSlug": "activepieces-review",
     "url": "/power-local-llm/activepieces-review"
+  },
+  "tabpilot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tabpilot-review",
+    "url": "/power-local-llm/tabpilot-review"
+  },
+  "opcode": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opcode-review",
+    "url": "/power-local-llm/opcode-review"
+  },
+  "emdash": {
+    "cluster": "power-local-llm",
+    "urlSlug": "emdash-review",
+    "url": "/power-local-llm/emdash-review"
+  },
+  "sim": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sim-review",
+    "url": "/power-local-llm/sim-review"
+  },
+  "chatwoot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "chatwoot-review",
+    "url": "/power-local-llm/chatwoot-review"
+  },
+  "fastgpt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fastgpt-review",
+    "url": "/power-local-llm/fastgpt-review"
+  },
+  "langbot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "langbot-review",
+    "url": "/power-local-llm/langbot-review"
   }
 }

@@ -1,0 +1,20 @@
+## 2026-12-23 (vs origin/main)
+- Set auswählen, im Marktstammdatenregister eintragen, an einer eigenen Steckdose anschließen.
+- **Kurz gesagt:** Ein Balkonkraftwerk braucht in Deutschland **keine Dacharbeiten**, nur einen Eintrag im Marktstammdatenregister, kann sich je nach Strompreis **in einigen Jahren** amortisieren und lässt sich bei den gängigen Marken **ohne Hersteller-Cloud** über Home Assistant betreiben.
+- Pick a kit, check your country\'s rules, then connect it the way those rules allow.
+- **In short:** A plug-in (balcony) solar system needs **no roof work**, can pay for itself within **a few years** depending on your electricity price, and on the common brands can be run **without a vendor cloud** through Home Assistant.
+- Choisir un kit, le déclarer à Enedis, demander à un électricien comment le raccorder.
+- **En bref :** un kit solaire de balcon ne demande **aucuns travaux de toiture**, se déclare à Enedis, peut s\'amortir **en quelques années** selon le prix de l\'électricité et, sur les marques courantes, fonctionne **sans cloud du fabricant** via Home Assistant.
+- バルコニーソーラーは、自家消費用の電力をつくる**プラグイン式の太陽光発電機器**で、欧州の多くの国では**屋根工事なし**で使えますが、日本ではコンセント接続は認められていません。
+- キットを選ぶ前に、日本の現状を確認し、電力会社と電気工事士に相談します。
+- **要点：**欧州ではバルコニーソーラーは**屋根工事なし**で使えますが、日本ではコンセント接続が認められていません。主要ブランドの機器は Home Assistant で**メーカーのクラウドなしに監視**できます。
+- 选一套产品、查看所在地的规定，再按规定的方式接入。
+- **简而言之：**阳台光伏**无需屋顶施工**，视当地电价**可能几年内回本**，主流品牌还可通过 Home Assistant **不依赖厂商云端运行**。接入前请先确认当地规定。
+- Elegir un kit, revisar la normativa de tu país y conectarlo como ella lo permita.
+- **En resumen:** un kit solar de balcón **no necesita obras en el tejado**, puede amortizarse **en pocos años** según tu tarifa y, en las marcas habituales, puede funcionar **sin la nube del fabricante** mediante Home Assistant.
+- Escolher um kit, conferir as regras do seu país e ligar só da forma que elas permitem.
+- **Resumindo:** um kit solar de varanda **não precisa de obra no telhado**, pode se pagar **em alguns anos** conforme a tarifa e, nas marcas mais comuns, pode funcionar **sem a nuvem do fabricante** por meio do Home Assistant.
+- اختر طقمًا، وتحقق من قواعد بلدك، ثم صِله بالطريقة التي تسمح بها.
+- **باختصار:** لا يحتاج نظام الطاقة الشمسية للشرفة إلى **أعمال في السطح**، وقد يسترد تكلفته **خلال بضع سنوات** حسب سعر الكهرباء، ويمكن تشغيله مع العلامات الشائعة **دون سحابة الشركة المصنّعة** عبر Home Assistant.
+- 키트를 고르고, 보조금과 관리주체 동의를 확인한 뒤, 규정이 허용하는 방식으로 연결합니다.
+- **요약:** 베란다 태양광은 **지붕 공사가 필요 없고**, 정부·지자체 보조금으로 부담을 줄일 수 있으며, 주요 브랜드는 Home Assistant로 **제조사 클라우드 없이 운영**할 수 있습니다.

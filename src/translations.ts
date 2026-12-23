@@ -74,10 +74,10 @@ export const translations = {
     faqMetaDescription: "PromptQuorum FAQ: How does multi-model consensus work? Is there a free tier? Does it support Ollama/LM Studio locally? Full answers to 28 questions on prompt optimization, frameworks, and pricing.",
 
     // SEO Meta Tags — Group B
-    promptEngineeringHubTitle: "Prompt Engineering Best Practices 2026: Frameworks",
-    promptEngineeringHubDescription: "Master prompt engineering: chain-of-thought, few-shot, and RAG techniques for GPT-4o, Claude 4.8 Sonnet, and Gemini 2.5 Pro. 80 guides across 9 topics.",
-    promptEngineeringHubOgDescription: "80 prompt engineering articles for all skill levels — chain-of-thought, RAG, few-shot prompting, team governance, and evaluation for GPT-4o, Claude 4.8 Sonnet, and Gemini 2.5 Pro.",
-    promptEngineeringHubTwitterDescription: "80 prompt engineering guides across 9 topics. Start with Fundamentals, master Evaluation & Reliability — for GPT-4o, Claude, and Gemini.",
+    promptEngineeringHubTitle: "Prompt Engineering Best Practices 2026: Guide & Frameworks",
+    promptEngineeringHubDescription: "Prompt engineering best practices from the OpenAI, Anthropic and Google guides: clear instructions, examples, CoT, RAG and testing. Guides in 9 topics.",
+    promptEngineeringHubOgDescription: "Prompt engineering guides for every level: best practices, a good-prompt example, chain-of-thought, RAG, few-shot, team governance and evaluation.",
+    promptEngineeringHubTwitterDescription: "Prompt engineering guides in 9 topics: best practices, frameworks, techniques and evaluation for OpenAI GPT, Claude and Gemini.",
     localLlmsHubTitle: "Best Local AI & LLMs 2026: Tier List by VRAM, 4GB to 48GB",
     localLlmsHubDescription: "Local AI & LLM tier list by VRAM: 4GB Llama 3.2 3B, 12–16GB Qwen3 14B, 24GB Qwen3.8-27B, 48GB 70B Q4. Run via Ollama or LM Studio on a mid-range PC.",
     enterpriseAiHubTitle: "Enterprise AI: Build, Buy, Govern",
@@ -403,9 +403,9 @@ export const translations = {
 
     // SEO Meta Tags — Group B
     promptEngineeringHubTitle: "Prompt Engineering: Best Practices und Frameworks 2026",
-    promptEngineeringHubDescription: "Beherrschen Sie Prompt Engineering: Chain-of-Thought, Few-Shot und RAG-Techniken für GPT-4o, Claude 4.8 Sonnet und Gemini 2.5 Pro. 80 Leitfäden.",
-    promptEngineeringHubOgDescription: "80 Prompt-Engineering-Artikel für alle Kenntnisstufen — Chain-of-Thought, RAG, Few-Shot, Team-Governance und Evaluierung für GPT-4o, Claude 4.8 Sonnet und Gemini 2.5 Pro.",
-    promptEngineeringHubTwitterDescription: "80 Prompt-Engineering-Leitfäden in 9 Themenbereichen. Beginnen Sie mit Grundlagen, meistern Sie Evaluierung — für GPT-4o, Claude und Gemini.",
+    promptEngineeringHubDescription: "Prompt Engineering lernen: Best Practices aus den Leitfäden von OpenAI, Anthropic und Google, Frameworks wie CO-STAR, Chain-of-Thought, RAG und Tests.",
+    promptEngineeringHubOgDescription: "Prompt-Engineering-Leitfäden für alle Kenntnisstufen: Best Practices, Prompt-Beispiel, Chain-of-Thought, RAG, Few-Shot, Team-Steuerung und Evaluierung.",
+    promptEngineeringHubTwitterDescription: "Prompt-Engineering-Leitfäden in 9 Themen: Best Practices, Frameworks, Techniken und Evaluierung für OpenAI GPT, Claude und Gemini.",
     localLlmsHubTitle: "Beste lokale KI & LLMs 2026: Modelle im Vergleich",
     localLlmsHubDescription: "Lokale KI und LLMs auf eigener Hardware betreiben – ohne API-Kosten. Beste Local-LLM-Modelle von 4 bis 48 GB VRAM und Ollama-Setup im Vergleich.",
     enterpriseAiHubTitle: "Enterprise-KI: Entwickeln, Einkaufen, Steuern",
@@ -739,9 +739,9 @@ export const translations = {
 
     // SEO Meta Tags — Group B
     promptEngineeringHubTitle: "Prompt Engineering : bonnes pratiques et frameworks 2026",
-    promptEngineeringHubDescription: "Maîtrisez le prompt engineering : chain-of-thought, few-shot et techniques RAG pour GPT-4o, Claude 4.8 Sonnet et Gemini 2.5 Pro. 80 guides en 9 thèmes.",
-    promptEngineeringHubOgDescription: "80 articles de prompt engineering pour tous niveaux — chaîne de pensée, RAG, few-shot, gouvernance d'équipe et évaluation pour GPT-4o, Claude 4.8 Sonnet et Gemini 2.5 Pro.",
-    promptEngineeringHubTwitterDescription: "80 guides de prompt engineering en 9 thématiques. Commencez par les Fondamentaux, maîtrisez l'Évaluation — pour GPT-4o, Claude et Gemini.",
+    promptEngineeringHubDescription: "Bonnes pratiques du prompt engineering selon les guides d'OpenAI, Anthropic et Google : instructions claires, exemples, chain-of-thought, RAG et tests.",
+    promptEngineeringHubOgDescription: "Guides de prompt engineering pour tous niveaux : bonnes pratiques, exemple de prompt, chain-of-thought, RAG, few-shot, gouvernance et évaluation.",
+    promptEngineeringHubTwitterDescription: "Guides de prompt engineering en 9 thèmes : bonnes pratiques, frameworks, techniques et évaluation pour OpenAI GPT, Claude et Gemini.",
     localLlmsHubTitle: "LLM local et IA locale 2026 : meilleurs modèles par VRAM",
     localLlmsHubDescription: "Meilleur LLM local en 2026 selon votre VRAM (4 à 48 Go) : modèles conseillés, RTX 3060 12 Go, RTX 4090, Apple Silicon, installation d'Ollama et guides.",
     enterpriseAiHubTitle: "Enterprise AI : Build, Buy, Govern",
@@ -1066,10 +1066,10 @@ export const translations = {
     faqMetaDescription: "PromptQuorum FAQ: マルチモデルコンセンサスの仕組みは？無料プランはある？OllamaやLM Studioに対応？プロンプト最適化、フレームワーク、価格設定に関する28個の質問すべてに回答。",
 
     // SEO Meta Tags — Group B
-    promptEngineeringHubTitle: "プロンプトエンジニアリング実践ガイド2026：フレームワーク",
-    promptEngineeringHubDescription: "チェーン・オブ・ソート、few-shot、RAG技法をGPT-4o、Claude 4.8 Sonnet、Gemini 2.5 Proで習得。80本ガイド9テーマ。",
-    promptEngineeringHubOgDescription: "全スキルレベル対応80本のプロンプトエンジニアリング記事 — チェーン・オブ・ソート、RAG、few-shot、チームガバナンス、評価をGPT-4o、Claude 4.8 Sonnet、Gemini 2.5 Pro向けに解説。",
-    promptEngineeringHubTwitterDescription: "9テーマ80本のプロンプトエンジニアリングガイド。基礎から始め、評価と信頼性を習得 — GPT-4o、Claude、Gemini対応。",
+    promptEngineeringHubTitle: "プロンプトエンジニアリング入門ガイド2026：フレームワークと手法",
+    promptEngineeringHubDescription: "プロンプトエンジニアリングの基本を解説。OpenAI・Anthropic・Googleの公式ガイドに基づくベストプラクティス、良いプロンプト例、CoT、RAG、評価方法。",
+    promptEngineeringHubOgDescription: "全レベル向けプロンプトエンジニアリングガイド。ベストプラクティス、プロンプト例、チェーン・オブ・ソート、RAG、フューショット、チーム運用、評価。",
+    promptEngineeringHubTwitterDescription: "9テーマのプロンプトエンジニアリングガイド。基本からフレームワーク、手法、評価まで。GPT・Claude・Gemini対応。",
     localLlmsHubTitle: "ローカルLLM性能ランキング2026：VRAM別最強モデル",
     localLlmsHubDescription: "ローカルLLM性能ランキング2026。VRAM別（4～48GB）の最強・最新モデル、RTX 3060 12GB・RTX 4090・Apple Siliconの目安、Ollama設定と初心者ガイド。",
     enterpriseAiHubTitle: "エンタープライズAI：構築・購入・統制",
@@ -1394,10 +1394,10 @@ export const translations = {
     faqMetaDescription: "PromptQuorum常见问题：多模型共识如何工作？有免费版本吗？支持Ollama和LM Studio本地模型吗？关于提示词优化、框架、定价的28个问题完全解答。",
 
     // SEO Meta Tags — Group B
-    promptEngineeringHubTitle: "提示词工程最佳实践 2026：提示词框架与实战指南",
-    promptEngineeringHubDescription: "掌握链式思维、few-shot、RAG技术，用于GPT-4o、Claude 4.8 Sonnet、Gemini 2.5 Pro。80篇文章9大主题。",
-    promptEngineeringHubOgDescription: "全技能水平80篇提示词工程文章——思维链、RAG、few-shot提示、团队治理和评估，适用于GPT-4o、Claude 4.8 Sonnet和Gemini 2.5 Pro。",
-    promptEngineeringHubTwitterDescription: "9大主题80篇提示词工程指南。从基础知识开始，精通评估与可靠性——适用于GPT-4o、Claude和Gemini。",
+    promptEngineeringHubTitle: "提示词工程指南2026：提示词框架、技巧与最佳实践",
+    promptEngineeringHubDescription: "提示词工程入门与进阶：基于OpenAI、Anthropic和Google官方指南的最佳实践，提示词框架CO-STAR、思维链、RAG、少样本示例与测试方法。",
+    promptEngineeringHubOgDescription: "面向各水平的提示词工程指南：最佳实践、好提示词示例、思维链、RAG、少样本、团队治理与评估方法。",
+    promptEngineeringHubTwitterDescription: "9大主题提示词工程指南：最佳实践、提示词框架、技巧与评估，适用于OpenAI GPT、Claude和Gemini。",
     localLlmsHubTitle: "本地大模型推荐2026：按VRAM选择本地部署模型",
     localLlmsHubDescription: "2026本地大模型推荐：按VRAM（4–48GB）选择适合本地部署的LLM，含RTX 3060 12GB、RTX 4090与Apple Silicon配置建议，以及Ollama安装与入门教程。",
     enterpriseAiHubTitle: "企业AI：构建、采购、治理",
@@ -1723,9 +1723,9 @@ export const translations = {
 
     // SEO Meta Tags — Group B
     promptEngineeringHubTitle: "Prompt Engineering: mejores prácticas 2026 y frameworks",
-    promptEngineeringHubDescription: "Domina el prompt engineering: chain-of-thought, few-shot y técnicas RAG para GPT-4o, Claude 4.8 Sonnet y Gemini 2.5 Pro. 80 guías en 9 temas.",
-    promptEngineeringHubOgDescription: "80 artículos de prompt engineering para todos los niveles — chain-of-thought, RAG, few-shot, gobernanza de equipos y evaluación para GPT-4o, Claude 4.8 Sonnet y Gemini 2.5 Pro.",
-    promptEngineeringHubTwitterDescription: "80 guías de prompt engineering en 9 temas. Empieza por los fundamentos, domina la evaluación y la fiabilidad — para GPT-4o, Claude y Gemini.",
+    promptEngineeringHubDescription: "Mejores prácticas de prompt engineering según las guías de OpenAI, Anthropic y Google: instrucciones claras, ejemplos, chain-of-thought, RAG y pruebas.",
+    promptEngineeringHubOgDescription: "Guías de prompt engineering para todos los niveles: mejores prácticas, ejemplo de prompt, chain-of-thought, RAG, few-shot, gobernanza y evaluación.",
+    promptEngineeringHubTwitterDescription: "Guías de prompt engineering en 9 temas: mejores prácticas, frameworks, técnicas y evaluación para OpenAI GPT, Claude y Gemini.",
     localLlmsHubTitle: "Mejores modelos de IA local y LLMs 2026 por VRAM",
     localLlmsHubDescription: "Mejores modelos de IA local (LLM) en 2026 según tu VRAM (4–48 GB): qué usar con RTX 3060 12GB, RTX 4090 o Apple Silicon, configuración de Ollama y guías.",
     enterpriseAiHubTitle: "IA Empresarial: Build, Buy, Govern",
@@ -2050,10 +2050,10 @@ export const translations = {
     faqMetaDescription: "FAQ do PromptQuorum: como funciona o consenso multi-modelo? Há plano gratuito? Compatível com Ollama/LM Studio? Respostas a 28 perguntas sobre otimização, frameworks e preços.",
 
     // SEO Meta Tags — Group B
-    promptEngineeringHubTitle: "Engenharia de Prompts: melhores práticas 2026 e frameworks",
-    promptEngineeringHubDescription: "Domine a engenharia de prompts: chain-of-thought, few-shot e técnicas RAG para GPT-4o, Claude 4.8 Sonnet e Gemini 2.5 Pro. 80 guias em 9 temas.",
-    promptEngineeringHubOgDescription: "80 artigos de engenharia de prompts para todos os níveis — chain-of-thought, RAG, few-shot, governança de equipes e avaliação para GPT-4o, Claude 4.8 Sonnet e Gemini 2.5 Pro.",
-    promptEngineeringHubTwitterDescription: "80 guias de engenharia de prompts em 9 temas. Comece pelos fundamentos, domine avaliação e confiabilidade — para GPT-4o, Claude e Gemini.",
+    promptEngineeringHubTitle: "Engenharia de Prompts: boas práticas 2026 e frameworks",
+    promptEngineeringHubDescription: "Engenharia de prompts (prompt engineering): boas práticas dos guias da OpenAI, Anthropic e Google, frameworks, chain-of-thought, RAG e testes.",
+    promptEngineeringHubOgDescription: "Guias de engenharia de prompts para todos os níveis: boas práticas, exemplo de prompt, chain-of-thought, RAG, few-shot, governança e avaliação.",
+    promptEngineeringHubTwitterDescription: "Guias de engenharia de prompts em 9 temas: boas práticas, frameworks, técnicas e avaliação para OpenAI GPT, Claude e Gemini.",
     localLlmsHubTitle: "Melhor IA local 2026: os melhores LLMs por nível de VRAM",
     localLlmsHubDescription: "Melhor IA local por nível de VRAM (4–48 GB): modelos indicados, RTX 3060 12GB, RTX 4090, Apple Silicon, configuração do Ollama e guias para iniciantes.",
     enterpriseAiHubTitle: "IA Empresarial: Build, Buy, Govern",
@@ -2378,10 +2378,10 @@ export const translations = {
     faqMetaDescription: "FAQ PromptQuorum: كيف يعمل توافق الآراء متعدد النماذج؟ هل يوجد خطة مجانية؟ هل يتوافق مع Ollama/LM Studio؟ إجابات على 28 سؤالًا حول التحسين والأطر والأسعار.",
 
     // SEO Meta Tags — Group B
-    promptEngineeringHubTitle: "هندسة البرامج النصية: أفضل الممارسات 2026 والأطر",
-    promptEngineeringHubDescription: "أتقن هندسة البرامج النصية: التفكير بالسلاسل والأمثلة القليلة وتقنيات RAG لـ GPT-4o وClaude 4.8 Sonnet وGemini 2.5 Pro. 80 دليلًا في 9 موضوعات.",
-    promptEngineeringHubOgDescription: "80 مقالًا في هندسة البرامج النصية لجميع المستويات — التفكير بالسلاسل وRAG والأمثلة القليلة وحوكمة الفرق والتقييم لـ GPT-4o وClaude 4.8 Sonnet وGemini 2.5 Pro.",
-    promptEngineeringHubTwitterDescription: "80 دليلًا في هندسة البرامج النصية عبر 9 موضوعات. ابدأ بالأساسيات، وأتقن التقييم والموثوقية — لـ GPT-4o وClaude وGemini.",
+    promptEngineeringHubTitle: "هندسة التوجيهات (هندسة الأوامر) 2026: الممارسات والأطر",
+    promptEngineeringHubDescription: "دليل هندسة التوجيهات (هندسة الأوامر): ممارسات من أدلة OpenAI وAnthropic وGoogle، وأطر مثل CO-STAR، وسلسلة التفكير وRAG والاختبار.",
+    promptEngineeringHubOgDescription: "أدلة هندسة التوجيهات لكل المستويات: الممارسات الأساسية ومثال توجيه جيد وسلسلة التفكير وRAG والأمثلة القليلة وحوكمة الفريق والتقييم.",
+    promptEngineeringHubTwitterDescription: "أدلة هندسة التوجيهات في 9 موضوعات: الممارسات والأطر والتقنيات والتقييم لنماذج OpenAI GPT وClaude وGemini.",
     localLlmsHubTitle: "أفضل ذكاء اصطناعي محلي وLLMs حسب VRAM لعام 2026",
     localLlmsHubDescription: "أفضل نماذج الذكاء الاصطناعي المحلي (LLM) حسب VRAM من 4 إلى 48 GB: RTX 3060 12GB وRTX 4090 وApple Silicon، مع إعداد Ollama وأدلة للمبتدئين.",
     enterpriseAiHubTitle: "الذكاء الاصطناعي للمؤسسات: البناء والشراء والحوكمة",
@@ -2706,10 +2706,10 @@ export const translations = {
     faqMetaDescription: "PromptQuorum FAQ: 다중 모델 합의는 어떻게 작동합니까? 무료 플랜이 있습니까? Ollama/LM Studio를 로컬로 지원합니까? 프롬프트 최적화, 프레임워크, 가격에 관한 28개 질문에 대한 완전한 답변.",
 
     // SEO Meta Tags — Group B
-    promptEngineeringHubTitle: "프롬프트 엔지니어링 모범 사례 2026: 프레임워크",
-    promptEngineeringHubDescription: "프롬프트 엔지니어링 마스터하기: GPT-4o, Claude 4.8 Sonnet, Gemini 2.5 Pro를 위한 연쇄 사고, 퓨샷, RAG 기법. 9개 주제의 80개 가이드.",
-    promptEngineeringHubOgDescription: "모든 수준을 위한 80편의 프롬프트 엔지니어링 기사 — GPT-4o, Claude 4.8 Sonnet, Gemini 2.5 Pro를 위한 연쇄 사고, RAG, 퓨샷 프롬프팅, 팀 거버넌스, 평가.",
-    promptEngineeringHubTwitterDescription: "9개 주제의 80개 프롬프트 엔지니어링 가이드. 기초부터 시작하여 평가 및 신뢰성 마스터하기 — GPT-4o, Claude, Gemini용.",
+    promptEngineeringHubTitle: "프롬프트 엔지니어링 가이드 2026: 기법·예시·프레임워크",
+    promptEngineeringHubDescription: "프롬프트 엔지니어링 가이드: OpenAI·Anthropic·Google 공식 가이드 기반 모범 사례, 좋은 프롬프트 예시, 연쇄 사고, RAG, 퓨샷 기법과 평가 방법.",
+    promptEngineeringHubOgDescription: "모든 수준을 위한 프롬프트 엔지니어링 가이드: 모범 사례, 프롬프트 예시, 연쇄 사고, RAG, 퓨샷, 팀 거버넌스, 평가.",
+    promptEngineeringHubTwitterDescription: "9개 주제의 프롬프트 엔지니어링 가이드: 기법, 예시, 프레임워크, 평가. OpenAI GPT·Claude·Gemini 대응.",
     localLlmsHubTitle: "로컬 AI·LLM 순위·추천 2026: VRAM 등급별 비교",
     localLlmsHubDescription: "로컬 AI·LLM 순위와 추천 2026: VRAM 등급별(4GB–48GB) 성능 비교, RTX 3060·4090, Apple Silicon, Ollama 설정과 초보자 가이드.",
     enterpriseAiHubTitle: "엔터프라이즈 AI: 구축, 도입, 거버넌스",
