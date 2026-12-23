@@ -1,0 +1,879 @@
+
+## 2026-12-23 (vs origin/main)
+- Askimo ([askimo.chat](https://askimo.chat), source code at [github.com/askimo-ai/askimo](https://github.com/askimo-ai/askimo)) is a free, open-source (AGPL-3.0) desktop chat client for macOS, Windows, and Linux. It connects to a built-in local model and local backends such as Ollama and LM Studio, a
+- Askimo desktop app review: free, open-source (AGPL-3.0) AI chat client for macOS, Windows, Linux with Ollama, LM Studio, cloud providers, RAG, agent CLIs.
+- **Askimo is a free, open-source (AGPL-3.0) desktop chat client for macOS, Windows, and Linux. It connects to a built-in local model, Ollama, LM Studio, and cloud providers such as OpenAI, and needs no account.** It indexes a user's files for RAG search and can launch coding-agent CLIs.
+- License: AGPL-3.0, per the license file in the GitHub repository (read on 23 December 2026)
+- GitHub: ${ST.en('askimo')} stars, latest release v1.5.6 (published 5 December 2026), most recent commit 23 December 2026, per the GitHub API read on 23 December 2026
+- Can index a user\'s own files and code into "Projects" for retrieval-augmented chat, with embeddings computed on-device per Askimo\'s security page
+- Can launch Claude Code, Codex CLI, or Antigravity CLI as a subprocess in a chosen folder, with file read/write and shell-command access and approval prompts bypassed
+- Connect Askimo to Ollama or the Built-In Model
+- MCP (Model Context Protocol) tool connections, multi-step "Plans", optional voice input and output, and a documented CLI for scripting and CI/CD
+- Free for the current "Individual" edition; a paid "Team Edition" is announced but, on the pricing page read on 23 December 2026, still listed as planned with price "TBD"
+- Interface languages: the homepage lists English, Vietnamese, Japanese, Korean, Chinese, German, Spanish, French, and Portuguese
+- Project activity, per the GitHub API read on 23 December 2026: ${ST.en('askimo')} stars; seven releases from v1.5.0 (9 September 2026) to v1.5.6 (5 December 2026); most recent commit on 23 December 2026. That is within 90 days, so no stale-project warning applies
+- Who is behind it: the [About page](https://askimo.chat/about/) names Hai Nguyen as creator and lead developer; none of the pages read name a company entity (see Privacy and Data Handling)
+- What it is not: Askimo does not run external coding agents itself — per [its own docs](https://askimo.chat/docs/desktop/agents/), it launches the chosen agent CLI as a separate subprocess and streams its output back, rather than reimplementing agent behavior
+- Per [askimo.chat/docs](https://askimo.chat/docs/), the [homepage](https://askimo.chat), and the [GitHub README](https://github.com/askimo-ai/askimo) (all read on 23 December 2026), Askimo\'s features beyond plain chat fall into these groups.
+- **Providers** — a user configures one or more AI providers: a built-in local model (per the [Local LLM guide](https://askimo.chat/docs/desktop/providers/localllm/), Askimo downloads a llama-server binary and runs GGUF models from Hugging Face), a local backend (Ollama, LM Studio, LocalAI, Docker AI,
+- **Projects (RAG)** — a user points Askimo at a folder of documents or code (the README also lists web URLs); it indexes the content locally (the security page names Apache Lucene and jvector, with on-device embeddings) so chat answers can cite retrieved snippets instead of relying only on the model\
+- **Agents** — a user picks an external coding CLI and a workspace folder. The agents guide lists Claude Code, Codex CLI, and Antigravity CLI, each authenticated separately (an Anthropic account or `claude login` for Claude Code, an OpenAI API key added in Askimo for Codex CLI, a Gemini API key shared
+- **Skills library** — per the agents guide, a skill is a folder with a `SKILL.md` file, stored under `~/.askimo/<profile>/skills/`, created in the UI or imported from a GitHub repository or ZIP archive; the README says a skill defined once is materialized into each supported agent\'s own skill folder
+- **MCP Integration** — Model Context Protocol connections over stdio or HTTP (per the README) that the docs describe as reaching "GitHub, databases, APIs, and real-world tools"
+- **Plans and Recipes** — the homepage describes Plans as chained prompts that run as a sequential workflow, with built-in templates and export to PDF or Word; the docs index describes Recipes as automation chains that combine prompts and commands
+- **Voice, web search, and scripts** — optional dictation and read-aloud (off by default, see Privacy below), web search through backends the README lists (DuckDuckGo, Brave Search API, Tavily, Serply, or a self-hosted SearxNG), and a script runner for Python, Bash, and JavaScript, per the README
+- Askimo\'s agents guide warns: "Agents in this version run with approvals bypassed - they read and write files, run shell commands, and iterate until the job is done without asking for confirmation. Only run agents in workspaces you trust."
+- **Askimo installs with a single downloaded installer on every supported OS** — a DMG on macOS, an MSI on Windows, and a .deb package on Linux — per the per-OS installation guides, read on 23 December 2026.
+- DMG, see the [macOS install guide](https://askimo.chat/docs/desktop/installation/macos/)
+- MSI, see the [Windows install guide](https://askimo.chat/docs/desktop/installation/windows/)
+- .deb, see the [Linux install guide](https://askimo.chat/docs/desktop/installation/linux/)
+- Universal JAR; needs a Java runtime (see note)
+- Minimum OS (download page)
+- macOS 11, Windows 10, Ubuntu 20.04 or Debian 11
+- 200 MB disk (guides); 50-300 MB RAM (README)
+- macOS "Open Anyway"; Windows SmartScreen "More info"
+- The current version is **1.5.6**, published on 5 December 2026 per [github.com/askimo-ai/askimo/releases](https://github.com/askimo-ai/askimo/releases), read on 23 December 2026. The pages read on that date differ on two requirements: the macOS guide states macOS 10.15 or later while the download pa
+- Connect Askimo to Ollama or the Built-In Model
+- Askimo\'s provider guides describe two local paths. PromptQuorum read both guides on 23 December 2026 and did not install or run either setup, so the steps and defaults below are as the guides write them.
+- **Ollama** — per the [Ollama guide](https://askimo.chat/docs/desktop/providers/ollama/), install Ollama, start its service, and pull a model; Askimo then detects the local server automatically, lists the installed models, and offers a "Test Connection" button. The default endpoint is `http://localho
+- **Ollama settings** — the guide lists a default connection timeout of 120 seconds and an optional auto-pull of models when they are selected
+- **Built-in local model** — per the [Local LLM guide](https://askimo.chat/docs/desktop/providers/localllm/), switching the engine on makes Askimo download a llama-server binary for the OS, and models are searched for and downloaded from Hugging Face inside the app (any GGUF chat model); no separate O
+- **Hardware** — neither guide sets a fixed requirement; the Ollama guide says performance depends on the machine and recommends a GPU for speed
+- Downloading the llama-server binary and Hugging Face models needs an internet connection once; chatting with an already downloaded model on a local backend does not need one, per the guides.
+- Per [askimo.chat/security](https://askimo.chat/security/), read on 23 December 2026, Askimo describes itself as keeping nearly everything on the user\'s own machine.
+- Voice is off by default. Per the [Voice guide](https://askimo.chat/docs/desktop/voice/), choosing OpenAI for speech-to-text sends the recorded speech to OpenAI and choosing it for text-to-speech sends the AI response text; the local options (Whisper inside Askimo or on a server the user runs, Piper,
+- The security page also lists what the design does not protect against: malware running as the user, how a provider handles data after it is sent, untrusted plugins, and someone with physical access to an unlocked device
+- The [Terms](https://askimo.chat/terms/), [About](https://askimo.chat/about/), and [Contact](https://askimo.chat/contact/) pages read on 23 December 2026 name "Askimo" and, on the About page, Hai Nguyen as creator and lead developer, but state no legal entity, address, or country. The Terms table of 
+- Askimo\'s current product, the Individual edition, is free; a second, paid tier is announced but not yet available.
+- License: [AGPL-3.0](https://github.com/askimo-ai/askimo), per the license file in the GitHub repository. The [pricing page](https://askimo.chat/pricing/) says the core engine and the Individual edition stay AGPLv3, while the Team Edition\'s collaboration and sync infrastructure will be proprietary
+- Terms of Service (the page shows "Last updated: October 4, 2026"): per the page, the AGPLv3, not the Terms, governs copying, modifying, distributing, and self-hosting the source code; the Terms govern the official builds, the website, and the forum; the service is provided "as is"; users must be at 
+- Team Edition: the pricing page read on 23 December 2026 still describes it as planned (H2 2026), adding shared knowledge bases, a shared prompt library, role-based access, central provider configuration, an audit log, opt-in encrypted cloud sync, and self-hosted deployment; its price is listed only 
+- No legal entity, registered address, or headquarters is stated on the Terms, About, Contact, Security, or Pricing pages read on 23 December 2026; the footer reads "Copyright © 2026 Askimo".
+- You want a local model path that needs no separate Ollama install (llama-server with GGUF models from Hugging Face, per the Local LLM guide)
+- You want a free, AGPL-3.0, no-account desktop app with an interface in Japanese, Korean, German, or another of the nine listed languages
+- You need the agent runner to ask before writing files or running shell commands — Askimo\'s own docs state agents run with approvals bypassed
+- You need a named legal entity or jurisdiction behind the product — none was found on the pages read on 23 December 2026 (the Contact page lists a support email, a contact form, and GitHub Issues)
+- You specifically need the Team Edition features (shared knowledge bases, audit logs) today — that tier is announced but was still listed as planned on 23 December 2026
+- Askimo is one of several desktop chat clients that connect to both local and cloud AI providers. The summaries below restate each project\'s own README or release notes as PromptQuorum read them on 23 December 2026; they are not hands-on comparisons. See the [Local AI Directory](/directory) for the 
+- **[Cherry Studio](https://cherryai.com)** — per its [GitHub README](https://github.com/CherryHQ/cherry-studio), a Windows, macOS, and Linux app under AGPL-3.0 for the Community Edition (a commercial license is offered separately), with Ollama and LM Studio support, MCP servers, knowledge bases, and 
+- **[AnythingLLM](https://anythingllm.com)** — per its [GitHub README](https://github.com/Mintplex-Labs/anything-llm), an MIT-licensed app with a desktop version for Mac, Windows, and Linux, a built-in local LLM engine, document chat with citations, built-in AI agents, and MCP compatibility; multi-use
+- **[Chatbox](https://chatboxai.app)** — per its [GitHub README](https://github.com/chatboxai/chatbox), a desktop client for Windows, Mac, and Linux (plus a web version) whose Community Edition is open-sourced under GPLv3, with Ollama support; its release notes read on 23 December 2026 mention MCP ser
+- No. Per the homepage and the Terms read on 23 December 2026, the desktop app and CLI need no account; a user supplies their own provider API keys for cloud models, or points Askimo at a local backend such as Ollama or the built-in local model, with no sign-up step. Signing in with GitHub, Google, or
+- Only if every provider in use is local — the built-in local model or a self-hosted backend like Ollama, LM Studio, LocalAI, or Docker AI — and the llama-server binary and models were downloaded beforehand. Using a cloud provider (OpenAI, Anthropic, Gemini, xAI) requires an internet connection and se
+- No. Per Askimo\'s own documentation, it launches the separately installed and authenticated CLI (Claude Code, Codex CLI, or Antigravity CLI) as a subprocess in a chosen workspace and streams its output back — it does not reimplement the agent. The agents guide says runs proceed with approvals bypass
+- The current Individual edition is free with no account and no usage cap stated by Askimo itself. A paid Team Edition is announced but, on the pricing page read on 23 December 2026, was still described as planned with its price listed as "TBD / seat / month".
+- How do I connect Askimo to Ollama?
+- Per Askimo\'s Ollama guide (read on 23 December 2026), install Ollama, start its service, and pull a model; Askimo detects the local server automatically and offers a "Test Connection" button. The default endpoint is http://localhost:11434, and a remote server uses its own address on port 11434. Pro
+- Which operating systems does Askimo support?
+- macOS, Windows, and Linux, per the homepage. The download page lists minimum versions of macOS 11, Windows 10, and Ubuntu 20.04 or Debian 11, while the macOS install guide states macOS 10.15 or later, so the installer for your Mac is worth checking against the release page. Installers are a DMG, an 
+- When was Askimo last updated?
+- The GitHub API read on 23 December 2026 showed the most recent commit on 23 December 2026 and the latest release, v1.5.6, published on 5 December 2026. The project published seven releases between 9 September (v1.5.0) and 5 December 2026 (v1.5.6).
+- Official homepage describing Askimo as a desktop AI chat app with local and cloud providers, file search, agents, Plans, voice, and MCP tools; lists the interface languages.
+- Feature index covering Providers, Projects (RAG), Agents, MCP Integration, Recipes, Plans, Voice, and the CLI.
+- Describes how Askimo launches Claude Code, Codex CLI, or Antigravity CLI as a subprocess, the auto-approve flags, the Skills library, and the approval warning.
+- https://askimo.chat/docs/desktop/providers/ollama/
+- Setup steps, default endpoint, timeout, and hardware notes for connecting Askimo to Ollama.
+- https://askimo.chat/docs/desktop/providers/localllm/
+- Describes the built-in local model: the llama-server binary and Hugging Face GGUF model downloads.
+- https://askimo.chat/docs/desktop/voice/
+- Lists the speech-to-text and text-to-speech options and which of them send data to OpenAI.
+- States what data stays local, what the install ping sends, how API keys and the RAG index are stored, and what the design does not protect against.
+- Describes the free Individual edition, the announced Team Edition, and which parts stay AGPLv3.
+- https://askimo.chat/terms/
+- States the AGPLv3 relationship, eligibility, disclaimers, and the sections listed in the table of contents.
+- https://askimo.chat/about/
+- Names the creator and lead developer; states no legal entity or location.
+- https://askimo.chat/download/
+- Lists the installer formats per OS, minimum OS versions, and the first-launch notes.
+- Canonical source-code repository: README, AGPL-3.0 license file, star count, and commit history.
+- Lists v1.5.6 (published 5 December 2026) and earlier releases, read on 23 December 2026.
+- https://github.com/CherryHQ/cherry-studio
+- README used for the Cherry Studio summary: platforms, features, and Community Edition license.
+- https://github.com/Mintplex-Labs/anything-llm
+- README used for the AnythingLLM summary: MIT license, desktop version, agents, and MCP compatibility.
+- https://github.com/chatboxai/chatbox
+- README and releases used for the Chatbox summary: GPLv3 Community Edition, platforms, and Ollama support.
+- [MyAgents Review](/power-local-llm/myagents-review) — a desktop agent workbench that, like Askimo, launches existing agent runtimes instead of reimplementing them.
+- Askimo Rezension: Desktop-KI-Chat-Client für lokale und Cloud-Modelle
+- Askimo Rezension: Lokaler + Cloud KI-Desktop-Chat-Client
+- Askimo ([askimo.chat](https://askimo.chat), Quellcode unter [github.com/askimo-ai/askimo](https://github.com/askimo-ai/askimo)) ist ein kostenloser, quelloffener (AGPL-3.0) Desktop-Chat-Client für macOS, Windows und Linux. Er verbindet sich mit einem integrierten lokalen Modell und lokalen Backends 
+- Askimo Rezension: kostenloser, quelloffener (AGPL-3.0) KI-Chat-Client für macOS, Windows, Linux mit Ollama, LM Studio, Cloud, RAG und Agenten-CLIs.
+- **Askimo ist ein kostenloser, quelloffener (AGPL-3.0) Desktop-Chat-Client für macOS, Windows und Linux. Er verbindet sich mit einem integrierten lokalen Modell, Ollama, LM Studio und Cloud-Anbietern wie OpenAI und braucht kein Konto.** Er indiziert eigene Dateien für die RAG-Suche und kann Coding-Ag
+- Lizenz: AGPL-3.0, laut Lizenzdatei im GitHub-Repository (gelesen am 23. Dezember 2026)
+- GitHub: ${ST.de('askimo')} Stars, aktuelles Release v1.5.6 (veröffentlicht am 5. Dezember 2026), letzter Commit am 23. Dezember 2026, laut GitHub-API, gelesen am 23. Dezember 2026
+- Kann eigene Dateien und Code in „Projects“ für RAG-gestützten Chat indizieren, wobei die Embeddings laut Askimos Security-Seite auf dem Gerät berechnet werden
+- Askimo mit Ollama oder dem integrierten Modell verbinden
+- MCP-Tool-Verbindungen (Model Context Protocol), mehrstufige „Plans“, optionale Spracheingabe und -ausgabe und eine dokumentierte CLI für Skripting und CI/CD
+- Kostenlos für die aktuelle „Individual“-Edition; eine kostenpflichtige „Team Edition“ ist angekündigt, wurde auf der am 23. Dezember 2026 gelesenen Preisseite aber noch als geplant geführt, mit dem Preis „TBD“
+- Oberflächensprachen: Die Homepage nennt Englisch, Vietnamesisch, Japanisch, Koreanisch, Chinesisch, Deutsch, Spanisch, Französisch und Portugiesisch
+- Projektaktivität laut GitHub-API, gelesen am 23. Dezember 2026: ${ST.de('askimo')} Stars; sieben Releases von v1.5.0 (9. September 2026) bis v1.5.6 (5. Dezember 2026); letzter Commit am 23. Dezember 2026. Das liegt innerhalb von 90 Tagen, daher gilt keine Warnung vor einem inaktiven Projekt
+- Wer dahintersteht: Die [Über-uns-Seite](https://askimo.chat/about/) nennt Hai Nguyen als Gründer und Hauptentwickler; keine der gelesenen Seiten nennt eine Firma als juristische Person (siehe Datenschutz und Datenverarbeitung)
+- Was es nicht ist: Askimo führt externe Coding-Agenten nicht selbst aus — laut [eigenen Docs](https://askimo.chat/docs/desktop/agents/) startet es die gewählte Agenten-CLI als separaten Subprozess und streamt deren Ausgabe zurück, statt das Agentenverhalten selbst nachzubilden
+- Laut [askimo.chat/docs](https://askimo.chat/docs/), der [Homepage](https://askimo.chat) und dem [GitHub-README](https://github.com/askimo-ai/askimo) (alle am 23. Dezember 2026 gelesen) fallen Askimos Funktionen jenseits des reinen Chats in diese Gruppen.
+- **Providers** — ein Nutzer richtet einen oder mehrere KI-Anbieter ein: ein integriertes lokales Modell (laut [Local-LLM-Anleitung](https://askimo.chat/docs/desktop/providers/localllm/) lädt Askimo eine llama-server-Binärdatei herunter und führt GGUF-Modelle von Hugging Face aus), ein lokales Backend
+- **Projects (RAG)** — ein Nutzer richtet Askimo auf einen Ordner mit Dokumenten oder Code (das README nennt auch Web-URLs); es indiziert den Inhalt lokal (die Security-Seite nennt Apache Lucene und jvector, mit Embeddings auf dem Gerät), sodass Chat-Antworten abgerufene Textstellen zitieren können, s
+- **Agents** — ein Nutzer wählt eine externe Coding-CLI und einen Arbeitsordner. Die Agents-Anleitung nennt Claude Code, Codex CLI und Antigravity CLI, jede separat authentifiziert (ein Anthropic-Konto oder `claude login` für Claude Code, ein in Askimo hinzugefügter OpenAI-API-Schlüssel für Codex CLI,
+- **Skills-Bibliothek** — laut Agents-Anleitung ist ein Skill ein Ordner mit einer `SKILL.md`-Datei, abgelegt unter `~/.askimo/<profile>/skills/`, in der Oberfläche erstellt oder aus einem GitHub-Repository oder ZIP-Archiv importiert; das README erklärt, ein einmal definierter Skill werde in den eigen
+- **MCP-Integration** — Model-Context-Protocol-Verbindungen über stdio oder HTTP (laut README), die laut Docs Zugang zu GitHub, Datenbanken, APIs und weiteren Tools aus der Praxis bieten
+- **Plans und Recipes** — die Homepage beschreibt Plans als verkettete Prompts, die als sequenzieller Ablauf laufen, mit eingebauten Vorlagen und Export als PDF oder Word; der Docs-Index beschreibt Recipes als Automatisierungsketten, die Prompts und Befehle kombinieren
+- **Sprache, Websuche und Skripte** — optionales Diktieren und Vorlesen (standardmäßig aus, siehe Datenschutz unten), Websuche über die im README genannten Backends (DuckDuckGo, Brave Search API, Tavily, Serply oder ein selbst gehostetes SearxNG) und ein Skript-Runner für Python, Bash und JavaScript, 
+- Askimos Agents-Anleitung warnt, dass Agenten in dieser Version mit übersprungenen Bestätigungsabfragen laufen: Sie lesen und schreiben Dateien, führen Shell-Befehle aus und iterieren, bis die Aufgabe erledigt ist, ohne nachzufragen; die Anleitung rät, Agenten nur in Arbeitsordnern laufen zu lassen, 
+- **Askimo wird auf jedem unterstützten Betriebssystem mit einem einzigen heruntergeladenen Installer installiert** — einer DMG unter macOS, einer MSI unter Windows und einem .deb-Paket unter Linux, laut den Installationsanleitungen pro Betriebssystem, gelesen am 23. Dezember 2026.
+- DMG, siehe [macOS-Anleitung](https://askimo.chat/docs/desktop/installation/macos/)
+- MSI, siehe [Windows-Anleitung](https://askimo.chat/docs/desktop/installation/windows/)
+- .deb, siehe [Linux-Anleitung](https://askimo.chat/docs/desktop/installation/linux/)
+- Universal JAR; braucht Java (siehe Hinweis)
+- Mindest-OS (Download-Seite)
+- macOS 11, Windows 10, Ubuntu 20.04 oder Debian 11
+- 200 MB Platte (Anleitungen); 50-300 MB RAM (README)
+- macOS „Open Anyway“; Windows SmartScreen „More info“
+- Sicherheits- und Datenseite
+- Die aktuelle Version ist **1.5.6**, veröffentlicht am 5. Dezember 2026 laut [github.com/askimo-ai/askimo/releases](https://github.com/askimo-ai/askimo/releases), gelesen am 23. Dezember 2026. Die an diesem Tag gelesenen Seiten widersprechen sich bei zwei Anforderungen: Die macOS-Anleitung nennt macO
+- Askimo mit Ollama oder dem integrierten Modell verbinden
+- Askimos Provider-Anleitungen beschreiben zwei lokale Wege. PromptQuorum hat beide Anleitungen am 23. Dezember 2026 gelesen und keine der beiden Einrichtungen installiert oder ausgeführt; die Schritte und Standardwerte unten stehen so in den Anleitungen.
+- **Ollama** — laut [Ollama-Anleitung](https://askimo.chat/docs/desktop/providers/ollama/) Ollama installieren, den Dienst starten und ein Modell laden; Askimo erkennt den lokalen Server dann automatisch, listet die installierten Modelle auf und bietet die Schaltfläche „Test Connection“. Der Standard-
+- **Ollama-Einstellungen** — die Anleitung nennt ein Standard-Verbindungs-Timeout von 120 Sekunden und ein optionales automatisches Laden von Modellen bei der Auswahl
+- **Integriertes lokales Modell** — laut [Local-LLM-Anleitung](https://askimo.chat/docs/desktop/providers/localllm/) lädt Askimo beim Einschalten der Engine eine llama-server-Binärdatei für das Betriebssystem herunter, und Modelle werden in der App gesucht und von Hugging Face geladen (jedes GGUF-Chat
+- **Hardware** — keine der beiden Anleitungen nennt eine feste Anforderung; die Ollama-Anleitung sagt, die Leistung hänge vom Rechner ab, und empfiehlt für mehr Tempo eine GPU
+- Das Herunterladen der llama-server-Binärdatei und der Hugging-Face-Modelle braucht einmal eine Internetverbindung; mit einem bereits geladenen Modell auf einem lokalen Backend zu chatten, braucht laut den Anleitungen keine.
+- Laut [askimo.chat/security](https://askimo.chat/security/), gelesen am 23. Dezember 2026, beschreibt sich Askimo selbst so, dass fast alles auf dem eigenen Rechner des Nutzers bleibt.
+- Sprache ist standardmäßig aus. Laut [Sprach-Anleitung](https://askimo.chat/docs/desktop/voice/) sendet die Wahl von OpenAI für die Spracherkennung die aufgenommene Sprache an OpenAI, und die Wahl für die Sprachausgabe sendet den Antworttext der KI; die lokalen Optionen (Whisper in Askimo oder auf ei
+- Die Security-Seite nennt auch, wogegen das Design nicht schützt: Schadsoftware, die mit den Rechten des Nutzers läuft, den Umgang eines Anbieters mit Daten nach dem Senden, nicht vertrauenswürdige Plugins und jemanden mit physischem Zugriff auf ein entsperrtes Gerät
+- Die am 23. Dezember 2026 gelesenen Seiten [Terms](https://askimo.chat/terms/), [About](https://askimo.chat/about/) und [Contact](https://askimo.chat/contact/) nennen „Askimo“ und auf der About-Seite Hai Nguyen als Gründer und Hauptentwickler, geben aber keine juristische Person, Adresse oder kein La
+- Lizenz: [AGPL-3.0](https://github.com/askimo-ai/askimo), laut Lizenzdatei im GitHub-Repository. Die [Preisseite](https://askimo.chat/pricing/) erklärt, dass die Kern-Engine und die Individual-Edition unter AGPLv3 bleiben, während die Kollaborations- und Synchronisierungs-Infrastruktur der Team Editi
+- Nutzungsbedingungen (die Seite zeigt „Last updated: October 4, 2026“): laut Seite regelt die AGPLv3, nicht die Terms, das Kopieren, Ändern, Verbreiten und Selbsthosten des Quellcodes; die Terms regeln die offiziellen Builds, die Website und das Forum; der Dienst wird im jeweiligen Ist-Zustand bereit
+- Team Edition: Die am 23. Dezember 2026 gelesene Preisseite beschreibt sie weiterhin als geplant (H2 2026), mit gemeinsamen Wissensdatenbanken, gemeinsamer Prompt-Bibliothek, rollenbasiertem Zugriff, zentraler Anbieter-Konfiguration, Audit-Protokoll, optionaler verschlüsselter Cloud-Synchronisierung 
+- Auf den am 23. Dezember 2026 gelesenen Seiten Terms, About, Contact, Security und Pricing sind weder eine juristische Person noch eine eingetragene Adresse oder ein Hauptsitz genannt; die Fußzeile lautet „Copyright © 2026 Askimo“.
+- Sie einen lokalen Modellweg ohne separate Ollama-Installation möchten (llama-server mit GGUF-Modellen von Hugging Face, laut Local-LLM-Anleitung)
+- Sie eine kostenlose, AGPL-3.0-lizenzierte, kontofreie Desktop-App mit deutscher Oberfläche (oder einer der anderen acht gelisteten Sprachen) möchten
+- Sie benötigen, dass der Agenten-Runner vor Dateischreibvorgängen oder Shell-Befehlen nachfragt — Askimos eigene Docs erklären, dass Agenten mit übersprungenen Bestätigungsabfragen laufen
+- Sie eine genannte Firma oder Rechtsordnung hinter dem Produkt benötigen — auf den am 23. Dezember 2026 gelesenen Seiten wurde keine gefunden (die Contact-Seite nennt eine Support-E-Mail, ein Kontaktformular und GitHub Issues)
+- Sie konkret die Funktionen der Team Edition (gemeinsame Wissensdatenbanken, Audit-Protokolle) schon heute benötigen — diese Stufe war am 23. Dezember 2026 noch als geplant geführt
+- Sie einen Client wollen, der um einen bestimmten Anbieter oder ein bestimmtes Backend herum gebaut ist, statt um einen Multi-Anbieter-Umschalter — siehe Askimo im Vergleich zu anderen Desktop-Chat-Clients unten
+- Askimo ist einer von mehreren Desktop-Chat-Clients, die sich sowohl mit lokalen als auch mit Cloud-KI-Anbietern verbinden. Die Zusammenfassungen unten geben das README oder die Release Notes des jeweiligen Projekts so wieder, wie PromptQuorum sie am 23. Dezember 2026 gelesen hat; es sind keine prakt
+- **[Cherry Studio](https://cherryai.com)** — laut [GitHub-README](https://github.com/CherryHQ/cherry-studio) eine App für Windows, macOS und Linux, deren Community Edition unter AGPL-3.0 steht (eine kommerzielle Lizenz wird separat angeboten), mit Unterstützung für Ollama und LM Studio, MCP-Server, W
+- **[AnythingLLM](https://anythingllm.com)** — laut [GitHub-README](https://github.com/Mintplex-Labs/anything-llm) eine MIT-lizenzierte App mit Desktop-Version für Mac, Windows und Linux, einer integrierten lokalen LLM-Engine, Dokument-Chat mit Quellenangaben, eingebauten KI-Agenten und MCP-Kompatibil
+- **[Chatbox](https://chatboxai.app)** — laut [GitHub-README](https://github.com/chatboxai/chatbox) ein Desktop-Client für Windows, Mac und Linux (plus Web-Version), dessen Community Edition unter GPLv3 quelloffen ist, mit Ollama-Unterstützung; die am 23. Dezember 2026 gelesenen Release Notes erwähnen
+- Nein. Laut Homepage und Terms, gelesen am 23. Dezember 2026, brauchen die Desktop-App und die CLI kein Konto; ein Nutzer trägt eigene Anbieter-API-Schlüssel für Cloud-Modelle ein oder richtet Askimo auf ein lokales Backend wie Ollama oder das integrierte lokale Modell, ohne Anmeldeschritt. Die Anmel
+- Nur, wenn jeder genutzte Anbieter lokal ist — das integrierte lokale Modell oder ein selbst gehostetes Backend wie Ollama, LM Studio, LocalAI oder Docker AI — und die llama-server-Binärdatei sowie die Modelle vorher heruntergeladen wurden. Die Nutzung eines Cloud-Anbieters (OpenAI, Anthropic, Gemini
+- Nein. Laut Askimos eigener Dokumentation startet es die separat installierte und authentifizierte CLI (Claude Code, Codex CLI oder Antigravity CLI) als Subprozess in einem gewählten Arbeitsverzeichnis und streamt deren Ausgabe zurück — es bildet den Agenten nicht selbst nach. Die Agents-Anleitung er
+- Die aktuelle Individual-Edition ist kostenlos, ohne Konto und ohne von Askimo selbst genannte Nutzungsgrenze. Eine kostenpflichtige Team Edition ist angekündigt, wurde auf der am 23. Dezember 2026 gelesenen Preisseite aber noch als geplant beschrieben, mit dem Preis „TBD / seat / month“.
+- Wie verbinde ich Askimo mit Ollama?
+- Laut Askimos Ollama-Anleitung (gelesen am 23. Dezember 2026) Ollama installieren, den Dienst starten und ein Modell laden; Askimo erkennt den lokalen Server automatisch und bietet die Schaltfläche „Test Connection“. Der Standard-Endpunkt ist http://localhost:11434, ein entfernter Server nutzt seine 
+- Welche Betriebssysteme unterstützt Askimo?
+- macOS, Windows und Linux, laut Homepage. Die Download-Seite nennt als Mindestversionen macOS 11, Windows 10 und Ubuntu 20.04 oder Debian 11, die macOS-Installationsanleitung dagegen macOS 10.15 oder neuer; den Installer für den eigenen Mac gleicht man daher am besten mit der Release-Seite ab. Die In
+- Wann wurde Askimo zuletzt aktualisiert?
+- Die am 23. Dezember 2026 gelesene GitHub-API zeigte den letzten Commit am 23. Dezember 2026 und als neuestes Release v1.5.6, veröffentlicht am 5. Dezember 2026. Das Projekt veröffentlichte sieben Releases zwischen dem 9. September (v1.5.0) und dem 5. Dezember 2026 (v1.5.6).
+- Offizielle Homepage, die Askimo als Desktop-KI-Chat-App mit lokalen und Cloud-Anbietern, Dateisuche, Agents, Plans, Sprache und MCP-Tools beschreibt; nennt die Oberflächensprachen.
+- Feature-Übersicht zu Providers, Projects (RAG), Agents, MCP-Integration, Recipes, Plans, Sprache und der CLI.
+- Beschreibt, wie Askimo Claude Code, Codex CLI oder Antigravity CLI als Subprozess startet, die Auto-Approve-Optionen, die Skills-Bibliothek und die Warnung zu den Bestätigungsabfragen.
+- https://askimo.chat/docs/desktop/providers/ollama/
+- Einrichtungsschritte, Standard-Endpunkt, Timeout und Hardware-Hinweise zur Verbindung von Askimo mit Ollama.
+- https://askimo.chat/docs/desktop/providers/localllm/
+- Askimo-Local-LLM-Anleitung
+- Beschreibt das integrierte lokale Modell: die llama-server-Binärdatei und die GGUF-Modell-Downloads von Hugging Face.
+- https://askimo.chat/docs/desktop/voice/
+- Listet die Optionen für Spracherkennung und Sprachausgabe und welche davon Daten an OpenAI senden.
+- Erklärt, welche Daten lokal bleiben, was der Install-Ping sendet, wie API-Schlüssel und der RAG-Index gespeichert werden und wogegen das Design nicht schützt.
+- Beschreibt die kostenlose Individual-Edition, die angekündigte Team Edition und welche Teile unter AGPLv3 bleiben.
+- https://askimo.chat/terms/
+- Askimo-Nutzungsbedingungen
+- Nennt das Verhältnis zur AGPLv3, die Altersgrenze, Haftungsausschlüsse und die im Inhaltsverzeichnis geführten Abschnitte.
+- https://askimo.chat/about/
+- Nennt den Gründer und Hauptentwickler; nennt keine juristische Person und keinen Standort.
+- https://askimo.chat/download/
+- Listet die Installer-Formate pro Betriebssystem, die Mindest-Betriebssystemversionen und die Hinweise zum ersten Start.
+- Kanonisches Quellcode-Repository: README, AGPL-3.0-Lizenzdatei, Sterne-Zahl und Commit-Historie.
+- Listet v1.5.6 (veröffentlicht am 5. Dezember 2026) und frühere Releases, gelesen am 23. Dezember 2026.
+- https://github.com/CherryHQ/cherry-studio
+- README für die Cherry-Studio-Zusammenfassung: Plattformen, Funktionen und Lizenz der Community Edition.
+- https://github.com/Mintplex-Labs/anything-llm
+- README für die AnythingLLM-Zusammenfassung: MIT-Lizenz, Desktop-Version, Agenten und MCP-Kompatibilität.
+- https://github.com/chatboxai/chatbox
+- README und Releases für die Chatbox-Zusammenfassung: GPLv3-Community-Edition, Plattformen und Ollama-Unterstützung.
+- [AnythingLLM-Rezension](/de/power-local-llm/anythingllm-review) — ein quelloffener RAG-Chat-Client mit integrierter lokaler Engine und Dokument-Chat in mehreren Formaten.
+- [MyAgents-Rezension](/de/power-local-llm/myagents-review) — ein Desktop-Agenten-Arbeitsplatz, der wie Askimo bestehende Agenten-Laufzeiten startet, statt sie nachzubilden.
+- Avis sur Askimo : client de chat IA de bureau pour modèles locaux et cloud
+- Avis sur Askimo : client de chat IA local + cloud
+- Askimo ([askimo.chat](https://askimo.chat), code source sur [github.com/askimo-ai/askimo](https://github.com/askimo-ai/askimo)) est un client de chat de bureau gratuit et open source (AGPL-3.0) pour macOS, Windows et Linux. Il se connecte à un modèle local intégré et à des backends locaux comme Olla
+- Avis sur Askimo : client de chat IA de bureau gratuit et open source (AGPL-3.0) pour macOS, Windows, Linux, avec Ollama, LM Studio, cloud et RAG.
+- **Askimo est un client de chat de bureau gratuit et open source (AGPL-3.0) pour macOS, Windows et Linux. Il se connecte à un modèle local, Ollama, LM Studio et des clouds comme OpenAI, sans compte.** Il indexe vos fichiers (RAG) et lance des CLI d'agents de code.
+- Licence : AGPL-3.0, selon le fichier de licence du dépôt GitHub (lu le 23 décembre 2026)
+- GitHub : ${ST.fr('askimo')} étoiles, dernière version v1.5.6 (publiée le 5 décembre 2026), dernier commit le 23 décembre 2026, selon l\'API GitHub lue le 23 décembre 2026
+- Peut indexer ses propres fichiers et son code en « Projects » pour un chat augmenté par récupération, avec des embeddings calculés sur l\'appareil selon la page sécurité d\'Askimo
+- Connecter Askimo à Ollama ou au modèle intégré
+- Connexions d\'outils MCP (Model Context Protocol), « Plans » en plusieurs étapes, voix optionnelle en entrée et en sortie, et une CLI documentée pour le scripting et le CI/CD
+- Gratuit pour l\'édition « Individual » actuelle ; une « Team Edition » payante est annoncée mais, sur la page tarifs lue le 23 décembre 2026, encore indiquée comme prévue avec le prix « TBD »
+- Langues de l\'interface : la page d\'accueil indique l\'anglais, le vietnamien, le japonais, le coréen, le chinois, l\'allemand, l\'espagnol, le français et le portugais
+- Activité du projet, selon l\'API GitHub lue le 23 décembre 2026 : ${ST.fr('askimo')} étoiles ; sept versions de la v1.5.0 (9 septembre 2026) à la v1.5.6 (5 décembre 2026) ; dernier commit le 23 décembre 2026. C\'est moins de 90 jours, donc aucun avertissement de projet inactif ne s\'applique
+- Qui est derrière : la [page À propos](https://askimo.chat/about/) cite Hai Nguyen comme créateur et développeur principal ; aucune des pages lues ne nomme d\'entité juridique (voir Confidentialité et traitement des données)
+- Ce qu\'il n\'est pas : Askimo n\'exécute pas lui-même les agents de code externes — selon [sa propre documentation](https://askimo.chat/docs/desktop/agents/), il lance la CLI d\'agent choisie comme sous-processus séparé et en renvoie la sortie, plutôt que de réimplémenter le comportement de l\'agent
+- Selon [askimo.chat/docs](https://askimo.chat/docs/), la [page d\'accueil](https://askimo.chat) et le [README GitHub](https://github.com/askimo-ai/askimo) (tous lus le 23 décembre 2026), les fonctionnalités d\'Askimo au-delà du simple chat se répartissent en plusieurs groupes.
+- **Providers** — l\'utilisateur configure un ou plusieurs fournisseurs d\'IA : un modèle local intégré (selon le [guide Local LLM](https://askimo.chat/docs/desktop/providers/localllm/), Askimo télécharge un binaire llama-server et exécute des modèles GGUF de Hugging Face), un backend local (Ollama, L
+- **Projects (RAG)** — l\'utilisateur pointe Askimo vers un dossier de documents ou de code (le README mentionne aussi des URL web) ; celui-ci indexe le contenu localement (la page sécurité cite Apache Lucene et jvector, avec des embeddings sur l\'appareil), afin que les réponses du chat puissent cite
+- **Agents** — l\'utilisateur choisit une CLI de code externe et un dossier de travail. Le guide des agents cite Claude Code, Codex CLI et Antigravity CLI, chacune authentifiée séparément (un compte Anthropic ou `claude login` pour Claude Code, une clé API OpenAI ajoutée dans Askimo pour Codex CLI, un
+- **Bibliothèque de Skills** — selon le guide des agents, une skill est un dossier contenant un fichier `SKILL.md`, stocké sous `~/.askimo/<profile>/skills/`, créé dans l\'interface ou importé depuis un dépôt GitHub ou une archive ZIP ; le README indique qu\'une skill définie une fois est matérialisée
+- **Intégration MCP** — connexions Model Context Protocol via stdio ou HTTP (selon le README) que la documentation décrit comme atteignant GitHub, des bases de données, des API et des outils du monde réel
+- **Plans et Recipes** — la page d\'accueil décrit les Plans comme des prompts enchaînés exécutés comme un workflow séquentiel, avec des modèles intégrés et un export PDF ou Word ; l\'index de la documentation décrit les Recipes comme des chaînes d\'automatisation combinant prompts et commandes
+- **Voix, recherche web et scripts** — dictée et lecture à voix haute optionnelles (désactivées par défaut, voir Confidentialité ci-dessous), recherche web via les moteurs que le README énumère (DuckDuckGo, Brave Search API, Tavily, Serply ou un SearxNG auto-hébergé), et un exécuteur de scripts pour P
+- Le guide des agents d\'Askimo avertit que les agents de cette version s\'exécutent avec les approbations contournées : ils lisent et écrivent des fichiers, exécutent des commandes shell et itèrent jusqu\'à la fin de la tâche sans demander de confirmation, et il recommande de ne lancer des agents que
+- **Askimo s\'installe avec un seul programme d\'installation téléchargé sur chaque système d\'exploitation pris en charge** — une DMG sur macOS, un MSI sur Windows et un paquet .deb sur Linux, selon les guides d\'installation par système, lus le 23 décembre 2026.
+- DMG, voir le [guide macOS](https://askimo.chat/docs/desktop/installation/macos/)
+- MSI, voir le [guide Windows](https://askimo.chat/docs/desktop/installation/windows/)
+- .deb, voir le [guide Linux](https://askimo.chat/docs/desktop/installation/linux/)
+- Universal JAR ; nécessite Java (voir la note)
+- OS minimum (page de téléchargement)
+- macOS 11, Windows 10, Ubuntu 20.04 ou Debian 11
+- 200 Mo de disque (guides) ; 50-300 Mo de RAM (README)
+- macOS « Open Anyway » ; Windows SmartScreen « More info »
+- La version actuelle est la **1.5.6**, publiée le 5 décembre 2026 selon [github.com/askimo-ai/askimo/releases](https://github.com/askimo-ai/askimo/releases), lue le 23 décembre 2026. Les pages lues ce jour-là divergent sur deux prérequis : le guide macOS indique macOS 10.15 ou plus récent, alors que 
+- Connecter Askimo à Ollama ou au modèle intégré
+- Les guides de fournisseurs d\'Askimo décrivent deux voies locales. PromptQuorum a lu les deux guides le 23 décembre 2026 et n\'a installé ni exécuté aucune de ces configurations ; les étapes et valeurs par défaut ci-dessous sont celles écrites dans les guides.
+- **Ollama** — selon le [guide Ollama](https://askimo.chat/docs/desktop/providers/ollama/), installer Ollama, démarrer son service et télécharger un modèle ; Askimo détecte alors automatiquement le serveur local, liste les modèles installés et propose un bouton « Test Connection ». Le point de termina
+- **Réglages Ollama** — le guide indique un délai de connexion par défaut de 120 secondes et un téléchargement automatique optionnel des modèles lorsqu\'on les sélectionne
+- **Modèle local intégré** — selon le [guide Local LLM](https://askimo.chat/docs/desktop/providers/localllm/), l\'activation du moteur fait télécharger à Askimo un binaire llama-server adapté au système, et les modèles sont recherchés et téléchargés depuis Hugging Face dans l\'application (tout modèle
+- **Matériel** — aucun des deux guides ne fixe d\'exigence précise ; le guide Ollama indique que les performances dépendent de la machine et recommande un GPU pour la vitesse
+- Le téléchargement du binaire llama-server et des modèles Hugging Face nécessite une fois une connexion Internet ; discuter avec un modèle déjà téléchargé sur un backend local n\'en nécessite pas, selon les guides.
+- Selon [askimo.chat/security](https://askimo.chat/security/), lu le 23 décembre 2026, Askimo se décrit comme conservant presque tout sur la machine de l\'utilisateur.
+- La voix est désactivée par défaut. Selon le [guide Voix](https://askimo.chat/docs/desktop/voice/), choisir OpenAI pour la reconnaissance vocale envoie la voix enregistrée à OpenAI, et le choisir pour la synthèse vocale envoie le texte de la réponse de l\'IA ; les options locales (Whisper dans Askimo
+- La page sécurité énumère aussi ce que la conception ne protège pas : un logiciel malveillant exécuté sous le compte de l\'utilisateur, le traitement des données par un fournisseur après leur envoi, des plugins non fiables et une personne ayant un accès physique à un appareil déverrouillé
+- Les pages [Terms](https://askimo.chat/terms/), [About](https://askimo.chat/about/) et [Contact](https://askimo.chat/contact/) lues le 23 décembre 2026 nomment « Askimo » et, sur la page About, Hai Nguyen comme créateur et développeur principal, mais n\'indiquent ni entité juridique, ni adresse, ni p
+- Le produit actuel d\'Askimo, l\'édition Individual, est gratuit ; une deuxième offre payante est annoncée mais pas encore disponible.
+- Licence : [AGPL-3.0](https://github.com/askimo-ai/askimo), selon le fichier de licence du dépôt GitHub. La [page tarifs](https://askimo.chat/pricing/) indique que le moteur central et l\'édition Individual restent sous AGPLv3, tandis que l\'infrastructure de collaboration et de synchronisation de la
+- Conditions d\'utilisation (la page affiche « Last updated: October 4, 2026 ») : selon la page, l\'AGPLv3, et non les Terms, régit la copie, la modification, la distribution et l\'auto-hébergement du code source ; les Terms régissent les versions officielles, le site web et le forum ; le service est 
+- Team Edition : la page tarifs lue le 23 décembre 2026 la décrit toujours comme prévue (H2 2026), avec des bases de connaissances partagées, une bibliothèque de prompts partagée, un accès basé sur les rôles, une configuration centralisée des fournisseurs, un journal d\'audit, une synchronisation clou
+- Aucune entité juridique, adresse enregistrée ni siège n\'est indiqué sur les pages Terms, About, Contact, Security ou Pricing lues le 23 décembre 2026 ; le pied de page indique « Copyright © 2026 Askimo ».
+- Vous voulez une voie de modèle local sans installation séparée d\'Ollama (llama-server avec des modèles GGUF de Hugging Face, selon le guide Local LLM)
+- Vous voulez une application de bureau gratuite, sous AGPL-3.0, sans compte, dont l\'interface existe en français ou dans l\'une des huit autres langues indiquées
+- Vous avez besoin que le lanceur d\'agents demande avant d\'écrire des fichiers ou d\'exécuter des commandes shell — la propre documentation d\'Askimo indique que les agents s\'exécutent avec les approbations contournées
+- Vous avez besoin d\'une entité juridique ou d\'une juridiction nommées derrière le produit — aucune n\'a été trouvée sur les pages lues le 23 décembre 2026 (la page Contact liste un e-mail de support, un formulaire de contact et GitHub Issues)
+- Vous avez spécifiquement besoin dès aujourd\'hui des fonctionnalités de la Team Edition (bases de connaissances partagées, journaux d\'audit) — cette offre est annoncée mais figurait encore comme prévue le 23 décembre 2026
+- Askimo est l\'un de plusieurs clients de chat de bureau qui se connectent à des fournisseurs d\'IA à la fois locaux et cloud. Les résumés ci-dessous reprennent le README ou les notes de version de chaque projet tels que PromptQuorum les a lus le 23 décembre 2026 ; ce ne sont pas des comparaisons pra
+- **[Cherry Studio](https://cherryai.com)** — selon son [README GitHub](https://github.com/CherryHQ/cherry-studio), une application Windows, macOS et Linux sous AGPL-3.0 pour la Community Edition (une licence commerciale est proposée séparément), avec prise en charge d\'Ollama et LM Studio, des serveu
+- **[AnythingLLM](https://anythingllm.com)** — selon son [README GitHub](https://github.com/Mintplex-Labs/anything-llm), une application sous licence MIT avec une version de bureau pour Mac, Windows et Linux, un moteur LLM local intégré, un chat de documents avec citations, des agents IA intégrés et l
+- **[Chatbox](https://chatboxai.app)** — selon son [README GitHub](https://github.com/chatboxai/chatbox), un client de bureau pour Windows, Mac et Linux (plus une version web) dont la Community Edition est open source sous GPLv3, avec prise en charge d\'Ollama ; ses notes de version lues le 23 décembr
+- Non. Selon la page d\'accueil et les Terms lus le 23 décembre 2026, l\'application de bureau et la CLI ne nécessitent aucun compte ; l\'utilisateur fournit ses propres clés API de fournisseurs pour les modèles cloud, ou pointe Askimo vers un backend local comme Ollama ou le modèle local intégré, san
+- Seulement si tous les fournisseurs utilisés sont locaux — le modèle local intégré ou un backend auto-hébergé comme Ollama, LM Studio, LocalAI ou Docker AI — et si le binaire llama-server et les modèles ont été téléchargés au préalable. L\'utilisation d\'un fournisseur cloud (OpenAI, Anthropic, Gemin
+- Non. Selon sa propre documentation, Askimo lance la CLI installée et authentifiée séparément (Claude Code, Codex CLI ou Antigravity CLI) comme sous-processus dans un dossier de travail choisi et en renvoie la sortie — il ne réimplémente pas l\'agent. Le guide des agents indique que les exécutions se
+- L\'édition Individual actuelle est gratuite, sans compte et sans limite d\'usage indiquée par Askimo lui-même. Une Team Edition payante est annoncée mais, sur la page tarifs lue le 23 décembre 2026, elle était encore décrite comme prévue, avec un prix indiqué « TBD / seat / month ».
+- Comment connecter Askimo à Ollama ?
+- Selon le guide Ollama d\'Askimo (lu le 23 décembre 2026), installez Ollama, démarrez son service et téléchargez un modèle ; Askimo détecte automatiquement le serveur local et propose un bouton « Test Connection ». Le point de terminaison par défaut est http://localhost:11434, et un serveur distant u
+- Quels systèmes d\'exploitation Askimo prend-il en charge ?
+- macOS, Windows et Linux, selon la page d\'accueil. La page de téléchargement indique comme versions minimales macOS 11, Windows 10 et Ubuntu 20.04 ou Debian 11, alors que le guide d\'installation macOS indique macOS 10.15 ou plus récent ; mieux vaut donc vérifier l\'installateur de votre Mac sur la 
+- Quand Askimo a-t-il été mis à jour pour la dernière fois ?
+- L\'API GitHub lue le 23 décembre 2026 indiquait le dernier commit le 23 décembre 2026 et la dernière version, la v1.5.6, publiée le 5 décembre 2026. Le projet a publié sept versions entre le 9 septembre (v1.5.0) et le 5 décembre 2026 (v1.5.6).
+- Page d\'accueil officielle décrivant Askimo comme une application de chat IA de bureau avec fournisseurs locaux et cloud, recherche de fichiers, agents, Plans, voix et outils MCP ; liste les langues de l\'interface.
+- Index des fonctionnalités couvrant Providers, Projects (RAG), Agents, intégration MCP, Recipes, Plans, Voix et la CLI.
+- Décrit comment Askimo lance Claude Code, Codex CLI ou Antigravity CLI comme sous-processus, les options d\'approbation automatique, la bibliothèque de Skills et l\'avertissement sur les approbations.
+- https://askimo.chat/docs/desktop/providers/ollama/
+- Étapes de configuration, point de terminaison par défaut, délai et remarques matérielles pour connecter Askimo à Ollama.
+- https://askimo.chat/docs/desktop/providers/localllm/
+- Guide Local LLM d\'Askimo
+- Décrit le modèle local intégré : le binaire llama-server et les téléchargements de modèles GGUF depuis Hugging Face.
+- https://askimo.chat/docs/desktop/voice/
+- Liste les options de reconnaissance et de synthèse vocales et celles qui envoient des données à OpenAI.
+- Indique quelles données restent locales, ce que le ping d\'installation envoie, comment les clés API et l\'index RAG sont stockés et ce que la conception ne protège pas.
+- Décrit l\'édition Individual gratuite, la Team Edition annoncée et les parties qui restent sous AGPLv3.
+- https://askimo.chat/terms/
+- Conditions d\'utilisation d\'Askimo
+- Indique le rapport avec l\'AGPLv3, l\'éligibilité, les exclusions de garantie et les sections de la table des matières.
+- https://askimo.chat/about/
+- Nomme le créateur et développeur principal ; n\'indique ni entité juridique ni localisation.
+- https://askimo.chat/download/
+- Page de téléchargement d\'Askimo
+- Liste les formats d\'installation par système, les versions minimales de l\'OS et les remarques de premier lancement.
+- Dépôt de code source canonique : README, fichier de licence AGPL-3.0, nombre d\'étoiles et historique des commits.
+- Liste la v1.5.6 (publiée le 5 décembre 2026) et les versions précédentes, lue le 23 décembre 2026.
+- https://github.com/CherryHQ/cherry-studio
+- README utilisé pour le résumé de Cherry Studio : plateformes, fonctionnalités et licence de la Community Edition.
+- https://github.com/Mintplex-Labs/anything-llm
+- README utilisé pour le résumé d\'AnythingLLM : licence MIT, version de bureau, agents et compatibilité MCP.
+- https://github.com/chatboxai/chatbox
+- README et versions utilisés pour le résumé de Chatbox : Community Edition GPLv3, plateformes et prise en charge d\'Ollama.
+- [Revue MyAgents](/fr/power-local-llm/myagents-review) — un poste de travail d\'agents de bureau qui, comme Askimo, lance des runtimes d\'agents existants au lieu de les réimplémenter.
+- Reseña de Askimo: cliente de chat de IA de escritorio para modelos locales y en la nube
+- Reseña de Askimo: chat de IA de escritorio local + nube
+- Askimo ([askimo.chat](https://askimo.chat), código fuente en [github.com/askimo-ai/askimo](https://github.com/askimo-ai/askimo)) es un cliente de chat de escritorio gratuito y de código abierto (AGPL-3.0) para macOS, Windows y Linux. Se conecta a un modelo local integrado y a backends locales como O
+- Reseña de Askimo: cliente de chat de IA de escritorio gratuito y de código abierto (AGPL-3.0) para macOS, Windows y Linux, con Ollama, LM Studio y RAG.
+- **Askimo es un cliente de chat de escritorio gratuito y de código abierto (AGPL-3.0) para macOS, Windows y Linux. Se conecta a un modelo local, Ollama, LM Studio y nubes como OpenAI, sin cuenta.** Indexa los archivos del usuario (RAG) y lanza CLI de agentes de código.
+- Licencia: AGPL-3.0, según el archivo de licencia del repositorio de GitHub (leído el 23 de diciembre de 2026)
+- GitHub: ${ST.es('askimo')} estrellas, última versión v1.5.6 (publicada el 5 de diciembre de 2026), último commit el 23 de diciembre de 2026, según la API de GitHub leída el 23 de diciembre de 2026
+- Puede indexar los propios archivos y código en "Projects" para un chat aumentado por recuperación, con embeddings calculados en el dispositivo según la página de seguridad de Askimo
+- Conectar Askimo a Ollama o al modelo integrado
+- Conexiones de herramientas MCP (Model Context Protocol), "Plans" de varios pasos, entrada y salida de voz opcionales, y una CLI documentada para scripting y CI/CD
+- Gratuito en la edición "Individual" actual; una "Team Edition" de pago está anunciada pero, en la página de precios leída el 23 de diciembre de 2026, seguía descrita como prevista con el precio "TBD"
+- Idiomas de la interfaz: la página de inicio indica inglés, vietnamita, japonés, coreano, chino, alemán, español, francés y portugués
+- Actividad del proyecto, según la API de GitHub leída el 23 de diciembre de 2026: ${ST.es('askimo')} estrellas; siete versiones desde la v1.5.0 (9 de septiembre de 2026) hasta la v1.5.6 (5 de diciembre de 2026); último commit el 23 de diciembre de 2026. Eso queda dentro de los 90 días, así que no se 
+- Quién está detrás: la [página Acerca de](https://askimo.chat/about/) nombra a Hai Nguyen como creador y desarrollador principal; ninguna de las páginas leídas nombra una entidad empresarial (ver Privacidad y manejo de datos)
+- Lo que no es: Askimo no ejecuta los agentes de código externos por sí mismo —según [su propia documentación](https://askimo.chat/docs/desktop/agents/), lanza la CLI de agente elegida como un subproceso separado y transmite su salida de vuelta, en lugar de reimplementar el comportamiento del agente
+- Según [askimo.chat/docs](https://askimo.chat/docs/), la [página de inicio](https://askimo.chat) y el [README de GitHub](https://github.com/askimo-ai/askimo) (todos leídos el 23 de diciembre de 2026), las funciones de Askimo más allá del chat simple se dividen en varios grupos.
+- **Providers** — el usuario configura uno o más proveedores de IA: un modelo local integrado (según la [guía de Local LLM](https://askimo.chat/docs/desktop/providers/localllm/), Askimo descarga un binario llama-server y ejecuta modelos GGUF de Hugging Face), un backend local (Ollama, LM Studio, Local
+- **Projects (RAG)** — el usuario apunta Askimo a una carpeta de documentos o código (el README también menciona URL web); indexa el contenido localmente (la página de seguridad menciona Apache Lucene y jvector, con embeddings en el dispositivo), de modo que las respuestas del chat puedan citar fragme
+- **Agents** — el usuario elige una CLI de código externa y una carpeta de trabajo. La guía de agentes enumera Claude Code, Codex CLI y Antigravity CLI, cada una autenticada por separado (una cuenta de Anthropic o `claude login` para Claude Code, una clave API de OpenAI añadida en Askimo para Codex CL
+- **Biblioteca de Skills** — según la guía de agentes, una skill es una carpeta con un archivo `SKILL.md`, guardada en `~/.askimo/<profile>/skills/`, creada en la interfaz o importada desde un repositorio de GitHub o un archivo ZIP; el README indica que una skill definida una vez se materializa en la 
+- **Integración MCP** — conexiones Model Context Protocol por stdio o HTTP (según el README) que la documentación describe como un acceso a GitHub, bases de datos, API y herramientas del mundo real
+- **Plans y Recipes** — la página de inicio describe los Plans como prompts encadenados que se ejecutan como un flujo secuencial, con plantillas integradas y exportación a PDF o Word; el índice de la documentación describe las Recipes como cadenas de automatización que combinan prompts y comandos
+- **Voz, búsqueda web y scripts** — dictado y lectura en voz alta opcionales (desactivados por defecto, ver Privacidad más abajo), búsqueda web mediante los motores que enumera el README (DuckDuckGo, Brave Search API, Tavily, Serply o un SearxNG autohospedado), y un ejecutor de scripts para Python, Ba
+- La guía de agentes de Askimo advierte de que los agentes de esta versión se ejecutan con las aprobaciones saltadas: leen y escriben archivos, ejecutan comandos de shell e iteran hasta terminar el trabajo sin pedir confirmación, y recomienda ejecutar agentes solo en espacios de trabajo de confianza.
+- **Askimo se instala con un único instalador descargado en cada sistema operativo compatible** —una DMG en macOS, un MSI en Windows y un paquete .deb en Linux—, según las guías de instalación por sistema operativo, leídas el 23 de diciembre de 2026.
+- DMG, ver la [guía de macOS](https://askimo.chat/docs/desktop/installation/macos/)
+- MSI, ver la [guía de Windows](https://askimo.chat/docs/desktop/installation/windows/)
+- .deb, ver la [guía de Linux](https://askimo.chat/docs/desktop/installation/linux/)
+- Universal JAR; requiere Java (ver la nota)
+- SO mínimo (página de descarga)
+- macOS 11, Windows 10, Ubuntu 20.04 o Debian 11
+- 200 MB de disco (guías); 50-300 MB de RAM (README)
+- macOS "Open Anyway"; Windows SmartScreen "More info"
+- Página de seguridad y datos
+- La versión actual es la **1.5.6**, publicada el 5 de diciembre de 2026 según [github.com/askimo-ai/askimo/releases](https://github.com/askimo-ai/askimo/releases), leída el 23 de diciembre de 2026. Las páginas leídas ese día difieren en dos requisitos: la guía de macOS indica macOS 10.15 o posterior,
+- Conectar Askimo a Ollama o al modelo integrado
+- Las guías de proveedores de Askimo describen dos vías locales. PromptQuorum leyó ambas guías el 23 de diciembre de 2026 y no instaló ni ejecutó ninguna de las dos configuraciones, así que los pasos y valores por defecto de abajo son los que escriben las guías.
+- **Ollama** — según la [guía de Ollama](https://askimo.chat/docs/desktop/providers/ollama/), instala Ollama, inicia su servicio y descarga un modelo; Askimo detecta entonces el servidor local automáticamente, enumera los modelos instalados y ofrece un botón "Test Connection". El endpoint por defecto 
+- **Ajustes de Ollama** — la guía indica un tiempo de espera de conexión por defecto de 120 segundos y una descarga automática opcional de modelos al seleccionarlos
+- **Modelo local integrado** — según la [guía de Local LLM](https://askimo.chat/docs/desktop/providers/localllm/), al activar el motor Askimo descarga un binario llama-server para el sistema operativo, y los modelos se buscan y descargan de Hugging Face dentro de la app (cualquier modelo de chat GGUF)
+- **Hardware** — ninguna de las dos guías fija un requisito concreto; la guía de Ollama indica que el rendimiento depende del equipo y recomienda una GPU para ganar velocidad
+- Descargar el binario llama-server y los modelos de Hugging Face requiere conexión a internet una vez; chatear con un modelo ya descargado en un backend local no la requiere, según las guías.
+- Según [askimo.chat/security](https://askimo.chat/security/), leído el 23 de diciembre de 2026, Askimo se describe a sí mismo como una herramienta que mantiene casi todo en el propio equipo del usuario.
+- La voz está desactivada por defecto. Según la [guía de Voz](https://askimo.chat/docs/desktop/voice/), elegir OpenAI para el reconocimiento de voz envía a OpenAI la voz grabada, y elegirlo para la síntesis de voz envía el texto de la respuesta de la IA; las opciones locales (Whisper dentro de Askimo 
+- La página de seguridad también enumera lo que el diseño no protege: el malware que se ejecuta con el usuario, cómo trata un proveedor los datos después de recibirlos, los plugins no fiables y alguien con acceso físico a un dispositivo desbloqueado
+- Las páginas [Terms](https://askimo.chat/terms/), [About](https://askimo.chat/about/) y [Contact](https://askimo.chat/contact/) leídas el 23 de diciembre de 2026 nombran "Askimo" y, en la página About, a Hai Nguyen como creador y desarrollador principal, pero no indican entidad legal, dirección ni pa
+- El producto actual de Askimo, la edición Individual, es gratuito; un segundo nivel de pago está anunciado pero aún no está disponible.
+- Licencia: [AGPL-3.0](https://github.com/askimo-ai/askimo), según el archivo de licencia del repositorio de GitHub. La [página de precios](https://askimo.chat/pricing/) indica que el motor principal y la edición Individual siguen bajo AGPLv3, mientras que la infraestructura de colaboración y sincroni
+- Términos de servicio (la página muestra "Last updated: October 4, 2026"): según la página, la AGPLv3, y no los Terms, rige la copia, modificación, distribución y autohospedaje del código fuente; los Terms rigen las versiones oficiales, el sitio web y el foro; el servicio se ofrece tal cual; los usua
+- Team Edition: la página de precios leída el 23 de diciembre de 2026 sigue describiéndola como prevista (H2 2026), con bases de conocimiento compartidas, una biblioteca de prompts compartida, acceso basado en roles, configuración centralizada de proveedores, un registro de auditoría, sincronización e
+- En las páginas Terms, About, Contact, Security y Pricing leídas el 23 de diciembre de 2026 no se indica entidad legal, dirección registrada ni sede; el pie de página dice "Copyright © 2026 Askimo".
+- Quieres una vía de modelo local sin instalar Ollama por separado (llama-server con modelos GGUF de Hugging Face, según la guía de Local LLM)
+- Quieres una app de escritorio gratuita, con licencia AGPL-3.0 y sin cuenta, con interfaz en español o en alguno de los otros ocho idiomas indicados
+- Necesitas que el ejecutor de agentes pregunte antes de escribir archivos o ejecutar comandos de shell —la propia documentación de Askimo indica que los agentes se ejecutan con las aprobaciones saltadas
+- Necesitas una entidad legal o una jurisdicción indicadas detrás del producto —no se encontró ninguna en las páginas leídas el 23 de diciembre de 2026 (la página Contact enumera un correo de soporte, un formulario de contacto y GitHub Issues)
+- Necesitas hoy mismo las funciones de la Team Edition (bases de conocimiento compartidas, registros de auditoría) —ese nivel está anunciado, pero el 23 de diciembre de 2026 seguía descrito como previsto
+- Askimo es uno de varios clientes de chat de escritorio que se conectan tanto a proveedores de IA locales como en la nube. Los resúmenes de abajo recogen el README o las notas de versión de cada proyecto tal como PromptQuorum los leyó el 23 de diciembre de 2026; no son comparaciones prácticas. Consul
+- **[Cherry Studio](https://cherryai.com)** — según su [README de GitHub](https://github.com/CherryHQ/cherry-studio), una app para Windows, macOS y Linux con licencia AGPL-3.0 en la Community Edition (se ofrece aparte una licencia comercial), con soporte de Ollama y LM Studio, servidores MCP, bases de
+- **[AnythingLLM](https://anythingllm.com)** — según su [README de GitHub](https://github.com/Mintplex-Labs/anything-llm), una app con licencia MIT con versión de escritorio para Mac, Windows y Linux, un motor LLM local integrado, chat de documentos con citas, agentes de IA integrados y compatibilidad
+- **[Chatbox](https://chatboxai.app)** — según su [README de GitHub](https://github.com/chatboxai/chatbox), un cliente de escritorio para Windows, Mac y Linux (más una versión web) cuya Community Edition es de código abierto bajo GPLv3, con soporte de Ollama; sus notas de versión leídas el 23 de dicie
+- No. Según la página de inicio y los Terms leídos el 23 de diciembre de 2026, la app de escritorio y la CLI no necesitan cuenta; el usuario aporta sus propias claves API de proveedores para modelos en la nube, o apunta Askimo a un backend local como Ollama o al modelo local integrado, sin ningún paso
+- Solo si todos los proveedores usados son locales —el modelo local integrado o un backend autohospedado como Ollama, LM Studio, LocalAI o Docker AI— y el binario llama-server y los modelos se descargaron antes. Usar un proveedor en la nube (OpenAI, Anthropic, Gemini, xAI) requiere conexión a internet
+- No. Según su propia documentación, Askimo lanza la CLI instalada y autenticada por separado (Claude Code, Codex CLI o Antigravity CLI) como subproceso en una carpeta de trabajo elegida y transmite su salida de vuelta —no reimplementa el agente. La guía de agentes indica que las ejecuciones se hacen 
+- La edición Individual actual es gratuita, sin cuenta y sin límite de uso indicado por Askimo. Una Team Edition de pago está anunciada pero, en la página de precios leída el 23 de diciembre de 2026, seguía descrita como prevista, con el precio indicado como "TBD / seat / month".
+- ¿Cómo conecto Askimo a Ollama?
+- Según la guía de Ollama de Askimo (leída el 23 de diciembre de 2026), instala Ollama, inicia su servicio y descarga un modelo; Askimo detecta automáticamente el servidor local y ofrece un botón "Test Connection". El endpoint por defecto es http://localhost:11434, y un servidor remoto usa su propia d
+- ¿Qué sistemas operativos admite Askimo?
+- macOS, Windows y Linux, según la página de inicio. La página de descarga indica como versiones mínimas macOS 11, Windows 10 y Ubuntu 20.04 o Debian 11, mientras que la guía de instalación de macOS indica macOS 10.15 o posterior; conviene, por tanto, comprobar el instalador de tu Mac en la página de 
+- ¿Cuándo se actualizó Askimo por última vez?
+- La API de GitHub leída el 23 de diciembre de 2026 mostraba el último commit el 23 de diciembre de 2026 y la última versión, la v1.5.6, publicada el 5 de diciembre de 2026. El proyecto publicó siete versiones entre el 9 de septiembre (v1.5.0) y el 5 de diciembre de 2026 (v1.5.6).
+- Página de inicio oficial que describe a Askimo como una app de chat de IA de escritorio con proveedores locales y en la nube, búsqueda de archivos, agentes, Plans, voz y herramientas MCP; enumera los idiomas de la interfaz.
+- Índice de funciones sobre Providers, Projects (RAG), Agents, integración MCP, Recipes, Plans, Voz y la CLI.
+- Describe cómo Askimo lanza Claude Code, Codex CLI o Antigravity CLI como subproceso, las opciones de aprobación automática, la biblioteca de Skills y la advertencia sobre aprobaciones.
+- https://askimo.chat/docs/desktop/providers/ollama/
+- Pasos de configuración, endpoint por defecto, tiempo de espera y notas de hardware para conectar Askimo a Ollama.
+- https://askimo.chat/docs/desktop/providers/localllm/
+- Guía de Local LLM de Askimo
+- Describe el modelo local integrado: el binario llama-server y las descargas de modelos GGUF de Hugging Face.
+- https://askimo.chat/docs/desktop/voice/
+- Enumera las opciones de reconocimiento y síntesis de voz y cuáles envían datos a OpenAI.
+- Indica qué datos se mantienen locales, qué envía el ping de instalación, cómo se almacenan las claves API y el índice RAG y qué no protege el diseño.
+- Describe la edición Individual gratuita, la Team Edition anunciada y qué partes siguen bajo AGPLv3.
+- https://askimo.chat/terms/
+- Términos de servicio de Askimo
+- Indica la relación con la AGPLv3, la elegibilidad, las exclusiones de garantía y las secciones del índice.
+- https://askimo.chat/about/
+- Página Acerca de de Askimo
+- Nombra al creador y desarrollador principal; no indica entidad legal ni ubicación.
+- https://askimo.chat/download/
+- Página de descarga de Askimo
+- Enumera los formatos de instalador por sistema, las versiones mínimas del SO y las notas del primer inicio.
+- Repositorio de código fuente canónico: README, archivo de licencia AGPL-3.0, número de estrellas e historial de commits.
+- Enumera la v1.5.6 (publicada el 5 de diciembre de 2026) y las versiones anteriores, leídas el 23 de diciembre de 2026.
+- https://github.com/CherryHQ/cherry-studio
+- README usado para el resumen de Cherry Studio: plataformas, funciones y licencia de la Community Edition.
+- https://github.com/Mintplex-Labs/anything-llm
+- README usado para el resumen de AnythingLLM: licencia MIT, versión de escritorio, agentes y compatibilidad con MCP.
+- https://github.com/chatboxai/chatbox
+- README y versiones usados para el resumen de Chatbox: Community Edition GPLv3, plataformas y soporte de Ollama.
+- [Reseña de MyAgents](/es/power-local-llm/myagents-review) — un banco de trabajo de agentes de escritorio que, como Askimo, lanza runtimes de agentes existentes en lugar de reimplementarlos.
+- Review do Askimo: cliente de chat de IA de desktop para modelos locais e em nuvem
+- Review do Askimo: chat de IA de desktop local + nuvem
+- Askimo ([askimo.chat](https://askimo.chat), código-fonte em [github.com/askimo-ai/askimo](https://github.com/askimo-ai/askimo)) é um cliente de chat de desktop gratuito e de código aberto (AGPL-3.0) para macOS, Windows e Linux. Ele se conecta a um modelo local integrado e a backends locais como Olla
+- Review do Askimo: cliente de chat de IA de desktop gratuito e de código aberto (AGPL-3.0) para macOS, Windows e Linux, com Ollama, LM Studio, nuvem e RAG.
+- **O Askimo é um cliente de chat de desktop gratuito e de código aberto (AGPL-3.0) para macOS, Windows e Linux. Conecta-se a um modelo local, Ollama, LM Studio e nuvens como OpenAI, sem conta.** Indexa os arquivos do usuário (RAG) e inicia CLIs de agentes de código.
+- Licença: AGPL-3.0, conforme o arquivo de licença do repositório no GitHub (lido em 23 de dezembro de 2026)
+- GitHub: ${ST.pt('askimo')} estrelas, versão mais recente v1.5.6 (publicada em 5 de dezembro de 2026), último commit em 23 de dezembro de 2026, segundo a API do GitHub lida em 23 de dezembro de 2026
+- Pode indexar os próprios arquivos e código em "Projects" para chat aumentado por recuperação, com embeddings calculados no dispositivo segundo a página de segurança do Askimo
+- Conectar o Askimo ao Ollama ou ao modelo integrado
+- Conexões de ferramentas MCP (Model Context Protocol), "Plans" de várias etapas, entrada e saída de voz opcionais e uma CLI documentada para scripting e CI/CD
+- Gratuito na edição "Individual" atual; uma "Team Edition" paga está anunciada, mas, na página de preços lida em 23 de dezembro de 2026, ainda constava como planejada, com o preço "TBD"
+- Idiomas da interface: a página inicial lista inglês, vietnamita, japonês, coreano, chinês, alemão, espanhol, francês e português
+- Atividade do projeto, segundo a API do GitHub lida em 23 de dezembro de 2026: ${ST.pt('askimo')} estrelas; sete versões, da v1.5.0 (9 de setembro de 2026) à v1.5.6 (5 de dezembro de 2026); último commit em 23 de dezembro de 2026. Isso está dentro de 90 dias, então nenhum aviso de projeto inativo se 
+- Quem está por trás: a [página Sobre](https://askimo.chat/about/) cita Hai Nguyen como criador e desenvolvedor principal; nenhuma das páginas lidas indica uma entidade empresarial (veja Privacidade e tratamento de dados)
+- O que não é: o Askimo não executa os agentes de código externos por conta própria — segundo [sua própria documentação](https://askimo.chat/docs/desktop/agents/), ele inicia a CLI de agente escolhida como um subprocesso separado e transmite a saída de volta, em vez de reimplementar o comportamento do
+- Segundo [askimo.chat/docs](https://askimo.chat/docs/), a [página inicial](https://askimo.chat) e o [README no GitHub](https://github.com/askimo-ai/askimo) (todos lidos em 23 de dezembro de 2026), os recursos do Askimo além do chat simples se dividem em vários grupos.
+- **Providers** — o usuário configura um ou mais provedores de IA: um modelo local integrado (segundo o [guia de Local LLM](https://askimo.chat/docs/desktop/providers/localllm/), o Askimo baixa um binário llama-server e executa modelos GGUF do Hugging Face), um backend local (Ollama, LM Studio, LocalA
+- **Projects (RAG)** — o usuário aponta o Askimo para uma pasta de documentos ou código (o README também cita URLs da web); ele indexa o conteúdo localmente (a página de segurança cita o Apache Lucene e o jvector, com embeddings no próprio dispositivo), de modo que as respostas do chat possam citar tr
+- **Agents** — o usuário escolhe uma CLI de código externa e uma pasta de trabalho. O guia de agentes lista Claude Code, Codex CLI e Antigravity CLI, cada uma autenticada separadamente (uma conta Anthropic ou `claude login` para o Claude Code, uma chave de API da OpenAI adicionada no Askimo para o Cod
+- **Biblioteca de Skills** — segundo o guia de agentes, uma skill é uma pasta com um arquivo `SKILL.md`, guardada em `~/.askimo/<profile>/skills/`, criada na interface ou importada de um repositório do GitHub ou de um arquivo ZIP; o README diz que uma skill definida uma vez é materializada na pasta de
+- **Integração MCP** — conexões Model Context Protocol por stdio ou HTTP (segundo o README) que a documentação descreve como capazes de alcançar GitHub, bancos de dados, APIs e ferramentas do mundo real
+- **Plans e Recipes** — a página inicial descreve os Plans como prompts encadeados executados como um fluxo sequencial, com modelos integrados e exportação para PDF ou Word; o índice da documentação descreve as Recipes como cadeias de automação que combinam prompts e comandos
+- **Voz, busca na web e scripts** — ditado e leitura em voz alta opcionais (desativados por padrão, veja Privacidade abaixo), busca na web por meio dos mecanismos que o README lista (DuckDuckGo, Brave Search API, Tavily, Serply ou um SearxNG autogerenciado) e um executor de scripts para Python, Bash e
+- O guia de agentes do Askimo alerta que os agentes desta versão são executados com as aprovações puladas: leem e gravam arquivos, executam comandos de shell e iteram até concluir o trabalho sem pedir confirmação, e recomenda executar agentes apenas em espaços de trabalho em que você confie.
+- **O Askimo é instalado com um único instalador baixado em cada sistema operacional compatível** — um DMG no macOS, um MSI no Windows e um pacote .deb no Linux, conforme os guias de instalação por sistema operacional, lidos em 23 de dezembro de 2026.
+- DMG, veja o [guia de macOS](https://askimo.chat/docs/desktop/installation/macos/)
+- MSI, veja o [guia de Windows](https://askimo.chat/docs/desktop/installation/windows/)
+- .deb, veja o [guia de Linux](https://askimo.chat/docs/desktop/installation/linux/)
+- Universal JAR; exige Java (veja a nota)
+- SO mínimo (página de download)
+- macOS 11, Windows 10, Ubuntu 20.04 ou Debian 11
+- 200 MB de disco (guias); 50-300 MB de RAM (README)
+- macOS "Open Anyway"; Windows SmartScreen "More info"
+- Página de segurança e dados
+- A versão atual é a **1.5.6**, publicada em 5 de dezembro de 2026 segundo [github.com/askimo-ai/askimo/releases](https://github.com/askimo-ai/askimo/releases), lida em 23 de dezembro de 2026. As páginas lidas nesse dia divergem em dois requisitos: o guia de macOS indica macOS 10.15 ou posterior, enqu
+- Conectar o Askimo ao Ollama ou ao modelo integrado
+- Os guias de provedores do Askimo descrevem dois caminhos locais. A PromptQuorum leu os dois guias em 23 de dezembro de 2026 e não instalou nem executou nenhuma das configurações, então os passos e os valores padrão abaixo são os que os guias escrevem.
+- **Ollama** — segundo o [guia do Ollama](https://askimo.chat/docs/desktop/providers/ollama/), instale o Ollama, inicie o serviço e baixe um modelo; o Askimo então detecta o servidor local automaticamente, lista os modelos instalados e oferece um botão "Test Connection". O endpoint padrão é `http://lo
+- **Configurações do Ollama** — o guia indica um tempo limite de conexão padrão de 120 segundos e um download automático opcional de modelos ao selecioná-los
+- **Modelo local integrado** — segundo o [guia de Local LLM](https://askimo.chat/docs/desktop/providers/localllm/), ao ativar o mecanismo o Askimo baixa um binário llama-server para o sistema operacional, e os modelos são pesquisados e baixados do Hugging Face dentro do aplicativo (qualquer modelo de 
+- **Hardware** — nenhum dos dois guias fixa um requisito; o guia do Ollama diz que o desempenho depende da máquina e recomenda uma GPU para ganhar velocidade
+- Baixar o binário llama-server e os modelos do Hugging Face exige conexão com a internet uma vez; conversar com um modelo já baixado em um backend local não exige, segundo os guias.
+- Segundo [askimo.chat/security](https://askimo.chat/security/), lido em 23 de dezembro de 2026, o Askimo se descreve como mantendo quase tudo no próprio computador do usuário.
+- A voz vem desativada por padrão. Segundo o [guia de Voz](https://askimo.chat/docs/desktop/voice/), escolher a OpenAI para reconhecimento de fala envia a fala gravada à OpenAI, e escolhê-la para síntese de voz envia o texto da resposta da IA; as opções locais (Whisper dentro do Askimo ou em um servid
+- A página de segurança também lista o que o projeto não protege: malware executado com a conta do usuário, como um provedor trata os dados depois de recebê-los, plugins não confiáveis e alguém com acesso físico a um dispositivo desbloqueado
+- As páginas [Terms](https://askimo.chat/terms/), [About](https://askimo.chat/about/) e [Contact](https://askimo.chat/contact/) lidas em 23 de dezembro de 2026 citam "Askimo" e, na página About, Hai Nguyen como criador e desenvolvedor principal, mas não indicam entidade jurídica, endereço nem país. O 
+- O produto atual do Askimo, a edição Individual, é gratuito; um segundo nível pago está anunciado, mas ainda não está disponível.
+- Licença: [AGPL-3.0](https://github.com/askimo-ai/askimo), conforme o arquivo de licença do repositório no GitHub. A [página de preços](https://askimo.chat/pricing/) diz que o motor principal e a edição Individual continuam sob AGPLv3, enquanto a infraestrutura de colaboração e sincronização da Team 
+- Termos de serviço (a página mostra "Last updated: October 4, 2026"): segundo a página, a AGPLv3, e não os Terms, rege a cópia, modificação, distribuição e autohospedagem do código-fonte; os Terms regem as versões oficiais, o site e o fórum; o serviço é oferecido no estado em que se encontra; os usuá
+- Team Edition: a página de preços lida em 23 de dezembro de 2026 ainda a descreve como planejada (H2 2026), com bases de conhecimento compartilhadas, uma biblioteca de prompts compartilhada, acesso baseado em funções, configuração centralizada de provedores, um registro de auditoria, sincronização em
+- Nas páginas Terms, About, Contact, Security e Pricing lidas em 23 de dezembro de 2026 não há entidade jurídica, endereço registrado nem sede; o rodapé diz "Copyright © 2026 Askimo".
+- Você quer um caminho de modelo local sem instalar o Ollama separadamente (llama-server com modelos GGUF do Hugging Face, segundo o guia de Local LLM)
+- Você quer um aplicativo de desktop gratuito, sob licença AGPL-3.0 e sem conta, com interface em português ou em outro dos oito idiomas listados
+- Você precisa que o executor de agentes pergunte antes de gravar arquivos ou executar comandos de shell — a própria documentação do Askimo afirma que os agentes são executados com as aprovações puladas
+- Você precisa de uma entidade jurídica ou jurisdição nomeada por trás do produto — nenhuma foi encontrada nas páginas lidas em 23 de dezembro de 2026 (a página Contact lista um e-mail de suporte, um formulário de contato e o GitHub Issues)
+- Você precisa hoje mesmo dos recursos da Team Edition (bases de conhecimento compartilhadas, registros de auditoria) — esse nível está anunciado, mas em 23 de dezembro de 2026 ainda constava como planejado
+- O Askimo é um de vários clientes de chat de desktop que se conectam tanto a provedores de IA locais quanto em nuvem. Os resumos abaixo reproduzem o README ou as notas de versão de cada projeto como a PromptQuorum os leu em 23 de dezembro de 2026; não são comparações práticas. Consulte o [Local AI Di
+- **[Cherry Studio](https://cherryai.com)** — segundo seu [README no GitHub](https://github.com/CherryHQ/cherry-studio), um aplicativo para Windows, macOS e Linux sob AGPL-3.0 na Community Edition (uma licença comercial é oferecida separadamente), com suporte a Ollama e LM Studio, servidores MCP, base
+- **[AnythingLLM](https://anythingllm.com)** — segundo seu [README no GitHub](https://github.com/Mintplex-Labs/anything-llm), um aplicativo sob licença MIT com versão de desktop para Mac, Windows e Linux, um motor LLM local integrado, chat de documentos com citações, agentes de IA integrados e compati
+- **[Chatbox](https://chatboxai.app)** — segundo seu [README no GitHub](https://github.com/chatboxai/chatbox), um cliente de desktop para Windows, Mac e Linux (mais uma versão web) cuja Community Edition é de código aberto sob GPLv3, com suporte a Ollama; suas notas de versão lidas em 23 de dezembro d
+- Não. Segundo a página inicial e os Terms lidos em 23 de dezembro de 2026, o aplicativo de desktop e a CLI não exigem conta; o usuário fornece suas próprias chaves de API de provedores para modelos em nuvem, ou aponta o Askimo para um backend local como o Ollama ou o modelo local integrado, sem nenhu
+- Somente se todos os provedores usados forem locais — o modelo local integrado ou um backend autogerenciado como Ollama, LM Studio, LocalAI ou Docker AI — e se o binário llama-server e os modelos tiverem sido baixados antes. Usar um provedor em nuvem (OpenAI, Anthropic, Gemini, xAI) exige conexão com
+- Não. Segundo sua própria documentação, o Askimo inicia a CLI instalada e autenticada separadamente (Claude Code, Codex CLI ou Antigravity CLI) como um subprocesso em uma pasta de trabalho escolhida e transmite a saída de volta — ele não reimplementa o agente. O guia de agentes diz que as execuções o
+- A edição Individual atual é gratuita, sem conta e sem limite de uso declarado pelo próprio Askimo. Uma Team Edition paga está anunciada, mas, na página de preços lida em 23 de dezembro de 2026, ainda constava como planejada, com o preço indicado como "TBD / seat / month".
+- Como conecto o Askimo ao Ollama?
+- Segundo o guia do Ollama do Askimo (lido em 23 de dezembro de 2026), instale o Ollama, inicie o serviço e baixe um modelo; o Askimo detecta o servidor local automaticamente e oferece um botão "Test Connection". O endpoint padrão é http://localhost:11434, e um servidor remoto usa o próprio endereço n
+- Quais sistemas operacionais o Askimo suporta?
+- macOS, Windows e Linux, segundo a página inicial. A página de download indica como versões mínimas macOS 11, Windows 10 e Ubuntu 20.04 ou Debian 11, enquanto o guia de instalação do macOS indica macOS 10.15 ou posterior; vale conferir o instalador do seu Mac na página de versões. Os instaladores são
+- Quando o Askimo foi atualizado pela última vez?
+- A API do GitHub lida em 23 de dezembro de 2026 mostrava o último commit em 23 de dezembro de 2026 e a versão mais recente, a v1.5.6, publicada em 5 de dezembro de 2026. O projeto publicou sete versões entre 9 de setembro (v1.5.0) e 5 de dezembro de 2026 (v1.5.6).
+- Página inicial oficial descrevendo o Askimo como um aplicativo de chat de IA de desktop com provedores locais e em nuvem, busca de arquivos, agentes, Plans, voz e ferramentas MCP; lista os idiomas da interface.
+- Índice de recursos cobrindo Providers, Projects (RAG), Agents, integração MCP, Recipes, Plans, Voz e a CLI.
+- Descreve como o Askimo inicia o Claude Code, Codex CLI ou Antigravity CLI como subprocesso, as opções de aprovação automática, a biblioteca de Skills e o aviso sobre aprovações.
+- https://askimo.chat/docs/desktop/providers/ollama/
+- Passos de configuração, endpoint padrão, tempo limite e notas de hardware para conectar o Askimo ao Ollama.
+- https://askimo.chat/docs/desktop/providers/localllm/
+- Guia de Local LLM do Askimo
+- Descreve o modelo local integrado: o binário llama-server e os downloads de modelos GGUF do Hugging Face.
+- https://askimo.chat/docs/desktop/voice/
+- Lista as opções de reconhecimento e síntese de voz e quais enviam dados à OpenAI.
+- Indica quais dados permanecem locais, o que o ping de instalação envia, como as chaves de API e o índice RAG são armazenados e o que o projeto não protege.
+- Descreve a edição Individual gratuita, a Team Edition anunciada e quais partes continuam sob AGPLv3.
+- https://askimo.chat/terms/
+- Termos de serviço do Askimo
+- Indica a relação com a AGPLv3, a elegibilidade, as isenções de garantia e as seções do sumário.
+- https://askimo.chat/about/
+- Cita o criador e desenvolvedor principal; não indica entidade jurídica nem localização.
+- https://askimo.chat/download/
+- Página de download do Askimo
+- Lista os formatos de instalador por sistema, as versões mínimas do SO e as notas da primeira execução.
+- Repositório de código-fonte canônico: README, arquivo de licença AGPL-3.0, número de estrelas e histórico de commits.
+- Lista a v1.5.6 (publicada em 5 de dezembro de 2026) e as versões anteriores, lidas em 23 de dezembro de 2026.
+- https://github.com/CherryHQ/cherry-studio
+- README usado no resumo do Cherry Studio: plataformas, recursos e licença da Community Edition.
+- https://github.com/Mintplex-Labs/anything-llm
+- README usado no resumo do AnythingLLM: licença MIT, versão de desktop, agentes e compatibilidade com MCP.
+- https://github.com/chatboxai/chatbox
+- README e versões usados no resumo do Chatbox: Community Edition GPLv3, plataformas e suporte a Ollama.
+- [Review do MyAgents](/pt/power-local-llm/myagents-review) — uma bancada de agentes de desktop que, como o Askimo, inicia runtimes de agentes existentes em vez de reimplementá-los.
+- Askimo（[askimo.chat](https://askimo.chat)、ソースコードは[github.com/askimo-ai/askimo](https://github.com/askimo-ai/askimo)）は、macOS、Windows、Linux向けの無料・オープンソース（AGPL-3.0）のデスクトップチャットクライアントです。内蔵のローカルモデルやOllama、LM Studioなどのローカルバックエンドに加え、OpenAI、Anthropic、Google Geminiなどのクラウドプロバイダーにも接続できます。自分のファイルやコードをインデックス化して検索拡
+- Askimoレビュー：macOS・Windows・Linux対応の無料オープンソース（AGPL-3.0）デスクトップAIチャットアプリ。Ollama、LM Studio、クラウド、RAG、エージェントCLIに対応。
+- **Askimoは、macOS、Windows、Linuxに対応した無料・オープンソース（AGPL-3.0）のデスクトップチャットクライアントです。内蔵のローカルモデル、Ollama、LM Studio、OpenAIなどのクラウドプロバイダーに接続でき、アカウントは不要です。** 自分のファイルをRAG検索用にインデックス化し、コーディングエージェントCLIを起動することもできます。
+- ライセンス：AGPL-3.0（GitHubリポジトリのライセンスファイルによる。2026年12月23日に読み取った）
+- GitHub：${ST.ja('askimo')}スター、最新リリースはv1.5.6（2026年12月5日公開）、直近のコミットは2026年12月23日（2026年12月23日に読み取ったGitHub APIによる）
+- 「Projects」で自分のファイルやコードをインデックス化し、RAG対応チャットに利用可能。埋め込み処理はAskimoのセキュリティページによればデバイス上で実行される
+- Askimoは無料・オープンソース（AGPL-3.0）のデスクトップチャットクライアントで、ローカルおよびクラウドAIプロバイダーに接続し、自分のファイルをインデックス化してRAG対応チャットに利用でき、作業フォルダーで外部コーディングエージェントCLIを起動できます。
+- 1つのAIプロバイダーに縛られる代わりに、Askimoは1つのデスクトップアプリに自分のAPIキーやOllamaなどのローカルサーバーを組み込み、自分のドキュメントやコードのフォルダーを指定して回答時に検索させ、必要に応じてClaude Codeのような別のエージェントツールにコーディング作業を任せられます。これらすべてをアカウント登録なしで行えます。
+- MCP（Model Context Protocol）ツール接続、複数ステップの「Plans」、任意の音声入力と音声出力、スクリプティングやCI/CD向けのドキュメント化されたCLIを提供
+- 現行の「Individual」エディションは無料。有料の「Team Edition」は発表されているが、2026年12月23日に読み取った価格ページでは、まだ計画中として掲載され、価格は「TBD」とされている
+- Askimo自身の[ホームページ](https://askimo.chat)では、単一のAIプロバイダー向けのチャットウィンドウではなく、マルチプロバイダー対応のチャットクライアントにファイル検索、外部コーディングエージェント、自動化機能を組み合わせた単一のデスクトップアプリとして位置づけられています。
+- 中核的な考え方：内蔵のローカルモデル、セルフホストのローカルバックエンド、クラウドプロバイダーのいずれとも、アプリを切り替えずにプロバイダーだけを切り替えて利用できる単一のデスクトップインストール（[ホームページ](https://askimo.chat)および[ドキュメント](https://askimo.chat/docs/)による）
+- macOS、Windows、Linux向けのデスクトップアプリとして提供され、さらにスクリプティング、CI/CDパイプライン、DevOpsタスク向けにドキュメント化されたコマンドラインインターフェースも用意されている（ドキュメントによる）
+- インターフェース言語：ホームページには、英語、ベトナム語、日本語、韓国語、中国語、ドイツ語、スペイン語、フランス語、ポルトガル語が挙げられている
+- プロジェクトの活動状況（2026年12月23日に読み取ったGitHub APIによる）：${ST.ja('askimo')}スター。v1.5.0（2026年9月9日）からv1.5.6（2026年12月5日）まで7回のリリース。直近のコミットは2026年12月23日。90日以内のため、更新停止の警告は適用されない
+- 開発者：[Aboutページ](https://askimo.chat/about/)にはHai Nguyen氏が作者兼リードデベロッパーとして記載されている。読み取ったどのページにも会社などの法人名は記載されていない（「プライバシーとデータ処理」を参照）
+- Askimoではないもの：Askimoは外部コーディングエージェント自体を実行するわけではありません。[公式ドキュメント](https://askimo.chat/docs/desktop/agents/)によれば、選択したエージェントCLIを別プロセスとして起動し、その出力をストリーミングで返すだけで、エージェントの挙動自体を再実装しているわけではありません
+- 機密ファイルやクラウドプロバイダーに対してAskimoを使う前に、下記の[プライバシーとデータ処理](#askimo-privacy)で、Askimoが収集すると述べているものと述べていないものを確認してください。
+- [askimo.chat/docs](https://askimo.chat/docs/)、[ホームページ](https://askimo.chat)、[GitHubのREADME](https://github.com/askimo-ai/askimo)（いずれも2026年12月23日に読み取った）によると、単純なチャット以外のAskimoの機能は次のグループに分けられます。
+- **Providers（プロバイダー）** — ユーザーは1つ以上のAIプロバイダーを設定できます。内蔵のローカルモデル（[Local LLMガイド](https://askimo.chat/docs/desktop/providers/localllm/)によれば、Askimoがllama-serverバイナリをダウンロードし、Hugging FaceのGGUFモデルを実行する）、ローカルバックエンド（Ollama、LM Studio、LocalAI、Docker AI、またはOpenAI互換の任意のエンドポイント。READMEには例としてOpenRouter、Groq、DeepSeek、セ
+- **Projects（RAG）** — ユーザーがドキュメントやコードのフォルダーをAskimoに指定すると（READMEにはWebのURLも挙げられている）、そのコンテンツをローカルでインデックス化します（セキュリティページにはApache Luceneとjvectorが挙げられており、埋め込みはデバイス上で処理される）。これにより、チャットの回答はモデルの学習データだけに頼るのではなく、取得した断片を引用できるようになります
+- **Agents（エージェント）** — ユーザーは外部コーディングCLIと作業フォルダーを選択します。AgentsガイドにはClaude Code、Codex CLI、Antigravity CLIが挙げられ、それぞれ個別に認証されます（Claude CodeはAnthropicアカウントまたは`claude login`、Codex CLIはAskimoに追加するOpenAIのAPIキー、Antigravity CLIはAskimo自体のGeminiプロバイダーと共有するGemini APIキー）。READMEにはGitHub Copilot CLIも挙げられていますが、2026年12月2
+- **Skillsライブラリ** — Agentsガイドによれば、スキルは`SKILL.md`ファイルを含むフォルダーで、`~/.askimo/<profile>/skills/`に保存され、UIで作成するか、GitHubリポジトリまたはZIPアーカイブからインポートできます。READMEによれば、一度定義したスキルは対応する各エージェント自身のスキルフォルダーに展開されるため、同じ定義をエージェントCLI間で再利用できます
+- **MCP統合** — stdioまたはHTTP経由のModel Context Protocol接続（READMEによる）で、ドキュメントでは、GitHub、データベース、API、実世界のツールに到達できるものとして説明されています
+- **PlansとRecipes** — ホームページでは、Plansはプロンプトを連鎖させて順番に実行するワークフローで、組み込みテンプレートとPDFまたはWordへのエクスポートを備えると説明されています。ドキュメントの目次では、Recipesはプロンプトとコマンドを組み合わせた自動化チェーンと説明されています
+- **音声、Web検索、スクリプト** — 任意の音声入力と読み上げ（デフォルトでは無効。下記のプライバシーを参照）、READMEに挙げられたバックエンド（DuckDuckGo、Brave Search API、Tavily、Serply、セルフホストのSearxNG）によるWeb検索、Python、Bash、JavaScriptのスクリプトランナー（READMEによる）
+- Askimoの公式Agentsガイドは、このバージョンのエージェントは承認をバイパスした状態で実行され、ファイルの読み書きやシェルコマンドの実行を、確認を求めずに作業が完了するまで繰り返すと警告しており、信頼できる作業フォルダーでのみエージェントを実行するよう勧めています。
+- **Askimoは、対応する各OSで1つのインストーラーをダウンロードするだけでインストールできます。** macOSではDMG、WindowsではMSI、Linuxでは.debパッケージが用意されています（2026年12月23日に読み取ったOSごとのインストールガイドによる）。
+- DMG、[macOSガイド](https://askimo.chat/docs/desktop/installation/macos/)を参照
+- MSI、[Windowsガイド](https://askimo.chat/docs/desktop/installation/windows/)を参照
+- .deb、[Linuxガイド](https://askimo.chat/docs/desktop/installation/linux/)を参照
+- Universal JAR、Javaが必要（注記を参照）
+- macOS 11、Windows 10、Ubuntu 20.04またはDebian 11
+- ディスク200 MB（ガイド）、RAM 50〜300 MB（README）
+- macOS「Open Anyway」、Windows SmartScreen「More info」
+- 現行バージョンは**1.5.6**で、[github.com/askimo-ai/askimo/releases](https://github.com/askimo-ai/askimo/releases)によれば2026年12月5日に公開されました（2026年12月23日に読み取った）。同日に読み取ったページ間で、2つの要件が食い違っています。macOSガイドはmacOS 10.15以降としていますが、ダウンロードページとREADMEはmacOS 11としています。またJARの代替手段は、ダウンロードページではJava 21以降、LinuxガイドとWindowsガイドではJava 25以降が
+- Askimoのプロバイダーガイドには、2つのローカル経路が説明されています。PromptQuorumは2026年12月23日に両方のガイドを読み取りましたが、どちらの設定もインストールや実行はしていません。以下の手順と既定値はガイドの記載どおりです。
+- **Ollama** — [Ollamaガイド](https://askimo.chat/docs/desktop/providers/ollama/)によれば、Ollamaをインストールしてサービスを起動し、モデルをpullします。するとAskimoがローカルサーバーを自動検出し、インストール済みのモデルを一覧表示して、「Test Connection」ボタンを表示します。既定のエンドポイントは`http://localhost:11434`で、リモートのOllamaサーバーはポート11434の自身のアドレスを使います
+- **Ollamaの設定** — ガイドには、既定の接続タイムアウトが120秒であることと、モデルを選択したときの任意の自動pullが記載されています
+- **内蔵のローカルモデル** — [Local LLMガイド](https://askimo.chat/docs/desktop/providers/localllm/)によれば、エンジンをオンにするとAskimoがOS向けのllama-serverバイナリをダウンロードし、モデルはアプリ内でHugging Faceから検索・ダウンロードします（任意のGGUFチャットモデル）。OllamaやLM Studio、LocalAIを別途インストールする必要はなく、ガイドによれば、使われていないプロセスは数分後にアンロードされてRAMが解放されます
+- **ハードウェア** — どちらのガイドも固定の要件は示していません。Ollamaガイドは、性能はマシンに依存すると述べ、速度のためにGPUを勧めています
+- llama-serverバイナリとHugging Faceのモデルのダウンロードには一度インターネット接続が必要です。ガイドによれば、ダウンロード済みのモデルをローカルバックエンドでチャットする際には不要です。
+- [askimo.chat/security](https://askimo.chat/security/)（2026年12月23日に読み取った）によると、Askimoはほぼすべてをユーザー自身のマシン上に保持するツールであると自ら説明しています。
+- AskimoはAPIキー、会話、ドキュメント、個人情報を**収集しない**、そしてユーザーデータを収集する**バックエンドサーバーを一切運用していない**と述べています
+- 初回起動時に、アプリのバージョンとOSファミリー（例：「macOS」）のみを含む**匿名のインストール計測用の1回限りのping**が送信されます。このpingは無効化できず、デバイスIDやIPアドレスは保持されないとされています
+- 任意の**使用状況分析はデフォルトで無効**です。ユーザーが有効化した場合、プロバイダーの種類やRAGが有効かどうかなどの匿名の機能利用信号が送信されますが、設定で再度無効化できます
+- すべてのローカルデータは`~/.askimo`以下に置かれ、**クラウド同期はありません**。APIキーはOSのキーチェーン（またはAES-256-GCMによるフォールバック）、チャット履歴はローカルのSQLiteデータベース、RAGインデックスはApache Luceneとjvectorで構築、設定はローカルのYAMLファイルに保存されます
+- Projects（RAG）については、インデックス化と埋め込みはデバイス上で実行されます。セキュリティページでは、質問先のAIプロバイダーに送信されるのは関連する取得済みの断片のみであり、ドキュメント全体は送信されないとされています
+- **クラウドプロバイダー**（OpenAI、Anthropic、Gemini、xAI）に送信されたプロンプトとコンテキストは、そのプロバイダー自身のプライバシーポリシーに従ってそのプロバイダーから見える状態になります。Askimoの「local-first」という主張はAskimo自体に適用されるものであり、選択したクラウドプロバイダーがリクエストをどう扱うかには及びません
+- 音声はデフォルトで無効です。[音声ガイド](https://askimo.chat/docs/desktop/voice/)によれば、音声認識にOpenAIを選ぶと録音した音声がOpenAIに送信され、音声合成にOpenAIを選ぶとAIの応答テキストが送信されます。ローカルの選択肢（Askimo内またはユーザーが運用するサーバー上のWhisper、Piper、システム音声）では、音声はユーザーのマシンまたはネットワーク内にとどまります
+- セキュリティページには、この設計では防げないものも挙げられています。ユーザー権限で動くマルウェア、送信後にプロバイダーがデータをどう扱うか、信頼できないプラグイン、ロック解除済みのデバイスに物理的にアクセスできる人物です
+- 2026年12月23日に読み取った[Terms](https://askimo.chat/terms/)、[About](https://askimo.chat/about/)、[Contact](https://askimo.chat/contact/)の各ページには「Askimo」の名称と、Aboutページに作者兼リードデベロッパーとしてHai Nguyen氏が記載されていますが、法人名、住所、国は記載されていません。Termsの目次には「Governing Law」の項目がありますが、その本文はページ上にありませんでした。GitHub組織のプロフィールには所在地として「United St
+- Askimoの現行製品であるIndividualエディションは無料で、2つ目の有料ティアは発表されているもののまだ提供されていません。
+- ライセンス：[AGPL-3.0](https://github.com/askimo-ai/askimo)（GitHubリポジトリのライセンスファイルによる）。[価格ページ](https://askimo.chat/pricing/)によれば、コアエンジンとIndividualエディションはAGPLv3のままで、Team Editionのコラボレーションおよび同期基盤はプロプライエタリになるとされています
+- 利用規約（ページには「Last updated: October 4, 2026」と表示）：ページによれば、ソースコードのコピー、変更、配布、セルフホストにはTermsではなくAGPLv3が適用され、Termsは公式ビルド、ウェブサイト、フォーラムに適用されます。サービスは現状のまま提供され、利用者は16歳以上（デジタル同意年齢がそれより高い場合はその年齢）である必要があり、特にエージェントがファイルを変更したりコマンドを実行したりする場合は、AIの出力を確認する責任を負います。これはAskimoのページの記載を要約したもので、法的助言ではありません
+- Individualエディション：無料でアカウント登録不要。Askimo自体が明示する使用上限はありません。AI利用コストはユーザーが提供するプロバイダーのAPIキーに応じて発生するか、Ollamaのようなローカルバックエンドを使う場合は無料になります
+- Team Edition：2026年12月23日に読み取った価格ページでは、まだ計画中（2026年後半）と記載され、共有ナレッジベース、共有プロンプトライブラリ、ロールベースのアクセス制御、プロバイダーの一元設定、監査ログ、任意の暗号化クラウド同期、セルフホスト展開が追加される予定です。価格は「TBD / seat / month」とのみ記載され、PromptQuorumは読み取ったページに提供開始の告知を見つけられませんでした
+- 2026年12月23日に読み取ったTerms、About、Contact、Security、Pricingの各ページには、法人名、登録住所、本社所在地は記載されていません。フッターには「Copyright © 2026 Askimo」とあります。
+- Askimoが適しているかどうかは、単一のバックエンド専用クライアントではなく、ローカルとクラウドの両方のプロバイダーを横断する単一のデスクトップアプリを求めているかどうかによります。
+- Ollamaを別途インストールせずに使えるローカルモデルの経路が欲しい（Local LLMガイドによれば、llama-serverとHugging FaceのGGUFモデル）
+- 日本語のインターフェースを備えた、無料でAGPL-3.0、アカウント不要のデスクトップアプリが欲しい
+- エージェントランナーがファイルの書き込みやシェルコマンドの実行の前に確認することが必要。Askimo自身のドキュメントでは、エージェントは承認をバイパスして実行されるとされている
+- 製品の背後に明示された法人や法的管轄が必要。2026年12月23日に読み取ったページには見当たらなかった（Contactページにはサポート用メール、問い合わせフォーム、GitHub Issuesが記載されている）
+- 今すぐTeam Editionの機能（共有ナレッジベース、監査ログ）が具体的に必要。このティアは発表されているが、2026年12月23日時点ではまだ計画中とされていた
+- Askimoは、ローカルとクラウドの両方のAIプロバイダーに接続できる複数のデスクトップチャットクライアントのひとつです。以下の要約は、PromptQuorumが2026年12月23日に読み取った各プロジェクトのREADMEまたはリリースノートの記載を言い換えたもので、実機での比較ではありません。全カタログは[Local AI Directory](/ja/directory)を参照してください。
+- **[Cherry Studio](https://cherryai.com)** — [GitHubのREADME](https://github.com/CherryHQ/cherry-studio)によれば、Windows、macOS、Linux向けのアプリで、Community EditionはAGPL-3.0（商用ライセンスは別途提供）。OllamaとLM Studio、MCPサーバー、ナレッジベース、独自のワークスペースとツール権限を持つ組み込みエージェントに対応します。PromptQuorumは、そのREADMEにClaude Code、Codex CLI、Antigravity
+- **[AnythingLLM](https://anythingllm.com)** — [GitHubのREADME](https://github.com/Mintplex-Labs/anything-llm)によれば、MITライセンスで、Mac、Windows、Linux向けのデスクトップ版、内蔵のローカルLLMエンジン、引用付きのドキュメントチャット、組み込みAIエージェント、MCP互換を備えます。マルチユーザー対応はDocker版のみとされています。そのため、AskimoのIndividualエディションが機能として挙げていない、マルチユーザーでセルフホストのドキュメントチャットによ
+- **[Chatbox](https://chatboxai.app)** — [GitHubのREADME](https://github.com/chatboxai/chatbox)によれば、Windows、Mac、Linux向け（およびWeb版）のデスクトップクライアントで、Community EditionはGPLv3でオープンソース化されており、Ollamaに対応します。2026年12月23日に読み取ったリリースノートには、MCPサーバーとナレッジベースへの言及があります。PromptQuorumは、READMEとそれらのリリースノートに外部コーディングエージェントのランナーを見つけら
+- これはデスクトップ向けマルチプロバイダー型チャットクライアントの網羅的なリストではありません。Askimo自身のディレクトリエントリーを含む、定期的に更新される全カタログは[Local AI Directory](/ja/directory)を参照してください。
+- いいえ。2026年12月23日に読み取ったホームページとTermsによれば、デスクトップアプリとCLIにアカウントは不要です。ユーザーはクラウドモデル用の自分のプロバイダーAPIキーを提供するか、Ollamaなどのローカルバックエンドまたは内蔵のローカルモデルを指定するだけで、登録手続きは不要です。GitHub、Google、Microsoftでのサインインはコミュニティフォーラムでのみ挙げられています。
+- 使用するすべてのプロバイダーがローカル（内蔵のローカルモデルや、Ollama、LM Studio、LocalAI、Docker AIなどのセルフホストバックエンド）で、llama-serverバイナリとモデルが事前にダウンロードされている場合のみ可能です。クラウドプロバイダー（OpenAI、Anthropic、Gemini、xAI）を使用する場合はインターネット接続が必要で、そのリクエストはプロバイダーに送信されます。
+- いいえ。Askimo自身のドキュメントによれば、別途インストール・認証されたCLI（Claude Code、Codex CLI、Antigravity CLI）をサブプロセスとして選択した作業フォルダーで起動し、その出力をストリーミングで返すだけで、エージェントを自ら再実装してはいません。Agentsガイドによれば、実行は承認をバイパスした状態で進みます。
+- 現行のIndividualエディションは無料で、アカウント登録も不要、Askimo自体が明示する使用上限もありません。有料のTeam Editionは発表されていますが、2026年12月23日に読み取った価格ページでは、まだ計画中とされ、価格は「TBD / seat / month」と記載されていました。
+- AskimoをOllamaに接続するにはどうしますか？
+- Askimoの公式Ollamaガイド（2026年12月23日に読み取った）によれば、Ollamaをインストールしてサービスを起動し、モデルをpullします。Askimoがローカルサーバーを自動検出し、「Test Connection」ボタンが表示されます。既定のエンドポイントはhttp://localhost:11434で、リモートサーバーはポート11434の自身のアドレスを使います。PromptQuorumはこの設定を実行していません。
+- Askimoはどのオペレーティングシステムに対応していますか？
+- ホームページによれば、macOS、Windows、Linuxです。ダウンロードページの最小バージョンはmacOS 11、Windows 10、Ubuntu 20.04またはDebian 11ですが、macOSのインストールガイドはmacOS 10.15以降としているため、お使いのMac向けのインストーラーはリリースページで確認するとよいでしょう。インストーラーはDMG、MSI、.debパッケージで、代替としてUniversal JARがあります。
+- 2026年12月23日に読み取ったGitHub APIでは、直近のコミットは2026年12月23日、最新リリースのv1.5.6は2026年12月5日に公開されていました。このプロジェクトは2026年9月9日（v1.5.0）から12月5日（v1.5.6）までの間に7回のリリースを公開しています。
+- Askimoをローカル・クラウド両対応プロバイダー、ファイル検索、エージェント、Plans、音声、MCPツールを備えたデスクトップAIチャットアプリとして説明する公式ホームページ。インターフェース言語を掲載。
+- Providers、Projects（RAG）、Agents、MCP統合、Recipes、Plans、音声、CLIを網羅する機能インデックス。
+- AskimoがClaude Code、Codex CLI、Antigravity CLIをサブプロセスとして起動する方法、自動承認オプション、Skillsライブラリ、承認に関する警告を説明。
+- https://askimo.chat/docs/desktop/providers/ollama/
+- AskimoをOllamaに接続する手順、既定のエンドポイント、タイムアウト、ハードウェアに関する注記。
+- https://askimo.chat/docs/desktop/providers/localllm/
+- 内蔵のローカルモデル、すなわちllama-serverバイナリとHugging FaceのGGUFモデルのダウンロードを説明。
+- https://askimo.chat/docs/desktop/voice/
+- 音声認識と音声合成の選択肢と、そのうちOpenAIにデータを送るものを記載。
+- どのデータがローカルに保持されるか、インストールpingが何を送信するか、APIキーとRAGインデックスの保存方法、設計が防げないものを記載。
+- 無料のIndividualエディション、発表済みのTeam Edition、AGPLv3のままの部分を説明。
+- https://askimo.chat/terms/
+- AGPLv3との関係、年齢要件、免責事項、目次の項目を記載。
+- https://askimo.chat/about/
+- 作者兼リードデベロッパーを記載。法人名や所在地の記載はない。
+- https://askimo.chat/download/
+- OSごとのインストーラー形式、最小OSバージョン、初回起動時の注意を記載。
+- 正規のソースコードリポジトリ：README、AGPL-3.0ライセンスファイル、スター数、コミット履歴。
+- v1.5.6（2026年12月5日公開）と過去のリリースを掲載。2026年12月23日に読み取った。
+- https://github.com/CherryHQ/cherry-studio
+- Cherry Studioの要約に使ったREADME：対応プラットフォーム、機能、Community Editionのライセンス。
+- https://github.com/Mintplex-Labs/anything-llm
+- AnythingLLMの要約に使ったREADME：MITライセンス、デスクトップ版、エージェント、MCP互換。
+- https://github.com/chatboxai/chatbox
+- Chatboxの要約に使ったREADMEとリリース：GPLv3のCommunity Edition、対応プラットフォーム、Ollama対応。
+- [MyAgentsレビュー](/ja/power-local-llm/myagents-review) — Askimoと同じく、既存のエージェントランタイムを再実装せずに起動するデスクトップのエージェントワークベンチ。
+- Askimo 点评：支持本地与云端模型的桌面 AI 聊天客户端
+- Askimo 点评：本地 + 云端 AI 桌面聊天客户端
+- Askimo（[askimo.chat](https://askimo.chat)，源代码位于 [github.com/askimo-ai/askimo](https://github.com/askimo-ai/askimo)）是一款面向 macOS、Windows 和 Linux 的免费开源（AGPL-3.0）桌面聊天客户端。它可以连接内置的本地模型和 Ollama、LM Studio 等本地后端，也可以连接 OpenAI、Anthropic、Google Gemini 等云端提供商，支持用户对自己的文件和代码建立索引以实现检索增强（RAG）聊天（"Projects"），还可以在选定的工作
+- Askimo 点评：免费开源（AGPL-3.0）桌面 AI 聊天应用，支持 macOS、Windows、Linux，可连接 Ollama、LM Studio、云端模型，并提供 RAG 与智能体 CLI。
+- **Askimo 是一款免费开源（AGPL-3.0）的桌面聊天客户端，支持 macOS、Windows 和 Linux。它可连接内置本地模型、Ollama、LM Studio 以及 OpenAI 等云端提供商，无需账号。** 它能为用户的文件建立 RAG 检索索引，并可启动编码智能体 CLI。
+- 许可证：AGPL-3.0，依据 GitHub 仓库中的许可证文件（于 2026 年 12 月 23 日读取）
+- GitHub：${ST.zh('askimo')} 颗星，最新版本为 v1.5.6（2026 年 12 月 5 日发布），最近一次提交在 2026 年 12 月 23 日（依据于 2026 年 12 月 23 日读取的 GitHub API）
+- 可将用户自己的文件和代码索引为"Projects"以用于检索增强聊天，据 Askimo 安全页面，嵌入计算在设备端完成
+- 将 Askimo 连接到 Ollama 或内置模型
+- 支持 MCP（模型上下文协议）工具连接、多步骤的"Plans"、可选的语音输入与输出，并提供用于脚本编写和 CI/CD 的文档化 CLI
+- 当前的"Individual"版免费；付费的"Team Edition"已宣布推出，但在 2026 年 12 月 23 日读取的定价页面上仍列为计划中，价格为"TBD"
+- 以 macOS、Windows、Linux 桌面应用形式发布，并提供一个文档化的命令行界面，用于脚本编写、CI/CD 流水线和 DevOps 任务（据文档）
+- 界面语言：主页列出英语、越南语、日语、韩语、中文、德语、西班牙语、法语和葡萄牙语
+- 项目活跃度（据于 2026 年 12 月 23 日读取的 GitHub API）：${ST.zh('askimo')} 颗星；从 v1.5.0（2026 年 9 月 9 日）到 v1.5.6（2026 年 12 月 5 日）共发布七个版本；最近一次提交在 2026 年 12 月 23 日。这在 90 天之内，因此不适用项目停更警告
+- 背后是谁：[关于页面](https://askimo.chat/about/)列出 Hai Nguyen 为创建者和主要开发者；读取的页面均未标明公司主体（参见"隐私与数据处理"）
+- 它不是什么：Askimo 本身并不运行外部编码智能体——根据[其官方文档](https://askimo.chat/docs/desktop/agents/)，它只是将选定的智能体 CLI 作为独立子进程启动并回传其输出，而不是自行重新实现智能体的行为
+- 根据 [askimo.chat/docs](https://askimo.chat/docs/)、[主页](https://askimo.chat)和 [GitHub README](https://github.com/askimo-ai/askimo)（均于 2026 年 12 月 23 日读取），Askimo 除了普通聊天之外的功能分为以下几组。
+- **Providers（提供商）** —— 用户可以配置一个或多个 AI 提供商：内置本地模型（据 [Local LLM 指南](https://askimo.chat/docs/desktop/providers/localllm/)，Askimo 会下载 llama-server 二进制文件并运行来自 Hugging Face 的 GGUF 模型）、本地后端（Ollama、LM Studio、LocalAI、Docker AI，或任何兼容 OpenAI 的端点；README 以 OpenRouter、Groq、DeepSeek 和自托管 vLLM 为例），或云端 API（OpenAI、An
+- **Projects（RAG）** —— 用户将 Askimo 指向一个文档或代码文件夹（README 还提到网页 URL）；它会在本地为内容建立索引（安全页面提到使用 Apache Lucene 和 jvector，嵌入在设备端完成），使聊天回答能够引用检索到的片段，而不只是依赖模型的训练数据
+- **Agents（智能体）** —— 用户选择一个外部编码 CLI 和一个工作文件夹。Agents 指南列出 Claude Code、Codex CLI 和 Antigravity CLI，每种都分别进行身份验证（Claude Code 需要 Anthropic 账号或 `claude login`；Codex CLI 需要在 Askimo 中添加的 OpenAI API 密钥；Antigravity CLI 需要与 Askimo 自身 Gemini 提供商共用的 Gemini API 密钥）；README 还提到 GitHub Copilot CLI，而 2026 年 12 月 23 日读取
+- **Skills 库** —— 据 Agents 指南，技能是包含 `SKILL.md` 文件的文件夹，存放在 `~/.askimo/<profile>/skills/` 下，可在界面中创建，或从 GitHub 仓库或 ZIP 压缩包导入；README 说明，一次定义的技能会被写入每个受支持智能体自己的技能文件夹，因此同一套定义可在不同智能体 CLI 之间复用
+- **MCP 集成** —— 通过 stdio 或 HTTP 建立的模型上下文协议连接（据 README），文档将其描述为可以触达 GitHub、数据库、API 和现实世界的工具
+- **Plans 与 Recipes** —— 主页将 Plans 描述为按顺序执行的链式提示词工作流，带有内置模板并可导出为 PDF 或 Word；文档目录将 Recipes 描述为结合提示词与命令的自动化链
+- **语音、网页搜索与脚本** —— 可选的听写和朗读（默认关闭，见下文隐私部分）、通过 README 列出的后端（DuckDuckGo、Brave Search API、Tavily、Serply 或自托管 SearxNG）进行网页搜索，以及用于 Python、Bash 和 JavaScript 的脚本运行器（据 README）
+- Askimo 的 Agents 指南警告说，此版本中的智能体在跳过批准的情况下运行：它们读取和写入文件、执行 shell 命令，并反复迭代直到完成任务，而不会请求确认；指南建议只在你信任的工作区中运行智能体。
+- **Askimo 在每个受支持的操作系统上都只需下载一个安装程序即可完成安装**——macOS 为 DMG，Windows 为 MSI，Linux 为 .deb 软件包，依据各操作系统的安装指南，于 2026 年 12 月 23 日读取。
+- DMG，见 [macOS 安装指南](https://askimo.chat/docs/desktop/installation/macos/)
+- MSI，见 [Windows 安装指南](https://askimo.chat/docs/desktop/installation/windows/)
+- .deb，见 [Linux 安装指南](https://askimo.chat/docs/desktop/installation/linux/)
+- Universal JAR；需要 Java（见备注）
+- macOS 11、Windows 10、Ubuntu 20.04 或 Debian 11
+- 磁盘 200 MB（指南）；内存 50-300 MB（README）
+- macOS "Open Anyway"；Windows SmartScreen "More info"
+- 当前版本为 **1.5.6**，据 [github.com/askimo-ai/askimo/releases](https://github.com/askimo-ai/askimo/releases)，于 2026 年 12 月 5 日发布（2026 年 12 月 23 日读取）。当天读取的页面在两项要求上不一致：macOS 指南写的是 macOS 10.15 或更高版本，而下载页和 README 写的是 macOS 11；JAR 备用方式在下载页上需要 Java 21 或更高版本，在 Linux 和 Windows 指南中则需要 Java 25 或更高版本。Windows 指南称，由于应
+- 将 Askimo 连接到 Ollama 或内置模型
+- Askimo 的提供商指南介绍了两条本地路径。PromptQuorum 于 2026 年 12 月 23 日读取了这两份指南，没有安装或运行其中任何一种设置，因此下面的步骤和默认值均照指南所述。
+- **Ollama** —— 据 [Ollama 指南](https://askimo.chat/docs/desktop/providers/ollama/)，先安装 Ollama、启动其服务并拉取一个模型；Askimo 随后会自动检测本地服务器、列出已安装的模型，并提供"Test Connection"按钮。默认端点是 `http://localhost:11434`；远程 Ollama 服务器使用其自己的地址和 11434 端口
+- **Ollama 设置** —— 指南列出默认连接超时为 120 秒，以及选择模型时可选的自动拉取
+- **内置本地模型** —— 据 [Local LLM 指南](https://askimo.chat/docs/desktop/providers/localllm/)，开启该引擎后，Askimo 会为当前系统下载 llama-server 二进制文件，并在应用内从 Hugging Face 搜索和下载模型（任何 GGUF 聊天模型）；无需另外安装 Ollama、LM Studio 或 LocalAI，指南称空闲进程会在几分钟后卸载以释放内存
+- **硬件** —— 两份指南都没有设定固定要求；Ollama 指南称性能取决于机器，并建议使用 GPU 以提高速度
+- 下载 llama-server 二进制文件和 Hugging Face 模型需要联网一次；据指南，在本地后端上与已下载的模型聊天则不需要联网。
+- 根据 [askimo.chat/security](https://askimo.chat/security/)（于 2026 年 12 月 23 日读取），Askimo 自称几乎所有内容都保留在用户自己的设备上。
+- 语音默认关闭。据[语音指南](https://askimo.chat/docs/desktop/voice/)，选择 OpenAI 做语音转文字会把录制的语音发送给 OpenAI，选择它做文字转语音会发送 AI 回复的文本；本地选项（Askimo 内或用户自己运行的服务器上的 Whisper、Piper 或系统语音）会把音频保留在用户的设备或网络内
+- 安全页面还列出了该设计无法防护的情形：以用户身份运行的恶意软件、提供商在收到数据之后如何处理数据、不受信任的插件，以及能够物理接触已解锁设备的人
+- 2026 年 12 月 23 日读取的 [Terms](https://askimo.chat/terms/)、[About](https://askimo.chat/about/) 和 [Contact](https://askimo.chat/contact/) 页面提到"Askimo"，并在 About 页面把 Hai Nguyen 列为创建者和主要开发者，但没有标明法律主体、地址或国家。Terms 的目录列有"Governing Law"一节，但该节正文未出现在页面上。GitHub 组织资料将所在地显示为"United States of America"；这是资料字段，不是公司的法律
+- Askimo 目前的产品——Individual 版——是免费的；第二个付费层级已宣布但尚不可用。
+- 许可证：[AGPL-3.0](https://github.com/askimo-ai/askimo)，依据 GitHub 仓库中的许可证文件。[定价页面](https://askimo.chat/pricing/)称，核心引擎和 Individual 版继续使用 AGPLv3，而 Team Edition 的协作与同步基础设施将是专有的
+- 服务条款（页面显示"Last updated: October 4, 2026"）：据该页面，源代码的复制、修改、分发和自托管适用 AGPLv3 而非这些条款；条款适用于官方构建、网站和论坛；服务按现状提供；用户须年满 16 岁（或所在地更高的数字同意年龄），并需自行核查 AI 输出，尤其是在智能体修改文件或执行命令时。这是对 Askimo 页面内容的概述，不构成法律意见
+- Team Edition：2026 年 12 月 23 日读取的定价页面仍将其描述为计划中（2026 年下半年），将新增共享知识库、共享提示词库、基于角色的访问控制、集中的提供商配置、审计日志、可选的加密云同步和自托管部署；其价格仅标注为"TBD / seat / month"，PromptQuorum 在读取的页面上没有找到上线公告
+- 2026 年 12 月 23 日读取的 Terms、About、Contact、Security 和 Pricing 页面均未标明法律主体、注册地址或总部所在地；页脚为"Copyright © 2026 Askimo"。
+- 你想要一条无需另外安装 Ollama 的本地模型路径（据 Local LLM 指南，使用 llama-server 加来自 Hugging Face 的 GGUF 模型）
+- 你想要一款免费、AGPL-3.0 许可、无需账号且提供中文界面的桌面应用
+- 你需要智能体运行器在写入文件或执行 shell 命令之前先询问——Askimo 自己的文档说明智能体在跳过批准的情况下运行
+- 你需要产品背后有明确标明的法律主体或司法管辖区——在 2026 年 12 月 23 日读取的页面上均未找到（Contact 页面列有支持邮箱、联系表单和 GitHub Issues）
+- 你今天就需要 Team Edition 的功能（共享知识库、审计日志）——该层级已宣布，但在 2026 年 12 月 23 日仍列为计划中
+- Askimo 是众多能够同时连接本地和云端 AI 提供商的桌面聊天客户端之一。以下摘要转述了 PromptQuorum 于 2026 年 12 月 23 日读取的各项目 README 或发布说明，并非实测比较。完整目录请参阅[本地 AI 目录](/zh/directory)。
+- **[Cherry Studio](https://cherryai.com)** —— 据其 [GitHub README](https://github.com/CherryHQ/cherry-studio)，这是一款面向 Windows、macOS 和 Linux 的应用，社区版采用 AGPL-3.0（另提供商业许可证），支持 Ollama 和 LM Studio、MCP 服务器、知识库，以及拥有各自工作区和工具权限的内置智能体。PromptQuorum 在该 README 中没有找到以子进程方式启动 Claude Code、Codex CLI 或 Antigravity CLI 的说明
+- **[AnythingLLM](https://anythingllm.com)** —— 据其 [GitHub README](https://github.com/Mintplex-Labs/anything-llm)，这是一款 MIT 许可的应用，提供适用于 Mac、Windows 和 Linux 的桌面版、内置本地 LLM 引擎、带引用的文档聊天、内置 AI 智能体和 MCP 兼容；多用户支持仅列在 Docker 版本中。因此它更适合多用户、自托管的文档聊天，而 Askimo 的 Individual 版并未把这一点列为功能。参见 [AnythingLLM 点评](/zh/power-
+- **[Chatbox](https://chatboxai.app)** —— 据其 [GitHub README](https://github.com/chatboxai/chatbox)，这是一款面向 Windows、Mac 和 Linux 的桌面客户端（另有网页版），社区版以 GPLv3 开源，支持 Ollama；2026 年 12 月 23 日读取的发布说明提到了 MCP 服务器和知识库。PromptQuorum 在 README 和这些发布说明中没有找到外部编码智能体运行器。
+- 不需要。据 2026 年 12 月 23 日读取的主页和 Terms，桌面应用和 CLI 都不要求账号；用户只需提供自己的提供商 API 密钥用于云端模型，或将其指向像 Ollama 这样的本地后端或内置本地模型，无需任何注册步骤。使用 GitHub、Google 或 Microsoft 登录仅列在社区论坛上。
+- 只有在使用的所有提供商都是本地的情况下才可以——即内置本地模型，或 Ollama、LM Studio、LocalAI、Docker AI 等自托管后端——并且 llama-server 二进制文件和模型已事先下载。使用云端提供商（OpenAI、Anthropic、Gemini、xAI）需要互联网连接，并会将请求发送给该提供商。
+- 不会。根据 Askimo 自己的文档，它只是在选定的工作文件夹中以子进程方式启动单独安装并完成身份验证的 CLI（Claude Code、Codex CLI 或 Antigravity CLI），并回传其输出——它并不会自行重新实现该智能体。Agents 指南说明运行时会跳过批准。
+- 目前的 Individual 版免费，无需账号，Askimo 本身也未声明任何使用上限。付费的 Team Edition 已宣布推出，但在 2026 年 12 月 23 日读取的定价页面上仍被描述为计划中，价格标注为"TBD / seat / month"。
+- 据 Askimo 的 Ollama 指南（2026 年 12 月 23 日读取），先安装 Ollama、启动其服务并拉取一个模型；Askimo 会自动检测本地服务器并提供"Test Connection"按钮。默认端点是 http://localhost:11434，远程服务器使用其自己的地址和 11434 端口。PromptQuorum 没有运行这一设置。
+- 据主页，支持 macOS、Windows 和 Linux。下载页列出的最低版本为 macOS 11、Windows 10 以及 Ubuntu 20.04 或 Debian 11，而 macOS 安装指南写的是 macOS 10.15 或更高版本，因此建议对照发布页核对适合自己 Mac 的安装程序。安装程序为 DMG、MSI 和 .deb 软件包，另有 Universal JAR 作为备用方式。
+- 2026 年 12 月 23 日读取的 GitHub API 显示，最近一次提交在 2026 年 12 月 23 日，最新版本 v1.5.6 于 2026 年 12 月 5 日发布。该项目在 2026 年 9 月 9 日（v1.5.0）至 12 月 5 日（v1.5.6）之间共发布了七个版本。
+- 官方主页，将 Askimo 描述为一款具备本地与云端提供商、文件搜索、智能体、Plans、语音和 MCP 工具的桌面 AI 聊天应用；列出界面语言。
+- 涵盖 Providers、Projects（RAG）、Agents、MCP 集成、Recipes、Plans、语音和 CLI 的功能索引。
+- 说明 Askimo 如何以子进程方式启动 Claude Code、Codex CLI 或 Antigravity CLI、自动批准选项、Skills 库以及关于批准的警告。
+- https://askimo.chat/docs/desktop/providers/ollama/
+- 将 Askimo 连接到 Ollama 的设置步骤、默认端点、超时和硬件说明。
+- https://askimo.chat/docs/desktop/providers/localllm/
+- 介绍内置本地模型：llama-server 二进制文件和来自 Hugging Face 的 GGUF 模型下载。
+- https://askimo.chat/docs/desktop/voice/
+- 列出语音转文字和文字转语音的选项，以及其中哪些会向 OpenAI 发送数据。
+- 说明哪些数据保留在本地、安装 ping 会发送什么内容、API 密钥和 RAG 索引的存储方式，以及该设计无法防护的情形。
+- 介绍免费的 Individual 版、已宣布的 Team Edition，以及哪些部分继续使用 AGPLv3。
+- https://askimo.chat/terms/
+- 说明与 AGPLv3 的关系、年龄要求、免责声明以及目录中列出的各节。
+- https://askimo.chat/about/
+- https://askimo.chat/download/
+- 列出各操作系统的安装程序格式、最低系统版本和首次启动说明。
+- 官方源代码仓库：README、AGPL-3.0 许可证文件、星标数和提交历史。
+- 列出 v1.5.6（2026 年 12 月 5 日发布）及更早的版本，于 2026 年 12 月 23 日读取。
+- https://github.com/CherryHQ/cherry-studio
+- 用于 Cherry Studio 摘要的 README：平台、功能和社区版许可证。
+- https://github.com/Mintplex-Labs/anything-llm
+- 用于 AnythingLLM 摘要的 README：MIT 许可证、桌面版、智能体和 MCP 兼容。
+- https://github.com/chatboxai/chatbox
+- 用于 Chatbox 摘要的 README 和发布说明：GPLv3 社区版、平台和 Ollama 支持。
+- [AnythingLLM 点评](/zh/power-local-llm/anythingllm-review) —— 一款具备内置本地引擎和多格式文档聊天的开源 RAG 聊天客户端。
+- [MyAgents 点评](/zh/power-local-llm/myagents-review) —— 一款桌面智能体工作台，与 Askimo 一样启动现有的智能体运行环境，而不是重新实现它们。
+- مراجعة Askimo: عميل دردشة ذكاء اصطناعي لسطح المكتب مع نماذج محلية أو سحابية
+- Askimo ([askimo.chat](https://askimo.chat)، والكود المصدري على [github.com/askimo-ai/askimo](https://github.com/askimo-ai/askimo)) هو عميل دردشة مجاني ومفتوح المصدر (AGPL-3.0) لسطح المكتب يعمل على macOS وWindows وLinux. يتصل بنموذج محلي مدمج وبخوادم محلية مثل Ollama وLM Studio، وكذلك بمزودي خدمة سحا
+- مراجعة Askimo: عميل دردشة ذكاء اصطناعي لسطح المكتب، مجاني ومفتوح المصدر (AGPL-3.0)، على macOS وWindows وLinux، مع Ollama وLM Studio وRAG.
+- **Askimo عميل دردشة مجاني ومفتوح المصدر (AGPL-3.0) لسطح المكتب على macOS وWindows وLinux. يتصل بنموذج محلي مدمج وOllama وLM Studio ومزودين سحابيين مثل OpenAI، دون حاجة إلى حساب.** يفهرس ملفات المستخدم للبحث بتقنية RAG ويمكنه تشغيل واجهات سطر أوامر لوكلاء الترميز.
+- الرخصة: AGPL-3.0، وفق ملف الرخصة في مستودع GitHub (قُرئ في 23 ديسمبر 2026)
+- GitHub: ${ST.ar('askimo')} نجمة، وأحدث إصدار v1.5.6 (نُشر في 5 ديسمبر 2026)، وآخر commit في 23 ديسمبر 2026، وفق واجهة GitHub البرمجية (قُرئت في 23 ديسمبر 2026)
+- يمكنه فهرسة ملفات وأكواد المستخدم الخاصة ضمن Projects لتفعيل دردشة معتمدة على الاسترجاع، مع حساب عمليات التضمين على الجهاز وفق صفحة الأمان في Askimo
+- ربط Askimo بـ Ollama أو بالنموذج المدمج
+- بدلًا من الارتباط بمزود ذكاء اصطناعي واحد، يُعد Askimo تطبيق سطح مكتب واحدًا تُدخل فيه مفاتيح API الخاصة بك أو خادمًا محليًا مثل Ollama، وتوجّهه نحو مجلد يحتوي على وثائقك أو أكوادك الخاصة ليتمكن من البحث فيها عند الإجابة، ويمكنك اختياريًا أن تتركه يفوّض مهمة ترميز إلى أداة وكيل منفصلة مثل Claude Cod
+- اتصالات أدوات MCP (بروتوكول سياق النموذج)، وخطط Plans متعددة الخطوات، وإدخال وإخراج صوتي اختياريان، وواجهة سطر أوامر موثّقة للبرمجة النصية والتكامل والنشر المستمر (CI/CD)
+- مجاني في إصدار Individual الحالي؛ وتم الإعلان عن إصدار Team Edition مدفوع، لكنه ظل مدرجًا في صفحة الأسعار التي قُرئت في 23 ديسمبر 2026 على أنه مخطط له، وسعره TBD
+- يُقدَّم كتطبيق سطح مكتب لـ macOS وWindows وLinux، بالإضافة إلى واجهة سطر أوامر موثّقة للبرمجة النصية وخطوط أنابيب CI/CD ومهام DevOps، وفقًا للوثائق
+- لغات الواجهة: تذكر الصفحة الرئيسية الإنجليزية والفيتنامية واليابانية والكورية والصينية والألمانية والإسبانية والفرنسية والبرتغالية
+- نشاط المشروع وفق واجهة GitHub البرمجية (قُرئت في 23 ديسمبر 2026): ${ST.ar('askimo')} نجمة؛ وسبعة إصدارات من v1.5.0 (9 سبتمبر 2026) إلى v1.5.6 (5 ديسمبر 2026)؛ وآخر commit في 23 ديسمبر 2026. وهذا ضمن 90 يومًا، فلا ينطبق تحذير المشروع المتوقف
+- من يقف خلفه: تذكر [صفحة About](https://askimo.chat/about/) اسم Hai Nguyen بوصفه المنشئ والمطوّر الرئيسي؛ ولا تذكر أي من الصفحات المقروءة كيانًا تجاريًا (راجع الخصوصية ومعالجة البيانات)
+- ما لا يمثله: لا يُشغّل Askimo وكلاء الترميز الخارجيين بنفسه — وفقًا لـ[وثائقه الخاصة](https://askimo.chat/docs/desktop/agents/)، فإنه يُشغّل واجهة سطر أوامر الوكيل المختارة كعملية فرعية منفصلة ويبث مخرجاتها مرة أخرى، دون إعادة تنفيذ سلوك الوكيل بنفسه
+- وفقًا لـ[askimo.chat/docs](https://askimo.chat/docs/) و[الصفحة الرئيسية](https://askimo.chat) و[ملف README على GitHub](https://github.com/askimo-ai/askimo) (قُرئت جميعها في 23 ديسمبر 2026)، تنقسم ميزات Askimo بعد الدردشة العادية إلى هذه المجموعات.
+- **Providers (المزودون)** — يُعدّ المستخدم مزود ذكاء اصطناعي واحدًا أو أكثر: نموذج محلي مدمج (وفق [دليل Local LLM](https://askimo.chat/docs/desktop/providers/localllm/) ينزّل Askimo ملف llama-server التنفيذي ويشغّل نماذج GGUF من Hugging Face)، أو خادم محلي (Ollama أو LM Studio أو LocalAI أو Docker AI
+- **Projects (RAG)** — يوجّه المستخدم Askimo إلى مجلد يحتوي على وثائق أو أكواد (ويذكر README أيضًا عناوين URL على الويب)؛ فيقوم بفهرسة المحتوى محليًا (تذكر صفحة الأمان استخدام Apache Lucene وjvector، مع عمليات تضمين على الجهاز نفسه)، مما يتيح لإجابات الدردشة الاستشهاد بالأجزاء المسترجعة بدلًا من الاعت
+- **Agents (الوكلاء)** — يختار المستخدم واجهة سطر أوامر ترميز خارجية ومجلد عمل. يذكر دليل الوكلاء Claude Code وCodex CLI وAntigravity CLI، تُصادَق كل منها بشكل منفصل (حساب Anthropic أو تنفيذ `claude login` لـ Claude Code، ومفتاح API من OpenAI يُضاف داخل Askimo لـ Codex CLI، ومفتاح API من Gemini يُشارك
+- **مكتبة Skills** — وفق دليل الوكلاء، المهارة مجلد يحتوي على ملف `SKILL.md`، يُحفظ تحت `~/.askimo/<profile>/skills/`، ويُنشأ في الواجهة أو يُستورد من مستودع GitHub أو أرشيف ZIP؛ ويذكر README أن المهارة المعرَّفة مرة واحدة تُنقل إلى مجلد المهارات الخاص بكل وكيل مدعوم، ليمكن إعادة استخدام التعريفات نفس
+- **تكامل MCP** — اتصالات بروتوكول سياق النموذج عبر stdio أو HTTP (وفق README) تصفها الوثائق بأنها تصل إلى GitHub وقواعد البيانات وواجهات برمجة التطبيقات والأدوات الواقعية
+- **Plans وRecipes** — تصف الصفحة الرئيسية Plans بأنها موجّهات متسلسلة تُنفَّذ كسير عمل متتابع، مع قوالب مدمجة وتصدير إلى PDF أو Word؛ ويصف فهرس الوثائق Recipes بأنها سلاسل أتمتة تجمع بين الموجّهات والأوامر
+- **الصوت والبحث على الويب والنصوص البرمجية** — إملاء وقراءة بصوت عالٍ اختياريان (معطّلان افتراضيًا، راجع الخصوصية أدناه)، وبحث على الويب عبر الخوادم التي يذكرها README (DuckDuckGo وBrave Search API وTavily وSerply أو SearxNG مُستضاف ذاتيًا)، ومُشغِّل نصوص برمجية لـ Python وBash وJavaScript، وفق READM
+- يحذّر دليل الوكلاء في Askimo من أن الوكلاء في هذا الإصدار يعملون مع تجاوز الموافقات: فهم يقرؤون الملفات ويكتبونها وينفّذون أوامر الصدفة ويكررون العمل حتى تكتمل المهمة دون طلب تأكيد؛ وينصح الدليل بتشغيل الوكلاء فقط في مساحات عمل تثق بها.
+- **يتم تثبيت Askimo ببرنامج تثبيت واحد يُنزَّل على كل نظام تشغيل مدعوم** — ملف DMG على macOS، وبرنامج تثبيت MSI على Windows، وحزمة .deb على Linux، وفقًا لأدلة التثبيت الخاصة بكل نظام تشغيل (قُرئت في 23 ديسمبر 2026).
+- DMG، راجع [دليل macOS](https://askimo.chat/docs/desktop/installation/macos/)
+- MSI، راجع [دليل Windows](https://askimo.chat/docs/desktop/installation/windows/)
+- .deb، راجع [دليل Linux](https://askimo.chat/docs/desktop/installation/linux/)
+- Universal JAR؛ يتطلب Java (راجع الملاحظة)
+- الحد الأدنى للنظام (صفحة التنزيل)
+- macOS 11 أو Windows 10 أو Ubuntu 20.04 أو Debian 11
+- 200 MB قرص (الأدلة)؛ 50-300 MB ذاكرة (README)
+- macOS ‏Open Anyway؛ Windows SmartScreen ‏More info
+- الإصدار الحالي هو **1.5.6**، نُشر في 5 ديسمبر 2026 وفقًا لـ[github.com/askimo-ai/askimo/releases](https://github.com/askimo-ai/askimo/releases) (قُرئ في 23 ديسمبر 2026). تختلف الصفحات المقروءة في ذلك اليوم في متطلبين: يذكر دليل macOS الإصدار 10.15 أو أحدث بينما تذكر صفحة التنزيل وREADME الإصدار 11، 
+- ربط Askimo بـ Ollama أو بالنموذج المدمج
+- تصف أدلة المزودين في Askimo مسارين محليين. قرأت PromptQuorum الدليلين في 23 ديسمبر 2026 ولم تثبّت أيًا من الإعدادين ولم تشغّله، لذا فإن الخطوات والقيم الافتراضية أدناه كما تكتبها الأدلة.
+- **Ollama** — وفق [دليل Ollama](https://askimo.chat/docs/desktop/providers/ollama/)، ثبّت Ollama وشغّل خدمته ونزّل نموذجًا؛ ثم يكتشف Askimo الخادم المحلي تلقائيًا ويعرض النماذج المثبتة ويوفّر زر Test Connection. نقطة النهاية الافتراضية هي `http://localhost:11434`؛ ويستخدم خادم Ollama البعيد عنوانه ال
+- **إعدادات Ollama** — يذكر الدليل مهلة اتصال افتراضية قدرها 120 ثانية وخيارًا لتنزيل النماذج تلقائيًا عند اختيارها
+- **النموذج المحلي المدمج** — وفق [دليل Local LLM](https://askimo.chat/docs/desktop/providers/localllm/)، يؤدي تشغيل المحرك إلى أن ينزّل Askimo ملف llama-server التنفيذي لنظام التشغيل، ويجري البحث عن النماذج وتنزيلها من Hugging Face داخل التطبيق (أي نموذج دردشة بصيغة GGUF)؛ ولا حاجة إلى تثبيت Ollama أ
+- **العتاد** — لا يحدد أي من الدليلين متطلبًا ثابتًا؛ ويذكر دليل Ollama أن الأداء يعتمد على الجهاز ويوصي بوحدة GPU لزيادة السرعة
+- يحتاج تنزيل ملف llama-server التنفيذي ونماذج Hugging Face إلى اتصال بالإنترنت مرة واحدة؛ أما الدردشة مع نموذج نُزِّل مسبقًا على خادم محلي فلا تحتاج إليه، وفق الأدلة.
+- وفقًا لـ[askimo.chat/security](https://askimo.chat/security/) (قُرئت في 23 ديسمبر 2026)، يصف Askimo نفسه بأنه يحتفظ بمعظم البيانات تقريبًا على جهاز المستخدم نفسه.
+- عند أول تشغيل، تُرسَل **إشارة واحدة مجهولة لعد التثبيتات**، تحتوي فقط على إصدار التطبيق وعائلة نظام التشغيل (مثل macOS)؛ وتذكر الصفحة أن هذه الإشارة لا يمكن تعطيلها ولا تحتفظ بمعرّف الجهاز أو عنوان IP
+- تقع جميع البيانات المحلية تحت `~/.askimo` **دون أي مزامنة سحابية**: مفاتيح API في سلسلة مفاتيح نظام التشغيل (أو كبديل احتياطي باستخدام تشفير AES-256-GCM)، وسجل المحادثات في قاعدة بيانات SQLite محلية، وفهرس RAG المبني باستخدام Apache Lucene وjvector، والتفضيلات في ملف YAML محلي
+- الصوت معطّل افتراضيًا. وفق [دليل الصوت](https://askimo.chat/docs/desktop/voice/)، يؤدي اختيار OpenAI لتحويل الكلام إلى نص إلى إرسال الكلام المسجّل إلى OpenAI، ويؤدي اختياره لتحويل النص إلى كلام إلى إرسال نص ردّ الذكاء الاصطناعي؛ أما الخيارات المحلية (Whisper داخل Askimo أو على خادم يشغّله المستخدم، 
+- تذكر صفحة الأمان أيضًا ما لا يحمي منه التصميم: البرمجيات الخبيثة التي تعمل بصلاحيات المستخدم، وكيفية تعامل المزود مع البيانات بعد إرسالها، والإضافات غير الموثوقة، ومن يملك وصولًا ماديًا إلى جهاز مفتوح
+- تذكر صفحات [Terms](https://askimo.chat/terms/) و[About](https://askimo.chat/about/) و[Contact](https://askimo.chat/contact/) التي قُرئت في 23 ديسمبر 2026 اسم Askimo، وفي صفحة About اسم Hai Nguyen بوصفه المنشئ والمطوّر الرئيسي، لكنها لا تذكر كيانًا قانونيًا أو عنوانًا أو بلدًا. ويدرج فهرس صفحة Terms 
+- منتج Askimo الحالي، إصدار Individual، مجاني؛ وتم الإعلان عن مستوى مدفوع ثانٍ لكنه غير متاح بعد.
+- الرخصة: [AGPL-3.0](https://github.com/askimo-ai/askimo)، وفق ملف الرخصة في مستودع GitHub. وتذكر [صفحة الأسعار](https://askimo.chat/pricing/) أن المحرك الأساسي وإصدار Individual يبقيان تحت AGPLv3، بينما ستكون البنية التحتية للتعاون والمزامنة في Team Edition مملوكة
+- شروط الخدمة (تعرض الصفحة Last updated: October 4, 2026): وفق الصفحة، تحكم AGPLv3 وليس الشروط نسخ الكود المصدري وتعديله وتوزيعه واستضافته ذاتيًا؛ وتحكم الشروط الإصدارات الرسمية والموقع والمنتدى؛ وتُقدَّم الخدمة بحالتها الراهنة؛ ويجب ألا يقل عمر المستخدم عن 16 عامًا (أو سن الموافقة الرقمية إن كان أعلى
+- Team Edition: ما زالت صفحة الأسعار التي قُرئت في 23 ديسمبر 2026 تصفها بأنها مخطط لها (النصف الثاني من 2026)، وتضيف قواعد معرفة مشتركة ومكتبة موجّهات مشتركة وصلاحيات وصول مبنية على الأدوار وإعدادًا مركزيًا للمزودين وسجل تدقيق ومزامنة سحابية مشفّرة اختيارية ونشرًا مُستضافًا ذاتيًا؛ ولم يُذكر سعرها إلا
+- لا تذكر صفحات Terms وAbout وContact وSecurity وPricing التي قُرئت في 23 ديسمبر 2026 كيانًا قانونيًا أو عنوانًا مسجَّلًا أو مقرًا رئيسيًا؛ ويظهر في التذييل Copyright © 2026 Askimo.
+- كنت تريد مسار نموذج محلي لا يتطلب تثبيت Ollama بشكل منفصل (llama-server مع نماذج GGUF من Hugging Face، وفق دليل Local LLM)
+- كنت تريد تطبيق سطح مكتب مجانيًا برخصة AGPL-3.0 ودون حاجة إلى حساب
+- كنت تحتاج إلى أن يسأل مُشغِّل الوكلاء قبل كتابة الملفات أو تنفيذ أوامر الصدفة — تذكر وثائق Askimo نفسها أن الوكلاء يعملون مع تجاوز الموافقات
+- كنت تحتاج إلى كيان قانوني أو ولاية قضائية مذكورة بوضوح خلف المنتج — لم يُعثر على أيٍّ منهما في الصفحات المقروءة في 23 ديسمبر 2026 (وتذكر صفحة Contact بريدًا إلكترونيًا للدعم ونموذج تواصل وGitHub Issues)
+- كنت تحتاج اليوم على وجه التحديد إلى ميزات Team Edition (قواعد معرفة مشتركة، سجلات تدقيق) — ظل هذا المستوى مدرجًا على أنه مخطط له في 23 ديسمبر 2026
+- Askimo هو واحد من عدة عملاء دردشة لسطح المكتب يتصلون بمزودي ذكاء اصطناعي محليين وسحابيين على حد سواء. تعيد الملخصات أدناه صياغة ملف README أو ملاحظات الإصدار لكل مشروع كما قرأتها PromptQuorum في 23 ديسمبر 2026؛ وهي ليست مقارنات عملية. راجع [دليل الذكاء الاصطناعي المحلي](/ar/directory) للحصول على الك
+- **[Cherry Studio](https://cherryai.com)** — وفق [README على GitHub](https://github.com/CherryHQ/cherry-studio)، تطبيق لأنظمة Windows وmacOS وLinux بترخيص AGPL-3.0 للنسخة المجتمعية (مع ترخيص تجاري يُعرض بشكل منفصل)، يدعم Ollama وLM Studio وخوادم MCP وقواعد المعرفة ووكلاء مدمجين لهم مساحات عمل وصلاحيا
+- **[AnythingLLM](https://anythingllm.com)** — وفق [README على GitHub](https://github.com/Mintplex-Labs/anything-llm)، تطبيق مرخَّص بموجب MIT مع نسخة لسطح المكتب لأنظمة Mac وWindows وLinux، ومحرك LLM محلي مدمج، ودردشة وثائق مع استشهادات، ووكلاء ذكاء اصطناعي مدمجين، وتوافق مع MCP؛ ويُذكر دعم تعدد المست
+- **[Chatbox](https://chatboxai.app)** — وفق [README على GitHub](https://github.com/chatboxai/chatbox)، عميل لسطح المكتب لأنظمة Windows وMac وLinux (مع نسخة ويب) نسخته المجتمعية مفتوحة المصدر بترخيص GPLv3، ويدعم Ollama؛ وتذكر ملاحظات الإصدار التي قُرئت في 23 ديسمبر 2026 خوادم MCP وقواعد المعرفة. ولم ت
+- لا. وفق الصفحة الرئيسية وصفحة Terms اللتين قُرئتا في 23 ديسمبر 2026، لا يتطلب تطبيق سطح المكتب وواجهة سطر الأوامر أي حساب؛ يقدّم المستخدم مفاتيح API الخاصة به للنماذج السحابية، أو يوجّه Askimo إلى خادم محلي مثل Ollama أو إلى النموذج المحلي المدمج، دون أي خطوة تسجيل. ويُذكر تسجيل الدخول عبر GitHub أو
+- فقط إذا كان كل مزود مستخدَم محليًا — النموذج المحلي المدمج أو خادم مُستضاف ذاتيًا مثل Ollama أو LM Studio أو LocalAI أو Docker AI — وكان ملف llama-server التنفيذي والنماذج قد نُزّلت مسبقًا. ويتطلب استخدام مزود سحابي (OpenAI أو Anthropic أو Gemini أو xAI) اتصالًا بالإنترنت ويرسل ذلك الطلب إلى المزود.
+- لا. وفق وثائق Askimo نفسها، فإنه يُشغّل الواجهة المثبَّتة والمُصادَق عليها بشكل منفصل (Claude Code أو Codex CLI أو Antigravity CLI) كعملية فرعية داخل مجلد عمل محدد ويبث مخرجاتها مرة أخرى — ولا يُعيد تنفيذ الوكيل بنفسه. ويذكر دليل الوكلاء أن التشغيل يتم مع تجاوز الموافقات.
+- إصدار Individual الحالي مجاني، دون حساب، ودون أي حد استخدام يذكره Askimo نفسه. وتم الإعلان عن إصدار Team Edition مدفوع، لكنه ظل موصوفًا في صفحة الأسعار التي قُرئت في 23 ديسمبر 2026 بأنه مخطط له، وسعره TBD / seat / month.
+- كيف أربط Askimo بـ Ollama؟
+- وفق دليل Ollama في Askimo (قُرئ في 23 ديسمبر 2026)، ثبّت Ollama وشغّل خدمته ونزّل نموذجًا؛ يكتشف Askimo الخادم المحلي تلقائيًا ويوفّر زر Test Connection. نقطة النهاية الافتراضية هي http://localhost:11434، ويستخدم الخادم البعيد عنوانه الخاص على المنفذ 11434. ولم تُشغّل PromptQuorum هذا الإعداد.
+- ما أنظمة التشغيل التي يدعمها Askimo؟
+- macOS وWindows وLinux، وفق الصفحة الرئيسية. تذكر صفحة التنزيل حدًا أدنى هو macOS 11 وWindows 10 وUbuntu 20.04 أو Debian 11، بينما يذكر دليل تثبيت macOS الإصدار 10.15 أو أحدث، لذا يُستحسن مطابقة برنامج التثبيت الخاص بجهاز Mac مع صفحة الإصدارات. برامج التثبيت هي ملف DMG وملف MSI وحزمة .deb، مع Univers
+- متى حُدِّث Askimo آخر مرة؟
+- أظهرت واجهة GitHub البرمجية التي قُرئت في 23 ديسمبر 2026 أن آخر commit كان في 23 ديسمبر 2026 وأن أحدث إصدار v1.5.6 نُشر في 5 ديسمبر 2026. ونشر المشروع سبعة إصدارات بين 9 سبتمبر (v1.5.0) و5 ديسمبر 2026 (v1.5.6).
+- الصفحة الرئيسية الرسمية التي تصف Askimo كتطبيق دردشة ذكاء اصطناعي لسطح المكتب مع مزودين محليين وسحابيين وبحث ملفات ووكلاء وPlans وصوت وأدوات MCP؛ وتذكر لغات الواجهة.
+- فهرس ميزات يغطي Providers وProjects (RAG) وAgents وتكامل MCP وRecipes وPlans والصوت وواجهة سطر الأوامر.
+- يصف كيفية تشغيل Askimo لـ Claude Code أو Codex CLI أو Antigravity CLI كعملية فرعية، وخيارات الموافقة التلقائية، ومكتبة Skills، وتحذير الموافقات.
+- https://askimo.chat/docs/desktop/providers/ollama/
+- خطوات الإعداد ونقطة النهاية الافتراضية والمهلة وملاحظات العتاد لربط Askimo بـ Ollama.
+- https://askimo.chat/docs/desktop/providers/localllm/
+- يصف النموذج المحلي المدمج: ملف llama-server التنفيذي وتنزيلات نماذج GGUF من Hugging Face.
+- https://askimo.chat/docs/desktop/voice/
+- يسرد خيارات تحويل الكلام إلى نص والنص إلى كلام وأيها يرسل بيانات إلى OpenAI.
+- تذكر أي البيانات تبقى محلية، وما ترسله إشارة التثبيت، وكيفية تخزين مفاتيح API وفهرس RAG، وما لا يحمي منه التصميم.
+- تصف إصدار Individual المجاني وإصدار Team Edition المُعلَن عنه وأي الأجزاء تبقى تحت AGPLv3.
+- https://askimo.chat/terms/
+- تذكر العلاقة مع AGPLv3 وشرط السن وإخلاءات المسؤولية والأقسام المدرجة في الفهرس.
+- https://askimo.chat/about/
+- تذكر المنشئ والمطوّر الرئيسي؛ ولا تذكر كيانًا قانونيًا أو موقعًا.
+- https://askimo.chat/download/
+- تسرد صيغ برامج التثبيت لكل نظام، والحد الأدنى لإصدارات النظام، وملاحظات أول تشغيل.
+- المستودع المصدري الأساسي: ملف README، ملف رخصة AGPL-3.0، عدد النجوم وسجل الـ commits.
+- يسرد v1.5.6 (نُشر في 5 ديسمبر 2026) والإصدارات السابقة، قُرئ في 23 ديسمبر 2026.
+- https://github.com/CherryHQ/cherry-studio
+- ملف README المستخدم في ملخص Cherry Studio: المنصات والميزات ورخصة النسخة المجتمعية.
+- https://github.com/Mintplex-Labs/anything-llm
+- ملف README المستخدم في ملخص AnythingLLM: رخصة MIT ونسخة سطح المكتب والوكلاء والتوافق مع MCP.
+- https://github.com/chatboxai/chatbox
+- ملف README والإصدارات المستخدمة في ملخص Chatbox: النسخة المجتمعية GPLv3 والمنصات ودعم Ollama.
+- [مراجعة MyAgents](/ar/power-local-llm/myagents-review) — منصة عمل وكلاء لسطح المكتب تشغّل، مثل Askimo، بيئات تشغيل وكلاء قائمة بدلًا من إعادة تنفيذها.
+- Askimo([askimo.chat](https://askimo.chat), 소스 코드는 [github.com/askimo-ai/askimo](https://github.com/askimo-ai/askimo))는 macOS, Windows, Linux용 무료 오픈소스(AGPL-3.0) 데스크톱 채팅 클라이언트입니다. 내장 로컬 모델과 Ollama, LM Studio 같은 로컬 백엔드는 물론 OpenAI, Anthropic, Google Gemini 같은 클라우드 제공업체에도 연결되며, 사용자가 자신의 파일과 코드를 인덱싱해 검색 증
+- Askimo 리뷰: macOS·Windows·Linux용 무료 오픈소스(AGPL-3.0) 데스크톱 AI 채팅 앱. Ollama, LM Studio, 클라우드, RAG, 에이전트 CLI를 지원합니다.
+- **Askimo는 macOS, Windows, Linux용 무료 오픈소스(AGPL-3.0) 데스크톱 채팅 클라이언트입니다. 내장 로컬 모델, Ollama, LM Studio, OpenAI 같은 클라우드 제공업체에 연결되며 계정이 필요 없습니다.** 사용자의 파일을 RAG 검색용으로 인덱싱하고 코딩 에이전트 CLI를 실행할 수 있습니다.
+- 라이선스: AGPL-3.0, GitHub 저장소의 라이선스 파일 기준(2026년 12월 23일에 읽음)
+- GitHub: 스타 ${ST.ko('askimo')}개, 최신 릴리스 v1.5.6(2026년 12월 5일 게시), 가장 최근 커밋은 2026년 12월 23일(2026년 12월 23일에 읽은 GitHub API 기준)
+- 사용자 자신의 파일과 코드를 "Projects"로 인덱싱해 검색 증강 채팅에 사용할 수 있으며, Askimo의 보안 페이지에 따르면 임베딩은 기기 내에서 계산됩니다
+- Askimo를 Ollama 또는 내장 모델에 연결하기
+- MCP(Model Context Protocol) 도구 연결, 다단계 "Plans", 선택적 음성 입력과 출력, 스크립팅 및 CI/CD를 위한 문서화된 CLI 제공
+- 현재의 "Individual" 에디션은 무료이며, 유료 "Team Edition"은 발표되었지만 2026년 12월 23일에 읽은 가격 페이지에는 아직 예정으로 표시되어 있고 가격은 "TBD"임
+- macOS, Windows, Linux용 데스크톱 앱으로 제공되며, 문서에 따르면 스크립팅, CI/CD 파이프라인, DevOps 작업을 위한 문서화된 명령줄 인터페이스도 제공됨
+- 인터페이스 언어: 홈페이지에는 영어, 베트남어, 일본어, 한국어, 중국어, 독일어, 스페인어, 프랑스어, 포르투갈어가 나열되어 있음
+- 프로젝트 활동(2026년 12월 23일에 읽은 GitHub API 기준): 스타 ${ST.ko('askimo')}개, v1.5.0(2026년 9월 9일)부터 v1.5.6(2026년 12월 5일)까지 릴리스 7회, 가장 최근 커밋은 2026년 12월 23일. 90일 이내이므로 업데이트 중단 경고는 적용되지 않음
+- 개발 주체: [About 페이지](https://askimo.chat/about/)는 Hai Nguyen을 제작자이자 수석 개발자로 소개하며, 읽은 어떤 페이지에도 회사 등 법인은 명시되어 있지 않음(개인정보 보호 및 데이터 처리 참조)
+- Askimo가 아닌 것: Askimo는 외부 코딩 에이전트를 직접 실행하지 않습니다. [자체 문서](https://askimo.chat/docs/desktop/agents/)에 따르면, 선택한 에이전트 CLI를 별도의 서브프로세스로 실행하고 그 출력을 다시 스트리밍할 뿐이며, 에이전트의 동작을 직접 재구현하지는 않습니다
+- [askimo.chat/docs](https://askimo.chat/docs/), [홈페이지](https://askimo.chat), [GitHub README](https://github.com/askimo-ai/askimo)(모두 2026년 12월 23일에 읽음)에 따르면, 단순한 채팅을 넘어선 Askimo의 기능은 다음 그룹으로 나뉩니다.
+- **Providers(제공업체)** — 사용자는 하나 이상의 AI 제공업체를 설정할 수 있습니다. 내장 로컬 모델([Local LLM 가이드](https://askimo.chat/docs/desktop/providers/localllm/)에 따르면 Askimo가 llama-server 바이너리를 내려받아 Hugging Face의 GGUF 모델을 실행), 로컬 백엔드(Ollama, LM Studio, LocalAI, Docker AI 또는 OpenAI 호환 엔드포인트. README는 OpenRouter, Groq, DeepSeek, 
+- **Projects(RAG)** — 사용자가 문서나 코드 폴더를 Askimo에 지정하면(README는 웹 URL도 언급) 콘텐츠를 로컬에서 인덱싱합니다(보안 페이지는 Apache Lucene과 jvector를 명시하며, 임베딩은 기기 내에서 처리됨). 이를 통해 채팅 답변은 모델의 학습 데이터에만 의존하지 않고 검색된 조각을 인용할 수 있습니다
+- **Agents(에이전트)** — 사용자는 외부 코딩 CLI와 작업 폴더를 선택합니다. Agents 가이드는 Claude Code, Codex CLI, Antigravity CLI를 나열하며 각각 개별적으로 인증됩니다(Claude Code는 Anthropic 계정 또는 `claude login`, Codex CLI는 Askimo에 추가하는 OpenAI API 키, Antigravity CLI는 Askimo 자체 Gemini 제공업체와 공유하는 Gemini API 키). README는 GitHub Copilot CLI도 언급하지만, 
+- **Skills 라이브러리** — Agents 가이드에 따르면 스킬은 `SKILL.md` 파일이 있는 폴더로, `~/.askimo/<profile>/skills/` 아래에 저장되며 UI에서 만들거나 GitHub 저장소 또는 ZIP 아카이브에서 가져올 수 있습니다. README는 한 번 정의한 스킬이 지원되는 각 에이전트 고유의 스킬 폴더로 반영되어 같은 정의를 에이전트 CLI 간에 재사용할 수 있다고 설명합니다
+- **MCP 통합** — stdio 또는 HTTP를 통한 Model Context Protocol 연결(README 기준)로, 문서는 GitHub, 데이터베이스, API, 실제 도구에 접근할 수 있다고 설명합니다
+- **Plans와 Recipes** — 홈페이지는 Plans를 순차 워크플로로 실행되는 연결된 프롬프트로 설명하며, 기본 제공 템플릿과 PDF 또는 Word 내보내기를 갖춘다고 합니다. 문서 색인은 Recipes를 프롬프트와 명령을 결합한 자동화 체인으로 설명합니다
+- **음성, 웹 검색, 스크립트** — 선택적인 받아쓰기와 읽어주기(기본적으로 꺼져 있음, 아래 개인정보 보호 참조), README가 나열한 백엔드(DuckDuckGo, Brave Search API, Tavily, Serply 또는 자체 호스팅 SearxNG)를 통한 웹 검색, Python, Bash, JavaScript용 스크립트 실행기(README 기준)
+- Askimo의 Agents 가이드는 이 버전의 에이전트가 승인을 건너뛴 채 실행된다고 경고합니다. 에이전트는 확인을 요청하지 않고 파일을 읽고 쓰고, 셸 명령을 실행하며, 작업이 끝날 때까지 반복합니다. 가이드는 신뢰할 수 있는 작업 공간에서만 에이전트를 실행하라고 권고합니다.
+- **Askimo는 지원되는 모든 운영체제에서 단 하나의 다운로드한 설치 프로그램으로 설치됩니다.** macOS는 DMG, Windows는 MSI, Linux는 .deb 패키지이며, 2026년 12월 23일에 읽은 OS별 설치 가이드를 기준으로 합니다.
+- DMG, [macOS 설치 가이드](https://askimo.chat/docs/desktop/installation/macos/) 참조
+- MSI, [Windows 설치 가이드](https://askimo.chat/docs/desktop/installation/windows/) 참조
+- .deb, [Linux 설치 가이드](https://askimo.chat/docs/desktop/installation/linux/) 참조
+- Universal JAR, Java 필요(참고 참조)
+- macOS 11, Windows 10, Ubuntu 20.04 또는 Debian 11
+- 디스크 200 MB(가이드), RAM 50-300 MB(README)
+- macOS "Open Anyway", Windows SmartScreen "More info"
+- 현재 버전은 **1.5.6**이며, [github.com/askimo-ai/askimo/releases](https://github.com/askimo-ai/askimo/releases)에 따르면 2026년 12월 5일에 게시되었습니다(2026년 12월 23일에 읽음). 같은 날 읽은 페이지들은 두 가지 요건에서 서로 다릅니다. macOS 가이드는 macOS 10.15 이상이라고 하지만 다운로드 페이지와 README는 macOS 11이라고 하며, JAR 대체 방법은 다운로드 페이지에서는 Java 21 이상, Linux와 Window
+- Askimo를 Ollama 또는 내장 모델에 연결하기
+- Askimo의 제공업체 가이드는 두 가지 로컬 경로를 설명합니다. PromptQuorum은 2026년 12월 23일에 두 가이드를 읽었으며 어느 설정도 설치하거나 실행하지 않았으므로, 아래 단계와 기본값은 가이드에 적힌 그대로입니다.
+- **Ollama** — [Ollama 가이드](https://askimo.chat/docs/desktop/providers/ollama/)에 따르면 Ollama를 설치하고 서비스를 시작한 뒤 모델을 받습니다. 그러면 Askimo가 로컬 서버를 자동으로 감지하고 설치된 모델을 나열하며 "Test Connection" 버튼을 제공합니다. 기본 엔드포인트는 `http://localhost:11434`이며, 원격 Ollama 서버는 포트 11434의 자체 주소를 사용합니다
+- **Ollama 설정** — 가이드에는 기본 연결 제한 시간 120초와, 모델 선택 시 선택적으로 자동으로 받는 기능이 나와 있습니다
+- **내장 로컬 모델** — [Local LLM 가이드](https://askimo.chat/docs/desktop/providers/localllm/)에 따르면 엔진을 켜면 Askimo가 OS용 llama-server 바이너리를 내려받고, 모델은 앱 안에서 Hugging Face에서 검색하고 내려받습니다(모든 GGUF 채팅 모델). Ollama, LM Studio, LocalAI를 따로 설치할 필요가 없으며, 가이드는 유휴 프로세스가 몇 분 뒤 언로드되어 RAM이 확보된다고 합니다
+- **하드웨어** — 두 가이드 모두 고정된 요건을 두지 않습니다. Ollama 가이드는 성능이 기기에 따라 달라지며 속도를 위해 GPU를 권장한다고 합니다
+- llama-server 바이너리와 Hugging Face 모델을 내려받으려면 한 번 인터넷 연결이 필요합니다. 가이드에 따르면 이미 내려받은 모델로 로컬 백엔드에서 채팅할 때는 필요하지 않습니다.
+- 2026년 12월 23일에 읽은 [askimo.chat/security](https://askimo.chat/security/)에 따르면, Askimo는 거의 모든 것을 사용자 자신의 기기에 유지한다고 스스로 설명합니다.
+- 음성은 기본적으로 꺼져 있습니다. [음성 가이드](https://askimo.chat/docs/desktop/voice/)에 따르면 음성 인식에 OpenAI를 고르면 녹음된 음성이 OpenAI로 전송되고, 음성 합성에 고르면 AI 응답 텍스트가 전송됩니다. 로컬 옵션(Askimo 안이나 사용자가 운영하는 서버의 Whisper, Piper, 시스템 음성)은 오디오를 사용자의 기기 또는 네트워크 안에 둡니다
+- 보안 페이지는 이 설계가 막지 못하는 것도 나열합니다. 사용자 권한으로 실행되는 악성코드, 데이터를 보낸 뒤 제공업체가 이를 처리하는 방식, 신뢰할 수 없는 플러그인, 잠금이 풀린 기기에 물리적으로 접근할 수 있는 사람입니다
+- 2026년 12월 23일에 읽은 [Terms](https://askimo.chat/terms/), [About](https://askimo.chat/about/), [Contact](https://askimo.chat/contact/) 페이지에는 "Askimo"라는 이름이 나오고 About 페이지에는 Hai Nguyen이 제작자이자 수석 개발자로 나오지만, 법인, 주소, 국가는 명시되어 있지 않습니다. Terms 목차에는 "Governing Law" 섹션이 있으나 페이지에는 그 본문이 없었습니다. GitHub 조직 프로필에는 위치가
+- Askimo의 현재 제품인 Individual 에디션은 무료이며, 두 번째 유료 등급이 발표되었지만 아직 제공되지 않습니다.
+- 라이선스: [AGPL-3.0](https://github.com/askimo-ai/askimo), GitHub 저장소의 라이선스 파일 기준. [가격 페이지](https://askimo.chat/pricing/)는 핵심 엔진과 Individual 에디션은 AGPLv3로 유지되고, Team Edition의 협업 및 동기화 인프라는 독점이 될 것이라고 밝힙니다
+- 이용 약관(페이지에는 "Last updated: October 4, 2026"으로 표시): 페이지에 따르면 소스 코드의 복사, 수정, 배포, 자체 호스팅에는 약관이 아니라 AGPLv3가 적용되고, 약관은 공식 빌드, 웹사이트, 포럼에 적용됩니다. 서비스는 있는 그대로 제공되며, 사용자는 만 16세 이상(디지털 동의 연령이 더 높은 경우 그 연령)이어야 하고, 특히 에이전트가 파일을 수정하거나 명령을 실행할 때 AI 출력을 확인할 책임이 있습니다. 이는 Askimo 페이지의 내용을 요약한 것이며 법률 자문이 아닙니다
+- Team Edition: 2026년 12월 23일에 읽은 가격 페이지는 여전히 이를 예정(2026년 하반기)으로 설명하며, 공유 지식 베이스, 공유 프롬프트 라이브러리, 역할 기반 접근, 중앙 제공업체 설정, 감사 로그, 선택적 암호화 클라우드 동기화, 자체 호스팅 배포가 추가됩니다. 가격은 "TBD / seat / month"로만 표시되어 있으며, PromptQuorum은 읽은 페이지에서 출시 공지를 찾지 못했습니다
+- 2026년 12월 23일에 읽은 Terms, About, Contact, Security, Pricing 페이지에는 법인, 등록 주소, 본사가 명시되어 있지 않으며, 바닥글에는 "Copyright © 2026 Askimo"라고 적혀 있습니다.
+- Ollama를 따로 설치하지 않아도 되는 로컬 모델 경로를 원한다(Local LLM 가이드에 따르면 llama-server와 Hugging Face의 GGUF 모델)
+- 한국어 인터페이스를 갖춘 무료 AGPL-3.0 라이선스의 계정이 필요 없는 데스크톱 앱을 원한다
+- 에이전트 실행기가 파일을 쓰거나 셸 명령을 실행하기 전에 물어봐야 한다. Askimo 자체 문서는 에이전트가 승인을 건너뛴 채 실행된다고 밝힙니다
+- 제품 뒤에 명시된 법인이나 법적 관할권이 필요하다. 2026년 12월 23일에 읽은 페이지에서는 찾지 못했습니다(Contact 페이지에는 지원 이메일, 문의 양식, GitHub Issues가 나와 있음)
+- Team Edition 기능(공유 지식 베이스, 감사 로그)이 지금 당장 구체적으로 필요하다. 이 등급은 발표되었지만 2026년 12월 23일에도 예정으로 표시되어 있었습니다
+- Askimo는 로컬과 클라우드 AI 제공업체 모두에 연결되는 여러 데스크톱 채팅 클라이언트 중 하나입니다. 아래 요약은 PromptQuorum이 2026년 12월 23일에 읽은 각 프로젝트의 README 또는 릴리스 노트 내용을 풀어 쓴 것이며, 직접 사용해 본 비교가 아닙니다. 전체 카탈로그는 [로컬 AI 디렉터리](/ko/directory)를 참조하세요.
+- **[Cherry Studio](https://cherryai.com)** — [GitHub README](https://github.com/CherryHQ/cherry-studio)에 따르면 Windows, macOS, Linux용 앱이며 Community Edition은 AGPL-3.0(상용 라이선스는 별도 제공)입니다. Ollama와 LM Studio, MCP 서버, 지식 베이스, 자체 작업 공간과 도구 권한을 갖춘 기본 제공 에이전트를 지원합니다. PromptQuorum은 해당 README에서 Claude Code, Code
+- **[AnythingLLM](https://anythingllm.com)** — [GitHub README](https://github.com/Mintplex-Labs/anything-llm)에 따르면 MIT 라이선스 앱으로, Mac, Windows, Linux용 데스크톱 버전, 내장 로컬 LLM 엔진, 인용이 있는 문서 채팅, 기본 제공 AI 에이전트, MCP 호환을 갖춥니다. 다중 사용자 지원은 Docker 버전에만 나와 있습니다. 따라서 Askimo Individual 에디션이 기능으로 나열하지 않는 다중 사용자 자체 호스팅 
+- **[Chatbox](https://chatboxai.app)** — [GitHub README](https://github.com/chatboxai/chatbox)에 따르면 Windows, Mac, Linux용 데스크톱 클라이언트(웹 버전도 있음)이며 Community Edition은 GPLv3로 오픈소스이고 Ollama를 지원합니다. 2026년 12월 23일에 읽은 릴리스 노트에는 MCP 서버와 지식 베이스가 언급되어 있습니다. PromptQuorum은 README와 해당 릴리스 노트에서 외부 코딩 에이전트 실행기를 찾지 못했습
+- 이는 데스크톱 멀티 제공업체 채팅 클라이언트의 전체 목록이 아닙니다. Askimo 자체의 디렉터리 항목을 포함해 정기적으로 업데이트되는 전체 카탈로그는 [로컬 AI 디렉터리](/ko/directory)를 참조하세요.
+- 아닙니다. 2026년 12월 23일에 읽은 홈페이지와 Terms에 따르면 데스크톱 앱과 CLI는 계정이 필요하지 않습니다. 사용자는 클라우드 모델용으로 자신의 제공업체 API 키를 입력하거나, Ollama 같은 로컬 백엔드 또는 내장 로컬 모델을 지정하기만 하면 되며 가입 절차는 없습니다. GitHub, Google, Microsoft 로그인은 커뮤니티 포럼에만 나와 있습니다.
+- 사용하는 모든 제공업체가 로컬이고(내장 로컬 모델이나 Ollama, LM Studio, LocalAI, Docker AI 같은 자체 호스팅 백엔드) llama-server 바이너리와 모델을 미리 내려받은 경우에만 가능합니다. 클라우드 제공업체(OpenAI, Anthropic, Gemini, xAI)를 사용하려면 인터넷 연결이 필요하며 해당 요청이 제공업체로 전송됩니다.
+- 아닙니다. Askimo 자체 문서에 따르면, 별도로 설치되고 인증된 CLI(Claude Code, Codex CLI, Antigravity CLI)를 선택한 작업 폴더에서 서브프로세스로 실행하고 그 출력을 다시 스트리밍할 뿐이며, 에이전트를 직접 재구현하지 않습니다. Agents 가이드는 실행이 승인을 건너뛴 채 진행된다고 밝힙니다.
+- 현재의 Individual 에디션은 무료이며 계정이 필요하지 않고, Askimo 자체가 명시한 사용 한도도 없습니다. 유료 Team Edition은 발표되었지만, 2026년 12월 23일에 읽은 가격 페이지에는 아직 예정으로 설명되어 있으며 가격은 "TBD / seat / month"로 표시되어 있었습니다.
+- Askimo를 Ollama에 어떻게 연결합니까?
+- Askimo의 Ollama 가이드(2026년 12월 23일에 읽음)에 따르면 Ollama를 설치하고 서비스를 시작한 뒤 모델을 받습니다. Askimo가 로컬 서버를 자동으로 감지하고 "Test Connection" 버튼을 제공합니다. 기본 엔드포인트는 http://localhost:11434이며, 원격 서버는 포트 11434의 자체 주소를 사용합니다. PromptQuorum은 이 설정을 실행하지 않았습니다.
+- 홈페이지에 따르면 macOS, Windows, Linux입니다. 다운로드 페이지는 최소 버전으로 macOS 11, Windows 10, Ubuntu 20.04 또는 Debian 11을 제시하지만 macOS 설치 가이드는 macOS 10.15 이상이라고 하므로, 사용하는 Mac용 설치 프로그램은 릴리스 페이지에서 확인해 보는 것이 좋습니다. 설치 프로그램은 DMG, MSI, .deb 패키지이며 대체 방법으로 Universal JAR가 있습니다.
+- Askimo는 마지막으로 언제 업데이트되었습니까?
+- 2026년 12월 23일에 읽은 GitHub API에서는 가장 최근 커밋이 2026년 12월 23일이었고, 최신 릴리스 v1.5.6은 2026년 12월 5일에 게시되었습니다. 이 프로젝트는 2026년 9월 9일(v1.5.0)부터 12월 5일(v1.5.6)까지 릴리스를 7회 게시했습니다.
+- Askimo를 로컬 및 클라우드 제공업체, 파일 검색, 에이전트, Plans, 음성, MCP 도구를 갖춘 데스크톱 AI 채팅 앱으로 설명하는 공식 홈페이지이며, 인터페이스 언어를 나열합니다.
+- Providers, Projects(RAG), Agents, MCP 통합, Recipes, Plans, 음성, CLI를 다루는 기능 색인입니다.
+- Askimo가 Claude Code, Codex CLI, Antigravity CLI를 서브프로세스로 실행하는 방식, 자동 승인 옵션, Skills 라이브러리, 승인 관련 경고를 설명합니다.
+- https://askimo.chat/docs/desktop/providers/ollama/
+- Askimo를 Ollama에 연결하기 위한 설정 단계, 기본 엔드포인트, 제한 시간, 하드웨어 참고 사항입니다.
+- https://askimo.chat/docs/desktop/providers/localllm/
+- 내장 로컬 모델, 즉 llama-server 바이너리와 Hugging Face의 GGUF 모델 내려받기를 설명합니다.
+- https://askimo.chat/docs/desktop/voice/
+- 음성 인식과 음성 합성 옵션 및 그중 OpenAI로 데이터를 보내는 옵션을 나열합니다.
+- 어떤 데이터가 로컬에 유지되는지, 설치 핑이 무엇을 전송하는지, API 키와 RAG 인덱스가 어떻게 저장되는지, 설계가 막지 못하는 것을 명시합니다.
+- 무료 Individual 에디션, 발표된 Team Edition, AGPLv3로 유지되는 부분을 설명합니다.
+- https://askimo.chat/terms/
+- AGPLv3와의 관계, 연령 요건, 면책 조항, 목차에 나열된 섹션을 명시합니다.
+- https://askimo.chat/about/
+- 제작자이자 수석 개발자를 소개하며, 법인이나 위치는 명시하지 않습니다.
+- https://askimo.chat/download/
+- OS별 설치 프로그램 형식, 최소 OS 버전, 첫 실행 안내를 나열합니다.
+- 공식 소스 코드 저장소: README, AGPL-3.0 라이선스 파일, 스타 수, 커밋 기록입니다.
+- v1.5.6(2026년 12월 5일 게시)과 이전 릴리스를 나열하며, 2026년 12월 23일에 읽었습니다.
+- https://github.com/CherryHQ/cherry-studio
+- Cherry Studio 요약에 사용한 README: 플랫폼, 기능, Community Edition 라이선스입니다.
+- https://github.com/Mintplex-Labs/anything-llm
+- AnythingLLM 요약에 사용한 README: MIT 라이선스, 데스크톱 버전, 에이전트, MCP 호환입니다.
+- https://github.com/chatboxai/chatbox
+- Chatbox 요약에 사용한 README와 릴리스: GPLv3 Community Edition, 플랫폼, Ollama 지원입니다.
+- [MyAgents 리뷰](/ko/power-local-llm/myagents-review) — Askimo처럼 기존 에이전트 런타임을 재구현하지 않고 실행하는 데스크톱 에이전트 워크벤치입니다.

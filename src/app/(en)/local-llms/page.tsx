@@ -31,7 +31,7 @@ export async function generateMetadata(): Promise<Metadata> {
       card: 'summary_large_image',
       title: t.localLlmsHubTitle,
       description: selectedLang === 'en'
-        ? 'Run AI locally in 5 min with Ollama. $0/token, offline, private. Hardware guides, model rankings, LM Studio.'
+        ? 'Run local LLMs with Ollama or LM Studio: no per-token API fees, and your prompts are processed on your own machine. Model tier list by VRAM, 4GB to 48GB.'
         : t.localLlmsHubDescription,
     },
   }

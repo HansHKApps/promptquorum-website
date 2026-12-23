@@ -1,0 +1,728 @@
+
+## 2026-12-23 (vs origin/main)
+- Open Paper AI Review: Hosted Research Paper Workspace
+- Open Paper ([openpaper.ai](https://openpaper.ai), source code at [github.com/khoj-ai/openpaper](https://github.com/khoj-ai/openpaper)) is an open-source (AGPL-3.0), hosted AI workspace built by Khoj Inc for reading, annotating, and asking cited questions about research papers. It groups papers into 
+- Open Paper AI review: open-source (AGPL-3.0) hosted workspace at openpaper.ai for reading research papers with cited answers and Zotero sync. Cloud AI.
+- **[Open Paper](https://openpaper.ai) is an open-source (AGPL-3.0), hosted AI workspace from Khoj Inc for reading research papers and asking questions with citations.** Its pricing page lists a free Base plan, a $12/month Researcher plan and a per-seat Teams plan; its documents name cloud AI provider
+- Open Paper is a hosted web app for reading research papers with an AI assistant that answers with citations to the source passage, plus project-wide data-table extraction and Zotero sync. Its pricing page, read on 23 December 2026, lists a free Base plan with limited paper uploads and weekly chat an
+- License: AGPL-3.0, per the GitHub repository
+- The GitHub repository has roughly ${ST.en('open-paper')} stars and no formal release or tag, read on 23 December 2026
+- Per the GitHub README, the AI assistant\'s answers cite the source passage in the uploaded PDF
+- Data tables let a user define a custom schema and extract matching fields across every paper in a Project, exported to CSV, per the README
+- Built by Khoj Inc, whose founders also built Khoj, a separate open-source "second brain" assistant that supports local models per its README
+- Open Paper is an open-source (AGPL-3.0), hosted AI workspace for reading, annotating, and asking cited questions about research papers, with project-wide data-table extraction and Zotero sync; its documents name cloud AI providers.
+- Instead of reading a stack of PDFs cold, Open Paper is a web app where you upload papers, highlight passages and take notes beside an AI assistant that, per its README, answers questions with clickable citations to the passage it used, pull the same field (like a sample size or method) out of every 
+- Hosted web app, sign-in required: no download and no local install; the documents read name no local-inference option
+- AI assistant answers cite the source passage, per the README; highlights and notes sit beside each paper
+- Pricing page: free Base (10 paper uploads, 5,000 weekly chat credits), $12/month Researcher (500 uploads, 150,000 weekly credits), per-seat Teams (1,500 uploads per seat; price amount not shown)
+- Maturity: the GitHub repository has roughly ${ST.en('open-paper')} stars (read on 23 December 2026) and has published no formal Release or Tag, so the version in [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) and [server/pyproject.toml](https://github.com
+- Last upstream update: the latest commit on the repository\'s master branch is dated 11 December 2026, per the [GitHub commit history](https://github.com/khoj-ai/openpaper/commits/master) read on 23 December 2026, 12 days earlier
+- What it is not: Open Paper is not optimized for self-hosting. The [GitHub README](https://github.com/khoj-ai/openpaper) says it is "built primarily as a hosted service and isn\'t optimized for self-hosting", and the [About page](https://openpaper.ai/about) says "we decided not to optimize heavily on
+- Not to be confused with Khoj, the founders\' other project; see [Open Paper vs. Other Research-Paper Tools](#open-paper-competitors) below for how they differ
+- PromptQuorum has not hands-on tested Open Paper; this review reports what the sources listed under Sources state, each read on 23 December 2026
+- Per the [GitHub README](https://github.com/khoj-ai/openpaper) and [openpaper.ai/pricing](https://openpaper.ai/pricing), read on 23 December 2026, Open Paper\'s features beyond plain PDF viewing fall into a few groups.
+- Per [DEVELOPMENT.md](https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md) and [server/.env.example](https://github.com/khoj-ai/openpaper/blob/master/server/.env.example), read on 23 December 2026, a self-hosted server needs model lists for its smart and lite tiers (and optionally a mediu
+- [openpaper.ai/terms](https://openpaper.ai/terms)
+- Open Paper\'s version number is **0.1.0**: [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) and [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) both read 0.1.0 on 23 December 2026, and the repository lists no 
+- Per [openpaper.ai/privacy](https://openpaper.ai/privacy) (dated 15 May 2025 on the page) and [openpaper.ai/terms](https://openpaper.ai/terms) (dated 4 December 2026 on the page), both read on 23 December 2026, Open Paper is operated by Khoj Inc, which processes data in the United States.
+- The privacy policy names the operator as **Khoj Inc.**, 1111B S Governors Ave #6322, Dover, DE 19904, and says that for users outside the United States "we transfer the data to the United States and process it there"
+- The terms of service (sections 1, 9 and 10) describe Khoj Inc. as "a Delaware corporation", state that the terms are governed by the laws of the State of Delaware, and send disputes to binding arbitration under American Arbitration Association rules, held in Delaware
+- Terms section 4.3 states that Khoj Inc. "does not use Your Content to train AI models" and uses third-party AI providers "under commercial API terms that prohibit training on customer inputs and outputs"; this is the maker\'s own statement, which PromptQuorum has not verified
+- Terms section 4.2 says Khoj Inc. does not claim ownership of uploaded documents and that the user is "responsible for ensuring you have the lawful right to upload and process any third-party materials (such as research papers)", including under "any institutional or publisher license terms that appl
+- Terms section 4.3 lets Khoj Inc. and its "infrastructure and AI service providers acting on our behalf" store, process and transmit uploaded content to run the service; the pages read do not say which provider handles a given request, and the repository files name Gemini, OpenAI and Anthropic as sup
+- Terms section 2.1 says the Service "requires a monthly subscription fee", while the pricing page lists a $0 Base plan; the pages read do not reconcile the two
+- The privacy policy says a user can "review, update, or delete the information in your account" in the account settings and states no retention periods
+- Self-hosting the open-source code is possible, but the [GitHub README](https://github.com/khoj-ai/openpaper) says the project "isn\'t optimized for self-hosting"; a self-hoster supplies their own model-provider keys, sandbox key and storage, not Open Paper\'s
+- This is the maker\'s own wording, not an audit by PromptQuorum, and not legal advice. PromptQuorum found no mention of Ollama or any local-inference path in the privacy policy, the terms, the README, DEVELOPMENT.md or server/.env.example; read the full documents before uploading unpublished or sensi
+- Open Paper lists three plans on [openpaper.ai/pricing](https://openpaper.ai/pricing), read on 23 December 2026: two with a dollar price and a per-seat Teams plan whose price amount the page does not show.
+- Per seat/month, amount not shown
+- Chat limits are counted in credits and audio in overviews. The pricing page marks Researcher "Recommended", shows a "Set up a team" button on the Teams card, lists Annotations with no limit per plan, and shows "Coming Soon" beside Projects in the Base plan card. Prices are set by Khoj Inc. in US dol
+- You are comfortable with your paper content being processed by cloud AI providers acting for Khoj Inc (the repository files name Gemini, OpenAI and Anthropic)
+- You need local or offline AI inference: the documents PromptQuorum read name cloud providers and give no Ollama or local-model setup
+- You need the free plan\'s limits (10 paper uploads, 2 projects) to cover an active research workflow; that likely points to the $12/month Researcher plan, or to Teams, whose per-seat price the pricing page does not show
+- You must confirm upload rights first: terms section 4.2 makes the user responsible for the lawful right to upload third-party papers, including under institutional or publisher license terms
+- Open Paper is one of several AI tools for working with research papers. Each comparison below is attributed to the project\'s own README, read on 23 December 2026; PromptQuorum did not test these tools for this review. See the [Local AI Directory](/directory) for the full catalog.
+- **[PapersGPT](https://papersgpt.com)**: per its [GitHub README](https://github.com/papersgpt/papersgpt-for-zotero), an AGPL-3.0 open-source Zotero plugin for chatting with PDFs and a whole Zotero library, with a Zotero MCP server for tools such as Claude Desktop, Claude Code and Cursor; it lists bui
+- **[Khoj](https://khoj.dev)**: per its [GitHub README](https://github.com/khoj-ai/khoj), an AGPL-3.0 open-source personal AI app that indexes Markdown, PDF, Notion and other files, connects from a browser, Obsidian or Emacs, and runs cloud models or local models via Ollama, LM Studio, vLLM or an Open
+- **[SurfSense](https://www.surfsense.com)**: per its [GitHub README](https://github.com/MODSetter/SurfSense), an Apache-2.0 open-source desktop app described as "air-gapped, private AI for confidential documents" and a NotebookLM-style agent; the README says the index stays on the user\'s disk and th
+- The Base plan is free with limited paper uploads (10), storage (200 MB), and weekly chat and audio credits. A $12/month Researcher plan raises those limits, and the pricing page also shows a per-seat Teams plan without a price amount, per openpaper.ai/pricing read on 23 December 2026.
+- No. Open Paper is a hosted web app, and its own DEVELOPMENT.md and server/.env.example describe cloud AI providers (Gemini, OpenAI, Anthropic, or another provider reached through an OpenAI Responses API base URL) plus an E2B cloud sandbox. PromptQuorum found no Ollama or local-model setup in the doc
+- Yes. The code at github.com/khoj-ai/openpaper is licensed AGPL-3.0, per the repository LICENSE file. The README says it is "built primarily as a hosted service and isn\'t optimized for self-hosting", though DEVELOPMENT.md describes a Docker-based setup for anyone who supplies their own model-provide
+- No. According to Open Paper\'s About page, the founders behind Open Paper also built Khoj, an open-source personal AI app whose README lists local-model support through Ollama, LM Studio and vLLM; Open Paper is a narrower, paper-specific workspace whose documents name cloud providers.
+- Does Open Paper train AI models on uploaded papers?
+- Section 4.3 of Open Paper\'s terms of service (dated 4 December 2026, read on 23 December 2026) states that Khoj Inc. "does not use Your Content to train AI models" and uses third-party AI providers "under commercial API terms that prohibit training on customer inputs and outputs". That is the maker
+- Can I upload any research paper to Open Paper?
+- Section 4.2 of the terms says the user is responsible for the lawful right to upload and process third-party materials such as research papers, including under any institutional or publisher license terms. Check those terms before uploading; this answer summarizes the maker\'s text and is not legal 
+- Does Open Paper work in Korean, Japanese or German?
+- The pricing page, About page, README and terms read on 23 December 2026 do not state which interface or answer languages Open Paper supports, and PromptQuorum did not test language handling. The free Base plan allows a trial with your own papers.
+- States the founders, their connection to Khoj, the hosted-service focus, and the June 2025 launch date; read on 23 December 2026.
+- Lists the Base, Researcher, and Teams plans and their limits per feature; read on 23 December 2026.
+- Names Khoj Inc. as the operator, states the Dover, DE address and US data processing; dated 15 May 2025 on the page, read on 23 December 2026.
+- https://openpaper.ai/terms
+- Open Paper Terms of Service
+- Dated 4 December 2026 on the page: Delaware law, arbitration, upload rights, and the statement on AI training; read on 23 December 2026.
+- Canonical source-code repository: README, AGPL-3.0 license, star count, and no Releases or Tags; read on 23 December 2026.
+- Latest commit on master dated 11 December 2026; read on 23 December 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md
+- Open Paper DEVELOPMENT.md
+- Self-hosting setup: model lists, provider keys and storage; read on 23 December 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/server/.env.example
+- Open Paper server/.env.example
+- Model-tier settings, provider keys and the E2B sandbox key; read on 23 December 2026.
+- https://github.com/papersgpt/papersgpt-for-zotero
+- README used for the PapersGPT comparison; read on 23 December 2026.
+- https://github.com/khoj-ai/khoj
+- README used for the Khoj comparison; read on 23 December 2026.
+- https://github.com/MODSetter/SurfSense
+- README used for the SurfSense comparison; read on 23 December 2026.
+- [Khoj Review](/power-local-llm/khoj-ai-second-brain-review) — an open-source personal-knowledge assistant, with local-model support.
+- Open Paper Rezension: KI-Arbeitsbereich zum Lesen wissenschaftlicher Arbeiten
+- Open Paper Rezension: KI-Arbeitsbereich für Paper
+- Open Paper ([openpaper.ai](https://openpaper.ai), Quellcode unter [github.com/khoj-ai/openpaper](https://github.com/khoj-ai/openpaper)) ist ein quelloffener (AGPL-3.0), gehosteter KI-Arbeitsbereich von Khoj Inc zum Lesen, Annotieren und Stellen von Fragen mit Quellenangaben zu wissenschaftlichen Arb
+- Open Paper Rezension: quelloffener (AGPL-3.0) Cloud-Arbeitsbereich unter openpaper.ai zum Lesen von Fachartikeln mit Quellenangaben und Zotero-Sync.
+- **[Open Paper](https://openpaper.ai) ist ein quelloffener (AGPL-3.0), gehosteter KI-Arbeitsbereich von Khoj Inc zum Lesen wissenschaftlicher Arbeiten und für Fragen mit Quellenangaben.** Die Preisseite nennt einen kostenlosen Base-Tarif, einen Researcher-Tarif für 12 $/Monat und einen Teams-Tarif pr
+- Open Paper ist eine gehostete Web-App zum Lesen wissenschaftlicher Arbeiten mit einem KI-Assistenten, der Antworten mit Quellenangabe zur jeweiligen Textstelle gibt, plus projektweiter Datentabellen-Extraktion und Zotero-Sync. Die Preisseite (gelesen am 23. Dezember 2026) nennt einen kostenlosen Bas
+- Lizenz: AGPL-3.0, laut GitHub-Repository
+- Das GitHub-Repository hat rund ${ST.de('open-paper')} Stars und kein formelles Release oder Tag, gelesen am 23. Dezember 2026
+- Laut GitHub-README zitieren die Antworten des KI-Assistenten die Quelltextstelle im hochgeladenen PDF
+- Datentabellen erlauben es, ein benutzerdefiniertes Schema festzulegen und passende Felder über alle Arbeiten eines Projects zu extrahieren, exportierbar als CSV, laut README
+- Entwickelt von Khoj Inc, deren Gründer auch Khoj gebaut haben, einen separaten quelloffenen „Second Brain“-Assistenten, der laut README lokale Modelle unterstützt
+- Open Paper ist ein quelloffener (AGPL-3.0), gehosteter KI-Arbeitsbereich zum Lesen, Annotieren und Stellen von Fragen mit Quellenangaben zu wissenschaftlichen Arbeiten, mit projektweiter Datentabellen-Extraktion und Zotero-Sync; die Dokumente nennen Cloud-KI-Anbieter.
+- Statt einen Stapel PDFs kalt zu lesen, ist Open Paper eine Web-App, in der Sie Arbeiten hochladen, Textstellen markieren und Notizen neben einem KI-Assistenten anlegen, der laut README Fragen mit anklickbaren Quellenangaben zur genutzten Textstelle beantwortet, dasselbe Feld (etwa Stichprobengröße o
+- Gehostete Web-App, Anmeldung nötig: kein Download, keine lokale Installation; die gelesenen Dokumente nennen keine lokale Inferenzoption
+- Der KI-Assistent zitiert laut README die Quelltextstelle; Markierungen und Notizen liegen neben jeder Arbeit
+- Preisseite: kostenloser Base-Tarif (10 Uploads, 5.000 wöchentliche Chat-Guthaben), Researcher für 12 $/Monat (500 Uploads, 150.000 wöchentliche Guthaben), Teams pro Platz (1.500 Uploads pro Platz; Preisbetrag nicht gezeigt)
+- Reifegrad: Das GitHub-Repository hat rund ${ST.de('open-paper')} Stars (gelesen am 23. Dezember 2026) und hat kein formelles Release oder Tag veröffentlicht, sodass die Version in [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) und [server/pyproject.toml](
+- Letztes Upstream-Update: Der jüngste Commit auf dem master-Branch des Repositorys trägt das Datum 11. Dezember 2026, laut [GitHub-Commit-Verlauf](https://github.com/khoj-ai/openpaper/commits/master), gelesen am 23. Dezember 2026, also 12 Tage früher
+- Was es nicht ist: Open Paper ist nicht auf Self-Hosting optimiert. Das [GitHub-README](https://github.com/khoj-ai/openpaper) nennt es „built primarily as a hosted service and isn\'t optimized for self-hosting“, und die [About-Seite](https://openpaper.ai/about) sagt „we decided not to optimize heavil
+- Nicht zu verwechseln mit Khoj, dem anderen Projekt der Gründer; die Unterschiede stehen unten unter [Open Paper im Vergleich zu anderen Tools für wissenschaftliche Arbeiten](#open-paper-competitors)
+- PromptQuorum hat Open Paper nicht praktisch getestet; diese Rezension gibt wieder, was die unter „Quellen“ genannten Seiten angeben, jeweils gelesen am 23. Dezember 2026
+- Laut [GitHub-README](https://github.com/khoj-ai/openpaper) und [openpaper.ai/pricing](https://openpaper.ai/pricing), gelesen am 23. Dezember 2026, fallen Open Papers Funktionen jenseits der reinen PDF-Anzeige in einige Gruppen.
+- Laut [DEVELOPMENT.md](https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md) und [server/.env.example](https://github.com/khoj-ai/openpaper/blob/master/server/.env.example), gelesen am 23. Dezember 2026, braucht ein selbst gehosteter Server Modelllisten für die Stufen „smart“ und „lite“ (o
+- [openpaper.ai/terms](https://openpaper.ai/terms)
+- Die Versionsnummer von Open Paper ist **0.1.0**: [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) und [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) nennen am 23. Dezember 2026 beide 0.1.0, und das Repository
+- Laut [openpaper.ai/privacy](https://openpaper.ai/privacy) (Stand der Seite: 15. Mai 2025) und [openpaper.ai/terms](https://openpaper.ai/terms) (Stand der Seite: 4. Dezember 2026), beide gelesen am 23. Dezember 2026, wird Open Paper von Khoj Inc betrieben, die Daten in den USA verarbeitet.
+- Die Datenschutzerklärung nennt als Betreiber **Khoj Inc.**, 1111B S Governors Ave #6322, Dover, DE 19904, und sagt, dass bei Nutzern außerhalb der USA „we transfer the data to the United States and process it there“
+- Die Nutzungsbedingungen (Abschnitte 1, 9 und 10) beschreiben Khoj Inc. als „a Delaware corporation“, unterstellen die Bedingungen dem Recht des Bundesstaats Delaware und verweisen Streitigkeiten an ein verbindliches Schiedsverfahren nach den Regeln der American Arbitration Association in Delaware
+- Abschnitt 4.3 der Nutzungsbedingungen erklärt, Khoj Inc. „does not use Your Content to train AI models“ und nutze externe KI-Anbieter „under commercial API terms that prohibit training on customer inputs and outputs“; das ist die eigene Aussage des Herstellers, die PromptQuorum nicht überprüft hat
+- Abschnitt 4.2 sagt, Khoj Inc. beanspruche kein Eigentum an hochgeladenen Dokumenten und der Nutzer sei „responsible for ensuring you have the lawful right to upload and process any third-party materials (such as research papers)“, auch nach „any institutional or publisher license terms that apply to
+- Abschnitt 4.3 erlaubt Khoj Inc. und deren „infrastructure and AI service providers acting on our behalf“, hochgeladene Inhalte zum Betrieb des Dienstes zu speichern, zu verarbeiten und zu übertragen; die gelesenen Seiten sagen nicht, welcher Anbieter eine bestimmte Anfrage bearbeitet, und die Reposi
+- Abschnitt 2.1 sagt, der Dienst „requires a monthly subscription fee“, während die Preisseite einen Base-Tarif für 0 $ listet; die gelesenen Seiten bringen beides nicht zusammen
+- Die Datenschutzerklärung sagt, Nutzer könnten die Informationen im Konto in den Kontoeinstellungen „review, update, or delete“ und nennt keine Aufbewahrungsfristen
+- Self-Hosting des quelloffenen Codes ist möglich, aber das [GitHub-README](https://github.com/khoj-ai/openpaper) sagt, das Projekt „isn\'t optimized for self-hosting“; wer selbst hostet, bringt eigene Schlüssel für Modellanbieter, einen Sandbox-Schlüssel und eigenen Speicher mit, nicht die von Open P
+- Dies ist die eigene Formulierung des Herstellers, keine Prüfung durch PromptQuorum und keine Rechtsberatung. PromptQuorum fand weder in der Datenschutzerklärung noch in den Nutzungsbedingungen, im README, in DEVELOPMENT.md oder in server/.env.example einen Hinweis auf Ollama oder einen lokalen Infer
+- Open Paper listet auf [openpaper.ai/pricing](https://openpaper.ai/pricing) (gelesen am 23. Dezember 2026) drei Tarife: zwei mit Dollarpreis und einen Teams-Tarif pro Platz, dessen Preisbetrag die Seite nicht zeigt.
+- Pro Platz/Monat, Betrag nicht gezeigt
+- Chat-Limits werden in Guthaben gezählt, Audio in Zusammenfassungen. Die Preisseite markiert Researcher als „Recommended“, zeigt auf der Teams-Karte eine Schaltfläche „Set up a team“, listet Annotationen ohne Limit pro Tarif und zeigt „Coming Soon“ neben Projects in der Base-Karte. Die Preise setzt K
+- Es für Sie akzeptabel ist, dass der Inhalt Ihrer Arbeiten von Cloud-KI-Anbietern im Auftrag von Khoj Inc verarbeitet wird (die Repository-Dateien nennen Gemini, OpenAI und Anthropic)
+- Sie lokale oder Offline-KI-Inferenz benötigen: Die von PromptQuorum gelesenen Dokumente nennen Cloud-Anbieter und keine Ollama- oder Lokalmodell-Einrichtung
+- Die Limits des kostenlosen Tarifs (10 Uploads, 2 Projects) für einen aktiven Forschungsworkflow nicht reichen; das führt voraussichtlich zum Researcher-Tarif für 12 $/Monat oder zu Teams, dessen Preis pro Platz die Preisseite nicht zeigt
+- Sie zuerst Ihre Upload-Rechte klären müssen: Abschnitt 4.2 der Nutzungsbedingungen macht den Nutzer für das rechtmäßige Recht zum Hochladen fremder Arbeiten verantwortlich, auch nach Lizenzbedingungen von Institution oder Verlag
+- Sie ein primär auf Self-Hosting ausgelegtes Werkzeug möchten: Open Papers eigenes README sagt, es „isn\'t optimized for self-hosting“; siehe [Open Paper im Vergleich zu anderen Tools für wissenschaftliche Arbeiten](#open-paper-competitors) unten für Alternativen, auf die das zutrifft
+- Open Paper ist eines von mehreren KI-Tools für die Arbeit mit wissenschaftlichen Arbeiten. Jeder Vergleich unten ist dem README des jeweiligen Projekts zugeordnet, gelesen am 23. Dezember 2026; PromptQuorum hat diese Tools für diese Rezension nicht getestet. Den vollständigen Katalog finden Sie im [
+- **[PapersGPT](https://papersgpt.com)**: laut [GitHub-README](https://github.com/papersgpt/papersgpt-for-zotero) ein quelloffenes (AGPL-3.0) Zotero-Plugin zum Chatten mit PDFs und der ganzen Zotero-Bibliothek, mit Zotero-MCP-Server für Tools wie Claude Desktop, Claude Code und Cursor; es nennt eingeb
+- **[Khoj](https://khoj.dev)**: laut [GitHub-README](https://github.com/khoj-ai/khoj) eine quelloffene (AGPL-3.0) persönliche KI-App; sie indexiert Markdown, PDF, Notion und weitere Dateien, ist per Browser, Obsidian oder Emacs nutzbar und läuft mit Cloud-Modellen oder lokalen Modellen über Ollama, LM
+- **[SurfSense](https://www.surfsense.com)**: laut [GitHub-README](https://github.com/MODSetter/SurfSense) eine quelloffene (Apache-2.0) Desktop-App, beschrieben als „air-gapped, private AI for confidential documents“ und als Agent im NotebookLM-Stil; laut README bleibt der Index auf der Festplatte de
+- Der Base-Tarif ist kostenlos mit begrenzten Uploads (10), Speicher (200 MB) und wöchentlichen Chat- und Audio-Guthaben. Ein Researcher-Tarif für 12 $/Monat hebt diese Limits an, und die Preisseite zeigt außerdem einen Teams-Tarif pro Platz ohne Preisbetrag, laut openpaper.ai/pricing, gelesen am 23. 
+- Nein. Open Paper ist eine gehostete Web-App, und die eigenen Dateien DEVELOPMENT.md und server/.env.example beschreiben Cloud-KI-Anbieter (Gemini, OpenAI, Anthropic oder ein anderer Anbieter über eine OpenAI-Responses-API-Basis-URL) sowie eine E2B-Cloud-Sandbox. PromptQuorum fand in den am 23. Dezem
+- Ja. Der Code unter github.com/khoj-ai/openpaper ist laut LICENSE-Datei des Repositorys AGPL-3.0-lizenziert. Das README sagt, es sei „built primarily as a hosted service and isn\'t optimized for self-hosting“, obwohl DEVELOPMENT.md ein Docker-basiertes Setup für alle beschreibt, die eigene Schlüssel 
+- Nein. Laut Open Papers About-Seite haben die Gründer hinter Open Paper auch Khoj gebaut, eine quelloffene persönliche KI-App, deren README lokale Modelle über Ollama, LM Studio und vLLM nennt; Open Paper ist ein enger gefasster, arbeitsspezifischer Arbeitsbereich, dessen Dokumente Cloud-Anbieter nen
+- Trainiert Open Paper KI-Modelle mit hochgeladenen Arbeiten?
+- Abschnitt 4.3 der Nutzungsbedingungen von Open Paper (Stand: 4. Dezember 2026, gelesen am 23. Dezember 2026) erklärt, Khoj Inc. „does not use Your Content to train AI models“ und nutze externe KI-Anbieter „under commercial API terms that prohibit training on customer inputs and outputs“. Das ist die
+- Darf ich jede wissenschaftliche Arbeit bei Open Paper hochladen?
+- Abschnitt 4.2 der Nutzungsbedingungen macht den Nutzer dafür verantwortlich, dass er fremde Materialien wie wissenschaftliche Arbeiten rechtmäßig hochladen und verarbeiten darf, auch nach den Lizenzbedingungen von Institution oder Verlag. Prüfen Sie diese Bedingungen vor dem Upload; diese Antwort fa
+- Funktioniert Open Paper auf Deutsch, Japanisch oder Koreanisch?
+- Preisseite, About-Seite, README und Nutzungsbedingungen (gelesen am 23. Dezember 2026) nennen nicht, welche Oberflächen- oder Antwortsprachen Open Paper unterstützt, und PromptQuorum hat die Sprachbehandlung nicht getestet. Der kostenlose Base-Tarif erlaubt einen Test mit eigenen Arbeiten.
+- Nennt die Gründer, ihre Verbindung zu Khoj, den Fokus auf gehosteten Dienst und das Startdatum Juni 2025; gelesen am 23. Dezember 2026.
+- Listet die Tarife Base, Researcher und Teams und ihre Limits pro Funktion; gelesen am 23. Dezember 2026.
+- Nennt Khoj Inc. als Betreiber, die Adresse in Dover, DE, und die Datenverarbeitung in den USA; Stand der Seite 15. Mai 2025, gelesen am 23. Dezember 2026.
+- https://openpaper.ai/terms
+- Open Paper-Nutzungsbedingungen
+- Stand der Seite 4. Dezember 2026: Recht von Delaware, Schiedsverfahren, Upload-Rechte und die Aussage zum KI-Training; gelesen am 23. Dezember 2026.
+- Kanonisches Quellcode-Repository: README, AGPL-3.0-Lizenz, Sterne-Zahl und keine Releases oder Tags; gelesen am 23. Dezember 2026.
+- Jüngster Commit auf master vom 11. Dezember 2026; gelesen am 23. Dezember 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md
+- Open Paper DEVELOPMENT.md
+- Self-Hosting-Setup: Modelllisten, Anbieter-Schlüssel und Speicher; gelesen am 23. Dezember 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/server/.env.example
+- Open Paper server/.env.example
+- Modellstufen, Anbieter-Schlüssel und E2B-Sandbox-Schlüssel; gelesen am 23. Dezember 2026.
+- https://github.com/papersgpt/papersgpt-for-zotero
+- README für den PapersGPT-Vergleich; gelesen am 23. Dezember 2026.
+- https://github.com/khoj-ai/khoj
+- README für den Khoj-Vergleich; gelesen am 23. Dezember 2026.
+- https://github.com/MODSetter/SurfSense
+- README für den SurfSense-Vergleich; gelesen am 23. Dezember 2026.
+- [Khoj-Rezension](/de/power-local-llm/khoj-ai-second-brain-review) — ein quelloffener persönlicher Wissensassistent mit Unterstützung für lokale Modelle.
+- Open Paper : avis sur cet espace de travail IA pour lire des articles de recherche
+- Avis sur Open Paper : espace de travail IA pour articles
+- Open Paper ([openpaper.ai](https://openpaper.ai), code source sur [github.com/khoj-ai/openpaper](https://github.com/khoj-ai/openpaper)) est un espace de travail IA hébergé et open source (AGPL-3.0), conçu par Khoj Inc, pour lire, annoter et poser des questions sourcées sur des articles de recherche.
+- Avis sur Open Paper : espace hébergé open source (AGPL-3.0) sur openpaper.ai pour lire des articles avec réponses sourcées et Zotero. IA cloud.
+- **[Open Paper](https://openpaper.ai) est un espace de travail IA hébergé et open source (AGPL-3.0) de Khoj Inc pour lire des articles de recherche avec réponses citées.** Tarifs : Base gratuit, Researcher à 12 $/mois, Teams par siège ; les documents citent des fournisseurs IA cloud, aucun modèle loc
+- Open Paper est une application web hébergée pour lire des articles de recherche avec un assistant IA qui répond en citant le passage source, avec en plus l\'extraction de tableaux de données à l\'échelle d\'un projet et la synchronisation Zotero. Sa page tarifs, lue le 23 décembre 2026, liste un for
+- Licence : AGPL-3.0, selon le dépôt GitHub
+- Le dépôt GitHub compte environ ${ST.fr('open-paper')} étoiles et n'a publié aucune version ni tag officiel, lu le 23 décembre 2026
+- Selon le README GitHub, les réponses de l\'assistant IA citent le passage source du PDF téléversé
+- Les tableaux de données permettent de définir un schéma personnalisé et d\'extraire les champs correspondants dans tous les articles d\'un Project, exportés en CSV, selon le README
+- Conçu par Khoj Inc, dont les fondateurs ont aussi créé Khoj, un assistant open source « second cerveau » distinct qui prend en charge les modèles locaux d\'après son README
+- Open Paper est un espace de travail IA hébergé et open source (AGPL-3.0) pour lire, annoter et poser des questions sourcées sur des articles de recherche, avec extraction de tableaux de données à l\'échelle d\'un projet et synchronisation Zotero ; ses documents citent des fournisseurs IA cloud.
+- Plutôt que de lire une pile de PDF à froid, Open Paper est une application web où vous téléversez des articles, surlignez des passages et prenez des notes à côté d\'un assistant IA qui, selon son README, répond aux questions avec des citations cliquables vers le passage utilisé, extrait le même cham
+- Application web hébergée, connexion requise : pas de téléchargement ni d\'installation locale ; les documents lus ne citent aucune option d\'inférence locale
+- L\'assistant IA cite le passage source, selon le README ; surlignages et notes sont à côté de chaque article
+- Page tarifs : Base gratuit (10 téléversements, 5 000 crédits chat par semaine), Researcher à 12 $/mois (500 téléversements, 150 000 crédits par semaine), Teams par siège (1 500 téléversements par siège ; montant non affiché)
+- Maturité : le dépôt GitHub compte environ ${ST.fr('open-paper')} étoiles (lu le 23 décembre 2026) et n'a publié aucune version ni aucun tag officiel ; la version de [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) et de [server/pyproject.toml](https://githu
+- Dernière mise à jour amont : le dernier commit de la branche master du dépôt date du 11 décembre 2026, selon l\'[historique des commits GitHub](https://github.com/khoj-ai/openpaper/commits/master) lu le 23 décembre 2026, soit 12 jours plus tôt
+- Ce qu\'il n\'est pas : Open Paper n\'est pas optimisé pour l\'auto-hébergement. Le [README GitHub](https://github.com/khoj-ai/openpaper) dit qu\'il est « built primarily as a hosted service and isn\'t optimized for self-hosting », et la [page À propos](https://openpaper.ai/about) indique « we decide
+- À ne pas confondre avec Khoj, l\'autre projet des fondateurs ; voir [Open Paper face à d\'autres outils pour articles de recherche](#open-paper-competitors) ci-dessous pour les différences
+- PromptQuorum n\'a pas testé Open Paper en pratique ; cet avis rapporte ce que disent les sources listées sous Sources, chacune lue le 23 décembre 2026
+- Selon le [README GitHub](https://github.com/khoj-ai/openpaper) et [openpaper.ai/pricing](https://openpaper.ai/pricing), lus le 23 décembre 2026, les fonctions d\'Open Paper au-delà de la simple lecture de PDF se répartissent en plusieurs groupes.
+- Selon [DEVELOPMENT.md](https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md) et [server/.env.example](https://github.com/khoj-ai/openpaper/blob/master/server/.env.example), lus le 23 décembre 2026, un serveur auto-hébergé a besoin de listes de modèles pour ses niveaux smart et lite (et en
+- Conditions d\'utilisation
+- [openpaper.ai/terms](https://openpaper.ai/terms)
+- Le numéro de version d\'Open Paper est **0.1.0** : [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) et [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) indiquent tous deux 0.1.0 le 23 décembre 2026, et le dépôt
+- Selon [openpaper.ai/privacy](https://openpaper.ai/privacy) (datée du 15 mai 2025 sur la page) et [openpaper.ai/terms](https://openpaper.ai/terms) (datée du 4 décembre 2026 sur la page), toutes deux lues le 23 décembre 2026, Open Paper est exploité par Khoj Inc, qui traite les données aux États-Unis.
+- La politique de confidentialité nomme l\'exploitant **Khoj Inc.**, 1111B S Governors Ave #6322, Dover, DE 19904, et dit que pour les utilisateurs hors des États-Unis « we transfer the data to the United States and process it there »
+- Les conditions d\'utilisation (sections 1, 9 et 10) décrivent Khoj Inc. comme « a Delaware corporation », soumettent les conditions au droit de l\'État du Delaware et renvoient les litiges à un arbitrage contraignant selon les règles de l\'American Arbitration Association, tenu dans le Delaware
+- La section 4.3 des conditions indique que Khoj Inc. « does not use Your Content to train AI models » et recourt à des fournisseurs IA tiers « under commercial API terms that prohibit training on customer inputs and outputs » ; c\'est une déclaration du fabricant, que PromptQuorum n\'a pas vérifiée
+- La section 4.2 dit que Khoj Inc. ne revendique aucune propriété sur les documents téléversés et que l\'utilisateur est « responsible for ensuring you have the lawful right to upload and process any third-party materials (such as research papers) », y compris au titre de « any institutional or publis
+- La section 4.3 autorise Khoj Inc. et ses « infrastructure and AI service providers acting on our behalf » à stocker, traiter et transmettre le contenu téléversé pour faire fonctionner le service ; les pages lues n\'indiquent pas quel fournisseur traite une requête donnée, et les fichiers du dépôt no
+- La section 2.1 dit que le service « requires a monthly subscription fee », alors que la page tarifs liste un forfait Base à 0 $ ; les pages lues ne concilient pas les deux
+- La politique de confidentialité dit qu\'un utilisateur peut « review, update, or delete » les informations de son compte dans les paramètres du compte, et n\'indique aucune durée de conservation
+- L\'auto-hébergement du code open source est possible, mais le [README GitHub](https://github.com/khoj-ai/openpaper) dit que le projet « isn\'t optimized for self-hosting » ; qui s\'auto-héberge fournit ses propres clés de fournisseur de modèles, sa clé de bac à sable et son stockage, pas ceux d\'Ope
+- Il s\'agit de la formulation du fabricant, pas d\'un audit de PromptQuorum, et pas d\'un conseil juridique. PromptQuorum n\'a trouvé aucune mention d\'Ollama ni d\'une voie d\'inférence locale dans la politique de confidentialité, les conditions, le README, DEVELOPMENT.md ou server/.env.example ; li
+- Open Paper liste trois forfaits sur [openpaper.ai/pricing](https://openpaper.ai/pricing), lus le 23 décembre 2026 : deux avec un prix en dollars et un forfait Teams par siège dont la page n\'affiche pas le montant.
+- Téléversements / stockage
+- Téléversements / stockage
+- Téléversements / stockage
+- Par siège/mois, montant non affiché
+- Téléversements / stockage
+- Les limites de chat sont comptées en crédits et l\'audio en résumés. La page tarifs marque Researcher « Recommended », affiche un bouton « Set up a team » sur la carte Teams, liste les annotations sans limite par forfait et affiche « Coming Soon » à côté de Projects dans la carte Base. Les prix sont
+- Cela ne vous gêne pas que le contenu de vos articles soit traité par des fournisseurs IA cloud agissant pour Khoj Inc (les fichiers du dépôt nomment Gemini, OpenAI et Anthropic)
+- Vous avez besoin d\'une inférence IA locale ou hors ligne : les documents lus par PromptQuorum citent des fournisseurs cloud et ne décrivent aucune installation Ollama ou modèle local
+- Les limites du forfait gratuit (10 téléversements, 2 Projects) ne couvrent pas un flux de recherche actif ; cela mène probablement au forfait Researcher à 12 $/mois, ou à Teams, dont la page tarifs n\'affiche pas le prix par siège
+- Vous devez d\'abord confirmer vos droits de téléversement : la section 4.2 des conditions rend l\'utilisateur responsable du droit légal de téléverser des articles tiers, y compris au titre des conditions de licence d\'une institution ou d\'un éditeur
+- Vous voulez un outil pensé d\'abord pour l\'auto-hébergement : le README d\'Open Paper dit qu\'il « isn\'t optimized for self-hosting » ; voir [Open Paper face à d\'autres outils pour articles de recherche](#open-paper-competitors) ci-dessous pour des alternatives qui le sont
+- Open Paper est l\'un des nombreux outils IA pour travailler avec des articles de recherche. Chaque comparaison ci-dessous est attribuée au README du projet concerné, lu le 23 décembre 2026 ; PromptQuorum n\'a pas testé ces outils pour cet avis. Voir le [Local AI Directory](/fr/directory) pour le cat
+- **[PapersGPT](https://papersgpt.com)** : selon son [README GitHub](https://github.com/papersgpt/papersgpt-for-zotero), un plugin Zotero open source (AGPL-3.0) pour discuter avec des PDF et toute une bibliothèque Zotero, avec un serveur MCP Zotero pour des outils comme Claude Desktop, Claude Code et 
+- **[Khoj](https://khoj.dev)** : selon son [README GitHub](https://github.com/khoj-ai/khoj), une application IA personnelle open source (AGPL-3.0) qui indexe Markdown, PDF, Notion et d\'autres fichiers, se connecte depuis un navigateur, Obsidian ou Emacs, et fonctionne avec des modèles cloud ou locaux
+- **[SurfSense](https://www.surfsense.com)** : selon son [README GitHub](https://github.com/MODSetter/SurfSense), une application de bureau open source (Apache-2.0) décrite comme « air-gapped, private AI for confidential documents » et comme un agent de type NotebookLM ; le README indique que l\'index
+- Le forfait Base est gratuit avec des téléversements limités (10), un stockage limité (200 Mo) et des crédits chat et audio hebdomadaires limités. Un forfait Researcher à 12 $/mois relève ces limites, et la page tarifs affiche aussi un forfait Teams par siège sans montant, selon openpaper.ai/pricing 
+- Non. Open Paper est une application web hébergée, et ses propres fichiers DEVELOPMENT.md et server/.env.example décrivent des fournisseurs IA cloud (Gemini, OpenAI, Anthropic, ou un autre fournisseur via une URL de base de l\'API OpenAI Responses) et un bac à sable cloud E2B. PromptQuorum n\'a trouv
+- Oui. Le code sur github.com/khoj-ai/openpaper est sous licence AGPL-3.0, selon le fichier LICENSE du dépôt. Le README dit qu\'il est « built primarily as a hosted service and isn\'t optimized for self-hosting », même si DEVELOPMENT.md décrit une installation basée sur Docker pour qui apporte ses pro
+- Non. Selon la page À propos d\'Open Paper, les fondateurs d\'Open Paper ont aussi créé Khoj, une application IA personnelle open source dont le README cite la prise en charge de modèles locaux via Ollama, LM Studio et vLLM ; Open Paper est un espace de travail plus étroit, propre aux articles, dont 
+- Open Paper entraîne-t-il des modèles IA sur les articles téléversés ?
+- La section 4.3 des conditions d\'utilisation d\'Open Paper (datées du 4 décembre 2026, lues le 23 décembre 2026) indique que Khoj Inc. « does not use Your Content to train AI models » et recourt à des fournisseurs IA tiers « under commercial API terms that prohibit training on customer inputs and ou
+- Puis-je téléverser n\'importe quel article de recherche dans Open Paper ?
+- La section 4.2 des conditions rend l\'utilisateur responsable du droit légal de téléverser et de traiter des documents tiers tels que des articles de recherche, y compris au titre des conditions de licence d\'une institution ou d\'un éditeur. Vérifiez ces conditions avant de téléverser ; cette répon
+- Open Paper fonctionne-t-il en français, en allemand ou en japonais ?
+- La page tarifs, la page À propos, le README et les conditions, lus le 23 décembre 2026, n\'indiquent pas quelles langues d\'interface ou de réponse Open Paper prend en charge, et PromptQuorum n\'a pas testé la gestion des langues. Le forfait Base gratuit permet un essai avec vos propres articles.
+- Indique les fondateurs, leur lien avec Khoj, l\'orientation service hébergé et la date de lancement de juin 2025 ; lue le 23 décembre 2026.
+- Liste les forfaits Base, Researcher et Teams et leurs limites par fonction ; lue le 23 décembre 2026.
+- Nomme Khoj Inc. comme exploitant, indique l\'adresse de Dover (DE) et le traitement des données aux États-Unis ; datée du 15 mai 2025 sur la page, lue le 23 décembre 2026.
+- https://openpaper.ai/terms
+- Conditions d\'utilisation d\'Open Paper
+- Datées du 4 décembre 2026 sur la page : droit du Delaware, arbitrage, droits de téléversement et déclaration sur l\'entraînement IA ; lues le 23 décembre 2026.
+- Dépôt de code source de référence : README, licence AGPL-3.0, nombre d\'étoiles et absence de Releases ou Tags ; lu le 23 décembre 2026.
+- Dernier commit sur master daté du 11 décembre 2026 ; lu le 23 décembre 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md
+- DEVELOPMENT.md d\'Open Paper
+- Installation auto-hébergée : listes de modèles, clés de fournisseur et stockage ; lu le 23 décembre 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/server/.env.example
+- server/.env.example d\'Open Paper
+- Réglages des niveaux de modèles, clés de fournisseur et clé de bac à sable E2B ; lu le 23 décembre 2026.
+- https://github.com/papersgpt/papersgpt-for-zotero
+- README utilisé pour la comparaison avec PapersGPT ; lu le 23 décembre 2026.
+- https://github.com/khoj-ai/khoj
+- README utilisé pour la comparaison avec Khoj ; lu le 23 décembre 2026.
+- https://github.com/MODSetter/SurfSense
+- README utilisé pour la comparaison avec SurfSense ; lu le 23 décembre 2026.
+- [Avis sur Khoj](/fr/power-local-llm/khoj-ai-second-brain-review) : un assistant personnel de connaissances open source avec prise en charge des modèles locaux.
+- Open Paper: reseña de este espacio de trabajo de IA para leer artículos de investigación
+- Reseña de Open Paper: espacio de IA para leer papers
+- Open Paper ([openpaper.ai](https://openpaper.ai), código fuente en [github.com/khoj-ai/openpaper](https://github.com/khoj-ai/openpaper)) es un espacio de trabajo de IA alojado y de código abierto (AGPL-3.0), creado por Khoj Inc, para leer, anotar y hacer preguntas con citas sobre artículos de invest
+- Reseña de Open Paper: espacio alojado de código abierto (AGPL-3.0) en openpaper.ai para leer artículos con respuestas citadas y Zotero. IA en la nube.
+- **[Open Paper](https://openpaper.ai) es un espacio de trabajo de IA alojado y de código abierto (AGPL-3.0) de Khoj Inc para leer artículos de investigación con citas.** Precios: Base gratis, Researcher a 12 $/mes y Teams por puesto; sus documentos citan proveedores en la nube, ningún modelo local.
+- Open Paper es una aplicación web alojada para leer artículos de investigación con un asistente de IA que responde citando el pasaje de origen, además de extracción de tablas de datos a nivel de proyecto y sincronización con Zotero. Su página de precios, leída el 23 de diciembre de 2026, lista un pla
+- Licencia: AGPL-3.0, según el repositorio de GitHub
+- El repositorio de GitHub tiene unas ${ST.es('open-paper')} estrellas y no ha publicado ninguna versión ni etiqueta formal, leído el 23 de diciembre de 2026
+- Según el README de GitHub, las respuestas del asistente de IA citan el pasaje de origen del PDF subido
+- Las tablas de datos permiten definir un esquema personalizado y extraer los campos correspondientes de todos los artículos de un Project, exportados a CSV, según el README
+- Creado por Khoj Inc, cuyos fundadores también crearon Khoj, un asistente de código abierto de «segundo cerebro» independiente que, según su README, admite modelos locales
+- Open Paper es un espacio de trabajo de IA alojado y de código abierto (AGPL-3.0) para leer, anotar y hacer preguntas con citas sobre artículos de investigación, con extracción de tablas de datos a nivel de proyecto y sincronización con Zotero; sus documentos citan proveedores de IA en la nube.
+- En lugar de leer una pila de PDF en frío, Open Paper es una aplicación web donde subes artículos, resaltas pasajes y tomas notas junto a un asistente de IA que, según su README, responde con citas en las que se puede hacer clic al pasaje usado, extrae el mismo campo (como el tamaño de muestra o el m
+- Aplicación web alojada, requiere iniciar sesión: sin descarga ni instalación local; los documentos leídos no citan ninguna opción de inferencia local
+- El asistente de IA cita el pasaje de origen, según el README; los resaltados y las notas están junto a cada artículo
+- Página de precios: Base gratis (10 subidas, 5.000 créditos de chat semanales), Researcher a 12 $/mes (500 subidas, 150.000 créditos semanales), Teams por puesto (1.500 subidas por puesto; importe no mostrado)
+- Madurez: el repositorio de GitHub tiene unas ${ST.es('open-paper')} estrellas (leído el 23 de diciembre de 2026) y no ha publicado ninguna versión ni etiqueta formal, por lo que la versión de [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) y [server/pyproj
+- Última actualización upstream: el último commit de la rama master del repositorio es del 11 de diciembre de 2026, según el [historial de commits de GitHub](https://github.com/khoj-ai/openpaper/commits/master) leído el 23 de diciembre de 2026, 12 días antes
+- Lo que no es: Open Paper no está optimizado para el autoalojamiento. El [README de GitHub](https://github.com/khoj-ai/openpaper) dice que está «built primarily as a hosted service and isn\'t optimized for self-hosting», y la [página Acerca de](https://openpaper.ai/about) dice «we decided not to opti
+- No debe confundirse con Khoj, el otro proyecto de los fundadores; las diferencias están más abajo en [Open Paper frente a otras herramientas para artículos de investigación](#open-paper-competitors)
+- PromptQuorum no ha probado Open Paper en la práctica; esta reseña recoge lo que indican las fuentes listadas en Fuentes, cada una leída el 23 de diciembre de 2026
+- Según el [README de GitHub](https://github.com/khoj-ai/openpaper) y [openpaper.ai/pricing](https://openpaper.ai/pricing), leídos el 23 de diciembre de 2026, las funciones de Open Paper más allá de la simple visualización de PDF se dividen en varios grupos.
+- Según [DEVELOPMENT.md](https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md) y [server/.env.example](https://github.com/khoj-ai/openpaper/blob/master/server/.env.example), leídos el 23 de diciembre de 2026, un servidor autoalojado necesita listas de modelos para sus niveles smart y lite (
+- [openpaper.ai/terms](https://openpaper.ai/terms)
+- El número de versión de Open Paper es **0.1.0**: [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) y [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) indican ambos 0.1.0 el 23 de diciembre de 2026, y el reposito
+- Según [openpaper.ai/privacy](https://openpaper.ai/privacy) (fechada el 15 de mayo de 2025 en la página) y [openpaper.ai/terms](https://openpaper.ai/terms) (fechada el 4 de diciembre de 2026 en la página), ambas leídas el 23 de diciembre de 2026, Open Paper lo opera Khoj Inc, que trata los datos en E
+- La política de privacidad nombra como operador a **Khoj Inc.**, 1111B S Governors Ave #6322, Dover, DE 19904, y dice que, para usuarios fuera de Estados Unidos, «we transfer the data to the United States and process it there»
+- Los términos de servicio (secciones 1, 9 y 10) describen a Khoj Inc. como «a Delaware corporation», someten los términos a las leyes del Estado de Delaware y remiten las disputas a un arbitraje vinculante bajo las reglas de la American Arbitration Association, celebrado en Delaware
+- La sección 4.3 de los términos afirma que Khoj Inc. «does not use Your Content to train AI models» y usa proveedores de IA de terceros «under commercial API terms that prohibit training on customer inputs and outputs»; es una declaración del propio fabricante, que PromptQuorum no ha verificado
+- La sección 4.2 dice que Khoj Inc. no reclama la propiedad de los documentos subidos y que el usuario es «responsible for ensuring you have the lawful right to upload and process any third-party materials (such as research papers)», incluso según «any institutional or publisher license terms that app
+- La sección 4.3 permite a Khoj Inc. y a sus «infrastructure and AI service providers acting on our behalf» almacenar, procesar y transmitir el contenido subido para ejecutar el servicio; las páginas leídas no dicen qué proveedor atiende una solicitud concreta, y los archivos del repositorio nombran a
+- La sección 2.1 dice que el servicio «requires a monthly subscription fee», mientras que la página de precios lista un plan Base de 0 $; las páginas leídas no concilian ambas cosas
+- La política de privacidad dice que un usuario puede «review, update, or delete» la información de su cuenta en los ajustes de la cuenta, y no indica plazos de conservación
+- Autoalojar el código abierto es posible, pero el [README de GitHub](https://github.com/khoj-ai/openpaper) dice que el proyecto «isn\'t optimized for self-hosting»; quien se autoaloja aporta sus propias claves de proveedor de modelos, su clave de sandbox y su almacenamiento, no los de Open Paper
+- Esta es la redacción del propio fabricante, no una auditoría de PromptQuorum ni asesoramiento jurídico. PromptQuorum no encontró mención de Ollama ni de ninguna vía de inferencia local en la política de privacidad, los términos, el README, DEVELOPMENT.md ni server/.env.example; lee los documentos co
+- Open Paper lista tres planes en [openpaper.ai/pricing](https://openpaper.ai/pricing), leída el 23 de diciembre de 2026: dos con precio en dólares y un plan Teams por puesto cuyo importe la página no muestra.
+- Por puesto/mes, importe no mostrado
+- Los límites de chat se cuentan en créditos y el audio en resúmenes. La página de precios marca Researcher como «Recommended», muestra un botón «Set up a team» en la tarjeta de Teams, lista las anotaciones sin límite en cada plan y muestra «Coming Soon» junto a Projects en la tarjeta Base. Khoj Inc. 
+- No te importa que el contenido de tus artículos lo traten proveedores de IA en la nube que actúan por cuenta de Khoj Inc (los archivos del repositorio nombran a Gemini, OpenAI y Anthropic)
+- Necesitas inferencia de IA local o sin conexión: los documentos que leyó PromptQuorum citan proveedores en la nube y no describen ninguna configuración con Ollama ni modelos locales
+- Los límites del plan gratuito (10 subidas, 2 Projects) no cubren un flujo de investigación activo; eso apunta probablemente al plan Researcher de 12 $/mes, o a Teams, cuyo precio por puesto la página de precios no muestra
+- Debes confirmar primero tus derechos de subida: la sección 4.2 de los términos hace al usuario responsable del derecho legal a subir artículos de terceros, incluso según las condiciones de licencia de una institución o editorial
+- Quieres una herramienta pensada primero para el autoalojamiento: el propio README de Open Paper dice que «isn\'t optimized for self-hosting»; consulta [Open Paper frente a otras herramientas para artículos de investigación](#open-paper-competitors) más abajo para alternativas que sí lo están
+- Open Paper es una de varias herramientas de IA para trabajar con artículos de investigación. Cada comparación siguiente se atribuye al README del propio proyecto, leído el 23 de diciembre de 2026; PromptQuorum no probó estas herramientas para esta reseña. Consulta el [Local AI Directory](/es/directo
+- **[PapersGPT](https://papersgpt.com)**: según su [README de GitHub](https://github.com/papersgpt/papersgpt-for-zotero), un plugin de Zotero de código abierto (AGPL-3.0) para chatear con PDF y con toda una biblioteca de Zotero, con un servidor MCP de Zotero para herramientas como Claude Desktop, Clau
+- **[Khoj](https://khoj.dev)**: según su [README de GitHub](https://github.com/khoj-ai/khoj), una aplicación de IA personal de código abierto (AGPL-3.0) que indexa Markdown, PDF, Notion y otros archivos, se conecta desde un navegador, Obsidian o Emacs, y funciona con modelos en la nube o locales media
+- **[SurfSense](https://www.surfsense.com)**: según su [README de GitHub](https://github.com/MODSetter/SurfSense), una aplicación de escritorio de código abierto (Apache-2.0) descrita como «air-gapped, private AI for confidential documents» y como un agente al estilo NotebookLM; el README dice que el 
+- Esta no es una lista exhaustiva de herramientas de IA para artículos de investigación — ver el [Local AI Directory](/es/directory) para el catálogo completo y actualizado regularmente, incluida la propia entrada de Open Paper en el directorio.
+- El plan Base es gratuito, con subidas limitadas (10), almacenamiento limitado (200 MB) y créditos semanales de chat y audio limitados. Un plan Researcher de 12 $/mes eleva esos límites, y la página de precios muestra además un plan Teams por puesto sin importe, según openpaper.ai/pricing leída el 23
+- ¿Open Paper puede funcionar sin conexión a internet?
+- No. Open Paper es una aplicación web alojada, y sus propios archivos DEVELOPMENT.md y server/.env.example describen proveedores de IA en la nube (Gemini, OpenAI, Anthropic u otro proveedor mediante una URL base de la API OpenAI Responses) y un sandbox en la nube de E2B. PromptQuorum no encontró ning
+- Sí. El código en github.com/khoj-ai/openpaper tiene licencia AGPL-3.0, según el archivo LICENSE del repositorio. El README dice que está «built primarily as a hosted service and isn\'t optimized for self-hosting», aunque DEVELOPMENT.md describe una instalación basada en Docker para quien aporte sus 
+- No. Según la página Acerca de de Open Paper, los fundadores de Open Paper también crearon Khoj, una aplicación de IA personal de código abierto cuyo README cita compatibilidad con modelos locales mediante Ollama, LM Studio y vLLM; Open Paper es un espacio de trabajo más acotado y específico para art
+- ¿Open Paper entrena modelos de IA con los artículos subidos?
+- La sección 4.3 de los términos de servicio de Open Paper (fechados el 4 de diciembre de 2026, leídos el 23 de diciembre de 2026) afirma que Khoj Inc. «does not use Your Content to train AI models» y usa proveedores de IA de terceros «under commercial API terms that prohibit training on customer inpu
+- ¿Puedo subir cualquier artículo de investigación a Open Paper?
+- La sección 4.2 de los términos hace al usuario responsable del derecho legal a subir y procesar materiales de terceros, como artículos de investigación, incluso según las condiciones de licencia de una institución o editorial. Comprueba esas condiciones antes de subirlos; esta respuesta resume el te
+- ¿Open Paper funciona en español, alemán o japonés?
+- La página de precios, la página Acerca de, el README y los términos, leídos el 23 de diciembre de 2026, no indican qué idiomas de interfaz o de respuesta admite Open Paper, y PromptQuorum no probó el manejo de idiomas. El plan Base gratuito permite una prueba con tus propios artículos.
+- Página Acerca de de Open Paper
+- Indica los fundadores, su relación con Khoj, el enfoque de servicio alojado y la fecha de lanzamiento de junio de 2025; leída el 23 de diciembre de 2026.
+- Lista los planes Base, Researcher y Teams y sus límites por función; leída el 23 de diciembre de 2026.
+- Nombra a Khoj Inc. como operador, indica la dirección de Dover (DE) y el tratamiento de datos en Estados Unidos; fechada el 15 de mayo de 2025 en la página, leída el 23 de diciembre de 2026.
+- https://openpaper.ai/terms
+- Términos de servicio de Open Paper
+- Fechados el 4 de diciembre de 2026 en la página: ley de Delaware, arbitraje, derechos de subida y la declaración sobre entrenamiento de IA; leídos el 23 de diciembre de 2026.
+- Repositorio de código fuente de referencia: README, licencia AGPL-3.0, número de estrellas y ausencia de Releases o Tags; leído el 23 de diciembre de 2026.
+- Commits de Open Paper en GitHub
+- Último commit en master del 11 de diciembre de 2026; leído el 23 de diciembre de 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md
+- DEVELOPMENT.md de Open Paper
+- Configuración de autoalojamiento: listas de modelos, claves de proveedor y almacenamiento; leído el 23 de diciembre de 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/server/.env.example
+- server/.env.example de Open Paper
+- Ajustes de niveles de modelo, claves de proveedor y clave de sandbox de E2B; leído el 23 de diciembre de 2026.
+- https://github.com/papersgpt/papersgpt-for-zotero
+- README usado para la comparación con PapersGPT; leído el 23 de diciembre de 2026.
+- https://github.com/khoj-ai/khoj
+- README usado para la comparación con Khoj; leído el 23 de diciembre de 2026.
+- https://github.com/MODSetter/SurfSense
+- README usado para la comparación con SurfSense; leído el 23 de diciembre de 2026.
+- [Local AI Directory](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluida la entrada de Open Paper junto a otras herramientas de investigación y chat con documentos mencionadas arriba.
+- [Reseña de PapersGPT](/es/power-local-llm/papersgpt-review) — un plugin de Zotero de código abierto que chatea con PDF y puede funcionar con modelos locales o en la nube.
+- [Reseña de Khoj](/es/power-local-llm/khoj-ai-second-brain-review) — un asistente personal de conocimiento de código abierto con soporte para modelos locales.
+- [Reseña de SurfSense](/es/power-local-llm/surfsense-review) — un agente de investigación de escritorio de código abierto y sin conexión que mantiene su índice en tu propio equipo.
+- Open Paper: análise deste espaço de trabalho de IA para ler artigos de pesquisa
+- Análise do Open Paper: espaço de IA para ler artigos
+- O Open Paper ([openpaper.ai](https://openpaper.ai), código-fonte em [github.com/khoj-ai/openpaper](https://github.com/khoj-ai/openpaper)) é um espaço de trabalho de IA hospedado e de código aberto (AGPL-3.0), criado pela Khoj Inc, para ler, anotar e fazer perguntas com citações sobre artigos de pesq
+- Análise do Open Paper: espaço hospedado de código aberto (AGPL-3.0) em openpaper.ai para ler artigos com respostas citadas e Zotero. IA na nuvem.
+- **[Open Paper](https://openpaper.ai) é um espaço de trabalho de IA hospedado e de código aberto (AGPL-3.0) da Khoj Inc para ler artigos de pesquisa com citações.** Preços: Base grátis, Researcher a US$ 12/mês e Teams por assento; seus documentos citam provedores de IA na nuvem, nenhum modelo local.
+- O Open Paper é um aplicativo web hospedado para ler artigos de pesquisa com um assistente de IA que responde citando o trecho de origem, além de extração de tabelas de dados em nível de projeto e sincronização com o Zotero. Sua página de preços, lida em 23 de dezembro de 2026, lista um plano Base gr
+- Licença: AGPL-3.0, conforme o repositório do GitHub
+- O repositório do GitHub tem cerca de ${ST.pt('open-paper')} estrelas e não publicou nenhuma versão nem tag formal, lido em 23 de dezembro de 2026
+- Segundo o README do GitHub, as respostas do assistente de IA citam o trecho de origem do PDF enviado
+- As tabelas de dados permitem definir um esquema personalizado e extrair os campos correspondentes de todos os artigos de um Project, exportados em CSV, segundo o README
+- Criado pela Khoj Inc, cujos fundadores também criaram o Khoj, um assistente de código aberto de "segundo cérebro" separado que, segundo seu README, oferece suporte a modelos locais
+- O Open Paper é um espaço de trabalho de IA hospedado e de código aberto (AGPL-3.0) para ler, anotar e fazer perguntas com citações sobre artigos de pesquisa, com extração de tabelas de dados em nível de projeto e sincronização com o Zotero; seus documentos citam provedores de IA na nuvem.
+- Em vez de ler uma pilha de PDFs no escuro, o Open Paper é um aplicativo web em que você envia artigos, destaca trechos e faz anotações ao lado de um assistente de IA que, segundo seu README, responde com citações clicáveis para o trecho usado, extrai o mesmo campo (como tamanho da amostra ou método)
+- Aplicativo web hospedado, exige login: sem download nem instalação local; os documentos lidos não citam nenhuma opção de inferência local
+- O assistente de IA cita o trecho de origem, segundo o README; destaques e anotações ficam ao lado de cada artigo
+- Página de preços: Base grátis (10 envios, 5.000 créditos de chat semanais), Researcher a US$ 12/mês (500 envios, 150.000 créditos semanais), Teams por assento (1.500 envios por assento; valor não mostrado)
+- Maturidade: o repositório do GitHub tem cerca de ${ST.pt('open-paper')} estrelas (lido em 23 de dezembro de 2026) e não publicou nenhuma versão nem tag formal, então a versão em [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) e [server/pyproject.toml](http
+- Última atualização upstream: o commit mais recente na branch master do repositório é de 11 de dezembro de 2026, segundo o [histórico de commits do GitHub](https://github.com/khoj-ai/openpaper/commits/master) lido em 23 de dezembro de 2026, 12 dias antes
+- O que ele não é: o Open Paper não é otimizado para auto-hospedagem. O [README do GitHub](https://github.com/khoj-ai/openpaper) diz que ele é "built primarily as a hosted service and isn\'t optimized for self-hosting", e a [página Sobre](https://openpaper.ai/about) diz "we decided not to optimize hea
+- Não deve ser confundido com o Khoj, o outro projeto dos fundadores; as diferenças estão abaixo em [Open Paper vs. outras ferramentas para artigos de pesquisa](#open-paper-competitors)
+- A PromptQuorum não testou o Open Paper na prática; esta análise relata o que as fontes listadas em Fontes informam, cada uma lida em 23 de dezembro de 2026
+- Segundo o [README do GitHub](https://github.com/khoj-ai/openpaper) e [openpaper.ai/pricing](https://openpaper.ai/pricing), lidos em 23 de dezembro de 2026, os recursos do Open Paper além da simples visualização de PDF se dividem em alguns grupos.
+- Segundo [DEVELOPMENT.md](https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md) e [server/.env.example](https://github.com/khoj-ai/openpaper/blob/master/server/.env.example), lidos em 23 de dezembro de 2026, um servidor auto-hospedado precisa de listas de modelos para os níveis smart e lit
+- [openpaper.ai/terms](https://openpaper.ai/terms)
+- O número de versão do Open Paper é **0.1.0**: [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) e [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) indicam ambos 0.1.0 em 23 de dezembro de 2026, e o repositório n
+- Segundo [openpaper.ai/privacy](https://openpaper.ai/privacy) (datada de 15 de maio de 2025 na página) e [openpaper.ai/terms](https://openpaper.ai/terms) (datados de 4 de dezembro de 2026 na página), ambos lidos em 23 de dezembro de 2026, o Open Paper é operado pela Khoj Inc, que trata os dados nos E
+- A política de privacidade nomeia como operadora a **Khoj Inc.**, 1111B S Governors Ave #6322, Dover, DE 19904, e diz que, para usuários fora dos Estados Unidos, "we transfer the data to the United States and process it there"
+- Os termos de serviço (seções 1, 9 e 10) descrevem a Khoj Inc. como "a Delaware corporation", submetem os termos às leis do Estado de Delaware e encaminham disputas a arbitragem vinculante sob as regras da American Arbitration Association, realizada em Delaware
+- A seção 4.3 dos termos afirma que a Khoj Inc. "does not use Your Content to train AI models" e usa provedores de IA de terceiros "under commercial API terms that prohibit training on customer inputs and outputs"; é uma declaração do próprio fabricante, que a PromptQuorum não verificou
+- A seção 4.2 diz que a Khoj Inc. não reivindica a propriedade dos documentos enviados e que o usuário é "responsible for ensuring you have the lawful right to upload and process any third-party materials (such as research papers)", inclusive conforme "any institutional or publisher license terms that
+- A seção 4.3 permite que a Khoj Inc. e seus "infrastructure and AI service providers acting on our behalf" armazenem, processem e transmitam o conteúdo enviado para executar o serviço; as páginas lidas não dizem qual provedor atende uma solicitação específica, e os arquivos do repositório citam Gemin
+- A seção 2.1 diz que o serviço "requires a monthly subscription fee", enquanto a página de preços lista um plano Base de US$ 0; as páginas lidas não conciliam os dois
+- A política de privacidade diz que o usuário pode "review, update, or delete" as informações da conta nas configurações da conta e não informa prazos de retenção
+- Auto-hospedar o código aberto é possível, mas o [README do GitHub](https://github.com/khoj-ai/openpaper) diz que o projeto "isn\'t optimized for self-hosting"; quem se auto-hospeda fornece as próprias chaves de provedor de modelos, a chave de sandbox e o armazenamento, não os do Open Paper
+- Esta é a redação do próprio fabricante, não uma auditoria da PromptQuorum nem aconselhamento jurídico. A PromptQuorum não encontrou menção a Ollama nem a qualquer via de inferência local na política de privacidade, nos termos, no README, em DEVELOPMENT.md ou em server/.env.example; leia os documento
+- O Open Paper lista três planos em [openpaper.ai/pricing](https://openpaper.ai/pricing), lida em 23 de dezembro de 2026: dois com preço em dólares e um plano Teams por assento cujo valor a página não mostra.
+- Por assento/mês, valor não mostrado
+- 1.500 / 10 GB por assento
+- 300.000 / 150 por assento
+- Os limites de chat são contados em créditos e o áudio em resumos. A página de preços marca o Researcher como "Recommended", mostra um botão "Set up a team" no cartão do Teams, lista as anotações sem limite em cada plano e mostra "Coming Soon" ao lado de Projects no cartão Base. Os preços são definid
+- Você aceita que o conteúdo dos seus artigos seja tratado por provedores de IA na nuvem que atuam em nome da Khoj Inc (os arquivos do repositório citam Gemini, OpenAI e Anthropic)
+- Você precisa de inferência de IA local ou offline: os documentos lidos pela PromptQuorum citam provedores na nuvem e não descrevem nenhuma configuração com Ollama nem modelos locais
+- Os limites do plano gratuito (10 envios, 2 Projects) não cobrem um fluxo de pesquisa ativo; isso provavelmente aponta para o plano Researcher de US$ 12/mês, ou para o Teams, cujo preço por assento a página de preços não mostra
+- Você precisa confirmar antes seus direitos de envio: a seção 4.2 dos termos torna o usuário responsável pelo direito legal de enviar artigos de terceiros, inclusive conforme as condições de licença de uma instituição ou editora
+- Você quer uma ferramenta pensada primeiro para auto-hospedagem: o próprio README do Open Paper diz que ele "isn\'t optimized for self-hosting"; veja [Open Paper vs. outras ferramentas para artigos de pesquisa](#open-paper-competitors) abaixo para alternativas que são
+- O Open Paper é uma de várias ferramentas de IA para trabalhar com artigos de pesquisa. Cada comparação abaixo é atribuída ao README do próprio projeto, lido em 23 de dezembro de 2026; a PromptQuorum não testou essas ferramentas para esta análise. Veja o [Local AI Directory](/pt/directory) para o cat
+- **[PapersGPT](https://papersgpt.com)**: segundo seu [README do GitHub](https://github.com/papersgpt/papersgpt-for-zotero), um plugin do Zotero de código aberto (AGPL-3.0) para conversar com PDFs e com toda uma biblioteca do Zotero, com um servidor MCP do Zotero para ferramentas como Claude Desktop, 
+- **[Khoj](https://khoj.dev)**: segundo seu [README do GitHub](https://github.com/khoj-ai/khoj), um aplicativo de IA pessoal de código aberto (AGPL-3.0) que indexa Markdown, PDF, Notion e outros arquivos, conecta-se por navegador, Obsidian ou Emacs e roda com modelos na nuvem ou locais via Ollama, LM 
+- **[SurfSense](https://www.surfsense.com)**: segundo seu [README do GitHub](https://github.com/MODSetter/SurfSense), um aplicativo de desktop de código aberto (Apache-2.0) descrito como "air-gapped, private AI for confidential documents" e como um agente no estilo NotebookLM; o README diz que o índic
+- Esta não é uma lista exaustiva de ferramentas de IA para artigos de pesquisa — veja o [Local AI Directory](/pt/directory) para o catálogo completo e atualizado regularmente, incluindo a própria entrada do Open Paper no diretório.
+- O plano Base é gratuito, com envios limitados (10), armazenamento limitado (200 MB) e créditos semanais de chat e áudio limitados. Um plano Researcher de US$ 12/mês aumenta esses limites, e a página de preços também mostra um plano Teams por assento sem valor, segundo openpaper.ai/pricing lida em 23
+- O Open Paper funciona sem conexão com a internet?
+- Não. O Open Paper é um aplicativo web hospedado, e seus próprios arquivos DEVELOPMENT.md e server/.env.example descrevem provedores de IA na nuvem (Gemini, OpenAI, Anthropic ou outro provedor por meio de uma URL base da API OpenAI Responses) e um sandbox na nuvem do E2B. A PromptQuorum não encontrou
+- Sim. O código em github.com/khoj-ai/openpaper tem licença AGPL-3.0, conforme o arquivo LICENSE do repositório. O README diz que ele é "built primarily as a hosted service and isn\'t optimized for self-hosting", embora o DEVELOPMENT.md descreva uma instalação baseada em Docker para quem fornecer as p
+- Não. Segundo a página Sobre do Open Paper, os fundadores do Open Paper também criaram o Khoj, um aplicativo de IA pessoal de código aberto cujo README cita suporte a modelos locais via Ollama, LM Studio e vLLM; o Open Paper é um espaço de trabalho mais restrito e específico para artigos, cujos docum
+- O Open Paper treina modelos de IA com os artigos enviados?
+- A seção 4.3 dos termos de serviço do Open Paper (datados de 4 de dezembro de 2026, lidos em 23 de dezembro de 2026) afirma que a Khoj Inc. "does not use Your Content to train AI models" e usa provedores de IA de terceiros "under commercial API terms that prohibit training on customer inputs and outp
+- Posso enviar qualquer artigo de pesquisa ao Open Paper?
+- A seção 4.2 dos termos torna o usuário responsável pelo direito legal de enviar e processar materiais de terceiros, como artigos de pesquisa, inclusive conforme as condições de licença de uma instituição ou editora. Confira essas condições antes de enviar; esta resposta resume o texto do fabricante 
+- O Open Paper funciona em português, alemão ou japonês?
+- A página de preços, a página Sobre, o README e os termos, lidos em 23 de dezembro de 2026, não informam quais idiomas de interface ou de resposta o Open Paper aceita, e a PromptQuorum não testou o tratamento de idiomas. O plano Base gratuito permite um teste com os seus próprios artigos.
+- Informa os fundadores, a ligação deles com o Khoj, o foco em serviço hospedado e a data de lançamento de junho de 2025; lida em 23 de dezembro de 2026.
+- Lista os planos Base, Researcher e Teams e seus limites por recurso; lida em 23 de dezembro de 2026.
+- Nomeia a Khoj Inc. como operadora, informa o endereço em Dover (DE) e o tratamento de dados nos Estados Unidos; datada de 15 de maio de 2025 na página, lida em 23 de dezembro de 2026.
+- https://openpaper.ai/terms
+- Termos de serviço do Open Paper
+- Datados de 4 de dezembro de 2026 na página: lei de Delaware, arbitragem, direitos de envio e a declaração sobre treinamento de IA; lidos em 23 de dezembro de 2026.
+- Repositório de código-fonte de referência: README, licença AGPL-3.0, número de estrelas e ausência de Releases ou Tags; lido em 23 de dezembro de 2026.
+- Commit mais recente em master de 11 de dezembro de 2026; lido em 23 de dezembro de 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md
+- DEVELOPMENT.md do Open Paper
+- Configuração de auto-hospedagem: listas de modelos, chaves de provedor e armazenamento; lido em 23 de dezembro de 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/server/.env.example
+- server/.env.example do Open Paper
+- Configurações de níveis de modelo, chaves de provedor e chave de sandbox do E2B; lido em 23 de dezembro de 2026.
+- https://github.com/papersgpt/papersgpt-for-zotero
+- README usado na comparação com o PapersGPT; lido em 23 de dezembro de 2026.
+- https://github.com/khoj-ai/khoj
+- README usado na comparação com o Khoj; lido em 23 de dezembro de 2026.
+- https://github.com/MODSetter/SurfSense
+- README usado na comparação com o SurfSense; lido em 23 de dezembro de 2026.
+- [Local AI Directory](/pt/directory) — o catálogo completo de ferramentas de IA local ao qual este artigo pertence, incluindo a entrada do Open Paper ao lado de outras ferramentas de pesquisa e chat com documentos abordadas acima.
+- [Análise do PapersGPT](/pt/power-local-llm/papersgpt-review) — um plugin do Zotero de código aberto que conversa com PDFs e pode funcionar com modelos locais ou em nuvem.
+- [Análise do Khoj](/pt/power-local-llm/khoj-ai-second-brain-review) — um assistente pessoal de conhecimento de código aberto com suporte a modelos locais.
+- [Análise do SurfSense](/pt/power-local-llm/surfsense-review) — um agente de pesquisa de desktop de código aberto e offline que mantém seu índice na sua própria máquina.
+- Open Paperレビュー：研究論文を読むためのホスト型AIワークスペース
+- Open Paperレビュー：論文を読むホスト型AI
+- Open Paper（[openpaper.ai](https://openpaper.ai)、ソースコードは[github.com/khoj-ai/openpaper](https://github.com/khoj-ai/openpaper)）は、Khoj Incが開発した、研究論文を読み、注釈を付け、出典付きで質問できるオープンソース（AGPL-3.0）のホスト型AIワークスペースです。論文をProjectsにまとめて複数論文を横断する質問に答え、プロジェクト全体でカスタムデータテーブルを抽出し（各セルが出典にリンク）、Zoteroライブラリをインポート・同期し、論文の音声要約を生成でき
+- Open Paperレビュー：openpaper.aiのオープンソース（AGPL-3.0）のホスト型ワークスペース。出典付き回答とZotero連携で論文を読む。AIはクラウド。
+- **[Open Paper](https://openpaper.ai)は、Khoj Incが開発した、研究論文を読み、出典付きで質問できるオープンソース（AGPL-3.0）のホスト型AIワークスペースです。** 料金ページにはBase（無料）、Researcher（月額12ドル）、席ごとのTeamsが載っています。資料に挙がるのはクラウドのAIプロバイダーで、ローカルモデルの設定はありません。
+- Open Paperは、出典となる箇所を引用して回答するAIアシスタントを備えた、研究論文を読むためのホスト型Webアプリです。プロジェクト単位のデータテーブル抽出とZotero同期も備えています。料金ページ（2026年12月23日に読み取り）には、アップロードと週ごとのチャット・音声クレジットに制限がある無料のBaseプラン、上限が高い月額12ドルのResearcherプラン、金額が表示されていない席ごとのTeamsプランが載っています。
+- ライセンス：GitHubリポジトリによるとAGPL-3.0
+- GitHubリポジトリのスターは約${ST.ja('open-paper')}で、正式なリリースやタグはありません（2026年12月23日に読み取り）
+- GitHubのREADMEによると、AIアシスタントの回答はアップロードしたPDFの出典箇所を引用します
+- データテーブルでは、カスタムスキーマを定義し、Project内のすべての論文から該当項目を抽出してCSVにエクスポートできます（READMEによる）
+- Khoj Incが開発。創業者は、READMEによるとローカルモデルに対応する別のオープンソース「セカンドブレイン」アシスタントKhojも開発しています
+- Open Paperは、研究論文を読み、注釈を付け、出典付きで質問できるオープンソース（AGPL-3.0）のホスト型AIワークスペースで、プロジェクト単位のデータテーブル抽出とZotero同期を備えています。資料に挙がるのはクラウドのAIプロバイダーです。
+- PDFの束をいきなり読む代わりに、Open Paperは論文をアップロードして箇所をハイライトし、AIアシスタントの隣でメモを取れるWebアプリです。READMEによると、アシスタントは使った箇所へのクリック可能な引用付きで質問に答え、プロジェクト内のすべての論文から同じ項目（サンプルサイズや手法など）を1つの表に抜き出し、既存のZoteroライブラリとも同期できます。
+- ホスト型Webアプリでサインインが必要：ダウンロードもローカルインストールもなく、読み取った資料にローカル推論の選択肢はありません
+- READMEによると、AIアシスタントは出典箇所を引用し、ハイライトとメモは各論文の隣に表示されます
+- 料金ページ：Base無料（アップロード10件、週5,000チャットクレジット）、Researcher月額12ドル（500件、週150,000クレジット）、席ごとのTeams（1席あたり1,500件、金額は非表示）
+- 成熟度：GitHubリポジトリのスターは約${ST.ja('open-paper')}（2026年12月23日に読み取り）で、正式なリリースやタグは公開されていません。[client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json)と[server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml)のバージョン（0.1.0）が、このレビューで見つかった唯一
+- 最後の上流更新：リポジトリのmasterブランチの最新コミットは2026年12月11日付で、2026年12月23日に読み取った[GitHubのコミット履歴](https://github.com/khoj-ai/openpaper/commits/master)によると、その12日前です
+- そうではないもの：Open Paperはセルフホスト向けに最適化されていません。[GitHubのREADME](https://github.com/khoj-ai/openpaper)は「built primarily as a hosted service and isn\'t optimized for self-hosting」と述べ、[Aboutページ](https://openpaper.ai/about)は「we decided not to optimize heavily on the self-hosting experience this time around」と述べて
+- 同じ創業者が開発した別のプロジェクトKhojと混同しないでください。両者の違いは下記[Open Paperと他の研究論文ツールの比較](#open-paper-competitors)を参照してください
+- PromptQuorumはOpen Paperを実際に試していません。このレビューは、出典欄に挙げた情報源が述べている内容を、2026年12月23日に読み取った時点で報告したものです
+- [GitHubのREADME](https://github.com/khoj-ai/openpaper)と[openpaper.ai/pricing](https://openpaper.ai/pricing)（いずれも2026年12月23日に読み取り）によると、単純なPDF表示を超えるOpen Paperの機能はいくつかのグループに分かれます。
+- [DEVELOPMENT.md](https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md)と[server/.env.example](https://github.com/khoj-ai/openpaper/blob/master/server/.env.example)（いずれも2026年12月23日に読み取り）によると、セルフホストのサーバーにはsmartとlite（任意でmedium）の各階層のモデル一覧（provider:model形式）と、そこに挙がるプロバイダー（Gemini、OpenAI、Anthropic
+- [openpaper.ai/terms](https://openpaper.ai/terms)
+- Open Paperのバージョン番号は**0.1.0**です。[client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json)と[server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml)は2026年12月23日に読み取った時点でどちらも0.1.0で、リポジトリにはリリースもタグもありません。ウェブサイトにはバージョン番号の記載がありません。
+- [openpaper.ai/privacy](https://openpaper.ai/privacy)（ページ上の日付は2025年5月15日）と[openpaper.ai/terms](https://openpaper.ai/terms)（ページ上の日付は2026年12月4日）によると（いずれも2026年12月23日に読み取り）、Open PaperはKhoj Incが運営し、データを米国で処理しています。
+- プライバシーポリシーは運営者を**Khoj Inc.**（1111B S Governors Ave #6322, Dover, DE 19904）とし、米国外のユーザーについては「we transfer the data to the United States and process it there」と述べています
+- 利用規約（第1条、第9条、第10条）はKhoj Inc.を「a Delaware corporation」と記し、規約はデラウェア州法に準拠し、紛争はデラウェア州で行われるAmerican Arbitration Associationの規則による拘束力のある仲裁に付されると述べています
+- 利用規約の第4.3条は、Khoj Inc.が「does not use Your Content to train AI models」と述べ、第三者のAIプロバイダーを「under commercial API terms that prohibit training on customer inputs and outputs」で利用するとしています。これは開発元自身の記述であり、PromptQuorumは確認していません
+- 第4.2条は、Khoj Inc.はアップロードされた文書の所有権を主張せず、ユーザーが「responsible for ensuring you have the lawful right to upload and process any third-party materials (such as research papers)」を負い、「any institutional or publisher license terms that apply to you」も含むと述べています
+- 第4.3条は、Khoj Inc.とその「infrastructure and AI service providers acting on our behalf」が、サービスの運営のためにアップロードされた内容を保存・処理・送信することを認めています。読み取ったページには、個々のリクエストをどのプロバイダーが処理するかの記載はなく、リポジトリのファイルは対応プロバイダーとしてGemini、OpenAI、Anthropicを挙げています
+- 第2.1条はサービスが「requires a monthly subscription fee」と述べていますが、料金ページには0ドルのBaseプランが載っています。読み取ったページはこの2点を調整していません
+- プライバシーポリシーは、ユーザーがアカウント設定でアカウント情報を「review, update, or delete」できると述べていますが、保持期間は記載していません
+- オープンソースコードのセルフホストは可能ですが、[GitHubのREADME](https://github.com/khoj-ai/openpaper)はプロジェクトが「isn\'t optimized for self-hosting」と述べています。セルフホストする人は、Open Paperのものではなく、自分のモデルプロバイダーキー、サンドボックスキー、ストレージを用意します
+- これは開発元自身の記述であり、PromptQuorumによる監査でも法的助言でもありません。PromptQuorumは、プライバシーポリシー、利用規約、README、DEVELOPMENT.md、server/.env.exampleのいずれにもOllamaやローカル推論の経路への言及を見つけられませんでした。未公開の研究や機微な研究をアップロードする前に、文書の全文をお読みください。
+- Open Paperは[openpaper.ai/pricing](https://openpaper.ai/pricing)（2026年12月23日に読み取り）に3つのプランを載せています。ドル建ての価格があるのは2つで、席ごとのTeamsプランは金額が表示されていません。
+- チャットの上限はクレジット、音声は要約の件数で数えます。料金ページはResearcherに「Recommended」と表示し、Teamsカードに「Set up a team」ボタンを置き、注釈はどのプランでも上限なしとし、Baseカードのプロジェクトの横に「Coming Soon」と表示しています。価格はKhoj Inc.が米ドルで設定しています。ライセンス：[AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE)（リポジトリのLICENSEファイルとGitHubのライセンス欄による、2026年12月23日に読み取
+- 論文の内容を、Khoj Incの委託を受けたクラウドのAIプロバイダーが処理することを許容できる（リポジトリのファイルはGemini、OpenAI、Anthropicを挙げています）
+- ローカルまたはオフラインのAI推論が必要：PromptQuorumが読み取った資料はクラウドプロバイダーを挙げており、Ollamaやローカルモデルのセットアップはありません
+- 無料プランの上限（アップロード10件、プロジェクト2件）では活発な研究ワークフローを賄えない：おそらく月額12ドルのResearcherプランか、料金ページが席ごとの価格を示していないTeamsが候補になります
+- 先にアップロードの権利を確認する必要がある：利用規約の第4.2条は、機関や出版社のライセンス条件を含め、第三者の論文をアップロードする法的権利の確保をユーザーの責任としています
+- セルフホストを第一に考えたツールが欲しい：Open Paper自身のREADMEは「isn\'t optimized for self-hosting」と述べています。そうしたツールは下記[Open Paperと他の研究論文ツールの比較](#open-paper-competitors)を参照してください
+- Open Paperは、研究論文を扱う複数のAIツールの1つです。以下の比較は、各プロジェクト自身のREADME（2026年12月23日に読み取り）に帰属しており、PromptQuorumはこのレビューのためにこれらのツールを試していません。全カタログは[Local AI Directory](/ja/directory)を参照してください。
+- **[PapersGPT](https://papersgpt.com)**：[GitHubのREADME](https://github.com/papersgpt/papersgpt-for-zotero)によると、PDFやZoteroライブラリ全体とチャットできるオープンソース（AGPL-3.0）のZoteroプラグインで、Claude Desktop、Claude Code、Cursorなどのツール向けのZotero MCPサーバーを備えています。内蔵のローカルモデル、Ollama、クラウドモデルを選択肢に挙げており、Open Paperの資料がクラウドプロバイダーを挙げているのとは異
+- **[Khoj](https://khoj.dev)**：[GitHubのREADME](https://github.com/khoj-ai/khoj)によると、オープンソース（AGPL-3.0）の個人向けAIアプリで、Markdown、PDF、Notionなどのファイルをインデックスし、ブラウザ、Obsidian、Emacsから接続でき、クラウドモデルまたはOllama、LM Studio、vLLM、OpenAI互換APIによるローカルモデルで動作します。READMEはKhojがセルフホスト専用だと述べています。Open Paperの[Aboutページ](https://openpaper
+- **[SurfSense](https://www.surfsense.com)**：[GitHubのREADME](https://github.com/MODSetter/SurfSense)によると、「air-gapped, private AI for confidential documents」と説明されるオープンソース（Apache-2.0）のデスクトップアプリで、NotebookLMのようなエージェントです。READMEは、インデックスはユーザーのディスク上に残り、ユーザーがローカルまたはリモートのモデルを選ぶと述べています。[SurfSenseレビュー](/ja/power-
+- Baseプランは無料ですが、論文アップロード（10件）、容量（200MB）、週ごとのチャット・音声クレジットに制限があります。月額12ドルのResearcherプランではこれらの上限が上がり、料金ページには金額のない席ごとのTeamsプランも載っています（openpaper.ai/pricing、2026年12月23日に読み取り）。
+- いいえ。Open Paperはホスト型Webアプリで、自身のDEVELOPMENT.mdとserver/.env.exampleにはクラウドのAIプロバイダー（Gemini、OpenAI、Anthropic、またはOpenAI Responses APIのベースURL経由の別のプロバイダー）とE2Bのクラウドサンドボックスが記載されています。PromptQuorumは、2026年12月23日に読み取った資料にOllamaやローカルモデルのセットアップを見つけられませんでした。
+- はい。github.com/khoj-ai/openpaperのコードは、リポジトリのLICENSEファイルによるとAGPL-3.0でライセンスされています。READMEは「built primarily as a hosted service and isn\'t optimized for self-hosting」と述べていますが、DEVELOPMENT.mdには、自分のモデルプロバイダーキー、サンドボックスキー、ストレージを用意する人向けのDockerベースのセットアップが記載されています。
+- いいえ。Open PaperのAboutページによると、Open Paperの創業者はKhojも開発しています。KhojはREADMEがOllama、LM Studio、vLLMによるローカルモデル対応を挙げているオープンソースの個人向けAIアプリです。Open Paperはより範囲が狭く論文に特化したワークスペースで、資料にはクラウドプロバイダーが挙がっています。
+- Open Paperはアップロードした論文でAIモデルを学習しますか？
+- Open Paperの利用規約（日付は2026年12月4日、2026年12月23日に読み取り）の第4.3条は、Khoj Inc.が「does not use Your Content to train AI models」と述べ、第三者のAIプロバイダーを「under commercial API terms that prohibit training on customer inputs and outputs」で利用するとしています。これは開発元自身の記述であり、PromptQuorumは確認していません。
+- どんな研究論文でもOpen Paperにアップロードできますか？
+- 利用規約の第4.2条は、機関や出版社のライセンス条件を含め、研究論文などの第三者の資料をアップロードして処理する法的権利の確保をユーザーの責任としています。アップロードする前にこれらの条件を確認してください。この回答は開発元の文面をまとめたもので、法的助言ではありません。
+- 料金ページ、Aboutページ、README、利用規約（2026年12月23日に読み取り）には、Open Paperが対応するインターフェースや回答の言語の記載がなく、PromptQuorumも言語の扱いを試していません。無料のBaseプランで自分の論文を使って試せます。
+- 創業者、Khojとの関係、ホスト型サービスという方針、2025年6月のローンチ時期を記載しています。2026年12月23日に読み取り。
+- Base、Researcher、Teamsの各プランと機能ごとの上限を記載しています。2026年12月23日に読み取り。
+- 運営者としてKhoj Inc.、Dover（DE）の住所、米国でのデータ処理を記載しています。ページ上の日付は2025年5月15日、2026年12月23日に読み取り。
+- https://openpaper.ai/terms
+- ページ上の日付は2026年12月4日。デラウェア州法、仲裁、アップロードの権利、AI学習に関する記述を含みます。2026年12月23日に読み取り。
+- 正規のソースコードリポジトリ：README、AGPL-3.0ライセンス、スター数、リリースやタグがないこと。2026年12月23日に読み取り。
+- masterの最新コミットは2026年12月11日付。2026年12月23日に読み取り。
+- https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md
+- Open PaperのDEVELOPMENT.md
+- セルフホストのセットアップ：モデル一覧、プロバイダーキー、ストレージ。2026年12月23日に読み取り。
+- https://github.com/khoj-ai/openpaper/blob/master/server/.env.example
+- Open Paperのserver/.env.example
+- モデル階層の設定、プロバイダーキー、E2Bサンドボックスキー。2026年12月23日に読み取り。
+- https://github.com/papersgpt/papersgpt-for-zotero
+- PapersGPTとの比較に使ったREADME。2026年12月23日に読み取り。
+- https://github.com/khoj-ai/khoj
+- Khojとの比較に使ったREADME。2026年12月23日に読み取り。
+- https://github.com/MODSetter/SurfSense
+- SurfSenseとの比較に使ったREADME。2026年12月23日に読み取り。
+- [Khojレビュー](/ja/power-local-llm/khoj-ai-second-brain-review)：オープンソースの個人向けナレッジアシスタントで、ローカルモデルに対応しています。
+- Open Paper 点评：用于阅读研究论文的托管式 AI 工作区
+- Open Paper 点评：阅读论文的托管式 AI 工作区
+- Open Paper（[openpaper.ai](https://openpaper.ai)，源代码见 [github.com/khoj-ai/openpaper](https://github.com/khoj-ai/openpaper)）是由 Khoj Inc 开发的开源（AGPL-3.0）托管式 AI 工作区，用于阅读、注释研究论文，并对论文进行带引用来源的提问。它将论文归入 Projects 以支持跨论文提问，可在整个项目范围内提取自定义数据表（每个单元格都链接到其来源），可导入并同步 Zotero 库，还能生成论文的音频概述。本点评汇总了开发方页面和公开代码仓库对 Open Pap
+- Open Paper 点评：openpaper.ai 上的开源（AGPL-3.0）托管式工作区，支持带引用来源的论文阅读问答和 Zotero 同步。AI 在云端运行。
+- **[Open Paper](https://openpaper.ai) 是由 Khoj Inc 开发的开源（AGPL-3.0）托管式 AI 工作区，用于阅读研究论文并进行带引用来源的提问。** 其定价页列出免费的 Base 套餐、每月 12 美元的 Researcher 套餐和按席位计费的 Teams 套餐；其文档提到的是云端 AI 提供商，没有本地模型设置。
+- Open Paper 是一个托管式网页应用，用于阅读研究论文，其 AI 助手会在回答时引用来源段落，并支持项目范围内的数据表提取和 Zotero 同步。其定价页（2026年12月23日阅读）列出：免费的 Base 套餐，论文上传数量及每周聊天和音频额度有限；每月 12 美元、限额更高的 Researcher 套餐；以及按席位计费、页面未显示价格的 Teams 套餐。
+- 许可证：AGPL-3.0，来自 GitHub 仓库
+- GitHub 仓库约有 ${ST.zh('open-paper')} 个星标，未发布正式版本或标签（2026年12月23日阅读）
+- 根据 GitHub README，AI 助手的回答会引用所上传 PDF 中的来源段落
+- 数据表允许用户定义自定义字段结构，并在一个 Project 内的所有论文中提取对应字段，导出为 CSV（根据 README）
+- 由 Khoj Inc 开发，其创始人也开发了 Khoj，这是另一款开源「第二大脑」助手，据其 README 支持本地模型
+- Open Paper 是开源（AGPL-3.0）的托管式 AI 工作区，用于阅读、注释研究论文并进行带引用来源的提问，支持项目范围内的数据表提取和 Zotero 同步；其文档提到的是云端 AI 提供商。
+- 与其硬着头皮读一堆 PDF，不如用 Open Paper：这是一个网页应用，你可以上传论文、高亮段落，并在 AI 助手旁边做笔记。根据其 README，助手会用可点击的引用指向所用段落来回答问题，把一个项目中每篇论文的同一字段（如样本量或方法）提取到一张表里，还可以与你已有的 Zotero 库同步。
+- 托管式网页应用，需登录：无需下载或本地安装；所读文档没有提到本地推理选项
+- 根据 README，AI 助手会引用来源段落；高亮和笔记就在每篇论文旁边
+- 定价页：Base 免费（10篇上传、每周 5,000 聊天额度），Researcher 每月 12 美元（500篇上传、每周 150,000 额度），Teams 按席位计费（每席位 1,500篇上传；价格未显示）
+- 成熟度：GitHub 仓库约有 ${ST.zh('open-paper')} 个星标（2026年12月23日阅读），未发布任何正式版本或标签，因此 [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) 和 [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) 中的版本号（0.1.0）是本点评能找到的唯一版本号
+- 最近一次上游更新：仓库 master 分支的最新提交日期为2026年12月11日，据[GitHub 提交历史](https://github.com/khoj-ai/openpaper/commits/master)（2026年12月23日阅读），比阅读日早 12 天
+- 它不是什么：Open Paper 没有针对自托管优化。[GitHub README](https://github.com/khoj-ai/openpaper) 称它「built primarily as a hosted service and isn\'t optimized for self-hosting」，[关于页面](https://openpaper.ai/about)称「we decided not to optimize heavily on the self-hosting experience this time around」；仓库中描述了基于 Docker 的部署方式
+- 不要与创始人的另一个项目 Khoj 混淆；两者的区别见下文[Open Paper 与其他研究论文工具对比](#open-paper-competitors)
+- PromptQuorum 没有实际测试过 Open Paper；本点评报告的是「来源」部分所列来源的表述，均于2026年12月23日阅读
+- 根据 [GitHub README](https://github.com/khoj-ai/openpaper) 和 [openpaper.ai/pricing](https://openpaper.ai/pricing)（均于2026年12月23日阅读），Open Paper 除基本的 PDF 查看之外的功能可分为几类。
+- 根据 [DEVELOPMENT.md](https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md) 和 [server/.env.example](https://github.com/khoj-ai/openpaper/blob/master/server/.env.example)（均于2026年12月23日阅读），自托管服务器需要为 smart 和 lite（可选 medium）层级提供模型列表（格式为 provider:model），以及其中所列提供商的 API 密钥：Gemini、OpenAI、Anthropic，
+- [openpaper.ai/terms](https://openpaper.ai/terms)
+- Open Paper 的版本号为 **0.1.0**：[client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) 和 [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) 在2026年12月23日阅读时均为 0.1.0，仓库未列出任何 Releases 或 Tags。网站未标明版本号。
+- 根据 [openpaper.ai/privacy](https://openpaper.ai/privacy)（页面标注日期为2025年5月15日）和 [openpaper.ai/terms](https://openpaper.ai/terms)（页面标注日期为2026年12月4日）（均于2026年12月23日阅读），Open Paper 由 Khoj Inc 运营，数据在美国处理。
+- 隐私政策将运营方列为 **Khoj Inc.**，地址为 1111B S Governors Ave #6322, Dover, DE 19904，并称对美国以外的用户「we transfer the data to the United States and process it there」
+- 服务条款（第 1、9、10 条）称 Khoj Inc. 是「a Delaware corporation」，条款受特拉华州法律管辖，争议提交在特拉华州进行、依据 American Arbitration Association 规则的有约束力的仲裁
+- 条款第 4.3 条称 Khoj Inc.「does not use Your Content to train AI models」，并在「under commercial API terms that prohibit training on customer inputs and outputs」的条件下使用第三方 AI 提供商；这是开发方自己的表述，PromptQuorum 未予核实
+- 第 4.2 条称 Khoj Inc. 不主张对所上传文档的所有权，用户须「responsible for ensuring you have the lawful right to upload and process any third-party materials (such as research papers)」，其中包括「any institutional or publisher license terms that apply to you」
+- 第 4.3 条允许 Khoj Inc. 及其「infrastructure and AI service providers acting on our behalf」为运行服务而存储、处理和传输所上传的内容；所读页面没有说明某个请求由哪个提供商处理，而仓库文件列出 Gemini、OpenAI 和 Anthropic 为受支持的提供商
+- 第 2.1 条称服务「requires a monthly subscription fee」，而定价页列有 0 美元的 Base 套餐；所读页面没有对二者作出调和
+- 隐私政策称用户可在账户设置中「review, update, or delete」账户信息，并未说明保留期限
+- 开源代码可以自托管，但 [GitHub README](https://github.com/khoj-ai/openpaper) 称项目「isn\'t optimized for self-hosting」；自托管者需要自备模型提供商密钥、沙箱密钥和存储，而不是 Open Paper 的
+- 这是开发方自己的表述，不是 PromptQuorum 的审计，也不是法律意见。PromptQuorum 在隐私政策、服务条款、README、DEVELOPMENT.md 和 server/.env.example 中都没有找到 Ollama 或本地推理路径的提及；上传未发表或敏感的研究之前，请阅读完整文档。
+- Open Paper 在 [openpaper.ai/pricing](https://openpaper.ai/pricing)（2026年12月23日阅读）列出三个套餐：两个有美元价格，另一个是按席位计费、页面未显示价格的 Teams 套餐。
+- 聊天限额按额度计算，音频按概述数量计算。定价页将 Researcher 标为「Recommended」，在 Teams 卡片上显示「Set up a team」按钮，各套餐均列出注释且不限量，并在 Base 卡片的 Projects 旁标有「Coming Soon」。价格由 Khoj Inc. 以美元设定。许可证：[AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE)，来自仓库 LICENSE 文件和 GitHub 许可证字段（2026年12月23日阅读）。AGPL-3.0 是 copyleft 许可证；其第 1
+- 你能接受论文内容由代表 Khoj Inc 的云端 AI 提供商处理（仓库文件列出 Gemini、OpenAI 和 Anthropic）
+- 你需要本地或离线的 AI 推理：PromptQuorum 所读文档提到的是云端提供商，没有 Ollama 或本地模型的设置
+- 免费套餐的限额（10篇上传、2个项目）无法支撑活跃的研究工作流：这很可能意味着每月 12 美元的 Researcher 套餐，或是定价页未显示每席位价格的 Teams 套餐
+- 你需要先确认上传权利：服务条款第 4.2 条要求用户对上传第三方论文的合法权利负责，包括机构或出版商的许可条款
+- 你想要以自托管为先的工具：Open Paper 自己的 README 称它「isn\'t optimized for self-hosting」；可参阅下文[Open Paper 与其他研究论文工具对比](#open-paper-competitors)
+- Open Paper 是处理研究论文的多种 AI 工具之一。下面的每项对比都归于该项目自己的 README（2026年12月23日阅读）；PromptQuorum 没有为本点点评试这些工具。完整目录见 [Local AI Directory](/zh/directory)。
+- **[PapersGPT](https://papersgpt.com)**：根据其 [GitHub README](https://github.com/papersgpt/papersgpt-for-zotero)，是一款开源（AGPL-3.0）的 Zotero 插件，可与 PDF 及整个 Zotero 库对话，并带有面向 Claude Desktop、Claude Code 和 Cursor 等工具的 Zotero MCP 服务器；它把内置本地模型、Ollama 和云端模型列为选项，而 Open Paper 的文档提到的是云端提供商。见 [PapersGPT 点评](/zh/power-
+- **[Khoj](https://khoj.dev)**：根据其 [GitHub README](https://github.com/khoj-ai/khoj)，是一款开源（AGPL-3.0）个人 AI 应用，可索引 Markdown、PDF、Notion 等文件，可通过浏览器、Obsidian 或 Emacs 连接，并可使用云端模型，或通过 Ollama、LM Studio、vLLM 或兼容 OpenAI 的 API 使用本地模型；README 称 Khoj 仅支持自托管。根据 Open Paper 的[关于页面](https://openpaper.ai/about)，Open Pape
+- **[SurfSense](https://www.surfsense.com)**：根据其 [GitHub README](https://github.com/MODSetter/SurfSense)，是一款开源（Apache-2.0）桌面应用，被描述为「air-gapped, private AI for confidential documents」，是类似 NotebookLM 的智能体；README 称索引保留在用户的磁盘上，由用户选择本地或远程模型。见 [SurfSense 点评](/zh/power-local-llm/surfsense-review)。
+- 这并非 AI 研究论文工具的完整列表——完整且定期更新的目录（包括 Open Paper 自身的目录条目）见 [Local AI Directory](/zh/directory)。
+- Base 套餐免费，但论文上传数量（10篇）、存储空间（200MB）以及每周聊天和音频额度均有限制。每月 12 美元的 Researcher 套餐提高了这些限额，定价页还列出了未显示价格的按席位计费 Teams 套餐（openpaper.ai/pricing，2026年12月23日阅读）。
+- 不能。Open Paper 是一款托管式网页应用，其自身的 DEVELOPMENT.md 和 server/.env.example 描述的是云端 AI 提供商（Gemini、OpenAI、Anthropic，或通过 OpenAI Responses API 基础 URL 接入的其他提供商）以及 E2B 云端沙箱。PromptQuorum 在2026年12月23日阅读的文档中没有找到 Ollama 或本地模型的设置。
+- 是。github.com/khoj-ai/openpaper 上的代码依据仓库 LICENSE 文件采用 AGPL-3.0 许可证。README 称它「built primarily as a hosted service and isn\'t optimized for self-hosting」，不过 DEVELOPMENT.md 为自备模型提供商密钥、沙箱密钥和存储的人描述了基于 Docker 的部署方式。
+- Open Paper 和 Khoj 是同一个产品吗？
+- 不是。根据 Open Paper 的关于页面，Open Paper 的创始人也开发了 Khoj，这是一款开源个人 AI 应用，其 README 列出通过 Ollama、LM Studio 和 vLLM 支持本地模型；Open Paper 是范围更窄、专注于论文的工作区，其文档提到的是云端提供商。
+- Open Paper 会用上传的论文训练 AI 模型吗？
+- Open Paper 服务条款（页面标注日期为2026年12月4日，2026年12月23日阅读）第 4.3 条称 Khoj Inc.「does not use Your Content to train AI models」，并在「under commercial API terms that prohibit training on customer inputs and outputs」的条件下使用第三方 AI 提供商。这是开发方自己的表述，PromptQuorum 未予核实。
+- 我可以把任何研究论文上传到 Open Paper 吗？
+- 服务条款第 4.2 条要求用户对上传和处理第三方材料（如研究论文）的合法权利负责，包括机构或出版商的许可条款。上传前请先核对这些条款；本回答概述的是开发方的文字，不是法律意见。
+- 定价页、关于页面、README 和服务条款（2026年12月23日阅读）都没有说明 Open Paper 支持哪些界面或回答语言，PromptQuorum 也没有测试过语言处理。免费的 Base 套餐可以用你自己的论文试用。
+- 说明创始人、他们与 Khoj 的关系、托管服务的定位以及2025年6月的上线时间；2026年12月23日阅读。
+- 列出 Base、Researcher 和 Teams 套餐及各功能的限额；2026年12月23日阅读。
+- 列出运营方 Khoj Inc.、Dover（DE）地址以及在美国处理数据；页面标注日期为2025年5月15日，2026年12月23日阅读。
+- https://openpaper.ai/terms
+- 页面标注日期为2026年12月4日：特拉华州法律、仲裁、上传权利以及关于 AI 训练的表述；2026年12月23日阅读。
+- 权威源代码仓库：README、AGPL-3.0 许可证、星标数，以及没有 Releases 或 Tags；2026年12月23日阅读。
+- master 最新提交日期为2026年12月11日；2026年12月23日阅读。
+- https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md
+- Open Paper 的 DEVELOPMENT.md
+- 自托管部署：模型列表、提供商密钥和存储；2026年12月23日阅读。
+- https://github.com/khoj-ai/openpaper/blob/master/server/.env.example
+- Open Paper 的 server/.env.example
+- 模型层级设置、提供商密钥和 E2B 沙箱密钥；2026年12月23日阅读。
+- https://github.com/papersgpt/papersgpt-for-zotero
+- 用于 PapersGPT 对比的 README；2026年12月23日阅读。
+- https://github.com/khoj-ai/khoj
+- 用于 Khoj 对比的 README；2026年12月23日阅读。
+- https://github.com/MODSetter/SurfSense
+- 用于 SurfSense 对比的 README；2026年12月23日阅读。
+- [Local AI Directory](/zh/directory) —— 本文所属的本地 AI 工具完整目录，其中包括 Open Paper 的目录条目，以及上文提到的其他研究与文档对话类工具。
+- [PapersGPT 点评](/zh/power-local-llm/papersgpt-review) —— 一款可与 PDF 对话、支持本地或云端模型的开源 Zotero 插件。
+- [Khoj 点评](/zh/power-local-llm/khoj-ai-second-brain-review)：开源个人知识助手，支持本地模型。
+- [SurfSense 点评](/zh/power-local-llm/surfsense-review) —— 一款开源、可离线使用的桌面研究智能体，索引保存在你自己的设备上。
+- مراجعة Open Paper: مساحة عمل ذكاء اصطناعي مستضافة لقراءة الأوراق البحثية
+- مراجعة Open Paper: مساحة ذكاء اصطناعي للأوراق البحثية
+- Open Paper ([openpaper.ai](https://openpaper.ai)، والشيفرة المصدرية على [github.com/khoj-ai/openpaper](https://github.com/khoj-ai/openpaper)) هو مساحة عمل ذكاء اصطناعي مستضافة ومفتوحة المصدر (AGPL-3.0) طوّرتها شركة Khoj Inc لقراءة الأوراق البحثية وتعليقها وطرح أسئلة مع الاستشهاد بالمصادر حولها. يجمّ
+- مراجعة Open Paper: مساحة عمل مستضافة مفتوحة المصدر (AGPL-3.0) على openpaper.ai لقراءة الأوراق بإجابات موثّقة ومزامنة Zotero. ذكاء اصطناعي سحابي.
+- **Open Paper هو مساحة عمل ذكاء اصطناعي مستضافة ومفتوحة المصدر (AGPL-3.0) من شركة Khoj Inc لقراءة الأوراق البحثية وطرح أسئلة مع الاستشهاد بالمصادر.** تذكر صفحة الأسعار خطة Base مجانية وخطة Researcher بسعر 12 دولارًا شهريًا وخطة Teams لكل مقعد؛ وتذكر مستنداته مزودين سحابيين لا نماذج محلية.
+- Open Paper تطبيق ويب مستضاف لقراءة الأوراق البحثية مع مساعد ذكاء اصطناعي يجيب مستشهدًا بالفقرة المصدر، بالإضافة إلى استخراج جداول بيانات على مستوى المشروع ومزامنة Zotero. تذكر صفحة الأسعار (قُرئ في 23 ديسمبر 2026) خطة Base مجانية بحدود على رفع الأوراق وحصص المحادثة والصوت الأسبوعية، وخطة Researcher 
+- الترخيص: AGPL-3.0، وفق مستودع GitHub
+- يضم مستودع GitHub نحو ${ST.ar('open-paper')} نجمة ولم ينشر أي إصدار أو علامة رسمية (قُرئ في 23 ديسمبر 2026)
+- وفق ملف README على GitHub، تستشهد إجابات مساعد الذكاء الاصطناعي بالفقرة المصدر في ملف PDF المرفوع
+- تتيح جداول البيانات تحديد مخطط مخصّص واستخراج الحقول المطابقة من كل أوراق Project وتصديرها بصيغة CSV، وفق README
+- طوّرته شركة Khoj Inc، التي طوّر مؤسسوها أيضًا Khoj، وهو مساعد "عقل ثانٍ" مستقل ومفتوح المصدر يدعم النماذج المحلية وفق README الخاص به
+- Open Paper هو مساحة عمل ذكاء اصطناعي مستضافة ومفتوحة المصدر (AGPL-3.0) لقراءة الأوراق البحثية وتعليقها وطرح أسئلة مع الاستشهاد بالمصادر، مع استخراج جداول بيانات على مستوى المشروع ومزامنة Zotero؛ وتذكر مستنداته مزودي ذكاء اصطناعي سحابيين.
+- بدلًا من قراءة كومة من ملفات PDF دفعة واحدة، Open Paper تطبيق ويب ترفع فيه الأوراق وتبرز الفقرات وتدوّن الملاحظات بجوار مساعد ذكاء اصطناعي يجيب، وفق README، باستشهادات قابلة للنقر تشير إلى الفقرة المستخدمة، ويسحب الحقل نفسه (مثل حجم العينة أو المنهجية) من كل ورقة في مشروع إلى جدول واحد، ويمكنه مزامن
+- تطبيق ويب مستضاف يتطلب تسجيل الدخول: لا تنزيل ولا تثبيت محلي؛ ولا تذكر المستندات المقروءة خيار استدلال محلي
+- يستشهد مساعد الذكاء الاصطناعي بالفقرة المصدر وفق README؛ وتظهر التعليقات والملاحظات بجوار كل ورقة
+- صفحة الأسعار: Base مجانية (10 أوراق و5,000 حصة محادثة أسبوعيًا)، وResearcher بسعر 12 دولارًا شهريًا (500 ورقة و150,000 حصة أسبوعيًا)، وTeams لكل مقعد (1,500 ورقة لكل مقعد؛ المبلغ غير معروض)
+- النضج: يضم مستودع GitHub نحو ${ST.ar('open-paper')} نجمة (قُرئ في 23 ديسمبر 2026) ولم ينشر أي إصدار أو علامة رسمية، لذا يُعدّ رقم الإصدار في [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) و[server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/
+- آخر تحديث للمصدر: أحدث إيداع في فرع master بالمستودع مؤرَّخ 11 ديسمبر 2026، وفق [سجل إيداعات GitHub](https://github.com/khoj-ai/openpaper/commits/master) (قُرئ في 23 ديسمبر 2026)، أي قبل 12 يومًا
+- ما ليس عليه: Open Paper غير مهيأ للاستضافة الذاتية. يقول [README على GitHub](https://github.com/khoj-ai/openpaper) إنه "built primarily as a hosted service and isn\'t optimized for self-hosting"، وتقول [صفحة حول](https://openpaper.ai/about) "we decided not to optimize heavily on the self-hosting exp
+- لا يجب الخلط بينه وبين Khoj، المشروع الآخر لدى المؤسسين؛ انظر الفروق أدناه في [Open Paper مقابل أدوات أخرى للأوراق البحثية](#open-paper-competitors)
+- لم تجرّب PromptQuorum أداة Open Paper عمليًا؛ وتنقل هذه المراجعة ما تذكره المصادر المدرجة تحت المصادر، وقد قُرئ كل منها في 23 ديسمبر 2026
+- وفق [README على GitHub](https://github.com/khoj-ai/openpaper) و[openpaper.ai/pricing](https://openpaper.ai/pricing) (قُرئا في 23 ديسمبر 2026)، تنقسم ميزات Open Paper بعد عرض ملفات PDF البسيط إلى عدة مجموعات.
+- وفق [DEVELOPMENT.md](https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md) و[server/.env.example](https://github.com/khoj-ai/openpaper/blob/master/server/.env.example) (قُرئا في 23 ديسمبر 2026)، يحتاج الخادم المستضاف ذاتيًا إلى قوائم نماذج لمستويي smart وlite (وmedium اختياريًا) بصيغة pro
+- [openpaper.ai/terms](https://openpaper.ai/terms)
+- رقم إصدار Open Paper هو **0.1.0**: يذكر كل من [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json) و[server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml) الرقم 0.1.0 عند قراءتهما في 23 ديسمبر 2026، ولا يدرج المستودع أي 
+- وفق [openpaper.ai/privacy](https://openpaper.ai/privacy) (مؤرَّخة 15 مايو 2025 على الصفحة) و[openpaper.ai/terms](https://openpaper.ai/terms) (مؤرَّخة 4 ديسمبر 2026 على الصفحة)، وقد قُرئتا في 23 ديسمبر 2026، تشغّل Khoj Inc أداة Open Paper وتعالج البيانات في الولايات المتحدة.
+- تسمّي سياسة الخصوصية المشغِّل **Khoj Inc.** وعنوانه 1111B S Governors Ave #6322, Dover, DE 19904، وتقول إن بيانات المستخدمين خارج الولايات المتحدة "we transfer the data to the United States and process it there"
+- تصف شروط الخدمة (البنود 1 و9 و10) Khoj Inc. بأنها "a Delaware corporation"، وتخضع الشروط لقوانين ولاية ديلاوير، وتحيل النزاعات إلى تحكيم ملزم وفق قواعد American Arbitration Association يُعقد في ديلاوير
+- يذكر البند 4.3 من الشروط أن Khoj Inc. "does not use Your Content to train AI models" وتستخدم مزودي ذكاء اصطناعي من أطراف ثالثة "under commercial API terms that prohibit training on customer inputs and outputs"؛ وهذا تصريح من الجهة المطوِّرة نفسها لم تتحقق منه PromptQuorum
+- يقول البند 4.2 إن Khoj Inc. لا تدّعي ملكية المستندات المرفوعة، وإن المستخدم "responsible for ensuring you have the lawful right to upload and process any third-party materials (such as research papers)"، بما في ذلك وفق "any institutional or publisher license terms that apply to you"
+- يتيح البند 4.3 لـ Khoj Inc. و"infrastructure and AI service providers acting on our behalf" تخزين المحتوى المرفوع ومعالجته ونقله لتشغيل الخدمة؛ ولا تذكر الصفحات المقروءة أي مزود يعالج طلبًا بعينه، وتذكر ملفات المستودع Gemini وOpenAI وAnthropic مزودين مدعومين
+- يقول البند 2.1 إن الخدمة "requires a monthly subscription fee"، بينما تدرج صفحة الأسعار خطة Base بسعر 0 دولار؛ ولا تُوفّق الصفحات المقروءة بين الأمرين
+- تقول سياسة الخصوصية إن بإمكان المستخدم "review, update, or delete" معلومات حسابه من إعدادات الحساب، ولا تذكر مدد احتفاظ
+- الاستضافة الذاتية للشيفرة المفتوحة ممكنة، لكن [README على GitHub](https://github.com/khoj-ai/openpaper) يقول إن المشروع "isn\'t optimized for self-hosting"؛ ومن يستضيف ذاتيًا يوفر مفاتيح مزود النماذج الخاصة به ومفتاح البيئة المعزولة والتخزين، لا الخاصة بـ Open Paper
+- هذه صياغة الجهة المطوِّرة نفسها، وليست تدقيقًا من PromptQuorum ولا استشارة قانونية. لم تجد PromptQuorum أي ذكر لـ Ollama أو لمسار استدلال محلي في سياسة الخصوصية أو الشروط أو README أو DEVELOPMENT.md أو server/.env.example؛ اقرأ المستندات الكاملة قبل رفع أعمال غير منشورة أو حساسة.
+- تدرج Open Paper ثلاث خطط على [openpaper.ai/pricing](https://openpaper.ai/pricing) (قُرئت في 23 ديسمبر 2026): خطتان بسعر بالدولار، وخطة Teams لكل مقعد لا تعرض الصفحة مبلغها.
+- لكل مقعد/شهر، المبلغ غير معروض
+- 1,500 / 10 جيجابايت لكل مقعد
+- تُحسب حدود المحادثة بالحصص ويُحسب الصوت بالملخصات. تضع صفحة الأسعار علامة "Recommended" على Researcher، وتعرض زر "Set up a team" على بطاقة Teams، وتدرج التعليقات دون حد في كل خطة، وتعرض "Coming Soon" بجوار Projects في بطاقة Base. الأسعار من تحديد Khoj Inc. بالدولار الأمريكي. الترخيص: [AGPL-3.0](http
+- كنت لا تمانع أن يعالج محتوى أوراقك مزودو ذكاء اصطناعي سحابيون يعملون نيابة عن Khoj Inc (تذكر ملفات المستودع Gemini وOpenAI وAnthropic)
+- كنت تحتاج إلى استدلال ذكاء اصطناعي محلي أو يعمل دون اتصال: تذكر المستندات التي قرأتها PromptQuorum مزودين سحابيين ولا تصف إعداد Ollama أو نماذج محلية
+- لم تكفِ حدود الخطة المجانية (10 أوراق، مشروعان) لسير عمل بحثي نشط؛ وهذا يشير غالبًا إلى خطة Researcher بسعر 12 دولارًا شهريًا، أو إلى Teams التي لا تعرض صفحة الأسعار سعرها لكل مقعد
+- كان عليك أولًا التأكد من حقوق الرفع: يجعل البند 4.2 من الشروط المستخدم مسؤولًا عن الحق القانوني في رفع أوراق الغير، بما في ذلك وفق شروط ترخيص المؤسسة أو الناشر
+- كنت تريد أداة قائمة على الاستضافة الذاتية أولًا: يقول README الخاص بـ Open Paper إنه "isn\'t optimized for self-hosting"؛ انظر [Open Paper مقابل أدوات أخرى للأوراق البحثية](#open-paper-competitors) أدناه لبدائل تفعل ذلك
+- Open Paper إحدى أدوات الذكاء الاصطناعي العديدة للعمل مع الأوراق البحثية. تُنسب كل مقارنة أدناه إلى README الخاص بالمشروع نفسه (قُرئ في 23 ديسمبر 2026)؛ ولم تجرّب PromptQuorum هذه الأدوات لهذه المراجعة. انظر [Local AI Directory](/ar/directory) للكتالوج الكامل.
+- **[PapersGPT](https://papersgpt.com)**: وفق [README على GitHub](https://github.com/papersgpt/papersgpt-for-zotero)، إضافة Zotero مفتوحة المصدر (AGPL-3.0) للمحادثة مع ملفات PDF ومكتبة Zotero كاملة، مع خادم Zotero MCP لأدوات مثل Claude Desktop وClaude Code وCursor؛ وتدرج نماذج محلية مدمجة وOllama ونما
+- **[Khoj](https://khoj.dev)**: وفق [README على GitHub](https://github.com/khoj-ai/khoj)، تطبيق ذكاء اصطناعي شخصي مفتوح المصدر (AGPL-3.0) يفهرس ملفات Markdown وPDF وNotion وغيرها، ويتصل من المتصفح أو Obsidian أو Emacs، ويعمل بنماذج سحابية أو محلية عبر Ollama أو LM Studio أو vLLM أو واجهة متوافقة مع Op
+- **[SurfSense](https://www.surfsense.com)**: وفق [README على GitHub](https://github.com/MODSetter/SurfSense)، تطبيق مكتبي مفتوح المصدر (Apache-2.0) يوصَف بأنه "air-gapped, private AI for confidential documents" وبأنه عميل بنمط NotebookLM؛ ويقول README إن الفهرس يبقى على قرص المستخدم وإن المستخدم يختا
+- هذه ليست قائمة شاملة بأدوات الذكاء الاصطناعي للأوراق البحثية — انظر [Local AI Directory](/ar/directory) للكتالوج الكامل والمُحدَّث بانتظام، بما في ذلك مدخل Open Paper الخاص في الدليل.
+- خطة Base مجانية مع حدود على رفع الأوراق (10) والتخزين (200 ميجابايت) وحصص المحادثة والصوت الأسبوعية. ترفع خطة Researcher بسعر 12 دولارًا شهريًا هذه الحدود، وتعرض صفحة الأسعار أيضًا خطة Teams لكل مقعد دون مبلغ، وفق openpaper.ai/pricing (قُرئت في 23 ديسمبر 2026).
+- لا. Open Paper تطبيق ويب مستضاف، وتصف ملفاته DEVELOPMENT.md وserver/.env.example مزودي ذكاء اصطناعي سحابيين (Gemini أو OpenAI أو Anthropic أو مزودًا آخر عبر عنوان أساسي لـ OpenAI Responses API) وبيئة E2B سحابية معزولة. ولم تجد PromptQuorum أي إعداد Ollama أو نماذج محلية في المستندات المقروءة في 23 د
+- نعم. الشيفرة على github.com/khoj-ai/openpaper مرخّصة بـ AGPL-3.0 وفق ملف LICENSE في المستودع. ويقول README إنه "built primarily as a hosted service and isn\'t optimized for self-hosting"، مع أن DEVELOPMENT.md يصف إعدادًا قائمًا على Docker لمن يوفر مفاتيح مزود النماذج الخاصة به ومفتاح البيئة المعزولة
+- هل Open Paper هو المنتج نفسه Khoj؟
+- لا. وفق صفحة حول الخاصة بـ Open Paper، طوّر مؤسسو Open Paper أيضًا Khoj، وهو تطبيق ذكاء اصطناعي شخصي مفتوح المصدر يذكر README الخاص به دعم النماذج المحلية عبر Ollama وLM Studio وvLLM؛ أما Open Paper فمساحة عمل أضيق نطاقًا ومخصّصة للأوراق وتذكر مستنداتها مزودين سحابيين.
+- هل يدرّب Open Paper نماذج ذكاء اصطناعي على الأوراق المرفوعة؟
+- يذكر البند 4.3 من شروط خدمة Open Paper (المؤرَّخة 4 ديسمبر 2026، وقُرئت في 23 ديسمبر 2026) أن Khoj Inc. "does not use Your Content to train AI models" وتستخدم مزودي ذكاء اصطناعي من أطراف ثالثة "under commercial API terms that prohibit training on customer inputs and outputs". وهذا تصريح من الجهة الم
+- هل يمكنني رفع أي ورقة بحثية إلى Open Paper؟
+- يجعل البند 4.2 من الشروط المستخدم مسؤولًا عن الحق القانوني في رفع ومعالجة مواد الغير مثل الأوراق البحثية، بما في ذلك وفق شروط ترخيص المؤسسة أو الناشر. تحقق من هذه الشروط قبل الرفع؛ تلخّص هذه الإجابة نص الجهة المطوِّرة وليست استشارة قانونية.
+- هل يعمل Open Paper باللغة العربية؟
+- لا تذكر صفحة الأسعار ولا صفحة حول ولا README ولا الشروط (قُرئت في 23 ديسمبر 2026) أي لغات واجهة أو إجابة يدعمها Open Paper، ولم تجرّب PromptQuorum التعامل مع اللغات. تتيح خطة Base المجانية تجربة بأوراقك الخاصة.
+- تذكر المؤسسين وصلتهم بـ Khoj والتركيز على الخدمة المستضافة وموعد الإطلاق في يونيو 2025؛ قُرئت في 23 ديسمبر 2026.
+- تدرج خطط Base وResearcher وTeams وحدود كل ميزة؛ قُرئت في 23 ديسمبر 2026.
+- تسمّي Khoj Inc. مشغِّلًا وتذكر عنوان Dover, DE ومعالجة البيانات في الولايات المتحدة؛ مؤرَّخة 15 مايو 2025 على الصفحة، وقُرئت في 23 ديسمبر 2026.
+- https://openpaper.ai/terms
+- مؤرَّخة 4 ديسمبر 2026 على الصفحة: قانون ديلاوير والتحكيم وحقوق الرفع والتصريح بشأن تدريب الذكاء الاصطناعي؛ قُرئت في 23 ديسمبر 2026.
+- مستودع الشيفرة المصدرية المرجعي: README وترخيص AGPL-3.0 وعدد النجوم وغياب Releases وTags؛ قُرئ في 23 ديسمبر 2026.
+- إيداعات Open Paper على GitHub
+- أحدث إيداع في master مؤرَّخ 11 ديسمبر 2026؛ قُرئ في 23 ديسمبر 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md
+- DEVELOPMENT.md الخاص بـ Open Paper
+- إعداد الاستضافة الذاتية: قوائم النماذج ومفاتيح المزودين والتخزين؛ قُرئ في 23 ديسمبر 2026.
+- https://github.com/khoj-ai/openpaper/blob/master/server/.env.example
+- server/.env.example الخاص بـ Open Paper
+- إعدادات مستويات النماذج ومفاتيح المزودين ومفتاح بيئة E2B المعزولة؛ قُرئ في 23 ديسمبر 2026.
+- https://github.com/papersgpt/papersgpt-for-zotero
+- README المستخدم في مقارنة PapersGPT؛ قُرئ في 23 ديسمبر 2026.
+- https://github.com/khoj-ai/khoj
+- README المستخدم في مقارنة Khoj؛ قُرئ في 23 ديسمبر 2026.
+- https://github.com/MODSetter/SurfSense
+- README المستخدم في مقارنة SurfSense؛ قُرئ في 23 ديسمبر 2026.
+- [Local AI Directory](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية الذي ينتمي إليه هذا المقال، بما في ذلك مدخل Open Paper إلى جانب أدوات البحث والمحادثة مع المستندات الأخرى المذكورة أعلاه.
+- [مراجعة PapersGPT](/ar/power-local-llm/papersgpt-review) — إضافة Zotero مفتوحة المصدر تتيح المحادثة مع ملفات PDF ويمكنها العمل بنماذج محلية أو سحابية.
+- [مراجعة Khoj](/ar/power-local-llm/khoj-ai-second-brain-review) — مساعد معرفي شخصي مفتوح المصدر مع دعم للنماذج المحلية.
+- [مراجعة SurfSense](/ar/power-local-llm/surfsense-review) — عميل بحث مكتبي مفتوح المصدر ويعمل بعزل عن الشبكة، يحتفظ بفهرسه على جهازك الخاص.
+- Open Paper 리뷰: 연구 논문을 읽는 호스팅형 AI 워크스페이스
+- Open Paper 리뷰: 논문 읽기용 호스팅형 AI 도구
+- Open Paper([openpaper.ai](https://openpaper.ai), 소스 코드는 [github.com/khoj-ai/openpaper](https://github.com/khoj-ai/openpaper))는 Khoj Inc가 만든 오픈소스(AGPL-3.0) 호스팅형 AI 워크스페이스로, 연구 논문을 읽고 주석을 달고 출처가 표시된 답변으로 질문할 수 있습니다. 논문을 Projects로 묶어 여러 논문에 걸친 질문에 답하고, 프로젝트 전체에서 각 셀이 출처에 연결된 맞춤형 데이터 테이블을 추출하며, Zotero 라
+- Open Paper 리뷰: openpaper.ai의 오픈소스(AGPL-3.0) 호스팅형 워크스페이스. 출처 표시 답변과 Zotero 동기화로 논문을 읽습니다. AI는 클라우드에서 동작합니다.
+- **[Open Paper](https://openpaper.ai)는 Khoj Inc가 만든 오픈소스(AGPL-3.0) 호스팅형 AI 워크스페이스로, 연구 논문을 읽고 출처가 표시된 답변으로 질문할 수 있습니다.** 가격 페이지에는 무료 Base, 월 12달러 Researcher, 좌석당 Teams 플랜이 나옵니다. 문서에는 클라우드 AI 제공업체가 언급되며 로컬 모델 설정은 없습니다.
+- Open Paper는 연구 논문을 읽기 위한 호스팅형 웹 앱으로, AI 어시스턴트가 출처 문단을 인용하여 답변하며, 프로젝트 단위의 데이터 테이블 추출과 Zotero 동기화도 지원합니다. 가격 페이지(2026년 12월 23일에 읽음)에는 업로드와 주간 채팅·오디오 크레딧에 제한이 있는 무료 Base 플랜, 한도가 더 높은 월 12달러 Researcher 플랜, 금액이 표시되지 않은 좌석당 Teams 플랜이 나옵니다.
+- 라이선스: GitHub 저장소에 따르면 AGPL-3.0
+- GitHub 저장소의 스타는 약 ${ST.ko('open-paper')}개이며 정식 릴리스나 태그는 없습니다(2026년 12월 23일에 읽음)
+- GitHub README에 따르면 AI 어시스턴트의 답변은 업로드한 PDF의 출처 문단을 인용합니다
+- 데이터 테이블에서는 맞춤형 스키마를 정의하고 Project 내 모든 논문에서 해당 항목을 추출해 CSV로 내보낼 수 있습니다(README에 따름)
+- Khoj Inc가 만들었으며, 창업자들은 README에 따르면 로컬 모델을 지원하는 별도의 오픈소스 "제2의 뇌" 어시스턴트 Khoj도 만들었습니다
+- Open Paper는 연구 논문을 읽고 주석을 달고 출처가 표시된 답변으로 질문할 수 있는 오픈소스(AGPL-3.0) 호스팅형 AI 워크스페이스로, 프로젝트 단위의 데이터 테이블 추출과 Zotero 동기화를 지원하며 문서에는 클라우드 AI 제공업체가 언급됩니다.
+- PDF 더미를 무작정 읽는 대신, Open Paper는 논문을 업로드하고 문단을 강조하며 AI 어시스턴트 옆에서 메모할 수 있는 웹 앱입니다. README에 따르면 어시스턴트는 사용한 문단으로 연결되는 클릭 가능한 인용과 함께 질문에 답하고, 프로젝트의 모든 논문에서 같은 항목(표본 크기나 방법론 등)을 하나의 표로 뽑아내며, 기존 Zotero 라이브러리와 동기화할 수도 있습니다.
+- 로그인이 필요한 호스팅형 웹 앱: 다운로드나 로컬 설치가 없으며, 읽은 문서에는 로컬 추론 옵션이 언급되지 않습니다
+- README에 따르면 AI 어시스턴트는 출처 문단을 인용하고, 강조 표시와 메모는 각 논문 옆에 표시됩니다
+- 가격 페이지: Base 무료(업로드 10편, 주당 채팅 크레딧 5,000), Researcher 월 12달러(500편, 주당 150,000 크레딧), 좌석당 Teams(좌석당 1,500편, 금액 미표시)
+- 성숙도: GitHub 저장소의 스타는 약 ${ST.ko('open-paper')}개(2026년 12월 23일에 읽음)이며 정식 릴리스나 태그는 공개되지 않았습니다. [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json)과 [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml)의 버전(0.1.0)이 이 리뷰에서 
+- 마지막 업스트림 업데이트: 저장소 master 브랜치의 최신 커밋은 2026년 12월 11일자이며, [GitHub 커밋 기록](https://github.com/khoj-ai/openpaper/commits/master)(2026년 12월 23일에 읽음)에 따르면 12일 전입니다
+- 아닌 점: Open Paper는 자체 호스팅에 최적화되어 있지 않습니다. [GitHub README](https://github.com/khoj-ai/openpaper)는 "built primarily as a hosted service and isn\'t optimized for self-hosting"이라고 밝히고, [About 페이지](https://openpaper.ai/about)는 "we decided not to optimize heavily on the self-hosting experience this time ar
+- 창업자들의 다른 프로젝트인 Khoj와 혼동하지 마세요. 차이점은 아래 [Open Paper와 다른 연구 논문 도구 비교](#open-paper-competitors)를 참조하세요
+- PromptQuorum은 Open Paper를 직접 사용해 테스트하지 않았습니다. 이 리뷰는 출처 항목에 나열한 자료가 밝힌 내용을 전하며, 각 자료는 2026년 12월 23일에 읽었습니다
+- [GitHub README](https://github.com/khoj-ai/openpaper)와 [openpaper.ai/pricing](https://openpaper.ai/pricing)(둘 다 2026년 12월 23일에 읽음)에 따르면, 단순한 PDF 보기를 넘어선 Open Paper의 기능은 몇 가지 그룹으로 나뉩니다.
+- [DEVELOPMENT.md](https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md)와 [server/.env.example](https://github.com/khoj-ai/openpaper/blob/master/server/.env.example)(둘 다 2026년 12월 23일에 읽음)에 따르면, 자체 호스팅 서버에는 smart와 lite(선택적으로 medium) 단계의 모델 목록(provider:model 형식)과 그 목록에 나오는 제공업체(Gemini, OpenA
+- [openpaper.ai/terms](https://openpaper.ai/terms)
+- Open Paper의 버전 번호는 **0.1.0**입니다. [client/package.json](https://github.com/khoj-ai/openpaper/blob/master/client/package.json)과 [server/pyproject.toml](https://github.com/khoj-ai/openpaper/blob/master/server/pyproject.toml)은 2026년 12월 23일에 읽은 시점에 둘 다 0.1.0이며, 저장소에는 릴리스도 태그도 없습니다. 웹사이트에는 버전 번호가 표시되어 있지
+- [openpaper.ai/privacy](https://openpaper.ai/privacy)(페이지상 날짜 2025년 5월 15일)와 [openpaper.ai/terms](https://openpaper.ai/terms)(페이지상 날짜 2026년 12월 4일)에 따르면(둘 다 2026년 12월 23일에 읽음), Open Paper는 Khoj Inc가 운영하며 데이터를 미국에서 처리합니다.
+- 개인정보 처리방침은 운영 주체를 **Khoj Inc.**(1111B S Governors Ave #6322, Dover, DE 19904)로 밝히고, 미국 외 사용자에 대해 "we transfer the data to the United States and process it there"라고 말합니다
+- 이용약관(제1조, 제9조, 제10조)은 Khoj Inc.를 "a Delaware corporation"으로 설명하고, 약관이 델라웨어주 법의 적용을 받으며 분쟁은 델라웨어에서 American Arbitration Association 규칙에 따른 구속력 있는 중재로 해결한다고 밝힙니다
+- 이용약관 제4.3조는 Khoj Inc.가 "does not use Your Content to train AI models"라고 밝히고 제3자 AI 제공업체를 "under commercial API terms that prohibit training on customer inputs and outputs" 조건으로 이용한다고 말합니다. 이는 제작사 자신의 진술이며 PromptQuorum은 확인하지 않았습니다
+- 제4.2조는 Khoj Inc.가 업로드한 문서의 소유권을 주장하지 않으며 사용자가 "responsible for ensuring you have the lawful right to upload and process any third-party materials (such as research papers)"를 져야 하고, 여기에는 "any institutional or publisher license terms that apply to you"도 포함된다고 밝힙니다
+- 제4.3조는 Khoj Inc.와 그 "infrastructure and AI service providers acting on our behalf"가 서비스 운영을 위해 업로드한 콘텐츠를 저장, 처리, 전송하는 것을 허용합니다. 읽은 페이지에는 특정 요청을 어느 제공업체가 처리하는지 나와 있지 않으며, 저장소 파일은 지원 제공업체로 Gemini, OpenAI, Anthropic을 나열합니다
+- 제2.1조는 서비스가 "requires a monthly subscription fee"라고 밝히지만, 가격 페이지에는 0달러 Base 플랜이 나옵니다. 읽은 페이지는 이 둘을 조정하지 않습니다
+- 개인정보 처리방침은 사용자가 계정 설정에서 계정 정보를 "review, update, or delete"할 수 있다고 밝히며, 보관 기간은 명시하지 않습니다
+- 오픈소스 코드를 자체 호스팅하는 것은 가능하지만, [GitHub README](https://github.com/khoj-ai/openpaper)는 프로젝트가 "isn\'t optimized for self-hosting"이라고 밝힙니다. 자체 호스팅하는 사람은 Open Paper의 것이 아니라 자신의 모델 제공업체 키, 샌드박스 키, 스토리지를 마련합니다
+- 이는 제작사 자신의 문구이며 PromptQuorum의 감사나 법률 자문이 아닙니다. PromptQuorum은 개인정보 처리방침, 이용약관, README, DEVELOPMENT.md, server/.env.example 어디에서도 Ollama나 로컬 추론 경로에 대한 언급을 찾지 못했습니다. 미공개이거나 민감한 연구를 업로드하기 전에 전체 문서를 읽어 보세요.
+- Open Paper는 [openpaper.ai/pricing](https://openpaper.ai/pricing)(2026년 12월 23일에 읽음)에 세 가지 플랜을 나열합니다. 달러 가격이 있는 것이 둘이고, 나머지 하나는 페이지에 금액이 표시되지 않은 좌석당 Teams 플랜입니다.
+- 채팅 한도는 크레딧으로, 오디오는 요약 횟수로 셉니다. 가격 페이지는 Researcher에 "Recommended"를 표시하고, Teams 카드에 "Set up a team" 버튼을 두며, 주석은 모든 플랜에서 한도 없이 나열하고, Base 카드의 프로젝트 옆에 "Coming Soon"을 표시합니다. 가격은 Khoj Inc.가 미국 달러로 정합니다. 라이선스: [AGPL-3.0](https://github.com/khoj-ai/openpaper/blob/master/LICENSE)(저장소 LICENSE 파일과 GitHub 라이선스 
+- 논문 내용을 Khoj Inc를 대신하는 클라우드 AI 제공업체가 처리해도 괜찮을 때(저장소 파일은 Gemini, OpenAI, Anthropic을 나열합니다)
+- 로컬 또는 오프라인 AI 추론이 필요할 때: PromptQuorum이 읽은 문서에는 클라우드 제공업체가 언급되며 Ollama나 로컬 모델 설정은 나와 있지 않습니다
+- 무료 플랜의 한도(업로드 10편, 프로젝트 2개)로 활발한 연구 워크플로를 감당할 수 없을 때: 대체로 월 12달러 Researcher 플랜이나, 가격 페이지가 좌석당 가격을 보여 주지 않는 Teams를 의미합니다
+- 먼저 업로드 권리를 확인해야 할 때: 이용약관 제4.2조는 기관이나 출판사의 라이선스 조건을 포함해 제3자 논문을 업로드할 법적 권리를 확보할 책임을 사용자에게 둡니다
+- 자체 호스팅을 우선하는 도구를 원할 때: Open Paper 자신의 README는 "isn\'t optimized for self-hosting"이라고 밝힙니다. 그런 도구는 아래 [Open Paper와 다른 연구 논문 도구 비교](#open-paper-competitors)를 참조하세요
+- Open Paper는 연구 논문을 다루는 여러 AI 도구 중 하나입니다. 아래 각 비교는 해당 프로젝트 자체 README(2026년 12월 23일에 읽음)에 귀속되며, PromptQuorum은 이 리뷰를 위해 이 도구들을 테스트하지 않았습니다. 전체 카탈로그는 [Local AI Directory](/ko/directory)를 참조하세요.
+- **[PapersGPT](https://papersgpt.com)**: [GitHub README](https://github.com/papersgpt/papersgpt-for-zotero)에 따르면, PDF 및 Zotero 라이브러리 전체와 대화할 수 있는 오픈소스(AGPL-3.0) Zotero 플러그인으로, Claude Desktop, Claude Code, Cursor 같은 도구용 Zotero MCP 서버를 갖추고 있습니다. 내장 로컬 모델, Ollama, 클라우드 모델을 옵션으로 나열하는 반면, Open Paper의 문서에는
+- **[Khoj](https://khoj.dev)**: [GitHub README](https://github.com/khoj-ai/khoj)에 따르면, 오픈소스(AGPL-3.0) 개인용 AI 앱으로, Markdown, PDF, Notion 등의 파일을 색인하고, 브라우저, Obsidian, Emacs에서 연결하며, 클라우드 모델 또는 Ollama, LM Studio, vLLM, OpenAI 호환 API를 통한 로컬 모델로 실행됩니다. README는 Khoj가 자체 호스팅 전용이라고 밝힙니다. Open Paper의 [About 페이지
+- **[SurfSense](https://www.surfsense.com)**: [GitHub README](https://github.com/MODSetter/SurfSense)에 따르면, "air-gapped, private AI for confidential documents"로 설명되는 오픈소스(Apache-2.0) 데스크톱 앱으로 NotebookLM 방식의 에이전트입니다. README는 색인이 사용자의 디스크에 남고 사용자가 로컬 또는 원격 모델을 고른다고 밝힙니다. [SurfSense 리뷰](/ko/power-local-l
+- 이는 연구용 AI 도구의 전체 목록이 아닙니다 — Open Paper 자체의 디렉터리 항목을 포함한 전체적이고 정기적으로 업데이트되는 카탈로그는 [Local AI Directory](/ko/directory)를 참조하세요.
+- Base 플랜은 무료이지만 논문 업로드(10편), 저장공간(200MB), 주간 채팅·오디오 크레딧에 제한이 있습니다. 월 12달러 Researcher 플랜은 이 한도를 높이며, 가격 페이지에는 금액이 없는 좌석당 Teams 플랜도 나옵니다(openpaper.ai/pricing, 2026년 12월 23일에 읽음).
+- 아니요. Open Paper는 호스팅형 웹 앱이며, 자체 DEVELOPMENT.md와 server/.env.example에는 클라우드 AI 제공업체(Gemini, OpenAI, Anthropic, 또는 OpenAI Responses API 기본 URL을 통한 다른 제공업체)와 E2B 클라우드 샌드박스가 설명되어 있습니다. PromptQuorum은 2026년 12월 23일에 읽은 문서에서 Ollama나 로컬 모델 설정을 찾지 못했습니다.
+- 예. github.com/khoj-ai/openpaper의 코드는 저장소 LICENSE 파일에 따르면 AGPL-3.0 라이선스입니다. README는 "built primarily as a hosted service and isn\'t optimized for self-hosting"이라고 밝히지만, DEVELOPMENT.md에는 자신의 모델 제공업체 키, 샌드박스 키, 스토리지를 마련하는 사람을 위한 Docker 기반 설정이 설명되어 있습니다.
+- 아니요. Open Paper의 About 페이지에 따르면 Open Paper의 창업자들은 Khoj도 만들었습니다. Khoj는 README가 Ollama, LM Studio, vLLM을 통한 로컬 모델 지원을 나열하는 오픈소스 개인용 AI 앱입니다. Open Paper는 범위가 더 좁고 논문에 특화된 워크스페이스이며 문서에는 클라우드 제공업체가 언급됩니다.
+- Open Paper는 업로드한 논문으로 AI 모델을 학습합니까?
+- Open Paper 이용약관(날짜 2026년 12월 4일, 2026년 12월 23일에 읽음) 제4.3조는 Khoj Inc.가 "does not use Your Content to train AI models"라고 밝히고 제3자 AI 제공업체를 "under commercial API terms that prohibit training on customer inputs and outputs" 조건으로 이용한다고 말합니다. 이는 제작사 자신의 진술이며 PromptQuorum은 확인하지 않았습니다.
+- 어떤 연구 논문이든 Open Paper에 업로드할 수 있습니까?
+- 이용약관 제4.2조는 기관이나 출판사의 라이선스 조건을 포함해 연구 논문 같은 제3자 자료를 업로드하고 처리할 법적 권리를 확보할 책임을 사용자에게 둡니다. 업로드하기 전에 해당 조건을 확인하세요. 이 답변은 제작사의 문구를 요약한 것이며 법률 자문이 아닙니다.
+- Open Paper는 한국어로 사용할 수 있습니까?
+- 가격 페이지, About 페이지, README, 이용약관(2026년 12월 23일에 읽음)에는 Open Paper가 지원하는 인터페이스나 답변 언어가 나와 있지 않으며, PromptQuorum도 언어 처리를 테스트하지 않았습니다. 무료 Base 플랜으로 자신의 논문을 사용해 시험해 볼 수 있습니다.
+- 창업자, Khoj와의 관계, 호스팅 서비스 중심 방침, 2025년 6월 출시 시점을 밝힘. 2026년 12월 23일에 읽음.
+- Base, Researcher, Teams 플랜과 기능별 한도를 나열. 2026년 12월 23일에 읽음.
+- 운영 주체 Khoj Inc., Dover(DE) 주소, 미국 내 데이터 처리를 밝힘. 페이지상 날짜 2025년 5월 15일, 2026년 12월 23일에 읽음.
+- https://openpaper.ai/terms
+- 페이지상 날짜 2026년 12월 4일: 델라웨어주 법, 중재, 업로드 권리, AI 학습에 관한 진술. 2026년 12월 23일에 읽음.
+- 공식 소스 코드 저장소: README, AGPL-3.0 라이선스, 스타 수, 릴리스와 태그 없음. 2026년 12월 23일에 읽음.
+- master의 최신 커밋은 2026년 12월 11일자. 2026년 12월 23일에 읽음.
+- https://github.com/khoj-ai/openpaper/blob/master/DEVELOPMENT.md
+- Open Paper DEVELOPMENT.md
+- 자체 호스팅 설정: 모델 목록, 제공업체 키, 스토리지. 2026년 12월 23일에 읽음.
+- https://github.com/khoj-ai/openpaper/blob/master/server/.env.example
+- Open Paper server/.env.example
+- 모델 단계 설정, 제공업체 키, E2B 샌드박스 키. 2026년 12월 23일에 읽음.
+- https://github.com/papersgpt/papersgpt-for-zotero
+- PapersGPT 비교에 사용한 README. 2026년 12월 23일에 읽음.
+- https://github.com/khoj-ai/khoj
+- Khoj 비교에 사용한 README. 2026년 12월 23일에 읽음.
+- https://github.com/MODSetter/SurfSense
+- SurfSense 비교에 사용한 README. 2026년 12월 23일에 읽음.
+- [Local AI Directory](/ko/directory) — 이 글이 속한 로컬 AI 도구의 전체 카탈로그로, 위에서 다룬 다른 연구 및 문서 채팅 도구들과 함께 Open Paper의 디렉터리 항목도 포함됩니다.
+- [PapersGPT 리뷰](/ko/power-local-llm/papersgpt-review) — PDF와 대화할 수 있고 로컬 또는 클라우드 모델로 실행할 수 있는 오픈소스 Zotero 플러그인입니다.
+- [Khoj 리뷰](/ko/power-local-llm/khoj-ai-second-brain-review) — 오픈소스 개인 지식 어시스턴트로, 로컬 모델을 지원합니다.
+- [SurfSense 리뷰](/ko/power-local-llm/surfsense-review) — 자신의 기기에 색인을 보관하는, 오프라인에서 사용 가능한 오픈소스 데스크톱 연구 에이전트입니다.

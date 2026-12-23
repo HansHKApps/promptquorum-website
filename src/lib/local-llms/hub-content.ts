@@ -1260,7 +1260,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: 'Was sind die besten Budget-GPUs für lokale LLMs 2026?',
-      a: 'Laut unserem Budget-GPU-Guide ist unsere Gebraucht-Wahl die RTX 3060 12 GB: in abgeschlossenen US-eBay-Verkäufen vom 17. bis 26. November 2026 für 310–350 $ verkauft (Median 330 $). Bei Neukarten wählen wir die RTX 5060 Ti 16 GB; ihr Preis hängt von der Quelle ab, in US-Angeboten von Oktober und November 2026 zwischen 617,99 und 849,99 $. In Deutschland listete Geizhals die RTX 5060 Ti 16 GB am 7. Dezember 2026 ab 914,99 € (ASUS Dual OC). Das sind redaktionelle Einschätzungen, keine Benchmark-Ergebnisse; Quellen und aktuelle Preise stehen im Guide. Für sinnvolle 7B-Inferenz sollten Sie mindestens 8 GB VRAM einplanen.'
+      a: 'Laut unserem Budget-GPU-Guide ist unsere Gebraucht-Wahl die RTX 3060 12 GB: in abgeschlossenen US-eBay-Verkäufen vom 17. bis 26. November 2026 für 310–350 $ verkauft (Median 330 $). Bei Neukarten wählen wir die RTX 5060 Ti 16 GB; ihr Preis hängt von der Quelle ab, in US-Angeboten von Oktober und November 2026 zwischen 617,99 und 849,99 $. Im heise Preisvergleich (Daten von Geizhals) war die günstigste RTX 5060 Ti 16 GB am 23. Dezember 2026 ab 828,90 € gelistet (GIGABYTE Eagle OC ICE 16G). Das sind redaktionelle Einschätzungen, keine Benchmark-Ergebnisse; Quellen und aktuelle Preise stehen im Guide. Für sinnvolle 7B-Inferenz sollten Sie mindestens 8 GB VRAM einplanen.'
     },
   ],
   fr: [
@@ -1376,7 +1376,7 @@ export const HUB_FAQS: Record<string, {q:string, a:string}[]> = {
     },
     {
       q: '2026年ローカルLLM向けのベスト予算GPUは？',
-      a: '当サイトの予算GPUガイドでは、中古の選択はRTX 3060 12 GBです。2026年11月17～26日のeBay米国の成約価格は$310〜350（中央値$330）でした。新品ではRTX 5060 Ti 16 GBを選びます。価格は情報源により異なり、2026年10～11月の米国の掲載では$617.99〜849.99でした。日本では、本ページ更新時点の価格.comでの最安値は¥143,980（PNY製16GBモデル）でした。これらは編集上の判断で、ベンチマーク結果ではありません。出典と最新価格はガイドをご確認ください。実用的な7B推論には、少なくとも8 GBのVRAMを見込んでください。'
+      a: '当サイトの予算GPUガイドでは、中古の選択はRTX 3060 12 GBです。2026年11月17～26日のeBay米国の成約価格は$310〜350（中央値$330）でした。新品ではRTX 5060 Ti 16 GBを選びます。価格は情報源により異なり、2026年10～11月の米国の掲載では$617.99〜849.99でした。日本では、2026年12月23日時点の価格.comでの最安値は¥143,800（PNY GeForce RTX 5060 Ti 16GB Overclocked Dual Fan）でした。これらは編集上の判断で、ベンチマーク結果ではありません。出典と最新価格はガイドをご確認ください。実用的な7B推論には、少なくとも8 GBのVRAMを見込んでください。'
     },
   ],
   zh: [

@@ -642,7 +642,7 @@ export const HUB_SOURCES_LOCAL: Record<string, HubSource[]> = {
   ],
   ja: [
     { title: '個人情報保護委員会', url: 'https://www.ppc.go.jp/', desc: '個人情報保護法（APPI）の所管機関' },
-    { title: '経済産業省「AI事業者ガイドライン」', url: 'https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/20240419_report.html', desc: '総務省・経済産業省によるAI事業者向けガイドライン（2024年）' },
+    { title: '経済産業省「AI事業者ガイドライン」', url: 'https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/20260331_report.html', desc: '総務省・経済産業省によるAI事業者向けガイドライン（第1.2版、2026年3月31日）' },
     { title: '文化審議会「敬語の指針」（2007年）', url: 'https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/keigo_tosin.pdf', desc: 'です・ます調など敬語の使い分けの公式な指針' },
   ],
   zh: [
