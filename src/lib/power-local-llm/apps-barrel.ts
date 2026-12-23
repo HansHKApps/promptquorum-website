@@ -546,6 +546,7 @@ import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 import { app as app_snapotter } from './apps/snapotter'
 import { app as app_wake } from './apps/wake'
+import { app as app_holaos } from './apps/holaos'
 import { app as app_terax } from './apps/terax'
 import { app as app_wren_ai } from './apps/wren-ai'
 import { app as app_bambooai } from './apps/bambooai'
@@ -1115,6 +1116,7 @@ export const localAiApps: ToolRecord[] = [
   app_bolt_diy,
   app_snapotter,
   app_wake,
+  app_holaos,
   app_terax,
   app_wren_ai,
   app_bambooai,

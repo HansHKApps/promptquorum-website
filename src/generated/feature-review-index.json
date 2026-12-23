@@ -2654,6 +2654,11 @@
     "urlSlug": "wake-review",
     "url": "/power-local-llm/wake-review"
   },
+  "holaos": {
+    "cluster": "power-local-llm",
+    "urlSlug": "holaos-review",
+    "url": "/power-local-llm/holaos-review"
+  },
   "terax": {
     "cluster": "power-local-llm",
     "urlSlug": "terax-review",

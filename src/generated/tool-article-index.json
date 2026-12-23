@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 501,
+    "totalCount": 502,
     "capped": true
   },
   "llama.cpp": {
@@ -15577,22 +15577,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "kokoro-vs-elevenlabs",
-        "title": "Kokoro vs ElevenLabs: Free Local TTS or Paid Cloud? (2026)",
-        "url": "/power-local-llm/kokoro-vs-elevenlabs",
+        "slug": "holaos-review",
+        "title": "HolaOS Review: Benchmark Local Models and Try an Agent Workspace",
+        "url": "/power-local-llm/holaos-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-agents-business-workflows-eu-compliance",
-        "title": "Local AI Agents for Business Workflows: GDPR and EU AI Act Guide (2026)",
-        "url": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
+        "slug": "kokoro-vs-elevenlabs",
+        "title": "Kokoro vs ElevenLabs: Free Local TTS or Paid Cloud? (2026)",
+        "url": "/power-local-llm/kokoro-vs-elevenlabs",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 337,
+    "totalCount": 338,
     "capped": true
   },
   "Qdrant": {
@@ -21390,6 +21390,20 @@
     ],
     "totalCount": 15,
     "capped": true
+  },
+  "HolaOS": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "holaos-review",
+        "title": "HolaOS Review: Benchmark Local Models and Try an Agent Workspace",
+        "url": "/power-local-llm/holaos-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
   },
   "Terax": {
     "articles": [
