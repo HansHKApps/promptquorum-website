@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -132294,5 +132294,63 @@
       "t14": "2027-01-06",
       "t28": "2027-01-20"
     }
+  },
+  {
+    "id": "eedbde0d-390c-48cd-8eeb-e48bd37916ff",
+    "slug": "/local-llms/page-assist-review",
+    "date": "2026-12-23T11:20:29.295Z",
+    "fields": [
+      {
+        "field": "fr.title",
+        "old": "Page Assist : Test 2026 de la barre latérale de navigateur pour IA locale",
+        "new": "Avis sur Page Assist 2026 : barre latérale de navigateur pour IA locale"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Page Assist : test 2026 de la barre latérale IA locale",
+        "new": "Avis sur Page Assist 2026 : barre latérale IA locale"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Page Assist est une extension gratuite (MIT) pour Chrome, Firefox et Edge : discutez avec des modèles IA locaux via Ollama. Liens d\\'installation et test.",
+        "new": "Page Assist est une extension gratuite (MIT) pour Chrome, Firefox et Edge : discutez avec des modèles IA locaux via Ollama. Liens d\\'installation et avis."
+      },
+      {
+        "field": "zh.title",
+        "old": "Page Assist 评测2026：本地AI模型的浏览器侧边栏",
+        "new": "Page Assist 点评2026：本地AI模型的浏览器侧边栏"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Page Assist 评测2026：本地AI浏览器侧边栏",
+        "new": "Page Assist 点评2026：本地AI浏览器侧边栏"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Page Assist是免费、MIT许可的浏览器扩展，支持Chrome、Firefox和Edge，可通过Ollama与本地AI模型对话。含安装链接、使用方法及2026评测。",
+        "new": "Page Assist是免费、MIT许可的浏览器扩展，支持Chrome、Firefox和Edge，可通过Ollama与本地AI模型对话。含安装链接及2026点评。"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Page Assistの使い方を解説。Chrome・Firefox・Edge対応の無料MIT拡張機能で、Ollamaなどのローカルモデルとチャット。インストール手順と2026年レビュー。",
+        "new": "Page Assistの2026年レビュー。Chrome・Firefox・Edge対応の無料MIT拡張機能で、Ollamaなどのローカルモデルとチャット。インストールリンク付き。"
+      }
+    ],
+    "reason": "Refresh: FR title/seoTitle/meta from Test to Avis, ZH from 评测 to 点评 (non-tested page), DE/FR keyword fix, Firefox keyword added (GSC: firefox page assist top EN query), JA/ZH meta usage wording dropped (not in EN); DE/FR/ZH/AR heroes regenerated",
+    "queries": [
+      "firefox page assist",
+      "chrome page assist",
+      "ai page assist",
+      "chrome web store page assist",
+      "ollama page assist"
+    ],
+    "baseline": {
+      "position": 9.68,
+      "impressions": 2746,
+      "clicks": 2,
+      "ctr": 0.0007283321194464676,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]

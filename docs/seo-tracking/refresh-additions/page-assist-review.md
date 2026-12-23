@@ -1,0 +1,527 @@
+
+## 2026-12-23 (vs origin/main)
+- Page Assist ([github.com/n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)) is a free, open-source, MIT-licensed browser extension for Chrome, Firefox, Edge, and several Chromium-based browsers. Instead of a separate app or a self-hosted server, it adds a sidebar and a full-tab web UI direc
+- Yes, if you connect it to a local Ollama server or Chrome\'s built-in on-device model. According to the project\'s README (read on 23 December 2026), Page Assist does not collect personal data and keeps its data in browser storage, and the extension contacts the maker\'s server only through its opti
+- What does a 403 error from Ollama mean in Page Assist?
+- According to the documentation (read on 23 December 2026), a 403 error when sending a message to Ollama is a CORS issue. The docs give two fixes: set the Custom Origin URL option in Page Assist\'s Ollama settings, or start Ollama with the OLLAMA_ORIGINS environment variable set to *. PromptQuorum di
+- Which interface languages does Page Assist offer?
+- The language list in the project\'s repository (read on 23 December 2026) includes English, German, French, Spanish, Portuguese (Brazil), Japanese, Korean, Chinese (Simplified and Traditional) and Arabic, among others. PromptQuorum did not test the translations.
+- What Does Page Assist Do?
+- More Documented Features: Search, Knowledge Base, MCP and Page Action
+- Privacy and Permissions According to the Maker
+- Funded through Ko-fi donations and GitHub Sponsors according to the README (read on 23 December 2026); no account, subscription or paid plan is listed there
+- Latest release: v1.5.97, published December 20, 2026 (GitHub releases page, read on 23 December 2026)
+- The install is free with no account or subscription, and the README and the Mozilla add-on listing (read on 23 December 2026) describe no paid tier. The project accepts Ko-fi donations and GitHub Sponsors, and the README\'s sponsor link to AIHubMix carries a referral parameter (`aff=`).
+- According to the README (read on 23 December 2026), Page Assist does not collect personal data and keeps its data in browser storage; the only server contact it describes is the optional share feature. PromptQuorum did not test this, and a connected cloud endpoint or search provider receives whateve
+- **License:** MIT, according to the repository\'s LICENCE file (copyright Muhammed Nazeem, read on 23 December 2026). MIT requires keeping the copyright and license notice in copies and provides the software without warranty; this is not legal advice, so read the license text
+- **Chrome Web Store and Edge Add-ons:** user counts and ratings change over time and could not be read on 23 December 2026; current figures on the Chrome Web Store listing
+- **Firefox Add-ons:** about 11,000 average daily users and an average rating of 4.6 from 78 ratings on the [add-on page](https://addons.mozilla.org/firefox/addon/page-assist/), according to Mozilla\'s listing (read on 23 December 2026); figures change over time
+- **Last upstream update:** 20 December 2026 (v1.5.97, GitHub releases page, read on 23 December 2026; recent releases came roughly weekly)
+- A point that matters for anyone evaluating Page Assist commercially is the **license**. According to the LICENCE file in the GitHub repository (read on 23 December 2026), it is released under the **MIT license** (copyright Muhammed Nazeem). MIT permits use, modification and redistribution, including
+- What Does Page Assist Do?
+- The features below are taken from the project\'s [README](https://github.com/n4ze3m/page-assist) and [documentation](https://docs.pageassist.xyz), read on 23 December 2026. PromptQuorum did not test them in this review.
+- What a given model can do (vision, tool use, context length) depends on the underlying model you connect, not on Page Assist itself -- check the specific model\'s capabilities before relying on a feature such as image input.
+- More Documented Features: Search, Knowledge Base, MCP and Page Action
+- The documentation (read on 23 December 2026) describes several features beyond chat. PromptQuorum did not test them, and the documentation marks some as experimental.
+- **Internet search.** The docs list many search backends, among them Google, DuckDuckGo, Brave, Searxng, Bing, Tavily and Exa, and offer a simple and a deep search mode. The docs call the deep mode "a very basic implementation" that is not comparable to ChatGPT\'s DeepSearch.
+- **Knowledge Base.** According to the docs, you can add PDF, Docx, Txt, CSV and Markdown files, which needs an embedding model (the docs suggest nomic-embed-text). The embeddings are stored in the browser, and the docs warn that this may cause performance issues.
+- **Chat with Website modes.** The docs describe an embedding mode that is on by default and a normal mode, selectable in the settings, that sends the page text to the model directly.
+- **Copilot menu and prompts.** The docs describe right-click actions (summarize, explain, rephrase, translate, custom) and custom prompts, including system-prompt variables such as `{page_title}` and `{page_url}`.
+- **MCP tools.** The docs say Page Assist connects to MCP servers over Streamable HTTP (STDIO servers need a gateway such as supergateway), with no authentication, a bearer token or OAuth 2.1, and a setting that requires approval before tools run.
+- **Page Action (Chromium only).** The docs describe a separate companion extension that can read a page and click, type, scroll, navigate and fill in forms. It is not available for Firefox, needs Chrome\'s debugger permission and asks for approval before each action by default.
+- **Sidebar vision (experimental).** The docs describe using a vision model on the open page or, as a fallback, Tesseract OCR, which they call "very basic".
+- **Interface languages.** The language list in the repository (read on 23 December 2026) includes English, German, French, Spanish, Portuguese (Brazil), Japanese, Korean, Chinese (Simplified and Traditional) and Arabic, among others.
+- Features, defaults and browser support change between releases; check the [documentation](https://docs.pageassist.xyz) before relying on one.
+- Privacy and Permissions According to the Maker
+- This section summarizes the README, PRIVACY.md and the privacy page of the documentation (read on 23 December 2026). These are the maker\'s statements; PromptQuorum did not test or audit them.
+- **Data collection.** The README says Page Assist does not collect personal data, stores data in browser storage and contacts the maker\'s server only through its share feature, and the settings include a switch to disable it.
+- **Share feature.** The docs say shared chats are hosted at [pageassist.xyz](https://pageassist.xyz) by default and that you can self-host the share server; they also note that the feature uses the internet by default and that shared chats can be deleted.
+- **Permissions.** PRIVACY.md lists notifications, website content access (for Chat with Webpage), unlimited storage (chat history), active tab, scripting and web requests; it says web requests are used to modify headers of the local server to avoid CORS issues. Mozilla\'s listing shows access to http
+- **Analytics.** The privacy policy states that the extension does not integrate third-party analytics or tracking services.
+- **Page Action.** The docs add that the companion extension asks for more permissions (including debugger and tab access) and that Chrome shows a banner while it debugs the browser.
+- **Cloud endpoints and search.** What you type goes to the backend you configure: a local server stays on your machine, while a cloud endpoint or a search provider receives your prompts, queries and any page text you include.
+- PromptQuorum did not test any of these statements. Read the [privacy policy](https://docs.pageassist.xyz/privacy.html) and decide for your own data.
+- According to the README and the Mozilla add-on listing (read on 23 December 2026), Page Assist has no paid tier: installing and using it is free, and the project is supported by voluntary donations rather than a subscription or license fee.
+- **Free (all documented features):** the README and documentation (read on 23 December 2026) describe the sidebar, web UI, Chat with Webpage, PDF and document chat, vision support and internet search without any account, login or fee.
+- **No paid plan described:** the README and the Mozilla listing describe no subscription, usage cap or locked premium features. You supply your own model backend (local Ollama, Chrome\'s built-in model or an OpenAI-compatible endpoint) and pay for it or run it separately.
+- ✅ **You want an extension the maker publishes under the MIT license** -- the license text sets out the conditions (not legal advice).
+- ✅ **You want no cloud dependency by default** -- according to the README (read on 23 December 2026), chats are kept in browser storage and only the optional share feature contacts the maker\'s server. If you point Page Assist at a local Ollama server, prompts go to that server; web search sends quer
+- **If you need browser-agent features in Firefox:** according to the docs, the Page Action companion exists for Chromium browsers only.
+- **[Nanobrowser Review](/power-local-llm/nanobrowser-review)** -- a free extension for Chrome and Edge whose agent clicks and types in your own browser instead of only chatting about a page; it can use a local Ollama or LM Studio model, and its documentation says the model must support tool calling. 
+- **Seeing a 403 error when sending a message to Ollama.** The docs (read on 23 December 2026) say this is a CORS problem: Page Assist rewrites request headers only for `http://127.0.0.1:*` and `http://localhost:*`. They give two fixes, setting the Custom Origin URL option in Page Assist\'s Ollama set
+- Yes, if you connect it to a local Ollama server or Chrome\'s built-in on-device model. According to the project\'s README (read on 23 December 2026), Page Assist does not collect personal data and keeps its data in browser storage, and the extension contacts the maker\'s server only through its opti
+- What does a 403 error from Ollama mean in Page Assist?
+- According to the documentation (read on 23 December 2026), a 403 error when sending a message to Ollama is a CORS issue. The docs give two fixes: set the Custom Origin URL option in Page Assist\'s Ollama settings, or start Ollama with the OLLAMA_ORIGINS environment variable set to *. PromptQuorum di
+- Which interface languages does Page Assist offer?
+- The language list in the project\'s repository (read on 23 December 2026) includes English, German, French, Spanish, Portuguese (Brazil), Japanese, Korean, Chinese (Simplified and Traditional) and Arabic, among others. PromptQuorum did not test the translations.
+- Page Assist on Firefox Add-ons (daily users and rating read on 23 December 2026) -- [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/page-assist/)
+- Page Assist releases (v1.5.97, December 20, 2026), read on 23 December 2026 -- [github.com/n4ze3m/page-assist/releases](https://github.com/n4ze3m/page-assist/releases)
+- Page Assist privacy policy, PRIVACY.md and documentation pages on search, Knowledge Base, MCP and Page Action, read on 23 December 2026 -- [docs.pageassist.xyz/privacy.html](https://docs.pageassist.xyz/privacy.html)
+- Page Assist ([github.com/n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)) ist eine kostenlose, quelloffene, MIT-lizenzierte Browser-Erweiterung für Chrome, Firefox, Edge und mehrere Chromium-basierte Browser. Statt einer eigenen App oder eines selbst gehosteten Servers fügt sie direkt im 
+- Ja, wenn Sie es mit einem lokalen Ollama-Server oder dem im Chrome integrierten Gerätemodell verbinden. Laut README des Projekts (gelesen am 23. Dezember 2026) erhebt Page Assist keine personenbezogenen Daten und hält seine Daten im Browser-Speicher; die Erweiterung kontaktiert den Server des Entwic
+- Was bedeutet ein 403-Fehler von Ollama in Page Assist?
+- Laut Dokumentation (gelesen am 23. Dezember 2026) ist ein 403-Fehler beim Senden an Ollama ein CORS-Problem. Die Doku nennt zwei Lösungen: die Option „Custom Origin URL“ in den Ollama-Einstellungen von Page Assist setzen oder Ollama mit der Umgebungsvariablen OLLAMA_ORIGINS=* starten. PromptQuorum h
+- Welche Oberflächensprachen bietet Page Assist?
+- Die Sprachliste im Repository des Projekts (gelesen am 23. Dezember 2026) enthält unter anderem Englisch, Deutsch, Französisch, Spanisch, Portugiesisch (Brasilien), Japanisch, Koreanisch, Chinesisch (vereinfacht und traditionell) und Arabisch. PromptQuorum hat die Übersetzungen nicht getestet.
+- Weitere dokumentierte Funktionen: Suche, Wissensbasis, MCP und Page Action
+- Datenschutz und Berechtigungen laut Entwickler
+- Laut README (gelesen am 23. Dezember 2026) über Ko-fi-Spenden und GitHub Sponsors finanziert; dort sind weder Konto noch Abo noch kostenpflichtiger Tarif aufgeführt
+- Neuestes Release: v1.5.97, veröffentlicht am 20. Dezember 2026 (GitHub-Releases-Seite, gelesen am 23. Dezember 2026)
+- Die Installation ist kostenlos, ohne Konto und ohne Abo; README und Mozilla-Add-on-Eintrag (gelesen am 23. Dezember 2026) beschreiben keinen kostenpflichtigen Tarif. Das Projekt nimmt Spenden über Ko-fi und GitHub Sponsors an, und der Sponsorenlink zu AIHubMix in der README enthält einen Empfehlungs
+- Laut README (gelesen am 23. Dezember 2026) erhebt Page Assist keine personenbezogenen Daten und speichert seine Daten im Browser-Speicher; als einzigen Serverkontakt beschreibt sie die optionale Teilen-Funktion. PromptQuorum hat dies nicht getestet; ein angebundener Cloud-Endpunkt oder Suchanbieter 
+- **Lizenz:** MIT laut LICENCE-Datei im Repository (Copyright Muhammed Nazeem, gelesen am 23. Dezember 2026). MIT verlangt, den Copyright- und Lizenzhinweis in Kopien beizubehalten, und stellt die Software ohne Gewährleistung bereit; das ist keine Rechtsberatung, lesen Sie den Lizenztext
+- **Chrome Web Store und Edge-Add-ons:** Nutzerzahlen und Bewertungen ändern sich laufend und ließen sich am 23. Dezember 2026 nicht auslesen; aktuelle Werte im Chrome-Web-Store-Eintrag
+- **Firefox-Add-ons:** laut Mozilla-Eintrag (gelesen am 23. Dezember 2026) rund 11.000 durchschnittliche Tagesnutzer und eine Durchschnittsbewertung von 4,6 aus 78 Bewertungen auf der [Add-on-Seite](https://addons.mozilla.org/firefox/addon/page-assist/); die Werte ändern sich laufend
+- **Letztes Upstream-Update:** 20. Dezember 2026 (v1.5.97, GitHub-Releases-Seite, gelesen am 23. Dezember 2026; die jüngsten Releases erschienen etwa wöchentlich)
+- Wer Page Assist geschäftlich bewertet, sollte die **Lizenz** beachten. Laut LICENCE-Datei im GitHub-Repository (gelesen am 23. Dezember 2026) steht Page Assist unter der **MIT-Lizenz** (Copyright Muhammed Nazeem). MIT erlaubt Nutzung, Änderung und Weitergabe, auch kommerziell, sofern der Copyright- 
+- Die folgenden Funktionen stammen aus der [README](https://github.com/n4ze3m/page-assist) und der [Dokumentation](https://docs.pageassist.xyz) des Projekts (gelesen am 23. Dezember 2026). PromptQuorum hat sie für diese Rezension nicht getestet.
+- Was ein bestimmtes Modell kann (Vision, Tool-Nutzung, Kontextlänge), hängt vom zugrunde liegenden verbundenen Modell ab, nicht von Page Assist selbst -- prüfen Sie die Fähigkeiten eines konkreten Modells, bevor Sie sich auf eine Funktion wie Bildeingabe verlassen.
+- Weitere dokumentierte Funktionen: Suche, Wissensbasis, MCP und Page Action
+- Die Dokumentation (gelesen am 23. Dezember 2026) beschreibt mehrere Funktionen über den Chat hinaus. PromptQuorum hat sie nicht getestet, und die Dokumentation kennzeichnet einige als experimentell.
+- **Internetsuche.** Die Doku listet viele Suchanbieter, darunter Google, DuckDuckGo, Brave, Searxng, Bing, Tavily und Exa, und bietet eine einfache und eine tiefe Suche. Den tiefen Modus nennt die Doku „eine sehr einfache Implementierung“, die sich nicht mit DeepSearch von ChatGPT vergleichen lasse.
+- **Wissensbasis.** Laut Doku lassen sich PDF-, Docx-, Txt-, CSV- und Markdown-Dateien hinzufügen; dafür ist ein Embedding-Modell nötig (die Doku empfiehlt nomic-embed-text). Die Embeddings liegen im Browser-Speicher, und die Doku warnt vor möglichen Leistungsproblemen.
+- **Modi von „Chat with Website“.** Die Doku beschreibt einen Embedding-Modus, der standardmäßig aktiv ist, und einen normalen Modus, der in den Einstellungen wählbar ist und den Seitentext direkt an das Modell sendet.
+- **Copilot-Menü und Prompts.** Die Doku beschreibt Kontextmenü-Aktionen (zusammenfassen, erklären, umformulieren, übersetzen, eigene) sowie eigene Prompts mit Systemprompt-Variablen wie `{page_title}` und `{page_url}`.
+- **MCP-Werkzeuge.** Laut Doku verbindet sich Page Assist per Streamable HTTP mit MCP-Servern (STDIO-Server brauchen ein Gateway wie supergateway), ohne Authentifizierung, mit Bearer-Token oder mit OAuth 2.1; eine Einstellung verlangt vor dem Ausführen von Werkzeugen eine Freigabe.
+- **Page Action (nur Chromium).** Die Doku beschreibt eine separate Begleit-Erweiterung, die eine Seite lesen sowie klicken, tippen, scrollen, navigieren und Formulare ausfüllen kann. Sie ist für Firefox nicht verfügbar, braucht die Debugger-Berechtigung von Chrome und verlangt standardmäßig vor jeder
+- **Sidebar-Vision (experimentell).** Die Doku beschreibt den Einsatz eines Vision-Modells auf der geöffneten Seite oder ersatzweise Tesseract-OCR, die sie „sehr einfach“ nennt.
+- **Oberflächensprachen.** Die Sprachliste im Repository (gelesen am 23. Dezember 2026) enthält unter anderem Englisch, Deutsch, Französisch, Spanisch, Portugiesisch (Brasilien), Japanisch, Koreanisch, Chinesisch (vereinfacht und traditionell) und Arabisch.
+- Funktionen, Voreinstellungen und Browser-Unterstützung ändern sich zwischen Releases; prüfen Sie die [Dokumentation](https://docs.pageassist.xyz), bevor Sie sich auf eine Funktion verlassen.
+- Datenschutz und Berechtigungen laut Entwickler
+- Dieser Abschnitt fasst die README, die PRIVACY.md und die Datenschutzseite der Dokumentation zusammen (gelesen am 23. Dezember 2026). Es sind Aussagen des Entwicklers; PromptQuorum hat sie weder getestet noch geprüft.
+- **Datenerhebung.** Laut README erhebt Page Assist keine personenbezogenen Daten, speichert Daten im Browser-Speicher und kontaktiert den Server des Entwicklers nur, wenn Sie die Teilen-Funktion nutzen, die sich in den Einstellungen abschalten lässt.
+- **Teilen-Funktion.** Laut Doku werden geteilte Chats standardmäßig auf [pageassist.xyz](https://pageassist.xyz) gehostet, und der Share-Server lässt sich selbst betreiben; außerdem nutze die Funktion standardmäßig das Internet, und geteilte Chats ließen sich löschen.
+- **Berechtigungen.** Die PRIVACY.md nennt Benachrichtigungen, Zugriff auf Website-Inhalte (für Chat with Webpage), unbegrenzten Speicher (Chatverlauf), aktiven Tab, Scripting und Web-Requests; Web-Requests dienten dazu, Header des lokalen Servers zu ändern und CORS-Probleme zu vermeiden. Der Mozilla-
+- **Analyse-Dienste.** Die Datenschutzerklärung gibt an, dass die Erweiterung keine Analyse- oder Tracking-Dienste Dritter einbindet.
+- **Page Action.** Laut Doku verlangt die Begleit-Erweiterung zusätzliche Berechtigungen (darunter Debugger und Tab-Zugriff), und Chrome zeigt ein Banner, solange sie den Browser debuggt.
+- **Cloud-Endpunkte und Suche.** Ihre Eingaben gehen an das Backend, das Sie konfigurieren: Ein lokaler Server bleibt auf Ihrem Rechner, ein Cloud-Endpunkt oder ein Suchanbieter erhält dagegen Ihre Prompts, Suchanfragen und mitgesendeten Seitentext.
+- PromptQuorum hat keine dieser Aussagen getestet. Lesen Sie die [Datenschutzerklärung](https://docs.pageassist.xyz/privacy.html) und entscheiden Sie für Ihre eigenen Daten.
+- Laut README und Mozilla-Add-on-Eintrag (gelesen am 23. Dezember 2026) hat Page Assist keinen kostenpflichtigen Tarif: Installation und Nutzung sind kostenlos, und das Projekt wird durch freiwillige Spenden statt durch Abo oder Lizenzgebühr getragen.
+- **Kostenlos (alle dokumentierten Funktionen):** README und Dokumentation (gelesen am 23. Dezember 2026) beschreiben Seitenleiste, Web-Oberfläche, Chat with Webpage, PDF- und Dokumenten-Chat, Vision-Unterstützung und Internetsuche ohne Konto, Login oder Gebühr.
+- **Kein kostenpflichtiger Tarif beschrieben:** README und Mozilla-Eintrag beschreiben weder Abo noch Nutzungslimit noch gesperrte Premium-Funktionen. Das Modell-Backend (lokales Ollama, Chrome-Modell oder OpenAI-kompatibler Endpunkt) stellen Sie selbst und bezahlen oder betreiben es separat.
+- ✅ **Sie möchten eine Erweiterung, die der Entwickler unter der MIT-Lizenz veröffentlicht** -- die Bedingungen stehen im Lizenztext (keine Rechtsberatung).
+- ✅ **Sie möchten standardmäßig keine Cloud-Abhängigkeit** -- laut README (gelesen am 23. Dezember 2026) liegen Chats im Browser-Speicher, und nur die optionale Teilen-Funktion kontaktiert den Server des Entwicklers. Verweisen Sie Page Assist auf einen lokalen Ollama-Server, gehen Prompts an diesen Se
+- **Wenn Sie Browser-Agent-Funktionen in Firefox brauchen:** Laut Doku gibt es die Page-Action-Begleit-Erweiterung nur für Chromium-Browser.
+- **[Nanobrowser-Rezension](/de/power-local-llm/nanobrowser-review)** -- eine kostenlose Erweiterung für Chrome und Edge, deren Agent in Ihrem eigenen Browser klickt und tippt, statt nur über eine Seite zu chatten; sie kann ein lokales Ollama- oder LM-Studio-Modell nutzen, und ihre Dokumentation verla
+- **Ein 403-Fehler beim Senden an Ollama.** Laut Doku (gelesen am 23. Dezember 2026) ist das ein CORS-Problem: Page Assist schreibt Request-Header nur für `http://127.0.0.1:*` und `http://localhost:*` um. Die Doku nennt zwei Lösungen: die Option „Custom Origin URL“ in den Ollama-Einstellungen von Page
+- Installieren Sie es direkt aus dem Chrome Web Store, den Firefox Add-ons oder den Microsoft Edge Add-ons. Für Chromium-Browser ohne Store-Eintrag können Sie die Erweiterung aus dem Quellcode unter github.com/n4ze3m/page-assist selbst bauen und als unverpackte Erweiterung laden (Sideloading).
+- Ja, wenn Sie es mit einem lokalen Ollama-Server oder dem im Chrome integrierten Gerätemodell verbinden. Laut README des Projekts (gelesen am 23. Dezember 2026) erhebt Page Assist keine personenbezogenen Daten und hält seine Daten im Browser-Speicher; die Erweiterung kontaktiert den Server des Entwic
+- Was bedeutet ein 403-Fehler von Ollama in Page Assist?
+- Laut Dokumentation (gelesen am 23. Dezember 2026) ist ein 403-Fehler beim Senden an Ollama ein CORS-Problem. Die Doku nennt zwei Lösungen: die Option „Custom Origin URL“ in den Ollama-Einstellungen von Page Assist setzen oder Ollama mit der Umgebungsvariablen OLLAMA_ORIGINS=* starten. PromptQuorum h
+- Welche Oberflächensprachen bietet Page Assist?
+- Die Sprachliste im Repository des Projekts (gelesen am 23. Dezember 2026) enthält unter anderem Englisch, Deutsch, Französisch, Spanisch, Portugiesisch (Brasilien), Japanisch, Koreanisch, Chinesisch (vereinfacht und traditionell) und Arabisch. PromptQuorum hat die Übersetzungen nicht getestet.
+- Page Assist in den Firefox-Add-ons (Tagesnutzer und Bewertung gelesen am 23. Dezember 2026) -- [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/page-assist/)
+- Page-Assist-Releases (v1.5.97, 20. Dezember 2026), gelesen am 23. Dezember 2026 -- [github.com/n4ze3m/page-assist/releases](https://github.com/n4ze3m/page-assist/releases)
+- Page-Assist-Datenschutzerklärung, PRIVACY.md und Dokumentationsseiten zu Suche, Wissensbasis, MCP und Page Action, gelesen am 23. Dezember 2026 -- [docs.pageassist.xyz/privacy.html](https://docs.pageassist.xyz/privacy.html)
+- Avis sur Page Assist 2026 : barre latérale de navigateur pour IA locale
+- Avis sur Page Assist 2026 : barre latérale IA locale
+- Page Assist ([github.com/n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)) est une extension de navigateur gratuite, open source, sous licence MIT, pour Chrome, Firefox, Edge et plusieurs navigateurs basés sur Chromium. Plutôt qu\'une application séparée ou un serveur auto-hébergé, elle aj
+- Page Assist est une extension gratuite (MIT) pour Chrome, Firefox et Edge : discutez avec des modèles IA locaux via Ollama. Liens d\'installation et avis.
+- Avis sur Page Assist 2026 : sidebar IA locale
+-  étoiles GitHub pour discuter avec des modèles IA locaux et des pages web. Liens d\'installation et avis 2026.
+- Oui, si vous la connectez à un serveur Ollama local ou au modèle embarqué de Chrome sur l\'appareil. Selon la README du projet (lue le 23 décembre 2026), Page Assist ne collecte aucune donnée personnelle et garde ses données dans le stockage du navigateur, et l\'extension ne contacte le serveur de l
+- Que signifie une erreur 403 d\'Ollama dans Page Assist ?
+- Selon la documentation (lue le 23 décembre 2026), une erreur 403 à l\'envoi d\'un message à Ollama est un problème CORS. La doc donne deux solutions : renseigner l\'option Custom Origin URL dans les réglages Ollama de Page Assist, ou lancer Ollama avec la variable d\'environnement OLLAMA_ORIGINS déf
+- Quelles langues d\'interface Page Assist propose-t-il ?
+- La liste des langues du dépôt du projet (lue le 23 décembre 2026) comprend notamment l\'anglais, l\'allemand, le français, l\'espagnol, le portugais (Brésil), le japonais, le coréen, le chinois (simplifié et traditionnel) et l\'arabe. PromptQuorum n\'a pas testé les traductions.
+- Que propose Page Assist ?
+- Autres fonctions documentées : recherche, base de connaissances, MCP et Page Action
+- Confidentialité et autorisations selon l\'éditeur
+- Financée par des dons Ko-fi et GitHub Sponsors selon la README (lue le 23 décembre 2026) ; ni compte, ni abonnement, ni offre payante n\'y sont mentionnés
+- Dernière version : v1.5.97, publiée le 20 décembre 2026 (page des versions GitHub, lue le 23 décembre 2026)
+- L\'installation est gratuite, sans compte ni abonnement, et la README ainsi que la fiche Mozilla (lues le 23 décembre 2026) ne décrivent aucune offre payante. Le projet accepte les dons Ko-fi et GitHub Sponsors, et le lien du sponsor AIHubMix dans la README contient un paramètre de parrainage (`aff=
+- Selon la README (lue le 23 décembre 2026), Page Assist ne collecte aucune donnée personnelle et conserve ses données dans le stockage du navigateur ; le seul contact serveur décrit est la fonction de partage facultative. PromptQuorum n\'a pas testé cela, et un point de terminaison cloud ou un moteur
+- Cet avis est l\'article approfondi complémentaire à la fiche de Page Assist dans le [Local LLM Software Directory](/fr/directory) -- consultez cette page pour voir en un coup d\'œil comment Page Assist se compare à des dizaines d\'autres outils d\'IA locale.
+- **Licence :** MIT, selon le fichier LICENCE du dépôt (copyright Muhammed Nazeem, lu le 23 décembre 2026). La MIT impose de conserver la mention de copyright et de licence dans les copies et fournit le logiciel sans garantie ; ceci n\'est pas un conseil juridique, lisez le texte de la licence
+- **Chrome Web Store et modules Edge :** le nombre d\'utilisateurs et la note évoluent et n\'ont pas pu être lus le 23 décembre 2026 ; valeurs actuelles sur la fiche du Chrome Web Store
+- **Modules Firefox :** environ 11 000 utilisateurs quotidiens moyens et une note moyenne de 4.6 sur 78 avis sur la [page du module](https://addons.mozilla.org/firefox/addon/page-assist/), selon la fiche Mozilla (lue le 23 décembre 2026) ; ces chiffres évoluent
+- **Dernière mise à jour du projet :** 20 décembre 2026 (v1.5.97, page des versions GitHub, lue le 23 décembre 2026 ; les dernières versions sont sorties à peu près chaque semaine)
+- Pour qui évalue Page Assist dans un cadre professionnel, la **licence** compte. Selon le fichier LICENCE du dépôt GitHub (lu le 23 décembre 2026), Page Assist est publié sous **licence MIT** (copyright Muhammed Nazeem). La MIT autorise l\'utilisation, la modification et la redistribution, y compris 
+- Que propose Page Assist ?
+- Les fonctionnalités ci-dessous proviennent de la [README](https://github.com/n4ze3m/page-assist) et de la [documentation](https://docs.pageassist.xyz) du projet, lues le 23 décembre 2026. PromptQuorum ne les a pas testées pour cet avis.
+- Ce qu\'un modèle donné peut faire (vision, usage d\'outils, longueur de contexte) dépend du modèle sous-jacent que vous connectez, pas de Page Assist lui-même -- vérifiez les capacités du modèle spécifique avant de compter sur une fonctionnalité comme l\'entrée d\'image.
+- Autres fonctions documentées : recherche, base de connaissances, MCP et Page Action
+- La documentation (lue le 23 décembre 2026) décrit plusieurs fonctions au-delà du chat. PromptQuorum ne les a pas testées, et la documentation en signale certaines comme expérimentales.
+- **Recherche sur Internet.** La doc liste de nombreux moteurs, dont Google, DuckDuckGo, Brave, Searxng, Bing, Tavily et Exa, et propose une recherche simple et une recherche approfondie. Elle qualifie le mode approfondi d\'« implémentation très basique », sans comparaison possible avec DeepSearch de 
+- **Base de connaissances.** Selon la doc, on peut ajouter des fichiers PDF, Docx, Txt, CSV et Markdown, ce qui demande un modèle d\'embeddings (la doc suggère nomic-embed-text). Les embeddings sont stockés dans le navigateur, et la doc avertit de possibles problèmes de performances.
+- **Modes de « Chat with Website ».** La doc décrit un mode par embeddings, activé par défaut, et un mode normal, sélectionnable dans les paramètres, qui envoie directement le texte de la page au modèle.
+- **Menu Copilot et prompts.** La doc décrit des actions du clic droit (résumer, expliquer, reformuler, traduire, personnalisée) et des prompts personnalisés, avec des variables de prompt système comme `{page_title}` et `{page_url}`.
+- **Outils MCP.** Selon la doc, Page Assist se connecte aux serveurs MCP en Streamable HTTP (les serveurs STDIO exigent une passerelle comme supergateway), sans authentification, avec un jeton Bearer ou OAuth 2.1, et un réglage demande une validation avant l\'exécution des outils.
+- **Page Action (Chromium uniquement).** La doc décrit une extension compagnon distincte qui peut lire une page, cliquer, saisir du texte, défiler, naviguer et remplir des formulaires. Elle n\'est pas disponible pour Firefox, exige l\'autorisation « debugger » de Chrome et demande par défaut une valid
+- **Vision dans la barre latérale (expérimental).** La doc décrit l\'emploi d\'un modèle de vision sur la page ouverte ou, à défaut, de l\'OCR Tesseract, qu\'elle qualifie de « très basique ».
+- **Langues de l\'interface.** La liste des langues du dépôt (lue le 23 décembre 2026) comprend notamment l\'anglais, l\'allemand, le français, l\'espagnol, le portugais (Brésil), le japonais, le coréen, le chinois (simplifié et traditionnel) et l\'arabe.
+- Les fonctions, réglages par défaut et navigateurs pris en charge changent d\'une version à l\'autre ; consultez la [documentation](https://docs.pageassist.xyz) avant de vous appuyer sur l\'une d\'elles.
+- Confidentialité et autorisations selon l\'éditeur
+- Cette section résume la README, le fichier PRIVACY.md et la page de confidentialité de la documentation (lus le 23 décembre 2026). Ce sont des déclarations de l\'éditeur ; PromptQuorum ne les a ni testées ni auditées.
+- **Collecte de données.** Selon la README, Page Assist ne collecte aucune donnée personnelle, stocke les données dans le navigateur et ne contacte le serveur de l\'éditeur que si vous utilisez la fonction de partage, désactivable dans les paramètres.
+- **Fonction de partage.** La doc indique que les chats partagés sont hébergés par défaut sur [pageassist.xyz](https://pageassist.xyz) et que le serveur de partage peut être auto-hébergé ; elle précise aussi que la fonction utilise Internet par défaut et que les chats partagés peuvent être supprimés.
+- **Autorisations.** PRIVACY.md cite les notifications, l\'accès au contenu des sites (pour Chat with Webpage), le stockage illimité (historique), l\'onglet actif, les scripts et les requêtes web ; ces dernières servent, dit-il, à modifier les en-têtes du serveur local pour éviter les problèmes CORS. 
+- **Mesure d\'audience.** La politique de confidentialité indique que l\'extension n\'intègre aucun service d\'analyse ou de suivi tiers.
+- **Page Action.** La doc ajoute que l\'extension compagnon demande des autorisations supplémentaires (dont le débogueur et l\'accès aux onglets) et que Chrome affiche une bannière pendant qu\'elle débogue le navigateur.
+- **Points de terminaison cloud et recherche.** Ce que vous saisissez part vers le backend que vous configurez : un serveur local reste sur votre machine, tandis qu\'un point de terminaison cloud ou un moteur de recherche reçoit vos prompts, vos requêtes et le texte de page que vous joignez.
+- PromptQuorum n\'a testé aucune de ces déclarations. Lisez la [politique de confidentialité](https://docs.pageassist.xyz/privacy.html) et décidez pour vos propres données.
+- Selon la README et la fiche du module Mozilla (lues le 23 décembre 2026), Page Assist n\'a pas d\'offre payante : l\'installation et l\'usage sont gratuits, et le projet vit de dons volontaires plutôt que d\'un abonnement ou de frais de licence.
+- **Gratuit (toutes les fonctions documentées) :** la README et la documentation (lues le 23 décembre 2026) décrivent la barre latérale, l\'interface web, Chat with Webpage, le chat avec PDF et documents, la prise en charge de la vision et la recherche sur Internet sans compte, identifiant ni frais.
+- **Aucune offre payante décrite :** la README et la fiche Mozilla ne décrivent ni abonnement, ni plafond d\'usage, ni fonctions premium verrouillées. Vous fournissez votre propre backend de modèle (Ollama local, modèle intégré de Chrome ou point de terminaison compatible OpenAI) et le payez ou l\'exp
+- ✅ **Vous voulez une extension que son éditeur publie sous licence MIT** -- le texte de la licence en fixe les conditions (ce n\'est pas un conseil juridique).
+- ✅ **Vous ne voulez aucune dépendance au cloud par défaut** -- selon la README (lue le 23 décembre 2026), les chats restent dans le stockage du navigateur et seule la fonction de partage facultative contacte le serveur de l\'éditeur. Si vous reliez Page Assist à un serveur Ollama local, les prompts v
+- **Si vous avez besoin de fonctions d\'agent de navigateur dans Firefox :** selon la doc, l\'extension compagnon Page Action n\'existe que pour les navigateurs Chromium.
+- **[Avis sur Nanobrowser](/fr/power-local-llm/nanobrowser-review)** -- une extension gratuite pour Chrome et Edge dont l\'agent clique et saisit du texte dans votre propre navigateur au lieu de simplement discuter d\'une page ; elle peut utiliser un modèle local Ollama ou LM Studio, et sa documentati
+- **Une erreur 403 à l\'envoi d\'un message à Ollama.** La doc (lue le 23 décembre 2026) y voit un problème CORS : Page Assist ne réécrit les en-têtes de requête que pour `http://127.0.0.1:*` et `http://localhost:*`. Elle donne deux solutions : renseigner l\'option Custom Origin URL dans les réglages 
+- Installez-le directement depuis le Chrome Web Store, les modules Firefox ou les extensions Microsoft Edge. Pour les navigateurs Chromium sans fiche sur un store, vous pouvez charger l\'extension manuellement en la compilant depuis le code source sur github.com/n4ze3m/page-assist.
+- Oui, si vous la connectez à un serveur Ollama local ou au modèle embarqué de Chrome sur l\'appareil. Selon la README du projet (lue le 23 décembre 2026), Page Assist ne collecte aucune donnée personnelle et garde ses données dans le stockage du navigateur, et l\'extension ne contacte le serveur de l
+- Que signifie une erreur 403 d\'Ollama dans Page Assist ?
+- Selon la documentation (lue le 23 décembre 2026), une erreur 403 à l\'envoi d\'un message à Ollama est un problème CORS. La doc donne deux solutions : renseigner l\'option Custom Origin URL dans les réglages Ollama de Page Assist, ou lancer Ollama avec la variable d\'environnement OLLAMA_ORIGINS déf
+- Quelles langues d\'interface Page Assist propose-t-il ?
+- La liste des langues du dépôt du projet (lue le 23 décembre 2026) comprend notamment l\'anglais, l\'allemand, le français, l\'espagnol, le portugais (Brésil), le japonais, le coréen, le chinois (simplifié et traditionnel) et l\'arabe. PromptQuorum n\'a pas testé les traductions.
+- [Avis LobeChat](/fr/local-llms/lobechat-review) -- une alternative auto-hébergée avec marketplace de plugins et agent builder.
+- [Avis Big-AGI](/fr/local-llms/big-agi-review) -- une alternative auto-hébergée ou hébergée conçue autour de la comparaison de plusieurs modèles sur un même prompt.
+- [Avis NextChat](/fr/local-llms/nextchat-review) -- l\'alternative auto-hébergée la plus légère du même segment de l\'annuaire.
+- [Avis Open WebUI](/fr/local-llms/open-webui-review) -- une alternative auto-hébergée multi-utilisateur la plus étroitement intégrée à Ollama.
+- Page Assist sur les modules Firefox (utilisateurs quotidiens et note lus le 23 décembre 2026) -- [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/page-assist/)
+- Versions de Page Assist (v1.5.97, 20 décembre 2026), lues le 23 décembre 2026 -- [github.com/n4ze3m/page-assist/releases](https://github.com/n4ze3m/page-assist/releases)
+- Politique de confidentialité de Page Assist, PRIVACY.md et pages de documentation sur la recherche, la base de connaissances, MCP et Page Action, lues le 23 décembre 2026 -- [docs.pageassist.xyz/privacy.html](https://docs.pageassist.xyz/privacy.html)
+- Page Assist（[github.com/n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)）は、Chrome、Firefox、Edgeおよび複数のChromiumベースブラウザ向けの無料・オープンソース・MITライセンスのブラウザ拡張機能です。独立したアプリやセルフホスト型サーバーではなく、ブラウザ内に直接サイドバーと完全なウェブUIを追加し、ローカルの[Ollama](/ja/local-llms/how-to-install-ollama)サーバー、Chrome内蔵のオンデバイスモデル、またはLM Studioのよう
+- はい、ローカルのOllamaサーバーまたはChrome内蔵のオンデバイスモデルに接続した場合です。プロジェクトのREADME（2026年12月23日に読み取った内容）によると、Page Assistは個人データを収集せず、データをブラウザのストレージに保存します。拡張機能が開発者のサーバーと通信するのは、任意の共有機能を使うときだけで、設定で無効にできます。それ以外では、データは設定したバックエンドと、Web検索を使う場合は選んだ検索プロバイダーにのみ送られます。PromptQuorumはこれらの記述をテストしていません。
+- Page Assistで出るOllamaの403エラーとは何ですか？
+- ドキュメント（2026年12月23日に読み取った内容）によると、Ollamaへの送信時の403エラーはCORSの問題です。対処として、Page AssistのOllama設定でCustom Origin URLを設定するか、環境変数OLLAMA_ORIGINSを*に設定してOllamaを起動する方法が示されています。PromptQuorumはこれらの対処を試していません。
+- Page Assistのインターフェースは日本語に対応していますか？
+- プロジェクトのリポジトリの言語リスト（2026年12月23日に読み取った内容）には日本語が含まれており、ほかに英語、ドイツ語、フランス語、スペイン語、ポルトガル語（ブラジル）、韓国語、中国語（簡体字・繁体字）、アラビア語なども含まれています。PromptQuorumは翻訳の品質を検証していません。
+- ドキュメント記載のその他の機能：検索、ナレッジベース、MCP、Page Action
+- READMEによるとKo-fiの寄付とGitHub Sponsorsで運営（2026年12月23日に読み取った内容）。アカウント、サブスクリプション、有料プランの記載はありません
+- 最新リリース：v1.5.97（2026年12月20日公開、GitHubのリリースページ、2026年12月23日に読み取った）
+- インストールは無料で、アカウントやサブスクリプションは不要です。READMEとMozillaのアドオンページ（2026年12月23日に読み取った内容）には有料プランの記載がありません。プロジェクトはKo-fiの寄付とGitHub Sponsorsを受け付けており、READMEのスポンサーAIHubMixへのリンクには紹介パラメータ（`aff=`）が付いています。
+- README（2026年12月23日に読み取った内容）によると、Page Assistは個人データを収集せず、データをブラウザのストレージに保存します。サーバーとの通信として記載されているのは、任意の共有機能のみです。PromptQuorumはこれをテストしていません。また、接続したクラウドエンドポイントや検索プロバイダーには、送信した内容が渡ります。
+- **ライセンス：** リポジトリのLICENCEファイルによるとMIT（著作権はMuhammed Nazeem、2026年12月23日に読み取った）。MITでは、コピーに著作権表示とライセンス表示を残すことが条件で、ソフトウェアは無保証で提供されます。法的助言ではありませんので、ライセンス本文をご確認ください
+- **Chromeウェブストア・Edgeアドオン：** ユーザー数と評価は時間とともに変動し、2026年12月23日には読み取れませんでした。最新の数値はChromeウェブストアの掲載ページでご確認ください
+- **Firefoxアドオン：** Mozillaの掲載情報（2026年12月23日に読み取った内容）では、1日あたりの平均ユーザー数が約11,000人、78件の評価の平均が4.6でした（[アドオンページ](https://addons.mozilla.org/firefox/addon/page-assist/)）。数値は時間とともに変動します
+- **上流の最終更新：** 2026年12月20日（v1.5.97、GitHubのリリースページ、2026年12月23日に読み取った。直近のリリースはおおむね毎週）
+- Page Assistを業務で評価する際に重要なのが**ライセンス**です。GitHubリポジトリのLICENCEファイル（2026年12月23日に読み取った内容）によると、**MITライセンス**（著作権はMuhammed Nazeem）で公開されています。MITは、コピーに著作権表示とライセンス表示を残すことを条件に、商用を含む利用・改変・再配布を認めており、ソフトウェアは無保証で提供されます。法的助言ではありませんので、依拠する前にライセンス本文をお読みください。READMEとリポジトリには、企業ではなく個人の開発者が記載され、[Ko-fi](https://ko-fi.com/M4M3
+- 以下の機能は、プロジェクトの[README](https://github.com/n4ze3m/page-assist)と[ドキュメント](https://docs.pageassist.xyz)（2026年12月23日に読み取った内容）に基づいています。PromptQuorumはこのレビューでこれらをテストしていません。
+- あるモデルが何ができるか（ビジョン、ツール利用、コンテキスト長）は、Page Assist自体ではなく、接続する基盤モデルに依存します——画像入力のような機能に頼る前に、特定のモデルの機能を確認してください。
+- ドキュメント記載のその他の機能：検索、ナレッジベース、MCP、Page Action
+- ドキュメント（2026年12月23日に読み取った内容）には、チャット以外の機能もいくつか記載されています。PromptQuorumはこれらをテストしておらず、ドキュメントは一部を実験的と表示しています。
+- **インターネット検索：** ドキュメントには、Google、DuckDuckGo、Brave、Searxng、Bing、Tavily、Exaなど多くの検索エンジンが挙げられ、通常の検索とディープ検索の2モードがあります。ドキュメントはディープ検索を「ごく基本的な実装」とし、ChatGPTのDeepSearchとは比べられないとしています。
+- **ナレッジベース：** ドキュメントによると、PDF、Docx、Txt、CSV、Markdownのファイルを追加でき、埋め込みモデルが必要です（ドキュメントはnomic-embed-textを推奨）。埋め込みはブラウザに保存され、ドキュメントは動作が重くなる可能性があると警告しています。
+- **「Chat with Website」のモード：** ドキュメントには、既定で有効な埋め込みモードと、設定で切り替えられる通常モード（ページのテキストをそのままモデルに送る）が記載されています。
+- **Copilotメニューとプロンプト：** ドキュメントには、右クリックの操作（要約、説明、言い換え、翻訳、カスタム）と、`{page_title}`や`{page_url}`などのシステムプロンプト変数を使えるカスタムプロンプトが記載されています。
+- **MCPツール：** ドキュメントによると、Page AssistはStreamable HTTP経由でMCPサーバーに接続します（STDIOサーバーにはsupergatewayなどのゲートウェイが必要）。認証は「なし」「Bearerトークン」「OAuth 2.1」から選べ、ツール実行前に承認を求める設定もあります。
+- **Page Action（Chromium系のみ）：** ドキュメントには、ページを読み取り、クリック、入力、スクロール、移動、フォーム入力を行える別の補助拡張機能が記載されています。Firefoxでは利用できず、Chromeのデバッガー権限が必要で、既定では操作のたびに承認を求めます。
+- **サイドバーのビジョン機能（実験的）：** ドキュメントには、開いているページにビジョンモデルを使う方法、または代替としてTesseract OCR（ドキュメントは「ごく基本的」と表現）を使う方法が記載されています。
+- **インターフェース言語：** リポジトリの言語リスト（2026年12月23日に読み取った内容）には、英語、ドイツ語、フランス語、スペイン語、ポルトガル語（ブラジル）、日本語、韓国語、中国語（簡体字・繁体字）、アラビア語などが含まれています。日本語UIが言語リストにあるほか、ソースコード（`key-down.tsx`）には、Enterキーで送信する前に変換中（IME入力中）かどうかを確認する処理が読み取れます。PromptQuorumは日本語入力を試していません。
+- 機能、既定値、対応ブラウザはリリースごとに変わります。機能に頼る前に[ドキュメント](https://docs.pageassist.xyz)をご確認ください。
+- このセクションは、README、PRIVACY.md、ドキュメントのプライバシーページ（2026年12月23日に読み取った内容）をまとめたものです。これらは開発者の説明であり、PromptQuorumはテストも監査もしていません。
+- **データ収集：** READMEによると、Page Assistは個人データを収集せず、データをブラウザのストレージに保存し、開発者のサーバーと通信するのは共有機能を使うときだけです（共有機能は設定で無効にできます）。
+- **共有機能：** ドキュメントによると、共有したチャットは既定で[pageassist.xyz](https://pageassist.xyz)にホストされ、共有サーバーは自分で運用することもできます。また、この機能は既定でインターネットを使うこと、共有したチャットは削除できることも記されています。
+- **権限：** PRIVACY.mdには、通知、ウェブサイトのコンテンツへのアクセス（Chat with Webpage用）、無制限のストレージ（チャット履歴）、アクティブなタブ、スクリプト、Webリクエストが挙げられています。Webリクエストは、CORSの問題を避けるためにローカルサーバーのヘッダーを変更するために使うと記されています。Mozillaの掲載情報には、http・https・fileページへのアクセスが表示されています。
+- **アクセス解析：** プライバシーポリシーには、拡張機能が第三者の解析・トラッキングサービスを組み込んでいないと記されています。
+- **Page Action：** ドキュメントによると、補助拡張機能は追加の権限（デバッガーやタブへのアクセスなど）を求め、デバッグ中はChromeがバナーを表示します。
+- **クラウドエンドポイントと検索：** 入力した内容は、設定したバックエンドに送られます。ローカルサーバーなら手元のマシンにとどまりますが、クラウドエンドポイントや検索プロバイダーには、プロンプト、検索クエリ、含めたページのテキストが渡ります。
+- PromptQuorumはこれらの説明をいずれもテストしていません。[プライバシーポリシー](https://docs.pageassist.xyz/privacy.html)を読み、ご自身のデータについて判断してください。
+- Page Assistはセルフホスト型アプリではなく、ダウンロードできるブラウザ拡張機能です——お使いのブラウザの公式拡張機能ストアから直接インストールしてください。以下のリンクは[GitHubリポジトリ](https://github.com/n4ze3m/page-assist)のREADMEから引用しています。
+- READMEとMozillaのアドオンページ（2026年12月23日に読み取った内容）によると、Page Assistに有料プランはありません。インストールも利用も無料で、プロジェクトはサブスクリプションやライセンス料ではなく、任意の寄付で支えられています。
+- **無料（ドキュメントに記載のすべての機能）：** READMEとドキュメント（2026年12月23日に読み取った内容）では、サイドバー、ウェブUI、Chat with Webpage、PDF・ドキュメントチャット、ビジョン対応、インターネット検索が、アカウント、ログイン、料金なしで説明されています。
+- **有料プランの記載なし：** READMEとMozillaの掲載情報には、サブスクリプション、利用上限、ロックされたプレミアム機能の記載がありません。モデルのバックエンド（ローカルのOllama、Chrome内蔵モデル、OpenAI互換エンドポイント）はご自身で用意し、別途料金を支払うか運用します。
+- ✅ **開発者がMITライセンスで公開している拡張機能がよい** -- 条件はライセンス本文に記載されています（法的助言ではありません）。
+- ✅ **既定でクラウドに依存したくない** -- README（2026年12月23日に読み取った内容）によると、チャットはブラウザのストレージに保存され、開発者のサーバーと通信するのは任意の共有機能だけです。ローカルのOllamaサーバーに接続すればプロンプトはそのサーバーに送られます。Web検索は選んだプロバイダーにクエリを送り、クラウドエンドポイントにはプロンプトが渡ります。PromptQuorumはこれをテストしていません。
+- **Firefoxでブラウザエージェント機能が必要な場合：** ドキュメントによると、補助拡張機能のPage ActionはChromium系ブラウザ専用です。
+- **[Nanobrowserのレビュー](/ja/power-local-llm/nanobrowser-review)** -- Chrome・Edge向けの無料拡張機能で、ページについて会話するだけでなく、エージェントが自分のブラウザ上でクリックや入力を行います。ローカルのOllamaまたはLM Studioのモデルを使え、ドキュメントによるとモデルはツール呼び出しに対応している必要があります。Page Assistの任意の補助拡張機能Page Action（ドキュメントによるとChromium系のみ）もクリックや入力ができ、既定では操作のたびに承認を求めます。
+- **Ollamaへの送信時に403エラーが出る。** ドキュメント（2026年12月23日に読み取った内容）によると、これはCORSの問題で、Page Assistがリクエストヘッダーを書き換えるのは`http://127.0.0.1:*`と`http://localhost:*`だけです。対処として、Page AssistのOllama設定でCustom Origin URLを設定するか、`OLLAMA_ORIGINS=*`を付けてOllamaを起動する方法が挙げられています。PromptQuorumはどちらも試していません。
+- はい、ローカルのOllamaサーバーまたはChrome内蔵のオンデバイスモデルに接続した場合です。プロジェクトのREADME（2026年12月23日に読み取った内容）によると、Page Assistは個人データを収集せず、データをブラウザのストレージに保存します。拡張機能が開発者のサーバーと通信するのは、任意の共有機能を使うときだけで、設定で無効にできます。それ以外では、データは設定したバックエンドと、Web検索を使う場合は選んだ検索プロバイダーにのみ送られます。PromptQuorumはこれらの記述をテストしていません。
+- Page Assistで出るOllamaの403エラーとは何ですか？
+- ドキュメント（2026年12月23日に読み取った内容）によると、Ollamaへの送信時の403エラーはCORSの問題です。対処として、Page AssistのOllama設定でCustom Origin URLを設定するか、環境変数OLLAMA_ORIGINSを*に設定してOllamaを起動する方法が示されています。PromptQuorumはこれらの対処を試していません。
+- Page Assistのインターフェースは日本語に対応していますか？
+- プロジェクトのリポジトリの言語リスト（2026年12月23日に読み取った内容）には日本語が含まれており、ほかに英語、ドイツ語、フランス語、スペイン語、ポルトガル語（ブラジル）、韓国語、中国語（簡体字・繁体字）、アラビア語なども含まれています。PromptQuorumは翻訳の品質を検証していません。
+- FirefoxアドオンのPage Assist（1日あたりのユーザー数と評価は2026年12月23日に読み取った） -- [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/page-assist/)
+- Page Assistのリリース（v1.5.97、2026年12月20日）、2026年12月23日に読み取った -- [github.com/n4ze3m/page-assist/releases](https://github.com/n4ze3m/page-assist/releases)
+- Page Assistのプライバシーポリシー、PRIVACY.md、検索・ナレッジベース・MCP・Page Actionに関するドキュメントページ、2026年12月23日に読み取った -- [docs.pageassist.xyz/privacy.html](https://docs.pageassist.xyz/privacy.html)
+- Page Assist 点评2026：本地AI模型的浏览器侧边栏
+- Page Assist 点评2026：本地AI浏览器侧边栏
+- Page Assist（[github.com/n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)）是一款面向Chrome、Firefox、Edge及多款基于Chromium的浏览器的免费、开源、MIT许可浏览器扩展。它没有单独的应用程序或自托管服务器，而是直接在浏览器内添加侧边栏和完整的网页UI，连接到本地[Ollama](/zh/local-llms/how-to-install-ollama)服务器、Chrome内置的设备端模型，或LM Studio等任何OpenAI兼容端点。其突出功能是"Chat with Webpag
+- Page Assist是免费、MIT许可的浏览器扩展，支持Chrome、Firefox和Edge，可通过Ollama与本地AI模型对话。含安装链接、使用方法及2026点评。
+- Page Assist 点评2026：本地AI浏览器侧边栏
+- ，可与本地AI模型和网页对话。附安装链接及2026点评。
+- 是的，前提是连接本地Ollama服务器或Chrome内置的设备端模型。据项目README（2026年12月23日阅读），Page Assist不收集个人数据，并将数据保存在浏览器存储中；仅在使用可选的分享功能时，扩展才会联系开发者的服务器，该功能可在设置中关闭。除此之外，数据只会发送到你配置的后端，以及（若使用网页搜索）你选择的搜索服务商。PromptQuorum未对这些说法进行测试。
+- Page Assist中Ollama返回403错误是什么意思？
+- 据文档（2026年12月23日阅读），向Ollama发送消息时出现403错误属于CORS问题。文档给出两种办法：在Page Assist的Ollama设置中填写Custom Origin URL，或将环境变量OLLAMA_ORIGINS设为*后启动Ollama。PromptQuorum未测试这些办法。
+- 项目仓库中的语言列表（2026年12月23日阅读）包括英语、德语、法语、西班牙语、葡萄牙语（巴西）、日语、韩语、中文（简体和繁体）和阿拉伯语等。PromptQuorum未测试这些翻译。
+- 文档记载的更多功能：搜索、知识库、MCP与Page Action
+- 据README（2026年12月23日阅读），项目通过Ko-fi捐赠和GitHub Sponsors获得资助；其中未列出账户、订阅或付费方案
+- 最新版本：v1.5.97（2026年12月20日发布，GitHub发布页，2026年12月23日阅读）
+- 安装免费，无需账户或订阅；README和Mozilla附加组件页面（2026年12月23日阅读）均未描述付费层级。项目接受Ko-fi捐赠和GitHub Sponsors，README中指向赞助商AIHubMix的链接带有推荐参数（`aff=`）。
+- 据README（2026年12月23日阅读），Page Assist不收集个人数据，并将数据保存在浏览器存储中；其中提到的与服务器的唯一联系是可选的分享功能。PromptQuorum未对此进行测试；连接的云端点或搜索服务会收到你发送给它的内容。
+- 本点评是[本地LLM软件目录](/zh/directory)中Page Assist条目的深度配套文章——请前往该页面查看Page Assist与数十款其他本地AI工具的一览对比。
+- **许可证：** 据仓库中的LICENCE文件为MIT（版权归Muhammed Nazeem，2026年12月23日阅读）。MIT要求在副本中保留版权和许可声明，软件不附带任何担保；这不是法律建议，请阅读许可证全文
+- **Chrome应用商店与Edge加载项：** 用户数和评分会随时间变化，2026年12月23日未能读取；最新数据见Chrome应用商店页面
+- **Firefox附加组件：** 据Mozilla页面（2026年12月23日阅读），日均用户约1.1万，78条评分的平均分为4.6（见[附加组件页面](https://addons.mozilla.org/firefox/addon/page-assist/)）；数据会随时间变化
+- **上游最近更新：** 2026年12月20日（v1.5.97，GitHub发布页，2026年12月23日阅读；近期版本大致每周发布一次）
+- 评估Page Assist能否用于商业场景时，**许可证**很重要。据GitHub仓库中的LICENCE文件（2026年12月23日阅读），它以**MIT许可证**发布（版权归Muhammed Nazeem）。MIT允许使用、修改和再分发（包括商用），条件是在副本中保留版权和许可声明；软件不附带任何担保。这不是法律建议，依赖前请阅读许可证全文。README和仓库描述的是个人维护者而非公司，并将[Ko-fi](https://ko-fi.com/M4M3EMCLL)和GitHub Sponsors列为支持方式；PromptQuorum在其中未发现公司或风险投资资金的说明。README还将提供Cl
+- 星标数、商店评分以及支持的浏览器与提供商列表会随时间变化——本点评发布后的任何更新，请直接查看[github.com/n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)及扩展商店页面核实。
+- 以下功能取自项目的[README](https://github.com/n4ze3m/page-assist)和[文档](https://docs.pageassist.xyz)（2026年12月23日阅读）。PromptQuorum未在本点评中测试这些功能。
+- 某个模型能做什么（视觉、工具调用、上下文长度）取决于你连接的底层模型，而非Page Assist本身——在依赖图片输入等功能前，请核实具体模型的能力。
+- 文档记载的更多功能：搜索、知识库、MCP与Page Action
+- 文档（2026年12月23日阅读）介绍了聊天之外的若干功能。PromptQuorum未对其进行测试，文档将其中一些标注为实验性。
+- **联网搜索：** 文档列出了多种搜索后端，包括Google、DuckDuckGo、Brave、Searxng、Bing、Tavily和Exa，并提供简单搜索和深度搜索两种模式。文档称深度模式是“非常基础的实现”，不能与ChatGPT的DeepSearch相提并论。
+- **知识库：** 据文档，可添加PDF、Docx、Txt、CSV和Markdown文件，需要嵌入模型（文档建议使用nomic-embed-text）。嵌入向量保存在浏览器中，文档警告这可能带来性能问题。
+- **“Chat with Website”的模式：** 文档介绍了默认开启的嵌入模式，以及可在设置中切换的普通模式（直接把页面文本发送给模型）。
+- **Copilot菜单与提示词：** 文档介绍了右键操作（总结、解释、改写、翻译、自定义）和自定义提示词，其中系统提示词支持`{page_title}`、`{page_url}`等变量。
+- **MCP工具：** 据文档，Page Assist通过Streamable HTTP连接MCP服务器（STDIO服务器需要supergateway等网关），认证方式可选无、Bearer令牌或OAuth 2.1，并有在运行工具前要求批准的设置。
+- **Page Action（仅限Chromium）：** 文档介绍了一个独立的配套扩展，可读取页面并执行点击、输入、滚动、跳转和填写表单。它不支持Firefox，需要Chrome的调试器（debugger）权限，默认在每次操作前要求批准。
+- **侧边栏视觉功能（实验性）：** 文档介绍了对当前页面使用视觉模型，或退而使用Tesseract OCR（文档称其“非常基础”）。
+- **界面语言：** 仓库中的语言列表（2026年12月23日阅读）包括英语、德语、法语、西班牙语、葡萄牙语（巴西）、日语、韩语、中文（简体和繁体）和阿拉伯语等。
+- 功能、默认设置和浏览器支持会随版本变化；依赖某项功能前，请查阅[文档](https://docs.pageassist.xyz)。
+- 本节汇总了README、PRIVACY.md和文档隐私页面（2026年12月23日阅读）的内容。这些是开发者的说法；PromptQuorum未对其进行测试或审计。
+- **数据收集：** README称，Page Assist不收集个人数据，数据保存在浏览器存储中，仅在使用分享功能时才会联系开发者的服务器，该功能可在设置中关闭。
+- **分享功能：** 据文档，分享的聊天默认托管在[pageassist.xyz](https://pageassist.xyz)，分享服务器也可以自行部署；文档还指出该功能默认会联网，且分享的聊天可以删除。
+- **权限：** PRIVACY.md列出了通知、网站内容访问（用于Chat with Webpage）、无限存储（聊天记录）、当前标签页、脚本和Web请求；其中说明Web请求用于修改本地服务器的请求头以避免CORS问题。Mozilla页面显示可访问http、https和file页面。
+- **统计分析：** 隐私政策声明，该扩展不集成第三方分析或跟踪服务。
+- **Page Action：** 据文档，配套扩展会请求更多权限（包括调试器和标签页访问），在其调试浏览器期间Chrome会显示提示横幅。
+- **云端点与搜索：** 你输入的内容会发送到你配置的后端：本地服务器的数据留在你的电脑上，而云端点或搜索服务会收到你的提示词、查询以及你附带的页面文本。
+- PromptQuorum未对上述任何说法进行测试。请阅读[隐私政策](https://docs.pageassist.xyz/privacy.html)，并根据自己的数据情况决定。
+- 据README和Mozilla附加组件页面（2026年12月23日阅读），Page Assist没有付费层级：安装和使用免费，项目依靠自愿捐赠维持，而非订阅或许可证费用。
+- **免费（文档记载的全部功能）：** README和文档（2026年12月23日阅读）介绍的侧边栏、网页UI、Chat with Webpage、PDF和文档聊天、视觉支持以及联网搜索，均无需账户、登录或付费。
+- **未见付费方案：** README和Mozilla页面均未提及订阅、使用上限或被锁定的高级功能。模型后端（本地Ollama、Chrome内置模型或OpenAI兼容端点）需要你自备，并单独付费或自行运行。
+- ✅ **你想要开发者以MIT许可证发布的扩展** -- 具体条件见许可证全文（不构成法律建议）。
+- ✅ **你希望默认不依赖云端** -- 据README（2026年12月23日阅读），聊天保存在浏览器存储中，只有可选的分享功能会联系开发者的服务器。若将Page Assist指向本地Ollama服务器，提示词会发送到该服务器；网页搜索会把查询发给你选择的服务商，云端点则会收到你的提示词。PromptQuorum未对此进行测试。
+- **如果你需要在Firefox中使用浏览器代理功能：** 据文档，配套扩展Page Action仅适用于Chromium内核浏览器。
+- **[Nanobrowser点评](/zh/power-local-llm/nanobrowser-review)** -- 适用于Chrome和Edge的免费扩展，其智能体会在你自己的浏览器中点击和输入，而不只是围绕页面聊天；可使用本地Ollama或LM Studio模型，其文档称模型必须支持工具调用。Page Assist可选的配套扩展Page Action（据其文档仅限Chromium）同样能点击和输入，默认在每次操作前要求批准。
+- **向Ollama发送消息时出现403错误。** 文档（2026年12月23日阅读）称这是CORS问题：Page Assist只会改写`http://127.0.0.1:*`和`http://localhost:*`的请求头。文档给出两种办法：在Page Assist的Ollama设置中填写Custom Origin URL，或用`OLLAMA_ORIGINS=*`启动Ollama。PromptQuorum未测试这两种办法。
+- 可直接从Chrome网上应用店、Firefox附加组件或Microsoft Edge加载项安装。对于没有商店上架的Chromium浏览器，你可以从github.com/n4ze3m/page-assist的源代码构建并加载扩展（侧载）。
+- 是的，前提是连接本地Ollama服务器或Chrome内置的设备端模型。据项目README（2026年12月23日阅读），Page Assist不收集个人数据，并将数据保存在浏览器存储中；仅在使用可选的分享功能时，扩展才会联系开发者的服务器，该功能可在设置中关闭。除此之外，数据只会发送到你配置的后端，以及（若使用网页搜索）你选择的搜索服务商。PromptQuorum未对这些说法进行测试。
+- Page Assist中Ollama返回403错误是什么意思？
+- 据文档（2026年12月23日阅读），向Ollama发送消息时出现403错误属于CORS问题。文档给出两种办法：在Page Assist的Ollama设置中填写Custom Origin URL，或将环境变量OLLAMA_ORIGINS设为*后启动Ollama。PromptQuorum未测试这些办法。
+- 项目仓库中的语言列表（2026年12月23日阅读）包括英语、德语、法语、西班牙语、葡萄牙语（巴西）、日语、韩语、中文（简体和繁体）和阿拉伯语等。PromptQuorum未测试这些翻译。
+- [LobeChat点评](/zh/local-llms/lobechat-review)——一款拥有插件市场和智能体构建器的自托管替代方案。
+- [Big-AGI点评](/zh/local-llms/big-agi-review)——一款围绕在同一提示词下比较多个模型而打造的自托管或托管替代方案。
+- [NextChat点评](/zh/local-llms/nextchat-review)——同一目录分类中最轻量的自托管替代方案。
+- [Open WebUI点评](/zh/local-llms/open-webui-review)——一款与Ollama集成最紧密的自托管多用户替代方案。
+- Firefox附加组件上的Page Assist（日均用户和评分于2026年12月23日阅读） -- [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/page-assist/)
+- Page Assist发布记录（v1.5.97，2026年12月20日），2026年12月23日阅读 -- [github.com/n4ze3m/page-assist/releases](https://github.com/n4ze3m/page-assist/releases)
+- Page Assist隐私政策、PRIVACY.md，以及关于搜索、知识库、MCP和Page Action的文档页面，2026年12月23日阅读 -- [docs.pageassist.xyz/privacy.html](https://docs.pageassist.xyz/privacy.html)
+- Page Assist ([github.com/n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)) es una extensión de navegador gratuita, de código abierto y con licencia MIT para Chrome, Firefox, Edge y varios navegadores basados en Chromium. En lugar de una aplicación separada o un servidor autoalojado, añade 
+- Sí, si la conectas a un servidor Ollama local o al modelo integrado de Chrome en el dispositivo. Según el README del proyecto (leído el 23 de diciembre de 2026), Page Assist no recopila datos personales y guarda sus datos en el almacenamiento del navegador, y la extensión solo contacta con el servid
+- ¿Qué significa un error 403 de Ollama en Page Assist?
+- Según la documentación (leída el 23 de diciembre de 2026), un error 403 al enviar un mensaje a Ollama es un problema de CORS. La documentación da dos soluciones: rellenar la opción Custom Origin URL en los ajustes de Ollama de Page Assist, o iniciar Ollama con la variable de entorno OLLAMA_ORIGINS d
+- ¿Qué idiomas de interfaz ofrece Page Assist?
+- La lista de idiomas del repositorio del proyecto (leída el 23 de diciembre de 2026) incluye, entre otros, inglés, alemán, francés, español, portugués (Brasil), japonés, coreano, chino (simplificado y tradicional) y árabe. PromptQuorum no probó las traducciones.
+- Más funciones documentadas: búsqueda, base de conocimiento, MCP y Page Action
+- Privacidad y permisos según el desarrollador
+- Financiada con donaciones de Ko-fi y GitHub Sponsors según el README (leído el 23 de diciembre de 2026); allí no figuran cuenta, suscripción ni plan de pago
+- Última versión: v1.5.97, publicada el 20 de diciembre de 2026 (página de versiones de GitHub, leída el 23 de diciembre de 2026)
+- La instalación es gratuita, sin cuenta ni suscripción, y el README y la ficha de Mozilla (leídos el 23 de diciembre de 2026) no describen ningún plan de pago. El proyecto acepta donaciones de Ko-fi y GitHub Sponsors, y el enlace del patrocinador AIHubMix en el README lleva un parámetro de referido (
+- Según el README (leído el 23 de diciembre de 2026), Page Assist no recopila datos personales y guarda sus datos en el almacenamiento del navegador; el único contacto con un servidor que describe es la función opcional de compartir. PromptQuorum no lo probó, y un endpoint en la nube o un buscador rec
+- **Licencia:** MIT, según el archivo LICENCE del repositorio (copyright Muhammed Nazeem, leído el 23 de diciembre de 2026). MIT exige conservar el aviso de copyright y de licencia en las copias y ofrece el software sin garantía; esto no es asesoramiento jurídico, así que lee el texto de la licencia
+- **Chrome Web Store y complementos de Edge:** el número de usuarios y la valoración cambian con el tiempo y no pudieron leerse el 23 de diciembre de 2026; cifras actuales en la ficha de Chrome Web Store
+- **Complementos de Firefox:** unos 11 000 usuarios diarios de media y una valoración media de 4.6 sobre 78 valoraciones en la [página del complemento](https://addons.mozilla.org/firefox/addon/page-assist/), según la ficha de Mozilla (leída el 23 de diciembre de 2026); las cifras cambian con el tiempo
+- **Última actualización del proyecto:** 20 de diciembre de 2026 (v1.5.97, página de versiones de GitHub, leída el 23 de diciembre de 2026; las últimas versiones salieron más o menos cada semana)
+- Un punto importante para quien evalúa Page Assist en un entorno profesional es la **licencia**. Según el archivo LICENCE del repositorio de GitHub (leído el 23 de diciembre de 2026), se publica bajo la **licencia MIT** (copyright Muhammed Nazeem). MIT permite usar, modificar y redistribuir, también 
+- Las funciones siguientes proceden del [README](https://github.com/n4ze3m/page-assist) y de la [documentación](https://docs.pageassist.xyz) del proyecto, leídos el 23 de diciembre de 2026. PromptQuorum no las probó para este análisis.
+- Lo que un modelo determinado puede hacer (visión, uso de herramientas, longitud de contexto) depende del modelo subyacente que conectes, no de Page Assist en sí -- comprueba las capacidades del modelo concreto antes de depender de una función como la entrada de imágenes.
+- Más funciones documentadas: búsqueda, base de conocimiento, MCP y Page Action
+- La documentación (leída el 23 de diciembre de 2026) describe varias funciones además del chat. PromptQuorum no las probó, y la documentación marca algunas como experimentales.
+- **Búsqueda en internet.** La documentación enumera muchos buscadores, entre ellos Google, DuckDuckGo, Brave, Searxng, Bing, Tavily y Exa, y ofrece una búsqueda simple y una profunda. Describe el modo profundo como «una implementación muy básica» que no es comparable con DeepSearch de ChatGPT.
+- **Base de conocimiento.** Según la documentación, puedes añadir archivos PDF, Docx, Txt, CSV y Markdown, lo que requiere un modelo de embeddings (la documentación sugiere nomic-embed-text). Los embeddings se guardan en el navegador, y la documentación advierte de posibles problemas de rendimiento.
+- **Modos de «Chat with Website».** La documentación describe un modo de embeddings, activado por defecto, y un modo normal, seleccionable en los ajustes, que envía el texto de la página directamente al modelo.
+- **Menú Copilot y prompts.** La documentación describe acciones del clic derecho (resumir, explicar, reformular, traducir, personalizada) y prompts propios, con variables de prompt de sistema como `{page_title}` y `{page_url}`.
+- **Herramientas MCP.** Según la documentación, Page Assist se conecta a servidores MCP mediante Streamable HTTP (los servidores STDIO necesitan una pasarela como supergateway), sin autenticación, con token Bearer o con OAuth 2.1, y un ajuste exige aprobación antes de ejecutar las herramientas.
+- **Page Action (solo Chromium).** La documentación describe una extensión complementaria aparte que puede leer una página, hacer clic, escribir, desplazarse, navegar y rellenar formularios. No está disponible para Firefox, necesita el permiso de depuración («debugger») de Chrome y pide aprobación ant
+- **Visión en la barra lateral (experimental).** La documentación describe el uso de un modelo de visión en la página abierta o, como alternativa, OCR con Tesseract, que califica de «muy básico».
+- **Idiomas de la interfaz.** La lista de idiomas del repositorio (leída el 23 de diciembre de 2026) incluye, entre otros, inglés, alemán, francés, español, portugués (Brasil), japonés, coreano, chino (simplificado y tradicional) y árabe.
+- Las funciones, los valores por defecto y la compatibilidad con navegadores cambian entre versiones; consulta la [documentación](https://docs.pageassist.xyz) antes de depender de una función.
+- Privacidad y permisos según el desarrollador
+- Esta sección resume el README, PRIVACY.md y la página de privacidad de la documentación (leídos el 23 de diciembre de 2026). Son declaraciones del desarrollador; PromptQuorum no las probó ni las auditó.
+- **Recopilación de datos.** Según el README, Page Assist no recopila datos personales, guarda los datos en el almacenamiento del navegador y solo contacta con el servidor del desarrollador cuando usas la función de compartir, que se puede desactivar en los ajustes.
+- **Función de compartir.** La documentación indica que los chats compartidos se alojan por defecto en [pageassist.xyz](https://pageassist.xyz) y que puedes autoalojar el servidor de compartir; también señala que la función usa internet por defecto y que los chats compartidos se pueden eliminar.
+- **Permisos.** PRIVACY.md enumera notificaciones, acceso al contenido de los sitios web (para Chat with Webpage), almacenamiento ilimitado (historial), pestaña activa, scripting y solicitudes web; según el documento, las solicitudes web sirven para modificar cabeceras del servidor local y evitar prob
+- **Analítica.** La política de privacidad afirma que la extensión no integra servicios de analítica ni de seguimiento de terceros.
+- **Page Action.** La documentación añade que la extensión complementaria pide más permisos (entre ellos depuración y acceso a pestañas) y que Chrome muestra un aviso mientras depura el navegador.
+- **Endpoints en la nube y búsqueda.** Lo que escribes va al backend que configuras: un servidor local se queda en tu equipo, mientras que un endpoint en la nube o un buscador recibe tus prompts, consultas y el texto de página que incluyas.
+- PromptQuorum no probó ninguna de estas declaraciones. Lee la [política de privacidad](https://docs.pageassist.xyz/privacy.html) y decide según tus propios datos.
+- Según el README y la ficha del complemento de Mozilla (leídos el 23 de diciembre de 2026), Page Assist no tiene plan de pago: instalarlo y usarlo es gratis, y el proyecto se sostiene con donaciones voluntarias en lugar de una suscripción o una cuota de licencia.
+- **Gratis (todas las funciones documentadas):** el README y la documentación (leídos el 23 de diciembre de 2026) describen la barra lateral, la interfaz web, Chat with Webpage, el chat con PDF y documentos, la compatibilidad con visión y la búsqueda en internet sin cuenta, inicio de sesión ni coste.
+- **Sin plan de pago descrito:** el README y la ficha de Mozilla no describen suscripción, límite de uso ni funciones premium bloqueadas. Tú aportas tu propio backend de modelos (Ollama local, el modelo integrado de Chrome o un endpoint compatible con OpenAI) y lo pagas o lo ejecutas por separado.
+- ✅ **Quieres una extensión que su desarrollador publica con licencia MIT** -- el texto de la licencia fija las condiciones (no es asesoramiento jurídico).
+- ✅ **No quieres depender de la nube por defecto** -- según el README (leído el 23 de diciembre de 2026), los chats se guardan en el almacenamiento del navegador y solo la función opcional de compartir contacta con el servidor del desarrollador. Si apuntas Page Assist a un servidor Ollama local, los p
+- **Si necesitas funciones de agente de navegador en Firefox:** según la documentación, la extensión complementaria Page Action existe solo para navegadores Chromium.
+- **[Análisis de Nanobrowser](/es/power-local-llm/nanobrowser-review)** -- una extensión gratuita para Chrome y Edge cuyo agente hace clic y escribe en tu propio navegador en lugar de limitarse a conversar sobre una página; puede usar un modelo local de Ollama o LM Studio, y su documentación indica qu
+- **Ver un error 403 al enviar un mensaje a Ollama.** La documentación (leída el 23 de diciembre de 2026) lo describe como un problema de CORS: Page Assist reescribe las cabeceras de las solicitudes solo para `http://127.0.0.1:*` y `http://localhost:*`. Da dos soluciones: rellenar la opción Custom Ori
+- Instálalo directamente desde la Chrome Web Store, los complementos de Firefox o los complementos de Microsoft Edge. En navegadores Chromium sin ficha en una tienda, puedes cargar la extensión de forma manual compilándola desde el código fuente en github.com/n4ze3m/page-assist.
+- Sí, si la conectas a un servidor Ollama local o al modelo integrado de Chrome en el dispositivo. Según el README del proyecto (leído el 23 de diciembre de 2026), Page Assist no recopila datos personales y guarda sus datos en el almacenamiento del navegador, y la extensión solo contacta con el servid
+- ¿Qué significa un error 403 de Ollama en Page Assist?
+- Según la documentación (leída el 23 de diciembre de 2026), un error 403 al enviar un mensaje a Ollama es un problema de CORS. La documentación da dos soluciones: rellenar la opción Custom Origin URL en los ajustes de Ollama de Page Assist, o iniciar Ollama con la variable de entorno OLLAMA_ORIGINS d
+- ¿Qué idiomas de interfaz ofrece Page Assist?
+- La lista de idiomas del repositorio del proyecto (leída el 23 de diciembre de 2026) incluye, entre otros, inglés, alemán, francés, español, portugués (Brasil), japonés, coreano, chino (simplificado y tradicional) y árabe. PromptQuorum no probó las traducciones.
+- Page Assist en los complementos de Firefox (usuarios diarios y valoración leídos el 23 de diciembre de 2026) -- [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/page-assist/)
+- Versiones de Page Assist (v1.5.97, 20 de diciembre de 2026), leídas el 23 de diciembre de 2026 -- [github.com/n4ze3m/page-assist/releases](https://github.com/n4ze3m/page-assist/releases)
+- Política de privacidad de Page Assist, PRIVACY.md y páginas de documentación sobre búsqueda, base de conocimiento, MCP y Page Action, leídas el 23 de diciembre de 2026 -- [docs.pageassist.xyz/privacy.html](https://docs.pageassist.xyz/privacy.html)
+- Page Assist ([github.com/n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)) é uma extensão de navegador gratuita, de código aberto e com licença MIT para Chrome, Firefox, Edge e vários navegadores baseados em Chromium. Em vez de um aplicativo separado ou um servidor auto-hospedado, ela adic
+- Sim, se você o conectar a um servidor Ollama local ou ao modelo integrado do Chrome no dispositivo. Segundo o README do projeto (lido em 23 de dezembro de 2026), o Page Assist não coleta dados pessoais e guarda seus dados no armazenamento do navegador, e a extensão só contata o servidor do desenvolv
+- O que significa um erro 403 do Ollama no Page Assist?
+- Segundo a documentação (lida em 23 de dezembro de 2026), um erro 403 ao enviar uma mensagem ao Ollama é um problema de CORS. A documentação dá duas soluções: preencher a opção Custom Origin URL nas configurações do Ollama no Page Assist, ou iniciar o Ollama com a variável de ambiente OLLAMA_ORIGINS 
+- Quais idiomas de interface o Page Assist oferece?
+- A lista de idiomas do repositório do projeto (lida em 23 de dezembro de 2026) inclui, entre outros, inglês, alemão, francês, espanhol, português (Brasil), japonês, coreano, chinês (simplificado e tradicional) e árabe. O PromptQuorum não testou as traduções.
+- O que o Page Assist oferece?
+- Mais recursos documentados: busca, base de conhecimento, MCP e Page Action
+- Privacidade e permissões segundo o desenvolvedor
+- Financiado por doações do Ko-fi e do GitHub Sponsors segundo o README (lido em 23 de dezembro de 2026); lá não constam conta, assinatura nem plano pago
+- Versão mais recente: v1.5.97, publicada em 20 de dezembro de 2026 (página de versões do GitHub, lida em 23 de dezembro de 2026)
+- A instalação é gratuita, sem conta nem assinatura, e o README e a página do Mozilla (lidos em 23 de dezembro de 2026) não descrevem nenhum plano pago. O projeto aceita doações pelo Ko-fi e pelo GitHub Sponsors, e o link do patrocinador AIHubMix no README traz um parâmetro de indicação (`aff=`).
+- Segundo o README (lido em 23 de dezembro de 2026), o Page Assist não coleta dados pessoais e guarda seus dados no armazenamento do navegador; o único contato com servidor que ele descreve é o recurso opcional de compartilhamento. O PromptQuorum não testou isso, e um endpoint na nuvem ou um provedor 
+- **Licença:** MIT, segundo o arquivo LICENCE do repositório (copyright Muhammed Nazeem, lido em 23 de dezembro de 2026). A MIT exige manter o aviso de copyright e de licença nas cópias e fornece o software sem garantia; isto não é aconselhamento jurídico, então leia o texto da licença
+- **Chrome Web Store e complementos do Edge:** o número de usuários e a avaliação mudam com o tempo e não puderam ser lidos em 23 de dezembro de 2026; valores atuais na página da Chrome Web Store
+- **Complementos do Firefox:** cerca de 11 mil usuários diários em média e nota média de 4.6 em 78 avaliações na [página do complemento](https://addons.mozilla.org/firefox/addon/page-assist/), segundo a página do Mozilla (lida em 23 de dezembro de 2026); os valores mudam com o tempo
+- **Última atualização do projeto:** 20 de dezembro de 2026 (v1.5.97, página de versões do GitHub, lida em 23 de dezembro de 2026; as versões mais recentes saíram mais ou menos toda semana)
+- Um ponto importante para quem avalia o Page Assist em contexto profissional é a **licença**. Segundo o arquivo LICENCE do repositório no GitHub (lido em 23 de dezembro de 2026), ele é publicado sob a **licença MIT** (copyright Muhammed Nazeem). A MIT permite usar, modificar e redistribuir, inclusive
+- O que o Page Assist oferece?
+- Os recursos abaixo vêm do [README](https://github.com/n4ze3m/page-assist) e da [documentação](https://docs.pageassist.xyz) do projeto, lidos em 23 de dezembro de 2026. O PromptQuorum não os testou para esta análise.
+- O que um determinado modelo pode fazer (visão, uso de ferramentas, comprimento de contexto) depende do modelo subjacente que você conectar, não do Page Assist em si -- verifique as capacidades do modelo específico antes de contar com um recurso como a entrada de imagem.
+- Mais recursos documentados: busca, base de conhecimento, MCP e Page Action
+- A documentação (lida em 23 de dezembro de 2026) descreve vários recursos além do chat. O PromptQuorum não os testou, e a documentação marca alguns como experimentais.
+- **Busca na internet.** A documentação lista muitos mecanismos de busca, entre eles Google, DuckDuckGo, Brave, Searxng, Bing, Tavily e Exa, e oferece uma busca simples e uma profunda. Ela descreve o modo profundo como «uma implementação muito básica», que não se compara ao DeepSearch do ChatGPT.
+- **Base de conhecimento.** Segundo a documentação, você pode adicionar arquivos PDF, Docx, Txt, CSV e Markdown, o que exige um modelo de embeddings (a documentação sugere o nomic-embed-text). Os embeddings ficam guardados no navegador, e a documentação alerta para possíveis problemas de desempenho.
+- **Modos do «Chat with Website».** A documentação descreve um modo de embeddings, ativo por padrão, e um modo normal, selecionável nas configurações, que envia o texto da página diretamente ao modelo.
+- **Menu Copilot e prompts.** A documentação descreve ações do clique direito (resumir, explicar, reformular, traduzir, personalizada) e prompts próprios, com variáveis de prompt de sistema como `{page_title}` e `{page_url}`.
+- **Ferramentas MCP.** Segundo a documentação, o Page Assist se conecta a servidores MCP por Streamable HTTP (servidores STDIO precisam de um gateway como o supergateway), sem autenticação, com token Bearer ou com OAuth 2.1, e uma configuração exige aprovação antes de as ferramentas rodarem.
+- **Page Action (somente Chromium).** A documentação descreve uma extensão complementar separada que pode ler uma página, clicar, digitar, rolar, navegar e preencher formulários. Ela não está disponível para Firefox, precisa da permissão de depuração («debugger») do Chrome e pede aprovação antes de ca
+- **Visão na barra lateral (experimental).** A documentação descreve o uso de um modelo de visão na página aberta ou, como alternativa, o OCR Tesseract, que ela chama de «muito básico».
+- **Idiomas da interface.** A lista de idiomas do repositório (lida em 23 de dezembro de 2026) inclui, entre outros, inglês, alemão, francês, espanhol, português (Brasil), japonês, coreano, chinês (simplificado e tradicional) e árabe.
+- Recursos, padrões e compatibilidade com navegadores mudam entre versões; consulte a [documentação](https://docs.pageassist.xyz) antes de depender de um recurso.
+- Privacidade e permissões segundo o desenvolvedor
+- Esta seção resume o README, o PRIVACY.md e a página de privacidade da documentação (lidos em 23 de dezembro de 2026). São declarações do desenvolvedor; o PromptQuorum não as testou nem as auditou.
+- **Coleta de dados.** Segundo o README, o Page Assist não coleta dados pessoais, guarda os dados no armazenamento do navegador e só contata o servidor do desenvolvedor quando você usa o recurso de compartilhamento, que pode ser desativado nas configurações.
+- **Recurso de compartilhamento.** A documentação diz que os chats compartilhados ficam hospedados por padrão em [pageassist.xyz](https://pageassist.xyz) e que o servidor de compartilhamento pode ser hospedado por conta própria; também observa que o recurso usa a internet por padrão e que os chats com
+- **Permissões.** O PRIVACY.md lista notificações, acesso ao conteúdo dos sites (para o Chat with Webpage), armazenamento ilimitado (histórico), aba ativa, scripting e requisições web; segundo o documento, as requisições web servem para modificar cabeçalhos do servidor local e evitar problemas de CORS
+- **Análise de uso.** A política de privacidade afirma que a extensão não integra serviços de análise ou rastreamento de terceiros.
+- **Page Action.** A documentação acrescenta que a extensão complementar pede mais permissões (incluindo depuração e acesso às abas) e que o Chrome exibe um aviso enquanto ela depura o navegador.
+- **Endpoints na nuvem e busca.** O que você digita vai para o backend que você configura: um servidor local permanece no seu computador, enquanto um endpoint na nuvem ou um provedor de busca recebe seus prompts, consultas e o texto de página que você incluir.
+- O PromptQuorum não testou nenhuma destas declarações. Leia a [política de privacidade](https://docs.pageassist.xyz/privacy.html) e decida de acordo com os seus próprios dados.
+- Segundo o README e a página do complemento no Mozilla (lidos em 23 de dezembro de 2026), o Page Assist não tem plano pago: instalar e usar é grátis, e o projeto é mantido por doações voluntárias, e não por assinatura ou taxa de licença.
+- **Grátis (todos os recursos documentados):** o README e a documentação (lidos em 23 de dezembro de 2026) descrevem a barra lateral, a interface web, o Chat with Webpage, o chat com PDF e documentos, o suporte a visão e a busca na internet sem conta, login ou custo.
+- **Nenhum plano pago descrito:** o README e a página do Mozilla não descrevem assinatura, limite de uso nem recursos premium bloqueados. Você fornece o seu próprio backend de modelo (Ollama local, o modelo integrado do Chrome ou um endpoint compatível com OpenAI) e paga por ele ou o executa separadam
+- ✅ **Você quer uma extensão que o desenvolvedor publica sob a licença MIT** -- o texto da licença define as condições (não é aconselhamento jurídico).
+- ✅ **Você não quer depender da nuvem por padrão** -- segundo o README (lido em 23 de dezembro de 2026), os chats ficam no armazenamento do navegador e só o recurso opcional de compartilhamento contata o servidor do desenvolvedor. Se você apontar o Page Assist para um servidor Ollama local, os prompts
+- **Se você precisa de recursos de agente de navegador no Firefox:** segundo a documentação, a extensão complementar Page Action existe apenas para navegadores Chromium.
+- **[Análise do Nanobrowser](/pt/power-local-llm/nanobrowser-review)** -- uma extensão gratuita para Chrome e Edge cujo agente clica e digita no seu próprio navegador, em vez de só conversar sobre uma página; ela pode usar um modelo local do Ollama ou do LM Studio, e a documentação dela diz que o mode
+- **Ver um erro 403 ao enviar uma mensagem ao Ollama.** A documentação (lida em 23 de dezembro de 2026) descreve isso como um problema de CORS: o Page Assist reescreve os cabeçalhos das requisições apenas para `http://127.0.0.1:*` e `http://localhost:*`. Ela dá duas soluções: preencher a opção Custom 
+- Instale-o diretamente pela Chrome Web Store, pelos complementos do Firefox ou pelos complementos do Microsoft Edge. Em navegadores Chromium sem listagem em uma loja, você pode carregar a extensão manualmente compilando-a a partir do código-fonte em github.com/n4ze3m/page-assist.
+- Sim, se você o conectar a um servidor Ollama local ou ao modelo integrado do Chrome no dispositivo. Segundo o README do projeto (lido em 23 de dezembro de 2026), o Page Assist não coleta dados pessoais e guarda seus dados no armazenamento do navegador, e a extensão só contata o servidor do desenvolv
+- O que significa um erro 403 do Ollama no Page Assist?
+- Segundo a documentação (lida em 23 de dezembro de 2026), um erro 403 ao enviar uma mensagem ao Ollama é um problema de CORS. A documentação dá duas soluções: preencher a opção Custom Origin URL nas configurações do Ollama no Page Assist, ou iniciar o Ollama com a variável de ambiente OLLAMA_ORIGINS 
+- Quais idiomas de interface o Page Assist oferece?
+- A lista de idiomas do repositório do projeto (lida em 23 de dezembro de 2026) inclui, entre outros, inglês, alemão, francês, espanhol, português (Brasil), japonês, coreano, chinês (simplificado e tradicional) e árabe. O PromptQuorum não testou as traduções.
+- Page Assist nos complementos do Firefox (usuários diários e avaliação lidos em 23 de dezembro de 2026) -- [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/page-assist/)
+- Versões do Page Assist (v1.5.97, 20 de dezembro de 2026), lidas em 23 de dezembro de 2026 -- [github.com/n4ze3m/page-assist/releases](https://github.com/n4ze3m/page-assist/releases)
+- Política de privacidade do Page Assist, PRIVACY.md e páginas de documentação sobre busca, base de conhecimento, MCP e Page Action, lidas em 23 de dezembro de 2026 -- [docs.pageassist.xyz/privacy.html](https://docs.pageassist.xyz/privacy.html)
+- Page Assist ([github.com/n4ze3m/page-assist](https://github.com/n4ze3m/page-assist)) هو إضافة متصفح مجانية ومفتوحة المصدر برخصة MIT لمتصفحات Chrome وFirefox وEdge وعدة متصفحات أخرى مبنية على Chromium. بدلاً من تطبيق منفصل أو خادم ذاتي الاستضافة، تضيف الإضافة مباشرة داخل المتصفح شريطاً جانبياً وواجهة
+- نعم، إذا وصلتها بخادم Ollama محلي أو بنموذج Chrome المدمج على الجهاز. وفق ملف README للمشروع (قُرئ في 23 ديسمبر 2026)، لا تجمع Page Assist بيانات شخصية وتحفظ بياناتها في تخزين المتصفح، ولا تتصل الإضافة بخادم المطوّر إلا عند استخدام ميزة المشاركة الاختيارية التي يمكن تعطيلها من الإعدادات. وفيما عدا ذ
+- ماذا يعني خطأ 403 من Ollama في Page Assist؟
+- وفق الوثائق (قُرئت في 23 ديسمبر 2026)، خطأ 403 عند الإرسال إلى Ollama هو مشكلة CORS. وتعطي الوثائق حلّين: ضبط خيار Custom Origin URL في إعدادات Ollama داخل Page Assist، أو تشغيل Ollama مع ضبط متغير البيئة OLLAMA_ORIGINS على *. لم تختبر PromptQuorum هذين الحلّين.
+- ما لغات الواجهة التي تقدّمها Page Assist؟
+- تتضمن قائمة اللغات في مستودع المشروع (قُرئت في 23 ديسمبر 2026) الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية (البرازيل) واليابانية والكورية والصينية (المبسطة والتقليدية) والعربية، وغيرها. لم تختبر PromptQuorum الترجمات.
+- ميزات موثّقة إضافية: البحث، وقاعدة المعرفة، وMCP، وPage Action
+- الخصوصية والأذونات وفق ما يذكره المطوّر
+- تُموَّل عبر تبرعات Ko-fi وGitHub Sponsors وفق ملف README (قُرئ في 23 ديسمبر 2026)؛ ولا يُدرج فيه حساب أو اشتراك أو خطة مدفوعة
+- أحدث إصدار: v1.5.97، نُشر في 20 ديسمبر 2026 (صفحة الإصدارات على GitHub، قُرئت في 23 ديسمبر 2026)
+- التثبيت مجاني دون حساب أو اشتراك، ولا يصف ملف README ولا صفحة الإضافة على Mozilla (قُرئ في 23 ديسمبر 2026) أي خطة مدفوعة. يقبل المشروع تبرعات Ko-fi وGitHub Sponsors، ويحمل رابط الراعي AIHubMix في ملف README معامل إحالة (`aff=`).
+- وفق ملف README (قُرئ في 23 ديسمبر 2026)، لا تجمع Page Assist بيانات شخصية وتحفظ بياناتها في تخزين المتصفح؛ والاتصال الوحيد بخادم الذي يصفه هو ميزة المشاركة الاختيارية. لم تختبر PromptQuorum ذلك، وتتلقى نقطة نهاية سحابية أو مزوّد بحث ما ترسله إليه.
+- **الرخصة:** MIT وفق ملف LICENCE في المستودع (حقوق النشر لـ Muhammed Nazeem، قُرئ في 23 ديسمبر 2026). تشترط MIT إبقاء إشعار حقوق النشر والرخصة في النسخ، وتوفّر البرنامج دون ضمان؛ وهذا ليس استشارة قانونية، فاقرأ نص الرخصة
+- **Chrome Web Store وإضافات Edge:** يتغير عدد المستخدمين والتقييم مع الوقت ولم يمكن قراءتهما في 23 ديسمبر 2026؛ الأرقام الحالية في صفحة المتجر
+- **إضافات Firefox:** وفق صفحة Mozilla (قُرئت في 23 ديسمبر 2026) نحو 11,000 مستخدم يومي في المتوسط وتقييم متوسط 4.6 من 78 تقييماً في [صفحة الإضافة](https://addons.mozilla.org/firefox/addon/page-assist/)؛ وتتغير الأرقام مع الوقت
+- **آخر تحديث للمشروع:** 20 ديسمبر 2026 (v1.5.97، صفحة الإصدارات على GitHub، قُرئت في 23 ديسمبر 2026؛ صدرت الإصدارات الأخيرة تقريباً كل أسبوع)
+- نقطة مهمة لمن يقيّم Page Assist تجارياً هي **الرخصة**. وفق ملف LICENCE في مستودع GitHub (قُرئ في 23 ديسمبر 2026)، تُوزَّع الإضافة بموجب **رخصة MIT** (حقوق النشر لـ Muhammed Nazeem). تسمح MIT بالاستخدام والتعديل وإعادة التوزيع، بما في ذلك الاستخدام التجاري، بشرط إبقاء إشعار حقوق النشر والرخصة مع النس
+- الميزات التالية مأخوذة من ملف [README](https://github.com/n4ze3m/page-assist) و[الوثائق](https://docs.pageassist.xyz) الخاصة بالمشروع (قُرئ في 23 ديسمبر 2026). لم تختبرها PromptQuorum في هذه المراجعة.
+- ما يمكن لنموذج معين فعله (الرؤية، استخدام الأدوات، طول السياق) يعتمد على النموذج الأساسي الذي تتصل به، وليس على Page Assist نفسها -- تحقق من إمكانيات النموذج المحدد قبل الاعتماد على ميزة مثل إدخال الصور.
+- ميزات موثّقة إضافية: البحث، وقاعدة المعرفة، وMCP، وPage Action
+- تصف الوثائق (قُرئت في 23 ديسمبر 2026) عدة ميزات تتجاوز الدردشة. لم تختبرها PromptQuorum، وتصنّف الوثائق بعضها تجريبياً.
+- **البحث في الإنترنت.** تسرد الوثائق محركات بحث كثيرة، منها Google وDuckDuckGo وBrave وSearxng وBing وTavily وExa، وتوفّر بحثاً بسيطاً وبحثاً معمّقاً. وتصف الوثائق الوضع المعمّق بأنه "تنفيذ بسيط جداً" لا يمكن مقارنته بميزة DeepSearch في ChatGPT.
+- **قاعدة المعرفة.** وفق الوثائق يمكنك إضافة ملفات PDF وDocx وTxt وCSV وMarkdown، ويتطلب ذلك نموذج تضمين (توصي الوثائق بـ nomic-embed-text). تُخزَّن التضمينات في المتصفح، وتحذّر الوثائق من احتمال حدوث مشكلات في الأداء.
+- **أوضاع "Chat with Website".** تصف الوثائق وضع تضمين مفعّلاً افتراضياً، ووضعاً عادياً يمكن اختياره من الإعدادات يرسل نص الصفحة إلى النموذج مباشرة.
+- **قائمة Copilot والمطالبات.** تصف الوثائق إجراءات النقر الأيمن (تلخيص وشرح وإعادة صياغة وترجمة ومخصّص) ومطالبات مخصّصة، مع متغيرات لمطالبة النظام مثل `{page_title}` و`{page_url}`.
+- **أدوات MCP.** تذكر الوثائق أن Page Assist تتصل بخوادم MCP عبر Streamable HTTP (تحتاج خوادم STDIO إلى بوابة مثل supergateway)، دون مصادقة أو برمز Bearer أو بـ OAuth 2.1، مع إعداد يشترط الموافقة قبل تشغيل الأدوات.
+- **Page Action (متصفحات Chromium فقط).** تصف الوثائق إضافة مرافقة منفصلة تستطيع قراءة صفحة والنقر والكتابة والتمرير والتنقل وملء النماذج. وهي غير متاحة لـ Firefox، وتحتاج إلى إذن المصحّح (debugger) في Chrome، وتطلب الموافقة قبل كل إجراء افتراضياً.
+- **الرؤية في الشريط الجانبي (تجريبية).** تصف الوثائق استخدام نموذج رؤية على الصفحة المفتوحة، أو بديلاً عنه التعرّف الضوئي على الحروف Tesseract الذي تصفه بأنه "بسيط جداً".
+- **لغات الواجهة.** تتضمن قائمة اللغات في المستودع (قُرئت في 23 ديسمبر 2026) الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية (البرازيل) واليابانية والكورية والصينية (المبسطة والتقليدية) والعربية، وغيرها.
+- تتغير الميزات والإعدادات الافتراضية ودعم المتصفحات بين الإصدارات؛ راجع [الوثائق](https://docs.pageassist.xyz) قبل الاعتماد على ميزة.
+- الخصوصية والأذونات وفق ما يذكره المطوّر
+- يلخّص هذا القسم ملف README وملف PRIVACY.md وصفحة الخصوصية في الوثائق (قُرئت في 23 ديسمبر 2026). هذه أقوال المطوّر؛ ولم تختبرها PromptQuorum ولم تدقّقها.
+- **جمع البيانات.** يذكر ملف README أن Page Assist لا تجمع بيانات شخصية، وتحفظ البيانات في تخزين المتصفح، ولا تتصل بخادم المطوّر إلا عند استخدام ميزة المشاركة التي يمكن تعطيلها من الإعدادات.
+- **ميزة المشاركة.** تذكر الوثائق أن المحادثات المشاركة تُستضاف افتراضياً على [pageassist.xyz](https://pageassist.xyz) وأنه يمكنك استضافة خادم المشاركة بنفسك؛ وتشير أيضاً إلى أن الميزة تستخدم الإنترنت افتراضياً وأن المحادثات المشاركة يمكن حذفها.
+- **الأذونات.** يسرد PRIVACY.md الإشعارات والوصول إلى محتوى المواقع (لميزة Chat with Webpage) والتخزين غير المحدود (سجل المحادثات) والتبويب النشط وتنفيذ السكربتات وطلبات الويب؛ ويذكر أن طلبات الويب تُستخدم لتعديل ترويسات الخادم المحلي لتفادي مشكلات CORS. وتُظهر صفحة Mozilla الوصول إلى صفحات http وhttp
+- **التحليلات.** تنص سياسة الخصوصية على أن الإضافة لا تدمج خدمات تحليل أو تتبّع من جهات خارجية.
+- **Page Action.** تضيف الوثائق أن الإضافة المرافقة تطلب أذونات أكثر (منها المصحّح والوصول إلى التبويبات) وأن Chrome يعرض شريط تنبيه أثناء تصحيحها للمتصفح.
+- **نقاط النهاية السحابية والبحث.** ما تكتبه يذهب إلى الواجهة الخلفية التي تُعدّها: يبقى الخادم المحلي على جهازك، بينما تتلقى نقطة النهاية السحابية أو مزوّد البحث مطالباتك واستعلاماتك ونص الصفحة الذي تضمّنه.
+- لم تختبر PromptQuorum أياً من هذه الأقوال. اقرأ [سياسة الخصوصية](https://docs.pageassist.xyz/privacy.html) وقرّر بحسب بياناتك.
+- Page Assist إضافة متصفح قابلة للتنزيل، وليست تطبيقاً ذاتي الاستضافة -- ثبّتها مباشرة من متجر الإضافات الرسمي الخاص بمتصفحك. هذه الروابط مأخوذة من ملف README الخاص بـ[مستودع GitHub](https://github.com/n4ze3m/page-assist):
+- وفق ملف README وصفحة الإضافة على Mozilla (قُرئ في 23 ديسمبر 2026)، لا تملك Page Assist خطة مدفوعة: التثبيت والاستخدام مجانيان، ويُدعم المشروع بتبرعات طوعية بدلاً من اشتراك أو رسوم ترخيص.
+- **مجانية (جميع الميزات الموثّقة):** يصف ملف README والوثائق (قُرئ في 23 ديسمبر 2026) الشريط الجانبي وواجهة الويب وChat with Webpage والدردشة مع PDF والمستندات ودعم الرؤية والبحث على الإنترنت دون حساب أو تسجيل دخول أو رسوم.
+- **لا توجد خطة مدفوعة موصوفة:** لا يصف ملف README ولا صفحة Mozilla اشتراكاً أو حد استخدام أو ميزات متقدمة مقفلة. أنت توفّر الواجهة الخلفية الخاصة بك للنموذج (Ollama محلي، أو نموذج Chrome المدمج، أو نقطة نهاية متوافقة مع OpenAI)، وتدفع مقابلها أو تشغّلها بشكل منفصل.
+- ✅ **تريد إضافة ينشرها مطوّرها برخصة MIT** -- يحدد نص الرخصة شروطها (وهذا ليس استشارة قانونية).
+- ✅ **تريد ألا تعتمد على السحابة افتراضياً** -- وفق ملف README (قُرئ في 23 ديسمبر 2026) تُحفظ المحادثات في تخزين المتصفح، ولا تتصل بخادم المطوّر إلا ميزة المشاركة الاختيارية. وإذا وجّهت Page Assist إلى خادم Ollama محلي فستذهب المطالبات إلى ذلك الخادم؛ أما البحث على الويب فيرسل الاستعلامات إلى المزوّد 
+- **إذا كنت تحتاج إلى ميزات وكيل المتصفح في Firefox:** تذكر الوثائق أن إضافة Page Action المرافقة متاحة لمتصفحات Chromium فقط.
+- **[مراجعة Nanobrowser](/ar/power-local-llm/nanobrowser-review)** -- إضافة مجانية لمتصفحي Chrome وEdge يقوم وكيلها بالنقر والكتابة في متصفحك أنت بدل الاكتفاء بالدردشة حول صفحة؛ يمكنها استخدام نموذج Ollama أو LM Studio محلي، وتذكر وثائقها أن النموذج يجب أن يدعم استدعاء الأدوات. وإضافة Page Action الاخ
+- **ظهور خطأ 403 عند الإرسال إلى Ollama.** تقول الوثائق (قُرئت في 23 ديسمبر 2026) إنها مشكلة CORS: تعيد Page Assist كتابة ترويسات الطلبات فقط لـ `http://127.0.0.1:*` و`http://localhost:*`. وتعطي حلّين: ضبط خيار Custom Origin URL في إعدادات Ollama داخل Page Assist، أو تشغيل Ollama مع `OLLAMA_ORIGINS=*`
+- ثبّتها مباشرة من Chrome Web Store أو إضافات Firefox أو إضافات Microsoft Edge. بالنسبة لمتصفحات Chromium غير المدرجة في متجر، يمكنك تحميل الإضافة يدوياً ببنائها من الشيفرة المصدرية على github.com/n4ze3m/page-assist.
+- نعم، إذا وصلتها بخادم Ollama محلي أو بنموذج Chrome المدمج على الجهاز. وفق ملف README للمشروع (قُرئ في 23 ديسمبر 2026)، لا تجمع Page Assist بيانات شخصية وتحفظ بياناتها في تخزين المتصفح، ولا تتصل الإضافة بخادم المطوّر إلا عند استخدام ميزة المشاركة الاختيارية التي يمكن تعطيلها من الإعدادات. وفيما عدا ذ
+- ماذا يعني خطأ 403 من Ollama في Page Assist؟
+- وفق الوثائق (قُرئت في 23 ديسمبر 2026)، خطأ 403 عند الإرسال إلى Ollama هو مشكلة CORS. وتعطي الوثائق حلّين: ضبط خيار Custom Origin URL في إعدادات Ollama داخل Page Assist، أو تشغيل Ollama مع ضبط متغير البيئة OLLAMA_ORIGINS على *. لم تختبر PromptQuorum هذين الحلّين.
+- ما لغات الواجهة التي تقدّمها Page Assist؟
+- تتضمن قائمة اللغات في مستودع المشروع (قُرئت في 23 ديسمبر 2026) الإنجليزية والألمانية والفرنسية والإسبانية والبرتغالية (البرازيل) واليابانية والكورية والصينية (المبسطة والتقليدية) والعربية، وغيرها. لم تختبر PromptQuorum الترجمات.
+- Page Assist على إضافات Firefox (المستخدمون اليوميون والتقييم قُرئا في 23 ديسمبر 2026) -- [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/page-assist/)
+- إصدارات Page Assist (v1.5.97، 20 ديسمبر 2026)، قُرئت في 23 ديسمبر 2026 -- [github.com/n4ze3m/page-assist/releases](https://github.com/n4ze3m/page-assist/releases)
+- سياسة الخصوصية في Page Assist وملف PRIVACY.md وصفحات الوثائق عن البحث وقاعدة المعرفة وMCP وPage Action، قُرئت في 23 ديسمبر 2026 -- [docs.pageassist.xyz/privacy.html](https://docs.pageassist.xyz/privacy.html)
+- Page Assist([github.com/n4ze3m/page-assist](https://github.com/n4ze3m/page-assist))는 Chrome, Firefox, Edge 및 여러 Chromium 기반 브라우저용 무료 오픈소스 MIT 라이선스 브라우저 확장 프로그램입니다. 별도의 앱이나 셀프 호스팅 서버 대신 브라우저 안에 직접 사이드바와 전체 웹 UI를 추가하며, 로컬 [Ollama](/ko/local-llms/how-to-install-ollama) 서버, Chrome 내장 온디바이스 모델, 또는 LM Stu
+- 로컬 Ollama 서버나 Chrome 내장 온디바이스 모델에 연결한 경우 작동합니다. 프로젝트 README(2026년 12월 23일에 읽은 내용)에 따르면 Page Assist는 개인 데이터를 수집하지 않으며 데이터를 브라우저 저장소에 보관합니다. 확장 프로그램이 개발자의 서버와 통신하는 것은 선택 사항인 공유 기능을 사용할 때뿐이며, 이 기능은 설정에서 끌 수 있습니다. 그 외에는 사용자가 구성한 백엔드로, 그리고 웹 검색을 사용하는 경우 선택한 검색 제공자로만 데이터를 전송합니다. PromptQuorum은 이 설명들을 테스트하지
+- Page Assist에서 Ollama 403 오류는 무슨 뜻인가요?
+- 문서(2026년 12월 23일에 읽은 내용)에 따르면 Ollama로 메시지를 보낼 때 나오는 403 오류는 CORS 문제입니다. 문서는 두 가지 해결책을 제시합니다. Page Assist의 Ollama 설정에서 Custom Origin URL을 지정하거나, 환경 변수 OLLAMA_ORIGINS를 *로 설정하고 Ollama를 시작하는 것입니다. PromptQuorum은 이 해결책들을 테스트하지 않았습니다.
+- Page Assist는 한국어 인터페이스를 지원하나요?
+- 프로젝트 저장소의 언어 목록(2026년 12월 23일에 읽은 내용)에 한국어가 포함되어 있으며, 영어, 독일어, 프랑스어, 스페인어, 포르투갈어(브라질), 일본어, 중국어(간체·번체), 아랍어 등도 들어 있습니다. PromptQuorum은 번역을 테스트하지 않았습니다.
+- Page Assist는 무엇을 할 수 있나요?
+- 문서에 기재된 추가 기능: 검색, 지식 베이스, MCP, Page Action
+- README(2026년 12월 23일에 읽은 내용)에 따르면 Ko-fi 기부와 GitHub Sponsors로 운영되며, 계정, 구독, 유료 요금제는 기재되어 있지 않습니다
+- 최신 릴리스: v1.5.97 (2026년 12월 20일 배포, GitHub 릴리스 페이지, 2026년 12월 23일에 읽음)
+- 설치는 무료이며 계정이나 구독이 필요 없고, README와 Mozilla 부가 기능 페이지(2026년 12월 23일에 읽은 내용)에는 유료 요금제가 기재되어 있지 않습니다. 이 프로젝트는 Ko-fi 기부와 GitHub Sponsors를 받으며, README의 스폰서 AIHubMix 링크에는 추천 매개변수(`aff=`)가 붙어 있습니다.
+- README(2026년 12월 23일에 읽은 내용)에 따르면 Page Assist는 개인 데이터를 수집하지 않고 데이터를 브라우저 저장소에 보관하며, 서버와의 유일한 통신으로 기재된 것은 선택 사항인 공유 기능입니다. PromptQuorum은 이를 테스트하지 않았으며, 연결한 클라우드 엔드포인트나 검색 제공자는 사용자가 보낸 내용을 받습니다.
+- **라이선스:** 저장소의 LICENCE 파일에 따르면 MIT (저작권 Muhammed Nazeem, 2026년 12월 23일에 읽음). MIT는 사본에 저작권 및 라이선스 고지를 유지하도록 요구하며 소프트웨어를 보증 없이 제공합니다. 법률 자문이 아니므로 라이선스 전문을 확인하십시오
+- **Chrome 웹 스토어 및 Edge 부가 기능:** 사용자 수와 평점은 시간에 따라 변동되며 2026년 12월 23일에는 읽을 수 없었습니다. 최신 수치는 Chrome 웹 스토어 등록 정보에서 확인하십시오
+- **Firefox 부가 기능:** Mozilla 등록 정보(2026년 12월 23일에 읽은 내용)에 따르면 일일 평균 사용자 약 11,000명, 78개 평가의 평균 평점 4.6입니다([부가 기능 페이지](https://addons.mozilla.org/firefox/addon/page-assist/)). 수치는 시간에 따라 변동됩니다
+- **업스트림 최근 업데이트:** 2026년 12월 20일 (v1.5.97, GitHub 릴리스 페이지, 2026년 12월 23일에 읽음. 최근 릴리스는 대략 매주 배포)
+- Page Assist를 업무용으로 평가할 때 중요한 점은 **라이선스**입니다. GitHub 저장소의 LICENCE 파일(2026년 12월 23일에 읽은 내용)에 따르면 **MIT 라이선스**(저작권 Muhammed Nazeem)로 배포됩니다. MIT는 사본에 저작권 및 라이선스 고지를 유지하는 조건으로 상업적 사용을 포함한 사용, 수정, 재배포를 허용하며, 소프트웨어는 보증 없이 제공됩니다. 법률 자문이 아니므로 의존하기 전에 라이선스 전문을 읽으십시오. README와 저장소에는 기업이 아닌 개인 개발자가 기재되어 있고, [Ko-
+- Page Assist로 무엇을 할 수 있나요?
+- 아래 기능은 프로젝트의 [README](https://github.com/n4ze3m/page-assist)와 [문서](https://docs.pageassist.xyz)(2026년 12월 23일에 읽은 내용)에서 가져온 것입니다. PromptQuorum은 이 리뷰에서 이 기능들을 테스트하지 않았습니다.
+- 특정 모델이 무엇을 할 수 있는지(비전, 도구 사용, 컨텍스트 길이)는 Page Assist 자체가 아니라 연결한 기반 모델에 따라 달라집니다 -- 이미지 입력 같은 기능에 의존하기 전에 해당 모델의 기능을 확인하세요.
+- 문서에 기재된 추가 기능: 검색, 지식 베이스, MCP, Page Action
+- 문서(2026년 12월 23일에 읽은 내용)에는 채팅 외에도 여러 기능이 설명되어 있습니다. PromptQuorum은 이를 테스트하지 않았으며, 문서는 일부를 실험적 기능으로 표시합니다.
+- **인터넷 검색:** 문서에는 Google, DuckDuckGo, Brave, Searxng, Bing, Tavily, Exa 등 여러 검색 백엔드가 나열되어 있고, 간단 검색과 심층 검색 모드가 있습니다. 문서는 심층 모드를 "매우 기본적인 구현"이라 부르며 ChatGPT의 DeepSearch와는 비교할 수 없다고 설명합니다.
+- **지식 베이스:** 문서에 따르면 PDF, Docx, Txt, CSV, Markdown 파일을 추가할 수 있으며 임베딩 모델이 필요합니다(문서는 nomic-embed-text를 권장). 임베딩은 브라우저에 저장되며, 문서는 성능 문제가 생길 수 있다고 경고합니다.
+- **"Chat with Website" 모드:** 문서에는 기본으로 켜져 있는 임베딩 모드와, 설정에서 선택할 수 있고 페이지 텍스트를 모델에 직접 보내는 일반 모드가 설명되어 있습니다.
+- **Copilot 메뉴와 프롬프트:** 문서에는 우클릭 동작(요약, 설명, 다시 쓰기, 번역, 사용자 지정)과 `{page_title}`, `{page_url}` 같은 시스템 프롬프트 변수를 쓸 수 있는 사용자 지정 프롬프트가 설명되어 있습니다.
+- **MCP 도구:** 문서에 따르면 Page Assist는 Streamable HTTP로 MCP 서버에 연결하며(STDIO 서버에는 supergateway 같은 게이트웨이가 필요), 인증은 없음, Bearer 토큰, OAuth 2.1 중에서 고를 수 있고, 도구 실행 전에 승인을 요구하는 설정이 있습니다.
+- **Page Action(Chromium 계열 전용):** 문서에는 페이지를 읽고 클릭, 입력, 스크롤, 이동, 양식 작성을 할 수 있는 별도의 보조 확장 프로그램이 설명되어 있습니다. Firefox에서는 사용할 수 없고 Chrome의 디버거 권한이 필요하며, 기본적으로 매 동작 전에 승인을 요청합니다.
+- **사이드바 비전(실험적):** 문서에는 열려 있는 페이지에 비전 모델을 쓰거나, 대안으로 Tesseract OCR(문서는 "매우 기본적"이라고 표현)을 쓰는 방법이 설명되어 있습니다.
+- **인터페이스 언어:** 저장소의 언어 목록(2026년 12월 23일에 읽은 내용)에는 영어, 독일어, 프랑스어, 스페인어, 포르투갈어(브라질), 일본어, 한국어, 중국어(간체·번체), 아랍어 등이 포함되어 있으며, 한국어 인터페이스가 목록에 있습니다. PromptQuorum은 한국어 번역을 테스트하지 않았습니다.
+- 기능, 기본값, 지원 브라우저는 릴리스마다 달라집니다. 기능에 의존하기 전에 [문서](https://docs.pageassist.xyz)를 확인하십시오.
+- 이 섹션은 README, PRIVACY.md, 문서의 개인정보 페이지(2026년 12월 23일에 읽은 내용)를 요약한 것입니다. 이는 개발자의 설명이며, PromptQuorum은 이를 테스트하거나 감사하지 않았습니다.
+- **데이터 수집:** README에 따르면 Page Assist는 개인 데이터를 수집하지 않고, 데이터를 브라우저 저장소에 보관하며, 공유 기능을 사용할 때만 개발자의 서버와 통신합니다. 공유 기능은 설정에서 끌 수 있습니다.
+- **공유 기능:** 문서에 따르면 공유한 채팅은 기본적으로 [pageassist.xyz](https://pageassist.xyz)에 호스팅되며 공유 서버를 직접 운영할 수도 있습니다. 또한 이 기능은 기본적으로 인터넷을 사용하고, 공유한 채팅은 삭제할 수 있다고 명시되어 있습니다.
+- **권한:** PRIVACY.md에는 알림, 웹사이트 콘텐츠 접근(Chat with Webpage용), 무제한 저장소(채팅 기록), 활성 탭, 스크립팅, 웹 요청이 나열되어 있으며, 웹 요청은 CORS 문제를 피하려고 로컬 서버의 헤더를 수정하는 데 쓰인다고 되어 있습니다. Mozilla 등록 정보에는 http, https, file 페이지 접근이 표시됩니다.
+- **분석 도구:** 개인정보 처리방침에는 이 확장 프로그램이 타사 분석 또는 추적 서비스를 통합하지 않는다고 적혀 있습니다.
+- **Page Action:** 문서에 따르면 보조 확장 프로그램은 디버거와 탭 접근을 포함한 추가 권한을 요청하며, 브라우저를 디버깅하는 동안 Chrome이 배너를 표시합니다.
+- **클라우드 엔드포인트와 검색:** 입력한 내용은 설정한 백엔드로 전송됩니다. 로컬 서버는 내 컴퓨터에 머물지만, 클라우드 엔드포인트나 검색 제공자는 프롬프트, 검색어, 포함한 페이지 텍스트를 받습니다.
+- PromptQuorum은 이 설명들을 테스트하지 않았습니다. [개인정보 처리방침](https://docs.pageassist.xyz/privacy.html)을 읽고 본인의 데이터에 맞게 판단하십시오.
+- Page Assist는 셀프 호스팅 앱이 아니라 다운로드 가능한 브라우저 확장 프로그램입니다 -- 브라우저의 공식 확장 프로그램 스토어에서 직접 설치하세요. 아래 링크는 [GitHub 저장소](https://github.com/n4ze3m/page-assist) README에서 가져온 것입니다.
+- README와 Mozilla 부가 기능 페이지(2026년 12월 23일에 읽은 내용)에 따르면 Page Assist에는 유료 요금제가 없습니다. 설치와 사용은 무료이며, 프로젝트는 구독이나 라이선스 비용이 아닌 자발적 기부로 운영됩니다.
+- **무료(문서에 기재된 모든 기능):** README와 문서(2026년 12월 23일에 읽은 내용)는 사이드바, 웹 UI, Chat with Webpage, PDF 및 문서 채팅, 비전 지원, 인터넷 검색을 계정, 로그인, 비용 없이 쓸 수 있는 기능으로 설명합니다.
+- **유료 요금제 기재 없음:** README와 Mozilla 등록 정보에는 구독, 사용량 제한, 잠긴 프리미엄 기능이 기재되어 있지 않습니다. 모델 백엔드(로컬 Ollama, Chrome 내장 모델, OpenAI 호환 엔드포인트)는 직접 마련하고 별도로 비용을 지불하거나 운영합니다.
+- ✅ **개발자가 MIT 라이선스로 배포하는 확장 프로그램을 원한다** -- 조건은 라이선스 전문에 나와 있습니다(법률 자문이 아닙니다).
+- ✅ **기본적으로 클라우드에 의존하고 싶지 않다** -- README(2026년 12월 23일에 읽은 내용)에 따르면 채팅은 브라우저 저장소에 보관되고, 개발자의 서버와 통신하는 것은 선택 사항인 공유 기능뿐입니다. 로컬 Ollama 서버에 연결하면 프롬프트는 그 서버로 전송되며, 웹 검색은 선택한 제공자에게 검색어를 보내고 클라우드 엔드포인트는 프롬프트를 받습니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- **Firefox에서 브라우저 에이전트 기능이 필요한 경우:** 문서에 따르면 보조 확장 프로그램 Page Action은 Chromium 계열 브라우저 전용입니다.
+- **[Nanobrowser 리뷰](/ko/power-local-llm/nanobrowser-review)** -- 페이지에 대해 대화만 하는 대신 에이전트가 내 브라우저에서 직접 클릭하고 입력하는 Chrome·Edge용 무료 확장입니다. 로컬 Ollama 또는 LM Studio 모델을 사용할 수 있으며, 문서에는 모델이 도구 호출을 지원해야 한다고 되어 있습니다. Page Assist의 선택 사항인 보조 확장 프로그램 Page Action(문서에 따르면 Chromium 계열 전용)도 클릭과 입력을 할 수 있으며, 기본적으로 매 동작
+- **Ollama로 메시지를 보낼 때 403 오류가 나는 경우.** 문서(2026년 12월 23일에 읽은 내용)는 이를 CORS 문제로 설명합니다. Page Assist는 `http://127.0.0.1:*`와 `http://localhost:*`에 대해서만 요청 헤더를 다시 씁니다. 문서는 두 가지 해결책을 제시합니다. Page Assist의 Ollama 설정에서 Custom Origin URL을 지정하거나, `OLLAMA_ORIGINS=*`로 Ollama를 시작하는 것입니다. PromptQuorum은 두 방법 모두 테스트하지 않았
+- 로컬 Ollama 서버나 Chrome 내장 온디바이스 모델에 연결한 경우 작동합니다. 프로젝트 README(2026년 12월 23일에 읽은 내용)에 따르면 Page Assist는 개인 데이터를 수집하지 않으며 데이터를 브라우저 저장소에 보관합니다. 확장 프로그램이 개발자의 서버와 통신하는 것은 선택 사항인 공유 기능을 사용할 때뿐이며, 이 기능은 설정에서 끌 수 있습니다. 그 외에는 사용자가 구성한 백엔드로, 그리고 웹 검색을 사용하는 경우 선택한 검색 제공자로만 데이터를 전송합니다. PromptQuorum은 이 설명들을 테스트하지
+- Page Assist에서 Ollama 403 오류는 무슨 뜻인가요?
+- 문서(2026년 12월 23일에 읽은 내용)에 따르면 Ollama로 메시지를 보낼 때 나오는 403 오류는 CORS 문제입니다. 문서는 두 가지 해결책을 제시합니다. Page Assist의 Ollama 설정에서 Custom Origin URL을 지정하거나, 환경 변수 OLLAMA_ORIGINS를 *로 설정하고 Ollama를 시작하는 것입니다. PromptQuorum은 이 해결책들을 테스트하지 않았습니다.
+- Page Assist는 한국어 인터페이스를 지원하나요?
+- 프로젝트 저장소의 언어 목록(2026년 12월 23일에 읽은 내용)에 한국어가 포함되어 있으며, 영어, 독일어, 프랑스어, 스페인어, 포르투갈어(브라질), 일본어, 중국어(간체·번체), 아랍어 등도 들어 있습니다. PromptQuorum은 번역을 테스트하지 않았습니다.
+- Firefox 부가 기능의 Page Assist(일일 사용자 수와 평점은 2026년 12월 23일에 읽음) -- [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/page-assist/)
+- Page Assist 릴리스(v1.5.97, 2026년 12월 20일), 2026년 12월 23일에 읽음 -- [github.com/n4ze3m/page-assist/releases](https://github.com/n4ze3m/page-assist/releases)
+- Page Assist 개인정보 처리방침, PRIVACY.md, 검색·지식 베이스·MCP·Page Action 문서 페이지, 2026년 12월 23일에 읽음 -- [docs.pageassist.xyz/privacy.html](https://docs.pageassist.xyz/privacy.html)
