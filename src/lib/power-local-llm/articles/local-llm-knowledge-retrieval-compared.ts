@@ -13,6 +13,13 @@ import { buildCategoryCompareData, compareGroupTotal, compareSegmentAttrCounts, 
 import { localAiApps } from '@/lib/power-local-llm/apps-barrel'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
 
+// Tool names come from the English tile records; the only English parenthesis in them ("formerly Perplexica") is localized per locale.
+const FORMERLY: Record<string, string> = {
+  en: 'formerly Perplexica', de: 'früher Perplexica', fr: 'anciennement Perplexica', es: 'antes Perplexica', pt: 'antigo Perplexica',
+  ja: '旧Perplexica', zh: '原名 Perplexica', ar: 'سابقًا Perplexica', ko: '이전 이름: Perplexica',
+}
+const localName = (name: string, lang: string): string => name.replace('(formerly Perplexica)', `(${FORMERLY[lang] ?? FORMERLY.en})`)
+
 // Live per-segment tool counts: the number of rows each comparison table tab actually renders, so these bullets can never drift from the table.
 const SEG = compareSegmentCounts('knowledge-retrieval')
 // Tools of one comparison tab (same rows as the table) whose record documents an attribute (true), as a localized "A, B and C" list that links each review.
@@ -22,7 +29,7 @@ const WITH = (segment: string, attr: string, lang: string, links = true): string
   const rows = buildCategoryCompareData('knowledge-retrieval', 'en').segments.find((s) => s.key === segment)?.rows ?? []
   const parts = rows
     .filter((r) => bySlug.get(r.slug)?.compare?.[attr] === true)
-    .map((r) => (links && r.reviewPath ? `[${r.name}](${lang === 'en' ? '' : `/${lang}`}${r.reviewPath})` : r.name))
+    .map((r) => (links && r.reviewPath ? `[${localName(r.name, lang)}](${lang === 'en' ? '' : `/${lang}`}${r.reviewPath})` : localName(r.name, lang)))
   return new Intl.ListFormat(lang === 'pt' ? 'pt-BR' : lang === 'en' ? 'en-GB' : lang, { style: 'long', type: 'conjunction' }).format(parts)
 }
 // Live attribute tallies (rows documenting an attribute as true), straight from the table's rows.
@@ -40,39 +47,68 @@ const KR_LOCAL_SEARCH = SEG['local-search']
 const KR_VECTOR_DATABASES = SEG['vector-databases']
 const KR_TOTAL = compareGroupTotal('knowledge-retrieval')
 
-// Quiet-project list (owner rule: App Maintenance Recency). Built from the same tool records as the table rows:
-// GitHub-hosted tools whose last upstream update (tile field `lastUpstreamUpdate`, read from GitHub on 2026-12-23) lies
-// more than 90 days before that read date. Tools hosted elsewhere are not listed (their changelogs/store pages were not read).
+// Quiet-tool list (owner rule: App Maintenance Recency). Built from the same tool records as the table rows:
+// every tool whose last upstream update (tile field `lastUpstreamUpdate`) lies more than 90 days before 23 December 2026.
+// One method for all tiles: the later of the latest release and the latest push to any branch (bots count) for GitHub-hosted
+// tools (GitHub pages and API read on 2026-12-23); for tools hosted elsewhere the date and source are the ones stored in the tile
+// (store listing or changelog), not re-read on that date.
 const QUIET_CUTOFF = '2026-09-24'
 const GH_ARCHIVED_READ_2026_12_23 = ['flowise', 'h2ogpt']
+type QuietSource = 'github' | 'play' | 'changelog' | 'archive'
+const quietSource = (url: string): QuietSource =>
+  url.includes('github.com') ? 'github' : url.includes('play.google.com') ? 'play' : url.includes('web.archive.org') ? 'archive' : 'changelog'
 const quietRows = (() => {
   const bySlug = new Map(localAiApps.map((t) => [t.slug, t]))
   const seen = new Set<string>()
-  const out: { slug: string; name: string; reviewPath: string | null; date: string; archived: boolean }[] = []
+  const out: { slug: string; name: string; reviewPath: string | null; date: string; source: QuietSource; archived: boolean; delisted: boolean }[] = []
   for (const seg of buildCategoryCompareData('knowledge-retrieval', 'en').segments) {
     for (const r of seg.rows) {
       if (seen.has(r.slug)) continue
       seen.add(r.slug)
       const t = bySlug.get(r.slug)
       const date = t?.lastUpstreamUpdate
-      if (!date || !(t?.lastUpstreamUpdateSource ?? '').includes('github.com') || date >= QUIET_CUTOFF) continue
+      if (!date || !t?.lastUpstreamUpdateSource || date >= QUIET_CUTOFF) continue
+      const source = quietSource(t.lastUpstreamUpdateSource)
       out.push({
         slug: r.slug,
         name: r.name,
         reviewPath: r.reviewPath,
         date,
-        archived: t?.upstreamStatus?.state === 'archived' || GH_ARCHIVED_READ_2026_12_23.includes(r.slug),
+        source,
+        archived: source === 'github' && (t.upstreamStatus?.state === 'archived' || GH_ARCHIVED_READ_2026_12_23.includes(r.slug)),
+        delisted: t.upstreamStatus?.state === 'delisted',
       })
     }
   }
   return out.sort((a, b) => a.date.localeCompare(b.date))
 })()
 const QUIET_COUNT = quietRows.length
-const QUIET = (lang: Language, archivedLabel: string): string[] =>
-  quietRows.map(
-    (r) =>
-      `${r.reviewPath ? `[${r.name}](${lang === 'en' ? '' : `/${lang}`}${r.reviewPath})` : r.name} — ${formatDisplayDate(r.date, lang)}${r.archived ? ` (${archivedLabel})` : ''}`,
-  )
+type QuietLabels = { archived: string; delisted: string; changelog: string; archive: string }
+const QUIET_LABELS: Record<string, QuietLabels> = {
+  en: { archived: 'archived on GitHub', delisted: 'delisted', changelog: 'official changelog', archive: 'archived copy of the official changelog' },
+  de: { archived: 'auf GitHub archiviert', delisted: 'ausgelistet', changelog: 'offizielles Changelog', archive: 'archivierte Kopie des offiziellen Changelogs' },
+  fr: { archived: 'archivé sur GitHub', delisted: 'retiré du catalogue', changelog: 'journal des modifications officiel', archive: 'copie archivée du journal des modifications officiel' },
+  es: { archived: 'archivado en GitHub', delisted: 'retirada del catálogo', changelog: 'registro de cambios oficial', archive: 'copia archivada del registro de cambios oficial' },
+  ja: { archived: 'GitHubでアーカイブ済み', delisted: '掲載終了', changelog: '公式の変更履歴', archive: '公式変更履歴のアーカイブ版' },
+  zh: { archived: 'GitHub 已归档', delisted: '已下架', changelog: '官方更新日志', archive: '官方更新日志的存档副本' },
+  pt: { archived: 'arquivado no GitHub', delisted: 'removida do catálogo', changelog: 'registro de alterações oficial', archive: 'cópia arquivada do registro de alterações oficial' },
+  ar: { archived: 'مؤرشف على GitHub', delisted: 'أُزيلت من القوائم', changelog: 'سجل التغييرات الرسمي', archive: 'نسخة مؤرشفة من سجل التغييرات الرسمي' },
+  ko: { archived: 'GitHub에서 보관됨', delisted: '목록에서 제거됨', changelog: '공식 변경 이력', archive: '공식 변경 이력의 보관본' },
+}
+const QUIET = (lang: Language): string[] => {
+  const L = QUIET_LABELS[lang] ?? QUIET_LABELS.en
+  return quietRows.map((r) => {
+    const label = r.reviewPath ? `[${localName(r.name, lang)}](${lang === 'en' ? '' : `/${lang}`}${r.reviewPath})` : localName(r.name, lang)
+    const day = formatDisplayDate(r.date, lang)
+    const date = lang === 'fr' ? day.replace(/^1 /, '1er ') : day
+    const notes = [
+      r.archived ? L.archived : '',
+      r.delisted ? L.delisted : '',
+      r.source === 'play' ? 'Google Play' : r.source === 'changelog' ? L.changelog : r.source === 'archive' ? L.archive : '',
+    ].filter(Boolean)
+    return `${label} — ${date}${notes.length ? ` (${notes.join(lang === 'ar' ? '، ' : lang === 'ja' || lang === 'zh' ? '、' : ', ')})` : ''}`
+  })
+}
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
@@ -126,7 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
-      { label: 'GitHub Projects With No Update in 90 Days', anchor: 'quiet-projects' },
+      { label: 'Tools With No Update in 90 Days', anchor: 'quiet-projects' },
       { label: 'How PromptQuorum Compared', anchor: 'how-we-compared' },
       { label: 'Comparison Table', anchor: 'comparison-table' },
       { label: 'RAG Frameworks: What Differs', anchor: 'rag-differences' },
@@ -145,6 +181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         title: 'TL;DR',
         isTldr: true,
+        callouts: [{ type: 'warning', text: `${QUIET_COUNT} tools in this table have had no recorded update in the 90 days before 23 December 2026 and may be unmaintained. Check each project before you rely on it; the tools, dates and sources are listed in the section "Tools With No Update in 90 Days".` }],
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -158,7 +195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `${KR_TOTAL} tools, five kinds: RAG frameworks and pipelines (${KR_RAG_FRAMEWORKS}), document and PDF chat apps (${KR_DOCUMENT_PDF_CHAT}), notes-app integrations (${KR_NOTES_INTEGRATIONS}), local search and research tools (${KR_LOCAL_SEARCH}) and vector databases (${KR_VECTOR_DATABASES}).`,
           `The table is generated from each tool's record, which is based on its official README or website; a dash means "not stated in the documentation", not "no".`,
-          `According to GitHub, read on 23 December 2026, the Flowise and h2oGPT repositories are archived (read-only). ${QUIET_COUNT} GitHub-hosted tools in the table show no update in the 90 days before that date and are listed in the next section.`,
+          `According to GitHub, read on 23 December 2026, the Flowise and h2oGPT repositories are archived (read-only). ${QUIET_COUNT} tools in the table show no recorded update in the 90 days before that date and are listed in the next section with the date and source recorded for each.`,
           'Every tool name in the table links to its own PromptQuorum review, which is where installation steps and limits are covered.',
           `Among the vector databases, ${VEC.hybridSearch} of ${KR_VECTOR_DATABASES} document hybrid search and ${VEC.metadataFilter} of ${KR_VECTOR_DATABASES} document metadata filtering; among the RAG frameworks, ${RAGF.visualBuilder} document a visual builder and ${RAGF.localLlm} document local-LLM support.`,
           `Several tools, such as Onyx, Karakeep and Surf, belong to more than one kind and appear in each.`,
@@ -166,9 +203,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       quietProjects: {
         id: 'quiet-projects',
-        title: 'GitHub Projects With No Update in 90 Days',
-        content: `PromptQuorum read the GitHub pages of these projects on 23 December 2026. Each date is the latest release or code push recorded in the PromptQuorum directory. A project with no update since then may be unmaintained, so check its repository before you rely on it. ${QUIET_COUNT} GitHub-hosted tools in the table have no recorded update in the 90 days before 23 December 2026. PromptQuorum did not read the changelogs or store pages of tools hosted elsewhere for this guide.`,
-        items: QUIET('en', 'archived on GitHub'),
+        title: 'Tools With No Update in 90 Days',
+        content: `PromptQuorum read the GitHub pages of the GitHub-hosted projects below on 23 December 2026. For these, each date is the later of the latest release and the latest push to any branch that GitHub shows; pushes by bots count. A project with no update since the date shown may be unmaintained, so check its repository before you rely on it. ${QUIET_COUNT} tools in the table have no recorded update in the 90 days before 23 December 2026. For tools hosted elsewhere, the date and source are those recorded in the PromptQuorum directory (store listing or changelog); PromptQuorum did not re-read them on that date.`,
+        items: QUIET('en'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -303,7 +340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which of these tools document knowledge-graph or GraphRAG features?',
-            a: 'According to their READMEs, read on 23 December 2026, [cognee](https://github.com/topoteretes/cognee) describes turning documents, code and conversations into a self-hosted knowledge graph, and [RAGFlow](https://github.com/infiniflow/ragflow) lists a "Knowledge Compilation" feature that generates structures including graphs. The RAGFlow README does not use the word GraphRAG. PromptQuorum found no dedicated GraphRAG project among the reviewed tools on that date, and the table does not compare graph features.',
+            a: 'According to their READMEs, read on 23 December 2026, [cognee](https://github.com/topoteretes/cognee) describes turning documents, code and conversations into a self-hosted knowledge graph, and [RAGFlow](https://github.com/infiniflow/ragflow) lists a "Knowledge Compilation" feature that generates structures including graphs. The RAGFlow README does not use the word GraphRAG. The [Kotaemon](/power-local-llm/kotaemon-review) README describes a GraphRAG indexing pipeline provided as an example and has a "Setup GraphRAG" section covering NanoGraphRAG and Microsoft GraphRAG. PromptQuorum found no dedicated GraphRAG project among the reviewed tools on that date, and the table does not compare graph features.',
           },
           {
             q: 'Do these tools work with German, Japanese or Korean documents?',
@@ -423,7 +460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Zusammenfassung', anchor: 'tldr' },
-      { label: 'GitHub-Projekte ohne Update seit 90 Tagen', anchor: 'quiet-projects' },
+      { label: 'Tools ohne Update seit 90 Tagen', anchor: 'quiet-projects' },
       { label: 'So hat PromptQuorum verglichen', anchor: 'how-we-compared' },
       { label: 'Vergleichstabelle', anchor: 'comparison-table' },
       { label: 'RAG-Frameworks: Die Unterschiede', anchor: 'rag-differences' },
@@ -442,10 +479,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         title: 'Zusammenfassung',
         isTldr: true,
+        callouts: [{ type: 'warning', text: `${QUIET_COUNT} Tools dieser Tabelle haben in den 90 Tagen vor dem 23. Dezember 2026 kein erfasstes Update und werden möglicherweise nicht mehr gepflegt. Prüfen Sie jedes Projekt, bevor Sie sich darauf verlassen; Tools, Daten und Quellen stehen im Abschnitt „Tools ohne Update seit 90 Tagen“.` }],
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: `Tools, mit denen ein lokales Modell mit den eigenen Dokumenten arbeitet, sind fünf verschiedene Arten — RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Integrationen und lokale Suche —, weshalb die ${KR_TOTAL} Tools im PromptQuorum-Verzeichnis jeweils innerhalb ihrer Art verglichen werden, anhand einer Tabelle, die aus denselben Tooldaten erzeugt wird wie der jeweilige Test des Tools.`,
+            text: `Tools, mit denen ein lokales Modell mit den eigenen Dokumenten arbeitet, sind fünf verschiedene Arten — RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Integrationen und lokale Suche —, weshalb die ${KR_TOTAL} Tools im PromptQuorum-Verzeichnis jeweils innerhalb ihrer Art verglichen werden, anhand einer Tabelle, die aus denselben Tooldaten erzeugt wird wie die jeweilige Rezension des Tools.`,
           },
           {
             type: 'plain-terms',
@@ -455,7 +493,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `${KR_TOTAL} Tools, fünf Arten: RAG-Frameworks und -Pipelines (${KR_RAG_FRAMEWORKS}), Dokumenten- und PDF-Chat-Apps (${KR_DOCUMENT_PDF_CHAT}), Notiz-App-Integrationen (${KR_NOTES_INTEGRATIONS}), lokale Such- und Recherche-Tools (${KR_LOCAL_SEARCH}) und Vektordatenbanken (${KR_VECTOR_DATABASES}).`,
           'Die Tabelle wird aus dem Datensatz jedes Tools erzeugt, der auf dessen offizieller README oder Website beruht; ein Strich bedeutet „in der Dokumentation nicht genannt“, nicht „nein“.',
-          `Laut GitHub (gelesen am 23. Dezember 2026) sind die Repositories von Flowise und h2oGPT archiviert (nur lesbar). ${QUIET_COUNT} auf GitHub gehostete Tools der Tabelle zeigen in den 90 Tagen vor diesem Datum kein Update und stehen im nächsten Abschnitt.`,
+          `Laut GitHub (gelesen am 23. Dezember 2026) sind die Repositories von Flowise und h2oGPT archiviert (nur lesbar). ${QUIET_COUNT} Tools der Tabelle zeigen in den 90 Tagen vor diesem Datum kein erfasstes Update und stehen mit Datum und Quelle im nächsten Abschnitt.`,
           'Jeder Toolname in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.',
           `Unter den Vektordatenbanken dokumentieren ${VEC.hybridSearch} von ${KR_VECTOR_DATABASES} die Hybridsuche und ${VEC.metadataFilter} von ${KR_VECTOR_DATABASES} die Metadatenfilterung; unter den RAG-Frameworks dokumentieren ${RAGF.visualBuilder} einen visuellen Builder und ${RAGF.localLlm} die Unterstützung lokaler LLMs.`,
           `Mehrere Tools, etwa Onyx, Karakeep und Surf, gehören zu mehr als einer Art und erscheinen in jeder davon.`,
@@ -463,9 +501,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       quietProjects: {
         id: 'quiet-projects',
-        title: 'GitHub-Projekte ohne Update seit 90 Tagen',
-        content: `PromptQuorum hat die GitHub-Seiten dieser Projekte am 23. Dezember 2026 gelesen. Das Datum ist jeweils die jüngste Veröffentlichung oder der jüngste Code-Push, wie im PromptQuorum-Verzeichnis erfasst. Ein Projekt ohne Update seitdem wird möglicherweise nicht mehr gepflegt; prüfen Sie das Repository, bevor Sie sich darauf verlassen. ${QUIET_COUNT} auf GitHub gehostete Tools der Tabelle haben in den 90 Tagen vor dem 23. Dezember 2026 kein erfasstes Update. Die Changelogs oder Store-Seiten anderweitig gehosteter Tools hat PromptQuorum für diesen Leitfaden nicht gelesen.`,
-        items: QUIET('de', 'auf GitHub archiviert'),
+        title: 'Tools ohne Update seit 90 Tagen',
+        content: `PromptQuorum hat die GitHub-Seiten der unten aufgeführten, auf GitHub gehosteten Projekte am 23. Dezember 2026 gelesen. Bei ihnen ist das Datum jeweils das spätere von jüngster Veröffentlichung und jüngstem Push auf einen beliebigen Branch laut GitHub; Pushes von Bots zählen mit. Ein Projekt ohne Update seit dem genannten Datum wird möglicherweise nicht mehr gepflegt; prüfen Sie das Repository, bevor Sie sich darauf verlassen. ${QUIET_COUNT} Tools der Tabelle haben in den 90 Tagen vor dem 23. Dezember 2026 kein erfasstes Update. Bei anderweitig gehosteten Tools sind Datum und Quelle die im PromptQuorum-Verzeichnis erfassten (Store-Eintrag oder Changelog); PromptQuorum hat sie an diesem Datum nicht erneut gelesen.`,
+        items: QUIET('de'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -600,7 +638,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche dieser Tools dokumentieren Wissensgraphen oder GraphRAG?',
-            a: 'Laut ihren READMEs (gelesen am 23. Dezember 2026) beschreibt [cognee](https://github.com/topoteretes/cognee), wie aus Dokumenten, Code und Gesprächen ein selbst gehosteter Wissensgraph entsteht, und [RAGFlow](https://github.com/infiniflow/ragflow) nennt eine Funktion „Knowledge Compilation“, die unter anderem Graphen erzeugt. Die RAGFlow-README verwendet das Wort GraphRAG nicht. PromptQuorum hat an diesem Datum kein eigenständiges GraphRAG-Projekt unter den rezensierten Tools gefunden; die Tabelle vergleicht keine Graph-Funktionen.',
+            a: 'Laut ihren READMEs (gelesen am 23. Dezember 2026) beschreibt [cognee](https://github.com/topoteretes/cognee), wie aus Dokumenten, Code und Gesprächen ein selbst gehosteter Wissensgraph entsteht, und [RAGFlow](https://github.com/infiniflow/ragflow) nennt eine Funktion „Knowledge Compilation“, die unter anderem Graphen erzeugt. Die RAGFlow-README verwendet das Wort GraphRAG nicht. Die README von [Kotaemon](/de/power-local-llm/kotaemon-review) beschreibt eine GraphRAG-Indexierungspipeline als Beispiel und enthält einen Abschnitt „Setup GraphRAG“ zu NanoGraphRAG und Microsoft GraphRAG. PromptQuorum hat an diesem Datum kein eigenständiges GraphRAG-Projekt unter den rezensierten Tools gefunden; die Tabelle vergleicht keine Graph-Funktionen.',
           },
           {
             q: 'Funktionieren diese Tools mit deutschen Dokumenten?',
@@ -720,7 +758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'En bref', anchor: 'tldr' },
-      { label: 'Projets GitHub sans mise à jour depuis 90 jours', anchor: 'quiet-projects' },
+      { label: 'Outils sans mise à jour depuis 90 jours', anchor: 'quiet-projects' },
       { label: 'Méthode de comparaison de PromptQuorum', anchor: 'how-we-compared' },
       { label: 'Tableau comparatif', anchor: 'comparison-table' },
       { label: 'Frameworks RAG : ce qui les distingue', anchor: 'rag-differences' },
@@ -739,6 +777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         title: 'En bref',
         isTldr: true,
+        callouts: [{ type: 'warning', text: `${QUIET_COUNT} outils de ce tableau n'ont enregistré aucune mise à jour dans les 90 jours précédant le 23 décembre 2026 et peuvent ne plus être maintenus. Consultez chaque projet avant de vous y fier ; les outils, dates et sources figurent dans la section « Outils sans mise à jour depuis 90 jours ».` }],
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -752,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `${KR_TOTAL} outils, cinq types : frameworks et pipelines RAG (${KR_RAG_FRAMEWORKS}), applications de chat avec documents et PDF (${KR_DOCUMENT_PDF_CHAT}), intégrations aux applications de notes (${KR_NOTES_INTEGRATIONS}), outils de recherche locale (${KR_LOCAL_SEARCH}) et bases de données vectorielles (${KR_VECTOR_DATABASES}).`,
           `Le tableau est généré à partir de la fiche de chaque outil, établie d'après son README ou son site officiel ; un tiret signifie « non mentionné dans la documentation », et non « non ».`,
-          `Selon GitHub (lu le 23 décembre 2026), les dépôts Flowise et h2oGPT sont archivés (en lecture seule). ${QUIET_COUNT} outils du tableau hébergés sur GitHub n'affichent aucune mise à jour dans les 90 jours précédant cette date ; ils sont listés dans la section suivante.`,
+          `Selon GitHub (lu le 23 décembre 2026), les dépôts Flowise et h2oGPT sont archivés (en lecture seule). ${QUIET_COUNT} outils du tableau n'affichent aucune mise à jour enregistrée dans les 90 jours précédant cette date ; ils sont listés dans la section suivante, avec la date et la source de chacun.`,
           `Chaque nom d'outil du tableau renvoie vers son propre avis PromptQuorum, où sont traités les étapes d'installation et les limites.`,
           `Parmi les bases vectorielles, ${VEC.hybridSearch} sur ${KR_VECTOR_DATABASES} documentent la recherche hybride et ${VEC.metadataFilter} sur ${KR_VECTOR_DATABASES} le filtrage par métadonnées ; parmi les frameworks RAG, ${RAGF.visualBuilder} documentent un constructeur visuel et ${RAGF.localLlm} la prise en charge des LLM locaux.`,
           `Plusieurs outils, comme Onyx, Karakeep et Surf, relèvent de plusieurs types et apparaissent dans chacun.`,
@@ -760,9 +799,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       quietProjects: {
         id: 'quiet-projects',
-        title: 'Projets GitHub sans mise à jour depuis 90 jours',
-        content: `PromptQuorum a lu les pages GitHub de ces projets le 23 décembre 2026. Chaque date correspond à la dernière version publiée ou au dernier push de code enregistré dans l'annuaire PromptQuorum. Un projet sans mise à jour depuis cette date peut ne plus être maintenu : consultez son dépôt avant de vous y fier. ${QUIET_COUNT} outils du tableau hébergés sur GitHub n'ont enregistré aucune mise à jour dans les 90 jours précédant le 23 décembre 2026. Pour ce guide, PromptQuorum n'a pas lu les journaux des modifications ni les pages de boutique des outils hébergés ailleurs.`,
-        items: QUIET('fr', 'archivé sur GitHub'),
+        title: 'Outils sans mise à jour depuis 90 jours',
+        content: `PromptQuorum a lu le 23 décembre 2026 les pages GitHub des projets hébergés sur GitHub listés ci-dessous. Pour eux, chaque date est la plus récente entre la dernière version publiée et le dernier push sur n'importe quelle branche affiché par GitHub ; les push de bots comptent. Un projet sans mise à jour depuis la date indiquée peut ne plus être maintenu : consultez son dépôt avant de vous y fier. ${QUIET_COUNT} outils du tableau n'ont enregistré aucune mise à jour dans les 90 jours précédant le 23 décembre 2026. Pour les outils hébergés ailleurs, la date et la source sont celles enregistrées dans l'annuaire PromptQuorum (fiche de boutique ou journal des modifications) ; PromptQuorum ne les a pas relues à cette date.`,
+        items: QUIET('fr'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -897,7 +936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Lesquels de ces outils documentent des graphes de connaissances ou GraphRAG ?',
-            a: `Selon leurs README (lus le 23 décembre 2026), [cognee](https://github.com/topoteretes/cognee) décrit la transformation de documents, de code et de conversations en un graphe de connaissances auto-hébergé, et [RAGFlow](https://github.com/infiniflow/ragflow) présente une fonction « Knowledge Compilation » qui génère notamment des graphes. Le README de RAGFlow n'emploie pas le terme GraphRAG. À cette date, PromptQuorum n'a trouvé aucun projet GraphRAG dédié parmi les outils ayant un avis, et le tableau ne compare pas les fonctions de graphe.`,
+            a: `Selon leurs README (lus le 23 décembre 2026), [cognee](https://github.com/topoteretes/cognee) décrit la transformation de documents, de code et de conversations en un graphe de connaissances auto-hébergé, et [RAGFlow](https://github.com/infiniflow/ragflow) présente une fonction « Knowledge Compilation » qui génère notamment des graphes. Le README de RAGFlow n'emploie pas le terme GraphRAG. Le README de [Kotaemon](/fr/power-local-llm/kotaemon-review) décrit un pipeline d'indexation GraphRAG fourni à titre d'exemple et contient une section « Setup GraphRAG » consacrée à NanoGraphRAG et à Microsoft GraphRAG. À cette date, PromptQuorum n'a trouvé aucun projet GraphRAG dédié parmi les outils ayant un avis, et le tableau ne compare pas les fonctions de graphe.`,
           },
           {
             q: 'Ces outils fonctionnent-ils avec des documents en français ?',
@@ -1017,7 +1056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Puntos clave', anchor: 'tldr' },
-      { label: 'Proyectos de GitHub sin actualización en 90 días', anchor: 'quiet-projects' },
+      { label: 'Herramientas sin actualización en 90 días', anchor: 'quiet-projects' },
       { label: 'Cómo comparó PromptQuorum', anchor: 'how-we-compared' },
       { label: 'Tabla comparativa', anchor: 'comparison-table' },
       { label: 'Frameworks RAG: en qué se diferencian', anchor: 'rag-differences' },
@@ -1036,6 +1075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         title: 'Puntos clave',
         isTldr: true,
+        callouts: [{ type: 'warning', text: `${QUIET_COUNT} herramientas de esta tabla no tienen ninguna actualización registrada en los 90 días anteriores al 23 de diciembre de 2026 y pueden no recibir ya mantenimiento. Revisa cada proyecto antes de depender de él; las herramientas, fechas y fuentes figuran en la sección «Herramientas sin actualización en 90 días».` }],
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1049,7 +1089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `${KR_TOTAL} herramientas, cinco tipos: frameworks y pipelines RAG (${KR_RAG_FRAMEWORKS}), apps de chat con documentos y PDF (${KR_DOCUMENT_PDF_CHAT}), integraciones con apps de notas (${KR_NOTES_INTEGRATIONS}), herramientas locales de búsqueda e investigación (${KR_LOCAL_SEARCH}) y bases de datos vectoriales (${KR_VECTOR_DATABASES}).`,
           'La tabla se genera a partir del registro de cada herramienta, basado en su README o sitio oficial; un guion significa «no indicado en la documentación», no «no».',
-          `Según GitHub (leído el 23 de diciembre de 2026), los repositorios de Flowise y h2oGPT están archivados (solo lectura). ${QUIET_COUNT} herramientas de la tabla alojadas en GitHub no muestran ninguna actualización en los 90 días anteriores a esa fecha y se listan en la sección siguiente.`,
+          `Según GitHub (leído el 23 de diciembre de 2026), los repositorios de Flowise y h2oGPT están archivados (solo lectura). ${QUIET_COUNT} herramientas de la tabla no muestran ninguna actualización registrada en los 90 días anteriores a esa fecha y se listan en la sección siguiente, con la fecha y la fuente de cada una.`,
           'Cada nombre de herramienta de la tabla enlaza con su propia reseña en PromptQuorum, donde se explican la instalación y los límites.',
           `Entre las bases de datos vectoriales, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentan búsqueda híbrida y ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtrado por metadatos; entre los frameworks RAG, ${RAGF.visualBuilder} documentan un constructor visual y ${RAGF.localLlm} compatibilidad con LLM locales.`,
           `Varias herramientas, como Onyx, Karakeep y Surf, pertenecen a más de un tipo y aparecen en cada uno.`,
@@ -1057,9 +1097,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       quietProjects: {
         id: 'quiet-projects',
-        title: 'Proyectos de GitHub sin actualización en 90 días',
-        content: `PromptQuorum leyó las páginas de GitHub de estos proyectos el 23 de diciembre de 2026. Cada fecha es la última versión publicada o el último push de código registrado en el directorio de PromptQuorum. Un proyecto sin actualizaciones desde entonces puede estar abandonado: revisa su repositorio antes de depender de él. ${QUIET_COUNT} herramientas de la tabla alojadas en GitHub no tienen ninguna actualización registrada en los 90 días anteriores al 23 de diciembre de 2026. Para esta guía, PromptQuorum no leyó los registros de cambios ni las fichas de tienda de las herramientas alojadas en otros sitios.`,
-        items: QUIET('es', 'archivado en GitHub'),
+        title: 'Herramientas sin actualización en 90 días',
+        content: `PromptQuorum leyó el 23 de diciembre de 2026 las páginas de GitHub de los proyectos alojados en GitHub que se listan abajo. En ellos, cada fecha es la más reciente entre la última versión publicada y el último push a cualquier rama que muestra GitHub; los push de bots cuentan. Un proyecto sin actualizaciones desde la fecha indicada puede no recibir ya mantenimiento: revisa su repositorio antes de depender de él. ${QUIET_COUNT} herramientas de la tabla no tienen ninguna actualización registrada en los 90 días anteriores al 23 de diciembre de 2026. En las herramientas alojadas en otros sitios, la fecha y la fuente son las registradas en el directorio de PromptQuorum (ficha de tienda o registro de cambios); PromptQuorum no las volvió a leer en esa fecha.`,
+        items: QUIET('es'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -1194,7 +1234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuáles de estas herramientas documentan grafos de conocimiento o GraphRAG?',
-            a: 'Según sus README (leídos el 23 de diciembre de 2026), [cognee](https://github.com/topoteretes/cognee) describe cómo convertir documentos, código y conversaciones en un grafo de conocimiento autoalojado, y [RAGFlow](https://github.com/infiniflow/ragflow) incluye una función «Knowledge Compilation» que genera estructuras como grafos. El README de RAGFlow no usa la palabra GraphRAG. En esa fecha, PromptQuorum no encontró un proyecto GraphRAG específico entre las herramientas con reseña, y la tabla no compara funciones de grafos.',
+            a: 'Según sus README (leídos el 23 de diciembre de 2026), [cognee](https://github.com/topoteretes/cognee) describe cómo convertir documentos, código y conversaciones en un grafo de conocimiento autoalojado, y [RAGFlow](https://github.com/infiniflow/ragflow) incluye una función «Knowledge Compilation» que genera estructuras como grafos. El README de RAGFlow no usa la palabra GraphRAG. El README de [Kotaemon](/es/power-local-llm/kotaemon-review) describe una canalización de indexación GraphRAG que se ofrece como ejemplo e incluye una sección «Setup GraphRAG» sobre NanoGraphRAG y Microsoft GraphRAG. En esa fecha, PromptQuorum no encontró un proyecto GraphRAG específico entre las herramientas con reseña, y la tabla no compara funciones de grafos.',
           },
           {
             q: '¿Funcionan estas herramientas con documentos en español?',
@@ -1314,7 +1354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '重要ポイント', anchor: 'tldr' },
-      { label: '90日間更新のないGitHubプロジェクト', anchor: 'quiet-projects' },
+      { label: '90日間更新のないツール', anchor: 'quiet-projects' },
       { label: 'PromptQuorumの比較方法', anchor: 'how-we-compared' },
       { label: '比較表', anchor: 'comparison-table' },
       { label: 'RAGフレームワーク:違い', anchor: 'rag-differences' },
@@ -1333,6 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         title: '重要ポイント',
         isTldr: true,
+        callouts: [{ type: 'warning', text: `この表の${QUIET_COUNT}ツールは、2026年12月23日までの90日間に記録された更新がなく、保守されていない可能性があります。頼る前に各プロジェクトをご自身で調べてください。ツール・日付・情報源は「90日間更新のないツール」のセクションに一覧しています。` }],
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1346,7 +1387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `${KR_TOTAL}ツール、5つの種類:RAGフレームワーク・パイプライン(${KR_RAG_FRAMEWORKS})、ドキュメント/PDFチャットアプリ(${KR_DOCUMENT_PDF_CHAT})、ノートアプリ連携(${KR_NOTES_INTEGRATIONS})、ローカル検索・リサーチツール(${KR_LOCAL_SEARCH})、ベクトルデータベース(${KR_VECTOR_DATABASES})。`,
           '表は各ツールのレコードから生成され、レコードは公式のREADMEまたはサイトに基づいています。ダッシュは「ドキュメントに記載なし」の意味であり、「非対応」ではありません。',
-          `GitHubによると(2026年12月23日に読み取った内容)、Flowiseとh2oGPTのリポジトリはアーカイブ済み(読み取り専用)です。表のうちGitHubで公開されている${QUIET_COUNT}ツールは、この日付までの90日間に更新が見られず、次のセクションに一覧しています。`,
+          `GitHubによると(2026年12月23日に読み取った内容)、Flowiseとh2oGPTのリポジトリはアーカイブ済み(読み取り専用)です。表のうち${QUIET_COUNT}ツールは、この日付までの90日間に記録された更新がなく、各ツールの日付と情報源とともに次のセクションに一覧しています。`,
           '表のツール名はそれぞれPromptQuorum内の個別レビューにリンクしており、インストール手順や制限事項はそちらで扱っています。',
           `ベクトルデータベースでは${KR_VECTOR_DATABASES}件中${VEC.hybridSearch}件がハイブリッド検索を、${VEC.metadataFilter}件がメタデータフィルタリングを記載しています。RAGフレームワークでは${RAGF.visualBuilder}件がビジュアルビルダーを、${RAGF.localLlm}件がローカルLLM対応を記載しています。`,
           `Onyx、Karakeep、Surfのように複数の種類にまたがるツールもあり、該当する種類のそれぞれに掲載されています。`,
@@ -1354,9 +1395,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       quietProjects: {
         id: 'quiet-projects',
-        title: '90日間更新のないGitHubプロジェクト',
-        content: `PromptQuorumは2026年12月23日に、これらのプロジェクトのGitHubページを読み取りました。各日付は、PromptQuorumのディレクトリに記録された最新のリリースまたはコードのプッシュです。それ以降に更新がないプロジェクトは保守されていない可能性があるため、頼る前にリポジトリをご自身で調べてください。表のうちGitHubで公開されている${QUIET_COUNT}ツールには、2026年12月23日までの90日間に記録された更新がありません。GitHub以外で公開されているツールの変更履歴やストアページは、このガイドでは読み取っていません。`,
-        items: QUIET('ja', 'GitHubでアーカイブ済み'),
+        title: '90日間更新のないツール',
+        content: `PromptQuorumは2026年12月23日に、以下のGitHub上のプロジェクトのGitHubページを読み取りました。これらの日付は、GitHubに表示される最新のリリースと、いずれかのブランチへの最新のプッシュのうち、新しい方です。ボットによるプッシュも含みます。表示した日付以降に更新がないプロジェクトは保守されていない可能性があるため、頼る前にリポジトリをご自身で調べてください。表のうち${QUIET_COUNT}ツールには、2026年12月23日までの90日間に記録された更新がありません。GitHub以外で公開されているツールの日付と情報源は、PromptQuorumのディレクトリに記録されたもの(ストアページまたは変更履歴)で、この日付には読み直していません。`,
+        items: QUIET('ja'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -1491,7 +1532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'これらのツールのうち、ナレッジグラフやGraphRAGを記載しているのはどれですか。',
-            a: '各READMEによると(2026年12月23日に読み取った内容)、[cognee](https://github.com/topoteretes/cognee)はドキュメント、コード、会話をセルフホストのナレッジグラフにする機能を説明し、[RAGFlow](https://github.com/infiniflow/ragflow)はグラフなどの構造を生成する「Knowledge Compilation」機能を挙げています。RAGFlowのREADMEにGraphRAGという語は使われていません。PromptQuorumは、この日付の時点でレビュー済みツールの中にGraphRAG専用のプロジェクトを見つけておらず、表はグラフ機能を比較していません。',
+            a: '各READMEによると(2026年12月23日に読み取った内容)、[cognee](https://github.com/topoteretes/cognee)はドキュメント、コード、会話をセルフホストのナレッジグラフにする機能を説明し、[RAGFlow](https://github.com/infiniflow/ragflow)はグラフなどの構造を生成する「Knowledge Compilation」機能を挙げています。RAGFlowのREADMEにGraphRAGという語は使われていません。 [Kotaemon](/ja/power-local-llm/kotaemon-review)のREADMEは、例として提供されるGraphRAGインデックス作成パイプラインを説明しており、NanoGraphRAGとMicrosoft GraphRAGを扱う「Setup GraphRAG」の節があります。PromptQuorumは、この日付の時点でレビュー済みツールの中にGraphRAG専用のプロジェクトを見つけておらず、表はグラフ機能を比較していません。',
           },
           {
             q: 'これらのツールは日本語のドキュメントでも使えますか。',
@@ -1611,7 +1652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '核心要点', anchor: 'tldr' },
-      { label: '90天内无更新的GitHub项目', anchor: 'quiet-projects' },
+      { label: '90天内无更新的工具', anchor: 'quiet-projects' },
       { label: 'PromptQuorum如何对比', anchor: 'how-we-compared' },
       { label: '对比表', anchor: 'comparison-table' },
       { label: 'RAG框架:差异所在', anchor: 'rag-differences' },
@@ -1630,6 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         title: '核心要点',
         isTldr: true,
+        callouts: [{ type: 'warning', text: `本表中有${QUIET_COUNT}款工具在2026年12月23日之前的90天内没有记录到更新,可能已不再维护。依赖之前请自行查看各项目;工具、日期和来源列在“90天内无更新的工具”一节。` }],
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1643,7 +1685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `${KR_TOTAL}款工具,五种类型:RAG框架与流水线(${KR_RAG_FRAMEWORKS}款)、文档与PDF对话应用(${KR_DOCUMENT_PDF_CHAT}款)、笔记应用集成(${KR_NOTES_INTEGRATIONS}款)、本地搜索与研究工具(${KR_LOCAL_SEARCH}款)以及向量数据库(${KR_VECTOR_DATABASES}款)。`,
           '表格由每款工具的记录生成,记录依据其官方README或网站;短横线表示“文档中未说明”,而不是“不支持”。',
-          `据GitHub(2026年12月23日读取),Flowise与h2oGPT的仓库已归档(只读)。表格中托管在GitHub上的${QUIET_COUNT}款工具在该日期之前的90天内没有更新,列在下一节。`,
+          `据GitHub(2026年12月23日读取),Flowise与h2oGPT的仓库已归档(只读)。表格中有${QUIET_COUNT}款工具在该日期之前的90天内没有记录到更新,连同各自的日期和来源列在下一节。`,
           '表格中的每个工具名都链接到PromptQuorum上该工具自己的点评,安装步骤和限制都在点评中说明。',
           `向量数据库中,${KR_VECTOR_DATABASES}款里有${VEC.hybridSearch}款记载了混合搜索,${VEC.metadataFilter}款记载了元数据过滤;RAG框架中,${RAGF.visualBuilder}款记载了可视化构建器,${RAGF.localLlm}款记载了对本地LLM的支持。`,
           `Onyx、Karakeep和Surf等若干工具属于不止一种类型,并在每种类型中都会出现。`,
@@ -1651,9 +1693,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       quietProjects: {
         id: 'quiet-projects',
-        title: '90天内无更新的GitHub项目',
-        content: `PromptQuorum于2026年12月23日读取了这些项目的GitHub页面。每个日期是PromptQuorum目录中记录的最近一次发布或代码推送。自那以后没有更新的项目可能已不再维护,依赖它之前请自行查看其仓库。表格中托管在GitHub上的${QUIET_COUNT}款工具,在2026年12月23日之前的90天内没有记录到更新。本指南没有读取托管在其他平台的工具的更新日志或商店页面。`,
-        items: QUIET('zh', 'GitHub 已归档'),
+        title: '90天内无更新的工具',
+        content: `PromptQuorum于2026年12月23日读取了下列托管在GitHub上的项目的GitHub页面。对这些项目,每个日期取GitHub显示的最近一次发布与最近一次向任意分支推送中较晚的一个;机器人的推送也计入。自所示日期以来没有更新的项目可能已不再维护,依赖它之前请自行查看其仓库。表格中有${QUIET_COUNT}款工具在2026年12月23日之前的90天内没有记录到更新。对托管在其他平台的工具,日期和来源取自PromptQuorum目录中的记录(商店页面或更新日志),在该日期没有重新读取。`,
+        items: QUIET('zh'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -1788,7 +1830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '这些工具中哪些记载了知识图谱或GraphRAG功能?',
-            a: '据各自README(2026年12月23日读取),[cognee](https://github.com/topoteretes/cognee)说明可把文档、代码和对话转为自托管的知识图谱,[RAGFlow](https://github.com/infiniflow/ragflow)列出了可生成图谱等结构的“Knowledge Compilation”功能。RAGFlow的README没有使用GraphRAG一词。截至该日期,PromptQuorum在已点评的工具中没有找到专门的GraphRAG项目,表格也没有对比图谱功能。',
+            a: '据各自README(2026年12月23日读取),[cognee](https://github.com/topoteretes/cognee)说明可把文档、代码和对话转为自托管的知识图谱,[RAGFlow](https://github.com/infiniflow/ragflow)列出了可生成图谱等结构的“Knowledge Compilation”功能。RAGFlow的README没有使用GraphRAG一词。 [Kotaemon](/zh/power-local-llm/kotaemon-review)的README介绍了作为示例提供的GraphRAG索引流程,并有一节“Setup GraphRAG”,涵盖NanoGraphRAG和Microsoft GraphRAG。截至该日期,PromptQuorum在已点评的工具中没有找到专门的GraphRAG项目,表格也没有对比图谱功能。',
           },
           {
             q: '这些工具能处理中文文档吗?',
@@ -1908,7 +1950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Pontos principais', anchor: 'tldr' },
-      { label: 'Projetos do GitHub sem atualização em 90 dias', anchor: 'quiet-projects' },
+      { label: 'Ferramentas sem atualização em 90 dias', anchor: 'quiet-projects' },
       { label: 'Como a PromptQuorum comparou', anchor: 'how-we-compared' },
       { label: 'Tabela comparativa', anchor: 'comparison-table' },
       { label: 'Frameworks RAG: o que muda', anchor: 'rag-differences' },
@@ -1927,6 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         title: 'Pontos principais',
         isTldr: true,
+        callouts: [{ type: 'warning', text: `${QUIET_COUNT} ferramentas desta tabela não têm nenhuma atualização registrada nos 90 dias anteriores a 23 de dezembro de 2026 e podem estar sem manutenção. Confira cada projeto antes de depender dele; as ferramentas, datas e fontes estão na seção «Ferramentas sem atualização em 90 dias».` }],
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -1940,7 +1983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `${KR_TOTAL} ferramentas, cinco tipos: frameworks e pipelines de RAG (${KR_RAG_FRAMEWORKS}), apps de chat com documentos e PDFs (${KR_DOCUMENT_PDF_CHAT}), integrações com apps de notas (${KR_NOTES_INTEGRATIONS}), ferramentas locais de busca e pesquisa (${KR_LOCAL_SEARCH}) e bancos de dados vetoriais (${KR_VECTOR_DATABASES}).`,
           'A tabela é gerada a partir do registro de cada ferramenta, baseado no README ou no site oficial dela; um traço significa «não informado na documentação», e não «não».',
-          `Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura). ${QUIET_COUNT} ferramentas da tabela hospedadas no GitHub não mostram nenhuma atualização nos 90 dias anteriores a essa data e estão listadas na seção seguinte.`,
+          `Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura). ${QUIET_COUNT} ferramentas da tabela não mostram nenhuma atualização registrada nos 90 dias anteriores a essa data e estão listadas na seção seguinte, com a data e a fonte de cada uma.`,
           'Cada nome de ferramenta na tabela leva à sua própria análise na PromptQuorum, onde são tratados os passos de instalação e os limites.',
           `Entre os bancos de dados vetoriais, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentam busca híbrida e ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtragem por metadados; entre os frameworks RAG, ${RAGF.visualBuilder} documentam um construtor visual e ${RAGF.localLlm} suporte a LLMs locais.`,
           `Várias ferramentas, como Onyx, Karakeep e Surf, pertencem a mais de um tipo e aparecem em cada um deles.`,
@@ -1948,9 +1991,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       quietProjects: {
         id: 'quiet-projects',
-        title: 'Projetos do GitHub sem atualização em 90 dias',
-        content: `A PromptQuorum leu as páginas do GitHub destes projetos em 23 de dezembro de 2026. Cada data é a última versão publicada ou o último push de código registrado no diretório da PromptQuorum. Um projeto sem atualização desde então pode estar abandonado: confira o repositório antes de depender dele. ${QUIET_COUNT} ferramentas da tabela hospedadas no GitHub não têm nenhuma atualização registrada nos 90 dias anteriores a 23 de dezembro de 2026. Para este guia, a PromptQuorum não leu os registros de alterações nem as páginas de loja das ferramentas hospedadas em outros lugares.`,
-        items: QUIET('pt', 'arquivado no GitHub'),
+        title: 'Ferramentas sem atualização em 90 dias',
+        content: `A PromptQuorum leu em 23 de dezembro de 2026 as páginas do GitHub dos projetos hospedados no GitHub listados abaixo. Nesses projetos, cada data é a mais recente entre a última versão publicada e o último push em qualquer branch exibido pelo GitHub; pushes de bots contam. Um projeto sem atualização desde a data indicada pode estar sem manutenção: confira o repositório antes de depender dele. ${QUIET_COUNT} ferramentas da tabela não têm nenhuma atualização registrada nos 90 dias anteriores a 23 de dezembro de 2026. Nas ferramentas hospedadas em outros lugares, a data e a fonte são as registradas no diretório da PromptQuorum (página de loja ou registro de alterações); a PromptQuorum não as leu novamente nessa data.`,
+        items: QUIET('pt'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -1964,7 +2007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'comparison-table',
         title: 'Tabela comparativa',
-        content: 'Escolha abaixo um tipo de ferramenta e leia ao longo de uma linha. Clique no nome de uma ferramenta para abrir a análise completa dela no PromptQuorum.',
+        content: 'Escolha abaixo um tipo de ferramenta e leia ao longo de uma linha. Clique no nome de uma ferramenta para abrir a análise completa dela na PromptQuorum.',
         component: 'CategoryCompareTable',
       },
       ragDifferences: {
@@ -2049,7 +2092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'limitations',
         title: 'O que esta comparação não pode dizer',
         items: [
-          'Ela compara capacidades documentadas, não qualidade. Não diz nada sobre a precisão das respostas, a velocidade da indexação ou o quanto uma ferramenta escala — o PromptQuorum não mediu isso nas ferramentas listadas.',
+          'Ela compara capacidades documentadas, não qualidade. Não diz nada sobre a precisão das respostas, a velocidade da indexação ou o quanto uma ferramenta escala — a PromptQuorum não mediu isso nas ferramentas listadas.',
           'Os traços são lacunas na documentação que a PromptQuorum leu, não constatações negativas. Algumas ferramentas podem oferecer um recurso que o README delas não menciona.',
           'Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura) e, por isso, não aceitam mais alterações. Consulte a análise de cada ferramenta antes de escolhê-la para um projeto novo.',
           'As ferramentas mudam rápido. A análise de cada ferramenta informa a versão que cobre, e este guia é atualizado quando uma análise é atualizada.',
@@ -2073,7 +2116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Alguma destas ferramentas tem link de afiliado?',
-            a: 'Não. O PromptQuorum não tem relação de afiliado com nenhuma ferramenta desta comparação no momento da redação, e nenhum link aqui gera comissão.',
+            a: 'Não. A PromptQuorum não tem relação de afiliado com nenhuma ferramenta desta comparação no momento da redação, e nenhum link aqui gera comissão.',
           },
           {
             q: 'Com que frequência esta comparação é atualizada?',
@@ -2085,7 +2128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quais destas ferramentas documentam grafos de conhecimento ou GraphRAG?',
-            a: 'Segundo os README (lidos em 23 de dezembro de 2026), o [cognee](https://github.com/topoteretes/cognee) descreve a transformação de documentos, código e conversas em um grafo de conhecimento hospedado por conta própria, e o [RAGFlow](https://github.com/infiniflow/ragflow) traz um recurso «Knowledge Compilation» que gera estruturas, incluindo grafos. O README do RAGFlow não usa a palavra GraphRAG. Nessa data, a PromptQuorum não encontrou um projeto GraphRAG específico entre as ferramentas com análise, e a tabela não compara recursos de grafo.',
+            a: 'Segundo os README (lidos em 23 de dezembro de 2026), o [cognee](https://github.com/topoteretes/cognee) descreve a transformação de documentos, código e conversas em um grafo de conhecimento hospedado por conta própria, e o [RAGFlow](https://github.com/infiniflow/ragflow) traz um recurso «Knowledge Compilation» que gera estruturas, incluindo grafos. O README do RAGFlow não usa a palavra GraphRAG. O README do [Kotaemon](/pt/power-local-llm/kotaemon-review) descreve um pipeline de indexação GraphRAG fornecido como exemplo e traz uma seção «Setup GraphRAG» sobre NanoGraphRAG e Microsoft GraphRAG. Nessa data, a PromptQuorum não encontrou um projeto GraphRAG específico entre as ferramentas com análise, e a tabela não compara recursos de grafo.',
           },
           {
             q: 'Estas ferramentas funcionam com documentos em português?',
@@ -2097,8 +2140,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          'O README ou o site oficial de cada ferramenta, listados na análise dela no PromptQuorum (com link a partir da tabela comparativa).',
-          '[Diretório de apps de IA local do PromptQuorum](/pt/directory) — o registro a partir do qual cada linha da tabela é gerada.',
+          'O README ou o site oficial de cada ferramenta, listados na análise dela na PromptQuorum (com link a partir da tabela comparativa).',
+          '[Diretório de apps de IA local da PromptQuorum](/pt/directory) — o registro a partir do qual cada linha da tabela é gerada.',
           'Páginas do GitHub dos projetos listados hospedados no GitHub, lidas em 23 de dezembro de 2026.',
           'Arquivos LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) e [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), lidos em 23 de dezembro de 2026.',
           'Documentação sobre busca híbrida de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) e [Milvus](https://milvus.io/docs/multi-vector-search.md), lida em 23 de dezembro de 2026.',
@@ -2205,7 +2248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'الخلاصة السريعة', anchor: 'tldr' },
-      { label: 'مشاريع GitHub بلا تحديث منذ 90 يومًا', anchor: 'quiet-projects' },
+      { label: 'أدوات بلا تحديث منذ 90 يومًا', anchor: 'quiet-projects' },
       { label: 'طريقة مقارنة PromptQuorum', anchor: 'how-we-compared' },
       { label: 'جدول المقارنة', anchor: 'comparison-table' },
       { label: 'أطر RAG: ما الذي يختلف', anchor: 'rag-differences' },
@@ -2224,6 +2267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         title: 'الخلاصة السريعة',
         isTldr: true,
+        callouts: [{ type: 'warning', text: `لا تملك ${QUIET_COUNT} أداة في هذا الجدول أي تحديث مسجَّل خلال 90 يومًا قبل 23 ديسمبر 2026، وقد لا تكون مُصانة. تحقق من كل مشروع بنفسك قبل الاعتماد عليه؛ الأدوات والتواريخ والمصادر مدرجة في قسم «أدوات بلا تحديث منذ 90 يومًا».` }],
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2237,7 +2281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `${KR_TOTAL} أداة في خمسة أنواع: أطر RAG وخطوط المعالجة (${KR_RAG_FRAMEWORKS})، وتطبيقات محادثة المستندات وملفات PDF (${KR_DOCUMENT_PDF_CHAT})، وتكاملات تطبيقات الملاحظات (${KR_NOTES_INTEGRATIONS})، وأدوات البحث المحلي والاستقصاء (${KR_LOCAL_SEARCH})، وقواعد البيانات المتجهية (${KR_VECTOR_DATABASES}).`,
           'يُولَّد الجدول من سجل كل أداة المبني على ملف README الرسمي أو موقعها؛ والشرطة تعني «غير مذكور في الوثائق» وليس «غير مدعوم».',
-          `بحسب GitHub (قُرئ في 23 ديسمبر 2026)، مستودعا Flowise وh2oGPT مؤرشفان (للقراءة فقط). ولا تُظهر ${QUIET_COUNT} أداة من أدوات الجدول المستضافة على GitHub أي تحديث خلال 90 يومًا قبل هذا التاريخ، وهي مدرجة في القسم التالي.`,
+          `بحسب GitHub (قُرئ في 23 ديسمبر 2026)، مستودعا Flowise وh2oGPT مؤرشفان (للقراءة فقط). ولا تُظهر ${QUIET_COUNT} أداة من أدوات الجدول أي تحديث مسجَّل خلال 90 يومًا قبل هذا التاريخ، وهي مدرجة في القسم التالي مع تاريخ كل منها ومصدره.`,
           'كل اسم أداة في الجدول يرتبط بمراجعتها الخاصة في PromptQuorum، حيث تُشرح خطوات التثبيت والحدود.',
           `من بين قواعد البيانات المتجهية، توثّق ${VEC.hybridSearch} من ${KR_VECTOR_DATABASES} البحث الهجين، وتوثّق ${VEC.metadataFilter} من ${KR_VECTOR_DATABASES} التصفية بالبيانات الوصفية؛ ومن بين أطر RAG، توثّق ${RAGF.visualBuilder} أداة بناء مرئية وتوثّق ${RAGF.localLlm} دعم النماذج المحلية.`,
           `وتنتمي أدوات عدة، مثل Onyx وKarakeep وSurf، إلى أكثر من نوع وتظهر في كل نوع منها.`,
@@ -2245,9 +2289,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       quietProjects: {
         id: 'quiet-projects',
-        title: 'مشاريع GitHub بلا تحديث منذ 90 يومًا',
-        content: `قرأت PromptQuorum صفحات GitHub لهذه المشاريع في 23 ديسمبر 2026. كل تاريخ هو آخر إصدار أو آخر دفع للشيفرة مسجَّل في دليل PromptQuorum. المشروع الذي لم يُحدَّث منذ ذلك التاريخ قد لا يكون مُصانًا، فتحقق من مستودعه بنفسك قبل الاعتماد عليه. لا تملك ${QUIET_COUNT} أداة من أدوات الجدول المستضافة على GitHub أي تحديث مسجَّل خلال 90 يومًا قبل 23 ديسمبر 2026. ولم تقرأ PromptQuorum سجلات التغييرات أو صفحات المتاجر للأدوات المستضافة في مكان آخر لأجل هذا الدليل.`,
-        items: QUIET('ar', 'مؤرشف على GitHub'),
+        title: 'أدوات بلا تحديث منذ 90 يومًا',
+        content: `قرأت PromptQuorum في 23 ديسمبر 2026 صفحات GitHub للمشاريع المستضافة على GitHub المدرجة أدناه. في هذه المشاريع، كل تاريخ هو الأحدث بين آخر إصدار وآخر دفع إلى أي فرع كما يعرضه GitHub، ويُحتسب الدفع الصادر عن الروبوتات أيضًا. المشروع الذي لم يُحدَّث منذ التاريخ المعروض قد لا يكون مُصانًا، فتحقق من مستودعه بنفسك قبل الاعتماد عليه. لا تملك ${QUIET_COUNT} أداة من أدوات الجدول أي تحديث مسجَّل خلال 90 يومًا قبل 23 ديسمبر 2026. أما الأدوات المستضافة في مكان آخر فالتاريخ والمصدر هما المسجَّلان في دليل PromptQuorum (صفحة المتجر أو سجل التغييرات)، ولم تُعد PromptQuorum قراءتهما في ذلك التاريخ.`,
+        items: QUIET('ar'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -2382,7 +2426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'أي هذه الأدوات توثّق الرسوم المعرفية أو ميزات GraphRAG؟',
-            a: 'بحسب ملفات README الخاصة بها (قُرئت في 23 ديسمبر 2026)، تصف [cognee](https://github.com/topoteretes/cognee) تحويل المستندات والشيفرة والمحادثات إلى رسم معرفي مستضاف ذاتيًا، وتذكر [RAGFlow](https://github.com/infiniflow/ragflow) ميزة «Knowledge Compilation» التي تولّد بنى منها الرسوم. لا يستخدم ملف README الخاص بـ RAGFlow كلمة GraphRAG. ولم تجد PromptQuorum في ذلك التاريخ مشروع GraphRAG مخصصًا بين الأدوات التي لها مراجعات، ولا يقارن الجدول ميزات الرسوم.',
+            a: 'بحسب ملفات README الخاصة بها (قُرئت في 23 ديسمبر 2026)، تصف [cognee](https://github.com/topoteretes/cognee) تحويل المستندات والشيفرة والمحادثات إلى رسم معرفي مستضاف ذاتيًا، وتذكر [RAGFlow](https://github.com/infiniflow/ragflow) ميزة «Knowledge Compilation» التي تولّد بنى منها الرسوم. لا يستخدم ملف README الخاص بـ RAGFlow كلمة GraphRAG. يصف ملف README الخاص بـ [Kotaemon](/ar/power-local-llm/kotaemon-review) مسار فهرسة GraphRAG مقدَّمًا كمثال، ويتضمن قسمًا بعنوان «Setup GraphRAG» عن NanoGraphRAG وMicrosoft GraphRAG. ولم تجد PromptQuorum في ذلك التاريخ مشروع GraphRAG مخصصًا بين الأدوات التي لها مراجعات، ولا يقارن الجدول ميزات الرسوم.',
           },
           {
             q: 'هل تعمل هذه الأدوات مع المستندات العربية؟',
@@ -2502,7 +2546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '핵심 내용', anchor: 'tldr' },
-      { label: '90일간 업데이트가 없는 GitHub 프로젝트', anchor: 'quiet-projects' },
+      { label: '90일간 업데이트가 없는 도구', anchor: 'quiet-projects' },
       { label: 'PromptQuorum의 비교 방법', anchor: 'how-we-compared' },
       { label: '비교표', anchor: 'comparison-table' },
       { label: 'RAG 프레임워크: 차이점', anchor: 'rag-differences' },
@@ -2521,6 +2565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'tldr',
         title: '핵심 내용',
         isTldr: true,
+        callouts: [{ type: 'warning', text: `이 표의 ${QUIET_COUNT}개 도구는 2026년 12월 23일 이전 90일 동안 기록된 업데이트가 없으며, 유지보수가 중단되었을 수 있습니다. 의존하기 전에 각 프로젝트를 직접 살펴보세요. 도구, 날짜, 출처는 '90일간 업데이트가 없는 도구' 섹션에 나열했습니다.` }],
         snippetBlocks: [
           {
             type: 'one-sentence',
@@ -2534,7 +2579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           `도구 ${KR_TOTAL}개, 다섯 종류: RAG 프레임워크와 파이프라인(${KR_RAG_FRAMEWORKS}개), 문서·PDF 채팅 앱(${KR_DOCUMENT_PDF_CHAT}개), 노트 앱 통합(${KR_NOTES_INTEGRATIONS}개), 로컬 검색·리서치 도구(${KR_LOCAL_SEARCH}개), 벡터 데이터베이스(${KR_VECTOR_DATABASES}개).`,
           `표는 각 도구의 레코드로 생성되며, 레코드는 공식 README 또는 사이트를 바탕으로 합니다. 대시는 '문서에 명시되지 않음'을 뜻하며 '지원 안 함'이 아닙니다.`,
-          `GitHub에 따르면(2026년 12월 23일에 읽은 내용) Flowise와 h2oGPT 저장소는 보관 처리되어 있습니다(읽기 전용). 표에서 GitHub에 호스팅된 ${QUIET_COUNT}개 도구는 이 날짜 이전 90일 동안 업데이트가 없으며, 다음 섹션에 나열했습니다.`,
+          `GitHub에 따르면(2026년 12월 23일에 읽은 내용) Flowise와 h2oGPT 저장소는 보관 처리되어 있습니다(읽기 전용). 표에서 ${QUIET_COUNT}개 도구는 이 날짜 이전 90일 동안 기록된 업데이트가 없으며, 각 도구의 날짜와 출처와 함께 다음 섹션에 나열했습니다.`,
           '표의 모든 도구 이름은 PromptQuorum의 해당 도구 리뷰로 연결되며, 설치 방법과 한계는 리뷰에서 다룹니다.',
           `벡터 데이터베이스는 ${KR_VECTOR_DATABASES}개 중 ${VEC.hybridSearch}개가 하이브리드 검색을, ${VEC.metadataFilter}개가 메타데이터 필터링을 문서에 명시합니다. RAG 프레임워크는 ${RAGF.visualBuilder}개가 비주얼 빌더를, ${RAGF.localLlm}개가 로컬 LLM 지원을 명시합니다.`,
           `Onyx, Karakeep, Surf처럼 여러 종류에 속하는 도구는 각 종류에 모두 나타납니다.`,
@@ -2542,9 +2587,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       quietProjects: {
         id: 'quiet-projects',
-        title: '90일간 업데이트가 없는 GitHub 프로젝트',
-        content: `PromptQuorum은 2026년 12월 23일에 이 프로젝트들의 GitHub 페이지를 읽었습니다. 각 날짜는 PromptQuorum 디렉터리에 기록된 가장 최근 릴리스 또는 코드 푸시입니다. 그 이후 업데이트가 없는 프로젝트는 유지보수가 중단되었을 수 있으므로, 의존하기 전에 저장소를 직접 살펴보세요. 표에서 GitHub에 호스팅된 ${QUIET_COUNT}개 도구는 2026년 12월 23일 이전 90일 동안 기록된 업데이트가 없습니다. GitHub 이외에서 호스팅되는 도구의 변경 이력이나 스토어 페이지는 이 가이드를 위해 읽지 않았습니다.`,
-        items: QUIET('ko', 'GitHub에서 보관됨'),
+        title: '90일간 업데이트가 없는 도구',
+        content: `PromptQuorum은 2026년 12월 23일에 아래 GitHub 호스팅 프로젝트들의 GitHub 페이지를 읽었습니다. 이 프로젝트들의 날짜는 GitHub에 표시되는 최신 릴리스와 모든 브랜치에 대한 최신 푸시 중 더 나중인 날짜이며, 봇의 푸시도 포함됩니다. 표시된 날짜 이후 업데이트가 없는 프로젝트는 유지보수가 중단되었을 수 있으므로, 의존하기 전에 저장소를 직접 살펴보세요. 표에서 ${QUIET_COUNT}개 도구는 2026년 12월 23일 이전 90일 동안 기록된 업데이트가 없습니다. 다른 곳에서 호스팅되는 도구의 날짜와 출처는 PromptQuorum 디렉터리에 기록된 값(스토어 페이지 또는 변경 이력)이며, 해당 날짜에 다시 읽지 않았습니다.`,
+        items: QUIET('ko'),
       },
       howWeCompared: {
         id: 'how-we-compared',
@@ -2679,7 +2724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '이 도구 중 지식 그래프나 GraphRAG 기능을 문서에 명시한 것은 무엇인가요?',
-            a: `각 README(2026년 12월 23일에 읽은 내용)에 따르면 [cognee](https://github.com/topoteretes/cognee)는 문서, 코드, 대화를 직접 호스팅하는 지식 그래프로 바꾸는 기능을 설명하고, [RAGFlow](https://github.com/infiniflow/ragflow)는 그래프 같은 구조를 생성하는 'Knowledge Compilation' 기능을 나열합니다. RAGFlow README는 GraphRAG라는 단어를 쓰지 않습니다. PromptQuorum은 그 날짜 기준으로 리뷰한 도구 중에서 GraphRAG 전용 프로젝트를 찾지 못했으며, 표는 그래프 기능을 비교하지 않습니다.`,
+            a: `각 README(2026년 12월 23일에 읽은 내용)에 따르면 [cognee](https://github.com/topoteretes/cognee)는 문서, 코드, 대화를 직접 호스팅하는 지식 그래프로 바꾸는 기능을 설명하고, [RAGFlow](https://github.com/infiniflow/ragflow)는 그래프 같은 구조를 생성하는 'Knowledge Compilation' 기능을 나열합니다. RAGFlow README는 GraphRAG라는 단어를 쓰지 않습니다. [Kotaemon](/ko/power-local-llm/kotaemon-review)의 README는 예시로 제공되는 GraphRAG 인덱싱 파이프라인을 설명하고, NanoGraphRAG와 Microsoft GraphRAG를 다루는 'Setup GraphRAG' 섹션이 있습니다. PromptQuorum은 그 날짜 기준으로 리뷰한 도구 중에서 GraphRAG 전용 프로젝트를 찾지 못했으며, 표는 그래프 기능을 비교하지 않습니다.`,
           },
           {
             q: '이 도구들은 한국어 문서에서도 작동하나요?',
