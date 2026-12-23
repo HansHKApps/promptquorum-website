@@ -9,7 +9,16 @@
 // 2026-05-14: Opened all remaining 20 articles.
 
 export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
+  'bitterbot-review',
+  'octop-review',
+  'deeix-chat-review',
+  'onlyoffice-docs-review',
+  'zeroclaw-review',
+  'olares-review',
   'moltis-review',
+  'agenvoy-review',
+  'laya-review',
+  'super-agent-party-review',
   'openagent-review',
   'cindy-review',
   // Cat 0 — Overview & Reference (1)
@@ -967,6 +976,9 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'meme-search-review',
   'lingarr-review',
   'weknora-review',
+  'kady-review',
+  'unstract-review',
+  'pipeshub-review',
   'pandawiki-review',
   'notediscovery-review',
   'docspell-review',

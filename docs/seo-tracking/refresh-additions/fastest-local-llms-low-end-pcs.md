@@ -1,0 +1,896 @@
+
+## 2026-12-23 (vs origin/main)
+- independent CPU-only tok/s reports (It\'s FOSS, dev.to, ASCII.jp, Qiita)
+- **Independent tests read lower:** three independent reports (It\'s FOSS, dev.to, ASCII.jp; details in the speed section below) measured 6.9 tok/s for Phi 4 Mini on an i5 laptop and 14.5 tok/s for Phi-3 Mini on an i7-1265U, so treat the estimates above as ceilings and read your own `--verbose` figure
+- Faster models trade quality for speed, and sampling settings can recover some of the loss. Instead of a fixed low temperature, start from the model card: the Qwen3-1.7B card recommends temperature 0.7 in non-thinking mode and 0.6 in thinking mode, and warns that greedy decoding can lead to endless r
+- **Turn thinking off when speed matters:** the Ollama library tags Qwen3, Qwen3.5 and Gemma 4 as "thinking" models, which write reasoning tokens before the answer, and that costs time at 10–30 tok/s. The Qwen3 model card says thinking is on by default and a `/no_think` message switches it off. In the
+- **Independent reports, not PromptQuorum measurements (read on 23 December 2026):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu), 15 May 2026: on an Intel i5 laptop with about 12 GB of RAM using Ollama, Qwen3 0.6B reached about 34–36 tok/s, Gemma 4 E2B about 9.9 tok/s and Phi 4 Mini 3.8B about 6.9 tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm), 15 June 2026: on an i5-10400 with 16 GB of single-channel DDR4 in LM Studio, Qwen3 0.6B reached about 20 tok/s and DeepSeek-R1-Distill 1.5B about 10.4 tok/s; the author names the roug
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/), 19 March 2026: on an i7-1265U laptop with 32 GB of RAM using llama.cpp (llama-bench, Q4_K_M), Phi-3 Mini 3.8B averaged 14.54 tok/s and Mistral 7B 7.70 tok/s.
+- These reports measured lower speeds for the larger models than the estimates above (for example 6.9 tok/s for Phi 4 Mini against the 15–25 tok/s estimate). PromptQuorum\'s estimates are ceilings, and a machine with single-channel or older memory lands below them.
+- The limit is free RAM for the file plus context. Ollama lists about 5.2 GB for Qwen3 8B, 9.3 GB for Qwen3 14B and 20 GB for Qwen3 32B, so a rough rule is 0.65 GB per billion parameters at Q4. A 32 GB PC can hold Qwen3 32B, but the bandwidth ceiling on dual-channel DDR5-5600 is about 4.5 tok/s (89.6 
+- What are the minimum specs for running a local LLM on an old PC?
+- RAM sets the model size and the CPU sets the speed. Using the Ollama file sizes on this page, about 2 GB of free RAM holds Qwen3 0.6B (523 MB) plus nomic-embed-text (274 MB) for simple RAG, 4 GB holds Qwen3 1.7B (1.4 GB), 8 GB holds Phi-4-mini (2.5 GB) or Qwen3 4B (2.5 GB), and 16 GB holds Qwen3 8B 
+- Does thinking mode slow down Qwen3 on a low-end PC?
+- It can, because a thinking model generates reasoning tokens before the final answer, and on a CPU every token costs time. In a Qiita test on an Intel i3-14100T with Ollama v0.18.2 (20 March 2026), Qwen3.5 0.8B ran at about 12–15 tok/s but used 188 tokens to produce the one-word answer "Paris" and ti
+- Do these small models work well in Japanese, Korean or German?
+- It depends on the model, so check its model card. The Qwen3-1.7B card lists 100+ languages and dialects; the Phi-4-mini card lists Japanese, Korean and German among its supported languages; the Llama 3.2 card officially supports eight languages (English, German, French, Italian, Portuguese, Hindi, S
+- Can a 1-bit model like BitNet run on a low-end CPU?
+- Microsoft\'s BitNet b1.58 2B4T model card reports about 0.4 GB of non-embedding memory and a CPU decoding latency of 29 ms (developer-reported), under an MIT licence with a 4096-token maximum sequence length. The card states that the efficiency gains need the dedicated bitnet.cpp runtime and do not 
+- Can I use LM Studio instead of Ollama on an old PC?
+- Yes, if the machine meets its requirements. LM Studio\'s system requirements list a CPU with AVX2 for Windows x64 and recommend 16 GB of RAM or more and 4 GB of VRAM; on macOS, 8 GB of RAM works with smaller models (read on 23 December 2026). LM Studio offers a graphical interface instead of the com
+- [Phi-4 Mini Model Card](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. Developer-reported benchmark results; released 2025 (read on 23 December 2026).
+- [Ollama library: Qwen3](https://ollama.com/library/qwen3) — file sizes and context lengths for qwen3:0.6b, 1.7b, 4b and 8b (read on 23 December 2026).
+- [Ollama library: Qwen3.5](https://ollama.com/library/qwen3.5) — file sizes for qwen3.5:0.8b, 2b and 4b (read on 23 December 2026).
+- [Ollama library: Gemma 4](https://ollama.com/library/gemma4) — gemma4:e2b download size and 128K context (read on 23 December 2026).
+- [Ollama library: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB, 128K context (read on 23 December 2026).
+- [Ollama library: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — 274 MB embedding model, 2K context window (read on 23 December 2026).
+- [Ollama documentation: GPU support](https://docs.ollama.com/gpu) — Vulkan, ROCm and GPU selection variables including OLLAMA_VULKAN (read on 23 December 2026).
+- [Ollama documentation: FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE and `ollama ps` (read on 23 December 2026).
+- [Intel Processor N100 specifications](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — one memory channel; DDR4-3200, DDR5-4800, LPDDR5-4800 (read on 23 December 2026).
+- [llama.cpp build documentation](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — CPU backends and build options (read on 23 December 2026).
+- [It\'s FOSS: testing local LLMs without a GPU](https://itsfoss.com/testing-local-llms-without-gpu) — independent CPU-only speed tests on an i5 laptop, published 15 May 2026 (read on 23 December 2026).
+- [dev.to: five small LLMs on a weak i5 PC](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — independent LM Studio tests on an i5-10400 with single-channel DDR4, published 15 June 2026 (read on 23 December 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — llama.cpp speed tests on an i7-1265U laptop, published 19 March 2026 (read on 23 December 2026).
+- [Qiita: small models on an i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — Ollama tests including thinking-mode and Japanese results, published 20 March 2026 (read on 23 December 2026).
+- [Ollama documentation: thinking](https://docs.ollama.com/capabilities/thinking) — the `think` API parameter and thinking-capable models (read on 23 December 2026).
+- [Qwen3-1.7B model card](https://huggingface.co/Qwen/Qwen3-1.7B) — thinking default, `/no_think`, recommended sampling settings, 100+ languages (read on 23 December 2026).
+- [Llama 3.2 3B Instruct model card](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — officially supported languages (read on 23 December 2026).
+- [BitNet b1.58 2B4T model card](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — memory, CPU decoding latency, licence and bitnet.cpp requirement (developer-reported) (read on 23 December 2026).
+- [LM Studio system requirements](https://lmstudio.ai/docs/app/system-requirements) — AVX2, RAM and VRAM recommendations (read on 23 December 2026).
+- [Google blog: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — announcement dated 2 April 2026; E2B and E4B described as effective 2B and 4B parameter models (read on 23 December 2026).
+- The limit is free RAM for the file plus context. Ollama lists about 5.2 GB for Qwen3 8B, 9.3 GB for Qwen3 14B and 20 GB for Qwen3 32B, so a rough rule is 0.65 GB per billion parameters at Q4. A 32 GB PC can hold Qwen3 32B, but the bandwidth ceiling on dual-channel DDR5-5600 is about 4.5 tok/s (89.6 
+- What are the minimum specs for running a local LLM on an old PC?
+- RAM sets the model size and the CPU sets the speed. Using the Ollama file sizes on this page, about 2 GB of free RAM holds Qwen3 0.6B (523 MB) plus nomic-embed-text (274 MB) for simple RAG, 4 GB holds Qwen3 1.7B (1.4 GB), 8 GB holds Phi-4-mini (2.5 GB) or Qwen3 4B (2.5 GB), and 16 GB holds Qwen3 8B 
+- Does thinking mode slow down Qwen3 on a low-end PC?
+- It can, because a thinking model generates reasoning tokens before the final answer, and on a CPU every token costs time. In a Qiita test on an Intel i3-14100T with Ollama v0.18.2 (20 March 2026), Qwen3.5 0.8B ran at about 12–15 tok/s but used 188 tokens to produce the one-word answer "Paris" and ti
+- Do these small models work well in Japanese, Korean or German?
+- It depends on the model, so check its model card. The Qwen3-1.7B card lists 100+ languages and dialects; the Phi-4-mini card lists Japanese, Korean and German among its supported languages; the Llama 3.2 card officially supports eight languages (English, German, French, Italian, Portuguese, Hindi, S
+- Can a 1-bit model like BitNet run on a low-end CPU?
+- Microsoft\'s BitNet b1.58 2B4T model card reports about 0.4 GB of non-embedding memory and a CPU decoding latency of 29 ms (developer-reported), under an MIT licence with a 4096-token maximum sequence length. The card states that the efficiency gains need the dedicated bitnet.cpp runtime and do not 
+- Can I use LM Studio instead of Ollama on an old PC?
+- Yes, if the machine meets its requirements. LM Studio\'s system requirements list a CPU with AVX2 for Windows x64 and recommend 16 GB of RAM or more and 4 GB of VRAM; on macOS, 8 GB of RAM works with smaller models (read on 23 December 2026). LM Studio offers a graphical interface instead of the com
+- **Las pruebas independientes dan cifras más bajas:** tres informes independientes (It\'s FOSS, dev.to, ASCII.jp; detalles en la sección de velocidades) midieron 6,9 tok/s con Phi 4 Mini en un portátil i5 y 14,5 tok/s con Phi-3 Mini en un i7-1265U, así que trata las estimaciones de arriba como techos
+- Los modelos más rápidos sacrifican calidad por velocidad, y los ajustes de muestreo pueden recuperar parte de esa pérdida. En lugar de fijar una temperature baja, parte de la ficha del modelo: la ficha de Qwen3-1.7B recomienda temperature 0,7 en modo sin razonamiento y 0,6 en modo de razonamiento, y
+- **Desactiva el modo de razonamiento (thinking) si buscas velocidad:** la biblioteca de Ollama etiqueta Qwen3, Qwen3.5 y Gemma 4 como modelos "thinking", que escriben tokens de razonamiento antes de la respuesta, y eso cuesta tiempo con 10–30 tok/s. La ficha de Qwen3 indica que el razonamiento viene 
+- **Informes independientes, no mediciones de PromptQuorum (leídos el 23 de diciembre de 2026):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu), 15 de mayo de 2026: en un portátil Intel i5 con unos 12 GB de RAM y Ollama, Qwen3 0.6B alcanzó unos 34–36 tok/s, Gemma 4 E2B unos 9,9 tok/s y Phi 4 Mini 3.8B unos 6,9 tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm), 15 de junio de 2026: en un i5-10400 con 16 GB de DDR4 monocanal y LM Studio, Qwen3 0.6B alcanzó unos 20 tok/s y DeepSeek-R1-Distill 1.5B unos 10,4 tok/s; el autor señala el ancho de b
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/), 19 de marzo de 2026: en un portátil i7-1265U con 32 GB de RAM y llama.cpp (llama-bench, Q4_K_M), Phi-3 Mini 3.8B promedió 14,54 tok/s y Mistral 7B 7,70 tok/s.
+- Estos informes midieron velocidades inferiores a las estimaciones de arriba para los modelos más grandes (por ejemplo 6,9 tok/s con Phi 4 Mini frente a la estimación de 15–25 tok/s). Las estimaciones de PromptQuorum son techos, y un equipo con memoria monocanal o más antigua queda por debajo.
+- El límite es la RAM libre para el archivo más el contexto. Ollama lista unos 5.2 GB para Qwen3 8B, 9.3 GB para Qwen3 14B y 20 GB para Qwen3 32B, así que una regla aproximada es 0.65 GB por cada mil millones de parámetros en Q4. Un PC con 32 GB puede alojar Qwen3 32B, pero el techo de ancho de banda 
+- ¿Cuáles son las especificaciones mínimas para ejecutar un LLM local en un PC antiguo?
+- La RAM fija el tamaño del modelo y la CPU fija la velocidad. Con los tamaños de archivo de Ollama de esta página, unos 2 GB de RAM libres bastan para Qwen3 0.6B (523 MB) más nomic-embed-text (274 MB) en un RAG sencillo, 4 GB para Qwen3 1.7B (1,4 GB), 8 GB para Phi-4-mini (2,5 GB) o Qwen3 4B (2,5 GB)
+- ¿El modo de razonamiento (thinking) ralentiza Qwen3 en un PC de gama baja?
+- Puede hacerlo, porque un modelo con razonamiento genera tokens de razonamiento antes de la respuesta final y en una CPU cada token cuesta tiempo. En una prueba de Qiita con un Intel i3-14100T y Ollama v0.18.2 (20 de marzo de 2026), Qwen3.5 0.8B funcionó a unos 12–15 tok/s, pero gastó 188 tokens para
+- ¿Funcionan bien estos modelos pequeños en español?
+- Depende del modelo, así que revisa su ficha. La ficha de Qwen3-1.7B indica más de 100 idiomas y dialectos; la de Phi-4-mini incluye español, japonés, coreano y alemán entre sus idiomas admitidos; la de Llama 3.2 admite oficialmente ocho idiomas (inglés, alemán, francés, italiano, portugués, hindi, e
+- ¿Puede un modelo de 1 bit como BitNet funcionar en una CPU modesta?
+- La ficha de BitNet b1.58 2B4T de Microsoft indica unos 0,4 GB de memoria sin contar los embeddings y una latencia de decodificación en CPU de 29 ms (cifras del propio desarrollador), con licencia MIT y una longitud máxima de secuencia de 4096 tokens. La ficha precisa que la ganancia de eficiencia re
+- ¿Puedo usar LM Studio en lugar de Ollama en un PC antiguo?
+- Sí, si el equipo cumple sus requisitos. Los requisitos de sistema de LM Studio indican, para Windows x64, una CPU con AVX2, y recomiendan 16 GB de RAM o más y 4 GB de VRAM; en macOS, 8 GB de RAM sirven para modelos pequeños (leídos el 23 de diciembre de 2026). LM Studio ofrece una interfaz gráfica e
+- [Ficha del modelo Phi-4 Mini](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. Resultados de benchmark reportados por el desarrollador; lanzado en 2025 (leído el 23 de diciembre de 2026).
+- [Biblioteca de Ollama: Qwen3](https://ollama.com/library/qwen3) — tamaños de archivo y longitudes de contexto de qwen3:0.6b, 1.7b, 4b y 8b (leído el 23 de diciembre de 2026).
+- [Biblioteca de Ollama: Qwen3.5](https://ollama.com/library/qwen3.5) — tamaños de archivo de qwen3.5:0.8b, 2b y 4b (leído el 23 de diciembre de 2026).
+- [Biblioteca de Ollama: Gemma 4](https://ollama.com/library/gemma4) — tamaño de descarga de gemma4:e2b y contexto de 128K (leído el 23 de diciembre de 2026).
+- [Biblioteca de Ollama: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB, contexto de 128K (leído el 23 de diciembre de 2026).
+- [Biblioteca de Ollama: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — modelo de embeddings de 274 MB, ventana de contexto de 2K (leído el 23 de diciembre de 2026).
+- [Documentación de Ollama: soporte de GPU](https://docs.ollama.com/gpu) — Vulkan, ROCm y variables de selección de GPU, incluida OLLAMA_VULKAN (leído el 23 de diciembre de 2026).
+- [Documentación de Ollama: preguntas frecuentes](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE y `ollama ps` (leído el 23 de diciembre de 2026).
+- [Especificaciones del procesador Intel N100](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — un canal de memoria; DDR4-3200, DDR5-4800, LPDDR5-4800 (leído el 23 de diciembre de 2026).
+- [Documentación de compilación de llama.cpp](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — backends de CPU y opciones de compilación (leído el 23 de diciembre de 2026).
+- [It\'s FOSS: LLM locales sin GPU](https://itsfoss.com/testing-local-llms-without-gpu) — pruebas de velocidad independientes solo con CPU en un portátil i5, publicadas el 15 de mayo de 2026 (leído el 23 de diciembre de 2026).
+- [dev.to: cinco LLM pequeños en un PC i5 modesto](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — pruebas independientes con LM Studio en un i5-10400 con DDR4 monocanal, publicadas el 15 de junio de 2026 (leído el 23 de diciembre de 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — pruebas de velocidad con llama.cpp en un portátil i7-1265U, publicadas el 19 de marzo de 2026 (leído el 23 de diciembre de 2026).
+- [Qiita: modelos pequeños en un i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — pruebas con Ollama, incluidos resultados del modo de razonamiento y en japonés, publicadas el 20 de marzo de 2026 (leído el 23 de diciembre de 2026).
+- [Documentación de Ollama: thinking](https://docs.ollama.com/capabilities/thinking) — el parámetro `think` de la API y los modelos con razonamiento (leído el 23 de diciembre de 2026).
+- [Ficha del modelo Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) — razonamiento activado por defecto, `/no_think`, ajustes de muestreo recomendados, más de 100 idiomas (leído el 23 de diciembre de 2026).
+- [Ficha del modelo Llama 3.2 3B Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — idiomas admitidos oficialmente (leído el 23 de diciembre de 2026).
+- [Ficha del modelo BitNet b1.58 2B4T](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — memoria, latencia de decodificación en CPU, licencia y requisito de bitnet.cpp (datos del desarrollador) (leído el 23 de diciembre de 2026).
+- [Requisitos de sistema de LM Studio](https://lmstudio.ai/docs/app/system-requirements) — recomendaciones de AVX2, RAM y VRAM (leído el 23 de diciembre de 2026).
+- [Blog de Google: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — anuncio del 2 de abril de 2026; E2B y E4B descritos como modelos de 2B y 4B parámetros efectivos (leído el 23 de diciembre de 2026).
+- El límite es la RAM libre para el archivo más el contexto. Ollama lista unos 5.2 GB para Qwen3 8B, 9.3 GB para Qwen3 14B y 20 GB para Qwen3 32B, así que una regla aproximada es 0.65 GB por cada mil millones de parámetros en Q4. Un PC con 32 GB puede alojar Qwen3 32B, pero el techo de ancho de banda 
+- ¿Cuáles son las especificaciones mínimas para ejecutar un LLM local en un PC antiguo?
+- La RAM fija el tamaño del modelo y la CPU fija la velocidad. Con los tamaños de archivo de Ollama de esta página, unos 2 GB de RAM libres bastan para Qwen3 0.6B (523 MB) más nomic-embed-text (274 MB) en un RAG sencillo, 4 GB para Qwen3 1.7B (1,4 GB), 8 GB para Phi-4-mini (2,5 GB) o Qwen3 4B (2,5 GB)
+- ¿El modo de razonamiento (thinking) ralentiza Qwen3 en un PC de gama baja?
+- Puede hacerlo, porque un modelo con razonamiento genera tokens de razonamiento antes de la respuesta final y en una CPU cada token cuesta tiempo. En una prueba de Qiita con un Intel i3-14100T y Ollama v0.18.2 (20 de marzo de 2026), Qwen3.5 0.8B funcionó a unos 12–15 tok/s, pero gastó 188 tokens para
+- ¿Funcionan bien estos modelos pequeños en español?
+- Depende del modelo, así que revisa su ficha. La ficha de Qwen3-1.7B indica más de 100 idiomas y dialectos; la de Phi-4-mini incluye español, japonés, coreano y alemán entre sus idiomas admitidos; la de Llama 3.2 admite oficialmente ocho idiomas (inglés, alemán, francés, italiano, portugués, hindi, e
+- ¿Puede un modelo de 1 bit como BitNet funcionar en una CPU modesta?
+- La ficha de BitNet b1.58 2B4T de Microsoft indica unos 0,4 GB de memoria sin contar los embeddings y una latencia de decodificación en CPU de 29 ms (cifras del propio desarrollador), con licencia MIT y una longitud máxima de secuencia de 4096 tokens. La ficha precisa que la ganancia de eficiencia re
+- ¿Puedo usar LM Studio en lugar de Ollama en un PC antiguo?
+- Sí, si el equipo cumple sus requisitos. Los requisitos de sistema de LM Studio indican, para Windows x64, una CPU con AVX2, y recomiendan 16 GB de RAM o más y 4 GB de VRAM; en macOS, 8 GB de RAM sirven para modelos pequeños (leídos el 23 de diciembre de 2026). LM Studio ofrece una interfaz gráfica e
+- **الاختبارات المستقلة تعطي أرقاماً أقل:** قاست ثلاثة تقارير مستقلة (It\'s FOSS وdev.to وASCII.jp؛ التفاصيل في قسم السرعات) سرعة 6.9 tok/s لنموذج Phi 4 Mini على حاسوب محمول بمعالج i5، و14.5 tok/s لنموذج Phi-3 Mini على معالج i7-1265U؛ لذا اعتبر التقديرات أعلاه سقوفاً واقرأ رقمك الفعلي من `--verbose`.
+- تضحّي النماذج الأسرع بالجودة مقابل السرعة، ويمكن لإعدادات أخذ العينات أن تستعيد جزءاً من هذه الخسارة. بدلاً من تثبيت temperature منخفض، ابدأ من بطاقة النموذج: توصي بطاقة Qwen3-1.7B بقيمة temperature تساوي 0.7 في وضع عدم التفكير و0.6 في وضع التفكير، وتحذّر من أن فك الترميز الجشع (greedy decoding) قد 
+- **عطّل وضع التفكير (thinking) إذا كانت السرعة هدفك:** تصنّف مكتبة Ollama نماذج Qwen3 وQwen3.5 وGemma 4 بوسم "thinking"، وهذه النماذج تكتب رموز تفكير قبل الإجابة، وهذا يكلّف وقتاً عند سرعة 10–30 tok/s. تذكر بطاقة Qwen3 أن التفكير مفعّل افتراضياً وأن إضافة `/no_think` في الرسالة تعطّله. وفي واجهة Olla
+- **تقارير مستقلة وليست قياسات من PromptQuorum (قُرئت في 23 ديسمبر 2026):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu)، 15 مايو 2026: على حاسوب محمول بمعالج Intel i5 وذاكرة نحو 12 GB مع Ollama، بلغ Qwen3 0.6B نحو 34–36 tok/s وGemma 4 E2B نحو 9.9 tok/s وPhi 4 Mini 3.8B نحو 6.9 tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm)، 15 يونيو 2026: على معالج i5-10400 مع ذاكرة DDR4 أحادية القناة بسعة 16 GB وبرنامج LM Studio، بلغ Qwen3 0.6B نحو 20 tok/s وDeepSeek-R1-Distill 1.5B نحو 10.4 tok/s؛ ويذكر الكاتب أن عرض ن
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/)، 19 مارس 2026: على حاسوب محمول بمعالج i7-1265U وذاكرة 32 GB مع llama.cpp (llama-bench وQ4_K_M)، بلغ متوسط Phi-3 Mini 3.8B نحو 14.54 tok/s وMistral 7B نحو 7.70 tok/s.
+- سجّلت هذه التقارير سرعات أقل من التقديرات أعلاه للنماذج الأكبر (مثلاً 6.9 tok/s لـ Phi 4 Mini مقابل تقدير 15–25 tok/s). تقديرات PromptQuorum سقوف قصوى، والجهاز بذاكرة أحادية القناة أو أقدم يقع دونها.
+- الحد هو الرام الحرة لاستيعاب الملف مع السياق. يدرج Ollama نحو 5.2 GB لـ Qwen3 8B، و9.3 GB لـ Qwen3 14B، و20 GB لـ Qwen3 32B، فالقاعدة التقريبية 0.65 GB لكل مليار معامل بصيغة Q4. يستطيع كمبيوتر بذاكرة 32 جيجابايت استيعاب Qwen3 32B، لكن سقف عرض النطاق على DDR5-5600 ثنائية القناة نحو 4.5 tok/s (89.6 GB
+- ما الحد الأدنى من المواصفات لتشغيل LLM محلي على حاسوب قديم؟
+- تحدد الذاكرة RAM حجم النموذج، ويحدد المعالج السرعة. بحسب أحجام ملفات Ollama في هذه الصفحة: يكفي نحو 2 GB من الذاكرة الحرة لـ Qwen3 0.6B (523 MB) مع nomic-embed-text (274 MB) في RAG بسيط، و4 GB لـ Qwen3 1.7B (1.4 GB)، و8 GB لـ Phi-4-mini (2.5 GB) أو Qwen3 4B (2.5 GB)، و16 GB لـ Qwen3 8B (5.2 GB)، مع 
+- هل يبطئ وضع التفكير نموذج Qwen3 على حاسوب ضعيف؟
+- قد يفعل، لأن نموذج التفكير يولّد رموز تفكير قبل الإجابة النهائية، وكل رمز على المعالج يكلّف وقتاً. في اختبار على Qiita باستخدام Intel i3-14100T وOllama v0.18.2 (20 مارس 2026)، عمل Qwen3.5 0.8B بنحو 12–15 tok/s، لكنه استهلك 188 رمزاً لإنتاج الإجابة ذات الكلمة الواحدة "Paris" وتجاوز مهلة 300 ثانية في 
+- هل تعمل هذه النماذج الصغيرة جيداً باللغة العربية؟
+- يختلف ذلك من نموذج إلى آخر، فراجع بطاقته. تذكر بطاقة Qwen3-1.7B أكثر من 100 لغة ولهجة؛ وتدرج بطاقة Phi-4-mini العربية واليابانية والكورية والألمانية بين لغاتها المدعومة؛ أما بطاقة Llama 3.2 فتدعم رسمياً ثماني لغات (الإنجليزية والألمانية والفرنسية والإيطالية والبرتغالية والهندية والإسبانية والتايلاند
+- هل يعمل نموذج 1-بت مثل BitNet على معالج ضعيف؟
+- تذكر بطاقة BitNet b1.58 2B4T من Microsoft نحو 0.4 GB من الذاكرة دون التضمينات (embeddings) وزمن فك ترميز على المعالج قدره 29 ms (أرقام أعلنها المطوّر)، بترخيص MIT وبطول تسلسل أقصى 4096 رمزاً. وتوضح البطاقة أن مكاسب الكفاءة تتطلب بيئة التشغيل المخصصة bitnet.cpp ولا تأتي من مكتبة transformers القياسية
+- هل يمكنني استخدام LM Studio بدلاً من Ollama على حاسوب قديم؟
+- نعم، إذا استوفى الجهاز متطلباته. تذكر متطلبات نظام LM Studio لنظام Windows x64 معالجاً يدعم AVX2 وتوصي بذاكرة 16 GB أو أكثر وبـ 4 GB من VRAM؛ وعلى macOS يمكن تشغيل النماذج الصغيرة بذاكرة 8 GB (قُرئت في 23 ديسمبر 2026). يوفّر LM Studio واجهة رسومية بدلاً من سطر الأوامر. واستخدم اختبار dev.to المستقل 
+- [بطاقة نموذج Phi-4 Mini](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. نتائج اختبارات أبلغ عنها المطوّر؛ أُطلق في 2025 (قُرئ في 23 ديسمبر 2026).
+- [مكتبة Ollama: Qwen3](https://ollama.com/library/qwen3) — أحجام الملفات وأطوال السياق لـ qwen3:0.6b و1.7b و4b و8b (قُرئ في 23 ديسمبر 2026).
+- [مكتبة Ollama: Qwen3.5](https://ollama.com/library/qwen3.5) — أحجام الملفات لـ qwen3.5:0.8b و2b و4b (قُرئ في 23 ديسمبر 2026).
+- [مكتبة Ollama: Gemma 4](https://ollama.com/library/gemma4) — حجم تنزيل gemma4:e2b وسياق 128K (قُرئ في 23 ديسمبر 2026).
+- [مكتبة Ollama: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB، سياق 128K (قُرئ في 23 ديسمبر 2026).
+- [مكتبة Ollama: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — نموذج تضمين بحجم 274 MB ونافذة سياق 2K (قُرئ في 23 ديسمبر 2026).
+- [توثيق Ollama: دعم GPU](https://docs.ollama.com/gpu) — Vulkan وROCm ومتغيرات اختيار GPU ومنها OLLAMA_VULKAN (قُرئ في 23 ديسمبر 2026).
+- [توثيق Ollama: الأسئلة الشائعة](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH وOLLAMA_KV_CACHE_TYPE وOLLAMA_FLASH_ATTENTION وOLLAMA_KEEP_ALIVE والأمر `ollama ps` (قُرئ في 23 ديسمبر 2026).
+- [مواصفات معالج Intel N100](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — قناة ذاكرة واحدة؛ DDR4-3200 وDDR5-4800 وLPDDR5-4800 (قُرئ في 23 ديسمبر 2026).
+- [توثيق بناء llama.cpp](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — واجهات CPU الخلفية وخيارات البناء (قُرئ في 23 ديسمبر 2026).
+- [It\'s FOSS: تجربة نماذج LLM المحلية بلا GPU](https://itsfoss.com/testing-local-llms-without-gpu) — اختبارات سرعة مستقلة على المعالج فقط في حاسوب محمول i5، نُشرت في 15 مايو 2026 (قُرئ في 23 ديسمبر 2026).
+- [dev.to: خمسة نماذج LLM صغيرة على حاسوب i5 ضعيف](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — اختبارات مستقلة بـ LM Studio على معالج i5-10400 مع DDR4 أحادية القناة، نُشرت في 15 يونيو 2026 (قُرئ في 23 ديسمبر 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — اختبارات سرعة بـ llama.cpp على حاسوب محمول i7-1265U، نُشرت في 19 مارس 2026 (قُرئ في 23 ديسمبر 2026).
+- [Qiita: نماذج صغيرة على i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — اختبارات Ollama تشمل نتائج وضع التفكير واللغة اليابانية، نُشرت في 20 مارس 2026 (قُرئ في 23 ديسمبر 2026).
+- [وثائق Ollama: thinking](https://docs.ollama.com/capabilities/thinking) — معامل `think` في الواجهة البرمجية والنماذج القادرة على التفكير (قُرئ في 23 ديسمبر 2026).
+- [بطاقة نموذج Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) — التفكير مفعّل افتراضياً و`/no_think` وإعدادات أخذ العينات الموصى بها وأكثر من 100 لغة (قُرئ في 23 ديسمبر 2026).
+- [بطاقة نموذج Llama 3.2 3B Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — اللغات المدعومة رسمياً (قُرئ في 23 ديسمبر 2026).
+- [بطاقة نموذج BitNet b1.58 2B4T](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — الذاكرة وزمن فك الترميز على المعالج والترخيص ومتطلب bitnet.cpp (بيانات أعلنها المطوّر) (قُرئ في 23 ديسمبر 2026).
+- [متطلبات نظام LM Studio](https://lmstudio.ai/docs/app/system-requirements) — توصيات AVX2 والذاكرة وVRAM (قُرئ في 23 ديسمبر 2026).
+- [مدونة Google: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — إعلان بتاريخ 2 أبريل 2026؛ يوصف E2B وE4B بأنهما نموذجان بـ 2B و4B من المعاملات الفعالة (قُرئ في 23 ديسمبر 2026).
+- الحد هو الرام الحرة لاستيعاب الملف مع السياق. يدرج Ollama نحو 5.2 GB لـ Qwen3 8B، و9.3 GB لـ Qwen3 14B، و20 GB لـ Qwen3 32B، فالقاعدة التقريبية 0.65 GB لكل مليار معامل بصيغة Q4. يستطيع كمبيوتر بذاكرة 32 جيجابايت استيعاب Qwen3 32B، لكن سقف عرض النطاق على DDR5-5600 ثنائية القناة نحو 4.5 tok/s (89.6 GB
+- ما الحد الأدنى من المواصفات لتشغيل LLM محلي على حاسوب قديم؟
+- تحدد الذاكرة RAM حجم النموذج، ويحدد المعالج السرعة. بحسب أحجام ملفات Ollama في هذه الصفحة: يكفي نحو 2 GB من الذاكرة الحرة لـ Qwen3 0.6B (523 MB) مع nomic-embed-text (274 MB) في RAG بسيط، و4 GB لـ Qwen3 1.7B (1.4 GB)، و8 GB لـ Phi-4-mini (2.5 GB) أو Qwen3 4B (2.5 GB)، و16 GB لـ Qwen3 8B (5.2 GB)، مع 
+- هل يبطئ وضع التفكير نموذج Qwen3 على حاسوب ضعيف؟
+- قد يفعل، لأن نموذج التفكير يولّد رموز تفكير قبل الإجابة النهائية، وكل رمز على المعالج يكلّف وقتاً. في اختبار على Qiita باستخدام Intel i3-14100T وOllama v0.18.2 (20 مارس 2026)، عمل Qwen3.5 0.8B بنحو 12–15 tok/s، لكنه استهلك 188 رمزاً لإنتاج الإجابة ذات الكلمة الواحدة "Paris" وتجاوز مهلة 300 ثانية في 
+- هل تعمل هذه النماذج الصغيرة جيداً باللغة العربية؟
+- يختلف ذلك من نموذج إلى آخر، فراجع بطاقته. تذكر بطاقة Qwen3-1.7B أكثر من 100 لغة ولهجة؛ وتدرج بطاقة Phi-4-mini العربية واليابانية والكورية والألمانية بين لغاتها المدعومة؛ أما بطاقة Llama 3.2 فتدعم رسمياً ثماني لغات (الإنجليزية والألمانية والفرنسية والإيطالية والبرتغالية والهندية والإسبانية والتايلاند
+- هل يعمل نموذج 1-بت مثل BitNet على معالج ضعيف؟
+- تذكر بطاقة BitNet b1.58 2B4T من Microsoft نحو 0.4 GB من الذاكرة دون التضمينات (embeddings) وزمن فك ترميز على المعالج قدره 29 ms (أرقام أعلنها المطوّر)، بترخيص MIT وبطول تسلسل أقصى 4096 رمزاً. وتوضح البطاقة أن مكاسب الكفاءة تتطلب بيئة التشغيل المخصصة bitnet.cpp ولا تأتي من مكتبة transformers القياسية
+- هل يمكنني استخدام LM Studio بدلاً من Ollama على حاسوب قديم؟
+- نعم، إذا استوفى الجهاز متطلباته. تذكر متطلبات نظام LM Studio لنظام Windows x64 معالجاً يدعم AVX2 وتوصي بذاكرة 16 GB أو أكثر وبـ 4 GB من VRAM؛ وعلى macOS يمكن تشغيل النماذج الصغيرة بذاكرة 8 GB (قُرئت في 23 ديسمبر 2026). يوفّر LM Studio واجهة رسومية بدلاً من سطر الأوامر. واستخدم اختبار dev.to المستقل 
+- **Testes independentes mostram números menores:** três relatos independentes (It\'s FOSS, dev.to, ASCII.jp; detalhes na seção de velocidades) mediram 6,9 tok/s com o Phi 4 Mini em um notebook i5 e 14,5 tok/s com o Phi-3 Mini em um i7-1265U; trate as estimativas acima como tetos e leia o seu número r
+- Modelos mais rápidos trocam qualidade por velocidade, e os ajustes de amostragem podem recuperar parte dessa perda. Em vez de fixar uma temperature baixa, parta do model card: o card do Qwen3-1.7B recomenda temperature 0,7 no modo sem raciocínio e 0,6 no modo de raciocínio, e alerta que a decodifica
+- **Desative o modo de raciocínio (thinking) se velocidade é o objetivo:** a biblioteca do Ollama marca Qwen3, Qwen3.5 e Gemma 4 como modelos "thinking", que escrevem tokens de raciocínio antes da resposta, e isso custa tempo a 10–30 tok/s. O model card do Qwen3 informa que o raciocínio vem ativado po
+- **Relatos independentes, não medições da PromptQuorum (lidos em 23 de dezembro de 2026):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu), 15 de maio de 2026: em um notebook Intel i5 com cerca de 12 GB de RAM e Ollama, o Qwen3 0.6B chegou a cerca de 34–36 tok/s, o Gemma 4 E2B a cerca de 9,9 tok/s e o Phi 4 Mini 3.8B a cerca de 6,9 tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm), 15 de junho de 2026: em um i5-10400 com 16 GB de DDR4 de canal único e LM Studio, o Qwen3 0.6B chegou a cerca de 20 tok/s e o DeepSeek-R1-Distill 1.5B a cerca de 10,4 tok/s; o autor a
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/), 19 de março de 2026: em um notebook i7-1265U com 32 GB de RAM e llama.cpp (llama-bench, Q4_K_M), o Phi-3 Mini 3.8B teve média de 14,54 tok/s e o Mistral 7B de 7,70 tok/s.
+- Esses relatos mediram velocidades menores que as estimativas acima para os modelos maiores (por exemplo, 6,9 tok/s com o Phi 4 Mini contra a estimativa de 15–25 tok/s). As estimativas da PromptQuorum são tetos, e uma máquina com memória de canal único ou mais antiga fica abaixo deles.
+- O limite é a RAM livre para o arquivo mais o contexto. O Ollama lista cerca de 5.2 GB para o Qwen3 8B, 9.3 GB para o Qwen3 14B e 20 GB para o Qwen3 32B, então uma regra aproximada é 0.65 GB por bilhão de parâmetros em Q4. Um PC de 32 GB consegue manter o Qwen3 32B, mas o teto de largura de banda com
+- Quais são as especificações mínimas para rodar um LLM local em um PC antigo?
+- A RAM define o tamanho do modelo e a CPU define a velocidade. Pelos tamanhos de arquivo do Ollama nesta página, cerca de 2 GB de RAM livres comportam o Qwen3 0.6B (523 MB) mais o nomic-embed-text (274 MB) em um RAG simples, 4 GB comportam o Qwen3 1.7B (1,4 GB), 8 GB comportam o Phi-4-mini (2,5 GB) o
+- O modo de raciocínio (thinking) deixa o Qwen3 mais lento em um PC fraco?
+- Pode deixar, porque um modelo com raciocínio gera tokens de raciocínio antes da resposta final, e em uma CPU cada token custa tempo. Em um teste do Qiita com um Intel i3-14100T e Ollama v0.18.2 (20 de março de 2026), o Qwen3.5 0.8B rodou a cerca de 12–15 tok/s, mas gastou 188 tokens para produzir a 
+- Esses modelos pequenos funcionam bem em português?
+- Depende do modelo, então confira o model card. O card do Qwen3-1.7B cita mais de 100 idiomas e dialetos; o do Phi-4-mini inclui português, japonês, coreano e alemão entre os idiomas suportados; o do Llama 3.2 suporta oficialmente oito idiomas (inglês, alemão, francês, italiano, português, hindi, esp
+- Um modelo de 1 bit como o BitNet roda em uma CPU fraca?
+- O model card do BitNet b1.58 2B4T, da Microsoft, informa cerca de 0,4 GB de memória sem os embeddings e latência de decodificação em CPU de 29 ms (números do próprio desenvolvedor), com licença MIT e comprimento máximo de sequência de 4096 tokens. O card esclarece que o ganho de eficiência exige o a
+- Posso usar o LM Studio em vez do Ollama em um PC antigo?
+- Sim, se a máquina atender aos requisitos. Os requisitos de sistema do LM Studio listam, para Windows x64, uma CPU com AVX2 e recomendam 16 GB de RAM ou mais e 4 GB de VRAM; no macOS, 8 GB de RAM servem para modelos pequenos (lidos em 23 de dezembro de 2026). O LM Studio oferece interface gráfica em 
+- [Model Card do Phi-4 Mini](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. Resultados de benchmark informados pelo desenvolvedor; lançado em 2025 (lido em 23 de dezembro de 2026).
+- [Biblioteca do Ollama: Qwen3](https://ollama.com/library/qwen3) — tamanhos de arquivo e comprimentos de contexto do qwen3:0.6b, 1.7b, 4b e 8b (lido em 23 de dezembro de 2026).
+- [Biblioteca do Ollama: Qwen3.5](https://ollama.com/library/qwen3.5) — tamanhos de arquivo do qwen3.5:0.8b, 2b e 4b (lido em 23 de dezembro de 2026).
+- [Biblioteca do Ollama: Gemma 4](https://ollama.com/library/gemma4) — tamanho do download do gemma4:e2b e contexto de 128K (lido em 23 de dezembro de 2026).
+- [Biblioteca do Ollama: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB, contexto de 128K (lido em 23 de dezembro de 2026).
+- [Biblioteca do Ollama: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — modelo de embeddings de 274 MB, janela de contexto de 2K (lido em 23 de dezembro de 2026).
+- [Documentação do Ollama: suporte a GPU](https://docs.ollama.com/gpu) — Vulkan, ROCm e variáveis de seleção de GPU, incluindo OLLAMA_VULKAN (lido em 23 de dezembro de 2026).
+- [Documentação do Ollama: FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE e `ollama ps` (lido em 23 de dezembro de 2026).
+- [Especificações do processador Intel N100](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — um canal de memória; DDR4-3200, DDR5-4800, LPDDR5-4800 (lido em 23 de dezembro de 2026).
+- [Documentação de build do llama.cpp](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — backends de CPU e opções de build (lido em 23 de dezembro de 2026).
+- [It\'s FOSS: LLMs locais sem GPU](https://itsfoss.com/testing-local-llms-without-gpu) — testes de velocidade independentes só com CPU em um notebook i5, publicados em 15 de maio de 2026 (lido em 23 de dezembro de 2026).
+- [dev.to: cinco LLMs pequenos em um PC i5 fraco](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — testes independentes com LM Studio em um i5-10400 com DDR4 de canal único, publicados em 15 de junho de 2026 (lido em 23 de dezembro de 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — testes de velocidade com llama.cpp em um notebook i7-1265U, publicados em 19 de março de 2026 (lido em 23 de dezembro de 2026).
+- [Qiita: modelos pequenos em um i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — testes com Ollama, incluindo resultados do modo de raciocínio e em japonês, publicados em 20 de março de 2026 (lido em 23 de dezembro de 2026).
+- [Documentação do Ollama: thinking](https://docs.ollama.com/capabilities/thinking) — o parâmetro `think` da API e os modelos com raciocínio (lido em 23 de dezembro de 2026).
+- [Model card do Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) — raciocínio ativado por padrão, `/no_think`, ajustes de amostragem recomendados, mais de 100 idiomas (lido em 23 de dezembro de 2026).
+- [Model card do Llama 3.2 3B Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — idiomas oficialmente suportados (lido em 23 de dezembro de 2026).
+- [Model card do BitNet b1.58 2B4T](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — memória, latência de decodificação em CPU, licença e requisito do bitnet.cpp (dados do desenvolvedor) (lido em 23 de dezembro de 2026).
+- [Requisitos de sistema do LM Studio](https://lmstudio.ai/docs/app/system-requirements) — recomendações de AVX2, RAM e VRAM (lido em 23 de dezembro de 2026).
+- [Blog do Google: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — anúncio de 2 de abril de 2026; E2B e E4B descritos como modelos de 2B e 4B parâmetros efetivos (lido em 23 de dezembro de 2026).
+- O limite é a RAM livre para o arquivo mais o contexto. O Ollama lista cerca de 5.2 GB para o Qwen3 8B, 9.3 GB para o Qwen3 14B e 20 GB para o Qwen3 32B, então uma regra aproximada é 0.65 GB por bilhão de parâmetros em Q4. Um PC de 32 GB consegue manter o Qwen3 32B, mas o teto de largura de banda com
+- Quais são as especificações mínimas para rodar um LLM local em um PC antigo?
+- A RAM define o tamanho do modelo e a CPU define a velocidade. Pelos tamanhos de arquivo do Ollama nesta página, cerca de 2 GB de RAM livres comportam o Qwen3 0.6B (523 MB) mais o nomic-embed-text (274 MB) em um RAG simples, 4 GB comportam o Qwen3 1.7B (1,4 GB), 8 GB comportam o Phi-4-mini (2,5 GB) o
+- O modo de raciocínio (thinking) deixa o Qwen3 mais lento em um PC fraco?
+- Pode deixar, porque um modelo com raciocínio gera tokens de raciocínio antes da resposta final, e em uma CPU cada token custa tempo. Em um teste do Qiita com um Intel i3-14100T e Ollama v0.18.2 (20 de março de 2026), o Qwen3.5 0.8B rodou a cerca de 12–15 tok/s, mas gastou 188 tokens para produzir a 
+- Esses modelos pequenos funcionam bem em português?
+- Depende do modelo, então confira o model card. O card do Qwen3-1.7B cita mais de 100 idiomas e dialetos; o do Phi-4-mini inclui português, japonês, coreano e alemão entre os idiomas suportados; o do Llama 3.2 suporta oficialmente oito idiomas (inglês, alemão, francês, italiano, português, hindi, esp
+- Um modelo de 1 bit como o BitNet roda em uma CPU fraca?
+- O model card do BitNet b1.58 2B4T, da Microsoft, informa cerca de 0,4 GB de memória sem os embeddings e latência de decodificação em CPU de 29 ms (números do próprio desenvolvedor), com licença MIT e comprimento máximo de sequência de 4096 tokens. O card esclarece que o ganho de eficiência exige o a
+- Posso usar o LM Studio em vez do Ollama em um PC antigo?
+- Sim, se a máquina atender aos requisitos. Os requisitos de sistema do LM Studio listam, para Windows x64, uma CPU com AVX2 e recomendam 16 GB de RAM ou mais e 4 GB de VRAM; no macOS, 8 GB de RAM servem para modelos pequenos (lidos em 23 de dezembro de 2026). O LM Studio oferece interface gráfica em 
+- **Unabhängige Tests liefern niedrigere Werte:** Drei unabhängige Berichte (It\'s FOSS, dev.to, ASCII.jp; Details im Abschnitt zu den Geschwindigkeiten) maßen 6,9 Tok/s für Phi 4 Mini auf einem i5-Notebook und 14,5 Tok/s für Phi-3 Mini auf einem i7-1265U. Betrachten Sie die obigen Schätzungen daher a
+- Schnellere Modelle opfern Qualität für Geschwindigkeit, und Sampling-Einstellungen können einen Teil des Verlusts ausgleichen. Statt einer festen niedrigen Temperature gehen Sie von der Modellkarte aus: Die Karte von Qwen3-1.7B empfiehlt Temperature 0,7 im Non-Thinking-Modus und 0,6 im Thinking-Modu
+- **Deaktivieren Sie den Denkmodus (Thinking), wenn es auf Tempo ankommt:** Die Ollama-Bibliothek kennzeichnet Qwen3, Qwen3.5 und Gemma 4 als „Thinking“-Modelle, die vor der Antwort Denk-Tokens schreiben, und das kostet bei 10–30 Tok/s Zeit. Die Qwen3-Modellkarte nennt Thinking als standardmäßig aktiv
+- **Unabhängige Berichte, keine Messungen von PromptQuorum (gelesen am 23. Dezember 2026):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu), 15. Mai 2026: Auf einem Intel-i5-Notebook mit etwa 12 GB RAM und Ollama erreichte Qwen3 0.6B etwa 34–36 Tok/s, Gemma 4 E2B etwa 9,9 Tok/s und Phi 4 Mini 3.8B etwa 6,9 Tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm), 15. Juni 2026: Auf einem i5-10400 mit 16 GB Single-Channel-DDR4 und LM Studio erreichte Qwen3 0.6B etwa 20 Tok/s und DeepSeek-R1-Distill 1.5B etwa 10,4 Tok/s; der Autor nennt die Spei
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/), 19. März 2026: Auf einem i7-1265U-Notebook mit 32 GB RAM und llama.cpp (llama-bench, Q4_K_M) erreichte Phi-3 Mini 3.8B im Mittel 14,54 Tok/s und Mistral 7B 7,70 Tok/s.
+- Diese Berichte maßen für die größeren Modelle niedrigere Werte als die Schätzungen oben (zum Beispiel 6,9 Tok/s für Phi 4 Mini gegenüber der Schätzung von 15–25 Tok/s). Die Schätzungen von PromptQuorum sind Obergrenzen; ein Rechner mit Single-Channel- oder älterem Speicher liegt darunter.
+- Die Grenze ist der freie RAM für Datei plus Kontext. Ollama führt etwa 5,2 GB für Qwen3 8B, 9,3 GB für Qwen3 14B und 20 GB für Qwen3 32B auf; als grobe Regel gelten also 0,65 GB pro Milliarde Parameter bei Q4. Ein PC mit 32 GB kann Qwen3 32B aufnehmen, aber die Bandbreiten-Obergrenze bei Dual-Channe
+- Welche Mindestanforderungen gelten für ein lokales LLM auf einem alten PC?
+- Der RAM bestimmt die Modellgröße, die CPU die Geschwindigkeit. Nach den Ollama-Dateigrößen auf dieser Seite reichen etwa 2 GB freier RAM für Qwen3 0.6B (523 MB) plus nomic-embed-text (274 MB) bei einfachem RAG, 4 GB für Qwen3 1.7B (1,4 GB), 8 GB für Phi-4-mini (2,5 GB) oder Qwen3 4B (2,5 GB) und 16 
+- Verlangsamt der Denkmodus Qwen3 auf einem schwachen PC?
+- Das kann er, denn ein Thinking-Modell erzeugt vor der endgültigen Antwort Denk-Tokens, und auf einer CPU kostet jedes Token Zeit. In einem Qiita-Test mit einem Intel i3-14100T und Ollama v0.18.2 (20. März 2026) lief Qwen3.5 0.8B mit etwa 12–15 Tok/s, verbrauchte aber 188 Tokens für die Ein-Wort-Antw
+- Funktionieren diese kleinen Modelle auf Deutsch gut?
+- Das hängt vom Modell ab, daher lohnt der Blick in die Modellkarte. Die Karte von Qwen3-1.7B nennt über 100 Sprachen und Dialekte; die von Phi-4-mini führt Deutsch, Japanisch und Koreanisch unter den unterstützten Sprachen; die von Llama 3.2 unterstützt offiziell acht Sprachen (Englisch, Deutsch, Fra
+- Läuft ein 1-Bit-Modell wie BitNet auf einer schwachen CPU?
+- Die Modellkarte von BitNet b1.58 2B4T von Microsoft nennt rund 0,4 GB Speicher ohne Embeddings und eine CPU-Decoding-Latenz von 29 ms (Entwicklerangabe), bei MIT-Lizenz und einer maximalen Sequenzlänge von 4096 Tokens. Laut Karte ist der Effizienzgewinn nur mit der eigenen Laufzeit bitnet.cpp zu err
+- Kann ich auf einem alten PC LM Studio statt Ollama verwenden?
+- Ja, wenn der Rechner die Anforderungen erfüllt. Die Systemanforderungen von LM Studio nennen für Windows x64 eine CPU mit AVX2 und empfehlen mindestens 16 GB RAM sowie 4 GB VRAM; unter macOS genügen 8 GB RAM für kleine Modelle (gelesen am 23. Dezember 2026). LM Studio bietet eine grafische Oberfläch
+- [Phi-4-mini Modellkarte](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. Von den Entwicklern gemeldete Benchmark-Ergebnisse; veröffentlicht 2025 (gelesen am 23. Dezember 2026).
+- [Ollama-Bibliothek: Qwen3](https://ollama.com/library/qwen3) — Dateigrößen und Kontextlängen für qwen3:0.6b, 1.7b, 4b und 8b (gelesen am 23. Dezember 2026).
+- [Ollama-Bibliothek: Qwen3.5](https://ollama.com/library/qwen3.5) — Dateigrößen für qwen3.5:0.8b, 2b und 4b (gelesen am 23. Dezember 2026).
+- [Ollama-Bibliothek: Gemma 4](https://ollama.com/library/gemma4) — Download-Größe von gemma4:e2b und 128K Kontext (gelesen am 23. Dezember 2026).
+- [Ollama-Bibliothek: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2,5 GB, 128K Kontext (gelesen am 23. Dezember 2026).
+- [Ollama-Bibliothek: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — Embedding-Modell mit 274 MB, 2K Kontextfenster (gelesen am 23. Dezember 2026).
+- [Ollama-Dokumentation: GPU-Unterstützung](https://docs.ollama.com/gpu) — Vulkan, ROCm und Variablen zur GPU-Auswahl, darunter OLLAMA_VULKAN (gelesen am 23. Dezember 2026).
+- [Ollama-Dokumentation: FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE und `ollama ps` (gelesen am 23. Dezember 2026).
+- [Intel Processor N100 Spezifikationen](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — ein Speicherkanal; DDR4-3200, DDR5-4800, LPDDR5-4800 (gelesen am 23. Dezember 2026).
+- [llama.cpp-Build-Dokumentation](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — CPU-Backends und Build-Optionen (gelesen am 23. Dezember 2026).
+- [It\'s FOSS: Lokale LLMs ohne GPU testen](https://itsfoss.com/testing-local-llms-without-gpu) — unabhängige CPU-only-Geschwindigkeitstests auf einem i5-Notebook, veröffentlicht am 15. Mai 2026 (gelesen am 23. Dezember 2026).
+- [dev.to: fünf kleine LLMs auf einem schwachen i5-PC](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — unabhängige LM-Studio-Tests auf einem i5-10400 mit Single-Channel-DDR4, veröffentlicht am 15. Juni 2026 (gelesen am 23. Dezember 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — llama.cpp-Geschwindigkeitstests auf einem i7-1265U-Notebook, veröffentlicht am 19. März 2026 (gelesen am 23. Dezember 2026).
+- [Qiita: kleine Modelle auf einem i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — Ollama-Tests mit Ergebnissen zu Denkmodus und Japanisch, veröffentlicht am 20. März 2026 (gelesen am 23. Dezember 2026).
+- [Ollama-Dokumentation: Thinking](https://docs.ollama.com/capabilities/thinking) — der API-Parameter `think` und Modelle mit Denkmodus (gelesen am 23. Dezember 2026).
+- [Modellkarte Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) — Thinking standardmäßig aktiv, `/no_think`, empfohlene Sampling-Einstellungen, über 100 Sprachen (gelesen am 23. Dezember 2026).
+- [Modellkarte Llama 3.2 3B Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — offiziell unterstützte Sprachen (gelesen am 23. Dezember 2026).
+- [Modellkarte BitNet b1.58 2B4T](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — Speicher, CPU-Decoding-Latenz, Lizenz und bitnet.cpp-Voraussetzung (Entwicklerangaben) (gelesen am 23. Dezember 2026).
+- [Systemanforderungen von LM Studio](https://lmstudio.ai/docs/app/system-requirements) — Empfehlungen zu AVX2, RAM und VRAM (gelesen am 23. Dezember 2026).
+- [Google-Blog: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — Ankündigung vom 2. April 2026; E2B und E4B als Modelle mit effektiv 2B und 4B Parametern beschrieben (gelesen am 23. Dezember 2026).
+- Die Grenze ist der freie RAM für Datei plus Kontext. Ollama führt etwa 5,2 GB für Qwen3 8B, 9,3 GB für Qwen3 14B und 20 GB für Qwen3 32B auf; als grobe Regel gelten also 0,65 GB pro Milliarde Parameter bei Q4. Ein PC mit 32 GB kann Qwen3 32B aufnehmen, aber die Bandbreiten-Obergrenze bei Dual-Channe
+- Welche Mindestanforderungen gelten für ein lokales LLM auf einem alten PC?
+- Der RAM bestimmt die Modellgröße, die CPU die Geschwindigkeit. Nach den Ollama-Dateigrößen auf dieser Seite reichen etwa 2 GB freier RAM für Qwen3 0.6B (523 MB) plus nomic-embed-text (274 MB) bei einfachem RAG, 4 GB für Qwen3 1.7B (1,4 GB), 8 GB für Phi-4-mini (2,5 GB) oder Qwen3 4B (2,5 GB) und 16 
+- Verlangsamt der Denkmodus Qwen3 auf einem schwachen PC?
+- Das kann er, denn ein Thinking-Modell erzeugt vor der endgültigen Antwort Denk-Tokens, und auf einer CPU kostet jedes Token Zeit. In einem Qiita-Test mit einem Intel i3-14100T und Ollama v0.18.2 (20. März 2026) lief Qwen3.5 0.8B mit etwa 12–15 Tok/s, verbrauchte aber 188 Tokens für die Ein-Wort-Antw
+- Funktionieren diese kleinen Modelle auf Deutsch gut?
+- Das hängt vom Modell ab, daher lohnt der Blick in die Modellkarte. Die Karte von Qwen3-1.7B nennt über 100 Sprachen und Dialekte; die von Phi-4-mini führt Deutsch, Japanisch und Koreanisch unter den unterstützten Sprachen; die von Llama 3.2 unterstützt offiziell acht Sprachen (Englisch, Deutsch, Fra
+- Läuft ein 1-Bit-Modell wie BitNet auf einer schwachen CPU?
+- Die Modellkarte von BitNet b1.58 2B4T von Microsoft nennt rund 0,4 GB Speicher ohne Embeddings und eine CPU-Decoding-Latenz von 29 ms (Entwicklerangabe), bei MIT-Lizenz und einer maximalen Sequenzlänge von 4096 Tokens. Laut Karte ist der Effizienzgewinn nur mit der eigenen Laufzeit bitnet.cpp zu err
+- Kann ich auf einem alten PC LM Studio statt Ollama verwenden?
+- Ja, wenn der Rechner die Anforderungen erfüllt. Die Systemanforderungen von LM Studio nennen für Windows x64 eine CPU mit AVX2 und empfehlen mindestens 16 GB RAM sowie 4 GB VRAM; unter macOS genügen 8 GB RAM für kleine Modelle (gelesen am 23. Dezember 2026). LM Studio bietet eine grafische Oberfläch
+- **Les tests indépendants donnent des chiffres plus bas :** trois comptes rendus indépendants (It\'s FOSS, dev.to, ASCII.jp ; détails dans la section sur les vitesses) ont mesuré 6,9 tok/s pour Phi 4 Mini sur un portable i5 et 14,5 tok/s pour Phi-3 Mini sur un i7-1265U. Considérez donc les estimation
+- Les modèles plus rapides sacrifient la qualité pour la vitesse, et les paramètres d\'échantillonnage peuvent en récupérer une partie. Plutôt que de fixer une température basse, partez de la fiche du modèle : celle de Qwen3-1.7B recommande une température de 0,7 en mode sans réflexion et de 0,6 en mo
+- **Désactivez le mode de réflexion (thinking) si la vitesse compte :** la bibliothèque Ollama étiquette Qwen3, Qwen3.5 et Gemma 4 comme modèles « thinking », qui écrivent des jetons de réflexion avant la réponse, ce qui coûte du temps à 10–30 tok/s. La fiche de Qwen3 indique que la réflexion est acti
+- **Comptes rendus indépendants, pas des mesures de PromptQuorum (lus le 23 décembre 2026) :**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu), 15 mai 2026 : sur un portable Intel i5 avec environ 12 Go de RAM et Ollama, Qwen3 0.6B a atteint environ 34–36 tok/s, Gemma 4 E2B environ 9,9 tok/s et Phi 4 Mini 3.8B environ 6,9 tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm), 15 juin 2026 : sur un i5-10400 avec 16 Go de DDR4 simple canal et LM Studio, Qwen3 0.6B a atteint environ 20 tok/s et DeepSeek-R1-Distill 1.5B environ 10,4 tok/s ; l\'auteur désigne l
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/), 19 mars 2026 : sur un portable i7-1265U avec 32 Go de RAM et llama.cpp (llama-bench, Q4_K_M), Phi-3 Mini 3.8B a obtenu en moyenne 14,54 tok/s et Mistral 7B 7,70 tok/s.
+- Ces comptes rendus ont mesuré des vitesses inférieures aux estimations ci-dessus pour les modèles les plus gros (par exemple 6,9 tok/s pour Phi 4 Mini contre l\'estimation de 15–25 tok/s). Les estimations de PromptQuorum sont des plafonds ; une machine à mémoire simple canal ou plus ancienne reste e
+- La limite est la RAM libre pour le fichier plus le contexte. Ollama liste environ 5.2 Go pour Qwen3 8B, 9.3 Go pour Qwen3 14B et 20 Go pour Qwen3 32B, soit une règle approximative de 0.65 Go par milliard de paramètres en Q4. Un PC de 32 Go peut contenir Qwen3 32B, mais le plafond de bande passante e
+- Quelles sont les spécifications minimales pour faire tourner un LLM local sur un vieux PC ?
+- La RAM fixe la taille du modèle, le processeur fixe la vitesse. D\'après les tailles de fichiers d\'Ollama citées sur cette page, environ 2 Go de RAM libres suffisent pour Qwen3 0.6B (523 Mo) plus nomic-embed-text (274 Mo) dans un RAG simple, 4 Go pour Qwen3 1.7B (1,4 Go), 8 Go pour Phi-4-mini (2,5 
+- Le mode de réflexion ralentit-il Qwen3 sur un PC modeste ?
+- Il peut le faire, car un modèle à réflexion génère des jetons de réflexion avant la réponse finale, et sur un processeur chaque jeton coûte du temps. Dans un test Qiita avec un Intel i3-14100T et Ollama v0.18.2 (20 mars 2026), Qwen3.5 0.8B tournait à environ 12–15 tok/s, mais a consommé 188 jetons p
+- Ces petits modèles fonctionnent-ils bien en français ?
+- Cela dépend du modèle, consultez donc sa fiche. La fiche de Qwen3-1.7B annonce plus de 100 langues et dialectes ; celle de Phi-4-mini cite le français, l\'allemand, le japonais et le coréen parmi les langues prises en charge ; celle de Llama 3.2 prend officiellement en charge huit langues (anglais, 
+- Un modèle 1 bit comme BitNet tourne-t-il sur un processeur modeste ?
+- La fiche de BitNet b1.58 2B4T, de Microsoft, indique environ 0,4 Go de mémoire hors embeddings et une latence de décodage sur CPU de 29 ms (chiffres du développeur), sous licence MIT, avec une longueur de séquence maximale de 4096 jetons. La fiche précise que le gain d\'efficacité exige le moteur dé
+- Puis-je utiliser LM Studio plutôt qu\'Ollama sur un vieux PC ?
+- Oui, si la machine remplit ses conditions. La configuration requise de LM Studio indique, pour Windows x64, un processeur avec AVX2 et recommande au moins 16 Go de RAM et 4 Go de VRAM ; sous macOS, 8 Go de RAM conviennent aux petits modèles (lue le 23 décembre 2026). LM Studio propose une interface 
+- [Fiche modèle Phi-4 Mini](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. Résultats de benchmarks publiés par le développeur ; sorti en 2025 (lu le 23 décembre 2026).
+- [Bibliothèque Ollama : Qwen3](https://ollama.com/library/qwen3) — tailles de fichiers et longueurs de contexte pour qwen3:0.6b, 1.7b, 4b et 8b (lu le 23 décembre 2026).
+- [Bibliothèque Ollama : Qwen3.5](https://ollama.com/library/qwen3.5) — tailles de fichiers pour qwen3.5:0.8b, 2b et 4b (lu le 23 décembre 2026).
+- [Bibliothèque Ollama : Gemma 4](https://ollama.com/library/gemma4) — taille de téléchargement de gemma4:e2b et contexte 128K (lu le 23 décembre 2026).
+- [Bibliothèque Ollama : Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 Go, contexte 128K (lu le 23 décembre 2026).
+- [Bibliothèque Ollama : nomic-embed-text](https://ollama.com/library/nomic-embed-text) — modèle d\'embedding de 274 Mo, fenêtre de contexte de 2K (lu le 23 décembre 2026).
+- [Documentation Ollama : prise en charge GPU](https://docs.ollama.com/gpu) — Vulkan, ROCm et variables de sélection GPU dont OLLAMA_VULKAN (lu le 23 décembre 2026).
+- [Documentation Ollama : FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE et `ollama ps` (lu le 23 décembre 2026).
+- [Spécifications du processeur Intel N100](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — un seul canal mémoire ; DDR4-3200, DDR5-4800, LPDDR5-4800 (lu le 23 décembre 2026).
+- [Documentation de compilation llama.cpp](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — backends CPU et options de compilation (lu le 23 décembre 2026).
+- [It\'s FOSS : tester des LLM locaux sans GPU](https://itsfoss.com/testing-local-llms-without-gpu) — tests de vitesse indépendants en CPU seul sur un portable i5, publiés le 15 mai 2026 (lu le 23 décembre 2026).
+- [dev.to : cinq petits LLM sur un PC i5 modeste](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — tests indépendants avec LM Studio sur un i5-10400 en DDR4 simple canal, publiés le 15 juin 2026 (lu le 23 décembre 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — tests de vitesse avec llama.cpp sur un portable i7-1265U, publiés le 19 mars 2026 (lu le 23 décembre 2026).
+- [Qiita : petits modèles sur un i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — tests avec Ollama, dont des résultats sur le mode de réflexion et le japonais, publiés le 20 mars 2026 (lu le 23 décembre 2026).
+- [Documentation d\'Ollama : thinking](https://docs.ollama.com/capabilities/thinking) — le paramètre d\'API `think` et les modèles à réflexion (lu le 23 décembre 2026).
+- [Fiche du modèle Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) — réflexion activée par défaut, `/no_think`, paramètres d\'échantillonnage recommandés, plus de 100 langues (lu le 23 décembre 2026).
+- [Fiche du modèle Llama 3.2 3B Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — langues officiellement prises en charge (lu le 23 décembre 2026).
+- [Fiche du modèle BitNet b1.58 2B4T](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — mémoire, latence de décodage sur CPU, licence et exigence de bitnet.cpp (données du développeur) (lu le 23 décembre 2026).
+- [Configuration requise de LM Studio](https://lmstudio.ai/docs/app/system-requirements) — recommandations sur AVX2, la RAM et la VRAM (lu le 23 décembre 2026).
+- [Blog de Google : Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — annonce du 2 avril 2026 ; E2B et E4B décrits comme des modèles de 2B et 4B paramètres effectifs (lu le 23 décembre 2026).
+- La limite est la RAM libre pour le fichier plus le contexte. Ollama liste environ 5.2 Go pour Qwen3 8B, 9.3 Go pour Qwen3 14B et 20 Go pour Qwen3 32B, soit une règle approximative de 0.65 Go par milliard de paramètres en Q4. Un PC de 32 Go peut contenir Qwen3 32B, mais le plafond de bande passante e
+- Quelles sont les spécifications minimales pour faire tourner un LLM local sur un vieux PC ?
+- La RAM fixe la taille du modèle, le processeur fixe la vitesse. D\'après les tailles de fichiers d\'Ollama citées sur cette page, environ 2 Go de RAM libres suffisent pour Qwen3 0.6B (523 Mo) plus nomic-embed-text (274 Mo) dans un RAG simple, 4 Go pour Qwen3 1.7B (1,4 Go), 8 Go pour Phi-4-mini (2,5 
+- Le mode de réflexion ralentit-il Qwen3 sur un PC modeste ?
+- Il peut le faire, car un modèle à réflexion génère des jetons de réflexion avant la réponse finale, et sur un processeur chaque jeton coûte du temps. Dans un test Qiita avec un Intel i3-14100T et Ollama v0.18.2 (20 mars 2026), Qwen3.5 0.8B tournait à environ 12–15 tok/s, mais a consommé 188 jetons p
+- Ces petits modèles fonctionnent-ils bien en français ?
+- Cela dépend du modèle, consultez donc sa fiche. La fiche de Qwen3-1.7B annonce plus de 100 langues et dialectes ; celle de Phi-4-mini cite le français, l\'allemand, le japonais et le coréen parmi les langues prises en charge ; celle de Llama 3.2 prend officiellement en charge huit langues (anglais, 
+- Un modèle 1 bit comme BitNet tourne-t-il sur un processeur modeste ?
+- La fiche de BitNet b1.58 2B4T, de Microsoft, indique environ 0,4 Go de mémoire hors embeddings et une latence de décodage sur CPU de 29 ms (chiffres du développeur), sous licence MIT, avec une longueur de séquence maximale de 4096 jetons. La fiche précise que le gain d\'efficacité exige le moteur dé
+- Puis-je utiliser LM Studio plutôt qu\'Ollama sur un vieux PC ?
+- Oui, si la machine remplit ses conditions. La configuration requise de LM Studio indique, pour Windows x64, un processeur avec AVX2 et recommande au moins 16 Go de RAM et 4 Go de VRAM ; sous macOS, 8 Go de RAM conviennent aux petits modèles (lue le 23 décembre 2026). LM Studio propose une interface 
+- 軽量ローカルLLM（2026）：低スペックPC・GPU不要で最速
+- GPUなしで最速の軽量ローカルLLMはQwen3 1.7B（推定25〜40トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。
+- **独立した検証ではより低い数値が出ています：**独立した3件の報告（It\'s FOSS、dev.to、ASCII.jp。詳細は速度の節）では、i5ノートPCでPhi 4 Miniが6.9トークン/秒、i7-1265UでPhi-3 Miniが14.5トークン/秒でした。上記の推定値は上限として扱い、自分の環境の数値は`--verbose`で確認してください。
+- 高速モデルは品質と引き換えに速度を得ていますが、サンプリング設定で品質低下の一部を取り戻せる場合があります。固定の低い温度を使う代わりに、モデルカードの値から始めてください。Qwen3-1.7Bのモデルカードは、非思考モードでtemperature 0.7、思考モードで0.6を推奨し、貪欲デコーディング（greedy decoding）は際限のない繰り返しを招く可能性があるとして注意を促しています。[温度とtop-pについて](https://www.promptquorum.com/ja/prompt-engineering/temperature-and-top-p-control-ai-
+- **速度を優先するなら思考モード（thinking）をオフにします：**Ollamaライブラリは、Qwen3、Qwen3.5、Gemma 4を「thinking」モデルとして分類しています。これらは回答の前に思考トークンを出力するため、10〜30トークン/秒の環境では時間がかかります。Qwen3のモデルカードによると、思考は既定でオンで、メッセージに`/no_think`を入れるとオフになります。OllamaのAPIでは`"think": false`で思考出力を要求しないことができ、思考をオフにできないモデルはサポートする最も低いレベルを使います（Ollamaドキュメント、2026年12月2
+- **独立した報告であり、PromptQuorumの測定ではありません（2026年12月23日に読み取った）：**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu)（2026年5月15日）：Intel i5ノートPC（RAM約12 GB）のOllamaで、Qwen3 0.6Bは約34〜36トークン/秒、Gemma 4 E2Bは約9.9トークン/秒、Phi 4 Mini 3.8Bは約6.9トークン/秒でした。
+- [dev.to（ymir）](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm)（2026年6月15日）：i5-10400（シングルチャネルDDR4、16 GB）のLM Studioで、Qwen3 0.6Bは約20トークン/秒、DeepSeek-R1-Distill 1.5Bは約10.4トークン/秒でした。筆者は約20 GB/sのメモリ帯域をボトルネックとしています。
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/)（2026年3月19日）：i7-1265U搭載ノートPC（RAM 32 GB）のllama.cpp（llama-bench、Q4_K_M）で、Phi-3 Mini 3.8Bは平均14.54トークン/秒、Mistral 7Bは7.70トークン/秒でした。
+- これらの報告では、大きめのモデルで上記の推定値より低い速度が測定されています（例：Phi 4 Miniは6.9トークン/秒で、推定は15〜25トークン/秒）。PromptQuorumの推定値は上限であり、シングルチャネルや旧世代のメモリのPCはこれを下回ります。
+- 上限は、ファイルとコンテキストに使える空きRAMで決まります。OllamaではQwen3 8Bが約5.2 GB、Qwen3 14Bが9.3 GB、Qwen3 32Bが20 GBと記載されており、Q4では10億パラメータあたり約0.65 GBが目安です。RAM 32 GBのPCならQwen3 32Bを保持できますが、デュアルチャネルDDR5-5600での帯域幅の上限は約4.5トークン/秒（89.6 GB/s ÷ 20 GB）で、バッチ処理向けのツールになります。Qwen3 30B-A3B（19 GB）のようなMixture-of-Expertsモデルは、トークンごとに数十億のアクティブパラメータ
+- 低スペックPCで軽量なローカルLLMを動かす最小スペックはどれくらいですか？
+- RAMがモデルの大きさを、CPUが速度を決めます。このページのOllamaのファイルサイズでは、空きRAM約2 GBでQwen3 0.6B（523 MB）とnomic-embed-text（274 MB）による簡単なRAG、4 GBでQwen3 1.7B（1.4 GB）、8 GBでPhi-4-mini（2.5 GB）またはQwen3 4B（2.5 GB）、16 GBでQwen3 8B（5.2 GB）が目安で、いずれもOSとコンテキストウィンドウ用の余裕が必要です。デュアルチャネルのRAMは、1枚の場合と比べてメモリ帯域がほぼ2倍になります。各クラスの推奨5モデル（Qwen3 1.7B、Phi-
+- Qwen3は思考モードだと低スペックPCで遅くなりますか？
+- なる場合があります。思考モデルは最終回答の前に思考トークンを生成し、CPUではトークン1つごとに時間がかかるためです。Qiitaのテスト（Intel i3-14100T、Ollama v0.18.2、2026年3月20日）ではQwen3.5 0.8Bは約12〜15トークン/秒で動作しましたが、「Paris」という1語の回答に188トークンを使い、日本語のプロンプトのいくつかで300秒のタイムアウトになりました。筆者は当時、OllamaでQwen3.5の思考をオフにできませんでした。Ollamaは、Qwen3、Qwen3.5、Gemma 4を「thinking」モデルとして分類し、Phi-4-m
+- モデルによって異なるため、モデルカードを確認してください。Qwen3-1.7Bのカードは100以上の言語と方言をうたい、Phi-4-miniのカードは対応言語に日本語、韓国語、ドイツ語を挙げています。Llama 3.2のカードが公式に対応するのは8言語（英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語）で、日本語と韓国語は含まれていません。日本語では1文字あたりのトークン数が増えます。ASCII.jpは日本語1文字を約1〜3トークンと報告しており、同じトークン/秒でも同じ回答に時間がかかります。Qiitaのテスト（2026年3月20日）では、DeepSee
+- BitNetのような1ビットモデルは低スペックCPUで動きますか？
+- MicrosoftのBitNet b1.58 2B4Tのモデルカードには、埋め込みを除くメモリ約0.4 GB、CPUでのデコード遅延29 ms（開発元の報告値）、MITライセンス、最大シーケンス長4096トークンと記載されています。カードによると、効率面の利点には専用ランタイムのbitnet.cppが必要で、標準のtransformersライブラリでは得られません。PromptQuorumはこのモデルをテストしていません。
+- 古いPCでOllamaの代わりにLM Studioを使えますか？
+- はい、PCが要件を満たしていれば使えます。LM Studioのシステム要件には、Windows x64でAVX2対応CPUが必要で、RAM 16 GB以上とVRAM 4 GBが推奨と記載されています。macOSではRAM 8 GBでも小さなモデルなら使えるとされています（2026年12月23日に読み取った）。LM Studioはコマンドラインではなく、グラフィカルな画面で操作できます。独立したdev.toのテスト（2026年6月15日）では、i5-10400でLM Studioが使われました。このページの速度推定値はOllamaの既定設定が前提で、LM Studioでは異なる場合があります。
+- [Phi-4 Miniモデルカード](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research。開発元が報告したベンチマーク結果。2025年リリース（2026年12月23日に読み取った）。
+- [Ollamaライブラリ：Qwen3](https://ollama.com/library/qwen3) — qwen3:0.6b、1.7b、4b、8bのファイルサイズとコンテキスト長（2026年12月23日に読み取った）。
+- [Ollamaライブラリ：Qwen3.5](https://ollama.com/library/qwen3.5) — qwen3.5:0.8b、2b、4bのファイルサイズ（2026年12月23日に読み取った）。
+- [Ollamaライブラリ：Gemma 4](https://ollama.com/library/gemma4) — gemma4:e2bのダウンロードサイズと128Kコンテキスト（2026年12月23日に読み取った）。
+- [Ollamaライブラリ：Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB、128Kコンテキスト（2026年12月23日に読み取った）。
+- [Ollamaライブラリ：nomic-embed-text](https://ollama.com/library/nomic-embed-text) — 274 MBの埋め込みモデル、2Kコンテキストウィンドウ（2026年12月23日に読み取った）。
+- [Ollamaドキュメント：GPUサポート](https://docs.ollama.com/gpu) — Vulkan、ROCm、OLLAMA_VULKANを含むGPU選択用の変数（2026年12月23日に読み取った）。
+- [Ollamaドキュメント：FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH、OLLAMA_KV_CACHE_TYPE、OLLAMA_FLASH_ATTENTION、OLLAMA_KEEP_ALIVE、`ollama ps`（2026年12月23日に読み取った）。
+- [Intel Processor N100の仕様](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — メモリチャネルは1つ；DDR4-3200、DDR5-4800、LPDDR5-4800（2026年12月23日に読み取った）。
+- [llama.cppビルドドキュメント](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — CPUバックエンドとビルドオプション（2026年12月23日に読み取った）。
+- [It\'s FOSS：GPUなしでローカルLLMを試す](https://itsfoss.com/testing-local-llms-without-gpu) — i5ノートPCでの独立したCPU専用速度テスト（2026年5月15日公開）（2026年12月23日に読み取った）。
+- [dev.to：非力なi5 PCで5つの小型LLMを試す](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — i5-10400（シングルチャネルDDR4）でのLM Studioを使った独立テスト（2026年6月15日公開）（2026年12月23日に読み取った）。
+- [ASCII.jp（FIXER）](https://ascii.jp/elem/000/004/382/4382312/) — i7-1265U搭載ノートPCでのllama.cpp速度テスト（2026年3月19日公開）（2026年12月23日に読み取った）。
+- [Qiita：i3-14100Tで小型モデルを試す](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — 思考モードと日本語の結果を含むOllamaテスト（2026年3月20日公開）（2026年12月23日に読み取った）。
+- [Ollamaドキュメント：Thinking](https://docs.ollama.com/capabilities/thinking) — APIの`think`パラメータと思考対応モデル（2026年12月23日に読み取った）。
+- [Qwen3-1.7Bモデルカード](https://huggingface.co/Qwen/Qwen3-1.7B) — 思考の既定値、`/no_think`、推奨サンプリング設定、100以上の言語（2026年12月23日に読み取った）。
+- [Llama 3.2 3B Instructモデルカード](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — 公式に対応する言語（2026年12月23日に読み取った）。
+- [BitNet b1.58 2B4Tモデルカード](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — メモリ、CPUデコード遅延、ライセンス、bitnet.cppの要件（開発元の報告値）（2026年12月23日に読み取った）。
+- [LM Studioのシステム要件](https://lmstudio.ai/docs/app/system-requirements) — AVX2、RAM、VRAMの推奨（2026年12月23日に読み取った）。
+- [Googleブログ：Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — 2026年4月2日付の発表。E2BとE4Bは実効2B・4Bパラメータのモデルと説明されている（2026年12月23日に読み取った）。
+- 上限は、ファイルとコンテキストに使える空きRAMで決まります。OllamaではQwen3 8Bが約5.2 GB、Qwen3 14Bが9.3 GB、Qwen3 32Bが20 GBと記載されており、Q4では10億パラメータあたり約0.65 GBが目安です。RAM 32 GBのPCならQwen3 32Bを保持できますが、デュアルチャネルDDR5-5600での帯域幅の上限は約4.5トークン/秒（89.6 GB/s ÷ 20 GB）で、バッチ処理向けのツールになります。Qwen3 30B-A3B（19 GB）のようなMixture-of-Expertsモデルは、トークンごとに数十億のアクティブパラメータ
+- 低スペックPCで軽量なローカルLLMを動かす最小スペックはどれくらいですか？
+- RAMがモデルの大きさを、CPUが速度を決めます。このページのOllamaのファイルサイズでは、空きRAM約2 GBでQwen3 0.6B（523 MB）とnomic-embed-text（274 MB）による簡単なRAG、4 GBでQwen3 1.7B（1.4 GB）、8 GBでPhi-4-mini（2.5 GB）またはQwen3 4B（2.5 GB）、16 GBでQwen3 8B（5.2 GB）が目安で、いずれもOSとコンテキストウィンドウ用の余裕が必要です。デュアルチャネルのRAMは、1枚の場合と比べてメモリ帯域がほぼ2倍になります。各クラスの推奨5モデル（Qwen3 1.7B、Phi-
+- Qwen3は思考モードだと低スペックPCで遅くなりますか？
+- なる場合があります。思考モデルは最終回答の前に思考トークンを生成し、CPUではトークン1つごとに時間がかかるためです。Qiitaのテスト（Intel i3-14100T、Ollama v0.18.2、2026年3月20日）ではQwen3.5 0.8Bは約12〜15トークン/秒で動作しましたが、「Paris」という1語の回答に188トークンを使い、日本語のプロンプトのいくつかで300秒のタイムアウトになりました。筆者は当時、OllamaでQwen3.5の思考をオフにできませんでした。Ollamaは、Qwen3、Qwen3.5、Gemma 4を「thinking」モデルとして分類し、Phi-4-m
+- モデルによって異なるため、モデルカードを確認してください。Qwen3-1.7Bのカードは100以上の言語と方言をうたい、Phi-4-miniのカードは対応言語に日本語、韓国語、ドイツ語を挙げています。Llama 3.2のカードが公式に対応するのは8言語（英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語）で、日本語と韓国語は含まれていません。日本語では1文字あたりのトークン数が増えます。ASCII.jpは日本語1文字を約1〜3トークンと報告しており、同じトークン/秒でも同じ回答に時間がかかります。Qiitaのテスト（2026年3月20日）では、DeepSee
+- BitNetのような1ビットモデルは低スペックCPUで動きますか？
+- MicrosoftのBitNet b1.58 2B4Tのモデルカードには、埋め込みを除くメモリ約0.4 GB、CPUでのデコード遅延29 ms（開発元の報告値）、MITライセンス、最大シーケンス長4096トークンと記載されています。カードによると、効率面の利点には専用ランタイムのbitnet.cppが必要で、標準のtransformersライブラリでは得られません。PromptQuorumはこのモデルをテストしていません。
+- 古いPCでOllamaの代わりにLM Studioを使えますか？
+- はい、PCが要件を満たしていれば使えます。LM Studioのシステム要件には、Windows x64でAVX2対応CPUが必要で、RAM 16 GB以上とVRAM 4 GBが推奨と記載されています。macOSではRAM 8 GBでも小さなモデルなら使えるとされています（2026年12月23日に読み取った）。LM Studioはコマンドラインではなく、グラフィカルな画面で操作できます。独立したdev.toのテスト（2026年6月15日）では、i5-10400でLM Studioが使われました。このページの速度推定値はOllamaの既定設定が前提で、LM Studioでは異なる場合があります。
+- **独立测试给出的数值更低：**三份独立报告（It\'s FOSS、dev.to、ASCII.jp；详见速度部分）测得i5笔记本上Phi 4 Mini为6.9 tok/s，i7-1265U上Phi-3 Mini为14.5 tok/s。请把上文估算值视为上限，并用`--verbose`读取您自己的实际数值。
+- 快速模型以牺牲质量来换取速度，采样设置可以挽回其中一部分损失。与其固定使用较低的温度，不如从模型卡的取值开始：Qwen3-1.7B的模型卡建议非思考模式下temperature为0.7、思考模式下为0.6，并提醒贪心解码（greedy decoding）可能导致无休止的重复。参阅[温度和top-p解析](https://www.promptquorum.com/zh/prompt-engineering/temperature-and-top-p-control-ai-creativity)了解确切设置。
+- **追求速度时请关闭思考模式（thinking）：**Ollama模型库将Qwen3、Qwen3.5和Gemma 4标记为“thinking”模型，它们会在回答前输出思考词元，在10–30 tok/s的速度下会耗费时间。Qwen3模型卡说明思考默认开启，在消息中加入`/no_think`即可关闭。在Ollama API中，`"think": false`表示不要输出思考内容；无法关闭思考的模型会改用其支持的最低级别（Ollama文档，2026年12月23日阅读）。Phi-4-mini和Llama 3.2没有“thinking”标记。
+- **独立报告，并非PromptQuorum的测量（2026年12月23日阅读）：**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu)（2026年5月15日）：在内存约12 GB的Intel i5笔记本上使用Ollama，Qwen3 0.6B约为34–36 tok/s，Gemma 4 E2B约为9.9 tok/s，Phi 4 Mini 3.8B约为6.9 tok/s。
+- [dev.to（ymir）](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm)（2026年6月15日）：在配16 GB单通道DDR4的i5-10400上使用LM Studio，Qwen3 0.6B约为20 tok/s，DeepSeek-R1-Distill 1.5B约为10.4 tok/s；作者指出约20 GB/s的内存带宽是瓶颈。
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/)（2026年3月19日）：在32 GB内存的i7-1265U笔记本上使用llama.cpp（llama-bench，Q4_K_M），Phi-3 Mini 3.8B平均为14.54 tok/s，Mistral 7B为7.70 tok/s。
+- 这些报告对较大模型测得的速度低于上文估算值（例如Phi 4 Mini为6.9 tok/s，而估算为15–25 tok/s）。PromptQuorum的估算值是上限，采用单通道或较旧内存的电脑会低于此值。
+- 限制在于能容纳文件加上下文的空闲内存。Ollama列出Qwen3 8B约5.2 GB、Qwen3 14B约9.3 GB、Qwen3 32B约20 GB，因此粗略规则是Q4下每10亿参数约0.65 GB。32GB电脑可以装下Qwen3 32B，但双通道DDR5-5600下的带宽上限约为4.5 tok/s（89.6 GB/s ÷ 20 GB），只能当作批处理工具。Qwen3 30B-A3B（19 GB）等混合专家模型每个词元只读取几十亿个活跃参数，因此运行速度应当比其文件大小所暗示的更快。Ollama列出Qwen3.5 27B为17–20 GB，因此在同一台电脑上，上限约为4.5–5.3 tok/
+- 内存决定模型大小，CPU决定速度。按本页的Ollama文件大小：约2 GB空闲内存可运行Qwen3 0.6B（523 MB）加nomic-embed-text（274 MB）的简单RAG，4 GB可运行Qwen3 1.7B（1.4 GB），8 GB可运行Phi-4-mini（2.5 GB）或Qwen3 4B（2.5 GB），16 GB可运行Qwen3 8B（5.2 GB），且都要为操作系统和上下文窗口留出余量。双通道内存的带宽约为单条内存的两倍。下载各档推荐的五个模型（Qwen3 1.7B、Phi-4-mini、Qwen3 4B、Qwen3 8B和Llama 3.2 3B）共占用约13.6 G
+- 可能会，因为思考型模型会在最终回答前生成思考词元，而在CPU上每个词元都要耗时。在Qiita的一项测试中（Intel i3-14100T，Ollama v0.18.2，2026年3月20日），Qwen3.5 0.8B的速度约为12–15 tok/s，但为一个单词的回答“Paris”用掉了188个词元，并在多个日语提示上超过300秒的超时；作者当时无法在Ollama中关闭Qwen3.5的思考。Ollama将Qwen3、Qwen3.5和Gemma 4标为“thinking”模型，而Phi-4-mini和Llama 3.2没有。对于Qwen3，模型卡说明在消息中加入`/no_think`可关闭思考，
+- 这取决于具体模型，请查看模型卡。Qwen3-1.7B的模型卡称支持100多种语言和方言；Phi-4-mini的模型卡在支持语言中列出了中文、日语、韩语和德语；Llama 3.2的模型卡正式支持八种语言（英语、德语、法语、意大利语、葡萄牙语、印地语、西班牙语和泰语），未列出中文。ASCII.jp报告日语每个字符约需1至3个词元，因此在相同tok/s下同样的回答耗时更长。在Qiita的测试中（2026年3月20日），DeepSeek-R1-Distill 1.5B用中文回答了日语问题，而Qwen2.5 1.5B在日语上表现最好。依赖某个模型之前，请先用几条真实的中文提示测试。
+- 像BitNet这样的1比特模型能在低配CPU上运行吗？
+- 微软BitNet b1.58 2B4T的模型卡给出不含嵌入层的内存约0.4 GB、CPU解码延迟29 ms（开发者自报数据），采用MIT许可，最大序列长度为4096个词元。模型卡说明，效率优势需要专用运行时bitnet.cpp，标准的transformers库无法获得。PromptQuorum没有测试过该模型。
+- 在旧电脑上可以用LM Studio代替Ollama吗？
+- 可以，前提是电脑满足其要求。LM Studio的系统要求写明，Windows x64需要支持AVX2的CPU，并建议16 GB或以上内存和4 GB显存；在macOS上，8 GB内存可运行小模型（2026年12月23日阅读）。LM Studio提供图形界面，而不是命令行。独立的dev.to测试（2026年6月15日）在i5-10400上使用了LM Studio。本页的速度估算基于Ollama默认设置，LM Studio下的结果可能不同。
+- [Phi-4 Mini模型卡](https://huggingface.co/microsoft/Phi-4-mini-instruct) — 微软研究院。开发者自报的基准测试结果；2025年发布（2026年12月23日阅读）。
+- [Ollama模型库：Qwen3](https://ollama.com/library/qwen3) — qwen3:0.6b、1.7b、4b和8b的文件大小与上下文长度（2026年12月23日阅读）。
+- [Ollama模型库：Qwen3.5](https://ollama.com/library/qwen3.5) — qwen3.5:0.8b、2b和4b的文件大小（2026年12月23日阅读）。
+- [Ollama模型库：Gemma 4](https://ollama.com/library/gemma4) — gemma4:e2b的下载大小与128K上下文（2026年12月23日阅读）。
+- [Ollama模型库：Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB，128K上下文（2026年12月23日阅读）。
+- [Ollama模型库：nomic-embed-text](https://ollama.com/library/nomic-embed-text) — 274 MB嵌入模型，2K上下文窗口（2026年12月23日阅读）。
+- [Ollama文档：GPU支持](https://docs.ollama.com/gpu) — Vulkan、ROCm以及包括OLLAMA_VULKAN在内的GPU选择变量（2026年12月23日阅读）。
+- [Ollama文档：常见问题](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH、OLLAMA_KV_CACHE_TYPE、OLLAMA_FLASH_ATTENTION、OLLAMA_KEEP_ALIVE以及`ollama ps`（2026年12月23日阅读）。
+- [Intel Processor N100规格](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — 一个内存通道；DDR4-3200、DDR5-4800、LPDDR5-4800（2026年12月23日阅读）。
+- [llama.cpp构建文档](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — CPU后端与构建选项（2026年12月23日阅读）。
+- [It\'s FOSS：无GPU测试本地LLM](https://itsfoss.com/testing-local-llms-without-gpu) — 在i5笔记本上进行的独立纯CPU速度测试，2026年5月15日发布（2026年12月23日阅读）。
+- [dev.to：弱配i5电脑上的五个小型LLM](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — 在i5-10400（单通道DDR4）上使用LM Studio的独立测试，2026年6月15日发布（2026年12月23日阅读）。
+- [ASCII.jp（FIXER）](https://ascii.jp/elem/000/004/382/4382312/) — 在i7-1265U笔记本上使用llama.cpp的速度测试，2026年3月19日发布（2026年12月23日阅读）。
+- [Qiita：i3-14100T上的小模型](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — 包含思考模式与日语结果的Ollama测试，2026年3月20日发布（2026年12月23日阅读）。
+- [Ollama文档：Thinking](https://docs.ollama.com/capabilities/thinking) — API的`think`参数与支持思考的模型（2026年12月23日阅读）。
+- [Qwen3-1.7B模型卡](https://huggingface.co/Qwen/Qwen3-1.7B) — 思考默认开启、`/no_think`、推荐采样设置、100多种语言（2026年12月23日阅读）。
+- [Llama 3.2 3B Instruct模型卡](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — 正式支持的语言（2026年12月23日阅读）。
+- [BitNet b1.58 2B4T模型卡](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — 内存、CPU解码延迟、许可及bitnet.cpp要求（开发者自报数据）（2026年12月23日阅读）。
+- [LM Studio系统要求](https://lmstudio.ai/docs/app/system-requirements) — AVX2、内存和显存建议（2026年12月23日阅读）。
+- [Google博客：Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — 2026年4月2日的发布文章；E2B和E4B被描述为有效参数2B和4B的模型（2026年12月23日阅读）。
+- 限制在于能容纳文件加上下文的空闲内存。Ollama列出Qwen3 8B约5.2 GB、Qwen3 14B约9.3 GB、Qwen3 32B约20 GB，因此粗略规则是Q4下每10亿参数约0.65 GB。32GB电脑可以装下Qwen3 32B，但双通道DDR5-5600下的带宽上限约为4.5 tok/s（89.6 GB/s ÷ 20 GB），只能当作批处理工具。Qwen3 30B-A3B（19 GB）等混合专家模型每个词元只读取几十亿个活跃参数，因此运行速度应当比其文件大小所暗示的更快。Ollama列出Qwen3.5 27B为17–20 GB，因此在同一台电脑上，上限约为4.5–5.3 tok/
+- 内存决定模型大小，CPU决定速度。按本页的Ollama文件大小：约2 GB空闲内存可运行Qwen3 0.6B（523 MB）加nomic-embed-text（274 MB）的简单RAG，4 GB可运行Qwen3 1.7B（1.4 GB），8 GB可运行Phi-4-mini（2.5 GB）或Qwen3 4B（2.5 GB），16 GB可运行Qwen3 8B（5.2 GB），且都要为操作系统和上下文窗口留出余量。双通道内存的带宽约为单条内存的两倍。下载各档推荐的五个模型（Qwen3 1.7B、Phi-4-mini、Qwen3 4B、Qwen3 8B和Llama 3.2 3B）共占用约13.6 G
+- 可能会，因为思考型模型会在最终回答前生成思考词元，而在CPU上每个词元都要耗时。在Qiita的一项测试中（Intel i3-14100T，Ollama v0.18.2，2026年3月20日），Qwen3.5 0.8B的速度约为12–15 tok/s，但为一个单词的回答“Paris”用掉了188个词元，并在多个日语提示上超过300秒的超时；作者当时无法在Ollama中关闭Qwen3.5的思考。Ollama将Qwen3、Qwen3.5和Gemma 4标为“thinking”模型，而Phi-4-mini和Llama 3.2没有。对于Qwen3，模型卡说明在消息中加入`/no_think`可关闭思考，
+- 这取决于具体模型，请查看模型卡。Qwen3-1.7B的模型卡称支持100多种语言和方言；Phi-4-mini的模型卡在支持语言中列出了中文、日语、韩语和德语；Llama 3.2的模型卡正式支持八种语言（英语、德语、法语、意大利语、葡萄牙语、印地语、西班牙语和泰语），未列出中文。ASCII.jp报告日语每个字符约需1至3个词元，因此在相同tok/s下同样的回答耗时更长。在Qiita的测试中（2026年3月20日），DeepSeek-R1-Distill 1.5B用中文回答了日语问题，而Qwen2.5 1.5B在日语上表现最好。依赖某个模型之前，请先用几条真实的中文提示测试。
+- 像BitNet这样的1比特模型能在低配CPU上运行吗？
+- 微软BitNet b1.58 2B4T的模型卡给出不含嵌入层的内存约0.4 GB、CPU解码延迟29 ms（开发者自报数据），采用MIT许可，最大序列长度为4096个词元。模型卡说明，效率优势需要专用运行时bitnet.cpp，标准的transformers库无法获得。PromptQuorum没有测试过该模型。
+- 在旧电脑上可以用LM Studio代替Ollama吗？
+- 可以，前提是电脑满足其要求。LM Studio的系统要求写明，Windows x64需要支持AVX2的CPU，并建议16 GB或以上内存和4 GB显存；在macOS上，8 GB内存可运行小模型（2026年12月23日阅读）。LM Studio提供图形界面，而不是命令行。独立的dev.to测试（2026年6月15日）在i5-10400上使用了LM Studio。本页的速度估算基于Ollama默认设置，LM Studio下的结果可能不同。
+- 저사양 PC용 가장 빠른 로컬 LLM: CPU 전용, GPU 불필요. 최소 사양 RAM 4–16GB별 추천 모델, Qwen3 1.7B 추정 초당 25–40 토큰, RAM 2GB 로컬 RAG.
+- **독립 테스트는 더 낮은 수치를 보였습니다:** 독립적인 보고서 세 건(It\'s FOSS, dev.to, ASCII.jp, 자세한 내용은 속도 섹션)에서 i5 노트북의 Phi 4 Mini는 초당 6.9 토큰, i7-1265U의 Phi-3 Mini는 초당 14.5 토큰으로 측정되었습니다. 위 추정치는 상한으로 보시고, 본인 환경의 수치는 `--verbose`로 확인하십시오.
+- 빠른 모델은 속도를 위해 품질을 희생하며, 샘플링 설정으로 그 손실의 일부를 되찾을 수 있습니다. 고정된 낮은 temperature 대신 모델 카드의 값에서 시작하십시오. Qwen3-1.7B 모델 카드는 비사고 모드에서 temperature 0.7, 사고 모드에서 0.6을 권장하며, 탐욕적 디코딩(greedy decoding)은 끝없는 반복을 일으킬 수 있다고 경고합니다. 정확한 설정은 [temperature 및 top-p 설명](https://www.promptquorum.com/ko/prompt-engineering/temper
+- **속도가 목표라면 사고 모드(thinking)를 끄십시오:** Ollama 라이브러리는 Qwen3, Qwen3.5, Gemma 4를 "thinking" 모델로 분류하며, 이 모델들은 답변 전에 사고 토큰을 출력하므로 초당 10–30 토큰 환경에서는 시간이 더 걸립니다. Qwen3 모델 카드에 따르면 사고는 기본으로 켜져 있고 메시지에 `/no_think`를 넣으면 꺼집니다. Ollama API에서는 `"think": false`로 사고 출력을 요청하지 않을 수 있으며, 사고를 끌 수 없는 모델은 지원하는 가장 낮은 수준을 사용합니
+- **독립 보고서이며 PromptQuorum의 측정이 아닙니다 (2026년 12월 23일에 읽음):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu) (2026년 5월 15일): RAM 약 12 GB의 Intel i5 노트북에서 Ollama로 측정한 결과 Qwen3 0.6B는 약 초당 34–36 토큰, Gemma 4 E2B는 약 초당 9.9 토큰, Phi 4 Mini 3.8B는 약 초당 6.9 토큰이었습니다.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) (2026년 6월 15일): 싱글 채널 DDR4 16 GB의 i5-10400에서 LM Studio로 측정한 결과 Qwen3 0.6B는 약 초당 20 토큰, DeepSeek-R1-Distill 1.5B는 약 초당 10.4 토큰이었으며, 글쓴이는 약 20 GB/s의 메모리 대역폭을 병목으로 꼽았습니다.
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/) (2026년 3월 19일): RAM 32 GB의 i7-1265U 노트북에서 llama.cpp(llama-bench, Q4_K_M)로 측정한 결과 Phi-3 Mini 3.8B는 평균 초당 14.54 토큰, Mistral 7B는 초당 7.70 토큰이었습니다.
+- 이 보고서들은 더 큰 모델에서 위 추정치보다 낮은 속도를 측정했습니다(예: Phi 4 Mini는 초당 6.9 토큰, 추정치는 초당 15–25 토큰). PromptQuorum의 추정치는 상한이며, 싱글 채널이거나 오래된 메모리를 쓰는 PC는 이보다 낮게 나옵니다.
+- 한계는 파일과 컨텍스트를 위한 여유 RAM입니다. Ollama는 Qwen3 8B를 약 5.2 GB, Qwen3 14B를 9.3 GB, Qwen3 32B를 20 GB로 표기하므로, 대략적인 기준은 Q4에서 10억 파라미터당 0.65 GB입니다. RAM 32 GB PC는 Qwen3 32B를 담을 수 있지만, 듀얼 채널 DDR5-5600의 대역폭 상한은 약 초당 4.5 토큰(89.6 GB/s ÷ 20 GB)이어서 배치 작업용 도구에 가깝습니다. Qwen3 30B-A3B(19 GB) 같은 Mixture-of-Experts 모델은 토큰당 활
+- 저사양 PC에서 로컬 LLM을 실행하기 위한 최소 사양은 무엇입니까?
+- RAM이 모델 크기를, CPU가 속도를 결정합니다. 이 페이지의 Ollama 파일 크기 기준으로 여유 RAM 약 2 GB면 Qwen3 0.6B(523 MB)와 nomic-embed-text(274 MB)로 간단한 RAG를, 4 GB면 Qwen3 1.7B(1.4 GB)를, 8 GB면 Phi-4-mini(2.5 GB) 또는 Qwen3 4B(2.5 GB)를, 16 GB면 Qwen3 8B(5.2 GB)를 실행할 수 있으며, 모두 운영체제와 컨텍스트 창을 위한 여유가 필요합니다. 듀얼 채널 RAM은 램 한 개를 쓸 때보다 메모리 대역폭이 대
+- Qwen3의 사고 모드는 저사양 PC에서 속도를 떨어뜨립니까?
+- 그럴 수 있습니다. 사고 모델은 최종 답변 전에 사고 토큰을 생성하고, CPU에서는 토큰 하나하나가 시간을 소모하기 때문입니다. Qiita의 테스트(Intel i3-14100T, Ollama v0.18.2, 2026년 3월 20일)에서 Qwen3.5 0.8B는 약 초당 12–15 토큰으로 동작했지만, 한 단어짜리 답 "Paris"에 188토큰을 썼고 일본어 프롬프트 여러 개에서 300초 제한을 넘겼습니다. 글쓴이는 당시 Ollama에서 Qwen3.5의 사고를 끌 수 없었습니다. Ollama는 Qwen3, Qwen3.5, Gemma 
+- 이런 작은 모델은 한국어에서도 잘 작동합니까?
+- 모델마다 다르므로 모델 카드를 확인하십시오. Qwen3-1.7B 카드는 100개 이상의 언어와 방언을 지원한다고 밝히고, Phi-4-mini 카드는 지원 언어에 한국어, 일본어, 독일어를 포함합니다. Llama 3.2 카드가 공식 지원하는 언어는 여덟 개(영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어)이며 한국어와 일본어는 없습니다. ASCII.jp는 일본어 글자 하나당 약 1~3토큰이라고 보고했으므로, 같은 속도에서도 같은 내용의 답변에 시간이 더 걸립니다. Qiita의 테스트(2026년 3월 20
+- BitNet 같은 1비트 모델도 저사양 CPU에서 실행됩니까?
+- Microsoft의 BitNet b1.58 2B4T 모델 카드에는 임베딩을 제외한 메모리 약 0.4 GB, CPU 디코딩 지연 29 ms(개발사 보고 수치), MIT 라이선스, 최대 시퀀스 길이 4096토큰이 적혀 있습니다. 카드에 따르면 효율 이점은 전용 런타임인 bitnet.cpp에서만 얻을 수 있고 표준 transformers 라이브러리에서는 얻을 수 없습니다. PromptQuorum은 이 모델을 테스트하지 않았습니다.
+- 오래된 PC에서 Ollama 대신 LM Studio를 써도 됩니까?
+- 요구 사항을 충족하면 가능합니다. LM Studio 시스템 요구 사항에는 Windows x64에서 AVX2를 지원하는 CPU가 필요하고 RAM 16 GB 이상과 VRAM 4 GB를 권장한다고 적혀 있으며, macOS에서는 RAM 8 GB로도 작은 모델을 쓸 수 있다고 합니다(2026년 12월 23일에 읽음). LM Studio는 명령줄 대신 그래픽 화면을 제공합니다. 독립적인 dev.to 테스트(2026년 6월 15일)는 i5-10400에서 LM Studio를 사용했습니다. 이 페이지의 속도 추정치는 Ollama 기본 설정 기준이며
+- [Phi-4 Mini 모델 카드](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. 개발사가 보고한 벤치마크 결과; 2025년 출시 (2026년 12월 23일에 읽음).
+- [Ollama 라이브러리: Qwen3](https://ollama.com/library/qwen3) — qwen3:0.6b, 1.7b, 4b, 8b의 파일 크기와 컨텍스트 길이 (2026년 12월 23일에 읽음).
+- [Ollama 라이브러리: Qwen3.5](https://ollama.com/library/qwen3.5) — qwen3.5:0.8b, 2b, 4b의 파일 크기 (2026년 12월 23일에 읽음).
+- [Ollama 라이브러리: Gemma 4](https://ollama.com/library/gemma4) — gemma4:e2b 다운로드 크기와 128K 컨텍스트 (2026년 12월 23일에 읽음).
+- [Ollama 라이브러리: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB, 128K 컨텍스트 (2026년 12월 23일에 읽음).
+- [Ollama 라이브러리: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — 274 MB 임베딩 모델, 2K 컨텍스트 창 (2026년 12월 23일에 읽음).
+- [Ollama 문서: GPU 지원](https://docs.ollama.com/gpu) — Vulkan, ROCm 및 OLLAMA_VULKAN을 포함한 GPU 선택 변수 (2026년 12월 23일에 읽음).
+- [Ollama 문서: FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE 및 `ollama ps` (2026년 12월 23일에 읽음).
+- [Intel Processor N100 사양](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — 메모리 채널 하나; DDR4-3200, DDR5-4800, LPDDR5-4800 (2026년 12월 23일에 읽음).
+- [llama.cpp 빌드 문서](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — CPU 백엔드와 빌드 옵션 (2026년 12월 23일에 읽음).
+- [It\'s FOSS: GPU 없이 로컬 LLM 테스트](https://itsfoss.com/testing-local-llms-without-gpu) — i5 노트북에서 진행한 독립적인 CPU 전용 속도 테스트, 2026년 5월 15일 게시 (2026년 12월 23일에 읽음).
+- [dev.to: 사양 낮은 i5 PC에서 소형 LLM 5종 테스트](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — 싱글 채널 DDR4의 i5-10400에서 LM Studio로 진행한 독립 테스트, 2026년 6월 15일 게시 (2026년 12월 23일에 읽음).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — i7-1265U 노트북에서 llama.cpp로 진행한 속도 테스트, 2026년 3월 19일 게시 (2026년 12월 23일에 읽음).
+- [Qiita: i3-14100T의 소형 모델](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — 사고 모드와 일본어 결과를 포함한 Ollama 테스트, 2026년 3월 20일 게시 (2026년 12월 23일에 읽음).
+- [Ollama 문서: Thinking](https://docs.ollama.com/capabilities/thinking) — API의 `think` 매개변수와 사고를 지원하는 모델 (2026년 12월 23일에 읽음).
+- [Qwen3-1.7B 모델 카드](https://huggingface.co/Qwen/Qwen3-1.7B) — 사고 기본값, `/no_think`, 권장 샘플링 설정, 100개 이상의 언어 (2026년 12월 23일에 읽음).
+- [Llama 3.2 3B Instruct 모델 카드](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — 공식 지원 언어 (2026년 12월 23일에 읽음).
+- [BitNet b1.58 2B4T 모델 카드](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — 메모리, CPU 디코딩 지연, 라이선스, bitnet.cpp 요건(개발사 보고 수치) (2026년 12월 23일에 읽음).
+- [LM Studio 시스템 요구 사항](https://lmstudio.ai/docs/app/system-requirements) — AVX2, RAM, VRAM 권장 사항 (2026년 12월 23일에 읽음).
+- [Google 블로그: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — 2026년 4월 2일자 발표. E2B와 E4B는 유효 2B, 4B 파라미터 모델로 설명됨 (2026년 12월 23일에 읽음).
+- 한계는 파일과 컨텍스트를 위한 여유 RAM입니다. Ollama는 Qwen3 8B를 약 5.2 GB, Qwen3 14B를 9.3 GB, Qwen3 32B를 20 GB로 표기하므로, 대략적인 기준은 Q4에서 10억 파라미터당 0.65 GB입니다. RAM 32 GB PC는 Qwen3 32B를 담을 수 있지만, 듀얼 채널 DDR5-5600의 대역폭 상한은 약 초당 4.5 토큰(89.6 GB/s ÷ 20 GB)이어서 배치 작업용 도구에 가깝습니다. Qwen3 30B-A3B(19 GB) 같은 Mixture-of-Experts 모델은 토큰당 활
+- 저사양 PC에서 로컬 LLM을 실행하기 위한 최소 사양은 무엇입니까?
+- RAM이 모델 크기를, CPU가 속도를 결정합니다. 이 페이지의 Ollama 파일 크기 기준으로 여유 RAM 약 2 GB면 Qwen3 0.6B(523 MB)와 nomic-embed-text(274 MB)로 간단한 RAG를, 4 GB면 Qwen3 1.7B(1.4 GB)를, 8 GB면 Phi-4-mini(2.5 GB) 또는 Qwen3 4B(2.5 GB)를, 16 GB면 Qwen3 8B(5.2 GB)를 실행할 수 있으며, 모두 운영체제와 컨텍스트 창을 위한 여유가 필요합니다. 듀얼 채널 RAM은 램 한 개를 쓸 때보다 메모리 대역폭이 대
+- Qwen3의 사고 모드는 저사양 PC에서 속도를 떨어뜨립니까?
+- 그럴 수 있습니다. 사고 모델은 최종 답변 전에 사고 토큰을 생성하고, CPU에서는 토큰 하나하나가 시간을 소모하기 때문입니다. Qiita의 테스트(Intel i3-14100T, Ollama v0.18.2, 2026년 3월 20일)에서 Qwen3.5 0.8B는 약 초당 12–15 토큰으로 동작했지만, 한 단어짜리 답 "Paris"에 188토큰을 썼고 일본어 프롬프트 여러 개에서 300초 제한을 넘겼습니다. 글쓴이는 당시 Ollama에서 Qwen3.5의 사고를 끌 수 없었습니다. Ollama는 Qwen3, Qwen3.5, Gemma 
+- 이런 작은 모델은 한국어에서도 잘 작동합니까?
+- 모델마다 다르므로 모델 카드를 확인하십시오. Qwen3-1.7B 카드는 100개 이상의 언어와 방언을 지원한다고 밝히고, Phi-4-mini 카드는 지원 언어에 한국어, 일본어, 독일어를 포함합니다. Llama 3.2 카드가 공식 지원하는 언어는 여덟 개(영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어)이며 한국어와 일본어는 없습니다. ASCII.jp는 일본어 글자 하나당 약 1~3토큰이라고 보고했으므로, 같은 속도에서도 같은 내용의 답변에 시간이 더 걸립니다. Qiita의 테스트(2026년 3월 20
+- BitNet 같은 1비트 모델도 저사양 CPU에서 실행됩니까?
+- Microsoft의 BitNet b1.58 2B4T 모델 카드에는 임베딩을 제외한 메모리 약 0.4 GB, CPU 디코딩 지연 29 ms(개발사 보고 수치), MIT 라이선스, 최대 시퀀스 길이 4096토큰이 적혀 있습니다. 카드에 따르면 효율 이점은 전용 런타임인 bitnet.cpp에서만 얻을 수 있고 표준 transformers 라이브러리에서는 얻을 수 없습니다. PromptQuorum은 이 모델을 테스트하지 않았습니다.
+- 오래된 PC에서 Ollama 대신 LM Studio를 써도 됩니까?
+- 요구 사항을 충족하면 가능합니다. LM Studio 시스템 요구 사항에는 Windows x64에서 AVX2를 지원하는 CPU가 필요하고 RAM 16 GB 이상과 VRAM 4 GB를 권장한다고 적혀 있으며, macOS에서는 RAM 8 GB로도 작은 모델을 쓸 수 있다고 합니다(2026년 12월 23일에 읽음). LM Studio는 명령줄 대신 그래픽 화면을 제공합니다. 독립적인 dev.to 테스트(2026년 6월 15일)는 i5-10400에서 LM Studio를 사용했습니다. 이 페이지의 속도 추정치는 Ollama 기본 설정 기준이며
+
+## 2026-12-23 (vs origin/main)
+- independent CPU-only tok/s reports (It\'s FOSS, dev.to, ASCII.jp, Qiita)
+- **Independent tests read lower:** three independent reports (It\'s FOSS, dev.to, ASCII.jp; details in the speed section below) measured 6.9 tok/s for Phi 4 Mini on an i5 laptop and 14.5 tok/s for Phi-3 Mini on an i7-1265U, so treat the estimates above as ceilings and read your own `--verbose` figure
+- Faster models trade quality for speed, and sampling settings can recover some of the loss. Instead of a fixed low temperature, start from the model card: the Qwen3-1.7B card recommends temperature 0.7 in non-thinking mode and 0.6 in thinking mode, and warns that greedy decoding can lead to endless r
+- **Turn thinking off when speed matters:** the Ollama library tags Qwen3, Qwen3.5 and Gemma 4 as "thinking" models, which write reasoning tokens before the answer, and that costs time at 10–30 tok/s. The Qwen3 model card says thinking is on by default and a `/no_think` message switches it off. In the
+- **Independent reports, not PromptQuorum measurements (read on 23 December 2026):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu), 15 May 2026: on an Intel i5 laptop with about 12 GB of RAM using Ollama, Qwen3 0.6B reached about 34–36 tok/s, Gemma 4 E2B about 9.9 tok/s and Phi 4 Mini 3.8B about 6.9 tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm), 15 June 2026: on an i5-10400 with 16 GB of single-channel DDR4 in LM Studio, Qwen3 0.6B reached about 20 tok/s and DeepSeek-R1-Distill 1.5B about 10.4 tok/s; the author names the roug
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/), 19 March 2026: on an i7-1265U laptop with 32 GB of RAM using llama.cpp (llama-bench, Q4_K_M), Phi-3 Mini 3.8B averaged 14.54 tok/s and Mistral 7B 7.70 tok/s.
+- These reports measured lower speeds for the larger models than the estimates above (for example 6.9 tok/s for Phi 4 Mini against the 15–25 tok/s estimate). PromptQuorum\'s estimates are ceilings, and a machine with single-channel or older memory lands below them.
+- The limit is free RAM for the file plus context. Ollama lists about 5.2 GB for Qwen3 8B, 9.3 GB for Qwen3 14B and 20 GB for Qwen3 32B, so a rough rule is 0.65 GB per billion parameters at Q4. A 32 GB PC can hold Qwen3 32B, but the bandwidth ceiling on dual-channel DDR5-5600 is about 4.5 tok/s (89.6 
+- What are the minimum specs for running a local LLM on an old PC?
+- RAM sets the model size and the CPU sets the speed. Using the Ollama file sizes on this page, about 2 GB of free RAM holds Qwen3 0.6B (523 MB) plus nomic-embed-text (274 MB) for simple RAG, 4 GB holds Qwen3 1.7B (1.4 GB), 8 GB holds Phi-4-mini (2.5 GB) or Qwen3 4B (2.5 GB), and 16 GB holds Qwen3 8B 
+- Does thinking mode slow down Qwen3 on a low-end PC?
+- It can, because a thinking model generates reasoning tokens before the final answer, and on a CPU every token costs time. In a Qiita test on an Intel i3-14100T with Ollama v0.18.2 (20 March 2026), Qwen3.5 0.8B ran at about 12–15 tok/s but used 188 tokens to produce the one-word answer "Paris" and ti
+- Do these small models work well in Japanese, Korean or German?
+- It depends on the model, so check its model card. The Qwen3-1.7B card lists 100+ languages and dialects; the Phi-4-mini card lists Japanese, Korean and German among its supported languages; the Llama 3.2 card officially supports eight languages (English, German, French, Italian, Portuguese, Hindi, S
+- Can a 1-bit model like BitNet run on a low-end CPU?
+- Microsoft\'s BitNet b1.58 2B4T model card reports about 0.4 GB of non-embedding memory and a CPU decoding latency of 29 ms (developer-reported), under an MIT licence with a 4096-token maximum sequence length. The card states that the efficiency gains need the dedicated bitnet.cpp runtime and do not 
+- Can I use LM Studio instead of Ollama on an old PC?
+- Yes, if the machine meets its requirements. LM Studio\'s system requirements list a CPU with AVX2 for Windows x64 and recommend 16 GB of RAM or more and 4 GB of VRAM; on macOS, 8 GB of RAM works with smaller models (read on 23 December 2026). LM Studio offers a graphical interface instead of the com
+- [Phi-4 Mini Model Card](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. Developer-reported benchmark results; released 2025 (read on 23 December 2026).
+- [Ollama library: Qwen3](https://ollama.com/library/qwen3) — file sizes and context lengths for qwen3:0.6b, 1.7b, 4b and 8b (read on 23 December 2026).
+- [Ollama library: Qwen3.5](https://ollama.com/library/qwen3.5) — file sizes for qwen3.5:0.8b, 2b and 4b (read on 23 December 2026).
+- [Ollama library: Gemma 4](https://ollama.com/library/gemma4) — gemma4:e2b download size and 128K context (read on 23 December 2026).
+- [Ollama library: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB, 128K context (read on 23 December 2026).
+- [Ollama library: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — 274 MB embedding model, 2K context window (read on 23 December 2026).
+- [Ollama documentation: GPU support](https://docs.ollama.com/gpu) — Vulkan, ROCm and GPU selection variables including OLLAMA_VULKAN (read on 23 December 2026).
+- [Ollama documentation: FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE and `ollama ps` (read on 23 December 2026).
+- [Intel Processor N100 specifications](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — one memory channel; DDR4-3200, DDR5-4800, LPDDR5-4800 (read on 23 December 2026).
+- [llama.cpp build documentation](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — CPU backends and build options (read on 23 December 2026).
+- [It\'s FOSS: testing local LLMs without a GPU](https://itsfoss.com/testing-local-llms-without-gpu) — independent CPU-only speed tests on an i5 laptop, published 15 May 2026 (read on 23 December 2026).
+- [dev.to: five small LLMs on a weak i5 PC](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — independent LM Studio tests on an i5-10400 with single-channel DDR4, published 15 June 2026 (read on 23 December 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — llama.cpp speed tests on an i7-1265U laptop, published 19 March 2026 (read on 23 December 2026).
+- [Qiita: small models on an i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — Ollama tests including thinking-mode and Japanese results, published 20 March 2026 (read on 23 December 2026).
+- [Ollama documentation: thinking](https://docs.ollama.com/capabilities/thinking) — the `think` API parameter and thinking-capable models (read on 23 December 2026).
+- [Qwen3-1.7B model card](https://huggingface.co/Qwen/Qwen3-1.7B) — thinking default, `/no_think`, recommended sampling settings, 100+ languages (read on 23 December 2026).
+- [Llama 3.2 3B Instruct model card](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — officially supported languages (read on 23 December 2026).
+- [BitNet b1.58 2B4T model card](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — memory, CPU decoding latency, licence and bitnet.cpp requirement (developer-reported) (read on 23 December 2026).
+- [LM Studio system requirements](https://lmstudio.ai/docs/app/system-requirements) — AVX2, RAM and VRAM recommendations (read on 23 December 2026).
+- [Google blog: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — announcement dated 2 April 2026; E2B and E4B described as effective 2B and 4B parameter models (read on 23 December 2026).
+- The limit is free RAM for the file plus context. Ollama lists about 5.2 GB for Qwen3 8B, 9.3 GB for Qwen3 14B and 20 GB for Qwen3 32B, so a rough rule is 0.65 GB per billion parameters at Q4. A 32 GB PC can hold Qwen3 32B, but the bandwidth ceiling on dual-channel DDR5-5600 is about 4.5 tok/s (89.6 
+- What are the minimum specs for running a local LLM on an old PC?
+- RAM sets the model size and the CPU sets the speed. Using the Ollama file sizes on this page, about 2 GB of free RAM holds Qwen3 0.6B (523 MB) plus nomic-embed-text (274 MB) for simple RAG, 4 GB holds Qwen3 1.7B (1.4 GB), 8 GB holds Phi-4-mini (2.5 GB) or Qwen3 4B (2.5 GB), and 16 GB holds Qwen3 8B 
+- Does thinking mode slow down Qwen3 on a low-end PC?
+- It can, because a thinking model generates reasoning tokens before the final answer, and on a CPU every token costs time. In a Qiita test on an Intel i3-14100T with Ollama v0.18.2 (20 March 2026), Qwen3.5 0.8B ran at about 12–15 tok/s but used 188 tokens to produce the one-word answer "Paris" and ti
+- Do these small models work well in Japanese, Korean or German?
+- It depends on the model, so check its model card. The Qwen3-1.7B card lists 100+ languages and dialects; the Phi-4-mini card lists Japanese, Korean and German among its supported languages; the Llama 3.2 card officially supports eight languages (English, German, French, Italian, Portuguese, Hindi, S
+- Can a 1-bit model like BitNet run on a low-end CPU?
+- Microsoft\'s BitNet b1.58 2B4T model card reports about 0.4 GB of non-embedding memory and a CPU decoding latency of 29 ms (developer-reported), under an MIT licence with a 4096-token maximum sequence length. The card states that the efficiency gains need the dedicated bitnet.cpp runtime and do not 
+- Can I use LM Studio instead of Ollama on an old PC?
+- Yes, if the machine meets its requirements. LM Studio\'s system requirements list a CPU with AVX2 for Windows x64 and recommend 16 GB of RAM or more and 4 GB of VRAM; on macOS, 8 GB of RAM works with smaller models (read on 23 December 2026). LM Studio offers a graphical interface instead of the com
+- **Las pruebas independientes dan cifras más bajas:** tres informes independientes (It\'s FOSS, dev.to, ASCII.jp; detalles en la sección de velocidades) midieron 6,9 tok/s con Phi 4 Mini en un portátil i5 y 14,5 tok/s con Phi-3 Mini en un i7-1265U, así que trata las estimaciones de arriba como techos
+- Los modelos más rápidos sacrifican calidad por velocidad, y los ajustes de muestreo pueden recuperar parte de esa pérdida. En lugar de fijar una temperature baja, parte de la ficha del modelo: la ficha de Qwen3-1.7B recomienda temperature 0,7 en modo sin razonamiento y 0,6 en modo de razonamiento, y
+- **Desactiva el modo de razonamiento (thinking) si buscas velocidad:** la biblioteca de Ollama etiqueta Qwen3, Qwen3.5 y Gemma 4 como modelos "thinking", que escriben tokens de razonamiento antes de la respuesta, y eso cuesta tiempo con 10–30 tok/s. La ficha de Qwen3 indica que el razonamiento viene 
+- **Informes independientes, no mediciones de PromptQuorum (leídos el 23 de diciembre de 2026):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu), 15 de mayo de 2026: en un portátil Intel i5 con unos 12 GB de RAM y Ollama, Qwen3 0.6B alcanzó unos 34–36 tok/s, Gemma 4 E2B unos 9,9 tok/s y Phi 4 Mini 3.8B unos 6,9 tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm), 15 de junio de 2026: en un i5-10400 con 16 GB de DDR4 monocanal y LM Studio, Qwen3 0.6B alcanzó unos 20 tok/s y DeepSeek-R1-Distill 1.5B unos 10,4 tok/s; el autor señala el ancho de b
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/), 19 de marzo de 2026: en un portátil i7-1265U con 32 GB de RAM y llama.cpp (llama-bench, Q4_K_M), Phi-3 Mini 3.8B promedió 14,54 tok/s y Mistral 7B 7,70 tok/s.
+- Estos informes midieron velocidades inferiores a las estimaciones de arriba para los modelos más grandes (por ejemplo 6,9 tok/s con Phi 4 Mini frente a la estimación de 15–25 tok/s). Las estimaciones de PromptQuorum son techos, y un equipo con memoria monocanal o más antigua queda por debajo.
+- El límite es la RAM libre para el archivo más el contexto. Ollama lista unos 5.2 GB para Qwen3 8B, 9.3 GB para Qwen3 14B y 20 GB para Qwen3 32B, así que una regla aproximada es 0.65 GB por cada mil millones de parámetros en Q4. Un PC con 32 GB puede alojar Qwen3 32B, pero el techo de ancho de banda 
+- ¿Cuáles son las especificaciones mínimas para ejecutar un LLM local en un PC antiguo?
+- La RAM fija el tamaño del modelo y la CPU fija la velocidad. Con los tamaños de archivo de Ollama de esta página, unos 2 GB de RAM libres bastan para Qwen3 0.6B (523 MB) más nomic-embed-text (274 MB) en un RAG sencillo, 4 GB para Qwen3 1.7B (1,4 GB), 8 GB para Phi-4-mini (2,5 GB) o Qwen3 4B (2,5 GB)
+- ¿El modo de razonamiento (thinking) ralentiza Qwen3 en un PC de gama baja?
+- Puede hacerlo, porque un modelo con razonamiento genera tokens de razonamiento antes de la respuesta final y en una CPU cada token cuesta tiempo. En una prueba de Qiita con un Intel i3-14100T y Ollama v0.18.2 (20 de marzo de 2026), Qwen3.5 0.8B funcionó a unos 12–15 tok/s, pero gastó 188 tokens para
+- ¿Funcionan bien estos modelos pequeños en español?
+- Depende del modelo, así que revisa su ficha. La ficha de Qwen3-1.7B indica más de 100 idiomas y dialectos; la de Phi-4-mini incluye español, japonés, coreano y alemán entre sus idiomas admitidos; la de Llama 3.2 admite oficialmente ocho idiomas (inglés, alemán, francés, italiano, portugués, hindi, e
+- ¿Puede un modelo de 1 bit como BitNet funcionar en una CPU modesta?
+- La ficha de BitNet b1.58 2B4T de Microsoft indica unos 0,4 GB de memoria sin contar los embeddings y una latencia de decodificación en CPU de 29 ms (cifras del propio desarrollador), con licencia MIT y una longitud máxima de secuencia de 4096 tokens. La ficha precisa que la ganancia de eficiencia re
+- ¿Puedo usar LM Studio en lugar de Ollama en un PC antiguo?
+- Sí, si el equipo cumple sus requisitos. Los requisitos de sistema de LM Studio indican, para Windows x64, una CPU con AVX2, y recomiendan 16 GB de RAM o más y 4 GB de VRAM; en macOS, 8 GB de RAM sirven para modelos pequeños (leídos el 23 de diciembre de 2026). LM Studio ofrece una interfaz gráfica e
+- [Ficha del modelo Phi-4 Mini](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. Resultados de benchmark reportados por el desarrollador; lanzado en 2025 (leído el 23 de diciembre de 2026).
+- [Biblioteca de Ollama: Qwen3](https://ollama.com/library/qwen3) — tamaños de archivo y longitudes de contexto de qwen3:0.6b, 1.7b, 4b y 8b (leído el 23 de diciembre de 2026).
+- [Biblioteca de Ollama: Qwen3.5](https://ollama.com/library/qwen3.5) — tamaños de archivo de qwen3.5:0.8b, 2b y 4b (leído el 23 de diciembre de 2026).
+- [Biblioteca de Ollama: Gemma 4](https://ollama.com/library/gemma4) — tamaño de descarga de gemma4:e2b y contexto de 128K (leído el 23 de diciembre de 2026).
+- [Biblioteca de Ollama: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB, contexto de 128K (leído el 23 de diciembre de 2026).
+- [Biblioteca de Ollama: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — modelo de embeddings de 274 MB, ventana de contexto de 2K (leído el 23 de diciembre de 2026).
+- [Documentación de Ollama: soporte de GPU](https://docs.ollama.com/gpu) — Vulkan, ROCm y variables de selección de GPU, incluida OLLAMA_VULKAN (leído el 23 de diciembre de 2026).
+- [Documentación de Ollama: preguntas frecuentes](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE y `ollama ps` (leído el 23 de diciembre de 2026).
+- [Especificaciones del procesador Intel N100](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — un canal de memoria; DDR4-3200, DDR5-4800, LPDDR5-4800 (leído el 23 de diciembre de 2026).
+- [Documentación de compilación de llama.cpp](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — backends de CPU y opciones de compilación (leído el 23 de diciembre de 2026).
+- [It\'s FOSS: LLM locales sin GPU](https://itsfoss.com/testing-local-llms-without-gpu) — pruebas de velocidad independientes solo con CPU en un portátil i5, publicadas el 15 de mayo de 2026 (leído el 23 de diciembre de 2026).
+- [dev.to: cinco LLM pequeños en un PC i5 modesto](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — pruebas independientes con LM Studio en un i5-10400 con DDR4 monocanal, publicadas el 15 de junio de 2026 (leído el 23 de diciembre de 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — pruebas de velocidad con llama.cpp en un portátil i7-1265U, publicadas el 19 de marzo de 2026 (leído el 23 de diciembre de 2026).
+- [Qiita: modelos pequeños en un i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — pruebas con Ollama, incluidos resultados del modo de razonamiento y en japonés, publicadas el 20 de marzo de 2026 (leído el 23 de diciembre de 2026).
+- [Documentación de Ollama: thinking](https://docs.ollama.com/capabilities/thinking) — el parámetro `think` de la API y los modelos con razonamiento (leído el 23 de diciembre de 2026).
+- [Ficha del modelo Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) — razonamiento activado por defecto, `/no_think`, ajustes de muestreo recomendados, más de 100 idiomas (leído el 23 de diciembre de 2026).
+- [Ficha del modelo Llama 3.2 3B Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — idiomas admitidos oficialmente (leído el 23 de diciembre de 2026).
+- [Ficha del modelo BitNet b1.58 2B4T](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — memoria, latencia de decodificación en CPU, licencia y requisito de bitnet.cpp (datos del desarrollador) (leído el 23 de diciembre de 2026).
+- [Requisitos de sistema de LM Studio](https://lmstudio.ai/docs/app/system-requirements) — recomendaciones de AVX2, RAM y VRAM (leído el 23 de diciembre de 2026).
+- [Blog de Google: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — anuncio del 2 de abril de 2026; E2B y E4B descritos como modelos de 2B y 4B parámetros efectivos (leído el 23 de diciembre de 2026).
+- El límite es la RAM libre para el archivo más el contexto. Ollama lista unos 5.2 GB para Qwen3 8B, 9.3 GB para Qwen3 14B y 20 GB para Qwen3 32B, así que una regla aproximada es 0.65 GB por cada mil millones de parámetros en Q4. Un PC con 32 GB puede alojar Qwen3 32B, pero el techo de ancho de banda 
+- ¿Cuáles son las especificaciones mínimas para ejecutar un LLM local en un PC antiguo?
+- La RAM fija el tamaño del modelo y la CPU fija la velocidad. Con los tamaños de archivo de Ollama de esta página, unos 2 GB de RAM libres bastan para Qwen3 0.6B (523 MB) más nomic-embed-text (274 MB) en un RAG sencillo, 4 GB para Qwen3 1.7B (1,4 GB), 8 GB para Phi-4-mini (2,5 GB) o Qwen3 4B (2,5 GB)
+- ¿El modo de razonamiento (thinking) ralentiza Qwen3 en un PC de gama baja?
+- Puede hacerlo, porque un modelo con razonamiento genera tokens de razonamiento antes de la respuesta final y en una CPU cada token cuesta tiempo. En una prueba de Qiita con un Intel i3-14100T y Ollama v0.18.2 (20 de marzo de 2026), Qwen3.5 0.8B funcionó a unos 12–15 tok/s, pero gastó 188 tokens para
+- ¿Funcionan bien estos modelos pequeños en español?
+- Depende del modelo, así que revisa su ficha. La ficha de Qwen3-1.7B indica más de 100 idiomas y dialectos; la de Phi-4-mini incluye español, japonés, coreano y alemán entre sus idiomas admitidos; la de Llama 3.2 admite oficialmente ocho idiomas (inglés, alemán, francés, italiano, portugués, hindi, e
+- ¿Puede un modelo de 1 bit como BitNet funcionar en una CPU modesta?
+- La ficha de BitNet b1.58 2B4T de Microsoft indica unos 0,4 GB de memoria sin contar los embeddings y una latencia de decodificación en CPU de 29 ms (cifras del propio desarrollador), con licencia MIT y una longitud máxima de secuencia de 4096 tokens. La ficha precisa que la ganancia de eficiencia re
+- ¿Puedo usar LM Studio en lugar de Ollama en un PC antiguo?
+- Sí, si el equipo cumple sus requisitos. Los requisitos de sistema de LM Studio indican, para Windows x64, una CPU con AVX2, y recomiendan 16 GB de RAM o más y 4 GB de VRAM; en macOS, 8 GB de RAM sirven para modelos pequeños (leídos el 23 de diciembre de 2026). LM Studio ofrece una interfaz gráfica e
+- **الاختبارات المستقلة تعطي أرقاماً أقل:** قاست ثلاثة تقارير مستقلة (It\'s FOSS وdev.to وASCII.jp؛ التفاصيل في قسم السرعات) سرعة 6.9 tok/s لنموذج Phi 4 Mini على حاسوب محمول بمعالج i5، و14.5 tok/s لنموذج Phi-3 Mini على معالج i7-1265U؛ لذا اعتبر التقديرات أعلاه سقوفاً واقرأ رقمك الفعلي من `--verbose`.
+- تضحّي النماذج الأسرع بالجودة مقابل السرعة، ويمكن لإعدادات أخذ العينات أن تستعيد جزءاً من هذه الخسارة. بدلاً من تثبيت temperature منخفض، ابدأ من بطاقة النموذج: توصي بطاقة Qwen3-1.7B بقيمة temperature تساوي 0.7 في وضع عدم التفكير و0.6 في وضع التفكير، وتحذّر من أن فك الترميز الجشع (greedy decoding) قد 
+- **عطّل وضع التفكير (thinking) إذا كانت السرعة هدفك:** تصنّف مكتبة Ollama نماذج Qwen3 وQwen3.5 وGemma 4 بوسم "thinking"، وهذه النماذج تكتب رموز تفكير قبل الإجابة، وهذا يكلّف وقتاً عند سرعة 10–30 tok/s. تذكر بطاقة Qwen3 أن التفكير مفعّل افتراضياً وأن إضافة `/no_think` في الرسالة تعطّله. وفي واجهة Olla
+- **تقارير مستقلة وليست قياسات من PromptQuorum (قُرئت في 23 ديسمبر 2026):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu)، 15 مايو 2026: على حاسوب محمول بمعالج Intel i5 وذاكرة نحو 12 GB مع Ollama، بلغ Qwen3 0.6B نحو 34–36 tok/s وGemma 4 E2B نحو 9.9 tok/s وPhi 4 Mini 3.8B نحو 6.9 tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm)، 15 يونيو 2026: على معالج i5-10400 مع ذاكرة DDR4 أحادية القناة بسعة 16 GB وبرنامج LM Studio، بلغ Qwen3 0.6B نحو 20 tok/s وDeepSeek-R1-Distill 1.5B نحو 10.4 tok/s؛ ويذكر الكاتب أن عرض ن
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/)، 19 مارس 2026: على حاسوب محمول بمعالج i7-1265U وذاكرة 32 GB مع llama.cpp (llama-bench وQ4_K_M)، بلغ متوسط Phi-3 Mini 3.8B نحو 14.54 tok/s وMistral 7B نحو 7.70 tok/s.
+- سجّلت هذه التقارير سرعات أقل من التقديرات أعلاه للنماذج الأكبر (مثلاً 6.9 tok/s لـ Phi 4 Mini مقابل تقدير 15–25 tok/s). تقديرات PromptQuorum سقوف قصوى، والجهاز بذاكرة أحادية القناة أو أقدم يقع دونها.
+- الحد هو الرام الحرة لاستيعاب الملف مع السياق. يدرج Ollama نحو 5.2 GB لـ Qwen3 8B، و9.3 GB لـ Qwen3 14B، و20 GB لـ Qwen3 32B، فالقاعدة التقريبية 0.65 GB لكل مليار معامل بصيغة Q4. يستطيع كمبيوتر بذاكرة 32 جيجابايت استيعاب Qwen3 32B، لكن سقف عرض النطاق على DDR5-5600 ثنائية القناة نحو 4.5 tok/s (89.6 GB
+- ما الحد الأدنى من المواصفات لتشغيل LLM محلي على حاسوب قديم؟
+- تحدد الذاكرة RAM حجم النموذج، ويحدد المعالج السرعة. بحسب أحجام ملفات Ollama في هذه الصفحة: يكفي نحو 2 GB من الذاكرة الحرة لـ Qwen3 0.6B (523 MB) مع nomic-embed-text (274 MB) في RAG بسيط، و4 GB لـ Qwen3 1.7B (1.4 GB)، و8 GB لـ Phi-4-mini (2.5 GB) أو Qwen3 4B (2.5 GB)، و16 GB لـ Qwen3 8B (5.2 GB)، مع 
+- هل يبطئ وضع التفكير نموذج Qwen3 على حاسوب ضعيف؟
+- قد يفعل، لأن نموذج التفكير يولّد رموز تفكير قبل الإجابة النهائية، وكل رمز على المعالج يكلّف وقتاً. في اختبار على Qiita باستخدام Intel i3-14100T وOllama v0.18.2 (20 مارس 2026)، عمل Qwen3.5 0.8B بنحو 12–15 tok/s، لكنه استهلك 188 رمزاً لإنتاج الإجابة ذات الكلمة الواحدة "Paris" وتجاوز مهلة 300 ثانية في 
+- هل تعمل هذه النماذج الصغيرة جيداً باللغة العربية؟
+- يختلف ذلك من نموذج إلى آخر، فراجع بطاقته. تذكر بطاقة Qwen3-1.7B أكثر من 100 لغة ولهجة؛ وتدرج بطاقة Phi-4-mini العربية واليابانية والكورية والألمانية بين لغاتها المدعومة؛ أما بطاقة Llama 3.2 فتدعم رسمياً ثماني لغات (الإنجليزية والألمانية والفرنسية والإيطالية والبرتغالية والهندية والإسبانية والتايلاند
+- هل يعمل نموذج 1-بت مثل BitNet على معالج ضعيف؟
+- تذكر بطاقة BitNet b1.58 2B4T من Microsoft نحو 0.4 GB من الذاكرة دون التضمينات (embeddings) وزمن فك ترميز على المعالج قدره 29 ms (أرقام أعلنها المطوّر)، بترخيص MIT وبطول تسلسل أقصى 4096 رمزاً. وتوضح البطاقة أن مكاسب الكفاءة تتطلب بيئة التشغيل المخصصة bitnet.cpp ولا تأتي من مكتبة transformers القياسية
+- هل يمكنني استخدام LM Studio بدلاً من Ollama على حاسوب قديم؟
+- نعم، إذا استوفى الجهاز متطلباته. تذكر متطلبات نظام LM Studio لنظام Windows x64 معالجاً يدعم AVX2 وتوصي بذاكرة 16 GB أو أكثر وبـ 4 GB من VRAM؛ وعلى macOS يمكن تشغيل النماذج الصغيرة بذاكرة 8 GB (قُرئت في 23 ديسمبر 2026). يوفّر LM Studio واجهة رسومية بدلاً من سطر الأوامر. واستخدم اختبار dev.to المستقل 
+- [بطاقة نموذج Phi-4 Mini](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. نتائج اختبارات أبلغ عنها المطوّر؛ أُطلق في 2025 (قُرئ في 23 ديسمبر 2026).
+- [مكتبة Ollama: Qwen3](https://ollama.com/library/qwen3) — أحجام الملفات وأطوال السياق لـ qwen3:0.6b و1.7b و4b و8b (قُرئ في 23 ديسمبر 2026).
+- [مكتبة Ollama: Qwen3.5](https://ollama.com/library/qwen3.5) — أحجام الملفات لـ qwen3.5:0.8b و2b و4b (قُرئ في 23 ديسمبر 2026).
+- [مكتبة Ollama: Gemma 4](https://ollama.com/library/gemma4) — حجم تنزيل gemma4:e2b وسياق 128K (قُرئ في 23 ديسمبر 2026).
+- [مكتبة Ollama: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB، سياق 128K (قُرئ في 23 ديسمبر 2026).
+- [مكتبة Ollama: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — نموذج تضمين بحجم 274 MB ونافذة سياق 2K (قُرئ في 23 ديسمبر 2026).
+- [توثيق Ollama: دعم GPU](https://docs.ollama.com/gpu) — Vulkan وROCm ومتغيرات اختيار GPU ومنها OLLAMA_VULKAN (قُرئ في 23 ديسمبر 2026).
+- [توثيق Ollama: الأسئلة الشائعة](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH وOLLAMA_KV_CACHE_TYPE وOLLAMA_FLASH_ATTENTION وOLLAMA_KEEP_ALIVE والأمر `ollama ps` (قُرئ في 23 ديسمبر 2026).
+- [مواصفات معالج Intel N100](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — قناة ذاكرة واحدة؛ DDR4-3200 وDDR5-4800 وLPDDR5-4800 (قُرئ في 23 ديسمبر 2026).
+- [توثيق بناء llama.cpp](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — واجهات CPU الخلفية وخيارات البناء (قُرئ في 23 ديسمبر 2026).
+- [It\'s FOSS: تجربة نماذج LLM المحلية بلا GPU](https://itsfoss.com/testing-local-llms-without-gpu) — اختبارات سرعة مستقلة على المعالج فقط في حاسوب محمول i5، نُشرت في 15 مايو 2026 (قُرئ في 23 ديسمبر 2026).
+- [dev.to: خمسة نماذج LLM صغيرة على حاسوب i5 ضعيف](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — اختبارات مستقلة بـ LM Studio على معالج i5-10400 مع DDR4 أحادية القناة، نُشرت في 15 يونيو 2026 (قُرئ في 23 ديسمبر 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — اختبارات سرعة بـ llama.cpp على حاسوب محمول i7-1265U، نُشرت في 19 مارس 2026 (قُرئ في 23 ديسمبر 2026).
+- [Qiita: نماذج صغيرة على i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — اختبارات Ollama تشمل نتائج وضع التفكير واللغة اليابانية، نُشرت في 20 مارس 2026 (قُرئ في 23 ديسمبر 2026).
+- [وثائق Ollama: thinking](https://docs.ollama.com/capabilities/thinking) — معامل `think` في الواجهة البرمجية والنماذج القادرة على التفكير (قُرئ في 23 ديسمبر 2026).
+- [بطاقة نموذج Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) — التفكير مفعّل افتراضياً و`/no_think` وإعدادات أخذ العينات الموصى بها وأكثر من 100 لغة (قُرئ في 23 ديسمبر 2026).
+- [بطاقة نموذج Llama 3.2 3B Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — اللغات المدعومة رسمياً (قُرئ في 23 ديسمبر 2026).
+- [بطاقة نموذج BitNet b1.58 2B4T](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — الذاكرة وزمن فك الترميز على المعالج والترخيص ومتطلب bitnet.cpp (بيانات أعلنها المطوّر) (قُرئ في 23 ديسمبر 2026).
+- [متطلبات نظام LM Studio](https://lmstudio.ai/docs/app/system-requirements) — توصيات AVX2 والذاكرة وVRAM (قُرئ في 23 ديسمبر 2026).
+- [مدونة Google: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — إعلان بتاريخ 2 أبريل 2026؛ يوصف E2B وE4B بأنهما نموذجان بـ 2B و4B من المعاملات الفعالة (قُرئ في 23 ديسمبر 2026).
+- الحد هو الرام الحرة لاستيعاب الملف مع السياق. يدرج Ollama نحو 5.2 GB لـ Qwen3 8B، و9.3 GB لـ Qwen3 14B، و20 GB لـ Qwen3 32B، فالقاعدة التقريبية 0.65 GB لكل مليار معامل بصيغة Q4. يستطيع كمبيوتر بذاكرة 32 جيجابايت استيعاب Qwen3 32B، لكن سقف عرض النطاق على DDR5-5600 ثنائية القناة نحو 4.5 tok/s (89.6 GB
+- ما الحد الأدنى من المواصفات لتشغيل LLM محلي على حاسوب قديم؟
+- تحدد الذاكرة RAM حجم النموذج، ويحدد المعالج السرعة. بحسب أحجام ملفات Ollama في هذه الصفحة: يكفي نحو 2 GB من الذاكرة الحرة لـ Qwen3 0.6B (523 MB) مع nomic-embed-text (274 MB) في RAG بسيط، و4 GB لـ Qwen3 1.7B (1.4 GB)، و8 GB لـ Phi-4-mini (2.5 GB) أو Qwen3 4B (2.5 GB)، و16 GB لـ Qwen3 8B (5.2 GB)، مع 
+- هل يبطئ وضع التفكير نموذج Qwen3 على حاسوب ضعيف؟
+- قد يفعل، لأن نموذج التفكير يولّد رموز تفكير قبل الإجابة النهائية، وكل رمز على المعالج يكلّف وقتاً. في اختبار على Qiita باستخدام Intel i3-14100T وOllama v0.18.2 (20 مارس 2026)، عمل Qwen3.5 0.8B بنحو 12–15 tok/s، لكنه استهلك 188 رمزاً لإنتاج الإجابة ذات الكلمة الواحدة "Paris" وتجاوز مهلة 300 ثانية في 
+- هل تعمل هذه النماذج الصغيرة جيداً باللغة العربية؟
+- يختلف ذلك من نموذج إلى آخر، فراجع بطاقته. تذكر بطاقة Qwen3-1.7B أكثر من 100 لغة ولهجة؛ وتدرج بطاقة Phi-4-mini العربية واليابانية والكورية والألمانية بين لغاتها المدعومة؛ أما بطاقة Llama 3.2 فتدعم رسمياً ثماني لغات (الإنجليزية والألمانية والفرنسية والإيطالية والبرتغالية والهندية والإسبانية والتايلاند
+- هل يعمل نموذج 1-بت مثل BitNet على معالج ضعيف؟
+- تذكر بطاقة BitNet b1.58 2B4T من Microsoft نحو 0.4 GB من الذاكرة دون التضمينات (embeddings) وزمن فك ترميز على المعالج قدره 29 ms (أرقام أعلنها المطوّر)، بترخيص MIT وبطول تسلسل أقصى 4096 رمزاً. وتوضح البطاقة أن مكاسب الكفاءة تتطلب بيئة التشغيل المخصصة bitnet.cpp ولا تأتي من مكتبة transformers القياسية
+- هل يمكنني استخدام LM Studio بدلاً من Ollama على حاسوب قديم؟
+- نعم، إذا استوفى الجهاز متطلباته. تذكر متطلبات نظام LM Studio لنظام Windows x64 معالجاً يدعم AVX2 وتوصي بذاكرة 16 GB أو أكثر وبـ 4 GB من VRAM؛ وعلى macOS يمكن تشغيل النماذج الصغيرة بذاكرة 8 GB (قُرئت في 23 ديسمبر 2026). يوفّر LM Studio واجهة رسومية بدلاً من سطر الأوامر. واستخدم اختبار dev.to المستقل 
+- **Testes independentes mostram números menores:** três relatos independentes (It\'s FOSS, dev.to, ASCII.jp; detalhes na seção de velocidades) mediram 6,9 tok/s com o Phi 4 Mini em um notebook i5 e 14,5 tok/s com o Phi-3 Mini em um i7-1265U; trate as estimativas acima como tetos e leia o seu número r
+- Modelos mais rápidos trocam qualidade por velocidade, e os ajustes de amostragem podem recuperar parte dessa perda. Em vez de fixar uma temperature baixa, parta do model card: o card do Qwen3-1.7B recomenda temperature 0,7 no modo sem raciocínio e 0,6 no modo de raciocínio, e alerta que a decodifica
+- **Desative o modo de raciocínio (thinking) se velocidade é o objetivo:** a biblioteca do Ollama marca Qwen3, Qwen3.5 e Gemma 4 como modelos "thinking", que escrevem tokens de raciocínio antes da resposta, e isso custa tempo a 10–30 tok/s. O model card do Qwen3 informa que o raciocínio vem ativado po
+- **Relatos independentes, não medições da PromptQuorum (lidos em 23 de dezembro de 2026):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu), 15 de maio de 2026: em um notebook Intel i5 com cerca de 12 GB de RAM e Ollama, o Qwen3 0.6B chegou a cerca de 34–36 tok/s, o Gemma 4 E2B a cerca de 9,9 tok/s e o Phi 4 Mini 3.8B a cerca de 6,9 tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm), 15 de junho de 2026: em um i5-10400 com 16 GB de DDR4 de canal único e LM Studio, o Qwen3 0.6B chegou a cerca de 20 tok/s e o DeepSeek-R1-Distill 1.5B a cerca de 10,4 tok/s; o autor a
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/), 19 de março de 2026: em um notebook i7-1265U com 32 GB de RAM e llama.cpp (llama-bench, Q4_K_M), o Phi-3 Mini 3.8B teve média de 14,54 tok/s e o Mistral 7B de 7,70 tok/s.
+- Esses relatos mediram velocidades menores que as estimativas acima para os modelos maiores (por exemplo, 6,9 tok/s com o Phi 4 Mini contra a estimativa de 15–25 tok/s). As estimativas da PromptQuorum são tetos, e uma máquina com memória de canal único ou mais antiga fica abaixo deles.
+- O limite é a RAM livre para o arquivo mais o contexto. O Ollama lista cerca de 5.2 GB para o Qwen3 8B, 9.3 GB para o Qwen3 14B e 20 GB para o Qwen3 32B, então uma regra aproximada é 0.65 GB por bilhão de parâmetros em Q4. Um PC de 32 GB consegue manter o Qwen3 32B, mas o teto de largura de banda com
+- Quais são as especificações mínimas para rodar um LLM local em um PC antigo?
+- A RAM define o tamanho do modelo e a CPU define a velocidade. Pelos tamanhos de arquivo do Ollama nesta página, cerca de 2 GB de RAM livres comportam o Qwen3 0.6B (523 MB) mais o nomic-embed-text (274 MB) em um RAG simples, 4 GB comportam o Qwen3 1.7B (1,4 GB), 8 GB comportam o Phi-4-mini (2,5 GB) o
+- O modo de raciocínio (thinking) deixa o Qwen3 mais lento em um PC fraco?
+- Pode deixar, porque um modelo com raciocínio gera tokens de raciocínio antes da resposta final, e em uma CPU cada token custa tempo. Em um teste do Qiita com um Intel i3-14100T e Ollama v0.18.2 (20 de março de 2026), o Qwen3.5 0.8B rodou a cerca de 12–15 tok/s, mas gastou 188 tokens para produzir a 
+- Esses modelos pequenos funcionam bem em português?
+- Depende do modelo, então confira o model card. O card do Qwen3-1.7B cita mais de 100 idiomas e dialetos; o do Phi-4-mini inclui português, japonês, coreano e alemão entre os idiomas suportados; o do Llama 3.2 suporta oficialmente oito idiomas (inglês, alemão, francês, italiano, português, hindi, esp
+- Um modelo de 1 bit como o BitNet roda em uma CPU fraca?
+- O model card do BitNet b1.58 2B4T, da Microsoft, informa cerca de 0,4 GB de memória sem os embeddings e latência de decodificação em CPU de 29 ms (números do próprio desenvolvedor), com licença MIT e comprimento máximo de sequência de 4096 tokens. O card esclarece que o ganho de eficiência exige o a
+- Posso usar o LM Studio em vez do Ollama em um PC antigo?
+- Sim, se a máquina atender aos requisitos. Os requisitos de sistema do LM Studio listam, para Windows x64, uma CPU com AVX2 e recomendam 16 GB de RAM ou mais e 4 GB de VRAM; no macOS, 8 GB de RAM servem para modelos pequenos (lidos em 23 de dezembro de 2026). O LM Studio oferece interface gráfica em 
+- [Model Card do Phi-4 Mini](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. Resultados de benchmark informados pelo desenvolvedor; lançado em 2025 (lido em 23 de dezembro de 2026).
+- [Biblioteca do Ollama: Qwen3](https://ollama.com/library/qwen3) — tamanhos de arquivo e comprimentos de contexto do qwen3:0.6b, 1.7b, 4b e 8b (lido em 23 de dezembro de 2026).
+- [Biblioteca do Ollama: Qwen3.5](https://ollama.com/library/qwen3.5) — tamanhos de arquivo do qwen3.5:0.8b, 2b e 4b (lido em 23 de dezembro de 2026).
+- [Biblioteca do Ollama: Gemma 4](https://ollama.com/library/gemma4) — tamanho do download do gemma4:e2b e contexto de 128K (lido em 23 de dezembro de 2026).
+- [Biblioteca do Ollama: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB, contexto de 128K (lido em 23 de dezembro de 2026).
+- [Biblioteca do Ollama: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — modelo de embeddings de 274 MB, janela de contexto de 2K (lido em 23 de dezembro de 2026).
+- [Documentação do Ollama: suporte a GPU](https://docs.ollama.com/gpu) — Vulkan, ROCm e variáveis de seleção de GPU, incluindo OLLAMA_VULKAN (lido em 23 de dezembro de 2026).
+- [Documentação do Ollama: FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE e `ollama ps` (lido em 23 de dezembro de 2026).
+- [Especificações do processador Intel N100](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — um canal de memória; DDR4-3200, DDR5-4800, LPDDR5-4800 (lido em 23 de dezembro de 2026).
+- [Documentação de build do llama.cpp](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — backends de CPU e opções de build (lido em 23 de dezembro de 2026).
+- [It\'s FOSS: LLMs locais sem GPU](https://itsfoss.com/testing-local-llms-without-gpu) — testes de velocidade independentes só com CPU em um notebook i5, publicados em 15 de maio de 2026 (lido em 23 de dezembro de 2026).
+- [dev.to: cinco LLMs pequenos em um PC i5 fraco](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — testes independentes com LM Studio em um i5-10400 com DDR4 de canal único, publicados em 15 de junho de 2026 (lido em 23 de dezembro de 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — testes de velocidade com llama.cpp em um notebook i7-1265U, publicados em 19 de março de 2026 (lido em 23 de dezembro de 2026).
+- [Qiita: modelos pequenos em um i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — testes com Ollama, incluindo resultados do modo de raciocínio e em japonês, publicados em 20 de março de 2026 (lido em 23 de dezembro de 2026).
+- [Documentação do Ollama: thinking](https://docs.ollama.com/capabilities/thinking) — o parâmetro `think` da API e os modelos com raciocínio (lido em 23 de dezembro de 2026).
+- [Model card do Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) — raciocínio ativado por padrão, `/no_think`, ajustes de amostragem recomendados, mais de 100 idiomas (lido em 23 de dezembro de 2026).
+- [Model card do Llama 3.2 3B Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — idiomas oficialmente suportados (lido em 23 de dezembro de 2026).
+- [Model card do BitNet b1.58 2B4T](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — memória, latência de decodificação em CPU, licença e requisito do bitnet.cpp (dados do desenvolvedor) (lido em 23 de dezembro de 2026).
+- [Requisitos de sistema do LM Studio](https://lmstudio.ai/docs/app/system-requirements) — recomendações de AVX2, RAM e VRAM (lido em 23 de dezembro de 2026).
+- [Blog do Google: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — anúncio de 2 de abril de 2026; E2B e E4B descritos como modelos de 2B e 4B parâmetros efetivos (lido em 23 de dezembro de 2026).
+- O limite é a RAM livre para o arquivo mais o contexto. O Ollama lista cerca de 5.2 GB para o Qwen3 8B, 9.3 GB para o Qwen3 14B e 20 GB para o Qwen3 32B, então uma regra aproximada é 0.65 GB por bilhão de parâmetros em Q4. Um PC de 32 GB consegue manter o Qwen3 32B, mas o teto de largura de banda com
+- Quais são as especificações mínimas para rodar um LLM local em um PC antigo?
+- A RAM define o tamanho do modelo e a CPU define a velocidade. Pelos tamanhos de arquivo do Ollama nesta página, cerca de 2 GB de RAM livres comportam o Qwen3 0.6B (523 MB) mais o nomic-embed-text (274 MB) em um RAG simples, 4 GB comportam o Qwen3 1.7B (1,4 GB), 8 GB comportam o Phi-4-mini (2,5 GB) o
+- O modo de raciocínio (thinking) deixa o Qwen3 mais lento em um PC fraco?
+- Pode deixar, porque um modelo com raciocínio gera tokens de raciocínio antes da resposta final, e em uma CPU cada token custa tempo. Em um teste do Qiita com um Intel i3-14100T e Ollama v0.18.2 (20 de março de 2026), o Qwen3.5 0.8B rodou a cerca de 12–15 tok/s, mas gastou 188 tokens para produzir a 
+- Esses modelos pequenos funcionam bem em português?
+- Depende do modelo, então confira o model card. O card do Qwen3-1.7B cita mais de 100 idiomas e dialetos; o do Phi-4-mini inclui português, japonês, coreano e alemão entre os idiomas suportados; o do Llama 3.2 suporta oficialmente oito idiomas (inglês, alemão, francês, italiano, português, hindi, esp
+- Um modelo de 1 bit como o BitNet roda em uma CPU fraca?
+- O model card do BitNet b1.58 2B4T, da Microsoft, informa cerca de 0,4 GB de memória sem os embeddings e latência de decodificação em CPU de 29 ms (números do próprio desenvolvedor), com licença MIT e comprimento máximo de sequência de 4096 tokens. O card esclarece que o ganho de eficiência exige o a
+- Posso usar o LM Studio em vez do Ollama em um PC antigo?
+- Sim, se a máquina atender aos requisitos. Os requisitos de sistema do LM Studio listam, para Windows x64, uma CPU com AVX2 e recomendam 16 GB de RAM ou mais e 4 GB de VRAM; no macOS, 8 GB de RAM servem para modelos pequenos (lidos em 23 de dezembro de 2026). O LM Studio oferece interface gráfica em 
+- **Unabhängige Tests liefern niedrigere Werte:** Drei unabhängige Berichte (It\'s FOSS, dev.to, ASCII.jp; Details im Abschnitt zu den Geschwindigkeiten) maßen 6,9 Tok/s für Phi 4 Mini auf einem i5-Notebook und 14,5 Tok/s für Phi-3 Mini auf einem i7-1265U. Betrachten Sie die obigen Schätzungen daher a
+- Schnellere Modelle opfern Qualität für Geschwindigkeit, und Sampling-Einstellungen können einen Teil des Verlusts ausgleichen. Statt einer festen niedrigen Temperature gehen Sie von der Modellkarte aus: Die Karte von Qwen3-1.7B empfiehlt Temperature 0,7 im Non-Thinking-Modus und 0,6 im Thinking-Modu
+- **Deaktivieren Sie den Denkmodus (Thinking), wenn es auf Tempo ankommt:** Die Ollama-Bibliothek kennzeichnet Qwen3, Qwen3.5 und Gemma 4 als „Thinking“-Modelle, die vor der Antwort Denk-Tokens schreiben, und das kostet bei 10–30 Tok/s Zeit. Die Qwen3-Modellkarte nennt Thinking als standardmäßig aktiv
+- **Unabhängige Berichte, keine Messungen von PromptQuorum (gelesen am 23. Dezember 2026):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu), 15. Mai 2026: Auf einem Intel-i5-Notebook mit etwa 12 GB RAM und Ollama erreichte Qwen3 0.6B etwa 34–36 Tok/s, Gemma 4 E2B etwa 9,9 Tok/s und Phi 4 Mini 3.8B etwa 6,9 Tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm), 15. Juni 2026: Auf einem i5-10400 mit 16 GB Single-Channel-DDR4 und LM Studio erreichte Qwen3 0.6B etwa 20 Tok/s und DeepSeek-R1-Distill 1.5B etwa 10,4 Tok/s; der Autor nennt die Spei
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/), 19. März 2026: Auf einem i7-1265U-Notebook mit 32 GB RAM und llama.cpp (llama-bench, Q4_K_M) erreichte Phi-3 Mini 3.8B im Mittel 14,54 Tok/s und Mistral 7B 7,70 Tok/s.
+- Diese Berichte maßen für die größeren Modelle niedrigere Werte als die Schätzungen oben (zum Beispiel 6,9 Tok/s für Phi 4 Mini gegenüber der Schätzung von 15–25 Tok/s). Die Schätzungen von PromptQuorum sind Obergrenzen; ein Rechner mit Single-Channel- oder älterem Speicher liegt darunter.
+- Die Grenze ist der freie RAM für Datei plus Kontext. Ollama führt etwa 5,2 GB für Qwen3 8B, 9,3 GB für Qwen3 14B und 20 GB für Qwen3 32B auf; als grobe Regel gelten also 0,65 GB pro Milliarde Parameter bei Q4. Ein PC mit 32 GB kann Qwen3 32B aufnehmen, aber die Bandbreiten-Obergrenze bei Dual-Channe
+- Welche Mindestanforderungen gelten für ein lokales LLM auf einem alten PC?
+- Der RAM bestimmt die Modellgröße, die CPU die Geschwindigkeit. Nach den Ollama-Dateigrößen auf dieser Seite reichen etwa 2 GB freier RAM für Qwen3 0.6B (523 MB) plus nomic-embed-text (274 MB) bei einfachem RAG, 4 GB für Qwen3 1.7B (1,4 GB), 8 GB für Phi-4-mini (2,5 GB) oder Qwen3 4B (2,5 GB) und 16 
+- Verlangsamt der Denkmodus Qwen3 auf einem schwachen PC?
+- Das kann er, denn ein Thinking-Modell erzeugt vor der endgültigen Antwort Denk-Tokens, und auf einer CPU kostet jedes Token Zeit. In einem Qiita-Test mit einem Intel i3-14100T und Ollama v0.18.2 (20. März 2026) lief Qwen3.5 0.8B mit etwa 12–15 Tok/s, verbrauchte aber 188 Tokens für die Ein-Wort-Antw
+- Funktionieren diese kleinen Modelle auf Deutsch gut?
+- Das hängt vom Modell ab, daher lohnt der Blick in die Modellkarte. Die Karte von Qwen3-1.7B nennt über 100 Sprachen und Dialekte; die von Phi-4-mini führt Deutsch, Japanisch und Koreanisch unter den unterstützten Sprachen; die von Llama 3.2 unterstützt offiziell acht Sprachen (Englisch, Deutsch, Fra
+- Läuft ein 1-Bit-Modell wie BitNet auf einer schwachen CPU?
+- Die Modellkarte von BitNet b1.58 2B4T von Microsoft nennt rund 0,4 GB Speicher ohne Embeddings und eine CPU-Decoding-Latenz von 29 ms (Entwicklerangabe), bei MIT-Lizenz und einer maximalen Sequenzlänge von 4096 Tokens. Laut Karte ist der Effizienzgewinn nur mit der eigenen Laufzeit bitnet.cpp zu err
+- Kann ich auf einem alten PC LM Studio statt Ollama verwenden?
+- Ja, wenn der Rechner die Anforderungen erfüllt. Die Systemanforderungen von LM Studio nennen für Windows x64 eine CPU mit AVX2 und empfehlen mindestens 16 GB RAM sowie 4 GB VRAM; unter macOS genügen 8 GB RAM für kleine Modelle (gelesen am 23. Dezember 2026). LM Studio bietet eine grafische Oberfläch
+- [Phi-4-mini Modellkarte](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. Von den Entwicklern gemeldete Benchmark-Ergebnisse; veröffentlicht 2025 (gelesen am 23. Dezember 2026).
+- [Ollama-Bibliothek: Qwen3](https://ollama.com/library/qwen3) — Dateigrößen und Kontextlängen für qwen3:0.6b, 1.7b, 4b und 8b (gelesen am 23. Dezember 2026).
+- [Ollama-Bibliothek: Qwen3.5](https://ollama.com/library/qwen3.5) — Dateigrößen für qwen3.5:0.8b, 2b und 4b (gelesen am 23. Dezember 2026).
+- [Ollama-Bibliothek: Gemma 4](https://ollama.com/library/gemma4) — Download-Größe von gemma4:e2b und 128K Kontext (gelesen am 23. Dezember 2026).
+- [Ollama-Bibliothek: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2,5 GB, 128K Kontext (gelesen am 23. Dezember 2026).
+- [Ollama-Bibliothek: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — Embedding-Modell mit 274 MB, 2K Kontextfenster (gelesen am 23. Dezember 2026).
+- [Ollama-Dokumentation: GPU-Unterstützung](https://docs.ollama.com/gpu) — Vulkan, ROCm und Variablen zur GPU-Auswahl, darunter OLLAMA_VULKAN (gelesen am 23. Dezember 2026).
+- [Ollama-Dokumentation: FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE und `ollama ps` (gelesen am 23. Dezember 2026).
+- [Intel Processor N100 Spezifikationen](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — ein Speicherkanal; DDR4-3200, DDR5-4800, LPDDR5-4800 (gelesen am 23. Dezember 2026).
+- [llama.cpp-Build-Dokumentation](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — CPU-Backends und Build-Optionen (gelesen am 23. Dezember 2026).
+- [It\'s FOSS: Lokale LLMs ohne GPU testen](https://itsfoss.com/testing-local-llms-without-gpu) — unabhängige CPU-only-Geschwindigkeitstests auf einem i5-Notebook, veröffentlicht am 15. Mai 2026 (gelesen am 23. Dezember 2026).
+- [dev.to: fünf kleine LLMs auf einem schwachen i5-PC](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — unabhängige LM-Studio-Tests auf einem i5-10400 mit Single-Channel-DDR4, veröffentlicht am 15. Juni 2026 (gelesen am 23. Dezember 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — llama.cpp-Geschwindigkeitstests auf einem i7-1265U-Notebook, veröffentlicht am 19. März 2026 (gelesen am 23. Dezember 2026).
+- [Qiita: kleine Modelle auf einem i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — Ollama-Tests mit Ergebnissen zu Denkmodus und Japanisch, veröffentlicht am 20. März 2026 (gelesen am 23. Dezember 2026).
+- [Ollama-Dokumentation: Thinking](https://docs.ollama.com/capabilities/thinking) — der API-Parameter `think` und Modelle mit Denkmodus (gelesen am 23. Dezember 2026).
+- [Modellkarte Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) — Thinking standardmäßig aktiv, `/no_think`, empfohlene Sampling-Einstellungen, über 100 Sprachen (gelesen am 23. Dezember 2026).
+- [Modellkarte Llama 3.2 3B Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — offiziell unterstützte Sprachen (gelesen am 23. Dezember 2026).
+- [Modellkarte BitNet b1.58 2B4T](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — Speicher, CPU-Decoding-Latenz, Lizenz und bitnet.cpp-Voraussetzung (Entwicklerangaben) (gelesen am 23. Dezember 2026).
+- [Systemanforderungen von LM Studio](https://lmstudio.ai/docs/app/system-requirements) — Empfehlungen zu AVX2, RAM und VRAM (gelesen am 23. Dezember 2026).
+- [Google-Blog: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — Ankündigung vom 2. April 2026; E2B und E4B als Modelle mit effektiv 2B und 4B Parametern beschrieben (gelesen am 23. Dezember 2026).
+- Die Grenze ist der freie RAM für Datei plus Kontext. Ollama führt etwa 5,2 GB für Qwen3 8B, 9,3 GB für Qwen3 14B und 20 GB für Qwen3 32B auf; als grobe Regel gelten also 0,65 GB pro Milliarde Parameter bei Q4. Ein PC mit 32 GB kann Qwen3 32B aufnehmen, aber die Bandbreiten-Obergrenze bei Dual-Channe
+- Welche Mindestanforderungen gelten für ein lokales LLM auf einem alten PC?
+- Der RAM bestimmt die Modellgröße, die CPU die Geschwindigkeit. Nach den Ollama-Dateigrößen auf dieser Seite reichen etwa 2 GB freier RAM für Qwen3 0.6B (523 MB) plus nomic-embed-text (274 MB) bei einfachem RAG, 4 GB für Qwen3 1.7B (1,4 GB), 8 GB für Phi-4-mini (2,5 GB) oder Qwen3 4B (2,5 GB) und 16 
+- Verlangsamt der Denkmodus Qwen3 auf einem schwachen PC?
+- Das kann er, denn ein Thinking-Modell erzeugt vor der endgültigen Antwort Denk-Tokens, und auf einer CPU kostet jedes Token Zeit. In einem Qiita-Test mit einem Intel i3-14100T und Ollama v0.18.2 (20. März 2026) lief Qwen3.5 0.8B mit etwa 12–15 Tok/s, verbrauchte aber 188 Tokens für die Ein-Wort-Antw
+- Funktionieren diese kleinen Modelle auf Deutsch gut?
+- Das hängt vom Modell ab, daher lohnt der Blick in die Modellkarte. Die Karte von Qwen3-1.7B nennt über 100 Sprachen und Dialekte; die von Phi-4-mini führt Deutsch, Japanisch und Koreanisch unter den unterstützten Sprachen; die von Llama 3.2 unterstützt offiziell acht Sprachen (Englisch, Deutsch, Fra
+- Läuft ein 1-Bit-Modell wie BitNet auf einer schwachen CPU?
+- Die Modellkarte von BitNet b1.58 2B4T von Microsoft nennt rund 0,4 GB Speicher ohne Embeddings und eine CPU-Decoding-Latenz von 29 ms (Entwicklerangabe), bei MIT-Lizenz und einer maximalen Sequenzlänge von 4096 Tokens. Laut Karte ist der Effizienzgewinn nur mit der eigenen Laufzeit bitnet.cpp zu err
+- Kann ich auf einem alten PC LM Studio statt Ollama verwenden?
+- Ja, wenn der Rechner die Anforderungen erfüllt. Die Systemanforderungen von LM Studio nennen für Windows x64 eine CPU mit AVX2 und empfehlen mindestens 16 GB RAM sowie 4 GB VRAM; unter macOS genügen 8 GB RAM für kleine Modelle (gelesen am 23. Dezember 2026). LM Studio bietet eine grafische Oberfläch
+- **Les tests indépendants donnent des chiffres plus bas :** trois comptes rendus indépendants (It\'s FOSS, dev.to, ASCII.jp ; détails dans la section sur les vitesses) ont mesuré 6,9 tok/s pour Phi 4 Mini sur un portable i5 et 14,5 tok/s pour Phi-3 Mini sur un i7-1265U. Considérez donc les estimation
+- Les modèles plus rapides sacrifient la qualité pour la vitesse, et les paramètres d\'échantillonnage peuvent en récupérer une partie. Plutôt que de fixer une température basse, partez de la fiche du modèle : celle de Qwen3-1.7B recommande une température de 0,7 en mode sans réflexion et de 0,6 en mo
+- **Désactivez le mode de réflexion (thinking) si la vitesse compte :** la bibliothèque Ollama étiquette Qwen3, Qwen3.5 et Gemma 4 comme modèles « thinking », qui écrivent des jetons de réflexion avant la réponse, ce qui coûte du temps à 10–30 tok/s. La fiche de Qwen3 indique que la réflexion est acti
+- **Comptes rendus indépendants, pas des mesures de PromptQuorum (lus le 23 décembre 2026) :**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu), 15 mai 2026 : sur un portable Intel i5 avec environ 12 Go de RAM et Ollama, Qwen3 0.6B a atteint environ 34–36 tok/s, Gemma 4 E2B environ 9,9 tok/s et Phi 4 Mini 3.8B environ 6,9 tok/s.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm), 15 juin 2026 : sur un i5-10400 avec 16 Go de DDR4 simple canal et LM Studio, Qwen3 0.6B a atteint environ 20 tok/s et DeepSeek-R1-Distill 1.5B environ 10,4 tok/s ; l\'auteur désigne l
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/), 19 mars 2026 : sur un portable i7-1265U avec 32 Go de RAM et llama.cpp (llama-bench, Q4_K_M), Phi-3 Mini 3.8B a obtenu en moyenne 14,54 tok/s et Mistral 7B 7,70 tok/s.
+- Ces comptes rendus ont mesuré des vitesses inférieures aux estimations ci-dessus pour les modèles les plus gros (par exemple 6,9 tok/s pour Phi 4 Mini contre l\'estimation de 15–25 tok/s). Les estimations de PromptQuorum sont des plafonds ; une machine à mémoire simple canal ou plus ancienne reste e
+- La limite est la RAM libre pour le fichier plus le contexte. Ollama liste environ 5.2 Go pour Qwen3 8B, 9.3 Go pour Qwen3 14B et 20 Go pour Qwen3 32B, soit une règle approximative de 0.65 Go par milliard de paramètres en Q4. Un PC de 32 Go peut contenir Qwen3 32B, mais le plafond de bande passante e
+- Quelles sont les spécifications minimales pour faire tourner un LLM local sur un vieux PC ?
+- La RAM fixe la taille du modèle, le processeur fixe la vitesse. D\'après les tailles de fichiers d\'Ollama citées sur cette page, environ 2 Go de RAM libres suffisent pour Qwen3 0.6B (523 Mo) plus nomic-embed-text (274 Mo) dans un RAG simple, 4 Go pour Qwen3 1.7B (1,4 Go), 8 Go pour Phi-4-mini (2,5 
+- Le mode de réflexion ralentit-il Qwen3 sur un PC modeste ?
+- Il peut le faire, car un modèle à réflexion génère des jetons de réflexion avant la réponse finale, et sur un processeur chaque jeton coûte du temps. Dans un test Qiita avec un Intel i3-14100T et Ollama v0.18.2 (20 mars 2026), Qwen3.5 0.8B tournait à environ 12–15 tok/s, mais a consommé 188 jetons p
+- Ces petits modèles fonctionnent-ils bien en français ?
+- Cela dépend du modèle, consultez donc sa fiche. La fiche de Qwen3-1.7B annonce plus de 100 langues et dialectes ; celle de Phi-4-mini cite le français, l\'allemand, le japonais et le coréen parmi les langues prises en charge ; celle de Llama 3.2 prend officiellement en charge huit langues (anglais, 
+- Un modèle 1 bit comme BitNet tourne-t-il sur un processeur modeste ?
+- La fiche de BitNet b1.58 2B4T, de Microsoft, indique environ 0,4 Go de mémoire hors embeddings et une latence de décodage sur CPU de 29 ms (chiffres du développeur), sous licence MIT, avec une longueur de séquence maximale de 4096 jetons. La fiche précise que le gain d\'efficacité exige le moteur dé
+- Puis-je utiliser LM Studio plutôt qu\'Ollama sur un vieux PC ?
+- Oui, si la machine remplit ses conditions. La configuration requise de LM Studio indique, pour Windows x64, un processeur avec AVX2 et recommande au moins 16 Go de RAM et 4 Go de VRAM ; sous macOS, 8 Go de RAM conviennent aux petits modèles (lue le 23 décembre 2026). LM Studio propose une interface 
+- [Fiche modèle Phi-4 Mini](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. Résultats de benchmarks publiés par le développeur ; sorti en 2025 (lu le 23 décembre 2026).
+- [Bibliothèque Ollama : Qwen3](https://ollama.com/library/qwen3) — tailles de fichiers et longueurs de contexte pour qwen3:0.6b, 1.7b, 4b et 8b (lu le 23 décembre 2026).
+- [Bibliothèque Ollama : Qwen3.5](https://ollama.com/library/qwen3.5) — tailles de fichiers pour qwen3.5:0.8b, 2b et 4b (lu le 23 décembre 2026).
+- [Bibliothèque Ollama : Gemma 4](https://ollama.com/library/gemma4) — taille de téléchargement de gemma4:e2b et contexte 128K (lu le 23 décembre 2026).
+- [Bibliothèque Ollama : Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 Go, contexte 128K (lu le 23 décembre 2026).
+- [Bibliothèque Ollama : nomic-embed-text](https://ollama.com/library/nomic-embed-text) — modèle d\'embedding de 274 Mo, fenêtre de contexte de 2K (lu le 23 décembre 2026).
+- [Documentation Ollama : prise en charge GPU](https://docs.ollama.com/gpu) — Vulkan, ROCm et variables de sélection GPU dont OLLAMA_VULKAN (lu le 23 décembre 2026).
+- [Documentation Ollama : FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE et `ollama ps` (lu le 23 décembre 2026).
+- [Spécifications du processeur Intel N100](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — un seul canal mémoire ; DDR4-3200, DDR5-4800, LPDDR5-4800 (lu le 23 décembre 2026).
+- [Documentation de compilation llama.cpp](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — backends CPU et options de compilation (lu le 23 décembre 2026).
+- [It\'s FOSS : tester des LLM locaux sans GPU](https://itsfoss.com/testing-local-llms-without-gpu) — tests de vitesse indépendants en CPU seul sur un portable i5, publiés le 15 mai 2026 (lu le 23 décembre 2026).
+- [dev.to : cinq petits LLM sur un PC i5 modeste](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — tests indépendants avec LM Studio sur un i5-10400 en DDR4 simple canal, publiés le 15 juin 2026 (lu le 23 décembre 2026).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — tests de vitesse avec llama.cpp sur un portable i7-1265U, publiés le 19 mars 2026 (lu le 23 décembre 2026).
+- [Qiita : petits modèles sur un i3-14100T](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — tests avec Ollama, dont des résultats sur le mode de réflexion et le japonais, publiés le 20 mars 2026 (lu le 23 décembre 2026).
+- [Documentation d\'Ollama : thinking](https://docs.ollama.com/capabilities/thinking) — le paramètre d\'API `think` et les modèles à réflexion (lu le 23 décembre 2026).
+- [Fiche du modèle Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) — réflexion activée par défaut, `/no_think`, paramètres d\'échantillonnage recommandés, plus de 100 langues (lu le 23 décembre 2026).
+- [Fiche du modèle Llama 3.2 3B Instruct](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — langues officiellement prises en charge (lu le 23 décembre 2026).
+- [Fiche du modèle BitNet b1.58 2B4T](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — mémoire, latence de décodage sur CPU, licence et exigence de bitnet.cpp (données du développeur) (lu le 23 décembre 2026).
+- [Configuration requise de LM Studio](https://lmstudio.ai/docs/app/system-requirements) — recommandations sur AVX2, la RAM et la VRAM (lu le 23 décembre 2026).
+- [Blog de Google : Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — annonce du 2 avril 2026 ; E2B et E4B décrits comme des modèles de 2B et 4B paramètres effectifs (lu le 23 décembre 2026).
+- La limite est la RAM libre pour le fichier plus le contexte. Ollama liste environ 5.2 Go pour Qwen3 8B, 9.3 Go pour Qwen3 14B et 20 Go pour Qwen3 32B, soit une règle approximative de 0.65 Go par milliard de paramètres en Q4. Un PC de 32 Go peut contenir Qwen3 32B, mais le plafond de bande passante e
+- Quelles sont les spécifications minimales pour faire tourner un LLM local sur un vieux PC ?
+- La RAM fixe la taille du modèle, le processeur fixe la vitesse. D\'après les tailles de fichiers d\'Ollama citées sur cette page, environ 2 Go de RAM libres suffisent pour Qwen3 0.6B (523 Mo) plus nomic-embed-text (274 Mo) dans un RAG simple, 4 Go pour Qwen3 1.7B (1,4 Go), 8 Go pour Phi-4-mini (2,5 
+- Le mode de réflexion ralentit-il Qwen3 sur un PC modeste ?
+- Il peut le faire, car un modèle à réflexion génère des jetons de réflexion avant la réponse finale, et sur un processeur chaque jeton coûte du temps. Dans un test Qiita avec un Intel i3-14100T et Ollama v0.18.2 (20 mars 2026), Qwen3.5 0.8B tournait à environ 12–15 tok/s, mais a consommé 188 jetons p
+- Ces petits modèles fonctionnent-ils bien en français ?
+- Cela dépend du modèle, consultez donc sa fiche. La fiche de Qwen3-1.7B annonce plus de 100 langues et dialectes ; celle de Phi-4-mini cite le français, l\'allemand, le japonais et le coréen parmi les langues prises en charge ; celle de Llama 3.2 prend officiellement en charge huit langues (anglais, 
+- Un modèle 1 bit comme BitNet tourne-t-il sur un processeur modeste ?
+- La fiche de BitNet b1.58 2B4T, de Microsoft, indique environ 0,4 Go de mémoire hors embeddings et une latence de décodage sur CPU de 29 ms (chiffres du développeur), sous licence MIT, avec une longueur de séquence maximale de 4096 jetons. La fiche précise que le gain d\'efficacité exige le moteur dé
+- Puis-je utiliser LM Studio plutôt qu\'Ollama sur un vieux PC ?
+- Oui, si la machine remplit ses conditions. La configuration requise de LM Studio indique, pour Windows x64, un processeur avec AVX2 et recommande au moins 16 Go de RAM et 4 Go de VRAM ; sous macOS, 8 Go de RAM conviennent aux petits modèles (lue le 23 décembre 2026). LM Studio propose une interface 
+- 軽量ローカルLLM（2026）：低スペックPC・GPU不要で最速
+- GPUなしで最速の軽量ローカルLLMはQwen3 1.7B（推定25〜40トークン/秒）。RAM 4〜16 GBの低スペックPC向けCPU専用おすすめと、RAM 2 GBで動くRAGを解説。
+- **独立した検証ではより低い数値が出ています：**独立した3件の報告（It\'s FOSS、dev.to、ASCII.jp。詳細は速度の節）では、i5ノートPCでPhi 4 Miniが6.9トークン/秒、i7-1265UでPhi-3 Miniが14.5トークン/秒でした。上記の推定値は上限として扱い、自分の環境の数値は`--verbose`で確認してください。
+- 高速モデルは品質と引き換えに速度を得ていますが、サンプリング設定で品質低下の一部を取り戻せる場合があります。固定の低い温度を使う代わりに、モデルカードの値から始めてください。Qwen3-1.7Bのモデルカードは、非思考モードでtemperature 0.7、思考モードで0.6を推奨し、貪欲デコーディング（greedy decoding）は際限のない繰り返しを招く可能性があるとして注意を促しています。[温度とtop-pについて](https://www.promptquorum.com/ja/prompt-engineering/temperature-and-top-p-control-ai-
+- **速度を優先するなら思考モード（thinking）をオフにします：**Ollamaライブラリは、Qwen3、Qwen3.5、Gemma 4を「thinking」モデルとして分類しています。これらは回答の前に思考トークンを出力するため、10〜30トークン/秒の環境では時間がかかります。Qwen3のモデルカードによると、思考は既定でオンで、メッセージに`/no_think`を入れるとオフになります。OllamaのAPIでは`"think": false`で思考出力を要求しないことができ、思考をオフにできないモデルはサポートする最も低いレベルを使います（Ollamaドキュメント、2026年12月2
+- **独立した報告であり、PromptQuorumの測定ではありません（2026年12月23日に読み取った）：**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu)（2026年5月15日）：Intel i5ノートPC（RAM約12 GB）のOllamaで、Qwen3 0.6Bは約34〜36トークン/秒、Gemma 4 E2Bは約9.9トークン/秒、Phi 4 Mini 3.8Bは約6.9トークン/秒でした。
+- [dev.to（ymir）](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm)（2026年6月15日）：i5-10400（シングルチャネルDDR4、16 GB）のLM Studioで、Qwen3 0.6Bは約20トークン/秒、DeepSeek-R1-Distill 1.5Bは約10.4トークン/秒でした。筆者は約20 GB/sのメモリ帯域をボトルネックとしています。
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/)（2026年3月19日）：i7-1265U搭載ノートPC（RAM 32 GB）のllama.cpp（llama-bench、Q4_K_M）で、Phi-3 Mini 3.8Bは平均14.54トークン/秒、Mistral 7Bは7.70トークン/秒でした。
+- これらの報告では、大きめのモデルで上記の推定値より低い速度が測定されています（例：Phi 4 Miniは6.9トークン/秒で、推定は15〜25トークン/秒）。PromptQuorumの推定値は上限であり、シングルチャネルや旧世代のメモリのPCはこれを下回ります。
+- 上限は、ファイルとコンテキストに使える空きRAMで決まります。OllamaではQwen3 8Bが約5.2 GB、Qwen3 14Bが9.3 GB、Qwen3 32Bが20 GBと記載されており、Q4では10億パラメータあたり約0.65 GBが目安です。RAM 32 GBのPCならQwen3 32Bを保持できますが、デュアルチャネルDDR5-5600での帯域幅の上限は約4.5トークン/秒（89.6 GB/s ÷ 20 GB）で、バッチ処理向けのツールになります。Qwen3 30B-A3B（19 GB）のようなMixture-of-Expertsモデルは、トークンごとに数十億のアクティブパラメータ
+- 低スペックPCで軽量なローカルLLMを動かす最小スペックはどれくらいですか？
+- RAMがモデルの大きさを、CPUが速度を決めます。このページのOllamaのファイルサイズでは、空きRAM約2 GBでQwen3 0.6B（523 MB）とnomic-embed-text（274 MB）による簡単なRAG、4 GBでQwen3 1.7B（1.4 GB）、8 GBでPhi-4-mini（2.5 GB）またはQwen3 4B（2.5 GB）、16 GBでQwen3 8B（5.2 GB）が目安で、いずれもOSとコンテキストウィンドウ用の余裕が必要です。デュアルチャネルのRAMは、1枚の場合と比べてメモリ帯域がほぼ2倍になります。各クラスの推奨5モデル（Qwen3 1.7B、Phi-
+- Qwen3は思考モードだと低スペックPCで遅くなりますか？
+- なる場合があります。思考モデルは最終回答の前に思考トークンを生成し、CPUではトークン1つごとに時間がかかるためです。Qiitaのテスト（Intel i3-14100T、Ollama v0.18.2、2026年3月20日）ではQwen3.5 0.8Bは約12〜15トークン/秒で動作しましたが、「Paris」という1語の回答に188トークンを使い、日本語のプロンプトのいくつかで300秒のタイムアウトになりました。筆者は当時、OllamaでQwen3.5の思考をオフにできませんでした。Ollamaは、Qwen3、Qwen3.5、Gemma 4を「thinking」モデルとして分類し、Phi-4-m
+- モデルによって異なるため、モデルカードを確認してください。Qwen3-1.7Bのカードは100以上の言語と方言をうたい、Phi-4-miniのカードは対応言語に日本語、韓国語、ドイツ語を挙げています。Llama 3.2のカードが公式に対応するのは8言語（英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語）で、日本語と韓国語は含まれていません。日本語では1文字あたりのトークン数が増えます。ASCII.jpは日本語1文字を約1〜3トークンと報告しており、同じトークン/秒でも同じ回答に時間がかかります。Qiitaのテスト（2026年3月20日）では、DeepSee
+- BitNetのような1ビットモデルは低スペックCPUで動きますか？
+- MicrosoftのBitNet b1.58 2B4Tのモデルカードには、埋め込みを除くメモリ約0.4 GB、CPUでのデコード遅延29 ms（開発元の報告値）、MITライセンス、最大シーケンス長4096トークンと記載されています。カードによると、効率面の利点には専用ランタイムのbitnet.cppが必要で、標準のtransformersライブラリでは得られません。PromptQuorumはこのモデルをテストしていません。
+- 古いPCでOllamaの代わりにLM Studioを使えますか？
+- はい、PCが要件を満たしていれば使えます。LM Studioのシステム要件には、Windows x64でAVX2対応CPUが必要で、RAM 16 GB以上とVRAM 4 GBが推奨と記載されています。macOSではRAM 8 GBでも小さなモデルなら使えるとされています（2026年12月23日に読み取った）。LM Studioはコマンドラインではなく、グラフィカルな画面で操作できます。独立したdev.toのテスト（2026年6月15日）では、i5-10400でLM Studioが使われました。このページの速度推定値はOllamaの既定設定が前提で、LM Studioでは異なる場合があります。
+- [Phi-4 Miniモデルカード](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research。開発元が報告したベンチマーク結果。2025年リリース（2026年12月23日に読み取った）。
+- [Ollamaライブラリ：Qwen3](https://ollama.com/library/qwen3) — qwen3:0.6b、1.7b、4b、8bのファイルサイズとコンテキスト長（2026年12月23日に読み取った）。
+- [Ollamaライブラリ：Qwen3.5](https://ollama.com/library/qwen3.5) — qwen3.5:0.8b、2b、4bのファイルサイズ（2026年12月23日に読み取った）。
+- [Ollamaライブラリ：Gemma 4](https://ollama.com/library/gemma4) — gemma4:e2bのダウンロードサイズと128Kコンテキスト（2026年12月23日に読み取った）。
+- [Ollamaライブラリ：Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB、128Kコンテキスト（2026年12月23日に読み取った）。
+- [Ollamaライブラリ：nomic-embed-text](https://ollama.com/library/nomic-embed-text) — 274 MBの埋め込みモデル、2Kコンテキストウィンドウ（2026年12月23日に読み取った）。
+- [Ollamaドキュメント：GPUサポート](https://docs.ollama.com/gpu) — Vulkan、ROCm、OLLAMA_VULKANを含むGPU選択用の変数（2026年12月23日に読み取った）。
+- [Ollamaドキュメント：FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH、OLLAMA_KV_CACHE_TYPE、OLLAMA_FLASH_ATTENTION、OLLAMA_KEEP_ALIVE、`ollama ps`（2026年12月23日に読み取った）。
+- [Intel Processor N100の仕様](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — メモリチャネルは1つ；DDR4-3200、DDR5-4800、LPDDR5-4800（2026年12月23日に読み取った）。
+- [llama.cppビルドドキュメント](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — CPUバックエンドとビルドオプション（2026年12月23日に読み取った）。
+- [It\'s FOSS：GPUなしでローカルLLMを試す](https://itsfoss.com/testing-local-llms-without-gpu) — i5ノートPCでの独立したCPU専用速度テスト（2026年5月15日公開）（2026年12月23日に読み取った）。
+- [dev.to：非力なi5 PCで5つの小型LLMを試す](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — i5-10400（シングルチャネルDDR4）でのLM Studioを使った独立テスト（2026年6月15日公開）（2026年12月23日に読み取った）。
+- [ASCII.jp（FIXER）](https://ascii.jp/elem/000/004/382/4382312/) — i7-1265U搭載ノートPCでのllama.cpp速度テスト（2026年3月19日公開）（2026年12月23日に読み取った）。
+- [Qiita：i3-14100Tで小型モデルを試す](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — 思考モードと日本語の結果を含むOllamaテスト（2026年3月20日公開）（2026年12月23日に読み取った）。
+- [Ollamaドキュメント：Thinking](https://docs.ollama.com/capabilities/thinking) — APIの`think`パラメータと思考対応モデル（2026年12月23日に読み取った）。
+- [Qwen3-1.7Bモデルカード](https://huggingface.co/Qwen/Qwen3-1.7B) — 思考の既定値、`/no_think`、推奨サンプリング設定、100以上の言語（2026年12月23日に読み取った）。
+- [Llama 3.2 3B Instructモデルカード](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — 公式に対応する言語（2026年12月23日に読み取った）。
+- [BitNet b1.58 2B4Tモデルカード](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — メモリ、CPUデコード遅延、ライセンス、bitnet.cppの要件（開発元の報告値）（2026年12月23日に読み取った）。
+- [LM Studioのシステム要件](https://lmstudio.ai/docs/app/system-requirements) — AVX2、RAM、VRAMの推奨（2026年12月23日に読み取った）。
+- [Googleブログ：Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — 2026年4月2日付の発表。E2BとE4Bは実効2B・4Bパラメータのモデルと説明されている（2026年12月23日に読み取った）。
+- 上限は、ファイルとコンテキストに使える空きRAMで決まります。OllamaではQwen3 8Bが約5.2 GB、Qwen3 14Bが9.3 GB、Qwen3 32Bが20 GBと記載されており、Q4では10億パラメータあたり約0.65 GBが目安です。RAM 32 GBのPCならQwen3 32Bを保持できますが、デュアルチャネルDDR5-5600での帯域幅の上限は約4.5トークン/秒（89.6 GB/s ÷ 20 GB）で、バッチ処理向けのツールになります。Qwen3 30B-A3B（19 GB）のようなMixture-of-Expertsモデルは、トークンごとに数十億のアクティブパラメータ
+- 低スペックPCで軽量なローカルLLMを動かす最小スペックはどれくらいですか？
+- RAMがモデルの大きさを、CPUが速度を決めます。このページのOllamaのファイルサイズでは、空きRAM約2 GBでQwen3 0.6B（523 MB）とnomic-embed-text（274 MB）による簡単なRAG、4 GBでQwen3 1.7B（1.4 GB）、8 GBでPhi-4-mini（2.5 GB）またはQwen3 4B（2.5 GB）、16 GBでQwen3 8B（5.2 GB）が目安で、いずれもOSとコンテキストウィンドウ用の余裕が必要です。デュアルチャネルのRAMは、1枚の場合と比べてメモリ帯域がほぼ2倍になります。各クラスの推奨5モデル（Qwen3 1.7B、Phi-
+- Qwen3は思考モードだと低スペックPCで遅くなりますか？
+- なる場合があります。思考モデルは最終回答の前に思考トークンを生成し、CPUではトークン1つごとに時間がかかるためです。Qiitaのテスト（Intel i3-14100T、Ollama v0.18.2、2026年3月20日）ではQwen3.5 0.8Bは約12〜15トークン/秒で動作しましたが、「Paris」という1語の回答に188トークンを使い、日本語のプロンプトのいくつかで300秒のタイムアウトになりました。筆者は当時、OllamaでQwen3.5の思考をオフにできませんでした。Ollamaは、Qwen3、Qwen3.5、Gemma 4を「thinking」モデルとして分類し、Phi-4-m
+- モデルによって異なるため、モデルカードを確認してください。Qwen3-1.7Bのカードは100以上の言語と方言をうたい、Phi-4-miniのカードは対応言語に日本語、韓国語、ドイツ語を挙げています。Llama 3.2のカードが公式に対応するのは8言語（英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語）で、日本語と韓国語は含まれていません。日本語では1文字あたりのトークン数が増えます。ASCII.jpは日本語1文字を約1〜3トークンと報告しており、同じトークン/秒でも同じ回答に時間がかかります。Qiitaのテスト（2026年3月20日）では、DeepSee
+- BitNetのような1ビットモデルは低スペックCPUで動きますか？
+- MicrosoftのBitNet b1.58 2B4Tのモデルカードには、埋め込みを除くメモリ約0.4 GB、CPUでのデコード遅延29 ms（開発元の報告値）、MITライセンス、最大シーケンス長4096トークンと記載されています。カードによると、効率面の利点には専用ランタイムのbitnet.cppが必要で、標準のtransformersライブラリでは得られません。PromptQuorumはこのモデルをテストしていません。
+- 古いPCでOllamaの代わりにLM Studioを使えますか？
+- はい、PCが要件を満たしていれば使えます。LM Studioのシステム要件には、Windows x64でAVX2対応CPUが必要で、RAM 16 GB以上とVRAM 4 GBが推奨と記載されています。macOSではRAM 8 GBでも小さなモデルなら使えるとされています（2026年12月23日に読み取った）。LM Studioはコマンドラインではなく、グラフィカルな画面で操作できます。独立したdev.toのテスト（2026年6月15日）では、i5-10400でLM Studioが使われました。このページの速度推定値はOllamaの既定設定が前提で、LM Studioでは異なる場合があります。
+- **独立测试给出的数值更低：**三份独立报告（It\'s FOSS、dev.to、ASCII.jp；详见速度部分）测得i5笔记本上Phi 4 Mini为6.9 tok/s，i7-1265U上Phi-3 Mini为14.5 tok/s。请把上文估算值视为上限，并用`--verbose`读取您自己的实际数值。
+- 快速模型以牺牲质量来换取速度，采样设置可以挽回其中一部分损失。与其固定使用较低的温度，不如从模型卡的取值开始：Qwen3-1.7B的模型卡建议非思考模式下temperature为0.7、思考模式下为0.6，并提醒贪心解码（greedy decoding）可能导致无休止的重复。参阅[温度和top-p解析](https://www.promptquorum.com/zh/prompt-engineering/temperature-and-top-p-control-ai-creativity)了解确切设置。
+- **追求速度时请关闭思考模式（thinking）：**Ollama模型库将Qwen3、Qwen3.5和Gemma 4标记为“thinking”模型，它们会在回答前输出思考词元，在10–30 tok/s的速度下会耗费时间。Qwen3模型卡说明思考默认开启，在消息中加入`/no_think`即可关闭。在Ollama API中，`"think": false`表示不要输出思考内容；无法关闭思考的模型会改用其支持的最低级别（Ollama文档，2026年12月23日阅读）。Phi-4-mini和Llama 3.2没有“thinking”标记。
+- **独立报告，并非PromptQuorum的测量（2026年12月23日阅读）：**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu)（2026年5月15日）：在内存约12 GB的Intel i5笔记本上使用Ollama，Qwen3 0.6B约为34–36 tok/s，Gemma 4 E2B约为9.9 tok/s，Phi 4 Mini 3.8B约为6.9 tok/s。
+- [dev.to（ymir）](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm)（2026年6月15日）：在配16 GB单通道DDR4的i5-10400上使用LM Studio，Qwen3 0.6B约为20 tok/s，DeepSeek-R1-Distill 1.5B约为10.4 tok/s；作者指出约20 GB/s的内存带宽是瓶颈。
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/)（2026年3月19日）：在32 GB内存的i7-1265U笔记本上使用llama.cpp（llama-bench，Q4_K_M），Phi-3 Mini 3.8B平均为14.54 tok/s，Mistral 7B为7.70 tok/s。
+- 这些报告对较大模型测得的速度低于上文估算值（例如Phi 4 Mini为6.9 tok/s，而估算为15–25 tok/s）。PromptQuorum的估算值是上限，采用单通道或较旧内存的电脑会低于此值。
+- 限制在于能容纳文件加上下文的空闲内存。Ollama列出Qwen3 8B约5.2 GB、Qwen3 14B约9.3 GB、Qwen3 32B约20 GB，因此粗略规则是Q4下每10亿参数约0.65 GB。32GB电脑可以装下Qwen3 32B，但双通道DDR5-5600下的带宽上限约为4.5 tok/s（89.6 GB/s ÷ 20 GB），只能当作批处理工具。Qwen3 30B-A3B（19 GB）等混合专家模型每个词元只读取几十亿个活跃参数，因此运行速度应当比其文件大小所暗示的更快。Ollama列出Qwen3.5 27B为17–20 GB，因此在同一台电脑上，上限约为4.5–5.3 tok/
+- 内存决定模型大小，CPU决定速度。按本页的Ollama文件大小：约2 GB空闲内存可运行Qwen3 0.6B（523 MB）加nomic-embed-text（274 MB）的简单RAG，4 GB可运行Qwen3 1.7B（1.4 GB），8 GB可运行Phi-4-mini（2.5 GB）或Qwen3 4B（2.5 GB），16 GB可运行Qwen3 8B（5.2 GB），且都要为操作系统和上下文窗口留出余量。双通道内存的带宽约为单条内存的两倍。下载各档推荐的五个模型（Qwen3 1.7B、Phi-4-mini、Qwen3 4B、Qwen3 8B和Llama 3.2 3B）共占用约13.6 G
+- 可能会，因为思考型模型会在最终回答前生成思考词元，而在CPU上每个词元都要耗时。在Qiita的一项测试中（Intel i3-14100T，Ollama v0.18.2，2026年3月20日），Qwen3.5 0.8B的速度约为12–15 tok/s，但为一个单词的回答“Paris”用掉了188个词元，并在多个日语提示上超过300秒的超时；作者当时无法在Ollama中关闭Qwen3.5的思考。Ollama将Qwen3、Qwen3.5和Gemma 4标为“thinking”模型，而Phi-4-mini和Llama 3.2没有。对于Qwen3，模型卡说明在消息中加入`/no_think`可关闭思考，
+- 这取决于具体模型，请查看模型卡。Qwen3-1.7B的模型卡称支持100多种语言和方言；Phi-4-mini的模型卡在支持语言中列出了中文、日语、韩语和德语；Llama 3.2的模型卡正式支持八种语言（英语、德语、法语、意大利语、葡萄牙语、印地语、西班牙语和泰语），未列出中文。ASCII.jp报告日语每个字符约需1至3个词元，因此在相同tok/s下同样的回答耗时更长。在Qiita的测试中（2026年3月20日），DeepSeek-R1-Distill 1.5B用中文回答了日语问题，而Qwen2.5 1.5B在日语上表现最好。依赖某个模型之前，请先用几条真实的中文提示测试。
+- 像BitNet这样的1比特模型能在低配CPU上运行吗？
+- 微软BitNet b1.58 2B4T的模型卡给出不含嵌入层的内存约0.4 GB、CPU解码延迟29 ms（开发者自报数据），采用MIT许可，最大序列长度为4096个词元。模型卡说明，效率优势需要专用运行时bitnet.cpp，标准的transformers库无法获得。PromptQuorum没有测试过该模型。
+- 在旧电脑上可以用LM Studio代替Ollama吗？
+- 可以，前提是电脑满足其要求。LM Studio的系统要求写明，Windows x64需要支持AVX2的CPU，并建议16 GB或以上内存和4 GB显存；在macOS上，8 GB内存可运行小模型（2026年12月23日阅读）。LM Studio提供图形界面，而不是命令行。独立的dev.to测试（2026年6月15日）在i5-10400上使用了LM Studio。本页的速度估算基于Ollama默认设置，LM Studio下的结果可能不同。
+- [Phi-4 Mini模型卡](https://huggingface.co/microsoft/Phi-4-mini-instruct) — 微软研究院。开发者自报的基准测试结果；2025年发布（2026年12月23日阅读）。
+- [Ollama模型库：Qwen3](https://ollama.com/library/qwen3) — qwen3:0.6b、1.7b、4b和8b的文件大小与上下文长度（2026年12月23日阅读）。
+- [Ollama模型库：Qwen3.5](https://ollama.com/library/qwen3.5) — qwen3.5:0.8b、2b和4b的文件大小（2026年12月23日阅读）。
+- [Ollama模型库：Gemma 4](https://ollama.com/library/gemma4) — gemma4:e2b的下载大小与128K上下文（2026年12月23日阅读）。
+- [Ollama模型库：Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB，128K上下文（2026年12月23日阅读）。
+- [Ollama模型库：nomic-embed-text](https://ollama.com/library/nomic-embed-text) — 274 MB嵌入模型，2K上下文窗口（2026年12月23日阅读）。
+- [Ollama文档：GPU支持](https://docs.ollama.com/gpu) — Vulkan、ROCm以及包括OLLAMA_VULKAN在内的GPU选择变量（2026年12月23日阅读）。
+- [Ollama文档：常见问题](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH、OLLAMA_KV_CACHE_TYPE、OLLAMA_FLASH_ATTENTION、OLLAMA_KEEP_ALIVE以及`ollama ps`（2026年12月23日阅读）。
+- [Intel Processor N100规格](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — 一个内存通道；DDR4-3200、DDR5-4800、LPDDR5-4800（2026年12月23日阅读）。
+- [llama.cpp构建文档](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — CPU后端与构建选项（2026年12月23日阅读）。
+- [It\'s FOSS：无GPU测试本地LLM](https://itsfoss.com/testing-local-llms-without-gpu) — 在i5笔记本上进行的独立纯CPU速度测试，2026年5月15日发布（2026年12月23日阅读）。
+- [dev.to：弱配i5电脑上的五个小型LLM](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — 在i5-10400（单通道DDR4）上使用LM Studio的独立测试，2026年6月15日发布（2026年12月23日阅读）。
+- [ASCII.jp（FIXER）](https://ascii.jp/elem/000/004/382/4382312/) — 在i7-1265U笔记本上使用llama.cpp的速度测试，2026年3月19日发布（2026年12月23日阅读）。
+- [Qiita：i3-14100T上的小模型](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — 包含思考模式与日语结果的Ollama测试，2026年3月20日发布（2026年12月23日阅读）。
+- [Ollama文档：Thinking](https://docs.ollama.com/capabilities/thinking) — API的`think`参数与支持思考的模型（2026年12月23日阅读）。
+- [Qwen3-1.7B模型卡](https://huggingface.co/Qwen/Qwen3-1.7B) — 思考默认开启、`/no_think`、推荐采样设置、100多种语言（2026年12月23日阅读）。
+- [Llama 3.2 3B Instruct模型卡](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — 正式支持的语言（2026年12月23日阅读）。
+- [BitNet b1.58 2B4T模型卡](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — 内存、CPU解码延迟、许可及bitnet.cpp要求（开发者自报数据）（2026年12月23日阅读）。
+- [LM Studio系统要求](https://lmstudio.ai/docs/app/system-requirements) — AVX2、内存和显存建议（2026年12月23日阅读）。
+- [Google博客：Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — 2026年4月2日的发布文章；E2B和E4B被描述为有效参数2B和4B的模型（2026年12月23日阅读）。
+- 限制在于能容纳文件加上下文的空闲内存。Ollama列出Qwen3 8B约5.2 GB、Qwen3 14B约9.3 GB、Qwen3 32B约20 GB，因此粗略规则是Q4下每10亿参数约0.65 GB。32GB电脑可以装下Qwen3 32B，但双通道DDR5-5600下的带宽上限约为4.5 tok/s（89.6 GB/s ÷ 20 GB），只能当作批处理工具。Qwen3 30B-A3B（19 GB）等混合专家模型每个词元只读取几十亿个活跃参数，因此运行速度应当比其文件大小所暗示的更快。Ollama列出Qwen3.5 27B为17–20 GB，因此在同一台电脑上，上限约为4.5–5.3 tok/
+- 内存决定模型大小，CPU决定速度。按本页的Ollama文件大小：约2 GB空闲内存可运行Qwen3 0.6B（523 MB）加nomic-embed-text（274 MB）的简单RAG，4 GB可运行Qwen3 1.7B（1.4 GB），8 GB可运行Phi-4-mini（2.5 GB）或Qwen3 4B（2.5 GB），16 GB可运行Qwen3 8B（5.2 GB），且都要为操作系统和上下文窗口留出余量。双通道内存的带宽约为单条内存的两倍。下载各档推荐的五个模型（Qwen3 1.7B、Phi-4-mini、Qwen3 4B、Qwen3 8B和Llama 3.2 3B）共占用约13.6 G
+- 可能会，因为思考型模型会在最终回答前生成思考词元，而在CPU上每个词元都要耗时。在Qiita的一项测试中（Intel i3-14100T，Ollama v0.18.2，2026年3月20日），Qwen3.5 0.8B的速度约为12–15 tok/s，但为一个单词的回答“Paris”用掉了188个词元，并在多个日语提示上超过300秒的超时；作者当时无法在Ollama中关闭Qwen3.5的思考。Ollama将Qwen3、Qwen3.5和Gemma 4标为“thinking”模型，而Phi-4-mini和Llama 3.2没有。对于Qwen3，模型卡说明在消息中加入`/no_think`可关闭思考，
+- 这取决于具体模型，请查看模型卡。Qwen3-1.7B的模型卡称支持100多种语言和方言；Phi-4-mini的模型卡在支持语言中列出了中文、日语、韩语和德语；Llama 3.2的模型卡正式支持八种语言（英语、德语、法语、意大利语、葡萄牙语、印地语、西班牙语和泰语），未列出中文。ASCII.jp报告日语每个字符约需1至3个词元，因此在相同tok/s下同样的回答耗时更长。在Qiita的测试中（2026年3月20日），DeepSeek-R1-Distill 1.5B用中文回答了日语问题，而Qwen2.5 1.5B在日语上表现最好。依赖某个模型之前，请先用几条真实的中文提示测试。
+- 像BitNet这样的1比特模型能在低配CPU上运行吗？
+- 微软BitNet b1.58 2B4T的模型卡给出不含嵌入层的内存约0.4 GB、CPU解码延迟29 ms（开发者自报数据），采用MIT许可，最大序列长度为4096个词元。模型卡说明，效率优势需要专用运行时bitnet.cpp，标准的transformers库无法获得。PromptQuorum没有测试过该模型。
+- 在旧电脑上可以用LM Studio代替Ollama吗？
+- 可以，前提是电脑满足其要求。LM Studio的系统要求写明，Windows x64需要支持AVX2的CPU，并建议16 GB或以上内存和4 GB显存；在macOS上，8 GB内存可运行小模型（2026年12月23日阅读）。LM Studio提供图形界面，而不是命令行。独立的dev.to测试（2026年6月15日）在i5-10400上使用了LM Studio。本页的速度估算基于Ollama默认设置，LM Studio下的结果可能不同。
+- 저사양 PC용 가장 빠른 로컬 LLM: CPU 전용, GPU 불필요. 최소 사양 RAM 4–16GB별 추천 모델, Qwen3 1.7B 추정 초당 25–40 토큰, RAM 2GB 로컬 RAG.
+- **독립 테스트는 더 낮은 수치를 보였습니다:** 독립적인 보고서 세 건(It\'s FOSS, dev.to, ASCII.jp, 자세한 내용은 속도 섹션)에서 i5 노트북의 Phi 4 Mini는 초당 6.9 토큰, i7-1265U의 Phi-3 Mini는 초당 14.5 토큰으로 측정되었습니다. 위 추정치는 상한으로 보시고, 본인 환경의 수치는 `--verbose`로 확인하십시오.
+- 빠른 모델은 속도를 위해 품질을 희생하며, 샘플링 설정으로 그 손실의 일부를 되찾을 수 있습니다. 고정된 낮은 temperature 대신 모델 카드의 값에서 시작하십시오. Qwen3-1.7B 모델 카드는 비사고 모드에서 temperature 0.7, 사고 모드에서 0.6을 권장하며, 탐욕적 디코딩(greedy decoding)은 끝없는 반복을 일으킬 수 있다고 경고합니다. 정확한 설정은 [temperature 및 top-p 설명](https://www.promptquorum.com/ko/prompt-engineering/temper
+- **속도가 목표라면 사고 모드(thinking)를 끄십시오:** Ollama 라이브러리는 Qwen3, Qwen3.5, Gemma 4를 "thinking" 모델로 분류하며, 이 모델들은 답변 전에 사고 토큰을 출력하므로 초당 10–30 토큰 환경에서는 시간이 더 걸립니다. Qwen3 모델 카드에 따르면 사고는 기본으로 켜져 있고 메시지에 `/no_think`를 넣으면 꺼집니다. Ollama API에서는 `"think": false`로 사고 출력을 요청하지 않을 수 있으며, 사고를 끌 수 없는 모델은 지원하는 가장 낮은 수준을 사용합니
+- **독립 보고서이며 PromptQuorum의 측정이 아닙니다 (2026년 12월 23일에 읽음):**
+- [It\'s FOSS](https://itsfoss.com/testing-local-llms-without-gpu) (2026년 5월 15일): RAM 약 12 GB의 Intel i5 노트북에서 Ollama로 측정한 결과 Qwen3 0.6B는 약 초당 34–36 토큰, Gemma 4 E2B는 약 초당 9.9 토큰, Phi 4 Mini 3.8B는 약 초당 6.9 토큰이었습니다.
+- [dev.to (ymir)](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) (2026년 6월 15일): 싱글 채널 DDR4 16 GB의 i5-10400에서 LM Studio로 측정한 결과 Qwen3 0.6B는 약 초당 20 토큰, DeepSeek-R1-Distill 1.5B는 약 초당 10.4 토큰이었으며, 글쓴이는 약 20 GB/s의 메모리 대역폭을 병목으로 꼽았습니다.
+- [ASCII.jp](https://ascii.jp/elem/000/004/382/4382312/) (2026년 3월 19일): RAM 32 GB의 i7-1265U 노트북에서 llama.cpp(llama-bench, Q4_K_M)로 측정한 결과 Phi-3 Mini 3.8B는 평균 초당 14.54 토큰, Mistral 7B는 초당 7.70 토큰이었습니다.
+- 이 보고서들은 더 큰 모델에서 위 추정치보다 낮은 속도를 측정했습니다(예: Phi 4 Mini는 초당 6.9 토큰, 추정치는 초당 15–25 토큰). PromptQuorum의 추정치는 상한이며, 싱글 채널이거나 오래된 메모리를 쓰는 PC는 이보다 낮게 나옵니다.
+- 한계는 파일과 컨텍스트를 위한 여유 RAM입니다. Ollama는 Qwen3 8B를 약 5.2 GB, Qwen3 14B를 9.3 GB, Qwen3 32B를 20 GB로 표기하므로, 대략적인 기준은 Q4에서 10억 파라미터당 0.65 GB입니다. RAM 32 GB PC는 Qwen3 32B를 담을 수 있지만, 듀얼 채널 DDR5-5600의 대역폭 상한은 약 초당 4.5 토큰(89.6 GB/s ÷ 20 GB)이어서 배치 작업용 도구에 가깝습니다. Qwen3 30B-A3B(19 GB) 같은 Mixture-of-Experts 모델은 토큰당 활
+- 저사양 PC에서 로컬 LLM을 실행하기 위한 최소 사양은 무엇입니까?
+- RAM이 모델 크기를, CPU가 속도를 결정합니다. 이 페이지의 Ollama 파일 크기 기준으로 여유 RAM 약 2 GB면 Qwen3 0.6B(523 MB)와 nomic-embed-text(274 MB)로 간단한 RAG를, 4 GB면 Qwen3 1.7B(1.4 GB)를, 8 GB면 Phi-4-mini(2.5 GB) 또는 Qwen3 4B(2.5 GB)를, 16 GB면 Qwen3 8B(5.2 GB)를 실행할 수 있으며, 모두 운영체제와 컨텍스트 창을 위한 여유가 필요합니다. 듀얼 채널 RAM은 램 한 개를 쓸 때보다 메모리 대역폭이 대
+- Qwen3의 사고 모드는 저사양 PC에서 속도를 떨어뜨립니까?
+- 그럴 수 있습니다. 사고 모델은 최종 답변 전에 사고 토큰을 생성하고, CPU에서는 토큰 하나하나가 시간을 소모하기 때문입니다. Qiita의 테스트(Intel i3-14100T, Ollama v0.18.2, 2026년 3월 20일)에서 Qwen3.5 0.8B는 약 초당 12–15 토큰으로 동작했지만, 한 단어짜리 답 "Paris"에 188토큰을 썼고 일본어 프롬프트 여러 개에서 300초 제한을 넘겼습니다. 글쓴이는 당시 Ollama에서 Qwen3.5의 사고를 끌 수 없었습니다. Ollama는 Qwen3, Qwen3.5, Gemma 
+- 이런 작은 모델은 한국어에서도 잘 작동합니까?
+- 모델마다 다르므로 모델 카드를 확인하십시오. Qwen3-1.7B 카드는 100개 이상의 언어와 방언을 지원한다고 밝히고, Phi-4-mini 카드는 지원 언어에 한국어, 일본어, 독일어를 포함합니다. Llama 3.2 카드가 공식 지원하는 언어는 여덟 개(영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어)이며 한국어와 일본어는 없습니다. ASCII.jp는 일본어 글자 하나당 약 1~3토큰이라고 보고했으므로, 같은 속도에서도 같은 내용의 답변에 시간이 더 걸립니다. Qiita의 테스트(2026년 3월 20
+- BitNet 같은 1비트 모델도 저사양 CPU에서 실행됩니까?
+- Microsoft의 BitNet b1.58 2B4T 모델 카드에는 임베딩을 제외한 메모리 약 0.4 GB, CPU 디코딩 지연 29 ms(개발사 보고 수치), MIT 라이선스, 최대 시퀀스 길이 4096토큰이 적혀 있습니다. 카드에 따르면 효율 이점은 전용 런타임인 bitnet.cpp에서만 얻을 수 있고 표준 transformers 라이브러리에서는 얻을 수 없습니다. PromptQuorum은 이 모델을 테스트하지 않았습니다.
+- 오래된 PC에서 Ollama 대신 LM Studio를 써도 됩니까?
+- 요구 사항을 충족하면 가능합니다. LM Studio 시스템 요구 사항에는 Windows x64에서 AVX2를 지원하는 CPU가 필요하고 RAM 16 GB 이상과 VRAM 4 GB를 권장한다고 적혀 있으며, macOS에서는 RAM 8 GB로도 작은 모델을 쓸 수 있다고 합니다(2026년 12월 23일에 읽음). LM Studio는 명령줄 대신 그래픽 화면을 제공합니다. 독립적인 dev.to 테스트(2026년 6월 15일)는 i5-10400에서 LM Studio를 사용했습니다. 이 페이지의 속도 추정치는 Ollama 기본 설정 기준이며
+- [Phi-4 Mini 모델 카드](https://huggingface.co/microsoft/Phi-4-mini-instruct) — Microsoft Research. 개발사가 보고한 벤치마크 결과; 2025년 출시 (2026년 12월 23일에 읽음).
+- [Ollama 라이브러리: Qwen3](https://ollama.com/library/qwen3) — qwen3:0.6b, 1.7b, 4b, 8b의 파일 크기와 컨텍스트 길이 (2026년 12월 23일에 읽음).
+- [Ollama 라이브러리: Qwen3.5](https://ollama.com/library/qwen3.5) — qwen3.5:0.8b, 2b, 4b의 파일 크기 (2026년 12월 23일에 읽음).
+- [Ollama 라이브러리: Gemma 4](https://ollama.com/library/gemma4) — gemma4:e2b 다운로드 크기와 128K 컨텍스트 (2026년 12월 23일에 읽음).
+- [Ollama 라이브러리: Phi-4-mini](https://ollama.com/library/phi4-mini) — 2.5 GB, 128K 컨텍스트 (2026년 12월 23일에 읽음).
+- [Ollama 라이브러리: nomic-embed-text](https://ollama.com/library/nomic-embed-text) — 274 MB 임베딩 모델, 2K 컨텍스트 창 (2026년 12월 23일에 읽음).
+- [Ollama 문서: GPU 지원](https://docs.ollama.com/gpu) — Vulkan, ROCm 및 OLLAMA_VULKAN을 포함한 GPU 선택 변수 (2026년 12월 23일에 읽음).
+- [Ollama 문서: FAQ](https://docs.ollama.com/faq) — OLLAMA_CONTEXT_LENGTH, OLLAMA_KV_CACHE_TYPE, OLLAMA_FLASH_ATTENTION, OLLAMA_KEEP_ALIVE 및 `ollama ps` (2026년 12월 23일에 읽음).
+- [Intel Processor N100 사양](https://www.intel.com/content/www/us/en/products/sku/231803/intel-processor-n100-6m-cache-up-to-3-40-ghz/specifications.html) — 메모리 채널 하나; DDR4-3200, DDR5-4800, LPDDR5-4800 (2026년 12월 23일에 읽음).
+- [llama.cpp 빌드 문서](https://github.com/ggerganov/llama.cpp/blob/master/docs/build.md) — CPU 백엔드와 빌드 옵션 (2026년 12월 23일에 읽음).
+- [It\'s FOSS: GPU 없이 로컬 LLM 테스트](https://itsfoss.com/testing-local-llms-without-gpu) — i5 노트북에서 진행한 독립적인 CPU 전용 속도 테스트, 2026년 5월 15일 게시 (2026년 12월 23일에 읽음).
+- [dev.to: 사양 낮은 i5 PC에서 소형 LLM 5종 테스트](https://dev.to/ymir/how-i-tested-5-small-llms-on-a-weak-pc-intel-i5-no-gpu-and-found-a-winner-55cm) — 싱글 채널 DDR4의 i5-10400에서 LM Studio로 진행한 독립 테스트, 2026년 6월 15일 게시 (2026년 12월 23일에 읽음).
+- [ASCII.jp (FIXER)](https://ascii.jp/elem/000/004/382/4382312/) — i7-1265U 노트북에서 llama.cpp로 진행한 속도 테스트, 2026년 3월 19일 게시 (2026년 12월 23일에 읽음).
+- [Qiita: i3-14100T의 소형 모델](https://qiita.com/kenimo49/items/d97d79fd02c95b2b9ee8) — 사고 모드와 일본어 결과를 포함한 Ollama 테스트, 2026년 3월 20일 게시 (2026년 12월 23일에 읽음).
+- [Ollama 문서: Thinking](https://docs.ollama.com/capabilities/thinking) — API의 `think` 매개변수와 사고를 지원하는 모델 (2026년 12월 23일에 읽음).
+- [Qwen3-1.7B 모델 카드](https://huggingface.co/Qwen/Qwen3-1.7B) — 사고 기본값, `/no_think`, 권장 샘플링 설정, 100개 이상의 언어 (2026년 12월 23일에 읽음).
+- [Llama 3.2 3B Instruct 모델 카드](https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct) — 공식 지원 언어 (2026년 12월 23일에 읽음).
+- [BitNet b1.58 2B4T 모델 카드](https://huggingface.co/microsoft/bitnet-b1.58-2B-4T) — 메모리, CPU 디코딩 지연, 라이선스, bitnet.cpp 요건(개발사 보고 수치) (2026년 12월 23일에 읽음).
+- [LM Studio 시스템 요구 사항](https://lmstudio.ai/docs/app/system-requirements) — AVX2, RAM, VRAM 권장 사항 (2026년 12월 23일에 읽음).
+- [Google 블로그: Gemma 4](https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/) — 2026년 4월 2일자 발표. E2B와 E4B는 유효 2B, 4B 파라미터 모델로 설명됨 (2026년 12월 23일에 읽음).
+- 한계는 파일과 컨텍스트를 위한 여유 RAM입니다. Ollama는 Qwen3 8B를 약 5.2 GB, Qwen3 14B를 9.3 GB, Qwen3 32B를 20 GB로 표기하므로, 대략적인 기준은 Q4에서 10억 파라미터당 0.65 GB입니다. RAM 32 GB PC는 Qwen3 32B를 담을 수 있지만, 듀얼 채널 DDR5-5600의 대역폭 상한은 약 초당 4.5 토큰(89.6 GB/s ÷ 20 GB)이어서 배치 작업용 도구에 가깝습니다. Qwen3 30B-A3B(19 GB) 같은 Mixture-of-Experts 모델은 토큰당 활
+- 저사양 PC에서 로컬 LLM을 실행하기 위한 최소 사양은 무엇입니까?
+- RAM이 모델 크기를, CPU가 속도를 결정합니다. 이 페이지의 Ollama 파일 크기 기준으로 여유 RAM 약 2 GB면 Qwen3 0.6B(523 MB)와 nomic-embed-text(274 MB)로 간단한 RAG를, 4 GB면 Qwen3 1.7B(1.4 GB)를, 8 GB면 Phi-4-mini(2.5 GB) 또는 Qwen3 4B(2.5 GB)를, 16 GB면 Qwen3 8B(5.2 GB)를 실행할 수 있으며, 모두 운영체제와 컨텍스트 창을 위한 여유가 필요합니다. 듀얼 채널 RAM은 램 한 개를 쓸 때보다 메모리 대역폭이 대
+- Qwen3의 사고 모드는 저사양 PC에서 속도를 떨어뜨립니까?
+- 그럴 수 있습니다. 사고 모델은 최종 답변 전에 사고 토큰을 생성하고, CPU에서는 토큰 하나하나가 시간을 소모하기 때문입니다. Qiita의 테스트(Intel i3-14100T, Ollama v0.18.2, 2026년 3월 20일)에서 Qwen3.5 0.8B는 약 초당 12–15 토큰으로 동작했지만, 한 단어짜리 답 "Paris"에 188토큰을 썼고 일본어 프롬프트 여러 개에서 300초 제한을 넘겼습니다. 글쓴이는 당시 Ollama에서 Qwen3.5의 사고를 끌 수 없었습니다. Ollama는 Qwen3, Qwen3.5, Gemma 
+- 이런 작은 모델은 한국어에서도 잘 작동합니까?
+- 모델마다 다르므로 모델 카드를 확인하십시오. Qwen3-1.7B 카드는 100개 이상의 언어와 방언을 지원한다고 밝히고, Phi-4-mini 카드는 지원 언어에 한국어, 일본어, 독일어를 포함합니다. Llama 3.2 카드가 공식 지원하는 언어는 여덟 개(영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어)이며 한국어와 일본어는 없습니다. ASCII.jp는 일본어 글자 하나당 약 1~3토큰이라고 보고했으므로, 같은 속도에서도 같은 내용의 답변에 시간이 더 걸립니다. Qiita의 테스트(2026년 3월 20
+- BitNet 같은 1비트 모델도 저사양 CPU에서 실행됩니까?
+- Microsoft의 BitNet b1.58 2B4T 모델 카드에는 임베딩을 제외한 메모리 약 0.4 GB, CPU 디코딩 지연 29 ms(개발사 보고 수치), MIT 라이선스, 최대 시퀀스 길이 4096토큰이 적혀 있습니다. 카드에 따르면 효율 이점은 전용 런타임인 bitnet.cpp에서만 얻을 수 있고 표준 transformers 라이브러리에서는 얻을 수 없습니다. PromptQuorum은 이 모델을 테스트하지 않았습니다.
+- 오래된 PC에서 Ollama 대신 LM Studio를 써도 됩니까?
+- 요구 사항을 충족하면 가능합니다. LM Studio 시스템 요구 사항에는 Windows x64에서 AVX2를 지원하는 CPU가 필요하고 RAM 16 GB 이상과 VRAM 4 GB를 권장한다고 적혀 있으며, macOS에서는 RAM 8 GB로도 작은 모델을 쓸 수 있다고 합니다(2026년 12월 23일에 읽음). LM Studio는 명령줄 대신 그래픽 화면을 제공합니다. 독립적인 dev.to 테스트(2026년 6월 15일)는 i5-10400에서 LM Studio를 사용했습니다. 이 페이지의 속도 추정치는 Ollama 기본 설정 기준이며
