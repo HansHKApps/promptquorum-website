@@ -11,6 +11,7 @@ import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 import { buildCategoryCompareData, compareGroupTotal, compareSegmentAttrCounts, compareSegmentCounts } from '@/lib/power-local-llm/compare-data'
 import { localAiApps } from '@/lib/power-local-llm/apps-barrel'
+import { formatDisplayDate } from '@/lib/formatDisplayDate'
 
 // Live per-segment tool counts: the number of rows each comparison table tab actually renders, so these bullets can never drift from the table.
 const SEG = compareSegmentCounts('knowledge-retrieval')
@@ -39,22 +40,56 @@ const KR_LOCAL_SEARCH = SEG['local-search']
 const KR_VECTOR_DATABASES = SEG['vector-databases']
 const KR_TOTAL = compareGroupTotal('knowledge-retrieval')
 
+// Quiet-project list (owner rule: App Maintenance Recency). Built from the same tool records as the table rows:
+// GitHub-hosted tools whose last upstream update (tile field `lastUpstreamUpdate`, read from GitHub on 2026-12-23) lies
+// more than 90 days before that read date. Tools hosted elsewhere are not listed (their changelogs/store pages were not read).
+const QUIET_CUTOFF = '2026-09-24'
+const GH_ARCHIVED_READ_2026_12_23 = ['flowise', 'h2ogpt']
+const quietRows = (() => {
+  const bySlug = new Map(localAiApps.map((t) => [t.slug, t]))
+  const seen = new Set<string>()
+  const out: { slug: string; name: string; reviewPath: string | null; date: string; archived: boolean }[] = []
+  for (const seg of buildCategoryCompareData('knowledge-retrieval', 'en').segments) {
+    for (const r of seg.rows) {
+      if (seen.has(r.slug)) continue
+      seen.add(r.slug)
+      const t = bySlug.get(r.slug)
+      const date = t?.lastUpstreamUpdate
+      if (!date || !(t?.lastUpstreamUpdateSource ?? '').includes('github.com') || date >= QUIET_CUTOFF) continue
+      out.push({
+        slug: r.slug,
+        name: r.name,
+        reviewPath: r.reviewPath,
+        date,
+        archived: t?.upstreamStatus?.state === 'archived' || GH_ARCHIVED_READ_2026_12_23.includes(r.slug),
+      })
+    }
+  }
+  return out.sort((a, b) => a.date.localeCompare(b.date))
+})()
+const QUIET_COUNT = quietRows.length
+const QUIET = (lang: Language, archivedLabel: string): string[] =>
+  quietRows.map(
+    (r) =>
+      `${r.reviewPath ? `[${r.name}](${lang === 'en' ? '' : `/${lang}`}${r.reviewPath})` : r.name} — ${formatDisplayDate(r.date, lang)}${r.archived ? ` (${archivedLabel})` : ''}`,
+  )
+
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     affiliatePage: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search',
     seoTitle: 'Local RAG, Document Chat & Vector DBs Compared 2026',
     intro:
-      `Tools that let a local model work with your own documents fall into five different kinds — RAG frameworks and pipelines, document and PDF chat apps, vector databases, notes-app integrations, and local search and research tools — and no single feature list compares them fairly. This guide compares ${KR_TOTAL} free, freemium and paid tools, one kind at a time, using a comparison table generated from the same data as each tool's own PromptQuorum review, so the table and the reviews cannot disagree.`,
+      `Tools that let a local model work with your own documents fall into five different kinds — RAG frameworks and pipelines, document and PDF chat apps, vector databases, notes-app integrations, and local search and research tools — and no single feature list compares them fairly. This guide compares ${KR_TOTAL} free, freemium and paid tools, one kind at a time, using a comparison table generated from the same data as each tool's own PromptQuorum review, so the table and the reviews draw on one data source.`,
     metaDescription:
-      `Compare ${KR_TOTAL} local knowledge and retrieval tools side by side: RAG frameworks, document chat, vector databases (Chroma, Milvus, Qdrant, Weaviate), notes plugins and search. Licenses, local LLM support, Docker, API, from official docs.`,
+      `Compare ${KR_TOTAL} local RAG frameworks, document chat apps, vector databases, notes plugins and search tools by kind: licenses, Docker, API, local LLMs.`,
     twitterDescription:
       'Local RAG frameworks, document chat apps, vector databases, notes plugins and search tools compared by kind — local LLM support, Docker, API, hybrid search — from official documentation.',
     audience:
@@ -73,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**The ${KR_TOTAL} local knowledge and retrieval tools in the PromptQuorum directory split into five kinds that should be compared separately: RAG frameworks and pipelines (${KR_RAG_FRAMEWORKS} tools), document and PDF chat apps (${KR_DOCUMENT_PDF_CHAT}), notes-app integrations (${KR_NOTES_INTEGRATIONS}), local search and research tools (${KR_LOCAL_SEARCH}) and vector databases (${KR_VECTOR_DATABASES}).** Among the vector databases, ${VEC.hybridSearch} of ${KR_VECTOR_DATABASES} document hybrid search and ${VEC.metadataFilter} of ${KR_VECTOR_DATABASES} document metadata filtering; among RAG frameworks, ${RAGF.visualBuilder} document a visual builder and ${RAGF.localLlm} document local-LLM support. Use the comparison table below, and read each tool's own review before you install it.`,
+      `**PromptQuorum's directory lists ${KR_TOTAL} local knowledge and retrieval tools in five kinds that need separate comparison: RAG frameworks, document chat apps, vector databases, notes integrations and local search.** Pick a kind first, then compare the tools in that kind in the table below.`,
     quickAnswerTop: {
       en: {
         question: 'Which local RAG or document-chat tool should I use?',
@@ -91,13 +126,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
-      { label: 'How We Compared', anchor: 'how-we-compared' },
+      { label: 'GitHub Projects With No Update in 90 Days', anchor: 'quiet-projects' },
+      { label: 'How PromptQuorum Compared', anchor: 'how-we-compared' },
       { label: 'Comparison Table', anchor: 'comparison-table' },
       { label: 'RAG Frameworks: What Differs', anchor: 'rag-differences' },
       { label: 'Document and PDF Chat: What Differs', anchor: 'doc-differences' },
       { label: 'Vector Databases: What Differs', anchor: 'vector-differences' },
       { label: 'Notes Integrations: What Differs', anchor: 'notes-differences' },
       { label: 'Local Search and Research: What Differs', anchor: 'search-differences' },
+      { label: 'What the Table Does Not Cover: Retrieval Basics', anchor: 'beyond-table' },
+      { label: 'Licenses: Read the File Before You Assume "Free"', anchor: 'licences' },
       { label: 'What This Comparison Cannot Tell You', anchor: 'limitations' },
       { label: 'Frequently Asked Questions', anchor: 'faq' },
       { label: 'Sources', anchor: 'sources' },
@@ -119,17 +157,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           `${KR_TOTAL} tools, five kinds: RAG frameworks and pipelines (${KR_RAG_FRAMEWORKS}), document and PDF chat apps (${KR_DOCUMENT_PDF_CHAT}), notes-app integrations (${KR_NOTES_INTEGRATIONS}), local search and research tools (${KR_LOCAL_SEARCH}) and vector databases (${KR_VECTOR_DATABASES}). Several tools, such as Onyx, Karakeep and Surf, belong to more than one kind and appear in each.`,
-          'The table is generated from each tool\'s record and checked against its official README or site; a dash means "not stated in the documentation", never "no".',
-          'GitHub marks the Flowise and h2oGPT repositories as archived (read-only) at the time of writing; check their reviews for the current status before you build on them.',
+          `The table is generated from each tool's record, which is based on its official README or website; a dash means "not stated in the documentation", not "no".`,
+          `According to GitHub, read on 23 December 2026, the Flowise and h2oGPT repositories are archived (read-only). ${QUIET_COUNT} GitHub-hosted tools in the table show no update in the 90 days before that date and are listed in the next section.`,
           'Every tool name in the table links to its own PromptQuorum review, which is where installation steps and limits are covered.',
+          `Among the vector databases, ${VEC.hybridSearch} of ${KR_VECTOR_DATABASES} document hybrid search and ${VEC.metadataFilter} of ${KR_VECTOR_DATABASES} document metadata filtering; among the RAG frameworks, ${RAGF.visualBuilder} document a visual builder and ${RAGF.localLlm} document local-LLM support.`,
         ],
+      },
+      quietProjects: {
+        id: 'quiet-projects',
+        title: 'GitHub Projects With No Update in 90 Days',
+        content: `PromptQuorum read the GitHub pages of these projects on 23 December 2026. Each date is the latest release or code push recorded in the PromptQuorum directory. A project with no update since then may be unmaintained, so check its repository before you rely on it. ${QUIET_COUNT} GitHub-hosted tools in the table have no recorded update in the 90 days before 23 December 2026. PromptQuorum did not read the changelogs or store pages of tools hosted elsewhere for this guide.`,
+        items: QUIET('en', 'archived on GitHub'),
       },
       howWeCompared: {
         id: 'how-we-compared',
-        title: 'How We Compared',
+        title: 'How PromptQuorum Compared',
         content: [
-          'Each tool\'s facts — price, license, platforms, hardware needs and category-specific attributes — are stored once, in that tool\'s directory record. The comparison table below is generated from those records, and the tool\'s own review draws on the same record, so the two cannot state different values.',
-          'Category-specific attributes (for example local-LLM support or hybrid search) were taken from each project\'s official README or website and checked against the exact wording there. Where the documentation is silent, the table shows a dash rather than guessing; where a claim is qualified (roadmap only, an enterprise edition, a companion project, or a paid tier), the attribute is left out of the table and covered in the tool\'s review instead.',
+          `Each tool's facts — price, license, platforms, hardware needs and category-specific attributes — are stored once, in that tool's directory record. The comparison table below is generated from those records, and the tool's own review draws on the same record, so both rest on one data source.`,
+          `Category-specific attributes (for example local-LLM support or hybrid search) were read from each project's official README or website and follow the exact wording there. Where the documentation is silent, the table shows a dash rather than guessing; where a claim is qualified (roadmap only, an enterprise edition, a companion project, or a paid tier), the attribute is left out of the table and covered in the tool's review instead.`,
           'Only tools with their own PromptQuorum review are in the table. The comparison lists tools that run on your own hardware or that you self-host; it does not rank them, because the right one depends on your constraint.',
         ],
       },
@@ -172,7 +217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Distributed deployment.** ${WITH('vector-databases', 'clustered', 'en')} document distributed or clustered deployment.`,
           `**Docker and self-hosting.** ${WITH('vector-databases', 'dockerDeploy', 'en')} document Docker or self-hosted deployment.`,
           `**Managed cloud.** ${WITH('vector-databases', 'managedCloud', 'en')} document a hosted cloud offering as well as self-hosting.`,
-          '**License.** Chroma, Milvus and Qdrant are Apache-2.0 and Weaviate\'s core is BSD-3-Clause, with some gated features under its own Weaviate License — see each tool\'s review for the details.',
+          '**License.** According to their license files, read on 23 December 2026, Chroma, Milvus and Qdrant are Apache-2.0; for Weaviate, source code outside the "wl" directory is BSD-3-Clause and code inside it is available only under a separate enterprise license.',
         ],
       },
       notesDifferences: {
@@ -195,14 +240,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Citations.** ${WITH('local-search', 'citations', 'en')} document citing sources.`,
         ],
       },
+      beyondTable: {
+        id: 'beyond-table',
+        title: 'What the Table Does Not Cover: Retrieval Basics',
+        items: [
+          '**Hybrid search and fusion.** According to their documentation, read on 23 December 2026, [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combines a vector search with a keyword (BM25F) search, [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) describes fusing dense and sparse results with RRF or DBSF, and [Milvus](https://milvus.io/docs/multi-vector-search.md) describes multi-vector hybrid search with an RRF or weighted ranker. PromptQuorum did not compare their result quality.',
+          '**Embedding model and language.** The embedding model is a separate choice from the tool. According to the [BAAI/bge-m3 model card](https://huggingface.co/BAAI/bge-m3), read on 23 December 2026, the model can support more than 100 working languages and lists the MIT license. PromptQuorum did not test retrieval quality in German, Japanese, Korean or any other language; check which embedding models a tool lets you use.',
+          `**Chunking and document parsing.** How a tool parses files and splits them into chunks can change what is retrieved. According to the [RAGFlow README](https://github.com/infiniflow/ragflow), read on 23 December 2026, RAGFlow offers template-based chunking and a visualization of text chunking that allows human intervention. The table's "Document formats" attribute lists only the formats a project documents; PromptQuorum did not test parsing quality on scans or tables.`,
+          '**Quality on your own documents.** The [Ragas README](https://github.com/explodinggradients/ragas), read on 23 December 2026, describes objective metrics and test-data generation for evaluating LLM applications. PromptQuorum has not run Ragas or any other evaluation on the listed tools. A small question set built from your own documents is one way to compare two candidates before you commit.',
+          `**Network traffic.** "Local" describes where the model and the index run, not which connections a tool makes. Read each tool's documentation for model downloads, telemetry, hosted APIs and the network address its server listens on. PromptQuorum did not measure the network traffic of the listed tools.`,
+        ],
+      },
+      licences: {
+        id: 'licences',
+        title: 'Licenses: Read the File Before You Assume "Free"',
+        content: 'PromptQuorum read the LICENSE files of the four projects below on 23 December 2026. This is not legal advice; read the full file before you use a tool commercially.',
+        items: [
+          '**Dify.** According to its [LICENSE file](https://github.com/langgenius/dify/blob/main/LICENSE), Dify is licensed under "a modified version of the Apache License 2.0" with additional conditions. The file says a commercial license must be obtained if you operate a multi-tenant environment from the source code without written authorization from Dify, or if you remove or modify the logo or copyright information in the frontend (uses that do not involve the frontend are excluded).',
+          '**FastGPT.** According to its [LICENSE file](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT is licensed under the Apache License 2.0 with additional conditions: a commercial license from the producer is required if you operate a multi-tenant SaaS service similar to FastGPT from the source code without written authorization, or if you remove or modify the logo or copyright information in the FastGPT console.',
+          '**Onyx.** According to its [LICENSE file](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), content under the "ee" directories is licensed under the Onyx Enterprise License, and content outside those directories is available under the "MIT Expat" license.',
+          '**Weaviate.** According to its [LICENSE file](https://github.com/weaviate/weaviate/blob/main/LICENSE), source code outside the "wl" directory is licensed under the BSD-3-Clause License, and code inside "wl" is available only under a separate enterprise license.',
+        ],
+      },
       limitations: {
         id: 'limitations',
         title: 'What This Comparison Cannot Tell You',
         items: [
           'It compares documented capabilities, not quality. It says nothing about how accurate the answers are, how fast indexing is, or how well a tool scales — PromptQuorum has not measured these for the listed tools.',
-          'Dashes are gaps in the documentation we checked, not negative findings. Some tools may support a feature their README does not mention.',
-          'Project status matters: GitHub marks the Flowise and h2oGPT repositories as archived (read-only) at the time of writing, which means no further development there. Check each tool\'s review before choosing it for a new project.',
-          'Tools change quickly. Each tool\'s review states the version it was checked against, and this guide is refreshed when a review is.',
+          'Dashes are gaps in the documentation PromptQuorum read, not negative findings. Some tools may support a feature their README does not mention.',
+          `According to GitHub, read on 23 December 2026, the Flowise and h2oGPT repositories are archived (read-only), so they no longer accept changes. Check each tool's review before choosing it for a new project.`,
+          `Tools change quickly. Each tool's review states the version it covers, and this guide is refreshed when a review is.`,
         ],
       },
       faq: {
@@ -229,6 +296,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'How often is this comparison updated?',
             a: 'It is refreshed twice a year and whenever one of the listed tools\' reviews is updated, because the table is generated from the same data as those reviews.',
           },
+          {
+            q: 'Should I build my own RAG pipeline or use a packaged tool?',
+            a: 'It depends on what you need to deliver. A document chat app is a ready-made application for asking questions about your files; a framework plus a vector database is one route when retrieval has to be built into your own product, and then you also take on parsing, evaluation and upkeep. PromptQuorum has not compared the cost or quality of custom pipelines with packaged tools, so test two candidates on your own documents before you commit.',
+          },
+          {
+            q: 'Which of these tools document knowledge-graph or GraphRAG features?',
+            a: 'According to their READMEs, read on 23 December 2026, [cognee](https://github.com/topoteretes/cognee) describes turning documents, code and conversations into a self-hosted knowledge graph, and [RAGFlow](https://github.com/infiniflow/ragflow) lists a "Knowledge Compilation" feature that generates structures including graphs. The RAGFlow README does not use the word GraphRAG. PromptQuorum found no dedicated GraphRAG project among the reviewed tools on that date, and the table does not compare graph features.',
+          },
+          {
+            q: 'Do these tools work with German, Japanese or Korean documents?',
+            a: `The table does not say, because it has no language attribute. Support depends mainly on the embedding model and the LLM you connect, not on the tool alone. According to the [BAAI/bge-m3 model card](https://huggingface.co/BAAI/bge-m3), read on 23 December 2026, that model can support more than 100 working languages; PromptQuorum did not test retrieval quality in German, Japanese, Korean or any other language. Check the tool's documentation for which embedding models it accepts.`,
+          },
         ],
       },
       sources: {
@@ -237,7 +316,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Each tool\'s official README or website, listed in that tool\'s PromptQuorum review (linked from the comparison table).',
           '[PromptQuorum local AI app directory](/directory) — the record each row of the table is generated from.',
-          'GitHub repository status (archived or active) for each listed project, checked when this guide was written.',
+          'GitHub repository pages of the listed GitHub-hosted projects, read on 23 December 2026.',
+          'LICENSE files of [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) and [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), read on 23 December 2026.',
+          'Documentation on hybrid search from [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) and [Milvus](https://milvus.io/docs/multi-vector-search.md), read on 23 December 2026.',
+          'Model card of [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) and READMEs of [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) and [Ragas](https://github.com/explodinggradients/ragas), read on 23 December 2026.',
         ],
       },
       relatedReading: {
@@ -247,6 +329,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Local Software Directory](/directory) — browse all ${TOTAL_APP_COUNT} local AI apps and filter by category.`,
           '[Local Inference Engines, Runtimes & Gateways Compared](/power-local-llm/local-llm-run-serve-compared) — the same comparison for the tools that run the models.',
           '[Local Image, Video & Vision Tools Compared](/power-local-llm/local-llm-images-video-compared) — the same comparison for image generation and vision models.',
+          '[Best Local RAG Tools](/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain and vector databases in one guide.',
+          '[AnythingLLM vs PrivateGPT vs Open WebUI](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — a head-to-head comparison of three document chat tools.',
         ],
       },
     },
@@ -259,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-knowledge-retrieval-compared',
       inLanguage: 'en',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -292,16 +376,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Lokale Wissens- und Retrieval-Tools im Vergleich (2026): RAG, Dokumenten-Chat, Vektordatenbanken, Notizen und Suche',
     seoTitle: 'Lokale RAG-, Dokumenten-Chat- & Vektor-DB-Tools 2026',
     intro:
-      `Tools, mit denen ein lokales Modell mit den eigenen Dokumenten arbeitet, lassen sich in fünf verschiedene Arten einteilen — RAG-Frameworks und -Pipelines, Dokumenten- und PDF-Chat-Apps, Vektordatenbanken, Notiz-App-Integrationen sowie lokale Such- und Recherche-Tools — und keine einzelne Funktionsliste vergleicht sie fair. Dieser Leitfaden vergleicht ${KR_TOTAL} kostenlose, Freemium- und kostenpflichtige Tools, jeweils innerhalb einer Art, anhand einer Vergleichstabelle, die aus denselben Daten erzeugt wird wie der jeweilige PromptQuorum-Test des Tools — Tabelle und Tests können sich also nicht widersprechen.`,
+      `Tools, mit denen ein lokales Modell mit den eigenen Dokumenten arbeitet, lassen sich in fünf verschiedene Arten einteilen — RAG-Frameworks und -Pipelines, Dokumenten- und PDF-Chat-Apps, Vektordatenbanken, Notiz-App-Integrationen sowie lokale Such- und Recherche-Tools — und keine einzelne Funktionsliste vergleicht sie fair. Dieser Leitfaden vergleicht ${KR_TOTAL} kostenlose, Freemium- und kostenpflichtige Tools, jeweils innerhalb einer Art, anhand einer Vergleichstabelle, die aus denselben Daten erzeugt wird wie die jeweilige PromptQuorum-Rezension des Tools — Tabelle und Rezensionen beruhen also auf einer gemeinsamen Datenquelle.`,
     metaDescription:
-      `${KR_TOTAL} lokale Retrieval-Tools im Vergleich: RAG-Frameworks, Dokumenten-Chat, Vektordatenbanken, Notiz-Plugins und Suche. Lizenzen, lokale LLMs, Docker, API — aus offiziellen Docs.`,
+      `${KR_TOTAL} lokale RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Plugins und Suchtools nach Art verglichen: Lizenzen, Docker, API, lokale LLMs.`,
     twitterDescription:
       'Lokale RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Plugins und Suchtools nach Art verglichen — lokale LLMs, Docker, API, Hybridsuche — aus der offiziellen Dokumentation.',
     audience:
@@ -320,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**Die ${KR_TOTAL} lokalen Wissens- und Retrieval-Tools im PromptQuorum-Verzeichnis lassen sich in fünf Arten einteilen, die getrennt verglichen werden sollten: RAG-Frameworks und -Pipelines (${KR_RAG_FRAMEWORKS} Tools), Dokumenten- und PDF-Chat-Apps (${KR_DOCUMENT_PDF_CHAT}), Notiz-App-Integrationen (${KR_NOTES_INTEGRATIONS}), lokale Such- und Recherche-Tools (${KR_LOCAL_SEARCH}) und Vektordatenbanken (${KR_VECTOR_DATABASES}).** Unter den Vektordatenbanken dokumentieren ${VEC.hybridSearch} von ${KR_VECTOR_DATABASES} die Hybridsuche und ${VEC.metadataFilter} von ${KR_VECTOR_DATABASES} die Metadatenfilterung; unter den RAG-Frameworks dokumentieren ${RAGF.visualBuilder} einen visuellen Builder und ${RAGF.localLlm} die Unterstützung lokaler LLMs. Nutzen Sie die Vergleichstabelle unten und lesen Sie den jeweiligen Test eines Tools, bevor Sie es installieren.`,
+      `**Im PromptQuorum-Verzeichnis gibt es ${KR_TOTAL} lokale Wissens- und Retrieval-Tools in fünf Arten, die getrennt verglichen werden müssen: RAG-Frameworks, Dokumenten-Chat-Apps, Vektordatenbanken, Notiz-Integrationen und lokale Suche.** Wählen Sie zuerst eine Art und vergleichen Sie dann die Tools dieser Art in der Tabelle unten.`,
     quickAnswerTop: {
       en: {
         question: 'Welches lokale RAG- oder Dokumenten-Chat-Tool sollte ich verwenden?',
@@ -338,13 +422,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Zusammenfassung', anchor: 'tldr' },
-      { label: 'So haben wir verglichen', anchor: 'how-we-compared' },
+      { label: 'GitHub-Projekte ohne Update seit 90 Tagen', anchor: 'quiet-projects' },
+      { label: 'So hat PromptQuorum verglichen', anchor: 'how-we-compared' },
       { label: 'Vergleichstabelle', anchor: 'comparison-table' },
       { label: 'RAG-Frameworks: Die Unterschiede', anchor: 'rag-differences' },
       { label: 'Dokumenten- und PDF-Chat: Die Unterschiede', anchor: 'doc-differences' },
       { label: 'Vektordatenbanken: Die Unterschiede', anchor: 'vector-differences' },
       { label: 'Notiz-Integrationen: Die Unterschiede', anchor: 'notes-differences' },
       { label: 'Lokale Suche und Recherche: Die Unterschiede', anchor: 'search-differences' },
+      { label: 'Was die Tabelle nicht abdeckt: Retrieval-Grundlagen', anchor: 'beyond-table' },
+      { label: 'Lizenzen: Datei lesen, bevor Sie „kostenlos“ annehmen', anchor: 'licences' },
       { label: 'Was dieser Vergleich nicht leisten kann', anchor: 'limitations' },
       { label: 'Häufig gestellte Fragen', anchor: 'faq' },
       { label: 'Quellen', anchor: 'sources' },
@@ -366,24 +453,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           `${KR_TOTAL} Tools, fünf Arten: RAG-Frameworks und -Pipelines (${KR_RAG_FRAMEWORKS}), Dokumenten- und PDF-Chat-Apps (${KR_DOCUMENT_PDF_CHAT}), Notiz-App-Integrationen (${KR_NOTES_INTEGRATIONS}), lokale Such- und Recherche-Tools (${KR_LOCAL_SEARCH}) und Vektordatenbanken (${KR_VECTOR_DATABASES}). Mehrere Tools, etwa Onyx, Karakeep und Surf, gehören zu mehr als einer Art und erscheinen in jeder davon.`,
-          'Die Tabelle wird aus dem Datensatz jedes Tools erzeugt und mit dessen offizieller README oder Website abgeglichen; ein Strich bedeutet „in der Dokumentation nicht genannt“, niemals „nein“.',
-          'GitHub markiert die Repositories von Flowise und h2oGPT zum Zeitpunkt des Schreibens als archiviert (nur lesbar); prüfen Sie den jeweiligen Test auf den aktuellen Stand, bevor Sie darauf aufbauen.',
-          'Jeder Toolname in der Tabelle verlinkt auf den eigenen PromptQuorum-Test, in dem Installationsschritte und Grenzen behandelt werden.',
+          'Die Tabelle wird aus dem Datensatz jedes Tools erzeugt, der auf dessen offizieller README oder Website beruht; ein Strich bedeutet „in der Dokumentation nicht genannt“, nicht „nein“.',
+          `Laut GitHub (gelesen am 23. Dezember 2026) sind die Repositories von Flowise und h2oGPT archiviert (nur lesbar). ${QUIET_COUNT} auf GitHub gehostete Tools der Tabelle zeigen in den 90 Tagen vor diesem Datum kein Update und stehen im nächsten Abschnitt.`,
+          'Jeder Toolname in der Tabelle verlinkt auf die eigene PromptQuorum-Rezension, in der Installationsschritte und Grenzen behandelt werden.',
+          `Unter den Vektordatenbanken dokumentieren ${VEC.hybridSearch} von ${KR_VECTOR_DATABASES} die Hybridsuche und ${VEC.metadataFilter} von ${KR_VECTOR_DATABASES} die Metadatenfilterung; unter den RAG-Frameworks dokumentieren ${RAGF.visualBuilder} einen visuellen Builder und ${RAGF.localLlm} die Unterstützung lokaler LLMs.`,
         ],
+      },
+      quietProjects: {
+        id: 'quiet-projects',
+        title: 'GitHub-Projekte ohne Update seit 90 Tagen',
+        content: `PromptQuorum hat die GitHub-Seiten dieser Projekte am 23. Dezember 2026 gelesen. Das Datum ist jeweils die jüngste Veröffentlichung oder der jüngste Code-Push, wie im PromptQuorum-Verzeichnis erfasst. Ein Projekt ohne Update seitdem wird möglicherweise nicht mehr gepflegt; prüfen Sie das Repository, bevor Sie sich darauf verlassen. ${QUIET_COUNT} auf GitHub gehostete Tools der Tabelle haben in den 90 Tagen vor dem 23. Dezember 2026 kein erfasstes Update. Die Changelogs oder Store-Seiten anderweitig gehosteter Tools hat PromptQuorum für diesen Leitfaden nicht gelesen.`,
+        items: QUIET('de', 'auf GitHub archiviert'),
       },
       howWeCompared: {
         id: 'how-we-compared',
-        title: 'So haben wir verglichen',
+        title: 'So hat PromptQuorum verglichen',
         content: [
-          'Die Fakten jedes Tools — Preis, Lizenz, Plattformen, Hardwareanforderungen und kategoriespezifische Merkmale — sind einmal im Verzeichnis-Datensatz des Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Datensätzen erzeugt, und der Test des Tools stützt sich auf denselben Datensatz, sodass beide keine unterschiedlichen Werte nennen können.',
-          'Kategoriespezifische Merkmale (zum Beispiel Unterstützung lokaler LLMs oder Hybridsuche) wurden der offiziellen README oder Website des jeweiligen Projekts entnommen und am exakten Wortlaut dort geprüft. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt zu raten; wo eine Aussage eingeschränkt ist (nur Roadmap, eine Enterprise-Edition, ein Begleitprojekt oder eine kostenpflichtige Stufe), wird das Merkmal aus der Tabelle weggelassen und stattdessen im Test des Tools behandelt.',
-          'In der Tabelle stehen nur Tools mit eigenem PromptQuorum-Test. Der Vergleich listet Tools, die auf der eigenen Hardware laufen oder selbst gehostet werden können; er reiht sie nicht in eine Rangfolge, weil das passende Tool von Ihrer Anforderung abhängt.',
+          'Die Fakten jedes Tools — Preis, Lizenz, Plattformen, Hardwareanforderungen und kategoriespezifische Merkmale — sind einmal im Verzeichnis-Datensatz des Tools gespeichert. Die Vergleichstabelle unten wird aus diesen Datensätzen erzeugt, und die Rezension des Tools stützt sich auf denselben Datensatz; beide beruhen also auf einer gemeinsamen Datenquelle.',
+          'Kategoriespezifische Merkmale (zum Beispiel Unterstützung lokaler LLMs oder Hybridsuche) wurden der offiziellen README oder Website des jeweiligen Projekts entnommen und folgen dem dortigen Wortlaut. Wo die Dokumentation schweigt, zeigt die Tabelle einen Strich statt zu raten; wo eine Aussage eingeschränkt ist (nur Roadmap, eine Enterprise-Edition, ein Begleitprojekt oder eine kostenpflichtige Stufe), wird das Merkmal aus der Tabelle weggelassen und stattdessen in der Rezension des Tools behandelt.',
+          'In der Tabelle stehen nur Tools mit eigener PromptQuorum-Rezension. Der Vergleich listet Tools, die auf der eigenen Hardware laufen oder selbst gehostet werden können; er bildet keine Rangfolge, weil das passende Tool von Ihrer Anforderung abhängt.',
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
         title: 'Vergleichstabelle',
-        content: 'Wählen Sie unten eine Tool-Art und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Toolnamen, um den vollständigen PromptQuorum-Test zu öffnen.',
+        content: 'Wählen Sie unten eine Tool-Art und lesen Sie dann quer durch eine Zeile. Klicken Sie auf einen Toolnamen, um den vollständigen PromptQuorum-Rezension zu öffnen.',
         component: 'CategoryCompareTable',
       },
       ragDifferences: {
@@ -419,7 +513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Verteilter Betrieb.** ${WITH('vector-databases', 'clustered', 'de')} dokumentieren verteilte oder geclusterte Bereitstellung.`,
           `**Docker und Self-Hosting.** ${WITH('vector-databases', 'dockerDeploy', 'de')} dokumentieren die Bereitstellung per Docker oder Self-Hosting.`,
           `**Verwaltete Cloud.** ${WITH('vector-databases', 'managedCloud', 'de')} dokumentieren neben dem Self-Hosting ein gehostetes Cloud-Angebot.`,
-          '**Lizenz.** Chroma, Milvus und Qdrant stehen unter Apache-2.0, der Kern von Weaviate unter BSD-3-Clause, wobei einige eingeschränkte Funktionen unter der eigenen Weaviate License stehen — Details finden Sie im Test des jeweiligen Tools.',
+          '**Lizenz.** Laut den Lizenzdateien (gelesen am 23. Dezember 2026) stehen Chroma, Milvus und Qdrant unter Apache-2.0; bei Weaviate steht Quellcode außerhalb des Verzeichnisses „wl“ unter BSD-3-Clause, Code innerhalb davon nur unter einer gesonderten Enterprise-Lizenz.',
         ],
       },
       notesDifferences: {
@@ -442,14 +536,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Quellenangaben.** ${WITH('local-search', 'citations', 'de')} dokumentieren Quellenangaben.`,
         ],
       },
+      beyondTable: {
+        id: 'beyond-table',
+        title: 'Was die Tabelle nicht abdeckt: Retrieval-Grundlagen',
+        items: [
+          '**Hybridsuche und Fusion.** Laut ihrer Dokumentation (gelesen am 23. Dezember 2026) kombiniert [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) eine Vektorsuche mit einer Schlüsselwortsuche (BM25F), beschreibt [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) das Zusammenführen dichter und spärlicher Ergebnisse mit RRF oder DBSF und beschreibt [Milvus](https://milvus.io/docs/multi-vector-search.md) eine Multi-Vektor-Hybridsuche mit einem RRF- oder gewichteten Ranker. PromptQuorum hat die Ergebnisqualität nicht verglichen.',
+          '**Embedding-Modell und Sprache.** Das Embedding-Modell ist eine eigene Entscheidung neben dem Tool. Laut der [Modellkarte von BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (gelesen am 23. Dezember 2026) kann das Modell mehr als 100 Arbeitssprachen unterstützen und nennt die MIT-Lizenz. PromptQuorum hat die Retrieval-Qualität weder auf Deutsch, Japanisch oder Koreanisch noch in einer anderen Sprache getestet; prüfen Sie, welche Embedding-Modelle ein Tool zulässt.',
+          '**Chunking und Dokumentenanalyse.** Wie ein Tool Dateien analysiert und in Chunks teilt, kann verändern, was abgerufen wird. Laut der [RAGFlow-README](https://github.com/infiniflow/ragflow) (gelesen am 23. Dezember 2026) bietet RAGFlow vorlagenbasiertes Chunking und eine Visualisierung des Text-Chunkings, die menschliche Eingriffe erlaubt. Das Merkmal „Dokumentformate“ der Tabelle nennt nur die Formate, die ein Projekt dokumentiert; PromptQuorum hat die Analysequalität bei Scans oder Tabellen nicht getestet.',
+          '**Qualität an den eigenen Dokumenten.** Die [Ragas-README](https://github.com/explodinggradients/ragas) (gelesen am 23. Dezember 2026) beschreibt objektive Metriken und die Erzeugung von Testdaten zur Bewertung von LLM-Anwendungen. PromptQuorum hat Ragas oder eine andere Bewertung für die aufgeführten Tools nicht ausgeführt. Ein kleiner Fragensatz aus Ihren eigenen Dokumenten ist eine Möglichkeit, zwei Kandidaten zu vergleichen, bevor Sie sich festlegen.',
+          '**Netzwerkverkehr.** „Lokal“ beschreibt, wo Modell und Index laufen, nicht, welche Verbindungen ein Tool aufbaut. Lesen Sie in der Dokumentation jedes Tools nach Modell-Downloads, Telemetrie, gehosteten APIs und der Netzwerkadresse, auf der sein Server lauscht. PromptQuorum hat den Netzwerkverkehr der aufgeführten Tools nicht gemessen.',
+        ],
+      },
+      licences: {
+        id: 'licences',
+        title: 'Lizenzen: Datei lesen, bevor Sie „kostenlos“ annehmen',
+        content: 'PromptQuorum hat die LICENSE-Dateien der vier folgenden Projekte am 23. Dezember 2026 gelesen. Das ist keine Rechtsberatung; lesen Sie die vollständige Datei, bevor Sie ein Tool geschäftlich einsetzen.',
+        items: [
+          '**Dify.** Laut der [LICENSE-Datei](https://github.com/langgenius/dify/blob/main/LICENSE) steht Dify unter „a modified version of the Apache License 2.0“ mit zusätzlichen Bedingungen. Danach ist eine kommerzielle Lizenz nötig, wenn Sie ohne schriftliche Genehmigung von Dify aus dem Quellcode eine Multi-Tenant-Umgebung betreiben oder das Logo bzw. die Urheberrechtsangaben im Frontend entfernen oder ändern (Nutzungen ohne Frontend nimmt die Datei aus).',
+          '**FastGPT.** Laut der [LICENSE-Datei](https://github.com/labring/FastGPT/blob/main/LICENSE) steht FastGPT unter der Apache License 2.0 mit zusätzlichen Bedingungen: Eine kommerzielle Lizenz des Herstellers ist nötig, wenn Sie ohne schriftliche Genehmigung aus dem Quellcode einen Multi-Tenant-SaaS-Dienst betreiben, der FastGPT ähnelt, oder das Logo bzw. die Urheberrechtsangaben in der FastGPT-Konsole entfernen oder ändern.',
+          '**Onyx.** Laut der [LICENSE-Datei](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) steht der Inhalt der „ee“-Verzeichnisse unter der Onyx Enterprise License; der Inhalt außerhalb dieser Verzeichnisse ist unter der „MIT Expat“-Lizenz verfügbar.',
+          '**Weaviate.** Laut der [LICENSE-Datei](https://github.com/weaviate/weaviate/blob/main/LICENSE) steht Quellcode außerhalb des Verzeichnisses „wl“ unter der BSD-3-Clause-Lizenz; Code innerhalb von „wl“ ist nur unter einer gesonderten Enterprise-Lizenz erhältlich.',
+        ],
+      },
       limitations: {
         id: 'limitations',
         title: 'Was dieser Vergleich nicht leisten kann',
         items: [
           'Er vergleicht dokumentierte Fähigkeiten, nicht Qualität. Er sagt nichts darüber aus, wie genau die Antworten sind, wie schnell die Indexierung ist oder wie gut ein Tool skaliert — PromptQuorum hat dies für die aufgeführten Tools nicht gemessen.',
-          'Striche sind Lücken in der von uns geprüften Dokumentation, keine negativen Befunde. Manche Tools unterstützen möglicherweise eine Funktion, die ihre README nicht erwähnt.',
-          'Der Projektstatus zählt: GitHub markiert die Repositories von Flowise und h2oGPT zum Zeitpunkt des Schreibens als archiviert (nur lesbar), was bedeutet, dass dort nicht weiterentwickelt wird. Prüfen Sie den Test des jeweiligen Tools, bevor Sie es für ein neues Projekt wählen.',
-          'Tools ändern sich schnell. Der Test jedes Tools nennt die Version, gegen die er geprüft wurde, und dieser Leitfaden wird aktualisiert, wenn ein Test aktualisiert wird.',
+          'Striche sind Lücken in der Dokumentation, die PromptQuorum gelesen hat, keine negativen Befunde. Manche Tools unterstützen möglicherweise eine Funktion, die ihre README nicht erwähnt.',
+          'Laut GitHub (gelesen am 23. Dezember 2026) sind die Repositories von Flowise und h2oGPT archiviert (nur lesbar) und nehmen daher keine Änderungen mehr an. Prüfen Sie die Rezension des jeweiligen Tools, bevor Sie es für ein neues Projekt wählen.',
+          'Tools ändern sich schnell. Die Rezension jedes Tools nennt die Version, auf die sie sich bezieht, und dieser Leitfaden wird aktualisiert, wenn eine Rezension aktualisiert wird.',
         ],
       },
       faq: {
@@ -462,7 +578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was bedeutet ein Strich in der Vergleichstabelle?',
-            a: 'Er bedeutet, dass die eigene Dokumentation des Projekts diese Angabe nicht nennt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie den Test des Tools oder dessen Repository.',
+            a: 'Er bedeutet, dass die eigene Dokumentation des Projekts diese Angabe nicht nennt. Er bedeutet nicht, dass die Funktion fehlt; prüfen Sie die Rezension des Tools oder dessen Repository.',
           },
           {
             q: 'Warum erscheint ein Tool mehrfach?',
@@ -474,7 +590,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie oft wird dieser Vergleich aktualisiert?',
-            a: 'Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn der Test eines der aufgeführten Tools aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Tests erzeugt wird.',
+            a: 'Er wird zweimal im Jahr aktualisiert sowie immer dann, wenn die Rezension eines der aufgeführten Tools aktualisiert wird, weil die Tabelle aus denselben Daten wie diese Rezensionen erzeugt wird.',
+          },
+          {
+            q: 'Sollte ich eine eigene RAG-Pipeline bauen oder ein fertiges Tool nutzen?',
+            a: 'Das hängt davon ab, was Sie liefern müssen. Eine Dokumenten-Chat-App ist eine fertige Anwendung, mit der Sie Fragen zu Ihren Dateien stellen; ein Framework plus Vektordatenbank ist ein Weg, wenn Retrieval in Ihr eigenes Produkt eingebaut werden muss — dann übernehmen Sie auch Parsing, Bewertung und Pflege. PromptQuorum hat Kosten oder Qualität eigener Pipelines nicht mit fertigen Tools verglichen; testen Sie daher zwei Kandidaten an Ihren eigenen Dokumenten, bevor Sie sich festlegen.',
+          },
+          {
+            q: 'Welche dieser Tools dokumentieren Wissensgraphen oder GraphRAG?',
+            a: 'Laut ihren READMEs (gelesen am 23. Dezember 2026) beschreibt [cognee](https://github.com/topoteretes/cognee), wie aus Dokumenten, Code und Gesprächen ein selbst gehosteter Wissensgraph entsteht, und [RAGFlow](https://github.com/infiniflow/ragflow) nennt eine Funktion „Knowledge Compilation“, die unter anderem Graphen erzeugt. Die RAGFlow-README verwendet das Wort GraphRAG nicht. PromptQuorum hat an diesem Datum kein eigenständiges GraphRAG-Projekt unter den rezensierten Tools gefunden; die Tabelle vergleicht keine Graph-Funktionen.',
+          },
+          {
+            q: 'Funktionieren diese Tools mit deutschen Dokumenten?',
+            a: 'Die Tabelle gibt das nicht an, weil sie kein Sprachmerkmal enthält. Die Unterstützung hängt vor allem vom Embedding-Modell und vom angebundenen LLM ab, nicht allein vom Tool. Laut der [Modellkarte von BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (gelesen am 23. Dezember 2026) kann das Modell mehr als 100 Arbeitssprachen unterstützen; PromptQuorum hat die Retrieval-Qualität weder auf Deutsch noch in einer anderen Sprache getestet. Prüfen Sie in der Dokumentation des Tools, welche Embedding-Modelle es zulässt.',
           },
         ],
       },
@@ -482,9 +610,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          'Die offizielle README oder Website jedes Tools, aufgeführt im PromptQuorum-Test des jeweiligen Tools (verlinkt aus der Vergleichstabelle).',
+          'Die offizielle README oder Website jedes Tools, aufgeführt in der PromptQuorum-Rezension des jeweiligen Tools (verlinkt aus der Vergleichstabelle).',
           '[PromptQuorum-Verzeichnis für lokale KI-Apps](/de/directory) — der Datensatz, aus dem jede Zeile der Tabelle erzeugt wird.',
-          'GitHub-Repository-Status (archiviert oder aktiv) jedes aufgeführten Projekts, geprüft beim Verfassen dieses Leitfadens.',
+          'GitHub-Repository-Seiten der aufgeführten, auf GitHub gehosteten Projekte, gelesen am 23. Dezember 2026.',
+          'LICENSE-Dateien von [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) und [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), gelesen am 23. Dezember 2026.',
+          'Dokumentation zur Hybridsuche von [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) und [Milvus](https://milvus.io/docs/multi-vector-search.md), gelesen am 23. Dezember 2026.',
+          'Modellkarte von [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) sowie READMEs von [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) und [Ragas](https://github.com/explodinggradients/ragas), gelesen am 23. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -494,6 +625,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Verzeichnis lokaler Software](/de/directory) — alle ${TOTAL_APP_COUNT} lokalen KI-Apps durchsuchen und nach Kategorie filtern.`,
           '[Lokale Inferenz-Engines, Runtimes & Gateways im Vergleich](/de/power-local-llm/local-llm-run-serve-compared) — derselbe Vergleich für die Tools, die die Modelle ausführen.',
           '[Lokale Bild-, Video- & Vision-Tools im Vergleich](/de/power-local-llm/local-llm-images-video-compared) — derselbe Vergleich für Bildgenerierung und Vision-Modelle.',
+          '[Beste lokale RAG-Tools](/de/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain und Vektordatenbanken in einem Leitfaden.',
+          '[AnythingLLM vs PrivateGPT vs Open WebUI](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — ein direkter Vergleich von drei Dokumenten-Chat-Tools.',
         ],
       },
     },
@@ -506,7 +639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-knowledge-retrieval-compared',
       inLanguage: 'de',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -539,16 +672,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Outils locaux de connaissance et de recherche comparés (2026) : RAG, chat avec documents, bases vectorielles, notes et recherche',
     seoTitle: 'RAG local, chat de documents et bases vectorielles 2026',
     intro:
-      `Les outils qui permettent à un modèle local de travailler avec vos propres documents se répartissent en cinq types différents — frameworks et pipelines RAG, applications de chat avec documents et PDF, bases de données vectorielles, intégrations aux applications de notes, et outils de recherche locale — et aucune liste de fonctionnalités unique ne permet de les comparer équitablement. Ce guide compare ${KR_TOTAL} outils gratuits, freemium et payants, un type à la fois, à l'aide d'un tableau comparatif généré à partir des mêmes données que l'avis PromptQuorum de chaque outil, de sorte que le tableau et les avis ne peuvent pas se contredire.`,
+      `Les outils qui permettent à un modèle local de travailler avec vos propres documents se répartissent en cinq types différents — frameworks et pipelines RAG, applications de chat avec documents et PDF, bases de données vectorielles, intégrations aux applications de notes, et outils de recherche locale — et aucune liste de fonctionnalités unique ne permet de les comparer équitablement. Ce guide compare ${KR_TOTAL} outils gratuits, freemium et payants, un type à la fois, à l'aide d'un tableau comparatif généré à partir des mêmes données que l'avis PromptQuorum de chaque outil : le tableau et les avis reposent donc sur une même source de données.`,
     metaDescription:
-      `Comparez ${KR_TOTAL} outils locaux de connaissance et de recherche : frameworks RAG, chat de documents, bases vectorielles (Chroma, Milvus, Qdrant, Weaviate), plugins de notes et recherche. Licences, LLM locaux, Docker, API, d'après la documentation officielle.`,
+      `Comparez ${KR_TOTAL} frameworks RAG, chats avec documents, bases vectorielles, plugins de notes et outils de recherche locaux : licences, Docker, API, LLM locaux.`,
     twitterDescription:
       'Frameworks RAG locaux, applications de chat de documents, bases vectorielles, plugins de notes et outils de recherche comparés par type — LLM locaux, Docker, API, recherche hybride — d\'après la documentation officielle.',
     audience:
@@ -567,7 +700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**Les ${KR_TOTAL} outils locaux de connaissance et de recherche de l'annuaire PromptQuorum se répartissent en cinq types qu'il faut comparer séparément : frameworks et pipelines RAG (${KR_RAG_FRAMEWORKS} outils), applications de chat avec documents et PDF (${KR_DOCUMENT_PDF_CHAT}), intégrations aux applications de notes (${KR_NOTES_INTEGRATIONS}), outils de recherche locale (${KR_LOCAL_SEARCH}) et bases de données vectorielles (${KR_VECTOR_DATABASES}).** Parmi les bases vectorielles, ${VEC.hybridSearch} sur ${KR_VECTOR_DATABASES} documentent la recherche hybride et ${VEC.metadataFilter} sur ${KR_VECTOR_DATABASES} documentent le filtrage par métadonnées ; parmi les frameworks RAG, ${RAGF.visualBuilder} documentent un constructeur visuel et ${RAGF.localLlm} documentent la prise en charge des LLM locaux. Utilisez le tableau comparatif ci-dessous et lisez l'avis de chaque outil avant de l'installer.`,
+      `**L'annuaire PromptQuorum recense ${KR_TOTAL} outils locaux de connaissance et de recherche en cinq types à comparer séparément : frameworks RAG, chat avec documents, bases vectorielles, intégrations de notes et recherche locale.** Choisissez un type, puis comparez ses outils dans le tableau ci-dessous.`,
     quickAnswerTop: {
       en: {
         question: 'Quel outil de RAG local ou de chat avec documents dois-je utiliser ?',
@@ -585,13 +718,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'En bref', anchor: 'tldr' },
-      { label: 'Notre méthode de comparaison', anchor: 'how-we-compared' },
+      { label: 'Projets GitHub sans mise à jour depuis 90 jours', anchor: 'quiet-projects' },
+      { label: 'Méthode de comparaison de PromptQuorum', anchor: 'how-we-compared' },
       { label: 'Tableau comparatif', anchor: 'comparison-table' },
       { label: 'Frameworks RAG : ce qui les distingue', anchor: 'rag-differences' },
       { label: 'Chat avec documents et PDF : ce qui les distingue', anchor: 'doc-differences' },
       { label: 'Bases vectorielles : ce qui les distingue', anchor: 'vector-differences' },
       { label: 'Intégrations de notes : ce qui les distingue', anchor: 'notes-differences' },
       { label: 'Recherche et veille locales : ce qui les distingue', anchor: 'search-differences' },
+      { label: 'Ce que le tableau ne couvre pas : bases de la recherche', anchor: 'beyond-table' },
+      { label: 'Licences : lisez le fichier avant de supposer « gratuit »', anchor: 'licences' },
       { label: 'Ce que cette comparaison ne peut pas vous dire', anchor: 'limitations' },
       { label: 'Questions fréquentes', anchor: 'faq' },
       { label: 'Sources', anchor: 'sources' },
@@ -613,18 +749,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           `${KR_TOTAL} outils, cinq types : frameworks et pipelines RAG (${KR_RAG_FRAMEWORKS}), applications de chat avec documents et PDF (${KR_DOCUMENT_PDF_CHAT}), intégrations aux applications de notes (${KR_NOTES_INTEGRATIONS}), outils de recherche locale (${KR_LOCAL_SEARCH}) et bases de données vectorielles (${KR_VECTOR_DATABASES}). Plusieurs outils, comme Onyx, Karakeep et Surf, relèvent de plusieurs types et apparaissent dans chacun.`,
-          'Le tableau est généré à partir de la fiche de chaque outil et vérifié d\'après son README ou son site officiel ; un tiret signifie « non mentionné dans la documentation », jamais « non ».',
-          'GitHub indique que les dépôts Flowise et h2oGPT sont archivés (en lecture seule) au moment de la rédaction ; consultez leurs avis pour connaître leur état actuel avant de vous appuyer dessus.',
-          'Chaque nom d\'outil du tableau renvoie vers son propre avis PromptQuorum, où sont traités les étapes d\'installation et les limites.',
+          `Le tableau est généré à partir de la fiche de chaque outil, établie d'après son README ou son site officiel ; un tiret signifie « non mentionné dans la documentation », et non « non ».`,
+          `Selon GitHub (lu le 23 décembre 2026), les dépôts Flowise et h2oGPT sont archivés (en lecture seule). ${QUIET_COUNT} outils du tableau hébergés sur GitHub n'affichent aucune mise à jour dans les 90 jours précédant cette date ; ils sont listés dans la section suivante.`,
+          `Chaque nom d'outil du tableau renvoie vers son propre avis PromptQuorum, où sont traités les étapes d'installation et les limites.`,
+          `Parmi les bases vectorielles, ${VEC.hybridSearch} sur ${KR_VECTOR_DATABASES} documentent la recherche hybride et ${VEC.metadataFilter} sur ${KR_VECTOR_DATABASES} le filtrage par métadonnées ; parmi les frameworks RAG, ${RAGF.visualBuilder} documentent un constructeur visuel et ${RAGF.localLlm} la prise en charge des LLM locaux.`,
         ],
+      },
+      quietProjects: {
+        id: 'quiet-projects',
+        title: 'Projets GitHub sans mise à jour depuis 90 jours',
+        content: `PromptQuorum a lu les pages GitHub de ces projets le 23 décembre 2026. Chaque date correspond à la dernière version publiée ou au dernier push de code enregistré dans l'annuaire PromptQuorum. Un projet sans mise à jour depuis cette date peut ne plus être maintenu : consultez son dépôt avant de vous y fier. ${QUIET_COUNT} outils du tableau hébergés sur GitHub n'ont enregistré aucune mise à jour dans les 90 jours précédant le 23 décembre 2026. Pour ce guide, PromptQuorum n'a pas lu les journaux des modifications ni les pages de boutique des outils hébergés ailleurs.`,
+        items: QUIET('fr', 'archivé sur GitHub'),
       },
       howWeCompared: {
         id: 'how-we-compared',
-        title: 'Notre méthode de comparaison',
+        title: 'Méthode de comparaison de PromptQuorum',
         content: [
-          'Les informations de chaque outil — prix, licence, plateformes, besoins matériels et attributs propres à sa catégorie — sont stockées une seule fois, dans la fiche de l\'outil dans l\'annuaire. Le tableau comparatif ci-dessous est généré à partir de ces fiches, et l\'avis de l\'outil s\'appuie sur la même fiche : les deux ne peuvent donc pas indiquer des valeurs différentes.',
-          'Les attributs propres à chaque catégorie (par exemple la prise en charge des LLM locaux ou la recherche hybride) ont été repris du README ou du site officiel de chaque projet et vérifiés par rapport à la formulation exacte qui s\'y trouve. Lorsque la documentation est muette, le tableau affiche un tiret plutôt que de deviner ; lorsqu\'une affirmation est nuancée (feuille de route uniquement, édition entreprise, projet compagnon ou offre payante), l\'attribut est omis du tableau et traité dans l\'avis de l\'outil.',
-          'Seuls les outils qui ont leur propre avis PromptQuorum figurent dans le tableau. La comparaison recense des outils qui s\'exécutent sur votre propre matériel ou que vous auto-hébergez ; elle ne les classe pas, car le bon choix dépend de votre contrainte.',
+          `Les informations de chaque outil — prix, licence, plateformes, besoins matériels et attributs propres à sa catégorie — sont stockées une seule fois, dans la fiche de l'outil dans l'annuaire. Le tableau comparatif ci-dessous est généré à partir de ces fiches, et l'avis de l'outil s'appuie sur la même fiche : les deux reposent donc sur une même source de données.`,
+          `Les attributs propres à chaque catégorie (par exemple la prise en charge des LLM locaux ou la recherche hybride) ont été repris du README ou du site officiel de chaque projet, en suivant la formulation exacte qui s'y trouve. Lorsque la documentation est muette, le tableau affiche un tiret plutôt que de deviner ; lorsqu'une affirmation est nuancée (feuille de route uniquement, édition entreprise, projet compagnon ou offre payante), l'attribut est omis du tableau et traité dans l'avis de l'outil.`,
+          `Seuls les outils qui ont leur propre avis PromptQuorum figurent dans le tableau. La comparaison recense des outils qui s'exécutent sur votre propre matériel ou que vous auto-hébergez ; elle ne les classe pas, car le bon choix dépend de votre contrainte.`,
         ],
       },
       comparisonTable: {
@@ -666,7 +809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Déploiement distribué.** ${WITH('vector-databases', 'clustered', 'fr')} documentent un déploiement distribué ou en cluster.`,
           `**Docker et auto-hébergement.** ${WITH('vector-databases', 'dockerDeploy', 'fr')} documentent un déploiement Docker ou auto-hébergé.`,
           `**Cloud géré.** ${WITH('vector-databases', 'managedCloud', 'fr')} documentent une offre cloud hébergée en plus de l'auto-hébergement.`,
-          '**Licence.** Chroma, Milvus et Qdrant sont sous Apache-2.0 et le cœur de Weaviate est sous BSD-3-Clause, certaines fonctionnalités restreintes relevant de sa propre licence Weaviate License — consultez l\'avis de chaque outil pour le détail.',
+          `**Licence.** Selon leurs fichiers de licence (lus le 23 décembre 2026), Chroma, Milvus et Qdrant sont sous Apache-2.0 ; pour Weaviate, le code source situé en dehors du répertoire « wl » est sous BSD-3-Clause et le code à l'intérieur n'est disponible que sous une licence entreprise distincte.`,
         ],
       },
       notesDifferences: {
@@ -689,14 +832,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Citations.** ${WITH('local-search', 'citations', 'fr')} documentent la citation des sources.`,
         ],
       },
+      beyondTable: {
+        id: 'beyond-table',
+        title: 'Ce que le tableau ne couvre pas : bases de la recherche',
+        items: [
+          `**Recherche hybride et fusion.** Selon leur documentation (lue le 23 décembre 2026), [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combine une recherche vectorielle et une recherche par mots-clés (BM25F), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) décrit la fusion de résultats denses et épars avec RRF ou DBSF, et [Milvus](https://milvus.io/docs/multi-vector-search.md) décrit une recherche hybride multi-vecteurs avec un classeur RRF ou pondéré. PromptQuorum n'a pas comparé la qualité de leurs résultats.`,
+          `**Modèle d'embedding et langue.** Le modèle d'embedding est un choix distinct de l'outil. Selon la [fiche du modèle BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lue le 23 décembre 2026), ce modèle peut prendre en charge plus de 100 langues de travail et indique la licence MIT. PromptQuorum n'a testé la qualité de la recherche ni en français ni dans une autre langue ; vérifiez quels modèles d'embedding un outil permet d'utiliser.`,
+          `**Découpage et analyse des documents.** La façon dont un outil analyse les fichiers et les découpe en segments peut modifier ce qui est retrouvé. Selon le [README de RAGFlow](https://github.com/infiniflow/ragflow) (lu le 23 décembre 2026), RAGFlow propose un découpage par modèles et une visualisation du découpage du texte permettant une intervention humaine. L'attribut « Formats de documents » du tableau ne liste que les formats documentés par un projet ; PromptQuorum n'a pas testé la qualité d'analyse sur des scans ou des tableaux.`,
+          `**Qualité sur vos propres documents.** Le [README de Ragas](https://github.com/explodinggradients/ragas) (lu le 23 décembre 2026) décrit des métriques objectives et la génération de données de test pour évaluer des applications LLM. PromptQuorum n'a exécuté ni Ragas ni aucune autre évaluation sur les outils listés. Un petit jeu de questions construit à partir de vos propres documents est une façon de comparer deux candidats avant de vous engager.`,
+          `**Trafic réseau.** « Local » décrit l'endroit où tournent le modèle et l'index, pas les connexions qu'un outil établit. Consultez la documentation de chaque outil pour les téléchargements de modèles, la télémétrie, les API hébergées et l'adresse réseau sur laquelle son serveur écoute. PromptQuorum n'a pas mesuré le trafic réseau des outils listés.`,
+        ],
+      },
+      licences: {
+        id: 'licences',
+        title: 'Licences : lisez le fichier avant de supposer « gratuit »',
+        content: `PromptQuorum a lu les fichiers LICENSE des quatre projets ci-dessous le 23 décembre 2026. Il ne s'agit pas d'un conseil juridique ; lisez le fichier complet avant d'utiliser un outil à titre commercial.`,
+        items: [
+          `**Dify.** Selon son [fichier LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), Dify est placé sous « a modified version of the Apache License 2.0 » avec des conditions supplémentaires. Le fichier indique qu'une licence commerciale est nécessaire si vous exploitez un environnement multi-locataire à partir du code source sans autorisation écrite de Dify, ou si vous supprimez ou modifiez le logo ou les mentions de droits d'auteur dans le frontend (les usages qui n'impliquent pas le frontend sont exclus).`,
+          `**FastGPT.** Selon son [fichier LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT est placé sous Apache License 2.0 avec des conditions supplémentaires : une licence commerciale du producteur est requise si vous exploitez, à partir du code source et sans autorisation écrite, un service SaaS multi-locataire similaire à FastGPT, ou si vous supprimez ou modifiez le logo ou les mentions de droits d'auteur dans la console FastGPT.`,
+          `**Onyx.** Selon son [fichier LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), le contenu des répertoires « ee » relève de l'Onyx Enterprise License, et le contenu situé en dehors de ces répertoires est disponible sous la licence « MIT Expat ».`,
+          `**Weaviate.** Selon son [fichier LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), le code source situé en dehors du répertoire « wl » est sous licence BSD-3-Clause, et le code à l'intérieur de « wl » n'est disponible que sous une licence entreprise distincte.`,
+        ],
+      },
       limitations: {
         id: 'limitations',
         title: 'Ce que cette comparaison ne peut pas vous dire',
         items: [
           'Elle compare des capacités documentées, pas la qualité. Elle ne dit rien de la précision des réponses, de la rapidité de l\'indexation ni de la capacité de montée en charge d\'un outil — PromptQuorum n\'a pas mesuré ces points pour les outils listés.',
-          'Les tirets correspondent à des lacunes dans la documentation que nous avons consultée, pas à des constats négatifs. Certains outils peuvent prendre en charge une fonctionnalité que leur README ne mentionne pas.',
-          'L\'état du projet compte : GitHub indique que les dépôts Flowise et h2oGPT sont archivés (en lecture seule) au moment de la rédaction, ce qui signifie qu\'il n\'y a plus de développement. Consultez l\'avis de chaque outil avant de le choisir pour un nouveau projet.',
-          'Les outils évoluent vite. L\'avis de chaque outil indique la version sur laquelle il a été vérifié, et ce guide est actualisé lorsqu\'un avis l\'est.',
+          'Les tirets correspondent à des lacunes dans la documentation lue par PromptQuorum, pas à des constats négatifs. Certains outils peuvent prendre en charge une fonctionnalité que leur README ne mentionne pas.',
+          `Selon GitHub (lu le 23 décembre 2026), les dépôts Flowise et h2oGPT sont archivés (en lecture seule) et n'acceptent donc plus de modifications. Consultez l'avis de chaque outil avant de le choisir pour un nouveau projet.`,
+          `Les outils évoluent vite. L'avis de chaque outil indique la version qu'il couvre, et ce guide est actualisé lorsqu'un avis l'est.`,
         ],
       },
       faq: {
@@ -723,6 +888,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'À quelle fréquence cette comparaison est-elle mise à jour ?',
             a: 'Elle est actualisée deux fois par an, ainsi qu\'à chaque mise à jour de l\'avis d\'un des outils listés, car le tableau est généré à partir des mêmes données que ces avis.',
           },
+          {
+            q: `Dois-je construire mon propre pipeline RAG ou utiliser un outil prêt à l'emploi ?`,
+            a: `Cela dépend de ce que vous devez livrer. Une application de chat avec documents est une application prête à l'emploi pour poser des questions sur vos fichiers ; un framework associé à une base vectorielle est une voie possible lorsque la recherche doit être intégrée à votre propre produit, et vous prenez alors aussi en charge l'analyse des documents, l'évaluation et la maintenance. PromptQuorum n'a pas comparé le coût ni la qualité de pipelines sur mesure avec ceux d'outils prêts à l'emploi : testez donc deux candidats sur vos propres documents avant de vous engager.`,
+          },
+          {
+            q: 'Lesquels de ces outils documentent des graphes de connaissances ou GraphRAG ?',
+            a: `Selon leurs README (lus le 23 décembre 2026), [cognee](https://github.com/topoteretes/cognee) décrit la transformation de documents, de code et de conversations en un graphe de connaissances auto-hébergé, et [RAGFlow](https://github.com/infiniflow/ragflow) présente une fonction « Knowledge Compilation » qui génère notamment des graphes. Le README de RAGFlow n'emploie pas le terme GraphRAG. À cette date, PromptQuorum n'a trouvé aucun projet GraphRAG dédié parmi les outils ayant un avis, et le tableau ne compare pas les fonctions de graphe.`,
+          },
+          {
+            q: 'Ces outils fonctionnent-ils avec des documents en français ?',
+            a: `Le tableau ne l'indique pas, car il n'a pas d'attribut de langue. La prise en charge dépend surtout du modèle d'embedding et du LLM que vous connectez, pas seulement de l'outil. Selon la [fiche du modèle BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lue le 23 décembre 2026), ce modèle peut prendre en charge plus de 100 langues de travail ; PromptQuorum n'a testé la qualité de la recherche ni en français ni dans une autre langue. Consultez la documentation de l'outil pour savoir quels modèles d'embedding il accepte.`,
+          },
         ],
       },
       sources: {
@@ -731,7 +908,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Le README ou le site officiel de chaque outil, indiqués dans l\'avis PromptQuorum de l\'outil (accessible depuis le tableau comparatif).',
           '[Annuaire PromptQuorum des applications d\'IA locale](/fr/directory) — la fiche à partir de laquelle chaque ligne du tableau est générée.',
-          'État des dépôts GitHub (archivé ou actif) de chaque projet listé, vérifié lors de la rédaction de ce guide.',
+          'Pages GitHub des projets listés hébergés sur GitHub, lues le 23 décembre 2026.',
+          'Fichiers LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) et [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), lus le 23 décembre 2026.',
+          'Documentation sur la recherche hybride de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) et [Milvus](https://milvus.io/docs/multi-vector-search.md), lue le 23 décembre 2026.',
+          'Fiche du modèle [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) et README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) et [Ragas](https://github.com/explodinggradients/ragas), lus le 23 décembre 2026.',
         ],
       },
       relatedReading: {
@@ -741,6 +921,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Annuaire des logiciels locaux](/fr/directory) — parcourez ${TOTAL_APP_COUNT} applications d'IA locale et filtrez par catégorie.`,
           '[Moteurs d\'inférence, runtimes et passerelles locaux comparés](/fr/power-local-llm/local-llm-run-serve-compared) — la même comparaison pour les outils qui exécutent les modèles.',
           '[Outils locaux d\'image, de vidéo et de vision comparés](/fr/power-local-llm/local-llm-images-video-compared) — la même comparaison pour la génération d\'images et les modèles de vision.',
+          '[Meilleurs outils RAG locaux](/fr/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain et bases vectorielles dans un seul guide.',
+          '[AnythingLLM, PrivateGPT et Open WebUI](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — une comparaison directe de trois outils de chat avec documents.',
         ],
       },
     },
@@ -753,7 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-knowledge-retrieval-compared',
       inLanguage: 'fr',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -786,16 +968,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Herramientas locales de conocimiento y recuperación comparadas (2026): RAG, chat con documentos, bases de datos vectoriales, notas y búsqueda',
     seoTitle: 'RAG local, chat con documentos y BD vectoriales 2026',
     intro:
-      `Las herramientas que permiten a un modelo local trabajar con tus propios documentos son de cinco tipos distintos — frameworks y pipelines RAG, apps de chat con documentos y PDF, bases de datos vectoriales, integraciones con apps de notas y herramientas locales de búsqueda e investigación — y ninguna lista de funciones única las compara de forma justa. Esta guía compara ${KR_TOTAL} herramientas gratuitas, freemium y de pago, un tipo cada vez, con una tabla comparativa generada a partir de los mismos datos que el análisis propio de cada herramienta en PromptQuorum, de modo que la tabla y los análisis no pueden contradecirse.`,
+      `Las herramientas que permiten a un modelo local trabajar con tus propios documentos son de cinco tipos distintos — frameworks y pipelines RAG, apps de chat con documentos y PDF, bases de datos vectoriales, integraciones con apps de notas y herramientas locales de búsqueda e investigación — y ninguna lista de funciones única las compara de forma justa. Esta guía compara ${KR_TOTAL} herramientas gratuitas, freemium y de pago, un tipo cada vez, con una tabla comparativa generada a partir de los mismos datos que la reseña propia de cada herramienta en PromptQuorum, de modo que la tabla y las reseñas se basan en una sola fuente de datos.`,
     metaDescription:
-      `Compara ${KR_TOTAL} herramientas locales de conocimiento y recuperación: frameworks RAG, chat con documentos, bases de datos vectoriales (Chroma, Milvus, Qdrant, Weaviate), plugins de notas y búsqueda. Licencias, LLM locales, Docker y API, según la documentación oficial.`,
+      `Compara ${KR_TOTAL} frameworks RAG, chats con documentos, bases vectoriales, plugins de notas y búsqueda locales por tipo: licencias, Docker, API y LLM locales.`,
     twitterDescription:
       'Frameworks RAG locales, apps de chat con documentos, bases de datos vectoriales, plugins de notas y herramientas de búsqueda comparados por tipo — LLM locales, Docker, API, búsqueda híbrida — según la documentación oficial.',
     audience:
@@ -814,7 +996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**Las ${KR_TOTAL} herramientas locales de conocimiento y recuperación del directorio de PromptQuorum se dividen en cinco tipos que conviene comparar por separado: frameworks y pipelines RAG (${KR_RAG_FRAMEWORKS} herramientas), apps de chat con documentos y PDF (${KR_DOCUMENT_PDF_CHAT}), integraciones con apps de notas (${KR_NOTES_INTEGRATIONS}), herramientas locales de búsqueda e investigación (${KR_LOCAL_SEARCH}) y bases de datos vectoriales (${KR_VECTOR_DATABASES}).** Entre las bases de datos vectoriales, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentan búsqueda híbrida y ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} documentan filtrado por metadatos; entre los frameworks RAG, ${RAGF.visualBuilder} documentan un constructor visual y ${RAGF.localLlm} documentan compatibilidad con LLM locales. Usa la tabla comparativa de abajo y lee el análisis de cada herramienta antes de instalarla.`,
+      `**El directorio de PromptQuorum recoge ${KR_TOTAL} herramientas locales de conocimiento y recuperación en cinco tipos que se comparan por separado: frameworks RAG, chat con documentos, bases vectoriales, integraciones con notas y búsqueda local.** Elige un tipo y compara sus herramientas en la tabla de abajo.`,
     quickAnswerTop: {
       en: {
         question: '¿Qué herramienta local de RAG o de chat con documentos debería usar?',
@@ -832,13 +1014,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Puntos clave', anchor: 'tldr' },
-      { label: 'Cómo comparamos', anchor: 'how-we-compared' },
+      { label: 'Proyectos de GitHub sin actualización en 90 días', anchor: 'quiet-projects' },
+      { label: 'Cómo comparó PromptQuorum', anchor: 'how-we-compared' },
       { label: 'Tabla comparativa', anchor: 'comparison-table' },
       { label: 'Frameworks RAG: en qué se diferencian', anchor: 'rag-differences' },
       { label: 'Chat con documentos y PDF: en qué se diferencian', anchor: 'doc-differences' },
       { label: 'Bases de datos vectoriales: en qué se diferencian', anchor: 'vector-differences' },
       { label: 'Integraciones con notas: en qué se diferencian', anchor: 'notes-differences' },
       { label: 'Búsqueda e investigación locales: en qué se diferencian', anchor: 'search-differences' },
+      { label: 'Lo que la tabla no cubre: fundamentos de la recuperación', anchor: 'beyond-table' },
+      { label: 'Licencias: lee el archivo antes de suponer «gratis»', anchor: 'licences' },
       { label: 'Lo que esta comparativa no puede decirte', anchor: 'limitations' },
       { label: 'Preguntas frecuentes', anchor: 'faq' },
       { label: 'Fuentes', anchor: 'sources' },
@@ -851,7 +1036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: `Las herramientas que permiten a un modelo local trabajar con tus propios documentos son de cinco tipos distintos — frameworks RAG, apps de chat con documentos, bases de datos vectoriales, integraciones con notas y búsqueda local — por eso las ${KR_TOTAL} herramientas del directorio de PromptQuorum se comparan dentro de cada tipo, con una tabla generada a partir de los mismos datos que el análisis propio de cada herramienta.`,
+            text: `Las herramientas que permiten a un modelo local trabajar con tus propios documentos son de cinco tipos distintos — frameworks RAG, apps de chat con documentos, bases de datos vectoriales, integraciones con notas y búsqueda local — por eso las ${KR_TOTAL} herramientas del directorio de PromptQuorum se comparan dentro de cada tipo, con una tabla generada a partir de los mismos datos que la reseña propia de cada herramienta.`,
           },
           {
             type: 'plain-terms',
@@ -860,24 +1045,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           `${KR_TOTAL} herramientas, cinco tipos: frameworks y pipelines RAG (${KR_RAG_FRAMEWORKS}), apps de chat con documentos y PDF (${KR_DOCUMENT_PDF_CHAT}), integraciones con apps de notas (${KR_NOTES_INTEGRATIONS}), herramientas locales de búsqueda e investigación (${KR_LOCAL_SEARCH}) y bases de datos vectoriales (${KR_VECTOR_DATABASES}). Varias herramientas, como Onyx, Karakeep y Surf, pertenecen a más de un tipo y aparecen en cada uno.`,
-          'La tabla se genera a partir del registro de cada herramienta y se contrasta con su README o sitio oficial; un guion significa "no indicado en la documentación", nunca "no".',
-          'GitHub marca los repositorios de Flowise y h2oGPT como archivados (solo lectura) en el momento de redactar esta guía; consulta sus análisis para conocer el estado actual antes de construir sobre ellos.',
-          'Cada nombre de herramienta de la tabla enlaza con su propio análisis en PromptQuorum, donde se explican la instalación y los límites.',
+          'La tabla se genera a partir del registro de cada herramienta, basado en su README o sitio oficial; un guion significa «no indicado en la documentación», no «no».',
+          `Según GitHub (leído el 23 de diciembre de 2026), los repositorios de Flowise y h2oGPT están archivados (solo lectura). ${QUIET_COUNT} herramientas de la tabla alojadas en GitHub no muestran ninguna actualización en los 90 días anteriores a esa fecha y se listan en la sección siguiente.`,
+          'Cada nombre de herramienta de la tabla enlaza con su propia reseña en PromptQuorum, donde se explican la instalación y los límites.',
+          `Entre las bases de datos vectoriales, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentan búsqueda híbrida y ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtrado por metadatos; entre los frameworks RAG, ${RAGF.visualBuilder} documentan un constructor visual y ${RAGF.localLlm} compatibilidad con LLM locales.`,
         ],
+      },
+      quietProjects: {
+        id: 'quiet-projects',
+        title: 'Proyectos de GitHub sin actualización en 90 días',
+        content: `PromptQuorum leyó las páginas de GitHub de estos proyectos el 23 de diciembre de 2026. Cada fecha es la última versión publicada o el último push de código registrado en el directorio de PromptQuorum. Un proyecto sin actualizaciones desde entonces puede estar abandonado: revisa su repositorio antes de depender de él. ${QUIET_COUNT} herramientas de la tabla alojadas en GitHub no tienen ninguna actualización registrada en los 90 días anteriores al 23 de diciembre de 2026. Para esta guía, PromptQuorum no leyó los registros de cambios ni las fichas de tienda de las herramientas alojadas en otros sitios.`,
+        items: QUIET('es', 'archivado en GitHub'),
       },
       howWeCompared: {
         id: 'how-we-compared',
-        title: 'Cómo comparamos',
+        title: 'Cómo comparó PromptQuorum',
         content: [
-          'Los datos de cada herramienta — precio, licencia, plataformas, requisitos de hardware y atributos específicos de su categoría — se guardan una sola vez, en el registro de esa herramienta en el directorio. La tabla comparativa de abajo se genera a partir de esos registros, y el análisis de la herramienta se basa en el mismo registro, así que ambos no pueden indicar valores distintos.',
-          'Los atributos específicos de cada categoría (por ejemplo, la compatibilidad con LLM locales o la búsqueda híbrida) se tomaron del README o del sitio web oficial de cada proyecto y se contrastaron con la redacción exacta allí. Cuando la documentación no dice nada, la tabla muestra un guion en lugar de adivinar; cuando una afirmación tiene salvedades (solo en la hoja de ruta, una edición empresarial, un proyecto complementario o un nivel de pago), el atributo se deja fuera de la tabla y se trata en el análisis de la herramienta.',
-          'En la tabla solo figuran herramientas con análisis propio en PromptQuorum. La comparativa incluye herramientas que se ejecutan en tu propio hardware o que puedes autoalojar; no las clasifica en un ranking, porque la adecuada depende de tu restricción.',
+          'Los datos de cada herramienta — precio, licencia, plataformas, requisitos de hardware y atributos específicos de su categoría — se guardan una sola vez, en el registro de esa herramienta en el directorio. La tabla comparativa de abajo se genera a partir de esos registros, y la reseña de la herramienta se basa en el mismo registro, así que ambas se apoyan en una sola fuente de datos.',
+          'Los atributos específicos de cada categoría (por ejemplo, la compatibilidad con LLM locales o la búsqueda híbrida) se leyeron en el README o en el sitio web oficial de cada proyecto y siguen la redacción exacta de allí. Cuando la documentación no dice nada, la tabla muestra un guion en lugar de adivinar; cuando una afirmación tiene salvedades (solo en la hoja de ruta, una edición empresarial, un proyecto complementario o un nivel de pago), el atributo se deja fuera de la tabla y se trata en la reseña de la herramienta.',
+          'En la tabla solo figuran herramientas con reseña propia en PromptQuorum. La comparativa incluye herramientas que se ejecutan en tu propio hardware o que puedes autoalojar; no las clasifica en un ranking, porque la adecuada depende de tu restricción.',
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
         title: 'Tabla comparativa',
-        content: 'Elige abajo un tipo de herramienta y lee la fila de izquierda a derecha. Haz clic en el nombre de una herramienta para abrir su análisis completo en PromptQuorum.',
+        content: 'Elige abajo un tipo de herramienta y lee la fila de izquierda a derecha. Haz clic en el nombre de una herramienta para abrir su reseña completa en PromptQuorum.',
         component: 'CategoryCompareTable',
       },
       ragDifferences: {
@@ -913,7 +1105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Despliegue distribuido.** ${WITH('vector-databases', 'clustered', 'es')} documentan el despliegue distribuido o en clúster.`,
           `**Docker y autoalojamiento.** ${WITH('vector-databases', 'dockerDeploy', 'es')} documentan el despliegue con Docker o autoalojado.`,
           `**Nube gestionada.** ${WITH('vector-databases', 'managedCloud', 'es')} documentan una oferta alojada en la nube además del autoalojamiento.`,
-          '**Licencia.** Chroma, Milvus y Qdrant son Apache-2.0 y el núcleo de Weaviate es BSD-3-Clause, con algunas funciones restringidas bajo su propia Weaviate License — consulta el análisis de cada herramienta para los detalles.',
+          '**Licencia.** Según sus archivos de licencia (leídos el 23 de diciembre de 2026), Chroma, Milvus y Qdrant son Apache-2.0; en Weaviate, el código fuente fuera del directorio «wl» es BSD-3-Clause y el código dentro solo está disponible con una licencia empresarial aparte.',
         ],
       },
       notesDifferences: {
@@ -936,14 +1128,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Citas.** ${WITH('local-search', 'citations', 'es')} documentan la cita de fuentes.`,
         ],
       },
+      beyondTable: {
+        id: 'beyond-table',
+        title: 'Lo que la tabla no cubre: fundamentos de la recuperación',
+        items: [
+          '**Búsqueda híbrida y fusión.** Según su documentación (leída el 23 de diciembre de 2026), [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combina una búsqueda vectorial con una búsqueda por palabras clave (BM25F), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) describe la fusión de resultados densos y dispersos con RRF o DBSF, y [Milvus](https://milvus.io/docs/multi-vector-search.md) describe una búsqueda híbrida multivector con un ranker RRF o ponderado. PromptQuorum no comparó la calidad de sus resultados.',
+          '**Modelo de embeddings e idioma.** El modelo de embeddings es una decisión distinta de la herramienta. Según la [ficha del modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (leída el 23 de diciembre de 2026), el modelo puede admitir más de 100 idiomas de trabajo e indica la licencia MIT. PromptQuorum no probó la calidad de la recuperación en español ni en ningún otro idioma; comprueba qué modelos de embeddings permite usar cada herramienta.',
+          '**Fragmentación y análisis de documentos.** La forma en que una herramienta analiza los archivos y los divide en fragmentos puede cambiar lo que se recupera. Según el [README de RAGFlow](https://github.com/infiniflow/ragflow) (leído el 23 de diciembre de 2026), RAGFlow ofrece fragmentación basada en plantillas y una visualización de la fragmentación del texto que permite la intervención humana. El atributo «Formatos de documento» de la tabla solo lista los formatos que documenta un proyecto; PromptQuorum no probó la calidad del análisis con escaneos o tablas.',
+          '**Calidad con tus propios documentos.** El [README de Ragas](https://github.com/explodinggradients/ragas) (leído el 23 de diciembre de 2026) describe métricas objetivas y la generación de datos de prueba para evaluar aplicaciones LLM. PromptQuorum no ha ejecutado Ragas ni ninguna otra evaluación en las herramientas listadas. Un pequeño conjunto de preguntas creado a partir de tus propios documentos es una forma de comparar dos candidatas antes de decidirte.',
+          '**Tráfico de red.** «Local» describe dónde se ejecutan el modelo y el índice, no las conexiones que establece una herramienta. Consulta la documentación de cada herramienta sobre descargas de modelos, telemetría, API alojadas y la dirección de red en la que escucha su servidor. PromptQuorum no midió el tráfico de red de las herramientas listadas.',
+        ],
+      },
+      licences: {
+        id: 'licences',
+        title: 'Licencias: lee el archivo antes de suponer «gratis»',
+        content: 'PromptQuorum leyó los archivos LICENSE de los cuatro proyectos siguientes el 23 de diciembre de 2026. Esto no es asesoramiento jurídico; lee el archivo completo antes de usar una herramienta con fines comerciales.',
+        items: [
+          '**Dify.** Según su [archivo LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), Dify tiene licencia «a modified version of the Apache License 2.0» con condiciones adicionales. El archivo indica que se necesita una licencia comercial si operas un entorno multiinquilino a partir del código fuente sin autorización escrita de Dify, o si eliminas o modificas el logotipo o la información de derechos de autor del frontend (los usos que no implican el frontend quedan excluidos).',
+          '**FastGPT.** Según su [archivo LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), FastGPT tiene licencia Apache License 2.0 con condiciones adicionales: se requiere una licencia comercial del productor si operas, a partir del código fuente y sin autorización escrita, un servicio SaaS multiinquilino similar a FastGPT, o si eliminas o modificas el logotipo o la información de derechos de autor de la consola de FastGPT.',
+          '**Onyx.** Según su [archivo LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), el contenido de los directorios «ee» tiene licencia Onyx Enterprise License, y el contenido fuera de esos directorios está disponible con la licencia «MIT Expat».',
+          '**Weaviate.** Según su [archivo LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), el código fuente fuera del directorio «wl» tiene licencia BSD-3-Clause, y el código dentro de «wl» solo está disponible con una licencia empresarial aparte.',
+        ],
+      },
       limitations: {
         id: 'limitations',
         title: 'Lo que esta comparativa no puede decirte',
         items: [
           'Compara capacidades documentadas, no calidad. No dice nada sobre la precisión de las respuestas, la velocidad de indexación ni lo bien que escala una herramienta — PromptQuorum no ha medido estos aspectos en las herramientas listadas.',
-          'Los guiones son lagunas en la documentación que revisamos, no hallazgos negativos. Algunas herramientas pueden admitir una función que su README no menciona.',
-          'El estado del proyecto importa: GitHub marca los repositorios de Flowise y h2oGPT como archivados (solo lectura) en el momento de redactar esta guía, lo que significa que no hay más desarrollo allí. Consulta el análisis de cada herramienta antes de elegirla para un proyecto nuevo.',
-          'Las herramientas cambian rápido. El análisis de cada herramienta indica la versión con la que se contrastó, y esta guía se actualiza cuando se actualiza un análisis.',
+          'Los guiones son lagunas en la documentación que leyó PromptQuorum, no hallazgos negativos. Algunas herramientas pueden admitir una función que su README no menciona.',
+          'Según GitHub (leído el 23 de diciembre de 2026), los repositorios de Flowise y h2oGPT están archivados (solo lectura), por lo que ya no aceptan cambios. Consulta la reseña de cada herramienta antes de elegirla para un proyecto nuevo.',
+          'Las herramientas cambian rápido. La reseña de cada herramienta indica la versión que cubre, y esta guía se actualiza cuando se actualiza una reseña.',
         ],
       },
       faq: {
@@ -956,7 +1170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué significa un guion en la tabla comparativa?',
-            a: 'Significa que la documentación del propio proyecto no indica ese atributo. No significa que la función no exista; consulta el análisis de la herramienta o su repositorio.',
+            a: 'Significa que la documentación del propio proyecto no indica ese atributo. No significa que la función no exista; consulta la reseña de la herramienta o su repositorio.',
           },
           {
             q: '¿Por qué una herramienta aparece más de una vez?',
@@ -968,7 +1182,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Con qué frecuencia se actualiza esta comparativa?',
-            a: 'Se actualiza dos veces al año y cada vez que se actualiza el análisis de alguna de las herramientas listadas, porque la tabla se genera a partir de los mismos datos que esos análisis.',
+            a: 'Se actualiza dos veces al año y cada vez que se actualiza la reseña de alguna de las herramientas listadas, porque la tabla se genera a partir de los mismos datos que esas reseñas.',
+          },
+          {
+            q: '¿Debería construir mi propio pipeline RAG o usar una herramienta ya hecha?',
+            a: 'Depende de lo que necesites entregar. Una app de chat con documentos es una aplicación ya hecha para hacer preguntas sobre tus archivos; un framework junto con una base de datos vectorial es una vía cuando la recuperación debe integrarse en tu propio producto, y entonces también asumes el análisis de documentos, la evaluación y el mantenimiento. PromptQuorum no ha comparado el coste ni la calidad de los pipelines a medida con los de las herramientas ya hechas, así que prueba dos candidatas con tus propios documentos antes de decidirte.',
+          },
+          {
+            q: '¿Cuáles de estas herramientas documentan grafos de conocimiento o GraphRAG?',
+            a: 'Según sus README (leídos el 23 de diciembre de 2026), [cognee](https://github.com/topoteretes/cognee) describe cómo convertir documentos, código y conversaciones en un grafo de conocimiento autoalojado, y [RAGFlow](https://github.com/infiniflow/ragflow) incluye una función «Knowledge Compilation» que genera estructuras como grafos. El README de RAGFlow no usa la palabra GraphRAG. En esa fecha, PromptQuorum no encontró un proyecto GraphRAG específico entre las herramientas con reseña, y la tabla no compara funciones de grafos.',
+          },
+          {
+            q: '¿Funcionan estas herramientas con documentos en español?',
+            a: 'La tabla no lo indica, porque no tiene un atributo de idioma. La compatibilidad depende sobre todo del modelo de embeddings y del LLM que conectes, no solo de la herramienta. Según la [ficha del modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (leída el 23 de diciembre de 2026), ese modelo puede admitir más de 100 idiomas de trabajo; PromptQuorum no probó la calidad de la recuperación en español ni en ningún otro idioma. Consulta la documentación de la herramienta para saber qué modelos de embeddings acepta.',
           },
         ],
       },
@@ -976,9 +1202,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          'El README o sitio web oficial de cada herramienta, indicado en el análisis de esa herramienta en PromptQuorum (enlazado desde la tabla comparativa).',
+          'El README o sitio web oficial de cada herramienta, indicado en la reseña de esa herramienta en PromptQuorum (enlazado desde la tabla comparativa).',
           '[Directorio de apps de IA local de PromptQuorum](/es/directory) — el registro a partir del cual se genera cada fila de la tabla.',
-          'Estado del repositorio de GitHub (archivado o activo) de cada proyecto listado, comprobado al redactar esta guía.',
+          'Páginas de GitHub de los proyectos listados alojados en GitHub, leídas el 23 de diciembre de 2026.',
+          'Archivos LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) y [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), leídos el 23 de diciembre de 2026.',
+          'Documentación sobre búsqueda híbrida de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) y [Milvus](https://milvus.io/docs/multi-vector-search.md), leída el 23 de diciembre de 2026.',
+          'Ficha del modelo [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) y README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) y [Ragas](https://github.com/explodinggradients/ragas), leídos el 23 de diciembre de 2026.',
         ],
       },
       relatedReading: {
@@ -988,6 +1217,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Directorio de software local](/es/directory) — explora ${TOTAL_APP_COUNT} apps de IA local y filtra por categoría.`,
           '[Motores de inferencia, runtimes y pasarelas locales comparados](/es/power-local-llm/local-llm-run-serve-compared) — la misma comparación para las herramientas que ejecutan los modelos.',
           '[Herramientas locales de imagen, vídeo y visión comparadas](/es/power-local-llm/local-llm-images-video-compared) — la misma comparación para la generación de imágenes y los modelos de visión.',
+          '[Mejores herramientas RAG locales](/es/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain y bases de datos vectoriales en una sola guía.',
+          '[AnythingLLM vs PrivateGPT vs Open WebUI](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — una comparación directa de tres herramientas de chat con documentos.',
         ],
       },
     },
@@ -1000,7 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-knowledge-retrieval-compared',
       inLanguage: 'es',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1033,16 +1264,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'ローカル知識・検索ツール比較(2026):RAG、ドキュメントチャット、ベクトルデータベース、ノート、検索',
     seoTitle: 'ローカルRAG・ドキュメントチャット・ベクトルDB比較2026',
     intro:
-      `ローカルモデルに自分のドキュメントを扱わせるツールは、RAGフレームワーク・パイプライン、ドキュメント/PDFチャットアプリ、ベクトルデータベース、ノートアプリ連携、ローカル検索・リサーチツールという5つの異なる種類に分かれ、単一の機能一覧ではどれも公平に比較できません。このガイドでは、無料・フリーミアム・有料の${KR_TOTAL}ツールを種類ごとに比較します。比較表は各ツールのPromptQuorumレビューと同じデータから生成されるため、表とレビューの内容が食い違うことはありません。`,
+      `ローカルモデルに自分のドキュメントを扱わせるツールは、RAGフレームワーク・パイプライン、ドキュメント/PDFチャットアプリ、ベクトルデータベース、ノートアプリ連携、ローカル検索・リサーチツールという5つの異なる種類に分かれ、単一の機能一覧ではどれも公平に比較できません。このガイドでは、無料・フリーミアム・有料の${KR_TOTAL}ツールを種類ごとに比較します。比較表は各ツールのPromptQuorumレビューと同じデータから生成されるため、表とレビューは1つのデータソースに基づいています。`,
     metaDescription:
-      `ローカルの知識・検索ツール${KR_TOTAL}種を比較:RAGフレームワーク、ドキュメントチャット、ベクトルDB(Chroma、Milvus、Qdrant、Weaviate)、ノートプラグイン、検索。ライセンス、ローカルLLM対応、Docker、APIを公式ドキュメントから整理。`,
+      `ローカルのRAGフレームワーク、ドキュメントチャット、ベクトルDB、ノート連携、検索ツール${KR_TOTAL}件を種類別に比較。ライセンス、Docker、API、ローカルLLM対応を整理しました。`,
     twitterDescription:
       'ローカルRAGフレームワーク、ドキュメントチャット、ベクトルDB、ノートプラグイン、検索ツールを種類別に比較。ローカルLLM対応、Docker、API、ハイブリッド検索を公式ドキュメントから整理。',
     audience:
@@ -1061,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**PromptQuorumディレクトリにある${KR_TOTAL}のローカル知識・検索ツールは、別々に比較すべき5つの種類に分かれます。RAGフレームワーク・パイプライン(${KR_RAG_FRAMEWORKS}ツール)、ドキュメント/PDFチャットアプリ(${KR_DOCUMENT_PDF_CHAT})、ノートアプリ連携(${KR_NOTES_INTEGRATIONS})、ローカル検索・リサーチツール(${KR_LOCAL_SEARCH})、ベクトルデータベース(${KR_VECTOR_DATABASES})です。** ベクトルデータベースでは${KR_VECTOR_DATABASES}件のうち${VEC.hybridSearch}件がハイブリッド検索を、${VEC.metadataFilter}件がメタデータフィルタリングをドキュメントに記載しています。RAGフレームワークでは${RAGF.visualBuilder}件がビジュアルビルダーを、${RAGF.localLlm}件がローカルLLM対応をドキュメントに記載しています。下の比較表を使い、インストールする前に各ツール自身のレビューを読んでください。`,
+      `**PromptQuorumのディレクトリには、別々に比較すべき5つの種類のローカル知識・検索ツールが${KR_TOTAL}件あります。RAGフレームワーク、ドキュメントチャットアプリ、ベクトルデータベース、ノート連携、ローカル検索です。** まず種類を選び、下の表でその種類のツールを比較してください。`,
     quickAnswerTop: {
       en: {
         question: 'どのローカルRAGまたはドキュメントチャットツールを使うべきか',
@@ -1079,13 +1310,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '重要ポイント', anchor: 'tldr' },
-      { label: '比較の方法', anchor: 'how-we-compared' },
+      { label: '90日間更新のないGitHubプロジェクト', anchor: 'quiet-projects' },
+      { label: 'PromptQuorumの比較方法', anchor: 'how-we-compared' },
       { label: '比較表', anchor: 'comparison-table' },
       { label: 'RAGフレームワーク:違い', anchor: 'rag-differences' },
       { label: 'ドキュメント/PDFチャット:違い', anchor: 'doc-differences' },
       { label: 'ベクトルデータベース:違い', anchor: 'vector-differences' },
       { label: 'ノート連携:違い', anchor: 'notes-differences' },
       { label: 'ローカル検索・リサーチ:違い', anchor: 'search-differences' },
+      { label: '表が扱わないこと:検索の基礎', anchor: 'beyond-table' },
+      { label: 'ライセンス:「無料」と決めつける前にファイルを読む', anchor: 'licences' },
       { label: 'この比較で分からないこと', anchor: 'limitations' },
       { label: 'よくある質問', anchor: 'faq' },
       { label: '出典', anchor: 'sources' },
@@ -1098,7 +1332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: `ローカルモデルに自分のドキュメントを扱わせるツールは、RAGフレームワーク、ドキュメントチャットアプリ、ベクトルデータベース、ノート連携、ローカル検索という5つの異なる種類があるため、PromptQuorumディレクトリの${KR_TOTAL}ツールは、各ツール自身のレビューと同じツールデータから生成した表を使って、種類ごとに比較している。`,
+            text: `ローカルモデルに自分のドキュメントを扱わせるツールは、RAGフレームワーク、ドキュメントチャットアプリ、ベクトルデータベース、ノート連携、ローカル検索という5つの異なる種類があるため、PromptQuorumディレクトリの${KR_TOTAL}ツールは、各ツール自身のレビューと同じツールデータから生成した表を使って、種類ごとに比較します。`,
           },
           {
             type: 'plain-terms',
@@ -1107,18 +1341,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           `${KR_TOTAL}ツール、5つの種類:RAGフレームワーク・パイプライン(${KR_RAG_FRAMEWORKS})、ドキュメント/PDFチャットアプリ(${KR_DOCUMENT_PDF_CHAT})、ノートアプリ連携(${KR_NOTES_INTEGRATIONS})、ローカル検索・リサーチツール(${KR_LOCAL_SEARCH})、ベクトルデータベース(${KR_VECTOR_DATABASES})。Onyx、Karakeep、Surfのように複数の種類にまたがるツールもあり、該当する種類のそれぞれに掲載されています。`,
-          '表は各ツールのレコードから生成され、公式のREADMEやサイトと照合されています。ダッシュは「ドキュメントに記載なし」を意味し、「非対応」を意味することはありません。',
-          '執筆時点で、GitHubはFlowiseとh2oGPTのリポジトリをアーカイブ済み(読み取り専用)としています。これらをベースに構築する前に、レビューで最新の状況を確認してください。',
-          '表内のツール名はすべて、そのツール自身のPromptQuorumレビューにリンクしています。インストール手順と制限事項はそちらで扱っています。',
+          '表は各ツールのレコードから生成され、レコードは公式のREADMEまたはサイトに基づいています。ダッシュは「ドキュメントに記載なし」の意味であり、「非対応」ではありません。',
+          `GitHubによると(2026年12月23日に読み取った内容)、Flowiseとh2oGPTのリポジトリはアーカイブ済み(読み取り専用)です。表のうちGitHubで公開されている${QUIET_COUNT}ツールは、この日付までの90日間に更新が見られず、次のセクションに一覧しています。`,
+          '表のツール名はそれぞれPromptQuorum内の個別レビューにリンクしており、インストール手順や制限事項はそちらで扱っています。',
+          `ベクトルデータベースでは${KR_VECTOR_DATABASES}件中${VEC.hybridSearch}件がハイブリッド検索を、${VEC.metadataFilter}件がメタデータフィルタリングを記載しています。RAGフレームワークでは${RAGF.visualBuilder}件がビジュアルビルダーを、${RAGF.localLlm}件がローカルLLM対応を記載しています。`,
         ],
+      },
+      quietProjects: {
+        id: 'quiet-projects',
+        title: '90日間更新のないGitHubプロジェクト',
+        content: `PromptQuorumは2026年12月23日に、これらのプロジェクトのGitHubページを読み取りました。各日付は、PromptQuorumのディレクトリに記録された最新のリリースまたはコードのプッシュです。それ以降に更新がないプロジェクトは保守されていない可能性があるため、頼る前にリポジトリをご自身で調べてください。表のうちGitHubで公開されている${QUIET_COUNT}ツールには、2026年12月23日までの90日間に記録された更新がありません。GitHub以外で公開されているツールの変更履歴やストアページは、このガイドでは読み取っていません。`,
+        items: QUIET('ja', 'GitHubでアーカイブ済み'),
       },
       howWeCompared: {
         id: 'how-we-compared',
-        title: '比較の方法',
+        title: 'PromptQuorumの比較方法',
         content: [
-          '各ツールの事実(価格、ライセンス、対応プラットフォーム、ハードウェア要件、種類ごとの属性)は、そのツールのディレクトリレコードに一度だけ保存されます。下の比較表はこのレコードから生成され、ツール自身のレビューも同じレコードを参照するため、両者が異なる値を示すことはありません。',
-          '種類ごとの属性(たとえばローカルLLM対応やハイブリッド検索)は、各プロジェクトの公式READMEまたはウェブサイトから取得し、そこに書かれた文言と照合しています。ドキュメントに記載がない場合は、推測せず表にダッシュを表示します。条件付きの記載(ロードマップのみ、エンタープライズ版、関連プロジェクト、有料プラン)の場合は、その属性を表から外し、ツールのレビューで扱います。',
-          '表に載っているのは、PromptQuorum独自のレビューがあるツールだけです。この比較の対象は、自分のハードウェアで動くツールまたはセルフホストするツールで、順位付けはしません。最適なツールは、あなたの制約条件によって変わるためです。',
+          '各ツールの事実(価格、ライセンス、対応プラットフォーム、ハードウェア要件、種類ごとの属性)は、そのツールのディレクトリレコードに一度だけ保存されます。下の比較表はこのレコードから生成され、ツール自身のレビューも同じレコードを参照するため、両者は1つのデータソースに基づいています。',
+          '種類ごとの属性(たとえばローカルLLM対応やハイブリッド検索)は、各プロジェクトの公式READMEまたはサイトから読み取り、そこにある表現どおりに記載しています。ドキュメントに記載がない場合、表は推測せずダッシュを表示します。条件付きの記述(ロードマップのみ、エンタープライズ版、関連プロジェクト、有料プラン)は表から外し、ツールのレビューで扱います。',
+          '表に載るのは、PromptQuorumに個別レビューがあるツールだけです。この比較は、自分のハードウェアで動かせるツールやセルフホストできるツールを並べるもので、順位は付けません。適したツールは制約によって変わるためです。',
         ],
       },
       comparisonTable: {
@@ -1160,7 +1401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**分散デプロイ。** ${WITH('vector-databases', 'clustered', 'ja')}は、分散またはクラスタ構成でのデプロイをドキュメントに記載しています。`,
           `**Dockerとセルフホスト。** ${WITH('vector-databases', 'dockerDeploy', 'ja')}は、Dockerまたはセルフホストでのデプロイをドキュメントに記載しています。`,
           `**マネージドクラウド。** ${WITH('vector-databases', 'managedCloud', 'ja')}は、セルフホストに加えて、ホスト型のクラウド提供をドキュメントに記載しています。`,
-          '**ライセンス。** Chroma、Milvus、QdrantはApache-2.0で、WeaviateのコアはBSD-3-Clauseです。一部の制限付き機能は独自のWeaviate Licenseの下にあります。詳細は各ツールのレビューを参照してください。',
+          '**ライセンス。** 各ライセンスファイル(2026年12月23日に読み取った内容)によると、Chroma、Milvus、QdrantはApache-2.0です。Weaviateは「wl」ディレクトリ以外のソースコードがBSD-3-Clause、「wl」内のコードは別のエンタープライズライセンスでのみ提供されています。',
         ],
       },
       notesDifferences: {
@@ -1183,14 +1424,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**引用。** ${WITH('local-search', 'citations', 'ja')}は、情報源の引用をドキュメントに記載しています。`,
         ],
       },
+      beyondTable: {
+        id: 'beyond-table',
+        title: '表が扱わないこと:検索の基礎',
+        items: [
+          '**ハイブリッド検索と結果の統合。** 各ドキュメント(2026年12月23日に読み取った内容)によると、[Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)はベクトル検索とキーワード(BM25F)検索を組み合わせ、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)は密ベクトルと疎ベクトルの結果をRRFまたはDBSFで統合する方法を説明し、[Milvus](https://milvus.io/docs/multi-vector-search.md)はRRFまたは重み付きランカーによるマルチベクトルのハイブリッド検索を説明しています。PromptQuorumは結果の品質を比較していません。',
+          '**埋め込みモデルと言語。** 埋め込みモデルはツールとは別に選ぶものです。[BAAI/bge-m3のモデルカード](https://huggingface.co/BAAI/bge-m3)(2026年12月23日に読み取った内容)によると、このモデルは100を超える作業言語に対応でき、ライセンスはMITと記載されています。PromptQuorumは日本語を含むどの言語でも検索品質を試していません。各ツールがどの埋め込みモデルを使えるかを調べてください。',
+          '**チャンク分割とドキュメント解析。** ツールがファイルをどう解析してチャンクに分けるかで、取得される内容が変わることがあります。[RAGFlowのREADME](https://github.com/infiniflow/ragflow)(2026年12月23日に読み取った内容)によると、RAGFlowはテンプレートベースのチャンク分割と、人が介入できるチャンク分割の可視化を備えています。表の「ドキュメント形式」はプロジェクトが記載する形式だけを示しており、スキャン文書や表の解析品質はPromptQuorumでは試していません。',
+          '**自分のドキュメントでの品質。** [RagasのREADME](https://github.com/explodinggradients/ragas)(2026年12月23日に読み取った内容)には、LLMアプリケーションを評価するための客観的な指標とテストデータの生成が説明されています。PromptQuorumは、掲載ツールに対してRagasなどの評価を実施していません。自分のドキュメントから作った少数の質問セットは、2つの候補を決める前に比べる一つの方法です。',
+          '**ネットワーク通信。** 「ローカル」はモデルとインデックスが動く場所を指し、ツールがどんな接続を行うかを示すものではありません。モデルのダウンロード、テレメトリ、ホスト型API、サーバーが待ち受けるネットワークアドレスについては、各ツールのドキュメントを読んでください。PromptQuorumは掲載ツールのネットワーク通信を測定していません。',
+        ],
+      },
+      licences: {
+        id: 'licences',
+        title: 'ライセンス:「無料」と決めつける前にファイルを読む',
+        content: 'PromptQuorumは2026年12月23日に、以下の4プロジェクトのLICENSEファイルを読み取りました。これは法的助言ではありません。業務で使う前に、ファイル全文を読んでください。',
+        items: [
+          '**Dify。** [LICENSEファイル](https://github.com/langgenius/dify/blob/main/LICENSE)によると、Difyは追加条件付きの「a modified version of the Apache License 2.0」でライセンスされています。ファイルには、Difyの書面による許可なくソースコードからマルチテナント環境を運用する場合、またはフロントエンドのロゴや著作権表示を削除・変更する場合は商用ライセンスが必要と書かれています(フロントエンドを伴わない利用は対象外)。',
+          '**FastGPT。** [LICENSEファイル](https://github.com/labring/FastGPT/blob/main/LICENSE)によると、FastGPTは追加条件付きのApache License 2.0でライセンスされています。書面による許可なくソースコードからFastGPTに類似したマルチテナントSaaSを運用する場合、またはFastGPTのコンソールのロゴや著作権表示を削除・変更する場合は、提供元の商用ライセンスが必要です。',
+          '**Onyx。** [LICENSEファイル](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)によると、「ee」ディレクトリ内のコンテンツはOnyx Enterprise Licenseの下にあり、それ以外のコンテンツは「MIT Expat」ライセンスで提供されています。',
+          '**Weaviate。** [LICENSEファイル](https://github.com/weaviate/weaviate/blob/main/LICENSE)によると、「wl」ディレクトリ以外のソースコードはBSD-3-Clauseライセンス、「wl」内のコードは別のエンタープライズライセンスでのみ提供されています。',
+        ],
+      },
       limitations: {
         id: 'limitations',
         title: 'この比較で分からないこと',
         items: [
           'この比較が扱うのはドキュメントに記載された機能であり、品質ではありません。回答の精度、インデックス作成の速度、スケーラビリティについては何も示していません。PromptQuorumは、掲載ツールについてこれらを測定していません。',
-          'ダッシュは、確認したドキュメントに記載がないことを示すもので、否定的な評価ではありません。READMEに書かれていなくても、その機能に対応しているツールがある可能性があります。',
-          'プロジェクトの状況も重要です。執筆時点で、GitHubはFlowiseとh2oGPTのリポジトリをアーカイブ済み(読み取り専用)としており、そこでは今後の開発が行われないことを意味します。新しいプロジェクトで採用する前に、各ツールのレビューを確認してください。',
-          'ツールは急速に変化します。各ツールのレビューには確認したバージョンが明記されており、このガイドはレビューが更新されるたびに更新されます。',
+          'ダッシュは、PromptQuorumが読み取ったドキュメントにある記載の空白であり、否定的な結果ではありません。READMEに書かれていなくても、その機能に対応しているツールがあるかもしれません。',
+          'GitHubによると(2026年12月23日に読み取った内容)、Flowiseとh2oGPTのリポジトリはアーカイブ済み(読み取り専用)で、変更を受け付けていません。新しいプロジェクトで選ぶ前に、各ツールのレビューをご覧ください。',
+          'ツールの変化は速いです。各ツールのレビューには対象バージョンが書かれており、このガイドはレビューが更新されるたびに更新します。',
         ],
       },
       faq: {
@@ -1203,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '比較表のダッシュは何を意味しますか?',
-            a: 'プロジェクト自身のドキュメントにその属性の記載がないという意味です。機能がないという意味ではありません。ツールのレビューやリポジトリを確認してください。',
+            a: 'プロジェクト自身のドキュメントにその属性の記載がないという意味です。機能がないという意味ではありません。ツールのレビューやリポジトリを調べてください。',
           },
           {
             q: 'なぜ同じツールが複数回登場するのですか?',
@@ -1217,6 +1480,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'この比較はどのくらいの頻度で更新されますか?',
             a: '年に2回、および掲載ツールのレビューが更新されるたびに更新されます。表がそれらのレビューと同じデータから生成されているためです。',
           },
+          {
+            q: '自分でRAGパイプラインを組むべきですか、それとも完成したツールを使うべきですか。',
+            a: '何を届けたいかによります。ドキュメントチャットアプリは、ファイルについて質問できる完成したアプリです。フレームワークとベクトルデータベースの組み合わせは、検索を自社の製品に組み込む必要がある場合の選択肢で、その場合は解析、評価、保守も自分で担います。PromptQuorumは、自作パイプラインと完成したツールのコストや品質を比較していません。決める前に、自分のドキュメントで2つの候補を試してください。',
+          },
+          {
+            q: 'これらのツールのうち、ナレッジグラフやGraphRAGを記載しているのはどれですか。',
+            a: '各READMEによると(2026年12月23日に読み取った内容)、[cognee](https://github.com/topoteretes/cognee)はドキュメント、コード、会話をセルフホストのナレッジグラフにする機能を説明し、[RAGFlow](https://github.com/infiniflow/ragflow)はグラフなどの構造を生成する「Knowledge Compilation」機能を挙げています。RAGFlowのREADMEにGraphRAGという語は使われていません。PromptQuorumは、この日付の時点でレビュー済みツールの中にGraphRAG専用のプロジェクトを見つけておらず、表はグラフ機能を比較していません。',
+          },
+          {
+            q: 'これらのツールは日本語のドキュメントでも使えますか。',
+            a: '表には言語の属性がないため、記載はありません。対応状況は、ツール単体よりも、接続する埋め込みモデルとLLMに左右されます。[BAAI/bge-m3のモデルカード](https://huggingface.co/BAAI/bge-m3)(2026年12月23日に読み取った内容)によると、このモデルは100を超える作業言語に対応できます。PromptQuorumは、日本語を含むどの言語でも検索品質を試していません。どの埋め込みモデルを使えるかは、各ツールのドキュメントで調べてください。',
+          },
         ],
       },
       sources: {
@@ -1225,7 +1500,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '各ツールの公式READMEまたはウェブサイト(そのツールのPromptQuorumレビューに記載。比較表からリンク)。',
           '[PromptQuorumローカルAIアプリディレクトリ](/ja/directory) — 表の各行の生成元となるレコード。',
-          '掲載された各プロジェクトのGitHubリポジトリの状況(アーカイブ済みか稼働中か)。このガイドの執筆時に確認。',
+          '掲載したGitHub公開プロジェクトのGitHubページ(2026年12月23日に読み取った内容)。',
+          '[Dify](https://github.com/langgenius/dify/blob/main/LICENSE)、[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE)、[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)、[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)のLICENSEファイル(2026年12月23日に読み取った内容)。',
+          '[Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)、[Milvus](https://milvus.io/docs/multi-vector-search.md)のハイブリッド検索に関するドキュメント(2026年12月23日に読み取った内容)。',
+          '[BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)のモデルカード、[RAGFlow](https://github.com/infiniflow/ragflow)、[cognee](https://github.com/topoteretes/cognee)、[Ragas](https://github.com/explodinggradients/ragas)のREADME(2026年12月23日に読み取った内容)。',
         ],
       },
       relatedReading: {
@@ -1235,6 +1513,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ローカルソフトウェアディレクトリ](/ja/directory) — ${TOTAL_APP_COUNT}件のローカルAIアプリを一覧し、カテゴリで絞り込めます。`,
           '[ローカル推論エンジン・ランタイム・ゲートウェイ比較](/ja/power-local-llm/local-llm-run-serve-compared) — モデルを動かすツールについての同様の比較。',
           '[ローカル画像・動画・ビジョンツール比較](/ja/power-local-llm/local-llm-images-video-compared) — 画像生成とビジョンモデルについての同様の比較。',
+          '[ローカルRAGツールのおすすめ](/ja/local-llms/best-local-rag-tools) — Open WebUI、AnythingLLM、LlamaIndex、LangChain、ベクトルデータベースを1本のガイドで。',
+          '[AnythingLLM・PrivateGPT・Open WebUI比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 3つのドキュメントチャットツールの直接比較。',
         ],
       },
     },
@@ -1247,7 +1527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-knowledge-retrieval-compared',
       inLanguage: 'ja',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1280,16 +1560,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: '本地知识与检索工具对比(2026):RAG、文档对话、向量数据库、笔记与搜索',
-    seoTitle: '本地RAG、文档对话与向量数据库对比2026',
+    seoTitle: '本地RAG、文档对话与向量数据库工具对比2026',
     intro:
-      `让本地模型处理你自己文档的工具分为五种不同类型——RAG框架与流水线、文档与PDF对话应用、向量数据库、笔记应用集成,以及本地搜索与研究工具——没有任何单一的功能清单能公平地比较它们。本指南逐类对比${KR_TOTAL}款免费、免费增值及付费工具,所用对比表与每款工具各自的PromptQuorum评测生成自同一份数据,因此表格与评测不会相互矛盾。`,
+      `让本地模型处理你自己文档的工具分为五种不同类型——RAG框架与流水线、文档与PDF对话应用、向量数据库、笔记应用集成,以及本地搜索与研究工具——没有任何单一的功能清单能公平地比较它们。本指南逐类对比${KR_TOTAL}款免费、免费增值及付费工具,所用对比表与每款工具各自的PromptQuorum点评生成自同一份数据,因此表格与点评依据同一个数据来源。`,
     metaDescription:
-      `并排对比${KR_TOTAL}款本地知识与检索工具:RAG框架、文档对话、向量数据库(Chroma、Milvus、Qdrant、Weaviate)、笔记插件与搜索。许可证、本地LLM支持、Docker、API,均取自官方文档。`,
+      `按类型对比${KR_TOTAL}款本地RAG框架、文档对话应用、向量数据库、笔记插件与搜索工具,涵盖许可证、Docker、API、本地LLM支持,数据取自各工具官方文档。`,
     twitterDescription:
       '按类型对比本地RAG框架、文档对话应用、向量数据库、笔记插件与搜索工具——本地LLM支持、Docker、API、混合搜索——均取自官方文档。',
     audience:
@@ -1308,7 +1588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**PromptQuorum目录中的${KR_TOTAL}款本地知识与检索工具分为五类,应当分别比较:RAG框架与流水线(${KR_RAG_FRAMEWORKS}款)、文档与PDF对话应用(${KR_DOCUMENT_PDF_CHAT}款)、笔记应用集成(${KR_NOTES_INTEGRATIONS}款)、本地搜索与研究工具(${KR_LOCAL_SEARCH}款)以及向量数据库(${KR_VECTOR_DATABASES}款)。** 在向量数据库中,${KR_VECTOR_DATABASES}款里有${VEC.hybridSearch}款记载了混合搜索,${VEC.metadataFilter}款记载了元数据过滤;在RAG框架中,${RAGF.visualBuilder}款记载了可视化构建器,${RAGF.localLlm}款记载了本地LLM支持。请使用下方的对比表,并在安装前阅读每款工具各自的评测。`,
+      `**PromptQuorum目录收录了${KR_TOTAL}款本地知识与检索工具,分为五种需要分别对比的类型:RAG框架、文档对话应用、向量数据库、笔记集成和本地搜索。** 请先选定类型,再在下方表格中对比该类型的工具。`,
     quickAnswerTop: {
       en: {
         question: '我应该使用哪款本地RAG或文档对话工具?',
@@ -1326,13 +1606,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '核心要点', anchor: 'tldr' },
-      { label: '我们如何对比', anchor: 'how-we-compared' },
+      { label: '90天内无更新的GitHub项目', anchor: 'quiet-projects' },
+      { label: 'PromptQuorum如何对比', anchor: 'how-we-compared' },
       { label: '对比表', anchor: 'comparison-table' },
       { label: 'RAG框架:差异所在', anchor: 'rag-differences' },
       { label: '文档与PDF对话:差异所在', anchor: 'doc-differences' },
       { label: '向量数据库:差异所在', anchor: 'vector-differences' },
       { label: '笔记集成:差异所在', anchor: 'notes-differences' },
       { label: '本地搜索与研究:差异所在', anchor: 'search-differences' },
+      { label: '表格未涵盖的内容:检索基础', anchor: 'beyond-table' },
+      { label: '许可证:先读文件,再判断是否“免费”', anchor: 'licences' },
       { label: '本对比无法告诉你的事', anchor: 'limitations' },
       { label: '常见问题', anchor: 'faq' },
       { label: '资料来源', anchor: 'sources' },
@@ -1345,7 +1628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: `让本地模型处理你自己文档的工具有五种不同类型——RAG框架、文档对话应用、向量数据库、笔记集成和本地搜索——因此PromptQuorum目录中的${KR_TOTAL}款工具按类型分别比较,所用表格与每款工具各自的评测生成自同一份工具数据。`,
+            text: `让本地模型处理你自己文档的工具有五种不同类型——RAG框架、文档对话应用、向量数据库、笔记集成和本地搜索——因此PromptQuorum目录中的${KR_TOTAL}款工具按类型分别比较,所用表格与每款工具各自的点评生成自同一份工具数据。`,
           },
           {
             type: 'plain-terms',
@@ -1354,24 +1637,31 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           `${KR_TOTAL}款工具,五种类型:RAG框架与流水线(${KR_RAG_FRAMEWORKS}款)、文档与PDF对话应用(${KR_DOCUMENT_PDF_CHAT}款)、笔记应用集成(${KR_NOTES_INTEGRATIONS}款)、本地搜索与研究工具(${KR_LOCAL_SEARCH}款)以及向量数据库(${KR_VECTOR_DATABASES}款)。Onyx、Karakeep和Surf等若干工具属于不止一种类型,并在每种类型中都会出现。`,
-          '表格生成自每款工具的记录,并对照其官方README或网站核对;破折号表示“文档中未说明”,绝不表示“没有”。',
-          '在撰写本文时,GitHub将Flowise和h2oGPT仓库标记为已归档(只读);在基于它们进行构建之前,请查看它们的评测了解当前状态。',
-          '表格中的每个工具名称都链接到其自己的PromptQuorum评测,安装步骤与局限均在评测中介绍。',
+          '表格由每款工具的记录生成,记录依据其官方README或网站;短横线表示“文档中未说明”,而不是“不支持”。',
+          `据GitHub(2026年12月23日读取),Flowise与h2oGPT的仓库已归档(只读)。表格中托管在GitHub上的${QUIET_COUNT}款工具在该日期之前的90天内没有更新,列在下一节。`,
+          '表格中的每个工具名都链接到PromptQuorum上该工具自己的点评,安装步骤和限制都在点评中说明。',
+          `向量数据库中,${KR_VECTOR_DATABASES}款里有${VEC.hybridSearch}款记载了混合搜索,${VEC.metadataFilter}款记载了元数据过滤;RAG框架中,${RAGF.visualBuilder}款记载了可视化构建器,${RAGF.localLlm}款记载了对本地LLM的支持。`,
         ],
+      },
+      quietProjects: {
+        id: 'quiet-projects',
+        title: '90天内无更新的GitHub项目',
+        content: `PromptQuorum于2026年12月23日读取了这些项目的GitHub页面。每个日期是PromptQuorum目录中记录的最近一次发布或代码推送。自那以后没有更新的项目可能已不再维护,依赖它之前请自行查看其仓库。表格中托管在GitHub上的${QUIET_COUNT}款工具,在2026年12月23日之前的90天内没有记录到更新。本指南没有读取托管在其他平台的工具的更新日志或商店页面。`,
+        items: QUIET('zh', 'GitHub 已归档'),
       },
       howWeCompared: {
         id: 'how-we-compared',
-        title: '我们如何对比',
+        title: 'PromptQuorum如何对比',
         content: [
-          '每款工具的事实——价格、许可证、平台、硬件需求以及特定类别的属性——只在该工具的目录记录中存储一次。下方的对比表生成自这些记录,而该工具自己的评测也依据同一份记录,因此两者不会给出不同的数值。',
-          '特定类别的属性(例如本地LLM支持或混合搜索)取自各项目的官方README或网站,并对照其中的确切措辞核对。当文档没有提及时,表格显示破折号而不是猜测;当某项说法带有限定条件(仅在路线图中、企业版、配套项目或付费层级)时,该属性不会列入表格,而是在该工具的评测中说明。',
-          '只有拥有自己PromptQuorum评测的工具才会出现在表格中。该对比列出的是运行在你自己硬件上或由你自托管的工具;它不做排名,因为合适的选择取决于你的限制条件。',
+          '每款工具的事实——价格、许可证、平台、硬件需求以及所属类别的专属属性——只在该工具的目录记录中保存一次。下方的对比表由这些记录生成,工具自己的点评也依据同一条记录,因此两者依据同一个数据来源。',
+          '各类别的专属属性(例如本地LLM支持或混合搜索)读取自各项目的官方README或网站,并沿用其中的原话。文档没有说明时,表格显示短横线而不是猜测;当某项说法附有限定条件(仅在路线图中、企业版、配套项目或付费档),该属性不放入表格,而在该工具的点评中说明。',
+          '表格中只有在PromptQuorum上有自己点评的工具。这份对比列出的是可在你自己的硬件上运行或可自托管的工具,不做排名,因为合适的工具取决于你的限制条件。',
         ],
       },
       comparisonTable: {
         id: 'comparison-table',
         title: '对比表',
-        content: '请先在下方选择一种工具类型,然后横向阅读一行。点击工具名称即可打开其完整的PromptQuorum评测。',
+        content: '请先在下方选择一种工具类型,然后横向阅读一行。点击工具名称即可打开其完整的PromptQuorum点评。',
         component: 'CategoryCompareTable',
       },
       ragDifferences: {
@@ -1407,7 +1697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**分布式部署。**${WITH('vector-databases', 'clustered', 'zh')}记载了分布式或集群部署。`,
           `**Docker与自托管。**${WITH('vector-databases', 'dockerDeploy', 'zh')}记载了Docker或自托管部署。`,
           `**托管云。**${WITH('vector-databases', 'managedCloud', 'zh')}除自托管外还记载了托管云服务。`,
-          '**许可证。**Chroma、Milvus和Qdrant采用Apache-2.0,Weaviate的核心采用BSD-3-Clause,部分受限功能采用其自有的Weaviate License——详情请参阅各工具的评测。',
+          '**许可证。** 据各自的许可证文件(2026年12月23日读取),Chroma、Milvus和Qdrant为Apache-2.0;Weaviate在“wl”目录之外的源代码为BSD-3-Clause,目录内的代码仅以单独的企业许可提供。',
         ],
       },
       notesDifferences: {
@@ -1430,14 +1720,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**引用来源。**${WITH('local-search', 'citations', 'zh')}记载了引用来源。`,
         ],
       },
+      beyondTable: {
+        id: 'beyond-table',
+        title: '表格未涵盖的内容:检索基础',
+        items: [
+          '**混合搜索与结果融合。** 据各自文档(2026年12月23日读取),[Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)把向量搜索与关键词(BM25F)搜索结合起来,[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)说明了用RRF或DBSF融合稠密与稀疏结果,[Milvus](https://milvus.io/docs/multi-vector-search.md)说明了使用RRF或加权排序器的多向量混合搜索。PromptQuorum没有对比它们的结果质量。',
+          '**嵌入模型与语言。** 嵌入模型是独立于工具之外的选择。据[BAAI/bge-m3模型卡](https://huggingface.co/BAAI/bge-m3)(2026年12月23日读取),该模型可支持100多种工作语言,许可证为MIT。PromptQuorum没有测试中文或其他任何语言的检索质量;请查看各工具允许使用哪些嵌入模型。',
+          '**分块与文档解析。** 工具如何解析文件并切分成块,会影响检索到的内容。据[RAGFlow的README](https://github.com/infiniflow/ragflow)(2026年12月23日读取),RAGFlow提供基于模板的分块,以及允许人工干预的文本分块可视化。表格中的“文档格式”属性只列出项目文档中写明的格式;PromptQuorum没有测试扫描件或表格的解析质量。',
+          '**在你自己文档上的质量。** [Ragas的README](https://github.com/explodinggradients/ragas)(2026年12月23日读取)说明了用于评估LLM应用的客观指标和测试数据生成。PromptQuorum没有对所列工具运行Ragas或其他评估。用你自己的文档整理一小组问题,是在定下之前比较两个候选工具的一种办法。',
+          '**网络流量。** “本地”指模型和索引运行的位置,而不是工具会建立哪些连接。关于模型下载、遥测、托管API以及服务器监听的网络地址,请阅读各工具的文档。PromptQuorum没有测量所列工具的网络流量。',
+        ],
+      },
+      licences: {
+        id: 'licences',
+        title: '许可证:先读文件,再判断是否“免费”',
+        content: 'PromptQuorum于2026年12月23日读取了下列四个项目的LICENSE文件。这不是法律意见;在商业使用某款工具之前,请阅读完整文件。',
+        items: [
+          '**Dify。** 据其[LICENSE文件](https://github.com/langgenius/dify/blob/main/LICENSE),Dify采用附加条件的“a modified version of the Apache License 2.0”许可。文件写明:未经Dify书面授权,基于源代码运营多租户环境,或删除、修改前端中的徽标或版权信息,需要获得商业许可(不涉及前端的使用不在此限)。',
+          '**FastGPT。** 据其[LICENSE文件](https://github.com/labring/FastGPT/blob/main/LICENSE),FastGPT采用附加条件的Apache License 2.0许可:未经书面授权,基于源代码运营类似FastGPT的多租户SaaS服务,或删除、修改FastGPT控制台中的徽标或版权信息,需要获得出品方的商业许可。',
+          '**Onyx。** 据其[LICENSE文件](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE),“ee”目录下的内容采用Onyx Enterprise License,这些目录之外的内容采用“MIT Expat”许可。',
+          '**Weaviate。** 据其[LICENSE文件](https://github.com/weaviate/weaviate/blob/main/LICENSE),“wl”目录之外的源代码采用BSD-3-Clause许可,“wl”目录内的代码仅以单独的企业许可提供。',
+        ],
+      },
       limitations: {
         id: 'limitations',
         title: '本对比无法告诉你的事',
         items: [
           '它比较的是文档中记载的功能,而不是质量。它无法说明回答有多准确、索引速度有多快,或者某款工具的扩展性如何——PromptQuorum并未对所列工具测量过这些方面。',
-          '破折号表示我们所查阅文档中的空白,而不是否定的结论。有些工具可能支持某项功能,只是其README没有提及。',
-          '项目状态很重要:在撰写本文时,GitHub将Flowise和h2oGPT仓库标记为已归档(只读),这意味着那里不再有进一步的开发。在为新项目选用某款工具之前,请查看它的评测。',
-          '工具变化很快。每款工具的评测都会说明其核对所依据的版本,而本指南会在评测更新时随之刷新。',
+          '短横线表示PromptQuorum所读文档中的空白,而不是否定性的结论。有些工具可能支持其README没有提到的功能。',
+          '据GitHub(2026年12月23日读取),Flowise与h2oGPT的仓库已归档(只读),不再接受更改。为新项目选用之前,请先查看各工具的点评。',
+          '工具变化很快。每款工具的点评都写明其所涵盖的版本,点评更新时本指南也会随之更新。',
         ],
       },
       faq: {
@@ -1450,7 +1762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '对比表中的破折号是什么意思?',
-            a: '它表示项目自己的文档没有说明该属性。这并不表示缺少该功能;请查看该工具的评测或其代码仓库。',
+            a: '它表示项目自己的文档没有说明该属性。这并不表示缺少该功能;请查看该工具的点评或其代码仓库。',
           },
           {
             q: '为什么有的工具会出现不止一次?',
@@ -1462,7 +1774,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '这份对比多久更新一次?',
-            a: '每年更新两次,并且每当所列工具之一的评测更新时也会更新,因为表格与这些评测生成自同一份数据。',
+            a: '每年更新两次,并且每当所列工具之一的点评更新时也会更新,因为表格与这些点评生成自同一份数据。',
+          },
+          {
+            q: '我应该自己搭建RAG流水线,还是使用现成工具?',
+            a: '这取决于你要交付什么。文档对话应用是可直接就文件提问的现成应用;框架加向量数据库则适用于需要把检索嵌入你自己产品的情形,这时解析、评估和维护也要由你承担。PromptQuorum没有对比自建流水线与现成工具的成本或质量,因此在定下之前,请用你自己的文档试用两个候选工具。',
+          },
+          {
+            q: '这些工具中哪些记载了知识图谱或GraphRAG功能?',
+            a: '据各自README(2026年12月23日读取),[cognee](https://github.com/topoteretes/cognee)说明可把文档、代码和对话转为自托管的知识图谱,[RAGFlow](https://github.com/infiniflow/ragflow)列出了可生成图谱等结构的“Knowledge Compilation”功能。RAGFlow的README没有使用GraphRAG一词。截至该日期,PromptQuorum在已点评的工具中没有找到专门的GraphRAG项目,表格也没有对比图谱功能。',
+          },
+          {
+            q: '这些工具能处理中文文档吗?',
+            a: '表格没有语言属性,因此没有说明。支持情况主要取决于你连接的嵌入模型和LLM,而不只是工具本身。据[BAAI/bge-m3模型卡](https://huggingface.co/BAAI/bge-m3)(2026年12月23日读取),该模型可支持100多种工作语言;PromptQuorum没有测试中文或其他任何语言的检索质量。请查阅工具文档,了解它允许使用哪些嵌入模型。',
           },
         ],
       },
@@ -1470,9 +1794,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '资料来源',
         items: [
-          '每款工具的官方README或网站,列于该工具的PromptQuorum评测中(可从对比表链接进入)。',
+          '每款工具的官方README或网站,列于该工具的PromptQuorum点评中(可从对比表链接进入)。',
           '[PromptQuorum本地AI应用目录](/zh/directory)——表格每一行所生成自的记录。',
-          '所列每个项目的GitHub仓库状态(已归档或活跃),在撰写本指南时核对。',
+          '所列托管在GitHub上的项目的GitHub页面,2026年12月23日读取。',
+          '[Dify](https://github.com/langgenius/dify/blob/main/LICENSE)、[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE)、[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)和[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)的LICENSE文件,2026年12月23日读取。',
+          '[Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)、[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)和[Milvus](https://milvus.io/docs/multi-vector-search.md)关于混合搜索的文档,2026年12月23日读取。',
+          '[BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)的模型卡,以及[RAGFlow](https://github.com/infiniflow/ragflow)、[cognee](https://github.com/topoteretes/cognee)和[Ragas](https://github.com/explodinggradients/ragas)的README,2026年12月23日读取。',
         ],
       },
       relatedReading: {
@@ -1482,6 +1809,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[本地软件目录](/zh/directory)——浏览全部${TOTAL_APP_COUNT}款本地AI应用,并按类别筛选。`,
           '[本地推理引擎、运行时与网关对比](/zh/power-local-llm/local-llm-run-serve-compared)——针对运行模型的工具所做的同类对比。',
           '[本地图像、视频与视觉工具对比](/zh/power-local-llm/local-llm-images-video-compared)——针对图像生成与视觉模型所做的同类对比。',
+          '[最佳本地RAG工具](/zh/local-llms/best-local-rag-tools)——Open WebUI、AnythingLLM、LlamaIndex、LangChain和向量数据库合在一份指南里。',
+          '[AnythingLLM、PrivateGPT与Open WebUI对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)——三款文档对话工具的直接对比。',
         ],
       },
     },
@@ -1494,7 +1823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-knowledge-retrieval-compared',
       inLanguage: 'zh',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1527,16 +1856,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'Ferramentas locais de conhecimento e recuperação comparadas (2026): RAG, chat com documentos, bancos de dados vetoriais, notas e busca',
     seoTitle: 'RAG local, chat com documentos e bancos vetoriais 2026',
     intro:
-      `As ferramentas que permitem a um modelo local trabalhar com os seus próprios documentos se dividem em cinco tipos diferentes — frameworks e pipelines de RAG, apps de chat com documentos e PDFs, bancos de dados vetoriais, integrações com apps de notas e ferramentas locais de busca e pesquisa — e nenhuma lista única de recursos compara todas de forma justa. Este guia compara ${KR_TOTAL} ferramentas gratuitas, freemium e pagas, um tipo de cada vez, usando uma tabela comparativa gerada a partir dos mesmos dados da análise própria de cada ferramenta no PromptQuorum, de modo que a tabela e as análises não podem se contradizer.`,
+      `As ferramentas que permitem a um modelo local trabalhar com os seus próprios documentos são de cinco tipos diferentes — frameworks e pipelines RAG, apps de chat com documentos e PDF, bancos de dados vetoriais, integrações com apps de notas e ferramentas locais de busca e pesquisa — e nenhuma lista de recursos única as compara de forma justa. Este guia compara ${KR_TOTAL} ferramentas gratuitas, freemium e pagas, um tipo de cada vez, com uma tabela comparativa gerada a partir dos mesmos dados que a análise própria de cada ferramenta na PromptQuorum, de modo que a tabela e as análises se baseiam em uma única fonte de dados.`,
     metaDescription:
-      `Compare ${KR_TOTAL} ferramentas locais de conhecimento e recuperação: frameworks RAG, chat com documentos, bancos vetoriais (Chroma, Milvus, Qdrant, Weaviate), plugins de notas e busca. Licenças, LLMs locais, Docker e API, segundo a documentação oficial.`,
+      `Compare ${KR_TOTAL} frameworks RAG, apps de chat com documentos, bancos vetoriais, plugins de notas e busca locais por tipo: licenças, Docker, API e LLMs locais.`,
     twitterDescription:
       'Frameworks RAG locais, apps de chat com documentos, bancos vetoriais, plugins de notas e ferramentas de busca comparados por tipo — suporte a LLMs locais, Docker, API, busca híbrida — segundo a documentação oficial.',
     audience:
@@ -1555,7 +1884,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**As ${KR_TOTAL} ferramentas locais de conhecimento e recuperação do diretório PromptQuorum se dividem em cinco tipos que devem ser comparados separadamente: frameworks e pipelines de RAG (${KR_RAG_FRAMEWORKS} ferramentas), apps de chat com documentos e PDFs (${KR_DOCUMENT_PDF_CHAT}), integrações com apps de notas (${KR_NOTES_INTEGRATIONS}), ferramentas locais de busca e pesquisa (${KR_LOCAL_SEARCH}) e bancos de dados vetoriais (${KR_VECTOR_DATABASES}).** Entre os bancos vetoriais, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentam busca híbrida e ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} documentam filtragem por metadados; entre os frameworks RAG, ${RAGF.visualBuilder} documentam um construtor visual e ${RAGF.localLlm} documentam suporte a LLMs locais. Use a tabela comparativa abaixo e leia a análise de cada ferramenta antes de instalá-la.`,
+      `**O diretório da PromptQuorum reúne ${KR_TOTAL} ferramentas locais de conhecimento e recuperação em cinco tipos comparados separadamente: frameworks RAG, chat com documentos, bancos vetoriais, integrações com notas e busca local.** Escolha um tipo e compare suas ferramentas na tabela abaixo.`,
     quickAnswerTop: {
       en: {
         question: 'Qual ferramenta local de RAG ou chat com documentos devo usar?',
@@ -1573,13 +1902,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'Pontos principais', anchor: 'tldr' },
-      { label: 'Como comparamos', anchor: 'how-we-compared' },
+      { label: 'Projetos do GitHub sem atualização em 90 dias', anchor: 'quiet-projects' },
+      { label: 'Como a PromptQuorum comparou', anchor: 'how-we-compared' },
       { label: 'Tabela comparativa', anchor: 'comparison-table' },
       { label: 'Frameworks RAG: o que muda', anchor: 'rag-differences' },
       { label: 'Chat com documentos e PDFs: o que muda', anchor: 'doc-differences' },
       { label: 'Bancos de dados vetoriais: o que muda', anchor: 'vector-differences' },
       { label: 'Integrações com notas: o que muda', anchor: 'notes-differences' },
       { label: 'Busca e pesquisa locais: o que muda', anchor: 'search-differences' },
+      { label: 'O que a tabela não cobre: fundamentos da recuperação', anchor: 'beyond-table' },
+      { label: 'Licenças: leia o arquivo antes de supor «grátis»', anchor: 'licences' },
       { label: 'O que esta comparação não pode dizer', anchor: 'limitations' },
       { label: 'Perguntas frequentes', anchor: 'faq' },
       { label: 'Fontes', anchor: 'sources' },
@@ -1601,18 +1933,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           `${KR_TOTAL} ferramentas, cinco tipos: frameworks e pipelines de RAG (${KR_RAG_FRAMEWORKS}), apps de chat com documentos e PDFs (${KR_DOCUMENT_PDF_CHAT}), integrações com apps de notas (${KR_NOTES_INTEGRATIONS}), ferramentas locais de busca e pesquisa (${KR_LOCAL_SEARCH}) e bancos de dados vetoriais (${KR_VECTOR_DATABASES}). Várias ferramentas, como Onyx, Karakeep e Surf, pertencem a mais de um tipo e aparecem em cada um deles.`,
-          'A tabela é gerada a partir do registro de cada ferramenta e conferida com o README ou o site oficial; um traço significa "não informado na documentação", nunca "não".',
-          'O GitHub marca os repositórios do Flowise e do h2oGPT como arquivados (somente leitura) no momento da redação; consulte as análises deles para saber o estado atual antes de construir sobre eles.',
-          'O nome de cada ferramenta na tabela leva à sua própria análise no PromptQuorum, onde são tratados os passos de instalação e os limites.',
+          'A tabela é gerada a partir do registro de cada ferramenta, baseado no README ou no site oficial dela; um traço significa «não informado na documentação», e não «não».',
+          `Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura). ${QUIET_COUNT} ferramentas da tabela hospedadas no GitHub não mostram nenhuma atualização nos 90 dias anteriores a essa data e estão listadas na seção seguinte.`,
+          'Cada nome de ferramenta na tabela leva à sua própria análise na PromptQuorum, onde são tratados os passos de instalação e os limites.',
+          `Entre os bancos de dados vetoriais, ${VEC.hybridSearch} de ${KR_VECTOR_DATABASES} documentam busca híbrida e ${VEC.metadataFilter} de ${KR_VECTOR_DATABASES} filtragem por metadados; entre os frameworks RAG, ${RAGF.visualBuilder} documentam um construtor visual e ${RAGF.localLlm} suporte a LLMs locais.`,
         ],
+      },
+      quietProjects: {
+        id: 'quiet-projects',
+        title: 'Projetos do GitHub sem atualização em 90 dias',
+        content: `A PromptQuorum leu as páginas do GitHub destes projetos em 23 de dezembro de 2026. Cada data é a última versão publicada ou o último push de código registrado no diretório da PromptQuorum. Um projeto sem atualização desde então pode estar abandonado: confira o repositório antes de depender dele. ${QUIET_COUNT} ferramentas da tabela hospedadas no GitHub não têm nenhuma atualização registrada nos 90 dias anteriores a 23 de dezembro de 2026. Para este guia, a PromptQuorum não leu os registros de alterações nem as páginas de loja das ferramentas hospedadas em outros lugares.`,
+        items: QUIET('pt', 'arquivado no GitHub'),
       },
       howWeCompared: {
         id: 'how-we-compared',
-        title: 'Como comparamos',
+        title: 'Como a PromptQuorum comparou',
         content: [
-          'Os fatos de cada ferramenta — preço, licença, plataformas, requisitos de hardware e atributos específicos da categoria — são armazenados uma única vez, no registro da ferramenta no diretório. A tabela comparativa abaixo é gerada a partir desses registros, e a análise da própria ferramenta usa o mesmo registro, de modo que as duas não podem informar valores diferentes.',
-          'Os atributos específicos da categoria (por exemplo, suporte a LLMs locais ou busca híbrida) foram tirados do README ou do site oficial de cada projeto e conferidos com a redação exata de lá. Onde a documentação é omissa, a tabela mostra um traço em vez de adivinhar; onde uma afirmação vem com ressalva (apenas no roteiro de desenvolvimento, uma edição empresarial, um projeto complementar ou um plano pago), o atributo fica fora da tabela e é tratado na análise da ferramenta.',
-          'Somente ferramentas com análise própria no PromptQuorum estão na tabela. A comparação lista ferramentas que rodam no seu próprio hardware ou que você hospeda por conta própria; ela não as classifica, porque a certa depende da sua restrição.',
+          'Os dados de cada ferramenta — preço, licença, plataformas, requisitos de hardware e atributos específicos da categoria — são guardados uma única vez, no registro dessa ferramenta no diretório. A tabela comparativa abaixo é gerada a partir desses registros, e a análise da ferramenta se baseia no mesmo registro, de modo que ambas partem de uma única fonte de dados.',
+          'Os atributos específicos de cada categoria (por exemplo, suporte a LLMs locais ou busca híbrida) foram lidos no README ou no site oficial de cada projeto e seguem a redação exata de lá. Quando a documentação é omissa, a tabela mostra um traço em vez de adivinhar; quando uma afirmação tem ressalvas (apenas no roteiro de desenvolvimento, uma edição empresarial, um projeto complementar ou um plano pago), o atributo fica fora da tabela e é tratado na análise da ferramenta.',
+          'Somente ferramentas com análise própria na PromptQuorum constam na tabela. A comparação lista ferramentas que rodam no seu próprio hardware ou que você pode hospedar por conta própria; ela não as classifica em um ranking, porque a adequada depende da sua restrição.',
         ],
       },
       comparisonTable: {
@@ -1654,7 +1993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Implantação distribuída.** ${WITH('vector-databases', 'clustered', 'pt')} documentam implantação distribuída ou em cluster.`,
           `**Docker e auto-hospedagem.** ${WITH('vector-databases', 'dockerDeploy', 'pt')} documentam implantação com Docker ou auto-hospedada.`,
           `**Nuvem gerenciada.** ${WITH('vector-databases', 'managedCloud', 'pt')} documentam uma oferta de nuvem hospedada além da auto-hospedagem.`,
-          '**Licença.** Chroma, Milvus e Qdrant são Apache-2.0 e o núcleo do Weaviate é BSD-3-Clause, com alguns recursos restritos sob a própria Weaviate License — veja os detalhes na análise de cada ferramenta.',
+          '**Licença.** Segundo os arquivos de licença (lidos em 23 de dezembro de 2026), Chroma, Milvus e Qdrant são Apache-2.0; no Weaviate, o código-fonte fora do diretório «wl» é BSD-3-Clause e o código dentro dele está disponível apenas sob uma licença empresarial separada.',
         ],
       },
       notesDifferences: {
@@ -1677,14 +2016,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Citações.** ${WITH('local-search', 'citations', 'pt')} documentam a citação de fontes.`,
         ],
       },
+      beyondTable: {
+        id: 'beyond-table',
+        title: 'O que a tabela não cobre: fundamentos da recuperação',
+        items: [
+          '**Busca híbrida e fusão.** Segundo a documentação deles (lida em 23 de dezembro de 2026), o [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) combina uma busca vetorial com uma busca por palavras-chave (BM25F), o [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) descreve a fusão de resultados densos e esparsos com RRF ou DBSF, e o [Milvus](https://milvus.io/docs/multi-vector-search.md) descreve uma busca híbrida multivetorial com um ranker RRF ou ponderado. A PromptQuorum não comparou a qualidade dos resultados.',
+          '**Modelo de embeddings e idioma.** O modelo de embeddings é uma escolha separada da ferramenta. Segundo o [cartão do modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lido em 23 de dezembro de 2026), o modelo pode oferecer suporte a mais de 100 idiomas de trabalho e indica a licença MIT. A PromptQuorum não testou a qualidade da recuperação em português nem em outro idioma; verifique quais modelos de embeddings cada ferramenta permite usar.',
+          '**Divisão em trechos e análise de documentos.** A forma como uma ferramenta analisa os arquivos e os divide em trechos pode alterar o que é recuperado. Segundo o [README do RAGFlow](https://github.com/infiniflow/ragflow) (lido em 23 de dezembro de 2026), o RAGFlow oferece divisão em trechos baseada em modelos e uma visualização dessa divisão que permite intervenção humana. O atributo «Formatos de documento» da tabela lista apenas os formatos que um projeto documenta; a PromptQuorum não testou a qualidade da análise em digitalizações ou tabelas.',
+          '**Qualidade nos seus próprios documentos.** O [README do Ragas](https://github.com/explodinggradients/ragas) (lido em 23 de dezembro de 2026) descreve métricas objetivas e a geração de dados de teste para avaliar aplicações com LLM. A PromptQuorum não executou o Ragas nem qualquer outra avaliação nas ferramentas listadas. Um pequeno conjunto de perguntas montado a partir dos seus próprios documentos é uma forma de comparar dois candidatos antes de se decidir.',
+          '**Tráfego de rede.** «Local» descreve onde o modelo e o índice rodam, não quais conexões uma ferramenta faz. Consulte a documentação de cada ferramenta sobre downloads de modelos, telemetria, APIs hospedadas e o endereço de rede em que o servidor escuta. A PromptQuorum não mediu o tráfego de rede das ferramentas listadas.',
+        ],
+      },
+      licences: {
+        id: 'licences',
+        title: 'Licenças: leia o arquivo antes de supor «grátis»',
+        content: 'A PromptQuorum leu os arquivos LICENSE dos quatro projetos abaixo em 23 de dezembro de 2026. Isto não é aconselhamento jurídico; leia o arquivo completo antes de usar uma ferramenta comercialmente.',
+        items: [
+          '**Dify.** Segundo o [arquivo LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE), o Dify é licenciado sob «a modified version of the Apache License 2.0» com condições adicionais. O arquivo diz que é necessária uma licença comercial se você operar um ambiente multilocatário a partir do código-fonte sem autorização por escrito da Dify, ou se remover ou modificar o logotipo ou as informações de direitos autorais no frontend (usos que não envolvem o frontend ficam de fora).',
+          '**FastGPT.** Segundo o [arquivo LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE), o FastGPT é licenciado sob a Apache License 2.0 com condições adicionais: é necessária uma licença comercial do produtor se você operar, a partir do código-fonte e sem autorização por escrito, um serviço SaaS multilocatário semelhante ao FastGPT, ou se remover ou modificar o logotipo ou as informações de direitos autorais no console do FastGPT.',
+          '**Onyx.** Segundo o [arquivo LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), o conteúdo dos diretórios «ee» é licenciado sob a Onyx Enterprise License, e o conteúdo fora desses diretórios está disponível sob a licença «MIT Expat».',
+          '**Weaviate.** Segundo o [arquivo LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE), o código-fonte fora do diretório «wl» é licenciado sob a BSD-3-Clause, e o código dentro de «wl» está disponível apenas sob uma licença empresarial separada.',
+        ],
+      },
       limitations: {
         id: 'limitations',
         title: 'O que esta comparação não pode dizer',
         items: [
           'Ela compara capacidades documentadas, não qualidade. Não diz nada sobre a precisão das respostas, a velocidade da indexação ou o quanto uma ferramenta escala — o PromptQuorum não mediu isso nas ferramentas listadas.',
-          'Os traços são lacunas na documentação que consultamos, não constatações negativas. Algumas ferramentas podem oferecer um recurso que o README não menciona.',
-          'O estado do projeto importa: o GitHub marca os repositórios do Flowise e do h2oGPT como arquivados (somente leitura) no momento da redação, o que significa que não há mais desenvolvimento neles. Consulte a análise de cada ferramenta antes de escolhê-la para um novo projeto.',
-          'As ferramentas mudam rápido. A análise de cada ferramenta informa a versão em que foi conferida, e este guia é atualizado quando uma análise é atualizada.',
+          'Os traços são lacunas na documentação que a PromptQuorum leu, não constatações negativas. Algumas ferramentas podem oferecer um recurso que o README delas não menciona.',
+          'Segundo o GitHub (lido em 23 de dezembro de 2026), os repositórios do Flowise e do h2oGPT estão arquivados (somente leitura) e, por isso, não aceitam mais alterações. Consulte a análise de cada ferramenta antes de escolhê-la para um projeto novo.',
+          'As ferramentas mudam rápido. A análise de cada ferramenta informa a versão que cobre, e este guia é atualizado quando uma análise é atualizada.',
         ],
       },
       faq: {
@@ -1711,6 +2072,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Com que frequência esta comparação é atualizada?',
             a: 'Ela é atualizada duas vezes por ano e sempre que a análise de uma das ferramentas listadas é atualizada, porque a tabela é gerada a partir dos mesmos dados dessas análises.',
           },
+          {
+            q: 'Devo montar meu próprio pipeline RAG ou usar uma ferramenta pronta?',
+            a: 'Depende do que você precisa entregar. Um app de chat com documentos é uma aplicação pronta para fazer perguntas sobre os seus arquivos; um framework com um banco de dados vetorial é um caminho quando a recuperação precisa ser integrada ao seu próprio produto, e então você também assume a análise de documentos, a avaliação e a manutenção. A PromptQuorum não comparou o custo nem a qualidade de pipelines sob medida com os de ferramentas prontas; por isso, teste dois candidatos nos seus próprios documentos antes de se decidir.',
+          },
+          {
+            q: 'Quais destas ferramentas documentam grafos de conhecimento ou GraphRAG?',
+            a: 'Segundo os README (lidos em 23 de dezembro de 2026), o [cognee](https://github.com/topoteretes/cognee) descreve a transformação de documentos, código e conversas em um grafo de conhecimento hospedado por conta própria, e o [RAGFlow](https://github.com/infiniflow/ragflow) traz um recurso «Knowledge Compilation» que gera estruturas, incluindo grafos. O README do RAGFlow não usa a palavra GraphRAG. Nessa data, a PromptQuorum não encontrou um projeto GraphRAG específico entre as ferramentas com análise, e a tabela não compara recursos de grafo.',
+          },
+          {
+            q: 'Estas ferramentas funcionam com documentos em português?',
+            a: 'A tabela não informa, porque não tem um atributo de idioma. O suporte depende principalmente do modelo de embeddings e do LLM que você conecta, e não só da ferramenta. Segundo o [cartão do modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (lido em 23 de dezembro de 2026), esse modelo pode oferecer suporte a mais de 100 idiomas de trabalho; a PromptQuorum não testou a qualidade da recuperação em português nem em outro idioma. Consulte a documentação da ferramenta para saber quais modelos de embeddings ela aceita.',
+          },
         ],
       },
       sources: {
@@ -1719,7 +2092,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'O README ou o site oficial de cada ferramenta, listados na análise dela no PromptQuorum (com link a partir da tabela comparativa).',
           '[Diretório de apps de IA local do PromptQuorum](/pt/directory) — o registro a partir do qual cada linha da tabela é gerada.',
-          'Estado do repositório no GitHub (arquivado ou ativo) de cada projeto listado, conferido na redação deste guia.',
+          'Páginas do GitHub dos projetos listados hospedados no GitHub, lidas em 23 de dezembro de 2026.',
+          'Arquivos LICENSE de [Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) e [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE), lidos em 23 de dezembro de 2026.',
+          'Documentação sobre busca híbrida de [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) e [Milvus](https://milvus.io/docs/multi-vector-search.md), lida em 23 de dezembro de 2026.',
+          'Cartão do modelo [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) e README de [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee) e [Ragas](https://github.com/explodinggradients/ragas), lidos em 23 de dezembro de 2026.',
         ],
       },
       relatedReading: {
@@ -1729,6 +2105,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[Diretório de software local](/pt/directory) — navegue por todos os ${TOTAL_APP_COUNT} apps de IA local e filtre por categoria.`,
           '[Motores de inferência, runtimes e gateways locais comparados](/pt/power-local-llm/local-llm-run-serve-compared) — a mesma comparação para as ferramentas que executam os modelos.',
           '[Ferramentas locais de imagem, vídeo e visão comparadas](/pt/power-local-llm/local-llm-images-video-compared) — a mesma comparação para geração de imagens e modelos de visão.',
+          '[Melhores ferramentas RAG locais](/pt/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain e bancos de dados vetoriais em um só guia.',
+          '[AnythingLLM vs PrivateGPT vs Open WebUI](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — uma comparação direta de três ferramentas de chat com documentos.',
         ],
       },
     },
@@ -1741,7 +2119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-knowledge-retrieval-compared',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1774,16 +2152,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: 'مقارنة أدوات المعرفة والاسترجاع المحلية (2026): RAG ومحادثة المستندات وقواعد البيانات المتجهية والملاحظات والبحث',
     seoTitle: 'مقارنة أدوات RAG ومحادثة المستندات المحلية 2026',
     intro:
-      `تنقسم الأدوات التي تتيح لنموذج محلي العمل مع مستنداتك الخاصة إلى خمسة أنواع مختلفة — أطر RAG وخطوط المعالجة، وتطبيقات محادثة المستندات وملفات PDF، وقواعد البيانات المتجهية، وتكاملات تطبيقات الملاحظات، وأدوات البحث المحلي والاستقصاء — ولا توجد قائمة ميزات واحدة تقارن بينها بإنصاف. يقارن هذا الدليل ${KR_TOTAL} أداة مجانية أو بنموذج freemium أو مدفوعة، نوعًا بعد نوع، باستخدام جدول مقارنة مُولَّد من البيانات نفسها التي تعتمد عليها مراجعة PromptQuorum لكل أداة، ولذلك لا يمكن أن يتعارض الجدول مع المراجعات.`,
+      `تنقسم الأدوات التي تتيح لنموذج محلي العمل مع مستنداتك الخاصة إلى خمسة أنواع مختلفة — أطر RAG وخطوط المعالجة، وتطبيقات محادثة المستندات وملفات PDF، وقواعد البيانات المتجهية، وتكاملات تطبيقات الملاحظات، وأدوات البحث المحلي والاستقصاء — ولا توجد قائمة ميزات واحدة تقارن بينها بإنصاف. يقارن هذا الدليل ${KR_TOTAL} أداة مجانية ومجانية جزئيًا ومدفوعة، نوعًا بعد نوع، بجدول مقارنة يُولَّد من البيانات نفسها التي تعتمد عليها مراجعة PromptQuorum الخاصة بكل أداة، فيستند الجدول والمراجعات إلى مصدر بيانات واحد.`,
     metaDescription:
-      `قارن ${KR_TOTAL} أداة معرفة واسترجاع محلية: أطر RAG ومحادثة المستندات وقواعد البيانات المتجهية (Chroma وMilvus وQdrant وWeaviate) وإضافات الملاحظات والبحث. التراخيص ودعم النماذج المحلية وDocker وAPI من الوثائق الرسمية.`,
+      `قارن ${KR_TOTAL} أداة محلية من أطر RAG ومحادثة المستندات وقواعد البيانات المتجهية وإضافات الملاحظات والبحث حسب النوع: التراخيص وDocker وAPI والنماذج المحلية.`,
     twitterDescription:
       'أطر RAG وتطبيقات محادثة المستندات وقواعد البيانات المتجهية وإضافات الملاحظات وأدوات البحث المحلية، مقارنة حسب النوع — دعم النماذج المحلية وDocker وAPI والبحث الهجين — من الوثائق الرسمية.',
     audience:
@@ -1802,7 +2180,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**تنقسم أدوات المعرفة والاسترجاع المحلية الـ${KR_TOTAL} في دليل PromptQuorum إلى خمسة أنواع ينبغي مقارنتها كلًّا على حدة: أطر RAG وخطوط المعالجة (${KR_RAG_FRAMEWORKS} أداة)، وتطبيقات محادثة المستندات وملفات PDF (${KR_DOCUMENT_PDF_CHAT})، وتكاملات تطبيقات الملاحظات (${KR_NOTES_INTEGRATIONS})، وأدوات البحث المحلي والاستقصاء (${KR_LOCAL_SEARCH})، وقواعد البيانات المتجهية (${KR_VECTOR_DATABASES}).** ومن بين قواعد البيانات المتجهية، توثّق ${VEC.hybridSearch} من ${KR_VECTOR_DATABASES} البحث الهجين وتوثّق ${VEC.metadataFilter} من ${KR_VECTOR_DATABASES} التصفية حسب البيانات الوصفية؛ ومن بين أطر RAG، توثّق ${RAGF.visualBuilder} ${RAGF.visualBuilder > 10 ? 'أداة' : 'أدوات'} منشئًا مرئيًا وتوثّق ${RAGF.localLlm} دعم النماذج المحلية. استخدم جدول المقارنة أدناه، واقرأ مراجعة كل أداة قبل تثبيتها.`,
+      `**يضم دليل PromptQuorum ${KR_TOTAL} أداة محلية للمعرفة والاسترجاع في خمسة أنواع تحتاج كلٌّ منها إلى مقارنة منفصلة: أطر RAG، وتطبيقات محادثة المستندات، وقواعد البيانات المتجهية، وتكاملات الملاحظات، والبحث المحلي.** اختر النوع أولًا، ثم قارن أدوات هذا النوع في الجدول أدناه.`,
     quickAnswerTop: {
       en: {
         question: 'أي أداة RAG أو محادثة مستندات محلية ينبغي أن أستخدم؟',
@@ -1820,13 +2198,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: 'الخلاصة السريعة', anchor: 'tldr' },
-      { label: 'كيف أجرينا المقارنة', anchor: 'how-we-compared' },
+      { label: 'مشاريع GitHub بلا تحديث منذ 90 يومًا', anchor: 'quiet-projects' },
+      { label: 'طريقة مقارنة PromptQuorum', anchor: 'how-we-compared' },
       { label: 'جدول المقارنة', anchor: 'comparison-table' },
       { label: 'أطر RAG: ما الذي يختلف', anchor: 'rag-differences' },
       { label: 'محادثة المستندات وملفات PDF: ما الذي يختلف', anchor: 'doc-differences' },
       { label: 'قواعد البيانات المتجهية: ما الذي يختلف', anchor: 'vector-differences' },
       { label: 'تكاملات الملاحظات: ما الذي يختلف', anchor: 'notes-differences' },
       { label: 'البحث المحلي والاستقصاء: ما الذي يختلف', anchor: 'search-differences' },
+      { label: 'ما لا يغطيه الجدول: أساسيات الاسترجاع', anchor: 'beyond-table' },
+      { label: 'التراخيص: اقرأ الملف قبل افتراض أن الأداة «مجانية»', anchor: 'licences' },
       { label: 'ما لا تستطيع هذه المقارنة إخبارك به', anchor: 'limitations' },
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
       { label: 'المصادر', anchor: 'sources' },
@@ -1848,18 +2229,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           `${KR_TOTAL} أداة في خمسة أنواع: أطر RAG وخطوط المعالجة (${KR_RAG_FRAMEWORKS})، وتطبيقات محادثة المستندات وملفات PDF (${KR_DOCUMENT_PDF_CHAT})، وتكاملات تطبيقات الملاحظات (${KR_NOTES_INTEGRATIONS})، وأدوات البحث المحلي والاستقصاء (${KR_LOCAL_SEARCH})، وقواعد البيانات المتجهية (${KR_VECTOR_DATABASES}). وتنتمي أدوات عدة، مثل Onyx وKarakeep وSurf، إلى أكثر من نوع وتظهر في كل نوع منها.`,
-          'الجدول مُولَّد من سجل كل أداة ومراجَع مقابل ملف README أو الموقع الرسمي لها؛ والشرطة تعني «غير مذكور في الوثائق»، وليست «لا» أبدًا.',
-          'يُعلِّم GitHub مستودعَي Flowise وh2oGPT بأنهما مؤرشفان (للقراءة فقط) وقت كتابة هذا الدليل؛ راجع مراجعتيهما لمعرفة الوضع الحالي قبل البناء عليهما.',
-          'يرتبط اسم كل أداة في الجدول بمراجعة PromptQuorum الخاصة بها، وهناك تجد خطوات التثبيت والحدود.',
+          'يُولَّد الجدول من سجل كل أداة المبني على ملف README الرسمي أو موقعها؛ والشرطة تعني «غير مذكور في الوثائق» وليس «غير مدعوم».',
+          `بحسب GitHub (قُرئ في 23 ديسمبر 2026)، مستودعا Flowise وh2oGPT مؤرشفان (للقراءة فقط). ولا تُظهر ${QUIET_COUNT} أداة من أدوات الجدول المستضافة على GitHub أي تحديث خلال 90 يومًا قبل هذا التاريخ، وهي مدرجة في القسم التالي.`,
+          'كل اسم أداة في الجدول يرتبط بمراجعتها الخاصة في PromptQuorum، حيث تُشرح خطوات التثبيت والحدود.',
+          `من بين قواعد البيانات المتجهية، توثّق ${VEC.hybridSearch} من ${KR_VECTOR_DATABASES} البحث الهجين، وتوثّق ${VEC.metadataFilter} من ${KR_VECTOR_DATABASES} التصفية بالبيانات الوصفية؛ ومن بين أطر RAG، توثّق ${RAGF.visualBuilder} أداة بناء مرئية وتوثّق ${RAGF.localLlm} دعم النماذج المحلية.`,
         ],
+      },
+      quietProjects: {
+        id: 'quiet-projects',
+        title: 'مشاريع GitHub بلا تحديث منذ 90 يومًا',
+        content: `قرأت PromptQuorum صفحات GitHub لهذه المشاريع في 23 ديسمبر 2026. كل تاريخ هو آخر إصدار أو آخر دفع للشيفرة مسجَّل في دليل PromptQuorum. المشروع الذي لم يُحدَّث منذ ذلك التاريخ قد لا يكون مُصانًا، فتحقق من مستودعه بنفسك قبل الاعتماد عليه. لا تملك ${QUIET_COUNT} أداة من أدوات الجدول المستضافة على GitHub أي تحديث مسجَّل خلال 90 يومًا قبل 23 ديسمبر 2026. ولم تقرأ PromptQuorum سجلات التغييرات أو صفحات المتاجر للأدوات المستضافة في مكان آخر لأجل هذا الدليل.`,
+        items: QUIET('ar', 'مؤرشف على GitHub'),
       },
       howWeCompared: {
         id: 'how-we-compared',
-        title: 'كيف أجرينا المقارنة',
+        title: 'طريقة مقارنة PromptQuorum',
         content: [
-          'تُخزَّن حقائق كل أداة — السعر والرخصة والمنصات ومتطلبات العتاد والخصائص الخاصة بالفئة — مرة واحدة في سجلها ضمن الدليل. وجدول المقارنة أدناه مُولَّد من تلك السجلات، وتعتمد مراجعة الأداة نفسها على السجل ذاته، ولذلك لا يمكن أن يذكرا قيمتين مختلفتين.',
-          'أُخذت الخصائص الخاصة بالفئة (مثل دعم نماذج LLM المحلية أو البحث الهجين) من ملف README الرسمي لكل مشروع أو موقعه، وروجعت مقابل الصياغة الدقيقة هناك. وحيث تصمت الوثائق يعرض الجدول شرطة بدلًا من التخمين؛ وحيث يكون الادعاء مقيّدًا (خريطة طريق فقط، أو إصدار للمؤسسات، أو مشروع مرافق، أو خطة مدفوعة) تُستبعد الخاصية من الجدول وتُعالَج في مراجعة الأداة.',
-          'الأدوات التي لها مراجعة خاصة بها في PromptQuorum فقط هي التي يتضمنها الجدول. وتسرد المقارنة الأدوات التي تعمل على عتادك الخاص أو التي تستضيفها بنفسك؛ ولا ترتّبها، لأن الأداة المناسبة تعتمد على القيد الذي يهمك.',
+          'تُحفَظ حقائق كل أداة — السعر والترخيص والمنصات ومتطلبات العتاد والسمات الخاصة بفئتها — مرة واحدة في سجل الأداة بالدليل. يُولَّد جدول المقارنة أدناه من هذه السجلات، وتعتمد مراجعة الأداة على السجل نفسه، فيستند الاثنان إلى مصدر بيانات واحد.',
+          'قُرئت السمات الخاصة بكل فئة (مثل دعم النماذج المحلية أو البحث الهجين) من ملف README الرسمي لكل مشروع أو من موقعه، وتتبع صياغته الحرفية. وحين تسكت الوثائق يعرض الجدول شرطة بدل التخمين؛ وحين تكون العبارة مقيّدة (خارطة طريق فقط، أو إصدار للمؤسسات، أو مشروع مرافق، أو باقة مدفوعة) تُترك السمة خارج الجدول وتُعالَج في مراجعة الأداة.',
+          'لا يضم الجدول إلا الأدوات التي لها مراجعتها الخاصة في PromptQuorum. تسرد المقارنة أدوات تعمل على عتادك أو يمكنك استضافتها بنفسك، ولا ترتّبها، لأن الأداة المناسبة تعتمد على قيدك.',
         ],
       },
       comparisonTable: {
@@ -1901,7 +2289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**النشر الموزَّع.** توثّق ${WITH('vector-databases', 'clustered', 'ar')} النشر الموزَّع أو في عنقود.`,
           `**Docker والاستضافة الذاتية.** توثّق ${WITH('vector-databases', 'dockerDeploy', 'ar')} النشر عبر Docker أو الاستضافة الذاتية.`,
           `**السحابة المُدارة.** توثّق ${WITH('vector-databases', 'managedCloud', 'ar')} عرضًا سحابيًا مستضافًا إلى جانب الاستضافة الذاتية.`,
-          '**الرخصة.** Chroma وMilvus وQdrant بترخيص Apache-2.0، ونواة Weaviate بترخيص BSD-3-Clause مع بعض الميزات المقيَّدة تحت رخصة Weaviate الخاصة بها — راجع مراجعة كل أداة للتفاصيل.',
+          '**الترخيص.** بحسب ملفات الترخيص (قُرئت في 23 ديسمبر 2026)، تستخدم Chroma وMilvus وQdrant ترخيص Apache-2.0؛ أما في Weaviate فالشيفرة المصدرية خارج مجلد «wl» بترخيص BSD-3-Clause، والشيفرة داخله متاحة فقط بترخيص مؤسسي منفصل.',
         ],
       },
       notesDifferences: {
@@ -1924,14 +2312,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**الاستشهادات.** توثّق ${WITH('local-search', 'citations', 'ar')} الاستشهاد بالمصادر.`,
         ],
       },
+      beyondTable: {
+        id: 'beyond-table',
+        title: 'ما لا يغطيه الجدول: أساسيات الاسترجاع',
+        items: [
+          '**البحث الهجين ودمج النتائج.** بحسب وثائقها (قُرئت في 23 ديسمبر 2026)، تجمع [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) بين البحث المتجهي والبحث بالكلمات المفتاحية (BM25F)، وتصف [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) دمج النتائج الكثيفة والمتناثرة باستخدام RRF أو DBSF، وتصف [Milvus](https://milvus.io/docs/multi-vector-search.md) بحثًا هجينًا متعدد المتجهات باستخدام مُرتِّب RRF أو مُرتِّب موزون. لم تقارن PromptQuorum جودة نتائجها.',
+          '**نموذج التضمين واللغة.** نموذج التضمين اختيار منفصل عن الأداة. بحسب [بطاقة نموذج BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (قُرئت في 23 ديسمبر 2026)، يمكن للنموذج دعم أكثر من 100 لغة عمل، ويُذكر ترخيصه MIT. لم تختبر PromptQuorum جودة الاسترجاع بالعربية ولا بأي لغة أخرى؛ تحقق من نماذج التضمين التي تتيح الأداة استخدامها.',
+          '**التقطيع وتحليل المستندات.** قد تتغير النتائج المسترجعة بحسب طريقة تحليل الأداة للملفات وتقطيعها إلى أجزاء. بحسب [ملف README الخاص بـ RAGFlow](https://github.com/infiniflow/ragflow) (قُرئ في 23 ديسمبر 2026)، توفر RAGFlow تقطيعًا قائمًا على القوالب وعرضًا مرئيًا لتقطيع النص يتيح التدخل البشري. تسرد سمة «صيغ المستندات» في الجدول الصيغ التي يوثّقها المشروع فقط؛ ولم تختبر PromptQuorum جودة التحليل على المستندات الممسوحة ضوئيًا أو الجداول.',
+          '**الجودة على مستنداتك الخاصة.** يصف [ملف README الخاص بـ Ragas](https://github.com/explodinggradients/ragas) (قُرئ في 23 ديسمبر 2026) مقاييس موضوعية وتوليد بيانات اختبار لتقييم تطبيقات النماذج اللغوية. لم تشغّل PromptQuorum أداة Ragas ولا أي تقييم آخر على الأدوات المدرجة. ومجموعة صغيرة من الأسئلة من مستنداتك طريقة واحدة للمقارنة بين مرشحين قبل الحسم.',
+          '**حركة الشبكة.** «محلي» يصف مكان تشغيل النموذج والفهرس، لا الاتصالات التي تجريها الأداة. اقرأ وثائق كل أداة بشأن تنزيل النماذج والقياس عن بُعد وواجهات API المستضافة وعنوان الشبكة الذي يستمع إليه خادمها. لم تقِس PromptQuorum حركة الشبكة للأدوات المدرجة.',
+        ],
+      },
+      licences: {
+        id: 'licences',
+        title: 'التراخيص: اقرأ الملف قبل افتراض أن الأداة «مجانية»',
+        content: 'قرأت PromptQuorum ملفات LICENSE للمشاريع الأربعة أدناه في 23 ديسمبر 2026. هذه ليست استشارة قانونية؛ اقرأ الملف كاملًا قبل استخدام أي أداة تجاريًا.',
+        items: [
+          '**Dify.** بحسب [ملف LICENSE](https://github.com/langgenius/dify/blob/main/LICENSE)، تُرخَّص Dify بموجب «a modified version of the Apache License 2.0» مع شروط إضافية. ينص الملف على ضرورة الحصول على ترخيص تجاري إذا شغّلت بيئة متعددة المستأجرين من الشيفرة المصدرية دون إذن كتابي من Dify، أو إذا أزلت الشعار أو معلومات حقوق النشر في الواجهة الأمامية أو عدّلتها (الاستخدامات التي لا تشمل الواجهة الأمامية مستثناة).',
+          '**FastGPT.** بحسب [ملف LICENSE](https://github.com/labring/FastGPT/blob/main/LICENSE)، تُرخَّص FastGPT بموجب Apache License 2.0 مع شروط إضافية: يلزم ترخيص تجاري من الجهة المنتجة إذا شغّلت من الشيفرة المصدرية ودون إذن كتابي خدمة SaaS متعددة المستأجرين مشابهة لـ FastGPT، أو إذا أزلت الشعار أو معلومات حقوق النشر في لوحة تحكم FastGPT أو عدّلتها.',
+          '**Onyx.** بحسب [ملف LICENSE](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)، يخضع المحتوى الموجود تحت مجلدات «ee» لترخيص Onyx Enterprise License، ويتاح المحتوى خارج تلك المجلدات بترخيص «MIT Expat».',
+          '**Weaviate.** بحسب [ملف LICENSE](https://github.com/weaviate/weaviate/blob/main/LICENSE)، تخضع الشيفرة المصدرية خارج مجلد «wl» لترخيص BSD-3-Clause، أما الشيفرة داخل «wl» فمتاحة فقط بترخيص مؤسسي منفصل.',
+        ],
+      },
       limitations: {
         id: 'limitations',
         title: 'ما لا تستطيع هذه المقارنة إخبارك به',
         items: [
           'تقارن هذه المقارنة القدرات الموثّقة، لا الجودة. فهي لا تقول شيئًا عن دقة الإجابات أو سرعة الفهرسة أو مدى قدرة الأداة على التوسع — ولم تقس PromptQuorum هذه الجوانب للأدوات المدرجة.',
-          'الشرطات هي فجوات في الوثائق التي راجعناها، وليست نتائج سلبية. فقد تدعم بعض الأدوات ميزة لا يذكرها ملف README الخاص بها.',
-          'حالة المشروع مهمة: يُعلِّم GitHub مستودعَي Flowise وh2oGPT بأنهما مؤرشفان (للقراءة فقط) وقت الكتابة، أي لا تطوير إضافيًا هناك. راجع مراجعة كل أداة قبل اختيارها لمشروع جديد.',
-          'تتغير الأدوات بسرعة. وتذكر مراجعة كل أداة الإصدار الذي روجعت مقابله، ويُحدَّث هذا الدليل عند تحديث مراجعة.',
+          'الشرطات فجوات في الوثائق التي قرأتها PromptQuorum وليست نتائج سلبية. وقد تدعم بعض الأدوات ميزة لا يذكرها ملف README الخاص بها.',
+          'بحسب GitHub (قُرئ في 23 ديسمبر 2026)، مستودعا Flowise وh2oGPT مؤرشفان (للقراءة فقط)، فلا يقبلان تغييرات بعد الآن. راجع مراجعة كل أداة قبل اختيارها لمشروع جديد.',
+          'الأدوات تتغير بسرعة. تذكر مراجعة كل أداة الإصدار الذي تغطيه، ويُحدَّث هذا الدليل عند تحديث أي مراجعة.',
         ],
       },
       faq: {
@@ -1958,6 +2368,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'كم مرة تُحدَّث هذه المقارنة؟',
             a: 'تُحدَّث مرتين في السنة، وكلما حُدِّثت مراجعة إحدى الأدوات المدرجة، لأن الجدول مُولَّد من البيانات نفسها التي تعتمد عليها تلك المراجعات.',
           },
+          {
+            q: 'هل أبني خط RAG خاصًا بي أم أستخدم أداة جاهزة؟',
+            a: 'يعتمد ذلك على ما تحتاج إلى تسليمه. تطبيق محادثة المستندات تطبيق جاهز لطرح الأسئلة عن ملفاتك؛ أما الإطار مع قاعدة بيانات متجهية فهو طريق مناسب حين يجب دمج الاسترجاع في منتجك الخاص، وعندها تتولى أيضًا تحليل المستندات والتقييم والصيانة. لم تقارن PromptQuorum تكلفة الخطوط المخصصة أو جودتها بالأدوات الجاهزة، فاختبر مرشحَين على مستنداتك قبل الحسم.',
+          },
+          {
+            q: 'أي هذه الأدوات توثّق الرسوم المعرفية أو ميزات GraphRAG؟',
+            a: 'بحسب ملفات README الخاصة بها (قُرئت في 23 ديسمبر 2026)، تصف [cognee](https://github.com/topoteretes/cognee) تحويل المستندات والشيفرة والمحادثات إلى رسم معرفي مستضاف ذاتيًا، وتذكر [RAGFlow](https://github.com/infiniflow/ragflow) ميزة «Knowledge Compilation» التي تولّد بنى منها الرسوم. لا يستخدم ملف README الخاص بـ RAGFlow كلمة GraphRAG. ولم تجد PromptQuorum في ذلك التاريخ مشروع GraphRAG مخصصًا بين الأدوات التي لها مراجعات، ولا يقارن الجدول ميزات الرسوم.',
+          },
+          {
+            q: 'هل تعمل هذه الأدوات مع المستندات العربية؟',
+            a: 'لا يذكر الجدول ذلك لأنه لا يتضمن سمة للّغة. يعتمد الدعم أساسًا على نموذج التضمين والنموذج اللغوي اللذين تربطهما، لا على الأداة وحدها. بحسب [بطاقة نموذج BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (قُرئت في 23 ديسمبر 2026)، يمكن لهذا النموذج دعم أكثر من 100 لغة عمل؛ ولم تختبر PromptQuorum جودة الاسترجاع بالعربية ولا بأي لغة أخرى. راجع وثائق الأداة لمعرفة نماذج التضمين التي تقبلها.',
+          },
         ],
       },
       sources: {
@@ -1966,7 +2388,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'ملف README الرسمي لكل أداة أو موقعها، المذكور في مراجعة PromptQuorum الخاصة بتلك الأداة (مرتبط من جدول المقارنة).',
           '[دليل PromptQuorum لتطبيقات الذكاء الاصطناعي المحلية](/ar/directory) — السجل الذي يُولَّد منه كل صف في الجدول.',
-          'حالة مستودع GitHub (مؤرشف أو نشط) لكل مشروع مدرج، روجعت وقت كتابة هذا الدليل.',
+          'صفحات GitHub للمشاريع المدرجة المستضافة على GitHub، قُرئت في 23 ديسمبر 2026.',
+          'ملفات LICENSE لكل من [Dify](https://github.com/langgenius/dify/blob/main/LICENSE) و[FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE) و[Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE) و[Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)، قُرئت في 23 ديسمبر 2026.',
+          'وثائق البحث الهجين لدى [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid) و[Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/) و[Milvus](https://milvus.io/docs/multi-vector-search.md)، قُرئت في 23 ديسمبر 2026.',
+          'بطاقة نموذج [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) وملفات README الخاصة بـ [RAGFlow](https://github.com/infiniflow/ragflow) و[cognee](https://github.com/topoteretes/cognee) و[Ragas](https://github.com/explodinggradients/ragas)، قُرئت في 23 ديسمبر 2026.',
         ],
       },
       relatedReading: {
@@ -1976,6 +2401,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[دليل البرمجيات المحلية](/ar/directory) — تصفح ${TOTAL_APP_COUNT} تطبيق ذكاء اصطناعي محلي وصفِّها حسب الفئة.`,
           '[مقارنة محركات الاستدلال المحلية وبيئات التشغيل والبوابات](/ar/power-local-llm/local-llm-run-serve-compared) — المقارنة نفسها للأدوات التي تشغّل النماذج.',
           '[مقارنة أدوات الصور والفيديو والرؤية المحلية](/ar/power-local-llm/local-llm-images-video-compared) — المقارنة نفسها لتوليد الصور ونماذج الرؤية.',
+          '[أفضل أدوات RAG المحلية](/ar/local-llms/best-local-rag-tools) — Open WebUI وAnythingLLM وLlamaIndex وLangChain وقواعد البيانات المتجهية في دليل واحد.',
+          '[AnythingLLM مقابل PrivateGPT مقابل Open WebUI](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — مقارنة مباشرة بين ثلاث أدوات لمحادثة المستندات.',
         ],
       },
     },
@@ -1988,7 +2415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-knowledge-retrieval-compared',
       inLanguage: 'ar',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2021,16 +2448,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-09-20',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-03-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
     designSkin: 'hub',
     theme: 'RAG & Document Chat',
     title: '로컬 지식·검색 도구 비교(2026): RAG, 문서 채팅, 벡터 데이터베이스, 노트, 검색',
-    seoTitle: '로컬 RAG·문서 채팅·벡터 DB 비교 2026',
+    seoTitle: '로컬 RAG·문서 채팅·벡터 DB 도구 비교 2026',
     intro:
-      `로컬 모델이 내 문서를 다루게 해 주는 도구는 RAG 프레임워크와 파이프라인, 문서·PDF 채팅 앱, 벡터 데이터베이스, 노트 앱 통합, 로컬 검색·리서치 도구의 다섯 가지 종류로 나뉘며, 하나의 기능 목록으로는 이들을 공정하게 비교할 수 없습니다. 이 가이드는 무료, 프리미엄 및 유료 도구 ${KR_TOTAL}개를 종류별로 하나씩 비교하며, 비교표는 각 도구의 PromptQuorum 리뷰와 같은 데이터로 생성되므로 표와 리뷰가 서로 어긋날 수 없습니다.`,
+      `로컬 모델이 내 문서를 다루게 해 주는 도구는 RAG 프레임워크와 파이프라인, 문서·PDF 채팅 앱, 벡터 데이터베이스, 노트 앱 통합, 로컬 검색·리서치 도구의 다섯 가지 종류로 나뉘며, 하나의 기능 목록으로는 이들을 공정하게 비교할 수 없습니다. 이 가이드는 무료, 프리미엄 및 유료 도구 ${KR_TOTAL}개를 종류별로 하나씩 비교하며, 비교표는 각 도구의 PromptQuorum 리뷰와 같은 데이터로 생성되므로 표와 리뷰는 하나의 데이터 출처에 기반합니다.`,
     metaDescription:
-      `로컬 지식·검색 도구 ${KR_TOTAL}개 비교: RAG 프레임워크, 문서 채팅, 벡터 DB(Chroma, Milvus, Qdrant, Weaviate), 노트 플러그인, 검색. 라이선스, 로컬 LLM, Docker, API를 공식 문서 기준으로 정리했습니다.`,
+      `로컬 RAG 프레임워크, 문서 채팅 앱, 벡터 DB, 노트 플러그인, 검색 도구 ${KR_TOTAL}개를 종류별로 비교합니다. 라이선스, Docker, API, 로컬 LLM 지원을 정리했습니다.`,
     twitterDescription:
       '로컬 RAG 프레임워크, 문서 채팅 앱, 벡터 데이터베이스, 노트 플러그인, 검색 도구를 종류별로 비교했습니다. 로컬 LLM 지원, Docker, API, 하이브리드 검색을 공식 문서 기준으로 정리했습니다.',
     audience:
@@ -2049,7 +2476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     leadAnswerBlock:
-      `**PromptQuorum 디렉터리의 로컬 지식·검색 도구 ${KR_TOTAL}개는 따로 비교해야 하는 다섯 종류로 나뉩니다: RAG 프레임워크와 파이프라인(${KR_RAG_FRAMEWORKS}개), 문서·PDF 채팅 앱(${KR_DOCUMENT_PDF_CHAT}개), 노트 앱 통합(${KR_NOTES_INTEGRATIONS}개), 로컬 검색·리서치 도구(${KR_LOCAL_SEARCH}개), 벡터 데이터베이스(${KR_VECTOR_DATABASES}개).** 벡터 데이터베이스 ${KR_VECTOR_DATABASES}개 중 ${VEC.hybridSearch}개가 하이브리드 검색을, ${VEC.metadataFilter}개가 메타데이터 필터링을 문서에 명시하고 있으며, RAG 프레임워크 중에서는 ${RAGF.visualBuilder}개가 시각적 빌더를, ${RAGF.localLlm}개가 로컬 LLM 지원을 문서에 명시하고 있습니다. 아래 비교표를 활용하고, 설치하기 전에 각 도구의 리뷰를 읽어 보십시오.`,
+      `**PromptQuorum 디렉터리에는 따로 비교해야 하는 다섯 종류의 로컬 지식·검색 도구가 ${KR_TOTAL}개 있습니다. RAG 프레임워크, 문서 채팅 앱, 벡터 데이터베이스, 노트 연동, 로컬 검색입니다.** 먼저 종류를 고른 뒤, 아래 표에서 그 종류의 도구를 비교하세요.`,
     quickAnswerTop: {
       en: {
         question: '어떤 로컬 RAG 또는 문서 채팅 도구를 써야 합니까?',
@@ -2067,13 +2494,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     },
     toc: [
       { label: '핵심 내용', anchor: 'tldr' },
-      { label: '비교 방법', anchor: 'how-we-compared' },
+      { label: '90일간 업데이트가 없는 GitHub 프로젝트', anchor: 'quiet-projects' },
+      { label: 'PromptQuorum의 비교 방법', anchor: 'how-we-compared' },
       { label: '비교표', anchor: 'comparison-table' },
       { label: 'RAG 프레임워크: 차이점', anchor: 'rag-differences' },
       { label: '문서 및 PDF 채팅: 차이점', anchor: 'doc-differences' },
       { label: '벡터 데이터베이스: 차이점', anchor: 'vector-differences' },
       { label: '노트 통합: 차이점', anchor: 'notes-differences' },
       { label: '로컬 검색 및 리서치: 차이점', anchor: 'search-differences' },
+      { label: '표가 다루지 않는 것: 검색의 기초', anchor: 'beyond-table' },
+      { label: '라이선스: "무료"라고 단정하기 전에 파일을 읽으세요', anchor: 'licences' },
       { label: '이 비교가 알려 주지 못하는 것', anchor: 'limitations' },
       { label: '자주 묻는 질문', anchor: 'faq' },
       { label: '출처', anchor: 'sources' },
@@ -2095,18 +2525,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           `도구 ${KR_TOTAL}개, 다섯 종류: RAG 프레임워크와 파이프라인(${KR_RAG_FRAMEWORKS}개), 문서·PDF 채팅 앱(${KR_DOCUMENT_PDF_CHAT}개), 노트 앱 통합(${KR_NOTES_INTEGRATIONS}개), 로컬 검색·리서치 도구(${KR_LOCAL_SEARCH}개), 벡터 데이터베이스(${KR_VECTOR_DATABASES}개). Onyx, Karakeep, Surf처럼 여러 종류에 속하는 도구는 각 종류에 모두 나타납니다.`,
-          '표는 각 도구의 레코드로 생성되며 공식 README 또는 사이트와 대조해 확인했습니다. 대시는 문서에 명시되어 있지 않다는 뜻이며 절대 "아니오"를 뜻하지 않습니다.',
-          'GitHub는 작성 시점에 Flowise와 h2oGPT 저장소를 아카이브(읽기 전용)로 표시하고 있습니다. 이들을 기반으로 무언가를 만들기 전에 현재 상태는 각 리뷰에서 확인하십시오.',
-          '표의 모든 도구 이름은 해당 도구의 PromptQuorum 리뷰로 연결되며, 설치 방법과 한계는 그곳에서 다룹니다.',
+          `표는 각 도구의 레코드로 생성되며, 레코드는 공식 README 또는 사이트를 바탕으로 합니다. 대시는 '문서에 명시되지 않음'을 뜻하며 '지원 안 함'이 아닙니다.`,
+          `GitHub에 따르면(2026년 12월 23일에 읽은 내용) Flowise와 h2oGPT 저장소는 보관 처리되어 있습니다(읽기 전용). 표에서 GitHub에 호스팅된 ${QUIET_COUNT}개 도구는 이 날짜 이전 90일 동안 업데이트가 없으며, 다음 섹션에 나열했습니다.`,
+          '표의 모든 도구 이름은 PromptQuorum의 해당 도구 리뷰로 연결되며, 설치 방법과 한계는 리뷰에서 다룹니다.',
+          `벡터 데이터베이스는 ${KR_VECTOR_DATABASES}개 중 ${VEC.hybridSearch}개가 하이브리드 검색을, ${VEC.metadataFilter}개가 메타데이터 필터링을 문서에 명시합니다. RAG 프레임워크는 ${RAGF.visualBuilder}개가 비주얼 빌더를, ${RAGF.localLlm}개가 로컬 LLM 지원을 명시합니다.`,
         ],
+      },
+      quietProjects: {
+        id: 'quiet-projects',
+        title: '90일간 업데이트가 없는 GitHub 프로젝트',
+        content: `PromptQuorum은 2026년 12월 23일에 이 프로젝트들의 GitHub 페이지를 읽었습니다. 각 날짜는 PromptQuorum 디렉터리에 기록된 가장 최근 릴리스 또는 코드 푸시입니다. 그 이후 업데이트가 없는 프로젝트는 유지보수가 중단되었을 수 있으므로, 의존하기 전에 저장소를 직접 살펴보세요. 표에서 GitHub에 호스팅된 ${QUIET_COUNT}개 도구는 2026년 12월 23일 이전 90일 동안 기록된 업데이트가 없습니다. GitHub 이외에서 호스팅되는 도구의 변경 이력이나 스토어 페이지는 이 가이드를 위해 읽지 않았습니다.`,
+        items: QUIET('ko', 'GitHub에서 보관됨'),
       },
       howWeCompared: {
         id: 'how-we-compared',
-        title: '비교 방법',
+        title: 'PromptQuorum의 비교 방법',
         content: [
-          '각 도구의 사실 정보(가격, 라이선스, 플랫폼, 하드웨어 요구 사항, 종류별 속성)는 해당 도구의 디렉터리 레코드에 한 번만 저장됩니다. 아래 비교표는 이 레코드로 생성되고, 도구별 리뷰도 같은 레코드를 바탕으로 작성되므로 두 곳에서 서로 다른 값을 제시할 수 없습니다.',
-          '종류별 속성(예: 로컬 LLM 지원 또는 하이브리드 검색)은 각 프로젝트의 공식 README 또는 웹사이트에서 가져와 그곳의 정확한 표현과 대조해 확인했습니다. 문서에 언급이 없으면 추측하지 않고 표에 대시로 표시하며, 주장에 조건이 붙는 경우(로드맵에만 있음, 엔터프라이즈 에디션, 동반 프로젝트, 유료 플랜)에는 해당 속성을 표에서 제외하고 도구 리뷰에서 다룹니다.',
-          'PromptQuorum 자체 리뷰가 있는 도구만 표에 포함됩니다. 이 비교는 내 하드웨어에서 실행하거나 직접 셀프 호스팅하는 도구를 나열하며, 순위는 매기지 않습니다. 적합한 도구는 각자의 조건에 따라 달라지기 때문입니다.',
+          '각 도구의 사실 정보(가격, 라이선스, 플랫폼, 하드웨어 요구 사항, 종류별 속성)는 해당 도구의 디렉터리 레코드에 한 번만 저장됩니다. 아래 비교표는 이 레코드로 생성되고 도구 자체의 리뷰도 같은 레코드를 참조하므로, 둘은 하나의 데이터 출처에 기반합니다.',
+          '종류별 속성(예: 로컬 LLM 지원, 하이브리드 검색)은 각 프로젝트의 공식 README 또는 사이트에서 읽은 문구를 그대로 따릅니다. 문서에 언급이 없으면 표는 추측하지 않고 대시를 표시하며, 조건이 붙은 주장(로드맵에만 있음, 엔터프라이즈 에디션, 별도 프로젝트, 유료 플랜)은 표에서 빼고 해당 도구의 리뷰에서 다룹니다.',
+          '표에는 PromptQuorum에 자체 리뷰가 있는 도구만 포함됩니다. 이 비교는 내 하드웨어에서 실행하거나 직접 호스팅할 수 있는 도구를 나열할 뿐 순위를 매기지 않습니다. 알맞은 도구는 제약 조건에 따라 달라지기 때문입니다.',
         ],
       },
       comparisonTable: {
@@ -2148,7 +2585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**분산 배포.** 분산 또는 클러스터 배포를 문서에 명시한 도구: ${WITH('vector-databases', 'clustered', 'ko')}.`,
           `**Docker 및 셀프 호스팅.** Docker 또는 셀프 호스팅 배포를 문서에 명시한 도구: ${WITH('vector-databases', 'dockerDeploy', 'ko')}.`,
           `**관리형 클라우드.** 셀프 호스팅과 함께 호스팅 클라우드 서비스도 문서에 명시한 도구: ${WITH('vector-databases', 'managedCloud', 'ko')}.`,
-          '**라이선스.** Chroma, Milvus, Qdrant는 Apache-2.0이며 Weaviate의 코어는 BSD-3-Clause이고, 일부 제한 기능은 자체 Weaviate License를 따릅니다. 자세한 내용은 각 도구의 리뷰를 참고하십시오.',
+          `**라이선스.** 각 라이선스 파일(2026년 12월 23일에 읽은 내용)에 따르면 Chroma, Milvus, Qdrant는 Apache-2.0입니다. Weaviate는 'wl' 디렉터리 밖의 소스 코드가 BSD-3-Clause이고, 그 안의 코드는 별도의 엔터프라이즈 라이선스로만 제공됩니다.`,
         ],
       },
       notesDifferences: {
@@ -2171,14 +2608,36 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**출처 인용.** 출처 인용을 문서에 명시한 도구: ${WITH('local-search', 'citations', 'ko')}.`,
         ],
       },
+      beyondTable: {
+        id: 'beyond-table',
+        title: '표가 다루지 않는 것: 검색의 기초',
+        items: [
+          '**하이브리드 검색과 결과 융합.** 각 문서(2026년 12월 23일에 읽은 내용)에 따르면 [Weaviate](https://docs.weaviate.io/weaviate/search/hybrid)는 벡터 검색과 키워드(BM25F) 검색을 결합하고, [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/)는 밀집 결과와 희소 결과를 RRF 또는 DBSF로 융합하는 방법을 설명하며, [Milvus](https://milvus.io/docs/multi-vector-search.md)는 RRF 또는 가중 랭커를 쓰는 멀티 벡터 하이브리드 검색을 설명합니다. PromptQuorum은 결과 품질을 비교하지 않았습니다.',
+          '**임베딩 모델과 언어.** 임베딩 모델은 도구와 별개로 고르는 것입니다. [BAAI/bge-m3 모델 카드](https://huggingface.co/BAAI/bge-m3)(2026년 12월 23일에 읽은 내용)에 따르면 이 모델은 100개가 넘는 작업 언어를 지원할 수 있고 라이선스는 MIT입니다. PromptQuorum은 한국어를 포함한 어떤 언어에서도 검색 품질을 테스트하지 않았습니다. 각 도구가 어떤 임베딩 모델을 쓸 수 있는지 살펴보세요.',
+          `**청킹과 문서 파싱.** 도구가 파일을 어떻게 파싱해 청크로 나누는지에 따라 검색되는 내용이 달라질 수 있습니다. [RAGFlow README](https://github.com/infiniflow/ragflow)(2026년 12월 23일에 읽은 내용)에 따르면 RAGFlow는 템플릿 기반 청킹과 사람이 개입할 수 있는 텍스트 청킹 시각화를 제공합니다. 표의 '문서 형식' 속성은 프로젝트가 명시한 형식만 보여 주며, 스캔 문서나 표의 파싱 품질은 PromptQuorum이 테스트하지 않았습니다.`,
+          '**내 문서에서의 품질.** [Ragas README](https://github.com/explodinggradients/ragas)(2026년 12월 23일에 읽은 내용)는 LLM 애플리케이션을 평가하기 위한 객관적 지표와 테스트 데이터 생성을 설명합니다. PromptQuorum은 나열된 도구에 대해 Ragas나 다른 평가를 실행하지 않았습니다. 내 문서로 만든 작은 질문 세트는 두 후보를 정하기 전에 비교하는 한 가지 방법입니다.',
+          `**네트워크 트래픽.** '로컬'은 모델과 인덱스가 실행되는 위치를 뜻하며, 도구가 어떤 연결을 만드는지를 뜻하지 않습니다. 모델 다운로드, 텔레메트리, 호스팅 API, 서버가 대기하는 네트워크 주소는 각 도구의 문서를 읽어 보세요. PromptQuorum은 나열된 도구의 네트워크 트래픽을 측정하지 않았습니다.`,
+        ],
+      },
+      licences: {
+        id: 'licences',
+        title: '라이선스: "무료"라고 단정하기 전에 파일을 읽으세요',
+        content: 'PromptQuorum은 2026년 12월 23일에 아래 네 프로젝트의 LICENSE 파일을 읽었습니다. 법률 자문이 아닙니다. 상업적으로 사용하기 전에 파일 전체를 읽으세요.',
+        items: [
+          `**Dify.** [LICENSE 파일](https://github.com/langgenius/dify/blob/main/LICENSE)에 따르면 Dify는 추가 조건이 붙은 'a modified version of the Apache License 2.0'로 제공됩니다. 파일에는 Dify의 서면 허가 없이 소스 코드로 멀티 테넌트 환경을 운영하거나 프런트엔드의 로고 또는 저작권 표시를 제거·수정하려면 상업용 라이선스가 필요하다고 적혀 있습니다(프런트엔드를 쓰지 않는 사용은 제외).`,
+          '**FastGPT.** [LICENSE 파일](https://github.com/labring/FastGPT/blob/main/LICENSE)에 따르면 FastGPT는 추가 조건이 붙은 Apache License 2.0로 제공됩니다. 서면 허가 없이 소스 코드로 FastGPT와 유사한 멀티 테넌트 SaaS를 운영하거나 FastGPT 콘솔의 로고 또는 저작권 표시를 제거·수정하려면 제작사의 상업용 라이선스가 필요합니다.',
+          `**Onyx.** [LICENSE 파일](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE)에 따르면 'ee' 디렉터리의 콘텐츠는 Onyx Enterprise License를 따르고, 그 밖의 콘텐츠는 'MIT Expat' 라이선스로 제공됩니다.`,
+          `**Weaviate.** [LICENSE 파일](https://github.com/weaviate/weaviate/blob/main/LICENSE)에 따르면 'wl' 디렉터리 밖의 소스 코드는 BSD-3-Clause 라이선스이고, 'wl' 안의 코드는 별도의 엔터프라이즈 라이선스로만 제공됩니다.`,
+        ],
+      },
       limitations: {
         id: 'limitations',
         title: '이 비교가 알려 주지 못하는 것',
         items: [
           '이 비교는 품질이 아니라 문서에 명시된 기능을 비교합니다. 답변이 얼마나 정확한지, 인덱싱이 얼마나 빠른지, 도구가 얼마나 잘 확장되는지는 알려 주지 않으며, PromptQuorum은 나열된 도구에 대해 이를 측정하지 않았습니다.',
-          '대시는 우리가 확인한 문서의 공백일 뿐 부정적인 결론이 아닙니다. 일부 도구는 README에 언급되지 않은 기능을 지원할 수 있습니다.',
-          '프로젝트 상태도 중요합니다. GitHub는 작성 시점에 Flowise와 h2oGPT 저장소를 아카이브(읽기 전용)로 표시하고 있으며, 이는 해당 저장소에서 더 이상 개발이 진행되지 않는다는 뜻입니다. 새 프로젝트에 선택하기 전에 각 도구의 리뷰를 확인하십시오.',
-          '도구는 빠르게 바뀝니다. 각 도구의 리뷰에는 확인한 버전이 명시되어 있으며, 이 가이드는 리뷰가 갱신될 때 함께 갱신됩니다.',
+          '대시는 PromptQuorum이 읽은 문서에 기록이 없다는 뜻이며, 부정적인 결과가 아닙니다. README에 언급이 없어도 해당 기능을 지원하는 도구가 있을 수 있습니다.',
+          'GitHub에 따르면(2026년 12월 23일에 읽은 내용) Flowise와 h2oGPT 저장소는 보관 처리되어(읽기 전용) 더 이상 변경을 받지 않습니다. 새 프로젝트에 고르기 전에 각 도구의 리뷰를 살펴보세요.',
+          '도구는 빠르게 바뀝니다. 각 도구의 리뷰에는 다루는 버전이 적혀 있으며, 이 가이드는 리뷰가 갱신될 때 함께 갱신됩니다.',
         ],
       },
       faq: {
@@ -2191,7 +2650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '비교표의 대시는 무엇을 뜻합니까?',
-            a: '프로젝트 자체 문서에 해당 속성이 명시되어 있지 않다는 뜻입니다. 기능이 없다는 뜻이 아니므로, 도구의 리뷰나 저장소를 확인하십시오.',
+            a: '프로젝트 자체 문서에 해당 속성이 명시되어 있지 않다는 뜻입니다. 기능이 없다는 뜻이 아니므로, 도구의 리뷰나 저장소를 살펴보세요.',
           },
           {
             q: '왜 하나의 도구가 여러 번 나타납니까?',
@@ -2205,6 +2664,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '이 비교는 얼마나 자주 갱신됩니까?',
             a: '표가 각 도구 리뷰와 같은 데이터로 생성되기 때문에, 1년에 두 번, 그리고 나열된 도구의 리뷰가 갱신될 때마다 함께 갱신됩니다.',
           },
+          {
+            q: 'RAG 파이프라인을 직접 만들어야 하나요, 아니면 완성된 도구를 써야 하나요?',
+            a: '무엇을 만들어야 하는지에 따라 다릅니다. 문서 채팅 앱은 파일에 대해 질문할 수 있는 완성된 앱이고, 프레임워크와 벡터 데이터베이스 조합은 검색을 내 제품에 넣어야 할 때 쓰는 방법이며 이 경우 파싱, 평가, 유지보수도 직접 맡게 됩니다. PromptQuorum은 직접 만든 파이프라인과 완성된 도구의 비용이나 품질을 비교하지 않았습니다. 정하기 전에 내 문서로 후보 두 개를 시험해 보세요.',
+          },
+          {
+            q: '이 도구 중 지식 그래프나 GraphRAG 기능을 문서에 명시한 것은 무엇인가요?',
+            a: `각 README(2026년 12월 23일에 읽은 내용)에 따르면 [cognee](https://github.com/topoteretes/cognee)는 문서, 코드, 대화를 직접 호스팅하는 지식 그래프로 바꾸는 기능을 설명하고, [RAGFlow](https://github.com/infiniflow/ragflow)는 그래프 같은 구조를 생성하는 'Knowledge Compilation' 기능을 나열합니다. RAGFlow README는 GraphRAG라는 단어를 쓰지 않습니다. PromptQuorum은 그 날짜 기준으로 리뷰한 도구 중에서 GraphRAG 전용 프로젝트를 찾지 못했으며, 표는 그래프 기능을 비교하지 않습니다.`,
+          },
+          {
+            q: '이 도구들은 한국어 문서에서도 작동하나요?',
+            a: '표에는 언어 속성이 없어서 명시되어 있지 않습니다. 지원 여부는 도구 자체보다 연결하는 임베딩 모델과 LLM에 크게 좌우됩니다. [BAAI/bge-m3 모델 카드](https://huggingface.co/BAAI/bge-m3)(2026년 12월 23일에 읽은 내용)에 따르면 이 모델은 100개가 넘는 작업 언어를 지원할 수 있습니다. PromptQuorum은 한국어를 포함한 어떤 언어에서도 검색 품질을 테스트하지 않았습니다. 어떤 임베딩 모델을 쓸 수 있는지는 도구의 문서에서 살펴보세요.',
+          },
         ],
       },
       sources: {
@@ -2213,7 +2684,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '각 도구의 공식 README 또는 웹사이트. 해당 도구의 PromptQuorum 리뷰(비교표에서 연결됨)에 정리되어 있습니다.',
           '[PromptQuorum 로컬 AI 앱 디렉터리](/ko/directory) — 표의 각 행이 생성되는 기반 레코드입니다.',
-          '나열된 각 프로젝트의 GitHub 저장소 상태(아카이브 또는 활성). 이 가이드를 작성할 때 확인했습니다.',
+          '나열된 GitHub 호스팅 프로젝트의 GitHub 페이지(2026년 12월 23일에 읽은 내용).',
+          '[Dify](https://github.com/langgenius/dify/blob/main/LICENSE), [FastGPT](https://github.com/labring/FastGPT/blob/main/LICENSE), [Onyx](https://github.com/onyx-dot-app/onyx/blob/main/LICENSE), [Weaviate](https://github.com/weaviate/weaviate/blob/main/LICENSE)의 LICENSE 파일(2026년 12월 23일에 읽은 내용).',
+          '[Weaviate](https://docs.weaviate.io/weaviate/search/hybrid), [Qdrant](https://qdrant.tech/documentation/concepts/hybrid-queries/), [Milvus](https://milvus.io/docs/multi-vector-search.md)의 하이브리드 검색 문서(2026년 12월 23일에 읽은 내용).',
+          '[BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) 모델 카드와 [RAGFlow](https://github.com/infiniflow/ragflow), [cognee](https://github.com/topoteretes/cognee), [Ragas](https://github.com/explodinggradients/ragas)의 README(2026년 12월 23일에 읽은 내용).',
         ],
       },
       relatedReading: {
@@ -2223,6 +2697,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[로컬 소프트웨어 디렉터리](/ko/directory) — ${TOTAL_APP_COUNT}개의 로컬 AI 앱을 둘러보고 카테고리별로 필터링할 수 있습니다.`,
           '[로컬 추론 엔진, 런타임, 게이트웨이 비교](/ko/power-local-llm/local-llm-run-serve-compared) — 모델을 실행하는 도구에 대한 같은 방식의 비교입니다.',
           '[로컬 이미지, 영상, 비전 도구 비교](/ko/power-local-llm/local-llm-images-video-compared) — 이미지 생성과 비전 모델에 대한 같은 방식의 비교입니다.',
+          '[로컬 RAG 도구 추천](/ko/local-llms/best-local-rag-tools) — Open WebUI, AnythingLLM, LlamaIndex, LangChain, 벡터 데이터베이스를 한 가이드에 담았습니다.',
+          '[AnythingLLM vs PrivateGPT vs Open WebUI](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 세 가지 문서 채팅 도구의 직접 비교입니다.',
         ],
       },
     },
@@ -2235,7 +2711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/local-llm-knowledge-retrieval-compared',
       inLanguage: 'ko',
       datePublished: '2026-09-20',
-      dateModified: '2026-11-20',
+      dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
