@@ -130560,10 +130560,15 @@
       {
         "field": "zh.metaDescription",
         "old": "Page Assist是免费、MIT许可的浏览器扩展，支持Chrome、Firefox和Edge，可通过Ollama与本地AI模型对话。含安装链接、使用方法及2026评测。",
-        "new": "Page Assist是免费、MIT许可的浏览器扩展，支持Chrome、Firefox和Edge，可通过Ollama与本地AI模型对话。含安装链接、使用方法及2026点评。"
+        "new": "Page Assist是免费、MIT许可的浏览器扩展，支持Chrome、Firefox和Edge，可通过Ollama与本地AI模型对话。含安装链接及2026点评。"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Page Assistの使い方を解説。Chrome・Firefox・Edge対応の無料MIT拡張機能で、Ollamaなどのローカルモデルとチャット。インストール手順と2026年レビュー。",
+        "new": "Page Assistの2026年レビュー。Chrome・Firefox・Edge対応の無料MIT拡張機能で、Ollamaなどのローカルモデルとチャット。インストールリンク付き。"
       }
     ],
-    "reason": "Refresh: FR title/seoTitle/meta from Test to Avis, ZH from 评测 to 点评 (non-tested page), DE/FR keyword fix, Firefox keyword added (GSC: firefox page assist top EN query), JA 使い方 kept; DE/FR/ZH/AR heroes regenerated",
+    "reason": "Refresh: FR title/seoTitle/meta from Test to Avis, ZH from 评测 to 点评 (non-tested page), DE/FR keyword fix, Firefox keyword added (GSC: firefox page assist top EN query), JA/ZH meta usage wording dropped (not in EN); DE/FR/ZH/AR heroes regenerated",
     "queries": [
       "firefox page assist",
       "chrome page assist",
