@@ -200,6 +200,10 @@
     "src/lib/power-local-llm/articles/firecrawl-review.ts": {
       "reason": "All dollar amounts are Firecrawl hosted-plan prices that Firecrawl bills in USD only (pricing page states 'Prices in USD'): Free, Hobby, Standard, Growth, Scale and pay-as-you-go steps. No hardware, shop or retail prices appear.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/local-multimodal-pipeline-voice-vision-text.ts": {
+      "reason": "All dollar amounts are USD figures set by US vendors or agencies: OpenAI API list prices per million tokens (GPT-5.5 and realtime models) and the US Energy Information Administration average residential electricity price used for the example power costs; no hardware or retail prices remain on the page.",
+      "date": "2026-12-23"
     }
   }
 }
