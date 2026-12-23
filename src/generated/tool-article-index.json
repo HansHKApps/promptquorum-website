@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 487,
+    "totalCount": 490,
     "capped": true
   },
   "llama.cpp": {
@@ -129,6 +129,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "zeroclaw-review",
+        "title": "ZeroClaw Review: Personal AI Agent Runtime with Local Model Support",
+        "url": "/power-local-llm/zeroclaw-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "arden-review",
         "title": "Arden Review: Open-Source Personal AI Assistant for Apple Silicon Macs",
         "url": "/power-local-llm/arden-review",
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "idefics-review",
-        "title": "Idefics Review: HuggingFace's Open Vision-Language Models, Compared from the Model Cards",
-        "url": "/power-local-llm/idefics-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
       }
     ],
-    "totalCount": 235,
+    "totalCount": 237,
     "capped": true
   },
   "vLLM": {
@@ -194,6 +194,14 @@
         "slug": "local-ai-agents-business-workflows-eu-compliance",
         "title": "Local AI Agents for Business Workflows: GDPR and EU AI Act Guide (2026)",
         "url": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "zeroclaw-review",
+        "title": "ZeroClaw Review: Personal AI Agent Runtime with Local Model Support",
+        "url": "/power-local-llm/zeroclaw-review",
         "dateModified": "2026-12-23",
         "tier": "about"
       },
@@ -244,17 +252,9 @@
         "url": "/local-llms/local-ai-engines-compared",
         "dateModified": "2026-12-19",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llms-customer-support-call-centers-enterprise",
-        "title": "Best Local LLMs for Customer Support & Call Centers (2026)",
-        "url": "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
-        "dateModified": "2026-12-19",
-        "tier": "about"
       }
     ],
-    "totalCount": 131,
+    "totalCount": 133,
     "capped": true
   },
   "LocalAI": {
@@ -265,6 +265,14 @@
         "title": "LocalAI Explained: The Self-Hosted OpenAI API Alternative (2026)",
         "url": "/power-local-llm/localai-explained",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "onlyoffice-docs-review",
+        "title": "ONLYOFFICE Docs Review: Self-Hosted Office Editors and Their Local AI Connection",
+        "url": "/power-local-llm/onlyoffice-docs-review",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -330,17 +338,9 @@
         "url": "/power-local-llm/litellm-review",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "locally-uncensored-review",
-        "title": "Locally Uncensored Review: Local Chat, Image, and Video in One App",
-        "url": "/power-local-llm/locally-uncensored-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
-    "totalCount": 28,
+    "totalCount": 29,
     "capped": true
   },
   "TensorRT-LLM": {
@@ -590,15 +590,15 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "soc2-iso27001-self-hosted-llm-compliance",
-        "title": "SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments (2026)",
-        "url": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
-        "dateModified": "2026-12-20",
+        "cluster": "power-local-llm",
+        "slug": "olares-review",
+        "title": "Olares Review: Open-Source Personal Cloud OS for Local AI Agents",
+        "url": "/power-local-llm/olares-review",
+        "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 21,
+    "totalCount": 23,
     "capped": true
   },
   "ExLlamaV2": {
@@ -932,23 +932,23 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
-        "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-22",
+        "cluster": "power-local-llm",
+        "slug": "onlyoffice-docs-review",
+        "title": "ONLYOFFICE Docs Review: Self-Hosted Office Editors and Their Local AI Connection",
+        "url": "/power-local-llm/onlyoffice-docs-review",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
-        "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-22",
+        "slug": "zeroclaw-review",
+        "title": "ZeroClaw Review: Personal AI Agent Runtime with Local Model Support",
+        "url": "/power-local-llm/zeroclaw-review",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
-    "totalCount": 233,
+    "totalCount": 235,
     "capped": true
   },
   "Atomic Chat": {
@@ -5269,14 +5269,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "skales-review",
-        "title": "Skales Review: AI Agent App With Your Own Key or Local Models",
-        "url": "/power-local-llm/skales-review",
-        "dateModified": "2026-12-19",
+        "slug": "olares-review",
+        "title": "Olares Review: Open-Source Personal Cloud OS for Local AI Agents",
+        "url": "/power-local-llm/olares-review",
+        "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 23,
+    "totalCount": 24,
     "capped": true
   },
   "OpenHuman": {
@@ -5696,7 +5696,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 268,
+    "totalCount": 269,
     "capped": true
   },
   "Piper TTS": {
@@ -10775,6 +10775,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "olares-review",
+        "title": "Olares Review: Open-Source Personal Cloud OS for Local AI Agents",
+        "url": "/power-local-llm/olares-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "basalt-review",
         "title": "Basalt Review: Local AI Engine for Nvidia Blackwell",
         "url": "/power-local-llm/basalt-review",
@@ -10782,7 +10790,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Basalt": {
@@ -10818,9 +10826,17 @@
         "url": "/power-local-llm/local-llm-run-serve-compared",
         "dateModified": "2026-12-12",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "olares-review",
+        "title": "Olares Review: Open-Source Personal Cloud OS for Local AI Agents",
+        "url": "/power-local-llm/olares-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Splash": {
@@ -14267,6 +14283,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "olares-review",
+        "title": "Olares Review: Open-Source Personal Cloud OS for Local AI Agents",
+        "url": "/power-local-llm/olares-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "smart-second-brain-review",
         "title": "Smart Second Brain Review: Free Obsidian Plugin With Search, Topic Graph and a Local or Cloud AI Agent",
         "url": "/power-local-llm/smart-second-brain-review",
@@ -14320,17 +14344,9 @@
         "url": "/power-local-llm/little-coder-review",
         "dateModified": "2026-12-14",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-ai-code-review-vs-coderabbit-2026",
-        "title": "Local AI Code Review vs. CodeRabbit: Is DIY Worth It?",
-        "url": "/local-llms/local-ai-code-review-vs-coderabbit",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "WebBrain": {
@@ -21571,6 +21587,56 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "ZeroClaw": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "zeroclaw-review",
+        "title": "ZeroClaw Review: Personal AI Agent Runtime with Local Model Support",
+        "url": "/power-local-llm/zeroclaw-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Olares": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "olares-review",
+        "title": "Olares Review: Open-Source Personal Cloud OS for Local AI Agents",
+        "url": "/power-local-llm/olares-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "olares-one-local-ai-review",
+        "title": "Olares One Review: Compact RTX 5090 Mobile AI Desktop for Local LLMs",
+        "url": "/power-local-llm/olares-one-local-ai-review",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "ONLYOFFICE Docs": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "onlyoffice-docs-review",
+        "title": "ONLYOFFICE Docs Review: Self-Hosted Office Editors and Their Local AI Connection",
+        "url": "/power-local-llm/onlyoffice-docs-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Agenvoy": {
