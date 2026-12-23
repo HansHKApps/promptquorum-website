@@ -208,7 +208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Unverified: the maker\'s country. A funding manifest in the repository (funding.json) describes the developer as based in Tokyo, but no privacy policy, terms, imprint, about or contact page read on 23 December 2026 names a country, so the directory shows no HQ flag.',
           'Unverified: any link between this project and the company behind draw.io. The README only says the app ships its own copy of draw.io.',
           'Unverified: diagram quality, speed and cost per model. PromptQuorum has not tested the app, and the maker\'s own measurements were not reviewed.',
-          'Unverified: installer signing. The maker\'s release workflow submits the Windows installer to SignPath for signing and publishes the macOS and Linux builds without that step. PromptQuorum did not download an installer to check a signature.',
+          'Unverified: installer signing. The maker\'s release workflow submits the Windows installer to SignPath for signing and publishes the macOS and Linux builds without that step. The v0.5.2 release notes also say the app is not code-signed on macOS. PromptQuorum did not download an installer to check a signature.',
         ],
       },
       vsAlternatives: {
@@ -241,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I run it offline or on an intranet?',
-            a: 'Yes, with self-hosting. The docs say the app ships its own copy of draw.io, so the browser does not contact embed.diagrams.net, but the build needs internet access once to download draw.io. Per the README, the MCP package also ships its editor, so its preview works offline. Inserting images by web address from other sites has a documented limit in exports.',
+            a: 'Yes, per the docs, with self-hosting. The docs say the app ships its own copy of draw.io, so the browser does not contact embed.diagrams.net, but the build needs internet access once to download draw.io. Per the README, the MCP package also ships its editor, so its preview works offline. Inserting images by web address from other sites has a documented limit in exports.',
           },
           {
             q: 'How do AI coding agents use it?',
@@ -283,7 +283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — optional Langfuse tracing note, read on 23 December 2026.',
           '[Release workflow](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — desktop build and signing steps, read on 23 December 2026.',
           '[funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — maker\'s funding manifest naming the developer\'s city, read on 23 December 2026.',
-          '[SignPath Foundation project page](https://signpath.org/projects/next-ai-draw-io) — listing of the project for Windows code signing, read on 23 December 2026.',
+          '[SignPath Foundation project page](https://signpath.org/projects/next-ai-draw-io) — project listing on the SignPath Foundation site, the signing service named in the release workflow, read on 23 December 2026.',
           '[draw.io MCP server documentation](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — hosted and self-hosted official MCP server, read on 23 December 2026.',
           '[draw.io AI model documentation](https://www.drawio.com/docs/manual/generate/ai-models/) — built-in Generate models, own keys and data sent, read on 23 December 2026.',
           '[x-cmd page](https://www.x-cmd.com/install/next-ai-draw-io/) — third-party comment on output review, copyright and MCP access, read on 23 December 2026.',
@@ -314,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Next AI Draw.io ist eine Open-Source-App, in der Sie ein Diagramm im Chat beschreiben und eine KI es auf einer bearbeitbaren draw.io-Fläche zeichnet. Sie läuft im Browser, als Desktop-App oder als MCP-Server, und KI-Anbieter und Modell wählen Sie selbst. Diese Rezension stützt sich auf die Seite des Entwicklers, das GitHub-Repository und die Releases, gelesen am 23. Dezember 2026. PromptQuorum hat die App nicht selbst getestet.',
     metaDescription:
-      'Next AI Draw.io zeichnet bearbeitbare draw.io-Diagramme per KI aus dem Chat. Apache-2.0, Web, Desktop, MCP, Unterschied zum draw.io-MCP. Datenschutz.',
+      'Next AI Draw.io zeichnet bearbeitbare draw.io-Diagramme per KI aus dem Chat. Apache-2.0, Web, Desktop, MCP, Unterschied zum draw.io-MCP.',
     twitterDescription:
       'Next AI Draw.io zeichnet bearbeitbare draw.io-Diagramme aus einem Chat-Prompt mit dem KI-Modell Ihrer Wahl. Apache-2.0, Web, Desktop und MCP; von PromptQuorum nicht getestet.',
     audience:
@@ -498,7 +498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nicht überprüft: das Land des Entwicklers. Ein Finanzierungsmanifest im Repository (funding.json) beschreibt den Entwickler als in Tokio ansässig, aber keine am 23. Dezember 2026 gelesene Datenschutzerklärung, Nutzungsbedingungen-, Impressums-, Über- oder Kontaktseite nennt ein Land, daher zeigt das Verzeichnis keine Länderflagge.',
           'Nicht überprüft: jede Verbindung zwischen diesem Projekt und dem Unternehmen hinter draw.io. Das README sagt nur, die App bringe eine eigene Kopie von draw.io mit.',
           'Nicht überprüft: Diagrammqualität, Geschwindigkeit und Kosten je Modell. PromptQuorum hat die App nicht getestet, und die eigenen Messungen des Entwicklers wurden nicht geprüft.',
-          'Nicht überprüft: die Signierung der Installationsprogramme. Der Release-Workflow des Entwicklers reicht das Windows-Installationsprogramm bei SignPath zur Signierung ein und veröffentlicht die macOS- und Linux-Builds ohne diesen Schritt. PromptQuorum hat kein Installationsprogramm geladen, um eine Signatur zu prüfen.',
+          'Nicht überprüft: die Signierung der Installationsprogramme. Der Release-Workflow des Entwicklers reicht das Windows-Installationsprogramm bei SignPath zur Signierung ein und veröffentlicht die macOS- und Linux-Builds ohne diesen Schritt. Die Release-Notes zu v0.5.2 geben außerdem an, die App sei unter macOS nicht codesigniert. PromptQuorum hat kein Installationsprogramm geladen, um eine Signatur zu prüfen.',
         ],
       },
       vsAlternatives: {
@@ -531,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich es offline oder in einem Intranet betreiben?',
-            a: 'Ja, mit Self-Hosting. Laut Dokumentation bringt die App eine eigene Kopie von draw.io mit, der Browser kontaktiert embed.diagrams.net also nicht, aber der Build braucht einmal Internetzugang, um draw.io herunterzuladen. Laut README liefert auch das MCP-Paket seinen Editor mit, die Vorschau funktioniert also offline. Für das Einfügen von Bildern per Webadresse von anderen Seiten ist eine Einschränkung bei Exporten dokumentiert.',
+            a: 'Ja, laut Dokumentation mit Self-Hosting. Laut Dokumentation bringt die App eine eigene Kopie von draw.io mit, der Browser kontaktiert embed.diagrams.net also nicht, aber der Build braucht einmal Internetzugang, um draw.io herunterzuladen. Laut README liefert auch das MCP-Paket seinen Editor mit, die Vorschau funktioniert also offline. Für das Einfügen von Bildern per Webadresse von anderen Seiten ist eine Einschränkung bei Exporten dokumentiert.',
           },
           {
             q: 'Wie nutzen KI-Coding-Agenten es?',
@@ -573,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — Hinweis zu optionalem Langfuse-Tracing, gelesen am 23. Dezember 2026.',
           '[Release-Workflow](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — Desktop-Build und Signierschritte, gelesen am 23. Dezember 2026.',
           '[funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — Finanzierungsmanifest des Entwicklers mit Nennung seiner Stadt, gelesen am 23. Dezember 2026.',
-          '[Projektseite der SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — Eintrag des Projekts für die Windows-Codesignierung, gelesen am 23. Dezember 2026.',
+          '[Projektseite der SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — Projekteintrag auf der Website der SignPath Foundation, dem im Release-Workflow genannten Signierdienst, gelesen am 23. Dezember 2026.',
           '[Dokumentation zum draw.io-MCP-Server](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — gehosteter und selbst betriebener offizieller MCP-Server, gelesen am 23. Dezember 2026.',
           '[Dokumentation zu den KI-Modellen von draw.io](https://www.drawio.com/docs/manual/generate/ai-models/) — Modelle der integrierten Generate-Funktion, eigene Schlüssel und gesendete Daten, gelesen am 23. Dezember 2026.',
           '[x-cmd-Seite](https://www.x-cmd.com/install/next-ai-draw-io/) — Kommentar Dritter zu Prüfung der Ausgabe, Urheberrecht und MCP-Zugriff, gelesen am 23. Dezember 2026.',
@@ -692,7 +692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El proyecto lo mantiene un desarrollador individual, Dayuan Jiang (usuario de GitHub DayuanJiang), no una empresa. Última actualización upstream: 11 de diciembre de 2026, el commit más reciente de la rama principal. La última versión de GitHub es la 0.5.2, del 28 de noviembre de 2026, así que el desarrollo sigue activo.',
           'Según el README, describes un diagrama en una frase, o subes una captura, un boceto, un PDF, Markdown o código, y la IA lo dibuja en un lienzo real de draw.io. La app incluye su propia copia de draw.io, así que el resultado es un diagrama normal de draw.io con varias páginas, cambios de estilo y exportación. Las bibliotecas de formas integradas cubren iconos de AWS, Azure, GCP y Kubernetes.',
           'El desarrollador también publica un servidor MCP, un paquete de npm que permite a agentes de IA como Claude Code, Cursor, Codex y VS Code dibujar en el mismo lienzo. MCP (Model Context Protocol) es el protocolo con el que los agentes llaman a herramientas externas. La documentación de draw.io describe un servidor MCP oficial distinto, que se compara en la sección de alternativas más abajo.',
-          'Según las notas de la versión v0.5.2, la última versión añadió diseños para diagramas de secuencia, de calles (swimlane) y de casos de uso, una página de error con botón para informar y una actualización del paquete del servidor MCP.',
+          'Según las notas de la versión v0.5.2, la última versión añadió diseños para diagramas de secuencia, de carriles (swimlane) y de casos de uso, una página de error con botón para informar y una actualización del paquete del servidor MCP.',
           'Estas descripciones son afirmaciones del desarrollador. PromptQuorum no ha ejecutado la app ni ha medido la calidad de los diagramas, la velocidad o el coste.',
         ],
       },
@@ -785,10 +785,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Límite: la demo alojada tiene un límite de uso diario, así que el uso habitual requiere tu propia clave de API o autoalojar la app.',
           'Límite: según la guía del panel de administración, las claves de API guardadas quedan como texto plano en un archivo de ajustes, así que mantén ese archivo y ese servidor en privado.',
           'Sin verificar: qué registra o envía la demo alojada o la app de escritorio además del diagrama y la petición. No se encontraron política de privacidad, términos ni aviso legal (leído el 23 de diciembre de 2026).',
-          'Sin verificar: el país del desarrollador. Un manifiesto de financiación del repositorio (funding.json) lo describe como residente en Tokio, pero ninguna política de privacidad, términos, aviso legal, página «Acerca de» o de contacto leídos el 23 de diciembre de 2026 indica un país, por eso el directorio no muestra bandera de sede.',
+          'Sin verificar: el país del desarrollador. Un manifiesto de financiación del repositorio (funding.json) lo describe como radicado en Tokio, pero ninguna política de privacidad, términos, aviso legal, página «Acerca de» o de contacto leídos el 23 de diciembre de 2026 indica un país, por eso el directorio no muestra bandera de sede.',
           'Sin verificar: cualquier vínculo entre este proyecto y la empresa detrás de draw.io. El README solo dice que la app incluye su propia copia de draw.io.',
           'Sin verificar: calidad de los diagramas, velocidad y coste por modelo. PromptQuorum no ha probado la app y no se revisaron las mediciones propias del desarrollador.',
-          'Sin verificar: la firma de los instaladores. El flujo de publicación del desarrollador envía el instalador de Windows a SignPath para firmarlo y publica las versiones de macOS y Linux sin ese paso. PromptQuorum no descargó ningún instalador para comprobar una firma.',
+          'Sin verificar: la firma de los instaladores. El flujo de publicación del desarrollador envía el instalador de Windows a SignPath para firmarlo y publica las versiones de macOS y Linux sin ese paso. Las notas de la versión v0.5.2 también indican que la app no tiene firma de código en macOS. PromptQuorum no descargó ningún instalador para comprobar una firma.',
         ],
       },
       vsAlternatives: {
@@ -804,7 +804,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Herramienta': '[Generate integrado en draw.io](https://www.drawio.com/docs/manual/generate/ai-models/)', 'Indicado en las fuentes': 'OpenAI, Claude o Gemini; claves propias posibles (doc. de draw.io)' },
           { 'Herramienta': '[Servidor MCP de draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)', 'Indicado en las fuentes': 'Alojado, sin cuenta; servidor con npx; autoalojable (doc. de draw.io)' },
           { 'Herramienta': '[Presenton](/es/power-local-llm/presenton-review)', 'Indicado en las fuentes': 'Presentaciones con IA de código abierto; modelo local o en la nube' },
-          { 'Herramienta': '[Kition](/es/power-local-llm/kition-review)', 'Indicado en las fuentes': 'Espacio de trabajo abierto; los agentes editan archivos mediante MCP' },
+          { 'Herramienta': '[Kition](/es/power-local-llm/kition-review)', 'Indicado en las fuentes': 'Espacio de código abierto; agentes editan archivos vía MCP' },
         ],
       },
       faq: {
@@ -821,7 +821,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo ejecutarla sin conexión o en una intranet?',
-            a: 'Sí, autoalojándola. La documentación dice que la app incluye su propia copia de draw.io, así que el navegador no contacta con embed.diagrams.net, pero el build necesita internet una vez para descargar draw.io. Según el README, el paquete MCP también incluye su editor, así que su vista previa funciona sin conexión. Para insertar imágenes por dirección web de otros sitios hay una limitación documentada en las exportaciones.',
+            a: 'Sí, según la documentación, autoalojándola. La documentación dice que la app incluye su propia copia de draw.io, así que el navegador no contacta con embed.diagrams.net, pero el build necesita internet una vez para descargar draw.io. Según el README, el paquete MCP también incluye su editor, así que su vista previa funciona sin conexión. Para insertar imágenes por dirección web de otros sitios hay una limitación documentada en las exportaciones.',
           },
           {
             q: '¿Cómo la usan los agentes de programación con IA?',
@@ -863,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — nota sobre el rastreo opcional con Langfuse, leído el 23 de diciembre de 2026.',
           '[Flujo de publicación](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — compilación de escritorio y pasos de firma, leído el 23 de diciembre de 2026.',
           '[funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — manifiesto de financiación del desarrollador que nombra su ciudad, leído el 23 de diciembre de 2026.',
-          '[Página del proyecto en SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — ficha del proyecto para la firma de código en Windows, leído el 23 de diciembre de 2026.',
+          '[Página del proyecto en SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — ficha del proyecto en el sitio de SignPath Foundation, el servicio de firma citado en el flujo de publicación, leído el 23 de diciembre de 2026.',
           '[Documentación del servidor MCP de draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — servidor MCP oficial alojado y autoalojado, leído el 23 de diciembre de 2026.',
           '[Documentación de los modelos de IA de draw.io](https://www.drawio.com/docs/manual/generate/ai-models/) — modelos de Generate, claves propias y datos enviados, leído el 23 de diciembre de 2026.',
           '[Página de x-cmd](https://www.x-cmd.com/install/next-ai-draw-io/) — comentario de terceros sobre la revisión del resultado, los derechos de autor y el acceso MCP, leído el 23 de diciembre de 2026.',
@@ -1078,7 +1078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Non vérifié : le pays du développeur. Un manifeste de financement du dépôt (funding.json) le décrit comme basé à Tokyo, mais aucune politique de confidentialité, aucunes conditions, mentions légales, page À propos ou de contact lues le 23 décembre 2026 n\'indique de pays ; l\'annuaire n\'affiche donc pas de drapeau de siège.',
           'Non vérifié : tout lien entre ce projet et l\'entreprise derrière draw.io. Le README dit seulement que l\'application embarque sa propre copie de draw.io.',
           'Non vérifié : qualité des diagrammes, vitesse et coût selon le modèle. PromptQuorum n\'a pas testé l\'application, et les mesures du développeur n\'ont pas été examinées.',
-          'Non vérifié : la signature des installateurs. Le workflow de publication du développeur soumet l\'installateur Windows à SignPath pour signature et publie les versions macOS et Linux sans cette étape. PromptQuorum n\'a téléchargé aucun installateur pour vérifier une signature.',
+          'Non vérifié : la signature des installateurs. Le workflow de publication du développeur soumet l\'installateur Windows à SignPath pour signature et publie les versions macOS et Linux sans cette étape. Les notes de version de la v0.5.2 indiquent aussi que l\'application n\'a pas de signature de code sur macOS. PromptQuorum n\'a téléchargé aucun installateur pour vérifier une signature.',
         ],
       },
       vsAlternatives: {
@@ -1111,7 +1111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je l\'exécuter hors ligne ou sur un intranet ?',
-            a: 'Oui, en auto-hébergement. La documentation indique que l\'application embarque sa propre copie de draw.io, donc le navigateur ne contacte pas embed.diagrams.net, mais le build a besoin d\'internet une fois pour télécharger draw.io. Selon le README, le paquet MCP embarque aussi son éditeur : son aperçu fonctionne donc hors ligne. L\'insertion d\'images par adresse web depuis d\'autres sites a une limite documentée dans les exports.',
+            a: 'Oui, selon la documentation, en auto-hébergement. La documentation indique que l\'application embarque sa propre copie de draw.io, donc le navigateur ne contacte pas embed.diagrams.net, mais le build a besoin d\'internet une fois pour télécharger draw.io. Selon le README, le paquet MCP embarque aussi son éditeur : son aperçu fonctionne donc hors ligne. L\'insertion d\'images par adresse web depuis d\'autres sites a une limite documentée dans les exports.',
           },
           {
             q: 'Comment les agents de programmation IA l\'utilisent-ils ?',
@@ -1153,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — note sur le traçage Langfuse facultatif, lu le 23 décembre 2026.',
           '[Workflow de publication](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — build de bureau et étapes de signature, lu le 23 décembre 2026.',
           '[funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — manifeste de financement du développeur mentionnant sa ville, lu le 23 décembre 2026.',
-          '[Page du projet à la SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — fiche du projet pour la signature de code Windows, lu le 23 décembre 2026.',
+          '[Page du projet à la SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — fiche du projet sur le site de la SignPath Foundation, le service de signature cité dans le workflow de publication, lu le 23 décembre 2026.',
           '[Documentation du serveur MCP de draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — serveur MCP officiel hébergé et auto-hébergé, lu le 23 décembre 2026.',
           '[Documentation des modèles d\'IA de draw.io](https://www.drawio.com/docs/manual/generate/ai-models/) — modèles de Generate, clés propres et données envoyées, lu le 23 décembre 2026.',
           '[Page x-cmd](https://www.x-cmd.com/install/next-ai-draw-io/) — commentaire d\'un tiers sur la relecture, le droit d\'auteur et l\'accès MCP, lu le 23 décembre 2026.',
@@ -1163,9 +1163,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Test de Presenton](/fr/power-local-llm/presenton-review) — générateur de présentations IA open source qui crée des présentations modifiables à partir d\'un prompt, avec un modèle local ou cloud.',
-          '[Test de Kition](/fr/power-local-llm/kition-review) — espace de travail de bureau open source où des agents d\'IA modifient documents, diapositives et plus via MCP.',
-          '[Test de Screenpipe](/fr/power-local-llm/screenpipe-review) — application de bureau qui enregistre l\'écran et l\'audio en local et expose l\'historique aux agents via MCP.',
+          '[Avis sur Presenton](/fr/power-local-llm/presenton-review) — générateur de présentations IA open source qui crée des présentations modifiables à partir d\'un prompt, avec un modèle local ou cloud.',
+          '[Avis sur Kition](/fr/power-local-llm/kition-review) — espace de travail de bureau open source où des agents d\'IA modifient documents, diapositives et plus via MCP.',
+          '[Avis sur Screenpipe](/fr/power-local-llm/screenpipe-review) — application de bureau qui enregistre l\'écran et l\'audio en local et expose l\'historique aux agents via MCP.',
           '[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d\'IA locale.',
         ],
       },
@@ -1184,7 +1184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Next AI Draw.ioは、チャットで図を説明すると、AIが編集可能なdraw.ioキャンバスに描いてくれるオープンソースのアプリです。ブラウザ、デスクトップアプリ、MCPサーバーのいずれでも使え、AIプロバイダーとモデルは自分で選びます。このレビューは、開発者のサイト、GitHubリポジトリとリリースに基づき、2026年12月23日に読み取った内容をまとめたものです。PromptQuorumはこのアプリを実際には試していません。',
     metaDescription:
-      'Next AI Draw.ioはチャットからAIが編集可能なdraw.ioの図を描きます。Apache-2.0、Web・デスクトップ・MCP対応。draw.io公式MCPとの違い、プライバシー、制限も解説。',
+      'Next AI Draw.ioはチャットからAIが編集可能なdraw.ioの図を描きます。Apache-2.0、Web・デスクトップ・MCP対応。draw.io公式MCPとの違いも解説。',
     twitterDescription:
       'Next AI Draw.ioは、選んだAIモデルでチャットから編集可能なdraw.ioの図を描きます。Apache-2.0、Web・デスクトップ・MCP対応。PromptQuorumは未検証。',
     audience:
@@ -1325,7 +1325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'AIによる変更はそれぞれバージョンカードになり、キャンバスとの比較、復元、取り消しができます。',
           'AWS、Azure、GCP、Kubernetesのアイコンライブラリと、アニメーション付きコネクタを内蔵しています。',
           '.drawio、.png、.svg、.drawio.svgでいつでも書き出せます。',
-          '推論するモデルは思考過程を表示します。画面は英語、簡体字中国語、繁体字中国語、日本語に対応し、ダークモードもあります。開発者の公式サイトとREADMEには日本語版があり、READMEは英語、中国語、日本語のドキュメントにリンクしていますが、韓国語版はありません。',
+          '推論するモデルは思考過程を表示します。画面は英語、簡体字中国語、繁体字中国語、日本語に対応し、ダークモードもあります。READMEは英語、中国語、日本語のドキュメントにリンクしており、韓国語のドキュメントへのリンクはありません。',
           'MCPサーバーにはスクリーンショットツールがあり、エージェントが描いた図を確認して修正できます。READMEによると、エディタはパッケージに同梱されているためプレビューはオフラインで動作し、図はローカルフォルダーに自動保存されます。コミュニティのマーケットプレイスにはClaude Code用プラグインもあります。',
           'セルフホストする場合は、モデル、アクセスコード、機能スイッチ、クォータを管理する管理パネルがあります。',
         ],
@@ -1368,7 +1368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '未確認：開発者の所在国。リポジトリの資金提供マニフェスト（funding.json）は開発者を東京拠点としていますが、2026年12月23日に読み取ったプライバシーポリシー、利用規約、法的表示、Aboutページ、連絡先ページのいずれにも国名の記載がないため、ディレクトリには本拠地の国旗を表示していません。',
           '未確認：このプロジェクトとdraw.ioを提供する企業との関係。READMEは、アプリがdraw.ioのコピーを同梱していると述べているだけです。',
           '未確認：モデルごとの図の品質、速度、コスト。PromptQuorumはアプリを試しておらず、開発者自身の測定も確認していません。',
-          '未確認：インストーラーの署名。開発者のリリースワークフローは、WindowsのインストーラーをSignPathに送って署名し、macOSとLinuxのビルドはその工程なしで公開しています。PromptQuorumはインストーラーをダウンロードして署名を確認してはいません。',
+          '未確認：インストーラーの署名。開発者のリリースワークフローは、WindowsのインストーラーをSignPathに送って署名し、macOSとLinuxのビルドはその工程なしで公開しています。v0.5.2のリリースノートには、macOSではアプリがコード署名されていないとも書かれています。PromptQuorumはインストーラーをダウンロードして署名を確認してはいません。',
         ],
       },
       vsAlternatives: {
@@ -1401,7 +1401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'オフラインやイントラネットで動かせますか？',
-            a: 'はい、セルフホストすれば可能です。ドキュメントによると、アプリはdraw.ioのコピーを同梱しているため、ブラウザはembed.diagrams.netに接続しませんが、draw.ioをダウンロードするために、ビルド時に一度インターネット接続が必要です。READMEによると、MCPパッケージもエディタを同梱しているため、そのプレビューはオフラインで動きます。他サイトの画像をWebアドレスで挿入する場合、書き出しに制限があると文書化されています。',
+            a: 'はい、ドキュメントによると、セルフホストすれば可能です。ドキュメントによると、アプリはdraw.ioのコピーを同梱しているため、ブラウザはembed.diagrams.netに接続しませんが、draw.ioをダウンロードするために、ビルド時に一度インターネット接続が必要です。READMEによると、MCPパッケージもエディタを同梱しているため、そのプレビューはオフラインで動きます。他サイトの画像をWebアドレスで挿入する場合、書き出しに制限があると文書化されています。',
           },
           {
             q: 'AIコーディングエージェントはどう使いますか？',
@@ -1443,7 +1443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — 任意のLangfuseトレーシングに関する記載。2026年12月23日に読み取り。',
           '[リリースワークフロー](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — デスクトップ版のビルドと署名の手順。2026年12月23日に読み取り。',
           '[funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — 開発者の都市名を記した資金提供マニフェスト。2026年12月23日に読み取り。',
-          '[SignPath Foundationのプロジェクトページ](https://signpath.org/projects/next-ai-draw-io) — Windowsのコード署名に向けたプロジェクトの掲載。2026年12月23日に読み取り。',
+          '[SignPath Foundationのプロジェクトページ](https://signpath.org/projects/next-ai-draw-io) — リリースワークフローで挙げられている署名サービス、SignPath Foundationのサイトでのプロジェクト掲載。2026年12月23日に読み取り。',
           '[draw.io MCPサーバーのドキュメント](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — ホスト型とセルフホスト型の公式MCPサーバー。2026年12月23日に読み取り。',
           '[draw.ioのAIモデルのドキュメント](https://www.drawio.com/docs/manual/generate/ai-models/) — 内蔵Generateのモデル、自分のキー、送信されるデータ。2026年12月23日に読み取り。',
           '[x-cmdのページ](https://www.x-cmd.com/install/next-ai-draw-io/) — 出力の確認、著作権、MCPアクセスに関する第三者のコメント。2026年12月23日に読み取り。',
@@ -1658,7 +1658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Não verificado: o país do desenvolvedor. Um manifesto de financiamento no repositório (funding.json) o descreve como sediado em Tóquio, mas nenhuma política de privacidade, termos, aviso legal, página Sobre ou de contato lidos em 23 de dezembro de 2026 informa um país, por isso o diretório não mostra bandeira de sede.',
           'Não verificado: qualquer vínculo entre este projeto e a empresa por trás do draw.io. O README só diz que o app inclui a própria cópia do draw.io.',
           'Não verificado: qualidade dos diagramas, velocidade e custo por modelo. A PromptQuorum não testou o app, e as medições do próprio desenvolvedor não foram revisadas.',
-          'Não verificado: a assinatura dos instaladores. O fluxo de publicação do desenvolvedor envia o instalador do Windows à SignPath para assinatura e publica as versões de macOS e Linux sem essa etapa. A PromptQuorum não baixou nenhum instalador para conferir uma assinatura.',
+          'Não verificado: a assinatura dos instaladores. O fluxo de publicação do desenvolvedor envia o instalador do Windows à SignPath para assinatura e publica as versões de macOS e Linux sem essa etapa. As notas de versão da v0.5.2 também dizem que o app não tem assinatura de código no macOS. A PromptQuorum não baixou nenhum instalador para conferir uma assinatura.',
         ],
       },
       vsAlternatives: {
@@ -1674,7 +1674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Ferramenta': '[Generate embutido no draw.io](https://www.drawio.com/docs/manual/generate/ai-models/)', 'Registrado nas fontes': 'OpenAI, Claude ou Gemini; chaves próprias possíveis (doc. do draw.io)' },
           { 'Ferramenta': '[Servidor MCP do draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/)', 'Registrado nas fontes': 'Hospedado, sem conta; servidor npx; auto-hospedável (doc. do draw.io)' },
           { 'Ferramenta': '[Presenton](/pt/power-local-llm/presenton-review)', 'Registrado nas fontes': 'Apresentações com IA de código aberto; modelo local ou na nuvem' },
-          { 'Ferramenta': '[Kition](/pt/power-local-llm/kition-review)', 'Registrado nas fontes': 'Espaço de trabalho aberto; agentes editam arquivos via MCP' },
+          { 'Ferramenta': '[Kition](/pt/power-local-llm/kition-review)', 'Registrado nas fontes': 'Espaço de código aberto; agentes editam arquivos via MCP' },
         ],
       },
       faq: {
@@ -1691,7 +1691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso rodá-lo offline ou em uma intranet?',
-            a: 'Sim, com auto-hospedagem. A documentação diz que o app inclui a própria cópia do draw.io, então o navegador não contata embed.diagrams.net, mas o build precisa de internet uma vez para baixar o draw.io. Segundo o README, o pacote MCP também traz o editor, então a pré-visualização dele funciona offline. Inserir imagens por endereço web de outros sites tem uma limitação documentada nas exportações.',
+            a: 'Sim, segundo a documentação, com auto-hospedagem. A documentação diz que o app inclui a própria cópia do draw.io, então o navegador não contata embed.diagrams.net, mas o build precisa de internet uma vez para baixar o draw.io. Segundo o README, o pacote MCP também traz o editor, então a pré-visualização dele funciona offline. Inserir imagens por endereço web de outros sites tem uma limitação documentada nas exportações.',
           },
           {
             q: 'Como os agentes de programação com IA o usam?',
@@ -1733,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — nota sobre o rastreamento opcional com Langfuse, lido em 23 de dezembro de 2026.',
           '[Fluxo de publicação](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — build de desktop e etapas de assinatura, lido em 23 de dezembro de 2026.',
           '[funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — manifesto de financiamento do desenvolvedor que cita sua cidade, lido em 23 de dezembro de 2026.',
-          '[Página do projeto na SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — registro do projeto para assinatura de código no Windows, lido em 23 de dezembro de 2026.',
+          '[Página do projeto na SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — registro do projeto no site da SignPath Foundation, o serviço de assinatura citado no fluxo de publicação, lido em 23 de dezembro de 2026.',
           '[Documentação do servidor MCP do draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — servidor MCP oficial hospedado e auto-hospedado, lido em 23 de dezembro de 2026.',
           '[Documentação dos modelos de IA do draw.io](https://www.drawio.com/docs/manual/generate/ai-models/) — modelos do Generate, chaves próprias e dados enviados, lido em 23 de dezembro de 2026.',
           '[Página do x-cmd](https://www.x-cmd.com/install/next-ai-draw-io/) — comentário de terceiros sobre revisão do resultado, direitos autorais e acesso MCP, lido em 23 de dezembro de 2026.',
@@ -1764,7 +1764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Next AI Draw.io 是一款开源应用：您在聊天中描述图表，AI 就会在可编辑的 draw.io 画布上绘制出来。它可以在浏览器、桌面应用或 MCP 服务器中使用，AI 提供商和模型由您自己选择。本点评基于开发者的网站、GitHub 仓库及其发布版本，读取于 2026 年 12 月 23 日。PromptQuorum 没有实际测试过这款应用。',
     metaDescription:
-      'Next AI Draw.io 让 AI 通过聊天绘制可编辑的 draw.io 图表。Apache-2.0 开源，支持网页、桌面和 MCP，自选模型。含与 draw.io 官方 MCP 的区别、隐私与限制。',
+      'Next AI Draw.io 让 AI 通过聊天绘制可编辑的 draw.io 图表。Apache-2.0 开源，支持网页、桌面和 MCP，自选模型。含与 draw.io 官方 MCP 的区别。',
     twitterDescription:
       'Next AI Draw.io 用您选择的 AI 模型，通过聊天提示绘制可编辑的 draw.io 图表。Apache-2.0，支持网页、桌面和 MCP；PromptQuorum 未测试。',
     audience:
@@ -1945,10 +1945,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '局限：托管演示站每天有使用限额，因此经常使用需要自己的 API 密钥或自托管。',
           '局限：管理面板指南称，保存的 API 密钥以明文存放在设置文件中，请保护好该文件和服务器。',
           '未核实：托管演示站或桌面应用除图表和请求之外还会记录或发送什么。未找到隐私政策、服务条款或法律声明（2026 年 12 月 23 日读取）。',
-          '未核实：开发者所在国家。仓库中的资助清单（funding.json）称开发者常驻东京，但 2026 年 12 月 23 日读取的隐私政策、服务条款、法律声明、关于页面和联系页面均未写明国家，因此目录不显示总部国旗。',
+          '未核实：开发者所在国家。仓库中的资助清单（funding.json）称开发者的所在地为东京，但 2026 年 12 月 23 日读取的隐私政策、服务条款、法律声明、关于页面和联系页面均未写明国家，因此目录不显示总部国旗。',
           '未核实：本项目与 draw.io 背后公司之间是否有任何关联。README 只说应用自带 draw.io 的副本。',
           '未核实：各模型下的图表质量、速度和成本。PromptQuorum 没有测试过这款应用，也没有查看开发者自己的测量数据。',
-          '未核实：安装包签名。开发者的发布工作流把 Windows 安装包提交到 SignPath 签名，macOS 和 Linux 构建则不经过这一步直接发布。PromptQuorum 没有下载安装包去检查签名。',
+          '未核实：安装包签名。开发者的发布工作流把 Windows 安装包提交到 SignPath 签名，macOS 和 Linux 构建则不经过这一步直接发布。v0.5.2 的发布说明还称，该应用在 macOS 上未经代码签名。PromptQuorum 没有下载安装包去检查签名。',
         ],
       },
       vsAlternatives: {
@@ -1981,7 +1981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '可以离线或在内网中运行吗？',
-            a: '可以，需要自托管。文档称应用自带 draw.io 的副本，浏览器不会访问 embed.diagrams.net，但构建时需要联网一次来下载 draw.io。据 README，MCP 包同样自带编辑器，因此其预览可离线使用。通过网址插入其他网站图片时，导出存在已记录的限制。',
+            a: '可以，据文档，需要自托管。文档称应用自带 draw.io 的副本，浏览器不会访问 embed.diagrams.net，但构建时需要联网一次来下载 draw.io。据 README，MCP 包同样自带编辑器，因此其预览可离线使用。通过网址插入其他网站图片时，导出存在已记录的限制。',
           },
           {
             q: 'AI 编程智能体如何使用它？',
@@ -2023,7 +2023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — 可选 Langfuse 追踪的说明，读取于 2026 年 12 月 23 日。',
           '[发布工作流](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — 桌面构建和签名步骤，读取于 2026 年 12 月 23 日。',
           '[funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — 写明开发者所在城市的资助清单，读取于 2026 年 12 月 23 日。',
-          '[SignPath Foundation 项目页面](https://signpath.org/projects/next-ai-draw-io) — 该项目用于 Windows 代码签名的收录信息，读取于 2026 年 12 月 23 日。',
+          '[SignPath Foundation 项目页面](https://signpath.org/projects/next-ai-draw-io) — 该项目在 SignPath Foundation 网站上的收录信息，即发布工作流中提到的签名服务，读取于 2026 年 12 月 23 日。',
           '[draw.io MCP 服务器文档](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — 官方托管和自托管 MCP 服务器，读取于 2026 年 12 月 23 日。',
           '[draw.io AI 模型文档](https://www.drawio.com/docs/manual/generate/ai-models/) — 内置 Generate 的模型、自己的密钥和发送的数据，读取于 2026 年 12 月 23 日。',
           '[x-cmd 页面](https://www.x-cmd.com/install/next-ai-draw-io/) — 第三方关于人工检查、版权和 MCP 访问的评论，读取于 2026 年 12 月 23 日。',
@@ -2033,9 +2033,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[Presenton 评测](/zh/power-local-llm/presenton-review) — 开源 AI 演示文稿生成器，根据提示生成可编辑的幻灯片，可用本地或云端模型。',
-          '[Kition 评测](/zh/power-local-llm/kition-review) — 开源桌面工作区，AI 智能体通过 MCP 编辑文档、幻灯片等文件。',
-          '[Screenpipe 评测](/zh/power-local-llm/screenpipe-review) — 在本地录制屏幕和音频，并通过 MCP 向智能体开放历史记录的桌面应用。',
+          '[Presenton 点评](/zh/power-local-llm/presenton-review) — 开源 AI 演示文稿生成器，根据提示生成可编辑的幻灯片，可用本地或云端模型。',
+          '[Kition 点评](/zh/power-local-llm/kition-review) — 开源桌面工作区，AI 智能体通过 MCP 编辑文档、幻灯片等文件。',
+          '[Screenpipe 点评](/zh/power-local-llm/screenpipe-review) — 在本地录制屏幕和音频，并通过 MCP 向智能体开放历史记录的桌面应用。',
           '[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具的完整目录。',
         ],
       },
@@ -2054,7 +2054,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Next AI Draw.io تطبيق مفتوح المصدر تصف فيه مخططًا في محادثة فيرسمه الذكاء الاصطناعي على لوحة draw.io قابلة للتعديل. يعمل في المتصفح أو كتطبيق سطح مكتب أو كخادم MCP، وتختار أنت مزوّد الذكاء الاصطناعي والنموذج. تستند هذه المراجعة إلى موقع المطوّر ومستودع GitHub وإصداراته، وقد قُرئت في 23 ديسمبر 2026. لم تختبر PromptQuorum التطبيق عمليًا.',
     metaDescription:
-      'يتيح Next AI Draw.io للذكاء الاصطناعي رسم مخططات draw.io قابلة للتعديل من محادثة. Apache-2.0 للويب وسطح المكتب وMCP، والفرق عن MCP الرسمي. الخصوصية.',
+      'يتيح Next AI Draw.io للذكاء الاصطناعي رسم مخططات draw.io قابلة للتعديل من محادثة. Apache-2.0 للويب وسطح المكتب وMCP، والفرق عن MCP الرسمي.',
     twitterDescription:
       'يرسم Next AI Draw.io مخططات draw.io قابلة للتعديل من طلب في محادثة بنموذج الذكاء الاصطناعي الذي تختاره. Apache-2.0 للويب وسطح المكتب وMCP؛ لم تختبره PromptQuorum.',
     audience:
@@ -2235,10 +2235,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'قيد: للعرض التجريبي المستضاف حد يومي للاستخدام، لذا يتطلب الاستخدام المنتظم مفتاح API خاصًا بك أو استضافة ذاتية.',
           'قيد: يقول دليل لوحة الإدارة إن مفاتيح API المحفوظة تُوضع نصًا عاديًا في ملف إعدادات، لذا أبقِ الملف والخادم خاصين.',
           'لم يُتحقق منه: ما يسجّله العرض التجريبي المستضاف أو تطبيق سطح المكتب أو يرسله بخلاف المخطط والطلب. لم يُعثر على سياسة خصوصية ولا شروط استخدام ولا بيانات قانونية (قُرئ في 23 ديسمبر 2026).',
-          'لم يُتحقق منه: بلد المطوّر. يصفه ملف التمويل في المستودع (funding.json) بأنه مقيم في طوكيو، لكن لا سياسة خصوصية ولا شروط ولا بيانات قانونية ولا صفحة حول أو اتصال قُرئت في 23 ديسمبر 2026 تذكر دولة، لذا لا يعرض الدليل علم مقر الشركة.',
+          'لم يُتحقق منه: بلد المطوّر. يصفه ملف التمويل في المستودع (funding.json) بأنه مقرّه في طوكيو، لكن لا سياسة خصوصية ولا شروط ولا بيانات قانونية ولا صفحة حول أو اتصال قُرئت في 23 ديسمبر 2026 تذكر دولة، لذا لا يعرض الدليل علم مقر الشركة.',
           'لم يُتحقق منه: أي صلة بين هذا المشروع والشركة التي تقف وراء draw.io. يقول README فقط إن التطبيق يضم نسخته الخاصة من draw.io.',
           'لم يُتحقق منه: جودة المخططات والسرعة والتكلفة لكل نموذج. لم تختبر PromptQuorum التطبيق، ولم تُراجَع قياسات المطوّر نفسه.',
-          'لم يُتحقق منه: توقيع المثبّتات. يرسل مسار الإصدار لدى المطوّر مثبّت Windows إلى SignPath للتوقيع وينشر نسختي macOS وLinux دون هذه الخطوة. لم تنزّل PromptQuorum أي مثبّت لفحص توقيعه.',
+          'لم يُتحقق منه: توقيع المثبّتات. يرسل مسار الإصدار لدى المطوّر مثبّت Windows إلى SignPath للتوقيع وينشر نسختي macOS وLinux دون هذه الخطوة. وتذكر ملاحظات الإصدار v0.5.2 أيضًا أن التطبيق غير موقَّع برمجيًا على macOS. لم تنزّل PromptQuorum أي مثبّت لفحص توقيعه.',
         ],
       },
       vsAlternatives: {
@@ -2271,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني تشغيله دون اتصال أو على شبكة داخلية؟',
-            a: 'نعم، بالاستضافة الذاتية. تقول الوثائق إن التطبيق يضم نسخته الخاصة من draw.io، فلا يتصل المتصفح بـ embed.diagrams.net، لكن البناء يحتاج إلى الإنترنت مرة واحدة لتنزيل draw.io. ووفق README تضم حزمة MCP محررها أيضًا، فتعمل معاينتها دون اتصال. وهناك قيد موثّق في عمليات التصدير عند إدراج صور بعنوان ويب من مواقع أخرى.',
+            a: 'نعم، وفق الوثائق، بالاستضافة الذاتية. تقول الوثائق إن التطبيق يضم نسخته الخاصة من draw.io، فلا يتصل المتصفح بـ embed.diagrams.net، لكن البناء يحتاج إلى الإنترنت مرة واحدة لتنزيل draw.io. ووفق README تضم حزمة MCP محررها أيضًا، فتعمل معاينتها دون اتصال. وهناك قيد موثّق في عمليات التصدير عند إدراج صور بعنوان ويب من مواقع أخرى.',
           },
           {
             q: 'كيف تستخدمه وكلاء البرمجة بالذكاء الاصطناعي؟',
@@ -2313,7 +2313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — ملاحظة عن التتبع الاختياري عبر Langfuse، قُرئ في 23 ديسمبر 2026.',
           '[مسار الإصدار](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — بناء سطح المكتب وخطوات التوقيع، قُرئ في 23 ديسمبر 2026.',
           '[funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — ملف تمويل المطوّر الذي يذكر مدينته، قُرئ في 23 ديسمبر 2026.',
-          '[صفحة المشروع لدى SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — إدراج المشروع لتوقيع الشيفرة على Windows، قُرئت في 23 ديسمبر 2026.',
+          '[صفحة المشروع لدى SignPath Foundation](https://signpath.org/projects/next-ai-draw-io) — إدراج المشروع في موقع SignPath Foundation، خدمة التوقيع المذكورة في مسار الإصدار، قُرئت في 23 ديسمبر 2026.',
           '[وثائق خادم MCP لـ draw.io](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — خادم MCP الرسمي المستضاف والمستضاف ذاتيًا، قُرئت في 23 ديسمبر 2026.',
           '[وثائق نماذج الذكاء الاصطناعي في draw.io](https://www.drawio.com/docs/manual/generate/ai-models/) — نماذج Generate المدمج والمفاتيح الخاصة والبيانات المرسلة، قُرئت في 23 ديسمبر 2026.',
           '[صفحة x-cmd](https://www.x-cmd.com/install/next-ai-draw-io/) — تعليق من طرف ثالث على مراجعة المخرجات وحقوق النشر والوصول عبر MCP، قُرئت في 23 ديسمبر 2026.',
@@ -2485,7 +2485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'AI의 변경마다 버전 카드가 생기며, 캔버스와 비교하거나 복원하거나 되돌릴 수 있습니다.',
           'AWS, Azure, GCP, Kubernetes 아이콘 라이브러리와 애니메이션 커넥터를 내장합니다.',
           '언제든 .drawio, .png, .svg, .drawio.svg로 내보낼 수 있습니다.',
-          '추론하는 모델은 사고 과정을 보여 주며, 인터페이스는 영어, 중국어 간체, 중국어 번체, 일본어를 지원하고 다크 모드가 있습니다. 한국어 인터페이스는 없으며, README는 영어, 중국어, 일본어 문서만 링크합니다.',
+          '추론하는 모델은 사고 과정을 보여 주며, 인터페이스는 영어, 중국어 간체, 중국어 번체, 일본어를 지원하고 다크 모드가 있습니다. README는 영어, 중국어, 일본어 문서를 링크하며 한국어 문서는 링크하지 않습니다.',
           'MCP 서버에는 스크린샷 도구가 있어 에이전트가 그려진 다이어그램을 보고 고칠 수 있습니다. README에 따르면 편집기가 패키지에 들어 있어 미리보기는 오프라인에서도 작동하고, 다이어그램은 로컬 폴더에 자동 저장됩니다. 커뮤니티 마켓플레이스에는 Claude Code 플러그인도 있습니다.',
           '셀프 호스팅하는 경우 모델, 액세스 코드, 기능 스위치, 할당량을 관리하는 관리 패널이 있습니다.',
         ],
@@ -2525,10 +2525,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '제한: 호스팅 데모에는 일일 사용 한도가 있어서, 꾸준히 쓰려면 자신의 API 키나 셀프 호스팅이 필요합니다.',
           '제한: 관리 패널 가이드에 따르면 저장한 API 키는 설정 파일에 평문으로 들어가므로, 그 파일과 서버는 비공개로 유지해야 합니다.',
           '미확인: 호스팅 데모나 데스크톱 앱이 다이어그램과 요청 외에 무엇을 기록하거나 전송하는지. 개인정보 처리방침, 이용 약관, 법적 고지를 찾지 못했습니다(2026년 12월 23일에 읽음).',
-          '미확인: 개발자의 소재 국가. 저장소의 후원 정보 파일(funding.json)은 개발자가 도쿄에 거주한다고 적고 있지만, 2026년 12월 23일에 읽은 개인정보 처리방침, 이용 약관, 법적 고지, 소개, 연락처 페이지 어디에도 국가가 명시되어 있지 않아 디렉터리에는 본사 국기를 표시하지 않았습니다.',
+          '미확인: 개발자의 소재 국가. 저장소의 후원 정보 파일(funding.json)은 개발자를 도쿄 기반이라고 적고 있지만, 2026년 12월 23일에 읽은 개인정보 처리방침, 이용 약관, 법적 고지, 소개, 연락처 페이지 어디에도 국가가 명시되어 있지 않아 디렉터리에는 본사 국기를 표시하지 않았습니다.',
           '미확인: 이 프로젝트와 draw.io를 만든 회사 사이의 관계. README는 앱에 draw.io 사본이 들어 있다고만 밝힙니다.',
           '미확인: 모델별 다이어그램 품질, 속도, 비용. PromptQuorum은 앱을 테스트하지 않았고 개발자 자체 측정은 검토하지 않았습니다.',
-          '미확인: 설치 파일 서명. 개발자의 릴리스 워크플로는 Windows 설치 파일을 SignPath에 보내 서명하고, macOS와 Linux 빌드는 그 단계 없이 게시합니다. PromptQuorum은 설치 파일을 내려받아 서명을 확인하지 않았습니다.',
+          '미확인: 설치 파일 서명. 개발자의 릴리스 워크플로는 Windows 설치 파일을 SignPath에 보내 서명하고, macOS와 Linux 빌드는 그 단계 없이 게시합니다. v0.5.2 릴리스 노트에는 macOS에서 앱이 코드 서명되어 있지 않다고도 적혀 있습니다. PromptQuorum은 설치 파일을 내려받아 서명을 확인하지 않았습니다.',
         ],
       },
       vsAlternatives: {
@@ -2561,7 +2561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '오프라인이나 인트라넷에서 실행할 수 있습니까?',
-            a: '네, 셀프 호스팅으로 가능합니다. 문서에 따르면 앱에 draw.io 사본이 들어 있어 브라우저가 embed.diagrams.net에 접속하지 않지만, draw.io를 내려받기 위해 빌드 때 한 번 인터넷 연결이 필요합니다. README에 따르면 MCP 패키지에도 편집기가 들어 있어 미리보기는 오프라인에서 작동합니다. 다른 사이트의 이미지를 웹 주소로 삽입하면 내보내기에 제한이 있다고 문서화되어 있습니다.',
+            a: '네, 문서에 따르면 셀프 호스팅으로 가능합니다. 문서에 따르면 앱에 draw.io 사본이 들어 있어 브라우저가 embed.diagrams.net에 접속하지 않지만, draw.io를 내려받기 위해 빌드 때 한 번 인터넷 연결이 필요합니다. README에 따르면 MCP 패키지에도 편집기가 들어 있어 미리보기는 오프라인에서 작동합니다. 다른 사이트의 이미지를 웹 주소로 삽입하면 내보내기에 제한이 있다고 문서화되어 있습니다.',
           },
           {
             q: 'AI 코딩 에이전트는 어떻게 사용합니까?',
@@ -2603,7 +2603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[env.example](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/env.example) — 선택 사항인 Langfuse 트레이싱 관련 설명. 2026년 12월 23일에 읽음.',
           '[릴리스 워크플로](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/.github/workflows/electron-release.yml) — 데스크톱 빌드와 서명 단계. 2026년 12월 23일에 읽음.',
           '[funding.json](https://github.com/DayuanJiang/next-ai-draw-io/blob/main/funding.json) — 개발자의 도시를 밝힌 후원 정보 파일. 2026년 12월 23일에 읽음.',
-          '[SignPath Foundation 프로젝트 페이지](https://signpath.org/projects/next-ai-draw-io) — Windows 코드 서명용 프로젝트 등록 정보. 2026년 12월 23일에 읽음.',
+          '[SignPath Foundation 프로젝트 페이지](https://signpath.org/projects/next-ai-draw-io) — 릴리스 워크플로에 언급된 서명 서비스인 SignPath Foundation 사이트의 프로젝트 등록 정보. 2026년 12월 23일에 읽음.',
           '[draw.io MCP 서버 문서](https://www.drawio.com/docs/manual/generate/drawio-mcp-server/) — 호스팅형과 셀프 호스팅형 공식 MCP 서버. 2026년 12월 23일에 읽음.',
           '[draw.io AI 모델 문서](https://www.drawio.com/docs/manual/generate/ai-models/) — 내장 Generate의 모델, 자신의 키, 전송되는 데이터. 2026년 12월 23일에 읽음.',
           '[x-cmd 페이지](https://www.x-cmd.com/install/next-ai-draw-io/) — 출력 검토, 저작권, MCP 접근에 대한 제3자 의견. 2026년 12월 23일에 읽음.',

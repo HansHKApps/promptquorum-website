@@ -130540,7 +130540,7 @@
       {
         "field": "de.metaDescription",
         "old": "Next AI Draw.io zeichnet bearbeitbare draw.io-Diagramme per KI aus dem Chat. Apache-2.0, Web, Desktop und MCP. Datenschutz, Grenzen, Installation.",
-        "new": "Next AI Draw.io zeichnet bearbeitbare draw.io-Diagramme per KI aus dem Chat. Apache-2.0, Web, Desktop, MCP, Unterschied zum draw.io-MCP. Datenschutz."
+        "new": "Next AI Draw.io zeichnet bearbeitbare draw.io-Diagramme per KI aus dem Chat. Apache-2.0, Web, Desktop, MCP, Unterschied zum draw.io-MCP."
       },
       {
         "field": "es.metaDescription",
@@ -130570,7 +130570,7 @@
       {
         "field": "ja.metaDescription",
         "old": "Next AI Draw.ioはチャットからAIが編集可能なdraw.ioの図を描きます。Apache-2.0、Web・デスクトップ・MCP対応。プライバシー、制限、導入方法を解説。",
-        "new": "Next AI Draw.ioはチャットからAIが編集可能なdraw.ioの図を描きます。Apache-2.0、Web・デスクトップ・MCP対応。draw.io公式MCPとの違い、プライバシー、制限も解説。"
+        "new": "Next AI Draw.ioはチャットからAIが編集可能なdraw.ioの図を描きます。Apache-2.0、Web・デスクトップ・MCP対応。draw.io公式MCPとの違いも解説。"
       },
       {
         "field": "pt.metaDescription",
@@ -130590,12 +130590,12 @@
       {
         "field": "zh.metaDescription",
         "old": "Next AI Draw.io 让 AI 通过聊天绘制可编辑的 draw.io 图表。Apache-2.0 开源，支持网页、桌面和 MCP，自选模型。隐私、限制与安装说明。",
-        "new": "Next AI Draw.io 让 AI 通过聊天绘制可编辑的 draw.io 图表。Apache-2.0 开源，支持网页、桌面和 MCP，自选模型。含与 draw.io 官方 MCP 的区别、隐私与限制。"
+        "new": "Next AI Draw.io 让 AI 通过聊天绘制可编辑的 draw.io 图表。Apache-2.0 开源，支持网页、桌面和 MCP，自选模型。含与 draw.io 官方 MCP 的区别。"
       },
       {
         "field": "ar.metaDescription",
         "old": "يتيح Next AI Draw.io للذكاء الاصطناعي رسم مخططات draw.io قابلة للتعديل من محادثة. Apache-2.0 للويب وسطح المكتب وMCP مع نموذجك. الخصوصية والقيود والتثبيت.",
-        "new": "يتيح Next AI Draw.io للذكاء الاصطناعي رسم مخططات draw.io قابلة للتعديل من محادثة. Apache-2.0 للويب وسطح المكتب وMCP، والفرق عن MCP الرسمي. الخصوصية."
+        "new": "يتيح Next AI Draw.io للذكاء الاصطناعي رسم مخططات draw.io قابلة للتعديل من محادثة. Apache-2.0 للويب وسطح المكتب وMCP، والفرق عن MCP الرسمي."
       },
       {
         "field": "ko.metaDescription",
