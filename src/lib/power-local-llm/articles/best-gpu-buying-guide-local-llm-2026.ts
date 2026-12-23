@@ -564,7 +564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Choosing AMD without budgeting setup time.** The RX 6700 XT and RX 7800 XT are good value, but ROCm setup costs hours. Factor that time against the money saved versus an NVIDIA card.',
           '**Overbuying for 7B models.** If 7B models cover your use case, an RTX 4090 is wasted money and power. Match the tier to the model, not to the budget you happen to have.',
         ],
-        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-en.svg',
+        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-en.webp',
         imageCaption:
           'Seven common mistakes when buying a GPU for local LLMs: buying for speed over VRAM, confusing the 6 GB and 12 GB RTX 3060, expecting the 16 GB RTX 4060 Ti to be faster, anchoring on MSRP, ignoring power-supply needs, underbudgeting AMD setup time, and overbuying for 7B models.',
       },
@@ -1211,7 +1211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**AMD wählen, ohne Einrichtungszeit einzuplanen.** Die RX 6700 XT und RX 7800 XT bieten gutes Preis-Leistungs-Verhältnis, aber die ROCm-Einrichtung kostet Stunden. Rechnen Sie diese Zeit gegen das ersparte Geld gegenüber einer NVIDIA-Karte.',
           '**Für 7B-Modelle überdimensionieren.** Wenn 7B-Modelle Ihren Einsatzzweck abdecken, ist eine RTX 4090 verschwendetes Geld und verschwendeter Strom. Passen Sie die Klasse an das Modell an, nicht an das zufällig vorhandene Budget.',
         ],
-        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-de.svg',
+        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-de.webp',
         imageCaption:
           'Sieben häufige Fehler beim GPU-Kauf für lokale LLMs: nach Tempo statt VRAM kaufen, 6-GB- und 12-GB-RTX-3060 verwechseln, von der 16-GB-RTX-4060-Ti mehr Tempo erwarten, sich an der UVP orientieren, Netzteilbedarf ignorieren, AMD-Einrichtungszeit unterschätzen und für 7B-Modelle überdimensionieren.',
       },
@@ -1858,7 +1858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Choisir AMD sans budgéter le temps de configuration.** Le RX 6700 XT et le RX 7800 XT offrent un bon rapport qualité-prix, mais la configuration ROCm coûte des heures. Pesez ce temps face à l\'argent économisé par rapport à une carte NVIDIA.',
           '**Surdimensionner pour des modèles 7B.** Si les modèles 7B couvrent votre usage, un RTX 4090 est de l\'argent et de l\'énergie gaspillés. Adaptez la gamme au modèle, pas au budget dont vous disposez.',
         ],
-        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-en.svg',
+        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-fr.webp',
         imageCaption:
           'Sept erreurs courantes à l\'achat d\'un GPU pour LLM locaux : acheter pour la vitesse plutôt que la VRAM, confondre les RTX 3060 6 Go et 12 Go, attendre du RTX 4060 Ti 16 Go qu\'il soit plus rapide, s\'ancrer sur le tarif de lancement, ignorer les besoins d\'alimentation, sous-budgéter le temps de configuration AMD et surdimensionner pour des modèles 7B.',
       },
@@ -2504,7 +2504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**セットアップ時間を見込まずにAMDを選ぶ。** RX 6700 XTとRX 7800 XTはコストパフォーマンスが良いですが、ROCmのセットアップに数時間かかります。その時間をNVIDIAカードに対して節約できる金額と比べてください。',
           '**7Bモデルのために過剰投資する。** 7Bモデルで用途が足りるなら、RTX 4090はお金と電力の無駄です。たまたまある予算ではなく、モデルに価格帯を合わせてください。',
         ],
-        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-en.svg',
+        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-ja.webp',
         imageCaption:
           'ローカルLLM向けGPU購入でよくある7つの間違い：VRAMより速度で買う、6 GBと12 GBのRTX 3060を混同する、16 GBのRTX 4060 Tiが速いと期待する、メーカー希望小売価格を基準にする、電源要件を無視する、AMDのセットアップ時間を過小評価する、7Bモデルのために過剰投資する。',
       },
@@ -3150,7 +3150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**选 AMD 却不为配置时间留预算。** RX 6700 XT 和 RX 7800 XT 性价比不错，但 ROCm 配置要花数小时。把这段时间与相对 NVIDIA 显卡省下的钱放在一起权衡。',
           '**为 7B 模型过度购买。** 如果 7B 模型覆盖你的用途，RTX 4090 就是浪费钱和电。把档次匹配模型，而不是匹配你手头恰好有的预算。',
         ],
-        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-en.svg',
+        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-zh.webp',
         imageCaption:
           '为本地大模型买显卡的七个常见错误：重速度轻显存、混淆 6 GB 与 12 GB 的 RTX 3060、以为 16 GB 的 RTX 4060 Ti 更快、以建议零售价为锚、忽视电源需求、低估 AMD 配置时间、为 7B 模型过度购买。',
       },
@@ -3808,7 +3808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Elegir AMD sin presupuestar el tiempo de configuración.** La RX 6700 XT y la RX 7800 XT son buena relación calidad-precio, pero la configuración de ROCm cuesta horas. Pondera ese tiempo frente al dinero ahorrado frente a una tarjeta NVIDIA.',
           '**Comprar en exceso para modelos de 7B.** Si los modelos de 7B cubren tu caso de uso, una RTX 4090 es dinero y energía desperdiciados. Adapta el rango al modelo, no al presupuesto que por casualidad tienes.',
         ],
-        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-en.svg',
+        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-es.webp',
         imageCaption:
           'Siete errores comunes al comprar una GPU para LLMs locales: comprar por velocidad sobre VRAM, confundir la RTX 3060 de 6 GB y 12 GB, esperar que la RTX 4060 Ti de 16 GB sea más rápida, anclarse al precio de lista, ignorar las necesidades de la fuente de alimentación, no presupuestar el tiempo de configuración de AMD y comprar en exceso para modelos de 7B.',
       },
@@ -4467,7 +4467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Escolher AMD sem orçar o tempo de configuração.** A RX 6700 XT e a RX 7800 XT são bom custo-benefício, mas a configuração ROCm custa horas. Pese esse tempo em relação ao dinheiro economizado em comparação a uma placa NVIDIA.',
           '**Comprar demais para modelos 7B.** Se modelos 7B cobrem seu caso de uso, uma RTX 4090 é dinheiro e energia desperdiçados. Combine a faixa com o modelo, não com o orçamento que você acidentalmente tem.',
         ],
-        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-en.svg',
+        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-pt.webp',
         imageCaption:
           'Sete erros comuns ao comprar uma GPU para LLMs locais: comprar por velocidade em vez de VRAM, confundir a RTX 3060 de 6 GB e 12 GB, esperar que a RTX 4060 Ti de 16 GB seja mais rápida, ancorar no preço de lista, ignorar as necessidades da fonte de alimentação, não orçar o tempo de configuração AMD e comprar demais para modelos 7B.',
       },
@@ -5127,7 +5127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**اختيار AMD دون حساب وقت الإعداد.** RX 6700 XT وRX 7800 XT قيمتهما جيدة، لكن إعداد ROCm يستغرق ساعات. قارن ذلك الوقت بالمال الموفَّر مقابل بطاقة NVIDIA.',
           '**الإفراط في الشراء لنماذج 7B.** إن كانت نماذج 7B تغطي حالتك، فـRTX 4090 مال وطاقة مهدرة. طابق الفئة مع النموذج، لا مع الميزانية التي تملكها.',
         ],
-        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-en.svg',
+        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-ar.webp',
         imageCaption:
           'سبعة أخطاء شائعة عند شراء GPU للنماذج اللغوية المحلية: الشراء للسرعة قبل VRAM، والخلط بين RTX 3060 بـ6 و12 جيجابايت، وتوقع أن تكون RTX 4060 Ti 16GB أسرع، والتمسك بسعر القائمة، وتجاهل احتياجات وحدة الطاقة، وإغفال وقت إعداد AMD، والإفراط في الشراء لنماذج 7B.',
       },
@@ -5786,7 +5786,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**AMD를 선택하면서 설정 시간을 예산에 포함하지 않기.** RX 6700 XT와 RX 7800 XT는 좋은 가성비이지만, ROCm 설정은 몇 시간이 걸립니다. 절약된 금액 대비 NVIDIA 카드와 비교하여 그 시간을 고려하십시오.',
           '**7B 모델에 과다 구매하기.** 7B 모델이 사용 사례를 커버한다면 RTX 4090은 낭비된 돈과 에너지입니다. 우연히 가진 예산이 아닌 모델에 맞게 등급을 조정하십시오.',
         ],
-        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-en.svg',
+        image: '/images/best-gpu-buying-guide-local-llm-2026-common-mistakes-hero-ko.webp',
         imageCaption:
           '로컬 LLM용 GPU 구매 시 7가지 일반적인 실수: VRAM보다 속도로 구매, RTX 3060 6 GB와 12 GB 혼동, RTX 4060 Ti 16 GB가 더 빠를 것이라는 기대, 출시 가격 기준, 파워 서플라이 요구 사항 무시, AMD 설정 시간 미예산, 7B 모델에 과다 구매.',
       },
