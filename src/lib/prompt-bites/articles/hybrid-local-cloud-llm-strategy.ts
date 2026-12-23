@@ -75,14 +75,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Local-first with cloud fallback:** attempt every request locally first, and only fall back to the cloud on a timeout or explicit local failure (e.g., out-of-memory on a large request). Simple to implement on top of an existing local-only setup, but adds latency for the requests that do end up falling back, since they wait out the local attempt first.',
           'In all three patterns, an API-compatibility layer between your application and both inference backends keeps the routing decision invisible to the rest of your app — the application code just calls one endpoint, and the routing logic decides behind that endpoint which backend actually serves the request.',
           'For the cost side of this decision — what a cloud GPU actually costs per hour, and how that compares to your local hardware\'s amortized cost — see [Cloud GPU Cost Per Hour](/prompt-bites/cloud-gpu-cost-per-hour) and [Runpod vs. Vast.ai Pricing](/prompt-bites/runpod-vs-vastai-pricing) for provider-specific numbers to plug into the threshold decisions above.',
-          'For the cloud side of a hybrid setup, compare [cloud GPU and API providers](/power-local-llm/best-cloud-gpu-providers); the [Novita AI review](/power-local-llm/novita-ai-review) covers one provider whose [documentation](https://docs.novita.ai/), read on 23 December 2026, describes model APIs and a GPU cloud; PromptQuorum did not test it.',
+          'For the cloud side of a hybrid setup, compare [cloud GPU and API providers](/power-local-llm/best-cloud-gpu-providers); the [Novita AI review](/power-local-llm/novita-ai-review) covers one provider whose documentation, read on 23 December 2026, describes [model APIs](https://docs.novita.ai/) and [GPU instances](https://docs.novita.ai/guides/gpu-instance-faq); PromptQuorum did not test it.',
         ],
       },
       localLimits: {
         id: 'local-limits',
         title: 'Local Limits to Check Before You Route',
         content: [
-          '<strong>A routing rule only works if it knows what the local server can actually take.</strong> Three limits cause most surprises.',
+          '<strong>A routing rule only works if it knows what the local server can actually take.</strong> Three limits are worth checking first.',
         ],
         items: [
           '**Context size:** a local server runs with a configured context size that can be smaller than the one the model supports. Ollama\'s [context length documentation](https://docs.ollama.com/context-length) says its default depends on available VRAM (4k tokens below 24 GiB) and that agents and coding tools should be set to at least 64,000 tokens (read on 23 December 2026). One developer [reports](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b) that a request longer than the allocated context was truncated without any error (read on 23 December 2026; PromptQuorum did not reproduce this). Compare each request\'s token count with the context size the server is really running with, and route requests that do not fit to the cloud.',
@@ -94,12 +94,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'sensitive-data',
         title: 'Deciding Which Requests May Leave Your Machine',
         content: [
-          '<strong>Routing code can only enforce a data policy that already exists.</strong> Write the policy first, then pick the pattern.',
+          '<strong>Routing code can only enforce a data policy that already exists.</strong> Write the policy first, then pick the pattern. This section is general information, not legal advice.',
         ],
         items: [
           '**Three groups:** cloud allowed, cloud not allowed, and case by case with a named owner who decides. Send the third group to the local side until that owner has decided.',
           '**Tag by data source, not by keyword:** a developer [writes](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166) that routing on words such as "bank" or "password" was easy to bypass, that the sensitive data was already in the prompt before the routing decision ran, and that a timeout on the local node had triggered a fallback to a cloud API; the fix described pins requests from sensitive data sources to the local node with no cloud fallback (read on 23 December 2026; PromptQuorum did not test this).',
-          '**Placeholders as a middle path:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 November 2026, read on 23 December 2026) describes a vendor product that replaces names and organisations with labels such as "Person 1" before a prompt goes to a cloud model and restores them locally afterwards; according to the vendor, it can also keep a request fully local when a policy requires it. PromptQuorum did not test the product, and a filter of this kind can miss sensitive data.',
+          '**Placeholders as a middle path:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 November 2026, read on 23 December 2026) describes a vendor\'s browser add-on that replaces names and organisations with labels such as "Person 1" before a prompt goes to a cloud model and restores them locally afterwards; according to the vendor, its separate central gateway can keep a request fully local when a policy requires it. PromptQuorum did not test either product, and a filter of this kind can miss sensitive data. As a Korean example, [Yozm IT](https://yozm.wishket.com/magazine/detail/3918/) (27 August 2026, read on 23 December 2026) describes an experiment on 50 synthetic inputs with the author\'s own rule-based filter: it found all 40 items with a fixed format but left 10 project names and schedules unchanged, and the author concludes that a person should check before sending. PromptQuorum did not reproduce this.',
           '**Keep the cloud for general work:** an enterprise-IT guide on [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) lists moving all work on-premises as a common mistake, because convenience drops and staff end up on unapproved tools (read on 23 December 2026). Send only the workloads that need it to the local side.',
         ],
       },
@@ -107,12 +107,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'common-mistakes',
         title: 'Common Mistakes in Hybrid Routing',
         content: [
-          '<strong>Most hybrid failures come from the routing layer, not the models.</strong> Four mistakes recur in real setups.',
+          '<strong>Routing-layer mistakes are a common cause of hybrid problems.</strong> Four are worth guarding against.',
         ],
         items: [
           '**Silent fallback for sensitive data:** if local inference fails and the router quietly sends a sensitivity-tagged request to the cloud, your data policy is broken without anyone noticing. Make sensitive requests fail closed: return an error instead of falling back.',
           '**No cap on cloud spend:** a burst rule with no budget ceiling turns a traffic spike or a retry loop into an open-ended bill. Set a spending limit and a maximum number of fallback attempts; one cloud fallback is usually enough.',
-          '**Assuming local and cloud models behave identically:** different models format output, follow instructions and handle long context differently. Test your prompts against both backends and validate the output structure before returning it.',
+          '**Assuming local and cloud models behave identically:** different models format output, follow instructions and handle long context differently. Test your prompts against both backends and validate the output structure before returning it. As a Japanese example, [WEEL](https://weel.co.jp/media/hybrid-ai/), an AI development and consulting company, reports from its own test (read on 23 December 2026) that with AnythingLLM\'s RAG left at its default settings, 3 of 6 questions did not retrieve the document; it says the cause is thought to be the default similarity threshold of 0.25 against Japanese document scores of 0.14 to 0.26, and that all six questions were answered correctly after the threshold was adjusted. PromptQuorum did not reproduce this.',
           '**Not logging routing decisions:** without a record of which backend served each request and why, you cannot tell whether your threshold is right or whether quality is degrading. Log the backend, the routing reason, latency and cost for every request.',
         ],
       },
@@ -121,8 +121,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'How This Page Was Built',
         content: '**PromptQuorum did not run the tools or routers named on this page.** The routing patterns summarise common practice; statements by vendors and developers are attributed and were read on 23 December 2026.',
         items: [
-          '**Documentation:** [Ollama context length](https://docs.ollama.com/context-length) and [FAQ](https://docs.ollama.com/faq), [Ollama OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility), [LiteLLM Router](https://docs.litellm.ai/docs/routing) and [Novita AI](https://docs.novita.ai/).',
-          '**Third-party write-ups, cited as published:** two DEV Community posts by individual developers, a Computerwoche report on a vendor product and a Hatenabase guide. PromptQuorum did not reproduce their results.',
+          '**Documentation:** [Ollama context length](https://docs.ollama.com/context-length) and [FAQ](https://docs.ollama.com/faq), [Ollama OpenAI compatibility](https://docs.ollama.com/api/openai-compatibility), [LiteLLM Router](https://docs.litellm.ai/docs/routing) and Novita AI ([model APIs](https://docs.novita.ai/), [GPU instance FAQ](https://docs.novita.ai/guides/gpu-instance-faq)).',
+          '**Third-party write-ups, cited as published:** two DEV Community posts by individual developers, a Computerwoche report on two vendor products, a Hatenabase guide, a WEEL media article (the company\'s own test) and a Yozm IT article (the author\'s own experiment). PromptQuorum did not reproduce their results.',
           '**Not covered:** prices, speed and quality of any local model or cloud service; check provider pages before deciding.',
           '**Examples:** the 95% figure above is an illustration, not a measurement.',
         ],
@@ -240,14 +240,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Lokal zuerst mit Cloud-Fallback:** Jede Anfrage wird zunächst lokal versucht, und nur bei Timeout oder explizitem lokalem Fehler (z. B. Speicherüberlauf bei einer großen Anfrage) weicht sie auf die Cloud aus. Einfach auf einem bestehenden reinen Lokal-Setup umzusetzen, erhöht aber die Latenz für die Anfragen, die tatsächlich ausweichen, da sie zunächst den lokalen Versuch abwarten.',
           'In allen drei Mustern hält eine API-kompatible Schicht zwischen Ihrer Anwendung und beiden Inferenz-Backends die Routing-Entscheidung für den Rest Ihrer Anwendung unsichtbar — der Anwendungscode ruft nur einen Endpunkt auf, und die Routing-Logik entscheidet dahinter, welches Backend die Anfrage tatsächlich bedient.',
           'Für die Kostenseite dieser Entscheidung — was eine Cloud-GPU pro Stunde tatsächlich kostet und wie sich das zu den amortisierten Kosten Ihrer lokalen Hardware verhält — siehe [Cloud-GPU-Kosten pro Stunde](/de/prompt-bites/cloud-gpu-cost-per-hour) und [Runpod vs. Vast.ai Preise](/de/prompt-bites/runpod-vs-vastai-pricing) für anbieterspezifische Zahlen, die Sie in die obigen Schwellenwert-Entscheidungen einsetzen können.',
-          'Für die Cloud-Seite eines Hybrid-Setups vergleichen Sie [Cloud-GPU- und API-Anbieter](/de/power-local-llm/best-cloud-gpu-providers); die [Novita-AI-Rezension](/de/power-local-llm/novita-ai-review) behandelt einen Anbieter, dessen [Dokumentation](https://docs.novita.ai/) (gelesen am 23. Dezember 2026) Modell-APIs und eine GPU-Cloud beschreibt; PromptQuorum hat ihn nicht getestet.',
+          'Für die Cloud-Seite eines Hybrid-Setups vergleichen Sie [Cloud-GPU- und API-Anbieter](/de/power-local-llm/best-cloud-gpu-providers); die [Novita-AI-Rezension](/de/power-local-llm/novita-ai-review) behandelt einen Anbieter, dessen Dokumentation (gelesen am 23. Dezember 2026) [Modell-APIs](https://docs.novita.ai/) und [GPU-Instanzen](https://docs.novita.ai/guides/gpu-instance-faq) beschreibt; PromptQuorum hat ihn nicht getestet.',
         ],
       },
       localLimits: {
         id: 'local-limits',
         title: 'Lokale Grenzen, die Sie vor dem Routing prüfen sollten',
         content: [
-          '<strong>Eine Routing-Regel funktioniert nur, wenn sie weiß, was der lokale Server tatsächlich verarbeiten kann.</strong> Drei Grenzen sorgen für die meisten Überraschungen.',
+          '<strong>Eine Routing-Regel funktioniert nur, wenn sie weiß, was der lokale Server tatsächlich verarbeiten kann.</strong> Drei Grenzen sollten Sie zuerst prüfen.',
         ],
         items: [
           '**Kontextgröße:** Ein lokaler Server läuft mit einer eingestellten Kontextgröße, die kleiner sein kann als die vom Modell unterstützte. Laut der [Dokumentation zur Kontextlänge von Ollama](https://docs.ollama.com/context-length) hängt der Standardwert vom verfügbaren VRAM ab (4k Tokens unter 24 GiB), und Agenten sowie Coding-Tools sollten auf mindestens 64.000 Tokens gesetzt werden (gelesen am 23. Dezember 2026). Ein Entwickler [berichtet](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b), dass eine Anfrage, die länger als der zugewiesene Kontext war, ohne jede Fehlermeldung abgeschnitten wurde (gelesen am 23. Dezember 2026; PromptQuorum hat das nicht nachgestellt). Vergleichen Sie die Token-Zahl jeder Anfrage mit der Kontextgröße, mit der der Server tatsächlich läuft, und leiten Sie Anfragen, die nicht passen, an die Cloud weiter.',
@@ -259,12 +259,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'sensitive-data',
         title: 'Entscheiden, welche Anfragen Ihre Maschine verlassen dürfen',
         content: [
-          '<strong>Routing-Code kann nur eine Datenrichtlinie durchsetzen, die bereits existiert.</strong> Legen Sie zuerst die Richtlinie fest und wählen Sie dann das Muster.',
+          '<strong>Routing-Code kann nur eine Datenrichtlinie durchsetzen, die bereits existiert.</strong> Legen Sie zuerst die Richtlinie fest und wählen Sie dann das Muster. Dieser Abschnitt ist eine allgemeine Information und keine Rechtsberatung.',
         ],
         items: [
           '**Drei Gruppen:** Cloud erlaubt, Cloud nicht erlaubt und im Einzelfall mit einer benannten Person, die entscheidet. Leiten Sie die dritte Gruppe an die lokale Seite, bis diese Person entschieden hat.',
           '**Nach Datenquelle markieren, nicht nach Stichwort:** Ein Entwickler [schreibt](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166), dass sich ein Routing nach Wörtern wie „bank“ oder „password“ leicht umgehen ließ, dass die sensiblen Daten schon im Prompt standen, bevor die Routing-Entscheidung lief, und dass ein Timeout des lokalen Knotens einen Fallback auf eine Cloud-API ausgelöst hatte; die beschriebene Lösung bindet Anfragen aus sensiblen Datenquellen fest an den lokalen Knoten, ohne Cloud-Fallback (gelesen am 23. Dezember 2026; PromptQuorum hat das nicht getestet).',
-          '**Platzhalter als Mittelweg:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19. November 2026, gelesen am 23. Dezember 2026) beschreibt ein Anbieterprodukt, das Namen und Organisationen vor dem Senden eines Prompts an ein Cloud-Modell durch Bezeichnungen wie „Person 1“ ersetzt und sie danach lokal wieder einsetzt; laut Anbieter kann es eine Anfrage auch vollständig lokal verarbeiten, wenn eine Richtlinie das verlangt. PromptQuorum hat das Produkt nicht getestet, und ein solcher Filter kann sensible Daten übersehen.',
+          '**Platzhalter als Mittelweg:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19. November 2026, gelesen am 23. Dezember 2026) beschreibt ein Browser-Add-on eines Anbieters, das Namen und Organisationen vor dem Senden eines Prompts an ein Cloud-Modell durch Bezeichnungen wie „Person 1“ ersetzt und sie danach lokal wieder einsetzt; laut Anbieter kann dessen separates zentrales Gateway eine Anfrage vollständig lokal verarbeiten, wenn eine Richtlinie das verlangt. PromptQuorum hat keines der beiden Produkte getestet, und ein solcher Filter kann sensible Daten übersehen. Als koreanisches Beispiel beschreibt [Yozm IT](https://yozm.wishket.com/magazine/detail/3918/) (27. August 2026, gelesen am 23. Dezember 2026) einen Versuch mit 50 synthetischen Eingaben und einem selbst gebauten regelbasierten Filter des Autors: Er fand alle 40 Einträge mit festem Format, ließ aber 10 Projektnamen und Termine unverändert; der Autor folgert, dass vor dem Senden ein Mensch prüfen sollte. PromptQuorum hat das nicht nachgestellt.',
           '**Die Cloud für allgemeine Arbeit behalten:** Ein Leitfaden zur Unternehmens-IT auf [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) nennt es einen häufigen Fehler, alle Arbeit On-Premises zu verlagern, weil dann der Komfort sinkt und Mitarbeitende zu nicht freigegebenen Tools greifen (gelesen am 23. Dezember 2026). Leiten Sie nur die Workloads an die lokale Seite, die das brauchen.',
         ],
       },
@@ -272,12 +272,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'common-mistakes',
         title: 'Häufige Fehler beim Hybrid-Routing',
         content: [
-          '<strong>Die meisten Hybrid-Probleme entstehen in der Routing-Schicht, nicht in den Modellen.</strong> Vier Fehler treten in der Praxis immer wieder auf.',
+          '<strong>Fehler in der Routing-Schicht sind eine häufige Ursache für Hybrid-Probleme.</strong> Auf vier Fehler sollten Sie besonders achten.',
         ],
         items: [
           '**Stilles Ausweichen bei sensiblen Daten:** Fällt die lokale Inferenz aus und der Router schickt eine als sensibel markierte Anfrage stillschweigend an die Cloud, ist Ihre Datenrichtlinie verletzt, ohne dass es jemand merkt. Lassen Sie sensible Anfragen „fail closed“ scheitern: Fehler zurückgeben statt auszuweichen.',
           '**Keine Obergrenze für Cloud-Kosten:** Eine Ausweichregel ohne Budgetgrenze macht aus einer Lastspitze oder einer Wiederholungsschleife eine unbegrenzte Rechnung. Legen Sie ein Ausgabenlimit und eine maximale Zahl an Ausweichversuchen fest; ein Cloud-Fallback genügt meist.',
-          '**Annahme, lokale und Cloud-Modelle verhielten sich gleich:** Unterschiedliche Modelle formatieren Ausgaben, befolgen Anweisungen und verarbeiten langen Kontext unterschiedlich. Testen Sie Ihre Prompts gegen beide Backends und prüfen Sie die Ausgabestruktur, bevor Sie sie zurückgeben.',
+          '**Annahme, lokale und Cloud-Modelle verhielten sich gleich:** Unterschiedliche Modelle formatieren Ausgaben, befolgen Anweisungen und verarbeiten langen Kontext unterschiedlich. Testen Sie Ihre Prompts gegen beide Backends und prüfen Sie die Ausgabestruktur, bevor Sie sie zurückgeben. Als japanisches Beispiel berichtet [WEEL](https://weel.co.jp/media/hybrid-ai/), ein Unternehmen für KI-Entwicklung und -Beratung, aus einem eigenen Test (gelesen am 23. Dezember 2026), dass bei AnythingLLM mit RAG in den Standardeinstellungen bei 3 von 6 Fragen das Dokument nicht gefunden wurde; als Ursache vermutet WEEL den Standard-Ähnlichkeitsschwellenwert von 0,25 bei Werten von 0,14 bis 0,26 für japanische Dokumente, und nach Anpassung des Schwellenwerts seien alle sechs Fragen richtig beantwortet worden. PromptQuorum hat das nicht nachgestellt.',
           '**Routing-Entscheidungen nicht protokollieren:** Ohne Aufzeichnung, welches Backend welche Anfrage warum bedient hat, erkennen Sie weder, ob der Schwellenwert stimmt, noch ob die Qualität sinkt. Protokollieren Sie Backend, Routing-Grund, Latenz und Kosten jeder Anfrage.',
         ],
       },
@@ -286,8 +286,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'So ist diese Seite entstanden',
         content: '**PromptQuorum hat die auf dieser Seite genannten Tools und Router nicht ausgeführt.** Die Routing-Muster fassen gängige Praxis zusammen; Aussagen von Anbietern und Entwicklern sind zugeordnet und wurden am 23. Dezember 2026 gelesen.',
         items: [
-          '**Dokumentation:** [Ollama Kontextlänge](https://docs.ollama.com/context-length) und [FAQ](https://docs.ollama.com/faq), [Ollama OpenAI-Kompatibilität](https://docs.ollama.com/api/openai-compatibility), [LiteLLM Router](https://docs.litellm.ai/docs/routing) und [Novita AI](https://docs.novita.ai/).',
-          '**Beiträge Dritter, wie veröffentlicht zitiert:** zwei DEV-Community-Beiträge einzelner Entwickler, ein Computerwoche-Bericht über ein Anbieterprodukt und ein Hatenabase-Leitfaden. PromptQuorum hat deren Ergebnisse nicht nachgestellt.',
+          '**Dokumentation:** [Ollama Kontextlänge](https://docs.ollama.com/context-length) und [FAQ](https://docs.ollama.com/faq), [Ollama OpenAI-Kompatibilität](https://docs.ollama.com/api/openai-compatibility), [LiteLLM Router](https://docs.litellm.ai/docs/routing) und Novita AI ([Modell-APIs](https://docs.novita.ai/), [GPU-Instanzen-FAQ](https://docs.novita.ai/guides/gpu-instance-faq)).',
+          '**Beiträge Dritter, wie veröffentlicht zitiert:** zwei DEV-Community-Beiträge einzelner Entwickler, ein Computerwoche-Bericht über zwei Anbieterprodukte, ein Hatenabase-Leitfaden, ein WEEL-Medienartikel (eigener Test des Unternehmens) und ein Yozm-IT-Artikel (eigenes Experiment des Autors). PromptQuorum hat deren Ergebnisse nicht nachgestellt.',
           '**Nicht abgedeckt:** Preise, Geschwindigkeit und Qualität lokaler Modelle oder Cloud-Dienste; prüfen Sie vor der Entscheidung die Seiten der Anbieter.',
           '**Beispiele:** Die Zahl 95 % oben ist ein Beispiel, keine Messung.',
         ],
@@ -302,7 +302,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Erzeugt hybrides Routing spürbare Latenz?',
-            a: 'Im üblichen Fall meist vernachlässigbar, da die meisten Anfragen lokal bleiben und den Cloud-Pfad der Routing-Entscheidung nie berühren. Die Anfragen, die tatsächlich an die Cloud gehen, zahlen eine echte Latenzkosten — die Netzwerklaufzeit plus, bei einem Lokal-zuerst-Fallback-Muster, die Zeit für den fehlgeschlagenen lokalen Versuch zuvor — legen Sie daher Ihren latenzempfindlichsten Traffic auf den Pfad, der diesen zusätzlichen Sprung vermeidet.',
+            a: 'Im üblichen Fall meist vernachlässigbar, da die meisten Anfragen lokal bleiben und den Cloud-Pfad der Routing-Entscheidung nie berühren. Die Anfragen, die tatsächlich an die Cloud gehen, zahlen echte Latenzkosten — die Netzwerklaufzeit plus, bei einem Lokal-zuerst-Fallback-Muster, die Zeit für den fehlgeschlagenen lokalen Versuch zuvor — legen Sie daher Ihren latenzempfindlichsten Traffic auf den Pfad, der diesen zusätzlichen Sprung vermeidet.',
           },
           {
             q: 'Kann ich sensible Daten vollständig lokal halten und trotzdem weniger sensible Workloads in die Cloud auslagern?',
@@ -405,14 +405,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Local d\'abord avec repli cloud :** tentez chaque requête d\'abord en local, et ne basculez vers le cloud qu\'en cas de délai dépassé ou d\'échec local explicite (par exemple, dépassement de mémoire sur une requête volumineuse). Simple à mettre en œuvre sur une configuration purement locale existante, mais ajoute de la latence pour les requêtes qui finissent par basculer, puisqu\'elles attendent d\'abord l\'échec de la tentative locale.',
           'Dans les trois schémas, une couche de compatibilité API entre votre application et les deux backends d\'inférence rend la décision de routage invisible pour le reste de votre application — le code applicatif appelle un seul point d\'accès, et la logique de routage décide en coulisses quel backend traite réellement la requête.',
           'Pour le volet coût de cette décision — ce que coûte réellement un GPU cloud à l\'heure, et comment cela se compare au coût amorti de votre matériel local — voir [Coût d\'un GPU Cloud par Heure](/fr/prompt-bites/cloud-gpu-cost-per-hour) et [Tarifs Runpod vs. Vast.ai](/fr/prompt-bites/runpod-vs-vastai-pricing) pour des chiffres spécifiques aux fournisseurs à intégrer dans les décisions de seuil ci-dessus.',
-          'Pour le côté cloud d\'une architecture hybride, comparez les [fournisseurs de GPU cloud et d\'API](/fr/power-local-llm/best-cloud-gpu-providers) ; l\'[avis sur Novita AI](/fr/power-local-llm/novita-ai-review) porte sur un fournisseur dont la [documentation](https://docs.novita.ai/) (lue le 23 décembre 2026) décrit des API de modèles et un cloud GPU ; PromptQuorum ne l\'a pas testé.',
+          'Pour le côté cloud d\'une architecture hybride, comparez les [fournisseurs de GPU cloud et d\'API](/fr/power-local-llm/best-cloud-gpu-providers) ; l\'[avis sur Novita AI](/fr/power-local-llm/novita-ai-review) porte sur un fournisseur dont la documentation (lue le 23 décembre 2026) décrit des [API de modèles](https://docs.novita.ai/) et des [instances GPU](https://docs.novita.ai/guides/gpu-instance-faq) ; PromptQuorum ne l\'a pas testé.',
         ],
       },
       localLimits: {
         id: 'local-limits',
         title: 'Limites locales à examiner avant de router',
         content: [
-          '<strong>Une règle de routage ne fonctionne que si elle sait ce que le serveur local peut réellement traiter.</strong> Trois limites causent la plupart des surprises.',
+          '<strong>Une règle de routage ne fonctionne que si elle sait ce que le serveur local peut réellement traiter.</strong> Trois limites méritent d\'être vérifiées en premier.',
         ],
         items: [
           '**Taille de contexte :** un serveur local tourne avec une taille de contexte configurée, qui peut être inférieure à celle que le modèle prend en charge. D\'après la [documentation d\'Ollama sur la longueur de contexte](https://docs.ollama.com/context-length), la valeur par défaut dépend de la VRAM disponible (4k jetons sous 24 GiB) et les agents et outils de codage devraient être réglés sur au moins 64 000 jetons (lu le 23 décembre 2026). Un développeur [rapporte](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b) qu\'une requête plus longue que le contexte alloué a été tronquée sans aucune erreur (lu le 23 décembre 2026 ; PromptQuorum n\'a pas reproduit ce cas). Comparez le nombre de jetons de chaque requête avec la taille de contexte réellement utilisée par le serveur, et envoyez vers le cloud les requêtes qui ne tiennent pas.',
@@ -424,12 +424,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'sensitive-data',
         title: 'Décider quelles requêtes peuvent quitter votre machine',
         content: [
-          '<strong>Le code de routage ne peut appliquer qu\'une politique de données qui existe déjà.</strong> Rédigez d\'abord la politique, puis choisissez le schéma.',
+          '<strong>Le code de routage ne peut appliquer qu\'une politique de données qui existe déjà.</strong> Rédigez d\'abord la politique, puis choisissez le schéma. Cette section donne des informations générales, pas un conseil juridique.',
         ],
         items: [
           '**Trois groupes :** cloud autorisé, cloud interdit, et au cas par cas avec une personne nommée qui tranche. Envoyez le troisième groupe vers le côté local jusqu\'à ce que cette personne ait tranché.',
           '**Étiqueter selon la source des données, pas selon des mots-clés :** un développeur [écrit](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166) que le routage sur des mots comme « bank » ou « password » était facile à contourner, que les données sensibles se trouvaient déjà dans le prompt avant la décision de routage, et qu\'un délai dépassé sur le nœud local avait déclenché un repli vers une API cloud ; la solution décrite lie les requêtes issues de sources sensibles au nœud local, sans repli vers le cloud (lu le 23 décembre 2026 ; PromptQuorum n\'a pas testé cette méthode).',
-          '**Les marqueurs de remplacement, une voie intermédiaire :** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 novembre 2026, lu le 23 décembre 2026) décrit un produit d\'éditeur qui remplace noms et organisations par des étiquettes comme « Person 1 » avant l\'envoi d\'un prompt à un modèle cloud, puis les rétablit en local ; selon l\'éditeur, il peut aussi traiter une requête entièrement en local lorsqu\'une politique l\'exige. PromptQuorum n\'a pas testé ce produit, et un tel filtre peut laisser passer des données sensibles.',
+          '**Les marqueurs de remplacement, une voie intermédiaire :** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 novembre 2026, lu le 23 décembre 2026) décrit un module complémentaire de navigateur d\'un éditeur qui remplace noms et organisations par des étiquettes comme « Person 1 » avant l\'envoi d\'un prompt à un modèle cloud, puis les rétablit en local ; selon l\'éditeur, sa passerelle centrale distincte peut traiter une requête entièrement en local lorsqu\'une politique l\'exige. PromptQuorum n\'a testé aucun des deux produits, et un tel filtre peut laisser passer des données sensibles. Exemple coréen : [Yozm IT](https://yozm.wishket.com/magazine/detail/3918/) (27 août 2026, lu le 23 décembre 2026) décrit une expérience sur 50 entrées synthétiques avec le filtre à règles que l\'auteur a lui-même conçu : il a trouvé les 40 éléments de format régulier, mais a laissé inchangés 10 noms de projet et calendriers ; l\'auteur conclut qu\'une personne doit vérifier avant l\'envoi. PromptQuorum n\'a pas reproduit ce cas.',
           '**Garder le cloud pour le travail courant :** un guide d\'informatique d\'entreprise sur [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) cite comme erreur fréquente le fait de tout déplacer sur site, car le confort baisse et le personnel se tourne vers des outils non approuvés (lu le 23 décembre 2026). N\'envoyez vers le côté local que les charges qui l\'exigent.',
         ],
       },
@@ -437,12 +437,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'common-mistakes',
         title: 'Erreurs courantes du routage hybride',
         content: [
-          '<strong>La plupart des échecs hybrides viennent de la couche de routage, pas des modèles.</strong> Quatre erreurs reviennent dans les configurations réelles.',
+          '<strong>Les erreurs de la couche de routage sont une cause fréquente de problèmes hybrides.</strong> Quatre d\'entre elles méritent une attention particulière.',
         ],
         items: [
           '**Repli silencieux pour les données sensibles :** si l\'inférence locale échoue et que le routeur envoie discrètement au cloud une requête marquée comme sensible, votre politique de données est enfreinte sans que personne ne le remarque. Faites échouer les requêtes sensibles en mode « fail closed » : renvoyez une erreur plutôt que de basculer.',
           '**Aucun plafond de dépenses cloud :** une règle de bascule sans budget maximal transforme un pic de trafic ou une boucle de nouvelles tentatives en facture illimitée. Fixez une limite de dépenses et un nombre maximal de tentatives de repli ; un seul repli cloud suffit en général.',
-          '**Supposer que les modèles locaux et cloud se comportent à l\'identique :** des modèles différents formatent les sorties, suivent les instructions et gèrent le contexte long différemment. Testez vos prompts sur les deux backends et validez la structure de la sortie avant de la renvoyer.',
+          '**Supposer que les modèles locaux et cloud se comportent à l\'identique :** des modèles différents formatent les sorties, suivent les instructions et gèrent le contexte long différemment. Testez vos prompts sur les deux backends et validez la structure de la sortie avant de la renvoyer. Exemple japonais : [WEEL](https://weel.co.jp/media/hybrid-ai/), société de développement et de conseil en IA, rapporte, à partir de son propre test (lu le 23 décembre 2026), qu\'avec le RAG d\'AnythingLLM laissé aux réglages par défaut, le document n\'a pas été retrouvé pour 3 questions sur 6 ; selon WEEL, la cause serait le seuil de similarité par défaut de 0,25, face à des scores de 0,14 à 0,26 pour les documents japonais, et les six questions ont reçu une bonne réponse après ajustement du seuil. PromptQuorum n\'a pas reproduit ce cas.',
           '**Ne pas journaliser les décisions de routage :** sans trace du backend ayant servi chaque requête et de la raison, impossible de savoir si le seuil est bon ou si la qualité se dégrade. Journalisez le backend, le motif de routage, la latence et le coût de chaque requête.',
         ],
       },
@@ -451,8 +451,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Comment cette page a été établie',
         content: '**PromptQuorum n\'a pas exécuté les outils et routeurs cités sur cette page.** Les schémas de routage résument des pratiques courantes ; les déclarations d\'éditeurs et de développeurs sont attribuées et ont été lues le 23 décembre 2026.',
         items: [
-          '**Documentation :** [longueur de contexte Ollama](https://docs.ollama.com/context-length) et [FAQ](https://docs.ollama.com/faq), [compatibilité OpenAI d\'Ollama](https://docs.ollama.com/api/openai-compatibility), [routeur LiteLLM](https://docs.litellm.ai/docs/routing) et [Novita AI](https://docs.novita.ai/).',
-          '**Contributions de tiers, citées telles que publiées :** deux articles de développeurs sur DEV Community, un reportage de Computerwoche sur un produit d\'éditeur et un guide de Hatenabase. PromptQuorum n\'a pas reproduit leurs résultats.',
+          '**Documentation :** [longueur de contexte Ollama](https://docs.ollama.com/context-length) et [FAQ](https://docs.ollama.com/faq), [compatibilité OpenAI d\'Ollama](https://docs.ollama.com/api/openai-compatibility), [routeur LiteLLM](https://docs.litellm.ai/docs/routing) et Novita AI ([API de modèles](https://docs.novita.ai/), [FAQ des instances GPU](https://docs.novita.ai/guides/gpu-instance-faq)).',
+          '**Contributions de tiers, citées telles que publiées :** deux articles de développeurs sur DEV Community, un reportage de Computerwoche sur deux produits d\'éditeur, un guide de Hatenabase, un article média de WEEL (test propre à l\'entreprise) et un article de Yozm IT (expérience propre à l\'auteur). PromptQuorum n\'a pas reproduit leurs résultats.',
           '**Hors périmètre :** prix, vitesses et qualité des modèles locaux ou des services cloud ; consultez les pages des fournisseurs avant de décider.',
           '**Exemples :** le chiffre de 95 % ci-dessus est une illustration, pas une mesure.',
         ],
@@ -570,14 +570,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**ローカル優先＋クラウドフォールバック：** まずすべてのリクエストをローカルで試行し、タイムアウトや明示的なローカル失敗（例：大きなリクエストでのメモリ不足）が発生した場合にのみクラウドにフォールバックします。既存のローカル専用構成の上に実装しやすい一方、実際にフォールバックするリクエストは先にローカルの試行を待つ分、レイテンシが増加します。',
           'これら3つの方式すべてにおいて、アプリケーションと両方の推論バックエンドの間にあるAPI互換レイヤーが、ルーティングの判断をアプリケーションの他の部分から見えなくします。アプリケーションのコードは1つのエンドポイントを呼び出すだけで、その裏側でルーティングロジックがどちらのバックエンドが実際にリクエストを処理するかを決定します。',
           'この判断のコスト面 — クラウドGPUが1時間あたり実際にいくらかかり、ローカルハードウェアの償却コストとどう比較されるか — については、[クラウドGPUの時間あたりコスト](/ja/prompt-bites/cloud-gpu-cost-per-hour)と[Runpod対Vast.aiの料金比較](/ja/prompt-bites/runpod-vs-vastai-pricing)で、上記のしきい値判断に使えるプロバイダー別の具体的な数値を確認できます。',
-          'ハイブリッド構成のクラウド側には、[クラウドGPU・APIプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)を比較してください。[Novita AIレビュー](/ja/power-local-llm/novita-ai-review)では、[ドキュメント](https://docs.novita.ai/)（2026年12月23日に読み取った）がモデルAPIとGPUクラウドを説明している1社を取り上げています。PromptQuorumはこのサービスを試していません。',
+          'ハイブリッド構成のクラウド側には、[クラウドGPU・APIプロバイダー](/ja/power-local-llm/best-cloud-gpu-providers)を比較してください。[Novita AIレビュー](/ja/power-local-llm/novita-ai-review)では、ドキュメント（2026年12月23日に読み取った）が[モデルAPI](https://docs.novita.ai/)と[GPUインスタンス](https://docs.novita.ai/guides/gpu-instance-faq)を説明している1社を取り上げています。PromptQuorumはこのサービスを試していません。',
         ],
       },
       localLimits: {
         id: 'local-limits',
         title: 'ルーティング前に調べるローカル側の制限',
         content: [
-          '<strong>ルーティングのルールは、ローカルサーバーが実際に何を処理できるかを知っていて初めて機能します。</strong>驚きの多くは次の3つの制限から生じます。',
+          '<strong>ルーティングのルールは、ローカルサーバーが実際に何を処理できるかを知っていて初めて機能します。</strong>まず確認したいのは次の3つの制限です。',
         ],
         items: [
           '**コンテキストサイズ：** ローカルサーバーは設定されたコンテキストサイズで動作し、それがモデルの対応サイズより小さいことがあります。[Ollamaのコンテキスト長のドキュメント](https://docs.ollama.com/context-length)によると、既定値は利用可能なVRAMによって決まり（24GiB未満では4kトークン）、エージェントやコーディングツールには少なくとも64,000トークンを設定すべきとされています（2026年12月23日に読み取った）。ある開発者は、割り当てられたコンテキストより長いリクエストがエラーなしで切り詰められたと[報告しています](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b)（2026年12月23日に読み取った。PromptQuorumは再現していません）。各リクエストのトークン数を、サーバーが実際に使っているコンテキストサイズと比較し、収まらないリクエストはクラウドへ送ってください。',
@@ -589,12 +589,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'sensitive-data',
         title: '自分のマシンの外に出してよいリクエストを決める',
         content: [
-          '<strong>ルーティングのコードが強制できるのは、すでに存在するデータポリシーだけです。</strong>まずポリシーを決め、そのあとで方式を選んでください。',
+          '<strong>ルーティングのコードが強制できるのは、すでに存在するデータポリシーだけです。</strong>まずポリシーを決め、そのあとで方式を選んでください。この節は一般的な情報であり、法的助言ではありません。',
         ],
         items: [
           '**3つのグループ：** クラウド可、クラウド不可、そして判断する担当者を決めたケースバイケースです。担当者が判断するまで、3つ目のグループはローカル側へ送ってください。',
           '**キーワードではなくデータの出どころでタグ付けする：** ある開発者は、「bank」や「password」といった語でのルーティングは回避されやすく、ルーティングの判断が行われる前に機密データがすでにプロンプトに入っていたこと、さらにローカルノードのタイムアウトがクラウドAPIへのフォールバックを起動していたことを[書いています](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166)。紹介されている対策は、機密データ源のリクエストをクラウドへのフォールバックなしでローカルノードに固定する方法です（2026年12月23日に読み取った。PromptQuorumは試していません）。',
-          '**プレースホルダーという中間策：** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html)（2026年11月19日付、2026年12月23日に読み取った）は、プロンプトをクラウドモデルへ送る前に氏名や組織を「Person 1」のようなラベルに置き換え、あとでローカルで元に戻すベンダー製品を紹介しています。ベンダーによれば、ポリシーが求める場合はリクエスト全体をローカルで処理することもできます。PromptQuorumはこの製品を試しておらず、この種のフィルターは機密データを見逃すことがあります。',
+          '**プレースホルダーという中間策：** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html)（2026年11月19日付、2026年12月23日に読み取った）は、プロンプトをクラウドモデルへ送る前に氏名や組織を「Person 1」のようなラベルに置き換え、あとでローカルで元に戻すベンダーのブラウザーアドオンを紹介しています。ベンダーによれば、別個の中央ゲートウェイは、ポリシーが求める場合にリクエスト全体をローカルで処理できます。PromptQuorumはどちらの製品も試しておらず、この種のフィルターは機密データを見逃すことがあります。韓国語の例として、[Yozm IT](https://yozm.wishket.com/magazine/detail/3918/)（2026年8月27日付、2026年12月23日に読み取った）は、筆者自身が作ったルールベースのフィルターを合成データ50件で試した実験を紹介しています。形式が一定の40件はすべて検出した一方、プロジェクト名とスケジュール10件はそのまま残り、筆者は送信前に人が確認すべきだとまとめています。PromptQuorumは再現していません。',
           '**一般的な業務にはクラウドを残す：** [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/)の企業IT向けガイドは、すべての業務をオンプレミスに移すことを、利便性が下がって従業員が未承認のツールに流れるため、よくある失敗の1つとして挙げています（2026年12月23日に読み取った）。ローカル側へ送るのは、それが必要なワークロードだけにしてください。',
         ],
       },
@@ -602,12 +602,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'common-mistakes',
         title: 'ハイブリッドルーティングのよくある間違い',
         content: [
-          '<strong>ハイブリッド構成の失敗の多くは、モデルではなくルーティング層が原因です。</strong>実際の構成では次の4つの間違いが繰り返されます。',
+          '<strong>ルーティング層の誤りは、ハイブリッド構成の問題の一般的な原因です。</strong>次の4つの間違いには注意してください。',
         ],
         items: [
           '**機密データのサイレントなフォールバック:** ローカル推論が失敗した際、ルーターが機密タグ付きのリクエストを黙ってクラウドに送ると、誰も気づかないままデータポリシーが破られます。機密リクエストは「フェイルクローズ」にし、フォールバックせずエラーを返してください。',
           '**クラウド費用の上限がない:** 予算の上限がないバースト規則では、トラフィックの急増やリトライのループが際限のない請求につながります。支出上限とフォールバック試行の最大回数を設定してください。クラウドへのフォールバックは通常1回で十分です。',
-          '**ローカルとクラウドのモデルが同じ挙動をすると思い込む:** モデルが違えば、出力の整形、指示への従い方、長いコンテキストの扱いも異なります。両方のバックエンドでプロンプトをテストし、返す前に出力の構造を検証してください。日本語の例として、[WEELのページ](https://weel.co.jp/media/hybrid-ai/)（2026年12月23日に読み取った）は、AnythingLLM Desktopの既定の類似度しきい値0.25のままでは日本語文書の検索スコア（0.14〜0.26）が足切りされ、6問中3問で文書が検索に当たらなかったが、しきい値の調整後は6問とも正答だったと報告しています。PromptQuorumは再現していません。',
+          '**ローカルとクラウドのモデルが同じ挙動をすると思い込む:** モデルが違えば、出力の整形、指示への従い方、長いコンテキストの扱いも異なります。両方のバックエンドでプロンプトをテストし、返す前に出力の構造を検証してください。日本語の例として、[WEEL](https://weel.co.jp/media/hybrid-ai/)（AI開発・コンサルティング企業。同社の検証、2026年12月23日に読み取った）は、AnythingLLMのRAGを既定設定のまま使ったところ6問中3問で文書が検索に当たらなかったと報告し、原因は既定の類似度しきい値0.25に対して日本語文書のスコアが0.14〜0.26だったためと考えられるとしています。しきい値を調整すると6問とも正答だったとのことです。PromptQuorumは再現していません。',
           '**ルーティングの判断を記録しない:** どのバックエンドがなぜ各リクエストを処理したかの記録がないと、しきい値が適切か、品質が低下していないかを判断できません。リクエストごとにバックエンド、ルーティング理由、レイテンシ、コストを記録してください。',
         ],
       },
@@ -616,8 +616,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'このページの作り方',
         content: '**PromptQuorumは、このページに登場するツールやルーターを実行していません。** ルーティング方式は一般的な実務の要約であり、ベンダーや開発者の発言は出典を示し、2026年12月23日に読み取ったものです。',
         items: [
-          '**ドキュメント：** [Ollamaのコンテキスト長](https://docs.ollama.com/context-length)と[FAQ](https://docs.ollama.com/faq)、[OllamaのOpenAI互換](https://docs.ollama.com/api/openai-compatibility)、[LiteLLM Router](https://docs.litellm.ai/docs/routing)、[Novita AI](https://docs.novita.ai/)。',
-          '**第三者の記事（公開されたとおりに引用）：** 個人開発者によるDEV Communityの投稿2件、ベンダー製品に関するComputerwocheの記事、Hatenabaseのガイド、WEELのページ。PromptQuorumはこれらの結果を再現していません。',
+          '**ドキュメント：** [Ollamaのコンテキスト長](https://docs.ollama.com/context-length)と[FAQ](https://docs.ollama.com/faq)、[OllamaのOpenAI互換](https://docs.ollama.com/api/openai-compatibility)、[LiteLLM Router](https://docs.litellm.ai/docs/routing)、Novita AI（[モデルAPI](https://docs.novita.ai/)、[GPUインスタンスFAQ](https://docs.novita.ai/guides/gpu-instance-faq)）。',
+          '**第三者の記事（公開されたとおりに引用）：** 個人開発者によるDEV Communityの投稿2件、ベンダーの2製品に関するComputerwocheの記事、Hatenabaseのガイド、WEELメディアの記事（同社自身の検証）、Yozm ITの記事（筆者自身の実験）。PromptQuorumはこれらの結果を再現していません。',
           '**対象外：** ローカルモデルやクラウドサービスの価格、速度、品質です。判断の前に各プロバイダーのページを見てください。',
           '**例：** 上の95％という数字は例示であり、測定値ではありません。',
         ],
@@ -735,14 +735,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**本地优先、云端回退:** 每个请求先在本地尝试,只有在超时或明确的本地失败(例如处理大请求时内存不足)时才回退到云端。在现有的纯本地方案上实现起来很简单,但会给最终回退的请求增加延迟,因为它们要先等待本地尝试失败。',
           '在这三种模式中,应用与两个推理后端之间的API兼容层能让路由决策对应用其余部分保持透明——应用代码只调用一个端点,路由逻辑在幕后决定实际由哪个后端处理请求。',
           '关于这个决策的成本方面——云端GPU每小时的实际费用,以及与本地硬件摊销成本的比较——请参见[云端GPU每小时成本](/zh/prompt-bites/cloud-gpu-cost-per-hour)和[Runpod与Vast.ai价格对比](/zh/prompt-bites/runpod-vs-vastai-pricing),获取可代入上述阈值决策的具体供应商数据。',
-          '混合方案中的云端部分，可对比[云GPU与API服务商](/zh/power-local-llm/best-cloud-gpu-providers)；[Novita AI点评](/zh/power-local-llm/novita-ai-review)介绍了一家服务商，其[文档](https://docs.novita.ai/)（读取于2026年12月23日）描述了模型API和GPU云；PromptQuorum未测试该服务。',
+          '混合方案中的云端部分，可对比[云GPU与API服务商](/zh/power-local-llm/best-cloud-gpu-providers)；[Novita AI点评](/zh/power-local-llm/novita-ai-review)介绍了一家服务商，其文档（读取于2026年12月23日）描述了[模型API](https://docs.novita.ai/)和[GPU实例](https://docs.novita.ai/guides/gpu-instance-faq)；PromptQuorum未测试该服务。',
         ],
       },
       localLimits: {
         id: 'local-limits',
         title: '路由前要先了解的本地限制',
         content: [
-          '<strong>路由规则只有在清楚本地服务器实际能承受什么时才有效。</strong>大多数意外来自下面三项限制。',
+          '<strong>路由规则只有在清楚本地服务器实际能承受什么时才有效。</strong>下面三项限制值得优先检查。',
         ],
         items: [
           '**上下文大小：** 本地服务器按设定的上下文大小运行，该大小可能小于模型支持的大小。根据[Ollama上下文长度文档](https://docs.ollama.com/context-length)，默认值取决于可用显存（显存低于24 GiB时为4k个token），并且智能体和编程工具应设置为至少64,000个token（读取于2026年12月23日）。有开发者[报告](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b)称，超过已分配上下文的请求被无声截断，没有任何报错（读取于2026年12月23日；PromptQuorum未复现）。请把每个请求的token数与服务器实际运行的上下文大小比较，放不下的请求发送到云端。',
@@ -754,12 +754,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'sensitive-data',
         title: '决定哪些请求可以离开你的设备',
         content: [
-          '<strong>路由代码只能执行已经存在的数据政策。</strong>先定政策，再选方式。',
+          '<strong>路由代码只能执行已经存在的数据政策。</strong>先定政策，再选方式。本节为一般性信息，不构成法律建议。',
         ],
         items: [
           '**分三组：** 允许上云、不允许上云，以及逐案判断（由指定的负责人决定）。在负责人作出决定之前，把第三组发送到本地一侧。',
           '**按数据来源打标签，而不是按关键词：** 有开发者[写道](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166)，按“bank”“password”之类的词来路由很容易被绕过，敏感数据在路由决策运行之前就已经在提示词里，而且本地节点的一次超时曾触发了回退到云端API；文中描述的做法是把来自敏感数据源的请求固定到本地节点，不设云端回退（读取于2026年12月23日；PromptQuorum未测试此方法）。',
-          '**用占位符走中间路线：** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html)（2026年11月19日，读取于2026年12月23日）介绍了一款厂商产品：在提示词发送给云端模型之前，把姓名和机构替换成“Person 1”之类的标签，之后在本地还原；据该厂商称，当政策要求时，它也可以让整个请求完全在本地处理。PromptQuorum未测试该产品，这类过滤器可能漏掉敏感数据。',
+          '**用占位符走中间路线：** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html)（2026年11月19日，读取于2026年12月23日）介绍了一款厂商的浏览器插件：在提示词发送给云端模型之前，把姓名和机构替换成“Person 1”之类的标签，之后在本地还原；据该厂商称，其另一款独立的中央网关在政策要求时可以让整个请求完全在本地处理。PromptQuorum未测试这两款产品，这类过滤器可能漏掉敏感数据。韩国的例子：[Yozm IT](https://yozm.wishket.com/magazine/detail/3918/)（2026年8月27日，读取于2026年12月23日）介绍了一项实验：作者用自己编写的规则过滤器处理50条合成输入，找出了全部40条格式固定的内容，但有10个项目名称和日程原样保留，作者的结论是发送前应由人工检查。PromptQuorum未复现。',
           '**通用工作继续用云端：** [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/)上一份企业IT指南把“全部工作都迁到本地部署”列为常见错误之一，因为便利性下降，员工会转向未经批准的工具（读取于2026年12月23日）。只把确实需要的工作负载发送到本地一侧。',
         ],
       },
@@ -767,12 +767,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'common-mistakes',
         title: '混合路由的常见错误',
         content: [
-          '<strong>大多数混合方案的问题出在路由层,而不是模型本身。</strong>实际部署中反复出现四种错误。',
+          '<strong>路由层的错误是混合方案出问题的常见原因。</strong>下面四种错误值得提防。',
         ],
         items: [
           '**对敏感数据静默回退:** 如果本地推理失败,而路由器悄悄把带敏感标记的请求发送到云端,你的数据政策就在无人察觉的情况下被破坏。应让敏感请求“失败即关闭”:返回错误,而不是回退。',
           '**云端支出没有上限:** 没有预算上限的突发规则会把流量高峰或重试循环变成没有尽头的账单。请设置支出上限和最大回退次数;通常一次云端回退就足够。',
-          '**假设本地和云端模型行为一致:** 不同模型在输出格式、指令遵循和长上下文处理上都有差异。请针对两个后端测试提示词,并在返回前验证输出结构。',
+          '**假设本地和云端模型行为一致:** 不同模型在输出格式、指令遵循和长上下文处理上都有差异。请针对两个后端测试提示词,并在返回前验证输出结构。日本的例子：[WEEL](https://weel.co.jp/media/hybrid-ai/)（一家AI开发与咨询公司）根据自己的测试（读取于2026年12月23日）报告称，AnythingLLM的RAG在默认设置下，6个问题中有3个没有检索到文档；WEEL认为原因可能是默认相似度阈值0.25，而日语文档的得分为0.14至0.26，调整阈值后6个问题全部回答正确。PromptQuorum未复现。',
           '**不记录路由决策:** 如果没有记录每个请求由哪个后端处理及原因,就无法判断阈值是否合适,也无法发现质量是否在下降。请记录每个请求的后端、路由原因、延迟和成本。',
         ],
       },
@@ -781,8 +781,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '本页是如何编写的',
         content: '**PromptQuorum没有运行本页提到的工具和路由器。** 路由方式是对常见做法的归纳；厂商和开发者的说法均已注明出处，并读取于2026年12月23日。',
         items: [
-          '**文档：** [Ollama上下文长度](https://docs.ollama.com/context-length)与[常见问题](https://docs.ollama.com/faq)、[Ollama的OpenAI兼容性](https://docs.ollama.com/api/openai-compatibility)、[LiteLLM Router](https://docs.litellm.ai/docs/routing)和[Novita AI](https://docs.novita.ai/)。',
-          '**第三方文章（按原样引用）：** 两篇个人开发者的DEV Community文章、一篇关于厂商产品的Computerwoche报道和一份Hatenabase指南。PromptQuorum未复现这些结果。',
+          '**文档：** [Ollama上下文长度](https://docs.ollama.com/context-length)与[常见问题](https://docs.ollama.com/faq)、[Ollama的OpenAI兼容性](https://docs.ollama.com/api/openai-compatibility)、[LiteLLM Router](https://docs.litellm.ai/docs/routing)和Novita AI（[模型API](https://docs.novita.ai/)、[GPU实例常见问题](https://docs.novita.ai/guides/gpu-instance-faq)）。',
+          '**第三方文章（按原样引用）：** 两篇个人开发者的DEV Community文章、一篇关于厂商两款产品的Computerwoche报道、一份Hatenabase指南、一篇WEEL媒体文章（该公司自己的测试）和一篇Yozm IT文章（作者自己的实验）。PromptQuorum未复现这些结果。',
           '**不涉及：** 本地模型或云服务的价格、速度和质量；决定前请查看各提供商的页面。',
           '**示例：** 上文的95%是示例，不是测量值。',
         ],
@@ -900,14 +900,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Local primero con respaldo en la nube:** intenta cada solicitud localmente primero, y solo recurre a la nube ante un tiempo de espera agotado o un fallo local explícito (por ejemplo, falta de memoria en una solicitud grande). Fácil de implementar sobre una configuración puramente local existente, pero añade latencia a las solicitudes que terminan recurriendo a la nube, ya que primero esperan el intento local fallido.',
           'En los tres patrones, una capa de compatibilidad de API entre tu aplicación y ambos backends de inferencia mantiene la decisión de enrutamiento invisible para el resto de tu aplicación — el código de la aplicación solo llama a un endpoint, y la lógica de enrutamiento decide detrás de escena qué backend atiende realmente la solicitud.',
           'Para el lado del costo de esta decisión — cuánto cuesta realmente una GPU en la nube por hora, y cómo se compara con el costo amortizado de tu hardware local — consulta [Costo de GPU en la Nube por Hora](/es/prompt-bites/cloud-gpu-cost-per-hour) y [Precios de Runpod vs. Vast.ai](/es/prompt-bites/runpod-vs-vastai-pricing) para cifras específicas de proveedores que puedes usar en las decisiones de umbral anteriores.',
-          'Para la parte cloud de una configuración híbrida, compara [proveedores de GPU cloud y API](/es/power-local-llm/best-cloud-gpu-providers); la [reseña de Novita AI](/es/power-local-llm/novita-ai-review) trata de un proveedor cuya [documentación](https://docs.novita.ai/) (leída el 23 de diciembre de 2026) describe API de modelos y una nube de GPU; PromptQuorum no lo probó.',
+          'Para la parte cloud de una configuración híbrida, compara [proveedores de GPU cloud y API](/es/power-local-llm/best-cloud-gpu-providers); la [reseña de Novita AI](/es/power-local-llm/novita-ai-review) trata de un proveedor cuya documentación (leída el 23 de diciembre de 2026) describe [API de modelos](https://docs.novita.ai/) e [instancias de GPU](https://docs.novita.ai/guides/gpu-instance-faq); PromptQuorum no lo probó.',
         ],
       },
       localLimits: {
         id: 'local-limits',
         title: 'Límites locales que debes revisar antes de enrutar',
         content: [
-          '<strong>Una regla de enrutamiento solo funciona si sabe qué puede procesar realmente el servidor local.</strong> Tres límites causan la mayoría de las sorpresas.',
+          '<strong>Una regla de enrutamiento solo funciona si sabe qué puede procesar realmente el servidor local.</strong> Conviene revisar primero tres límites.',
         ],
         items: [
           '**Tamaño de contexto:** un servidor local funciona con un tamaño de contexto configurado que puede ser menor que el que admite el modelo. Según la [documentación de longitud de contexto de Ollama](https://docs.ollama.com/context-length), el valor por defecto depende de la VRAM disponible (4k tokens por debajo de 24 GiB) y los agentes y las herramientas de programación deberían configurarse con al menos 64.000 tokens (leído el 23 de diciembre de 2026). Un desarrollador [informa](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b) de que una solicitud más larga que el contexto asignado se truncó sin ningún error (leído el 23 de diciembre de 2026; PromptQuorum no reprodujo este caso). Compara el número de tokens de cada solicitud con el tamaño de contexto con el que el servidor funciona realmente, y envía a la nube las solicitudes que no caben.',
@@ -919,12 +919,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'sensitive-data',
         title: 'Decidir qué solicitudes pueden salir de tu equipo',
         content: [
-          '<strong>El código de enrutamiento solo puede aplicar una política de datos que ya exista.</strong> Define primero la política y elige después el patrón.',
+          '<strong>El código de enrutamiento solo puede aplicar una política de datos que ya exista.</strong> Define primero la política y elige después el patrón. Esta sección es información general, no asesoramiento jurídico.',
         ],
         items: [
           '**Tres grupos:** nube permitida, nube no permitida y caso por caso, con una persona designada que decide. Envía el tercer grupo al lado local hasta que esa persona decida.',
           '**Etiqueta por origen de los datos, no por palabras clave:** un desarrollador [escribe](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166) que enrutar según palabras como «bank» o «password» era fácil de eludir, que los datos sensibles ya estaban en el prompt antes de que se ejecutara la decisión de enrutamiento y que un tiempo de espera agotado en el nodo local había activado un respaldo hacia una API en la nube; la solución que describe fija las solicitudes de orígenes sensibles al nodo local, sin respaldo en la nube (leído el 23 de diciembre de 2026; PromptQuorum no probó este método).',
-          '**Marcadores de posición como término medio:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 de noviembre de 2026, leído el 23 de diciembre de 2026) describe un producto de un proveedor que sustituye nombres y organizaciones por etiquetas como «Person 1» antes de enviar un prompt a un modelo en la nube y los restituye después en local; según el proveedor, también puede procesar una solicitud por completo en local cuando una política lo exige. PromptQuorum no probó el producto, y un filtro de este tipo puede dejar pasar datos sensibles.',
+          '**Marcadores de posición como término medio:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 de noviembre de 2026, leído el 23 de diciembre de 2026) describe un complemento de navegador de un proveedor que sustituye nombres y organizaciones por etiquetas como «Person 1» antes de enviar un prompt a un modelo en la nube y los restituye después en local; según el proveedor, su pasarela central independiente puede procesar una solicitud por completo en local cuando una política lo exige. PromptQuorum no probó ninguno de los dos productos, y un filtro de este tipo puede dejar pasar datos sensibles. Como ejemplo coreano, [Yozm IT](https://yozm.wishket.com/magazine/detail/3918/) (27 de agosto de 2026, leído el 23 de diciembre de 2026) describe un experimento con 50 entradas sintéticas y un filtro de reglas creado por el propio autor: encontró los 40 elementos de formato fijo, pero dejó sin cambios 10 nombres de proyecto y calendarios; el autor concluye que una persona debe revisar antes del envío. PromptQuorum no reprodujo este caso.',
           '**Mantén la nube para el trabajo general:** una guía de TI empresarial en [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) cita como error frecuente trasladar todo el trabajo a infraestructura propia, porque baja la comodidad y el personal recurre a herramientas no aprobadas (leído el 23 de diciembre de 2026). Envía al lado local solo las cargas que lo necesitan.',
         ],
       },
@@ -932,12 +932,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'common-mistakes',
         title: 'Errores comunes en el enrutamiento híbrido',
         content: [
-          '<strong>La mayoría de los fallos híbridos provienen de la capa de enrutamiento, no de los modelos.</strong> En configuraciones reales se repiten cuatro errores.',
+          '<strong>Los errores de la capa de enrutamiento son una causa frecuente de problemas híbridos.</strong> Conviene vigilar cuatro de ellos.',
         ],
         items: [
           '**Recurso silencioso con datos sensibles:** si la inferencia local falla y el enrutador envía discretamente a la nube una solicitud marcada como sensible, tu política de datos se rompe sin que nadie lo note. Haz que las solicitudes sensibles fallen en modo «fail closed»: devuelve un error en lugar de recurrir a la nube.',
           '**Sin tope de gasto en la nube:** una regla de desborde sin techo presupuestario convierte un pico de tráfico o un bucle de reintentos en una factura sin límite. Define un límite de gasto y un número máximo de intentos de respaldo; un solo respaldo en la nube suele bastar.',
-          '**Suponer que los modelos locales y en la nube se comportan igual:** modelos distintos formatean la salida, siguen instrucciones y manejan el contexto largo de forma diferente. Prueba tus prompts en ambos backends y valida la estructura de la salida antes de devolverla.',
+          '**Suponer que los modelos locales y en la nube se comportan igual:** modelos distintos formatean la salida, siguen instrucciones y manejan el contexto largo de forma diferente. Prueba tus prompts en ambos backends y valida la estructura de la salida antes de devolverla. Como ejemplo japonés, [WEEL](https://weel.co.jp/media/hybrid-ai/), una empresa de desarrollo y consultoría de IA, informa, a partir de una prueba propia (leído el 23 de diciembre de 2026), de que con el RAG de AnythingLLM en su configuración por defecto no se recuperó el documento en 3 de 6 preguntas; según WEEL, la causa sería el umbral de similitud por defecto de 0,25, frente a puntuaciones de 0,14 a 0,26 de los documentos japoneses, y las seis preguntas se respondieron bien tras ajustar el umbral. PromptQuorum no reprodujo este caso.',
           '**No registrar las decisiones de enrutamiento:** sin un registro de qué backend atendió cada solicitud y por qué, no puedes saber si el umbral es correcto ni si la calidad se está degradando. Registra el backend, el motivo del enrutamiento, la latencia y el costo de cada solicitud.',
         ],
       },
@@ -946,8 +946,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cómo se elaboró esta página',
         content: '**PromptQuorum no ejecutó las herramientas y enrutadores citados en esta página.** Los patrones de enrutamiento resumen prácticas habituales; las afirmaciones de proveedores y desarrolladores están atribuidas y se leyeron el 23 de diciembre de 2026.',
         items: [
-          '**Documentación:** [longitud de contexto de Ollama](https://docs.ollama.com/context-length) y [preguntas frecuentes](https://docs.ollama.com/faq), [compatibilidad OpenAI de Ollama](https://docs.ollama.com/api/openai-compatibility), [enrutador de LiteLLM](https://docs.litellm.ai/docs/routing) y [Novita AI](https://docs.novita.ai/).',
-          '**Aportes de terceros, citados tal como se publicaron:** dos publicaciones de desarrolladores en DEV Community, un reportaje de Computerwoche sobre un producto de un proveedor y una guía de Hatenabase. PromptQuorum no reprodujo sus resultados.',
+          '**Documentación:** [longitud de contexto de Ollama](https://docs.ollama.com/context-length) y [preguntas frecuentes](https://docs.ollama.com/faq), [compatibilidad OpenAI de Ollama](https://docs.ollama.com/api/openai-compatibility), [enrutador de LiteLLM](https://docs.litellm.ai/docs/routing) y Novita AI ([API de modelos](https://docs.novita.ai/), [preguntas frecuentes sobre instancias de GPU](https://docs.novita.ai/guides/gpu-instance-faq)).',
+          '**Aportes de terceros, citados tal como se publicaron:** dos publicaciones de desarrolladores en DEV Community, un reportaje de Computerwoche sobre dos productos de un proveedor, una guía de Hatenabase, un artículo de medios de WEEL (prueba propia de la empresa) y un artículo de Yozm IT (experimento propio del autor). PromptQuorum no reprodujo sus resultados.',
           '**Fuera del alcance:** precios, velocidad y calidad de los modelos locales o de los servicios en la nube; consulta las páginas de los proveedores antes de decidir.',
           '**Ejemplos:** la cifra del 95% de arriba es una ilustración, no una medición.',
         ],
@@ -1065,14 +1065,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**Local primeiro com fallback para a nuvem:** tente cada requisição localmente primeiro, e só recorra à nuvem em caso de timeout ou falha local explícita (por exemplo, falta de memória em uma requisição grande). Simples de implementar sobre uma configuração puramente local existente, mas adiciona latência às requisições que acabam recorrendo à nuvem, já que elas esperam a tentativa local falhar primeiro.',
           'Em todos os três padrões, uma camada de compatibilidade de API entre sua aplicação e os dois backends de inferência mantém a decisão de roteamento invisível para o resto da aplicação — o código da aplicação apenas chama um endpoint, e a lógica de roteamento decide nos bastidores qual backend realmente atende a requisição.',
           'Para o lado do custo dessa decisão — quanto uma GPU na nuvem realmente custa por hora, e como isso se compara ao custo amortizado do seu hardware local — veja [Custo de GPU na Nuvem por Hora](/pt/prompt-bites/cloud-gpu-cost-per-hour) e [Preços Runpod vs. Vast.ai](/pt/prompt-bites/runpod-vs-vastai-pricing) para números específicos de provedores para usar nas decisões de limite acima.',
-          'Para a parte de nuvem de uma configuração híbrida, compare [provedores de GPU cloud e API](/pt/power-local-llm/best-cloud-gpu-providers); a [análise de Novita AI](/pt/power-local-llm/novita-ai-review) trata de um provedor cuja [documentação](https://docs.novita.ai/) (lida em 23 de dezembro de 2026) descreve APIs de modelos e uma nuvem de GPU; a PromptQuorum não o testou.',
+          'Para a parte de nuvem de uma configuração híbrida, compare [provedores de GPU cloud e API](/pt/power-local-llm/best-cloud-gpu-providers); a [análise de Novita AI](/pt/power-local-llm/novita-ai-review) trata de um provedor cuja documentação (lida em 23 de dezembro de 2026) descreve [APIs de modelos](https://docs.novita.ai/) e [instâncias de GPU](https://docs.novita.ai/guides/gpu-instance-faq); a PromptQuorum não o testou.',
         ],
       },
       localLimits: {
         id: 'local-limits',
         title: 'Limites locais a examinar antes de rotear',
         content: [
-          '<strong>Uma regra de roteamento só funciona se souber o que o servidor local realmente consegue processar.</strong> Três limites causam a maioria das surpresas.',
+          '<strong>Uma regra de roteamento só funciona se souber o que o servidor local realmente consegue processar.</strong> Vale verificar primeiro três limites.',
         ],
         items: [
           '**Tamanho de contexto:** um servidor local roda com um tamanho de contexto configurado que pode ser menor do que o suportado pelo modelo. Segundo a [documentação de comprimento de contexto do Ollama](https://docs.ollama.com/context-length), o padrão depende da VRAM disponível (4k tokens abaixo de 24 GiB) e agentes e ferramentas de programação devem ser configurados com pelo menos 64.000 tokens (lido em 23 de dezembro de 2026). Um desenvolvedor [relata](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b) que uma requisição maior que o contexto alocado foi cortada sem nenhum erro (lido em 23 de dezembro de 2026; a PromptQuorum não reproduziu esse caso). Compare a contagem de tokens de cada requisição com o tamanho de contexto com que o servidor realmente roda e envie para a nuvem as requisições que não cabem.',
@@ -1084,12 +1084,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'sensitive-data',
         title: 'Decidir quais requisições podem sair da sua máquina',
         content: [
-          '<strong>O código de roteamento só consegue aplicar uma política de dados que já existe.</strong> Defina primeiro a política e escolha depois o padrão.',
+          '<strong>O código de roteamento só consegue aplicar uma política de dados que já existe.</strong> Defina primeiro a política e escolha depois o padrão. Esta seção traz informações gerais, não aconselhamento jurídico.',
         ],
         items: [
           '**Três grupos:** nuvem permitida, nuvem não permitida e caso a caso, com uma pessoa designada que decide. Envie o terceiro grupo para o lado local até essa pessoa decidir.',
           '**Marque pela origem dos dados, não por palavras-chave:** um desenvolvedor [escreve](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166) que rotear por palavras como «bank» ou «password» era fácil de contornar, que os dados sensíveis já estavam no prompt antes de a decisão de roteamento rodar e que um timeout no nó local havia disparado um fallback para uma API na nuvem; a solução descrita fixa as requisições de origens sensíveis ao nó local, sem fallback para a nuvem (lido em 23 de dezembro de 2026; a PromptQuorum não testou esse método).',
-          '**Marcadores de posição como meio-termo:** o [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 de novembro de 2026, lido em 23 de dezembro de 2026) descreve um produto de um fornecedor que substitui nomes e organizações por rótulos como «Person 1» antes de enviar um prompt a um modelo na nuvem e os restaura depois, localmente; segundo o fornecedor, ele também pode processar uma requisição totalmente local quando uma política exige. A PromptQuorum não testou o produto, e um filtro desse tipo pode deixar passar dados sensíveis.',
+          '**Marcadores de posição como meio-termo:** o [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 de novembro de 2026, lido em 23 de dezembro de 2026) descreve uma extensão de navegador de um fornecedor que substitui nomes e organizações por rótulos como «Person 1» antes de enviar um prompt a um modelo na nuvem e os restaura depois, localmente; segundo o fornecedor, seu gateway central separado pode processar uma requisição totalmente local quando uma política exige. A PromptQuorum não testou nenhum dos dois produtos, e um filtro desse tipo pode deixar passar dados sensíveis. Como exemplo coreano, o [Yozm IT](https://yozm.wishket.com/magazine/detail/3918/) (27 de agosto de 2026, lido em 23 de dezembro de 2026) descreve um experimento com 50 entradas sintéticas e um filtro baseado em regras criado pelo próprio autor: ele encontrou todos os 40 itens de formato fixo, mas deixou inalterados 10 nomes de projeto e cronogramas; o autor conclui que uma pessoa deve revisar antes do envio. A PromptQuorum não reproduziu este caso.',
           '**Mantenha a nuvem para o trabalho geral:** um guia de TI corporativa em [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) cita como erro comum levar todo o trabalho para infraestrutura própria, porque o conforto cai e a equipe recorre a ferramentas não aprovadas (lido em 23 de dezembro de 2026). Envie ao lado local apenas as cargas que precisam disso.',
         ],
       },
@@ -1097,12 +1097,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'common-mistakes',
         title: 'Erros comuns no roteamento híbrido',
         content: [
-          '<strong>A maioria das falhas híbridas vem da camada de roteamento, não dos modelos.</strong> Quatro erros se repetem em configurações reais.',
+          '<strong>Erros na camada de roteamento são uma causa comum de problemas híbridos.</strong> Vale se proteger de quatro deles.',
         ],
         items: [
           '**Fallback silencioso com dados sensíveis:** se a inferência local falha e o roteador envia discretamente à nuvem uma requisição marcada como sensível, sua política de dados é violada sem que ninguém perceba. Faça as requisições sensíveis falharem em modo «fail closed»: retorne um erro em vez de recorrer à nuvem.',
           '**Sem teto para o gasto na nuvem:** uma regra de burst sem limite de orçamento transforma um pico de tráfego ou um loop de novas tentativas em uma conta sem fim. Defina um limite de gastos e um número máximo de tentativas de fallback; um único fallback para a nuvem costuma bastar.',
-          '**Presumir que modelos locais e de nuvem se comportam igual:** modelos diferentes formatam a saída, seguem instruções e lidam com contexto longo de maneiras diferentes. Teste seus prompts nos dois backends e valide a estrutura da saída antes de retorná-la.',
+          '**Presumir que modelos locais e de nuvem se comportam igual:** modelos diferentes formatam a saída, seguem instruções e lidam com contexto longo de maneiras diferentes. Teste seus prompts nos dois backends e valide a estrutura da saída antes de retorná-la. Como exemplo japonês, a [WEEL](https://weel.co.jp/media/hybrid-ai/), empresa de desenvolvimento e consultoria em IA, relata, com base em um teste próprio (lido em 23 de dezembro de 2026), que, com o RAG do AnythingLLM nas configurações padrão, o documento não foi recuperado em 3 de 6 perguntas; segundo a WEEL, a causa seria o limiar de similaridade padrão de 0,25, diante de pontuações de 0,14 a 0,26 dos documentos japoneses, e as seis perguntas foram respondidas corretamente após o ajuste do limiar. A PromptQuorum não reproduziu este caso.',
           '**Não registrar as decisões de roteamento:** sem um registro de qual backend atendeu cada requisição e por quê, você não sabe se o limite está certo nem se a qualidade está caindo. Registre o backend, o motivo do roteamento, a latência e o custo de cada requisição.',
         ],
       },
@@ -1111,8 +1111,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Como esta página foi elaborada',
         content: '**A PromptQuorum não executou as ferramentas e os roteadores citados nesta página.** Os padrões de roteamento resumem práticas comuns; as afirmações de fornecedores e desenvolvedores são atribuídas e foram lidas em 23 de dezembro de 2026.',
         items: [
-          '**Documentação:** [comprimento de contexto do Ollama](https://docs.ollama.com/context-length) e [FAQ](https://docs.ollama.com/faq), [compatibilidade OpenAI do Ollama](https://docs.ollama.com/api/openai-compatibility), [roteador do LiteLLM](https://docs.litellm.ai/docs/routing) e [Novita AI](https://docs.novita.ai/).',
-          '**Contribuições de terceiros, citadas como publicadas:** duas publicações de desenvolvedores no DEV Community, uma reportagem do Computerwoche sobre um produto de um fornecedor e um guia da Hatenabase. A PromptQuorum não reproduziu os resultados deles.',
+          '**Documentação:** [comprimento de contexto do Ollama](https://docs.ollama.com/context-length) e [FAQ](https://docs.ollama.com/faq), [compatibilidade OpenAI do Ollama](https://docs.ollama.com/api/openai-compatibility), [roteador do LiteLLM](https://docs.litellm.ai/docs/routing) e Novita AI ([APIs de modelos](https://docs.novita.ai/), [FAQ de instâncias de GPU](https://docs.novita.ai/guides/gpu-instance-faq)).',
+          '**Contribuições de terceiros, citadas como publicadas:** duas publicações de desenvolvedores no DEV Community, uma reportagem do Computerwoche sobre dois produtos de um fornecedor, um guia da Hatenabase, um artigo de mídia da WEEL (teste próprio da empresa) e um artigo do Yozm IT (experimento próprio do autor). A PromptQuorum não reproduziu os resultados deles.',
           '**Fora do escopo:** preços, velocidade e qualidade de modelos locais ou serviços de nuvem; consulte as páginas dos provedores antes de decidir.',
           '**Exemplos:** o número de 95% acima é uma ilustração, não uma medição.',
         ],
@@ -1230,17 +1230,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**المحلي أولاً مع الرجوع إلى السحابة:** جرّب كل طلب محليًا أولاً، وانتقل إلى السحابة فقط عند انتهاء المهلة أو فشل محلي صريح (مثل نفاد الذاكرة في طلب كبير). سهل التنفيذ فوق إعداد محلي خالص قائم، لكنه يضيف زمن استجابة للطلبات التي تنتهي بالانتقال إلى السحابة، لأنها تنتظر أولًا فشل المحاولة المحلية.',
           'في الأنماط الثلاثة جميعها، تحافظ طبقة توافق API بين تطبيقك وواجهتي الاستدلال الخلفيتين على إخفاء قرار التوجيه عن بقية تطبيقك — يستدعي كود التطبيق نقطة نهاية واحدة فقط، ويقرر منطق التوجيه خلف تلك النقطة أي واجهة خلفية تخدم الطلب فعليًا.',
           'بخصوص الجانب المتعلق بالتكلفة من هذا القرار — التكلفة الفعلية لـ GPU سحابي في الساعة، وكيف تقارن بالتكلفة المستهلكة لأجهزتك المحلية — راجع [تكلفة GPU السحابي في الساعة](/ar/prompt-bites/cloud-gpu-cost-per-hour) و[أسعار Runpod مقابل Vast.ai](/ar/prompt-bites/runpod-vs-vastai-pricing) للحصول على أرقام خاصة بكل مزود يمكن استخدامها في قرارات الحدود أعلاه.',
-          'بالنسبة إلى الجانب السحابي في الإعداد الهجين، قارن بين [مزوّدي GPU السحابية وواجهات API](/ar/power-local-llm/best-cloud-gpu-providers)؛ وتتناول [مراجعة Novita AI](/ar/power-local-llm/novita-ai-review) مزوّدًا تصف [وثائقه](https://docs.novita.ai/) (قُرئت في 23 ديسمبر 2026) واجهات API للنماذج وسحابة GPU؛ ولم تختبره PromptQuorum.',
+          'بالنسبة إلى الجانب السحابي في الإعداد الهجين، قارن بين [مزوّدي GPU السحابية وواجهات API](/ar/power-local-llm/best-cloud-gpu-providers)؛ وتتناول [مراجعة Novita AI](/ar/power-local-llm/novita-ai-review) مزوّدًا تصف وثائقه (قُرئت في 23 ديسمبر 2026) [واجهات API للنماذج](https://docs.novita.ai/) و[مثيلات GPU](https://docs.novita.ai/guides/gpu-instance-faq)؛ ولم تختبره PromptQuorum.',
         ],
       },
       localLimits: {
         id: 'local-limits',
         title: 'حدود الجانب المحلي التي تفحصها قبل التوجيه',
         content: [
-          '<strong>لا تعمل قاعدة التوجيه إلا إذا عرفت ما يستطيع الخادم المحلي معالجته فعلًا.</strong> ثلاثة حدود تسبب معظم المفاجآت.',
+          '<strong>لا تعمل قاعدة التوجيه إلا إذا عرفت ما يستطيع الخادم المحلي معالجته فعلًا.</strong> ثلاثة حدود تستحق الفحص أولًا.',
         ],
         items: [
-          '**حجم السياق:** يعمل الخادم المحلي بحجم سياق مضبوط قد يكون أصغر من الحجم الذي يدعمه النموذج. وفق [وثائق طول السياق في Ollama](https://docs.ollama.com/context-length)، تعتمد القيمة الافتراضية على ذاكرة VRAM المتاحة (4k رمز أقل من 24 GiB)، ويجب ضبط الوكلاء وأدوات البرمجة على 64,000 رمز على الأقل (قُرئ في 23 ديسمبر 2026). يذكر أحد المطورين [في تقرير](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b) أن طلبًا أطول من السياق المخصص قُطع بصمت دون أي خطأ (قُرئ في 23 ديسمبر 2026؛ ولم تعيد PromptQuorum إنتاج هذه الحالة). قارن عدد الرموز في كل طلب بحجم السياق الذي يعمل به الخادم فعلًا، ووجّه إلى السحابة الطلبات التي لا تتسع له.',
+          '**حجم السياق:** يعمل الخادم المحلي بحجم سياق مضبوط قد يكون أصغر من الحجم الذي يدعمه النموذج. وفق [وثائق طول السياق في Ollama](https://docs.ollama.com/context-length)، تعتمد القيمة الافتراضية على ذاكرة VRAM المتاحة (4k رمز أقل من 24 GiB)، ويُنصح بضبط الوكلاء وأدوات البرمجة على 64,000 رمز على الأقل (قُرئ في 23 ديسمبر 2026). يذكر أحد المطورين [في تقرير](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b) أن طلبًا أطول من السياق المخصص قُطع بصمت دون أي خطأ (قُرئ في 23 ديسمبر 2026؛ ولم تعيد PromptQuorum إنتاج هذه الحالة). قارن عدد الرموز في كل طلب بحجم السياق الذي يعمل به الخادم فعلًا، ووجّه إلى السحابة الطلبات التي لا تتسع له.',
           '**قائمة الانتظار والحمل:** وفق [الأسئلة الشائعة في Ollama](https://docs.ollama.com/faq)، يضع الخادم المشغول الطلبات في قائمة انتظار ويردّ بخطأ 503 (overloaded) عند بلوغ حد القائمة (512 افتراضيًا)؛ وعلى الواجهات الخلفية غير MLX على Metal يعالج كل نموذج افتراضيًا طلبًا واحدًا في كل مرة ما لم يُرفع OLLAMA_NUM_PARALLEL (قُرئ في 23 ديسمبر 2026). ويصف المطور نفسه قاطع دائرة يرسل كل الحركة إلى السحابة عندما يتجاوز زمن الاستجابة p95 حدًا معينًا، ويُفصل عن مصنّف التوجيه. تعامل مع خطأ 503 أو ارتفاع زمن الاستجابة بوصفه إشارة توجيه.',
           '**صيغة المخرجات:** يذكر المطور نفسه أن نموذجًا محليًا صغيرًا كان يغلّف أحيانًا JSON المطلوب بنص إضافي، وأن الموجّه كان ينتقل إلى السحابة بعد محاولتي تحليل فاشلتين لأن إعادة المحاولة محليًا مرة ثانية كانت أبطأ من استدعاء سحابي واحد. تحقق من بنية كل إجابة محلية وضع حدًا لعدد المحاولات المحلية المعادة.',
         ],
@@ -1249,12 +1249,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'sensitive-data',
         title: 'تحديد الطلبات التي يجوز أن تغادر جهازك',
         content: [
-          '<strong>لا يستطيع كود التوجيه فرض إلا سياسة بيانات موجودة بالفعل.</strong> حدّد السياسة أولًا ثم اختر النمط.',
+          '<strong>لا يستطيع كود التوجيه فرض إلا سياسة بيانات موجودة بالفعل.</strong> حدّد السياسة أولًا ثم اختر النمط. هذا القسم معلومات عامة وليس استشارة قانونية.',
         ],
         items: [
           '**ثلاث مجموعات:** السحابة مسموحة، والسحابة غير مسموحة، وحالة بحالة مع شخص مسمّى يقرر. وجّه المجموعة الثالثة إلى الجانب المحلي إلى أن يقرر هذا الشخص.',
           '**ضع الوسوم حسب مصدر البيانات لا حسب الكلمات المفتاحية:** يكتب [أحد المطورين](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166) أن التوجيه بحسب كلمات مثل «bank» أو «password» كان سهل التجاوز، وأن البيانات الحساسة كانت موجودة في الموجّه (prompt) قبل تنفيذ قرار التوجيه، وأن انتهاء مهلة العقدة المحلية أطلق تحويلًا احتياطيًا إلى واجهة API سحابية؛ والحل الموصوف يثبّت الطلبات الصادرة من مصادر بيانات حساسة على العقدة المحلية دون تحويل احتياطي إلى السحابة (قُرئ في 23 ديسمبر 2026؛ ولم تختبر PromptQuorum هذه الطريقة).',
-          '**العناصر النائبة كحل وسط:** تصف [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 نوفمبر 2026، قُرئ في 23 ديسمبر 2026) منتجًا لشركة يستبدل الأسماء والمؤسسات بتسميات مثل «Person 1» قبل إرسال الموجّه إلى نموذج سحابي، ثم يعيدها محليًا؛ وبحسب الشركة يمكنه أيضًا معالجة الطلب بالكامل محليًا عندما تقتضي السياسة ذلك. لم تختبر PromptQuorum المنتج، وقد يفوّت مرشّح من هذا النوع بيانات حساسة.',
+          '**العناصر النائبة كحل وسط:** تصف [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html) (19 نوفمبر 2026، قُرئ في 23 ديسمبر 2026) إضافة متصفح لشركة تستبدل الأسماء والمؤسسات بتسميات مثل «Person 1» قبل إرسال الموجّه إلى نموذج سحابي، ثم تعيدها محليًا؛ وبحسب الشركة يمكن لبوابتها المركزية المنفصلة معالجة الطلب بالكامل محليًا عندما تقتضي السياسة ذلك. لم تختبر PromptQuorum أيًّا من المنتجين، وقد يفوّت مرشّح من هذا النوع بيانات حساسة. كمثال كوري، يصف [Yozm IT](https://yozm.wishket.com/magazine/detail/3918/) (27 أغسطس 2026، قُرئ في 23 ديسمبر 2026) تجربة على 50 مدخلًا اصطناعيًا بمرشّح قائم على القواعد بناه الكاتب بنفسه: عثر على جميع العناصر الأربعين ذات الصيغة الثابتة، لكنه ترك 10 من أسماء المشاريع والمواعيد دون تغيير، ويخلص الكاتب إلى أن على شخص أن يراجع قبل الإرسال. لم تُعِد PromptQuorum إنتاج ذلك.',
           '**أبقِ السحابة للعمل العام:** يذكر دليل لتقنية معلومات المؤسسات على [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/) أن نقل كل العمل إلى بنية محلية خطأ شائع، لأن الراحة تنخفض ويلجأ الموظفون إلى أدوات غير معتمدة (قُرئ في 23 ديسمبر 2026). وجّه إلى الجانب المحلي فقط أعباء العمل التي تحتاج إلى ذلك.',
         ],
       },
@@ -1262,12 +1262,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'common-mistakes',
         title: 'أخطاء شائعة في التوجيه الهجين',
         content: [
-          '<strong>معظم إخفاقات الأنظمة الهجينة تأتي من طبقة التوجيه، لا من النماذج.</strong> تتكرر أربعة أخطاء في الإعدادات الواقعية.',
+          '<strong>أخطاء طبقة التوجيه سبب شائع لمشكلات الأنظمة الهجينة.</strong> وهناك أربعة أخطاء تستحق الحذر.',
         ],
         items: [
           '**التحويل الصامت للبيانات الحساسة:** إذا فشل الاستدلال المحلي وأرسل الموجّه بصمت طلبًا موسومًا بأنه حساس إلى السحابة، فقد انتُهكت سياسة بياناتك دون أن يلاحظ أحد. اجعل الطلبات الحساسة تفشل بنمط «fail closed»: أعد خطأً بدلًا من التحويل إلى السحابة.',
           '**لا سقف لإنفاق السحابة:** قاعدة التوسّع دون حد للميزانية تحوّل ذروة الحركة أو حلقة إعادة المحاولة إلى فاتورة مفتوحة. حدّد سقفًا للإنفاق وحدًا أقصى لمحاولات التحويل الاحتياطي؛ يكفي عادةً تحويل احتياطي واحد إلى السحابة.',
-          '**افتراض أن النماذج المحلية والسحابية تتصرف بالطريقة نفسها:** تختلف النماذج في تنسيق المخرجات واتباع التعليمات والتعامل مع السياق الطويل. اختبر موجّهاتك على كلا الخلفيتين وتحقق من بنية المخرجات قبل إعادتها.',
+          '**افتراض أن النماذج المحلية والسحابية تتصرف بالطريقة نفسها:** تختلف النماذج في تنسيق المخرجات واتباع التعليمات والتعامل مع السياق الطويل. اختبر موجّهاتك على كلا الخلفيتين وتحقق من بنية المخرجات قبل إعادتها. كمثال ياباني، تفيد [WEEL](https://weel.co.jp/media/hybrid-ai/)، وهي شركة لتطوير الذكاء الاصطناعي والاستشارات فيه، استنادًا إلى اختبار خاص بها (قُرئ في 23 ديسمبر 2026)، بأنه عند ترك RAG في AnythingLLM على إعداداته الافتراضية لم يُسترجع المستند في 3 من 6 أسئلة؛ وتقول إن السبب يُعتقد أنه عتبة التشابه الافتراضية 0.25 مقابل درجات 0.14 إلى 0.26 للمستندات اليابانية، وإن الأسئلة الستة أُجيب عنها بشكل صحيح بعد ضبط العتبة. لم تُعِد PromptQuorum إنتاج ذلك.',
           '**عدم تسجيل قرارات التوجيه:** بدون سجل يوضح أي خلفية خدمت كل طلب ولماذا، لا يمكنك معرفة ما إذا كان الحد مناسبًا أو ما إذا كانت الجودة تتراجع. سجّل الخلفية وسبب التوجيه وزمن الاستجابة والتكلفة لكل طلب.',
         ],
       },
@@ -1276,8 +1276,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'كيف أُعدّت هذه الصفحة',
         content: '**لم تشغّل PromptQuorum الأدوات والموجّهات المذكورة في هذه الصفحة.** أنماط التوجيه ملخص للممارسة الشائعة؛ وأقوال الشركات والمطورين منسوبة إلى أصحابها وقُرئت في 23 ديسمبر 2026.',
         items: [
-          '**الوثائق:** [طول السياق في Ollama](https://docs.ollama.com/context-length) و[الأسئلة الشائعة](https://docs.ollama.com/faq)، و[توافق Ollama مع OpenAI](https://docs.ollama.com/api/openai-compatibility)، و[موجّه LiteLLM](https://docs.litellm.ai/docs/routing)، و[Novita AI](https://docs.novita.ai/).',
-          '**مواد من أطراف ثالثة، تُذكر كما نُشرت:** منشوران لمطورين أفراد على DEV Community، وتقرير من Computerwoche عن منتج لشركة، ودليل من Hatenabase. لم تعيد PromptQuorum إنتاج نتائجها.',
+          '**الوثائق:** [طول السياق في Ollama](https://docs.ollama.com/context-length) و[الأسئلة الشائعة](https://docs.ollama.com/faq)، و[توافق Ollama مع OpenAI](https://docs.ollama.com/api/openai-compatibility)، و[موجّه LiteLLM](https://docs.litellm.ai/docs/routing)، وNovita AI ([واجهات API للنماذج](https://docs.novita.ai/)، [الأسئلة الشائعة عن مثيلات GPU](https://docs.novita.ai/guides/gpu-instance-faq)).',
+          '**مواد من أطراف ثالثة، تُذكر كما نُشرت:** منشوران لمطورين أفراد على DEV Community، وتقرير من Computerwoche عن منتجين لشركة، ودليل من Hatenabase، ومقال من WEEL (اختبار خاص بالشركة)، ومقال من Yozm IT (تجربة خاصة بالكاتب). لم تعيد PromptQuorum إنتاج نتائجها.',
           '**خارج النطاق:** أسعار النماذج المحلية أو الخدمات السحابية وسرعتها وجودتها؛ راجع صفحات المزودين قبل القرار.',
           '**أمثلة:** الرقم 95% أعلاه توضيح وليس قياسًا.',
         ],
@@ -1304,7 +1304,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'كيف أتجنب مشكلات نافذة السياق عند التوجيه بين النماذج المحلية والسحابية؟',
-            a: 'قارن عدد الرموز في كل طلب بحجم السياق الذي ضُبط عليه الخادم المحلي فعلًا، لا بالحجم الذي يدعمه النموذج. وفق وثائق Ollama (قُرئت في 23 ديسمبر 2026) تعتمد القيمة الافتراضية على VRAM، وهي 4k رمز أقل من 24 GiB، ويجب ضبط الوكلاء وأدوات البرمجة على 64,000 رمز على الأقل. وجّه إلى السحابة الطلبات التي لا تتسع، أو ارفع الإعداد المحلي إذا سمحت الذاكرة، وسجّل عدد الرموز مع كل قرار توجيه.',
+            a: 'قارن عدد الرموز في كل طلب بحجم السياق الذي ضُبط عليه الخادم المحلي فعلًا، لا بالحجم الذي يدعمه النموذج. وفق وثائق Ollama (قُرئت في 23 ديسمبر 2026) تعتمد القيمة الافتراضية على VRAM، وهي 4k رمز أقل من 24 GiB، ويُنصح بضبط الوكلاء وأدوات البرمجة على 64,000 رمز على الأقل. وجّه إلى السحابة الطلبات التي لا تتسع، أو ارفع الإعداد المحلي إذا سمحت الذاكرة، وسجّل عدد الرموز مع كل قرار توجيه.',
           },
           {
             q: 'هل تُشغَّل الموجّهات الحساسة محليًا أم في نموذج LLM سحابي مُدار؟',
@@ -1395,17 +1395,17 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '**로컬 우선, 클라우드 폴백:** 모든 요청을 먼저 로컬에서 시도하고, 타임아웃이나 명시적인 로컬 실패(예: 큰 요청에서의 메모리 부족)가 발생할 때만 클라우드로 폴백합니다. 기존의 순수 로컬 구성 위에 구현하기 쉽지만, 결국 폴백되는 요청은 먼저 로컬 시도의 실패를 기다려야 하므로 지연 시간이 추가됩니다.',
           '세 가지 패턴 모두에서, 애플리케이션과 두 추론 백엔드 사이의 API 호환 계층이 라우팅 결정을 애플리케이션의 나머지 부분에는 보이지 않게 유지합니다 — 애플리케이션 코드는 단일 엔드포인트만 호출하고, 그 뒤에서 라우팅 로직이 실제로 어느 백엔드가 요청을 처리할지 결정합니다.',
           '이 결정의 비용 측면 — 클라우드 GPU가 시간당 실제로 얼마나 드는지, 그리고 로컬 하드웨어의 상각 비용과 어떻게 비교되는지 — 에 대해서는 위의 임계값 결정에 활용할 수 있는 공급자별 구체적인 수치를 담은 [클라우드 GPU 시간당 비용](/ko/prompt-bites/cloud-gpu-cost-per-hour)과 [Runpod 대 Vast.ai 가격 비교](/ko/prompt-bites/runpod-vs-vastai-pricing)를 참고하십시오.',
-          '하이브리드 구성의 클라우드 쪽에서는 [클라우드 GPU 및 API 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)를 비교해 보십시오. [Novita AI 리뷰](/ko/power-local-llm/novita-ai-review)에서는 [문서](https://docs.novita.ai/)(2026년 12월 23일에 읽은 내용)가 모델 API와 GPU 클라우드를 설명하는 한 제공업체를 다룹니다. PromptQuorum는 이 서비스를 시험하지 않았습니다.',
+          '하이브리드 구성의 클라우드 쪽에서는 [클라우드 GPU 및 API 제공업체](/ko/power-local-llm/best-cloud-gpu-providers)를 비교해 보십시오. [Novita AI 리뷰](/ko/power-local-llm/novita-ai-review)에서는 문서(2026년 12월 23일에 읽은 내용)가 [모델 API](https://docs.novita.ai/)와 [GPU 인스턴스](https://docs.novita.ai/guides/gpu-instance-faq)를 설명하는 한 제공업체를 다룹니다. PromptQuorum는 이 서비스를 시험하지 않았습니다.',
         ],
       },
       localLimits: {
         id: 'local-limits',
         title: '라우팅 전에 살펴볼 로컬 쪽 한계',
         content: [
-          '<strong>라우팅 규칙은 로컬 서버가 실제로 무엇을 처리할 수 있는지 알아야 제대로 작동합니다.</strong> 대부분의 뜻밖의 문제는 다음 세 가지 한계에서 나옵니다.',
+          '<strong>라우팅 규칙은 로컬 서버가 실제로 무엇을 처리할 수 있는지 알아야 제대로 작동합니다.</strong> 먼저 확인할 만한 한계는 다음 세 가지입니다.',
         ],
         items: [
-          '**컨텍스트 크기:** 로컬 서버는 설정된 컨텍스트 크기로 실행되며, 이는 모델이 지원하는 크기보다 작을 수 있습니다. [Ollama 컨텍스트 길이 문서](https://docs.ollama.com/context-length)에 따르면 기본값은 사용 가능한 VRAM에 따라 달라지며(24GiB 미만에서는 4k 토큰), 에이전트와 코딩 도구에는 최소 64,000 토큰을 설정해야 합니다(2026년 12월 23일에 읽은 내용). 한 개발자는 할당된 컨텍스트보다 긴 요청이 아무 오류 없이 잘렸다고 [보고합니다](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b)(2026년 12월 23일에 읽은 내용이며 PromptQuorum는 재현하지 않았습니다). 각 요청의 토큰 수를 서버가 실제로 사용하는 컨텍스트 크기와 비교하고, 맞지 않는 요청은 클라우드로 보내십시오.',
+          '**컨텍스트 크기:** 로컬 서버는 설정된 컨텍스트 크기로 실행되며, 이는 모델이 지원하는 크기보다 작을 수 있습니다. [Ollama 컨텍스트 길이 문서](https://docs.ollama.com/context-length)에 따르면 기본값은 사용 가능한 VRAM에 따라 달라지며(24GiB 미만에서는 4k 토큰), 에이전트와 코딩 도구에는 최소 64,000 토큰을 설정하도록 권장합니다(2026년 12월 23일에 읽은 내용). 한 개발자는 할당된 컨텍스트보다 긴 요청이 아무 오류 없이 잘렸다고 [보고합니다](https://dev.to/lokyfour/hybrid-llm-routing-ollama-claude-api-without-quality-degradation-5e5b)(2026년 12월 23일에 읽은 내용이며 PromptQuorum는 재현하지 않았습니다). 각 요청의 토큰 수를 서버가 실제로 사용하는 컨텍스트 크기와 비교하고, 맞지 않는 요청은 클라우드로 보내십시오.',
           '**큐와 부하:** [Ollama FAQ](https://docs.ollama.com/faq)에 따르면 바쁜 서버는 요청을 큐에 넣고, 큐 한도(기본 512)에 도달하면 503(overloaded) 오류로 응답합니다. 또한 MLX on Metal 이외의 백엔드에서는 OLLAMA_NUM_PARALLEL을 높이지 않는 한 각 모델이 기본적으로 한 번에 요청 하나를 처리합니다(2026년 12월 23일에 읽은 내용). 같은 개발자는 p95 지연 시간이 한도를 넘으면 모든 트래픽을 클라우드로 보내는 서킷 브레이커를 라우팅 분류기와 분리해 두는 방법을 설명합니다. 503 오류나 지연 시간 상승을 라우팅 신호로 다루십시오.',
           '**출력 형식:** 같은 개발자는 작은 로컬 모델이 요청한 JSON을 불필요한 문장으로 감싸는 경우가 있었고, 로컬에서 한 번 더 재시도하는 것이 클라우드를 한 번 호출하는 것보다 느렸기 때문에 라우터가 파싱 실패 두 번 뒤에 클라우드로 전환했다고 보고합니다. 로컬 응답의 구조를 모두 검증하고, 로컬 재시도 횟수에 상한을 두십시오.',
         ],
@@ -1414,12 +1414,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'sensitive-data',
         title: '내 컴퓨터 밖으로 나가도 되는 요청 정하기',
         content: [
-          '<strong>라우팅 코드가 강제할 수 있는 것은 이미 존재하는 데이터 정책뿐입니다.</strong> 먼저 정책을 정한 다음 방식을 고르십시오.',
+          '<strong>라우팅 코드가 강제할 수 있는 것은 이미 존재하는 데이터 정책뿐입니다.</strong> 먼저 정책을 정한 다음 방식을 고르십시오. 이 절은 일반적인 정보이며 법률 자문이 아닙니다.',
         ],
         items: [
           '**세 그룹:** 클라우드 허용, 클라우드 불허, 그리고 결정할 담당자를 정해 둔 건별 판단입니다. 담당자가 결정할 때까지 세 번째 그룹은 로컬 쪽으로 보내십시오.',
           '**키워드가 아니라 데이터 출처로 태그를 붙이십시오:** 한 개발자는 「bank」나 「password」 같은 단어로 라우팅하면 쉽게 우회되고, 라우팅 결정이 실행되기 전에 이미 민감한 데이터가 프롬프트에 들어 있었으며, 로컬 노드의 타임아웃이 클라우드 API로의 폴백을 일으켰다고 [썼습니다](https://dev.to/futhgar/privacy-routed-llm-inference-keeping-sensitive-data-out-of-the-cloud-166). 소개된 해결책은 민감한 데이터 출처의 요청을 클라우드 폴백 없이 로컬 노드에 고정하는 방식입니다(2026년 12월 23일에 읽은 내용이며 PromptQuorum는 이 방법을 시험하지 않았습니다).',
-          '**자리표시자라는 중간 방법:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html)(2026년 11월 19일 기사, 2026년 12월 23일에 읽은 내용)는 프롬프트를 클라우드 모델로 보내기 전에 이름과 조직을 「Person 1」 같은 표시로 바꾸고 나중에 로컬에서 원래대로 복원하는 업체 제품을 소개합니다. 업체에 따르면 정책이 요구할 때는 요청 전체를 로컬에서 처리할 수도 있습니다. PromptQuorum는 이 제품을 시험하지 않았으며, 이런 필터는 민감한 데이터를 놓칠 수 있습니다. 한국어 사례로, [요즘IT](https://yozm.wishket.com/magazine/detail/3918/)의 실험(합성 데이터 50개)에서 규칙 필터는 형식이 일정한 항목 40개를 모두 찾았지만 프로젝트명과 일정 10개는 그대로 남겼고, 필자는 전송 전에 사람이 확인해야 한다고 정리했습니다(2026년 12월 23일에 읽은 내용이며 PromptQuorum는 재현하지 않았습니다).',
+          '**자리표시자라는 중간 방법:** [Computerwoche](https://www.computerwoche.de/article/4250563/eine-firewall-fur-ki-interaktionen.html)(2026년 11월 19일 기사, 2026년 12월 23일에 읽은 내용)는 프롬프트를 클라우드 모델로 보내기 전에 이름과 조직을 「Person 1」 같은 표시로 바꾸고 나중에 로컬에서 원래대로 복원하는 업체의 브라우저 애드온을 소개합니다. 업체에 따르면 별도의 중앙 게이트웨이는 정책이 요구할 때 요청 전체를 로컬에서 처리할 수 있습니다. PromptQuorum는 두 제품 모두 시험하지 않았으며, 이런 필터는 민감한 데이터를 놓칠 수 있습니다. 한국어 사례로, [요즘IT](https://yozm.wishket.com/magazine/detail/3918/)(2026년 8월 27일 기사, 2026년 12월 23일에 읽은 내용)는 필자가 직접 만든 규칙 필터를 합성 데이터 50개로 실험한 결과를 소개합니다. 이 필터는 형식이 일정한 항목 40개를 모두 찾았지만 프로젝트명과 일정 10개는 그대로 남겼고, 필자는 전송 전에 사람이 확인해야 한다고 정리했습니다. PromptQuorum는 재현하지 않았습니다.',
           '**일반 업무에는 클라우드를 남기십시오:** [hatenabase.jp](https://hatenabase.jp/blog/enterprise-local-llm-onprem-guide/)의 기업 IT 가이드는 모든 업무를 온프레미스로 옮기는 것을 흔한 실수로 꼽는데, 편의성이 떨어져 직원이 승인되지 않은 도구로 옮겨 가기 때문입니다(2026년 12월 23일에 읽은 내용). 로컬 쪽으로는 그것이 필요한 워크로드만 보내십시오.',
         ],
       },
@@ -1427,12 +1427,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'common-mistakes',
         title: '하이브리드 라우팅의 흔한 실수',
         content: [
-          '<strong>하이브리드 구성의 실패는 대부분 모델이 아니라 라우팅 계층에서 발생합니다.</strong> 실제 구성에서는 네 가지 실수가 반복됩니다.',
+          '<strong>라우팅 계층의 실수는 하이브리드 구성 문제의 흔한 원인입니다.</strong> 다음 네 가지 실수를 조심하십시오.',
         ],
         items: [
           '**민감한 데이터의 조용한 폴백:** 로컬 추론이 실패했을 때 라우터가 민감도 태그가 붙은 요청을 조용히 클라우드로 보내면, 아무도 모르는 사이에 데이터 정책이 깨집니다. 민감한 요청은 「fail closed」로 처리하여 폴백 대신 오류를 반환하세요.',
           '**클라우드 지출 상한이 없음:** 예산 상한이 없는 버스트 규칙은 트래픽 급증이나 재시도 루프를 끝없는 청구서로 바꿉니다. 지출 한도와 폴백 시도 최대 횟수를 설정하세요. 클라우드 폴백은 보통 한 번이면 충분합니다.',
-          '**로컬 모델과 클라우드 모델이 똑같이 동작한다고 가정함:** 모델마다 출력 형식, 지시 이행, 긴 컨텍스트 처리 방식이 다릅니다. 두 백엔드 모두에서 프롬프트를 테스트하고, 반환하기 전에 출력 구조를 검증하세요.',
+          '**로컬 모델과 클라우드 모델이 똑같이 동작한다고 가정함:** 모델마다 출력 형식, 지시 이행, 긴 컨텍스트 처리 방식이 다릅니다. 두 백엔드 모두에서 프롬프트를 테스트하고, 반환하기 전에 출력 구조를 검증하세요. 일본어 사례로, AI 개발·컨설팅 회사 [WEEL](https://weel.co.jp/media/hybrid-ai/)은 자체 테스트(2026년 12월 23일에 읽은 내용)에서 AnythingLLM의 RAG를 기본 설정 그대로 사용했을 때 6개 질문 중 3개에서 문서가 검색되지 않았다고 보고하며, 원인은 기본 유사도 임계값 0.25와 일본어 문서의 점수 0.14~0.26 때문으로 추정된다고 설명하고, 임계값을 조정한 뒤에는 6개 질문 모두 정답이었다고 합니다. PromptQuorum는 재현하지 않았습니다.',
           '**라우팅 결정을 기록하지 않음:** 어떤 백엔드가 각 요청을 왜 처리했는지 기록이 없으면 임계값이 적절한지, 품질이 떨어지고 있는지 알 수 없습니다. 요청마다 백엔드, 라우팅 사유, 지연 시간, 비용을 기록하세요.',
         ],
       },
@@ -1441,8 +1441,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '이 페이지를 만든 방법',
         content: '**PromptQuorum는 이 페이지에 나오는 도구와 라우터를 실행하지 않았습니다.** 라우팅 방식은 일반적인 실무를 요약한 것이며, 업체와 개발자의 발언은 출처를 밝혔고 2026년 12월 23일에 읽은 내용입니다.',
         items: [
-          '**문서:** [Ollama 컨텍스트 길이](https://docs.ollama.com/context-length)와 [FAQ](https://docs.ollama.com/faq), [Ollama OpenAI 호환성](https://docs.ollama.com/api/openai-compatibility), [LiteLLM Router](https://docs.litellm.ai/docs/routing), [Novita AI](https://docs.novita.ai/).',
-          '**제3자 자료(게시된 그대로 인용):** 개인 개발자의 DEV Community 글 2건, 업체 제품에 대한 Computerwoche 기사, Hatenabase 가이드, 요즘IT 기사. PromptQuorum는 이들의 결과를 재현하지 않았습니다.',
+          '**문서:** [Ollama 컨텍스트 길이](https://docs.ollama.com/context-length)와 [FAQ](https://docs.ollama.com/faq), [Ollama OpenAI 호환성](https://docs.ollama.com/api/openai-compatibility), [LiteLLM Router](https://docs.litellm.ai/docs/routing), Novita AI ([모델 API](https://docs.novita.ai/), [GPU 인스턴스 FAQ](https://docs.novita.ai/guides/gpu-instance-faq)).',
+          '**제3자 자료(게시된 그대로 인용):** 개인 개발자의 DEV Community 글 2건, 업체의 제품 두 가지에 대한 Computerwoche 기사, Hatenabase 가이드, WEEL 미디어 기사(해당 회사의 자체 테스트), 요즘IT 기사(필자의 자체 실험). PromptQuorum는 이들의 결과를 재현하지 않았습니다.',
           '**다루지 않은 것:** 로컬 모델이나 클라우드 서비스의 가격, 속도, 품질입니다. 결정하기 전에 각 제공업체의 페이지를 살펴보십시오.',
           '**예시:** 위의 95%라는 수치는 예시이며 측정값이 아닙니다.',
         ],
@@ -1469,7 +1469,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '로컬 모델과 클라우드 모델 사이를 라우팅할 때 컨텍스트 윈도우 문제를 어떻게 피합니까?',
-            a: '각 요청의 토큰 수를 모델이 지원하는 크기가 아니라 로컬 서버가 실제로 설정된 컨텍스트 크기와 비교하십시오. Ollama 문서(2026년 12월 23일에 읽은 내용)에 따르면 기본값은 VRAM에 따라 달라지며 24GiB 미만에서는 4k 토큰이고, 에이전트와 코딩 도구에는 최소 64,000 토큰을 설정해야 합니다. 맞지 않는 요청은 클라우드로 보내거나 메모리가 허용하면 로컬 설정을 높이고, 라우팅 결정마다 토큰 수를 기록하십시오.',
+            a: '각 요청의 토큰 수를 모델이 지원하는 크기가 아니라 로컬 서버가 실제로 설정된 컨텍스트 크기와 비교하십시오. Ollama 문서(2026년 12월 23일에 읽은 내용)에 따르면 기본값은 VRAM에 따라 달라지며 24GiB 미만에서는 4k 토큰이고, 에이전트와 코딩 도구에는 최소 64,000 토큰을 설정하도록 권장합니다. 맞지 않는 요청은 클라우드로 보내거나 메모리가 허용하면 로컬 설정을 높이고, 라우팅 결정마다 토큰 수를 기록하십시오.',
           },
           {
             q: '민감한 프롬프트는 로컬에서 실행해야 합니까, 관리형 클라우드 LLM에서 실행해야 합니까?',
