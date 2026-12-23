@@ -3,7 +3,7 @@
 // Companion to: jan-review, lm-studio-review, gpt4all-review, anythingllm-review
 // Sources (all read 2026-12-23, no hands-on testing): official website (home page, releases, macOS releases, docs index, LLM guide, MCP guide), GitHub repository
 // qwersyk/Newelle (API metadata, README, releases, commits, Flatpak manifest, po/LINGUAS), Flathub listing and summary (package metadata, versions, permissions, sizes),
-// press articles read 2026-12-23: Linux Magazine (Jack Wallen, v1.0, 4 Aug 2025), OMG! Ubuntu (v1.0, Aug 2025), Make Tech Easier (undated).
+// press articles read 2026-12-23: Linux Magazine (Jack Wallen, v1.0, 4 Aug 2025), OMG! Ubuntu (v1.0, Aug 2025), Make Tech Easier (Anees Asghar, 20 Mar 2026).
 // The request came from the site owner, not from the maker.
 // Last upstream update 2026-12-18 (last commit on master; latest release 1.6.2 on 2026-11-27) => no stale warning.
 // Theme: 'Easiest Desktop Apps' (canonical, as jan-review and lm-studio-review).
@@ -44,7 +44,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Newelle is a free, open-source (GPL-3.0) AI assistant for the Linux desktop that installs from Flathub and works with cloud providers (billed separately) or local models via Llama.cpp or Ollama.** PromptQuorum has not tested it and found no privacy policy, company or imprint on 23 December 2026.',
+      '**Newelle is a free, open-source (GPL-3.0) Linux AI assistant from Flathub, using cloud providers (billed separately) or local models via Llama.cpp or Ollama.** PromptQuorum has not tested it and found no privacy policy, company or imprint on its website, repository or Flathub listing on 23 December 2026.',
     quickAnswerTop: {
       en: {
         question: 'What is Newelle and who is it for?',
@@ -92,7 +92,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Installs from Flathub with one command or through a software centre; the Flathub listing shows network access but no home-folder access.',
-          'By default Newelle uses a limited demo API meant for trying it out; its documentation recommends connecting your own provider, such as Ollama Cloud, Groq, Google Gemini or an OpenAI-compatible service.',
+          'By default Newelle uses a limited demo API meant for trying it out; its documentation recommends connecting your own provider, such as Ollama Cloud or Google Gemini, and lists Groq (which it calls no longer the best option) and any OpenAI-compatible service.',
           'Local models run through Llama.cpp (CPU by default, GPU through an in-app install button) or Ollama; no minimum memory is published, but the model downloader estimates whether a model fits, according to the 1.6.0 release notes.',
           'Version 1.6.0 added workspaces, subagents, a new long-term memory, usage tracking and an MCP server of Newelle\'s own tools for third parties; 1.6.2 added the option to steer or queue messages and a dependency manager.',
           'A macOS build exists but is labelled Beta, so Linux is the main target.',
@@ -112,7 +112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Newelle is a GPL-3.0 chat assistant for the Linux desktop, distributed as a Flatpak built on the GNOME runtime.**',
           'It is developed in the open at [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) and listed on [Flathub](https://flathub.org/apps/io.github.qwersyk.Newelle) as "AI chatbot" under the developer name Qwersyk; the repository was created in June 2023. The latest release, 1.6.2, appeared on 27 November 2026 and the last commit on the master branch was on 18 December 2026, so development is active and no stale-project warning applies. PromptQuorum found no company, address or imprint, so it cannot say which country the project is based in.',
           'According to the README, Newelle combines chat with several AI providers, downloadable local models, voice input and output, a real-time call mode, chat with documents, image generation, web search, a built-in file manager and terminal-command execution, plus an extension system and a mini window opened with a keyboard shortcut. The website adds Whisper dictation, Kokoro speech synthesis and hybrid vector-and-keyword document search; these are maker statements.',
-          'Three press articles give outside views. Two are about version 1.0 and date from August 2025. Jack Wallen wrote in [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) that when sudo was required he "had trouble with the command execution". [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) found it "not quite as autonomous" as its "ultimate virtual assistant" billing suggests. [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) tells readers to install Flatseal if Newelle should access files or run commands more freely. PromptQuorum found no date on the Make Tech Easier piece. The two dated articles predate version 1.6.2, so their findings may no longer apply.',
+          'Three press articles give outside views. Two are about version 1.0 and date from August 2025. Jack Wallen wrote in [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) that when sudo was required he "had trouble with the command execution". [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) found it "not quite as autonomous" as its "ultimate virtual assistant" billing suggests. [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) (Anees Asghar, published 20 March 2026; PromptQuorum did not check which version it covers) tells readers to install Flatseal if Newelle should access files or run commands more freely. The Linux Magazine and OMG! Ubuntu articles predate version 1.6.2, so their findings may no longer apply.',
           'PromptQuorum has not run the app and has not checked speed, answer quality, voice accuracy or document-search quality.',
         ],
       },
@@ -160,8 +160,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Models: several AI providers and downloadable local models run with Llama.cpp or Ollama, plus a profile manager that keeps separate settings per profile.',
-          'Providers: the documentation recommends Ollama Cloud, Groq, Google Gemini and any OpenAI-compatible service such as OpenRouter or llama.cpp, and says extensions can add more.',
-          'Voice: hands-free chat with many speech-to-text and text-to-speech models, wake-word support and a real-time call mode; the voice pill added in 1.5.2 is still experimental.',
+          'Providers: the documentation recommends Ollama Cloud and Google Gemini, lists Groq (which it calls no longer the best option) and any OpenAI-compatible service such as OpenRouter or llama.cpp, and says extensions can add more.',
+          'Voice: hands-free chat with many speech-to-text and text-to-speech models, wake-word support and a real-time call mode; the 1.6.0 release notes mention improvements to the voice pill, which they call still experimental.',
           'Documents and memory: chat with your own documents, website reading with a # prefix, web search and long-term memory across chats, with a new explorable memory in 1.6.0.',
           'Tools: MCP servers added by pasting their JSON or in Settings, over HTTP streaming or stdio (the MCP guide says stdio commands run on the host through flatpak-spawn in the Flatpak), skills from Claude and Codex, extensions, and an MCP server of Newelle\'s own tools for third parties.',
           'Automation: terminal commands suggested by the AI, scheduled tasks, subagent templates and interfaces that let you control Newelle from Telegram or an API.',
@@ -243,7 +243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How do I open the mini window or voice pill?',
-            a: 'Press Ctrl+G while Newelle is open, or start it with the --mini option and bind that command to a hotkey. The release notes say newelle --voice shows the experimental voice pill.',
+            a: 'Press Ctrl+G while Newelle is open, or start it with the --mini option and bind that command to a hotkey.',
           },
           {
             q: 'How often does Newelle update?',
@@ -301,7 +301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Newelle is worth a look if you use Linux and want a free, open-source assistant that works with several providers and local models and adds voice, document chat and tools.**',
           'On paper it covers a lot, and development is active: version 1.6.2 on 27 November 2026 and a commit on 18 December 2026. The Flathub listing shows a sandboxed build without home-folder access, while the GitHub manifest lists host access; PromptQuorum did not check what each build grants.',
-          'The trade-offs are real: PromptQuorum found no privacy policy, company or imprint on 23 December 2026, the default demo API is limited, the macOS build is a beta, and PromptQuorum has not tested anything. The two dated press articles read are from 2025 and about version 1.0. Start with a small local model, check in your Flatpak permissions (for example with Flatseal) what your installed build actually grants, and confirm that voice, documents and tools work for your use before relying on them.',
+          'The trade-offs are real: PromptQuorum found no privacy policy, company or imprint on 23 December 2026, the default demo API is limited, the macOS build is a beta, and PromptQuorum has not tested anything. The Linux Magazine and OMG! Ubuntu articles read are from 2025 and about version 1.0. Start with a small local model, check in your Flatpak permissions (for example with Flatseal) what your installed build actually grants, and confirm that voice, documents and tools work for your use before relying on them.',
         ],
       },
       sources: {
@@ -321,7 +321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Translation list](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 language codes, read on 23 December 2026.',
           '[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — press article by Jack Wallen on version 1.0, August 2025, read on 23 December 2026.',
           '[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — press article on version 1.0, August 2025, read on 23 December 2026.',
-          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — press overview, undated, read on 23 December 2026.',
+          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — press overview, 20 March 2026, read on 23 December 2026.',
         ],
       },
       relatedReading: {
@@ -369,7 +369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Newelle ist ein kostenloser, quelloffener (GPL-3.0) KI-Assistent für den Linux-Desktop, der über Flathub installiert wird und mit Cloud-Anbietern (separat abgerechnet) oder lokalen Modellen über Llama.cpp oder Ollama arbeitet.** PromptQuorum hat ihn nicht getestet und fand am 23. Dezember 2026 weder Datenschutzerklärung noch Unternehmen noch Impressum.',
+      '**Newelle ist ein kostenloser, quelloffener (GPL-3.0) KI-Assistent für den Linux-Desktop, der über Flathub installiert wird und Cloud-Anbieter (separat abgerechnet) oder lokale Modelle über Llama.cpp oder Ollama nutzt.** PromptQuorum hat ihn nicht getestet und fand am 23. Dezember 2026 auf Website, Repository und Flathub-Eintrag weder Datenschutzerklärung noch Unternehmen noch Impressum.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Newelle, und für wen ist es gedacht?',
@@ -417,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Die Installation erfolgt über Flathub mit einem Befehl oder über ein Software-Center; der Flathub-Eintrag zeigt Netzwerkzugriff, aber keinen Zugriff auf den Home-Ordner.',
-          'Standardmäßig nutzt Newelle eine begrenzte Demo-API zum Ausprobieren; die Dokumentation empfiehlt, einen eigenen Anbieter anzubinden, etwa Ollama Cloud, Groq, Google Gemini oder einen OpenAI-kompatiblen Dienst.',
+          'Standardmäßig nutzt Newelle eine begrenzte Demo-API zum Ausprobieren; die Dokumentation empfiehlt, einen eigenen Anbieter anzubinden, etwa Ollama Cloud oder Google Gemini, und nennt Groq (das sie nicht mehr als beste Option bezeichnet) sowie jeden OpenAI-kompatiblen Dienst.',
           'Lokale Modelle laufen über Llama.cpp (standardmäßig auf der CPU, GPU per Installationsschaltfläche in der App) oder Ollama; ein Mindestspeicher wird nicht veröffentlicht, aber der Modell-Downloader schätzt laut den Hinweisen zu 1.6.0, ob ein Modell passt.',
           'Version 1.6.0 brachte Workspaces, Subagenten, ein neues Langzeitgedächtnis, Nutzungsstatistiken und einen MCP-Server mit Newelles eigenen Werkzeugen für Drittanwendungen; 1.6.2 ergänzte die Möglichkeit, Nachrichten zu steuern oder in eine Warteschlange zu stellen, sowie einen Abhängigkeitsmanager.',
           'Ein macOS-Build existiert, ist aber als Beta gekennzeichnet; Linux ist also das Hauptziel.',
@@ -437,7 +437,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Newelle ist ein GPL-3.0-lizenzierter Chat-Assistent für den Linux-Desktop, verteilt als Flatpak auf Basis der GNOME-Laufzeitumgebung.**',
           'Er wird offen unter [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) entwickelt und bei [Flathub](https://flathub.org/de/apps/io.github.qwersyk.Newelle) als „AI chatbot“ unter dem Entwicklernamen Qwersyk geführt; das Repository wurde im Juni 2023 angelegt. Die neueste Version 1.6.2 erschien am 27. November 2026, der letzte Commit auf dem Master-Branch stammt vom 18. Dezember 2026; die Entwicklung ist also aktiv, und es gilt keine Warnung vor einem verwaisten Projekt. PromptQuorum fand kein Unternehmen, keine Adresse und kein Impressum und kann daher nicht sagen, in welchem Land das Projekt ansässig ist.',
           'Laut README verbindet Newelle Chat mit mehreren KI-Anbietern, herunterladbare lokale Modelle, Spracheingabe und -ausgabe, einen Echtzeit-Anrufmodus, Chat mit Dokumenten, Bilderzeugung, Websuche, einen eingebauten Dateimanager und die Ausführung von Terminalbefehlen, dazu ein Erweiterungssystem und ein Mini-Fenster per Tastenkürzel. Die Website nennt zusätzlich Whisper-Diktat, Kokoro-Sprachsynthese und hybride Dokumentensuche aus Vektor- und Stichwortsuche; das sind Angaben des Entwicklers.',
-          'Drei Presseartikel geben Außenansichten. Zwei beziehen sich auf Version 1.0 und stammen vom August 2025. Jack Wallen berichtete im [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) von Problemen bei der Befehlsausführung, wenn sudo nötig war („had trouble with the command execution“). [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) hält Newelle für weniger autonom, als die Selbstbeschreibung „ultimate virtual assistant“ nahelegt („not quite as autonomous“). [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) rät, Flatseal zu installieren, wenn Newelle freier auf Dateien zugreifen oder Befehle ausführen soll. PromptQuorum fand beim Artikel von Make Tech Easier kein Datum. Die beiden datierten Artikel sind älter als Version 1.6.2, ihre Befunde können daher überholt sein.',
+          'Drei Presseartikel geben Außenansichten. Zwei beziehen sich auf Version 1.0 und stammen vom August 2025. Jack Wallen berichtete im [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) von Problemen bei der Befehlsausführung, wenn sudo nötig war („had trouble with the command execution“). [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) hält Newelle für weniger autonom, als die Selbstbeschreibung „ultimate virtual assistant“ nahelegt („not quite as autonomous“). [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) rät, Flatseal zu installieren, wenn Newelle freier auf Dateien zugreifen oder Befehle ausführen soll. Der Artikel von Make Tech Easier ist auf den 20. März 2026 datiert; PromptQuorum hat nicht geprüft, welche Version er behandelt. Die Artikel von Linux Magazine und OMG! Ubuntu sind älter als Version 1.6.2, ihre Befunde können daher überholt sein.',
           'PromptQuorum hat die App nicht ausgeführt und weder Geschwindigkeit noch Antwortqualität, Spracherkennung oder Qualität der Dokumentensuche geprüft.',
         ],
       },
@@ -485,8 +485,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Modelle: mehrere KI-Anbieter und herunterladbare lokale Modelle, die mit Llama.cpp oder Ollama laufen, dazu ein Profilmanager mit getrennten Einstellungen je Profil.',
-          'Anbieter: Die Dokumentation empfiehlt Ollama Cloud, Groq, Google Gemini und jeden OpenAI-kompatiblen Dienst wie OpenRouter oder llama.cpp und nennt Erweiterungen als Weg zu weiteren Anbietern.',
-          'Sprache: freihändiger Chat mit vielen Spracherkennungs- und Sprachsynthese-Modellen, Weckwort-Unterstützung und ein Echtzeit-Anrufmodus; die in 1.5.2 hinzugefügte Sprach-Pille ist weiterhin experimentell.',
+          'Anbieter: Die Dokumentation empfiehlt Ollama Cloud und Google Gemini, nennt Groq (das sie nicht mehr als beste Option bezeichnet) und jeden OpenAI-kompatiblen Dienst wie OpenRouter oder llama.cpp und nennt Erweiterungen als Weg zu weiteren Anbietern.',
+          'Sprache: freihändiger Chat mit vielen Spracherkennungs- und Sprachsynthese-Modellen, Weckwort-Unterstützung und ein Echtzeit-Anrufmodus; laut den Hinweisen zu 1.6.0 wurde die Sprach-Pille verbessert und ist weiterhin experimentell.',
           'Dokumente und Gedächtnis: Chat mit eigenen Dokumenten, Lesen von Websites über ein #-Präfix, Websuche und Langzeitgedächtnis über Chats hinweg, in 1.6.0 mit einem neuen, durchsuchbaren Gedächtnis.',
           'Werkzeuge: MCP-Server, die sich per eingefügtem JSON oder in den Einstellungen hinzufügen lassen, per HTTP-Streaming oder stdio (laut MCP-Anleitung laufen stdio-Befehle im Flatpak über flatpak-spawn auf dem Host), Skills von Claude und Codex, Erweiterungen und ein MCP-Server mit Newelles eigenen Werkzeugen für Drittanwendungen.',
           'Automatisierung: von der KI vorgeschlagene Terminalbefehle, geplante Aufgaben, Subagenten-Vorlagen und Schnittstellen, mit denen sich Newelle über Telegram oder eine API steuern lässt.',
@@ -568,7 +568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie öffne ich das Mini-Fenster oder die Sprach-Pille?',
-            a: 'Drücken Sie Strg+G, während Newelle geöffnet ist, oder starten Sie es mit der Option --mini und legen Sie diesen Befehl auf ein Tastenkürzel. Laut Release-Hinweisen zeigt newelle --voice die experimentelle Sprach-Pille.',
+            a: 'Drücken Sie Strg+G, während Newelle geöffnet ist, oder starten Sie es mit der Option --mini und legen Sie diesen Befehl auf ein Tastenkürzel.',
           },
           {
             q: 'Wie oft wird Newelle aktualisiert?',
@@ -626,7 +626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Newelle lohnt einen Blick, wenn Sie Linux nutzen und einen kostenlosen, quelloffenen Assistenten wollen, der mit mehreren Anbietern und lokalen Modellen arbeitet und Sprache, Dokumenten-Chat und Werkzeuge ergänzt.**',
           'Auf dem Papier deckt es viel ab, und die Entwicklung ist aktiv: Version 1.6.2 am 27. November 2026 und ein Commit am 18. Dezember 2026. Der Flathub-Eintrag zeigt ein Build in der Sandbox ohne Zugriff auf den Home-Ordner, während das GitHub-Manifest Host-Zugriff nennt; PromptQuorum hat nicht geprüft, welche Rechte jedes Build tatsächlich erhält.',
-          'Die Nachteile sind real: PromptQuorum fand am 23. Dezember 2026 weder Datenschutzerklärung noch Unternehmen noch Impressum, die Standard-Demo-API ist begrenzt, das macOS-Build ist eine Beta, und PromptQuorum hat nichts getestet. Die beiden datierten Presseartikel stammen aus 2025 und betreffen Version 1.0. Beginnen Sie mit einem kleinen lokalen Modell, prüfen Sie in den Flatpak-Berechtigungen, etwa mit Flatseal, was Ihr installiertes Build tatsächlich erhält, und stellen Sie sicher, dass Sprache, Dokumente und Werkzeuge für Ihren Einsatz funktionieren, bevor Sie sich darauf verlassen.',
+          'Die Nachteile sind real: PromptQuorum fand am 23. Dezember 2026 weder Datenschutzerklärung noch Unternehmen noch Impressum, die Standard-Demo-API ist begrenzt, das macOS-Build ist eine Beta, und PromptQuorum hat nichts getestet. Die gelesenen Artikel von Linux Magazine und OMG! Ubuntu stammen aus 2025 und betreffen Version 1.0. Beginnen Sie mit einem kleinen lokalen Modell, prüfen Sie in den Flatpak-Berechtigungen, etwa mit Flatseal, was Ihr installiertes Build tatsächlich erhält, und stellen Sie sicher, dass Sprache, Dokumente und Werkzeuge für Ihren Einsatz funktionieren, bevor Sie sich darauf verlassen.',
         ],
       },
       sources: {
@@ -646,7 +646,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Übersetzungsliste](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 Sprachcodes, gelesen am 23. Dezember 2026.',
           '[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — Presseartikel von Jack Wallen zu Version 1.0, August 2025, gelesen am 23. Dezember 2026.',
           '[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — Presseartikel zu Version 1.0, August 2025, gelesen am 23. Dezember 2026.',
-          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — Presseüberblick ohne Datum, gelesen am 23. Dezember 2026.',
+          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — Presseüberblick vom 20. März 2026, gelesen am 23. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -694,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Newelle est un assistant IA gratuit et open source (GPL-3.0) pour le bureau Linux, avec des fournisseurs cloud (facturés à part) ou des modèles locaux via Llama.cpp ou Ollama.** PromptQuorum ne l\'a pas testé et n\'a trouvé ni politique de confidentialité ni entreprise le 23 décembre 2026.',
+      '**Newelle est un assistant IA gratuit et open source (GPL-3.0) pour Linux, avec fournisseurs cloud (facturés à part) ou modèles locaux (Llama.cpp, Ollama).** PromptQuorum ne l\'a pas testé et n\'a trouvé ni politique de confidentialité ni entreprise sur son site, son dépôt ou sa fiche Flathub le 23 décembre 2026.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que Newelle et à qui s\'adresse-t-il ?',
@@ -742,7 +742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Installation depuis Flathub avec une commande ou via une logithèque ; la fiche Flathub indique un accès au réseau, mais aucun accès au dossier personnel.',
-          'Par défaut, Newelle utilise une API de démonstration limitée, destinée à l\'essai ; sa documentation recommande de connecter votre propre fournisseur, comme Ollama Cloud, Groq, Google Gemini ou un service compatible OpenAI.',
+          'Par défaut, Newelle utilise une API de démonstration limitée, destinée à l\'essai ; sa documentation recommande de connecter votre propre fournisseur, comme Ollama Cloud ou Google Gemini, et cite Groq (qu\'elle ne présente plus comme la meilleure option) ainsi que tout service compatible OpenAI.',
           'Les modèles locaux s\'exécutent via Llama.cpp (sur le CPU par défaut, GPU par un bouton d\'installation dans l\'application) ou Ollama ; aucune mémoire minimale n\'est publiée, mais le téléchargeur de modèles estime si un modèle convient, selon les notes de la version 1.6.0.',
           'La version 1.6.0 a ajouté des espaces de travail, des sous-agents, une nouvelle mémoire à long terme, un suivi d\'utilisation et un serveur MCP regroupant les outils de Newelle pour des tiers ; la 1.6.2 ajoute la possibilité de diriger ou de mettre en file d\'attente les messages, ainsi qu\'un gestionnaire de dépendances.',
           'Une version macOS existe mais est qualifiée de bêta : Linux reste donc la cible principale.',
@@ -762,7 +762,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Newelle est un assistant de discussion sous licence GPL-3.0 pour le bureau Linux, distribué en Flatpak sur l\'environnement d\'exécution GNOME.**',
           'Il est développé ouvertement sur [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) et référencé sur [Flathub](https://flathub.org/fr/apps/io.github.qwersyk.Newelle) comme « AI chatbot » sous le nom de développeur Qwersyk ; le dépôt a été créé en juin 2023. La dernière version, 1.6.2, est sortie le 27 novembre 2026 et le dernier commit de la branche master date du 18 décembre 2026 : le développement est donc actif et aucun avertissement de projet abandonné ne s\'applique. PromptQuorum n\'a trouvé ni entreprise, ni adresse, ni mentions légales et ne peut donc pas dire dans quel pays le projet est basé.',
           'Selon le README, Newelle combine la discussion avec plusieurs fournisseurs d\'IA, des modèles locaux téléchargeables, la saisie et la sortie vocales, un mode appel en temps réel, la discussion avec des documents, la génération d\'images, la recherche web, un gestionnaire de fichiers intégré et l\'exécution de commandes de terminal, avec un système d\'extensions et une mini-fenêtre ouverte par un raccourci clavier. Le site ajoute la dictée Whisper, la synthèse vocale Kokoro et une recherche hybride dans les documents (vectorielle et par mots-clés) ; ce sont des déclarations du développeur.',
-          'Trois articles de presse apportent un regard extérieur. Deux portent sur la version 1.0 et datent d\'août 2025. Jack Wallen indique dans [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) avoir rencontré des difficultés avec l\'exécution de commandes lorsque sudo était nécessaire (« had trouble with the command execution »). [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) juge Newelle moins autonome que sa présentation en « ultimate virtual assistant » ne le laisse entendre (« not quite as autonomous »). [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) conseille d\'installer Flatseal si Newelle doit accéder plus librement aux fichiers ou exécuter des commandes. PromptQuorum n\'a trouvé aucune date sur l\'article de Make Tech Easier. Les deux articles datés sont antérieurs à la version 1.6.2 ; leurs constats peuvent donc ne plus s\'appliquer.',
+          'Trois articles de presse apportent un regard extérieur. Deux portent sur la version 1.0 et datent d\'août 2025. Jack Wallen indique dans [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) avoir rencontré des difficultés avec l\'exécution de commandes lorsque sudo était nécessaire (« had trouble with the command execution »). [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) juge Newelle moins autonome que sa présentation en « ultimate virtual assistant » ne le laisse entendre (« not quite as autonomous »). [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) conseille d\'installer Flatseal si Newelle doit accéder plus librement aux fichiers ou exécuter des commandes. L\'article de Make Tech Easier est daté du 20 mars 2026 ; PromptQuorum n\'a pas vérifié quelle version il couvre. Les articles de Linux Magazine et d\'OMG! Ubuntu sont antérieurs à la version 1.6.2 ; leurs constats peuvent donc ne plus s\'appliquer.',
           'PromptQuorum n\'a pas exécuté l\'application et n\'a vérifié ni la vitesse, ni la qualité des réponses, ni la précision vocale, ni la qualité de la recherche dans les documents.',
         ],
       },
@@ -810,8 +810,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Modèles : plusieurs fournisseurs d\'IA et des modèles locaux téléchargeables exécutés avec Llama.cpp ou Ollama, plus un gestionnaire de profils qui conserve des réglages distincts par profil.',
-          'Fournisseurs : la documentation recommande Ollama Cloud, Groq, Google Gemini et tout service compatible OpenAI, comme OpenRouter ou llama.cpp, et indique que des extensions peuvent en ajouter d\'autres.',
-          'Voix : discussion mains libres avec de nombreux modèles de reconnaissance et de synthèse vocales, mot d\'activation et mode appel en temps réel ; la pastille vocale ajoutée en 1.5.2 reste expérimentale.',
+          'Fournisseurs : la documentation recommande Ollama Cloud et Google Gemini, cite Groq (qu\'elle ne présente plus comme la meilleure option) et tout service compatible OpenAI, comme OpenRouter ou llama.cpp, et indique que des extensions peuvent en ajouter d\'autres.',
+          'Voix : discussion mains libres avec de nombreux modèles de reconnaissance et de synthèse vocales, mot d\'activation et mode appel en temps réel ; selon les notes de la version 1.6.0, la pastille vocale a été améliorée et reste expérimentale.',
           'Documents et mémoire : discussion avec vos propres documents, lecture de sites web via un préfixe #, recherche web et mémoire à long terme entre les discussions, avec une nouvelle mémoire explorable en 1.6.0.',
           'Outils : serveurs MCP ajoutés en collant leur JSON ou dans les réglages, en HTTP en flux continu ou en stdio (selon le guide MCP, les commandes stdio s\'exécutent sur l\'hôte via flatpak-spawn dans le Flatpak), compétences de Claude et Codex, extensions et un serveur MCP regroupant les outils de Newelle pour des tiers.',
           'Automatisation : commandes de terminal proposées par l\'IA, tâches planifiées, modèles de sous-agents et interfaces permettant de piloter Newelle depuis Telegram ou une API.',
@@ -893,7 +893,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Comment ouvrir la mini-fenêtre ou la pastille vocale ?',
-            a: 'Appuyez sur Ctrl+G pendant que Newelle est ouvert, ou lancez-le avec l\'option --mini et associez cette commande à un raccourci. Selon les notes de version, newelle --voice affiche la pastille vocale expérimentale.',
+            a: 'Appuyez sur Ctrl+G pendant que Newelle est ouvert, ou lancez-le avec l\'option --mini et associez cette commande à un raccourci.',
           },
           {
             q: 'À quelle fréquence Newelle est-il mis à jour ?',
@@ -951,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Newelle mérite un coup d\'œil si vous utilisez Linux et voulez un assistant gratuit et open source qui fonctionne avec plusieurs fournisseurs et des modèles locaux, et qui ajoute voix, discussion avec documents et outils.**',
           'Sur le papier, il couvre beaucoup de choses et le développement est actif : version 1.6.2 le 27 novembre 2026 et un commit le 18 décembre 2026. La fiche Flathub indique une version en bac à sable sans accès au dossier personnel, tandis que le manifeste GitHub indique un accès à l\'hôte ; PromptQuorum n\'a pas examiné ce que chaque version accorde.',
-          'Les compromis sont réels : le 23 décembre 2026, PromptQuorum n\'a trouvé ni politique de confidentialité, ni entreprise, ni mentions légales, l\'API de démonstration par défaut est limitée, la version macOS est une bêta, et PromptQuorum n\'a rien testé. Les deux articles de presse datés lus datent de 2025 et portent sur la version 1.0. Commencez par un petit modèle local, vérifiez dans les permissions Flatpak, par exemple avec Flatseal, ce que votre version installée accorde réellement, puis assurez-vous que la voix, les documents et les outils conviennent à votre usage avant de vous y fier.',
+          'Les compromis sont réels : le 23 décembre 2026, PromptQuorum n\'a trouvé ni politique de confidentialité, ni entreprise, ni mentions légales, l\'API de démonstration par défaut est limitée, la version macOS est une bêta, et PromptQuorum n\'a rien testé. Les articles de Linux Magazine et d\'OMG! Ubuntu lus datent de 2025 et portent sur la version 1.0. Commencez par un petit modèle local, vérifiez dans les permissions Flatpak, par exemple avec Flatseal, ce que votre version installée accorde réellement, puis assurez-vous que la voix, les documents et les outils conviennent à votre usage avant de vous y fier.',
         ],
       },
       sources: {
@@ -971,7 +971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Liste des traductions](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 codes de langue, lu le 23 décembre 2026.',
           '[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — article de presse de Jack Wallen sur la version 1.0, août 2025, lu le 23 décembre 2026.',
           '[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — article de presse sur la version 1.0, août 2025, lu le 23 décembre 2026.',
-          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — aperçu de presse sans date, lu le 23 décembre 2026.',
+          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — aperçu de presse du 20 mars 2026, lu le 23 décembre 2026.',
         ],
       },
       relatedReading: {
@@ -1019,7 +1019,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Newelle es un asistente de IA gratuito y de código abierto (GPL-3.0) para Linux, con proveedores en la nube (de pago aparte) o modelos locales mediante Llama.cpp u Ollama.** PromptQuorum no lo probó y el 23 de diciembre de 2026 no encontró política de privacidad ni empresa.',
+      '**Newelle es un asistente de IA gratuito de código abierto (GPL-3.0) para Linux, con proveedores cloud (facturados aparte) o modelos locales (Llama.cpp u Ollama).** PromptQuorum no lo probó; el 23 de diciembre de 2026 no encontró política de privacidad ni empresa en su web, repositorio o ficha de Flathub.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Newelle y para quién es?',
@@ -1067,7 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Se instala desde Flathub con un comando o mediante un centro de software; la ficha de Flathub muestra acceso a la red, pero no a la carpeta personal.',
-          'De forma predeterminada, Newelle usa una API de demostración limitada pensada para probar; su documentación recomienda conectar tu propio proveedor, como Ollama Cloud, Groq, Google Gemini o un servicio compatible con OpenAI.',
+          'De forma predeterminada, Newelle usa una API de demostración limitada pensada para probar; su documentación recomienda conectar tu propio proveedor, como Ollama Cloud o Google Gemini, y menciona Groq (que ya no considera la mejor opción) y cualquier servicio compatible con OpenAI.',
           'Los modelos locales se ejecutan con Llama.cpp (en la CPU por defecto, con GPU mediante un botón de instalación en la app) u Ollama; no se publica una memoria mínima, pero el descargador de modelos estima si un modelo cabe, según las notas de la versión 1.6.0.',
           'La versión 1.6.0 añadió espacios de trabajo, subagentes, una nueva memoria a largo plazo, seguimiento de uso y un servidor MCP con las herramientas de Newelle para terceros; la 1.6.2 añadió la opción de dirigir o poner en cola mensajes y un gestor de dependencias.',
           'Existe una versión para macOS, pero está marcada como beta, así que Linux es el objetivo principal.',
@@ -1087,7 +1087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Newelle es un asistente de chat con licencia GPL-3.0 para el escritorio Linux, distribuido como Flatpak sobre el entorno de ejecución de GNOME.**',
           'Se desarrolla abiertamente en [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) y figura en [Flathub](https://flathub.org/es/apps/io.github.qwersyk.Newelle) como «AI chatbot» con el nombre de desarrollador Qwersyk; el repositorio se creó en junio de 2023. La última versión, la 1.6.2, apareció el 27 de noviembre de 2026 y el último commit de la rama master es del 18 de diciembre de 2026, de modo que el desarrollo está activo y no se aplica ninguna advertencia de proyecto abandonado. PromptQuorum no encontró empresa, dirección ni aviso legal, así que no puede decir en qué país tiene su sede el proyecto.',
           'Según el README, Newelle combina chat con varios proveedores de IA, modelos locales descargables, entrada y salida de voz, un modo de llamada en tiempo real, chat con documentos, generación de imágenes, búsqueda web, un gestor de archivos integrado y ejecución de comandos de terminal, además de un sistema de extensiones y una miniventana que se abre con un atajo de teclado. El sitio añade dictado con Whisper, síntesis de voz con Kokoro y búsqueda híbrida en documentos (vectorial y por palabras clave); son afirmaciones del desarrollador.',
-          'Tres artículos de prensa ofrecen una visión externa. Dos tratan la versión 1.0 y son de agosto de 2025. Jack Wallen cuenta en [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) que tuvo problemas con la ejecución de comandos cuando hacía falta sudo («had trouble with the command execution»). [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) lo considera menos autónomo de lo que sugiere su presentación como «ultimate virtual assistant» («not quite as autonomous»). [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) aconseja instalar Flatseal si Newelle debe acceder con más libertad a archivos o ejecutar comandos. PromptQuorum no encontró fecha en el artículo de Make Tech Easier. Los dos artículos fechados son anteriores a la versión 1.6.2, así que sus conclusiones pueden haber dejado de aplicarse.',
+          'Tres artículos de prensa ofrecen una visión externa. Dos tratan la versión 1.0 y son de agosto de 2025. Jack Wallen cuenta en [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) que tuvo problemas con la ejecución de comandos cuando hacía falta sudo («had trouble with the command execution»). [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) lo considera menos autónomo de lo que sugiere su presentación como «ultimate virtual assistant» («not quite as autonomous»). [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) aconseja instalar Flatseal si Newelle debe acceder con más libertad a archivos o ejecutar comandos. El artículo de Make Tech Easier está fechado el 20 de marzo de 2026; PromptQuorum no comprobó qué versión cubre. Los artículos de Linux Magazine y OMG! Ubuntu son anteriores a la versión 1.6.2, así que sus conclusiones pueden haber dejado de aplicarse.',
           'PromptQuorum no ha ejecutado la aplicación y no ha comprobado la velocidad, la calidad de las respuestas, la precisión de la voz ni la calidad de la búsqueda en documentos.',
         ],
       },
@@ -1135,8 +1135,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Modelos: varios proveedores de IA y modelos locales descargables que se ejecutan con Llama.cpp u Ollama, más un gestor de perfiles con ajustes separados por perfil.',
-          'Proveedores: la documentación recomienda Ollama Cloud, Groq, Google Gemini y cualquier servicio compatible con OpenAI, como OpenRouter o llama.cpp, y dice que las extensiones pueden añadir más.',
-          'Voz: chat manos libres con muchos modelos de reconocimiento y síntesis de voz, palabra de activación y un modo de llamada en tiempo real; la píldora de voz añadida en 1.5.2 sigue siendo experimental.',
+          'Proveedores: la documentación recomienda Ollama Cloud y Google Gemini, menciona Groq (que ya no considera la mejor opción) y cualquier servicio compatible con OpenAI, como OpenRouter o llama.cpp, y dice que las extensiones pueden añadir más.',
+          'Voz: chat manos libres con muchos modelos de reconocimiento y síntesis de voz, palabra de activación y un modo de llamada en tiempo real; según las notas de la versión 1.6.0, la píldora de voz se ha mejorado y sigue siendo experimental.',
           'Documentos y memoria: chat con tus propios documentos, lectura de sitios web con un prefijo #, búsqueda web y memoria a largo plazo entre chats, con una nueva memoria explorable en 1.6.0.',
           'Herramientas: servidores MCP añadidos pegando su JSON o desde los ajustes, por HTTP en streaming o stdio (según la guía de MCP, los comandos stdio se ejecutan en el host mediante flatpak-spawn dentro del Flatpak), skills de Claude y Codex, extensiones y un servidor MCP con las herramientas propias de Newelle para terceros.',
           'Automatización: comandos de terminal sugeridos por la IA, tareas programadas, plantillas de subagentes e interfaces que permiten controlar Newelle desde Telegram o una API.',
@@ -1218,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cómo abro la miniventana o la píldora de voz?',
-            a: 'Pulsa Ctrl+G con Newelle abierto, o inícialo con la opción --mini y asigna ese comando a un atajo de teclado. Según las notas de versión, newelle --voice muestra la píldora de voz experimental.',
+            a: 'Pulsa Ctrl+G con Newelle abierto, o inícialo con la opción --mini y asigna ese comando a un atajo de teclado.',
           },
           {
             q: '¿Con qué frecuencia se actualiza Newelle?',
@@ -1276,7 +1276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Newelle merece una mirada si usas Linux y quieres un asistente gratuito y de código abierto que funcione con varios proveedores y modelos locales y añada voz, chat con documentos y herramientas.**',
           'Sobre el papel cubre mucho y el desarrollo está activo: versión 1.6.2 el 27 de noviembre de 2026 y un commit el 18 de diciembre de 2026. La ficha de Flathub muestra una versión en un entorno aislado sin acceso a la carpeta personal, mientras que el manifiesto de GitHub indica acceso al host; PromptQuorum no examinó qué concede cada versión.',
-          'Las contrapartidas son reales: el 23 de diciembre de 2026 PromptQuorum no encontró política de privacidad, empresa ni aviso legal, la API de demostración predeterminada es limitada, la versión de macOS es una beta y PromptQuorum no ha probado nada. Los dos artículos de prensa fechados que leyó son de 2025 y tratan la versión 1.0. Empieza con un modelo local pequeño, revisa en los permisos de Flatpak, por ejemplo con Flatseal, qué concede realmente tu versión instalada y confirma que la voz, los documentos y las herramientas funcionan para tu caso antes de depender de ellos.',
+          'Las contrapartidas son reales: el 23 de diciembre de 2026 PromptQuorum no encontró política de privacidad, empresa ni aviso legal, la API de demostración predeterminada es limitada, la versión de macOS es una beta y PromptQuorum no ha probado nada. Los artículos de Linux Magazine y OMG! Ubuntu que leyó son de 2025 y tratan la versión 1.0. Empieza con un modelo local pequeño, revisa en los permisos de Flatpak, por ejemplo con Flatseal, qué concede realmente tu versión instalada y confirma que la voz, los documentos y las herramientas funcionan para tu caso antes de depender de ellos.',
         ],
       },
       sources: {
@@ -1296,7 +1296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Lista de traducciones](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 códigos de idioma, leído el 23 de diciembre de 2026.',
           '[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — artículo de prensa de Jack Wallen sobre la versión 1.0, agosto de 2025, leído el 23 de diciembre de 2026.',
           '[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — artículo de prensa sobre la versión 1.0, agosto de 2025, leído el 23 de diciembre de 2026.',
-          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — resumen de prensa sin fecha, leído el 23 de diciembre de 2026.',
+          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — resumen de prensa del 20 de marzo de 2026, leído el 23 de diciembre de 2026.',
         ],
       },
       relatedReading: {
@@ -1344,7 +1344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**O Newelle é um assistente de IA gratuito e de código aberto (GPL-3.0) para Linux, com provedores na nuvem (cobrados à parte) ou modelos locais via Llama.cpp ou Ollama.** A PromptQuorum não o testou; em 23 de dezembro de 2026, não achou política de privacidade nem empresa.',
+      '**O Newelle é um assistente de IA gratuito de código aberto (GPL-3.0) para Linux, com provedores cloud (cobrança separada) ou modelos locais (Llama.cpp ou Ollama).** A PromptQuorum não o testou; em 23 de dezembro de 2026, não achou política de privacidade nem empresa no site, repositório ou página do Flathub.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Newelle e para quem ele serve?',
@@ -1392,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Instala-se pelo Flathub com um comando ou por uma central de programas; a página do Flathub mostra acesso à rede, mas não à pasta pessoal.',
-          'Por padrão, o Newelle usa uma API de demonstração limitada, pensada para experimentar; a documentação recomenda conectar o seu próprio provedor, como Ollama Cloud, Groq, Google Gemini ou um serviço compatível com a OpenAI.',
+          'Por padrão, o Newelle usa uma API de demonstração limitada, pensada para experimentar; a documentação recomenda conectar o seu próprio provedor, como Ollama Cloud ou Google Gemini, e cita o Groq (que ela deixou de considerar a melhor opção) e qualquer serviço compatível com a OpenAI.',
           'Os modelos locais rodam com Llama.cpp (na CPU por padrão, com GPU por um botão de instalação no app) ou Ollama; nenhuma memória mínima é publicada, mas o baixador de modelos estima se um modelo cabe, segundo as notas da versão 1.6.0.',
           'A versão 1.6.0 trouxe espaços de trabalho, subagentes, uma nova memória de longo prazo, acompanhamento de uso e um servidor MCP com as ferramentas do próprio Newelle para terceiros; a 1.6.2 acrescentou a opção de direcionar ou enfileirar mensagens e um gerenciador de dependências.',
           'Existe uma versão para macOS, mas ela está marcada como beta, então o Linux é o alvo principal.',
@@ -1412,7 +1412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O Newelle é um assistente de chat com licença GPL-3.0 para o desktop Linux, distribuído como Flatpak sobre o ambiente de execução do GNOME.**',
           'Ele é desenvolvido abertamente em [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) e listado no [Flathub](https://flathub.org/pt/apps/io.github.qwersyk.Newelle) como "AI chatbot" com o nome de desenvolvedor Qwersyk; o repositório foi criado em junho de 2023. A última versão, a 1.6.2, saiu em 27 de novembro de 2026 e o último commit do branch master é de 18 de dezembro de 2026, então o desenvolvimento está ativo e nenhum aviso de projeto abandonado se aplica. A PromptQuorum não encontrou empresa, endereço nem aviso legal e, por isso, não sabe dizer em que país o projeto está sediado.',
           'Segundo o README, o Newelle combina chat com vários provedores de IA, modelos locais para baixar, entrada e saída de voz, um modo de chamada em tempo real, chat com documentos, geração de imagens, busca na web, um gerenciador de arquivos integrado e execução de comandos de terminal, além de um sistema de extensões e uma minijanela aberta por atalho de teclado. O site acrescenta ditado com Whisper, síntese de voz com Kokoro e busca híbrida em documentos (vetorial e por palavras-chave); são afirmações do desenvolvedor.',
-          'Três artigos de imprensa dão uma visão externa. Dois tratam da versão 1.0 e são de agosto de 2025. Jack Wallen relata no [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) que teve problemas com a execução de comandos quando o sudo era necessário ("had trouble with the command execution"). O [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) considera o Newelle menos autônomo do que sua apresentação como "ultimate virtual assistant" sugere ("not quite as autonomous"). O [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) recomenda instalar o Flatseal se o Newelle precisar acessar arquivos ou executar comandos com mais liberdade. A PromptQuorum não encontrou data no artigo do Make Tech Easier. Os dois artigos datados são anteriores à versão 1.6.2, então suas conclusões podem não valer mais.',
+          'Três artigos de imprensa dão uma visão externa. Dois tratam da versão 1.0 e são de agosto de 2025. Jack Wallen relata no [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) que teve problemas com a execução de comandos quando o sudo era necessário ("had trouble with the command execution"). O [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) considera o Newelle menos autônomo do que sua apresentação como "ultimate virtual assistant" sugere ("not quite as autonomous"). O [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) recomenda instalar o Flatseal se o Newelle precisar acessar arquivos ou executar comandos com mais liberdade. O artigo do Make Tech Easier é datado de 20 de março de 2026; a PromptQuorum não verificou qual versão ele cobre. Os artigos do Linux Magazine e do OMG! Ubuntu são anteriores à versão 1.6.2, então suas conclusões podem não valer mais.',
           'A PromptQuorum não executou o aplicativo e não verificou velocidade, qualidade das respostas, precisão da voz nem qualidade da busca em documentos.',
         ],
       },
@@ -1460,8 +1460,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Modelos: vários provedores de IA e modelos locais para baixar, executados com Llama.cpp ou Ollama, mais um gerenciador de perfis com configurações separadas por perfil.',
-          'Provedores: a documentação recomenda Ollama Cloud, Groq, Google Gemini e qualquer serviço compatível com a OpenAI, como OpenRouter ou llama.cpp, e diz que extensões podem adicionar outros.',
-          'Voz: chat de mãos livres com muitos modelos de reconhecimento e síntese de voz, suporte a palavra de ativação e um modo de chamada em tempo real; a pílula de voz adicionada na 1.5.2 ainda é experimental.',
+          'Provedores: a documentação recomenda Ollama Cloud e Google Gemini, cita o Groq (que ela deixou de considerar a melhor opção) e qualquer serviço compatível com a OpenAI, como OpenRouter ou llama.cpp, e diz que extensões podem adicionar outros.',
+          'Voz: chat de mãos livres com muitos modelos de reconhecimento e síntese de voz, suporte a palavra de ativação e um modo de chamada em tempo real; segundo as notas da versão 1.6.0, a pílula de voz foi aprimorada e continua experimental.',
           'Documentos e memória: chat com seus próprios documentos, leitura de sites com o prefixo #, busca na web e memória de longo prazo entre chats, com uma nova memória explorável na 1.6.0.',
           'Ferramentas: servidores MCP adicionados colando o JSON ou nas configurações, por HTTP em streaming ou stdio (segundo o guia de MCP, os comandos stdio rodam no host por meio do flatpak-spawn dentro do Flatpak), skills do Claude e do Codex, extensões e um servidor MCP com as ferramentas do próprio Newelle para terceiros.',
           'Automação: comandos de terminal sugeridos pela IA, tarefas agendadas, modelos de subagentes e interfaces que permitem controlar o Newelle pelo Telegram ou por uma API.',
@@ -1543,7 +1543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Como abro a minijanela ou a pílula de voz?',
-            a: 'Pressione Ctrl+G com o Newelle aberto, ou inicie-o com a opção --mini e associe esse comando a um atalho de teclado. Segundo as notas de versão, newelle --voice mostra a pílula de voz experimental.',
+            a: 'Pressione Ctrl+G com o Newelle aberto, ou inicie-o com a opção --mini e associe esse comando a um atalho de teclado.',
           },
           {
             q: 'Com que frequência o Newelle é atualizado?',
@@ -1601,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O Newelle vale uma olhada se você usa Linux e quer um assistente gratuito e de código aberto que funcione com vários provedores e modelos locais e acrescente voz, chat com documentos e ferramentas.**',
           'No papel, ele cobre bastante coisa e o desenvolvimento está ativo: versão 1.6.2 em 27 de novembro de 2026 e um commit em 18 de dezembro de 2026. A página do Flathub mostra uma versão em sandbox sem acesso à pasta pessoal, enquanto o manifesto do GitHub lista acesso ao host; a PromptQuorum não examinou o que cada versão concede.',
-          'As desvantagens são reais: em 23 de dezembro de 2026, a PromptQuorum não encontrou política de privacidade, empresa nem aviso legal, a API de demonstração padrão é limitada, a versão para macOS é uma beta e a PromptQuorum não testou nada. Os dois artigos de imprensa datados que ela leu são de 2025 e tratam da versão 1.0. Comece com um modelo local pequeno, confira nas permissões do Flatpak, por exemplo com o Flatseal, o que a sua versão instalada realmente concede e confirme que voz, documentos e ferramentas funcionam para o seu uso antes de depender deles.',
+          'As desvantagens são reais: em 23 de dezembro de 2026, a PromptQuorum não encontrou política de privacidade, empresa nem aviso legal, a API de demonstração padrão é limitada, a versão para macOS é uma beta e a PromptQuorum não testou nada. Os artigos do Linux Magazine e do OMG! Ubuntu que ela leu são de 2025 e tratam da versão 1.0. Comece com um modelo local pequeno, confira nas permissões do Flatpak, por exemplo com o Flatseal, o que a sua versão instalada realmente concede e confirme que voz, documentos e ferramentas funcionam para o seu uso antes de depender deles.',
         ],
       },
       sources: {
@@ -1621,7 +1621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Lista de traduções](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 códigos de idioma, lido em 23 de dezembro de 2026.',
           '[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — artigo de imprensa de Jack Wallen sobre a versão 1.0, agosto de 2025, lido em 23 de dezembro de 2026.',
           '[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — artigo de imprensa sobre a versão 1.0, agosto de 2025, lido em 23 de dezembro de 2026.',
-          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — visão geral de imprensa sem data, lido em 23 de dezembro de 2026.',
+          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — visão geral de imprensa de 20 de março de 2026, lido em 23 de dezembro de 2026.',
         ],
       },
       relatedReading: {
@@ -1669,7 +1669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Newelleは、Linuxデスクトップ向けの無料のオープンソース（GPL-3.0）AIアシスタントで、Flathubからインストールし、クラウドのプロバイダー（料金は各社に別途支払います）、またはLlama.cppやOllamaで動かすローカルモデルで使えます。** PromptQuorumは試しておらず、2026年12月23日にプライバシーポリシー、運営会社、運営者情報を見つけられませんでした。',
+      '**Newelleは、Linuxデスクトップ向けの無料のオープンソース（GPL-3.0）AIアシスタントで、Flathubからインストールし、クラウドのプロバイダー（料金は各社に別途支払います）、またはLlama.cppやOllamaで動かすローカルモデルで使えます。** PromptQuorumは試しておらず、2026年12月23日に公式サイト、リポジトリ、Flathubの掲載ページでプライバシーポリシー、運営会社、運営者情報を見つけられませんでした。',
     quickAnswerTop: {
       ja: {
         question: 'Newelleとは何で、どんな人向けですか？',
@@ -1717,7 +1717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Flathubから1つのコマンド、またはソフトウェアセンターでインストールします。Flathubの掲載情報では、ネットワークへのアクセスはありますが、ホームフォルダーへのアクセスは表示されていません。',
-          '初期設定のNewelleは、試用向けの制限付きデモAPIを使います。ドキュメントでは、Ollama Cloud、Groq、Google Gemini、OpenAI互換サービスなど、自分のプロバイダーを接続することが推奨されています。',
+          '初期設定のNewelleは、試用向けの制限付きデモAPIを使います。ドキュメントでは、Ollama CloudやGoogle Geminiなど自分のプロバイダーを接続することが推奨され、Groq（もはや最善の選択肢ではないとしています）とOpenAI互換サービスも挙げられています。',
           'ローカルモデルはLlama.cpp（初期設定はCPU、GPUはアプリ内のインストールボタンで追加）またはOllamaで動きます。最小メモリは公表されていませんが、1.6.0のリリースノートによると、モデルダウンローダーが収まるかどうかを見積もります。',
           'バージョン1.6.0で、ワークスペース、サブエージェント、新しい長期記憶、利用状況の追跡、第三者向けにNewelle独自のツールを提供するMCPサーバーが加わり、1.6.2ではメッセージを途中で誘導したりキューに入れたりするオプションと依存関係マネージャーが追加されました。',
           'macOS版はありますがベータと表示されており、主な対象はLinuxです。',
@@ -1737,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Newelleは、Linuxデスクトップ向けのGPL-3.0のチャットアシスタントで、GNOMEランタイム上のFlatpakとして配布されています。**',
           '[github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle)で公開開発されており、[Flathub](https://flathub.org/ja/apps/io.github.qwersyk.Newelle)では開発者名Qwersykの「AI chatbot」として掲載されています。リポジトリは2023年6月に作成されました。最新リリース1.6.2は2026年11月27日に公開され、masterブランチの最後のコミットは2026年12月18日のため、開発は活発で、放置プロジェクトの警告は当てはまりません。運営会社、住所、運営者情報は見つからなかったため、プロジェクトがどの国に拠点を置くかはPromptQuorumには分かりません。',
           'READMEによると、Newelleは複数のAIプロバイダーとのチャット、ダウンロード可能なローカルモデル、音声の入出力、リアルタイム通話モード、文書とのチャット、画像生成、Web検索、内蔵ファイルマネージャー、ターミナルコマンドの実行を備え、さらに拡張機能の仕組みと、キーボードショートカットで開くミニウィンドウがあります。サイトにはWhisperによる音声入力、Kokoroによる音声合成、ベクトル検索とキーワード検索を組み合わせた文書検索も挙げられています。これらは開発者の説明です。',
-          '報道記事は3本あり、外部の見方を示しています。うち2本は2025年8月のバージョン1.0に関する記事です。Jack Wallen氏は[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town)で、sudoが必要なときにコマンド実行で問題があったと述べています（「had trouble with the command execution」）。[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop)は、「ultimate virtual assistant」という売り込みほど自律的ではないと評しています（「not quite as autonomous」）。[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/)は、Newelleがファイルへのアクセスやコマンド実行をより自由に行えるようにするには、Flatsealのインストールを勧めています。Make Tech Easierの記事に日付は見つかりませんでした。日付のある2本はバージョン1.6.2より前の記事のため、内容は今は当てはまらない可能性があります。',
+          '報道記事は3本あり、外部の見方を示しています。うち2本は2025年8月のバージョン1.0に関する記事です。Jack Wallen氏は[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town)で、sudoが必要なときにコマンド実行で問題があったと述べています（「had trouble with the command execution」）。[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop)は、「ultimate virtual assistant」という売り込みほど自律的ではないと評しています（「not quite as autonomous」）。[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/)は、Newelleがファイルへのアクセスやコマンド実行をより自由に行えるようにするには、Flatsealのインストールを勧めています。Make Tech Easierの記事は2026年3月20日付です。どのバージョンを扱っているかはPromptQuorumでは確認していません。Linux MagazineとOMG! Ubuntuの2本はバージョン1.6.2より前の記事のため、内容は今は当てはまらない可能性があります。',
           'PromptQuorumはアプリを実行しておらず、速度、回答の質、音声の精度、文書検索の質は確認していません。',
         ],
       },
@@ -1785,8 +1785,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'モデル：複数のAIプロバイダーと、Llama.cppまたはOllamaで動かすダウンロード可能なローカルモデル。プロファイルごとに設定を分けるプロファイルマネージャーもあります。',
-          'プロバイダー：ドキュメントでは、Ollama Cloud、Groq、Google Gemini、OpenRouterやllama.cppなどOpenAI互換のサービスが推奨され、拡張機能でさらに追加できるとされています。',
-          '音声：多くの音声認識・音声合成モデルによるハンズフリーのチャット、ウェイクワード対応、リアルタイム通話モード。1.5.2で追加された音声ピルはまだ実験的です。',
+          'プロバイダー：ドキュメントでは、Ollama CloudとGoogle Geminiが推奨され、Groq（もはや最善の選択肢ではないとしています）とOpenRouterやllama.cppなどOpenAI互換のサービスも挙げられ、拡張機能でさらに追加できるとされています。',
+          '音声：多くの音声認識・音声合成モデルによるハンズフリーのチャット、ウェイクワード対応、リアルタイム通話モード。1.6.0のリリースノートによると、音声ピルは改善されましたが、まだ実験的です。',
           '文書と記憶：自分の文書とのチャット、#の接頭辞によるWebサイトの読み取り、Web検索、チャットをまたぐ長期記憶。1.6.0で新しい探索可能な記憶が加わりました。',
           'ツール：JSONを貼り付けるか設定から追加するMCPサーバー（HTTPストリーミングまたはstdio。MCPガイドによると、Flatpak内のstdioコマンドはflatpak-spawn経由でホスト上で実行されます）、ClaudeやCodexのスキル、拡張機能、第三者向けにNewelle独自のツールを提供するMCPサーバー。',
           '自動化：AIが提案するターミナルコマンド、スケジュールタスク、サブエージェントのテンプレート、TelegramやAPIからNewelleを操作できるインターフェース。',
@@ -1868,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ミニウィンドウや音声ピルはどう開きますか？',
-            a: 'Newelleを開いた状態でCtrl+Gを押すか、--miniオプションで起動してそのコマンドをホットキーに割り当てます。リリースノートによると、newelle --voiceで実験的な音声ピルが表示されます。',
+            a: 'Newelleを開いた状態でCtrl+Gを押すか、--miniオプションで起動してそのコマンドをホットキーに割り当てます。',
           },
           {
             q: 'Newelleはどのくらいの頻度で更新されますか？',
@@ -1926,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Linuxを使っていて、複数のプロバイダーとローカルモデルで動き、音声、文書チャット、ツールを加えた無料のオープンソースアシスタントを探しているなら、Newelleは試す価値があります。**',
           '機能は幅広く、開発も活発です。バージョン1.6.2は2026年11月27日、コミットは2026年12月18日にあります。Flathubの掲載情報ではホームフォルダーへのアクセスがないサンドボックス版と示されていますが、GitHubのマニフェストにはホストへのアクセスが記載されています。各ビルドが実際に何を許可するかはPromptQuorumでは調べていません。',
-          '一方で、PromptQuorumは2026年12月23日にプライバシーポリシー、運営会社、運営者情報を見つけられず、初期設定のデモAPIは制限付きで、macOS版はベータで、PromptQuorumは何も試していません。読んだ日付付きの報道記事2本は2025年のバージョン1.0に関するものです。まず小さなローカルモデルから始め、Flatsealなどでインストール済みビルドが実際に何を許可しているかをFlatpakの権限で確認し、音声、文書、ツールが自分の用途で動くかを確かめてから頼ってください。',
+          '一方で、PromptQuorumは2026年12月23日にプライバシーポリシー、運営会社、運営者情報を見つけられず、初期設定のデモAPIは制限付きで、macOS版はベータで、PromptQuorumは何も試していません。読んだLinux MagazineとOMG! Ubuntuの記事は2025年のバージョン1.0に関するものです。まず小さなローカルモデルから始め、Flatsealなどでインストール済みビルドが実際に何を許可しているかをFlatpakの権限で確認し、音声、文書、ツールが自分の用途で動くかを確かめてから頼ってください。',
         ],
       },
       sources: {
@@ -1946,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[翻訳一覧](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27の言語コード。2026年12月23日に読み取った。',
           '[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — Jack Wallen氏によるバージョン1.0の報道記事（2025年8月）。2026年12月23日に読み取った。',
           '[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — バージョン1.0の報道記事（2025年8月）。2026年12月23日に読み取った。',
-          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — 日付のない報道記事。2026年12月23日に読み取った。',
+          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — 2026年3月20日付の報道記事。2026年12月23日に読み取った。',
         ],
       },
       relatedReading: {
@@ -1994,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Newelle 是一款面向 Linux 桌面的免费开源（GPL-3.0）AI 助手，通过 Flathub 安装，可使用云端服务商（费用由服务商另行收取），也可使用通过 Llama.cpp 或 Ollama 运行的本地模型。** PromptQuorum 未测试过它，并且在 2026 年 12 月 23 日没有找到隐私政策、运营公司或法律声明。',
+      '**Newelle 是一款面向 Linux 桌面的免费开源（GPL-3.0）AI 助手，通过 Flathub 安装，可使用云端服务商（费用由服务商另行收取），也可使用通过 Llama.cpp 或 Ollama 运行的本地模型。** PromptQuorum 未测试过它，并且在 2026 年 12 月 23 日于其网站、代码仓库和 Flathub 页面上没有找到隐私政策、运营公司或法律声明。',
     quickAnswerTop: {
       zh: {
         question: 'Newelle 是什么，适合谁？',
@@ -2042,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '通过 Flathub 用一条命令或软件中心安装；Flathub 页面显示它可访问网络，但没有主目录访问权限。',
-          '默认情况下，Newelle 使用一个受限的演示 API，仅供试用；文档建议连接你自己的服务商，例如 Ollama Cloud、Groq、Google Gemini 或兼容 OpenAI 的服务。',
+          '默认情况下，Newelle 使用一个受限的演示 API，仅供试用；文档建议连接你自己的服务商，例如 Ollama Cloud 或 Google Gemini，并列出了 Groq（文档称其已不再是最佳选择）和兼容 OpenAI 的服务。',
           '本地模型通过 Llama.cpp（默认使用 CPU，GPU 可通过应用内的安装按钮添加）或 Ollama 运行；未公布最低内存要求，但根据 1.6.0 发布说明，模型下载器会估算模型是否放得下。',
           '1.6.0 版新增了工作区、子代理、新的长期记忆、使用情况追踪，以及向第三方提供 Newelle 自带工具的 MCP 服务器；1.6.2 版增加了引导或排队发送消息的选项和依赖管理器。',
           '存在 macOS 版本，但标注为测试版，因此 Linux 是主要目标平台。',
@@ -2062,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Newelle 是一款面向 Linux 桌面的 GPL-3.0 聊天助手，以 Flatpak 形式分发，基于 GNOME 运行时。**',
           '它在 [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) 公开开发，在 [Flathub](https://flathub.org/zh-Hans/apps/io.github.qwersyk.Newelle) 上以开发者名 Qwersyk 列为“AI chatbot”；仓库创建于 2023 年 6 月。最新版本 1.6.2 发布于 2026 年 11 月 27 日，master 分支最近一次提交在 2026 年 12 月 18 日，因此开发活跃，不适用停更项目警告。PromptQuorum 没有找到公司、地址或法律声明，所以无法说明该项目位于哪个国家。',
           '根据 README，Newelle 集成了与多家 AI 服务商的聊天、可下载的本地模型、语音输入与输出、实时通话模式、文档对话、图像生成、网页搜索、内置文件管理器和终端命令执行，另有扩展系统和用快捷键呼出的迷你窗口。网站还提到 Whisper 听写、Kokoro 语音合成以及向量加关键词的混合文档搜索；这些都是开发者的说法。',
-          '三篇媒体报道提供了外部视角，其中两篇发表于 2025 年 8 月，针对 1.0 版。Jack Wallen 在 [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) 中写道，需要 sudo 时命令执行出现了问题（“had trouble with the command execution”）。[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) 认为 Newelle 不如其“ultimate virtual assistant”的宣传那样自主（“not quite as autonomous”）。[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) 建议安装 Flatseal，以便让 Newelle 更自由地访问文件或执行命令。PromptQuorum 没有在 Make Tech Easier 的文章中找到日期。两篇带日期的文章早于 1.6.2 版，其结论可能已不再适用。',
+          '三篇媒体报道提供了外部视角，其中两篇发表于 2025 年 8 月，针对 1.0 版。Jack Wallen 在 [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) 中写道，需要 sudo 时命令执行出现了问题（“had trouble with the command execution”）。[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) 认为 Newelle 不如其“ultimate virtual assistant”的宣传那样自主（“not quite as autonomous”）。[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) 建议安装 Flatseal，以便让 Newelle 更自由地访问文件或执行命令。Make Tech Easier 的文章日期为 2026 年 3 月 20 日；PromptQuorum 没有核实其所针对的版本。Linux Magazine 和 OMG! Ubuntu 的两篇文章早于 1.6.2 版，其结论可能已不再适用。',
           'PromptQuorum 没有运行过该应用，也没有核实速度、回答质量、语音准确度或文档搜索质量。',
         ],
       },
@@ -2110,8 +2110,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '模型：多家 AI 服务商，以及通过 Llama.cpp 或 Ollama 运行的可下载本地模型，另有按配置文件保存不同设置的配置文件管理器。',
-          '服务商：文档推荐 Ollama Cloud、Groq、Google Gemini 以及任何兼容 OpenAI 的服务（如 OpenRouter 或 llama.cpp），并称扩展可以添加更多服务商。',
-          '语音：使用多种语音识别和语音合成模型的免提聊天、唤醒词支持和实时通话模式；1.5.2 新增的语音胶囊仍属实验性功能。',
+          '服务商：文档推荐 Ollama Cloud 和 Google Gemini，并列出 Groq（称其已不再是最佳选择）以及任何兼容 OpenAI 的服务（如 OpenRouter 或 llama.cpp），并称扩展可以添加更多服务商。',
+          '语音：使用多种语音识别和语音合成模型的免提聊天、唤醒词支持和实时通话模式；根据 1.6.0 版发布说明，语音胶囊有所改进，但仍属实验性功能。',
           '文档与记忆：与自己的文档对话、用 # 前缀读取网站、网页搜索，以及跨聊天的长期记忆；1.6.0 新增了可浏览的新记忆。',
           '工具：粘贴 JSON 或在设置中添加的 MCP 服务器（HTTP 流式或 stdio；据 MCP 指南，Flatpak 中的 stdio 命令通过 flatpak-spawn 在宿主机上运行）、来自 Claude 和 Codex 的技能、扩展，以及向第三方提供 Newelle 自带工具的 MCP 服务器。',
           '自动化：由 AI 建议的终端命令、计划任务、子代理模板，以及可通过 Telegram 或 API 控制 Newelle 的接口。',
@@ -2193,7 +2193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '如何打开迷你窗口或语音胶囊？',
-            a: '在 Newelle 打开时按 Ctrl+G，或使用 --mini 选项启动，并把该命令绑定到快捷键。根据发布说明，newelle --voice 会显示实验性的语音胶囊。',
+            a: '在 Newelle 打开时按 Ctrl+G，或使用 --mini 选项启动，并把该命令绑定到快捷键。',
           },
           {
             q: 'Newelle 多久更新一次？',
@@ -2251,7 +2251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**如果你使用 Linux，想要一款能对接多家服务商和本地模型、并提供语音、文档对话和工具的免费开源助手，Newelle 值得一试。**',
           '从纸面上看，它功能覆盖很广，开发也很活跃：1.6.2 版发布于 2026 年 11 月 27 日，最近一次提交在 2026 年 12 月 18 日。Flathub 页面显示它是没有主目录访问权限的沙盒版本，而 GitHub 清单文件列出了宿主访问权限；PromptQuorum 没有检查各个构建实际授予了哪些权限。',
-          '代价也很实在：2026 年 12 月 23 日 PromptQuorum 没有找到隐私政策、公司或法律声明，默认的演示 API 受限，macOS 版本仍是测试版，PromptQuorum 也没有测试过任何功能。所读的两篇带日期的媒体报道发表于 2025 年，针对 1.0 版。建议先从小型本地模型开始，请在 Flatpak 权限中（例如用 Flatseal）确认已安装的构建实际授予了什么，并在依赖它之前确认语音、文档和工具是否满足你的使用需求。',
+          '代价也很实在：2026 年 12 月 23 日 PromptQuorum 没有找到隐私政策、公司或法律声明，默认的演示 API 受限，macOS 版本仍是测试版，PromptQuorum 也没有测试过任何功能。所读的 Linux Magazine 和 OMG! Ubuntu 的报道发表于 2025 年，针对 1.0 版。建议先从小型本地模型开始，请在 Flatpak 权限中（例如用 Flatseal）确认已安装的构建实际授予了什么，并在依赖它之前确认语音、文档和工具是否满足你的使用需求。',
         ],
       },
       sources: {
@@ -2271,7 +2271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[翻译列表](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 个语言代码，2026 年 12 月 23 日读取。',
           '[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — Jack Wallen 关于 1.0 版的媒体报道，2025 年 8 月，2026 年 12 月 23 日读取。',
           '[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — 关于 1.0 版的媒体报道，2025 年 8 月，2026 年 12 月 23 日读取。',
-          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — 未标注日期的媒体概述，2026 年 12 月 23 日读取。',
+          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — 2026 年 3 月 20 日的媒体概述，2026 年 12 月 23 日读取。',
         ],
       },
       relatedReading: {
@@ -2319,7 +2319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Newelle은 Linux 데스크톱용 무료 오픈소스(GPL-3.0) AI 어시스턴트로, Flathub에서 설치하며 클라우드 제공업체(요금은 제공업체에 별도로 냅니다)나 Llama.cpp 또는 Ollama로 실행하는 로컬 모델과 함께 사용할 수 있습니다.** PromptQuorum은 직접 테스트하지 않았으며 2026년 12월 23일에 개인정보 처리방침, 운영 회사, 법적 고지를 찾지 못했습니다.',
+      '**Newelle은 Linux 데스크톱용 무료 오픈소스(GPL-3.0) AI 어시스턴트로, Flathub에서 설치하며 클라우드 제공업체(요금은 제공업체에 별도로 냅니다)나 Llama.cpp 또는 Ollama로 실행하는 로컬 모델과 함께 사용할 수 있습니다.** PromptQuorum은 직접 테스트하지 않았으며 2026년 12월 23일에 웹사이트, 저장소, Flathub 목록에서 개인정보 처리방침, 운영 회사, 법적 고지를 찾지 못했습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Newelle은 무엇이고 누구에게 적합합니까?',
@@ -2367,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Flathub에서 명령 하나 또는 소프트웨어 센터로 설치합니다. Flathub 페이지에는 네트워크 접근이 표시되지만 홈 폴더 접근은 표시되지 않습니다.',
-          '기본적으로 Newelle은 체험용으로 제한된 데모 API를 사용합니다. 문서는 Ollama Cloud, Groq, Google Gemini, OpenAI 호환 서비스 등 직접 쓰는 제공업체를 연결하도록 권장합니다.',
+          '기본적으로 Newelle은 체험용으로 제한된 데모 API를 사용합니다. 문서는 Ollama Cloud나 Google Gemini 같은 직접 쓰는 제공업체를 연결하도록 권장하며, Groq(더 이상 최선의 선택이 아니라고 설명)와 OpenAI 호환 서비스도 나열합니다.',
           '로컬 모델은 Llama.cpp(기본은 CPU, GPU는 앱 안의 설치 버튼으로 추가) 또는 Ollama로 실행됩니다. 최소 메모리는 공개되어 있지 않지만, 1.6.0 릴리스 노트에 따르면 모델 다운로더가 모델이 들어갈지 추정해 줍니다.',
           '1.6.0 버전에서 워크스페이스, 서브에이전트, 새로운 장기 기억, 사용량 추적, 제3자를 위한 Newelle 자체 도구 MCP 서버가 추가되었고, 1.6.2 버전에서는 메시지를 중간에 유도하거나 대기열에 넣는 옵션과 의존성 관리자가 추가되었습니다.',
           'macOS 버전이 있지만 베타로 표시되어 있어 주 대상은 Linux입니다.',
@@ -2387,7 +2387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Newelle은 Linux 데스크톱용 GPL-3.0 채팅 어시스턴트로, GNOME 런타임 기반 Flatpak으로 배포됩니다.**',
           '[github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle)에서 공개 개발되며 [Flathub](https://flathub.org/ko/apps/io.github.qwersyk.Newelle)에는 개발자 이름 Qwersyk의 “AI chatbot”으로 등록되어 있습니다. 저장소는 2023년 6월에 만들어졌습니다. 최신 릴리스 1.6.2는 2026년 11월 27일에 나왔고 master 브랜치의 마지막 커밋은 2026년 12월 18일이므로 개발이 활발하며 방치된 프로젝트 경고는 해당하지 않습니다. PromptQuorum은 회사, 주소, 법적 고지를 찾지 못했기 때문에 프로젝트가 어느 나라에 기반을 두고 있는지 말할 수 없습니다.',
           'README에 따르면 Newelle은 여러 AI 제공업체와의 채팅, 내려받을 수 있는 로컬 모델, 음성 입출력, 실시간 통화 모드, 문서와의 채팅, 이미지 생성, 웹 검색, 내장 파일 관리자, 터미널 명령 실행을 결합하고, 확장 시스템과 단축키로 여는 미니 창도 제공합니다. 웹사이트에는 Whisper 받아쓰기, Kokoro 음성 합성, 벡터와 키워드를 함께 쓰는 하이브리드 문서 검색도 나와 있으며, 이는 개발자의 설명입니다.',
-          '언론 기사 3건이 외부의 시각을 보여 줍니다. 이 중 2건은 2025년 8월의 1.0 버전 기사입니다. Jack Wallen은 [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town)에서 sudo가 필요할 때 명령 실행에 문제가 있었다고 썼습니다(“had trouble with the command execution”). [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop)는 “ultimate virtual assistant”라는 홍보만큼 자율적이지는 않다고 평가했습니다(“not quite as autonomous”). [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/)는 Newelle이 파일에 더 자유롭게 접근하거나 명령을 실행하게 하려면 Flatseal을 설치하라고 안내합니다. PromptQuorum은 Make Tech Easier 기사에서 날짜를 찾지 못했습니다. 날짜가 있는 두 기사는 1.6.2 버전보다 이전 것이므로 그 평가가 지금은 맞지 않을 수 있습니다.',
+          '언론 기사 3건이 외부의 시각을 보여 줍니다. 이 중 2건은 2025년 8월의 1.0 버전 기사입니다. Jack Wallen은 [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town)에서 sudo가 필요할 때 명령 실행에 문제가 있었다고 썼습니다(“had trouble with the command execution”). [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop)는 “ultimate virtual assistant”라는 홍보만큼 자율적이지는 않다고 평가했습니다(“not quite as autonomous”). [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/)는 Newelle이 파일에 더 자유롭게 접근하거나 명령을 실행하게 하려면 Flatseal을 설치하라고 안내합니다. Make Tech Easier 기사는 2026년 3월 20일자입니다. 어느 버전을 다뤘는지는 PromptQuorum이 확인하지 않았습니다. Linux Magazine과 OMG! Ubuntu 기사 두 건은 1.6.2 버전보다 이전 것이므로 그 평가가 지금은 맞지 않을 수 있습니다.',
           'PromptQuorum은 앱을 실행하지 않았고 속도, 답변 품질, 음성 정확도, 문서 검색 품질은 확인하지 않았습니다.',
         ],
       },
@@ -2435,8 +2435,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '모델: 여러 AI 제공업체와 Llama.cpp 또는 Ollama로 실행하는 로컬 모델, 프로필별로 설정을 따로 보관하는 프로필 관리자.',
-          '제공업체: 문서는 Ollama Cloud, Groq, Google Gemini, 그리고 OpenRouter나 llama.cpp 같은 OpenAI 호환 서비스를 권장하며, 확장 기능으로 더 추가할 수 있다고 설명합니다.',
-          '음성: 다양한 음성 인식·합성 모델을 쓰는 핸즈프리 채팅, 호출어 지원, 실시간 통화 모드. 1.5.2에서 추가된 음성 알약(voice pill)은 아직 실험적입니다.',
+          '제공업체: 문서는 Ollama Cloud와 Google Gemini를 권장하고, Groq(더 이상 최선의 선택이 아니라고 설명)와 OpenRouter나 llama.cpp 같은 OpenAI 호환 서비스도 나열하며, 확장 기능으로 더 추가할 수 있다고 설명합니다.',
+          '음성: 다양한 음성 인식·합성 모델을 쓰는 핸즈프리 채팅, 호출어 지원, 실시간 통화 모드. 1.6.0 릴리스 노트에 따르면 음성 알약(voice pill)이 개선되었으며 아직 실험적입니다.',
           '문서와 기억: 내 문서와의 채팅, # 접두사로 웹사이트 읽기, 웹 검색, 채팅 간 장기 기억. 1.6.0에서 새로운 탐색형 기억이 추가되었습니다.',
           '도구: JSON을 붙여 넣거나 설정에서 추가하는 MCP 서버(HTTP 스트리밍 또는 stdio, MCP 안내서에 따르면 Flatpak 안의 stdio 명령은 flatpak-spawn을 통해 호스트에서 실행됨), Claude와 Codex의 스킬, 확장 기능, 제3자를 위한 Newelle 자체 도구 MCP 서버.',
           '자동화: AI가 제안하는 터미널 명령, 예약 작업, 서브에이전트 템플릿, Telegram이나 API로 Newelle을 제어하는 인터페이스.',
@@ -2518,7 +2518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '미니 창이나 음성 알약은 어떻게 엽니까?',
-            a: 'Newelle이 열려 있을 때 Ctrl+G를 누르거나 --mini 옵션으로 실행하고 그 명령을 단축키에 연결합니다. 릴리스 노트에 따르면 newelle --voice로 실험적인 음성 알약이 표시됩니다.',
+            a: 'Newelle이 열려 있을 때 Ctrl+G를 누르거나 --mini 옵션으로 실행하고 그 명령을 단축키에 연결합니다.',
           },
           {
             q: 'Newelle은 얼마나 자주 업데이트됩니까?',
@@ -2576,7 +2576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Linux를 쓰면서 여러 제공업체와 로컬 모델에 쓸 수 있고 음성, 문서 채팅, 도구까지 더한 무료 오픈소스 어시스턴트를 원한다면 Newelle을 살펴볼 만합니다.**',
           '문서상으로는 폭넓은 기능을 갖추었고 개발도 활발합니다. 1.6.2 버전은 2026년 11월 27일, 커밋은 2026년 12월 18일에 있었습니다. Flathub 페이지는 홈 폴더 접근이 없는 샌드박스 빌드를 보여 주지만 GitHub 매니페스트에는 호스트 접근이 나와 있습니다. 각 빌드가 실제로 어떤 권한을 부여하는지는 PromptQuorum이 살펴보지 않았습니다.',
-          '단점도 분명합니다. PromptQuorum은 2026년 12월 23일에 개인정보 처리방침, 회사, 법적 고지를 찾지 못했고, 기본 데모 API는 제한적이며, macOS 버전은 베타이고, PromptQuorum은 아무것도 테스트하지 않았습니다. 읽은 날짜 있는 언론 기사 2건은 2025년의 1.0 버전 기사입니다. 작은 로컬 모델로 시작하고 Flatseal 같은 도구로 설치된 빌드가 실제로 무엇을 허용하는지 Flatpak 권한에서 확인하고, 음성, 문서, 도구가 내 용도에 맞게 동작하는지 확인한 뒤에 의존하십시오.',
+          '단점도 분명합니다. PromptQuorum은 2026년 12월 23일에 개인정보 처리방침, 회사, 법적 고지를 찾지 못했고, 기본 데모 API는 제한적이며, macOS 버전은 베타이고, PromptQuorum은 아무것도 테스트하지 않았습니다. 읽은 Linux Magazine과 OMG! Ubuntu 기사는 2025년의 1.0 버전 기사입니다. 작은 로컬 모델로 시작하고 Flatseal 같은 도구로 설치된 빌드가 실제로 무엇을 허용하는지 Flatpak 권한에서 확인하고, 음성, 문서, 도구가 내 용도에 맞게 동작하는지 확인한 뒤에 의존하십시오.',
         ],
       },
       sources: {
@@ -2596,7 +2596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[번역 목록](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27개 언어 코드. 2026년 12월 23일에 읽은 내용.',
           '[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — Jack Wallen의 1.0 버전 기사, 2025년 8월. 2026년 12월 23일에 읽은 내용.',
           '[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — 1.0 버전 기사, 2025년 8월. 2026년 12월 23일에 읽은 내용.',
-          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — 날짜가 없는 언론 개요. 2026년 12월 23일에 읽은 내용.',
+          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — 2026년 3월 20일자 언론 개요. 2026년 12월 23일에 읽은 내용.',
         ],
       },
       relatedReading: {
@@ -2644,7 +2644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Newelle مساعد ذكاء اصطناعي مجاني ومفتوح المصدر (GPL-3.0) لسطح مكتب Linux، يُثبَّت من Flathub ويعمل مع مزودين سحابيين (يحاسبون بشكل منفصل) أو مع نماذج محلية عبر Llama.cpp أو Ollama.** لم تختبره PromptQuorum، ولم تجد في 23 ديسمبر 2026 سياسة خصوصية ولا شركة ولا بيانات قانونية.',
+      '**Newelle مساعد ذكاء اصطناعي مجاني ومفتوح المصدر (GPL-3.0) لسطح مكتب Linux، يُثبَّت من Flathub ويعمل مع مزودين سحابيين (بحساب منفصل) أو نماذج محلية عبر Llama.cpp أو Ollama.** لم تختبره PromptQuorum، ولم تجد في 23 ديسمبر 2026 على موقعه ومستودعه وصفحته في Flathub سياسة خصوصية ولا شركة ولا بيانات قانونية.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو Newelle ولمن هو؟',
@@ -2692,7 +2692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'يُثبَّت من Flathub بأمر واحد أو عبر مركز البرامج؛ وتُظهر صفحة Flathub وصولًا إلى الشبكة لكن دون وصول إلى المجلد الرئيسي.',
-          'يستخدم Newelle افتراضيًا واجهة تجريبية محدودة (demo API) مخصصة للتجربة؛ وتوصي وثائقه بربط مزوّدك الخاص، مثل Ollama Cloud أو Groq أو Google Gemini أو أي خدمة متوافقة مع OpenAI.',
+          'يستخدم Newelle افتراضيًا واجهة تجريبية محدودة (demo API) مخصصة للتجربة؛ وتوصي وثائقه بربط مزوّدك الخاص، مثل Ollama Cloud أو Google Gemini، وتدرج Groq (وتصفه بأنه لم يعد الخيار الأفضل) وأي خدمة متوافقة مع OpenAI.',
           'تعمل النماذج المحلية عبر Llama.cpp (على المعالج افتراضيًا، ووحدة GPU عبر زر تثبيت داخل التطبيق) أو Ollama؛ لا يُنشر حد أدنى للذاكرة، لكن منزّل النماذج يقدّر ما إذا كان النموذج سيتسع، بحسب ملاحظات الإصدار 1.6.0.',
           'أضاف الإصدار 1.6.0 مساحات عمل ووكلاء فرعيين وذاكرة طويلة الأمد جديدة وتتبعًا للاستخدام وخادم MCP يوفّر أدوات Newelle الخاصة لأطراف ثالثة؛ وأضاف الإصدار 1.6.2 خيار توجيه الرسائل أو وضعها في قائمة انتظار ومدير اعتماديات.',
           'توجد نسخة macOS لكنها موسومة بأنها تجريبية، لذا فإن Linux هو الهدف الرئيسي.',
@@ -2712,7 +2712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Newelle مساعد دردشة بترخيص GPL-3.0 لسطح مكتب Linux، يُوزَّع بصيغة Flatpak فوق بيئة تشغيل GNOME.**',
           'يُطوَّر علنًا على [github.com/qwersyk/Newelle](https://github.com/qwersyk/Newelle) ويُدرج في [Flathub](https://flathub.org/ar/apps/io.github.qwersyk.Newelle) بوصفه «AI chatbot» باسم المطوّر Qwersyk؛ وأُنشئ المستودع في يونيو 2023. صدر أحدث إصدار، 1.6.2، في 27 نوفمبر 2026، وكان آخر commit على فرع master في 18 ديسمبر 2026، لذا فالتطوير نشط ولا ينطبق تحذير المشروع المتوقف. لم تجد PromptQuorum شركة ولا عنوانًا ولا بيانات قانونية، ولذلك لا تستطيع تحديد الدولة التي يقع فيها المشروع.',
           'بحسب README، يجمع Newelle بين الدردشة مع عدة مزودي ذكاء اصطناعي ونماذج محلية قابلة للتنزيل وإدخال الصوت وإخراجه ووضع مكالمة فوري والدردشة مع المستندات وتوليد الصور والبحث في الويب ومدير ملفات مدمجًا وتنفيذ أوامر الطرفية، مع نظام إضافات ونافذة مصغّرة تُفتح باختصار لوحة المفاتيح. ويضيف الموقع الإملاء عبر Whisper وتركيب الصوت عبر Kokoro وبحثًا هجينًا في المستندات (متجهي وبالكلمات المفتاحية)؛ وهذه أقوال المطوّر.',
-          'تقدّم ثلاث مقالات صحفية رأيًا خارجيًا، اثنتان منها عن الإصدار 1.0 وتعودان إلى أغسطس 2025. كتب Jack Wallen في [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) أنه واجه مشكلة في تنفيذ الأوامر عندما كان sudo مطلوبًا («had trouble with the command execution»). ويرى [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) أن Newelle أقل استقلالية مما يوحي به وصفه «ultimate virtual assistant» («not quite as autonomous»). وينصح [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) بتثبيت Flatseal إذا أردت أن يصل Newelle إلى الملفات أو ينفّذ الأوامر بحرية أكبر. لم تجد PromptQuorum تاريخًا على مقال Make Tech Easier. أما المقالان المؤرَّخان فأقدم من الإصدار 1.6.2، لذلك قد لا تنطبق استنتاجاتهما اليوم.',
+          'تقدّم ثلاث مقالات صحفية رأيًا خارجيًا، اثنتان منها عن الإصدار 1.0 وتعودان إلى أغسطس 2025. كتب Jack Wallen في [Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) أنه واجه مشكلة في تنفيذ الأوامر عندما كان sudo مطلوبًا («had trouble with the command execution»). ويرى [OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) أن Newelle أقل استقلالية مما يوحي به وصفه «ultimate virtual assistant» («not quite as autonomous»). وينصح [Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) بتثبيت Flatseal إذا أردت أن يصل Newelle إلى الملفات أو ينفّذ الأوامر بحرية أكبر. مقال Make Tech Easier مؤرَّخ في 20 مارس 2026؛ ولم تتحقق PromptQuorum من الإصدار الذي يتناوله. أما مقالا Linux Magazine وOMG! Ubuntu فأقدم من الإصدار 1.6.2، لذلك قد لا تنطبق استنتاجاتهما اليوم.',
           'لم تشغّل PromptQuorum التطبيق ولم تتحقق من السرعة أو جودة الإجابات أو دقة الصوت أو جودة البحث في المستندات.',
         ],
       },
@@ -2760,8 +2760,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'النماذج: عدة مزودي ذكاء اصطناعي ونماذج محلية قابلة للتنزيل تعمل عبر Llama.cpp أو Ollama، مع مدير ملفات تعريف يحتفظ بإعدادات منفصلة لكل ملف تعريف.',
-          'المزودون: توصي الوثائق بـ Ollama Cloud وGroq وGoogle Gemini وأي خدمة متوافقة مع OpenAI مثل OpenRouter أو llama.cpp، وتذكر أن الإضافات قادرة على إضافة المزيد.',
-          'الصوت: دردشة دون استخدام اليدين مع نماذج كثيرة للتعرف على الكلام وتحويل النص إلى كلام، ودعم كلمة التنبيه ووضع مكالمة فوري؛ وما زالت «كبسولة الصوت» المضافة في 1.5.2 تجريبية.',
+          'المزودون: توصي الوثائق بـ Ollama Cloud وGoogle Gemini، وتدرج Groq (وتصفه بأنه لم يعد الخيار الأفضل) وأي خدمة متوافقة مع OpenAI مثل OpenRouter أو llama.cpp، وتذكر أن الإضافات قادرة على إضافة المزيد.',
+          'الصوت: دردشة دون استخدام اليدين مع نماذج كثيرة للتعرف على الكلام وتحويل النص إلى كلام، ودعم كلمة التنبيه ووضع مكالمة فوري؛ وبحسب ملاحظات الإصدار 1.6.0 جرى تحسين «كبسولة الصوت» وما زالت تجريبية.',
           'المستندات والذاكرة: دردشة مع مستنداتك، وقراءة المواقع ببادئة #، والبحث في الويب، وذاكرة طويلة الأمد عبر المحادثات مع ذاكرة جديدة قابلة للاستكشاف في 1.6.0.',
           'الأدوات: خوادم MCP تُضاف بلصق JSON الخاص بها أو من الإعدادات، عبر HTTP المتدفق أو stdio (بحسب دليل MCP تعمل أوامر stdio في Flatpak على المضيف عبر flatpak-spawn)، ومهارات من Claude وCodex، وإضافات، وخادم MCP يوفّر أدوات Newelle الخاصة لأطراف ثالثة.',
           'الأتمتة: أوامر طرفية تقترحها الذكاء الاصطناعي، ومهام مجدولة، وقوالب وكلاء فرعيين، وواجهات تتيح التحكم في Newelle عبر Telegram أو API.',
@@ -2843,7 +2843,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كيف أفتح النافذة المصغّرة أو كبسولة الصوت؟',
-            a: 'اضغط Ctrl+G أثناء فتح Newelle، أو شغّله بالخيار --mini واربط هذا الأمر باختصار لوحة مفاتيح. وبحسب ملاحظات الإصدار يعرض الأمر newelle --voice كبسولة الصوت التجريبية.',
+            a: 'اضغط Ctrl+G أثناء فتح Newelle، أو شغّله بالخيار --mini واربط هذا الأمر باختصار لوحة مفاتيح.',
           },
           {
             q: 'كم مرة يُحدَّث Newelle؟',
@@ -2901,7 +2901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يستحق Newelle نظرة إذا كنت تستخدم Linux وتريد مساعدًا مجانيًا ومفتوح المصدر يعمل مع عدة مزودين ونماذج محلية ويضيف الصوت والدردشة مع المستندات والأدوات.**',
           'على الورق يغطي الكثير، والتطوير نشط: الإصدار 1.6.2 في 27 نوفمبر 2026 وcommit في 18 ديسمبر 2026. وتُظهر صفحة Flathub بناءً معزولًا دون وصول إلى المجلد الرئيسي، بينما يذكر manifest في GitHub وصولًا إلى المضيف؛ ولم تفحص PromptQuorum ما يمنحه كل بناء.',
-          'المقايضات حقيقية: لم تجد PromptQuorum في 23 ديسمبر 2026 سياسة خصوصية ولا شركة ولا بيانات قانونية، والواجهة التجريبية الافتراضية محدودة، ونسخة macOS تجريبية، ولم تختبر PromptQuorum شيئًا. والمقالان الصحفيان المؤرَّخان اللذان قُرئا من 2025 ويتناولان الإصدار 1.0. ابدأ بنموذج محلي صغير، وراجع أذونات Flatpak، مثلًا عبر Flatseal، لمعرفة ما يمنحه البناء المثبّت لديك فعليًا، وتأكد من أن الصوت والمستندات والأدوات تعمل لاستخدامك قبل الاعتماد عليها.',
+          'المقايضات حقيقية: لم تجد PromptQuorum في 23 ديسمبر 2026 سياسة خصوصية ولا شركة ولا بيانات قانونية، والواجهة التجريبية الافتراضية محدودة، ونسخة macOS تجريبية، ولم تختبر PromptQuorum شيئًا. ومقالا Linux Magazine وOMG! Ubuntu اللذان قُرئا من 2025 ويتناولان الإصدار 1.0. ابدأ بنموذج محلي صغير، وراجع أذونات Flatpak، مثلًا عبر Flatseal، لمعرفة ما يمنحه البناء المثبّت لديك فعليًا، وتأكد من أن الصوت والمستندات والأدوات تعمل لاستخدامك قبل الاعتماد عليها.',
         ],
       },
       sources: {
@@ -2921,7 +2921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[قائمة الترجمات](https://github.com/qwersyk/Newelle/blob/master/po/LINGUAS) — 27 رمز لغة، قُرئ في 23 ديسمبر 2026.',
           '[Linux Magazine](https://www.linux-magazine.com/Online/News/A-New-Linux-AI-Assistant-in-Town) — مقال Jack Wallen عن الإصدار 1.0، أغسطس 2025، قُرئ في 23 ديسمبر 2026.',
           '[OMG! Ubuntu](https://omgubuntu.co.uk/2025/08/newelle-ai-assistant-ubuntu-linux-desktop) — مقال عن الإصدار 1.0، أغسطس 2025، قُرئ في 23 ديسمبر 2026.',
-          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — نظرة صحفية بلا تاريخ، قُرئ في 23 ديسمبر 2026.',
+          '[Make Tech Easier](https://maketecheasier.com/newelle-ai-assistant-linux-desktop/) — نظرة صحفية بتاريخ 20 مارس 2026، قُرئ في 23 ديسمبر 2026.',
         ],
       },
       relatedReading: {
