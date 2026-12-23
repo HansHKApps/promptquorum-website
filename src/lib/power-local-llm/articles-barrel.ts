@@ -694,6 +694,9 @@ import { article as a_trailsnap_review } from './articles/trailsnap-review'
 import { article as a_nocodb_review } from './articles/nocodb-review'
 import { article as a_typebot_review } from './articles/typebot-review'
 import { article as a_tabpilot_review } from './articles/tabpilot-review'
+import { article as a_opcode_review } from './articles/opcode-review'
+import { article as a_emdash_review } from './articles/emdash-review'
+import { article as a_sim_review } from './articles/sim-review'
 import { article as a_chatwoot_review } from './articles/chatwoot-review'
 import { article as a_fastgpt_review } from './articles/fastgpt-review'
 import { article as a_langbot_review } from './articles/langbot-review'
@@ -1430,6 +1433,9 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'nocodb-review': a_nocodb_review,
   'typebot-review': a_typebot_review,
   'tabpilot-review': a_tabpilot_review,
+  'opcode-review': a_opcode_review,
+  'emdash-review': a_emdash_review,
+  'sim-review': a_sim_review,
   'chatwoot-review': a_chatwoot_review,
   'fastgpt-review': a_fastgpt_review,
   'langbot-review': a_langbot_review,

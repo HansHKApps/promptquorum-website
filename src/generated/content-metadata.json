@@ -6240,7 +6240,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 577 listed projects."
+          "title": "The 14 categories of the directory, covering 580 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -18118,6 +18118,60 @@
       "images": []
     },
     "tabpilot-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "opcode-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "emdash-review": {
+      "dateModified": "2026-12-23",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-23",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "sim-review": {
       "dateModified": "2026-12-23",
       "lastFactChecked": null,
       "publishDate": "2026-12-23",

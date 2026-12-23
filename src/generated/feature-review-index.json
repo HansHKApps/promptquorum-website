@@ -2854,6 +2854,21 @@
     "urlSlug": "tabpilot-review",
     "url": "/power-local-llm/tabpilot-review"
   },
+  "opcode": {
+    "cluster": "power-local-llm",
+    "urlSlug": "opcode-review",
+    "url": "/power-local-llm/opcode-review"
+  },
+  "emdash": {
+    "cluster": "power-local-llm",
+    "urlSlug": "emdash-review",
+    "url": "/power-local-llm/emdash-review"
+  },
+  "sim": {
+    "cluster": "power-local-llm",
+    "urlSlug": "sim-review",
+    "url": "/power-local-llm/sim-review"
+  },
   "chatwoot": {
     "cluster": "power-local-llm",
     "urlSlug": "chatwoot-review",
