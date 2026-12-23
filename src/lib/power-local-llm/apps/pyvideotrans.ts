@@ -1,13 +1,13 @@
 // Local AI App Directory — pyVideoTrans by the developer behind the GitHub account jianchang512 (layer: video translation and AI dubbing pipeline, Voice & Audio / Images & Video)
 // Added 2026-11-20 from the owner's list (not hands-on tested). No maker outreach — independent PromptQuorum entry; no founder-review badge.
-// Sources read 2026-11-20: official website pyvideotrans.com (home page, download page, Windows/macOS/Linux guide, user guide getstart, license agreement /law,
-// terms /xieyi, privacy policy /yinsizhengce, about /guanyu, contact /lianxi, donation /about), GitHub repository and README, GitHub Releases (v4.19 and its notes),
+// Sources read 2026-11-20 (re-read 2026-12-23 for the refresh): official website pyvideotrans.com (home page, download page, Windows/macOS/Linux guide, user guide getstart, license agreement /law,
+// terms /xieyi, privacy policy /yinsizhengce, about /guanyu, contact /lianxi, donation /about), GitHub repository and README, GitHub Releases (v4.19 and its notes; v4.20 and v4.21 on 2026-12-23),
 // GitHub API (stars, pushed_at, license, contributors, owner profile).
 // Notes:
 // - License: GPL-3.0 (GitHub API spdx_id, README badge, the license agreement page and the home-page FAQ).
-// - Version: latest GitHub release v4.19, published 2026-11-17. The release has NO attached assets: the release notes carry the download links for the
-//   Windows pre-packaged build (v4.19 full package, 2.7 GB .7z, Baidu Netdisk and Hugging Face; patch package 400 MB) and the macOS/Linux source steps.
-// - Last upstream update: GitHub pushed_at and last commit 2026-11-20 (a merged pull request), latest release 2026-11-17 -> NOT stale (3-month rule).
+// - Version: latest GitHub release v4.21, published 2026-12-14 (v4.19 was 2026-11-17). The release has NO attached assets: the release notes carry the download links for the
+//   Windows pre-packaged build (v4.19 full package, 2.7 GB .7z, Baidu Netdisk (Chinese download page) and Hugging Face (English and Chinese pages); patch package 400 MB) and the macOS/Linux source steps.
+// - Last upstream update: GitHub pushed_at 2026-12-23, latest release v4.21 2026-12-14 -> NOT stale (3-month rule).
 // - Install effort: Windows = extract the .7z and double-click sp.exe (no terminal, but a portable archive from Baidu Netdisk / Hugging Face, unsigned, 2.7 GB;
 //   the docs warn security software may flag it). macOS and Linux = terminal setup (brew/apt, uv, git clone, uv sync, uv run sp.py).
 // - HQ country: CN. The Terms of Use page (en.pyvideotrans.com/xieyi, "Governing Law") says the agreement is governed by the laws of the People's Republic of China,
@@ -15,7 +15,7 @@
 //   no country, company or address. Per the owner rule (governing law counts as a country mention) the flag is set from the Terms page; the project itself is described as
 //   a personal open-source project with no company named.
 // - Comparison: the speech-to-text segment fits only part of the app (its transcription step); only the two attributes the docs state are filled.
-// - Stars: GitHub API 19781 on 2026-11-20.
+// - Stars: GitHub API 20183 on 2026-12-23.
 
 import type { ToolRecord } from './types'
 
@@ -31,7 +31,7 @@ export const app: ToolRecord = {
   license: 'GPL-3.0',
   price: 'free', // home page FAQ: free, no registration; third-party API keys are billed by the provider; optional donations
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // home page: runs with or without an NVIDIA GPU; docs: large-v3 needs 8 GB+ VRAM; CUDA 12.8 + cuDNN 9.11 for NVIDIA acceleration; RAM not stated
-  stars: 19781,
+  stars: 20183,
   addedDate: '2026-11-20',
   status: 'listed',
   uses: ['audio', 'build'],
@@ -42,7 +42,7 @@ export const app: ToolRecord = {
   },
   installEffort: 'installer',
   installOn: ['win'],
-  installEvidence: 'On 2026-11-20 the GitHub release v4.19 (2026-11-17) had no attached assets; its notes and the website download page link the Windows pre-packaged v4.19 full package (2.7 GB .7z on Baidu Netdisk and Hugging Face) and a 400 MB patch package. The guide says to extract it and double-click sp.exe (portable archive, no terminal, no signature, security software may flag it). macOS and Linux have no package: the guide gives brew/apt, uv and git clone steps (uv sync, uv run sp.py), which is terminal-setup.',
+  installEvidence: 'On 2026-12-23 the GitHub release v4.21 (2026-12-14) had no attached assets; its notes link the Windows pre-packaged v4.21 full package (2.7 GB .7z on Baidu Netdisk and Hugging Face) and a 400 MB patch package, while the English download page of the website (en.pyvideotrans.com) listed only Hugging Face links (the Chinese-language download page also lists Baidu Netdisk). The guide says to extract it and double-click sp.exe (portable archive, no terminal, no signature, security software may flag it). macOS and Linux have no package: the guide gives brew/apt, uv and git clone steps (uv sync, uv run sp.py), which is terminal-setup.',
   tagline: {
     en: 'Free open-source tool that translates a video into another language in one pipeline: speech recognition, subtitle translation, AI dubbing and re-muxing, with local or cloud engines',
     de: 'Kostenloses Open-Source-Werkzeug, das ein Video in einer Pipeline in eine andere Sprache überträgt: Spracherkennung, Untertitelübersetzung, KI-Vertonung und Zusammenführen, mit lokalen oder Cloud-Engines',
@@ -58,14 +58,14 @@ export const app: ToolRecord = {
   hqCountrySource: 'https://en.pyvideotrans.com/xieyi',
   reviewSlug: 'pyvideotrans-review',
   pqReview: {
-    date: '2026-11-20',
-    version: '4.19',
-    versionSourceUrl: 'https://github.com/jianchang512/pyvideotrans/releases/tag/v4.19',
+    date: '2026-12-23',
+    version: '4.21',
+    versionSourceUrl: 'https://github.com/jianchang512/pyvideotrans/releases/tag/v4.21',
   },
   // Comparison attributes (speech-to-text segment): verified against the project's own pages on 2026-11-20; a missing key = not stated there, never false.
   compare: { cpuUsable: true, speakerLabels: true }, // home page: runs with or without an NVIDIA GPU; README: speaker diarization to tell speakers apart
   verdict: 'Best for people who want one free tool that turns a spoken video into a subtitled, dubbed video in another language and can accept a Windows archive without a signature or a terminal setup on macOS and Linux; limited by default engines that send text to online services, setup that depends on separate model and GPU downloads, and by PromptQuorum not having tested translation or dubbing quality.',
-  lastVerifiedDate: '2026-11-20',
-  lastUpstreamUpdate: '2026-11-20', // GitHub API pushed_at / last commit 2026-11-20T01:45Z (merged pull request #1316); latest release v4.19 published 2026-11-17 (API, 2026-11-20)
-  lastUpstreamUpdateSource: 'https://github.com/jianchang512/pyvideotrans/releases (latest release v4.19, 2026-11-17; last commit 2026-11-20)',
+  lastVerifiedDate: '2026-12-23',
+  lastUpstreamUpdate: '2026-12-23', // GitHub API pushed_at 2026-12-23T02:00Z (commits and merged pull requests #1600-#1605 that day); latest release v4.21 published 2026-12-14 (API, 2026-12-23)
+  lastUpstreamUpdateSource: 'https://github.com/jianchang512/pyvideotrans/commits/main (last push 2026-12-23; latest release v4.21, 2026-12-14)',
 }
