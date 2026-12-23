@@ -77,7 +77,7 @@ export const app: ToolRecord = {
     version: '1.0.41',
     versionSourceUrl: 'https://apps.apple.com/us/app/memexai/id6760325170',
   },
-  verdict: 'Best for people who want a free, GPL-3.0, local-first AI journal on iPhone or Android that keeps every entry as Markdown and SQLite on-device and are willing to bring their own OpenAI, Claude, Gemini, or Ollama key; limited by no company or country named on the project\'s own pages (the store listings name WeShop.com Limited without explaining its role), no published price for the optional account-based Memex AI service, and no hands-on testing by PromptQuorum.',
+  verdict: 'Best for people who want a free, GPL-3.0, local-first AI journal on iPhone or Android that keeps every entry as Markdown and SQLite on-device and are willing to bring their own OpenAI, Claude, Gemini, or Ollama key; limited by no company or country named on the project\'s own pages, no published price for the optional account-based Memex AI service, and no hands-on testing by PromptQuorum.',
   lastVerifiedDate: '2026-12-23',
   lastUpstreamUpdate: '2026-12-18', // GitHub: latest commit on main 2026-12-18 (repo pushed_at 2026-12-22; latest non-prerelease release v1.0.37, 2026-07-11); read 2026-12-23
   lastUpstreamUpdateSource: 'https://github.com/memex-lab/memex',
