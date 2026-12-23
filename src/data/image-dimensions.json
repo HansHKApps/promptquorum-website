@@ -21114,6 +21114,11 @@
     "width": 1200,
     "height": 675
   },
+  "/images/elevenlabs-vs-local-tts-hero-ar.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/elevenlabs-vs-local-tts-hero-de.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
@@ -21124,7 +21129,32 @@
     "width": 1200,
     "height": 675
   },
+  "/images/elevenlabs-vs-local-tts-hero-es.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
   "/images/elevenlabs-vs-local-tts-hero-fr.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/elevenlabs-vs-local-tts-hero-ja.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/elevenlabs-vs-local-tts-hero-ko.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/elevenlabs-vs-local-tts-hero-pt.webp": {
+    "encodingFormat": "image/webp",
+    "width": 1200,
+    "height": 675
+  },
+  "/images/elevenlabs-vs-local-tts-hero-zh.webp": {
     "encodingFormat": "image/webp",
     "width": 1200,
     "height": 675
