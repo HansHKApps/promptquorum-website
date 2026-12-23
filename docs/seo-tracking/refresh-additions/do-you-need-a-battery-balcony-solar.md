@@ -1,0 +1,1954 @@
+
+## 2026-12-23 (vs origin/main)
+- A battery is optional for balcony solar, and whether it pays depends on numbers you can check yourself. This page sets out what German consumer bodies, a fire service, a standards body and court reports say about storage costs, safety and rules, each read on 23 December 2026. PromptQuorum did not te
+- A balcony solar battery is optional. Costs, size, safety and registration as stated by German consumer bodies, plus a payback example. Not tested.
+- balcony solar battery cost
+- is a balcony solar battery safe
+- **No — balcony solar works without a battery.** The Verbraucherzentrale (dated 24 July 2026, read on 23 December 2026) puts storage's extra cost at about €500 to €1,000; whether that pays depends on your electricity price and export credit. PromptQuorum did not test any battery.
+- No. Balcony solar works without a battery; storage only changes what happens to surplus power. The Verbraucherzentrale (page dated 24 July 2026, read on 23 December 2026) gives about €500 to €1,000 extra for a small plant with storage. Whether it pays for you depends on your import price and export 
+- A battery is optional; without one, surplus flows to the grid, unpaid in the standard case under the German special rules (Bundesnetzagentur, read on 23 December 2026)
+- Illustration with stated assumptions: a stored kilowatt-hour is worth import price × efficiency − export credit
+- The German product standard DIN VDE V 0126-95 does not cover devices with storage (DKE, 17 December 2025)
+- Registration guidance differs between the Verbraucherzentrale and the ADAC; confirm with your grid operator
+- Grants for storage on plug-in devices are rare (ADAC, 2 December 2026); Berlin's SolarPLUS excludes them (IBB, read on 23 December 2026)
+- A Payback Illustration With Stated Assumptions
+- What a Battery Costs and Holds
+- Safety and Placement: What the Sources Say
+- Rules, Registration and Grants
+- A battery is not required: the kit works without one, and storage only changes what happens to surplus power.
+- In PromptQuorum's illustration, a stored kilowatt-hour is worth import price × 85% efficiency − export credit: 29.75 ct at a 35 ct import price and no export credit, and a loss at a full-price export credit.
+- The Verbraucherzentrale (24 July 2026) gives about €500 to €1,000 extra for storage on a small plant; the Verbraucherzentrale Niedersachsen (1 July 2026) gives €200 to €400 per kWh of capacity.
+- The German product standard excludes storage (DKE, 17 December 2025); a Berlin fire-service FAQ on lithium-ion batteries in homes (January 2025) says not to charge them in escape routes and to keep them away from combustible items. It is not written for balcony storage.
+- Registration guidance differs between the Verbraucherzentrale and the ADAC, and the amended EEG takes effect mostly on 1 January 2027 (Bundesrat): confirm with your grid operator before buying.
+- Grants for storage on plug-in devices are rare. PromptQuorum did not test any battery; every source was read on 23 December 2026. This is not legal or electrical advice.
+- **No, you don't need a battery — balcony solar feeds your home wiring through the plug with or without storage.** A battery changes what happens to surplus power only: what your panels produce beyond what the home uses at that moment.
+- Without storage, the Bundesnetzagentur (read on 23 December 2026) says the standard case under the German special rules is unpaid acceptance of surplus by the grid operator, with no feed-in tariff. Rules in other countries differ.
+- **What decides it is the gap between what one kilowatt-hour costs you to import and what you are credited for exporting one, after the battery's losses.** PromptQuorum's illustration: value of a stored kWh = import price × round-trip efficiency − export credit.
+- The table is an illustration with assumed inputs, not a tariff or a forecast. Assumed: import price 35 ct/kWh (the ADAC and HTW Berlin example uses 35 ct; BDEW, page dated 28 October 2026, gives 37.3 ct/kWh as the 2026 average German household price so far) and a round-trip efficiency of 85%.
+- For US readers, the EIA (Electric Power Monthly, Table 5.6.A, released 22 December 2026) lists an average residential price of 18.64 cents per kWh for October 2026 (preliminary), from 12.78 cents in Utah to 49.68 cents in Hawaii. Your export credit depends on your utility's tariff, so check your bil
+- 0 ct (unpaid, German standard case)
+- 17.5 ct (half the import price)
+- 35 ct (full import price)
+- 29.75 − 35 = −5.25 ct (a loss)
+- A balcony solar battery can only pay off where the import price, after the battery's losses, is higher than the credit paid for exported power.
+- If you get paid almost full price for extra solar power, a battery solves a problem you don't have.
+- A Payback Illustration With Stated Assumptions
+- **With the assumed inputs below, a €600 battery pays back in about 3.7 to 11.2 years, depending mainly on how many full cycles it runs a year.** This is PromptQuorum arithmetic, not a measured result. Assumed: price €600, 2 kWh nominal and 1.8 kWh usable, 85% round-trip efficiency, import price 35 c
+- A small kit seldom has enough surplus to fill a battery every day, least of all in winter, so the cycle count is the first input to check.
+- What a Battery Costs and Holds
+- **Independent guides put storage alone at roughly €200 to €400 per kWh of capacity, or about €300 to €1,000 per unit.** The Verbraucherzentrale Niedersachsen (page dated 1 July 2026) gives €200 to €400 per kWh and says simple models start below €300. The ADAC (2 December 2026) lists DC retrofit unit
+- The ADAC (page dated 2 December 2026) gives the life of a storage unit as 10 to 15 years and says AC storage usually also needs a smart meter or reading head for about €70 to €100.
+- The ADAC's own example, calculated with the HTW Berlin simulator for an 880 W system at 35 ct/kWh over 15 years, prices the system at €350 without and €950 with a 2,000 Wh storage. Payback is about 4 years without and 5 years with storage for a one-person household (1,200 kWh a year), and about 3 ve
+- For size, the ADAC cites an HTW Berlin rule of thumb of at most 1.5 kWh of usable capacity per kWp of modules, usually 1 to 1.5 kWh for two modules. The Verbraucherzentrale Niedersachsen suggests about 1 kWh of capacity per 1,000 kWh of annual consumption. Vattenfall (read on 23 December 2026) says 
+- A battery cannot create energy: it stores only what the panels produce beyond what the home uses at that moment. In an HTW Berlin calculation quoted by Vattenfall (3,500 kWh a year, three 450 W modules facing south), utilisation of the solar yield rises from 61% without storage to 92% with a 2.5 kWh
+- Stiftung Warentest (published 19 March 2026, issue 4/26) tested five storage units of 1.92 to 2.69 kWh priced at about €700 to €1,000 (Geizhals, February 2026) and says not all units deliver the energy promised. On Anker's German page (read on 23 December 2026) the Solarbank 3 E2700 Pro is listed wi
+- Safety and Placement: What the Sources Say
+- **PromptQuorum found no figure on how often balcony batteries catch fire in the pages it read on 23 December 2026, and did not test any battery.** What the sources do say is below.
+- The Berliner Feuerwehr FAQ on storing and charging battery systems in residential buildings (dated January 2025) covers lithium-ion batteries in general, including e-bikes, and is not written for balcony storage. It lists fire, mechanical, hazardous-substance, electrical and explosion hazards, and s
+- Its recommendations: follow the manufacturer's instructions, never charge in escape routes such as a hallway, keep at least 2.5 m from combustible items, charge only in rooms with smoke alarms, use only approved chargers and undamaged batteries, and keep batteries in dry, ventilated rooms away from 
+- On standards, DKE (page dated 17 December 2025) says DIN VDE V 0126-95 does not cover plug-in devices with storage and that committee DKE/K 373 has begun planning a further part. The Verbraucherzentrale (21 October 2026) says no date is given for it; the ADAC (2 December 2026) says no product standa
+- Stiftung Warentest reports that four of five tested units let water into their integrated sockets in a heavy-rain test and that three received an overall \"Mangelhaft\" because of electromagnetic interference. The visible text names no fire or overheating findings; the full results are paywalled and
+- pv magazine (18 September 2026) reports that the regional courts of Bochum and Osnabrück barred dealers from selling certain plug-in storage units that connect more than 960 W of module power without line overload protection and from advertising them as plug and play. The plaintiff, Indielux, says t
+- On placement, the Verbraucherzentrale Niedersachsen recommends a protected, ventilated spot such as a garage, utility room or covered balcony and says frost and strong temperature swings can speed up cell ageing. The ADAC says a battery box may stand outdoors all year if protected from extreme heat 
+- Rules, Registration and Grants
+- **In Germany, guidance on registering storage differs between sources.** The Bundesnetzagentur (read on 23 December 2026) says plug-in devices within the limits of 800 VA inverter output and 2,000 W of modules go into the Marktstammdatenregister only, with no notification to the grid operator; the p
+- The Bundesrat (18 December 2026) let the amended EEG pass and says it takes effect mostly on 1 January 2027. The committee text (Bundestag Drucksache 21/9691) defines a plug-in solar device as including, where present, a storage unit operated behind the same inverter. PromptQuorum has not read the p
+- In the US, Maine's statute (Title 35-A, §3475, read on 23 December 2026) covers plug-in photovoltaic and plug-in battery systems with export capacity of 1,200 watts or less that are UL 3700 listed or certified or configured under the National Electrical Code. Up to 420 W of combined inverter output 
+- Utah's enrolled HB 340 (effective 7 May 2025) defines a \"portable solar generation device\" as a moveable photovoltaic device of not more than 1,200 watts; PromptQuorum found no mention of batteries or storage in the text it read. See [Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar
+- **Grants for the storage unit are rare.** The ADAC says some states and municipalities pay 50 to 500 euros for plug-in solar depending on location and module power, that grants for the battery itself are rare, and that some programmes must be applied for before buying. The IBB says Berlin's SolarPLU
+- In Korea, a news report (26 September 2026) says Jeonju city funds 80% of a 1,000,000 won installation of 500 W of balcony solar, leaving the household 200,000 won; the report does not mention batteries. In Japan, Selectra Japan (page dated 9 December 2026) says connecting a panel to a household out
+- **A battery does not turn balcony solar into a whole-home power source: it stores and shifts the surplus of a small kit.** The Verbraucherzentrale (24 July 2026) says most storage units can act as an emergency source through a dedicated socket during an outage, not for the whole home, recharging fro
+- It also adds steps: a second product to register, mount and keep within its temperature range, and in Germany guidance on the registration route that differs between sources.
+- Check your country's rules for storage-equipped systems before buying: the product standard, the registration route and grants can differ from a panel-only kit.
+- Yes. The panels and micro-inverter work without storage; a battery only changes what happens to surplus power beyond what the home uses at that moment. PromptQuorum did not test any battery.
+- It flows to the grid. The Bundesnetzagentur (read on 23 December 2026) says the standard case under the German special rules is unpaid acceptance with no feed-in tariff; elsewhere the credit depends on your utility's tariff.
+- Compare your import price, after the battery's losses, with your export credit; in PromptQuorum's illustration a stored kilowatt-hour is worth import price × 85% − export credit. Then check how many full cycles your surplus can fill a year, since that drives payback.
+- How much does a balcony solar battery cost?
+- The Verbraucherzentrale Niedersachsen (1 July 2026) gives €200 to €400 per kWh of capacity and the ADAC (2 December 2026) about €300 to €1,000 for storage alone, in Germany. Prices change quickly, so check current offers.
+- What size battery do I need?
+- The ADAC cites an HTW Berlin rule of at most 1.5 kWh of usable capacity per kWp of modules, and the Verbraucherzentrale Niedersachsen about 1 kWh per 1,000 kWh of annual use. A larger unit than your usual surplus sits partly empty.
+- Is a balcony solar battery safe?
+- PromptQuorum did not test any battery and found no fire-frequency figure in the pages it read. A Berlin fire-service FAQ on lithium-ion batteries in homes (January 2025) says not to charge them in escape routes and to keep them away from combustible items; the DKE says the German product standard do
+- Sources differ. The Verbraucherzentrale (21 October 2026) says storage must also be reported to the grid operator; the ADAC (2 December 2026) says no separate grid-operator registration is needed but many operators check AC-coupled storage. Storage is also entered in the Marktstammdatenregister. Con
+- Is there a grant for a balcony solar battery?
+- Rarely. The ADAC says grants for the battery itself are rare, and the IBB says Berlin's SolarPLUS excludes storage for plug-in devices. In the US, the IRS says the Residential Clean Energy Credit is not available for property placed in service after 31 December 2025.
+- Not the whole home. The Verbraucherzentrale (24 July 2026) says most storage units can supply a dedicated emergency socket during an outage while recharging from the modules.
+- In the ADAC's example, payback was shorter without storage (about 4 versus 5 years for a one-person household), so measuring your surplus before buying is a cautious order. That is PromptQuorum's reading, not a source statement.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — Consumer body, page dated 1 July 2026: €200 to €400 per kWh, capacity range
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — Consumer body, page dated 24 July 2026: extra cost of €500 to €1,000, grid-operator report, emergency socket
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Consumer body, page dated 21 October 2026: product standard and storage registration
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Automobile club, page dated 2 December 2026: prices, sizing, payback example, grants
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — Regulator: registration, limits and unpaid acceptance in the standard case; no mention of storage
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Standards body, page dated 17 December 2025: standard excludes storage
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Session of 18 December 2026: law passed, mostly in force 1 January 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Committee text: plug-in solar device includes a storage unit behind the same inverter (German PDF)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — Published 19 March 2026: five units tested; visible summary only, details paywalled
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — Report of 18 September 2026 relaying the plaintiff's account of two court decisions
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — Fire service, dated January 2025: lithium-ion batteries in homes, general guidance (German PDF)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — Energy supplier: HTW Berlin example with utilisation figures
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — Industry association, page dated 28 October 2026: 37.3 ct/kWh average household price
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — US residential prices, released 22 December 2026
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Germany)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — Maker's page: capacity, cell chemistry, IP rating, warranty and safety claims
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — Berlin development bank: storage for plug-in solar devices excluded
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — Berlin: no new applications for plug-in solar grants
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — US tax authority, page dated 23 November 2026: credit ended for property placed in service after 2025
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — Plug-in photovoltaic and battery systems up to 1,200 W
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Portable solar generation devices up to 1,200 W
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — News report of 26 September 2026 (Korean): 80% support, 500 W per household
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Page dated 9 December 2026 (Japanese): grid-connection steps and portable power station route
+- [Balcony Solar Batteries: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard-2027) — German storage rules, entry prices and tariff-arbitrage evidence to weigh alongside this decision framework
+- [Balcony Solar Batteries Compared](/balcony-solar/best-balcony-solar-batteries-2026) — vendor-stated prices and specifications for four battery families
+- [Balcony Solar Sizing, Yield and Payback](/balcony-solar/balcony-solar-sizing-yield-payback) — how to size the kit that feeds a battery
+- [Balkonkraftwerk: Germany's Balcony Solar Rules](/balcony-solar/balkonkraftwerk-germany-rules) — registration and limits for systems without storage
+- A balcony solar battery is optional. Costs, size, safety and registration as stated by German consumer bodies, plus a payback example. Not tested.
+- La batería es opcional en la energía solar de balcón, y que compense depende de cifras que puedes comprobar tú mismo. Esta página reúne lo que dicen organizaciones de consumidores alemanas, un cuerpo de bomberos, un organismo de normalización e informes judiciales sobre costes, seguridad y normas de
+- La batería para solar de balcón es opcional. Costes, tamaño, seguridad y registro según organismos alemanes, más un ejemplo de amortización. Sin pruebas.
+- Compradores de energía solar de balcón que dudan si añadir una batería
+- merece la pena una batería de balcón
+- precio batería solar de balcón
+- es segura una batería de balcón
+- **No — la energía solar de balcón funciona sin batería.** Verbraucherzentrale (24 de julio de 2026, leída el 23 de diciembre de 2026) cifra el sobrecoste en 500 a 1.000 €; compensa según tu precio de la luz y el abono por verter. PromptQuorum no probó ninguna batería.
+- ¿Necesito una batería para la energía solar de balcón?
+- No. La energía solar de balcón funciona sin batería; el almacenamiento solo cambia lo que ocurre con el excedente. La Verbraucherzentrale (página del 24 de julio de 2026, leída el 23 de diciembre de 2026) indica unos 500 a 1.000 € más para una instalación pequeña con almacenamiento. Que compense dep
+- La batería es opcional; sin ella, el excedente va a la red, sin remuneración en el caso estándar según las normas especiales alemanas (Bundesnetzagentur, leído el 23 de diciembre de 2026)
+- Ilustración con supuestos indicados: un kilovatio hora almacenado vale precio de compra × rendimiento − abono por vertido
+- La norma de producto alemana DIN VDE V 0126-95 no cubre los equipos con almacenamiento (DKE, 17 de diciembre de 2025)
+- Las indicaciones de registro difieren entre la Verbraucherzentrale y el ADAC; confírmalas con tu gestor de red
+- Las ayudas para almacenamiento en equipos enchufables son raras (ADAC, 2 de diciembre de 2026); SolarPLUS de Berlín las excluye (IBB, leído el 23 de diciembre de 2026)
+- La cifra que realmente decide
+- Ejemplo de amortización con supuestos indicados
+- Qué cuesta y qué capacidad tiene una batería
+- Seguridad y ubicación: qué dicen las fuentes
+- Normas, registro y ayudas
+- No hace falta batería: el equipo funciona sin ella, y el almacenamiento solo cambia lo que ocurre con el excedente.
+- En la ilustración de PromptQuorum, un kilovatio hora almacenado vale precio de compra × 85 % de rendimiento − abono por vertido: 29,75 ct con un precio de compra de 35 ct y sin abono, y una pérdida si el abono es el precio completo.
+- La Verbraucherzentrale (24 de julio de 2026) indica unos 500 a 1.000 € más por el almacenamiento en una instalación pequeña; la Verbraucherzentrale Niedersachsen (1 de julio de 2026) indica de 200 a 400 € por kWh de capacidad.
+- La norma de producto alemana excluye el almacenamiento (DKE, 17 de diciembre de 2025); una ficha de preguntas de los bomberos de Berlín sobre baterías de iones de litio en viviendas (enero de 2025) dice que no se carguen en vías de evacuación y que se mantengan lejos de objetos combustibles. No está
+- Las indicaciones de registro difieren entre la Verbraucherzentrale y el ADAC, y la EEG modificada entra en vigor en su mayor parte el 1 de enero de 2027 (Bundesrat): confírmalo con tu gestor de red antes de comprar.
+- Las ayudas para almacenamiento en equipos enchufables son raras. PromptQuorum no probó ninguna batería; todas las fuentes se leyeron el 23 de diciembre de 2026. Esto no es asesoramiento jurídico ni eléctrico.
+- **No necesitas una batería: la energía solar de balcón alimenta la instalación de tu casa a través del enchufe, con o sin almacenamiento.** La batería solo cambia lo que ocurre con el excedente: lo que producen tus paneles por encima de lo que la casa consume en ese momento.
+- Sin almacenamiento, la Bundesnetzagentur (leído el 23 de diciembre de 2026) indica que, según las normas especiales alemanas, lo habitual es que el gestor de red acepte el excedente sin remuneración, sin tarifa de inyección. Las normas de otros países son distintas.
+- La cifra que realmente decide
+- **Lo que decide es la diferencia entre lo que te cuesta comprar un kilovatio hora y lo que te abonan por verter uno, después de las pérdidas de la batería.** La ilustración de PromptQuorum: valor de un kWh almacenado = precio de compra × rendimiento de ida y vuelta − abono por vertido.
+- La tabla es una ilustración con datos supuestos, no una tarifa ni una previsión. Se supone un precio de compra de 35 ct/kWh (el ejemplo de ADAC y HTW Berlín usa 35 ct; BDEW, página del 28 de octubre de 2026, indica 37,3 ct/kWh como precio medio de los hogares alemanes en 2026 hasta ahora) y un rendi
+- Para lectores de EE. UU., la EIA (Electric Power Monthly, tabla 5.6.A, publicada el 22 de diciembre de 2026) recoge un precio residencial medio de 18,64 centavos por kWh en octubre de 2026 (preliminar), desde 12,78 centavos en Utah hasta 49,68 centavos en Hawái. Tu abono por vertido depende de la ta
+- 0 ct (sin pago, caso estándar alemán)
+- Valor de 1 kWh almacenado
+- 17,5 ct (la mitad del precio de compra)
+- Valor de 1 kWh almacenado
+- 35 ct (precio de compra completo)
+- Valor de 1 kWh almacenado
+- 29,75 − 35 = −5,25 ct (una pérdida)
+- Valor de 1 kWh almacenado
+- Una batería para solar de balcón solo puede compensar si el precio de compra, tras las pérdidas de la batería, supera lo que se abona por la energía vertida.
+- Si te pagan casi el precio completo por la energía solar sobrante, una batería resuelve un problema que no tienes.
+- Ejemplo de amortización con supuestos indicados
+- **Con los datos supuestos de abajo, una batería de 600 € se amortiza en unos 3,7 a 11,2 años, según sobre todo cuántos ciclos completos haga al año.** Es un cálculo de PromptQuorum, no un resultado medido. Supuestos: precio 600 €, 2 kWh nominales y 1,8 kWh utilizables, rendimiento de ida y vuelta de
+- Un equipo pequeño rara vez tiene excedente suficiente para llenar una batería cada día, y menos en invierno, así que el número de ciclos es el primer dato que conviene comprobar.
+- Qué cuesta y qué capacidad tiene una batería
+- **Las guías independientes sitúan el almacenamiento solo en unos 200 a 400 € por kWh de capacidad, o unos 300 a 1.000 € por unidad.** La Verbraucherzentrale Niedersachsen (página del 1 de julio de 2026) indica de 200 a 400 € por kWh y dice que los modelos sencillos empiezan por debajo de 300 €. El A
+- El ADAC (página del 2 de diciembre de 2026) da una vida de 10 a 15 años para una unidad de almacenamiento y dice que el almacenamiento en CA suele necesitar además un contador inteligente o un cabezal de lectura por unos 70 a 100 €.
+- El ejemplo propio del ADAC, calculado con el simulador de la HTW Berlín para una instalación de 880 W a 35 ct/kWh durante 15 años, fija el sistema en 350 € sin almacenamiento y en 950 € con un almacenamiento de 2.000 Wh. La amortización es de unos 4 años sin almacenamiento y 5 con él para un hogar d
+- Sobre el tamaño, el ADAC cita una regla práctica de la HTW Berlín de como máximo 1,5 kWh de capacidad utilizable por kWp de módulos, normalmente de 1 a 1,5 kWh para dos módulos. La Verbraucherzentrale Niedersachsen sugiere unos 1 kWh de capacidad por cada 1.000 kWh de consumo anual. Vattenfall (leíd
+- Una batería no crea energía: solo almacena lo que producen los paneles por encima de lo que la casa consume en ese momento. En un cálculo de la HTW Berlín citado por Vattenfall (3.500 kWh al año, tres módulos de 450 W orientados al sur), el aprovechamiento de la producción solar sube del 61 % sin al
+- Stiftung Warentest (publicado el 19 de marzo de 2026, número 4/26) probó cinco unidades de almacenamiento de 1,92 a 2,69 kWh con precios de unos 700 a 1.000 € (Geizhals, febrero de 2026) y dice que no todas entregan la energía prometida. En la página alemana de Anker (leída el 23 de diciembre de 202
+- Seguridad y ubicación: qué dicen las fuentes
+- **PromptQuorum no encontró en las páginas leídas el 23 de diciembre de 2026 ninguna cifra sobre la frecuencia con que arden las baterías de balcón, y no probó ninguna batería.** Lo que sí dicen las fuentes está a continuación.
+- Las preguntas frecuentes de los bomberos de Berlín (Berliner Feuerwehr) sobre almacenamiento y carga de baterías en edificios de viviendas (de enero de 2025) tratan las baterías de iones de litio en general, incluidas las de bicicletas eléctricas, y no están escritas para el almacenamiento de balcón
+- Sus recomendaciones: seguir las instrucciones del fabricante, no cargar nunca en vías de evacuación como un pasillo, mantener al menos 2,5 m de distancia respecto a objetos combustibles, cargar solo en estancias con detectores de humo, usar solo cargadores homologados y baterías en buen estado, y gu
+- Sobre normas, DKE (página del 17 de diciembre de 2025) dice que DIN VDE V 0126-95 no cubre los equipos enchufables con almacenamiento y que el comité DKE/K 373 ha empezado a planificar otra parte. La Verbraucherzentrale (21 de octubre de 2026) dice que no se indica fecha para ella; el ADAC (2 de dic
+- Stiftung Warentest informa de que en cuatro de cinco unidades probadas entró agua en las tomas integradas durante una prueba de lluvia intensa y de que tres recibieron un «Mangelhaft» (deficiente) global por interferencias electromagnéticas. El texto visible no menciona hallazgos de incendio ni de s
+- pv magazine (18 de septiembre de 2026) informa de que los tribunales regionales de Bochum y Osnabrück prohibieron a comerciantes vender ciertas unidades de almacenamiento enchufables que conectan más de 960 W de potencia de módulos sin protección contra sobrecarga de línea y anunciarlas como plug an
+- Sobre la ubicación, la Verbraucherzentrale Niedersachsen recomienda un lugar protegido y ventilado, como un garaje, un cuarto de servicio o un balcón cubierto, y dice que las heladas y los cambios fuertes de temperatura pueden acelerar el envejecimiento de las celdas. El ADAC dice que una caja de ba
+- Normas, registro y ayudas
+- **En Alemania, las indicaciones sobre el registro del almacenamiento difieren según la fuente.** La Bundesnetzagentur (leído el 23 de diciembre de 2026) dice que los equipos enchufables dentro de los límites de 800 VA de potencia del inversor y 2.000 W de módulos solo se inscriben en el Marktstammda
+- El Bundesrat (18 de diciembre de 2026) dejó pasar la EEG modificada y dice que entra en vigor en su mayor parte el 1 de enero de 2027. El texto de la comisión (Bundestag, Drucksache 21/9691) define un equipo solar enchufable como incluyendo, cuando exista, una unidad de almacenamiento que funcione d
+- En EE. UU., la ley de Maine (título 35-A, §3475, leída el 23 de diciembre de 2026) cubre sistemas fotovoltaicos y de baterías enchufables con capacidad de exportación de 1.200 vatios o menos que figuren o estén certificados según UL 3700 o estén configurados según el National Electrical Code. El cli
+- El HB 340 de Utah, en su versión aprobada (en vigor desde el 7 de mayo de 2025), define un «portable solar generation device» como un dispositivo fotovoltaico móvil de no más de 1.200 vatios; PromptQuorum no encontró mención de baterías ni de almacenamiento en el texto que leyó. Mira [¿Es legal el s
+- **Las ayudas para la propia unidad de almacenamiento son raras.** El ADAC dice que algunos estados y municipios pagan de 50 a 500 euros por solar enchufable según la ubicación y la potencia de los módulos, que las ayudas para la propia batería son raras y que algunos programas deben solicitarse ante
+- En Corea, una noticia (26 de septiembre de 2026) dice que la ciudad de Jeonju financia el 80 % de una instalación de 1.000.000 de wones con 500 W de solar de balcón, de modo que el hogar paga 200.000 wones; la noticia no menciona baterías. En Japón, Selectra Japan (actualizado el 9 de diciembre de 2
+- **Una batería no convierte la energía solar de balcón en una fuente para toda la casa: almacena y traslada el excedente de un equipo pequeño.** La Verbraucherzentrale (24 de julio de 2026) dice que la mayoría de las unidades de almacenamiento pueden actuar como fuente de emergencia mediante una toma
+- También añade pasos: un segundo producto que registrar, montar y mantener dentro de su rango de temperatura, y en Alemania unas indicaciones de registro que difieren según la fuente.
+- Esto es una visión general, no asesoramiento jurídico ni eléctrico: confirma las normas que te afectan con tu gestor de red, tu propietario o un profesional cualificado.
+- Comprueba las normas de tu país para sistemas con almacenamiento antes de comprar: la norma de producto, el registro y las ayudas pueden diferir de un equipo solo con paneles.
+- ¿Funcionará mi instalación solar de balcón sin batería?
+- Sí. Los paneles y el microinversor funcionan sin almacenamiento; una batería solo cambia lo que ocurre con el excedente por encima de lo que la casa consume en ese momento. PromptQuorum no probó ninguna batería.
+- ¿Qué pasa con la energía sobrante si no tengo batería?
+- Va a la red. La Bundesnetzagentur (leído el 23 de diciembre de 2026) dice que el caso estándar según las normas especiales alemanas es la aceptación sin pago y sin tarifa de inyección; en otros lugares el abono depende de la tarifa de tu compañía.
+- ¿Cómo sé si una batería me compensa?
+- Compara tu precio de compra, tras las pérdidas de la batería, con tu abono por vertido; en la ilustración de PromptQuorum un kilovatio hora almacenado vale precio de compra × 85 % − abono por vertido. Luego mira cuántos ciclos completos puede llenar tu excedente al año, porque eso determina la amort
+- ¿Cuánto cuesta una batería para solar de balcón?
+- La Verbraucherzentrale Niedersachsen (1 de julio de 2026) indica de 200 a 400 € por kWh de capacidad y el ADAC (2 de diciembre de 2026) unos 300 a 1.000 € solo por el almacenamiento, en Alemania. Los precios cambian rápido, así que revisa las ofertas actuales.
+- ¿Qué tamaño de batería necesito?
+- El ADAC cita una regla de la HTW Berlín de como máximo 1,5 kWh de capacidad utilizable por kWp de módulos, y la Verbraucherzentrale Niedersachsen unos 1 kWh por cada 1.000 kWh de consumo anual. Una unidad mayor que tu excedente habitual queda parcialmente vacía.
+- ¿Es segura una batería para solar de balcón?
+- PromptQuorum no probó ninguna batería y no encontró una cifra de frecuencia de incendios en las páginas leídas. Unas preguntas frecuentes de los bomberos de Berlín sobre baterías de iones de litio en viviendas (enero de 2025) dicen que no se carguen en vías de evacuación y que se mantengan lejos de 
+- ¿Cambia una batería el registro en Alemania?
+- Las fuentes difieren. La Verbraucherzentrale (21 de octubre de 2026) dice que el almacenamiento debe comunicarse también al gestor de red; el ADAC (2 de diciembre de 2026) dice que no hace falta un registro aparte ante el gestor de red, pero que muchos gestores revisan el almacenamiento acoplado en 
+- ¿Hay ayudas para una batería de solar de balcón?
+- Rara vez. El ADAC dice que las ayudas para la propia batería son raras, y el IBB dice que SolarPLUS de Berlín excluye el almacenamiento en equipos enchufables. En EE. UU., el IRS dice que el Residential Clean Energy Credit no está disponible para bienes puestos en servicio después del 31 de diciembr
+- ¿Puede una batería alimentar mi casa durante un corte?
+- No toda la casa. La Verbraucherzentrale (24 de julio de 2026) dice que la mayoría de las unidades de almacenamiento pueden alimentar una toma de emergencia dedicada durante un corte mientras se recargan desde los módulos.
+- En el ejemplo del ADAC, la amortización fue más corta sin almacenamiento (unos 4 años frente a 5 para un hogar de una persona), así que medir tu excedente antes de comprar es un orden prudente. Es la lectura de PromptQuorum, no una afirmación de una fuente.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — Organización de consumidores, página del 1 de julio de 2026: 200 a 400 € po
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — Organización de consumidores, página del 24 de julio de 2026: sobrecoste de 500 a 1.000 €, aviso al gestor de red, tom
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Organización de consumidores, página del 21 de octubre de 2026: norma de producto y registro d
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Club del automóvil, página del 2 de diciembre de 2026: precios, dimensionado, ejemplo de amortización, ayudas
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — Regulador: registro, límites y aceptación sin pago en el caso estándar; sin mención del almacenamiento
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Organismo de normalización, página del 17 de diciembre de 2025: la norma excluye el almacenamiento
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Sesión del 18 de diciembre de 2026: ley aprobada, en vigor en su mayor parte el 1 de enero de 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Texto de la comisión: el equipo solar enchufable incluye almacenamiento tras el mismo inversor (PDF en alemán)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — Publicado el 19 de marzo de 2026: cinco unidades probadas; solo resumen visible, detalles de pago
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — Artículo del 18 de septiembre de 2026 con la versión de la demandante sobre dos resoluciones ju
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — Bomberos, enero de 2025: baterías de iones de litio en viviendas, indicaciones generales (PDF en alemán)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — Comercializadora: ejemplo de la HTW Berlín con cifras de aprovechamiento
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — Asociación del sector, página del 28 de octubre de 2026: 37,3 ct/kWh de precio medio para hogares
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Precios residenciales de EE. UU., publicados el 22 de diciembre de 2026 (en inglés)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Alemania)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — Página del fabricante: capacidad, química de celdas, grado IP, garantía y afirmaciones de seguridad
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — Banco de fomento de Berlín: almacenamiento en solar enchufable excluido
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — Berlín: sin nuevas solicitudes de ayudas para solar enchufable
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — Hacienda de EE. UU., actualizado el 23 de noviembre de 2026: crédito terminado para bienes puestos en servicio tras 2025 (en inglés)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — Sistemas fotovoltaicos y de baterías enchufables de hasta 1.200 W (en inglés)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositivos solares portátiles de hasta 1.200 W (en inglés)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Noticia del 26 de septiembre de 2026 (en coreano): 80 % de ayuda, 500 W por hogar
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Actualizado el 9 de diciembre de 2026 (en japonés): pasos de conexión a la red y vía de la estación de energía portátil
+- [Baterías para solar de balcón: ¿se vuelve estándar el almacenamiento?](/es/balcony-solar/balcony-solar-battery-storage-standard-2027) — normas alemanas de almacenamiento, precios de entrada y pruebas de arbitraje tarifario para valorar junto a este marco de decisión
+- [Baterías para solar de balcón comparadas](/es/balcony-solar/best-balcony-solar-batteries-2026) — precios y especificaciones indicados por los fabricantes de cuatro familias de baterías
+- [Solar de balcón: dimensionado, producción y amortización](/es/balcony-solar/balcony-solar-sizing-yield-payback) — cómo dimensionar el equipo que alimenta una batería
+- [Balkonkraftwerk: las normas alemanas del solar de balcón](/es/balcony-solar/balkonkraftwerk-germany-rules) — registro y límites para sistemas sin almacenamiento
+- [Mejor hardware para una casa inteligente local](/es/smart-home/best-hardware-for-local-smart-home) — Pi frente a mini PC, NAS y servidor: la batería como parte de tu infraestructura doméstica local
+- [Convierte tu casa en una microrred de energía](/es/smart-home/home-as-energy-microgrid) — entre clústeres: cómo encaja una batería de solar de balcón en la planificación de respaldo y prioridad de circuitos
+- [Gestión local de energía en casa inteligente](/es/smart-home/local-smart-home-energy-management) — entre clústeres: automatizaciones de desplazamiento de carga que usan la energía almacenada de esta batería
+- La batería para solar de balcón es opcional. Costes, tamaño, seguridad y registro según organismos alemanes, más un ejemplo de amortización. Sin pruebas.
+- Compradores de energía solar de balcón que dudan si añadir una batería
+- Batería para solar de balcón
+- Economía del almacenamiento de energía
+- A bateria é opcional na energia solar de varanda, e se ela compensa depende de números que você mesmo pode conferir. Esta página reúne o que órgãos alemães de defesa do consumidor, um corpo de bombeiros, uma entidade de normalização e relatos de tribunais dizem sobre custos, segurança e regras do ar
+- A bateria para solar de varanda é opcional. Custos, tamanho, segurança e registro segundo órgãos alemães, mais um exemplo de retorno. Sem testes.
+- Compradores de energia solar de varanda decidindo se adicionam uma bateria
+- vale a pena bateria para solar de varanda
+- preço bateria solar de varanda
+- bateria solar de varanda é segura
+- **Não — a energia solar de varanda funciona sem bateria.** A Verbraucherzentrale (24 de julho de 2026, lida em 23 de dezembro de 2026) estima o custo extra em 500 a 1.000 €; compensar depende do preço da energia e do crédito de injeção. A PromptQuorum não testou bateria.
+- Preciso de uma bateria para a energia solar de varanda?
+- Não. A energia solar de varanda funciona sem bateria; o armazenamento só muda o que acontece com o excedente. A Verbraucherzentrale (página de 24 de julho de 2026, lida em 23 de dezembro de 2026) indica cerca de 500 a 1.000 € a mais para uma instalação pequena com armazenamento. Se compensa depende 
+- A bateria é opcional; sem ela, o excedente vai para a rede, sem pagamento no caso padrão segundo as regras especiais alemãs (Bundesnetzagentur, lido em 23 de dezembro de 2026)
+- Ilustração com premissas indicadas: um quilowatt-hora armazenado vale preço de compra × eficiência − crédito pela injeção
+- A norma de produto alemã DIN VDE V 0126-95 não cobre equipamentos com armazenamento (DKE, 17 de dezembro de 2025)
+- As orientações de registro diferem entre a Verbraucherzentrale e o ADAC; confirme com a distribuidora
+- Subsídios para armazenamento em equipamentos plug-in são raros (ADAC, 2 de dezembro de 2026); o SolarPLUS de Berlim os exclui (IBB, lido em 23 de dezembro de 2026)
+- O número que realmente decide
+- Exemplo de retorno com premissas indicadas
+- Quanto custa e quanto armazena uma bateria
+- Segurança e local de instalação: o que dizem as fontes
+- Regras, registro e subsídios
+- A bateria não é obrigatória: o kit funciona sem ela, e o armazenamento só muda o que acontece com o excedente.
+- Na ilustração da PromptQuorum, um quilowatt-hora armazenado vale preço de compra × 85 % de eficiência − crédito pela injeção: 29,75 ct com preço de compra de 35 ct e sem crédito, e prejuízo se o crédito for o preço cheio.
+- A Verbraucherzentrale (24 de julho de 2026) indica cerca de 500 a 1.000 € a mais pelo armazenamento numa instalação pequena; a Verbraucherzentrale Niedersachsen (1 de julho de 2026) indica de 200 a 400 € por kWh de capacidade.
+- A norma de produto alemã exclui o armazenamento (DKE, 17 de dezembro de 2025); um FAQ dos bombeiros de Berlim sobre baterias de íon de lítio em residências (janeiro de 2025) diz para não carregá-las em rotas de fuga e mantê-las longe de objetos combustíveis. Ele não foi escrito para armazenamento de
+- As orientações de registro diferem entre a Verbraucherzentrale e o ADAC, e a EEG alterada entra em vigor em grande parte em 1º de janeiro de 2027 (Bundesrat): confirme com a distribuidora antes de comprar.
+- Subsídios para armazenamento em equipamentos plug-in são raros. A PromptQuorum não testou nenhuma bateria; todas as fontes foram lidas em 23 de dezembro de 2026. Isto não é aconselhamento jurídico nem elétrico.
+- **Não, você não precisa de bateria — a energia solar de varanda alimenta a fiação da casa pela tomada, com ou sem armazenamento.** A bateria só muda o que acontece com o excedente: o que os painéis produzem além do que a casa consome naquele momento.
+- Sem armazenamento, a Bundesnetzagentur (lido em 23 de dezembro de 2026) diz que o caso padrão segundo as regras especiais alemãs é a aceitação do excedente pela operadora da rede sem pagamento, sem tarifa de injeção. As regras de outros países são diferentes.
+- O número que realmente decide
+- **O que decide é a diferença entre o que custa comprar um quilowatt-hora e o que se recebe de crédito por injetar um, depois das perdas da bateria.** A ilustração da PromptQuorum: valor de um kWh armazenado = preço de compra × eficiência de ida e volta − crédito pela injeção.
+- A tabela é uma ilustração com valores supostos, não uma tarifa nem uma previsão. Supõe-se preço de compra de 35 ct/kWh (o exemplo do ADAC e da HTW Berlim usa 35 ct; a BDEW, página de 28 de outubro de 2026, indica 37,3 ct/kWh como preço médio das residências alemãs em 2026 até agora) e eficiência de 
+- Para leitores dos EUA, a EIA (Electric Power Monthly, tabela 5.6.A, divulgada em 22 de dezembro de 2026) lista um preço residencial médio de 18,64 centavos por kWh em outubro de 2026 (preliminar), de 12,78 centavos em Utah a 49,68 centavos no Havaí. Seu crédito pela injeção depende da tarifa da sua 
+- Crédito injeção (suposto)
+- 0 ct (sem pagamento, caso padrão alemão)
+- Valor de 1 kWh armazenado
+- Crédito injeção (suposto)
+- 17,5 ct (metade do preço de compra)
+- Valor de 1 kWh armazenado
+- Crédito injeção (suposto)
+- 35 ct (preço de compra cheio)
+- Valor de 1 kWh armazenado
+- 29,75 − 35 = −5,25 ct (prejuízo)
+- Crédito injeção (suposto)
+- Valor de 1 kWh armazenado
+- Uma bateria para solar de varanda só pode compensar se o preço de compra, depois das perdas da bateria, for maior que o crédito pago pela energia injetada.
+- Se você recebe quase o preço cheio pela energia solar excedente, a bateria resolve um problema que você não tem.
+- Exemplo de retorno com premissas indicadas
+- **Com os valores supostos abaixo, uma bateria de 600 € se paga em cerca de 3,7 a 11,2 anos, dependendo principalmente de quantos ciclos completos ela faz por ano.** É uma conta da PromptQuorum, não um resultado medido. Premissas: preço de 600 €, 2 kWh nominais e 1,8 kWh utilizáveis, eficiência de id
+- Um kit pequeno raramente tem excedente suficiente para encher a bateria todos os dias, menos ainda no inverno; por isso o número de ciclos é o primeiro dado a conferir.
+- Quanto custa e quanto armazena uma bateria
+- **Guias independentes situam o armazenamento sozinho em cerca de 200 a 400 € por kWh de capacidade, ou uns 300 a 1.000 € por unidade.** A Verbraucherzentrale Niedersachsen (página de 1 de julho de 2026) indica de 200 a 400 € por kWh e diz que modelos simples começam abaixo de 300 €. O ADAC (2 de dez
+- O ADAC (página de 2 de dezembro de 2026) dá a vida de uma unidade de armazenamento como de 10 a 15 anos e diz que o armazenamento em CA costuma exigir ainda um medidor inteligente ou cabeçote de leitura por cerca de 70 a 100 €.
+- O exemplo do próprio ADAC, calculado com o simulador da HTW Berlim para um sistema de 880 W a 35 ct/kWh em 15 anos, põe o sistema em 350 € sem armazenamento e 950 € com um armazenamento de 2.000 Wh. O retorno é de cerca de 4 anos sem armazenamento e 5 com ele para uma residência de uma pessoa (1.200
+- Quanto ao tamanho, o ADAC cita uma regra prática da HTW Berlim de no máximo 1,5 kWh de capacidade utilizável por kWp de módulos, em geral de 1 a 1,5 kWh para dois módulos. A Verbraucherzentrale Niedersachsen sugere cerca de 1 kWh de capacidade para cada 1.000 kWh de consumo anual. A Vattenfall (lido
+- Uma bateria não cria energia: ela guarda só o que os painéis produzem além do que a casa consome naquele momento. Num cálculo da HTW Berlim citado pela Vattenfall (3.500 kWh por ano, três módulos de 450 W voltados para o sul), o aproveitamento da produção solar sobe de 61 % sem armazenamento para 92
+- A Stiftung Warentest (publicada em 19 de março de 2026, edição 4/26) testou cinco unidades de armazenamento de 1,92 a 2,69 kWh, com preços de cerca de 700 a 1.000 € (Geizhals, fevereiro de 2026), e diz que nem todas entregam a energia prometida. Na página alemã da Anker (lida em 23 de dezembro de 20
+- Segurança e local de instalação: o que dizem as fontes
+- **A PromptQuorum não encontrou, nas páginas lidas em 23 de dezembro de 2026, número algum sobre a frequência com que baterias de varanda pegam fogo, e não testou nenhuma bateria.** O que as fontes dizem está abaixo.
+- O FAQ dos bombeiros de Berlim (Berliner Feuerwehr) sobre armazenamento e carga de sistemas de baterias em edifícios residenciais (de janeiro de 2025) trata de baterias de íon de lítio em geral, incluindo as de bicicletas elétricas, e não foi escrito para armazenamento de varanda. Ele lista riscos de
+- Suas recomendações: seguir as instruções do fabricante, nunca carregar em rotas de fuga como um corredor, manter ao menos 2,5 m de distância de objetos combustíveis, carregar só em cômodos com detector de fumaça, usar só carregadores aprovados e baterias sem danos, e guardar as baterias em cômodos s
+- Sobre normas, a DKE (página de 17 de dezembro de 2025) diz que a DIN VDE V 0126-95 não cobre equipamentos plug-in com armazenamento e que o comitê DKE/K 373 começou a planejar outra parte. A Verbraucherzentrale (21 de outubro de 2026) diz que não há data indicada para ela; o ADAC (2 de dezembro de 2
+- A Stiftung Warentest informa que, em quatro de cinco unidades testadas, entrou água nas tomadas integradas num teste de chuva forte e que três receberam um «Mangelhaft» (insuficiente) geral por interferência eletromagnética. O texto visível não cita achados de incêndio nem de superaquecimento; os re
+- A pv magazine (18 de setembro de 2026) informa que os tribunais regionais de Bochum e Osnabrück proibiram comerciantes de vender certas unidades de armazenamento plug-in que conectam mais de 960 W de potência de módulos sem proteção contra sobrecarga da linha e de anunciá-las como plug and play. A a
+- Quanto ao local, a Verbraucherzentrale Niedersachsen recomenda um lugar protegido e ventilado, como garagem, área de serviço ou varanda coberta, e diz que geada e grandes variações de temperatura podem acelerar o envelhecimento das células. O ADAC diz que uma caixa de bateria pode ficar ao ar livre 
+- Regras, registro e subsídios
+- **Na Alemanha, as orientações sobre o registro do armazenamento diferem entre as fontes.** A Bundesnetzagentur (lido em 23 de dezembro de 2026) diz que equipamentos plug-in dentro dos limites de 800 VA de potência do inversor e 2.000 W de módulos vão apenas para o Marktstammdatenregister, sem aviso 
+- O Bundesrat (18 de dezembro de 2026) deixou passar a EEG alterada e diz que ela entra em vigor em grande parte em 1º de janeiro de 2027. O texto da comissão (Bundestag, Drucksache 21/9691) define o equipamento solar plug-in como incluindo, quando houver, uma unidade de armazenamento operada atrás do
+- Nos EUA, a lei do Maine (título 35-A, §3475, lida em 23 de dezembro de 2026) abrange sistemas fotovoltaicos e de baterias plug-in com capacidade de exportação de 1.200 watts ou menos que sejam listados ou certificados segundo a UL 3700 ou configurados segundo o National Electrical Code. O cliente po
+- O HB 340 de Utah, na versão aprovada (em vigor desde 7 de maio de 2025), define um «portable solar generation device» como um dispositivo fotovoltaico móvel de no máximo 1.200 watts; a PromptQuorum não encontrou menção a baterias ou armazenamento no texto que leu. Veja [O solar de varanda é legal em
+- **Subsídios para a própria unidade de armazenamento são raros.** O ADAC diz que alguns estados e municípios pagam de 50 a 500 euros por solar plug-in conforme o local e a potência dos módulos, que subsídios para a própria bateria são raros e que alguns programas precisam ser solicitados antes da com
+- Na Coreia, uma reportagem (26 de setembro de 2026) diz que a cidade de Jeonju financia 80 % de uma instalação de 1.000.000 de wones com 500 W de solar de varanda, deixando 200.000 wones para a residência; a reportagem não menciona baterias. No Japão, a Selectra Japan (atualizada em 9 de dezembro de 
+- **Uma bateria não faz da energia solar de varanda uma fonte para a casa inteira: ela guarda e desloca o excedente de um kit pequeno.** A Verbraucherzentrale (24 de julho de 2026) diz que a maioria das unidades de armazenamento pode servir de fonte de emergência por uma tomada dedicada durante uma qu
+- Ela também acrescenta etapas: um segundo produto para registrar, instalar e manter dentro da faixa de temperatura, e, na Alemanha, orientações de registro que diferem conforme a fonte.
+- Esta é uma visão geral, não aconselhamento jurídico nem elétrico: confirme as regras que se aplicam a você com a operadora da rede, o proprietário do imóvel ou um profissional qualificado.
+- Confira as regras do seu país para sistemas com armazenamento antes de comprar: a norma de produto, o registro e os subsídios podem diferir de um kit só com painéis.
+- Meu sistema solar de varanda funciona sem bateria?
+- Sim. Os painéis e o microinversor funcionam sem armazenamento; a bateria só muda o que acontece com o excedente além do que a casa consome naquele momento. A PromptQuorum não testou nenhuma bateria.
+- Ela vai para a rede. A Bundesnetzagentur (lido em 23 de dezembro de 2026) diz que o caso padrão segundo as regras especiais alemãs é a aceitação sem pagamento e sem tarifa de injeção; em outros lugares o crédito depende da tarifa da concessionária.
+- Como saber se uma bateria compensa para mim?
+- Compare seu preço de compra, depois das perdas da bateria, com seu crédito pela injeção; na ilustração da PromptQuorum um quilowatt-hora armazenado vale preço de compra × 85 % − crédito pela injeção. Depois veja quantos ciclos completos seu excedente consegue encher por ano, pois isso define o retor
+- Quanto custa uma bateria para solar de varanda?
+- A Verbraucherzentrale Niedersachsen (1 de julho de 2026) indica de 200 a 400 € por kWh de capacidade e o ADAC (2 de dezembro de 2026) cerca de 300 a 1.000 € só pelo armazenamento, na Alemanha. Os preços mudam rápido, então confira as ofertas atuais.
+- Que tamanho de bateria eu preciso?
+- O ADAC cita uma regra da HTW Berlim de no máximo 1,5 kWh de capacidade utilizável por kWp de módulos, e a Verbraucherzentrale Niedersachsen cerca de 1 kWh por 1.000 kWh de consumo anual. Uma unidade maior que o seu excedente habitual fica parcialmente vazia.
+- Uma bateria para solar de varanda é segura?
+- A PromptQuorum não testou nenhuma bateria e não encontrou número de frequência de incêndios nas páginas lidas. Um FAQ dos bombeiros de Berlim sobre baterias de íon de lítio em residências (janeiro de 2025) diz para não carregá-las em rotas de fuga e mantê-las longe de objetos combustíveis; a DKE diz
+- As fontes divergem. A Verbraucherzentrale (21 de outubro de 2026) diz que o armazenamento deve ser comunicado também à operadora da rede; o ADAC (2 de dezembro de 2026) diz que não é preciso registro separado junto à operadora, mas que muitas operadoras verificam o armazenamento acoplado em CA. O ar
+- Existe subsídio para uma bateria de solar de varanda?
+- Raramente. O ADAC diz que subsídios para a própria bateria são raros, e o IBB diz que o SolarPLUS de Berlim exclui o armazenamento em equipamentos plug-in. Nos EUA, o IRS diz que o Residential Clean Energy Credit não está disponível para bens colocados em serviço depois de 31 de dezembro de 2025.
+- Não a casa inteira. A Verbraucherzentrale (24 de julho de 2026) diz que a maioria das unidades de armazenamento pode alimentar uma tomada de emergência dedicada durante uma queda enquanto recarrega a partir dos módulos.
+- A bateria é uma boa primeira compra para solar de varanda?
+- No exemplo do ADAC, o retorno foi mais curto sem armazenamento (cerca de 4 anos contra 5 para uma residência de uma pessoa), então medir seu excedente antes de comprar é uma ordem prudente. É a leitura da PromptQuorum, não uma afirmação de uma fonte.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — Órgão de defesa do consumidor, página de 1 de julho de 2026: 200 a 400 € po
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — Órgão de defesa do consumidor, página de 24 de julho de 2026: custo extra de 500 a 1.000 €, aviso à operadora, tomada 
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Órgão de defesa do consumidor, página de 21 de outubro de 2026: norma de produto e registro do
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Clube automobilístico, página de 2 de dezembro de 2026: preços, dimensionamento, exemplo de retorno, subsídios
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — Regulador: registro, limites e aceitação sem pagamento no caso padrão; sem menção a armazenamento
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Entidade de normalização, página de 17 de dezembro de 2025: a norma exclui o armazenamento
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Sessão de 18 de dezembro de 2026: lei aprovada, em vigor em grande parte em 1º de janeiro de 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Texto da comissão: o equipamento solar plug-in inclui armazenamento atrás do mesmo inversor (PDF em alemão)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — Publicado em 19 de março de 2026: cinco unidades testadas; só resumo visível, detalhes pagos
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — Reportagem de 18 de setembro de 2026 com a versão da autora sobre duas decisões judiciais
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — Bombeiros, janeiro de 2025: baterias de íon de lítio em residências, orientações gerais (PDF em alemão)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — Fornecedora de energia: exemplo da HTW Berlim com números de aproveitamento
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — Associação do setor, página de 28 de outubro de 2026: 37,3 ct/kWh de preço médio residencial
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Preços residenciais dos EUA, divulgados em 22 de dezembro de 2026 (em inglês)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Alemanha)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — Página do fabricante: capacidade, química das células, grau IP, garantia e alegações de segurança
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — Banco de fomento de Berlim: armazenamento em solar plug-in excluído
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — Berlim: sem novos pedidos de subsídio para solar plug-in
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — Receita dos EUA, atualizado em 23 de novembro de 2026: crédito encerrado para bens em serviço após 2025 (em inglês)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — Sistemas fotovoltaicos e de baterias plug-in de até 1.200 W (em inglês)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositivos solares portáteis de até 1.200 W (em inglês)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Reportagem de 26 de setembro de 2026 (em coreano): 80 % de apoio, 500 W por residência
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Atualizado em 9 de dezembro de 2026 (em japonês): etapas de conexão à rede e via da estação de energia portátil
+- [Baterias para solar de varanda: o armazenamento está virando padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027) — regras alemãs de armazenamento, preços de entrada e indícios de arbitragem tarifária para pesar junto a esta estrutura de decisão
+- [Baterias para solar de varanda comparadas](/pt/balcony-solar/best-balcony-solar-batteries-2026) — preços e especificações informados pelos fabricantes de quatro famílias de baterias
+- [Solar de varanda: dimensionamento, produção e retorno](/pt/balcony-solar/balcony-solar-sizing-yield-payback) — como dimensionar o kit que alimenta uma bateria
+- [Balkonkraftwerk: as regras alemãs do solar de varanda](/pt/balcony-solar/balkonkraftwerk-germany-rules) — registro e limites para sistemas sem armazenamento
+- [Melhor hardware para uma casa inteligente local](/pt/smart-home/best-hardware-for-local-smart-home) — Pi, mini PC, NAS ou servidor: a bateria como parte da sua infraestrutura doméstica local
+- [Transforme sua casa numa microrrede de energia](/pt/smart-home/home-as-energy-microgrid) — entre clusters: como uma bateria de solar de varanda entra no planejamento de backup e prioridade de circuitos
+- [Gestão local de energia em casa inteligente](/pt/smart-home/local-smart-home-energy-management) — entre clusters: automações de deslocamento de carga que usam a energia armazenada desta bateria
+- A bateria para solar de varanda é opcional. Custos, tamanho, segurança e registro segundo órgãos alemães, mais um exemplo de retorno. Sem testes.
+- Compradores de energia solar de varanda decidindo se adicionam uma bateria
+- Bateria para solar de varanda
+- Economia do armazenamento de energia
+- البطارية اختيارية في الطاقة الشمسية للشرفة، وجدواها تعتمد على أرقام يمكنك التحقق منها بنفسك. تجمع هذه الصفحة ما تقوله جهات ألمانية لحماية المستهلك وفرقة إطفاء وهيئة معايير وتقارير قضائية عن تكلفة التخزين وسلامته وقواعده، وقد قُرئ كل ذلك في 23 ديسمبر 2026. لم تختبر PromptQuorum أي بطارية.
+- بطارية الطاقة الشمسية للشرفة اختيارية. التكلفة والسعة والسلامة والتسجيل كما تذكرها جهات ألمانية لحماية المستهلك، مع مثال استرداد. دون اختبار.
+- مشترو الطاقة الشمسية للشرفة الذين يقررون هل يضيفون بطارية
+- طاقة شمسية للشرفة بدون بطارية
+- هل تستحق بطارية الشرفة الشمسية
+- سعر بطارية الطاقة الشمسية للشرفة
+- هل بطارية الشرفة الشمسية آمنة
+- **لا، فالطاقة الشمسية للشرفة تعمل دون بطارية.** تقدّر Verbraucherzentrale (صفحة بتاريخ 24 يوليو 2026، قُرئت في 23 ديسمبر 2026) التكلفة الإضافية للتخزين بنحو 500 إلى 1000 يورو؛ وتعتمد الجدوى على سعر الكهرباء لديك وما يُحتسب لك مقابل الطاقة المصدَّرة. لم تختبر PromptQuorum أي بطارية.
+- لا. تعمل الطاقة الشمسية للشرفة دون بطارية؛ والتخزين يغيّر فقط مصير الفائض. تذكر Verbraucherzentrale (صفحة بتاريخ 24 يوليو 2026، قُرئت في 23 ديسمبر 2026) نحو 500 إلى 1000 يورو إضافية لمحطة صغيرة مع تخزين. وتعتمد الجدوى على سعر الشراء لديك وما يُحتسب لك مقابل التصدير. لم تختبر PromptQuorum أي بطارية.
+- البطارية اختيارية؛ ودونها يذهب الفائض إلى الشبكة، دون مقابل في الحالة المعتادة بموجب القواعد الألمانية الخاصة (Bundesnetzagentur، قُرئت في 23 ديسمبر 2026)
+- مثال توضيحي بافتراضات معلنة: قيمة الكيلوواط ساعة المخزَّن = سعر الشراء × الكفاءة − مقابل التصدير
+- المعيار الألماني للمنتج DIN VDE V 0126-95 لا يشمل الأجهزة المزودة بتخزين (DKE، 17 ديسمبر 2025)
+- تختلف إرشادات التسجيل بين Verbraucherzentrale وADAC؛ فتأكد من مشغّل الشبكة لديك
+- المنح المخصصة لتخزين الأجهزة القابلة للتوصيل بمقبس نادرة (ADAC، 2 ديسمبر 2026)؛ وبرنامج SolarPLUS في برلين يستثنيها (IBB، قُرئت في 23 ديسمبر 2026)
+- مثال على الاسترداد بافتراضات معلنة
+- السلامة ومكان التركيب: ما تقوله المصادر
+- البطارية ليست إلزامية: تعمل المجموعة دونها، والتخزين يغيّر فقط مصير الفائض.
+- في مثال PromptQuorum التوضيحي، قيمة الكيلوواط ساعة المخزَّن = سعر الشراء × كفاءة 85% − مقابل التصدير: 29.75 سنتًا عند سعر شراء 35 سنتًا ودون مقابل تصدير، وخسارة إذا كان المقابل بالسعر الكامل.
+- تذكر Verbraucherzentrale (24 يوليو 2026) نحو 500 إلى 1000 يورو إضافية للتخزين في محطة صغيرة؛ وتذكر Verbraucherzentrale Niedersachsen (1 يوليو 2026) من 200 إلى 400 يورو لكل كيلوواط ساعة من السعة.
+- المعيار الألماني للمنتج يستثني التخزين (DKE، 17 ديسمبر 2025)؛ وتقول أسئلة شائعة لفرقة إطفاء برلين عن بطاريات الليثيوم أيون في المساكن (يناير 2025) ألا تُشحن في مسارات الإخلاء وأن تُبعد عن الأشياء القابلة للاشتعال. وهي غير مكتوبة لتخزين الشرفات.
+- تختلف إرشادات التسجيل بين Verbraucherzentrale وADAC، ويبدأ سريان قانون EEG المعدَّل في معظمه في 1 يناير 2027 (Bundesrat): تأكد من مشغّل الشبكة قبل الشراء.
+- المنح المخصصة لتخزين الأجهزة القابلة للتوصيل بمقبس نادرة. لم تختبر PromptQuorum أي بطارية؛ وقُرئت كل المصادر في 23 ديسمبر 2026. هذه ليست نصيحة قانونية أو كهربائية.
+- **لا، لا تحتاج إلى بطارية — فالطاقة الشمسية للشرفة تغذّي توصيلات منزلك عبر المقبس، مع التخزين أو دونه.** تغيّر البطارية مصير الفائض فقط: أي ما تنتجه ألواحك فوق ما يستهلكه المنزل في تلك اللحظة.
+- دون تخزين، تذكر Bundesnetzagentur (قُرئت في 23 ديسمبر 2026) أن الحالة المعتادة بموجب القواعد الألمانية الخاصة هي قبول مشغّل الشبكة للفائض دون مقابل، ودون تعرفة تغذية. وتختلف القواعد في بلدان أخرى.
+- **الذي يحسم الأمر هو الفرق بين ما يكلّفك شراء كيلوواط ساعة وما يُحتسب لك عن تصدير واحد، بعد خسائر البطارية.** معادلة PromptQuorum التوضيحية: قيمة الكيلوواط ساعة المخزَّن = سعر الشراء × كفاءة الذهاب والإياب − مقابل التصدير.
+- الجدول مثال توضيحي بمدخلات مفترضة، وليس تعرفة ولا توقعًا. الافتراضات: سعر شراء 35 سنتًا لكل كيلوواط ساعة (يستخدم مثال ADAC وHTW برلين 35 سنتًا؛ وتذكر BDEW، صفحة بتاريخ 28 أكتوبر 2026، 37.3 سنتًا لكل كيلوواط ساعة متوسطًا لسعر الأسر الألمانية في 2026 حتى الآن) وكفاءة ذهاب وإياب 85%.
+- للقراء في الولايات المتحدة، تورد EIA (Electric Power Monthly، الجدول 5.6.A، نُشر في 22 ديسمبر 2026) متوسط سعر سكني قدره 18.64 سنتًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي)، من 12.78 سنتًا في يوتا إلى 49.68 سنتًا في هاواي. ويعتمد مقابل التصدير لديك على تعرفة شركة الكهرباء، فراجع فاتورتك قبل استخدام ال
+- 0 سنت (دون مقابل، الحالة الألمانية المعتادة)
+- 35 × 0.85 − 0 = 29.75 سنتًا
+- 17.5 سنتًا (نصف سعر الشراء)
+- 29.75 − 17.5 = 12.25 سنتًا
+- 35 سنتًا (سعر الشراء كاملًا)
+- 29.75 − 35 = −5.25 سنتًا (خسارة)
+- لا تُجدي بطارية الشرفة الشمسية إلا إذا كان سعر الشراء، بعد خسائر البطارية، أعلى من المقابل المدفوع عن الطاقة المصدَّرة.
+- إذا كنت تتقاضى ما يقارب السعر الكامل عن الطاقة الشمسية الفائضة، فالبطارية تحلّ مشكلة لا تعاني منها.
+- مثال على الاسترداد بافتراضات معلنة
+- **بالمدخلات المفترضة أدناه، تسترد بطارية بسعر 600 يورو كلفتها خلال نحو 3.7 إلى 11.2 سنة، بحسب عدد الدورات الكاملة في السنة أساسًا.** هذه حسابات PromptQuorum وليست نتيجة قياس. الافتراضات: السعر 600 يورو، 2 كيلوواط ساعة اسميًا و1.8 قابلة للاستخدام، كفاءة ذهاب وإياب 85%، سعر شراء 35 سنتًا لكل كيلوواط س
+- نادرًا ما تنتج مجموعة صغيرة فائضًا يكفي لملء بطارية كل يوم، وبخاصة في الشتاء، لذا فعدد الدورات هو أول مدخل ينبغي التحقق منه.
+- **تضع الأدلة المستقلة التخزين وحده عند نحو 200 إلى 400 يورو لكل كيلوواط ساعة من السعة، أي نحو 300 إلى 1000 يورو للوحدة.** تذكر Verbraucherzentrale Niedersachsen (صفحة بتاريخ 1 يوليو 2026) من 200 إلى 400 يورو لكل كيلوواط ساعة وتقول إن الطرازات البسيطة تبدأ دون 300 يورو. وتورد ADAC (2 ديسمبر 2026) وحد
+- تذكر ADAC (صفحة بتاريخ 2 ديسمبر 2026) أن عمر وحدة التخزين من 10 إلى 15 سنة، وتقول إن التخزين بالتيار المتردد يحتاج عادة أيضًا إلى عدّاد ذكي أو رأس قراءة بنحو 70 إلى 100 يورو.
+- مثال ADAC نفسه، المحسوب بمحاكي HTW برلين لنظام بقدرة 880 واط عند 35 سنتًا لكل كيلوواط ساعة على مدى 15 سنة، يضع سعر النظام عند 350 يورو دون تخزين و950 يورو مع تخزين بسعة 2000 واط ساعة. فترة الاسترداد نحو 4 سنوات دون تخزين و5 سنوات معه لأسرة من فرد واحد (1200 كيلوواط ساعة سنويًا)، ونحو 3 مقابل 4 سنوات
+- بخصوص الحجم، تنقل ADAC قاعدة تقريبية من HTW برلين: لا تزيد السعة القابلة للاستخدام على 1.5 كيلوواط ساعة لكل كيلوواط ذروة من الألواح، وعادة من 1 إلى 1.5 كيلوواط ساعة للوحين. وتقترح Verbraucherzentrale Niedersachsen نحو 1 كيلوواط ساعة من السعة لكل 1000 كيلوواط ساعة من الاستهلاك السنوي. وتقول Vattenfal
+- لا تستطيع البطارية خلق الطاقة: إنها تخزّن فقط ما تنتجه الألواح فوق ما يستهلكه المنزل في تلك اللحظة. في حساب لـHTW برلين تنقله Vattenfall (3500 كيلوواط ساعة سنويًا، ثلاثة ألواح بقدرة 450 واط باتجاه الجنوب)، ترتفع نسبة الاستفادة من الإنتاج الشمسي من 61% دون تخزين إلى 92% مع وحدة بسعة 2.5 كيلوواط ساعة.
+- اختبرت Stiftung Warentest (نُشر في 19 مارس 2026، العدد 4/26) خمس وحدات تخزين بسعة 1.92 إلى 2.69 كيلوواط ساعة بأسعار نحو 700 إلى 1000 يورو (Geizhals، فبراير 2026)، وتقول إن بعضها لا يقدّم الطاقة الموعودة. وفي صفحة Anker الألمانية (قُرئت في 23 ديسمبر 2026) يُدرج Solarbank 3 E2700 Pro بسعة 2.68 كيلوواط
+- السلامة ومكان التركيب: ما تقوله المصادر
+- **لم تجد PromptQuorum في الصفحات التي قرأتها في 23 ديسمبر 2026 رقمًا عن عدد مرات اشتعال بطاريات الشرفات، ولم تختبر أي بطارية.** وما تقوله المصادر مذكور أدناه.
+- تتناول الأسئلة الشائعة لفرقة إطفاء برلين (Berliner Feuerwehr) عن تخزين أنظمة البطاريات وشحنها في المباني السكنية (بتاريخ يناير 2025) بطاريات الليثيوم أيون عمومًا، بما فيها بطاريات الدراجات الكهربائية، وليست مكتوبة لتخزين الشرفات. وتذكر مخاطر الحريق والمخاطر الميكانيكية والمواد الخطرة والكهرباء والان
+- توصياتها: اتباع تعليمات الشركة المصنّعة، وعدم الشحن في مسارات الإخلاء كالممر، والإبقاء على مسافة 2.5 م على الأقل من الأشياء القابلة للاشتعال، والشحن فقط في غرف فيها أجهزة إنذار دخان، واستخدام شواحن معتمدة وبطاريات سليمة فقط، وحفظ البطاريات في غرف جافة جيدة التهوية بعيدًا عن الشمس المباشرة والبرد. وت
+- بخصوص المعايير، تقول DKE (صفحة بتاريخ 17 ديسمبر 2025) إن DIN VDE V 0126-95 لا تشمل الأجهزة القابلة للتوصيل بمقبس المزودة بتخزين، وإن اللجنة DKE/K 373 بدأت التخطيط لجزء آخر. وتقول Verbraucherzentrale (21 أكتوبر 2026) إنه لا يُذكر موعد لذلك؛ وتقول ADAC (2 ديسمبر 2026) إنه لا يوجد بعد معيار منتج خاص.
+- تفيد Stiftung Warentest بأن الماء دخل إلى المقابس المدمجة في أربع من الوحدات الخمس المختبَرة في اختبار المطر الغزير، وبأن ثلاثًا حصلت على تقدير عام «Mangelhaft» (غير كافٍ) بسبب التداخل الكهرومغناطيسي. ولا يذكر النص الظاهر أي نتائج عن الحريق أو ارتفاع الحرارة؛ والنتائج الكاملة مدفوعة ولم تقرأها Promp
+- تفيد pv magazine (18 سبتمبر 2026) بأن محكمتين إقليميتين في بوخوم وأوسنابروك منعتا تجارًا من بيع وحدات تخزين معينة قابلة للتوصيل بمقبس تصل أكثر من 960 واط من قدرة الألواح دون حماية من زيادة الحمل على الخط، ومن الترويج لها على أنها جاهزة للتشغيل الفوري. وتقول المدّعية، شركة Indielux، إن قرار بوخوم نها
+- بخصوص المكان، توصي Verbraucherzentrale Niedersachsen بموضع محمي جيد التهوية مثل المرآب أو غرفة الخدمات أو شرفة مسقوفة، وتقول إن الصقيع والتقلبات الحادة في الحرارة قد تسرّع شيخوخة الخلايا. وتقول ADAC إن صندوق البطارية يمكن أن يبقى في الخارج طوال العام إذا كان محميًا من الحر والبرد الشديدين وغير معرّض
+- **في ألمانيا، تختلف إرشادات تسجيل التخزين بين المصادر.** تذكر Bundesnetzagentur (قُرئت في 23 ديسمبر 2026) أن الأجهزة القابلة للتوصيل بمقبس ضمن حدود 800 فولت أمبير لقدرة العاكس و2000 واط للألواح تُسجَّل في Marktstammdatenregister فقط دون إخطار مشغّل الشبكة؛ ولا تذكر الصفحة التخزين. وتقول Verbraucherz
+- أقرّ Bundesrat (18 ديسمبر 2026) قانون EEG المعدَّل، ويقول إنه يبدأ سريانه في معظمه في 1 يناير 2027. ويعرّف نص اللجنة (Bundestag Drucksache 21/9691) الجهاز الشمسي القابل للتوصيل بمقبس بأنه يشمل، عند وجودها، وحدة تخزين تعمل خلف العاكس نفسه. لم تقرأ PromptQuorum القانون المنشور، ولا يزال معيار المنتج ي
+- في الولايات المتحدة، يشمل قانون ولاية مين (Title 35-A، §3475، قُرئ في 23 ديسمبر 2026) أنظمة الخلايا الكهروضوئية والبطاريات القابلة للتوصيل بمقبس بسعة تصدير 1200 واط أو أقل المدرجة أو المعتمدة وفق UL 3700 أو المهيّأة وفق National Electrical Code. ويجوز للعميل تركيب حتى 420 واط من قدرة العاكس مجتمعة ل
+- يعرّف قانون HB 340 المعتمد في ولاية يوتا (ساري منذ 7 مايو 2025) «portable solar generation device» بأنه جهاز كهروضوئي متنقل لا تزيد قدرته على 1200 واط؛ ولم تجد PromptQuorum في النص الذي قرأته أي ذكر للبطاريات أو التخزين. انظر [هل الطاقة الشمسية للشرفة قانونية في يوتا؟](/ar/prompt-bites/is-balcony-so
+- **المنح المخصصة لوحدة التخزين نفسها نادرة.** تقول ADAC إن بعض الولايات والبلديات تدفع من 50 إلى 500 يورو للطاقة الشمسية القابلة للتوصيل بمقبس بحسب الموقع وقدرة الألواح، وإن المنح الخاصة بالبطارية نفسها نادرة، وإن بعض البرامج يجب التقدم لها قبل الشراء. وتقول IBB إن برنامج SolarPLUS في برلين يستثني ال
+- في كوريا، يذكر تقرير إخباري (26 سبتمبر 2026) أن مدينة جيونجو تموّل 80% من تركيب بقيمة 1000000 وون لطاقة شمسية للشرفة بقدرة 500 واط، فتبقى على الأسرة 200000 وون؛ ولا يذكر التقرير البطاريات. وفي اليابان، تقول Selectra Japan (حُدّثت في 9 ديسمبر 2026) إن توصيل لوح بمقبس منزلي يحتاج إلى مرحّل للطاقة العك
+- **لا تحوّل البطارية الطاقة الشمسية للشرفة إلى مصدر لكامل المنزل: إنها تخزّن فائض مجموعة صغيرة وتنقله زمنيًا.** تقول Verbraucherzentrale (24 يوليو 2026) إن معظم وحدات التخزين يمكن أن تعمل مصدرًا للطوارئ عبر مقبس مخصص أثناء انقطاع الكهرباء، لا لكامل المنزل، مع إعادة شحنها من الألواح.
+- وهي تضيف خطوات أيضًا: منتج ثانٍ يجب تسجيله وتركيبه وإبقاؤه ضمن نطاق حرارته، وفي ألمانيا إرشادات عن مسار التسجيل تختلف بحسب المصدر.
+- هذه نظرة عامة وليست نصيحة قانونية أو كهربائية — تأكد من القواعد المنطبقة عليك لدى مشغّل الشبكة أو مالك العقار أو مختص مؤهل.
+- راجع قواعد بلدك للأنظمة المزودة بتخزين قبل الشراء: فمعيار المنتج ومسار التسجيل والمنح قد تختلف عن مجموعة ألواح فقط.
+- هل يعمل نظام الطاقة الشمسية للشرفة لدي دون بطارية؟
+- نعم. تعمل الألواح والعاكس الصغير دون تخزين؛ والبطارية تغيّر فقط مصير الفائض فوق ما يستهلكه المنزل في تلك اللحظة. لم تختبر PromptQuorum أي بطارية.
+- ماذا يحدث للطاقة الزائدة إن لم تكن لدي بطارية؟
+- تتدفق إلى الشبكة. تذكر Bundesnetzagentur (قُرئت في 23 ديسمبر 2026) أن الحالة المعتادة بموجب القواعد الألمانية الخاصة هي القبول دون مقابل ودون تعرفة تغذية؛ وفي أماكن أخرى يعتمد المقابل على تعرفة شركة الكهرباء.
+- كيف أعرف إن كانت البطارية مجدية لي؟
+- قارن سعر الشراء لديك، بعد خسائر البطارية، بمقابل التصدير؛ وفي مثال PromptQuorum التوضيحي قيمة الكيلوواط ساعة المخزَّن = سعر الشراء × 85% − مقابل التصدير. ثم تحقق من عدد الدورات الكاملة التي يملؤها فائضك سنويًا، لأنه يحدد فترة الاسترداد.
+- كم تكلّف بطارية الطاقة الشمسية للشرفة؟
+- تذكر Verbraucherzentrale Niedersachsen (1 يوليو 2026) من 200 إلى 400 يورو لكل كيلوواط ساعة من السعة، وADAC (2 ديسمبر 2026) نحو 300 إلى 1000 يورو للتخزين وحده، في ألمانيا. الأسعار تتغير بسرعة، فراجع العروض الحالية.
+- ما حجم البطارية الذي أحتاجه؟
+- تنقل ADAC قاعدة من HTW برلين: لا تزيد السعة القابلة للاستخدام على 1.5 كيلوواط ساعة لكل كيلوواط ذروة من الألواح، وتقترح Verbraucherzentrale Niedersachsen نحو 1 كيلوواط ساعة لكل 1000 كيلوواط ساعة من الاستهلاك السنوي. والوحدة الأكبر من فائضك المعتاد تبقى فارغة جزئيًا.
+- هل بطارية الطاقة الشمسية للشرفة آمنة؟
+- لم تختبر PromptQuorum أي بطارية ولم تجد رقمًا لتكرار الحرائق في الصفحات التي قرأتها. تقول أسئلة شائعة لفرقة إطفاء برلين عن بطاريات الليثيوم أيون في المساكن (يناير 2025) ألا تُشحن في مسارات الإخلاء وأن تُبعد عن الأشياء القابلة للاشتعال؛ وتقول DKE إن معيار المنتج الألماني لا يشمل التخزين.
+- هل تغيّر البطارية التسجيل في ألمانيا؟
+- تختلف المصادر. تقول Verbraucherzentrale (21 أكتوبر 2026) إن التخزين يجب إبلاغ مشغّل الشبكة به أيضًا؛ وتقول ADAC (2 ديسمبر 2026) إنه لا يلزم تسجيل منفصل لدى مشغّل الشبكة، لكن كثيرًا من المشغّلين يفحصون التخزين المقترن بالتيار المتردد. ويُسجَّل التخزين أيضًا في Marktstammdatenregister. تأكد من مشغّل ا
+- هل توجد منحة لبطارية الطاقة الشمسية للشرفة؟
+- نادرًا. تقول ADAC إن المنح الخاصة بالبطارية نفسها نادرة، وتقول IBB إن SolarPLUS في برلين يستثني التخزين للأجهزة القابلة للتوصيل بمقبس. وفي الولايات المتحدة تقول IRS إن Residential Clean Energy Credit غير متاح للممتلكات التي دخلت الخدمة بعد 31 ديسمبر 2025.
+- هل تستطيع البطارية تزويد منزلي بالكهرباء أثناء الانقطاع؟
+- ليس كامل المنزل. تقول Verbraucherzentrale (24 يوليو 2026) إن معظم وحدات التخزين يمكنها تغذية مقبس طوارئ مخصص أثناء الانقطاع مع إعادة شحنها من الألواح.
+- هل البطارية خيار جيد كأول عملية شراء للطاقة الشمسية للشرفة؟
+- في مثال ADAC كانت فترة الاسترداد أقصر دون تخزين (نحو 4 سنوات مقابل 5 لأسرة من فرد واحد)، لذا فقياس فائضك قبل الشراء ترتيب حذر. هذه قراءة PromptQuorum وليست قولًا لمصدر.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — جهة لحماية المستهلك، صفحة بتاريخ 1 يوليو 2026: 200 إلى 400 يورو لكل كيلوواط
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — جهة لحماية المستهلك، صفحة بتاريخ 24 يوليو 2026: تكلفة إضافية 500 إلى 1000 يورو، إبلاغ المشغّل، مقبس الطوارئ
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — جهة لحماية المستهلك، صفحة بتاريخ 21 أكتوبر 2026: معيار المنتج وتسجيل التخزين
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — نادي سيارات، صفحة بتاريخ 2 ديسمبر 2026: الأسعار، تحديد الحجم، مثال الاسترداد، المنح
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — الجهة التنظيمية: التسجيل والحدود والقبول دون مقابل في الحالة المعتادة؛ دون ذكر للتخزين
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — هيئة معايير، صفحة بتاريخ 17 ديسمبر 2025: المعيار يستثني التخزين
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — جلسة 18 ديسمبر 2026: أُقرّ القانون، ويسري في معظمه من 1 يناير 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — نص اللجنة: الجهاز الشمسي القابل للتوصيل بمقبس يشمل تخزينًا خلف العاكس نفسه (ملف PDF بالألمانية)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — نُشر في 19 مارس 2026: اختبار خمس وحدات؛ ملخص ظاهر فقط، والتفاصيل مدفوعة
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — تقرير 18 سبتمبر 2026 ينقل رواية المدّعية عن قرارين قضائيين
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — فرقة إطفاء، يناير 2025: بطاريات الليثيوم أيون في المساكن، إرشادات عامة (ملف PDF بالألمانية)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — مورّد طاقة: مثال HTW برلين بأرقام نسبة الاستفادة
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — اتحاد قطاعي، صفحة بتاريخ 28 أكتوبر 2026: متوسط سعر الأسر 37.3 سنتًا لكل كيلوواط ساعة
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — أسعار الكهرباء السكنية في الولايات المتحدة، نُشرت في 22 ديسمبر 2026 (بالإنجليزية)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Germany)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — صفحة الشركة المصنّعة: السعة، نوع الخلايا، فئة IP، الضمان، ادعاءات السلامة
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — بنك برلين للتنمية: تخزين الطاقة الشمسية القابلة للتوصيل بمقبس مستثنى
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — برلين: لا طلبات جديدة لمنح الطاقة الشمسية القابلة للتوصيل بمقبس
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — مصلحة الضرائب الأمريكية، حُدّثت في 23 نوفمبر 2026: انتهاء الائتمان للممتلكات التي دخلت الخدمة بعد 2025 (بالإنجليزية)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — أنظمة كهروضوئية وبطاريات قابلة للتوصيل بمقبس حتى 1200 واط (بالإنجليزية)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — أجهزة شمسية محمولة حتى 1200 واط (بالإنجليزية)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — تقرير إخباري بتاريخ 26 سبتمبر 2026 (بالكورية): دعم 80%، 500 واط لكل أسرة
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — حُدّثت في 9 ديسمبر 2026 (باليابانية): خطوات الربط بالشبكة ومسار محطة الطاقة المحمولة
+- [بطاريات الشرفة الشمسية: هل يصبح التخزين معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027) — قواعد التخزين الألمانية وأسعار الدخول وأدلة المراجحة التعرفية لتوازنها مع إطار القرار هذا
+- [مقارنة بطاريات الشرفة الشمسية](/ar/balcony-solar/best-balcony-solar-batteries-2026) — الأسعار والمواصفات التي تذكرها الشركات لأربع عائلات من البطاريات
+- [الطاقة الشمسية للشرفة: تحديد الحجم والإنتاج والاسترداد](/ar/balcony-solar/balcony-solar-sizing-yield-payback) — كيف تحدد حجم المجموعة التي تغذّي البطارية
+- [Balkonkraftwerk: قواعد ألمانيا للطاقة الشمسية للشرفة](/ar/balcony-solar/balkonkraftwerk-germany-rules) — التسجيل والحدود للأنظمة دون تخزين
+- [أفضل عتاد لمنزل ذكي محلي](/ar/smart-home/best-hardware-for-local-smart-home) — Pi مقابل حاسوب مصغّر وNAS وخادم: البطارية جزءًا من بنيتك المنزلية المحلية
+- [تحويل منزلك إلى شبكة طاقة صغيرة](/ar/smart-home/home-as-energy-microgrid) — عبر المجموعات: كيف تندرج بطارية الشرفة الشمسية في تخطيط الطاقة الاحتياطية وأولويات الدارات
+- [إدارة الطاقة المحلية في المنزل الذكي](/ar/smart-home/local-smart-home-energy-management) — عبر المجموعات: أتمتة نقل الأحمال التي تستخدم الطاقة المخزَّنة في هذه البطارية
+- بطارية الطاقة الشمسية للشرفة اختيارية. التكلفة والسعة والسلامة والتسجيل كما تذكرها جهات ألمانية لحماية المستهلك، مع مثال استرداد. دون اختبار.
+- مشترو الطاقة الشمسية للشرفة الذين يقررون هل يضيفون بطارية
+- بطارية الطاقة الشمسية للشرفة
+- バルコニーソーラーのバッテリーは必要？費用・安全・規則
+- バルコニーソーラーでバッテリーは必須ではなく、元が取れるかどうかは自分で確かめられる数字で決まります。このページは、ドイツの消費者団体、消防、規格団体、裁判の報道が蓄電の費用・安全性・規則について述べている内容を、いずれも2026年12月23日に読み取った時点でまとめたものです。PromptQuorumはバッテリーを試験していません。
+- バルコニーソーラーのバッテリーは任意です。ドイツの消費者団体などが述べる費用・容量・安全・登録と、元が取れるかの試算例をまとめました。試験はしていません。
+- バッテリーを追加するか迷っているバルコニーソーラーの購入者
+- **いいえ、バルコニーソーラーはバッテリーなしでも動きます。** ドイツのVerbraucherzentrale（2026年7月24日付のページ、2026年12月23日に読み取った）は、蓄電を足すと約500〜1,000ユーロ高くなるとしています。元が取れるかは電気料金と売電の単価次第です。PromptQuorumはバッテリーを試験していません。
+- いいえ。バルコニーソーラーはバッテリーなしで動き、蓄電は余った電力の行き先を変えるだけです。Verbraucherzentrale（2026年7月24日付のページ、2026年12月23日に読み取った）は、小型システムに蓄電を足すと約500〜1,000ユーロ高くなるとしています。元が取れるかは購入単価と売電単価次第です。PromptQuorumはバッテリーを試験していません。
+- バッテリーは任意です。なければ余剰は系統へ流れ、ドイツの特例では標準的な場合は無償です（Bundesnetzagentur、2026年12月23日に読み取った）
+- 前提を示した試算：蓄えた1kWhの価値は、購入単価 × 効率 − 売電単価です
+- ドイツの製品規格DIN VDE V 0126-95は蓄電付き機器を対象にしていません（DKE、2025年12月17日）
+- 登録の案内はVerbraucherzentrale とADACで異なります。系統事業者に確認してください
+- プラグイン機器の蓄電への補助金はまれです（ADAC、2026年12月2日）。ベルリンのSolarPLUSは対象外です（IBB、2026年12月23日に読み取った）
+- バッテリーは必須ではありません。キットはなくても動き、蓄電は余剰電力の行き先を変えるだけです。
+- PromptQuorumの試算では、蓄えた1kWhの価値は購入単価 × 効率85% − 売電単価です。購入35セントで売電が無償なら29.75セント、売電が満額なら損失になります。
+- Verbraucherzentrale（2026年7月24日）は小型システムの蓄電で約500〜1,000ユーロ増としています。Verbraucherzentrale Niedersachsen（2026年7月1日）は容量1kWhあたり200〜400ユーロとしています。
+- ドイツの製品規格は蓄電を対象外としています（DKE、2025年12月17日）。ベルリン消防の住宅用リチウムイオン電池のFAQ（2025年1月）は、避難経路での充電を避け、可燃物から離すよう述べていますが、バルコニー用蓄電を想定した文書ではありません。
+- 登録の案内はVerbraucherzentrale とADACで異なり、改正EEGは主に2027年1月1日に施行されます（Bundesrat）。購入前に系統事業者へ確認してください。
+- プラグイン機器の蓄電への補助金はまれです。PromptQuorumはバッテリーを試験しておらず、出典はすべて2026年12月23日に読み取りました。法律や電気工事の助言ではありません。
+- **バッテリーは不要です。バルコニーソーラーは、蓄電の有無にかかわらずコンセント経由で家の配線に電気を送ります。** バッテリーが変えるのは余剰電力の行き先だけです。余剰とは、その時点で家が使う量を超えてパネルが作る電力のことです。
+- 蓄電がない場合、Bundesnetzagentur（2026年12月23日に読み取った）によれば、ドイツの特例の標準的な場合は系統事業者が余剰を無償で受け入れ、固定価格買取はありません。ほかの国の規則は異なります。
+- **決め手は、買う電気の1kWhの値段と、売る電気の1kWhで得られる額との差です。バッテリーの損失を引いたあとで比べます。** PromptQuorumの試算式：蓄えた1kWhの価値 = 購入単価 × 往復効率 − 売電単価。
+- 表は仮定の数字による試算で、料金表でも予測でもありません。仮定は購入単価35セント/kWh（ADACとHTWベルリンの例も35セント。BDEW、2026年10月28日付のページは、2026年ここまでのドイツ家庭の平均を37.3セント/kWhとしています）と、往復効率85%です。
+- 米国の読者向けに、EIA（Electric Power Monthly、表5.6.A、2026年12月22日公表）は2026年10月の住宅用平均を1kWhあたり18.64セント（速報）とし、ユタ州の12.78セントからハワイ州の49.68セントまでの幅があります。売電単価は電力会社の料金によるため、式を使う前に請求書を確認してください。
+- 29.75 − 35 = −5.25セント（損失）
+- バルコニーソーラーのバッテリーが元を取れるのは、損失を引いた購入単価が売電で得られる額より高い場合だけです。
+- 余った電気をほぼ満額で買い取ってもらえるなら、バッテリーは必要のない問題を解くことになります。
+- **下の仮定では、600ユーロのバッテリーの回収は約3.7〜11.2年で、主に年間の満充放電の回数で決まります。** これはPromptQuorumの計算であり、実測ではありません。仮定：価格600ユーロ、定格2kWh（使用可能1.8kWh）、往復効率85%、購入単価35セント/kWh、余剰は無償で系統へ、設置費用なし、容量低下なし。
+- 小型キットでは毎日バッテリーを満たせるほど余剰が出ることはまれで、冬はなおさらです。そのため充放電回数が最初に確認すべき入力です。
+- **独立した解説では、蓄電だけで容量1kWhあたり約200〜400ユーロ、1台あたり約300〜1,000ユーロとされています。** Verbraucherzentrale Niedersachsen（2026年7月1日付のページ）は1kWhあたり200〜400ユーロとし、簡易モデルは300ユーロ未満から始まるとしています。ADAC（2026年12月2日）は、直流側の後付け機種（0.96〜2.24kWh）を約300〜750ユーロ、一体型のコンパクト機種（1.024〜2.7kWh）を約350〜1,000ユーロ、交流側の後付け機種（1.6〜2.4kWh）を約450〜750ユーロとしています。価格は変
+- ADAC（2026年12月2日付のページ）は蓄電機器の寿命を10〜15年とし、交流側の蓄電にはスマートメーターまたは読み取りヘッド（約70〜100ユーロ）も通常は必要だとしています。
+- ADAC自身の例は、HTWベルリンのシミュレーターで880Wのシステムを35セント/kWh、15年間で計算したもので、システム価格は蓄電なしで350ユーロ、2,000Whの蓄電ありで950ユーロです。回収は1人世帯（年1,200kWh）で蓄電なしが約4年、ありが約5年、3人世帯（年2,400kWh）で約3年対約4年です。
+- 容量については、ADACがHTWベルリンの目安として、モジュール1kWpあたり使用可能容量1.5kWh以下（モジュール2枚なら通常1〜1.5kWh）を挙げています。Verbraucherzentrale Niedersachsenは年間消費1,000kWhあたり約1kWhを勧めています。Vattenfall（2026年12月23日に読み取った）は、2.5kWhの機器を800Wで満たすには1日に3時間強の日照が必要で、これより大きい機器は利用率がわずかに上がるだけで満充電の頻度が下がるとしています。
+- バッテリーはエネルギーを作れません。パネルがその時点で家の使用量を超えて作った分だけを蓄えます。Vattenfallが引用するHTWベルリンの計算（年3,500kWh、450Wのモジュール3枚を南向き）では、太陽光発電の利用率が蓄電なしの61%から、2.5kWhの機器ありで92%に上がります。
+- Stiftung Warentest（2026年3月19日公表、4/26号）は、1.92〜2.69kWhの蓄電機器5台（約700〜1,000ユーロ、Geizhals、2026年2月）を試験し、約束どおりの電力量を出せない機器があるとしています。Ankerのドイツ語ページ（2026年12月23日に読み取った）には、Solarbank 3 E2700 Proが2.68kWh、リン酸鉄リチウムのセル、IP65、10年保証と記載されています。これはメーカーの主張です。
+- **2026年12月23日に読み取ったページには、バルコニー用バッテリーの発火頻度を示す数字はありませんでした。PromptQuorumはバッテリーを試験していません。** 資料が述べている内容は以下のとおりです。
+- ベルリン消防（Berliner Feuerwehr）の、住宅建物での蓄電池システムの保管と充電に関するFAQ（2025年1月付）は、電動自転車を含むリチウムイオン電池全般を扱っており、バルコニー用蓄電を想定したものではありません。火災、機械的、有害物質、電気、爆発の危険を挙げ、完全に燃え尽きていない電池は再び発火することがあると述べています。
+- 推奨事項：メーカーの指示に従う、廊下などの避難経路で充電しない、可燃物から2.5m以上離す、煙感知器のある部屋でのみ充電する、承認された充電器と損傷のない電池だけを使う、乾燥して換気された部屋で直射日光や寒さを避けて保管する。VdS 3103とDGUV Information 205-041（2024年）を参照先としています。
+- 規格について、DKE（2025年12月17日付のページ）は、DIN VDE V 0126-95は蓄電付きのプラグイン機器を対象にせず、委員会DKE/K 373が別の部の計画を始めたと述べています。Verbraucherzentrale（2026年10月21日）はその時期は示されていないとし、ADAC（2026年12月2日）は独自の製品規格はまだないとしています。
+- Stiftung Warentestは、試験した5台のうち4台で、豪雨試験中に内蔵コンセントへ水が入ったこと、3台が電磁妨害を理由に総合「Mangelhaft」（不十分）になったことを報じています。見える範囲の本文には火災や過熱の所見はありません。詳細な結果は有料で、PromptQuorumは読んでいません。
+- pv magazine（2026年9月18日）は、ボーフム地方裁判所とオスナブリュック地方裁判所が、線路過負荷保護なしで960W超のモジュール出力を接続する特定のプラグイン蓄電機器の販売と、プラグアンドプレイとしての宣伝を業者に禁じたと報じています。原告のIndielux社はボーフムの決定は確定したと述べています。PromptQuorumは決定文を読んでおらず、この記事は原告の説明を伝えるものです。
+- 設置場所について、Verbraucherzentrale Niedersachsenは、ガレージ、家事室、屋根のあるバルコニーなど、保護され換気された場所を勧め、凍結や大きな温度変化がセルの劣化を早めうると述べています。ADACは、極端な暑さや寒さから守られ、雨・ひょう・雪が直接当たらなければ、バッテリーボックスは一年中屋外に置けるとしています。Ankerのページは、IEC 60730の認証を受けたバッテリー管理システムと防爆弁を記載していますが、PromptQuorumはこれらの主張を検証していません。
+- **ドイツでは、蓄電の登録に関する案内が資料によって異なります。** Bundesnetzagentur（2026年12月23日に読み取った）は、インバーター出力800VA、モジュール2,000Wの上限内のプラグイン機器はMarktstammdatenregisterへの登録のみで系統事業者への届出は不要としており、このページに蓄電への言及はありません。Verbraucherzentrale（2026年10月21日）は、蓄電は引き続き系統事業者へ届け出る必要があるとしています。ADAC（2026年12月2日）は、2024年5月以降は系統事業者への別途登録は不要だが、多くの事業者が交流側結合の蓄
+- Bundesrat（2026年12月18日）は改正EEGを通し、主に2027年1月1日に施行されると述べています。委員会文書（Bundestag Drucksache 21/9691）は、プラグインソーラー機器に、ある場合は同じインバーターの後ろで動く蓄電機器を含めると定義しています。PromptQuorumは公布された法律を読んでおらず、製品規格は引き続き蓄電を対象外としています。[バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027)も参照してください。
+- 米国では、メイン州の法律（Title 35-A、§3475、2026年12月23日に読み取った）が、輸出容量1,200ワット以下で、UL 3700の掲載・認証を受けたか、National Electrical Codeに従って構成されたプラグイン太陽光およびプラグインバッテリーのシステムを対象としています。供給先1か所あたりインバーター合計420Wまでは顧客が自分で設置でき、それを超えて1,200Wまでは、免許を持つ電気工事士、専用の単一コンセント回路、30日以内の電力会社への通知が必要です。[メイン州でバルコニーソーラーは合法か？](/ja/prompt-bites/is-balcony-s
+- ユタ州の成立版HB 340（2025年5月7日施行）は、「portable solar generation device」を1,200ワット以下の移動可能な太陽光発電装置と定義しています。PromptQuorumが読んだ本文には、バッテリーや蓄電への言及はありませんでした。[ユタ州でバルコニーソーラーは合法か？](/ja/prompt-bites/is-balcony-solar-legal-utah)を参照してください。
+- **蓄電機器そのものへの補助金はまれです。** ADACは、州や自治体によっては設置場所とモジュール出力に応じてプラグインソーラーに50〜500ユーロを支給するが、バッテリー自体への補助金はまれで、購入前の申請が必要なプログラムもあるとしています。IBBは、ベルリンのSolarPLUSがプラグイン機器の蓄電を対象外とし、プラグインソーラーの新規申請を受け付けていないと述べています。米国では、IRS（2026年11月23日更新のページ）が、Residential Clean Energy Creditは2025年12月31日より後に使用開始した設備には使えないとしています。
+- 韓国では、報道（2026年9月26日）が、全州市が500Wのベランダ太陽光の設置費100万ウォンの80%を補助し、世帯の負担は20万ウォンになると伝えていますが、バッテリーには触れていません。日本では、Selectra Japan（2026年12月9日更新）が、パネルを家庭のコンセントにつなぐには逆電力継電器、電気工事士、系統連系の申請が必要で、家の配線につながないポータブル電源を充電するだけなら申請は不要としています。パネルとポータブル電源の合計を約5万〜15万円と見積もり、回収はポータブル電源の充放電寿命とほぼ同じとしています。
+- **バッテリーを付けても、バルコニーソーラーが家全体の電源になるわけではありません。小型キットの余剰を蓄えて時間をずらすだけです。** Verbraucherzentrale（2026年7月24日）は、停電時に専用コンセント経由で非常用電源として使える蓄電機器が多いが、家全体は賄えず、モジュールから再充電されると述べています。
+- 手順も増えます。登録し、取り付け、温度範囲内に保つ必要がある第2の製品が加わり、ドイツでは登録ルートの案内が資料によって異なります。
+- これは一般的な概説であり、法律や電気工事の助言ではありません。適用される規則は、系統事業者、家主、有資格の専門家に確認してください。
+- 購入前に、蓄電付きシステムに対するお住まいの国の規則を確認してください。製品規格、登録ルート、補助金はパネルだけのキットと異なる場合があります。
+- バッテリーなしでもバルコニーソーラーは動きますか？
+- はい。パネルとマイクロインバーターは蓄電なしで動きます。バッテリーが変えるのは、その時点で家が使う量を超えた余剰電力の行き先だけです。PromptQuorumはバッテリーを試験していません。
+- バッテリーがない場合、余った電力はどうなりますか？
+- 系統へ流れます。Bundesnetzagentur（2026年12月23日に読み取った）は、ドイツの特例の標準的な場合は固定価格買取のない無償の受け入れだとしています。ほかの国では、売電の扱いは電力会社の料金次第です。
+- バッテリーが自分に合うかどうかは、どう判断しますか？
+- バッテリーの損失を引いた購入単価を、売電単価と比べます。PromptQuorumの試算では、蓄えた1kWhの価値は購入単価 × 85% − 売電単価です。そのうえで、余剰が年に何回満充放電を満たせるかを確認してください。回収年数はそれで決まります。
+- Verbraucherzentrale Niedersachsen（2026年7月1日）は容量1kWhあたり200〜400ユーロ、ADAC（2026年12月2日）は蓄電だけで約300〜1,000ユーロとしています（ドイツ）。価格は変わりやすいので、最新の提示を確認してください。
+- ADACはHTWベルリンの目安として、モジュール1kWpあたり使用可能容量1.5kWh以下を挙げ、Verbraucherzentrale Niedersachsenは年間消費1,000kWhあたり約1kWhを勧めています。普段の余剰より大きい機器は、一部が空のままになります。
+- PromptQuorumはバッテリーを試験しておらず、読んだページに発火頻度の数字はありませんでした。ベルリン消防の住宅用リチウムイオン電池のFAQ（2025年1月）は、避難経路での充電を避け、可燃物から離すよう述べています。DKEは、ドイツの製品規格は蓄電を対象にしていないとしています。
+- バッテリーを付けるとドイツでの登録は変わりますか？
+- 資料により異なります。Verbraucherzentrale（2026年10月21日）は、蓄電も系統事業者へ届け出る必要があるとしています。ADAC（2026年12月2日）は、系統事業者への別途登録は不要だが、多くの事業者が交流側結合の蓄電を確認するとしています。蓄電はMarktstammdatenregisterにも登録されます。系統事業者に確認してください。
+- バルコニーソーラー用バッテリーに補助金はありますか？
+- まれです。ADACはバッテリー自体への補助金はまれだとし、IBBはベルリンのSolarPLUSがプラグイン機器の蓄電を対象外としていると述べています。米国では、IRSが、Residential Clean Energy Creditは2025年12月31日より後に使用開始した設備には使えないとしています。
+- 家全体はできません。Verbraucherzentrale（2026年7月24日）は、蓄電機器の多くは停電中、モジュールから再充電しながら専用の非常用コンセントに給電できるとしています。
+- バルコニーソーラーの最初の購入としてバッテリーは適していますか？
+- ADACの例では、回収は蓄電なしのほうが短くなりました（1人世帯で約4年対約5年）。そのため、購入前に自分の余剰を測るのは慎重な順序です。これはPromptQuorumの読み方であり、資料の記述ではありません。
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — 消費者団体、2026年7月1日付：1kWhあたり200〜400ユーロ、容量の幅、設置場所、MaStR
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — 消費者団体、2026年7月24日付：追加費用500〜1,000ユーロ、事業者への届出、非常用コンセント
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — 消費者団体、2026年10月21日付：製品規格と蓄電の登録
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — 自動車クラブ、2026年12月2日付：価格、容量の目安、回収の例、補助金
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — 規制当局：登録、上限、標準的な場合の無償受け入れ。蓄電への言及なし
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — 規格団体、2025年12月17日付：規格は蓄電を対象外とする
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — 2026年12月18日の会議：法律が通過、主に2027年1月1日施行
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — 委員会文書：プラグインソーラー機器は同じインバーターの後ろの蓄電を含む（ドイツ語のPDF）
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — 2026年3月19日公表：5台を試験。見える範囲は要約のみ、詳細は有料
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — 2026年9月18日の記事：2件の裁判所決定についての原告の説明
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — 消防、2025年1月付：住宅のリチウムイオン電池、一般的な注意（ドイツ語のPDF）
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — エネルギー供給会社：利用率を示したHTWベルリンの例
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — 業界団体、2026年10月28日付：家庭の平均37.3セント/kWh
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 米国の住宅用電気料金、2026年12月22日公表（英語）
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Germany)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — メーカーのページ：容量、セルの種類、IP等級、保証、安全性の主張
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — ベルリン投資銀行：プラグインソーラーの蓄電は対象外
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — ベルリン：プラグインソーラー補助金の新規申請なし
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — 米国国税庁、2026年11月23日更新：2025年より後に使用開始した設備は対象外（英語）
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — 1,200Wまでのプラグイン太陽光およびバッテリーのシステム（英語）
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 1,200Wまでの可搬型太陽光発電装置（英語）
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026年9月26日の報道（韓国語）：80%補助、1世帯500W
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 2026年12月9日更新：系統連系の手順とポータブル電源の経路
+- [バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027) — ドイツの蓄電規則、エントリー価格、料金差益の根拠。この判断の枠組みと併せて検討できます
+- [バルコニーソーラー用バッテリー比較](/ja/balcony-solar/best-balcony-solar-batteries-2026) — 4つのバッテリー系統についてメーカーが示す価格と仕様
+- [バルコニーソーラーの容量・発電量・回収](/ja/balcony-solar/balcony-solar-sizing-yield-payback) — バッテリーに電気を送るキットの容量の決め方
+- [Balkonkraftwerk：ドイツのバルコニーソーラー規則](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 蓄電なしのシステムの登録と上限
+- [ローカルスマートホームに最適なハードウェア](/ja/smart-home/best-hardware-for-local-smart-home) — Pi、ミニPC、NAS、サーバーの比較：ローカルな家庭インフラの一部としてのバッテリー
+- [家をエネルギーのマイクログリッドにする](/ja/smart-home/home-as-energy-microgrid) — クラスター横断：バルコニーソーラーのバッテリーが家全体のバックアップと回路優先度の計画にどう収まるか
+- [ローカルスマートホームのエネルギー管理](/ja/smart-home/local-smart-home-energy-management) — クラスター横断：このバッテリーの蓄電を使う負荷シフトの自動化
+- バルコニーソーラーのバッテリーは任意です。ドイツの消費者団体などが述べる費用・容量・安全・登録と、元が取れるかの試算例をまとめました。試験はしていません。
+- バッテリーを追加するか迷っているバルコニーソーラーの購入者
+- 阳台光伏需要电池吗？成本、安全、登记规则与回本估算对照
+- 阳台光伏并不一定要配电池，是否划算取决于你可以自己核对的数字。本页汇总了德国消费者机构、消防部门、标准组织和法院报道对储能成本、安全和规则的说法，均于2026年12月23日读取。PromptQuorum没有测试任何电池。
+- 阳台光伏的电池是可选的。汇总德国消费者机构、消防和标准组织对成本、容量、安全与登记的说法，并附回本估算示例。PromptQuorum未做实测。
+- **不需要，阳台光伏没有电池也能工作。** 德国Verbraucherzentrale（2026年7月24日页面，读取于2026年12月23日）称，加装储能大约多花500至1000欧元；是否划算取决于你的电价和上网电量的结算价。PromptQuorum没有测试任何电池。
+- 不需要。阳台光伏没有电池也能工作，储能只改变多余电力的去向。Verbraucherzentrale（2026年7月24日页面，读取于2026年12月23日）称，小型系统加装储能大约多花500至1000欧元。是否划算取决于购电价和上网结算价。PromptQuorum没有测试任何电池。
+- 电池是可选的；没有电池时，多余电力流入电网，按德国特殊规则的标准情形不付费（Bundesnetzagentur，读取于2026年12月23日）
+- 带明确假设的示例：存下的1千瓦时价值 = 购电价 × 效率 − 上网结算价
+- 德国产品标准DIN VDE V 0126-95不涵盖带储能的设备（DKE，2025年12月17日）
+- 登记指引在Verbraucherzentrale与ADAC之间不一致；请向电网运营商确认
+- 插电式设备的储能补贴很少见（ADAC，2026年12月2日）；柏林的SolarPLUS不包含储能（IBB，读取于2026年12月23日）
+- 电池不是必需的：套装没有电池也能工作，储能只改变多余电力的去向。
+- 在PromptQuorum的示例中，存下的1千瓦时价值 = 购电价 × 85%效率 − 上网结算价：购电价35欧分、不付费时为29.75欧分；若上网按全价结算则是亏损。
+- Verbraucherzentrale（2026年7月24日）称小型系统加装储能约多花500至1000欧元；Verbraucherzentrale Niedersachsen（2026年7月1日）称每千瓦时容量200至400欧元。
+- 德国产品标准不涵盖储能（DKE，2025年12月17日）；柏林消防关于住宅锂离子电池的常见问题（2025年1月）称不要在逃生通道充电，并远离可燃物。该文件并非专为阳台储能而写。
+- 登记指引在Verbraucherzentrale与ADAC之间不一致，修订后的EEG大部分于2027年1月1日生效（Bundesrat）：购买前请向电网运营商确认。
+- 插电式设备的储能补贴很少见。PromptQuorum没有测试任何电池；所有来源均读取于2026年12月23日。本页不构成法律或电气方面的建议。
+- **不需要电池：阳台光伏通过插头向你家的线路供电，有无储能都一样。** 电池只改变多余电力的去向，也就是光伏板在家里当时用电量之外多发出的那部分。
+- 没有储能时，Bundesnetzagentur（读取于2026年12月23日）称，按德国特殊规则的标准情形，电网运营商无偿接收多余电力，没有上网电价补贴。其他国家的规则不同。
+- **起决定作用的是：你买入一千瓦时电的成本，与上网一千瓦时电获得的结算价之间的差距，且要先扣除电池损耗。** PromptQuorum的示例公式：存下的1千瓦时价值 = 购电价 × 往返效率 − 上网结算价。
+- 下表是用假设数字做的示例，不是电价表，也不是预测。假设：购电价35欧分/千瓦时（ADAC与柏林应用技术大学HTW的示例用35欧分；BDEW 2026年10月28日页面称2026年至今德国家庭平均价为37.3欧分/千瓦时），往返效率85%。
+- 对美国读者：EIA（Electric Power Monthly，表5.6.A，2026年12月22日发布）列出2026年10月住宅平均电价为每千瓦时18.64美分（初步数据），犹他州12.78美分，夏威夷49.68美分。你的上网结算价取决于供电公司的电价方案，使用公式前请先查看账单。
+- 只有在扣除电池损耗后的购电价高于上网结算价时，阳台光伏电池才可能回本。
+- 如果多余的光伏电几乎按全价结算，电池解决的就是你并不存在的问题。
+- **按下面的假设，一块600欧元的电池大约在3.7至11.2年回本，主要取决于每年完整循环的次数。** 这是PromptQuorum的算术，不是实测结果。假设：价格600欧元，标称2千瓦时、可用1.8千瓦时，往返效率85%，购电价35欧分/千瓦时，多余电力无偿上网，无安装费用，容量无衰减。
+- 小型套装很少有足够的余电每天充满电池，冬天尤其如此，所以循环次数是第一个要核对的输入值。
+- **独立的指南把单独的储能大致定在每千瓦时容量200至400欧元，也就是每台约300至1000欧元。** Verbraucherzentrale Niedersachsen（2026年7月1日页面）给出每千瓦时200至400欧元，并称简易型号低于300欧元起步。ADAC（2026年12月2日）列出：直流加装型0.96至2.24千瓦时约300至750欧元，一体式紧凑型1.024至2.7千瓦时约350至1000欧元，交流加装型1.6至2.4千瓦时约450至750欧元。价格变化很快，请查看最新报价。
+- ADAC（2026年12月2日页面）给出储能设备的寿命为10至15年，并称交流储能通常还需要智能电表或读数头，约70至100欧元。
+- ADAC自己的示例用HTW柏林的模拟器计算：880瓦系统，35欧分/千瓦时，15年。系统价格不含储能为350欧元，含2000瓦时储能为950欧元。单人家庭（年用电1200千瓦时）回本约4年（无储能）对约5年（有储能），三人家庭（年用电2400千瓦时）约3年对约4年。
+- 关于容量，ADAC引用HTW柏林的经验法则：每千瓦峰值组件至多1.5千瓦时可用容量，两块组件通常为1至1.5千瓦时。Verbraucherzentrale Niedersachsen建议每1000千瓦时年用电量配约1千瓦时容量。Vattenfall（读取于2026年12月23日）称，2.5千瓦时的设备在800瓦下要充满需要一天略多于三小时的日照，更大的设备只会让利用率略有提高，并且更少充满。
+- 电池不能创造能量：它只存放光伏板在家里当时用电量之外多发出的电。在Vattenfall引用的HTW柏林计算中（年发电3500千瓦时，三块450瓦组件朝南），太阳能发电利用率从无储能的61%升至配2.5千瓦时设备后的92%。
+- Stiftung Warentest（2026年3月19日发布，4/26期）测试了五台1.92至2.69千瓦时的储能设备，价格约700至1000欧元（Geizhals，2026年2月），并称不是所有设备都能提供承诺的电量。在Anker的德语页面（读取于2026年12月23日）上，Solarbank 3 E2700 Pro标注为2.68千瓦时、磷酸铁锂电芯、IP65和10年保修；这些是厂商的说法。
+- **在2026年12月23日读取的页面中，PromptQuorum没有找到阳台电池起火频率的数字，也没有测试任何电池。** 资料中确实有的说法如下。
+- 柏林消防（Berliner Feuerwehr）关于住宅建筑中存放与充电电池系统的常见问题（2025年1月）讲的是一般的锂离子电池，包括电动自行车，并非专为阳台储能而写。它列出火灾、机械、有害物质、电气和爆炸危险，并称没有完全烧尽的电池可能复燃。
+- 它的建议：遵循厂商说明；不要在走廊等逃生通道充电；与可燃物至少保持2.5米；只在装有烟雾报警器的房间充电；只使用经认可的充电器和完好的电池；把电池放在干燥、通风、避开阳光直射和寒冷的房间。它指向VdS 3103和DGUV Information 205-041（2024年）。
+- 关于标准，DKE（2025年12月17日页面）称DIN VDE V 0126-95不涵盖带储能的插电式设备，委员会DKE/K 373已开始规划另一部分。Verbraucherzentrale（2026年10月21日）称没有给出时间；ADAC（2026年12月2日）称尚无专门的产品标准。
+- Stiftung Warentest报告称，在暴雨测试中，五台受测设备里有四台的集成插座进水，三台因电磁干扰总评为“Mangelhaft”（不及格）。可见文本没有提到起火或过热的发现；完整结果需付费，PromptQuorum没有读到。
+- pv magazine（2026年9月18日）报道，波鸿和奥斯纳布吕克的地方法院禁止经销商销售某些接入超过960瓦组件功率却没有线路过载保护的插电式储能设备，也禁止将其宣传为即插即用。原告Indielux称波鸿的裁决已生效；PromptQuorum没有读过裁决文书，该报道转述的是原告的说法。
+- 关于放置，Verbraucherzentrale Niedersachsen建议选择受保护、通风的地方，如车库、杂物间或有顶的阳台，并称霜冻和大幅温差会加速电芯老化。ADAC称，电池箱如果避开极端高温和严寒、不直接淋到雨、冰雹或雪，可以全年放在室外。Anker的页面标注了通过IEC 60730认证的电池管理系统和防爆阀；这些说法PromptQuorum没有核实。
+- **在德国，不同来源对储能登记的指引不一致。** Bundesnetzagentur（读取于2026年12月23日）称，在800 VA逆变器功率和2000瓦组件的限值内，插电式设备只需登记到Marktstammdatenregister，不必通知电网运营商；该页面没有提到储能。Verbraucherzentrale（2026年10月21日）称，储能仍须向电网运营商报告。ADAC（2026年12月2日）称，自2024年5月起不再需要单独向电网运营商登记，但许多运营商会另行检查交流耦合的储能。
+- Bundesrat（2026年12月18日）让修订后的EEG通过，并称大部分于2027年1月1日生效。委员会文本（Bundestag Drucksache 21/9691）把插电式光伏设备定义为包括（如有）在同一逆变器后运行的储能单元。PromptQuorum没有读到已公布的法律文本，而产品标准仍把储能排除在外。参见[阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027)。
+- 在美国，缅因州法规（Title 35-A，§3475，读取于2026年12月23日）涵盖出口容量不超过1200瓦、列入或认证为UL 3700或按National Electrical Code配置的插电式光伏和插电式电池系统。每个服务地址合计不超过420瓦的逆变器功率可由用户自行安装；超过后至1200瓦，需要持证电工、专用的单插座回路，并在30天内通知供电公司。参见[缅因州的阳台光伏合法吗？](/zh/prompt-bites/is-balcony-solar-legal-maine)。
+- 犹他州已通过的HB 340（2025年5月7日生效）把“portable solar generation device”定义为不超过1200瓦的可移动光伏装置；PromptQuorum读到的文本中没有提到电池或储能。参见[犹他州的阳台光伏合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah)。
+- **针对储能设备本身的补贴很少见。** ADAC称，一些州和市镇按所在地和组件功率为插电式光伏提供50至500欧元，电池本身的补贴很少见，有些项目须在购买前申请。IBB称，柏林的SolarPLUS项目不包含插电式设备的储能，并且不再受理新的插电式光伏申请。在美国，IRS（页面更新于2026年11月23日）称，Residential Clean Energy Credit不适用于2025年12月31日之后投入使用的资产。
+- 在韩国，一篇新闻报道（2026年9月26日）称，全州市为500瓦阳台光伏100万韩元的安装费补贴80%，家庭承担20万韩元；报道没有提到电池。在日本，Selectra Japan（更新于2026年12月9日）称，把组件接入家用插座需要逆潮流继电器、电工和并网申请，而给不接入室内线路的便携电源充电则不需要申请。它估计组件加便携电源合计约5万至15万日元，回本期大致等于便携电源的充放电寿命。
+- **电池不会让阳台光伏变成全屋电源：它只存放并转移小型套装的多余电力。** Verbraucherzentrale（2026年7月24日）称，多数储能设备可在停电时通过专用插座充当应急电源，但不能供应全屋，并从组件重新充电。
+- 它还会增加步骤：多一件需要登记、安装并保持在温度范围内的产品，而在德国，登记路径的指引因来源而异。
+- 这是一般性概述，不构成法律或电气方面的建议：请向电网运营商、房东或有资质的专业人士确认适用于你的规则。
+- 购买前请核对你所在国家对带储能系统的规则：产品标准、登记路径和补贴可能与仅有光伏板的套装不同。
+- 能。光伏板和微型逆变器不需要储能就能工作；电池只改变家里当时用电量之外多余电力的去向。PromptQuorum没有测试任何电池。
+- 流入电网。Bundesnetzagentur（读取于2026年12月23日）称，按德国特殊规则的标准情形是无偿接收、没有上网电价补贴；在其他地方，结算取决于供电公司的电价方案。
+- 把扣除电池损耗后的购电价与上网结算价比较；在PromptQuorum的示例中，存下的1千瓦时价值 = 购电价 × 85% − 上网结算价。然后核对你的余电每年能充满多少个完整循环，因为这决定回本期。
+- Verbraucherzentrale Niedersachsen（2026年7月1日）称每千瓦时容量200至400欧元，ADAC（2026年12月2日）称仅储能约300至1000欧元，均指德国。价格变化很快，请查看最新报价。
+- ADAC引用HTW柏林的规则：每千瓦峰值组件至多1.5千瓦时可用容量；Verbraucherzentrale Niedersachsen建议每1000千瓦时年用电量约1千瓦时。比你通常余电更大的设备会有一部分处于空置。
+- PromptQuorum没有测试任何电池，在读取的页面中也没有找到起火频率的数字。柏林消防关于住宅锂离子电池的常见问题（2025年1月）称不要在逃生通道充电，并远离可燃物；DKE称德国产品标准不涵盖储能。
+- 来源不一致。Verbraucherzentrale（2026年10月21日）称储能还须向电网运营商报告；ADAC（2026年12月2日）称不需要单独向电网运营商登记，但许多运营商会检查交流耦合的储能。储能同时要登记到Marktstammdatenregister。请向电网运营商确认。
+- 很少。ADAC称电池本身的补贴很少见，IBB称柏林的SolarPLUS不包含插电式设备的储能。在美国，IRS称Residential Clean Energy Credit不适用于2025年12月31日之后投入使用的资产。
+- 不能供应全屋。Verbraucherzentrale（2026年7月24日）称，多数储能设备在停电时可以给专用应急插座供电，并从组件重新充电。
+- 在ADAC的示例中，没有储能时回本更短（单人家庭约4年对约5年），所以购买前先测量你的余电是一个谨慎的顺序。这是PromptQuorum的解读，不是来源的说法。
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — 消费者机构，2026年7月1日页面：每千瓦时200至400欧元、容量范围、放置、MaStR
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — 消费者机构，2026年7月24日页面：额外成本500至1000欧元、向运营商报告、应急插座
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — 消费者机构，2026年10月21日页面：产品标准与储能登记
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — 汽车俱乐部，2026年12月2日页面：价格、容量选择、回本示例、补贴
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — 监管机构：登记、限值和标准情形下的无偿接收；未提及储能
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — 标准组织，2025年12月17日页面：该标准不涵盖储能
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — 2026年12月18日会议：法律通过，大部分于2027年1月1日生效
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — 委员会文本：插电式光伏设备包括同一逆变器后的储能（德语PDF）
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — 2026年3月19日发布：测试五台设备；仅可见摘要，细节需付费
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — 2026年9月18日报道，转述原告对两项法院裁决的说法
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — 消防部门，2025年1月：住宅内锂离子电池的一般指引（德语PDF）
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — 能源供应商：含利用率数字的HTW柏林示例
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — 行业协会，2026年10月28日页面：家庭平均价37.3欧分/千瓦时
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 美国住宅电价，2026年12月22日发布（英语）
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Germany)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — 厂商页面：容量、电芯类型、IP等级、保修和安全方面的说法
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — 柏林投资银行：不包含插电式光伏的储能
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — 柏林：不再受理新的插电式光伏补贴申请
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — 美国税务机关，更新于2026年11月23日：2025年之后投入使用的资产不适用（英语）
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — 不超过1200瓦的插电式光伏和电池系统（英语）
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 不超过1200瓦的可移动光伏装置（英语）
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026年9月26日报道（韩语）：补贴80%，每户500瓦
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 更新于2026年12月9日（日语）：并网步骤与便携电源路径
+- [阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027) — 德国储能规则、入门价格和电价套利证据，可与本页的决策框架一起权衡
+- [阳台光伏电池对比](/zh/balcony-solar/best-balcony-solar-batteries-2026) — 四个电池系列的厂商标称价格与规格
+- [阳台光伏的容量、发电量与回本](/zh/balcony-solar/balcony-solar-sizing-yield-payback) — 如何确定给电池供电的套装容量
+- [Balkonkraftwerk：德国阳台光伏规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 无储能系统的登记与限值
+- [本地智能家居的最佳硬件](/zh/smart-home/best-hardware-for-local-smart-home) — Pi、迷你PC、NAS与服务器对比：电池作为本地家庭基础设施的一部分
+- [把你的家变成能源微电网](/zh/smart-home/home-as-energy-microgrid) — 跨主题：阳台光伏电池如何融入全屋备电与回路优先级规划
+- [本地智能家居能源管理](/zh/smart-home/local-smart-home-energy-management) — 跨主题：使用本电池储存电量的负荷转移自动化
+- 阳台光伏的电池是可选的。汇总德国消费者机构、消防和标准组织对成本、容量、安全与登记的说法，并附回本估算示例。PromptQuorum未做实测。
+- Batterie solaire de balcon : en avez-vous besoin ?
+- La batterie est facultative pour le solaire de balcon, et son intérêt dépend de chiffres que vous pouvez vérifier vous-même. Cette page rassemble ce que disent des associations allemandes de consommateurs, des pompiers, un organisme de normalisation et des comptes rendus de tribunaux sur les coûts, 
+- La batterie pour solaire de balcon est facultative. Coûts, taille, sécurité et déclaration selon des associations allemandes, avec un exemple. Non testé.
+- Acheteurs de solaire de balcon qui se demandent s'il faut ajouter une batterie
+- batterie solaire de balcon rentable
+- prix batterie solaire de balcon
+- batterie solaire de balcon sécurité
+- **Non — le solaire de balcon fonctionne sans batterie.** La Verbraucherzentrale (24 juillet 2026, lue le 23 décembre 2026) chiffre le surcoût du stockage à 500 à 1 000 € ; la rentabilité dépend du prix de l'électricité et du crédit d'injection. PromptQuorum n'a testé aucune batterie.
+- Non. Le solaire de balcon fonctionne sans batterie ; le stockage ne change que le sort du surplus. La Verbraucherzentrale (page du 24 juillet 2026, lue le 23 décembre 2026) indique environ 500 à 1 000 € de plus pour une petite installation avec stockage. La rentabilité dépend de votre prix d'achat e
+- La batterie est facultative ; sans elle, le surplus part sur le réseau, sans rémunération dans le cas standard selon les règles spéciales allemandes (Bundesnetzagentur, lu le 23 décembre 2026)
+- Illustration avec hypothèses indiquées : un kilowattheure stocké vaut prix d'achat × rendement − crédit d'injection
+- La norme de produit allemande DIN VDE V 0126-95 ne couvre pas les appareils avec stockage (DKE, 17 décembre 2025)
+- Les consignes de déclaration diffèrent entre la Verbraucherzentrale et l'ADAC ; confirmez auprès de votre gestionnaire de réseau
+- Les aides pour le stockage sur des appareils enfichables sont rares (ADAC, 2 décembre 2026) ; le SolarPLUS de Berlin les exclut (IBB, lu le 23 décembre 2026)
+- Le chiffre qui décide vraiment
+- Exemple de rentabilité avec hypothèses indiquées
+- Ce que coûte et contient une batterie
+- Sécurité et emplacement : ce que disent les sources
+- Règles, déclaration et aides
+- Une batterie n'est pas obligatoire : le kit fonctionne sans elle, et le stockage ne change que le sort du surplus.
+- Dans l'illustration de PromptQuorum, un kilowattheure stocké vaut prix d'achat × 85 % de rendement − crédit d'injection : 29,75 ct pour un prix d'achat de 35 ct et aucun crédit, et une perte si le crédit égale le plein tarif.
+- La Verbraucherzentrale (24 juillet 2026) indique environ 500 à 1 000 € de plus pour le stockage d'une petite installation ; la Verbraucherzentrale Niedersachsen (1er juillet 2026) indique 200 à 400 € par kWh de capacité.
+- La norme de produit allemande exclut le stockage (DKE, 17 décembre 2025) ; une FAQ des pompiers de Berlin sur les batteries lithium-ion dans les logements (janvier 2025) dit de ne pas les charger dans les voies d'évacuation et de les tenir à l'écart des objets combustibles. Elle n'est pas écrite pou
+- Les consignes de déclaration diffèrent entre la Verbraucherzentrale et l'ADAC, et l'EEG modifiée entre en vigueur pour l'essentiel le 1er janvier 2027 (Bundesrat) : confirmez auprès de votre gestionnaire de réseau avant d'acheter.
+- Les aides pour le stockage sur des appareils enfichables sont rares. PromptQuorum n'a testé aucune batterie ; toutes les sources ont été lues le 23 décembre 2026. Ce n'est pas un conseil juridique ni électrique.
+- **Non, vous n'avez pas besoin de batterie — le solaire de balcon alimente l'installation de votre logement par la prise, avec ou sans stockage.** Une batterie ne change que le sort du surplus : ce que produisent vos panneaux au-delà de ce que le logement consomme à cet instant.
+- Sans stockage, la Bundesnetzagentur (lu le 23 décembre 2026) indique que le cas standard selon les règles spéciales allemandes est la prise en charge du surplus par le gestionnaire de réseau sans paiement, sans tarif d'injection. Les règles d'autres pays diffèrent.
+- Le chiffre qui décide vraiment
+- **Ce qui décide, c'est l'écart entre ce que vous coûte un kilowattheure acheté et ce qu'on vous crédite pour un kilowattheure injecté, après les pertes de la batterie.** L'illustration de PromptQuorum : valeur d'un kWh stocké = prix d'achat × rendement aller-retour − crédit d'injection.
+- Le tableau est une illustration avec des données supposées, pas un tarif ni une prévision. Hypothèses : prix d'achat de 35 ct/kWh (l'exemple de l'ADAC et de la HTW Berlin retient 35 ct ; la BDEW, page du 28 octobre 2026, indique 37,3 ct/kWh comme prix moyen des ménages allemands en 2026 jusqu'ici) e
+- Pour les lecteurs américains, l'EIA (Electric Power Monthly, tableau 5.6.A, publié le 22 décembre 2026) indique un prix résidentiel moyen de 18,64 cents par kWh en octobre 2026 (provisoire), de 12,78 cents dans l'Utah à 49,68 cents à Hawaï. Votre crédit d'injection dépend du tarif de votre fournisse
+- 0 ct (non payé, cas standard allemand)
+- 17,5 ct (la moitié du prix d'achat)
+- 35 ct (plein prix d'achat)
+- 29,75 − 35 = −5,25 ct (une perte)
+- Une batterie pour solaire de balcon ne peut être rentable que si le prix d'achat, après les pertes de la batterie, dépasse le crédit versé pour l'énergie injectée.
+- Si l'on vous paie presque le plein prix pour le surplus solaire, une batterie règle un problème que vous n'avez pas.
+- Exemple de rentabilité avec hypothèses indiquées
+- **Avec les données supposées ci-dessous, une batterie à 600 € est amortie en 3,7 à 11,2 ans environ, selon surtout le nombre de cycles complets par an.** C'est un calcul de PromptQuorum, pas un résultat mesuré. Hypothèses : prix de 600 €, 2 kWh nominaux et 1,8 kWh utilisables, rendement aller-retour
+- Un petit kit a rarement assez de surplus pour remplir une batterie chaque jour, encore moins en hiver ; le nombre de cycles est donc la première donnée à vérifier.
+- Ce que coûte et contient une batterie
+- **Les guides indépendants situent le stockage seul à environ 200 à 400 € par kWh de capacité, soit 300 à 1 000 € environ par unité.** La Verbraucherzentrale Niedersachsen (page du 1er juillet 2026) indique 200 à 400 € par kWh et dit que les modèles simples commencent sous 300 €. L'ADAC (2 décembre 2
+- L'ADAC (page du 2 décembre 2026) donne une durée de vie de 10 à 15 ans pour une unité de stockage et dit que le stockage en courant alternatif exige en général aussi un compteur intelligent ou une tête de lecture pour environ 70 à 100 €.
+- L'exemple propre à l'ADAC, calculé avec le simulateur de la HTW Berlin pour une installation de 880 W à 35 ct/kWh sur 15 ans, chiffre le système à 350 € sans stockage et à 950 € avec un stockage de 2 000 Wh. Le retour sur investissement est d'environ 4 ans sans stockage et 5 ans avec pour un foyer d
+- Pour la taille, l'ADAC cite une règle empirique de la HTW Berlin d'au plus 1,5 kWh de capacité utilisable par kWc de modules, en général 1 à 1,5 kWh pour deux modules. La Verbraucherzentrale Niedersachsen suggère environ 1 kWh de capacité pour 1 000 kWh de consommation annuelle. Vattenfall (lu le 23
+- Une batterie ne crée pas d'énergie : elle ne stocke que ce que les panneaux produisent au-delà de ce que le logement consomme à cet instant. Dans un calcul de la HTW Berlin cité par Vattenfall (3 500 kWh par an, trois modules de 450 W orientés au sud), l'utilisation de la production solaire passe de
+- Stiftung Warentest (publié le 19 mars 2026, numéro 4/26) a testé cinq unités de stockage de 1,92 à 2,69 kWh à des prix d'environ 700 à 1 000 € (Geizhals, février 2026) et dit que toutes ne fournissent pas l'énergie promise. Sur la page allemande d'Anker (lue le 23 décembre 2026), le Solarbank 3 E270
+- Sécurité et emplacement : ce que disent les sources
+- **PromptQuorum n'a pas trouvé, dans les pages lues le 23 décembre 2026, de chiffre sur la fréquence des incendies de batteries de balcon, et n'a testé aucune batterie.** Ce que disent les sources figure ci-dessous.
+- La FAQ des pompiers de Berlin (Berliner Feuerwehr) sur le stockage et la charge des batteries dans les immeubles d'habitation (datée de janvier 2025) traite des batteries lithium-ion en général, y compris celles des vélos électriques, et n'est pas écrite pour le stockage de balcon. Elle énumère des 
+- Ses recommandations : suivre les instructions du fabricant, ne jamais charger dans les voies d'évacuation comme un couloir, garder au moins 2,5 m de distance avec les objets combustibles, charger uniquement dans des pièces équipées de détecteurs de fumée, n'utiliser que des chargeurs homologués et d
+- Sur les normes, la DKE (page du 17 décembre 2025) dit que la DIN VDE V 0126-95 ne couvre pas les appareils enfichables avec stockage et que le comité DKE/K 373 a commencé à planifier une autre partie. La Verbraucherzentrale (21 octobre 2026) dit qu'aucune date n'est donnée ; l'ADAC (2 décembre 2026)
+- Stiftung Warentest indique que, pour quatre des cinq unités testées, de l'eau est entrée dans les prises intégrées lors d'un essai sous forte pluie et que trois ont reçu un « Mangelhaft » (insuffisant) global en raison de perturbations électromagnétiques. Le texte visible ne mentionne ni incendie ni
+- pv magazine (18 septembre 2026) rapporte que les tribunaux régionaux de Bochum et d'Osnabrück ont interdit à des revendeurs de vendre certaines unités de stockage enfichables raccordant plus de 960 W de puissance de modules sans protection contre la surcharge de ligne, et de les présenter comme plug
+- Pour l'emplacement, la Verbraucherzentrale Niedersachsen recommande un endroit protégé et aéré comme un garage, une buanderie ou un balcon couvert, et dit que le gel et les fortes variations de température peuvent accélérer le vieillissement des cellules. L'ADAC dit qu'un coffret de batterie peut re
+- Règles, déclaration et aides
+- **En Allemagne, les consignes de déclaration du stockage diffèrent selon les sources.** La Bundesnetzagentur (lu le 23 décembre 2026) dit que les appareils enfichables dans les limites de 800 VA de puissance de l'onduleur et de 2 000 W de modules vont uniquement au Marktstammdatenregister, sans noti
+- Le Bundesrat (18 décembre 2026) a laissé passer l'EEG modifiée et dit qu'elle entre en vigueur pour l'essentiel le 1er janvier 2027. Le texte de la commission (Bundestag, Drucksache 21/9691) définit un appareil solaire enfichable comme incluant, s'il existe, une unité de stockage exploitée derrière 
+- Aux États-Unis, la loi du Maine (titre 35-A, §3475, lue le 23 décembre 2026) couvre les systèmes photovoltaïques et de batteries enfichables d'une capacité d'exportation de 1 200 watts ou moins, listés ou certifiés UL 3700 ou configurés selon le National Electrical Code. Le client peut installer lui
+- Le HB 340 de l'Utah, dans sa version adoptée (en vigueur depuis le 7 mai 2025), définit un « portable solar generation device » comme un dispositif photovoltaïque mobile de 1 200 watts au plus ; PromptQuorum n'a pas trouvé de mention de batteries ni de stockage dans le texte lu. Voir [Le solaire de 
+- **Les aides pour l'unité de stockage elle-même sont rares.** L'ADAC dit que certains Länder et communes versent 50 à 500 euros pour le solaire enfichable selon le lieu et la puissance des modules, que les aides pour la batterie elle-même sont rares et que certains programmes doivent être demandés av
+- En Corée, un article de presse (26 septembre 2026) dit que la ville de Jeonju finance 80 % d'une installation de 1 000 000 de wons avec 500 W de solaire de balcon, laissant 200 000 wons au foyer ; l'article ne mentionne pas de batteries. Au Japon, Selectra Japan (mis à jour le 9 décembre 2026) dit q
+- **Une batterie ne fait pas du solaire de balcon une source pour tout le logement : elle stocke et décale le surplus d'un petit kit.** La Verbraucherzentrale (24 juillet 2026) dit que la plupart des unités de stockage peuvent servir de source de secours par une prise dédiée pendant une coupure, pas p
+- Elle ajoute aussi des étapes : un second produit à déclarer, à fixer et à maintenir dans sa plage de température, et, en Allemagne, des consignes de déclaration qui diffèrent selon les sources.
+- Ceci est une vue d'ensemble, pas un conseil juridique ni électrique — confirmez les règles qui vous concernent auprès de votre gestionnaire de réseau, de votre propriétaire ou d'un professionnel qualifié.
+- Vérifiez les règles de votre pays pour les systèmes avec stockage avant d'acheter : la norme de produit, la déclaration et les aides peuvent différer d'un kit réduit aux panneaux.
+- Mon installation solaire de balcon fonctionnera-t-elle sans batterie ?
+- Oui. Les panneaux et le micro-onduleur fonctionnent sans stockage ; une batterie ne change que le sort du surplus au-delà de ce que le logement consomme à cet instant. PromptQuorum n'a testé aucune batterie.
+- Que devient le surplus si je n'ai pas de batterie ?
+- Il part sur le réseau. La Bundesnetzagentur (lu le 23 décembre 2026) dit que le cas standard selon les règles spéciales allemandes est la prise en charge sans paiement et sans tarif d'injection ; ailleurs, le crédit dépend du tarif de votre fournisseur.
+- Comment savoir si une batterie est rentable pour moi ?
+- Comparez votre prix d'achat, après les pertes de la batterie, à votre crédit d'injection ; dans l'illustration de PromptQuorum, un kilowattheure stocké vaut prix d'achat × 85 % − crédit d'injection. Regardez ensuite combien de cycles complets votre surplus peut remplir par an, car cela détermine le 
+- Combien coûte une batterie pour solaire de balcon ?
+- La Verbraucherzentrale Niedersachsen (1er juillet 2026) indique 200 à 400 € par kWh de capacité et l'ADAC (2 décembre 2026) environ 300 à 1 000 € pour le stockage seul, en Allemagne. Les prix évoluent vite ; consultez les offres actuelles.
+- Quelle taille de batterie me faut-il ?
+- L'ADAC cite une règle de la HTW Berlin d'au plus 1,5 kWh de capacité utilisable par kWc de modules, et la Verbraucherzentrale Niedersachsen environ 1 kWh pour 1 000 kWh de consommation annuelle. Une unité plus grande que votre surplus habituel reste en partie vide.
+- Une batterie pour solaire de balcon est-elle sûre ?
+- PromptQuorum n'a testé aucune batterie et n'a pas trouvé de chiffre de fréquence d'incendie dans les pages lues. Une FAQ des pompiers de Berlin sur les batteries lithium-ion dans les logements (janvier 2025) dit de ne pas les charger dans les voies d'évacuation et de les tenir à l'écart des objets c
+- Une batterie change-t-elle la déclaration en Allemagne ?
+- Les sources divergent. La Verbraucherzentrale (21 octobre 2026) dit que le stockage doit aussi être signalé au gestionnaire de réseau ; l'ADAC (2 décembre 2026) dit qu'aucune déclaration séparée n'est nécessaire, mais que de nombreux gestionnaires contrôlent le stockage couplé en courant alternatif.
+- Existe-t-il une aide pour une batterie de solaire de balcon ?
+- Rarement. L'ADAC dit que les aides pour la batterie elle-même sont rares, et l'IBB dit que le SolarPLUS de Berlin exclut le stockage pour les appareils enfichables. Aux États-Unis, l'IRS dit que le Residential Clean Energy Credit n'est pas disponible pour les biens mis en service après le 31 décembr
+- Une batterie peut-elle alimenter mon logement pendant une coupure ?
+- Pas tout le logement. La Verbraucherzentrale (24 juillet 2026) dit que la plupart des unités de stockage peuvent alimenter une prise de secours dédiée pendant une coupure tout en se rechargeant depuis les modules.
+- Dans l'exemple de l'ADAC, le retour sur investissement était plus court sans stockage (environ 4 ans contre 5 pour un foyer d'une personne) ; mesurer votre surplus avant d'acheter est donc un ordre prudent. C'est la lecture de PromptQuorum, pas une affirmation d'une source.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — Association de consommateurs, page du 1er juillet 2026 : 200 à 400 € par kW
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — Association de consommateurs, page du 24 juillet 2026 : surcoût de 500 à 1 000 €, signalement au gestionnaire, prise d
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Association de consommateurs, page du 21 octobre 2026 : norme de produit et déclaration du sto
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Club automobile, page du 2 décembre 2026 : prix, dimensionnement, exemple de rentabilité, aides
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — Régulateur : déclaration, limites et prise en charge sans paiement dans le cas standard ; stockage non mentionné
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Organisme de normalisation, page du 17 décembre 2025 : la norme exclut le stockage
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Séance du 18 décembre 2026 : loi adoptée, en vigueur pour l'essentiel le 1er janvier 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Texte de la commission : l'appareil solaire enfichable inclut un stockage derrière le même onduleur (PDF en allemand)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — Publié le 19 mars 2026 : cinq unités testées ; résumé visible seulement, détails payants
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — Article du 18 septembre 2026 relayant la version de la demanderesse sur deux décisions de justi
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — Pompiers, janvier 2025 : batteries lithium-ion dans les logements, consignes générales (PDF en allemand)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — Fournisseur d'énergie : exemple de la HTW Berlin avec taux d'utilisation
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — Fédération professionnelle, page du 28 octobre 2026 : 37,3 ct/kWh de prix moyen pour les ménages
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Prix résidentiels américains, publiés le 22 décembre 2026 (en anglais)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Allemagne)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — Page du fabricant : capacité, chimie des cellules, indice IP, garantie et affirmations de sécurité
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — Banque de développement de Berlin : stockage pour solaire enfichable exclu
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — Berlin : plus de nouvelles demandes d'aides pour le solaire enfichable
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — Administration fiscale américaine, mise à jour le 23 novembre 2026 : crédit terminé pour les biens mis en service après 2025 (en anglais)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — Systèmes photovoltaïques et de batteries enfichables jusqu'à 1 200 W (en anglais)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositifs solaires portables jusqu'à 1 200 W (en anglais)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Article du 26 septembre 2026 (en coréen) : 80 % d'aide, 500 W par foyer
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Mis à jour le 9 décembre 2026 (en japonais) : étapes de raccordement au réseau et voie de la station d'énergie portable
+- [Batteries pour solaire de balcon : le stockage devient-il la norme ?](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027) — règles allemandes du stockage, prix d'entrée et indices d'arbitrage tarifaire à peser avec ce cadre de décision
+- [Batteries pour solaire de balcon comparées](/fr/balcony-solar/best-balcony-solar-batteries-2026) — prix et caractéristiques annoncés par les fabricants pour quatre familles de batteries
+- [Solaire de balcon : dimensionnement, production et rentabilité](/fr/balcony-solar/balcony-solar-sizing-yield-payback) — comment dimensionner le kit qui alimente une batterie
+- [Balkonkraftwerk : les règles allemandes du solaire de balcon](/fr/balcony-solar/balkonkraftwerk-germany-rules) — déclaration et limites pour les systèmes sans stockage
+- [Meilleur matériel pour une maison connectée locale](/fr/smart-home/best-hardware-for-local-smart-home) — Pi, mini-PC, NAS ou serveur : la batterie dans votre infrastructure domestique locale
+- [Transformer votre maison en microréseau d'énergie](/fr/smart-home/home-as-energy-microgrid) — entre clusters : comment une batterie de solaire de balcon s'intègre à la planification du secours et des priorités de circuits
+- [Gestion locale de l'énergie en maison connectée](/fr/smart-home/local-smart-home-energy-management) — entre clusters : automatisations de report de charge qui utilisent l'énergie stockée de cette batterie
+- La batterie pour solaire de balcon est facultative. Coûts, taille, sécurité et déclaration selon des associations allemandes, avec un exemple. Non testé.
+- Acheteurs de solaire de balcon qui se demandent s'il faut ajouter une batterie
+- Batterie pour solaire de balcon
+- Économie du stockage d'énergie
+- 발코니 태양광 배터리, 정말 필요한가요? 비용·안전·등록 정리
+- 발코니 태양광에 배터리는 필수가 아니며, 이득이 되는지는 직접 확인할 수 있는 숫자에 달려 있습니다. 이 페이지는 독일 소비자 단체, 소방, 표준 기구, 법원 관련 보도가 저장 장치의 비용·안전·규칙에 대해 말한 내용을 모은 것이며, 모두 2026년 12월 23일에 읽었습니다. PromptQuorum은 어떤 배터리도 시험하지 않았습니다.
+- 발코니 태양광 배터리는 선택 사항입니다. 독일 소비자 단체 등이 밝힌 비용·용량·안전·등록과 투자 회수 예시를 정리했습니다. 시험은 하지 않았습니다.
+- 배터리를 추가할지 고민하는 발코니 태양광 구매자
+- **아니요, 발코니 태양광은 배터리 없이도 작동합니다.** 독일 Verbraucherzentrale(2026년 7월 24일자 페이지, 2026년 12월 23일에 읽음)는 저장 장치를 더하면 약 500~1,000유로가 더 든다고 합니다. 이득이 되는지는 전기요금과 역송 단가에 달려 있습니다. PromptQuorum은 어떤 배터리도 시험하지 않았습니다.
+- 아니요. 발코니 태양광은 배터리 없이도 작동하며, 저장 장치는 남는 전력의 행방만 바꿉니다. Verbraucherzentrale(2026년 7월 24일자 페이지, 2026년 12월 23일에 읽음)는 소형 시스템에 저장 장치를 더하면 약 500~1,000유로가 더 든다고 합니다. 이득이 되는지는 구매 단가와 역송 단가에 달려 있습니다. PromptQuorum은 어떤 배터리도 시험하지 않았습니다.
+- 배터리는 선택 사항입니다. 없으면 남는 전력은 계통으로 가며, 독일 특례의 표준적인 경우 대가가 없습니다(Bundesnetzagentur, 2026년 12월 23일에 읽음)
+- 가정을 밝힌 예시: 저장한 1kWh의 가치는 구매 단가 × 효율 − 역송 단가입니다
+- 독일 제품 표준 DIN VDE V 0126-95는 저장 장치가 있는 기기를 다루지 않습니다(DKE, 2025년 12월 17일)
+- 등록 안내는 Verbraucherzentrale와 ADAC가 서로 다릅니다. 계통 사업자에게 확인하세요
+- 플러그인 기기의 저장 장치 보조금은 드뭅니다(ADAC, 2026년 12월 2일). 베를린의 SolarPLUS는 제외합니다(IBB, 2026년 12월 23일에 읽음)
+- 배터리는 필수가 아닙니다. 키트는 배터리 없이도 작동하며, 저장 장치는 남는 전력의 행방만 바꿉니다.
+- PromptQuorum의 예시에서 저장한 1kWh의 가치는 구매 단가 × 효율 85% − 역송 단가입니다. 구매 35센트에 역송 대가가 없으면 29.75센트, 역송 대가가 전액이면 손실입니다.
+- Verbraucherzentrale(2026년 7월 24일)는 소형 시스템의 저장 장치에 약 500~1,000유로가 더 든다고 하고, Verbraucherzentrale Niedersachsen(2026년 7월 1일)은 용량 1kWh당 200~400유로라고 합니다.
+- 독일 제품 표준은 저장 장치를 제외합니다(DKE, 2025년 12월 17일). 주택 내 리튬이온 배터리에 관한 베를린 소방의 FAQ(2025년 1월)는 대피로에서 충전하지 말고 가연물에서 떨어뜨리라고 하지만, 발코니 저장 장치를 위해 쓴 문서는 아닙니다.
+- 등록 안내는 Verbraucherzentrale와 ADAC가 다르고, 개정 EEG는 대부분 2027년 1월 1일에 시행됩니다(Bundesrat). 구매 전에 계통 사업자에게 확인하세요.
+- 플러그인 기기의 저장 장치 보조금은 드뭅니다. PromptQuorum은 어떤 배터리도 시험하지 않았고, 모든 출처는 2026년 12월 23일에 읽었습니다. 법률이나 전기 공사에 대한 조언이 아닙니다.
+- **배터리는 필요하지 않습니다. 발코니 태양광은 저장 장치가 있든 없든 콘센트를 통해 집 배선으로 전기를 보냅니다.** 배터리는 남는 전력의 행방만 바꿉니다. 남는 전력이란 그 순간 집이 쓰는 양을 넘어 패널이 만드는 전력입니다.
+- 저장 장치가 없을 때, Bundesnetzagentur(2026년 12월 23일에 읽음)에 따르면 독일 특례의 표준적인 경우 계통 사업자가 남는 전력을 대가 없이 받으며 고정 매입 가격은 없습니다. 다른 나라의 규칙은 다릅니다.
+- **결정하는 것은 전기 1kWh를 사는 데 드는 비용과 1kWh를 역송했을 때 받는 금액의 차이이며, 배터리 손실을 뺀 뒤에 비교합니다.** PromptQuorum의 예시 공식: 저장한 1kWh의 가치 = 구매 단가 × 왕복 효율 − 역송 단가.
+- 표는 가정한 숫자로 만든 예시이며 요금표도 예측도 아닙니다. 가정은 구매 단가 35센트/kWh(ADAC와 HTW 베를린의 예시도 35센트를 씁니다. BDEW 2026년 10월 28일자 페이지는 2026년 지금까지 독일 가구 평균을 37.3센트/kWh로 제시합니다)와 왕복 효율 85%입니다.
+- 미국 독자를 위해, EIA(Electric Power Monthly, 표 5.6.A, 2026년 12월 22일 발표)는 2026년 10월 주거용 평균 가격을 kWh당 18.64센트(잠정)로 제시하며, 유타주 12.78센트에서 하와이주 49.68센트까지 차이가 있습니다. 역송 단가는 전력 회사의 요금제에 따르므로 공식을 쓰기 전에 고지서를 확인하세요.
+- 발코니 태양광 배터리가 이득이 되려면, 배터리 손실을 뺀 구매 단가가 역송 전력에 지급되는 금액보다 높아야 합니다.
+- 남는 태양광 전력을 거의 전액으로 쳐 준다면, 배터리는 없는 문제를 푸는 셈입니다.
+- **아래 가정에서 600유로짜리 배터리는 약 3.7~11.2년에 회수되며, 주로 1년에 완전 충방전을 몇 번 하는지에 달려 있습니다.** 이는 PromptQuorum의 계산이며 실측 결과가 아닙니다. 가정: 가격 600유로, 정격 2kWh(사용 가능 1.8kWh), 왕복 효율 85%, 구매 단가 35센트/kWh, 남는 전력은 대가 없이 역송, 설치 비용 없음, 용량 저하 없음.
+- 소형 키트는 매일 배터리를 채울 만큼 남는 전력이 나오는 일이 드물고 겨울에는 더욱 그렇습니다. 그래서 충방전 횟수가 가장 먼저 확인할 입력값입니다.
+- **독립적인 안내서는 저장 장치만으로 용량 1kWh당 약 200~400유로, 한 대당 약 300~1,000유로로 봅니다.** Verbraucherzentrale Niedersachsen(2026년 7월 1일자 페이지)은 kWh당 200~400유로라고 하며 간단한 모델은 300유로 미만에서 시작한다고 합니다. ADAC(2026년 12월 2일)는 직류 방식 추가형 0.96~2.24kWh를 약 300~750유로, 일체형 소형 1.024~2.7kWh를 약 350~1,000유로, 교류 방식 추가형 1.6~2.4kWh를 약 450~750유로로
+- ADAC(2026년 12월 2일자 페이지)는 저장 장치의 수명을 10~15년으로 보고, 교류 방식 저장 장치에는 보통 스마트 미터나 판독 헤드(약 70~100유로)도 필요하다고 합니다.
+- ADAC 자체 예시는 HTW 베를린 시뮬레이터로 880W 시스템을 35센트/kWh, 15년 기준으로 계산한 것으로, 시스템 가격은 저장 장치 없이 350유로, 2,000Wh 저장 장치와 함께 950유로입니다. 투자 회수는 1인 가구(연 1,200kWh)에서 저장 장치 없이 약 4년, 있으면 약 5년이고, 3인 가구(연 2,400kWh)에서는 약 3년 대 약 4년입니다.
+- 크기에 대해 ADAC는 HTW 베를린의 경험칙으로 모듈 1kWp당 사용 가능 용량 최대 1.5kWh를 들며, 모듈 두 장이면 보통 1~1.5kWh입니다. Verbraucherzentrale Niedersachsen은 연간 소비 1,000kWh당 약 1kWh의 용량을 권합니다. Vattenfall(2026년 12월 23일에 읽음)은 2.5kWh 장치를 800W로 채우려면 하루 3시간 남짓의 일조가 필요하고, 더 큰 장치는 활용률을 조금만 높이며 가득 차는 횟수가 줄어든다고 합니다.
+- 배터리는 에너지를 만들 수 없습니다. 그 순간 집이 쓰는 양을 넘어 패널이 만든 전력만 저장합니다. Vattenfall이 인용한 HTW 베를린 계산(연 3,500kWh, 450W 모듈 3장 남향)에서 태양광 발전량의 활용률은 저장 장치가 없을 때 61%에서 2.5kWh 장치가 있을 때 92%로 오릅니다.
+- Stiftung Warentest(2026년 3월 19일 공개, 4/26호)는 1.92~2.69kWh 저장 장치 다섯 대를 시험했고(가격 약 700~1,000유로, Geizhals, 2026년 2월) 모든 장치가 약속한 전력량을 내는 것은 아니라고 합니다. Anker의 독일어 페이지(2026년 12월 23일에 읽음)에는 Solarbank 3 E2700 Pro가 2.68kWh, 리튬인산철 셀, IP65, 10년 보증으로 적혀 있으며, 이는 제조사의 주장입니다.
+- **PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 발코니 배터리가 얼마나 자주 불타는지에 대한 숫자를 찾지 못했고, 어떤 배터리도 시험하지 않았습니다.** 자료가 말하는 내용은 아래와 같습니다.
+- 베를린 소방(Berliner Feuerwehr)의 주거용 건물 내 배터리 시스템 보관·충전 FAQ(2025년 1월자)는 전기자전거를 포함한 리튬이온 배터리 전반을 다루며 발코니 저장 장치를 위해 쓴 것이 아닙니다. 화재, 기계적, 유해 물질, 전기, 폭발 위험을 들고, 완전히 타지 않은 배터리는 다시 발화할 수 있다고 합니다.
+- 권고 사항: 제조사 지침을 따를 것, 복도 같은 대피로에서 충전하지 말 것, 가연물에서 2.5m 이상 떨어질 것, 연기 감지기가 있는 방에서만 충전할 것, 승인된 충전기와 손상 없는 배터리만 쓸 것, 건조하고 환기되는 방에서 직사광선이나 추위를 피해 보관할 것. VdS 3103과 DGUV Information 205-041(2024)을 참조하라고 합니다.
+- 표준에 대해 DKE(2025년 12월 17일자 페이지)는 DIN VDE V 0126-95가 저장 장치가 있는 플러그인 기기를 다루지 않으며 위원회 DKE/K 373이 다른 부분의 계획을 시작했다고 합니다. Verbraucherzentrale(2026년 10월 21일)는 그 시기가 제시되지 않았다고 하고, ADAC(2026년 12월 2일)는 아직 독자적인 제품 표준이 없다고 합니다.
+- Stiftung Warentest는 시험한 다섯 대 중 네 대에서 폭우 시험 중 내장 콘센트로 물이 들어갔고, 세 대는 전자기 간섭 때문에 종합 «Mangelhaft»(불량)를 받았다고 보도했습니다. 보이는 본문에는 화재나 과열 결과가 없으며, 전체 결과는 유료이고 PromptQuorum은 읽지 않았습니다.
+- pv magazine(2026년 9월 18일)은 보훔과 오스나브뤼크 지방법원이 선로 과부하 보호 없이 960W를 넘는 모듈 출력을 연결하는 일부 플러그인 저장 장치의 판매와 플러그 앤드 플레이로의 광고를 업체에 금지했다고 보도합니다. 원고 Indielux는 보훔 결정이 확정되었다고 하며, PromptQuorum은 결정문을 읽지 않았고 이 기사는 원고의 설명을 전하는 것입니다.
+- 설치 위치에 대해 Verbraucherzentrale Niedersachsen은 차고, 다용도실, 지붕 있는 발코니처럼 보호되고 환기되는 곳을 권하며, 결빙과 큰 온도 변화가 셀 노화를 앞당길 수 있다고 합니다. ADAC는 극단적인 더위와 추위로부터 보호되고 비·우박·눈에 직접 노출되지 않으면 배터리 상자를 일 년 내내 실외에 둘 수 있다고 합니다. Anker 페이지는 IEC 60730 인증을 받은 배터리 관리 시스템과 방폭 밸브를 적어 두었으나, PromptQuorum은 이 주장을 검증하지 않았습니다.
+- **독일에서는 저장 장치 등록에 관한 안내가 자료마다 다릅니다.** Bundesnetzagentur(2026년 12월 23일에 읽음)는 인버터 출력 800VA, 모듈 2,000W 한도 안의 플러그인 기기는 Marktstammdatenregister에만 등록하고 계통 사업자에게 알리지 않는다고 하며, 이 페이지는 저장 장치를 언급하지 않습니다. Verbraucherzentrale(2026년 10월 21일)는 저장 장치는 여전히 계통 사업자에게 신고해야 한다고 합니다. ADAC(2026년 12월 2일)는 2024년 5월 이후 계통 사업
+- Bundesrat(2026년 12월 18일)는 개정 EEG를 통과시켰으며 대부분 2027년 1월 1일에 시행된다고 합니다. 위원회 문서(Bundestag Drucksache 21/9691)는 플러그인 태양광 기기를, 있는 경우 같은 인버터 뒤에서 작동하는 저장 장치를 포함하는 것으로 정의합니다. PromptQuorum은 공포된 법을 읽지 않았고, 제품 표준은 여전히 저장 장치를 제외합니다. [발코니 태양광 배터리: 저장 장치가 표준이 될까?](/ko/balcony-solar/balcony-solar-battery-storage-st
+- 미국에서 메인주 법(Title 35-A, §3475, 2026년 12월 23일에 읽음)은 수출 용량 1,200W 이하이며 UL 3700에 등재·인증되었거나 National Electrical Code에 따라 구성된 플러그인 태양광 및 플러그인 배터리 시스템을 다룹니다. 서비스 주소당 인버터 합계 420W까지는 고객이 직접 설치할 수 있고, 그 이상 1,200W까지는 면허 전기 기사, 전용 단일 콘센트 회로, 30일 이내 전력 회사 통지가 필요합니다. [메인주에서 발코니 태양광은 합법인가?](/ko/prompt-bites/is-bal
+- 유타주의 확정본 HB 340(2025년 5월 7일 시행)은 «portable solar generation device»를 1,200W 이하의 이동 가능한 태양광 장치로 정의합니다. PromptQuorum이 읽은 본문에는 배터리나 저장 장치에 대한 언급이 없었습니다. [유타주에서 발코니 태양광은 합법인가?](/ko/prompt-bites/is-balcony-solar-legal-utah)를 참조하세요.
+- **저장 장치 자체에 대한 보조금은 드뭅니다.** ADAC는 일부 주와 지자체가 위치와 모듈 출력에 따라 플러그인 태양광에 50~500유로를 지급하지만 배터리 자체에 대한 보조금은 드물고, 구매 전에 신청해야 하는 사업도 있다고 합니다. IBB는 베를린의 SolarPLUS가 플러그인 기기의 저장 장치를 제외하며 플러그인 태양광의 신규 신청을 더 이상 받지 않는다고 합니다. 미국에서 IRS(2026년 11월 23일 갱신된 페이지)는 Residential Clean Energy Credit이 2025년 12월 31일 이후 사용을 시작한
+- 한국에서는 보도(2026년 9월 26일)에 따르면 전주시가 500W 발코니 태양광 설치비 100만 원의 80%를 지원해 가구 부담이 20만 원이며, 이 보도는 배터리를 언급하지 않습니다. 일본에서 Selectra Japan(2026년 12월 9일 갱신)은 패널을 가정용 콘센트에 연결하려면 역전력 계전기, 전기 기사, 계통 연계 신청이 필요하고, 집 배선에 연결하지 않은 휴대용 전원 장치를 충전하는 경우에는 신청이 필요 없다고 합니다. 패널과 휴대용 전원 장치를 합쳐 약 5만~15만 엔으로 추산하고, 회수 기간은 휴대용 전원 장치의 
+- **배터리가 있다고 발코니 태양광이 집 전체의 전원이 되는 것은 아닙니다. 소형 키트의 남는 전력을 저장해 시간을 옮길 뿐입니다.** Verbraucherzentrale(2026년 7월 24일)는 대부분의 저장 장치가 정전 중 전용 콘센트를 통해 비상 전원으로 쓸 수 있지만 집 전체는 아니며, 모듈에서 다시 충전된다고 합니다.
+- 단계도 늘어납니다. 등록하고, 설치하고, 온도 범위 안에서 유지해야 하는 두 번째 제품이 생기며, 독일에서는 등록 경로 안내가 자료마다 다릅니다.
+- 이것은 일반적인 개요이며 법률이나 전기 공사에 대한 조언이 아닙니다. 적용되는 규칙은 계통 사업자, 집주인 또는 자격을 갖춘 전문가에게 확인하세요.
+- 구매 전에 저장 장치가 있는 시스템에 대한 자국의 규칙을 확인하세요. 제품 표준, 등록 경로, 보조금은 패널만 있는 키트와 다를 수 있습니다.
+- 배터리 없이도 발코니 태양광 시스템이 작동하나요?
+- 네. 패널과 마이크로인버터는 저장 장치 없이 작동하며, 배터리는 그 순간 집이 쓰는 양을 넘는 남는 전력의 행방만 바꿉니다. PromptQuorum은 어떤 배터리도 시험하지 않았습니다.
+- 계통으로 흘러갑니다. Bundesnetzagentur(2026년 12월 23일에 읽음)는 독일 특례의 표준적인 경우 고정 매입 가격 없이 대가 없이 받는다고 합니다. 다른 곳에서는 전력 회사의 요금제에 따라 달라집니다.
+- 배터리가 나에게 이득인지 어떻게 알 수 있나요?
+- 배터리 손실을 뺀 구매 단가를 역송 단가와 비교하세요. PromptQuorum의 예시에서 저장한 1kWh의 가치는 구매 단가 × 85% − 역송 단가입니다. 그런 다음 남는 전력이 1년에 완전 충방전을 몇 번 채울 수 있는지 확인하세요. 투자 회수 기간이 그것으로 정해집니다.
+- Verbraucherzentrale Niedersachsen(2026년 7월 1일)은 용량 1kWh당 200~400유로, ADAC(2026년 12월 2일)는 저장 장치만으로 약 300~1,000유로라고 합니다(독일). 가격은 빨리 바뀌므로 최신 제시가를 확인하세요.
+- ADAC는 HTW 베를린의 규칙으로 모듈 1kWp당 사용 가능 용량 최대 1.5kWh를, Verbraucherzentrale Niedersachsen은 연간 소비 1,000kWh당 약 1kWh를 듭니다. 평소 남는 전력보다 큰 장치는 일부가 빈 채로 있게 됩니다.
+- PromptQuorum은 어떤 배터리도 시험하지 않았고, 읽은 페이지에서 화재 빈도 숫자를 찾지 못했습니다. 주택 내 리튬이온 배터리에 관한 베를린 소방의 FAQ(2025년 1월)는 대피로에서 충전하지 말고 가연물에서 떨어뜨리라고 하며, DKE는 독일 제품 표준이 저장 장치를 다루지 않는다고 합니다.
+- 자료마다 다릅니다. Verbraucherzentrale(2026년 10월 21일)는 저장 장치도 계통 사업자에게 신고해야 한다고 하고, ADAC(2026년 12월 2일)는 계통 사업자에게 별도 등록은 필요 없지만 많은 사업자가 교류 결합 저장 장치를 확인한다고 합니다. 저장 장치는 Marktstammdatenregister에도 등록됩니다. 계통 사업자에게 확인하세요.
+- 드뭅니다. ADAC는 배터리 자체에 대한 보조금은 드물다고 하고, IBB는 베를린의 SolarPLUS가 플러그인 기기의 저장 장치를 제외한다고 합니다. 미국에서 IRS는 Residential Clean Energy Credit이 2025년 12월 31일 이후 사용을 시작한 자산에는 적용되지 않는다고 합니다.
+- 정전 중에 배터리가 집에 전기를 공급할 수 있나요?
+- 집 전체는 안 됩니다. Verbraucherzentrale(2026년 7월 24일)는 대부분의 저장 장치가 정전 중 모듈에서 재충전하면서 전용 비상 콘센트에 전력을 공급할 수 있다고 합니다.
+- 발코니 태양광의 첫 구매로 배터리가 좋을까요?
+- ADAC의 예시에서는 저장 장치 없이 투자 회수가 더 짧았으므로(1인 가구에서 약 4년 대 약 5년) 구매 전에 남는 전력을 먼저 재 보는 것이 신중한 순서입니다. 이는 자료의 설명이 아니라 PromptQuorum의 해석입니다.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — 소비자 단체, 2026년 7월 1일자 페이지: kWh당 200~400유로, 용량 범위, 설치 위치, MaStR
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — 소비자 단체, 2026년 7월 24일자 페이지: 추가 비용 500~1,000유로, 사업자 신고, 비상 콘센트
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — 소비자 단체, 2026년 10월 21일자 페이지: 제품 표준과 저장 장치 등록
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — 자동차 클럽, 2026년 12월 2일자 페이지: 가격, 용량 산정, 회수 예시, 보조금
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — 규제 기관: 등록, 한도, 표준적인 경우의 무상 수용. 저장 장치 언급 없음
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — 표준 기구, 2025년 12월 17일자 페이지: 표준은 저장 장치를 제외
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — 2026년 12월 18일 회의: 법 통과, 대부분 2027년 1월 1일 시행
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — 위원회 문서: 플러그인 태양광 기기는 같은 인버터 뒤의 저장 장치를 포함(독일어 PDF)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — 2026년 3월 19일 공개: 다섯 대 시험. 보이는 요약만 있고 세부 내용은 유료
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — 2026년 9월 18일 기사: 법원 결정 두 건에 대한 원고의 설명
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — 소방, 2025년 1월자: 주택 내 리튬이온 배터리, 일반 안내(독일어 PDF)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — 에너지 공급 회사: 활용률 수치가 있는 HTW 베를린 예시
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — 업계 단체, 2026년 10월 28일자 페이지: 가구 평균 37.3센트/kWh
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 미국 주거용 전기 가격, 2026년 12월 22일 발표(영어)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Germany)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — 제조사 페이지: 용량, 셀 종류, IP 등급, 보증, 안전 관련 주장
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — 베를린 투자은행: 플러그인 태양광의 저장 장치 제외
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — 베를린: 플러그인 태양광 보조금 신규 신청 없음
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — 미국 국세청, 2026년 11월 23일 갱신: 2025년 이후 사용 시작 자산은 대상 아님(영어)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — 1,200W 이하 플러그인 태양광 및 배터리 시스템(영어)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 1,200W 이하 이동형 태양광 장치(영어)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026년 9월 26일 보도(한국어): 80% 지원, 가구당 500W
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 2026년 12월 9일 갱신(일본어): 계통 연계 절차와 휴대용 전원 장치 경로
+- [발코니 태양광 배터리: 저장 장치가 표준이 될까?](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027) — 이 판단 틀과 함께 따져 볼 독일 저장 장치 규칙, 입문 가격, 요금 차익 근거
+- [발코니 태양광 배터리 비교](/ko/balcony-solar/best-balcony-solar-batteries-2026) — 배터리 네 계열에 대해 제조사가 밝힌 가격과 사양
+- [발코니 태양광의 용량, 발전량, 투자 회수](/ko/balcony-solar/balcony-solar-sizing-yield-payback) — 배터리에 전기를 보내는 키트의 용량을 정하는 방법
+- [Balkonkraftwerk: 독일의 발코니 태양광 규칙](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 저장 장치 없는 시스템의 등록과 한도
+- [로컬 스마트홈에 가장 좋은 하드웨어](/ko/smart-home/best-hardware-for-local-smart-home) — Pi, 미니 PC, NAS, 서버 비교: 로컬 가정 인프라의 일부로서의 배터리
+- [집을 에너지 마이크로그리드로 바꾸기](/ko/smart-home/home-as-energy-microgrid) — 분야 간: 발코니 태양광 배터리가 집 전체 백업과 회로 우선순위 계획에 어떻게 들어맞는지
+- [로컬 스마트홈 에너지 관리](/ko/smart-home/local-smart-home-energy-management) — 분야 간: 이 배터리에 저장된 에너지를 쓰는 부하 이동 자동화
+- 발코니 태양광 배터리는 선택 사항입니다. 독일 소비자 단체 등이 밝힌 비용·용량·안전·등록과 투자 회수 예시를 정리했습니다. 시험은 하지 않았습니다.
+- 배터리를 추가할지 고민하는 발코니 태양광 구매자
+- Ein Speicher ist bei Balkonsolar optional, und ob er sich lohnt, hängt von Zahlen ab, die Sie selbst prüfen können. Diese Seite fasst zusammen, was deutsche Verbraucherzentralen, eine Feuerwehr, eine Normungsorganisation und Gerichtsberichte zu Kosten, Sicherheit und Regeln von Speichern sagen, jewe
+- Ein Balkonsolar-Speicher ist optional. Kosten, Größe, Sicherheit und Anmeldung laut deutschen Verbraucherstellen, dazu ein Rechenbeispiel. Nicht getestet.
+- Balkonsolar-Speicher Kosten
+- Balkonsolar-Speicher Sicherheit
+- Balkonsolar-Speicher Anmeldung
+- **Nein — Balkonsolar funktioniert auch ohne Speicher.** Die Verbraucherzentrale (24. Juli 2026, gelesen am 23. Dezember 2026) beziffert den Aufpreis für einen Speicher auf 500 bis 1.000 €; ob sich das lohnt, hängt von Strompreis und Einspeisevergütung ab. PromptQuorum hat keinen Speicher getestet.
+- Nein. Balkonsolar funktioniert ohne Speicher; ein Speicher ändert nur, was mit dem Überschuss geschieht. Die Verbraucherzentrale (Seite vom 24. Juli 2026, gelesen am 23. Dezember 2026) nennt für eine kleine Anlage mit Speicher etwa 500 bis 1.000 € Aufpreis. Ob er sich für Sie lohnt, hängt von Ihrem 
+- Ein Speicher ist optional; ohne ihn fließt der Überschuss ins Netz, nach den deutschen Sonderregeln im Regelfall unvergütet (Bundesnetzagentur, gelesen am 23. Dezember 2026)
+- Beispielrechnung mit genannten Annahmen: Eine gespeicherte Kilowattstunde ist Bezugspreis × Wirkungsgrad − Vergütung wert
+- Die deutsche Produktnorm DIN VDE V 0126-95 gilt nicht für Geräte mit Speicher (DKE, 17. Dezember 2025)
+- Die Hinweise zur Anmeldung weichen zwischen Verbraucherzentrale und ADAC voneinander ab; klären Sie es mit Ihrem Netzbetreiber
+- Zuschüsse für Speicher an Steckersolargeräten sind selten (ADAC, 2. Dezember 2026); Berlins SolarPLUS schließt sie aus (IBB, gelesen am 23. Dezember 2026)
+- Die eine Zahl, auf die es ankommt
+- Rechenbeispiel mit genannten Annahmen
+- Was ein Speicher kostet und fasst
+- Sicherheit und Aufstellung: Was die Quellen sagen
+- Regeln, Anmeldung und Zuschüsse
+- Ein Speicher ist nicht erforderlich: Die Anlage funktioniert ohne ihn, und ein Speicher ändert nur, was mit dem Überschuss geschieht.
+- In der Beispielrechnung von PromptQuorum ist eine gespeicherte Kilowattstunde Bezugspreis × 85 % Wirkungsgrad − Vergütung wert: 29,75 ct bei 35 ct Bezugspreis ohne Vergütung, bei einer Vergütung in Höhe des vollen Preises ein Verlust.
+- Die Verbraucherzentrale (24. Juli 2026) nennt etwa 500 bis 1.000 € Aufpreis für einen Speicher an einer kleinen Anlage; die Verbraucherzentrale Niedersachsen (1. Juli 2026) nennt 200 bis 400 € je kWh Kapazität.
+- Die deutsche Produktnorm schließt Speicher aus (DKE, 17. Dezember 2025); ein Merkblatt der Berliner Feuerwehr zu Lithium-Ionen-Akkus in Wohngebäuden (Januar 2025) rät, sie nicht in Fluchtwegen zu laden und von brennbaren Gegenständen fernzuhalten. Es ist nicht für Balkonspeicher geschrieben.
+- Die Hinweise zur Anmeldung unterscheiden sich zwischen Verbraucherzentrale und ADAC, und das geänderte EEG tritt größtenteils am 1. Januar 2027 in Kraft (Bundesrat): Klären Sie es vor dem Kauf mit Ihrem Netzbetreiber.
+- Zuschüsse für Speicher an Steckersolargeräten sind selten. PromptQuorum hat keinen Speicher getestet; alle Quellen wurden am 23. Dezember 2026 gelesen. Dies ist keine Rechts- oder Elektroberatung.
+- **Nein, Sie brauchen keinen Speicher — Balkonsolar speist über den Stecker in Ihr Hausnetz ein, mit oder ohne Speicher.** Ein Speicher ändert nur, was mit dem Überschuss geschieht: dem Strom, den Ihre Module über den momentanen Bedarf des Haushalts hinaus erzeugen.
+- Ohne Speicher gilt nach der Bundesnetzagentur (gelesen am 23. Dezember 2026) nach den deutschen Sonderregeln im Regelfall die unentgeltliche Abnahme des Überschusses durch den Netzbetreiber, ohne Einspeisevergütung. In anderen Ländern gelten andere Regeln.
+- Die eine Zahl, auf die es ankommt
+- **Entscheidend ist der Abstand zwischen dem, was Sie für eine bezogene Kilowattstunde zahlen, und dem, was Sie für eine eingespeiste gutgeschrieben bekommen, nach den Verlusten des Speichers.** Die Beispielrechnung von PromptQuorum: Wert einer gespeicherten kWh = Bezugspreis × Wirkungsgrad (Hin- und
+- Die Tabelle ist eine Beispielrechnung mit angenommenen Werten, kein Tarif und keine Prognose. Angenommen: Bezugspreis 35 ct/kWh (das Beispiel von ADAC und HTW Berlin rechnet mit 35 ct; der BDEW, Seite vom 28. Oktober 2026, nennt 37,3 ct/kWh als bisherigen Durchschnittspreis für Haushalte 2026) und e
+- Für Leser in den USA: Die EIA (Electric Power Monthly, Tabelle 5.6.A, veröffentlicht am 22. Dezember 2026) nennt für Oktober 2026 einen durchschnittlichen Haushaltspreis von 18,64 Cent je kWh (vorläufig), von 12,78 Cent in Utah bis 49,68 Cent in Hawaii. Ihre Vergütung hängt vom Tarif Ihres Versorger
+- 0 ct (unvergütet, deutscher Regelfall)
+- Wert je gespeicherter kWh
+- 17,5 ct (halber Bezugspreis)
+- Wert je gespeicherter kWh
+- 35 ct (voller Bezugspreis)
+- Wert je gespeicherter kWh
+- 29,75 − 35 = −5,25 ct (ein Verlust)
+- Wert je gespeicherter kWh
+- Ein Balkonsolar-Speicher kann sich nur lohnen, wenn der Bezugspreis nach den Verlusten des Speichers höher ist als die Vergütung für eingespeisten Strom.
+- Wenn Sie für überschüssigen Solarstrom fast den vollen Preis erhalten, löst ein Speicher ein Problem, das Sie nicht haben.
+- Rechenbeispiel mit genannten Annahmen
+- **Mit den unten angenommenen Werten amortisiert sich ein Speicher für 600 € nach etwa 3,7 bis 11,2 Jahren, vor allem abhängig davon, wie viele volle Zyklen er pro Jahr durchläuft.** Das ist Rechnung von PromptQuorum, kein Messergebnis. Angenommen: Preis 600 €, 2 kWh nominal und 1,8 kWh nutzbar, 85 %
+- Ein kleines Set erzeugt selten genug Überschuss, um den Speicher täglich zu füllen, im Winter schon gar nicht; die Zyklenzahl ist daher die erste Größe, die Sie prüfen sollten.
+- Was ein Speicher kostet und fasst
+- **Unabhängige Ratgeber setzen einen Speicher allein bei grob 200 bis 400 € je kWh Kapazität an, also bei etwa 300 bis 1.000 € je Gerät.** Die Verbraucherzentrale Niedersachsen (Seite vom 1. Juli 2026) nennt 200 bis 400 € je kWh und sagt, einfache Modelle begännen unter 300 €. Der ADAC (2. Dezember 2
+- Der ADAC (Seite vom 2. Dezember 2026) beziffert die Lebensdauer eines Speichers auf 10 bis 15 Jahre und sagt, ein AC-Speicher brauche meist zusätzlich ein Smart Meter oder einen Lesekopf für etwa 70 bis 100 €.
+- Das eigene Beispiel des ADAC, gerechnet mit dem Simulator der HTW Berlin für eine 880-W-Anlage bei 35 ct/kWh über 15 Jahre, setzt die Anlage ohne Speicher mit 350 € und mit einem Speicher von 2.000 Wh mit 950 € an. Die Amortisation liegt für einen Ein-Personen-Haushalt (1.200 kWh im Jahr) bei etwa 4
+- Zur Größe: Der ADAC nennt eine Faustregel der HTW Berlin von höchstens 1,5 kWh nutzbarer Kapazität je kWp Modulleistung, bei zwei Modulen meist 1 bis 1,5 kWh. Die Verbraucherzentrale Niedersachsen empfiehlt etwa 1 kWh Kapazität je 1.000 kWh Jahresverbrauch. Vattenfall (gelesen am 23. Dezember 2026) 
+- Ein Speicher kann keine Energie erzeugen: Er sichert nur, was die Module über den momentanen Bedarf des Haushalts hinaus liefern. In einer von Vattenfall zitierten Berechnung der HTW Berlin (3.500 kWh im Jahr, drei 450-W-Module nach Süden) steigt der Nutzungsgrad des Solarertrags von 61 % ohne Speic
+- Die Stiftung Warentest (veröffentlicht am 19. März 2026, Heft 4/26) prüfte fünf Speicher mit 1,92 bis 2,69 kWh zu Preisen von etwa 700 bis 1.000 € (Geizhals, Februar 2026) und schreibt, nicht alle Geräte lieferten die versprochene Energiemenge. Auf der deutschen Seite von Anker (gelesen am 23. Dezem
+- Sicherheit und Aufstellung: Was die Quellen sagen
+- **PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Seiten keine Zahl dazu, wie oft Balkonspeicher in Brand geraten, und hat keinen Speicher getestet.** Was die Quellen sagen, steht unten.
+- Das Merkblatt der Berliner Feuerwehr zur Lagerung und zum Laden von Akkusystemen in Wohngebäuden (Stand Januar 2025) behandelt Lithium-Ionen-Akkus allgemein, etwa auch von E-Bikes, und ist nicht für Balkonspeicher geschrieben. Es nennt Brand-, mechanische, Gefahrstoff-, elektrische und Explosionsgef
+- Seine Empfehlungen: Herstellerangaben beachten, nie in Fluchtwegen wie dem Flur laden, mindestens 2,5 m Abstand zu brennbaren Gegenständen halten, nur in Räumen mit Rauchmeldern laden, nur zugelassene Ladegeräte und unbeschädigte Akkus verwenden und Akkus trocken, belüftet und vor direkter Sonne ode
+- Zu den Normen: Die DKE (Seite vom 17. Dezember 2025) schreibt, DIN VDE V 0126-95 gelte nicht für Steckersolargeräte mit Speicher, und das Gremium DKE/K 373 habe mit der Planung eines weiteren Teils begonnen. Die Verbraucherzentrale (21. Oktober 2026) nennt dafür keinen Termin; der ADAC (2. Dezember 
+- Die Stiftung Warentest berichtet, bei vier von fünf geprüften Geräten sei im Starkregentest Wasser in die integrierten Steckdosen gelangt, und drei hätten wegen elektromagnetischer Störungen insgesamt „mangelhaft“ erhalten. Im frei sichtbaren Text stehen keine Brand- oder Überhitzungsbefunde; die vo
+- pv magazine (18. September 2026) berichtet, die Landgerichte Bochum und Osnabrück hätten Händlern untersagt, bestimmte Steckersolar-Speicher zu verkaufen, die mehr als 960 W Modulleistung ohne Leitungsüberlastschutz anschließen, und sie als Plug-and-Play zu bewerben. Die Klägerin Indielux sagt, die 
+- Zur Aufstellung empfiehlt die Verbraucherzentrale Niedersachsen einen geschützten, belüfteten Ort wie Garage, Hauswirtschaftsraum oder überdachten Balkon und sagt, Frost und starke Temperaturschwankungen könnten die Alterung der Zellen beschleunigen. Der ADAC schreibt, ein Speicher dürfe ganzjährig 
+- Regeln, Anmeldung und Zuschüsse
+- **In Deutschland weichen die Hinweise zur Anmeldung von Speichern zwischen den Quellen voneinander ab.** Die Bundesnetzagentur (gelesen am 23. Dezember 2026) schreibt, Steckersolargeräte innerhalb der Grenzen von 800 VA Wechselrichterleistung und 2.000 W Modulleistung würden nur im Marktstammdatenre
+- Der Bundesrat (18. Dezember 2026) ließ das geänderte EEG passieren und schreibt, es trete größtenteils am 1. Januar 2027 in Kraft. Der Ausschusstext (Bundestags-Drucksache 21/9691) fasst unter ein Steckersolargerät, sofern vorhanden, auch einen hinter demselben Wechselrichter betriebenen Stromspeich
+- In den USA erfasst das Gesetz von Maine (Titel 35-A, §3475, gelesen am 23. Dezember 2026) steckerfertige Photovoltaik- und Batteriesysteme mit einer Einspeiseleistung von höchstens 1.200 Watt, die nach UL 3700 gelistet oder zertifiziert oder nach dem National Electrical Code ausgeführt sind. Bis zu 
+- Utahs verabschiedetes Gesetz HB 340 (in Kraft seit 7. Mai 2025) definiert ein „portable solar generation device“ als bewegliche Photovoltaikeinheit mit höchstens 1.200 Watt; im gelesenen Text fand PromptQuorum keine Erwähnung von Batterien oder Speichern. Siehe [Ist Balkonsolar in Utah legal?](/de/p
+- **Zuschüsse für den Speicher selbst sind selten.** Der ADAC schreibt, manche Länder und Kommunen zahlten je nach Wohnort und Modulleistung 50 bis 500 € für Steckersolar, Zuschüsse für den Speicher seien selten, und manche Programme müssten vor dem Kauf beantragt werden. Die IBB schreibt, Berlins Pro
+- In Korea berichtet eine Zeitung (26. September 2026), die Stadt Jeonju fördere 80 % einer Installation von 500 W Balkonsolar für 1.000.000 Won, sodass 200.000 Won beim Haushalt bleiben; Batterien erwähnt der Bericht nicht. In Japan schreibt Selectra Japan (aktualisiert am 9. Dezember 2026), der Ansc
+- **Ein Speicher macht Balkonsolar nicht zur Stromquelle für das ganze Haus: Er speichert und verschiebt den Überschuss eines kleinen Sets.** Die Verbraucherzentrale (24. Juli 2026) schreibt, die meisten Speicher könnten bei einem Stromausfall über eine eigene Steckdose als Notstromquelle dienen, nich
+- Er bringt außerdem zusätzliche Schritte: ein zweites Produkt, das angemeldet, montiert und im zulässigen Temperaturbereich gehalten werden muss, und in Deutschland Hinweise zum Anmeldeweg, die sich je nach Quelle unterscheiden.
+- Dies ist ein allgemeiner Überblick, keine Rechts- oder Elektroberatung — klären Sie die für Sie geltenden Regeln mit Ihrem Netzbetreiber, Ihrem Vermieter oder einer Fachkraft.
+- Prüfen Sie vor dem Kauf die Regeln Ihres Landes für Systeme mit Speicher: Produktnorm, Anmeldeweg und Zuschüsse können sich von einem Set ohne Speicher unterscheiden.
+- Funktioniert meine Balkonsolaranlage auch ohne Speicher?
+- Ja. Module und Mikrowechselrichter arbeiten ohne Speicher; ein Speicher ändert nur, was mit dem Strom geschieht, der über den momentanen Bedarf des Haushalts hinausgeht. PromptQuorum hat keinen Speicher getestet.
+- Was passiert mit überschüssigem Strom ohne Speicher?
+- Er fließt ins Netz. Die Bundesnetzagentur (gelesen am 23. Dezember 2026) schreibt, im Regelfall nehme der Netzbetreiber ihn nach den deutschen Sonderregeln unentgeltlich ab, ohne Einspeisevergütung; anderswo hängt die Gutschrift vom Tarif Ihres Versorgers ab.
+- Woran erkenne ich, ob sich ein Speicher für mich lohnt?
+- Vergleichen Sie Ihren Bezugspreis nach den Verlusten des Speichers mit der Vergütung für eingespeisten Strom; in der Beispielrechnung von PromptQuorum ist eine gespeicherte Kilowattstunde Bezugspreis × 85 % − Vergütung wert. Prüfen Sie dann, wie viele volle Zyklen Ihr Überschuss pro Jahr füllen kann
+- Was kostet ein Balkonsolar-Speicher?
+- Die Verbraucherzentrale Niedersachsen (1. Juli 2026) nennt 200 bis 400 € je kWh Kapazität, der ADAC (2. Dezember 2026) etwa 300 bis 1.000 € für den Speicher allein, jeweils in Deutschland. Preise ändern sich schnell; prüfen Sie aktuelle Angebote.
+- Welche Speichergröße brauche ich?
+- Der ADAC nennt eine Faustregel der HTW Berlin von höchstens 1,5 kWh nutzbarer Kapazität je kWp Modulleistung, die Verbraucherzentrale Niedersachsen etwa 1 kWh je 1.000 kWh Jahresverbrauch. Ein Gerät, das größer ist als Ihr üblicher Überschuss, bleibt teilweise leer.
+- Ist ein Balkonsolar-Speicher sicher?
+- PromptQuorum hat keinen Speicher getestet und auf den gelesenen Seiten keine Zahl zur Brandhäufigkeit gefunden. Ein Merkblatt der Berliner Feuerwehr zu Lithium-Ionen-Akkus in Wohngebäuden (Januar 2025) rät, sie nicht in Fluchtwegen zu laden und von brennbaren Gegenständen fernzuhalten; die DKE schre
+- Die Quellen unterscheiden sich. Die Verbraucherzentrale (21. Oktober 2026) schreibt, ein Speicher müsse zusätzlich beim Netzbetreiber gemeldet werden; der ADAC (2. Dezember 2026) schreibt, eine eigene Anmeldung beim Netzbetreiber sei nicht nötig, viele Netzbetreiber prüften AC-gekoppelte Speicher ab
+- Gibt es einen Zuschuss für einen Balkonsolar-Speicher?
+- Selten. Der ADAC schreibt, Zuschüsse für den Speicher selbst seien selten, und die IBB schreibt, Berlins SolarPLUS schließe Speicher für Steckersolargeräte aus. In den USA schreibt die IRS, der Residential Clean Energy Credit gelte nicht für Anlagen, die nach dem 31. Dezember 2025 in Betrieb genomme
+- Nicht das ganze Haus. Die Verbraucherzentrale (24. Juli 2026) schreibt, die meisten Speicher könnten bei einem Stromausfall eine eigene Notstromsteckdose versorgen und sich dabei aus den Modulen nachladen.
+- Ist ein Speicher ein guter Erstkauf für Balkonsolar?
+- Im Beispiel des ADAC war die Amortisation ohne Speicher kürzer (etwa 4 gegenüber 5 Jahren für einen Ein-Personen-Haushalt); Ihren Überschuss vor dem Kauf zu messen ist daher eine vorsichtige Reihenfolge. Das ist die Einschätzung von PromptQuorum, keine Aussage einer Quelle.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — Verbraucherzentrale, Seite vom 1. Juli 2026: 200 bis 400 € je kWh, Kapazitä
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — Verbraucherzentrale, Seite vom 24. Juli 2026: Aufpreis von 500 bis 1.000 €, Meldung beim Netzbetreiber, Notstromsteckd
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Verbraucherzentrale, Seite vom 21. Oktober 2026: Produktnorm und Anmeldung von Speichern
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — ADAC, Seite vom 2. Dezember 2026: Preise, Dimensionierung, Rechenbeispiel, Zuschüsse
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — Regulierungsbehörde: Anmeldung, Grenzwerte und unentgeltliche Abnahme im Regelfall; Speicher nicht erwähnt
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Normungsorganisation, Seite vom 17. Dezember 2025: Norm schließt Speicher aus
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Sitzung vom 18. Dezember 2026: Gesetz gebilligt, größtenteils in Kraft ab 1. Januar 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Ausschusstext: Steckersolargerät umfasst Speicher hinter demselben Wechselrichter (PDF)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — Veröffentlicht am 19. März 2026: fünf Geräte geprüft; nur frei sichtbare Zusammenfassung, Details kostenpflichtig
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — Bericht vom 18. September 2026 mit der Darstellung der Klägerin zu zwei Gerichtsentscheidungen
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — Feuerwehr, Stand Januar 2025: Lithium-Ionen-Akkus in Wohngebäuden, allgemeine Hinweise (PDF)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — Energieversorger: Beispiel der HTW Berlin mit Nutzungsgraden
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — Branchenverband, Seite vom 28. Oktober 2026: 37,3 ct/kWh durchschnittlicher Haushaltspreis
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — US-Haushaltspreise, veröffentlicht am 22. Dezember 2026 (Englisch)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Deutschland)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — Herstellerseite: Kapazität, Zellchemie, IP-Schutzart, Garantie und Sicherheitsangaben
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — Förderbank Berlin: Speicher für Steckersolargeräte ausgeschlossen
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — Berlin: keine neuen Anträge auf Zuschüsse für Steckersolargeräte
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — US-Steuerbehörde, aktualisiert am 23. November 2026: Steuergutschrift endet für Anlagen, die nach 2025 in Betrieb gehen (Englisch)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — Steckerfertige Photovoltaik- und Batteriesysteme bis 1.200 W (Englisch)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Portable solar generation devices bis 1.200 W (Englisch)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Zeitungsbericht vom 26. September 2026 (Koreanisch): 80 % Förderung, 500 W je Haushalt
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Aktualisiert am 9. Dezember 2026 (Japanisch): Netzanschluss-Schritte und Weg über Powerstation
+- [Balkonsolar-Speicher: Werden Speicher zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard-2027) — deutsche Speicherregeln, Einstiegspreise und Belege zur Tarifarbitrage, die Sie neben diesem Entscheidungsrahmen abwägen sollten
+- [Balkonsolar-Speicher im Vergleich](/de/balcony-solar/best-balcony-solar-batteries-2026) — herstellerseitige Preise und Daten für vier Speicherfamilien
+- [Balkonsolar: Dimensionierung, Ertrag und Amortisation](/de/balcony-solar/balcony-solar-sizing-yield-payback) — wie Sie das Set dimensionieren, das einen Speicher speist
+- [Balkonkraftwerk: Die deutschen Regeln für Balkonsolar](/de/balcony-solar/balkonkraftwerk-germany-rules) — Anmeldung und Grenzwerte für Systeme ohne Speicher
+- [Beste Hardware für ein lokales Smart Home](/de/smart-home/best-hardware-for-local-smart-home) — Pi vs. Mini-PC vs. NAS vs. Server: der Speicher als Teil Ihrer lokalen Haus-Infrastruktur
+- [Das Zuhause als Energie-Mikronetz](/de/smart-home/home-as-energy-microgrid) — clusterübergreifend: wie ein Balkonsolar-Speicher in Notstrom- und Stromkreis-Prioritätsplanung passt
+- [Lokales Smart-Home-Energiemanagement](/de/smart-home/local-smart-home-energy-management) — clusterübergreifend: Lastverschiebungs-Automatisierungen, die die gespeicherte Energie dieses Speichers nutzen
+- Ein Balkonsolar-Speicher ist optional. Kosten, Größe, Sicherheit und Anmeldung laut deutschen Verbraucherstellen, dazu ein Rechenbeispiel. Nicht getestet.
+- Wirtschaftlichkeit von Energiespeichern
+
+## 2026-12-23 (vs origin/main)
+- A battery is optional for balcony solar, and whether it pays depends on numbers you can check yourself. This page sets out what German consumer bodies, a fire service, a standards body and court reports say about storage costs, safety and rules, each read on 23 December 2026. PromptQuorum did not te
+- A balcony solar battery is optional. Costs, size, safety and registration as stated by German consumer bodies, plus a payback example. Not tested.
+- balcony solar battery cost
+- is a balcony solar battery safe
+- **No — balcony solar works without a battery.** The Verbraucherzentrale (dated 24 July 2026, read on 23 December 2026) puts storage's extra cost at about €500 to €1,000; whether that pays depends on your electricity price and export credit. PromptQuorum did not test any battery.
+- No. Balcony solar works without a battery; storage only changes what happens to surplus power. The Verbraucherzentrale (page dated 24 July 2026, read on 23 December 2026) gives about €500 to €1,000 extra for a small plant with storage. Whether it pays for you depends on your import price and export 
+- A battery is optional; without one, surplus flows to the grid, unpaid in the standard case under the German special rules (Bundesnetzagentur, read on 23 December 2026)
+- Illustration with stated assumptions: a stored kilowatt-hour is worth import price × efficiency − export credit
+- The German product standard DIN VDE V 0126-95 does not cover devices with storage (DKE, 17 December 2025)
+- Registration guidance differs between the Verbraucherzentrale and the ADAC; confirm with your grid operator
+- Grants for storage on plug-in devices are rare (ADAC, 2 December 2026); Berlin's SolarPLUS excludes them (IBB, read on 23 December 2026)
+- A Payback Illustration With Stated Assumptions
+- What a Battery Costs and Holds
+- Safety and Placement: What the Sources Say
+- Rules, Registration and Grants
+- A battery is not required: the kit works without one, and storage only changes what happens to surplus power.
+- In PromptQuorum's illustration, a stored kilowatt-hour is worth import price × 85% efficiency − export credit: 29.75 ct at a 35 ct import price and no export credit, and a loss at a full-price export credit.
+- The Verbraucherzentrale (24 July 2026) gives about €500 to €1,000 extra for storage on a small plant; the Verbraucherzentrale Niedersachsen (1 July 2026) gives €200 to €400 per kWh of capacity.
+- The German product standard excludes storage (DKE, 17 December 2025); a Berlin fire-service FAQ on lithium-ion batteries in homes (January 2025) says not to charge them in escape routes and to keep them away from combustible items. It is not written for balcony storage.
+- Registration guidance differs between the Verbraucherzentrale and the ADAC, and the amended EEG takes effect mostly on 1 January 2027 (Bundesrat): confirm with your grid operator before buying.
+- Grants for storage on plug-in devices are rare. PromptQuorum did not test any battery; every source was read on 23 December 2026. This is not legal or electrical advice.
+- **No, you don't need a battery — balcony solar feeds your home wiring through the plug with or without storage.** A battery changes what happens to surplus power only: what your panels produce beyond what the home uses at that moment.
+- Without storage, the Bundesnetzagentur (read on 23 December 2026) says the standard case under the German special rules is unpaid acceptance of surplus by the grid operator, with no feed-in tariff. Rules in other countries differ.
+- **What decides it is the gap between what one kilowatt-hour costs you to import and what you are credited for exporting one, after the battery's losses.** PromptQuorum's illustration: value of a stored kWh = import price × round-trip efficiency − export credit.
+- The table is an illustration with assumed inputs, not a tariff or a forecast. Assumed: import price 35 ct/kWh (the ADAC and HTW Berlin example uses 35 ct; BDEW, page dated 28 October 2026, gives 37.3 ct/kWh as the 2026 average German household price so far) and a round-trip efficiency of 85%.
+- For US readers, the EIA (Electric Power Monthly, Table 5.6.A, released 22 December 2026) lists an average residential price of 18.64 cents per kWh for October 2026 (preliminary), from 12.78 cents in Utah to 49.68 cents in Hawaii. Your export credit depends on your utility's tariff, so check your bil
+- 0 ct (unpaid, German standard case)
+- 17.5 ct (half the import price)
+- 35 ct (full import price)
+- 29.75 − 35 = −5.25 ct (a loss)
+- A balcony solar battery can only pay off where the import price, after the battery's losses, is higher than the credit paid for exported power.
+- If you get paid almost full price for extra solar power, a battery solves a problem you don't have.
+- A Payback Illustration With Stated Assumptions
+- **With the assumed inputs below, a €600 battery pays back in about 3.7 to 11.2 years, depending mainly on how many full cycles it runs a year.** This is PromptQuorum arithmetic, not a measured result. Assumed: price €600, 2 kWh nominal and 1.8 kWh usable, 85% round-trip efficiency, import price 35 c
+- A small kit seldom has enough surplus to fill a battery every day, least of all in winter, so the cycle count is the first input to check.
+- What a Battery Costs and Holds
+- **Independent guides put storage alone at roughly €200 to €400 per kWh of capacity, or about €300 to €1,000 per unit.** The Verbraucherzentrale Niedersachsen (page dated 1 July 2026) gives €200 to €400 per kWh and says simple models start below €300. The ADAC (2 December 2026) lists DC retrofit unit
+- The ADAC (page dated 2 December 2026) gives the life of a storage unit as 10 to 15 years and says AC storage usually also needs a smart meter or reading head for about €70 to €100.
+- The ADAC's own example, calculated with the HTW Berlin simulator for an 880 W system at 35 ct/kWh over 15 years, prices the system at €350 without and €950 with a 2,000 Wh storage. Payback is about 4 years without and 5 years with storage for a one-person household (1,200 kWh a year), and about 3 ve
+- For size, the ADAC cites an HTW Berlin rule of thumb of at most 1.5 kWh of usable capacity per kWp of modules, usually 1 to 1.5 kWh for two modules. The Verbraucherzentrale Niedersachsen suggests about 1 kWh of capacity per 1,000 kWh of annual consumption. Vattenfall (read on 23 December 2026) says 
+- A battery cannot create energy: it stores only what the panels produce beyond what the home uses at that moment. In an HTW Berlin calculation quoted by Vattenfall (3,500 kWh a year, three 450 W modules facing south), utilisation of the solar yield rises from 61% without storage to 92% with a 2.5 kWh
+- Stiftung Warentest (published 19 March 2026, issue 4/26) tested five storage units of 1.92 to 2.69 kWh priced at about €700 to €1,000 (Geizhals, February 2026) and says not all units deliver the energy promised. On Anker's German page (read on 23 December 2026) the Solarbank 3 E2700 Pro is listed wi
+- Safety and Placement: What the Sources Say
+- **PromptQuorum found no figure on how often balcony batteries catch fire in the pages it read on 23 December 2026, and did not test any battery.** What the sources do say is below.
+- The Berliner Feuerwehr FAQ on storing and charging battery systems in residential buildings (dated January 2025) covers lithium-ion batteries in general, including e-bikes, and is not written for balcony storage. It lists fire, mechanical, hazardous-substance, electrical and explosion hazards, and s
+- Its recommendations: follow the manufacturer's instructions, never charge in escape routes such as a hallway, keep at least 2.5 m from combustible items, charge only in rooms with smoke alarms, use only approved chargers and undamaged batteries, and keep batteries in dry, ventilated rooms away from 
+- On standards, DKE (page dated 17 December 2025) says DIN VDE V 0126-95 does not cover plug-in devices with storage and that committee DKE/K 373 has begun planning a further part. The Verbraucherzentrale (21 October 2026) says no date is given for it; the ADAC (2 December 2026) says no product standa
+- Stiftung Warentest reports that four of five tested units let water into their integrated sockets in a heavy-rain test and that three received an overall \"Mangelhaft\" because of electromagnetic interference. The visible text names no fire or overheating findings; the full results are paywalled and
+- pv magazine (18 September 2026) reports that the regional courts of Bochum and Osnabrück barred dealers from selling certain plug-in storage units that connect more than 960 W of module power without line overload protection and from advertising them as plug and play. The plaintiff, Indielux, says t
+- On placement, the Verbraucherzentrale Niedersachsen recommends a protected, ventilated spot such as a garage, utility room or covered balcony and says frost and strong temperature swings can speed up cell ageing. The ADAC says a battery box may stand outdoors all year if protected from extreme heat 
+- Rules, Registration and Grants
+- **In Germany, guidance on registering storage differs between sources.** The Bundesnetzagentur (read on 23 December 2026) says plug-in devices within the limits of 800 VA inverter output and 2,000 W of modules go into the Marktstammdatenregister only, with no notification to the grid operator; the p
+- The Bundesrat (18 December 2026) let the amended EEG pass and says it takes effect mostly on 1 January 2027. The committee text (Bundestag Drucksache 21/9691) defines a plug-in solar device as including, where present, a storage unit operated behind the same inverter. PromptQuorum has not read the p
+- In the US, Maine's statute (Title 35-A, §3475, read on 23 December 2026) covers plug-in photovoltaic and plug-in battery systems with export capacity of 1,200 watts or less that are UL 3700 listed or certified or configured under the National Electrical Code. Up to 420 W of combined inverter output 
+- Utah's enrolled HB 340 (effective 7 May 2025) defines a \"portable solar generation device\" as a moveable photovoltaic device of not more than 1,200 watts; PromptQuorum found no mention of batteries or storage in the text it read. See [Is Balcony Solar Legal in Utah?](/prompt-bites/is-balcony-solar
+- **Grants for the storage unit are rare.** The ADAC says some states and municipalities pay 50 to 500 euros for plug-in solar depending on location and module power, that grants for the battery itself are rare, and that some programmes must be applied for before buying. The IBB says Berlin's SolarPLU
+- In Korea, a news report (26 September 2026) says Jeonju city funds 80% of a 1,000,000 won installation of 500 W of balcony solar, leaving the household 200,000 won; the report does not mention batteries. In Japan, Selectra Japan (page dated 9 December 2026) says connecting a panel to a household out
+- **A battery does not turn balcony solar into a whole-home power source: it stores and shifts the surplus of a small kit.** The Verbraucherzentrale (24 July 2026) says most storage units can act as an emergency source through a dedicated socket during an outage, not for the whole home, recharging fro
+- It also adds steps: a second product to register, mount and keep within its temperature range, and in Germany guidance on the registration route that differs between sources.
+- Check your country's rules for storage-equipped systems before buying: the product standard, the registration route and grants can differ from a panel-only kit.
+- Yes. The panels and micro-inverter work without storage; a battery only changes what happens to surplus power beyond what the home uses at that moment. PromptQuorum did not test any battery.
+- It flows to the grid. The Bundesnetzagentur (read on 23 December 2026) says the standard case under the German special rules is unpaid acceptance with no feed-in tariff; elsewhere the credit depends on your utility's tariff.
+- Compare your import price, after the battery's losses, with your export credit; in PromptQuorum's illustration a stored kilowatt-hour is worth import price × 85% − export credit. Then check how many full cycles your surplus can fill a year, since that drives payback.
+- How much does a balcony solar battery cost?
+- The Verbraucherzentrale Niedersachsen (1 July 2026) gives €200 to €400 per kWh of capacity and the ADAC (2 December 2026) about €300 to €1,000 for storage alone, in Germany. Prices change quickly, so check current offers.
+- What size battery do I need?
+- The ADAC cites an HTW Berlin rule of at most 1.5 kWh of usable capacity per kWp of modules, and the Verbraucherzentrale Niedersachsen about 1 kWh per 1,000 kWh of annual use. A larger unit than your usual surplus sits partly empty.
+- Is a balcony solar battery safe?
+- PromptQuorum did not test any battery and found no fire-frequency figure in the pages it read. A Berlin fire-service FAQ on lithium-ion batteries in homes (January 2025) says not to charge them in escape routes and to keep them away from combustible items; the DKE says the German product standard do
+- Sources differ. The Verbraucherzentrale (21 October 2026) says storage must also be reported to the grid operator; the ADAC (2 December 2026) says no separate grid-operator registration is needed but many operators check AC-coupled storage. Storage is also entered in the Marktstammdatenregister. Con
+- Is there a grant for a balcony solar battery?
+- Rarely. The ADAC says grants for the battery itself are rare, and the IBB says Berlin's SolarPLUS excludes storage for plug-in devices. In the US, the IRS says the Residential Clean Energy Credit is not available for property placed in service after 31 December 2025.
+- Not the whole home. The Verbraucherzentrale (24 July 2026) says most storage units can supply a dedicated emergency socket during an outage while recharging from the modules.
+- In the ADAC's example, payback was shorter without storage (about 4 versus 5 years for a one-person household), so measuring your surplus before buying is a cautious order. That is PromptQuorum's reading, not a source statement.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — Consumer body, page dated 1 July 2026: €200 to €400 per kWh, capacity range
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — Consumer body, page dated 24 July 2026: extra cost of €500 to €1,000, grid-operator report, emergency socket
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Consumer body, page dated 21 October 2026: product standard and storage registration
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Automobile club, page dated 2 December 2026: prices, sizing, payback example, grants
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — Regulator: registration, limits and unpaid acceptance in the standard case; no mention of storage
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Standards body, page dated 17 December 2025: standard excludes storage
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Session of 18 December 2026: law passed, mostly in force 1 January 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Committee text: plug-in solar device includes a storage unit behind the same inverter (German PDF)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — Published 19 March 2026: five units tested; visible summary only, details paywalled
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — Report of 18 September 2026 relaying the plaintiff's account of two court decisions
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — Fire service, dated January 2025: lithium-ion batteries in homes, general guidance (German PDF)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — Energy supplier: HTW Berlin example with utilisation figures
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — Industry association, page dated 28 October 2026: 37.3 ct/kWh average household price
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — US residential prices, released 22 December 2026
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Germany)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — Maker's page: capacity, cell chemistry, IP rating, warranty and safety claims
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — Berlin development bank: storage for plug-in solar devices excluded
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — Berlin: no new applications for plug-in solar grants
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — US tax authority, page dated 23 November 2026: credit ended for property placed in service after 2025
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — Plug-in photovoltaic and battery systems up to 1,200 W
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Portable solar generation devices up to 1,200 W
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — News report of 26 September 2026 (Korean): 80% support, 500 W per household
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Page dated 9 December 2026 (Japanese): grid-connection steps and portable power station route
+- [Balcony Solar Batteries: Is Storage Becoming Standard?](/balcony-solar/balcony-solar-battery-storage-standard-2027) — German storage rules, entry prices and tariff-arbitrage evidence to weigh alongside this decision framework
+- [Balcony Solar Batteries Compared](/balcony-solar/best-balcony-solar-batteries-2026) — vendor-stated prices and specifications for four battery families
+- [Balcony Solar Sizing, Yield and Payback](/balcony-solar/balcony-solar-sizing-yield-payback) — how to size the kit that feeds a battery
+- [Balkonkraftwerk: Germany's Balcony Solar Rules](/balcony-solar/balkonkraftwerk-germany-rules) — registration and limits for systems without storage
+- A balcony solar battery is optional. Costs, size, safety and registration as stated by German consumer bodies, plus a payback example. Not tested.
+- La batería es opcional en la energía solar de balcón, y que compense depende de cifras que puedes comprobar tú mismo. Esta página reúne lo que dicen organizaciones de consumidores alemanas, un cuerpo de bomberos, un organismo de normalización e informes judiciales sobre costes, seguridad y normas de
+- La batería para solar de balcón es opcional. Costes, tamaño, seguridad y registro según organismos alemanes, más un ejemplo de amortización. Sin pruebas.
+- Compradores de energía solar de balcón que dudan si añadir una batería
+- merece la pena una batería de balcón
+- precio batería solar de balcón
+- es segura una batería de balcón
+- **No — la energía solar de balcón funciona sin batería.** Verbraucherzentrale (24 de julio de 2026, leída el 23 de diciembre de 2026) cifra el sobrecoste en 500 a 1.000 €; compensa según tu precio de la luz y el abono por verter. PromptQuorum no probó ninguna batería.
+- ¿Necesito una batería para la energía solar de balcón?
+- No. La energía solar de balcón funciona sin batería; el almacenamiento solo cambia lo que ocurre con el excedente. La Verbraucherzentrale (página del 24 de julio de 2026, leída el 23 de diciembre de 2026) indica unos 500 a 1.000 € más para una instalación pequeña con almacenamiento. Que compense dep
+- La batería es opcional; sin ella, el excedente va a la red, sin remuneración en el caso estándar según las normas especiales alemanas (Bundesnetzagentur, leído el 23 de diciembre de 2026)
+- Ilustración con supuestos indicados: un kilovatio hora almacenado vale precio de compra × rendimiento − abono por vertido
+- La norma de producto alemana DIN VDE V 0126-95 no cubre los equipos con almacenamiento (DKE, 17 de diciembre de 2025)
+- Las indicaciones de registro difieren entre la Verbraucherzentrale y el ADAC; confírmalas con tu gestor de red
+- Las ayudas para almacenamiento en equipos enchufables son raras (ADAC, 2 de diciembre de 2026); SolarPLUS de Berlín las excluye (IBB, leído el 23 de diciembre de 2026)
+- La cifra que realmente decide
+- Ejemplo de amortización con supuestos indicados
+- Qué cuesta y qué capacidad tiene una batería
+- Seguridad y ubicación: qué dicen las fuentes
+- Normas, registro y ayudas
+- No hace falta batería: el equipo funciona sin ella, y el almacenamiento solo cambia lo que ocurre con el excedente.
+- En la ilustración de PromptQuorum, un kilovatio hora almacenado vale precio de compra × 85 % de rendimiento − abono por vertido: 29,75 ct con un precio de compra de 35 ct y sin abono, y una pérdida si el abono es el precio completo.
+- La Verbraucherzentrale (24 de julio de 2026) indica unos 500 a 1.000 € más por el almacenamiento en una instalación pequeña; la Verbraucherzentrale Niedersachsen (1 de julio de 2026) indica de 200 a 400 € por kWh de capacidad.
+- La norma de producto alemana excluye el almacenamiento (DKE, 17 de diciembre de 2025); una ficha de preguntas de los bomberos de Berlín sobre baterías de iones de litio en viviendas (enero de 2025) dice que no se carguen en vías de evacuación y que se mantengan lejos de objetos combustibles. No está
+- Las indicaciones de registro difieren entre la Verbraucherzentrale y el ADAC, y la EEG modificada entra en vigor en su mayor parte el 1 de enero de 2027 (Bundesrat): confírmalo con tu gestor de red antes de comprar.
+- Las ayudas para almacenamiento en equipos enchufables son raras. PromptQuorum no probó ninguna batería; todas las fuentes se leyeron el 23 de diciembre de 2026. Esto no es asesoramiento jurídico ni eléctrico.
+- **No necesitas una batería: la energía solar de balcón alimenta la instalación de tu casa a través del enchufe, con o sin almacenamiento.** La batería solo cambia lo que ocurre con el excedente: lo que producen tus paneles por encima de lo que la casa consume en ese momento.
+- Sin almacenamiento, la Bundesnetzagentur (leído el 23 de diciembre de 2026) indica que, según las normas especiales alemanas, lo habitual es que el gestor de red acepte el excedente sin remuneración, sin tarifa de inyección. Las normas de otros países son distintas.
+- La cifra que realmente decide
+- **Lo que decide es la diferencia entre lo que te cuesta comprar un kilovatio hora y lo que te abonan por verter uno, después de las pérdidas de la batería.** La ilustración de PromptQuorum: valor de un kWh almacenado = precio de compra × rendimiento de ida y vuelta − abono por vertido.
+- La tabla es una ilustración con datos supuestos, no una tarifa ni una previsión. Se supone un precio de compra de 35 ct/kWh (el ejemplo de ADAC y HTW Berlín usa 35 ct; BDEW, página del 28 de octubre de 2026, indica 37,3 ct/kWh como precio medio de los hogares alemanes en 2026 hasta ahora) y un rendi
+- Para lectores de EE. UU., la EIA (Electric Power Monthly, tabla 5.6.A, publicada el 22 de diciembre de 2026) recoge un precio residencial medio de 18,64 centavos por kWh en octubre de 2026 (preliminar), desde 12,78 centavos en Utah hasta 49,68 centavos en Hawái. Tu abono por vertido depende de la ta
+- 0 ct (sin pago, caso estándar alemán)
+- Valor de 1 kWh almacenado
+- 17,5 ct (la mitad del precio de compra)
+- Valor de 1 kWh almacenado
+- 35 ct (precio de compra completo)
+- Valor de 1 kWh almacenado
+- 29,75 − 35 = −5,25 ct (una pérdida)
+- Valor de 1 kWh almacenado
+- Una batería para solar de balcón solo puede compensar si el precio de compra, tras las pérdidas de la batería, supera lo que se abona por la energía vertida.
+- Si te pagan casi el precio completo por la energía solar sobrante, una batería resuelve un problema que no tienes.
+- Ejemplo de amortización con supuestos indicados
+- **Con los datos supuestos de abajo, una batería de 600 € se amortiza en unos 3,7 a 11,2 años, según sobre todo cuántos ciclos completos haga al año.** Es un cálculo de PromptQuorum, no un resultado medido. Supuestos: precio 600 €, 2 kWh nominales y 1,8 kWh utilizables, rendimiento de ida y vuelta de
+- Un equipo pequeño rara vez tiene excedente suficiente para llenar una batería cada día, y menos en invierno, así que el número de ciclos es el primer dato que conviene comprobar.
+- Qué cuesta y qué capacidad tiene una batería
+- **Las guías independientes sitúan el almacenamiento solo en unos 200 a 400 € por kWh de capacidad, o unos 300 a 1.000 € por unidad.** La Verbraucherzentrale Niedersachsen (página del 1 de julio de 2026) indica de 200 a 400 € por kWh y dice que los modelos sencillos empiezan por debajo de 300 €. El A
+- El ADAC (página del 2 de diciembre de 2026) da una vida de 10 a 15 años para una unidad de almacenamiento y dice que el almacenamiento en CA suele necesitar además un contador inteligente o un cabezal de lectura por unos 70 a 100 €.
+- El ejemplo propio del ADAC, calculado con el simulador de la HTW Berlín para una instalación de 880 W a 35 ct/kWh durante 15 años, fija el sistema en 350 € sin almacenamiento y en 950 € con un almacenamiento de 2.000 Wh. La amortización es de unos 4 años sin almacenamiento y 5 con él para un hogar d
+- Sobre el tamaño, el ADAC cita una regla práctica de la HTW Berlín de como máximo 1,5 kWh de capacidad utilizable por kWp de módulos, normalmente de 1 a 1,5 kWh para dos módulos. La Verbraucherzentrale Niedersachsen sugiere unos 1 kWh de capacidad por cada 1.000 kWh de consumo anual. Vattenfall (leíd
+- Una batería no crea energía: solo almacena lo que producen los paneles por encima de lo que la casa consume en ese momento. En un cálculo de la HTW Berlín citado por Vattenfall (3.500 kWh al año, tres módulos de 450 W orientados al sur), el aprovechamiento de la producción solar sube del 61 % sin al
+- Stiftung Warentest (publicado el 19 de marzo de 2026, número 4/26) probó cinco unidades de almacenamiento de 1,92 a 2,69 kWh con precios de unos 700 a 1.000 € (Geizhals, febrero de 2026) y dice que no todas entregan la energía prometida. En la página alemana de Anker (leída el 23 de diciembre de 202
+- Seguridad y ubicación: qué dicen las fuentes
+- **PromptQuorum no encontró en las páginas leídas el 23 de diciembre de 2026 ninguna cifra sobre la frecuencia con que arden las baterías de balcón, y no probó ninguna batería.** Lo que sí dicen las fuentes está a continuación.
+- Las preguntas frecuentes de los bomberos de Berlín (Berliner Feuerwehr) sobre almacenamiento y carga de baterías en edificios de viviendas (de enero de 2025) tratan las baterías de iones de litio en general, incluidas las de bicicletas eléctricas, y no están escritas para el almacenamiento de balcón
+- Sus recomendaciones: seguir las instrucciones del fabricante, no cargar nunca en vías de evacuación como un pasillo, mantener al menos 2,5 m de distancia respecto a objetos combustibles, cargar solo en estancias con detectores de humo, usar solo cargadores homologados y baterías en buen estado, y gu
+- Sobre normas, DKE (página del 17 de diciembre de 2025) dice que DIN VDE V 0126-95 no cubre los equipos enchufables con almacenamiento y que el comité DKE/K 373 ha empezado a planificar otra parte. La Verbraucherzentrale (21 de octubre de 2026) dice que no se indica fecha para ella; el ADAC (2 de dic
+- Stiftung Warentest informa de que en cuatro de cinco unidades probadas entró agua en las tomas integradas durante una prueba de lluvia intensa y de que tres recibieron un «Mangelhaft» (deficiente) global por interferencias electromagnéticas. El texto visible no menciona hallazgos de incendio ni de s
+- pv magazine (18 de septiembre de 2026) informa de que los tribunales regionales de Bochum y Osnabrück prohibieron a comerciantes vender ciertas unidades de almacenamiento enchufables que conectan más de 960 W de potencia de módulos sin protección contra sobrecarga de línea y anunciarlas como plug an
+- Sobre la ubicación, la Verbraucherzentrale Niedersachsen recomienda un lugar protegido y ventilado, como un garaje, un cuarto de servicio o un balcón cubierto, y dice que las heladas y los cambios fuertes de temperatura pueden acelerar el envejecimiento de las celdas. El ADAC dice que una caja de ba
+- Normas, registro y ayudas
+- **En Alemania, las indicaciones sobre el registro del almacenamiento difieren según la fuente.** La Bundesnetzagentur (leído el 23 de diciembre de 2026) dice que los equipos enchufables dentro de los límites de 800 VA de potencia del inversor y 2.000 W de módulos solo se inscriben en el Marktstammda
+- El Bundesrat (18 de diciembre de 2026) dejó pasar la EEG modificada y dice que entra en vigor en su mayor parte el 1 de enero de 2027. El texto de la comisión (Bundestag, Drucksache 21/9691) define un equipo solar enchufable como incluyendo, cuando exista, una unidad de almacenamiento que funcione d
+- En EE. UU., la ley de Maine (título 35-A, §3475, leída el 23 de diciembre de 2026) cubre sistemas fotovoltaicos y de baterías enchufables con capacidad de exportación de 1.200 vatios o menos que figuren o estén certificados según UL 3700 o estén configurados según el National Electrical Code. El cli
+- El HB 340 de Utah, en su versión aprobada (en vigor desde el 7 de mayo de 2025), define un «portable solar generation device» como un dispositivo fotovoltaico móvil de no más de 1.200 vatios; PromptQuorum no encontró mención de baterías ni de almacenamiento en el texto que leyó. Mira [¿Es legal el s
+- **Las ayudas para la propia unidad de almacenamiento son raras.** El ADAC dice que algunos estados y municipios pagan de 50 a 500 euros por solar enchufable según la ubicación y la potencia de los módulos, que las ayudas para la propia batería son raras y que algunos programas deben solicitarse ante
+- En Corea, una noticia (26 de septiembre de 2026) dice que la ciudad de Jeonju financia el 80 % de una instalación de 1.000.000 de wones con 500 W de solar de balcón, de modo que el hogar paga 200.000 wones; la noticia no menciona baterías. En Japón, Selectra Japan (actualizado el 9 de diciembre de 2
+- **Una batería no convierte la energía solar de balcón en una fuente para toda la casa: almacena y traslada el excedente de un equipo pequeño.** La Verbraucherzentrale (24 de julio de 2026) dice que la mayoría de las unidades de almacenamiento pueden actuar como fuente de emergencia mediante una toma
+- También añade pasos: un segundo producto que registrar, montar y mantener dentro de su rango de temperatura, y en Alemania unas indicaciones de registro que difieren según la fuente.
+- Esto es una visión general, no asesoramiento jurídico ni eléctrico: confirma las normas que te afectan con tu gestor de red, tu propietario o un profesional cualificado.
+- Comprueba las normas de tu país para sistemas con almacenamiento antes de comprar: la norma de producto, el registro y las ayudas pueden diferir de un equipo solo con paneles.
+- ¿Funcionará mi instalación solar de balcón sin batería?
+- Sí. Los paneles y el microinversor funcionan sin almacenamiento; una batería solo cambia lo que ocurre con el excedente por encima de lo que la casa consume en ese momento. PromptQuorum no probó ninguna batería.
+- ¿Qué pasa con la energía sobrante si no tengo batería?
+- Va a la red. La Bundesnetzagentur (leído el 23 de diciembre de 2026) dice que el caso estándar según las normas especiales alemanas es la aceptación sin pago y sin tarifa de inyección; en otros lugares el abono depende de la tarifa de tu compañía.
+- ¿Cómo sé si una batería me compensa?
+- Compara tu precio de compra, tras las pérdidas de la batería, con tu abono por vertido; en la ilustración de PromptQuorum un kilovatio hora almacenado vale precio de compra × 85 % − abono por vertido. Luego mira cuántos ciclos completos puede llenar tu excedente al año, porque eso determina la amort
+- ¿Cuánto cuesta una batería para solar de balcón?
+- La Verbraucherzentrale Niedersachsen (1 de julio de 2026) indica de 200 a 400 € por kWh de capacidad y el ADAC (2 de diciembre de 2026) unos 300 a 1.000 € solo por el almacenamiento, en Alemania. Los precios cambian rápido, así que revisa las ofertas actuales.
+- ¿Qué tamaño de batería necesito?
+- El ADAC cita una regla de la HTW Berlín de como máximo 1,5 kWh de capacidad utilizable por kWp de módulos, y la Verbraucherzentrale Niedersachsen unos 1 kWh por cada 1.000 kWh de consumo anual. Una unidad mayor que tu excedente habitual queda parcialmente vacía.
+- ¿Es segura una batería para solar de balcón?
+- PromptQuorum no probó ninguna batería y no encontró una cifra de frecuencia de incendios en las páginas leídas. Unas preguntas frecuentes de los bomberos de Berlín sobre baterías de iones de litio en viviendas (enero de 2025) dicen que no se carguen en vías de evacuación y que se mantengan lejos de 
+- ¿Cambia una batería el registro en Alemania?
+- Las fuentes difieren. La Verbraucherzentrale (21 de octubre de 2026) dice que el almacenamiento debe comunicarse también al gestor de red; el ADAC (2 de diciembre de 2026) dice que no hace falta un registro aparte ante el gestor de red, pero que muchos gestores revisan el almacenamiento acoplado en 
+- ¿Hay ayudas para una batería de solar de balcón?
+- Rara vez. El ADAC dice que las ayudas para la propia batería son raras, y el IBB dice que SolarPLUS de Berlín excluye el almacenamiento en equipos enchufables. En EE. UU., el IRS dice que el Residential Clean Energy Credit no está disponible para bienes puestos en servicio después del 31 de diciembr
+- ¿Puede una batería alimentar mi casa durante un corte?
+- No toda la casa. La Verbraucherzentrale (24 de julio de 2026) dice que la mayoría de las unidades de almacenamiento pueden alimentar una toma de emergencia dedicada durante un corte mientras se recargan desde los módulos.
+- En el ejemplo del ADAC, la amortización fue más corta sin almacenamiento (unos 4 años frente a 5 para un hogar de una persona), así que medir tu excedente antes de comprar es un orden prudente. Es la lectura de PromptQuorum, no una afirmación de una fuente.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — Organización de consumidores, página del 1 de julio de 2026: 200 a 400 € po
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — Organización de consumidores, página del 24 de julio de 2026: sobrecoste de 500 a 1.000 €, aviso al gestor de red, tom
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Organización de consumidores, página del 21 de octubre de 2026: norma de producto y registro d
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Club del automóvil, página del 2 de diciembre de 2026: precios, dimensionado, ejemplo de amortización, ayudas
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — Regulador: registro, límites y aceptación sin pago en el caso estándar; sin mención del almacenamiento
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Organismo de normalización, página del 17 de diciembre de 2025: la norma excluye el almacenamiento
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Sesión del 18 de diciembre de 2026: ley aprobada, en vigor en su mayor parte el 1 de enero de 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Texto de la comisión: el equipo solar enchufable incluye almacenamiento tras el mismo inversor (PDF en alemán)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — Publicado el 19 de marzo de 2026: cinco unidades probadas; solo resumen visible, detalles de pago
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — Artículo del 18 de septiembre de 2026 con la versión de la demandante sobre dos resoluciones ju
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — Bomberos, enero de 2025: baterías de iones de litio en viviendas, indicaciones generales (PDF en alemán)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — Comercializadora: ejemplo de la HTW Berlín con cifras de aprovechamiento
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — Asociación del sector, página del 28 de octubre de 2026: 37,3 ct/kWh de precio medio para hogares
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Precios residenciales de EE. UU., publicados el 22 de diciembre de 2026 (en inglés)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Alemania)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — Página del fabricante: capacidad, química de celdas, grado IP, garantía y afirmaciones de seguridad
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — Banco de fomento de Berlín: almacenamiento en solar enchufable excluido
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — Berlín: sin nuevas solicitudes de ayudas para solar enchufable
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — Hacienda de EE. UU., actualizado el 23 de noviembre de 2026: crédito terminado para bienes puestos en servicio tras 2025 (en inglés)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — Sistemas fotovoltaicos y de baterías enchufables de hasta 1.200 W (en inglés)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositivos solares portátiles de hasta 1.200 W (en inglés)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Noticia del 26 de septiembre de 2026 (en coreano): 80 % de ayuda, 500 W por hogar
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Actualizado el 9 de diciembre de 2026 (en japonés): pasos de conexión a la red y vía de la estación de energía portátil
+- [Baterías para solar de balcón: ¿se vuelve estándar el almacenamiento?](/es/balcony-solar/balcony-solar-battery-storage-standard-2027) — normas alemanas de almacenamiento, precios de entrada y pruebas de arbitraje tarifario para valorar junto a este marco de decisión
+- [Baterías para solar de balcón comparadas](/es/balcony-solar/best-balcony-solar-batteries-2026) — precios y especificaciones indicados por los fabricantes de cuatro familias de baterías
+- [Solar de balcón: dimensionado, producción y amortización](/es/balcony-solar/balcony-solar-sizing-yield-payback) — cómo dimensionar el equipo que alimenta una batería
+- [Balkonkraftwerk: las normas alemanas del solar de balcón](/es/balcony-solar/balkonkraftwerk-germany-rules) — registro y límites para sistemas sin almacenamiento
+- [Mejor hardware para una casa inteligente local](/es/smart-home/best-hardware-for-local-smart-home) — Pi frente a mini PC, NAS y servidor: la batería como parte de tu infraestructura doméstica local
+- [Convierte tu casa en una microrred de energía](/es/smart-home/home-as-energy-microgrid) — entre clústeres: cómo encaja una batería de solar de balcón en la planificación de respaldo y prioridad de circuitos
+- [Gestión local de energía en casa inteligente](/es/smart-home/local-smart-home-energy-management) — entre clústeres: automatizaciones de desplazamiento de carga que usan la energía almacenada de esta batería
+- La batería para solar de balcón es opcional. Costes, tamaño, seguridad y registro según organismos alemanes, más un ejemplo de amortización. Sin pruebas.
+- Compradores de energía solar de balcón que dudan si añadir una batería
+- Batería para solar de balcón
+- Economía del almacenamiento de energía
+- A bateria é opcional na energia solar de varanda, e se ela compensa depende de números que você mesmo pode conferir. Esta página reúne o que órgãos alemães de defesa do consumidor, um corpo de bombeiros, uma entidade de normalização e relatos de tribunais dizem sobre custos, segurança e regras do ar
+- A bateria para solar de varanda é opcional. Custos, tamanho, segurança e registro segundo órgãos alemães, mais um exemplo de retorno. Sem testes.
+- Compradores de energia solar de varanda decidindo se adicionam uma bateria
+- vale a pena bateria para solar de varanda
+- preço bateria solar de varanda
+- bateria solar de varanda é segura
+- **Não — a energia solar de varanda funciona sem bateria.** A Verbraucherzentrale (24 de julho de 2026, lida em 23 de dezembro de 2026) estima o custo extra em 500 a 1.000 €; compensar depende do preço da energia e do crédito de injeção. A PromptQuorum não testou bateria.
+- Preciso de uma bateria para a energia solar de varanda?
+- Não. A energia solar de varanda funciona sem bateria; o armazenamento só muda o que acontece com o excedente. A Verbraucherzentrale (página de 24 de julho de 2026, lida em 23 de dezembro de 2026) indica cerca de 500 a 1.000 € a mais para uma instalação pequena com armazenamento. Se compensa depende 
+- A bateria é opcional; sem ela, o excedente vai para a rede, sem pagamento no caso padrão segundo as regras especiais alemãs (Bundesnetzagentur, lido em 23 de dezembro de 2026)
+- Ilustração com premissas indicadas: um quilowatt-hora armazenado vale preço de compra × eficiência − crédito pela injeção
+- A norma de produto alemã DIN VDE V 0126-95 não cobre equipamentos com armazenamento (DKE, 17 de dezembro de 2025)
+- As orientações de registro diferem entre a Verbraucherzentrale e o ADAC; confirme com a distribuidora
+- Subsídios para armazenamento em equipamentos plug-in são raros (ADAC, 2 de dezembro de 2026); o SolarPLUS de Berlim os exclui (IBB, lido em 23 de dezembro de 2026)
+- O número que realmente decide
+- Exemplo de retorno com premissas indicadas
+- Quanto custa e quanto armazena uma bateria
+- Segurança e local de instalação: o que dizem as fontes
+- Regras, registro e subsídios
+- A bateria não é obrigatória: o kit funciona sem ela, e o armazenamento só muda o que acontece com o excedente.
+- Na ilustração da PromptQuorum, um quilowatt-hora armazenado vale preço de compra × 85 % de eficiência − crédito pela injeção: 29,75 ct com preço de compra de 35 ct e sem crédito, e prejuízo se o crédito for o preço cheio.
+- A Verbraucherzentrale (24 de julho de 2026) indica cerca de 500 a 1.000 € a mais pelo armazenamento numa instalação pequena; a Verbraucherzentrale Niedersachsen (1 de julho de 2026) indica de 200 a 400 € por kWh de capacidade.
+- A norma de produto alemã exclui o armazenamento (DKE, 17 de dezembro de 2025); um FAQ dos bombeiros de Berlim sobre baterias de íon de lítio em residências (janeiro de 2025) diz para não carregá-las em rotas de fuga e mantê-las longe de objetos combustíveis. Ele não foi escrito para armazenamento de
+- As orientações de registro diferem entre a Verbraucherzentrale e o ADAC, e a EEG alterada entra em vigor em grande parte em 1º de janeiro de 2027 (Bundesrat): confirme com a distribuidora antes de comprar.
+- Subsídios para armazenamento em equipamentos plug-in são raros. A PromptQuorum não testou nenhuma bateria; todas as fontes foram lidas em 23 de dezembro de 2026. Isto não é aconselhamento jurídico nem elétrico.
+- **Não, você não precisa de bateria — a energia solar de varanda alimenta a fiação da casa pela tomada, com ou sem armazenamento.** A bateria só muda o que acontece com o excedente: o que os painéis produzem além do que a casa consome naquele momento.
+- Sem armazenamento, a Bundesnetzagentur (lido em 23 de dezembro de 2026) diz que o caso padrão segundo as regras especiais alemãs é a aceitação do excedente pela operadora da rede sem pagamento, sem tarifa de injeção. As regras de outros países são diferentes.
+- O número que realmente decide
+- **O que decide é a diferença entre o que custa comprar um quilowatt-hora e o que se recebe de crédito por injetar um, depois das perdas da bateria.** A ilustração da PromptQuorum: valor de um kWh armazenado = preço de compra × eficiência de ida e volta − crédito pela injeção.
+- A tabela é uma ilustração com valores supostos, não uma tarifa nem uma previsão. Supõe-se preço de compra de 35 ct/kWh (o exemplo do ADAC e da HTW Berlim usa 35 ct; a BDEW, página de 28 de outubro de 2026, indica 37,3 ct/kWh como preço médio das residências alemãs em 2026 até agora) e eficiência de 
+- Para leitores dos EUA, a EIA (Electric Power Monthly, tabela 5.6.A, divulgada em 22 de dezembro de 2026) lista um preço residencial médio de 18,64 centavos por kWh em outubro de 2026 (preliminar), de 12,78 centavos em Utah a 49,68 centavos no Havaí. Seu crédito pela injeção depende da tarifa da sua 
+- Crédito injeção (suposto)
+- 0 ct (sem pagamento, caso padrão alemão)
+- Valor de 1 kWh armazenado
+- Crédito injeção (suposto)
+- 17,5 ct (metade do preço de compra)
+- Valor de 1 kWh armazenado
+- Crédito injeção (suposto)
+- 35 ct (preço de compra cheio)
+- Valor de 1 kWh armazenado
+- 29,75 − 35 = −5,25 ct (prejuízo)
+- Crédito injeção (suposto)
+- Valor de 1 kWh armazenado
+- Uma bateria para solar de varanda só pode compensar se o preço de compra, depois das perdas da bateria, for maior que o crédito pago pela energia injetada.
+- Se você recebe quase o preço cheio pela energia solar excedente, a bateria resolve um problema que você não tem.
+- Exemplo de retorno com premissas indicadas
+- **Com os valores supostos abaixo, uma bateria de 600 € se paga em cerca de 3,7 a 11,2 anos, dependendo principalmente de quantos ciclos completos ela faz por ano.** É uma conta da PromptQuorum, não um resultado medido. Premissas: preço de 600 €, 2 kWh nominais e 1,8 kWh utilizáveis, eficiência de id
+- Um kit pequeno raramente tem excedente suficiente para encher a bateria todos os dias, menos ainda no inverno; por isso o número de ciclos é o primeiro dado a conferir.
+- Quanto custa e quanto armazena uma bateria
+- **Guias independentes situam o armazenamento sozinho em cerca de 200 a 400 € por kWh de capacidade, ou uns 300 a 1.000 € por unidade.** A Verbraucherzentrale Niedersachsen (página de 1 de julho de 2026) indica de 200 a 400 € por kWh e diz que modelos simples começam abaixo de 300 €. O ADAC (2 de dez
+- O ADAC (página de 2 de dezembro de 2026) dá a vida de uma unidade de armazenamento como de 10 a 15 anos e diz que o armazenamento em CA costuma exigir ainda um medidor inteligente ou cabeçote de leitura por cerca de 70 a 100 €.
+- O exemplo do próprio ADAC, calculado com o simulador da HTW Berlim para um sistema de 880 W a 35 ct/kWh em 15 anos, põe o sistema em 350 € sem armazenamento e 950 € com um armazenamento de 2.000 Wh. O retorno é de cerca de 4 anos sem armazenamento e 5 com ele para uma residência de uma pessoa (1.200
+- Quanto ao tamanho, o ADAC cita uma regra prática da HTW Berlim de no máximo 1,5 kWh de capacidade utilizável por kWp de módulos, em geral de 1 a 1,5 kWh para dois módulos. A Verbraucherzentrale Niedersachsen sugere cerca de 1 kWh de capacidade para cada 1.000 kWh de consumo anual. A Vattenfall (lido
+- Uma bateria não cria energia: ela guarda só o que os painéis produzem além do que a casa consome naquele momento. Num cálculo da HTW Berlim citado pela Vattenfall (3.500 kWh por ano, três módulos de 450 W voltados para o sul), o aproveitamento da produção solar sobe de 61 % sem armazenamento para 92
+- A Stiftung Warentest (publicada em 19 de março de 2026, edição 4/26) testou cinco unidades de armazenamento de 1,92 a 2,69 kWh, com preços de cerca de 700 a 1.000 € (Geizhals, fevereiro de 2026), e diz que nem todas entregam a energia prometida. Na página alemã da Anker (lida em 23 de dezembro de 20
+- Segurança e local de instalação: o que dizem as fontes
+- **A PromptQuorum não encontrou, nas páginas lidas em 23 de dezembro de 2026, número algum sobre a frequência com que baterias de varanda pegam fogo, e não testou nenhuma bateria.** O que as fontes dizem está abaixo.
+- O FAQ dos bombeiros de Berlim (Berliner Feuerwehr) sobre armazenamento e carga de sistemas de baterias em edifícios residenciais (de janeiro de 2025) trata de baterias de íon de lítio em geral, incluindo as de bicicletas elétricas, e não foi escrito para armazenamento de varanda. Ele lista riscos de
+- Suas recomendações: seguir as instruções do fabricante, nunca carregar em rotas de fuga como um corredor, manter ao menos 2,5 m de distância de objetos combustíveis, carregar só em cômodos com detector de fumaça, usar só carregadores aprovados e baterias sem danos, e guardar as baterias em cômodos s
+- Sobre normas, a DKE (página de 17 de dezembro de 2025) diz que a DIN VDE V 0126-95 não cobre equipamentos plug-in com armazenamento e que o comitê DKE/K 373 começou a planejar outra parte. A Verbraucherzentrale (21 de outubro de 2026) diz que não há data indicada para ela; o ADAC (2 de dezembro de 2
+- A Stiftung Warentest informa que, em quatro de cinco unidades testadas, entrou água nas tomadas integradas num teste de chuva forte e que três receberam um «Mangelhaft» (insuficiente) geral por interferência eletromagnética. O texto visível não cita achados de incêndio nem de superaquecimento; os re
+- A pv magazine (18 de setembro de 2026) informa que os tribunais regionais de Bochum e Osnabrück proibiram comerciantes de vender certas unidades de armazenamento plug-in que conectam mais de 960 W de potência de módulos sem proteção contra sobrecarga da linha e de anunciá-las como plug and play. A a
+- Quanto ao local, a Verbraucherzentrale Niedersachsen recomenda um lugar protegido e ventilado, como garagem, área de serviço ou varanda coberta, e diz que geada e grandes variações de temperatura podem acelerar o envelhecimento das células. O ADAC diz que uma caixa de bateria pode ficar ao ar livre 
+- Regras, registro e subsídios
+- **Na Alemanha, as orientações sobre o registro do armazenamento diferem entre as fontes.** A Bundesnetzagentur (lido em 23 de dezembro de 2026) diz que equipamentos plug-in dentro dos limites de 800 VA de potência do inversor e 2.000 W de módulos vão apenas para o Marktstammdatenregister, sem aviso 
+- O Bundesrat (18 de dezembro de 2026) deixou passar a EEG alterada e diz que ela entra em vigor em grande parte em 1º de janeiro de 2027. O texto da comissão (Bundestag, Drucksache 21/9691) define o equipamento solar plug-in como incluindo, quando houver, uma unidade de armazenamento operada atrás do
+- Nos EUA, a lei do Maine (título 35-A, §3475, lida em 23 de dezembro de 2026) abrange sistemas fotovoltaicos e de baterias plug-in com capacidade de exportação de 1.200 watts ou menos que sejam listados ou certificados segundo a UL 3700 ou configurados segundo o National Electrical Code. O cliente po
+- O HB 340 de Utah, na versão aprovada (em vigor desde 7 de maio de 2025), define um «portable solar generation device» como um dispositivo fotovoltaico móvel de no máximo 1.200 watts; a PromptQuorum não encontrou menção a baterias ou armazenamento no texto que leu. Veja [O solar de varanda é legal em
+- **Subsídios para a própria unidade de armazenamento são raros.** O ADAC diz que alguns estados e municípios pagam de 50 a 500 euros por solar plug-in conforme o local e a potência dos módulos, que subsídios para a própria bateria são raros e que alguns programas precisam ser solicitados antes da com
+- Na Coreia, uma reportagem (26 de setembro de 2026) diz que a cidade de Jeonju financia 80 % de uma instalação de 1.000.000 de wones com 500 W de solar de varanda, deixando 200.000 wones para a residência; a reportagem não menciona baterias. No Japão, a Selectra Japan (atualizada em 9 de dezembro de 
+- **Uma bateria não faz da energia solar de varanda uma fonte para a casa inteira: ela guarda e desloca o excedente de um kit pequeno.** A Verbraucherzentrale (24 de julho de 2026) diz que a maioria das unidades de armazenamento pode servir de fonte de emergência por uma tomada dedicada durante uma qu
+- Ela também acrescenta etapas: um segundo produto para registrar, instalar e manter dentro da faixa de temperatura, e, na Alemanha, orientações de registro que diferem conforme a fonte.
+- Esta é uma visão geral, não aconselhamento jurídico nem elétrico: confirme as regras que se aplicam a você com a operadora da rede, o proprietário do imóvel ou um profissional qualificado.
+- Confira as regras do seu país para sistemas com armazenamento antes de comprar: a norma de produto, o registro e os subsídios podem diferir de um kit só com painéis.
+- Meu sistema solar de varanda funciona sem bateria?
+- Sim. Os painéis e o microinversor funcionam sem armazenamento; a bateria só muda o que acontece com o excedente além do que a casa consome naquele momento. A PromptQuorum não testou nenhuma bateria.
+- Ela vai para a rede. A Bundesnetzagentur (lido em 23 de dezembro de 2026) diz que o caso padrão segundo as regras especiais alemãs é a aceitação sem pagamento e sem tarifa de injeção; em outros lugares o crédito depende da tarifa da concessionária.
+- Como saber se uma bateria compensa para mim?
+- Compare seu preço de compra, depois das perdas da bateria, com seu crédito pela injeção; na ilustração da PromptQuorum um quilowatt-hora armazenado vale preço de compra × 85 % − crédito pela injeção. Depois veja quantos ciclos completos seu excedente consegue encher por ano, pois isso define o retor
+- Quanto custa uma bateria para solar de varanda?
+- A Verbraucherzentrale Niedersachsen (1 de julho de 2026) indica de 200 a 400 € por kWh de capacidade e o ADAC (2 de dezembro de 2026) cerca de 300 a 1.000 € só pelo armazenamento, na Alemanha. Os preços mudam rápido, então confira as ofertas atuais.
+- Que tamanho de bateria eu preciso?
+- O ADAC cita uma regra da HTW Berlim de no máximo 1,5 kWh de capacidade utilizável por kWp de módulos, e a Verbraucherzentrale Niedersachsen cerca de 1 kWh por 1.000 kWh de consumo anual. Uma unidade maior que o seu excedente habitual fica parcialmente vazia.
+- Uma bateria para solar de varanda é segura?
+- A PromptQuorum não testou nenhuma bateria e não encontrou número de frequência de incêndios nas páginas lidas. Um FAQ dos bombeiros de Berlim sobre baterias de íon de lítio em residências (janeiro de 2025) diz para não carregá-las em rotas de fuga e mantê-las longe de objetos combustíveis; a DKE diz
+- As fontes divergem. A Verbraucherzentrale (21 de outubro de 2026) diz que o armazenamento deve ser comunicado também à operadora da rede; o ADAC (2 de dezembro de 2026) diz que não é preciso registro separado junto à operadora, mas que muitas operadoras verificam o armazenamento acoplado em CA. O ar
+- Existe subsídio para uma bateria de solar de varanda?
+- Raramente. O ADAC diz que subsídios para a própria bateria são raros, e o IBB diz que o SolarPLUS de Berlim exclui o armazenamento em equipamentos plug-in. Nos EUA, o IRS diz que o Residential Clean Energy Credit não está disponível para bens colocados em serviço depois de 31 de dezembro de 2025.
+- Não a casa inteira. A Verbraucherzentrale (24 de julho de 2026) diz que a maioria das unidades de armazenamento pode alimentar uma tomada de emergência dedicada durante uma queda enquanto recarrega a partir dos módulos.
+- A bateria é uma boa primeira compra para solar de varanda?
+- No exemplo do ADAC, o retorno foi mais curto sem armazenamento (cerca de 4 anos contra 5 para uma residência de uma pessoa), então medir seu excedente antes de comprar é uma ordem prudente. É a leitura da PromptQuorum, não uma afirmação de uma fonte.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — Órgão de defesa do consumidor, página de 1 de julho de 2026: 200 a 400 € po
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — Órgão de defesa do consumidor, página de 24 de julho de 2026: custo extra de 500 a 1.000 €, aviso à operadora, tomada 
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Órgão de defesa do consumidor, página de 21 de outubro de 2026: norma de produto e registro do
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Clube automobilístico, página de 2 de dezembro de 2026: preços, dimensionamento, exemplo de retorno, subsídios
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — Regulador: registro, limites e aceitação sem pagamento no caso padrão; sem menção a armazenamento
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Entidade de normalização, página de 17 de dezembro de 2025: a norma exclui o armazenamento
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Sessão de 18 de dezembro de 2026: lei aprovada, em vigor em grande parte em 1º de janeiro de 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Texto da comissão: o equipamento solar plug-in inclui armazenamento atrás do mesmo inversor (PDF em alemão)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — Publicado em 19 de março de 2026: cinco unidades testadas; só resumo visível, detalhes pagos
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — Reportagem de 18 de setembro de 2026 com a versão da autora sobre duas decisões judiciais
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — Bombeiros, janeiro de 2025: baterias de íon de lítio em residências, orientações gerais (PDF em alemão)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — Fornecedora de energia: exemplo da HTW Berlim com números de aproveitamento
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — Associação do setor, página de 28 de outubro de 2026: 37,3 ct/kWh de preço médio residencial
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Preços residenciais dos EUA, divulgados em 22 de dezembro de 2026 (em inglês)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Alemanha)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — Página do fabricante: capacidade, química das células, grau IP, garantia e alegações de segurança
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — Banco de fomento de Berlim: armazenamento em solar plug-in excluído
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — Berlim: sem novos pedidos de subsídio para solar plug-in
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — Receita dos EUA, atualizado em 23 de novembro de 2026: crédito encerrado para bens em serviço após 2025 (em inglês)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — Sistemas fotovoltaicos e de baterias plug-in de até 1.200 W (em inglês)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositivos solares portáteis de até 1.200 W (em inglês)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Reportagem de 26 de setembro de 2026 (em coreano): 80 % de apoio, 500 W por residência
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Atualizado em 9 de dezembro de 2026 (em japonês): etapas de conexão à rede e via da estação de energia portátil
+- [Baterias para solar de varanda: o armazenamento está virando padrão?](/pt/balcony-solar/balcony-solar-battery-storage-standard-2027) — regras alemãs de armazenamento, preços de entrada e indícios de arbitragem tarifária para pesar junto a esta estrutura de decisão
+- [Baterias para solar de varanda comparadas](/pt/balcony-solar/best-balcony-solar-batteries-2026) — preços e especificações informados pelos fabricantes de quatro famílias de baterias
+- [Solar de varanda: dimensionamento, produção e retorno](/pt/balcony-solar/balcony-solar-sizing-yield-payback) — como dimensionar o kit que alimenta uma bateria
+- [Balkonkraftwerk: as regras alemãs do solar de varanda](/pt/balcony-solar/balkonkraftwerk-germany-rules) — registro e limites para sistemas sem armazenamento
+- [Melhor hardware para uma casa inteligente local](/pt/smart-home/best-hardware-for-local-smart-home) — Pi, mini PC, NAS ou servidor: a bateria como parte da sua infraestrutura doméstica local
+- [Transforme sua casa numa microrrede de energia](/pt/smart-home/home-as-energy-microgrid) — entre clusters: como uma bateria de solar de varanda entra no planejamento de backup e prioridade de circuitos
+- [Gestão local de energia em casa inteligente](/pt/smart-home/local-smart-home-energy-management) — entre clusters: automações de deslocamento de carga que usam a energia armazenada desta bateria
+- A bateria para solar de varanda é opcional. Custos, tamanho, segurança e registro segundo órgãos alemães, mais um exemplo de retorno. Sem testes.
+- Compradores de energia solar de varanda decidindo se adicionam uma bateria
+- Bateria para solar de varanda
+- Economia do armazenamento de energia
+- البطارية اختيارية في الطاقة الشمسية للشرفة، وجدواها تعتمد على أرقام يمكنك التحقق منها بنفسك. تجمع هذه الصفحة ما تقوله جهات ألمانية لحماية المستهلك وفرقة إطفاء وهيئة معايير وتقارير قضائية عن تكلفة التخزين وسلامته وقواعده، وقد قُرئ كل ذلك في 23 ديسمبر 2026. لم تختبر PromptQuorum أي بطارية.
+- بطارية الطاقة الشمسية للشرفة اختيارية. التكلفة والسعة والسلامة والتسجيل كما تذكرها جهات ألمانية لحماية المستهلك، مع مثال استرداد. دون اختبار.
+- مشترو الطاقة الشمسية للشرفة الذين يقررون هل يضيفون بطارية
+- طاقة شمسية للشرفة بدون بطارية
+- هل تستحق بطارية الشرفة الشمسية
+- سعر بطارية الطاقة الشمسية للشرفة
+- هل بطارية الشرفة الشمسية آمنة
+- **لا، فالطاقة الشمسية للشرفة تعمل دون بطارية.** تقدّر Verbraucherzentrale (صفحة بتاريخ 24 يوليو 2026، قُرئت في 23 ديسمبر 2026) التكلفة الإضافية للتخزين بنحو 500 إلى 1000 يورو؛ وتعتمد الجدوى على سعر الكهرباء لديك وما يُحتسب لك مقابل الطاقة المصدَّرة. لم تختبر PromptQuorum أي بطارية.
+- لا. تعمل الطاقة الشمسية للشرفة دون بطارية؛ والتخزين يغيّر فقط مصير الفائض. تذكر Verbraucherzentrale (صفحة بتاريخ 24 يوليو 2026، قُرئت في 23 ديسمبر 2026) نحو 500 إلى 1000 يورو إضافية لمحطة صغيرة مع تخزين. وتعتمد الجدوى على سعر الشراء لديك وما يُحتسب لك مقابل التصدير. لم تختبر PromptQuorum أي بطارية.
+- البطارية اختيارية؛ ودونها يذهب الفائض إلى الشبكة، دون مقابل في الحالة المعتادة بموجب القواعد الألمانية الخاصة (Bundesnetzagentur، قُرئت في 23 ديسمبر 2026)
+- مثال توضيحي بافتراضات معلنة: قيمة الكيلوواط ساعة المخزَّن = سعر الشراء × الكفاءة − مقابل التصدير
+- المعيار الألماني للمنتج DIN VDE V 0126-95 لا يشمل الأجهزة المزودة بتخزين (DKE، 17 ديسمبر 2025)
+- تختلف إرشادات التسجيل بين Verbraucherzentrale وADAC؛ فتأكد من مشغّل الشبكة لديك
+- المنح المخصصة لتخزين الأجهزة القابلة للتوصيل بمقبس نادرة (ADAC، 2 ديسمبر 2026)؛ وبرنامج SolarPLUS في برلين يستثنيها (IBB، قُرئت في 23 ديسمبر 2026)
+- مثال على الاسترداد بافتراضات معلنة
+- السلامة ومكان التركيب: ما تقوله المصادر
+- البطارية ليست إلزامية: تعمل المجموعة دونها، والتخزين يغيّر فقط مصير الفائض.
+- في مثال PromptQuorum التوضيحي، قيمة الكيلوواط ساعة المخزَّن = سعر الشراء × كفاءة 85% − مقابل التصدير: 29.75 سنتًا عند سعر شراء 35 سنتًا ودون مقابل تصدير، وخسارة إذا كان المقابل بالسعر الكامل.
+- تذكر Verbraucherzentrale (24 يوليو 2026) نحو 500 إلى 1000 يورو إضافية للتخزين في محطة صغيرة؛ وتذكر Verbraucherzentrale Niedersachsen (1 يوليو 2026) من 200 إلى 400 يورو لكل كيلوواط ساعة من السعة.
+- المعيار الألماني للمنتج يستثني التخزين (DKE، 17 ديسمبر 2025)؛ وتقول أسئلة شائعة لفرقة إطفاء برلين عن بطاريات الليثيوم أيون في المساكن (يناير 2025) ألا تُشحن في مسارات الإخلاء وأن تُبعد عن الأشياء القابلة للاشتعال. وهي غير مكتوبة لتخزين الشرفات.
+- تختلف إرشادات التسجيل بين Verbraucherzentrale وADAC، ويبدأ سريان قانون EEG المعدَّل في معظمه في 1 يناير 2027 (Bundesrat): تأكد من مشغّل الشبكة قبل الشراء.
+- المنح المخصصة لتخزين الأجهزة القابلة للتوصيل بمقبس نادرة. لم تختبر PromptQuorum أي بطارية؛ وقُرئت كل المصادر في 23 ديسمبر 2026. هذه ليست نصيحة قانونية أو كهربائية.
+- **لا، لا تحتاج إلى بطارية — فالطاقة الشمسية للشرفة تغذّي توصيلات منزلك عبر المقبس، مع التخزين أو دونه.** تغيّر البطارية مصير الفائض فقط: أي ما تنتجه ألواحك فوق ما يستهلكه المنزل في تلك اللحظة.
+- دون تخزين، تذكر Bundesnetzagentur (قُرئت في 23 ديسمبر 2026) أن الحالة المعتادة بموجب القواعد الألمانية الخاصة هي قبول مشغّل الشبكة للفائض دون مقابل، ودون تعرفة تغذية. وتختلف القواعد في بلدان أخرى.
+- **الذي يحسم الأمر هو الفرق بين ما يكلّفك شراء كيلوواط ساعة وما يُحتسب لك عن تصدير واحد، بعد خسائر البطارية.** معادلة PromptQuorum التوضيحية: قيمة الكيلوواط ساعة المخزَّن = سعر الشراء × كفاءة الذهاب والإياب − مقابل التصدير.
+- الجدول مثال توضيحي بمدخلات مفترضة، وليس تعرفة ولا توقعًا. الافتراضات: سعر شراء 35 سنتًا لكل كيلوواط ساعة (يستخدم مثال ADAC وHTW برلين 35 سنتًا؛ وتذكر BDEW، صفحة بتاريخ 28 أكتوبر 2026، 37.3 سنتًا لكل كيلوواط ساعة متوسطًا لسعر الأسر الألمانية في 2026 حتى الآن) وكفاءة ذهاب وإياب 85%.
+- للقراء في الولايات المتحدة، تورد EIA (Electric Power Monthly، الجدول 5.6.A، نُشر في 22 ديسمبر 2026) متوسط سعر سكني قدره 18.64 سنتًا لكل كيلوواط ساعة في أكتوبر 2026 (أولي)، من 12.78 سنتًا في يوتا إلى 49.68 سنتًا في هاواي. ويعتمد مقابل التصدير لديك على تعرفة شركة الكهرباء، فراجع فاتورتك قبل استخدام ال
+- 0 سنت (دون مقابل، الحالة الألمانية المعتادة)
+- 35 × 0.85 − 0 = 29.75 سنتًا
+- 17.5 سنتًا (نصف سعر الشراء)
+- 29.75 − 17.5 = 12.25 سنتًا
+- 35 سنتًا (سعر الشراء كاملًا)
+- 29.75 − 35 = −5.25 سنتًا (خسارة)
+- لا تُجدي بطارية الشرفة الشمسية إلا إذا كان سعر الشراء، بعد خسائر البطارية، أعلى من المقابل المدفوع عن الطاقة المصدَّرة.
+- إذا كنت تتقاضى ما يقارب السعر الكامل عن الطاقة الشمسية الفائضة، فالبطارية تحلّ مشكلة لا تعاني منها.
+- مثال على الاسترداد بافتراضات معلنة
+- **بالمدخلات المفترضة أدناه، تسترد بطارية بسعر 600 يورو كلفتها خلال نحو 3.7 إلى 11.2 سنة، بحسب عدد الدورات الكاملة في السنة أساسًا.** هذه حسابات PromptQuorum وليست نتيجة قياس. الافتراضات: السعر 600 يورو، 2 كيلوواط ساعة اسميًا و1.8 قابلة للاستخدام، كفاءة ذهاب وإياب 85%، سعر شراء 35 سنتًا لكل كيلوواط س
+- نادرًا ما تنتج مجموعة صغيرة فائضًا يكفي لملء بطارية كل يوم، وبخاصة في الشتاء، لذا فعدد الدورات هو أول مدخل ينبغي التحقق منه.
+- **تضع الأدلة المستقلة التخزين وحده عند نحو 200 إلى 400 يورو لكل كيلوواط ساعة من السعة، أي نحو 300 إلى 1000 يورو للوحدة.** تذكر Verbraucherzentrale Niedersachsen (صفحة بتاريخ 1 يوليو 2026) من 200 إلى 400 يورو لكل كيلوواط ساعة وتقول إن الطرازات البسيطة تبدأ دون 300 يورو. وتورد ADAC (2 ديسمبر 2026) وحد
+- تذكر ADAC (صفحة بتاريخ 2 ديسمبر 2026) أن عمر وحدة التخزين من 10 إلى 15 سنة، وتقول إن التخزين بالتيار المتردد يحتاج عادة أيضًا إلى عدّاد ذكي أو رأس قراءة بنحو 70 إلى 100 يورو.
+- مثال ADAC نفسه، المحسوب بمحاكي HTW برلين لنظام بقدرة 880 واط عند 35 سنتًا لكل كيلوواط ساعة على مدى 15 سنة، يضع سعر النظام عند 350 يورو دون تخزين و950 يورو مع تخزين بسعة 2000 واط ساعة. فترة الاسترداد نحو 4 سنوات دون تخزين و5 سنوات معه لأسرة من فرد واحد (1200 كيلوواط ساعة سنويًا)، ونحو 3 مقابل 4 سنوات
+- بخصوص الحجم، تنقل ADAC قاعدة تقريبية من HTW برلين: لا تزيد السعة القابلة للاستخدام على 1.5 كيلوواط ساعة لكل كيلوواط ذروة من الألواح، وعادة من 1 إلى 1.5 كيلوواط ساعة للوحين. وتقترح Verbraucherzentrale Niedersachsen نحو 1 كيلوواط ساعة من السعة لكل 1000 كيلوواط ساعة من الاستهلاك السنوي. وتقول Vattenfal
+- لا تستطيع البطارية خلق الطاقة: إنها تخزّن فقط ما تنتجه الألواح فوق ما يستهلكه المنزل في تلك اللحظة. في حساب لـHTW برلين تنقله Vattenfall (3500 كيلوواط ساعة سنويًا، ثلاثة ألواح بقدرة 450 واط باتجاه الجنوب)، ترتفع نسبة الاستفادة من الإنتاج الشمسي من 61% دون تخزين إلى 92% مع وحدة بسعة 2.5 كيلوواط ساعة.
+- اختبرت Stiftung Warentest (نُشر في 19 مارس 2026، العدد 4/26) خمس وحدات تخزين بسعة 1.92 إلى 2.69 كيلوواط ساعة بأسعار نحو 700 إلى 1000 يورو (Geizhals، فبراير 2026)، وتقول إن بعضها لا يقدّم الطاقة الموعودة. وفي صفحة Anker الألمانية (قُرئت في 23 ديسمبر 2026) يُدرج Solarbank 3 E2700 Pro بسعة 2.68 كيلوواط
+- السلامة ومكان التركيب: ما تقوله المصادر
+- **لم تجد PromptQuorum في الصفحات التي قرأتها في 23 ديسمبر 2026 رقمًا عن عدد مرات اشتعال بطاريات الشرفات، ولم تختبر أي بطارية.** وما تقوله المصادر مذكور أدناه.
+- تتناول الأسئلة الشائعة لفرقة إطفاء برلين (Berliner Feuerwehr) عن تخزين أنظمة البطاريات وشحنها في المباني السكنية (بتاريخ يناير 2025) بطاريات الليثيوم أيون عمومًا، بما فيها بطاريات الدراجات الكهربائية، وليست مكتوبة لتخزين الشرفات. وتذكر مخاطر الحريق والمخاطر الميكانيكية والمواد الخطرة والكهرباء والان
+- توصياتها: اتباع تعليمات الشركة المصنّعة، وعدم الشحن في مسارات الإخلاء كالممر، والإبقاء على مسافة 2.5 م على الأقل من الأشياء القابلة للاشتعال، والشحن فقط في غرف فيها أجهزة إنذار دخان، واستخدام شواحن معتمدة وبطاريات سليمة فقط، وحفظ البطاريات في غرف جافة جيدة التهوية بعيدًا عن الشمس المباشرة والبرد. وت
+- بخصوص المعايير، تقول DKE (صفحة بتاريخ 17 ديسمبر 2025) إن DIN VDE V 0126-95 لا تشمل الأجهزة القابلة للتوصيل بمقبس المزودة بتخزين، وإن اللجنة DKE/K 373 بدأت التخطيط لجزء آخر. وتقول Verbraucherzentrale (21 أكتوبر 2026) إنه لا يُذكر موعد لذلك؛ وتقول ADAC (2 ديسمبر 2026) إنه لا يوجد بعد معيار منتج خاص.
+- تفيد Stiftung Warentest بأن الماء دخل إلى المقابس المدمجة في أربع من الوحدات الخمس المختبَرة في اختبار المطر الغزير، وبأن ثلاثًا حصلت على تقدير عام «Mangelhaft» (غير كافٍ) بسبب التداخل الكهرومغناطيسي. ولا يذكر النص الظاهر أي نتائج عن الحريق أو ارتفاع الحرارة؛ والنتائج الكاملة مدفوعة ولم تقرأها Promp
+- تفيد pv magazine (18 سبتمبر 2026) بأن محكمتين إقليميتين في بوخوم وأوسنابروك منعتا تجارًا من بيع وحدات تخزين معينة قابلة للتوصيل بمقبس تصل أكثر من 960 واط من قدرة الألواح دون حماية من زيادة الحمل على الخط، ومن الترويج لها على أنها جاهزة للتشغيل الفوري. وتقول المدّعية، شركة Indielux، إن قرار بوخوم نها
+- بخصوص المكان، توصي Verbraucherzentrale Niedersachsen بموضع محمي جيد التهوية مثل المرآب أو غرفة الخدمات أو شرفة مسقوفة، وتقول إن الصقيع والتقلبات الحادة في الحرارة قد تسرّع شيخوخة الخلايا. وتقول ADAC إن صندوق البطارية يمكن أن يبقى في الخارج طوال العام إذا كان محميًا من الحر والبرد الشديدين وغير معرّض
+- **في ألمانيا، تختلف إرشادات تسجيل التخزين بين المصادر.** تذكر Bundesnetzagentur (قُرئت في 23 ديسمبر 2026) أن الأجهزة القابلة للتوصيل بمقبس ضمن حدود 800 فولت أمبير لقدرة العاكس و2000 واط للألواح تُسجَّل في Marktstammdatenregister فقط دون إخطار مشغّل الشبكة؛ ولا تذكر الصفحة التخزين. وتقول Verbraucherz
+- أقرّ Bundesrat (18 ديسمبر 2026) قانون EEG المعدَّل، ويقول إنه يبدأ سريانه في معظمه في 1 يناير 2027. ويعرّف نص اللجنة (Bundestag Drucksache 21/9691) الجهاز الشمسي القابل للتوصيل بمقبس بأنه يشمل، عند وجودها، وحدة تخزين تعمل خلف العاكس نفسه. لم تقرأ PromptQuorum القانون المنشور، ولا يزال معيار المنتج ي
+- في الولايات المتحدة، يشمل قانون ولاية مين (Title 35-A، §3475، قُرئ في 23 ديسمبر 2026) أنظمة الخلايا الكهروضوئية والبطاريات القابلة للتوصيل بمقبس بسعة تصدير 1200 واط أو أقل المدرجة أو المعتمدة وفق UL 3700 أو المهيّأة وفق National Electrical Code. ويجوز للعميل تركيب حتى 420 واط من قدرة العاكس مجتمعة ل
+- يعرّف قانون HB 340 المعتمد في ولاية يوتا (ساري منذ 7 مايو 2025) «portable solar generation device» بأنه جهاز كهروضوئي متنقل لا تزيد قدرته على 1200 واط؛ ولم تجد PromptQuorum في النص الذي قرأته أي ذكر للبطاريات أو التخزين. انظر [هل الطاقة الشمسية للشرفة قانونية في يوتا؟](/ar/prompt-bites/is-balcony-so
+- **المنح المخصصة لوحدة التخزين نفسها نادرة.** تقول ADAC إن بعض الولايات والبلديات تدفع من 50 إلى 500 يورو للطاقة الشمسية القابلة للتوصيل بمقبس بحسب الموقع وقدرة الألواح، وإن المنح الخاصة بالبطارية نفسها نادرة، وإن بعض البرامج يجب التقدم لها قبل الشراء. وتقول IBB إن برنامج SolarPLUS في برلين يستثني ال
+- في كوريا، يذكر تقرير إخباري (26 سبتمبر 2026) أن مدينة جيونجو تموّل 80% من تركيب بقيمة 1000000 وون لطاقة شمسية للشرفة بقدرة 500 واط، فتبقى على الأسرة 200000 وون؛ ولا يذكر التقرير البطاريات. وفي اليابان، تقول Selectra Japan (حُدّثت في 9 ديسمبر 2026) إن توصيل لوح بمقبس منزلي يحتاج إلى مرحّل للطاقة العك
+- **لا تحوّل البطارية الطاقة الشمسية للشرفة إلى مصدر لكامل المنزل: إنها تخزّن فائض مجموعة صغيرة وتنقله زمنيًا.** تقول Verbraucherzentrale (24 يوليو 2026) إن معظم وحدات التخزين يمكن أن تعمل مصدرًا للطوارئ عبر مقبس مخصص أثناء انقطاع الكهرباء، لا لكامل المنزل، مع إعادة شحنها من الألواح.
+- وهي تضيف خطوات أيضًا: منتج ثانٍ يجب تسجيله وتركيبه وإبقاؤه ضمن نطاق حرارته، وفي ألمانيا إرشادات عن مسار التسجيل تختلف بحسب المصدر.
+- هذه نظرة عامة وليست نصيحة قانونية أو كهربائية — تأكد من القواعد المنطبقة عليك لدى مشغّل الشبكة أو مالك العقار أو مختص مؤهل.
+- راجع قواعد بلدك للأنظمة المزودة بتخزين قبل الشراء: فمعيار المنتج ومسار التسجيل والمنح قد تختلف عن مجموعة ألواح فقط.
+- هل يعمل نظام الطاقة الشمسية للشرفة لدي دون بطارية؟
+- نعم. تعمل الألواح والعاكس الصغير دون تخزين؛ والبطارية تغيّر فقط مصير الفائض فوق ما يستهلكه المنزل في تلك اللحظة. لم تختبر PromptQuorum أي بطارية.
+- ماذا يحدث للطاقة الزائدة إن لم تكن لدي بطارية؟
+- تتدفق إلى الشبكة. تذكر Bundesnetzagentur (قُرئت في 23 ديسمبر 2026) أن الحالة المعتادة بموجب القواعد الألمانية الخاصة هي القبول دون مقابل ودون تعرفة تغذية؛ وفي أماكن أخرى يعتمد المقابل على تعرفة شركة الكهرباء.
+- كيف أعرف إن كانت البطارية مجدية لي؟
+- قارن سعر الشراء لديك، بعد خسائر البطارية، بمقابل التصدير؛ وفي مثال PromptQuorum التوضيحي قيمة الكيلوواط ساعة المخزَّن = سعر الشراء × 85% − مقابل التصدير. ثم تحقق من عدد الدورات الكاملة التي يملؤها فائضك سنويًا، لأنه يحدد فترة الاسترداد.
+- كم تكلّف بطارية الطاقة الشمسية للشرفة؟
+- تذكر Verbraucherzentrale Niedersachsen (1 يوليو 2026) من 200 إلى 400 يورو لكل كيلوواط ساعة من السعة، وADAC (2 ديسمبر 2026) نحو 300 إلى 1000 يورو للتخزين وحده، في ألمانيا. الأسعار تتغير بسرعة، فراجع العروض الحالية.
+- ما حجم البطارية الذي أحتاجه؟
+- تنقل ADAC قاعدة من HTW برلين: لا تزيد السعة القابلة للاستخدام على 1.5 كيلوواط ساعة لكل كيلوواط ذروة من الألواح، وتقترح Verbraucherzentrale Niedersachsen نحو 1 كيلوواط ساعة لكل 1000 كيلوواط ساعة من الاستهلاك السنوي. والوحدة الأكبر من فائضك المعتاد تبقى فارغة جزئيًا.
+- هل بطارية الطاقة الشمسية للشرفة آمنة؟
+- لم تختبر PromptQuorum أي بطارية ولم تجد رقمًا لتكرار الحرائق في الصفحات التي قرأتها. تقول أسئلة شائعة لفرقة إطفاء برلين عن بطاريات الليثيوم أيون في المساكن (يناير 2025) ألا تُشحن في مسارات الإخلاء وأن تُبعد عن الأشياء القابلة للاشتعال؛ وتقول DKE إن معيار المنتج الألماني لا يشمل التخزين.
+- هل تغيّر البطارية التسجيل في ألمانيا؟
+- تختلف المصادر. تقول Verbraucherzentrale (21 أكتوبر 2026) إن التخزين يجب إبلاغ مشغّل الشبكة به أيضًا؛ وتقول ADAC (2 ديسمبر 2026) إنه لا يلزم تسجيل منفصل لدى مشغّل الشبكة، لكن كثيرًا من المشغّلين يفحصون التخزين المقترن بالتيار المتردد. ويُسجَّل التخزين أيضًا في Marktstammdatenregister. تأكد من مشغّل ا
+- هل توجد منحة لبطارية الطاقة الشمسية للشرفة؟
+- نادرًا. تقول ADAC إن المنح الخاصة بالبطارية نفسها نادرة، وتقول IBB إن SolarPLUS في برلين يستثني التخزين للأجهزة القابلة للتوصيل بمقبس. وفي الولايات المتحدة تقول IRS إن Residential Clean Energy Credit غير متاح للممتلكات التي دخلت الخدمة بعد 31 ديسمبر 2025.
+- هل تستطيع البطارية تزويد منزلي بالكهرباء أثناء الانقطاع؟
+- ليس كامل المنزل. تقول Verbraucherzentrale (24 يوليو 2026) إن معظم وحدات التخزين يمكنها تغذية مقبس طوارئ مخصص أثناء الانقطاع مع إعادة شحنها من الألواح.
+- هل البطارية خيار جيد كأول عملية شراء للطاقة الشمسية للشرفة؟
+- في مثال ADAC كانت فترة الاسترداد أقصر دون تخزين (نحو 4 سنوات مقابل 5 لأسرة من فرد واحد)، لذا فقياس فائضك قبل الشراء ترتيب حذر. هذه قراءة PromptQuorum وليست قولًا لمصدر.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — جهة لحماية المستهلك، صفحة بتاريخ 1 يوليو 2026: 200 إلى 400 يورو لكل كيلوواط
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — جهة لحماية المستهلك، صفحة بتاريخ 24 يوليو 2026: تكلفة إضافية 500 إلى 1000 يورو، إبلاغ المشغّل، مقبس الطوارئ
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — جهة لحماية المستهلك، صفحة بتاريخ 21 أكتوبر 2026: معيار المنتج وتسجيل التخزين
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — نادي سيارات، صفحة بتاريخ 2 ديسمبر 2026: الأسعار، تحديد الحجم، مثال الاسترداد، المنح
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — الجهة التنظيمية: التسجيل والحدود والقبول دون مقابل في الحالة المعتادة؛ دون ذكر للتخزين
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — هيئة معايير، صفحة بتاريخ 17 ديسمبر 2025: المعيار يستثني التخزين
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — جلسة 18 ديسمبر 2026: أُقرّ القانون، ويسري في معظمه من 1 يناير 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — نص اللجنة: الجهاز الشمسي القابل للتوصيل بمقبس يشمل تخزينًا خلف العاكس نفسه (ملف PDF بالألمانية)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — نُشر في 19 مارس 2026: اختبار خمس وحدات؛ ملخص ظاهر فقط، والتفاصيل مدفوعة
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — تقرير 18 سبتمبر 2026 ينقل رواية المدّعية عن قرارين قضائيين
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — فرقة إطفاء، يناير 2025: بطاريات الليثيوم أيون في المساكن، إرشادات عامة (ملف PDF بالألمانية)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — مورّد طاقة: مثال HTW برلين بأرقام نسبة الاستفادة
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — اتحاد قطاعي، صفحة بتاريخ 28 أكتوبر 2026: متوسط سعر الأسر 37.3 سنتًا لكل كيلوواط ساعة
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — أسعار الكهرباء السكنية في الولايات المتحدة، نُشرت في 22 ديسمبر 2026 (بالإنجليزية)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Germany)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — صفحة الشركة المصنّعة: السعة، نوع الخلايا، فئة IP، الضمان، ادعاءات السلامة
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — بنك برلين للتنمية: تخزين الطاقة الشمسية القابلة للتوصيل بمقبس مستثنى
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — برلين: لا طلبات جديدة لمنح الطاقة الشمسية القابلة للتوصيل بمقبس
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — مصلحة الضرائب الأمريكية، حُدّثت في 23 نوفمبر 2026: انتهاء الائتمان للممتلكات التي دخلت الخدمة بعد 2025 (بالإنجليزية)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — أنظمة كهروضوئية وبطاريات قابلة للتوصيل بمقبس حتى 1200 واط (بالإنجليزية)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — أجهزة شمسية محمولة حتى 1200 واط (بالإنجليزية)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — تقرير إخباري بتاريخ 26 سبتمبر 2026 (بالكورية): دعم 80%، 500 واط لكل أسرة
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — حُدّثت في 9 ديسمبر 2026 (باليابانية): خطوات الربط بالشبكة ومسار محطة الطاقة المحمولة
+- [بطاريات الشرفة الشمسية: هل يصبح التخزين معيارًا؟](/ar/balcony-solar/balcony-solar-battery-storage-standard-2027) — قواعد التخزين الألمانية وأسعار الدخول وأدلة المراجحة التعرفية لتوازنها مع إطار القرار هذا
+- [مقارنة بطاريات الشرفة الشمسية](/ar/balcony-solar/best-balcony-solar-batteries-2026) — الأسعار والمواصفات التي تذكرها الشركات لأربع عائلات من البطاريات
+- [الطاقة الشمسية للشرفة: تحديد الحجم والإنتاج والاسترداد](/ar/balcony-solar/balcony-solar-sizing-yield-payback) — كيف تحدد حجم المجموعة التي تغذّي البطارية
+- [Balkonkraftwerk: قواعد ألمانيا للطاقة الشمسية للشرفة](/ar/balcony-solar/balkonkraftwerk-germany-rules) — التسجيل والحدود للأنظمة دون تخزين
+- [أفضل عتاد لمنزل ذكي محلي](/ar/smart-home/best-hardware-for-local-smart-home) — Pi مقابل حاسوب مصغّر وNAS وخادم: البطارية جزءًا من بنيتك المنزلية المحلية
+- [تحويل منزلك إلى شبكة طاقة صغيرة](/ar/smart-home/home-as-energy-microgrid) — عبر المجموعات: كيف تندرج بطارية الشرفة الشمسية في تخطيط الطاقة الاحتياطية وأولويات الدارات
+- [إدارة الطاقة المحلية في المنزل الذكي](/ar/smart-home/local-smart-home-energy-management) — عبر المجموعات: أتمتة نقل الأحمال التي تستخدم الطاقة المخزَّنة في هذه البطارية
+- بطارية الطاقة الشمسية للشرفة اختيارية. التكلفة والسعة والسلامة والتسجيل كما تذكرها جهات ألمانية لحماية المستهلك، مع مثال استرداد. دون اختبار.
+- مشترو الطاقة الشمسية للشرفة الذين يقررون هل يضيفون بطارية
+- بطارية الطاقة الشمسية للشرفة
+- バルコニーソーラーのバッテリーは必要？費用・安全・規則
+- バルコニーソーラーでバッテリーは必須ではなく、元が取れるかどうかは自分で確かめられる数字で決まります。このページは、ドイツの消費者団体、消防、規格団体、裁判の報道が蓄電の費用・安全性・規則について述べている内容を、いずれも2026年12月23日に読み取った時点でまとめたものです。PromptQuorumはバッテリーを試験していません。
+- バルコニーソーラーのバッテリーは任意です。ドイツの消費者団体などが述べる費用・容量・安全・登録と、元が取れるかの試算例をまとめました。試験はしていません。
+- バッテリーを追加するか迷っているバルコニーソーラーの購入者
+- **いいえ、バルコニーソーラーはバッテリーなしでも動きます。** ドイツのVerbraucherzentrale（2026年7月24日付のページ、2026年12月23日に読み取った）は、蓄電を足すと約500〜1,000ユーロ高くなるとしています。元が取れるかは電気料金と売電の単価次第です。PromptQuorumはバッテリーを試験していません。
+- いいえ。バルコニーソーラーはバッテリーなしで動き、蓄電は余った電力の行き先を変えるだけです。Verbraucherzentrale（2026年7月24日付のページ、2026年12月23日に読み取った）は、小型システムに蓄電を足すと約500〜1,000ユーロ高くなるとしています。元が取れるかは購入単価と売電単価次第です。PromptQuorumはバッテリーを試験していません。
+- バッテリーは任意です。なければ余剰は系統へ流れ、ドイツの特例では標準的な場合は無償です（Bundesnetzagentur、2026年12月23日に読み取った）
+- 前提を示した試算：蓄えた1kWhの価値は、購入単価 × 効率 − 売電単価です
+- ドイツの製品規格DIN VDE V 0126-95は蓄電付き機器を対象にしていません（DKE、2025年12月17日）
+- 登録の案内はVerbraucherzentrale とADACで異なります。系統事業者に確認してください
+- プラグイン機器の蓄電への補助金はまれです（ADAC、2026年12月2日）。ベルリンのSolarPLUSは対象外です（IBB、2026年12月23日に読み取った）
+- バッテリーは必須ではありません。キットはなくても動き、蓄電は余剰電力の行き先を変えるだけです。
+- PromptQuorumの試算では、蓄えた1kWhの価値は購入単価 × 効率85% − 売電単価です。購入35セントで売電が無償なら29.75セント、売電が満額なら損失になります。
+- Verbraucherzentrale（2026年7月24日）は小型システムの蓄電で約500〜1,000ユーロ増としています。Verbraucherzentrale Niedersachsen（2026年7月1日）は容量1kWhあたり200〜400ユーロとしています。
+- ドイツの製品規格は蓄電を対象外としています（DKE、2025年12月17日）。ベルリン消防の住宅用リチウムイオン電池のFAQ（2025年1月）は、避難経路での充電を避け、可燃物から離すよう述べていますが、バルコニー用蓄電を想定した文書ではありません。
+- 登録の案内はVerbraucherzentrale とADACで異なり、改正EEGは主に2027年1月1日に施行されます（Bundesrat）。購入前に系統事業者へ確認してください。
+- プラグイン機器の蓄電への補助金はまれです。PromptQuorumはバッテリーを試験しておらず、出典はすべて2026年12月23日に読み取りました。法律や電気工事の助言ではありません。
+- **バッテリーは不要です。バルコニーソーラーは、蓄電の有無にかかわらずコンセント経由で家の配線に電気を送ります。** バッテリーが変えるのは余剰電力の行き先だけです。余剰とは、その時点で家が使う量を超えてパネルが作る電力のことです。
+- 蓄電がない場合、Bundesnetzagentur（2026年12月23日に読み取った）によれば、ドイツの特例の標準的な場合は系統事業者が余剰を無償で受け入れ、固定価格買取はありません。ほかの国の規則は異なります。
+- **決め手は、買う電気の1kWhの値段と、売る電気の1kWhで得られる額との差です。バッテリーの損失を引いたあとで比べます。** PromptQuorumの試算式：蓄えた1kWhの価値 = 購入単価 × 往復効率 − 売電単価。
+- 表は仮定の数字による試算で、料金表でも予測でもありません。仮定は購入単価35セント/kWh（ADACとHTWベルリンの例も35セント。BDEW、2026年10月28日付のページは、2026年ここまでのドイツ家庭の平均を37.3セント/kWhとしています）と、往復効率85%です。
+- 米国の読者向けに、EIA（Electric Power Monthly、表5.6.A、2026年12月22日公表）は2026年10月の住宅用平均を1kWhあたり18.64セント（速報）とし、ユタ州の12.78セントからハワイ州の49.68セントまでの幅があります。売電単価は電力会社の料金によるため、式を使う前に請求書を確認してください。
+- 29.75 − 35 = −5.25セント（損失）
+- バルコニーソーラーのバッテリーが元を取れるのは、損失を引いた購入単価が売電で得られる額より高い場合だけです。
+- 余った電気をほぼ満額で買い取ってもらえるなら、バッテリーは必要のない問題を解くことになります。
+- **下の仮定では、600ユーロのバッテリーの回収は約3.7〜11.2年で、主に年間の満充放電の回数で決まります。** これはPromptQuorumの計算であり、実測ではありません。仮定：価格600ユーロ、定格2kWh（使用可能1.8kWh）、往復効率85%、購入単価35セント/kWh、余剰は無償で系統へ、設置費用なし、容量低下なし。
+- 小型キットでは毎日バッテリーを満たせるほど余剰が出ることはまれで、冬はなおさらです。そのため充放電回数が最初に確認すべき入力です。
+- **独立した解説では、蓄電だけで容量1kWhあたり約200〜400ユーロ、1台あたり約300〜1,000ユーロとされています。** Verbraucherzentrale Niedersachsen（2026年7月1日付のページ）は1kWhあたり200〜400ユーロとし、簡易モデルは300ユーロ未満から始まるとしています。ADAC（2026年12月2日）は、直流側の後付け機種（0.96〜2.24kWh）を約300〜750ユーロ、一体型のコンパクト機種（1.024〜2.7kWh）を約350〜1,000ユーロ、交流側の後付け機種（1.6〜2.4kWh）を約450〜750ユーロとしています。価格は変
+- ADAC（2026年12月2日付のページ）は蓄電機器の寿命を10〜15年とし、交流側の蓄電にはスマートメーターまたは読み取りヘッド（約70〜100ユーロ）も通常は必要だとしています。
+- ADAC自身の例は、HTWベルリンのシミュレーターで880Wのシステムを35セント/kWh、15年間で計算したもので、システム価格は蓄電なしで350ユーロ、2,000Whの蓄電ありで950ユーロです。回収は1人世帯（年1,200kWh）で蓄電なしが約4年、ありが約5年、3人世帯（年2,400kWh）で約3年対約4年です。
+- 容量については、ADACがHTWベルリンの目安として、モジュール1kWpあたり使用可能容量1.5kWh以下（モジュール2枚なら通常1〜1.5kWh）を挙げています。Verbraucherzentrale Niedersachsenは年間消費1,000kWhあたり約1kWhを勧めています。Vattenfall（2026年12月23日に読み取った）は、2.5kWhの機器を800Wで満たすには1日に3時間強の日照が必要で、これより大きい機器は利用率がわずかに上がるだけで満充電の頻度が下がるとしています。
+- バッテリーはエネルギーを作れません。パネルがその時点で家の使用量を超えて作った分だけを蓄えます。Vattenfallが引用するHTWベルリンの計算（年3,500kWh、450Wのモジュール3枚を南向き）では、太陽光発電の利用率が蓄電なしの61%から、2.5kWhの機器ありで92%に上がります。
+- Stiftung Warentest（2026年3月19日公表、4/26号）は、1.92〜2.69kWhの蓄電機器5台（約700〜1,000ユーロ、Geizhals、2026年2月）を試験し、約束どおりの電力量を出せない機器があるとしています。Ankerのドイツ語ページ（2026年12月23日に読み取った）には、Solarbank 3 E2700 Proが2.68kWh、リン酸鉄リチウムのセル、IP65、10年保証と記載されています。これはメーカーの主張です。
+- **2026年12月23日に読み取ったページには、バルコニー用バッテリーの発火頻度を示す数字はありませんでした。PromptQuorumはバッテリーを試験していません。** 資料が述べている内容は以下のとおりです。
+- ベルリン消防（Berliner Feuerwehr）の、住宅建物での蓄電池システムの保管と充電に関するFAQ（2025年1月付）は、電動自転車を含むリチウムイオン電池全般を扱っており、バルコニー用蓄電を想定したものではありません。火災、機械的、有害物質、電気、爆発の危険を挙げ、完全に燃え尽きていない電池は再び発火することがあると述べています。
+- 推奨事項：メーカーの指示に従う、廊下などの避難経路で充電しない、可燃物から2.5m以上離す、煙感知器のある部屋でのみ充電する、承認された充電器と損傷のない電池だけを使う、乾燥して換気された部屋で直射日光や寒さを避けて保管する。VdS 3103とDGUV Information 205-041（2024年）を参照先としています。
+- 規格について、DKE（2025年12月17日付のページ）は、DIN VDE V 0126-95は蓄電付きのプラグイン機器を対象にせず、委員会DKE/K 373が別の部の計画を始めたと述べています。Verbraucherzentrale（2026年10月21日）はその時期は示されていないとし、ADAC（2026年12月2日）は独自の製品規格はまだないとしています。
+- Stiftung Warentestは、試験した5台のうち4台で、豪雨試験中に内蔵コンセントへ水が入ったこと、3台が電磁妨害を理由に総合「Mangelhaft」（不十分）になったことを報じています。見える範囲の本文には火災や過熱の所見はありません。詳細な結果は有料で、PromptQuorumは読んでいません。
+- pv magazine（2026年9月18日）は、ボーフム地方裁判所とオスナブリュック地方裁判所が、線路過負荷保護なしで960W超のモジュール出力を接続する特定のプラグイン蓄電機器の販売と、プラグアンドプレイとしての宣伝を業者に禁じたと報じています。原告のIndielux社はボーフムの決定は確定したと述べています。PromptQuorumは決定文を読んでおらず、この記事は原告の説明を伝えるものです。
+- 設置場所について、Verbraucherzentrale Niedersachsenは、ガレージ、家事室、屋根のあるバルコニーなど、保護され換気された場所を勧め、凍結や大きな温度変化がセルの劣化を早めうると述べています。ADACは、極端な暑さや寒さから守られ、雨・ひょう・雪が直接当たらなければ、バッテリーボックスは一年中屋外に置けるとしています。Ankerのページは、IEC 60730の認証を受けたバッテリー管理システムと防爆弁を記載していますが、PromptQuorumはこれらの主張を検証していません。
+- **ドイツでは、蓄電の登録に関する案内が資料によって異なります。** Bundesnetzagentur（2026年12月23日に読み取った）は、インバーター出力800VA、モジュール2,000Wの上限内のプラグイン機器はMarktstammdatenregisterへの登録のみで系統事業者への届出は不要としており、このページに蓄電への言及はありません。Verbraucherzentrale（2026年10月21日）は、蓄電は引き続き系統事業者へ届け出る必要があるとしています。ADAC（2026年12月2日）は、2024年5月以降は系統事業者への別途登録は不要だが、多くの事業者が交流側結合の蓄
+- Bundesrat（2026年12月18日）は改正EEGを通し、主に2027年1月1日に施行されると述べています。委員会文書（Bundestag Drucksache 21/9691）は、プラグインソーラー機器に、ある場合は同じインバーターの後ろで動く蓄電機器を含めると定義しています。PromptQuorumは公布された法律を読んでおらず、製品規格は引き続き蓄電を対象外としています。[バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027)も参照してください。
+- 米国では、メイン州の法律（Title 35-A、§3475、2026年12月23日に読み取った）が、輸出容量1,200ワット以下で、UL 3700の掲載・認証を受けたか、National Electrical Codeに従って構成されたプラグイン太陽光およびプラグインバッテリーのシステムを対象としています。供給先1か所あたりインバーター合計420Wまでは顧客が自分で設置でき、それを超えて1,200Wまでは、免許を持つ電気工事士、専用の単一コンセント回路、30日以内の電力会社への通知が必要です。[メイン州でバルコニーソーラーは合法か？](/ja/prompt-bites/is-balcony-s
+- ユタ州の成立版HB 340（2025年5月7日施行）は、「portable solar generation device」を1,200ワット以下の移動可能な太陽光発電装置と定義しています。PromptQuorumが読んだ本文には、バッテリーや蓄電への言及はありませんでした。[ユタ州でバルコニーソーラーは合法か？](/ja/prompt-bites/is-balcony-solar-legal-utah)を参照してください。
+- **蓄電機器そのものへの補助金はまれです。** ADACは、州や自治体によっては設置場所とモジュール出力に応じてプラグインソーラーに50〜500ユーロを支給するが、バッテリー自体への補助金はまれで、購入前の申請が必要なプログラムもあるとしています。IBBは、ベルリンのSolarPLUSがプラグイン機器の蓄電を対象外とし、プラグインソーラーの新規申請を受け付けていないと述べています。米国では、IRS（2026年11月23日更新のページ）が、Residential Clean Energy Creditは2025年12月31日より後に使用開始した設備には使えないとしています。
+- 韓国では、報道（2026年9月26日）が、全州市が500Wのベランダ太陽光の設置費100万ウォンの80%を補助し、世帯の負担は20万ウォンになると伝えていますが、バッテリーには触れていません。日本では、Selectra Japan（2026年12月9日更新）が、パネルを家庭のコンセントにつなぐには逆電力継電器、電気工事士、系統連系の申請が必要で、家の配線につながないポータブル電源を充電するだけなら申請は不要としています。パネルとポータブル電源の合計を約5万〜15万円と見積もり、回収はポータブル電源の充放電寿命とほぼ同じとしています。
+- **バッテリーを付けても、バルコニーソーラーが家全体の電源になるわけではありません。小型キットの余剰を蓄えて時間をずらすだけです。** Verbraucherzentrale（2026年7月24日）は、停電時に専用コンセント経由で非常用電源として使える蓄電機器が多いが、家全体は賄えず、モジュールから再充電されると述べています。
+- 手順も増えます。登録し、取り付け、温度範囲内に保つ必要がある第2の製品が加わり、ドイツでは登録ルートの案内が資料によって異なります。
+- これは一般的な概説であり、法律や電気工事の助言ではありません。適用される規則は、系統事業者、家主、有資格の専門家に確認してください。
+- 購入前に、蓄電付きシステムに対するお住まいの国の規則を確認してください。製品規格、登録ルート、補助金はパネルだけのキットと異なる場合があります。
+- バッテリーなしでもバルコニーソーラーは動きますか？
+- はい。パネルとマイクロインバーターは蓄電なしで動きます。バッテリーが変えるのは、その時点で家が使う量を超えた余剰電力の行き先だけです。PromptQuorumはバッテリーを試験していません。
+- バッテリーがない場合、余った電力はどうなりますか？
+- 系統へ流れます。Bundesnetzagentur（2026年12月23日に読み取った）は、ドイツの特例の標準的な場合は固定価格買取のない無償の受け入れだとしています。ほかの国では、売電の扱いは電力会社の料金次第です。
+- バッテリーが自分に合うかどうかは、どう判断しますか？
+- バッテリーの損失を引いた購入単価を、売電単価と比べます。PromptQuorumの試算では、蓄えた1kWhの価値は購入単価 × 85% − 売電単価です。そのうえで、余剰が年に何回満充放電を満たせるかを確認してください。回収年数はそれで決まります。
+- Verbraucherzentrale Niedersachsen（2026年7月1日）は容量1kWhあたり200〜400ユーロ、ADAC（2026年12月2日）は蓄電だけで約300〜1,000ユーロとしています（ドイツ）。価格は変わりやすいので、最新の提示を確認してください。
+- ADACはHTWベルリンの目安として、モジュール1kWpあたり使用可能容量1.5kWh以下を挙げ、Verbraucherzentrale Niedersachsenは年間消費1,000kWhあたり約1kWhを勧めています。普段の余剰より大きい機器は、一部が空のままになります。
+- PromptQuorumはバッテリーを試験しておらず、読んだページに発火頻度の数字はありませんでした。ベルリン消防の住宅用リチウムイオン電池のFAQ（2025年1月）は、避難経路での充電を避け、可燃物から離すよう述べています。DKEは、ドイツの製品規格は蓄電を対象にしていないとしています。
+- バッテリーを付けるとドイツでの登録は変わりますか？
+- 資料により異なります。Verbraucherzentrale（2026年10月21日）は、蓄電も系統事業者へ届け出る必要があるとしています。ADAC（2026年12月2日）は、系統事業者への別途登録は不要だが、多くの事業者が交流側結合の蓄電を確認するとしています。蓄電はMarktstammdatenregisterにも登録されます。系統事業者に確認してください。
+- バルコニーソーラー用バッテリーに補助金はありますか？
+- まれです。ADACはバッテリー自体への補助金はまれだとし、IBBはベルリンのSolarPLUSがプラグイン機器の蓄電を対象外としていると述べています。米国では、IRSが、Residential Clean Energy Creditは2025年12月31日より後に使用開始した設備には使えないとしています。
+- 家全体はできません。Verbraucherzentrale（2026年7月24日）は、蓄電機器の多くは停電中、モジュールから再充電しながら専用の非常用コンセントに給電できるとしています。
+- バルコニーソーラーの最初の購入としてバッテリーは適していますか？
+- ADACの例では、回収は蓄電なしのほうが短くなりました（1人世帯で約4年対約5年）。そのため、購入前に自分の余剰を測るのは慎重な順序です。これはPromptQuorumの読み方であり、資料の記述ではありません。
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — 消費者団体、2026年7月1日付：1kWhあたり200〜400ユーロ、容量の幅、設置場所、MaStR
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — 消費者団体、2026年7月24日付：追加費用500〜1,000ユーロ、事業者への届出、非常用コンセント
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — 消費者団体、2026年10月21日付：製品規格と蓄電の登録
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — 自動車クラブ、2026年12月2日付：価格、容量の目安、回収の例、補助金
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — 規制当局：登録、上限、標準的な場合の無償受け入れ。蓄電への言及なし
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — 規格団体、2025年12月17日付：規格は蓄電を対象外とする
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — 2026年12月18日の会議：法律が通過、主に2027年1月1日施行
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — 委員会文書：プラグインソーラー機器は同じインバーターの後ろの蓄電を含む（ドイツ語のPDF）
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — 2026年3月19日公表：5台を試験。見える範囲は要約のみ、詳細は有料
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — 2026年9月18日の記事：2件の裁判所決定についての原告の説明
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — 消防、2025年1月付：住宅のリチウムイオン電池、一般的な注意（ドイツ語のPDF）
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — エネルギー供給会社：利用率を示したHTWベルリンの例
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — 業界団体、2026年10月28日付：家庭の平均37.3セント/kWh
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 米国の住宅用電気料金、2026年12月22日公表（英語）
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Germany)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — メーカーのページ：容量、セルの種類、IP等級、保証、安全性の主張
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — ベルリン投資銀行：プラグインソーラーの蓄電は対象外
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — ベルリン：プラグインソーラー補助金の新規申請なし
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — 米国国税庁、2026年11月23日更新：2025年より後に使用開始した設備は対象外（英語）
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — 1,200Wまでのプラグイン太陽光およびバッテリーのシステム（英語）
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 1,200Wまでの可搬型太陽光発電装置（英語）
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026年9月26日の報道（韓国語）：80%補助、1世帯500W
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 2026年12月9日更新：系統連系の手順とポータブル電源の経路
+- [バルコニーソーラー用バッテリー：蓄電は標準になるか？](/ja/balcony-solar/balcony-solar-battery-storage-standard-2027) — ドイツの蓄電規則、エントリー価格、料金差益の根拠。この判断の枠組みと併せて検討できます
+- [バルコニーソーラー用バッテリー比較](/ja/balcony-solar/best-balcony-solar-batteries-2026) — 4つのバッテリー系統についてメーカーが示す価格と仕様
+- [バルコニーソーラーの容量・発電量・回収](/ja/balcony-solar/balcony-solar-sizing-yield-payback) — バッテリーに電気を送るキットの容量の決め方
+- [Balkonkraftwerk：ドイツのバルコニーソーラー規則](/ja/balcony-solar/balkonkraftwerk-germany-rules) — 蓄電なしのシステムの登録と上限
+- [ローカルスマートホームに最適なハードウェア](/ja/smart-home/best-hardware-for-local-smart-home) — Pi、ミニPC、NAS、サーバーの比較：ローカルな家庭インフラの一部としてのバッテリー
+- [家をエネルギーのマイクログリッドにする](/ja/smart-home/home-as-energy-microgrid) — クラスター横断：バルコニーソーラーのバッテリーが家全体のバックアップと回路優先度の計画にどう収まるか
+- [ローカルスマートホームのエネルギー管理](/ja/smart-home/local-smart-home-energy-management) — クラスター横断：このバッテリーの蓄電を使う負荷シフトの自動化
+- バルコニーソーラーのバッテリーは任意です。ドイツの消費者団体などが述べる費用・容量・安全・登録と、元が取れるかの試算例をまとめました。試験はしていません。
+- バッテリーを追加するか迷っているバルコニーソーラーの購入者
+- 阳台光伏需要电池吗？成本、安全、登记规则与回本估算对照
+- 阳台光伏并不一定要配电池，是否划算取决于你可以自己核对的数字。本页汇总了德国消费者机构、消防部门、标准组织和法院报道对储能成本、安全和规则的说法，均于2026年12月23日读取。PromptQuorum没有测试任何电池。
+- 阳台光伏的电池是可选的。汇总德国消费者机构、消防和标准组织对成本、容量、安全与登记的说法，并附回本估算示例。PromptQuorum未做实测。
+- **不需要，阳台光伏没有电池也能工作。** 德国Verbraucherzentrale（2026年7月24日页面，读取于2026年12月23日）称，加装储能大约多花500至1000欧元；是否划算取决于你的电价和上网电量的结算价。PromptQuorum没有测试任何电池。
+- 不需要。阳台光伏没有电池也能工作，储能只改变多余电力的去向。Verbraucherzentrale（2026年7月24日页面，读取于2026年12月23日）称，小型系统加装储能大约多花500至1000欧元。是否划算取决于购电价和上网结算价。PromptQuorum没有测试任何电池。
+- 电池是可选的；没有电池时，多余电力流入电网，按德国特殊规则的标准情形不付费（Bundesnetzagentur，读取于2026年12月23日）
+- 带明确假设的示例：存下的1千瓦时价值 = 购电价 × 效率 − 上网结算价
+- 德国产品标准DIN VDE V 0126-95不涵盖带储能的设备（DKE，2025年12月17日）
+- 登记指引在Verbraucherzentrale与ADAC之间不一致；请向电网运营商确认
+- 插电式设备的储能补贴很少见（ADAC，2026年12月2日）；柏林的SolarPLUS不包含储能（IBB，读取于2026年12月23日）
+- 电池不是必需的：套装没有电池也能工作，储能只改变多余电力的去向。
+- 在PromptQuorum的示例中，存下的1千瓦时价值 = 购电价 × 85%效率 − 上网结算价：购电价35欧分、不付费时为29.75欧分；若上网按全价结算则是亏损。
+- Verbraucherzentrale（2026年7月24日）称小型系统加装储能约多花500至1000欧元；Verbraucherzentrale Niedersachsen（2026年7月1日）称每千瓦时容量200至400欧元。
+- 德国产品标准不涵盖储能（DKE，2025年12月17日）；柏林消防关于住宅锂离子电池的常见问题（2025年1月）称不要在逃生通道充电，并远离可燃物。该文件并非专为阳台储能而写。
+- 登记指引在Verbraucherzentrale与ADAC之间不一致，修订后的EEG大部分于2027年1月1日生效（Bundesrat）：购买前请向电网运营商确认。
+- 插电式设备的储能补贴很少见。PromptQuorum没有测试任何电池；所有来源均读取于2026年12月23日。本页不构成法律或电气方面的建议。
+- **不需要电池：阳台光伏通过插头向你家的线路供电，有无储能都一样。** 电池只改变多余电力的去向，也就是光伏板在家里当时用电量之外多发出的那部分。
+- 没有储能时，Bundesnetzagentur（读取于2026年12月23日）称，按德国特殊规则的标准情形，电网运营商无偿接收多余电力，没有上网电价补贴。其他国家的规则不同。
+- **起决定作用的是：你买入一千瓦时电的成本，与上网一千瓦时电获得的结算价之间的差距，且要先扣除电池损耗。** PromptQuorum的示例公式：存下的1千瓦时价值 = 购电价 × 往返效率 − 上网结算价。
+- 下表是用假设数字做的示例，不是电价表，也不是预测。假设：购电价35欧分/千瓦时（ADAC与柏林应用技术大学HTW的示例用35欧分；BDEW 2026年10月28日页面称2026年至今德国家庭平均价为37.3欧分/千瓦时），往返效率85%。
+- 对美国读者：EIA（Electric Power Monthly，表5.6.A，2026年12月22日发布）列出2026年10月住宅平均电价为每千瓦时18.64美分（初步数据），犹他州12.78美分，夏威夷49.68美分。你的上网结算价取决于供电公司的电价方案，使用公式前请先查看账单。
+- 只有在扣除电池损耗后的购电价高于上网结算价时，阳台光伏电池才可能回本。
+- 如果多余的光伏电几乎按全价结算，电池解决的就是你并不存在的问题。
+- **按下面的假设，一块600欧元的电池大约在3.7至11.2年回本，主要取决于每年完整循环的次数。** 这是PromptQuorum的算术，不是实测结果。假设：价格600欧元，标称2千瓦时、可用1.8千瓦时，往返效率85%，购电价35欧分/千瓦时，多余电力无偿上网，无安装费用，容量无衰减。
+- 小型套装很少有足够的余电每天充满电池，冬天尤其如此，所以循环次数是第一个要核对的输入值。
+- **独立的指南把单独的储能大致定在每千瓦时容量200至400欧元，也就是每台约300至1000欧元。** Verbraucherzentrale Niedersachsen（2026年7月1日页面）给出每千瓦时200至400欧元，并称简易型号低于300欧元起步。ADAC（2026年12月2日）列出：直流加装型0.96至2.24千瓦时约300至750欧元，一体式紧凑型1.024至2.7千瓦时约350至1000欧元，交流加装型1.6至2.4千瓦时约450至750欧元。价格变化很快，请查看最新报价。
+- ADAC（2026年12月2日页面）给出储能设备的寿命为10至15年，并称交流储能通常还需要智能电表或读数头，约70至100欧元。
+- ADAC自己的示例用HTW柏林的模拟器计算：880瓦系统，35欧分/千瓦时，15年。系统价格不含储能为350欧元，含2000瓦时储能为950欧元。单人家庭（年用电1200千瓦时）回本约4年（无储能）对约5年（有储能），三人家庭（年用电2400千瓦时）约3年对约4年。
+- 关于容量，ADAC引用HTW柏林的经验法则：每千瓦峰值组件至多1.5千瓦时可用容量，两块组件通常为1至1.5千瓦时。Verbraucherzentrale Niedersachsen建议每1000千瓦时年用电量配约1千瓦时容量。Vattenfall（读取于2026年12月23日）称，2.5千瓦时的设备在800瓦下要充满需要一天略多于三小时的日照，更大的设备只会让利用率略有提高，并且更少充满。
+- 电池不能创造能量：它只存放光伏板在家里当时用电量之外多发出的电。在Vattenfall引用的HTW柏林计算中（年发电3500千瓦时，三块450瓦组件朝南），太阳能发电利用率从无储能的61%升至配2.5千瓦时设备后的92%。
+- Stiftung Warentest（2026年3月19日发布，4/26期）测试了五台1.92至2.69千瓦时的储能设备，价格约700至1000欧元（Geizhals，2026年2月），并称不是所有设备都能提供承诺的电量。在Anker的德语页面（读取于2026年12月23日）上，Solarbank 3 E2700 Pro标注为2.68千瓦时、磷酸铁锂电芯、IP65和10年保修；这些是厂商的说法。
+- **在2026年12月23日读取的页面中，PromptQuorum没有找到阳台电池起火频率的数字，也没有测试任何电池。** 资料中确实有的说法如下。
+- 柏林消防（Berliner Feuerwehr）关于住宅建筑中存放与充电电池系统的常见问题（2025年1月）讲的是一般的锂离子电池，包括电动自行车，并非专为阳台储能而写。它列出火灾、机械、有害物质、电气和爆炸危险，并称没有完全烧尽的电池可能复燃。
+- 它的建议：遵循厂商说明；不要在走廊等逃生通道充电；与可燃物至少保持2.5米；只在装有烟雾报警器的房间充电；只使用经认可的充电器和完好的电池；把电池放在干燥、通风、避开阳光直射和寒冷的房间。它指向VdS 3103和DGUV Information 205-041（2024年）。
+- 关于标准，DKE（2025年12月17日页面）称DIN VDE V 0126-95不涵盖带储能的插电式设备，委员会DKE/K 373已开始规划另一部分。Verbraucherzentrale（2026年10月21日）称没有给出时间；ADAC（2026年12月2日）称尚无专门的产品标准。
+- Stiftung Warentest报告称，在暴雨测试中，五台受测设备里有四台的集成插座进水，三台因电磁干扰总评为“Mangelhaft”（不及格）。可见文本没有提到起火或过热的发现；完整结果需付费，PromptQuorum没有读到。
+- pv magazine（2026年9月18日）报道，波鸿和奥斯纳布吕克的地方法院禁止经销商销售某些接入超过960瓦组件功率却没有线路过载保护的插电式储能设备，也禁止将其宣传为即插即用。原告Indielux称波鸿的裁决已生效；PromptQuorum没有读过裁决文书，该报道转述的是原告的说法。
+- 关于放置，Verbraucherzentrale Niedersachsen建议选择受保护、通风的地方，如车库、杂物间或有顶的阳台，并称霜冻和大幅温差会加速电芯老化。ADAC称，电池箱如果避开极端高温和严寒、不直接淋到雨、冰雹或雪，可以全年放在室外。Anker的页面标注了通过IEC 60730认证的电池管理系统和防爆阀；这些说法PromptQuorum没有核实。
+- **在德国，不同来源对储能登记的指引不一致。** Bundesnetzagentur（读取于2026年12月23日）称，在800 VA逆变器功率和2000瓦组件的限值内，插电式设备只需登记到Marktstammdatenregister，不必通知电网运营商；该页面没有提到储能。Verbraucherzentrale（2026年10月21日）称，储能仍须向电网运营商报告。ADAC（2026年12月2日）称，自2024年5月起不再需要单独向电网运营商登记，但许多运营商会另行检查交流耦合的储能。
+- Bundesrat（2026年12月18日）让修订后的EEG通过，并称大部分于2027年1月1日生效。委员会文本（Bundestag Drucksache 21/9691）把插电式光伏设备定义为包括（如有）在同一逆变器后运行的储能单元。PromptQuorum没有读到已公布的法律文本，而产品标准仍把储能排除在外。参见[阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027)。
+- 在美国，缅因州法规（Title 35-A，§3475，读取于2026年12月23日）涵盖出口容量不超过1200瓦、列入或认证为UL 3700或按National Electrical Code配置的插电式光伏和插电式电池系统。每个服务地址合计不超过420瓦的逆变器功率可由用户自行安装；超过后至1200瓦，需要持证电工、专用的单插座回路，并在30天内通知供电公司。参见[缅因州的阳台光伏合法吗？](/zh/prompt-bites/is-balcony-solar-legal-maine)。
+- 犹他州已通过的HB 340（2025年5月7日生效）把“portable solar generation device”定义为不超过1200瓦的可移动光伏装置；PromptQuorum读到的文本中没有提到电池或储能。参见[犹他州的阳台光伏合法吗？](/zh/prompt-bites/is-balcony-solar-legal-utah)。
+- **针对储能设备本身的补贴很少见。** ADAC称，一些州和市镇按所在地和组件功率为插电式光伏提供50至500欧元，电池本身的补贴很少见，有些项目须在购买前申请。IBB称，柏林的SolarPLUS项目不包含插电式设备的储能，并且不再受理新的插电式光伏申请。在美国，IRS（页面更新于2026年11月23日）称，Residential Clean Energy Credit不适用于2025年12月31日之后投入使用的资产。
+- 在韩国，一篇新闻报道（2026年9月26日）称，全州市为500瓦阳台光伏100万韩元的安装费补贴80%，家庭承担20万韩元；报道没有提到电池。在日本，Selectra Japan（更新于2026年12月9日）称，把组件接入家用插座需要逆潮流继电器、电工和并网申请，而给不接入室内线路的便携电源充电则不需要申请。它估计组件加便携电源合计约5万至15万日元，回本期大致等于便携电源的充放电寿命。
+- **电池不会让阳台光伏变成全屋电源：它只存放并转移小型套装的多余电力。** Verbraucherzentrale（2026年7月24日）称，多数储能设备可在停电时通过专用插座充当应急电源，但不能供应全屋，并从组件重新充电。
+- 它还会增加步骤：多一件需要登记、安装并保持在温度范围内的产品，而在德国，登记路径的指引因来源而异。
+- 这是一般性概述，不构成法律或电气方面的建议：请向电网运营商、房东或有资质的专业人士确认适用于你的规则。
+- 购买前请核对你所在国家对带储能系统的规则：产品标准、登记路径和补贴可能与仅有光伏板的套装不同。
+- 能。光伏板和微型逆变器不需要储能就能工作；电池只改变家里当时用电量之外多余电力的去向。PromptQuorum没有测试任何电池。
+- 流入电网。Bundesnetzagentur（读取于2026年12月23日）称，按德国特殊规则的标准情形是无偿接收、没有上网电价补贴；在其他地方，结算取决于供电公司的电价方案。
+- 把扣除电池损耗后的购电价与上网结算价比较；在PromptQuorum的示例中，存下的1千瓦时价值 = 购电价 × 85% − 上网结算价。然后核对你的余电每年能充满多少个完整循环，因为这决定回本期。
+- Verbraucherzentrale Niedersachsen（2026年7月1日）称每千瓦时容量200至400欧元，ADAC（2026年12月2日）称仅储能约300至1000欧元，均指德国。价格变化很快，请查看最新报价。
+- ADAC引用HTW柏林的规则：每千瓦峰值组件至多1.5千瓦时可用容量；Verbraucherzentrale Niedersachsen建议每1000千瓦时年用电量约1千瓦时。比你通常余电更大的设备会有一部分处于空置。
+- PromptQuorum没有测试任何电池，在读取的页面中也没有找到起火频率的数字。柏林消防关于住宅锂离子电池的常见问题（2025年1月）称不要在逃生通道充电，并远离可燃物；DKE称德国产品标准不涵盖储能。
+- 来源不一致。Verbraucherzentrale（2026年10月21日）称储能还须向电网运营商报告；ADAC（2026年12月2日）称不需要单独向电网运营商登记，但许多运营商会检查交流耦合的储能。储能同时要登记到Marktstammdatenregister。请向电网运营商确认。
+- 很少。ADAC称电池本身的补贴很少见，IBB称柏林的SolarPLUS不包含插电式设备的储能。在美国，IRS称Residential Clean Energy Credit不适用于2025年12月31日之后投入使用的资产。
+- 不能供应全屋。Verbraucherzentrale（2026年7月24日）称，多数储能设备在停电时可以给专用应急插座供电，并从组件重新充电。
+- 在ADAC的示例中，没有储能时回本更短（单人家庭约4年对约5年），所以购买前先测量你的余电是一个谨慎的顺序。这是PromptQuorum的解读，不是来源的说法。
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — 消费者机构，2026年7月1日页面：每千瓦时200至400欧元、容量范围、放置、MaStR
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — 消费者机构，2026年7月24日页面：额外成本500至1000欧元、向运营商报告、应急插座
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — 消费者机构，2026年10月21日页面：产品标准与储能登记
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — 汽车俱乐部，2026年12月2日页面：价格、容量选择、回本示例、补贴
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — 监管机构：登记、限值和标准情形下的无偿接收；未提及储能
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — 标准组织，2025年12月17日页面：该标准不涵盖储能
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — 2026年12月18日会议：法律通过，大部分于2027年1月1日生效
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — 委员会文本：插电式光伏设备包括同一逆变器后的储能（德语PDF）
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — 2026年3月19日发布：测试五台设备；仅可见摘要，细节需付费
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — 2026年9月18日报道，转述原告对两项法院裁决的说法
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — 消防部门，2025年1月：住宅内锂离子电池的一般指引（德语PDF）
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — 能源供应商：含利用率数字的HTW柏林示例
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — 行业协会，2026年10月28日页面：家庭平均价37.3欧分/千瓦时
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 美国住宅电价，2026年12月22日发布（英语）
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Germany)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — 厂商页面：容量、电芯类型、IP等级、保修和安全方面的说法
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — 柏林投资银行：不包含插电式光伏的储能
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — 柏林：不再受理新的插电式光伏补贴申请
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — 美国税务机关，更新于2026年11月23日：2025年之后投入使用的资产不适用（英语）
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — 不超过1200瓦的插电式光伏和电池系统（英语）
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 不超过1200瓦的可移动光伏装置（英语）
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026年9月26日报道（韩语）：补贴80%，每户500瓦
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 更新于2026年12月9日（日语）：并网步骤与便携电源路径
+- [阳台光伏电池：储能正在成为标配吗？](/zh/balcony-solar/balcony-solar-battery-storage-standard-2027) — 德国储能规则、入门价格和电价套利证据，可与本页的决策框架一起权衡
+- [阳台光伏电池对比](/zh/balcony-solar/best-balcony-solar-batteries-2026) — 四个电池系列的厂商标称价格与规格
+- [阳台光伏的容量、发电量与回本](/zh/balcony-solar/balcony-solar-sizing-yield-payback) — 如何确定给电池供电的套装容量
+- [Balkonkraftwerk：德国阳台光伏规则](/zh/balcony-solar/balkonkraftwerk-germany-rules) — 无储能系统的登记与限值
+- [本地智能家居的最佳硬件](/zh/smart-home/best-hardware-for-local-smart-home) — Pi、迷你PC、NAS与服务器对比：电池作为本地家庭基础设施的一部分
+- [把你的家变成能源微电网](/zh/smart-home/home-as-energy-microgrid) — 跨主题：阳台光伏电池如何融入全屋备电与回路优先级规划
+- [本地智能家居能源管理](/zh/smart-home/local-smart-home-energy-management) — 跨主题：使用本电池储存电量的负荷转移自动化
+- 阳台光伏的电池是可选的。汇总德国消费者机构、消防和标准组织对成本、容量、安全与登记的说法，并附回本估算示例。PromptQuorum未做实测。
+- Batterie solaire de balcon : en avez-vous besoin ?
+- La batterie est facultative pour le solaire de balcon, et son intérêt dépend de chiffres que vous pouvez vérifier vous-même. Cette page rassemble ce que disent des associations allemandes de consommateurs, des pompiers, un organisme de normalisation et des comptes rendus de tribunaux sur les coûts, 
+- La batterie pour solaire de balcon est facultative. Coûts, taille, sécurité et déclaration selon des associations allemandes, avec un exemple. Non testé.
+- Acheteurs de solaire de balcon qui se demandent s'il faut ajouter une batterie
+- batterie solaire de balcon rentable
+- prix batterie solaire de balcon
+- batterie solaire de balcon sécurité
+- **Non — le solaire de balcon fonctionne sans batterie.** La Verbraucherzentrale (24 juillet 2026, lue le 23 décembre 2026) chiffre le surcoût du stockage à 500 à 1 000 € ; la rentabilité dépend du prix de l'électricité et du crédit d'injection. PromptQuorum n'a testé aucune batterie.
+- Non. Le solaire de balcon fonctionne sans batterie ; le stockage ne change que le sort du surplus. La Verbraucherzentrale (page du 24 juillet 2026, lue le 23 décembre 2026) indique environ 500 à 1 000 € de plus pour une petite installation avec stockage. La rentabilité dépend de votre prix d'achat e
+- La batterie est facultative ; sans elle, le surplus part sur le réseau, sans rémunération dans le cas standard selon les règles spéciales allemandes (Bundesnetzagentur, lu le 23 décembre 2026)
+- Illustration avec hypothèses indiquées : un kilowattheure stocké vaut prix d'achat × rendement − crédit d'injection
+- La norme de produit allemande DIN VDE V 0126-95 ne couvre pas les appareils avec stockage (DKE, 17 décembre 2025)
+- Les consignes de déclaration diffèrent entre la Verbraucherzentrale et l'ADAC ; confirmez auprès de votre gestionnaire de réseau
+- Les aides pour le stockage sur des appareils enfichables sont rares (ADAC, 2 décembre 2026) ; le SolarPLUS de Berlin les exclut (IBB, lu le 23 décembre 2026)
+- Le chiffre qui décide vraiment
+- Exemple de rentabilité avec hypothèses indiquées
+- Ce que coûte et contient une batterie
+- Sécurité et emplacement : ce que disent les sources
+- Règles, déclaration et aides
+- Une batterie n'est pas obligatoire : le kit fonctionne sans elle, et le stockage ne change que le sort du surplus.
+- Dans l'illustration de PromptQuorum, un kilowattheure stocké vaut prix d'achat × 85 % de rendement − crédit d'injection : 29,75 ct pour un prix d'achat de 35 ct et aucun crédit, et une perte si le crédit égale le plein tarif.
+- La Verbraucherzentrale (24 juillet 2026) indique environ 500 à 1 000 € de plus pour le stockage d'une petite installation ; la Verbraucherzentrale Niedersachsen (1er juillet 2026) indique 200 à 400 € par kWh de capacité.
+- La norme de produit allemande exclut le stockage (DKE, 17 décembre 2025) ; une FAQ des pompiers de Berlin sur les batteries lithium-ion dans les logements (janvier 2025) dit de ne pas les charger dans les voies d'évacuation et de les tenir à l'écart des objets combustibles. Elle n'est pas écrite pou
+- Les consignes de déclaration diffèrent entre la Verbraucherzentrale et l'ADAC, et l'EEG modifiée entre en vigueur pour l'essentiel le 1er janvier 2027 (Bundesrat) : confirmez auprès de votre gestionnaire de réseau avant d'acheter.
+- Les aides pour le stockage sur des appareils enfichables sont rares. PromptQuorum n'a testé aucune batterie ; toutes les sources ont été lues le 23 décembre 2026. Ce n'est pas un conseil juridique ni électrique.
+- **Non, vous n'avez pas besoin de batterie — le solaire de balcon alimente l'installation de votre logement par la prise, avec ou sans stockage.** Une batterie ne change que le sort du surplus : ce que produisent vos panneaux au-delà de ce que le logement consomme à cet instant.
+- Sans stockage, la Bundesnetzagentur (lu le 23 décembre 2026) indique que le cas standard selon les règles spéciales allemandes est la prise en charge du surplus par le gestionnaire de réseau sans paiement, sans tarif d'injection. Les règles d'autres pays diffèrent.
+- Le chiffre qui décide vraiment
+- **Ce qui décide, c'est l'écart entre ce que vous coûte un kilowattheure acheté et ce qu'on vous crédite pour un kilowattheure injecté, après les pertes de la batterie.** L'illustration de PromptQuorum : valeur d'un kWh stocké = prix d'achat × rendement aller-retour − crédit d'injection.
+- Le tableau est une illustration avec des données supposées, pas un tarif ni une prévision. Hypothèses : prix d'achat de 35 ct/kWh (l'exemple de l'ADAC et de la HTW Berlin retient 35 ct ; la BDEW, page du 28 octobre 2026, indique 37,3 ct/kWh comme prix moyen des ménages allemands en 2026 jusqu'ici) e
+- Pour les lecteurs américains, l'EIA (Electric Power Monthly, tableau 5.6.A, publié le 22 décembre 2026) indique un prix résidentiel moyen de 18,64 cents par kWh en octobre 2026 (provisoire), de 12,78 cents dans l'Utah à 49,68 cents à Hawaï. Votre crédit d'injection dépend du tarif de votre fournisse
+- 0 ct (non payé, cas standard allemand)
+- 17,5 ct (la moitié du prix d'achat)
+- 35 ct (plein prix d'achat)
+- 29,75 − 35 = −5,25 ct (une perte)
+- Une batterie pour solaire de balcon ne peut être rentable que si le prix d'achat, après les pertes de la batterie, dépasse le crédit versé pour l'énergie injectée.
+- Si l'on vous paie presque le plein prix pour le surplus solaire, une batterie règle un problème que vous n'avez pas.
+- Exemple de rentabilité avec hypothèses indiquées
+- **Avec les données supposées ci-dessous, une batterie à 600 € est amortie en 3,7 à 11,2 ans environ, selon surtout le nombre de cycles complets par an.** C'est un calcul de PromptQuorum, pas un résultat mesuré. Hypothèses : prix de 600 €, 2 kWh nominaux et 1,8 kWh utilisables, rendement aller-retour
+- Un petit kit a rarement assez de surplus pour remplir une batterie chaque jour, encore moins en hiver ; le nombre de cycles est donc la première donnée à vérifier.
+- Ce que coûte et contient une batterie
+- **Les guides indépendants situent le stockage seul à environ 200 à 400 € par kWh de capacité, soit 300 à 1 000 € environ par unité.** La Verbraucherzentrale Niedersachsen (page du 1er juillet 2026) indique 200 à 400 € par kWh et dit que les modèles simples commencent sous 300 €. L'ADAC (2 décembre 2
+- L'ADAC (page du 2 décembre 2026) donne une durée de vie de 10 à 15 ans pour une unité de stockage et dit que le stockage en courant alternatif exige en général aussi un compteur intelligent ou une tête de lecture pour environ 70 à 100 €.
+- L'exemple propre à l'ADAC, calculé avec le simulateur de la HTW Berlin pour une installation de 880 W à 35 ct/kWh sur 15 ans, chiffre le système à 350 € sans stockage et à 950 € avec un stockage de 2 000 Wh. Le retour sur investissement est d'environ 4 ans sans stockage et 5 ans avec pour un foyer d
+- Pour la taille, l'ADAC cite une règle empirique de la HTW Berlin d'au plus 1,5 kWh de capacité utilisable par kWc de modules, en général 1 à 1,5 kWh pour deux modules. La Verbraucherzentrale Niedersachsen suggère environ 1 kWh de capacité pour 1 000 kWh de consommation annuelle. Vattenfall (lu le 23
+- Une batterie ne crée pas d'énergie : elle ne stocke que ce que les panneaux produisent au-delà de ce que le logement consomme à cet instant. Dans un calcul de la HTW Berlin cité par Vattenfall (3 500 kWh par an, trois modules de 450 W orientés au sud), l'utilisation de la production solaire passe de
+- Stiftung Warentest (publié le 19 mars 2026, numéro 4/26) a testé cinq unités de stockage de 1,92 à 2,69 kWh à des prix d'environ 700 à 1 000 € (Geizhals, février 2026) et dit que toutes ne fournissent pas l'énergie promise. Sur la page allemande d'Anker (lue le 23 décembre 2026), le Solarbank 3 E270
+- Sécurité et emplacement : ce que disent les sources
+- **PromptQuorum n'a pas trouvé, dans les pages lues le 23 décembre 2026, de chiffre sur la fréquence des incendies de batteries de balcon, et n'a testé aucune batterie.** Ce que disent les sources figure ci-dessous.
+- La FAQ des pompiers de Berlin (Berliner Feuerwehr) sur le stockage et la charge des batteries dans les immeubles d'habitation (datée de janvier 2025) traite des batteries lithium-ion en général, y compris celles des vélos électriques, et n'est pas écrite pour le stockage de balcon. Elle énumère des 
+- Ses recommandations : suivre les instructions du fabricant, ne jamais charger dans les voies d'évacuation comme un couloir, garder au moins 2,5 m de distance avec les objets combustibles, charger uniquement dans des pièces équipées de détecteurs de fumée, n'utiliser que des chargeurs homologués et d
+- Sur les normes, la DKE (page du 17 décembre 2025) dit que la DIN VDE V 0126-95 ne couvre pas les appareils enfichables avec stockage et que le comité DKE/K 373 a commencé à planifier une autre partie. La Verbraucherzentrale (21 octobre 2026) dit qu'aucune date n'est donnée ; l'ADAC (2 décembre 2026)
+- Stiftung Warentest indique que, pour quatre des cinq unités testées, de l'eau est entrée dans les prises intégrées lors d'un essai sous forte pluie et que trois ont reçu un « Mangelhaft » (insuffisant) global en raison de perturbations électromagnétiques. Le texte visible ne mentionne ni incendie ni
+- pv magazine (18 septembre 2026) rapporte que les tribunaux régionaux de Bochum et d'Osnabrück ont interdit à des revendeurs de vendre certaines unités de stockage enfichables raccordant plus de 960 W de puissance de modules sans protection contre la surcharge de ligne, et de les présenter comme plug
+- Pour l'emplacement, la Verbraucherzentrale Niedersachsen recommande un endroit protégé et aéré comme un garage, une buanderie ou un balcon couvert, et dit que le gel et les fortes variations de température peuvent accélérer le vieillissement des cellules. L'ADAC dit qu'un coffret de batterie peut re
+- Règles, déclaration et aides
+- **En Allemagne, les consignes de déclaration du stockage diffèrent selon les sources.** La Bundesnetzagentur (lu le 23 décembre 2026) dit que les appareils enfichables dans les limites de 800 VA de puissance de l'onduleur et de 2 000 W de modules vont uniquement au Marktstammdatenregister, sans noti
+- Le Bundesrat (18 décembre 2026) a laissé passer l'EEG modifiée et dit qu'elle entre en vigueur pour l'essentiel le 1er janvier 2027. Le texte de la commission (Bundestag, Drucksache 21/9691) définit un appareil solaire enfichable comme incluant, s'il existe, une unité de stockage exploitée derrière 
+- Aux États-Unis, la loi du Maine (titre 35-A, §3475, lue le 23 décembre 2026) couvre les systèmes photovoltaïques et de batteries enfichables d'une capacité d'exportation de 1 200 watts ou moins, listés ou certifiés UL 3700 ou configurés selon le National Electrical Code. Le client peut installer lui
+- Le HB 340 de l'Utah, dans sa version adoptée (en vigueur depuis le 7 mai 2025), définit un « portable solar generation device » comme un dispositif photovoltaïque mobile de 1 200 watts au plus ; PromptQuorum n'a pas trouvé de mention de batteries ni de stockage dans le texte lu. Voir [Le solaire de 
+- **Les aides pour l'unité de stockage elle-même sont rares.** L'ADAC dit que certains Länder et communes versent 50 à 500 euros pour le solaire enfichable selon le lieu et la puissance des modules, que les aides pour la batterie elle-même sont rares et que certains programmes doivent être demandés av
+- En Corée, un article de presse (26 septembre 2026) dit que la ville de Jeonju finance 80 % d'une installation de 1 000 000 de wons avec 500 W de solaire de balcon, laissant 200 000 wons au foyer ; l'article ne mentionne pas de batteries. Au Japon, Selectra Japan (mis à jour le 9 décembre 2026) dit q
+- **Une batterie ne fait pas du solaire de balcon une source pour tout le logement : elle stocke et décale le surplus d'un petit kit.** La Verbraucherzentrale (24 juillet 2026) dit que la plupart des unités de stockage peuvent servir de source de secours par une prise dédiée pendant une coupure, pas p
+- Elle ajoute aussi des étapes : un second produit à déclarer, à fixer et à maintenir dans sa plage de température, et, en Allemagne, des consignes de déclaration qui diffèrent selon les sources.
+- Ceci est une vue d'ensemble, pas un conseil juridique ni électrique — confirmez les règles qui vous concernent auprès de votre gestionnaire de réseau, de votre propriétaire ou d'un professionnel qualifié.
+- Vérifiez les règles de votre pays pour les systèmes avec stockage avant d'acheter : la norme de produit, la déclaration et les aides peuvent différer d'un kit réduit aux panneaux.
+- Mon installation solaire de balcon fonctionnera-t-elle sans batterie ?
+- Oui. Les panneaux et le micro-onduleur fonctionnent sans stockage ; une batterie ne change que le sort du surplus au-delà de ce que le logement consomme à cet instant. PromptQuorum n'a testé aucune batterie.
+- Que devient le surplus si je n'ai pas de batterie ?
+- Il part sur le réseau. La Bundesnetzagentur (lu le 23 décembre 2026) dit que le cas standard selon les règles spéciales allemandes est la prise en charge sans paiement et sans tarif d'injection ; ailleurs, le crédit dépend du tarif de votre fournisseur.
+- Comment savoir si une batterie est rentable pour moi ?
+- Comparez votre prix d'achat, après les pertes de la batterie, à votre crédit d'injection ; dans l'illustration de PromptQuorum, un kilowattheure stocké vaut prix d'achat × 85 % − crédit d'injection. Regardez ensuite combien de cycles complets votre surplus peut remplir par an, car cela détermine le 
+- Combien coûte une batterie pour solaire de balcon ?
+- La Verbraucherzentrale Niedersachsen (1er juillet 2026) indique 200 à 400 € par kWh de capacité et l'ADAC (2 décembre 2026) environ 300 à 1 000 € pour le stockage seul, en Allemagne. Les prix évoluent vite ; consultez les offres actuelles.
+- Quelle taille de batterie me faut-il ?
+- L'ADAC cite une règle de la HTW Berlin d'au plus 1,5 kWh de capacité utilisable par kWc de modules, et la Verbraucherzentrale Niedersachsen environ 1 kWh pour 1 000 kWh de consommation annuelle. Une unité plus grande que votre surplus habituel reste en partie vide.
+- Une batterie pour solaire de balcon est-elle sûre ?
+- PromptQuorum n'a testé aucune batterie et n'a pas trouvé de chiffre de fréquence d'incendie dans les pages lues. Une FAQ des pompiers de Berlin sur les batteries lithium-ion dans les logements (janvier 2025) dit de ne pas les charger dans les voies d'évacuation et de les tenir à l'écart des objets c
+- Une batterie change-t-elle la déclaration en Allemagne ?
+- Les sources divergent. La Verbraucherzentrale (21 octobre 2026) dit que le stockage doit aussi être signalé au gestionnaire de réseau ; l'ADAC (2 décembre 2026) dit qu'aucune déclaration séparée n'est nécessaire, mais que de nombreux gestionnaires contrôlent le stockage couplé en courant alternatif.
+- Existe-t-il une aide pour une batterie de solaire de balcon ?
+- Rarement. L'ADAC dit que les aides pour la batterie elle-même sont rares, et l'IBB dit que le SolarPLUS de Berlin exclut le stockage pour les appareils enfichables. Aux États-Unis, l'IRS dit que le Residential Clean Energy Credit n'est pas disponible pour les biens mis en service après le 31 décembr
+- Une batterie peut-elle alimenter mon logement pendant une coupure ?
+- Pas tout le logement. La Verbraucherzentrale (24 juillet 2026) dit que la plupart des unités de stockage peuvent alimenter une prise de secours dédiée pendant une coupure tout en se rechargeant depuis les modules.
+- Dans l'exemple de l'ADAC, le retour sur investissement était plus court sans stockage (environ 4 ans contre 5 pour un foyer d'une personne) ; mesurer votre surplus avant d'acheter est donc un ordre prudent. C'est la lecture de PromptQuorum, pas une affirmation d'une source.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — Association de consommateurs, page du 1er juillet 2026 : 200 à 400 € par kW
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — Association de consommateurs, page du 24 juillet 2026 : surcoût de 500 à 1 000 €, signalement au gestionnaire, prise d
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Association de consommateurs, page du 21 octobre 2026 : norme de produit et déclaration du sto
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — Club automobile, page du 2 décembre 2026 : prix, dimensionnement, exemple de rentabilité, aides
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — Régulateur : déclaration, limites et prise en charge sans paiement dans le cas standard ; stockage non mentionné
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Organisme de normalisation, page du 17 décembre 2025 : la norme exclut le stockage
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Séance du 18 décembre 2026 : loi adoptée, en vigueur pour l'essentiel le 1er janvier 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Texte de la commission : l'appareil solaire enfichable inclut un stockage derrière le même onduleur (PDF en allemand)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — Publié le 19 mars 2026 : cinq unités testées ; résumé visible seulement, détails payants
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — Article du 18 septembre 2026 relayant la version de la demanderesse sur deux décisions de justi
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — Pompiers, janvier 2025 : batteries lithium-ion dans les logements, consignes générales (PDF en allemand)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — Fournisseur d'énergie : exemple de la HTW Berlin avec taux d'utilisation
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — Fédération professionnelle, page du 28 octobre 2026 : 37,3 ct/kWh de prix moyen pour les ménages
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — Prix résidentiels américains, publiés le 22 décembre 2026 (en anglais)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Allemagne)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — Page du fabricant : capacité, chimie des cellules, indice IP, garantie et affirmations de sécurité
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — Banque de développement de Berlin : stockage pour solaire enfichable exclu
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — Berlin : plus de nouvelles demandes d'aides pour le solaire enfichable
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — Administration fiscale américaine, mise à jour le 23 novembre 2026 : crédit terminé pour les biens mis en service après 2025 (en anglais)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — Systèmes photovoltaïques et de batteries enfichables jusqu'à 1 200 W (en anglais)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Dispositifs solaires portables jusqu'à 1 200 W (en anglais)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Article du 26 septembre 2026 (en coréen) : 80 % d'aide, 500 W par foyer
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Mis à jour le 9 décembre 2026 (en japonais) : étapes de raccordement au réseau et voie de la station d'énergie portable
+- [Batteries pour solaire de balcon : le stockage devient-il la norme ?](/fr/balcony-solar/balcony-solar-battery-storage-standard-2027) — règles allemandes du stockage, prix d'entrée et indices d'arbitrage tarifaire à peser avec ce cadre de décision
+- [Batteries pour solaire de balcon comparées](/fr/balcony-solar/best-balcony-solar-batteries-2026) — prix et caractéristiques annoncés par les fabricants pour quatre familles de batteries
+- [Solaire de balcon : dimensionnement, production et rentabilité](/fr/balcony-solar/balcony-solar-sizing-yield-payback) — comment dimensionner le kit qui alimente une batterie
+- [Balkonkraftwerk : les règles allemandes du solaire de balcon](/fr/balcony-solar/balkonkraftwerk-germany-rules) — déclaration et limites pour les systèmes sans stockage
+- [Meilleur matériel pour une maison connectée locale](/fr/smart-home/best-hardware-for-local-smart-home) — Pi, mini-PC, NAS ou serveur : la batterie dans votre infrastructure domestique locale
+- [Transformer votre maison en microréseau d'énergie](/fr/smart-home/home-as-energy-microgrid) — entre clusters : comment une batterie de solaire de balcon s'intègre à la planification du secours et des priorités de circuits
+- [Gestion locale de l'énergie en maison connectée](/fr/smart-home/local-smart-home-energy-management) — entre clusters : automatisations de report de charge qui utilisent l'énergie stockée de cette batterie
+- La batterie pour solaire de balcon est facultative. Coûts, taille, sécurité et déclaration selon des associations allemandes, avec un exemple. Non testé.
+- Acheteurs de solaire de balcon qui se demandent s'il faut ajouter une batterie
+- Batterie pour solaire de balcon
+- Économie du stockage d'énergie
+- 발코니 태양광 배터리, 정말 필요한가요? 비용·안전·등록 정리
+- 발코니 태양광에 배터리는 필수가 아니며, 이득이 되는지는 직접 확인할 수 있는 숫자에 달려 있습니다. 이 페이지는 독일 소비자 단체, 소방, 표준 기구, 법원 관련 보도가 저장 장치의 비용·안전·규칙에 대해 말한 내용을 모은 것이며, 모두 2026년 12월 23일에 읽었습니다. PromptQuorum은 어떤 배터리도 시험하지 않았습니다.
+- 발코니 태양광 배터리는 선택 사항입니다. 독일 소비자 단체 등이 밝힌 비용·용량·안전·등록과 투자 회수 예시를 정리했습니다. 시험은 하지 않았습니다.
+- 배터리를 추가할지 고민하는 발코니 태양광 구매자
+- **아니요, 발코니 태양광은 배터리 없이도 작동합니다.** 독일 Verbraucherzentrale(2026년 7월 24일자 페이지, 2026년 12월 23일에 읽음)는 저장 장치를 더하면 약 500~1,000유로가 더 든다고 합니다. 이득이 되는지는 전기요금과 역송 단가에 달려 있습니다. PromptQuorum은 어떤 배터리도 시험하지 않았습니다.
+- 아니요. 발코니 태양광은 배터리 없이도 작동하며, 저장 장치는 남는 전력의 행방만 바꿉니다. Verbraucherzentrale(2026년 7월 24일자 페이지, 2026년 12월 23일에 읽음)는 소형 시스템에 저장 장치를 더하면 약 500~1,000유로가 더 든다고 합니다. 이득이 되는지는 구매 단가와 역송 단가에 달려 있습니다. PromptQuorum은 어떤 배터리도 시험하지 않았습니다.
+- 배터리는 선택 사항입니다. 없으면 남는 전력은 계통으로 가며, 독일 특례의 표준적인 경우 대가가 없습니다(Bundesnetzagentur, 2026년 12월 23일에 읽음)
+- 가정을 밝힌 예시: 저장한 1kWh의 가치는 구매 단가 × 효율 − 역송 단가입니다
+- 독일 제품 표준 DIN VDE V 0126-95는 저장 장치가 있는 기기를 다루지 않습니다(DKE, 2025년 12월 17일)
+- 등록 안내는 Verbraucherzentrale와 ADAC가 서로 다릅니다. 계통 사업자에게 확인하세요
+- 플러그인 기기의 저장 장치 보조금은 드뭅니다(ADAC, 2026년 12월 2일). 베를린의 SolarPLUS는 제외합니다(IBB, 2026년 12월 23일에 읽음)
+- 배터리는 필수가 아닙니다. 키트는 배터리 없이도 작동하며, 저장 장치는 남는 전력의 행방만 바꿉니다.
+- PromptQuorum의 예시에서 저장한 1kWh의 가치는 구매 단가 × 효율 85% − 역송 단가입니다. 구매 35센트에 역송 대가가 없으면 29.75센트, 역송 대가가 전액이면 손실입니다.
+- Verbraucherzentrale(2026년 7월 24일)는 소형 시스템의 저장 장치에 약 500~1,000유로가 더 든다고 하고, Verbraucherzentrale Niedersachsen(2026년 7월 1일)은 용량 1kWh당 200~400유로라고 합니다.
+- 독일 제품 표준은 저장 장치를 제외합니다(DKE, 2025년 12월 17일). 주택 내 리튬이온 배터리에 관한 베를린 소방의 FAQ(2025년 1월)는 대피로에서 충전하지 말고 가연물에서 떨어뜨리라고 하지만, 발코니 저장 장치를 위해 쓴 문서는 아닙니다.
+- 등록 안내는 Verbraucherzentrale와 ADAC가 다르고, 개정 EEG는 대부분 2027년 1월 1일에 시행됩니다(Bundesrat). 구매 전에 계통 사업자에게 확인하세요.
+- 플러그인 기기의 저장 장치 보조금은 드뭅니다. PromptQuorum은 어떤 배터리도 시험하지 않았고, 모든 출처는 2026년 12월 23일에 읽었습니다. 법률이나 전기 공사에 대한 조언이 아닙니다.
+- **배터리는 필요하지 않습니다. 발코니 태양광은 저장 장치가 있든 없든 콘센트를 통해 집 배선으로 전기를 보냅니다.** 배터리는 남는 전력의 행방만 바꿉니다. 남는 전력이란 그 순간 집이 쓰는 양을 넘어 패널이 만드는 전력입니다.
+- 저장 장치가 없을 때, Bundesnetzagentur(2026년 12월 23일에 읽음)에 따르면 독일 특례의 표준적인 경우 계통 사업자가 남는 전력을 대가 없이 받으며 고정 매입 가격은 없습니다. 다른 나라의 규칙은 다릅니다.
+- **결정하는 것은 전기 1kWh를 사는 데 드는 비용과 1kWh를 역송했을 때 받는 금액의 차이이며, 배터리 손실을 뺀 뒤에 비교합니다.** PromptQuorum의 예시 공식: 저장한 1kWh의 가치 = 구매 단가 × 왕복 효율 − 역송 단가.
+- 표는 가정한 숫자로 만든 예시이며 요금표도 예측도 아닙니다. 가정은 구매 단가 35센트/kWh(ADAC와 HTW 베를린의 예시도 35센트를 씁니다. BDEW 2026년 10월 28일자 페이지는 2026년 지금까지 독일 가구 평균을 37.3센트/kWh로 제시합니다)와 왕복 효율 85%입니다.
+- 미국 독자를 위해, EIA(Electric Power Monthly, 표 5.6.A, 2026년 12월 22일 발표)는 2026년 10월 주거용 평균 가격을 kWh당 18.64센트(잠정)로 제시하며, 유타주 12.78센트에서 하와이주 49.68센트까지 차이가 있습니다. 역송 단가는 전력 회사의 요금제에 따르므로 공식을 쓰기 전에 고지서를 확인하세요.
+- 발코니 태양광 배터리가 이득이 되려면, 배터리 손실을 뺀 구매 단가가 역송 전력에 지급되는 금액보다 높아야 합니다.
+- 남는 태양광 전력을 거의 전액으로 쳐 준다면, 배터리는 없는 문제를 푸는 셈입니다.
+- **아래 가정에서 600유로짜리 배터리는 약 3.7~11.2년에 회수되며, 주로 1년에 완전 충방전을 몇 번 하는지에 달려 있습니다.** 이는 PromptQuorum의 계산이며 실측 결과가 아닙니다. 가정: 가격 600유로, 정격 2kWh(사용 가능 1.8kWh), 왕복 효율 85%, 구매 단가 35센트/kWh, 남는 전력은 대가 없이 역송, 설치 비용 없음, 용량 저하 없음.
+- 소형 키트는 매일 배터리를 채울 만큼 남는 전력이 나오는 일이 드물고 겨울에는 더욱 그렇습니다. 그래서 충방전 횟수가 가장 먼저 확인할 입력값입니다.
+- **독립적인 안내서는 저장 장치만으로 용량 1kWh당 약 200~400유로, 한 대당 약 300~1,000유로로 봅니다.** Verbraucherzentrale Niedersachsen(2026년 7월 1일자 페이지)은 kWh당 200~400유로라고 하며 간단한 모델은 300유로 미만에서 시작한다고 합니다. ADAC(2026년 12월 2일)는 직류 방식 추가형 0.96~2.24kWh를 약 300~750유로, 일체형 소형 1.024~2.7kWh를 약 350~1,000유로, 교류 방식 추가형 1.6~2.4kWh를 약 450~750유로로
+- ADAC(2026년 12월 2일자 페이지)는 저장 장치의 수명을 10~15년으로 보고, 교류 방식 저장 장치에는 보통 스마트 미터나 판독 헤드(약 70~100유로)도 필요하다고 합니다.
+- ADAC 자체 예시는 HTW 베를린 시뮬레이터로 880W 시스템을 35센트/kWh, 15년 기준으로 계산한 것으로, 시스템 가격은 저장 장치 없이 350유로, 2,000Wh 저장 장치와 함께 950유로입니다. 투자 회수는 1인 가구(연 1,200kWh)에서 저장 장치 없이 약 4년, 있으면 약 5년이고, 3인 가구(연 2,400kWh)에서는 약 3년 대 약 4년입니다.
+- 크기에 대해 ADAC는 HTW 베를린의 경험칙으로 모듈 1kWp당 사용 가능 용량 최대 1.5kWh를 들며, 모듈 두 장이면 보통 1~1.5kWh입니다. Verbraucherzentrale Niedersachsen은 연간 소비 1,000kWh당 약 1kWh의 용량을 권합니다. Vattenfall(2026년 12월 23일에 읽음)은 2.5kWh 장치를 800W로 채우려면 하루 3시간 남짓의 일조가 필요하고, 더 큰 장치는 활용률을 조금만 높이며 가득 차는 횟수가 줄어든다고 합니다.
+- 배터리는 에너지를 만들 수 없습니다. 그 순간 집이 쓰는 양을 넘어 패널이 만든 전력만 저장합니다. Vattenfall이 인용한 HTW 베를린 계산(연 3,500kWh, 450W 모듈 3장 남향)에서 태양광 발전량의 활용률은 저장 장치가 없을 때 61%에서 2.5kWh 장치가 있을 때 92%로 오릅니다.
+- Stiftung Warentest(2026년 3월 19일 공개, 4/26호)는 1.92~2.69kWh 저장 장치 다섯 대를 시험했고(가격 약 700~1,000유로, Geizhals, 2026년 2월) 모든 장치가 약속한 전력량을 내는 것은 아니라고 합니다. Anker의 독일어 페이지(2026년 12월 23일에 읽음)에는 Solarbank 3 E2700 Pro가 2.68kWh, 리튬인산철 셀, IP65, 10년 보증으로 적혀 있으며, 이는 제조사의 주장입니다.
+- **PromptQuorum이 2026년 12월 23일에 읽은 페이지에서는 발코니 배터리가 얼마나 자주 불타는지에 대한 숫자를 찾지 못했고, 어떤 배터리도 시험하지 않았습니다.** 자료가 말하는 내용은 아래와 같습니다.
+- 베를린 소방(Berliner Feuerwehr)의 주거용 건물 내 배터리 시스템 보관·충전 FAQ(2025년 1월자)는 전기자전거를 포함한 리튬이온 배터리 전반을 다루며 발코니 저장 장치를 위해 쓴 것이 아닙니다. 화재, 기계적, 유해 물질, 전기, 폭발 위험을 들고, 완전히 타지 않은 배터리는 다시 발화할 수 있다고 합니다.
+- 권고 사항: 제조사 지침을 따를 것, 복도 같은 대피로에서 충전하지 말 것, 가연물에서 2.5m 이상 떨어질 것, 연기 감지기가 있는 방에서만 충전할 것, 승인된 충전기와 손상 없는 배터리만 쓸 것, 건조하고 환기되는 방에서 직사광선이나 추위를 피해 보관할 것. VdS 3103과 DGUV Information 205-041(2024)을 참조하라고 합니다.
+- 표준에 대해 DKE(2025년 12월 17일자 페이지)는 DIN VDE V 0126-95가 저장 장치가 있는 플러그인 기기를 다루지 않으며 위원회 DKE/K 373이 다른 부분의 계획을 시작했다고 합니다. Verbraucherzentrale(2026년 10월 21일)는 그 시기가 제시되지 않았다고 하고, ADAC(2026년 12월 2일)는 아직 독자적인 제품 표준이 없다고 합니다.
+- Stiftung Warentest는 시험한 다섯 대 중 네 대에서 폭우 시험 중 내장 콘센트로 물이 들어갔고, 세 대는 전자기 간섭 때문에 종합 «Mangelhaft»(불량)를 받았다고 보도했습니다. 보이는 본문에는 화재나 과열 결과가 없으며, 전체 결과는 유료이고 PromptQuorum은 읽지 않았습니다.
+- pv magazine(2026년 9월 18일)은 보훔과 오스나브뤼크 지방법원이 선로 과부하 보호 없이 960W를 넘는 모듈 출력을 연결하는 일부 플러그인 저장 장치의 판매와 플러그 앤드 플레이로의 광고를 업체에 금지했다고 보도합니다. 원고 Indielux는 보훔 결정이 확정되었다고 하며, PromptQuorum은 결정문을 읽지 않았고 이 기사는 원고의 설명을 전하는 것입니다.
+- 설치 위치에 대해 Verbraucherzentrale Niedersachsen은 차고, 다용도실, 지붕 있는 발코니처럼 보호되고 환기되는 곳을 권하며, 결빙과 큰 온도 변화가 셀 노화를 앞당길 수 있다고 합니다. ADAC는 극단적인 더위와 추위로부터 보호되고 비·우박·눈에 직접 노출되지 않으면 배터리 상자를 일 년 내내 실외에 둘 수 있다고 합니다. Anker 페이지는 IEC 60730 인증을 받은 배터리 관리 시스템과 방폭 밸브를 적어 두었으나, PromptQuorum은 이 주장을 검증하지 않았습니다.
+- **독일에서는 저장 장치 등록에 관한 안내가 자료마다 다릅니다.** Bundesnetzagentur(2026년 12월 23일에 읽음)는 인버터 출력 800VA, 모듈 2,000W 한도 안의 플러그인 기기는 Marktstammdatenregister에만 등록하고 계통 사업자에게 알리지 않는다고 하며, 이 페이지는 저장 장치를 언급하지 않습니다. Verbraucherzentrale(2026년 10월 21일)는 저장 장치는 여전히 계통 사업자에게 신고해야 한다고 합니다. ADAC(2026년 12월 2일)는 2024년 5월 이후 계통 사업
+- Bundesrat(2026년 12월 18일)는 개정 EEG를 통과시켰으며 대부분 2027년 1월 1일에 시행된다고 합니다. 위원회 문서(Bundestag Drucksache 21/9691)는 플러그인 태양광 기기를, 있는 경우 같은 인버터 뒤에서 작동하는 저장 장치를 포함하는 것으로 정의합니다. PromptQuorum은 공포된 법을 읽지 않았고, 제품 표준은 여전히 저장 장치를 제외합니다. [발코니 태양광 배터리: 저장 장치가 표준이 될까?](/ko/balcony-solar/balcony-solar-battery-storage-st
+- 미국에서 메인주 법(Title 35-A, §3475, 2026년 12월 23일에 읽음)은 수출 용량 1,200W 이하이며 UL 3700에 등재·인증되었거나 National Electrical Code에 따라 구성된 플러그인 태양광 및 플러그인 배터리 시스템을 다룹니다. 서비스 주소당 인버터 합계 420W까지는 고객이 직접 설치할 수 있고, 그 이상 1,200W까지는 면허 전기 기사, 전용 단일 콘센트 회로, 30일 이내 전력 회사 통지가 필요합니다. [메인주에서 발코니 태양광은 합법인가?](/ko/prompt-bites/is-bal
+- 유타주의 확정본 HB 340(2025년 5월 7일 시행)은 «portable solar generation device»를 1,200W 이하의 이동 가능한 태양광 장치로 정의합니다. PromptQuorum이 읽은 본문에는 배터리나 저장 장치에 대한 언급이 없었습니다. [유타주에서 발코니 태양광은 합법인가?](/ko/prompt-bites/is-balcony-solar-legal-utah)를 참조하세요.
+- **저장 장치 자체에 대한 보조금은 드뭅니다.** ADAC는 일부 주와 지자체가 위치와 모듈 출력에 따라 플러그인 태양광에 50~500유로를 지급하지만 배터리 자체에 대한 보조금은 드물고, 구매 전에 신청해야 하는 사업도 있다고 합니다. IBB는 베를린의 SolarPLUS가 플러그인 기기의 저장 장치를 제외하며 플러그인 태양광의 신규 신청을 더 이상 받지 않는다고 합니다. 미국에서 IRS(2026년 11월 23일 갱신된 페이지)는 Residential Clean Energy Credit이 2025년 12월 31일 이후 사용을 시작한
+- 한국에서는 보도(2026년 9월 26일)에 따르면 전주시가 500W 발코니 태양광 설치비 100만 원의 80%를 지원해 가구 부담이 20만 원이며, 이 보도는 배터리를 언급하지 않습니다. 일본에서 Selectra Japan(2026년 12월 9일 갱신)은 패널을 가정용 콘센트에 연결하려면 역전력 계전기, 전기 기사, 계통 연계 신청이 필요하고, 집 배선에 연결하지 않은 휴대용 전원 장치를 충전하는 경우에는 신청이 필요 없다고 합니다. 패널과 휴대용 전원 장치를 합쳐 약 5만~15만 엔으로 추산하고, 회수 기간은 휴대용 전원 장치의 
+- **배터리가 있다고 발코니 태양광이 집 전체의 전원이 되는 것은 아닙니다. 소형 키트의 남는 전력을 저장해 시간을 옮길 뿐입니다.** Verbraucherzentrale(2026년 7월 24일)는 대부분의 저장 장치가 정전 중 전용 콘센트를 통해 비상 전원으로 쓸 수 있지만 집 전체는 아니며, 모듈에서 다시 충전된다고 합니다.
+- 단계도 늘어납니다. 등록하고, 설치하고, 온도 범위 안에서 유지해야 하는 두 번째 제품이 생기며, 독일에서는 등록 경로 안내가 자료마다 다릅니다.
+- 이것은 일반적인 개요이며 법률이나 전기 공사에 대한 조언이 아닙니다. 적용되는 규칙은 계통 사업자, 집주인 또는 자격을 갖춘 전문가에게 확인하세요.
+- 구매 전에 저장 장치가 있는 시스템에 대한 자국의 규칙을 확인하세요. 제품 표준, 등록 경로, 보조금은 패널만 있는 키트와 다를 수 있습니다.
+- 배터리 없이도 발코니 태양광 시스템이 작동하나요?
+- 네. 패널과 마이크로인버터는 저장 장치 없이 작동하며, 배터리는 그 순간 집이 쓰는 양을 넘는 남는 전력의 행방만 바꿉니다. PromptQuorum은 어떤 배터리도 시험하지 않았습니다.
+- 계통으로 흘러갑니다. Bundesnetzagentur(2026년 12월 23일에 읽음)는 독일 특례의 표준적인 경우 고정 매입 가격 없이 대가 없이 받는다고 합니다. 다른 곳에서는 전력 회사의 요금제에 따라 달라집니다.
+- 배터리가 나에게 이득인지 어떻게 알 수 있나요?
+- 배터리 손실을 뺀 구매 단가를 역송 단가와 비교하세요. PromptQuorum의 예시에서 저장한 1kWh의 가치는 구매 단가 × 85% − 역송 단가입니다. 그런 다음 남는 전력이 1년에 완전 충방전을 몇 번 채울 수 있는지 확인하세요. 투자 회수 기간이 그것으로 정해집니다.
+- Verbraucherzentrale Niedersachsen(2026년 7월 1일)은 용량 1kWh당 200~400유로, ADAC(2026년 12월 2일)는 저장 장치만으로 약 300~1,000유로라고 합니다(독일). 가격은 빨리 바뀌므로 최신 제시가를 확인하세요.
+- ADAC는 HTW 베를린의 규칙으로 모듈 1kWp당 사용 가능 용량 최대 1.5kWh를, Verbraucherzentrale Niedersachsen은 연간 소비 1,000kWh당 약 1kWh를 듭니다. 평소 남는 전력보다 큰 장치는 일부가 빈 채로 있게 됩니다.
+- PromptQuorum은 어떤 배터리도 시험하지 않았고, 읽은 페이지에서 화재 빈도 숫자를 찾지 못했습니다. 주택 내 리튬이온 배터리에 관한 베를린 소방의 FAQ(2025년 1월)는 대피로에서 충전하지 말고 가연물에서 떨어뜨리라고 하며, DKE는 독일 제품 표준이 저장 장치를 다루지 않는다고 합니다.
+- 자료마다 다릅니다. Verbraucherzentrale(2026년 10월 21일)는 저장 장치도 계통 사업자에게 신고해야 한다고 하고, ADAC(2026년 12월 2일)는 계통 사업자에게 별도 등록은 필요 없지만 많은 사업자가 교류 결합 저장 장치를 확인한다고 합니다. 저장 장치는 Marktstammdatenregister에도 등록됩니다. 계통 사업자에게 확인하세요.
+- 드뭅니다. ADAC는 배터리 자체에 대한 보조금은 드물다고 하고, IBB는 베를린의 SolarPLUS가 플러그인 기기의 저장 장치를 제외한다고 합니다. 미국에서 IRS는 Residential Clean Energy Credit이 2025년 12월 31일 이후 사용을 시작한 자산에는 적용되지 않는다고 합니다.
+- 정전 중에 배터리가 집에 전기를 공급할 수 있나요?
+- 집 전체는 안 됩니다. Verbraucherzentrale(2026년 7월 24일)는 대부분의 저장 장치가 정전 중 모듈에서 재충전하면서 전용 비상 콘센트에 전력을 공급할 수 있다고 합니다.
+- 발코니 태양광의 첫 구매로 배터리가 좋을까요?
+- ADAC의 예시에서는 저장 장치 없이 투자 회수가 더 짧았으므로(1인 가구에서 약 4년 대 약 5년) 구매 전에 남는 전력을 먼저 재 보는 것이 신중한 순서입니다. 이는 자료의 설명이 아니라 PromptQuorum의 해석입니다.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — 소비자 단체, 2026년 7월 1일자 페이지: kWh당 200~400유로, 용량 범위, 설치 위치, MaStR
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — 소비자 단체, 2026년 7월 24일자 페이지: 추가 비용 500~1,000유로, 사업자 신고, 비상 콘센트
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — 소비자 단체, 2026년 10월 21일자 페이지: 제품 표준과 저장 장치 등록
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — 자동차 클럽, 2026년 12월 2일자 페이지: 가격, 용량 산정, 회수 예시, 보조금
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — 규제 기관: 등록, 한도, 표준적인 경우의 무상 수용. 저장 장치 언급 없음
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — 표준 기구, 2025년 12월 17일자 페이지: 표준은 저장 장치를 제외
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — 2026년 12월 18일 회의: 법 통과, 대부분 2027년 1월 1일 시행
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — 위원회 문서: 플러그인 태양광 기기는 같은 인버터 뒤의 저장 장치를 포함(독일어 PDF)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — 2026년 3월 19일 공개: 다섯 대 시험. 보이는 요약만 있고 세부 내용은 유료
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — 2026년 9월 18일 기사: 법원 결정 두 건에 대한 원고의 설명
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — 소방, 2025년 1월자: 주택 내 리튬이온 배터리, 일반 안내(독일어 PDF)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — 에너지 공급 회사: 활용률 수치가 있는 HTW 베를린 예시
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — 업계 단체, 2026년 10월 28일자 페이지: 가구 평균 37.3센트/kWh
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — 미국 주거용 전기 가격, 2026년 12월 22일 발표(영어)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Germany)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — 제조사 페이지: 용량, 셀 종류, IP 등급, 보증, 안전 관련 주장
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — 베를린 투자은행: 플러그인 태양광의 저장 장치 제외
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — 베를린: 플러그인 태양광 보조금 신규 신청 없음
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — 미국 국세청, 2026년 11월 23일 갱신: 2025년 이후 사용 시작 자산은 대상 아님(영어)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — 1,200W 이하 플러그인 태양광 및 배터리 시스템(영어)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — 1,200W 이하 이동형 태양광 장치(영어)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — 2026년 9월 26일 보도(한국어): 80% 지원, 가구당 500W
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — 2026년 12월 9일 갱신(일본어): 계통 연계 절차와 휴대용 전원 장치 경로
+- [발코니 태양광 배터리: 저장 장치가 표준이 될까?](/ko/balcony-solar/balcony-solar-battery-storage-standard-2027) — 이 판단 틀과 함께 따져 볼 독일 저장 장치 규칙, 입문 가격, 요금 차익 근거
+- [발코니 태양광 배터리 비교](/ko/balcony-solar/best-balcony-solar-batteries-2026) — 배터리 네 계열에 대해 제조사가 밝힌 가격과 사양
+- [발코니 태양광의 용량, 발전량, 투자 회수](/ko/balcony-solar/balcony-solar-sizing-yield-payback) — 배터리에 전기를 보내는 키트의 용량을 정하는 방법
+- [Balkonkraftwerk: 독일의 발코니 태양광 규칙](/ko/balcony-solar/balkonkraftwerk-germany-rules) — 저장 장치 없는 시스템의 등록과 한도
+- [로컬 스마트홈에 가장 좋은 하드웨어](/ko/smart-home/best-hardware-for-local-smart-home) — Pi, 미니 PC, NAS, 서버 비교: 로컬 가정 인프라의 일부로서의 배터리
+- [집을 에너지 마이크로그리드로 바꾸기](/ko/smart-home/home-as-energy-microgrid) — 분야 간: 발코니 태양광 배터리가 집 전체 백업과 회로 우선순위 계획에 어떻게 들어맞는지
+- [로컬 스마트홈 에너지 관리](/ko/smart-home/local-smart-home-energy-management) — 분야 간: 이 배터리에 저장된 에너지를 쓰는 부하 이동 자동화
+- 발코니 태양광 배터리는 선택 사항입니다. 독일 소비자 단체 등이 밝힌 비용·용량·안전·등록과 투자 회수 예시를 정리했습니다. 시험은 하지 않았습니다.
+- 배터리를 추가할지 고민하는 발코니 태양광 구매자
+- Ein Speicher ist bei Balkonsolar optional, und ob er sich lohnt, hängt von Zahlen ab, die Sie selbst prüfen können. Diese Seite fasst zusammen, was deutsche Verbraucherzentralen, eine Feuerwehr, eine Normungsorganisation und Gerichtsberichte zu Kosten, Sicherheit und Regeln von Speichern sagen, jewe
+- Ein Balkonsolar-Speicher ist optional. Kosten, Größe, Sicherheit und Anmeldung laut deutschen Verbraucherstellen, dazu ein Rechenbeispiel. Nicht getestet.
+- Balkonsolar-Speicher Kosten
+- Balkonsolar-Speicher Sicherheit
+- Balkonsolar-Speicher Anmeldung
+- **Nein — Balkonsolar funktioniert auch ohne Speicher.** Die Verbraucherzentrale (24. Juli 2026, gelesen am 23. Dezember 2026) beziffert den Aufpreis für einen Speicher auf 500 bis 1.000 €; ob sich das lohnt, hängt von Strompreis und Einspeisevergütung ab. PromptQuorum hat keinen Speicher getestet.
+- Nein. Balkonsolar funktioniert ohne Speicher; ein Speicher ändert nur, was mit dem Überschuss geschieht. Die Verbraucherzentrale (Seite vom 24. Juli 2026, gelesen am 23. Dezember 2026) nennt für eine kleine Anlage mit Speicher etwa 500 bis 1.000 € Aufpreis. Ob er sich für Sie lohnt, hängt von Ihrem 
+- Ein Speicher ist optional; ohne ihn fließt der Überschuss ins Netz, nach den deutschen Sonderregeln im Regelfall unvergütet (Bundesnetzagentur, gelesen am 23. Dezember 2026)
+- Beispielrechnung mit genannten Annahmen: Eine gespeicherte Kilowattstunde ist Bezugspreis × Wirkungsgrad − Vergütung wert
+- Die deutsche Produktnorm DIN VDE V 0126-95 gilt nicht für Geräte mit Speicher (DKE, 17. Dezember 2025)
+- Die Hinweise zur Anmeldung weichen zwischen Verbraucherzentrale und ADAC voneinander ab; klären Sie es mit Ihrem Netzbetreiber
+- Zuschüsse für Speicher an Steckersolargeräten sind selten (ADAC, 2. Dezember 2026); Berlins SolarPLUS schließt sie aus (IBB, gelesen am 23. Dezember 2026)
+- Die eine Zahl, auf die es ankommt
+- Rechenbeispiel mit genannten Annahmen
+- Was ein Speicher kostet und fasst
+- Sicherheit und Aufstellung: Was die Quellen sagen
+- Regeln, Anmeldung und Zuschüsse
+- Ein Speicher ist nicht erforderlich: Die Anlage funktioniert ohne ihn, und ein Speicher ändert nur, was mit dem Überschuss geschieht.
+- In der Beispielrechnung von PromptQuorum ist eine gespeicherte Kilowattstunde Bezugspreis × 85 % Wirkungsgrad − Vergütung wert: 29,75 ct bei 35 ct Bezugspreis ohne Vergütung, bei einer Vergütung in Höhe des vollen Preises ein Verlust.
+- Die Verbraucherzentrale (24. Juli 2026) nennt etwa 500 bis 1.000 € Aufpreis für einen Speicher an einer kleinen Anlage; die Verbraucherzentrale Niedersachsen (1. Juli 2026) nennt 200 bis 400 € je kWh Kapazität.
+- Die deutsche Produktnorm schließt Speicher aus (DKE, 17. Dezember 2025); ein Merkblatt der Berliner Feuerwehr zu Lithium-Ionen-Akkus in Wohngebäuden (Januar 2025) rät, sie nicht in Fluchtwegen zu laden und von brennbaren Gegenständen fernzuhalten. Es ist nicht für Balkonspeicher geschrieben.
+- Die Hinweise zur Anmeldung unterscheiden sich zwischen Verbraucherzentrale und ADAC, und das geänderte EEG tritt größtenteils am 1. Januar 2027 in Kraft (Bundesrat): Klären Sie es vor dem Kauf mit Ihrem Netzbetreiber.
+- Zuschüsse für Speicher an Steckersolargeräten sind selten. PromptQuorum hat keinen Speicher getestet; alle Quellen wurden am 23. Dezember 2026 gelesen. Dies ist keine Rechts- oder Elektroberatung.
+- **Nein, Sie brauchen keinen Speicher — Balkonsolar speist über den Stecker in Ihr Hausnetz ein, mit oder ohne Speicher.** Ein Speicher ändert nur, was mit dem Überschuss geschieht: dem Strom, den Ihre Module über den momentanen Bedarf des Haushalts hinaus erzeugen.
+- Ohne Speicher gilt nach der Bundesnetzagentur (gelesen am 23. Dezember 2026) nach den deutschen Sonderregeln im Regelfall die unentgeltliche Abnahme des Überschusses durch den Netzbetreiber, ohne Einspeisevergütung. In anderen Ländern gelten andere Regeln.
+- Die eine Zahl, auf die es ankommt
+- **Entscheidend ist der Abstand zwischen dem, was Sie für eine bezogene Kilowattstunde zahlen, und dem, was Sie für eine eingespeiste gutgeschrieben bekommen, nach den Verlusten des Speichers.** Die Beispielrechnung von PromptQuorum: Wert einer gespeicherten kWh = Bezugspreis × Wirkungsgrad (Hin- und
+- Die Tabelle ist eine Beispielrechnung mit angenommenen Werten, kein Tarif und keine Prognose. Angenommen: Bezugspreis 35 ct/kWh (das Beispiel von ADAC und HTW Berlin rechnet mit 35 ct; der BDEW, Seite vom 28. Oktober 2026, nennt 37,3 ct/kWh als bisherigen Durchschnittspreis für Haushalte 2026) und e
+- Für Leser in den USA: Die EIA (Electric Power Monthly, Tabelle 5.6.A, veröffentlicht am 22. Dezember 2026) nennt für Oktober 2026 einen durchschnittlichen Haushaltspreis von 18,64 Cent je kWh (vorläufig), von 12,78 Cent in Utah bis 49,68 Cent in Hawaii. Ihre Vergütung hängt vom Tarif Ihres Versorger
+- 0 ct (unvergütet, deutscher Regelfall)
+- Wert je gespeicherter kWh
+- 17,5 ct (halber Bezugspreis)
+- Wert je gespeicherter kWh
+- 35 ct (voller Bezugspreis)
+- Wert je gespeicherter kWh
+- 29,75 − 35 = −5,25 ct (ein Verlust)
+- Wert je gespeicherter kWh
+- Ein Balkonsolar-Speicher kann sich nur lohnen, wenn der Bezugspreis nach den Verlusten des Speichers höher ist als die Vergütung für eingespeisten Strom.
+- Wenn Sie für überschüssigen Solarstrom fast den vollen Preis erhalten, löst ein Speicher ein Problem, das Sie nicht haben.
+- Rechenbeispiel mit genannten Annahmen
+- **Mit den unten angenommenen Werten amortisiert sich ein Speicher für 600 € nach etwa 3,7 bis 11,2 Jahren, vor allem abhängig davon, wie viele volle Zyklen er pro Jahr durchläuft.** Das ist Rechnung von PromptQuorum, kein Messergebnis. Angenommen: Preis 600 €, 2 kWh nominal und 1,8 kWh nutzbar, 85 %
+- Ein kleines Set erzeugt selten genug Überschuss, um den Speicher täglich zu füllen, im Winter schon gar nicht; die Zyklenzahl ist daher die erste Größe, die Sie prüfen sollten.
+- Was ein Speicher kostet und fasst
+- **Unabhängige Ratgeber setzen einen Speicher allein bei grob 200 bis 400 € je kWh Kapazität an, also bei etwa 300 bis 1.000 € je Gerät.** Die Verbraucherzentrale Niedersachsen (Seite vom 1. Juli 2026) nennt 200 bis 400 € je kWh und sagt, einfache Modelle begännen unter 300 €. Der ADAC (2. Dezember 2
+- Der ADAC (Seite vom 2. Dezember 2026) beziffert die Lebensdauer eines Speichers auf 10 bis 15 Jahre und sagt, ein AC-Speicher brauche meist zusätzlich ein Smart Meter oder einen Lesekopf für etwa 70 bis 100 €.
+- Das eigene Beispiel des ADAC, gerechnet mit dem Simulator der HTW Berlin für eine 880-W-Anlage bei 35 ct/kWh über 15 Jahre, setzt die Anlage ohne Speicher mit 350 € und mit einem Speicher von 2.000 Wh mit 950 € an. Die Amortisation liegt für einen Ein-Personen-Haushalt (1.200 kWh im Jahr) bei etwa 4
+- Zur Größe: Der ADAC nennt eine Faustregel der HTW Berlin von höchstens 1,5 kWh nutzbarer Kapazität je kWp Modulleistung, bei zwei Modulen meist 1 bis 1,5 kWh. Die Verbraucherzentrale Niedersachsen empfiehlt etwa 1 kWh Kapazität je 1.000 kWh Jahresverbrauch. Vattenfall (gelesen am 23. Dezember 2026) 
+- Ein Speicher kann keine Energie erzeugen: Er sichert nur, was die Module über den momentanen Bedarf des Haushalts hinaus liefern. In einer von Vattenfall zitierten Berechnung der HTW Berlin (3.500 kWh im Jahr, drei 450-W-Module nach Süden) steigt der Nutzungsgrad des Solarertrags von 61 % ohne Speic
+- Die Stiftung Warentest (veröffentlicht am 19. März 2026, Heft 4/26) prüfte fünf Speicher mit 1,92 bis 2,69 kWh zu Preisen von etwa 700 bis 1.000 € (Geizhals, Februar 2026) und schreibt, nicht alle Geräte lieferten die versprochene Energiemenge. Auf der deutschen Seite von Anker (gelesen am 23. Dezem
+- Sicherheit und Aufstellung: Was die Quellen sagen
+- **PromptQuorum fand auf den am 23. Dezember 2026 gelesenen Seiten keine Zahl dazu, wie oft Balkonspeicher in Brand geraten, und hat keinen Speicher getestet.** Was die Quellen sagen, steht unten.
+- Das Merkblatt der Berliner Feuerwehr zur Lagerung und zum Laden von Akkusystemen in Wohngebäuden (Stand Januar 2025) behandelt Lithium-Ionen-Akkus allgemein, etwa auch von E-Bikes, und ist nicht für Balkonspeicher geschrieben. Es nennt Brand-, mechanische, Gefahrstoff-, elektrische und Explosionsgef
+- Seine Empfehlungen: Herstellerangaben beachten, nie in Fluchtwegen wie dem Flur laden, mindestens 2,5 m Abstand zu brennbaren Gegenständen halten, nur in Räumen mit Rauchmeldern laden, nur zugelassene Ladegeräte und unbeschädigte Akkus verwenden und Akkus trocken, belüftet und vor direkter Sonne ode
+- Zu den Normen: Die DKE (Seite vom 17. Dezember 2025) schreibt, DIN VDE V 0126-95 gelte nicht für Steckersolargeräte mit Speicher, und das Gremium DKE/K 373 habe mit der Planung eines weiteren Teils begonnen. Die Verbraucherzentrale (21. Oktober 2026) nennt dafür keinen Termin; der ADAC (2. Dezember 
+- Die Stiftung Warentest berichtet, bei vier von fünf geprüften Geräten sei im Starkregentest Wasser in die integrierten Steckdosen gelangt, und drei hätten wegen elektromagnetischer Störungen insgesamt „mangelhaft“ erhalten. Im frei sichtbaren Text stehen keine Brand- oder Überhitzungsbefunde; die vo
+- pv magazine (18. September 2026) berichtet, die Landgerichte Bochum und Osnabrück hätten Händlern untersagt, bestimmte Steckersolar-Speicher zu verkaufen, die mehr als 960 W Modulleistung ohne Leitungsüberlastschutz anschließen, und sie als Plug-and-Play zu bewerben. Die Klägerin Indielux sagt, die 
+- Zur Aufstellung empfiehlt die Verbraucherzentrale Niedersachsen einen geschützten, belüfteten Ort wie Garage, Hauswirtschaftsraum oder überdachten Balkon und sagt, Frost und starke Temperaturschwankungen könnten die Alterung der Zellen beschleunigen. Der ADAC schreibt, ein Speicher dürfe ganzjährig 
+- Regeln, Anmeldung und Zuschüsse
+- **In Deutschland weichen die Hinweise zur Anmeldung von Speichern zwischen den Quellen voneinander ab.** Die Bundesnetzagentur (gelesen am 23. Dezember 2026) schreibt, Steckersolargeräte innerhalb der Grenzen von 800 VA Wechselrichterleistung und 2.000 W Modulleistung würden nur im Marktstammdatenre
+- Der Bundesrat (18. Dezember 2026) ließ das geänderte EEG passieren und schreibt, es trete größtenteils am 1. Januar 2027 in Kraft. Der Ausschusstext (Bundestags-Drucksache 21/9691) fasst unter ein Steckersolargerät, sofern vorhanden, auch einen hinter demselben Wechselrichter betriebenen Stromspeich
+- In den USA erfasst das Gesetz von Maine (Titel 35-A, §3475, gelesen am 23. Dezember 2026) steckerfertige Photovoltaik- und Batteriesysteme mit einer Einspeiseleistung von höchstens 1.200 Watt, die nach UL 3700 gelistet oder zertifiziert oder nach dem National Electrical Code ausgeführt sind. Bis zu 
+- Utahs verabschiedetes Gesetz HB 340 (in Kraft seit 7. Mai 2025) definiert ein „portable solar generation device“ als bewegliche Photovoltaikeinheit mit höchstens 1.200 Watt; im gelesenen Text fand PromptQuorum keine Erwähnung von Batterien oder Speichern. Siehe [Ist Balkonsolar in Utah legal?](/de/p
+- **Zuschüsse für den Speicher selbst sind selten.** Der ADAC schreibt, manche Länder und Kommunen zahlten je nach Wohnort und Modulleistung 50 bis 500 € für Steckersolar, Zuschüsse für den Speicher seien selten, und manche Programme müssten vor dem Kauf beantragt werden. Die IBB schreibt, Berlins Pro
+- In Korea berichtet eine Zeitung (26. September 2026), die Stadt Jeonju fördere 80 % einer Installation von 500 W Balkonsolar für 1.000.000 Won, sodass 200.000 Won beim Haushalt bleiben; Batterien erwähnt der Bericht nicht. In Japan schreibt Selectra Japan (aktualisiert am 9. Dezember 2026), der Ansc
+- **Ein Speicher macht Balkonsolar nicht zur Stromquelle für das ganze Haus: Er speichert und verschiebt den Überschuss eines kleinen Sets.** Die Verbraucherzentrale (24. Juli 2026) schreibt, die meisten Speicher könnten bei einem Stromausfall über eine eigene Steckdose als Notstromquelle dienen, nich
+- Er bringt außerdem zusätzliche Schritte: ein zweites Produkt, das angemeldet, montiert und im zulässigen Temperaturbereich gehalten werden muss, und in Deutschland Hinweise zum Anmeldeweg, die sich je nach Quelle unterscheiden.
+- Dies ist ein allgemeiner Überblick, keine Rechts- oder Elektroberatung — klären Sie die für Sie geltenden Regeln mit Ihrem Netzbetreiber, Ihrem Vermieter oder einer Fachkraft.
+- Prüfen Sie vor dem Kauf die Regeln Ihres Landes für Systeme mit Speicher: Produktnorm, Anmeldeweg und Zuschüsse können sich von einem Set ohne Speicher unterscheiden.
+- Funktioniert meine Balkonsolaranlage auch ohne Speicher?
+- Ja. Module und Mikrowechselrichter arbeiten ohne Speicher; ein Speicher ändert nur, was mit dem Strom geschieht, der über den momentanen Bedarf des Haushalts hinausgeht. PromptQuorum hat keinen Speicher getestet.
+- Was passiert mit überschüssigem Strom ohne Speicher?
+- Er fließt ins Netz. Die Bundesnetzagentur (gelesen am 23. Dezember 2026) schreibt, im Regelfall nehme der Netzbetreiber ihn nach den deutschen Sonderregeln unentgeltlich ab, ohne Einspeisevergütung; anderswo hängt die Gutschrift vom Tarif Ihres Versorgers ab.
+- Woran erkenne ich, ob sich ein Speicher für mich lohnt?
+- Vergleichen Sie Ihren Bezugspreis nach den Verlusten des Speichers mit der Vergütung für eingespeisten Strom; in der Beispielrechnung von PromptQuorum ist eine gespeicherte Kilowattstunde Bezugspreis × 85 % − Vergütung wert. Prüfen Sie dann, wie viele volle Zyklen Ihr Überschuss pro Jahr füllen kann
+- Was kostet ein Balkonsolar-Speicher?
+- Die Verbraucherzentrale Niedersachsen (1. Juli 2026) nennt 200 bis 400 € je kWh Kapazität, der ADAC (2. Dezember 2026) etwa 300 bis 1.000 € für den Speicher allein, jeweils in Deutschland. Preise ändern sich schnell; prüfen Sie aktuelle Angebote.
+- Welche Speichergröße brauche ich?
+- Der ADAC nennt eine Faustregel der HTW Berlin von höchstens 1,5 kWh nutzbarer Kapazität je kWp Modulleistung, die Verbraucherzentrale Niedersachsen etwa 1 kWh je 1.000 kWh Jahresverbrauch. Ein Gerät, das größer ist als Ihr üblicher Überschuss, bleibt teilweise leer.
+- Ist ein Balkonsolar-Speicher sicher?
+- PromptQuorum hat keinen Speicher getestet und auf den gelesenen Seiten keine Zahl zur Brandhäufigkeit gefunden. Ein Merkblatt der Berliner Feuerwehr zu Lithium-Ionen-Akkus in Wohngebäuden (Januar 2025) rät, sie nicht in Fluchtwegen zu laden und von brennbaren Gegenständen fernzuhalten; die DKE schre
+- Die Quellen unterscheiden sich. Die Verbraucherzentrale (21. Oktober 2026) schreibt, ein Speicher müsse zusätzlich beim Netzbetreiber gemeldet werden; der ADAC (2. Dezember 2026) schreibt, eine eigene Anmeldung beim Netzbetreiber sei nicht nötig, viele Netzbetreiber prüften AC-gekoppelte Speicher ab
+- Gibt es einen Zuschuss für einen Balkonsolar-Speicher?
+- Selten. Der ADAC schreibt, Zuschüsse für den Speicher selbst seien selten, und die IBB schreibt, Berlins SolarPLUS schließe Speicher für Steckersolargeräte aus. In den USA schreibt die IRS, der Residential Clean Energy Credit gelte nicht für Anlagen, die nach dem 31. Dezember 2025 in Betrieb genomme
+- Nicht das ganze Haus. Die Verbraucherzentrale (24. Juli 2026) schreibt, die meisten Speicher könnten bei einem Stromausfall eine eigene Notstromsteckdose versorgen und sich dabei aus den Modulen nachladen.
+- Ist ein Speicher ein guter Erstkauf für Balkonsolar?
+- Im Beispiel des ADAC war die Amortisation ohne Speicher kürzer (etwa 4 gegenüber 5 Jahren für einen Ein-Personen-Haushalt); Ihren Überschuss vor dem Kauf zu messen ist daher eine vorsichtige Reihenfolge. Das ist die Einschätzung von PromptQuorum, keine Aussage einer Quelle.
+- [Verbraucherzentrale Niedersachsen — Batteriespeicher für Balkonkraftwerke](https://www.verbraucherzentrale-niedersachsen.de/wissen/energie/erneuerbare-energien/batteriespeicher-fuer-balkonkraftwerke-lohnt-sich-das-123659) — Verbraucherzentrale, Seite vom 1. Juli 2026: 200 bis 400 € je kWh, Kapazitä
+- [Verbraucherzentrale — Balkonkraftwerk](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/balkonkraftwerk-solarstrom-vom-balkon-direkt-in-die-steckdose-44715) — Verbraucherzentrale, Seite vom 24. Juli 2026: Aufpreis von 500 bis 1.000 €, Meldung beim Netzbetreiber, Notstromsteckd
+- [Verbraucherzentrale — Gesetze und Normen für Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/gesetze-und-normen-fuer-steckersolar-was-gilt-was-gilt-noch-nicht-90740) — Verbraucherzentrale, Seite vom 21. Oktober 2026: Produktnorm und Anmeldung von Speichern
+- [ADAC — Speicher für Balkonkraftwerk](https://www.adac.de/rund-ums-haus/energie/versorgung/balkonkraftwerk-speicher/) — ADAC, Seite vom 2. Dezember 2026: Preise, Dimensionierung, Rechenbeispiel, Zuschüsse
+- [Bundesnetzagentur — Balkon-Solaranlagen](https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html) — Regulierungsbehörde: Anmeldung, Grenzwerte und unentgeltliche Abnahme im Regelfall; Speicher nicht erwähnt
+- [DKE — FAQ zur DIN VDE V 0126-95](https://www.dke.de/de/arbeitsfelder/energy/normenhinweise/faq-zur-dinvdev012695) — Normungsorganisation, Seite vom 17. Dezember 2025: Norm schließt Speicher aus
+- [Bundesrat — EEG-Novelle passiert die Länderkammer](https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1071/1071-pk.html) — Sitzung vom 18. Dezember 2026: Gesetz gebilligt, größtenteils in Kraft ab 1. Januar 2027
+- [Deutscher Bundestag — Drucksache 21/9691](https://dserver.bundestag.de/btd/21/096/2109691.pdf) — Ausschusstext: Steckersolargerät umfasst Speicher hinter demselben Wechselrichter (PDF)
+- [Stiftung Warentest — Speicher für Balkonkraftwerke im Test](https://www.test.de/Balkonkraftwerke-mit-Speicher-im-Test-6278221-0/) — Veröffentlicht am 19. März 2026: fünf Geräte geprüft; nur frei sichtbare Zusammenfassung, Details kostenpflichtig
+- [pv magazine — Gerichte bestätigen Vertriebsverbot](https://www.pv-magazine.de/2026/09/18/indielux-gerichte-bestaetigen-vertriebsverbot-fuer-bestimmte-plug-in-speicher-ohne-leitungsueberlastungsschutz/) — Bericht vom 18. September 2026 mit der Darstellung der Klägerin zu zwei Gerichtsentscheidungen
+- [Berliner Feuerwehr — FAQ Lagerung und Laden von Akkusystemen in Wohngebäuden](https://berliner-feuerwehr.de/fileadmin/bfw/dokumente/VB/Faq_VB/FAQ_Lagerung_Batterien_in_Wohngebaeuden.pdf) — Feuerwehr, Stand Januar 2025: Lithium-Ionen-Akkus in Wohngebäuden, allgemeine Hinweise (PDF)
+- [Vattenfall — So rechnet sich ein Balkonkraftwerk mit Speicher](https://www.vattenfall.de/infowelt-energie/solar/balkonkraftwerk-mit-speicher) — Energieversorger: Beispiel der HTW Berlin mit Nutzungsgraden
+- [BDEW — Strompreisanalyse](https://www.bdew.de/service/daten-und-grafiken/bdew-strompreisanalyse/) — Branchenverband, Seite vom 28. Oktober 2026: 37,3 ct/kWh durchschnittlicher Haushaltspreis
+- [EIA — Electric Power Monthly, Table 5.6.A](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) — US-Haushaltspreise, veröffentlicht am 22. Dezember 2026 (Englisch)
+- [Anker SOLIX — Solarbank 3 E2700 Pro (Deutschland)](https://www.ankersolix.com/de/balkonkraftwerk-mit-speicher/solarbank3-a17c5) — Herstellerseite: Kapazität, Zellchemie, IP-Schutzart, Garantie und Sicherheitsangaben
+- [IBB — SolarPLUS](https://www.ibb.de/de/foerderprogramme/solarplus.html) — Förderbank Berlin: Speicher für Steckersolargeräte ausgeschlossen
+- [IBB — Steckersolargeräte](https://www.ibb-business-team.de/steckersolargeraete/) — Berlin: keine neuen Anträge auf Zuschüsse für Steckersolargeräte
+- [IRS — Residential Clean Energy Credit](https://www.irs.gov/credits-deductions/residential-clean-energy-credit) — US-Steuerbehörde, aktualisiert am 23. November 2026: Steuergutschrift endet für Anlagen, die nach 2025 in Betrieb gehen (Englisch)
+- [Maine Revised Statutes — Title 35-A §3475](https://www.legislature.maine.gov/statutes/35-A/title35-Asec3475.html) — Steckerfertige Photovoltaik- und Batteriesysteme bis 1.200 W (Englisch)
+- [Utah Legislature — H.B. 340 (enrolled, 2025)](https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf) — Portable solar generation devices bis 1.200 W (Englisch)
+- [tf.co.kr — 전주시, 540가구에 '베란다 태양광' 보급](https://news.tf.co.kr/read/ogmeta/2369755.htm) — Zeitungsbericht vom 26. September 2026 (Koreanisch): 80 % Förderung, 500 W je Haushalt
+- [Selectra Japan — プラグインソーラー](https://selectra.jp/energy/news/plugin-solar-overseas-boom-saving) — Aktualisiert am 9. Dezember 2026 (Japanisch): Netzanschluss-Schritte und Weg über Powerstation
+- [Balkonsolar-Speicher: Werden Speicher zum Standard?](/de/balcony-solar/balcony-solar-battery-storage-standard-2027) — deutsche Speicherregeln, Einstiegspreise und Belege zur Tarifarbitrage, die Sie neben diesem Entscheidungsrahmen abwägen sollten
+- [Balkonsolar-Speicher im Vergleich](/de/balcony-solar/best-balcony-solar-batteries-2026) — herstellerseitige Preise und Daten für vier Speicherfamilien
+- [Balkonsolar: Dimensionierung, Ertrag und Amortisation](/de/balcony-solar/balcony-solar-sizing-yield-payback) — wie Sie das Set dimensionieren, das einen Speicher speist
+- [Balkonkraftwerk: Die deutschen Regeln für Balkonsolar](/de/balcony-solar/balkonkraftwerk-germany-rules) — Anmeldung und Grenzwerte für Systeme ohne Speicher
+- [Beste Hardware für ein lokales Smart Home](/de/smart-home/best-hardware-for-local-smart-home) — Pi vs. Mini-PC vs. NAS vs. Server: der Speicher als Teil Ihrer lokalen Haus-Infrastruktur
+- [Das Zuhause als Energie-Mikronetz](/de/smart-home/home-as-energy-microgrid) — clusterübergreifend: wie ein Balkonsolar-Speicher in Notstrom- und Stromkreis-Prioritätsplanung passt
+- [Lokales Smart-Home-Energiemanagement](/de/smart-home/local-smart-home-energy-management) — clusterübergreifend: Lastverschiebungs-Automatisierungen, die die gespeicherte Energie dieses Speichers nutzen
+- Ein Balkonsolar-Speicher ist optional. Kosten, Größe, Sicherheit und Anmeldung laut deutschen Verbraucherstellen, dazu ein Rechenbeispiel. Nicht getestet.
+- Wirtschaftlichkeit von Energiespeichern
