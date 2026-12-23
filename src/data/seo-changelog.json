@@ -128612,5 +128612,81 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "0a9dd055-56a6-4957-a4ad-20051f7e72c1",
+    "slug": "/power-local-llm/vast-ai-review",
+    "date": "2026-12-23T07:26:47.264Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Vast.ai review 2026: how the GPU marketplace works, on-demand vs interruptible billing, Secure Cloud vs verified hosts, its SOC 2 claim, who should skip it.",
+        "new": "Vast.ai review 2026: is it legit and safe? A documentation-based look at prices, the $5 minimum deposit, host security, SOC 2 statement and refund rules."
+      }
+    ],
+    "reason": "EN legit/safe queries; meta now names legit, safe, deposit; FAQ question renamed to 'Is Vast.ai safe?' and new 'Is Vast.ai legit?' FAQ added",
+    "queries": [
+      "vast.ai reviews",
+      "is vast.ai legit",
+      "is vast ai safe"
+    ],
+    "baseline": {
+      "position": 6.83,
+      "impressions": 16113,
+      "clicks": 9,
+      "ctr": 0.0005585552038726494,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "105a17ad-0124-442c-b373-304068bb5ece",
+    "slug": "/ko/power-local-llm/vast-ai-review",
+    "date": "2026-12-23T07:26:47.466Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Vast.ai 리뷰 2026: GPU 마켓플레이스 구조, 온디맨드와 인터럽터블 과금, Secure Cloud와 검증 호스트, SOC 2 주장, 건너뛰어야 할 경우.",
+        "new": "Vast.ai 후기가 궁금하다면: 직접 사용기가 아닌 문서 기반 리뷰입니다. 초 단위 가격, 최소 충전 $5, 호스트 보안, 환불 규정을 정리했습니다."
+      }
+    ],
+    "reason": "KO query vast ai 후기 / 가격 matched only in lead; meta now opens with 후기 and names price and deposit",
+    "queries": [
+      "vast ai 후기",
+      "vast.ai 후기",
+      "vast ai 가격"
+    ],
+    "baseline": {
+      "position": 6.31,
+      "impressions": 871,
+      "clicks": 13,
+      "ctr": 0.014925373134328358,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a660ceb2-4263-4bd5-b252-561d4b1a4e66",
+    "slug": "/fr/power-local-llm/vast-ai-review",
+    "date": "2026-12-23T07:26:47.659Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Test Vast.ai 2026 : prix de la place de marché, fiabilité",
+        "new": "Avis Vast.ai 2026 : prix de la place de marché, fiabilité"
+      }
+    ],
+    "reason": "FR query vast ai avis: title/H1 said Test; reader intent is avis (review)",
+    "queries": [
+      "vast ai avis"
+    ],
+    "baseline": {
+      "position": 6.37,
+      "impressions": 291,
+      "clicks": 3,
+      "ctr": 0.010309278350515464,
+      "period": "2026-11-26 to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
