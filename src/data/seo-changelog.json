@@ -136904,5 +136904,31 @@
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
+  },
+  {
+    "id": "600866c6-ea6c-4d12-9d36-ca5a5bf56b52",
+    "slug": "prompt-engineering/prompt-version-control-workflows",
+    "date": "2026-12-23T17:24:17.702Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Unversioned prompts fail silently — no rollback without change history. Apply MAJOR.MINOR.PATCH versioning and git branch workflows to every prompt change.",
+        "new": "Prompt version control with git and semver: track every change, roll back in one step and see how Langfuse, LangSmith and MLflow handle versions."
+      }
+    ],
+    "reason": "Full refresh: registry and labels section, FAQs for rollback tools, tracing errors to a prompt version and rollback across environments; vendor claims attributed with read dates; absolutes hedged; EN meta description rewritten; 9 heroes regenerated",
+    "queries": [
+      "prompt version control",
+      "which tools support prompt rollback and history tracking?",
+      "prompt versioning"
+    ],
+    "baseline": {
+      "position": 36,
+      "impressions": 497,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
   }
 ]
