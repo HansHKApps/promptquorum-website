@@ -1,0 +1,1183 @@
+
+## 2026-12-23 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Lexora Review: Open-Source Desktop AI Agent (AGPL-3.0)
+- Lexora ([uselexora.app](https://uselexora.app/en/), source code at [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)) is an open-source desktop AI agent for Windows, macOS, and Linux, with an Android app that connects to the desktop app. According to its website, it chats like a nor
+- Lexora review from its website, README and release notes: AGPL-3.0-only desktop AI agent, Android client, own or local models, optional relay. Not tested.
+- **According to its website and GitHub page (read on 23 December 2026), Lexora is an AGPL-3.0-only desktop AI agent for Windows, macOS, and Linux with an Android client.** It runs tasks on your computer with a model you choose. PromptQuorum did not test it.
+- According to its website, Lexora is a desktop AI agent that takes on multi-step tasks on the computer it runs on. PromptQuorum found no price page, subscription, or in-app payment; the model service you connect bills separately under its own terms.
+- License: AGPL-3.0-only, per the website footer and GitHub; maintained by the GitHub organization "useLexora"
+- Latest release: 0.27.1 (23 December 2026), per GitHub Releases; the repository shows ${ST.en('lexora')} stars
+- Installers: Windows .exe or portable .zip, macOS .dmg (Apple Silicon, macOS 15+), Linux .deb, .rpm, or .pkg.tar.zst, and an Android .apk
+- Models: a service you add under Custom API or Built-in, or a local-model plugin; the guides name no model provider
+- Privacy: PromptQuorum found no privacy policy; the data guide says tasks and settings stay on your computer
+- According to its website, Lexora is an AGPL-3.0-only desktop AI agent that works through multi-step tasks on your own computer instead of only answering chat messages.
+- You give Lexora a task — write something, research a topic, build a small project — and, per its guides, it works through the task on your machine, calling connected tools (MCP servers, Skills, plugins) when needed. You choose which model answers: a service you configure or a model run through a loc
+- Runs on Windows, macOS (Apple Silicon, macOS 15+), and Linux from packages on [GitHub Releases](https://github.com/useLexora/Lexora/releases); an Android app connects to the desktop app, per the release notes
+- Extends through MCP connections, Skills, and plugins, per the [Skills and MCP guide](https://uselexora.app/en/guide/skills-and-mcp)
+- Four permission modes — read-only, manual approval, smart approval, full access; per the [permissions guide](https://uselexora.app/en/guide/permissions), full access runs commands without the command sandbox
+- The website says remote model requests are sent directly to the service you configured, not through a Lexora cloud relay; the optional, experimental official relay for the Android connection is a separate feature
+- PromptQuorum found no company name, address, country, or privacy policy on the website, README, or licensing note on 23 December 2026
+- GitHub shows ${ST.en('lexora')} stars and 0.27.1 as the latest release (23 December 2026); the version numbers are still below 1.0
+- The [GitHub repository description](https://github.com/useLexora/Lexora) labels Lexora a "self-evolved, sovereign" desktop agent for real-world action rather than a model wrapper or coding copilot. The [guide introduction](https://uselexora.app/en/guide/what-is-lexora) describes it as a personal AI 
+- Core function: per the [English website](https://uselexora.app/en/), an AI companion for writing, research, and creative projects on your own computer, with chat shown beside files, previews, and tool results
+- Model access: per the [model guide](https://uselexora.app/en/guide/settings-and-models), a Built-in service (API key or OAuth account), a Custom API, or a local-model plugin; the guide text lists no provider names
+- Extensibility: an MCP client, Skills, and a plugin system, per the [Skills and MCP guide](https://uselexora.app/en/guide/skills-and-mcp)
+- Release pace: GitHub Releases lists seven releases from 27 November to 23 December 2026 (0.23.0 to 0.27.1), so version-specific details can age quickly
+- License: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE), with source code at [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)
+- Maintainer: the GitHub organization "useLexora"; release notes credit contributors by GitHub username, and PromptQuorum found no company name, address, or country
+- Name: other, unrelated projects are also called Lexora; [SkillsLLM](https://skillsllm.com/skill/lexora), for example, lists a separate repository of that name by another author. The official links are [uselexora.app](https://uselexora.app/en/) and [github.com/useLexora/Lexora](https://github.com/use
+- The website says no Lexora account is needed to run Lexora and that it includes no model credits; the optional relay for the Android connection uses a Lexora Cloud account — see [Android App and Relay](#android-relay) and [Lexora Pricing, License, and Privacy](#lexora-pricing-license).
+- Per the [English website](https://uselexora.app/en/), the [guides](https://uselexora.app/en/guide/what-is-lexora), and the [README](https://github.com/useLexora/Lexora), read on 23 December 2026, the feature set centers on turning a goal into steps the agent carries out on your machine, plus the int
+- **Task execution** — works through writing, research, and project-building tasks; per the [tasks guide](https://uselexora.app/en/guide/ai-chat), it can ask clarifying questions and accept added instructions during a run
+- **Local model plugins** — handle discovery, download, preparation, and runtime management for models that run on your device, per the [local models guide](https://uselexora.app/en/guide/local-models); the guide says installing a plugin does not download a model
+- **Online models** — a Built-in service, or a Custom API with protocol, base URL, and authentication, under Settings → Model services; the guide says a chat subscription does not necessarily include API credits
+- **Voice** — speech input and spoken replies, with a transcription or read-aloud service you choose, per the [speech guide](https://uselexora.app/en/guide/speech) and the 0.18.0 release notes
+- **Companions and NPC crew** — the website lists a default companion plus avatars named after DeepSeek, Claude, and ChatGPT, and says picking an avatar does not by itself connect the model service it is named after; NPC helpers (Explorer, Researcher, Executor, Reviewer) take on delegated subtasks
+- **Permission modes** — manual approval, smart approval, full access, or read-only, chosen per task, per the [permissions guide](https://uselexora.app/en/guide/permissions)
+- **MCP, Skills, and plugins** — MCP servers connect as a local command (Stdio) or a remote HTTP service; Skills are working methods installed from a local folder or a public GitHub repository and used with `/skills`; plugins add pages, panels, themes, and tools, and the README names an Office plugin 
+- **Scheduled tasks** — per the [automations guide](https://uselexora.app/en/guide/automations), each run creates a separate task; the website says a task will not start on schedule once Lexora is fully closed or the computer is off or asleep
+- **Workspaces** — the 0.24.0 to 0.27.1 release notes describe a built-in terminal, a built-in browser, parallel task branches, and WSL 2 and SSH workspaces
+- **Backups** — optional backups to a local file, or to WebDAV or S3-compatible storage you configure, per the [data guide](https://uselexora.app/en/guide/data-and-backup)
+- The website says running a model locally does not mean everything works offline, because fetching models, web tools, remote MCP, and backups can use the network, and whatever the chat and the tools read as context goes to the remote model you pick.
+- **Per the release notes, the Android app is a remote control for tasks that run on your desktop, not a standalone agent.** The [0.23.0 notes](https://github.com/useLexora/Lexora/releases/tag/v0.23.0) (27 November 2026) say tasks still run on your computer, so it must be reachable and the Lexora back
+- Download: `Lexora-Android-0.5.1.apk` is attached to the 0.27.1 release on [GitHub Releases](https://github.com/useLexora/Lexora/releases); the quick-start guide and README did not mention Android, and PromptQuorum found no store listing among the sources it read
+- Pairing: per the 0.27.0 notes, open Connections → Mobile devices on the desktop and scan the QR code, or pair with an eight-digit PIN
+- Direct connection: over a local network or Tailscale, per the 0.23.0 notes; the 0.27.0 notes say direct connections work without signing in
+- Official relay (experimental): per the 0.27.0 notes (22 December 2026), desktop and Android sign in to the same Lexora Cloud account; the notes say it "forwards only encrypted traffic, so the relay server can’t read your conversations"
+- Relay code: the repository contains it under apps/relay; its README calls it experimental and says it forwards encrypted traffic when desktop and Android cannot connect directly, without describing the encryption scheme
+- PromptQuorum did not test the Android app or the relay and did not audit the encryption
+- The website says no Lexora account is required for the desktop app; the Lexora Cloud account named in the release notes applies to the optional relay. PromptQuorum found no privacy policy or terms for Lexora Cloud on 23 December 2026.
+- **Windows uses an installer or a portable zip; macOS and Fedora each need one Terminal command, per the quick-start guide.** The links below come from the [quick-start guide](https://uselexora.app/en/guide/quick-start) and [GitHub Releases](https://github.com/useLexora/Lexora/releases), read on 23 D
+- `.exe` installer or portable `.zip` (x64/ARM64)
+- `.dmg`; one Terminal command after install (see note)
+- `.deb` package (x64/ARM64)
+- `.rpm`; `sudo dnf install ./<file>.rpm`
+- `.pkg.tar.zst` package (x64/ARM64)
+- `.apk`, remote client for the desktop app
+- [GitHub Releases](https://github.com/useLexora/Lexora/releases)
+- [uselexora.app](https://uselexora.app/en/)
+- The latest release is **0.27.1** (23 December 2026) with Android 0.5.1, per [GitHub Releases](https://github.com/useLexora/Lexora/releases), read on 23 December 2026. On macOS the build is ad-hoc signed and not notarized, so the guide asks you to run `xattr -r -d com.apple.quarantine "/Applications/
+- According to the website, no Lexora account is required and Lexora includes no remote model credits; the provider of the model service you connect sets its own terms and charges. A local-model plugin runs on your own hardware.
+- License: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE), per the website footer and the GitHub repository
+- Commercial use: the [licensing note](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) says you may charge fees for custom work, deployment, upkeep, copies of the software, or hosted access, and that distributing a covered derivative under closed terms needs prior written permission from
+- Price: PromptQuorum found no price page, subscription, or in-app payment on the website or in the README on 23 December 2026
+- Data location: per the [data guide](https://uselexora.app/en/guide/data-and-backup), tasks, conversations, companions, and settings stay in the Lexora data directory; API keys and logins are saved using operating-system encryption, while custom headers, task content, and plugin files are ordinary co
+- Network use: per the same guide, online models, image reading, speech and OCR services, MCP, web, and plugin calls send the data they need to the relevant service; local-first does not mean every operation is offline
+- Model requests: the website says remote requests are sent directly to the service you set up, not through a Lexora cloud relay
+- Optional relay: the Android connection can use the experimental official relay with a Lexora Cloud account; see [Android App and Relay](#android-relay)
+- Backups: optional, to a local file or to WebDAV or S3-compatible storage you configure; credentials are added only when you turn that option on and choose a password with eight or more characters
+- Permissions: the [permissions guide](https://uselexora.app/en/guide/permissions) says full access runs commands as your user without the command sandbox, that a deleted file may not land in the recycle bin, and that background automations needing approval fail instead of waiting
+- Policy: PromptQuorum found no privacy policy, terms, company name, address, or country on the website, README, or licensing note on 23 December 2026; the README lists a Gmail address and GitHub Issues as contacts
+- If a legal, compliance, or data-residency decision depends on who is responsible for Lexora, PromptQuorum could not establish a company or jurisdiction from the pages it read — ask the project through its [GitHub issues](https://github.com/useLexora/Lexora/issues) before relying on it.
+- Whether Lexora fits depends on whether you want an agent that carries out multi-step tasks on your own machine, and whether you accept a project with no stated company or privacy policy and a fast release pace.
+- You want an agent that works through writing, research, or build steps on your computer, not only a chat window
+- You want to choose between an online model service and a model run through a local-model plugin
+- You want AGPL-3.0-only source code and installers that need no Lexora account
+- You want to start or follow a task from an Android phone while the desktop does the work
+- You already use MCP tools, Skills, or plugins and want an agent that can pick them up
+- You need a named company, an address, or a privacy policy; PromptQuorum found none
+- You need every feature to work offline; the website says fetching models, web tools, remote MCP, and backups can use the network
+- You expect bundled model access; the website says Lexora includes no remote model credits
+- You need an Intel Mac or iPhone client; the release lists Apple Silicon and Android only, and the 0.23.0 notes say only Android is supported for now
+- You need a stable, slow-moving tool; the version is still 0.x and GitHub lists seven releases in under four weeks
+- **[Skales](https://skales.app)** — a desktop and phone AI agent under a proprietary license that works through goals, coding, voice, and browser tasks using your own provider key, a free trial model, or models on your machine. Lexora\'s Android app, by comparison, is a remote client for the desktop 
+- According to its website, a normal chat app answers in text, while Lexora works through a task on your own machine in steps, reaching for an MCP tool, a Skill, or a plugin when the task calls for one. PromptQuorum did not test this.
+- According to the website, no Lexora account is needed and Lexora includes no model credits; PromptQuorum found no price page or subscription on 23 December 2026. The model service you connect bills under its own terms, and a local-model plugin uses your own hardware.
+- Per the [model guide](https://uselexora.app/en/guide/settings-and-models), you can add a Built-in service with an API key or OAuth account, a Custom API with a compatible protocol, or a local-model plugin. The guide text names no providers, and the website says an avatar named after DeepSeek, Claude
+- AGPL-3.0-only, per the [LICENSE file](https://github.com/useLexora/Lexora/blob/master/LICENSE) and the website footer. The [licensing note](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) explains commercial use and when written permission is needed.
+- Download the package for your system from [GitHub Releases](https://github.com/useLexora/Lexora/releases): a `.exe` or portable `.zip` on Windows, a `.dmg` on Apple Silicon Macs (the guide asks for one Terminal command before the first launch), or a `.deb`, `.rpm`, or `.pkg.tar.zst` on Linux.
+- Does Lexora have an Android app?
+- Per the release notes, yes: `Lexora-Android-0.5.1.apk` is attached to the 0.27.1 release. It is a remote client — tasks still run on your computer — and PromptQuorum found no store listing among the sources it read. PromptQuorum did not test it.
+- Does Lexora send my data to a server?
+- The website says tasks and settings stay on your computer and remote model requests are sent directly to the service you configure, not through a Lexora cloud relay. Online models, web tools, remote MCP, and backups send the data they need to those services. The optional Android relay is separate; i
+- Can Lexora delete my files?
+- The [permissions guide](https://uselexora.app/en/guide/permissions) says write access includes deleting, that smart approval does not confirm every deletion, and that a deleted file may not land in the recycle bin. The guide advises beginning in manual approval mode when a tool or folder is new to y
+- Can Lexora run tasks on a schedule?
+- Yes, per the [automations guide](https://uselexora.app/en/guide/automations): daily, weekly, monthly, yearly, interval, or one-time schedules, each run creating a separate task. The website says a task will not start on schedule once Lexora is fully closed or the computer is off or asleep.
+- Is this the same Lexora as other products with that name?
+- No. Several unrelated projects use the name Lexora; SkillsLLM, for example, lists a separate repository by another author. This review covers the desktop AI agent at [uselexora.app](https://uselexora.app/en/) and [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora); PromptQuorum found 
+- https://uselexora.app/en/
+- Official home page, read on 23 December 2026: features, platforms, account and model-credit statements, data and permission notes.
+- https://uselexora.app/en/guide/quick-start
+- Per-platform packages, Fedora and macOS commands, checksum verification, and model connection steps.
+- https://uselexora.app/en/guide/settings-and-models
+- Lexora Connect a Model Guide
+- Built-in services, Custom API fields, and model selection for tasks and companions.
+- https://uselexora.app/en/guide/local-models
+- Describes the local-model plugin path, platform limits, and external compatible APIs.
+- https://uselexora.app/en/guide/data-and-backup
+- What stays on the computer, what online services receive, credential storage, and backup options.
+- https://uselexora.app/en/guide/permissions
+- Lexora Execution Permissions Guide
+- Permission modes, sandbox status, directory access, and deletion risks.
+- https://uselexora.app/en/guide/automations
+- Scheduled tasks, frequencies, and run history.
+- https://uselexora.app/en/guide/skills-and-mcp
+- Source-code repository: README, description, star count, and licensing note.
+- https://github.com/useLexora/Lexora/blob/master/LICENSING.md
+- Lexora Commercial Use and Licensing Note
+- Explains AGPL-3.0-only obligations for commercial use and written permission for closed distribution.
+- Per-platform installers, Android APK, checksums, and release notes including the relay and mobile features.
+- https://skillsllm.com/skill/lexora
+- SkillsLLM listing named Lexora
+- Listing of a separate repository called Lexora by another author, cited for the name overlap.
+- Lexora Rezension: Quelloffener Desktop-KI-Agent
+- Lexora Rezension: Quelloffener KI-Agent für den Desktop
+- Lexora ([uselexora.app](https://uselexora.app/en/), Quellcode unter [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)) ist ein quelloffener Desktop-KI-Agent für Windows, macOS und Linux, mit einer Android-App, die sich mit der Desktop-App verbindet. Laut Website chattet er wie ein g
+- Lexora-Rezension nach Website, README und Release-Notes: Desktop-KI-Agent (AGPL-3.0-only), Android-Client, eigene oder lokale Modelle. Ungetestet.
+- **Laut Website und GitHub-Seite (gelesen am 23. Dezember 2026) ist Lexora ein Desktop-KI-Agent unter AGPL-3.0-only für Windows, macOS und Linux, mit einem Android-Client.** Er arbeitet Aufgaben auf Ihrem Rechner ab, mit einem Modelldienst Ihrer Wahl oder einem lokalen Modell-Plugin. PromptQuorum hat
+- Was ist Lexora und was kostet es?
+- Laut Website ist Lexora ein Desktop-KI-Agent, der mehrstufige Aufgaben auf dem Rechner übernimmt, auf dem er läuft. PromptQuorum fand keine Preisseite, kein Abo und keinen In-App-Kauf; der angebundene Modelldienst rechnet gesondert nach seinen eigenen Bedingungen ab.
+- Lizenz: AGPL-3.0-only, laut Website-Fußzeile und GitHub; gepflegt von der GitHub-Organisation "useLexora"
+- Neueste Version: 0.27.1 (23. Dezember 2026) laut GitHub Releases; das Repository zeigt ${ST.de('lexora')} Sterne
+- Installer: Windows .exe oder portable .zip, macOS .dmg (Apple Silicon, macOS 15+), Linux .deb, .rpm oder .pkg.tar.zst sowie eine Android-.apk
+- Modelle: ein unter Custom API oder Built-in hinzugefügter Dienst oder ein lokales Modell-Plugin; die Anleitungen nennen keinen Modellanbieter
+- Datenschutz: PromptQuorum fand keine Datenschutzerklärung; laut Daten-Anleitung bleiben Aufgaben und Einstellungen auf Ihrem Rechner
+- Lexora im Vergleich zu anderen persönlichen KI-Agenten
+- Laut Website ist Lexora ein Desktop-KI-Agent unter AGPL-3.0-only, der mehrstufige Aufgaben auf dem eigenen Rechner abarbeitet, statt nur Chat-Nachrichten zu beantworten.
+- Sie geben Lexora eine Aufgabe — etwas schreiben, ein Thema recherchieren, ein kleines Projekt bauen — und laut den Anleitungen arbeitet es sie auf Ihrem Rechner ab und ruft bei Bedarf angebundene Werkzeuge auf (MCP-Server, Skills, Plugins). Sie wählen, welches Modell antwortet: einen von Ihnen einge
+- Läuft auf Windows, macOS (Apple Silicon, macOS 15+) und Linux mit Paketen von [GitHub Releases](https://github.com/useLexora/Lexora/releases); laut Versionshinweisen verbindet sich eine Android-App mit der Desktop-App
+- Erweiterbar über MCP-Verbindungen, Skills und Plugins, laut [Skills-und-MCP-Anleitung](https://uselexora.app/en/guide/skills-and-mcp)
+- Vier Berechtigungsmodi — nur lesen, manuelle Freigabe, intelligente Freigabe, Vollzugriff; laut [Berechtigungs-Anleitung](https://uselexora.app/en/guide/permissions) führt der Vollzugriff Befehle ohne Befehls-Sandbox aus
+- Laut Website gehen Anfragen an Remote-Modelle direkt an den von Ihnen konfigurierten Dienst, ohne Lexora-Cloud-Relay; das optionale, experimentelle offizielle Relay für die Android-Verbindung ist eine eigene Funktion
+- PromptQuorum fand am 23. Dezember 2026 weder Firmenname, Adresse und Land noch eine Datenschutzerklärung auf Website, README oder Lizenzhinweis
+- GitHub zeigt ${ST.de('lexora')} Sterne und 0.27.1 als neueste Version (23. Dezember 2026); die Versionsnummern liegen noch unter 1.0
+- Die [GitHub-Beschreibung des Repositorys](https://github.com/useLexora/Lexora) beschreibt Lexora als "self-evolved, sovereign" Desktop-Agenten für reale Aktionen, nicht als Modell-Wrapper oder Coding-Copiloten. Die [Einführung der Anleitung](https://uselexora.app/en/guide/what-is-lexora) beschreibt 
+- Kernfunktion: laut [englischer Website](https://uselexora.app/en/) ein KI-Begleiter für Schreiben, Recherche und kreative Projekte auf dem eigenen Rechner, mit dem Chat neben Dateien, Vorschauen und Werkzeugergebnissen
+- Modellzugang: laut [Modell-Anleitung](https://uselexora.app/en/guide/settings-and-models) ein Built-in-Dienst (API-Schlüssel oder OAuth-Konto), eine Custom API oder ein lokales Modell-Plugin; der Anleitungstext nennt keine Anbieternamen
+- Erweiterbarkeit: ein MCP-Client, Skills und ein Plugin-System, laut [Skills-und-MCP-Anleitung](https://uselexora.app/en/guide/skills-and-mcp)
+- Release-Takt: GitHub Releases listet sieben Versionen vom 27. November bis 23. Dezember 2026 (0.23.0 bis 0.27.1), versionsspezifische Angaben veralten also schnell
+- Lizenz: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE), Quellcode unter [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)
+- Betreiber: die GitHub-Organisation "useLexora"; die Versionshinweise nennen Mitwirkende mit GitHub-Benutzernamen, und PromptQuorum fand weder Firmenname noch Adresse noch Land
+- Name: auch andere, voneinander unabhängige Projekte heißen Lexora; [SkillsLLM](https://skillsllm.com/skill/lexora) listet zum Beispiel ein separates Repository dieses Namens eines anderen Autors. Die offiziellen Links sind [uselexora.app](https://uselexora.app/en/) und [github.com/useLexora/Lexora](
+- Laut Website ist zum Betrieb von Lexora kein Lexora-Konto nötig und es enthält kein Modellguthaben; das optionale Relay für die Android-Verbindung nutzt ein Lexora-Cloud-Konto — siehe [Android-App und Relay](#android-relay) und [Lexora: Preise, Lizenz und Datenschutz](#lexora-pricing-license).
+- Laut [englischer Website](https://uselexora.app/en/), [Anleitungen](https://uselexora.app/en/guide/what-is-lexora) und [README](https://github.com/useLexora/Lexora), gelesen am 23. Dezember 2026, dreht sich der Funktionsumfang darum, ein Ziel in Schritte zu zerlegen, die der Agent auf Ihrem Rechner 
+- **Aufgabenausführung** — arbeitet Schreib-, Recherche- und Projektaufgaben ab; laut [Aufgaben-Anleitung](https://uselexora.app/en/guide/ai-chat) kann er Rückfragen stellen und während des Laufs zusätzliche Anweisungen annehmen
+- **Lokale Modell-Plugins** — übernehmen Suche, Download, Vorbereitung und Laufzeitverwaltung für Modelle, die auf Ihrem Gerät laufen, laut [Anleitung zu lokalen Modellen](https://uselexora.app/en/guide/local-models); die Anleitung sagt, dass die Installation eines Plugins kein Modell herunterlädt
+- **Online-Modelle** — ein Built-in-Dienst oder eine Custom API mit Protokoll, Basis-URL und Authentifizierung unter Settings → Model services; die Anleitung sagt, ein Chat-Abo enthalte nicht zwingend API-Guthaben
+- **Sprache** — Spracheingabe und gesprochene Antworten mit einem von Ihnen gewählten Transkriptions- oder Vorlesedienst, laut [Sprach-Anleitung](https://uselexora.app/en/guide/speech) und den Versionshinweisen zu 0.18.0
+- **Begleiter und NPC-Crew** — die Website nennt einen Standardbegleiter und Avatare mit den Namen DeepSeek, Claude und ChatGPT und sagt, ein Avatar verbinde den genannten Modelldienst nicht automatisch; NPC-Helfer (Explorer, Researcher, Executor, Reviewer) übernehmen delegierte Teilaufgaben
+- **Berechtigungsmodi** — nur lesen, manuelle Freigabe, intelligente Freigabe oder Vollzugriff, pro Aufgabe wählbar, laut [Berechtigungs-Anleitung](https://uselexora.app/en/guide/permissions)
+- **MCP, Skills und Plugins** — MCP-Server verbinden sich als lokaler Befehl (Stdio) oder als HTTP-Dienst im Netz; Skills sind Arbeitsmethoden, die aus einem lokalen Ordner oder einem öffentlichen GitHub-Repository installiert und mit `/skills` genutzt werden; Plugins ergänzen Seiten, Panels, Themes u
+- **Geplante Aufgaben** — laut [Automatisierungs-Anleitung](https://uselexora.app/en/guide/automations) erzeugt jeder Lauf eine eigene Aufgabe; laut Website laufen Aufgaben nicht pünktlich, wenn Sie Lexora vollständig beenden, den Rechner herunterfahren oder in den Ruhezustand versetzen
+- **Arbeitsbereiche** — die Versionshinweise von 0.24.0 bis 0.27.1 beschreiben ein eingebautes Terminal, einen eingebauten Browser, parallele Aufgabenzweige sowie WSL-2- und SSH-Arbeitsbereiche
+- **Backups** — optionale Backups in eine lokale Datei oder in WebDAV- bzw. S3-kompatiblen Speicher, den Sie einrichten, laut [Daten-Anleitung](https://uselexora.app/en/guide/data-and-backup)
+- Laut Website macht lokale Inferenz nicht jede Aktion offline: Modell-Downloads, Web-Werkzeuge, Remote-MCP und Backups können das Netzwerk nutzen, und Unterhaltungen sowie von Werkzeugen gelesener Kontext gehen an das von Ihnen gewählte Remote-Modell.
+- **Laut Versionshinweisen ist die Android-App eine Fernsteuerung für Aufgaben, die auf Ihrem Desktop laufen, kein eigenständiger Agent.** Die [Hinweise zu 0.23.0](https://github.com/useLexora/Lexora/releases/tag/v0.23.0) (27. November 2026) sagen, Aufgaben liefen weiterhin auf Ihrem Rechner, der dahe
+- Download: `Lexora-Android-0.5.1.apk` hängt an der Version 0.27.1 auf [GitHub Releases](https://github.com/useLexora/Lexora/releases); die Schnellstart-Anleitung und die README erwähnten Android nicht, und PromptQuorum fand in den gelesenen Quellen keinen Store-Eintrag
+- Kopplung: laut Hinweisen zu 0.27.0 auf dem Desktop Connections → Mobile devices öffnen und den QR-Code scannen oder mit einer achtstelligen PIN koppeln
+- Direktverbindung: über ein lokales Netzwerk oder Tailscale, laut Hinweisen zu 0.23.0; laut Hinweisen zu 0.27.0 funktionieren Direktverbindungen ohne Anmeldung
+- Offizielles Relay (experimentell): laut Hinweisen zu 0.27.0 (22. Dezember 2026) melden sich Desktop und Android am selben Lexora-Cloud-Konto an; die Hinweise sagen, es leite nur verschlüsselten Datenverkehr weiter, sodass der Relay-Server Ihre Unterhaltungen nicht lesen könne
+- Relay-Code: das Repository enthält ihn unter apps/relay; seine README nennt ihn experimentell und sagt, er leite verschlüsselten Datenverkehr weiter, wenn Desktop und Android sich nicht direkt verbinden können, ohne das Verschlüsselungsverfahren zu beschreiben
+- PromptQuorum hat weder die Android-App noch das Relay getestet und die Verschlüsselung nicht geprüft
+- Laut Website ist für die Desktop-App kein Lexora-Konto nötig; das in den Versionshinweisen genannte Lexora-Cloud-Konto gilt für das optionale Relay. PromptQuorum fand am 23. Dezember 2026 keine Datenschutzerklärung und keine Bedingungen für Lexora Cloud.
+- **Windows nutzt einen Installer oder ein portables Zip; macOS und Fedora brauchen laut Schnellstart-Anleitung je einen Terminal-Befehl.** Die Links stammen aus der [Schnellstart-Anleitung](https://uselexora.app/en/guide/quick-start) und von [GitHub Releases](https://github.com/useLexora/Lexora/relea
+- `.exe`-Installer oder portables `.zip` (x64/ARM64)
+- `.dmg`; nach Installation ein Terminal-Befehl (siehe Hinweis)
+- `.rpm`; `sudo dnf install ./<Datei>.rpm`
+- `.pkg.tar.zst`-Paket (x64/ARM64)
+- `.apk`, Fernsteuerungs-Client für die Desktop-App
+- [GitHub Releases](https://github.com/useLexora/Lexora/releases)
+- [uselexora.app](https://uselexora.app/en/)
+- Die neueste Version ist **0.27.1** (23. Dezember 2026) mit Android 0.5.1, laut [GitHub Releases](https://github.com/useLexora/Lexora/releases), gelesen am 23. Dezember 2026. Unter macOS ist der Build ad-hoc signiert und nicht notarisiert; die Anleitung verlangt daher, einmalig `xattr -r -d com.apple
+- Laut Website ist kein Lexora-Konto nötig und Lexora enthält kein Remote-Modellguthaben; der Anbieter des angebundenen Modelldienstes legt seine eigenen Bedingungen und Gebühren fest. Ein lokales Modell-Plugin läuft auf Ihrer eigenen Hardware.
+- Lizenz: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE), laut Website-Fußzeile und GitHub-Repository
+- Kommerzielle Nutzung: der [Lizenzhinweis](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) sagt, Entgelte für Anpassung, Bereitstellung, Wartung, Softwarekopien oder gehosteten Zugriff seien erlaubt, und die Verbreitung eines abgeleiteten Werks unter geschlossenen Bedingungen brauche vo
+- Preis: PromptQuorum fand am 23. Dezember 2026 auf der Website und in der README keine Preisseite, kein Abo und keinen In-App-Kauf
+- Speicherort der Daten: laut [Daten-Anleitung](https://uselexora.app/en/guide/data-and-backup) bleiben Aufgaben, Unterhaltungen, Begleiter und Einstellungen im Lexora-Datenverzeichnis; API-Schlüssel und Anmeldedaten werden mit der Verschlüsselung des Betriebssystems gespeichert, während benutzerdefin
+- Netzwerknutzung: laut derselben Anleitung senden Online-Modelle, Bilderkennung, Sprach- und OCR-Dienste, MCP-, Web- und Plugin-Aufrufe die benötigten Daten an den jeweiligen Dienst; lokal zuerst heißt nicht, dass jeder Vorgang offline abläuft
+- Modellanfragen: laut Website gehen Remote-Anfragen direkt an den von Ihnen konfigurierten Dienst, ohne Lexora-Cloud-Relay
+- Optionales Relay: die Android-Verbindung kann das experimentelle offizielle Relay mit einem Lexora-Cloud-Konto nutzen; siehe [Android-App und Relay](#android-relay)
+- Backups: optional, in eine lokale Datei oder in WebDAV- bzw. S3-kompatiblen Speicher, den Sie einrichten; Zugangsdaten werden nur mitgesichert, wenn Sie diese Option aktivieren und ein Passwort mit mindestens acht Zeichen festlegen
+- Berechtigungen: die [Berechtigungs-Anleitung](https://uselexora.app/en/guide/permissions) sagt, der Vollzugriff führe Befehle als Ihr Benutzer ohne Befehls-Sandbox aus, Löschen gelange nicht garantiert in den Papierkorb, und Hintergrund-Automatisierungen, die eine Freigabe brauchen, schlügen fehl, s
+- Richtlinien: PromptQuorum fand am 23. Dezember 2026 auf Website, README und Lizenzhinweis weder Datenschutzerklärung noch Bedingungen, Firmenname, Adresse oder Land; die README nennt eine Gmail-Adresse und GitHub Issues als Kontakt
+- Hängt eine rechtliche, Compliance- oder Datenresidenz-Entscheidung davon ab, wer für Lexora verantwortlich ist, konnte PromptQuorum aus den gelesenen Seiten weder ein Unternehmen noch eine Rechtsordnung ableiten — fragen Sie das Projekt über die [GitHub Issues](https://github.com/useLexora/Lexora/is
+- Ob Lexora passt, hängt davon ab, ob Sie einen Agenten wollen, der mehrstufige Aufgaben auf dem eigenen Rechner ausführt, und ob Sie ein Projekt ohne genanntes Unternehmen und ohne Datenschutzerklärung mit schnellem Release-Takt akzeptieren.
+- Sie einen Agenten wollen, der Schreib-, Recherche- oder Bauschritte auf Ihrem Rechner abarbeitet, nicht nur ein Chatfenster
+- Sie zwischen einem Online-Modelldienst und einem Modell über ein lokales Modell-Plugin wählen möchten
+- Sie AGPL-3.0-only-Quellcode und Installer wollen, die kein Lexora-Konto brauchen
+- Sie eine Aufgabe vom Android-Smartphone aus starten oder verfolgen wollen, während der Desktop die Arbeit erledigt
+- Sie bereits MCP-Werkzeuge, Skills oder Plugins nutzen und einen Agenten suchen, der sie aufgreifen kann
+- Warten oder woanders suchen, wenn
+- Sie ein genanntes Unternehmen, eine Adresse oder eine Datenschutzerklärung brauchen; PromptQuorum fand keine
+- Sie brauchen, dass jede Funktion offline läuft; laut Website können Downloads, Web-Werkzeuge, Remote-MCP und Backups das Netzwerk nutzen
+- Sie gebündelten Modellzugang erwarten; laut Website enthält Lexora kein Remote-Modellguthaben
+- Sie einen Client für Intel-Macs oder iPhone brauchen; die Version listet nur Apple Silicon und Android, und die Hinweise zu 0.23.0 sagen, vorerst werde nur Android unterstützt
+- Sie ein stabiles, langsam wechselndes Werkzeug brauchen; die Version liegt noch bei 0.x und GitHub listet sieben Versionen in weniger als vier Wochen
+- Sie deutschsprachige Dokumentation brauchen; die Website und die Anleitungen bieten laut Sprachauswahl nur Englisch und Chinesisch, eine deutsche Fassung fand PromptQuorum nicht
+- Lexora im Vergleich zu anderen persönlichen KI-Agenten
+- Lexora ist einer von mehreren quelloffenen persönlichen KI-Agenten, die Aufgaben ausführen sollen, statt nur Chat-Nachrichten zu beantworten. So steht es neben anderen Optionen in diesem Feld — den vollständigen Katalog finden Sie im [lokalen KI-Verzeichnis](/de/directory).
+- **[Leon AI](https://github.com/leon-ai/leon)** — ein quelloffenes persönliches Assistenten-Framework unter MIT-Lizenz für Windows, macOS und Linux, aufgebaut um ein modulares Skills-System; näher an einem Assistenten-Framework für Entwickler als Lexoras aufgabenorientierter Agent. Siehe die [Leon-AI
+- **[Odysseus](https://odysseus.chat)** — ein selbst gehosteter, lokal orientierter KI-Arbeitsbereich unter AGPL-3.0 für Chat, Agenten, Recherche und Dokumente auf Windows, macOS und Linux; ein breiterer Alles-in-einem-Arbeitsbereich statt Lexoras Fokus auf Aufgabenausführung. Siehe die [Odysseus-Reze
+- **[Skales](https://skales.app)** — ein KI-Agent für Desktop und Smartphone unter proprietärer Lizenz, der Ziele, Programmierung, Sprache und Browser-Aufgaben mit Ihrem eigenen Anbieter-Schlüssel, einem kostenlosen Testmodell oder Modellen auf Ihrem Rechner abarbeitet. Lexoras Android-App ist dagegen
+- Das ist keine vollständige Liste quelloffener persönlicher KI-Agenten — den vollständigen, regelmäßig aktualisierten Katalog samt Lexoras eigenem Verzeichniseintrag finden Sie im [lokalen KI-Verzeichnis](/de/directory).
+- Was unterscheidet Lexora von einer normalen Chat-App?
+- Laut Website antwortet eine normale Chat-App in Text, während Lexora eine Aufgabe in Schritten auf Ihrem eigenen Rechner abarbeitet und dabei ein MCP-Werkzeug, einen Skill oder ein Plugin aufruft, wenn die Aufgabe es verlangt. PromptQuorum hat das nicht getestet.
+- Laut Website ist kein Lexora-Konto nötig und Lexora enthält kein Modellguthaben; PromptQuorum fand am 23. Dezember 2026 keine Preisseite und kein Abo. Der angebundene Modelldienst rechnet nach seinen eigenen Bedingungen ab, ein lokales Modell-Plugin nutzt Ihre eigene Hardware.
+- Laut [Modell-Anleitung](https://uselexora.app/en/guide/settings-and-models) können Sie einen Built-in-Dienst mit API-Schlüssel oder OAuth-Konto, eine Custom API mit kompatiblem Protokoll oder ein lokales Modell-Plugin hinzufügen. Der Anleitungstext nennt keine Anbieter, und laut Website verbindet ei
+- Welche Lizenz nutzt Lexora?
+- AGPL-3.0-only, laut [LICENSE-Datei](https://github.com/useLexora/Lexora/blob/master/LICENSE) und Website-Fußzeile. Der [Lizenzhinweis](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) erklärt die kommerzielle Nutzung und wann eine schriftliche Erlaubnis nötig ist.
+- Laden Sie das Paket für Ihr System von [GitHub Releases](https://github.com/useLexora/Lexora/releases) herunter: unter Windows eine `.exe` oder ein portables `.zip`, auf Macs mit Apple Silicon eine `.dmg` (die Anleitung verlangt vor dem ersten Start einen Terminal-Befehl), unter Linux eine `.deb`, `
+- Hat Lexora eine Android-App?
+- Laut Versionshinweisen ja: `Lexora-Android-0.5.1.apk` hängt an der Version 0.27.1. Es ist ein Fernsteuerungs-Client — Aufgaben laufen weiterhin auf Ihrem Rechner —, und PromptQuorum fand in den gelesenen Quellen keinen Store-Eintrag. PromptQuorum hat sie nicht getestet.
+- Sendet Lexora meine Daten an einen Server?
+- Laut Website bleiben Aufgaben und Einstellungen auf Ihrem Rechner, und Remote-Modellanfragen gehen direkt an den von Ihnen konfigurierten Dienst, ohne Lexora-Cloud-Relay. Online-Modelle, Web-Werkzeuge, Remote-MCP und Backups senden die benötigten Daten an diese Dienste. Das optionale Android-Relay i
+- Kann Lexora meine Dateien löschen?
+- Die [Berechtigungs-Anleitung](https://uselexora.app/en/guide/permissions) sagt, Schreibzugriff schließe Löschen ein, die intelligente Freigabe bestätige nicht jedes Löschen, und Löschen gelange nicht garantiert in den Papierkorb. Die Anleitung rät, bei unbekannten Werkzeugen oder Verzeichnissen mit 
+- Kann Lexora Aufgaben nach Zeitplan ausführen?
+- Ja, laut [Automatisierungs-Anleitung](https://uselexora.app/en/guide/automations): tägliche, wöchentliche, monatliche, jährliche, Intervall- oder einmalige Zeitpläne, wobei jeder Lauf eine eigene Aufgabe erzeugt. Laut Website laufen Aufgaben nicht pünktlich, wenn Sie Lexora vollständig beenden, den 
+- Ist das dasselbe Lexora wie andere Produkte mit diesem Namen?
+- Nein. Mehrere voneinander unabhängige Projekte tragen den Namen Lexora; SkillsLLM listet zum Beispiel ein separates Repository eines anderen Autors. Diese Rezension behandelt den Desktop-KI-Agenten unter [uselexora.app](https://uselexora.app/en/) und [github.com/useLexora/Lexora](https://github.com/
+- https://uselexora.app/en/
+- Lexora (englische Website)
+- Offizielle Startseite, gelesen am 23. Dezember 2026: Funktionen, Plattformen, Aussagen zu Konto und Modellguthaben, Hinweise zu Daten und Berechtigungen.
+- https://uselexora.app/en/guide/quick-start
+- Lexora Schnellstart-Anleitung
+- Pakete je Plattform, Befehle für Fedora und macOS, Prüfsummen-Verifizierung und Schritte zur Modellanbindung.
+- https://uselexora.app/en/guide/settings-and-models
+- Lexora Anleitung zur Modellanbindung
+- Built-in-Dienste, Custom-API-Felder und Modellauswahl für Aufgaben und Begleiter.
+- https://uselexora.app/en/guide/local-models
+- Beschreibt den Weg über lokale Modell-Plugins, Plattformgrenzen und externe kompatible APIs.
+- https://uselexora.app/en/guide/data-and-backup
+- Lexora Daten- und Backup-Anleitung
+- Was auf dem Rechner bleibt, was Online-Dienste erhalten, Speicherung von Zugangsdaten und Backup-Optionen.
+- https://uselexora.app/en/guide/permissions
+- Lexora Anleitung zu Ausführungsberechtigungen
+- Berechtigungsmodi, Sandbox-Status, Verzeichniszugriff und Löschrisiken.
+- https://uselexora.app/en/guide/automations
+- Lexora Automatisierungs-Anleitung
+- Geplante Aufgaben, Häufigkeiten und Laufverlauf.
+- https://uselexora.app/en/guide/skills-and-mcp
+- Lexora Skills-und-MCP-Anleitung
+- Quellcode-Repository: README, Beschreibung, Sternzahl und Lizenzhinweis.
+- https://github.com/useLexora/Lexora/blob/master/LICENSING.md
+- Lexora Hinweis zu kommerzieller Nutzung und Lizenz
+- Erklärt die Pflichten der AGPL-3.0-only bei kommerzieller Nutzung und die schriftliche Erlaubnis für geschlossene Verbreitung.
+- Installer je Plattform, Android-APK, Prüfsummen und Versionshinweise samt Relay- und Mobilfunktionen.
+- https://skillsllm.com/skill/lexora
+- SkillsLLM-Eintrag namens Lexora
+- Eintrag eines separaten Repositorys namens Lexora eines anderen Autors, zitiert wegen der Namensüberschneidung.
+- [Lokales KI-Verzeichnis](/de/directory) — der vollständige Katalog lokaler KI-Werkzeuge, zu dem dieser Artikel gehört, einschließlich Lexoras Verzeichniseintrag neben den oben behandelten persönlichen KI-Agenten.
+- [Leon-AI-Rezension](/de/power-local-llm/leon-ai-review) — ein quelloffenes persönliches Assistenten-Framework unter MIT-Lizenz.
+- [Odysseus-Rezension](/de/power-local-llm/odysseus-review) — ein selbst gehosteter, lokal orientierter KI-Arbeitsbereich unter AGPL-3.0.
+- [Skales-Rezension](/de/power-local-llm/skales-review) — ein KI-Agent für Desktop und Smartphone unter proprietärer Lizenz.
+- Personnes qui cherchent un agent IA de bureau open source capable de discuter et d\'exécuter des tâches sur leur propre ordinateur, et toute personne qui compare des agents IA personnels open source
+- Avis sur Lexora : agent IA de bureau open source
+- Avis sur Lexora : agent IA de bureau open source
+- Lexora ([uselexora.app](https://uselexora.app/en/), code source sur [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)) est un agent IA de bureau open source pour Windows, macOS et Linux, avec une application Android qui se connecte à l\'application de bureau. Selon son site web, il 
+- Avis sur Lexora d\'après son site, son README et ses notes de version : agent IA de bureau (AGPL-3.0-only), client Android, modèles locaux. Non testé.
+- **Selon son site et sa page GitHub (lus le 23 décembre 2026), Lexora est un agent IA de bureau AGPL-3.0-only pour Windows, macOS et Linux, avec client Android.** Il exécute des tâches sur votre ordinateur avec le modèle de votre choix. PromptQuorum ne l\'a pas testé.
+- Qu\'est-ce que Lexora et combien coûte-t-il ?
+- Selon son site web, Lexora est un agent IA de bureau qui prend en charge des tâches en plusieurs étapes sur l\'ordinateur où il s\'exécute. PromptQuorum n\'a trouvé ni page de prix, ni abonnement, ni achat intégré ; le service de modèle connecté facture à part selon ses propres conditions.
+- Licence : AGPL-3.0-only, selon le pied de page du site et GitHub ; maintenu par l\'organisation GitHub « useLexora »
+- Dernière version : 0.27.1 (23 décembre 2026) selon GitHub Releases ; le dépôt affiche ${ST.fr('lexora')} étoiles
+- Installateurs : .exe Windows ou .zip portable, .dmg macOS (Apple Silicon, macOS 15+), .deb, .rpm ou .pkg.tar.zst sous Linux, et une .apk Android
+- Modèles : un service ajouté sous Custom API ou Built-in, ou un plugin de modèle local ; les guides ne nomment aucun fournisseur de modèle
+- Confidentialité : PromptQuorum n\'a pas trouvé de politique de confidentialité ; selon le guide des données, les tâches et les réglages restent sur votre ordinateur
+- Application Android et relais
+- À qui s\'adresse Lexora ?
+- Selon son site web, Lexora est un agent IA de bureau sous AGPL-3.0-only qui mène des tâches en plusieurs étapes sur votre propre ordinateur au lieu de se limiter à répondre à des messages de chat.
+- Vous confiez une tâche à Lexora — écrire quelque chose, rechercher un sujet, construire un petit projet — et, d\'après ses guides, il la mène sur votre machine en appelant au besoin des outils connectés (serveurs MCP, Skills, plugins). Vous choisissez le modèle qui répond : un service que vous confi
+- Fonctionne sous Windows, macOS (Apple Silicon, macOS 15+) et Linux avec les paquets de [GitHub Releases](https://github.com/useLexora/Lexora/releases) ; selon les notes de version, une application Android se connecte à l\'application de bureau
+- Extensible via des connexions MCP, des Skills et des plugins, selon le [guide Skills et MCP](https://uselexora.app/en/guide/skills-and-mcp)
+- Quatre modes d\'autorisation — lecture seule, approbation manuelle, approbation intelligente, accès complet ; selon le [guide des autorisations](https://uselexora.app/en/guide/permissions), l\'accès complet exécute les commandes sans bac à sable de commandes
+- Selon le site, les requêtes vers un modèle distant vont directement au service que vous configurez, sans relais cloud Lexora ; le relais officiel optionnel et expérimental pour la connexion Android est une fonction distincte
+- Le 23 décembre 2026, PromptQuorum n\'a trouvé ni nom de société, ni adresse, ni pays, ni politique de confidentialité sur le site, le README ou la note de licence
+- GitHub affiche ${ST.fr('lexora')} étoiles et 0.27.1 comme dernière version (23 décembre 2026) ; les numéros de version restent inférieurs à 1.0
+- La [description du dépôt GitHub](https://github.com/useLexora/Lexora) décrit Lexora comme un agent de bureau « self-evolved, sovereign » destiné à l\'action réelle, et non comme une simple surcouche de modèle ou un copilote de code. L\'[introduction du guide](https://uselexora.app/en/guide/what-is-l
+- Fonction principale : selon le [site en anglais](https://uselexora.app/en/), un compagnon IA pour écrire, rechercher et créer sur votre propre ordinateur, avec le chat affiché à côté des fichiers, des aperçus et des résultats d\'outils
+- Accès aux modèles : selon le [guide des modèles](https://uselexora.app/en/guide/settings-and-models), un service Built-in (clé API ou compte OAuth), une Custom API ou un plugin de modèle local ; le texte du guide ne liste aucun nom de fournisseur
+- Extensibilité : un client MCP, des Skills et un système de plugins, selon le [guide Skills et MCP](https://uselexora.app/en/guide/skills-and-mcp)
+- Rythme des versions : GitHub Releases liste sept versions du 27 novembre au 23 décembre 2026 (0.23.0 à 0.27.1) ; les détails propres à une version peuvent donc vieillir vite
+- Licence : [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE), code source sur [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)
+- Mainteneur : l\'organisation GitHub « useLexora » ; les notes de version créditent les contributeurs par nom d\'utilisateur GitHub, et PromptQuorum n\'a trouvé ni nom de société, ni adresse, ni pays
+- Nom : d\'autres projets, sans lien entre eux, s\'appellent aussi Lexora ; [SkillsLLM](https://skillsllm.com/skill/lexora) liste par exemple un dépôt distinct de ce nom, d\'un autre auteur. Les liens officiels sont [uselexora.app](https://uselexora.app/en/) et [github.com/useLexora/Lexora](https://gi
+- Selon le site, aucun compte Lexora n\'est nécessaire pour utiliser Lexora et il n\'inclut pas de crédits de modèle ; le relais optionnel pour la connexion Android utilise un compte Lexora Cloud — voir [Application Android et relais](#android-relay) et [Lexora : prix, licence et confidentialité](#lex
+- D\'après le [site en anglais](https://uselexora.app/en/), les [guides](https://uselexora.app/en/guide/what-is-lexora) et le [README](https://github.com/useLexora/Lexora), lus le 23 décembre 2026, l\'ensemble des fonctions consiste à transformer un objectif en étapes que l\'agent exécute sur votre ma
+- **Exécution de tâches** — mène des tâches d\'écriture, de recherche et de construction de projets ; selon le [guide des tâches](https://uselexora.app/en/guide/ai-chat), il peut poser des questions de clarification et accepter des instructions ajoutées pendant l\'exécution
+- **Plugins de modèles locaux** — gèrent la découverte, le téléchargement, la préparation et l\'exécution de modèles sur votre appareil, selon le [guide des modèles locaux](https://uselexora.app/en/guide/local-models) ; le guide précise qu\'installer un plugin ne télécharge pas de modèle
+- **Modèles en ligne** — un service Built-in, ou une Custom API avec protocole, URL de base et authentification, sous Settings → Model services ; le guide précise qu\'un abonnement de chat n\'inclut pas forcément de crédits d\'API
+- **Voix** — saisie vocale et réponses lues à voix haute, avec un service de transcription ou de lecture que vous choisissez, selon le [guide de la voix](https://uselexora.app/en/guide/speech) et les notes de la version 0.18.0
+- **Compagnons et équipe de PNJ** — le site présente un compagnon par défaut et des avatars nommés d\'après DeepSeek, Claude et ChatGPT, et précise qu\'un avatar ne connecte pas automatiquement le service de modèle dont il porte le nom ; des assistants PNJ (Explorer, Researcher, Executor, Reviewer) pr
+- **Modes d\'autorisation** — lecture seule, approbation manuelle, approbation intelligente ou accès complet, choisis par tâche, selon le [guide des autorisations](https://uselexora.app/en/guide/permissions)
+- **MCP, Skills et plugins** — les serveurs MCP se connectent comme commande locale (Stdio) ou comme service HTTP distant ; les Skills sont des méthodes de travail installées depuis un dossier local ou un dépôt GitHub public et appelées avec `/skills` ; les plugins ajoutent des pages, des panneaux, de
+- **Tâches planifiées** — selon le [guide des automatisations](https://uselexora.app/en/guide/automations), chaque exécution crée une tâche distincte ; selon le site, les tâches ne s\'exécutent pas à l\'heure prévue après que vous avez quitté complètement l\'application, éteint ou mis l\'ordinateur en
+- **Espaces de travail** — les notes de version de 0.24.0 à 0.27.1 décrivent un terminal intégré, un navigateur intégré, des branches de tâches en parallèle et des espaces de travail WSL 2 et SSH
+- **Sauvegardes** — sauvegardes facultatives vers un fichier local, ou vers un stockage WebDAV ou compatible S3 que vous configurez, selon le [guide des données](https://uselexora.app/en/guide/data-and-backup)
+- Selon le site, l\'inférence locale ne rend pas chaque action hors ligne : les téléchargements de modèles, les outils web, le MCP distant et les sauvegardes peuvent utiliser le réseau, et les conversations et le contexte lus par les outils sont envoyés au modèle distant que vous choisissez.
+- Application Android et relais
+- **Selon les notes de version, l\'application Android est une télécommande pour des tâches qui s\'exécutent sur votre ordinateur de bureau, pas un agent autonome.** Les [notes de la version 0.23.0](https://github.com/useLexora/Lexora/releases/tag/v0.23.0) (27 novembre 2026) indiquent que les tâches c
+- Téléchargement : `Lexora-Android-0.5.1.apk` est jointe à la version 0.27.1 sur [GitHub Releases](https://github.com/useLexora/Lexora/releases) ; le guide de démarrage rapide et le README ne mentionnaient pas Android, et PromptQuorum n\'a trouvé aucune fiche de boutique dans les sources lues
+- Appairage : selon les notes de la version 0.27.0, ouvrez Connections → Mobile devices sur le bureau et scannez le code QR, ou appairez avec un code PIN à huit chiffres
+- Connexion directe : via un réseau local ou Tailscale, selon les notes de la version 0.23.0 ; selon les notes de la version 0.27.0, les connexions directes fonctionnent sans connexion à un compte
+- Relais officiel (expérimental) : selon les notes de la version 0.27.0 (22 décembre 2026), le bureau et Android se connectent au même compte Lexora Cloud ; les notes indiquent qu\'il ne transmet que du trafic chiffré, si bien que le serveur relais ne peut pas lire vos conversations
+- Code du relais : le dépôt le contient sous apps/relay ; son README le dit expérimental et indique qu\'il transmet du trafic chiffré lorsque le bureau et Android ne peuvent pas se connecter directement, sans décrire le mécanisme de chiffrement
+- PromptQuorum n\'a testé ni l\'application Android ni le relais et n\'a pas audité le chiffrement
+- Selon le site, aucun compte Lexora n\'est requis pour l\'application de bureau ; le compte Lexora Cloud cité dans les notes de version concerne le relais optionnel. Le 23 décembre 2026, PromptQuorum n\'a trouvé ni politique de confidentialité ni conditions pour Lexora Cloud.
+- **Windows utilise un installateur ou un zip portable ; macOS et Fedora demandent chacun une commande dans le Terminal, selon le guide de démarrage rapide.** Les liens ci-dessous viennent du [guide de démarrage rapide](https://uselexora.app/en/guide/quick-start) et de [GitHub Releases](https://github
+- Installateur `.exe` ou `.zip` portable (x64/ARM64)
+- `.dmg` ; une commande Terminal après installation (voir note)
+- Paquet `.deb` (x64/ARM64)
+- `.rpm` ; `sudo dnf install ./<fichier>.rpm`
+- Paquet `.pkg.tar.zst` (x64/ARM64)
+- `.apk`, client à distance de l\'application de bureau
+- [GitHub Releases](https://github.com/useLexora/Lexora/releases)
+- [uselexora.app](https://uselexora.app/en/)
+- La dernière version est la **0.27.1** (23 décembre 2026), avec Android 0.5.1, selon [GitHub Releases](https://github.com/useLexora/Lexora/releases), lu le 23 décembre 2026. Sous macOS, le build est signé ad hoc et non notarié ; le guide demande donc d\'exécuter une fois `xattr -r -d com.apple.quaran
+- Selon le site, aucun compte Lexora n\'est requis et Lexora n\'inclut pas de crédits de modèle distant ; le fournisseur du service de modèle que vous connectez fixe ses propres conditions et tarifs. Un plugin de modèle local s\'exécute sur votre propre matériel.
+- Licence : [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE), selon le pied de page du site et le dépôt GitHub
+- Usage commercial : la [note de licence](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) indique que facturer la personnalisation, le déploiement, la maintenance, des copies du logiciel ou un accès hébergé est permis, et que distribuer une œuvre dérivée sous conditions fermées exige l\'
+- Prix : le 23 décembre 2026, PromptQuorum n\'a trouvé ni page de prix, ni abonnement, ni achat intégré sur le site ou dans le README
+- Emplacement des données : selon le [guide des données](https://uselexora.app/en/guide/data-and-backup), les tâches, conversations, compagnons et réglages restent dans le répertoire de données de Lexora ; les clés API et identifiants sont enregistrés avec le chiffrement du système d\'exploitation, al
+- Usage du réseau : selon le même guide, les modèles en ligne, la lecture d\'images, les services de voix et d\'OCR, les appels MCP, web et de plugins envoient les données nécessaires au service concerné ; « local d\'abord » ne signifie pas que chaque opération se fait hors ligne
+- Requêtes vers les modèles : selon le site, les requêtes distantes vont directement au service que vous configurez, sans relais cloud Lexora
+- Relais optionnel : la connexion Android peut utiliser le relais officiel expérimental avec un compte Lexora Cloud ; voir [Application Android et relais](#android-relay)
+- Sauvegardes : facultatives, vers un fichier local ou un stockage WebDAV ou compatible S3 que vous configurez ; les identifiants ne sont inclus que si vous activez cette option et définissez un mot de passe d\'au moins huit caractères
+- Autorisations : le [guide des autorisations](https://uselexora.app/en/guide/permissions) indique que l\'accès complet exécute les commandes sous votre utilisateur sans bac à sable de commandes, que la suppression ne passe pas forcément par la corbeille, et que les automatisations en arrière-plan qui
+- Politiques : le 23 décembre 2026, PromptQuorum n\'a trouvé sur le site, le README ou la note de licence ni politique de confidentialité, ni conditions, ni nom de société, ni adresse, ni pays ; le README indique une adresse Gmail et GitHub Issues comme contacts
+- Si une décision juridique, de conformité ou de résidence des données dépend de la personne responsable de Lexora, PromptQuorum n\'a pu établir ni société ni juridiction à partir des pages lues — interrogez le projet via ses [GitHub Issues](https://github.com/useLexora/Lexora/issues) avant de vous y 
+- À qui s\'adresse Lexora ?
+- L\'adéquation de Lexora dépend de ce que vous voulez : un agent qui mène des tâches en plusieurs étapes sur votre propre machine, et un projet sans société nommée ni politique de confidentialité, avec un rythme de versions rapide.
+- Vous voulez un agent qui mène des étapes d\'écriture, de recherche ou de construction sur votre ordinateur, pas seulement une fenêtre de chat
+- Vous voulez choisir entre un service de modèle en ligne et un modèle exécuté par un plugin de modèle local
+- Vous voulez du code source AGPL-3.0-only et des installateurs qui n\'exigent aucun compte Lexora
+- Vous voulez lancer ou suivre une tâche depuis un téléphone Android pendant que le bureau fait le travail
+- Vous utilisez déjà des outils MCP, des Skills ou des plugins et voulez un agent capable de les reprendre
+- Attendre, ou chercher ailleurs, si
+- Vous avez besoin d\'une société nommée, d\'une adresse ou d\'une politique de confidentialité ; PromptQuorum n\'en a trouvé aucune
+- Vous exigez que chaque fonction marche hors ligne ; selon le site, les téléchargements, les outils web, le MCP distant et les sauvegardes peuvent utiliser le réseau
+- Vous vous attendez à un accès aux modèles inclus ; selon le site, Lexora n\'inclut pas de crédits de modèle distant
+- Vous avez besoin d\'un client pour Mac Intel ou iPhone ; la version ne liste qu\'Apple Silicon et Android, et les notes de la version 0.23.0 indiquent que seul Android est pris en charge pour l\'instant
+- Vous avez besoin d\'un outil stable qui évolue lentement ; la version est encore 0.x et GitHub liste sept versions en moins de quatre semaines
+- Lexora fait partie de plusieurs agents IA personnels open source conçus pour agir sur des tâches plutôt que de simplement répondre à des messages de chat. Voici comment il se situe par rapport à d\'autres options de ce domaine — voir l\'[annuaire d\'IA locale](/fr/directory) pour le catalogue comple
+- **[Leon AI](https://github.com/leon-ai/leon)** — un framework d\'assistant personnel open source sous licence MIT pour Windows, macOS et Linux, bâti autour d\'un système modulaire de compétences ; plus proche d\'un framework d\'assistant pour développeurs que de l\'agent de Lexora, centré sur les tâ
+- **[Odysseus](https://odysseus.chat)** — un espace de travail IA auto-hébergé, axé sur le local, sous AGPL-3.0, pour le chat, les agents, la recherche et les documents sur Windows, macOS et Linux ; un espace tout-en-un plus large plutôt que l\'accent mis par Lexora sur l\'exécution de tâches. Voir l\
+- **[Skales](https://skales.app)** — un agent IA pour ordinateur et téléphone sous licence propriétaire, qui traite des objectifs, du code, de la voix et des tâches de navigateur avec votre propre clé de fournisseur, un modèle d\'essai gratuit ou des modèles sur votre machine. L\'application Android d
+- Ceci n\'est pas une liste exhaustive des agents IA personnels open source — voir l\'[annuaire d\'IA locale](/fr/directory) pour le catalogue complet et régulièrement mis à jour, y compris la fiche propre de Lexora.
+- Qu\'est-ce qui distingue Lexora d\'une application de chat ordinaire ?
+- Selon son site web, une application de chat ordinaire répond par du texte, alors que Lexora mène une tâche en plusieurs étapes sur votre propre machine, en faisant appel à un outil MCP, à un Skill ou à un plugin quand la tâche l\'exige. PromptQuorum ne l\'a pas testé.
+- Selon le site, aucun compte Lexora n\'est nécessaire et Lexora n\'inclut pas de crédits de modèle ; le 23 décembre 2026, PromptQuorum n\'a trouvé ni page de prix ni abonnement. Le service de modèle connecté facture selon ses propres conditions, et un plugin de modèle local utilise votre propre matér
+- Selon le [guide des modèles](https://uselexora.app/en/guide/settings-and-models), vous pouvez ajouter un service Built-in avec une clé API ou un compte OAuth, une Custom API au protocole compatible, ou un plugin de modèle local. Le texte du guide ne nomme aucun fournisseur, et selon le site, un avat
+- AGPL-3.0-only, selon le [fichier LICENSE](https://github.com/useLexora/Lexora/blob/master/LICENSE) et le pied de page du site. La [note de licence](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) explique l\'usage commercial et les cas où une autorisation écrite est requise.
+- Téléchargez le paquet de votre système depuis [GitHub Releases](https://github.com/useLexora/Lexora/releases) : un `.exe` ou un `.zip` portable sous Windows, un `.dmg` sur les Mac Apple Silicon (le guide demande une commande Terminal avant le premier lancement), ou un `.deb`, `.rpm` ou `.pkg.tar.zst
+- Lexora a-t-il une application Android ?
+- Selon les notes de version, oui : `Lexora-Android-0.5.1.apk` est jointe à la version 0.27.1. C\'est un client à distance — les tâches continuent de s\'exécuter sur votre ordinateur — et PromptQuorum n\'a trouvé aucune fiche de boutique dans les sources lues. PromptQuorum ne l\'a pas testée.
+- Lexora envoie-t-il mes données à un serveur ?
+- Selon le site, les tâches et les réglages restent sur votre ordinateur, et les requêtes vers les modèles distants vont directement au service que vous configurez, sans relais cloud Lexora. Les modèles en ligne, les outils web, le MCP distant et les sauvegardes envoient les données nécessaires à ces 
+- Lexora peut-il supprimer mes fichiers ?
+- Le [guide des autorisations](https://uselexora.app/en/guide/permissions) indique que l\'accès en écriture inclut la suppression, que l\'approbation intelligente ne confirme pas chaque suppression et que la suppression ne passe pas forcément par la corbeille. Le guide conseille de commencer par l\'ap
+- Lexora peut-il exécuter des tâches selon un calendrier ?
+- Oui, selon le [guide des automatisations](https://uselexora.app/en/guide/automations) : calendriers quotidiens, hebdomadaires, mensuels, annuels, par intervalle ou uniques, chaque exécution créant une tâche distincte. Selon le site, les tâches ne s\'exécutent pas à l\'heure prévue après que vous ave
+- Est-ce le même Lexora que d\'autres produits portant ce nom ?
+- Non. Plusieurs projets sans lien entre eux utilisent le nom Lexora ; SkillsLLM liste par exemple un dépôt distinct d\'un autre auteur. Cet avis porte sur l\'agent IA de bureau d\'[uselexora.app](https://uselexora.app/en/) et de [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora) ; Pro
+- https://uselexora.app/en/
+- Page d\'accueil officielle, lue le 23 décembre 2026 : fonctions, plateformes, déclarations sur le compte et les crédits de modèle, notes sur les données et les autorisations.
+- https://uselexora.app/en/guide/quick-start
+- Guide de démarrage rapide de Lexora
+- Paquets par plateforme, commandes Fedora et macOS, vérification des sommes de contrôle et étapes de connexion d\'un modèle.
+- https://uselexora.app/en/guide/settings-and-models
+- Guide de connexion d\'un modèle de Lexora
+- Services Built-in, champs de la Custom API et choix du modèle pour les tâches et les compagnons.
+- https://uselexora.app/en/guide/local-models
+- Guide des modèles locaux de Lexora
+- Décrit la voie des plugins de modèles locaux, les limites par plateforme et les API compatibles externes.
+- https://uselexora.app/en/guide/data-and-backup
+- Guide des données et sauvegardes de Lexora
+- Ce qui reste sur l\'ordinateur, ce que reçoivent les services en ligne, le stockage des identifiants et les options de sauvegarde.
+- https://uselexora.app/en/guide/permissions
+- Guide des autorisations d\'exécution de Lexora
+- Modes d\'autorisation, état du bac à sable, accès aux répertoires et risques de suppression.
+- https://uselexora.app/en/guide/automations
+- Guide des automatisations de Lexora
+- Tâches planifiées, fréquences et historique d\'exécution.
+- https://uselexora.app/en/guide/skills-and-mcp
+- Décrit les connexions de serveurs MCP, le système de Skills et le système de plugins distinct.
+- Dépôt du code source : README, description, nombre d\'étoiles et note de licence.
+- https://github.com/useLexora/Lexora/blob/master/LICENSING.md
+- Note de Lexora sur l\'usage commercial et la licence
+- Explique les obligations de l\'AGPL-3.0-only pour l\'usage commercial et l\'autorisation écrite pour une distribution fermée.
+- Installateurs par plateforme, APK Android, sommes de contrôle et notes de version, y compris les fonctions de relais et de mobile.
+- https://skillsllm.com/skill/lexora
+- Fiche SkillsLLM nommée Lexora
+- Fiche d\'un dépôt distinct nommé Lexora, d\'un autre auteur, citée pour le recoupement de noms.
+- [Annuaire d\'IA locale](/fr/directory) — le catalogue complet des outils d\'IA locale auquel appartient cet article, incluant la fiche de Lexora aux côtés des autres agents IA personnels présentés ci-dessus.
+- [Avis sur Leon AI](/fr/power-local-llm/leon-ai-review) — un framework d\'assistant personnel open source sous licence MIT.
+- [Avis sur Odysseus](/fr/power-local-llm/odysseus-review) — un espace de travail IA auto-hébergé, axé sur le local, sous AGPL-3.0.
+- [Avis sur Skales](/fr/power-local-llm/skales-review) — un agent IA pour ordinateur et téléphone sous licence propriétaire.
+- Personas que buscan un agente de IA de escritorio de código abierto que converse y ejecute tareas en su propio equipo, y quienes comparan agentes de IA personales de código abierto
+- Reseña de Lexora: agente de IA de escritorio de código abierto
+- Reseña de Lexora: agente de IA de escritorio open source
+- Lexora ([uselexora.app](https://uselexora.app/en/), código fuente en [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)) es un agente de IA de escritorio de código abierto para Windows, macOS y Linux, con una app Android que se conecta a la app de escritorio. Según su sitio web, conv
+- Reseña de Lexora según su web, README y notas de versión: agente de IA de escritorio (AGPL-3.0-only), cliente Android, modelos locales. No probado.
+- agente de IA de escritorio de código abierto
+- **Según su sitio y su página de GitHub (leídos el 23 de diciembre de 2026), Lexora es un agente de IA de escritorio AGPL-3.0-only para Windows, macOS y Linux, con cliente Android.** Ejecuta tareas en tu equipo con el modelo que elijas. PromptQuorum no lo probó.
+- Según su sitio web, Lexora es un agente de IA de escritorio que asume tareas de varios pasos en el equipo donde se ejecuta. PromptQuorum no encontró una página de precios, una suscripción o una compra dentro de la app; el servicio de modelo que conectes factura aparte con sus propias condiciones.
+- Licencia: AGPL-3.0-only, según el pie del sitio y GitHub; mantenido por la organización de GitHub "useLexora"
+- Última versión: 0.27.1 (23 de diciembre de 2026) según GitHub Releases; el repositorio muestra ${ST.es('lexora')} estrellas
+- Instaladores: .exe de Windows o .zip portátil, .dmg de macOS (Apple Silicon, macOS 15+), .deb, .rpm o .pkg.tar.zst en Linux, y un .apk de Android
+- Modelos: un servicio añadido en Custom API o Built-in, o un plugin de modelo local; las guías no nombran ningún proveedor de modelos
+- Privacidad: PromptQuorum no encontró una política de privacidad; según la guía de datos, las tareas y los ajustes se quedan en tu equipo
+- Según su sitio web, Lexora es un agente de IA de escritorio con licencia AGPL-3.0-only que resuelve tareas de varios pasos en tu propio equipo en lugar de limitarse a responder mensajes de chat.
+- Le das una tarea a Lexora — escribir algo, investigar un tema, construir un proyecto pequeño — y, según sus guías, la resuelve en tu máquina y llama a herramientas conectadas (servidores MCP, Skills, plugins) cuando hace falta. Tú eliges qué modelo responde: un servicio que configures o un modelo qu
+- Funciona en Windows, macOS (Apple Silicon, macOS 15+) y Linux con paquetes de [GitHub Releases](https://github.com/useLexora/Lexora/releases); según las notas de versión, una app Android se conecta a la app de escritorio
+- Se amplía con conexiones MCP, Skills y plugins, según la [guía de Skills y MCP](https://uselexora.app/en/guide/skills-and-mcp)
+- Cuatro modos de permisos — solo lectura, aprobación manual, aprobación inteligente y acceso completo; según la [guía de permisos](https://uselexora.app/en/guide/permissions), el acceso completo ejecuta comandos sin el sandbox de comandos
+- Según el sitio, las solicitudes a un modelo remoto van directamente al servicio que configuras, sin un relé en la nube de Lexora; el relé oficial opcional y experimental para la conexión Android es una función aparte
+- El 23 de diciembre de 2026, PromptQuorum no encontró nombre de empresa, dirección, país ni política de privacidad en el sitio, el README o la nota de licencia
+- GitHub muestra ${ST.es('lexora')} estrellas y 0.27.1 como última versión (23 de diciembre de 2026); los números de versión siguen por debajo de 1.0
+- La [descripción del repositorio de GitHub](https://github.com/useLexora/Lexora) describe Lexora como un agente de escritorio "self-evolved, sovereign" pensado para la acción real, no como un envoltorio de modelo ni un copiloto de código. La [introducción de la guía](https://uselexora.app/en/guide/wh
+- Función principal: según el [sitio web en inglés](https://uselexora.app/en/), un compañero de IA para escribir, investigar y crear en tu propio equipo, con el chat junto a archivos, vistas previas y resultados de herramientas
+- Acceso a modelos: según la [guía de modelos](https://uselexora.app/en/guide/settings-and-models), un servicio Built-in (clave de API o cuenta OAuth), una Custom API o un plugin de modelo local; el texto de la guía no lista nombres de proveedores
+- Extensibilidad: un cliente MCP, Skills y un sistema de plugins, según la [guía de Skills y MCP](https://uselexora.app/en/guide/skills-and-mcp)
+- Ritmo de versiones: GitHub Releases lista siete versiones del 27 de noviembre al 23 de diciembre de 2026 (de 0.23.0 a 0.27.1), así que los detalles de cada versión pueden quedar obsoletos rápido
+- Licencia: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE), con código fuente en [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)
+- Mantenimiento: la organización de GitHub "useLexora"; las notas de versión acreditan a los colaboradores por su nombre de usuario de GitHub, y PromptQuorum no encontró nombre de empresa, dirección ni país
+- Nombre: otros proyectos sin relación también se llaman Lexora; [SkillsLLM](https://skillsllm.com/skill/lexora), por ejemplo, lista un repositorio distinto con ese nombre de otro autor. Los enlaces oficiales son [uselexora.app](https://uselexora.app/en/) y [github.com/useLexora/Lexora](https://github
+- Según el sitio web, no hace falta una cuenta de Lexora para usarlo y no incluye créditos de modelo; el relé opcional para la conexión Android usa una cuenta de Lexora Cloud — consulta [App Android y relé](#android-relay) y [Lexora: precio, licencia y privacidad](#lexora-pricing-license).
+- Según el [sitio web en inglés](https://uselexora.app/en/), las [guías](https://uselexora.app/en/guide/what-is-lexora) y el [README](https://github.com/useLexora/Lexora), leídos el 23 de diciembre de 2026, el conjunto de funciones gira en torno a convertir un objetivo en pasos que el agente ejecuta e
+- **Ejecución de tareas** — resuelve tareas de escritura, investigación y construcción de proyectos; según la [guía de tareas](https://uselexora.app/en/guide/ai-chat), puede hacer preguntas aclaratorias y aceptar instrucciones adicionales durante la ejecución
+- **Plugins de modelos locales** — se encargan de la búsqueda, descarga, preparación y gestión del entorno de ejecución de modelos que corren en tu dispositivo, según la [guía de modelos locales](https://uselexora.app/en/guide/local-models); la guía dice que instalar un plugin no descarga un modelo
+- **Modelos en línea** — un servicio Built-in, o una Custom API con protocolo, URL base y autenticación, en Settings → Model services; la guía dice que una suscripción de chat no incluye necesariamente créditos de API
+- **Voz** — entrada de voz y respuestas leídas en voz alta, con un servicio de transcripción o de lectura que elijas, según la [guía de voz](https://uselexora.app/en/guide/speech) y las notas de la versión 0.18.0
+- **Compañeros y equipo de NPC** — el sitio lista un compañero predeterminado y avatares con los nombres DeepSeek, Claude y ChatGPT, y dice que un avatar no conecta automáticamente el servicio de modelo que nombra; los ayudantes NPC (Explorer, Researcher, Executor, Reviewer) asumen subtareas delegadas
+- **Modos de permisos** — solo lectura, aprobación manual, aprobación inteligente o acceso completo, elegidos por tarea, según la [guía de permisos](https://uselexora.app/en/guide/permissions)
+- **MCP, Skills y plugins** — los servidores MCP se conectan como comando local (Stdio) o como servicio HTTP remoto; los Skills son métodos de trabajo instalados desde una carpeta local o un repositorio público de GitHub y se usan con `/skills`; los plugins añaden páginas, paneles, temas y herramienta
+- **Tareas programadas** — según la [guía de automatizaciones](https://uselexora.app/en/guide/automations), cada ejecución crea una tarea aparte; según el sitio, las tareas no se ejecutan a la hora prevista si cierras Lexora por completo, apagas el equipo o lo pones en suspensión
+- **Espacios de trabajo** — las notas de versión de 0.24.0 a 0.27.1 describen un terminal integrado, un navegador integrado, ramas de tareas en paralelo y espacios de trabajo WSL 2 y SSH
+- **Copias de seguridad** — copias opcionales en un archivo local o en un almacenamiento WebDAV o compatible con S3 que configures, según la [guía de datos](https://uselexora.app/en/guide/data-and-backup)
+- Según el sitio web, la inferencia local no hace que toda acción sea sin conexión: las descargas de modelos, las herramientas web, el MCP remoto y las copias de seguridad pueden usar la red, y las conversaciones y el contexto leído por las herramientas se envían al modelo remoto que elijas.
+- **Según las notas de versión, la app Android es un control remoto para tareas que se ejecutan en tu escritorio, no un agente independiente.** Las [notas de la versión 0.23.0](https://github.com/useLexora/Lexora/releases/tag/v0.23.0) (27 de noviembre de 2026) dicen que las tareas siguen ejecutándose 
+- Descarga: `Lexora-Android-0.5.1.apk` está adjunto a la versión 0.27.1 en [GitHub Releases](https://github.com/useLexora/Lexora/releases); la guía de inicio rápido y el README no mencionaban Android, y PromptQuorum no encontró una ficha de tienda en las fuentes leídas
+- Emparejamiento: según las notas de la versión 0.27.0, abre Connections → Mobile devices en el escritorio y escanea el código QR, o empareja con un PIN de ocho dígitos
+- Conexión directa: por red local o Tailscale, según las notas de la versión 0.23.0; según las notas de la versión 0.27.0, las conexiones directas funcionan sin iniciar sesión
+- Relé oficial (experimental): según las notas de la versión 0.27.0 (22 de diciembre de 2026), el escritorio y Android inician sesión en la misma cuenta de Lexora Cloud; las notas dicen que solo reenvía tráfico cifrado, de modo que el servidor relé no puede leer tus conversaciones
+- Código del relé: el repositorio lo contiene en apps/relay; su README lo llama experimental y dice que reenvía tráfico cifrado cuando el escritorio y Android no pueden conectarse directamente, sin describir el esquema de cifrado
+- PromptQuorum no probó la app Android ni el relé y no auditó el cifrado
+- Según el sitio web, la app de escritorio no requiere una cuenta de Lexora; la cuenta de Lexora Cloud que citan las notas de versión corresponde al relé opcional. El 23 de diciembre de 2026, PromptQuorum no encontró una política de privacidad ni unas condiciones para Lexora Cloud.
+- **Windows usa un instalador o un zip portátil; macOS y Fedora necesitan un comando de Terminal cada uno, según la guía de inicio rápido.** Los enlaces proceden de la [guía de inicio rápido](https://uselexora.app/en/guide/quick-start) y de [GitHub Releases](https://github.com/useLexora/Lexora/release
+- Instalador `.exe` o `.zip` portátil (x64/ARM64)
+- `.dmg`; un comando de Terminal tras instalar (ver nota)
+- Paquete `.deb` (x64/ARM64)
+- `.rpm`; `sudo dnf install ./<archivo>.rpm`
+- Paquete `.pkg.tar.zst` (x64/ARM64)
+- `.apk`, cliente remoto de la app de escritorio
+- [GitHub Releases](https://github.com/useLexora/Lexora/releases)
+- [uselexora.app](https://uselexora.app/en/)
+- La última versión es la **0.27.1** (23 de diciembre de 2026), con Android 0.5.1, según [GitHub Releases](https://github.com/useLexora/Lexora/releases), leído el 23 de diciembre de 2026. En macOS la compilación tiene firma ad hoc y no está notarizada, por lo que la guía pide ejecutar una vez `xattr -
+- Según el sitio web, no hace falta una cuenta de Lexora y Lexora no incluye créditos de modelo remoto; el proveedor del servicio de modelo que conectes fija sus propias condiciones y tarifas. Un plugin de modelo local se ejecuta en tu propio hardware.
+- Licencia: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE), según el pie del sitio y el repositorio de GitHub
+- Uso comercial: la [nota de licencia](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) dice que cobrar por personalización, despliegue, mantenimiento, copias del software o acceso alojado está permitido, y que distribuir una obra derivada con condiciones cerradas requiere permiso previo 
+- Precio: el 23 de diciembre de 2026, PromptQuorum no encontró una página de precios, una suscripción o una compra dentro de la app en el sitio web ni en el README
+- Ubicación de los datos: según la [guía de datos](https://uselexora.app/en/guide/data-and-backup), las tareas, conversaciones, compañeros y ajustes permanecen en el directorio de datos de Lexora; las claves de API y los inicios de sesión se guardan con el cifrado del sistema operativo, mientras que l
+- Uso de la red: según la misma guía, los modelos en línea, la lectura de imágenes, los servicios de voz y OCR, y las llamadas MCP, web y de plugins envían los datos necesarios al servicio correspondiente; "local primero" no significa que toda operación sea sin conexión
+- Solicitudes de modelo: según el sitio, las solicitudes remotas van directamente al servicio que configuras, sin un relé en la nube de Lexora
+- Relé opcional: la conexión Android puede usar el relé oficial experimental con una cuenta de Lexora Cloud; consulta [App Android y relé](#android-relay)
+- Copias de seguridad: opcionales, en un archivo local o en un almacenamiento WebDAV o compatible con S3 que configures; las credenciales solo se incluyen si activas esa opción y defines una contraseña de al menos ocho caracteres
+- Permisos: la [guía de permisos](https://uselexora.app/en/guide/permissions) dice que el acceso completo ejecuta comandos como tu usuario sin el sandbox de comandos, que no se garantiza que lo eliminado vaya a la papelera, y que las automatizaciones en segundo plano que necesitan aprobación fallan en
+- Políticas: el 23 de diciembre de 2026, PromptQuorum no encontró en el sitio, el README o la nota de licencia una política de privacidad, unas condiciones, un nombre de empresa, una dirección o un país; el README indica una dirección de Gmail y GitHub Issues como contacto
+- Si una decisión legal, de cumplimiento o de residencia de datos depende de quién es responsable de Lexora, PromptQuorum no pudo establecer una empresa ni una jurisdicción a partir de las páginas leídas — consulta al proyecto en sus [GitHub Issues](https://github.com/useLexora/Lexora/issues) antes de
+- Que Lexora encaje depende de si quieres un agente que ejecute tareas de varios pasos en tu propia máquina y de si aceptas un proyecto sin empresa indicada ni política de privacidad, con un ritmo de versiones rápido.
+- Quieres un agente que resuelva pasos de escritura, investigación o construcción en tu equipo, no solo una ventana de chat
+- Quieres elegir entre un servicio de modelo en línea y un modelo que ejecute un plugin de modelo local
+- Quieres código fuente AGPL-3.0-only e instaladores que no requieren una cuenta de Lexora
+- Quieres iniciar o seguir una tarea desde un teléfono Android mientras el escritorio hace el trabajo
+- Ya usas herramientas MCP, Skills o plugins y quieres un agente que pueda aprovecharlos
+- Necesitas una empresa indicada, una dirección o una política de privacidad; PromptQuorum no encontró ninguna
+- Necesitas que cada función funcione sin conexión; según el sitio, las descargas, las herramientas web, el MCP remoto y las copias de seguridad pueden usar la red
+- Esperas acceso a modelos incluido; según el sitio, Lexora no incluye créditos de modelo remoto
+- Necesitas un cliente para Mac con Intel o iPhone; la versión lista solo Apple Silicon y Android, y las notas de la versión 0.23.0 dicen que por ahora solo se admite Android
+- Necesitas una herramienta estable y de cambios lentos; la versión sigue en 0.x y GitHub lista siete versiones en menos de cuatro semanas
+- Lexora es uno de varios agentes de IA personales de código abierto diseñados para actuar sobre tareas en lugar de solo responder mensajes de chat. Así se sitúa frente a otras opciones de este campo — consulta el [directorio de IA local](/es/directory) para ver el catálogo completo.
+- **[Leon AI](https://github.com/leon-ai/leon)** — un framework de asistente personal de código abierto con licencia MIT para Windows, macOS y Linux, construido en torno a un sistema modular de habilidades; más cercano a un framework de asistente para desarrolladores que al agente de Lexora, centrado 
+- **[Odysseus](https://odysseus.chat)** — un espacio de trabajo de IA autoalojado y orientado a lo local, con licencia AGPL-3.0, para chat, agentes, investigación y documentos en Windows, macOS y Linux; un espacio todo en uno más amplio, frente al enfoque de Lexora en la ejecución de tareas. Consulta 
+- **[Skales](https://skales.app)** — un agente de IA para escritorio y teléfono con licencia propietaria que resuelve objetivos, programación, voz y tareas de navegador con tu propia clave de proveedor, un modelo de prueba gratuito o modelos en tu equipo. La app Android de Lexora, en cambio, es un cli
+- Esta no es una lista exhaustiva de agentes de IA personales de código abierto — consulta el [directorio de IA local](/es/directory) para ver el catálogo completo y actualizado con regularidad, incluida la ficha propia de Lexora.
+- Según su sitio web, una app de chat normal responde con texto, mientras que Lexora resuelve una tarea por pasos en tu propia máquina y recurre a una herramienta MCP, un Skill o un plugin cuando la tarea lo pide. PromptQuorum no lo probó.
+- Según el sitio web, no hace falta una cuenta de Lexora y Lexora no incluye créditos de modelo; el 23 de diciembre de 2026, PromptQuorum no encontró una página de precios ni una suscripción. El servicio de modelo que conectes factura con sus propias condiciones, y un plugin de modelo local usa tu pro
+- Según la [guía de modelos](https://uselexora.app/en/guide/settings-and-models), puedes añadir un servicio Built-in con clave de API o cuenta OAuth, una Custom API con un protocolo compatible o un plugin de modelo local. El texto de la guía no nombra proveedores y, según el sitio, un avatar con el no
+- AGPL-3.0-only, según el [archivo LICENSE](https://github.com/useLexora/Lexora/blob/master/LICENSE) y el pie del sitio. La [nota de licencia](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) explica el uso comercial y cuándo se necesita permiso por escrito.
+- Descarga el paquete de tu sistema desde [GitHub Releases](https://github.com/useLexora/Lexora/releases): un `.exe` o un `.zip` portátil en Windows, un `.dmg` en los Mac con Apple Silicon (la guía pide un comando de Terminal antes del primer arranque), o un `.deb`, `.rpm` o `.pkg.tar.zst` en Linux.
+- ¿Lexora tiene una app Android?
+- Según las notas de versión, sí: `Lexora-Android-0.5.1.apk` está adjunto a la versión 0.27.1. Es un cliente remoto — las tareas siguen ejecutándose en tu equipo — y PromptQuorum no encontró una ficha de tienda en las fuentes leídas. PromptQuorum no la probó.
+- ¿Lexora envía mis datos a un servidor?
+- Según el sitio web, las tareas y los ajustes se quedan en tu equipo, y las solicitudes a modelos remotos van directamente al servicio que configuras, sin un relé en la nube de Lexora. Los modelos en línea, las herramientas web, el MCP remoto y las copias de seguridad envían los datos necesarios a es
+- ¿Puede Lexora borrar mis archivos?
+- La [guía de permisos](https://uselexora.app/en/guide/permissions) dice que el acceso de escritura incluye borrar, que la aprobación inteligente no confirma cada borrado y que no se garantiza que lo borrado vaya a la papelera. La guía recomienda empezar con aprobación manual para herramientas o direc
+- ¿Puede Lexora ejecutar tareas programadas?
+- Sí, según la [guía de automatizaciones](https://uselexora.app/en/guide/automations): programaciones diarias, semanales, mensuales, anuales, por intervalo o únicas, y cada ejecución crea una tarea aparte. Según el sitio, las tareas no se ejecutan a la hora prevista si cierras Lexora por completo, apa
+- ¿Es el mismo Lexora que otros productos con ese nombre?
+- No. Varios proyectos sin relación usan el nombre Lexora; SkillsLLM, por ejemplo, lista un repositorio distinto de otro autor. Esta reseña trata el agente de IA de escritorio de [uselexora.app](https://uselexora.app/en/) y [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora); PromptQuor
+- https://uselexora.app/en/
+- Lexora (sitio web en inglés)
+- Página de inicio oficial, leída el 23 de diciembre de 2026: funciones, plataformas, afirmaciones sobre cuenta y créditos de modelo, notas sobre datos y permisos.
+- https://uselexora.app/en/guide/quick-start
+- Paquetes por plataforma, comandos de Fedora y macOS, verificación de sumas de comprobación y pasos para conectar un modelo.
+- https://uselexora.app/en/guide/settings-and-models
+- Guía de conexión de modelos de Lexora
+- Servicios Built-in, campos de la Custom API y elección de modelo para tareas y compañeros.
+- https://uselexora.app/en/guide/local-models
+- Describe la vía de los plugins de modelos locales, los límites por plataforma y las API compatibles externas.
+- https://uselexora.app/en/guide/data-and-backup
+- Qué se queda en el equipo, qué reciben los servicios en línea, almacenamiento de credenciales y opciones de copia de seguridad.
+- https://uselexora.app/en/guide/permissions
+- Guía de permisos de ejecución de Lexora
+- Modos de permisos, estado del sandbox, acceso a directorios y riesgos de borrado.
+- https://uselexora.app/en/guide/automations
+- Guía de automatizaciones de Lexora
+- Tareas programadas, frecuencias e historial de ejecuciones.
+- https://uselexora.app/en/guide/skills-and-mcp
+- Describe las conexiones de servidores MCP, el sistema de Skills y el sistema de plugins independiente.
+- Repositorio del código fuente: README, descripción, número de estrellas y nota de licencia.
+- https://github.com/useLexora/Lexora/blob/master/LICENSING.md
+- Nota de Lexora sobre uso comercial y licencia
+- Explica las obligaciones de la AGPL-3.0-only en el uso comercial y el permiso por escrito para una distribución cerrada.
+- Instaladores por plataforma, APK de Android, sumas de comprobación y notas de versión, incluidas las funciones de relé y móvil.
+- https://skillsllm.com/skill/lexora
+- Ficha de SkillsLLM llamada Lexora
+- Ficha de un repositorio distinto llamado Lexora, de otro autor, citada por la coincidencia de nombre.
+- [Directorio de IA local](/es/directory) — el catálogo completo de herramientas de IA local al que pertenece este artículo, incluida la ficha de Lexora junto a los demás agentes de IA personales tratados arriba.
+- [Reseña de Leon AI](/es/power-local-llm/leon-ai-review) — un framework de asistente personal de código abierto con licencia MIT.
+- [Reseña de Odysseus](/es/power-local-llm/odysseus-review) — un espacio de trabajo de IA autoalojado y orientado a lo local, con licencia AGPL-3.0.
+- [Reseña de Skales](/es/power-local-llm/skales-review) — un agente de IA para escritorio y teléfono con licencia propietaria.
+- Pessoas que procuram um agente de IA de desktop de código aberto que converse e execute tarefas no próprio computador, e quem compara agentes de IA pessoais de código aberto
+- Resenha do Lexora: agente de IA de desktop de código aberto
+- Resenha do Lexora: agente de IA de desktop open source
+- O Lexora ([uselexora.app](https://uselexora.app/en/), código-fonte em [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)) é um agente de IA de desktop de código aberto para Windows, macOS e Linux, com um app Android que se conecta ao app de desktop. Segundo o site, ele conversa como 
+- Resenha do Lexora conforme site, README e notas de versão: agente de IA de desktop (AGPL-3.0-only), cliente Android, modelos locais. Não testado.
+- agente de IA de desktop de código aberto
+- **Segundo o site e o GitHub (lidos em 23 de dezembro de 2026), o Lexora é um agente de IA de desktop AGPL-3.0-only para Windows, macOS e Linux, com cliente Android.** Executa tarefas no seu computador com o modelo que você escolher. A PromptQuorum não o testou.
+- O que é o Lexora e quanto custa?
+- Segundo o site, o Lexora é um agente de IA de desktop que assume tarefas de várias etapas no computador em que roda. A PromptQuorum não encontrou uma página de preços, uma assinatura ou uma compra dentro do app; o serviço de modelo que você conectar cobra à parte, com as próprias condições.
+- Licença: AGPL-3.0-only, segundo o rodapé do site e o GitHub; mantido pela organização do GitHub "useLexora"
+- Versão mais recente: 0.27.1 (23 de dezembro de 2026), segundo o GitHub Releases; o repositório mostra ${ST.pt('lexora')} estrelas
+- Instaladores: .exe do Windows ou .zip portátil, .dmg do macOS (Apple Silicon, macOS 15+), .deb, .rpm ou .pkg.tar.zst no Linux, e um .apk do Android
+- Modelos: um serviço adicionado em Custom API ou Built-in, ou um plugin de modelo local; os guias não citam nenhum provedor de modelos
+- Privacidade: a PromptQuorum não encontrou uma política de privacidade; segundo o guia de dados, tarefas e configurações ficam no seu computador
+- Lexora x outros agentes de IA pessoais
+- Segundo o site, o Lexora é um agente de IA de desktop sob AGPL-3.0-only que executa tarefas de várias etapas no seu próprio computador, em vez de apenas responder mensagens de chat.
+- Você passa uma tarefa ao Lexora — escrever algo, pesquisar um tema, construir um projeto pequeno — e, segundo os guias, ele a executa na sua máquina e chama ferramentas conectadas (servidores MCP, Skills, plugins) quando necessário. Você escolhe qual modelo responde: um serviço que você configura ou
+- Funciona no Windows, macOS (Apple Silicon, macOS 15+) e Linux com pacotes do [GitHub Releases](https://github.com/useLexora/Lexora/releases); segundo as notas de versão, um app Android se conecta ao app de desktop
+- Pode ser ampliado com conexões MCP, Skills e plugins, segundo o [guia de Skills e MCP](https://uselexora.app/en/guide/skills-and-mcp)
+- Quatro modos de permissão — somente leitura, aprovação manual, aprovação inteligente e acesso total; segundo o [guia de permissões](https://uselexora.app/en/guide/permissions), o acesso total executa comandos sem o sandbox de comandos
+- Segundo o site, as solicitações a um modelo remoto vão direto ao serviço que você configura, sem relay na nuvem do Lexora; o relay oficial opcional e experimental da conexão Android é um recurso à parte
+- Em 23 de dezembro de 2026, a PromptQuorum não encontrou nome de empresa, endereço, país ou política de privacidade no site, no README ou na nota de licença
+- O GitHub mostra ${ST.pt('lexora')} estrelas e 0.27.1 como versão mais recente (23 de dezembro de 2026); os números de versão continuam abaixo de 1.0
+- A [descrição do repositório no GitHub](https://github.com/useLexora/Lexora) descreve o Lexora como um agente de desktop "self-evolved, sovereign" voltado à ação real, e não como um invólucro de modelo nem um copiloto de código. A [introdução do guia](https://uselexora.app/en/guide/what-is-lexora) o 
+- Função principal: segundo o [site em inglês](https://uselexora.app/en/), um companheiro de IA para escrever, pesquisar e criar no seu próprio computador, com o chat ao lado de arquivos, pré-visualizações e resultados de ferramentas
+- Acesso a modelos: segundo o [guia de modelos](https://uselexora.app/en/guide/settings-and-models), um serviço Built-in (chave de API ou conta OAuth), uma Custom API ou um plugin de modelo local; o texto do guia não lista nomes de provedores
+- Extensibilidade: um cliente MCP, Skills e um sistema de plugins, segundo o [guia de Skills e MCP](https://uselexora.app/en/guide/skills-and-mcp)
+- Ritmo de versões: o GitHub Releases lista sete versões de 27 de novembro a 23 de dezembro de 2026 (de 0.23.0 a 0.27.1), então detalhes de uma versão específica podem ficar desatualizados rápido
+- Licença: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE), com código-fonte em [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)
+- Mantenedor: a organização do GitHub "useLexora"; as notas de versão creditam colaboradores pelo nome de usuário do GitHub, e a PromptQuorum não encontrou nome de empresa, endereço ou país
+- Nome: outros projetos sem relação também se chamam Lexora; o [SkillsLLM](https://skillsllm.com/skill/lexora), por exemplo, lista um repositório separado com esse nome, de outro autor. Os links oficiais são [uselexora.app](https://uselexora.app/en/) e [github.com/useLexora/Lexora](https://github.com/
+- Segundo o site, não é preciso conta no Lexora para usá-lo e ele não inclui créditos de modelo; o relay opcional da conexão Android usa uma conta do Lexora Cloud — veja [App Android e relay](#android-relay) e [Lexora: preço, licença e privacidade](#lexora-pricing-license).
+- Segundo o [site em inglês](https://uselexora.app/en/), os [guias](https://uselexora.app/en/guide/what-is-lexora) e o [README](https://github.com/useLexora/Lexora), lidos em 23 de dezembro de 2026, o conjunto de recursos gira em torno de transformar um objetivo em etapas que o agente executa na sua m
+- **Execução de tarefas** — executa tarefas de escrita, pesquisa e construção de projetos; segundo o [guia de tarefas](https://uselexora.app/en/guide/ai-chat), ele pode fazer perguntas de esclarecimento e aceitar instruções adicionais durante a execução
+- **Plugins de modelos locais** — cuidam da descoberta, do download, da preparação e do gerenciamento do ambiente de execução de modelos que rodam no seu dispositivo, segundo o [guia de modelos locais](https://uselexora.app/en/guide/local-models); o guia diz que instalar um plugin não baixa um modelo
+- **Modelos online** — um serviço Built-in, ou uma Custom API com protocolo, URL base e autenticação, em Settings → Model services; o guia diz que uma assinatura de chat não inclui necessariamente créditos de API
+- **Voz** — entrada de voz e respostas lidas em voz alta, com um serviço de transcrição ou de leitura que você escolhe, segundo o [guia de voz](https://uselexora.app/en/guide/speech) e as notas da versão 0.18.0
+- **Companheiros e equipe de NPCs** — o site lista um companheiro padrão e avatares com os nomes DeepSeek, Claude e ChatGPT, e diz que um avatar não conecta automaticamente o serviço de modelo que nomeia; ajudantes NPC (Explorer, Researcher, Executor, Reviewer) assumem subtarefas delegadas
+- **Modos de permissão** — somente leitura, aprovação manual, aprovação inteligente ou acesso total, escolhidos por tarefa, segundo o [guia de permissões](https://uselexora.app/en/guide/permissions)
+- **MCP, Skills e plugins** — servidores MCP se conectam como comando local (Stdio) ou como serviço HTTP remoto; Skills são métodos de trabalho instalados de uma pasta local ou de um repositório público do GitHub e usados com `/skills`; plugins adicionam páginas, painéis, temas e ferramentas, e o READ
+- **Tarefas agendadas** — segundo o [guia de automações](https://uselexora.app/en/guide/automations), cada execução cria uma tarefa separada; segundo o site, as tarefas não rodam no horário se você fechar o Lexora por completo, desligar o computador ou colocá-lo em suspensão
+- **Espaços de trabalho** — as notas de versão de 0.24.0 a 0.27.1 descrevem um terminal integrado, um navegador integrado, ramificações de tarefas em paralelo e espaços de trabalho WSL 2 e SSH
+- **Backups** — backups opcionais em um arquivo local ou em um armazenamento WebDAV ou compatível com S3 que você configura, segundo o [guia de dados](https://uselexora.app/en/guide/data-and-backup)
+- Segundo o site, a inferência local não torna toda ação offline: downloads de modelos, ferramentas web, MCP remoto e backups podem usar a rede, e as conversas e o contexto lido pelas ferramentas são enviados ao modelo remoto que você escolher.
+- **Segundo as notas de versão, o app Android é um controle remoto para tarefas que rodam no seu desktop, não um agente independente.** As [notas da versão 0.23.0](https://github.com/useLexora/Lexora/releases/tag/v0.23.0) (27 de novembro de 2026) dizem que as tarefas continuam rodando no seu computado
+- Download: `Lexora-Android-0.5.1.apk` está anexado à versão 0.27.1 no [GitHub Releases](https://github.com/useLexora/Lexora/releases); o guia de início rápido e o README não mencionavam o Android, e a PromptQuorum não encontrou uma página de loja entre as fontes lidas
+- Pareamento: segundo as notas da versão 0.27.0, abra Connections → Mobile devices no desktop e escaneie o código QR, ou pareie com um PIN de oito dígitos
+- Conexão direta: por rede local ou Tailscale, segundo as notas da versão 0.23.0; segundo as notas da versão 0.27.0, as conexões diretas funcionam sem fazer login
+- Relay oficial (experimental): segundo as notas da versão 0.27.0 (22 de dezembro de 2026), o desktop e o Android entram na mesma conta do Lexora Cloud; as notas dizem que ele só encaminha tráfego criptografado, de modo que o servidor relay não consegue ler suas conversas
+- Código do relay: o repositório o contém em apps/relay; o README dele o chama de experimental e diz que encaminha tráfego criptografado quando o desktop e o Android não conseguem se conectar diretamente, sem descrever o esquema de criptografia
+- A PromptQuorum não testou o app Android nem o relay e não auditou a criptografia
+- Segundo o site, o app de desktop não exige conta no Lexora; a conta do Lexora Cloud citada nas notas de versão vale para o relay opcional. Em 23 de dezembro de 2026, a PromptQuorum não encontrou uma política de privacidade nem termos para o Lexora Cloud.
+- **O Windows usa um instalador ou um zip portátil; macOS e Fedora precisam de um comando no Terminal cada um, segundo o guia de início rápido.** Os links vêm do [guia de início rápido](https://uselexora.app/en/guide/quick-start) e do [GitHub Releases](https://github.com/useLexora/Lexora/releases), li
+- Instalador `.exe` ou `.zip` portátil (x64/ARM64)
+- `.dmg`; um comando no Terminal após instalar (veja a nota)
+- Pacote `.deb` (x64/ARM64)
+- `.rpm`; `sudo dnf install ./<arquivo>.rpm`
+- Pacote `.pkg.tar.zst` (x64/ARM64)
+- `.apk`, cliente remoto do app de desktop
+- [GitHub Releases](https://github.com/useLexora/Lexora/releases)
+- [uselexora.app](https://uselexora.app/en/)
+- A versão mais recente é a **0.27.1** (23 de dezembro de 2026), com Android 0.5.1, segundo o [GitHub Releases](https://github.com/useLexora/Lexora/releases), lido em 23 de dezembro de 2026. No macOS, o build tem assinatura ad hoc e não é notarizado, por isso o guia pede para executar uma vez `xattr -
+- Segundo o site, não é preciso conta no Lexora e ele não inclui créditos de modelo remoto; o provedor do serviço de modelo que você conectar define as próprias condições e tarifas. Um plugin de modelo local roda no seu próprio hardware.
+- Licença: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE), segundo o rodapé do site e o repositório do GitHub
+- Uso comercial: a [nota de licença](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) diz que cobrar por personalização, implantação, manutenção, cópias do software ou acesso hospedado é permitido, e que distribuir uma obra derivada sob condições fechadas exige permissão prévia por escrit
+- Preço: em 23 de dezembro de 2026, a PromptQuorum não encontrou uma página de preços, uma assinatura ou uma compra dentro do app no site nem no README
+- Local dos dados: segundo o [guia de dados](https://uselexora.app/en/guide/data-and-backup), tarefas, conversas, companheiros e configurações ficam no diretório de dados do Lexora; chaves de API e logins são salvos com a criptografia do sistema operacional, enquanto cabeçalhos personalizados, conteúd
+- Uso da rede: segundo o mesmo guia, modelos online, leitura de imagens, serviços de voz e OCR, e chamadas MCP, web e de plugins enviam os dados necessários ao serviço correspondente; "local primeiro" não significa que toda operação seja offline
+- Solicitações de modelo: segundo o site, as solicitações remotas vão direto ao serviço que você configura, sem relay na nuvem do Lexora
+- Relay opcional: a conexão Android pode usar o relay oficial experimental com uma conta do Lexora Cloud; veja [App Android e relay](#android-relay)
+- Backups: opcionais, em um arquivo local ou em um armazenamento WebDAV ou compatível com S3 que você configura; as credenciais só entram se você ativar essa opção e definir uma senha de pelo menos oito caracteres
+- Permissões: o [guia de permissões](https://uselexora.app/en/guide/permissions) diz que o acesso total executa comandos como o seu usuário sem o sandbox de comandos, que não há garantia de que o item excluído vá para a lixeira, e que automações em segundo plano que exigem aprovação falham em vez de e
+- Políticas: em 23 de dezembro de 2026, a PromptQuorum não encontrou no site, no README ou na nota de licença uma política de privacidade, termos, nome de empresa, endereço ou país; o README indica um endereço do Gmail e o GitHub Issues como contatos
+- Se uma decisão jurídica, de conformidade ou de residência de dados depender de quem é responsável pelo Lexora, a PromptQuorum não conseguiu estabelecer uma empresa nem uma jurisdição a partir das páginas lidas — pergunte ao projeto pelo [GitHub Issues](https://github.com/useLexora/Lexora/issues) ant
+- Se o Lexora serve para você depende de querer um agente que execute tarefas de várias etapas na sua própria máquina e de aceitar um projeto sem empresa indicada nem política de privacidade, com ritmo de versões acelerado.
+- Você quer um agente que execute etapas de escrita, pesquisa ou construção no seu computador, e não só uma janela de chat
+- Você quer escolher entre um serviço de modelo online e um modelo executado por um plugin de modelo local
+- Você quer código-fonte AGPL-3.0-only e instaladores que não exigem conta no Lexora
+- Você quer iniciar ou acompanhar uma tarefa por um celular Android enquanto o desktop faz o trabalho
+- Você já usa ferramentas MCP, Skills ou plugins e quer um agente que possa aproveitá-los
+- Você precisa de uma empresa indicada, de um endereço ou de uma política de privacidade; a PromptQuorum não encontrou nenhum desses itens
+- Você precisa que todos os recursos funcionem offline; segundo o site, downloads, ferramentas web, MCP remoto e backups podem usar a rede
+- Você espera acesso a modelos incluído; segundo o site, o Lexora não inclui créditos de modelo remoto
+- Você precisa de um cliente para Mac com Intel ou iPhone; a versão lista apenas Apple Silicon e Android, e as notas da versão 0.23.0 dizem que por enquanto só o Android é compatível
+- Você precisa de uma ferramenta estável e de mudanças lentas; a versão ainda é 0.x e o GitHub lista sete versões em menos de quatro semanas
+- Lexora x outros agentes de IA pessoais
+- O Lexora é um de vários agentes de IA pessoais de código aberto criados para agir sobre tarefas em vez de apenas responder mensagens de chat. Veja como ele se posiciona diante de outras opções desse campo — consulte o [diretório de IA local](/pt/directory) para o catálogo completo.
+- **[Leon AI](https://github.com/leon-ai/leon)** — um framework de assistente pessoal de código aberto sob licença MIT para Windows, macOS e Linux, construído em torno de um sistema modular de habilidades; mais próximo de um framework de assistente para desenvolvedores do que do agente do Lexora, foca
+- **[Odysseus](https://odysseus.chat)** — um espaço de trabalho de IA auto-hospedado e voltado ao local, sob AGPL-3.0, para chat, agentes, pesquisa e documentos no Windows, macOS e Linux; um espaço tudo-em-um mais amplo, em vez do foco do Lexora na execução de tarefas. Veja a [resenha do Odysseus](/pt
+- **[Skales](https://skales.app)** — um agente de IA para desktop e celular sob licença proprietária que executa objetivos, programação, voz e tarefas de navegador com a sua própria chave de provedor, um modelo de teste gratuito ou modelos na sua máquina. O app Android do Lexora, em comparação, é um c
+- Esta não é uma lista exaustiva de agentes de IA pessoais de código aberto — consulte o [diretório de IA local](/pt/directory) para o catálogo completo e atualizado com regularidade, incluindo a ficha própria do Lexora.
+- Segundo o site, um app de chat comum responde em texto, enquanto o Lexora executa uma tarefa em etapas na sua própria máquina e recorre a uma ferramenta MCP, um Skill ou um plugin quando a tarefa pede. A PromptQuorum não testou isso.
+- Segundo o site, não é preciso conta no Lexora e ele não inclui créditos de modelo; em 23 de dezembro de 2026, a PromptQuorum não encontrou uma página de preços nem uma assinatura. O serviço de modelo que você conectar cobra conforme as próprias condições, e um plugin de modelo local usa o seu própri
+- Segundo o [guia de modelos](https://uselexora.app/en/guide/settings-and-models), você pode adicionar um serviço Built-in com chave de API ou conta OAuth, uma Custom API com protocolo compatível ou um plugin de modelo local. O texto do guia não cita provedores e, segundo o site, um avatar com o nome 
+- AGPL-3.0-only, segundo o [arquivo LICENSE](https://github.com/useLexora/Lexora/blob/master/LICENSE) e o rodapé do site. A [nota de licença](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) explica o uso comercial e quando é preciso permissão por escrito.
+- Baixe o pacote do seu sistema no [GitHub Releases](https://github.com/useLexora/Lexora/releases): um `.exe` ou um `.zip` portátil no Windows, um `.dmg` nos Macs com Apple Silicon (o guia pede um comando no Terminal antes da primeira abertura), ou um `.deb`, `.rpm` ou `.pkg.tar.zst` no Linux.
+- O Lexora tem um app Android?
+- Segundo as notas de versão, sim: `Lexora-Android-0.5.1.apk` está anexado à versão 0.27.1. É um cliente remoto — as tarefas continuam rodando no seu computador — e a PromptQuorum não encontrou uma página de loja entre as fontes lidas. A PromptQuorum não o testou.
+- O Lexora envia meus dados a um servidor?
+- Segundo o site, tarefas e configurações ficam no seu computador, e as solicitações a modelos remotos vão direto ao serviço que você configura, sem relay na nuvem do Lexora. Modelos online, ferramentas web, MCP remoto e backups enviam os dados necessários a esses serviços. O relay Android opcional é 
+- O Lexora pode excluir meus arquivos?
+- O [guia de permissões](https://uselexora.app/en/guide/permissions) diz que o acesso de escrita inclui excluir, que a aprovação inteligente não confirma toda exclusão e que não há garantia de que o item excluído vá para a lixeira. O guia recomenda começar com aprovação manual para ferramentas ou dire
+- O Lexora pode executar tarefas agendadas?
+- Sim, segundo o [guia de automações](https://uselexora.app/en/guide/automations): agendas diárias, semanais, mensais, anuais, por intervalo ou únicas, e cada execução cria uma tarefa separada. Segundo o site, as tarefas não rodam no horário se você fechar o Lexora por completo, desligar o computador 
+- Este é o mesmo Lexora de outros produtos com esse nome?
+- Não. Vários projetos sem relação usam o nome Lexora; o SkillsLLM, por exemplo, lista um repositório separado de outro autor. Esta resenha trata do agente de IA de desktop em [uselexora.app](https://uselexora.app/en/) e [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora); a PromptQuoru
+- https://uselexora.app/en/
+- Página inicial oficial, lida em 23 de dezembro de 2026: recursos, plataformas, afirmações sobre conta e créditos de modelo, notas sobre dados e permissões.
+- https://uselexora.app/en/guide/quick-start
+- Pacotes por plataforma, comandos do Fedora e do macOS, verificação de checksums e etapas para conectar um modelo.
+- https://uselexora.app/en/guide/settings-and-models
+- Guia de conexão de modelos do Lexora
+- Serviços Built-in, campos da Custom API e escolha de modelo para tarefas e companheiros.
+- https://uselexora.app/en/guide/local-models
+- Descreve o caminho dos plugins de modelos locais, os limites por plataforma e as APIs compatíveis externas.
+- https://uselexora.app/en/guide/data-and-backup
+- O que fica no computador, o que os serviços online recebem, armazenamento de credenciais e opções de backup.
+- https://uselexora.app/en/guide/permissions
+- Guia de permissões de execução do Lexora
+- Modos de permissão, estado do sandbox, acesso a diretórios e riscos de exclusão.
+- https://uselexora.app/en/guide/automations
+- Guia de automações do Lexora
+- Tarefas agendadas, frequências e histórico de execuções.
+- https://uselexora.app/en/guide/skills-and-mcp
+- Descreve as conexões de servidores MCP, o sistema de Skills e o sistema de plugins separado.
+- Repositório do código-fonte: README, descrição, número de estrelas e nota de licença.
+- https://github.com/useLexora/Lexora/blob/master/LICENSING.md
+- Nota do Lexora sobre uso comercial e licença
+- Explica as obrigações da AGPL-3.0-only no uso comercial e a permissão por escrito para distribuição fechada.
+- Instaladores por plataforma, APK do Android, checksums e notas de versão, incluindo os recursos de relay e mobile.
+- https://skillsllm.com/skill/lexora
+- Página do SkillsLLM chamada Lexora
+- Página de um repositório separado chamado Lexora, de outro autor, citada pela coincidência de nome.
+- [Diretório de IA local](/pt/directory) — o catálogo completo de ferramentas de IA local a que este artigo pertence, incluindo a ficha do Lexora ao lado dos outros agentes de IA pessoais tratados acima.
+- [Resenha do Leon AI](/pt/power-local-llm/leon-ai-review) — um framework de assistente pessoal de código aberto sob licença MIT.
+- [Resenha do Odysseus](/pt/power-local-llm/odysseus-review) — um espaço de trabalho de IA auto-hospedado e voltado ao local, sob AGPL-3.0.
+- [Resenha do Skales](/pt/power-local-llm/skales-review) — um agente de IA para desktop e celular sob licença proprietária.
+- الأشخاص الذين يريدون وكيل ذكاء اصطناعي مكتبيًا مفتوح المصدر يتحدث معهم وينفذ مهامًا على حاسوبهم الخاص، وأي شخص يقارن بين وكلاء الذكاء الاصطناعي الشخصيين مفتوحي المصدر
+- مراجعة Lexora: وكيل ذكاء اصطناعي مكتبي مفتوح المصدر
+- Lexora (الموقع [uselexora.app](https://uselexora.app/en/)، والكود المصدري على [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)) هو وكيل ذكاء اصطناعي مكتبي مفتوح المصدر لأنظمة Windows و macOS و Linux، مع تطبيق Android يتصل بتطبيق سطح المكتب. وفقًا لموقعه، يتحدث مثل مساعد عادي وينفذ 
+- مراجعة Lexora وفق موقعه وREADME وملاحظات الإصدارات: وكيل ذكاء اصطناعي مكتبي (AGPL-3.0-only)، عميل Android، نماذج خاصة أو محلية، ومرحّل اختياري.
+- وكيل الذكاء الاصطناعي Lexora
+- **وفقًا لموقعه وصفحته على GitHub (قُرئا في 23 ديسمبر 2026)، Lexora وكيل ذكاء اصطناعي مكتبي بترخيص AGPL-3.0-only لأنظمة Windows و macOS و Linux، مع عميل Android.** ينفذ المهام على حاسوبك باستخدام خدمة نموذج تضبطها أو إضافة نموذج محلي. لم تختبره PromptQuorum.
+- ما هو Lexora وكم تبلغ تكلفته؟
+- وفقًا لموقعه، Lexora وكيل ذكاء اصطناعي مكتبي يتولى مهامًا متعددة الخطوات على الحاسوب الذي يعمل عليه. لم تجد PromptQuorum صفحة أسعار أو اشتراكًا أو عملية شراء داخل التطبيق؛ وتحاسبك خدمة النموذج التي تربطها بشكل منفصل وفق شروطها.
+- الترخيص: AGPL-3.0-only وفق تذييل الموقع وGitHub؛ وتتولى صيانته منظمة GitHub باسم "useLexora"
+- أحدث إصدار: 0.27.1 (23 ديسمبر 2026) وفق GitHub Releases؛ ويعرض المستودع ${ST.ar('lexora')} نجمة
+- المُثبِّتات: ملف .exe أو .zip محمول لنظام Windows، وملف .dmg لنظام macOS (Apple Silicon وmacOS 15+)، وملفات .deb أو .rpm أو .pkg.tar.zst لنظام Linux، وملف .apk لنظام Android
+- النماذج: خدمة تضيفها عبر Custom API أو Built-in، أو إضافة نموذج محلي؛ ولا تذكر الأدلة أي مزوّد نماذج
+- الخصوصية: لم تجد PromptQuorum سياسة خصوصية؛ ووفق دليل البيانات تبقى المهام والإعدادات على حاسوبك
+- Lexora: السعر والترخيص والخصوصية
+- وفقًا لموقعه، Lexora وكيل ذكاء اصطناعي مكتبي بترخيص AGPL-3.0-only ينجز مهامًا متعددة الخطوات على حاسوبك بدلًا من الاكتفاء بالرد على رسائل الدردشة.
+- تسند إلى Lexora مهمة — كتابة شيء ما، أو البحث في موضوع، أو بناء مشروع صغير — ووفق أدلته ينجزها على جهازك مستدعيًا أدوات مرتبطة (خوادم MCP وSkills والإضافات) عند الحاجة. وأنت تختار النموذج الذي يجيب: خدمة تضبطها أو نموذجًا تشغّله إضافة نموذج محلي. ويذكر الموقع أنه لا حاجة إلى حساب Lexora وأن Lexora ل
+- يعمل على Windows وmacOS (Apple Silicon وmacOS 15+) وLinux بحزم من [GitHub Releases](https://github.com/useLexora/Lexora/releases)؛ ووفق ملاحظات الإصدارات يتصل تطبيق Android بتطبيق سطح المكتب
+- يمكن توسيعه عبر اتصالات MCP وSkills والإضافات، وفق [دليل Skills وMCP](https://uselexora.app/en/guide/skills-and-mcp)
+- أربعة أوضاع للأذونات — القراءة فقط، والموافقة اليدوية، والموافقة الذكية، والوصول الكامل؛ ووفق [دليل الأذونات](https://uselexora.app/en/guide/permissions) ينفذ الوصول الكامل الأوامر دون صندوق الرمل الخاص بالأوامر
+- يذكر الموقع أن طلبات النماذج البعيدة تذهب مباشرة إلى الخدمة التي تضبطها، دون مرحّل سحابي من Lexora؛ أما المرحّل الرسمي الاختياري والتجريبي لاتصال Android فميزة منفصلة
+- في 23 ديسمبر 2026 لم تجد PromptQuorum اسم شركة أو عنوانًا أو بلدًا أو سياسة خصوصية في الموقع أو README أو ملاحظة الترخيص
+- يعرض GitHub ${ST.ar('lexora')} نجمة والإصدار 0.27.1 بوصفه الأحدث (23 ديسمبر 2026)؛ وأرقام الإصدارات ما زالت دون 1.0
+- يصف [وصف مستودع GitHub](https://github.com/useLexora/Lexora) برنامج Lexora بأنه وكيل لسطح المكتب "self-evolved, sovereign" موجه للعمل الفعلي لا مجرد غلاف للنماذج أو مساعد برمجة. ويقدمه [مدخل الدليل](https://uselexora.app/en/guide/what-is-lexora) بوصفه وكيل ذكاء اصطناعي شخصيًا لسطح المكتب: تذكر هدفًا
+- الوظيفة الأساسية: وفق [الموقع الإنجليزي](https://uselexora.app/en/)، رفيق ذكاء اصطناعي للكتابة والبحث والمشاريع الإبداعية على حاسوبك، مع عرض الدردشة بجانب الملفات والمعاينات ونتائج الأدوات
+- الوصول إلى النماذج: وفق [دليل النماذج](https://uselexora.app/en/guide/settings-and-models)، خدمة Built-in (مفتاح API أو حساب OAuth) أو Custom API أو إضافة نموذج محلي؛ ولا يسرد نص الدليل أسماء مزوّدين
+- قابلية التوسعة: عميل MCP وSkills ونظام إضافات، وفق [دليل Skills وMCP](https://uselexora.app/en/guide/skills-and-mcp)
+- وتيرة الإصدارات: يسرد GitHub Releases سبعة إصدارات من 27 نوفمبر إلى 23 ديسمبر 2026 (من 0.23.0 إلى 0.27.1)، فقد تتقادم التفاصيل الخاصة بإصدار بعينه بسرعة
+- الترخيص: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE)، والكود المصدري على [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)
+- الجهة المشرفة: منظمة GitHub باسم "useLexora"؛ وتنسب ملاحظات الإصدارات التعديلات إلى مساهمين بأسماء مستخدمي GitHub، ولم تجد PromptQuorum اسم شركة أو عنوانًا أو بلدًا
+- الاسم: تحمل مشاريع أخرى لا صلة لها اسم Lexora أيضًا؛ فمثلًا يسرد [SkillsLLM](https://skillsllm.com/skill/lexora) مستودعًا منفصلًا بهذا الاسم لمطوّر آخر. الرابطان الرسميان هما [uselexora.app](https://uselexora.app/en/) وgithub.com/useLexora/Lexora المدرج صفحةً رئيسية للمستودع
+- يذكر الموقع أنه لا حاجة إلى حساب Lexora لتشغيله وأنه لا يتضمن رصيد نماذج؛ أما المرحّل الاختياري لاتصال Android فيستخدم حساب Lexora Cloud — راجع [تطبيق Android والمرحّل](#android-relay) و[Lexora: السعر والترخيص والخصوصية](#lexora-pricing-license).
+- وفق [الموقع الإنجليزي](https://uselexora.app/en/) و[الأدلة](https://uselexora.app/en/guide/what-is-lexora) وملف [README](https://github.com/useLexora/Lexora)، وقد قُرئت في 23 ديسمبر 2026، تدور مجموعة الميزات حول تحويل الهدف إلى خطوات ينفذها الوكيل على جهازك، إضافة إلى التكاملات التي تتيح له الوصول إ
+- **تنفيذ المهام** — ينجز مهام الكتابة والبحث وبناء المشاريع؛ ووفق [دليل المهام](https://uselexora.app/en/guide/ai-chat) يمكنه طرح أسئلة توضيحية وقبول تعليمات إضافية أثناء التشغيل
+- **إضافات النماذج المحلية** — تتولى الاكتشاف والتنزيل والتحضير وإدارة بيئة التشغيل للنماذج التي تعمل على جهازك، وفق [دليل النماذج المحلية](https://uselexora.app/en/guide/local-models)؛ ويقول الدليل إن تثبيت إضافة لا ينزّل نموذجًا
+- **النماذج عبر الإنترنت** — خدمة Built-in أو Custom API ببروتوكول وعنوان أساسي ومصادقة ضمن Settings → Model services؛ ويقول الدليل إن اشتراك الدردشة لا يتضمن بالضرورة رصيد API
+- **الصوت** — إدخال صوتي وردود مقروءة بصوت عالٍ، بخدمة نسخ أو قراءة تختارها، وفق [دليل الصوت](https://uselexora.app/en/guide/speech) وملاحظات الإصدار 0.18.0
+- **الرفقاء وطاقم NPC** — يسرد الموقع رفيقًا افتراضيًا وصورًا رمزية بأسماء DeepSeek وClaude وChatGPT، ويقول إن الصورة الرمزية لا تربط خدمة النموذج المسماة تلقائيًا؛ ويتولى مساعدو NPC (Explorer وResearcher وExecutor وReviewer) مهامَّ فرعية مفوّضة
+- **أوضاع الأذونات** — القراءة فقط أو الموافقة اليدوية أو الموافقة الذكية أو الوصول الكامل، تُختار لكل مهمة، وفق [دليل الأذونات](https://uselexora.app/en/guide/permissions)
+- **MCP وSkills والإضافات** — تتصل خوادم MCP بوصفها أمرًا محليًا (Stdio) أو خدمة HTTP بعيدة؛ وSkills هي أساليب عمل تُثبَّت من مجلد محلي أو مستودع GitHub عام وتُستخدم بالأمر `/skills`؛ وتضيف الإضافات صفحات ولوحات وسمات وأدوات، ويذكر README إضافة Office للمستندات والجداول والعروض وملفات PDF
+- **المهام المجدولة** — وفق [دليل الأتمتة](https://uselexora.app/en/guide/automations) ينشئ كل تشغيل مهمة منفصلة؛ ويذكر الموقع أن المهام لا تعمل في موعدها بعد إغلاق Lexora كليًا أو إيقاف تشغيل الحاسوب أو وضعه في السكون
+- **مساحات العمل** — تصف ملاحظات الإصدارات من 0.24.0 إلى 0.27.1 طرفية مدمجة ومتصفحًا مدمجًا وفروع مهام متوازية ومساحات عمل WSL 2 وSSH
+- **النسخ الاحتياطي** — نسخ احتياطية اختيارية إلى ملف محلي أو إلى تخزين WebDAV أو متوافق مع S3 تضبطه أنت، وفق [دليل البيانات](https://uselexora.app/en/guide/data-and-backup)
+- يذكر الموقع أن الاستدلال المحلي لا يجعل كل إجراء يعمل دون اتصال: فقد تستخدم تنزيلات النماذج وأدوات الويب وMCP البعيد والنسخ الاحتياطية الشبكة، وتُرسل المحادثات والسياق الذي تقرؤه الأدوات إلى النموذج البعيد الذي تختاره.
+- **وفق ملاحظات الإصدارات، تطبيق Android جهاز تحكم عن بُعد بالمهام التي تعمل على سطح المكتب، وليس وكيلًا مستقلًا.** تقول [ملاحظات الإصدار 0.23.0](https://github.com/useLexora/Lexora/releases/tag/v0.23.0) (27 نوفمبر 2026) إن المهام ما زالت تعمل على حاسوبك، فيجب أن يكون متاحًا للوصول وأن تبقى خدمة Lexor
+- التنزيل: الملف `Lexora-Android-0.5.1.apk` مرفق بالإصدار 0.27.1 على [GitHub Releases](https://github.com/useLexora/Lexora/releases)؛ ولم يذكر دليل البدء السريع ولا README نظام Android، ولم تجد PromptQuorum صفحة متجر ضمن المصادر التي قرأتها
+- الاقتران: وفق ملاحظات الإصدار 0.27.0 افتح Connections → Mobile devices على سطح المكتب وامسح رمز QR، أو اقترن برقم PIN من ثمانية أرقام
+- الاتصال المباشر: عبر شبكة محلية أو Tailscale وفق ملاحظات الإصدار 0.23.0؛ وتقول ملاحظات الإصدار 0.27.0 إن الاتصالات المباشرة تعمل دون تسجيل دخول
+- المرحّل الرسمي (تجريبي): وفق ملاحظات الإصدار 0.27.0 (22 ديسمبر 2026) يسجّل سطح المكتب وAndroid الدخول إلى حساب Lexora Cloud نفسه؛ وتقول الملاحظات إنه يمرّر حركة مشفرة فقط، فلا يستطيع خادم المرحّل قراءة محادثاتك
+- كود المرحّل: يحتويه المستودع ضمن apps/relay؛ ويصفه README الخاص به بأنه تجريبي ويقول إنه يمرّر حركة مشفرة حين يتعذر اتصال سطح المكتب وAndroid مباشرة، دون وصف أسلوب التشفير
+- لم تختبر PromptQuorum تطبيق Android ولا المرحّل ولم تدقق التشفير
+- يذكر الموقع أن تطبيق سطح المكتب لا يتطلب حساب Lexora؛ أما حساب Lexora Cloud المذكور في ملاحظات الإصدارات فيخص المرحّل الاختياري. في 23 ديسمبر 2026 لم تجد PromptQuorum سياسة خصوصية أو شروطًا لخدمة Lexora Cloud.
+- **يستخدم Windows مُثبِّتًا أو ملف zip محمولًا؛ ويحتاج macOS وFedora إلى أمر طرفية واحد لكل منهما، وفق دليل البدء السريع.** الروابط أدناه من [دليل البدء السريع](https://uselexora.app/en/guide/quick-start) و[GitHub Releases](https://github.com/useLexora/Lexora/releases)، وقد قُرئت في 23 ديسمبر 2026.
+- مُثبِّت `.exe` أو `.zip` محمول (x64/ARM64)
+- macOS (Apple Silicon وmacOS 15+)
+- `.dmg`؛ وأمر طرفية واحد بعد التثبيت (انظر الملاحظة)
+- `.rpm`؛ و`sudo dnf install ./<file>.rpm`
+- حزمة `.pkg.tar.zst` (x64/ARM64)
+- `.apk`، عميل تحكم عن بُعد بتطبيق سطح المكتب
+- [GitHub Releases](https://github.com/useLexora/Lexora/releases)
+- [uselexora.app](https://uselexora.app/en/)
+- أحدث إصدار هو **0.27.1** (23 ديسمبر 2026) مع Android 0.5.1، وفق [GitHub Releases](https://github.com/useLexora/Lexora/releases)، وقد قُرئ في 23 ديسمبر 2026. على macOS تُوقَّع النسخة توقيعًا مؤقتًا (ad-hoc) وليست موثّقة notarized، لذا يطلب الدليل تشغيل الأمر `xattr -r -d com.apple.quarantine "/Applic
+- Lexora: السعر والترخيص والخصوصية
+- وفقًا للموقع لا حاجة إلى حساب Lexora ولا يتضمن Lexora رصيد نماذج بعيدة؛ ويحدد مزوّد خدمة النموذج التي تربطها شروطه ورسومه. وتعمل إضافة النموذج المحلي على عتادك أنت.
+- الترخيص: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE)، وفق تذييل الموقع ومستودع GitHub
+- الاستخدام التجاري: تقول [ملاحظة الترخيص](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) إن تقاضي مقابل التخصيص أو النشر أو الصيانة أو نسخ البرنامج أو الوصول المستضاف مسموح، وإن توزيع عمل مشتق بشروط مغلقة يتطلب إذنًا كتابيًا مسبقًا من المطورين
+- السعر: في 23 ديسمبر 2026 لم تجد PromptQuorum صفحة أسعار أو اشتراكًا أو عملية شراء داخل التطبيق في الموقع أو README
+- موقع البيانات: وفق [دليل البيانات](https://uselexora.app/en/guide/data-and-backup) تبقى المهام والمحادثات والرفقاء والإعدادات في مجلد بيانات Lexora؛ وتُحفظ مفاتيح API وبيانات الدخول بتشفير نظام التشغيل، بينما الترويسات المخصصة ومحتوى المهام وملفات الإضافات إعدادات عادية قد تحتوي أسرارًا كتبتها بنفسك
+- استخدام الشبكة: وفق الدليل نفسه ترسل النماذج عبر الإنترنت وقراءة الصور وخدمات الصوت وOCR واستدعاءات MCP والويب والإضافات البيانات اللازمة إلى الخدمة المعنية؛ و"المحلي أولًا" لا يعني أن كل عملية تجري دون اتصال
+- طلبات النماذج: يذكر الموقع أن الطلبات البعيدة تذهب مباشرة إلى الخدمة التي تضبطها، دون مرحّل سحابي من Lexora
+- المرحّل الاختياري: يمكن لاتصال Android استخدام المرحّل الرسمي التجريبي بحساب Lexora Cloud؛ انظر [تطبيق Android والمرحّل](#android-relay)
+- النسخ الاحتياطي: اختياري، إلى ملف محلي أو إلى تخزين WebDAV أو متوافق مع S3 تضبطه أنت؛ ولا تُضمَّن بيانات الاعتماد إلا إذا فعّلت هذا الخيار وحددت كلمة مرور من ثمانية أحرف على الأقل
+- الأذونات: يقول [دليل الأذونات](https://uselexora.app/en/guide/permissions) إن الوصول الكامل ينفذ الأوامر بصفتك مستخدمًا دون صندوق رمل للأوامر، وإن الحذف لا يُضمن أن يمر عبر سلة المحذوفات، وإن الأتمتة في الخلفية التي تحتاج موافقة تفشل بدل أن تنتظر
+- السياسات: في 23 ديسمبر 2026 لم تجد PromptQuorum في الموقع أو README أو ملاحظة الترخيص سياسة خصوصية أو شروطًا أو اسم شركة أو عنوانًا أو بلدًا؛ ويذكر README عنوان Gmail وGitHub Issues وسيلتي تواصل
+- إذا كان قرار قانوني أو متعلق بالامتثال أو بإقامة البيانات يتوقف على الجهة المسؤولة عن Lexora، فلم تتمكن PromptQuorum من تحديد شركة أو ولاية قضائية من الصفحات التي قرأتها — اسأل المشروع عبر [GitHub Issues](https://github.com/useLexora/Lexora/issues) قبل الاعتماد عليه.
+- يتوقف ملاءمة Lexora على ما إذا كنت تريد وكيلًا ينفذ مهامًا متعددة الخطوات على جهازك، وعلى قبولك مشروعًا بلا شركة مذكورة ولا سياسة خصوصية وبوتيرة إصدارات سريعة.
+- كنت تريد وكيلًا ينجز خطوات الكتابة أو البحث أو البناء على حاسوبك، لا نافذة دردشة فقط
+- كنت تريد الاختيار بين خدمة نموذج عبر الإنترنت ونموذج تشغّله إضافة نموذج محلي
+- كنت تريد كودًا مصدريًا بترخيص AGPL-3.0-only ومُثبِّتات لا تتطلب حساب Lexora
+- كنت تريد بدء مهمة أو متابعتها من هاتف Android بينما يؤدي سطح المكتب العمل
+- كنت تستخدم بالفعل أدوات MCP أو Skills أو إضافات وتريد وكيلًا يستطيع الاستفادة منها
+- انتظر أو ابحث في مكان آخر إذا
+- كنت تحتاج شركة مذكورة أو عنوانًا أو سياسة خصوصية؛ ولم تجد PromptQuorum أيًّا منها
+- كنت تحتاج أن تعمل كل ميزة دون اتصال؛ إذ يذكر الموقع أن التنزيلات وأدوات الويب وMCP البعيد والنسخ الاحتياطية قد تستخدم الشبكة
+- كنت تتوقع وصولًا مضمّنًا إلى النماذج؛ إذ يذكر الموقع أن Lexora لا يتضمن رصيد نماذج بعيدة
+- كنت تحتاج عميلًا لأجهزة Mac بمعالج Intel أو iPhone؛ فالإصدار يسرد Apple Silicon وAndroid فقط، وتقول ملاحظات الإصدار 0.23.0 إن Android وحده مدعوم حاليًا
+- كنت تحتاج أداة مستقرة بطيئة التغير؛ فالإصدار ما زال 0.x ويسرد GitHub سبعة إصدارات في أقل من أربعة أسابيع
+- Lexora واحد من عدة وكلاء ذكاء اصطناعي شخصيين مفتوحي المصدر صُمموا لتنفيذ المهام لا للرد على رسائل الدردشة فقط. وهذا موقعه بين خيارات أخرى في هذا المجال — راجع [دليل الذكاء الاصطناعي المحلي](/ar/directory) للاطلاع على الكتالوج الكامل.
+- **[Leon AI](https://github.com/leon-ai/leon)** — إطار عمل مساعد شخصي مفتوح المصدر بترخيص MIT لأنظمة Windows و macOS و Linux، مبني حول نظام مهارات معياري؛ أقرب إلى إطار عمل مساعد موجّه للمطورين من وكيل Lexora الموجّه للمهام. راجع [مراجعة Leon AI](/ar/power-local-llm/leon-ai-review).
+- **[Odysseus](https://odysseus.chat)** — مساحة عمل ذكاء اصطناعي ذاتية الاستضافة ومحلية أولًا بترخيص AGPL-3.0 للدردشة والوكلاء والبحث والمستندات على Windows و macOS و Linux؛ مساحة شاملة أوسع بدلًا من تركيز Lexora على تنفيذ المهام. راجع [مراجعة Odysseus](/ar/power-local-llm/odysseus-review).
+- **[Skales](https://skales.app)** — وكيل ذكاء اصطناعي لسطح المكتب والهاتف بترخيص احتكاري ينجز الأهداف والبرمجة والصوت ومهام المتصفح بمفتاح مزوّدك الخاص أو نموذج تجريبي مجاني أو نماذج على جهازك. أما تطبيق Android في Lexora فهو بالمقارنة عميل تحكم عن بُعد بتطبيق سطح المكتب. راجع [مراجعة Skales](/ar/pow
+- هذه ليست قائمة شاملة لوكلاء الذكاء الاصطناعي الشخصيين مفتوحي المصدر — راجع [دليل الذكاء الاصطناعي المحلي](/ar/directory) للاطلاع على الكتالوج الكامل المحدَّث بانتظام، بما يشمل سجل Lexora نفسه.
+- ما الذي يميز Lexora عن تطبيق دردشة عادي؟
+- وفقًا لموقعه يجيب تطبيق الدردشة العادي بنص، بينما ينجز Lexora المهمة على جهازك خطوة بخطوة ويستعين بأداة MCP أو Skill أو إضافة عندما تتطلب المهمة ذلك. لم تختبر PromptQuorum هذا.
+- وفقًا للموقع لا حاجة إلى حساب Lexora ولا يتضمن رصيد نماذج؛ وفي 23 ديسمبر 2026 لم تجد PromptQuorum صفحة أسعار أو اشتراكًا. وتحاسبك خدمة النموذج التي تربطها وفق شروطها، وتستخدم إضافة النموذج المحلي عتادك أنت.
+- ما نماذج الذكاء الاصطناعي التي تعمل مع Lexora؟
+- وفق [دليل النماذج](https://uselexora.app/en/guide/settings-and-models) يمكنك إضافة خدمة Built-in بمفتاح API أو حساب OAuth، أو Custom API ببروتوكول متوافق، أو إضافة نموذج محلي. ولا يذكر نص الدليل مزوّدين، ويذكر الموقع أن صورة رمزية باسم DeepSeek أو Claude أو ChatGPT لا تربط تلك الخدمة تلقائيًا.
+- ما الترخيص الذي يستخدمه Lexora؟
+- AGPL-3.0-only وفق [ملف LICENSE](https://github.com/useLexora/Lexora/blob/master/LICENSE) وتذييل الموقع. وتشرح [ملاحظة الترخيص](https://github.com/useLexora/Lexora/blob/master/LICENSING.md) الاستخدام التجاري ومتى يلزم إذن كتابي.
+- نزّل الحزمة المناسبة لنظامك من [GitHub Releases](https://github.com/useLexora/Lexora/releases): ملف `.exe` أو `.zip` محمول على Windows، وملف `.dmg` على أجهزة Mac بمعالج Apple Silicon (ويطلب الدليل أمر طرفية واحدًا قبل أول تشغيل)، أو `.deb` أو `.rpm` أو `.pkg.tar.zst` على Linux.
+- هل لدى Lexora تطبيق Android؟
+- وفق ملاحظات الإصدارات نعم: الملف `Lexora-Android-0.5.1.apk` مرفق بالإصدار 0.27.1. وهو عميل تحكم عن بُعد — فالمهام تظل تعمل على حاسوبك — ولم تجد PromptQuorum صفحة متجر ضمن المصادر التي قرأتها. ولم تختبره PromptQuorum.
+- هل يرسل Lexora بياناتي إلى خادم؟
+- يذكر الموقع أن المهام والإعدادات تبقى على حاسوبك وأن طلبات النماذج البعيدة تذهب مباشرة إلى الخدمة التي تضبطها، دون مرحّل سحابي من Lexora. وترسل النماذج عبر الإنترنت وأدوات الويب وMCP البعيد والنسخ الاحتياطية البيانات اللازمة إلى تلك الخدمات. أما مرحّل Android الاختياري فمنفصل؛ وتقول ملاحظاته إنه يمر
+- هل يستطيع Lexora حذف ملفاتي؟
+- يقول [دليل الأذونات](https://uselexora.app/en/guide/permissions) إن صلاحية الكتابة تشمل الحذف، وإن الموافقة الذكية لا تؤكد كل عملية حذف، وإن الحذف لا يُضمن أن يمر عبر سلة المحذوفات. وينصح الدليل بالبدء بالموافقة اليدوية مع الأدوات أو المجلدات غير المألوفة.
+- هل يستطيع Lexora تشغيل مهام وفق جدول؟
+- نعم، وفق [دليل الأتمتة](https://uselexora.app/en/guide/automations): جداول يومية أو أسبوعية أو شهرية أو سنوية أو بفاصل زمني أو لمرة واحدة، وينشئ كل تشغيل مهمة منفصلة. ويذكر الموقع أن المهام لا تعمل في موعدها بعد إغلاق Lexora كليًا أو إيقاف تشغيل الحاسوب أو وضعه في السكون.
+- هل هذا هو Lexora نفسه الذي تحمله منتجات أخرى بالاسم ذاته؟
+- لا. تستخدم عدة مشاريع لا صلة بينها اسم Lexora؛ فمثلًا يسرد SkillsLLM مستودعًا منفصلًا لمطوّر آخر. وتتناول هذه المراجعة وكيل الذكاء الاصطناعي المكتبي على [uselexora.app](https://uselexora.app/en/) وgithub.com/useLexora/Lexora؛ ولم تجد PromptQuorum تفسيرًا للاسم في الصفحات التي قرأتها.
+- https://uselexora.app/en/
+- Lexora (الموقع الإنجليزي)
+- الصفحة الرئيسية الرسمية، قُرئت في 23 ديسمبر 2026: الميزات والمنصات وما يُذكر عن الحساب ورصيد النماذج وملاحظات البيانات والأذونات.
+- https://uselexora.app/en/guide/quick-start
+- دليل البدء السريع لـ Lexora
+- الحزم لكل منصة وأوامر Fedora وmacOS والتحقق من المجاميع الاختبارية وخطوات ربط نموذج.
+- https://uselexora.app/en/guide/settings-and-models
+- دليل ربط النماذج في Lexora
+- خدمات Built-in وحقول Custom API واختيار النموذج للمهام والرفقاء.
+- https://uselexora.app/en/guide/local-models
+- دليل النماذج المحلية في Lexora
+- يصف مسار إضافات النماذج المحلية وحدود المنصات وواجهات API المتوافقة الخارجية.
+- https://uselexora.app/en/guide/data-and-backup
+- دليل البيانات والنسخ الاحتياطي في Lexora
+- ما يبقى على الحاسوب وما تتلقاه الخدمات عبر الإنترنت وتخزين بيانات الاعتماد وخيارات النسخ الاحتياطي.
+- https://uselexora.app/en/guide/permissions
+- دليل أذونات التنفيذ في Lexora
+- أوضاع الأذونات وحالة صندوق الرمل والوصول إلى المجلدات ومخاطر الحذف.
+- https://uselexora.app/en/guide/automations
+- المهام المجدولة وتكراراتها وسجل التشغيل.
+- https://uselexora.app/en/guide/skills-and-mcp
+- دليل Skills وMCP لـ Lexora
+- مستودع الكود المصدري: README والوصف وعدد النجوم وملاحظة الترخيص.
+- https://github.com/useLexora/Lexora/blob/master/LICENSING.md
+- ملاحظة Lexora عن الاستخدام التجاري والترخيص
+- تشرح التزامات AGPL-3.0-only في الاستخدام التجاري والإذن الكتابي للتوزيع المغلق.
+- مُثبِّتات كل منصة وملف Android APK والمجاميع الاختبارية وملاحظات الإصدارات بما فيها ميزات المرحّل والجوال.
+- https://skillsllm.com/skill/lexora
+- سجل SkillsLLM باسم Lexora
+- سجل لمستودع منفصل باسم Lexora لمطوّر آخر، يُستشهد به لتداخل الأسماء.
+- [مراجعة Leon AI](/ar/power-local-llm/leon-ai-review) — إطار عمل مساعد شخصي مفتوح المصدر بترخيص MIT.
+- [مراجعة Odysseus](/ar/power-local-llm/odysseus-review) — مساحة عمل ذكاء اصطناعي ذاتية الاستضافة ومحلية أولًا بترخيص AGPL-3.0.
+- [مراجعة Skales](/ar/power-local-llm/skales-review) — وكيل ذكاء اصطناعي لسطح المكتب والهاتف بترخيص احتكاري.
+- Lexoraとは？オープンソースのデスクトップAIエージェントをレビュー
+- Lexoraとは？デスクトップAIエージェントのレビュー
+- Lexora（公式サイト [uselexora.app](https://uselexora.app/en/)、ソースコードは [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)）は、Windows・macOS・Linux向けのオープンソースのデスクトップAIエージェントで、デスクトップアプリに接続するAndroidアプリもあります。公式サイトによると、通常のアシスタントのようにチャットできるだけでなく、文章作成・調査・プロジェクトの構築といったタスクを、自分のパソコン上で直接実行します。利用するのは自分で設定し
+- Lexoraとは？公式サイト・README・リリースノートに基づくレビュー。AGPL-3.0-onlyのデスクトップAIエージェント、Androidクライアント、自前またはローカルのモデル、任意のリレー。
+- **公式サイトとGitHubページ（2026年12月23日に読み取った）によると、LexoraはWindows・macOS・Linux向けのAGPL-3.0-onlyのデスクトップAIエージェントで、Androidクライアントもあります。** 設定したモデルサービスまたはローカルモデルのプラグインを使い、自分のパソコン上でタスクを実行します。PromptQuorumは試用していません。
+- 公式サイトによると、Lexoraは動作するパソコン上で複数ステップのタスクを実行するデスクトップAIエージェントです。PromptQuorumは料金ページ、サブスクリプション、アプリ内課金を見つけられませんでした。接続するモデルサービスは、そのサービスの条件で別に課金されます。
+- ライセンス：AGPL-3.0-only（公式サイトのフッターとGitHubによる）。GitHub上の組織「useLexora」が管理
+- 最新バージョン：0.27.1（2026年12月23日、GitHub Releasesによる）。リポジトリは${ST.ja('lexora')}スターを表示
+- インストーラー：Windowsは.exeまたはポータブル.zip、macOSは.dmg（Apple Silicon、macOS 15以降）、Linuxは.deb・.rpm・.pkg.tar.zst、さらにAndroidの.apk
+- モデル：Custom APIまたはBuilt-inで追加するサービス、あるいはローカルモデルのプラグイン。ガイドにモデルプロバイダー名の記載はなし
+- プライバシー：PromptQuorumはプライバシーポリシーを見つけられませんでした。データガイドによると、タスクと設定はパソコン内に保存されます
+- 公式サイトによると、LexoraはAGPL-3.0-onlyのデスクトップAIエージェントで、チャットに答えるだけでなく、自分のパソコン上で複数ステップのタスクを実行します。
+- Lexoraにタスク（何かを書く、トピックを調べる、小さなプロジェクトを作る）を渡すと、ガイドによれば、必要に応じて接続済みのツール（MCPサーバー、Skills、プラグイン）を呼び出しながら、自分のマシン上でそのタスクをこなします。どのモデルが答えるかは自分で選べます。自分で設定したサービス、またはローカルモデルのプラグインで動かすモデルです。公式サイトによると、Lexoraのアカウントは不要で、Lexora自体にモデルのクレジットは含まれません。モデルサービスはそのサービスの条件で課金されます。PromptQuorumはこれらを試していません。
+- Windows・macOS（Apple Silicon、macOS 15以降）・Linuxで動作し、[GitHub Releases](https://github.com/useLexora/Lexora/releases)のパッケージを使う。リリースノートによると、AndroidアプリがデスクトップアプリにつなぐAndroidアプリがある
+- [SkillsとMCPのガイド](https://uselexora.app/en/guide/skills-and-mcp)によると、MCP接続、Skills、プラグインで拡張できる
+- 権限モードは4種類（読み取り専用、手動承認、スマート承認、フルアクセス）。[権限ガイド](https://uselexora.app/en/guide/permissions)によると、フルアクセスではコマンドがコマンドサンドボックスなしで実行される
+- 公式サイトによると、リモートモデルへのリクエストは設定したサービスに直接送られ、Lexoraのクラウドリレーを経由しない。Android接続用の任意・実験的な公式リレーは別の機能
+- 2026年12月23日時点で、PromptQuorumは公式サイト、README、ライセンスの説明のいずれにも会社名・住所・国・プライバシーポリシーを見つけられませんでした
+- GitHubは${ST.ja('lexora')}スターと最新バージョン0.27.1（2026年12月23日）を表示。バージョン番号はまだ1.0未満
+- [GitHubリポジトリの説明](https://github.com/useLexora/Lexora)では、Lexoraを「self-evolved, sovereign」なデスクトップエージェントで、モデルのラッパーやコーディング支援ではなく実際の行動のためのものと説明しています。[ガイドの紹介ページ](https://uselexora.app/en/guide/what-is-lexora)は、デスクトップ向けの個人用AIエージェントとして説明しています。目標を伝えると、自分のパソコン上のツールを使ってその達成に向けて作業を続けます。
+- 中核機能：[英語版の公式サイト](https://uselexora.app/en/)によると、自分のパソコン上で文章作成・調査・創作プロジェクトを行うAIコンパニオン。チャットはファイル、プレビュー、ツールの結果の横に表示される
+- モデルへの接続：[モデルのガイド](https://uselexora.app/en/guide/settings-and-models)によると、Built-inサービス（APIキーまたはOAuthアカウント）、Custom API、ローカルモデルのプラグインのいずれか。ガイド本文にプロバイダー名の一覧はない
+- 拡張性：[SkillsとMCPのガイド](https://uselexora.app/en/guide/skills-and-mcp)によると、MCPクライアント、Skills、プラグインシステム
+- リリースの頻度：GitHub Releasesには2026年11月27日から12月23日までに7つのバージョン（0.23.0〜0.27.1）が並ぶ。バージョンごとの詳細は古くなりやすい
+- ライセンス：[AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE)。ソースコードは [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)
+- 管理者：GitHub上の組織「useLexora」。リリースノートは貢献者をGitHubのユーザー名で記載しており、PromptQuorumは会社名・住所・国を見つけられませんでした
+- 名前について：Lexoraという名前は無関係な別のプロジェクトでも使われています。たとえば[SkillsLLM](https://skillsllm.com/skill/lexora)には、別の作者による同名の別リポジトリが載っています。公式のリンクはuselexora.appとgithub.com/useLexora/Lexoraで、後者はリポジトリのホームページとして登録されています。PromptQuorumは、読み取ったページに名前の由来の説明を見つけられませんでした
+- 公式サイトによると、Lexoraの利用にLexoraのアカウントは不要で、モデルのクレジットも含まれません。Android接続用の任意のリレーはLexora Cloudのアカウントを使います。詳しくは[AndroidアプリとRelay](#android-relay)と[Lexora：料金・ライセンス・プライバシー](#lexora-pricing-license)を参照してください。
+- [英語版の公式サイト](https://uselexora.app/en/)、[ガイド](https://uselexora.app/en/guide/what-is-lexora)、[README](https://github.com/useLexora/Lexora)を2026年12月23日に読み取った内容では、機能の中心は、目標をエージェントが自分のマシン上で実行するステップに変えることと、外部ツールにつなぐ連携です。
+- **タスク実行** — 文章作成・調査・プロジェクト構築のタスクを進める。[タスクのガイド](https://uselexora.app/en/guide/ai-chat)によると、確認の質問をしたり、実行中に追加の指示を受け付けたりできる
+- **ローカルモデルのプラグイン** — 自分のデバイスで動くモデルの検索、ダウンロード、準備、実行環境の管理を行う（[ローカルモデルのガイド](https://uselexora.app/en/guide/local-models)による）。ガイドは、プラグインを入れてもモデルはダウンロードされないと述べている
+- **オンラインモデル** — Settings → Model servicesでBuilt-inサービス、またはプロトコル・ベースURL・認証を指定するCustom APIを追加する。ガイドは、チャットのサブスクリプションにAPIクレジットが含まれるとは限らないと述べている
+- **音声** — 音声入力と返答の読み上げ。文字起こしや読み上げのサービスは自分で選ぶ（[音声のガイド](https://uselexora.app/en/guide/speech)と0.18.0のリリースノートによる）
+- **コンパニオンとNPCクルー** — 公式サイトには標準のコンパニオンと、DeepSeek・Claude・ChatGPTの名前を付けたアバターが並ぶ。アバターは名前の付いたモデルサービスを自動では接続しないと説明されている。NPCのヘルパー（Explorer、Researcher、Executor、Reviewer）は任せたサブタスクを担当する
+- **権限モード** — 読み取り専用、手動承認、スマート承認、フルアクセスをタスクごとに選ぶ（[権限ガイド](https://uselexora.app/en/guide/permissions)による）
+- **MCP・Skills・プラグイン** — MCPサーバーはローカルコマンド（Stdio）またはリモートのHTTPサービスとして接続する。Skillsはローカルフォルダまたは公開GitHubリポジトリから入れる作業手順で、`/skills`で使う。プラグインはページ、パネル、テーマ、ツールを追加し、READMEは文書・表計算・スライド・PDF向けのOfficeプラグインに触れている
+- **スケジュール実行** — [自動化のガイド](https://uselexora.app/en/guide/automations)によると、実行ごとに別のタスクが作られる。公式サイトによると、Lexoraを完全に終了したり、パソコンをシャットダウンやスリープにしたりすると、タスクは時間どおりに実行されない
+- **ワークスペース** — 0.24.0〜0.27.1のリリースノートに、組み込みのターミナルとブラウザ、並列のタスクブランチ、WSL 2とSSHのワークスペースが記載されている
+- **バックアップ** — ローカルファイル、または自分で設定したWebDAV・S3互換ストレージへの任意のバックアップ（[データガイド](https://uselexora.app/en/guide/data-and-backup)による）
+- 公式サイトによると、ローカル推論でもすべての操作がオフラインになるわけではありません。モデルのダウンロード、Webツール、リモートMCP、バックアップはネットワークを使うことがあり、会話やツールが読み取ったコンテキストは選んだリモートモデルに送られます。
+- **リリースノートによると、Androidアプリはデスクトップで動くタスクを遠隔操作するためのもので、単独で動くエージェントではありません。** [0.23.0のリリースノート](https://github.com/useLexora/Lexora/releases/tag/v0.23.0)（2026年11月27日）は、タスクはこれまでどおりパソコン上で実行されるため、パソコンに到達できる状態でLexoraのバックグラウンドサービスが動き続ける必要があると述べ、当面サポートするのはAndroidのみとしています。
+- ダウンロード：`Lexora-Android-0.5.1.apk`は[GitHub Releases](https://github.com/useLexora/Lexora/releases)の0.27.1に添付されています。クイックスタートのガイドとREADMEにはAndroidの記載がなく、PromptQuorumは読み取ったソースの中にストアの掲載ページを見つけられませんでした
+- ペアリング：0.27.0のリリースノートによると、デスクトップでConnections → Mobile devicesを開いてQRコードを読み取るか、8桁のPINでペアリングする
+- 直接接続：0.23.0のリリースノートによると、ローカルネットワークまたはTailscale経由。0.27.0のリリースノートによると、直接接続はサインインなしで使える
+- 公式リレー（実験的）：0.27.0のリリースノート（2026年12月22日）によると、デスクトップとAndroidは同じLexora Cloudアカウントでサインインする。ノートには、暗号化された通信だけを転送するため、リレーサーバーは会話を読めないと書かれている
+- リレーのコード：リポジトリのapps/relayにある。そのREADMEは実験的と述べ、デスクトップとAndroidが直接つなげないときに暗号化された通信を転送すると説明しているが、暗号化方式には触れていない
+- PromptQuorumはAndroidアプリとリレーを試しておらず、暗号化の監査も行っていません
+- 公式サイトによると、デスクトップアプリにLexoraのアカウントは不要です。リリースノートにあるLexora Cloudアカウントは、任意のリレーに関するものです。2026年12月23日時点で、PromptQuorumはLexora Cloudのプライバシーポリシーや利用規約を見つけられませんでした。
+- **Windowsはインストーラーまたはポータブルzipを使い、macOSとFedoraはクイックスタートのガイドによるとそれぞれターミナルのコマンドが1つ必要です。** 以下のリンクは[クイックスタートのガイド](https://uselexora.app/en/guide/quick-start)と[GitHub Releases](https://github.com/useLexora/Lexora/releases)から、2026年12月23日に読み取ったものです。
+- `.exe`インストーラーまたはポータブル`.zip`（x64/ARM64）
+- `.dmg`。インストール後にターミナルのコマンドが1つ必要（注を参照）
+- `.rpm`。`sudo dnf install ./<ファイル>.rpm`
+- `.pkg.tar.zst`パッケージ（x64/ARM64）
+- `.apk`。デスクトップアプリのリモートクライアント
+- [GitHub Releases](https://github.com/useLexora/Lexora/releases)
+- [uselexora.app](https://uselexora.app/en/)
+- 最新バージョンは**0.27.1**（2026年12月23日）で、Androidは0.5.1です（[GitHub Releases](https://github.com/useLexora/Lexora/releases)を2026年12月23日に読み取った）。macOS版はアドホック署名で公証されていないため、ガイドは最初に`xattr -r -d com.apple.quarantine "/Applications/lexora-buddy.app"`を一度実行するよう求めており、アップデート後にmacOSがブロックした場合も再実行します。ガイドは、パッケージを`.sha256`ファイ
+- 公式サイトによると、Lexoraのアカウントは不要で、リモートモデルのクレジットも含まれません。接続するモデルサービスの提供元が、独自の条件と料金を定めます。ローカルモデルのプラグインは自分のハードウェアで動きます。
+- ライセンス：[AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE)（公式サイトのフッターとGitHubリポジトリによる）
+- 商用利用：[ライセンスの説明](https://github.com/useLexora/Lexora/blob/master/LICENSING.md)によると、カスタマイズ、導入、保守、ソフトウェアのコピー、ホスティングしたアクセスに対する課金は認められており、派生物をクローズドな条件で配布するには開発者の事前の書面による許可が必要
+- 料金：2026年12月23日時点で、PromptQuorumは公式サイトとREADMEに料金ページ、サブスクリプション、アプリ内課金を見つけられませんでした
+- データの保存先：[データガイド](https://uselexora.app/en/guide/data-and-backup)によると、タスク、会話、コンパニオン、設定はLexoraのデータディレクトリに残る。APIキーとログイン情報はOSの暗号化機能で保存されるが、カスタムヘッダー、タスクの内容、プラグインのファイルは通常の設定で、自分で入力した秘密情報を含むことがある
+- ネットワークの利用：同じガイドによると、オンラインモデル、画像読み取り、音声・OCRのサービス、MCP・Web・プラグインの呼び出しは、必要なデータを該当するサービスに送る。ローカルファーストは、すべての操作がオフラインという意味ではない
+- モデルへのリクエスト：公式サイトによると、リモートへのリクエストは設定したサービスに直接送られ、Lexoraのクラウドリレーを経由しない
+- 任意のリレー：Android接続は、Lexora Cloudアカウントを使う実験的な公式リレーを利用できる。[AndroidアプリとRelay](#android-relay)を参照
+- バックアップ：任意。ローカルファイル、または自分で設定したWebDAV・S3互換ストレージへ保存する。認証情報は、そのオプションを有効にして8文字以上のパスワードを設定した場合のみ含まれる
+- 権限：[権限ガイド](https://uselexora.app/en/guide/permissions)によると、フルアクセスではコマンドが自分のユーザー権限でコマンドサンドボックスなしに実行され、削除がごみ箱に入るとは限らず、承認が必要なバックグラウンドの自動化は待たずに失敗する
+- ポリシー：2026年12月23日時点で、PromptQuorumは公式サイト、README、ライセンスの説明にプライバシーポリシー、利用規約、会社名、住所、国を見つけられませんでした。READMEの連絡先はGmailのアドレスとGitHub Issuesです
+- Lexoraの運営者が誰かによって法務・コンプライアンス・データ所在地の判断が変わる場合、PromptQuorumは読み取ったページから会社や管轄を特定できませんでした。頼る前に、プロジェクトの[GitHub Issues](https://github.com/useLexora/Lexora/issues)で確認してください。
+- Lexoraが合うかどうかは、自分のマシン上で複数ステップのタスクを実行するエージェントが欲しいか、そして会社名もプライバシーポリシーもなく、リリースの速いプロジェクトを受け入れられるかによって決まります。
+- チャット画面だけでなく、自分のパソコン上で文章作成・調査・構築のステップを進めるエージェントが欲しい
+- オンラインのモデルサービスと、ローカルモデルのプラグインで動かすモデルのどちらかを選びたい
+- AGPL-3.0-onlyのソースコードと、Lexoraのアカウントが不要なインストーラーが欲しい
+- デスクトップが作業をしている間に、Androidのスマートフォンからタスクを開始・確認したい
+- すでにMCPツール、Skills、プラグインを使っていて、それらを取り込めるエージェントが欲しい
+- 会社名、住所、プライバシーポリシーが必要。PromptQuorumは見つけられませんでした
+- すべての機能がオフラインで動くことが必要。公式サイトによると、ダウンロード、Webツール、リモートMCP、バックアップはネットワークを使うことがある
+- モデルが付属していることを期待している。公式サイトによると、Lexoraにリモートモデルのクレジットは含まれない
+- Intel MacやiPhone向けのクライアントが必要。リリースにはApple SiliconとAndroidしかなく、0.23.0のリリースノートは当面Androidのみとしている
+- 安定していて変化の遅いツールが必要。バージョンはまだ0.xで、GitHubには4週間足らずで7つのリリースが並ぶ
+- 日本語のドキュメントが必要。公式サイトとガイドは、言語切り替えによると英語と中国語のみで、PromptQuorumは日本語版を見つけられませんでした
+- Lexoraは、チャットに答えるだけでなくタスクを実行することを目指したオープンソースの個人向けAIエージェントの一つです。ここでは、この分野のほかの選択肢との位置づけを紹介します。全体のカタログは[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- **[Leon AI](https://github.com/leon-ai/leon)** — Windows・macOS・Linux向けのMITライセンスのオープンソースの個人アシスタントフレームワーク。モジュール式のスキルシステムが中心で、Lexoraのタスク重視のエージェントよりも、開発者向けのアシスタントフレームワークに近い。[Leon AIのレビュー](/ja/power-local-llm/leon-ai-review)を参照。
+- **[Odysseus](https://odysseus.chat)** — Windows・macOS・Linuxでチャット、エージェント、調査、文書を扱う、AGPL-3.0のセルフホスト型でローカルファーストのAIワークスペース。Lexoraのタスク実行への注力とは異なり、より広いオールインワンのワークスペース。[Odysseusのレビュー](/ja/power-local-llm/odysseus-review)を参照。
+- **[Skales](https://skales.app)** — 独自ライセンスのデスクトップ・スマートフォン向けAIエージェント。自分のプロバイダーキー、無料のお試しモデル、または自分のマシン上のモデルで、目標、コーディング、音声、ブラウザ作業を進める。これに対しLexoraのAndroidアプリは、デスクトップアプリのリモートクライアント。[Skalesのレビュー](/ja/power-local-llm/skales-review)を参照。
+- これはオープンソースの個人向けAIエージェントを網羅した一覧ではありません。Lexora自身のディレクトリ項目を含む、定期的に更新される全体のカタログは[ローカルAIディレクトリ](/ja/directory)をご覧ください。
+- Lexoraとは何ですか？通常のチャットアプリと何が違いますか？
+- 公式サイトによると、Lexoraはデスクトップで動くAIエージェントです。通常のチャットアプリはテキストで答えますが、Lexoraは自分のマシン上でタスクを段階的にこなし、必要に応じてMCPツール、Skill、プラグインを使います。PromptQuorumはこれを試していません。
+- Lexoraは、uselexora.appとgithub.com/useLexora/Lexoraで公開されているデスクトップAIエージェントの名前です。PromptQuorumは、読み取った公式サイト、README、ガイドに名前の由来や意味の説明を見つけられませんでした。同じ名前の無関係なプロジェクトもあります。
+- 公式サイトによると、Lexoraのアカウントは不要で、モデルのクレジットも含まれません。2026年12月23日時点で、PromptQuorumは料金ページもサブスクリプションも見つけられませんでした。接続するモデルサービスはそのサービスの条件で課金され、ローカルモデルのプラグインは自分のハードウェアを使います。
+- [モデルのガイド](https://uselexora.app/en/guide/settings-and-models)によると、APIキーまたはOAuthアカウントで使うBuilt-inサービス、互換プロトコルのCustom API、ローカルモデルのプラグインを追加できます。ガイド本文にプロバイダー名はなく、公式サイトによると、DeepSeek・Claude・ChatGPTの名前のアバターは、そのサービスを自動では接続しません。
+- [LICENSEファイル](https://github.com/useLexora/Lexora/blob/master/LICENSE)と公式サイトのフッターによると、AGPL-3.0-onlyです。[ライセンスの説明](https://github.com/useLexora/Lexora/blob/master/LICENSING.md)に、商用利用の扱いと書面による許可が必要な場合が説明されています。
+- [GitHub Releases](https://github.com/useLexora/Lexora/releases)から自分のシステム用のパッケージをダウンロードします。Windowsは`.exe`またはポータブル`.zip`、Apple SiliconのMacは`.dmg`（ガイドは初回起動前にターミナルのコマンドを1つ求めています）、Linuxは`.deb`・`.rpm`・`.pkg.tar.zst`です。
+- LexoraにはAndroidアプリがありますか？
+- リリースノートによると、あります。`Lexora-Android-0.5.1.apk`が0.27.1に添付されています。これはリモートクライアントで、タスクは引き続きパソコン上で実行されます。PromptQuorumは読み取ったソースの中にストアの掲載ページを見つけられず、試してもいません。
+- 公式サイトによると、タスクと設定はパソコン内に残り、リモートモデルへのリクエストは設定したサービスに直接送られ、Lexoraのクラウドリレーを経由しません。オンラインモデル、Webツール、リモートMCP、バックアップは、必要なデータをそれらのサービスに送ります。Androidの任意のリレーは別で、そのノートによると暗号化された通信だけを転送します。
+- [権限ガイド](https://uselexora.app/en/guide/permissions)によると、書き込み権限には削除が含まれ、スマート承認はすべての削除を確認するわけではなく、削除がごみ箱に入るとは限りません。ガイドは、不慣れなツールやディレクトリでは手動承認から始めるよう勧めています。
+- Lexoraはスケジュールでタスクを実行できますか？
+- はい。[自動化のガイド](https://uselexora.app/en/guide/automations)によると、毎日・毎週・毎月・毎年・間隔・1回のスケジュールがあり、実行ごとに別のタスクが作られます。公式サイトによると、Lexoraを完全に終了したり、パソコンをシャットダウンやスリープにしたりすると、タスクは時間どおりに実行されません。
+- 「Lexora」は同じ名前の他の製品と同じものですか？
+- いいえ。Lexoraという名前は無関係な複数のプロジェクトで使われており、たとえばSkillsLLMには別の作者による別のリポジトリが載っています。このレビューが扱うのは、uselexora.appとgithub.com/useLexora/Lexoraのデスクトップ向けAIエージェントです。PromptQuorumは、読み取ったページに名前の由来の説明を見つけられませんでした。
+- https://uselexora.app/en/
+- 公式のホームページ（2026年12月23日に読み取った）。機能、対応プラットフォーム、アカウントとモデルのクレジットに関する記載、データと権限の説明。
+- https://uselexora.app/en/guide/quick-start
+- プラットフォーム別のパッケージ、FedoraとmacOSのコマンド、チェックサムの検証、モデル接続の手順。
+- https://uselexora.app/en/guide/settings-and-models
+- Built-inサービス、Custom APIの項目、タスクとコンパニオンのモデル選択。
+- https://uselexora.app/en/guide/local-models
+- ローカルモデルのプラグインの経路、プラットフォームごとの制限、外部の互換APIを説明している。
+- https://uselexora.app/en/guide/data-and-backup
+- パソコンに残るもの、オンラインサービスが受け取るもの、認証情報の保存、バックアップの選択肢。
+- https://uselexora.app/en/guide/permissions
+- 権限モード、サンドボックスの状態、ディレクトリへのアクセス、削除のリスク。
+- https://uselexora.app/en/guide/automations
+- https://uselexora.app/en/guide/skills-and-mcp
+- MCPサーバー接続、Skillsシステム、独立したプラグインシステムを説明している。
+- ソースコードのリポジトリ。README、説明、スター数、ライセンスの説明。
+- https://github.com/useLexora/Lexora/blob/master/LICENSING.md
+- 商用利用におけるAGPL-3.0-onlyの義務と、クローズドな配布に必要な書面による許可を説明している。
+- プラットフォーム別のインストーラー、Android APK、チェックサム、リレーとモバイル機能を含むリリースノート。
+- https://skillsllm.com/skill/lexora
+- 別の作者によるLexoraという名前の別リポジトリの掲載。名前の重複の例として引用している。
+- [ローカルAIディレクトリ](/ja/directory) — この記事が属するローカルAIツールの完全なカタログ。上で紹介した他の個人向けAIエージェントと並んで、Lexora自身のディレクトリ項目も掲載。
+- [Leon AIのレビュー](/ja/power-local-llm/leon-ai-review) — MITライセンスのオープンソースの個人アシスタントフレームワーク。
+- [Odysseusのレビュー](/ja/power-local-llm/odysseus-review) — AGPL-3.0のセルフホスト型でローカルファーストのAIワークスペース。
+- [Skalesのレビュー](/ja/power-local-llm/skales-review) — 独自ライセンスのデスクトップ・スマートフォン向けAIエージェント。
+- 想要一款开源桌面 AI 智能体、能在自己电脑上聊天并执行任务的用户，以及正在比较开源个人 AI 智能体的人
+- Lexora 点评：开源桌面 AI 智能体（AGPL-3.0）
+- Lexora（官网 [uselexora.app](https://uselexora.app/)，源代码在 [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)）是面向 Windows、macOS 和 Linux 的开源桌面 AI 智能体，另有一个连接桌面应用的 Android 应用。据其官网介绍，它既能像普通助手一样聊天，也能在你自己的电脑上直接执行写作、调研、构建项目等任务，使用的是你自己配置的模型服务或本地运行的模型。本点评基于 2026 年 12 月 23 日读取的官网、指南、README 和 GitHu
+- Lexora 点评，依据官网、README 和发布说明：AGPL-3.0-only 桌面 AI 智能体、Android 客户端、自选或本地模型、可选中继。未经实测。
+- **据其官网和 GitHub 页面（2026 年 12 月 23 日读取），Lexora 是面向 Windows、macOS 和 Linux 的 AGPL-3.0-only 桌面 AI 智能体，另有 Android 客户端。** 它使用你配置的模型服务或本地模型插件，在你的电脑上完成任务。PromptQuorum 未实测。
+- 据其官网介绍，Lexora 是在所运行的电脑上完成多步骤任务的桌面 AI 智能体。PromptQuorum 未找到价格页、订阅或应用内付费；你所连接的模型服务按其自身条款另行计费。
+- 许可证：AGPL-3.0-only（据官网页脚和 GitHub）；由 GitHub 组织 “useLexora” 维护
+- 最新版本：0.27.1（2026 年 12 月 23 日，据 GitHub Releases）；仓库显示 ${ST.zh('lexora')} 颗星
+- 安装包：Windows 为 .exe 或便携 .zip，macOS 为 .dmg（Apple Silicon，macOS 15 及以上），Linux 为 .deb、.rpm 或 .pkg.tar.zst，另有 Android .apk
+- 模型：通过 Custom API 或内置服务添加的服务，或本地模型插件；指南未列出模型提供商名称
+- 隐私：PromptQuorum 未找到隐私政策；数据指南称任务和设置保存在你的电脑上
+- 据其官网介绍，Lexora 是 AGPL-3.0-only 的桌面 AI 智能体，会在你自己的电脑上完成多步骤任务，而不只是回答聊天消息。
+- 你把任务交给 Lexora（写点东西、调研一个主题、搭一个小项目），据其指南，它会在你的机器上分步完成，必要时调用已连接的工具（MCP 服务器、Skills、插件）。由谁来回答由你选择：你配置的在线服务，或通过本地模型插件运行的模型。官网称运行 Lexora 不需要 Lexora 账号，也不含模型额度；模型服务按其自身条款计费。PromptQuorum 未测试这些内容。
+- 可在 Windows、macOS（Apple Silicon，macOS 15 及以上）和 Linux 上运行，安装包见 [GitHub Releases](https://github.com/useLexora/Lexora/releases)；据发布说明，另有连接桌面应用的 Android 应用
+- 据 [Skills 与 MCP 指南](https://uselexora.app/guide/skills-and-mcp)，可通过 MCP 连接、Skills 和插件扩展
+- 共有四种权限模式：只读、手动审批、智能审批、完全访问；据[权限指南](https://uselexora.app/guide/permissions)，完全访问下命令不经命令沙箱运行
+- 官网称，远程模型请求会直接发往你配置的服务，不经过 Lexora 云中继；用于 Android 连接的可选、实验性官方中继是另一项功能
+- 2026 年 12 月 23 日，PromptQuorum 在官网、README 和许可说明中均未找到公司名称、地址、所在国家或隐私政策
+- GitHub 显示 ${ST.zh('lexora')} 颗星，最新版本为 0.27.1（2026 年 12 月 23 日）；版本号仍低于 1.0
+- [GitHub 仓库简介](https://github.com/useLexora/Lexora)把 Lexora 描述为 “self-evolved, sovereign” 的桌面智能体，面向真实行动，而不是模型套壳或编程助手。[指南的介绍页](https://uselexora.app/guide/what-is-lexora)把它描述为面向桌面的个人 AI 智能体：你说出目标，它会借助你电脑上的工具持续推进。
+- 核心功能：据[官网](https://uselexora.app/)，是在你自己的电脑上进行写作、调研和创作项目的 AI 伙伴，聊天界面与文件、预览和工具结果并排显示
+- 模型接入：据[模型指南](https://uselexora.app/guide/settings-and-models)，可使用内置服务（API 密钥或 OAuth 账号）、Custom API 或本地模型插件；指南正文未列出提供商名称
+- 可扩展性：MCP 客户端、Skills 和插件系统，据 [Skills 与 MCP 指南](https://uselexora.app/guide/skills-and-mcp)
+- 发布节奏：GitHub Releases 列出 2026 年 11 月 27 日至 12 月 23 日的七个版本（0.23.0 至 0.27.1），因此具体到版本的细节可能很快过时
+- 许可证：[AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE)，源代码在 [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)
+- 维护方：GitHub 组织 “useLexora”；发布说明以 GitHub 用户名列出贡献者，PromptQuorum 未找到公司名称、地址或国家
+- 名称：另有无关的项目同样叫 Lexora，例如 [SkillsLLM](https://skillsllm.com/skill/lexora) 就收录了另一位作者的同名仓库。官方链接是 [uselexora.app](https://uselexora.app/) 和 [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)，后者是该仓库登记的主页。PromptQuorum 在读取的页面中未找到名称由来的说明
+- 官网称运行 Lexora 不需要 Lexora 账号，也不含模型额度；用于 Android 连接的可选中继使用 Lexora Cloud 账号，详见 [Android 应用与中继](#android-relay)和 [Lexora 价格、许可证与隐私](#lexora-pricing-license)。
+- 据 2026 年 12 月 23 日读取的[官网](https://uselexora.app/)、[指南](https://uselexora.app/guide/what-is-lexora)和 [README](https://github.com/useLexora/Lexora)，其功能集中在两点：把目标变成智能体在你机器上执行的步骤，以及让它接触各类工具的集成。
+- **任务执行** — 完成写作、调研和项目构建类任务；据[任务指南](https://uselexora.app/guide/ai-chat)，它可以提出澄清问题，并在运行中接受追加指令
+- **本地模型插件** — 负责在你设备上运行的模型的发现、下载、准备和运行时管理，据[本地模型指南](https://uselexora.app/guide/local-models)；指南称安装插件并不会下载模型
+- **在线模型** — 在设置 → 模型服务中添加内置服务，或填写协议、基础 URL 和认证信息的 Custom API；指南称聊天订阅不一定包含 API 额度
+- **语音** — 语音输入和语音回复，转写或朗读服务由你自选，据[语音指南](https://uselexora.app/guide/speech)和 0.18.0 发布说明
+- **伙伴与 NPC 团队** — 官网列出默认伙伴和以 DeepSeek、Claude、ChatGPT 命名的形象，并称形象不会自动连接其命名的模型服务；NPC 助手（Explorer、Researcher、Executor、Reviewer）负责委派的子任务
+- **权限模式** — 只读、手动审批、智能审批或完全访问，按任务选择，据[权限指南](https://uselexora.app/guide/permissions)
+- **MCP、Skills 和插件** — MCP 服务器以本地命令（Stdio）或远程 HTTP 服务方式连接；Skills 是从本地文件夹或公开 GitHub 仓库安装的工作方法，用 `/skills` 调用；插件可添加页面、面板、主题和工具，README 提到了面向文档、表格、幻灯片和 PDF 的 Office 插件
+- **定时任务** — 据[自动化指南](https://uselexora.app/guide/automations)，每次运行都会创建单独的任务；官网称完全退出、关机或让电脑睡眠后，任务不会按时运行
+- **工作区** — 0.24.0 至 0.27.1 的发布说明描述了内置终端、内置浏览器、并行任务分支，以及 WSL 2 和 SSH 工作区
+- **备份** — 可选备份到本地文件，或你自己配置的 WebDAV 或 S3 兼容存储，据[数据指南](https://uselexora.app/guide/data-and-backup)
+- 官网称，本地推理并不意味着所有操作都离线：模型下载、网页工具、远程 MCP 和备份可能使用网络，对话和工具读取的上下文会发送给你选择的远程模型。
+- **据发布说明，Android 应用是对运行在桌面上的任务的远程控制，而不是独立运行的智能体。** [0.23.0 版本说明](https://github.com/useLexora/Lexora/releases/tag/v0.23.0)（2026 年 11 月 27 日）称任务仍在你的电脑上运行，因此电脑必须可以访问，且 Lexora 后台服务要保持运行；目前仅支持 Android。
+- 下载：`Lexora-Android-0.5.1.apk` 附在 [GitHub Releases](https://github.com/useLexora/Lexora/releases) 的 0.27.1 版本中；快速入门指南和 README 未提及 Android，PromptQuorum 在读取的来源中未找到应用商店页面
+- 配对：据 0.27.0 版本说明，在桌面端打开 Connections → Mobile devices 并扫描二维码，或使用八位 PIN 配对
+- 直连：据 0.23.0 版本说明，通过本地网络或 Tailscale；0.27.0 版本说明称直连无需登录
+- 官方中继（实验性）：据 0.27.0 版本说明（2026 年 12 月 22 日），桌面端和 Android 端登录同一个 Lexora Cloud 账号；说明称中继只转发加密流量，因此中继服务器无法读取你的对话
+- 中继代码：位于仓库的 apps/relay 目录；其 README 称其为实验性，并称在桌面端与 Android 端无法直连时转发加密流量，但未描述加密方案
+- PromptQuorum 未测试 Android 应用和中继，也未审计其加密
+- 官网称桌面应用不需要 Lexora 账号；发布说明中的 Lexora Cloud 账号针对的是可选中继。2026 年 12 月 23 日，PromptQuorum 未找到 Lexora Cloud 的隐私政策或条款。
+- **据快速入门指南，Windows 使用安装程序或便携 zip；macOS 和 Fedora 各需要执行一条终端命令。** 以下链接来自[快速入门指南](https://uselexora.app/guide/quick-start)和 [GitHub Releases](https://github.com/useLexora/Lexora/releases)，读取于 2026 年 12 月 23 日。
+- `.exe` 安装程序或便携 `.zip`（x64/ARM64）
+- macOS（Apple Silicon，macOS 15 及以上）
+- `.rpm`；`sudo dnf install ./<文件>.rpm`
+- `.pkg.tar.zst` 包（x64/ARM64）
+- [GitHub Releases](https://github.com/useLexora/Lexora/releases)
+- 最新版本为 **0.27.1**（2026 年 12 月 23 日），Android 版为 0.5.1，据 2026 年 12 月 23 日读取的 [GitHub Releases](https://github.com/useLexora/Lexora/releases)。macOS 版本为临时（ad-hoc）签名且未经公证，因此指南要求运行一次 `xattr -r -d com.apple.quarantine "/Applications/lexora-buddy.app"`，更新后若 macOS 再次拦截则需重新运行。指南称应使用 `.sha256` 文件校验安装包，发布页还列有 `S
+- 据官网，运行 Lexora 不需要 Lexora 账号，也不含远程模型额度；你所连接的模型服务的提供方自行设定条款和费用。本地模型插件在你自己的硬件上运行。
+- 许可证：[AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE)，据官网页脚和 GitHub 仓库
+- 商业使用：[许可说明](https://github.com/useLexora/Lexora/blob/master/LICENSING.md)称，允许就定制、部署、维护、软件副本或托管访问收费；以封闭条款分发受约束的衍生作品，需事先获得开发者的书面许可
+- 价格：2026 年 12 月 23 日，PromptQuorum 在官网和 README 中未找到价格页、订阅或应用内付费
+- 数据位置：据[数据指南](https://uselexora.app/guide/data-and-backup)，任务、对话、伙伴和设置保存在 Lexora 数据目录；API 密钥和登录信息使用操作系统加密保存，而自定义请求头、任务内容和插件文件属于普通配置，可能包含你自己输入的机密
+- 网络使用：同一指南称，在线模型、图像读取、语音和 OCR 服务、MCP、网页和插件调用会把所需数据发送给相应服务；本地优先并不意味着所有操作都离线
+- 模型请求：官网称远程请求会直接发往你配置的服务，不经过 Lexora 云中继
+- 可选中继：Android 连接可使用需 Lexora Cloud 账号的实验性官方中继；见 [Android 应用与中继](#android-relay)
+- 备份：可选，保存到本地文件，或你自己配置的 WebDAV 或 S3 兼容存储；只有在启用该选项并设置至少八个字符的密码时才会包含凭据
+- 权限：[权限指南](https://uselexora.app/guide/permissions)称，完全访问会以你的用户身份、不经命令沙箱运行命令，删除不保证进入回收站，需要审批的后台自动化会直接失败而不是等待
+- 政策：2026 年 12 月 23 日，PromptQuorum 在官网、README 和许可说明中未找到隐私政策、条款、公司名称、地址或国家；README 列出的联系方式是一个 Gmail 地址和 GitHub Issues
+- 如果法律、合规或数据驻留方面的决定取决于由谁对 Lexora 负责，PromptQuorum 无法从读取的页面确定公司或司法辖区；在依赖它之前，请通过项目的 [GitHub Issues](https://github.com/useLexora/Lexora/issues) 询问。
+- Lexora 是否合适，取决于你是否想要一个在自己机器上完成多步骤任务的智能体，以及你能否接受没有公司信息和隐私政策、发布节奏很快的项目。
+- 你想要一个在电脑上完成写作、调研或构建步骤的智能体，而不只是一个聊天窗口
+- 你想在在线模型服务和通过本地模型插件运行的模型之间自行选择
+- 你想要 AGPL-3.0-only 的源代码，以及无需 Lexora 账号的安装包
+- 你想在桌面端工作时，用 Android 手机发起或查看任务
+- 你已经在用 MCP 工具、Skills 或插件，想要能接入它们的智能体
+- 你需要有名称的公司、地址或隐私政策；PromptQuorum 未找到
+- 你需要所有功能都能离线运行；官网称下载、网页工具、远程 MCP 和备份可能使用网络
+- 你期待附带模型额度；官网称 Lexora 不含远程模型额度
+- 你需要 Intel Mac 或 iPhone 客户端；发布页只有 Apple Silicon 和 Android，0.23.0 版本说明称目前仅支持 Android
+- 你需要稳定、更新缓慢的工具；版本号仍是 0.x，GitHub 在不到四周内列出了七个版本
+- Lexora 是几款以执行任务、而不只是回答聊天消息为目标的开源个人 AI 智能体之一。下面说明它与该领域其他选择的关系；完整目录见[本地 AI 目录](/zh/directory)。
+- **[Leon AI](https://github.com/leon-ai/leon)** — 面向 Windows、macOS 和 Linux 的免费 MIT 许可开源个人助手框架，围绕模块化技能系统构建；比 Lexora 以任务为中心的智能体更接近面向开发者的助手框架。见 [Leon AI 点评](/zh/power-local-llm/leon-ai-review)。
+- **[Odysseus](https://odysseus.chat)** — 免费、AGPL-3.0、自托管、本地优先的 AI 工作区，涵盖聊天、智能体、调研和文档，支持 Windows、macOS 和 Linux；是更广的一体化工作区，而不是 Lexora 那样专注于任务执行。见 [Odysseus 点评](/zh/power-local-llm/odysseus-review)。
+- **[Skales](https://skales.app)** — 专有许可的桌面和手机 AI 智能体，使用你自己的提供商密钥、免费试用模型或你机器上的模型处理目标、编码、语音和浏览器任务。相比之下，Lexora 的 Android 应用是桌面应用的远程客户端。见 [Skales 点评](/zh/power-local-llm/skales-review)。
+- 这并不是开源个人 AI 智能体的完整清单；包含 Lexora 自身条目在内的完整、定期更新的目录见[本地 AI 目录](/zh/directory)。
+- 据其官网，普通聊天应用用文字回答，而 Lexora 会在你自己的机器上分步完成任务，需要时调用 MCP 工具、Skill 或插件。PromptQuorum 未测试这一点。
+- 据官网，不需要 Lexora 账号，也不含模型额度；2026 年 12 月 23 日，PromptQuorum 未找到价格页或订阅。你所连接的模型服务按其自身条款计费，本地模型插件使用你自己的硬件。
+- 据[模型指南](https://uselexora.app/guide/settings-and-models)，你可以添加使用 API 密钥或 OAuth 账号的内置服务、使用兼容协议的 Custom API，或本地模型插件。指南正文未列出提供商名称，官网称以 DeepSeek、Claude 或 ChatGPT 命名的形象不会自动连接该服务。
+- 据 [LICENSE 文件](https://github.com/useLexora/Lexora/blob/master/LICENSE)和官网页脚，是 AGPL-3.0-only。[许可说明](https://github.com/useLexora/Lexora/blob/master/LICENSING.md)解释了商业使用，以及何时需要书面许可。
+- 从 [GitHub Releases](https://github.com/useLexora/Lexora/releases) 下载适合你系统的安装包：Windows 用 `.exe` 或便携 `.zip`，Apple Silicon Mac 用 `.dmg`（指南要求首次启动前执行一条终端命令），Linux 用 `.deb`、`.rpm` 或 `.pkg.tar.zst`。
+- 据发布说明，有：`Lexora-Android-0.5.1.apk` 附在 0.27.1 版本中。它是远程客户端，任务仍在你的电脑上运行；PromptQuorum 在读取的来源中未找到应用商店页面，也未测试。
+- 官网称任务和设置保存在你的电脑上，远程模型请求直接发往你配置的服务，不经过 Lexora 云中继。在线模型、网页工具、远程 MCP 和备份会把所需数据发送给这些服务。可选的 Android 中继是另一回事；其说明称只转发加密流量。
+- [权限指南](https://uselexora.app/guide/permissions)称，写入权限包含删除，智能审批不会确认每一次删除，删除也不保证进入回收站。指南建议对不熟悉的工具或目录先使用手动审批。
+- 能，据[自动化指南](https://uselexora.app/guide/automations)：支持每日、每周、每月、每年、间隔或一次性计划，每次运行都会创建单独的任务。官网称完全退出、关机或让电脑睡眠后，任务不会按时运行。
+- 不是。多个无关项目使用 Lexora 这个名字，例如 SkillsLLM 就收录了另一位作者的另一个仓库。本点评涉及的是 [uselexora.app](https://uselexora.app/) 和 [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora) 上的桌面 AI 智能体；PromptQuorum 在读取的页面中未找到名称由来的说明。
+- 官方首页，读取于 2026 年 12 月 23 日：功能、平台、账号与模型额度说明、数据与权限说明。
+- 各平台安装包、Fedora 和 macOS 命令、校验和验证以及模型连接步骤。
+- https://uselexora.app/guide/settings-and-models
+- 内置服务、Custom API 字段，以及任务和伙伴的模型选择。
+- 说明本地模型插件路径、平台限制和外部兼容 API。
+- 哪些内容留在电脑上、在线服务会收到什么、凭据存储以及备份选项。
+- https://uselexora.app/guide/permissions
+- https://uselexora.app/guide/automations
+- 说明 MCP 服务器连接、Skills 系统和独立的插件系统。
+- 源代码仓库：README、简介、星标数和许可说明。
+- https://github.com/useLexora/Lexora/blob/master/LICENSING.md
+- 说明商业使用中 AGPL-3.0-only 的义务，以及封闭分发所需的书面许可。
+- 各平台安装程序、Android APK、校验和，以及包含中继和移动功能的发布说明。
+- https://skillsllm.com/skill/lexora
+- 另一位作者名为 Lexora 的另一个仓库的条目，用于说明名称重复。
+- [本地 AI 目录](/zh/directory) — 本文所属的本地 AI 工具完整目录，包括 Lexora 自身条目以及上文提到的其他个人 AI 智能体。
+- [Leon AI 点评](/zh/power-local-llm/leon-ai-review) — 免费、MIT 许可的开源个人助手框架。
+- [Odysseus 点评](/zh/power-local-llm/odysseus-review) — 免费、AGPL-3.0、自托管、本地优先的 AI 工作区。
+- [Skales 点评](/zh/power-local-llm/skales-review) — 专有许可的桌面和手机 AI 智能体。
+- 자신의 컴퓨터에서 대화하고 작업까지 실행하는 오픈소스 데스크톱 AI 에이전트를 찾는 사람, 오픈소스 개인용 AI 에이전트를 비교하는 사람
+- Lexora(공식 사이트 [uselexora.app](https://uselexora.app/en/), 소스 코드 [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora))는 Windows, macOS, Linux용 오픈소스 데스크톱 AI 에이전트이며, 데스크톱 앱과 연결되는 Android 앱도 있습니다. 공식 사이트에 따르면 일반 어시스턴트처럼 대화할 수 있을 뿐 아니라 글쓰기, 조사, 프로젝트 구축 같은 작업을 사용자의 컴퓨터에서 직접 실행하며, 직접 설정한 모델 서
+- 공식 사이트와 릴리스 노트 기준 Lexora 리뷰: AGPL-3.0-only 데스크톱 AI 에이전트, Android 클라이언트. 직접 테스트하지 않음.
+- **공식 사이트와 GitHub 페이지(2026년 12월 23일에 읽은 내용)에 따르면 Lexora는 Windows, macOS, Linux용 AGPL-3.0-only 데스크톱 AI 에이전트이며 Android 클라이언트도 있습니다.** 사용자가 설정한 모델 서비스나 로컬 모델 플러그인으로 컴퓨터에서 작업을 수행합니다. PromptQuorum은 테스트하지 않았습니다.
+- 공식 사이트에 따르면 Lexora는 실행 중인 컴퓨터에서 여러 단계의 작업을 처리하는 데스크톱 AI 에이전트입니다. PromptQuorum은 가격 페이지, 구독, 앱 내 결제를 찾지 못했습니다. 연결하는 모델 서비스는 해당 서비스의 약관에 따라 별도로 과금됩니다.
+- 라이선스: AGPL-3.0-only(공식 사이트 하단과 GitHub 기준), GitHub 조직 "useLexora"가 관리
+- 최신 버전: 0.27.1(2026년 12월 23일, GitHub Releases 기준), 저장소 스타 ${ST.ko('lexora')}개
+- 설치 파일: Windows는 .exe 또는 포터블 .zip, macOS는 .dmg(Apple Silicon, macOS 15 이상), Linux는 .deb, .rpm, .pkg.tar.zst, 그리고 Android .apk
+- 모델: Custom API 또는 Built-in으로 추가하는 서비스, 또는 로컬 모델 플러그인. 가이드에는 모델 제공업체 이름이 없음
+- 개인정보: PromptQuorum은 개인정보 처리방침을 찾지 못했습니다. 데이터 가이드에 따르면 작업과 설정은 컴퓨터에 남습니다
+- 공식 사이트에 따르면 Lexora는 채팅 메시지에 답하는 데 그치지 않고 사용자의 컴퓨터에서 여러 단계의 작업을 처리하는 AGPL-3.0-only 데스크톱 AI 에이전트입니다.
+- Lexora에 작업(무언가 쓰기, 주제 조사, 작은 프로젝트 만들기)을 맡기면, 가이드에 따르면 필요할 때 연결된 도구(MCP 서버, Skills, 플러그인)를 불러 사용자의 컴퓨터에서 단계별로 작업합니다. 어떤 모델이 답할지는 직접 고릅니다. 직접 설정한 온라인 서비스 또는 로컬 모델 플러그인으로 실행하는 모델입니다. 공식 사이트에 따르면 Lexora를 쓰는 데 Lexora 계정은 필요 없고 모델 크레딧도 포함되지 않으며, 모델 서비스는 해당 서비스의 약관에 따라 과금됩니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- Windows, macOS(Apple Silicon, macOS 15 이상), Linux에서 [GitHub Releases](https://github.com/useLexora/Lexora/releases)의 설치 파일로 실행합니다. 릴리스 노트에 따르면 데스크톱 앱에 연결되는 Android 앱도 있습니다
+- [Skills와 MCP 가이드](https://uselexora.app/en/guide/skills-and-mcp)에 따르면 MCP 연결, Skills, 플러그인으로 확장합니다
+- 권한 모드는 읽기 전용, 수동 승인, 스마트 승인, 전체 접근의 네 가지입니다. [권한 가이드](https://uselexora.app/en/guide/permissions)에 따르면 전체 접근에서는 명령이 명령 샌드박스 없이 실행됩니다
+- 공식 사이트에 따르면 원격 모델 요청은 설정한 서비스로 직접 전달되며 Lexora 클라우드 릴레이를 거치지 않습니다. Android 연결용 선택형 실험적 공식 릴레이는 별도 기능입니다
+- PromptQuorum은 2026년 12월 23일 기준 공식 사이트, README, 라이선스 안내에서 회사 이름, 주소, 국가, 개인정보 처리방침을 찾지 못했습니다
+- GitHub는 스타 ${ST.ko('lexora')}개와 최신 릴리스 0.27.1(2026년 12월 23일)을 표시하며, 버전 번호는 아직 1.0 미만입니다
+- [GitHub 저장소 설명](https://github.com/useLexora/Lexora)은 Lexora를 "self-evolved, sovereign" 데스크톱 에이전트로, 모델 래퍼나 코딩 코파일럿이 아니라 실제 행동을 위한 것이라고 설명합니다. [가이드 소개 페이지](https://uselexora.app/en/guide/what-is-lexora)는 데스크톱용 개인 AI 에이전트로 설명합니다. 목표를 말하면 컴퓨터의 도구를 사용해 그 목표를 향해 계속 작업합니다.
+- 핵심 기능: [영어 공식 사이트](https://uselexora.app/en/)에 따르면 자신의 컴퓨터에서 글쓰기, 조사, 창작 프로젝트를 돕는 AI 동반자이며, 채팅이 파일, 미리보기, 도구 결과 옆에 표시됩니다
+- 모델 연결: [모델 가이드](https://uselexora.app/en/guide/settings-and-models)에 따르면 Built-in 서비스(API 키 또는 OAuth 계정), Custom API, 로컬 모델 플러그인 중에서 고릅니다. 가이드 본문에는 제공업체 이름이 없습니다
+- 확장성: [Skills와 MCP 가이드](https://uselexora.app/en/guide/skills-and-mcp)에 따르면 MCP 클라이언트, Skills, 플러그인 시스템
+- 릴리스 속도: GitHub Releases에는 2026년 11월 27일부터 12월 23일까지 일곱 개 릴리스(0.23.0~0.27.1)가 있어, 버전별 세부 내용은 금방 낡을 수 있습니다
+- 라이선스: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE), 소스 코드는 [github.com/useLexora/Lexora](https://github.com/useLexora/Lexora)
+- 관리 주체: GitHub 조직 "useLexora". 릴리스 노트는 기여자를 GitHub 사용자 이름으로 표기하며, PromptQuorum은 회사 이름, 주소, 국가를 찾지 못했습니다
+- 이름: 무관한 다른 프로젝트도 Lexora라는 이름을 씁니다. 예를 들어 [SkillsLLM](https://skillsllm.com/skill/lexora)에는 다른 작성자가 올린 같은 이름의 별도 저장소가 있습니다. 공식 링크는 uselexora.app과 github.com/useLexora/Lexora이며, 후자는 저장소에 등록된 홈페이지입니다. PromptQuorum은 읽은 페이지에서 이름의 유래에 대한 설명을 찾지 못했습니다
+- 공식 사이트에 따르면 Lexora를 쓰는 데 Lexora 계정은 필요 없고 모델 크레딧도 포함되지 않습니다. Android 연결용 선택형 릴레이는 Lexora Cloud 계정을 사용합니다. [Android 앱과 릴레이](#android-relay)와 [Lexora 가격, 라이선스, 개인정보](#lexora-pricing-license)를 참고하세요.
+- 2026년 12월 23일에 읽은 [영어 공식 사이트](https://uselexora.app/en/), [가이드](https://uselexora.app/en/guide/what-is-lexora), [README](https://github.com/useLexora/Lexora)에 따르면 기능의 중심은 목표를 에이전트가 사용자의 컴퓨터에서 실행하는 단계로 바꾸는 것과, 도구에 닿게 해 주는 연동입니다.
+- **작업 실행** — 글쓰기, 조사, 프로젝트 구축 작업을 처리합니다. [작업 가이드](https://uselexora.app/en/guide/ai-chat)에 따르면 확인 질문을 하고 실행 중 추가 지시를 받을 수 있습니다
+- **로컬 모델 플러그인** — 기기에서 실행되는 모델의 검색, 다운로드, 준비, 런타임 관리를 맡습니다([로컬 모델 가이드](https://uselexora.app/en/guide/local-models) 기준). 가이드에 따르면 플러그인을 설치해도 모델이 내려받아지지는 않습니다
+- **온라인 모델** — 설정 → 모델 서비스에서 Built-in 서비스를 추가하거나, 프로토콜, 기본 URL, 인증을 지정하는 Custom API를 추가합니다. 가이드에 따르면 채팅 구독에 API 크레딧이 포함되어 있다고는 할 수 없습니다
+- **음성** — 음성 입력과 음성 응답이며, 전사 또는 읽어 주기 서비스는 직접 고릅니다([음성 가이드](https://uselexora.app/en/guide/speech)와 0.18.0 릴리스 노트 기준)
+- **동반자와 NPC 팀** — 공식 사이트에는 기본 동반자와 DeepSeek, Claude, ChatGPT 이름의 아바타가 나오며, 아바타가 이름이 붙은 모델 서비스를 자동으로 연결하지는 않는다고 설명합니다. NPC 도우미(Explorer, Researcher, Executor, Reviewer)는 위임된 하위 작업을 맡습니다
+- **권한 모드** — 읽기 전용, 수동 승인, 스마트 승인, 전체 접근 중에서 작업별로 고릅니다([권한 가이드](https://uselexora.app/en/guide/permissions) 기준)
+- **MCP, Skills, 플러그인** — MCP 서버는 로컬 명령(Stdio) 또는 원격 HTTP 서비스로 연결합니다. Skills는 로컬 폴더나 공개 GitHub 저장소에서 설치하는 작업 방식이며 `/skills`로 사용합니다. 플러그인은 페이지, 패널, 테마, 도구를 추가하고, README는 문서, 스프레드시트, 슬라이드, PDF용 Office 플러그인을 언급합니다
+- **예약 작업** — [자동화 가이드](https://uselexora.app/en/guide/automations)에 따르면 실행할 때마다 별도의 작업이 만들어집니다. 공식 사이트에 따르면 Lexora를 완전히 종료하거나 컴퓨터를 종료하거나 절전 상태로 두면 작업이 제시간에 실행되지 않습니다
+- **작업 공간** — 0.24.0~0.27.1 릴리스 노트에는 내장 터미널, 내장 브라우저, 병렬 작업 브랜치, WSL 2와 SSH 작업 공간이 나옵니다
+- **백업** — 로컬 파일 또는 직접 설정한 WebDAV나 S3 호환 저장소로 하는 선택형 백업입니다([데이터 가이드](https://uselexora.app/en/guide/data-and-backup) 기준)
+- 공식 사이트에 따르면 로컬 추론이 모든 동작을 오프라인으로 만들지는 않습니다. 모델 다운로드, 웹 도구, 원격 MCP, 백업은 네트워크를 쓸 수 있고, 대화와 도구가 읽은 맥락은 선택한 원격 모델로 전송됩니다.
+- **릴리스 노트에 따르면 Android 앱은 독립 실행형 에이전트가 아니라 데스크톱에서 실행되는 작업의 원격 제어입니다.** [0.23.0 릴리스 노트](https://github.com/useLexora/Lexora/releases/tag/v0.23.0)(2026년 11월 27일)는 작업이 여전히 컴퓨터에서 실행되므로 컴퓨터에 접근할 수 있어야 하고 Lexora 백그라운드 서비스가 계속 실행되어야 한다고 하며, 당분간은 Android만 지원한다고 합니다.
+- 다운로드: `Lexora-Android-0.5.1.apk`는 [GitHub Releases](https://github.com/useLexora/Lexora/releases)의 0.27.1 릴리스에 첨부되어 있습니다. 빠른 시작 가이드와 README에는 Android 언급이 없었고, PromptQuorum은 읽은 자료에서 스토어 등록 페이지를 찾지 못했습니다
+- 페어링: 0.27.0 릴리스 노트에 따르면 데스크톱에서 Connections → Mobile devices를 열어 QR 코드를 스캔하거나 8자리 PIN으로 페어링합니다
+- 직접 연결: 0.23.0 릴리스 노트에 따르면 로컬 네트워크 또는 Tailscale을 통합니다. 0.27.0 릴리스 노트에 따르면 직접 연결은 로그인 없이 작동합니다
+- 공식 릴레이(실험적): 0.27.0 릴리스 노트(2026년 12월 22일)에 따르면 데스크톱과 Android가 같은 Lexora Cloud 계정으로 로그인합니다. 노트에는 암호화된 트래픽만 전달하므로 릴레이 서버가 대화를 읽을 수 없다고 적혀 있습니다
+- 릴레이 코드: 저장소의 apps/relay에 있습니다. 해당 README는 실험적이라고 하며 데스크톱과 Android가 직접 연결되지 않을 때 암호화된 트래픽을 전달한다고 설명하지만 암호화 방식은 설명하지 않습니다
+- PromptQuorum은 Android 앱과 릴레이를 테스트하지 않았고 암호화를 감사하지도 않았습니다
+- 공식 사이트에 따르면 데스크톱 앱에는 Lexora 계정이 필요하지 않습니다. 릴리스 노트에 나온 Lexora Cloud 계정은 선택형 릴레이에 해당합니다. PromptQuorum은 2026년 12월 23일 기준 Lexora Cloud의 개인정보 처리방침이나 약관을 찾지 못했습니다.
+- **빠른 시작 가이드에 따르면 Windows는 설치 프로그램이나 포터블 zip을 쓰고, macOS와 Fedora는 각각 터미널 명령이 하나 필요합니다.** 아래 링크는 [빠른 시작 가이드](https://uselexora.app/en/guide/quick-start)와 [GitHub Releases](https://github.com/useLexora/Lexora/releases)에서 2026년 12월 23일에 읽은 것입니다.
+- `.exe` 설치 프로그램 또는 포터블 `.zip`(x64/ARM64)
+- macOS(Apple Silicon, macOS 15 이상)
+- `.dmg`, 설치 후 터미널 명령 하나(비고 참조)
+- `.rpm`, `sudo dnf install ./<파일>.rpm`
+- `.pkg.tar.zst` 패키지(x64/ARM64)
+- [GitHub Releases](https://github.com/useLexora/Lexora/releases)
+- [uselexora.app](https://uselexora.app/en/)
+- 최신 릴리스는 **0.27.1**(2026년 12월 23일)이고 Android는 0.5.1입니다([GitHub Releases](https://github.com/useLexora/Lexora/releases)를 2026년 12월 23일에 읽은 내용). macOS 빌드는 임시(ad-hoc) 서명이고 공증되지 않았으므로, 가이드는 `xattr -r -d com.apple.quarantine "/Applications/lexora-buddy.app"`을 한 번 실행하라고 하며, 업데이트 후 macOS가 다시 막으면 한 번 더 실행해야 
+- 공식 사이트에 따르면 Lexora 계정은 필요 없고 원격 모델 크레딧도 포함되지 않습니다. 연결하는 모델 서비스의 제공업체가 자체 약관과 요금을 정합니다. 로컬 모델 플러그인은 사용자의 하드웨어에서 실행됩니다.
+- 라이선스: [AGPL-3.0-only](https://github.com/useLexora/Lexora/blob/master/LICENSE)(공식 사이트 하단과 GitHub 저장소 기준)
+- 상업적 이용: [라이선스 안내](https://github.com/useLexora/Lexora/blob/master/LICENSING.md)에 따르면 맞춤 제작, 배포 설정, 유지보수, 소프트웨어 사본, 호스팅 접근에 대한 비용 청구는 허용되며, 해당 파생물을 비공개 조건으로 배포하려면 개발자의 사전 서면 허가가 필요합니다
+- 가격: PromptQuorum은 2026년 12월 23일 기준 공식 사이트와 README에서 가격 페이지, 구독, 앱 내 결제를 찾지 못했습니다
+- 데이터 위치: [데이터 가이드](https://uselexora.app/en/guide/data-and-backup)에 따르면 작업, 대화, 동반자, 설정은 Lexora 데이터 디렉터리에 남습니다. API 키와 로그인 정보는 운영체제 암호화로 저장되지만, 사용자 지정 헤더, 작업 내용, 플러그인 파일은 일반 설정이라 직접 입력한 비밀 정보가 들어 있을 수 있습니다
+- 네트워크 사용: 같은 가이드에 따르면 온라인 모델, 이미지 읽기, 음성과 OCR 서비스, MCP, 웹, 플러그인 호출은 필요한 데이터를 해당 서비스로 보냅니다. 로컬 우선이 모든 동작이 오프라인이라는 뜻은 아닙니다
+- 모델 요청: 공식 사이트에 따르면 원격 요청은 설정한 서비스로 직접 전달되며 Lexora 클라우드 릴레이를 거치지 않습니다
+- 선택형 릴레이: Android 연결은 Lexora Cloud 계정을 쓰는 실험적 공식 릴레이를 이용할 수 있습니다. [Android 앱과 릴레이](#android-relay)를 참고하세요
+- 백업: 선택 사항이며 로컬 파일 또는 직접 설정한 WebDAV나 S3 호환 저장소에 저장합니다. 해당 옵션을 켜고 8자 이상의 비밀번호를 설정한 경우에만 자격 증명이 포함됩니다
+- 권한: [권한 가이드](https://uselexora.app/en/guide/permissions)에 따르면 전체 접근은 명령을 사용자 권한으로 명령 샌드박스 없이 실행하고, 삭제가 휴지통으로 간다고는 할 수 없으며, 승인이 필요한 백그라운드 자동화는 기다리지 않고 실패합니다
+- 정책: PromptQuorum은 2026년 12월 23일 기준 공식 사이트, README, 라이선스 안내에서 개인정보 처리방침, 약관, 회사 이름, 주소, 국가를 찾지 못했습니다. README에 나온 연락처는 Gmail 주소와 GitHub Issues입니다
+- 법률, 규정 준수, 데이터 소재지 판단이 Lexora를 누가 책임지는지에 달려 있다면, PromptQuorum은 읽은 페이지에서 회사나 관할권을 확인하지 못했습니다. 의존하기 전에 프로젝트의 [GitHub Issues](https://github.com/useLexora/Lexora/issues)로 문의하세요.
+- Lexora가 맞는지는 자신의 컴퓨터에서 여러 단계의 작업을 실행하는 에이전트를 원하는지, 그리고 회사 정보와 개인정보 처리방침이 없고 릴리스가 빠른 프로젝트를 받아들일 수 있는지에 달려 있습니다.
+- 채팅 창만이 아니라 컴퓨터에서 글쓰기, 조사, 구축 단계를 처리하는 에이전트를 원하는 경우
+- 온라인 모델 서비스와 로컬 모델 플러그인으로 실행하는 모델 중에서 고르고 싶은 경우
+- AGPL-3.0-only 소스 코드와 Lexora 계정이 필요 없는 설치 파일을 원하는 경우
+- 데스크톱이 작업하는 동안 Android 휴대폰에서 작업을 시작하거나 확인하고 싶은 경우
+- 이미 MCP 도구, Skills, 플러그인을 쓰고 있고 이를 가져다 쓸 수 있는 에이전트를 원하는 경우
+- 회사 이름, 주소, 개인정보 처리방침이 필요한 경우. PromptQuorum은 찾지 못했습니다
+- 모든 기능이 오프라인에서 작동해야 하는 경우. 공식 사이트에 따르면 다운로드, 웹 도구, 원격 MCP, 백업은 네트워크를 쓸 수 있습니다
+- 모델이 번들로 제공되기를 기대하는 경우. 공식 사이트에 따르면 Lexora에는 원격 모델 크레딧이 포함되지 않습니다
+- Intel Mac이나 iPhone 클라이언트가 필요한 경우. 릴리스에는 Apple Silicon과 Android만 있고, 0.23.0 릴리스 노트는 당분간 Android만 지원한다고 합니다
+- 안정적이고 변화가 느린 도구가 필요한 경우. 버전은 아직 0.x이고 GitHub에는 4주도 안 되는 기간에 일곱 개의 릴리스가 있습니다
+- 한국어 문서가 필요한 경우. 공식 사이트와 가이드는 언어 선택 기준으로 영어와 중국어만 제공하며, PromptQuorum은 한국어 버전을 찾지 못했습니다
+- Lexora는 채팅 메시지에 답하는 데 그치지 않고 작업을 실행하도록 만들어진 여러 오픈소스 개인용 AI 에이전트 중 하나입니다. 이 분야의 다른 선택지와 어떻게 다른지 살펴봅니다. 전체 카탈로그는 [로컬 AI 디렉터리](/ko/directory)를 참고하세요.
+- **[Leon AI](https://github.com/leon-ai/leon)** — Windows, macOS, Linux용 무료 MIT 라이선스 오픈소스 개인 비서 프레임워크로, 모듈형 스킬 시스템을 중심으로 만들어졌습니다. Lexora의 작업 중심 에이전트보다는 개발자 지향 비서 프레임워크에 가깝습니다. [Leon AI 리뷰](/ko/power-local-llm/leon-ai-review)를 참고하세요.
+- **[Odysseus](https://odysseus.chat)** — Windows, macOS, Linux에서 채팅, 에이전트, 조사, 문서를 다루는 무료 AGPL-3.0 자체 호스팅 로컬 우선 AI 작업 공간으로, Lexora의 작업 실행 중심과 달리 더 폭넓은 올인원 작업 공간입니다. [Odysseus 리뷰](/ko/power-local-llm/odysseus-review)를 참고하세요.
+- **[Skales](https://skales.app)** — 독점 라이선스의 데스크톱 및 휴대폰 AI 에이전트로, 사용자의 제공업체 키, 무료 체험 모델 또는 기기 안의 모델로 목표, 코딩, 음성, 브라우저 작업을 처리합니다. 반면 Lexora의 Android 앱은 데스크톱 앱의 원격 클라이언트입니다. [Skales 리뷰](/ko/power-local-llm/skales-review)를 참고하세요.
+- 오픈소스 개인용 AI 에이전트를 모두 나열한 목록은 아닙니다. Lexora 자체 디렉터리 항목을 포함해 정기적으로 갱신되는 전체 카탈로그는 [로컬 AI 디렉터리](/ko/directory)를 참고하세요.
+- 공식 사이트에 따르면 일반 채팅 앱은 텍스트로 답하지만 Lexora는 사용자의 컴퓨터에서 작업을 단계별로 처리하며, 필요하면 MCP 도구, Skill, 플러그인을 불러 씁니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- 공식 사이트에 따르면 Lexora 계정은 필요 없고 모델 크레딧도 포함되지 않습니다. PromptQuorum은 2026년 12월 23일 기준 가격 페이지나 구독을 찾지 못했습니다. 연결하는 모델 서비스는 해당 서비스의 약관에 따라 과금되고, 로컬 모델 플러그인은 사용자의 하드웨어를 씁니다.
+- Lexora에서 어떤 AI 모델을 쓸 수 있나요?
+- [모델 가이드](https://uselexora.app/en/guide/settings-and-models)에 따르면 API 키나 OAuth 계정을 쓰는 Built-in 서비스, 호환 프로토콜의 Custom API, 로컬 모델 플러그인을 추가할 수 있습니다. 가이드 본문에는 제공업체 이름이 없으며, 공식 사이트에 따르면 DeepSeek, Claude, ChatGPT 이름의 아바타는 해당 서비스를 자동으로 연결하지 않습니다.
+- [LICENSE 파일](https://github.com/useLexora/Lexora/blob/master/LICENSE)과 공식 사이트 하단에 따르면 AGPL-3.0-only입니다. [라이선스 안내](https://github.com/useLexora/Lexora/blob/master/LICENSING.md)에 상업적 이용과 서면 허가가 필요한 경우가 설명되어 있습니다.
+- [GitHub Releases](https://github.com/useLexora/Lexora/releases)에서 사용하는 시스템용 패키지를 내려받습니다. Windows는 `.exe` 또는 포터블 `.zip`, Apple Silicon Mac은 `.dmg`(가이드는 첫 실행 전에 터미널 명령 하나를 요구합니다), Linux는 `.deb`, `.rpm`, `.pkg.tar.zst`입니다.
+- 릴리스 노트에 따르면 있습니다. `Lexora-Android-0.5.1.apk`가 0.27.1 릴리스에 첨부되어 있습니다. 원격 클라이언트이며 작업은 여전히 컴퓨터에서 실행됩니다. PromptQuorum은 읽은 자료에서 스토어 등록 페이지를 찾지 못했고 테스트하지도 않았습니다.
+- 공식 사이트에 따르면 작업과 설정은 컴퓨터에 남고 원격 모델 요청은 설정한 서비스로 직접 전달되며 Lexora 클라우드 릴레이를 거치지 않습니다. 온라인 모델, 웹 도구, 원격 MCP, 백업은 필요한 데이터를 해당 서비스로 보냅니다. Android 선택형 릴레이는 별개이며, 해당 노트에 따르면 암호화된 트래픽만 전달합니다.
+- [권한 가이드](https://uselexora.app/en/guide/permissions)에 따르면 쓰기 권한에는 삭제가 포함되고, 스마트 승인은 모든 삭제를 확인하지 않으며, 삭제가 휴지통으로 간다고는 할 수 없습니다. 가이드는 낯선 도구나 디렉터리에서는 수동 승인으로 시작하라고 권합니다.
+- Lexora는 예약된 시간에 작업을 실행할 수 있나요?
+- 네. [자동화 가이드](https://uselexora.app/en/guide/automations)에 따르면 매일, 매주, 매월, 매년, 간격, 1회 일정이 있고 실행할 때마다 별도의 작업이 만들어집니다. 공식 사이트에 따르면 Lexora를 완전히 종료하거나 컴퓨터를 종료하거나 절전 상태로 두면 작업이 제시간에 실행되지 않습니다.
+- 이 Lexora는 같은 이름의 다른 제품과 같은 것인가요?
+- 아니요. 서로 무관한 여러 프로젝트가 Lexora라는 이름을 쓰며, 예를 들어 SkillsLLM에는 다른 작성자의 별도 저장소가 있습니다. 이 리뷰는 uselexora.app과 github.com/useLexora/Lexora의 데스크톱 AI 에이전트를 다룹니다. PromptQuorum은 읽은 페이지에서 이름의 유래에 대한 설명을 찾지 못했습니다.
+- https://uselexora.app/en/
+- 공식 홈페이지(2026년 12월 23일에 읽음): 기능, 플랫폼, 계정과 모델 크레딧 관련 설명, 데이터와 권한 안내.
+- https://uselexora.app/en/guide/quick-start
+- 플랫폼별 패키지, Fedora와 macOS 명령, 체크섬 검증, 모델 연결 단계.
+- https://uselexora.app/en/guide/settings-and-models
+- Built-in 서비스, Custom API 항목, 작업과 동반자의 모델 선택.
+- https://uselexora.app/en/guide/local-models
+- 로컬 모델 플러그인 경로, 플랫폼별 제한, 외부 호환 API를 설명합니다.
+- https://uselexora.app/en/guide/data-and-backup
+- 컴퓨터에 남는 것, 온라인 서비스가 받는 것, 자격 증명 저장, 백업 옵션.
+- https://uselexora.app/en/guide/permissions
+- 권한 모드, 샌드박스 상태, 디렉터리 접근, 삭제 위험.
+- https://uselexora.app/en/guide/automations
+- https://uselexora.app/en/guide/skills-and-mcp
+- 소스 코드 저장소: README, 설명, 스타 수, 라이선스 안내.
+- https://github.com/useLexora/Lexora/blob/master/LICENSING.md
+- 상업적 이용에서 AGPL-3.0-only의 의무와 비공개 배포에 필요한 서면 허가를 설명합니다.
+- 플랫폼별 설치 파일, Android APK, 체크섬, 릴레이와 모바일 기능이 담긴 릴리스 노트.
+- https://skillsllm.com/skill/lexora
+- Lexora라는 이름의 SkillsLLM 등록 항목
+- 다른 작성자의 Lexora라는 별도 저장소 등록 항목으로, 이름 중복의 예로 인용했습니다.
+- [로컬 AI 디렉터리](/ko/directory) — 이 글이 속한 로컬 AI 도구 전체 카탈로그로, 위에서 다룬 다른 개인용 AI 에이전트와 함께 Lexora 자체 디렉터리 항목도 있습니다.
+- [Leon AI 리뷰](/ko/power-local-llm/leon-ai-review) — 무료 MIT 라이선스 오픈소스 개인 비서 프레임워크.
+- [Odysseus 리뷰](/ko/power-local-llm/odysseus-review) — 무료 AGPL-3.0 자체 호스팅 로컬 우선 AI 작업 공간.
+- [Skales 리뷰](/ko/power-local-llm/skales-review) — 독점 라이선스의 데스크톱 및 휴대폰 AI 에이전트.
