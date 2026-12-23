@@ -2718,5 +2718,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "moltis-review",
     "url": "/power-local-llm/moltis-review"
+  },
+  "zeroclaw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "zeroclaw-review",
+    "url": "/power-local-llm/zeroclaw-review"
   }
 }

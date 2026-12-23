@@ -1148,6 +1148,7 @@ const HUB_THEMES: Array<{
       'lobsterai-review',
       'openagent-review',
       'moltis-review',
+      'zeroclaw-review',
     ],
   },
   {

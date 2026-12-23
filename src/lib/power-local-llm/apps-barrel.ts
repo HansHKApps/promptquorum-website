@@ -559,6 +559,7 @@ import { app as app_morphic } from './apps/morphic'
 import { app as app_cindy } from './apps/cindy'
 import { app as app_openagent } from './apps/openagent'
 import { app as app_moltis } from './apps/moltis'
+import { app as app_zeroclaw } from './apps/zeroclaw'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1108,6 +1109,7 @@ export const localAiApps: ToolRecord[] = [
   app_cindy,
   app_openagent,
   app_moltis,
+  app_zeroclaw,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
