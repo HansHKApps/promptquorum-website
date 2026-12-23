@@ -66,7 +66,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'US and EU Product Availability',
         image: '/images/jackery-balcony-solar-markets-en.svg',
         imageCaption: 'Explorer and SolarSaga are off-grid products sold in the US; HomePower and SolarVault are grid-connected products for Europe.',
-        content: 'Explorer and SolarSaga products are sold across the US; as an off-grid setup they are not covered by plug-in solar laws. Ten states have signed such laws (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey and California), and New York\'s bill was still awaiting the governor on 13 December 2026. PromptQuorum found no grid-connected Jackery balcony product sold for those states. In Europe, SolarVault 3 was launched for the Netherlands, Germany and France. For the UK, [Jackery announced SolarVault 3 sales from July](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk); check current availability with the retailer.',
+        content: 'Explorer and SolarSaga products are sold across the US; as an off-grid setup they are not covered by plug-in solar laws. Ten states have signed such laws (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey and California), and New York\'s bill was still awaiting the governor on 13 December 2026 (as read on that date; it was vetoed on 19 December 2026). PromptQuorum found no grid-connected Jackery balcony product sold for those states. In Europe, SolarVault 3 was launched for the Netherlands, Germany and France. For the UK, [Jackery announced SolarVault 3 sales from July](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk); check current availability with the retailer.',
       },
       position: {
         title: 'Where Jackery Sits',
@@ -157,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verfügbarkeit in den USA und der EU',
         image: '/images/jackery-balcony-solar-markets-en.svg',
         imageCaption: 'Explorer und SolarSaga sind netzunabhängige Produkte für die USA; HomePower und SolarVault sind netzgekoppelte Produkte für Europa.',
-        content: 'Explorer- und SolarSaga-Produkte werden in den gesamten USA verkauft; als netzunabhängiges System fallen sie nicht unter die Steckersolar-Gesetze. Zehn Bundesstaaten haben solche Gesetze unterzeichnet (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey und Kalifornien); New Yorks Entwurf wartete am 13. Dezember 2026 noch auf die Gouverneurin. PromptQuorum hat kein netzgekoppeltes Jackery-Balkonprodukt für diese Staaten gefunden. In Europa wurde SolarVault 3 für die Niederlande, Deutschland und Frankreich eingeführt. Für Großbritannien hat [Jackery den SolarVault-3-Verkauf ab Juli angekündigt](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk); prüfen Sie die aktuelle Verfügbarkeit beim Händler.',
+        content: 'Explorer- und SolarSaga-Produkte werden in den gesamten USA verkauft; als netzunabhängiges System fallen sie nicht unter die Steckersolar-Gesetze. Zehn Bundesstaaten haben solche Gesetze unterzeichnet (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey und Kalifornien); New Yorks Entwurf wartete am 13. Dezember 2026 noch auf die Gouverneurin (so gelesen an diesem Datum; am 19. Dezember 2026 folgte das Veto). PromptQuorum hat kein netzgekoppeltes Jackery-Balkonprodukt für diese Staaten gefunden. In Europa wurde SolarVault 3 für die Niederlande, Deutschland und Frankreich eingeführt. Für Großbritannien hat [Jackery den SolarVault-3-Verkauf ab Juli angekündigt](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk); prüfen Sie die aktuelle Verfügbarkeit beim Händler.',
       },
       position: {
         title: 'Positionierung von Jackery',
@@ -248,7 +248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Disponibilité aux États-Unis et dans l\'UE',
         image: '/images/jackery-balcony-solar-markets-en.svg',
         imageCaption: 'Explorer et SolarSaga sont des produits hors réseau vendus aux États-Unis ; HomePower et SolarVault sont des produits raccordés au réseau pour l\'Europe.',
-        content: 'Les produits Explorer et SolarSaga sont vendus dans tous les États-Unis ; hors réseau, ils ne relèvent pas des lois sur le solaire enfichable. Dix États ont signé de telles lois (Utah, Maine, Virginie, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey et Californie) et le texte de New York attendait encore la gouverneure le 13 décembre 2026. PromptQuorum n\'a trouvé aucun produit de balcon Jackery raccordé au réseau vendu pour ces États. En Europe, SolarVault 3 a été lancé aux Pays-Bas, en Allemagne et en France. Pour le Royaume-Uni, [Jackery a annoncé la vente de SolarVault 3 à partir de juillet](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk) ; vérifiez la disponibilité auprès du revendeur.',
+        content: 'Les produits Explorer et SolarSaga sont vendus dans tous les États-Unis ; hors réseau, ils ne relèvent pas des lois sur le solaire enfichable. Dix États ont signé de telles lois (Utah, Maine, Virginie, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey et Californie) et le texte de New York attendait encore la gouverneure le 13 décembre 2026 (tel que lu à cette date ; veto le 19 décembre 2026). PromptQuorum n\'a trouvé aucun produit de balcon Jackery raccordé au réseau vendu pour ces États. En Europe, SolarVault 3 a été lancé aux Pays-Bas, en Allemagne et en France. Pour le Royaume-Uni, [Jackery a annoncé la vente de SolarVault 3 à partir de juillet](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk) ; vérifiez la disponibilité auprès du revendeur.',
       },
       position: {
         title: 'Positionnement de Jackery',
@@ -339,7 +339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '米国・EUでの製品展開状況',
         image: '/images/jackery-balcony-solar-markets-en.svg',
         imageCaption: 'ExplorerとSolarSagaは米国向けのオフグリッド製品、HomePowerとSolarVaultは欧州向けの系統連系製品です。',
-        content: 'ExplorerとSolarSagaは全米で販売されています。オフグリッドのためプラグイン太陽光の州法の対象外です。10州（ユタ、メイン、バージニア、メリーランド、コロラド、コネチカット、バーモント、ニューハンプシャー、ニュージャージー、カリフォルニア）が同法に署名し、ニューヨーク州の法案は2026年12月13日時点で知事の署名待ちでした。これらの州向けの系統連系型Jackeryベランダ製品は確認できませんでした。欧州ではSolarVault 3がオランダ、ドイツ、フランス向けに投入されました。英国については[Jackeryが7月からの販売を予告しています](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk)。最新の在庫は販売店で確認してください。',
+        content: 'ExplorerとSolarSagaは全米で販売されています。オフグリッドのためプラグイン太陽光の州法の対象外です。10州（ユタ、メイン、バージニア、メリーランド、コロラド、コネチカット、バーモント、ニューハンプシャー、ニュージャージー、カリフォルニア）が同法に署名し、ニューヨーク州の法案は2026年12月13日に読み取った時点では知事の署名待ちでしたが、2026年12月19日に拒否権が行使されました。これらの州向けの系統連系型Jackeryベランダ製品は確認できませんでした。欧州ではSolarVault 3がオランダ、ドイツ、フランス向けに投入されました。英国については[Jackeryが7月からの販売を予告しています](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk)。最新の在庫は販売店で確認してください。',
       },
       position: {
         title: 'Jackeryの立ち位置',
@@ -430,7 +430,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '美国与欧盟市场的产品供应情况',
         image: '/images/jackery-balcony-solar-markets-en.svg',
         imageCaption: 'Explorer和SolarSaga是面向美国的离网产品；HomePower和SolarVault是面向欧洲的并网产品。',
-        content: 'Explorer和SolarSaga产品在全美销售；由于离网，不受插电式光伏法律约束。已有10个州签署此类法律（犹他、缅因、弗吉尼亚、马里兰、科罗拉多、康涅狄格、佛蒙特、新罕布什尔、新泽西和加利福尼亚），纽约州法案截至2026年12月13日仍待州长签署。PromptQuorum未发现面向这些州销售的Jackery并网阳台产品。欧洲方面，SolarVault 3面向荷兰、德国和法国推出。英国方面，[Jackery曾预告7月起发售](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk)，当前供货请向经销商确认。',
+        content: 'Explorer和SolarSaga产品在全美销售；由于离网，不受插电式光伏法律约束。已有10个州签署此类法律（犹他、缅因、弗吉尼亚、马里兰、科罗拉多、康涅狄格、佛蒙特、新罕布什尔、新泽西和加利福尼亚），纽约州法案在2026年12月13日读取时仍待州长签署,后于2026年12月19日被否决。PromptQuorum未发现面向这些州销售的Jackery并网阳台产品。欧洲方面，SolarVault 3面向荷兰、德国和法国推出。英国方面，[Jackery曾预告7月起发售](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk)，当前供货请向经销商确认。',
       },
       position: {
         title: 'Jackery的市场定位',
@@ -521,7 +521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Disponibilidad del producto en EE. UU. y la UE',
         image: '/images/jackery-balcony-solar-markets-en.svg',
         imageCaption: 'Explorer y SolarSaga son productos aislados vendidos en EE. UU.; HomePower y SolarVault son productos conectados a la red para Europa.',
-        content: 'Los productos Explorer y SolarSaga se venden en todo EE. UU.; al ser aislados, no entran en las leyes de solar enchufable. Diez estados han firmado esas leyes (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, Nueva Jersey y California) y el proyecto de Nueva York seguía esperando a la gobernadora el 13 de diciembre de 2026. PromptQuorum no encontró productos de balcón Jackery conectados a la red para esos estados. En Europa, SolarVault 3 se lanzó para Países Bajos, Alemania y Francia. Para el Reino Unido, [Jackery anunció ventas de SolarVault 3 a partir de julio](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk); confirma la disponibilidad con el vendedor.',
+        content: 'Los productos Explorer y SolarSaga se venden en todo EE. UU.; al ser aislados, no entran en las leyes de solar enchufable. Diez estados han firmado esas leyes (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, Nueva Jersey y California) y el proyecto de Nueva York seguía esperando a la gobernadora el 13 de diciembre de 2026 (según lo leído ese día; fue vetado el 19 de diciembre de 2026). PromptQuorum no encontró productos de balcón Jackery conectados a la red para esos estados. En Europa, SolarVault 3 se lanzó para Países Bajos, Alemania y Francia. Para el Reino Unido, [Jackery anunció ventas de SolarVault 3 a partir de julio](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk); confirma la disponibilidad con el vendedor.',
       },
       position: {
         title: 'Posicionamiento de Jackery',
@@ -612,7 +612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Disponibilidade do produto nos EUA e na UE',
         image: '/images/jackery-balcony-solar-markets-en.svg',
         imageCaption: 'Explorer e SolarSaga são produtos fora da rede vendidos nos EUA; HomePower e SolarVault são produtos conectados à rede para a Europa.',
-        content: 'Os produtos Explorer e SolarSaga são vendidos em todos os EUA; por serem fora da rede, não entram nas leis de solar plug-in. Dez estados assinaram essas leis (Utah, Maine, Virgínia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, Nova Jersey e Califórnia) e o projeto de Nova York ainda aguardava a governadora em 13 de dezembro de 2026. A PromptQuorum não encontrou produto de varanda Jackery conectado à rede para esses estados. Na Europa, o SolarVault 3 foi lançado para Holanda, Alemanha e França. Para o Reino Unido, [a Jackery anunciou vendas do SolarVault 3 a partir de julho](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk); confirme a disponibilidade com o vendedor.',
+        content: 'Os produtos Explorer e SolarSaga são vendidos em todos os EUA; por serem fora da rede, não entram nas leis de solar plug-in. Dez estados assinaram essas leis (Utah, Maine, Virgínia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, Nova Jersey e Califórnia) e o projeto de Nova York ainda aguardava a governadora em 13 de dezembro de 2026 (conforme lido nessa data; foi vetado em 19 de dezembro de 2026). A PromptQuorum não encontrou produto de varanda Jackery conectado à rede para esses estados. Na Europa, o SolarVault 3 foi lançado para Holanda, Alemanha e França. Para o Reino Unido, [a Jackery anunciou vendas do SolarVault 3 a partir de julho](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk); confirme a disponibilidade com o vendedor.',
       },
       position: {
         title: 'Posicionamento da Jackery',
@@ -703,7 +703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'توفر المنتجات في الولايات المتحدة والاتحاد الأوروبي',
         image: '/images/jackery-balcony-solar-markets-en.svg',
         imageCaption: 'Explorer و SolarSaga منتجات خارج الشبكة تباع في الولايات المتحدة، و HomePower و SolarVault منتجات متصلة بالشبكة لأوروبا.',
-        content: 'تباع منتجات Explorer و SolarSaga في أنحاء الولايات المتحدة، ولأنها خارج الشبكة لا تخضع لقوانين الطاقة الشمسية القابلة للتوصيل بالمقبس. وقّعت عشر ولايات هذه القوانين (يوتا وماين وفيرجينيا وماريلاند وكولورادو وكونيتيكت وفيرمونت ونيوهامبشير ونيوجيرسي وكاليفورنيا)، وكان مشروع نيويورك بانتظار الحاكمة في 13 ديسمبر 2026. لم تجد PromptQuorum منتج شرفة من Jackery متصلًا بالشبكة لهذه الولايات. وفي أوروبا أُطلقت SolarVault 3 لهولندا وألمانيا وفرنسا. أما المملكة المتحدة فقد [أعلنت Jackery بيع SolarVault 3 ابتداءً من يوليو](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk)، فتأكد من التوفر لدى البائع.',
+        content: 'تباع منتجات Explorer و SolarSaga في أنحاء الولايات المتحدة، ولأنها خارج الشبكة لا تخضع لقوانين الطاقة الشمسية القابلة للتوصيل بالمقبس. وقّعت عشر ولايات هذه القوانين (يوتا وماين وفيرجينيا وماريلاند وكولورادو وكونيتيكت وفيرمونت ونيوهامبشير ونيوجيرسي وكاليفورنيا)، وكان مشروع نيويورك بانتظار الحاكمة في 13 ديسمبر 2026 (بحسب ما قُرئ في ذلك التاريخ؛ ثم اعترضت عليه بالفيتو في 19 ديسمبر 2026). لم تجد PromptQuorum منتج شرفة من Jackery متصلًا بالشبكة لهذه الولايات. وفي أوروبا أُطلقت SolarVault 3 لهولندا وألمانيا وفرنسا. أما المملكة المتحدة فقد [أعلنت Jackery بيع SolarVault 3 ابتداءً من يوليو](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk)، فتأكد من التوفر لدى البائع.',
       },
       position: {
         title: 'موقع Jackery في السوق',
@@ -794,7 +794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '미국·EU 제품 공급 현황',
         image: '/images/jackery-balcony-solar-markets-en.svg',
         imageCaption: 'Explorer와 SolarSaga는 미국에서 판매되는 오프그리드 제품이고, HomePower와 SolarVault는 유럽용 계통 연계 제품입니다.',
-        content: 'Explorer와 SolarSaga 제품은 미국 전역에서 판매됩니다. 오프그리드이므로 플러그인 태양광법의 적용을 받지 않습니다. 10개 주(유타, 메인, 버지니아, 메릴랜드, 콜로라도, 코네티컷, 버몬트, 뉴햄프셔, 뉴저지, 캘리포니아)가 해당 법에 서명했고, 뉴욕주 법안은 2026년 12월 13일 현재 주지사 서명을 기다리고 있었습니다. 이들 주를 대상으로 한 계통 연계형 Jackery 발코니 제품은 확인되지 않았습니다. 유럽에서는 SolarVault 3가 네덜란드, 독일, 프랑스용으로 출시되었습니다. 영국의 경우 [Jackery가 7월부터 판매한다고 예고](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk)했으니 판매점에서 재고를 확인하십시오.',
+        content: 'Explorer와 SolarSaga 제품은 미국 전역에서 판매됩니다. 오프그리드이므로 플러그인 태양광법의 적용을 받지 않습니다. 10개 주(유타, 메인, 버지니아, 메릴랜드, 콜로라도, 코네티컷, 버몬트, 뉴햄프셔, 뉴저지, 캘리포니아)가 해당 법에 서명했고, 뉴욕주 법안은 2026년 12월 13일에 읽은 시점에는 주지사 서명을 기다리고 있었으나 2026년 12월 19일 거부권이 행사되었습니다. 이들 주를 대상으로 한 계통 연계형 Jackery 발코니 제품은 확인되지 않았습니다. 유럽에서는 SolarVault 3가 네덜란드, 독일, 프랑스용으로 출시되었습니다. 영국의 경우 [Jackery가 7월부터 판매한다고 예고](https://uk.jackery.com/blogs/knowledge/plug-in-solar-in-the-uk)했으니 판매점에서 재고를 확인하십시오.',
       },
       position: {
         title: 'Jackery의 시장 위치',

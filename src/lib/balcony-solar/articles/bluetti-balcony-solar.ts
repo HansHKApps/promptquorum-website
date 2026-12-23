@@ -65,7 +65,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'US and EU Product Availability',
         image: '/images/bluetti-balcony-solar-markets-en.svg',
         imageCaption: 'AC-series power stations are off-grid on their own; the grid-connected Balco series started in France and Germany.',
-        content: 'AC-series power stations are sold in the US; used off-grid, they are not covered by plug-in solar laws. Ten states have signed such laws (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey and California), and New York\'s bill was still awaiting the governor on 13 December 2026. PromptQuorum found no BLUETTI balcony system sold for those states. The Balco series [started in France and Germany, with other countries to follow](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
+        content: 'AC-series power stations are sold in the US; used off-grid, they are not covered by plug-in solar laws. Ten states have signed such laws (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey and California), and New York\'s bill was still awaiting the governor on 13 December 2026 (as read on that date; it was vetoed on 19 December 2026). PromptQuorum found no BLUETTI balcony system sold for those states. The Balco series [started in France and Germany, with other countries to follow](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
       },
       position: {
         title: 'Where BLUETTI Sits',
@@ -155,7 +155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Verfügbarkeit in den USA und der EU',
         image: '/images/bluetti-balcony-solar-markets-en.svg',
         imageCaption: 'AC-Powerstations sind für sich netzunabhängig; die netzgekoppelte Balco-Serie startete in Frankreich und Deutschland.',
-        content: 'AC-Powerstations werden in den USA verkauft; netzunabhängig genutzt fallen sie nicht unter die Steckersolar-Gesetze. Zehn Bundesstaaten haben solche Gesetze unterzeichnet (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey und Kalifornien); New Yorks Entwurf wartete am 13. Dezember 2026 noch auf die Gouverneurin. PromptQuorum hat kein BLUETTI-Balkonsystem für diese Staaten gefunden. Die Balco-Serie [startete in Frankreich und Deutschland, weitere Länder sollen folgen](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
+        content: 'AC-Powerstations werden in den USA verkauft; netzunabhängig genutzt fallen sie nicht unter die Steckersolar-Gesetze. Zehn Bundesstaaten haben solche Gesetze unterzeichnet (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey und Kalifornien); New Yorks Entwurf wartete am 13. Dezember 2026 noch auf die Gouverneurin (so gelesen an diesem Datum; am 19. Dezember 2026 folgte das Veto). PromptQuorum hat kein BLUETTI-Balkonsystem für diese Staaten gefunden. Die Balco-Serie [startete in Frankreich und Deutschland, weitere Länder sollen folgen](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
       },
       position: {
         title: 'Positionierung von BLUETTI',
@@ -245,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Disponibilité aux États-Unis et dans l\'UE',
         image: '/images/bluetti-balcony-solar-markets-en.svg',
         imageCaption: 'Seules, les stations AC sont hors réseau ; la série Balco raccordée au réseau a démarré en France et en Allemagne.',
-        content: 'Les stations de la série AC sont vendues aux États-Unis ; utilisées hors réseau, elles ne relèvent pas des lois sur le solaire enfichable. Dix États ont signé de telles lois (Utah, Maine, Virginie, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey et Californie) et le texte de New York attendait encore la gouverneure le 13 décembre 2026. PromptQuorum n\'a trouvé aucun système de balcon BLUETTI vendu pour ces États. La série Balco [a démarré en France et en Allemagne, d\'autres pays devant suivre](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
+        content: 'Les stations de la série AC sont vendues aux États-Unis ; utilisées hors réseau, elles ne relèvent pas des lois sur le solaire enfichable. Dix États ont signé de telles lois (Utah, Maine, Virginie, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey et Californie) et le texte de New York attendait encore la gouverneure le 13 décembre 2026 (tel que lu à cette date ; veto le 19 décembre 2026). PromptQuorum n\'a trouvé aucun système de balcon BLUETTI vendu pour ces États. La série Balco [a démarré en France et en Allemagne, d\'autres pays devant suivre](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
       },
       position: {
         title: 'Positionnement de BLUETTI',
@@ -335,7 +335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '米国・EUでの製品展開状況',
         image: '/images/bluetti-balcony-solar-markets-en.svg',
         imageCaption: 'ACシリーズ単体はオフグリッド。系統連系のBalcoシリーズはフランスとドイツで開始。',
-        content: 'ACシリーズは米国で販売されており、オフグリッドで使う限りプラグイン太陽光の州法の対象外です。10州（ユタ、メイン、バージニア、メリーランド、コロラド、コネチカット、バーモント、ニューハンプシャー、ニュージャージー、カリフォルニア）が同法に署名し、ニューヨーク州の法案は2026年12月13日時点で知事の署名待ちでした。これらの州向けのBLUETTIベランダ製品は確認できませんでした。Balcoシリーズは[フランスとドイツで始まり、他国は順次とされています](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range)。',
+        content: 'ACシリーズは米国で販売されており、オフグリッドで使う限りプラグイン太陽光の州法の対象外です。10州（ユタ、メイン、バージニア、メリーランド、コロラド、コネチカット、バーモント、ニューハンプシャー、ニュージャージー、カリフォルニア）が同法に署名し、ニューヨーク州の法案は2026年12月13日に読み取った時点では知事の署名待ちでしたが、2026年12月19日に拒否権が行使されました。これらの州向けのBLUETTIベランダ製品は確認できませんでした。Balcoシリーズは[フランスとドイツで始まり、他国は順次とされています](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range)。',
       },
       position: {
         title: 'BLUETTIの立ち位置',
@@ -425,7 +425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '美国与欧盟市场的产品供应情况',
         image: '/images/bluetti-balcony-solar-markets-en.svg',
         imageCaption: 'AC 系列单独使用为离网；并网的 Balco 系列首先在法国和德国上市。',
-        content: 'AC 系列在美国销售；离网使用时不受插电式光伏法律约束。已有10个州签署此类法律（犹他、缅因、弗吉尼亚、马里兰、科罗拉多、康涅狄格、佛蒙特、新罕布什尔、新泽西和加利福尼亚），纽约州法案截至2026年12月13日仍待州长签署。PromptQuorum 未发现面向这些州销售的 BLUETTI 阳台系统。Balco 系列[首先在法国和德国上市，其他国家随后](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range)。',
+        content: 'AC 系列在美国销售；离网使用时不受插电式光伏法律约束。已有10个州签署此类法律（犹他、缅因、弗吉尼亚、马里兰、科罗拉多、康涅狄格、佛蒙特、新罕布什尔、新泽西和加利福尼亚），纽约州法案在2026年12月13日读取时仍待州长签署,后于2026年12月19日被否决。PromptQuorum 未发现面向这些州销售的 BLUETTI 阳台系统。Balco 系列[首先在法国和德国上市，其他国家随后](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range)。',
       },
       position: {
         title: 'BLUETTI的市场定位',
@@ -515,7 +515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Disponibilidad del producto en EE. UU. y la UE',
         image: '/images/bluetti-balcony-solar-markets-en.svg',
         imageCaption: 'Las estaciones AC son aisladas por sí solas; la serie Balco conectada a la red arrancó en Francia y Alemania.',
-        content: 'Las estaciones de la serie AC se venden en EE. UU.; usadas aisladas, no entran en las leyes de solar enchufable. Diez estados han firmado esas leyes (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, Nueva Jersey y California) y el proyecto de Nueva York seguía esperando a la gobernadora el 13 de diciembre de 2026. PromptQuorum no encontró sistemas de balcón BLUETTI para esos estados. La serie Balco [arrancó en Francia y Alemania, y otros países vendrán después](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
+        content: 'Las estaciones de la serie AC se venden en EE. UU.; usadas aisladas, no entran en las leyes de solar enchufable. Diez estados han firmado esas leyes (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, Nueva Jersey y California) y el proyecto de Nueva York seguía esperando a la gobernadora el 13 de diciembre de 2026 (según lo leído ese día; fue vetado el 19 de diciembre de 2026). PromptQuorum no encontró sistemas de balcón BLUETTI para esos estados. La serie Balco [arrancó en Francia y Alemania, y otros países vendrán después](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
       },
       position: {
         title: 'Posicionamiento de BLUETTI',
@@ -605,7 +605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Disponibilidade do produto nos EUA e na UE',
         image: '/images/bluetti-balcony-solar-markets-en.svg',
         imageCaption: 'Sozinhas, as estações AC são fora da rede; a série Balco, conectada à rede, começou na França e na Alemanha.',
-        content: 'As estações da série AC são vendidas nos EUA; usadas fora da rede, não entram nas leis de solar plug-in. Dez estados assinaram essas leis (Utah, Maine, Virgínia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, Nova Jersey e Califórnia) e o projeto de Nova York ainda aguardava a governadora em 13 de dezembro de 2026. A PromptQuorum não encontrou sistema de varanda BLUETTI para esses estados. A série Balco [começou na França e na Alemanha, com outros países depois](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
+        content: 'As estações da série AC são vendidas nos EUA; usadas fora da rede, não entram nas leis de solar plug-in. Dez estados assinaram essas leis (Utah, Maine, Virgínia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, Nova Jersey e Califórnia) e o projeto de Nova York ainda aguardava a governadora em 13 de dezembro de 2026 (conforme lido nessa data; foi vetado em 19 de dezembro de 2026). A PromptQuorum não encontrou sistema de varanda BLUETTI para esses estados. A série Balco [começou na França e na Alemanha, com outros países depois](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
       },
       position: {
         title: 'Posicionamento da BLUETTI',
@@ -695,7 +695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'توفر المنتجات في الولايات المتحدة والاتحاد الأوروبي',
         image: '/images/bluetti-balcony-solar-markets-en.svg',
         imageCaption: 'محطات AC بمفردها خارج الشبكة؛ وسلسلة Balco المتصلة بالشبكة بدأت في فرنسا وألمانيا.',
-        content: 'تباع محطات سلسلة AC في الولايات المتحدة، وعند استخدامها خارج الشبكة لا تخضع لقوانين الطاقة الشمسية القابلة للتوصيل بالمقبس. وقّعت عشر ولايات هذه القوانين (يوتا وماين وفيرجينيا وماريلاند وكولورادو وكونيتيكت وفيرمونت ونيوهامبشير ونيوجيرسي وكاليفورنيا)، وكان مشروع نيويورك بانتظار الحاكمة في 13 ديسمبر 2026. لم تجد PromptQuorum منظومة شرفة من BLUETTI مبيعة لهذه الولايات. و[بدأت سلسلة Balco في فرنسا وألمانيا على أن تلحق دول أخرى](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
+        content: 'تباع محطات سلسلة AC في الولايات المتحدة، وعند استخدامها خارج الشبكة لا تخضع لقوانين الطاقة الشمسية القابلة للتوصيل بالمقبس. وقّعت عشر ولايات هذه القوانين (يوتا وماين وفيرجينيا وماريلاند وكولورادو وكونيتيكت وفيرمونت ونيوهامبشير ونيوجيرسي وكاليفورنيا)، وكان مشروع نيويورك بانتظار الحاكمة في 13 ديسمبر 2026 (بحسب ما قُرئ في ذلك التاريخ؛ ثم اعترضت عليه بالفيتو في 19 ديسمبر 2026). لم تجد PromptQuorum منظومة شرفة من BLUETTI مبيعة لهذه الولايات. و[بدأت سلسلة Balco في فرنسا وألمانيا على أن تلحق دول أخرى](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
       },
       position: {
         title: 'موقع BLUETTI في السوق',
@@ -785,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '미국·EU 제품 공급 현황',
         image: '/images/bluetti-balcony-solar-markets-en.svg',
         imageCaption: 'AC 시리즈 단독은 오프그리드이며, 계통 연계형 Balco 시리즈는 프랑스와 독일에서 시작했습니다.',
-        content: 'AC 시리즈는 미국에서 판매되며 오프그리드로 쓰면 플러그인 태양광법의 적용을 받지 않습니다. 10개 주(유타, 메인, 버지니아, 메릴랜드, 콜로라도, 코네티컷, 버몬트, 뉴햄프셔, 뉴저지, 캘리포니아)가 해당 법에 서명했고, 뉴욕주 법안은 2026년 12월 13일 현재 주지사 서명을 기다리고 있었습니다. 이들 주를 대상으로 한 BLUETTI 발코니 시스템은 확인되지 않았습니다. Balco 시리즈는 [프랑스와 독일에서 시작했고 다른 국가는 이후 예정입니다](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
+        content: 'AC 시리즈는 미국에서 판매되며 오프그리드로 쓰면 플러그인 태양광법의 적용을 받지 않습니다. 10개 주(유타, 메인, 버지니아, 메릴랜드, 콜로라도, 코네티컷, 버몬트, 뉴햄프셔, 뉴저지, 캘리포니아)가 해당 법에 서명했고, 뉴욕주 법안은 2026년 12월 13일에 읽은 시점에는 주지사 서명을 기다리고 있었으나 2026년 12월 19일 거부권이 행사되었습니다. 이들 주를 대상으로 한 BLUETTI 발코니 시스템은 확인되지 않았습니다. Balco 시리즈는 [프랑스와 독일에서 시작했고 다른 국가는 이후 예정입니다](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-play-home-solar-range).',
       },
       position: {
         title: 'BLUETTI의 시장 위치',

@@ -28,7 +28,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/how-to-register-balcony-solar-overview-hero-en.webp',
     title: 'How to Register Balcony Solar: Country-by-Country Requirements',
     seoTitle: 'Balcony Solar Registration Requirements by Country (2026)',
-    intro: 'Registration requirements for balcony solar range from "none at all" to a full formal application process — and the difference depends entirely on which country and, in the US, which state you\'re in. This guide also covers plug type and typical hardware cost by market, detail that used to live in the installation guide before we split it out here to keep that page durably evergreen.',
+    intro: 'Registration requirements for balcony solar range from "none at all" to a full formal application process — and the difference depends entirely on which country and, in the US, which state you\'re in. This guide also covers plug type and typical hardware cost by market, detail that used to live in the installation guide before it was split out here to keep that page durably evergreen.',
     metaDescription: 'Balcony solar registration requirements by country, plus plug type and typical hardware cost per market, read from primary regulatory sources.',
     publishDate: '2026-07-02',
     dateModified: '2026-12-23',
@@ -37,17 +37,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Balcony solar buyers needing to confirm registration requirements for their specific country',
     primaryTerm: 'balcony solar registration',
     targetKeywords: ['balcony solar registration', 'do i need to register balcony solar', 'marktstammdatenregister balkonkraftwerk', 'balcony solar registration by country'],
-    leadAnswerBlock: '**Registration requirements for balcony solar range from none (Portugal, under 800 W with no grid export) to a full interconnection process with no small-system exemption (Brazil, Mexico). Check your own country first.** This page also covers plug type and typical hardware prices by market.',
+    leadAnswerBlock: '**Registration requirements for balcony solar range from none (Portugal, under 800 W with no grid export, per the Portuguese government press release) to a full interconnection process with no small-system exemption (Brazil, Mexico). Check your own country first.**',
     quickAnswerTop: {
       en: {
         question: 'Do I need to register my balcony solar system?',
         answer: 'It depends entirely on your country. Portugal exempts systems under 800W with no grid export from any registration. Germany uses a single simplified Marktstammdatenregister registration. The US varies by state with no federal registration. Brazil and Mexico have no small-system exemption at all — full standard interconnection registration applies regardless of system size.',
         bullets: [
           'Portugal: no registration needed for systems ≤800W with no grid export (800 W per the government press release)',
-          'Germany: single Marktstammdatenregister registration, no separate grid-operator notification needed — verified against primary EEG text, storage-equipped kits excepted',
+          'Germany: single Marktstammdatenregister registration, no separate grid-operator notification needed — per ADAC and Verbraucherzentrale (read on 20 November 2026); storage-equipped kits excepted',
           'US: varies by state, no federal registration requirement',
           'Brazil and Mexico: no small-system exemption — full standard registration applies to any size',
-          'Spain: the BOE text of RD 244/2019 (read on 23 December 2026) has no plug-in-specific regime; it requires an anti-spill device and sets 800 VA as the limit for connecting without a dedicated circuit',
+          'Spain: the BOE text of RD 244/2019 (read on 23 December 2026) has no plug-in-specific regime; it requires an anti-spill device for zero-export self-consumption and sets 800 VA as the limit for connecting without a dedicated circuit',
         ],
         updatedDate: '2026-12-23',
       },
@@ -69,7 +69,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Registration requirements range from none (Portugal, ≤800W no-export) to full standard interconnection with no small-system exemption (Brazil, Mexico) — there is no universal default. (800 W per the government press release)',
-          'Germany uses a single Marktstammdatenregister registration with no separate grid-operator notification — confirmed against primary § 8 EEG 2023 text. Storage-equipped balcony systems are the exception: they fall outside this simplified regime entirely and also need grid-operator registration beyond MaStR (a simplified procedure up to 800 W exists under VDE-AR-N 4105, but not every operator accepts it yet).',
+          'Germany uses a single Marktstammdatenregister registration with no separate grid-operator notification — per ADAC and Verbraucherzentrale (read on 20 November 2026). Storage-equipped balcony systems are the exception: they fall outside this simplified regime entirely and also need grid-operator registration beyond MaStR (a simplified procedure up to 800 W exists under VDE-AR-N 4105, but not every operator accepts it yet).',
           'US registration requirements vary by state with no federal standard — check your specific state.',
           'Spain: the BOE text of RD 244/2019 (read on 23 December 2026) has no plug-in-specific regime but sets anti-spill and 800 VA rules; it does not say whether a kit needs an installer certificate or a registry entry, so ask your autonomous community. Not legal advice.',
           'Plug type and typical hardware price both vary meaningfully by country — see the dedicated table below rather than assuming your home market\'s numbers apply elsewhere.',
@@ -116,7 +116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'portugal',
         title: 'Portugal',
         content: [
-          '**Portugal has the clearest, most confidently sourced simplified regime of any country covered here: systems up to 800W AC output with no grid export are exempt from prior control entirely, per Decreto-Lei n.º 15/2022 (as amended by Decreto-Lei n.º 130/2026; the 800 W figure is per the Portuguese government press release).** Systems between 800W and 30kW require only a simplified online notification ("Mera Comunicação Prévia") through DGEG rather than full registration.',
+          '**Portugal has a codified simplified regime: systems up to 800W AC output with no grid export are exempt from prior control entirely, per Decreto-Lei n.º 15/2022 (as amended by Decreto-Lei n.º 130/2026; the 800 W figure is per the Portuguese government press release).** Systems between 800W and 30kW require only a simplified online notification ("Mera Comunicação Prévia") through DGEG rather than full registration.',
         ],
       },
       stepByStep: {
@@ -157,7 +157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'How to Register Balcony Solar: Country-by-Country Requirements',
-      description: 'Balcony solar registration requirements by country, plus plug type and typical hardware cost per market — verified against primary regulatory sources.',
+      description: 'Balcony solar registration requirements by country, plus plug type and typical hardware cost per market, read from primary regulatory sources.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -193,17 +193,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores de energía solar de balcón que necesitan confirmar los requisitos de registro en su país',
     primaryTerm: 'registro de energía solar de balcón',
     targetKeywords: ['registro de energía solar de balcón', '¿necesito registrar mi energía solar de balcón?', 'marktstammdatenregister balkonkraftwerk', 'registro de energía solar de balcón por país'],
-    leadAnswerBlock: '**Los requisitos de registro de la solar de balcón van de ninguno (Portugal, menos de 800 W sin vertido) a una interconexión completa sin exención para sistemas pequeños (Brasil, México). Verifica tu país.** La página cubre también el tipo de enchufe y el precio típico del equipo por mercado.',
+    leadAnswerBlock: '**Los requisitos de registro de la solar de balcón van de ninguno (Portugal, menos de 800 W sin vertido, según el comunicado de prensa del Gobierno portugués) a una interconexión completa sin exención para sistemas pequeños (Brasil, México). Verifica tu país.**',
     quickAnswerTop: {
       es: {
         question: '¿Necesito registrar mi sistema de energía solar de balcón?',
         answer: 'Depende por completo de tu país. Portugal exime de cualquier registro a los sistemas de menos de 800W sin exportación a la red. Alemania utiliza un único registro simplificado en el Marktstammdatenregister. En EE. UU. varía según el estado, sin registro federal. Brasil y México no tienen ninguna exención para sistemas pequeños: se aplica el registro de interconexión estándar completo sin importar el tamaño del sistema.',
         bullets: [
           'Portugal: no se necesita registro para sistemas ≤800W sin exportación a la red (800 W según el comunicado del Gobierno)',
-          'Alemania: un único registro en el Marktstammdatenregister, sin necesidad de notificación aparte al operador de red — verificado con el texto primario de la EEG, con excepción de los kits con almacenamiento',
+          'Alemania: un único registro en el Marktstammdatenregister, sin necesidad de notificación aparte al operador de red — según ADAC y Verbraucherzentrale (leídos el 20 de noviembre de 2026); excepto los kits con almacenamiento',
           'EE. UU.: varía según el estado, sin requisito de registro federal',
           'Brasil y México: sin exención para sistemas pequeños — se aplica el registro estándar completo sin importar el tamaño',
-          'España: el texto del BOE del RD 244/2019 (leído el 23 de diciembre de 2026) no tiene un régimen específico para kits enchufables; exige un dispositivo antivertido y fija 800 VA como límite para conectar sin circuito dedicado',
+          'España: el texto del BOE del RD 244/2019 (leído el 23 de diciembre de 2026) no tiene un régimen específico para kits enchufables; exige un dispositivo antivertido para el autoconsumo sin excedentes y fija 800 VA como límite para conectar sin circuito dedicado',
         ],
         updatedDate: '2026-12-23',
       },
@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Los requisitos de registro van desde ninguno (Portugal, ≤800W sin exportación) hasta la interconexión estándar completa sin exención para sistemas pequeños (Brasil, México) — no existe un valor por defecto universal. (800 W según el comunicado del Gobierno)',
-          'Alemania utiliza un único registro en el Marktstammdatenregister sin notificación aparte al operador de red, confirmado con el texto primario del § 8 EEG 2023. Los sistemas de balcón con almacenamiento son la excepción: quedan completamente fuera de este régimen simplificado y necesitan además registro ante el operador de red (existe un procedimiento simplificado de hasta 800 W, pero no todos los operadores lo aceptan aún).',
+          'Alemania utiliza un único registro en el Marktstammdatenregister sin notificación aparte al operador de red, según ADAC y Verbraucherzentrale (leídos el 20 de noviembre de 2026). Los sistemas de balcón con almacenamiento son la excepción: quedan completamente fuera de este régimen simplificado y necesitan además registro ante el operador de red (existe un procedimiento simplificado de hasta 800 W, pero no todos los operadores lo aceptan aún).',
           'Los requisitos de registro en EE. UU. varían según el estado, sin un estándar federal — consulta tu estado específico.',
           'España: el texto del BOE del RD 244/2019 (leído el 23 de diciembre de 2026) no tiene un régimen específico para kits enchufables, pero fija reglas de antivertido y de 800 VA; no dice si un kit necesita certificado de instalador o inscripción en el registro, así que consulta a tu comunidad autónoma. No es asesoramiento legal.',
           'El tipo de enchufe y el precio típico del equipo varían de forma significativa según el país — consulta la tabla dedicada más abajo en lugar de asumir que las cifras de tu mercado local se aplican en otros lugares.',
@@ -271,7 +271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'portugal',
         title: 'Portugal',
         content: [
-          '**Portugal tiene el régimen simplificado con las fuentes más claras y confiables de todos los países cubiertos aquí: los sistemas de hasta 800W de salida de CA sin exportación a la red están completamente exentos de control previo, según el Decreto-Lei n.º 15/2022 (modificado por el Decreto-Lei n.º 130/2026; la cifra de 800 W procede del comunicado de prensa del Gobierno portugués).** Los sistemas entre 800W y 30kW solo requieren una notificación en línea simplificada ("Mera Comunicação Prévia") a través de la DGEG, en lugar de un registro completo.',
+          '**Portugal tiene un régimen simplificado codificado: los sistemas de hasta 800W de salida de CA sin exportación a la red están completamente exentos de control previo, según el Decreto-Lei n.º 15/2022 (modificado por el Decreto-Lei n.º 130/2026; la cifra de 800 W procede del comunicado de prensa del Gobierno portugués).** Los sistemas entre 800W y 30kW solo requieren una notificación en línea simplificada ("Mera Comunicação Prévia") a través de la DGEG, en lugar de un registro completo.',
         ],
       },
       stepByStep: {
@@ -312,7 +312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Cómo registrar energía solar de balcón: requisitos por país',
-      description: 'Requisitos de registro de energía solar de balcón por país, además del tipo de enchufe y el costo típico del equipo por mercado, verificados con fuentes regulatorias primarias a julio de 2026.',
+      description: 'Requisitos de registro de solar de balcón por país, con tipo de enchufe y costo típico del equipo por mercado, leídos en fuentes regulatorias primarias.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -350,17 +350,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores de energia solar de varanda que precisam confirmar os requisitos de registro para o seu país',
     primaryTerm: 'registro de energia solar de varanda',
     targetKeywords: ['registro de energia solar de varanda', 'preciso registrar minha energia solar de varanda', 'marktstammdatenregister balkonkraftwerk', 'registro de energia solar de varanda por país'],
-    leadAnswerBlock: '**Os requisitos de registro da energia solar de varanda vão de nenhum (Portugal, abaixo de 800 W sem injeção) a uma interconexão completa sem isenção para sistemas pequenos (Brasil, México). Confira o seu país.** A página cobre também o tipo de plugue e o preço típico do equipamento por mercado.',
+    leadAnswerBlock: '**Os requisitos de registro da energia solar de varanda vão de nenhum (Portugal, abaixo de 800 W sem injeção, segundo o comunicado de imprensa do governo português) a uma interconexão completa sem isenção para sistemas pequenos (Brasil, México). Confira o seu país.**',
     quickAnswerTop: {
       pt: {
         question: 'Eu preciso registrar meu sistema de energia solar de varanda?',
         answer: 'Depende inteiramente do seu país. Portugal isenta de qualquer registro os sistemas abaixo de 800W sem exportação para a rede. A Alemanha usa um único registro simplificado no Marktstammdatenregister. Nos EUA, isso varia por estado, sem registro federal. Brasil e México não têm nenhuma isenção para sistemas pequenos — o registro de interconexão padrão completo se aplica independentemente do tamanho do sistema.',
         bullets: [
           'Portugal: nenhum registro necessário para sistemas ≤800W sem exportação para a rede (800 W conforme o comunicado do governo)',
-          'Alemanha: um único registro no Marktstammdatenregister, sem necessidade de notificação separada à operadora de rede — verificado com o texto primário da EEG, com exceção dos kits equipados com armazenamento',
+          'Alemanha: um único registro no Marktstammdatenregister, sem necessidade de notificação separada à operadora de rede — segundo ADAC e Verbraucherzentrale (lidos em 20 de novembro de 2026); exceto os kits equipados com armazenamento',
           'EUA: varia por estado, sem exigência de registro federal',
           'Brasil e México: sem isenção para sistemas pequenos — o registro padrão completo se aplica a qualquer tamanho',
-          'Espanha: o texto do BOE do RD 244/2019 (lido em 23 de dezembro de 2026) não tem um regime específico para kits plug-in; exige um dispositivo antivertido e fixa 800 VA como limite para conectar sem circuito dedicado',
+          'Espanha: o texto do BOE do RD 244/2019 (lido em 23 de dezembro de 2026) não tem um regime específico para kits plug-in; exige um dispositivo antivertido para o autoconsumo sem excedentes e fixa 800 VA como limite para conectar sem circuito dedicado',
         ],
         updatedDate: '2026-12-23',
       },
@@ -382,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Os requisitos de registro variam de nenhum (Portugal, ≤800W sem exportação) a interconexão padrão completa sem isenção para sistemas pequenos (Brasil, México) — não existe um padrão universal. (800 W conforme o comunicado do governo)',
-          'A Alemanha usa um único registro no Marktstammdatenregister sem notificação separada à operadora de rede — confirmado com o texto primário do § 8 EEG 2023. Sistemas de varanda equipados com armazenamento são a exceção: ficam totalmente fora desse regime simplificado e precisam também de registro junto à operadora de rede (existe um procedimento simplificado de até 800 W, mas nem todas as operadoras o aceitam ainda).',
+          'A Alemanha usa um único registro no Marktstammdatenregister sem notificação separada à operadora de rede — segundo ADAC e Verbraucherzentrale (lidos em 20 de novembro de 2026). Sistemas de varanda equipados com armazenamento são a exceção: ficam totalmente fora desse regime simplificado e precisam também de registro junto à operadora de rede (existe um procedimento simplificado de até 800 W, mas nem todas as operadoras o aceitam ainda).',
           'Os requisitos de registro nos EUA variam por estado, sem um padrão federal — verifique o seu estado específico.',
           'Espanha: o texto do BOE do RD 244/2019 (lido em 23 de dezembro de 2026) não tem um regime específico para kits plug-in, mas fixa regras de antivertido e de 800 VA; não diz se um kit precisa de certificado de instalador ou de registro, então consulte sua comunidade autônoma. Não é aconselhamento jurídico.',
           'O tipo de plugue e o preço típico do equipamento variam de forma significativa por país — consulte a tabela dedicada abaixo em vez de presumir que os números do seu mercado local se aplicam em outros lugares.',
@@ -428,7 +428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'portugal',
         title: 'Portugal',
         content: [
-          '**Portugal tem o regime simplificado mais claro e mais bem fundamentado entre todos os países cobertos aqui: sistemas de até 800W de saída de CA sem exportação para a rede estão totalmente isentos de controle prévio, conforme o Decreto-Lei n.º 15/2022 (alterado pelo Decreto-Lei n.º 130/2026; o valor de 800 W vem do comunicado de imprensa do governo português).** Sistemas entre 800W e 30kW exigem apenas uma notificação online simplificada ("Mera Comunicação Prévia") pela DGEG, em vez de um registro completo.',
+          '**Portugal tem um regime simplificado codificado: sistemas de até 800W de saída de CA sem exportação para a rede estão totalmente isentos de controle prévio, conforme o Decreto-Lei n.º 15/2022 (alterado pelo Decreto-Lei n.º 130/2026; o valor de 800 W vem do comunicado de imprensa do governo português).** Sistemas entre 800W e 30kW exigem apenas uma notificação online simplificada ("Mera Comunicação Prévia") pela DGEG, em vez de um registro completo.',
         ],
       },
       stepByStep: {
@@ -469,7 +469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Como registrar energia solar de varanda: requisitos por país',
-      description: 'Requisitos de registro de energia solar de varanda por país, além do tipo de plugue e custo típico do equipamento por mercado — verificados com fontes regulatórias primárias em julho de 2026.',
+      description: 'Requisitos de registro de energia solar de varanda por país, com tipo de plugue e custo típico do equipamento, lidos em fontes regulatórias primárias.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -507,17 +507,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'مشترو أنظمة الطاقة الشمسية للشرفة الذين يحتاجون إلى تأكيد متطلبات التسجيل الخاصة بدولتهم',
     primaryTerm: 'تسجيل الطاقة الشمسية للشرفة',
     targetKeywords: ['تسجيل الطاقة الشمسية للشرفة', 'هل أحتاج إلى تسجيل نظام الطاقة الشمسية للشرفة', 'marktstammdatenregister balkonkraftwerk', 'تسجيل الطاقة الشمسية للشرفة حسب الدولة'],
-    leadAnswerBlock: '**تتراوح متطلبات تسجيل الطاقة الشمسية للشرفة من عدم التسجيل (البرتغال، أقل من 800W دون تصدير للشبكة) إلى ربط شبكي كامل دون إعفاء للأنظمة الصغيرة (البرازيل، المكسيك). تحقق من دولتك أولاً.** وتغطي الصفحة أيضًا نوع القابس والسعر النموذجي للمعدات حسب السوق.',
+    leadAnswerBlock: '**تتراوح متطلبات تسجيل الطاقة الشمسية للشرفة من عدم التسجيل (البرتغال، أقل من 800W دون تصدير للشبكة، وفق البيان الصحفي للحكومة البرتغالية) إلى ربط شبكي كامل دون إعفاء للأنظمة الصغيرة (البرازيل، المكسيك). تحقق من دولتك أولاً.** وتشمل الصفحة أيضًا أنواع القوابس والأسعار النموذجية حسب السوق.',
     quickAnswerTop: {
       ar: {
         question: 'هل أحتاج إلى تسجيل نظام الطاقة الشمسية للشرفة الخاص بي؟',
         answer: 'يعتمد الأمر كليًا على دولتك. تُعفي البرتغال الأنظمة أقل من 800W بدون تصدير إلى الشبكة من أي تسجيل. تستخدم ألمانيا تسجيلاً مبسطًا واحدًا في Marktstammdatenregister. تختلف الولايات المتحدة حسب الولاية دون وجود تسجيل فيدرالي. لا تملك البرازيل والمكسيك أي إعفاء للأنظمة الصغيرة على الإطلاق — يُطبَّق تسجيل الربط الشبكي القياسي الكامل بغض النظر عن حجم النظام.',
         bullets: [
           'البرتغال: لا حاجة إلى تسجيل للأنظمة ≤800W بدون تصدير إلى الشبكة (800 واط وفق البيان الصحفي للحكومة)',
-          'ألمانيا: تسجيل واحد في Marktstammdatenregister، دون الحاجة إلى إشعار منفصل لمشغل الشبكة — تم التحقق منه مقابل نص EEG الأساسي، باستثناء الأطقم المزودة بتخزين',
+          'ألمانيا: تسجيل واحد في Marktstammdatenregister، دون الحاجة إلى إشعار منفصل لمشغل الشبكة — بحسب ADAC وVerbraucherzentrale (قُرئا في 20 نوفمبر 2026)، باستثناء الأطقم المزودة بتخزين',
           'الولايات المتحدة: تختلف حسب الولاية، دون وجود متطلب تسجيل فيدرالي',
           'البرازيل والمكسيك: لا يوجد إعفاء للأنظمة الصغيرة — يُطبَّق التسجيل القياسي الكامل على أي حجم',
-          'إسبانيا: نص BOE للمرسوم 244/2019 (قُرئ في 23 ديسمبر 2026) لا يتضمن نظامًا مخصصًا للتوصيل المباشر؛ ويشترط جهاز منع التدفق العكسي ويحدد 800 VA حدًا للتوصيل دون دائرة مخصصة',
+          'إسبانيا: نص BOE للمرسوم 244/2019 (قُرئ في 23 ديسمبر 2026) لا يتضمن نظامًا مخصصًا للتوصيل المباشر؛ ويشترط جهاز منع التدفق العكسي للاستهلاك الذاتي دون تصدير ويحدد 800 VA حدًا للتوصيل دون دائرة مخصصة',
         ],
         updatedDate: '2026-12-23',
       },
@@ -539,7 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'تتراوح متطلبات التسجيل من عدم وجودها (البرتغال، ≤800W بدون تصدير) إلى الربط الشبكي القياسي الكامل بدون إعفاء للأنظمة الصغيرة (البرازيل، المكسيك) — لا يوجد افتراض عالمي موحد. (800 واط وفق البيان الصحفي للحكومة)',
-          'تستخدم ألمانيا تسجيلاً واحدًا في Marktstammdatenregister دون إشعار منفصل لمشغل الشبكة — تم تأكيد ذلك مقابل نص § 8 EEG 2023 الأساسي. أنظمة الشرفة المزودة بتخزين هي الاستثناء: فهي تقع بالكامل خارج هذا النظام المبسط وتحتاج أيضًا إلى تسجيل لدى مشغل الشبكة (يوجد إجراء مبسّط حتى 800 واط لكن ليس كل المشغّلين يقبلونه بعد).',
+          'تستخدم ألمانيا تسجيلاً واحدًا في Marktstammdatenregister دون إشعار منفصل لمشغل الشبكة — بحسب ADAC وVerbraucherzentrale (قُرئا في 20 نوفمبر 2026). أنظمة الشرفة المزودة بتخزين هي الاستثناء: فهي تقع بالكامل خارج هذا النظام المبسط وتحتاج أيضًا إلى تسجيل لدى مشغل الشبكة (يوجد إجراء مبسّط حتى 800 واط لكن ليس كل المشغّلين يقبلونه بعد).',
           'تختلف متطلبات التسجيل في الولايات المتحدة حسب الولاية دون وجود معيار فيدرالي — تحقق من ولايتك المحددة.',
           'إسبانيا: نص BOE للمرسوم 244/2019 (قُرئ في 23 ديسمبر 2026) لا يتضمن نظامًا مخصصًا للتوصيل المباشر لكنه يضع قواعد لمنع التدفق العكسي ولحد 800 VA؛ ولا يذكر هل يحتاج الطقم إلى شهادة مُركِّب أو تسجيل، فاسأل منطقتك ذات الحكم الذاتي. ليست استشارة قانونية.',
           'يختلف نوع القابس والسعر النموذجي للمعدات بشكل كبير حسب الدولة — راجع الجدول المخصص أدناه بدلاً من افتراض أن أرقام سوقك المحلي تنطبق في أماكن أخرى.',
@@ -585,7 +585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'portugal',
         title: 'البرتغال',
         content: [
-          '**تمتلك البرتغال أوضح وأكثر الأنظمة المبسطة توثيقًا من بين جميع الدول المشمولة هنا: الأنظمة التي تصل إلى 800W من خرج التيار المتردد بدون تصدير إلى الشبكة معفاة تمامًا من أي رقابة مسبقة، وفقًا للمرسوم بقانون رقم Decreto-Lei n.º 15/2022 (بصيغته المعدّلة بموجب Decreto-Lei n.º 130/2026؛ ورقم 800 واط مأخوذ من البيان الصحفي للحكومة البرتغالية).** تتطلب الأنظمة بين 800W و30kW فقط إشعارًا إلكترونيًا مبسطًا ("Mera Comunicação Prévia") عبر هيئة DGEG بدلاً من التسجيل الكامل.',
+          '**لدى البرتغال نظام مبسّط مقنَّن: الأنظمة التي تصل إلى 800W من خرج التيار المتردد بدون تصدير إلى الشبكة معفاة تمامًا من أي رقابة مسبقة، وفقًا للمرسوم بقانون رقم Decreto-Lei n.º 15/2022 (بصيغته المعدّلة بموجب Decreto-Lei n.º 130/2026؛ ورقم 800 واط مأخوذ من البيان الصحفي للحكومة البرتغالية).** تتطلب الأنظمة بين 800W و30kW فقط إشعارًا إلكترونيًا مبسطًا ("Mera Comunicação Prévia") عبر هيئة DGEG بدلاً من التسجيل الكامل.',
         ],
       },
       stepByStep: {
@@ -626,7 +626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'كيفية تسجيل الطاقة الشمسية للشرفة: المتطلبات حسب الدولة',
-      description: 'متطلبات تسجيل الطاقة الشمسية للشرفة حسب الدولة، إضافة إلى نوع القابس والتكلفة النموذجية للمعدات حسب السوق — تم التحقق منها مقابل مصادر تنظيمية أولية حتى يوليو 2026.',
+      description: 'متطلبات تسجيل الطاقة الشمسية للشرفة حسب الدولة، مع نوع القابس وتكلفة المعدات النموذجية لكل سوق، مقروءة من مصادر تنظيمية أولية.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
@@ -664,17 +664,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '自国の登録要件を確認する必要があるバルコニーソーラー購入者',
     primaryTerm: 'バルコニーソーラーの登録',
     targetKeywords: ['バルコニーソーラー 登録', 'バルコニーソーラー 登録 必要', 'marktstammdatenregister balkonkraftwerk', '国別 バルコニーソーラー 登録'],
-    leadAnswerBlock: '**バルコニーソーラーの登録要件は、登録不要(ポルトガル、逆潮流なしで800W未満)から、小規模の免除がない完全な連系手続き(ブラジル、メキシコ)まで幅広くあります。まず自国の状況を確認してください。** プラグの種類と市場別の機材価格も扱います。',
+    leadAnswerBlock: '**バルコニーソーラーの登録要件は、登録不要(ポルトガル、逆潮流なしで800W未満、ポルトガル政府の報道発表による)から、小規模の免除がない完全な連系手続き(ブラジル、メキシコ)まで幅広くあります。まず自国の状況を確認してください。** プラグの種類と市場別の価格も扱います。',
     quickAnswerTop: {
       ja: {
         question: 'バルコニーソーラーシステムの登録は必要ですか?',
         answer: '完全に国によって異なります。ポルトガルでは、系統への逆潮流がない800W未満のシステムはあらゆる登録が免除されます。ドイツでは、単一の簡易なMarktstammdatenregister登録を使用します。米国は州ごとに異なり、連邦レベルの登録制度はありません。ブラジルとメキシコには小規模システムの免除が一切なく、システムの規模に関わらず完全な標準連系登録が適用されます。',
         bullets: [
           'ポルトガル:系統への逆潮流がない800W以下のシステムは登録不要',
-          'ドイツ:単一のMarktstammdatenregister登録のみで、別途の系統運用者への通知は不要 — EEG原文に基づき確認済み、蓄電池付きキットは例外',
+          'ドイツ:単一のMarktstammdatenregister登録のみで、別途の系統運用者への通知は不要 — ADACとVerbraucherzentraleによる(2026年11月20日に読み取った)、蓄電池付きキットは例外',
           '米国:州ごとに異なり、連邦レベルの登録要件はなし',
           'ブラジルとメキシコ:小規模システムの免除は一切なし — 規模に関わらず完全な標準登録が適用される',
-          'スペイン：王令244/2019のBOE条文（2026年12月23日に読み取った）にプラグイン専用の制度はなく、逆潮流防止装置を求め、専用回路なしで接続できる上限を800 VAとしている',
+          'スペイン：王令244/2019のBOE条文（2026年12月23日に読み取った）にプラグイン専用の制度はなく、余剰を流さない自家消費に逆潮流防止装置を求め、専用回路なしで接続できる上限を800 VAとしている',
         ],
         updatedDate: '2026-12-23',
       },
@@ -696,7 +696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '登録要件は、登録不要(ポルトガル、逆潮流なしで800W以下)から、小規模システムの免除がない完全な標準連系(ブラジル、メキシコ)まで幅広く、世界共通のデフォルトは存在しません。',
-          'ドイツは単一のMarktstammdatenregister登録のみで、別途の系統運用者への通知は不要です — § 8 EEG 2023の原文に基づいて確認済み。蓄電池付きバルコニーシステムは例外で、この簡易制度の対象外となり、MaStRに加えて系統運用者への登録も必要です(800Wまでの簡易手続きがありますが、まだ受け付けていない事業者もあります)。',
+          'ドイツは単一のMarktstammdatenregister登録のみで、別途の系統運用者への通知は不要です — ADACとVerbraucherzentraleによる(2026年11月20日に読み取った)。蓄電池付きバルコニーシステムは例外で、この簡易制度の対象外となり、MaStRに加えて系統運用者への登録も必要です(800Wまでの簡易手続きがありますが、まだ受け付けていない事業者もあります)。',
           '米国の登録要件は連邦統一基準がなく州ごとに異なります — 必ず自分の州を確認してください。',
           'スペイン：王令244/2019のBOE条文（2026年12月23日に読み取った）にプラグイン専用の制度はありませんが、逆潮流防止と800 VAの規則を定めています。キットに設置業者の証明書や登録が必要かどうかは書かれていないため、自治州にご確認ください。法的助言ではありません。',
           'プラグの種類と一般的な機材価格はいずれも国によって大きく異なります — 自国市場の数値が他国にも当てはまると仮定せず、下記の専用表を確認してください。',
@@ -742,7 +742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'portugal',
         title: 'ポルトガル',
         content: [
-          '**ポルトガルは、ここで扱う国の中で最も明確かつ最も確度の高い簡易制度を持っています。系統への逆潮流がない交流出力800W以下のシステムは、Decreto-Lei n.º 15/2022（Decreto-Lei n.º 130/2026による改正後。800Wという数値はポルトガル政府の報道発表によるもの）に基づき事前規制が完全に免除されます。** 800Wから30kWのシステムは、完全な登録ではなく、DGEGを通じた簡易なオンライン通知("Mera Comunicação Prévia")のみが必要です。',
+          '**ポルトガルには法制化された簡易制度があります。系統への逆潮流がない交流出力800W以下のシステムは、Decreto-Lei n.º 15/2022（Decreto-Lei n.º 130/2026による改正後。800Wという数値はポルトガル政府の報道発表によるもの）に基づき事前規制が完全に免除されます。** 800Wから30kWのシステムは、完全な登録ではなく、DGEGを通じた簡易なオンライン通知("Mera Comunicação Prévia")のみが必要です。',
         ],
       },
       stepByStep: {
@@ -783,7 +783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'バルコニーソーラーの登録方法:国別の要件',
-      description: '国別のバルコニーソーラー登録要件に加え、市場ごとのプラグの種類と一般的な機材価格を、一次規制情報源に基づいて検証。',
+      description: '国別のバルコニーソーラー登録要件に加え、市場ごとのプラグの種類と一般的な機材価格を、一次規制情報源から読み取って整理した詳しい解説ガイドです。',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
@@ -821,17 +821,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '需要确认所在国家阳台光伏注册要求的购买者',
     primaryTerm: '阳台光伏注册',
     targetKeywords: ['阳台光伏 注册', '阳台光伏 需要注册吗', 'marktstammdatenregister balkonkraftwerk', '各国阳台光伏注册要求'],
-    leadAnswerBlock: '**阳台光伏的注册要求从免注册(葡萄牙,不并网上传、800W以下)到没有小型系统豁免的完整并网流程(巴西、墨西哥)不等。请先核实所在国家的规定。** 本页还涵盖各市场的插头类型和典型硬件价格。',
+    leadAnswerBlock: '**阳台光伏的注册要求从免注册(葡萄牙,不并网上传、800W以下,据葡萄牙政府新闻稿)到没有小型系统豁免的完整并网流程(巴西、墨西哥)不等。请先查看所在国家的规定。** 本页还涵盖各市场的插头类型和典型价格。',
     quickAnswerTop: {
       zh: {
         question: '我的阳台光伏系统需要注册吗?',
         answer: '这完全取决于所在国家。葡萄牙对不向电网上传电力的800W以下系统免除一切注册;德国采用单一的简化版Marktstammdatenregister注册;美国因州而异,没有联邦层面的注册要求;巴西和墨西哥完全没有小型系统豁免——无论系统大小,都适用完整的标准并网注册流程。',
         bullets: [
           '葡萄牙:不向电网上传电力的800W及以下系统无需注册',
-          '德国:仅需在Marktstammdatenregister完成一次注册,无需单独通知电网运营商——已核对EEG原始条文,配储能的套件除外',
+          '德国:仅需在Marktstammdatenregister完成一次注册,无需单独通知电网运营商——据ADAC和Verbraucherzentrale(2026年11月20日阅读),配储能的套件除外',
           '美国:因州而异,没有联邦注册要求',
           '巴西和墨西哥:没有小型系统豁免——无论规模大小都适用完整标准注册',
-          '西班牙：RD 244/2019的BOE文本（2026年12月23日阅读）没有专门的即插即用制度；要求防逆流装置，并以800 VA作为无需专用回路即可接入的上限',
+          '西班牙：RD 244/2019的BOE文本（2026年12月23日阅读）没有专门的即插即用制度；要求不馈电的自用发电配备防逆流装置，并以800 VA作为无需专用回路即可接入的上限',
         ],
         updatedDate: '2026-12-23',
       },
@@ -853,7 +853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '注册要求从完全免注册(葡萄牙,700W及以下且不上传电网)到没有小型系统豁免的完整标准并网(巴西、墨西哥)不等——不存在放之四海而皆准的默认规则。',
-          '德国仅需在Marktstammdatenregister完成一次注册,无需单独通知电网运营商——已根据§ 8 EEG 2023原始条文核实。配储能的阳台系统是例外:它们完全不适用这套简化制度,需要在MaStR之外向电网运营商注册(800瓦以内有简化程序,但并非所有运营商都已受理)。',
+          '德国仅需在Marktstammdatenregister完成一次注册,无需单独通知电网运营商——据ADAC和Verbraucherzentrale(2026年11月20日阅读)。配储能的阳台系统是例外:它们完全不适用这套简化制度,需要在MaStR之外向电网运营商注册(800瓦以内有简化程序,但并非所有运营商都已受理)。',
           '美国的注册要求因州而异,没有联邦统一标准——请核实所在州的具体规定。',
           '西班牙：RD 244/2019的BOE文本（2026年12月23日阅读）没有专门的即插即用制度，但规定了防逆流和800 VA的规则；套件是否需要安装商证书或登记，文本没有说明，请向所在自治区确认。不构成法律意见。',
           '插头类型和典型硬件价格在各国之间差异明显——请查看下方专门表格,不要假设本地市场的数字适用于其他国家。',
@@ -899,7 +899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'portugal',
         title: '葡萄牙',
         content: [
-          '**在本页涵盖的所有国家中,葡萄牙拥有最清晰、来源最可靠的简化制度:根据Decreto-Lei n.º 15/2022(经Decreto-Lei n.º 130/2026修订;800瓦这一数字来自葡萄牙政府新闻稿),交流输出800W及以下且不向电网上传电力的系统完全免于事前审批。** 800W至30kW之间的系统只需通过DGEG提交简化的在线通知("Mera Comunicação Prévia"),无需完整注册。',
+          '**葡萄牙有一套已成文的简化制度:根据Decreto-Lei n.º 15/2022(经Decreto-Lei n.º 130/2026修订;800瓦这一数字来自葡萄牙政府新闻稿),交流输出800W及以下且不向电网上传电力的系统完全免于事前审批。** 800W至30kW之间的系统只需通过DGEG提交简化的在线通知("Mera Comunicação Prévia"),无需完整注册。',
         ],
       },
       stepByStep: {
@@ -940,7 +940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: '如何注册阳台光伏系统:各国要求详解',
-      description: '各国阳台光伏注册要求,以及各市场的插头类型和典型硬件价格——已核对一手监管资料来源。',
+      description: '各国阳台光伏注册要求,以及各市场的插头类型和典型硬件价格——内容读取自各国一手监管资料,并按国家逐项整理成表,便于逐一对照查看各国的注册流程和费用。',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
@@ -978,17 +978,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Acheteurs de solaire de balcon devant confirmer les exigences d\'enregistrement de leur pays',
     primaryTerm: 'enregistrement du solaire de balcon',
     targetKeywords: ['enregistrement solaire de balcon', 'dois-je enregistrer mon solaire de balcon', 'marktstammdatenregister balkonkraftwerk', 'enregistrement solaire de balcon par pays'],
-    leadAnswerBlock: '**Les exigences d\'enregistrement du solaire de balcon vont de l\'absence d\'enregistrement (Portugal, moins de 800 W sans injection) à un raccordement complet sans exemption pour petits systèmes (Brésil, Mexique). Vérifiez d\'abord votre pays.** La page couvre aussi le type de prise et le prix matériel habituel par marché.',
+    leadAnswerBlock: '**Les exigences d\'enregistrement du solaire de balcon vont de l\'absence d\'enregistrement (Portugal, moins de 800 W sans injection, selon le communiqué de presse du gouvernement portugais) à un raccordement complet sans exemption pour petits systèmes (Brésil, Mexique). Vérifiez d\'abord votre pays.**',
     quickAnswerTop: {
       fr: {
         question: 'Dois-je enregistrer mon système solaire de balcon ?',
         answer: 'Cela dépend entièrement de votre pays. Le Portugal exempte de tout enregistrement les systèmes de moins de 800 W sans injection sur le réseau. L\'Allemagne utilise un enregistrement simplifié unique dans le Marktstammdatenregister. Aux États-Unis, cela varie selon l\'État, sans enregistrement fédéral. Le Brésil et le Mexique n\'ont aucune exemption pour les petits systèmes — la procédure d\'enregistrement standard complète s\'applique quelle que soit la taille du système.',
         bullets: [
           'Portugal : aucun enregistrement nécessaire pour les systèmes ≤800 W sans injection sur le réseau (800 W selon le communiqué du gouvernement)',
-          'Allemagne : un enregistrement unique dans le Marktstammdatenregister, aucune notification séparée à l\'opérateur de réseau nécessaire — vérifié auprès du texte primaire de l\'EEG, à l\'exception des kits équipés de stockage',
+          'Allemagne : un enregistrement unique dans le Marktstammdatenregister, aucune notification séparée à l\'opérateur de réseau nécessaire — selon l\'ADAC et Verbraucherzentrale (lus le 20 novembre 2026), à l\'exception des kits équipés de stockage',
           'États-Unis : varie selon l\'État, aucune exigence d\'enregistrement fédérale',
           'Brésil et Mexique : aucune exemption pour les petits systèmes — l\'enregistrement standard complet s\'applique quelle que soit la taille',
-          'Espagne : le texte du BOE du RD 244/2019 (lu le 23 décembre 2026) n\'a pas de régime propre aux kits plug-in ; il exige un dispositif antivertido et fixe 800 VA comme limite pour se raccorder sans circuit dédié',
+          'Espagne : le texte du BOE du RD 244/2019 (lu le 23 décembre 2026) n\'a pas de régime propre aux kits plug-in ; il exige un dispositif antivertido pour l\'autoconsommation sans injection et fixe 800 VA comme limite pour se raccorder sans circuit dédié',
         ],
         updatedDate: '2026-12-23',
       },
@@ -1010,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Les exigences d\'enregistrement vont d\'aucune (Portugal, ≤800 W sans injection) à un raccordement standard complet sans exemption pour les petits systèmes (Brésil, Mexique) — il n\'existe pas de valeur par défaut universelle. (800 W selon le communiqué du gouvernement)',
-          'L\'Allemagne utilise un enregistrement unique dans le Marktstammdatenregister sans notification séparée à l\'opérateur de réseau — confirmé auprès du texte primaire du § 8 EEG 2023. Les systèmes de balcon équipés de stockage font exception : ils échappent entièrement à ce régime simplifié et nécessitent également un enregistrement auprès de l\'opérateur de réseau (une procédure simplifiée existe jusqu\'à 800 W, mais tous les opérateurs ne l\'acceptent pas encore).',
+          'L\'Allemagne utilise un enregistrement unique dans le Marktstammdatenregister sans notification séparée à l\'opérateur de réseau — selon l\'ADAC et Verbraucherzentrale (lus le 20 novembre 2026). Les systèmes de balcon équipés de stockage font exception : ils échappent entièrement à ce régime simplifié et nécessitent également un enregistrement auprès de l\'opérateur de réseau (une procédure simplifiée existe jusqu\'à 800 W, mais tous les opérateurs ne l\'acceptent pas encore).',
           'Les exigences d\'enregistrement aux États-Unis varient selon l\'État, sans norme fédérale — vérifiez votre État spécifique.',
           'Espagne : le texte du BOE du RD 244/2019 (lu le 23 décembre 2026) n\'a pas de régime propre aux kits plug-in, mais fixe des règles d\'antivertido et de 800 VA ; il ne dit pas si un kit nécessite un certificat d\'installateur ou une inscription au registre, renseignez-vous auprès de votre communauté autonome. Pas un avis juridique.',
           'Le type de prise et le prix matériel habituel varient tous deux de manière significative selon le pays — consultez le tableau dédié ci-dessous plutôt que de présumer que les chiffres de votre marché local s\'appliquent ailleurs.',
@@ -1056,7 +1056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'portugal',
         title: 'Portugal',
         content: [
-          '**Le Portugal dispose du régime simplifié le plus clair et le mieux documenté de tous les pays couverts ici : les systèmes jusqu\'à 800 W de sortie AC sans injection sur le réseau sont entièrement exemptés de contrôle préalable, conformément au Decreto-Lei n.º 15/2022 (modifié par le Decreto-Lei n.º 130/2026 ; le chiffre de 800 W provient du communiqué de presse du gouvernement portugais).** Les systèmes entre 800 W et 30 kW nécessitent uniquement une notification en ligne simplifiée (« Mera Comunicação Prévia ») via la DGEG plutôt qu\'un enregistrement complet.',
+          '**Le Portugal dispose d\'un régime simplifié codifié : les systèmes jusqu\'à 800 W de sortie AC sans injection sur le réseau sont entièrement exemptés de contrôle préalable, conformément au Decreto-Lei n.º 15/2022 (modifié par le Decreto-Lei n.º 130/2026 ; le chiffre de 800 W provient du communiqué de presse du gouvernement portugais).** Les systèmes entre 800 W et 30 kW nécessitent uniquement une notification en ligne simplifiée (« Mera Comunicação Prévia ») via la DGEG plutôt qu\'un enregistrement complet.',
         ],
       },
       stepByStep: {
@@ -1097,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Comment enregistrer un kit solaire de balcon : les exigences pays par pays',
-      description: 'Exigences d\'enregistrement du solaire de balcon par pays, ainsi que le type de prise et le coût matériel habituel par marché — vérifiés auprès de sources réglementaires primaires en juillet 2026.',
+      description: 'Exigences d\'enregistrement du solaire de balcon par pays, avec type de prise et coût matériel habituel par marché, lues dans des sources réglementaires.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1135,17 +1135,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: '자국의 등록 요건을 확인해야 하는 발코니 태양광 구매자',
     primaryTerm: '발코니 태양광 등록',
     targetKeywords: ['발코니 태양광 등록', '발코니 태양광 등록 필요한가요', 'marktstammdatenregister balkonkraftwerk', '국가별 발코니 태양광 등록'],
-    leadAnswerBlock: '**발코니 태양광 등록 요건은 등록이 필요 없는 경우(포르투갈, 역송전 없는 800W 미만)부터 소규모 예외가 없는 완전한 계통연계 절차(브라질, 멕시코)까지 다양합니다. 먼저 해당 국가를 확인하세요.** 시장별 플러그 유형과 일반적인 하드웨어 가격도 다룹니다.',
+    leadAnswerBlock: '**발코니 태양광 등록 요건은 등록이 필요 없는 경우(포르투갈, 역송전 없는 800W 미만, 포르투갈 정부 보도자료 기준)부터 소규모 예외가 없는 완전한 계통연계 절차(브라질, 멕시코)까지 다양합니다. 먼저 해당 국가를 확인하세요.** 시장별 플러그 유형과 일반적인 가격도 다룹니다.',
     quickAnswerTop: {
       ko: {
         question: '발코니 태양광 시스템을 등록해야 하나요?',
         answer: '전적으로 거주 국가에 따라 다릅니다. 포르투갈은 계통 역송전이 없는 800W 미만 시스템을 모든 등록에서 면제합니다. 독일은 단일 간소화된 Marktstammdatenregister 등록만 사용합니다. 미국은 주마다 다르며 연방 차원의 등록 제도는 없습니다. 브라질과 멕시코는 소규모 시스템 예외가 전혀 없어 시스템 규모와 관계없이 완전한 표준 계통연계 등록이 적용됩니다.',
         bullets: [
           '포르투갈: 계통 역송전이 없는 800W 이하 시스템은 등록 불필요',
-          '독일: 단일 Marktstammdatenregister 등록만 필요하며 별도의 계통운영자 통지는 불필요 — EEG 원문을 근거로 확인됨, 저장장치가 포함된 키트는 예외',
+          '독일: 단일 Marktstammdatenregister 등록만 필요하며 별도의 계통운영자 통지는 불필요 — ADAC와 Verbraucherzentrale 기준(2026년 11월 20일에 읽음), 저장장치가 포함된 키트는 예외',
           '미국: 주마다 다르며 연방 등록 요건 없음',
           '브라질과 멕시코: 소규모 시스템 예외 없음 — 규모와 관계없이 완전한 표준 등록 적용',
-          '스페인: 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은 판본)에는 플러그인 전용 제도가 없으며, 역조류 방지 장치를 요구하고 전용 회로 없이 연결할 수 있는 한도를 800 VA로 정합니다',
+          '스페인: 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은 판본)에는 플러그인 전용 제도가 없으며, 잉여 전력 없는 자가소비에 역조류 방지 장치를 요구하고 전용 회로 없이 연결할 수 있는 한도를 800 VA로 정합니다',
         ],
         updatedDate: '2026-12-23',
       },
@@ -1167,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           '등록 요건은 등록이 전혀 필요 없는 경우(포르투갈, 역송전 없이 800W 이하)부터 소규모 시스템 예외가 없는 완전한 표준 계통연계(브라질, 멕시코)까지 다양하며, 보편적인 기본값은 존재하지 않습니다.',
-          '독일은 별도의 계통운영자 통지 없이 단일 Marktstammdatenregister 등록만 필요합니다 — § 8 EEG 2023 원문을 근거로 확인됨. 저장장치가 포함된 발코니 시스템은 예외로, 이 간소화 제도에서 완전히 벗어나며 MaStR 외에 계통운영자에 대한 등록도 필요합니다(800W까지는 간소화 절차가 있으나 아직 모든 운영자가 받아주는 것은 아닙니다).',
+          '독일은 별도의 계통운영자 통지 없이 단일 Marktstammdatenregister 등록만 필요합니다 — ADAC와 Verbraucherzentrale 기준(2026년 11월 20일에 읽음). 저장장치가 포함된 발코니 시스템은 예외로, 이 간소화 제도에서 완전히 벗어나며 MaStR 외에 계통운영자에 대한 등록도 필요합니다(800W까지는 간소화 절차가 있으나 아직 모든 운영자가 받아주는 것은 아닙니다).',
           '미국의 등록 요건은 연방 표준 없이 주마다 다릅니다 — 해당 주를 반드시 확인하세요.',
           '스페인: 왕령 244/2019의 BOE 조문(2026년 12월 23일에 읽은 판본)에는 플러그인 전용 제도가 없지만 역조류 방지와 800 VA 규칙을 정합니다. 키트에 설치업체 인증서나 등록이 필요한지는 나오지 않으므로 자치주에 확인하십시오. 법률 자문이 아닙니다.',
           '플러그 유형과 일반적인 하드웨어 가격은 모두 국가마다 상당히 다릅니다 — 자국 시장의 수치가 다른 곳에도 적용된다고 가정하지 말고 아래 전용 표를 확인하세요.',
@@ -1213,7 +1213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'portugal',
         title: '포르투갈',
         content: [
-          '**포르투갈은 여기서 다루는 국가 중 가장 명확하고 근거가 확실한 간소화 제도를 갖추고 있습니다: Decreto-Lei n.º 15/2022(Decreto-Lei n.º 130/2026으로 개정됨; 800W라는 수치는 포르투갈 정부 보도자료에 따름)에 따라 계통 역송전이 없는 AC 출력 800W 이하 시스템은 사전 규제에서 완전히 면제됩니다.** 800W에서 30kW 사이 시스템은 완전한 등록이 아니라 DGEG를 통한 간소화된 온라인 통지("Mera Comunicação Prévia")만 필요합니다.',
+          '**포르투갈에는 법제화된 간소화 제도가 있습니다: Decreto-Lei n.º 15/2022(Decreto-Lei n.º 130/2026으로 개정됨; 800W라는 수치는 포르투갈 정부 보도자료에 따름)에 따라 계통 역송전이 없는 AC 출력 800W 이하 시스템은 사전 규제에서 완전히 면제됩니다.** 800W에서 30kW 사이 시스템은 완전한 등록이 아니라 DGEG를 통한 간소화된 온라인 통지("Mera Comunicação Prévia")만 필요합니다.',
         ],
       },
       stepByStep: {
@@ -1254,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: '발코니 태양광 등록 방법: 국가별 요건 안내',
-      description: '국가별 발코니 태양광 등록 요건과 시장별 플러그 유형 및 일반적인 하드웨어 비용을 2026년 7월 기준 1차 규제 자료를 근거로 검증했습니다.',
+      description: '국가별 발코니 태양광 등록 요건과 시장별 플러그 유형, 일반적인 하드웨어 비용을 1차 규제 자료에서 읽고 정리한 가이드입니다.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
@@ -1292,17 +1292,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Balkonkraftwerk-Käufer, die die Anmeldepflicht für ihr jeweiliges Land bestätigen möchten',
     primaryTerm: 'Balkonkraftwerk anmelden',
     targetKeywords: ['balkonkraftwerk anmelden', 'balkonkraftwerk anmeldung pflicht', 'marktstammdatenregister balkonkraftwerk', 'balkonkraftwerk anmeldung nach land'],
-    leadAnswerBlock: '**Die Anmeldepflicht für Balkonkraftwerke reicht von keiner Anmeldung (Portugal, unter 800 W ohne Netzeinspeisung) bis zum vollständigen Netzanschlussverfahren ohne Kleinanlagenausnahme (Brasilien, Mexiko). Prüfen Sie zuerst Ihr eigenes Land.**',
+    leadAnswerBlock: '**Die Anmeldepflicht für Balkonkraftwerke reicht von keiner Anmeldung (Portugal, unter 800 W ohne Netzeinspeisung, laut Pressemitteilung der portugiesischen Regierung) bis zum vollständigen Netzanschlussverfahren ohne Kleinanlagenausnahme (Brasilien, Mexiko). Prüfen Sie zuerst Ihr eigenes Land.**',
     quickAnswerTop: {
       de: {
         question: 'Muss ich mein Balkonkraftwerk anmelden?',
         answer: 'Das hängt vollständig von Ihrem Land ab. Portugal befreit Systeme unter 800 W ohne Netzeinspeisung von jeder Anmeldepflicht. Deutschland verwendet eine einzige vereinfachte Marktstammdatenregister-Anmeldung. In den USA variiert die Regelung je nach Bundesstaat, eine bundesweite Anmeldepflicht gibt es nicht. Brasilien und Mexiko kennen keine Kleinanlagenausnahme — unabhängig von der Systemgröße gilt die vollständige Standard-Netzanschlussanmeldung.',
         bullets: [
           'Portugal: keine Anmeldung für Systeme ≤ 800 W ohne Netzeinspeisung (800 W laut Pressemitteilung der Regierung)',
-          'Deutschland: einzige Marktstammdatenregister-Anmeldung, keine separate Netzbetreiber-Meldung — anhand des primären EEG-Gesetzestexts bestätigt, Balkonspeicher ausgenommen',
+          'Deutschland: einzige Marktstammdatenregister-Anmeldung, keine separate Netzbetreiber-Meldung — laut ADAC und Verbraucherzentrale (gelesen am 20. November 2026), Balkonspeicher ausgenommen',
           'USA: variiert je nach Bundesstaat, keine bundesweite Anmeldepflicht',
           'Brasilien und Mexiko: keine Kleinanlagenausnahme — vollständige Standard-Anmeldung unabhängig von der Größe',
-          'Spanien: Der BOE-Text des RD 244/2019 (gelesen am 23. Dezember 2026) enthält kein eigenes Steckersolar-Regime; er verlangt eine Antivertido-Einrichtung und nennt 800 VA als Grenze für den Anschluss ohne eigenen Stromkreis',
+          'Spanien: Der BOE-Text des RD 244/2019 (gelesen am 23. Dezember 2026) enthält kein eigenes Steckersolar-Regime; er verlangt für den Eigenverbrauch ohne Einspeisung eine Antivertido-Einrichtung und nennt 800 VA als Grenze für den Anschluss ohne eigenen Stromkreis',
         ],
         updatedDate: '2026-12-23',
       },
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         isTldr: true,
         items: [
           'Die Anmeldepflicht reicht von keiner Anmeldung (Portugal, ≤ 800 W ohne Einspeisung) bis zum vollständigen Standard-Netzanschluss ohne Kleinanlagenausnahme (Brasilien, Mexiko) — es gibt keine universelle Standardregelung. (800 W laut Pressemitteilung der Regierung)',
-          'Deutschland verwendet eine einzige Marktstammdatenregister-Anmeldung ohne separate Netzbetreiber-Meldung — anhand des primären § 8 EEG 2023-Gesetzestexts bestätigt. Balkonspeicher sind die Ausnahme: Sie fallen vollständig aus dieser vereinfachten Regelung heraus und benötigen zusätzlich eine Anmeldung beim Netzbetreiber (bis 800 W gibt es ein vereinfachtes Verfahren, das aber noch nicht jeder Netzbetreiber akzeptiert).',
+          'Deutschland verwendet eine einzige Marktstammdatenregister-Anmeldung ohne separate Netzbetreiber-Meldung — laut ADAC und Verbraucherzentrale (gelesen am 20. November 2026). Balkonspeicher sind die Ausnahme: Sie fallen vollständig aus dieser vereinfachten Regelung heraus und benötigen zusätzlich eine Anmeldung beim Netzbetreiber (bis 800 W gibt es ein vereinfachtes Verfahren, das aber noch nicht jeder Netzbetreiber akzeptiert).',
           'Die US-amerikanischen Anmeldepflichten variieren je nach Bundesstaat ohne bundesweiten Standard — prüfen Sie Ihren jeweiligen Bundesstaat.',
           'Spanien: Der BOE-Text des RD 244/2019 (gelesen am 23. Dezember 2026) enthält kein eigenes Steckersolar-Regime, legt aber Antivertido- und 800-VA-Regeln fest; ob ein Set eine Installateurbescheinigung oder einen Registereintrag braucht, steht nicht darin, fragen Sie Ihre Autonome Gemeinschaft. Keine Rechtsberatung.',
           'Steckertyp und typischer Hardware-Preis variieren je nach Land erheblich — nutzen Sie die spezielle Tabelle unten statt anzunehmen, dass die Werte Ihres Heimatmarkts woanders gelten.',
@@ -1370,7 +1370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'portugal',
         title: 'Portugal',
         content: [
-          '**Portugal verfügt über das klarste und am besten belegte vereinfachte Regime aller hier behandelten Länder: Systeme bis 800 W AC-Ausgang ohne Netzeinspeisung sind gemäß Decreto-Lei n.º 15/2022 (geändert durch Decreto-Lei n.º 130/2026; die 800-W-Angabe stammt aus der Pressemitteilung der portugiesischen Regierung) vollständig von der Vorabkontrolle befreit.** Systeme zwischen 800 W und 30 kW benötigen lediglich eine vereinfachte Online-Meldung (»Mera Comunicação Prévia«) über die DGEG statt einer vollständigen Anmeldung.',
+          '**Portugal hat ein gesetzlich geregeltes vereinfachtes Regime: Systeme bis 800 W AC-Ausgang ohne Netzeinspeisung sind gemäß Decreto-Lei n.º 15/2022 (geändert durch Decreto-Lei n.º 130/2026; die 800-W-Angabe stammt aus der Pressemitteilung der portugiesischen Regierung) vollständig von der Vorabkontrolle befreit.** Systeme zwischen 800 W und 30 kW benötigen lediglich eine vereinfachte Online-Meldung (»Mera Comunicação Prévia«) über die DGEG statt einer vollständigen Anmeldung.',
         ],
       },
       stepByStep: {
@@ -1411,7 +1411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Balkonkraftwerk anmelden: Länderübersicht der Anforderungen',
-      description: 'Anmeldepflicht für Balkonkraftwerke nach Land: Steckertypen und typische Hardware-Preise je Markt — geprüft anhand primärer Regulierungsquellen.',
+      description: 'Anmeldepflicht für Balkonkraftwerke nach Land: Steckertypen und typische Hardware-Preise je Markt, gelesen in primären Regulierungsquellen und Gesetzen.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-23',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },

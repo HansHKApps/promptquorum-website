@@ -186,7 +186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-23',
     audience: 'Lecteurs qui recherchent des informations sur EcoFlow en tant qu\'entreprise, distinct d\'une intention d\'achat comparatif',
     intro: 'EcoFlow, fondée à Shenzhen en 2017 par quatre cofondateurs, reste une société privée — contrairement à la cotation en bourse d\'Anker Innovations —, bien que des rapports de décembre 2025 évoquent une introduction en bourse envisagée aux États-Unis ; les sources lues par PromptQuorum ne montraient aucune cotation confirmée. La page américaine d\'EcoFlow (lue le 23 décembre 2026) affiche la batterie STREAM Ultra (1,92 kWh, extensible à 11,52 kWh) à 1 499 $ et en rupture de stock ; une note de cette page cite l\'Utah, le Maryland, le Connecticut et le Colorado pour l\'installation plug-in, alors que ses notes de bas de page indiquent que la vente et l\'installation plug-and-play ne sont disponibles qu\'en Utah (H.B. 340) ; les deux affirmations diffèrent. Pour comparer les batteries solaires de balcon avant l\'achat, voir plutôt la comparaison EcoFlow vs. Anker vs. Zendure — cette page ne couvre que l\'historique et la structure de l\'entreprise.',
-    leadAnswerBlock: '**EcoFlow est la marque de solaire de balcon d\'une entreprise privée fondée en 2017 à Shenzhen ; des rapports de décembre 2025 évoquent une introduction en bourse aux États-Unis.** La page américaine d\'EcoFlow (lue le 23 décembre 2026) affiche la STREAM Ultra à 1 499 $, en rupture de stock.',
+    leadAnswerBlock: '**EcoFlow est la marque de solaire de balcon d\'une entreprise privée fondée en 2017 à Shenzhen ; des rapports de décembre 2025 évoquent une introduction en bourse américaine.** La page américaine d\'EcoFlow (lue le 23 décembre 2026) affiche la STREAM Ultra à 1 499 $, épuisée.',
     sections: {
       tldr: {
         id: 'tldr',
@@ -214,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       timeline: {
         title: 'Chronologie d\'EcoFlow',
         image: '/images/ecoflow-balcony-solar-timeline-en.svg',
-        imageCaption: 'Année de fondation et noms des gammes de produits vérifiés ; les dates de lancement exactes de PowerStream/STREAM n\'ont pas été confirmées par une source primaire.',
+        imageCaption: 'Année de fondation et noms des gammes de produits tels que rapportés ; les dates de lancement exactes de PowerStream/STREAM n\'ont pas été confirmées par une source primaire.',
         content: 'L\'année de fondation d\'EcoFlow et le nom de la gamme STREAM correspondent aux sources lues par PromptQuorum. La STREAM Ultra a été lancée aux États-Unis en 2025 (couverture du lancement datée de mai 2025) et est affichée à 1 499 $ et en rupture de stock sur la page américaine d\'EcoFlow (lue le 23 décembre 2026), avec 1,92 kWh de capacité extensible à 11,52 kWh ; la STREAM Ultra X, plus grande (3,84 kWh), a suivi en Europe en août 2025. Sur cette même page, une note cite l\'Utah, le Maryland, le Connecticut et le Colorado pour l\'installation plug-in, alors que ses notes de bas de page indiquent que la vente et l\'installation plug-and-play ne sont disponibles qu\'en Utah (H.B. 340) ; les deux affirmations diffèrent. Les dates de lancement exactes des modèles PowerStream n\'ont pas pu être confirmées auprès d\'une source primaire dans cette recherche.',
       },
       lineup: {
@@ -299,8 +299,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       timeline: {
         title: 'EcoFlow年表',
         image: '/images/ecoflow-balcony-solar-timeline-en.svg',
-        imageCaption: '設立年と製品ラインの名称は確認済みですが、PowerStream/STREAMの正確な発売日は一次情報源で確認できませんでした。',
-        content: 'EcoFlowの設立年とSTREAM製品ラインの名称は確認済みです。STREAM Ultraは2025年に米国で発売され(発売報道は2025年5月付)、EcoFlow米国ページ(2026年12月23日閲覧)の掲載価格は1,499ドルで売り切れ、容量1.92kWhで11.52kWhまで拡張可能です。より大型のSTREAM Ultra X(3.84kWh)は2025年8月に欧州で続きました。同ページの注記ではプラグイン設置が可能な州としてユタ、メリーランド、コネチカット、コロラドを挙げる一方、脚注では販売とプラグアンドプレイ設置はユタ州のみとしています(H.B. 340)。2つの記載は一致しません。PowerStream各モデルの正確な発売日は、本調査では一次情報源で確認できていません。',
+        imageCaption: '設立年と製品ラインの名称は報じられたとおりですが、PowerStream/STREAMの正確な発売日は一次情報源で確認できませんでした。',
+        content: 'EcoFlowの設立年とSTREAM製品ラインの名称は、PromptQuorumが読んだ情報源と一致しています。STREAM Ultraは2025年に米国で発売され(発売報道は2025年5月付)、EcoFlow米国ページ(2026年12月23日閲覧)の掲載価格は1,499ドルで売り切れ、容量1.92kWhで11.52kWhまで拡張可能です。より大型のSTREAM Ultra X(3.84kWh)は2025年8月に欧州で続きました。同ページの注記ではプラグイン設置が可能な州としてユタ、メリーランド、コネチカット、コロラドを挙げる一方、脚注では販売とプラグアンドプレイ設置はユタ州のみとしています(H.B. 340)。2つの記載は一致しません。PowerStream各モデルの正確な発売日は、本調査では一次情報源で確認できていません。',
       },
       lineup: {
         title: 'STREAMラインナップ(AC出力)',
@@ -385,7 +385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'EcoFlow发展时间线',
         image: '/images/ecoflow-balcony-solar-timeline-en.svg',
         imageCaption: '成立年份及产品线名称按报道所述;PowerStream/STREAM的确切上市日期未能在一手资料中得到确认。',
-        content: 'EcoFlow的创立年份和STREAM产品线名称已核实。STREAM Ultra于2025年在美国推出(发布报道日期为2025年5月),EcoFlow美国页面(2026年12月23日读取)标价1,499美元且已售罄,容量1.92kWh,可扩展至11.52kWh;更大的STREAM Ultra X(3.84kWh)于2025年8月在欧洲推出。同一页面一条注释称犹他、马里兰、康涅狄格和科罗拉多可进行插电式安装,而脚注称销售和即插即用安装仅限犹他州(H.B. 340);两处说法不一致。PowerStream各型号的确切发布日期,本次研究未能向一手来源核实。',
+        content: 'EcoFlow的创立年份和STREAM产品线名称与PromptQuorum读取的资料一致。STREAM Ultra于2025年在美国推出(发布报道日期为2025年5月),EcoFlow美国页面(2026年12月23日读取)标价1,499美元且已售罄,容量1.92kWh,可扩展至11.52kWh;更大的STREAM Ultra X(3.84kWh)于2025年8月在欧洲推出。同一页面一条注释称犹他、马里兰、康涅狄格和科罗拉多可进行插电式安装,而脚注称销售和即插即用安装仅限犹他州(H.B. 340);两处说法不一致。PowerStream各型号的确切发布日期,本次研究未能向一手来源核实。',
       },
       lineup: {
         title: 'STREAM系列(AC输出功率)',
@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-23',
     audience: 'Lectores que investigan a EcoFlow como empresa, distinto de la intención de comparar para comprar',
     intro: 'EcoFlow, fundada en Shenzhen en 2017 por cuatro cofundadores, sigue siendo una empresa privada — a diferencia de Anker Innovations, que cotiza en bolsa —, aunque informes de diciembre de 2025 señalan que estaría considerando una salida a bolsa en Estados Unidos; las fuentes que PromptQuorum leyó no mostraban ninguna cotización confirmada. La página de EcoFlow para EE. UU. (leída el 23 de diciembre de 2026) lista la batería STREAM Ultra (1,92 kWh, ampliable a 11,52 kWh) a 1.499 USD y agotada; una nota de esa página nombra Utah, Maryland, Connecticut y Colorado para la instalación enchufable, mientras que sus notas al pie dicen que la venta y la instalación plug-and-play solo están disponibles en Utah (H.B. 340); las dos afirmaciones difieren. Si comparas baterías solares de balcón antes de comprar, consulta en su lugar la comparación EcoFlow vs. Anker vs. Zendure — esta página solo cubre la historia y estructura de la empresa.',
-    leadAnswerBlock: '**EcoFlow es la marca de solar de balcón de una empresa privada fundada en 2017 en Shenzhen; informes de diciembre de 2025 indican que estudia salir a bolsa en EE. UU.** Su página (leída el 23 de diciembre de 2026) lista la STREAM Ultra a 1.499 USD, agotada.',
+    leadAnswerBlock: '**EcoFlow es la marca de solar de balcón de una empresa privada fundada en 2017 (Shenzhen); informes de diciembre de 2025 indican que estudia salir a bolsa en EE. UU.** Su página (leída el 23 de diciembre de 2026) lista la STREAM Ultra a 1.499 USD, agotada.',
     sections: {
       tldr: {
         id: 'tldr',
@@ -526,7 +526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     dateModified: '2026-12-23',
     audience: 'Leitores que pesquisam a EcoFlow como empresa, diferente da intenção de comparação para compra',
     intro: 'A EcoFlow, fundada em Shenzhen em 2017 por quatro cofundadores, continua sendo uma empresa de capital fechado — diferente da Anker Innovations, que é negociada em bolsa —, embora relatos de dezembro de 2025 apontem que ela estaria avaliando uma oferta pública inicial nos Estados Unidos; as fontes lidas pela PromptQuorum não mostravam nenhuma listagem confirmada. A página da EcoFlow nos EUA (lida em 23 de dezembro de 2026) lista a bateria STREAM Ultra (1,92 kWh, expansível para 11,52 kWh) a US$ 1.499 e esgotada; uma nota dessa página cita Utah, Maryland, Connecticut e Colorado para a instalação plug-in, enquanto as notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340); as duas afirmações diferem. Se você está comparando baterias solares de varanda antes de comprar, consulte a comparação EcoFlow vs. Anker vs. Zendure — esta página trata apenas do histórico e da estrutura da empresa.',
-    leadAnswerBlock: '**A EcoFlow é a marca de energia solar de varanda de uma empresa privada fundada em 2017 em Shenzhen; relatos de dezembro de 2025 indicam que avalia um IPO nos EUA.** A página dela (lida em 23 de dezembro de 2026) lista a STREAM Ultra a US$ 1.499, esgotada.',
+    leadAnswerBlock: '**EcoFlow é a marca de solar de varanda de uma empresa privada fundada em 2017 em Shenzhen; relatos de dezembro de 2025 indicam que avalia um IPO nos EUA.** A página dela (lida em 23 de dezembro de 2026) lista a STREAM Ultra a US$ 1.499, esgotada.',
     sections: {
       tldr: {
         id: 'tldr',
@@ -554,7 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       timeline: {
         title: 'Linha do tempo da EcoFlow',
         image: '/images/ecoflow-balcony-solar-timeline-en.svg',
-        imageCaption: 'Ano de fundação e nomes das linhas de produtos confirmados; as datas exatas de lançamento do PowerStream/STREAM não foram confirmadas em fonte primária.',
+        imageCaption: 'Ano de fundação e nomes das linhas de produtos conforme relatado; as datas exatas de lançamento do PowerStream/STREAM não foram confirmadas em fonte primária.',
         content: 'O ano de fundação da EcoFlow e o nome da linha STREAM coincidem com as fontes lidas pela PromptQuorum. A STREAM Ultra foi lançada nos EUA em 2025 (cobertura do lançamento datada de maio de 2025) e está listada a US$ 1.499 e esgotada na página da EcoFlow nos EUA (lida em 23 de dezembro de 2026), com 1,92 kWh de capacidade expansível para 11,52 kWh; a STREAM Ultra X, maior (3,84 kWh), chegou à Europa em agosto de 2025. A mesma página cita Utah, Maryland, Connecticut e Colorado para a instalação plug-in em uma nota, enquanto as notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340); as duas afirmações diferem. As datas de lançamento exatas dos modelos PowerStream não puderam ser confirmadas em uma fonte primária nesta pesquisa.',
       },
       lineup: {
@@ -593,7 +593,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Onde os produtos da EcoFlow são fabricados?', a: 'A EcoFlow tem sede em Shenzhen, China. A PromptQuorum não conferiu onde os produtos individuais da EcoFlow, Anker ou Zendure são fabricados, portanto esta página não faz nenhuma afirmação sobre locais de fábrica.' },
           { q: 'O que é a linha STREAM?', a: 'STREAM é a família de microinversores e armazenamento em bateria da EcoFlow para energia solar de varanda. A STREAM Ultra, o modelo americano mais bem documentado, oferece 1,92 kWh de capacidade, expansível para 11,52 kWh, e está listada a US$ 1.499 e esgotada na página da EcoFlow nos EUA (lida em 23 de dezembro de 2026). Na Europa, a STREAM Ultra X, maior (3,84 kWh, 2.300 W de potência AC contínua), foi lançada em agosto de 2025 por €1.299 em pré-venda e €1.499 de preço recomendado (segundo a ESS News).' },
           { q: 'Em quais estados americanos é possível comprar produtos de energia solar de varanda da EcoFlow?', a: 'A página da EcoFlow nos EUA (lida em 23 de dezembro de 2026) diz em uma nota que a instalação plug-in é atualmente permitida em Utah, Maryland, Connecticut e Colorado, enquanto as notas de rodapé dizem que a venda e a instalação plug-and-play estão disponíveis apenas em Utah (H.B. 340). As duas afirmações diferem, então consulte a EcoFlow e as regras do seu estado; uma menção legislativa por si só não confirma disponibilidade no varejo. Isto não é aconselhamento jurídico.' },
-          { q: 'O hardware de energia solar de varanda da EcoFlow tem certificação UL 3700?', a: 'Não, até onde conseguimos apurar. A UL 3700, norma de segurança americana para energia solar de varanda publicada em dezembro de 2025, tem um primeiro produto descrito como em conformidade, o microinversor Hoymiles HiFlow Pro (julho de 2026, segundo a Hoymiles; a InsideEVs observou que ele foi projetado para atender à norma, sem certificação da UL Solutions). A PromptQuorum não encontrou nenhuma fonte que cite um produto da EcoFlow como em conformidade ou certificado UL 3700.' },
+          { q: 'O hardware de energia solar de varanda da EcoFlow tem certificação UL 3700?', a: 'Não, segundo as fontes que a PromptQuorum leu. A UL 3700, norma de segurança americana para energia solar de varanda publicada em dezembro de 2025, tem um primeiro produto descrito como em conformidade, o microinversor Hoymiles HiFlow Pro (julho de 2026, segundo a Hoymiles; a InsideEVs observou que ele foi projetado para atender à norma, sem certificação da UL Solutions). A PromptQuorum não encontrou nenhuma fonte que cite um produto da EcoFlow como em conformidade ou certificado UL 3700.' },
           { q: 'A PromptQuorum conferiu a certificação europeia da EcoFlow junto aos organismos certificadores?', a: 'Não. A EcoFlow declara certificação de conexão à rede VDE-AR-N 4105 e certificação TÜV Rheinland para seus produtos do mercado da UE, mas são declarações da própria EcoFlow; a PromptQuorum não as conferiu junto aos órgãos certificadores.' },
           { q: 'Como a posição da EcoFlow na cadeia de suprimentos se compara à da Anker SOLIX?', a: 'As duas empresas vendem kits e armazenamento de energia solar de varanda sob marca própria e desenvolvem seus próprios produtos de bateria e microinversor, diferente de fabricantes de painéis ou revendedores de kits; a PromptQuorum não conferiu quem fabrica o hardware.' },
           { q: 'A bateria STREAM Ultra da EcoFlow oferece controle local sem a nuvem?', a: 'A EcoFlow informa que os recursos completos da STREAM Ultra exigem o app da EcoFlow e Wi-Fi. A PromptQuorum não testou o controle local; a publicação da EcoFlow sobre o Local Mode (datada de 26 de novembro de 2026) integra o Local Mode apenas à série STREAM 5000, e a STREAM Ultra só pode funcionar dentro de uma sessão Local Mode de um sistema da série 5000. O microinversor EZ1 da APsystems documenta uma API HTTP local; no caso da Zendure, relatos da comunidade indicam que a API local da SolarFlow 800 Pro precisa ser ativada no app e que os modelos mais antigos dependem da nuvem.' },
@@ -640,7 +640,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الجدول الزمني لـ EcoFlow',
         image: '/images/ecoflow-balcony-solar-timeline-en.svg',
         imageCaption: 'سنة التأسيس وأسماء خطوط المنتجات كما وردت في المصادر؛ لم يتم تأكيد تواريخ الإطلاق الدقيقة لـ PowerStream/STREAM من مصدر أساسي.',
-        content: 'سنة تأسيس EcoFlow وتسمية خط STREAM مؤكدتان. أُطلقت STREAM Ultra في الولايات المتحدة عام 2025 (تغطية الإطلاق بتاريخ مايو 2025) وهي مدرجة بسعر 1,499 دولارًا مع إشارة نفاد المخزون في صفحة EcoFlow الأمريكية (قُرئت في 23 ديسمبر 2026)، بسعة 1.92 كيلوواط ساعة قابلة للتوسع إلى 11.52 كيلوواط ساعة؛ ثم تبعتها STREAM Ultra X الأكبر (3.84 كيلوواط ساعة) في أوروبا في أغسطس 2025. وتذكر ملاحظة في الصفحة نفسها أوتا وماريلاند وكونيتيكت وكولورادو للتركيب بالتوصيل المباشر، بينما تقول حواشيها إن البيع والتركيب بالتوصيل المباشر متاحان في أوتا فقط (H.B. 340)؛ والعبارتان مختلفتان. ولم يتسنَّ في هذا البحث تأكيد تواريخ الإطلاق الدقيقة لطرازات PowerStream من مصدر أولي.',
+        content: 'سنة تأسيس EcoFlow وتسمية خط STREAM تطابقان المصادر التي قرأتها PromptQuorum. أُطلقت STREAM Ultra في الولايات المتحدة عام 2025 (تغطية الإطلاق بتاريخ مايو 2025) وهي مدرجة بسعر 1,499 دولارًا مع إشارة نفاد المخزون في صفحة EcoFlow الأمريكية (قُرئت في 23 ديسمبر 2026)، بسعة 1.92 كيلوواط ساعة قابلة للتوسع إلى 11.52 كيلوواط ساعة؛ ثم تبعتها STREAM Ultra X الأكبر (3.84 كيلوواط ساعة) في أوروبا في أغسطس 2025. وتذكر ملاحظة في الصفحة نفسها أوتا وماريلاند وكونيتيكت وكولورادو للتركيب بالتوصيل المباشر، بينما تقول حواشيها إن البيع والتركيب بالتوصيل المباشر متاحان في أوتا فقط (H.B. 340)؛ والعبارتان مختلفتان. ولم يتسنَّ في هذا البحث تأكيد تواريخ الإطلاق الدقيقة لطرازات PowerStream من مصدر أولي.',
       },
       lineup: {
         title: 'تشكيلة STREAM (خرج التيار المتردد)',

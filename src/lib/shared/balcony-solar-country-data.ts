@@ -297,7 +297,7 @@ export const COUNTRY_DATA: CountryEntry[] = [
     avgYieldKwhPerKwp: null,
     avgYieldNote: 'Spain-specific figure not obtained this pass; broader Mediterranean/southern Europe range (1,200–1,700 kWh/kWp) is a regional estimate, not Spain-specific — do not present as a precise Spain figure.',
     typicalPrice: '€589–€999 for a 600–800W kit',
-    typicalPriceVerified: true,
+    typicalPriceVerified: false, // price not re-checked since 2026-07-02 (header note); flag corrected 2026-12-23
     sourceUrls: [
       'https://www.boe.es/buscar/act.php?id=BOE-A-2019-5089',
       'https://wwwhatsnew.com',
