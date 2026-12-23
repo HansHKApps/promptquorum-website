@@ -1,27 +1,25 @@
 /**
- * Verified AI model knowledge cutoff data.
- * Single source of truth — both ai-model-knowledge-cutoff-dates (Bite) and
+ * AI model knowledge cutoff data, as stated on provider pages.
+ * Single source of truth: both ai-model-knowledge-cutoff-dates (Bite) and
  * knowledge-cutoffs-and-geo (PE long-form) import from here.
- * Update once; both articles re-render automatically.
  *
- * Verification policy:
- *  - cutoffDate: primary source only (model card, official docs, technical report).
- *    If unverified, value is 'Not publicly disclosed'.
- *  - sourceUrl: direct link to the primary source used to verify cutoffDate.
- *  - hasLiveSearch: whether the model searches the live web BY DEFAULT for end users.
- *    Tool-use integrations that must be explicitly wired are NOT counted as "default on".
+ * Policy:
+ *  - cutoffDate: only what the provider's own page states ('YYYY-MM').
+ *    If the page read states no cutoff, the value is 'Not stated on page read'.
+ *  - sourceUrl: the provider page the value was read from.
+ *  - hasLiveSearchDefault: true only where the provider's own page says the
+ *    product searches the web automatically for end users. API tools that
+ *    the developer must switch on are NOT counted as default-on.
+ *  - searchLayer: 'Not named by provider' when the provider page does not name
+ *    its search partner; never filled in from press or third-party guesses.
  *
- * Last fact-checked: 2026-11-20
+ * Pages read on 2026-12-23.
  */
 
 export type SearchLayer =
-  | 'Bing'
-  | 'Google'
-  | 'X (Twitter)'
-  | 'Brave / Web'
-  | 'Web-native'
+  | 'Not named by provider'
   | 'Tool-use only'
-  | 'None';
+  | 'None built in';
 
 export type Deployment = 'Cloud only' | 'Local only' | 'Both';
 export type License = 'Open weights' | 'Proprietary';
@@ -29,10 +27,10 @@ export type License = 'Open weights' | 'Proprietary';
 export interface ModelCutoffEntry {
   modelName: string;
   vendor: string;
-  /** 'YYYY-MM' for verified dates, 'Not publicly disclosed' otherwise */
+  /** 'YYYY-MM' where the provider page states one, 'Not stated on page read' otherwise */
   cutoffDate: string;
   cutoffVerified: boolean;
-  /** true = live web search ON by default for end users (not opt-in / API tool) */
+  /** true = provider page says web search runs automatically for end users */
   hasLiveSearchDefault: boolean;
   searchLayer: SearchLayer;
   searchNote?: string;
@@ -42,258 +40,213 @@ export interface ModelCutoffEntry {
   sourceNote?: string;
 }
 
+const NOT_STATED = 'Not stated on page read';
+const CLAUDE_URL = 'https://platform.claude.com/docs/en/models/overview';
+const OPENAI_URL = 'https://developers.openai.com/api/docs/models';
+const OPENAI_SEARCH_NOTE =
+  'The ChatGPT search help page says ChatGPT may search the web automatically; it does not name the search partner.';
+const CLAUDE_SEARCH_NOTE = 'Anthropic documents web search as a tool the developer adds to the request.';
+const GEMINI_SEARCH_NOTE =
+  'Google documents Grounding with Google Search as a tool the developer adds. The Gemini app was not covered by the pages read.';
+const LOCAL_SEARCH_NOTE = 'Open-weight model; search comes from the app or code that runs it.';
+
 // ─── CLOUD MODELS ─────────────────────────────────────────────────────────────
 
 export const CLOUD_MODELS: ModelCutoffEntry[] = [
   {
-    modelName: 'Claude Opus 5.5',
+    modelName: 'Claude Opus 5.6 / Sonnet 5.6',
+    vendor: 'Anthropic',
+    cutoffDate: '2026-10',
+    cutoffVerified: true,
+    hasLiveSearchDefault: false,
+    searchLayer: 'Tool-use only',
+    searchNote: CLAUDE_SEARCH_NOTE,
+    license: 'Proprietary',
+    deployment: 'Cloud only',
+    sourceUrl: CLAUDE_URL,
+    sourceNote: 'Per the Anthropic model overview, read on 2026-12-23: reliable knowledge cutoff and training data cutoff October 2026; released 2026-12-21.',
+  },
+  {
+    modelName: 'Claude Fable 5.2 / Haiku 5.5',
     vendor: 'Anthropic',
     cutoffDate: '2026-06',
     cutoffVerified: true,
     hasLiveSearchDefault: false,
     searchLayer: 'Tool-use only',
-    searchNote:
-      'Anthropic publishes a reliable knowledge cutoff (June 2026) separate from the broader training cutoff. Tool-based web access; does not browse by default.',
+    searchNote: CLAUDE_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://platform.claude.com/docs/en/about-claude/models/overview',
-    sourceNote: 'Reliable knowledge cutoff and training data cutoff both June 2026 per Anthropic model overview (re-checked 2026-11-20); supersedes Claude Opus 5.',
+    sourceUrl: CLAUDE_URL,
+    sourceNote: 'Per the Anthropic model overview, read on 2026-12-23: reliable knowledge cutoff and training data cutoff June 2026.',
   },
   {
-    modelName: 'Claude Fable 5.2 / Sonnet 5.5 / Haiku 5.5',
+    modelName: 'Claude Opus 5.5 / Sonnet 5.5 (legacy)',
     vendor: 'Anthropic',
     cutoffDate: '2026-06',
     cutoffVerified: true,
     hasLiveSearchDefault: false,
     searchLayer: 'Tool-use only',
-    searchNote:
-      'Same June 2026 reliable knowledge cutoff as Claude Opus 5.5. Tool-based web access; does not browse by default.',
+    searchNote: CLAUDE_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://platform.claude.com/docs/en/about-claude/models/overview',
-    sourceNote: 'Anthropic model overview (checked 2026-11-20) lists a reliable knowledge cutoff of June 2026 for Claude Fable 5.2, Claude Sonnet 5.5 and Claude Haiku 5.5, the same as Claude Opus 5.5.',
+    sourceUrl: CLAUDE_URL,
+    sourceNote: 'Per the Anthropic model overview, read on 2026-12-23: June 2026; status "Active (legacy)" (previous generation).',
   },
   {
-    modelName: 'Claude Opus 5 (previous generation)',
-    vendor: 'Anthropic',
-    cutoffDate: '2026-05',
-    cutoffVerified: true,
-    hasLiveSearchDefault: false,
-    searchLayer: 'Tool-use only',
-    searchNote:
-      'Anthropic publishes two dates: reliable knowledge cutoff (May 2026) vs broader training cutoff. Tool-based web access; does not browse by default.',
-    license: 'Proprietary',
-    deployment: 'Cloud only',
-    sourceUrl: 'https://platform.claude.com/docs/en/about-claude/models/overview',
-    sourceNote: 'Reliable knowledge cutoff May 2026 per Anthropic model overview; superseded by Claude Opus 5.5 and now listed as a legacy model.',
-  },
-  {
-    modelName: 'GPT-6.2 Astra (ChatGPT)',
+    modelName: 'GPT-6.3 Astra',
     vendor: 'OpenAI',
     cutoffDate: '2026-05',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Bing',
-    searchNote:
-      'Live web via Bing in the ChatGPT product, triggered by model or user. Supersedes GPT-6 Astra; released alongside GPT-6.2 Sol.',
+    searchLayer: 'Not named by provider',
+    searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://developers.openai.com/api/docs/models',
-    sourceNote: 'Knowledge cutoff May 18, 2026 for GPT-6.2 Astra per OpenAI model documentation (checked 2026-11-20; released Nov 17, 2026).',
+    sourceUrl: 'https://developers.openai.com/api/docs/models/gpt-6.3-astra',
+    sourceNote: 'Per the OpenAI model page, read on 2026-12-23: knowledge cutoff May 18, 2026.',
   },
   {
-    modelName: 'GPT-6.2 Sol (ChatGPT)',
+    modelName: 'GPT-6.2 Sol',
     vendor: 'OpenAI',
     cutoffDate: '2026-06',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Bing',
-    searchNote:
-      'Live web via Bing in the ChatGPT product, triggered by model or user. Supersedes GPT-6.1 Sol; released alongside GPT-6.2 Astra. GPT-6 Luna (cost-optimized tier) is unaffected by this release and keeps its May 2026 cutoff.',
+    searchLayer: 'Not named by provider',
+    searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://developers.openai.com/api/docs/models',
-    sourceNote: 'Knowledge cutoff June 1, 2026 for GPT-6.2 Sol per OpenAI model documentation (checked 2026-11-20; released Nov 17, 2026 with GPT-6.2 Astra).',
+    sourceUrl: OPENAI_URL,
+    sourceNote: 'Per the OpenAI models page, read on 2026-12-23: knowledge cutoff June 1, 2026.',
   },
   {
-    modelName: 'GPT-6.1 Terra (ChatGPT)',
+    modelName: 'GPT-6.1 Terra',
     vendor: 'OpenAI',
     cutoffDate: '2026-06',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Bing',
-    searchNote:
-      'Live web via Bing in the ChatGPT product, triggered by model or user. OpenAI positions Terra as the faster, efficient tier for visual reasoning and computer use; the API lists web search among its supported tools.',
+    searchLayer: 'Not named by provider',
+    searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://developers.openai.com/api/docs/models',
-    sourceNote: 'Knowledge cutoff June 1, 2026 for GPT-6.1 Terra per OpenAI model documentation (checked 2026-11-20).',
+    sourceUrl: OPENAI_URL,
+    sourceNote: 'Per the OpenAI models page, read on 2026-12-23: knowledge cutoff June 1, 2026.',
   },
   {
-    modelName: 'GPT-6 Luna (ChatGPT)',
+    modelName: 'GPT-6 Luna',
     vendor: 'OpenAI',
     cutoffDate: '2026-05',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Bing',
-    searchNote:
-      'Live web via Bing in the ChatGPT product, triggered by model or user. OpenAI positions Luna for cost-sensitive, high-volume workloads; it is not superseded by GPT-6.2.',
+    searchLayer: 'Not named by provider',
+    searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://developers.openai.com/api/docs/models',
-    sourceNote: 'Knowledge cutoff May 18, 2026 for GPT-6 Luna per OpenAI model documentation (checked 2026-11-20).',
+    sourceUrl: OPENAI_URL,
+    sourceNote: 'Per the OpenAI models page, read on 2026-12-23: knowledge cutoff May 18, 2026.',
   },
   {
-    modelName: 'GPT-6 Astra / GPT-6.1 Sol (previous generation)',
+    modelName: 'GPT-6.2 Astra (previous generation)',
     vendor: 'OpenAI',
-    cutoffDate: '2026-04',
+    cutoffDate: '2026-05',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Bing',
-    searchNote:
-      'Live web via Bing in the ChatGPT product, triggered by model or user. GPT-6 Luna (cost-optimized tier) has a May 2026 cutoff and is not superseded by this release. The GPT-6 family superseded GPT-5.6; GPT-6 Astra and GPT-6.1 Sol are now themselves superseded by GPT-6.2 Astra and GPT-6.2 Sol.',
+    searchLayer: 'Not named by provider',
+    searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://developers.openai.com/api/docs/models',
-    sourceNote: 'April 2026 knowledge cutoff for GPT-6 Astra and GPT-6.1 Sol per OpenAI model documentation (checked 2026-10-18); superseded 2026-11-17 by GPT-6.2 Astra and GPT-6.2 Sol.',
+    sourceUrl: OPENAI_URL,
+    sourceNote: 'Per the OpenAI model page, read on 2026-12-23: knowledge cutoff May 18, 2026; GPT-6.3 Astra is the newer Astra model.',
   },
   {
-    modelName: 'GPT-5.6 (previous generation)',
-    vendor: 'OpenAI',
-    cutoffDate: '2026-02',
-    cutoffVerified: true,
-    hasLiveSearchDefault: true,
-    searchLayer: 'Bing',
-    searchNote:
-      'Live web via Bing, triggered by model or user. The GPT-5.6 family shares a Feb 2026 training cutoff and has been superseded by the GPT-6 family on OpenAI\'s models page.',
-    license: 'Proprietary',
-    deployment: 'Cloud only',
-    sourceUrl: 'https://developers.openai.com/api/docs/models',
-    sourceNote: 'Feb 16, 2026 cutoff per OpenAI model documentation for the GPT-5.6 family; superseded by GPT-6 Astra, GPT-6.1 Sol and GPT-6 Luna.',
-  },
-  {
-    modelName: 'GPT-4o (legacy)',
+    modelName: 'GPT-4o (deprecated)',
     vendor: 'OpenAI',
     cutoffDate: '2023-10',
     cutoffVerified: true,
     hasLiveSearchDefault: true,
-    searchLayer: 'Bing',
-    searchNote:
-      'Legacy model still available via API. Oct 2023 cutoff; live Bing search available in ChatGPT product.',
+    searchLayer: 'Not named by provider',
+    searchNote: OPENAI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://platform.openai.com/docs/models/gpt-4o',
-    sourceNote: 'Knowledge cutoff date per OpenAI model card.',
+    sourceUrl: 'https://developers.openai.com/api/docs/models/gpt-4o',
+    sourceNote: 'Per the OpenAI model page, read on 2026-12-23: October 1, 2023 knowledge cutoff, status Deprecated; no shutdown date on the page read.',
   },
   {
-    modelName: 'Gemini 4 (Argon / Carbon / Hydrogen / Neon)',
+    modelName: 'Gemini 4 (Argon, Carbon, Hydrogen, Neon)',
     vendor: 'Google',
     cutoffDate: '2026-03',
     cutoffVerified: true,
-    hasLiveSearchDefault: true,
-    searchLayer: 'Google',
-    searchNote:
-      'Google Search grounding is available across the Gemini apps and Vertex AI (carried over from the Gemini 3.x entry; not separately re-verified for the Gemini 4 models).',
+    hasLiveSearchDefault: false,
+    searchLayer: 'Tool-use only',
+    searchNote: GEMINI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://deepmind.google/models/model-cards/gemini-4-neon/',
-    sourceNote: 'The Google DeepMind model cards for Gemini 4 Argon (published Oct 13, 2026), Carbon (Nov 10), Hydrogen (Nov 12) and Neon (Nov 18) each state a knowledge cutoff of March 2026, with the caveat that knowledge may be less current in some domains (checked 2026-11-20). Gemini 4 Neon is the most recent release.',
+    sourceUrl: 'https://deepmind.google/models/model-cards/gemini-4-carbon/',
+    sourceNote: 'Per the Google DeepMind model cards, read on 2026-12-23: knowledge cutoff March 2026, "but in some domains the model\'s knowledge may be less up to date".',
   },
   {
-    modelName: 'Gemini 3.1 Pro (previous generation)',
+    modelName: 'Gemini Helium',
     vendor: 'Google',
-    cutoffDate: '2025-01',
+    cutoffDate: '2026-03',
     cutoffVerified: true,
-    hasLiveSearchDefault: true,
-    searchLayer: 'Google',
-    searchNote:
-      'Natively integrated with Google Search — effectively real-time despite the Jan 2025 training cutoff. Google Search grounding available in Gemini apps and Vertex AI.',
+    hasLiveSearchDefault: false,
+    searchLayer: 'Tool-use only',
+    searchNote: GEMINI_SEARCH_NOTE,
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://deepmind.google/models/gemini/pro/',
-    sourceNote: 'Jan 2025 cutoff for Gemini 3.x generation per Google documentation; superseded by the Gemini 4 models.',
+    sourceUrl: 'https://deepmind.google/models/model-cards/gemini-helium/',
+    sourceNote: 'Per the Google DeepMind model card (published 18 December 2026), read on 2026-12-23: March 2026; the card says it is adapted from Gemini 4 Hydrogen.',
+  },
+  {
+    modelName: 'Gemini 3.8 Flash',
+    vendor: 'Google',
+    cutoffDate: '2026-03',
+    cutoffVerified: true,
+    hasLiveSearchDefault: false,
+    searchLayer: 'Tool-use only',
+    searchNote: GEMINI_SEARCH_NOTE,
+    license: 'Proprietary',
+    deployment: 'Cloud only',
+    sourceUrl: 'https://deepmind.google/models/model-cards/gemini-3-8-flash/',
+    sourceNote: 'Per the Google DeepMind model card, read on 2026-12-23: March 2026; in some domains limited to January 2025.',
   },
   {
     modelName: 'Grok 4.7',
     vendor: 'xAI',
     cutoffDate: '2026-05',
     cutoffVerified: true,
-    hasLiveSearchDefault: true,
-    searchLayer: 'X (Twitter)',
-    searchNote:
-      'The consumer grok.com app searches the web and X live by default. The API is opt-in: Web Search and X Search must be enabled as explicit server-side tools, and without them the model is limited to its training cutoff.',
+    hasLiveSearchDefault: false,
+    searchLayer: 'Tool-use only',
+    searchNote: 'xAI documents Web Search and X Search as server-side tools enabled through the API tools array.',
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://docs.x.ai/developers/models',
-    sourceNote: 'May 2026 knowledge cutoff for Grok 4.7 per xAI developer documentation (checked 2026-10-18); supersedes Grok 4.6.',
-  },
-  {
-    modelName: 'Grok 4.6 (previous generation)',
-    vendor: 'xAI',
-    cutoffDate: '2026-02',
-    cutoffVerified: true,
-    hasLiveSearchDefault: true,
-    searchLayer: 'X (Twitter)',
-    searchNote:
-      'The consumer grok.com app searches the web and X live by default. The API is opt-in: Web Search and X Search must be enabled as explicit server-side tools, and without them the model is limited to its Feb 2026 training cutoff.',
-    license: 'Proprietary',
-    deployment: 'Cloud only',
-    sourceUrl: 'https://docs.x.ai/developers/models',
-    sourceNote: 'Feb 1, 2026 cutoff for Grok 4.6 per xAI developer documentation; superseded by Grok 4.7.',
+    sourceUrl: 'https://docs.grok.com/developers/models',
+    sourceNote: 'Per the xAI models page, read on 2026-12-23: "The knowledge cut-off date of Grok 4.7 is May 2026".',
   },
   {
     modelName: 'Mistral Large 4',
     vendor: 'Mistral AI',
-    cutoffDate: 'Not publicly disclosed',
+    cutoffDate: NOT_STATED,
     cutoffVerified: false,
     hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote: 'No built-in search in Mistral Large via la Plateforme API.',
-    license: 'Open weights',
-    deployment: 'Both',
-    sourceUrl: 'https://docs.mistral.ai/models/overview',
-    sourceNote: 'Mistral Large 4 (v26.10) is listed as current alongside Mistral Small 4 (v26.03); no knowledge cutoff is stated on Mistral\'s models overview (checked 2026-11-20).',
-  },
-  {
-    modelName: 'Mistral Large 3 (previous generation)',
-    vendor: 'Mistral AI',
-    cutoffDate: 'Not publicly disclosed',
-    cutoffVerified: false,
-    hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote: 'No built-in search in Mistral Large via la Plateforme API.',
+    searchLayer: 'Tool-use only',
+    searchNote: 'Mistral documents web_search as a built-in tool of its Agents and Conversations APIs.',
     license: 'Proprietary',
     deployment: 'Cloud only',
-    sourceUrl: 'https://docs.mistral.ai/models/model-cards/mistral-large-3-25-12',
-    sourceNote: 'Cutoff not stated in official model card; superseded by Mistral Large 4.',
+    sourceUrl: 'https://docs.mistral.ai/models',
+    sourceNote: 'The Mistral models overview, read on 2026-12-23, states no knowledge cutoff.',
   },
   {
-    modelName: 'DeepSeek-V4',
+    modelName: 'DeepSeek-V4.1 Flash / V4 Pro',
     vendor: 'DeepSeek',
-    cutoffDate: 'Not publicly disclosed',
+    cutoffDate: NOT_STATED,
     cutoffVerified: false,
     hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote:
-      'DeepSeek API models have no default live web search; knowledge cutoff is a hard limit.',
-    license: 'Open weights',
-    deployment: 'Both',
+    searchLayer: 'Tool-use only',
+    searchNote: 'DeepSeek documents a server-side deepseek_web_search tool, enabled through the tools array, for deepseek-flash.',
+    license: 'Proprietary',
+    deployment: 'Cloud only',
     sourceUrl: 'https://api-docs.deepseek.com/quick_start/pricing',
-    sourceNote: 'DeepSeek\'s pricing page (checked 2026-11-20) lists DeepSeek-V4.1-Flash-1017 and DeepSeek-V4-Pro-0813 and states no knowledge cutoff.',
-  },
-  {
-    modelName: 'DeepSeek-V3 / R1 (previous generation)',
-    vendor: 'DeepSeek',
-    cutoffDate: 'Not publicly disclosed',
-    cutoffVerified: false,
-    hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote:
-      'DeepSeek chat does not offer live web search by default; knowledge cutoff is a hard limit.',
-    license: 'Proprietary',
-    deployment: 'Cloud only',
-    sourceUrl: 'https://arxiv.org/abs/2412.19437',
-    sourceNote: 'The DeepSeek-V3 technical report states no knowledge cutoff (checked 2026-10-19).',
+    sourceNote: 'The DeepSeek API pricing page, read on 2026-12-23, lists deepseek-flash and deepseek-v4-pro and states no knowledge cutoff.',
   },
 ];
 
@@ -301,85 +254,17 @@ export const CLOUD_MODELS: ModelCutoffEntry[] = [
 
 export const LOCAL_MODELS: ModelCutoffEntry[] = [
   {
-    modelName: 'Llama 4 Scout',
-    vendor: 'Meta',
-    cutoffDate: '2024-08',
-    cutoffVerified: true,
-    hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote: 'Open-weight model. No search layer. Cutoff is a hard limit when run locally.',
-    license: 'Open weights',
-    deployment: 'Both',
-    sourceUrl: 'https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct',
-    sourceNote: 'Pretraining data cutoff of August 2024 per the Llama 4 Scout model card (checked 2026-10-19).',
-  },
-  {
     modelName: 'Muse Glimmer 30B',
     vendor: 'Meta',
     cutoffDate: '2026-01',
     cutoffVerified: true,
     hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote: 'Open-weight model (about 30B parameters, Apache 2.0). No search layer. Cutoff is a hard limit when run locally.',
+    searchLayer: 'None built in',
+    searchNote: LOCAL_SEARCH_NOTE,
     license: 'Open weights',
     deployment: 'Both',
     sourceUrl: 'https://huggingface.co/meta-models/Muse-Glimmer-30B',
-    sourceNote: 'Knowledge cutoff January 4, 2026 per the Muse Glimmer 30B model card (checked 2026-11-20); released August 2026. Published on Hugging Face under the "meta-models" organization, which the page labels as Meta.',
-  },
-  {
-    modelName: 'Qwen3.8-27B / Qwen3 14B / Qwen2.5 72B',
-    vendor: 'Alibaba',
-    cutoffDate: 'Not publicly disclosed',
-    cutoffVerified: false,
-    hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote:
-      'Open-weight model. No search layer. Cutoff is a hard limit when run locally.',
-    license: 'Open weights',
-    deployment: 'Both',
-    sourceUrl: 'https://arxiv.org/abs/2412.15115',
-    sourceNote: 'Neither the Qwen2.5 technical report, the Qwen2.5-72B-Instruct model card nor the Qwen3.8-27B model card (Apache 2.0, released August 2026) states a knowledge cutoff (checked 2026-11-20).',
-  },
-  {
-    modelName: 'Mistral Small 3 / Mistral 7B',
-    vendor: 'Mistral AI',
-    cutoffDate: 'Not publicly disclosed',
-    cutoffVerified: false,
-    hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote:
-      'Open-weight models. No search layer. Cutoff is a hard limit when run locally via Ollama or LM Studio.',
-    license: 'Open weights',
-    deployment: 'Both',
-    sourceUrl: 'https://mistral.ai/news/announcing-mistral-7b/',
-    sourceNote: 'Cutoff not stated in official Mistral release posts as of June 2026.',
-  },
-  {
-    modelName: 'DeepSeek-V4 (open weights)',
-    vendor: 'DeepSeek',
-    cutoffDate: 'Not publicly disclosed',
-    cutoffVerified: false,
-    hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote: 'Open-weight model. No search layer. Cutoff is a hard limit when run locally.',
-    license: 'Open weights',
-    deployment: 'Both',
-    sourceUrl: 'https://api-docs.deepseek.com/quick_start/pricing',
-    sourceNote: 'No knowledge cutoff stated by DeepSeek (checked 2026-11-20).',
-  },
-  {
-    modelName: 'DeepSeek-V3 (open weights, previous generation)',
-    vendor: 'DeepSeek',
-    cutoffDate: 'Not publicly disclosed',
-    cutoffVerified: false,
-    hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote:
-      'Open-weight variant of DeepSeek-V3. No search layer. Cutoff is a hard limit when run locally.',
-    license: 'Open weights',
-    deployment: 'Both',
-    sourceUrl: 'https://arxiv.org/abs/2412.19437',
-    sourceNote: 'Neither the DeepSeek-V3 technical report nor the Hugging Face model card states a knowledge cutoff (checked 2026-10-19).',
+    sourceNote: 'Per the Hugging Face model card, read on 2026-12-23: knowledge cutoff January 4, 2026; Apache 2.0.',
   },
   {
     modelName: 'Gemma 4',
@@ -387,26 +272,25 @@ export const LOCAL_MODELS: ModelCutoffEntry[] = [
     cutoffDate: '2025-01',
     cutoffVerified: true,
     hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote: 'Open-weight model from Google. No search layer. January 2025 is a hard knowledge limit when run locally.',
+    searchLayer: 'None built in',
+    searchNote: LOCAL_SEARCH_NOTE,
     license: 'Open weights',
     deployment: 'Both',
-    sourceUrl: 'https://huggingface.co/google/gemma-4-31b-it',
-    sourceNote: 'January 2025 per the Gemma 4 model card ("a cutoff date of January 2025" for the pre-training dataset), checked 2026-11-20.',
+    sourceUrl: 'https://huggingface.co/google/gemma-4-31B-it',
+    sourceNote: 'Per the Hugging Face model card, read on 2026-12-23: pre-training data cutoff January 2025; Apache 2.0.',
   },
   {
-    modelName: 'Gemma 3 27B (previous generation)',
-    vendor: 'Google',
+    modelName: 'Llama 4 Scout',
+    vendor: 'Meta',
     cutoffDate: '2024-08',
     cutoffVerified: true,
     hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote:
-      'Open-weight model from Google. No search layer. August 2024 is a hard knowledge limit when run locally.',
+    searchLayer: 'None built in',
+    searchNote: LOCAL_SEARCH_NOTE,
     license: 'Open weights',
     deployment: 'Both',
-    sourceUrl: 'https://ai.google.dev/gemma/docs/core/model_card_3',
-    sourceNote: 'August 2024 cutoff per the Gemma 3 model card ("The knowledge cutoff date for the training data was August 2024"); superseded by Gemma 4.',
+    sourceUrl: 'https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E',
+    sourceNote: 'Per the Hugging Face model card, read on 2026-12-23: August 2024; released April 5, 2025.',
   },
   {
     modelName: 'Phi-4',
@@ -414,13 +298,38 @@ export const LOCAL_MODELS: ModelCutoffEntry[] = [
     cutoffDate: '2024-06',
     cutoffVerified: true,
     hasLiveSearchDefault: false,
-    searchLayer: 'None',
-    searchNote:
-      'Open-weight model from Microsoft. No search layer. June 2024 is a hard knowledge limit when run locally.',
+    searchLayer: 'None built in',
+    searchNote: LOCAL_SEARCH_NOTE,
     license: 'Open weights',
     deployment: 'Both',
     sourceUrl: 'https://huggingface.co/microsoft/phi-4',
-    sourceNote: 'June 2024 per the Phi-4 model card ("cutoff dates of June 2024 and earlier for publicly available data").',
+    sourceNote: 'Per the Hugging Face model card, read on 2026-12-23: "June 2024 and earlier"; released December 12, 2024.',
+  },
+  {
+    modelName: 'Qwen4-35B-A3B / Qwen3.8-27B',
+    vendor: 'Alibaba Qwen',
+    cutoffDate: NOT_STATED,
+    cutoffVerified: false,
+    hasLiveSearchDefault: false,
+    searchLayer: 'None built in',
+    searchNote: LOCAL_SEARCH_NOTE,
+    license: 'Open weights',
+    deployment: 'Both',
+    sourceUrl: 'https://huggingface.co/Qwen/Qwen4-35B-A3B',
+    sourceNote: 'The Hugging Face model cards read on 2026-12-23 (Apache 2.0) state no knowledge cutoff.',
+  },
+  {
+    modelName: 'Mistral 5 Flash',
+    vendor: 'Mistral AI',
+    cutoffDate: NOT_STATED,
+    cutoffVerified: false,
+    hasLiveSearchDefault: false,
+    searchLayer: 'None built in',
+    searchNote: LOCAL_SEARCH_NOTE,
+    license: 'Open weights',
+    deployment: 'Both',
+    sourceUrl: 'https://docs.mistral.ai/models/mistral-5-flash',
+    sourceNote: 'The Mistral model page, read on 2026-12-23, lists the Mistral Ecosystem Open Weight License and states no knowledge cutoff.',
   },
 ];
 
@@ -428,5 +337,5 @@ export const LOCAL_MODELS: ModelCutoffEntry[] = [
 
 export const ALL_MODELS: ModelCutoffEntry[] = [...CLOUD_MODELS, ...LOCAL_MODELS];
 
-/** Last date all entries above were fact-checked against primary sources. */
-export const CUTOFF_DATA_LAST_VERIFIED = '2026-11-20';
+/** Date the provider pages above were last read. */
+export const CUTOFF_DATA_LAST_VERIFIED = '2026-12-23';
