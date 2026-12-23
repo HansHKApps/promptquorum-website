@@ -2278,7 +2278,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 68,
+    "totalCount": 69,
     "capped": true
   },
   "LibreChat": {
@@ -4357,6 +4357,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "xberg-review",
+        "title": "Xberg Review: Open-Source Document Intelligence for LLM and RAG Pipelines",
+        "url": "/power-local-llm/xberg-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -4388,7 +4396,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "LangChain": {
@@ -4474,7 +4482,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 45,
+    "totalCount": 46,
     "capped": true
   },
   "CrewAI": {
@@ -4560,7 +4568,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 23,
+    "totalCount": 24,
     "capped": true
   },
   "AutoGen": {
@@ -5696,7 +5704,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 270,
+    "totalCount": 271,
     "capped": true
   },
   "Piper TTS": {
@@ -10615,6 +10623,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "xberg-review",
+        "title": "Xberg Review: Open-Source Document Intelligence for LLM and RAG Pipelines",
+        "url": "/power-local-llm/xberg-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "oscilla-review",
         "title": "Oscilla Review: Free On-Device AI Chat for iPhone and Mac",
         "url": "/power-local-llm/oscilla-review",
@@ -10622,7 +10638,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Xberg": {
@@ -10632,7 +10648,7 @@
         "slug": "xberg-review",
         "title": "Xberg Review: Open-Source Document Intelligence for LLM and RAG Pipelines",
         "url": "/power-local-llm/xberg-review",
-        "dateModified": "2026-11-18",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -12739,6 +12755,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "synfu-review",
+        "title": "Synfu Review: Local Character Chat for Windows",
+        "url": "/power-local-llm/synfu-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -12792,17 +12816,9 @@
         "url": "/local-llms/local-llm-security-privacy-checklist",
         "dateModified": "2026-12-18",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-android-guide",
-        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-android-guide",
-        "dateModified": "2026-12-18",
-        "tier": "about"
       }
     ],
-    "totalCount": 117,
+    "totalCount": 118,
     "capped": true
   },
   "Sokuji": {
@@ -13818,9 +13834,17 @@
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-11-20",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "xberg-review",
+        "title": "Xberg Review: Open-Source Document Intelligence for LLM and RAG Pipelines",
+        "url": "/power-local-llm/xberg-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Cognira": {
@@ -20393,6 +20417,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "xberg-review",
+        "title": "Xberg Review: Open-Source Document Intelligence for LLM and RAG Pipelines",
+        "url": "/power-local-llm/xberg-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kotaemon-review",
         "title": "Kotaemon Review: Open-Source Chat With Your Documents",
         "url": "/power-local-llm/kotaemon-review",
@@ -20404,14 +20436,6 @@
         "slug": "marker-review",
         "title": "Marker Review: PDF-to-Markdown Converter with OCR and Table Extraction",
         "url": "/power-local-llm/marker-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mineru-review",
-        "title": "MinerU Review: Source-Available Document Parser for Markdown, LaTeX and RAG",
-        "url": "/power-local-llm/mineru-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
       }
@@ -21065,6 +21089,36 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Synfu": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "synfu-review",
+        "title": "Synfu Review: Local Character Chat for Windows",
+        "url": "/power-local-llm/synfu-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-images-video-compared",
+        "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
+        "url": "/power-local-llm/local-llm-images-video-compared",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "Voicely": {

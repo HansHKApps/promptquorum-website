@@ -1182,6 +1182,7 @@ const HUB_THEMES: Array<{
       'agnai-review',
       'risuai-review', 'rakugo-review',
       'rin-chat-review',
+      'synfu-review',
       'swerve-ai-review',
       'hiwaifu-review',
       'open-llm-vtuber-review',
