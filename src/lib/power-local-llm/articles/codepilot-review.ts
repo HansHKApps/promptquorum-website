@@ -149,7 +149,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Licence",
-            "Link": "[Licence (BSL 1.1)](BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
+            "Link": "[Licence (BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
           },
           {
             "Item": "Documentation",
@@ -481,7 +481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Angebot": "Lizenz",
-            "Link": "[Lizenz (BSL 1.1)](BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
+            "Link": "[Lizenz (BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
           },
           {
             "Angebot": "Dokumentation",
@@ -813,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Elemento": "Licencia",
-            "Enlace": "[Licencia (BSL 1.1)](BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
+            "Enlace": "[Licencia (BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
           },
           {
             "Elemento": "Documentación",
@@ -1145,7 +1145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "Licence",
-            "Lien": "[Licence (BSL 1.1)](BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
+            "Lien": "[Licence (BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
           },
           {
             "Élément": "Documentation",
@@ -1477,7 +1477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "ライセンス",
-            "リンク": "[ライセンス（BSL 1.1）](BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
+            "リンク": "[ライセンス（BSL 1.1）](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
           },
           {
             "項目": "ドキュメント",
@@ -1809,7 +1809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "许可证",
-            "链接": "[许可证（BSL 1.1）](BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
+            "链接": "[许可证（BSL 1.1）](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
           },
           {
             "项目": "文档",
@@ -2141,7 +2141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Licença",
-            "Link": "[Licença (BSL 1.1)](BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
+            "Link": "[Licença (BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
           },
           {
             "Item": "Documentação",
@@ -2473,7 +2473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "الترخيص",
-            "الرابط": "[الترخيص (BSL 1.1)](BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
+            "الرابط": "[الترخيص (BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
           },
           {
             "البند": "التوثيق",
@@ -2805,7 +2805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "라이선스",
-            "링크": "[라이선스(BSL 1.1)](BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
+            "링크": "[라이선스(BSL 1.1)](https://github.com/op7418/CodePilot/blob/main/LICENSE)"
           },
           {
             "항목": "문서",

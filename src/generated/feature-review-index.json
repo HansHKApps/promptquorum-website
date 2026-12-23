@@ -2649,6 +2649,21 @@
     "urlSlug": "snapotter-review",
     "url": "/power-local-llm/snapotter-review"
   },
+  "wren-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "wren-ai-review",
+    "url": "/power-local-llm/wren-ai-review"
+  },
+  "bambooai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bambooai-review",
+    "url": "/power-local-llm/bambooai-review"
+  },
+  "aipoch-open-science": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aipoch-open-science-review",
+    "url": "/power-local-llm/aipoch-open-science-review"
+  },
   "photonix": {
     "cluster": "power-local-llm",
     "urlSlug": "photonix-review",
@@ -2678,6 +2693,21 @@
     "cluster": "power-local-llm",
     "urlSlug": "weknora-review",
     "url": "/power-local-llm/weknora-review"
+  },
+  "kady": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kady-review",
+    "url": "/power-local-llm/kady-review"
+  },
+  "unstract": {
+    "cluster": "power-local-llm",
+    "urlSlug": "unstract-review",
+    "url": "/power-local-llm/unstract-review"
+  },
+  "pipeshub": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pipeshub-review",
+    "url": "/power-local-llm/pipeshub-review"
   },
   "pandawiki": {
     "cluster": "power-local-llm",
@@ -2718,5 +2748,65 @@
     "cluster": "power-local-llm",
     "urlSlug": "moltis-review",
     "url": "/power-local-llm/moltis-review"
+  },
+  "deeix-chat": {
+    "cluster": "power-local-llm",
+    "urlSlug": "deeix-chat-review",
+    "url": "/power-local-llm/deeix-chat-review"
+  },
+  "octop": {
+    "cluster": "power-local-llm",
+    "urlSlug": "octop-review",
+    "url": "/power-local-llm/octop-review"
+  },
+  "bitterbot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bitterbot-review",
+    "url": "/power-local-llm/bitterbot-review"
+  },
+  "zeroclaw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "zeroclaw-review",
+    "url": "/power-local-llm/zeroclaw-review"
+  },
+  "olares": {
+    "cluster": "power-local-llm",
+    "urlSlug": "olares-review",
+    "url": "/power-local-llm/olares-review"
+  },
+  "onlyoffice-docs": {
+    "cluster": "power-local-llm",
+    "urlSlug": "onlyoffice-docs-review",
+    "url": "/power-local-llm/onlyoffice-docs-review"
+  },
+  "agenvoy": {
+    "cluster": "power-local-llm",
+    "urlSlug": "agenvoy-review",
+    "url": "/power-local-llm/agenvoy-review"
+  },
+  "laya": {
+    "cluster": "power-local-llm",
+    "urlSlug": "laya-review",
+    "url": "/power-local-llm/laya-review"
+  },
+  "super-agent-party": {
+    "cluster": "power-local-llm",
+    "urlSlug": "super-agent-party-review",
+    "url": "/power-local-llm/super-agent-party-review"
+  },
+  "trailsnap": {
+    "cluster": "power-local-llm",
+    "urlSlug": "trailsnap-review",
+    "url": "/power-local-llm/trailsnap-review"
+  },
+  "nocodb": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nocodb-review",
+    "url": "/power-local-llm/nocodb-review"
+  },
+  "typebot": {
+    "cluster": "power-local-llm",
+    "urlSlug": "typebot-review",
+    "url": "/power-local-llm/typebot-review"
   }
 }
