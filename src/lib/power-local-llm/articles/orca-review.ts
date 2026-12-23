@@ -1340,7 +1340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Orca 与其他 Agent 工具对比',
         content: 'Orca 本身不是 Agent，而是运行 Agent 的工作区。以下是它与同一大类 Agent 工作台中其他工具的对比；完整目录请见 [Local AI Directory](/zh/directory)。',
         items: [
-          '**[MyAgents](https://myagents.io)** — 面向 macOS 和 Windows 的免费 Apache-2.0 桌面工作台，可调度周期性 Agent 任务、将 Agent 接入飞书、钉钉和 Telegram，并连接你自己的多台电脑；Orca 则以 git worktree、按行差异审查以及 iOS 和 Android 应用为核心，并且支持 Linux。请参阅 [MyAgents 评测](/zh/power-local-llm/myagents-review)。',
+          '**[MyAgents](https://myagents.io)** — 面向 macOS 和 Windows 的免费 Apache-2.0 桌面工作台，可调度周期性 Agent 任务、将 Agent 接入飞书、钉钉和 Telegram，并连接你自己的多台电脑；Orca 则以 git worktree、按行差异审查以及 iOS 和 Android 应用为核心，并且支持 Linux。请参阅 [MyAgents 点评](/zh/power-local-llm/myagents-review)。',
           '**[Goose](https://block.github.io/goose/)** — 由 Linux Foundation 治理的开源 AI Agent，有文档说明的本地模型路径；Goose 是 Orca 列出的 Agent 之一，因此你可以在 Orca 的 worktree 中运行它，而不必二选一。请参阅 [Goose 评测](/zh/power-local-llm/goose-review)。',
           '**[OpenCode](https://opencode.ai)** — 以终端为核心的开源编程 Agent，支持 众多模型提供方（包括本地模型）；它同样在 Orca 的 Agent 列表中，因此两者是互补而非竞争关系。请参阅 [OpenCode 评测](/zh/power-local-llm/opencode-review)。',
         ],
@@ -1387,7 +1387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[Local AI Directory](/zh/directory) — 本文所属的本地 AI 工具完整目录，包括 Orca 的条目。',
-          '[MyAgents 评测](/zh/power-local-llm/myagents-review) — 一款可调度任务并连接你自己多台电脑的免费桌面 Agent 工作台。',
+          '[MyAgents 点评](/zh/power-local-llm/myagents-review) — 一款可调度任务并连接你自己多台电脑的免费桌面 Agent 工作台。',
           '[Goose 评测](/zh/power-local-llm/goose-review) — 由 Linux Foundation 治理、本地优先、有文档说明本地模型路径的 AI Agent。',
           '[OpenCode 评测](/zh/power-local-llm/opencode-review) — 以终端为核心、支持 众多模型提供方的开源编程 Agent。',
         ],

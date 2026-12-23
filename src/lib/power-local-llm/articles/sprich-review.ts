@@ -811,7 +811,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Test pratique de Sprich](/fr/power-local-llm/sprich-hands-on-test) — une première session sur un Mac M4 Pro de 24 Go : la dictée a fonctionné dans Word, WhatsApp et Telegram en anglais et en allemand, le russe non ; chaque affirmation est étiquetée selon la façon dont elle est établie.',
           '[Outils vocaux et audio locaux comparés](/fr/power-local-llm/local-llm-voice-audio-compared) — synthèse vocale, reconnaissance vocale et agents vocaux côte à côte.',
-          '[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — une appli Mac pour la transcription locale Whisper et Parakeet.',
+          '[Avis sur MacWhisper](/fr/power-local-llm/macwhisper-review) — une appli Mac pour la transcription locale Whisper et Parakeet.',
           '[Test de Weesper Neon Flow](/fr/power-local-llm/weesper-neon-flow-review) — une appli de dictée payante pour Mac et Windows.',
           '[Test de FluidVoice](/fr/power-local-llm/fluidvoice-review) — une appli de dictée libre et gratuite pour Mac.',
           '[Le répertoire complet des logiciels de LLM locaux](/fr/directory) — un répertoire plus large des outils d\'IA locale, toutes plateformes.',
@@ -1349,7 +1349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Sprich 实测](/zh/power-local-llm/sprich-hands-on-test) — 在24 GB的M4 Pro Mac上的首次测试：Word、WhatsApp和Telegram中的英语和德语听写可用，俄语不可用；每条陈述都标注了其依据类型。',
           '[本地语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 文字转语音、语音转文字与语音智能体并排对比。',
-          '[MacWhisper评测](/zh/power-local-llm/macwhisper-review) — 在本地运行 Whisper 和 Parakeet 转写的 Mac 应用。',
+          '[MacWhisper点评](/zh/power-local-llm/macwhisper-review) — 在本地运行 Whisper 和 Parakeet 转写的 Mac 应用。',
           '[Weesper Neon Flow评测](/zh/power-local-llm/weesper-neon-flow-review) — 适用于 Mac 和 Windows 的付费听写应用。',
           '[FluidVoice评测](/zh/power-local-llm/fluidvoice-review) — 适用于 Mac 的免费开源听写应用。',
           '[完整的Local LLM Software Directory](/zh/directory) — 涵盖多个平台的本地AI工具的更广泛目录。',

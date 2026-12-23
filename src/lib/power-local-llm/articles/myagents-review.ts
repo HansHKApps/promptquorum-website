@@ -1049,10 +1049,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     audience: '已经在使用云端编程 Agent 订阅服务（Claude Code、Codex）、希望用一款免费桌面应用来调度周期性 Agent 任务、通过 IM 渠道联系 Agent 并在自己的多台电脑之间传递工作的人，以及正在比较桌面 Agent 工作台的所有人',
     primaryTerm: 'MyAgents',
-    title: 'MyAgents 评测：桌面端 Agent 工作台与任务系统',
-    seoTitle: 'MyAgents 评测：桌面 Agent 与任务系统',
+    title: 'MyAgents 点评：桌面端 Agent 工作台与任务系统',
+    seoTitle: 'MyAgents 点评：桌面 Agent 与任务系统',
     intro: 'MyAgents（[myagents.io](https://myagents.io)，源代码见 [github.com/hAcKlyc/MyAgents](https://github.com/hAcKlyc/MyAgents)）是一款面向 macOS 和 Windows 的免费开源（Apache-2.0）、本地优先的桌面应用，自我定位为"Agent 工作台与任务系统"。它通过内置的 Claude Agent SDK、内置的"DeepSeek Harness"以及托管的 Codex Runtime 等多种 Runtime 运行 Agent 会话，并用云端 AI 订阅或用户自己的 API 密钥完成认证；可调度周期性或条件触发的 Agent 任务；可将 Agent 连接到飞书、钉钉、Telegram 等消息应用；还能将用户自己的多台电脑连成点对点的"AgentNet"，让一台机器上的 Agent 把工作交接给另一台机器。本评测涵盖 MyAgents 实际能做什么、其 Runtime、任务系统与 AgentNet 的工作方式、隐私与数据处理说明、许可证与定价，以及它与其他桌面 Agent 工具相比处于什么位置。',
-    metaDescription: 'MyAgents 评测：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，并通过 AgentNet 连接多台电脑。',
+    metaDescription: 'MyAgents 点评：面向 macOS 和 Windows 的免费开源（Apache-2.0）桌面 Agent 工作台。运行 Claude Agent SDK 和 Codex，调度任务，并通过 AgentNet 连接多台电脑。',
     readTime: '阅读约9分钟',
     targetKeywords: [
       'MyAgents 评测',
@@ -1199,7 +1199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'MyAgents 与其他桌面 Agent 工具的对比',
         content: 'MyAgents 是围绕运行 AI Agent（而非单纯聊天窗口）构建的多款桌面工具之一。以下是它与同一通用 Agent 工作台与编排细分领域中其他工具的对比——完整目录见 [Local AI Directory](/zh/directory)。',
         items: [
-          '**[Askimo](https://askimo.chat)** — 一款面向 macOS、Windows 和 Linux 的开源（AGPL-3.0）桌面聊天客户端，也能以子进程方式启动外部编程 Agent CLI（Claude Code、Codex CLI、Antigravity CLI），但其首要定位是支持对用户自有文件进行 RAG、并内置本地模型选项的多 Provider 聊天客户端；MyAgents 没有聊天客户端层或 RAG 层，也没有内置本地模型，但增加了 Askimo 所不具备的任务调度、IM 渠道连接和跨设备 AgentNet。参见 [Askimo 评测](/zh/power-local-llm/askimo-review)。',
+          '**[Askimo](https://askimo.chat)** — 一款面向 macOS、Windows 和 Linux 的开源（AGPL-3.0）桌面聊天客户端，也能以子进程方式启动外部编程 Agent CLI（Claude Code、Codex CLI、Antigravity CLI），但其首要定位是支持对用户自有文件进行 RAG、并内置本地模型选项的多 Provider 聊天客户端；MyAgents 没有聊天客户端层或 RAG 层，也没有内置本地模型，但增加了 Askimo 所不具备的任务调度、IM 渠道连接和跨设备 AgentNet。参见 [Askimo 点评](/zh/power-local-llm/askimo-review)。',
           '**[Goose](https://block.github.io/goose/)** — 一款由 Linux Foundation 治理的开源 AI Agent，面向编程、自动化和工作流，以本地优先自我定位，并在云端 Provider 之外支持有文档记载的本地模型路径；与 MyAgents 不同，Goose 并不自带任务调度器、IM 渠道集成或跨设备 Agent 网络。参见 [Goose 评测](/zh/power-local-llm/goose-review)。',
           '**[CrewAI](https://www.crewai.com)** — 一款用于以代码方式定义和编排多个 AI Agent 团队的开源 Python 框架，面向构建多 Agent 系统的开发者，而非面向日常使用 Agent 的 GUI；MyAgents 是一款无需编写代码的桌面 GUI，但也因此不具备 CrewAI 所提供的那种细粒度的编程控制。参见 [CrewAI 评测](/zh/power-local-llm/crewai-review)。',
         ],
@@ -1233,7 +1233,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '延伸阅读',
         items: [
           '[Local AI Directory](/zh/directory) — 本文所属的本地 AI 工具完整目录，包含 MyAgents 自身的目录条目，以及上文提到的其他 Agent 工作台。',
-          '[Askimo 评测](/zh/power-local-llm/askimo-review) — 一款也能启动外部编程 Agent CLI 的开源桌面聊天客户端，内置本地模型选项。',
+          '[Askimo 点评](/zh/power-local-llm/askimo-review) — 一款也能启动外部编程 Agent CLI 的开源桌面聊天客户端，内置本地模型选项。',
           '[Goose 评测](/zh/power-local-llm/goose-review) — 一款由 Linux Foundation 治理、面向编程与自动化的本地优先 AI Agent，具有文档记载的本地模型路径。',
           '[CrewAI 评测](/zh/power-local-llm/crewai-review) — 一款用于以代码方式编排 AI Agent 团队的开源 Python 框架。',
         ],

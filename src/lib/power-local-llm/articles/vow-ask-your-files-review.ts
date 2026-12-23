@@ -2833,7 +2833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "相关阅读",
         "items": [
-          "[AI Notebook评测](/zh/power-local-llm/ai-notebook-review) — 带引用回答的免费开源笔记本。",
+          "[AI Notebook点评](/zh/power-local-llm/ai-notebook-review) — 带引用回答的免费开源笔记本。",
           "[AnythingLLM评测](/zh/power-local-llm/anythingllm-review) — 内置向量库的文档对话工具。",
           "[知识与检索应用对比](/zh/power-local-llm/local-llm-knowledge-retrieval-compared) — 文档对话和搜索工具并列比较。",
           "[本地AI应用目录](/zh/directory) — 更多本地AI工具。"

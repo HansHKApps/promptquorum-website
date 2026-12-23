@@ -1677,7 +1677,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Test de MacWhisper](/fr/power-local-llm/macwhisper-review) — une application Mac de transcription locale avec Whisper et Parakeet.',
+          '[Avis sur MacWhisper](/fr/power-local-llm/macwhisper-review) — une application Mac de transcription locale avec Whisper et Parakeet.',
           '[Test de TranscriptionSuite](/fr/power-local-llm/transcriptionsuite-review) — reconnaissance vocale locale gratuite avec étiquettes de locuteurs et transcription en direct.',
           '[Test de Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — le portage C++ de Whisper sur lequel reposent de nombreux outils de dictée locaux.',
           '[Test de FluidVoice](/fr/power-local-llm/fluidvoice-review) — une autre application gratuite de dictée locale à comparer.',
@@ -3269,7 +3269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[MacWhisper 评测](/zh/power-local-llm/macwhisper-review) — 使用 Whisper 和 Parakeet 本地转写的 Mac 应用。',
+          '[MacWhisper 点评](/zh/power-local-llm/macwhisper-review) — 使用 Whisper 和 Parakeet 本地转写的 Mac 应用。',
           '[TranscriptionSuite 评测](/zh/power-local-llm/transcriptionsuite-review) — 带说话人标签和实时转写的免费本地语音转文字。',
           '[Whisper.cpp 评测](/zh/power-local-llm/whisper-cpp-review) — 许多本地听写工具所基于的 Whisper C++ 移植版。',
           '[FluidVoice 评测](/zh/power-local-llm/fluidvoice-review) — 另一款可对比的免费本地听写应用。',

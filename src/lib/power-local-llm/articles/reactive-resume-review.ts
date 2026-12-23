@@ -606,7 +606,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'À lire aussi',
         items: [
           '[Annuaire IA locale](/fr/directory) — le catalogue complet auquel appartient cet article, avec la fiche de Reactive Resume.',
-          '[Test d\'Oleafly](/fr/power-local-llm/oleafly-review) — un éditeur de bureau gratuit pour articles avec agents IA optionnels.',
+          '[Avis sur Oleafly](/fr/power-local-llm/oleafly-review) — un éditeur de bureau gratuit pour articles avec agents IA optionnels.',
           '[Test d\'Agentic Inbox](/fr/power-local-llm/agentic-inbox-review) — un client e-mail auto-hébergé avec agent IA.',
         ],
       },
@@ -970,7 +970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Reactive Resume 与其他写作工具对比',
         content: '目录中没有其他简历制作工具，所以最接近的对比对象是其他写作和邮件助手。完整目录请见[本地 AI 目录](/zh/directory)。',
         items: [
-          '**[Oleafly](https://oleafly.com)** — 面向 LaTeX、Typst 和 Markdown 论文的免费桌面编辑器，带可选的 AI 智能体；适用于科研写作而非简历。参见 [Oleafly 评测](/zh/power-local-llm/oleafly-review)。',
+          '**[Oleafly](https://oleafly.com)** — 面向 LaTeX、Typst 和 Markdown 论文的免费桌面编辑器，带可选的 AI 智能体；适用于科研写作而非简历。参见 [Oleafly 点评](/zh/power-local-llm/oleafly-review)。',
           '**Local AI Mail** — 一款处于早期阶段的 Android 邮件客户端，用设备端 AI 总结、翻译并起草回复；是邮件工具，不是文档制作工具。参见 [Local AI Mail 评测](/zh/power-local-llm/local-ai-mail-review)。',
           '**Agentic Inbox** — 带 AI 智能体起草回复的自托管邮件客户端；和 Reactive Resume 一样，可以运行在您掌控的基础设施上。参见 [Agentic Inbox 评测](/zh/power-local-llm/agentic-inbox-review)。',
         ],
@@ -1004,7 +1004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '相关阅读',
         items: [
           '[本地 AI 目录](/zh/directory) — 本文所属的完整目录，包含 Reactive Resume 条目。',
-          '[Oleafly 评测](/zh/power-local-llm/oleafly-review) — 带可选 AI 智能体的免费论文桌面编辑器。',
+          '[Oleafly 点评](/zh/power-local-llm/oleafly-review) — 带可选 AI 智能体的免费论文桌面编辑器。',
           '[Agentic Inbox 评测](/zh/power-local-llm/agentic-inbox-review) — 带 AI 智能体的自托管邮件客户端。',
         ],
       },

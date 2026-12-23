@@ -859,10 +859,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     educationalLevel: 'Intermediate',
     audience: '希望让 AI 智能体编辑视频、文档、幻灯片、表格、PDF、笔记等真实文件而不只是生成文本的开发者和 AI 重度用户，以及正在比较基于 MCP 的创意/生产力工具的任何人',
     primaryTerm: 'Kition',
-    title: 'Kition 评测：面向 AI 智能体的开放专业套件',
-    seoTitle: 'Kition 评测：面向智能体的开源 MCP 编辑器',
+    title: 'Kition 点评：面向 AI 智能体的开放专业套件',
+    seoTitle: 'Kition 点评：面向智能体的开源 MCP 编辑器',
     intro: 'Kition（[kition.ai](https://kition.ai)，源代码见 [github.com/KitionAI/kition](https://github.com/KitionAI/kition)）是一款免费开源的桌面工作区，其中视频时间线、幻灯片、表格、PDF 或笔记都是普通文件，你和 AI 智能体可以通过同一个"套件"（针对该文件类型的真实编辑器）打开并编辑它们。智能体通过 Model Context Protocol（MCP）访问这些套件，直接修改文件，而不只是用文字描述改动。本评测介绍 Kition 实际能做什么、当前的测试版状态与安装要求、其许可、定价和隐私声明，以及它在其他 MCP 驱动的创意与生产力工具中的定位。',
-    metaDescription: 'Kition 评测：免费开源（Apache-2.0）工作区，通过 MCP 让 AI 智能体访问 16 款编辑套件。仍是测试版，尚无安装程序，需从源码构建。',
+    metaDescription: 'Kition 点评：免费开源（Apache-2.0）工作区，通过 MCP 让 AI 智能体访问 16 款编辑套件。仍是测试版，尚无安装程序，需从源码构建。',
     readTime: '阅读约9分钟',
     targetKeywords: [
       'Kition 评测',

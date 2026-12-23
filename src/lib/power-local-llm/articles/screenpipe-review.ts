@@ -315,7 +315,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/screenpipe-review-hero-de.webp',
     title: 'Screenpipe-Rezension: lokales Gedächtnis für Bildschirm und Audio, für Sie und Ihre KI-Agenten',
-    seoTitle: 'Screenpipe-Test: Datenschutz, Preise, lokale Aufnahme, MCP',
+    seoTitle: 'Screenpipe-Rezension: Datenschutz, Preise, lokal, MCP',
     intro:
       'Screenpipe ist eine Desktop-App, die aufzeichnet, was auf Ihrem Bildschirm erscheint und was Sie sagen und hören. Sie speichert den Verlauf standardmäßig auf Ihrem Computer und lässt Sie oder einen KI-Agenten darin suchen. Diese Rezension stützt sich auf die Seiten des Herstellers, das GitHub-Repository, die Preis- und Installationsseite sowie veröffentlichte Berichte, geprüft am 19. Dezember 2026. PromptQuorum hat die App nicht selbst getestet.',
     metaDescription:
@@ -906,8 +906,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-19',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/screenpipe-review-hero-fr.webp',
-    title: "Test de Screenpipe : mémoire locale de l'écran et de l'audio pour vous et vos agents IA",
-    seoTitle: 'Test de Screenpipe : confidentialité, prix, local et MCP',
+    title: "Avis sur Screenpipe : mémoire locale de l'écran et de l'audio pour vous et vos agents IA",
+    seoTitle: 'Avis sur Screenpipe : confidentialité, prix, local et MCP',
     intro:
       "Screenpipe est une application de bureau qui enregistre ce qui s'affiche à l'écran ainsi que ce que vous dites et entendez. Elle conserve l'historique sur votre ordinateur par défaut et permet à vous ou à un agent IA d'y faire des recherches. Ce test s'appuie sur les pages de l'éditeur, le dépôt GitHub, les pages de tarifs et d'installation et la couverture publiée, consultés le 19 décembre 2026. PromptQuorum n'a pas testé l'application en pratique.",
     metaDescription:
@@ -1794,8 +1794,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-19',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/screenpipe-review-hero-zh.webp',
-    title: 'Screenpipe 评测：为你和 AI 智能体提供本地屏幕与音频记忆',
-    seoTitle: 'Screenpipe 评测：安全性、价格、本地录制与 MCP',
+    title: 'Screenpipe 点评：为你和 AI 智能体提供本地屏幕与音频记忆',
+    seoTitle: 'Screenpipe 点评：安全性、价格、本地录制与 MCP',
     intro:
       'Screenpipe 是一款桌面应用，会记录屏幕上出现的内容，以及你说的话和听到的声音。它默认把历史记录保存在你的电脑上，你或 AI 智能体都可以检索。本评测依据开发者的页面、GitHub 仓库、定价页和安装页以及已发布的报道，核对于 2026 年 12 月 19 日。PromptQuorum 没有实际测试过这款应用。',
     metaDescription:
