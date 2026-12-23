@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -132562,6 +132562,636 @@
       "impressions": 4777,
       "clicks": 4,
       "ctr": 0.0008373456144023446,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a829065d-2232-4ec1-982a-ee6e4ee9531b",
+    "slug": "/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar",
+    "date": "2026-12-23T11:37:54.884Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure for balcony solar: ecosystem comparison, cloud vs. local monitoring per brand, and US availability.",
+        "new": "EcoFlow STREAM vs. Anker SOLIX vs. Zendure SolarFlow balcony batteries: which models document local control, US and EU store status, listed prices."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure para energía solar de balcón: comparativa de ecosistema, monitoreo en la nube vs. local por marca, y disponibilidad en EE. UU.",
+        "new": "EcoFlow vs. Anker vs. Zendure en baterías de balcón: qué modelos documentan control local, estado de tienda en EE. UU. y Europa, y precios publicados."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure para energia solar de varanda: comparativo de ecossistema, monitoramento na nuvem vs. local por marca, e disponibilidade nos EUA.",
+        "new": "EcoFlow vs. Anker vs. Zendure em baterias de varanda: quais modelos documentam controle local, situação das lojas nos EUA e na Europa e preços listados."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "EcoFlow مقابل Anker مقابل Zendure للطاقة الشمسية للشرفة (2026)",
+        "new": "EcoFlow وAnker وZendure لطاقة الشرفة الشمسية (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "EcoFlow مقابل Anker مقابل Zendure للطاقة الشمسية للشرفة: مقارنة النظام، المراقبة السحابية مقابل المحلية لكل علامة تجارية، والتوفر في الولايات المتحدة.",
+        "new": "مقارنة بطاريات الشرفة من EcoFlow وAnker وZendure: الطرازات التي تعلن التحكم المحلي، وحالة المتاجر في الولايات المتحدة وأوروبا، والأسعار المعروضة."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "EcoFlow vs. Anker vs. Zendure バルコニーソーラー（2026年）",
+        "new": "EcoFlow・Anker・Zendure バルコニー蓄電池比較"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure バルコニーソーラー比較：エコシステム、ブランド別クラウド/ローカル監視、米国での入手可能性 — 2026年7月時点で確認済み。",
+        "new": "EcoFlow・Anker・Zendureのバルコニーソーラー用蓄電池を比較。ローカル制御を公表しているモデル、米国と欧州の販売状況、掲載価格を整理します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "EcoFlow vs. Anker vs. Zendure 阳台光伏（2026）",
+        "new": "EcoFlow、Anker、Zendure阳台储能对比"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure 阳台光伏对比：生态系统比较、各品牌云端与本地监控方式、美国市场可用性。",
+        "new": "对比EcoFlow、Anker和Zendure的阳台光伏储能电池：哪些型号公布了本地控制及其前提条件、美国与欧洲的商店状态，以及各页面上的标价。"
+      },
+      {
+        "field": "fr.title",
+        "old": "EcoFlow vs. Anker vs. Zendure : comparatif de l\\'écosystème solaire de balcon",
+        "new": "EcoFlow vs. Anker vs. Zendure : comparatif de l\\'écosystème solaire de balcon"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "EcoFlow vs. Anker vs. Zendure solaire de balcon (2026)",
+        "new": "EcoFlow vs. Anker vs. Zendure : solaire de balcon (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure pour le solaire de balcon : comparatif d\\'écosystème, surveillance cloud vs. locale par marque, et disponibilité aux États-Unis.",
+        "new": "EcoFlow vs. Anker vs. Zendure pour batteries de balcon : modèles à pilotage local documenté, état des boutiques aux États-Unis et en Europe, prix."
+      },
+      {
+        "field": "de.title",
+        "old": "EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Ökosystem im Vergleich",
+        "new": "EcoFlow vs. Anker vs. Zendure: Balkonkraftwerk-Speicher im Vergleich"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "EcoFlow vs. Anker vs. Zendure Balkonkraftwerk Vergleich (2026)",
+        "new": "EcoFlow vs. Anker vs. Zendure: Balkonspeicher (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure für Balkonkraftwerke: Ökosystem-Vergleich, Cloud- vs. Lokalsteuerung je Marke und US-Verfügbarkeit.",
+        "new": "EcoFlow, Anker oder Zendure: Welche Balkonspeicher dokumentieren lokale Steuerung? Modelle, Shop-Status in den USA und Deutschland, Preise."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "EcoFlow vs. Anker vs. Zendure 발코니 태양광 (2026년)",
+        "new": "EcoFlow·Anker·Zendure 발코니 태양광 배터리 비교"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "EcoFlow vs. Anker vs. Zendure 발코니 태양광 비교: 생태계 비교, 브랜드별 클라우드 vs. 로컬 모니터링, 미국 내 구매 가능 여부.",
+        "new": "EcoFlow, Anker, Zendure 발코니 태양광 배터리 비교: 로컬 제어를 공개한 모델, 미국과 유럽의 판매 상태, 게재된 가격을 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: per-model local-control matrix, vendor-sourced prices and stock read 23 Dec 2026, corrected Anker US and Zendure zenSDK claims, new leads and FAQs, 9 new heroes",
+    "queries": [
+      "anker vs zendure",
+      "ecoflow vs zendure",
+      "zendure solarflow vs anker solix",
+      "anker solix vs ecoflow stream 5000",
+      "ecoflow oder zendure",
+      "ecoflow oder anker",
+      "zendure oder anker"
+    ],
+    "baseline": {
+      "position": 6.53,
+      "impressions": 851,
+      "clicks": 6,
+      "ctr": 0.007050528789659225,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "d48761a5-6f30-4b05-a3fb-d3e0debab8fb",
+    "slug": "/power-local-llm/libretranslate-review",
+    "date": "2026-12-23T11:44:57.348Z",
+    "fields": [
+      {
+        "field": "de.seoTitle",
+        "old": "LibreTranslate Rezension: Kostenloser Übersetzer",
+        "new": "LibreTranslate Rezension: Kostenloser Übersetzungsserver"
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de LibreTranslate : API de traduction gratuite à héberger soi-même, avec interface web",
+        "new": "Avis sur LibreTranslate : API de traduction gratuite à héberger soi-même, avec interface web"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de LibreTranslate : traducteur gratuit auto-hébergé",
+        "new": "Avis sur LibreTranslate : traducteur gratuit auto-hébergé"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de LibreTranslate : API de traduction AGPL-3.0 gratuite avec interface web à héberger soi-même, basée sur Argos Translate. pip ou Docker. Non testé.",
+        "new": "Avis sur LibreTranslate : API de traduction AGPL-3.0 gratuite avec interface web à héberger soi-même, basée sur Argos Translate. pip ou Docker. Non testé."
+      },
+      {
+        "field": "zh.title",
+        "old": "LibreTranslate评测：可自行托管的免费翻译API与网页界面",
+        "new": "LibreTranslate点评：可自行托管的免费翻译API与网页界面"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "LibreTranslate评测：免费自托管的翻译服务器",
+        "new": "LibreTranslate点评：免费自托管的翻译服务器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LibreTranslate评测：基于 Argos Translate、可自行托管的免费 AGPL-3.0 翻译 API 与网页界面，pip 或 Docker 安装，另有付费托管方案。未做实测。",
+        "new": "LibreTranslate点评：基于 Argos Translate、可自行托管的免费 AGPL-3.0 翻译 API 与网页界面，pip 或 Docker 安装，另有付费托管方案。未做实测。"
+      }
+    ],
+    "reason": "FR title/meta Test->Avis sur and ZH 评测->点评 (no implied hands-on testing); DE seoTitle Übersetzungsserver; 1.11.0 facts, 6 new FAQs (AI, accuracy, free, update, RAM, Python), LTEngine row",
+    "queries": [
+      "libretranslate",
+      "libre translation",
+      "libre translate",
+      "libretranslate download",
+      "does libretranslate use ai",
+      "libretranslate api"
+    ],
+    "baseline": {
+      "position": 16.42,
+      "impressions": 1648,
+      "clicks": 2,
+      "ctr": 0.0012135922330097086,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "bfe539e4-2f54-49f1-9455-34485b2e7af6",
+    "slug": "power-local-llm/nanobrowser-review",
+    "date": "2026-12-23T11:58:51.373Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Nanobrowser Review: Free AI Browser Agent for Chrome",
+        "new": "Nanobrowser Review: Free AI Agent Extension for Chrome"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Nanobrowser is a free, open-source AI browser agent for Chrome and Edge that works with cloud models or local Ollama. Privacy, modes, limits; untested.",
+        "new": "Nanobrowser is a free, open-source AI extension for Chrome and Edge. Where page data goes, Ask and Auto modes, Ollama setup, Firefox status; untested."
+      },
+      {
+        "field": "de.title",
+        "old": "Nanobrowser im Test: Kostenloser Open-Source-KI-Browser-Agent für Chrome und Edge",
+        "new": "Nanobrowser Rezension: Kostenloser Open-Source-KI-Browser-Agent für Chrome und Edge"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Nanobrowser Test: Kostenloser KI-Browser-Agent für Chrome",
+        "new": "Nanobrowser Rezension: Gratis-KI-Erweiterung für Chrome"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Nanobrowser ist ein kostenloser, quelloffener KI-Browser-Agent für Chrome und Edge mit Cloud-Modellen oder lokalem Ollama. Datenschutz, Modi, Grenzen.",
+        "new": "Nanobrowser ist eine kostenlose, quelloffene KI-Erweiterung für Chrome und Edge. Wohin Seitendaten gehen, Ask- und Auto-Modus, Ollama, Firefox; ungetestet."
+      },
+      {
+        "field": "es.title",
+        "old": "Análisis de Nanobrowser: agente de navegador con IA gratuito y de código abierto para Chrome y Edge",
+        "new": "Reseña de Nanobrowser: agente de IA de código abierto y gratuito para Chrome y Edge"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Nanobrowser: análisis del agente de IA gratis para Chrome",
+        "new": "Reseña de Nanobrowser: extensión de IA gratis para Chrome"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Nanobrowser es un agente de IA gratuito y de código abierto para Chrome y Edge con modelos en la nube o Ollama local. Privacidad, modos y límites.",
+        "new": "Nanobrowser es una extensión de IA gratuita y de código abierto para Chrome y Edge. Adónde van los datos, modos Ask y Auto, Ollama, Firefox; sin probar."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Nanobrowser : agent de navigateur IA gratuit et open source pour Chrome et Edge",
+        "new": "Avis sur Nanobrowser : agent IA open source et gratuit pour Chrome et Edge"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Nanobrowser : agent IA gratuit pour Chrome",
+        "new": "Avis sur Nanobrowser : extension IA gratuite pour Chrome"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Nanobrowser est un agent de navigateur IA gratuit et open source pour Chrome et Edge, avec modèles cloud ou Ollama local. Confidentialité, modes, limites.",
+        "new": "Nanobrowser est une extension IA gratuite et open source pour Chrome et Edge. Où vont les données, modes Ask et Auto, Ollama, Firefox ; non testée."
+      },
+      {
+        "field": "ja.title",
+        "old": "Nanobrowser レビュー：Chrome・Edge向け無料オープンソースAIブラウザエージェント",
+        "new": "Nanobrowser レビュー：Chrome・Edge向けの無料オープンソースAIブラウザエージェント"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Nanobrowser レビュー：無料のAIブラウザエージェント",
+        "new": "Nanobrowser レビュー：Chrome用無料AI拡張機能"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Nanobrowserは、ChromeとEdge向けの無料オープンソースAIブラウザエージェント。クラウドモデルやローカルOllamaに対応。プライバシーと制約を解説。未検証。",
+        "new": "Nanobrowser は Chrome と Edge 向けの無料オープンソース AI 拡張機能です。データの送信先、Ask・Auto モード、Ollama、Firefox の状況を解説します（未テスト）。"
+      },
+      {
+        "field": "pt.title",
+        "old": "Análise do Nanobrowser: agente de navegador com IA gratuito e de código aberto para Chrome e Edge",
+        "new": "Resenha do Nanobrowser: agente de IA gratuito e de código aberto para Chrome e Edge"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do Nanobrowser: agente de IA grátis para Chrome",
+        "new": "Resenha do Nanobrowser: extensão de IA grátis para Chrome"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Nanobrowser é um agente de IA gratuito e de código aberto para Chrome e Edge, com modelos na nuvem ou Ollama local. Privacidade, modos e limites.",
+        "new": "O Nanobrowser é uma extensão de IA gratuita e de código aberto para Chrome e Edge. Para onde vão os dados, modos Ask e Auto, Ollama, Firefox; não testado."
+      },
+      {
+        "field": "zh.title",
+        "old": "Nanobrowser 评测：适用于 Chrome 和 Edge 的免费开源 AI 浏览器智能体",
+        "new": "Nanobrowser 点评：面向 Chrome 和 Edge 的免费开源 AI 浏览器智能体"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Nanobrowser 评测：免费开源 AI 浏览器智能体",
+        "new": "Nanobrowser 点评：Chrome免费AI智能体扩展"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Nanobrowser 是适用于 Chrome 和 Edge 的免费开源 AI 浏览器智能体，支持云端模型或本地 Ollama。隐私、模式与局限；未经测试。",
+        "new": "Nanobrowser 是适用于 Chrome 和 Edge 的免费开源 AI 浏览器扩展。页面数据去向、Ask 与 Auto 模式、Ollama 设置、Firefox 现状；未经测试。"
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Nanobrowser: وكيل متصفح مجاني ومفتوح المصدر بالذكاء الاصطناعي لمتصفحي Chrome وEdge",
+        "new": "مراجعة Nanobrowser: وكيل ذكاء اصطناعي مجاني ومفتوح المصدر لمتصفحي Chrome وEdge"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Nanobrowser: وكيل متصفح ذكي مجاني لـ Chrome",
+        "new": "مراجعة Nanobrowser: إضافة ذكاء اصطناعي مجانية لـ Chrome"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Nanobrowser وكيل متصفح مجاني ومفتوح المصدر لمتصفحي Chrome وEdge يعمل مع نماذج سحابية أو Ollama محلي. الخصوصية والأوضاع والحدود؛ لم يُختبر هنا.",
+        "new": "Nanobrowser إضافة ذكاء اصطناعي مجانية ومفتوحة المصدر لمتصفحي Chrome وEdge. وجهة بيانات الصفحات، وضعا Ask وAuto، إعداد Ollama، وضع Firefox؛ دون اختبار."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Nanobrowser 리뷰: 무료 AI 브라우저 에이전트",
+        "new": "Nanobrowser 리뷰: Chrome용 무료 AI 확장 프로그램"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Nanobrowser는 Chrome과 Edge용 무료 오픈소스 AI 브라우저 에이전트로, 클라우드 모델과 로컬 Ollama를 지원합니다. 개인정보, 모드, 한계. 미검증.",
+        "new": "Nanobrowser는 Chrome·Edge용 무료 오픈소스 AI 확장 프로그램입니다. 데이터 전송처, Ask·Auto 모드, Ollama, Firefox를 다룹니다(테스트하지 않음)."
+      }
+    ],
+    "reason": "Refresh: SEO title adds Extension, intro adds Nano Browser, new safe, Firefox, Ollama FAQs, non-tested labels in 9 locales",
+    "queries": [
+      "nanobrowser",
+      "nano browser",
+      "nanobrowser extension",
+      "nano browser chrome extension",
+      "nanobrowser firefox",
+      "is nanobrowser safe"
+    ],
+    "baseline": {
+      "position": 9.38,
+      "impressions": 2231,
+      "clicks": 2,
+      "ctr": 0.0008964589870013447,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "1d4ed4b2-a9e1-4a37-bca1-cc5ddd5cbdc6",
+    "slug": "/power-local-llm/liquid-apollo-review",
+    "date": "2026-12-23T11:44:35.775Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Liquid Apollo Review: On-Device LFM2 Chat, Plus Optional Cloud",
+        "new": "Liquid Apollo Review: On-Device Liquid AI Models, Plus Optional Cloud"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Liquid Apollo Review: Local + Cloud AI Chat App",
+        "new": "Liquid Apollo App Review: What Is Local, What Is Not"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Liquid Apollo review 2026: a free hybrid app running Liquid AI\\'s on-device LFM2 models via LEAP, plus optional OpenRouter cloud access and self-hosted backend support. What is local, what is not.",
+        "new": "Liquid Apollo app review: a free hybrid app with on-device Liquid AI models, optional OpenRouter cloud access and self-hosted backends. What stays local."
+      },
+      {
+        "field": "de.title",
+        "old": "Liquid Apollo Review: On-Device-LFM2-Chat, plus optionale Cloud",
+        "new": "Liquid Apollo Rezension: On-Device-Modelle von Liquid AI, plus optionale Cloud"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Liquid Apollo Review: Lokal- und Cloud-KI-App",
+        "new": "Liquid Apollo Rezension: Was lokal läuft, was nicht"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Liquid Apollo Review 2026: kostenlose Hybrid-App mit Liquid AIs On-Device-LFM2-Modellen über LEAP, plus optionalem OpenRouter-Cloud-Zugriff und Custom-Backend-Support. Was ist wirklich lokal.",
+        "new": "Liquid Apollo Rezension: kostenlose Hybrid-App mit On-Device-Modellen von Liquid AI, optionalem OpenRouter-Zugriff und eigenen Backends. Was lokal bleibt."
+      },
+      {
+        "field": "fr.title",
+        "old": "Liquid Apollo Review: Chat LFM2 local, plus cloud en option",
+        "new": "Avis sur Liquid Apollo : modèles Liquid AI sur l\\'appareil, plus cloud optionnel"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Liquid Apollo Review: app IA locale et cloud",
+        "new": "Avis sur Liquid Apollo : ce qui est vraiment local"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Liquid Apollo review 2026 : app hybride gratuite exécutant les modèles LFM2 de Liquid AI sur l\\'appareil via LEAP, plus accès cloud OpenRouter optionnel et support de backend auto-hébergé. Ce qui est local, ce qui ne l\\'est pas.",
+        "new": "Avis sur Liquid Apollo : appli hybride gratuite avec modèles Liquid AI sur l\\'appareil, cloud OpenRouter optionnel et backends perso. Ce qui reste local."
+      },
+      {
+        "field": "es.title",
+        "old": "Liquid Apollo Review: Chat LFM2 local, más nube opcional",
+        "new": "Reseña de Liquid Apollo: modelos de Liquid AI en el dispositivo, más nube opcional"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Liquid Apollo Review: app IA local y en la nube",
+        "new": "Reseña de la app Liquid Apollo: qué es local y qué no"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Liquid Apollo review 2026: app híbrida gratuita que ejecuta los modelos LFM2 de Liquid AI en el dispositivo vía LEAP, más acceso opcional a la nube con OpenRouter y soporte de backend autoalojado. Qué es local y qué no.",
+        "new": "Reseña de Liquid Apollo: app híbrida gratuita con modelos de Liquid AI en el dispositivo, nube OpenRouter opcional y backends propios. Qué queda en local."
+      },
+      {
+        "field": "pt.title",
+        "old": "Liquid Apollo Review: Chat LFM2 local, mais nuvem opcional",
+        "new": "Análise do Liquid Apollo: modelos da Liquid AI no dispositivo, mais nuvem opcional"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Liquid Apollo Review: app de IA local e na nuvem",
+        "new": "Análise do Liquid Apollo: o que é local e o que não é"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Liquid Apollo review 2026: app híbrido gratuito que roda os modelos LFM2 da Liquid AI no dispositivo via LEAP, além de acesso opcional à nuvem via OpenRouter e suporte a backend auto-hospedado. O que é local e o que não é.",
+        "new": "Análise do Liquid Apollo: app híbrido gratuito com modelos da Liquid AI no dispositivo, nuvem OpenRouter opcional e backends próprios. O que fica local."
+      },
+      {
+        "field": "ja.title",
+        "old": "Liquid Apollo レビュー：オンデバイスLFM2チャット、プラスオプションのクラウド",
+        "new": "Liquid Apollo の解説:端末内で動く Liquid AI モデルと、任意で使えるクラウド"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Liquid Apollo レビュー：ローカル+クラウドAIチャット",
+        "new": "Liquid Apollo 解説:どこまでがローカルか"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Liquid Apollo レビュー2026：LEAP経由でLiquid AIのLFM2モデルをオンデバイス実行する無料ハイブリッドアプリ。OpenRouterクラウドアクセスとセルフホストバックエンド対応もオプションで提供。何がローカルで何がそうでないか。",
+        "new": "Liquid Apolloの解説。Liquid AIのモデルを端末内で動かす無料のハイブリッドアプリで、OpenRouterのクラウドや自前サーバーにも接続できます。ローカルに残る範囲を整理します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "Liquid Apollo 评测：本地LFM2聊天，附带可选云端",
+        "new": "Liquid Apollo 点评：设备端 Liquid AI 模型，另可选云端"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Liquid Apollo 评测：本地+云端AI聊天应用",
+        "new": "Liquid Apollo 点评：哪些本地运行，哪些不是"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Liquid Apollo 评测2026：一款免费混合应用，通过LEAP在设备端运行Liquid AI的LFM2模型，同时提供可选的OpenRouter云端访问和自托管后端支持。哪些是本地的，哪些不是。",
+        "new": "Liquid Apollo点评：免费混合应用，可在设备上运行Liquid AI模型，也可选择通过OpenRouter访问云端模型或连接自托管后端。说明哪些内容留在本地。"
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Liquid Apollo: محادثة LFM2 محلية، بالإضافة إلى سحابة اختيارية",
+        "new": "مراجعة Liquid Apollo: نماذج Liquid AI على الجهاز مع سحابة اختيارية"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Liquid Apollo: تطبيق ذكاء اصطناعي محلي وسحابي",
+        "new": "مراجعة تطبيق Liquid Apollo: ما يعمل محلياً وما لا يعمل"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Liquid Apollo 2026: تطبيق هجين مجاني يشغّل نماذج LFM2 من Liquid AI على الجهاز عبر LEAP، بالإضافة إلى وصول سحابي اختياري عبر OpenRouter ودعم للخوادم المستضافة ذاتياً. ما هو محلي وما ليس كذلك.",
+        "new": "مراجعة Liquid Apollo: تطبيق مجاني هجين يشغّل نماذج Liquid AI على الجهاز، مع وصول اختياري إلى OpenRouter وخوادم مستضافة ذاتياً. ما الذي يبقى محلياً."
+      },
+      {
+        "field": "ko.title",
+        "old": "Liquid Apollo 리뷰: 온디바이스 LFM2 채팅, 선택적 클라우드도 지원",
+        "new": "Liquid Apollo 분석: 기기에서 실행되는 Liquid AI 모델과 선택형 클라우드"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Liquid Apollo 리뷰: 로컬+클라우드 AI 채팅 앱",
+        "new": "Liquid Apollo 분석: 로컬로 동작하는 것과 아닌 것"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Liquid Apollo 리뷰 2026: LEAP을 통해 Liquid AI의 LFM2 모델을 온디바이스에서 실행하는 무료 하이브리드 앱. OpenRouter 클라우드 접속과 자체 호스팅 백엔드 지원도 제공. 무엇이 로컬이고 무엇이 아닌지.",
+        "new": "Liquid Apollo 분석: Liquid AI 모델을 기기에서 실행하는 무료 하이브리드 앱입니다. OpenRouter 클라우드와 자체 호스팅 서버도 쓸 수 있습니다. 로컬 범위를 정리했습니다."
+      }
+    ],
+    "reason": "Refresh: LFM3 (2.3.5), acquisition, licence, language and local-price FAQs, meta budgets, 9 heroes",
+    "queries": [
+      "liquid apollo",
+      "apollo liquid",
+      "apollo liquid ai",
+      "liquid ai apollo",
+      "liquid apollo ai",
+      "liquid apollo app",
+      "liquid ai app"
+    ],
+    "baseline": {
+      "position": 7.37,
+      "impressions": 602,
+      "clicks": 4,
+      "ctr": 0.006644518272425249,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "53b796b9-2d1e-4723-8754-3cd8e6dca0e7",
+    "slug": "/power-local-llm/memex-review",
+    "date": "2026-12-23T12:27:24.990Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Memex Review: Local-First AI Journal App",
+        "new": "Memex Review: Open-Source AI Journal App for iPhone"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Memex is a free, open-source AI journal app for iPhone and Android that stores entries on-device and works with your own OpenAI, Claude, Gemini, or Ollama key.",
+        "new": "What is Memex? A free, open-source AI journal app for iPhone and Android. This review reports what its README, privacy policy, and store listings say."
+      },
+      {
+        "field": "de.title",
+        "old": "Memex Review: Quelloffenes KI-Journal für iPhone und Android",
+        "new": "Memex Rezension: Quelloffenes KI-Journal für iPhone und Android"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Memex Review: Lokal-First-KI-Journal-App",
+        "new": "Memex Rezension: quelloffenes KI-Journal für iPhone"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Memex ist eine kostenlose, quelloffene KI-Journal-App für iPhone und Android, die Einträge auf dem Gerät speichert und mit Ihrem eigenen OpenAI-, Claude-, Gemini- oder Ollama-Schlüssel arbeitet.",
+        "new": "Was ist Memex? Kostenlose, quelloffene KI-Journal-App für iPhone und Android. Die Rezension gibt wieder, was README, Datenschutz und Stores sagen."
+      },
+      {
+        "field": "es.title",
+        "old": "Memex Review: Diario de IA de código abierto para iPhone y Android",
+        "new": "Memex: reseña de este diario de IA de código abierto para iPhone y Android"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Memex Review: App de diario IA local-first",
+        "new": "Reseña de Memex: diario IA de código abierto, iPhone"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Memex es una app de diario de IA gratuita y de código abierto para iPhone y Android que guarda las entradas en el dispositivo y funciona con tu propia clave de OpenAI, Claude, Gemini u Ollama.",
+        "new": "¿Qué es Memex? Diario de IA gratuito y de código abierto para iPhone y Android. La reseña recoge lo que dicen su README y sus fichas de tienda."
+      },
+      {
+        "field": "fr.title",
+        "old": "Memex Review : journal IA open source pour iPhone et Android",
+        "new": "Memex : avis sur ce journal IA open source pour iPhone et Android"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Memex Review : app de journal IA locale",
+        "new": "Avis sur Memex : journal IA open source pour iPhone"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Memex est une application de journal IA gratuite et open source pour iPhone et Android qui stocke les entrées sur l\\'appareil et fonctionne avec votre propre clé OpenAI, Claude, Gemini ou Ollama.",
+        "new": "Qu\\'est-ce que Memex ? Journal IA open source et gratuit pour iPhone et Android. L\\'avis reprend ce que disent son README et ses pages de store."
+      },
+      {
+        "field": "ja.title",
+        "old": "Memex Review：iPhoneとAndroid向けオープンソースAIジャーナル",
+        "new": "Memexレビュー：iPhoneとAndroid向けオープンソースAIジャーナル"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Memex Review：ローカルファーストAIジャーナル",
+        "new": "MemexのAIジャーナルをレビュー：オープンソース"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Memexは、iPhoneとAndroid向けの無料・オープンソースAIジャーナルアプリ。記録はデバイス内に保存され、自分のOpenAI・Claude・Gemini・OllamaのキーでAI機能を使用。",
+        "new": "Memexとは？iPhoneとAndroid向けの無料オープンソースAIジャーナルアプリ。READMEやプライバシーポリシー、ストア掲載ページの記述をまとめたレビューです。"
+      },
+      {
+        "field": "ko.title",
+        "old": "Memex 리뷰: iPhone과 Android용 오픈소스 AI 저널 앱",
+        "new": "Memex 리뷰: iPhone·Android용 오픈소스 AI 일기 앱"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Memex 리뷰: 로컬 우선 AI 저널 앱",
+        "new": "Memex AI 일기 앱 리뷰: iPhone·Android 오픈소스"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Memex는 iPhone과 Android용 무료 오픈소스 AI 저널 앱으로, 기록을 기기 내에 저장하며 자신의 OpenAI, Claude, Gemini, Ollama 키로 작동합니다.",
+        "new": "Memex란? iPhone과 Android용 무료 오픈소스 AI 일기 앱입니다. README, 개인정보 처리방침, 스토어 페이지가 밝히는 내용을 전합니다."
+      },
+      {
+        "field": "pt.title",
+        "old": "Memex Review: diário de IA de código aberto para iPhone e Android",
+        "new": "Memex: análise deste diário de IA de código aberto para iPhone e Android"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Memex Review: app de diário de IA local",
+        "new": "Análise do Memex: diário de IA de código aberto, iPhone"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Memex é um app de diário de IA gratuito e de código aberto para iPhone e Android que guarda os registros no aparelho e funciona com sua própria chave da OpenAI, Claude, Gemini ou Ollama.",
+        "new": "O que é o Memex? Diário de IA gratuito e de código aberto para iPhone e Android. A análise reúne o que dizem o README e as páginas das lojas."
+      },
+      {
+        "field": "zh.title",
+        "old": "Memex 评测：面向 iPhone 和 Android 的开源 AI 日记应用",
+        "new": "Memex 点评：面向 iPhone 和 Android 的开源 AI 日记应用"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Memex 评测：本地优先的 AI 日记应用",
+        "new": "Memex AI 日记点评：iPhone 开源应用"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Memex 是一款面向 iPhone 和 Android 的免费开源 AI 日记应用，记录保存在设备本地，并使用你自己的 OpenAI、Claude、Gemini 或 Ollama 密钥。",
+        "new": "Memex 是什么？一款面向 iPhone 和 Android 的免费开源 AI 日记应用。本点评转述其 README、隐私政策和应用商店页面的说法。"
+      },
+      {
+        "field": "ar.title",
+        "old": "مراجعة Memex: مذكرات ذكاء اصطناعي مفتوحة المصدر لأجهزة iPhone وAndroid",
+        "new": "مراجعة Memex: تطبيق مذكرات بالذكاء الاصطناعي مفتوح المصدر"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Memex: تطبيق مذكرات ذكاء اصطناعي محلي أولًا",
+        "new": "مراجعة Memex: تطبيق مذكرات بالذكاء الاصطناعي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "Memex تطبيق مذكرات ذكاء اصطناعي مجاني ومفتوح المصدر لأجهزة iPhone وAndroid يحفظ التسجيلات على الجهاز ويعمل بمفتاحك الخاص من OpenAI أو Claude أو Gemini أو Ollama.",
+        "new": "ما هو Memex؟ تطبيق مذكرات بالذكاء الاصطناعي مجاني ومفتوح المصدر لـ iPhone وAndroid. تنقل المراجعة ما يذكره README وسياسة الخصوصية وصفحات المتاجر."
+      }
+    ],
+    "reason": "title/meta now what-is-Memex oriented with attributed wording; new data-flow section, Memex AI paid service, company/store facts, FAQ",
+    "queries": [
+      "memex",
+      "memex ai",
+      "memex app",
+      "what is memex"
+    ],
+    "baseline": {
+      "position": 10.76,
+      "impressions": 211,
+      "clicks": 3,
+      "ctr": 0.014218009478672985,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null

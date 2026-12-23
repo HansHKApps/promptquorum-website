@@ -9643,7 +9643,7 @@
     "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
     "excerpt": "Page Assist is a free MIT-licensed browser extension for Chrome, Firefox and Edge to chat with local AI models via Ollama. Install links and 2026 review.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-23",
     "url": "/local-llms/page-assist-review",
     "cluster": "local-llms"
   },
@@ -9652,34 +9652,34 @@
     "title": "Page-Assist-Rezension 2026: Browser-Sidebar für lokale KI-Modelle",
     "excerpt": "Page Assist ist eine kostenlose, MIT-lizenzierte Browser-Erweiterung für Chrome, Firefox und Edge: Chat mit lokalen KI-Modellen via Ollama. Rezension 2026.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-23",
     "url": "/de/local-llms/page-assist-review",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
-    "title": "Page Assist : Test 2026 de la barre latérale de navigateur pour IA locale",
-    "excerpt": "Page Assist est une extension gratuite (MIT) pour Chrome, Firefox et Edge : discutez avec des modèles IA locaux via Ollama. Liens d'installation et test.",
+    "title": "Avis sur Page Assist 2026 : barre latérale de navigateur pour IA locale",
+    "excerpt": "Page Assist est une extension gratuite (MIT) pour Chrome, Firefox et Edge : discutez avec des modèles IA locaux via Ollama. Liens d'installation et avis.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-23",
     "url": "/fr/local-llms/page-assist-review",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "Page Assistレビュー2026：ローカルAIモデル用ブラウザサイドバー",
-    "excerpt": "Page Assistの使い方を解説。Chrome・Firefox・Edge対応の無料MIT拡張機能で、Ollamaなどのローカルモデルとチャット。インストール手順と2026年レビュー。",
+    "excerpt": "Page Assistの2026年レビュー。Chrome・Firefox・Edge対応の無料MIT拡張機能で、Ollamaなどのローカルモデルとチャット。インストールリンク付き。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-23",
     "url": "/ja/local-llms/page-assist-review",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
-    "title": "Page Assist 评测2026：本地AI模型的浏览器侧边栏",
-    "excerpt": "Page Assist是免费、MIT许可的浏览器扩展，支持Chrome、Firefox和Edge，可通过Ollama与本地AI模型对话。含安装链接、使用方法及2026评测。",
+    "title": "Page Assist 点评2026：本地AI模型的浏览器侧边栏",
+    "excerpt": "Page Assist是免费、MIT许可的浏览器扩展，支持Chrome、Firefox和Edge，可通过Ollama与本地AI模型对话。含安装链接及2026点评。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-23",
     "url": "/zh/local-llms/page-assist-review",
     "cluster": "local-llms"
   },
@@ -9688,7 +9688,7 @@
     "title": "Page Assist: análisis 2026 de la barra lateral de navegador para IA local",
     "excerpt": "Page Assist es una extensión gratuita (MIT) para Chrome, Firefox y Edge: chatea con modelos de IA locales vía Ollama. Enlaces de instalación y análisis.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-23",
     "url": "/es/local-llms/page-assist-review",
     "cluster": "local-llms"
   },
@@ -9697,7 +9697,7 @@
     "title": "Page Assist: análise 2026 da barra lateral de navegador para IA local",
     "excerpt": "Page Assist é uma extensão gratuita (MIT) para Chrome, Firefox e Edge: converse com modelos de IA locais via Ollama. Links de instalação e análise 2026.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-23",
     "url": "/pt/local-llms/page-assist-review",
     "cluster": "local-llms"
   },
@@ -9706,7 +9706,7 @@
     "title": "مراجعة Page Assist 2026: الشريط الجانبي للمتصفح للنماذج الذكية المحلية",
     "excerpt": "Page Assist إضافة متصفح مجانية برخصة MIT لـ Chrome وFirefox وEdge للدردشة مع نماذج ذكاء اصطناعي محلية عبر Ollama. روابط التثبيت ومراجعة 2026.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-23",
     "url": "/ar/local-llms/page-assist-review",
     "cluster": "local-llms"
   },
@@ -9715,7 +9715,7 @@
     "title": "Page Assist 리뷰 2026: 로컬 AI 모델용 브라우저 사이드바",
     "excerpt": "Page Assist는 Chrome, Firefox, Edge에서 Ollama 등 로컬 AI 모델과 채팅하는 무료 MIT 브라우저 확장 프로그램입니다. 설치 링크와 2026년 리뷰.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-11-20",
+    "dateModified": "2026-12-23",
     "url": "/ko/local-llms/page-assist-review",
     "cluster": "local-llms"
   },
@@ -70150,7 +70150,7 @@
     "title": "Humla Review: Free, Open-Source AI Meeting Notes for Mac",
     "excerpt": "Humla review: free, open-source AI meeting notes for Apple Silicon Macs. Records without a bot and can run offline with Whisper and Ollama; untested.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-23",
     "url": "/power-local-llm/humla-review",
     "cluster": "power-local-llm"
   },
@@ -70159,16 +70159,16 @@
     "title": "Humla-Rezension: Kostenlose Open-Source-KI-Meetingnotizen für den Mac",
     "excerpt": "Humla-Rezension: kostenlose, quelloffene KI-Meetingnotizen für Apple-Silicon-Macs. Aufnahme ohne Bot, offline mit Whisper und Ollama möglich; ungetestet.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-23",
     "url": "/de/power-local-llm/humla-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
-    "title": "Test de Humla : notes de réunion IA open source et gratuites pour Mac",
-    "excerpt": "Test de Humla : notes de réunion IA gratuites et open source pour Mac Apple Silicon. Enregistre sans robot, hors ligne avec Whisper et Ollama ; non testé.",
+    "title": "Avis sur Humla : notes de réunion IA open source et gratuites pour Mac",
+    "excerpt": "Avis sur Humla : notes de réunion IA gratuites et open source pour Mac Apple Silicon. Enregistre sans robot, peut tourner hors ligne ; non testé.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-23",
     "url": "/fr/power-local-llm/humla-review",
     "cluster": "power-local-llm"
   },
@@ -70177,43 +70177,43 @@
     "title": "Humlaレビュー：Mac向けの無料オープンソースAI議事メモ",
     "excerpt": "Humlaのレビュー。Apple Silicon搭載Mac向けの無料オープンソースAI議事メモで、ボットなしで録音し、WhisperとOllamaでオフライン利用も可能。実機では未検証です。",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-23",
     "url": "/ja/power-local-llm/humla-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
-    "title": "Humla 评测：适用于 Mac 的免费开源 AI 会议笔记",
-    "excerpt": "Humla 评测：适用于 Apple Silicon Mac 的免费开源 AI 会议笔记。无需机器人即可录音，可用 Whisper 和 Ollama 离线运行；未经实测。",
+    "title": "Humla 点评：适用于 Mac 的免费开源 AI 会议笔记",
+    "excerpt": "Humla 点评：适用于 Apple Silicon Mac 的免费开源 AI 会议笔记。无需机器人即可录音，可用 Whisper 和 Ollama 离线运行；未经实测。",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-23",
     "url": "/zh/power-local-llm/humla-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Reseña de Humla: notas de reuniones con IA, gratuitas y de código abierto para Mac",
-    "excerpt": "Reseña de Humla: notas de reuniones con IA gratuitas y de código abierto para Mac con Apple Silicon. Graba sin bot y funciona sin conexión; sin probar.",
+    "excerpt": "Reseña de Humla: notas de reuniones con IA gratuitas y de código abierto para Mac Apple Silicon. Graba sin bot y puede funcionar sin conexión; sin probar.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-23",
     "url": "/es/power-local-llm/humla-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Análise do Humla: notas de reuniões com IA, gratuitas e de código aberto para Mac",
-    "excerpt": "Análise do Humla: notas de reuniões com IA gratuitas e de código aberto para Macs Apple Silicon. Grava sem bot e funciona offline; não testado.",
+    "excerpt": "Análise do Humla: notas de reuniões com IA gratuitas e de código aberto para Macs Apple Silicon. Grava sem bot e pode funcionar offline; não testado.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-23",
     "url": "/pt/power-local-llm/humla-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة Humla: ملاحظات اجتماعات مجانية ومفتوحة المصدر بالذكاء الاصطناعي لنظام Mac",
-    "excerpt": "مراجعة Humla: ملاحظات اجتماعات مجانية ومفتوحة المصدر لأجهزة Mac بمعالج Apple Silicon. يسجّل دون بوت ويعمل دون إنترنت مع Whisper وOllama؛ لم يُختبر عمليًا.",
+    "excerpt": "مراجعة Humla: ملاحظات اجتماعات مجانية ومفتوحة المصدر لـ Mac بمعالج Apple Silicon. يسجّل دون بوت ويمكن أن يعمل دون إنترنت؛ لم يُختبر عمليًا.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-23",
     "url": "/ar/power-local-llm/humla-review",
     "cluster": "power-local-llm"
   },
@@ -70222,7 +70222,7 @@
     "title": "Humla 리뷰: Mac용 무료 오픈소스 AI 회의 노트",
     "excerpt": "Humla 리뷰: Apple Silicon Mac용 무료 오픈소스 AI 회의 노트입니다. 봇 없이 녹음하고 Whisper와 Ollama로 오프라인 사용이 가능하며, 직접 테스트하지 않았습니다.",
     "publishDate": "2026-11-19",
-    "dateModified": "2026-11-19",
+    "dateModified": "2026-12-23",
     "url": "/ko/power-local-llm/humla-review",
     "cluster": "power-local-llm"
   },

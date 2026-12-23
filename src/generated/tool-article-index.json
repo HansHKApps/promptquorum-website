@@ -66,23 +66,23 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "page-assist-review",
+        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
+        "url": "/local-llms/page-assist-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "agenvoy-review",
         "title": "Agenvoy Review: Local AI Agent in One Go Binary with MCP and Ollama",
         "url": "/power-local-llm/agenvoy-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "alpaca-review",
-        "title": "Alpaca Review: The GNOME Desktop Chat Client for Ollama",
-        "url": "/power-local-llm/alpaca-review",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 509,
+    "totalCount": 510,
     "capped": true
   },
   "llama.cpp": {
@@ -737,6 +737,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "page-assist-review",
+        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
+        "url": "/local-llms/page-assist-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
         "title": "LobeChat (LobeHub) vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
@@ -765,14 +773,6 @@
         "title": "Run a Local LLM on Your Tablet: iPad Pro M5, Galaxy Tab S10, OnePlus Pad 2 (2026)",
         "url": "/power-local-llm/run-ai-on-tablet-ipad-android",
         "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "page-assist-review",
-        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
-        "url": "/local-llms/page-assist-review",
-        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -884,6 +884,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "page-assist-review",
+        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
+        "url": "/local-llms/page-assist-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "agenvoy-review",
         "title": "Agenvoy Review: Local AI Agent in One Go Binary with MCP and Ollama",
@@ -938,17 +946,9 @@
         "url": "/power-local-llm/moltis-review",
         "dateModified": "2026-12-23",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "onlyoffice-docs-review",
-        "title": "ONLYOFFICE Docs Review: Self-Hosted Office Editors and Their Local AI Connection",
-        "url": "/power-local-llm/onlyoffice-docs-review",
-        "dateModified": "2026-12-23",
-        "tier": "about"
       }
     ],
-    "totalCount": 243,
+    "totalCount": 244,
     "capped": true
   },
   "Atomic Chat": {
@@ -2206,6 +2206,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "page-assist-review",
+        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
+        "url": "/local-llms/page-assist-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-rag-tools-for-business-documents",
         "title": "Best RAG Tools for Business Documents 2026: Local & Private AI Compared",
@@ -2267,14 +2275,6 @@
         "title": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama, Jan and 5 More",
         "url": "/power-local-llm/best-local-llm-apps-mac",
         "dateModified": "2026-12-17",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-app-alternatives",
-        "title": "Local LLM App Alternatives in 2026: Options to LM Studio, Ollama, Open WebUI and PocketPal AI",
-        "url": "/power-local-llm/local-llm-app-alternatives",
-        "dateModified": "2026-12-16",
         "tier": "about"
       }
     ],
@@ -2620,6 +2620,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "page-assist-review",
+        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
+        "url": "/local-llms/page-assist-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
@@ -2641,14 +2649,6 @@
         "title": "NextChat Review 2026: Lightweight, One-Click-Deploy Chat UI",
         "url": "/local-llms/nextchat-review",
         "dateModified": "2026-12-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "page-assist-review",
-        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
-        "url": "/local-llms/page-assist-review",
-        "dateModified": "2026-11-20",
         "tier": "about"
       }
     ],
@@ -2674,6 +2674,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "page-assist-review",
+        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
+        "url": "/local-llms/page-assist-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
@@ -2688,14 +2696,6 @@
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "page-assist-review",
-        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
-        "url": "/local-llms/page-assist-review",
-        "dateModified": "2026-11-20",
-        "tier": "about"
       }
     ],
     "totalCount": 5,
@@ -2708,7 +2708,7 @@
         "slug": "page-assist-review",
         "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
         "url": "/local-llms/page-assist-review",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-23",
         "tier": "about"
       },
       {
@@ -5705,9 +5705,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "kokoro-vs-elevenlabs",
-        "title": "Kokoro vs ElevenLabs: Free Local TTS or Paid Cloud? (2026)",
-        "url": "/power-local-llm/kokoro-vs-elevenlabs",
+        "slug": "humla-review",
+        "title": "Humla Review: Free, Open-Source AI Meeting Notes for Mac",
+        "url": "/power-local-llm/humla-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
@@ -12186,6 +12186,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "page-assist-review",
+        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
+        "url": "/local-llms/page-assist-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "nativemind-review",
         "title": "NativeMind Review: Local AI in Your Browser Through Ollama, With a Maintenance Warning",
@@ -12199,14 +12207,6 @@
         "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
         "url": "/power-local-llm/pagegrok-review",
         "dateModified": "2026-12-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "page-assist-review",
-        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
-        "url": "/local-llms/page-assist-review",
-        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -13204,6 +13204,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "page-assist-review",
+        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
+        "url": "/local-llms/page-assist-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "askimo-review",
         "title": "Askimo Review: Desktop AI Chat Client for Local and Cloud Models",
@@ -13218,17 +13226,9 @@
         "url": "/power-local-llm/kelivo-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lm-mini-review",
-        "title": "LM Mini Review: iPhone Chat App for On-Device and Home-Server AI",
-        "url": "/power-local-llm/lm-mini-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 20,
+    "totalCount": 21,
     "capped": true
   },
   "Linkwarden": {
@@ -14244,7 +14244,7 @@
         "slug": "humla-review",
         "title": "Humla Review: Free, Open-Source AI Meeting Notes for Mac",
         "url": "/power-local-llm/humla-review",
-        "dateModified": "2026-11-19",
+        "dateModified": "2026-12-23",
         "tier": "about"
       }
     ],
@@ -15568,6 +15568,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "local-llms",
+        "slug": "page-assist-review",
+        "title": "Page Assist Review 2026: Browser Sidebar for Local AI Models",
+        "url": "/local-llms/page-assist-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "activepieces-review",
         "title": "Activepieces Review: Self-Hosted Workflow Automation with AI Agents",
@@ -15620,14 +15628,6 @@
         "slug": "chatwoot-review",
         "title": "Chatwoot Review: Self-Hosted Support Desk and Its AI Agent",
         "url": "/power-local-llm/chatwoot-review",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cozyclay-review",
-        "title": "CozyClay Review: Free Browser Previs Studio for AI Video, With an MCP Server",
-        "url": "/power-local-llm/cozyclay-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
