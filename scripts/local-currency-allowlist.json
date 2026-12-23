@@ -80,6 +80,14 @@
     "src/lib/power-local-llm/articles/best-cloud-gpu-providers.ts": {
       "reason": "All dollar amounts are vendor-billed USD list prices: Runpod, Vast.ai, Clore.ai, Novita, DigitalOcean, Vultr and Database Mart GPU rental and per-token rates; EUR, JPY and KRW prices kept in the provider's own currency; no hardware retail prices.",
       "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/nocobase-review.ts": {
+      "reason": "The only dollar amounts are the vendor-billed one-time licence prices on the NocoBase pricing page (Standard and Professional editions), set by NOCOBASE PTE. LTD. in USD; no hardware or retail prices.",
+      "date": "2026-12-23"
+    },
+    "src/lib/power-local-llm/articles/clore-ai-review.ts": {
+      "reason": "All dollar amounts are vendor-billed or listing USD prices: Clore.ai deposit and withdrawal minimums, host listing prices read from the Clore.ai marketplace API, USDT/USDC stablecoin amounts; no hardware or retail prices.",
+      "date": "2026-12-23"
     }
   }
 }

@@ -555,6 +555,9 @@ import { app as app_penecho } from './apps/penecho'
 import { app as app_meme_search } from './apps/meme-search'
 import { app as app_lingarr } from './apps/lingarr'
 import { app as app_weknora } from './apps/weknora'
+import { app as app_nocobase } from './apps/nocobase'
+import { app as app_budibase } from './apps/budibase'
+import { app as app_tooljet } from './apps/tooljet'
 import { app as app_kady } from './apps/kady'
 import { app as app_unstract } from './apps/unstract'
 import { app as app_pipeshub } from './apps/pipeshub'
@@ -1123,6 +1126,9 @@ export const localAiApps: ToolRecord[] = [
   app_meme_search,
   app_lingarr,
   app_weknora,
+  app_nocobase,
+  app_budibase,
+  app_tooljet,
   app_kady,
   app_unstract,
   app_pipeshub,

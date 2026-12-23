@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 501,
+    "totalCount": 503,
     "capped": true
   },
   "llama.cpp": {
@@ -207,6 +207,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "clore-ai-review",
+        "title": "Clore.ai Review (2026): Crypto-Paid GPU Marketplace for LLM Work",
+        "url": "/power-local-llm/clore-ai-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-agents-business-workflows-eu-compliance",
         "title": "Local AI Agents for Business Workflows: GDPR and EU AI Act Guide (2026)",
         "url": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
@@ -242,14 +250,6 @@
         "slug": "soc2-iso27001-self-hosted-llm-compliance",
         "title": "SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments (2026)",
         "url": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
-        "dateModified": "2026-12-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "continue-dev-vs-cline-vs-aider-local",
-        "title": "Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026",
-        "url": "/power-local-llm/continue-dev-vs-cline-vs-aider-local",
         "dateModified": "2026-12-20",
         "tier": "about"
       }
@@ -3937,22 +3937,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "super-agent-party-review",
-        "title": "Super Agent Party Review: Self-Hosted AI Desktop Companion with Local Model Support",
-        "url": "/power-local-llm/super-agent-party-review",
+        "slug": "nocobase-review",
+        "title": "NocoBase Review: Self-Hosted No-Code Platform with AI Employees",
+        "url": "/power-local-llm/nocobase-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "snug-protocol-review",
-        "title": "Snug Protocol: Portable, AI-Built Personal Apps, Explained",
-        "url": "/power-local-llm/snug-protocol-review",
-        "dateModified": "2026-12-22",
+        "slug": "super-agent-party-review",
+        "title": "Super Agent Party Review: Self-Hosted AI Desktop Companion with Local Model Support",
+        "url": "/power-local-llm/super-agent-party-review",
+        "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 16,
+    "totalCount": 17,
     "capped": true
   },
   "Flowise": {
@@ -9683,14 +9683,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "unstract-review",
-        "title": "Unstract Review: Open-Source Platform That Turns Documents into Structured JSON",
-        "url": "/power-local-llm/unstract-review",
+        "slug": "nocobase-review",
+        "title": "NocoBase Review: Self-Hosted No-Code Platform with AI Employees",
+        "url": "/power-local-llm/nocobase-review",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "Docker Model Runner": {
@@ -15561,6 +15561,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "budibase-review",
+        "title": "Budibase Review: Self-Hosted Internal Apps and AI Agents",
+        "url": "/power-local-llm/budibase-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cozyclay-review",
         "title": "CozyClay Review: Free Browser Previs Studio for AI Video, With an MCP Server",
         "url": "/power-local-llm/cozyclay-review",
@@ -15582,17 +15590,9 @@
         "url": "/power-local-llm/kokoro-vs-elevenlabs",
         "dateModified": "2026-12-23",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-agents-business-workflows-eu-compliance",
-        "title": "Local AI Agents for Business Workflows: GDPR and EU AI Act Guide (2026)",
-        "url": "/power-local-llm/local-ai-agents-business-workflows-eu-compliance",
-        "dateModified": "2026-12-23",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 337,
+    "totalCount": 340,
     "capped": true
   },
   "Qdrant": {
@@ -18822,6 +18822,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "clore-ai-review",
+        "title": "Clore.ai Review (2026): Crypto-Paid GPU Marketplace for LLM Work",
+        "url": "/power-local-llm/clore-ai-review",
+        "dateModified": "2026-12-23",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-llm-fine-tuning-framework-2026",
         "title": "Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud",
@@ -18875,14 +18883,6 @@
         "title": "Whisper.cpp Review: Local Speech-to-Text in Pure C/C++",
         "url": "/power-local-llm/whisper-cpp-review",
         "dateModified": "2026-12-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "clore-ai-review",
-        "title": "Clore.ai Review (2026): Crypto-Paid GPU Marketplace for LLM Work",
-        "url": "/power-local-llm/clore-ai-review",
-        "dateModified": "2026-11-22",
         "tier": "mentioned"
       },
       {
@@ -21487,6 +21487,72 @@
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "NocoBase": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "nocobase-review",
+        "title": "NocoBase Review: Self-Hosted No-Code Platform with AI Employees",
+        "url": "/power-local-llm/nocobase-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Budibase": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "budibase-review",
+        "title": "Budibase Review: Self-Hosted Internal Apps and AI Agents",
+        "url": "/power-local-llm/budibase-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "ToolJet": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "tooljet-review",
+        "title": "ToolJet Review: Internal Tool Builder with AI Features and MCP",
+        "url": "/power-local-llm/tooljet-review",
+        "dateModified": "2026-12-23",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],

@@ -2699,6 +2699,21 @@
     "urlSlug": "weknora-review",
     "url": "/power-local-llm/weknora-review"
   },
+  "nocobase": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nocobase-review",
+    "url": "/power-local-llm/nocobase-review"
+  },
+  "budibase": {
+    "cluster": "power-local-llm",
+    "urlSlug": "budibase-review",
+    "url": "/power-local-llm/budibase-review"
+  },
+  "tooljet": {
+    "cluster": "power-local-llm",
+    "urlSlug": "tooljet-review",
+    "url": "/power-local-llm/tooljet-review"
+  },
   "kady": {
     "cluster": "power-local-llm",
     "urlSlug": "kady-review",
