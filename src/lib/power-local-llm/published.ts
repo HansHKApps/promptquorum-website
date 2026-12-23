@@ -979,6 +979,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'taxhacker-review',
   'morphic-review',
 
+  'trailsnap-review',
 ])
 
 export const POWER_LLM_HUB_PUBLISHED = true

@@ -840,4 +840,5 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'agenvoy-review': 'agenvoy-review',
   'laya-review': 'laya-review',
   'super-agent-party-review': 'super-agent-party-review',
+  'trailsnap-review': 'trailsnap-review',
 }
