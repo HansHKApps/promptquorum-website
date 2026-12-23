@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 4.600239212439047e-05,
+      "ctr": 0.00004600239212439047,
       "period": "last 90 days"
     }
   },
@@ -138793,6 +138793,165 @@
       "impressions": 32,
       "clicks": 1,
       "ctr": 0.03125,
+      "period": "28d to 2026-12-23"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "6b5c6162-7ae3-492d-a7f5-0ba1bf479f8b",
+    "slug": "balcony-solar/goodwe-balcony-solar",
+    "date": "2026-12-23T21:40:58.966Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "GoodWe: Balcony Solar Company Profile",
+        "new": "GoodWe Profile: Origin, Ownership and Balcony Storage"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "GoodWe Balcony Solar Company Profile",
+        "new": "GoodWe Profile: Origin, Owner and Balcony Solar Products"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Company profile for GoodWe: history, ownership, and product range in the balcony solar market.",
+        "new": "Where GoodWe comes from, who controls it and what it sells for balconies: Suzhou base, Shanghai listing, ESA Athena storage and Suncake kit."
+      },
+      {
+        "field": "de.title",
+        "old": "GoodWe: Unternehmensprofil Balkonkraftwerke",
+        "new": "GoodWe: Herkunft, Eigentümer und Balkonspeicher im Profil"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "GoodWe: Unternehmensprofil im Balkonkraftwerk-Markt",
+        "new": "GoodWe Herkunft: Hersteller, Eigentümer und Balkonprodukte"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Unternehmensprofil zu GoodWe: Gründung, Börsennotierung, Eigentümerstruktur und Produktangebot der Marke PVBM im Balkonkraftwerk-Markt.",
+        "new": "Woher kommt GoodWe, wem gehört es und was bietet es für Balkonkraftwerke? Herstellerland China, Sitz Suzhou, Börse Shanghai, ESA Athena, Suncake."
+      },
+      {
+        "field": "fr.title",
+        "old": "GoodWe : profil d\\'entreprise solaire balcon",
+        "new": "GoodWe : origine, propriétaire et stockage pour balcon"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "GoodWe : profil d\\'entreprise dans le solaire balcon",
+        "new": "GoodWe : origine, propriétaire et produits solaires balcon"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Profil d\\'entreprise de GoodWe : fondation, cotation en bourse, actionnariat et gamme de produits de la marque PVBM sur le marché du solaire balcon.",
+        "new": "D\\'où vient GoodWe, qui le contrôle et que propose-t-il pour le balcon ? Siège à Suzhou, cotation à Shanghai, stockage ESA Athena et kit Suncake."
+      },
+      {
+        "field": "ja.title",
+        "old": "GoodWe:ベランダ太陽光企業プロフィール",
+        "new": "GoodWe:出身国・オーナー・ベランダ向け蓄電池の概要"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "GoodWe企業プロフィール:ベランダ太陽光市場での立ち位置",
+        "new": "GoodWe:出身国・オーナー・ベランダ向け蓄電池の概要"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "GoodWeの企業プロフィールを解説。2010年の設立から上海STARマーケット上場、株主構成、消費者ブランドPVBMによるベランダ太陽光製品ラインナップまでを紹介します。",
+        "new": "GoodWeはどこの国の会社で、誰が支配し、ベランダ向けに何を出しているのか。蘇州の本社、上海上場、ESA Athena蓄電池とSuncakeキットを出典付きで整理します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "GoodWe:阳台光伏公司简介",
+        "new": "GoodWe公司简介:来历、控股股东与阳台储能产品"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "GoodWe阳台光伏公司简介:成立历史、股权结构与产品线",
+        "new": "GoodWe公司简介:来历、控股股东与阳台储能产品"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "GoodWe公司简介:详解其成立于2010年的历史沿革、在上海科创板的上市情况、股权结构,以及旗下消费品牌PVBM在阳台光伏市场的完整产品线。",
+        "new": "GoodWe来自哪里、由谁控制、为阳台提供什么产品?苏州总部、上海上市、ESA Athena储能和Suncake套件,并附资料来源和读取日期。"
+      },
+      {
+        "field": "es.title",
+        "old": "GoodWe: perfil de empresa de solar de balcón",
+        "new": "GoodWe: origen, propietario y almacenamiento para balcón"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "GoodWe: perfil completo de empresa solar de balcón",
+        "new": "GoodWe: origen, propietario y productos solares de balcón"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Perfil de empresa de GoodWe: fundación, cotización bursátil, propiedad y gama de productos de la marca PVBM en el mercado del solar de balcón.",
+        "new": "De dónde es GoodWe, quién lo controla y qué ofrece para balcones: sede en Suzhou, cotización en Shanghái, almacenamiento ESA Athena y kit Suncake."
+      },
+      {
+        "field": "pt.title",
+        "old": "GoodWe: perfil da empresa de energia solar de varanda",
+        "new": "GoodWe: origem, proprietário e armazenamento para varanda"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "GoodWe: perfil completo da empresa solar de varanda",
+        "new": "GoodWe: origem, proprietário e produtos solares de varanda"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Perfil da empresa GoodWe: fundação, listagem em bolsa, propriedade e linha de produtos da marca PVBM no mercado de energia solar de varanda.",
+        "new": "De onde é a GoodWe, quem a controla e o que oferece para varandas: sede em Suzhou, listagem em Xangai, armazenamento ESA Athena e kit Suncake."
+      },
+      {
+        "field": "ar.title",
+        "old": "GoodWe: الملف التعريفي لشركة الطاقة الشمسية للشرفات",
+        "new": "GoodWe — الأصل والملكية ومنتجات تخزين الطاقة للشرفات"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "GoodWe: الملف التعريفي لشركة الطاقة الشمسية للشرفات",
+        "new": "GoodWe — الأصل والملكية ومنتجات تخزين الطاقة للشرفات"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "ملف تعريفي لشركة GoodWe: التأسيس، الإدراج في البورصة، الملكية، وتشكيلة منتجات علامة PVBM بالكامل في سوق الطاقة الشمسية للشرفات.",
+        "new": "من أين تأتي GoodWe، ومن يسيطر عليها، وماذا تقدّم للشرفات؟ مقرّ في سوتشو، إدراج في شنغهاي، تخزين ESA Athena وطقم Suncake، مع المصادر المقروءة في 2026."
+      },
+      {
+        "field": "ko.title",
+        "old": "GoodWe: 발코니 태양광 기업 프로필",
+        "new": "GoodWe: 출신 국가, 소유 구조와 발코니 ESS 정리"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "GoodWe 발코니 태양광 기업 프로필 및 시장 위치",
+        "new": "GoodWe: 출신 국가, 소유 구조와 발코니 ESS 정리"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "GoodWe 기업 프로필을 소개합니다. 2010년 설립부터 상하이 STAR 마켓 상장, 소유 구조, 소비자 브랜드 PVBM의 발코니 태양광 제품 라인업까지 다룹니다.",
+        "new": "GoodWe는 어느 나라 기업이고 누가 지배하며 발코니용으로 무엇을 내놓는지 정리했습니다. 쑤저우 본사, 상하이 상장, ESA Athena와 Suncake 키트를 출처와 함께 다룹니다."
+      }
+    ],
+    "reason": "Company-profile rewrite; DE title, meta and FAQ target origin and manufacturer-country queries",
+    "queries": [
+      "goodwe herkunft",
+      "goodwe herstellerland",
+      "woher kommt goodwe",
+      "goodwe hersteller",
+      "goodwe",
+      "goodwe balkonkraftwerk"
+    ],
+    "baseline": {
+      "position": 6.92,
+      "impressions": 126,
+      "clicks": 0,
+      "ctr": 0,
       "period": "28d to 2026-12-23"
     },
     "deployedAt": null
